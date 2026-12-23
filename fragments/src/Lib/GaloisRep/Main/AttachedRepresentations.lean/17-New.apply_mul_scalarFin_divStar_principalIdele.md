@@ -49,6 +49,7 @@ content_hash: 48d5ed25ae51
 - [`stdSpace_weightRep_apply`](../../../GLn/SchurModule/SchurNorm.lean/12-stdSpace_weightRep_apply.md#frag-315dcef6) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
 - [`New.weylRep`](../../../GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 - [`schur_smul`](../../../GLn/SchurModule/SchurMatrix.lean/28-schur_smul.md#frag-f2811d9e) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
+- [`Space.weightRep`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 
 **Used by:**
 - [`New.GaloisRep.Attached.exists_det_eq_avatar`](20-New.GaloisRep.Attached.exists_det_eq_avatar.md#frag-b08207ea)
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
   simp [γ, stdSpace_weightRep_apply, weylRep, Units.smul_def, schur_smul,
     starRingEnd_apply (R := E), Matrix.map_smul', smul_mulVec]
 ```
-<sub>`frag:720299b0` · L349–360 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00), [`scalarFin`](../../../Weil/DualPair/FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b), [`divStar`](../../../ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12), [`principalIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`stdEmbFin`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-81629e7b), [`coe_divStar`](../../../ClassField/HeckeCharacter/Basic.lean/05-coe_divStar-and-1-more.md#frag-cedb6ee1) +3 more</sub>
+<sub>`frag:720299b0` · L349–360 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00), [`scalarFin`](../../../Weil/DualPair/FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b), [`divStar`](../../../ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12), [`principalIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`stdEmbFin`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-81629e7b), [`coe_divStar`](../../../ClassField/HeckeCharacter/Basic.lean/05-coe_divStar-and-1-more.md#frag-cedb6ee1) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,6 +41,8 @@ content_hash: 35e6d482144c
 - [`New.maxCompact`](02-New.maxCompact.md#frag-11addb37)
 - [`𝔸`, `𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ActsOnFrame`](../../../Weil/MixedModel/IsotropicSplitting.lean/30-ActsOnFrame.md#frag-59ad676f) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`evalInf`](../../Unitary/Defs.lean/03-evalInf.md#frag-1c345c59) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -79,7 +81,7 @@ lemma exists_mem_maxCompact_actsOnFrame (g : G E s) (wt : p → ℕ) :
     ∃ κ ∈ maxCompact E s, ∃ b : GL p (𝔸 E),
       b.val.BlockTriangular wt ∧ H.ActsOnFrame (g * κ) b.val := by
 ```
-<sub>`frag:c5d8b451` · L554–560 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`New.maxCompact`](02-New.maxCompact.md#frag-11addb37), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ActsOnFrame`](../../../Weil/MixedModel/IsotropicSplitting.lean/30-ActsOnFrame.md#frag-59ad676f)</sub>
+<sub>`frag:c5d8b451` · L554–560 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`New.maxCompact`](02-New.maxCompact.md#frag-11addb37), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ActsOnFrame`](../../../Weil/MixedModel/IsotropicSplitting.lean/30-ActsOnFrame.md#frag-59ad676f), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +133,7 @@ TODO(agent): one line saying what this block is.
     Prod.ext (funext fun w ↦ hb w hij) (hb' hij)
   exact ⟨(κ, κ'), ⟨fun w _ ↦ hκ w, hκ'⟩, mkAdelicGL (b, b'), h_triangular, h_frame⟩
 ```
-<sub>`frag:e6a78db5` · L562–593 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`evalInf`](../../Unitary/Defs.lean/03-evalInf.md#frag-1c345c59), [`lCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`stdForm`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`iwasawa_of_witt`](19-iwasawa_of_witt.md#frag-35fa123b), [`New.exists_orthonormal_mul`](../../../General/LinearAlgebra/PolarDecomposition.lean/02-New.exists_orthonormal_mul.md#frag-7fd73540) +11 more</sub>
+<sub>`frag:e6a78db5` · L562–593 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`evalInf`](../../Unitary/Defs.lean/03-evalInf.md#frag-1c345c59), [`lCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`stdForm`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

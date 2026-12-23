@@ -38,6 +38,8 @@ content_hash: abe4f1f29994
 
 **Depends on:**
 - [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 
 **Used by:**
@@ -61,7 +63,7 @@ lemma eq_ite_add_one_of_isLeast_cut {cut : k.Letter → Prop} {l : k.Letter → 
     (h_least : ∀ i : k.Letter, IsLeast {a : ℕ | 0 < a ∧ cut (i.stepBack a)} (l i))
     (i : k.Letter) : l i = (if cut (i.stepBack 1) then 0 else l (i.stepBack 1)) + 1 := by
 ```
-<sub>`frag:52fa2033` · L239–245 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705)</sub>
+<sub>`frag:52fa2033` · L239–245 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

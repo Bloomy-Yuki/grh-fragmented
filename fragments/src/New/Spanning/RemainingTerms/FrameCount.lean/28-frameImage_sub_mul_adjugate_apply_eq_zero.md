@@ -38,6 +38,8 @@ content_hash: 4b0abdabfcbb
 
 **Depends on:**
 - [`G`, `frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`sharedVectors`](12-sharedVectors.md#frag-503a8f72)
 - [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`paddedLeading`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
@@ -71,7 +73,7 @@ lemma frameImage_sub_mul_adjugate_apply_eq_zero {γ γ' : S.G E}
   rw [Matrix.sub_mul, Matrix.sub_apply, sub_eq_zero]
   simpa only [sharedVectors, of_apply, ite_eq_left hk, hZ] using congrFun₂ h_shared i k
 ```
-<sub>`frag:c6839cac` · L676–690 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`sharedVectors`](12-sharedVectors.md#frag-503a8f72), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`paddedLeading`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c)</sub>
+<sub>`frag:c6839cac` · L676–690 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`sharedVectors`](12-sharedVectors.md#frag-503a8f72), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`paddedLeading`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

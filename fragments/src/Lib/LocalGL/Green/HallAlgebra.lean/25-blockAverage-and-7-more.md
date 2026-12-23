@@ -51,6 +51,8 @@ content_hash: 9a2c72dc9f52
 - [`SimClass.dim`](04-StableSubspace-and-3-more.md#frag-8c83ee64)
 
 **Used by:**
+- [`finMean_labelChar_radicalHom`](../../../Adelic/TraceFormula/CuspidalType.lean/06-finMean_labelChar_radicalHom.md#frag-17ea4ef7) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
+- [`blockAverage_mulMoebius`](../CuspidalFunctions.lean/06-blockAverage_mulMoebius.md#frag-0a2f4a82) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
 - [`isCuspidal_greenCuspidal`](../CuspidalFunctions.lean/10-isCuspidal_greenCuspidal.md#frag-cd55245f) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
 - [`blockAverage_simClassOf`](26-blockAverage_simClassOf.md#frag-e7e0e014)
 - [`sum_blockAverage_mul_blockAverage_eq`](28-sum_blockAverage_mul_blockAverage_eq.md#frag-03a74632)
@@ -76,27 +78,27 @@ content_hash: 9a2c72dc9f52
 - [`Lift.mulMoebius`](../../Shintani/CosetDescent.lean/18-Lift.mulMoebius.md#frag-606f1ca0) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`exists_lift_brauerLift`](../../Shintani/CosetDescent.lean/27-exists_lift_brauerLift.md#frag-9a4475e8) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`rankInner_greenCuspidal_mulMoebius_brauerLift`](../../Shintani/LiftingGreenCharacters.lean/14-rankInner_greenCuspidal_mulMoebius_brauerLift.md#frag-9138d829) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
-- [`blockAverage_mulMoebius`](../CuspidalFunctions.lean/06-blockAverage_mulMoebius.md#frag-95da7c71) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
-- [`mulMoebius_greenCuspidal_lsmul`](../CuspidalFunctions.lean/18-mulMoebius_greenCuspidal_lsmul.md#frag-b4ade40b) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
-- [`exists_le_rankInner_labelChar_mul_eq`](../TauFunctions.lean/33-exists_le_rankInner_labelChar_mul_eq.md#frag-ded9c841) · `src/Lib/LocalGL/Green/TauFunctions.lean`
+- [`mulMoebius_greenCuspidal_lsmul`](../CuspidalFunctions.lean/18-mulMoebius_greenCuspidal_lsmul.md#frag-c5f22733) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
+- [`mulMoebius_greenCuspidal_one_mul`](../TauFunctions.lean/31-mulMoebius_greenCuspidal_one_mul.md#frag-dd20eb36) · `src/Lib/LocalGL/Green/TauFunctions.lean`
+- [`exists_le_rankInner_labelChar_mul_eq`](../TauFunctions.lean/33-exists_le_rankInner_labelChar_mul_eq.md#frag-f7b9ec20) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`Lift.rankPart_mulMoebius_mul_constOne`](../../Shintani/CosetDescent.lean/19-Lift.rankPart_mulMoebius_mul_constOne.md#frag-5ab530a6) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`exists_rankInner_labelChar_eq_finMean`](../../Shintani/LiftingGreenCharacters.lean/05-exists_rankInner_labelChar_eq_finMean.md#frag-2e3b7e59) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`exists_isChar_descendsTo_labelChar`](../../Shintani/LiftingGreenCharacters.lean/08-exists_isChar_descendsTo_labelChar.md#frag-2eabcfa4) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`rankInner_neg_one_pow_smul_mulMoebius_labelChar`](../../Shintani/LiftingGreenCharacters.lean/15-rankInner_neg_one_pow_smul_mulMoebius_labelChar.md#frag-2b4b23b3) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`lift_labelChar_of_not_isRoot_one`](../../Shintani/LiftingGreenCharacters.lean/19-lift_labelChar_of_not_isRoot_one.md#frag-6a78e718) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`Hall.IsCuspidal.exists_charpoly_eq_pow`](../CuspidalFunctions.lean/12-Hall.IsCuspidal.exists_charpoly_eq_pow.md#frag-179b5b7c) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
 - [`rankInner_mul_eq_rankInner_skew`](36-rankInner_mul_eq_rankInner_skew.md#frag-1b8a59b5)
+- [`skew_mul`](41-skew_mul.md#frag-39f3a5be)
 - [`rankInner_eq_classInner_simClassOf`](33-rankInner_eq_classInner_simClassOf.md#frag-7617a2d2)
 - [`classInner_evalGL`](34-classInner_evalGL.md#frag-29a43d31)
 - [`rankInner_mul_eq_sum_skew`](35-rankInner_mul_eq_sum_skew.md#frag-415733c3)
 - [`mul_apply_of_dim_zero`](38-mul_apply_of_dim_zero.md#frag-b473098a)
-- [`skew_mul`](41-skew_mul.md#frag-39f3a5be)
 - [`rankInner_labelChar_mul_constOne`](../LabelCharacters.lean/09-rankInner_labelChar_mul_constOne.md#frag-eb94d8a0) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`rankInner_labelChar`](../LabelCharacters.lean/10-rankInner_labelChar.md#frag-c67eaa35) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`descendsTo_induceClassFn_greenCuspidal_mulMoebius`](../../Shintani/CosetDescent.lean/24-descendsTo_induceClassFn_greenCuspidal_mulMoebius.md#frag-1c188956) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`descendsTo_induceClassFn_of_rankInner_eq`](../../Shintani/CosetDescent.lean/25-descendsTo_induceClassFn_of_rankInner_eq.md#frag-d45696ac) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`exists_torus_induced_descendsTo`](../../Shintani/CosetDescent.lean/26-exists_torus_induced_descendsTo.md#frag-3358f525) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`DescendsTo.card_mul_classInner`](../../Shintani/LiftingGreenCharacters.lean/18-DescendsTo.card_mul_classInner.md#frag-fd60617e) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
-- [`lift_labelChar_of_not_isRoot_one`](../../Shintani/LiftingGreenCharacters.lean/19-lift_labelChar_of_not_isRoot_one.md#frag-6a78e718) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`classInner_evalGL_prod`](44-classInner_evalGL_prod.md#frag-446b8249)
 - [`skew_greenTau_labelChar_eq_zero`](../LabelCharacters.lean/08-skew_greenTau_labelChar_eq_zero.md#frag-6f2606b2) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`skew_detChar_labelChar_eq_zero`](../LabelCharacters.lean/14-skew_detChar_labelChar_eq_zero.md#frag-dfa06dbe) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
@@ -106,7 +108,6 @@ content_hash: 9a2c72dc9f52
 - [`greenCuspidal_eq_zero_of_dim_lt_one`](../CuspidalFunctions.lean/09-greenCuspidal_eq_zero_of_dim_lt_one.md#frag-5b49e5d4) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
 - [`evalGL_labelChar_mul_det`](../LabelCharacters.lean/23-evalGL_labelChar_mul_det.md#frag-b23176d0) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`greenTau`](../TauFunctions.lean/06-greenTau.md#frag-28e517fb) · `src/Lib/LocalGL/Green/TauFunctions.lean`
-- [`mulMoebius_greenCuspidal_one_mul`](../TauFunctions.lean/31-mulMoebius_greenCuspidal_one_mul.md#frag-dd20eb36) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`shintani_lift_labelChar`](../../Shintani/LiftingGreenCharacters.lean/20-shintani_lift_labelChar.md#frag-f7f78bc5) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 <!-- /frag:links -->
 
@@ -229,7 +230,7 @@ TODO(agent): one line saying what this block is.
 vanishes whenever both a and b have nonzero dimension. -/
 def IsCuspidal : Prop := ∀ a b : SimClass k, a.dim ≠ 0 → b.dim ≠ 0 → F.blockAverage a b = 0
 ```
-<sub>`frag:67433c21` · L590–592 · uses [`SimClass`](02-SimClass-and-2-more.md#frag-e4ad9800), [`SimClass.dim`](04-StableSubspace-and-3-more.md#frag-8c83ee64), [`blockAverage`](#frag-6b99b793)</sub>
+<sub>`frag:67433c21` · L590–592 · uses [`SimClass`](02-SimClass-and-2-more.md#frag-e4ad9800), [`SimClass.dim`](04-StableSubspace-and-3-more.md#frag-8c83ee64), [`blockAverage`](#frag-6b99b793), [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -253,7 +254,7 @@ conjugate of F times H. -/
 def rankInner : ℂ :=
   finMean fun g : (End k (Fin n → k))ˣ ↦ conj (F (simClassOf g.1)) * H (simClassOf g.1)
 ```
-<sub>`frag:ee12d5ec` · L595–598 · uses [`finMean`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-a5112aef), [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc)</sub>
+<sub>`frag:ee12d5ec` · L595–598 · uses [`finMean`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-a5112aef), [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31), [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -327,7 +328,7 @@ def greenCuspidal : Hall k := (brauerLift k η).mulMoebius * constOne
 
 end CoproductDefs
 ```
-<sub>`frag:63f4668d` · L614–618 · uses [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31), [`brauerLift`](#frag-74df8700), [`Hall.constOne`](06-SimClass.charpoly-and-5-more.md#frag-50f2590b)</sub>
+<sub>`frag:63f4668d` · L614–618 · uses [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31), [`brauerLift`](#frag-74df8700), [`Hall.constOne`](06-SimClass.charpoly-and-5-more.md#frag-50f2590b), [`mulMoebius`](#frag-7d6b01c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

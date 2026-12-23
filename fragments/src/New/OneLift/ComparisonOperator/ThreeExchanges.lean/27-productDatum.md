@@ -37,9 +37,13 @@ content_hash: cf5896f05b93
 
 **Depends on:**
 - [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`untwistedModulus`](../ExchangeData.lean/05-carrierCoeff-and-1-more.md#frag-2891c94c) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543) · `src/New/UpperBound/Objects/Rows.lean`
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`columnDatum`](../OneExchange.lean/04-columnDatum.md#frag-dfd91b48) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
 - [`twistedChiMod`](19-twistedChiMod.md#frag-0b95f2d9)
 - [`forgetTwist`](../LineCoordinates.lean/15-stackedDetProdCoords-and-1-more.md#frag-9176810a) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
@@ -74,7 +78,7 @@ def productDatum {a : Type} [Fintype a]
     if FixesColsOff (r := D.RowIndex) (.trans .inl .inl) x.toCols₂ then
       invariantTraceChar ϑ j Λ x.toCols₁ else 0
 ```
-<sub>`frag:1afdea23` · L842–853 · uses [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`untwistedModulus`](../ExchangeData.lean/05-carrierCoeff-and-1-more.md#frag-2891c94c), [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`columnDatum`](../OneExchange.lean/04-columnDatum.md#frag-dfd91b48), [`twistedChiMod`](19-twistedChiMod.md#frag-0b95f2d9), [`forgetTwist`](../LineCoordinates.lean/15-stackedDetProdCoords-and-1-more.md#frag-9176810a), [`FixesColsOff`](../OneExchange.lean/02-FixesColsOff.md#frag-882533eb) +2 more</sub>
+<sub>`frag:1afdea23` · L842–853 · uses [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`untwistedModulus`](../ExchangeData.lean/05-carrierCoeff-and-1-more.md#frag-2891c94c), [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

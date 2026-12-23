@@ -39,6 +39,7 @@ content_hash: 668bce8d0abe
 **Depends on:**
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.supportedOn`, `Gf.trivialOn`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`asAlgebraHom_mapDomain`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/02-asAlgebraHom_mapDomain.md#frag-35c04be5) · `src/Lib/Adelic/TraceFormula/LevelAlgebra.lean`
 - [`commute_asAlgebraHom`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/03-commute_asAlgebraHom.md#frag-fff725fa) · `src/Lib/Adelic/TraceFormula/LevelAlgebra.lean`
 - [`Gf.commute_supportedOn_trivialOn`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-7c5db795) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -70,7 +71,7 @@ lemma commute_asAlgebraHom_mapDomain_trivialOn {W : Type} [AddCommGroup W] [Modu
   exact commute_asAlgebraHom
     (fun g : trivialOn n S ↦ (commute_supportedOn_trivialOn hk g.prop).map ρ) a
 ```
-<sub>`frag:2840e25e` · L56–67 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`Gf.trivialOn`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`asAlgebraHom_mapDomain`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/02-asAlgebraHom_mapDomain.md#frag-35c04be5), [`commute_asAlgebraHom`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/03-commute_asAlgebraHom.md#frag-fff725fa), [`Gf.commute_supportedOn_trivialOn`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-7c5db795)</sub>
+<sub>`frag:2840e25e` · L56–67 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.trivialOn`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`asAlgebraHom_mapDomain`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/02-asAlgebraHom_mapDomain.md#frag-35c04be5), [`commute_asAlgebraHom`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/03-commute_asAlgebraHom.md#frag-fff725fa), [`Gf.commute_supportedOn_trivialOn`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-7c5db795)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

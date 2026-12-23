@@ -37,6 +37,7 @@ content_hash: 52055635408c
 
 **Depends on:**
 - [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`finiteImage`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`quadInt`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95) · `src/Lib/CM/Sigma/Basic.lean`
@@ -74,7 +75,7 @@ lemma sum_mul_conj_mem_quadInt {x y : P.E s} (hx : finiteImage id x ∈ Ô (P.E 
     (hy : finiteImage id y ∈ Ô (P.E s)) :
     ∑ τ : InfinitePlace (P.E s), Φ τ x * conj (Φ τ y) ∈ quadInt P.d := by
 ```
-<sub>`frag:a7fcb061` · L238–244 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`finiteImage`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`quadInt`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95)</sub>
+<sub>`frag:a7fcb061` · L238–244 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`finiteImage`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`quadInt`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +114,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨c, hc⟩ := exists_coe_eq_trace_of_isIntegral h_int
   exact ⟨c, show ((c : P.K) : ℂ) = _ by simp [hc, coe_trace_eq_sum]⟩
 ```
-<sub>`frag:3809fee4` · L246–264 · uses [`α`](../../Field/WeilData.lean/13-fragment.md#frag-ada03329), [`relDifferentGen`](../../Field/PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4), [`v_alpha_mul_star_mul_relDifferentGen`](../../Field/WeilData.lean/19-v_alpha_mul_star_mul_relDifferentGen.md#frag-e57186be), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finiteImage`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0) +6 more</sub>
+<sub>`frag:3809fee4` · L246–264 · uses [`α`](../../Field/WeilData.lean/13-fragment.md#frag-ada03329), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`relDifferentGen`](../../Field/PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4), [`v_alpha_mul_star_mul_relDifferentGen`](../../Field/WeilData.lean/19-v_alpha_mul_star_mul_relDifferentGen.md#frag-e57186be), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

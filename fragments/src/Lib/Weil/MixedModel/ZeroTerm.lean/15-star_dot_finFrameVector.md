@@ -38,13 +38,17 @@ content_hash: ea9cf322bfbe
 
 **Depends on:**
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`finFrameVector`](11-finFrameVector-and-1-more.md#frag-e76b5816)
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`star_mulVec_dotProduct`](../../../Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d) · `src/Lib/Base.lean`
 - [`adjoint_mulVec_finFrameVector`](13-adjoint_mulVec_finFrameVector.md#frag-7b59d832)
 
 **Used by:**
 - [`IsAdapted.exists_omega_vacElem_of_isMixedLaw`](20-IsAdapted.exists_omega_vacElem_of_isMixedLaw.md#frag-73f28e9e)
+- [`zeroTermFin_finHeisenbergOp_finFrameVector`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/08-zeroTermFin_finHeisenbergOp_finFrameVector.md#frag-4a883dd5) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 <!-- /frag:links -->
 
 <a id="frag-ab6ebede"></a>
@@ -65,7 +69,7 @@ lemma star_dot_finFrameVector (a' : p → 𝔸f E) (w' : n₀ → 𝔸f E) (b' :
   rw [finFrameVector, star_mulVec_dotProduct, adjoint_mulVec_finFrameVector]
   simp [dotProduct]
 ```
-<sub>`frag:ab6ebede` · L399–406 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finFrameVector`](11-finFrameVector-and-1-more.md#frag-e76b5816), [`star_mulVec_dotProduct`](../../../Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d), [`adjoint_mulVec_finFrameVector`](13-adjoint_mulVec_finFrameVector.md#frag-7b59d832)</sub>
+<sub>`frag:ab6ebede` · L399–406 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finFrameVector`](11-finFrameVector-and-1-more.md#frag-e76b5816), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`star_mulVec_dotProduct`](../../../Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

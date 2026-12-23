@@ -40,8 +40,9 @@ content_hash: 020a4ea2dd69
 
 **Depends on:**
 - [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsLocalGalois`](../GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`fixedFieldOf`, `IsUniformiser`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`isLocalGalois_and_residueCard_eq_and_isUniformiser`](24-isLocalGalois_and_residueCard_eq_and_isUniformiser.md#frag-15e14453)
 - [`residueCard`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-6e90084f) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
@@ -77,7 +78,7 @@ lemma isLocalGalois_decompGroup (h : IsPlaceOver A v) :
     IsLocalGalois (decompGroup Γ A) (fixedFieldOf (decompGroup Γ A)) A := by
   exact (h.isLocalGalois_and_residueCard_eq_and_isUniformiser Γ).left
 ```
-<sub>`frag:37966a40` · L623–628 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`IsLocalGalois`](../GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542), [`decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`isLocalGalois_and_residueCard_eq_and_isUniformiser`](24-isLocalGalois_and_residueCard_eq_and_isUniformiser.md#frag-15e14453)</sub>
+<sub>`frag:37966a40` · L623–628 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsLocalGalois`](../GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542), [`decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`isLocalGalois_and_residueCard_eq_and_isUniformiser`](24-isLocalGalois_and_residueCard_eq_and_isUniformiser.md#frag-15e14453)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +104,7 @@ lemma residueCard_fixedFieldOf_decompGroup (h : IsPlaceOver A v) :
   obtain ⟨-, h_card, -⟩ := h.isLocalGalois_and_residueCard_eq_and_isUniformiser Γ
   exact h_card
 ```
-<sub>`frag:1d0471b1` · L631–636 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`residueCard`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-6e90084f), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`isLocalGalois_and_residueCard_eq_and_isUniformiser`](24-isLocalGalois_and_residueCard_eq_and_isUniformiser.md#frag-15e14453)</sub>
+<sub>`frag:1d0471b1` · L631–636 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`residueCard`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-6e90084f), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`isLocalGalois_and_residueCard_eq_and_isUniformiser`](24-isLocalGalois_and_residueCard_eq_and_isUniformiser.md#frag-15e14453)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -130,7 +131,7 @@ lemma isUniformiser_map_fixedFieldOf_decompGroup (h : IsPlaceOver A v) {π : Kˣ
   obtain ⟨-, -, h_unif⟩ := h.isLocalGalois_and_residueCard_eq_and_isUniformiser Γ
   exact h_unif hπ
 ```
-<sub>`frag:d447010a` · L639–645 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`IsUniformiser`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-77527e4c), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`isLocalGalois_and_residueCard_eq_and_isUniformiser`](24-isLocalGalois_and_residueCard_eq_and_isUniformiser.md#frag-15e14453)</sub>
+<sub>`frag:d447010a` · L639–645 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsUniformiser`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-77527e4c), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`isLocalGalois_and_residueCard_eq_and_isUniformiser`](24-isLocalGalois_and_residueCard_eq_and_isUniformiser.md#frag-15e14453)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

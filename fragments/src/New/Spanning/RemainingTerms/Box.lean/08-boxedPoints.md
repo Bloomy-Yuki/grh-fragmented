@@ -36,6 +36,8 @@ content_hash: 84cc00e84460
 **Source:** [`src/New/Spanning/RemainingTerms/Box.lean` L209–215](../../../../../../src/New/Spanning/RemainingTerms/Box.lean#L209-L215) · **File overview:** [Box.lean](README.md)
 
 **Depends on:**
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`reducedPoints`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-e9a7750f) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`IsResidueDomain`](../../Unfolding/Setup.lean/14-IsResidueDomain.md#frag-61caf3cc) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -78,7 +80,7 @@ def boxedPoints : Set (InfinitePlace E → 𝔰.G₁) :=
   {y ∈ S.reducedPoints (Classical.epsilon S.IsResidueDomain) |
     ∀ v : InfinitePlace E, InCut (y v) S.b}
 ```
-<sub>`frag:794c8159` · L209–215 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`reducedPoints`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-e9a7750f), [`IsResidueDomain`](../../Unfolding/Setup.lean/14-IsResidueDomain.md#frag-61caf3cc), [`InCut`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-60ce504a)</sub>
+<sub>`frag:794c8159` · L209–215 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`reducedPoints`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-e9a7750f), [`IsResidueDomain`](../../Unfolding/Setup.lean/14-IsResidueDomain.md#frag-61caf3cc), [`InCut`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-60ce504a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

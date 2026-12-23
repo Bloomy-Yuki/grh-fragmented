@@ -38,14 +38,16 @@ content_hash: f8e0e015ac2a
 
 **Depends on:**
 - [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IntegralPlace.IsLargeLatticeData`](../StandardLevel.lean/08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
 - [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`_root_.New.Floors.PlaceData.idealShell`](02-_root_.New.Floors.PlaceData.idealShell.md#frag-e0bfd8f0)
 - [`Gauge.positionsOfSize`](../Correlations.lean/08-Gauge.positionsOfSize.md#frag-a700db50) · `src/New/Spanning/Frames/Correlations.lean`
 - [`exists_generator_of_mem_idealShell`](04-exists_generator_of_mem_idealShell.md#frag-b321b5d1)
 - [`gauge`](../StandardLevel.lean/27-gauge.md#frag-ab3f11ea) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`isShell_dyadicShell`](09-isShell_dyadicShell.md#frag-ce4d5c03)
@@ -68,7 +70,7 @@ theorem exists_gauge_idealShell_subset {F : PlaceData ι T (m + 1)} [h : IsLarge
     (Γ : Gauge F) {J : Ideal P.integers} (hJ : J.cardQuot ≠ 0) :
     ∃ Γ' : Gauge F, F.idealShell J ⊆ Γ'.positionsOfSize ∧ Γ'.loss ≤ Γ.loss * J.cardQuot ^ 2 := by
 ```
-<sub>`frag:fa470760` · L167–173 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`IntegralPlace.IsLargeLatticeData`](../StandardLevel.lean/08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7), [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`_root_.New.Floors.PlaceData.idealShell`](02-_root_.New.Floors.PlaceData.idealShell.md#frag-e0bfd8f0), [`Gauge.positionsOfSize`](../Correlations.lean/08-Gauge.positionsOfSize.md#frag-a700db50)</sub>
+<sub>`frag:fa470760` · L167–173 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IntegralPlace.IsLargeLatticeData`](../StandardLevel.lean/08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7), [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`_root_.New.Floors.PlaceData.idealShell`](02-_root_.New.Floors.PlaceData.idealShell.md#frag-e0bfd8f0) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +109,7 @@ TODO(agent): one line saying what this block is.
   · grw [h_card, ← Γ.two_le_loss]
     simp [div_eq_mul_inv, sq, ENNReal.mul_inv]
 ```
-<sub>`frag:2bfb17f2` · L175–193 · uses [`_root_.New.Floors.PlaceData.idealShell`](02-_root_.New.Floors.PlaceData.idealShell.md#frag-e0bfd8f0), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`exists_generator_of_mem_idealShell`](04-exists_generator_of_mem_idealShell.md#frag-b321b5d1), [`gauge`](../StandardLevel.lean/27-gauge.md#frag-ab3f11ea), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
+<sub>`frag:2bfb17f2` · L175–193 · uses [`_root_.New.Floors.PlaceData.idealShell`](02-_root_.New.Floors.PlaceData.idealShell.md#frag-e0bfd8f0), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`exists_generator_of_mem_idealShell`](04-exists_generator_of_mem_idealShell.md#frag-b321b5d1), [`gauge`](../StandardLevel.lean/27-gauge.md#frag-ab3f11ea), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,11 +40,12 @@ content_hash: eaaf1ffc307d
 - [`IsAbelianScheme`](../Basic.lean/04-IsAbelianScheme.md#frag-0f66705a) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`PointFn`, `LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701) · `src/Lib/General/Geometry/LineBundles.lean`
-- [`pull`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`pull`, `IsFrame`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`New.HasConstFunctions`](../Basic.lean/25-New.HasConstFunctions.md#frag-2dd532d3) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`New.Variety.hasConstFunctions_of_isPullback`](../Basic.lean/26-New.Variety.hasConstFunctions_of_isPullback.md#frag-111129ca) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`PointFn.ofSection`](../../../General/Geometry/LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`New.Variety.lift_left_comp_whiskerRight_left`](12-New.Variety.lift_left_comp_whiskerRight_left.md#frag-cd890178)
+- [`IsFrame.exists_eq_mul`](../../../General/Geometry/LineBundles.lean/39-IsFrame.exists_eq_mul.md#frag-c25f70da) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
 - [`New.Variety.eq_pull_zero_section`](15-New.Variety.eq_pull_zero_section.md#frag-f85fcc18)
@@ -74,7 +75,7 @@ lemma New.Variety.exists_apply_lift_eq_mul_of_isFrame (hp : IsPullback p A'.hom 
     ∃ r : R, ∀ (j : ι) (a : Over.mk s ⟶ A'), LandsIn (lift (y ≫ f) a).left (L.opens j) →
       u j R (lift x a).left = r * u j R (lift y a).left := by
 ```
-<sub>`frag:17ece758` · L300–313 · uses [`IsAbelianScheme`](../Basic.lean/04-IsAbelianScheme.md#frag-0f66705a), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`PointFn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`pull`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca)</sub>
+<sub>`frag:17ece758` · L300–313 · uses [`IsAbelianScheme`](../Basic.lean/04-IsAbelianScheme.md#frag-0f66705a), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`PointFn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`pull`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`IsFrame`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-9d63ea3f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +119,7 @@ TODO(agent): one line saying what this block is.
   rw [h_point x, h_point y] at h_value
   rw [h_value, const r R _ _ ((h_over a).trans (h_over 0).symm)]
 ```
-<sub>`frag:6d299472` · L315–338 · uses [`pull`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`New.HasConstFunctions`](../Basic.lean/25-New.HasConstFunctions.md#frag-2dd532d3), [`New.Variety.hasConstFunctions_of_isPullback`](../Basic.lean/26-New.Variety.hasConstFunctions_of_isPullback.md#frag-111129ca), [`PointFn.ofSection`](../../../General/Geometry/LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458), [`New.Variety.lift_left_comp_whiskerRight_left`](12-New.Variety.lift_left_comp_whiskerRight_left.md#frag-cd890178)</sub>
+<sub>`frag:6d299472` · L315–338 · uses [`pull`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`New.HasConstFunctions`](../Basic.lean/25-New.HasConstFunctions.md#frag-2dd532d3), [`New.Variety.hasConstFunctions_of_isPullback`](../Basic.lean/26-New.Variety.hasConstFunctions_of_isPullback.md#frag-111129ca), [`PointFn.ofSection`](../../../General/Geometry/LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458), [`New.Variety.lift_left_comp_whiskerRight_left`](12-New.Variety.lift_left_comp_whiskerRight_left.md#frag-cd890178), [`IsFrame`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-9d63ea3f), [`IsFrame.exists_eq_mul`](../../../General/Geometry/LineBundles.lean/39-IsFrame.exists_eq_mul.md#frag-c25f70da)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

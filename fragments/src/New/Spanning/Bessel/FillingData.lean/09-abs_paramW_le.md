@@ -37,6 +37,8 @@ content_hash: 28a217af1dac
 
 **Depends on:**
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -61,7 +63,7 @@ series on G₁, have absolute value at most `3 a`, where `a = D.a` is a size par
 lemma abs_paramW_le (v : D.Φ) (i : D.RowIndex) : |D.paramW v i| ≤ ↑(3 * D.a) :=
   (D.abs_gridParam_le (z := false) v bot_le bot_le i).trans (mod_cast D.nat_le_of_hasLogBound)
 ```
-<sub>`frag:b9313b8e` · L233–236 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`abs_gridParam_le`](../../../UpperBound/Objects/Parameters.lean/23-abs_gridParam_le.md#frag-c25e4133), [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c)</sub>
+<sub>`frag:b9313b8e` · L233–236 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`abs_gridParam_le`](../../../UpperBound/Objects/Parameters.lean/23-abs_gridParam_le.md#frag-c25e4133), [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

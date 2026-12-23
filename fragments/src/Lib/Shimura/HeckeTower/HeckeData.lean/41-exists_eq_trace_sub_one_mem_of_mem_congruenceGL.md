@@ -38,6 +38,7 @@ content_hash: a35122686c60
 
 **Depends on:**
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`CMBase`](../../Uniformisation/AdelicFrames.lean/02-CMBase.md#frag-92afa7d9) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`congruenceGL`](../../../General/Groups/CongruenceSubgroups.lean/17-congruenceGL.md#frag-b2f99b50) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -66,7 +67,7 @@ private lemma exists_eq_trace_sub_one_mem_of_mem_congruenceGL {I : Ideal (𝓞 E
     (hJI : under (𝓞 E) J ≤ I) :
     ∃ t : 𝓞 E, (t : E) = (y.val - 1).trace ∧ t ∈ I := by
 ```
-<sub>`frag:920bbb1a` · L835–843 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9), [`congruenceGL`](../../../General/Groups/CongruenceSubgroups.lean/17-congruenceGL.md#frag-b2f99b50)</sub>
+<sub>`frag:920bbb1a` · L835–843 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`CMBase`](../../Uniformisation/AdelicFrames.lean/02-CMBase.md#frag-92afa7d9), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9), [`congruenceGL`](../../../General/Groups/CongruenceSubgroups.lean/17-congruenceGL.md#frag-b2f99b50)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

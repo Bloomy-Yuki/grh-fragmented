@@ -39,10 +39,13 @@ content_hash: 03719a0e2e1b
 **Depends on:**
 - [`PadicPlace`](../../../General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`IsTorsion`, `torsionValue`](05-IsTorsion-and-1-more.md#frag-77d875d3)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`twistedTranslate`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604) · `src/Lib/CM/Sigma/Basic.lean`
 - [`isAppellHumbert_multiplier`](../../Sigma/ThetaSections.lean/02-isAppellHumbert_multiplier.md#frag-335466b0) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`torsionValue_twistedTranslate`](12-torsionValue_twistedTranslate.md#frag-7ac827c8)
 - [`pi_mul_I_mul_riemannForm_eq`](11-pi_mul_I_mul_riemannForm_eq.md#frag-8502abf9)
+- [`RealComplexForm.riemannForm`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`IsAppellHumbert.exp_riemannForm_pow_eq_one`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/24-IsAppellHumbert.exp_riemannForm_pow_eq_one.md#frag-51b55bb1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
 - [`HasIntegralValues.translate`](16-HasIntegralValues.translate.md#frag-c7e52df7)
@@ -66,7 +69,7 @@ lemma norm_torsionValue_twistedTranslate (n : ℕ) (G : ℂ → ℂ) {u v : ℂ}
     (hv : C.IsTorsion v) :
     ‖ιₚ (C.torsionValue n (C.twistedTranslate n v G) u)‖ = ‖ιₚ (C.torsionValue n G (u + v))‖ := by
 ```
-<sub>`frag:836031bd` · L208–214 · uses [`PadicPlace`](../../../General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`IsTorsion`](05-IsTorsion-and-1-more.md#frag-77d875d3), [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c), [`twistedTranslate`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604)</sub>
+<sub>`frag:836031bd` · L208–214 · uses [`PadicPlace`](../../../General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`IsTorsion`](05-IsTorsion-and-1-more.md#frag-77d875d3), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c), [`twistedTranslate`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +99,7 @@ TODO(agent): one line saying what this block is.
   rw [torsionValue_twistedTranslate, ← pi_mul_I_mul_riemannForm_eq, map_mul, norm_mul, h_norm,
     one_mul]
 ```
-<sub>`frag:01020db9` · L216–225 · uses [`isAppellHumbert_multiplier`](../../Sigma/ThetaSections.lean/02-isAppellHumbert_multiplier.md#frag-335466b0), [`torsionValue_twistedTranslate`](12-torsionValue_twistedTranslate.md#frag-7ac827c8), [`pi_mul_I_mul_riemannForm_eq`](11-pi_mul_I_mul_riemannForm_eq.md#frag-8502abf9)</sub>
+<sub>`frag:01020db9` · L216–225 · uses [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`isAppellHumbert_multiplier`](../../Sigma/ThetaSections.lean/02-isAppellHumbert_multiplier.md#frag-335466b0), [`torsionValue_twistedTranslate`](12-torsionValue_twistedTranslate.md#frag-7ac827c8), [`pi_mul_I_mul_riemannForm_eq`](11-pi_mul_I_mul_riemannForm_eq.md#frag-8502abf9), [`RealComplexForm.riemannForm`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21), [`IsAppellHumbert.exp_riemannForm_pow_eq_one`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/24-IsAppellHumbert.exp_riemannForm_pow_eq_one.md#frag-51b55bb1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

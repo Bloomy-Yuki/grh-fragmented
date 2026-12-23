@@ -41,7 +41,10 @@ content_hash: 86665f866ec5
 **Depends on:**
 - [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`IntegralPlace.IsLargeLatticeData`](08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7)
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IntegralPlace.congruentPairs`](05-PlaceData.congruenceSubgroup-and-1-more.md#frag-86762df3)
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`modulus_le_one`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/09-modulus_le_volume-and-1-more.md#frag-c52ab941) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 
@@ -77,7 +80,7 @@ theorem closePairs_eq : F.closePairs = P.congruentPairs 𝔰 F.levelUnit := by
   obtain ⟨-, -, -, h_close, -⟩ := h.volume_le_and_boxSet_closePairs_positions_eq
   exact h_close
 ```
-<sub>`frag:2fdb3c26` · L509–519 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`IntegralPlace.IsLargeLatticeData`](08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7), [`IntegralPlace.congruentPairs`](05-PlaceData.congruenceSubgroup-and-1-more.md#frag-86762df3)</sub>
+<sub>`frag:2fdb3c26` · L509–519 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`IntegralPlace.IsLargeLatticeData`](08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IntegralPlace.congruentPairs`](05-PlaceData.congruenceSubgroup-and-1-more.md#frag-86762df3), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +103,7 @@ TODO(agent): one line saying what this block is.
 lemma two_le_two_div_modulus {α : Aˣ} (hα : α.val ∈ integers) : 2 ≤ 2 / P.modulus α := by
   grw [modulus_le_one α hα, div_one]
 ```
-<sub>`frag:4d52435f` · L522–524 · uses [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`modulus_le_one`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/09-modulus_le_volume-and-1-more.md#frag-c52ab941)</sub>
+<sub>`frag:4d52435f` · L522–524 · uses [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`modulus_le_one`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/09-modulus_le_volume-and-1-more.md#frag-c52ab941)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +127,7 @@ lemma inv_modulus_pow_le (α : Aˣ) (j : ℕ) : (P.modulus (α ^ j).val)⁻¹ �
   grw [← one_le_two]
   simp [ENNReal.inv_pow]
 ```
-<sub>`frag:44fe4e7c` · L527–530</sub>
+<sub>`frag:44fe4e7c` · L527–530 · uses [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

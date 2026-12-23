@@ -41,6 +41,7 @@ content_hash: 6e4ef3e87c50
 - [`IsCohomEquiv`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`isCohomEquiv_iff_subsingleton`](../../../General/Algebra/LongExactSequences.lean/24-isCohomEquiv_iff_subsingleton.md#frag-5cddf0b9) · `src/Lib/General/Algebra/LongExactSequences.lean`
 - [`IsCohomEquiv.of_isIso`](../../Etale/Basic.lean/37-mapExactFunctor_restrictAlong_id-and-3-more.md#frag-ce7dc077) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`IsCohomEquiv.comp_iff`](../../Etale/Basic.lean/39-IsCohomEquiv.comp_iff-and-1-more.md#frag-daadb43d) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
 - [`exists_isTodaCancellation`](16-exists_isTodaCancellation.md#frag-cb094efe)
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
   rw [← Φ.map_comp, pushout.inl_desc]
   exact h_eqv i h_acyclic
 ```
-<sub>`frag:a16ed213` · L501–515 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`IsCohomEquiv`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`isCohomEquiv_iff_subsingleton`](../../../General/Algebra/LongExactSequences.lean/24-isCohomEquiv_iff_subsingleton.md#frag-5cddf0b9), [`IsCohomEquiv.of_isIso`](../../Etale/Basic.lean/37-mapExactFunctor_restrictAlong_id-and-3-more.md#frag-ce7dc077)</sub>
+<sub>`frag:a16ed213` · L501–515 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`IsCohomEquiv`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`isCohomEquiv_iff_subsingleton`](../../../General/Algebra/LongExactSequences.lean/24-isCohomEquiv_iff_subsingleton.md#frag-5cddf0b9), [`IsCohomEquiv.of_isIso`](../../Etale/Basic.lean/37-mapExactFunctor_restrictAlong_id-and-3-more.md#frag-ce7dc077), [`IsCohomEquiv.comp_iff`](../../Etale/Basic.lean/39-IsCohomEquiv.comp_iff-and-1-more.md#frag-daadb43d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

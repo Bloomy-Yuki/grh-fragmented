@@ -39,6 +39,7 @@ content_hash: ab6938df1c98
 **Depends on:**
 - [`IsDisintegration`](../../../General/Measure/QuadricDisintegration.lean/13-IsDisintegration.md#frag-233cecf4) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`quadricIndex`](09-quadricIndex.md#frag-6b278f27)
+- [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 
 **Used by:**
 - [`IsDisintegration.lintegral_lintegral_comm`](12-IsDisintegration.lintegral_lintegral_comm.md#frag-64a15b2b)
@@ -68,7 +69,7 @@ lemma IsDisintegration.lintegral_quadricIndex {μ : Measure (κ → A)} {J : Mat
   simpa only [h_index] using
     hl.lintegral_eq (fun p : A × (κ → A) ↦ G (quadricIndex p.1, p.2)) (by fun_prop)
 ```
-<sub>`frag:812f93da` · L132–145 · uses [`IsDisintegration`](../../../General/Measure/QuadricDisintegration.lean/13-IsDisintegration.md#frag-233cecf4), [`quadricIndex`](09-quadricIndex.md#frag-6b278f27)</sub>
+<sub>`frag:812f93da` · L132–145 · uses [`IsDisintegration`](../../../General/Measure/QuadricDisintegration.lean/13-IsDisintegration.md#frag-233cecf4), [`quadricIndex`](09-quadricIndex.md#frag-6b278f27), [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

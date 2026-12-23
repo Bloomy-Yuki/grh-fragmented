@@ -38,6 +38,7 @@ content_hash: 68f17367874c
 
 **Depends on:**
 - [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc)
+- [`FinPlace`, `𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocInt`, `LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`singleAdele`](../../Adelic/Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`_root_.New.stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
@@ -68,7 +69,7 @@ lemma IsNeighbourVector.residue_eq_of_smul_mem (hx : IsNeighbourVector w x) {a a
   have h_ne : v (d : LocField w) ≠ 1 := fun h_one ↦ by simp +decide [h_one] at h_le
   simpa [hd, neg_add_eq_zero] using (residue_eq_zero_iff_v_ne_one d).2 h_ne
 ```
-<sub>`frag:8297bdda` · L356–365 · uses [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc), [`LocInt`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`singleAdele`](../../Adelic/Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab), [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`_root_.New.stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`mem_Ô`](../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4), [`residue_eq_zero_iff_v_ne_one`](08-v_add_mul_le-and-4-more.md#frag-041ebccd)</sub>
+<sub>`frag:8297bdda` · L356–365 · uses [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`LocInt`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`singleAdele`](../../Adelic/Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab), [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`_root_.New.stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`mem_Ô`](../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,8 +39,12 @@ content_hash: 1fe4d2377353
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsSmallTwist`](02-IsSmallTwist.md#frag-df387def)
+- [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
+- [`StickelbergerSystem`](../StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_mFoldTwist_hasDivisibleSelmerLengthLe`](../TwistingTheorem.lean/12-exists_mFoldTwist_hasDivisibleSelmerLengthLe.md#frag-2b94ecbc) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-881f6afb"></a>
@@ -62,7 +66,7 @@ lemma IsSmallTwist.mono {ε ε' : ℝ≥0} {Q : Finset (FinPlace E)} {ψ : Gal(�
     sum_le_of_isTameGenerator A hA γ hγ :=
       (hψ.sum_le_of_isTameGenerator A hA γ hγ).trans (by gcongr) }
 ```
-<sub>`frag:881f6afb` · L82–90 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsSmallTwist`](02-IsSmallTwist.md#frag-df387def)</sub>
+<sub>`frag:881f6afb` · L82–90 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsSmallTwist`](02-IsSmallTwist.md#frag-df387def), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`StickelbergerSystem`](../StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

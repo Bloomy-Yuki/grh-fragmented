@@ -38,11 +38,13 @@ content_hash: ffd305fec4ea
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d) · `src/New/Spanning/Frames/Correlations.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`weightedSquare`, `weightedSquareIntegral`, `weightedSquareSum`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-eb966b61) · `src/New/Spanning/Frames/Correlations.lean`
 - [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357) · `src/New/Spanning/Frames/Levels.lean`
-- [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`weightedSquareIntegral_eq_add_succ`](09-weightedSquareIntegral_eq_add_succ.md#frag-bf7a7bd3)
 
 **Used by:**
@@ -69,7 +71,7 @@ theorem lintegral_weightedSquareIntegral_le_of_lintegral_le {k : T.G → T.G →
       ∫⁻ x : T.G, ∫⁻ g : T.G, F.weightedSquare l k x g ∂descConv F.floorMeasure 0 (l + 1) ∂μ ≤ c) :
     ∫⁻ x : T.G, F.weightedSquareIntegral j k x ∂μ ≤ 𝔰.n * c := by
 ```
-<sub>`frag:7b064d06` · L354–363 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d), [`weightedSquare`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-eb966b61), [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999), [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357), [`weightedSquareIntegral`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-5537ad14), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
+<sub>`frag:7b064d06` · L354–363 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`weightedSquare`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-eb966b61), [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999), [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +106,7 @@ TODO(agent): one line saying what this block is.
         _ ≤ 𝔰.n * c := ih (by lia)
   exact le_add_self.trans (h_partial j le_rfl hj.step)
 ```
-<sub>`frag:fc7a88d5` · L365–379 · uses [`weightedSquareIntegral`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-5537ad14), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`weightedSquareSum`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-961f3ef6), [`weightedSquareIntegral_eq_add_succ`](09-weightedSquareIntegral_eq_add_succ.md#frag-bf7a7bd3)</sub>
+<sub>`frag:fc7a88d5` · L365–379 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`weightedSquareIntegral`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-5537ad14), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`weightedSquareSum`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-961f3ef6), [`weightedSquareIntegral_eq_add_succ`](09-weightedSquareIntegral_eq_add_succ.md#frag-bf7a7bd3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

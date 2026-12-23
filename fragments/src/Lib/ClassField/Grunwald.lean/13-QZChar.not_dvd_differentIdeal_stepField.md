@@ -39,7 +39,8 @@ content_hash: d997ab3bfe78
 **Depends on:**
 - [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`QZChar.stepField`](09-QZChar.stepField.md#frag-02e94216)
-- [`ClosurePlace`, `Ω`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`QZChar`](../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`Ω`, `ClosurePlace`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsPlaceOver`](../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`FinPlace.below`](../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`inertiaGroup`](../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
@@ -47,6 +48,7 @@ content_hash: d997ab3bfe78
 - [`QZChar.symmetrise`](06-QZChar.symmetrise-and-1-more.md#frag-7c0d0ada)
 - [`placeOver`](../GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`FinPlace.isPlaceOver_placeOver`](../Places/ValuationSubrings.lean/11-FinPlace.isPlaceOver_placeOver.md#frag-a058cfc1) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
+- [`ramification_in_tower`](../Places/DecompositionCompletion.lean/34-ramification_in_tower.md#frag-6e679e04) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 
 **Used by:**
 - [`range_intTrace_stepField_eq_top`](14-range_intTrace_stepField_eq_top.md#frag-1a044e0b)
@@ -70,7 +72,7 @@ lemma QZChar.not_dvd_differentIdeal_stepField {u : FinPlace (stepField χ)}
       IsPlaceOver A (u.below E) → inertiaGroup Gal(Ω/E) A ≤ ker (symmetrise χ)) :
     ¬u.asIdeal ∣ differentIdeal (𝓞 E) (𝓞 (stepField χ)) := by
 ```
-<sub>`frag:33a6d6d4` · L398–404 · uses [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`QZChar.stepField`](09-QZChar.stepField.md#frag-02e94216), [`ClosurePlace`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`FinPlace.below`](../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`inertiaGroup`](../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QZChar.ker`](../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0) +1 more</sub>
+<sub>`frag:33a6d6d4` · L398–404 · uses [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`QZChar.stepField`](09-QZChar.stepField.md#frag-02e94216), [`QZChar`](../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`Ω`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ClosurePlace`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`FinPlace.below`](../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`inertiaGroup`](../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ TODO(agent): one line saying what this block is.
   have h_one : u.asIdeal.ramificationIdx (𝓞 E) = 1 := h_unram_of_le (h_inertia h_below)
   exact not_dvd_differentIdeal_iff.mpr (ramificationIdx_eq_one_iff.mp h_one)
 ```
-<sub>`frag:843f5443` · L406–412 · uses [`IsPlaceOver`](../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`placeOver`](../GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289), [`FinPlace.below`](../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`FinPlace.isPlaceOver_placeOver`](../Places/ValuationSubrings.lean/11-FinPlace.isPlaceOver_placeOver.md#frag-a058cfc1), [`QZChar.ker`](../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0), [`QZChar.symmetrise`](06-QZChar.symmetrise-and-1-more.md#frag-7c0d0ada)</sub>
+<sub>`frag:843f5443` · L406–412 · uses [`IsPlaceOver`](../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`placeOver`](../GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289), [`FinPlace.below`](../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`FinPlace.isPlaceOver_placeOver`](../Places/ValuationSubrings.lean/11-FinPlace.isPlaceOver_placeOver.md#frag-a058cfc1), [`ramification_in_tower`](../Places/DecompositionCompletion.lean/34-ramification_in_tower.md#frag-6e679e04), [`QZChar.ker`](../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0), [`QZChar.symmetrise`](06-QZChar.symmetrise-and-1-more.md#frag-7c0d0ada), [`QZChar`](../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

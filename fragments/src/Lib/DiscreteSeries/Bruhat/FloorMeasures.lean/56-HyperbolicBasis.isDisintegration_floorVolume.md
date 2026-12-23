@@ -39,10 +39,12 @@ content_hash: bd5ad73069d8
 **Depends on:**
 - [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Shape.Form.splitGram`, `Floors.hyperbolicGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.BesselIndex`, `Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FloorGroups.floorVolume`](24-FloorGroups.floorVolume.md#frag-280ea19e)
 - [`IsDisintegration`](../../../General/Measure/QuadricDisintegration.lean/13-IsDisintegration.md#frag-233cecf4) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`HyperbolicBasis.floorQuadricMeasure`](55-HyperbolicBasis.floorQuadricMeasure.md#frag-57fadeda)
+- [`HyperbolicBasis`](25-HyperbolicBasis.md#frag-31ba82be)
 - [`HyperbolicBasis.floorBasis`](32-HyperbolicBasis.floorBasis.md#frag-46a38783)
 - [`planeSumGram`](../../../General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`FloorPairs`](31-FloorPairs-and-1-more.md#frag-39c8b824)
@@ -51,6 +53,7 @@ content_hash: bd5ad73069d8
 - [`isDisintegration_quadricMeasure`](../../../General/Measure/QuadricDisintegration.lean/32-isDisintegration_quadricMeasure.md#frag-f0604219) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 
 **Used by:**
+- [`map_orbitPoint_cellLaw_top`](../ComplexPlace.lean/16-map_orbitPoint_cellLaw_top.md#frag-5f2ed321) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 - [`HyperbolicBasis.measurePreserving_inclMatrix_flatChart`](../../../../New/Spanning/Frames/FiberMeasures.lean/16-HyperbolicBasis.measurePreserving_inclMatrix_flatChart.md#frag-91ec804a) · `src/New/Spanning/Frames/FiberMeasures.lean`
 - [`HyperbolicBasis.integral_floorQuadricMeasure_top`](../../../../New/Spanning/Frames/FiberMeasures.lean/19-HyperbolicBasis.integral_floorQuadricMeasure_top.md#frag-821ef285) · `src/New/Spanning/Frames/FiberMeasures.lean`
 <!-- /frag:links -->
@@ -72,7 +75,7 @@ lemma HyperbolicBasis.isDisintegration_floorVolume [H : IsHermitianUnit T.splitG
     {μ : Measure (𝔰.BesselIndex → A)} (hμ : μ = FloorGroups.floorVolume b) :
     IsDisintegration μ T.splitGram (F.floorQuadricMeasure b ·) := by
 ```
-<sub>`frag:e55cec80` · L1012–1018 · uses [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`FloorGroups.floorVolume`](24-FloorGroups.floorVolume.md#frag-280ea19e), [`IsDisintegration`](../../../General/Measure/QuadricDisintegration.lean/13-IsDisintegration.md#frag-233cecf4), [`HyperbolicBasis.floorQuadricMeasure`](55-HyperbolicBasis.floorQuadricMeasure.md#frag-57fadeda)</sub>
+<sub>`frag:e55cec80` · L1012–1018 · uses [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`FloorGroups.floorVolume`](24-FloorGroups.floorVolume.md#frag-280ea19e), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`IsDisintegration`](../../../General/Measure/QuadricDisintegration.lean/13-IsDisintegration.md#frag-233cecf4) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +109,7 @@ TODO(agent): one line saying what this block is.
     conjTranspose_fromRows_eq_fromCols_conjTranspose,
     conjTranspose_fromCols_eq_fromRows_conjTranspose])).map gram left_inv
 ```
-<sub>`frag:4633935b` · L1020–1033 · uses [`HyperbolicBasis.floorBasis`](32-HyperbolicBasis.floorBasis.md#frag-46a38783), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`planeSumGram`](../../../General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4), [`Floors.hyperbolicGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-ba0b4a82), [`FloorPairs`](31-FloorPairs-and-1-more.md#frag-39c8b824), [`HyperbolicBasis.gram_floorBasis`](34-HyperbolicBasis.gram_floorBasis.md#frag-44abbf5e), [`HyperbolicBasis.map_floorBasis_volume`](36-HyperbolicBasis.map_floorBasis_volume.md#frag-4400e801), [`isDisintegration_quadricMeasure`](../../../General/Measure/QuadricDisintegration.lean/32-isDisintegration_quadricMeasure.md#frag-f0604219)</sub>
+<sub>`frag:4633935b` · L1020–1033 · uses [`HyperbolicBasis.floorBasis`](32-HyperbolicBasis.floorBasis.md#frag-46a38783), [`HyperbolicBasis`](25-HyperbolicBasis.md#frag-31ba82be), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`planeSumGram`](../../../General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4), [`Floors.hyperbolicGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-ba0b4a82) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

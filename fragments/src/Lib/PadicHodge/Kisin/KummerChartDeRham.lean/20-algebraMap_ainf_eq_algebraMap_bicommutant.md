@@ -37,6 +37,8 @@ content_hash: 8383f71e3a2c
 **Source:** [`src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean` L376–381](../../../../../../src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean#L376-L381) · **File overview:** [KummerChartDeRham.lean](README.md)
 
 **Depends on:**
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
@@ -61,7 +63,7 @@ private lemma algebraMap_ainf_eq_algebraMap_bicommutant (s : k.S) :
       algebraMap k.bicommutant BdR ⟨Chart.ainfToBPlus s, k.ainfToBPlus_mem_bicommutant s⟩ :=
   rfl
 ```
-<sub>`frag:3e790152` · L376–381 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877)</sub>
+<sub>`frag:3e790152` · L376–381 · uses [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

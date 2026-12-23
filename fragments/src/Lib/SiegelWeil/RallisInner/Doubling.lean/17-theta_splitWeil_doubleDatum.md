@@ -40,6 +40,7 @@ content_hash: d15c0bcc1a84
 - [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`θ`](../../../Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -80,7 +81,7 @@ lemma theta_splitWeil_doubleDatum (a b : AutChar E) (f f' : 𝒮 (S.hom T)) (g g
       conj (θ (S.hom T) (pairWeil S T a b (g', x) f')) *
         θ (S.hom T) (pairWeil S T a b (g, x) f) := by
 ```
-<sub>`frag:78693709` · L385–395 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`θ`](../../../Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e), [`splitWeil`](../../Formula/LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-87677bbc) +2 more</sub>
+<sub>`frag:78693709` · L385–395 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`θ`](../../../Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +114,7 @@ TODO(agent): one line saying what this block is.
     simp [pairWeil, ← map_mul, rep_apply_apply, smul_smul, mul_comm (a.val x.det : ℂ)]
   rw [h_act, h_comp, h_comp, theta_doubleDatum]
 ```
-<sub>`frag:a07f600a` · L397–409 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`WeilData.upsilonU1`](../../../Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`splitWeil`](../../Formula/LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-87677bbc), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e), [`pairWeil`](../../../Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) +8 more</sub>
+<sub>`frag:a07f600a` · L397–409 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`WeilData.upsilonU1`](../../../Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`splitWeil`](../../Formula/LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-87677bbc), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e), [`pairWeil`](../../../Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

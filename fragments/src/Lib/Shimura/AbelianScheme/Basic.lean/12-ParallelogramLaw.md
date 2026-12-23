@@ -37,6 +37,7 @@ content_hash: 28aa28c27cb5
 
 **Depends on:**
 - [`atPoint`](11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-acd2b02e)
+- [`Pic`](../../../General/Geometry/LineBundles.lean/41-Pic.md#frag-1d6203b7) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
 - [`Pic.ParallelogramLaw.pairing_add_add_pairing_sub`](../Pairings.lean/03-Pic.ParallelogramLaw.pairing_add_add_pairing_sub.md#frag-bc10a5b4) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
@@ -69,7 +70,7 @@ end New
 
 end AbelianScheme
 ```
-<sub>`frag:bba27ab5` · L229–239 · uses [`atPoint`](11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-acd2b02e)</sub>
+<sub>`frag:bba27ab5` · L229–239 · uses [`atPoint`](11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-acd2b02e), [`Pic`](../../../General/Geometry/LineBundles.lean/41-Pic.md#frag-1d6203b7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 6c71a1d8b081
 
 **Depends on:**
 - [`𝒮`, `ω`, `ϱ`](12-S-and-9-more.md#frag-e09bc767)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratVectors`](21-ratVectors.md#frag-7be325d9)
 - [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -52,6 +53,7 @@ content_hash: 6c71a1d8b081
 - [`instance : ContinuousEval (𝒮 V) (n → 𝔸 E) ℂ`](47-instance-ContinuousEval-S-V-n-A-E-C.md#frag-90e99421)
 - [`_root_.New.CoordChange.exists_theta_omega_map`](../CanonicalTheta.lean/02-_root_.New.CoordChange.exists_theta_omega_map.md#frag-dcf571a9) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
 - [`theta_omega_eq_of_mapsTo_ratVectors`](../CanonicalTheta.lean/05-theta_omega_eq_of_mapsTo_ratVectors.md#frag-5262e52d) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
+- [`symm_homSource_zeroTerm_eq_integral`](../../DualPair/MixedModel.lean/11-symm_homSource_zeroTerm_eq_integral.md#frag-61c4b827) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`exists_theta_boxProd_eq_mul`](../../MixedModel/ThetaInvariance.lean/20-exists_theta_boxProd_eq_mul.md#frag-bcc9e941) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`exists_zeroTerm`](../../MixedModel/ZeroTerm.lean/03-exists_zeroTerm.md#frag-870fa522) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`mixedValue`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/06-mixedValue-and-1-more.md#frag-ed9c390e) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
@@ -83,6 +85,7 @@ content_hash: 6c71a1d8b081
 - [`tsum_lineTerm`](../../../SiegelWeil/Tower/LineTerms.lean/12-tsum_lineTerm.md#frag-176839f7) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`New.exists_lift_ofAlgForm_eq_smul`](../../CompactLift/DefiniteThetaLift.lean/05-New.exists_lift_ofAlgForm_eq_smul.md#frag-96d89f4a) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
 - [`integral_theta_mul_algFormCoeff_add`](../../CompactLift/DefiniteThetaLift.lean/06-integral_theta_mul_algFormCoeff_add.md#frag-a3b91b87) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
+- [`thetaKernel`](../../CompactLift/ThetaKernelDefs.lean/19-thetaKernel.md#frag-7199e005) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 - [`theta_rho`, `norm_apply_le`](50-theta_rho-and-1-more.md#frag-e0459b52)
 - [`hasSum_dataInner`](51-hasSum_dataInner.md#frag-8af38050)
 - [`theta_omega_rho_vacElem_eq_prod_lineTheta`](../CanonicalTheta.lean/06-theta_omega_rho_vacElem_eq_prod_lineTheta.md#frag-2c287c14) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
@@ -96,6 +99,7 @@ content_hash: 6c71a1d8b081
 - [`isAdelicHol_pairTheta`](../../DualPair/HolomorphicData.lean/05-isAdelicHol_pairTheta.md#frag-6807df76) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
 - [`pairTheta_decay_of_onto`](../../DualPair/KernelDecay.lean/13-pairTheta_decay_of_onto.md#frag-699189fe) · `src/Lib/Weil/DualPair/KernelDecay.lean`
 - [`pairTheta_decay_of_injective`](../../DualPair/KernelDecay.lean/14-pairTheta_decay_of_injective.md#frag-e0c941dd) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`modKernel_reindex`](../../DualPair/KernelLaws.lean/25-modKernel_reindex.md#frag-7b950482) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`hasSum_theta_homSlice`](../../DualPair/MixedModel.lean/10-homSlice_eq_slice-and-1-more.md#frag-49e870c1) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`thetaTerm`](../../DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-cc943f5b) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
 - [`thetaTerm_ratEmbed_mul`](../../DualPair/ThetaIntegrals.lean/03-thetaTerm_ratEmbed_mul.md#frag-64e31e41) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
@@ -126,6 +130,7 @@ content_hash: 6c71a1d8b081
 - [`exists_smul_vac_eq_sum`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/03-exists_smul_vac_eq_sum.md#frag-4a674b49) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`IsThetaProduct`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/07-IsThetaProduct.md#frag-b270e041) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`IsThetaProduct.theta_eq_one`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/08-IsThetaProduct.theta_eq_one.md#frag-803b9e46) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`exists_mul_vacElem_integral_bounded`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/13-exists_mul_vacElem_integral_bounded.md#frag-7aaba4f1) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`exists_isJetConjugate_translates`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/31-exists_isJetConjugate_translates.md#frag-14353990) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`Space.jet_jetSeries_of_isHomogeneous`](../../../../New/Derivatives/Vacuum/Scale.lean/03-Space.jet_jetSeries_of_isHomogeneous.md#frag-57748e7e) · `src/New/Derivatives/Vacuum/Scale.lean`
 - [`exists_intVacuum_eq_sum_of_isThetaFunction`](../../../../New/Derivatives/Vacuum/StandardDataProducts.lean/17-exists_intVacuum_eq_sum_of_isThetaFunction.md#frag-c30bf499) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
@@ -150,6 +155,7 @@ content_hash: 6c71a1d8b081
 - [`DescentsVanish.bddAbove_lift`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/11-DescentsVanish.bddAbove_lift.md#frag-a46604e0) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 - [`DescentsVanish.of_isEmpty`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/15-DescentsVanish.of_isEmpty.md#frag-f3d6ced9) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 - [`theta_pairThetaKernel_omega_fockDatum`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/18-theta_pairThetaKernel_omega_fockDatum.md#frag-a4d53315) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`jet_jetSeries_pairWeil_vacuumDatum`](../../../../New/UpperBound/Kernels/DefiniteKernelSize.lean/06-jet_jetSeries_pairWeil_vacuumDatum.md#frag-9130c37e) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
 - [`New.Parameters.norm_omega_vac_le`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/14-New.Parameters.norm_omega_vac_le.md#frag-0c8ae358) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`zeroTermFin_finHeisenbergOp_stringMap_ne_zero`](../../../../New/UpperBound/Seesaw/Frequency.lean/07-zeroTermFin_finHeisenbergOp_stringMap_ne_zero.md#frag-a36e97aa) · `src/New/UpperBound/Seesaw/Frequency.lean`
 - [`exists_mapsTo_lattice_hasDegreeGe_sub_smul_stringMap`](../../../../New/UpperBound/Seesaw/Frequency.lean/09-exists_mapsTo_lattice_hasDegreeGe_sub_smul_stringMap.md#frag-47e5dfc5) · `src/New/UpperBound/Seesaw/Frequency.lean`
@@ -183,7 +189,7 @@ def rawTheta : 𝒮 V →L[ℂ] ℂ :=
   else
     V.exists_isThetaFunctional.choose
 ```
-<sub>`frag:75ebf9b8` · L996–1006 · uses [`𝒮`](12-S-and-9-more.md#frag-e09bc767), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ratVectors`](21-ratVectors.md#frag-7be325d9), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`signedSpace`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`exists_isThetaFunctional_signedSpace`](40-exists_isThetaFunctional_signedSpace.md#frag-fd8c7fd9), [`ω`](12-S-and-9-more.md#frag-1bd85b2e), [`exists_isThetaFunctional`](35-exists_isThetaFunctional.md#frag-15c689c1)</sub>
+<sub>`frag:75ebf9b8` · L996–1006 · uses [`𝒮`](12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ratVectors`](21-ratVectors.md#frag-7be325d9), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`signedSpace`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`exists_isThetaFunctional_signedSpace`](40-exists_isThetaFunctional_signedSpace.md#frag-fd8c7fd9), [`ω`](12-S-and-9-more.md#frag-1bd85b2e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -207,7 +213,7 @@ since `ϱ 0` is the identity. The factor `ϱ 0` makes `V.θ f = f 0` hold by def
 `f x = V.rawTheta (ϱ x f)` is the theta function of `f`. -/
 def θ : 𝒮 V →L[ℂ] ℂ := V.rawTheta ∘L V.ϱ 0
 ```
-<sub>`frag:c3612c81` · L1009–1012 · uses [`𝒮`](12-S-and-9-more.md#frag-e09bc767), [`rawTheta`](#frag-75ebf9b8), [`ϱ`](12-S-and-9-more.md#frag-7b9909aa)</sub>
+<sub>`frag:c3612c81` · L1009–1012 · uses [`𝒮`](12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`rawTheta`](#frag-75ebf9b8), [`ϱ`](12-S-and-9-more.md#frag-7b9909aa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 4b0005a3716f
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`, `x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`_root_.New.l₀`](../../../Reduction/Data/FieldsAndPlaces.lean/03-instance-NeZero-P.q0-and-2-more.md#frag-b8bff493) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsNearPair`](05-IsNearPair.md#frag-2dd4716a)
@@ -67,7 +68,7 @@ lemma partnerMinTerm_le_of_not_isNearPair (D : Data P) {p : ℕ} [hp : Fact p.Pr
     (he : 2 * e < l₀ D.towerExp) (h_not_near : ¬D.IsNearPair p τ e) :
     D.partnerMinTerm p τ e ≤ D.a / D.x₁ := by
 ```
-<sub>`frag:53c9fa31` · L450–455 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`_root_.New.l₀`](../../../Reduction/Data/FieldsAndPlaces.lean/03-instance-NeZero-P.q0-and-2-more.md#frag-b8bff493), [`IsNearPair`](05-IsNearPair.md#frag-2dd4716a), [`partnerMinTerm`](16-partnerMinTerm-and-1-more.md#frag-4dc9bdcb), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657)</sub>
+<sub>`frag:53c9fa31` · L450–455 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`_root_.New.l₀`](../../../Reduction/Data/FieldsAndPlaces.lean/03-instance-NeZero-P.q0-and-2-more.md#frag-b8bff493), [`IsNearPair`](05-IsNearPair.md#frag-2dd4716a), [`partnerMinTerm`](16-partnerMinTerm-and-1-more.md#frag-4dc9bdcb), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
       _ ≤ D.weight τ := div_le_self (cast_nonneg _) (one_le_pow₀ (mod_cast hp.out.one_le))
       _ = D.a / D.x₁ := D.weight_of_notMem h_start
 ```
-<sub>`frag:471a33aa` · L457–466 · uses [`partnerMinTerm`](16-partnerMinTerm-and-1-more.md#frag-4dc9bdcb), [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d), [`weight_of_notMem`](19-weight_of_notMem-and-2-more.md#frag-536bfd59), [`partnerMinTerm_le_div`](17-partnerMinTerm_nonneg-and-2-more.md#frag-b3935c62), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657)</sub>
+<sub>`frag:471a33aa` · L457–466 · uses [`partnerMinTerm`](16-partnerMinTerm-and-1-more.md#frag-4dc9bdcb), [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`weight_of_notMem`](19-weight_of_notMem-and-2-more.md#frag-536bfd59), [`partnerMinTerm_le_div`](17-partnerMinTerm_nonneg-and-2-more.md#frag-b3935c62), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

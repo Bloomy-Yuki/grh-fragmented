@@ -43,6 +43,7 @@ content_hash: c515e38f2e60
 
 **Used by:**
 - [`IsTameAtLevel.exists_norm_of_finite`](28-IsTameAtLevel.exists_norm_of_finite.md#frag-e30a2873)
+- [`exists_fixed_isUnit_pow_mul_one_add_mul_eq_pow`](../UnitaryGroups.lean/09-exists_fixed_isUnit_pow_mul_one_add_mul_eq_pow.md#frag-2a548d21) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
 <!-- /frag:links -->
 
 <a id="frag-27c67552"></a>

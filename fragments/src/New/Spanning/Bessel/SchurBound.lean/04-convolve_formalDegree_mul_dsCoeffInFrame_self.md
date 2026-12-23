@@ -40,9 +40,11 @@ content_hash: ecf266382121
 - [`HasLargeGap`, `formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`convolve`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-6351cfe1) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HCParam.dsCoeffInFrame`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-65b8abbd) · `src/Lib/Weil/Periods/Grading.lean`
 - [`IsIdempotentKernel`](../../../../Lib/General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1) · `src/Lib/General/Measure/IdempotentKernel.lean`
 - [`isIdempotentKernel_dsCoeffInFrame`](../../../../Lib/Weil/Periods/Grading.lean/50-isIdempotentKernel_dsCoeffInFrame.md#frag-c9af657d) · `src/Lib/Weil/Periods/Grading.lean`
+- [`IsIdempotentKernel.integral_inv_mul_translate`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/06-IsIdempotentKernel.integral_inv_mul_translate.md#frag-24adc938) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
 
 **Used by:**
 - [`exists_derivative_kernels`](07-exists_derivative_kernels.md#frag-35bcd227)
@@ -65,7 +67,7 @@ lemma convolve_formalDegree_mul_dsCoeffInFrame_self (h_gap : l.HasLargeGap A) :
         (fun g : 𝔰.G₁ ↦ (l.formalDegree : ℂ) * l.dsCoeffInFrame g) =
       fun g : 𝔰.G₁ ↦ (l.formalDegree : ℂ) * l.dsCoeffInFrame g := by
 ```
-<sub>`frag:21d54b6e` · L108–114 · uses [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`convolve`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-6351cfe1), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`HCParam.dsCoeffInFrame`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-65b8abbd)</sub>
+<sub>`frag:21d54b6e` · L108–114 · uses [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`convolve`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-6351cfe1), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`HCParam.dsCoeffInFrame`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-65b8abbd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +94,7 @@ TODO(agent): one line saying what this block is.
   rw [div_mul_cancel₀ _ idem_ker.apply_one_ne_zero] at h_repro
   simpa only [mul_one, convolve, smul_eq_mul] using h_repro
 ```
-<sub>`frag:e8de8e64` · L116–122 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`HCParam.dsCoeffInFrame`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-65b8abbd), [`IsIdempotentKernel`](../../../../Lib/General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1), [`isIdempotentKernel_dsCoeffInFrame`](../../../../Lib/Weil/Periods/Grading.lean/50-isIdempotentKernel_dsCoeffInFrame.md#frag-c9af657d), [`convolve`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-6351cfe1)</sub>
+<sub>`frag:e8de8e64` · L116–122 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`HCParam.dsCoeffInFrame`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-65b8abbd), [`IsIdempotentKernel`](../../../../Lib/General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1), [`isIdempotentKernel_dsCoeffInFrame`](../../../../Lib/Weil/Periods/Grading.lean/50-isIdempotentKernel_dsCoeffInFrame.md#frag-c9af657d), [`IsIdempotentKernel.integral_inv_mul_translate`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/06-IsIdempotentKernel.integral_inv_mul_translate.md#frag-24adc938), [`convolve`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-6351cfe1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

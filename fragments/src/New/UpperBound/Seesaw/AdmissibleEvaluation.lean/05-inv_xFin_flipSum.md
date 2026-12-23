@@ -36,6 +36,7 @@ content_hash: a601b89c8f30
 **Source:** [`src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean` L143–150](../../../../../../src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean#L143-L150) · **File overview:** [AdmissibleEvaluation.lean](README.md)
 
 **Depends on:**
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`flipScale`](03-flipScale.md#frag-250e7f7f)
 - [`xFin`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
@@ -65,7 +66,7 @@ lemma inv_xFin_flipSum :
   simp [flipScale, xFin, Space.sum, flipSpace, ← map_inv, ← smul_eq_mul_diagonal,
     ← Matrix.ext_iff]
 ```
-<sub>`frag:d80f48ed` · L143–150 · uses [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`flipScale`](03-flipScale.md#frag-250e7f7f), [`xFin`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`Seesaw.flipSpace`](../../../../Lib/Weil/DualPair/Flip.lean/06-Seesaw.flipSpace.md#frag-332ade32)</sub>
+<sub>`frag:d80f48ed` · L143–150 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`flipScale`](03-flipScale.md#frag-250e7f7f), [`xFin`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`Seesaw.flipSpace`](../../../../Lib/Weil/DualPair/Flip.lean/06-Seesaw.flipSpace.md#frag-332ade32)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

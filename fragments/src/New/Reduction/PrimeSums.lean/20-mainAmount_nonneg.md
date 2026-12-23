@@ -39,6 +39,8 @@ $$0\le mk\,h_{\rm dir}.$$
 
 **Depends on:**
 - [`mainAmount`](04-mainAmount-and-2-more.md#frag-9ba440b4)
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`le_mainAmount`](19-le_mainAmount.md#frag-09d6500e)
 
 **Used by:**
@@ -63,7 +65,7 @@ end New
 
 end
 ```
-<sub>`frag:a06dba17` · L325–332 · uses [`mainAmount`](04-mainAmount-and-2-more.md#frag-9ba440b4), [`le_mainAmount`](19-le_mainAmount.md#frag-09d6500e)</sub>
+<sub>`frag:a06dba17` · L325–332 · uses [`mainAmount`](04-mainAmount-and-2-more.md#frag-9ba440b4), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`le_mainAmount`](19-le_mainAmount.md#frag-09d6500e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

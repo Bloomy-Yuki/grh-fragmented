@@ -37,17 +37,23 @@ content_hash: b8daca68635e
 
 **Depends on:**
 - [`IsBaseAdapted`](../../../Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`G`, `stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`comp`](../../../Weil/MixedModel/IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`siegelBracket`](10-siegelBracket.md#frag-8bfb2b66)
 - [`IsIntMatrix`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`closureIntegers`](04-closureIntegers-and-1-more.md#frag-27409e89)
 - [`dualIndex`](17-dualIndex.md#frag-d4567885)
+- [`ActsOnFrame`](../../../Weil/MixedModel/IsotropicSplitting.lean/30-ActsOnFrame.md#frag-59ad676f) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.adeleMatrix_mul`](../../../Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`isIntMatrix_closureIntegers_of_actsOnFrame`](26-isIntMatrix_closureIntegers_of_actsOnFrame.md#frag-21e94e22)
 - [`dualIndex_lt_dualIndex_mul_of_det_inv_notMem`](18-dualIndex_lt_dualIndex_mul_of_det_inv_notMem.md#frag-e03978fd)
+- [`IsIntMatrix.adjugate`](../../../General/Measure/HaarModulus.lean/21-IsIntMatrix.det_mem-and-1-more.md#frag-a8bf2ca9) · `src/Lib/General/Measure/HaarModulus.lean`
+- [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
 - [`isIntMatrix_of_shiftedMean_ne_zero`](36-isIntMatrix_of_shiftedMean_ne_zero.md#frag-271e08d5)
@@ -78,7 +84,7 @@ lemma dualIndex_lt_of_actsOnFrame [IsBaseAdapted A] [IsBaseAdapted B] {h κ : G 
     (h_not_int : ¬IsIntMatrix (closureIntegers S) (γ⁻¹ * x)) :
     dualIndex S T γ' < dualIndex S T γ := by
 ```
-<sub>`frag:f93e6d2a` · L554–568 · uses [`IsBaseAdapted`](../../../Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`comp`](../../../Weil/MixedModel/IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5), [`siegelBracket`](10-siegelBracket.md#frag-8bfb2b66), [`IsIntMatrix`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`closureIntegers`](04-closureIntegers-and-1-more.md#frag-27409e89) +1 more</sub>
+<sub>`frag:f93e6d2a` · L554–568 · uses [`IsBaseAdapted`](../../../Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`comp`](../../../Weil/MixedModel/IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +125,7 @@ TODO(agent): one line saying what this block is.
   rw [inv_def]
   exact .mul (.smul h_inv ha₂₂.adjugate) fun i j ↦ ha_int (.inr i) (.inl j)
 ```
-<sub>`frag:cf1ba391` · L570–590 · uses [`comp`](../../../Weil/MixedModel/IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`G.adeleMatrix_mul`](../../../Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949), [`IsIntMatrix`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`closureIntegers`](04-closureIntegers-and-1-more.md#frag-27409e89), [`isIntMatrix_closureIntegers_of_actsOnFrame`](26-isIntMatrix_closureIntegers_of_actsOnFrame.md#frag-21e94e22), [`dualIndex_lt_dualIndex_mul_of_det_inv_notMem`](18-dualIndex_lt_dualIndex_mul_of_det_inv_notMem.md#frag-e03978fd)</sub>
+<sub>`frag:cf1ba391` · L570–590 · uses [`comp`](../../../Weil/MixedModel/IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`G.adeleMatrix_mul`](../../../Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949), [`IsIntMatrix`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`closureIntegers`](04-closureIntegers-and-1-more.md#frag-27409e89) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 88fe306a3495
 
 **Depends on:**
 - [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6)
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`genResidue`](12-genResidue.md#frag-e006f3f8)
 
 **Used by:**
@@ -52,6 +53,10 @@ content_hash: 88fe306a3495
 - [`mul_congruenceGroup_eq_smul_iff`](33-mul_congruenceGroup_eq_smul_iff.md#frag-c1fd432e)
 - [`isBlockNormalised_mul_iff`](34-isBlockNormalised_mul_iff.md#frag-49658c63)
 - [`exists_isGlued`](38-exists_isGlued.md#frag-864c45e4)
+- [`goodForm_mul_liftMod_congruenceGroup`](../GluingMaps.lean/28-goodForm_mul_liftMod_congruenceGroup.md#frag-37141c24) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`conj_normalizedDescent_glue`](../GluingMaps.lean/29-conj_normalizedDescent_glue.md#frag-dc28e439) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`inner_adjoint_glue_goodLift_eq_sum_integral`](../GluingMaps.lean/32-inner_adjoint_glue_goodLift_eq_sum_integral.md#frag-a3a302dc) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`glueFactor`](../GluingMaps.lean/50-glueFactor.md#frag-6a0179f0) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 <!-- /frag:links -->
 
 <a id="frag-a74a697f"></a>
@@ -72,7 +77,7 @@ def congruenceGroup (V : DividedSplitting N m a O z) :
   MulAction.stabilizer (GL r O.chosenModulusSq.ResidueRing)
     (V.genResidue • 1 : Matrix r r O.chosenModulusSq.ResidueRing)
 ```
-<sub>`frag:a74a697f` · L485–492 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`genResidue`](12-genResidue.md#frag-e006f3f8)</sub>
+<sub>`frag:a74a697f` · L485–492 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`genResidue`](12-genResidue.md#frag-e006f3f8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

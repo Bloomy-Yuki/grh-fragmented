@@ -37,6 +37,7 @@ content_hash: e07bbf4ac149
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`, `b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`IsNearWeights`](15-IsNearWeights.md#frag-64903fa4)
 - [`weight_add_x_pow_le_two_mul_b`](../../../Reduction/Data/LevelAndTwists.lean/04-weight_le_b-and-2-more.md#frag-0df8e36a) · `src/New/Reduction/Data/LevelAndTwists.lean`
@@ -62,7 +63,7 @@ lemma le_two_mul_b (D : Data P) {l : D.Φ × Unit →₀ ℕ} (hl : D.IsNearWeig
     (place : D.Φ × Unit) : l place ≤ 2 * D.b :=
   (hl.le_weight_add place.1).trans (D.weight_add_x_pow_le_two_mul_b place.1)
 ```
-<sub>`frag:d748854d` · L333–337 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsNearWeights`](15-IsNearWeights.md#frag-64903fa4), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`weight_add_x_pow_le_two_mul_b`](../../../Reduction/Data/LevelAndTwists.lean/04-weight_le_b-and-2-more.md#frag-0df8e36a)</sub>
+<sub>`frag:d748854d` · L333–337 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsNearWeights`](15-IsNearWeights.md#frag-64903fa4), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`weight_add_x_pow_le_two_mul_b`](../../../Reduction/Data/LevelAndTwists.lean/04-weight_le_b-and-2-more.md#frag-0df8e36a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

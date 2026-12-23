@@ -39,6 +39,8 @@ content_hash: d4a1ffacde87
 **Depends on:**
 - [`GInf`, `G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`gridSigns`, `gridParam`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38)
@@ -93,7 +95,7 @@ lemma exists_integral_eq_lastPathPairing (g : GInf D.E (D.gridSigns true 0 D.m D
             D.lastPathPairing (η.val h) (φ.val (U.block (D.gridDiagEquiv D.m) (h, u))) :=
   D.isBranchingPairing_lastPathBranching.exists_integral_eq g
 ```
-<sub>`frag:6b8446b2` · L549–569 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`Space.IsStd`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`LastPathForm`](14-LastPathVector-and-3-more.md#frag-2c6715ec), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +15 more</sub>
+<sub>`frag:6b8446b2` · L549–569 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`Space.IsStd`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

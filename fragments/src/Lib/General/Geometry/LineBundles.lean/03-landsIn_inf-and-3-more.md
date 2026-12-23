@@ -62,6 +62,8 @@ content_hash: d30ef793ad53
 - [`IsChartPresentation.ker_le_ker_iff`](../../../Shimura/ThetaModuli/FlatClosure.lean/25-IsChartPresentation.ker_le_ker_iff.md#frag-1069361c) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
 - [`exists_point_of_relations_eq_zero`](../../../Shimura/Uniformisation/LieExponential.lean/18-exists_point_of_relations_eq_zero.md#frag-3b08ff06) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
 - [`exists_hom_of_cover`](12-exists_hom_of_cover.md#frag-5bd4e1c2)
+- [`map`](../ProjectiveSpace.lean/20-map.md#frag-eaffdab3) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`exists_affine_chart`](../ProjectiveSpace.lean/41-exists_affine_chart.md#frag-e94090d7) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`eq_zero_of_apply_eq_zero_of_dominant`](../SerreTheorem.lean/12-eq_zero_of_apply_eq_zero_of_dominant.md#frag-27dad6ef) · `src/Lib/General/Geometry/SerreTheorem.lean`
 - [`existsUnique_tangentCoords_eq`](../../../Shimura/AbelianScheme/TangentCoordinates.lean/14-existsUnique_tangentCoords_eq.md#frag-458b8f78) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
 - [`tangentCoords_comp`](../../../Shimura/AbelianScheme/TangentCoordinates.lean/15-tangentCoords_comp.md#frag-21345e70) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`

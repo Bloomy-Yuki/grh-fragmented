@@ -38,6 +38,8 @@ content_hash: dd5e3d86b098
 
 **Depends on:**
 - [`GFin`, `latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`unitaryLevel_one`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-f2349a70) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
@@ -64,7 +66,7 @@ lemma mem_latticeStabilizer_iff_isIntMatrix_sub_one {x : S.GFin} :
   rw [latticeStabilizer, ← unitaryLevel_one]
   exact S.isUnimodular_latticeMiddle.splitGram.mem_unitaryLevel (one_mem _) (by simpa using hx)
 ```
-<sub>`frag:9b23b374` · L481–487 · uses [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`unitaryLevel_one`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-f2349a70), [`isUnimodular_latticeMiddle`](../BesselLevelStructure.lean/22-isUnimodular_latticeMiddle.md#frag-7bec2837)</sub>
+<sub>`frag:9b23b374` · L481–487 · uses [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`unitaryLevel_one`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-f2349a70), [`isUnimodular_latticeMiddle`](../BesselLevelStructure.lean/22-isUnimodular_latticeMiddle.md#frag-7bec2837)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

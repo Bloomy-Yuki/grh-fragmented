@@ -37,6 +37,7 @@ content_hash: 41a8ef1fac85
 **Source:** [`src/New/Spanning/RemainingTerms/FrameCount.lean` L575–587](../../../../../../src/New/Spanning/RemainingTerms/FrameCount.lean#L575-L587) · **File overview:** [FrameCount.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`paddedLeading`, `isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 
@@ -68,7 +69,7 @@ lemma mul_paddedLeading_eq_submatrix_mul_isotropicRows {R m : Type} [CommRing R]
   · simp [paddedLeading, isotropicRows, hk]
   · simp [h_zero i k.castSucc (.inl (not_lt.1 hk))]
 ```
-<sub>`frag:a74b14d9` · L575–587 · uses [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`paddedLeading`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c), [`isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6)</sub>
+<sub>`frag:a74b14d9` · L575–587 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`paddedLeading`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c), [`isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

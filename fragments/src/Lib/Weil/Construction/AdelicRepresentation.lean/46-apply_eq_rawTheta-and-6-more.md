@@ -73,8 +73,10 @@ content_hash: 98440e83e17f
 - [`pairWeil_of_mem_Gamma`](../../DualPair/WeilAction.lean/14-pairWeil_of_mem_Gamma.md#frag-a83c0ff5) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`tsum_constTerm_agreesWithStringMap`](../../Periods/ConstantTerm.lean/27-tsum_constTerm_agreesWithStringMap.md#frag-ade08f18) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`exists_le_norm_coeff_indicatorDatum`](../../../../New/Derivatives/Sharpness/BoundAttained.lean/12-exists_le_norm_coeff_indicatorDatum.md#frag-2febe764) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
+- [`exists_mul_vacElem_integral_bounded`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/13-exists_mul_vacElem_integral_bounded.md#frag-7aaba4f1) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`intVacuum_eq_sum_smul_vacElem`](../../../../New/Derivatives/Vacuum/StandardDataProducts.lean/14-intVacuum_eq_sum_smul_vacElem.md#frag-92fc223a) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
 - [`exists_theta_boxProd_ne_zero`](../../MixedModel/ThetaInvariance.lean/21-exists_theta_boxProd_ne_zero.md#frag-85ebbbd9) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`eq_zero_of_forall_theta_rho_eq_zero`](../../DualPair/TwoEdges.lean/11-eq_zero_of_forall_theta_rho_eq_zero.md#frag-9af4c05a) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`eq_zero_of_apply_realVec_eq_zero`](../../MixedModel/RealTheta.lean/06-eq_zero_of_apply_realVec_eq_zero.md#frag-28328831) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 <!-- /frag:links -->
 
@@ -132,7 +134,7 @@ lemma rho_apply : V.ϱ y f x = (adelicHeisenberg E s).β x y * f (x + y) := by
     V.heisenbergRep.mul x y f
   simp only [apply_eq_rawTheta, h_mul, map_smul, smul_eq_mul]
 ```
-<sub>`frag:1806e3a2` · L1099–1104 · uses [`ϱ`](12-S-and-9-more.md#frag-7b9909aa), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`heisenbergRep`](12-S-and-9-more.md#frag-c58946d9), [`apply_eq_rawTheta`](#frag-2c3aaa0a)</sub>
+<sub>`frag:1806e3a2` · L1099–1104 · uses [`ϱ`](12-S-and-9-more.md#frag-7b9909aa), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝒮`](12-S-and-9-more.md#frag-e09bc767), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`heisenbergRep`](12-S-and-9-more.md#frag-c58946d9), [`apply_eq_rawTheta`](#frag-2c3aaa0a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -153,7 +155,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma theta_apply : V.θ f = f 0 := rfl
 ```
-<sub>`frag:41ee9d00` · L1107–1107 · uses [`θ`](42-rawTheta-and-1-more.md#frag-c3612c81)</sub>
+<sub>`frag:41ee9d00` · L1107–1107 · uses [`θ`](42-rawTheta-and-1-more.md#frag-c3612c81), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](12-S-and-9-more.md#frag-e09bc767)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -174,7 +176,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma add_apply : (f + f') x = f x + f' x := map_add (V.rawTheta ∘L V.ϱ x) f f'
 ```
-<sub>`frag:9d862d0b` · L1110–1110 · uses [`rawTheta`](42-rawTheta-and-1-more.md#frag-75ebf9b8), [`ϱ`](12-S-and-9-more.md#frag-7b9909aa)</sub>
+<sub>`frag:9d862d0b` · L1110–1110 · uses [`𝒮`](12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`rawTheta`](42-rawTheta-and-1-more.md#frag-75ebf9b8), [`ϱ`](12-S-and-9-more.md#frag-7b9909aa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -195,7 +197,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma smul_apply : (c • f) x = c * f x := map_smul (V.rawTheta ∘L V.ϱ x) c f
 ```
-<sub>`frag:db94908b` · L1113–1113 · uses [`rawTheta`](42-rawTheta-and-1-more.md#frag-75ebf9b8), [`ϱ`](12-S-and-9-more.md#frag-7b9909aa)</sub>
+<sub>`frag:db94908b` · L1113–1113 · uses [`𝒮`](12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`rawTheta`](42-rawTheta-and-1-more.md#frag-75ebf9b8), [`ϱ`](12-S-and-9-more.md#frag-7b9909aa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -216,7 +218,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma zero_apply : (0 : 𝒮 V) x = 0 := map_zero (V.rawTheta ∘L V.ϱ x)
 ```
-<sub>`frag:6683b7bc` · L1116–1116 · uses [`𝒮`](12-S-and-9-more.md#frag-e09bc767), [`rawTheta`](42-rawTheta-and-1-more.md#frag-75ebf9b8), [`ϱ`](12-S-and-9-more.md#frag-7b9909aa)</sub>
+<sub>`frag:6683b7bc` · L1116–1116 · uses [`𝒮`](12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`rawTheta`](42-rawTheta-and-1-more.md#frag-75ebf9b8), [`ϱ`](12-S-and-9-more.md#frag-7b9909aa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -238,7 +240,7 @@ TODO(agent): one line saying what this block is.
 @[ext]
 lemma data_ext {f f' : 𝒮 V} : (∀ x : n → 𝔸 E, f x = f' x) → f = f' := DFunLike.ext f f'
 ```
-<sub>`frag:5a63dcf5` · L1119–1120 · uses [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`𝒮`](12-S-and-9-more.md#frag-e09bc767), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67)</sub>
+<sub>`frag:5a63dcf5` · L1119–1120 · uses [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`𝒮`](12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

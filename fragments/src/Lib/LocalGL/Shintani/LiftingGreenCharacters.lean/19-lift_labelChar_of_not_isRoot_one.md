@@ -38,14 +38,15 @@ content_hash: d34acbbb55e2
 **Depends on:**
 - [`IsLabel`](../../Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`labelChar`](../../Green/TauFunctions.lean/07-labelChar.md#frag-98ba994b) · `src/Lib/LocalGL/Green/TauFunctions.lean`
-- [`Hall.rankPart`, `Hall.constOne`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
-- [`greenCuspidal`, `rankInner`, `brauerLift`](../../Green/HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-63f4668d) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
+- [`Hall.rankPart`, `Hall.constOne`, `Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
+- [`greenCuspidal`, `rankInner`, `brauerLift`, `mulMoebius`](../../Green/HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-63f4668d) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`GalSemidirect`, `DescendsTo`, `Lift`](../CosetDescent.lean/02-galActionGL-and-5-more.md#frag-cae79d18) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`IsChar`, `IsClassFunction`, `classInner`, `IsIrreducibleChar`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-630a779a) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`IsLabel.map`](../../Green/TauFunctions.lean/28-IsLabel.map.md#frag-e14e2c2f) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`rankPart_labelChar`](../../Green/LabelCharacters.lean/07-rankPart_labelChar.md#frag-a47a12d6) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`exists_lift_brauerLift`](../CosetDescent.lean/27-exists_lift_brauerLift.md#frag-c09acd8a) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
+- [`Lift.rankPart_mulMoebius_mul_constOne`](../CosetDescent.lean/19-Lift.rankPart_mulMoebius_mul_constOne.md#frag-5ab530a6) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`isClassFunction_of_mem_virtualChars`](../../../General/Groups/CharacterTheory.lean/18-isClassFunction_of_mem_virtualChars.md#frag-08e5856a) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`DescendsTo.iff_comp_inl_eq_evalGL`](../CosetDescent.lean/09-DescendsTo.iff_comp_inl_eq_evalGL.md#frag-9475a5c3) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`IsChar.exists_classInner_eq`](../../../General/Groups/CharacterTheory.lean/16-IsChar.exists_classInner_eq.md#frag-3c7df94f) · `src/Lib/General/Groups/CharacterTheory.lean`
@@ -59,6 +60,7 @@ content_hash: d34acbbb55e2
 - [`labelChar_map_evalGL_galActionGL`](16-labelChar_map_evalGL_galActionGL.md#frag-73aa0608)
 - [`DescendsOnCoset`](../CosetRootChoice.lean/02-DescendsOnCoset-and-2-more.md#frag-fa9b6b7a) · `src/Lib/LocalGL/Shintani/CosetRootChoice.lean`
 - [`hasFixedField_iff_ne_one`](17-hasFixedField_iff_ne_one.md#frag-abbbd806)
+- [`IsIrreducibleChar.extend_semidirect`](../CosetRootChoice.lean/11-IsIrreducibleChar.extend_semidirect.md#frag-0c6b9ffd) · `src/Lib/LocalGL/Shintani/CosetRootChoice.lean`
 
 **Used by:**
 - [`shintani_lift_labelChar`](20-shintani_lift_labelChar.md#frag-f7f78bc5)
@@ -157,7 +159,7 @@ TODO(agent): one line saying what this block is.
     simpa +contextual [Ψ, DescendsTo, DescendsOnCoset, hasFixedField_iff_ne_one hp] using hΦ_down
   exact .rankPart_of_hasCommonLift ⟨Ψ, h_irr.left.mem_virtualChars, h_on_cosets, by simp [Ψ, Y']⟩
 ```
-<sub>`frag:6a78e718` · L695–746 · uses [`IsLabel`](../../Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3), [`IsLabel.map`](../../Green/TauFunctions.lean/28-IsLabel.map.md#frag-e14e2c2f), [`Lift`](../CosetDescent.lean/02-galActionGL-and-5-more.md#frag-c51b8421), [`Hall.rankPart`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd), [`labelChar`](../../Green/TauFunctions.lean/07-labelChar.md#frag-98ba994b), [`rankPart_labelChar`](../../Green/LabelCharacters.lean/07-rankPart_labelChar.md#frag-a47a12d6), [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`exists_lift_brauerLift`](../CosetDescent.lean/27-exists_lift_brauerLift.md#frag-c09acd8a) +22 more</sub>
+<sub>`frag:6a78e718` · L695–746 · uses [`IsLabel`](../../Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3), [`IsLabel.map`](../../Green/TauFunctions.lean/28-IsLabel.map.md#frag-e14e2c2f), [`Lift`](../CosetDescent.lean/02-galActionGL-and-5-more.md#frag-c51b8421), [`Hall.rankPart`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd), [`labelChar`](../../Green/TauFunctions.lean/07-labelChar.md#frag-98ba994b), [`rankPart_labelChar`](../../Green/LabelCharacters.lean/07-rankPart_labelChar.md#frag-a47a12d6), [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`exists_lift_brauerLift`](../CosetDescent.lean/27-exists_lift_brauerLift.md#frag-c09acd8a) +26 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

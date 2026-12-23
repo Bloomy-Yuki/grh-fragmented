@@ -37,8 +37,9 @@ content_hash: da5d76b9827e
 
 **Depends on:**
 - [`Patching.localFormRep`, `Patching.embedAtSplit`](02-Patching.embedAtSplit-and-1-more.md#frag-27047a28)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`, `IsEigenform`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`IsEigenform`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7013507b) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`cyclicSpan`](../../../LocalGL/Iwahori/ParahoricStructure.lean/28-cyclicSpan.md#frag-4b81bee6) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`hasHeckePolyAt_iff`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/29-hasHeckePolyAt_iff.md#frag-cb39aa3a) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 - [`sphericalAt`](../../../Weil/Unramified/SplitHecke.lean/04-sphericalAt.md#frag-c4595a11) · `src/Lib/Weil/Unramified/SplitHecke.lean`
@@ -52,6 +53,7 @@ content_hash: da5d76b9827e
 
 **Used by:**
 - [`IsIwahoriEigen.exists_hasHeckePolyAt`](../IwahoriCompatibility.lean/05-IsIwahoriEigen.exists_hasHeckePolyAt.md#frag-c1fb0bae) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`isParahoricCompatible_galRep`](../IwahoriCompatibility.lean/16-isParahoricCompatible_galRep.md#frag-13f1df8c) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`New.GaloisRep.Attached.isLabelledAt_one`](../LabelCompatibility.lean/11-New.GaloisRep.Attached.isLabelledAt_one.md#frag-db0bc15d) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 <!-- /frag:links -->
 
@@ -71,7 +73,7 @@ lemma IsEigenform.of_mem_cyclicSpan {y : localFormRep V κ hw} {P : FinPlace E �
     (hx_eig : IsEigenform x.val P) (hy : y ∈ cyclicSpan (localFormRep V κ hw).ρ x) (hy_ne : y ≠ 0) :
     IsEigenform y.val P := by
 ```
-<sub>`frag:41cd3571` · L150–155 · uses [`Patching.localFormRep`](02-Patching.embedAtSplit-and-1-more.md#frag-27047a28), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsEigenform`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7013507b), [`cyclicSpan`](../../../LocalGL/Iwahori/ParahoricStructure.lean/28-cyclicSpan.md#frag-4b81bee6)</sub>
+<sub>`frag:41cd3571` · L150–155 · uses [`Patching.localFormRep`](02-Patching.embedAtSplit-and-1-more.md#frag-27047a28), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsEigenform`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7013507b), [`cyclicSpan`](../../../LocalGL/Iwahori/ParahoricStructure.lean/28-cyclicSpan.md#frag-4b81bee6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +126,7 @@ TODO(agent): one line saying what this block is.
       simp_all [← heckeSplit_comm_of_trivialOn, range_subset_iff, atPlace_ofSplitPlace_of_ne]
     simpa using hy _ h_range
 ```
-<sub>`frag:f3a366b9` · L157–189 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`hasHeckePolyAt_iff`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/29-hasHeckePolyAt_iff.md#frag-cb39aa3a), [`sphericalAt`](../../../Weil/Unramified/SplitHecke.lean/04-sphericalAt.md#frag-c4595a11), [`Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098), [`mem_levelSpace`](../../../Adelic/Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-e1002804), [`Patching.embedAtSplit`](02-Patching.embedAtSplit-and-1-more.md#frag-7f4e6ebd), [`Gf.trivialOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`atPlace_ofSplitPlace_of_ne`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-1a4dce28) +4 more</sub>
+<sub>`frag:f3a366b9` · L157–189 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`hasHeckePolyAt_iff`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/29-hasHeckePolyAt_iff.md#frag-cb39aa3a), [`sphericalAt`](../../../Weil/Unramified/SplitHecke.lean/04-sphericalAt.md#frag-c4595a11), [`Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`mem_levelSpace`](../../../Adelic/Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-e1002804), [`Patching.embedAtSplit`](02-Patching.embedAtSplit-and-1-more.md#frag-7f4e6ebd) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

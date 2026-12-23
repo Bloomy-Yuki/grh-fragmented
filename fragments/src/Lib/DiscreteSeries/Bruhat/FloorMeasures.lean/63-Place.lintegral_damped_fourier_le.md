@@ -37,6 +37,7 @@ content_hash: 787095e90dad
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean` L1141–1201](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean#L1141-L1201) · **File overview:** [FloorMeasures.lean](README.md)
 
 **Depends on:**
+- [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`lintegral_pi_prod`](../../../General/Measure/IntegralOperators.lean/11-lintegral_pi_prod.md#frag-7af62d43) · `src/Lib/General/Measure/IntegralOperators.lean`
 
 **Used by:**
@@ -61,7 +62,7 @@ lemma Place.lintegral_damped_fourier_le (ξ : A) {G : A → ℝ} (hG : Continuou
     ∫⁻ v : ι → A, ‖(‖∫ w : ι → A, P.ψ (ξ * star v ⬝ᵥ w) * f w‖ ^ 2 * ∏ i : ι, G (v i) : ℂ)‖ₑ ≤
       (∫⁻ a : A, ‖∫ v : A, G v * P.ψ (star v * ξ * a)‖ₑ) ^ card ι * ∫⁻ w : ι → A, ‖f w‖ₑ ^ 2 := by
 ```
-<sub>`frag:605f206e` · L1141–1148</sub>
+<sub>`frag:605f206e` · L1141–1148 · uses [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -133,7 +134,7 @@ TODO(agent): one line saying what this block is.
       rw [lintegral_mul_const _ (by fun_prop), card, ← Finset.prod_const (lintegral ..),
         ← lintegral_pi_prod _ (by fun_prop), volume_pi]
 ```
-<sub>`frag:77db83f0` · L1150–1201 · uses [`lintegral_pi_prod`](../../../General/Measure/IntegralOperators.lean/11-lintegral_pi_prod.md#frag-7af62d43)</sub>
+<sub>`frag:77db83f0` · L1150–1201 · uses [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028), [`lintegral_pi_prod`](../../../General/Measure/IntegralOperators.lean/11-lintegral_pi_prod.md#frag-7af62d43)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: 9d2698cebcee
 
 **Depends on:**
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.Filling.IsDiscreteSeriesBessel`](../LargeFunction.lean/03-New.Filling.IsDiscreteSeriesBessel.md#frag-f3ca14c0) · `src/New/Spanning/Bessel/LargeFunction.lean`
 - [`filling`](17-filling.md#frag-4c42e12d)
 - [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
@@ -64,7 +66,7 @@ lemma isDiscreteSeriesBessel_filling_besselSystem (v : D.Φ) :
     Filling.IsDiscreteSeriesBessel (D.filling.besselSystem v) (D.paramW v) (D.columnCount v) :=
   (D.exists_besselSystem v).choose_spec
 ```
-<sub>`frag:a1bcf249` · L557–562 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Filling.IsDiscreteSeriesBessel`](../LargeFunction.lean/03-New.Filling.IsDiscreteSeriesBessel.md#frag-f3ca14c0), [`filling`](17-filling.md#frag-4c42e12d), [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564), [`columnCount`](../../../UpperBound/Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`exists_besselSystem`](14-exists_besselSystem.md#frag-a1a7a20e)</sub>
+<sub>`frag:a1bcf249` · L557–562 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Filling.IsDiscreteSeriesBessel`](../LargeFunction.lean/03-New.Filling.IsDiscreteSeriesBessel.md#frag-f3ca14c0), [`filling`](17-filling.md#frag-4c42e12d), [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564), [`columnCount`](../../../UpperBound/Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`exists_besselSystem`](14-exists_besselSystem.md#frag-a1a7a20e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

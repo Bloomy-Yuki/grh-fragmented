@@ -37,14 +37,16 @@ content_hash: b4ed9243c573
 
 **Depends on:**
 - [`IsFrameFor`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-a7f08d46) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`finAdeleIncl`](../../../Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-2fe2293e) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`star_eq_adeleMap`](../../../Adelic/Adeles/Basic.lean/82-adeleMap_mem_O-and-4-more.md#frag-7df80698) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`map_star_complex`](../../../Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-4fcc3324) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`star_algebraMap_finAdele`](../../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-c32ffb4d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`gram_inv_of_gram_eq`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-9e132d70) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.Variety.exists_isCompact_gram_mkAdelicGL_mem`](../../TraceFormula/DefiniteTrace.lean/06-New.Variety.exists_isCompact_gram_mkAdelicGL_mem.md#frag-1e1c3934) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
+- [`exists_form_along_ballPeriod`](../../Uniformisation/BallModel.lean/12-exists_form_along_ballPeriod.md#frag-8e27573a) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-98d37d2a"></a>
@@ -60,7 +62,7 @@ TODO(agent): one line saying what this block is.
 hermitian. -/
 lemma IsFrameFor.isHermitian_map {f : E →+* ℂ} : IsFrameFor β x → (β.map f).IsHermitian := by
 ```
-<sub>`frag:98d37d2a` · L640–642 · uses [`IsFrameFor`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-a7f08d46)</sub>
+<sub>`frag:98d37d2a` · L640–642 · uses [`IsFrameFor`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-a7f08d46), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

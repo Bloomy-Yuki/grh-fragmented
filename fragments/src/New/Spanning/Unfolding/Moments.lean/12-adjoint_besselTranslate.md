@@ -38,6 +38,8 @@ content_hash: 58cf01d31248
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`besselTranslate`](06-besselTranslate.md#frag-be111de8)
 - [`amplitudeSum_besselS_inv`](../SquareExpansion.lean/30-amplitudeSum_besselS_inv.md#frag-afecc544) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
 
@@ -68,7 +70,7 @@ lemma adjoint_besselTranslate [HasPrimitiveRoot5040 E] (s : S.ResidueGL) :
   -- The block at `(c', s⁻¹, c)` is the adjoint of that at `(c, s, c')`.
   simp [amplitudeSum_besselS_inv y.1 x.1 s]
 ```
-<sub>`frag:68e97d03` · L254–264 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`besselTranslate`](06-besselTranslate.md#frag-be111de8), [`amplitudeSum_besselS_inv`](../SquareExpansion.lean/30-amplitudeSum_besselS_inv.md#frag-afecc544)</sub>
+<sub>`frag:68e97d03` · L254–264 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`besselTranslate`](06-besselTranslate.md#frag-be111de8), [`amplitudeSum_besselS_inv`](../SquareExpansion.lean/30-amplitudeSum_besselS_inv.md#frag-afecc544)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

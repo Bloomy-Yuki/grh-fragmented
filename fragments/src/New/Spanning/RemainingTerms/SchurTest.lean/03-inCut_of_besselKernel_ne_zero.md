@@ -40,6 +40,7 @@ content_hash: 08634ed9816b
 - [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`besselKernel`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-3b23b64f) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`InCut`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-60ce504a) · `src/New/Spanning/Bessel/Basic.lean`
@@ -73,7 +74,7 @@ lemma inCut_of_besselKernel_ne_zero {γ : S.G E} {y : NumberField.InfinitePlace 
     (h_kernel : S.besselKernel .cut γ y ≠ 0) (v : NumberField.InfinitePlace E) :
     InCut (y v) S.b ∧ InCut (((S.ratToInf γ)⁻¹ * y) v) S.b := by
 ```
-<sub>`frag:ed3653e4` · L70–80 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselKernel`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-3b23b64f), [`InCut`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-60ce504a), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254)</sub>
+<sub>`frag:ed3653e4` · L70–80 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselKernel`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-3b23b64f), [`InCut`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-60ce504a), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +104,7 @@ TODO(agent): one line saying what this block is.
   exact h_factors.imp ((S.besselSystem v).isCutPair.inCut_of_ne_zero _)
     ((S.besselSystem v).isCutPair.inCut_of_ne_zero _)
 ```
-<sub>`frag:7380687e` · L82–91 · uses [`enorm_besselKernel`](../../Unfolding/CutoffIntegral.lean/03-enorm_besselKernel.md#frag-e53c174e), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254)</sub>
+<sub>`frag:7380687e` · L82–91 · uses [`enorm_besselKernel`](../../Unfolding/CutoffIntegral.lean/03-enorm_besselKernel.md#frag-e53c174e), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

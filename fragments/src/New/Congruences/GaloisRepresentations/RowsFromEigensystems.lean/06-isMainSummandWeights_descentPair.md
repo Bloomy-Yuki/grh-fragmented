@@ -38,6 +38,8 @@ content_hash: f51e689a0aec
 
 **Depends on:**
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsMainSummandWeights`](../../LocalLoss/Basic.lean/03-IsMainSummandWeights.md#frag-f77024af) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`E`, `k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -76,7 +78,7 @@ lemma isMainSummandWeights_descentPair {j : ℕ} (hj : j ∈ D.LiftIndex) :
       cmSign σ * (D.targetParameter (InfinitePlace.mk σ) q + D.liftWeight j
         (InfinitePlace.mk σ)) := by
 ```
-<sub>`frag:d7ff93e2` · L152–162 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`IsMainSummandWeights`](../../LocalLoss/Basic.lean/03-IsMainSummandWeights.md#frag-f77024af), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`cmSign`](../../LocalLoss/Basic.lean/02-cmSign-and-1-more.md#frag-1bf43c85), [`targetParameter`](../../../Reduction/Data/LevelAndTwists.lean/10-targetParameter.md#frag-81a1782a), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e)</sub>
+<sub>`frag:d7ff93e2` · L152–162 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsMainSummandWeights`](../../LocalLoss/Basic.lean/03-IsMainSummandWeights.md#frag-f77024af), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`cmSign`](../../LocalLoss/Basic.lean/02-cmSign-and-1-more.md#frag-1bf43c85), [`targetParameter`](../../../Reduction/Data/LevelAndTwists.lean/10-targetParameter.md#frag-81a1782a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +116,7 @@ TODO(agent): one line saying what this block is.
     | zero => simp
     | succ N ih => grind [range_succ, map_cons, countP_cons]
 ```
-<sub>`frag:cded956c` · L164–181 · uses [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`le_natAbs_descentPair_jump_and_le`](04-le_natAbs_descentPair_jump_and_le.md#frag-eb0b6f48), [`abs_descentPair_weight_add_liftWeight_le`](03-abs_descentPair_weight_add_liftWeight_le.md#frag-a4b9c530), [`countP_low_weights_descentPair`](05-countP_low_weights_descentPair.md#frag-2d9880c7), [`nat_lt_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-f31592ac), [`k_le_r`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-19f34610), [`cmSign_star`](02-cmSign_star.md#frag-4de84a52)</sub>
+<sub>`frag:cded956c` · L164–181 · uses [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`le_natAbs_descentPair_jump_and_le`](04-le_natAbs_descentPair_jump_and_le.md#frag-eb0b6f48), [`abs_descentPair_weight_add_liftWeight_le`](03-abs_descentPair_weight_add_liftWeight_le.md#frag-a4b9c530), [`countP_low_weights_descentPair`](05-countP_low_weights_descentPair.md#frag-2d9880c7), [`nat_lt_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-f31592ac) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

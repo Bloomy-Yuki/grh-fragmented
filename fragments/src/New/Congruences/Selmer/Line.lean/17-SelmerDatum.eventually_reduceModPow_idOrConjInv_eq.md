@@ -46,7 +46,8 @@ content_hash: 2ec7b9df119b
 - [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`continuous_conjGal`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/32-idOrConjInv_true-and-5-more.md#frag-bda7b6fe) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_twistPolynomials`](21-exists_twistPolynomials.md#frag-ca8cb8c9)
 <!-- /frag:links -->
 
 <a id="frag-60a3d302"></a>

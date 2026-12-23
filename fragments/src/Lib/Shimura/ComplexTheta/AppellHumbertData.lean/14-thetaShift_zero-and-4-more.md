@@ -42,6 +42,7 @@ content_hash: e8637440371a
 
 **Depends on:**
 - [`RealComplexForm.thetaShift`, `IsPosRiemann`](10-IsPosRiemann-and-2-more.md#frag-9f8027c5)
+- [`RealComplexForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a)
 - [`RealComplexForm.riemannForm`](07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21)
 - [`riemannForm_def`](08-riemannForm_def.md#frag-fc5d4edb)
 
@@ -69,7 +70,7 @@ TODO(agent): one line saying what this block is.
 lemma thetaShift_zero : B.thetaShift 0 f = f := by
   simp [funext_iff, thetaShift_apply]
 ```
-<sub>`frag:b0571302` · L226–228 · uses [`RealComplexForm.thetaShift`](10-IsPosRiemann-and-2-more.md#frag-9f8027c5)</sub>
+<sub>`frag:b0571302` · L226–228 · uses [`RealComplexForm.thetaShift`](10-IsPosRiemann-and-2-more.md#frag-9f8027c5), [`RealComplexForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
 lemma thetaShift_mul : (B + B').thetaShift u (f * g) = B.thetaShift u f * B'.thetaShift u g := by
   simp [funext_iff, thetaShift_apply, add_div, add_right_comm, exp_add, exp_neg, fieldEq]
 ```
-<sub>`frag:5af721f0` · L231–233 · uses [`RealComplexForm.thetaShift`](10-IsPosRiemann-and-2-more.md#frag-9f8027c5)</sub>
+<sub>`frag:5af721f0` · L231–233 · uses [`RealComplexForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a), [`RealComplexForm.thetaShift`](10-IsPosRiemann-and-2-more.md#frag-9f8027c5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +116,7 @@ TODO(agent): one line saying what this block is.
 lemma thetaShift_pow : (n • B).thetaShift u (f ^ n) = B.thetaShift u f ^ n := by
   simp [funext_iff, thetaShift_apply, exp_add, exp_neg, mul_pow, ← exp_nsmul, mul_div]
 ```
-<sub>`frag:66c25b90` · L236–238 · uses [`RealComplexForm.thetaShift`](10-IsPosRiemann-and-2-more.md#frag-9f8027c5)</sub>
+<sub>`frag:66c25b90` · L236–238 · uses [`RealComplexForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a), [`RealComplexForm.thetaShift`](10-IsPosRiemann-and-2-more.md#frag-9f8027c5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -142,7 +143,7 @@ lemma isPosRiemann_of_re_pos (h_re_pos : ∀ u ≠ (0 : V), 0 < (B u u).re) : Is
   rw [h_two_pi]
   exact add_pos (h_re_pos u hu) (h_re_pos (I • u) (smul_ne_zero I_ne_zero hu))
 ```
-<sub>`frag:405e150d` · L241–247 · uses [`IsPosRiemann`](10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`RealComplexForm.riemannForm`](07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21), [`riemannForm_def`](08-riemannForm_def.md#frag-fc5d4edb)</sub>
+<sub>`frag:405e150d` · L241–247 · uses [`RealComplexForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a), [`IsPosRiemann`](10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`RealComplexForm.riemannForm`](07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21), [`riemannForm_def`](08-riemannForm_def.md#frag-fc5d4edb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -164,7 +165,7 @@ TODO(agent): one line saying what this block is.
 lemma IsPosRiemann.nsmul (h_pos : IsPosRiemann B) {n : ℕ} (hn : n ≠ 0) : IsPosRiemann (n • B) :=
   ⟨fun u hu ↦ by simpa using mul_pos (Nat.cast_pos.2 hn.bot_lt) (h_pos.riemannForm_pos u hu)⟩
 ```
-<sub>`frag:8fe34a1a` · L250–251 · uses [`IsPosRiemann`](10-IsPosRiemann-and-2-more.md#frag-98ceb4fc)</sub>
+<sub>`frag:8fe34a1a` · L250–251 · uses [`IsPosRiemann`](10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`RealComplexForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 41ca00c8c5e9
 
 **Depends on:**
 - [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`formNegEquiv`](03-formNegEquiv.md#frag-8a482b7f)
@@ -66,7 +67,7 @@ lemma formNegEquiv_apply_neg (l : NumberField.InfinitePlace E → N → ℤ)
       ((formNegEquiv S l).symm F).val g = F.val (G.neg g) := rfl
   rw [← h_symm, LinearIsometryEquiv.symm_apply_apply]
 ```
-<sub>`frag:742319f1` · L83–88 · uses [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`formNegEquiv`](03-formNegEquiv.md#frag-8a482b7f), [`G.neg`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/27-G.neg.md#frag-fe0269a3), [`neg`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e)</sub>
+<sub>`frag:742319f1` · L83–88 · uses [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`formNegEquiv`](03-formNegEquiv.md#frag-8a482b7f), [`G.neg`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/27-G.neg.md#frag-fe0269a3), [`neg`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ lemma formNegEquiv_formRep (l : NumberField.InfinitePlace E → N → ℤ) (k : 
       S.neg.formRep (typeKernel l (-s)) k (formNegEquiv S l y) :=
   rfl
 ```
-<sub>`frag:be01f2c9` · L91–96 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`formNegEquiv`](03-formNegEquiv.md#frag-8a482b7f), [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b), [`neg`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e)</sub>
+<sub>`frag:be01f2c9` · L91–96 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`formNegEquiv`](03-formNegEquiv.md#frag-8a482b7f), [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b), [`neg`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: 788d9dd33925
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`chainDeterminant`](05-fragment-and-1-more.md#frag-bd454c9d)
 - [`lowerChainAtLevel_injective`](../ChainNorms.lean/25-lowerChainAtLevel_injective.md#frag-671b19e6) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`targetForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac) · `src/New/UpperBound/Objects/Rows.lean`
@@ -63,7 +65,7 @@ theorem chainDeterminant_pos (ϑ : D.MFoldTwist) : 0 < D.chainDeterminant ϑ := 
     normDet_eq_zero_iff_ker_ne_bot, not_not, ker_eq_bot]
   exact (D.lowerChainAtLevel_injective ϑ).comp D.targetForms.injective_subtype
 ```
-<sub>`frag:eb112249` · L114–121 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`chainDeterminant`](05-fragment-and-1-more.md#frag-bd454c9d), [`lowerChainAtLevel_injective`](../ChainNorms.lean/25-lowerChainAtLevel_injective.md#frag-671b19e6), [`targetForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac)</sub>
+<sub>`frag:eb112249` · L114–121 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`chainDeterminant`](05-fragment-and-1-more.md#frag-bd454c9d), [`lowerChainAtLevel_injective`](../ChainNorms.lean/25-lowerChainAtLevel_injective.md#frag-671b19e6), [`targetForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,8 @@ content_hash: d8473f373d0b
 **Depends on:**
 - [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`floorIndexEnum`, `upperGram`](07-floorModulus-and-2-more.md#frag-c8119e45)
@@ -71,7 +73,7 @@ lemma gram_inclMatrix_floorIndexEnum (a : Fin 𝔰.ϱ) :
     simpa [floorIndexEnum, upperGram, ← ext_iff] using this
   exact ⟨fun c hc h ↦ absurd h hc.ne, fun c hc h ↦ absurd h hc.ne'⟩
 ```
-<sub>`frag:2b84f038` · L334–345 · uses [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`floorIndexEnum`](07-floorModulus-and-2-more.md#frag-c8119e45), [`planeSumGram`](../../../../Lib/General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4), [`upperGram`](07-floorModulus-and-2-more.md#frag-32147c7e), [`gram_inclMatrix`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/28-gram_inclMatrix.md#frag-ca353f9a)</sub>
+<sub>`frag:2b84f038` · L334–345 · uses [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`floorIndexEnum`](07-floorModulus-and-2-more.md#frag-c8119e45), [`planeSumGram`](../../../../Lib/General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

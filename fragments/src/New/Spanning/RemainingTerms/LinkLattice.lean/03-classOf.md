@@ -39,6 +39,9 @@ content_hash: 7015bebb2694
 - [`Shape.MiddleIndex`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IndexNotBelow`](../OrthogonalLifts.lean/02-IndexNotBelow-and-2-more.md#frag-7503c273) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`classCoord`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6a845f93) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 
@@ -73,7 +76,7 @@ coordinates in `(Λ ∩ I^⊥)/(Λ ∩ I)` for the lattice `Λ` of the class `c`
 noncomputable abbrev classOf (t : Matrix 𝔰.BesselIndex ρ E) : Matrix μ ρ (𝔸f E) :=
   q * (S.classCoord c * finAdeleMatrix t)
 ```
-<sub>`frag:95881d72` · L85–97 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IndexNotBelow`](../OrthogonalLifts.lean/02-IndexNotBelow-and-2-more.md#frag-7503c273), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`classCoord`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6a845f93), [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad)</sub>
+<sub>`frag:95881d72` · L85–97 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IndexNotBelow`](../OrthogonalLifts.lean/02-IndexNotBelow-and-2-more.md#frag-7503c273), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`classCoord`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6a845f93) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

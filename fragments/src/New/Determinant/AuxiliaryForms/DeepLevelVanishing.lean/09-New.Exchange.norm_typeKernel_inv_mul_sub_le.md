@@ -38,11 +38,14 @@ content_hash: 74113a491fdf
 
 **Depends on:**
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`New.Exchange.HasDeepLevelSizes`](03-New.Exchange.HasDeepLevelSizes.md#frag-86849234)
 - [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`New.Exchange.typeKernelMajorant`](07-New.Exchange.typeKernelMajorant.md#frag-6ff22386)
+- [`HasLargeGap`, `formalDegree`, `dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`New.Exchange.HasDeepLevelSizes.sixteen_le`, `New.Exchange.HasDeepLevelSizes.beta_le_m`](04-New.Exchange.HasDeepLevelSizes.sixteen_le-and-1-more.md#frag-6cfae239)
 - [`conj`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`_root_.New.formalDegree_pos`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/21-integrable-and-3-more.md#frag-c23a0ed5) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
@@ -76,7 +79,7 @@ lemma New.Exchange.norm_typeKernel_inv_mul_sub_le {l : NumberField.InfinitePlace
     ‖typeKernel l s (u⁻¹ * z) - typeKernel l s z‖ ≤
       (typeKernelMajorant l A (u⁻¹ * z) + typeKernelMajorant l A z) * (β / m) := by
 ```
-<sub>`frag:487e52dd` · L268–280 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`New.Exchange.HasDeepLevelSizes`](03-New.Exchange.HasDeepLevelSizes.md#frag-86849234), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`New.Exchange.typeKernelMajorant`](07-New.Exchange.typeKernelMajorant.md#frag-6ff22386)</sub>
+<sub>`frag:487e52dd` · L268–280 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`New.Exchange.HasDeepLevelSizes`](03-New.Exchange.HasDeepLevelSizes.md#frag-86849234), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`New.Exchange.typeKernelMajorant`](07-New.Exchange.typeKernelMajorant.md#frag-6ff22386) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +132,7 @@ TODO(agent): one line saying what this block is.
     _ ≤ deg * ((decay (u⁻¹ * z) + decay z) * (β / m)) := by gcongr
     _ = _ := by rw [majorant_eq, majorant_eq, ← mul_add, mul_assoc]
 ```
-<sub>`frag:79c2e432` · L282–314 · uses [`New.Exchange.HasDeepLevelSizes.sixteen_le`](04-New.Exchange.HasDeepLevelSizes.sixteen_le-and-1-more.md#frag-6cfae239), [`New.Exchange.HasDeepLevelSizes.beta_le_m`](04-New.Exchange.HasDeepLevelSizes.sixteen_le-and-1-more.md#frag-066f0003), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`conj`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72), [`_root_.New.formalDegree_pos`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/21-integrable-and-3-more.md#frag-c23a0ed5), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`New.Exchange.typeKernelMajorant`](07-New.Exchange.typeKernelMajorant.md#frag-6ff22386) +2 more</sub>
+<sub>`frag:79c2e432` · L282–314 · uses [`New.Exchange.HasDeepLevelSizes.sixteen_le`](04-New.Exchange.HasDeepLevelSizes.sixteen_le-and-1-more.md#frag-6cfae239), [`New.Exchange.HasDeepLevelSizes.beta_le_m`](04-New.Exchange.HasDeepLevelSizes.sixteen_le-and-1-more.md#frag-066f0003), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`conj`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72), [`_root_.New.formalDegree_pos`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/21-integrable-and-3-more.md#frag-c23a0ed5) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

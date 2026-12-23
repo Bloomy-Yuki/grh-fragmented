@@ -38,6 +38,7 @@ content_hash: 56b79a7fc171
 
 **Depends on:**
 - [`Lagrangian`](02-CompleteSplitting-and-2-more.md#frag-b1d7922b)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Lagrangian.chosenSplitting`, `Lagrangian.completeSplitting`](09-Lagrangian.completeSplitting-and-2-more.md#frag-79fee6d0)
 
 **Used by:**
@@ -58,7 +59,7 @@ lemma Lagrangian.lagrangian_chosenSplitting (L : Lagrangian S) :
     L.chosenSplitting.lagrangian = L :=
   L.completeSplitting.property
 ```
-<sub>`frag:2ffbcd05` · L204–206 · uses [`Lagrangian`](02-CompleteSplitting-and-2-more.md#frag-b1d7922b), [`Lagrangian.chosenSplitting`](09-Lagrangian.completeSplitting-and-2-more.md#frag-79fee6d0), [`Lagrangian.completeSplitting`](09-Lagrangian.completeSplitting-and-2-more.md#frag-e9280fbc)</sub>
+<sub>`frag:2ffbcd05` · L204–206 · uses [`Lagrangian`](02-CompleteSplitting-and-2-more.md#frag-b1d7922b), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Lagrangian.chosenSplitting`](09-Lagrangian.completeSplitting-and-2-more.md#frag-79fee6d0), [`Lagrangian.completeSplitting`](09-Lagrangian.completeSplitting-and-2-more.md#frag-e9280fbc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -125,7 +125,7 @@ TODO(agent): one line saying what this block is.
       _ = q s * ∑ j ∈ T, p j.1 * q j.2 := by
         simp [h_elem, show q' s = q s from rfl]
 ```
-<sub>`frag:69f63d59` · L923–963 · uses [`tensorInl`](39-tensorInl-and-1-more.md#frag-272fb0c8), [`tensorInr`](39-tensorInl-and-1-more.md#frag-56fa5ba4), [`polyEval`](28-polyEval-and-1-more.md#frag-9b5e37db), [`map_aeval_of_forall_eq`](30-map_aeval_of_forall_eq.md#frag-a3eadd45)</sub>
+<sub>`frag:69f63d59` · L923–963 · uses [`tensorInl`](39-tensorInl-and-1-more.md#frag-272fb0c8), [`tensorInr`](39-tensorInl-and-1-more.md#frag-56fa5ba4), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`polyEval`](28-polyEval-and-1-more.md#frag-9b5e37db), [`map_aeval_of_forall_eq`](30-map_aeval_of_forall_eq.md#frag-a3eadd45)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

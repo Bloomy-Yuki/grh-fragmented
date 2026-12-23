@@ -40,6 +40,7 @@ content_hash: cf4c871711a3
 - [`weilDeriv`](../Basic.lean/05-raiseOp-and-4-more.md#frag-8613b894) · `src/Lib/Weil/Fock/Basic.lean`
 - [`unitaryLie`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/02-unitaryLie.md#frag-c4288e17) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`expU`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/03-expU.md#frag-05801e13) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsDerivedAction`](../../../DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`detTwist`](15-detTwist.md#frag-5541725f)
@@ -73,7 +74,7 @@ lemma isDerivedAction_detTwist {ρ : GlModule R (MvPolynomial C ℂ)}
       (f (expU Y) : Matrix C C ℂ) = c • F (NormedSpace.exp (c • (Y : Matrix R R ℂ)))) :
     IsDerivedAction (detTwist f γ) (polyVector ε') ρ := by
 ```
-<sub>`frag:291ad564` · L422–431 · uses [`GlModule`](../../../DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`weilDeriv`](../Basic.lean/05-raiseOp-and-4-more.md#frag-8613b894), [`unitaryLie`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/02-unitaryLie.md#frag-c4288e17), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`expU`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/03-expU.md#frag-05801e13), [`IsDerivedAction`](../../../DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb), [`detTwist`](15-detTwist.md#frag-5541725f), [`polyVector`](../Basic.lean/26-polyVector.md#frag-5dc10160)</sub>
+<sub>`frag:291ad564` · L422–431 · uses [`GlModule`](../../../DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`weilDeriv`](../Basic.lean/05-raiseOp-and-4-more.md#frag-8613b894), [`unitaryLie`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/02-unitaryLie.md#frag-c4288e17), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`expU`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/03-expU.md#frag-05801e13), [`IsDerivedAction`](../../../DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb), [`detTwist`](15-detTwist.md#frag-5541725f) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +112,7 @@ TODO(agent): one line saying what this block is.
     hasDerivAt_realWeil (by rw [h_one, map_one]) h_f P
   exact (h_zpow.smul h_weil).congr_deriv (by simp [hρ, smul_smul])
 ```
-<sub>`frag:c3274f90` · L433–450 · uses [`expU`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/03-expU.md#frag-05801e13), [`New.hasDerivAt_det_of_eq_one`](../../../General/LinearAlgebra/MatricesNearIdentity.lean/02-New.hasDerivAt_det_of_eq_one.md#frag-f3d077bc), [`realWeil`](../Basic.lean/22-fockSpace-and-4-more.md#frag-43bbac1f), [`polyVector`](../Basic.lean/26-polyVector.md#frag-5dc10160), [`weilDeriv`](../Basic.lean/05-raiseOp-and-4-more.md#frag-8613b894), [`hasDerivAt_realWeil`](../PolynomialVectors.lean/19-hasDerivAt_realWeil.md#frag-645bdce3)</sub>
+<sub>`frag:c3274f90` · L433–450 · uses [`expU`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/03-expU.md#frag-05801e13), [`New.hasDerivAt_det_of_eq_one`](../../../General/LinearAlgebra/MatricesNearIdentity.lean/02-New.hasDerivAt_det_of_eq_one.md#frag-f3d077bc), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`realWeil`](../Basic.lean/22-fockSpace-and-4-more.md#frag-43bbac1f), [`polyVector`](../Basic.lean/26-polyVector.md#frag-5dc10160), [`weilDeriv`](../Basic.lean/05-raiseOp-and-4-more.md#frag-8613b894), [`hasDerivAt_realWeil`](../PolynomialVectors.lean/19-hasDerivAt_realWeil.md#frag-645bdce3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

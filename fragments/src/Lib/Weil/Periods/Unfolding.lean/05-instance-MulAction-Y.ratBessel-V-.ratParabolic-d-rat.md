@@ -37,6 +37,8 @@ content_hash: 25f3c329f4a0
 
 **Depends on:**
 - [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.ratParabolic`](../ConstantTerm.lean/11-Space.ratParabolic-and-4-more.md#frag-8fe972f7) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200) · `src/Lib/Weil/Periods/Grading.lean`
@@ -62,7 +64,7 @@ noncomputable instance :
   one_smul := by simp [forall_mk, HSMul.hSMul, ratSubst]
   mul_smul := by simp [forall_mk, HSMul.hSMul, ratSubst, Matrix.mul_assoc]
 ```
-<sub>`frag:055fbea4` · L115–120 · uses [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114), [`Space.ratParabolic`](../ConstantTerm.lean/11-Space.ratParabolic-and-4-more.md#frag-8fe972f7), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200), [`ratSubst`](03-ratSubst.md#frag-d14607c5), [`nonnegMaps_le_comap_ratSubst`](04-nonnegMaps_le_comap_ratSubst.md#frag-a1cb82f4)</sub>
+<sub>`frag:055fbea4` · L115–120 · uses [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.ratParabolic`](../ConstantTerm.lean/11-Space.ratParabolic-and-4-more.md#frag-8fe972f7), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200), [`ratSubst`](03-ratSubst.md#frag-d14607c5), [`nonnegMaps_le_comap_ratSubst`](04-nonnegMaps_le_comap_ratSubst.md#frag-a1cb82f4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

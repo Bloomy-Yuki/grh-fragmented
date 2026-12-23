@@ -38,10 +38,10 @@ content_hash: 0bb7d0202632
 
 **Depends on:**
 - [`IsThetaStructure`](20-IsThetaStructure.md#frag-d128137f)
+- [`IsLinearSystem`](../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`New.HasConstFunctions`](../AbelianScheme/Basic.lean/25-New.HasConstFunctions.md#frag-2dd532d3) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`coordSection`, `IsSectionLift`](03-IsSectionLift-and-2-more.md#frag-c866a1c5)
-- [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
-- [`IsLinearSystem`](../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`IsAdditive`](../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-6cb39543) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`LineBundle.picClass`](../../General/Geometry/LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357) · `src/Lib/General/Geometry/LineBundles.lean`
@@ -49,6 +49,7 @@ content_hash: 0bb7d0202632
 - [`translation`](../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-0e6ec9b5) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsThetaStructure.pull_eq_of_intertwines`](21-IsThetaStructure.pull_eq_of_intertwines.md#frag-990ff0a2)
+- [`IsSectionLift.exists_eq_smul`](15-IsSectionLift.exists_eq_smul.md#frag-831a695b)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -76,7 +77,7 @@ lemma IsThetaStructure.pull_eq_of_picClass_eq (h : IsThetaStructure Lg η hN c) 
     (hη : ∀ s : H, η s ≫ f = η' s) (h_cls : N.picClass = N'.picClass.pull f.left) :
     N'.pull f.left = N := by
 ```
-<sub>`frag:52ce546d` · L482–494 · uses [`IsThetaStructure`](20-IsThetaStructure.md#frag-d128137f), [`New.HasConstFunctions`](../AbelianScheme/Basic.lean/25-New.HasConstFunctions.md#frag-2dd532d3), [`coordSection`](03-IsSectionLift-and-2-more.md#frag-c866a1c5), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsLinearSystem`](../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af), [`IsAdditive`](../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-6cb39543), [`LineBundle.picClass`](../../General/Geometry/LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b), [`pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357)</sub>
+<sub>`frag:52ce546d` · L482–494 · uses [`IsThetaStructure`](20-IsThetaStructure.md#frag-d128137f), [`IsLinearSystem`](../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`New.HasConstFunctions`](../AbelianScheme/Basic.lean/25-New.HasConstFunctions.md#frag-2dd532d3), [`coordSection`](03-IsSectionLift-and-2-more.md#frag-c866a1c5), [`IsAdditive`](../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-6cb39543), [`LineBundle.picClass`](../../General/Geometry/LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b), [`pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -138,7 +139,7 @@ TODO(agent): one line saying what this block is.
   simpa [U'_coord, h'.neg_eq_swap, two_smul, ((c' s).val_isUnit s).smul_left_cancel] using
     h_transfer s (coordSection hN' (-s))
 ```
-<sub>`frag:663f2a70` · L496–537 · uses [`exists_isSectionLift`](09-exists_isSectionLift.md#frag-9a36d89e), [`translation`](../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-0e6ec9b5), [`IsSectionLift`](03-IsSectionLift-and-2-more.md#frag-8dead5ab), [`IsThetaStructure`](20-IsThetaStructure.md#frag-d128137f), [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`coordSection`](03-IsSectionLift-and-2-more.md#frag-c866a1c5), [`IsThetaStructure.pull_eq_of_intertwines`](21-IsThetaStructure.pull_eq_of_intertwines.md#frag-990ff0a2)</sub>
+<sub>`frag:663f2a70` · L496–537 · uses [`exists_isSectionLift`](09-exists_isSectionLift.md#frag-9a36d89e), [`translation`](../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-0e6ec9b5), [`IsSectionLift`](03-IsSectionLift-and-2-more.md#frag-8dead5ab), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsThetaStructure`](20-IsThetaStructure.md#frag-d128137f), [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`coordSection`](03-IsSectionLift-and-2-more.md#frag-c866a1c5), [`IsLinearSystem`](../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

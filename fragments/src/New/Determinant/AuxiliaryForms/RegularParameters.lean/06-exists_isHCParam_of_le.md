@@ -38,6 +38,7 @@ content_hash: 42315355fb51
 **Depends on:**
 - [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsHCParam`, `hcParameter`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
+- [`HasGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`exists_eq_add_card_add_sum_Ioc`](05-exists_eq_add_card_add_sum_Ioc.md#frag-1c422d5b)
 - [`diagramWeight_apply`](../../../../Lib/GLn/SchurModule/Basic.lean/32-diagramWeight_apply-and-4-more.md#frag-ffa56f9e) · `src/Lib/GLn/SchurModule/Basic.lean`
 
@@ -67,7 +68,7 @@ lemma exists_isHCParam_of_le {s : n → ℤˣ} (κ : Φ → ℕ → ℕ) {e : Φ
       IsHCParam f (fun w : Φ ↦ e w + f w (Fintype.card n)) l ∧
       ∀ w : Φ, ∀ k > Fintype.card n, f w k = κ w k := by
 ```
-<sub>`frag:63656fc0` · L129–139 · uses [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`IsHCParam`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a)</sub>
+<sub>`frag:63656fc0` · L129–139 · uses [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`IsHCParam`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`HasGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

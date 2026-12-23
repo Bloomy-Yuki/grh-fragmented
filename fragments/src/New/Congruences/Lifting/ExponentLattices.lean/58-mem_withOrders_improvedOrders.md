@@ -39,11 +39,15 @@ content_hash: 9941a34c6c16
 **Depends on:**
 - [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`withOrders`](13-withOrders.md#frag-d076e758)
 - [`invariantsMod`](52-instance-Module-Z_-p-L.kisinLoc-and-2-more.md#frag-c6991373)
 - [`improvedOrders`](54-improvedOrders.md#frag-b63afd70)
 - [`mem_withOrders_iff`](22-mem_withOrders_iff-and-3-more.md#frag-aa604738)
 - [`localFieldOf`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/19-localFieldOf.md#frag-662c297b) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`valueAt`](../../../../Lib/PadicHodge/Kisin/Modules.lean/15-valueAt.md#frag-4ebf202c) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`hodgeFil`](../../../../Lib/PadicHodge/TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e) · `src/Lib/PadicHodge/TateSen.lean`
 - [`mem_invariantsMod_withOrders_iff`](57-mem_invariantsMod_withOrders_iff.md#frag-948fa1bd)
@@ -80,7 +84,7 @@ lemma mem_withOrders_improvedOrders {i : Letter} {x : L.Ambient} {lo hi : ℕ �
     (hx : x ∈ L.withOrders i lo) (h_inv : x ∈ invariantsMod (L.withOrders i hi)) :
     x ∈ L.withOrders i (improvedOrders lo hi) := by
 ```
-<sub>`frag:c942aa2f` · L1112–1120 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`withOrders`](13-withOrders.md#frag-d076e758), [`invariantsMod`](52-instance-Module-Z_-p-L.kisinLoc-and-2-more.md#frag-c6991373), [`improvedOrders`](54-improvedOrders.md#frag-b63afd70)</sub>
+<sub>`frag:c942aa2f` · L1112–1120 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`withOrders`](13-withOrders.md#frag-d076e758), [`invariantsMod`](52-instance-Module-Z_-p-L.kisinLoc-and-2-more.md#frag-c6991373), [`improvedOrders`](54-improvedOrders.md#frag-b63afd70)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +117,7 @@ TODO(agent): one line saying what this block is.
       coe_mem_hodgeFil_iff.1 h_min (min_pos_of_improvedOrders_pos h_pos)
   exact (sub_mem_iff_left _ h_const).1 (hodgeFil_anti improvedOrders_le h_close)
 ```
-<sub>`frag:0bca506f` · L1122–1134 · uses [`mem_withOrders_iff`](22-mem_withOrders_iff-and-3-more.md#frag-aa604738), [`localFieldOf`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/19-localFieldOf.md#frag-662c297b), [`valueAt`](../../../../Lib/PadicHodge/Kisin/Modules.lean/15-valueAt.md#frag-4ebf202c), [`hodgeFil`](../../../../Lib/PadicHodge/TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e), [`mem_invariantsMod_withOrders_iff`](57-mem_invariantsMod_withOrders_iff.md#frag-948fa1bd), [`BdR`](../../../../Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`hodgeFil_anti`](../../../../Lib/PadicHodge/TateSen.lean/12-mem_hodgeFil-and-3-more.md#frag-f3cdb36c), [`improvedOrders`](54-improvedOrders.md#frag-b63afd70) +3 more</sub>
+<sub>`frag:0bca506f` · L1122–1134 · uses [`mem_withOrders_iff`](22-mem_withOrders_iff-and-3-more.md#frag-aa604738), [`localFieldOf`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/19-localFieldOf.md#frag-662c297b), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`valueAt`](../../../../Lib/PadicHodge/Kisin/Modules.lean/15-valueAt.md#frag-4ebf202c), [`hodgeFil`](../../../../Lib/PadicHodge/TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e), [`mem_invariantsMod_withOrders_iff`](57-mem_invariantsMod_withOrders_iff.md#frag-948fa1bd), [`BdR`](../../../../Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

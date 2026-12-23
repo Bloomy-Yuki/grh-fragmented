@@ -37,7 +37,9 @@ content_hash: a1803e77bd1e
 **Source:** [`src/Lib/PadicHodge/Kisin/Modules.lean` L610–623](../../../../../../src/Lib/PadicHodge/Kisin/Modules.lean#L610-L623) · **File overview:** [Modules.lean](README.md)
 
 **Depends on:**
-- [`Functional`](09-Letter.stepBack-and-6-more.md#frag-c484559e)
+- [`Functional`, `Ambient`](09-Letter.stepBack-and-6-more.md#frag-c484559e)
+- [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7)
+- [`Coeffs`](06-Coeffs.md#frag-44653798)
 - [`basisValues`](29-basisValues.md#frag-6774cb58)
 - [`fracSpan`](14-formsOfType-and-3-more.md#frag-e6eeb749)
 - [`mk`](../../ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
@@ -48,6 +50,7 @@ content_hash: a1803e77bd1e
 - [`equivariant_iff_basisValues`](../FrameTheorem.lean/03-equivariant_iff_basisValues.md#frag-fc8faeb0) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`form_gal_smul`](34-form_gal_smul.md#frag-9e108ddf)
 - [`apply_mem_hodgeFil_of_forall_formsOfType`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/06-apply_mem_hodgeFil_of_forall_formsOfType.md#frag-ce9ee5c5) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`sum_coeff_smul_conjForm_apply_eq_zero`](../../../../New/Congruences/Lifting/TameCharts.lean/04-sum_coeff_smul_conjForm_apply_eq_zero.md#frag-e9f0994f) · `src/New/Congruences/Lifting/TameCharts.lean`
 <!-- /frag:links -->
 
 <a id="frag-0e3b017f"></a>
@@ -66,7 +69,7 @@ TODO(agent): one line saying what this block is.
 lemma apply_eq_of_mem_fracSpan (f f' : L.Functional) (h_values : basisValues f = basisValues f') :
     x ∈ L.fracSpan → f x = f' x := by
 ```
-<sub>`frag:0e3b017f` · L610–615 · uses [`Functional`](09-Letter.stepBack-and-6-more.md#frag-c484559e), [`basisValues`](29-basisValues.md#frag-6774cb58), [`fracSpan`](14-formsOfType-and-3-more.md#frag-e6eeb749)</sub>
+<sub>`frag:0e3b017f` · L610–615 · uses [`Functional`](09-Letter.stepBack-and-6-more.md#frag-c484559e), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`basisValues`](29-basisValues.md#frag-6774cb58), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`fracSpan`](14-formsOfType-and-3-more.md#frag-e6eeb749)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +96,7 @@ TODO(agent): one line saying what this block is.
   have h_smul : f (r • x) = f' (r • x) := f.eqOn_span h_eqOn (ainfLattice_eq_span_basis.le hrx)
   simpa [smul_right_inj, show r ≠ 0 by simpa using hr] using h_smul
 ```
-<sub>`frag:1ac46245` · L617–623 · uses [`mk`](../../ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d), [`overZp`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`basisValues`](29-basisValues.md#frag-6774cb58), [`ainfLattice_eq_span_basis`](30-ainfLattice_eq_span_basis.md#frag-025b4596)</sub>
+<sub>`frag:1ac46245` · L617–623 · uses [`mk`](../../ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d), [`overZp`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`basisValues`](29-basisValues.md#frag-6774cb58), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`ainfLattice_eq_span_basis`](30-ainfLattice_eq_span_basis.md#frag-025b4596)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

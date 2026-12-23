@@ -49,12 +49,14 @@ content_hash: da55a8f759ba
 - [`nonInducedPlaces`](../SetupAtLevel.lean/02-nonInducedPlaces.md#frag-dadef0a9) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
 - [`liftAtN`](08-schrodingerOpAtN-and-2-more.md#frag-8b65b73b)
 - [`charDatum`, `lastColDatum`](../../Objects/LiftLawsModuloN.lean/20-lastRowDatum-and-5-more.md#frag-0ec29bda) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`Space.vacuumProjFinPart`, `schrodingerOpAt`](../../Objects/Columns.lean/07-Space.vacuumProjFinPart-and-3-more.md#frag-94bba48c) · `src/New/UpperBound/Objects/Columns.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06) · `src/New/UpperBound/Objects/Columns.lean`
 - [`smoothFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/03-smoothFormRep.md#frag-15e06883) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`schrodingerOpAt`](../../Objects/Columns.lean/07-Space.vacuumProjFinPart-and-3-more.md#frag-70f0f82e) · `src/New/UpperBound/Objects/Columns.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`liftFn`](../../Objects/LiftLawsModuloN.lean/18-ramified-and-1-more.md#frag-957219e5) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
 - [`diagN`](../../Objects/LiftLawsModuloN.lean/05-diagN-and-2-more.md#frag-de206628) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
 - [`liftCharAtN`](06-liftCharAtN.md#frag-66b1feb8)
@@ -65,6 +67,7 @@ content_hash: da55a8f759ba
 - [`isSplitLevel_nonInducedPlaces`](../SetupAtLevel.lean/04-isSplitLevel_nonInducedPlaces.md#frag-7a783fd8) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
 - [`isSplitLevel_piNPlaces`](../../Objects/Columns.lean/30-isSplitLevel_piNPlaces.md#frag-bd5febb1) · `src/New/UpperBound/Objects/Columns.lean`
 - [`liftInPairs_tmul`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/16-liftInPairs_tmul.md#frag-ff697fb7) · `src/Lib/General/LinearAlgebra/TensorChains.lean`
+- [`embFin`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain`](15-doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain.md#frag-4f5f822f)
@@ -124,7 +127,7 @@ lemma liftInPairs_gluedDoubleLiftDatum (v : ∀ j : ℕ, (D.homX j).finitePart) 
           D.liftAtN ϑ (2 * i + 1) (v (2 * i + 1)) (charDatum y) ∘ₗ
           D.liftAtN ϑ (2 * i) (v (2 * i)) (lastColDatum y) := by
 ```
-<sub>`frag:e62560e9` · L373–392 · uses [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`liftInPairs`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/08-liftInPairs-and-1-more.md#frag-861422f2), [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f), [`gluedDoubleLiftDatum`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-b94b522b), [`piNPlaces`](../../Objects/Columns.lean/28-piNPlaces.md#frag-83b44058), [`gluedFactor`](12-gluedFactor.md#frag-bdb672f8), [`formRepAtN`](../SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-1c800936), [`diagNInv`](../../Objects/LiftLawsModuloN.lean/11-diagNInv-and-2-more.md#frag-c23d2649) +5 more</sub>
+<sub>`frag:e62560e9` · L373–392 · uses [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`liftInPairs`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/08-liftInPairs-and-1-more.md#frag-861422f2), [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f), [`gluedDoubleLiftDatum`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-b94b522b), [`piNPlaces`](../../Objects/Columns.lean/28-piNPlaces.md#frag-83b44058), [`gluedFactor`](12-gluedFactor.md#frag-bdb672f8), [`formRepAtN`](../SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-1c800936), [`diagNInv`](../../Objects/LiftLawsModuloN.lean/11-diagNInv-and-2-more.md#frag-c23d2649) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -176,7 +179,7 @@ TODO(agent): one line saying what this block is.
     TensorChain.liftInPairs_tmul, lastColDatum, charDatum, h_first, h_second]
   simp [ρ.self_inv_apply, gluedFactor, smul_smul, Units.smul_def]
 ```
-<sub>`frag:550698a3` · L394–425 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06), [`smoothFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/03-smoothFormRep.md#frag-15e06883), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`nonInducedPlaces`](../SetupAtLevel.lean/02-nonInducedPlaces.md#frag-dadef0a9), [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f) +21 more</sub>
+<sub>`frag:550698a3` · L394–425 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06), [`smoothFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/03-smoothFormRep.md#frag-15e06883), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`nonInducedPlaces`](../SetupAtLevel.lean/02-nonInducedPlaces.md#frag-dadef0a9), [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f) +23 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,7 @@ content_hash: 72cdf3419566
 **Depends on:**
 - [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Ambient`, `Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Hom`, `Hom.wittMap`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-4805e9ab) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`withOrders`](13-withOrders.md#frag-d076e758)
@@ -70,7 +71,7 @@ lemma Hom.wittMap_mem_withOrders {i : Letter} {c : ℕ → ℤ → ℤ} {L' : Ju
     (F : L.Hom L') (hU : L'.jumpSet ≤ L.jumpSet) (hx : x ∈ L.withOrders i c) :
     F.wittMap x ∈ L'.withOrders i c := by
 ```
-<sub>`frag:07508b20` · L537–542 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`Hom`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-4805e9ab), [`withOrders`](13-withOrders.md#frag-d076e758), [`Hom.wittMap`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-3dd3297f)</sub>
+<sub>`frag:07508b20` · L537–542 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`Hom`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-4805e9ab), [`withOrders`](13-withOrders.md#frag-d076e758), [`Hom.wittMap`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-3dd3297f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +99,7 @@ TODO(agent): one line saying what this block is.
       ⟨F.comp_wittMap_mem_forms hμ.1, fun t ↦ by simpa using hμ.2 _⟩
     simpa [← valueAt_comp_wittMap] using h_exp a u (hU _ hu) _ h_pull
 ```
-<sub>`frag:74d1598b` · L544–551 · uses [`mem_withOrders_iff`](22-mem_withOrders_iff-and-3-more.md#frag-aa604738), [`Hom.wittMap_mem_kisinLocAinf`](18-Hom.wittMap_mem_kisinLocAinf.md#frag-8c487916), [`mem_letterPart_iff_letterProj`](../../../../Lib/PadicHodge/Kisin/Modules.lean/25-mem_letterPart_iff_letterProj.md#frag-43ebac39), [`Hom.wittMap_letterProj`](../../../../Lib/PadicHodge/Kisin/Modules.lean/20-mem_letterPart_iff_mulZeta-and-2-more.md#frag-09f509d6), [`Hom.wittMap`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-3dd3297f), [`formsOfType`](../../../../Lib/PadicHodge/Kisin/Modules.lean/14-formsOfType-and-3-more.md#frag-dd0c720e), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705), [`Hom.comp_wittMap_mem_forms`](../../../../Lib/PadicHodge/Kisin/Modules.lean/16-Hom.wittMap_smul-and-2-more.md#frag-fc02f77f) +1 more</sub>
+<sub>`frag:74d1598b` · L544–551 · uses [`mem_withOrders_iff`](22-mem_withOrders_iff-and-3-more.md#frag-aa604738), [`Hom.wittMap_mem_kisinLocAinf`](18-Hom.wittMap_mem_kisinLocAinf.md#frag-8c487916), [`mem_letterPart_iff_letterProj`](../../../../Lib/PadicHodge/Kisin/Modules.lean/25-mem_letterPart_iff_letterProj.md#frag-43ebac39), [`Hom.wittMap_letterProj`](../../../../Lib/PadicHodge/Kisin/Modules.lean/20-mem_letterPart_iff_mulZeta-and-2-more.md#frag-09f509d6), [`Hom.wittMap`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-3dd3297f), [`formsOfType`](../../../../Lib/PadicHodge/Kisin/Modules.lean/14-formsOfType-and-3-more.md#frag-dd0c720e), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

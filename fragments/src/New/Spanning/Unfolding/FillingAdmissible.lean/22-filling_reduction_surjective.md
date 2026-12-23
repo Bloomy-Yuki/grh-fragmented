@@ -37,6 +37,8 @@ content_hash: aa93c3e72d46
 
 **Depends on:**
 - [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`shape`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-e406cbec) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
@@ -68,7 +70,7 @@ lemma filling_reduction_surjective : Function.Surjective D.filling.reduction := 
     ⟨lift.2, reduceFamily_liftResidue (w := D.chosenPlace) (Sigma.uncurry x)⟩
   exact ⟨⟨D.filling_fits.finiteEquiv lift.1, h_mem⟩, h_reduction⟩
 ```
-<sub>`frag:4d1af852` · L625–633 · uses [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`shape`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-e406cbec), [`liftResidue`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/39-liftResidue.md#frag-5c7cc126), [`chosenPlace`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-d3217e5a), [`filling_fits`](02-filling_fits.md#frag-4a38336f), [`reduceFamily_liftResidue`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/40-liftResidue_mem_supportedOn-and-1-more.md#frag-07e7ac40)</sub>
+<sub>`frag:4d1af852` · L625–633 · uses [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`shape`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-e406cbec), [`liftResidue`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/39-liftResidue.md#frag-5c7cc126), [`chosenPlace`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-d3217e5a) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

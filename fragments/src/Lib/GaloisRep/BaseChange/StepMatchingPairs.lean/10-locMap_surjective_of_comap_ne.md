@@ -37,6 +37,7 @@ content_hash: fce06951bd5b
 
 **Depends on:**
 - [`FinPlace.comap`, `FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`finAdeleIncl`, `adeleMap`](../../../Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-2fe2293e) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
@@ -65,7 +66,7 @@ lemma locMap_surjective_of_comap_ne [IsGalois E E']
     (h_moved : ∀ g ≠ (1 : Gal(E'/E)), u.comap g ≠ u) :
     Function.Surjective (locMap (algebraMap E E') (Eq.refl (u.below E))) := by
 ```
-<sub>`frag:2c389f5e` · L320–324 · uses [`FinPlace.comap`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4), [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620)</sub>
+<sub>`frag:2c389f5e` · L320–324 · uses [`FinPlace.comap`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
     · simp +contextual [h_moved, adeleMap_apply]
   exact ⟨_, (congrArg (evalAt u) h_norm).trans h_prod⟩
 ```
-<sub>`frag:2dd824a5` · L326–337 · uses [`finAdeleIncl`](../../../Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-2fe2293e), [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a), [`singleAdele`](../../../Adelic/Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab), [`adeleMap`](../../../Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-9d3b8de9), [`finAdeleIncl_adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/24-adeleNorm_finAdeleIncl-and-1-more.md#frag-ad416c9e), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`adeleMap_id`](../../../Adelic/Adeles/Basic.lean/79-FinPlace.mem_comap-and-2-more.md#frag-3100ee01), [`adeleMap_apply`](../../../Adelic/Adeles/Basic.lean/27-adeleMap_apply-and-2-more.md#frag-987c1407)</sub>
+<sub>`frag:2dd824a5` · L326–337 · uses [`finAdeleIncl`](../../../Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-2fe2293e), [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a), [`singleAdele`](../../../Adelic/Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`adeleMap`](../../../Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-9d3b8de9), [`finAdeleIncl_adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/24-adeleNorm_finAdeleIncl-and-1-more.md#frag-ad416c9e), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`adeleMap_id`](../../../Adelic/Adeles/Basic.lean/79-FinPlace.mem_comap-and-2-more.md#frag-3100ee01) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

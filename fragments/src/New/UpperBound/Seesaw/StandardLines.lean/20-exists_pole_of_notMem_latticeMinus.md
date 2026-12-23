@@ -39,6 +39,8 @@ content_hash: d97e06c53e44
 **Depends on:**
 - [`𝔸f`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Grading.SpansLattice`](../AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`latticePlus`, `latticeMinus`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-2486e290) · `src/Lib/Weil/Periods/PointLattice.lean`
 - [`lineIdele`](02-lineIdele-and-1-more.md#frag-c5e94e0b)
@@ -74,7 +76,7 @@ lemma exists_pole_of_notMem_latticeMinus {y : ι → 𝔸f E} (hL : Y.SpansLatti
     ∃ (m : Fin s) (w : FinPlace E), m = m.rev ∧ (w ∈ P ∨ star w ∈ P) ∧
       1 < v (((lineIdele a u m)⁻¹.val * y (Y.indexEquiv (.inr m))) w) := by
 ```
-<sub>`frag:5744049e` · L506–516 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Grading.SpansLattice`](../AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333), [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`latticePlus`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-2486e290), [`latticeMinus`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-99b3d72f), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`lineIdele`](02-lineIdele-and-1-more.md#frag-c5e94e0b)</sub>
+<sub>`frag:5744049e` · L506–516 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Grading.SpansLattice`](../AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`latticePlus`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-2486e290), [`latticeMinus`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-99b3d72f) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +111,7 @@ TODO(agent): one line saying what this block is.
         hπ.v_algebraMap, ite_eq_right hw, one_mul] using mem_Ô.1 (hy_line m) w)
   exact ⟨m, w, hm, hw, h_pole⟩
 ```
-<sub>`frag:ee2254d8` · L518–532 · uses [`mem_latticePlus_iff`](15-mem_latticePlus_iff.md#frag-6cbd8543), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`lineIdele`](02-lineIdele-and-1-more.md#frag-c5e94e0b), [`mem_latticeMinus_iff`](14-mem_latticeMinus_iff.md#frag-a86a80a3), [`mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4), [`finAdele_mul_apply`](../../../../Lib/Adelic/Adeles/Basic.lean/55-finAdele_mul_apply.md#frag-3ba5d860), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Seesaw.IsSplitSquarefree.v_algebraMap`](06-Seesaw.IsSplitSquarefree.v_algebraMap.md#frag-623f4179)</sub>
+<sub>`frag:ee2254d8` · L518–532 · uses [`mem_latticePlus_iff`](15-mem_latticePlus_iff.md#frag-6cbd8543), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`lineIdele`](02-lineIdele-and-1-more.md#frag-c5e94e0b), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`mem_latticeMinus_iff`](14-mem_latticeMinus_iff.md#frag-a86a80a3), [`mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

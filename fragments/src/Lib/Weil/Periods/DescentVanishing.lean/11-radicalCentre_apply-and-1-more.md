@@ -100,7 +100,7 @@ lemma hasSum_thetaTerm (h : G E t) :
     HasSum (fun x : Matrix m p E ↦ D.thetaTerm V a b f g x h) (pairTheta W V a b f (g, h)) :=
   D.hasSum_theta_homSlice V (pairWeil W V a b (g, h) f)
 ```
-<sub>`frag:0d53f3e4` · L208–212 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`thetaTerm`](../../DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-cc943f5b), [`pairTheta`](../../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0), [`hasSum_theta_homSlice`](../../DualPair/MixedModel.lean/10-homSlice_eq_slice-and-1-more.md#frag-49e870c1), [`pairWeil`](../../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470)</sub>
+<sub>`frag:0d53f3e4` · L208–212 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`thetaTerm`](../../DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-cc943f5b), [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`pairTheta`](../../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

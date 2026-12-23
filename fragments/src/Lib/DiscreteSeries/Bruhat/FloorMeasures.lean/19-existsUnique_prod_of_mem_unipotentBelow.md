@@ -38,6 +38,8 @@ content_hash: d6b39ccda1da
 
 **Depends on:**
 - [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorUnipotent`](../FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`eq_one_of_mem_floorGroup_inf`](../FloorGroups.lean/21-eq_one_of_mem_floorGroup_inf.md#frag-821bf1da) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`floorGroup_zero`, `unipotentBelow_le_partialUnitriangularGroup`, `unipotentBelow_le_succ`](../FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-ef84e900) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -65,7 +67,7 @@ pair, ϱ for the last vector z of the middle block, and ϱ + 1 for the other mid
 lemma existsUnique_prod_of_mem_unipotentBelow {j : ℕ} {u : T.G} (hu : u ∈ unipotentBelow j) :
     ∃! x : Fin j → T.G, (∀ l : Fin j, x l ∈ floorUnipotent l) ∧ u = (List.ofFn x).prod := by
 ```
-<sub>`frag:771bd71a` · L433–439 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`floorUnipotent`](../FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9)</sub>
+<sub>`frag:771bd71a` · L433–439 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorUnipotent`](../FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +125,7 @@ TODO(agent): one line saying what this block is.
         exact h_cross.symm
       rw [← h_init, ← h_last, Fin.snoc_init_self]
 ```
-<sub>`frag:5842cbae` · L441–478 · uses [`eq_one_of_mem_floorGroup_inf`](../FloorGroups.lean/21-eq_one_of_mem_floorGroup_inf.md#frag-821bf1da), [`floorGroup_zero`](../FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-ef84e900), [`exists_floorGroup_mul_unipotentBelow`](12-exists_floorGroup_mul_unipotentBelow.md#frag-578371dd), [`unipotentBelow_le_partialUnitriangularGroup`](../FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-c17b8b79), [`unipotentBelow_le_succ`](../FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-f77f9d09), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`prod_ofFn_mem_unipotentBelow`](18-prod_ofFn_mem_unipotentBelow.md#frag-6eecfb2c)</sub>
+<sub>`frag:5842cbae` · L441–478 · uses [`eq_one_of_mem_floorGroup_inf`](../FloorGroups.lean/21-eq_one_of_mem_floorGroup_inf.md#frag-821bf1da), [`floorGroup_zero`](../FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-ef84e900), [`exists_floorGroup_mul_unipotentBelow`](12-exists_floorGroup_mul_unipotentBelow.md#frag-578371dd), [`unipotentBelow_le_partialUnitriangularGroup`](../FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-c17b8b79), [`unipotentBelow_le_succ`](../FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-f77f9d09), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

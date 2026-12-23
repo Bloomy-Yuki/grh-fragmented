@@ -37,6 +37,7 @@ content_hash: d2f9e294b3af
 
 **Depends on:**
 - [`LongExactSeq.Hom`](03-LongExactSeq.Hom.md#frag-4e90818a)
+- [`LongExactSeq`](02-LongExactSeq.md#frag-d375fc5c)
 - [`BijectiveUpTo`](07-BijectiveUpTo.md#frag-ca460487)
 - [`BijectiveUpTo.injective`, `BijectiveUpTo.surjective`](08-BijectiveUpTo.injective-and-2-more.md#frag-7017dbf9)
 - [`LongExactSeq.rotateMap`](05-LongExactSeq.rotateMap.md#frag-930bdfef)
@@ -45,7 +46,10 @@ content_hash: d2f9e294b3af
 - [`LongExactSeq.Hom.rotate`](06-LongExactSeq.Hom.rotate.md#frag-c2aa4f9f)
 
 **Used by:**
+- [`Comparison.devissage`](../../../Cohomology/Etale/BijectiveComparisons.lean/20-Comparison.devissage.md#frag-75fea74b) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`ContinuousUpTo.of_cech`](../../../Cohomology/Etale/FilteredLimits.lean/04-ContinuousUpTo.of_cech.md#frag-71b258cb) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`lerayHirsch.devissage`](../../../Cohomology/LerayHirsch.lean/13-lerayHirsch.devissage.md#frag-d8ab8388) · `src/Lib/Cohomology/LerayHirsch.lean`
+- [`HasBaseChange.devissage`](../CohomologyBaseChange.lean/14-HasBaseChange.devissage.md#frag-8726581b) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
 - [`five_lemma`](19-five_lemma.md#frag-dfe7d28b)
 <!-- /frag:links -->
 
@@ -66,7 +70,7 @@ lemma four_lemma (h : Hom L L' a b c) (hb : BijectiveUpTo (fun n : ℕ ↦ b n) 
     (hc : BijectiveUpTo (fun n : ℕ ↦ c n) (r - 1)) :
     BijectiveUpTo (fun n : ℕ ↦ a n) r := by
 ```
-<sub>`frag:62500e4e` · L312–318 · uses [`LongExactSeq.Hom`](03-LongExactSeq.Hom.md#frag-4e90818a), [`BijectiveUpTo`](07-BijectiveUpTo.md#frag-ca460487)</sub>
+<sub>`frag:62500e4e` · L312–318 · uses [`LongExactSeq.Hom`](03-LongExactSeq.Hom.md#frag-4e90818a), [`LongExactSeq`](02-LongExactSeq.md#frag-d375fc5c), [`BijectiveUpTo`](07-BijectiveUpTo.md#frag-ca460487)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +107,7 @@ TODO(agent): one line saying what this block is.
     obtain ⟨z, hz, -⟩ := h.rotate.exists_preimage (n := n) hc_prev (hc.injective (by lia)) y x hx
     exact ⟨z, hz⟩
 ```
-<sub>`frag:e4337617` · L320–336 · uses [`BijectiveUpTo.injective`](08-BijectiveUpTo.injective-and-2-more.md#frag-7017dbf9), [`LongExactSeq.rotateMap`](05-LongExactSeq.rotateMap.md#frag-930bdfef), [`LongExactSeq.rotate`](04-LongExactSeq.rotate.md#frag-20c6cad8), [`rotateMap_surjective`](17-rotateMap_injective-and-1-more.md#frag-8af91e68), [`BijectiveUpTo.surjective`](08-BijectiveUpTo.injective-and-2-more.md#frag-17142dfa), [`rotateMap_injective`](17-rotateMap_injective-and-1-more.md#frag-ad551c03), [`LongExactSeq.Hom.rotate`](06-LongExactSeq.Hom.rotate.md#frag-c2aa4f9f)</sub>
+<sub>`frag:e4337617` · L320–336 · uses [`LongExactSeq`](02-LongExactSeq.md#frag-d375fc5c), [`BijectiveUpTo.injective`](08-BijectiveUpTo.injective-and-2-more.md#frag-7017dbf9), [`LongExactSeq.rotateMap`](05-LongExactSeq.rotateMap.md#frag-930bdfef), [`LongExactSeq.rotate`](04-LongExactSeq.rotate.md#frag-20c6cad8), [`rotateMap_surjective`](17-rotateMap_injective-and-1-more.md#frag-8af91e68), [`BijectiveUpTo.surjective`](08-BijectiveUpTo.injective-and-2-more.md#frag-17142dfa), [`rotateMap_injective`](17-rotateMap_injective-and-1-more.md#frag-ad551c03), [`LongExactSeq.Hom.rotate`](06-LongExactSeq.Hom.rotate.md#frag-c2aa4f9f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

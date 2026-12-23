@@ -36,6 +36,7 @@ content_hash: b94f0ae0097c
 **Source:** [`src/Lib/PadicHodge/Characters.lean` L721–783](../../../../../src/Lib/PadicHodge/Characters.lean#L721-L783) · **File overview:** [Characters.lean](README.md)
 
 **Depends on:**
+- [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsWeilPair`](../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`CoeffRing`](../../General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 - [`Ainf`, `FrobGal`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -83,7 +84,7 @@ lemma exists_period_of_character [TopologicalSpace Γ]
       -- (b)
       ∀ᶠ g : Γ in nearOne Γ, ∃ o : O.val, toGp g • y = 1 ⊗ₜ o * y ∧ o.val = (ν g⁻¹).val := by
 ```
-<sub>`frag:2b955e5e` · L721–737 · uses [`IsWeilPair`](../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`CoeffRing`](../../General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Gp`](../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`FrobGal`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-0bcca950), [`nearOne`](../Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2)</sub>
+<sub>`frag:2b955e5e` · L721–737 · uses [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`IsWeilPair`](../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`CoeffRing`](../../General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Gp`](../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`FrobGal`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-0bcca950), [`nearOne`](../Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

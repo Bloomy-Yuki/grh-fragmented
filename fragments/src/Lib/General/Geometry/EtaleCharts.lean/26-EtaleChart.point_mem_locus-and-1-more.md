@@ -38,6 +38,8 @@ content_hash: ba1c7a7aa51a
 **Source:** [`src/Lib/General/Geometry/EtaleCharts.lean` L476–487](../../../../../../src/Lib/General/Geometry/EtaleCharts.lean#L476-L487) · **File overview:** [EtaleCharts.lean](README.md)
 
 **Depends on:**
+- [`EtaleChart`](05-EtaleChart.md#frag-02e7344c)
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b)
 - [`EtaleChart.mem_locus_iff`](07-EtaleChart.mem_locus_iff-and-2-more.md#frag-4ce62c48)
 - [`IsOpenSubfunctor`, `fieldLocus`](03-affineSpace-and-9-more.md#frag-58e5d8aa)
@@ -46,6 +48,7 @@ content_hash: ba1c7a7aa51a
 **Used by:**
 - [`EtaleChart.isCohomEquiv_relFreeAb_map_pointMap`](../../../Cohomology/Hodge/DiagonalClass.lean/02-EtaleChart.isCohomEquiv_relFreeAb_map_pointMap.md#frag-a64af1bd) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
 - [`exists_isLocalSymbol_of_charts_near_diagonal`](../../../Cohomology/Hodge/DiagonalClass.lean/06-exists_isLocalSymbol_of_charts_near_diagonal.md#frag-50b9f275) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
+- [`IsPointSum.map_eq_smul_pointClass`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/46-IsPointSum.map_eq_smul_pointClass.md#frag-0bb748e6) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`IsClosedClass.freeAb_iSup_locus`](54-IsClosedClass.freeAb_iSup_locus.md#frag-d818ee8b)
 - [`EtaleChart.isOpenSubfunctor_of_le_locus`](27-EtaleChart.isOpenSubfunctor_of_le_locus.md#frag-36c223ef)
 <!-- /frag:links -->
@@ -62,7 +65,7 @@ TODO(agent): one line saying what this block is.
 lemma EtaleChart.point_mem_locus : a.point ∈ a.locus a.coordRing :=
   a.mem_locus_iff.2 ⟨𝟙 a.coordRing, X.map_id_apply a.coordRing a.point⟩
 ```
-<sub>`frag:d3eecef1` · L476–477 · uses [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b), [`EtaleChart.mem_locus_iff`](07-EtaleChart.mem_locus_iff-and-2-more.md#frag-4ce62c48)</sub>
+<sub>`frag:d3eecef1` · L476–477 · uses [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b), [`EtaleChart.mem_locus_iff`](07-EtaleChart.mem_locus_iff-and-2-more.md#frag-4ce62c48)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +93,7 @@ lemma EtaleChart.fieldLocus_eq_of_le_locus {V : Subfunctor X} (h_le : V ≤ a.lo
     a.isOpenSubfunctor.fieldLocus_le A fun K ψ hK ↦ h_le _ (hx K ψ hK)
   exact hV.fieldLocus_le A (a := ⟨x, hx_chart⟩) hx
 ```
-<sub>`frag:af2d8cd3` · L480–487 · uses [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b), [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa), [`fieldLocus`](03-affineSpace-and-9-more.md#frag-a4ba191c), [`IsOpenSubfunctor.fieldLocus_le`](09-IsOpenSubfunctor.fieldLocus_le.md#frag-977150a4)</sub>
+<sub>`frag:af2d8cd3` · L480–487 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b), [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa), [`fieldLocus`](03-affineSpace-and-9-more.md#frag-a4ba191c), [`IsOpenSubfunctor.fieldLocus_le`](09-IsOpenSubfunctor.fieldLocus_le.md#frag-977150a4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

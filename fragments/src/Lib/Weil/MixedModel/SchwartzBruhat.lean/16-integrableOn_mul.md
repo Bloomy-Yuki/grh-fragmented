@@ -36,15 +36,19 @@ content_hash: b3053080d268
 **Source:** [`src/Lib/Weil/MixedModel/SchwartzBruhat.lean` L287–307](../../../../../../src/Lib/Weil/MixedModel/SchwartzBruhat.lean#L287-L307) · **File overview:** [SchwartzBruhat.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`_root_.New.latticeMeasure`](../../Construction/FiniteMultiplier.lean/15-_root_.New.latticeMeasure.md#frag-04b68ee5) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`IsSchwartzBruhat`](03-IsSchwartzBruhat.md#frag-6331077d)
 - [`isCompact_stdLattice`](../../Construction/FiniteMultiplier.lean/14-isOpen_stdLattice-and-2-more.md#frag-12081fa0) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`idem_apply`](../../../Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-b80ed443) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isOpen_integralBox`](05-boxIndicator_apply-and-2-more.md#frag-5de58e6f)
+- [`IsCompact.integrableOn`](../../../General/Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-e86fd25b) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
+- [`localInner_liftFn`](../../DualPair/Defs.lean/29-localInner_liftFn.md#frag-6e9dcfb5) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`dataInner_heisenbergCombination`](../NamedData.lean/11-dataInner_heisenbergCombination.md#frag-19da9132) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`IsAdapted.omega_schrodingerOp_of_isMixedLaw`](../ZeroTerm.lean/21-IsAdapted.omega_schrodingerOp_of_isMixedLaw.md#frag-1255ab3a) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-946cf5d4"></a>
@@ -97,7 +101,7 @@ TODO(agent): one line saying what this block is.
     exact ⟨idem S • x, h_supp x (right_ne_zero_of_mul hx), idem Sᶜ • x, hx_box, h_split⟩
   exact .of_inter_support isOpen_integralBox.measurableSet (h_int.mono_set h_subset)
 ```
-<sub>`frag:5a1b3791` · L294–307 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`_root_.New.latticeMeasure`](../../Construction/FiniteMultiplier.lean/15-_root_.New.latticeMeasure.md#frag-04b68ee5), [`isCompact_stdLattice`](../../Construction/FiniteMultiplier.lean/14-isOpen_stdLattice-and-2-more.md#frag-12081fa0), [`idem_apply`](../../../Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-b80ed443), [`isOpen_integralBox`](05-boxIndicator_apply-and-2-more.md#frag-5de58e6f)</sub>
+<sub>`frag:5a1b3791` · L294–307 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsSchwartzBruhat`](03-IsSchwartzBruhat.md#frag-6331077d), [`_root_.New.latticeMeasure`](../../Construction/FiniteMultiplier.lean/15-_root_.New.latticeMeasure.md#frag-04b68ee5), [`isCompact_stdLattice`](../../Construction/FiniteMultiplier.lean/14-isOpen_stdLattice-and-2-more.md#frag-12081fa0), [`idem_apply`](../../../Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-b80ed443), [`isOpen_integralBox`](05-boxIndicator_apply-and-2-more.md#frag-5de58e6f) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

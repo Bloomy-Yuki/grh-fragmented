@@ -41,16 +41,27 @@ content_hash: ddc40671dcfe
 
 **Depends on:**
 - [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0)
+- [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`mul`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`landsIn_inf`](../LineBundles.lean/03-landsIn_inf-and-3-more.md#frag-14785b2c) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
+- [`IsLinearSystem.ext_of_transition_eq_mul`](14-IsLinearSystem.ext_of_transition_eq_mul.md#frag-add2ddeb)
 - [`isHomogeneousCoords_mul_prod`](17-isHomogeneousCoords_mul_prod.md#frag-be0d89f3)
 - [`smul`](19-pull_iff-and-1-more.md#frag-cf41f82d)
 - [`map`](20-map.md#frag-eaffdab3)
 - [`exists_ne_zero`](21-mul-and-2-more.md#frag-1578e616)
 - [`IsProjEmbedding.eq_of_isHomogeneousCoords`](25-IsProjEmbedding.eq_of_isHomogeneousCoords.md#frag-4df5691c)
+- [`exists_hom_isHomogeneousCoords_of_cover`](31-exists_hom_isHomogeneousCoords_of_cover.md#frag-19e1e127)
+- [`picClass_eq_of_isHomogeneousCoords`](33-picClass_eq_of_isHomogeneousCoords.md#frag-c84ac523)
+- [`exists_picClass_eq_pull_hyperplane`](34-exists_picClass_eq_pull_hyperplane.md#frag-ca0c4be4)
+- [`IsLinearSystem.exists_hom_projSpace`](35-IsLinearSystem.exists_hom_projSpace.md#frag-5fbd362b)
+- [`exists_affine_chart`](41-exists_affine_chart.md#frag-e94090d7)
+- [`IsLinearSystem.pi`](45-IsLinearSystem.pi.md#frag-ccc17457)
+- [`eventually_span_coordSection`](../SerreTheorem.lean/13-eventually_span_coordSection.md#frag-07875dc9) · `src/Lib/General/Geometry/SerreTheorem.lean`
+- [`New.Variety.ThetaNull.exists_isLinearSystem`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/03-New.Variety.ThetaNull.exists_isLinearSystem.md#frag-da099ebd) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`IsLinearSystem.isSection`](15-IsLinearSystem.isSection.md#frag-8412c71b)
 - [`IsLinearSystem.mul`](18-IsLinearSystem.mul.md#frag-acb03d8d)
 <!-- /frag:links -->
 
@@ -66,7 +77,7 @@ TODO(agent): one line saying what this block is.
 lemma IsHomogeneousCoords.landsIn_iff_isUnit (hv : L.IsHomogeneousCoords t v) (j : ι) :
     LandsIn t (L.opens j) ↔ IsUnit (v j) := (hv j).1
 ```
-<sub>`frag:ad34876a` · L190–191 · uses [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0), [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca)</sub>
+<sub>`frag:ad34876a` · L190–191 · uses [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +100,7 @@ TODO(agent): one line saying what this block is.
 lemma IsHomogeneousCoords.transition_eq_mul_inverse (hv : L.IsHomogeneousCoords t v)
     (hj : IsUnit (v j)) (k : ι) : L.transition j k A t = v k * (v j)⁻¹ʳ := (hv j).2 k hj
 ```
-<sub>`frag:8cccb936` · L194–196 · uses [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0)</sub>
+<sub>`frag:8cccb936` · L194–196 · uses [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +123,7 @@ lemma IsHomogeneousCoords.intro (h_lands : ∀ j : ι, LandsIn t (L.opens j) ↔
     (h_ratio : ∀ j k : ι, IsUnit (v j) → L.transition j k A t = v k * (v j)⁻¹ʳ) :
     L.IsHomogeneousCoords t v := fun j ↦ ⟨h_lands j, h_ratio j⟩
 ```
-<sub>`frag:0ebd2256` · L199–201 · uses [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0)</sub>
+<sub>`frag:0ebd2256` · L199–201 · uses [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +147,7 @@ chart i of L and in the chart k of N. -/
 lemma landsIn_mul_opens_iff {a : ι × κ} :
     LandsIn t ((L.mul N).opens a) ↔ LandsIn t (L.opens a.1) ∧ LandsIn t (N.opens a.2) := landsIn_inf
 ```
-<sub>`frag:79f62c33` · L204–207 · uses [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`mul`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c), [`landsIn_inf`](../LineBundles.lean/03-landsIn_inf-and-3-more.md#frag-14785b2c)</sub>
+<sub>`frag:79f62c33` · L204–207 · uses [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`mul`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`landsIn_inf`](../LineBundles.lean/03-landsIn_inf-and-3-more.md#frag-14785b2c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

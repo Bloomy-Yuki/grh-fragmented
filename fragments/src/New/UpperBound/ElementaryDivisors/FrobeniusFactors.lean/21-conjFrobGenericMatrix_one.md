@@ -38,6 +38,7 @@ content_hash: 4148b8ca4516
 
 **Depends on:**
 - [`conjFrobGenericMatrix`](20-conjFrobGenericMatrix.md#frag-64db96b0)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`frobGenericMatrix`, `letterConj`](02-frobGenericMatrix-and-9-more.md#frag-b91b3e2c)
 
 **Used by:**
@@ -59,7 +60,7 @@ lemma conjFrobGenericMatrix_one :
   ext s d b c : 4
   simp [conjFrobGenericMatrix, letterConj]
 ```
-<sub>`frag:2e63933c` · L552–555 · uses [`conjFrobGenericMatrix`](20-conjFrobGenericMatrix.md#frag-64db96b0), [`frobGenericMatrix`](02-frobGenericMatrix-and-9-more.md#frag-b91b3e2c), [`letterConj`](02-frobGenericMatrix-and-9-more.md#frag-e3643281)</sub>
+<sub>`frag:2e63933c` · L552–555 · uses [`conjFrobGenericMatrix`](20-conjFrobGenericMatrix.md#frag-64db96b0), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`frobGenericMatrix`](02-frobGenericMatrix-and-9-more.md#frag-b91b3e2c), [`letterConj`](02-frobGenericMatrix-and-9-more.md#frag-e3643281)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

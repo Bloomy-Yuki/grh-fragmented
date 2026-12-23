@@ -37,6 +37,8 @@ content_hash: 86e8a070a021
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
@@ -79,7 +81,7 @@ noncomputable def lRatioProd (ν : AutChar D.E) (s : ℕ) (ϑ : D.TameChar) : �
   ∏ z ∈ Icc 1 s, ‖(ν * ϑ.toAutChar)⁻¹.L ({w : FinPlace D.E | D.IsChosen w} ∪ ϑ.Q) z‖ /
     ‖ν⁻¹.L {w : FinPlace D.E | D.IsChosen w} z‖
 ```
-<sub>`frag:aa5e4413` · L53–63 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13)</sub>
+<sub>`frag:aa5e4413` · L53–63 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,6 +36,7 @@ content_hash: 503f9545dcaf
 **Source:** [`src/Lib/Weil/Construction/WeilOperators.lean` L905–927](../../../../../../src/Lib/Weil/Construction/WeilOperators.lean#L905-L927) · **File overview:** [WeilOperators.lean](README.md)
 
 **Depends on:**
+- [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`measurePreserving_equiv`](33-measurePreserving_equiv.md#frag-d066f2e5)
 - [`map_integral_and_map_vacuum`](36-map_integral_and_map_vacuum.md#frag-e98db155)
@@ -81,7 +82,7 @@ noncomputable def transport (hβ : ∀ x y : W', σ (H.β (φ x) (φ y)) = H'.β
         ← h_pres.integral_comp φ.measurableEmbedding]
       exact integral_congr_ae (.of_forall fun _ ↦ RingHomIsometric.norm_map)
 ```
-<sub>`frag:fa5b0fec` · L905–927 · uses [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`measurePreserving_equiv`](33-measurePreserving_equiv.md#frag-d066f2e5), [`map_integral_and_map_vacuum`](36-map_integral_and_map_vacuum.md#frag-e98db155), [`norm_eq_integral_norm`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-48ff3b7c)</sub>
+<sub>`frag:fa5b0fec` · L905–927 · uses [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`measurePreserving_equiv`](33-measurePreserving_equiv.md#frag-d066f2e5), [`map_integral_and_map_vacuum`](36-map_integral_and_map_vacuum.md#frag-e98db155), [`norm_eq_integral_norm`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-48ff3b7c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

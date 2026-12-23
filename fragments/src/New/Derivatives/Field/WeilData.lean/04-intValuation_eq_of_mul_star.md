@@ -39,6 +39,7 @@ content_hash: 9a1c0bd92c6e
 **Depends on:**
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`star_mem_iff_notMem`](03-star_mem_iff_notMem.md#frag-329b160d)
 - [`intValuation_natCast_eq_exp_neg_one`](../PrimeDecomposition.lean/44-intValuation_natCast_eq_exp_neg_one.md#frag-41563f69) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
@@ -67,7 +68,7 @@ lemma intValuation_eq_of_mul_star {w : FinPlace (P.E s)} (hp_mod : p ≡ 1 [MOD 
     (h_norm : a * star a = p * c) (h_coprime : p.Coprime c) (ha_mem : a ∈ w.asIdeal) :
     w.intValuation a = WithZero.exp (-1) := by
 ```
-<sub>`frag:70a39941` · L96–103 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076)</sub>
+<sub>`frag:70a39941` · L96–103 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

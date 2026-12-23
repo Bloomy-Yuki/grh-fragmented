@@ -38,6 +38,7 @@ content_hash: 6668167abc9c
 **Depends on:**
 - [`arrowProduct`, `flipSum`](02-flipSum-and-4-more.md#frag-f41d76aa)
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`range_arrowTensor`](14-range_arrowTensor.md#frag-23ead44f)
@@ -59,7 +60,7 @@ lemma arrowProduct_vacElem :
     arrowProduct (V.hom V').vacElem (V'.hom V'').vacElem = (V'.hom (flipSum V V'')).vacElem := by
   simp [arrowProduct]
 ```
-<sub>`frag:b00c4858` · L206–209 · uses [`arrowProduct`](02-flipSum-and-4-more.md#frag-f41d76aa), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`flipSum`](02-flipSum-and-4-more.md#frag-73eac424)</sub>
+<sub>`frag:b00c4858` · L206–209 · uses [`arrowProduct`](02-flipSum-and-4-more.md#frag-f41d76aa), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`flipSum`](02-flipSum-and-4-more.md#frag-73eac424)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

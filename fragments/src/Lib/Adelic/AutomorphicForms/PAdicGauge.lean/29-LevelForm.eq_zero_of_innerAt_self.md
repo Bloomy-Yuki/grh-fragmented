@@ -38,9 +38,11 @@ content_hash: 0265974463d7
 
 **Depends on:**
 - [`LevelForm.innerAt`](25-LevelForm.innerAt.md#frag-c09dbd4c)
+- [`LevelForm`, `placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467)
+- [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1)
+- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`StdClasses`](11-StdClasses.md#frag-314cf58a)
 - [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
-- [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51)
 - [`levelSpace_ext_doubleCosets`](../HeckeEigenforms.lean/03-levelSpace_ext_doubleCosets.md#frag-7eda67fb) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 - [`LevelForm.innerAt_eq_stdClassSum`](27-LevelForm.innerAt_eq_stdClassSum.md#frag-ed91c40c)
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -66,7 +68,7 @@ TODO(agent): one line saying what this block is.
 /-- The pairing `innerAt σ` is definite: a form whose pairing with itself is zero is zero. -/
 lemma LevelForm.eq_zero_of_innerAt_self (h_zero : φ.innerAt σ φ = 0) : φ = 0 := by
 ```
-<sub>`frag:f8437904` · L621–622 · uses [`LevelForm.innerAt`](25-LevelForm.innerAt.md#frag-c09dbd4c)</sub>
+<sub>`frag:f8437904` · L621–622 · uses [`LevelForm.innerAt`](25-LevelForm.innerAt.md#frag-c09dbd4c), [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +98,7 @@ TODO(agent): one line saying what this block is.
   have hc_ne : σ ∘ φ c.out ≠ 0 := by simpa [_root_.funext_iff] using hc
   exact (classSum_pos h_nonneg (weylGramOver_posDef.dotProduct_mulVec_pos hc_ne)).ne' h_zero
 ```
-<sub>`frag:56be9ae0` · L624–633 · uses [`StdClasses`](11-StdClasses.md#frag-314cf58a), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`levelSpace_ext_doubleCosets`](../HeckeEigenforms.lean/03-levelSpace_ext_doubleCosets.md#frag-7eda67fb), [`LevelForm.innerAt_eq_stdClassSum`](27-LevelForm.innerAt_eq_stdClassSum.md#frag-ed91c40c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`weylGramOver_posDef`](../../../GLn/SchurModule/WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1) +1 more</sub>
+<sub>`frag:56be9ae0` · L624–633 · uses [`StdClasses`](11-StdClasses.md#frag-314cf58a), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`levelSpace_ext_doubleCosets`](../HeckeEigenforms.lean/03-levelSpace_ext_doubleCosets.md#frag-7eda67fb), [`LevelForm.innerAt_eq_stdClassSum`](27-LevelForm.innerAt_eq_stdClassSum.md#frag-ed91c40c) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

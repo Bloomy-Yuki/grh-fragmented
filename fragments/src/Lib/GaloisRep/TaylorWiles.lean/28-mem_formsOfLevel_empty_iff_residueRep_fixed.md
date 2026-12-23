@@ -39,6 +39,10 @@ content_hash: 327ab7ab1e9a
 **Depends on:**
 - [`formsOfLevel`, `repOff`](07-repOff-and-2-more.md#frag-a63a3713)
 - [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212)
+- [`TaylorWilesPlaces`](02-TaylorWilesPlaces.md#frag-89eab70b)
+- [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca)
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`residueRep`](26-residueRep.md#frag-04509f30)
 - [`liftResidue`](../../Adelic/Unitary/CongruenceLevels.lean/39-liftResidue.md#frag-5c7cc126) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
@@ -70,7 +74,7 @@ lemma mem_formsOfLevel_empty_iff_residueRep_fixed {y : ↥(formsOfLevel Q.place)
     ↑y ∈ D.formsOfLevel ![] ↔
       ∀ g : (j : J) → GL (Fin (card n)) (ResField (Q.place j)), (D.residueRep Q g).val y = y := by
 ```
-<sub>`frag:820ec8b2` · L604–608 · uses [`formsOfLevel`](07-repOff-and-2-more.md#frag-a63a3713), [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`residueRep`](26-residueRep.md#frag-04509f30)</sub>
+<sub>`frag:820ec8b2` · L604–608 · uses [`formsOfLevel`](07-repOff-and-2-more.md#frag-a63a3713), [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`TaylorWilesPlaces`](02-TaylorWilesPlaces.md#frag-89eab70b), [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`residueRep`](26-residueRep.md#frag-04509f30)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +108,7 @@ TODO(agent): one line saying what this block is.
       apply_liftResidue_eq (χ := 1) ⟨_, hy_level⟩ k ((reindexResidueGL Q).right_inv _).symm
     simpa [hy] using h_red.symm
 ```
-<sub>`frag:54d628f2` · L610–623 · uses [`liftResidue`](../../Adelic/Unitary/CongruenceLevels.lean/39-liftResidue.md#frag-5c7cc126), [`reindexResidueGL`](24-reindexResidueGL.md#frag-2f52d0cc), [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`levelOf`](../../Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`mem_levelOf`](../../Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-0f091f93), [`residueRep_apply_coe`](27-residueRep_apply_coe.md#frag-8ad83edf), [`mem_levelSpace`](../../Adelic/Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-e1002804), [`residueRep`](26-residueRep.md#frag-04509f30) +4 more</sub>
+<sub>`frag:54d628f2` · L610–623 · uses [`liftResidue`](../../Adelic/Unitary/CongruenceLevels.lean/39-liftResidue.md#frag-5c7cc126), [`reindexResidueGL`](24-reindexResidueGL.md#frag-2f52d0cc), [`TaylorWilesPlaces`](02-TaylorWilesPlaces.md#frag-89eab70b), [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`levelOf`](../../Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`mem_levelOf`](../../Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-0f091f93), [`residueRep_apply_coe`](27-residueRep_apply_coe.md#frag-8ad83edf), [`mem_levelSpace`](../../Adelic/Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-e1002804) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

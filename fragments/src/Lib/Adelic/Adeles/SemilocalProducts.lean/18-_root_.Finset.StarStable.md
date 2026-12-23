@@ -35,9 +35,14 @@ content_hash: ae45dff70dd4
 <!-- frag:links -->
 **Source:** [`src/Lib/Adelic/Adeles/SemilocalProducts.lean` L415–418](../../../../../../src/Lib/Adelic/Adeles/SemilocalProducts.lean#L415-L418) · **File overview:** [SemilocalProducts.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`toFibers`](../../../../New/Spanning/Frames/FixedLines.lean/20-toFibers.md#frag-bb827fa6) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`toFibers_apply`](../../../../New/Spanning/Frames/FixedLines.lean/21-toFibers_apply-and-1-more.md#frag-8ab8e6a6) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`measurableEmbedding_toFibers`](../../../../New/Spanning/Frames/FixedLines.lean/26-measurableEmbedding_toFibers.md#frag-2667b951) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`IsFillingData.exists_intermediateGroup_places`](../../../../New/Spanning/Frames/FixedLines.lean/32-IsFillingData.exists_intermediateGroup_places.md#frag-8f81ac2a) · `src/New/Spanning/Frames/FixedLines.lean`
 <!-- /frag:links -->
 
 <a id="frag-0d6c967f"></a>
@@ -54,7 +59,7 @@ content_hash: ae45dff70dd4
 /-- The finite set `S` of finite places of `E` is stable under complex conjugation. -/
 abbrev _root_.Finset.StarStable [IsCMField E] : Prop := Fact (∀ w ∈ S, star w ∈ S)
 ```
-<sub>`frag:0d6c967f` · L415–418</sub>
+<sub>`frag:0d6c967f` · L415–418 · uses [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

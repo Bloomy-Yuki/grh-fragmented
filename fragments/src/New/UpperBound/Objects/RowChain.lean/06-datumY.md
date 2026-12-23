@@ -37,6 +37,8 @@ content_hash: 270917f11543
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`spaceY`](../Rows.lean/14-spaceY.md#frag-48fc5aa2) · `src/New/UpperBound/Objects/Rows.lean`
 - [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -76,7 +78,7 @@ abbrev datumY (ϑ : D.TameChar) (j : ℕ) : 𝒮 ((D.spaceY j).hom (D.spaceY (j 
   (hom (D.spaceY j) (D.spaceY (j + 1))).integrated
     (Fock.polyVector _ (D.harmonicY j)) (pointDatumY ϑ j).val
 ```
-<sub>`frag:c38f9e9e` · L82–86 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`spaceY`](../Rows.lean/14-spaceY.md#frag-48fc5aa2), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`polyVector`](../../../../Lib/Weil/Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`harmonicY`](05-harmonicY.md#frag-68db77c8), [`pointDatumY`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-cb14cb15)</sub>
+<sub>`frag:c38f9e9e` · L82–86 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`spaceY`](../Rows.lean/14-spaceY.md#frag-48fc5aa2), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`polyVector`](../../../../Lib/Weil/Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`harmonicY`](05-harmonicY.md#frag-68db77c8) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

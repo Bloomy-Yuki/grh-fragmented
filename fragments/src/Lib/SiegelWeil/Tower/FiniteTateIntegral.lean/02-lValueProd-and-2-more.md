@@ -40,6 +40,7 @@ content_hash: f663b759e903
 - [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`AutChar.L`](../../../ClassField/Avatar/HeckeBaseChange.lean/03-AutChar.L.md#frag-5e407691) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
+- [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 
 **Used by:**
 - [`lValueProd_succ`](04-lValueProd_succ.md#frag-e603b6d4)
@@ -126,7 +127,7 @@ extended to every integer `e` by `L_*(-e) = L_*(e)⁻¹`. -/
 def lValueProdInt (e : ℤ) : ℝ := lValueProd 𝔠.ramifiedPlaces 𝔠.character e.toNat / lValueProd
   𝔠.ramifiedPlaces 𝔠.character (-e).toNat
 ```
-<sub>`frag:133c060c` · L59–62 · uses [`lValueProd`](#frag-579e9da0)</sub>
+<sub>`frag:133c060c` · L59–62 · uses [`lValueProd`](#frag-579e9da0), [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -151,7 +152,7 @@ its analytic continuation. -/
 def lSharp (z : ℝ) : ℝ := ‖𝔠.character.L 𝔠.ramifiedPlaces z‖ * ∏ w : 𝔠.ramifiedPlaces,
   (w.val.q : ℝ) ^ (z - 1 / 2)
 ```
-<sub>`frag:8337e226` · L65–69</sub>
+<sub>`frag:8337e226` · L65–69 · uses [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

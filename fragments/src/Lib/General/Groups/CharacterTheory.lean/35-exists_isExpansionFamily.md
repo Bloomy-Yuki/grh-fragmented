@@ -40,6 +40,7 @@ content_hash: d249f7e8d857
 - [`IsClassFunction`, `classInner`, `finMean`](02-finMean-and-5-more.md#frag-1bd884ed)
 - [`IsClassFunction.exists_block_eq_algebraMap`](29-IsClassFunction.exists_block_eq_algebraMap.md#frag-b47f858a)
 - [`sum_mul_trace_block_eq_card_mul`](31-sum_mul_trace_block_eq_card_mul.md#frag-470ca12c)
+- [`IsChar.sum_conj_mul_eq_of_block`](30-IsChar.sum_conj_mul_eq_of_block.md#frag-21d77dc6)
 
 **Used by:**
 - [`IsClassFunction.isIrreducibleChar_of_classInner_eq_intCast`](36-IsClassFunction.isIrreducibleChar_of_classInner_eq_intCast.md#frag-1e187e6f)
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
       simpa only [hχ_trace, inv_inv] using sum_mul_trace_block_eq_card_mul e (hc φ hφ) g
     simp [h_inner φ hφ, mul_assoc, ← mul_sum, h_trace]
 ```
-<sub>`frag:7ab3156f` · L662–682 · uses [`IsClassFunction`](02-finMean-and-5-more.md#frag-1bd884ed), [`IsClassFunction.exists_block_eq_algebraMap`](29-IsClassFunction.exists_block_eq_algebraMap.md#frag-b47f858a), [`classInner`](02-finMean-and-5-more.md#frag-87677f1e), [`finMean`](02-finMean-and-5-more.md#frag-a5112aef), [`sum_mul_trace_block_eq_card_mul`](31-sum_mul_trace_block_eq_card_mul.md#frag-470ca12c)</sub>
+<sub>`frag:7ab3156f` · L662–682 · uses [`IsClassFunction`](02-finMean-and-5-more.md#frag-1bd884ed), [`IsClassFunction.exists_block_eq_algebraMap`](29-IsClassFunction.exists_block_eq_algebraMap.md#frag-b47f858a), [`classInner`](02-finMean-and-5-more.md#frag-87677f1e), [`finMean`](02-finMean-and-5-more.md#frag-a5112aef), [`sum_mul_trace_block_eq_card_mul`](31-sum_mul_trace_block_eq_card_mul.md#frag-470ca12c), [`IsChar.sum_conj_mul_eq_of_block`](30-IsChar.sum_conj_mul_eq_of_block.md#frag-21d77dc6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

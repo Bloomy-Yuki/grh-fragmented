@@ -38,6 +38,9 @@ content_hash: db2e6589a371
 **Depends on:**
 - [`hookNumber`](../../../../Lib/GLn/SchurModule/Basic.lean/07-hookNumber-and-7-more.md#frag-cdc7abd6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`untwistedDescentPair`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-4e1ec647) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`rankAt`, `WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ed5b8c73) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`SecondFactorIndex`, `SecondFactorClasses`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`weylGramOver_posDef`](../../../../Lib/GLn/SchurModule/WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
@@ -84,7 +87,7 @@ TODO(agent): one line saying what this block is.
 abbrev hookNumberMinus : ℤ :=
   hookNumber (untwistedDescentPair j).colsMinus (rankAt fun _ ↦ D.SecondFactorIndex)
 ```
-<sub>`frag:3d6f8067` · L58–62 · uses [`hookNumber`](../../../../Lib/GLn/SchurModule/Basic.lean/07-hookNumber-and-7-more.md#frag-cdc7abd6), [`untwistedDescentPair`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-4e1ec647), [`rankAt`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ed5b8c73), [`SecondFactorIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74)</sub>
+<sub>`frag:3d6f8067` · L58–62 · uses [`hookNumber`](../../../../Lib/GLn/SchurModule/Basic.lean/07-hookNumber-and-7-more.md#frag-cdc7abd6), [`untwistedDescentPair`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-4e1ec647), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`rankAt`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ed5b8c73), [`SecondFactorIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +110,7 @@ TODO(agent): one line saying what this block is.
 @[implicit_reducible] def SecondFactorFormValues : Type :=
   WeylIndex D.SecondFactorIndex (untwistedDescentPair j).colsMinus → ℂ
 ```
-<sub>`frag:c2e3614a` · L65–67 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`SecondFactorIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74), [`untwistedDescentPair`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-4e1ec647)</sub>
+<sub>`frag:c2e3614a` · L65–67 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`SecondFactorIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`untwistedDescentPair`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-4e1ec647), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +132,7 @@ TODO(agent): one line saying what this block is.
 instance : NormedAddCommGroup (SecondFactorFormValues j) :=
   Matrix.toNormedAddCommGroup _ weylGramOver_posDef
 ```
-<sub>`frag:b5b713cd` · L70–71 · uses [`SecondFactorFormValues`](#frag-c2e3614a), [`weylGramOver_posDef`](../../../../Lib/GLn/SchurModule/WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1)</sub>
+<sub>`frag:b5b713cd` · L70–71 · uses [`SecondFactorFormValues`](#frag-c2e3614a), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`weylGramOver_posDef`](../../../../Lib/GLn/SchurModule/WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -150,7 +153,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 instance : InnerProductSpace ℂ (SecondFactorFormValues j) := .ofCore (F := _ → ℂ) _
 ```
-<sub>`frag:6ca57218` · L74–74 · uses [`SecondFactorFormValues`](#frag-c2e3614a)</sub>
+<sub>`frag:6ca57218` · L74–74 · uses [`SecondFactorFormValues`](#frag-c2e3614a), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -171,7 +174,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 instance : Module.Finite ℂ (SecondFactorFormValues j) := .pi
 ```
-<sub>`frag:b0755e42` · L77–77 · uses [`SecondFactorFormValues`](#frag-c2e3614a)</sub>
+<sub>`frag:b0755e42` · L77–77 · uses [`SecondFactorFormValues`](#frag-c2e3614a), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -196,7 +199,7 @@ of the classes, and an inner product is a plain sum over the classes. -/
 abbrev _root_.New.Data.FormTuples : Type := PiLp 2 fun _ : ChoiceIndex j × D.SecondFactorClasses ↦
   SecondFactorFormValues j
 ```
-<sub>`frag:38540137` · L80–84 · uses [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`SecondFactorClasses`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-ac4debb0), [`SecondFactorFormValues`](#frag-c2e3614a)</sub>
+<sub>`frag:38540137` · L80–84 · uses [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`SecondFactorClasses`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-ac4debb0), [`SecondFactorFormValues`](#frag-c2e3614a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

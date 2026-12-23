@@ -52,6 +52,8 @@ content_hash: 1815a300df1a
 - [`QZChar.symmetrise`](../../Grunwald.lean/06-QZChar.symmetrise-and-1-more.md#frag-7c0d0ada) · `src/Lib/ClassField/Grunwald.lean`
 - [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`IsPlaceOver.exists_above`](../../Places/ValuationSubrings.lean/21-IsPlaceOver.exists_above.md#frag-6847a7b2) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
+- [`q_eq_and_comap_ne_self_of_decompGroup_le`](../../Global/ArtinMap.lean/04-q_eq_and_comap_ne_self_of_decompGroup_le.md#frag-84295153) · `src/Lib/ClassField/Global/ArtinMap.lean`
 - [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`New.GaloisRep.avatarCompatAt_of_isSplit`](04-New.GaloisRep.avatarCompatAt_of_isSplit.md#frag-2e908929)
 - [`AlgHeckeChar.baseChange`](../HeckeBaseChange.lean/12-AlgHeckeChar.baseChange.md#frag-17500fb2) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
@@ -63,6 +65,7 @@ content_hash: 1815a300df1a
 - [`localNorm`](../../../Adelic/Adeles/IdeleModulus.lean/25-localNorm.md#frag-c6bd3081) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`v_localNorm`](../../../Adelic/Adeles/IdeleModulus.lean/31-v_localNorm.md#frag-cde13c0c) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`adeleNorm_locIdele`](../../../Adelic/Adeles/IdeleModulus.lean/27-adeleNorm_locIdele.md#frag-64a7b8ed) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
+- [`IsSplitPrimeToDisc.isSplit_of_below`](../../../GaloisRep/Main/QuadraticStep.lean/02-IsSplitPrimeToDisc.isSplit_of_below-and-1-more.md#frag-ceaa506e) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
 
 **Used by:**
 - [`New.GaloisRep.exists_attached_mul_prod_X_sub_C`](../../../GaloisRep/Main/AllRanks.lean/11-New.GaloisRep.exists_attached_mul_prod_X_sub_C.md#frag-83e3c50a) · `src/Lib/GaloisRep/Main/AllRanks.lean`
@@ -144,7 +147,7 @@ TODO(agent): one line saying what this block is.
   rw [← adeleNorm_locIdele]
   exact desc_poly s' (Set.mem_univ s') hy_poly
 ```
-<sub>`frag:1e7446d3` · L205–236 · uses [`exists_isStep_hasQuadSubfield`](../../../GaloisRep/Main/QuadraticStep.lean/20-exists_isStep_hasQuadSubfield.md#frag-5c66b6a8), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace.one_lt_q`](../../../Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-ce6d4d8c), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QZChar.stepField`](../../Grunwald.lean/09-QZChar.stepField.md#frag-02e94216), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`QZChar.ker`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0), [`QZChar.symmetrise`](../../Grunwald.lean/06-QZChar.symmetrise-and-1-more.md#frag-7c0d0ada) +14 more</sub>
+<sub>`frag:1e7446d3` · L205–236 · uses [`exists_isStep_hasQuadSubfield`](../../../GaloisRep/Main/QuadraticStep.lean/20-exists_isStep_hasQuadSubfield.md#frag-5c66b6a8), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace.one_lt_q`](../../../Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-ce6d4d8c), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QZChar.stepField`](../../Grunwald.lean/09-QZChar.stepField.md#frag-02e94216), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`QZChar.ker`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0), [`QZChar.symmetrise`](../../Grunwald.lean/06-QZChar.symmetrise-and-1-more.md#frag-7c0d0ada) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -51,6 +51,7 @@ content_hash: a4ea4004da5d
 - [`untwistedModulus`](../ExchangeData.lean/05-carrierCoeff-and-1-more.md#frag-2891c94c) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`letterPoly`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-753e9af2) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`charW`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-3aa37406) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
 - [`conj_normalizedDescent_glue`](../GluingMaps.lean/29-conj_normalizedDescent_glue.md#frag-dc28e439) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
@@ -103,7 +104,7 @@ noncomputable def thetaKernelPairing (ζ : D.SecondFactorClasses →
       (untwistedDescentPair j).colsMinus
       (star (ζ c))) g c.out
 ```
-<sub>`frag:ad8d8e85` · L730–759 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`SecondFactorClasses`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-ac4debb0), [`WeylIndexFamily`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771), [`SecondFactorIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74), [`untwistedDescentPair`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-4e1ec647), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +8 more</sub>
+<sub>`frag:ad8d8e85` · L730–759 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`SecondFactorClasses`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-ac4debb0), [`WeylIndexFamily`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771), [`SecondFactorIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74), [`untwistedDescentPair`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-4e1ec647), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

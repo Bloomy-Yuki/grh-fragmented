@@ -36,6 +36,7 @@ content_hash: a9bdf0d6d9a0
 **Source:** [`src/Lib/PadicHodge/Kisin/Charts.lean` L632–669](../../../../../../src/Lib/PadicHodge/Kisin/Charts.lean#L632-L669) · **File overview:** [Charts.lean](README.md)
 
 **Depends on:**
+- [`Chart`](05-Chart.md#frag-d6ef49e9)
 - [`S`, `z`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1)
 - [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791)
 - [`frobE`, `φ`](32-fragment-and-1-more.md#frag-55da642f)
@@ -65,7 +66,7 @@ S. For s in S and N = p^n e, there is a unique polynomial r over Λ of degree < 
 lemma weierstrass_division (n : ℕ) {N : ℕ} (hN : p ^ n * c.e = N) (s : c.S) :
     ∃! r : (WittFq c.f)[X]_N, c.frobE n ∣ s - r.val.aeval c.z := by
 ```
-<sub>`frag:0959e035` · L632–639 · uses [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`frobE`](32-fragment-and-1-more.md#frag-55da642f), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a)</sub>
+<sub>`frag:0959e035` · L632–639 · uses [`Chart`](05-Chart.md#frag-d6ef49e9), [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`frobE`](32-fragment-and-1-more.md#frag-55da642f), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +115,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨-, hr_eq⟩ : q = q' ∧ r = r'.val := H.elim hG ⟨mem_degreeLT.mp r'.property, hq'⟩
   exact Subtype.ext hr_eq.symm
 ```
-<sub>`frag:7a6062d8` · L641–669 · uses [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`seriesEquiv`](18-seriesEquiv.md#frag-321fea95), [`frobE`](32-fragment-and-1-more.md#frag-55da642f), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`φ`](32-fragment-and-1-more.md#frag-ad1c3e46), [`phi_pow_z`](35-phi_pow_z-and-1-more.md#frag-8aae39ec), [`seriesEquiv_symm_sub`](21-associated_E_xi-and-6-more.md#frag-78dcaad8)</sub>
+<sub>`frag:7a6062d8` · L641–669 · uses [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`Chart`](05-Chart.md#frag-d6ef49e9), [`seriesEquiv`](18-seriesEquiv.md#frag-321fea95), [`frobE`](32-fragment-and-1-more.md#frag-55da642f), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`φ`](32-fragment-and-1-more.md#frag-ad1c3e46), [`phi_pow_z`](35-phi_pow_z-and-1-more.md#frag-8aae39ec), [`seriesEquiv_symm_sub`](21-associated_E_xi-and-6-more.md#frag-78dcaad8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

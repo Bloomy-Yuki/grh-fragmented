@@ -38,6 +38,7 @@ content_hash: f48f1afdaab7
 
 **Depends on:**
 - [`WeilData`](../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`formAction`](../../UpperBound/Objects/AuxiliaryPair.lean/18-formAction-and-1-more.md#frag-ce760b0b) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`groupAlgAction`](17-groupAlgAction-and-4-more.md#frag-9ba2df26)
@@ -64,7 +65,7 @@ lemma range_groupAlgAction_mem_invtSubmodule {e₀ : MonoidAlgebra ℂ (O.Chosen
     {f : End ℂ O.FormV} (h_comm : ∀ g : O.ChosenGL r, Commute f (O.formAction g)) :
     (O.groupAlgAction e₀).range ∈ End.invtSubmodule f := by
 ```
-<sub>`frag:a95b9964` · L491–496 · uses [`WeilData`](../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`formAction`](../../UpperBound/Objects/AuxiliaryPair.lean/18-formAction-and-1-more.md#frag-ce760b0b), [`groupAlgAction`](17-groupAlgAction-and-4-more.md#frag-9ba2df26)</sub>
+<sub>`frag:a95b9964` · L491–496 · uses [`WeilData`](../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`formAction`](../../UpperBound/Objects/AuxiliaryPair.lean/18-formAction-and-1-more.md#frag-ce760b0b), [`groupAlgAction`](17-groupAlgAction-and-4-more.md#frag-9ba2df26)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
     simp [asAlgebraHom_eq_sum, h_apply]
   exact ⟨f y, h_alg⟩
 ```
-<sub>`frag:153ec2aa` · L498–505 · uses [`formAction`](../../UpperBound/Objects/AuxiliaryPair.lean/18-formAction-and-1-more.md#frag-ce760b0b), [`groupAlgAction`](17-groupAlgAction-and-4-more.md#frag-9ba2df26), [`asAlgebraHom_eq_sum`](../../../Lib/General/Groups/CharacterTheory.lean/19-IsClassFunction.commute-and-1-more.md#frag-498893a3)</sub>
+<sub>`frag:153ec2aa` · L498–505 · uses [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`formAction`](../../UpperBound/Objects/AuxiliaryPair.lean/18-formAction-and-1-more.md#frag-ce760b0b), [`groupAlgAction`](17-groupAlgAction-and-4-more.md#frag-9ba2df26), [`asAlgebraHom_eq_sum`](../../../Lib/General/Groups/CharacterTheory.lean/19-IsClassFunction.commute-and-1-more.md#frag-498893a3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

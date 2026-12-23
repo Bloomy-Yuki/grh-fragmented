@@ -39,6 +39,8 @@ $$\tfrac52\Bigl(1+\log\tfrac{1}{16\varepsilon}\Bigr)\leq 5\log(1+2b^2).$$
 
 **Depends on:**
 - [`b`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`le_of_hasLogBound`](../Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd) · `src/New/Reduction/Data/Magnitudes.lean`
 
 **Used by:**
@@ -59,7 +61,7 @@ Statement of the numerical bound.
 lemma five_halves_mul_one_add_log_le :
     5 / 2 * (1 + log (16 * (8 * D.b ^ 2)⁻¹)⁻¹) ≤ 5 * log (1 + 2 * D.b ^ 2) := by
 ```
-<sub>`frag:fbebd08d` · L427–430 · uses [`b`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049)</sub>
+<sub>`frag:fbebd08d` · L427–430 · uses [`b`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -83,7 +85,7 @@ Proof.
     linarith
   linarith [log_le_log (by positivity) h_le]
 ```
-<sub>`frag:d2cc6989` · L432–438 · uses [`b`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`le_of_hasLogBound`](../Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd)</sub>
+<sub>`frag:d2cc6989` · L432–438 · uses [`b`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`le_of_hasLogBound`](../Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,7 +40,9 @@ content_hash: db25c4216a58
 - [`𝔸`, `toAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G`, `stdForm`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.coordMatrix`](../../../../Lib/Weil/DualPair/ShortIsotropicVectors.lean/02-Space.coordMatrix.md#frag-7f08aaad) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`radicalElement`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`levi`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/33-levi.md#frag-58054cbb) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`G.adeleMatrix`](../../../../Lib/Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`kAdelic`, `iAdelic`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
@@ -73,7 +75,7 @@ lemma coordMatrix_mul_fromBlocks_eq_fromCols (c : Matrix n b (𝔸 E)) (z : Matr
         fromBlocks q.val (cᴴ * stdForm E s * g.adeleMatrix) 0 (W₁.x.val * g.adeleMatrix) =
       D.kAdelic.fromCols D.iAdelic := by
 ```
-<sub>`frag:eea1a91a` · L114–125 · uses [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.coordMatrix`](../../../../Lib/Weil/DualPair/ShortIsotropicVectors.lean/02-Space.coordMatrix.md#frag-7f08aaad), [`radicalElement`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`levi`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/33-levi.md#frag-58054cbb), [`stdForm`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`G.adeleMatrix`](../../../../Lib/Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`kAdelic`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) +1 more</sub>
+<sub>`frag:eea1a91a` · L114–125 · uses [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.coordMatrix`](../../../../Lib/Weil/DualPair/ShortIsotropicVectors.lean/02-Space.coordMatrix.md#frag-7f08aaad), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`radicalElement`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`levi`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/33-levi.md#frag-58054cbb), [`stdForm`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +108,7 @@ TODO(agent): one line saying what this block is.
   rw [coordMatrix, Matrix.mul_assoc, h_image, ← Matrix.mul_assoc]
   simp [G.adeleMatrix]
 ```
-<sub>`frag:a7b6e18c` · L127–139 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`radicalElement`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`levi`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/33-levi.md#frag-58054cbb), [`toAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`stdForm`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`G.adeleMatrix`](../../../../Lib/Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`kAdelic`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`iAdelic`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed) +3 more</sub>
+<sub>`frag:a7b6e18c` · L127–139 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`radicalElement`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`levi`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/33-levi.md#frag-58054cbb), [`toAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`stdForm`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`G.adeleMatrix`](../../../../Lib/Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

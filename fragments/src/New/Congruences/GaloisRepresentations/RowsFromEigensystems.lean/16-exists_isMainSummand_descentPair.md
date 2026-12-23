@@ -40,6 +40,8 @@ content_hash: 65bd52aeae20
 - [`ThePrime`, `PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`, `Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`goodForms`, `spaceW`, `principalForms`, `principalRep`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9) · `src/New/UpperBound/Objects/Rows.lean`
 - [`eigenPart`](../../../Spanning/Multiplicities/HeckeEigensystems.lean/21-eigenPart.md#frag-672d1110) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
@@ -54,10 +56,13 @@ content_hash: 65bd52aeae20
 - [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`exists_isHCParam_of_hasGap`](../../../Determinant/AuxiliaryForms/RegularParameters.lean/07-exists_isHCParam_of_hasGap.md#frag-3a01f2e8) · `src/New/Determinant/AuxiliaryForms/RegularParameters.lean`
 - [`hasGap_signsY_paramW`](../../../UpperBound/Objects/Rows.lean/25-instance-D.spaceW-D.m-.IsStd-and-1-more.md#frag-21c09565) · `src/New/UpperBound/Objects/Rows.lean`
+- [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`AlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`toAlgForm`](../../../../Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/11-toAlgForm.md#frag-54106751) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
+- [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`rightRegular`, `levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-25912e41) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`toAlgForm_formRep`](../../../../Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/13-toAlgForm_formRep.md#frag-1dc1f5e7) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
 - [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
@@ -72,7 +77,6 @@ content_hash: 65bd52aeae20
 - [`chosenLevel`](../../../UpperBound/Objects/LiftChains.lean/25-chosenLevel.md#frag-8c43dd59) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`mem_levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-e1002804) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`toAlgForm`](../../../../Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/11-toAlgForm.md#frag-54106751) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
 - [`IsEigenform`, `heckePoly`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7013507b) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`_root_.New.Data.isEigenform_of_hasHeckePolyAt`](15-_root_.New.Data.isEigenform_of_hasHeckePolyAt.md#frag-28bc9393)
 - [`levelSpace_anti`](../../../../Lib/Adelic/Hecke/Basic.lean/14-heckeFun_eq_sum_toFinset-and-2-more.md#frag-0edd7c92) · `src/Lib/Adelic/Hecke/Basic.lean`
@@ -148,7 +152,7 @@ theorem exists_isMainSummand_descentPair {ℓ : ℕ} [ThePrime ℓ] (ι : PadicI
       IsMainSummand (D.descentPair TameChar.one j) (fun (w : FinPlace D.E) (i : ℕ) ↦ p (w, i))
         T := by
 ```
-<sub>`frag:eb0ac3a8` · L503–513 · uses [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`goodForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`eigenPart`](../../../Spanning/Multiplicities/HeckeEigensystems.lean/21-eigenPart.md#frag-672d1110), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) +5 more</sub>
+<sub>`frag:eb0ac3a8` · L503–513 · uses [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`goodForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -247,7 +251,7 @@ end RowsExist
 
 end New.Selmer
 ```
-<sub>`frag:e14de469` · L515–593 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`IsHCParam`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564), [`exists_isHCParam_of_hasGap`](../../../Determinant/AuxiliaryForms/RegularParameters.lean/07-exists_isHCParam_of_hasGap.md#frag-3a01f2e8) +59 more</sub>
+<sub>`frag:e14de469` · L515–593 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`IsHCParam`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a) +63 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

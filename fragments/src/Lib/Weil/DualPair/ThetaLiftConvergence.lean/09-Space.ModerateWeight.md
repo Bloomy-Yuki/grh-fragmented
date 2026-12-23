@@ -36,6 +36,7 @@ content_hash: 65419781834b
 **Source:** [`src/Lib/Weil/DualPair/ThetaLiftConvergence.lean` L312–324](../../../../../../src/Lib/Weil/DualPair/ThetaLiftConvergence.lean#L312-L324) · **File overview:** [ThetaLiftConvergence.lean](README.md)
 
 **Depends on:**
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsModerate`, `height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-4d16fb57) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 
@@ -78,7 +79,7 @@ structure Space.ModerateWeight where
   /-- The height in `T` of the image of `g` is at most a constant times the height of `g` in `S`. -/
   height_le : ∃ C : ℝ, ∀ g : G E s, T.height (comparisonMap g) ≤ S.height g * C
 ```
-<sub>`frag:6ee2a14c` · L312–324 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsModerate`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-4d16fb57), [`height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c)</sub>
+<sub>`frag:6ee2a14c` · L312–324 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsModerate`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-4d16fb57), [`height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

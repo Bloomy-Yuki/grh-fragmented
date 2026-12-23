@@ -51,7 +51,8 @@ content_hash: 028f7ed3be30
 - [`diagonalPermModule`](../../../General/Algebra/CartanMap.lean/13-diagonalPermModule.md#frag-8385797a) · `src/Lib/General/Algebra/CartanMap.lean`
 - [`isShortExact_submodule`](../../GaloisCohomology/ContinuousCocycles.lean/35-isShortExact_submodule.md#frag-7d924a26) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central`](22-New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central.md#frag-0682f6ea)
 <!-- /frag:links -->
 
 <a id="frag-6376e704"></a>

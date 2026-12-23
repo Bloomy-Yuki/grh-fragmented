@@ -37,6 +37,7 @@ content_hash: 478659bc3f28
 
 **Depends on:**
 - [`IsBlockRule`](03-IsBlockRule.md#frag-128da08a)
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`centredBlock`](02-doubledBlock-and-2-more.md#frag-574d17cf)
 - [`isBlockRule_iff_of_offsets`](22-isBlockRule_iff_of_offsets.md#frag-0063beb6)
@@ -80,7 +81,7 @@ end New
 
 end
 ```
-<sub>`frag:83861480` · L468–492 · uses [`IsBlockRule`](03-IsBlockRule.md#frag-128da08a), [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`centredBlock`](02-doubledBlock-and-2-more.md#frag-574d17cf), [`isBlockRule_iff_of_offsets`](22-isBlockRule_iff_of_offsets.md#frag-0063beb6)</sub>
+<sub>`frag:83861480` · L468–492 · uses [`IsBlockRule`](03-IsBlockRule.md#frag-128da08a), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`centredBlock`](02-doubledBlock-and-2-more.md#frag-574d17cf), [`isBlockRule_iff_of_offsets`](22-isBlockRule_iff_of_offsets.md#frag-0063beb6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,12 +38,14 @@ content_hash: b4c85e51517e
 
 **Depends on:**
 - [`Classes`, `M`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.middleGram`, `eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`imRowCoords`](12-freeRowCoords-and-2-more.md#frag-13616572)
 - [`Filling.imSkewLattice`](../../../../Lib/General/NumberTheory/LatticeCovolumes.lean/24-Filling.imSkewLattice.md#frag-1c326ce9) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
 - [`frameScaleSq`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`isIntegral_inv_mul_apply_eStar`](16-isIntegral_inv_mul_apply_eStar.md#frag-db16eddc)
 - [`star_inv_mul_apply_eStar_eq_neg`](15-star_inv_mul_apply_eStar_eq_neg.md#frag-ebc2ad25)
 - [`coe_classUnipotentToInf_apply`](11-coe_classUnipotentToInf_apply-and-1-more.md#frag-a6c14d3d)
@@ -76,7 +78,7 @@ lemma rowCoords_snd_mem_imSkewLattice (c : S.Classes) (a : Fin 𝔰.ϱ) (γ : S.
     imRowCoords (classUnipotentToInf c γ) a ∈
       imSkewLattice fun w : InfinitePlace E ↦ S.M / S.frameScaleSq w a := by
 ```
-<sub>`frag:1d9d4178` · L640–652 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`imRowCoords`](12-freeRowCoords-and-2-more.md#frag-13616572), [`Filling.imSkewLattice`](../../../../Lib/General/NumberTheory/LatticeCovolumes.lean/24-Filling.imSkewLattice.md#frag-1c326ce9), [`M`](../Setup.lean/03-M-and-9-more.md#frag-0472cb5f) +1 more</sub>
+<sub>`frag:1d9d4178` · L640–652 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`imRowCoords`](12-freeRowCoords-and-2-more.md#frag-13616572), [`Filling.imSkewLattice`](../../../../Lib/General/NumberTheory/LatticeCovolumes.lean/24-Filling.imSkewLattice.md#frag-1c326ce9) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

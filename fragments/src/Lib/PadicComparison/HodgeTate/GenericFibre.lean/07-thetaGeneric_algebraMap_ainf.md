@@ -39,6 +39,7 @@ content_hash: 1e9748e0779b
 **Depends on:**
 - [`Ainf`, `theta`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`thetaGeneric`](06-instance-IsScalarTower-OC-C_-p-c.GenericRing-and-1-more.md#frag-3c6229a4)
+- [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`genericStructureMap`](04-EmbeddedInQpBar-and-2-more.md#frag-45999b30)
 - [`tiltMap`](../../../PadicHodge/PeriodRings/AxTheorem.lean/02-tiltMap.md#frag-9e6782e6) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
@@ -70,7 +71,7 @@ lemma thetaGeneric_algebraMap_ainf (a : Ainf) :
     (WittVector.map (tiltMap c.structureMap) a)) = _
   rw [thetaGeneric, IsLocalization.map_eq, fontaineTheta_map_tiltMap, genericStructureMap_coe]
 ```
-<sub>`frag:28e3999e` · L113–121 · uses [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`thetaGeneric`](06-instance-IsScalarTower-OC-C_-p-c.GenericRing-and-1-more.md#frag-3c6229a4), [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`genericStructureMap`](04-EmbeddedInQpBar-and-2-more.md#frag-45999b30), [`theta`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`tiltMap`](../../../PadicHodge/PeriodRings/AxTheorem.lean/02-tiltMap.md#frag-9e6782e6), [`fontaineTheta_map_tiltMap`](../../../PadicHodge/PeriodRings/AxTheorem.lean/06-fontaineTheta_map_tiltMap.md#frag-60780d2b), [`genericStructureMap_coe`](05-genericStructureMap_coe.md#frag-f74b263a)</sub>
+<sub>`frag:28e3999e` · L113–121 · uses [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`thetaGeneric`](06-instance-IsScalarTower-OC-C_-p-c.GenericRing-and-1-more.md#frag-3c6229a4), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`genericStructureMap`](04-EmbeddedInQpBar-and-2-more.md#frag-45999b30), [`theta`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`tiltMap`](../../../PadicHodge/PeriodRings/AxTheorem.lean/02-tiltMap.md#frag-9e6782e6), [`fontaineTheta_map_tiltMap`](../../../PadicHodge/PeriodRings/AxTheorem.lean/06-fontaineTheta_map_tiltMap.md#frag-60780d2b) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

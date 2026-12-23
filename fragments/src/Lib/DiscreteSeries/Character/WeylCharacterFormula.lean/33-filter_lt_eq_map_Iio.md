@@ -35,7 +35,8 @@ content_hash: 02486091fbae
 <!-- frag:links -->
 **Source:** [`src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean` L689–705](../../../../../../src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean#L689-L705) · **File overview:** [WeylCharacterFormula.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
 - [`torusEval_rootProd_eq_prod_vandermonde`](34-torusEval_rootProd_eq_prod_vandermonde.md#frag-47bbae36)
@@ -61,7 +62,7 @@ lemma filter_lt_eq_map_Iio
     (τ : ℤˣ) (j : Fin (Fintype.card {i : n // ε i = τ})) :
     ({b : n | τ = ε b ∧ l b < l (q τ j)} : Finset n) = (Iio j).map (q τ).asEmbedding := by
 ```
-<sub>`frag:9753d2d3` · L689–697</sub>
+<sub>`frag:9753d2d3` · L689–697 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

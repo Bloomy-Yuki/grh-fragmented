@@ -46,6 +46,7 @@ content_hash: f967a7e1470f
 - [`Classes`, `BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`gradedGram`](../../../../Lib/Weil/Periods/Grading.lean/02-gradedBlocks-and-2-more.md#frag-8797489a) · `src/Lib/Weil/Periods/Grading.lean`
 - [`New.Shape.besselIndexEquiv`](../../../UpperBound/Objects/Rows.lean/02-New.Shape.besselIndexEquiv.md#frag-4b562424) · `src/New/UpperBound/Objects/Rows.lean`
@@ -108,7 +109,7 @@ theorem J_eq_ratGram (X : S.Fits V l kw Y η) : V.J = S.ratGram := by
     Fin.rev, Matrix.one_apply, Nat.Prime.ne_zero]
   lia
 ```
-<sub>`frag:dedba45f` · L116–121 · uses [`Fits`](02-Fits.md#frag-0d753256), [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`gradedGram`](../../../../Lib/Weil/Periods/Grading.lean/02-gradedBlocks-and-2-more.md#frag-8797489a), [`New.Shape.besselIndexEquiv`](../../../UpperBound/Objects/Rows.lean/02-New.Shape.besselIndexEquiv.md#frag-4b562424)</sub>
+<sub>`frag:dedba45f` · L116–121 · uses [`Fits`](02-Fits.md#frag-0d753256), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

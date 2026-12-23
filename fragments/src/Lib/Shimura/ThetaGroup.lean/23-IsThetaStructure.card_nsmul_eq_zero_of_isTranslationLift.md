@@ -38,6 +38,8 @@ content_hash: 690061e910ef
 
 **Depends on:**
 - [`IsThetaStructure`](20-IsThetaStructure.md#frag-d128137f)
+- [`IsLinearSystem`](../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`New.HasConstFunctions`](../AbelianScheme/Basic.lean/25-New.HasConstFunctions.md#frag-2dd532d3) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`coordSection`, `IsTranslationLift`](03-IsSectionLift-and-2-more.md#frag-c866a1c5)
 - [`IsProjEmbedding`](../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
@@ -48,6 +50,7 @@ content_hash: 690061e910ef
 - [`translation`](../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-0e6ec9b5) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`IsThetaStructure.pull_eq_of_intertwines`](21-IsThetaStructure.pull_eq_of_intertwines.md#frag-990ff0a2)
 - [`ext`](../../General/Geometry/ProjectiveSpace.lean/38-ext-and-1-more.md#frag-ee7eec6e) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`IsSectionLift.exists_eq_smul`](15-IsSectionLift.exists_eq_smul.md#frag-831a695b)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -72,7 +75,7 @@ lemma IsThetaStructure.card_nsmul_eq_zero_of_isTranslationLift (h : IsThetaStruc
     {Ψ : Module.End R ↥(N.H0 R)} (hΨ : IsTranslationLift N y Ψ) :
     card H • y = 0 := by
 ```
-<sub>`frag:3be81919` · L540–549 · uses [`IsThetaStructure`](20-IsThetaStructure.md#frag-d128137f), [`New.HasConstFunctions`](../AbelianScheme/Basic.lean/25-New.HasConstFunctions.md#frag-2dd532d3), [`coordSection`](03-IsSectionLift-and-2-more.md#frag-c866a1c5), [`IsProjEmbedding`](../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf), [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`IsTranslationLift`](03-IsSectionLift-and-2-more.md#frag-3a766c7c)</sub>
+<sub>`frag:3be81919` · L540–549 · uses [`IsThetaStructure`](20-IsThetaStructure.md#frag-d128137f), [`IsLinearSystem`](../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`New.HasConstFunctions`](../AbelianScheme/Basic.lean/25-New.HasConstFunctions.md#frag-2dd532d3), [`coordSection`](03-IsSectionLift-and-2-more.md#frag-c866a1c5), [`IsProjEmbedding`](../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf), [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`IsTranslationLift`](03-IsSectionLift-and-2-more.md#frag-3a766c7c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +125,7 @@ end ThetaStructure
 
 end New.Variety
 ```
-<sub>`frag:1ec854a7` · L551–580 · uses [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`IsTranslationLift`](03-IsSectionLift-and-2-more.md#frag-3a766c7c), [`coordSection`](03-IsSectionLift-and-2-more.md#frag-c866a1c5), [`IsTranslationLift.mul`](17-IsTranslationLift.mul.md#frag-751b55f3), [`IsTranslationLift.pow`](18-IsTranslationLift.pow.md#frag-07e8e453), [`pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`translation`](../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-0e6ec9b5), [`IsThetaStructure.pull_eq_of_intertwines`](21-IsThetaStructure.pull_eq_of_intertwines.md#frag-990ff0a2) +1 more</sub>
+<sub>`frag:1ec854a7` · L551–580 · uses [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsTranslationLift`](03-IsSectionLift-and-2-more.md#frag-3a766c7c), [`coordSection`](03-IsSectionLift-and-2-more.md#frag-c866a1c5), [`IsLinearSystem`](../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af), [`IsTranslationLift.mul`](17-IsTranslationLift.mul.md#frag-751b55f3), [`IsTranslationLift.pow`](18-IsTranslationLift.pow.md#frag-07e8e453), [`pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

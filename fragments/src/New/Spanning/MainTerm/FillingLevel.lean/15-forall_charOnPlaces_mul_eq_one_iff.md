@@ -38,8 +38,11 @@ content_hash: 711ceb25f3b8
 
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`charOnPlaces`](../GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`selfDualChar`](../../Unfolding/Setup.lean/06-selfDualChar.md#frag-407075bb) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`adeleOfLocal`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/04-adeleOfLocal.md#frag-d5624d68) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
@@ -74,7 +77,7 @@ lemma forall_charOnPlaces_mul_eq_one_iff (a : LocProd T) :
     _ ↔ adeleOfLocal T a ∈ Ô E := S.forall_selfDualChar_mul_eq_one_iff _
     _ ↔ a ∈ O := by simp [mem_Ô_iff T]
 ```
-<sub>`frag:77f26ba8` · L375–388 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`charOnPlaces`](../GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`selfDualChar`](../../Unfolding/Setup.lean/06-selfDualChar.md#frag-407075bb), [`adeleOfLocal`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/04-adeleOfLocal.md#frag-d5624d68), [`locProd_O_eq_map_evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/09-mem_integralOff-and-7-more.md#frag-1d9683ba), [`adeleOfLocal_evalPlaces_mul`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/09-mem_integralOff-and-7-more.md#frag-4502158e) +2 more</sub>
+<sub>`frag:77f26ba8` · L375–388 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`charOnPlaces`](../GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`selfDualChar`](../../Unfolding/Setup.lean/06-selfDualChar.md#frag-407075bb) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

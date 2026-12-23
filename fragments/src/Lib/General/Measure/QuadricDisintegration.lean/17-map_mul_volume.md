@@ -35,7 +35,8 @@ content_hash: 4261ea96f6f6
 <!-- frag:links -->
 **Source:** [`src/Lib/General/Measure/QuadricDisintegration.lean` L330–341](../../../../../../src/Lib/General/Measure/QuadricDisintegration.lean#L330-L341) · **File overview:** [QuadricDisintegration.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`Place`](03-Place.md#frag-afd32028)
 
 **Used by:**
 - [`Place.plancherel_inequality`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/64-Place.plancherel_inequality.md#frag-60e8dc89) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
@@ -58,7 +59,7 @@ TODO(agent): one line saying what this block is.
 /-- Multiplication by a unit u maps the volume of A to (`modulus` u)⁻¹ times itself. -/
 lemma map_mul_volume (u : Aˣ) : volume.map (u.val * ·) = (P.modulus u)⁻¹ • volume := by
 ```
-<sub>`frag:b2208de4` · L330–331</sub>
+<sub>`frag:b2208de4` · L330–331 · uses [`Place`](03-Place.md#frag-afd32028)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +88,7 @@ TODO(agent): one line saying what this block is.
   rw [h_conj]
   exact ((h_eval.smul_measure _).comp (h_det.comp (h_eval.symm e))).map_eq
 ```
-<sub>`frag:da36b93c` · L333–341</sub>
+<sub>`frag:da36b93c` · L333–341 · uses [`Place`](03-Place.md#frag-afd32028)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

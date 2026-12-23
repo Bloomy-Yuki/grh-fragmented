@@ -41,6 +41,7 @@ content_hash: 515c23251b9b
 - [`ValuativeArc`](../Uniformisation/HolomorphicFamilies.lean/02-ValuativeArc.md#frag-b89c4b85) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`New.IsSeparatingFamily`, `New.IsDenseFamily`](../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-87297b4b) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
 - [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`IsDenseFamily.of_fibres`](../../General/Geometry/GeometricPoints.lean/05-IsDenseFamily.of_fibres.md#frag-2bef08f0) · `src/Lib/General/Geometry/GeometricPoints.lean`
 - [`bijective_restrict_genericPt`](../Uniformisation/HolomorphicFamilies.lean/05-bijective_restrict_genericPt.md#frag-68514156) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 
 **Used by:**
@@ -110,7 +111,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨z, hz⟩ := bijective_restrict_genericPt.surjective.comp hs_surj (homMk y hy)
   exact ⟨z, congrArg (fun g ↦ g.left) hz⟩
 ```
-<sub>`frag:7612a929` · L116–127 · uses [`New.IsDenseFamily`](../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-031506d2), [`ValuativeArc`](../Uniformisation/HolomorphicFamilies.lean/02-ValuativeArc.md#frag-b89c4b85), [`bijective_restrict_genericPt`](../Uniformisation/HolomorphicFamilies.lean/05-bijective_restrict_genericPt.md#frag-68514156)</sub>
+<sub>`frag:7612a929` · L116–127 · uses [`New.IsDenseFamily`](../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-031506d2), [`ValuativeArc`](../Uniformisation/HolomorphicFamilies.lean/02-ValuativeArc.md#frag-b89c4b85), [`IsDenseFamily.of_fibres`](../../General/Geometry/GeometricPoints.lean/05-IsDenseFamily.of_fibres.md#frag-2bef08f0), [`bijective_restrict_genericPt`](../Uniformisation/HolomorphicFamilies.lean/05-bijective_restrict_genericPt.md#frag-68514156)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

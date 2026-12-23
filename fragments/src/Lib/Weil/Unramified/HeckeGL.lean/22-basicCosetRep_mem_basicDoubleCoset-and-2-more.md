@@ -40,8 +40,9 @@ content_hash: e3ca564380ff
 
 **Depends on:**
 - [`basicCosetRep`](21-basicCosetRep.md#frag-5520d580)
-- [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`exists_mem_basicDoubleCoset_residueKer_eq`](20-exists_mem_basicDoubleCoset_residueKer_eq.md#frag-48927531)
 - [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500)
 
@@ -72,7 +73,7 @@ lemma basicCosetRep_mem_basicDoubleCoset :
     basicCosetRep U ∈ basicDoubleCoset n w (finrank (ResField w) U) :=
   (exists_mem_basicDoubleCoset_residueKer_eq U).choose_spec.left
 ```
-<sub>`frag:6e78553c` · L422–424 · uses [`basicCosetRep`](21-basicCosetRep.md#frag-5520d580), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`exists_mem_basicDoubleCoset_residueKer_eq`](20-exists_mem_basicDoubleCoset_residueKer_eq.md#frag-48927531)</sub>
+<sub>`frag:6e78553c` · L422–424 · uses [`basicCosetRep`](21-basicCosetRep.md#frag-5520d580), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`exists_mem_basicDoubleCoset_residueKer_eq`](20-exists_mem_basicDoubleCoset_residueKer_eq.md#frag-48927531)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +95,7 @@ TODO(agent): one line saying what this block is.
 lemma residueKer_basicCosetRep : residueKer (basicCosetRep U).val = U :=
   (exists_mem_basicDoubleCoset_residueKer_eq U).choose_spec.right
 ```
-<sub>`frag:24cb4744` · L427–428 · uses [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500), [`basicCosetRep`](21-basicCosetRep.md#frag-5520d580), [`exists_mem_basicDoubleCoset_residueKer_eq`](20-exists_mem_basicDoubleCoset_residueKer_eq.md#frag-48927531)</sub>
+<sub>`frag:24cb4744` · L427–428 · uses [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500), [`basicCosetRep`](21-basicCosetRep.md#frag-5520d580), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`exists_mem_basicDoubleCoset_residueKer_eq`](20-exists_mem_basicDoubleCoset_residueKer_eq.md#frag-48927531)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +121,7 @@ lemma basicCosetRep_mem_and_residueKer_eq :
     residueKer (basicCosetRep U).val = U :=
   ⟨basicCosetRep_mem_basicDoubleCoset U, residueKer_basicCosetRep U⟩
 ```
-<sub>`frag:14adbd93` · L431–436 · uses [`basicCosetRep`](21-basicCosetRep.md#frag-5520d580), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500), [`basicCosetRep_mem_basicDoubleCoset`](#frag-6e78553c), [`residueKer_basicCosetRep`](#frag-24cb4744)</sub>
+<sub>`frag:14adbd93` · L431–436 · uses [`basicCosetRep`](21-basicCosetRep.md#frag-5520d580), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500), [`basicCosetRep_mem_basicDoubleCoset`](#frag-6e78553c), [`residueKer_basicCosetRep`](#frag-24cb4744)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

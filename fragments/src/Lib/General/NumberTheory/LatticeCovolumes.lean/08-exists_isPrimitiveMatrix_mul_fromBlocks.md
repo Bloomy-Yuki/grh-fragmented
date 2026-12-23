@@ -38,6 +38,7 @@ content_hash: 552505adb1f7
 
 **Depends on:**
 - [`HasLeftInv`, `IsPrimitiveMatrix`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d) · `src/Lib/Adelic/Witt/WittTheorem.lean`
+- [`IsAdelic`](../../LinearAlgebra/IntegralLattices.lean/25-IsAdelic.md#frag-70545a74) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
 - [`exists_isQuotientBasis`](20-exists_isQuotientBasis.md#frag-3f8905a7)
@@ -90,7 +91,7 @@ TODO(agent): one line saying what this block is.
     exact b.isUnit
   exact ⟨h₁.unit, h₂.unit, b.1.toBlocks₁₂, by simpa [h_blocks]⟩
 ```
-<sub>`frag:7ab0a682` · L165–174</sub>
+<sub>`frag:7ab0a682` · L165–174 · uses [`IsAdelic`](../../LinearAlgebra/IntegralLattices.lean/25-IsAdelic.md#frag-70545a74)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

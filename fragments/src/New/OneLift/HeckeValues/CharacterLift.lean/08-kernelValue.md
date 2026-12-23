@@ -38,6 +38,7 @@ content_hash: c842f1bc7559
 **Depends on:**
 - [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`descentPair`](06-descentPair.md#frag-47fa366d)
+- [`LValueData`](05-LValueData.md#frag-4684ae8e)
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`WeylIndexFamily`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771) · `src/Lib/GLn/SchurModule/Basic.lean`
@@ -45,6 +46,7 @@ content_hash: c842f1bc7559
 - [`Space.jetSeries`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-b39ef381) · `src/Lib/Weil/Construction/ThetaJets.lean`
 
 **Used by:**
+- [`pointKernel`](../AlgebraicPartIntegrality.lean/04-instance-l-R-D.HasLogUpper-D.t-l-D.HasLogUpper-p.z-and-2-more.md#frag-8c649367) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`smul_kernelForm_apply`](../AlgebraicPartIntegrality.lean/05-smul_kernelForm_apply.md#frag-dd9e4a1b) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`trivialLift_apply_eq_sum_smul`](../AlgebraicPartIntegrality.lean/12-trivialLift_apply_eq_sum_smul.md#frag-7fab8e9f) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`LValueData.normalizedCentralOp_kernelForm`](../CentralAction.lean/05-LValueData.normalizedCentralOp_kernelForm.md#frag-413cc88e) · `src/New/OneLift/HeckeValues/CentralAction.lean`
@@ -69,7 +71,7 @@ def kernelValue (c : ℂ) (f : 𝒮 (X.descentPair.W.hom (stdSpace E n))) (g : G
   schurJet X.descentPair.columnCount (jetSeries (X.descentPair.W.hom (stdSpace E n)) c
     (X.descentPair.pairThetaKernel.ω ((1, g), 1, h) f)) *ᵥ 1
 ```
-<sub>`frag:780c6ab5` · L171–176 · uses [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`descentPair`](06-descentPair.md#frag-47fa366d), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndexFamily`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771), [`schurJet`](../../../../Lib/Weil/Construction/ThetaJets.lean/05-schurJet.md#frag-577c59e1), [`Space.jetSeries`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-b39ef381)</sub>
+<sub>`frag:780c6ab5` · L171–176 · uses [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`descentPair`](06-descentPair.md#frag-47fa366d), [`LValueData`](05-LValueData.md#frag-4684ae8e), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndexFamily`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771), [`schurJet`](../../../../Lib/Weil/Construction/ThetaJets.lean/05-schurJet.md#frag-577c59e1), [`Space.jetSeries`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-b39ef381)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

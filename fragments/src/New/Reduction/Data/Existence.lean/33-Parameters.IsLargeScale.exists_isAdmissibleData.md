@@ -55,8 +55,10 @@ Here $K=\mathbb Q(\sqrt{-d})$ and $E=K(\zeta)$ with $\zeta$ of order $q_1=q_0\cd
 - [`Parameters.exists_prime_pair_norm`](12-Parameters.exists_prime_pair_norm.md#frag-dd494e18)
 - [`Parameters.IsPrincipalLevelPrime`](10-Parameters.IsPrincipalLevelPrime.md#frag-8d25c12a)
 - [`Parameters.exists_prime_log_mem_Icc_mul_star_eq`](23-Parameters.exists_prime_log_mem_Icc_mul_star_eq.md#frag-3fab85d5)
+- [`Parameters.IsPrincipalLevelPrime.mul_mem_Icc`](11-Parameters.IsPrincipalLevelPrime.mul_mem_Icc.md#frag-1cab378e)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`eventually_exists_data`](34-eventually_exists_data.md#frag-3e90b2cc)
 <!-- /frag:links -->
 
 <a id="frag-2c6a400c"></a>
@@ -179,7 +181,7 @@ Proof: build ranks, places, scales and primes in turn.
       α_mul_star := h_norm
       N_prime := hN, N_modEq_one := hN_mod, log_N_mem := hN_log, β_mul_star := hβ }⟩
 ```
-<sub>`frag:2510d2eb` · L887–948 · uses [`one_le`](29-one_le-and-5-more.md#frag-fbda21f4), [`hundred_le`](29-one_le-and-5-more.md#frag-3f1002b4), [`exists_isLeast_two_pow_three_pow`](15-exists_isLeast_two_pow_three_pow.md#frag-607d0469), [`two_pow_le`](29-one_le-and-5-more.md#frag-fa6cc973), [`Parameters.exists_isSparse_of_ranks`](22-Parameters.exists_isSparse_of_ranks.md#frag-311d4df9), [`exists_isLeast_dvd_log_log_mem_Icc`](30-exists_isLeast_dvd_log_log_mem_Icc.md#frag-e592cbca), [`Φ`](../FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`ite_mul_div_mem_Icc`](24-ite_mul_div_mem_Icc-and-2-more.md#frag-cfd2a52a) +8 more</sub>
+<sub>`frag:2510d2eb` · L887–948 · uses [`one_le`](29-one_le-and-5-more.md#frag-fbda21f4), [`hundred_le`](29-one_le-and-5-more.md#frag-3f1002b4), [`exists_isLeast_two_pow_three_pow`](15-exists_isLeast_two_pow_three_pow.md#frag-607d0469), [`two_pow_le`](29-one_le-and-5-more.md#frag-fa6cc973), [`Parameters.exists_isSparse_of_ranks`](22-Parameters.exists_isSparse_of_ranks.md#frag-311d4df9), [`exists_isLeast_dvd_log_log_mem_Icc`](30-exists_isLeast_dvd_log_log_mem_Icc.md#frag-e592cbca), [`Φ`](../FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`ite_mul_div_mem_Icc`](24-ite_mul_div_mem_Icc-and-2-more.md#frag-cfd2a52a) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,7 +38,9 @@ content_hash: 6dac6a66b277
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`besselGroup`](09-besselGroup.md#frag-1c1be7eb)
+- [`Grading`](03-Grading.md#frag-8d1e1435)
 
 **Used by:**
 - [`isCocompact_ratBessel`](../BesselIntegral.lean/04-isCocompact_ratBessel.md#frag-ec27ace5) · `src/Lib/Weil/Periods/BesselIntegral.lean`
@@ -75,8 +77,10 @@ content_hash: 6dac6a66b277
 - [`exists_integral_poincareSeries_eq_period`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/27-exists_integral_poincareSeries_eq_period.md#frag-ab918dda) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`integral_quotMeasure_eq_integral_withDensity`](../../../../New/UpperBound/Seesaw/IntegralAsCosetSum.lean/12-integral_quotMeasure_eq_integral_withDensity.md#frag-1e3093fe) · `src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean`
 - [`_root_.New.Grading.exists_integral_eq_sum_over_cut`](../../../../New/UpperBound/Seesaw/IntegralAsCosetSum.lean/14-_root_.New.Grading.exists_integral_eq_sum_over_cut.md#frag-f53d3ee1) · `src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean`
+- [`exists_integral_eq_mul_inner_restrictToFormY`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/04-exists_integral_eq_mul_inner_restrictToFormY.md#frag-918fb73c) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`unfoldedPeriod`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/11-unfoldedPeriod.md#frag-6025f0c4) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`integrable_unfoldStage_mul`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/12-integrable_unfoldStage_mul.md#frag-39be2bd8) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`exists_integral_mul_lowerChainUpTo_eq_cutSum`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/16-exists_integral_mul_lowerChainUpTo_eq_cutSum.md#frag-a0b56ab6) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-74a10810) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`fixesLeft_ratBessel_unfoldStage`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/21-unfoldStage_update-and-3-more.md#frag-a5a53394) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`integral_unfoldStageOn`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/22-integral_unfoldStageOn.md#frag-afe49671) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
@@ -101,7 +105,7 @@ end New
 
 end Grading
 ```
-<sub>`frag:a9be8114` · L197–205 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`besselGroup`](09-besselGroup.md#frag-1c1be7eb)</sub>
+<sub>`frag:a9be8114` · L197–205 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`Grading`](03-Grading.md#frag-8d1e1435)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

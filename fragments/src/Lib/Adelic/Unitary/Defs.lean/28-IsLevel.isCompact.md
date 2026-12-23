@@ -43,6 +43,7 @@ content_hash: 51e34e75ebfa
 
 **Used by:**
 - [`Space.norm_le_of_oscillation`](../../AutomorphicForms/Cuspidality.lean/22-Space.norm_le_of_oscillation.md#frag-e81ea1b3) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`Space.IsCuspidal.norm_le_of_firstMinimum_lt`](../../AutomorphicForms/Cuspidality.lean/26-Space.IsCuspidal.norm_le_of_firstMinimum_lt.md#frag-4643176d) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`hasFiniteType_of_isLevel`](../../Reduction/DefiniteClassSums.lean/06-hasFiniteType_of_isLevel.md#frag-14308542) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
 - [`measureReal_pos_of_isLevel`](../../Reduction/DefiniteClassSums.lean/08-measureReal_eq_inv_stdLevelIndex-and-1-more.md#frag-5e365ed5) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
 - [`integral_quotMeasure_eq_classSum`](../../Reduction/DefiniteClassSums.lean/12-integral_quotMeasure_eq_classSum.md#frag-5be3235c) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`

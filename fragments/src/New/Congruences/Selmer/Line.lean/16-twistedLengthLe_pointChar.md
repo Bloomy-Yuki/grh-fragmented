@@ -39,6 +39,7 @@ content_hash: f15d72949d38
 **Depends on:**
 - [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 - [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`BoundsSelmer`](07-BoundsSelmer-and-1-more.md#frag-4c4055c1)
 - [`unionWithConj`, `pointChar`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-74498ee6) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
@@ -48,11 +49,13 @@ content_hash: f15d72949d38
 - [`CoeffRing.toIntQpBar`](../../../../Lib/General/NumberTheory/CoefficientInclusion.lean/02-CoeffRing.toIntQpBar.md#frag-a5948727) · `src/Lib/General/NumberTheory/CoefficientInclusion.lean`
 - [`TwistedLengthLe`, `divisibleLength`](04-twistedSelmer-and-3-more.md#frag-b0dd02cc)
 - [`CoeffRing.eventually_exists_toIntQpBar_eq`](../../../../Lib/General/NumberTheory/CoefficientInclusion.lean/04-CoeffRing.eventually_exists_toIntQpBar_eq.md#frag-cc010f92) · `src/Lib/General/NumberTheory/CoefficientInclusion.lean`
+- [`normLength`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/19-normLength.md#frag-7c24ea4a) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
 - [`CoeffRing.normLength_addVal_eval₂`](../../../../Lib/General/NumberTheory/CoefficientInclusion.lean/03-CoeffRing.coe_toIntQpBar-and-4-more.md#frag-772a8364) · `src/Lib/General/NumberTheory/CoefficientInclusion.lean`
 - [`normLength_mono`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/22-normLength_natCast_of_irreducible-and-3-more.md#frag-d6a9ed4d) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
 - [`divisibleLength_pointChar_le`](14-divisibleLength_pointChar_le.md#frag-88941198)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`nonempty_twistPolynomials_of_isTiedPrimes`](20-nonempty_twistPolynomials_of_isTiedPrimes.md#frag-e9c36238)
 <!-- /frag:links -->
 
 <a id="frag-1841537d"></a>
@@ -81,7 +84,7 @@ lemma twistedLengthLe_pointChar {O : CoeffRing ℓ} (T : SelmerDatum ℓ S₀ g�
     T.TwistedLengthLe J (pointChar lam (fun v : σ ↦ (ζ v : PadicAlgCl ℓ)) hζ)
       (ellVal (MvPolynomial.eval (fun v : σ ↦ ζ v - 1) (P.map O.toIntQpBar)).val) := by
 ```
-<sub>`frag:1841537d` · L460–475 · uses [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`BoundsSelmer`](07-BoundsSelmer-and-1-more.md#frag-4c4055c1), [`unionWithConj`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-74498ee6), [`classRelations`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-4f3d22bd), [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`ellVal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476) +3 more</sub>
+<sub>`frag:1841537d` · L460–475 · uses [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`BoundsSelmer`](07-BoundsSelmer-and-1-more.md#frag-4c4055c1), [`unionWithConj`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-74498ee6), [`classRelations`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-4f3d22bd), [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +125,7 @@ end SelmerDatum
 
 end Choice
 ```
-<sub>`frag:8d88b9e8` · L477–497 · uses [`CoeffRing.eventually_exists_toIntQpBar_eq`](../../../../Lib/General/NumberTheory/CoefficientInclusion.lean/04-CoeffRing.eventually_exists_toIntQpBar_eq.md#frag-cc010f92), [`ellVal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476), [`CoeffRing.toIntQpBar`](../../../../Lib/General/NumberTheory/CoefficientInclusion.lean/02-CoeffRing.toIntQpBar.md#frag-a5948727), [`CoeffRing.normLength_addVal_eval₂`](../../../../Lib/General/NumberTheory/CoefficientInclusion.lean/03-CoeffRing.coe_toIntQpBar-and-4-more.md#frag-772a8364), [`normLength_mono`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/22-normLength_natCast_of_irreducible-and-3-more.md#frag-d6a9ed4d), [`divisibleLength`](04-twistedSelmer-and-3-more.md#frag-67d57638), [`pointChar`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-d0740b0a), [`divisibleLength_pointChar_le`](14-divisibleLength_pointChar_le.md#frag-88941198)</sub>
+<sub>`frag:8d88b9e8` · L477–497 · uses [`CoeffRing.eventually_exists_toIntQpBar_eq`](../../../../Lib/General/NumberTheory/CoefficientInclusion.lean/04-CoeffRing.eventually_exists_toIntQpBar_eq.md#frag-cc010f92), [`CoeffRing.toIntQpBar`](../../../../Lib/General/NumberTheory/CoefficientInclusion.lean/02-CoeffRing.toIntQpBar.md#frag-a5948727), [`normLength`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/19-normLength.md#frag-7c24ea4a), [`ellVal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476), [`CoeffRing.normLength_addVal_eval₂`](../../../../Lib/General/NumberTheory/CoefficientInclusion.lean/03-CoeffRing.coe_toIntQpBar-and-4-more.md#frag-772a8364), [`normLength_mono`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/22-normLength_natCast_of_irreducible-and-3-more.md#frag-d6a9ed4d), [`divisibleLength`](04-twistedSelmer-and-3-more.md#frag-67d57638), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

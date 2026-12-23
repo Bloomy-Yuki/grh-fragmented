@@ -45,6 +45,7 @@ content_hash: 452f4cf09443
 - [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543) · `src/New/UpperBound/Objects/Rows.lean`
 - [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
 - [`triangleGLCard`](../../AuxiliaryForms/PathData.lean/12-gridTamePart-and-3-more.md#frag-c67e9156) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`DescentPair.gramFactor`](../../Norms/AdjointThetaLift.lean/27-DescentPair.gramFactor.md#frag-7a66f5f5) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`levelPlaces`](../../../UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849) · `src/New/UpperBound/Objects/Rows.lean`
@@ -55,7 +56,6 @@ content_hash: 452f4cf09443
 - [`stdLevelIndex_lastLevel_eq_prod`](21-stdLevelIndex_lastLevel_eq_prod.md#frag-c393d6c6)
 - [`triangleGLCard_false_eq_prod`](22-triangleGLCard_false_eq_prod.md#frag-7402620e)
 - [`index_rangeParabolic_inl_eq`](20-index_rangeParabolic_inl_eq.md#frag-09ffd794)
-- [`DescentPair.gramFactor`](../../Norms/AdjointThetaLift.lean/27-DescentPair.gramFactor.md#frag-7a66f5f5) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`descentResidueLevel`](../../../UpperBound/Objects/AuxiliaryPair.lean/05-descentResidueLevel.md#frag-f1337d75) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`card_levelModulus_residueRing`](../../../UpperBound/Objects/AuxiliaryPair.lean/57-card_levelModulus_residueRing.md#frag-2085c50c) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
@@ -115,7 +115,7 @@ lemma exists_stdLevelIndex_lastLevel_eq {P : Parameters} (D : Data P) :
             D.triangleGLCard false ϑ D.m /
           (D.triangleGLCard false ϑ 0 * D.triangleGLCard false ϑ 1 ^ D.m) := by
 ```
-<sub>`frag:cc0d5128` · L746–761 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae), [`lastLevel`](../../../UpperBound/Objects/RowChain.lean/14-lastLevel-and-2-more.md#frag-a58208be), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`triangleGLCard`](../../AuxiliaryForms/PathData.lean/12-gridTamePart-and-3-more.md#frag-c67e9156)</sub>
+<sub>`frag:cc0d5128` · L746–761 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae), [`lastLevel`](../../../UpperBound/Objects/RowChain.lean/14-lastLevel-and-2-more.md#frag-a58208be), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`triangleGLCard`](../../AuxiliaryForms/PathData.lean/12-gridTamePart-and-3-more.md#frag-c67e9156) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

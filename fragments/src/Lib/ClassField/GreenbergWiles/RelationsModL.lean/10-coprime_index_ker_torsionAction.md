@@ -37,6 +37,8 @@ content_hash: 9a9b4ebbdeaa
 **Source:** [`src/Lib/ClassField/GreenbergWiles/RelationsModL.lean` L262–275](../../../../../../src/Lib/ClassField/GreenbergWiles/RelationsModL.lean#L262-L275) · **File overview:** [RelationsModL.lean](README.md)
 
 **Depends on:**
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`DiscreteModule.torsion`, `torsionAction`](08-DiscreteModule.torsion-and-1-more.md#frag-a35edb9c)
 
 **Used by:**
@@ -57,7 +59,7 @@ the index divides `(ℓ - 1) ^ 2`. -/
 lemma coprime_index_ker_torsionAction [Finite M] (h_card : Nat.card (M.torsion ℓ) = ℓ) :
     ℓ.Coprime (torsionAction M ℓ).ker.index := by
 ```
-<sub>`frag:6fe5787a` · L262–265 · uses [`DiscreteModule.torsion`](08-DiscreteModule.torsion-and-1-more.md#frag-a35edb9c), [`torsionAction`](08-DiscreteModule.torsion-and-1-more.md#frag-2213c0a3)</sub>
+<sub>`frag:6fe5787a` · L262–265 · uses [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DiscreteModule.torsion`](08-DiscreteModule.torsion-and-1-more.md#frag-a35edb9c), [`torsionAction`](08-DiscreteModule.torsion-and-1-more.md#frag-2213c0a3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +88,7 @@ TODO(agent): one line saying what this block is.
   have h_coprime : ℓ.Coprime (ℓ - 1) := (Nat.coprime_self_sub_right hℓ.one_le).2 (by simp)
   exact (h_coprime.pow_right 2).of_dvd_right h_dvd
 ```
-<sub>`frag:f52e54e7` · L267–275 · uses [`DiscreteModule.torsion`](08-DiscreteModule.torsion-and-1-more.md#frag-a35edb9c), [`torsionAction`](08-DiscreteModule.torsion-and-1-more.md#frag-2213c0a3)</sub>
+<sub>`frag:f52e54e7` · L267–275 · uses [`DiscreteModule.torsion`](08-DiscreteModule.torsion-and-1-more.md#frag-a35edb9c), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`torsionAction`](08-DiscreteModule.torsion-and-1-more.md#frag-2213c0a3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

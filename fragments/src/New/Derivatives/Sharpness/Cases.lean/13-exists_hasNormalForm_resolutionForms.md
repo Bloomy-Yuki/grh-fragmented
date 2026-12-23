@@ -38,6 +38,7 @@ content_hash: 868401f46b70
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
 - [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -57,6 +58,7 @@ content_hash: 868401f46b70
 - [`isUnit_integer_iff_norm_eq_one`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/05-map_pderiv-and-1-more.md#frag-11fe5770) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 - [`resolutionForms_eq_smul`](07-resolutionForms_eq_smul.md#frag-a1a05957)
 - [`CMLattice.thetaProd_smul`](03-CMLattice.thetaProd_smul.md#frag-7c181e13)
+- [`HasNormalForm.rescale`](../../Divisibility/NormalForm.lean/11-HasNormalForm.rescale.md#frag-755688e8) · `src/New/Derivatives/Divisibility/NormalForm.lean`
 
 **Used by:**
 - [`leastValLE_twelve_of_lt`](27-leastValLE_twelve_of_lt.md#frag-ff16919c)
@@ -88,7 +90,7 @@ lemma exists_hasNormalForm_resolutionForms (D : Data P) {w : J → D.E} {c : J �
       HasNormalForm (partnerExponents P.d p) (P.partner D.towerExp p) ϖ lam
         (P.cmCurve.thetaProd (P.resolutionForms D.towerExp w) c) := by
 ```
-<sub>`frag:56d44a89` · L260–274 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`varpiValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a), [`HasNormalForm`](../../Divisibility/NormalForm.lean/02-coupling-and-2-more.md#frag-2652d1bf) +4 more</sub>
+<sub>`frag:56d44a89` · L260–274 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`varpiValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +124,7 @@ TODO(agent): one line saying what this block is.
   rw [resolutionForms_eq_smul, CMLattice.thetaProd_smul]
   exact hΘ.rescale 𝔰
 ```
-<sub>`frag:4ecce95c` · L276–289 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`exists_hasNormalForm`](../../FormalGroup/ThetaProducts.lean/16-exists_hasNormalForm.md#frag-644edccf), [`HasNormalForm`](../../Divisibility/NormalForm.lean/02-coupling-and-2-more.md#frag-2652d1bf), [`partnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-38662d6a), [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d), [`cmCurve`](../../Vacuum/TightFrames.lean/02-cmCurve-and-1-more.md#frag-fb041714), [`daggerForms`](../../FormalGroup/Resolution.lean/07-daggerForms.md#frag-d839a180), [`resolutionVectors`](04-Parameters.resolutionForms-and-2-more.md#frag-ac1d76e2) +8 more</sub>
+<sub>`frag:4ecce95c` · L276–289 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`exists_hasNormalForm`](../../FormalGroup/ThetaProducts.lean/16-exists_hasNormalForm.md#frag-644edccf), [`HasNormalForm`](../../Divisibility/NormalForm.lean/02-coupling-and-2-more.md#frag-2652d1bf), [`partnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-38662d6a), [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d), [`cmCurve`](../../Vacuum/TightFrames.lean/02-cmCurve-and-1-more.md#frag-fb041714), [`daggerForms`](../../FormalGroup/Resolution.lean/07-daggerForms.md#frag-d839a180) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

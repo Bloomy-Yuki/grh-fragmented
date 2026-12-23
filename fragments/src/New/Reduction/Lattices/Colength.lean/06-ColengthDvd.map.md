@@ -42,6 +42,9 @@ $$M'\subseteq f(M)+N',\quad f(N)\subseteq N'\ \Longrightarrow\ \text{the propert
 
 **Used by:**
 - [`ColengthDvd.comp`](07-ColengthDvd.comp.md#frag-eb074f3a)
+- [`colengthDvd_sup_span`](13-colengthDvd_sup_span.md#frag-a6043e80)
+- [`indexLe_of_mem_image_normalizedPoincare`](../../ShortAndEnough.lean/19-indexLe_of_mem_image_normalizedPoincare.md#frag-e01f8667) · `src/New/Reduction/ShortAndEnough.lean`
+- [`colengthDvd_mul_mul_of_smul_top_le`](../../../UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean/08-colengthDvd_mul_mul_of_smul_top_le.md#frag-85a5f817) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-db8a10ea"></a>

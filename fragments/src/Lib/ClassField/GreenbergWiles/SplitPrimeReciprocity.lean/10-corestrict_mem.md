@@ -37,6 +37,7 @@ content_hash: 48b951dc50e9
 **Source:** [`src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean` L204–251](../../../../../../src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean#L204-L251) · **File overview:** [SplitPrimeReciprocity.lean](README.md)
 
 **Depends on:**
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`restrictTo`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`out_inv_mul_mul_out_mem`](09-out_inv_mul_mul_out_mem.md#frag-9383da35)
 - [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4)
@@ -44,6 +45,7 @@ content_hash: 48b951dc50e9
 
 **Used by:**
 - [`New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_restrictTo`](../CocycleCounts.lean/20-New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_r.md#frag-c1ccc294) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_valuation`](27-IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_v.md#frag-e40dfe21)
 <!-- /frag:links -->
 
 <a id="frag-e4ae5e4d"></a>
@@ -69,7 +71,7 @@ lemma corestrict_mem [IsTopologicalGroup G] (P : OpenSubgroup G) [Fintype (G ⧸
         (c ⟨x.out⁻¹ * g * (g⁻¹ • x).out, out_inv_mul_mul_out_mem P.toSubgroup g x⟩)) ∈
       V.trivialisedCocycles X I := by
 ```
-<sub>`frag:e4ae5e4d` · L204–216 · uses [`restrictTo`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`out_inv_mul_mul_out_mem`](09-out_inv_mul_mul_out_mem.md#frag-9383da35), [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4)</sub>
+<sub>`frag:e4ae5e4d` · L204–216 · uses [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`restrictTo`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`out_inv_mul_mul_out_mem`](09-out_inv_mul_mul_out_mem.md#frag-9383da35), [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +125,7 @@ TODO(agent): one line saying what this block is.
       h_zero _ h_mem_I
     rw [h_value, map_zero]
 ```
-<sub>`frag:24dc2ef9` · L218–251 · uses [`restrictTo`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`mem_trivialisedCocycles`](03-mem_trivialisedCocycles.md#frag-19caef3d), [`out_inv_mul_mul_out_mem`](09-out_inv_mul_mul_out_mem.md#frag-9383da35)</sub>
+<sub>`frag:24dc2ef9` · L218–251 · uses [`restrictTo`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`mem_trivialisedCocycles`](03-mem_trivialisedCocycles.md#frag-19caef3d), [`out_inv_mul_mul_out_mem`](09-out_inv_mul_mul_out_mem.md#frag-9383da35)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

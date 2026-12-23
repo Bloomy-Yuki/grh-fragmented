@@ -37,9 +37,11 @@ content_hash: 83f8c80941c8
 
 **Depends on:**
 - [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`HasGermAt`](08-HasGermAt-and-4-more.md#frag-cc535739)
 - [`exists_affine_chart`](../../../General/Geometry/ProjectiveSpace.lean/41-exists_affine_chart.md#frag-0387de89) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`GermClass`](11-GermClass-and-1-more.md#frag-ac325cf5)
 - [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`of_affine`](14-of_affine.md#frag-4b46b03d)
 - [`PointFn.ofSection`](../../../General/Geometry/LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458) · `src/Lib/General/Geometry/LineBundles.lean`
@@ -65,7 +67,7 @@ lemma of_isHomogeneousCoords {s : X ⟶ Spec R} {φ : T → (Spec (CommRingCat.o
     (h_coords : ∀ᶠ w : T in 𝓝 w₀, N.IsHomogeneousCoords (φ w) (p w))
     (h_over : ∀ w : T, φ w ≫ s = b) : HasGermAt Q φ w₀ := by
 ```
-<sub>`frag:574e1f5a` · L354–360 · uses [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf), [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0), [`HasGermAt`](08-HasGermAt-and-4-more.md#frag-cc535739)</sub>
+<sub>`frag:574e1f5a` · L354–360 · uses [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0), [`HasGermAt`](08-HasGermAt-and-4-more.md#frag-cc535739)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +107,7 @@ TODO(agent): one line saying what this block is.
     simp [MvPolynomial.aeval_eq_eval, MvPolynomial.eval_map]
   exact p_comp (.aeval_mvPolynomial coord (F.map (preimage b).hom)) ev_F
 ```
-<sub>`frag:12fdf3f3` · L362–381 · uses [`exists_affine_chart`](../../../General/Geometry/ProjectiveSpace.lean/41-exists_affine_chart.md#frag-0387de89), [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`of_affine`](14-of_affine.md#frag-4b46b03d), [`PointFn.ofSection`](../../../General/Geometry/LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458)</sub>
+<sub>`frag:12fdf3f3` · L362–381 · uses [`exists_affine_chart`](../../../General/Geometry/ProjectiveSpace.lean/41-exists_affine_chart.md#frag-0387de89), [`GermClass`](11-GermClass-and-1-more.md#frag-ac325cf5), [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`of_affine`](14-of_affine.md#frag-4b46b03d), [`PointFn.ofSection`](../../../General/Geometry/LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

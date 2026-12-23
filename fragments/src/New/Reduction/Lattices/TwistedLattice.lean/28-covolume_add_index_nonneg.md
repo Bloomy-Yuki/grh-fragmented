@@ -43,6 +43,7 @@ Here $b_{\mathrm{short}}$ and $b_{\mathrm{denom}}$ bound the sizes and denominat
 **Source:** [`src/New/Reduction/Lattices/TwistedLattice.lean` L514–564](../../../../../../src/New/Reduction/Lattices/TwistedLattice.lean#L514-L564) · **File overview:** [TwistedLattice.lean](README.md)
 
 **Depends on:**
+- [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d)
 - [`PrimePadicIso`](../Heights.lean/02-PrimePadicIso.md#frag-a2b7b351) · `src/New/Reduction/Lattices/Heights.lean`
 - [`CovolumeLe`, `normSqAt`](17-conjCoord-and-2-more.md#frag-fc4364c6)
 - [`IndexLe`](10-IndexLe.md#frag-7586ec63)
@@ -52,8 +53,11 @@ Here $b_{\mathrm{short}}$ and $b_{\mathrm{denom}}$ bound the sizes and denominat
 - [`volume_ne_zero`](23-volume_eq_det_adjoint_comp-and-1-more.md#frag-145c680c)
 - [`heightLe_pow_mul_det_gram`](27-heightLe_pow_mul_det_gram.md#frag-80233f8b)
 - [`conj`](02-conj-and-2-more.md#frag-aed3e2e9)
+- [`mul`](../Heights.lean/09-mul.md#frag-2c8d6238) · `src/New/Reduction/Lattices/Heights.lean`
 - [`pow`](../Heights.lean/10-prod-and-1-more.md#frag-97ca0bcd) · `src/New/Reduction/Lattices/Heights.lean`
 - [`CovolumeLe.sumElim`](21-CovolumeLe.sumElim.md#frag-7df01b11)
+- [`neg_le_of_norm_map_le`](../Heights.lean/13-neg_le_of_norm_map_le.md#frag-5929bf86) · `src/New/Reduction/Lattices/Heights.lean`
+- [`CovolumeLe.norm_map_det_gram_le`](19-CovolumeLe.norm_map_det_gram_le.md#frag-1832cc84)
 
 **Used by:**
 - [`integral_forms_long`](../../../Determinant/Twist/LongForms.lean/09-integral_forms_long.md#frag-32e23b36) · `src/New/Determinant/Twist/LongForms.lean`
@@ -91,7 +95,7 @@ theorem covolume_add_index_nonneg {n n' : ℕ} {y : Fin n → V} {z : Fin n' →
     (hZ : HeightLe b_volume fun ι : PrimePadicIso ↦ L.volume 1 / L.volume (θ ι)) :
     0 ≤ c + 2 * δ + n' * (b_short + b_denom) + b_volume := by
 ```
-<sub>`frag:3db6fa83` · L514–535 · uses [`PrimePadicIso`](../Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`CovolumeLe`](17-conjCoord-and-2-more.md#frag-fc4364c6), [`IndexLe`](10-IndexLe.md#frag-7586ec63), [`normSqAt`](17-conjCoord-and-2-more.md#frag-bb750cc1), [`HeightLe`](../Heights.lean/03-HeightLe.md#frag-cc0bcb79), [`volume`](22-volume.md#frag-beb47443)</sub>
+<sub>`frag:3db6fa83` · L514–535 · uses [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d), [`PrimePadicIso`](../Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`CovolumeLe`](17-conjCoord-and-2-more.md#frag-fc4364c6), [`IndexLe`](10-IndexLe.md#frag-7586ec63), [`normSqAt`](17-conjCoord-and-2-more.md#frag-bb750cc1), [`HeightLe`](../Heights.lean/03-HeightLe.md#frag-cc0bcb79), [`volume`](22-volume.md#frag-beb47443)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -144,7 +148,7 @@ end New
 
 end
 ```
-<sub>`frag:58f7706d` · L537–564 · uses [`volume`](22-volume.md#frag-beb47443), [`det_gram_comp`](../../../../Lib/General/LinearAlgebra/GramDeterminant.lean/03-det_gram_comp.md#frag-1e5b0a32), [`PrimePadicIso`](../Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`volume_ne_zero`](23-volume_eq_det_adjoint_comp-and-1-more.md#frag-145c680c), [`HeightLe`](../Heights.lean/03-HeightLe.md#frag-cc0bcb79), [`heightLe_pow_mul_det_gram`](27-heightLe_pow_mul_det_gram.md#frag-80233f8b), [`conj`](02-conj-and-2-more.md#frag-aed3e2e9), [`pow`](../Heights.lean/10-prod-and-1-more.md#frag-97ca0bcd) +1 more</sub>
+<sub>`frag:58f7706d` · L537–564 · uses [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d), [`volume`](22-volume.md#frag-beb47443), [`det_gram_comp`](../../../../Lib/General/LinearAlgebra/GramDeterminant.lean/03-det_gram_comp.md#frag-1e5b0a32), [`PrimePadicIso`](../Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`volume_ne_zero`](23-volume_eq_det_adjoint_comp-and-1-more.md#frag-145c680c), [`HeightLe`](../Heights.lean/03-HeightLe.md#frag-cc0bcb79), [`heightLe_pow_mul_det_gram`](27-heightLe_pow_mul_det_gram.md#frag-80233f8b), [`conj`](02-conj-and-2-more.md#frag-aed3e2e9) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

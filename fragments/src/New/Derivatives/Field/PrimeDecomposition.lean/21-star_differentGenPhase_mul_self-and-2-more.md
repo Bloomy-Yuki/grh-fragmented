@@ -40,6 +40,7 @@ content_hash: 21ab1eacacef
 
 **Depends on:**
 - [`differentGenPhase`](20-differentGenPhase.md#frag-3e7ad92c)
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`exists_unit_mul_relDifferentGen_real`](19-exists_unit_mul_relDifferentGen_real.md#frag-be4d07ae)
 - [`relDifferentGen`](16-relDifferentGen.md#frag-055f2282)
 
@@ -60,7 +61,7 @@ TODO(agent): one line saying what this block is.
 lemma star_differentGenPhase_mul_self : star (P.differentGenPhase s) * P.differentGenPhase s = 1 :=
   exists_unit_mul_relDifferentGen_real.choose_spec.1
 ```
-<sub>`frag:fd493d31` · L381–382 · uses [`differentGenPhase`](20-differentGenPhase.md#frag-3e7ad92c), [`exists_unit_mul_relDifferentGen_real`](19-exists_unit_mul_relDifferentGen_real.md#frag-be4d07ae)</sub>
+<sub>`frag:fd493d31` · L381–382 · uses [`differentGenPhase`](20-differentGenPhase.md#frag-3e7ad92c), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`exists_unit_mul_relDifferentGen_real`](19-exists_unit_mul_relDifferentGen_real.md#frag-be4d07ae)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +87,7 @@ lemma star_differentGenPhase_mul_relDifferentGen :
       s :=
   exists_unit_mul_relDifferentGen_real.choose_spec.2
 ```
-<sub>`frag:3bca3726` · L385–390 · uses [`differentGenPhase`](20-differentGenPhase.md#frag-3e7ad92c), [`relDifferentGen`](16-relDifferentGen.md#frag-055f2282), [`exists_unit_mul_relDifferentGen_real`](19-exists_unit_mul_relDifferentGen_real.md#frag-be4d07ae)</sub>
+<sub>`frag:3bca3726` · L385–390 · uses [`differentGenPhase`](20-differentGenPhase.md#frag-3e7ad92c), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`relDifferentGen`](16-relDifferentGen.md#frag-055f2282), [`exists_unit_mul_relDifferentGen_real`](19-exists_unit_mul_relDifferentGen_real.md#frag-be4d07ae)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +109,7 @@ TODO(agent): one line saying what this block is.
 lemma isUnit_differentGenPhase : IsUnit (P.differentGenPhase s) :=
   .of_mul_eq_one_right _ star_differentGenPhase_mul_self
 ```
-<sub>`frag:bf5e44f7` · L393–394 · uses [`differentGenPhase`](20-differentGenPhase.md#frag-3e7ad92c), [`star_differentGenPhase_mul_self`](#frag-fd493d31)</sub>
+<sub>`frag:bf5e44f7` · L393–394 · uses [`differentGenPhase`](20-differentGenPhase.md#frag-3e7ad92c), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`star_differentGenPhase_mul_self`](#frag-fd493d31)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

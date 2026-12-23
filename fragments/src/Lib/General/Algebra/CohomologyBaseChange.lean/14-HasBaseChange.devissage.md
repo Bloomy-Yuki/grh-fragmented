@@ -48,6 +48,8 @@ content_hash: 234fdf614d04
 - [`HasBaseChange.baseChangeMap_lTensor_precompₗ`](12-HasBaseChange.baseChangeMap_lTensor_precompl.md#frag-23de87fe)
 - [`H.subsingleton_of_id_eq_zero`](../../../Cohomology/Etale/BijectiveComparisons.lean/18-IsClosedClass.iff_of_isIso-and-1-more.md#frag-32150de6) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`AllBijective`](../../../Cohomology/Etale/Basic.lean/11-piAbFunctor-and-2-more.md#frag-492a3178) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`four_lemma`](../LongExactSequences.lean/18-four_lemma.md#frag-62500e4e) · `src/Lib/General/Algebra/LongExactSequences.lean`
+- [`five_lemma`](../LongExactSequences.lean/19-five_lemma.md#frag-3888e9ce) · `src/Lib/General/Algebra/LongExactSequences.lean`
 
 **Used by:**
 - [`HasFlatBaseChange.pdReduction_reprBy`](../../../PadicComparison/Crystalline/ComparisonMap.lean/26-HasFlatBaseChange.pdReduction_reprBy.md#frag-6b108506) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
@@ -105,7 +107,7 @@ TODO(agent): one line saying what this block is.
   have (F : AbFunctor C) (n : ℕ) : Subsingleton (H N F n) := subsingleton_of_id_eq_zero hN F n
   simp [nontriviality, AllBijective, Bijective, Surjective]
 ```
-<sub>`frag:8726581b` · L216–230 · uses [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`tensorWith`](../../../PadicComparison/Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`baseChangeMap`](../../../PadicComparison/Descent/TestCategory.lean/11-baseChangeMap.md#frag-09a5b542), [`LongExactSeq.Hom`](../LongExactSequences.lean/03-LongExactSeq.Hom.md#frag-4e90818a), [`HasBaseChange.tensoredSeq`](13-HasBaseChange.tensoredSeq.md#frag-a153e9bc), [`contravariant`](../LongExactSequences.lean/11-contravariant.md#frag-751c2904) +3 more</sub>
+<sub>`frag:8726581b` · L216–230 · uses [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`tensorWith`](../../../PadicComparison/Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`baseChangeMap`](../../../PadicComparison/Descent/TestCategory.lean/11-baseChangeMap.md#frag-09a5b542), [`LongExactSeq.Hom`](../LongExactSequences.lean/03-LongExactSeq.Hom.md#frag-4e90818a), [`HasBaseChange.tensoredSeq`](13-HasBaseChange.tensoredSeq.md#frag-a153e9bc), [`contravariant`](../LongExactSequences.lean/11-contravariant.md#frag-751c2904) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

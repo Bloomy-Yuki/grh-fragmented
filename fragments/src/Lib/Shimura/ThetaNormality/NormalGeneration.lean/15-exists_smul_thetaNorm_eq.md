@@ -37,6 +37,8 @@ content_hash: 9774548069db
 **Source:** [`src/Lib/Shimura/ThetaNormality/NormalGeneration.lean` L371–435](../../../../../../src/Lib/Shimura/ThetaNormality/NormalGeneration.lean#L371-L435) · **File overview:** [NormalGeneration.lean](README.md)
 
 **Depends on:**
+- [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`LatticeForm.thetaNorm`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-8384c9a7) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 - [`IsPosRiemann`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
@@ -83,7 +85,7 @@ lemma exists_smul_thetaNorm_eq (h_le : L ≤ L₀) [IsFullRankLattice L₀]
       g = c • x ∧
       B.thetaNorm v g = v c * B.thetaNorm v f := by
 ```
-<sub>`frag:21149ac1` · L371–389 · uses [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`LatticeForm.thetaNorm`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-8384c9a7)</sub>
+<sub>`frag:21149ac1` · L371–389 · uses [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`LatticeForm.thetaNorm`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-8384c9a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -148,7 +150,7 @@ TODO(agent): one line saying what this block is.
   have h_in_M : γ • g ∈ M := by simpa using (mem_N (γ • g)).mp h_in_N 0 (zero_mem _)
   exact ⟨γ⁻¹, γ • g, h_in_M, by simp [γ0], by simp [h_norm, γ0]⟩
 ```
-<sub>`frag:7854ec3b` · L391–435 · uses [`IsPosRiemann`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`IsAppellHumbert.exists_proportional_orbit_lattice`](05-IsAppellHumbert.exists_proportional_orbit_lattice.md#frag-b99a7715), [`normBall`](11-normBall.md#frag-985d1b41), [`thetaShift_mem_normBall`](13-thetaShift_mem_normBall.md#frag-90c21d01), [`LatticeForm.thetaNorm`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-8384c9a7), [`mem_normBall`](12-mem_normBall.md#frag-f79cb8bf), [`thetaNorm_smul`](09-thetaNorm_smul-and-3-more.md#frag-a0579466), [`IsAppellHumbert.exists_nsmul_mem_of_mem_dualLattice`](../../ComplexTheta/DimensionFormula.lean/24-IsAppellHumbert.exists_nsmul_mem_of_mem_dualLattice.md#frag-29c4cb84) +2 more</sub>
+<sub>`frag:7854ec3b` · L391–435 · uses [`IsPosRiemann`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94), [`IsAppellHumbert.exists_proportional_orbit_lattice`](05-IsAppellHumbert.exists_proportional_orbit_lattice.md#frag-b99a7715), [`normBall`](11-normBall.md#frag-985d1b41), [`thetaShift_mem_normBall`](13-thetaShift_mem_normBall.md#frag-90c21d01), [`LatticeForm.thetaNorm`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-8384c9a7), [`mem_normBall`](12-mem_normBall.md#frag-f79cb8bf) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

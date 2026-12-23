@@ -39,6 +39,8 @@ content_hash: 36bde0b567fb
 **Depends on:**
 - [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`, `x`, `b`, `Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`LastPathIndex`](../LastPath.lean/10-LastPathIndex.md#frag-5ffc4c38) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
@@ -85,7 +87,7 @@ lemma sqrt_weylNormSq_lastPathKernel_le (σ : ℂ ≃+* ℂ) (S : EdgeTuple (1 :
           ((lastPathKernel 1 z j).ω (g, h) (lastPathEdgeDatum S z j)) v)) ≤
       exp (D.x ^ 99 * D.b ^ 2) * √(weylNormSq (σ ∘ v)) := by
 ```
-<sub>`frag:22d35de1` · L304–315 · uses [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`LastPathIndex`](../LastPath.lean/10-LastPathIndex.md#frag-5ffc4c38), [`LastPathVector`](../LastPath.lean/14-LastPathVector-and-3-more.md#frag-75770549), [`weylNormSq`](../../../../Lib/GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e), [`lastPathKernel`](../LastPath.lean/27-lastPathKernel-and-4-more.md#frag-b43f6e87) +3 more</sub>
+<sub>`frag:22d35de1` · L304–315 · uses [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`LastPathIndex`](../LastPath.lean/10-LastPathIndex.md#frag-5ffc4c38), [`LastPathVector`](../LastPath.lean/14-LastPathVector-and-3-more.md#frag-75770549) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +128,7 @@ TODO(agent): one line saying what this block is.
   have := D.hasLogUpper_of_le (card_lastPathIndex_le z hj.le)
   simpa using D.le_of_hasLogBound
 ```
-<sub>`frag:b1516396` · L317–337 · uses [`isLiftWeight_lastPathColumns`](../LastPath.lean/13-isLiftWeight_lastPathColumns-and-2-more.md#frag-7945d200), [`Parameters.sqrt_weylNormSq_schurJet_le_of_isVacuumCombination`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/34-Parameters.sqrt_weylNormSq_schurJet_le_of_isVacuumCombinatio.md#frag-e6f44517), [`Parameters.isVacuumCombination_of_isAdmissibleCombination`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/25-Parameters.isVacuumCombination_of_isAdmissibleCombination.md#frag-1970aaa1), [`isAdmissibleCombination_vacuumDatum_indicator`](../../../UpperBound/Kernels/ThetaLiftGauge.lean/22-isAdmissibleCombination_vacuumDatum_indicator.md#frag-d472db33), [`rowEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-5918b066), [`Parameters.jetSizeBound`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/27-Parameters.jetSizeBound.md#frag-7877986f), [`schurGrowthExponent`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/32-schurGrowthExponent.md#frag-13e7afaa), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) +8 more</sub>
+<sub>`frag:b1516396` · L317–337 · uses [`isLiftWeight_lastPathColumns`](../LastPath.lean/13-isLiftWeight_lastPathColumns-and-2-more.md#frag-7945d200), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Parameters.sqrt_weylNormSq_schurJet_le_of_isVacuumCombination`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/34-Parameters.sqrt_weylNormSq_schurJet_le_of_isVacuumCombinatio.md#frag-e6f44517), [`Parameters.isVacuumCombination_of_isAdmissibleCombination`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/25-Parameters.isVacuumCombination_of_isAdmissibleCombination.md#frag-1970aaa1), [`isAdmissibleCombination_vacuumDatum_indicator`](../../../UpperBound/Kernels/ThetaLiftGauge.lean/22-isAdmissibleCombination_vacuumDatum_indicator.md#frag-d472db33), [`rowEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-5918b066), [`Parameters.jetSizeBound`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/27-Parameters.jetSizeBound.md#frag-7877986f) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

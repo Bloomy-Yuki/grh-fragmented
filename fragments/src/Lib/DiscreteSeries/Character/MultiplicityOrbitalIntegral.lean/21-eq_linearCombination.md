@@ -38,13 +38,15 @@ content_hash: 2c9252fa67b0
 
 **Depends on:**
 - [`New.Orbital.IsWeylFamily`](15-New.Orbital.IsWeylFamily.md#frag-208895e4)
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`maxCompactU`, `haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`New.Orbital.mem_closure_of_conj_eq`](14-New.Orbital.mem_closure_of_conj_eq.md#frag-68ccf023)
 - [`_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`linearCombination_rootProd_mul_apply_conj`](18-linearCombination_rootProd_mul_apply_conj.md#frag-b81a8612)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.Orbital.exists_laurent_orbital_integral`](33-New.Orbital.exists_laurent_orbital_integral.md#frag-8f66faf5)
 <!-- /frag:links -->
 
 <a id="frag-b4bb4d61"></a>
@@ -67,7 +69,7 @@ lemma eq_linearCombination (hXY : IsWeylFamily l X Y) (hl : l.Injective) {ι : T
     (ha : ∀ i : ι, a i = ⟪toLp (E := ℂ) 2 (haarK ε) ℂ (e i), toLp (E := ℂ) 2 (haarK ε) ℂ h⟫_ℂ) :
     h = Finsupp.linearCombination ℂ e a := by
 ```
-<sub>`frag:b4bb4d61` · L632–641 · uses [`New.Orbital.IsWeylFamily`](15-New.Orbital.IsWeylFamily.md#frag-208895e4), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758)</sub>
+<sub>`frag:b4bb4d61` · L632–641 · uses [`New.Orbital.IsWeylFamily`](15-New.Orbital.IsWeylFamily.md#frag-208895e4), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +111,7 @@ TODO(agent): one line saying what this block is.
   have L_r : L r = 0 := inner_self_eq_zero.1 A_r
   exact sub_eq_zero.1 ((map_eq_zero_iff L (toLp_injective _)).1 L_r)
 ```
-<sub>`frag:0b3618eb` · L643–664 · uses [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`New.Orbital.mem_closure_of_conj_eq`](14-New.Orbital.mem_closure_of_conj_eq.md#frag-68ccf023), [`_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155), [`linearCombination_rootProd_mul_apply_conj`](18-linearCombination_rootProd_mul_apply_conj.md#frag-b81a8612)</sub>
+<sub>`frag:0b3618eb` · L643–664 · uses [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`New.Orbital.mem_closure_of_conj_eq`](14-New.Orbital.mem_closure_of_conj_eq.md#frag-68ccf023), [`_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`linearCombination_rootProd_mul_apply_conj`](18-linearCombination_rootProd_mul_apply_conj.md#frag-b81a8612)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

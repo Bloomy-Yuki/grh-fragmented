@@ -43,9 +43,11 @@ content_hash: f98783c6694c
 - [`gaussFiltration`](05-instance-w-R-IsRealFiltration-adicFiltration-w-and-1-more.md#frag-c6cadbfb)
 - [`adicFiltration`](03-IsRealFiltration-and-1-more.md#frag-96a37017)
 - [`FrobeniusCycle.RootAt`](11-FrobeniusCycle.RootAt.md#frag-bcf0679e)
+- [`zeroOrder`, `card`, `poleOrder`](12-varX-and-9-more.md#frag-6e5f9a42)
 - [`HasBoundedIncrements.weight_zeroOrder_mul_card_le`](43-HasBoundedIncrements.weight_zeroOrder_mul_card_le.md#frag-a5dcf9af)
-- [`card`](12-varX-and-9-more.md#frag-d8633a46)
 - [`one_lt_q`](../TwistingData.lean/08-one_lt_P-and-1-more.md#frag-4617ac25) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`defectWeight_eq`](19-defectWeight_eq.md#frag-b29e0fa7)
+- [`cast_card_pos`](14-cast_card_pos-and-9-more.md#frag-db64ecd8)
 
 **Used by:**
 - [`FrobeniusCycle.mem_gaussFiltration_sub_defect_div_three`](47-FrobeniusCycle.mem_gaussFiltration_sub_defect_div_three.md#frag-bf788719)
@@ -114,7 +116,7 @@ TODO(agent): one line saying what this block is.
   refine h_defect.trans_le (div_nonpos_of_nonpos_of_nonneg (sub_nonpos.2 ?_) (by linarith))
   exact (le_div_iff₀ D.cast_card_pos).2 (mod_cast h_count)
 ```
-<sub>`frag:6f14dbcc` · L1056–1065 · uses [`FrobeniusCycle.RootAt`](11-FrobeniusCycle.RootAt.md#frag-bcf0679e), [`HasBoundedIncrements.weight_zeroOrder_mul_card_le`](43-HasBoundedIncrements.weight_zeroOrder_mul_card_le.md#frag-a5dcf9af), [`card`](12-varX-and-9-more.md#frag-d8633a46), [`one_lt_q`](../TwistingData.lean/08-one_lt_P-and-1-more.md#frag-4617ac25), [`defectWeight`](../TwistingData.lean/05-P-and-9-more.md#frag-ebf857df)</sub>
+<sub>`frag:6f14dbcc` · L1056–1065 · uses [`FrobeniusCycle.RootAt`](11-FrobeniusCycle.RootAt.md#frag-bcf0679e), [`zeroOrder`](12-varX-and-9-more.md#frag-6e5f9a42), [`card`](12-varX-and-9-more.md#frag-d8633a46), [`poleOrder`](12-varX-and-9-more.md#frag-1b5b40ea), [`HasBoundedIncrements.weight_zeroOrder_mul_card_le`](43-HasBoundedIncrements.weight_zeroOrder_mul_card_le.md#frag-a5dcf9af), [`one_lt_q`](../TwistingData.lean/08-one_lt_P-and-1-more.md#frag-4617ac25), [`defectWeight`](../TwistingData.lean/05-P-and-9-more.md#frag-ebf857df), [`defectWeight_eq`](19-defectWeight_eq.md#frag-b29e0fa7) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -44,6 +44,8 @@ $$e^{-2}x^{5}\le k\le e^{3}x^{5},\qquad x^{5}\le t\le e^{8}x^{5},\qquad 2^{s}=m^
 - [`le_of_hasLogBound`](21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd)
 - [`ten_thousand_le_m`](23-ten_thousand_le_m-and-2-more.md#frag-b29474d1)
 - [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`t`](../AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -87,7 +89,7 @@ instance : HasLogBound D u D.t (5 * D.logX + (if u then 8 else 0)) := by
   rw [t]
   exact .of_lower_of_upper (by cases u <;> grind [D.scale_inequalities])
 ```
-<sub>`frag:488e67b5` · L521–524 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`t`](../AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)</sub>
+<sub>`frag:488e67b5` · L521–524 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`t`](../AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +114,7 @@ instance [HasLogBound D u (D.m ^ 22) l] : HasLogBound D u (ofNat(2) ^ D.towerExp
   have h_pow : (2 : ℝ) ^ D.towerExp = D.m ^ 22 := by simp [hm, hs, pow_mul]
   rwa [h_pow]
 ```
-<sub>`frag:0a6a31e1` · L527–534 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)</sub>
+<sub>`frag:0a6a31e1` · L527–534 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

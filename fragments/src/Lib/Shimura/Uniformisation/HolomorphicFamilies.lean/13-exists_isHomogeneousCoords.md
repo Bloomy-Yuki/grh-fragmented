@@ -38,6 +38,7 @@ content_hash: 9e9ae8265d2a
 **Depends on:**
 - [`HasGermAt`](08-HasGermAt-and-4-more.md#frag-cc535739)
 - [`IsLinearSystem`](../../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`LineBundle.exists_landsIn`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-9f45fb45) · `src/Lib/General/Geometry/LineBundles.lean`
@@ -60,7 +61,7 @@ lemma exists_isHomogeneousCoords (h_germ : HasGermAt Q φ w₀) (hN : N.IsLinear
     ∃ p : T → ι → ℂ, (∀ i : ι, Q (p · i)) ∧
       ∀ᶠ w : T in 𝓝 w₀, N.IsHomogeneousCoords (φ w) (p w) := by
 ```
-<sub>`frag:95be571e` · L303–307 · uses [`HasGermAt`](08-HasGermAt-and-4-more.md#frag-cc535739), [`IsLinearSystem`](../../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af), [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0)</sub>
+<sub>`frag:95be571e` · L303–307 · uses [`HasGermAt`](08-HasGermAt-and-4-more.md#frag-cc535739), [`IsLinearSystem`](../../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +89,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨fun w j ↦ N.transition i j _ (φ w), h_coords_Q,
     h_near.mono fun w h_lands ↦ hN.isHomogeneousCoords_transition h_lands⟩
 ```
-<sub>`frag:35f98e7f` · L309–316 · uses [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`LineBundle.exists_landsIn`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-9f45fb45)</sub>
+<sub>`frag:35f98e7f` · L309–316 · uses [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`LineBundle.exists_landsIn`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-9f45fb45)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

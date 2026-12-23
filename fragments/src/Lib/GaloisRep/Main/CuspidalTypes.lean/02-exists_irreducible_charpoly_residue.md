@@ -38,6 +38,7 @@ content_hash: 91596e60889a
 
 **Depends on:**
 - [`LocInt`, `ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
 - [`exists_isCuspidalType`](05-exists_isCuspidalType.md#frag-f02656b7)
@@ -58,7 +59,7 @@ generator of the extension of degree `N` of the residue field. -/
 lemma exists_irreducible_charpoly_residue (N : ℕ) [NeZero N] :
     ∃ b : Matrix (Fin N) (Fin N) (LocInt w), Irreducible (b.map (residue (LocInt w))).charpoly := by
 ```
-<sub>`frag:ff6fb0e0` · L68–72 · uses [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8)</sub>
+<sub>`frag:ff6fb0e0` · L68–72 · uses [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +91,7 @@ TODO(agent): one line saying what this block is.
   rw [hb, charpoly_leftMulMatrix basis]
   exact minpoly.irreducible basis.isIntegral_gen
 ```
-<sub>`frag:1bd54161` · L74–85 · uses [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8)</sub>
+<sub>`frag:1bd54161` · L74–85 · uses [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

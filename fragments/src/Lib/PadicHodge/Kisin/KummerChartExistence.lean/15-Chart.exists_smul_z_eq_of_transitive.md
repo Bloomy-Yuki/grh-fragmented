@@ -45,7 +45,8 @@ content_hash: b07385c2428a
 - [`z_eq_teichmuller`](../Charts.lean/14-z_eq_teichmuller.md#frag-00bf65c7) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`exists_smul_teichmuller_eq`](10-exists_smul_teichmuller_eq.md#frag-626b4c4b)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_kummerChart`](18-exists_kummerChart.md#frag-8e613668)
 <!-- /frag:links -->
 
 <a id="frag-901c1d29"></a>

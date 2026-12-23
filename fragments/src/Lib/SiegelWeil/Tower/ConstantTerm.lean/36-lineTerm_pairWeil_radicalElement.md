@@ -39,9 +39,13 @@ content_hash: 1db7d738b199
 **Depends on:**
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`lineTerm`](../LineTerms.lean/02-lineRadical-and-2-more.md#frag-5e7b0e67) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`pairWeil`](../../../Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
-- [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`WeilData.upsilonU1`](../../../Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`homSlice`](../../../Weil/DualPair/MixedModel.lean/09-homSlice.md#frag-ca6d01d2) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`homSlice_levi`](../../../Weil/DualPair/MixedModel.lean/17-homSlice_levi.md#frag-09f7b7b4) · `src/Lib/Weil/DualPair/MixedModel.lean`
@@ -49,11 +53,13 @@ content_hash: 1db7d738b199
 - [`iCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-4e96bff2) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`exists_eq_radicalElement_iff`](../../../Weil/MixedModel/IsotropicSplitting.lean/47-exists_eq_radicalElement_iff.md#frag-3fab5761) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
-- [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`homTarget`](../../../Weil/DualPair/MixedModel.lean/05-homTarget.md#frag-f0a1b357) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`homTarget_zeroTerm_pairWeil`](../../../Weil/DualPair/MixedModel.lean/16-homTarget_zeroTerm_pairWeil.md#frag-0e6d9b9b) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`G.adeleMatrix_one`](../../../Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-c32ba79f) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`radicalElement_inv`](../../../Weil/MixedModel/IsotropicSplitting.lean/41-radicalElement_inv.md#frag-c0ba7f12) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`actsOnFrame_radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/39-actsOnFrame_radicalElement-and-1-more.md#frag-e433c192) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`zeroTerm`](../../../Weil/MixedModel/ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 
 **Used by:**
 - [`exists_unfold_constant_term`](38-exists_unfold_constant_term.md#frag-48336143)
@@ -76,7 +82,7 @@ lemma lineTerm_pairWeil_radicalElement (ξ : 𝔸 E) (x : Matrix r Unit (𝔸 E)
     lineTerm A X true ξ (pairWeil W' V' a b (1, X.radicalElement x y) f) =
       lineTerm A X true ξ f := by
 ```
-<sub>`frag:e3629050` · L676–682 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`lineTerm`](../LineTerms.lean/02-lineRadical-and-2-more.md#frag-5e7b0e67), [`pairWeil`](../../../Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528)</sub>
+<sub>`frag:e3629050` · L676–682 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`lineTerm`](../LineTerms.lean/02-lineRadical-and-2-more.md#frag-5e7b0e67), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`pairWeil`](../../../Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +123,7 @@ TODO(agent): one line saying what this block is.
     simp [h_law, Prod.mk_one_one]
   simp [lineTerm, h_source, h_zero, radicalElement_inv, actsOnFrame_radicalElement]
 ```
-<sub>`frag:82bab0a6` · L684–704 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`WeilData.upsilonU1`](../../../Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`homSlice`](../../../Weil/DualPair/MixedModel.lean/09-homSlice.md#frag-ca6d01d2), [`pairWeil`](../../../Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`homSlice_levi`](../../../Weil/DualPair/MixedModel.lean/17-homSlice_levi.md#frag-09f7b7b4), [`ActsOnFrame`](../../../Weil/MixedModel/IsotropicSplitting.lean/30-ActsOnFrame.md#frag-59ad676f) +9 more</sub>
+<sub>`frag:82bab0a6` · L684–704 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`WeilData.upsilonU1`](../../../Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`homSlice`](../../../Weil/DualPair/MixedModel.lean/09-homSlice.md#frag-ca6d01d2), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`pairWeil`](../../../Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

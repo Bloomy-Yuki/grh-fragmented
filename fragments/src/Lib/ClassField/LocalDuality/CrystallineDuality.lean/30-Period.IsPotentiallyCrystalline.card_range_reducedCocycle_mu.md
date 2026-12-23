@@ -37,7 +37,9 @@ content_hash: faab2a152f42
 **Source:** [`src/Lib/ClassField/LocalDuality/CrystallineDuality.lean` L689–710](../../../../../../src/Lib/ClassField/LocalDuality/CrystallineDuality.lean#L689-L710) · **File overview:** [CrystallineDuality.lean](README.md)
 
 **Depends on:**
+- [`OverGp`](../../../PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsPotentiallyCrystalline`](../../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`GalLattice`](02-GalLattice.md#frag-383770f6)
 - [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`pPowMultiples`](../../../PadicHodge/BlochKato.lean/11-pPowMultiples.md#frag-5ab8d5aa) · `src/Lib/PadicHodge/BlochKato.lean`
@@ -82,7 +84,7 @@ lemma Period.IsPotentiallyCrystalline.card_range_reducedCocycle_mul [IsTopologic
   rw [← index_ker, ker_reducedCocycle, ← index_ker, ker_reducedCocycle,
     hL.index_mul_index_dual hL' b hb]
 ```
-<sub>`frag:d39bb0c9` · L689–710 · uses [`IsPotentiallyCrystalline`](../../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`pPowMultiples`](../../../PadicHodge/BlochKato.lean/11-pPowMultiples.md#frag-5ab8d5aa), [`IsPotentiallyCrystalline.reducedCocycle`](../../../PadicHodge/BlochKato.lean/18-IsPotentiallyCrystalline.reducedCocycle.md#frag-bc614917), [`IsPotentiallyCrystalline.ker_reducedCocycle`](../../../PadicHodge/BlochKato.lean/19-IsPotentiallyCrystalline.ker_reducedCocycle.md#frag-c729920a), [`Period.IsPotentiallyCrystalline.index_mul_index_dual`](23-Period.IsPotentiallyCrystalline.index_mul_index_dual.md#frag-3cac35f1)</sub>
+<sub>`frag:d39bb0c9` · L689–710 · uses [`OverGp`](../../../PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`IsPotentiallyCrystalline`](../../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`GalLattice`](02-GalLattice.md#frag-383770f6), [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`pPowMultiples`](../../../PadicHodge/BlochKato.lean/11-pPowMultiples.md#frag-5ab8d5aa), [`IsPotentiallyCrystalline.reducedCocycle`](../../../PadicHodge/BlochKato.lean/18-IsPotentiallyCrystalline.reducedCocycle.md#frag-bc614917), [`IsPotentiallyCrystalline.ker_reducedCocycle`](../../../PadicHodge/BlochKato.lean/19-IsPotentiallyCrystalline.ker_reducedCocycle.md#frag-c729920a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,6 +40,9 @@ content_hash: 3f50c07335a1
 
 **Depends on:**
 - [`triangleLift`, `TriangleForm`](12-TriangleForm-and-3-more.md#frag-c723c416)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`triangleDatumLift`, `EdgePoly`, `EdgeDatum`, `triangleTransposedLift`, `triangleReversedLift`](29-triangleKernel-and-8-more.md#frag-3fcdd3e0)
 - [`pointDatum`](../SquareLaw.lean/03-pointDatum-and-2-more.md#frag-da3b0a74) · `src/New/Determinant/Chain/SquareLaw.lean`
 - [`triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
@@ -65,7 +68,7 @@ lemma triangleLift_eq_triangleDatumLift :
       (pointDatum (triangleModulus z ϑ).ResidueRing) :=
   rfl
 ```
-<sub>`frag:9828b83d` · L655–658 · uses [`triangleLift`](12-TriangleForm-and-3-more.md#frag-c723c416), [`triangleDatumLift`](29-triangleKernel-and-8-more.md#frag-3fcdd3e0), [`pointDatum`](../SquareLaw.lean/03-pointDatum-and-2-more.md#frag-da3b0a74), [`triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f)</sub>
+<sub>`frag:9828b83d` · L655–658 · uses [`triangleLift`](12-TriangleForm-and-3-more.md#frag-c723c416), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`triangleDatumLift`](29-triangleKernel-and-8-more.md#frag-3fcdd3e0), [`pointDatum`](../SquareLaw.lean/03-pointDatum-and-2-more.md#frag-da3b0a74), [`triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +98,7 @@ lemma triangleTransposedLift_eq_sum (Φ : D.EdgePoly z n (n + 1)) (Ψ : D.EdgeDa
         Ψ η • D.triangleTransposedLift z ϑ i n Φ (Pi.single η 1) y := by
   apply modTransposedLift_eq_sum
 ```
-<sub>`frag:0846a427` · L661–670 · uses [`EdgePoly`](29-triangleKernel-and-8-more.md#frag-b152d37c), [`EdgeDatum`](29-triangleKernel-and-8-more.md#frag-d7ab04e1), [`TriangleForm`](12-TriangleForm-and-3-more.md#frag-c69b9dc3), [`triangleTransposedLift`](29-triangleKernel-and-8-more.md#frag-66260162), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f), [`Exchange.modTransposedLift_eq_sum`](05-Exchange.modTransposedLift_eq_sum.md#frag-bbd846b9)</sub>
+<sub>`frag:0846a427` · L661–670 · uses [`EdgePoly`](29-triangleKernel-and-8-more.md#frag-b152d37c), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`EdgeDatum`](29-triangleKernel-and-8-more.md#frag-d7ab04e1), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`TriangleForm`](12-TriangleForm-and-3-more.md#frag-c69b9dc3), [`triangleTransposedLift`](29-triangleKernel-and-8-more.md#frag-66260162), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +126,7 @@ lemma triangleReversedLift_eq_sum (Φ : D.EdgePoly z (n + 1) n) (Ψ : D.EdgeDatu
         Ψ η • D.triangleReversedLift z ϑ i n Φ (Pi.single η 1) y := by
   apply modTransposedLift_eq_sum
 ```
-<sub>`frag:e54f2010` · L673–680 · uses [`EdgePoly`](29-triangleKernel-and-8-more.md#frag-b152d37c), [`EdgeDatum`](29-triangleKernel-and-8-more.md#frag-d7ab04e1), [`TriangleForm`](12-TriangleForm-and-3-more.md#frag-c69b9dc3), [`triangleReversedLift`](29-triangleKernel-and-8-more.md#frag-9f9169b5), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f), [`Exchange.modTransposedLift_eq_sum`](05-Exchange.modTransposedLift_eq_sum.md#frag-bbd846b9)</sub>
+<sub>`frag:e54f2010` · L673–680 · uses [`EdgePoly`](29-triangleKernel-and-8-more.md#frag-b152d37c), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`EdgeDatum`](29-triangleKernel-and-8-more.md#frag-d7ab04e1), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`TriangleForm`](12-TriangleForm-and-3-more.md#frag-c69b9dc3), [`triangleReversedLift`](29-triangleKernel-and-8-more.md#frag-9f9169b5), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

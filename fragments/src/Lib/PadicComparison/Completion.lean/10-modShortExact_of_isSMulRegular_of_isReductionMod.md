@@ -40,6 +40,7 @@ content_hash: 50f88eddac76
 - [`IsReductionMod`](../Descent/TestCategory.lean/26-perfectRing_locConstAlg-and-3-more.md#frag-71a390a8) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`ModShortExact`](09-ModShortExact.md#frag-88b4418d)
 - [`shortExact_of_app`](../../Cohomology/Etale/Basic.lean/59-shortExact_of_app.md#frag-881f5032) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
 - [`modShortExact_of_isReductionMod`](11-modShortExact_of_isReductionMod-and-1-more.md#frag-ff42d016)
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨_,
     h_short.map_of_exact ((whiskeringRight C Ab AddCommGrpCat).obj AddCommGrpCat.uliftFunctor)⟩
 ```
-<sub>`frag:532380ed` · L241–252 · uses [`IsReductionMod`](../Descent/TestCategory.lean/26-perfectRing_locConstAlg-and-3-more.md#frag-71a390a8), [`shortExact_of_app`](../../Cohomology/Etale/Basic.lean/59-shortExact_of_app.md#frag-881f5032)</sub>
+<sub>`frag:532380ed` · L241–252 · uses [`IsReductionMod`](../Descent/TestCategory.lean/26-perfectRing_locConstAlg-and-3-more.md#frag-71a390a8), [`shortExact_of_app`](../../Cohomology/Etale/Basic.lean/59-shortExact_of_app.md#frag-881f5032), [`AbFunctor`](../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

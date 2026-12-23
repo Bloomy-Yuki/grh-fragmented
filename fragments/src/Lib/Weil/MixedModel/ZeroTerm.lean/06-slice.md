@@ -38,15 +38,21 @@ content_hash: 1002920dfbf9
 **Depends on:**
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`𝒮`, `ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`zeroTerm`](04-zeroTerm.md#frag-340f2b24)
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`lAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
 - [`_root_.New.Space.Splitting.exists_slice_omega_vacElem_of_isEmpty`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/25-_root_.New.Space.Splitting.exists_slice_omega_vacElem_of_isE.md#frag-f97d0926) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`New.SiegelWeil.exists_mixedValue_eq_gaussian_mul`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/13-New.SiegelWeil.exists_mixedValue_eq_gaussian_mul.md#frag-72814e36) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
+- [`lineTerm_eq_comp_zeroTerm`](../../../SiegelWeil/Tower/LineTerms.lean/11-lineTerm_eq_comp_zeroTerm.md#frag-d3930a2c) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
+- [`lineTerm_eq_slice`](../../../SiegelWeil/Tower/LineTerms.lean/14-lineTerm_eq_slice.md#frag-72b16fc7) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`homSlice_eq_slice`](../../DualPair/MixedModel.lean/10-homSlice_eq_slice-and-1-more.md#frag-a2437b5a) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`homSlice_rho`](../../DualPair/MixedModel.lean/12-homSlice_rho.md#frag-f862fb5b) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`homSlice_eq_adapted_slice`](../AdaptedSplitting.lean/07-frameAt_homSource-and-1-more.md#frag-a8be024e) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`slice_vacElem_eq_vacuumFactor_smul`](../Slices.lean/04-slice_vacElem_eq_vacuumFactor_smul.md#frag-45e2c787) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`zeroTerm_integrated`](../Slices.lean/07-zeroTerm_integrated.md#frag-b6afc2a0) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`slice_integrated`](../Slices.lean/08-slice_integrated.md#frag-280ad750) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`continuous_slice`](../ThetaInvariance.lean/02-continuous_slice.md#frag-34098c54) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`integrable_slice`](../ThetaInvariance.lean/03-integrable_slice.md#frag-d98043cb) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
@@ -64,6 +70,7 @@ content_hash: 1002920dfbf9
 - [`zeroTerm_ne_zero`](26-zeroTerm_ne_zero.md#frag-9ccc43f1)
 - [`IsAdapted.slice_omega_vacElem`](27-IsAdapted.slice_omega_vacElem.md#frag-a2a8d092)
 - [`IsAdapted.slice_omega_eq_integral`](28-IsAdapted.slice_omega_eq_integral.md#frag-77d4adb1)
+- [`exists_equiv_constTerm_eq_theta_slice`](../../Periods/ConstantTerm.lean/22-exists_equiv_constTerm_eq_theta_slice.md#frag-841024fe) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`exists_zeroTermFin_ne_zero`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/04-exists_zeroTermFin_ne_zero.md#frag-ebeb818e) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 <!-- /frag:links -->
 
@@ -80,7 +87,7 @@ content_hash: 1002920dfbf9
 zero term `New.Space.Splitting.zeroTerm`. -/
 noncomputable def slice (x : p → 𝔸 E) : 𝒮 V →L[ℂ] 𝒮 V₀ := D.zeroTerm ∘L V.ϱ (D.lAdelic *ᵥ x)
 ```
-<sub>`frag:90eda251` · L170–172 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`zeroTerm`](04-zeroTerm.md#frag-340f2b24), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`lAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0)</sub>
+<sub>`frag:90eda251` · L170–172 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`zeroTerm`](04-zeroTerm.md#frag-340f2b24), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`lAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

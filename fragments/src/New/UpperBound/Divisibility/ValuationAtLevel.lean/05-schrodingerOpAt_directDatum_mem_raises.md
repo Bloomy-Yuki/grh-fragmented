@@ -39,12 +39,16 @@ content_hash: c9c9b5403678
 **Depends on:**
 - [`Translations`, `translateDatum`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66) · `src/New/UpperBound/Objects/Columns.lean`
 - [`schrodingerOpAt`](../../Objects/Columns.lean/07-Space.vacuumProjFinPart-and-3-more.md#frag-70f0f82e) · `src/New/UpperBound/Objects/Columns.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`nonInducedPlaces`](../SetupAtLevel.lean/02-nonInducedPlaces.md#frag-dadef0a9) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
 - [`directDatum`, `lastColDatum`](../../Objects/LiftLawsModuloN.lean/20-lastRowDatum-and-5-more.md#frag-280cee57) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
 - [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f) · `src/New/UpperBound/Objects/Columns.lean`
+- [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`, `f`, `b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Kernel.raises`](../../Kernels/ThetaLiftGauge.lean/03-New.Kernel.raises.md#frag-c1093caf) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`exists_mem_inducedPlace_one_le_norm`](03-exists_mem_inducedPlace_one_le_norm.md#frag-78483ed8)
 - [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`places`, `ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -75,6 +79,8 @@ content_hash: c9c9b5403678
 - [`card_X`](../../Objects/Columns.lean/35-card_X-and-2-more.md#frag-d0312750) · `src/New/UpperBound/Objects/Columns.lean`
 - [`n_mono`](../../../Reduction/Data/Magnitudes.lean/31-hundred_mul_m_le_k-and-3-more.md#frag-f6cd3792) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd) · `src/New/Reduction/Data/Magnitudes.lean`
+- [`schrodingerOp`](../../../../Lib/Weil/MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`finHeisenbergOp`, `projOn`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
 **Used by:**
 - [`schrodingerOpAtN_directDatum_mem_raises`](17-schrodingerOpAtN_directDatum_mem_raises.md#frag-467cb32f)
@@ -101,7 +107,7 @@ lemma schrodingerOpAt_directDatum_mem_raises (x : D.Translations) {j : ℕ} (hj 
       (D.liftKernel ϑ j).raises (p := D.N) (1 : Gf D.E (D.X j)) (1 : Gf D.E (D.X (j + 1)))
         (D.N ^ (D.f * D.b)) := by
 ```
-<sub>`frag:436fd60f` · L159–169 · uses [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`schrodingerOpAt`](../../Objects/Columns.lean/07-Space.vacuumProjFinPart-and-3-more.md#frag-70f0f82e), [`nonInducedPlaces`](../SetupAtLevel.lean/02-nonInducedPlaces.md#frag-dadef0a9), [`directDatum`](../../Objects/LiftLawsModuloN.lean/20-lastRowDatum-and-5-more.md#frag-280cee57), [`translateDatum`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-a161c661), [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +3 more</sub>
+<sub>`frag:436fd60f` · L159–169 · uses [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`schrodingerOpAt`](../../Objects/Columns.lean/07-Space.vacuumProjFinPart-and-3-more.md#frag-70f0f82e), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`nonInducedPlaces`](../SetupAtLevel.lean/02-nonInducedPlaces.md#frag-dadef0a9), [`directDatum`](../../Objects/LiftLawsModuloN.lean/20-lastRowDatum-and-5-more.md#frag-280cee57), [`translateDatum`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-a161c661), [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -176,7 +182,7 @@ TODO(agent): one line saying what this block is.
 
 end DirectDatum
 ```
-<sub>`frag:ceb83925` · L171–225 · uses [`exists_mem_inducedPlace_one_le_norm`](03-exists_mem_inducedPlace_one_le_norm.md#frag-78483ed8), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`places`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`nonInducedPlaces`](../SetupAtLevel.lean/02-nonInducedPlaces.md#frag-dadef0a9), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`exists_modulus_places_eq`](../../../../Lib/General/Algebra/LevelModulus.lean/11-exists_modulus_places_eq.md#frag-6e8a8129), [`schrodingerOpAt`](../../Objects/Columns.lean/07-Space.vacuumProjFinPart-and-3-more.md#frag-70f0f82e) +33 more</sub>
+<sub>`frag:ceb83925` · L171–225 · uses [`exists_mem_inducedPlace_one_le_norm`](03-exists_mem_inducedPlace_one_le_norm.md#frag-78483ed8), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`places`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`nonInducedPlaces`](../SetupAtLevel.lean/02-nonInducedPlaces.md#frag-dadef0a9), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`exists_modulus_places_eq`](../../../../Lib/General/Algebra/LevelModulus.lean/11-exists_modulus_places_eq.md#frag-6e8a8129), [`schrodingerOpAt`](../../Objects/Columns.lean/07-Space.vacuumProjFinPart-and-3-more.md#frag-70f0f82e) +37 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

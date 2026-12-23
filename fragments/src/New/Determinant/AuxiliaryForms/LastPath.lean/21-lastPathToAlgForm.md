@@ -37,9 +37,12 @@ content_hash: ecccbfae612d
 
 **Depends on:**
 - [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`LastPathForm`](14-LastPathVector-and-3-more.md#frag-2c6715ec)
 - [`gridSpace`](../PathData.lean/09-gridSpace.md#frag-0b41185d) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`isHCParam_lastPathColumns`](13-isLiftWeight_lastPathColumns-and-2-more.md#frag-e3b15734)
+- [`toAlgForm`](../../../../Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/11-toAlgForm.md#frag-54106751) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
 
 **Used by:**
 - [`FixedByOuterLevels`, `lastPathChain`](27-lastPathKernel-and-4-more.md#frag-48cc2137)
@@ -69,7 +72,7 @@ content_hash: ecccbfae612d
 def lastPathToAlgForm : D.GridForm z 0 D.m ≃ₗ[ℂ] D.LastPathForm z 0 :=
   (D.gridSpace 0 z 0 D.m).toAlgForm (D.isHCParam_lastPathColumns z zero_le)
 ```
-<sub>`frag:c13a55bf` · L585–587 · uses [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8), [`LastPathForm`](14-LastPathVector-and-3-more.md#frag-2c6715ec), [`gridSpace`](../PathData.lean/09-gridSpace.md#frag-0b41185d), [`isHCParam_lastPathColumns`](13-isLiftWeight_lastPathColumns-and-2-more.md#frag-e3b15734)</sub>
+<sub>`frag:c13a55bf` · L585–587 · uses [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LastPathForm`](14-LastPathVector-and-3-more.md#frag-2c6715ec), [`gridSpace`](../PathData.lean/09-gridSpace.md#frag-0b41185d), [`isHCParam_lastPathColumns`](13-isLiftWeight_lastPathColumns-and-2-more.md#frag-e3b15734), [`toAlgForm`](../../../../Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/11-toAlgForm.md#frag-54106751)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

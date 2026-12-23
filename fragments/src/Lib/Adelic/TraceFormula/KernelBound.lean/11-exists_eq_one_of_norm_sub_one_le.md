@@ -39,8 +39,9 @@ content_hash: 8c2b2e422e4d
 **Depends on:**
 - [`G`, `stdLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`height`, `latticeBall`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`exists_short_basis_matrix`](../../Reduction/DefiniteClassSums.lean/02-exists_short_basis_matrix.md#frag-a1908a7d) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
 - [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`mulVec_eq_self_of_norm_sub_one_le`](10-mulVec_eq_self_of_norm_sub_one_le.md#frag-bfed4aa1)
@@ -68,7 +69,7 @@ theorem exists_eq_one_of_norm_sub_one_le : ∃ c ≥ (1 : ℝ), ∀ (x : G E s) 
     (∀ w : InfinitePlace E,
       ‖((x⁻¹ * V.ratEmbed γ * x).1 w).val.val - 1‖ ≤ (c * V.height x ^ 2)⁻¹) → γ = 1 := by
 ```
-<sub>`frag:a02eb5be` · L219–227 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`stdLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c)</sub>
+<sub>`frag:a02eb5be` · L219–227 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`stdLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
     exact V.mulVec_eq_self_of_norm_sub_one_le h_int h_close (hY j)
   exact Subtype.ext (Units.ext (Y.mul_left_inj.1 h_mul))
 ```
-<sub>`frag:b14bd573` · L229–237 · uses [`exists_short_basis_matrix`](../../Reduction/DefiniteClassSums.lean/02-exists_short_basis_matrix.md#frag-a1908a7d), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`mulVec_eq_self_of_norm_sub_one_le`](10-mulVec_eq_self_of_norm_sub_one_le.md#frag-bfed4aa1)</sub>
+<sub>`frag:b14bd573` · L229–237 · uses [`exists_short_basis_matrix`](../../Reduction/DefiniteClassSums.lean/02-exists_short_basis_matrix.md#frag-a1908a7d), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`mulVec_eq_self_of_norm_sub_one_le`](10-mulVec_eq_self_of_norm_sub_one_le.md#frag-bfed4aa1), [`latticeBall`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-0719ed8a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

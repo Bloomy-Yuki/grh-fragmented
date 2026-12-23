@@ -36,6 +36,7 @@ content_hash: ee64f862914c
 **Source:** [`src/Lib/Cohomology/PointClass/ProjectiveSpace.lean` L123–126](../../../../../../src/Lib/Cohomology/PointClass/ProjectiveSpace.lean#L123-L126) · **File overview:** [ProjectiveSpace.lean](README.md)
 
 **Depends on:**
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`New.Variety.projSpace`](02-New.Variety.projSpace.md#frag-c2b4a387)
 - [`mk`](04-mk.md#frag-0f6f9461)
 - [`projSpace.span_eq_top_of_isUnit`](../../../General/Geometry/EtaleCharts.lean/07-EtaleChart.mem_locus_iff-and-2-more.md#frag-8e5ddaa6) · `src/Lib/General/Geometry/EtaleCharts.lean`
@@ -70,7 +71,7 @@ entries of `v` in the other places. -/
 abbrev affinePoint (v : Fin d → A) : projSpace k d A :=
   mk (i.insertNth 1 v) (span_eq_top_of_isUnit i (by simp))
 ```
-<sub>`frag:692f8d9f` · L123–126 · uses [`New.Variety.projSpace`](02-New.Variety.projSpace.md#frag-c2b4a387), [`mk`](04-mk.md#frag-0f6f9461), [`projSpace.span_eq_top_of_isUnit`](../../../General/Geometry/EtaleCharts.lean/07-EtaleChart.mem_locus_iff-and-2-more.md#frag-8e5ddaa6)</sub>
+<sub>`frag:692f8d9f` · L123–126 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`New.Variety.projSpace`](02-New.Variety.projSpace.md#frag-c2b4a387), [`mk`](04-mk.md#frag-0f6f9461), [`projSpace.span_eq_top_of_isUnit`](../../../General/Geometry/EtaleCharts.lean/07-EtaleChart.mem_locus_iff-and-2-more.md#frag-8e5ddaa6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

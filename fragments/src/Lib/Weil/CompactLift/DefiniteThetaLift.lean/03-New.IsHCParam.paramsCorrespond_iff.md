@@ -47,7 +47,9 @@ content_hash: 5fde137011a8
 - [`IsHCParam.hasGap`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/22-IsHCParam.hasGap.md#frag-c877aabb) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 
 **Used by:**
+- [`paramsCorrespond_of_isHCParam`](../../../GaloisRep/Main/ThetaLift.lean/08-paramsCorrespond_of_isHCParam.md#frag-f4623851) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
 - [`New.exists_smul_schurCoeffPoly_eq_jointHarmonic`](04-New.exists_smul_schurCoeffPoly_eq_jointHarmonic.md#frag-b0d13fc8)
+- [`isThetaLift_thetaKernel`](07-isThetaLift_thetaKernel.md#frag-614e688c)
 <!-- /frag:links -->
 
 <a id="frag-eda5c460"></a>

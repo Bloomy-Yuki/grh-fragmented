@@ -37,7 +37,10 @@ content_hash: 8b6cedd93820
 
 **Depends on:**
 - [`HasClassLaws`](../PELThetaTori.lean/09-HasClassLaws.md#frag-38eeaaea) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`lineBundle`](06-lineBundle.md#frag-37052a5c)
+- [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff)
+- [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3)
 - [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8)
 - [`pairing`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 
@@ -66,7 +69,7 @@ TODO(agent): one line saying what this block is.
 /-- The class of the line bundle of an object satisfies the identities of `PEL.HasClassLaws`. -/
 lemma hasClassLaws : D.HasClassLaws x.lineBundle.picClass := by
 ```
-<sub>`frag:23330e13` · L176–177 · uses [`HasClassLaws`](../PELThetaTori.lean/09-HasClassLaws.md#frag-38eeaaea), [`lineBundle`](06-lineBundle.md#frag-37052a5c)</sub>
+<sub>`frag:23330e13` · L176–177 · uses [`HasClassLaws`](../PELThetaTori.lean/09-HasClassLaws.md#frag-38eeaaea), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`lineBundle`](06-lineBundle.md#frag-37052a5c), [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +96,7 @@ TODO(agent): one line saying what this block is.
   · simpa [pairing, lineBundle, x.isGroupBaseChange.atPoint_picClass_pull] using
       X.class_laws.right (x.isGroupBaseChange.pointEquiv u) (x.isGroupBaseChange.pointEquiv v)
 ```
-<sub>`frag:828fb5ac` · L179–185 · uses [`lineBundle`](06-lineBundle.md#frag-37052a5c), [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8), [`pairing`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc)</sub>
+<sub>`frag:828fb5ac` · L179–185 · uses [`lineBundle`](06-lineBundle.md#frag-37052a5c), [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8), [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`pairing`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

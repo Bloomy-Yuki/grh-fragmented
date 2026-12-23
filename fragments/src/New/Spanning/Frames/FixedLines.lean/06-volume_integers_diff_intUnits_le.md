@@ -39,6 +39,7 @@ content_hash: 70aab8140faf
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
@@ -50,6 +51,7 @@ content_hash: 70aab8140faf
 - [`mem_O_locProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/23-mem_O_locProd.md#frag-df9b73f1) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`v_uniformizer_inv_mul_le_one_iff`, `norm_locField_eq_q_zpow`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/08-v_uniformizer_inv_mul_le_one_iff-and-1-more.md#frag-f13257ba) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`b_pow_ten_le_q`](04-b_pow_ten_le_q.md#frag-b03381b7)
+- [`volume_setOf_mul_mem`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/05-volume_setOf_mul_mem.md#frag-14c923a9) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`genIndex_eq_inv_prod_norm`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/16-genIndex_eq_inv_prod_norm.md#frag-835d37e7) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 - [`card_le_b_of_subset_chosenPlacesAndConj`](05-card_le_b_of_subset_chosenPlacesAndConj.md#frag-512917f7)
 
@@ -77,7 +79,7 @@ theorem volume_integers_diff_intUnits_le [WeilData E] {S : Filling E 𝔰} [S.Is
     2 ≤ ENNReal.ofReal (S.b ^ 9) ∧
     volume (P.integers \ P.intUnits : Set (LocProd T)) ≤ (ENNReal.ofReal (S.b ^ 9))⁻¹ := by
 ```
-<sub>`frag:2ca380a9` · L110–118 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`chosenPlacesAndConj`](02-chosenPlacesAndConj.md#frag-40c46a51), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) +1 more</sub>
+<sub>`frag:2ca380a9` · L110–118 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`chosenPlacesAndConj`](02-chosenPlacesAndConj.md#frag-40c46a51) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -152,7 +154,7 @@ TODO(agent): one line saying what this block is.
       congr 1
       field_simp
 ```
-<sub>`frag:960bfa8b` · L120–174 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`uniformizer`](../../../../Lib/Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`intUnits`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/23-intUnits.md#frag-a1f237f2), [`mem_O_locProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/23-mem_O_locProd.md#frag-df9b73f1), [`v_uniformizer_inv_mul_le_one_iff`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/08-v_uniformizer_inv_mul_le_one_iff-and-1-more.md#frag-f13257ba), [`b_pow_ten_le_q`](04-b_pow_ten_le_q.md#frag-b03381b7) +3 more</sub>
+<sub>`frag:960bfa8b` · L120–174 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`uniformizer`](../../../../Lib/Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`intUnits`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/23-intUnits.md#frag-a1f237f2), [`mem_O_locProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/23-mem_O_locProd.md#frag-df9b73f1), [`v_uniformizer_inv_mul_le_one_iff`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/08-v_uniformizer_inv_mul_le_one_iff-and-1-more.md#frag-f13257ba), [`b_pow_ten_le_q`](04-b_pow_ten_le_q.md#frag-b03381b7) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

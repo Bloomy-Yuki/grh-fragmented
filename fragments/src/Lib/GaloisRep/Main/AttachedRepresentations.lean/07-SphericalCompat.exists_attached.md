@@ -46,7 +46,10 @@ content_hash: 9717bd1e0c75
 - [`_root_.New.GalRep`](../LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`Attached`](02-Attached.md#frag-75db6800)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.GaloisRep.exists_attached_mul_prod_X_sub_C`](../AllRanks.lean/11-New.GaloisRep.exists_attached_mul_prod_X_sub_C.md#frag-83e3c50a) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`Isotypic.exists_attached`](../AllRanks.lean/27-Isotypic.exists_attached.md#frag-1e9bef50) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`New.GaloisRep.sphericalCompat_of_odd`](../OddRank.lean/15-New.GaloisRep.sphericalCompat_of_odd.md#frag-b1e52741) · `src/Lib/GaloisRep/Main/OddRank.lean`
 <!-- /frag:links -->
 
 <a id="frag-8657f76c"></a>

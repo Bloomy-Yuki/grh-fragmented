@@ -38,6 +38,8 @@ content_hash: 8558d64b18fb
 
 **Depends on:**
 - [`Φ`, `b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`deltaE`](../../../Derivatives/Field/PrimeDecomposition.lean/22-deltaE.md#frag-d2b0ae4d) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`apply_deltaE_mem_Icc`](05-apply_deltaE_mem_Icc.md#frag-f9f0125a)
 
@@ -60,7 +62,7 @@ theorem two_div_and_inv_sqrt_deltaE_mem_Icc (v : D.Φ) :
     2 / v (P.deltaE D.towerExp).val ∈ Set.Icc D.b⁻¹ 1 ∧
       (√(v (P.deltaE D.towerExp).val))⁻¹ ∈ Set.Icc D.b⁻¹ 1 := by
 ```
-<sub>`frag:0976d2e9` · L100–105 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`deltaE`](../../../Derivatives/Field/PrimeDecomposition.lean/22-deltaE.md#frag-d2b0ae4d), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049)</sub>
+<sub>`frag:0976d2e9` · L100–105 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`deltaE`](../../../Derivatives/Field/PrimeDecomposition.lean/22-deltaE.md#frag-d2b0ae4d), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +93,7 @@ TODO(agent): one line saying what this block is.
     _ = 1 / w := inv_eq_one_div w
     _ ≤ 2 / w := div_le_div_of_nonneg_right one_le_two hw_pos.le
 ```
-<sub>`frag:b03bed00` · L107–117 · uses [`deltaE`](../../../Derivatives/Field/PrimeDecomposition.lean/22-deltaE.md#frag-d2b0ae4d), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`apply_deltaE_mem_Icc`](05-apply_deltaE_mem_Icc.md#frag-f9f0125a)</sub>
+<sub>`frag:b03bed00` · L107–117 · uses [`deltaE`](../../../Derivatives/Field/PrimeDecomposition.lean/22-deltaE.md#frag-d2b0ae4d), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`apply_deltaE_mem_Icc`](05-apply_deltaE_mem_Icc.md#frag-f9f0125a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

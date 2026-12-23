@@ -39,6 +39,7 @@ content_hash: fcbbd3994d3d
 **Depends on:**
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`dataInner`, `vacElem`, `finVec`, `ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`_root_.New.stdLattice`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`adelicSum`](../AdelicRepresentation.lean/04-adelicSum.md#frag-6dd420eb) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -71,7 +72,7 @@ lemma dataInner_finHeisenbergOp_vacElem_vacElem (y : n → 𝔸f E) :
     V.dataInner (V.finHeisenbergOp y V.vacElem) V.vacElem =
       if y ∈ stdLattice E n then 1 else 0 := by
 ```
-<sub>`frag:9dc52aed` · L475–480 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`dataInner`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`_root_.New.stdLattice`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281)</sub>
+<sub>`frag:9dc52aed` · L475–480 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`dataInner`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`_root_.New.stdLattice`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
   split_ifs with hy <;>
     simp [finHeisenbergOp, map_smulₛₗ, h_value, finVac_of_mem, finVac_of_notMem, hy, h_unit]
 ```
-<sub>`frag:b5d354f5` · L482–494 · uses [`finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`adelicSum`](../AdelicRepresentation.lean/04-adelicSum.md#frag-6dd420eb), [`dataInner`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`finVac`](../FiniteMultiplier.lean/11-finVac.md#frag-4cae930d), [`vacuumFn`](../WeilData.lean/06-vacuumFn.md#frag-8520e30c), [`val_eq_dataInner_rho_vacElem`](23-val_eq_dataInner_rho_vacElem.md#frag-8d6ba151) +6 more</sub>
+<sub>`frag:b5d354f5` · L482–494 · uses [`finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`adelicSum`](../AdelicRepresentation.lean/04-adelicSum.md#frag-6dd420eb), [`dataInner`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`finVac`](../FiniteMultiplier.lean/11-finVac.md#frag-4cae930d), [`vacuumFn`](../WeilData.lean/06-vacuumFn.md#frag-8520e30c) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

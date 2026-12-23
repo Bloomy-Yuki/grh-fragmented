@@ -37,6 +37,8 @@ content_hash: 40e83a17d6e5
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`goodLift`](../../Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a) · `src/New/Determinant/Twist/FitTwists.lean`
 
 **Used by:**
@@ -63,7 +65,7 @@ content_hash: 40e83a17d6e5
 `j` for the twist ϑ^j, restricted to the good forms on U(W_j) (`New.Data.goodLift`). -/
 def liftDeterminant (ϑ : D.MFoldTwist) (j : ℕ) : ℂ := ((D.goodLift (ϑ.pow j) j).normDet : ℂ) ^ 2
 ```
-<sub>`frag:658b1da2` · L75–77 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`goodLift`](../../Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a)</sub>
+<sub>`frag:658b1da2` · L75–77 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`goodLift`](../../Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

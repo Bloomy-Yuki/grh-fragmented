@@ -40,6 +40,7 @@ content_hash: d43f47749ff6
 - [`IsAbsIntegrallyClosed`](02-frobPow-and-2-more.md#frag-bc7e9f28)
 
 **Used by:**
+- [`IsTest.filtered_colimit`](../../../Cohomology/Etale/FilteredLimits.lean/10-IsTest.filtered_colimit.md#frag-8493d2f6) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`of_surjective`](08-of_surjective.md#frag-028ec857)
 - [`of_isLocalization`](09-of_isLocalization.md#frag-aa9fb1b8)
 <!-- /frag:links -->

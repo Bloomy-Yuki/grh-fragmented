@@ -40,18 +40,21 @@ content_hash: ed1a4f21df4e
 - [`ThePrime`](../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`CommAlg`, `moduleCoeff`](../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HasFlatBaseChange`, `Comparison.ofModuleHom`, `coeffMap`](../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-d72eab46) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`AbFunctor`](../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCompleteTorsionFree`](../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-2dc9d7b4) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`asModules`, `tensorWith`](../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`IsSMulDivisible`](12-IsSMulDivisible.md#frag-6bb5d21b)
 - [`Comparison.pullₗ`](../../General/Algebra/CohomologyBaseChange.lean/03-Comparison.pulll.md#frag-1d11f307) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
 - [`H`, `H.map`](../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsReductionMod`](../Descent/TestCategory.lean/26-perfectRing_locConstAlg-and-3-more.md#frag-71a390a8) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`Comparison.IsBijective`](../../Cohomology/Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`ModShortExact`](09-ModShortExact.md#frag-88b4418d)
 - [`modShortExact_of_isSMulRegular_of_isReductionMod`](10-modShortExact_of_isSMulRegular_of_isReductionMod.md#frag-0dbe9f6b)
 - [`IsCohomEquiv.of_isIso`](../../Cohomology/Etale/Basic.lean/37-mapExactFunctor_restrictAlong_id-and-3-more.md#frag-ce7dc077) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsDerivedComplete`](02-IsDerivedComplete.md#frag-550e191e)
 - [`IsDerivedComplete.baseChange`](07-IsDerivedComplete.baseChange.md#frag-ab961d89)
-- [`IsCompleteTorsionFree.isDerivedComplete`](15-IsCompleteTorsionFree.isDerivedComplete-and-1-more.md#frag-989b934d)
+- [`IsCompleteTorsionFree.isDerivedComplete`, `IsCompleteTorsionFree.isSMulRegular_natCast`](15-IsCompleteTorsionFree.isDerivedComplete-and-1-more.md#frag-989b934d)
+- [`IsDerivedComplete.congr`](05-IsDerivedComplete.congr.md#frag-e1e5c3f2)
 
 **Used by:**
 - [`bijective_pullₗ_toCrysBaseChange`](../Crystalline/ComparisonMap.lean/34-bijective_pulll_toCrysBaseChange.md#frag-a86d6d70) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
@@ -87,7 +90,7 @@ lemma HasFlatBaseChange.isBijective_of_isReductionMod [ThePrime p]
       IsReductionMod p q → IsReductionMod p (q ∘ j.app A)) :
     (ofModuleHom (𝟭 C) j).IsBijective (𝟙 N) := by
 ```
-<sub>`frag:4cbbd94a` · L443–461 · uses [`ThePrime`](../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`CommAlg`](../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HasFlatBaseChange`](../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-d72eab46), [`IsCompleteTorsionFree`](../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-2dc9d7b4), [`asModules`](../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da), [`tensorWith`](../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`IsSMulDivisible`](12-IsSMulDivisible.md#frag-6bb5d21b), [`Comparison.pullₗ`](../../General/Algebra/CohomologyBaseChange.lean/03-Comparison.pulll.md#frag-1d11f307) +4 more</sub>
+<sub>`frag:4cbbd94a` · L443–461 · uses [`ThePrime`](../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`CommAlg`](../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HasFlatBaseChange`](../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-d72eab46), [`AbFunctor`](../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`IsCompleteTorsionFree`](../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-2dc9d7b4), [`asModules`](../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da), [`tensorWith`](../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`IsSMulDivisible`](12-IsSMulDivisible.md#frag-6bb5d21b) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +139,7 @@ TODO(agent): one line saying what this block is.
       (mod_cast hS.isDerivedComplete) (h_rank n h_div)
   exact h_ten.congr (.ofBijective _ (hN W S S (asModules Θ) n))
 ```
-<sub>`frag:204097de` · L463–491 · uses [`H.map`](../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`asModules`](../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da), [`IsReductionMod`](../Descent/TestCategory.lean/26-perfectRing_locConstAlg-and-3-more.md#frag-71a390a8), [`ModShortExact`](09-ModShortExact.md#frag-88b4418d), [`coeffMap`](../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-73d2fffb), [`modShortExact_of_isSMulRegular_of_isReductionMod`](10-modShortExact_of_isSMulRegular_of_isReductionMod.md#frag-0dbe9f6b), [`IsCohomEquiv.of_isIso`](../../Cohomology/Etale/Basic.lean/37-mapExactFunctor_restrictAlong_id-and-3-more.md#frag-ce7dc077), [`IsDerivedComplete`](02-IsDerivedComplete.md#frag-550e191e) +4 more</sub>
+<sub>`frag:204097de` · L463–491 · uses [`H.map`](../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`asModules`](../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da), [`IsReductionMod`](../Descent/TestCategory.lean/26-perfectRing_locConstAlg-and-3-more.md#frag-71a390a8), [`ModShortExact`](09-ModShortExact.md#frag-88b4418d), [`coeffMap`](../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-73d2fffb), [`modShortExact_of_isSMulRegular_of_isReductionMod`](10-modShortExact_of_isSMulRegular_of_isReductionMod.md#frag-0dbe9f6b), [`AbFunctor`](../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`IsCohomEquiv.of_isIso`](../../Cohomology/Etale/Basic.lean/37-mapExactFunctor_restrictAlong_id-and-3-more.md#frag-ce7dc077) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

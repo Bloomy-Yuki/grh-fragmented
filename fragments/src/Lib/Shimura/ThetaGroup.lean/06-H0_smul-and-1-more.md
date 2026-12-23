@@ -37,6 +37,7 @@ content_hash: f3e6ec31a517
 
 **Depends on:**
 - [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsSectionLift`](03-IsSectionLift-and-2-more.md#frag-8dead5ab)
 - [`LineBundle.picClass`](../../General/Geometry/LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`LineBundle.picClass_eq_iff`](../../General/Geometry/LineBundles.lean/43-LineBundle.picClass_eq_iff.md#frag-007ac90a) · `src/Lib/General/Geometry/LineBundles.lean`
@@ -50,6 +51,7 @@ content_hash: f3e6ec31a517
 - [`pullSections`](07-pullSections.md#frag-adb85bcd)
 - [`IsSectionLift.pull_eq_of_coordSection`](10-IsSectionLift.pull_eq_of_coordSection.md#frag-6e997598)
 - [`Variety.exists_isThetaStructure`](../ThetaModuli/FamilyFromPoints.lean/22-Variety.exists_isThetaStructure.md#frag-02aee4d4) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`apply_mem_of_forall_apply_sectionLift_mem`](../IntegralModel/UniversalFamily.lean/08-apply_mem_of_forall_apply_sectionLift_mem.md#frag-5e793292) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 <!-- /frag:links -->
 
 <a id="frag-4ad33df7"></a>
@@ -66,7 +68,7 @@ lemma H0_smul (a : R) (s : L.H0 R) (i : ι) (B : CommRingCat) (t : Spec B ⟶ X.
     (a • s).val i B t = (preimage (t ≫ X.hom)).hom a * s.val i B t :=
   rfl
 ```
-<sub>`frag:4ad33df7` · L127–130 · uses [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e)</sub>
+<sub>`frag:4ad33df7` · L127–130 · uses [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +92,7 @@ the Picard group. -/
 lemma IsSectionLift.picClass_eq : IsSectionLift L' L f Φ → L'.picClass = L.picClass.pull f :=
   fun ⟨u, hu_frame, _⟩ ↦ picClass_eq_iff.mpr ⟨u, hu_frame⟩
 ```
-<sub>`frag:79ab0ea9` · L133–136 · uses [`IsSectionLift`](03-IsSectionLift-and-2-more.md#frag-8dead5ab), [`LineBundle.picClass`](../../General/Geometry/LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b), [`LineBundle.picClass_eq_iff`](../../General/Geometry/LineBundles.lean/43-LineBundle.picClass_eq_iff.md#frag-007ac90a)</sub>
+<sub>`frag:79ab0ea9` · L133–136 · uses [`IsSectionLift`](03-IsSectionLift-and-2-more.md#frag-8dead5ab), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`LineBundle.picClass`](../../General/Geometry/LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b), [`LineBundle.picClass_eq_iff`](../../General/Geometry/LineBundles.lean/43-LineBundle.picClass_eq_iff.md#frag-007ac90a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

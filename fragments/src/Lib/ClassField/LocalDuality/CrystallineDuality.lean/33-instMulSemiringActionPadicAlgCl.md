@@ -35,7 +35,8 @@ content_hash: 2833f52980c6
 <!-- frag:links -->
 **Source:** [`src/Lib/ClassField/LocalDuality/CrystallineDuality.lean` L734–736](../../../../../../src/Lib/ClassField/LocalDuality/CrystallineDuality.lean#L734-L736) · **File overview:** [CrystallineDuality.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`OverGp`](../../../PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -53,7 +54,7 @@ content_hash: 2833f52980c6
 local instance instMulSemiringActionPadicAlgCl : MulSemiringAction Γ (PadicAlgCl ℓ) :=
   MulSemiringAction.compHom (PadicAlgCl ℓ) 𝒥.toGp
 ```
-<sub>`frag:2ae3c1d9` · L734–736</sub>
+<sub>`frag:2ae3c1d9` · L734–736 · uses [`OverGp`](../../../PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

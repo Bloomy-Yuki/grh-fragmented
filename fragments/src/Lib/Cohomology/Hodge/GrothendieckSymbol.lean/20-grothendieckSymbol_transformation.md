@@ -37,6 +37,8 @@ content_hash: 2a0f96d0cad9
 **Source:** [`src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean` L423–463](../../../../../../src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean#L423-L463) · **File overview:** [GrothendieckSymbol.lean](README.md)
 
 **Depends on:**
+- [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`unimodularLocus`](13-volumeForm-and-3-more.md#frag-f459ab78)
 - [`grothendieckSymbol`](15-grothendieckSymbol.md#frag-e5444f64)
 - [`fractionClass`](17-formOfExteriorPower-and-1-more.md#frag-b9ae5d21)
@@ -66,7 +68,7 @@ lemma grothendieckSymbol_transformation (hf : U ≤ unimodularLocus f) (hg : U �
     (ha : N.det - algebraMap k c.baseAlg a * M.det ∈ span (Set.range (fst ∘ f))) :
     grothendieckSymbol f hf = a • grothendieckSymbol g hg := by
 ```
-<sub>`frag:f3f06fcc` · L423–431 · uses [`unimodularLocus`](13-volumeForm-and-3-more.md#frag-f459ab78), [`grothendieckSymbol`](15-grothendieckSymbol.md#frag-e5444f64)</sub>
+<sub>`frag:f3f06fcc` · L423–431 · uses [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`unimodularLocus`](13-volumeForm-and-3-more.md#frag-f459ab78), [`grothendieckSymbol`](15-grothendieckSymbol.md#frag-e5444f64)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +119,7 @@ TODO(agent): one line saying what this block is.
   simpa [basis_repr_apply, ιMulti_family] using
     sum_eq_zero fun s _ ↦ fractionClass_smul_eq_zero hf (h_minor _) _
 ```
-<sub>`frag:ce40f59a` · L433–463 · uses [`grothendieckSymbol`](15-grothendieckSymbol.md#frag-e5444f64), [`fractionClass`](17-formOfExteriorPower-and-1-more.md#frag-b9ae5d21), [`smul_grothendieckSymbol_eq_fractionClass`](18-smul_grothendieckSymbol_eq_fractionClass.md#frag-4e962b62), [`fractionClass_smul_eq_zero`](19-fractionClass_smul_eq_zero.md#frag-df4ad335)</sub>
+<sub>`frag:ce40f59a` · L433–463 · uses [`grothendieckSymbol`](15-grothendieckSymbol.md#frag-e5444f64), [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`fractionClass`](17-formOfExteriorPower-and-1-more.md#frag-b9ae5d21), [`smul_grothendieckSymbol_eq_fractionClass`](18-smul_grothendieckSymbol_eq_fractionClass.md#frag-4e962b62), [`fractionClass_smul_eq_zero`](19-fractionClass_smul_eq_zero.md#frag-df4ad335)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

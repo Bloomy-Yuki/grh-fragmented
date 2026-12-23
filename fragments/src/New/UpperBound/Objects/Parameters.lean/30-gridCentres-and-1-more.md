@@ -37,7 +37,10 @@ content_hash: 1b2276f371b2
 
 **Depends on:**
 - [`CentreSystem`](../InsertBlock.lean/02-CentreSystem.md#frag-9f0f3b5f) · `src/New/UpperBound/Objects/InsertBlock.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`targetParameter`](../../../Reduction/Data/LevelAndTwists.lean/10-targetParameter.md#frag-81a1782a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
@@ -81,7 +84,7 @@ def gridCentres (z : Bool) : CentreSystem (ℕ ⊕ ℕ) where
   isUp := Sum.isLeft
   stem := (range (D.r + z.toNat)).image fun n : ℕ ↦ 2 * D.targetParameter τ n + z.toNat
 ```
-<sub>`frag:e15cb84e` · L552–561 · uses [`CentreSystem`](../InsertBlock.lean/02-CentreSystem.md#frag-9f0f3b5f), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`targetParameter`](../../../Reduction/Data/LevelAndTwists.lean/10-targetParameter.md#frag-81a1782a)</sub>
+<sub>`frag:e15cb84e` · L552–561 · uses [`CentreSystem`](../InsertBlock.lean/02-CentreSystem.md#frag-9f0f3b5f), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`targetParameter`](../../../Reduction/Data/LevelAndTwists.lean/10-targetParameter.md#frag-81a1782a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

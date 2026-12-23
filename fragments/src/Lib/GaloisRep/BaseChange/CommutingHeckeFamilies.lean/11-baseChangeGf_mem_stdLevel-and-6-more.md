@@ -44,16 +44,17 @@ content_hash: f8f6e1bfa1dc
 
 **Depends on:**
 - [`baseChangeGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-f36b2956) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`mem_stdLevel`](../../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7afe4c25) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`map`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Gf.supportedOn`, `Gf.trivialOn`, `localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`placesAbove`](06-placesAbove.md#frag-8addae60)
 - [`atPlace_baseChangeGf`](09-continuous_baseChangeGf-and-3-more.md#frag-139c7422)
 - [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`idem_apply`](../../../Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-b80ed443) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`adeleMap`](../../../Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-9d3b8de9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`adeleMap_apply`](../../../Adelic/Adeles/Basic.lean/27-adeleMap_apply-and-2-more.md#frag-987c1407) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -93,7 +94,7 @@ TODO(agent): one line saying what this block is.
 lemma baseChangeGf_mem_stdLevel : baseChangeGf g ∈ stdLevel E' n ↔ g ∈ stdLevel E n := by
   simp [mem_stdLevel, baseChangeGf, U.map]
 ```
-<sub>`frag:34baf7fb` · L195–196 · uses [`baseChangeGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-f36b2956), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`mem_stdLevel`](../../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7afe4c25), [`map`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214)</sub>
+<sub>`frag:34baf7fb` · L195–196 · uses [`baseChangeGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-f36b2956), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`mem_stdLevel`](../../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7afe4c25), [`map`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +117,7 @@ lemma baseChangeGf_mem_supportedOn :
     g ∈ supportedOn n S → baseChangeGf g ∈ supportedOn n (placesAbove E' S) := by
   simp_all [atPlace_baseChangeGf, placesAbove]
 ```
-<sub>`frag:7bbb92f9` · L199–201 · uses [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`baseChangeGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-f36b2956), [`placesAbove`](06-placesAbove.md#frag-8addae60), [`atPlace_baseChangeGf`](09-continuous_baseChangeGf-and-3-more.md#frag-139c7422)</sub>
+<sub>`frag:7bbb92f9` · L199–201 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`baseChangeGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-f36b2956), [`placesAbove`](06-placesAbove.md#frag-8addae60), [`atPlace_baseChangeGf`](09-continuous_baseChangeGf-and-3-more.md#frag-139c7422)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -143,7 +144,7 @@ lemma idem_smul_eq_iff_mem_trivialOn : idem S • g.val.val = idem S • 1 ↔ g
     ite_prop_iff_and, Matrix.one_apply]
   grind
 ```
-<sub>`frag:e8eac251` · L204–210 · uses [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`Gf.trivialOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`idem_apply`](../../../Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-b80ed443)</sub>
+<sub>`frag:e8eac251` · L204–210 · uses [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.trivialOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`idem_apply`](../../../Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-b80ed443)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -191,7 +192,7 @@ lemma adeleMap_idem_placesAbove :
   ext1 u
   aesop (add simp [adeleMap_apply, idem_apply, placesAbove])
 ```
-<sub>`frag:ccddcedf` · L218–222 · uses [`adeleMap`](../../../Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-9d3b8de9), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`placesAbove`](06-placesAbove.md#frag-8addae60), [`adeleMap_apply`](../../../Adelic/Adeles/Basic.lean/27-adeleMap_apply-and-2-more.md#frag-987c1407), [`idem_apply`](../../../Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-b80ed443)</sub>
+<sub>`frag:ccddcedf` · L218–222 · uses [`adeleMap`](../../../Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-9d3b8de9), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`placesAbove`](06-placesAbove.md#frag-8addae60), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`adeleMap_apply`](../../../Adelic/Adeles/Basic.lean/27-adeleMap_apply-and-2-more.md#frag-987c1407), [`idem_apply`](../../../Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-b80ed443)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -213,7 +214,7 @@ TODO(agent): one line saying what this block is.
 lemma IsStep.isClopen_kerCompNorm (hμ : IsStep E' μ) : IsClopen (kerCompNorm E' μ).carrier :=
   OpenSubgroup.isClopen ⟨kerCompNorm E' μ, hμ.isOpen_ker.preimage_of_continuous⟩
 ```
-<sub>`frag:d844579e` · L225–226 · uses [`IsStep`](02-IsStep.md#frag-b13ec257), [`kerCompNorm`](04-kerCompNorm.md#frag-63595b73)</sub>
+<sub>`frag:d844579e` · L225–226 · uses [`IsStep`](02-IsStep.md#frag-b13ec257), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`kerCompNorm`](04-kerCompNorm.md#frag-63595b73)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -237,7 +238,7 @@ lemma IsStep.exists_gal_ne_one (hμ : IsStep E' μ) : ∃ σ : Gal(E'/E), σ ≠
   refine Fintype.exists_ne_of_one_lt_card ?_ 1
   simpa [← card_aut_eq_finrank] using hμ.out.one_lt
 ```
-<sub>`frag:1409dae5` · L229–232 · uses [`IsStep`](02-IsStep.md#frag-b13ec257)</sub>
+<sub>`frag:1409dae5` · L229–232 · uses [`IsStep`](02-IsStep.md#frag-b13ec257), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,8 +41,14 @@ content_hash: 43247266fec0
 
 **Depends on:**
 - [`Shape.Form.G`, `frameMatrix`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameImage_mul_of_mem_agreeWithOneOn`](45-frameImage_mul_of_mem_agreeWithOneOn.md#frag-e2e769ee)
 - [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`mem_floorGroup`](13-mem_floorGroup.md#frag-065e3ac3)
+- [`floorOf_besselFrame`, `mem_partialUnitriangularGroup`](15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-857f6589)
+- [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894)
+- [`eq_besselFrame_of_floorOf_eq`](16-orbitPoint_eq_iff-and-1-more.md#frag-4f172b8b)
 
 **Used by:**
 - [`besselS_le_normalizer_besselU0`](../FloorMeasures.lean/14-besselS_le_normalizer_besselU0.md#frag-5779213b) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
@@ -74,7 +80,7 @@ TODO(agent): one line saying what this block is.
 lemma frameMatrix_mul_besselH (s : T.G) (hh : h ∈ besselH) : frameMatrix (s * h) = frameMatrix s :=
   funext fun i ↦ congrFun (frameImage_mul_of_mem_agreeWithOneOn hh s) (𝔰.besselFrame i)
 ```
-<sub>`frag:19cd0e90` · L935–937 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`frameMatrix`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711), [`frameImage_mul_of_mem_agreeWithOneOn`](45-frameImage_mul_of_mem_agreeWithOneOn.md#frag-e2e769ee), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b)</sub>
+<sub>`frag:19cd0e90` · L935–937 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameMatrix`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711), [`frameImage_mul_of_mem_agreeWithOneOn`](45-frameImage_mul_of_mem_agreeWithOneOn.md#frag-e2e769ee), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +102,7 @@ TODO(agent): one line saying what this block is.
 lemma mem_besselFixer_of_mem_besselU0 (hu : u ∈ besselU0) : u ∈ besselFixer :=
   (mem_inf.1 hu).right
 ```
-<sub>`frag:19517dcb` · L940–941</sub>
+<sub>`frag:19517dcb` · L940–941 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +126,7 @@ lemma mem_besselFixer_of_mem_besselH (hh : h ∈ besselH) : h ∈ besselFixer :=
   rintro i _ ⟨b, rfl⟩
   exact mem_floorGroup.1 hh i _ (floorOf_besselFrame.trans_lt b.is_lt)
 ```
-<sub>`frag:005b8410` · L944–947</sub>
+<sub>`frag:005b8410` · L944–947 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`mem_floorGroup`](13-mem_floorGroup.md#frag-065e3ac3), [`floorOf_besselFrame`](15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-857f6589)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -147,7 +153,7 @@ lemma mem_besselS_of_mem_besselFixer (hs : s ∈ besselFixer) : s ∈ besselS :=
     eq_besselFrame_of_floorOf_eq rfl (by grind)
   exact hs i j ⟨_, h_frame.symm⟩
 ```
-<sub>`frag:226714eb` · L950–956 · uses [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b)</sub>
+<sub>`frag:226714eb` · L950–956 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`mem_partialUnitriangularGroup`](15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-60ef0879), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`eq_besselFrame_of_floorOf_eq`](16-orbitPoint_eq_iff-and-1-more.md#frag-4f172b8b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

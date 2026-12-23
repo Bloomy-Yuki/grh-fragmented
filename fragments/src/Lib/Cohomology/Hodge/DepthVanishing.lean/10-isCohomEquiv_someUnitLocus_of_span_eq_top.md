@@ -37,6 +37,7 @@ content_hash: 7b4f4ab9abae
 **Source:** [`src/Lib/Cohomology/Hodge/DepthVanishing.lean` L279–288](../../../../../../src/Lib/Cohomology/Hodge/DepthVanishing.lean#L279-L288) · **File overview:** [DepthVanishing.lean](README.md)
 
 **Depends on:**
+- [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`IsCohomEquiv`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -69,7 +70,7 @@ lemma isCohomEquiv_someUnitLocus_of_span_eq_top {f : ι → c.baseAlg}
   exact DepthVanishing.subsingleton_of_isWeaklyRegular (List.replicate (n + 1) 1) (by aesop)
     (by simp) ⟨by simp⟩
 ```
-<sub>`frag:745c48cd` · L279–288 · uses [`IsCohomEquiv`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`someUnitLocus`](03-someUnitLocus.md#frag-0d9b520e), [`relFreeAb.isCohomEquiv_iff_subsingleton_rel`](../../Etale/RelativeChains.lean/02-relFreeAb.shortExact-and-2-more.md#frag-f5053368), [`DepthVanishing.subsingleton_of_isWeaklyRegular`](09-DepthVanishing.subsingleton_of_isWeaklyRegular.md#frag-4198f03d)</sub>
+<sub>`frag:745c48cd` · L279–288 · uses [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`IsCohomEquiv`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`someUnitLocus`](03-someUnitLocus.md#frag-0d9b520e), [`relFreeAb.isCohomEquiv_iff_subsingleton_rel`](../../Etale/RelativeChains.lean/02-relFreeAb.shortExact-and-2-more.md#frag-f5053368), [`DepthVanishing.subsingleton_of_isWeaklyRegular`](09-DepthVanishing.subsingleton_of_isWeaklyRegular.md#frag-4198f03d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

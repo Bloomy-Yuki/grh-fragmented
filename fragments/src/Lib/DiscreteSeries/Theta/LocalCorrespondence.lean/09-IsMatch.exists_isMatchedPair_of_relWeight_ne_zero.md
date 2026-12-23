@@ -38,6 +38,8 @@ content_hash: a922666820e4
 
 **Depends on:**
 - [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`relWeight`, `varSign`, `centredParam`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-d96417e0) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`IsMatch.sign_mul_relWeight_nonneg`](../FockJointHarmonics.lean/08-IsMatch.sign_mul_relWeight_nonneg.md#frag-5ebf5db1) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
@@ -65,7 +67,7 @@ theorem IsMatch.exists_isMatchedPair_of_relWeight_ne_zero (hm : IsMatch T l l') 
     (h_ne : T.relWeight l r ≠ 0) :
     ∃ c : C, T.IsMatchedPair l l' r c ∧ T.varSign (r, c) = (T.relWeight l r).sign := by
 ```
-<sub>`frag:4d4936ac` · L278–285 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`relWeight`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-d96417e0), [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61), [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c)</sub>
+<sub>`frag:4d4936ac` · L278–285 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`relWeight`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-d96417e0), [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61), [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +102,7 @@ TODO(agent): one line saying what this block is.
       simpa using hm.sign_mul_relWeight_nonneg r (-1) (by simp; linarith [abs_lt.1 h_free])
     exact absurd (h_nonpos.antisymm h_nonneg) h_ne
 ```
-<sub>`frag:b89d70a3` · L287–301 · uses [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c), [`centredParam`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-5de7a723), [`relWeight`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-d96417e0), [`IsMatch.sign_mul_relWeight_nonneg`](../FockJointHarmonics.lean/08-IsMatch.sign_mul_relWeight_nonneg.md#frag-5ebf5db1)</sub>
+<sub>`frag:b89d70a3` · L287–301 · uses [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`centredParam`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-5de7a723), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`relWeight`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-d96417e0), [`IsMatch.sign_mul_relWeight_nonneg`](../FockJointHarmonics.lean/08-IsMatch.sign_mul_relWeight_nonneg.md#frag-5ebf5db1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 178548c8f05b
 
 **Depends on:**
 - [`IsTermwiseHarmonic`, `IsLaplaceHarmonic`, `fockLaplacian`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-076d19cd) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`pairSign`](../FockDualPair.lean/06-pairSign.md#frag-e875563b) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`glOp`, `raiseOp`, `lowerOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-0c813813) · `src/Lib/Weil/Fock/Basic.lean`
@@ -61,7 +62,7 @@ rows, which are sums of such derivatives up to sign, kill `Φ`. -/
 theorem FockDualPair.IsTermwiseHarmonic.isLaplaceHarmonic {Φ : MvPolynomial ι ℂ}
     (hΦ : T.IsTermwiseHarmonic Φ) : T.IsLaplaceHarmonic Φ := by
 ```
-<sub>`frag:912252df` · L396–400 · uses [`IsTermwiseHarmonic`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-076d19cd), [`IsLaplaceHarmonic`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-d04c8a00)</sub>
+<sub>`frag:912252df` · L396–400 · uses [`IsTermwiseHarmonic`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-076d19cd), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`IsLaplaceHarmonic`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-d04c8a00)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +89,7 @@ TODO(agent): one line saying what this block is.
     simpa [pairSign, units_ne_iff_eq_neg.1 hab] using sign_a
   simp [glOp, raiseOp, lowerOp, sign_a, sign_b, hΦ a b c hab]
 ```
-<sub>`frag:eba0a695` · L402–408 · uses [`fockLaplacian`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-328b6dd1), [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c), [`pairSign`](../FockDualPair.lean/06-pairSign.md#frag-e875563b), [`glOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-0c813813), [`raiseOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-bd60e1f7), [`lowerOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-b32223b0)</sub>
+<sub>`frag:eba0a695` · L402–408 · uses [`fockLaplacian`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-328b6dd1), [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`pairSign`](../FockDualPair.lean/06-pairSign.md#frag-e875563b), [`glOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-0c813813), [`raiseOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-bd60e1f7), [`lowerOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-b32223b0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

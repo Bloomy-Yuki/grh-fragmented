@@ -38,6 +38,8 @@ content_hash: bf202782c907
 
 **Depends on:**
 - [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 
 **Used by:**
@@ -60,7 +62,7 @@ section Definitions
 
 lemma stepBack_zero (i : k.Letter) : i.stepBack 0 = i := rfl
 ```
-<sub>`frag:4ff3d0de` · L219–223 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705)</sub>
+<sub>`frag:4ff3d0de` · L219–223 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

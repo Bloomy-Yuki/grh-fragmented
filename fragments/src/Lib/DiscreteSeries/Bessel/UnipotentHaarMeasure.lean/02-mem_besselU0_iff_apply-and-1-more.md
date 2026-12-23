@@ -37,6 +37,7 @@ content_hash: e7d6a2f4d71e
 
 **Depends on:**
 - [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`BesselIndex.level`, `Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`embedH`](../Basic.lean/18-embedH.md#frag-b2b28ba4) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -71,7 +72,7 @@ lemma mem_besselU0_iff_apply {u : 𝔰.G₁} :
   simp_rw [or_imp, forall_and]
   rfl
 ```
-<sub>`frag:a95bcd53` · L70–78 · uses [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b)</sub>
+<sub>`frag:a95bcd53` · L70–78 · uses [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ lemma continuous_embedH : Continuous (embedH (𝔰 := 𝔰)) := by
   simp only [continuous_U_iff_matrix, coe_embedH, actOnCols]
   fun_prop
 ```
-<sub>`frag:e428d6b3` · L81–85 · uses [`embedH`](../Basic.lean/18-embedH.md#frag-b2b28ba4), [`continuous_U_iff_matrix`](../../Haar/CayleyChart.lean/03-exists_U_coe_eq-and-2-more.md#frag-e657e253), [`coe_embedH`](../Basic.lean/21-coe_embedH.md#frag-646a2d7e), [`actOnCols`](../Basic.lean/12-actOnCols-and-2-more.md#frag-1ddee29d)</sub>
+<sub>`frag:e428d6b3` · L81–85 · uses [`embedH`](../Basic.lean/18-embedH.md#frag-b2b28ba4), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`continuous_U_iff_matrix`](../../Haar/CayleyChart.lean/03-exists_U_coe_eq-and-2-more.md#frag-e657e253), [`coe_embedH`](../Basic.lean/21-coe_embedH.md#frag-646a2d7e), [`actOnCols`](../Basic.lean/12-actOnCols-and-2-more.md#frag-1ddee29d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

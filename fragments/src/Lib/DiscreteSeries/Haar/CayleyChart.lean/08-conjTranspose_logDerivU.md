@@ -38,6 +38,7 @@ content_hash: ee0dcb2f24b3
 **Depends on:**
 - [`IsHermitianInvolution`](../../../General/LinearAlgebra/HermitianMatrices.lean/14-IsHermitianInvolution-and-2-more.md#frag-1992e3b3) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 - [`DifferentiableAtU`, `logDerivU`](07-DifferentiableAtU-and-1-more.md#frag-03e0928c)
+- [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`mem_U`](../../../General/Groups/CongruenceSubgroups.lean/20-mem_U.md#frag-a5e5dfa5) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
@@ -62,7 +63,7 @@ variable {Φ p} [IsHermitianInvolution J] [FiniteDimensional ℝ W]
 theorem conjTranspose_logDerivU (h_diff : DifferentiableAtU Φ p) (v : V) :
     (logDerivU Φ p v)ᴴ = -logDerivU Φ p v := by
 ```
-<sub>`frag:55399ea1` · L169–174 · uses [`IsHermitianInvolution`](../../../General/LinearAlgebra/HermitianMatrices.lean/14-IsHermitianInvolution-and-2-more.md#frag-1992e3b3), [`DifferentiableAtU`](07-DifferentiableAtU-and-1-more.md#frag-03e0928c), [`logDerivU`](07-DifferentiableAtU-and-1-more.md#frag-24d3ae94)</sub>
+<sub>`frag:55399ea1` · L169–174 · uses [`IsHermitianInvolution`](../../../General/LinearAlgebra/HermitianMatrices.lean/14-IsHermitianInvolution-and-2-more.md#frag-1992e3b3), [`DifferentiableAtU`](07-DifferentiableAtU-and-1-more.md#frag-03e0928c), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`logDerivU`](07-DifferentiableAtU-and-1-more.md#frag-24d3ae94)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ TODO(agent): one line saying what this block is.
   have h_deriv : (g p)ᴴ * J * D + Dᴴ * J * g p = 0 := by simp [← h_product, h_const]
   simpa [logDerivU, g, D, isHermitian.eq, mul_assoc, eq_neg_iff_add_eq_zero, add_comm] using h_deriv
 ```
-<sub>`frag:9bcb3499` · L176–186 · uses [`mem_U`](../../../General/Groups/CongruenceSubgroups.lean/20-mem_U.md#frag-a5e5dfa5), [`logDerivU`](07-DifferentiableAtU-and-1-more.md#frag-24d3ae94)</sub>
+<sub>`frag:9bcb3499` · L176–186 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`mem_U`](../../../General/Groups/CongruenceSubgroups.lean/20-mem_U.md#frag-a5e5dfa5), [`logDerivU`](07-DifferentiableAtU-and-1-more.md#frag-24d3ae94)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

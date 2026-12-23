@@ -44,8 +44,11 @@ content_hash: 6ccf1be8c3d2
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`EllAdicIntegers`](../../../../Lib/GaloisRep/Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`FrobeniusDatum`](../../../../Lib/GaloisRep/Main/Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`IsOffLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/08-IsOffLevel.md#frag-5302fd23) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`BaseLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/04-BaseLevel.md#frag-3be4c7ca) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`Weight`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`Eigensystem`, `formsOfLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/07-repOff-and-2-more.md#frag-b6bbb0a4) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`heckeAlgebra`](../../../../Lib/GaloisRep/TaylorWiles.lean/22-heckeAlgebra-and-1-more.md#frag-20d91a3c) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`New.isSplit_of_q_prime`](../../../../Lib/General/NumberTheory/FrobeniusOrbits.lean/08-New.isSplit_of_q_prime.md#frag-0681a882) · `src/Lib/General/NumberTheory/FrobeniusOrbits.lean`
@@ -86,7 +89,7 @@ lemma heckeEigenvalues_mem_heckeAlgebra (w : FrobeniusDatum E) (hw : D.IsOffLeve
     (j : ℕ) :
     (fun x : D.Eigensystem L ↦ ιℓ (x.val.heckeEigenvalues w.place j)) ∈ D.heckeAlgebra L := by
 ```
-<sub>`frag:4025ed09` · L281–294 · uses [`Isotypic`](../../../../Lib/GaloisRep/Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Space.IsStd`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`EllAdicIntegers`](../../../../Lib/GaloisRep/Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af), [`FrobeniusDatum`](../../../../Lib/GaloisRep/Main/Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6) +3 more</sub>
+<sub>`frag:4025ed09` · L281–294 · uses [`Isotypic`](../../../../Lib/GaloisRep/Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Space.IsStd`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`EllAdicIntegers`](../../../../Lib/GaloisRep/Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +124,7 @@ TODO(agent): one line saying what this block is.
     localGroupAlgebra_le_endPreserving hℓ (heckeFun_mem_localGroupAlgebra _ (.id _)) _ hy
   rwa [h_op y.2] at h_int
 ```
-<sub>`frag:419a0679` · L296–310 · uses [`New.isSplit_of_q_prime`](../../../../Lib/General/NumberTheory/FrobeniusOrbits.lean/08-New.isSplit_of_q_prime.md#frag-0681a882), [`Space.forms`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`heckeSplit`](../../../../Lib/Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008), [`Space.formTranslation`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098), [`Eigensystem`](../../../../Lib/GaloisRep/TaylorWiles.lean/07-repOff-and-2-more.md#frag-b6bbb0a4), [`formsOfLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/07-repOff-and-2-more.md#frag-a63a3713), [`diagOp`](../../../../Lib/GaloisRep/TaylorWiles.lean/17-diagOp.md#frag-59ca37da), [`formsOfLevel_le_of_eigensystem`](../../../../Lib/GaloisRep/TaylorWiles.lean/19-formsOfLevel_le_of_eigensystem.md#frag-763f6316) +5 more</sub>
+<sub>`frag:419a0679` · L296–310 · uses [`New.isSplit_of_q_prime`](../../../../Lib/General/NumberTheory/FrobeniusOrbits.lean/08-New.isSplit_of_q_prime.md#frag-0681a882), [`Space.forms`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`heckeSplit`](../../../../Lib/Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008), [`Space.formTranslation`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098), [`Eigensystem`](../../../../Lib/GaloisRep/TaylorWiles.lean/07-repOff-and-2-more.md#frag-b6bbb0a4), [`BaseLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/04-BaseLevel.md#frag-3be4c7ca) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

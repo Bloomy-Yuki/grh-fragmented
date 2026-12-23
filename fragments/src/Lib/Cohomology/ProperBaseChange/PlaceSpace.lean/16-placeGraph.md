@@ -36,6 +36,9 @@ content_hash: 7dd94ff769a5
 **Source:** [`src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean` L262–270](../../../../../../src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean#L262-L270) · **File overview:** [PlaceSpace.lean](README.md)
 
 **Depends on:**
+- [`placeSpace`](13-placeSpace.md#frag-fabe6882)
+- [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04)
+- [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`fractionGraph`](10-fractionGraph.md#frag-a4f7a0b3)
 - [`mem_fractionGraph`](12-mem_fractionGraph.md#frag-6002022a)
 - [`isCoprime_denominator_numerator`](09-isCoprime_denominator_numerator.md#frag-a5759c92)
@@ -77,7 +80,7 @@ def placeGraph : Subring (P × C) :=
     rintro _ _ ⟨⟩
     grind +extAll [mem_fractionGraph, isCoprime_denominator_numerator, IsCoprime])
 ```
-<sub>`frag:718cb161` · L262–270 · uses [`fractionGraph`](10-fractionGraph.md#frag-a4f7a0b3), [`mem_fractionGraph`](12-mem_fractionGraph.md#frag-6002022a), [`isCoprime_denominator_numerator`](09-isCoprime_denominator_numerator.md#frag-a5759c92)</sub>
+<sub>`frag:718cb161` · L262–270 · uses [`placeSpace`](13-placeSpace.md#frag-fabe6882), [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`fractionGraph`](10-fractionGraph.md#frag-a4f7a0b3), [`mem_fractionGraph`](12-mem_fractionGraph.md#frag-6002022a), [`isCoprime_denominator_numerator`](09-isCoprime_denominator_numerator.md#frag-a5759c92)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

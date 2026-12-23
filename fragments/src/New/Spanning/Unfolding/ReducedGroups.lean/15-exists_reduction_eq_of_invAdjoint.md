@@ -37,6 +37,8 @@ content_hash: b708efe526cc
 **Source:** [`src/New/Spanning/Unfolding/ReducedGroups.lean` L275–304](../../../../../../src/New/Spanning/Unfolding/ReducedGroups.lean#L275-L304) · **File overview:** [ReducedGroups.lean](README.md)
 
 **Depends on:**
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`latticeMiddle`, `latticeStabilizer`, `GFin`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -80,7 +82,7 @@ lemma exists_reduction_eq_of_invAdjoint (P : Set (Σ i : Fin 2, S.chosenPlaces i
       ∀ p : Σ i : Fin 2, S.chosenPlaces i,
         (S.reduction k p.1 p.2).val = if p ∈ P then u.map (reduceAt (p.2 : FinPlace E)) else 1 := by
 ```
-<sub>`frag:ec587260` · L275–289 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`reduceAt`](../../../../Lib/Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
+<sub>`frag:ec587260` · L275–289 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +116,7 @@ TODO(agent): one line saying what this block is.
     ext a b
     split_ifs with hp <;> simp [M, h_red p, hp, map_matrix_one_apply]
 ```
-<sub>`frag:b4c584cc` · L291–304 · uses [`exists_idempotent_reduceAt_eq_ite`](14-exists_idempotent_reduceAt_eq_ite.md#frag-fba070e1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`conjTranspose_one_add_smul_sub_one_mul_mul_eq`](10-conjTranspose_one_add_smul_sub_one_mul_mul_eq.md#frag-e7312040), [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`of`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9) +6 more</sub>
+<sub>`frag:b4c584cc` · L291–304 · uses [`exists_idempotent_reduceAt_eq_ite`](14-exists_idempotent_reduceAt_eq_ite.md#frag-fba070e1), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`conjTranspose_one_add_smul_sub_one_mul_mul_eq`](10-conjTranspose_one_add_smul_sub_one_mul_mul_eq.md#frag-e7312040), [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

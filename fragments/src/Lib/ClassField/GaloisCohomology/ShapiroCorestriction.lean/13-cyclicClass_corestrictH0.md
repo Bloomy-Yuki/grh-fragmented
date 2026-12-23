@@ -38,7 +38,8 @@ content_hash: ca37d5d407fa
 
 **Depends on:**
 - [`QZChar`](../ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
-- [`restrictTo`, `H0`, `H2`, `resH2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`restrictTo`, `H0`, `H2`, `resH2`, `Hom.mapH2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`corestrictH0`, `shapiroH2`](06-shapiroZ1-and-2-more.md#frag-18b4fc0f)
 - [`cyclicClass`](../ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`New.QZChar.comap`](02-New.QZChar.comap.md#frag-3afa2435)
@@ -46,6 +47,7 @@ content_hash: ca37d5d407fa
 - [`funModule`](../ContinuousCocycles.lean/36-funModule-and-1-more.md#frag-a18df1c0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`sum`](../ContinuousCocycles.lean/37-sum.md#frag-2b420b8d) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`mapH2_sum_eq_index_smul`](12-mapH2_sum_eq_index_smul.md#frag-747668db)
+- [`QZ.carry`](../ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-2036b46e) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
 - [`QZChar.cyclicClass_spec`](../KummerCyclicClasses.lean/24-QZChar.cyclicClass_spec.md#frag-f2859456) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
@@ -69,7 +71,7 @@ lemma cyclicClass_corestrictH0 (χ : ↥(QZChar Γ))
     (h_res : M.resH2 U α = cyclicClass (M.restrictTo U).ρ (QZChar.comap (subgroupIncl U) χ) w) :
     cyclicClass M.ρ χ v = U.index • α := by
 ```
-<sub>`frag:df7b2da0` · L247–253 · uses [`QZChar`](../ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`restrictTo`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`H0`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2734ad78), [`corestrictH0`](06-shapiroZ1-and-2-more.md#frag-18b4fc0f), [`H2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-985a3724), [`resH2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0), [`cyclicClass`](../ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896), [`New.QZChar.comap`](02-New.QZChar.comap.md#frag-3afa2435) +1 more</sub>
+<sub>`frag:df7b2da0` · L247–253 · uses [`QZChar`](../ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`restrictTo`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`H0`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2734ad78), [`corestrictH0`](06-shapiroZ1-and-2-more.md#frag-18b4fc0f), [`H2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-985a3724), [`resH2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0), [`cyclicClass`](../ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +113,7 @@ TODO(agent): one line saying what this block is.
     simp [F, show M.sum U.toSubgroup (fun x ↦ M.ρ x.out w) = v from h_norm]
   rw [h_sum, mapH2_sum_eq_index_smul U _ α (h_res.trans h_value)]
 ```
-<sub>`frag:fdb54f19` · L255–276 · uses [`funModule`](../ContinuousCocycles.lean/36-funModule-and-1-more.md#frag-a18df1c0), [`cyclicClass`](../ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896), [`restrictTo`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`New.QZChar.comap`](02-New.QZChar.comap.md#frag-3afa2435), [`New.subgroupIncl`](../ContinuousCocycles.lean/29-New.subgroupIncl.md#frag-659d5a61), [`shapiroH2`](06-shapiroZ1-and-2-more.md#frag-162331cf), [`sum`](../ContinuousCocycles.lean/37-sum.md#frag-2b420b8d), [`mapH2_sum_eq_index_smul`](12-mapH2_sum_eq_index_smul.md#frag-747668db)</sub>
+<sub>`frag:fdb54f19` · L255–276 · uses [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`funModule`](../ContinuousCocycles.lean/36-funModule-and-1-more.md#frag-a18df1c0), [`cyclicClass`](../ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896), [`restrictTo`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`New.QZChar.comap`](02-New.QZChar.comap.md#frag-3afa2435), [`New.subgroupIncl`](../ContinuousCocycles.lean/29-New.subgroupIncl.md#frag-659d5a61), [`shapiroH2`](06-shapiroZ1-and-2-more.md#frag-162331cf), [`sum`](../ContinuousCocycles.lean/37-sum.md#frag-2b420b8d) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,8 +36,8 @@ content_hash: 2a09b91f014c
 **Source:** [`src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean` L368–378](../../../../../../src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean#L368-L378) · **File overview:** [ComponentsAndBlockSums.lean](README.md)
 
 **Depends on:**
-- [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ofSplitPlaces`](17-ofSplitPlaces.md#frag-786fa793)
 - [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`localIntGL`](../Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -70,7 +70,7 @@ end SplitPlaces
 
 end New
 ```
-<sub>`frag:b0d1507e` · L368–378 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ofSplitPlaces`](17-ofSplitPlaces.md#frag-786fa793), [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`localIntGL`](../Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`Gf.mem_stdLevel_iff_of_supportedOn`](10-Gf.mem_stdLevel_iff_of_supportedOn-and-1-more.md#frag-183378ed), [`ofSplitPlaces_mem_supportedOn`](19-ofSplitPlaces_mem_supportedOn.md#frag-2c9b4bf7)</sub>
+<sub>`frag:b0d1507e` · L368–378 · uses [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`ofSplitPlaces`](17-ofSplitPlaces.md#frag-786fa793), [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`localIntGL`](../Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`Gf.mem_stdLevel_iff_of_supportedOn`](10-Gf.mem_stdLevel_iff_of_supportedOn-and-1-more.md#frag-183378ed), [`ofSplitPlaces_mem_supportedOn`](19-ofSplitPlaces_mem_supportedOn.md#frag-2c9b4bf7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

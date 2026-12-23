@@ -37,7 +37,9 @@ content_hash: 30939d2c4f12
 
 **Depends on:**
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467)
+- [`LevelForm`, `placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467)
+- [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1)
+- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
@@ -64,7 +66,7 @@ def _root_.New.Rows.evalForm (g : Gf E n) : S.LevelForm H χ κ e →ₗ[ℂ] We
   map_add' _ _ := rfl
   map_smul' _ _ := rfl
 ```
-<sub>`frag:58a72ebb` · L539–543 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6)</sub>
+<sub>`frag:58a72ebb` · L539–543 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

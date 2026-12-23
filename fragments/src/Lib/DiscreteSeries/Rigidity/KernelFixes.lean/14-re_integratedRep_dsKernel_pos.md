@@ -37,11 +37,12 @@ content_hash: 12fe8b9a88fb
 
 **Depends on:**
 - [`HasLargeGap`, `lowestKType`, `dsKernel`, `formalDegree`, `dsCoeff`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`, `kTypeNormSq`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsUnitaryRep`](../RepresentationsAndCasimirs.lean/03-IsUnitaryRep.md#frag-4e9e3ec5) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
-- [`IsDerivedAction`, `HCParam.IsKHighest`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`IsDerivedAction`, `HCParam.IsKHighest`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`integratedRep`](03-integratedRep.md#frag-492dffd6)
-- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`maxCompactU`, `weightMinors`, `haarK`, `paramAddRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 - [`conj_weightMinors`](../../../General/LinearAlgebra/MinorProducts.lean/02-DiscreteSeries.neg_sum_abs_le_and_le_sum_abs-and-2-more.md#frag-cd359fcb) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
@@ -82,7 +83,7 @@ theorem re_integratedRep_dsKernel_pos (hg : l.HasLargeGap A) (hu : IsUnitaryRep 
     (h_pos : ∀ z : USign ε, z.val.val.PosDef → 0 < B (ι v) (π z (ι v))) :
     0 < (B (ι v) (integratedRep π l.dsKernel (ι v))).re := by
 ```
-<sub>`frag:d55cf26b` · L369–378 · uses [`HasLargeGap`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`IsUnitaryRep`](../RepresentationsAndCasimirs.lean/03-IsUnitaryRep.md#frag-4e9e3ec5), [`IsDerivedAction`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb), [`HCParam.IsKHighest`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`integratedRep`](03-integratedRep.md#frag-492dffd6), [`dsKernel`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-63aff901)</sub>
+<sub>`frag:d55cf26b` · L369–378 · uses [`HasLargeGap`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsUnitaryRep`](../RepresentationsAndCasimirs.lean/03-IsUnitaryRep.md#frag-4e9e3ec5), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`IsDerivedAction`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb), [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`HCParam.IsKHighest`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -178,7 +179,7 @@ TODO(agent): one line saying what this block is.
   simp_rw [← h_polar, integral_integral_swap Ψ_int]
   exact re_integral_pos Ψ_int.integral_prod_right fun u ↦ (pos_iff.1 (h_inner_pos u)).1
 ```
-<sub>`frag:f163ee5c` · L380–455 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8), [`conj_weightMinors`](../../../General/LinearAlgebra/MinorProducts.lean/02-DiscreteSeries.neg_sum_abs_le_and_le_sum_abs-and-2-more.md#frag-cd359fcb) +17 more</sub>
+<sub>`frag:f163ee5c` · L380–455 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`kTypeNormSq`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-96892b10), [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

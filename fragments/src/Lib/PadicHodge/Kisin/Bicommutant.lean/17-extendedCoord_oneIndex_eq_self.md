@@ -39,6 +39,7 @@ content_hash: 62d5349b8cb5
 **Depends on:**
 - [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`bicommutant`](06-bicommutant.md#frag-ffb2d607)
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`extendedCoord`](11-extendedCoord.md#frag-81fdb5e9)
 - [`oneIndex`, `adicBasis`](../Charts.lean/29-adicBasis-and-2-more.md#frag-863ba660) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`coord₀_coe`](../Charts.lean/30-coord0_coe-and-1-more.md#frag-05b724f7) · `src/Lib/PadicHodge/Kisin/Charts.lean`
@@ -77,7 +78,7 @@ S_B. -/
 lemma extendedCoord_oneIndex_eq_self {y : BPlus} (hy : y ∈ c.bicommutant) :
     c.extendedCoord c.oneIndex y = y := by
 ```
-<sub>`frag:e1403f17` · L317–325 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`bicommutant`](06-bicommutant.md#frag-ffb2d607), [`extendedCoord`](11-extendedCoord.md#frag-81fdb5e9), [`oneIndex`](../Charts.lean/29-adicBasis-and-2-more.md#frag-863ba660)</sub>
+<sub>`frag:e1403f17` · L317–325 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`bicommutant`](06-bicommutant.md#frag-ffb2d607), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`extendedCoord`](11-extendedCoord.md#frag-81fdb5e9), [`oneIndex`](../Charts.lean/29-adicBasis-and-2-more.md#frag-863ba660)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +107,7 @@ TODO(agent): one line saying what this block is.
           c.adicBasis.coord c.oneIndex) hy 1
     _ = y := by rw [h_ext_one, mul_one]
 ```
-<sub>`frag:0cedde05` · L327–335 · uses [`adicBasis`](../Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69), [`oneIndex`](../Charts.lean/29-adicBasis-and-2-more.md#frag-863ba660), [`coord₀_coe`](../Charts.lean/30-coord0_coe-and-1-more.md#frag-05b724f7), [`extendedCoord`](11-extendedCoord.md#frag-81fdb5e9), [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877), [`extendToBPlus_ainfToBPlus`](10-extendToBPlus_ainfToBPlus-and-2-more.md#frag-2e9c1210), [`extendToBPlus_mul`](10-extendToBPlus_ainfToBPlus-and-2-more.md#frag-2b232ba1), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1) +1 more</sub>
+<sub>`frag:0cedde05` · L327–335 · uses [`adicBasis`](../Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`oneIndex`](../Charts.lean/29-adicBasis-and-2-more.md#frag-863ba660), [`coord₀_coe`](../Charts.lean/30-coord0_coe-and-1-more.md#frag-05b724f7), [`extendedCoord`](11-extendedCoord.md#frag-81fdb5e9), [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877), [`extendToBPlus_ainfToBPlus`](10-extendToBPlus_ainfToBPlus-and-2-more.md#frag-2e9c1210), [`extendToBPlus_mul`](10-extendToBPlus_ainfToBPlus-and-2-more.md#frag-2b232ba1) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

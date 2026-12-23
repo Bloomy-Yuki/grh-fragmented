@@ -39,6 +39,8 @@ content_hash: 8b8b735b5ad7
 **Depends on:**
 - [`𝔸`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Survives`](13-Survives.md#frag-a31ae112)
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
 - [`stringReversal`, `stringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2) · `src/Lib/Weil/Periods/Grading.lean`
 - [`Space.formAdjoint`](../Grading.lean/25-Space.formAdjoint.md#frag-27a14e9d) · `src/Lib/Weil/Periods/Grading.lean`
@@ -92,7 +94,7 @@ lemma formAdjoint_mul_self_mulVec_apply_eq_of_survives {w : Matrix ι' ι (𝔸 
     ((V.formAdjoint V' (Y.stringMap Y') * Y.stringMap Y') *ᵥ v) k =
       ((V.formAdjoint V' w * w) *ᵥ v) k := by
 ```
-<sub>`frag:c18f5d53` · L567–583 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Survives`](13-Survives.md#frag-a31ae112), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`Space.formAdjoint`](../Grading.lean/25-Space.formAdjoint.md#frag-27a14e9d), [`stringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68)</sub>
+<sub>`frag:c18f5d53` · L567–583 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Survives`](13-Survives.md#frag-a31ae112), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`Space.formAdjoint`](../Grading.lean/25-Space.formAdjoint.md#frag-27a14e9d), [`stringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -165,7 +167,7 @@ TODO(agent): one line saying what this block is.
     formAdjoint, Y.J_inv_eq_gradedGram, map_gradedGram_mul_apply, mulVec_apply_eq_sum, mul_sum,
     mul_comm t (toAdele _), j_ne_zero, Matrix.mul_assoc, mul_sub] using h_phase
 ```
-<sub>`frag:9c05684a` · L585–637 · uses [`eq_zero_of_forall_stdAddChar_eq_one`](../../../Adelic/Adeles/StrongApproximation.lean/19-eq_zero_of_forall_stdAddChar_eq_one.md#frag-bbeca146), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`gradeOf_stringReversal`](../Grading.lean/26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-bed42484), [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`eichlerMap`](../../../Adelic/Witt/WittTheorem.lean/32-eichlerMap.md#frag-49db2034) +16 more</sub>
+<sub>`frag:9c05684a` · L585–637 · uses [`eq_zero_of_forall_stdAddChar_eq_one`](../../../Adelic/Adeles/StrongApproximation.lean/19-eq_zero_of_forall_stdAddChar_eq_one.md#frag-bbeca146), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`gradeOf_stringReversal`](../Grading.lean/26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-bed42484), [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

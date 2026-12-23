@@ -39,6 +39,9 @@ content_hash: cf280cff1fd7
 **Depends on:**
 - [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`localCocycles`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/05-localCocycles-and-1-more.md#frag-d9cf12f2) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
+- [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c)
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`localRelations`](07-localRelations.md#frag-38b65c5b)
 - [`placeOver`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
@@ -67,7 +70,7 @@ lemma length_localCocycles_le_finrank_mul (a : O) (w : placesDividing E ℓ) :
     length O (localCocycles T.ρ T.localRelations (placeOver w.1) (QuotSpan a)) ≤
       finrank O (T.Z w) * length O (QuotSpan a) := by
 ```
-<sub>`frag:36a77006` · L238–243 · uses [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`localCocycles`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/05-localCocycles-and-1-more.md#frag-d9cf12f2), [`localRelations`](07-localRelations.md#frag-38b65c5b), [`placeOver`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202)</sub>
+<sub>`frag:36a77006` · L238–243 · uses [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`localCocycles`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/05-localCocycles-and-1-more.md#frag-d9cf12f2), [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`localRelations`](07-localRelations.md#frag-38b65c5b), [`placeOver`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +97,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨-, -, h_obey, -⟩ := mem_selmerModule_iff.1 hz
   exact T.mem_obeying_localRelations_iff.1 h_obey w
 ```
-<sub>`frag:dc23df15` · L245–251 · uses [`length_mono`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/10-relLength_mono-and-3-more.md#frag-3353432f), [`length_obeying_relationsOn_le`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/11-length_obeying_relationsOn_le.md#frag-faee34b2), [`mem_selmerModule_iff`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/02-mem_selmerModule_iff.md#frag-76240ec2), [`mem_obeying_localRelations_iff`](08-mem_obeying_localRelations_iff.md#frag-47971662)</sub>
+<sub>`frag:dc23df15` · L245–251 · uses [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`length_mono`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/10-relLength_mono-and-3-more.md#frag-3353432f), [`length_obeying_relationsOn_le`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/11-length_obeying_relationsOn_le.md#frag-faee34b2), [`mem_selmerModule_iff`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/02-mem_selmerModule_iff.md#frag-76240ec2), [`mem_obeying_localRelations_iff`](08-mem_obeying_localRelations_iff.md#frag-47971662)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

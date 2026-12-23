@@ -38,6 +38,8 @@ content_hash: f51da53237ee
 
 **Depends on:**
 - [`normShift`, `MulKernel`, `divLattice`](07-multiplier-and-3-more.md#frag-cbb905ca)
+- [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0)
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`normShift_map_out`](11-normShift_map_out.md#frag-56ccc27b)
 - [`normShift_normShift_of_mem`](10-normShift_normShift_of_mem.md#frag-66eb297e)
 - [`map_divLattice_mem`](08-map_divLattice_mem-and-3-more.md#frag-0fb84531)
@@ -67,7 +69,7 @@ lemma normShift_sum_eq_char_smul (hf : ∀ l ∈ L, h.normShift (F a l) f = f)
     (hs : s = ∑ k : h.MulKernel a, ξ (-k) • h.normShift (F a k.out) f) :
     h.normShift (F a y) s = ξ y • s := by
 ```
-<sub>`frag:d48fddf0` · L247–255 · uses [`normShift`](07-multiplier-and-3-more.md#frag-cbb905ca), [`MulKernel`](07-multiplier-and-3-more.md#frag-6a4caa9c), [`divLattice`](07-multiplier-and-3-more.md#frag-29eba787)</sub>
+<sub>`frag:d48fddf0` · L247–255 · uses [`normShift`](07-multiplier-and-3-more.md#frag-cbb905ca), [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`MulKernel`](07-multiplier-and-3-more.md#frag-6a4caa9c), [`divLattice`](07-multiplier-and-3-more.md#frag-29eba787)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +107,7 @@ end New.ThetaTori
 
 end HermitianAction
 ```
-<sub>`frag:10055537` · L257–274 · uses [`divLattice`](07-multiplier-and-3-more.md#frag-29eba787), [`MulKernel`](07-multiplier-and-3-more.md#frag-6a4caa9c), [`normShift`](07-multiplier-and-3-more.md#frag-cbb905ca), [`normShift_map_out`](11-normShift_map_out.md#frag-56ccc27b), [`normShift_normShift_of_mem`](10-normShift_normShift_of_mem.md#frag-66eb297e), [`map_divLattice_mem`](08-map_divLattice_mem-and-3-more.md#frag-0fb84531)</sub>
+<sub>`frag:10055537` · L257–274 · uses [`divLattice`](07-multiplier-and-3-more.md#frag-29eba787), [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`MulKernel`](07-multiplier-and-3-more.md#frag-6a4caa9c), [`normShift`](07-multiplier-and-3-more.md#frag-cbb905ca), [`normShift_map_out`](11-normShift_map_out.md#frag-56ccc27b), [`normShift_normShift_of_mem`](10-normShift_normShift_of_mem.md#frag-66eb297e), [`map_divLattice_mem`](08-map_divLattice_mem-and-3-more.md#frag-0fb84531)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

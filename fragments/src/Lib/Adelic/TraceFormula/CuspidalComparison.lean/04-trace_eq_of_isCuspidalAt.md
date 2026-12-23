@@ -50,6 +50,7 @@ content_hash: e471fab5f023
 - [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`formRep`](../../AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`typeKernel`](../../AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`HasLargeGap`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`exists_auxiliary_place`](03-exists_auxiliary_place.md#frag-7f42dfde)
 - [`cutLevel`](../LevelCut.lean/02-cutLevel-and-1-more.md#frag-a7d63c3d) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
 - [`lineStabilizer`](../LineStabiliser.lean/09-lineStabilizer-and-2-more.md#frag-b65d8a78) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
@@ -61,8 +62,10 @@ content_hash: e471fab5f023
 - [`IsCuspidalAt.convIndicator_offPlace`](../OffPlace.lean/05-IsCuspidalAt.convIndicator_offPlace.md#frag-df2e7d40) · `src/Lib/Adelic/TraceFormula/OffPlace.lean`
 - [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HasSimpleZero`](../TestFunction.lean/17-HasSimpleZero.md#frag-dba7f221) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
+- [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`exists_atPlace_eq_of_convIndicator_ne_zero`](../OffPlace.lean/06-exists_atPlace_eq_of_convIndicator_ne_zero.md#frag-791dca52) · `src/Lib/Adelic/TraceFormula/OffPlace.lean`
 - [`lineHecke_pow_mem_spanOn`](../LineStabiliser.lean/44-lineHecke_pow_mem_spanOn.md#frag-cc6fa27f) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`IsCuspidalAt.convIndicator_mul`](../TestFunction.lean/16-IsCuspidalAt.convIndicator_mul.md#frag-c3dccbc0) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 
 **Used by:**
 - [`trace_mul_tupleIdem_eq`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/07-trace_mul_tupleIdem_eq.md#frag-d7f7af86) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
@@ -105,7 +108,7 @@ theorem trace_eq_of_isCuspidalAt (hE : Even (Core.numInfPlaces E)) (hn : 2 ≤ c
     trace ℂ (levelSpace (V.formRep (typeKernel l s)) K) T =
       trace ℂ (levelSpace (V'.formRep (typeKernel l s')) K) T' := by
 ```
-<sub>`frag:bf6c731a` · L64–90 · uses [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`toHCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`universalLevelAlgebra`](../LevelAlgebra.lean/08-universalLevelAlgebra.md#frag-d5989ffc), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) +6 more</sub>
+<sub>`frag:bf6c731a` · L64–90 · uses [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`toHCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`universalLevelAlgebra`](../LevelAlgebra.lean/08-universalLevelAlgebra.md#frag-d5989ffc), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -155,7 +158,7 @@ end New
 
 end
 ```
-<sub>`frag:46bca3af` · L92–121 · uses [`exists_auxiliary_place`](03-exists_auxiliary_place.md#frag-7f42dfde), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`cutLevel`](../LevelCut.lean/02-cutLevel-and-1-more.md#frag-a7d63c3d), [`lineStabilizer`](../LineStabiliser.lean/09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`formRep`](../../AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b), [`typeKernel`](../../AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) +10 more</sub>
+<sub>`frag:46bca3af` · L92–121 · uses [`exists_auxiliary_place`](03-exists_auxiliary_place.md#frag-7f42dfde), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`cutLevel`](../LevelCut.lean/02-cutLevel-and-1-more.md#frag-a7d63c3d), [`lineStabilizer`](../LineStabiliser.lean/09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`formRep`](../../AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b), [`typeKernel`](../../AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

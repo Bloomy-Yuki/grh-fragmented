@@ -38,12 +38,15 @@ content_hash: f8289aa4786b
 
 **Depends on:**
 - [`Isotypic`, `eigenformsAt`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`Space.forms`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Isotypic.heckeEigenvalues`](../Main/AllRanks.lean/18-Isotypic.heckeEigenvalues-and-2-more.md#frag-2ce308d8) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`Isotypic.mem_iff_eventually`](../Main/AllRanks.lean/21-mem_eigenformsAt_iff-and-2-more.md#frag-8a8981b7) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`eventually_isOffLevel`](15-eventually_isOffLevel.md#frag-36f1d53a)
 <!-- /frag:links -->
 
 <a id="frag-28401ec1"></a>
@@ -62,7 +65,7 @@ lemma _root_.New.Patching.Isotypic.eventually_le_eigenformsAt_of_fg (x : Isotypi
     (U : Submodule ℂ (V.forms κ)) (hU : U.FG) :
     U ≤ x.val → ∀ᶠ w : FinPlace E in cofinite, U ≤ eigenformsAt V κ w (x.heckeEigenvalues w) := by
 ```
-<sub>`frag:28401ec1` · L313–318 · uses [`Isotypic`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`Space.forms`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`eigenformsAt`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-b82aa66e), [`Isotypic.heckeEigenvalues`](../Main/AllRanks.lean/18-Isotypic.heckeEigenvalues-and-2-more.md#frag-2ce308d8)</sub>
+<sub>`frag:28401ec1` · L313–318 · uses [`Isotypic`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`Space.forms`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`eigenformsAt`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-b82aa66e), [`Isotypic.heckeEigenvalues`](../Main/AllRanks.lean/18-Isotypic.heckeEigenvalues-and-2-more.md#frag-2ce308d8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +96,7 @@ TODO(agent): one line saying what this block is.
     filter_upwards [ih₁ (le_sup_left.trans h_le), ih₂ (le_sup_right.trans h_le)] with w h₁ h₂
     exact sup_le h₁ h₂
 ```
-<sub>`frag:89194109` · L320–330 · uses [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`eigenformsAt`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-b82aa66e), [`Isotypic.heckeEigenvalues`](../Main/AllRanks.lean/18-Isotypic.heckeEigenvalues-and-2-more.md#frag-2ce308d8), [`Isotypic.mem_iff_eventually`](../Main/AllRanks.lean/21-mem_eigenformsAt_iff-and-2-more.md#frag-8a8981b7)</sub>
+<sub>`frag:89194109` · L320–330 · uses [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`eigenformsAt`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-b82aa66e), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`Isotypic.heckeEigenvalues`](../Main/AllRanks.lean/18-Isotypic.heckeEigenvalues-and-2-more.md#frag-2ce308d8), [`Isotypic.mem_iff_eventually`](../Main/AllRanks.lean/21-mem_eigenformsAt_iff-and-2-more.md#frag-8a8981b7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

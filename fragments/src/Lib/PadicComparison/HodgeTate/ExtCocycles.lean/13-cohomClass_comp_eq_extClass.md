@@ -38,6 +38,7 @@ content_hash: 9e4478b5cdac
 
 **Depends on:**
 - [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`Cocycle`](09-Cocycle.md#frag-b2d5131a)
 - [`cohomClass`](12-cohomClass.md#frag-0b3a12a8)
 - [`homClass`, `pullbackAlong`](../../../Cohomology/Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-a1bcd739) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`extension`](10-extension.md#frag-233ae1f8)
@@ -70,7 +71,7 @@ lemma cohomClass_comp_eq_extClass {S : ShortComplex (AbFunctor C)} (hS : ShortEx
       σ c ≫ S.X₂.map f = D.component f ≫ β d ≫ S.f d + F.map f ≫ σ d) :
     D.cohomClass.comp (TotalH.homClass β) = pullbackAlong α hS.extClass.toTotalH := by
 ```
-<sub>`frag:66da64d0` · L249–258 · uses [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`cohomClass`](12-cohomClass.md#frag-0b3a12a8), [`homClass`](../../../Cohomology/Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-a1bcd739), [`pullbackAlong`](../../../Cohomology/Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1)</sub>
+<sub>`frag:66da64d0` · L249–258 · uses [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`Cocycle`](09-Cocycle.md#frag-b2d5131a), [`cohomClass`](12-cohomClass.md#frag-0b3a12a8), [`homClass`](../../../Cohomology/Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-a1bcd739), [`pullbackAlong`](../../../Cohomology/Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +104,7 @@ TODO(agent): one line saying what this block is.
     D.shortExact_extension.extClass_naturality hS ⟨β, τ, α, h_left, h_right⟩
   simp [comp_of, h_nat]
 ```
-<sub>`frag:6901b5e6` · L260–272 · uses [`extension`](10-extension.md#frag-233ae1f8), [`naturality`](../../../Cohomology/Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-cb4a4814), [`shortExact_extension`](11-shortExact_extension.md#frag-19acfe12), [`TotalH.comp_of`](../../../Cohomology/Hodge/CupProduct.lean/12-TotalH.comp_of.md#frag-3a0fa2cc)</sub>
+<sub>`frag:6901b5e6` · L260–272 · uses [`extension`](10-extension.md#frag-233ae1f8), [`Cocycle`](09-Cocycle.md#frag-b2d5131a), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`naturality`](../../../Cohomology/Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-cb4a4814), [`shortExact_extension`](11-shortExact_extension.md#frag-19acfe12), [`TotalH.comp_of`](../../../Cohomology/Hodge/CupProduct.lean/12-TotalH.comp_of.md#frag-3a0fa2cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

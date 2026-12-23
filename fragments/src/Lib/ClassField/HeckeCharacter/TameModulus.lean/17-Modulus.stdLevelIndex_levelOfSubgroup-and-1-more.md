@@ -40,6 +40,8 @@ content_hash: 3b6a6e4e2e85
 **Depends on:**
 - [`stdLevelIndex`](../../../Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Modulus.levelOfSubgroup`](14-Modulus.levelOfSubgroup.md#frag-692a6cb3)
+- [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`principalLevel`](../../../Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`Modulus.reductionGL`](../../../Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64) · `src/Lib/Weil/DualPair/KernelLaws.lean`
@@ -60,6 +62,7 @@ content_hash: 3b6a6e4e2e85
 - [`exists_petersson_eq_diagonalPeriodForm`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/09-exists_petersson_eq_diagonalPeriodForm.md#frag-a37f9fd2) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`lastPathLevel_le_principalLevel`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/25-lastPathLevel_le_principalLevel.md#frag-15249308) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`levelOfSubgroup_bot_le_triangleBaseLevel`](../../../../New/Determinant/Chain/TriangleLifts.lean/18-triangleBaseLevel_le_stdLevel-and-2-more.md#frag-e6c5eafb) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`integral_carrierForm_mul_eq_card_mul_choiceFn`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/25-integral_carrierForm_mul_eq_card_mul_choiceFn.md#frag-696b318a) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`DividedSplitting.stdClassSum_inner_productForm_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/15-DividedSplitting.stdClassSum_inner_productForm_eq_zero.md#frag-2552c71f) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 <!-- /frag:links -->
 
@@ -79,7 +82,7 @@ equals the index of `H` in `GL_n(O_E/𝔪)`. -/
 lemma Modulus.stdLevelIndex_levelOfSubgroup : stdLevelIndex (𝔪.levelOfSubgroup H) = H.index := by
   simp [relIndex, subgroupOf, comap_map_eq, index_comap_of_surjective]
 ```
-<sub>`frag:7e7a9c6d` · L311–316 · uses [`stdLevelIndex`](../../../Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae), [`Modulus.levelOfSubgroup`](14-Modulus.levelOfSubgroup.md#frag-692a6cb3)</sub>
+<sub>`frag:7e7a9c6d` · L311–316 · uses [`stdLevelIndex`](../../../Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae), [`Modulus.levelOfSubgroup`](14-Modulus.levelOfSubgroup.md#frag-692a6cb3), [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +109,7 @@ lemma Modulus.mem_principalLevel_iff (h𝔪 : 𝔪.ideal = span {a}) (k : stdLev
   simpa [principalLevel, h𝔪, reductionGL, stdLevel.map_eq_one, ↓reduction_eq_zero_iff, map_span,
     mem_span_singleton, dvd_def, Subtype.ext_iff, Subgroup.copy] using .rfl
 ```
-<sub>`frag:b81869a4` · L319–325 · uses [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`principalLevel`](../../../Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`Modulus.reductionGL`](../../../Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64), [`stdLevel.map_eq_one`](../../../Adelic/Unitary/CongruenceLevels.lean/07-stdLevel.map_apply-and-1-more.md#frag-e79fe9f6), [`reduction_eq_zero_iff`](../../../Weil/DualPair/Defs.lean/21-generator_mem-and-5-more.md#frag-b8a543de)</sub>
+<sub>`frag:b81869a4` · L319–325 · uses [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`principalLevel`](../../../Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`Modulus.reductionGL`](../../../Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64), [`stdLevel.map_eq_one`](../../../Adelic/Unitary/CongruenceLevels.lean/07-stdLevel.map_apply-and-1-more.md#frag-e79fe9f6), [`reduction_eq_zero_iff`](../../../Weil/DualPair/Defs.lean/21-generator_mem-and-5-more.md#frag-b8a543de)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

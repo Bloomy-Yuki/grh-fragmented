@@ -37,6 +37,7 @@ content_hash: a7ec797c752d
 **Source:** [`src/Lib/PadicComparison/Crystalline/ComparisonMap.lean` L374–457](../../../../../../src/Lib/PadicComparison/Crystalline/ComparisonMap.lean#L374-L457) · **File overview:** [ComparisonMap.lean](README.md)
 
 **Depends on:**
+- [`CrysPeriodAlgebra`](02-instance-Module.Flat-Amax-Bmax-and-2-more.md#frag-8a8b660a)
 - [`CommAlg`, `CommAlg.homOfRingHom`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`Ainf`, `OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`wittFunctor`](../../Descent/TestCategory.lean/20-wittFunctor.md#frag-2174245b) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
@@ -71,7 +72,7 @@ private lemma exists_isCompletionBijective_witt_tensor (G : Type) [AddCommMonoid
     ∃ k : CommAlgCat.of Ainf T ⟶ wittFunctor.obj (CommAlgCat.of OFlat (OFlat[G] ⊗[Ainf[G]] T)),
       IsCompletionBijective p k.hom.toLinearMap := by
 ```
-<sub>`frag:c6bce314` · L374–384 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`wittFunctor`](../../Descent/TestCategory.lean/20-wittFunctor.md#frag-2174245b), [`IsCompletionBijective`](../../Completion.lean/16-IsCompletionBijective.md#frag-a7da9a26)</sub>
+<sub>`frag:c6bce314` · L374–384 · uses [`CrysPeriodAlgebra`](02-instance-Module.Flat-Amax-Bmax-and-2-more.md#frag-8a8b660a), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`wittFunctor`](../../Descent/TestCategory.lean/20-wittFunctor.md#frag-2174245b), [`IsCompletionBijective`](../../Completion.lean/16-IsCompletionBijective.md#frag-a7da9a26)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

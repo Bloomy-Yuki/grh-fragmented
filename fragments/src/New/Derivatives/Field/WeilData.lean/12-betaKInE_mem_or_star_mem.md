@@ -38,6 +38,7 @@ content_hash: 3d02f68136f5
 **Depends on:**
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`relDifferentGen`](../PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`betaKInE`](../PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-1d134102) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
@@ -64,7 +65,7 @@ TODO(agent): one line saying what this block is.
 lemma betaKInE_mem_or_star_mem {w : FinPlace (P.E s)} (h_mem : P.relDifferentGen s ∈ w.asIdeal) :
     P.betaKInE s ∈ w.asIdeal ∨ star (P.betaKInE s) ∈ w.asIdeal := by
 ```
-<sub>`frag:49ff4ca3` · L256–259 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`relDifferentGen`](../PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282), [`betaKInE`](../PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-1d134102)</sub>
+<sub>`frag:49ff4ca3` · L256–259 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`relDifferentGen`](../PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282), [`betaKInE`](../PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-1d134102)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +95,7 @@ TODO(agent): one line saying what this block is.
     exact relDifferentGen_dvd_q₁.trans (cast_dvd_cast h_q₁_dvd)
   exact w.isPrime.mem_or_mem (w.isPrime.mem_of_pow_mem _ (mem_of_dvd _ h_dvd h_mem))
 ```
-<sub>`frag:81d448b7` · L261–270 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`sixty_four_lt_d`](../../../Reduction/Data/FieldsAndPlaces.lean/10-sixty_four_lt_d.md#frag-6247f3f9), [`dvd_d_add_one_div_four_of_dvd_q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/09-dvd_d_add_one_div_four_of_dvd_q1.md#frag-06ae259e), [`relDifferentGen`](../PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282), [`betaKInE`](../PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-1d134102), [`star_betaKInE`](../PrimeDecomposition.lean/08-coe_sqrtNegDInE-and-7-more.md#frag-57f1da2d), [`betaKInE_mul_one_sub`](../PrimeDecomposition.lean/08-coe_sqrtNegDInE-and-7-more.md#frag-680bfeb4), [`relDifferentGen_dvd_q₁`](../PrimeDecomposition.lean/17-relDifferentGen_dvd_q1-and-5-more.md#frag-d7133f5c)</sub>
+<sub>`frag:81d448b7` · L261–270 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`sixty_four_lt_d`](../../../Reduction/Data/FieldsAndPlaces.lean/10-sixty_four_lt_d.md#frag-6247f3f9), [`dvd_d_add_one_div_four_of_dvd_q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/09-dvd_d_add_one_div_four_of_dvd_q1.md#frag-06ae259e), [`relDifferentGen`](../PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282), [`betaKInE`](../PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-1d134102), [`star_betaKInE`](../PrimeDecomposition.lean/08-coe_sqrtNegDInE-and-7-more.md#frag-57f1da2d), [`betaKInE_mul_one_sub`](../PrimeDecomposition.lean/08-coe_sqrtNegDInE-and-7-more.md#frag-680bfeb4) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

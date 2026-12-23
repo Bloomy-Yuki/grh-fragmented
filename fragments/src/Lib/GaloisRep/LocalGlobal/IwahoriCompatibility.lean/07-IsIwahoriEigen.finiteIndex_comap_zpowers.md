@@ -40,9 +40,11 @@ content_hash: 06720bf9c9ba
 - [`IsIwahoriEigen`](../../../LocalGL/Iwahori/ParahoricStructure.lean/13-IsIwahoriEigen.md#frag-34fe0f44) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`Patching.localFormRep`](../LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`torusChar`, `normAbsChar`](../../../LocalGL/Iwahori/ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
-- [`EmbeddedNumberField`](../../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`LocField`, `FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`EmbeddedNumberField`](../../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`FinPlace.q_sub_one_pos`](../../../Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-cf0eeaf9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`index_pow_local_le`](../../../ClassField/Global/ExistenceTheorem.lean/06-index_pow_local_le.md#frag-87f152f5) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 - [`IsIwahoriEigen.char_pow_q_sub_one_eq_one`](03-IsIwahoriEigen.char_pow_q_sub_one_eq_one.md#frag-99e8cb15)
@@ -69,7 +71,7 @@ lemma IsIwahoriEigen.finiteIndex_comap_zpowers
     ((zpowers (normAbsChar.prod (MonoidHom.pi ξ) x)).comap
       (normAbsChar.prod (MonoidHom.pi ξ))).FiniteIndex := by
 ```
-<sub>`frag:54e31d28` · L236–243 · uses [`IsIwahoriEigen`](../../../LocalGL/Iwahori/ParahoricStructure.lean/13-IsIwahoriEigen.md#frag-34fe0f44), [`Patching.localFormRep`](../LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`torusChar`](../../../LocalGL/Iwahori/ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b), [`EmbeddedNumberField`](../../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`normAbsChar`](../../../LocalGL/Iwahori/ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-ef33c99f)</sub>
+<sub>`frag:54e31d28` · L236–243 · uses [`IsIwahoriEigen`](../../../LocalGL/Iwahori/ParahoricStructure.lean/13-IsIwahoriEigen.md#frag-34fe0f44), [`Patching.localFormRep`](../LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`torusChar`](../../../LocalGL/Iwahori/ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`EmbeddedNumberField`](../../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +103,7 @@ TODO(agent): one line saying what this block is.
   simpa [mul_zpow, zpow_mul, ← zpow_natCast, inv_eq_iff_mul_eq_one] using
     hf_iwahori.char_pow_q_sub_one_eq_one _ hunit
 ```
-<sub>`frag:76288fbf` · L245–256 · uses [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace.q_sub_one_pos`](../../../Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-cf0eeaf9), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`index_pow_local_le`](../../../ClassField/Global/ExistenceTheorem.lean/06-index_pow_local_le.md#frag-87f152f5), [`IsIwahoriEigen.char_pow_q_sub_one_eq_one`](03-IsIwahoriEigen.char_pow_q_sub_one_eq_one.md#frag-99e8cb15)</sub>
+<sub>`frag:76288fbf` · L245–256 · uses [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.q_sub_one_pos`](../../../Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-cf0eeaf9), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`index_pow_local_le`](../../../ClassField/Global/ExistenceTheorem.lean/06-index_pow_local_le.md#frag-87f152f5), [`IsIwahoriEigen.char_pow_q_sub_one_eq_one`](03-IsIwahoriEigen.char_pow_q_sub_one_eq_one.md#frag-99e8cb15)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

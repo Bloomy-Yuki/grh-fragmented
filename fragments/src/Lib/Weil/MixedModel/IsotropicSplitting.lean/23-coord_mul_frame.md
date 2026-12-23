@@ -37,10 +37,14 @@ content_hash: 11f76d63d59b
 
 **Depends on:**
 - [`kCoord`, `lCoord`, `iCoord`](21-kCoord-and-2-more.md#frag-e257ff78)
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`kAdelic`, `lAdelic`, `iAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679)
 - [`kCoord_mul_kAdelic`, `kCoord_mul_lAdelic`, `kCoord_mul_iAdelic`, `lCoord_mul_kAdelic`, `lCoord_mul_lAdelic` …](22-kCoord_mul_kAdelic-and-8-more.md#frag-7b2df03d)
 
 **Used by:**
+- [`eq_one_of_levi_mem_radical`](../../../SiegelWeil/Tower/ConstantTerm.lean/21-eq_one_of_levi_mem_radical.md#frag-1c89a2c3) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`iCoord_levi_iAdelic`](../../../SiegelWeil/Tower/LineTerms.lean/03-iCoord_levi_iAdelic.md#frag-3df528df) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`sum_frame_mul_coord_eq_one`](29-sum_frame_mul_coord_eq_one.md#frag-71890904)
 - [`ActsOnFrame.isUnit`](32-ActsOnFrame.isUnit.md#frag-fb4edca5)
 - [`exists_real_block_of_actsOnFrame`](../TargetZeroTerm.lean/12-exists_real_block_of_actsOnFrame.md#frag-be4028db) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
@@ -68,7 +72,7 @@ lemma coord_mul_frame :
     ⟨D.lCoord_mul_kAdelic, D.lCoord_mul_lAdelic, D.lCoord_mul_iAdelic⟩,
     D.iCoord_mul_kAdelic, D.iCoord_mul_lAdelic, D.iCoord_mul_iAdelic⟩
 ```
-<sub>`frag:07cf9efc` · L501–510 · uses [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0), [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2), [`kCoord_mul_kAdelic`](22-kCoord_mul_kAdelic-and-8-more.md#frag-7b2df03d), [`kCoord_mul_lAdelic`](22-kCoord_mul_kAdelic-and-8-more.md#frag-00a80c22) +7 more</sub>
+<sub>`frag:07cf9efc` · L501–510 · uses [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0), [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

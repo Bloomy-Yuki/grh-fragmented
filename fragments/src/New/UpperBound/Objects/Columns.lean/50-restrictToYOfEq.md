@@ -36,6 +36,8 @@ content_hash: 24407082ee56
 **Source:** [`src/New/UpperBound/Objects/Columns.lean` L1062–1066](../../../../../../src/New/UpperBound/Objects/Columns.lean#L1062-L1066) · **File overview:** [Columns.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FormX`](41-SourceForm-and-2-more.md#frag-03c14f06)
 - [`AlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -64,7 +66,7 @@ noncomputable def restrictToYOfEq {l : ℕ} (hl : D.m = l) :
   subst hl
   exact D.restrictToY
 ```
-<sub>`frag:a0801c35` · L1062–1066 · uses [`FormX`](41-SourceForm-and-2-more.md#frag-03c14f06), [`AlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`columnsY`](../Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d), [`lastEntry`](../Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d), [`restrictToY`](42-restrictToY.md#frag-7b0d9475)</sub>
+<sub>`frag:a0801c35` · L1062–1066 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FormX`](41-SourceForm-and-2-more.md#frag-03c14f06), [`AlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`columnsY`](../Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d), [`lastEntry`](../Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

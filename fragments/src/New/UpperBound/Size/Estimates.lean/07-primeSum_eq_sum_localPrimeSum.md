@@ -41,6 +41,7 @@ content_hash: 42c80423cbe1
 - [`primeSum`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-0ff7f584) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`localPrimeSum`](../ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-1746dfae) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`posPart_div_sub_weight_eq_zero`](04-posPart_div_sub_weight_eq_zero.md#frag-c60be8e2)
 - [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`localPrimeSum_eq_tsum`](03-localPrimeSum_eq_tsum.md#frag-1f86977d)
@@ -121,7 +122,7 @@ TODO(agent): one line saying what this block is.
     _ = ∑ p ∈ range U with p.Prime, 2 * D.localPrimeSum p y σ * Real.log p :=
       sum_congr rfl fun p hp ↦ (h_prime p (mem_filter.1 hp).2).symm
 ```
-<sub>`frag:fff43b65` · L119–149 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`posPart_div_sub_weight_eq_zero`](04-posPart_div_sub_weight_eq_zero.md#frag-c60be8e2), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c), [`localPrimeSum`](../ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-1746dfae), [`localPrimeSum_eq_tsum`](03-localPrimeSum_eq_tsum.md#frag-1f86977d) +2 more</sub>
+<sub>`frag:fff43b65` · L119–149 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`posPart_div_sub_weight_eq_zero`](04-posPart_div_sub_weight_eq_zero.md#frag-c60be8e2), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c), [`localPrimeSum`](../ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-1746dfae) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

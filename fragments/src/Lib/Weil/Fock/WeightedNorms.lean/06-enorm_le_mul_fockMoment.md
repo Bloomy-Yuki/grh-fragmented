@@ -96,7 +96,7 @@ TODO(agent): one line saying what this block is.
       rw [fockMoment_eq, ← lintegral_const_mul' _ _ ENNReal.ofReal_ne_top]
       simp (disch := bound) [ENNReal.ofReal_mul', mul_comm, mul_left_comm]
 ```
-<sub>`frag:e0aa68ca` · L132–141 · uses [`realHeisenbergOp`](../Basic.lean/22-fockSpace-and-4-more.md#frag-3aeb96c5), [`vacVector`](../Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e), [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342), [`map_eq_integral`](../../Construction/HeisenbergModel.lean/33-Rep.map_integrated-and-4-more.md#frag-aedcd91c), [`fockMoment`](02-fockMoment.md#frag-6dab8915), [`fockMoment_eq`](03-integrable_fockVector-and-4-more.md#frag-e2be7ea8)</sub>
+<sub>`frag:e0aa68ca` · L132–141 · uses [`realHeisenbergOp`](../Basic.lean/22-fockSpace-and-4-more.md#frag-3aeb96c5), [`vacVector`](../Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e), [`fockSpace`](../Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342), [`map_eq_integral`](../../Construction/HeisenbergModel.lean/33-Rep.map_integrated-and-4-more.md#frag-aedcd91c), [`fockMoment`](02-fockMoment.md#frag-6dab8915), [`fockMoment_eq`](03-integrable_fockVector-and-4-more.md#frag-e2be7ea8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

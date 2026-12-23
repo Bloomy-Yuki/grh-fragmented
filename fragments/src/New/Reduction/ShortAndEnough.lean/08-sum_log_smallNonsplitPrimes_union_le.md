@@ -40,6 +40,8 @@ $$\sum_l\log l\leq b .$$
 
 **Depends on:**
 - [`smallNonsplitPrimes`](../../UpperBound/Size/Estimates.lean/02-smallNonsplitPrimes.md#frag-4d37fcfa) · `src/New/UpperBound/Size/Estimates.lean`
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`b`, `x₁`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`le_of_hasLogBound`](../Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd) · `src/New/Reduction/Data/Magnitudes.lean`
 
@@ -61,7 +63,7 @@ weight `b = D.b`, which is `exp D.logB`. It bounds the loss from rounding the ex
 to integers. -/
 lemma sum_log_smallNonsplitPrimes_union_le : ∑ l ∈ D.smallNonsplitPrimes ∪ {D.N}, log l ≤ D.b := by
 ```
-<sub>`frag:5df84b89` · L121–124 · uses [`smallNonsplitPrimes`](../../UpperBound/Size/Estimates.lean/02-smallNonsplitPrimes.md#frag-4d37fcfa), [`b`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049)</sub>
+<sub>`frag:5df84b89` · L121–124 · uses [`smallNonsplitPrimes`](../../UpperBound/Size/Estimates.lean/02-smallNonsplitPrimes.md#frag-4d37fcfa), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`b`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +91,7 @@ Proof by a crude count.
     _ ≤ ⌈D.x₁⌉₊ * D.x₁ + log D.N := by grw [sum_le_card_nsmul _ _ _ h_term, nsmul_eq_mul, h_card]
     _ ≤ D.b := D.le_of_hasLogBound
 ```
-<sub>`frag:5e156050` · L126–136 · uses [`smallNonsplitPrimes`](../../UpperBound/Size/Estimates.lean/02-smallNonsplitPrimes.md#frag-4d37fcfa), [`x₁`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`b`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`le_of_hasLogBound`](../Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd)</sub>
+<sub>`frag:5e156050` · L126–136 · uses [`smallNonsplitPrimes`](../../UpperBound/Size/Estimates.lean/02-smallNonsplitPrimes.md#frag-4d37fcfa), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`x₁`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`b`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`le_of_hasLogBound`](../Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

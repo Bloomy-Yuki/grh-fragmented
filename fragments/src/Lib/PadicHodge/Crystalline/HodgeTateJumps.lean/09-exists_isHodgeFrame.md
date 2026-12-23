@@ -55,6 +55,7 @@ content_hash: 348c69e9078e
 - [`_root_.Matrix.det_eq_mul_det_updateCol_of_mulVec_eq_smul_of_apply_eq_one`](07-_root_.Matrix.det_eq_mul_det_updateCol_of_mulVec_eq_smul_of_.md#frag-7cd89c7f)
 - [`hodgeMatrix_mul_map_updateCol`](08-hodgeMatrix_mul_map_updateCol.md#frag-975a16f6)
 - [`prime_tPeriod`](../../TateSen.lean/10-prime_tPeriod.md#frag-3013d8ae) · `src/Lib/PadicHodge/TateSen.lean`
+- [`IsHodgeTateFrame.mulVec_twist`](03-IsHodgeTateFrame.mulVec_twist.md#frag-007105d9)
 
 **Used by:**
 - [`IsPotentiallyCrystalline.exists_hodge_basis`](../../BlochKato.lean/06-IsPotentiallyCrystalline.exists_hodge_basis.md#frag-f4ed18ce) · `src/Lib/PadicHodge/BlochKato.lean`
@@ -178,7 +179,7 @@ TODO(agent): one line saying what this block is.
 
 end HodgeFrame
 ```
-<sub>`frag:5bcd8a08` · L232–302 · uses [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`intQpBar`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`hodgeMatrix`](02-hodgeMatrix-and-1-more.md#frag-7b630657), [`exists_eq_hodgeMatrix`](06-exists_eq_hodgeMatrix.md#frag-be3f6d9a), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`thetaBdR`](../../PeriodRings/CrystallineRings.lean/40-thetaEquiv-and-1-more.md#frag-67f976d9), [`BdRPlus.isUnit_iff`](../../PeriodRings/CrystallineRings.lean/44-BdRPlus.isUnit_iff.md#frag-7cdb8a59), [`nhds_one_le_map_nearOne`](../Basic.lean/22-nhds_one_le_map_nearOne.md#frag-dd4636ca) +8 more</sub>
+<sub>`frag:5bcd8a08` · L232–302 · uses [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`intQpBar`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`hodgeMatrix`](02-hodgeMatrix-and-1-more.md#frag-7b630657), [`exists_eq_hodgeMatrix`](06-exists_eq_hodgeMatrix.md#frag-be3f6d9a), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`thetaBdR`](../../PeriodRings/CrystallineRings.lean/40-thetaEquiv-and-1-more.md#frag-67f976d9), [`BdRPlus.isUnit_iff`](../../PeriodRings/CrystallineRings.lean/44-BdRPlus.isUnit_iff.md#frag-7cdb8a59), [`nhds_one_le_map_nearOne`](../Basic.lean/22-nhds_one_le_map_nearOne.md#frag-dd4636ca) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

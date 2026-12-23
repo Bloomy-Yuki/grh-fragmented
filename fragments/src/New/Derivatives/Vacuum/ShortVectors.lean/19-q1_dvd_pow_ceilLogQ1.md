@@ -37,6 +37,7 @@ content_hash: d4c97b466925
 
 **Depends on:**
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ceilLogQ₁`](14-ceilLogQ1-and-2-more.md#frag-b65b8a43)
 - [`dvd_d_add_one_div_four_of_dvd_q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/09-dvd_d_add_one_div_four_of_dvd_q1.md#frag-06ae259e) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
@@ -57,7 +58,7 @@ TODO(agent): one line saying what this block is.
 `j = ceilLogQ₁` is the least integer with `2 ^ j ≥ q₁`. -/
 lemma q₁_dvd_pow_ceilLogQ₁ : P.q₁ s ∣ ((P.d + 1) / 4) ^ P.ceilLogQ₁ s := by
 ```
-<sub>`frag:4e4134ae` · L390–392 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`ceilLogQ₁`](14-ceilLogQ1-and-2-more.md#frag-b65b8a43)</sub>
+<sub>`frag:4e4134ae` · L390–392 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ceilLogQ₁`](14-ceilLogQ1-and-2-more.md#frag-b65b8a43)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +88,7 @@ TODO(agent): one line saying what this block is.
   exact pow_dvd_pow_of_dvd_of_le
     (P.dvd_d_add_one_div_four_of_dvd_q₁ hp ((dvd_pow_self p hk_pos.ne').trans h_dvd)) hk_le
 ```
-<sub>`frag:f4f61fd0` · L394–403 · uses [`ceilLogQ₁`](14-ceilLogQ1-and-2-more.md#frag-b65b8a43), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`dvd_d_add_one_div_four_of_dvd_q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/09-dvd_d_add_one_div_four_of_dvd_q1.md#frag-06ae259e)</sub>
+<sub>`frag:f4f61fd0` · L394–403 · uses [`ceilLogQ₁`](14-ceilLogQ1-and-2-more.md#frag-b65b8a43), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`dvd_d_add_one_div_four_of_dvd_q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/09-dvd_d_add_one_div_four_of_dvd_q1.md#frag-06ae259e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

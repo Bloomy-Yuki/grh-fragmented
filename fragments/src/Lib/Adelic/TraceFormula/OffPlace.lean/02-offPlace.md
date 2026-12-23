@@ -37,8 +37,10 @@ content_hash: d04a3d59606e
 
 **Depends on:**
 - [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.commute_supportedOn_trivialOn`](../../Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-7c5db795) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`ofSplitPlace_mem_supportedOn`](../../Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-22391ddb) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
@@ -74,7 +76,7 @@ noncomputable def offPlace (hv : v.IsSplit) : Gf E n →* Gf E n :=
       Gf.commute_supportedOn_trivialOn (ofSplitPlace_mem_supportedOn hv _) (by simp)
     simp only [map_mul, mul_inv_rev, mul_assoc, h_comm.inv_left.eq]
 ```
-<sub>`frag:cf0b7606` · L45–51 · uses [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`Gf.commute_supportedOn_trivialOn`](../../Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-7c5db795), [`ofSplitPlace_mem_supportedOn`](../../Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-22391ddb)</sub>
+<sub>`frag:cf0b7606` · L45–51 · uses [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`Gf.commute_supportedOn_trivialOn`](../../Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-7c5db795), [`ofSplitPlace_mem_supportedOn`](../../Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-22391ddb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

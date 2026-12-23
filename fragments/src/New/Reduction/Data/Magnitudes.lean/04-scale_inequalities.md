@@ -39,6 +39,8 @@ $$10^{12}C\le\log\log b,\ (\log b)^{100}\le x,\ x^{10^6}\le x_1,\ x_1^{10^6}\le 
 
 **Depends on:**
 - [`New.Parameters.constantBound`](../AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md#frag-e0ec810e) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
 - [`hasLogBound_deltaE`](../../../Derivatives/Field/ChosenPlaces.lean/21-hasLogBound_deltaE.md#frag-ae085237) · `src/New/Derivatives/Field/ChosenPlaces.lean`
@@ -46,7 +48,7 @@ $$10^{12}C\le\log\log b,\ (\log b)^{100}\le x,\ x^{10^6}\le x_1,\ x_1^{10^6}\le 
 - [`instance {u : Bool} : D.HasLogBound u (P.bigOmega D.towerEx…`](../LevelAndTwists.lean/12-instance-u-Bool-D.HasLogBound-u-P.bigOmega-D.towerEx.md#frag-8eb5608a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`instance {u : Bool} : D.HasLogBound u (Real.log D.N) (D.log…`](../LevelAndTwists.lean/15-instance-u-Bool-D.HasLogBound-u-Real.log-D.N-D.log-and-2-more.md#frag-a253327d) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`instance : HasLogBound D u D.logB (Real.log D.logB)`, `instance : HasLogBound D u D.logX₁ (Real.log D.logX₁)`, `instance : D.HasLogUpper D.towerExp (Real.log D.logX₁)`](17-instance-D.HasLogLower-F-l-D.HasLogUpper-F-1-l-and-9-more.md#frag-214a66ad)
-- [`lt_of_hasLogBound`](21-hasLogUpper_of_le-and-5-more.md#frag-2719c0f7)
+- [`lt_of_hasLogBound`, `le_of_hasLogBound`, `nat_lt_of_hasLogBound`, `nat_le_of_hasLogBound`](21-hasLogUpper_of_le-and-5-more.md#frag-2719c0f7)
 - [`instance : HasLogBound D u D.m (D.logX / 2 + (if u then 2 e…`, `instance : HasLogBound D u D.r (5 * D.logX + (if u then 3 e…`, `instance : D.HasLogUpper P.constantBound (Real.log D.logB)`](22-instance-HasLogBound-D-u-if-u-then-4-else-0-and-3-more.md#frag-28cb497f)
 - [`instance : HasLogBound D u D.k (5 * D.logX + (if u then 3 e…`, `instance : HasLogBound D u D.t (5 * D.logX + (if u then 8 e…`](24-instance-HasLogBound-D-u-D.k-5-D.logX-if-u-then-3-and-2-more.md#frag-de43d8ec)
 - [`instance : HasLogBound D u (towerDeg D.towerExp) (11 * D.lo…`](25-instance-HasLogBound-D-u-towerDeg-D.towerExp-11-D.lo.md#frag-db0359b2)
@@ -78,7 +80,7 @@ lemma scale_inequalities :
   ⟨D.constantBound_le, D.mul_log_logB_le_logX, D.logX_le_logX₁, D.logX₁_le_logB,
     D.log_logX₁_le_log_logB⟩
 ```
-<sub>`frag:04d5c15c` · L80–90 · uses [`New.Parameters.constantBound`](../AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md#frag-e0ec810e)</sub>
+<sub>`frag:04d5c15c` · L80–90 · uses [`New.Parameters.constantBound`](../AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md#frag-e0ec810e), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

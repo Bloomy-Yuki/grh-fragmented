@@ -37,6 +37,7 @@ content_hash: aa85042ea0a5
 
 **Depends on:**
 - [`Pairing`](06-Pairing.md#frag-dfce91c8)
+- [`GalLattice`](02-GalLattice.md#frag-383770f6)
 - [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`zmodPowToUnits`](../../../PadicHodge/BlochKato.lean/13-zmodPowToUnits.md#frag-be6d2435) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`B2`](../../GaloisCohomology/ContinuousCocycles.lean/06-B2.md#frag-6292d48d) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
@@ -73,7 +74,7 @@ def Pairing.modPairing : Y.Carrier →ₗ[ℤ_[p]] L.Carrier →ₗ[ℤ_[p]] Quo
     (Qₗ := QuotSpan (p ^ P.exponent : ℤ_[p]))
       (mkQ (Ideal.span {(p : ℤ_[p]) ^ P.exponent}) ∘ₗ P.toZp)
 ```
-<sub>`frag:9eee32c1` · L179–187 · uses [`Pairing`](06-Pairing.md#frag-dfce91c8), [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202)</sub>
+<sub>`frag:9eee32c1` · L179–187 · uses [`Pairing`](06-Pairing.md#frag-dfce91c8), [`GalLattice`](02-GalLattice.md#frag-383770f6), [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +99,7 @@ def Pairing.IsCupCoboundary [TopologicalSpace Γ] (a : Γ → Y.Carrier) (c : Γ
   (fun q : Γ × Γ ↦ zmodPowToUnits P.exponent (P.modPairing (a q.fst) (L.ρ q.fst (c q.snd)))) ∈
     B2 (unitsRep.comp toGp)
 ```
-<sub>`frag:50fb2e7a` · L190–194 · uses [`zmodPowToUnits`](../../../PadicHodge/BlochKato.lean/13-zmodPowToUnits.md#frag-be6d2435), [`Pairing.modPairing`](#frag-9eee32c1), [`B2`](../../GaloisCohomology/ContinuousCocycles.lean/06-B2.md#frag-6292d48d), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba)</sub>
+<sub>`frag:50fb2e7a` · L190–194 · uses [`GalLattice`](02-GalLattice.md#frag-383770f6), [`zmodPowToUnits`](../../../PadicHodge/BlochKato.lean/13-zmodPowToUnits.md#frag-be6d2435), [`Pairing`](06-Pairing.md#frag-dfce91c8), [`Pairing.modPairing`](#frag-9eee32c1), [`B2`](../../GaloisCohomology/ContinuousCocycles.lean/06-B2.md#frag-6292d48d), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

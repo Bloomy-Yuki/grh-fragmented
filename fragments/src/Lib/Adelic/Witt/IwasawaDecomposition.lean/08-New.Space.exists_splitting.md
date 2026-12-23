@@ -57,6 +57,7 @@ content_hash: 1aa58d20c8d6
 - [`Lagrangian.exists_completeSplitting`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/08-Lagrangian.exists_completeSplitting.md#frag-f3ea1357) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`exists_isometry_orthogonal`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/16-exists_isometry_orthogonal.md#frag-68a7bba2) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`New.SiegelWeil.siegel_weil`](../../../SiegelWeil/Formula/WeilRange.lean/16-New.SiegelWeil.siegel_weil.md#frag-b9f90c00) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`exists_splitting_k_eq_inclMatrix`](../../../Weil/Periods/ConstantTerm.lean/14-exists_splitting_k_eq_inclMatrix.md#frag-d12e77eb) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`integral_thetaSmall_lineRadical_eq_mul_thetaSmall`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/14-integral_thetaSmall_lineRadical_eq_mul_thetaSmall.md#frag-2a86b3cb) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 <!-- /frag:links -->
 

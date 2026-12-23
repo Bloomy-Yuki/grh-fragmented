@@ -39,9 +39,10 @@ content_hash: 328eef67704a
 **Source:** [`src/New/Derivatives/Field/PrimeDecomposition.lean` L248–266](../../../../../../src/New/Derivatives/Field/PrimeDecomposition.lean#L248-L266) · **File overview:** [PrimeDecomposition.lean](README.md)
 
 **Depends on:**
+- [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
-- [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`differentIdeal_eq_span_and_adjoin_eq_top`](13-differentIdeal_eq_span_and_adjoin_eq_top.md#frag-ccdcadc3)
 - [`betaKInE`](07-betaKInE-and-1-more.md#frag-1d134102)
 - [`zetaInt`](05-zetaInt.md#frag-fa46a62f)
@@ -72,7 +73,7 @@ lemma differentIdeal_eq_span_derivative_cyclotomic (hz : IsPrimitiveRoot z (P.q�
       span {(cyclotomic (P.q₁ s) (𝓞 (P.E s))).derivative.eval z} :=
   (differentIdeal_eq_span_and_adjoin_eq_top hz).1
 ```
-<sub>`frag:278af56f` · L248–253 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`differentIdeal_eq_span_and_adjoin_eq_top`](13-differentIdeal_eq_span_and_adjoin_eq_top.md#frag-ccdcadc3)</sub>
+<sub>`frag:278af56f` · L248–253 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`differentIdeal_eq_span_and_adjoin_eq_top`](13-differentIdeal_eq_span_and_adjoin_eq_top.md#frag-ccdcadc3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +95,7 @@ TODO(agent): one line saying what this block is.
 lemma adjoin_eq_top_of_isPrimitiveRoot (hz : IsPrimitiveRoot z (P.q₁ s)) : (𝓞 P.K)[z] = ⊤ :=
   (differentIdeal_eq_span_and_adjoin_eq_top hz).2
 ```
-<sub>`frag:c05b184f` · L256–257 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`differentIdeal_eq_span_and_adjoin_eq_top`](13-differentIdeal_eq_span_and_adjoin_eq_top.md#frag-ccdcadc3)</sub>
+<sub>`frag:c05b184f` · L256–257 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`differentIdeal_eq_span_and_adjoin_eq_top`](13-differentIdeal_eq_span_and_adjoin_eq_top.md#frag-ccdcadc3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +122,7 @@ lemma adjoin_betaKInE_zetaInt_eq_top : adjoin ℤ {P.betaKInE s, P.zetaInt s} = 
   simpa [adjoin_eq_top_of_isPrimitiveRoot isPrimitiveRoot_zetaInt, Set.pair_comm] using
     (adjoin_eq_adjoin_union ℤ {betaK P.d} {P.zetaInt s} h_quad).symm
 ```
-<sub>`frag:1a72b140` · L260–266 · uses [`betaKInE`](07-betaKInE-and-1-more.md#frag-1d134102), [`zetaInt`](05-zetaInt.md#frag-fa46a62f), [`betaK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/16-betaK.md#frag-97775e3a), [`different_eq_span_and_adjoin_betaK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/20-different_eq_span_and_adjoin_betaK.md#frag-beed974b), [`adjoin_eq_top_of_isPrimitiveRoot`](#frag-c05b184f), [`isPrimitiveRoot_zetaInt`](06-coe_zetaInt-and-1-more.md#frag-aef9ba3b)</sub>
+<sub>`frag:1a72b140` · L260–266 · uses [`betaKInE`](07-betaKInE-and-1-more.md#frag-1d134102), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`zetaInt`](05-zetaInt.md#frag-fa46a62f), [`betaK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/16-betaK.md#frag-97775e3a), [`different_eq_span_and_adjoin_betaK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/20-different_eq_span_and_adjoin_betaK.md#frag-beed974b), [`adjoin_eq_top_of_isPrimitiveRoot`](#frag-c05b184f), [`isPrimitiveRoot_zetaInt`](06-coe_zetaInt-and-1-more.md#frag-aef9ba3b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

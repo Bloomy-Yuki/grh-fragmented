@@ -37,6 +37,8 @@ content_hash: a96040bd8233
 
 **Depends on:**
 - [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`ascConv`](48-descConv-and-3-more.md#frag-8cb413c4)
 - [`Place.heisenbergMeasure`](37-Place.heisenbergMeasure.md#frag-20d476f0)
 - [`_root_.New.Shape.Form.unipotentBelow`](../FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-2e9110de) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -76,7 +78,7 @@ lemma ae_ascConv_mem_unipotentBelow :
     exact ae_mem_mconv (ih.mono (by grind)) (ae_mem_floorUnipotent.mono fun _ hx ↦ hx.2)
       (isClosed_of_entries_eq_one mem_unipotentBelow).measurableSet
 ```
-<sub>`frag:2fc48f04` · L1131–1138 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`ascConv`](48-descConv-and-3-more.md#frag-8cb413c4), [`Place.heisenbergMeasure`](37-Place.heisenbergMeasure.md#frag-20d476f0), [`_root_.New.Shape.Form.unipotentBelow`](../FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-2e9110de), [`ae_mem_mconv`](50-ae_mem_mconv.md#frag-9d53a671), [`ae_mem_floorUnipotent`](45-ae_mem_floorUnipotent.md#frag-a04fbe5b), [`isClosed_of_entries_eq_one`](../../../General/Groups/CongruenceSubgroups.lean/30-isClosed_of_entries_eq_one.md#frag-6c501c31), [`mem_unipotentBelow`](../FloorGroups.lean/15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-dc162d11)</sub>
+<sub>`frag:2fc48f04` · L1131–1138 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ascConv`](48-descConv-and-3-more.md#frag-8cb413c4), [`Place.heisenbergMeasure`](37-Place.heisenbergMeasure.md#frag-20d476f0), [`_root_.New.Shape.Form.unipotentBelow`](../FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-2e9110de), [`ae_mem_mconv`](50-ae_mem_mconv.md#frag-9d53a671), [`ae_mem_floorUnipotent`](45-ae_mem_floorUnipotent.md#frag-a04fbe5b) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

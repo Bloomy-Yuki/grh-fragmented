@@ -38,6 +38,8 @@ content_hash: 54c14f0da4f8
 
 **Depends on:**
 - [`Avoids`](18-Avoids.md#frag-cea3398c)
+- [`RelationSetting`](03-RelationSetting.md#frag-4b97ca99)
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`Ω`, `DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -97,7 +99,7 @@ theorem exists_splitPlaces_forall_exists_mem_relations {p : ℕ} [NeZero p] (hp 
         (∀ z ∈ D.cocycles (Set.range s.v), ∑ i : ι, ν i (z (γ i)) = 0) →
         ∃ y ∈ D.relations T, ∀ i : ι, y (s.φ i) = ν i := by
 ```
-<sub>`frag:1250c8f2` · L539–565 · uses [`Avoids`](18-Avoids.md#frag-cea3398c), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`SplitPlaces.FrobeniiDetectRoots`](../SelmerLevels.lean/16-SplitPlaces.FrobeniiDetectRoots.md#frag-36f95808), [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e), [`cocycles`](04-cocycles-and-1-more.md#frag-823ec41b), [`relations`](06-relations.md#frag-68488549)</sub>
+<sub>`frag:1250c8f2` · L539–565 · uses [`Avoids`](18-Avoids.md#frag-cea3398c), [`RelationSetting`](03-RelationSetting.md#frag-4b97ca99), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`SplitPlaces.FrobeniiDetectRoots`](../SelmerLevels.lean/16-SplitPlaces.FrobeniiDetectRoots.md#frag-36f95808), [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -154,7 +156,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨-, hi_mem⟩ := s.isFrob i
   simp only [ite_eq_left hi_mem, D.form_frobenius_eq hS hO φ_coset hγ hν i]
 ```
-<sub>`frag:4b790803` · L567–603 · uses [`exists_splitPlaces_frob_mem_coset`](../SelmerRelations.lean/07-exists_splitPlaces_frob_mem_coset.md#frag-9165570a), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`exists_fix_roots_of_units`](../SelmerRelations.lean/06-exists_fix_roots_of_units.md#frag-1cc694cf), [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e) +7 more</sub>
+<sub>`frag:4b790803` · L567–603 · uses [`exists_splitPlaces_frob_mem_coset`](../SelmerRelations.lean/07-exists_splitPlaces_frob_mem_coset.md#frag-9165570a), [`RelationSetting`](03-RelationSetting.md#frag-4b97ca99), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`exists_fix_roots_of_units`](../SelmerRelations.lean/06-exists_fix_roots_of_units.md#frag-1cc694cf) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -45,6 +45,7 @@ content_hash: a4af720ce4e1
 - [`Classes`, `BesselCoord`, `ratMiddle`, `G`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`unipotentCovolume`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape.Form.besselS`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/43-Shape.Form.besselH-and-1-more.md#frag-6c3f0a52) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`termsOver`, `classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`eq_and_mem_classUnipotent_of_besselS`](../BesselLevelStructure.lean/46-eq_and_mem_classUnipotent_of_besselS.md#frag-f174fcc0) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -57,6 +58,8 @@ content_hash: a4af720ce4e1
 - [`_root_.New.besselQuotMeasure`, `_root_.New.Shape.besselHaar`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`measurePreserving_pi_orbitMeasure`](04-measurePreserving_pi_orbitMeasure.md#frag-4464df1a)
 - [`integral_classCutoff_eq_unipotentCovolume`](30-integral_classCutoff_eq_unipotentCovolume.md#frag-c6401195)
+- [`_root_.MeasureTheory.MeasurePreserving.integral_integral_comp`](../../../../Lib/General/Measure/IdempotentKernel.lean/06-_root_.MeasureTheory.MeasurePreserving.integral_integral_com.md#frag-4b77d316) · `src/Lib/General/Measure/IdempotentKernel.lean`
+- [`New.BesselSystem.orthonormal`](../../Bessel/Orthonormality.lean/04-New.BesselSystem.orthonormal.md#frag-4742d125) · `src/New/Spanning/Bessel/Orthonormality.lean`
 
 **Used by:**
 - [`trace_besselTranslate_eq_mul_reducedChar`](../Moments.lean/30-trace_besselTranslate_eq_mul_reducedChar.md#frag-f74f6191) · `src/New/Spanning/Unfolding/Moments.lean`
@@ -87,7 +90,7 @@ lemma amplitudeSum_besselS_one_eq_ite {E : Type} [Field E] [CMType E] {𝔰 : Sh
     S.amplitudeSum .full (S.ratMiddle E).besselS c 1 c' (i, j) =
       (if c = c' ∧ i = j then S.unipotentCovolume else 0 : ℝ) := by
 ```
-<sub>`frag:59c04e01` · L938–952 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044) +2 more</sub>
+<sub>`frag:59c04e01` · L938–952 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -166,7 +169,7 @@ end New.Filling
 
 end AmplitudeSums
 ```
-<sub>`frag:3be3395c` · L954–1012 · uses [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`eq_and_mem_classUnipotent_of_besselS`](../BesselLevelStructure.lean/46-eq_and_mem_classUnipotent_of_besselS.md#frag-f174fcc0), [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`classCutoff`](../Setup.lean/26-classCutoff.md#frag-ba711383), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89) +11 more</sub>
+<sub>`frag:3be3395c` · L954–1012 · uses [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`eq_and_mem_classUnipotent_of_besselS`](../BesselLevelStructure.lean/46-eq_and_mem_classUnipotent_of_besselS.md#frag-f174fcc0), [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`classCutoff`](../Setup.lean/26-classCutoff.md#frag-ba711383), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,7 @@ content_hash: d69321fb516c
 **Depends on:**
 - [`IsBaseAdapted`](04-IsBaseAdapted-and-1-more.md#frag-5d74f69c)
 - [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Exchange.hyperbolicSum`](../IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`Matrix.submatrix_conjTranspose_mul_mul`](02-Matrix.submatrix_conjTranspose_mul_mul.md#frag-7d5bb293)
 - [`gram_eq_hyperbolicSum`](../IsotropicSplitting.lean/36-gram_eq_hyperbolicSum.md#frag-c78683ab) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
@@ -65,7 +66,7 @@ whose frame `k` is that of `D` reindexed by `e`. -/
 lemma exists_isBaseAdapted_reindex [hD : IsBaseAdapted D] (e : Unit ≃ p) :
     ∃ A' : V'.Splitting V Unit, IsBaseAdapted A' ∧ A'.k = D.k.submatrix id e ∧ A'.i = D.i := by
 ```
-<sub>`frag:19d4c471` · L277–281 · uses [`IsBaseAdapted`](04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca)</sub>
+<sub>`frag:19d4c471` · L277–281 · uses [`IsBaseAdapted`](04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +99,7 @@ TODO(agent): one line saying what this block is.
     aesop
   exact ⟨A', ⟨hD.isOrthoIntegral.of_eq_submatrix_mul ε .one h_frame⟩, rfl, rfl⟩
 ```
-<sub>`frag:03ece39c` · L283–295 · uses [`Exchange.hyperbolicSum`](../IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49), [`Matrix.submatrix_conjTranspose_mul_mul`](02-Matrix.submatrix_conjTranspose_mul_mul.md#frag-7d5bb293), [`gram_eq_hyperbolicSum`](../IsotropicSplitting.lean/36-gram_eq_hyperbolicSum.md#frag-c78683ab), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Exchange.splittingOfGram`](../IsotropicSplitting.lean/16-Exchange.splittingOfGram.md#frag-773c5a14), [`lAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0), [`kAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`iAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed) +1 more</sub>
+<sub>`frag:03ece39c` · L283–295 · uses [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Exchange.hyperbolicSum`](../IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49), [`Matrix.submatrix_conjTranspose_mul_mul`](02-Matrix.submatrix_conjTranspose_mul_mul.md#frag-7d5bb293), [`gram_eq_hyperbolicSum`](../IsotropicSplitting.lean/36-gram_eq_hyperbolicSum.md#frag-c78683ab), [`Exchange.splittingOfGram`](../IsotropicSplitting.lean/16-Exchange.splittingOfGram.md#frag-773c5a14), [`lAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0), [`kAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

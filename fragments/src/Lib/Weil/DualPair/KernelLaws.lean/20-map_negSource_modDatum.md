@@ -37,8 +37,10 @@ content_hash: 52d99a26b578
 
 **Depends on:**
 - [`ResidueRing`, `places`, `reduction`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`negSource`](../FiniteAction.lean/20-negSource.md#frag-570f7310) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 - [`modDatum`](../Defs.lean/14-modDatum-and-1-more.md#frag-431e8323) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`polyVector`](../../Fock/Basic.lean/26-polyVector.md#frag-5dc10160) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`homSigns`, `vecToMatrix`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -85,7 +87,7 @@ lemma map_negSource_modDatum (Ψ : Matrix n' n 𝔪.ResidueRing → ℂ)
       modDatum S.neg T 𝔪 (fun x : Matrix n' n 𝔪.ResidueRing ↦ conj (Ψ (𝔪.normNegOne⁻¹ • x)))
         (polyVector (realSigns E (homSigns (-s) s')) (MvPolynomial.map conj P)) := by
 ```
-<sub>`frag:da3d134a` · L367–376 · uses [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`negSource`](../FiniteAction.lean/20-negSource.md#frag-570f7310), [`modDatum`](../Defs.lean/14-modDatum-and-1-more.md#frag-431e8323), [`polyVector`](../../Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e), [`Modulus.normNegOne`](19-Modulus.normNegOne.md#frag-dc206deb)</sub>
+<sub>`frag:da3d134a` · L367–376 · uses [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa), [`negSource`](../FiniteAction.lean/20-negSource.md#frag-570f7310), [`modDatum`](../Defs.lean/14-modDatum-and-1-more.md#frag-431e8323), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`polyVector`](../../Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -139,7 +141,7 @@ TODO(agent): one line saying what this block is.
   rw [modDatum, map_integrated, h_real, CoordChange.map_schrodingerOp _ (h_idem _) (h_idem _)
     𝔪.isConjDisjoint_places 𝔪.isConjDisjoint_places, h_fin, modDatum]
 ```
-<sub>`frag:58801846` · L378–411 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`negSource`](../FiniteAction.lean/20-negSource.md#frag-570f7310), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`Weil.normNegOne`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e), [`polyVector`](../../Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) +19 more</sub>
+<sub>`frag:58801846` · L378–411 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`negSource`](../FiniteAction.lean/20-negSource.md#frag-570f7310), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`Weil.normNegOne`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e), [`polyVector`](../../Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) +20 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,10 +38,12 @@ content_hash: f0d7d48ccf4f
 
 **Depends on:**
 - [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6)
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`genResidue`](12-genResidue.md#frag-e006f3f8)
 - [`DividedSplitting.stackOverGenScalar`](20-DividedSplitting.stackOverGenScalar.md#frag-66a06a9c)
 - [`isValuationPair_residueRing`](../../../../Lib/Weil/DualPair/Defs.lean/20-isValuationPair_residueRing.md#frag-1a71e1ac) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`reduction_levelModulus_eq_zero_iff`](11-reduction_levelModulus_eq_zero_iff.md#frag-8c2b5fb1)
+- [`IsValuationPair.exists_mul_clear_cols`](../../../../Lib/General/LinearAlgebra/HermiteForm.lean/08-IsValuationPair.exists_mul_clear_cols.md#frag-d82b9764) · `src/Lib/General/LinearAlgebra/HermiteForm.lean`
 
 **Used by:**
 - [`exists_isGlued`](38-exists_isGlued.md#frag-864c45e4)
@@ -64,7 +66,7 @@ lemma exists_genResidue_mul_stackOverGenScalar_eq_zero (V : DividedSplitting N m
     ∃ K : GL N O.chosenModulusSq.ResidueRing, ∀ i : a ⊕ N, ∀ y ∉ range V.dividedEmb,
       V.genResidue * (V.stackOverGenScalar s * K.val) i y = 0 := by
 ```
-<sub>`frag:f1ca9932` · L786–792 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`genResidue`](12-genResidue.md#frag-e006f3f8), [`DividedSplitting.stackOverGenScalar`](20-DividedSplitting.stackOverGenScalar.md#frag-66a06a9c)</sub>
+<sub>`frag:f1ca9932` · L786–792 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`genResidue`](12-genResidue.md#frag-e006f3f8), [`DividedSplitting.stackOverGenScalar`](20-DividedSplitting.stackOverGenScalar.md#frag-66a06a9c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +94,7 @@ TODO(agent): one line saying what this block is.
   | inl i => simp [stackOverGenScalar, hK i y hy]
   | inr i => simp [stackOverGenScalar, ← mul_assoc, h_sq]
 ```
-<sub>`frag:a7b466f2` · L794–801 · uses [`isValuationPair_residueRing`](../../../../Lib/Weil/DualPair/Defs.lean/20-isValuationPair_residueRing.md#frag-1a71e1ac), [`genResidue`](12-genResidue.md#frag-e006f3f8), [`reduction_levelModulus_eq_zero_iff`](11-reduction_levelModulus_eq_zero_iff.md#frag-8c2b5fb1), [`DividedSplitting.stackOverGenScalar`](20-DividedSplitting.stackOverGenScalar.md#frag-66a06a9c)</sub>
+<sub>`frag:a7b466f2` · L794–801 · uses [`isValuationPair_residueRing`](../../../../Lib/Weil/DualPair/Defs.lean/20-isValuationPair_residueRing.md#frag-1a71e1ac), [`genResidue`](12-genResidue.md#frag-e006f3f8), [`reduction_levelModulus_eq_zero_iff`](11-reduction_levelModulus_eq_zero_iff.md#frag-8c2b5fb1), [`DividedSplitting.stackOverGenScalar`](20-DividedSplitting.stackOverGenScalar.md#frag-66a06a9c), [`IsValuationPair.exists_mul_clear_cols`](../../../../Lib/General/LinearAlgebra/HermiteForm.lean/08-IsValuationPair.exists_mul_clear_cols.md#frag-d82b9764)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

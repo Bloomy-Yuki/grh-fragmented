@@ -41,7 +41,11 @@ content_hash: 66d1feaf518e
 **Depends on:**
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a) · `src/New/UpperBound/Objects/Rows.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`eigenPart`](21-eigenPart.md#frag-672d1110)
 - [`heckeOperator`](19-heckeOperator.md#frag-ba915649)
 - [`IsSplitOffLevel`](05-IsSplitOffLevel.md#frag-e2d81b5e)
@@ -49,7 +53,6 @@ content_hash: 66d1feaf518e
 - [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
-- [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`hasHeckePolynomial_of_heckeSplit`](../../../../Lib/Weil/Unramified/SplitHecke.lean/20-hasHeckePolynomial_of_heckeSplit.md#frag-eca624ea) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`principalForms_le_sphericalAt`](09-principalForms_le_sphericalAt-and-1-more.md#frag-0c357218)
 - [`coe_heckeOperator_apply`](20-coe_heckeOperator_apply.md#frag-390b6759)
@@ -76,7 +79,7 @@ lemma mem_eigenPart {p : FinPlace D.E × ℕ → ℂ} {y : D.principalForms V} :
     y ∈ D.eigenPart V p ↔ ∀ x : FinPlace D.E × ℕ, (D.heckeOperator x).val V y = p x • y := by
   simp only [eigenPart, mem_iInf, End.mem_eigenspace_iff]
 ```
-<sub>`frag:4a1c275c` · L319–321 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`eigenPart`](21-eigenPart.md#frag-672d1110), [`heckeOperator`](19-heckeOperator.md#frag-ba915649)</sub>
+<sub>`frag:4a1c275c` · L319–321 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`eigenPart`](21-eigenPart.md#frag-672d1110) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +110,7 @@ lemma hasHeckePolynomial_of_mem_eigenPart {p : FinPlace D.E × ℕ → ℂ} {y :
   hasHeckePolynomial_of_heckeSplit (D.principalForms_le_sphericalAt V hw y.prop) fun i ↦ by
     rw [← D.coe_heckeOperator_apply V hw, (D.mem_eigenPart V).1 hy, coe_smul]
 ```
-<sub>`frag:e0fa985d` · L324–334 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`eigenPart`](21-eigenPart.md#frag-672d1110), [`IsSplitOffLevel`](05-IsSplitOffLevel.md#frag-e2d81b5e), [`HasHeckePolynomial`](../../../../Lib/Weil/Unramified/SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-3faf007e), [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) +6 more</sub>
+<sub>`frag:e0fa985d` · L324–334 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`eigenPart`](21-eigenPart.md#frag-672d1110) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -134,7 +137,7 @@ lemma smul_mul_heckeOperator_sub_smul_apply {d : FinPlace D.E × ℕ → ℂ} {y
     (a • (T * D.heckeOperator x - b • T)).val V y = (a * (d x - b)) • T.val V y := by
   simp [(D.mem_eigenPart V).1 hy x, ← sub_smul, ← mul_smul]
 ```
-<sub>`frag:cfa1f97b` · L337–343 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`eigenPart`](21-eigenPart.md#frag-672d1110), [`heckeAlgebra`](14-heckeAlgebra.md#frag-cc34bd5b), [`heckeOperator`](19-heckeOperator.md#frag-ba915649), [`mem_eigenPart`](#frag-4a1c275c)</sub>
+<sub>`frag:cfa1f97b` · L337–343 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`eigenPart`](21-eigenPart.md#frag-672d1110) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

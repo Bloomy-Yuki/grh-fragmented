@@ -106,7 +106,7 @@ lemma fixesThetaZ_iff {g : Gp p} :
     c.FixesThetaZ g ↔ FixesLambda c.f g ∧ g • theta c.z = theta c.z :=
   Iff.rfl
 ```
-<sub>`frag:7da1bedf` · L288–290 · uses [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`FixesThetaZ`](11-FixesLambda-and-4-more.md#frag-762add4d), [`FixesLambda`](11-FixesLambda-and-4-more.md#frag-680346fe), [`theta`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a)</sub>
+<sub>`frag:7da1bedf` · L288–290 · uses [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`FixesThetaZ`](11-FixesLambda-and-4-more.md#frag-762add4d), [`Chart`](05-Chart.md#frag-d6ef49e9), [`FixesLambda`](11-FixesLambda-and-4-more.md#frag-680346fe), [`theta`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

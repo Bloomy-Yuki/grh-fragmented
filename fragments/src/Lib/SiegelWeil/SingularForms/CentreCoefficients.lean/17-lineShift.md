@@ -41,6 +41,9 @@ content_hash: f31af6ca7bcc
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`symm`](../../../Weil/MixedModel/IsotropicSplitting.lean/19-symm.md#frag-aab982fe) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`radicalCentre`](../../../Adelic/Witt/IwasawaDecomposition.lean/13-radicalCentre.md#frag-93fa8b64) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 
 **Used by:**
 - [`lineShift_add`, `lineShift_zero`, `continuous_lineShift`, `lineShift_mem`, `actsOnFrame_lineShift`](18-lineShift_add-and-4-more.md#frag-e5862fb6)
@@ -61,6 +64,7 @@ content_hash: f31af6ca7bcc
 - [`isIntMatrix_of_shiftedMean_ne_zero`](../UnimodularCoefficients.lean/36-isIntMatrix_of_shiftedMean_ne_zero.md#frag-271e08d5) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 - [`shiftedMean_add_of_isIntMatrix`](../UnimodularCoefficients.lean/37-shiftedMean_add_of_isIntMatrix.md#frag-0d51e570) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 - [`centreCoeff_eq_zero_of_unimodular`](../UnimodularCoefficients.lean/39-centreCoeff_eq_zero_of_unimodular.md#frag-9adb5105) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`New.Exchange.IsEquivariantLift.exists_linear_partialMean`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/17-New.Exchange.IsEquivariantLift.exists_linear_partialMean.md#frag-a28795bc) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 <!-- /frag:links -->
 
 <a id="frag-551b01e5"></a>
@@ -80,7 +84,7 @@ of B. Here a is an adelic row. It is a central element of the radical for the sp
 noncomputable def lineShift (a : Matrix Unit p (𝔸 E)) : G E s :=
   (A.symm.comp B).radicalCentre (fromBlocks 0 a 0 0)
 ```
-<sub>`frag:551b01e5` · L360–366 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`symm`](../../../Weil/MixedModel/IsotropicSplitting.lean/19-symm.md#frag-aab982fe)</sub>
+<sub>`frag:551b01e5` · L360–366 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`symm`](../../../Weil/MixedModel/IsotropicSplitting.lean/19-symm.md#frag-aab982fe), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`radicalCentre`](../../../Adelic/Witt/IwasawaDecomposition.lean/13-radicalCentre.md#frag-93fa8b64)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

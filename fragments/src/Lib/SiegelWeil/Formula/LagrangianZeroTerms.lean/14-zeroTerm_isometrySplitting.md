@@ -39,13 +39,20 @@ content_hash: f90ef514ea2a
 **Depends on:**
 - [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`isometrySplitting`](13-isometrySplitting.md#frag-8e884832)
+- [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`splitWeil`](02-CompleteSplitting-and-2-more.md#frag-87677bbc)
 - [`ratEmbed`, `Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`homSource`](../../../Weil/DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`G.adeleMatrix_inv`](../../../Weil/MixedModel/IsotropicSplitting.lean/13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-3792cb7d) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`iCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-4e96bff2) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`zeroTerm_apply`](../../../Weil/MixedModel/ZeroTerm.lean/05-zeroTerm_apply-and-2-more.md#frag-63a78822) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`pairWeil_of_mem_Gamma`](../../../Weil/DualPair/WeilAction.lean/14-pairWeil_of_mem_Gamma.md#frag-158ffae8) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`homSource_iAdelic`](../../../Weil/DualPair/MixedModel.lean/08-homSource_kAdelic-and-4-more.md#frag-17df8cfc) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`kAdelic`, `iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`zeroTerm_lagrangian_isometrySplitting_comp`](15-zeroTerm_lagrangian_isometrySplitting_comp.md#frag-35878cea)
@@ -67,7 +74,7 @@ given by `γ` is the Weil operator of `(γ⁻¹, 1)`, where `S.ratEmbed` embeds 
 lemma zeroTerm_isometrySplitting (f : 𝒮 (S.hom T)) :
     ((isometrySplitting γ).homSource T).zeroTerm f = splitWeil S T (S.ratEmbed γ⁻¹, 1) f := by
 ```
-<sub>`frag:9536154d` · L241–244 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`isometrySplitting`](13-isometrySplitting.md#frag-8e884832), [`splitWeil`](02-CompleteSplitting-and-2-more.md#frag-87677bbc), [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a)</sub>
+<sub>`frag:9536154d` · L241–244 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`isometrySplitting`](13-isometrySplitting.md#frag-8e884832), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`splitWeil`](02-CompleteSplitting-and-2-more.md#frag-87677bbc), [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`homSource`](../../../Weil/DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +102,7 @@ TODO(agent): one line saying what this block is.
     homSource_iAdelic, h_iCoord, eq_zero (kAdelic _)]
   simp
 ```
-<sub>`frag:44266327` · L246–253 · uses [`isometrySplitting`](13-isometrySplitting.md#frag-8e884832), [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`G.adeleMatrix_inv`](../../../Weil/MixedModel/IsotropicSplitting.lean/13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-3792cb7d), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`zeroTerm_apply`](../../../Weil/MixedModel/ZeroTerm.lean/05-zeroTerm_apply-and-2-more.md#frag-63a78822), [`pairWeil_of_mem_Gamma`](../../../Weil/DualPair/WeilAction.lean/14-pairWeil_of_mem_Gamma.md#frag-158ffae8), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc)</sub>
+<sub>`frag:44266327` · L246–253 · uses [`isometrySplitting`](13-isometrySplitting.md#frag-8e884832), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`G.adeleMatrix_inv`](../../../Weil/MixedModel/IsotropicSplitting.lean/13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-3792cb7d), [`iCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-4e96bff2), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`zeroTerm_apply`](../../../Weil/MixedModel/ZeroTerm.lean/05-zeroTerm_apply-and-2-more.md#frag-63a78822) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

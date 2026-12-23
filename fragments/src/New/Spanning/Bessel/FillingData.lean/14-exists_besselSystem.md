@@ -37,6 +37,8 @@ content_hash: a760b5019495
 
 **Depends on:**
 - [`Φ`, `b`, `f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`BesselSystem`](../Basic.lean/59-BesselSystem.md#frag-8107fc94) · `src/New/Spanning/Bessel/Basic.lean`
 - [`shape`, `RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-e406cbec) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`New.Filling.IsDiscreteSeriesBessel`](../LargeFunction.lean/03-New.Filling.IsDiscreteSeriesBessel.md#frag-f3ca14c0) · `src/New/Spanning/Bessel/LargeFunction.lean`
@@ -45,11 +47,12 @@ content_hash: a760b5019495
 - [`IsHermitianInvolution`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/14-IsHermitianInvolution-and-2-more.md#frag-1992e3b3) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 - [`isHermitianInvolution_J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/14-isHermitianInvolution_J1.md#frag-3dc64480) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`signsY`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`DiscreteSeries.SignFrame`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-e5f6f948) · `src/Lib/Weil/Periods/Grading.lean`
+- [`DiscreteSeries.SignFrame`, `HCParam.dsCoeffInFrame`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-e5f6f948) · `src/Lib/Weil/Periods/Grading.lean`
 - [`unitarySignFrameY`](03-unitarySignFrameY.md#frag-3821db1e)
 - [`HCParam`, `toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`abs_paramW_le`](09-abs_paramW_le.md#frag-b9313b8e)
+- [`HasLargeGap`, `formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`hasGap_signsY_paramW`](../../../UpperBound/Objects/Rows.lean/25-instance-D.spaceW-D.m-.IsStd-and-1-more.md#frag-21c09565) · `src/New/UpperBound/Objects/Rows.lean`
 - [`nat_le_of_hasLogBound`, `le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`_root_.New.formalDegree_pos`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/21-integrable-and-3-more.md#frag-c23a0ed5) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
@@ -73,14 +76,18 @@ content_hash: a760b5019495
 - [`exists_isCutPair_besselAverage`](../CutTailBound.lean/17-exists_isCutPair_besselAverage.md#frag-a2e4cd00) · `src/New/Spanning/Bessel/CutTailBound.lean`
 - [`IsBesselFunction`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/31-IsBesselFunction.md#frag-99a04f6a) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`RealPlace.HasSchurBound`](../Basic.lean/53-RealPlace.HasSchurBound.md#frag-c2c54f64) · `src/New/Spanning/Bessel/Basic.lean`
+- [`IsBesselFunction.hasSchurBound_of_convolve_eq`](../SchurBound.lean/10-IsBesselFunction.hasSchurBound_of_convolve_eq.md#frag-8beb78ab) · `src/New/Spanning/Bessel/SchurBound.lean`
 - [`weylDimensionPoly_mul_scaledVolumeRatio_le`](08-weylDimensionPoly_mul_scaledVolumeRatio_le.md#frag-e9a76867)
 - [`HasLocalBounds`](../Basic.lean/55-HasLocalBounds.md#frag-f8e27bee) · `src/New/Spanning/Bessel/Basic.lean`
 - [`quotientPairing`](../../Frames/RealBandLimits.lean/09-quotientPairing.md#frag-d6cc9f20) · `src/New/Spanning/Frames/RealBandLimits.lean`
+- [`IsBesselFunction.lintegral_enorm_sq_integral_inner_translate`](../SchurBound.lean/08-IsBesselFunction.lintegral_enorm_sq_integral_inner_translate.md#frag-ff4fbf6e) · `src/New/Spanning/Bessel/SchurBound.lean`
 - [`exists_hasLocalBounds_of_isCutBessel`](../../Frames/RealBandLimits.lean/26-exists_hasLocalBounds_of_isCutBessel.md#frag-fb5a7e2b) · `src/New/Spanning/Frames/RealBandLimits.lean`
 - [`realPlaceSizes`](11-realPlaceSizes.md#frag-126f25f1)
 - [`formalDegree_mul_volume_ball_le`](../CutTailBound.lean/05-formalDegree_mul_volume_ball_le.md#frag-b176e447) · `src/New/Spanning/Bessel/CutTailBound.lean`
 - [`besselFn`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-74a11c68) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`integrable_besselIntegrand`](../LargeFunction.lean/25-integrable_besselIntegrand.md#frag-88a7d226) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`_root_.New.IsBesselFunction.integral_dsKernel_mul_eq_of_convolve_eq`](13-_root_.New.IsBesselFunction.integral_dsKernel_mul_eq_of_conv.md#frag-348ca498)
+- [`IsSteep.exists_stationary_point`](../LargeFunction.lean/17-IsSteep.exists_stationary_point.md#frag-c9508548) · `src/New/Spanning/Bessel/LargeFunction.lean`
 
 **Used by:**
 - [`filling`](17-filling.md#frag-4c42e12d)
@@ -131,7 +138,7 @@ lemma exists_besselSystem (v : D.Φ) :
     ∃ B : BesselSystem D.shape D.b D.f, IsDiscreteSeriesBessel B (D.paramW v)
       (D.columnCount v) := by
 ```
-<sub>`frag:a1a7a20e` · L355–366 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`BesselSystem`](../Basic.lean/59-BesselSystem.md#frag-8107fc94), [`shape`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-e406cbec), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`New.Filling.IsDiscreteSeriesBessel`](../LargeFunction.lean/03-New.Filling.IsDiscreteSeriesBessel.md#frag-f3ca14c0), [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564), [`columnCount`](../../../UpperBound/Objects/Weights.lean/02-columnCount.md#frag-1fc6d610)</sub>
+<sub>`frag:a1a7a20e` · L355–366 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`BesselSystem`](../Basic.lean/59-BesselSystem.md#frag-8107fc94), [`shape`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-e406cbec), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`New.Filling.IsDiscreteSeriesBessel`](../LargeFunction.lean/03-New.Filling.IsDiscreteSeriesBessel.md#frag-f3ca14c0) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -230,7 +237,7 @@ TODO(agent): one line saying what this block is.
 
 end BesselSystemExists
 ```
-<sub>`frag:c65938ee` · L368–446 · uses [`IsHermitianInvolution`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/14-IsHermitianInvolution-and-2-more.md#frag-1992e3b3), [`shape`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-e406cbec), [`isHermitianInvolution_J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/14-isHermitianInvolution_J1.md#frag-3dc64480), [`signsY`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d), [`DiscreteSeries.SignFrame`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-e5f6f948), [`unitarySignFrameY`](03-unitarySignFrameY.md#frag-3821db1e), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d) +43 more</sub>
+<sub>`frag:c65938ee` · L368–446 · uses [`IsHermitianInvolution`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/14-IsHermitianInvolution-and-2-more.md#frag-1992e3b3), [`shape`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-e406cbec), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`isHermitianInvolution_J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/14-isHermitianInvolution_J1.md#frag-3dc64480), [`signsY`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d), [`DiscreteSeries.SignFrame`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-e5f6f948), [`unitarySignFrameY`](03-unitarySignFrameY.md#frag-3821db1e) +52 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

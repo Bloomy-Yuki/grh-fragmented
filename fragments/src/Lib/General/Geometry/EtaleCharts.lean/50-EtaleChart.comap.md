@@ -36,6 +36,7 @@ content_hash: cd48cbb7f7dd
 **Source:** [`src/Lib/General/Geometry/EtaleCharts.lean` L977–989](../../../../../../src/Lib/General/Geometry/EtaleCharts.lean#L977-L989) · **File overview:** [EtaleCharts.lean](README.md)
 
 **Depends on:**
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`EtaleChart`](05-EtaleChart.md#frag-02e7344c)
 - [`EtaleChart.range_pointMap_eq_preimage_locus`](49-EtaleChart.range_pointMap_eq_preimage_locus.md#frag-70ec8248)
 
@@ -67,7 +68,7 @@ def EtaleChart.comap (y : Y.obj a.coordRing) (h : u.app a.coordRing y = a.point)
     rw [a.range_pointMap_eq_preimage_locus u h]
     exact a.isOpenSubfunctor.preimage u
 ```
-<sub>`frag:d0e215ed` · L977–989 · uses [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`EtaleChart.range_pointMap_eq_preimage_locus`](49-EtaleChart.range_pointMap_eq_preimage_locus.md#frag-70ec8248)</sub>
+<sub>`frag:d0e215ed` · L977–989 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`EtaleChart.range_pointMap_eq_preimage_locus`](49-EtaleChart.range_pointMap_eq_preimage_locus.md#frag-70ec8248)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

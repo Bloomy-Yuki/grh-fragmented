@@ -36,8 +36,8 @@ content_hash: 0515582e46b4
 **Source:** [`src/Lib/General/Geometry/EtaleCharts.lean` L1002–1015](../../../../../../src/Lib/General/Geometry/EtaleCharts.lean#L1002-L1015) · **File overview:** [EtaleCharts.lean](README.md)
 
 **Depends on:**
-- [`IsZariskiLocallyTop`](../../../Cohomology/Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-d97d6bbd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`IsZariskiLocallyTop`](../../../Cohomology/Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-d97d6bbd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsClosedClass`](../../../Cohomology/Etale/BijectiveComparisons.lean/17-IsClosedClass.md#frag-6e6c6265) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`EtaleChart`](05-EtaleChart.md#frag-02e7344c)
 - [`freeAb`, `reprBy`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -75,7 +75,7 @@ def IsCharting (V : Subfunctor X) : Prop :=
       (∀ j : Fin d, IsUnit (b.coordinate j)) → P (freeAb (reprBy b.coordRing))) →
     P (freeAb V.toFunctor)
 ```
-<sub>`frag:fff605ba` · L1002–1015 · uses [`IsZariskiLocallyTop`](../../../Cohomology/Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-d97d6bbd), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsClosedClass`](../../../Cohomology/Etale/BijectiveComparisons.lean/17-IsClosedClass.md#frag-6e6c6265), [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`reprBy`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93)</sub>
+<sub>`frag:fff605ba` · L1002–1015 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsZariskiLocallyTop`](../../../Cohomology/Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-d97d6bbd), [`IsClosedClass`](../../../Cohomology/Etale/BijectiveComparisons.lean/17-IsClosedClass.md#frag-6e6c6265), [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`reprBy`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: ae4ee1cab8f3
 
 **Depends on:**
 - [`DoubleLiftData`](43-DoubleLiftData.md#frag-f20b85be)
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`GradeZeroPart`](32-GradeZeroPart.md#frag-85d27978)
 - [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424) · `src/Lib/Weil/DualPair/TwoEdges.lean`
@@ -46,6 +48,7 @@ content_hash: ae4ee1cab8f3
 - [`even_length_middle`](44-even_length_middle.md#frag-aea786dc)
 - [`even_gradeOf`](45-even_gradeOf.md#frag-207497b8)
 - [`removePlanes`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-57662bf2) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
+- [`homTarget`](../../../../Lib/Weil/DualPair/MixedModel.lean/05-homTarget.md#frag-f0a1b357) · `src/Lib/Weil/DualPair/MixedModel.lean`
 
 **Used by:**
 - [`latticeLift_eq_latticeUnitary_add_isotropic`](../AdmissibleEvaluation.lean/14-latticeLift_eq_latticeUnitary_add_isotropic.md#frag-3397797a) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
@@ -83,7 +86,7 @@ def homZeroPart (D : DoubleLiftData X'' q Y Y' Y'') :
       fun r : (ι ⊕ ι'') × ι' ↦ (Y.gradeOf ⊕ᵥ Y''.gradeOf) r.1 - Y'.gradeOf r.2 :=
   D.zeroPart.hom Y' D.even_length_middle D.even_gradeOf
 ```
-<sub>`frag:31fc680b` · L901–907 · uses [`DoubleLiftData`](43-DoubleLiftData.md#frag-f20b85be), [`GradeZeroPart`](32-GradeZeroPart.md#frag-85d27978), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Exchange.hyperbolicSum`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49), [`gradeOf`](../../../../Lib/Weil/Periods/Grading.lean/04-gradeOf.md#frag-87d30951), [`even_length_middle`](44-even_length_middle.md#frag-aea786dc) +1 more</sub>
+<sub>`frag:31fc680b` · L901–907 · uses [`DoubleLiftData`](43-DoubleLiftData.md#frag-f20b85be), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GradeZeroPart`](32-GradeZeroPart.md#frag-85d27978), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Exchange.hyperbolicSum`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +112,7 @@ def splitting (D : DoubleLiftData X'' q Y Y' Y'') : (V'.hom (flipSum V V'')).Spl
     ({i : (ι ⊕ ι'') × ι' // 0 < (Y.gradeOf ⊕ᵥ Y''.gradeOf) i.1 - Y'.gradeOf i.2} ⊕ q × X') :=
   D.homZeroPart.splitting.comp ((removePlanes q _).homTarget (stdSpace E X'))
 ```
-<sub>`frag:8bbb78f5` · L910–915 · uses [`DoubleLiftData`](43-DoubleLiftData.md#frag-f20b85be), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`gradeOf`](../../../../Lib/Weil/Periods/Grading.lean/04-gradeOf.md#frag-87d30951), [`homZeroPart`](#frag-31fc680b), [`removePlanes`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-57662bf2)</sub>
+<sub>`frag:8bbb78f5` · L910–915 · uses [`DoubleLiftData`](43-DoubleLiftData.md#frag-f20b85be), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`gradeOf`](../../../../Lib/Weil/Periods/Grading.lean/04-gradeOf.md#frag-87d30951), [`homZeroPart`](#frag-31fc680b) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

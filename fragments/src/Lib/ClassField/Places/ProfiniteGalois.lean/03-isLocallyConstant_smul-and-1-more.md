@@ -35,7 +35,8 @@ content_hash: 74edd9ebb8e3
 <!-- frag:links -->
 **Source:** [`src/Lib/ClassField/Places/ProfiniteGalois.lean` L85–102](../../../../../../src/Lib/ClassField/Places/ProfiniteGalois.lean#L85-L102) · **File overview:** [ProfiniteGalois.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`IsProGalois`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
 - [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
@@ -77,7 +78,7 @@ lemma isLocallyConstant_smul (x : Ω) : IsLocallyConstant fun g : Γ ↦ g • x
     QuotientGroup.discreteTopology (G.isOpen_stabilizer x)
   exact .of_discrete (ofQuotientStabilizer Γ x)
 ```
-<sub>`frag:e984a3ad` · L85–95</sub>
+<sub>`frag:e984a3ad` · L85–95 · uses [`IsProGalois`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

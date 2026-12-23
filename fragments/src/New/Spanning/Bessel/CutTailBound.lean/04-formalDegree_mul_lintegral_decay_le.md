@@ -37,7 +37,9 @@ content_hash: ac2743683bc2
 
 **Depends on:**
 - [`HasLargeGap`, `formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`Shape.BesselIndex`, `Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`_root_.New.formalDegree_pos`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/21-integrable-and-3-more.md#frag-c23a0ed5) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`lintegral_formalDegree_mul_decay_le`](03-lintegral_formalDegree_mul_decay_le.md#frag-6109b838)
@@ -66,7 +68,7 @@ lemma formalDegree_mul_lintegral_decay_le (h_gap : l.HasLargeGap A)
         ENNReal.ofReal (16 ^ M) ≤
       ENNReal.ofReal (b ^ (99 * 𝔰.r ^ 2)) := by
 ```
-<sub>`frag:5b45b2ee` · L89–98 · uses [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22)</sub>
+<sub>`frag:5b45b2ee` · L89–98 · uses [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +98,7 @@ TODO(agent): one line saying what this block is.
     _ ≤ ENNReal.ofReal (b ^ (99 * 𝔰.r ^ 2)) :=
         ofReal_le_ofReal (pow_le_pow_right₀ hb1 (by lia))
 ```
-<sub>`frag:de8c2037` · L100–109 · uses [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`_root_.New.formalDegree_pos`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/21-integrable-and-3-more.md#frag-c23a0ed5), [`lintegral_formalDegree_mul_decay_le`](03-lintegral_formalDegree_mul_decay_le.md#frag-6109b838)</sub>
+<sub>`frag:de8c2037` · L100–109 · uses [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`_root_.New.formalDegree_pos`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/21-integrable-and-3-more.md#frag-c23a0ed5), [`lintegral_formalDegree_mul_decay_le`](03-lintegral_formalDegree_mul_decay_le.md#frag-6109b838)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

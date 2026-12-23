@@ -38,9 +38,12 @@ content_hash: 90f7fa5dae42
 
 **Depends on:**
 - [`GFin`, `latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-8e207ca9) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`framePair`, `isotropicFramePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-37062abc) · `src/New/Spanning/Bessel/Basic.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
+- [`Shape.Form.frameGram`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`isotropicRowsIndex_mul_dvd_submoduleIndex`](19-isotropicRowsIndex_mul_dvd_submoduleIndex.md#frag-99afde7a)
@@ -63,7 +66,7 @@ lemma toRows₂_gram_framePair_isotropicFramePair (k : S.GFin) :
     ((framePair k)ᴴ * (S.latticeMiddle (𝔸f E)).splitGram * isotropicFramePair k).toRows₂ =
       fromCols (isotropicRows ((S.latticeMiddle (𝔸f E)).frameGram k))ᴴ 0 := by
 ```
-<sub>`frag:85e0881b` · L374–380 · uses [`GFin`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`framePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-37062abc), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`isotropicFramePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-9d469b50), [`isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6)</sub>
+<sub>`frag:85e0881b` · L374–380 · uses [`GFin`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`framePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-37062abc), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`isotropicFramePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-9d469b50), [`isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +93,7 @@ TODO(agent): one line saying what this block is.
     refine (congrFun₂ h_form _ _).trans ?_
     cases a using lastCases <;> simp
 ```
-<sub>`frag:19e8cddd` · L382–388 · uses [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
+<sub>`frag:19e8cddd` · L382–388 · uses [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

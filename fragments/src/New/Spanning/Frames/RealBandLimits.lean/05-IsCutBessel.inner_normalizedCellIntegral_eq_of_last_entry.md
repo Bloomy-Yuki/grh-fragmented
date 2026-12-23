@@ -38,20 +38,21 @@ content_hash: 8eeadae34a7a
 
 **Depends on:**
 - [`IsCutBessel`](../RealShells.lean/02-IsCutBessel.md#frag-1f93f1a4) · `src/New/Spanning/Frames/RealShells.lean`
+- [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`normalizedCellIntegral`](02-normalizedCellIntegral.md#frag-97612392)
 - [`normalizedOrbitalIntegral`](../../Bessel/Basic.lean/54-normalizedOrbitalIntegral.md#frag-53176578) · `src/New/Spanning/Bessel/Basic.lean`
 - [`exists_gauge_isHead`](../RealShells.lean/10-exists_gauge_isHead.md#frag-145b8a6d) · `src/New/Spanning/Frames/RealShells.lean`
-- [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`cellChart`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/08-cellChart-and-2-more.md#frag-d9174f4d) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 - [`cartan_decomposition`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/10-cartan_decomposition.md#frag-e2e83c4a) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 - [`cellChart_mem_floorGroup`, `embedH_mem_floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/09-cellChart_top_of_one_le-and-6-more.md#frag-1ad44ebe) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 - [`Gauge.inner_besselOrbitalIntegral`](../Densities.lean/15-Gauge.inner_besselOrbitalIntegral.md#frag-561dd581) · `src/New/Spanning/Frames/Densities.lean`
 - [`isCut_complexData`](../RealShells.lean/09-isCut_complexData-and-7-more.md#frag-2a8eae77) · `src/New/Spanning/Frames/RealShells.lean`
-- [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`weylElem_mul_left_comm`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/34-weylElem_update-and-7-more.md#frag-b6f49b03) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`IsCutBessel.inner_embedH_mul`](04-IsCutBessel.inner_embedH_mul.md#frag-7627ee07)
@@ -102,7 +103,7 @@ lemma IsCutBessel.inner_normalizedCellIntegral_eq_of_last_entry [Nonempty I]
     ⟪normalizedCellIntegral F p, normalizedCellIntegral F q⟫_ℂ =
       ⟪normalizedOrbitalIntegral σ F p, normalizedOrbitalIntegral σ F q⟫_ℂ := by
 ```
-<sub>`frag:f4f27e8f` · L133–142 · uses [`IsCutBessel`](../RealShells.lean/02-IsCutBessel.md#frag-1f93f1a4), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`normalizedCellIntegral`](02-normalizedCellIntegral.md#frag-97612392), [`normalizedOrbitalIntegral`](../../Bessel/Basic.lean/54-normalizedOrbitalIntegral.md#frag-53176578)</sub>
+<sub>`frag:f4f27e8f` · L133–142 · uses [`IsCutBessel`](../RealShells.lean/02-IsCutBessel.md#frag-1f93f1a4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`normalizedCellIntegral`](02-normalizedCellIntegral.md#frag-97612392) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -142,7 +143,7 @@ TODO(agent): one line saying what this block is.
   nth_rw 2 [← integral_mul_left_eq_self _ (embedH k, embedH k)]
   simp only [Prod.fst_mul, Prod.snd_mul, translate, hF.inner_embedH_mul]
 ```
-<sub>`frag:de2c8602` · L144–163 · uses [`normalizedCellIntegral`](02-normalizedCellIntegral.md#frag-97612392), [`normalizedOrbitalIntegral`](../../Bessel/Basic.lean/54-normalizedOrbitalIntegral.md#frag-53176578), [`exists_gauge_isHead`](../RealShells.lean/10-exists_gauge_isHead.md#frag-145b8a6d), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`cellChart`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/08-cellChart-and-2-more.md#frag-d9174f4d), [`cartan_decomposition`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/10-cartan_decomposition.md#frag-e2e83c4a), [`cellChart_mem_floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/09-cellChart_top_of_one_le-and-6-more.md#frag-1ad44ebe) +7 more</sub>
+<sub>`frag:de2c8602` · L144–163 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`normalizedCellIntegral`](02-normalizedCellIntegral.md#frag-97612392), [`normalizedOrbitalIntegral`](../../Bessel/Basic.lean/54-normalizedOrbitalIntegral.md#frag-53176578), [`exists_gauge_isHead`](../RealShells.lean/10-exists_gauge_isHead.md#frag-145b8a6d), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`cellChart`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/08-cellChart-and-2-more.md#frag-d9174f4d), [`cartan_decomposition`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/10-cartan_decomposition.md#frag-e2e83c4a) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,7 +37,11 @@ content_hash: 218187d2b8ca
 
 **Depends on:**
 - [`IsCoordsWithUnit`](22-IsCoordsWithUnit.md#frag-3d3c7db6)
+- [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`PointsIn`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 
 **Used by:**
 - [`IsCoordsWithUnit.exists_descend_of_injective`](28-IsCoordsWithUnit.exists_descend_of_injective.md#frag-0b7a2a28)
@@ -56,7 +60,7 @@ TODO(agent): one line saying what this block is.
 lemma IsCoordsWithUnit.ext (h : IsCoordsWithUnit L x v) (H : IsCoordsWithUnit L x' v) :
     x = x' := by
 ```
-<sub>`frag:3910690c` · L674–676 · uses [`IsCoordsWithUnit`](22-IsCoordsWithUnit.md#frag-3d3c7db6)</sub>
+<sub>`frag:3910690c` · L674–676 · uses [`IsCoordsWithUnit`](22-IsCoordsWithUnit.md#frag-3d3c7db6), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`PointsIn`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -85,7 +89,7 @@ TODO(agent): one line saying what this block is.
     hL.out.eq_of_isHomogeneousCoords h_base hx_coords hx'_coords ⟨i, h_lands⟩
   exact ULift.down_injective (OverMorphism.ext h_left)
 ```
-<sub>`frag:9f6dd4ec` · L678–686 · uses [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca)</sub>
+<sub>`frag:9f6dd4ec` · L678–686 · uses [`PointsIn`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

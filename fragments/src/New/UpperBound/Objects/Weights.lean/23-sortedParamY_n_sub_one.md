@@ -37,6 +37,8 @@ content_hash: abc242f91883
 
 **Depends on:**
 - [`Φ`, `k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`sortedParamY`](22-sortedParamY.md#frag-798b2bb7)
 - [`n`, `t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`targetParameter`](../../../Reduction/Data/LevelAndTwists.lean/10-targetParameter.md#frag-81a1782a) · `src/New/Reduction/Data/LevelAndTwists.lean`
@@ -64,7 +66,7 @@ sides are doubled. -/
 lemma sortedParamY_n_sub_one (j : ℕ) (τ : D.Φ) :
     D.sortedParamY τ (D.n j - 1) = 2 * D.targetParameter τ (D.k - 1 + j) := by
 ```
-<sub>`frag:8df39ade` · L456–461 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`sortedParamY`](22-sortedParamY.md#frag-798b2bb7), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`targetParameter`](../../../Reduction/Data/LevelAndTwists.lean/10-targetParameter.md#frag-81a1782a), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a)</sub>
+<sub>`frag:8df39ade` · L456–461 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`sortedParamY`](22-sortedParamY.md#frag-798b2bb7), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`targetParameter`](../../../Reduction/Data/LevelAndTwists.lean/10-targetParameter.md#frag-81a1782a), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +93,7 @@ TODO(agent): one line saying what this block is.
   rw [sortedParamY, ite_eq_right h_not_lt, h_index, ite_eq_left (dvd_mul_right _ _),
     Nat.mul_div_cancel_left _ D.t.succ_pos]
 ```
-<sub>`frag:f2078ae1` · L463–469 · uses [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`k_pos`](../../../Reduction/Data/Magnitudes.lean/31-hundred_mul_m_le_k-and-3-more.md#frag-ddb2f02b), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`k_le_n`](06-n_zero-and-7-more.md#frag-8426ab28), [`sortedParamY`](22-sortedParamY.md#frag-798b2bb7)</sub>
+<sub>`frag:f2078ae1` · L463–469 · uses [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`k_pos`](../../../Reduction/Data/Magnitudes.lean/31-hundred_mul_m_le_k-and-3-more.md#frag-ddb2f02b), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`k_le_n`](06-n_zero-and-7-more.md#frag-8426ab28), [`sortedParamY`](22-sortedParamY.md#frag-798b2bb7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

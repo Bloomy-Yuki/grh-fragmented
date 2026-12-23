@@ -37,7 +37,9 @@ content_hash: 430482e28fa5
 
 **Depends on:**
 - [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`sphericalAt`](../SplitHecke.lean/04-sphericalAt.md#frag-c4595a11) · `src/Lib/Weil/Unramified/SplitHecke.lean`
+- [`Gf`, `localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`heckePolyOp`, `heckePolyEval`](../SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-28dd49d4) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`New.heckePolyCoeff`](../../../General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-7d1ff0c9) · `src/Lib/General/Combinatorics.lean`
@@ -46,7 +48,6 @@ content_hash: 430482e28fa5
 - [`basicCosetRep`](../HeckeGL.lean/21-basicCosetRep.md#frag-5520d580) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`FinPlace.IsSplit.star`](../SplitHecke.lean/05-FinPlace.IsSplit.star-and-1-more.md#frag-5ed99afc) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
-- [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`mem_sphericalAt_iff`](../SplitHecke.lean/07-mem_sphericalAt_iff-and-1-more.md#frag-c2fb98c6) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`heckeSplit`](../SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`heckeGL_eq_sum`](../HeckeGL.lean/31-heckeGL_eq_sum.md#frag-37b30192) · `src/Lib/Weil/Unramified/HeckeGL.lean`
@@ -82,7 +83,7 @@ lemma heckePolyOp_eq_sum (hw : w.IsSplit) {v : W} (hv : v ∈ sphericalAt π w) 
       ∑ U : Submodule (ResField w) (n → ResField w),
         heckePolyCoeff X U • π (ofSplitPlace hw (basicCosetRep U)⁻¹) v := by
 ```
-<sub>`frag:68a77985` · L120–129 · uses [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`sphericalAt`](../SplitHecke.lean/04-sphericalAt.md#frag-c4595a11), [`heckePolyOp`](../SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-28dd49d4), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`New.heckePolyCoeff`](../../../General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-7d1ff0c9), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`basicCosetRep`](../HeckeGL.lean/21-basicCosetRep.md#frag-5520d580) +1 more</sub>
+<sub>`frag:68a77985` · L120–129 · uses [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`sphericalAt`](../SplitHecke.lean/04-sphericalAt.md#frag-c4595a11), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`heckePolyOp`](../SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-28dd49d4), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`New.heckePolyCoeff`](../../../General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-7d1ff0c9), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +116,7 @@ TODO(agent): one line saying what this block is.
   simp only [← heckePolyEval_sum_finrank_eq]
   simp [heckePolyOp, heckePolyEval, h_at, h_at_star]
 ```
-<sub>`frag:f10f032a` · L131–143 · uses [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`mem_sphericalAt_iff`](../SplitHecke.lean/07-mem_sphericalAt_iff-and-1-more.md#frag-c2fb98c6), [`heckeSplit`](../SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`basicCosetRep`](../HeckeGL.lean/21-basicCosetRep.md#frag-5520d580) +7 more</sub>
+<sub>`frag:f10f032a` · L131–143 · uses [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`mem_sphericalAt_iff`](../SplitHecke.lean/07-mem_sphericalAt_iff-and-1-more.md#frag-c2fb98c6), [`heckeSplit`](../SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

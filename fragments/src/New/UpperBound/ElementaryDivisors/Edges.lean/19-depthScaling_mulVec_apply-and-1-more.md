@@ -40,6 +40,7 @@ content_hash: c42a3036d0e9
 **Depends on:**
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`depthScaling`](18-depthScaling.md#frag-28725bf0)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`depth`, `deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-c61c75f9) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`kroneckerPi`](../../../../Lib/General/Groups/BesselGroups.lean/03-kroneckerPi.md#frag-73849197) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`symPowMatrix`](../../../../Lib/GLn/SchurModule/Basic.lean/21-symPowMatrix.md#frag-e7a9082a) · `src/Lib/GLn/SchurModule/Basic.lean`
@@ -66,7 +67,7 @@ TODO(agent): one line saying what this block is.
 lemma depthScaling_mulVec_apply (r : ℕ) (h : Exponents N k n → O) (β : Exponents N k n) :
     (T.depthScaling k n r *ᵥ h) β = T.sqrtPrime ^ T.depth k n r β * h β := mulVec_diagonal _ h β
 ```
-<sub>`frag:2e23535b` · L331–334 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`depthScaling`](18-depthScaling.md#frag-28725bf0), [`depth`](../TwistingData.lean/05-P-and-9-more.md#frag-c61c75f9)</sub>
+<sub>`frag:2e23535b` · L331–334 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`depthScaling`](18-depthScaling.md#frag-28725bf0), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`depth`](../TwistingData.lean/05-P-and-9-more.md#frag-c61c75f9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +95,7 @@ lemma depthScaling_eq_kroneckerPi (r : ℕ) :
       symPowMatrix n (diagonal fun b : Fin k ↦ T.sqrtPrime ^ T.deepIndicator r (b, s)) :=
   T.diagonal_pow_depth T.sqrtPrime
 ```
-<sub>`frag:97a46308` · L337–344 · uses [`depthScaling`](18-depthScaling.md#frag-28725bf0), [`kroneckerPi`](../../../../Lib/General/Groups/BesselGroups.lean/03-kroneckerPi.md#frag-73849197), [`symPowMatrix`](../../../../Lib/GLn/SchurModule/Basic.lean/21-symPowMatrix.md#frag-e7a9082a), [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3), [`diagonal_pow_depth`](../TwistingData.lean/15-diagonal_pow_depth.md#frag-5ab28277)</sub>
+<sub>`frag:97a46308` · L337–344 · uses [`depthScaling`](18-depthScaling.md#frag-28725bf0), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`kroneckerPi`](../../../../Lib/General/Groups/BesselGroups.lean/03-kroneckerPi.md#frag-73849197), [`symPowMatrix`](../../../../Lib/GLn/SchurModule/Basic.lean/21-symPowMatrix.md#frag-e7a9082a), [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3), [`diagonal_pow_depth`](../TwistingData.lean/15-diagonal_pow_depth.md#frag-5ab28277)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

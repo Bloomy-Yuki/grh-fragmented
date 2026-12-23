@@ -38,6 +38,8 @@ content_hash: 28334694e67a
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`besselTranslate`](06-besselTranslate.md#frag-be111de8)
 - [`besselTranslate_mul`](10-besselTranslate_mul.md#frag-5f40d060)
@@ -68,7 +70,7 @@ lemma besselTranslate_mul_left [HasPrimitiveRoot5040 E] {t : S.ResidueGL}
   · rw [besselTranslate_eq_zero hs, mul_zero,
       besselTranslate_eq_zero (mt (mul_mem_cancel_left ht).1 hs)]
 ```
-<sub>`frag:96ff6d79` · L241–251 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`besselTranslate`](06-besselTranslate.md#frag-be111de8), [`besselTranslate_mul`](10-besselTranslate_mul.md#frag-5f40d060), [`besselTranslate_eq_zero`](07-besselTranslate_eq_zero.md#frag-e29178dc)</sub>
+<sub>`frag:96ff6d79` · L241–251 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`besselTranslate`](06-besselTranslate.md#frag-be111de8), [`besselTranslate_mul`](10-besselTranslate_mul.md#frag-5f40d060), [`besselTranslate_eq_zero`](07-besselTranslate_eq_zero.md#frag-e29178dc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

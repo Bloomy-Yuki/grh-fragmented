@@ -37,7 +37,8 @@ content_hash: 00fb443efeef
 **Source:** [`src/New/Spanning/Frames/QuadricVolumes.lean` L414–423](../../../../../../src/New/Spanning/Frames/QuadricVolumes.lean#L414-L423) · **File overview:** [QuadricVolumes.lean](README.md)
 
 **Depends on:**
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.BesselIndex`, `Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`sectionPoint`](11-sectionPoint-and-1-more.md#frag-6b932627)
 - [`_root_.New.Floors.TraceOne.heisenbergElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
@@ -71,7 +72,7 @@ lemma exists_sectionPoint_heisenbergElem_eq (c : A)
     mulVec_neg, ← sub_eq_add_neg]
   exact ⟨_, rfl⟩
 ```
-<sub>`frag:87b204bd` · L414–423 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`sectionPoint`](11-sectionPoint-and-1-more.md#frag-6b932627), [`_root_.New.Floors.TraceOne.heisenbergElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`heisenbergElem_inv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/21-heisenbergElem_inv.md#frag-d5481022), [`heisenbergElem_mulVec`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/03-heisenbergElem_mulVec.md#frag-550df4d4)</sub>
+<sub>`frag:87b204bd` · L414–423 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`sectionPoint`](11-sectionPoint-and-1-more.md#frag-6b932627), [`_root_.New.Floors.TraceOne.heisenbergElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

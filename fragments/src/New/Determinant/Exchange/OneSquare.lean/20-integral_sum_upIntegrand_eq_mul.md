@@ -40,9 +40,11 @@ content_hash: bb9b6cc79c1b
 - [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`thetaIntegral`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-888c86ca) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`modDatum`](../../../../Lib/Weil/DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-431e8323) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`G.sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`pairTheta`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -86,7 +88,7 @@ lemma integral_sum_upIntegrand_eq_mul {a b₀ b₀' : AutChar E} {w : PairFock E
 
 end Kernels
 ```
-<sub>`frag:5487382c` · L475–496 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`thetaIntegral`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-888c86ca), [`sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`modDatum`](../../../../Lib/Weil/DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-431e8323), [`G.sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5) +5 more</sub>
+<sub>`frag:5487382c` · L475–496 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`thetaIntegral`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-888c86ca), [`sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -112,7 +112,7 @@ TODO(agent): one line saying what this block is.
   have h_eq : ofHom (t.restrictScalars k) = s := h_uniq _ ⟨ht_lift, ht_var⟩
   exact ext fun r ↦ ConcreteCategory.congr_hom h_eq r
 ```
-<sub>`frag:9b58c985` · L600–628 · uses [`polyEval`](28-polyEval-and-1-more.md#frag-9b5e37db), [`IsSquareZero`](06-IsSquareZero-and-2-more.md#frag-77c70d27)</sub>
+<sub>`frag:9b58c985` · L600–628 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`polyEval`](28-polyEval-and-1-more.md#frag-9b5e37db), [`IsSquareZero`](06-IsSquareZero-and-2-more.md#frag-77c70d27)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

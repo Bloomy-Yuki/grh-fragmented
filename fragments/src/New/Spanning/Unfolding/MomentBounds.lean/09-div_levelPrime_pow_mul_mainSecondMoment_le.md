@@ -38,7 +38,9 @@ content_hash: 4087d1336ce7
 
 **Depends on:**
 - [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 - [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`mainSecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`mainSecondMoment_nonneg`, `two_le_b`](../Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dc83ac6b) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`forty_le_k_mul_numInfPlaces`](../SquareExpansion.lean/23-forty_le_k_mul_numInfPlaces.md#frag-96b94136) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
@@ -63,7 +65,7 @@ lemma div_levelPrime_pow_mul_mainSecondMoment_le [S.IsAdmissible] :
         S.mainSecondMoment ≤
       (S.b ^ (6 * 𝔰.k))⁻¹ ^ #(univ : Finset (S.chosenPlaces 0)) * S.mainSecondMoment / 8 := by
 ```
-<sub>`frag:7b3dde59` · L192–197 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`mainSecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55)</sub>
+<sub>`frag:7b3dde59` · L192–197 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`mainSecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +97,7 @@ TODO(agent): one line saying what this block is.
       field
     _ ≤ _ := by grw [← div_eq_inv_mul, h_eight]
 ```
-<sub>`frag:006ffdaa` · L199–210 · uses [`mainSecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55), [`mainSecondMoment_nonneg`](../Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dc83ac6b), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`forty_le_k_mul_numInfPlaces`](../SquareExpansion.lean/23-forty_le_k_mul_numInfPlaces.md#frag-96b94136), [`two_le_b`](../Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-262aac22)</sub>
+<sub>`frag:006ffdaa` · L199–210 · uses [`mainSecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55), [`mainSecondMoment_nonneg`](../Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dc83ac6b), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`forty_le_k_mul_numInfPlaces`](../SquareExpansion.lean/23-forty_le_k_mul_numInfPlaces.md#frag-96b94136), [`two_le_b`](../Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-262aac22)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

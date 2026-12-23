@@ -37,6 +37,8 @@ content_hash: e3f811b30124
 **Source:** [`src/New/UpperBound/Objects/Parameters.lean` L265–274](../../../../../../src/New/UpperBound/Objects/Parameters.lean#L265-L274) · **File overview:** [Parameters.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`gridSigns`](06-gridSigns-and-1-more.md#frag-761e250e)
 - [`gridDiagEquiv`](15-gridDiagEquiv.md#frag-ca8d00d5)
 - [`gridSigns_true_zero`](13-gridSigns_true_zero.md#frag-e7ed9e4c)
@@ -74,7 +76,7 @@ lemma sumElim_gridSigns_comp_gridDiagEquiv_symm (hj : j ≤ D.m) :
     rw [gridDiagEquiv, Equiv.symm_symm]
     simpa only [min_eq_left hj] using (D.exists_equiv_diagonal_signs (j + 1)).choose_spec
 ```
-<sub>`frag:cc378619` · L265–274 · uses [`gridSigns`](06-gridSigns-and-1-more.md#frag-761e250e), [`gridDiagEquiv`](15-gridDiagEquiv.md#frag-ca8d00d5), [`gridSigns_true_zero`](13-gridSigns_true_zero.md#frag-e7ed9e4c), [`exists_equiv_diagonal_signs`](14-exists_equiv_diagonal_signs.md#frag-5d7d129b)</sub>
+<sub>`frag:cc378619` · L265–274 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridSigns`](06-gridSigns-and-1-more.md#frag-761e250e), [`gridDiagEquiv`](15-gridDiagEquiv.md#frag-ca8d00d5), [`gridSigns_true_zero`](13-gridSigns_true_zero.md#frag-e7ed9e4c), [`exists_equiv_diagonal_signs`](14-exists_equiv_diagonal_signs.md#frag-5d7d129b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

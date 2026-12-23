@@ -133,7 +133,7 @@ conjugate of `D.piMBar`. -/
 noncomputable def taylorScale (D : Data P) : ℂ_[p] :=
   ιₚ (P.periodFactor D.towerExp * conj (D.piMBar : ℂ))
 ```
-<sub>`frag:d46697b1` · L101–104 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`periodFactor`](../../Vacuum/TightFrames.lean/06-areaScale-and-2-more.md#frag-78421937)</sub>
+<sub>`frag:d46697b1` · L101–104 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`periodFactor`](../../Vacuum/TightFrames.lean/06-areaScale-and-2-more.md#frag-78421937)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

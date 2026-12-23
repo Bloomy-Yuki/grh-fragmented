@@ -46,6 +46,8 @@ content_hash: fb2261a7dcaf
 - [`adelicSum`](04-adelicSum.md#frag-6dd420eb)
 - [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`vacuumFn`](../WeilData.lean/06-vacuumFn.md#frag-8520e30c) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`OrthogonalSum.isVacuum`](../WeilOperators.lean/23-OrthogonalSum.isVacuum.md#frag-54d30e44) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`G.toUnitary`](../../../Adelic/Unitary/Defs.lean/23-G.toUnitary.md#frag-121eb792) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
@@ -159,7 +161,7 @@ the measure `New.vacuumMeasure`: it is the product of a real and a finite vacuum
 instance isVacuum_vacuumFn : (adelicHeisenberg E s).IsVacuum vacuumMeasure vacuumFn :=
   (adelicSum E s).isVacuum
 ```
-<sub>`frag:6a9ce06a` · L172–176 · uses [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`vacuumMeasure`](#frag-cabd9388), [`vacuumFn`](../WeilData.lean/06-vacuumFn.md#frag-8520e30c), [`adelicSum`](04-adelicSum.md#frag-6dd420eb)</sub>
+<sub>`frag:6a9ce06a` · L172–176 · uses [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`vacuumMeasure`](#frag-cabd9388), [`vacuumFn`](../WeilData.lean/06-vacuumFn.md#frag-8520e30c), [`adelicSum`](04-adelicSum.md#frag-6dd420eb), [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a), [`OrthogonalSum.isVacuum`](../WeilOperators.lean/23-OrthogonalSum.isVacuum.md#frag-54d30e44)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

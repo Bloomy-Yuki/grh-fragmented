@@ -37,6 +37,7 @@ content_hash: 61f10fb418fe
 
 **Depends on:**
 - [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -53,7 +54,7 @@ content_hash: 61f10fb418fe
 /-- The space k_w^n over the finite residue field has finitely many subspaces. -/
 instance : Fintype (Submodule (ResField w) (n → ResField w)) := .ofFinite _
 ```
-<sub>`frag:68dbf9c6` · L481–482 · uses [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94)</sub>
+<sub>`frag:68dbf9c6` · L481–482 · uses [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

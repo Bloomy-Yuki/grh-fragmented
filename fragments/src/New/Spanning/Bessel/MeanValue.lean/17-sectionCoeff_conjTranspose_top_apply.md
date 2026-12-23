@@ -38,6 +38,7 @@ content_hash: 713fcecd16a8
 
 **Depends on:**
 - [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`sectionCoeff`, `diagLast`](../GramSection.lean/04-diagLast-and-3-more.md#frag-a3956b9c) · `src/New/Spanning/Bessel/GramSection.lean`
 - [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) · `src/Lib/General/Groups/BesselGroups.lean`
 
@@ -62,7 +63,7 @@ theorem sectionCoeff_conjTranspose_top_apply (Z : 𝔰.FrameMatrix) (b : Fin (�
   induction b using lastCases <;>
     simp [sectionCoeff, diagLast, Matrix.mul_assoc, (castSucc_lt_last _).ne']
 ```
-<sub>`frag:69e44494` · L441–447 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`sectionCoeff`](../GramSection.lean/04-diagLast-and-3-more.md#frag-a3956b9c), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`diagLast`](../GramSection.lean/04-diagLast-and-3-more.md#frag-488d1ab5)</sub>
+<sub>`frag:69e44494` · L441–447 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`sectionCoeff`](../GramSection.lean/04-diagLast-and-3-more.md#frag-a3956b9c), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`diagLast`](../GramSection.lean/04-diagLast-and-3-more.md#frag-488d1ab5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: 7befd35ae1cb
 
 **Depends on:**
 - [`HasLineFormula`](../../../Cohomology/ProjectiveLine/ChernClass.lean/60-HasLineFormula.md#frag-73841b01) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`TorsionCoeff`](../../../Cohomology/TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`restrictAlong`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -72,7 +74,7 @@ lemma integrate_naturality (hM' : M'.HasLineFormula) {T : AbFunctor C'}
     ∀ x : TotalH (elementsProj (projLineAlong g) ⋙ S) (elementsProj (projLineAlong g) ⋙ M.functor),
       f (h.integrate x) = hM'.integrate (f' x) := by
 ```
-<sub>`frag:c761de93` · L485–496 · uses [`HasLineFormula`](../../../Cohomology/ProjectiveLine/ChernClass.lean/60-HasLineFormula.md#frag-73841b01), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`restrictAlong`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`elementsProj`](../../../Cohomology/TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f), [`projLineAlong`](../../../Cohomology/ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-32d127c0), [`lerayHirsch`](../../../Cohomology/LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-7e081fa4), [`lineBasis`](../../../Cohomology/ProjectiveLine/ChernClass.lean/58-cupClass-and-2-more.md#frag-5c531f3b) +1 more</sub>
+<sub>`frag:c761de93` · L485–496 · uses [`HasLineFormula`](../../../Cohomology/ProjectiveLine/ChernClass.lean/60-HasLineFormula.md#frag-73841b01), [`TorsionCoeff`](../../../Cohomology/TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`restrictAlong`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`elementsProj`](../../../Cohomology/TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f), [`projLineAlong`](../../../Cohomology/ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-32d127c0) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ TODO(agent): one line saying what this block is.
   rw [← h_fam w]
   simp [integrate]
 ```
-<sub>`frag:293a8495` · L498–504 · uses [`lerayHirsch`](../../../Cohomology/LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-7e081fa4), [`lineBasis`](../../../Cohomology/ProjectiveLine/ChernClass.lean/58-cupClass-and-2-more.md#frag-5c531f3b), [`integrate`](15-integrate.md#frag-92daba1b)</sub>
+<sub>`frag:293a8495` · L498–504 · uses [`lerayHirsch`](../../../Cohomology/LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-7e081fa4), [`lineBasis`](../../../Cohomology/ProjectiveLine/ChernClass.lean/58-cupClass-and-2-more.md#frag-5c531f3b), [`TorsionCoeff`](../../../Cohomology/TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`HasLineFormula`](../../../Cohomology/ProjectiveLine/ChernClass.lean/60-HasLineFormula.md#frag-73841b01), [`integrate`](15-integrate.md#frag-92daba1b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

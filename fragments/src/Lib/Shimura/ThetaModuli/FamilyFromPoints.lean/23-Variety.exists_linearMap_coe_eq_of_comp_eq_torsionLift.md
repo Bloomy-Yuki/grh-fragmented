@@ -44,8 +44,9 @@ content_hash: 65a2016409f7
 - [`ThetaTorus`](../PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`New.IsSeparatingFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-87297b4b) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
 - [`ModuleObj`](../../AbelianScheme/Basic.lean/03-ModuleObj.md#frag-97bb3d1b) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
+- [`PeriodMap.intAction`](../PELThetaTori.lean/21-PeriodMap.intAction.md#frag-47a7dcba) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`periodLattice`, `torsionLift`](../PELThetaTori.lean/23-latticeOver-and-4-more.md#frag-7ad7feb2) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`hom_ext`](../../../General/Geometry/DenseComplexPoints.lean/07-hom_ext.md#frag-8bd6a23d) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
-- [`torsionLift`](../PELThetaTori.lean/23-latticeOver-and-4-more.md#frag-c34e8c85) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`toRealVectors_smul`](../../Uniformisation/AdelicFrames.lean/21-ker_frameTorsionClass_one-and-6-more.md#frag-fcb50efb) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 
 **Used by:**
@@ -77,7 +78,7 @@ lemma Variety.exists_linearMap_coe_eq_of_comp_eq_torsionLift {E : Type} [Field E
       toUnit (Over.mk (η i)) ≫ σ l = e i ((x i).torsionLift l)) :
     ∃ ς : D.levelTorsion →ₗ[𝓞 E] (𝟙_ (Over S) ⟶ A), ⇑ς = σ := by
 ```
-<sub>`frag:aebc04ac` · L945–959 · uses [`CMBase`](../../Uniformisation/AdelicFrames.lean/02-CMBase.md#frag-92afa7d9), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ThetaTorus`](../PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`New.IsSeparatingFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-87297b4b), [`ModuleObj`](../../AbelianScheme/Basic.lean/03-ModuleObj.md#frag-97bb3d1b), [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff)</sub>
+<sub>`frag:aebc04ac` · L945–959 · uses [`CMBase`](../../Uniformisation/AdelicFrames.lean/02-CMBase.md#frag-92afa7d9), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ThetaTorus`](../PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`New.IsSeparatingFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-87297b4b), [`ModuleObj`](../../AbelianScheme/Basic.lean/03-ModuleObj.md#frag-97bb3d1b), [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +108,7 @@ TODO(agent): one line saying what this block is.
     exact he_lattice i _ ⟨_, by simp, rfl⟩
   exact ⟨⟨⟨σ, hσ_add⟩, hσ_smul⟩, rfl⟩
 ```
-<sub>`frag:87e69690` · L961–970 · uses [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`hom_ext`](../../../General/Geometry/DenseComplexPoints.lean/07-hom_ext.md#frag-8bd6a23d), [`torsionLift`](../PELThetaTori.lean/23-latticeOver-and-4-more.md#frag-c34e8c85), [`toRealVectors_smul`](../../Uniformisation/AdelicFrames.lean/21-ker_frameTorsionClass_one-and-6-more.md#frag-fcb50efb)</sub>
+<sub>`frag:87e69690` · L961–970 · uses [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`hom_ext`](../../../General/Geometry/DenseComplexPoints.lean/07-hom_ext.md#frag-8bd6a23d), [`torsionLift`](../PELThetaTori.lean/23-latticeOver-and-4-more.md#frag-c34e8c85), [`PeriodMap.intAction`](../PELThetaTori.lean/21-PeriodMap.intAction.md#frag-47a7dcba), [`toRealVectors_smul`](../../Uniformisation/AdelicFrames.lean/21-ker_frameTorsionClass_one-and-6-more.md#frag-fcb50efb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

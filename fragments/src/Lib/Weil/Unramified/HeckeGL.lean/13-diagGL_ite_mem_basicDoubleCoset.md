@@ -36,6 +36,8 @@ content_hash: 70c4ba2f3295
 **Source:** [`src/Lib/Weil/Unramified/HeckeGL.lean` L251–261](../../../../../../src/Lib/Weil/Unramified/HeckeGL.lean#L251-L261) · **File overview:** [HeckeGL.lean](README.md)
 
 **Depends on:**
+- [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da) · `src/Lib/Adelic/Unitary/Defs.lean`
 
@@ -65,7 +67,7 @@ lemma diagGL_ite_mem_basicDoubleCoset (hϖ : v ϖ.val = exp (-1)) (s : Finset n)
   simp +decide [basicDoubleCoset, -coe_units_inv, ← map_inv, diagonal_apply, apply_ite, hϖ,
     ite_apply]
 ```
-<sub>`frag:c6b5c043` · L251–261 · uses [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da)</sub>
+<sub>`frag:c6b5c043` · L251–261 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

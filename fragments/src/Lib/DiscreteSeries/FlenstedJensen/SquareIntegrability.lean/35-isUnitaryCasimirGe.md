@@ -38,6 +38,7 @@ content_hash: a21b8a8a3db4
 
 **Depends on:**
 - [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsUnitaryCasimirGe`](../../Rigidity/RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`HCParam.dsAction`](12-HCParam.DsModule-and-2-more.md#frag-741b23f9)
 - [`isDerivedAction_toL2`](28-isDerivedAction_toL2.md#frag-3b158337)
@@ -72,7 +73,7 @@ theorem isUnitaryCasimirGe (hg : l.HasLargeGap A) : IsUnitaryCasimirGe l l.dsAct
   -- the Casimir operator is central, so it acts on the whole module by its eigenvalue on `c_λ`
   simp [dsAction, casimirK_generatedModule casimir_dsCoeffSmooth, sq]
 ```
-<sub>`frag:7d91e327` · L784–790 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`IsUnitaryCasimirGe`](../../Rigidity/RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531), [`HCParam.dsAction`](12-HCParam.DsModule-and-2-more.md#frag-741b23f9), [`isDerivedAction_toL2`](28-isDerivedAction_toL2.md#frag-3b158337), [`New.isUnitaryRep_rightRegularL2`](03-New.isUnitaryRep_rightRegularL2.md#frag-22d74342), [`casimirK_generatedModule`](../../Rigidity/RepresentationsAndCasimirs.lean/18-casimirK_generatedModule.md#frag-429e2df5), [`casimir_dsCoeffSmooth`](../CasimirEigenfunction.lean/36-casimir_dsCoeffSmooth.md#frag-e49a3e5d)</sub>
+<sub>`frag:7d91e327` · L784–790 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsUnitaryCasimirGe`](../../Rigidity/RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531), [`HCParam.dsAction`](12-HCParam.DsModule-and-2-more.md#frag-741b23f9), [`isDerivedAction_toL2`](28-isDerivedAction_toL2.md#frag-3b158337), [`New.isUnitaryRep_rightRegularL2`](03-New.isUnitaryRep_rightRegularL2.md#frag-22d74342), [`casimirK_generatedModule`](../../Rigidity/RepresentationsAndCasimirs.lean/18-casimirK_generatedModule.md#frag-429e2df5), [`casimir_dsCoeffSmooth`](../CasimirEigenfunction.lean/36-casimir_dsCoeffSmooth.md#frag-e49a3e5d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

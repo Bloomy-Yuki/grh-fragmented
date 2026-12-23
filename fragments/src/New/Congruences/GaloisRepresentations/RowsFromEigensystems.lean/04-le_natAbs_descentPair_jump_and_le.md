@@ -38,6 +38,8 @@ content_hash: 6769df251ff7
 
 **Depends on:**
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`E`, `k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`t`, `gap`, `halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`targetParameter`](../../../Reduction/Data/LevelAndTwists.lean/10-targetParameter.md#frag-81a1782a) · `src/New/Reduction/Data/LevelAndTwists.lean`
@@ -73,7 +75,7 @@ lemma le_natAbs_descentPair_jump_and_le {j : ℕ} (hj : j ∈ D.LiftIndex) (σ :
       cmSign σ * (D.targetParameter (InfinitePlace.mk σ) q + D.liftWeight j (InfinitePlace.mk σ))) :
     D.gap ≤ 4 * u.natAbs ∧ u.natAbs ≤ 2 * D.m * D.gap := by
 ```
-<sub>`frag:eb0b6f48` · L90–100 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`targetParameter`](../../../Reduction/Data/LevelAndTwists.lean/10-targetParameter.md#frag-81a1782a), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6)</sub>
+<sub>`frag:eb0b6f48` · L90–100 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`targetParameter`](../../../Reduction/Data/LevelAndTwists.lean/10-targetParameter.md#frag-81a1782a), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +115,7 @@ TODO(agent): one line saying what this block is.
     rw [hσ] at hu
     omega
 ```
-<sub>`frag:de3932f3` · L102–121 · uses [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`r_add_one`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-7f5f3d10), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25), [`k_add_t_add_one_le_halfGap`](../../../Reduction/Data/Magnitudes.lean/34-k_add_t_add_one_le_halfGap.md#frag-89b74f03), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`targetParameter_eq`](../../../Reduction/Data/LevelAndTwists.lean/11-targetParameter_eq.md#frag-cb3e895b), [`liftWeight_eq`](../../../Reduction/Data/Magnitudes.lean/05-cast_a-and-9-more.md#frag-7abb7ccf)</sub>
+<sub>`frag:de3932f3` · L102–121 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`r_add_one`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-7f5f3d10), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25), [`k_add_t_add_one_le_halfGap`](../../../Reduction/Data/Magnitudes.lean/34-k_add_t_add_one_le_halfGap.md#frag-89b74f03), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

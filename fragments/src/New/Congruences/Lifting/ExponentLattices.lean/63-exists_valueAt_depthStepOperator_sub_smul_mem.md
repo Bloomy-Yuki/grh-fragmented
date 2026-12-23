@@ -38,8 +38,12 @@ content_hash: 51ff4b3158fc
 
 **Depends on:**
 - [`galMonoid`, `zTau`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`kisinLoc`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-4f2a9c77) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`forms`, `Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-dfd51aea) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`localFieldOf`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/19-localFieldOf.md#frag-662c297b) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`valueAt`](../../../../Lib/PadicHodge/Kisin/Modules.lean/15-valueAt.md#frag-4ebf202c) · `src/Lib/PadicHodge/Kisin/Modules.lean`
@@ -91,7 +95,7 @@ lemma exists_valueAt_depthStepOperator_sub_smul_mem {n : ℤ} (a : ℕ) (hn : n 
       valueAt a μ (L.depthStepOperator (cost a n) υ ![t] x) - p ^ cost a n • (c : BdR) ∈
         hodgeFil (n + 1) := by
 ```
-<sub>`frag:53affb31` · L1199–1213 · uses [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`kisinLoc`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-4f2a9c77), [`forms`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-dfd51aea), [`localFieldOf`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/19-localFieldOf.md#frag-662c297b), [`valueAt`](../../../../Lib/PadicHodge/Kisin/Modules.lean/15-valueAt.md#frag-4ebf202c), [`hodgeFil`](../../../../Lib/PadicHodge/TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e), [`depthStepOperator`](61-depthStepOperator.md#frag-a73945a4) +2 more</sub>
+<sub>`frag:53affb31` · L1199–1213 · uses [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`kisinLoc`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-4f2a9c77), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`forms`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-dfd51aea) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -144,7 +148,7 @@ TODO(agent): one line saying what this block is.
   exact add_mem (by simpa only [zero_add] using mul_mem_hodgeFil hυ h_cancel)
     (mul_mem_hodgeFil h_close (phiInvToBdR_mem_hodgeFil_one_iff.2 h_cost))
 ```
-<sub>`frag:693c16f8` · L1215–1247 · uses [`exists_isDepthStep`](08-exists_isDepthStep.md#frag-d71011cc), [`BdR`](../../../../Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`valueAt`](../../../../Lib/PadicHodge/Kisin/Modules.lean/15-valueAt.md#frag-4ebf202c), [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`zTauUnit`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-9c13fba2), [`KummerChart.valueField`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/12-phiInvToBdR-and-1-more.md#frag-c9092447), [`valueAt_mem_valueField`](43-valueAt_mem_valueField.md#frag-f1e8e2b0), [`phiInvToBdR`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/12-phiInvToBdR-and-1-more.md#frag-3fcd5eac) +14 more</sub>
+<sub>`frag:693c16f8` · L1215–1247 · uses [`exists_isDepthStep`](08-exists_isDepthStep.md#frag-d71011cc), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`BdR`](../../../../Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`valueAt`](../../../../Lib/PadicHodge/Kisin/Modules.lean/15-valueAt.md#frag-4ebf202c), [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

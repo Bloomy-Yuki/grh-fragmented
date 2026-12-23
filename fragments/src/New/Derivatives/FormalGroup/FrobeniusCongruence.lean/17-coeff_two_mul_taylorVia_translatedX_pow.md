@@ -40,6 +40,7 @@ content_hash: 954ea65b161b
 - [`PrimeSevenModEight`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`translatedX`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`X_sq_dvd_taylorVia_translatedX`](../../../../Lib/CM/Integrality/LogTheta.lean/14-X_sq_dvd_taylorVia_translatedX.md#frag-970bd304) · `src/Lib/CM/Integrality/LogTheta.lean`
 - [`coeff_two_taylorVia_translatedX`](../../../../Lib/CM/Integrality/LogTheta.lean/15-coeff_two_taylorVia_translatedX.md#frag-9791d0b4) · `src/Lib/CM/Integrality/LogTheta.lean`
 
@@ -67,7 +68,7 @@ lemma coeff_two_mul_taylorVia_translatedX_pow (m : ℕ) :
     simpa [hu, coeff_X_pow_mul'] using C.coeff_two_taylorVia_translatedX (p := p)
   simp [hu, mul_pow, ← pow_mul, coeff_X_pow_mul', hu_one]
 ```
-<sub>`frag:11d24992` · L396–405 · uses [`PrimeSevenModEight`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`X_sq_dvd_taylorVia_translatedX`](../../../../Lib/CM/Integrality/LogTheta.lean/14-X_sq_dvd_taylorVia_translatedX.md#frag-970bd304), [`coeff_two_taylorVia_translatedX`](../../../../Lib/CM/Integrality/LogTheta.lean/15-coeff_two_taylorVia_translatedX.md#frag-9791d0b4)</sub>
+<sub>`frag:11d24992` · L396–405 · uses [`PrimeSevenModEight`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`X_sq_dvd_taylorVia_translatedX`](../../../../Lib/CM/Integrality/LogTheta.lean/14-X_sq_dvd_taylorVia_translatedX.md#frag-970bd304), [`coeff_two_taylorVia_translatedX`](../../../../Lib/CM/Integrality/LogTheta.lean/15-coeff_two_taylorVia_translatedX.md#frag-9791d0b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

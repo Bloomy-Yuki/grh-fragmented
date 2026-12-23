@@ -37,12 +37,18 @@ content_hash: 8ea0e0e647b6
 **Source:** [`src/Lib/Shimura/ComplexTheta/DimensionFormula.lean` L220–251](../../../../../../src/Lib/Shimura/ComplexTheta/DimensionFormula.lean#L220-L251) · **File overview:** [DimensionFormula.lean](README.md)
 
 **Depends on:**
-- [`RealComplexForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`IsPosRiemann`](../AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`ThetaTori.LatticeForm`, `RealComplexForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert.linearPart_symm`](04-IsAppellHumbert.linearPart_symm.md#frag-674108a2)
-- [`riemannForm_def`](../AppellHumbertData.lean/08-riemannForm_def.md#frag-fc5d4edb) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`riemannForm_def`](../AppellHumbertData.lean/08-riemannForm_def.md#frag-fc5d4edb) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`IsAppellHumbert.poincareSeries_mem_thetaSpace_and_quotMean`](03-IsAppellHumbert.poincareSeries_mem_thetaSpace_and_quotMean.md#frag-db22c1f5)
+- [`IsAppellHumbert.poincareSeries`](../AppellHumbertData.lean/15-instance-h-IsPosRiemann-B-NeZero-n-IsPosRiemann-n-and-2-more.md#frag-a5b6212a) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`IsAppellHumbert.exp_mul_mem_thetaSpace`](../AppellHumbertData.lean/25-IsAppellHumbert.exp_mul_mem_thetaSpace.md#frag-fb3b291d) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`RealComplexForm.riemannForm`](../AppellHumbertData.lean/07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
+- [`exists_odd_mem_thetaSpace_deriv_eq_one`](../../../CM/Sigma/Basic.lean/28-exists_odd_mem_thetaSpace_deriv_eq_one.md#frag-7854b104) · `src/Lib/CM/Sigma/Basic.lean`
 - [`IsAppellHumbert.finite_thetaSpace`](16-IsAppellHumbert.finite_thetaSpace.md#frag-b38c6732)
 - [`IsAppellHumbert.finrank_thetaSpace_pos`](17-IsAppellHumbert.finrank_thetaSpace_pos.md#frag-1b57f222)
 - [`IsAppellHumbert.linearIndependent_thetaShiftEnd_out`](18-IsAppellHumbert.linearIndependent_thetaShiftEnd_out.md#frag-8d28f98e)
@@ -64,7 +70,7 @@ include hp
 there is a nonzero theta function of type (B, χ). -/
 lemma IsAppellHumbert.exists_mem_thetaSpace_ne_zero : ∃ f ∈ B.thetaSpace χ, f ≠ 0 := by
 ```
-<sub>`frag:e1a769ac` · L220–224</sub>
+<sub>`frag:e1a769ac` · L220–224 · uses [`IsPosRiemann`](../AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +116,7 @@ TODO(agent): one line saying what this block is.
     hB'.exp_mul_mem_thetaSpace hB h_riem (fun _ _ ↦ rfl) (series_mem w)
   exact ⟨_, mem, fun h_zero ↦ mul_ne_zero (exp_ne_zero _) hw (congrFun h_zero w)⟩
 ```
-<sub>`frag:277d3fd5` · L226–251 · uses [`RealComplexForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a), [`IsAppellHumbert.linearPart_symm`](04-IsAppellHumbert.linearPart_symm.md#frag-674108a2), [`riemannForm_def`](../AppellHumbertData.lean/08-riemannForm_def.md#frag-fc5d4edb), [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806)</sub>
+<sub>`frag:277d3fd5` · L226–251 · uses [`RealComplexForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a), [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert.linearPart_symm`](04-IsAppellHumbert.linearPart_symm.md#frag-674108a2), [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`riemannForm_def`](../AppellHumbertData.lean/08-riemannForm_def.md#frag-fc5d4edb), [`IsPosRiemann`](../AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`IsAppellHumbert.poincareSeries_mem_thetaSpace_and_quotMean`](03-IsAppellHumbert.poincareSeries_mem_thetaSpace_and_quotMean.md#frag-db22c1f5), [`IsAppellHumbert.poincareSeries`](../AppellHumbertData.lean/15-instance-h-IsPosRiemann-B-NeZero-n-IsPosRiemann-n-and-2-more.md#frag-a5b6212a) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

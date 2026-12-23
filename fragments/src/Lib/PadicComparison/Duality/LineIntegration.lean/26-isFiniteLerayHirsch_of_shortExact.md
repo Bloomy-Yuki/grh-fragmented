@@ -40,6 +40,7 @@ content_hash: bf8b5ee46db8
 - [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`TestOver`, `locConstAlong`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`IsFiniteLerayHirsch`](24-IsFiniteLerayHirsch.md#frag-4dd12d51)
+- [`ComparedTheory`](18-ComparedTheory.md#frag-f80e9b25)
 - [`exact_triangle`](../../../Cohomology/Hodge/CupProduct.lean/23-exact_triangle.md#frag-caff1ded) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`finite_of_exact`](23-finite_of_exact.md#frag-6c6df3e0)
@@ -68,7 +69,7 @@ lemma isFiniteLerayHirsch_of_shortExact {X : ShortComplex (AbFunctor (TestOver A
       (h_good₃ : D.IsFiniteLerayHirsch X.X₃) :
     D.IsFiniteLerayHirsch X.X₁ := by
 ```
-<sub>`frag:6a0c281f` · L681–686 · uses [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`IsFiniteLerayHirsch`](24-IsFiniteLerayHirsch.md#frag-4dd12d51)</sub>
+<sub>`frag:6a0c281f` · L681–686 · uses [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`IsFiniteLerayHirsch`](24-IsFiniteLerayHirsch.md#frag-4dd12d51), [`ComparedTheory`](18-ComparedTheory.md#frag-f80e9b25)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +104,7 @@ TODO(agent): one line saying what this block is.
         (isLerayHirschBasis_iff_allBijective_truncMap.mp h_bij₃) (n + 1)
   exact ⟨isLerayHirschBasis_iff_allBijective_truncMap.mpr h_trunc₁, h_fin₁⟩
 ```
-<sub>`frag:7d7c7878` · L688–702 · uses [`exact_triangle`](../../../Cohomology/Hodge/CupProduct.lean/23-exact_triangle.md#frag-caff1ded), [`locConstAlong`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-e376fe5f), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`finite_of_exact`](23-finite_of_exact.md#frag-6c6df3e0), [`truncMap`](../../../Cohomology/LerayHirsch.lean/08-truncMap.md#frag-9a798202), [`degreeTrunc_comp_lerayHirsch`](../../../Cohomology/LerayHirsch.lean/07-degreeTrunc_comp_precomp-and-1-more.md#frag-2469ee69), [`lerayHirsch.longExact_hom`](../../../Cohomology/LerayHirsch.lean/12-lerayHirsch.longExact_hom.md#frag-3138d666) +1 more</sub>
+<sub>`frag:7d7c7878` · L688–702 · uses [`exact_triangle`](../../../Cohomology/Hodge/CupProduct.lean/23-exact_triangle.md#frag-caff1ded), [`locConstAlong`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-e376fe5f), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`finite_of_exact`](23-finite_of_exact.md#frag-6c6df3e0), [`truncMap`](../../../Cohomology/LerayHirsch.lean/08-truncMap.md#frag-9a798202), [`degreeTrunc_comp_lerayHirsch`](../../../Cohomology/LerayHirsch.lean/07-degreeTrunc_comp_precomp-and-1-more.md#frag-2469ee69), [`ComparedTheory`](18-ComparedTheory.md#frag-f80e9b25) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

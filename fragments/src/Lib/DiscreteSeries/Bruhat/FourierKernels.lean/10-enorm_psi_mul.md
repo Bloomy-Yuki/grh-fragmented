@@ -35,7 +35,8 @@ content_hash: "87e972327329"
 <!-- frag:links -->
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean` L172–178](../../../../../../src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean#L172-L178) · **File overview:** [FourierKernels.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 
 **Used by:**
 - [`enorm_integral_fourier_sq_le`](19-enorm_integral_fourier_sq_le.md#frag-ec9874c8)
@@ -59,7 +60,7 @@ omit [Fintype κ] [Fintype n] in
 lemma enorm_psi_mul (x : A) (z : ℂ) : ‖P.ψ x * z‖ₑ = ‖z‖ₑ := by
   simp [← ofReal_norm (P.ψ x), norm_psi]
 ```
-<sub>`frag:f9691714` · L172–178</sub>
+<sub>`frag:f9691714` · L172–178 · uses [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

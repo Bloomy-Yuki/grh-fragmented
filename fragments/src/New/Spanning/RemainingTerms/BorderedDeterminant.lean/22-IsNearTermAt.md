@@ -39,6 +39,7 @@ content_hash: 7999ec556c0c
 - [`Classes`, `G`, `ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`reducedImage`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-09660af1) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`IsNearRepresentative`](21-frameMiddle-and-9-more.md#frag-7e0802c6)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 
@@ -67,7 +68,7 @@ def IsNearTermAt (c : S.Classes) (t : S.reducedImage besselS) (p : S.Classes × 
   (S.IsNearRepresentative c p.1 p.2 ∧ ∃ j : Fin (𝔰.ϱ + 2), S.HasCellRank j p.2) ∧
     ∃ s : S.ResidueGL, p.2 ∈ S.termsOver c s p.1 ∧ (Subgroup.groupEquivQuotientProdSubgroup s).2 = t
 ```
-<sub>`frag:acf7713b` · L502–509 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`reducedImage`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`IsNearRepresentative`](21-frameMiddle-and-9-more.md#frag-7e0802c6), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56)</sub>
+<sub>`frag:acf7713b` · L502–509 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`reducedImage`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`IsNearRepresentative`](21-frameMiddle-and-9-more.md#frag-7e0802c6), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

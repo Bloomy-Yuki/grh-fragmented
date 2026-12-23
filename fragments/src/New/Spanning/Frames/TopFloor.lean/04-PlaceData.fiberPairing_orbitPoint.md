@@ -38,12 +38,13 @@ content_hash: 80b36db12edd
 
 **Depends on:**
 - [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`, `Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`PlaceData.IntermediateGroup`](../BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`_root_.New.Shape.Form.floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-bfb03d0f) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`PlaceData.fiberPairing`](02-PlaceData.fiberPairing.md#frag-c618f141)
 - [`orbitPoint`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
-- [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`PlaceData.scaledOrbitalIntegral`](../TopCorrelation.lean/11-PlaceData.scaledOrbitalIntegral.md#frag-eafef6d8) · `src/New/Spanning/Frames/TopCorrelation.lean`
 - [`Shape.Form.besselH`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/43-Shape.Form.besselH-and-1-more.md#frag-b91592b2) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`mul_inv_mem_besselH_of_orbitPoint_eq`](03-mul_inv_mem_besselH_of_orbitPoint_eq.md#frag-4b08928e)
@@ -78,7 +79,7 @@ lemma PlaceData.fiberPairing_orbitPoint {F : PlaceData ι T (m + 1)} (Z : F.Inte
       ∫ k : T.G, ⟪scaledOrbitalIntegral Z p (k * l),
         scaledOrbitalIntegral Z q (k * l)⟫_ℂ ∂F.measureH := by
 ```
-<sub>`frag:d34bbb90` · L82–90 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`PlaceData.IntermediateGroup`](../BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`_root_.New.Shape.Form.floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-bfb03d0f), [`PlaceData.fiberPairing`](02-PlaceData.fiberPairing.md#frag-c618f141), [`orbitPoint`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`PlaceData.scaledOrbitalIntegral`](../TopCorrelation.lean/11-PlaceData.scaledOrbitalIntegral.md#frag-eafef6d8)</sub>
+<sub>`frag:d34bbb90` · L82–90 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData.IntermediateGroup`](../BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`_root_.New.Shape.Form.floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-bfb03d0f), [`PlaceData.fiberPairing`](02-PlaceData.fiberPairing.md#frag-c618f141), [`orbitPoint`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +113,7 @@ TODO(agent): one line saying what this block is.
     _ = ∫ k, f (k * l) ∂F.measureH :=
       h_pres.integral_comp (measurableEmbedding_mulRight _) fun k ↦ f (k * l)
 ```
-<sub>`frag:a110d282` · L92–105 · uses [`_root_.New.Shape.Form.floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-bfb03d0f), [`orbitPoint`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form.besselH`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/43-Shape.Form.besselH-and-1-more.md#frag-b91592b2), [`mul_inv_mem_besselH_of_orbitPoint_eq`](03-mul_inv_mem_besselH_of_orbitPoint_eq.md#frag-4b08928e), [`measureH_mconv_dirac`](../Levels.lean/03-ae_topFloorMeasure_mem_floorGroup-and-4-more.md#frag-bf6167ed), [`PlaceData.scaledOrbitalIntegral`](../TopCorrelation.lean/11-PlaceData.scaledOrbitalIntegral.md#frag-eafef6d8) +1 more</sub>
+<sub>`frag:a110d282` · L92–105 · uses [`_root_.New.Shape.Form.floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-bfb03d0f), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`orbitPoint`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form.besselH`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/43-Shape.Form.besselH-and-1-more.md#frag-b91592b2), [`mul_inv_mem_besselH_of_orbitPoint_eq`](03-mul_inv_mem_besselH_of_orbitPoint_eq.md#frag-4b08928e) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

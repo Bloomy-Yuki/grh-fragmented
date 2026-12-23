@@ -38,9 +38,13 @@ content_hash: a8f2bab154cc
 
 **Depends on:**
 - [`IsTurn`](04-IsTurn.md#frag-327aac28)
+- [`Corner`](02-Corner.md#frag-3a539caa)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`GridNode`, `NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`EdgeTuple`, `tuplesOn`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`oldEdges`](03-oldEdges-and-2-more.md#frag-e05b220a)
-- [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`oldTuple`](05-oldMatrix-and-9-more.md#frag-e8b70589)
 - [`sum_tuplesOn_insert`](../PathData.lean/34-sum_tuplesOn_insert.md#frag-ab8b59d1) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
@@ -73,7 +77,7 @@ lemma sum_tuplesOn_oldEdges (hc : c.IsTurn ϑ w) (F : EdgeTuple ϑ → ℂ) :
       ∑ y : Matrix (D.NodeIndex c.fst ⊕ B) (D.NodeIndex c.low) (gridModulus ϑ).ResidueRing,
         ∑ v : Matrix B T (gridModulus ϑ).ResidueRing, F (c.oldTuple S y v) := by
 ```
-<sub>`frag:3d4b9986` · L277–288 · uses [`IsTurn`](04-IsTurn.md#frag-327aac28), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`tuplesOn`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-7e697bf2), [`oldEdges`](03-oldEdges-and-2-more.md#frag-e05b220a), [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`oldTuple`](05-oldMatrix-and-9-more.md#frag-e8b70589)</sub>
+<sub>`frag:3d4b9986` · L277–288 · uses [`IsTurn`](04-IsTurn.md#frag-327aac28), [`Corner`](02-Corner.md#frag-3a539caa), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`GridNode`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`tuplesOn`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-7e697bf2) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +105,7 @@ TODO(agent): one line saying what this block is.
   rw [← (reindex c.sndEquiv c.lowEquiv).sum_comp, sum_eq_sum_fromCols, sum_comm]
   simp [oldTuple]
 ```
-<sub>`frag:f43aef59` · L290–297 · uses [`sum_tuplesOn_insert`](../PathData.lean/34-sum_tuplesOn_insert.md#frag-ab8b59d1), [`lowExt_notMem`](06-oldColumn_oldTuple-and-9-more.md#frag-4ec58ec8), [`low_notMem`](06-oldColumn_oldTuple-and-9-more.md#frag-4ca37222), [`sum_eq_sum_fromRows`](../../Chain/SquareLaw.lean/04-sum_eq_sum_fromRows-and-3-more.md#frag-18c9fcb7), [`sum_eq_sum_fromCols`](../../Chain/SquareLaw.lean/04-sum_eq_sum_fromRows-and-3-more.md#frag-b5671a3f), [`oldTuple`](05-oldMatrix-and-9-more.md#frag-e8b70589)</sub>
+<sub>`frag:f43aef59` · L290–297 · uses [`sum_tuplesOn_insert`](../PathData.lean/34-sum_tuplesOn_insert.md#frag-ab8b59d1), [`lowExt_notMem`](06-oldColumn_oldTuple-and-9-more.md#frag-4ec58ec8), [`low_notMem`](06-oldColumn_oldTuple-and-9-more.md#frag-4ca37222), [`sum_eq_sum_fromRows`](../../Chain/SquareLaw.lean/04-sum_eq_sum_fromRows-and-3-more.md#frag-18c9fcb7), [`Corner`](02-Corner.md#frag-3a539caa), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`sum_eq_sum_fromCols`](../../Chain/SquareLaw.lean/04-sum_eq_sum_fromRows-and-3-more.md#frag-b5671a3f) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

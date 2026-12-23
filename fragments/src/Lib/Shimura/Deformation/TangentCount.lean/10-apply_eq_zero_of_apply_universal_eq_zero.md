@@ -38,6 +38,9 @@ content_hash: ea650e531537
 
 **Depends on:**
 - [`placeTorsion`, `placeTorsionMap`](../../CongruenceRelation/KernelReduction.lean/06-placeTorsion-and-1-more.md#frag-2535d930) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`placeTorsionMap_comp`](../../CongruenceRelation/KernelReduction.lean/07-placeTorsionMap_comp.md#frag-16d3d6b9) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
 
@@ -73,7 +76,7 @@ lemma apply_eq_zero_of_apply_universal_eq_zero {B : Type} [CommRing B] [Algebra 
     (y : placeTorsion x C) :
     f C y l = 0 := by
 ```
-<sub>`frag:9374723a` · L330–347 · uses [`placeTorsion`](../../CongruenceRelation/KernelReduction.lean/06-placeTorsion-and-1-more.md#frag-2535d930), [`placeTorsionMap`](../../CongruenceRelation/KernelReduction.lean/06-placeTorsion-and-1-more.md#frag-7cab8159), [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b)</sub>
+<sub>`frag:9374723a` · L330–347 · uses [`placeTorsion`](../../CongruenceRelation/KernelReduction.lean/06-placeTorsion-and-1-more.md#frag-2535d930), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`placeTorsionMap`](../../CongruenceRelation/KernelReduction.lean/06-placeTorsion-and-1-more.md#frag-7cab8159), [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

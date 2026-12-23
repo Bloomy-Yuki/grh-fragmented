@@ -36,6 +36,7 @@ content_hash: 0aeda428ae37
 **Source:** [`src/Lib/Adelic/Adeles/Basic.lean` L570–573](../../../../../../src/Lib/Adelic/Adeles/Basic.lean#L570-L573) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)
 - [`locMap`](18-locMap.md#frag-dd5aba6b)
 
 **Used by:**
@@ -66,7 +67,7 @@ complex conjugation. -/
 def conjLoc : adicCompletion E u →+* adicCompletion E w :=
   locMap (starRingEnd E) (star_eq_iff_star_eq.mp h)
 ```
-<sub>`frag:9d6f7cc7` · L570–573 · uses [`locMap`](18-locMap.md#frag-dd5aba6b)</sub>
+<sub>`frag:9d6f7cc7` · L570–573 · uses [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d), [`locMap`](18-locMap.md#frag-dd5aba6b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

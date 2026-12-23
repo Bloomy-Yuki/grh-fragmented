@@ -40,6 +40,7 @@ content_hash: 677b221d25c2
 
 **Depends on:**
 - [`squarePair`](17-squarePair.md#frag-898cc3d9)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 - [`torsionValue_eq`](09-torsionValue_eq.md#frag-a1b448d4)
 - [`theta_eq_zero_iff`](../../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-89dca075) · `src/Lib/CM/Sigma/ThetaSections.lean`
@@ -64,7 +65,7 @@ TODO(agent): one line saying what this block is.
 lemma squarePair_fst_eq_zero_iff {u : ℂ} : (C.squarePair u).1 = 0 ↔ u + C.t ∈ C.Λ := by
   simp [squarePair, torsionValue_eq, theta_eq_zero_iff]
 ```
-<sub>`frag:fd185712` · L280–281 · uses [`squarePair`](17-squarePair.md#frag-898cc3d9), [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`torsionValue_eq`](09-torsionValue_eq.md#frag-a1b448d4), [`theta_eq_zero_iff`](../../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-89dca075)</sub>
+<sub>`frag:fd185712` · L280–281 · uses [`squarePair`](17-squarePair.md#frag-898cc3d9), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`torsionValue_eq`](09-torsionValue_eq.md#frag-a1b448d4), [`theta_eq_zero_iff`](../../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-89dca075)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +87,7 @@ TODO(agent): one line saying what this block is.
 lemma squarePair_snd_eq_zero_iff {u : ℂ} : (C.squarePair u).2 = 0 ↔ u ∈ C.Λ := by
   simp [squarePair, torsionValue_eq, sigma_eq_zero_iff]
 ```
-<sub>`frag:74e9d120` · L284–285 · uses [`squarePair`](17-squarePair.md#frag-898cc3d9), [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`torsionValue_eq`](09-torsionValue_eq.md#frag-a1b448d4), [`sigma_eq_zero_iff`](../../Sigma/Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-eceea77b)</sub>
+<sub>`frag:74e9d120` · L284–285 · uses [`squarePair`](17-squarePair.md#frag-898cc3d9), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`torsionValue_eq`](09-torsionValue_eq.md#frag-a1b448d4), [`sigma_eq_zero_iff`](../../Sigma/Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-eceea77b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +114,7 @@ lemma squarePair_ne_zero (u : ℂ) : C.squarePair u ≠ 0 := by
     (add_mem_cancel_left (C.squarePair_snd_eq_zero_iff.1 h_snd)).1
       (C.squarePair_fst_eq_zero_iff.1 h_fst)
 ```
-<sub>`frag:f58b0ef0` · L288–294 · uses [`squarePair`](17-squarePair.md#frag-898cc3d9), [`squarePair_snd_eq_zero_iff`](#frag-74e9d120), [`squarePair_fst_eq_zero_iff`](#frag-fd185712)</sub>
+<sub>`frag:f58b0ef0` · L288–294 · uses [`squarePair`](17-squarePair.md#frag-898cc3d9), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`squarePair_snd_eq_zero_iff`](#frag-74e9d120), [`squarePair_fst_eq_zero_iff`](#frag-fd185712)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

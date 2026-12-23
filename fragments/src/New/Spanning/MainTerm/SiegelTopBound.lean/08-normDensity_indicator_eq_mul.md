@@ -37,9 +37,10 @@ content_hash: 9354ef0c402d
 
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
-- [`charOnPlaces`](../GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`charOnPlaces`](../GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 - [`New.normDensity`](../../../../Lib/SiegelWeil/OneVector/SiegelClassSum.lean/12-New.normDensity.md#frag-b381ff6f) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`intVectors`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`integralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-60a7cd7d) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
@@ -94,7 +95,7 @@ lemma normDensity_indicator_eq_mul [WeilData E] (hψ : P.ψ = S.charOnPlaces T) 
         Ψ y * P.ψ (P.element * (b : LocProd T) * (star y ⬝ᵥ y - evalPlaces T β))
         ∂volume ∂P.skewMeasure := by
 ```
-<sub>`frag:2622ea96` · L185–207 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`charOnPlaces`](../GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`New.normDensity`](../../../../Lib/SiegelWeil/OneVector/SiegelClassSum.lean/12-New.normDensity.md#frag-b381ff6f), [`intVectors`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90), [`integralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-60a7cd7d), [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50) +4 more</sub>
+<sub>`frag:2622ea96` · L185–207 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`charOnPlaces`](../GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`New.normDensity`](../../../../Lib/SiegelWeil/OneVector/SiegelClassSum.lean/12-New.normDensity.md#frag-b381ff6f), [`intVectors`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -145,7 +146,7 @@ TODO(agent): one line saying what this block is.
 
 end Factorisation
 ```
-<sub>`frag:8de40a9e` · L209–239 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`intVectors`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90), [`integralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-60a7cd7d), [`isOpen_intVectors`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/36-liftIntegralFn_map_subtype-and-2-more.md#frag-07321f0c), [`isOpen_integralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/09-mem_integralOff-and-7-more.md#frag-4617222c), [`isOpen_isCompact_volume_intVectors`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/08-isOpen_isCompact_volume_intVectors.md#frag-7d3ffb41), [`data_normalised`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/04-data_normalised.md#frag-16cfb7c2), [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50) +10 more</sub>
+<sub>`frag:8de40a9e` · L209–239 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`intVectors`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90), [`integralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-60a7cd7d), [`isOpen_intVectors`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/36-liftIntegralFn_map_subtype-and-2-more.md#frag-07321f0c), [`isOpen_integralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/09-mem_integralOff-and-7-more.md#frag-4617222c), [`isOpen_isCompact_volume_intVectors`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/08-isOpen_isCompact_volume_intVectors.md#frag-7d3ffb41), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

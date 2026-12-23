@@ -43,6 +43,7 @@ content_hash: b9f4b15bd573
 **Used by:**
 - [`classIntegral_eq_classSum_mul`](20-classIntegral_eq_classSum_mul.md#frag-10df92b8)
 - [`classIntegral_sum`](22-classIntegral_sum.md#frag-41fbc38f)
+- [`New.Space.isSampleTotal_twisted_trace`](../../../GaloisRep/BaseChange/TwistedTraceIdentity.lean/08-New.Space.isSampleTotal_twisted_trace.md#frag-ecc2f5de) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-0e31aff6"></a>

@@ -38,9 +38,14 @@ content_hash: 667081ae0ec9
 **Source:** [`src/New/Congruences/Lifting/ExponentLattices.lean` L442–453](../../../../../../src/New/Congruences/Lifting/ExponentLattices.lean#L442-L453) · **File overview:** [ExponentLattices.lean](README.md)
 
 **Depends on:**
+- [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`kisinAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45) · `src/Lib/PadicHodge/Kisin/Modules.lean`
-- [`smul_mem_kisinAinf`](../../../../Lib/PadicHodge/Kisin/FrameTheorem.lean/44-smul_mem_kisinAinf.md#frag-77186773) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`smul_mem_kisinAinf`](../../../../Lib/PadicHodge/Kisin/FrameTheorem.lean/44-smul_mem_kisinAinf.md#frag-77186773) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`associated_smul_of_dvd`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/37-frobEnd_eq_frobenius-and-9-more.md#frag-95986462) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`frobE_dvd_iff`](../../../../Lib/PadicHodge/Kisin/Charts.lean/44-frobE_dvd_iff.md#frag-5b205c5f) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 
@@ -64,7 +69,7 @@ lemma galMonoid_smul_mem_kisinAinf (hx : x ∈ L.kisinAinf) : g • x ∈ L.kisi
   obtain ⟨_, γ, rfl⟩ := g
   exact smul_mem_kisinAinf (fun h hh ↦ mul_mem (mul_mem γ.prop hh) (inv_mem γ.prop)) hx
 ```
-<sub>`frag:78821af9` · L442–446 · uses [`kisinAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45), [`smul_mem_kisinAinf`](../../../../Lib/PadicHodge/Kisin/FrameTheorem.lean/44-smul_mem_kisinAinf.md#frag-77186773)</sub>
+<sub>`frag:78821af9` · L442–446 · uses [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`kisinAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45), [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`smul_mem_kisinAinf`](../../../../Lib/PadicHodge/Kisin/FrameTheorem.lean/44-smul_mem_kisinAinf.md#frag-77186773)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +94,7 @@ lemma galMonoid_smul_frobE_dvd_frobE (g : k.galMonoid) : g • (k.frobE a).val �
   exact (associated_smul_of_dvd (toGp γ.val) fun σ ↦ by
     simp [frobE_dvd_iff, frobE_dvd_iff.1 dvd_rfl]).dvd
 ```
-<sub>`frag:ee725f1c` · L449–453 · uses [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`associated_smul_of_dvd`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/37-frobEnd_eq_frobenius-and-9-more.md#frag-95986462), [`frobE_dvd_iff`](../../../../Lib/PadicHodge/Kisin/Charts.lean/44-frobE_dvd_iff.md#frag-5b205c5f)</sub>
+<sub>`frag:ee725f1c` · L449–453 · uses [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`associated_smul_of_dvd`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/37-frobEnd_eq_frobenius-and-9-more.md#frag-95986462), [`frobE_dvd_iff`](../../../../Lib/PadicHodge/Kisin/Charts.lean/44-frobE_dvd_iff.md#frag-5b205c5f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

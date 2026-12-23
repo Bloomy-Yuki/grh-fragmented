@@ -39,6 +39,7 @@ content_hash: 2e5c076d05ee
 - [`DiscreteUnits`, `Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`sUnits`](10-sUnits.md#frag-280166e4)
 - [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
+- [`H0`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2734ad78) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
 - [`New.IsLargeLevel.exists_act_torsion_eq_nsmul`](../CocycleCounts.lean/03-New.IsLargeLevel.exists_act_torsion_eq_nsmul.md#frag-111e0940) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
@@ -91,7 +92,7 @@ content_hash: 2e5c076d05ee
 /-- The N-units of the fixed field of U: the N-units of Ω that are fixed by U. -/
 abbrev fixedSUnits : Submodule ℤ (DiscreteUnits Ω) := sUnits N ⊓ (unitsModule U.1.1).H0
 ```
-<sub>`frag:4b2d7c44` · L259–260 · uses [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`sUnits`](10-sUnits.md#frag-280166e4), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816)</sub>
+<sub>`frag:4b2d7c44` · L259–260 · uses [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`sUnits`](10-sUnits.md#frag-280166e4), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`H0`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2734ad78)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

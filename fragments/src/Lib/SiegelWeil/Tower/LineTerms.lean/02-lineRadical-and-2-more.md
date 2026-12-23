@@ -39,10 +39,10 @@ content_hash: 0f6495bcfa04
 - [`𝔸`, `toAdele`, `CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levi`](../../../Weil/MixedModel/IsotropicSplitting.lean/33-levi.md#frag-58054cbb) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
-- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`𝒮`, `ϱ`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`homTarget`](../../../Weil/DualPair/MixedModel.lean/05-homTarget.md#frag-f0a1b357) · `src/Lib/Weil/DualPair/MixedModel.lean`
@@ -51,6 +51,7 @@ content_hash: 0f6495bcfa04
 - [`homSource`](../../../Weil/DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`matrixToVec`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`lCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`zeroTerm`](../../../Weil/MixedModel/ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 
 **Used by:**
 - [`constTermAt`](../ConstantTerm.lean/03-constTermAt.md#frag-aac784e3) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
@@ -103,7 +104,7 @@ TODO(agent): one line saying what this block is.
 abbrev lineRadical (q : Matrix n Unit (𝔸 E) × Matrix Unit Unit (𝔸 E)) : G E t :=
   D.radicalElement (V.x⁻¹.val * q.1) (toAdele (2 : E) • q.2)
 ```
-<sub>`frag:64c14cf2` · L61–64 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
+<sub>`frag:64c14cf2` · L61–64 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +130,7 @@ def lineLevi : (𝔸 E)ˣ × G E s →* G E t :=
 
 end LineParabolic
 ```
-<sub>`frag:d9c6f79f` · L67–72 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`levi`](../../../Weil/MixedModel/IsotropicSplitting.lean/33-levi.md#frag-58054cbb)</sub>
+<sub>`frag:d9c6f79f` · L67–72 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`levi`](../../../Weil/MixedModel/IsotropicSplitting.lean/33-levi.md#frag-58054cbb), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -175,7 +176,7 @@ noncomputable def lineTerm (β : Bool) (a : 𝔸 E) : 𝒮 (W'.hom V') →L[ℂ]
   else (A.homSource V).zeroTerm ∘L (X.homTarget W').zeroTerm ∘L
     ϱ (W'.hom V') (matrixToVec (a • X.lAdelic * A.lCoord))
 ```
-<sub>`frag:5e7b0e67` · L75–100 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`homTarget`](../../../Weil/DualPair/MixedModel.lean/05-homTarget.md#frag-f0a1b357) +7 more</sub>
+<sub>`frag:5e7b0e67` · L75–100 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`homTarget`](../../../Weil/DualPair/MixedModel.lean/05-homTarget.md#frag-f0a1b357) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

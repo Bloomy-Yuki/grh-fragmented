@@ -36,8 +36,9 @@ content_hash: 4dd316a5a793
 **Source:** [`src/New/Derivatives/Field/PrimeDecomposition.lean` L269–280](../../../../../../src/New/Derivatives/Field/PrimeDecomposition.lean#L269-L280) · **File overview:** [PrimeDecomposition.lean](README.md)
 
 **Depends on:**
-- [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`eval_derivative_cyclotomic_dvd_q₁`](10-eval_derivative_cyclotomic_dvd_q1.md#frag-a9a5b5fe)
 - [`differentIdeal_eq_span_derivative_cyclotomic`, `adjoin_eq_top_of_isPrimitiveRoot`](14-differentIdeal_eq_span_derivative_cyclotomic-and-2-more.md#frag-278af56f)
@@ -68,7 +69,7 @@ lemma relDifferent_spec (hz : IsPrimitiveRoot z (P.q₁ s)) :
   ⟨eval_derivative_cyclotomic_dvd_q₁ hz, (differentIdeal_eq_span_derivative_cyclotomic hz).symm,
     adjoin_eq_top_of_isPrimitiveRoot hz⟩
 ```
-<sub>`frag:e90044ac` · L269–280 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`eval_derivative_cyclotomic_dvd_q₁`](10-eval_derivative_cyclotomic_dvd_q1.md#frag-a9a5b5fe), [`differentIdeal_eq_span_derivative_cyclotomic`](14-differentIdeal_eq_span_derivative_cyclotomic-and-2-more.md#frag-278af56f), [`adjoin_eq_top_of_isPrimitiveRoot`](14-differentIdeal_eq_span_derivative_cyclotomic-and-2-more.md#frag-c05b184f)</sub>
+<sub>`frag:e90044ac` · L269–280 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`eval_derivative_cyclotomic_dvd_q₁`](10-eval_derivative_cyclotomic_dvd_q1.md#frag-a9a5b5fe), [`differentIdeal_eq_span_derivative_cyclotomic`](14-differentIdeal_eq_span_derivative_cyclotomic-and-2-more.md#frag-278af56f), [`adjoin_eq_top_of_isPrimitiveRoot`](14-differentIdeal_eq_span_derivative_cyclotomic-and-2-more.md#frag-c05b184f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

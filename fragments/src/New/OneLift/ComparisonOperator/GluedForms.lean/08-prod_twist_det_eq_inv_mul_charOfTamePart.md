@@ -37,7 +37,9 @@ content_hash: c927181985c2
 **Source:** [`src/New/OneLift/ComparisonOperator/GluedForms.lean` L291–340](../../../../../../src/New/OneLift/ComparisonOperator/GluedForms.lean#L291-L340) · **File overview:** [GluedForms.lean](README.md)
 
 **Depends on:**
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`congruenceGroup`](../GluedLattices.lean/22-congruenceGroup.md#frag-a74a697f) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`DividedSplitting`](../GluedLattices.lean/08-DividedSplitting.md#frag-85c0d5e6) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`DividedSplitting.stackOverGenScalar`](../GluedLattices.lean/20-DividedSplitting.stackOverGenScalar.md#frag-66a06a9c) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`reduceToChosenModulusSq`](../GluedLattices.lean/05-reduceToChosenModulusSq.md#frag-cf5edfd3) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -45,6 +47,7 @@ content_hash: c927181985c2
 - [`stdLevel.reduceAt`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Rows.liftMod`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/12-Rows.liftMod.md#frag-771c1c7a) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`Modulus.charOfTamePart`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/18-Modulus.charOfTamePart.md#frag-9ef1e76d) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
+- [`Modulus.reductionGL`](../../../../Lib/Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`Rows.places_levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/05-Rows.places_levelModulus.md#frag-f925f74f) · `src/Lib/General/Algebra/LevelModulus.lean`
 - [`genResidue`](../GluedLattices.lean/12-genResidue.md#frag-e006f3f8) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`genResidue_smul_eq_inclMatrix_iff`](../GluedLattices.lean/13-genResidue_smul_eq_inclMatrix_iff.md#frag-c1dbb131) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
@@ -86,7 +89,7 @@ lemma prod_twist_det_eq_inv_mul_charOfTamePart {s : Matrix a N O.chosenModulusSq
           ((x * ((O.levelModulus 2).reductionGL (liftMod Y.val)).val).submatrix
             ((V.ε ∘ inl) ∘ V.fixedEmb) id).det := by
 ```
-<sub>`frag:c4d55940` · L291–310 · uses [`congruenceGroup`](../GluedLattices.lean/22-congruenceGroup.md#frag-a74a697f), [`DividedSplitting.stackOverGenScalar`](../GluedLattices.lean/20-DividedSplitting.stackOverGenScalar.md#frag-66a06a9c), [`reduceToChosenModulusSq`](../GluedLattices.lean/05-reduceToChosenModulusSq.md#frag-cf5edfd3), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`Rows.levelResidueAt`](../../../../Lib/General/Algebra/LevelModulus.lean/06-Rows.levelResidueAt.md#frag-d2918acb), [`stdLevel.reduceAt`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f), [`Rows.liftMod`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/12-Rows.liftMod.md#frag-771c1c7a), [`Modulus.charOfTamePart`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/18-Modulus.charOfTamePart.md#frag-9ef1e76d)</sub>
+<sub>`frag:c4d55940` · L291–310 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`congruenceGroup`](../GluedLattices.lean/22-congruenceGroup.md#frag-a74a697f), [`DividedSplitting`](../GluedLattices.lean/08-DividedSplitting.md#frag-85c0d5e6), [`DividedSplitting.stackOverGenScalar`](../GluedLattices.lean/20-DividedSplitting.stackOverGenScalar.md#frag-66a06a9c), [`reduceToChosenModulusSq`](../GluedLattices.lean/05-reduceToChosenModulusSq.md#frag-cf5edfd3), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`Rows.levelResidueAt`](../../../../Lib/General/Algebra/LevelModulus.lean/06-Rows.levelResidueAt.md#frag-d2918acb), [`stdLevel.reduceAt`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -135,7 +138,7 @@ TODO(agent): one line saying what this block is.
   simp [S, RingHom.map_det, ← submatrix_map, h_lift, Function.comp_def, V.equiv_inl_fixedEmb,
     -elim_inr]
 ```
-<sub>`frag:9f6c1015` · L312–340 · uses [`Modulus.charOfTamePart`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/18-Modulus.charOfTamePart.md#frag-9ef1e76d), [`Rows.levelResidueAt`](../../../../Lib/General/Algebra/LevelModulus.lean/06-Rows.levelResidueAt.md#frag-d2918acb), [`Rows.places_levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/05-Rows.places_levelModulus.md#frag-f925f74f), [`Rows.liftMod`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/12-Rows.liftMod.md#frag-771c1c7a), [`genResidue`](../GluedLattices.lean/12-genResidue.md#frag-e006f3f8), [`reduceToChosenModulusSq`](../GluedLattices.lean/05-reduceToChosenModulusSq.md#frag-cf5edfd3), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`DividedSplitting.stackOverGenScalar`](../GluedLattices.lean/20-DividedSplitting.stackOverGenScalar.md#frag-66a06a9c) +5 more</sub>
+<sub>`frag:9f6c1015` · L312–340 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`Modulus.charOfTamePart`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/18-Modulus.charOfTamePart.md#frag-9ef1e76d), [`Rows.levelResidueAt`](../../../../Lib/General/Algebra/LevelModulus.lean/06-Rows.levelResidueAt.md#frag-d2918acb), [`Rows.places_levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/05-Rows.places_levelModulus.md#frag-f925f74f), [`Rows.liftMod`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/12-Rows.liftMod.md#frag-771c1c7a), [`DividedSplitting`](../GluedLattices.lean/08-DividedSplitting.md#frag-85c0d5e6), [`genResidue`](../GluedLattices.lean/12-genResidue.md#frag-e006f3f8), [`reduceToChosenModulusSq`](../GluedLattices.lean/05-reduceToChosenModulusSq.md#frag-cf5edfd3) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

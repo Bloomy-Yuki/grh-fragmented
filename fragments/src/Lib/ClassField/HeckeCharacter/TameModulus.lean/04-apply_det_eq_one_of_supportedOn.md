@@ -38,7 +38,9 @@ content_hash: cefd4e5d7e2a
 
 **Depends on:**
 - [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.supportedOn`, `stdLevel.reduceAt`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -66,7 +68,7 @@ lemma apply_det_eq_one_of_supportedOn (h : μ.HasWeight e ψ) {A : Set (FinPlace
     (hψ : ∀ w ∈ A.conjClosure, ψ w = 1) {k : Gf E n} (hk : k ∈ stdLevel E n ⊓ Gf.supportedOn n A) :
     μ.val (detFin s k) = 1 := by
 ```
-<sub>`frag:7f8f45ce` · L96–100 · uses [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`detFin`](../../../Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca)</sub>
+<sub>`frag:7f8f45ce` · L96–100 · uses [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`detFin`](../../../Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +100,7 @@ TODO(agent): one line saying what this block is.
 
 end New.AutChar.HasWeight
 ```
-<sub>`frag:f65df807` · L102–113 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`stdLevel.reduceAt`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f), [`stdLevel.reduceAt_eq_one_of_atPlace`](../../../Adelic/Unitary/CongruenceLevels.lean/17-stdLevel.reduceAt_eq_one_of_atPlace.md#frag-c00d23e8), [`Gf.mem_supportedOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-945044fc), [`detFin`](../../../Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca), [`apply_det_eq_prod`](02-apply_det_eq_prod.md#frag-37946421)</sub>
+<sub>`frag:f65df807` · L102–113 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`stdLevel.reduceAt`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f), [`stdLevel.reduceAt_eq_one_of_atPlace`](../../../Adelic/Unitary/CongruenceLevels.lean/17-stdLevel.reduceAt_eq_one_of_atPlace.md#frag-c00d23e8), [`Gf.mem_supportedOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-945044fc), [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`detFin`](../../../Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca), [`apply_det_eq_prod`](02-apply_det_eq_prod.md#frag-37946421)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

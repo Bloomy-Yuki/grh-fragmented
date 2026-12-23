@@ -39,6 +39,8 @@ $$\Big|\log\frac{M\,\mathrm{rd}_E}{2\pi}\Big|\le 23\log b .$$
 
 **Depends on:**
 - [`M`](../AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`rootDisc`, `b`](../AdmissibleData.lean/04-x-and-9-more.md#frag-04dfbc26) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`le_of_hasLogBound`](../Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd) · `src/New/Reduction/Data/Magnitudes.lean`
 
@@ -67,7 +69,7 @@ lemma abs_log_M_mul_rootDisc_le : |log (D.M * D.rootDisc / (2 * π))| ≤ 23 * D
 
 end New.Data
 ```
-<sub>`frag:797843c1` · L258–268 · uses [`M`](../AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`rootDisc`](../AdmissibleData.lean/04-x-and-9-more.md#frag-04dfbc26), [`le_of_hasLogBound`](../Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd), [`b`](../AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049)</sub>
+<sub>`frag:797843c1` · L258–268 · uses [`M`](../AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`rootDisc`](../AdmissibleData.lean/04-x-and-9-more.md#frag-04dfbc26), [`le_of_hasLogBound`](../Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd), [`b`](../AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

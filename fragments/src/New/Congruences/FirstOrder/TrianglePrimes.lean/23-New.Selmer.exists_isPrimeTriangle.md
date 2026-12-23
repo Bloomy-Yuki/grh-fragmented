@@ -47,6 +47,7 @@ content_hash: 5acc96a21395
 - [`TaylorWilesPlaces`](../../../../Lib/GaloisRep/TaylorWiles.lean/02-TaylorWilesPlaces.md#frag-89eab70b) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`IsPrimeTriangle`](../EvenClasses.lean/04-IsPrimeTriangle.md#frag-0b8a985b) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
 - [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`MonoidHom.IsGeneratorModKer`](../../../../Lib/General/Topology.lean/07-MonoidHom.IsGeneratorModKer.md#frag-3ee23227) · `src/Lib/General/Topology.lean`
 - [`New.OddPart.exists_detecting_points_mem_ker`](../../../../Lib/Cyclotomic/OddSha.lean/09-New.OddPart.exists_detecting_points_mem_ker.md#frag-aeefa8ad) · `src/Lib/Cyclotomic/OddSha.lean`
 - [`four_dvd_cyclotomicChar_sub_one`](../EvenClasses.lean/06-four_dvd_cyclotomicChar_sub_one.md#frag-7ed51cec) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
 - [`New.Selmer.TriangleEntry.exists_forall_mayFollow`](17-New.Selmer.TriangleEntry.exists_forall_mayFollow.md#frag-1bae7a61)
@@ -104,7 +105,7 @@ lemma New.Selmer.exists_isPrimeTriangle {ℓ : ℕ} {E : Type} [ThePrime ℓ] [F
           (fun j : J ↦ (Q.frobData j).frob) γ⁻¹ t ty (y * h) (y ^ 22 * h) ∧
         ∀ j : J, Q.frobData j ∈ W := by
 ```
-<sub>`frag:3e76d8f5` · L659–690 · uses [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`CMFieldWithRoot5040`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-8e7c1403), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cycloField`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-2cc8bc67), [`cyclotomicChar`](../../../../Lib/ClassField/Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-87dbbeb3), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`FrobeniusDatum`](../../../../Lib/GaloisRep/Main/Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6), [`mostFrobeniiAt`](../../../../Lib/GaloisRep/Main/Defs.lean/09-mostFrobeniiAt.md#frag-c2b59a0c) +3 more</sub>
+<sub>`frag:3e76d8f5` · L659–690 · uses [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`CMFieldWithRoot5040`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-8e7c1403), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cycloField`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-2cc8bc67), [`cyclotomicChar`](../../../../Lib/ClassField/Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-87dbbeb3), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`FrobeniusDatum`](../../../../Lib/GaloisRep/Main/Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6), [`mostFrobeniiAt`](../../../../Lib/GaloisRep/Main/Defs.lean/09-mostFrobeniiAt.md#frag-c2b59a0c) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

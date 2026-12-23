@@ -52,6 +52,7 @@ content_hash: cd7210453efc
 - [`GL.exists_star_matrix`](../../Dual.lean/12-GL.exists_star_matrix.md#frag-4bd65282) · `src/Lib/GLn/Dual.lean`
 - [`schur_squarePart_mulVec`](08-schur_squarePart_mulVec.md#frag-3a20334c)
 - [`GL.ext_schur_weylEval`](32-GL.ext_schur_weylEval.md#frag-7c71a3e1)
+- [`weylNormSq_det_smul_weylRep_mulVec_weylEval_le`](../../../../New/UpperBound/Size/ShortColumns.lean/10-weylNormSq_det_smul_weylRep_mulVec_weylEval_le.md#frag-9c41d8de) · `src/New/UpperBound/Size/ShortColumns.lean`
 <!-- /frag:links -->
 
 <a id="frag-7a585f46"></a>
@@ -110,7 +111,7 @@ TODO(agent): one line saying what this block is.
 `(a, b)` entry `y((τ, a), e τ b)`: the columns of block `τ` numbered below `|n τ|`. -/
 def squarePart (τ : Φ) : Matrix (n τ) (n τ) R := of fun a b : n τ ↦ y (⟨τ, a⟩, e τ b)
 ```
-<sub>`frag:125dc5b7` · L174–178</sub>
+<sub>`frag:125dc5b7` · L174–178 · uses [`rankAt`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-ed5b8c73)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

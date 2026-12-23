@@ -36,9 +36,12 @@ content_hash: d9009563e348
 **Source:** [`src/New/UpperBound/Seesaw/SeesawIdentity.lean` L274–280](../../../../../../src/New/UpperBound/Seesaw/SeesawIdentity.lean#L274-L280) · **File overview:** [SeesawIdentity.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ConjFormY`](05-ConjFormY-and-1-more.md#frag-0ed80545)
 - [`spaceY`](../../Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2) · `src/New/UpperBound/Objects/Rows.lean`
 - [`isArrow_swap_thetaKernelY_datumY`](../../Objects/RowChain.lean/09-isArrow_thetaKernelY_datumY-and-1-more.md#frag-5626c7cc) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`IsRapid`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/09-IsRapid.md#frag-a293c3ff) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 
 **Used by:**
 - [`integrable_unfoldStage_mul`](12-integrable_unfoldStage_mul.md#frag-39be2bd8)
@@ -62,7 +65,7 @@ lemma isRapid_conjFormY {j : ℕ} (hj : j < D.m) (z : D.ConjFormY (j + 1)) :
   obtain ⟨⟨-, h_rapid⟩, -⟩ := isArrow_swap_thetaKernelY_datumY (D := D) .one hj z
   exact h_rapid
 ```
-<sub>`frag:9ce1e68a` · L274–280 · uses [`ConjFormY`](05-ConjFormY-and-1-more.md#frag-0ed80545), [`spaceY`](../../Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`isArrow_swap_thetaKernelY_datumY`](../../Objects/RowChain.lean/09-isArrow_thetaKernelY_datumY-and-1-more.md#frag-5626c7cc)</sub>
+<sub>`frag:9ce1e68a` · L274–280 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ConjFormY`](05-ConjFormY-and-1-more.md#frag-0ed80545), [`spaceY`](../../Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`isArrow_swap_thetaKernelY_datumY`](../../Objects/RowChain.lean/09-isArrow_thetaKernelY_datumY-and-1-more.md#frag-5626c7cc), [`IsRapid`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/09-IsRapid.md#frag-a293c3ff)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 9309ea5ac815
 
 **Depends on:**
 - [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d)
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -62,7 +63,7 @@ most `1`. -/
 lemma RealPlaceSizes.norm_le_of_mem_productDifferences (hF : RealPlaceSizes 𝔰 ρ s b) {c : ℂ}
     (hc : c ∈ hF.complexData.productDifferences) : ‖c‖ ≤ 1 := by
 ```
-<sub>`frag:78d4f88f` · L836–840 · uses [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b), [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d)</sub>
+<sub>`frag:78d4f88f` · L836–840 · uses [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ TODO(agent): one line saying what this block is.
   grw [norm_sub_le, form_le, form_le]
   linarith
 ```
-<sub>`frag:d5d626a0` · L842–852 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`norm_inner_J₁_le`](../../Bessel/Basic.lean/17-norm_inner_J1_le.md#frag-2f868719)</sub>
+<sub>`frag:d5d626a0` · L842–852 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`norm_inner_J₁_le`](../../Bessel/Basic.lean/17-norm_inner_J1_le.md#frag-2f868719)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

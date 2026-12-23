@@ -37,10 +37,12 @@ content_hash: 85ff85d480e7
 
 **Depends on:**
 - [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11) · `src/New/Spanning/Frames/Lengths.lean`
+- [`Shape.Form`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FreeIndex`](04-floorMeasure-and-9-more.md#frag-d143947c)
+- [`PlaceData`](02-PlaceData.md#frag-bd9f0c39)
 - [`productDifferences`, `volumeExponent`](05-IsShortFrom-and-7-more.md#frag-09559c72)
 - [`vecsOfSize`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-363f80a1) · `src/New/Spanning/Frames/Lengths.lean`
-- [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
@@ -77,7 +79,7 @@ structure IsCommonBound (S : Size T) (Λ : ℝ≥0∞) (W : Set (F.FreeIndex →
   lintegral_le (j : ℕ) :
     ∫⁻ u : F.FreeIndex → A in S.vecsOfSize j, φ u ^ F.volumeExponent ≤ Λ ^ (99 * 𝔰.n * (j + 1))
 ```
-<sub>`frag:04394471` · L270–285 · uses [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11), [`FreeIndex`](04-floorMeasure-and-9-more.md#frag-d143947c), [`productDifferences`](05-IsShortFrom-and-7-more.md#frag-09559c72), [`vecsOfSize`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-363f80a1), [`volumeExponent`](05-IsShortFrom-and-7-more.md#frag-b78ea115), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
+<sub>`frag:04394471` · L270–285 · uses [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FreeIndex`](04-floorMeasure-and-9-more.md#frag-d143947c), [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`productDifferences`](05-IsShortFrom-and-7-more.md#frag-09559c72), [`vecsOfSize`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-363f80a1), [`volumeExponent`](05-IsShortFrom-and-7-more.md#frag-b78ea115) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

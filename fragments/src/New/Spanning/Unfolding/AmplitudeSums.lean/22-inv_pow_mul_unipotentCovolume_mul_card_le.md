@@ -38,6 +38,7 @@ content_hash: 80acebd30820
 
 **Depends on:**
 - [`Shape.r`, `Shape.n`, `Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`unipotentCovolume`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`unipotentCovolume_pos`](../Setup.lean/32-unipotentCovolume_pos.md#frag-14ad27aa) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -67,7 +68,7 @@ lemma inv_pow_mul_unipotentCovolume_mul_card_le :
         (.ofReal (S.b ^ (400 * 𝔰.r ^ 2)) ^ numInfPlaces E * card S.BesselCoord)) ≤
       .ofReal (S.unipotentCovolume * (S.b ^ (𝔰.k ^ 3 * numInfPlaces E))⁻¹ / 2) := by
 ```
-<sub>`frag:6df7f54d` · L521–529 · uses [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`unipotentCovolume`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
+<sub>`frag:6df7f54d` · L521–529 · uses [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`unipotentCovolume`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +112,7 @@ TODO(agent): one line saying what this block is.
   grw [h_card, show (2 : ℝ) ^ 3 ≤ S.b by linarith [S.thousand_le_b]]
   exact h_pow
 ```
-<sub>`frag:b0cd49b3` · L531–554 · uses [`unipotentCovolume`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91), [`unipotentCovolume_pos`](../Setup.lean/32-unipotentCovolume_pos.md#frag-14ad27aa), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`cut_exponent_le`](19-cut_exponent_le.md#frag-1e795588), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0)</sub>
+<sub>`frag:b0cd49b3` · L531–554 · uses [`unipotentCovolume`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91), [`unipotentCovolume_pos`](../Setup.lean/32-unipotentCovolume_pos.md#frag-14ad27aa), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`cut_exponent_le`](19-cut_exponent_le.md#frag-1e795588), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

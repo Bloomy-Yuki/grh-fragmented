@@ -36,9 +36,10 @@ content_hash: f157c7bb7b68
 **Source:** [`src/Lib/Weil/Construction/VacuumProjections.lean` L951–981](../../../../../../src/Lib/Weil/Construction/VacuumProjections.lean#L951-L981) · **File overview:** [VacuumProjections.lean](README.md)
 
 **Depends on:**
+- [`𝒮`, `ϱ`, `finVec`, `vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finitePart`](45-finitePart.md#frag-ed11d073)
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`ϱ`, `finVec`, `𝒮`, `vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`traceOneAdele`, `half`, `_root_.New.stdLattice`, `selfDualAddChar`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-6b0c5390) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`finHeisenbergOp_vacElem`](25-finHeisenbergOp_vacElem.md#frag-eb51987a)
@@ -69,7 +70,7 @@ TODO(agent): one line saying what this block is.
 lemma isLocallyConstant_rho_finVec (hf_mem : f ∈ V.finitePart) :
     IsLocallyConstant fun x : n → 𝔸f E ↦ V.ϱ (finVec x) f := by
 ```
-<sub>`frag:02bb59de` · L951–953 · uses [`finitePart`](45-finitePart.md#frag-ed11d073), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c)</sub>
+<sub>`frag:02bb59de` · L951–953 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`finitePart`](45-finitePart.md#frag-ed11d073), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +117,7 @@ TODO(agent): one line saying what this block is.
       (isOpen_stdLattice.preimage (continuous_sub_left x)).mem_nhds (by simp)] with d hd hd_mem
     rw [h_rho_eq d hd_mem, hd, h_rho_eq x (by simp)]
 ```
-<sub>`frag:425565d3` · L955–981 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`traceOneAdele`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-6b0c5390), [`half`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-c3522812), [`_root_.New.stdLattice`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) +7 more</sub>
+<sub>`frag:425565d3` · L955–981 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`traceOneAdele`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-6b0c5390), [`half`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-c3522812), [`_root_.New.stdLattice`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

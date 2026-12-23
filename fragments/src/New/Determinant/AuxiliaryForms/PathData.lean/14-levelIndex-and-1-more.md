@@ -37,6 +37,9 @@ content_hash: 3a6697a9c8d0
 
 **Depends on:**
 - [`nodeLevel`](13-nodeLevel.md#frag-6f8103f8)
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`gridSpace`](09-gridSpace.md#frag-0b41185d)
@@ -45,6 +48,7 @@ content_hash: 3a6697a9c8d0
 - [`principalLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`gridLevelGen`](02-instNeZeroNatB-and-2-more.md#frag-84785a20)
+- [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 
 **Used by:**
 - [`exists_triangleGLCard_eq_mul_levelIndex`](../GridFirstColumns.lean/05-exists_triangleGLCard_eq_mul_levelIndex.md#frag-9ceed219) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
@@ -85,7 +89,7 @@ TODO(agent): one line saying what this block is.
 group, as a complex number. -/
 abbrev levelIndex (z : Bool) (a b : ℕ) : ℂ := ((nodeLevel ϑ (z, a, b)).index : ℂ)
 ```
-<sub>`frag:436c4a37` · L242–244 · uses [`nodeLevel`](13-nodeLevel.md#frag-6f8103f8)</sub>
+<sub>`frag:436c4a37` · L242–244 · uses [`nodeLevel`](13-nodeLevel.md#frag-6f8103f8), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +115,7 @@ abbrev gridLevelForms (i : ℕ) :
   levelSpace ((D.gridSpace 0 true 0 i).formRep (D.gridKernel true 0 i true))
     (principalLevel (D.GridIndex true 0 i) D.gridLevelGen)
 ```
-<sub>`frag:d20fb086` · L247–252 · uses [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`gridSpace`](09-gridSpace.md#frag-0b41185d), [`gridKernel`](10-gridKernel-and-2-more.md#frag-511795e9), [`levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`principalLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`gridLevelGen`](02-instNeZeroNatB-and-2-more.md#frag-84785a20)</sub>
+<sub>`frag:d20fb086` · L247–252 · uses [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridSpace`](09-gridSpace.md#frag-0b41185d), [`gridKernel`](10-gridKernel-and-2-more.md#frag-511795e9), [`levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`principalLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

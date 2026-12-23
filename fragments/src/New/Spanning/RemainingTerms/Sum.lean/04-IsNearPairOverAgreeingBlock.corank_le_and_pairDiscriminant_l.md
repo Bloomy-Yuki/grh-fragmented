@@ -51,10 +51,12 @@ content_hash: 434dda2413f0
 - [`IsNearPairOverAgreeingBlock.pairDiscriminant_sq_le`](03-IsNearPairOverAgreeingBlock.pairDiscriminant_sq_le.md#frag-94e93f0e)
 - [`le_finrank_commonLink_add`](../Gain.lean/04-le_finrank_commonLink_add.md#frag-37ff7436) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`levelGauge_pos`](../Gain.lean/17-levelGauge_pos.md#frag-d9497cb0) · `src/New/Spanning/RemainingTerms/Gain.lean`
+- [`IsNear.levelGauge_le`](../Gain.lean/32-IsNear.levelGauge_le.md#frag-5d4ef041) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`two_le_M`, `two_le_b`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-045c5c1a) · `src/New/Spanning/Unfolding/Terms.lean`
 
 **Used by:**
 - [`IsNearPairOverAgreeingBlock.mem_boundedDiscNearPairs`](05-IsNearPairOverAgreeingBlock.mem_boundedDiscNearPairs.md#frag-8b72b860)
+- [`sum_termSize_mul_le`](10-sum_termSize_mul_le.md#frag-054c01fc)
 <!-- /frag:links -->
 
 <a id="frag-47036f94"></a>
@@ -138,7 +140,7 @@ TODO(agent): one line saying what this block is.
   have h_ϱ_large : 10 ^ 5 ≤ 𝔰.ϱ := S.ten_pow_five_le_varrho
   lia
 ```
-<sub>`frag:d528f0f7` · L101–143 · uses [`cellRank`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-cb40dac6), [`linkCorank`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-c33559b8), [`pairDiscriminant`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-726e1345), [`IsNearPairOverAgreeingBlock.one_le_pairDiscriminant`](02-eq_of_mem_termsOver-and-1-more.md#frag-4a397568), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`levelGauge`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-9ade1d71), [`IsNearPairOverAgreeingBlock.pairDiscriminant_sq_le`](03-IsNearPairOverAgreeingBlock.pairDiscriminant_sq_le.md#frag-94e93f0e), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) +7 more</sub>
+<sub>`frag:d528f0f7` · L101–143 · uses [`cellRank`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-cb40dac6), [`linkCorank`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-c33559b8), [`pairDiscriminant`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-726e1345), [`IsNearPairOverAgreeingBlock.one_le_pairDiscriminant`](02-eq_of_mem_termsOver-and-1-more.md#frag-4a397568), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`levelGauge`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-9ade1d71), [`IsNearPairOverAgreeingBlock.pairDiscriminant_sq_le`](03-IsNearPairOverAgreeingBlock.pairDiscriminant_sq_le.md#frag-94e93f0e), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,8 +38,8 @@ content_hash: 2386de338a9d
 **Depends on:**
 - [`maxCompactU`, `haarK`, `weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`_root_.New.HCParam.kTypeChar`](../WeylCharacterFormula.lean/28-_root_.New.HCParam.kTypeChar.md#frag-d0daa460) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`HCParam`, `kTypeNormSq`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`integral_mul_conj_kTypeChar`](02-integral_mul_conj_kTypeChar.md#frag-cece9876)
-- [`kTypeNormSq`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-96892b10) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`diagTorus`](../../FlenstedJensen/Defs.lean/19-diagTorus.md#frag-ffc9e409) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
@@ -63,7 +63,7 @@ otherwise. -/
 lemma integral_conj_kTypeChar :
     ∫ k : maxCompactU ε, 1 * conj (ν.kTypeChar k) ∂haarK ε = if ν = 0 then 1 else 0 := by
 ```
-<sub>`frag:2fd95051` · L81–84 · uses [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`_root_.New.HCParam.kTypeChar`](../WeylCharacterFormula.lean/28-_root_.New.HCParam.kTypeChar.md#frag-d0daa460), [`haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736)</sub>
+<sub>`frag:2fd95051` · L81–84 · uses [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`_root_.New.HCParam.kTypeChar`](../WeylCharacterFormula.lean/28-_root_.New.HCParam.kTypeChar.md#frag-d0daa460), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +94,7 @@ TODO(agent): one line saying what this block is.
       integral_mul_left_eq_self (μ := haarK ε) (weightMinors ν ·) (diagTorusK t)
   exact hν (AddMonoidAlgebra.single_left_injective hI (eq_of_torusEval_eq h_eval))
 ```
-<sub>`frag:0dfae24f` · L86–96 · uses [`integral_mul_conj_kTypeChar`](02-integral_mul_conj_kTypeChar.md#frag-cece9876), [`kTypeNormSq`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-96892b10), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189), [`diagTorus`](../../FlenstedJensen/Defs.lean/19-diagTorus.md#frag-ffc9e409), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758) +1 more</sub>
+<sub>`frag:0dfae24f` · L86–96 · uses [`integral_mul_conj_kTypeChar`](02-integral_mul_conj_kTypeChar.md#frag-cece9876), [`kTypeNormSq`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-96892b10), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189), [`diagTorus`](../../FlenstedJensen/Defs.lean/19-diagTorus.md#frag-ffc9e409) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

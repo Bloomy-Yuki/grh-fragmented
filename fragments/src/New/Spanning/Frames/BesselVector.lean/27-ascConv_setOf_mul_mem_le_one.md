@@ -38,11 +38,16 @@ content_hash: 7eac5c12dc69
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`ascConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8cb413c4) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`PlaceData.IntermediateGroup`](09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9)
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`floorModulus`](../Levels.lean/07-floorModulus-and-2-more.md#frag-5c3d19c5) · `src/New/Spanning/Frames/Levels.lean`
 - [`PlaceData.IntermediateGroup.le_unitaryLevel_one`](10-PlaceData.IntermediateGroup.le_unitaryLevel_one.md#frag-e9c1c6a4)
 - [`ascConv_mconv_unitaryLevel_coset`](../StandardLevel.lean/32-ascConv_mconv_unitaryLevel_coset.md#frag-5275e25e) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`IntegralPlace.IsLargeLatticeData`](../StandardLevel.lean/08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7) · `src/New/Spanning/Frames/StandardLevel.lean`
 
 **Used by:**
 - [`enorm_sq_besselVector_mul_unipotentMass`](28-enorm_sq_besselVector_mul_unipotentMass.md#frag-ae5905a4)
@@ -70,7 +75,7 @@ theorem ascConv_setOf_mul_mem_le_one (y : T.G) :
         h.ascConv_mconv_unitaryLevel_coset (by simp), prob_le_one]
     _ = 1 := by simp [floorModulus]
 ```
-<sub>`frag:8fcebe1b` · L550–560 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`ascConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8cb413c4), [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0), [`floorModulus`](../Levels.lean/07-floorModulus-and-2-more.md#frag-5c3d19c5), [`PlaceData.IntermediateGroup.le_unitaryLevel_one`](10-PlaceData.IntermediateGroup.le_unitaryLevel_one.md#frag-e9c1c6a4), [`ascConv_mconv_unitaryLevel_coset`](../StandardLevel.lean/32-ascConv_mconv_unitaryLevel_coset.md#frag-5275e25e)</sub>
+<sub>`frag:8fcebe1b` · L550–560 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ascConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8cb413c4), [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0), [`PlaceData.IntermediateGroup`](09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`floorModulus`](../Levels.lean/07-floorModulus-and-2-more.md#frag-5c3d19c5) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

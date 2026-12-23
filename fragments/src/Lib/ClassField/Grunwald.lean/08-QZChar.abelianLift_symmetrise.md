@@ -39,8 +39,9 @@ content_hash: cb36021fed00
 - [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`QZChar.abelianLift`](../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`QZChar.symmetrise`](06-QZChar.symmetrise-and-1-more.md#frag-7c0d0ada)
-- [`artinMap`](../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`QZChar`](../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`Ω`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`artinMap`](../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`mk_surjective`](../../General/Groups/ProfiniteCharacters.lean/02-Continuous.of_isOpen_ker-and-4-more.md#frag-ee92ee89) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
 - [`artinMap_star`](../Global/CMSplittingCharacters.lean/33-artinMap_star.md#frag-b4678491) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`QZChar.symmetrise_val_apply`](07-QZChar.symmetrise_val_apply.md#frag-869aa5a0)
@@ -72,7 +73,7 @@ lemma QZChar.abelianLift_symmetrise (a : (𝔸f E)ˣ) :
 
 end Grunwald
 ```
-<sub>`frag:52338933` · L298–308 · uses [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`QZChar.abelianLift`](../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0), [`QZChar.symmetrise`](06-QZChar.symmetrise-and-1-more.md#frag-7c0d0ada), [`artinMap`](../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21), [`Ω`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`mk_surjective`](../../General/Groups/ProfiniteCharacters.lean/02-Continuous.of_isOpen_ker-and-4-more.md#frag-ee92ee89), [`artinMap_star`](../Global/CMSplittingCharacters.lean/33-artinMap_star.md#frag-b4678491), [`QZChar.symmetrise_val_apply`](07-QZChar.symmetrise_val_apply.md#frag-869aa5a0)</sub>
+<sub>`frag:52338933` · L298–308 · uses [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`QZChar.abelianLift`](../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0), [`QZChar.symmetrise`](06-QZChar.symmetrise-and-1-more.md#frag-7c0d0ada), [`QZChar`](../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`Ω`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`artinMap`](../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21), [`mk_surjective`](../../General/Groups/ProfiniteCharacters.lean/02-Continuous.of_isOpen_ker-and-4-more.md#frag-ee92ee89), [`artinMap_star`](../Global/CMSplittingCharacters.lean/33-artinMap_star.md#frag-b4678491) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

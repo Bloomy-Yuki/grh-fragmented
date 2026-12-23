@@ -48,6 +48,7 @@ content_hash: fea8d1fd01d6
 - [`IsKolyvaginSystem`](../DerivativeCocycles.lean/27-IsKolyvaginSystem.md#frag-f02296ca) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 - [`IsTight`](39-IsTight.md#frag-65093638)
 - [`Selmer.nsmul_quot_eq_zero`](../../../General/Algebra/FittingIdealsAndLengths.lean/06-relLength_bot-and-6-more.md#frag-1ccba349) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
+- [`IsTight.mem_vanishingCocycles_of_nsmul_eq_zero`](41-IsTight.mem_vanishingCocycles_of_nsmul_eq_zero.md#frag-707bbed1)
 - [`not_cycloGalGroup_le_openCocycleKer`](05-not_cycloGalGroup_le_openCocycleKer.md#frag-4f6281a9)
 - [`exists_ne_zero_forall_isTrivialAbove`](31-exists_ne_zero_forall_isTrivialAbove.md#frag-af4b3fe2)
 - [`IsTrivialAbove`](20-IsTrivialAbove.md#frag-ff8b8f07)
@@ -153,7 +154,7 @@ TODO(agent): one line saying what this block is.
     calc l ^ (i + 1) • κ S σ = (l ^ (i + 1) • κ (insert r S)) ι := by rw [← h_eq, Pi.smul_apply]
       _ = 0 := apply_eq_zero_of_mem_inertiaGroup h_next hr hA hι
 ```
-<sub>`frag:32a146c3` · L1122–1163 · uses [`Selmer.nsmul_quot_eq_zero`](../../../General/Algebra/FittingIdealsAndLengths.lean/06-relLength_bot-and-6-more.md#frag-1ccba349), [`vanishingCocycles`](../../../GaloisRep/Main/SelmerModules.lean/15-vanishingCocycles.md#frag-f82edd93), [`_root_.New.cyclotomicPowDirichlet`](../../../GaloisRep/Main/SelmerModules.lean/14-_root_.New.cyclotomicPowDirichlet.md#frag-de9d3573), [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`inertiaOff`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-1c793556), [`cycloGalGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298), [`openCocycleKer`](04-openCocycleKer.md#frag-21219cd7), [`not_cycloGalGroup_le_openCocycleKer`](05-not_cycloGalGroup_le_openCocycleKer.md#frag-4f6281a9) +5 more</sub>
+<sub>`frag:32a146c3` · L1122–1163 · uses [`Selmer.nsmul_quot_eq_zero`](../../../General/Algebra/FittingIdealsAndLengths.lean/06-relLength_bot-and-6-more.md#frag-1ccba349), [`IsTight.mem_vanishingCocycles_of_nsmul_eq_zero`](41-IsTight.mem_vanishingCocycles_of_nsmul_eq_zero.md#frag-707bbed1), [`vanishingCocycles`](../../../GaloisRep/Main/SelmerModules.lean/15-vanishingCocycles.md#frag-f82edd93), [`_root_.New.cyclotomicPowDirichlet`](../../../GaloisRep/Main/SelmerModules.lean/14-_root_.New.cyclotomicPowDirichlet.md#frag-de9d3573), [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`inertiaOff`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-1c793556), [`cycloGalGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298), [`openCocycleKer`](04-openCocycleKer.md#frag-21219cd7) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

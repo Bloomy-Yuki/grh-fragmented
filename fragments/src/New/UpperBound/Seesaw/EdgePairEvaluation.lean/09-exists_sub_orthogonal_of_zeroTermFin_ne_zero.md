@@ -38,6 +38,7 @@ content_hash: b8119b4399d8
 
 **Depends on:**
 - [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`zeroTermFin`](02-zeroTermFin.md#frag-013618af)
@@ -50,6 +51,7 @@ content_hash: b8119b4399d8
 - [`isValuationPair_Ô`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/10-isValuationPair_O.md#frag-22134edc) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`mem_stdLattice_iff_selfDualAddChar`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/20-mem_stdLattice_iff_selfDualAddChar.md#frag-fabaefb5) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`finFrameVector`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/11-finFrameVector-and-1-more.md#frag-e76b5816) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`frameAt`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/50-frameAt.md#frag-769a164e) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`zeroTermFin_finHeisenbergOp_finFrameVector`](08-zeroTermFin_finHeisenbergOp_finFrameVector.md#frag-0c4431f7)
 - [`semichar`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/08-semichar.md#frag-26368a4f) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`finHeisenbergOp_comm`](../../../../Lib/Weil/Construction/VacuumProjections.lean/18-finHeisenbergOp_comm.md#frag-20ec69ae) · `src/Lib/Weil/Construction/VacuumProjections.lean`
@@ -78,7 +80,7 @@ lemma exists_sub_orthogonal_of_zeroTermFin_ne_zero (D : V.Splitting V₀ p) (M M
     (hf : ∀ x ∈ stdLattice E n, V.finHeisenbergOp (M *ᵥ x) f = f) :
     ∃ l ∈ stdLattice E n, (D.kAdelic.map snd)ᴴ *ᵥ (y - M' *ᵥ l) = 0 := by
 ```
-<sub>`frag:3627561a` · L215–223 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`zeroTermFin`](02-zeroTermFin.md#frag-013618af), [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`_root_.New.stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`kAdelic`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679)</sub>
+<sub>`frag:3627561a` · L215–223 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`zeroTermFin`](02-zeroTermFin.md#frag-013618af), [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`_root_.New.stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`kAdelic`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -140,7 +142,7 @@ TODO(agent): one line saying what this block is.
     mulVec_injective_of_isUnit t.isUnit.star ?_⟩
   simp only [mulVec_sub, ← hv, h_solve, sub_self, mulVec_zero]
 ```
-<sub>`frag:27c07f97` · L225–266 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`kAdelic`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`kCoord`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-e257ff78), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`isValuationPair_Ô`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/10-isValuationPair_O.md#frag-22134edc), [`_root_.New.stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`mem_stdLattice_iff_selfDualAddChar`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/20-mem_stdLattice_iff_selfDualAddChar.md#frag-fabaefb5) +8 more</sub>
+<sub>`frag:27c07f97` · L225–266 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`kAdelic`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`kCoord`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-e257ff78), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`isValuationPair_Ô`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/10-isValuationPair_O.md#frag-22134edc), [`_root_.New.stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`mem_stdLattice_iff_selfDualAddChar`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/20-mem_stdLattice_iff_selfDualAddChar.md#frag-fabaefb5) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

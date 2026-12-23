@@ -36,7 +36,10 @@ content_hash: 7ffbb376e2ed
 **Source:** [`src/New/UpperBound/Divisibility/HeckeEdges.lean` L355–389](../../../../../../src/New/UpperBound/Divisibility/HeckeEdges.lean#L355-L389) · **File overview:** [HeckeEdges.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HeckeEdges`](19-HeckeEdges.md#frag-287c7fd4)
+- [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace.IsSplit`](../../../../Lib/Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_reps_integralAbove`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/12-exists_reps_integralAbove.md#frag-3d4388cb) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`ClassEdges`](18-ClassEdges.md#frag-5d8d5fc9)
 - [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
@@ -53,6 +56,7 @@ content_hash: 7ffbb376e2ed
 - [`localGL_mem_localIntGL_iff_mem_range`](06-latticeGL_apply-and-2-more.md#frag-3ace77fe)
 - [`atPlace_mem_localIntGL_of_isLevel`](20-atPlace_mem_localIntGL_of_isLevel.md#frag-32ea6285)
 - [`x`, `b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`embFin`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle`](36-isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle.md#frag-e7c8835c)
@@ -80,7 +84,7 @@ differs from `β d`. -/
 lemma nonempty_heckeEdges (q : n ≃ Fin k) (hpl : (p : 𝓞 E) ∈ l.asIdeal) :
     Nonempty (HeckeEdges k p r K hl) := by
 ```
-<sub>`frag:069c33a4` · L355–366 · uses [`HeckeEdges`](19-HeckeEdges.md#frag-287c7fd4)</sub>
+<sub>`frag:069c33a4` · L355–366 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`HeckeEdges`](19-HeckeEdges.md#frag-287c7fd4), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`FinPlace.IsSplit`](../../../../Lib/Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +126,7 @@ TODO(agent): one line saying what this block is.
     rep_mul_edgeStep_eq x b := h_eq (x, b)
     rationalPart_inv x b := by simp [hg, mul_assoc] }⟩
 ```
-<sub>`frag:a69b4a9b` · L368–389 · uses [`exists_reps_integralAbove`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/12-exists_reps_integralAbove.md#frag-3d4388cb), [`ClassEdges`](18-ClassEdges.md#frag-5d8d5fc9), [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`ofSplitPlace`](../../../../Lib/Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`edgeStep`](13-edgeStep.md#frag-f27a749a), [`exists_eq_map_mul_rep_mul`](../../../../Lib/Adelic/Hecke/Basic.lean/04-exists_eq_map_mul_rep_mul.md#frag-4650ac6e) +9 more</sub>
+<sub>`frag:a69b4a9b` · L368–389 · uses [`exists_reps_integralAbove`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/12-exists_reps_integralAbove.md#frag-3d4388cb), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ClassEdges`](18-ClassEdges.md#frag-5d8d5fc9), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`ofSplitPlace`](../../../../Lib/Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

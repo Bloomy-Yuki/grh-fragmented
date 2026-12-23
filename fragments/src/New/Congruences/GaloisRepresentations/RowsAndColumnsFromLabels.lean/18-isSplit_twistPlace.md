@@ -38,6 +38,9 @@ content_hash: 3a2055db167c
 **Depends on:**
 - [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`FinPlace.IsSplit`](../../../../Lib/Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
 - [`HasTwistParahoricType`](19-HasTwistParahoricType.md#frag-b35e62bc)
@@ -57,7 +60,7 @@ content_hash: 3a2055db167c
 lemma isSplit_twistPlace (O : DescentPair D.E r n) (i : O.TwistIndex) : (O.twistPlace i).IsSplit :=
   O.apart.star_ne (.inr i) (.inr i)
 ```
-<sub>`frag:856dabb9` · L669–671 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292)</sub>
+<sub>`frag:856dabb9` · L669–671 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace.IsSplit`](../../../../Lib/Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

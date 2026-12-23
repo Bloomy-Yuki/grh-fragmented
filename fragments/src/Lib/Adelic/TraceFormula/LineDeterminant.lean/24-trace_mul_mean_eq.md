@@ -43,7 +43,8 @@ content_hash: ce08923c2787
 - [`restrict_maxGenEigenspace`](19-restrict_maxGenEigenspace.md#frag-5e9abb7b)
 - [`finrank_range_restrictGenEigenspace_eq`](23-finrank_range_restrictGenEigenspace_eq.md#frag-1ad8979c)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`trace_eq_of_trace_cutLevel_eq`](../LevelCut.lean/21-trace_eq_of_trace_cutLevel_eq.md#frag-5455d30c) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
 <!-- /frag:links -->
 
 <a id="frag-b5dcfab2"></a>

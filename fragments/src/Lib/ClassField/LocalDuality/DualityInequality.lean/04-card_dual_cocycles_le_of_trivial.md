@@ -36,6 +36,7 @@ content_hash: cd71cc4d0419
 **Source:** [`src/Lib/ClassField/LocalDuality/DualityInequality.lean` L148–183](../../../../../../src/Lib/ClassField/LocalDuality/DualityInequality.lean#L148-L183) · **File overview:** [DualityInequality.lean](README.md)
 
 **Depends on:**
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`valRingBelow`](../../Places/GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`TrivialOn`](../../../General/Algebra/CartanMap.lean/02-IsHigmanProjective-and-1-more.md#frag-ba542116) · `src/Lib/General/Algebra/CartanMap.lean`
 - [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
@@ -66,7 +67,7 @@ lemma card_dual_cocycles_le_of_trivial [Finite M] {d : ℕ}
     (h_kill : ∀ m : M, l • m = 0) (h_triv : M.TrivialOn ⊤) :
     Nat.card (Z1 M.cartierDual.ρ) ≤ Nat.card M ^ (2 + d) := by
 ```
-<sub>`frag:05041fab` · L148–154 · uses [`valRingBelow`](../../Places/GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1), [`TrivialOn`](../../../General/Algebra/CartanMap.lean/02-IsHigmanProjective-and-1-more.md#frag-ba542116), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`DiscreteModule.cartierDual`](../../GaloisCohomology/KummerCyclicClasses.lean/10-DiscreteModule.cartierDual.md#frag-979fb578)</sub>
+<sub>`frag:05041fab` · L148–154 · uses [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`valRingBelow`](../../Places/GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1), [`TrivialOn`](../../../General/Algebra/CartanMap.lean/02-IsHigmanProjective-and-1-more.md#frag-ba542116), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`DiscreteModule.cartierDual`](../../GaloisCohomology/KummerCyclicClasses.lean/10-DiscreteModule.cartierDual.md#frag-979fb578)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +115,7 @@ TODO(agent): one line saying what this block is.
     _ = (l ^ (2 + d)) ^ Module.finrank (ZMod l) M := by simp [Nat.card_fun, K_card, hd, pow_add]
     _ = _ := by simp [Nat.card_congr e.equivFun.toEquiv, pow_right_comm]
 ```
-<sub>`frag:eee687cb` · L156–183 · uses [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`valRingBelow`](../../Places/GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1), [`card_ker_natCast_Z1_unitsModule`](../KummerFiniteness.lean/09-finite_ker_natCast_Z1_unitsModule-and-1-more.md#frag-69d8e4f7), [`finite_ker_natCast_Z1_unitsModule`](../KummerFiniteness.lean/09-finite_ker_natCast_Z1_unitsModule-and-1-more.md#frag-c766135c), [`DiscreteModule.cartierDual`](../../GaloisCohomology/KummerCyclicClasses.lean/10-DiscreteModule.cartierDual.md#frag-979fb578), [`pairMapZ1`](../../GaloisCohomology/ContinuousCocycles.lean/07-H2-and-1-more.md#frag-b5026363), [`ext`](../../GaloisCohomology/KummerCyclicClasses.lean/02-ext.md#frag-330b9a07)</sub>
+<sub>`frag:eee687cb` · L156–183 · uses [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`valRingBelow`](../../Places/GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1), [`card_ker_natCast_Z1_unitsModule`](../KummerFiniteness.lean/09-finite_ker_natCast_Z1_unitsModule-and-1-more.md#frag-69d8e4f7), [`finite_ker_natCast_Z1_unitsModule`](../KummerFiniteness.lean/09-finite_ker_natCast_Z1_unitsModule-and-1-more.md#frag-c766135c), [`DiscreteModule.cartierDual`](../../GaloisCohomology/KummerCyclicClasses.lean/10-DiscreteModule.cartierDual.md#frag-979fb578), [`pairMapZ1`](../../GaloisCohomology/ContinuousCocycles.lean/07-H2-and-1-more.md#frag-b5026363) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

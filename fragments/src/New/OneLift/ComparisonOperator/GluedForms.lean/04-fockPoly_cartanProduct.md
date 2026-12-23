@@ -37,6 +37,7 @@ content_hash: 74562bf97e77
 
 **Depends on:**
 - [`HasColumnsBelow`](../../../../Lib/GLn/Dual.lean/27-HasColumnsBelow.md#frag-b3969ba9) · `src/Lib/GLn/Dual.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`fockPoly`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-304f8f37) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`cartanProduct`](../../../../Lib/GLn/Dual.lean/29-cartanProduct.md#frag-581653ca) · `src/Lib/GLn/Dual.lean`
@@ -76,7 +77,7 @@ lemma fockPoly_cartanProduct [DecidableEq m] (h_plus : HasColumnsBelow n N O.col
       renameRowsCols (ε ∘ inl) id (letterPoly O.signs O.numbering 1 O.colsPlus y) *
         renameRowsCols (ε ∘ inr) id (letterPoly O.signs O.numbering (-1) O.colsMinus η) := by
 ```
-<sub>`frag:f65a0b9c` · L122–133 · uses [`HasColumnsBelow`](../../../../Lib/GLn/Dual.lean/27-HasColumnsBelow.md#frag-b3969ba9), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`fockPoly`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-304f8f37), [`cartanProduct`](../../../../Lib/GLn/Dual.lean/29-cartanProduct.md#frag-581653ca), [`renameRowsCols`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-8564cd82), [`letterPoly`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-753e9af2)</sub>
+<sub>`frag:f65a0b9c` · L122–133 · uses [`HasColumnsBelow`](../../../../Lib/GLn/Dual.lean/27-HasColumnsBelow.md#frag-b3969ba9), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`fockPoly`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-304f8f37), [`cartanProduct`](../../../../Lib/GLn/Dual.lean/29-cartanProduct.md#frag-581653ca), [`renameRowsCols`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-8564cd82), [`letterPoly`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-753e9af2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +109,7 @@ TODO(agent): one line saying what this block is.
     _ = _ := by
       rw [letterPoly_schur_inclMatrix_mulVec h_plus, letterPoly_schur_inclMatrix_mulVec h_minus]
 ```
-<sub>`frag:d3d582af` · L135–146 · uses [`fockPoly`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-304f8f37), [`cartanProduct`](../../../../Lib/GLn/Dual.lean/29-cartanProduct.md#frag-581653ca), [`tensorPoly`](../../../UpperBound/Objects/AuxiliaryPair.lean/18-formAction-and-1-more.md#frag-82668468), [`mixedCartan`](../../../../Lib/GLn/Dual.lean/22-mixedCartan.md#frag-6c8b535f), [`letterPoly`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-753e9af2), [`schur`](../../../../Lib/GLn/SchurModule/Basic.lean/12-schur.md#frag-75d0b57b), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`mixedCartan_mulVec_cartanProduct`](../../../../Lib/GLn/Dual.lean/32-mixedCartan_mulVec_cartanProduct.md#frag-dc937f70) +2 more</sub>
+<sub>`frag:d3d582af` · L135–146 · uses [`fockPoly`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-304f8f37), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`cartanProduct`](../../../../Lib/GLn/Dual.lean/29-cartanProduct.md#frag-581653ca), [`tensorPoly`](../../../UpperBound/Objects/AuxiliaryPair.lean/18-formAction-and-1-more.md#frag-82668468), [`mixedCartan`](../../../../Lib/GLn/Dual.lean/22-mixedCartan.md#frag-6c8b535f), [`letterPoly`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-753e9af2), [`schur`](../../../../Lib/GLn/SchurModule/Basic.lean/12-schur.md#frag-75d0b57b), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

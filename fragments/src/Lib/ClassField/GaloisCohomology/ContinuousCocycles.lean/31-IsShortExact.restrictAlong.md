@@ -37,7 +37,8 @@ content_hash: 2bc8eb8ac6ee
 **Source:** [`src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean` L626–634](../../../../../../src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean#L626-L634) · **File overview:** [ContinuousCocycles.lean](README.md)
 
 **Depends on:**
-- [`IsShortExact`, `restrictAlong`](30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eb1cf2b7)
+- [`IsShortExact`, `Hom`, `restrictAlong`](30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eb1cf2b7)
+- [`New.DiscreteModule`](28-New.DiscreteModule.md#frag-67c35618)
 
 **Used by:**
 - [`New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central`](../../GreenbergWiles/CocycleCounts.lean/22-New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central.md#frag-0682f6ea) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
@@ -62,7 +63,7 @@ lemma IsShortExact.restrictAlong (h_exact : IsShortExact ι π) :
       ⟨π.toLinearMap, fun g : G ↦ π.isIntertwining' (φ g)⟩ :=
   h_exact
 ```
-<sub>`frag:6d04115b` · L626–634 · uses [`IsShortExact`](30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eb1cf2b7), [`restrictAlong`](30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-204d40cc)</sub>
+<sub>`frag:6d04115b` · L626–634 · uses [`IsShortExact`](30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eb1cf2b7), [`Hom`](30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-67267190), [`New.DiscreteModule`](28-New.DiscreteModule.md#frag-67c35618), [`restrictAlong`](30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-204d40cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

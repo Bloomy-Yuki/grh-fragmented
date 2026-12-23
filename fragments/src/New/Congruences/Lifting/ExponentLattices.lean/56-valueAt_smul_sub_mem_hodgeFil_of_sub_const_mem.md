@@ -37,8 +37,12 @@ content_hash: 23ee8d8ee2ce
 **Source:** [`src/New/Congruences/Lifting/ExponentLattices.lean` L1077–1086](../../../../../../src/New/Congruences/Lifting/ExponentLattices.lean#L1077-L1086) · **File overview:** [ExponentLattices.lean](README.md)
 
 **Depends on:**
-- [`Functional`, `forms`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-c484559e) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Functional`, `Ambient`, `forms`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-c484559e) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`localFieldOf`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/19-localFieldOf.md#frag-662c297b) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`kisinLocAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-fbaed7a1) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`valueAt`](../../../../Lib/PadicHodge/Kisin/Modules.lean/15-valueAt.md#frag-4ebf202c) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`hodgeFil`](../../../../Lib/PadicHodge/TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e) · `src/Lib/PadicHodge/TateSen.lean`
@@ -72,7 +76,7 @@ lemma valueAt_smul_sub_mem_hodgeFil_of_sub_const_mem {μ : L.Functional}
   simpa only [valueAt_smul_sub hx hμ, smul_sub, galMonoid_smul_localFieldOf,
     sub_sub_sub_cancel_right] using sub_mem (galMonoid_smul_mem_hodgeFil g h_close) h_close
 ```
-<sub>`frag:c19d3809` · L1077–1086 · uses [`Functional`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-c484559e), [`localFieldOf`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/19-localFieldOf.md#frag-662c297b), [`kisinLocAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-fbaed7a1), [`forms`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-dfd51aea), [`valueAt`](../../../../Lib/PadicHodge/Kisin/Modules.lean/15-valueAt.md#frag-4ebf202c), [`hodgeFil`](../../../../Lib/PadicHodge/TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e), [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`valueAt_smul_sub`](33-valueAt_smul_sub.md#frag-c67b9658) +2 more</sub>
+<sub>`frag:c19d3809` · L1077–1086 · uses [`Functional`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-c484559e), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`localFieldOf`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/19-localFieldOf.md#frag-662c297b), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`kisinLocAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-fbaed7a1) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

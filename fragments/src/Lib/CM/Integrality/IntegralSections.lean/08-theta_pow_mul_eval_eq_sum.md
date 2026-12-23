@@ -36,6 +36,7 @@ content_hash: f5300f763f59
 **Source:** [`src/Lib/CM/Integrality/IntegralSections.lean` L173–183](../../../../../../src/Lib/CM/Integrality/IntegralSections.lean#L173-L183) · **File overview:** [IntegralSections.lean](README.md)
 
 **Depends on:**
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`Λ`, `θ`, `translatedY`, `translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 - [`monomialSection`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`monomialSection_eq`](../../Sigma/ThetaSections.lean/38-monomialSection_eq.md#frag-b479b566) · `src/Lib/CM/Sigma/ThetaSections.lean`
@@ -66,7 +67,7 @@ lemma theta_pow_mul_eval_eq_sum {P : Polynomial ℂ} {e : ℕ}
   rw [C.monomialSection_eq _ z hz, monomialDeg_sub_sub (hP i (Polynomial.mem_support_iff.1 hi))]
   ring
 ```
-<sub>`frag:de01ebc9` · L173–183 · uses [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`monomialSection`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac), [`monomialSection_eq`](../../Sigma/ThetaSections.lean/38-monomialSection_eq.md#frag-b479b566), [`monomialDeg_sub_sub`](07-exists_eq_theta_pow_mul_eval_of_even-and-2-more.md#frag-155a7132)</sub>
+<sub>`frag:de01ebc9` · L173–183 · uses [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`monomialSection`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac), [`monomialSection_eq`](../../Sigma/ThetaSections.lean/38-monomialSection_eq.md#frag-b479b566), [`monomialDeg_sub_sub`](07-exists_eq_theta_pow_mul_eval_of_even-and-2-more.md#frag-155a7132)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

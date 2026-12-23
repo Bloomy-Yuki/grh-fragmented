@@ -38,6 +38,7 @@ content_hash: b199afce1dab
 **Depends on:**
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
 
@@ -77,7 +78,7 @@ lemma vecAtPoint_move (g : G E s) (ξ : n → E) :
     (toAdele ∘ ξ)
   rw [mulVec_mulVec]
 ```
-<sub>`frag:b4d3eff7` · L368–374 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
+<sub>`frag:b4d3eff7` · L368–374 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

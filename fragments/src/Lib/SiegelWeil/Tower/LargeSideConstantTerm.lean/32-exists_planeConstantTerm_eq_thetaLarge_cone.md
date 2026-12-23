@@ -46,6 +46,8 @@ content_hash: f1c9444166a4
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`planeConstantTerm`](05-planeConstantTerm.md#frag-3d10d028)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`thetaLarge`](../../../Weil/DualPair/ThetaIntegrals.lean/14-thetaLarge-and-1-more.md#frag-9b79801e) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
 - [`cone`](../RealConeIntegral.lean/04-coneIntegrand-and-2-more.md#frag-f80e4f30) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
 - [`stdRowDatum`](../LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-8eeb2721) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
@@ -87,7 +89,7 @@ theorem exists_planeConstantTerm_eq_thetaLarge_cone (σ' : b ⊕ r' ≃ n') (σ 
   simpa only [cone] using
     exists_planeConstantTerm_eq_thetaLarge A X σ' σ hn μ true (z := z) (by simp [hz])
 ```
-<sub>`frag:60611cb4` · L904–922 · uses [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`lSharp`](../FiniteTateIntegral.lean/02-lValueProd-and-2-more.md#frag-8337e226), [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`_root_.New.Exchange.IsSchwartzVector`](../../../Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`IsIntMatrix`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +6 more</sub>
+<sub>`frag:60611cb4` · L904–922 · uses [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`lSharp`](../FiniteTateIntegral.lean/02-lValueProd-and-2-more.md#frag-8337e226), [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`_root_.New.Exchange.IsSchwartzVector`](../../../Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`IsIntMatrix`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

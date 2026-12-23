@@ -37,6 +37,7 @@ content_hash: 9f1cea41fa18
 
 **Depends on:**
 - [`reduceAt`](14-reduceAt-and-5-more.md#frag-489e4de1)
+- [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)
 - [`Ô`](12-O.md#frag-dfbdf214)
 - [`ResField`](04-LocField-and-5-more.md#frag-09ea8d94)
 - [`idem`](69-idem.md#frag-2ebffc9e)
@@ -111,7 +112,7 @@ modulo `w`. -/
 lemma reduceAt_algebraMap (x : 𝓞 E) :
     reduceAt w (algebraMap (𝓞 E) (Ô E) x) = algebraMap (𝓞 E) (ResField w) x := rfl
 ```
-<sub>`frag:e14d9938` · L1028–1032 · uses [`reduceAt`](14-reduceAt-and-5-more.md#frag-489e4de1), [`Ô`](12-O.md#frag-dfbdf214), [`ResField`](04-LocField-and-5-more.md#frag-09ea8d94)</sub>
+<sub>`frag:e14d9938` · L1028–1032 · uses [`reduceAt`](14-reduceAt-and-5-more.md#frag-489e4de1), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d), [`Ô`](12-O.md#frag-dfbdf214), [`ResField`](04-LocField-and-5-more.md#frag-09ea8d94)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -134,7 +135,7 @@ open scoped Classical in
 @[local simp]
 lemma idem_apply : idem S w = if w ∈ S then 1 else 0 := rfl
 ```
-<sub>`frag:b80ed443` · L1035–1037 · uses [`idem`](69-idem.md#frag-2ebffc9e)</sub>
+<sub>`frag:b80ed443` · L1035–1037 · uses [`idem`](69-idem.md#frag-2ebffc9e), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -157,7 +158,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma idem_mem_Ô : idem S ∈ Ô E := by aesop_cat
 ```
-<sub>`frag:3de53e6b` · L1040–1042 · uses [`idem`](69-idem.md#frag-2ebffc9e), [`Ô`](12-O.md#frag-dfbdf214)</sub>
+<sub>`frag:3de53e6b` · L1040–1042 · uses [`idem`](69-idem.md#frag-2ebffc9e), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d), [`Ô`](12-O.md#frag-dfbdf214)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

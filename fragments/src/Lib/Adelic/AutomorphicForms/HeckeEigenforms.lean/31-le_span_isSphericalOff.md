@@ -37,14 +37,16 @@ content_hash: 03c351991028
 
 **Depends on:**
 - [`Space.forms`, `Space.formTranslation`](../SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`, `IsSphericalOff`, `HasHeckePolyAt`, `heckePoly`](../../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`levelSpace`, `rightRegular`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`stdLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.trivialOn`](../../Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`heckeSplit`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008) · `src/Lib/Weil/Unramified/SplitHecke.lean`
-- [`IsSphericalOff`, `HasHeckePolyAt`, `heckePoly`](../../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-9da49661) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`exists_isUnitary_formTranslation`](25-exists_isUnitary_formTranslation.md#frag-4730f38a)
+- [`IsUnitary.le_span_joint_eigenvectors`](../../../Weil/Unramified/SplitHecke.lean/17-IsUnitary.le_span_joint_eigenvectors.md#frag-2db571de) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`levelSpace_le_sphericalAt`](../../../Weil/Unramified/SplitHecke.lean/06-levelSpace_le_sphericalAt.md#frag-9318f9b9) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`FinPlace.q`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -79,7 +81,7 @@ lemma le_span_isSphericalOff (M : Submodule ℂ (V.forms κ))
       ∀ j : ℕ, ∀ f ∈ M, heckeSplit (V.formTranslation κ) hw j f ∈ M) :
     M ≤ span ℂ {f ∈ M | ∃ P : FinPlace E → Polynomial ℂ, IsSphericalOff S f.val P} := by
 ```
-<sub>`frag:91b06512` · L511–522 · uses [`Space.forms`](../SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`Space.formTranslation`](../SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098), [`stdLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.trivialOn`](../../Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`heckeSplit`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008) +1 more</sub>
+<sub>`frag:91b06512` · L511–522 · uses [`Space.forms`](../SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`Space.formTranslation`](../SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098), [`stdLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.trivialOn`](../../Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +126,7 @@ TODO(agent): one line saying what this block is.
 
 end New
 ```
-<sub>`frag:937c381c` · L524–548 · uses [`exists_isUnitary_formTranslation`](25-exists_isUnitary_formTranslation.md#frag-4730f38a), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`heckeSplit`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008), [`Space.formTranslation`](../SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098), [`levelSpace_le_sphericalAt`](../../../Weil/Unramified/SplitHecke.lean/06-levelSpace_le_sphericalAt.md#frag-9318f9b9), [`stdLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.trivialOn`](../../Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57) +6 more</sub>
+<sub>`frag:937c381c` · L524–548 · uses [`exists_isUnitary_formTranslation`](25-exists_isUnitary_formTranslation.md#frag-4730f38a), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`heckeSplit`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008), [`Space.formTranslation`](../SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098), [`IsUnitary.le_span_joint_eigenvectors`](../../../Weil/Unramified/SplitHecke.lean/17-IsUnitary.le_span_joint_eigenvectors.md#frag-2db571de) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

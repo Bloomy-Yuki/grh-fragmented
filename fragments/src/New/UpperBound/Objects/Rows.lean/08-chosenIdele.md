@@ -38,6 +38,8 @@ content_hash: afaacda2757b
 **Depends on:**
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`generator`](../../../../Lib/Weil/DualPair/Defs.lean/18-generator.md#frag-c5fea6a4) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`piM`, `IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`IsChosen.not_star`](../LiftChains.lean/32-IsChosen.not_star.md#frag-3c5dedd8) · `src/New/UpperBound/Objects/LiftChains.lean`
@@ -75,7 +77,7 @@ def chosenIdele : (𝔸f D.E)ˣ :=
       ne_bot := by simp
       not_le_star := by simpa [IsChosen] using fun _ ↦ IsChosen.not_star }
 ```
-<sub>`frag:f3545908` · L134–143 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`generator`](../../../../Lib/Weil/DualPair/Defs.lean/18-generator.md#frag-c5fea6a4), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`IsChosen.not_star`](../LiftChains.lean/32-IsChosen.not_star.md#frag-3c5dedd8)</sub>
+<sub>`frag:f3545908` · L134–143 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`generator`](../../../../Lib/Weil/DualPair/Defs.lean/18-generator.md#frag-c5fea6a4), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`IsChosen.not_star`](../LiftChains.lean/32-IsChosen.not_star.md#frag-3c5dedd8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

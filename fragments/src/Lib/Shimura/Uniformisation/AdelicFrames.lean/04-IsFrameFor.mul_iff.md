@@ -45,6 +45,7 @@ content_hash: a4aacde418c1
 **Used by:**
 - [`isScalarFrame_invHeckeIsogeny`](../../CongruenceRelation/HeckeNeighbours.lean/06-isScalarFrame_invHeckeIsogeny.md#frag-f310713b) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`New.Variety.doubleCoset_mk_eq_of_isFrameFor`](../../TraceFormula/DefiniteTrace.lean/07-New.Variety.doubleCoset_mk_eq_of_isFrameFor.md#frag-4be7227a) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
+- [`IsSignedFrame.mul`](11-IsSignedFrame.mul.md#frag-fc5b3bf4)
 <!-- /frag:links -->
 
 <a id="frag-7b5b6d94"></a>

@@ -39,7 +39,8 @@ content_hash: 6a3894d28370
 - [`IsSeriesGenerator`](03-IsSeriesGenerator.md#frag-a872063f)
 - [`exists_subst_inverse`](08-exists_subst_inverse.md#frag-a5237553)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_rescale_piPrime_formalParam_eq`](../FormalParameter.lean/08-exists_rescale_piPrime_formalParam_eq.md#frag-0d2b0089) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
 <!-- /frag:links -->
 
 <a id="frag-66fcf695"></a>

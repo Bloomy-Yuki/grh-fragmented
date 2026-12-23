@@ -37,6 +37,7 @@ content_hash: 6fcfab8f8c6f
 
 **Depends on:**
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`mul_inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/08-signMatrix_one-and-3-more.md#frag-aa24ced3) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -64,7 +65,7 @@ lemma mulVec_frameImage_one_mulVec {R : Type*} [CommRing R]
   rw [mulVec_mulVec]
   exact congrArg (fun N ↦ N *ᵥ x) (mul_inclMatrix g 𝔰.besselFrame)
 ```
-<sub>`frag:06907188` · L195–201 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`mul_inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/08-signMatrix_one-and-3-more.md#frag-aa24ced3), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b)</sub>
+<sub>`frag:06907188` · L195–201 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`mul_inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/08-signMatrix_one-and-3-more.md#frag-aa24ced3), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

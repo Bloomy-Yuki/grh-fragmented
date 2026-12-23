@@ -64,7 +64,9 @@ content_hash: eb9e912ccb35
 - [`natCast_notMem_sq`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/43-natCast_notMem_sq.md#frag-5dff7fb8) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`exists_gal_smul_mem_iff`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/45-exists_gal_smul_mem_iff.md#frag-ea84d6f4) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`not_dvd_q₁_of_star_eq`](../../../../New/Derivatives/Field/PrimeDecomposition.lean/51-not_dvd_q1_of_star_eq.md#frag-7247be9f) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
+- [`isIntegralAbove_of_isIntegral_mul`](../../../../New/Derivatives/Sharpness/Cases.lean/02-isIntegralAbove_of_isIntegral_mul.md#frag-5fb74ee3) · `src/New/Derivatives/Sharpness/Cases.lean`
 - [`natCast_notMem_and_star_notMem_piNPlaces_of_ne`](../../../../New/UpperBound/Divisibility/ChainValuation.lean/02-natCast_notMem_and_star_notMem_piNPlaces_of_ne.md#frag-1f167741) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
+- [`IsWeakChainDatum.translateDatum_mem_standardData`](../../../../New/UpperBound/Divisibility/ChainValuation.lean/07-IsWeakChainDatum.translateDatum_mem_standardData.md#frag-de43e779) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
 - [`IsMarked.maxCompactAt_le_levelX`](../../../../New/UpperBound/Divisibility/MarkedPrimes.lean/24-IsMarked.maxCompactAt_le_levelX.md#frag-7c1aa338) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`IsMarked.notMem_asIdeal`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/15-IsMarked.notMem_asIdeal.md#frag-242c2b1c) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`exists_q_eq_pow`](23-exists_q_eq_pow.md#frag-b00865d5)
@@ -169,7 +171,7 @@ protected lemma natCast_mem_iff_dvd (hw : (p : 𝓞 F) ∈ w.asIdeal) {n : ℕ} 
   rw [← (w.charP_quotient hw).cast_eq_zero_iff, ← map_natCast (Ideal.Quotient.mk _),
     eq_zero_iff_mem]
 ```
-<sub>`frag:e2ece18a` · L340–343 · uses [`charP_quotient`](#frag-148ab7bf)</sub>
+<sub>`frag:e2ece18a` · L340–343 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`charP_quotient`](#frag-148ab7bf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -195,7 +197,7 @@ lemma q_eq_pow_inertiaDeg (hw : (p : 𝓞 F) ∈ w.asIdeal) : w.q = p ^ w.asIdea
     (liesOver_span_iff w.isPrime.ne_top (Nat.prime_iff_prime_int.1 hp.1)).2 (by simpa using hw)
   exact (pow_inertiaDeg p w.asIdeal).symm
 ```
-<sub>`frag:73af03ea` · L346–351 · uses [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52)</sub>
+<sub>`frag:73af03ea` · L346–351 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

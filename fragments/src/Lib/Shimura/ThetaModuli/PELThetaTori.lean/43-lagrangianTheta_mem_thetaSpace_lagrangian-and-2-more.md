@@ -40,6 +40,10 @@ content_hash: 4491bec59f29
 
 **Depends on:**
 - [`lagrangianTheta`](42-lagrangianTheta.md#frag-9ef8e3a9)
+- [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e)
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
+- [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`latticeOver`, `multiplier`](23-latticeOver-and-4-more.md#frag-e472a704)
 - [`exists_generator_thetaSpace`](41-exists_generator_thetaSpace.md#frag-29b67f37)
 
@@ -48,6 +52,7 @@ content_hash: 4491bec59f29
 - [`thetaCoord_mem_thetaSpace_lagrangian`, `thetaCoord_ne_zero`](46-thetaCoord_mem_thetaSpace_lagrangian-and-1-more.md#frag-9c9e8f7c)
 - [`thetaCoord_eq_of_mem_lagrangian`](47-thetaCoord_eq_of_mem_lagrangian.md#frag-f17ff4e0)
 - [`exists_thetaCoord_sign_smul`](51-exists_thetaCoord_sign_smul.md#frag-b85d695b)
+- [`AnalyticFamily.exists_analytic_thetaCoord`](../../Uniformisation/BallModel.lean/05-AnalyticFamily.exists_analytic_thetaCoord.md#frag-fe1eda83) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-f1810b7a"></a>
@@ -64,7 +69,7 @@ lemma lagrangianTheta_mem_thetaSpace_lagrangian :
       x.multiplier :=
   x.exists_generator_thetaSpace.choose.prop
 ```
-<sub>`frag:f1810b7a` · L859–862 · uses [`lagrangianTheta`](42-lagrangianTheta.md#frag-9ef8e3a9), [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e), [`exists_generator_thetaSpace`](41-exists_generator_thetaSpace.md#frag-29b67f37)</sub>
+<sub>`frag:f1810b7a` · L859–862 · uses [`lagrangianTheta`](42-lagrangianTheta.md#frag-9ef8e3a9), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e), [`exists_generator_thetaSpace`](41-exists_generator_thetaSpace.md#frag-29b67f37)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +92,7 @@ lemma lagrangianTheta_ne_zero : x.lagrangianTheta ≠ 0 := by
   obtain ⟨h_ne, -⟩ := x.exists_generator_thetaSpace.choose_spec
   exact fun h_zero ↦ h_ne (Subtype.ext h_zero)
 ```
-<sub>`frag:087ee75b` · L865–867 · uses [`lagrangianTheta`](42-lagrangianTheta.md#frag-9ef8e3a9), [`exists_generator_thetaSpace`](41-exists_generator_thetaSpace.md#frag-29b67f37)</sub>
+<sub>`frag:087ee75b` · L865–867 · uses [`lagrangianTheta`](42-lagrangianTheta.md#frag-9ef8e3a9), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`exists_generator_thetaSpace`](41-exists_generator_thetaSpace.md#frag-29b67f37)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +120,7 @@ lemma exists_smul_lagrangianTheta_eq {f : V → ℂ}
   obtain ⟨c, hc⟩ := h_span ⟨f, hf⟩
   exact ⟨c, congrArg Subtype.val hc⟩
 ```
-<sub>`frag:d3e28067` · L870–877 · uses [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e), [`lagrangianTheta`](42-lagrangianTheta.md#frag-9ef8e3a9), [`exists_generator_thetaSpace`](41-exists_generator_thetaSpace.md#frag-29b67f37)</sub>
+<sub>`frag:d3e28067` · L870–877 · uses [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e), [`lagrangianTheta`](42-lagrangianTheta.md#frag-9ef8e3a9), [`exists_generator_thetaSpace`](41-exists_generator_thetaSpace.md#frag-29b67f37)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

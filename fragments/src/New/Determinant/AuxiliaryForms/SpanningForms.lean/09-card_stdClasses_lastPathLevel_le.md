@@ -49,6 +49,7 @@ content_hash: 4136fdb03c47
 - [`card_stdClasses_le_exp_mul_log`](../../../UpperBound/Size/Estimates.lean/14-card_stdClasses_le_exp_mul_log.md#frag-56a315ab) · `src/New/UpperBound/Size/Estimates.lean`
 - [`card_lastPathIndex_le`](../LastPath.lean/22-card_lastPathIndex_le-and-1-more.md#frag-9f7b34e7) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd) · `src/New/Reduction/Data/Magnitudes.lean`
+- [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
 - [`norm_lastPathPeriod_le`](11-norm_lastPathPeriod_le.md#frag-7a62836a)
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
   refine (D.card_stdClasses_le_exp_mul_log _ (card_lastPathIndex_le z hj) h_level).trans ?_
   simpa using D.le_of_hasLogBound
 ```
-<sub>`frag:c7924fea` · L295–301 · uses [`principalLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`lastPathLevel`](../LastPath.lean/24-lastPathLevel.md#frag-38fec8f9), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`toAutChar_one_and_toTwist_one_and_Q_one`](../../Twist/FitTwists.lean/02-Twist.toAutChar_one-and-3-more.md#frag-c31547c7), [`Modulus.principalLevel_le_levelOfSubgroup`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/15-Modulus.principalLevel_le_levelOfSubgroup.md#frag-dd2d0da0), [`normQ_mul_M_pow_mem_modulus`](../../../OneLift/ComparisonOperator/FirstFactors.lean/03-normQ_mul_M_pow_mem_modulus.md#frag-bcb682d8), [`card_stdClasses_le_exp_mul_log`](../../../UpperBound/Size/Estimates.lean/14-card_stdClasses_le_exp_mul_log.md#frag-56a315ab) +2 more</sub>
+<sub>`frag:c7924fea` · L295–301 · uses [`principalLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`lastPathLevel`](../LastPath.lean/24-lastPathLevel.md#frag-38fec8f9), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`toAutChar_one_and_toTwist_one_and_Q_one`](../../Twist/FitTwists.lean/02-Twist.toAutChar_one-and-3-more.md#frag-c31547c7), [`Modulus.principalLevel_le_levelOfSubgroup`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/15-Modulus.principalLevel_le_levelOfSubgroup.md#frag-dd2d0da0), [`normQ_mul_M_pow_mem_modulus`](../../../OneLift/ComparisonOperator/FirstFactors.lean/03-normQ_mul_M_pow_mem_modulus.md#frag-bcb682d8), [`card_stdClasses_le_exp_mul_log`](../../../UpperBound/Size/Estimates.lean/14-card_stdClasses_le_exp_mul_log.md#frag-56a315ab) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

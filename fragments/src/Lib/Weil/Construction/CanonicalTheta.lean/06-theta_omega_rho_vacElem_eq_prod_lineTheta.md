@@ -40,6 +40,7 @@ content_hash: c3cfc2ec3575
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`signedSpace`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`ratVectors`](../AdelicRepresentation.lean/21-ratVectors.md#frag-7be325d9) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`θ`](../AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`ω`, `ϱ`, `vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -70,7 +71,7 @@ lemma theta_omega_rho_vacElem_eq_prod_lineTheta {g : G E s}
   rw [theta_omega_eq_of_mapsTo_ratVectors h_maps]
   exact (exists_isThetaFunctional_signedSpace (E := E) (s := s)).choose_spec.2 x
 ```
-<sub>`frag:2c287c14` · L143–150 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`signedSpace`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`ratVectors`](../AdelicRepresentation.lean/21-ratVectors.md#frag-7be325d9), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`θ`](../AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf) +3 more</sub>
+<sub>`frag:2c287c14` · L143–150 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`signedSpace`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`ratVectors`](../AdelicRepresentation.lean/21-ratVectors.md#frag-7be325d9), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`θ`](../AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

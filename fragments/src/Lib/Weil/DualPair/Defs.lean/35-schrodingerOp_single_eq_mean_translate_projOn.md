@@ -40,6 +40,7 @@ content_hash: fce1a76ba26b
 - [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`ResidueRing`, `reduction`, `places`](12-ResidueRing-and-5-more.md#frag-f4a26c32)
+- [`Modulus`](11-Modulus.md#frag-3acaf0aa)
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`schrodingerOp`](../../MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`liftFn`](13-liftFn.md#frag-62711b29)
@@ -85,7 +86,7 @@ lemma schrodingerOp_single_eq_mean_translate_projOn {s : n → ℤˣ} (V : Space
         V.finHeisenbergOp (star (idem 𝔪.places • 𝔪.generator⁻¹.val • (↑) ∘ u b))
           (V.projOn 𝔪.places f) := by
 ```
-<sub>`frag:d0fe9d77` · L717–731 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`ResidueRing`](12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39), [`schrodingerOp`](../../MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`places`](12-ResidueRing-and-5-more.md#frag-06262d03), [`liftFn`](13-liftFn.md#frag-62711b29) +5 more</sub>
+<sub>`frag:d0fe9d77` · L717–731 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`ResidueRing`](12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39), [`schrodingerOp`](../../MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`places`](12-ResidueRing-and-5-more.md#frag-06262d03) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +129,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Modulus
 ```
-<sub>`frag:3a157154` · L733–755 · uses [`ResidueRing`](12-ResidueRing-and-5-more.md#frag-f4a26c32), [`primAddChar`](31-primAddChar.md#frag-48ae9dcc), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`sum_addChar_dotProduct`](../../../General/Analysis/FiniteFourier.lean/06-sum_addChar_dotProduct.md#frag-db093711), [`isPrimitive_primAddChar`](32-primAddChar_reduction-and-1-more.md#frag-8d2562e2), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`places`](12-ResidueRing-and-5-more.md#frag-06262d03) +9 more</sub>
+<sub>`frag:3a157154` · L733–755 · uses [`ResidueRing`](12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`primAddChar`](31-primAddChar.md#frag-48ae9dcc), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`sum_addChar_dotProduct`](../../../General/Analysis/FiniteFourier.lean/06-sum_addChar_dotProduct.md#frag-db093711), [`isPrimitive_primAddChar`](32-primAddChar_reduction-and-1-more.md#frag-8d2562e2), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

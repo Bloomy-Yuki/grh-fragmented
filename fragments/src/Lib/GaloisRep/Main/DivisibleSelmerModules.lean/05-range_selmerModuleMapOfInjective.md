@@ -39,9 +39,10 @@ content_hash: e09c9950a506
 **Depends on:**
 - [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`selmerModuleMapOfInjective`](03-selmerModuleMapOfInjective.md#frag-19d2c5d9)
+- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`selmerModule`](../SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`smul_quot_eq_zero_of_dvd`](../../../General/Algebra/FittingIdealsAndLengths.lean/06-relLength_bot-and-6-more.md#frag-56c9b176) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
-- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`comp_mem_selmerModule_iff`](02-comp_mem_selmerModule_iff.md#frag-685a6c42)
 - [`selmerModuleMapOfInjective_apply`](04-selmerModuleMapOfInjective_apply-and-1-more.md#frag-c8144873)
 
@@ -66,7 +67,7 @@ lemma range_selmerModuleMapOfInjective {a : O} {f : QuotSpan a →ₗ[O] B}
     (hf : Function.Injective f) (h_onto : ∀ y : B, a • y = 0 → ∃ x : QuotSpan a, f x = y) :
     (selmerModuleMapOfInjective ρ S L hf).range = torsionBy O (selmerModule ρ S L B) a := by
 ```
-<sub>`frag:2c40797f` · L98–103 · uses [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`selmerModuleMapOfInjective`](03-selmerModuleMapOfInjective.md#frag-19d2c5d9), [`selmerModule`](../SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d)</sub>
+<sub>`frag:2c40797f` · L98–103 · uses [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`selmerModuleMapOfInjective`](03-selmerModuleMapOfInjective.md#frag-19d2c5d9), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`selmerModule`](../SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
     rw [selmerModuleMapOfInjective_apply]
     exact hz g i
 ```
-<sub>`frag:b7412ae5` · L105–122 · uses [`smul_quot_eq_zero_of_dvd`](../../../General/Algebra/FittingIdealsAndLengths.lean/06-relLength_bot-and-6-more.md#frag-56c9b176), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`selmerModule`](../SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`comp_mem_selmerModule_iff`](02-comp_mem_selmerModule_iff.md#frag-685a6c42), [`selmerModuleMapOfInjective_apply`](04-selmerModuleMapOfInjective_apply-and-1-more.md#frag-c8144873)</sub>
+<sub>`frag:b7412ae5` · L105–122 · uses [`smul_quot_eq_zero_of_dvd`](../../../General/Algebra/FittingIdealsAndLengths.lean/06-relLength_bot-and-6-more.md#frag-56c9b176), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`selmerModule`](../SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`comp_mem_selmerModule_iff`](02-comp_mem_selmerModule_iff.md#frag-685a6c42), [`selmerModuleMapOfInjective_apply`](04-selmerModuleMapOfInjective_apply-and-1-more.md#frag-c8144873)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

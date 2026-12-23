@@ -37,6 +37,8 @@ content_hash: 08798a30efa2
 
 **Depends on:**
 - [`MulKernel`](07-multiplier-and-3-more.md#frag-6a4caa9c)
+- [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0)
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`card_mulKernel`](14-card_mulKernel.md#frag-3f9aa9af)
 - [`action_injective`](05-action_injective.md#frag-28e556ce)
 
@@ -57,7 +59,7 @@ instance : Fintype (h.MulKernel a) :=
   AddSubgroup.fintypeOfIndexNeZero (ne_of_apply_ne _ ((h.card_mulKernel a).trans_ne
     (by simp [det_eq_zero_iff_ker_ne_bot, ker_eq_bot, action_injective])))
 ```
-<sub>`frag:bc4a621e` · L241–244 · uses [`MulKernel`](07-multiplier-and-3-more.md#frag-6a4caa9c), [`card_mulKernel`](14-card_mulKernel.md#frag-3f9aa9af), [`action_injective`](05-action_injective.md#frag-28e556ce)</sub>
+<sub>`frag:bc4a621e` · L241–244 · uses [`MulKernel`](07-multiplier-and-3-more.md#frag-6a4caa9c), [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`card_mulKernel`](14-card_mulKernel.md#frag-3f9aa9af), [`action_injective`](05-action_injective.md#frag-28e556ce)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

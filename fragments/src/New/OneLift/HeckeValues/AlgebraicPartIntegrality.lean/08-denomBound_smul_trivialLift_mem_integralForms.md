@@ -39,6 +39,8 @@ content_hash: ccd897f8aa70
 **Depends on:**
 - [`HasLiftRank`, `denomBound`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-ea839c44) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`trivialLift`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-5fb6ca57) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
@@ -71,7 +73,7 @@ lemma denomBound_smul_trivialLift_mem_integralForms (H : p.HasLiftRank n) (ϑ : 
     [Fact l.Prime] (j : PadicPlace l) (hl : l.Coprime ϑ.normQ) :
     (p.denomBound : ℂ) • trivialLift H ϑ ∈ LevelForm.integralForms j := by
 ```
-<sub>`frag:1c0dc913` · L219–225 · uses [`HasLiftRank`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-ea839c44), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137), [`denomBound`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-512c9098), [`trivialLift`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-5fb6ca57), [`integralForms`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/42-integralForms.md#frag-0f8b24eb)</sub>
+<sub>`frag:1c0dc913` · L219–225 · uses [`HasLiftRank`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-ea839c44), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137), [`denomBound`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-512c9098), [`trivialLift`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-5fb6ca57) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

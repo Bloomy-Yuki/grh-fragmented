@@ -37,6 +37,7 @@ content_hash: 92478131f3ff
 
 **Depends on:**
 - [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
 - [`specializeShallow_injective`](11-specializeShallow_injective.md#frag-1d7811e3)
@@ -64,7 +65,7 @@ def specializeShallow {L : Type} [CommRing L] (r : ℕ) (x : MvPolynomial (Fin k
   eval₂Hom (C.comp (x.comp C)) fun v : Fin k × ZMod N ↦
     if T.deepIndicator r v = 0 then C (x (X v)) else X v
 ```
-<sub>`frag:d15e0c33` · L171–177 · uses [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3)</sub>
+<sub>`frag:d15e0c33` · L171–177 · uses [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

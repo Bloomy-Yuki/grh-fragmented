@@ -52,7 +52,7 @@ content_hash: 7369eb619e54
 - [`TraceOne`](../../../../Lib/General/Measure/QuadricDisintegration.lean/02-TraceOne-and-1-more.md#frag-e9f2eb3b) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`exists_mem_besselU_eq_eichlerMap`](../BesselLevelStructure.lean/21-exists_mem_besselU_eq_eichlerMap.md#frag-3ad2ae1d) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
-- [`map_splitGram_latticeMiddle`](../BesselLevelStructure.lean/02-map_splitGram_latticeMiddle-and-2-more.md#frag-60168097) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`map_splitGram_latticeMiddle`, `_root_.Membership.mem.map_mem_agreeWithOneOn`](../BesselLevelStructure.lean/02-map_splitGram_latticeMiddle-and-2-more.md#frag-60168097) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`eichlerMap`](../../../../Lib/Adelic/Witt/WittTheorem.lean/32-eichlerMap.md#frag-49db2034) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
 **Used by:**
@@ -120,7 +120,7 @@ TODO(agent): one line saying what this block is.
   simp [hu_eq, eichlerMap, hv, hw, vecMulVec_apply, apply_ite, ← ext_iff, dotProduct, mulVec,
     vecMul, Matrix.one_apply]
 ```
-<sub>`frag:91062a7d` · L1007–1020 · uses [`exists_star_vecMul_eq`](../BesselLevelStructure.lean/20-frameImage_one_mulVec-and-2-more.md#frag-adb38fd2), [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`TraceOne`](../../../../Lib/General/Measure/QuadricDisintegration.lean/02-TraceOne-and-1-more.md#frag-e9f2eb3b), [`exists_mem_besselU_eq_eichlerMap`](../BesselLevelStructure.lean/21-exists_mem_besselU_eq_eichlerMap.md#frag-3ad2ae1d), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214) +3 more</sub>
+<sub>`frag:91062a7d` · L1007–1020 · uses [`exists_star_vecMul_eq`](../BesselLevelStructure.lean/20-frameImage_one_mulVec-and-2-more.md#frag-adb38fd2), [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`TraceOne`](../../../../Lib/General/Measure/QuadricDisintegration.lean/02-TraceOne-and-1-more.md#frag-e9f2eb3b), [`exists_mem_besselU_eq_eichlerMap`](../BesselLevelStructure.lean/21-exists_mem_besselU_eq_eichlerMap.md#frag-3ad2ae1d) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

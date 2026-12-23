@@ -38,6 +38,8 @@ content_hash: fca13bc39fa3
 
 **Depends on:**
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`CompleteSplitting`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-fc89c7d8) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -59,7 +61,7 @@ lemma radicalElement_eq_conj_levi (a : GL p (𝔸 E)) (b : Matrix p p (𝔸 E)) 
       (P.radicalElement 0 b) := by
   simp [↓P.levi_conj_radicalElement, mul_assoc]
 ```
-<sub>`frag:a9d9e253` · L71–77 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67)</sub>
+<sub>`frag:a9d9e253` · L71–77 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`CompleteSplitting`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

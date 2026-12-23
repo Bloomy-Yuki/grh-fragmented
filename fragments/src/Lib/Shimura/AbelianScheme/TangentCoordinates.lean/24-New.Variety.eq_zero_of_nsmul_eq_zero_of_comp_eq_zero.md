@@ -43,6 +43,7 @@ content_hash: 3b33eb5d4bf4
 - [`IsSqZeroExt`, `IsInfinitesimal`](03-IsSqZeroExt-and-5-more.md#frag-f31fe955)
 - [`specOver`](../Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`eq_zero_iff_factors_zero_section`](../Basic.lean/21-eq_zero_iff_factors_zero_section.md#frag-e1d5397e) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
+- [`IsInfinitesimal.eq_zero_of_isUnit_and_nsmul_eq_zero_of_cast_eq_zero`](21-IsInfinitesimal.eq_zero_of_isUnit_and_nsmul_eq_zero_of_cast_.md#frag-8622040a)
 
 **Used by:**
 - [`FullLevelStructure.exists_pullback`](../../ThetaModuli/ThetaFamilyRigidity.lean/26-FullLevelStructure.exists_pullback.md#frag-92c3fcda) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
@@ -130,7 +131,7 @@ end TorsionUnramified
 
 end
 ```
-<sub>`frag:72293031` · L586–620 · uses [`exists_ideal_le_ker_iff_factors`](../../../General/Geometry/PointsOfProperSchemes.lean/06-exists_ideal_le_ker_iff_factors.md#frag-b80f40df), [`locallyOfFinitePresentation_left`](../Basic.lean/19-locallyOfFinitePresentation_left.md#frag-7c32cbde), [`IsSqZeroExt`](03-IsSqZeroExt-and-5-more.md#frag-f31fe955), [`IsInfinitesimal`](03-IsSqZeroExt-and-5-more.md#frag-b5de6580), [`specOver`](../Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744), [`eq_zero_iff_factors_zero_section`](../Basic.lean/21-eq_zero_iff_factors_zero_section.md#frag-e1d5397e)</sub>
+<sub>`frag:72293031` · L586–620 · uses [`exists_ideal_le_ker_iff_factors`](../../../General/Geometry/PointsOfProperSchemes.lean/06-exists_ideal_le_ker_iff_factors.md#frag-b80f40df), [`locallyOfFinitePresentation_left`](../Basic.lean/19-locallyOfFinitePresentation_left.md#frag-7c32cbde), [`IsSqZeroExt`](03-IsSqZeroExt-and-5-more.md#frag-f31fe955), [`IsInfinitesimal`](03-IsSqZeroExt-and-5-more.md#frag-b5de6580), [`specOver`](../Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744), [`eq_zero_iff_factors_zero_section`](../Basic.lean/21-eq_zero_iff_factors_zero_section.md#frag-e1d5397e), [`IsInfinitesimal.eq_zero_of_isUnit_and_nsmul_eq_zero_of_cast_eq_zero`](21-IsInfinitesimal.eq_zero_of_isUnit_and_nsmul_eq_zero_of_cast_.md#frag-8622040a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

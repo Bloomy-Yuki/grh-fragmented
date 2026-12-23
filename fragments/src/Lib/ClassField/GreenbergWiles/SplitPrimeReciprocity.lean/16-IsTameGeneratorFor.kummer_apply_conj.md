@@ -37,20 +37,24 @@ content_hash: cedca85406ad
 
 **Depends on:**
 - [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`ClosurePlace`, `DiscreteUnits`, `Ω`, `decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
-- [`DiscreteUnits`, `Ω`, `decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`rootPowHom`](../../Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`unitsRep`, `IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`fixedFieldOf`, `cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`DiscreteUnits.ofBase`, `ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`H0`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2734ad78) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`smul`, `isUniformiser_iff`](../../Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-6ef3e88d) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
+- [`ramification_in_tower`](../../Places/DecompositionCompletion.lean/34-ramification_in_tower.md#frag-6e679e04) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`ordRat_ofBase`](../../Places/DecompositionCompletion.lean/31-ordRat_ofBase.md#frag-6c99f8f7) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`kummer_eq_zero_of_mem_inertiaGroup`](15-kummer_eq_zero_of_mem_inertiaGroup.md#frag-33b9326b)
+- [`ordRat_eq_zero_iff`](../../Places/DecompositionCompletion.lean/29-ordRat_eq_zero_iff.md#frag-57ea2876) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`map_cyclotomicCharMod_mul`](../../Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-7de14097) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`kummer_conj_liftToFixedField`](19-kummer_conj_liftToFixedField.md#frag-4856c566)
 <!-- /frag:links -->
 
 <a id="frag-788ac44a"></a>
@@ -82,7 +86,7 @@ lemma IsTameGeneratorFor.kummer_apply_conj {γ : G} (hγ : IsTameGeneratorFor m 
       cyclotomicCharMod Ω m g *
         ↑(-(u.valuation (fixedFieldOf U.toOpenSubgroup.toSubgroup) x.val).log) := by
 ```
-<sub>`frag:788ac44a` · L409–427 · uses [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`rootPowHom`](../../Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) +5 more</sub>
+<sub>`frag:788ac44a` · L409–427 · uses [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`rootPowHom`](../../Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +131,7 @@ TODO(agent): one line saying what this block is.
     _ = unitsRep g ((rootPowHom Ω m).val c) := by simp [← zsmul_one, ← hγy, smul_sub, -zsmul_eq_mul]
     _ = _ := (map_cyclotomicCharMod_mul ..).symm
 ```
-<sub>`frag:0769eaec` · L429–453 · uses [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`smul`](../../Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-6ef3e88d), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ordRat_ofBase`](../../Places/DecompositionCompletion.lean/31-ordRat_ofBase.md#frag-6c99f8f7) +5 more</sub>
+<sub>`frag:0769eaec` · L429–453 · uses [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`smul`](../../Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-6ef3e88d), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`ramification_in_tower`](../../Places/DecompositionCompletion.lean/34-ramification_in_tower.md#frag-6e679e04), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

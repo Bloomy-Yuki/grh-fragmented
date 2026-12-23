@@ -55,6 +55,7 @@ content_hash: fc41be1a0b17
 - [`planeConstantTerm`](../../../../Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean/05-planeConstantTerm.md#frag-3d10d028) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`thetaLarge`](../../../../Lib/Weil/DualPair/ThetaIntegrals.lean/14-thetaLarge-and-1-more.md#frag-9b79801e) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
 - [`stdRowDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-8eeb2721) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [`semilocalChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/16-semilocalChar.md#frag-78573179) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`lSharp_pos`](../../../../Lib/SiegelWeil/Tower/FiniteTateIntegral.lean/03-SplitTameChar.weight_ne_zero-and-2-more.md#frag-b20e6f0f) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
 - [`lValueProdInt_neg`](../../../../Lib/SiegelWeil/Tower/FiniteTateIntegral.lean/05-lValueProd_pos-and-5-more.md#frag-0a61d6c7) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
 
@@ -120,7 +121,7 @@ TODO(agent): one line saying what this block is.
     ring
   simpa [h_rank] using h_ratio
 ```
-<sub>`frag:7b89b392` · L630–646 · uses [`exists_planeConstantTerm_eq_thetaLarge_dualCone`](../../../../Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean/33-exists_planeConstantTerm_eq_thetaLarge_dualCone.md#frag-73f23912), [`RowColExchangeIdentity.of_planeConstantTerm_eq`](16-RowColExchangeIdentity.of_planeConstantTerm_eq.md#frag-2b193d56), [`lSharp`](../../../../Lib/SiegelWeil/Tower/FiniteTateIntegral.lean/02-lValueProd-and-2-more.md#frag-8337e226), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`planeConstantTerm`](../../../../Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean/05-planeConstantTerm.md#frag-3d10d028) +6 more</sub>
+<sub>`frag:7b89b392` · L630–646 · uses [`exists_planeConstantTerm_eq_thetaLarge_dualCone`](../../../../Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean/33-exists_planeConstantTerm_eq_thetaLarge_dualCone.md#frag-73f23912), [`RowColExchangeIdentity.of_planeConstantTerm_eq`](16-RowColExchangeIdentity.of_planeConstantTerm_eq.md#frag-2b193d56), [`lSharp`](../../../../Lib/SiegelWeil/Tower/FiniteTateIntegral.lean/02-lValueProd-and-2-more.md#frag-8337e226), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`planeConstantTerm`](../../../../Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean/05-planeConstantTerm.md#frag-3d10d028) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

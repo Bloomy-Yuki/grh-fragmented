@@ -61,6 +61,7 @@ content_hash: 23cfffbd5076
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`mul_classSum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/40-classSum_comm-and-2-more.md#frag-62c85a4f) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`classSum`](../../../../Lib/Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`Γf`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`exists_mul_stdClassSum_modKernelStdSpace_eq_one`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/06-exists_mul_stdClassSum_modKernelStdSpace_eq_one.md#frag-ae71abce) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
@@ -179,7 +180,7 @@ TODO(agent): one line saying what this block is.
             (matchedPoly f j η) x g ∂V'.quotMeasure) := by rw [hc₀ η g Φ Ψ h_matched]
     _ = _ := by field_simp
 ```
-<sub>`frag:107902ee` · L851–894 · uses [`exists_stdClassSum_eq_mul_integral_modKernel`](23-exists_stdClassSum_eq_mul_integral_modKernel.md#frag-7c0599da), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`Exchange.IsTameFor`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/19-Exchange.IsTameFor.md#frag-30469a25), [`hasWeight_upsilonU1_zpow`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/06-upsilonU1_hasWeight-and-4-more.md#frag-0cc945ed), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`modKernelStdSpace`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-ad496f2b), [`G.det`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`detFin`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca) +12 more</sub>
+<sub>`frag:107902ee` · L851–894 · uses [`exists_stdClassSum_eq_mul_integral_modKernel`](23-exists_stdClassSum_eq_mul_integral_modKernel.md#frag-7c0599da), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`Exchange.IsTameFor`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/19-Exchange.IsTameFor.md#frag-30469a25), [`hasWeight_upsilonU1_zpow`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/06-upsilonU1_hasWeight-and-4-more.md#frag-0cc945ed), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`modKernelStdSpace`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-ad496f2b), [`G.det`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`detFin`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

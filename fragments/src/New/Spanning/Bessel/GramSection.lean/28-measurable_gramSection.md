@@ -37,6 +37,7 @@ content_hash: 2235b223f59b
 
 **Depends on:**
 - [`FrameMatrix`, `G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5)
 - [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39)
 - [`differentiableAt_sectionMatrix`](09-differentiableAt_sectionMatrix-and-2-more.md#frag-2ee6790d)
@@ -60,7 +61,7 @@ in the open set Ω (`openCell`) and is the identity off Ω. -/
 @[fun_prop]
 theorem measurable_gramSection : Measurable (gramSection : 𝔰.FrameMatrix → 𝔰.G₁) := by
 ```
-<sub>`frag:7330694e` · L646–650 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22)</sub>
+<sub>`frag:7330694e` · L646–650 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +90,7 @@ TODO(agent): one line saying what this block is.
   -- The σ-algebra of `𝔰.G₁` is the pullback of that of the matrices.
   exact .subtype_mk (measurable_comap_iff.2 h_meas)
 ```
-<sub>`frag:e380e253` · L652–660 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`differentiableAt_sectionMatrix`](09-differentiableAt_sectionMatrix-and-2-more.md#frag-2ee6790d), [`isOpen_openCell`](07-mem_openCell_iff-and-6-more.md#frag-f1167a4a)</sub>
+<sub>`frag:e380e253` · L652–660 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`differentiableAt_sectionMatrix`](09-differentiableAt_sectionMatrix-and-2-more.md#frag-2ee6790d), [`isOpen_openCell`](07-mem_openCell_iff-and-6-more.md#frag-f1167a4a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

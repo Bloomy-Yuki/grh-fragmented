@@ -44,6 +44,7 @@ content_hash: 294845b28d44
 
 **Depends on:**
 - [`E`](20-E.md#frag-8b1e2845)
+- [`Chart`](05-Chart.md#frag-d6ef49e9)
 - [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`z`, `S`](11-FixesLambda-and-4-more.md#frag-0af11d6a)
 - [`coe_seriesEquiv_apply`](19-coe_seriesEquiv_apply.md#frag-1929a424)
@@ -63,6 +64,7 @@ content_hash: 294845b28d44
 - [`exists_ainfToBPlus_eq_pow_mul`](../PeriodMatrixBasis.lean/21-exists_ainfToBPlus_eq_pow_mul.md#frag-a820385e) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`IsChartOf.exists_mulVec_extendToBPlus_eq_smul`](../PeriodMatrixBasis.lean/39-IsChartOf.exists_mulVec_extendToBPlus_eq_smul.md#frag-0cc9e27e) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`exists_E_dvd_xi_sub_p_mul`](../../RadiusLemma.lean/02-exists_E_dvd_xi_sub_p_mul-and-3-more.md#frag-1707de22) · `src/Lib/PadicHodge/RadiusLemma.lean`
+- [`New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia_fixes`](../../Crystalline/Regularity.lean/28-New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia.md#frag-b5d33ca9) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`theta_z_dvd_p`](../Bicommutant.lean/05-theta_z_dvd_p-and-1-more.md#frag-300230a1) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`tau_mul_z_dvd_smul_sub`](../../RadiusLemma.lean/08-tau_mul_z_dvd_smul_sub.md#frag-46ea0f34) · `src/Lib/PadicHodge/RadiusLemma.lean`
 - [`z_dvd_frobE_sub_p`](35-phi_pow_z-and-1-more.md#frag-77a4f405)
@@ -87,7 +89,7 @@ TODO(agent): one line saying what this block is.
 lemma associated_E_xi : Associated c.E.val xi := by
   simpa [z, coe_seriesEquiv_apply] using c.associated_xi
 ```
-<sub>`frag:084cc24c` · L365–366 · uses [`E`](20-E.md#frag-8b1e2845), [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`coe_seriesEquiv_apply`](19-coe_seriesEquiv_apply.md#frag-1929a424)</sub>
+<sub>`frag:084cc24c` · L365–366 · uses [`E`](20-E.md#frag-8b1e2845), [`Chart`](05-Chart.md#frag-d6ef49e9), [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`coe_seriesEquiv_apply`](19-coe_seriesEquiv_apply.md#frag-1929a424)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +110,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma theta_E : theta c.E = 0 := theta_eq_zero_iff_xi_dvd.mpr c.associated_E_xi.dvd'
 ```
-<sub>`frag:b277cbf4` · L369–369 · uses [`theta`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`E`](20-E.md#frag-8b1e2845), [`theta_eq_zero_iff_xi_dvd`](../../PeriodRings/Ainf.lean/50-not_p_dvd_tau-and-4-more.md#frag-b09f81ba), [`associated_E_xi`](#frag-084cc24c)</sub>
+<sub>`frag:b277cbf4` · L369–369 · uses [`theta`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`E`](20-E.md#frag-8b1e2845), [`Chart`](05-Chart.md#frag-d6ef49e9), [`theta_eq_zero_iff_xi_dvd`](../../PeriodRings/Ainf.lean/50-not_p_dvd_tau-and-4-more.md#frag-b09f81ba), [`associated_E_xi`](#frag-084cc24c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +131,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma z_dvd_E_sub_p : c.z ∣ c.E - p := by simp [NeZero.ne]
 ```
-<sub>`frag:88eb8704` · L372–372 · uses [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`E`](20-E.md#frag-8b1e2845)</sub>
+<sub>`frag:88eb8704` · L372–372 · uses [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`Chart`](05-Chart.md#frag-d6ef49e9), [`E`](20-E.md#frag-8b1e2845)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -151,7 +153,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma seriesEquiv_symm_z : c.seriesEquiv.symm c.z = X := c.seriesEquiv.left_inv X
 ```
-<sub>`frag:ea3d88e2` · L375–376 · uses [`seriesEquiv`](18-seriesEquiv.md#frag-321fea95), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a)</sub>
+<sub>`frag:ea3d88e2` · L375–376 · uses [`seriesEquiv`](18-seriesEquiv.md#frag-321fea95), [`Chart`](05-Chart.md#frag-d6ef49e9), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -172,7 +174,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma seriesEquiv_X : c.seriesEquiv X = c.z := rfl
 ```
-<sub>`frag:809975c6` · L379–379 · uses [`seriesEquiv`](18-seriesEquiv.md#frag-321fea95), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a)</sub>
+<sub>`frag:809975c6` · L379–379 · uses [`seriesEquiv`](18-seriesEquiv.md#frag-321fea95), [`Chart`](05-Chart.md#frag-d6ef49e9), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -195,7 +197,7 @@ lemma seriesEquiv_symm_sub (s t : c.S) :
     c.seriesEquiv.symm (s - t) = c.seriesEquiv.symm s - c.seriesEquiv.symm t :=
   c.seriesEquiv.symm.toRingEquiv.map_sub s t
 ```
-<sub>`frag:78dcaad8` · L382–384 · uses [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`seriesEquiv`](18-seriesEquiv.md#frag-321fea95)</sub>
+<sub>`frag:78dcaad8` · L382–384 · uses [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](05-Chart.md#frag-d6ef49e9), [`seriesEquiv`](18-seriesEquiv.md#frag-321fea95)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -217,7 +219,7 @@ TODO(agent): one line saying what this block is.
 lemma z_pow_mem_span : c.z ^ c.e ∈ span {c.E, ↑p} := by
   simp [span_insert (_ * _), mem_sup_left, mem_span_singleton]
 ```
-<sub>`frag:16508ee4` · L387–388 · uses [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`E`](20-E.md#frag-8b1e2845)</sub>
+<sub>`frag:16508ee4` · L387–388 · uses [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`Chart`](05-Chart.md#frag-d6ef49e9), [`E`](20-E.md#frag-8b1e2845)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,7 +38,8 @@ content_hash: c2c53fc4f3fc
 **Depends on:**
 - [`ClosurePlace`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsPlaceOver`, `IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`IsGoodAt`, `PolyKillsAt`](02-_root_.New.GalRep-and-5-more.md#frag-44595a52)
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`IsGoodAt`, `_root_.New.GalRep`, `PolyKillsAt`](02-_root_.New.GalRep-and-5-more.md#frag-44595a52)
 - [`JumpsRelAt`](03-JumpsRelAt.md#frag-dcd27ca1)
 - [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 
@@ -80,7 +81,7 @@ def IsSphericalAbove (P : Polynomial (PadicAlgCl ℓ)) : Prop :=
 
 end New.GaloisRep
 ```
-<sub>`frag:67d2bbd2` · L151–164 · uses [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`IsGoodAt`](02-_root_.New.GalRep-and-5-more.md#frag-44595a52), [`JumpsRelAt`](03-JumpsRelAt.md#frag-dcd27ca1), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`PolyKillsAt`](02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4)</sub>
+<sub>`frag:67d2bbd2` · L151–164 · uses [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsGoodAt`](02-_root_.New.GalRep-and-5-more.md#frag-44595a52), [`_root_.New.GalRep`](02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`JumpsRelAt`](03-JumpsRelAt.md#frag-dcd27ca1), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

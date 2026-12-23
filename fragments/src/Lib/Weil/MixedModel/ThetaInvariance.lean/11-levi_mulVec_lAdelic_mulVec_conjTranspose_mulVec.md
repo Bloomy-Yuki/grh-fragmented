@@ -40,8 +40,12 @@ content_hash: 7df4a50d35fa
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levi`](../IsotropicSplitting.lean/33-levi.md#frag-58054cbb) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`lAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`levi_mul_lAdelic`](../IsotropicSplitting.lean/34-levi_mul_lAdelic-and-2-more.md#frag-528a6540) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`zeroTerm_omega_levi`](12-zeroTerm_omega_levi.md#frag-892892df)
@@ -63,7 +67,7 @@ lemma levi_mulVec_lAdelic_mulVec_conjTranspose_mulVec (x : p → 𝔸 E) :
     (D.levi (a, g₀)).adeleMatrix *ᵥ D.lAdelic *ᵥ a.valᴴ *ᵥ x = D.lAdelic *ᵥ x := by
   simp [levi_mul_lAdelic, ← Matrix.mul_assoc, Matrix.mul_assoc D.lAdelic, ← conjTranspose_mul]
 ```
-<sub>`frag:916f43f6` · L335–339 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`levi`](../IsotropicSplitting.lean/33-levi.md#frag-58054cbb), [`lAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0), [`levi_mul_lAdelic`](../IsotropicSplitting.lean/34-levi_mul_lAdelic-and-2-more.md#frag-528a6540)</sub>
+<sub>`frag:916f43f6` · L335–339 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`levi`](../IsotropicSplitting.lean/33-levi.md#frag-58054cbb), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`lAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0), [`levi_mul_lAdelic`](../IsotropicSplitting.lean/34-levi_mul_lAdelic-and-2-more.md#frag-528a6540) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

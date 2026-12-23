@@ -38,7 +38,9 @@ content_hash: b1dbaa0f0f64
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`directDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57)
+- [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825)
 - [`liftFn_indicator_apply`](26-liftFn_indicator_apply.md#frag-d614d23c)
 - [`reduction_comp_eq_lastBasisVector_iff`](25-reduction_comp_eq_lastBasisVector_iff.md#frag-d4dc2584)
 
@@ -66,7 +68,7 @@ lemma directDatum_apply (T : Matrix (n' ⊕ Unit) (n ⊕ Unit) (LocProd P)) :
         ∀ w : P, v (T (.inr ()) (.inr ()) w - 1) ≤ exp (-1) then 1 else 0 :=
   liftFn_indicator_apply T fun _ ↦ reduction_comp_eq_lastBasisVector_iff
 ```
-<sub>`frag:912ee026` · L413–422 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`directDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57), [`liftFn_indicator_apply`](26-liftFn_indicator_apply.md#frag-d614d23c), [`reduction_comp_eq_lastBasisVector_iff`](25-reduction_comp_eq_lastBasisVector_iff.md#frag-d4dc2584)</sub>
+<sub>`frag:912ee026` · L413–422 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`directDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`liftFn_indicator_apply`](26-liftFn_indicator_apply.md#frag-d614d23c), [`reduction_comp_eq_lastBasisVector_iff`](25-reduction_comp_eq_lastBasisVector_iff.md#frag-d4dc2584)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

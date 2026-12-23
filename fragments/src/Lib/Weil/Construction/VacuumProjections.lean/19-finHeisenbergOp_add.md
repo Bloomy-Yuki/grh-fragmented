@@ -39,6 +39,7 @@ content_hash: ae9dc7ada7ac
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`_root_.New.stdLattice`, `selfDualAddChar`, `traceOneAdele`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`selfDualAddChar_eq_one_of_mem`](../FiniteMultiplier.lean/07-selfDualAddChar_eq_one_of_mem-and-1-more.md#frag-cc661e54) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`star_mem_Ô`](../../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -71,7 +72,7 @@ content_hash: ae9dc7ada7ac
       (star_dotProduct_mem hx hy))
   rw [finHeisenbergOp_finHeisenbergOp, h_scalar, one_smul]
 ```
-<sub>`frag:7f816c70` · L411–420 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.stdLattice`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`selfDualAddChar`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12), [`traceOneAdele`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-6b0c5390), [`selfDualAddChar_eq_one_of_mem`](../FiniteMultiplier.lean/07-selfDualAddChar_eq_one_of_mem-and-1-more.md#frag-cc661e54), [`star_mem_Ô`](../../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2) +3 more</sub>
+<sub>`frag:7f816c70` · L411–420 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.stdLattice`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`selfDualAddChar`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12), [`traceOneAdele`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-6b0c5390), [`selfDualAddChar_eq_one_of_mem`](../FiniteMultiplier.lean/07-selfDualAddChar_eq_one_of_mem-and-1-more.md#frag-cc661e54) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

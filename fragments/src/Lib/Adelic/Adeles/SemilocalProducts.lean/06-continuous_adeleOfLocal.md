@@ -37,8 +37,8 @@ content_hash: 0cfaa37496c3
 
 **Depends on:**
 - [`adeleOfLocal`](04-adeleOfLocal.md#frag-d5624d68)
-- [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`LocField`](../Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
@@ -59,7 +59,7 @@ TODO(agent): one line saying what this block is.
 @[fun_prop]
 lemma continuous_adeleOfLocal : Continuous (adeleOfLocal P) := by
 ```
-<sub>`frag:be5f6b21` · L133–134 · uses [`adeleOfLocal`](04-adeleOfLocal.md#frag-d5624d68)</sub>
+<sub>`frag:be5f6b21` · L133–134 · uses [`adeleOfLocal`](04-adeleOfLocal.md#frag-d5624d68), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

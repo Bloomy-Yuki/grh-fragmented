@@ -41,6 +41,7 @@ content_hash: ea06912f0dd8
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`tiedSelmer`, `classRelations`](11-classRelations-and-1-more.md#frag-0370a5f0)
+- [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c)
 - [`mem_selmerModule_iff`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/02-mem_selmerModule_iff.md#frag-76240ec2) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
 - [`mem_obeying`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/06-relLength_bot-and-6-more.md#frag-e693aef7) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 
@@ -68,7 +69,7 @@ lemma apply_γ_eq_zero {ι : Type} {q : ℕ} {R J : Finset (FinPlace E)}
 
 end SelmerDatum
 ```
-<sub>`frag:5ead8209` · L272–280 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`tiedSelmer`](11-classRelations-and-1-more.md#frag-0370a5f0), [`mem_selmerModule_iff`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/02-mem_selmerModule_iff.md#frag-76240ec2), [`mem_obeying`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/06-relLength_bot-and-6-more.md#frag-e693aef7), [`classRelations`](11-classRelations-and-1-more.md#frag-4f3d22bd)</sub>
+<sub>`frag:5ead8209` · L272–280 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`tiedSelmer`](11-classRelations-and-1-more.md#frag-0370a5f0), [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c), [`mem_selmerModule_iff`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/02-mem_selmerModule_iff.md#frag-76240ec2), [`mem_obeying`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/06-relLength_bot-and-6-more.md#frag-e693aef7) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,14 +38,17 @@ content_hash: 952b3e84d51c
 
 **Depends on:**
 - [`IsSignedFrameFor`, `toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-95f54f34) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
-- [`IsScalarFrame`, `IsFrameFor`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-f4b3b7c6) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`IsScalarFrame`, `IsFrameFor`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-f4b3b7c6) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`IsFrameFor.conj_iff`](../../Uniformisation/AdelicFrames.lean/10-IsReflection.conj-and-1-more.md#frag-137c4ba0) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`IsFrameFor.unique`](38-IsFrameFor.unique.md#frag-f0b66b7d)
 - [`map_conjTranspose_mul_mul`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-e0ecec14) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`map_star_complex`](../../../Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-4fcc3324) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`New.GaloisRep.exists_frame_extension`](../../../GaloisRep/Main/SeedRepresentation.lean/04-New.GaloisRep.exists_frame_extension.md#frag-3621e5d3) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
 - [`IsSignedFrameFor.similitude_and_root_norm`](40-IsSignedFrameFor.similitude_and_root_norm.md#frag-d9e4d20f)
+- [`AnalyticFamily.exists_ballPoint_eq`](../../Uniformisation/BallModel.lean/22-AnalyticFamily.exists_ballPoint_eq.md#frag-5de5e72c) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-f39acf0f"></a>
@@ -64,7 +67,7 @@ lemma IsSignedFrameFor.conjTranspose_mul_mul_eq_smul (h : IsSignedFrameFor x ℓ
     (h' : IsSignedFrameFor x' ℓ' β') (h_frame : IsScalarFrame (x'⁻¹ * toFinGL y * x)⁻¹ c) :
     yᴴ * β' * y.val = (c : E) • β := by
 ```
-<sub>`frag:f39acf0f` · L760–765 · uses [`IsSignedFrameFor`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-95f54f34), [`IsScalarFrame`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-f4b3b7c6), [`toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9)</sub>
+<sub>`frag:f39acf0f` · L760–765 · uses [`IsSignedFrameFor`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-95f54f34), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsScalarFrame`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-f4b3b7c6), [`toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +110,7 @@ TODO(agent): one line saying what this block is.
     simpa [star_eq_conjTranspose] using
       (y.map (Φ w)).isUnit.posDef_star_left_conjugate_iff.2 hβ'_pos
 ```
-<sub>`frag:84da863a` · L767–789 · uses [`toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsFrameFor`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-a7f08d46), [`IsFrameFor.conj_iff`](../../Uniformisation/AdelicFrames.lean/10-IsReflection.conj-and-1-more.md#frag-137c4ba0), [`map_conjTranspose_mul_mul`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-e0ecec14), [`map_star_complex`](../../../Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-4fcc3324)</sub>
+<sub>`frag:84da863a` · L767–789 · uses [`toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsFrameFor`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-a7f08d46), [`IsFrameFor.conj_iff`](../../Uniformisation/AdelicFrames.lean/10-IsReflection.conj-and-1-more.md#frag-137c4ba0), [`IsFrameFor.unique`](38-IsFrameFor.unique.md#frag-f0b66b7d), [`map_conjTranspose_mul_mul`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-e0ecec14), [`map_star_complex`](../../../Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-4fcc3324)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: a3b007585346
 
 **Depends on:**
 - [`integralBox`](02-integralBox-and-1-more.md#frag-657d618a)
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`_root_.New.stdLattice`, `selfDualAddChar`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`mem_integralBox`](05-boxIndicator_apply-and-2-more.md#frag-155480a7)
 - [`mem_stdLattice`](../../Construction/FiniteMultiplier.lean/14-isOpen_stdLattice-and-2-more.md#frag-9a8bb12b) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
@@ -72,7 +73,7 @@ lemma integralBox_compl_inter :
     SetLike.coe (integralBox n Sᶜ) ∩ integralBox n S = stdLattice E n := by
   grind [mem_integralBox, mem_stdLattice, mem_Ô, SetLike.mem_coe, idem_mul_mem_Ô]
 ```
-<sub>`frag:73332461` · L176–182 · uses [`integralBox`](02-integralBox-and-1-more.md#frag-657d618a), [`_root_.New.stdLattice`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`mem_integralBox`](05-boxIndicator_apply-and-2-more.md#frag-155480a7), [`mem_stdLattice`](../../Construction/FiniteMultiplier.lean/14-isOpen_stdLattice-and-2-more.md#frag-9a8bb12b), [`mem_Ô`](../../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4), [`idem_mul_mem_Ô`](../../../Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-e709dba6)</sub>
+<sub>`frag:73332461` · L176–182 · uses [`integralBox`](02-integralBox-and-1-more.md#frag-657d618a), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`_root_.New.stdLattice`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`mem_integralBox`](05-boxIndicator_apply-and-2-more.md#frag-155480a7), [`mem_stdLattice`](../../Construction/FiniteMultiplier.lean/14-isOpen_stdLattice-and-2-more.md#frag-9a8bb12b), [`mem_Ô`](../../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4), [`idem_mul_mem_Ô`](../../../Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-e709dba6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

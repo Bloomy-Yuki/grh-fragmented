@@ -42,14 +42,18 @@ content_hash: 3a38ab101fca
 **Depends on:**
 - [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048)
+- [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`Comparison.trans`](../Basic.lean/38-Comparison.trans.md#frag-0d4dedfd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`pull_trans`](../Basic.lean/42-pull_trans.md#frag-5154803b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`Comparison.bijective_iff_of_comm_sq`](../../../General/Algebra/LongExactSequences.lean/10-Comparison.bijective_iff_of_comm_sq-and-1-more.md#frag-0b085fb7) · `src/Lib/General/Algebra/LongExactSequences.lean`
 - [`Comparison.pull_push`](../Basic.lean/37-mapExactFunctor_restrictAlong_id-and-3-more.md#frag-025cf8c6) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`H.push_bijective_of_isIso`](32-H.push_bijective_of_isIso-and-1-more.md#frag-86814c06)
 - [`homOfValue`](35-homOfValue.md#frag-1a727daf)
+- [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
+- [`isTestCohomEquiv_baseChangeTransition`](../../SmoothBaseChange.lean/07-isTestCohomEquiv_baseChangeTransition.md#frag-c686dcaa) · `src/Lib/Cohomology/SmoothBaseChange.lean`
+- [`Comparison.IsBijective.isBijectiveOn_of_compatibleRoots`](../../../PadicComparison/Crystalline/ComparisonMap.lean/23-Comparison.IsBijective.isBijectiveOn_of_compatibleRoots.md#frag-ba8a763c) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`IsBijective.precomp_of_bijective`](39-IsBijective.precomp_of_bijective.md#frag-00a3395d)
 - [`New.Variety.Comparison.coeffCompBijective_id_iff_restrict`](../../../PadicComparison/Completion.lean/24-New.Variety.Comparison.coeffCompBijective_id_iff_restrict.md#frag-10d354c9) · `src/Lib/PadicComparison/Completion.lean`
 - [`CoeffCompBijective.periodAlg_of_almostCoeff`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/13-CoeffCompBijective.periodAlg_of_almostCoeff.md#frag-bc4bb9a3) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
@@ -81,7 +85,7 @@ lemma IsBijective.trans_iff (h_bij' : c'.IsBijective α') {γ : N'' ⟶ c'.funct
   -- in each degree the composite comparison is that of `c` followed by a bijection
   simp [IsBijective, ← (h_bij' _).of_comp_iff', comp_def, pull_trans, hγ]
 ```
-<sub>`frag:00c4a44d` · L693–702 · uses [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048), [`Comparison.trans`](../Basic.lean/38-Comparison.trans.md#frag-0d4dedfd), [`pull_trans`](../Basic.lean/42-pull_trans.md#frag-5154803b)</sub>
+<sub>`frag:00c4a44d` · L693–702 · uses [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`Comparison.trans`](../Basic.lean/38-Comparison.trans.md#frag-0d4dedfd), [`pull_trans`](../Basic.lean/42-pull_trans.md#frag-5154803b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +111,7 @@ lemma IsBijective.trans (h_bij : c.IsBijective α) (h_bij' : c'.IsBijective α')
     (c.trans c').IsBijective γ :=
   (h_bij'.trans_iff hγ).mpr h_bij
 ```
-<sub>`frag:b99f9669` · L705–710 · uses [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048), [`Comparison.trans`](../Basic.lean/38-Comparison.trans.md#frag-0d4dedfd), [`IsBijective.trans_iff`](#frag-00c4a44d)</sub>
+<sub>`frag:b99f9669` · L705–710 · uses [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048), [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`Comparison.trans`](../Basic.lean/38-Comparison.trans.md#frag-0d4dedfd), [`IsBijective.trans_iff`](#frag-00c4a44d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -135,7 +139,7 @@ lemma isBijective_iff_of_coeff_iso {β : c.functor ⋙ G ⟶ G'} (γ : F ⟶ G) 
   -- the two comparisons differ by the maps induced by `γ` and `γ'`, which are bijective
   simp [IsBijective, bijective_iff_of_comm_sq (c.pull_push β γ γ' w _), push_bijective_of_isIso]
 ```
-<sub>`frag:2f2e9be5` · L713–720 · uses [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048), [`Comparison.bijective_iff_of_comm_sq`](../../../General/Algebra/LongExactSequences.lean/10-Comparison.bijective_iff_of_comm_sq-and-1-more.md#frag-0b085fb7), [`Comparison.pull_push`](../Basic.lean/37-mapExactFunctor_restrictAlong_id-and-3-more.md#frag-025cf8c6), [`H.push_bijective_of_isIso`](32-H.push_bijective_of_isIso-and-1-more.md#frag-86814c06)</sub>
+<sub>`frag:2f2e9be5` · L713–720 · uses [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048), [`Comparison.bijective_iff_of_comm_sq`](../../../General/Algebra/LongExactSequences.lean/10-Comparison.bijective_iff_of_comm_sq-and-1-more.md#frag-0b085fb7), [`Comparison.pull_push`](../Basic.lean/37-mapExactFunctor_restrictAlong_id-and-3-more.md#frag-025cf8c6), [`H.push_bijective_of_isIso`](32-H.push_bijective_of_isIso-and-1-more.md#frag-86814c06)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -160,7 +164,7 @@ lemma homOfValue_app (x : F.obj A) (B : C') (y : Y'.obj B) :
   rw [← add_zero (F.map (u B y).down x)]
   rfl
 ```
-<sub>`frag:e360cf25` · L723–727 · uses [`homOfValue`](35-homOfValue.md#frag-1a727daf)</sub>
+<sub>`frag:e360cf25` · L723–727 · uses [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`homOfValue`](35-homOfValue.md#frag-1a727daf), [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

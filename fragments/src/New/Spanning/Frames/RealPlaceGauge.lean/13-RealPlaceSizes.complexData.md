@@ -37,6 +37,7 @@ content_hash: 6c89653494a4
 
 **Depends on:**
 - [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`complexBasis`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/03-complexBasis.md#frag-90e63c62) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 - [`cellLaw`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/08-cellChart-and-2-more.md#frag-08e593fa) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
@@ -45,6 +46,7 @@ content_hash: 6c89653494a4
 - [`ae_mem_mconv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/50-ae_mem_mconv.md#frag-9d53a671) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`measurableSet_floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/38-measurableSet_floorGroup-and-2-more.md#frag-464b56f5) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`map_orbitPoint_cellLaw_top`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/16-map_orbitPoint_cellLaw_top.md#frag-04d6e329) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
+- [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b)
 - [`cellChart_mem_floorGroup`, `embedH_mem_floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/09-cellChart_top_of_one_le-and-6-more.md#frag-1ad44ebe) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 - [`toBesselH_mem`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/03-toBesselH_mem.md#frag-07072f5c) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -127,7 +129,7 @@ def RealPlaceSizes.complexData : PlaceData {i // i ≠ 𝔰.k₀} (𝔰.middleGr
                                            norm_apply_le_one_of_sq_add_sq_lt_one hu
   isCompact_boxSet_and_measurableSet_positions := ⟨isCompact_U_norm_le ρ, MeasurableSet.univ⟩
 ```
-<sub>`frag:5f37bb3d` · L345–382 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`complexBasis`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/03-complexBasis.md#frag-90e63c62), [`cellLaw`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/08-cellChart-and-2-more.md#frag-08e593fa), [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`ae_mem_mconv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/50-ae_mem_mconv.md#frag-9d53a671), [`measurableSet_floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/38-measurableSet_floorGroup-and-2-more.md#frag-464b56f5) +10 more</sub>
+<sub>`frag:5f37bb3d` · L345–382 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`complexBasis`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/03-complexBasis.md#frag-90e63c62), [`cellLaw`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/08-cellChart-and-2-more.md#frag-08e593fa), [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`ae_mem_mconv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/50-ae_mem_mconv.md#frag-9d53a671) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

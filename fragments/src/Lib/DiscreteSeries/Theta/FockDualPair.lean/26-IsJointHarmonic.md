@@ -37,6 +37,8 @@ content_hash: 3c22a975eb0a
 
 **Depends on:**
 - [`IsMatch`](25-IsMatch.md#frag-1829e459)
+- [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7)
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsJointHighest`](22-IsJointHighest.md#frag-b5ca0ab5)
 - [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
@@ -87,7 +89,7 @@ structure IsJointHarmonic : Prop extends IsMatch T l l' where
 
 end OscillatorDefs
 ```
-<sub>`frag:cf6dfc8c` · L472–480 · uses [`IsMatch`](25-IsMatch.md#frag-1829e459), [`IsJointHighest`](22-IsJointHighest.md#frag-b5ca0ab5), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6)</sub>
+<sub>`frag:cf6dfc8c` · L472–480 · uses [`IsMatch`](25-IsMatch.md#frag-1829e459), [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsJointHighest`](22-IsJointHighest.md#frag-b5ca0ab5), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

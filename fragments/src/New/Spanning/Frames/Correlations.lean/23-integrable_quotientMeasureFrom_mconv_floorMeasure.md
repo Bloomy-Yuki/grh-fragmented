@@ -38,6 +38,9 @@ content_hash: 4e21cbadb792
 
 **Depends on:**
 - [`IsPairingKernel`](03-IsPairingKernel.md#frag-918c307d)
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`quotientMeasureFrom`, `floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-00e79447) · `src/New/Spanning/Frames/Levels.lean`
 - [`quotientMeasureFrom_eq_succ_mconv`](../Levels.lean/17-quotientMeasureFrom_eq_succ_mconv.md#frag-4e24b863) · `src/New/Spanning/Frames/Levels.lean`
@@ -66,7 +69,7 @@ lemma integrable_quotientMeasureFrom_mconv_floorMeasure (hk : F.IsPairingKernel 
   rw [← F.quotientMeasureFrom_eq_succ_mconv]
   exact hk.integrable_quotientMeasureFrom l g y
 ```
-<sub>`frag:b11cbc36` · L503–510 · uses [`IsPairingKernel`](03-IsPairingKernel.md#frag-918c307d), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`quotientMeasureFrom`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-00e79447), [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357), [`quotientMeasureFrom_eq_succ_mconv`](../Levels.lean/17-quotientMeasureFrom_eq_succ_mconv.md#frag-4e24b863), [`integrable_quotientMeasureFrom`](22-integrable_quotientMeasureFrom.md#frag-9415337f)</sub>
+<sub>`frag:b11cbc36` · L503–510 · uses [`IsPairingKernel`](03-IsPairingKernel.md#frag-918c307d), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`quotientMeasureFrom`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-00e79447), [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357), [`quotientMeasureFrom_eq_succ_mconv`](../Levels.lean/17-quotientMeasureFrom_eq_succ_mconv.md#frag-4e24b863) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

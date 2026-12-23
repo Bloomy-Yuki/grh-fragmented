@@ -39,6 +39,7 @@ content_hash: 2be22d3ddf6d
 - [`IsDualFamily`](02-IsDualFamily.md#frag-c8fd4b2c)
 - [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`quotMean_eq_ite`](06-quotMean_eq_ite.md#frag-3d393dbb)
+- [`IsContPeriodic.integrable_out`](../../../Adelic/QuotientMeasure/Basic.lean/38-IsContPeriodic.integrable_out-and-1-more.md#frag-bda0be9d) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -88,7 +89,7 @@ TODO(agent): one line saying what this block is.
   · exact fun i ↦ (hχ.periodic (ξ i)).integrable_out.mul_const (c i)
   · simpa [hχ.norm_eq_one] using hc.norm
 ```
-<sub>`frag:6ebf193a` · L158–165 · uses [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`quotMean_eq_ite`](06-quotMean_eq_ite.md#frag-3d393dbb)</sub>
+<sub>`frag:6ebf193a` · L158–165 · uses [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`quotMean_eq_ite`](06-quotMean_eq_ite.md#frag-3d393dbb), [`IsContPeriodic.integrable_out`](../../../Adelic/QuotientMeasure/Basic.lean/38-IsContPeriodic.integrable_out-and-1-more.md#frag-bda0be9d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

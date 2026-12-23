@@ -44,6 +44,7 @@ content_hash: 1727f323fbb6
 - [`IsHodgeFrame`](../../Crystalline/HodgeTateJumps.lean/04-IsHodgeFrame.md#frag-653a6a85) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`New.Period.jumpProjector`](03-New.Period.jumpProjector.md#frag-284b8d33)
+- [`intGL.toMatrix`](../../../General/Groups/CongruenceSubgroups.lean/13-intGL.toMatrix.md#frag-7eb650cc) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`hodgeMatrix`](../../Crystalline/HodgeTateJumps.lean/02-hodgeMatrix-and-1-more.md#frag-7b630657) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 
 **Used by:**
@@ -76,7 +77,7 @@ private lemma New.Period.map_mulVec_apply_eq_smul_of_isHodgeFrame {p : ℕ} [The
     O (((U.map (↑) * y * jumpProjector w k * y.adjugate * U'.map (↑)) *ᵥ (↑) ∘ ε.repr x) s) =
       e • (↑W *ᵥ jumpProjector w k *ᵥ ↑W⁻¹ *ᵥ (↑) ∘ ε.repr x) s := by
 ```
-<sub>`frag:22892023` · L234–249 · uses [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`OverGp`](../../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`CoeffRing`](../../../General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`Amax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`IsHodgeFrame`](../../Crystalline/HodgeTateJumps.lean/04-IsHodgeFrame.md#frag-653a6a85), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`New.Period.jumpProjector`](03-New.Period.jumpProjector.md#frag-284b8d33)</sub>
+<sub>`frag:22892023` · L234–249 · uses [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`OverGp`](../../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`CoeffRing`](../../../General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`Amax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`IsHodgeFrame`](../../Crystalline/HodgeTateJumps.lean/04-IsHodgeFrame.md#frag-653a6a85), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`New.Period.jumpProjector`](03-New.Period.jumpProjector.md#frag-284b8d33) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

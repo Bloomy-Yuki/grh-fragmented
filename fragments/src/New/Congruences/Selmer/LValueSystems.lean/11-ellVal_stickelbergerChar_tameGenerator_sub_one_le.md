@@ -39,6 +39,8 @@ content_hash: d783aac94d5b
 **Depends on:**
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
@@ -80,7 +82,7 @@ lemma ellVal_stickelbergerChar_tameGenerator_sub_one_le {w : FinPlace D.E} (hw :
   exact ellVal_le_ellVal (norm_natCast_le_norm_sub_of_pow_eq_one (congrArg Units.val hϑ_pow)
     (one_pow _) (Units.val_eq_one.not.2 hϑ_ne))
 ```
-<sub>`frag:0d6dde93` · L248–261 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`CriticalPair.IsRamified`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-5b128f09), [`ellVal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476), [`_root_.New.Data.CriticalPair.stickelbergerChar`](03-_root_.New.Data.CriticalPair.stickelbergerChar.md#frag-767910b0) +6 more</sub>
+<sub>`frag:0d6dde93` · L248–261 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`CriticalPair.IsRamified`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-5b128f09) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

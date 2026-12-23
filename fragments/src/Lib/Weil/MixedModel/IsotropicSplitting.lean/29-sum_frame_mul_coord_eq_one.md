@@ -38,6 +38,8 @@ content_hash: 38f22bb56a15
 
 **Depends on:**
 - [`kAdelic`, `iAdelic`, `lAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679)
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`kCoord`, `iCoord`, `lCoord`](21-kCoord-and-2-more.md#frag-e257ff78)
 - [`coord_mul_frame`](23-coord_mul_frame.md#frag-07cf9efc)
 
@@ -69,7 +71,7 @@ is the sum of its components along `kAdelic`, `iAdelic` and `lAdelic`. -/
 lemma sum_frame_mul_coord_eq_one :
     D.kAdelic * D.kCoord + D.iAdelic * D.iCoord + D.lAdelic * D.lCoord = 1 := by
 ```
-<sub>`frag:4b92c539` · L628–631 · uses [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0), [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0)</sub>
+<sub>`frag:4b92c539` · L628–631 · uses [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0), [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ TODO(agent): one line saying what this block is.
   rwa [mul_eq_one_comm_of_card_eq _ _ _ h_card, fromCols_mul_fromRows,
     fromCols_mul_fromRows] at h_coord_frame
 ```
-<sub>`frag:71890904` · L633–642 · uses [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78), [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2), [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0), [`coord_mul_frame`](23-coord_mul_frame.md#frag-07cf9efc)</sub>
+<sub>`frag:71890904` · L633–642 · uses [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78), [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2), [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

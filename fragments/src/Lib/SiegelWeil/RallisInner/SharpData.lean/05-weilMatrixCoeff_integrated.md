@@ -38,8 +38,13 @@ content_hash: 154c209c7ce9
 
 **Depends on:**
 - [`AutChar.HasWeight`](../../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
-- [`finitePart`](../../../Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`finitePart`](../../../Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -75,7 +80,7 @@ lemma weilMatrixCoeff_integrated [b.HasWeight γ' ψ] (hF : F ∈ finitePart (S.
   rw [weilMatrixCoeff, pairWeil_integrated_all, dataInner_integrated, ← pairWeil_integrated_fin]
   simp [hF, realPairWeil, Prod.mk_one_one]
 ```
-<sub>`frag:f4f0f772` · L135–144 · uses [`AutChar.HasWeight`](../../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`finitePart`](../../../Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`weilMatrixCoeff`](../Doubling.lean/06-cosetTerm-and-2-more.md#frag-cd72de87), [`integrated`](../../../Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819) +5 more</sub>
+<sub>`frag:f4f0f772` · L135–144 · uses [`AutChar.HasWeight`](../../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`finitePart`](../../../Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

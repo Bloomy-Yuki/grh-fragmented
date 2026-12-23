@@ -38,9 +38,11 @@ content_hash: 3e6aae9e60b1
 
 **Depends on:**
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`, `Classes`, `ResidueGL`, `latticeMiddle`, `frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`termsOver`, `classUnipotent₀`, `translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
-- [`G`, `latticeMiddle`, `frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`IsLatticeTranslate`](11-IsLatticeTranslate.md#frag-66dcee70)
 - [`isotropicRowsIndex`, `frameMiddle`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-efc9ea9a) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`Shape.k`, `Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -64,6 +66,7 @@ content_hash: 3e6aae9e60b1
 - [`col_mem_colLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/40-single_mem_intVectors-and-1-more.md#frag-58aa7cb7) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`HasCellRank.exists_isLatticeTranslate`](17-HasCellRank.exists_isLatticeTranslate.md#frag-5034c049)
 - [`frameGram_translateByClassReps`](../../Unfolding/Terms.lean/27-frameGram_translateByClassReps.md#frag-800bd46e) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Shape.Form.frameGram`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`tsum_schurIntegral_le`](27-tsum_schurIntegral_le.md#frag-38b6b3bb)
@@ -94,7 +97,7 @@ lemma tsum_orbit_le_of_isLatticeTranslate (h_over : γ ∈ S.termsOver c s c')
     ∑' p : doubleCoset γ (S.classUnipotent₀ c) (S.classUnipotent₀ c'), w p ≤
       .ofReal (S.isotropicRowsIndex j (S.translateByClassReps c c' γ) ^ 𝔰.k) * bound := by
 ```
-<sub>`frag:f54e980e` · L436–450 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`IsLatticeTranslate`](11-IsLatticeTranslate.md#frag-66dcee70), [`isotropicRowsIndex`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-efc9ea9a), [`translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f) +1 more</sub>
+<sub>`frag:f54e980e` · L436–450 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -167,7 +170,7 @@ TODO(agent): one line saying what this block is.
   choose! l hl using h_translate
   exact h_coset B hB p₀ hp₀ l hl
 ```
-<sub>`frag:e62a5152` · L452–504 · uses [`exists_preimageLattice_eq_colLattice`](../../../../Lib/General/NumberTheory/LatticeCovolumes.lean/09-exists_preimageLattice_eq_colLattice.md#frag-6cb8b1fa), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`gram_classCoordX₀`](../BorderedDeterminant.lean/09-gram_classCoordX0.md#frag-11a7715d), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`frameMiddle`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-360c031d), [`translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f) +23 more</sub>
+<sub>`frag:e62a5152` · L452–504 · uses [`exists_preimageLattice_eq_colLattice`](../../../../Lib/General/NumberTheory/LatticeCovolumes.lean/09-exists_preimageLattice_eq_colLattice.md#frag-6cb8b1fa), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`gram_classCoordX₀`](../BorderedDeterminant.lean/09-gram_classCoordX0.md#frag-11a7715d), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) +27 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

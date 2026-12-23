@@ -40,6 +40,7 @@ content_hash: 369f9a51f6f7
 - [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`leastFlatDegree`](02-leastFlatDegree.md#frag-ecece023)
 - [`exponentSeries`, `negLogThetaPart`](12-negLogThetaPart-and-1-more.md#frag-389fb242)
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`primeNorm`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`leastFlatDegree_lt`](07-chiK_eq_zero_of_ramified-and-2-more.md#frag-b8a74044)
 - [`add_one_modEq_leastFlatDegree`](08-add_one_modEq_leastFlatDegree.md#frag-1c98b153)
@@ -74,7 +75,7 @@ lemma coeff_exponentSeries_eq_zero_of_lt {ϖ : ℂ_[p]} (hp : chiK d p ≠ 1) {n
     exact hn.ne (h_modEq.eq_of_lt_of_lt (hn.trans h_degree_lt) h_degree_lt)
   simp [exponentSeries, negLogThetaPart, congruencePart, h_not]
 ```
-<sub>`frag:f681b165` · L422–435 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`leastFlatDegree`](02-leastFlatDegree.md#frag-ecece023), [`exponentSeries`](12-negLogThetaPart-and-1-more.md#frag-389fb242), [`primeNorm`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`leastFlatDegree_lt`](07-chiK_eq_zero_of_ramified-and-2-more.md#frag-b8a74044), [`add_one_modEq_leastFlatDegree`](08-add_one_modEq_leastFlatDegree.md#frag-1c98b153), [`negLogThetaPart`](12-negLogThetaPart-and-1-more.md#frag-b6365968), [`congruencePart`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/21-congruencePart.md#frag-b4422d98)</sub>
+<sub>`frag:f681b165` · L422–435 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`leastFlatDegree`](02-leastFlatDegree.md#frag-ecece023), [`exponentSeries`](12-negLogThetaPart-and-1-more.md#frag-389fb242), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`primeNorm`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`leastFlatDegree_lt`](07-chiK_eq_zero_of_ramified-and-2-more.md#frag-b8a74044), [`add_one_modEq_leastFlatDegree`](08-add_one_modEq_leastFlatDegree.md#frag-1c98b153), [`negLogThetaPart`](12-negLogThetaPart-and-1-more.md#frag-b6365968) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -51,6 +51,7 @@ content_hash: d8fbf5905eca
 
 **Used by:**
 - [`exists_zTau_smul_eq_smul_sub`](../../../../New/Congruences/Lifting/ExponentLattices.lean/36-exists_zTau_smul_eq_smul_sub.md#frag-53d36640) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`exists_z_smul_eq_sum_tameGen`](../../../../New/Congruences/Lifting/TameCharts.lean/05-exists_z_smul_eq_sum_tameGen.md#frag-e16e88e1) · `src/New/Congruences/Lifting/TameCharts.lean`
 <!-- /frag:links -->
 
 <a id="frag-57855bf9"></a>
@@ -130,7 +131,7 @@ TODO(agent): one line saying what this block is.
   refine mem_span_singleton.mpr ⟨v • (k.E.val ^ m • t - r * s), ?_⟩
   simpa [hF, Algebra.smul_def, ← IsScalarTower.algebraMap_apply, pow_mul'] using h_key.symm
 ```
-<sub>`frag:839e89f1` · L1086–1113 · uses [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`smul_algebraMap_eq_algebraMap_smul`](../../../General/Algebra/AdicCompletion.lean/22-smul_algebraMap_eq_algebraMap_smul-and-1-more.md#frag-a7ee6c14)</sub>
+<sub>`frag:839e89f1` · L1086–1113 · uses [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`smul_algebraMap_eq_algebraMap_smul`](../../../General/Algebra/AdicCompletion.lean/22-smul_algebraMap_eq_algebraMap_smul-and-1-more.md#frag-a7ee6c14)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

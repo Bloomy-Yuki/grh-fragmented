@@ -38,7 +38,9 @@ content_hash: 506e7de4e0f1
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`IsScalingAtM`](../NeighbourLattice.lean/08-IsScalingAtM.md#frag-6fee5027) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`selfOrConj`](../NeighbourLattice.lean/02-selfOrConj.md#frag-7aa67988) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`v_star_apply`](../../../../Lib/Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-8443ce44) · `src/Lib/Adelic/Adeles/Basic.lean`
 
@@ -65,7 +67,7 @@ lemma v_selfOrConj_eq_one (hκ : IsScalingAtM N β δ κ) {ι ι' : Type} (b : �
   split_ifs
   exacts [hκ.v_eq_one w hw, (v_star_apply ..).trans (hκ.v_eq_one (star w) (by simpa using hw))]
 ```
-<sub>`frag:f02d5f6e` · L161–168 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsScalingAtM`](../NeighbourLattice.lean/08-IsScalingAtM.md#frag-6fee5027), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`selfOrConj`](../NeighbourLattice.lean/02-selfOrConj.md#frag-7aa67988), [`v_star_apply`](../../../../Lib/Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-8443ce44)</sub>
+<sub>`frag:f02d5f6e` · L161–168 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsScalingAtM`](../NeighbourLattice.lean/08-IsScalingAtM.md#frag-6fee5027), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`selfOrConj`](../NeighbourLattice.lean/02-selfOrConj.md#frag-7aa67988), [`v_star_apply`](../../../../Lib/Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-8443ce44)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

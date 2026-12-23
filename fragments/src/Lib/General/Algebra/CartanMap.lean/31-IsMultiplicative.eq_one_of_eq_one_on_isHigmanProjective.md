@@ -156,7 +156,7 @@ TODO(agent): one line saying what this block is.
 
 end New.DiscreteModule
 ```
-<sub>`frag:7c0a01b5` · L637–685 · uses [`exists_normal_pow_mem_not_dvd_card`](14-exists_normal_pow_mem_not_dvd_card.md#frag-96ff5ca2), [`sumValuesHom`](22-sumValuesHom.md#frag-61243e4c), [`hyperplaneAction`](23-hyperplaneAction.md#frag-913fe23d), [`diagonalPermModule`](13-diagonalPermModule.md#frag-8385797a), [`FiniteKilledFixedInj.diagonalPermModule`](15-FiniteKilledFixedInj.diagonalPermModule.md#frag-d678536d), [`orbitCompl`](18-orbitCompl.md#frag-9590f8c1), [`exists_isShortExact_permModule`](20-exists_isShortExact_permModule.md#frag-5a8888e8), [`New.DiscreteModule`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) +8 more</sub>
+<sub>`frag:7c0a01b5` · L637–685 · uses [`exists_normal_pow_mem_not_dvd_card`](14-exists_normal_pow_mem_not_dvd_card.md#frag-96ff5ca2), [`sumValuesHom`](22-sumValuesHom.md#frag-61243e4c), [`hyperplaneAction`](23-hyperplaneAction.md#frag-913fe23d), [`diagonalPermModule`](13-diagonalPermModule.md#frag-8385797a), [`FiniteKilledFixedInj.diagonalPermModule`](15-FiniteKilledFixedInj.diagonalPermModule.md#frag-d678536d), [`orbitCompl`](18-orbitCompl.md#frag-9590f8c1), [`exists_isShortExact_permModule`](20-exists_isShortExact_permModule.md#frag-5a8888e8), [`New.DiscreteModule`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,6 +36,8 @@ content_hash: ea42ea2aaa52
 **Source:** [`src/Lib/Cohomology/TorsionTheories.lean` L316–332](../../../../../src/Lib/Cohomology/TorsionTheories.lean#L316-L332) · **File overview:** [TorsionTheories.lean](README.md)
 
 **Depends on:**
+- [`Comparison`](../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`map`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`onePointFunctor`](02-onePointFunctor.md#frag-7a2e18ec)
 
@@ -66,6 +68,9 @@ content_hash: ea42ea2aaa52
 - [`TorsionCoeff.sliceEquiv_mulClass`](../ProjectiveLine/TiltedLineFormula.lean/17-TorsionCoeff.sliceEquiv_mulClass.md#frag-1a924904) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`hasLineFormula_of_isTodaCancellation`](../ProjectiveLine/TiltedLineFormula.lean/20-hasLineFormula_of_isTodaCancellation.md#frag-702d7822) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`isProperOver_projLinePow`](../ProperBaseChange/Theorem.lean/26-isProperOver_projLinePow.md#frag-cee607fd) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`botLocusBaseChange`](../ProperBaseChange/Theorem.lean/30-botLocusBaseChange.md#frag-02a7eb41) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`isProperOver_botLocusBaseChange`](../ProperBaseChange/Theorem.lean/31-isProperOver_botLocusBaseChange.md#frag-5a9feb30) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`IdealFamily.isDetectedAtPoints_of_proper`](../ProperBaseChange/Theorem.lean/32-IdealFamily.isDetectedAtPoints_of_proper.md#frag-0701ea30) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`Comparison.HasUniversalPoints.on_elements`](11-Comparison.HasUniversalPoints.on_elements.md#frag-3536e825)
 - [`hasUniversalPoints_reprBy_elements`](13-hasUniversalPoints_reprBy_elements.md#frag-2d2b47c4)
 - [`hasUniversalPoints_elements`](15-hasUniversalPoints_elements.md#frag-5f37b608)
@@ -74,6 +79,7 @@ content_hash: ea42ea2aaa52
 - [`TorsionCoeff.onElements`](33-TorsionCoeff.onElements.md#frag-f4f6080a)
 - [`Theory.onElements`](34-Theory.onElements.md#frag-e8a6de4e)
 - [`multihomFamily`](../../PadicComparison/Duality/GoodPairs.lean/09-multihomFamily.md#frag-d2875e14) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`zerosEquiv_extendToZeros`](../../PadicComparison/Duality/LineIntegration.lean/05-zerosEquiv_extendToZeros.md#frag-a7731e0c) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`isZariskiLocallyTop_preimage_topLocus_inf_sup`](../../PadicComparison/Duality/LineIntegration.lean/07-isZariskiLocallyTop_preimage_topLocus_inf_sup.md#frag-7e773237) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`map_foldr_etaAt`](../../PadicComparison/Duality/LineIntegration.lean/11-map_foldr_etaAt.md#frag-ae993cc0) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`lineBasis_naturality`](../../PadicComparison/Duality/LineIntegration.lean/12-lineBasis_naturality.md#frag-2c5a7193) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
@@ -103,7 +109,7 @@ def sectionLift (q : (φ ⋙ X).sections) : C' ⥤ X.Elements where
   obj c := X.elementsMk (φ.obj c) (q.1 c)
   map f := ⟨φ.map f, q.2 f⟩
 ```
-<sub>`frag:6c2699c3` · L316–322 · uses [`map`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0)</sub>
+<sub>`frag:6c2699c3` · L316–322 · uses [`Comparison`](../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`map`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

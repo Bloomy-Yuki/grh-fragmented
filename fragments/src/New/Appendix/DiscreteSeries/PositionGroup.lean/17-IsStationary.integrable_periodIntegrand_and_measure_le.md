@@ -48,6 +48,7 @@ content_hash: e5ed6d5edb16
 - [`continuous_U_iff_matrix`](../../../../Lib/DiscreteSeries/Haar/CayleyChart.lean/03-exists_U_coe_eq-and-2-more.md#frag-e657e253) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
 - [`inducedHom_val`](12-inducedHom_val.md#frag-44493351)
 - [`IsStationary.isLaplaceDatum`](16-IsStationary.isLaplaceDatum.md#frag-8f69d4ff)
+- [`IsLaplaceDatum.laplace_method`](../Periods.lean/22-IsLaplaceDatum.laplace_method.md#frag-0b3518fd) · `src/New/Appendix/DiscreteSeries/Periods.lean`
 
 **Used by:**
 - [`IsStationary.period_lower_bound_of_surjective`](18-IsStationary.period_lower_bound_of_surjective.md#frag-eb91385b)
@@ -131,7 +132,7 @@ TODO(agent): one line saying what this block is.
     h_weight_le).laplace_method ν hP.isClosed_positionGroup.isProperMap_subtypeVal h_cont hl_gap
     hk_gap hB hl_le hk_le hβ h_card hh
 ```
-<sub>`frag:139633ec` · L422–433 · uses [`positionGroup`](04-positionGroup-and-1-more.md#frag-1a7d3486), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`_root_.New.HCParam.laplaceIntegrand`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4), [`positionSum`](04-positionGroup-and-1-more.md#frag-bc51e8d7), [`periodIntegrand`](14-periodIntegrand.md#frag-caef93de), [`continuous_U_iff_matrix`](../../../../Lib/DiscreteSeries/Haar/CayleyChart.lean/03-exists_U_coe_eq-and-2-more.md#frag-e657e253), [`inducedHom_val`](12-inducedHom_val.md#frag-44493351), [`IsStationary.isLaplaceDatum`](16-IsStationary.isLaplaceDatum.md#frag-8f69d4ff)</sub>
+<sub>`frag:139633ec` · L422–433 · uses [`positionGroup`](04-positionGroup-and-1-more.md#frag-1a7d3486), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`_root_.New.HCParam.laplaceIntegrand`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4), [`positionSum`](04-positionGroup-and-1-more.md#frag-bc51e8d7), [`periodIntegrand`](14-periodIntegrand.md#frag-caef93de), [`continuous_U_iff_matrix`](../../../../Lib/DiscreteSeries/Haar/CayleyChart.lean/03-exists_U_coe_eq-and-2-more.md#frag-e657e253), [`inducedHom_val`](12-inducedHom_val.md#frag-44493351), [`IsStationary.isLaplaceDatum`](16-IsStationary.isLaplaceDatum.md#frag-8f69d4ff) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

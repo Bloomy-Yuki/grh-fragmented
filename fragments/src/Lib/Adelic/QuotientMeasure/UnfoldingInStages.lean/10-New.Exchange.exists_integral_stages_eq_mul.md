@@ -37,6 +37,8 @@ content_hash: b2e279719c93
 **Source:** [`src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean` L262–309](../../../../../../src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean#L262-L309) · **File overview:** [UnfoldingInStages.lean](README.md)
 
 **Depends on:**
+- [`Subgroup.FixesLeft`](../Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-94190c4e) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
+- [`_root_.Subgroup.quotMeasure`](../Basic.lean/05-_root_.Subgroup.quotMeasure.md#frag-569ff6ed) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`New.cosetMeasure`](04-New.cosetMeasure.md#frag-0e0f5976)
 - [`New.integral_integral_quotMeasure_translate`](08-New.integral_integral_quotMeasure_translate.md#frag-c375874a)
 - [`New.integral_quotMeasure_eq_integral_cosetMeasure_prod`](09-New.integral_quotMeasure_eq_integral_cosetMeasure_prod.md#frag-10af656b)
@@ -75,7 +77,7 @@ lemma New.Exchange.exists_integral_stages_eq_mul {L : Type*} [Group L] [Topologi
           ∫ l : L, ∫ a : H, F (i (l, a) * (i k * g)) ∂Λ.quotMeasure ν ∂κ = ρ g * c) →
         ∫ g : G, F g ∂(Λ.map (i.comp (MonoidHom.inr L H))).quotMeasure μ = R * c := by
 ```
-<sub>`frag:53c3612b` · L262–280</sub>
+<sub>`frag:53c3612b` · L262–280 · uses [`Subgroup.FixesLeft`](../Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-94190c4e), [`_root_.Subgroup.quotMeasure`](../Basic.lean/05-_root_.Subgroup.quotMeasure.md#frag-569ff6ed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

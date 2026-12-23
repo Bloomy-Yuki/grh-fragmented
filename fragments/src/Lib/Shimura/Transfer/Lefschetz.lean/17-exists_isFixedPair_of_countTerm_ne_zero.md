@@ -39,6 +39,7 @@ content_hash: f78c639b62cc
 **Depends on:**
 - [`heckeAlgebra`](../../HeckeTower/HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`IsRegularHecke`, `countTerm`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-3ba079e7) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`New.Variety.Model`](../../HeckeTower/Model.lean/02-New.Variety.Model.md#frag-fbf5c99a) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`MarkedTriple`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
@@ -69,7 +70,7 @@ private lemma exists_isFixedPair_of_countTerm_ne_zero {b : heckeAlgebra n ℂ �
     ∃ p : ModuliPoint E n ν, IsFixedPair b α p c.out.snd ∧
       tripleClass 𝔑 p.frame c.out.snd = c := by
 ```
-<sub>`frag:b656c529` · L332–340 · uses [`heckeAlgebra`](../../HeckeTower/HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9), [`IsRegularHecke`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-3ba079e7), [`MarkedTriple`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`countTerm`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-e6ec51c1), [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`IsFixedPair`](10-IsFixedPair.md#frag-97d1cfbf), [`tripleClass`](05-tripleClass.md#frag-403f8579)</sub>
+<sub>`frag:b656c529` · L332–340 · uses [`heckeAlgebra`](../../HeckeTower/HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9), [`IsRegularHecke`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-3ba079e7), [`New.Variety.Model`](../../HeckeTower/Model.lean/02-New.Variety.Model.md#frag-fbf5c99a), [`MarkedTriple`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`countTerm`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-e6ec51c1), [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`IsFixedPair`](10-IsFixedPair.md#frag-97d1cfbf) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

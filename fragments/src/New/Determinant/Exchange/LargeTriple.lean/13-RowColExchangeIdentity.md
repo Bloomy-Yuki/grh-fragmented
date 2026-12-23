@@ -43,6 +43,7 @@ content_hash: 71bfb713cc28
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`thetaLarge`](../../../../Lib/Weil/DualPair/ThetaIntegrals.lean/14-thetaLarge-and-1-more.md#frag-9b79801e) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdRowDatum`, `stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-8eeb2721) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 - [`semilocalChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/16-semilocalChar.md#frag-78573179) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`thetaSmall`](../EquivariantDifference.lean/02-thetaSmall.md#frag-ceb43363) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
@@ -89,7 +90,7 @@ def RowColExchangeIdentity (μ : NumberField.InfinitePlace E → ℤ) (σ : b �
       thetaLarge X V 𝔠 v (stdRowDatum σ 𝔠.semilocalChar z) = c • thetaSmall X V' 𝔠 y
         (stdColDatum 𝔠.semilocalChar z)
 ```
-<sub>`frag:538d23cd` · L457–476 · uses [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`SplitTameChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`_root_.New.Exchange.IsSchwartzVector`](../../../../Lib/Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`lValueProdInt`](../../../../Lib/SiegelWeil/Tower/FiniteTateIntegral.lean/02-lValueProd-and-2-more.md#frag-133c060c), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`thetaLarge`](../../../../Lib/Weil/DualPair/ThetaIntegrals.lean/14-thetaLarge-and-1-more.md#frag-9b79801e), [`stdRowDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-8eeb2721) +3 more</sub>
+<sub>`frag:538d23cd` · L457–476 · uses [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`SplitTameChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`_root_.New.Exchange.IsSchwartzVector`](../../../../Lib/Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`lValueProdInt`](../../../../Lib/SiegelWeil/Tower/FiniteTateIntegral.lean/02-lValueProd-and-2-more.md#frag-133c060c), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`thetaLarge`](../../../../Lib/Weil/DualPair/ThetaIntegrals.lean/14-thetaLarge-and-1-more.md#frag-9b79801e), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

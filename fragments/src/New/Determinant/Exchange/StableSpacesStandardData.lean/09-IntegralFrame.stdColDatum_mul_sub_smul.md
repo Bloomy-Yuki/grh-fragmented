@@ -38,8 +38,10 @@ content_hash: bc66fa200a84
 
 **Depends on:**
 - [`IntegralFrame`](../../../../Lib/Weil/TameGaussSum.lean/05-IntegralFrame.md#frag-9ef58a8b) · `src/Lib/Weil/TameGaussSum.lean`
+- [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-aa8be911) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [`TameLocalChar`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/19-TameLocalChar.md#frag-1c59e55b) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`IntegralFrame.blockRelations`](../../../../Lib/Weil/TameGaussSum.lean/10-IntegralFrame.blockRelations.md#frag-e9977ffe) · `src/Lib/Weil/TameGaussSum.lean`
 - [`IsIntMatrix.smul`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-b6098d03) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`invOnUnits_det_eq_resChar_det`](08-invOnUnits_det_eq_resChar_det.md#frag-f363045a)
@@ -68,7 +70,7 @@ lemma IntegralFrame.stdColDatum_mul_sub_smul (A : IntegralFrame F n m b) (r : Ma
     stdColDatum χ A.dualL (A.L * (r.map Subtype.val * (A.dualK * x)) - V.ϖ.1 • x) =
       hχ.resChar (r.map hχ.reduction).det * stdColDatum χ A.dualK x := by
 ```
-<sub>`frag:7a5a6e81` · L275–284 · uses [`IntegralFrame`](../../../../Lib/Weil/TameGaussSum.lean/05-IntegralFrame.md#frag-9ef58a8b), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-aa8be911)</sub>
+<sub>`frag:7a5a6e81` · L275–284 · uses [`IntegralFrame`](../../../../Lib/Weil/TameGaussSum.lean/05-IntegralFrame.md#frag-9ef58a8b), [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-aa8be911), [`TameLocalChar`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/19-TameLocalChar.md#frag-1c59e55b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +113,7 @@ TODO(agent): one line saying what this block is.
     _ = hχ.resChar (r.map hχ.reduction).det * stdColDatum χ A.dualK x := by
         simp [hx, ← hk, invOnUnits_det_eq_resChar_det, hN_red, stdColDatum]
 ```
-<sub>`frag:88174e37` · L286–308 · uses [`IntegralFrame.blockRelations`](../../../../Lib/Weil/TameGaussSum.lean/10-IntegralFrame.blockRelations.md#frag-e9977ffe), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`IsIntMatrix.smul`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-b6098d03), [`stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-aa8be911), [`invOnUnits_det_eq_resChar_det`](08-invOnUnits_det_eq_resChar_det.md#frag-f363045a)</sub>
+<sub>`frag:88174e37` · L286–308 · uses [`IntegralFrame.blockRelations`](../../../../Lib/Weil/TameGaussSum.lean/10-IntegralFrame.blockRelations.md#frag-e9977ffe), [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`IsIntMatrix.smul`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-b6098d03), [`TameLocalChar`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/19-TameLocalChar.md#frag-1c59e55b), [`stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-aa8be911), [`invOnUnits_det_eq_resChar_det`](08-invOnUnits_det_eq_resChar_det.md#frag-f363045a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

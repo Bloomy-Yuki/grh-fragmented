@@ -36,8 +36,10 @@ content_hash: c4a43cacc537
 **Source:** [`src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean` L151–156](../../../../../../src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean#L151-L156) · **File overview:** [ThetaFamilyRigidity.lean](README.md)
 
 **Depends on:**
-- [`groupScheme`, `toFamily`](03-ThetaObject-and-2-more.md#frag-0ea4cb80)
+- [`groupScheme`, `toFamily`, `ThetaObject`](03-ThetaObject-and-2-more.md#frag-0ea4cb80)
 - [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 
 **Used by:**
 - [`pairing_smul_eq_of_comp_eq_smul`](../../CongruenceRelation/HeckeNeighbours.lean/19-pairing_smul_eq_of_comp_eq_smul.md#frag-15ae65f8) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
@@ -116,7 +118,7 @@ TODO(agent): one line saying what this block is.
 bundle `X.lineBundle` of the family along the projection. -/
 def lineBundle : LineBundle x.groupScheme.left D.dualTorsion := X.lineBundle.pull x.toFamily.left
 ```
-<sub>`frag:37052a5c` · L154–156 · uses [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`toFamily`](03-ThetaObject-and-2-more.md#frag-285c99f5)</sub>
+<sub>`frag:37052a5c` · L154–156 · uses [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`toFamily`](03-ThetaObject-and-2-more.md#frag-285c99f5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -47,6 +47,7 @@ content_hash: e216062d4300
 - [`sublatticeDiscriminant`](../SiegelLemma.lean/09-sublatticeDiscriminant-and-1-more.md#frag-49316d17) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 - [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78) · `src/Lib/Adelic/Witt/WittTheorem.lean`
+- [`HasLeftInv.injective_mulVec`](../../../../Lib/Adelic/Witt/WittTheorem.lean/06-HasLeftInv.injective_mulVec-and-2-more.md#frag-e72c6e01) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`exists_sublatticeBasis_eq_finAdeleMatrix_mul`, `isPrimitiveMatrix_mul_sublatticeBasis`](../SiegelLemma.lean/08-isPrimitiveMatrix_mul_sublatticeBasis-and-1-more.md#frag-86dc56ba) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 - [`New.Filling.exists_mul_eq_of_col_mem_range`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/03-New.Filling.exists_mul_eq_of_col_mem_range.md#frag-0d1f07ba) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
@@ -55,6 +56,7 @@ content_hash: e216062d4300
 - [`sqrt_genIndex_det_gram_mul`](26-sqrt_genIndex_det_gram_mul.md#frag-244fb2a4)
 
 **Used by:**
+- [`one_le_pairDiscriminant`](../Gain.lean/29-one_le_pairDiscriminant.md#frag-22cab543) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`exists_saturatedLattice_encard_rowVanishesModPiN_le`](../LatticesOfCorank.lean/17-exists_saturatedLattice_encard_rowVanishesModPiN_le.md#frag-3d7b9ab8) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 <!-- /frag:links -->
 
@@ -133,7 +135,7 @@ TODO(agent): one line saying what this block is.
 
 end Saturated
 ```
-<sub>`frag:c91fd78b` · L731–757 · uses [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`exists_sublatticeBasis_eq_finAdeleMatrix_mul`](../SiegelLemma.lean/08-isPrimitiveMatrix_mul_sublatticeBasis-and-1-more.md#frag-86dc56ba), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`sublatticeBasis`](../SiegelLemma.lean/07-sublatticeBasis.md#frag-8ecc1994), [`New.Filling.exists_mul_eq_of_col_mem_range`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/03-New.Filling.exists_mul_eq_of_col_mem_range.md#frag-0d1f07ba), [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) +5 more</sub>
+<sub>`frag:c91fd78b` · L731–757 · uses [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`HasLeftInv.injective_mulVec`](../../../../Lib/Adelic/Witt/WittTheorem.lean/06-HasLeftInv.injective_mulVec-and-2-more.md#frag-e72c6e01), [`exists_sublatticeBasis_eq_finAdeleMatrix_mul`](../SiegelLemma.lean/08-isPrimitiveMatrix_mul_sublatticeBasis-and-1-more.md#frag-86dc56ba), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`sublatticeBasis`](../SiegelLemma.lean/07-sublatticeBasis.md#frag-8ecc1994), [`New.Filling.exists_mul_eq_of_col_mem_range`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/03-New.Filling.exists_mul_eq_of_col_mem_range.md#frag-0d1f07ba), [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,7 +39,9 @@ content_hash: c0411321e41f
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Γ`, `ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levi`](33-levi.md#frag-58054cbb)
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
 - [`toAdele`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`adeleMatrix_ratEmbed`](../../../Adelic/Adeles/StrongApproximation.lean/03-adeleMatrix_ratEmbed.md#frag-52db25eb) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`map_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-43c04ff2) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
@@ -48,6 +50,7 @@ content_hash: c0411321e41f
 - [`kCoord`, `lCoord`, `iCoord`](21-kCoord-and-2-more.md#frag-e257ff78)
 - [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`mem_Gamma_iff_range`](../../../Adelic/Unitary/RationalPoints.lean/07-mem_Gamma_iff_range.md#frag-8db04251) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
+- [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`lineLevi_mem_lineStabilizer`](../../../SiegelWeil/Tower/ConstantTerm.lean/28-lineLevi_mem_lineStabilizer.md#frag-8e73774f) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
@@ -93,7 +96,7 @@ rational point of `V`. -/
 lemma levi_mem_Gamma (a : GL p E) {g₀ : G E s₀} (hg₀ : g₀ ∈ V₀.Γ) :
     D.levi (GeneralLinearGroup.map toAdele a, g₀) ∈ V.Γ := by
 ```
-<sub>`frag:88cb8eb6` · L1046–1050 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`levi`](33-levi.md#frag-58054cbb), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
+<sub>`frag:88cb8eb6` · L1046–1050 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`levi`](33-levi.md#frag-58054cbb), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +127,7 @@ TODO(agent): one line saying what this block is.
       Matrix.add_mul, h_cancel]
   exact V.mem_Gamma_iff_range.mpr fun i j ↦ ⟨_, (congrFun₂ h_rat i j).symm⟩
 ```
-<sub>`frag:33a93727` · L1052–1062 · uses [`levi`](33-levi.md#frag-58054cbb), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`adeleMatrix_ratEmbed`](../../../Adelic/Adeles/StrongApproximation.lean/03-adeleMatrix_ratEmbed.md#frag-52db25eb), [`map_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-43c04ff2), [`map_J_inv`](../../../Adelic/Unitary/GramMatrix.lean/05-map_J_inv.md#frag-20ee0a53), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679) +7 more</sub>
+<sub>`frag:33a93727` · L1052–1062 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`levi`](33-levi.md#frag-58054cbb), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`adeleMatrix_ratEmbed`](../../../Adelic/Adeles/StrongApproximation.lean/03-adeleMatrix_ratEmbed.md#frag-52db25eb), [`map_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-43c04ff2) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

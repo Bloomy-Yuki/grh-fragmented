@@ -37,6 +37,8 @@ content_hash: 0e712e758675
 
 **Depends on:**
 - [`ideleM`](../Setup.lean/33-ideleM-and-4-more.md#frag-8d2c778d) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`M`](../Setup.lean/03-M-and-9-more.md#frag-0472cb5f) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -67,7 +69,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma ideleM_val : S.ideleM.val = S.M := by simp [ideleM]
 ```
-<sub>`frag:f6cd77b7` · L621–621 · uses [`ideleM`](../Setup.lean/33-ideleM-and-4-more.md#frag-8d2c778d), [`M`](../Setup.lean/03-M-and-9-more.md#frag-0472cb5f)</sub>
+<sub>`frag:f6cd77b7` · L621–621 · uses [`ideleM`](../Setup.lean/33-ideleM-and-4-more.md#frag-8d2c778d), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`M`](../Setup.lean/03-M-and-9-more.md#frag-0472cb5f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

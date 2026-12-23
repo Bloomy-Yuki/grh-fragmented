@@ -37,6 +37,7 @@ content_hash: 561a8849b551
 
 **Depends on:**
 - [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`_root_.New.Shape.openCell`, `oneSubNormSqInvCorner`](02-invCorner-and-2-more.md#frag-17050a39)
 
 **Used by:**
@@ -83,7 +84,7 @@ structure IsBoundedInCell (Z : 𝔰.FrameMatrix) (P : ℝ) : Prop where
   /-- The number 1/ν(Z) is at most P. -/
   inv_sqrt_oneSubNormSqInvCorner_le : (√(oneSubNormSqInvCorner Z))⁻¹ ≤ P
 ```
-<sub>`frag:2bdd94a2` · L71–81 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`oneSubNormSqInvCorner`](02-invCorner-and-2-more.md#frag-1de74ea5)</sub>
+<sub>`frag:2bdd94a2` · L71–81 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`oneSubNormSqInvCorner`](02-invCorner-and-2-more.md#frag-1de74ea5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

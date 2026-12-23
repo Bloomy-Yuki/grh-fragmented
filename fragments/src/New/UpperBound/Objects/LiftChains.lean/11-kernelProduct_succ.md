@@ -37,9 +37,10 @@ content_hash: 9677707baefd
 
 **Depends on:**
 - [`IsLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`AlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`AlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`kernelProduct`](10-kernelProduct.md#frag-05c349c6)
+- [`Kernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/07-Kernel.md#frag-62f79daf) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -60,7 +61,7 @@ lemma kernelProduct_succ (Φ : ∀ j : ℕ, S j) (φ : AlgForm (n 0) κ (e 0))
     kernelProduct k Φ φ g (m + 1) =
       (k m).jetMap ((k m).ω (g m, g (m + 1)) (Φ m)) (kernelProduct k Φ φ g m) := rfl
 ```
-<sub>`frag:a277b66b` · L208–213 · uses [`IsLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`AlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`kernelProduct`](10-kernelProduct.md#frag-05c349c6)</sub>
+<sub>`frag:a277b66b` · L208–213 · uses [`IsLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`AlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`kernelProduct`](10-kernelProduct.md#frag-05c349c6), [`Kernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/07-Kernel.md#frag-62f79daf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

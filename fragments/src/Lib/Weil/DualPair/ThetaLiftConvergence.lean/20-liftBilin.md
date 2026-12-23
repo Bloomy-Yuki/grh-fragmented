@@ -37,13 +37,19 @@ content_hash: f6b224bdbaf6
 
 **Depends on:**
 - [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.lift`](08-Space.lift.md#frag-2088a68b)
+- [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`integrable_theta_mul`](19-integrable_theta_mul.md#frag-6a6f9e48)
 
 **Used by:**
+- [`lift_modDatum_eq_zero_of_mem_span`](../../../SiegelWeil/Reproduction.lean/09-lift_modDatum_eq_zero_of_mem_span.md#frag-9fb0b0b4) · `src/Lib/SiegelWeil/Reproduction.lean`
+- [`reproducing_formula_modKernel`](../../../SiegelWeil/Reproduction.lean/10-reproducing_formula_modKernel.md#frag-3855bc06) · `src/Lib/SiegelWeil/Reproduction.lean`
 - [`formLift`](../../Lift.lean/26-formLift-and-2-more.md#frag-f13ab5cd) · `src/Lib/Weil/Lift.lean`
 - [`eq_formLift_of_coe_eq`](../../Lift.lean/31-eq_formLift_of_coe_eq.md#frag-4872009b) · `src/Lib/Weil/Lift.lean`
+- [`lift_swap_heckePolyOp`](../../Unramified/HeckeTransfer.lean/23-lift_swap_heckePolyOp.md#frag-e3d2c6dc) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`descentsVanish_hyperbolicSum`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/03-descentsVanish_hyperbolicSum.md#frag-dd7500fb) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 <!-- /frag:links -->
 
 <a id="frag-dc480673"></a>
@@ -67,7 +73,7 @@ def liftBilin : X →ₗ[ℂ] S.rapidFunctions.1 →ₗ[ℂ] G E t → ℂ :=
     (by simp [funext_iff, mul_add, integral_add, integrable_theta_mul, lift])
     (by simp [funext_iff, mul_left_comm, lift, ← integral_const_mul])
 ```
-<sub>`frag:dc480673` · L464–474 · uses [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.lift`](08-Space.lift.md#frag-2088a68b), [`integrable_theta_mul`](19-integrable_theta_mul.md#frag-6a6f9e48)</sub>
+<sub>`frag:dc480673` · L464–474 · uses [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.lift`](08-Space.lift.md#frag-2088a68b), [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`integrable_theta_mul`](19-integrable_theta_mul.md#frag-6a6f9e48)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

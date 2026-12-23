@@ -36,7 +36,8 @@ content_hash: 71f89e83c7f0
 **Source:** [`src/Lib/Weil/Unramified/HeckeGL.lean` L264–280](../../../../../../src/Lib/Weil/Unramified/HeckeGL.lean#L264-L280) · **File overview:** [HeckeGL.lean](README.md)
 
 **Depends on:**
-- [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`LocField`, `ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500)
 - [`card_sub_rank_eq_finrank_ker`](11-card_sub_rank_eq_finrank_ker.md#frag-01b3918d)
 - [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -66,7 +67,7 @@ lemma finrank_residueKer_diagGL (hϖ : v ϖ.val = exp (-1)) (s : Finset n) :
   rw [residueKer, ← card_sub_rank_eq_finrank_ker]
   simp +decide [apply_ite, hϖ, ite_apply, rank_diagonal, ← card_compl]
 ```
-<sub>`frag:cb9854f9` · L264–271 · uses [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500), [`card_sub_rank_eq_finrank_ker`](11-card_sub_rank_eq_finrank_ker.md#frag-01b3918d)</sub>
+<sub>`frag:cb9854f9` · L264–271 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500), [`card_sub_rank_eq_finrank_ker`](11-card_sub_rank_eq_finrank_ker.md#frag-01b3918d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ lemma diagGL_mem_basicDoubleCoset (hϖ : v ϖ.val = exp (-1)) (s : Finset n) :
       finrank (ResField w) (residueKer (diagGL fun i : n ↦ if i ∈ s then ϖ else 1).val) = #s :=
   ⟨diagGL_ite_mem_basicDoubleCoset hϖ s, finrank_residueKer_diagGL hϖ s⟩
 ```
-<sub>`frag:4c2f51f1` · L274–280 · uses [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500), [`diagGL_ite_mem_basicDoubleCoset`](13-diagGL_ite_mem_basicDoubleCoset.md#frag-c6b5c043), [`finrank_residueKer_diagGL`](#frag-cb9854f9)</sub>
+<sub>`frag:4c2f51f1` · L274–280 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500), [`diagGL_ite_mem_basicDoubleCoset`](13-diagGL_ite_mem_basicDoubleCoset.md#frag-c6b5c043), [`finrank_residueKer_diagGL`](#frag-cb9854f9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 90ea2d43cc9c
 **Depends on:**
 - [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdSpace`](../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`isLocallyConstant_of_eventually_mul`](../../Adelic/Hecke/Basic.lean/09-isLocallyConstant_of_eventually_mul.md#frag-06a73a11) · `src/Lib/Adelic/Hecke/Basic.lean`
 
 **Used by:**
@@ -64,7 +65,7 @@ private lemma continuous_character_smul_form {K : Subgroup (Gf E (Fin N))} {θ :
   exact (isLocallyConstant_of_eventually_mul
     (h_nhds.mono (by simp +contextual [← mul_assoc]))).continuous
 ```
-<sub>`frag:5ea270a6` · L628–637 · uses [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdSpace`](../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`isLocallyConstant_of_eventually_mul`](../../Adelic/Hecke/Basic.lean/09-isLocallyConstant_of_eventually_mul.md#frag-06a73a11)</sub>
+<sub>`frag:5ea270a6` · L628–637 · uses [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdSpace`](../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`isLocallyConstant_of_eventually_mul`](../../Adelic/Hecke/Basic.lean/09-isLocallyConstant_of_eventually_mul.md#frag-06a73a11)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

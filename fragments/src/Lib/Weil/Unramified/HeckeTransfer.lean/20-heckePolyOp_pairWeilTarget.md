@@ -39,8 +39,12 @@ content_hash: 020e48634d4b
 **Depends on:**
 - [`CharUnramifiedAt`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`AutChar.baseChange`](../../../ClassField/HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`AutChar`, `HeckeChar.atUniformizer`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`sphericalAt`](../SplitHecke.lean/04-sphericalAt.md#frag-c4595a11) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`pairWeilSource`, `pairWeilTarget`](18-pairWeilSource-and-1-more.md#frag-05c649d6)
 - [`heckePolyOp`](../SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-28dd49d4) · `src/Lib/Weil/Unramified/SplitHecke.lean`
@@ -48,17 +52,16 @@ content_hash: 020e48634d4b
 - [`New.SiegelWeil.qPochhammer`](../../../General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-4461dc29) · `src/Lib/General/Combinatorics.lean`
 - [`FinPlace.q`, `ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.IsSplit.star`](../SplitHecke.lean/05-FinPlace.IsSplit.star-and-1-more.md#frag-5ed99afc) · `src/Lib/Weil/Unramified/SplitHecke.lean`
+- [`projOn`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`pairWeilSource_apply`, `pairWeilTarget_apply`](19-pairWeilSource_apply-and-1-more.md#frag-6e642eff)
 - [`pairWeil_eq_smul_of_projOn_eq`](../../DualPair/FiniteAction.lean/09-pairWeil_eq_smul_of_projOn_eq.md#frag-5d4dc75c) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 - [`CharUnramifiedAt.det_maxCompactAt_eq_one`](08-CharUnramifiedAt.det_maxCompactAt_eq_one.md#frag-348a22e6)
-- [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`schrodingerOp`](../../MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`residueDatum`](../../../General/LinearAlgebra/BlockEmbeddings.lean/05-residueDatum.md#frag-a1b1eade) · `src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`
 - [`heckePolyOp_eq_sum`](06-heckePolyOp_eq_sum.md#frag-68a77985)
 - [`sum_heckePolyCoeff_smul_pairWeil_transposeGL`](16-sum_heckePolyCoeff_smul_pairWeil_transposeGL.md#frag-27baca44)
 - [`sum_heckePolyCoeff_smul_pairWeil_inv`](17-sum_heckePolyCoeff_smul_pairWeil_inv.md#frag-cc83fba5)
 - [`qPochhammer_add`](09-qPochhammer_add.md#frag-bea8d81f)
-- [`HeckeChar.atUniformizer`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-1b3859bd) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`smul_schrodingerOp`](../../MixedModel/NamedData.lean/06-schrodingerOp_projOn-and-1-more.md#frag-ae835a24) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 
@@ -93,7 +96,7 @@ lemma heckePolyOp_pairWeilTarget (hk : card m = card n + k)
         qPochhammer w.q k X •
           heckePolyOp (pairWeilSource S T a b) hw.star (w.q ^ k * X / b.frobValue m w) f := by
 ```
-<sub>`frag:dee2eca7` · L435–451 · uses [`CharUnramifiedAt`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`AutChar.baseChange`](../../../ClassField/HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`sphericalAt`](../SplitHecke.lean/04-sphericalAt.md#frag-c4595a11), [`pairWeilSource`](18-pairWeilSource-and-1-more.md#frag-05c649d6), [`pairWeilTarget`](18-pairWeilSource-and-1-more.md#frag-04606919), [`heckePolyOp`](../SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-28dd49d4) +4 more</sub>
+<sub>`frag:dee2eca7` · L435–451 · uses [`CharUnramifiedAt`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`AutChar.baseChange`](../../../ClassField/HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -143,7 +146,7 @@ TODO(agent): one line saying what this block is.
   ext x
   simp only [residueDatum, h_split, Pi.smul_apply, smul_eq_mul, mul_ite, mul_zero]
 ```
-<sub>`frag:35c34830` · L453–482 · uses [`sphericalAt`](../SplitHecke.lean/04-sphericalAt.md#frag-c4595a11), [`pairWeilSource`](18-pairWeilSource-and-1-more.md#frag-05c649d6), [`pairWeilTarget`](18-pairWeilSource-and-1-more.md#frag-04606919), [`pairWeilSource_apply`](19-pairWeilSource_apply-and-1-more.md#frag-6e642eff), [`pairWeilTarget_apply`](19-pairWeilSource_apply-and-1-more.md#frag-e17dd3fb), [`pairWeil_eq_smul_of_projOn_eq`](../../DualPair/FiniteAction.lean/09-pairWeil_eq_smul_of_projOn_eq.md#frag-5d4dc75c), [`CharUnramifiedAt.det_maxCompactAt_eq_one`](08-CharUnramifiedAt.det_maxCompactAt_eq_one.md#frag-348a22e6), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) +16 more</sub>
+<sub>`frag:35c34830` · L453–482 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`sphericalAt`](../SplitHecke.lean/04-sphericalAt.md#frag-c4595a11), [`pairWeilSource`](18-pairWeilSource-and-1-more.md#frag-05c649d6), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`pairWeilTarget`](18-pairWeilSource-and-1-more.md#frag-04606919) +19 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

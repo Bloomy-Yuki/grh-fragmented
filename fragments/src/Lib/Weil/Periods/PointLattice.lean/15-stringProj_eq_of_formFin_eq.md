@@ -38,6 +38,8 @@ content_hash: 1fa0cc587aef
 **Depends on:**
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22)
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`formFin`](04-lattice-and-1-more.md#frag-8d986ee6)
 - [`isUnit_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
 - [`formFin_stringProj`](14-formFin_stringProj-and-1-more.md#frag-3cffc637)
@@ -63,7 +65,7 @@ lemma stringProj_eq_of_formFin_eq {z' : ι → 𝔸f E}
     (h_eq : ∀ y : ι → 𝔸f E, Y.stringProj y = y → V.formFin y z = V.formFin y z') :
     Y.stringProj z = Y.stringProj z' := by
 ```
-<sub>`frag:d152b3ec` · L325–329 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22), [`formFin`](04-lattice-and-1-more.md#frag-8d986ee6)</sub>
+<sub>`frag:d152b3ec` · L325–329 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`formFin`](04-lattice-and-1-more.md#frag-8d986ee6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +92,7 @@ TODO(agent): one line saying what this block is.
     rw [← formFin_stringProj, ← formFin_stringProj, h_eq _ (stringProj_stringProj _)]
   simpa [Space.formFin] using h_form
 ```
-<sub>`frag:80d89ea8` · L331–337 · uses [`isUnit_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`formFin`](04-lattice-and-1-more.md#frag-8d986ee6), [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22), [`formFin_stringProj`](14-formFin_stringProj-and-1-more.md#frag-3cffc637), [`stringProj_stringProj`](13-stringProj_apply_inl-and-9-more.md#frag-f7ae79eb)</sub>
+<sub>`frag:80d89ea8` · L331–337 · uses [`isUnit_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`formFin`](04-lattice-and-1-more.md#frag-8d986ee6), [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`formFin_stringProj`](14-formFin_stringProj-and-1-more.md#frag-3cffc637), [`stringProj_stringProj`](13-stringProj_apply_inl-and-9-more.md#frag-f7ae79eb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

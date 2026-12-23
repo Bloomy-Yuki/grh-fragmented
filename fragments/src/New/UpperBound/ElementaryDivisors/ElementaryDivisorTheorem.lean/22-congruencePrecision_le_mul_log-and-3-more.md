@@ -124,7 +124,7 @@ TODO(agent): one line saying what this block is.
 lemma four_le_mul (h_large : T.IsLargeDegree k n r θ) : 4 ≤ N * k :=
   Nat.mul_le_mul T.two_le_card_letters h_large.two_le_rank
 ```
-<sub>`frag:9c865080` · L488–489 · uses [`IsLargeDegree`](17-IsLargeDegree.md#frag-6bab0fef), [`two_le_card_letters`](18-card_isEven_add_self-and-1-more.md#frag-508c7f5f), [`two_le_rank`](#frag-71d96d4b)</sub>
+<sub>`frag:9c865080` · L488–489 · uses [`IsLargeDegree`](17-IsLargeDegree.md#frag-6bab0fef), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`two_le_card_letters`](18-card_isEven_add_self-and-1-more.md#frag-508c7f5f), [`two_le_rank`](#frag-71d96d4b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -150,7 +150,7 @@ lemma mul_log_le_div (h_large : T.IsLargeDegree k n r θ) :
     N * k * Real.log T.q ≤ N * k * Real.log T.q / θ :=
   le_div_self (by positivity) h_large.proportion_pos h_large.proportion_le_one
 ```
-<sub>`frag:036a166e` · L492–497 · uses [`IsLargeDegree`](17-IsLargeDegree.md#frag-6bab0fef), [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c)</sub>
+<sub>`frag:036a166e` · L492–497 · uses [`IsLargeDegree`](17-IsLargeDegree.md#frag-6bab0fef), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

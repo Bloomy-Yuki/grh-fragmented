@@ -37,17 +37,18 @@ content_hash: 0d8699ac01db
 **Source:** [`src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean` L460–475](../../../../../../src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean#L460-L475) · **File overview:** [MultiplicityOrbitalIntegral.lean](README.md)
 
 **Depends on:**
+- [`HCParam`, `toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsWeylAntisymm`, `alternant`](../WeylCharacterFormula.lean/06-alternant-and-1-more.md#frag-31861bf5) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`_root_.New.HCParam.lowerCount`, `_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
-- [`toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`weyl_character_kTypeChar`](../WeylCharacterFormula.lean/38-weyl_character_kTypeChar.md#frag-bc345908) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`New.Orbital.kTypeChar_mul_mul_inv`](12-New.Orbital.kTypeChar_mul_mul_inv.md#frag-f7bed6b2)
 - [`eq_of_torusEval_eq`](../WeylCharacterFormula.lean/16-eq_of_torusEval_eq.md#frag-32dce8ad) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`torusEval_alternant`](../WeylCharacterFormula.lean/14-torusEval_alternant.md#frag-a18df422) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`_root_.New.HCParam.kTypeChar`](../WeylCharacterFormula.lean/28-_root_.New.HCParam.kTypeChar.md#frag-d0daa460) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 
 **Used by:**
 - [`exists_isWeylFamily`](24-coeff_alternant-and-2-more.md#frag-49ce4143)
@@ -79,7 +80,7 @@ lemma New.Orbital.exists_alternant_eq_rootProd_mul {γ ν : n → ℤ} {s : ℤ}
     simp +contextual [IsWeylAntisymm, torusEval_alternant, ← det_permute', submatrix, funext_iff]
   simp [hs _ antisymm, ← formula, hP, field]
 ```
-<sub>`frag:6645ebec` · L460–475 · uses [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`IsWeylAntisymm`](../WeylCharacterFormula.lean/06-alternant-and-1-more.md#frag-31861bf5), [`_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758), [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189), [`alternant`](../WeylCharacterFormula.lean/06-alternant-and-1-more.md#frag-c5a3ed4e) +5 more</sub>
+<sub>`frag:6645ebec` · L460–475 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`IsWeylAntisymm`](../WeylCharacterFormula.lean/06-alternant-and-1-more.md#frag-31861bf5), [`_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758), [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

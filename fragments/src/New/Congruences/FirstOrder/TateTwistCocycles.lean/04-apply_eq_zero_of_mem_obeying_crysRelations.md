@@ -39,15 +39,19 @@ content_hash: 1badef73a070
 **Depends on:**
 - [`Ω`, `decompGroup`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`QuotSpan`, `obeying`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
+- [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 - [`tateTwist`, `cyclotomicInv`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-56d006e3) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`crysRelations`, `crysCocyclesAt`](../../LocalLoss/Basic.lean/18-coefficientEmbedding-and-3-more.md#frag-77b46379) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`shaLocalSet`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/11-shaLocalSet.md#frag-83e46158) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`exists_isPlaceOver_of_val_ne_one`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/19-exists_isPlaceOver_of_val_ne_one.md#frag-edb6ab54) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
+- [`IsPlaceOver.exists_smul`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/22-IsPlaceOver.exists_smul.md#frag-0aed0b4f) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
+- [`FinPlace.isPlaceOver_placeOver`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/11-FinPlace.isPlaceOver_placeOver.md#frag-a058cfc1) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`inertiaGroup`](../../../../Lib/ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`placeOver`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`conj_mem_decompGroup_smul`](../../../../Lib/ClassField/Places/GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-eb85b729) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsFrob.conj`](../../../../Lib/ClassField/Places/GaloisDefs.lean/08-IsFrob.conj.md#frag-7bee419f) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
+- [`valuation_natCast_lt_one_iff`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-1f937cd3) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`crysCocycles.apply_eq_zero_of_cyclotomicGp`](../../../../Lib/PadicHodge/BlochKato.lean/32-crysCocycles.apply_eq_zero_of_cyclotomicGp.md#frag-093413ad) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`tateTwist_smul`](../../LocalLoss/Basic.lean/21-tateTwist_smul-and-1-more.md#frag-e46c1472) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`localChart`](../../LocalLoss/Basic.lean/17-localChart.md#frag-59340148) · `src/New/Congruences/LocalLoss/Basic.lean`
@@ -78,7 +82,7 @@ lemma apply_eq_zero_of_mem_obeying_crysRelations {e ν : ℕ}
     (h_crys : z ∈ obeying (crysRelations (tateTwist ℓ E O e)) (QuotSpan (ℓ ^ ν : ↑O)))
     {g : Gal(Ω/E)} (hg : g ∈ shaLocalSet ℓ E e) : z g = 0 := by
 ```
-<sub>`frag:f9a4e1cd` · L123–133 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`tateTwist`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-56d006e3), [`obeying`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-447829c7), [`crysRelations`](../../LocalLoss/Basic.lean/18-coefficientEmbedding-and-3-more.md#frag-77b46379), [`shaLocalSet`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/11-shaLocalSet.md#frag-83e46158)</sub>
+<sub>`frag:f9a4e1cd` · L123–133 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`tateTwist`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-56d006e3), [`obeying`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-447829c7), [`crysRelations`](../../LocalLoss/Basic.lean/18-coefficientEmbedding-and-3-more.md#frag-77b46379), [`shaLocalSet`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/11-shaLocalSet.md#frag-83e46158)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +130,7 @@ TODO(agent): one line saying what this block is.
   -- Compute `z (s⁻¹ * (s * g * s⁻¹)) = z (g * s⁻¹)` in two ways.
   simpa [← mul_assoc, h_coc g, h_one, h_conj] using h_coc s⁻¹ (s * g * s⁻¹)
 ```
-<sub>`frag:64485dd4` · L135–162 · uses [`exists_isPlaceOver_of_val_ne_one`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/19-exists_isPlaceOver_of_val_ne_one.md#frag-edb6ab54), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompGroup`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`tateTwist`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-56d006e3), [`inertiaGroup`](../../../../Lib/ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`cyclotomicInv`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-9ab393c2), [`placeOver`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289), [`conj_mem_decompGroup_smul`](../../../../Lib/ClassField/Places/GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-eb85b729) +7 more</sub>
+<sub>`frag:64485dd4` · L135–162 · uses [`exists_isPlaceOver_of_val_ne_one`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/19-exists_isPlaceOver_of_val_ne_one.md#frag-edb6ab54), [`IsPlaceOver.exists_smul`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/22-IsPlaceOver.exists_smul.md#frag-0aed0b4f), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace.isPlaceOver_placeOver`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/11-FinPlace.isPlaceOver_placeOver.md#frag-a058cfc1), [`decompGroup`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`tateTwist`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-56d006e3), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`inertiaGroup`](../../../../Lib/ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,10 @@ content_hash: 9451338df64f
 
 **Depends on:**
 - [`IsChosen`](02-piM-and-2-more.md#frag-9ca29f13)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_mulChar_orderOf_eq_sq_of_isChosen`](06-exists_mulChar_orderOf_eq_sq_of_isChosen.md#frag-c46544ae)
 
@@ -60,7 +64,7 @@ content_hash: 9451338df64f
 def chiMLocalRoot (h : D.IsChosen w) : MulChar (ResField w) ℂ :=
   (D.exists_mulChar_orderOf_eq_sq_of_isChosen h).choose
 ```
-<sub>`frag:1c6ee304` · L162–164 · uses [`IsChosen`](02-piM-and-2-more.md#frag-9ca29f13), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`exists_mulChar_orderOf_eq_sq_of_isChosen`](06-exists_mulChar_orderOf_eq_sq_of_isChosen.md#frag-c46544ae)</sub>
+<sub>`frag:1c6ee304` · L162–164 · uses [`IsChosen`](02-piM-and-2-more.md#frag-9ca29f13), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`exists_mulChar_orderOf_eq_sq_of_isChosen`](06-exists_mulChar_orderOf_eq_sq_of_isChosen.md#frag-c46544ae)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

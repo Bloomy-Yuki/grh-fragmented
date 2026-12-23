@@ -41,6 +41,7 @@ content_hash: c945385aa472
 **Depends on:**
 - [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`isSeriesGenerator_translatedY`](../IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 - [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 - [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
@@ -67,7 +68,7 @@ TODO(agent): one line saying what this block is.
 lemma constantCoeff_taylorVia_translatedY : constantCoeff (taylorVia ιₚ C.translatedY) = 0 :=
   C.isSeriesGenerator_translatedY.constantCoeff_eq_zero
 ```
-<sub>`frag:4cbb6268` · L75–76 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`isSeriesGenerator_translatedY`](../IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b)</sub>
+<sub>`frag:4cbb6268` · L75–76 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`isSeriesGenerator_translatedY`](../IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +90,7 @@ TODO(agent): one line saying what this block is.
 lemma coeff_one_taylorVia_translatedY : coeff 1 (taylorVia ιₚ C.translatedY) = 1 :=
   C.isSeriesGenerator_translatedY.coeff_one
 ```
-<sub>`frag:b35805c7` · L79–80 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`isSeriesGenerator_translatedY`](../IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b)</sub>
+<sub>`frag:b35805c7` · L79–80 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`isSeriesGenerator_translatedY`](../IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +114,7 @@ lemma exists_eq_subst_of_mem_integralSeriesRing {f : ℂ_[p]⟦X⟧} (hf : f ∈
     ∃ g : (valRingCp p)⟦X⟧, f = subst (taylorVia ιₚ C.translatedY) (seriesToCp g) :=
   (C.isSeriesGenerator_translatedY.mem_iff f).1 hf
 ```
-<sub>`frag:b00543cc` · L83–86 · uses [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`isSeriesGenerator_translatedY`](../IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b)</sub>
+<sub>`frag:b00543cc` · L83–86 · uses [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`isSeriesGenerator_translatedY`](../IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

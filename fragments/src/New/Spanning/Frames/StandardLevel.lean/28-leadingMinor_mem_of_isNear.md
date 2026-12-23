@@ -38,10 +38,15 @@ content_hash: f6030a4fcd9e
 
 **Depends on:**
 - [`Shape.Form.G`, `leadingMinor`, `Shape.Form.frameGram`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.n`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658) · `src/New/Spanning/Frames/Levels.lean`
-- [`Shape.n`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`gauge`](27-gauge.md#frag-ab3f11ea)
+- [`IntegralPlace.IsLargeLatticeData`](08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7)
+- [`Gauge.leadingMinor_mem_ofSize_of_isNear`](../Correlations.lean/07-Gauge.leadingMinor_mem_ofSize_of_isNear.md#frag-89a4f455) · `src/New/Spanning/Frames/Correlations.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -66,7 +71,7 @@ theorem leadingMinor_mem_of_isNear {l : ℕ} {γ y : T.G} (hy : F.IsNear l y)
   simpa [gauge] using
     (h.gauge 1 (one_mem P.integers) (star_one A)).leadingMinor_mem_ofSize_of_isNear hy hγy hj
 ```
-<sub>`frag:615a4962` · L800–809 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`Shape.Form.frameGram`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`gauge`](27-gauge.md#frag-ab3f11ea)</sub>
+<sub>`frag:615a4962` · L800–809 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`Shape.Form.frameGram`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,6 +41,7 @@ content_hash: 059b295c71fe
 - [`AllBijective`](../../../Cohomology/Etale/Basic.lean/11-piAbFunctor-and-2-more.md#frag-492a3178) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`freeAb`, `reprBy`, `reprMap`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsAffinelyCovered`, `HasCoveringPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-8faa7b79) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`allBijective_iff_forall_bijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/08-BijectiveUpTo.injective-and-2-more.md#frag-5c694ca6) · `src/Lib/General/Algebra/LongExactSequences.lean`
 - [`BijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/07-BijectiveUpTo.md#frag-ca460487) · `src/Lib/General/Algebra/LongExactSequences.lean`
 - [`freeAb.hom_ext`](../../../Cohomology/Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -75,7 +76,7 @@ lemma IsAffinelyCovered.devissage_bijective {M N : C ⥤ Ab → ℕ → Type _}
     (h_rep : ∀ c : C, AllBijective (f (freeAb.obj (reprBy c)))) (hY : IsAffinelyCovered ι Y) :
     AllBijective (f (freeAb.obj (ι ⋙ Y))) := by
 ```
-<sub>`frag:e327b5d8` · L591–601 · uses [`Devissage`](../../../Cohomology/Etale/BijectiveComparisons.lean/19-StepwiseFourLemma-and-1-more.md#frag-8872dffa), [`AllBijective`](../../../Cohomology/Etale/Basic.lean/11-piAbFunctor-and-2-more.md#frag-492a3178), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`reprBy`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`IsAffinelyCovered`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-8faa7b79)</sub>
+<sub>`frag:e327b5d8` · L591–601 · uses [`Devissage`](../../../Cohomology/Etale/BijectiveComparisons.lean/19-StepwiseFourLemma-and-1-more.md#frag-8872dffa), [`AllBijective`](../../../Cohomology/Etale/Basic.lean/11-piAbFunctor-and-2-more.md#frag-492a3178), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`reprBy`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`IsAffinelyCovered`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-8faa7b79), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +129,7 @@ TODO(agent): one line saying what this block is.
     exact h.bijectiveUpTo_quotient ⟨exact_kernel (freeAb.map Q.ι)⟩ h_range
       (allBijective_iff_forall_bijectiveUpTo.mp h_ker _)
 ```
-<sub>`frag:8a7d8fc6` · L603–635 · uses [`allBijective_iff_forall_bijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/08-BijectiveUpTo.injective-and-2-more.md#frag-5c694ca6), [`BijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/07-BijectiveUpTo.md#frag-ca460487), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`freeAb.hom_ext`](../../../Cohomology/Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e), [`HasCoveringPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-40c1ef70), [`reprMap`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-2e386cb7), [`pointMap`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`AllBijective`](../../../Cohomology/Etale/Basic.lean/11-piAbFunctor-and-2-more.md#frag-492a3178) +4 more</sub>
+<sub>`frag:8a7d8fc6` · L603–635 · uses [`allBijective_iff_forall_bijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/08-BijectiveUpTo.injective-and-2-more.md#frag-5c694ca6), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`BijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/07-BijectiveUpTo.md#frag-ca460487), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`freeAb.hom_ext`](../../../Cohomology/Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e), [`HasCoveringPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-40c1ef70), [`reprMap`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-2e386cb7), [`pointMap`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

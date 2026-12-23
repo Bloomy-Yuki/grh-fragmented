@@ -38,6 +38,7 @@ content_hash: 39042e7afbec
 
 **Depends on:**
 - [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf)
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`liftIdeal`, `KillsCokernel`](22-constantAt-and-2-more.md#frag-d4056902)
@@ -46,6 +47,7 @@ content_hash: 39042e7afbec
 **Used by:**
 - [`killsCokernel_zero_zero_of_small_jumps`](43-killsCokernel_zero_zero_of_small_jumps.md#frag-82193ac1)
 - [`killsCokernel_zero_of_jumps_le`](46-killsCokernel_zero_of_jumps_le.md#frag-d8677312)
+- [`killsCokernel_of_isKilledBy`](../TameCharts.lean/09-killsCokernel_of_isKilledBy.md#frag-b2be7524) · `src/New/Congruences/Lifting/TameCharts.lean`
 <!-- /frag:links -->
 
 <a id="frag-124e29a0"></a>
@@ -63,7 +65,7 @@ lemma killsCokernel_of_p_pow_mem_liftIdeal {S : PairingSide O} {κ : ℕ} {i : L
     (h_mem : (p : Ainf) ^ κ ∈ S.liftIdeal (p ^ (κ + 1)) 0 i) : S.KillsCokernel i κ 0 := by
   simpa [KillsCokernel] using liftIdeal_le_of_p_pow_mem h_mem h_mem
 ```
-<sub>`frag:124e29a0` · L729–733 · uses [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`liftIdeal`](22-constantAt-and-2-more.md#frag-d4056902), [`KillsCokernel`](22-constantAt-and-2-more.md#frag-1312b14b), [`liftIdeal_le_of_p_pow_mem`](25-liftIdeal_le_of_p_pow_mem.md#frag-d7ea6836)</sub>
+<sub>`frag:124e29a0` · L729–733 · uses [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`liftIdeal`](22-constantAt-and-2-more.md#frag-d4056902), [`KillsCokernel`](22-constantAt-and-2-more.md#frag-1312b14b), [`liftIdeal_le_of_p_pow_mem`](25-liftIdeal_le_of_p_pow_mem.md#frag-d7ea6836)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

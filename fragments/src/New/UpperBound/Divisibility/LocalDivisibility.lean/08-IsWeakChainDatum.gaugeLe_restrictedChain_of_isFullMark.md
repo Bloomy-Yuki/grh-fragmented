@@ -38,24 +38,30 @@ content_hash: 573f92ced58a
 
 **Depends on:**
 - [`IsWeakChainDatum`](../../Objects/Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76) · `src/New/UpperBound/Objects/Columns.lean`
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`Translations`, `restrictedChain`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66) · `src/New/UpperBound/Objects/Columns.lean`
 - [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05) · `src/New/UpperBound/Objects/Columns.lean`
 - [`integralSourceForms`, `IsFullMark`, `placesInducing`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-79dcc2fb) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`E`, `x₁`, `f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`GaugeLe`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-cb2d7021) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`loss`, `gain`, `transferExponent`, `ceilLogLifts`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-b7a5e2ce) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`restrictedChain`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-e57b764e) · `src/New/UpperBound/Objects/Columns.lean`
 - [`HasLogBound.pos`](../../../Reduction/Data/Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`liftLoss`](../ValuationAtNonSplitPrimes.lean/02-liftLoss.md#frag-141da442) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
-- [`x₁`, `f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`divisibilityBound`, `lowColumns`](../JetExponent.lean/02-lowColumns-and-3-more.md#frag-d7a13817) · `src/New/UpperBound/Divisibility/JetExponent.lean`
 - [`ne_of_chiK_ne_zero`, `piPrimeValuation_of_ne`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/05-piPrimeValuation_self-and-6-more.md#frag-f215bfd4) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`IsFullMark.collisionSum_placesInducing_eq_zero`](../MarkedPrimes.lean/26-IsFullMark.collisionSum_placesInducing_eq_zero.md#frag-c8c445a7) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`le_divisibilityBound`](../JetExponent.lean/22-le_divisibilityBound.md#frag-bb811147) · `src/New/UpperBound/Divisibility/JetExponent.lean`
 - [`le_loss`](../JetExponent.lean/05-heightOneColumns_eraseHeightOne-and-5-more.md#frag-4abc11ce) · `src/New/UpperBound/Divisibility/JetExponent.lean`
 - [`IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow`](../ValuationAtNonSplitPrimes.lean/34-IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow.md#frag-760155fd) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`rpow_mono`](02-rpow_mono-and-2-more.md#frag-fa0bbf37)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsChainDatum.gaugeLe_compositeLift_of_isFullMark`](13-IsChainDatum.gaugeLe_compositeLift_of_isFullMark.md#frag-b1f5d8ab)
 <!-- /frag:links -->
 
 <a id="frag-0fd0dab2"></a>
@@ -84,7 +90,7 @@ theorem IsWeakChainDatum.gaugeLe_restrictedChain_of_isFullMark (hΨ : IsWeakChai
     GaugeLe 1 (p ^ (2 * D.loss p - D.gain p))
       (restrictedChain ϑ Ψ (((Λ.attach.toList.map hΛ.scaledHeckeOperator).prod ^ D.m) v)) := by
 ```
-<sub>`frag:0fd0dab2` · L259–274 · uses [`IsWeakChainDatum`](../../Objects/Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`integralSourceForms`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-79dcc2fb), [`IsFullMark`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-ae3e2280), [`GaugeLe`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-cb2d7021), [`loss`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-b7a5e2ce), [`gain`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-5b3c562a), [`restrictedChain`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-e57b764e)</sub>
+<sub>`frag:0fd0dab2` · L259–274 · uses [`IsWeakChainDatum`](../../Objects/Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`integralSourceForms`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-79dcc2fb), [`IsFullMark`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-ae3e2280) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +134,7 @@ TODO(agent): one line saying what this block is.
     _ = 2 * D.loss p - D.gain p := by
         rw [sum_const, card_range, nsmul_eq_mul, mul_div_cancel₀ _ hm_pos.ne']
 ```
-<sub>`frag:9cfc2fbe` · L276–299 · uses [`HasLogBound.pos`](../../../Reduction/Data/Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f), [`transferExponent`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-d18d58d7), [`liftLoss`](../ValuationAtNonSplitPrimes.lean/02-liftLoss.md#frag-141da442), [`loss`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-b7a5e2ce), [`gain`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-5b3c562a), [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`placesInducing`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-de668c79), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) +11 more</sub>
+<sub>`frag:9cfc2fbe` · L276–299 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`HasLogBound.pos`](../../../Reduction/Data/Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`transferExponent`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-d18d58d7), [`liftLoss`](../ValuationAtNonSplitPrimes.lean/02-liftLoss.md#frag-141da442), [`loss`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-b7a5e2ce) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

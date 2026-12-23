@@ -37,6 +37,8 @@ content_hash: b6fc243e21e1
 **Source:** [`src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean` L754–769](../../../../../../src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean#L754-L769) · **File overview:** [ContinuousCocycles.lean](README.md)
 
 **Depends on:**
+- [`Hom`](30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-67267190)
+- [`New.DiscreteModule`](28-New.DiscreteModule.md#frag-67c35618)
 - [`Z1`](03-Z1.md#frag-57b184f5)
 
 **Used by:**
@@ -57,7 +59,7 @@ as soon as `ι ∘ f` is one. -/
 private lemma mem_Z1_of_injective_of_comp_mem_Z1 (hι : Injective ι) (f : Γ → M)
     (hf : ⇑ι ∘ f ∈ New.Z1 N.ρ) : f ∈ New.Z1 M.ρ := by
 ```
-<sub>`frag:1ece8a28` · L754–757 · uses [`Z1`](03-Z1.md#frag-57b184f5)</sub>
+<sub>`frag:1ece8a28` · L754–757 · uses [`Hom`](30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-67267190), [`New.DiscreteModule`](28-New.DiscreteModule.md#frag-67c35618), [`Z1`](03-Z1.md#frag-57b184f5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +90,7 @@ TODO(agent): one line saying what this block is.
     exact (isOpen_discrete {ι m}).preimage hf_cont
   · simpa [ι.isIntertwining] using hf_cocycle g g'
 ```
-<sub>`frag:16314bb3` · L759–769</sub>
+<sub>`frag:16314bb3` · L759–769 · uses [`Hom`](30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-67267190), [`New.DiscreteModule`](28-New.DiscreteModule.md#frag-67c35618)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

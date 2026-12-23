@@ -243,7 +243,7 @@ TODO(agent): one line saying what this block is.
 K, of norm p₀p₁. -/
 def IsChosen (w : FinPlace D.E) : Prop := D.piM ∈ w.asIdeal
 ```
-<sub>`frag:9ca29f13` · L70–72 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`piM`](#frag-1f36cb22)</sub>
+<sub>`frag:9ca29f13` · L70–72 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`piM`](#frag-1f36cb22)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -270,7 +270,7 @@ divide p_i. -/
 protected abbrev ChosenPlace (i : Fin 2) : Type :=
   {w : FinPlace D.E // D.piM ∈ w.asIdeal ∧ ↑(D.levelPrime i) ∈ w.asIdeal}
 ```
-<sub>`frag:354a51d7` · L75–81 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`piM`](#frag-1f36cb22)</sub>
+<sub>`frag:354a51d7` · L75–81 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`piM`](#frag-1f36cb22)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

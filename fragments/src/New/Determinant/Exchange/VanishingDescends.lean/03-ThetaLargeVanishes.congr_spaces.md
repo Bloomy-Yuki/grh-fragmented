@@ -39,6 +39,7 @@ content_hash: fa2e56f8fe22
 **Depends on:**
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ThetaLargeVanishes`](02-ThetaLargeVanishes.md#frag-adf96465)
+- [`SplitTameChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`exists_thetaLarge_thetaSmall_eq_circle_mul`](../RemovingPlanes.lean/07-exists_thetaLarge_thetaSmall_eq_circle_mul.md#frag-0c691a8f) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 
 **Used by:**
@@ -68,7 +69,7 @@ lemma ThetaLargeVanishes.congr_spaces {W : Space E n s} {V : Space E r t} {σ : 
   intro v hv y hy g
   rw [h_eq_mul, h_zero v hv y hy, mul_zero]
 ```
-<sub>`frag:b316f04c` · L55–67 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ThetaLargeVanishes`](02-ThetaLargeVanishes.md#frag-adf96465), [`exists_thetaLarge_thetaSmall_eq_circle_mul`](../RemovingPlanes.lean/07-exists_thetaLarge_thetaSmall_eq_circle_mul.md#frag-0c691a8f)</sub>
+<sub>`frag:b316f04c` · L55–67 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ThetaLargeVanishes`](02-ThetaLargeVanishes.md#frag-adf96465), [`SplitTameChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`exists_thetaLarge_thetaSmall_eq_circle_mul`](../RemovingPlanes.lean/07-exists_thetaLarge_thetaSmall_eq_circle_mul.md#frag-0c691a8f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

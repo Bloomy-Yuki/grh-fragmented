@@ -38,6 +38,8 @@ content_hash: 5101cf751290
 
 **Depends on:**
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
 - [`stringMap`, `AgreesWithStringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68) · `src/Lib/Weil/Periods/Grading.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -72,7 +74,7 @@ lemma exists_gradeOf_succ_isUnit_stringMap (k : ι')
         (∀ l : ι', Y'.gradeOf l ≤ Y'.gradeOf k ∨ m l = 0) →
         m ⬝ᵥ (fun l : ι' ↦ w l a) = m k * Y.stringMap Y' k a := by
 ```
-<sub>`frag:57ff88d8` · L640–653 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`stringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`AgreesWithStringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-85bbd887)</sub>
+<sub>`frag:57ff88d8` · L640–653 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`stringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`AgreesWithStringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-85bbd887)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +109,7 @@ TODO(agent): one line saying what this block is.
       at hk hw hm ⊢
     grind [sum_eq_single k', sum_eq_zero]
 ```
-<sub>`frag:e6a18424` · L655–669 · uses [`stringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2)</sub>
+<sub>`frag:e6a18424` · L655–669 · uses [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

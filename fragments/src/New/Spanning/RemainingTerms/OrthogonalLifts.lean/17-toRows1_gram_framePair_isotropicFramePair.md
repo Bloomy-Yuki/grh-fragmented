@@ -38,10 +38,13 @@ content_hash: 39bfc0061590
 
 **Depends on:**
 - [`GFin`, `latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-8e207ca9) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`framePair`, `isotropicFramePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-37062abc) · `src/New/Spanning/Bessel/Basic.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`Filling.frameGram_inv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/35-Filling.frameGram_eq_frameImage-and-1-more.md#frag-7faf25f0) · `src/Lib/Adelic/Witt/WittTheorem.lean`
+- [`Shape.Form.frameGram`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`isotropicRowsIndex_mul_dvd_submoduleIndex`](19-isotropicRowsIndex_mul_dvd_submoduleIndex.md#frag-99afde7a)
@@ -69,7 +72,7 @@ lemma toRows₁_gram_framePair_isotropicFramePair (k : S.GFin) :
   · rw [frameGram_inv]
     simp [frameGram, Matrix.mul_apply, Matrix.one_apply, apply_ite star]
 ```
-<sub>`frag:797bf6ff` · L391–402 · uses [`GFin`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`framePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-37062abc), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`isotropicFramePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-9d469b50), [`isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6), [`Filling.frameGram_inv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/35-Filling.frameGram_eq_frameImage-and-1-more.md#frag-7faf25f0)</sub>
+<sub>`frag:797bf6ff` · L391–402 · uses [`GFin`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`framePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-37062abc), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`isotropicFramePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-9d469b50), [`isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

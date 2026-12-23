@@ -47,6 +47,10 @@ content_hash: c8c3ae9e8d00
 - [`kisinModule`](../Modules.lean/13-kisinModule-and-9-more.md#frag-ae7954d1) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Ambient`, `Functional`, `ainfLattice`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`frame_theorem`](34-frame_theorem.md#frag-36234c5b)
+- [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
@@ -59,6 +63,7 @@ content_hash: c8c3ae9e8d00
 - [`apply_sum_sub_coord₀_smul_eq_zero_of_mem_crysForms`](40-apply_sum_sub_coord0_smul_eq_zero_of_mem_crysForms.md#frag-502570b1)
 - [`mem_kisinModule_iff_crysForms`](41-mem_kisinModule_iff_crysForms.md#frag-de27a015)
 - [`exists_zTau_smul_eq_smul_sub`](../../../../New/Congruences/Lifting/ExponentLattices.lean/36-exists_zTau_smul_eq_smul_sub.md#frag-53d36640) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`exists_z_smul_eq_sum_tameGen`](../../../../New/Congruences/Lifting/TameCharts.lean/05-exists_z_smul_eq_sum_tameGen.md#frag-e16e88e1) · `src/New/Congruences/Lifting/TameCharts.lean`
 - [`free_kisinModule`](37-mem_kisinAinf_of_mem_kisinModule-and-2-more.md#frag-60857d87)
 <!-- /frag:links -->
 
@@ -108,7 +113,7 @@ lemma exists_mem_bicommutant_pow_smul_eq_of_mem_kisinModule {μ : L.Functional}
     ∃ s ∈ k.bicommutant, k.E.val ^ L.jumpBound • μ y = algebraMap BPlus BdR s :=
   frame_theorem.exists_mem_bicommutant_pow_smul_eq μ hμ y hy
 ```
-<sub>`frag:69bdd408` · L824–833 · uses [`Functional`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-c484559e), [`crysForms`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-52db4fd3), [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`kisinModule`](../Modules.lean/13-kisinModule-and-9-more.md#frag-ae7954d1), [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`frame_theorem`](34-frame_theorem.md#frag-36234c5b)</sub>
+<sub>`frag:69bdd408` · L824–833 · uses [`Functional`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-c484559e), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`crysForms`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-52db4fd3), [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`kisinModule`](../Modules.lean/13-kisinModule-and-9-more.md#frag-ae7954d1), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -138,7 +143,7 @@ lemma mem_smul_kisinAinf_of_crysForms {d : Ainf}
     x ∈ d • L.kisinAinf :=
   frame_theorem.mem_smul_kisinAinf_of_forall_crysForms d h_cancel x hx n h_val
 ```
-<sub>`frag:5f5b354f` · L836–845 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45), [`crysForms`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-52db4fd3), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`frame_theorem`](34-frame_theorem.md#frag-36234c5b)</sub>
+<sub>`frag:5f5b354f` · L836–845 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -162,7 +167,7 @@ lemma tau_pow_jumpBound_smul_mem_ainfLattice_of_mem_kisinAinf {x : L.Ambient}
     (hx : x ∈ L.kisinAinf) : tau ^ L.jumpBound • x ∈ L.ainfLattice :=
   frame_theorem.tau_pow_smul_mem_ainfLattice x hx
 ```
-<sub>`frag:9d131795` · L848–851 · uses [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a), [`ainfLattice`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-ebcc57bb), [`frame_theorem`](34-frame_theorem.md#frag-36234c5b)</sub>
+<sub>`frag:9d131795` · L848–851 · uses [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a), [`ainfLattice`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-ebcc57bb), [`frame_theorem`](34-frame_theorem.md#frag-36234c5b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -186,7 +191,7 @@ lemma tau_pow_jumpBound_smul_mem_kisinAinf_of_mem_ainfLattice {x : L.Ambient}
     (hx : x ∈ L.ainfLattice) : tau ^ L.jumpBound • x ∈ L.kisinAinf :=
   frame_theorem.tau_pow_smul_mem_kisinAinf x hx
 ```
-<sub>`frag:6e7a10f6` · L854–857 · uses [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`ainfLattice`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-ebcc57bb), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a), [`kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45), [`frame_theorem`](34-frame_theorem.md#frag-36234c5b)</sub>
+<sub>`frag:6e7a10f6` · L854–857 · uses [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`ainfLattice`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-ebcc57bb), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a), [`kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45), [`frame_theorem`](34-frame_theorem.md#frag-36234c5b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -216,7 +221,7 @@ lemma exists_span_eq_kisinModule_linearIndependent :
       LinearIndependent Ainf v :=
   frame_theorem.exists_span_eq_kisinModule_linearIndependent
 ```
-<sub>`frag:ad352aa6` · L860–869 · uses [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`kisinModule`](../Modules.lean/13-kisinModule-and-9-more.md#frag-ae7954d1), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45), [`frame_theorem`](34-frame_theorem.md#frag-36234c5b)</sub>
+<sub>`frag:ad352aa6` · L860–869 · uses [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`kisinModule`](../Modules.lean/13-kisinModule-and-9-more.md#frag-ae7954d1), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

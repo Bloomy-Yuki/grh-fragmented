@@ -39,9 +39,14 @@ content_hash: 908a56261de5
 
 **Depends on:**
 - [`SidePairing`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-53fe6f49) · `src/New/Congruences/Lifting/SidePoints.lean`
+- [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`Pairing.IsSafe`](../CupProductBound.lean/07-Pairing.wittPairing-and-3-more.md#frag-0b641186) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`gal_smul_mem_letterPart`](../../../../Lib/PadicHodge/Kisin/Modules.lean/26-gal_smul_mem_letterPart-and-3-more.md#frag-abf50c9c) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 
 **Used by:**
@@ -65,7 +70,7 @@ lemma isSafePath_refl {P : S.SidePairing S'} {κ : ℕ} (x : S.extensionLattice.
     (x' : S'.extensionLattice.Ambient) : P.IsSafePath κ x x x x' x' x' := by
   constructor <;> intro g <;> simp [IsSafe]
 ```
-<sub>`frag:ab269854` · L513–516 · uses [`SidePairing`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-53fe6f49), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`Pairing.IsSafe`](../CupProductBound.lean/07-Pairing.wittPairing-and-3-more.md#frag-0b641186)</sub>
+<sub>`frag:ab269854` · L513–516 · uses [`SidePairing`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-53fe6f49), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`Pairing.IsSafe`](../CupProductBound.lean/07-Pairing.wittPairing-and-3-more.md#frag-0b641186)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +93,7 @@ lemma smul_sub_mem_letterPart {x : S.extensionLattice.Ambient} (g : k.galMonoid)
     (hx : x ∈ S.extensionLattice.letterPart i) : g • x - x ∈ S.extensionLattice.letterPart i :=
   sub_mem ((gal_smul_mem_letterPart g).2 hx) hx
 ```
-<sub>`frag:23a34a08` · L519–521 · uses [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`gal_smul_mem_letterPart`](../../../../Lib/PadicHodge/Kisin/Modules.lean/26-gal_smul_mem_letterPart-and-3-more.md#frag-abf50c9c)</sub>
+<sub>`frag:23a34a08` · L519–521 · uses [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`gal_smul_mem_letterPart`](../../../../Lib/PadicHodge/Kisin/Modules.lean/26-gal_smul_mem_letterPart-and-3-more.md#frag-abf50c9c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

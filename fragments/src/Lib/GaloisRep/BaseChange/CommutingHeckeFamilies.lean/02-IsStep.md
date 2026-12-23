@@ -37,8 +37,8 @@ content_hash: 57a7f13256e8
 
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`principalIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`principalIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 
 **Used by:**
@@ -47,11 +47,20 @@ content_hash: 57a7f13256e8
 - [`New.GaloisRep.exists_isStepOfLocalChar`](../../../ClassField/Grunwald.lean/27-New.GaloisRep.exists_isStepOfLocalChar.md#frag-f19e2678) · `src/Lib/ClassField/Grunwald.lean`
 - [`IsStep.isClopen_kerCompNorm`, `IsStep.exists_gal_ne_one`](11-baseChangeGf_mem_stdLevel-and-6-more.md#frag-d844579e)
 - [`IsStepUnramifiedPlace.of_star`](../CongruenceLevelMatching.lean/15-IsStepUnramifiedPlace.of_star.md#frag-40cd63f1) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`eventually_mem_kerCompNorm_of_apply_localNorm_eq_one`](../CongruenceLevelMatching.lean/19-eventually_mem_kerCompNorm_of_apply_localNorm_eq_one.md#frag-45e7df67) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`exists_intAdeleMap_eq_isUnit_sub_star`](../CongruenceLevelMatching.lean/29-exists_intAdeleMap_eq_isUnit_sub_star.md#frag-ab0b8712) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`exists_isTameAtLevel_intAdeleMap`](../CongruenceLevelMatching.lean/34-exists_isTameAtLevel_intAdeleMap.md#frag-5ae3a93f) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
 - [`New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm`](../GlobalRoot.lean/06-New.IsStep.exists_isSelfAdjoint_of_mem_kerCompNorm.md#frag-c3029c50) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 - [`New.IsStep.exists_isSelfAdjoint_principalIdele_of_dvd_pow`](../GlobalRoot.lean/29-New.IsStep.exists_isSelfAdjoint_principalIdele_of_dvd_pow.md#frag-435c6846) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 - [`New.exists_global_root`](../GlobalRoot.lean/32-New.exists_global_root.md#frag-98ec1267) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 - [`iterate_adeleMap_apply`](../IwahoriEigenforms.lean/13-iterate_adeleMap_apply.md#frag-3ede781c) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`exists_local_norm_eq`](../IwahoriEigenforms.lean/14-exists_local_norm_eq.md#frag-ccd4c584) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`locMap_pow_finrank_eq_one`](../IwahoriEigenforms.lean/15-locMap_pow_finrank_eq_one.md#frag-e71b33a6) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`mem_range_locMap_of_locMap_eq_self`](../IwahoriEigenforms.lean/16-mem_range_locMap_of_locMap_eq_self.md#frag-9a3c583a) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`locMap_localNorm_eq_prod`](../IwahoriEigenforms.lean/17-locMap_localNorm_eq_prod.md#frag-2e204142) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`cocyclesSplit_comap_proIwahori`](../IwahoriEigenforms.lean/18-cocyclesSplit_comap_proIwahori.md#frag-12b36722) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`isMatchingPairAbove_proIwahori`](../IwahoriEigenforms.lean/20-isMatchingPairAbove_proIwahori.md#frag-bda5e7ef) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`isLocalMatching_proIwahori`](../IwahoriEigenforms.lean/21-isLocalMatching_proIwahori.md#frag-482253d0) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`isLocalMatching_empty`](../PrimeDegreeTransfer.lean/04-isLocalMatching_empty.md#frag-f0e1f4b5) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`IsMatched.isStepUnramifiedAt`](../PrimeDegreeTransfer.lean/16-IsMatched.isStepUnramifiedAt.md#frag-ce8dd382) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`isWeakBaseChange_of_forall_heckeSplit_eq_smul`](../PrimeDegreeTransfer.lean/20-isWeakBaseChange_of_forall_heckeSplit_eq_smul.md#frag-1fe9281d) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
@@ -59,6 +68,8 @@ content_hash: 57a7f13256e8
 - [`exists_eigenvector_of_isTransferLevel`](../PrimeDegreeTransfer.lean/27-exists_eigenvector_of_isTransferLevel.md#frag-fbf6a207) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`exists_isWeakBaseChange_of_matching`](../PrimeDegreeTransfer.lean/28-exists_isWeakBaseChange_of_matching.md#frag-74c118c6) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`galActionGL_apply`](../ShintaniLift.lean/05-galActionGL_apply.md#frag-cba65988) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
+- [`exists_ne_one_and_frobeniusAlgEquivOfAlgebraic_apply_eq`](../ShintaniLift.lean/07-exists_ne_one_and_frobeniusAlgEquivOfAlgebraic_apply_eq.md#frag-177f48c3) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
+- [`isLocalMatching_shintani`](../ShintaniLift.lean/08-isLocalMatching_shintani.md#frag-3129dbb8) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
 - [`IsStep.isNormRoot_of_one_side`](../StepMatchingPairs.lean/02-IsStep.isNormRoot_of_one_side.md#frag-f108ad4f) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
 - [`isMatchingPairAbove_of_mem_biInvariantPairs`](../StepMatchingPairs.lean/14-isMatchingPairAbove_of_mem_biInvariantPairs.md#frag-1ec101a6) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
 - [`exists_isHeckeStableMatching`](../StepMatchingPairs.lean/16-exists_isHeckeStableMatching.md#frag-c6b44a50) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
@@ -102,7 +113,7 @@ class IsStep [IsCMField E'] extends HasPrimitiveRoot5040 E, IsGalois E E',
   /-- Some integer of `E'` has trace `1` down to `E`. -/
   exists_trace_eq_one : ∃ c : 𝓞 E', Algebra.trace E E' c = 1
 ```
-<sub>`frag:b13ec257` · L61–77 · uses [`HasPrimitiveRoot5040`](../../../Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`principalIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a)</sub>
+<sub>`frag:b13ec257` · L61–77 · uses [`HasPrimitiveRoot5040`](../../../Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`principalIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

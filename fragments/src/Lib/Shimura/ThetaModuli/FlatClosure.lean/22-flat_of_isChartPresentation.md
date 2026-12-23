@@ -92,7 +92,7 @@ TODO(agent): one line saying what this block is.
   have h_spec : Flat (specMap ((u c).comp C)) := SpecMap_iff.mpr h_alg
   rwa [(hu c).specMap_comp_C] at h_spec
 ```
-<sub>`frag:bf5370dc` · L616–624 · uses [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca)</sub>
+<sub>`frag:bf5370dc` · L616–624 · uses [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -45,6 +45,7 @@ content_hash: 6c965dbd4085
 **Used by:**
 - [`IsComplexConj.cyclotomicChar_eq_neg_one`](09-IsComplexConj.cyclotomicChar_eq_neg_one.md#frag-05b8e162)
 - [`abelianLift_artinMap_principalIdele_eq_one_iff`](../ArtinReciprocity.lean/16-abelianLift_artinMap_principalIdele_eq_one_iff.md#frag-12b0cb7c) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
+- [`finite_cocycles_unramified_outside`](../../GreenbergWiles/SelmerLevels.lean/08-finite_cocycles_unramified_outside.md#frag-cc5cbe23) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`exists_isJacobiFamily`](../../../Cyclotomic/Stickelberger.lean/15-exists_isJacobiFamily.md#frag-dd4ee4f3) · `src/Lib/Cyclotomic/Stickelberger.lean`
 <!-- /frag:links -->
 

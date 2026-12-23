@@ -37,6 +37,8 @@ content_hash: f31808bdcade
 
 **Depends on:**
 - [`projOn`, `projReal`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`vacElem`, `𝒮`, `dataInner`, `ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`map_projOn_eq_const`](20-map_projOn_eq_const.md#frag-d689e3d1)
 - [`finHeisenbergOp_vacElem`](25-finHeisenbergOp_vacElem.md#frag-eb51987a)
@@ -61,6 +63,7 @@ content_hash: f31808bdcade
 - [`map_schrodingerOp_of_map_vacElem`](../../DualPair/GaloisLaw.lean/16-map_schrodingerOp_of_map_vacElem.md#frag-af1577e6) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
 - [`modDatum_factor`](../../DualPair/KernelLaws.lean/23-modDatum_factor.md#frag-2d14107b) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`slice_localDatum`](../../MixedModel/Slices.lean/19-slice_localDatum.md#frag-90da110a) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`namedVector_det_fromCols_eq_boxProd`](../../../../New/Determinant/Exchange/LargeTriple.lean/17-namedVector_det_fromCols_eq_boxProd.md#frag-19ad6228) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`namedVector_det_star_eq_vacElem`](../../../../New/Determinant/Exchange/LargeTriple.lean/18-namedVector_det_star_eq_vacElem.md#frag-5b578b1e) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`exists_projOn_eq_pairTheta_ne_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/04-exists_projOn_eq_pairTheta_ne_zero.md#frag-6c479fc4) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`isAdmissibleCombination_pointDatumY`](../../../../New/UpperBound/Seesaw/GoodDatum.lean/14-isAdmissibleCombination_pointDatumY.md#frag-e25ef83b) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
@@ -84,7 +87,7 @@ lemma projOn_vacElem : V.projOn S V.vacElem = V.vacElem :=
   V.map_projOn_eq_const 1 fun _ hy ↦
     finHeisenbergOp_vacElem (smul_mem_stdLattice (idem_mem_Ô S.conjClosure) hy)
 ```
-<sub>`frag:a602871a` · L513–516 · uses [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`map_projOn_eq_const`](20-map_projOn_eq_const.md#frag-d689e3d1), [`finHeisenbergOp_vacElem`](25-finHeisenbergOp_vacElem.md#frag-eb51987a), [`smul_mem_stdLattice`](../FiniteMultiplier.lean/16-_root_.New.latticeMeasure_stdLattice-and-3-more.md#frag-99db5864), [`idem_mem_Ô`](../../../Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-3de53e6b)</sub>
+<sub>`frag:a602871a` · L513–516 · uses [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`map_projOn_eq_const`](20-map_projOn_eq_const.md#frag-d689e3d1), [`finHeisenbergOp_vacElem`](25-finHeisenbergOp_vacElem.md#frag-eb51987a), [`smul_mem_stdLattice`](../FiniteMultiplier.lean/16-_root_.New.latticeMeasure_stdLattice-and-3-more.md#frag-99db5864), [`idem_mem_Ô`](../../../Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-3de53e6b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +110,7 @@ TODO(agent): one line saying what this block is.
 lemma projReal_vacElem : V.projReal V.vacElem = V.vacElem := by
   simpa using (V.dataInner_vacElem_smul_vacElem V.vacElem).symm
 ```
-<sub>`frag:632acf41` · L519–521 · uses [`projReal`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-b046fec5), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`dataInner_vacElem_smul_vacElem`](16-dataInner_vacElem_smul_vacElem.md#frag-8c4abb67)</sub>
+<sub>`frag:632acf41` · L519–521 · uses [`projReal`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-b046fec5), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`dataInner_vacElem_smul_vacElem`](16-dataInner_vacElem_smul_vacElem.md#frag-8c4abb67)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +134,7 @@ lemma dataInner_omega_left (g : G E s) (f f' : 𝒮 V) :
     V.dataInner (V.ω g f) f' = V.dataInner f (V.ω g⁻¹ f') := by
   simp [← V.dataInner_omega g f, rep_apply_apply]
 ```
-<sub>`frag:544310e1` · L524–527 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`dataInner`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`dataInner_omega`](../AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-e24ea380), [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8)</sub>
+<sub>`frag:544310e1` · L524–527 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`dataInner`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`dataInner_omega`](../AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-e24ea380), [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

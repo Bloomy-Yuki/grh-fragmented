@@ -38,6 +38,8 @@ content_hash: 5a128c23094d
 
 **Depends on:**
 - [`torsionAction`](02-torsionAction.md#frag-eda86673)
+- [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`divLattice`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-29eba787) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`mem_torsionPoints`](05-sizeAt_eq_normShift-and-1-more.md#frag-0b68171f)
 
@@ -59,7 +61,7 @@ TODO(agent): one line saying what this block is.
 themselves. -/
 lemma torsionAction_surjective (c : R) [NeZero c] : Surjective (h.torsionAction c) := by
 ```
-<sub>`frag:f61d95e9` · L132–134 · uses [`torsionAction`](02-torsionAction.md#frag-eda86673)</sub>
+<sub>`frag:f61d95e9` · L132–134 · uses [`torsionAction`](02-torsionAction.md#frag-eda86673), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +89,7 @@ TODO(agent): one line saying what this block is.
   have hmnx : (m * n) • (F c).inverse y ∈ L := by rwa [mul_smul]
   exact ⟨⟨(F c).inverse y, m * n, mul_ne_zero hm hn, hmnx⟩, Subtype.ext (by simp)⟩
 ```
-<sub>`frag:cf3ea9ca` · L136–143 · uses [`divLattice`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-29eba787), [`mem_torsionPoints`](05-sizeAt_eq_normShift-and-1-more.md#frag-0b68171f)</sub>
+<sub>`frag:cf3ea9ca` · L136–143 · uses [`divLattice`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-29eba787), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`mem_torsionPoints`](05-sizeAt_eq_normShift-and-1-more.md#frag-0b68171f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,8 @@ content_hash: d1b71efb5682
 - [`𝔸`, `toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.ext_adeleMatrix`](../../Unitary/WeakApproximation.lean/03-G.ext_adeleMatrix-and-1-more.md#frag-70066ef5) · `src/Lib/Adelic/Unitary/WeakApproximation.lean`
 - [`radicalElement_mul`](../../../Weil/MixedModel/IsotropicSplitting.lean/40-radicalElement_mul.md#frag-d77c6334) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
@@ -51,6 +53,7 @@ content_hash: d1b71efb5682
 - [`isContPeriodic_radicalCentre`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/03-isContPeriodic_radicalCentre.md#frag-9f1cb013) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`centreCoeff_radicalCentre_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/07-centreCoeff_radicalCentre_mul.md#frag-bdf8fdf7) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`centreCoeff_rat_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/08-centreCoeff_rat_mul.md#frag-3ebe8aaa) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`lineShift`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/17-lineShift.md#frag-551b01e5) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`lineShift_mul_lineShift_symm`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/21-lineShift_mul_lineShift_symm.md#frag-457191d7) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`partialMean_radicalCentre_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/27-partialMean_radicalCentre_mul.md#frag-d634c47b) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`radicalCentre_comp_fromBlocks`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/35-radicalCentre_comp_fromBlocks.md#frag-aaccf354) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
@@ -86,7 +89,7 @@ def radicalCentre : AddChar (Matrix p p (𝔸 E)) (G E s) where
   map_zero_eq_one' := ext_adeleMatrix (by simp [radicalElement])
   map_add_eq_mul' := by simp [radicalElement_mul]
 ```
-<sub>`frag:93fa8b64` · L391–398 · uses [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`G.ext_adeleMatrix`](../../Unitary/WeakApproximation.lean/03-G.ext_adeleMatrix-and-1-more.md#frag-70066ef5), [`radicalElement_mul`](../../../Weil/MixedModel/IsotropicSplitting.lean/40-radicalElement_mul.md#frag-d77c6334)</sub>
+<sub>`frag:93fa8b64` · L391–398 · uses [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`G.ext_adeleMatrix`](../../Unitary/WeakApproximation.lean/03-G.ext_adeleMatrix-and-1-more.md#frag-70066ef5), [`radicalElement_mul`](../../../Weil/MixedModel/IsotropicSplitting.lean/40-radicalElement_mul.md#frag-d77c6334)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

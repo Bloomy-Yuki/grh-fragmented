@@ -39,6 +39,7 @@ content_hash: ed7136d20f81
 
 **Depends on:**
 - [`IsLargeDegree`](17-IsLargeDegree.md#frag-6bab0fef)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`mul_pow_le_degree`](23-mul_pow_le_degree.md#frag-793035b6)
 - [`four_le_mul`](22-congruencePrecision_le_mul_log-and-3-more.md#frag-9c865080)
 - [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
@@ -61,7 +62,7 @@ TODO(agent): one line saying what this block is.
 lemma one_lt_degree (h_large : T.IsLargeDegree k n r θ) : 1 < n :=
   h_large.mul_pow_le_degree.trans_lt' (one_lt_pow₀ (by linarith [h_large.four_le_mul]) (by simp))
 ```
-<sub>`frag:43de635a` · L559–561 · uses [`IsLargeDegree`](17-IsLargeDegree.md#frag-6bab0fef), [`mul_pow_le_degree`](23-mul_pow_le_degree.md#frag-793035b6), [`four_le_mul`](22-congruencePrecision_le_mul_log-and-3-more.md#frag-9c865080)</sub>
+<sub>`frag:43de635a` · L559–561 · uses [`IsLargeDegree`](17-IsLargeDegree.md#frag-6bab0fef), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`mul_pow_le_degree`](23-mul_pow_le_degree.md#frag-793035b6), [`four_le_mul`](22-congruencePrecision_le_mul_log-and-3-more.md#frag-9c865080)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -84,7 +85,7 @@ TODO(agent): one line saying what this block is.
 lemma degree_lt_q (h_large : T.IsLargeDegree k n r θ) : n < T.q :=
   (lt_self_pow₀ h_large.one_lt_degree (by norm_num)).trans_le h_large.degree_pow_le
 ```
-<sub>`frag:53848580` · L564–566 · uses [`IsLargeDegree`](17-IsLargeDegree.md#frag-6bab0fef), [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c), [`one_lt_degree`](#frag-43de635a)</sub>
+<sub>`frag:53848580` · L564–566 · uses [`IsLargeDegree`](17-IsLargeDegree.md#frag-6bab0fef), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c), [`one_lt_degree`](#frag-43de635a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

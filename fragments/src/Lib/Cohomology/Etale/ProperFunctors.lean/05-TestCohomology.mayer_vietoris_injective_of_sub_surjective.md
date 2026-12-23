@@ -37,14 +37,15 @@ content_hash: 4f123e737b07
 **Source:** [`src/Lib/Cohomology/Etale/ProperFunctors.lean` L119–147](../../../../../../src/Lib/Cohomology/Etale/ProperFunctors.lean#L119-L147) · **File overview:** [ProperFunctors.lean](README.md)
 
 **Depends on:**
+- [`PointFunctor`, `locConstCoeff`, `testIncl`, `TestCohomology.map`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`locConstCoeff`, `testIncl`, `TestCohomology.map`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`H`, `freeAb`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`mayer_vietoris_shortExact`](../DenseSubfunctors.lean/03-mayer_vietoris_shortExact.md#frag-bd34ac31) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`contravariant`](../../../General/Algebra/LongExactSequences.lean/11-contravariant.md#frag-751c2904) · `src/Lib/General/Algebra/LongExactSequences.lean`
 - [`map_biprod_lift_neg_biprodAddEquiv_symm`](02-IsRelAffine.preimage-and-1-more.md#frag-6ade7fb4)
 - [`TestCohomology.prod_map_homOfLe_eq_comp`](04-TestCohomology.prod_map_homOfLe_eq_comp.md#frag-9ca14b0d)
 - [`TestCohomology.isCohomEquiv_sup_of_isCohomDense`](03-TestCohomology.isCohomEquiv_sup_of_isCohomDense.md#frag-b2589103)
+- [`LongExactSeq.f_injective_of_g_surjective`](../../../General/Algebra/LongExactSequences.lean/20-LongExactSeq.f_injective_of_g_surjective.md#frag-40c5d14a) · `src/Lib/General/Algebra/LongExactSequences.lean`
 
 **Used by:**
 - [`TestCohomology.mayer_vietoris_injective`](07-TestCohomology.mayer_vietoris_injective.md#frag-7f6ed507)
@@ -74,7 +75,7 @@ lemma TestCohomology.mayer_vietoris_injective_of_sub_surjective (hUW : U ≤ W) 
         map Λ (homOfLe inf_le_left) m x - map Λ (homOfLe inf_le_right) m y = z) :
     Injective ((map Λ (homOfLe hUW) n).prod (map Λ (homOfLe hVW) n)) := by
 ```
-<sub>`frag:5343d921` · L119–132 · uses [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`H`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`TestCohomology.map`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-090b4823)</sub>
+<sub>`frag:5343d921` · L119–132 · uses [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`H`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`TestCohomology.map`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-090b4823)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +109,7 @@ TODO(agent): one line saying what this block is.
   exact biprodAddEquiv.injective.comp
     (h_inj.comp (isCohomEquiv_sup_of_isCohomDense h_dense h_le n).injective)
 ```
-<sub>`frag:154af160` · L134–147 · uses [`testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`mayer_vietoris_shortExact`](../DenseSubfunctors.lean/03-mayer_vietoris_shortExact.md#frag-bd34ac31), [`contravariant`](../../../General/Algebra/LongExactSequences.lean/11-contravariant.md#frag-751c2904), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`map_biprod_lift_neg_biprodAddEquiv_symm`](02-IsRelAffine.preimage-and-1-more.md#frag-6ade7fb4), [`TestCohomology.prod_map_homOfLe_eq_comp`](04-TestCohomology.prod_map_homOfLe_eq_comp.md#frag-9ca14b0d), [`TestCohomology.isCohomEquiv_sup_of_isCohomDense`](03-TestCohomology.isCohomEquiv_sup_of_isCohomDense.md#frag-b2589103)</sub>
+<sub>`frag:154af160` · L134–147 · uses [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`mayer_vietoris_shortExact`](../DenseSubfunctors.lean/03-mayer_vietoris_shortExact.md#frag-bd34ac31), [`contravariant`](../../../General/Algebra/LongExactSequences.lean/11-contravariant.md#frag-751c2904), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`map_biprod_lift_neg_biprodAddEquiv_symm`](02-IsRelAffine.preimage-and-1-more.md#frag-6ade7fb4), [`TestCohomology.prod_map_homOfLe_eq_comp`](04-TestCohomology.prod_map_homOfLe_eq_comp.md#frag-9ca14b0d), [`TestCohomology.isCohomEquiv_sup_of_isCohomDense`](03-TestCohomology.isCohomEquiv_sup_of_isCohomDense.md#frag-b2589103) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

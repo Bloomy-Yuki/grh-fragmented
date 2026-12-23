@@ -41,12 +41,13 @@ content_hash: 4f77e82ff4a5
 
 **Depends on:**
 - [`LineBundle`](06-LineBundle.md#frag-b1f0541f)
-- [`mul`, `one`, `inv`](07-PointFn.pull-and-8-more.md#frag-1e13489c)
+- [`mul`, `one`, `inv`, `IsFrame`](07-PointFn.pull-and-8-more.md#frag-1e13489c)
 - [`LineBundle.picClass_eq_of_le`](44-LineBundle.picClass_eq_of_le.md#frag-2a778eb5)
 - [`LineBundle.picClass`](42-LineBundle.picClass.md#frag-2d22769b)
 - [`PointFn`](02-specMap-and-2-more.md#frag-53689701)
 - [`IsIsomorphic.refl`](33-IsIsomorphic.refl.md#frag-2bc2c9c4)
 - [`LineBundle.picClass_eq_iff`](43-LineBundle.picClass_eq_iff.md#frag-007ac90a)
+- [`IsFrame.comp_of_le`](37-IsFrame.comp_of_le.md#frag-9a5ba1df)
 
 **Used by:**
 - [`instance : AddCommGroup (Pic X)`](46-instance-Add-Pic-X-and-3-more.md#frag-b75d7eda)
@@ -66,7 +67,7 @@ lemma LineBundle.picClass_mul_assoc {μ : Type} (N : LineBundle X μ) :
     ((L.mul M).mul N).picClass = (L.mul (M.mul N)).picClass :=
   picClass_eq_of_le (fun a ↦ ((a.1, a.2.1), a.2.2)) (by simp [inf_assoc]) (by simp [mul_assoc])
 ```
-<sub>`frag:6adcdaa8` · L1009–1012 · uses [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`mul`](07-PointFn.pull-and-8-more.md#frag-1e13489c), [`LineBundle.picClass_eq_of_le`](44-LineBundle.picClass_eq_of_le.md#frag-2a778eb5)</sub>
+<sub>`frag:6adcdaa8` · L1009–1012 · uses [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`mul`](07-PointFn.pull-and-8-more.md#frag-1e13489c), [`LineBundle.picClass_eq_of_le`](44-LineBundle.picClass_eq_of_le.md#frag-2a778eb5), [`LineBundle.picClass`](42-LineBundle.picClass.md#frag-2d22769b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +90,7 @@ TODO(agent): one line saying what this block is.
 lemma LineBundle.picClass_mul_comm : (L.mul M).picClass = (M.mul L).picClass :=
   picClass_eq_of_le (fun a ↦ (a.2, a.1)) (by simp) (by simp [mul_comm])
 ```
-<sub>`frag:a27d19f8` · L1015–1017 · uses [`mul`](07-PointFn.pull-and-8-more.md#frag-1e13489c), [`LineBundle.picClass_eq_of_le`](44-LineBundle.picClass_eq_of_le.md#frag-2a778eb5)</sub>
+<sub>`frag:a27d19f8` · L1015–1017 · uses [`mul`](07-PointFn.pull-and-8-more.md#frag-1e13489c), [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`LineBundle.picClass_eq_of_le`](44-LineBundle.picClass_eq_of_le.md#frag-2a778eb5), [`LineBundle.picClass`](42-LineBundle.picClass.md#frag-2d22769b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +113,7 @@ TODO(agent): one line saying what this block is.
 lemma LineBundle.picClass_mul_one : (L.mul one).picClass = L.picClass :=
   picClass_eq_of_le (fun a ↦ (a, ())) (by simp) (by simp)
 ```
-<sub>`frag:e2c43c2e` · L1020–1022 · uses [`mul`](07-PointFn.pull-and-8-more.md#frag-1e13489c), [`one`](07-PointFn.pull-and-8-more.md#frag-ddc814c8), [`LineBundle.picClass`](42-LineBundle.picClass.md#frag-2d22769b), [`LineBundle.picClass_eq_of_le`](44-LineBundle.picClass_eq_of_le.md#frag-2a778eb5)</sub>
+<sub>`frag:e2c43c2e` · L1020–1022 · uses [`mul`](07-PointFn.pull-and-8-more.md#frag-1e13489c), [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`one`](07-PointFn.pull-and-8-more.md#frag-ddc814c8), [`LineBundle.picClass`](42-LineBundle.picClass.md#frag-2d22769b), [`LineBundle.picClass_eq_of_le`](44-LineBundle.picClass_eq_of_le.md#frag-2a778eb5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -138,7 +139,7 @@ lemma LineBundle.picClass_mul_inv :
   obtain ⟨u, hu⟩ : ∃ u : ι × ι → PointFn X, (L.mul L.inv).IsFrame u := IsIsomorphic.refl L
   exact picClass_eq_iff.2 ⟨u ∘ Prod.fst, hu.comp_of_le _ (fun _ ↦ inf_le_left) (by simp)⟩
 ```
-<sub>`frag:734c39f9` · L1025–1030 · uses [`mul`](07-PointFn.pull-and-8-more.md#frag-1e13489c), [`inv`](07-PointFn.pull-and-8-more.md#frag-2a11b451), [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`IsIsomorphic.refl`](33-IsIsomorphic.refl.md#frag-2bc2c9c4), [`LineBundle.picClass_eq_iff`](43-LineBundle.picClass_eq_iff.md#frag-007ac90a)</sub>
+<sub>`frag:734c39f9` · L1025–1030 · uses [`mul`](07-PointFn.pull-and-8-more.md#frag-1e13489c), [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`inv`](07-PointFn.pull-and-8-more.md#frag-2a11b451), [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`IsIsomorphic.refl`](33-IsIsomorphic.refl.md#frag-2bc2c9c4), [`LineBundle.picClass_eq_iff`](43-LineBundle.picClass_eq_iff.md#frag-007ac90a), [`IsFrame.comp_of_le`](37-IsFrame.comp_of_le.md#frag-9a5ba1df), [`LineBundle.picClass`](42-LineBundle.picClass.md#frag-2d22769b) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

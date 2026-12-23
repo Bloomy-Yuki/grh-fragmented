@@ -40,6 +40,11 @@ content_hash: c8ddc8863fc6
 - [`𝔸`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`thetaTerm`](../../DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-cc943f5b) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
+- [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`radicalCentre`](../../../Adelic/Witt/IwasawaDecomposition.lean/13-radicalCentre.md#frag-93fa8b64) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`stdAddChar`](../../../Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`pairWeil`](../../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -68,7 +73,7 @@ lemma thetaTerm_radicalCentre_mul (z : Matrix p p (𝔸 E)) (x : Matrix m p E) (
     D.thetaTerm V a b f (D.radicalCentre z * g) x h =
       stdAddChar E ((-H.j • (xᴴ * V.J * x)).map toAdele * z).trace * D.thetaTerm V a b f g x h := by
 ```
-<sub>`frag:ec4e26a3` · L215–220 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`thetaTerm`](../../DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-cc943f5b), [`radicalCentre`](../../../Adelic/Witt/IwasawaDecomposition.lean/13-radicalCentre.md#frag-93fa8b64), [`stdAddChar`](../../../Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
+<sub>`frag:ec4e26a3` · L215–220 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`thetaTerm`](../../DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-cc943f5b), [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +107,7 @@ TODO(agent): one line saying what this block is.
   -- The Heisenberg translation in `homSlice_radicalElement` is by the zero vector.
   simp [thetaTerm]
 ```
-<sub>`frag:1c6a4964` · L222–235 · uses [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`pairWeil`](../../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`radicalCentre`](../../../Adelic/Witt/IwasawaDecomposition.lean/13-radicalCentre.md#frag-93fa8b64), [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8), [`thetaTerm`](../../DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-cc943f5b), [`radicalCentre_apply`](11-radicalCentre_apply-and-1-more.md#frag-5a486e01), [`homSlice_radicalElement`](../../DualPair/MixedModel.lean/18-homSlice_radicalElement.md#frag-2272291d), [`Space.gram_at_point_eq_map`](../../MixedModel/IsotropicSplitting.lean/13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-13c6bb95)</sub>
+<sub>`frag:1c6a4964` · L222–235 · uses [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`pairWeil`](../../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`radicalCentre`](../../../Adelic/Witt/IwasawaDecomposition.lean/13-radicalCentre.md#frag-93fa8b64), [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

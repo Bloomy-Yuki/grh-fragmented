@@ -37,7 +37,9 @@ content_hash: 208c435d3a6a
 
 **Depends on:**
 - [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e) · `src/Lib/Weil/Unramified/SplitHecke.lean`
-- [`localIntGL`, `Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Gf`, `localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelAlgebra`](../LevelAlgebra.lean/04-levelAlgebra.md#frag-7c471df5) · `src/Lib/Adelic/TraceFormula/LevelAlgebra.lean`
 - [`offRep`, `localRep`](04-offRep-and-1-more.md#frag-dabfe93c)
 - [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
@@ -45,7 +47,6 @@ content_hash: 208c435d3a6a
 - [`offPlace`](../OffPlace.lean/02-offPlace.md#frag-cf0b7606) · `src/Lib/Adelic/TraceFormula/OffPlace.lean`
 - [`asAlgebraHom_mapDomain`](../LevelAlgebra.lean/02-asAlgebraHom_mapDomain.md#frag-35c04be5) · `src/Lib/Adelic/TraceFormula/LevelAlgebra.lean`
 - [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
 - [`commute_offAction_localAction`](13-commute_offAction_localAction.md#frag-8b4e6116)
@@ -71,7 +72,7 @@ lemma coe_offAction_apply (hK : maxCompactAt n w ≤ K) (hJ : J ≤ localIntGL n
   change ρ.asAlgebraHom (mapDomain (offPlace hw) (a : ℂ[Gf E n])) y = _
   rw [asAlgebraHom_mapDomain]
 ```
-<sub>`frag:b169b6da` · L191–197 · uses [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`levelAlgebra`](../LevelAlgebra.lean/04-levelAlgebra.md#frag-7c471df5), [`offRep`](04-offRep-and-1-more.md#frag-dabfe93c), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`cutLevel`](02-cutLevel-and-1-more.md#frag-a7d63c3d), [`offPlace`](../OffPlace.lean/02-offPlace.md#frag-cf0b7606), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +1 more</sub>
+<sub>`frag:b169b6da` · L191–197 · uses [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`levelAlgebra`](../LevelAlgebra.lean/04-levelAlgebra.md#frag-7c471df5), [`offRep`](04-offRep-and-1-more.md#frag-dabfe93c), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +98,7 @@ lemma coe_localAction_apply (hK : maxCompactAt n w ≤ K) (hJ : J ≤ localIntGL
   change ρ.asAlgebraHom (mapDomain (ofSplitPlace hw) (u : ℂ[GL n (LocField w)])) y = _
   rw [asAlgebraHom_mapDomain]
 ```
-<sub>`frag:8a7c6409` · L200–205 · uses [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`levelAlgebra`](../LevelAlgebra.lean/04-levelAlgebra.md#frag-7c471df5), [`localRep`](04-offRep-and-1-more.md#frag-f8fb237b), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`cutLevel`](02-cutLevel-and-1-more.md#frag-a7d63c3d), [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) +1 more</sub>
+<sub>`frag:8a7c6409` · L200–205 · uses [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`levelAlgebra`](../LevelAlgebra.lean/04-levelAlgebra.md#frag-7c471df5), [`localRep`](04-offRep-and-1-more.md#frag-f8fb237b), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -51,8 +51,14 @@ content_hash: 273464f15ac3
 - [`SiegelWeil.isSharp_vacuumDatum_of_mul_eq_one`](../../../SiegelWeil/RallisInner/SharpData.lean/23-SiegelWeil.isSharp_vacuumDatum_of_mul_eq_one.md#frag-e6f5ab7f) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`realConv_holMinorsPi_eq_zero_of_lift_eq_zero`](../../../SiegelWeil/Reproduction.lean/08-realConv_holMinorsPi_eq_zero_of_lift_eq_zero.md#frag-db9a637a) · `src/Lib/SiegelWeil/Reproduction.lean`
 - [`mul_modKernel_mem_rapidFunctions`](../../../Weil/DualPair/HolomorphicData.lean/10-mul_modKernel_mem_rapidFunctions.md#frag-fee57dcb) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
+- [`lastPathLevel`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/24-lastPathLevel.md#frag-38fec8f9) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`levelOfSubgroup_bot_le_triangleBaseLevel`](../../../../New/Determinant/Chain/TriangleLifts.lean/18-triangleBaseLevel_le_stdLevel-and-2-more.md#frag-e6c5eafb) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`hasLevel_triangleNegEquiv`](../../../../New/Determinant/Chain/TriangleLifts.lean/19-hasLevel_triangleNegEquiv.md#frag-69b6294a) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`isSharp_pointDatum`](../../../../New/Determinant/Chain/TriangleLifts.lean/21-isSharp_pointDatum.md#frag-dc085273) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`rowFixingLevel`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/14-kernelVector-and-1-more.md#frag-ef045309) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`stdClassSum_tower`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/12-stdClassSum_tower.md#frag-fe93027f) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
 - [`stdClassSum_rowStabilizer_eq`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/17-stdClassSum_rowStabilizer_eq.md#frag-3e748f3f) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
+- [`card_GL_levelModulus`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/58-card_GL_levelModulus.md#frag-444c0276) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 <!-- /frag:links -->
 
 <a id="frag-692a6cb3"></a>

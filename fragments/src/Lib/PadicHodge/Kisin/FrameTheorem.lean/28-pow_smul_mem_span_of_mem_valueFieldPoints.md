@@ -38,6 +38,10 @@ content_hash: 72ee91b7e8d5
 
 **Depends on:**
 - [`Frame`](08-Frame.md#frag-c5f5b98d)
+- [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Ambient`, `forms`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`valueFieldPoints`](../Modules.lean/12-valueFieldPoints.md#frag-ee0a8f78) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`frobKisinAinf`](../Modules.lean/13-kisinModule-and-9-more.md#frag-481c0133) · `src/Lib/PadicHodge/Kisin/Modules.lean`
@@ -85,7 +89,7 @@ private lemma pow_smul_mem_span_of_mem_valueFieldPoints (F : Frame L) {l A δ : 
       {y ∈ L.valueFieldPoints (L.frobKisinAinf l) |
         ∀ μ ∈ L.forms, ∀ g : k.subgroup, toGp g.val • μ y - μ y ∈ hodgeFil A} := by
 ```
-<sub>`frag:bcb686df` · L605–613 · uses [`Frame`](08-Frame.md#frag-c5f5b98d), [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`valueFieldPoints`](../Modules.lean/12-valueFieldPoints.md#frag-ee0a8f78), [`frobKisinAinf`](../Modules.lean/13-kisinModule-and-9-more.md#frag-481c0133), [`forms`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-dfd51aea), [`hodgeFil`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e)</sub>
+<sub>`frag:bcb686df` · L605–613 · uses [`Frame`](08-Frame.md#frag-c5f5b98d), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`valueFieldPoints`](../Modules.lean/12-valueFieldPoints.md#frag-ee0a8f78), [`frobKisinAinf`](../Modules.lean/13-kisinModule-and-9-more.md#frag-481c0133) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -139,7 +143,7 @@ TODO(agent): one line saying what this block is.
     ← IsScalarTower.algebraMap_apply, sum_add_distrib, phiInvToBdR] using
     sub_mem (smul_mem_hodgeFil (toGp g) h_err) h_err
 ```
-<sub>`frag:b6e79942` · L615–648 · uses [`span_phi_pow_smul_n_eq_valueFieldPoints`](26-span_phi_pow_smul_n_eq_valueFieldPoints.md#frag-defd8f39), [`radius_lemma`](../../RadiusLemma.lean/20-radius_lemma.md#frag-b3947036), [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`basisValues`](../Modules.lean/29-basisValues.md#frag-6774cb58), [`frobPowToBdR`](07-frobPowToBdR.md#frag-9733f800), [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) +14 more</sub>
+<sub>`frag:b6e79942` · L615–648 · uses [`span_phi_pow_smul_n_eq_valueFieldPoints`](26-span_phi_pow_smul_n_eq_valueFieldPoints.md#frag-defd8f39), [`radius_lemma`](../../RadiusLemma.lean/20-radius_lemma.md#frag-b3947036), [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`basisValues`](../Modules.lean/29-basisValues.md#frag-6774cb58), [`frobPowToBdR`](07-frobPowToBdR.md#frag-9733f800) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

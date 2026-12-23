@@ -39,8 +39,10 @@ content_hash: 78d4c2c18fd8
 **Depends on:**
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`latticeMiddle`, `GFin`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`toPlaces`](04-entrySet-and-1-more.md#frag-660b8e06)
 - [`IsIntegralOff`](02-IsIntegralOff-and-2-more.md#frag-5c54a2bd)
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -56,6 +58,7 @@ content_hash: 78d4c2c18fd8
 - [`IsIntMatrix.one`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-51e5f82d) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`mem_intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`mem_besselU`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-aff91f5c) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
+- [`mem_floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/13-mem_floorGroup.md#frag-065e3ac3) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
 - [`range_toPlaces_latticeStabilizer`](../../Frames/FixedLines.lean/08-range_toPlaces_latticeStabilizer.md#frag-5aca3187) · `src/New/Spanning/Frames/FixedLines.lean`
@@ -84,7 +87,7 @@ theorem exists_isIntegralOff_toPlaces_eq (y : U (S.latticeMiddle (LocProd T)).sp
       (y ∈ besselU → x ∈ besselU) ∧
       (y ∈ besselH → x ∈ besselH) := by
 ```
-<sub>`frag:49862f3f` · L189–196 · uses [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`toPlaces`](04-entrySet-and-1-more.md#frag-660b8e06), [`IsIntegralOff`](02-IsIntegralOff-and-2-more.md#frag-5c54a2bd)</sub>
+<sub>`frag:49862f3f` · L189–196 · uses [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`toPlaces`](04-entrySet-and-1-more.md#frag-660b8e06) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -159,7 +162,7 @@ TODO(agent): one line saying what this block is.
     exact ⟨fun hy ↦ mem_besselU.2 fun i j h ↦ h_entry i j (mem_besselU.1 hy i j h),
       fun hy ↦ mem_floorGroup.2 fun i j h ↦ h_entry i j (mem_floorGroup.1 hy i j h)⟩
 ```
-<sub>`frag:47cee502` · L198–252 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adeleOfLocal`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/04-adeleOfLocal.md#frag-d5624d68), [`New.unitsMapNonUnital`](../../../../Lib/General/Measure/HaarModulus.lean/02-New.unitsMapNonUnital.md#frag-9580f066), [`GFin`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50) +10 more</sub>
+<sub>`frag:47cee502` · L198–252 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adeleOfLocal`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/04-adeleOfLocal.md#frag-d5624d68), [`New.unitsMapNonUnital`](../../../../Lib/General/Measure/HaarModulus.lean/02-New.unitsMapNonUnital.md#frag-9580f066), [`GFin`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-8e207ca9) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

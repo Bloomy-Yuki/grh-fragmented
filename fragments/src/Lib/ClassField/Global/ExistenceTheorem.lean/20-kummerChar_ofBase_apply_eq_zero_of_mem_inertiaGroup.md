@@ -50,6 +50,7 @@ content_hash: c5833d690230
 - [`kummerChar_apply_eq_zero_iff`](17-kummerChar_apply_eq_zero_iff.md#frag-1f48e258)
 - [`val_unitsRep`](../../GaloisCohomology/KummerCyclicClasses.lean/04-val_ofNeZero-and-2-more.md#frag-1eff1ae7) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`inertia_fixes_root_of_unit`](../../Places/TameInertia.lean/03-inertia_fixes_root_of_unit.md#frag-2d396de0) · `src/Lib/ClassField/Places/TameInertia.lean`
+- [`valuation_natCast_eq_one_iff`, `valuationVia_eq_one_iff`](../../Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-9857e52f) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`val_pow_eq_algebraMap_of_nsmul_eq_ofBase`](19-val_pow_eq_algebraMap_of_nsmul_eq_ofBase.md#frag-8013ef88)
 
 **Used by:**
@@ -102,7 +103,7 @@ TODO(agent): one line saying what this block is.
     (val_pow_eq_algebraMap_of_nsmul_eq_ofBase hr) (h_place.valuationVia_eq_one_iff.mpr hx_unit)
     (smul_algebraMap g (x : K))
 ```
-<sub>`frag:192ec5f1` · L504–510 · uses [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5), [`exists_nsmul`](../../GaloisCohomology/KummerCyclicClasses.lean/05-exists_nsmul.md#frag-76664a9e), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`placeOver`](../../GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289), [`FinPlace.isPlaceOver_placeOver`](../../Places/ValuationSubrings.lean/11-FinPlace.isPlaceOver_placeOver.md#frag-a058cfc1), [`kummerChar_apply_eq_zero_iff`](17-kummerChar_apply_eq_zero_iff.md#frag-1f48e258) +3 more</sub>
+<sub>`frag:192ec5f1` · L504–510 · uses [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5), [`exists_nsmul`](../../GaloisCohomology/KummerCyclicClasses.lean/05-exists_nsmul.md#frag-76664a9e), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`placeOver`](../../GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289), [`FinPlace.isPlaceOver_placeOver`](../../Places/ValuationSubrings.lean/11-FinPlace.isPlaceOver_placeOver.md#frag-a058cfc1), [`kummerChar_apply_eq_zero_iff`](17-kummerChar_apply_eq_zero_iff.md#frag-1f48e258) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

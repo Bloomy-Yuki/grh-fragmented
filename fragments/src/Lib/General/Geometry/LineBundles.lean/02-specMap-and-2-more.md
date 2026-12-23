@@ -70,7 +70,9 @@ content_hash: d8e97d2ddccc
 - [`frobeniusTwist`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/22-frobeniusTwist.md#frag-d0cca927) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`IsTwistedReduction`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/23-IsTwistedReduction.md#frag-c06fcb71) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`exists_isTwistedReduction`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/24-exists_isTwistedReduction.md#frag-d2ae276c) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`IsTwistedReduction.surjective`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/26-IsTwistedReduction.surjective.md#frag-8120f0bd) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`IsTwistedReduction.pull_picClass_eq_nsmul`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/25-IsTwistedReduction.pull_picClass_eq_nsmul.md#frag-21dfb5fd) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`IsTwistedReduction.surjective`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/26-IsTwistedReduction.surjective.md#frag-dd79cbd8) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`IsTwistedReduction.comp_nsmul_id_eq_zero`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/27-IsTwistedReduction.comp_nsmul_id_eq_zero.md#frag-c2fc4e42) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`exists_isTwistedReduction_isIsogeny`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/28-exists_isTwistedReduction_isIsogeny.md#frag-7f307cf9) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`IsTwistedReduction.exists_comp_eq_smul`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/29-IsTwistedReduction.exists_comp_eq_smul.md#frag-a49f5a9f) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`IsTwistedReduction.eq_of_conj_pow_smul_factors`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/30-IsTwistedReduction.eq_of_conj_pow_smul_factors.md#frag-ca8185b0) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
@@ -150,7 +152,7 @@ content_hash: d8e97d2ddccc
 - [`ofSection_map`](18-ofSection_map.md#frag-604965af)
 - [`landsIn_fromSpecStalk`, `map_evalSection_fromSpec`, `point_eq_of_ofSection_eq`](19-landsIn_fromSpecStalk-and-2-more.md#frag-b54e8811)
 - [`landsIn_basicOpen`](22-landsIn_basicOpen.md#frag-c9d00754)
-- [`exists_ofSection`, `mul`](25-exists_ofSection-and-3-more.md#frag-2e0e2fc3)
+- [`exists_ofSection`, `mul`, `pull`, `mono`](25-exists_ofSection-and-3-more.md#frag-2e0e2fc3)
 - [`ext_of_dominant_of_isOpenCover`](26-ext_of_dominant_of_isOpenCover.md#frag-e6b3c22e)
 - [`ext_of_dominant`](27-ext_of_dominant.md#frag-c4af13d8)
 - [`transition_mul_transition`, `isUnit_transition`](28-transition_mul_transition-and-3-more.md#frag-14737829)
@@ -238,7 +240,8 @@ content_hash: d8e97d2ddccc
 - [`LineBundle.IsProjEmbedding.compactSpace_complexPoint`](../../../Shimura/Uniformisation/LieExponential.lean/20-LineBundle.IsProjEmbedding.compactSpace_complexPoint.md#frag-17aec946) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
 - [`holomorphicAt_of_analyticAt_chart_comp`](../../../Shimura/Uniformisation/LieExponential.lean/22-holomorphicAt_of_analyticAt_chart_comp.md#frag-61a4b1ef) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
 - [`stalk_eq_zero_of_forall_factor`](../GeometricPoints.lean/18-stalk_eq_zero_of_forall_factor.md#frag-24a134d9) · `src/Lib/General/Geometry/GeometricPoints.lean`
-- [`IsIsomorphic.exists_isFrame`](34-IsIsomorphic.exists_isFrame-and-2-more.md#frag-7771642d)
+- [`IsIsomorphic.exists_isFrame`, `IsSection.pull`, `IsFrame.pull`](34-IsIsomorphic.exists_isFrame-and-2-more.md#frag-7771642d)
+- [`IsFrame.inv`](35-IsFrame.inv.md#frag-a6b2e608)
 - [`IsIsomorphic.mul`](38-IsIsomorphic.mul.md#frag-1743fa41)
 - [`LineBundle.picClass_mul_inv`](45-LineBundle.picClass_mul_assoc-and-3-more.md#frag-734c39f9)
 - [`LineBundle.exists_isFrame_of_picClass_eq_zero`](47-LineBundle.picClass_mul-and-3-more.md#frag-26029812)

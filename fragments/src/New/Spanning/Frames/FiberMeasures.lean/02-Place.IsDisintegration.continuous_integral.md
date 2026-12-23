@@ -38,9 +38,11 @@ content_hash: 11b71d3091ce
 
 **Depends on:**
 - [`IsDisintegration`](../../../../Lib/General/Measure/QuadricDisintegration.lean/13-IsDisintegration.md#frag-233cecf4) · `src/Lib/General/Measure/QuadricDisintegration.lean`
+- [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`IsDisintegration.isFiniteMeasureOnCompacts`](../../../../Lib/General/Measure/QuadricDisintegration.lean/25-IsDisintegration.isFiniteMeasureOnCompacts.md#frag-93f8ecad) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`continuous_lastEntryDensity`](../TopFloor.lean/24-continuous_lastEntryDensity.md#frag-7dccfdde) · `src/New/Spanning/Frames/TopFloor.lean`
 <!-- /frag:links -->
 
 <a id="frag-e767b2aa"></a>
@@ -60,7 +62,7 @@ lemma Place.IsDisintegration.continuous_integral {μ : Measure (ι → A)} {J : 
     (hf : Continuous f) (h_supp : HasCompactSupport f) :
     Continuous fun b : skewAdjoint A ↦ ∫ x : ι → A, f x ∂l b := by
 ```
-<sub>`frag:e767b2aa` · L46–52 · uses [`IsDisintegration`](../../../../Lib/General/Measure/QuadricDisintegration.lean/13-IsDisintegration.md#frag-233cecf4)</sub>
+<sub>`frag:e767b2aa` · L46–52 · uses [`IsDisintegration`](../../../../Lib/General/Measure/QuadricDisintegration.lean/13-IsDisintegration.md#frag-233cecf4), [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

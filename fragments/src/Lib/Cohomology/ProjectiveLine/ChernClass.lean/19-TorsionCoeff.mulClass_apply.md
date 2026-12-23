@@ -37,8 +37,11 @@ content_hash: 93a7baaf7af9
 
 **Depends on:**
 - [`HasFlatValues`](../../Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`tateModule`](04-tateModule.md#frag-783af17f)
+- [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`TorsionCoeff`](../../TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`TorsionCoeff.mulClass`](18-TorsionCoeff.mulClass.md#frag-4bddb45f)
 - [`TotalH.comp`](../../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`map`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
@@ -66,7 +69,7 @@ lemma TorsionCoeff.mulClass_apply [HasFlatValues S] (ξ : TotalH P (tateModule g
       (mapThenComp (abTensor.flip (tateModule g)) M.tateAction.toTotalH y) :=
   rfl
 ```
-<sub>`frag:3fff4596` · L392–396 · uses [`HasFlatValues`](../../Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1), [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`tateModule`](04-tateModule.md#frag-783af17f), [`TorsionCoeff.mulClass`](18-TorsionCoeff.mulClass.md#frag-4bddb45f), [`TotalH.comp`](../../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`map`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`abTensor`](../../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054), [`mapThenComp`](../../Hodge/CupProduct.lean/15-mapThenComp.md#frag-e4e0cfdb) +1 more</sub>
+<sub>`frag:3fff4596` · L392–396 · uses [`HasFlatValues`](../../Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`tateModule`](04-tateModule.md#frag-783af17f), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`TorsionCoeff`](../../TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4), [`TorsionCoeff.mulClass`](18-TorsionCoeff.mulClass.md#frag-4bddb45f), [`TotalH.comp`](../../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

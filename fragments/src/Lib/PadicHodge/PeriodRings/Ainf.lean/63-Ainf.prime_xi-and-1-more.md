@@ -40,18 +40,24 @@ content_hash: 4b6826717d18
 - [`not_p_dvd_xi`, `theta_eq_zero_iff_xi_dvd`](50-not_p_dvd_tau-and-4-more.md#frag-f927038c)
 - [`theta`](03-FrobGal-and-5-more.md#frag-1a4bae68)
 - [`theta_xi`](45-theta_xi.md#frag-cc567be4)
+- [`Gp`](../AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`associated_smul_of_dvd`, `theta_smul`](37-frobEnd_eq_frobenius-and-9-more.md#frag-95986462)
 - [`tau_dvd_of_theta_frobEnd`](58-tau_dvd_of_theta_frobEnd-and-1-more.md#frag-7f0e620d)
 - [`smul_frobEnd`](23-smul_frobEnd.md#frag-ff34c960)
 - [`frobEnd_tau`, `theta_iterate_frobEnd_mu`](43-frobEnd_bijective-and-6-more.md#frag-98a7b97f)
 
 **Used by:**
+- [`not_isUnit_pFlat`](../../../PadicComparison/Descent/TestCategory.lean/33-pFlat_ne_zero-and-2-more.md#frag-bd8c3ce4) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`dvd_of_dvd_E_pow_mul`](../../Kisin/Bicommutant.lean/30-dvd_of_dvd_E_pow_mul.md#frag-cc1a7a85) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
+- [`instance : NeZero c.e`](../../Kisin/Charts.lean/15-instance-NeZero-c.e.md#frag-ac55a683) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`E_ne_zero`](../../Kisin/PeriodMatrixBasis.lean/11-E_ne_zero-and-1-more.md#frag-9bbdcc3d) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`dvd_dotProduct_of_spanning`](../../Kisin/PeriodMatrixBasis.lean/25-dvd_dotProduct_of_spanning.md#frag-e7048d11) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`instance : IsAdicComplete (span {↑p, xi}) Ainf`](67-instance-IsAdicComplete-span-p-xi-Ainf.md#frag-456b7cc7)
 - [`BdRPlus.prime_xi`](../CrystallineRings.lean/47-BdRPlus.prime_xi.md#frag-1784b7b5) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`instance : IsDomain BdRPlus`](../CrystallineRings.lean/48-instance-IsDomain-BdRPlus.md#frag-2c29f4f9) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`New.Period.xi_pow_dvd_of_algebraMap_BPlus_dvd`](../CrystallineRings.lean/52-New.Period.xi_pow_dvd_of_algebraMap_BPlus_dvd.md#frag-2ba3b563) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`New.Period.exists_Ainf_eq_of_contraction`](../CrystallineRings.lean/53-New.Period.exists_Ainf_eq_of_contraction.md#frag-8b9a52b8) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`mu_sq_dvd_smul_mu_sub`](../DeRhamPeriods.lean/04-mu_sq_dvd_smul_mu_sub.md#frag-a629c802) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`Bmax.exists_coe_eq_sub`](../DeRhamPeriods.lean/23-Bmax.exists_coe_eq_sub.md#frag-f0a59455) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`smul_mem_kisinAinf`](../../Kisin/FrameTheorem.lean/44-smul_mem_kisinAinf.md#frag-da95811f) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`IsChartOf.exists_isPeriodMatrixOf`](../../Kisin/PeriodMatrixBasis.lean/40-IsChartOf.exists_isPeriodMatrixOf.md#frag-222f40f5) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
@@ -101,7 +107,7 @@ lemma associated_smul_tau : Associated (g • tau) tau := by
   rw [← Commute.iterate_right (smul_frobEnd g'), theta_smul, iterate_succ_apply, frobEnd_tau,
     theta_iterate_frobEnd_mu, smul_zero]
 ```
-<sub>`frag:06032463` · L1113–1118 · uses [`tau`](12-tau-and-2-more.md#frag-4f1b2492), [`associated_smul_of_dvd`](37-frobEnd_eq_frobenius-and-9-more.md#frag-95986462), [`tau_dvd_of_theta_frobEnd`](58-tau_dvd_of_theta_frobEnd-and-1-more.md#frag-7f0e620d), [`smul_frobEnd`](23-smul_frobEnd.md#frag-ff34c960), [`theta_smul`](37-frobEnd_eq_frobenius-and-9-more.md#frag-c807838a), [`frobEnd_tau`](43-frobEnd_bijective-and-6-more.md#frag-98a7b97f), [`theta_iterate_frobEnd_mu`](43-frobEnd_bijective-and-6-more.md#frag-7b0fdfbf)</sub>
+<sub>`frag:06032463` · L1113–1118 · uses [`Gp`](../AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`tau`](12-tau-and-2-more.md#frag-4f1b2492), [`associated_smul_of_dvd`](37-frobEnd_eq_frobenius-and-9-more.md#frag-95986462), [`tau_dvd_of_theta_frobEnd`](58-tau_dvd_of_theta_frobEnd-and-1-more.md#frag-7f0e620d), [`smul_frobEnd`](23-smul_frobEnd.md#frag-ff34c960), [`theta_smul`](37-frobEnd_eq_frobenius-and-9-more.md#frag-c807838a), [`frobEnd_tau`](43-frobEnd_bijective-and-6-more.md#frag-98a7b97f), [`theta_iterate_frobEnd_mu`](43-frobEnd_bijective-and-6-more.md#frag-7b0fdfbf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -53,11 +53,13 @@ content_hash: d3e06b07f325
 - [`mem_levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-e1002804) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`inf_trivialOn_le_levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/21-inf_trivialOn_le_levelOf-and-1-more.md#frag-b1dfc331) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
+- [`LevelForm.algFormRep_eq_self_of_mem`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/21-LevelForm.algFormRep_eq_self_of_mem-and-1-more.md#frag-1a9c1976) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`heckeSplit`](../../../../Lib/Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`heckePolyOp`](../../../../Lib/Weil/Unramified/SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-28dd49d4) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`heckeSplit_mem_of_heckePolyOp`](../../../../Lib/Weil/Unramified/SplitHecke.lean/23-heckeSplit_mem_of_heckePolyOp.md#frag-30f5fc59) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`le_span_isSphericalOff`](../../../../Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean/31-le_span_isSphericalOff.md#frag-91b06512) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 - [`exists_isotypic_of_isSphericalOff`](../../../../Lib/GaloisRep/Main/AllRanks.lean/24-exists_isotypic_of_isSphericalOff.md#frag-9f6caeae) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`Space.formTranslation`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 
 **Used by:**
 - [`typeProjection_sub_starProjection_mem`](../DenominatorBound.lean/19-typeProjection_sub_starProjection_mem.md#frag-cf331387) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
@@ -141,7 +143,7 @@ end HeckeStableSubspaces
 
 end New.Selmer
 ```
-<sub>`frag:773302e1` · L492–526 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`detExp`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-e88664d9), [`LevelForm.toSmoothForm`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/24-LevelForm.toSmoothForm.md#frag-38880072), [`levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) +10 more</sub>
+<sub>`frag:773302e1` · L492–526 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`detExp`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-e88664d9), [`LevelForm.toSmoothForm`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/24-LevelForm.toSmoothForm.md#frag-38880072), [`levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

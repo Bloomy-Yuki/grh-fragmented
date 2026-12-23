@@ -38,6 +38,9 @@ content_hash: 8fc2a52733b9
 
 **Depends on:**
 - [`formsOfLevel`](07-repOff-and-2-more.md#frag-a63a3713)
+- [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca)
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`mem_levelOf`, `levelOf_le_stdLevel`](../../Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-0f091f93) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
@@ -47,6 +50,7 @@ content_hash: 8fc2a52733b9
 - [`exists_diagOp_mem_ellIntegralForms`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/16-exists_diagOp_mem_ellIntegralForms.md#frag-96ac21bb) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
 - [`exists_ellVal_le_and_diagOp_mem_ellIntegralForms`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/17-exists_ellVal_le_and_diagOp_mem_ellIntegralForms.md#frag-3118872d) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`diagOp_typeProjection_eq_zero_of_mem_span`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/32-diagOp_typeProjection_eq_zero_of_mem_span.md#frag-32e09be8) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_linearMap_eq_smul_mem_integralForms`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/33-exists_linearMap_eq_smul_mem_integralForms.md#frag-15d42d92) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`heckeAction_mul_norm_mul_eq_zero`](../../../New/Congruences/FirstOrder/TiedTraces.lean/33-heckeAction_mul_norm_mul_eq_zero.md#frag-da9d9237) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 <!-- /frag:links -->
 
@@ -72,7 +76,7 @@ end BaseLevel
 
 end New.Patching
 ```
-<sub>`frag:fd3a27e5` · L226–237 · uses [`formsOfLevel`](07-repOff-and-2-more.md#frag-a63a3713), [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`mem_levelOf`](../../Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-0f091f93), [`levelOf_le_stdLevel`](../../Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-5ee67208), [`levelSpace_anti`](../../Adelic/Hecke/Basic.lean/14-heckeFun_eq_sum_toFinset-and-2-more.md#frag-0edd7c92)</sub>
+<sub>`frag:fd3a27e5` · L226–237 · uses [`formsOfLevel`](07-repOff-and-2-more.md#frag-a63a3713), [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`mem_levelOf`](../../Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-0f091f93), [`levelOf_le_stdLevel`](../../Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-5ee67208) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

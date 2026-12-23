@@ -40,7 +40,8 @@ content_hash: 8c5672f04ef1
 - [`principalMinor`](../HermitianMatrices.lean/05-principalMinor.md#frag-0640c3e0) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 - [`Matrix.IsAccretive.det_ne_zero`](../../Analysis/GaussianIntegral.lean/06-Matrix.PosDef.isAccretive-and-1-more.md#frag-5a4e70c2) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`splittingIntegral_mul_conjTranspose_mul`](../../../DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/13-splittingIntegral_mul_conjTranspose_mul.md#frag-9724e1a3) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-e71a0345"></a>

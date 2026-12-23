@@ -39,6 +39,7 @@ content_hash: 1f9018c572ab
 **Depends on:**
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.supportedOn`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`pairWeil`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`charW`, `blockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-3aa37406) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
@@ -52,6 +53,7 @@ content_hash: 1f9018c572ab
 - [`blockDatum_val`](68-blockDatum_val.md#frag-02c5f556)
 - [`pairWeil_schrodingerOp_of_mem_supportedOn`](../../../../Lib/Weil/DualPair/FiniteAction.lean/11-pairWeil_schrodingerOp_of_mem_supportedOn.md#frag-388619b5) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 - [`isConjDisjoint_places`](65-isConjDisjoint_places.md#frag-e6dc4162)
+- [`AutChar.spaceChar`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
 - [`descentPairing_translatedBlockFn_eq_zero`](70-descentPairing_translatedBlockFn_eq_zero.md#frag-50e10f59)
@@ -78,7 +80,7 @@ lemma exists_pairWeil_blockDatum_eq_smul {A : Gf E r} (hA : A ∈ supportedOn r 
       c • schrodingerOp (O.W.hom (stdSpace E n)) O.places (O.translatedBlockFn A)
         (vacElem (O.W.hom (stdSpace E n))) := by
 ```
-<sub>`frag:a15a44ee` · L1262–1272 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`pairWeil`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`charW`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-3aa37406), [`blockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-664f59f6), [`schrodingerOp`](../../../../Lib/Weil/MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`translatedBlockFn`](46-translatedBlockFn.md#frag-3cf9fc98) +1 more</sub>
+<sub>`frag:a15a44ee` · L1262–1272 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`pairWeil`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`charW`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-3aa37406), [`blockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-664f59f6), [`schrodingerOp`](../../../../Lib/Weil/MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +108,7 @@ TODO(agent): one line saying what this block is.
   unfold translatedBlockFn
   simp
 ```
-<sub>`frag:d8ac912d` · L1274–1281 · uses [`isSchwartzBruhat_residueDatum_residueBlockDatum`](47-isSchwartzBruhat_residueDatum_residueBlockDatum.md#frag-709b1a26), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`detOn`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-abe72652), [`ideleAbs`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`blockDatum_val`](68-blockDatum_val.md#frag-02c5f556), [`pairWeil_schrodingerOp_of_mem_supportedOn`](../../../../Lib/Weil/DualPair/FiniteAction.lean/11-pairWeil_schrodingerOp_of_mem_supportedOn.md#frag-388619b5), [`isConjDisjoint_places`](65-isConjDisjoint_places.md#frag-e6dc4162), [`translatedBlockFn`](46-translatedBlockFn.md#frag-3cf9fc98)</sub>
+<sub>`frag:d8ac912d` · L1274–1281 · uses [`isSchwartzBruhat_residueDatum_residueBlockDatum`](47-isSchwartzBruhat_residueDatum_residueBlockDatum.md#frag-709b1a26), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`detOn`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-abe72652), [`ideleAbs`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`blockDatum_val`](68-blockDatum_val.md#frag-02c5f556), [`pairWeil_schrodingerOp_of_mem_supportedOn`](../../../../Lib/Weil/DualPair/FiniteAction.lean/11-pairWeil_schrodingerOp_of_mem_supportedOn.md#frag-388619b5), [`isConjDisjoint_places`](65-isConjDisjoint_places.md#frag-e6dc4162) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,8 +37,9 @@ content_hash: 833e233a5e18
 
 **Depends on:**
 - [`IsPlaceOver`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsTameExponent`](03-IsTameExponent.md#frag-0c42e5f4)
 - [`tameGenerator`](../../../ClassField/Local/ArtinMap.lean/33-tameGenerator.md#frag-349ce553) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`FinPlace.q`, `ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -78,7 +79,7 @@ lemma exists_isTameExponent (hA : IsPlaceOver A w) (f : ℕ) :
     ∀ s ∈ inertiaGroup Gal(Ω/E) A, ∃ a : ℕ,
       IsTameExponent w A T (f)! s a ∧ (s = hA.tameGenerator → a.Coprime (w.q ^ (f)! - 1)) := by
 ```
-<sub>`frag:8224c07c` · L198–208 · uses [`IsPlaceOver`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsTameExponent`](03-IsTameExponent.md#frag-0c42e5f4), [`tameGenerator`](../../../ClassField/Local/ArtinMap.lean/33-tameGenerator.md#frag-349ce553), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52)</sub>
+<sub>`frag:8224c07c` · L198–208 · uses [`IsPlaceOver`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsTameExponent`](03-IsTameExponent.md#frag-0c42e5f4), [`tameGenerator`](../../../ClassField/Local/ArtinMap.lean/33-tameGenerator.md#frag-349ce553), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -130,7 +131,7 @@ TODO(agent): one line saying what this block is.
   refine ⟨a, tame_of_eq ⟨s, hs⟩ a ha, fun hs_gen ↦ (hζj.pow_iff_coprime hN.pos a).1 ?_⟩
   rwa [ha, hs_gen]
 ```
-<sub>`frag:67342b57` · L210–241 · uses [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`card_ResField`](../../../Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793), [`valuation_natCast_eq_one_iff`](../../../ClassField/Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-9857e52f), [`algebraMap_ResField_eq_zero`](../../../Adelic/Adeles/Basic.lean/41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-2333189b), [`exists_ringHom_centrePrime_le_ker`](08-exists_ringHom_centrePrime_le_ker.md#frag-5fa1ca21), [`exists_isPrimitiveRoot_tameGenerator_smul_div`](../../../ClassField/Local/ArtinMap.lean/34-exists_isPrimitiveRoot_tameGenerator_smul_div-and-1-more.md#frag-a484f7aa), [`IsFaithfulMulChar`](../../../LocalGL/Green/TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-ee8496a1) +5 more</sub>
+<sub>`frag:67342b57` · L210–241 · uses [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`card_ResField`](../../../Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`valuation_natCast_eq_one_iff`](../../../ClassField/Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-9857e52f), [`algebraMap_ResField_eq_zero`](../../../Adelic/Adeles/Basic.lean/41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-2333189b), [`exists_ringHom_centrePrime_le_ker`](08-exists_ringHom_centrePrime_le_ker.md#frag-5fa1ca21) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

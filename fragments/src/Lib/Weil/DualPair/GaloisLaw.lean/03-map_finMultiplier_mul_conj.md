@@ -37,6 +37,7 @@ content_hash: 221fb4776424
 
 **Depends on:**
 - [`finMultiplier`](../../Construction/FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`norm_finMultiplier_sq`](../../Construction/FiniteMultiplier.lean/55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-b6a0afbc) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 
 **Used by:**
@@ -62,7 +63,7 @@ lemma map_finMultiplier_mul_conj :
   -- natural number (`norm_finMultiplier_sq`).
   simp [← map_mul, mul_conj', ← ofReal_pow, norm_finMultiplier_sq]
 ```
-<sub>`frag:74f21dff` · L63–70 · uses [`finMultiplier`](../../Construction/FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841), [`norm_finMultiplier_sq`](../../Construction/FiniteMultiplier.lean/55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-b6a0afbc)</sub>
+<sub>`frag:74f21dff` · L63–70 · uses [`finMultiplier`](../../Construction/FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`norm_finMultiplier_sq`](../../Construction/FiniteMultiplier.lean/55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-b6a0afbc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

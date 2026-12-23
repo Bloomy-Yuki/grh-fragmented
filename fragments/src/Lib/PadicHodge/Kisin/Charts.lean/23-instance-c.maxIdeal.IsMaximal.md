@@ -37,6 +37,7 @@ content_hash: 2da20b7f8792
 
 **Depends on:**
 - [`maxIdeal`](11-FixesLambda-and-4-more.md#frag-150cb204)
+- [`Chart`](05-Chart.md#frag-d6ef49e9)
 - [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791)
 - [`seriesEquiv`](18-seriesEquiv.md#frag-321fea95)
 - [`seriesEquiv_X`](21-associated_E_xi-and-6-more.md#frag-809975c6)
@@ -66,7 +67,7 @@ instance : c.maxIdeal.IsMaximal := by
   rw [← h_map]
   exact map_isMaximal_of_equiv c.seriesEquiv
 ```
-<sub>`frag:a3a447f8` · L402–413 · uses [`maxIdeal`](11-FixesLambda-and-4-more.md#frag-150cb204), [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`seriesEquiv`](18-seriesEquiv.md#frag-321fea95), [`seriesEquiv_X`](21-associated_E_xi-and-6-more.md#frag-809975c6)</sub>
+<sub>`frag:a3a447f8` · L402–413 · uses [`maxIdeal`](11-FixesLambda-and-4-more.md#frag-150cb204), [`Chart`](05-Chart.md#frag-d6ef49e9), [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`seriesEquiv`](18-seriesEquiv.md#frag-321fea95), [`seriesEquiv_X`](21-associated_E_xi-and-6-more.md#frag-809975c6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

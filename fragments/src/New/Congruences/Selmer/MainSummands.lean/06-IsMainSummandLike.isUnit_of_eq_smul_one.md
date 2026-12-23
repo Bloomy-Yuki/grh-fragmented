@@ -38,7 +38,12 @@ content_hash: e5b57342a71a
 
 **Depends on:**
 - [`IsMainSummandLike`](../../GaloisRepresentations/SelmerHypotheses.lean/26-IsMainSummandLike.md#frag-ee094026) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 
 **Used by:**
 - [`IsMainSummandLike.normLength_congruenceTerm_le`](09-IsMainSummandLike.normLength_congruenceTerm_le.md#frag-60a68fe8)
@@ -60,7 +65,7 @@ lemma IsMainSummandLike.isUnit_of_eq_smul_one (hrow : IsMainSummandLike D t J R)
   have h_pow : IsUnit (y ^ card n) := by simpa [hy] using isUnits_det_units (u.toHomUnits g)
   exact (isUnit_pow_iff (Nat.ne_of_gt hrow.rank_mem.1)).1 h_pow
 ```
-<sub>`frag:80f024f6` · L104–109 · uses [`IsMainSummandLike`](../../GaloisRepresentations/SelmerHypotheses.lean/26-IsMainSummandLike.md#frag-ee094026), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719)</sub>
+<sub>`frag:80f024f6` · L104–109 · uses [`IsMainSummandLike`](../../GaloisRepresentations/SelmerHypotheses.lean/26-IsMainSummandLike.md#frag-ee094026), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

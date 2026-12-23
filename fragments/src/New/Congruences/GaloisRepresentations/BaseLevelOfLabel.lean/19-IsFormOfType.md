@@ -36,9 +36,12 @@ content_hash: 0023eaa33d20
 **Source:** [`src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean` L541–564](../../../../../../src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean#L541-L564) · **File overview:** [BaseLevelOfLabel.lean](README.md)
 
 **Depends on:**
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`columnCount`, `detExp`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`IsEigenform`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7013507b) · `src/Lib/GaloisRep/Main/Defs.lean`
@@ -93,7 +96,7 @@ structure IsFormOfType (c : (i : O.ChosenIndex) → (ResField (O.chosenPlace i))
   mem_sphericalAt (v : FinPlace D.E) (hv : v ∉ S ∪ O.places) (hv_star : star v ∉ S ∪ O.places) :
     f.val ∈ sphericalAt (rightRegular ℂ (Gf D.E n) (WeylIndex n O.columnCount → ℂ)) v
 ```
-<sub>`frag:196be7fa` · L541–564 · uses [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`detExp`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-e88664d9), [`IsEigenform`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7013507b), [`mem_levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-e1002804) +11 more</sub>
+<sub>`frag:196be7fa` · L541–564 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

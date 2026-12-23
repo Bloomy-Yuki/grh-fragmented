@@ -38,16 +38,19 @@ content_hash: 784ec5bdd962
 **Depends on:**
 - [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`, `ω`, `vacElem`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`zeroTermFin`](02-zeroTermFin.md#frag-013618af)
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`exists_isAdapted_and_frame_eq`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/53-exists_isAdapted_and_frame_eq.md#frag-d5591d9d) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`IsAdapted`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`IsAdapted.slice_omega_vacElem`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/27-IsAdapted.slice_omega_vacElem.md#frag-a2a8d092) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`zeroTerm`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`omega_rho`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-7f558400) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`_root_.New.mulVec_finVec`](../../../../Lib/Weil/Construction/VacuumProjections.lean/08-exists_rho_integrated_eq-and-4-more.md#frag-6716b653) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`slice_zero`, `isMixedLaw_slice`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/07-slice_zero-and-5-more.md#frag-5674b44c) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`rho_finVec_mem_finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/49-rho_finVec_mem_finitePart.md#frag-f5adb0a6) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`vacElem_mem_finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/46-vacElem_mem_finitePart.md#frag-5e037009) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`zeroTermFin_eq`](03-zeroTermFin_eq.md#frag-ea563af2)
@@ -95,7 +98,7 @@ finite Heisenberg translates of the vacuum, into `V₀.finitePart`. -/
 lemma zeroTermFin_mem_finitePart (D : V.Splitting V₀ p) {f : 𝒮 V} (hf : f ∈ V.finitePart) :
     zeroTermFin D f ∈ V₀.finitePart := by
 ```
-<sub>`frag:58436383` · L146–150 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`zeroTermFin`](02-zeroTermFin.md#frag-013618af)</sub>
+<sub>`frag:58436383` · L146–150 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`zeroTermFin`](02-zeroTermFin.md#frag-013618af)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -130,7 +133,7 @@ TODO(agent): one line saying what this block is.
   rw [zeroTermFin_eq D hg_def, projReal_eq_self_of_mem_finitePart (omega_mem_finitePart _ hf)]
   exact h_le (omega_mem_finitePart _ hf)
 ```
-<sub>`frag:53970cbd` · L152–166 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`exists_isAdapted_and_frame_eq`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/53-exists_isAdapted_and_frame_eq.md#frag-d5591d9d), [`IsAdapted`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`zeroTerm`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24), [`ω`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`vacElem`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf) +8 more</sub>
+<sub>`frag:53970cbd` · L152–166 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`exists_isAdapted_and_frame_eq`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/53-exists_isAdapted_and_frame_eq.md#frag-d5591d9d), [`IsAdapted`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`IsAdapted.slice_omega_vacElem`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/27-IsAdapted.slice_omega_vacElem.md#frag-a2a8d092), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`zeroTerm`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24), [`ω`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

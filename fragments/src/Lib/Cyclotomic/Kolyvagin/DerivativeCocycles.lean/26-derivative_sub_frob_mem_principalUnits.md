@@ -82,7 +82,7 @@ lemma derivative_sub_frob_mem_principalUnits (γ : Gal(Ω/ℚ)) (hq : B.valuatio
     ∑ u : (ZMod q)ˣ, lg u • (galUnitsRep γ (Y u) - galUnitsRep (τ * γ * τ⁻¹) (Y u)) -
       (galUnitsRep γ y - galUnitsRep (φ * γ * φ⁻¹) y) ∈ principalUnits B := by
 ```
-<sub>`frag:3da1186d` · L574–593 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`principalUnits`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-388c6151), [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff)</sub>
+<sub>`frag:3da1186d` · L574–593 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`principalUnits`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-388c6151), [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -140,7 +140,7 @@ end Telescoping
 
 end
 ```
-<sub>`frag:3f0213b5` · L595–632 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff), [`principalUnits`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-388c6151), [`smul_apply_smul_lt_one_iff`](../../../ClassField/Places/GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-02903e56), [`telescoping_mem_principalUnits`](25-telescoping_mem_principalUnits.md#frag-95dded5b), [`IsFrob.conj`](../../../ClassField/Places/GaloisDefs.lean/08-IsFrob.conj.md#frag-7bee419f), [`mem_principalUnits_iff`](02-mem_principalUnits_iff-and-1-more.md#frag-95e371d1) +4 more</sub>
+<sub>`frag:3f0213b5` · L595–632 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff), [`principalUnits`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-388c6151), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`smul_apply_smul_lt_one_iff`](../../../ClassField/Places/GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-02903e56), [`telescoping_mem_principalUnits`](25-telescoping_mem_principalUnits.md#frag-95dded5b), [`IsFrob.conj`](../../../ClassField/Places/GaloisDefs.lean/08-IsFrob.conj.md#frag-7bee419f) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

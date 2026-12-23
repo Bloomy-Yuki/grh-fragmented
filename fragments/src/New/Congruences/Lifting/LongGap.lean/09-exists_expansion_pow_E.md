@@ -38,6 +38,8 @@ content_hash: d7254190d03d
 
 **Depends on:**
 - [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`WittFq`](../../../../Lib/PadicHodge/Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`frobE`](../../../../Lib/PadicHodge/Kisin/Charts.lean/32-fragment-and-1-more.md#frag-55da642f) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 
@@ -61,7 +63,7 @@ lemma exists_expansion_pow_E (hk : k.IsUnramified) (s : k.S) :
     ∃ w : ℕ → WittFq k.f, ∀ N : ℕ, ∃ t : k.S,
       s = ∑ n ∈ range N, k.E ^ n * (w n : k.S) + k.E ^ N * t := by
 ```
-<sub>`frag:e20448ea` · L223–228 · uses [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895), [`WittFq`](../../../../Lib/PadicHodge/Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791)</sub>
+<sub>`frag:e20448ea` · L223–228 · uses [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`WittFq`](../../../../Lib/PadicHodge/Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ TODO(agent): one line saying what this block is.
     rw [sum_range_succ, Function.iterate_succ_apply']
     linear_combination ih + k.E ^ N * h_div (t^[N] s)
 ```
-<sub>`frag:96cd9d09` · L230–242 · uses [`WittFq`](../../../../Lib/PadicHodge/Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`frobE`](../../../../Lib/PadicHodge/Kisin/Charts.lean/32-fragment-and-1-more.md#frag-55da642f)</sub>
+<sub>`frag:96cd9d09` · L230–242 · uses [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`WittFq`](../../../../Lib/PadicHodge/Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`frobE`](../../../../Lib/PadicHodge/Kisin/Charts.lean/32-fragment-and-1-more.md#frag-55da642f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

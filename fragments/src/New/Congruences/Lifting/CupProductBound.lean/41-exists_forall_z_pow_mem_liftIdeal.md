@@ -38,7 +38,10 @@ content_hash: 6f67eac03d04
 
 **Depends on:**
 - [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf)
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`liftIdeal`, `constantAt`](22-constantAt-and-2-more.md#frag-d4056902)
 - [`tau`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`KummerChart.PairingSide.extensionLattice`](03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d)
@@ -72,7 +75,7 @@ TODO(agent): one line saying what this block is.
 lemma exists_forall_z_pow_mem_liftIdeal (S : PairingSide O) (κ : ℕ) :
     ∃ a : ℕ, ∀ i : Letter, k.z.val ^ a ∈ S.liftIdeal (p ^ κ) 0 i := by
 ```
-<sub>`frag:9e9d68a1` · L1136–1140 · uses [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`liftIdeal`](22-constantAt-and-2-more.md#frag-d4056902)</sub>
+<sub>`frag:9e9d68a1` · L1136–1140 · uses [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`liftIdeal`](22-constantAt-and-2-more.md#frag-d4056902)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +116,7 @@ TODO(agent): one line saying what this block is.
   simpa [mem_radical_iff] using radical_le_radical_iff.2 h_radical
     (Ainf.mem_radical_of_not_isUnit (a := k.z) k.not_isUnit_z not_p_dvd_tau)
 ```
-<sub>`frag:f7aef677` · L1142–1162 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`tau`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`KummerChart.PairingSide.extensionLattice`](03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`liftIdeal`](22-constantAt-and-2-more.md#frag-d4056902), [`frame_theorem`](../../../../Lib/PadicHodge/Kisin/FrameTheorem.lean/34-frame_theorem.md#frag-36234c5b), [`mk`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d), [`stdOrders`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-4e016f40), [`letterProj_mem_withOrders`](../HodgeExpansion.lean/18-letterProj_mem_withOrders.md#frag-be8b0e15) +8 more</sub>
+<sub>`frag:f7aef677` · L1142–1162 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`tau`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`KummerChart.PairingSide.extensionLattice`](03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`liftIdeal`](22-constantAt-and-2-more.md#frag-d4056902), [`frame_theorem`](../../../../Lib/PadicHodge/Kisin/FrameTheorem.lean/34-frame_theorem.md#frag-36234c5b), [`mk`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d), [`stdOrders`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-4e016f40), [`letterProj_mem_withOrders`](../HodgeExpansion.lean/18-letterProj_mem_withOrders.md#frag-be8b0e15) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,7 +38,9 @@ content_hash: d6713616957a
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`signBlocks_mul`, `det_signBlocks`, `signBlocks_one`, `conjTranspose_signBlocks`](24-signBlocks_mul-and-3-more.md#frag-83393118)
+- [`signBlocks_mul`, `det_signBlocks`, `conjTranspose_signBlocks`, `signBlocks_one`](24-signBlocks_mul-and-3-more.md#frag-83393118)
+- [`signBlocks_apply`](25-signBlocks_apply.md#frag-c7cd74ed)
+- [`signBlocks_mem_blockDiagAlg`, `signBlocks_eq_one_iff`, `signBlocks_preserves_form`](26-signBlocks_mem_blockDiagAlg-and-2-more.md#frag-9633902d)
 - [`isBorelMatrix_signBlocks`](27-isBorelMatrix_signBlocks.md#frag-c6aec30f)
 - [`diagChar_signBlocks`](28-diagChar_signBlocks.md#frag-1ef4dc51)
 - [`exists_eq_signBlocks`](29-exists_eq_signBlocks.md#frag-179fcd2b)
@@ -47,8 +49,6 @@ content_hash: d6713616957a
 - [`coe_signBlocksHom`](32-coe_signBlocksHom-and-1-more.md#frag-0a24dc91)
 - [`integral_haarK_eq_integral_signBlocksHom`](34-measurePreserving_signBlocksHom-and-1-more.md#frag-22e6f180)
 - [`integral_haarK_mul_left_of_density`](36-integral_haarK_mul_left_of_density.md#frag-780c2836)
-- [`signBlocks_apply`](25-signBlocks_apply.md#frag-c7cd74ed)
-- [`signBlocks_mem_blockDiagAlg`, `signBlocks_eq_one_iff`, `signBlocks_preserves_form`](26-signBlocks_mem_blockDiagAlg-and-2-more.md#frag-9633902d)
 - [`signBlocksHom_surjective`](33-signBlocksHom_surjective.md#frag-ee334cc9)
 <!-- /frag:links -->
 

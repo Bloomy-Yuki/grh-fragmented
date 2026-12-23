@@ -38,6 +38,8 @@ content_hash: 79932cb54253
 **Depends on:**
 - [`New.DiscreteSeries.UnitarySignFrame`](../LargeFunction.lean/02-New.DiscreteSeries.UnitarySignFrame.md#frag-c2fba7de) · `src/New/Spanning/Bessel/LargeFunction.lean`
 - [`shape`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-e406cbec) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`signsY`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`exists_conjTranspose_mul_gradedGram_mul_eq_signMatrix`](../../../UpperBound/Seesaw/AdmissibleCombinations.lean/18-exists_conjTranspose_mul_gradedGram_mul_eq_signMatrix.md#frag-4ff89d30) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`negCount_gridSigns`](../../../UpperBound/Objects/Parameters.lean/12-negCount_gridSigns.md#frag-843745f6) · `src/New/UpperBound/Objects/Parameters.lean`
@@ -74,7 +76,7 @@ noncomputable instance unitarySignFrameY : UnitarySignFrame D.shape (D.signsY 0 
        lia
      mem_unitary := ⟨hp_unitary rfl, Units.inv_mul _⟩ }⟩
 ```
-<sub>`frag:3821db1e` · L69–84 · uses [`New.DiscreteSeries.UnitarySignFrame`](../LargeFunction.lean/02-New.DiscreteSeries.UnitarySignFrame.md#frag-c2fba7de), [`shape`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-e406cbec), [`signsY`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d), [`exists_conjTranspose_mul_gradedGram_mul_eq_signMatrix`](../../../UpperBound/Seesaw/AdmissibleCombinations.lean/18-exists_conjTranspose_mul_gradedGram_mul_eq_signMatrix.md#frag-4ff89d30), [`negCount_gridSigns`](../../../UpperBound/Objects/Parameters.lean/12-negCount_gridSigns.md#frag-843745f6), [`gradedGram`](../../../../Lib/Weil/Periods/Grading.lean/02-gradedBlocks-and-2-more.md#frag-8797489a), [`New.Shape.besselIndexEquiv`](../../../UpperBound/Objects/Rows.lean/02-New.Shape.besselIndexEquiv.md#frag-4b562424)</sub>
+<sub>`frag:3821db1e` · L69–84 · uses [`New.DiscreteSeries.UnitarySignFrame`](../LargeFunction.lean/02-New.DiscreteSeries.UnitarySignFrame.md#frag-c2fba7de), [`shape`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-e406cbec), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`signsY`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d), [`exists_conjTranspose_mul_gradedGram_mul_eq_signMatrix`](../../../UpperBound/Seesaw/AdmissibleCombinations.lean/18-exists_conjTranspose_mul_gradedGram_mul_eq_signMatrix.md#frag-4ff89d30), [`negCount_gridSigns`](../../../UpperBound/Objects/Parameters.lean/12-negCount_gridSigns.md#frag-843745f6), [`gradedGram`](../../../../Lib/Weil/Periods/Grading.lean/02-gradedBlocks-and-2-more.md#frag-8797489a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

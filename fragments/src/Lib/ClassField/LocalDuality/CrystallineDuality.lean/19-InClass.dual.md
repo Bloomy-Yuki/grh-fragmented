@@ -37,6 +37,7 @@ content_hash: 33ee621bc66b
 
 **Depends on:**
 - [`InClass`, `GalLattice.tateDual`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f)
+- [`GalLattice`](02-GalLattice.md#frag-383770f6)
 - [`IsAdmissible`](../../../PadicHodge/Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-8a04798e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`nearOne`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsWeilPair`](../../../PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
@@ -45,6 +46,7 @@ content_hash: 33ee621bc66b
 - [`jump_tateDual`](17-InClass.of_cyclotomic_pow-and-1-more.md#frag-944a29f7)
 
 **Used by:**
+- [`exists_isKilledBy_tateDual_tensor`](21-exists_isKilledBy_tateDual_tensor.md#frag-112cb1c6)
 - [`New.Selmer.relLength_le_of_comesFromClass`](../../../../New/Congruences/LocalLoss/TateDualBound.lean/05-New.Selmer.relLength_le_of_comesFromClass.md#frag-d272cbbc) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
 <!-- /frag:links -->
 
@@ -64,7 +66,7 @@ lemma InClass.dual (h : InClass F K U Y) :
     InClass F (fun s : Γ ↦ K s⁻¹)
       (fun g : O →ₐ[ℤ_[p]] ℂ_[p] ↦ (U g).image fun u : ℤ ↦ -u - 1) Y.tateDual := by
 ```
-<sub>`frag:2dc58966` · L331–336 · uses [`InClass`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`GalLattice.tateDual`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-819d5618)</sub>
+<sub>`frag:2dc58966` · L331–336 · uses [`InClass`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`GalLattice`](02-GalLattice.md#frag-383770f6), [`GalLattice.tateDual`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-819d5618)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +97,7 @@ TODO(agent): one line saying what this block is.
   · -- `Q` kills `s⁻¹` on `Y`, hence `s` on the dual
     simpa using h_killed s⁻¹ Q hs.inv (h.isKilledBy_of_isWeilPair hK hs.inv)
 ```
-<sub>`frag:f6539968` · L338–348 · uses [`IsAdmissible`](../../../PadicHodge/Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-8a04798e), [`GalLattice.tateDual`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-819d5618), [`nearOne`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`IsWeilPair`](../../../PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`IsKilledBy`](../../../PadicHodge/Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68), [`InClass.isAdmissible`](04-InClass.isAdmissible-and-3-more.md#frag-190fce1b), [`jump_tateDual`](17-InClass.of_cyclotomic_pow-and-1-more.md#frag-944a29f7), [`InClass.isPotentiallyCrystalline`](04-InClass.isAdmissible-and-3-more.md#frag-cec5b7a4) +2 more</sub>
+<sub>`frag:f6539968` · L338–348 · uses [`IsAdmissible`](../../../PadicHodge/Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-8a04798e), [`GalLattice.tateDual`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-819d5618), [`GalLattice`](02-GalLattice.md#frag-383770f6), [`nearOne`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`IsWeilPair`](../../../PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`IsKilledBy`](../../../PadicHodge/Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68), [`InClass.isAdmissible`](04-InClass.isAdmissible-and-3-more.md#frag-190fce1b), [`jump_tateDual`](17-InClass.of_cyclotomic_pow-and-1-more.md#frag-944a29f7) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

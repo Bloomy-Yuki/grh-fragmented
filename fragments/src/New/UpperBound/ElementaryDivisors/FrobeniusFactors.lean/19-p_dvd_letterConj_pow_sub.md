@@ -41,7 +41,8 @@ content_hash: 12326f2b3c7d
 - [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`frobenius_pow_congr`](../TwistingData.lean/09-frobenius_pow_congr.md#frag-25a96d0a) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`conjFrobGenericMatrix_mem_gaussFiltration`](23-conjFrobGenericMatrix_mem_gaussFiltration.md#frag-593ec722)
 <!-- /frag:links -->
 
 <a id="frag-47fb8e63"></a>

@@ -38,6 +38,10 @@ content_hash: 0bc73de44108
 
 **Depends on:**
 - [`Frame`](08-Frame.md#frag-c5f5b98d)
+- [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`valueFieldPoints`](../Modules.lean/12-valueFieldPoints.md#frag-ee0a8f78) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`frobKisinAinf`](../Modules.lean/13-kisinModule-and-9-more.md#frag-481c0133) · `src/Lib/PadicHodge/Kisin/Modules.lean`
@@ -54,6 +58,7 @@ content_hash: 0bc73de44108
 **Used by:**
 - [`span_n_eq_kisinModule`](27-linearIndependent_n-and-2-more.md#frag-04748b2c)
 - [`pow_smul_mem_span_of_mem_valueFieldPoints`](28-pow_smul_mem_span_of_mem_valueFieldPoints.md#frag-b6e79942)
+- [`valueFieldPoints_frobKisinAinf_eq_span`](36-valueFieldPoints_frobKisinAinf_eq_span.md#frag-10b34125)
 <!-- /frag:links -->
 
 <a id="frag-defd8f39"></a>
@@ -70,7 +75,7 @@ private lemma span_phi_pow_smul_n_eq_valueFieldPoints (F : Frame L) (l : ℕ) :
     span k.S (Set.range fun i : Fin (finrank ℤ_[p] L.Carrier) ↦ φ ^ l • F.n i) =
       L.valueFieldPoints (L.frobKisinAinf l) := by
 ```
-<sub>`frag:defd8f39` · L559–562 · uses [`Frame`](08-Frame.md#frag-c5f5b98d), [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`valueFieldPoints`](../Modules.lean/12-valueFieldPoints.md#frag-ee0a8f78), [`frobKisinAinf`](../Modules.lean/13-kisinModule-and-9-more.md#frag-481c0133)</sub>
+<sub>`frag:defd8f39` · L559–562 · uses [`Frame`](08-Frame.md#frag-c5f5b98d), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`valueFieldPoints`](../Modules.lean/12-valueFieldPoints.md#frag-ee0a8f78), [`frobKisinAinf`](../Modules.lean/13-kisinModule-and-9-more.md#frag-481c0133)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +115,7 @@ TODO(agent): one line saying what this block is.
   refine (mem_span_range_iff_exists_fun k.S).mpr ⟨fun i ↦ k.coord₀ (φ ^ l • t i), ?_⟩
   simpa [w, add_eq_zero_iff_eq_neg'] using h_rel
 ```
-<sub>`frag:19c4b14a` · L564–583 · uses [`valueFieldPoints`](../Modules.lean/12-valueFieldPoints.md#frag-ee0a8f78), [`phi_pow_smul_n_mem_valueFieldPoints`](18-phi_pow_smul_n_mem_valueFieldPoints.md#frag-80823952), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`span_n_eq_kisinAinf`](25-span_n_eq_kisinAinf.md#frag-390c86c3), [`frobKisinAinf`](../Modules.lean/13-kisinModule-and-9-more.md#frag-481c0133), [`fracSpan`](../Modules.lean/14-formsOfType-and-3-more.md#frag-e6eeb749), [`smul_mem_fracSpan`](../Modules.lean/36-smul_mem_fracSpan.md#frag-c96249dc), [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc) +4 more</sub>
+<sub>`frag:19c4b14a` · L564–583 · uses [`valueFieldPoints`](../Modules.lean/12-valueFieldPoints.md#frag-ee0a8f78), [`phi_pow_smul_n_mem_valueFieldPoints`](18-phi_pow_smul_n_mem_valueFieldPoints.md#frag-80823952), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`span_n_eq_kisinAinf`](25-span_n_eq_kisinAinf.md#frag-390c86c3), [`frobKisinAinf`](../Modules.lean/13-kisinModule-and-9-more.md#frag-481c0133), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`fracSpan`](../Modules.lean/14-formsOfType-and-3-more.md#frag-e6eeb749) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

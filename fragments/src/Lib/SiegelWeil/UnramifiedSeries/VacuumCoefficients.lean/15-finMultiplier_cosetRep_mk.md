@@ -38,6 +38,7 @@ content_hash: 662c1bad7a94
 **Depends on:**
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.supportedOn`, `localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`finMultiplier`](../../../Weil/Construction/FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`cosetRep`](03-vacuumCoeff-and-1-more.md#frag-84c491a4)
 - [`inv_mul_cosetRep_mem`](12-inv_mul_cosetRep_mem.md#frag-56e146da)
@@ -68,7 +69,7 @@ lemma finMultiplier_cosetRep_mk {u : Gf E n} (hu : u ∈ supportedOn n A) :
     finMultiplier_mul_mul_of_mem_stdLevel (one_mem _) h_int u
   rwa [one_mul, mul_inv_cancel_left] at h_mult
 ```
-<sub>`frag:ac23c6c5` · L216–224 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`finMultiplier`](../../../Weil/Construction/FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841), [`cosetRep`](03-vacuumCoeff-and-1-more.md#frag-84c491a4), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`inv_mul_cosetRep_mem`](12-inv_mul_cosetRep_mem.md#frag-56e146da), [`finMultiplier_mul_mul_of_mem_stdLevel`](02-finMultiplier_mul_mul_of_mem_stdLevel-and-1-more.md#frag-d0c4e2ae)</sub>
+<sub>`frag:ac23c6c5` · L216–224 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`finMultiplier`](../../../Weil/Construction/FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841), [`cosetRep`](03-vacuumCoeff-and-1-more.md#frag-84c491a4), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`inv_mul_cosetRep_mem`](12-inv_mul_cosetRep_mem.md#frag-56e146da), [`finMultiplier_mul_mul_of_mem_stdLevel`](02-finMultiplier_mul_mul_of_mem_stdLevel-and-1-more.md#frag-d0c4e2ae)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

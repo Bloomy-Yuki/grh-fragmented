@@ -38,6 +38,8 @@ content_hash: 5497398181cd
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`link`, `linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) · `src/New/Spanning/Bessel/Basic.lean`
 - [`linkSource`, `positiveGram`, `linkTarget`, `isotropicPerp`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc)
@@ -71,7 +73,7 @@ lemma form_linkSource_eq_form_linkTarget {γ : S.G E} {p q : 𝔰.MiddleIndex �
     star (linkSource E 𝔰 p) ⬝ᵥ S.positiveGram *ᵥ linkSource E 𝔰 q =
       star (linkTarget E 𝔰 p) ⬝ᵥ S.positiveGram *ᵥ linkTarget E 𝔰 q := by
 ```
-<sub>`frag:aea68629` · L540–545 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`linkSource`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`positiveGram`](19-isotropicSpan-and-5-more.md#frag-77d7213a), [`linkTarget`](19-isotropicSpan-and-5-more.md#frag-ea99d361)</sub>
+<sub>`frag:aea68629` · L540–545 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`linkSource`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`positiveGram`](19-isotropicSpan-and-5-more.md#frag-77d7213a), [`linkTarget`](19-isotropicSpan-and-5-more.md#frag-ea99d361)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +108,7 @@ TODO(agent): one line saying what this block is.
     LinearMap.funLeft_apply, elim_inl, elim_inr, Function.comp_apply]
   linear_combination -h_unitary
 ```
-<sub>`frag:986ff743` · L547–561 · uses [`isotropicPerp`](19-isotropicSpan-and-5-more.md#frag-ae4f6dfb), [`linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-44245809), [`mem_link_iff_exists_mem_isotropicPerp`](23-mem_isotropicPerp-and-6-more.md#frag-c3f15f20), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`mem_isotropicPerp`](23-mem_isotropicPerp-and-6-more.md#frag-5d0084eb), [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`form_mulVec_mulVec`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-0b32633e), [`ratGram_form_of_eStar_eq_zero`](23-mem_isotropicPerp-and-6-more.md#frag-74ecc8de) +5 more</sub>
+<sub>`frag:986ff743` · L547–561 · uses [`isotropicPerp`](19-isotropicSpan-and-5-more.md#frag-ae4f6dfb), [`linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-44245809), [`mem_link_iff_exists_mem_isotropicPerp`](23-mem_isotropicPerp-and-6-more.md#frag-c3f15f20), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`mem_isotropicPerp`](23-mem_isotropicPerp-and-6-more.md#frag-5d0084eb), [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

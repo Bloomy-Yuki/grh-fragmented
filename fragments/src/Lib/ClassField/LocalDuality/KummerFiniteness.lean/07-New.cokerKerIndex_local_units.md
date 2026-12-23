@@ -41,9 +41,9 @@ content_hash: 64e662be033c
 - [`valRingBelow`, `valuationVia`](../../Places/GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsLocalGalois.exists_isUniformiser`](../../Places/LocalFields.lean/12-IsUniformiser.valuation_pow_eq_zpow_iff_mul_ordRat-and-3-more.md#frag-8efc95bc) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`New.IsLocalGalois.finite_quotient_span_singleton`](04-New.IsLocalGalois.finite_quotient_span_singleton.md#frag-835f794c)
+- [`IsUniformiser.valuationVia_lt_one`, `dvd_iff_valuationVia_le`](../../Places/LocalFields.lean/06-IsUniformiser.valuationVia_lt_one-and-1-more.md#frag-12ee03bd) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`New.IsLocalGalois.exists_surjective_ord`](06-New.IsLocalGalois.exists_surjective_ord.md#frag-a1d73175)
 - [`Ideal.mk_span_eq_iff_dvd_sub`](../../../General/Topology.lean/03-IsCompact.eventually_forall_mem-and-1-more.md#frag-1ace0b11) · `src/Lib/General/Topology.lean`
-- [`dvd_iff_valuationVia_le`](../../Places/LocalFields.lean/06-IsUniformiser.valuationVia_lt_one-and-1-more.md#frag-248c3aee) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`New.eq_one_of_pow_eq_one_of_valuation_sub_lt`](05-New.eq_one_of_pow_eq_one_of_valuation_sub_lt.md#frag-85951ada)
 - [`New.exists_local_root_near_one`](03-New.exists_local_root_near_one.md#frag-4a1cf807)
 - [`cokerKerIndex_natCast_eq_of_ne_zero`](../../GaloisCohomology/TateIndexFormula.lean/05-cokerKerIndex_natCast_eq_of_ne_zero.md#frag-7886aae2) · `src/Lib/ClassField/GaloisCohomology/TateIndexFormula.lean`
@@ -166,7 +166,7 @@ TODO(agent): one line saying what this block is.
     refine ⟨oneAdd ((x : L) * (l * π)) h_le, congrArg (Ideal.Quotient.mk _) (Subtype.ext ?_)⟩
     simp [oneAdd, NeZero.ne]
 ```
-<sub>`frag:a04b510f` · L177–242 · uses [`IsLocalGalois.exists_isUniformiser`](../../Places/LocalFields.lean/12-IsUniformiser.valuation_pow_eq_zpow_iff_mul_ordRat-and-3-more.md#frag-8efc95bc), [`valRingBelow`](../../Places/GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1), [`New.IsLocalGalois.finite_quotient_span_singleton`](04-New.IsLocalGalois.finite_quotient_span_singleton.md#frag-835f794c), [`New.IsLocalGalois.exists_surjective_ord`](06-New.IsLocalGalois.exists_surjective_ord.md#frag-a1d73175), [`Ideal.mk_span_eq_iff_dvd_sub`](../../../General/Topology.lean/03-IsCompact.eventually_forall_mem-and-1-more.md#frag-1ace0b11), [`dvd_iff_valuationVia_le`](../../Places/LocalFields.lean/06-IsUniformiser.valuationVia_lt_one-and-1-more.md#frag-248c3aee), [`valuationVia`](../../Places/GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206), [`New.eq_one_of_pow_eq_one_of_valuation_sub_lt`](05-New.eq_one_of_pow_eq_one_of_valuation_sub_lt.md#frag-85951ada)</sub>
+<sub>`frag:a04b510f` · L177–242 · uses [`IsLocalGalois.exists_isUniformiser`](../../Places/LocalFields.lean/12-IsUniformiser.valuation_pow_eq_zpow_iff_mul_ordRat-and-3-more.md#frag-8efc95bc), [`valRingBelow`](../../Places/GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1), [`New.IsLocalGalois.finite_quotient_span_singleton`](04-New.IsLocalGalois.finite_quotient_span_singleton.md#frag-835f794c), [`IsUniformiser.valuationVia_lt_one`](../../Places/LocalFields.lean/06-IsUniformiser.valuationVia_lt_one-and-1-more.md#frag-12ee03bd), [`New.IsLocalGalois.exists_surjective_ord`](06-New.IsLocalGalois.exists_surjective_ord.md#frag-a1d73175), [`Ideal.mk_span_eq_iff_dvd_sub`](../../../General/Topology.lean/03-IsCompact.eventually_forall_mem-and-1-more.md#frag-1ace0b11), [`dvd_iff_valuationVia_le`](../../Places/LocalFields.lean/06-IsUniformiser.valuationVia_lt_one-and-1-more.md#frag-248c3aee), [`valuationVia`](../../Places/GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

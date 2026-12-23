@@ -38,6 +38,8 @@ content_hash: 27572156b174
 
 **Depends on:**
 - [`DoubleLiftData`](43-DoubleLiftData.md#frag-f20b85be)
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`isIntMatrix_latticeLift`](../AdmissibleEvaluation.lean/15-isIntMatrix_latticeLift.md#frag-be3d6a58) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
@@ -64,7 +66,7 @@ omit [Fintype X'] in
 lemma even_length_middle (D : DoubleLiftData X'' q Y Y' Y'') : Even s' := by
   simpa only [D.length_middle] using D.odd_length.tsub_odd odd_one
 ```
-<sub>`frag:aea786dc` · L877–886 · uses [`DoubleLiftData`](43-DoubleLiftData.md#frag-f20b85be)</sub>
+<sub>`frag:aea786dc` · L877–886 · uses [`DoubleLiftData`](43-DoubleLiftData.md#frag-f20b85be), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

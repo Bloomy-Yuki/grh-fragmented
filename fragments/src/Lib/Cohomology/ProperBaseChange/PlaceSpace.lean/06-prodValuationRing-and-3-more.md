@@ -44,8 +44,10 @@ content_hash: 29a14ce9f48e
 
 **Used by:**
 - [`exists_valuativeLift_hasCohomDenseImage`](../../Etale/ProperFunctors.lean/25-exists_valuativeLift_hasCohomDenseImage.md#frag-86aa2e96) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`isCoprime_denominator_numerator`](09-isCoprime_denominator_numerator.md#frag-a5759c92)
 - [`fractionGraph`](10-fractionGraph.md#frag-a4f7a0b3)
 - [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04)
+- [`mem_fractionGraph`](12-mem_fractionGraph.md#frag-6002022a)
 - [`placeSpace`](13-placeSpace.md#frag-fabe6882)
 - [`mem_finiteValueSubring_iff`](22-mem_finiteValueSubring_iff.md#frag-0169cec7)
 - [`exists_isLocalHom_eq_projHom_comp`](27-exists_isLocalHom_eq_projHom_comp.md#frag-594e7945)
@@ -54,8 +56,8 @@ content_hash: 29a14ce9f48e
 - [`projHom_mem_killingPlaces`](24-projHom_mem_killingPlaces.md#frag-396bbc64)
 - [`exists_valuationSubring_eq_finiteValueSubring`](29-exists_valuationSubring_eq_finiteValueSubring.md#frag-c50ae303)
 - [`exists_eq_projHom_comp_of_le_finiteValueSubring`](31-exists_eq_projHom_comp_of_le_finiteValueSubring.md#frag-d9104f7c)
+- [`New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem`](../Theorem.lean/08-New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem.md#frag-69d0c1ad) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`ne_zero_of_notMem_valuationSubring`](07-ne_zero_of_notMem_valuationSubring.md#frag-bd37b031)
-- [`mem_fractionGraph`](12-mem_fractionGraph.md#frag-ab617447)
 <!-- /frag:links -->
 
 <a id="frag-1f8121d6"></a>
@@ -121,7 +123,7 @@ TODO(agent): one line saying what this block is.
 /-- For a place j=(q,O), the residue field κ(q) of the prime q of P. -/
 abbrev PlaceField : Type := j.prime.asIdeal.ResidueField
 ```
-<sub>`frag:049d3479` · L110–111</sub>
+<sub>`frag:049d3479` · L110–111 · uses [`ResiduePlace`](05-ResiduePlace.md#frag-fcf48e6c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

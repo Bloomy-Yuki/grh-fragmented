@@ -40,6 +40,7 @@ content_hash: 2d217c2183d3
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6) · `src/Lib/Weil/Periods/Grading.lean`
 - [`Space.ratCoordMatrix_mem_ratMatrices`](09-Space.ratCoordMatrix_mem_ratMatrices.md#frag-21539a81)
@@ -69,7 +70,7 @@ lemma Space.mul_mem_ratMatrices {γ : G E ε} {δ : G E ε'} {w : Matrix ι' ι 
   obtain ⟨w₀, rfl⟩ := hw
   exact ⟨δ₀ * (w₀ * γ₀), by simp [← hγ₀, ← hδ₀]⟩
 ```
-<sub>`frag:1c8e86cb` · L266–275 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`Space.ratCoordMatrix_mem_ratMatrices`](09-Space.ratCoordMatrix_mem_ratMatrices.md#frag-21539a81)</sub>
+<sub>`frag:1c8e86cb` · L266–275 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`Space.ratCoordMatrix_mem_ratMatrices`](09-Space.ratCoordMatrix_mem_ratMatrices.md#frag-21539a81)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

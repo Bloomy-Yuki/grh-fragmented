@@ -36,8 +36,9 @@ content_hash: f746e56d371a
 **Source:** [`src/Lib/Weil/Unramified/HeckeGL.lean` L439–455](../../../../../../src/Lib/Weil/Unramified/HeckeGL.lean#L439-L455) · **File overview:** [HeckeGL.lean](README.md)
 
 **Depends on:**
+- [`LocField`, `ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`basicDoubleCoset`, `localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500)
 - [`basicCosetRep`](21-basicCosetRep.md#frag-5520d580)
 - [`basicCosetRep_mem_basicDoubleCoset`, `residueKer_basicCosetRep`](22-basicCosetRep_mem_basicDoubleCoset-and-2-more.md#frag-6e78553c)
@@ -65,7 +66,7 @@ dimension j. -/
 lemma finrank_residueKer (hg : g ∈ basicDoubleCoset n w j) :
     finrank (ResField w) (residueKer g.val) = j := by
 ```
-<sub>`frag:f4b33c59` · L439–442 · uses [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500)</sub>
+<sub>`frag:f4b33c59` · L439–442 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨-, -, hg_det⟩ := hg
   simpa [h_det_rep, hg_det, inv_mul_eq_one₀] using h_det
 ```
-<sub>`frag:34928f87` · L444–455 · uses [`basicCosetRep`](21-basicCosetRep.md#frag-5520d580), [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`basicCosetRep_mem_basicDoubleCoset`](22-basicCosetRep_mem_basicDoubleCoset-and-2-more.md#frag-6e78553c), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`mul_inv_mem_localIntGL_iff`](17-mul_inv_mem_localIntGL_iff.md#frag-e672f076), [`residueKer_basicCosetRep`](22-basicCosetRep_mem_basicDoubleCoset-and-2-more.md#frag-24cb4744) +1 more</sub>
+<sub>`frag:34928f87` · L444–455 · uses [`basicCosetRep`](21-basicCosetRep.md#frag-5520d580), [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`basicCosetRep_mem_basicDoubleCoset`](22-basicCosetRep_mem_basicDoubleCoset-and-2-more.md#frag-6e78553c), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

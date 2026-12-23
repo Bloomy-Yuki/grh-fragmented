@@ -37,6 +37,8 @@ The trivial twist: the trivial character of $U(1)(\mathbb{A})$ with $Q=\varnothi
 
 **Depends on:**
 - [`Twist`](17-TameChar.normQ-and-1-more.md#frag-1e92173a)
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -62,7 +64,7 @@ instance : One D.Twist where
       coprime := by simp
       tamePart_ne_one := by simp }
 ```
-<sub>`frag:13440ed7` · L317–327 · uses [`Twist`](17-TameChar.normQ-and-1-more.md#frag-1e92173a)</sub>
+<sub>`frag:13440ed7` · L317–327 · uses [`Twist`](17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

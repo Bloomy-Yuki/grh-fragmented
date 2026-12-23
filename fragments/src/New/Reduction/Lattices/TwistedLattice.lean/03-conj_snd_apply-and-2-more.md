@@ -42,6 +42,7 @@ $$x\mid l^{\,j}\ \text{in}\ \mathcal{O}_\iota\implies |\iota(x)|\geq l^{-j}.$$
 
 **Depends on:**
 - [`conj`, `place`, `integers`](02-conj-and-2-more.md#frag-aed3e2e9)
+- [`PrimePadicIso`](../Heights.lean/02-PrimePadicIso.md#frag-a2b7b351) · `src/New/Reduction/Lattices/Heights.lean`
 - [`norm_p_eq_inv`](../../../../Lib/General/Algebra/AdicCompletion.lean/05-norm_p_eq_inv-and-1-more.md#frag-4a867660) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
@@ -61,7 +62,7 @@ Formula for the conjugate isomorphism.
 ```lean4
 lemma conj_snd_apply (z : ℂ) : ι.conj.iso z = ι.iso (starRingEnd ℂ z) := rfl
 ```
-<sub>`frag:5676a1e4` · L66–66 · uses [`conj`](02-conj-and-2-more.md#frag-aed3e2e9)</sub>
+<sub>`frag:5676a1e4` · L66–66 · uses [`conj`](02-conj-and-2-more.md#frag-aed3e2e9), [`PrimePadicIso`](../Heights.lean/02-PrimePadicIso.md#frag-a2b7b351)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -80,7 +81,7 @@ The embedding into $\mathbb{C}_l$ and $\iota$ give the same absolute value.
 /-- The embedding `ℂ → ℂ_l` given by `ι ∣ l` induces the same absolute value on `ℂ` as `ι`. -/
 lemma norm_place (x : ℂ) : ‖ι.place.ιₚ x‖ = ‖ι.iso x‖ := norm_algebraMap' ℂ_[ι.prime] (ι.iso x)
 ```
-<sub>`frag:7299bf2b` · L69–70 · uses [`place`](02-conj-and-2-more.md#frag-82d431e5)</sub>
+<sub>`frag:7299bf2b` · L69–70 · uses [`place`](02-conj-and-2-more.md#frag-82d431e5), [`PrimePadicIso`](../Heights.lean/02-PrimePadicIso.md#frag-a2b7b351)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

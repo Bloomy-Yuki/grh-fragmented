@@ -38,6 +38,7 @@ content_hash: 65dcedd11b65
 **Depends on:**
 - [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`J₁`](08-G1-and-9-more.md#frag-086b4b97)
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsHermitianInvolution`](../../../General/LinearAlgebra/HermitianMatrices.lean/14-IsHermitianInvolution-and-2-more.md#frag-1992e3b3) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 - [`IsHermitianInvolution.isUnit`](../../../General/LinearAlgebra/HermitianMatrices.lean/18-IsHermitianInvolution.isUnit-and-2-more.md#frag-20bfb4dd) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
@@ -64,7 +65,7 @@ end New
 
 end RealFrame
 ```
-<sub>`frag:9c37f6b3` · L375–384 · uses [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`J₁`](08-G1-and-9-more.md#frag-086b4b97), [`IsHermitianInvolution`](../../../General/LinearAlgebra/HermitianMatrices.lean/14-IsHermitianInvolution-and-2-more.md#frag-1992e3b3), [`IsHermitianInvolution.isUnit`](../../../General/LinearAlgebra/HermitianMatrices.lean/18-IsHermitianInvolution.isUnit-and-2-more.md#frag-20bfb4dd)</sub>
+<sub>`frag:9c37f6b3` · L375–384 · uses [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`J₁`](08-G1-and-9-more.md#frag-086b4b97), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsHermitianInvolution`](../../../General/LinearAlgebra/HermitianMatrices.lean/14-IsHermitianInvolution-and-2-more.md#frag-1992e3b3), [`IsHermitianInvolution.isUnit`](../../../General/LinearAlgebra/HermitianMatrices.lean/18-IsHermitianInvolution.isUnit-and-2-more.md#frag-20bfb4dd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

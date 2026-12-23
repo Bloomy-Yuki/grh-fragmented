@@ -38,6 +38,8 @@ content_hash: 1d1fa4e18fd2
 
 **Depends on:**
 - [`latticeStabilizer`, `GFin`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Agrees`](../Setup.lean/33-ideleM-and-4-more.md#frag-42b11419) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`MeetsAt`](10-MeetsAt-and-1-more.md#frag-e236684f)
@@ -85,7 +87,7 @@ lemma reduceAboveM_det_eq_zero_of_meetsAt {k : S.latticeStabilizer} (hk : S.Agre
     (h_right : ∀ (a : Fin 𝔰.ϱ) (j : W), Q j (Sum.inr a.castSucc) = 0) :
     S.reduceAboveM w (Q.submatrix id (lastIndices 𝔰 ρ)).det = 0 := by
 ```
-<sub>`frag:4d59db6a` · L1180–1196 · uses [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`Agrees`](../Setup.lean/33-ideleM-and-4-more.md#frag-42b11419), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`MeetsAt`](10-MeetsAt-and-1-more.md#frag-e236684f), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) +2 more</sub>
+<sub>`frag:4d59db6a` · L1180–1196 · uses [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Agrees`](../Setup.lean/33-ideleM-and-4-more.md#frag-42b11419), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`MeetsAt`](10-MeetsAt-and-1-more.md#frag-e236684f), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +130,7 @@ TODO(agent): one line saying what this block is.
       eq_zero_of_mulVec_eq_zero (by rwa [← RingHom.map_det]) h_ker_last
   exact not_and_or.2 h_not_both h_last
 ```
-<sub>`frag:1ea34c96` · L1198–1220 · uses [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`PairOccursInColumnsAt`](33-PairOccursInColumnsAt-and-1-more.md#frag-413d56a0), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`actionAt`](05-actionAt-and-2-more.md#frag-6a6dd005), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`exists_pairOccursInColumnsAt_top_of_meetsAt`](52-exists_pairOccursInColumnsAt_top_of_meetsAt.md#frag-115524b5) +4 more</sub>
+<sub>`frag:1ea34c96` · L1198–1220 · uses [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`PairOccursInColumnsAt`](33-PairOccursInColumnsAt-and-1-more.md#frag-413d56a0), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`actionAt`](05-actionAt-and-2-more.md#frag-6a6dd005), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

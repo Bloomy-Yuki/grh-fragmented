@@ -39,6 +39,9 @@ content_hash: 3adb2819a060
 **Depends on:**
 - [`AllBijective`](../Basic.lean/11-piAbFunctor-and-2-more.md#frag-492a3178) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`pointMap`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048)
 - [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`projective_and_eval_bijective`](33-projective_and_eval_bijective.md#frag-84974a61)
@@ -49,6 +52,8 @@ content_hash: 3adb2819a060
 **Used by:**
 - [`HasUniversalPoints.isBijective_of_isPullback`](44-HasUniversalPoints.isBijective_of_isPullback.md#frag-160257e9)
 - [`IsAcyclicOver.of_bijective`](../FilteredLimits.lean/11-IsAcyclicOver.of_bijective.md#frag-f8b09141) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`DepthVanishing.subsingleton_of_isWeaklyRegular`](../../Hodge/DepthVanishing.lean/09-DepthVanishing.subsingleton_of_isWeaklyRegular.md#frag-b90ea75e) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
+- [`isTestCohomEquiv_baseChangeTransition`](../../SmoothBaseChange.lean/07-isTestCohomEquiv_baseChangeTransition.md#frag-c686dcaa) · `src/Lib/Cohomology/SmoothBaseChange.lean`
 - [`exists_isPointwiseSurjective_and_isAcyclicAt`](../../../PadicComparison/Descent/AlmostDescent.lean/30-exists_isPointwiseSurjective_and_isAcyclicAt.md#frag-c7e22bc1) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 <!-- /frag:links -->
 
@@ -68,7 +73,7 @@ lemma isBijective_of_repr (z : Y'.obj B) (hz : AllBijective fun D : C' ↦ point
     (h_coeff : Bijective fun x : F.obj A ↦ c.coeffHom B (F.map (u B z).down x)) :
     c.IsBijective (freeAbMap u) := by
 ```
-<sub>`frag:f900ab5b` · L754–759 · uses [`AllBijective`](../Basic.lean/11-piAbFunctor-and-2-more.md#frag-492a3178), [`pointMap`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048), [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b)</sub>
+<sub>`frag:f900ab5b` · L754–759 · uses [`AllBijective`](../Basic.lean/11-piAbFunctor-and-2-more.md#frag-492a3178), [`pointMap`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048), [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +104,7 @@ end Comparison
 
 end BijectiveComparisons
 ```
-<sub>`frag:257d1474` · L761–771 · uses [`projective_and_eval_bijective`](33-projective_and_eval_bijective.md#frag-84974a61), [`homOfValue`](35-homOfValue.md#frag-1a727daf), [`homOfValue_app`](36-IsBijective.trans_iff-and-3-more.md#frag-e360cf25), [`isBijective_reprBy_iff`](37-isBijective_reprBy_iff.md#frag-32a93106)</sub>
+<sub>`frag:257d1474` · L761–771 · uses [`projective_and_eval_bijective`](33-projective_and_eval_bijective.md#frag-84974a61), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`homOfValue`](35-homOfValue.md#frag-1a727daf), [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`homOfValue_app`](36-IsBijective.trans_iff-and-3-more.md#frag-e360cf25), [`isBijective_reprBy_iff`](37-isBijective_reprBy_iff.md#frag-32a93106)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

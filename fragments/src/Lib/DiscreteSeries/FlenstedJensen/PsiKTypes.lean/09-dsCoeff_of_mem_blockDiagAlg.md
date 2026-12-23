@@ -37,6 +37,7 @@ content_hash: e51501656f1b
 
 **Depends on:**
 - [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`dsCoeff`, `lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`weightMinors`, `maxCompactU`, `haarK`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
@@ -46,6 +47,7 @@ content_hash: e51501656f1b
 - [`HCParam.HasGap.isKDominant_lowestKType`](../CasimirEigenfunction.lean/08-HCParam.HasGap.isKDominant_lowestKType.md#frag-afac8021) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`blockDiagPart_of_mem`](../../Holomorphic/MaximalCompactMinors.lean/11-blockDiagPart_of_mem.md#frag-8083f1be) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`maxCompactU.coe_inv`](../../Holomorphic/MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-b5724f1d) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
+- [`IsHolOfWeight.integral_mul_conj_weightMinors`](../../Holomorphic/HighestVectorExtension.lean/30-IsHolOfWeight.integral_mul_conj_weightMinors.md#frag-005791af) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
 
 **Used by:**
 - [`dsCoeff_of_mem_maxCompactU`](10-dsCoeff_of_mem_maxCompactU.md#frag-5937106d)
@@ -69,7 +71,7 @@ principal minor of a on {i | t ≤ Λ i}, with each factor for t ≤ 0 divided b
 theorem dsCoeff_of_mem_blockDiagAlg (hg : l.HasGap h) {a : Matrix n n ℂ} (ha : a ∈ blockDiagAlg ε)
     (ha_det : a.det ≠ 0) : l.dsCoeff a = weightMinors l.lowestKType a := by
 ```
-<sub>`frag:fd25fe2b` · L166–173 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6)</sub>
+<sub>`frag:fd25fe2b` · L166–173 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ TODO(agent): one line saying what this block is.
   rw [dsCoeff, blockDiagPart_of_mem ha, nonsing_inv_mul a ha_det.isUnit, flenstedJensen]
   simp [h_int, ← maxCompactU.coe_inv, ne_of_gt, GeneralLinearGroup.det_ne_zero]
 ```
-<sub>`frag:7902bde6` · L175–187 · uses [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`conj`](../../../General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72), [`haarK`](../Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`isHolOfWeight_weightMinors`](../../Holomorphic/HighestVectorExtension.lean/14-isHolOfWeight_weightMinors.md#frag-339ffdc3), [`HCParam.HasGap.neg`](../Defs.lean/16-HCParam.HasGap.mono-and-2-more.md#frag-bb35acd0), [`HCParam.HasGap.isKDominant_lowestKType`](../CasimirEigenfunction.lean/08-HCParam.HasGap.isKDominant_lowestKType.md#frag-afac8021) +2 more</sub>
+<sub>`frag:7902bde6` · L175–187 · uses [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`conj`](../../../General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72), [`haarK`](../Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`isHolOfWeight_weightMinors`](../../Holomorphic/HighestVectorExtension.lean/14-isHolOfWeight_weightMinors.md#frag-339ffdc3), [`HCParam.HasGap.neg`](../Defs.lean/16-HCParam.HasGap.mono-and-2-more.md#frag-bb35acd0) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

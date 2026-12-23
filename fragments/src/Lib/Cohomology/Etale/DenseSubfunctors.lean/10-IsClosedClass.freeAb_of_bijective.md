@@ -48,6 +48,8 @@ content_hash: 472cb1b45033
 - [`IsClosedClass.relFreeAb_iSup_commaUnitLocus`](../../Hodge/DepthVanishing.lean/08-IsClosedClass.relFreeAb_iSup_commaUnitLocus.md#frag-3d05796e) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
 - [`kunneth`](../../Hodge/Kunneth.lean/07-kunneth.md#frag-f5f3b829) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
 - [`ComparedTheory.mem_of_isClosedClass_of_isCharting`](../../SmoothBaseChange.lean/04-ComparedTheory.mem_of_isClosedClass_of_isCharting.md#frag-4af3d2a0) · `src/Lib/Cohomology/SmoothBaseChange.lean`
+- [`Comparison.IsBijective.isBijectiveOn_of_compatibleRoots`](../../../PadicComparison/Crystalline/ComparisonMap.lean/23-Comparison.IsBijective.isBijectiveOn_of_compatibleRoots.md#frag-ba8a763c) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`hasFlatBaseChange_freeAb_pdReduction_of_isCharting`](../../../PadicComparison/Crystalline/ComparisonMap.lean/27-hasFlatBaseChange_freeAb_pdReduction_of_isCharting.md#frag-ee699542) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-34871a8a"></a>

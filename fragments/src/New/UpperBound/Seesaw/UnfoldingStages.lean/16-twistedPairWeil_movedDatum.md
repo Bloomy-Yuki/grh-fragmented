@@ -36,13 +36,18 @@ content_hash: cf4d0af31a1e
 **Source:** [`src/New/UpperBound/Seesaw/UnfoldingStages.lean` L611–617](../../../../../../src/New/UpperBound/Seesaw/UnfoldingStages.lean#L611-L617) · **File overview:** [UnfoldingStages.lean](README.md)
 
 **Depends on:**
-- [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G`, `GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`signsY`](../../Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`twistedPairWeil`](../../../../Lib/Weil/DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-68058b4d) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`rankTwist`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`chainChar`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-0ce4a4e6) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`movedDatum`](15-movedDatum.md#frag-e2910b24)
+- [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`datumY`](../../Objects/RowChain.lean/06-datumY.md#frag-c38f9e9e) · `src/New/UpperBound/Objects/RowChain.lean`
 - [`New.rep_apply_apply`](../../../../Lib/General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
@@ -69,7 +74,7 @@ lemma twistedPairWeil_movedDatum (k : ℕ) (g : New.G D.E (D.signsY k))
       twistedPairWeil (rankTwist (D.chainChar ϑ (k + 1))) (g * (ξ k, y k), h) (datumY ϑ k) := by
   rw [movedDatum, rep_apply_apply, mk_mul_mk, mul_one]
 ```
-<sub>`frag:e4b345f8` · L611–617 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`signsY`](../../Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d), [`twistedPairWeil`](../../../../Lib/Weil/DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-68058b4d), [`rankTwist`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`chainChar`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-0ce4a4e6), [`movedDatum`](15-movedDatum.md#frag-e2910b24), [`datumY`](../../Objects/RowChain.lean/06-datumY.md#frag-c38f9e9e) +1 more</sub>
+<sub>`frag:e4b345f8` · L611–617 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`signsY`](../../Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d), [`twistedPairWeil`](../../../../Lib/Weil/DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-68058b4d), [`rankTwist`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`chainChar`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-0ce4a4e6) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

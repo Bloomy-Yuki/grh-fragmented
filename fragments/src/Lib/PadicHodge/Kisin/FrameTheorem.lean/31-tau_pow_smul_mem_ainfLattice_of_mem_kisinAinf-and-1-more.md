@@ -39,6 +39,8 @@ content_hash: 1788bb90e279
 
 **Depends on:**
 - [`Frame`](08-Frame.md#frag-c5f5b98d)
+- [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Ambient`, `ainfLattice`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -50,7 +52,8 @@ content_hash: 1788bb90e279
 - [`exists_comb_eq_tau_pow_smul_of_mem_ainfLattice`](20-exists_comb_eq_tau_pow_smul_of_mem_ainfLattice.md#frag-69f6ba08)
 - [`comb_zero_apply`](27-linearIndependent_n-and-2-more.md#frag-a9545a38)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`frame_theorem`](34-frame_theorem.md#frag-f6df5822)
 <!-- /frag:links -->
 
 <a id="frag-ca457686"></a>
@@ -69,7 +72,7 @@ private lemma tau_pow_smul_mem_ainfLattice_of_mem_kisinAinf (F : Frame L) {x : L
   obtain ⟨t, rfl⟩ := (mem_span_range_iff_exists_fun Ainf).mp (F.span_n_eq_kisinAinf.ge hx)
   simp [F.tau_pow_smul_sum_eq_latticeVec, ainfLattice_eq_range_latticeVec]
 ```
-<sub>`frag:ca457686` · L705–710 · uses [`Frame`](08-Frame.md#frag-c5f5b98d), [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a), [`ainfLattice`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-ebcc57bb), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`span_n_eq_kisinAinf`](25-span_n_eq_kisinAinf.md#frag-390c86c3) +2 more</sub>
+<sub>`frag:ca457686` · L705–710 · uses [`Frame`](08-Frame.md#frag-c5f5b98d), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a), [`ainfLattice`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-ebcc57bb) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +99,7 @@ private lemma tau_pow_smul_mem_kisinAinf_of_mem_ainfLattice (F : Frame L) {x : L
   rw [← ht, ← F.span_n_eq_kisinAinf, F.comb_zero_apply]
   exact (mem_span_range_iff_exists_fun Ainf).mpr ⟨t, rfl⟩
 ```
-<sub>`frag:455eb448` · L713–719 · uses [`Frame`](08-Frame.md#frag-c5f5b98d), [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`ainfLattice`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-ebcc57bb), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a), [`kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45), [`exists_comb_eq_tau_pow_smul_of_mem_ainfLattice`](20-exists_comb_eq_tau_pow_smul_of_mem_ainfLattice.md#frag-69f6ba08), [`span_n_eq_kisinAinf`](25-span_n_eq_kisinAinf.md#frag-390c86c3) +2 more</sub>
+<sub>`frag:455eb448` · L713–719 · uses [`Frame`](08-Frame.md#frag-c5f5b98d), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`ainfLattice`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-ebcc57bb), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a), [`kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

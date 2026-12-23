@@ -49,6 +49,7 @@ content_hash: 187db2163588
 - [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`levi`](../../../Weil/MixedModel/IsotropicSplitting.lean/33-levi.md#frag-58054cbb) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`exists_eq_radicalElement_mul_levi_mul_isAdapted`](../../../Adelic/Witt/IwasawaDecomposition.lean/24-exists_eq_radicalElement_mul_levi_mul_isAdapted.md#frag-894a2ae6) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
+- [`IsAdapted.slice_omega_vacElem`](../../../Weil/MixedModel/ZeroTerm.lean/27-IsAdapted.slice_omega_vacElem.md#frag-a2a8d092) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`G.ext_adeleMatrix`](../../../Adelic/Unitary/WeakApproximation.lean/03-G.ext_adeleMatrix-and-1-more.md#frag-70066ef5) · `src/Lib/Adelic/Unitary/WeakApproximation.lean`
 - [`G.adeleMatrix_ofMatrix`](../../../Adelic/Unitary/GramMatrix.lean/09-G.adeleMatrix_ofMatrix.md#frag-4d11aa9a) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
 - [`chiAdelic`](../../../Weil/Construction/FiniteMultiplier.lean/34-chiAdelic-and-1-more.md#frag-fb4ecdba) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
@@ -129,7 +130,7 @@ TODO(agent): one line saying what this block is.
         rw [hc, smul_smul, smul_smul]
         ring_nf
 ```
-<sub>`frag:8ab66b38` · L526–553 · uses [`IsAdapted`](../../../Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`levi`](../../../Weil/MixedModel/IsotropicSplitting.lean/33-levi.md#frag-58054cbb), [`exists_eq_radicalElement_mul_levi_mul_isAdapted`](../../../Adelic/Witt/IwasawaDecomposition.lean/24-exists_eq_radicalElement_mul_levi_mul_isAdapted.md#frag-894a2ae6), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`slice`](../../../Weil/MixedModel/ZeroTerm.lean/06-slice.md#frag-90eda251), [`ω`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`vacElem`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf) +8 more</sub>
+<sub>`frag:8ab66b38` · L526–553 · uses [`IsAdapted`](../../../Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`levi`](../../../Weil/MixedModel/IsotropicSplitting.lean/33-levi.md#frag-58054cbb), [`exists_eq_radicalElement_mul_levi_mul_isAdapted`](../../../Adelic/Witt/IwasawaDecomposition.lean/24-exists_eq_radicalElement_mul_levi_mul_isAdapted.md#frag-894a2ae6), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`slice`](../../../Weil/MixedModel/ZeroTerm.lean/06-slice.md#frag-90eda251), [`ω`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`vacElem`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 0d40110c14c7
 
 **Depends on:**
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`locallyIntegrable_one_add_sqrt_inv_norm_sub_one`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/15-locallyIntegrable_one_add_sqrt_inv_norm_sub_one.md#frag-067e8f36) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 
@@ -66,7 +67,7 @@ lemma locallyIntegrable_prod_one_add_sqrt :
   exact ⟨Set.univ.pi C, set_pi_mem_nhds finite_univ fun w _ ↦ hC w,
     (Integrable.fintype_prod_dep hC_int).mono_measure (restrict_pi_pi _ C).le⟩
 ```
-<sub>`frag:53b67be3` · L391–401 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`locallyIntegrable_one_add_sqrt_inv_norm_sub_one`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/15-locallyIntegrable_one_add_sqrt_inv_norm_sub_one.md#frag-067e8f36)</sub>
+<sub>`frag:53b67be3` · L391–401 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`locallyIntegrable_one_add_sqrt_inv_norm_sub_one`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/15-locallyIntegrable_one_add_sqrt_inv_norm_sub_one.md#frag-067e8f36)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

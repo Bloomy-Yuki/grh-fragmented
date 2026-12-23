@@ -55,6 +55,8 @@ content_hash: 644e87a91525
 - [`finAdeleIncl`](../../../../Lib/Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-2fe2293e) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsThetaProduct`](07-IsThetaProduct.md#frag-b270e041)
 - [`exists_isThetaProduct_cmCurve`](10-exists_isThetaProduct_cmCurve.md#frag-59c62679)
+- [`IsThetaProduct.theta_eq_one`](08-IsThetaProduct.theta_eq_one.md#frag-803b9e46)
+- [`IsThetaProduct.exists_smul_vacElem_eq_sum`](11-IsThetaProduct.exists_smul_vacElem_eq_sum.md#frag-de8e50d5)
 - [`finitePart_le_span_translates`](27-finitePart_le_span_translates.md#frag-6ceac33a)
 - [`exists_isThetaProduct`](09-exists_isThetaProduct.md#frag-a8d9c5bc)
 - [`norm_gal_periodFactor_div_mul_areaScale_sq`](26-norm_gal_periodFactor_div_mul_areaScale_sq.md#frag-3f98f17d)
@@ -63,8 +65,12 @@ content_hash: 644e87a91525
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`zetaCoord`](04-zetaCoord.md#frag-5c81d788)
 - [`exists_rational_translate_eq`](29-exists_rational_translate_eq.md#frag-3a3ea6a5)
+- [`IsThetaProduct.isJetConjugate_of_map_taylorAtZero_eq`](30-IsThetaProduct.isJetConjugate_of_map_taylorAtZero_eq.md#frag-b3d5e14b)
 - [`zetaCoordThetaTranslate`](06-zetaCoordThetaTranslate-and-1-more.md#frag-5c971887)
 - [`zetaCoord_smul`](05-zetaCoord_smul.md#frag-9f81ee92)
+- [`PeriodPair.area`](../../../../Lib/CM/Sigma/Basic.lean/03-PeriodPair.area-and-2-more.md#frag-2a588ca5) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice.latticeModule`](../../../../Lib/CM/GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20) · `src/Lib/CM/GoodReduction.lean`
+- [`twistedTranslate`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
 - [`New.Parameters.exists_isJetConjugation`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/04-New.Parameters.exists_isJetConjugation.md#frag-f343c5be) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
@@ -170,7 +176,7 @@ end New.Parameters
 
 end
 ```
-<sub>`frag:c015c68a` · L655–708 · uses [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`cmCurve`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-fb041714), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`cmPeriod`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-592a470f), [`taylorAtZero`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`CMLattice.complex_multiplication_theta`](../../../../Lib/CM/ChowlaSelberg.lean/09-CMLattice.complex_multiplication_theta.md#frag-0af3da56) +20 more</sub>
+<sub>`frag:c015c68a` · L655–708 · uses [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`cmCurve`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-fb041714), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`cmPeriod`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-592a470f), [`taylorAtZero`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`CMLattice.complex_multiplication_theta`](../../../../Lib/CM/ChowlaSelberg.lean/09-CMLattice.complex_multiplication_theta.md#frag-0af3da56) +26 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

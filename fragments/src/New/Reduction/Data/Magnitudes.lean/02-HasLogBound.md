@@ -40,6 +40,7 @@ $$|F|\le e^{l}\quad(\text{flag true}),\qquad e^{l}\le F\quad(\text{flag false}).
 
 **Depends on:**
 - [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
 - [`hasLogBound_deltaE`](../../../Derivatives/Field/ChosenPlaces.lean/21-hasLogBound_deltaE.md#frag-ae085237) · `src/New/Derivatives/Field/ChosenPlaces.lean`
@@ -86,7 +87,7 @@ class HasLogBound (D : Data P) (u : Bool) (F : ℝ) (l : outParam ℝ) where
   /-- The upper bound `|F| ≤ exp l` if `u` is `true`, the lower bound `exp l ≤ F` otherwise. -/
   out : if u then |F| ≤ exp l else exp l ≤ F
 ```
-<sub>`frag:4ff461f8` · L47–54 · uses [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a)</sub>
+<sub>`frag:4ff461f8` · L47–54 · uses [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

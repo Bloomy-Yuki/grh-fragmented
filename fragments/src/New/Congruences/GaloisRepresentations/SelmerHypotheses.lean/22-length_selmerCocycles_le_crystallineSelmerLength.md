@@ -40,6 +40,8 @@ content_hash: 0eed78241594
 - [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 - [`AbsGal`, `placesAboveM`](04-AbsGal-and-2-more.md#frag-17e7a719)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`selmerCocycles`](17-selmerCocycles.md#frag-9edb9a10)
@@ -77,7 +79,7 @@ lemma length_selmerCocycles_le_crystallineSelmerLength {n : Type} [Fintype n] [D
     (γ : AbsGal D) :
     Module.length O (selmerCocycles ρ Q M γ) ≤ crystallineSelmerLength ρ Q γ := by
 ```
-<sub>`frag:93f65ff6` · L411–421 · uses [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`AbsGal`](04-AbsGal-and-2-more.md#frag-17e7a719), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`selmerCocycles`](17-selmerCocycles.md#frag-9edb9a10), [`crystallineSelmerLength`](20-HasTwistedLattice-and-1-more.md#frag-b511537c)</sub>
+<sub>`frag:93f65ff6` · L411–421 · uses [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`AbsGal`](04-AbsGal-and-2-more.md#frag-17e7a719), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`selmerCocycles`](17-selmerCocycles.md#frag-9edb9a10) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +109,7 @@ TODO(agent): one line saying what this block is.
     · simpa using hzγ
   exact (length_mono h_sub).trans (length_le_divisibleSelmerLength (NeZero.ne _))
 ```
-<sub>`frag:1cf9291e` · L423–432 · uses [`selmerCocycles`](17-selmerCocycles.md#frag-9edb9a10), [`selmerModule`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`placesAboveM`](04-AbsGal-and-2-more.md#frag-e8697966), [`crysRelations`](../../LocalLoss/Basic.lean/18-coefficientEmbedding-and-3-more.md#frag-77b46379), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`mem_obeying`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/06-relLength_bot-and-6-more.md#frag-e693aef7) +2 more</sub>
+<sub>`frag:1cf9291e` · L423–432 · uses [`selmerCocycles`](17-selmerCocycles.md#frag-9edb9a10), [`selmerModule`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`placesAboveM`](04-AbsGal-and-2-more.md#frag-e8697966), [`crysRelations`](../../LocalLoss/Basic.lean/18-coefficientEmbedding-and-3-more.md#frag-77b46379) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

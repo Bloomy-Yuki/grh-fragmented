@@ -37,11 +37,13 @@ content_hash: efb136e1a5b8
 
 **Depends on:**
 - [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a)
+- [`Chart`](05-Chart.md#frag-d6ef49e9)
 
 **Used by:**
 - [`z_dvd_sub`](../Bicommutant.lean/28-z_dvd_sub.md#frag-0f60d0d9) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`phi_pow_z`](35-phi_pow_z-and-1-more.md#frag-8aae39ec)
 - [`Chart.exists_smul_z_eq_of_transitive`](../KummerChartExistence.lean/15-Chart.exists_smul_z_eq_of_transitive.md#frag-901c1d29) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`exists_kummerChart`](../KummerChartExistence.lean/18-exists_kummerChart.md#frag-22e0d18c) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`frobEnd_pow_ainfToBPlus_z`](../../RadiusLemma.lean/07-frobEnd_pow_ainfToBPlus-and-1-more.md#frag-c91f126c) · `src/Lib/PadicHodge/RadiusLemma.lean`
 - [`tau_mul_z_dvd_smul_sub`](../../RadiusLemma.lean/08-tau_mul_z_dvd_smul_sub.md#frag-46ea0f34) · `src/Lib/PadicHodge/RadiusLemma.lean`
 - [`exists_inertia_smul_z_eq_teichmuller`](../../../../New/Congruences/Lifting/TameCharts.lean/12-exists_inertia_smul_z_eq_teichmuller.md#frag-0475fbf2) · `src/New/Congruences/Lifting/TameCharts.lean`
@@ -60,7 +62,7 @@ content_hash: efb136e1a5b8
 ```lean4
 lemma z_eq_teichmuller : c.z = teichmuller p c.varpiFlat := c.seriesMap_X
 ```
-<sub>`frag:00bf65c7` · L299–299 · uses [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a)</sub>
+<sub>`frag:00bf65c7` · L299–299 · uses [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`Chart`](05-Chart.md#frag-d6ef49e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,7 +37,9 @@ content_hash: 3d6412d8f488
 
 **Depends on:**
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`CompleteSplitting`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-fc89c7d8) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`exists_compact_parabolic_normal_form`](03-exists_compact_parabolic_normal_form.md#frag-fa69631c)
 - [`exists_isBoundedDualBasis`](../../../Adelic/Reduction/FiniteVolume.lean/10-exists_isBoundedDualBasis.md#frag-c612b18d) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -51,8 +53,13 @@ content_hash: 3d6412d8f488
 - [`gram_invariant`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-66dc5145) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`gram_mul`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-f5d263f1) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`witt`](../../../Adelic/Unitary/RationalPoints.lean/08-witt-and-1-more.md#frag-7325f466) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
+- [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`adeleMatrix_ratEmbed`](../../../Adelic/Adeles/StrongApproximation.lean/03-adeleMatrix_ratEmbed.md#frag-52db25eb) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`radicalElement_inv`](../../../Weil/MixedModel/IsotropicSplitting.lean/41-radicalElement_inv.md#frag-c0ba7f12) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`actsOnFrame_radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/39-actsOnFrame_radicalElement-and-1-more.md#frag-e433c192) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`actsOnFrame_levi`](../../../Weil/MixedModel/IsotropicSplitting.lean/34-levi_mul_lAdelic-and-2-more.md#frag-f455f09f) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`IsCompact.image_of_continuous`](../../../General/Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-243c521d) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
 - [`New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm`](12-New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm.md#frag-e96b43e4)
@@ -97,7 +104,7 @@ lemma exists_siegel_set :
     ∃ Ω : Set (G E s), IsCompact Ω ∧ ∀ g : G E s, ∃ (γ : U S.J) (x : p → ℕ), ∃ κ ∈ Ω,
       g = S.ratEmbed γ * P.levi (dyadicDiag fun i : p ↦ x i, 1) * κ := by
 ```
-<sub>`frag:469276f1` · L130–136 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a)</sub>
+<sub>`frag:469276f1` · L130–136 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`CompleteSplitting`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-fc89c7d8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -202,7 +209,7 @@ TODO(agent): one line saying what this block is.
   simp [← inl_apply, ← ht, dyadicDiag, mul_assoc, _root_.zpow_add, ↓ ← Pi.mul_def,
     -coe_units_inv]
 ```
-<sub>`frag:3ad3749d` · L138–222 · uses [`exists_compact_parabolic_normal_form`](03-exists_compact_parabolic_normal_form.md#frag-fa69631c), [`exists_isBoundedDualBasis`](../../../Adelic/Reduction/FiniteVolume.lean/10-exists_isBoundedDualBasis.md#frag-c612b18d), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`HasLeftInv`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`projectionOff`](../../../Adelic/Reduction/FiniteVolume.lean/06-finitePartGL-and-3-more.md#frag-8102c654), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`isUnit_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a) +11 more</sub>
+<sub>`frag:3ad3749d` · L138–222 · uses [`exists_compact_parabolic_normal_form`](03-exists_compact_parabolic_normal_form.md#frag-fa69631c), [`CompleteSplitting`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`exists_isBoundedDualBasis`](../../../Adelic/Reduction/FiniteVolume.lean/10-exists_isBoundedDualBasis.md#frag-c612b18d), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`HasLeftInv`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`projectionOff`](../../../Adelic/Reduction/FiniteVolume.lean/06-finitePartGL-and-3-more.md#frag-8102c654), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

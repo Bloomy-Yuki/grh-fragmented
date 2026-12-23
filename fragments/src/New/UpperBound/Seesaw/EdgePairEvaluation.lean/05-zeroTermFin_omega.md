@@ -37,6 +37,7 @@ content_hash: 67ff6b90135d
 
 **Depends on:**
 - [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -73,7 +74,7 @@ lemma zeroTermFin_omega (D : V.Splitting V₀ p) {g : Gf E n} {g₀ : G E s₀} 
     zeroTermFin D (V.ω (1, g) f) = (chiAdelic d)⁻¹ • V₀.ω g₀ (zeroTermFin D f) := by
   simp [zeroTermFin, ← D.zeroTerm_omega g₀ hi hk d hd, omega_integrated]
 ```
-<sub>`frag:0c8ed5b0` · L132–141 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`iCoord`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-4e96bff2), [`G.adeleMatrix`](../../../../Lib/Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`iAdelic`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`ActsOnFrame`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/30-ActsOnFrame.md#frag-59ad676f) +6 more</sub>
+<sub>`frag:0c8ed5b0` · L132–141 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`iCoord`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-4e96bff2), [`G.adeleMatrix`](../../../../Lib/Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`iAdelic`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

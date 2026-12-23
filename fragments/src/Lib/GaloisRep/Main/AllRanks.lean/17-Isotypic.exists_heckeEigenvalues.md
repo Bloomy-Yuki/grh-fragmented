@@ -40,6 +40,8 @@ content_hash: a9b9daf0a4c7
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Space.forms`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`Isotypic`, `eigenformsAt`](16-localGroupAlgebra-and-2-more.md#frag-9964b080)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 
 **Used by:**
 - [`Isotypic.heckeEigenvalues`](18-Isotypic.heckeEigenvalues-and-2-more.md#frag-2ce308d8)
@@ -65,7 +67,7 @@ lemma Isotypic.exists_heckeEigenvalues :
       f ∈ x.val ↔ ∀ᶠ w : FinPlace E in cofinite, f ∈ eigenformsAt V κ w (t w) :=
   x.prop
 ```
-<sub>`frag:764bee65` · L632–640 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Space.forms`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`Isotypic`](16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`eigenformsAt`](16-localGroupAlgebra-and-2-more.md#frag-b82aa66e)</sub>
+<sub>`frag:764bee65` · L632–640 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Space.forms`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`Isotypic`](16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`eigenformsAt`](16-localGroupAlgebra-and-2-more.md#frag-b82aa66e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

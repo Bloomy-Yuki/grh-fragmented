@@ -43,6 +43,7 @@ content_hash: 5c0356ee07ed
 - [`piPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/02-piPrime.md#frag-68d7abc5) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`primeNorm`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`exponentSeries`](12-negLogThetaPart-and-1-more.md#frag-389fb242)
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`coeff_exponentSeries_eq_zero_of_lt`](21-coeff_exponentSeries_eq_zero_of_lt.md#frag-f681b165)
 - [`norm_sub_le_of_norm_one_sub_mul_sub_le`](../../../../Lib/General/Algebra/SeriesCongruences.lean/25-norm_sub_le_of_norm_one_sub_mul_sub_le.md#frag-111c678c) · `src/Lib/General/Algebra/SeriesCongruences.lean`
 - [`norm_piPrime_lt_one`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/18-norm_piPrime_lt_one.md#frag-28614247) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
@@ -76,7 +77,7 @@ lemma norm_coeff_exponentSeries_sub_le {ϖ : ℂ_[p]} (hp : chiK d p ≠ 1) {n :
   · exact norm_sub_le_of_norm_one_sub_mul_sub_le (norm_piPrime_lt_one d)
       (norm_piPrime_pow_div_le hp hn) a.property h_eq
 ```
-<sub>`frag:11b32c2d` · L438–450 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`leastFlatDegree`](02-leastFlatDegree.md#frag-ecece023), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`piPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/02-piPrime.md#frag-68d7abc5), [`primeNorm`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`exponentSeries`](12-negLogThetaPart-and-1-more.md#frag-389fb242), [`coeff_exponentSeries_eq_zero_of_lt`](21-coeff_exponentSeries_eq_zero_of_lt.md#frag-f681b165), [`norm_sub_le_of_norm_one_sub_mul_sub_le`](../../../../Lib/General/Algebra/SeriesCongruences.lean/25-norm_sub_le_of_norm_one_sub_mul_sub_le.md#frag-111c678c) +2 more</sub>
+<sub>`frag:11b32c2d` · L438–450 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`leastFlatDegree`](02-leastFlatDegree.md#frag-ecece023), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`piPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/02-piPrime.md#frag-68d7abc5), [`primeNorm`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`exponentSeries`](12-negLogThetaPart-and-1-more.md#frag-389fb242), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`coeff_exponentSeries_eq_zero_of_lt`](21-coeff_exponentSeries_eq_zero_of_lt.md#frag-f681b165) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

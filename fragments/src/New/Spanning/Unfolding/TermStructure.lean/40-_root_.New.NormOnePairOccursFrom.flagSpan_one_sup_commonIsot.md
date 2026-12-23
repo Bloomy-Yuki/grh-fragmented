@@ -37,6 +37,7 @@ content_hash: 499d03c1a6f8
 **Source:** [`src/New/Spanning/Unfolding/TermStructure.lean` L647–662](../../../../../../src/New/Spanning/Unfolding/TermStructure.lean#L647-L662) · **File overview:** [TermStructure.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`NormOnePairOccursFrom`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`flagSpan`](33-flagSpan.md#frag-e41917e1)
 - [`commonIsotropic`, `isotropicSpan`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b) · `src/New/Spanning/Unfolding/Link.lean`
@@ -44,6 +45,7 @@ content_hash: 499d03c1a6f8
 - [`commonIsotropic_le_isotropicSpan_one`](04-framePerpToX0_apply-and-3-more.md#frag-09499334)
 - [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Filling.exists_frameImage_eq_of_normOnePairOccursFrom`](../Link.lean/08-Filling.exists_frameImage_eq_of_normOnePairOccursFrom.md#frag-06d6208e) · `src/New/Spanning/Unfolding/Link.lean`
 - [`NormOnePairOccursFrom.inv`](../Link.lean/06-NormOnePairOccursFrom.inv.md#frag-40127ab1) · `src/New/Spanning/Unfolding/Link.lean`
 - [`frameImage_mulVec`](../BesselLevelStructure.lean/20-frameImage_one_mulVec-and-2-more.md#frag-b087d057) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
@@ -71,7 +73,7 @@ lemma _root_.New.NormOnePairOccursFrom.flagSpan_one_sup_commonIsotropic {j : Fin
     (h_occurs : NormOnePairOccursFrom j.val γ) (hj : j.val ≤ 𝔰.ϱ) :
     flagSpan 1 j ⊔ commonIsotropic γ = isotropicSpan 1 := by
 ```
-<sub>`frag:2cf7dd4b` · L647–653 · uses [`NormOnePairOccursFrom`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304), [`flagSpan`](33-flagSpan.md#frag-e41917e1), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`isotropicSpan`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ec4cff1e)</sub>
+<sub>`frag:2cf7dd4b` · L647–653 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`NormOnePairOccursFrom`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304), [`flagSpan`](33-flagSpan.md#frag-e41917e1), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`isotropicSpan`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ec4cff1e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ TODO(agent): one line saying what this block is.
     simp [mulVec_mulVec]
   exact ⟨x', hx', frameImage_mulVec_mem_commonIsotropic h_shared (.inl ((hx' 𝔰.top hj).trans hx))⟩
 ```
-<sub>`frag:c062eec0` · L655–662 · uses [`flagSpan_sup_eq_isotropicSpan`](38-flagSpan_sup_eq_isotropicSpan.md#frag-ae1d7397), [`commonIsotropic_le_isotropicSpan_one`](04-framePerpToX0_apply-and-3-more.md#frag-09499334), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling.exists_frameImage_eq_of_normOnePairOccursFrom`](../Link.lean/08-Filling.exists_frameImage_eq_of_normOnePairOccursFrom.md#frag-06d6208e), [`NormOnePairOccursFrom.inv`](../Link.lean/06-NormOnePairOccursFrom.inv.md#frag-40127ab1), [`frameImage_mulVec`](../BesselLevelStructure.lean/20-frameImage_one_mulVec-and-2-more.md#frag-b087d057), [`frameImage_mulVec_mem_commonIsotropic`](37-frameImage_mulVec_mem_commonIsotropic.md#frag-76871c85) +1 more</sub>
+<sub>`frag:c062eec0` · L655–662 · uses [`flagSpan_sup_eq_isotropicSpan`](38-flagSpan_sup_eq_isotropicSpan.md#frag-ae1d7397), [`commonIsotropic_le_isotropicSpan_one`](04-framePerpToX0_apply-and-3-more.md#frag-09499334), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Filling.exists_frameImage_eq_of_normOnePairOccursFrom`](../Link.lean/08-Filling.exists_frameImage_eq_of_normOnePairOccursFrom.md#frag-06d6208e), [`NormOnePairOccursFrom.inv`](../Link.lean/06-NormOnePairOccursFrom.inv.md#frag-40127ab1) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

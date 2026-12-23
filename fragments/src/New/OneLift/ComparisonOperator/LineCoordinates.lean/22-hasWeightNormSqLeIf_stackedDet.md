@@ -37,6 +37,8 @@ content_hash: 87a07f05ce2c
 
 **Depends on:**
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`RowChoice`, `FlatIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-1a88803d) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`E`, `Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`FirstFactorIndex`, `DetIndex`, `untwistedDescentPair`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
@@ -86,7 +88,7 @@ lemma hasWeightNormSqLeIf_stackedDet (j : D.LiftIndex) (i : D.RowChoice)
       (.map (φ.comp (eval z)) (inFirstCols (stackedDet τ (constantRows j i Y τ l) (posEquiv j))))
       (↑(D.M ^ 9) ^ (12 * D.m + 1)) := by
 ```
-<sub>`frag:c7016f27` · L475–491 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`RowChoice`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-1a88803d), [`FlatIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-63cd4156), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`AddedIndex`](13-RowChoice.classRep-and-6-more.md#frag-9f253293), [`DetIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-f309a0a9) +11 more</sub>
+<sub>`frag:c7016f27` · L475–491 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`RowChoice`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-1a88803d), [`FlatIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-63cd4156), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -162,7 +164,7 @@ TODO(agent): one line saying what this block is.
       one_le_pow₀, ↓ constantRows, ↓ inclMatrix, Matrix.one_apply, ↓ ite_apply]
   exact h_norm.trans (prod_sum_norm_sq_le_M_pow j h_rest hZ)
 ```
-<sub>`frag:d44b5488` · L493–548 · uses [`posRank`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-1ff8cdda), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`targetParameter_eq`](../../../Reduction/Data/LevelAndTwists.lean/11-targetParameter_eq.md#frag-cb3e895b), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`card_rowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/19-card_rowIndex.md#frag-36f3a5f8), [`AddedIndex`](13-RowChoice.classRep-and-6-more.md#frag-9f253293), [`constantRows`](14-constantRows.md#frag-12b882cb), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) +7 more</sub>
+<sub>`frag:d44b5488` · L493–548 · uses [`posRank`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-1ff8cdda), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`targetParameter_eq`](../../../Reduction/Data/LevelAndTwists.lean/11-targetParameter_eq.md#frag-cb3e895b), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`card_rowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/19-card_rowIndex.md#frag-36f3a5f8), [`AddedIndex`](13-RowChoice.classRep-and-6-more.md#frag-9f253293) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

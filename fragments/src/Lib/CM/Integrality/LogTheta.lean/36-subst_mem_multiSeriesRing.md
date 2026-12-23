@@ -38,6 +38,7 @@ content_hash: 636497414ed1
 **Depends on:**
 - [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`linearSeries`, `taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b) · `src/Lib/CM/Sigma/Basic.lean`
 - [`multiSeriesRing`](28-multiSeriesRing.md#frag-4926773d)
 - [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
@@ -77,7 +78,7 @@ lemma subst_mem_multiSeriesRing (μ : I → X → ℂ_[p]) [PrimeSevenModEight d
     (hv : v ∈ C.integralSeriesRing) (i : I) :
     v.subst (linearSeries (μ i)) ∈ C.multiSeriesRing μ := by
 ```
-<sub>`frag:7609e2c1` · L653–660 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`linearSeries`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`multiSeriesRing`](28-multiSeriesRing.md#frag-4926773d)</sub>
+<sub>`frag:7609e2c1` · L653–660 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`linearSeries`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`multiSeriesRing`](28-multiSeriesRing.md#frag-4926773d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +117,7 @@ TODO(agent): one line saying what this block is.
     (.of_constantCoeff_zero' C.isSeriesGenerator_translatedY.constantCoeff_eq_zero)
     (hasSubst_linearSeries (μ i))]
 ```
-<sub>`frag:6e6c3e3d` · L662–680 · uses [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`isSeriesGenerator_translatedY`](../../FormalGroup/IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b), [`linearSeries`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`hasSubst_translatedY_subst`](27-constantCoeff_translatedY_subst_linearSeries-and-1-more.md#frag-701178df), [`mem_multiSeriesRing_iff`](29-mem_multiSeriesRing_iff-and-2-more.md#frag-a1949c45) +1 more</sub>
+<sub>`frag:6e6c3e3d` · L662–680 · uses [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`isSeriesGenerator_translatedY`](../../FormalGroup/IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b), [`linearSeries`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`hasSubst_translatedY_subst`](27-constantCoeff_translatedY_subst_linearSeries-and-1-more.md#frag-701178df) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

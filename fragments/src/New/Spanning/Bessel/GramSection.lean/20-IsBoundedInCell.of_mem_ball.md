@@ -38,6 +38,7 @@ content_hash: 614d38b557a1
 
 **Depends on:**
 - [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsBoundedInCell`](03-IsBoundedInCell.md#frag-2bdd94a2)
 - [`IsBoundedInCell.isUnit_det_and_norm_inv_le`](17-IsBoundedInCell.isUnit_det_and_norm_inv_le.md#frag-728e6847)
 - [`oneSubNormSqInvCorner`](02-invCorner-and-2-more.md#frag-1de74ea5)
@@ -46,6 +47,7 @@ content_hash: 614d38b557a1
 
 **Used by:**
 - [`IsBoundedInCell.norm_sectionMatrix_le`](22-IsBoundedInCell.norm_sectionMatrix_le.md#frag-36538c29)
+- [`gramDiscReal_div_two_le_and_isBoundedInCell`](../OpenCellBound.lean/04-gramDiscReal_div_two_le_and_isBoundedInCell.md#frag-35431f1b) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-368a90aa"></a>
@@ -64,7 +66,7 @@ lemma IsBoundedInCell.of_mem_ball {Z : 𝔰.FrameMatrix} {T : ℝ} {Y : 𝔰.Fra
     (hZ : IsBoundedInCell Z T) (hT : 4 ≤ T) (hY : Y ∈ ball Z (T ^ 6)⁻¹) :
     IsBoundedInCell Y (2 * T) := by
 ```
-<sub>`frag:368a90aa` · L433–438 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`IsBoundedInCell`](03-IsBoundedInCell.md#frag-2bdd94a2)</sub>
+<sub>`frag:368a90aa` · L433–438 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsBoundedInCell`](03-IsBoundedInCell.md#frag-2bdd94a2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

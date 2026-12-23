@@ -37,7 +37,9 @@ content_hash: 8ad51508c3e4
 
 **Depends on:**
 - [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`LandsIn`](../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`PointFn.IsRegularOn`](../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
 - [`eq_zero_of_apply_eq_zero_of_dominant`](../../General/Geometry/SerreTheorem.lean/12-eq_zero_of_apply_eq_zero_of_dominant.md#frag-27dad6ef) · `src/Lib/General/Geometry/SerreTheorem.lean`
@@ -68,7 +70,7 @@ lemma H0_ext {r s : L.H0 R}
         r.val i B t = s.val i B t) :
     r = s := by
 ```
-<sub>`frag:108ec4b9` · L109–116 · uses [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`LandsIn`](../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca)</sub>
+<sub>`frag:108ec4b9` · L109–116 · uses [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`LandsIn`](../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`PointFn.IsRegularOn`](../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +97,7 @@ TODO(agent): one line saying what this block is.
   · exact h_agree (hr_reg i) (hs_reg i) B t ht
   · rw [hr_zero i B t ht, hs_zero i B t ht]
 ```
-<sub>`frag:29ece5dd` · L118–124 · uses [`LandsIn`](../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca)</sub>
+<sub>`frag:29ece5dd` · L118–124 · uses [`LandsIn`](../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

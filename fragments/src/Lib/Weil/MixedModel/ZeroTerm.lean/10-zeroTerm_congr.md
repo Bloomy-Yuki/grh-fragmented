@@ -38,6 +38,7 @@ content_hash: 061e26f64c1e
 **Depends on:**
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`zeroTerm`](04-zeroTerm.md#frag-340f2b24)
 - [`iAdelic`, `kAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`iCoord`, `kCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-4e96bff2) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
@@ -53,6 +54,7 @@ content_hash: 061e26f64c1e
 - [`isContPeriodic_along_k`](02-isContPeriodic_along_k.md#frag-d7a18b22)
 
 **Used by:**
+- [`lineTerm_eq_comp_zeroTerm`](../../../SiegelWeil/Tower/LineTerms.lean/11-lineTerm_eq_comp_zeroTerm.md#frag-d3930a2c) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`zeroTerm_homSource_congr`](../../DualPair/MixedModel.lean/06-zeroTerm_homSource_congr.md#frag-3b7d1111) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`zeroTerm_homSource_comp`](../../DualPair/MixedModel.lean/07-zeroTerm_homSource_comp.md#frag-61681181) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`theta_omega_ratEmbed_of_mul_k`](../ThetaInvariance.lean/17-theta_omega_ratEmbed_of_mul_k.md#frag-c75f5431) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
@@ -74,7 +76,7 @@ condition, the second says that k and k′ span the same subspace. -/
 lemma zeroTerm_congr [WeilData E] (D : V.Splitting V₀ p) (D' : V.Splitting V₀ q)
     (hk : D.kᴴ * V.J * D'.k = 0) (hi : D'.i = D.i) : D'.zeroTerm = D.zeroTerm := by
 ```
-<sub>`frag:f9457b32` · L271–276 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`zeroTerm`](04-zeroTerm.md#frag-340f2b24)</sub>
+<sub>`frag:f9457b32` · L271–276 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`zeroTerm`](04-zeroTerm.md#frag-340f2b24)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +126,7 @@ end Splitting
 
 end New.Space
 ```
-<sub>`frag:ea6e3280` · L278–307 · uses [`iAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`iCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-4e96bff2), [`conjTranspose_J`](../../../Adelic/Unitary/GramMatrix.lean/06-isHermitian_J-and-1-more.md#frag-51c50bc2), [`kAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`kCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-e257ff78), [`kAdelic_mul_kCoord_mul_kAdelic`](09-kAdelic_mul_kCoord_mul_kAdelic.md#frag-8b8d1bd7), [`Space.gram_at_point_eq_map`](../IsotropicSplitting.lean/13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-13c6bb95), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) +7 more</sub>
+<sub>`frag:ea6e3280` · L278–307 · uses [`iAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`iCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-4e96bff2), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`conjTranspose_J`](../../../Adelic/Unitary/GramMatrix.lean/06-isHermitian_J-and-1-more.md#frag-51c50bc2), [`kAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`kCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-e257ff78), [`kAdelic_mul_kCoord_mul_kAdelic`](09-kAdelic_mul_kCoord_mul_kAdelic.md#frag-8b8d1bd7), [`Space.gram_at_point_eq_map`](../IsotropicSplitting.lean/13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-13c6bb95) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

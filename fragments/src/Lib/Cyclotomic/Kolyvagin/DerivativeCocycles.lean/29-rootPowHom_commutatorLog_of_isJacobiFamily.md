@@ -38,8 +38,8 @@ content_hash: 36109b423b30
 
 **Depends on:**
 - [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2) · `src/Lib/Cyclotomic/Stickelberger.lean`
+- [`ClosurePlace`, `DiscreteUnits`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
-- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`rootPowHom`](../../../ClassField/Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`commutatorLog`](19-commutatorLog.md#frag-f59639f1)
 - [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
@@ -77,7 +77,7 @@ private lemma rootPowHom_commutatorLog_of_isJacobiFamily
     simpa using nsmul_galUnitsRep_sub_eq_zero_of_isJacobiFamily hJ hx (γ⁻¹ * conj g γ) 1 h_comm
   exact rootPowHom_commutatorLog h_fixed
 ```
-<sub>`frag:7cc2d929` · L682–693 · uses [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`rootPowHom`](../../../ClassField/Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf), [`commutatorLog`](19-commutatorLog.md#frag-f59639f1), [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff), [`cyclotomicCharMod`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`nsmul_galUnitsRep_sub_eq_zero_of_isJacobiFamily`](28-nsmul_galUnitsRep_sub_eq_zero_of_isJacobiFamily.md#frag-fc2cb9bc) +1 more</sub>
+<sub>`frag:7cc2d929` · L682–693 · uses [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`rootPowHom`](../../../ClassField/Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf), [`commutatorLog`](19-commutatorLog.md#frag-f59639f1), [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

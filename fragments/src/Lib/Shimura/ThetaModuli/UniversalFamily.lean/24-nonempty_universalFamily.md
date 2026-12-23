@@ -38,10 +38,16 @@ content_hash: 8a55ffbc51f1
 
 **Depends on:**
 - [`IsGoodOver`](02-IsGoodOver.md#frag-c454b926)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`Variety.UniversalFamily`](../../IntegralModel/UniversalFamily.lean/11-Variety.UniversalFamily.md#frag-c3a3f954) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`levelTorsion`, `Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`finite_torsionBy`](../../HeckeTower/Model.lean/35-NonzeroTorsion-and-1-more.md#frag-d0374273) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`ThetaClosure`](11-ThetaClosure-and-3-more.md#frag-79c1f197)
+- [`exists_finite_isDenseFamily`](22-exists_finite_isDenseFamily.md#frag-2c4acfcc)
+- [`exists_hasThetaFibres`](17-exists_hasThetaFibres.md#frag-e3ac118a)
+- [`exists_arc_isGoodAt`](15-exists_arc_isGoodAt.md#frag-523f9933)
+- [`exists_smooth_near_arc`](23-exists_smooth_near_arc.md#frag-0c2b5c0c)
+- [`holomorphicAt_uniformisation`](19-holomorphicAt_uniformisation.md#frag-c9801a45)
 
 **Used by:**
 - [`New.GaloisRep.exists_padicRep_of_pel`](../../../GaloisRep/Main/SeedRepresentation.lean/15-New.GaloisRep.exists_padicRep_of_pel.md#frag-b6c14f63) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
@@ -67,7 +73,7 @@ theorem nonempty_universalFamily {M : Submonoid (𝓞 E)} [IsLocalization M R]
     (hM_le : M ≤ nonZeroDivisors (𝓞 E)) (hR_good : IsGoodOver D R) :
     Nonempty (UniversalFamily D R) := by
 ```
-<sub>`frag:a40026e2` · L537–546 · uses [`IsGoodOver`](02-IsGoodOver.md#frag-c454b926), [`Variety.UniversalFamily`](../../IntegralModel/UniversalFamily.lean/11-Variety.UniversalFamily.md#frag-c3a3f954)</sub>
+<sub>`frag:a40026e2` · L537–546 · uses [`IsGoodOver`](02-IsGoodOver.md#frag-c454b926), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`Variety.UniversalFamily`](../../IntegralModel/UniversalFamily.lean/11-Variety.UniversalFamily.md#frag-c3a3f954)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +123,7 @@ end New.Variety.ThetaNull
 
 end
 ```
-<sub>`frag:176e0748` · L548–577 · uses [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`finite_torsionBy`](../../HeckeTower/Model.lean/35-NonzeroTorsion-and-1-more.md#frag-d0374273), [`ThetaClosure`](11-ThetaClosure-and-3-more.md#frag-79c1f197), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c)</sub>
+<sub>`frag:176e0748` · L548–577 · uses [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`finite_torsionBy`](../../HeckeTower/Model.lean/35-NonzeroTorsion-and-1-more.md#frag-d0374273), [`ThetaClosure`](11-ThetaClosure-and-3-more.md#frag-79c1f197), [`exists_finite_isDenseFamily`](22-exists_finite_isDenseFamily.md#frag-2c4acfcc), [`exists_hasThetaFibres`](17-exists_hasThetaFibres.md#frag-e3ac118a), [`exists_arc_isGoodAt`](15-exists_arc_isGoodAt.md#frag-523f9933), [`exists_smooth_near_arc`](23-exists_smooth_near_arc.md#frag-0c2b5c0c) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

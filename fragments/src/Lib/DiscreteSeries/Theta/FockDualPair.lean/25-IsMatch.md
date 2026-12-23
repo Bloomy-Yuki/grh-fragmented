@@ -38,6 +38,7 @@ content_hash: c12078f0e144
 **Depends on:**
 - [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7)
 - [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsMatchedPair`](20-fockLaplacian-and-4-more.md#frag-dd318c61)
 - [`centredParam`](10-varSign-and-4-more.md#frag-5de7a723)
 - [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720)
@@ -123,7 +124,7 @@ structure IsMatch : Prop where
     (∃ r : R, T.IsMatchedPair l l' r c) ∨
       |T.swap.centredParam l' c| < Fintype.card C - Fintype.card R
 ```
-<sub>`frag:1829e459` · L452–469 · uses [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`IsMatchedPair`](20-fockLaplacian-and-4-more.md#frag-dd318c61), [`centredParam`](10-varSign-and-4-more.md#frag-5de7a723), [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720)</sub>
+<sub>`frag:1829e459` · L452–469 · uses [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsMatchedPair`](20-fockLaplacian-and-4-more.md#frag-dd318c61), [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7), [`centredParam`](10-varSign-and-4-more.md#frag-5de7a723), [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -43,6 +43,8 @@ content_hash: 9ec57352080d
 - [`contravariant`](../../../General/Algebra/LongExactSequences.lean/11-contravariant.md#frag-751c2904) · `src/Lib/General/Algebra/LongExactSequences.lean`
 - [`Comparison.pull_hom_contravariant`](../../../General/Algebra/LongExactSequences.lean/22-Comparison.pull_hom_contravariant.md#frag-1259dd5a) · `src/Lib/General/Algebra/LongExactSequences.lean`
 - [`H.subsingleton_of_id_eq_zero`](18-IsClosedClass.iff_of_isIso-and-1-more.md#frag-32150de6)
+- [`four_lemma`](../../../General/Algebra/LongExactSequences.lean/18-four_lemma.md#frag-62500e4e) · `src/Lib/General/Algebra/LongExactSequences.lean`
+- [`five_lemma`](../../../General/Algebra/LongExactSequences.lean/19-five_lemma.md#frag-3888e9ce) · `src/Lib/General/Algebra/LongExactSequences.lean`
 
 **Used by:**
 - [`bijectiveUpTo_of_cech_pred`](40-bijectiveUpTo_of_cech_pred.md#frag-813bee78)
@@ -105,7 +107,7 @@ TODO(agent): one line saying what this block is.
     H.subsingleton_of_id_eq_zero (by simp [← Φ'.map_id, hN]) F' n
   exact ⟨injective_of_subsingleton _, surjective_to_subsingleton _⟩
 ```
-<sub>`frag:75fea74b` · L440–456 · uses [`contravariant`](../../../General/Algebra/LongExactSequences.lean/11-contravariant.md#frag-751c2904), [`Comparison.pull`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7), [`Comparison.pull_hom_contravariant`](../../../General/Algebra/LongExactSequences.lean/22-Comparison.pull_hom_contravariant.md#frag-1259dd5a), [`H`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`H.subsingleton_of_id_eq_zero`](18-IsClosedClass.iff_of_isIso-and-1-more.md#frag-32150de6)</sub>
+<sub>`frag:75fea74b` · L440–456 · uses [`contravariant`](../../../General/Algebra/LongExactSequences.lean/11-contravariant.md#frag-751c2904), [`Comparison.pull`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7), [`Comparison.pull_hom_contravariant`](../../../General/Algebra/LongExactSequences.lean/22-Comparison.pull_hom_contravariant.md#frag-1259dd5a), [`H`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`H.subsingleton_of_id_eq_zero`](18-IsClosedClass.iff_of_isIso-and-1-more.md#frag-32150de6), [`four_lemma`](../../../General/Algebra/LongExactSequences.lean/18-four_lemma.md#frag-62500e4e), [`five_lemma`](../../../General/Algebra/LongExactSequences.lean/19-five_lemma.md#frag-3888e9ce)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,8 +38,9 @@ content_hash: b1abcf1a942d
 **Depends on:**
 - [`inertiaAbove`](../../Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`Ω`, `ClosurePlace`, `decompGroup`, `IsComplexConj`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`decompGroup`, `Ω`, `IsComplexConj`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`coboundaryMap`](../../GaloisCohomology/ContinuousCocycles.lean/04-coboundaryMap.md#frag-f1172f4a) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`restrictTo`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
@@ -92,7 +93,7 @@ lemma card_relations_ge (hu : ∀ g ∈ inertiaAbove (S : Set (FinPlace K))ᶜ, 
         Nat.card M *
         ∏ v ∈ S, Nat.card ↥(L v ⊓ Z1 (M.restrictTo (decompGroup Gal(Ω/K) (A v))).ρ) := by
 ```
-<sub>`frag:6ac059b1` · L447–471 · uses [`inertiaAbove`](../../Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`coboundaryMap`](../../GaloisCohomology/ContinuousCocycles.lean/04-coboundaryMap.md#frag-f1172f4a), [`restrictTo`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`IsComplexConj`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-e2dbdbf4) +6 more</sub>
+<sub>`frag:6ac059b1` · L447–471 · uses [`inertiaAbove`](../../Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`coboundaryMap`](../../GaloisCohomology/ContinuousCocycles.lean/04-coboundaryMap.md#frag-f1172f4a) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -147,7 +148,7 @@ TODO(agent): one line saying what this block is.
 
 end New.selmerZ1
 ```
-<sub>`frag:e187f106` · L473–507 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QZ`](../../GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`selmerZ1`](../SelmerLevels.lean/07-selmerZ1.md#frag-38abd54a), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`restrictTo`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`selmerZ1.finite_unramified_cocycles`](../SelmerLevels.lean/09-selmerZ1.finite_unramified_cocycles.md#frag-4fb280a3), [`pairingAnnihilator`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-676d3b9c) +2 more</sub>
+<sub>`frag:e187f106` · L473–507 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`QZ`](../../GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`selmerZ1`](../SelmerLevels.lean/07-selmerZ1.md#frag-38abd54a), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`restrictTo`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

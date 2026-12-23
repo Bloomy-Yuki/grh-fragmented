@@ -37,6 +37,7 @@ content_hash: e33d6a70e8a4
 
 **Depends on:**
 - [`adicBasis`](../Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`extendToBPlus`](09-extendToBPlus.md#frag-ff22ca14)
@@ -74,7 +75,7 @@ B^+ → B^+. -/
 abbrev extendedCoord (i : c.adicBasis.Index) : BPlus →ₗ[c.S] BPlus :=
   c.extendToBPlus (Algebra.linearMap c.S Ainf ∘ₗ c.adicBasis.coord i)
 ```
-<sub>`frag:81fdb5e9` · L225–229 · uses [`adicBasis`](../Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`extendToBPlus`](09-extendToBPlus.md#frag-ff22ca14), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea)</sub>
+<sub>`frag:81fdb5e9` · L225–229 · uses [`adicBasis`](../Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`extendToBPlus`](09-extendToBPlus.md#frag-ff22ca14), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

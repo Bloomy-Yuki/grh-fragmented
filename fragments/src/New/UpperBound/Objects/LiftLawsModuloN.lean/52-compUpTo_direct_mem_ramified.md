@@ -45,6 +45,7 @@ content_hash: 52eaefb809b4
 - [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851)
 - [`New.compUpTo`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/02-New.compUpTo.md#frag-53fc5ade) · `src/Lib/General/LinearAlgebra/TensorChains.lean`
 - [`directDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57)
+- [`mem_ramified`](41-mem_ramified.md#frag-52771282)
 
 **Used by:**
 - [`upOperator_compUpTo_direct`](53-upOperator_compUpTo_direct.md#frag-47eaf534)
@@ -84,7 +85,7 @@ lemma compUpTo_direct_mem_ramified (law : ∀ j : ℕ, LiftLaw (π j) (π (j + 1
   | zero => exact hφ
   | succ j ih => exact (law j).mem_ramified _ ih
 ```
-<sub>`frag:716eb9d1` · L918–940 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`LiftLaw`](23-LiftLaw.md#frag-5de22410), [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851), [`New.compUpTo`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/02-New.compUpTo.md#frag-53fc5ade) +1 more</sub>
+<sub>`frag:716eb9d1` · L918–940 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`LiftLaw`](23-LiftLaw.md#frag-5de22410), [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851), [`New.compUpTo`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/02-New.compUpTo.md#frag-53fc5ade) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

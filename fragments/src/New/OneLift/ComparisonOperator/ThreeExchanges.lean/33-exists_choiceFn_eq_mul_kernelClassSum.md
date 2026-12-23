@@ -38,6 +38,9 @@ content_hash: 9fc04fed2f96
 
 **Depends on:**
 - [`ChoiceIndex`, `firstFactorChar`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`choiceFn`](../ExchangeData.lean/12-choiceFn.md#frag-1e4e8eaa) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -74,7 +77,7 @@ lemma exists_choiceFn_eq_mul_kernelClassSum (i : ChoiceIndex j) :
   refine ⟨c 1, funext fun g ↦ ?_⟩
   rw [← (h_third 1).2 i g, thirdExchangeLeftSide_eq_kernelClassSum 1 j i.matrix.one_mul]
 ```
-<sub>`frag:f68a0b25` · L1048–1056 · uses [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`choiceFn`](../ExchangeData.lean/12-choiceFn.md#frag-1e4e8eaa), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`kernelClassSum`](../GluedLattices.lean/15-kernelClassSum.md#frag-211fbfc6), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) +5 more</sub>
+<sub>`frag:f68a0b25` · L1048–1056 · uses [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`choiceFn`](../ExchangeData.lean/12-choiceFn.md#frag-1e4e8eaa), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

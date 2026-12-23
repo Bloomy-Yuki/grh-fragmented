@@ -38,11 +38,15 @@ content_hash: 591b6a56f5b9
 
 **Depends on:**
 - [`HasFlatValues`](../../Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`TorsionCoeff`](../../TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`TotalH.comp`](../../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`etaAt`](51-etaAt.md#frag-a6a3628d)
 - [`freeAbSectionMap`](44-freeAbSectionMap.md#frag-13bf9400)
 - [`basePt`](35-affineChart-and-1-more.md#frag-8096d1eb)
+- [`_root_.CategoryTheory.Abelian.Ext.toTotalH`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-24bbc14a) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`pullbackAlong`](../../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`etaClass`](40-etaClass-and-1-more.md#frag-20ad7154)
 - [`pullbackAlong_etaClass_eq_zero_of_isUnit`](48-pullbackAlong_etaClass_eq_zero_of_isUnit.md#frag-ba8180ab)
@@ -72,7 +76,7 @@ point of the line is zero. -/
 lemma comp_etaAt_basePt [HasFlatValues S] (y : TotalH S M.functor) :
     comp y (M.etaAt (freeAbSectionMap (basePt g))).toTotalH = 0 := by
 ```
-<sub>`frag:4232294b` · L1108–1111 · uses [`HasFlatValues`](../../Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1), [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`TotalH.comp`](../../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`etaAt`](51-etaAt.md#frag-a6a3628d), [`freeAbSectionMap`](44-freeAbSectionMap.md#frag-13bf9400), [`basePt`](35-affineChart-and-1-more.md#frag-8096d1eb)</sub>
+<sub>`frag:4232294b` · L1108–1111 · uses [`HasFlatValues`](../../Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`TorsionCoeff`](../../TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`TotalH.comp`](../../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`etaAt`](51-etaAt.md#frag-a6a3628d), [`freeAbSectionMap`](44-freeAbSectionMap.md#frag-13bf9400) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +107,7 @@ TODO(agent): one line saying what this block is.
       (𝟙 (freeAb (onePointFunctor C))) pullbackAlong_id y,
     h_zero, h_mul_zero, map_zero]
 ```
-<sub>`frag:5af43b62` · L1113–1123 · uses [`pullbackAlong`](../../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1), [`freeAbSectionMap`](44-freeAbSectionMap.md#frag-13bf9400), [`basePt`](35-affineChart-and-1-more.md#frag-8096d1eb), [`etaClass`](40-etaClass-and-1-more.md#frag-20ad7154), [`pullbackAlong_etaClass_eq_zero_of_isUnit`](48-pullbackAlong_etaClass_eq_zero_of_isUnit.md#frag-ba8180ab), [`sectionMap`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-0731ca77), [`isUnit_unimodularRow_affinePt_iff`](32-map_affinePt-and-2-more.md#frag-4151c41c), [`TorsionCoeff.mulClass`](18-TorsionCoeff.mulClass.md#frag-4bddb45f) +6 more</sub>
+<sub>`frag:5af43b62` · L1113–1123 · uses [`pullbackAlong`](../../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1), [`freeAbSectionMap`](44-freeAbSectionMap.md#frag-13bf9400), [`basePt`](35-affineChart-and-1-more.md#frag-8096d1eb), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`etaClass`](40-etaClass-and-1-more.md#frag-20ad7154), [`pullbackAlong_etaClass_eq_zero_of_isUnit`](48-pullbackAlong_etaClass_eq_zero_of_isUnit.md#frag-ba8180ab), [`sectionMap`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-0731ca77), [`isUnit_unimodularRow_affinePt_iff`](32-map_affinePt-and-2-more.md#frag-4151c41c) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

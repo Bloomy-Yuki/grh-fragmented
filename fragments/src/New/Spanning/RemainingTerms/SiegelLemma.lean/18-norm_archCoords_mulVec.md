@@ -38,10 +38,11 @@ content_hash: 78eba0361b2c
 **Depends on:**
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`move`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`archCoords`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-7ff2699d) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`vecAtPoint_move`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/12-vecAtPoint_move.md#frag-b4d3eff7) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`vecAtPoint`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`sum_norm_sq_mulVec_of_isometry`](../../../../Lib/Adelic/Reduction/MinkowskiTheorems.lean/07-sum_norm_sq_mulVec_of_isometry-and-1-more.md#frag-1f223f2a) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
-- [`archCoords`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-7ff2699d) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 
 **Used by:**
 - [`siegel_lemma`](23-siegel_lemma.md#frag-b19a5058)
@@ -66,7 +67,7 @@ lemma norm_archCoords_mulVec (u : Gf E κ) {s : ℕ} {y : Matrix κ (Fin s) E}
     ‖((stdSpace E κ).move (1, u)).archCoords (y *ᵥ c)‖ =
       √(∑ v : InfinitePlace E, ∑ i : Fin s, ‖((r v)⁻¹.val *ᵥ Φ v ∘ c) i‖ ^ 2) := by
 ```
-<sub>`frag:654dd407` · L466–474 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9)</sub>
+<sub>`frag:654dd407` · L466–474 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`move`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`archCoords`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-7ff2699d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ TODO(agent): one line saying what this block is.
       Matrix.mul_one]
   simp only [PiLp.norm_eq_of_L2, sum_prod_type, archCoords, AddMonoidHom.mk'_apply, h_coord, h_iso]
 ```
-<sub>`frag:a73b0e4e` · L476–485 · uses [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`vecAtPoint_move`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/12-vecAtPoint_move.md#frag-b4d3eff7), [`vecAtPoint`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`sum_norm_sq_mulVec_of_isometry`](../../../../Lib/Adelic/Reduction/MinkowskiTheorems.lean/07-sum_norm_sq_mulVec_of_isometry-and-1-more.md#frag-1f223f2a), [`archCoords`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-7ff2699d)</sub>
+<sub>`frag:a73b0e4e` · L476–485 · uses [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`vecAtPoint_move`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/12-vecAtPoint_move.md#frag-b4d3eff7), [`vecAtPoint`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`sum_norm_sq_mulVec_of_isometry`](../../../../Lib/Adelic/Reduction/MinkowskiTheorems.lean/07-sum_norm_sq_mulVec_of_isometry-and-1-more.md#frag-1f223f2a), [`archCoords`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-7ff2699d), [`move`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

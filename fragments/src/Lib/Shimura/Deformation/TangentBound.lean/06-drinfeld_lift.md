@@ -38,7 +38,9 @@ content_hash: 10a2e7b1a3d3
 **Depends on:**
 - [`IsPullbackAlong`, `schemeMap`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`Variety.sqZeroReduction`, `IsEtaleChart`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-8f93b76a) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
-- [`groupScheme`, `toFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaObject`, `groupScheme`, `toFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`AgreeModEps`](02-AgreeModEps.md#frag-1f99da12)
 - [`IsAdditive`](../../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-6cb39543) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`abelianDim`](../../Uniformisation/AdelicFrames.lean/05-abelianDim.md#frag-30740bc4) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
@@ -79,7 +81,7 @@ lemma drinfeld_lift (hq : IsPullbackAlong (sqZeroReduction k k) x₀ x)
         (y : T ⟶ x.groupScheme),
         AgreeModEps hq' hq T y' y → y ≫ F = c • y' := by
 ```
-<sub>`frag:053c2ee8` · L174–188 · uses [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`Variety.sqZeroReduction`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-8f93b76a), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`AgreeModEps`](02-AgreeModEps.md#frag-1f99da12), [`IsAdditive`](../../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-6cb39543), [`schemeMap`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ac16edf1)</sub>
+<sub>`frag:053c2ee8` · L174–188 · uses [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`Variety.sqZeroReduction`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-8f93b76a), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`AgreeModEps`](02-AgreeModEps.md#frag-1f99da12), [`IsAdditive`](../../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-6cb39543) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -160,7 +162,7 @@ TODO(agent): one line saying what this block is.
 
 end DrinfeldLifting
 ```
-<sub>`frag:b5f56e69` · L190–250 · uses [`abelianDim`](../../Uniformisation/AdelicFrames.lean/05-abelianDim.md#frag-30740bc4), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`IsEtaleChart`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-3dc09f3a), [`exists_isEtaleChart`](../../AbelianScheme/TangentCoordinates.lean/09-exists_isEtaleChart.md#frag-8923b931), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`toFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-285c99f5), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`AgreeModEps`](02-AgreeModEps.md#frag-1f99da12) +6 more</sub>
+<sub>`frag:b5f56e69` · L190–250 · uses [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`abelianDim`](../../Uniformisation/AdelicFrames.lean/05-abelianDim.md#frag-30740bc4), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`IsEtaleChart`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-3dc09f3a), [`exists_isEtaleChart`](../../AbelianScheme/TangentCoordinates.lean/09-exists_isEtaleChart.md#frag-8923b931), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,9 +38,11 @@ content_hash: 107a94f9f054
 
 **Depends on:**
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realSigns`](../AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`ϱ`, `vacElem`, `finCoord`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`integrated`, `finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`exists_rho_integrated_eq`](08-exists_rho_integrated_eq-and-4-more.md#frag-a8659b0c)
 - [`vacVector`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e) · `src/Lib/Weil/Fock/Basic.lean`
@@ -68,7 +70,7 @@ lemma exists_rho_vacElem_eq_integrated (y : n → 𝔸 E) :
   -- The vector `integrated vacVector vacElem` is the vacuum.
   simpa using hw V.vacElem
 ```
-<sub>`frag:e2ec28b9` · L557–564 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`integrated`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`finCoord`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-910d6df3) +2 more</sub>
+<sub>`frag:e2ec28b9` · L557–564 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`integrated`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

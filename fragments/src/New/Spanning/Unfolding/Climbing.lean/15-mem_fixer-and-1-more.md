@@ -38,6 +38,8 @@ content_hash: 6d83842473c0
 **Source:** [`src/New/Spanning/Unfolding/Climbing.lean` L267–280](../../../../../../src/New/Spanning/Unfolding/Climbing.lean#L267-L280) · **File overview:** [Climbing.lean](README.md)
 
 **Depends on:**
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FrameVector`, `vectorFixer`](05-actionAt-and-2-more.md#frag-a9c44441)
 - [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`fixer`](14-fixer.md#frag-777935b8)
@@ -67,7 +69,7 @@ lemma mem_fixer {places : Finset (S.chosenPlaces 0)}
     s ∈ S.fixer places vectors ↔ ∀ w ∈ places, s ∈ S.vectorFixer w (vectors w) := by
   simp [fixer, Subgroup.mem_iInf]
 ```
-<sub>`frag:1664941f` · L267–272 · uses [`FrameVector`](05-actionAt-and-2-more.md#frag-a9c44441), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`fixer`](14-fixer.md#frag-777935b8), [`vectorFixer`](05-actionAt-and-2-more.md#frag-d7a5d1a5)</sub>
+<sub>`frag:1664941f` · L267–272 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FrameVector`](05-actionAt-and-2-more.md#frag-a9c44441), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`fixer`](14-fixer.md#frag-777935b8), [`vectorFixer`](05-actionAt-and-2-more.md#frag-d7a5d1a5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +95,7 @@ theorem reducedImage_besselH_le_fixer (places : Finset (S.chosenPlaces 0))
     S.reducedImage besselH ≤ S.fixer places vectors :=
   fun _ hs ↦ mem_fixer.2 fun w _ ↦ reducedImage_besselH_le_vectorFixer w (vectors w) hs
 ```
-<sub>`frag:42260315` · L275–280 · uses [`FrameVector`](05-actionAt-and-2-more.md#frag-a9c44441), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`fixer`](14-fixer.md#frag-777935b8), [`mem_fixer`](#frag-1664941f), [`reducedImage_besselH_le_vectorFixer`](09-reducedImage_besselH_le_vectorFixer.md#frag-2f0f3940)</sub>
+<sub>`frag:42260315` · L275–280 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FrameVector`](05-actionAt-and-2-more.md#frag-a9c44441), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`fixer`](14-fixer.md#frag-777935b8), [`mem_fixer`](#frag-1664941f), [`reducedImage_besselH_le_vectorFixer`](09-reducedImage_besselH_le_vectorFixer.md#frag-2f0f3940)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

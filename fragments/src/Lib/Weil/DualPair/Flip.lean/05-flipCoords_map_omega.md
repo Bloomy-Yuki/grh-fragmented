@@ -61,6 +61,7 @@ content_hash: 08c3a08fe6de
 - [`pairSign`](../../../DiscreteSeries/Theta/FockDualPair.lean/06-pairSign.md#frag-e875563b) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`weilMultiplier_inv`](../../Construction/AdelicRepresentation.lean/10-weilMultiplier_inv.md#frag-0ea2822f) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`conj_weilMultiplier_of_eq_neg`](../FiniteAction.lean/22-conj_weilMultiplier_of_eq_neg.md#frag-cdb02889) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`flipCoords_map_pairWeil`](07-flipCoords_map_pairWeil.md#frag-d4c6edd5)
@@ -141,7 +142,7 @@ TODO(agent): one line saying what this block is.
   simpa [Δ_transpose, det_onHom, weilMultiplier_inv]
     using conj_weilMultiplier_of_eq_neg rfl (onHom (g, h))⁻¹.adeleMatrix_neg
 ```
-<sub>`frag:3f12cc95` · L146–177 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`flipCoords`](03-flipCoords.md#frag-1f5c93d0), [`G.onHom`](../Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551), [`G.neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/27-G.neg.md#frag-fe0269a3), [`G.onHom_mulVec`](../WeilAction.lean/06-G.adeleMatrix_onHom-and-9-more.md#frag-d4f98011), [`flipCoords_apply`](04-flipCoords_apply.md#frag-5b25a394), [`G.adeleMatrix_inv`](../../MixedModel/IsotropicSplitting.lean/13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-3792cb7d), [`matrixToVec_smul`](../WeilAction.lean/02-vecToMatrix_matrixToVec-and-4-more.md#frag-534a7440) +16 more</sub>
+<sub>`frag:3f12cc95` · L146–177 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`flipCoords`](03-flipCoords.md#frag-1f5c93d0), [`G.onHom`](../Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551), [`G.neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/27-G.neg.md#frag-fe0269a3), [`G.onHom_mulVec`](../WeilAction.lean/06-G.adeleMatrix_onHom-and-9-more.md#frag-d4f98011), [`flipCoords_apply`](04-flipCoords_apply.md#frag-5b25a394), [`G.adeleMatrix_inv`](../../MixedModel/IsotropicSplitting.lean/13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-3792cb7d), [`matrixToVec_smul`](../WeilAction.lean/02-vecToMatrix_matrixToVec-and-4-more.md#frag-534a7440) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

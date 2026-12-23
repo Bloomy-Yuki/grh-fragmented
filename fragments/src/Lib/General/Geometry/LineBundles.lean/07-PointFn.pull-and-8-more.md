@@ -46,6 +46,7 @@ content_hash: 99fc4efc6800
 **Depends on:**
 - [`LineBundle`](06-LineBundle.md#frag-b1f0541f)
 - [`PointFn`, `LandsIn`](02-specMap-and-2-more.md#frag-53689701)
+- [`PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8)
 
 **Used by:**
 - [`pull`](25-exists_ofSection-and-3-more.md#frag-adcb7452)
@@ -64,6 +65,7 @@ content_hash: 99fc4efc6800
 - [`IsProjEmbedding.of_isPullback`](../ProjectiveSpace.lean/26-IsProjEmbedding.of_isPullback.md#frag-e50823fd) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`ext`, `comp`](../ProjectiveSpace.lean/38-ext-and-1-more.md#frag-ee7eec6e) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`mul`](../ProjectiveSpace.lean/39-mul.md#frag-3f2fe49c) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`exists_affine_chart`](../ProjectiveSpace.lean/41-exists_affine_chart.md#frag-e94090d7) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`picClass_pull_absFrobenius`](../SerreTheorem.lean/06-picClass_pull_absFrobenius.md#frag-2fa13d3d) · `src/Lib/General/Geometry/SerreTheorem.lean`
 - [`eventually_span_coordSection`](../SerreTheorem.lean/13-eventually_span_coordSection.md#frag-d43fd4d8) · `src/Lib/General/Geometry/SerreTheorem.lean`
 - [`atPoint_picClass_pull`](../../../Shimura/AbelianScheme/Basic.lean/16-pullSection_comp-and-3-more.md#frag-038c76bc) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
@@ -75,7 +77,8 @@ content_hash: 99fc4efc6800
 - [`exists_isPullbackVia`](../../../Shimura/ThetaGroup.lean/08-exists_isPullbackVia.md#frag-12eabcc8) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`IsSectionLift.pull_eq_of_coordSection`](../../../Shimura/ThetaGroup.lean/10-IsSectionLift.pull_eq_of_coordSection.md#frag-93afc5e9) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`exists_isSectionLift_coordSection`](../../../Shimura/ThetaGroup.lean/11-exists_isSectionLift_coordSection.md#frag-79b1415b) · `src/Lib/Shimura/ThetaGroup.lean`
-- [`isSectionLift_pullSections`](../../../Shimura/ThetaGroup.lean/12-isSectionLift_pullSections.md#frag-161d587d) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`isSectionLift_pullSections`](../../../Shimura/ThetaGroup.lean/12-isSectionLift_pullSections.md#frag-81e7e5b2) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`pullSections_coordSection`](../../../Shimura/ThetaGroup.lean/13-pullSections_coordSection.md#frag-78b65753) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`IsSectionLift.comp`](../../../Shimura/ThetaGroup.lean/14-IsSectionLift.comp.md#frag-fcc2d360) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`IsSectionLift.exists_eq_smul`](../../../Shimura/ThetaGroup.lean/15-IsSectionLift.exists_eq_smul.md#frag-57b290fa) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`IsThetaStructure.pull_eq_of_intertwines`](../../../Shimura/ThetaGroup.lean/21-IsThetaStructure.pull_eq_of_intertwines.md#frag-990ff0a2) · `src/Lib/Shimura/ThetaGroup.lean`
@@ -120,10 +123,12 @@ content_hash: 99fc4efc6800
 - [`exists_landsIn_opens_iff_isUnit`](../ProjectiveSpace.lean/32-exists_landsIn_opens_iff_isUnit.md#frag-543ecc25) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`picClass_eq_of_isHomogeneousCoords`](../ProjectiveSpace.lean/33-picClass_eq_of_isHomogeneousCoords.md#frag-c91d6e3c) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`exists_picClass_eq_pull_hyperplane`](../ProjectiveSpace.lean/34-exists_picClass_eq_pull_hyperplane.md#frag-8940d89a) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`exists_mul_pow_mem_formSpan_of_isSection`](../SerreTheorem.lean/11-exists_mul_pow_mem_formSpan_of_isSection.md#frag-984ae420) · `src/Lib/General/Geometry/SerreTheorem.lean`
 - [`_root_.New.LineBundle.H0.isSection_val`, `_root_.New.LineBundle.IsFrame.isUnit_apply`](../../../Shimura/ArcExtension.lean/02-_root_.New.LineBundle.H0.isSection_val-and-4-more.md#frag-2066e45e) · `src/Lib/Shimura/ArcExtension.lean`
 - [`New.ThetaObject.TorusModel.exists_mem_thetaSpace_of_periodic`](../../../Shimura/IntegralModel/UniversalFamily.lean/04-New.ThetaObject.TorusModel.exists_mem_thetaSpace_of_periodic.md#frag-d60d47a5) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`isSection_val`](../../../Shimura/ThetaGroup.lean/04-coordSection_val-and-1-more.md#frag-cf4fa182) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`IsFrame.comp_of_le`](37-IsFrame.comp_of_le.md#frag-9a5ba1df)
+- [`New.Variety.eq_pull_zero_section`](../../../Shimura/AbelianScheme/Pairings.lean/15-New.Variety.eq_pull_zero_section.md#frag-f85fcc18) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
 - [`IsIsomorphic.refl`](33-IsIsomorphic.refl.md#frag-2bc2c9c4)
 - [`LineBundle.picClass_eq_iff`](43-LineBundle.picClass_eq_iff.md#frag-007ac90a)
 <!-- /frag:links -->
@@ -201,7 +206,7 @@ def pull : LineBundle Y ι where
   transition i j := (L.transition i j).pull p
   cover := p.iSup_preimage_eq_top L.cover
 ```
-<sub>`frag:adda6357` · L151–161 · uses [`LineBundle`](06-LineBundle.md#frag-b1f0541f)</sub>
+<sub>`frag:adda6357` · L151–161 · uses [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`PointFn.pull`](#frag-17893a75)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -305,7 +310,7 @@ def IsSection (s : ι → PointFn X) : Prop :=
   ∀ (i j : ι) (A : CommRingCat) (t : Spec A ⟶ X), LandsIn t (L.opens i) → LandsIn t (L.opens j) →
     s i A t = L.transition i j A t * s j A t
 ```
-<sub>`frag:1788bbf2` · L186–193 · uses [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca)</sub>
+<sub>`frag:1788bbf2` · L186–193 · uses [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca), [`PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -330,7 +335,7 @@ def IsFrame (s : ι → PointFn X) : Prop :=
   L.IsSection s ∧
   ∀ (i : ι) (A : CommRingCat) (t : Spec A ⟶ X), LandsIn t (L.opens i) → IsUnit (s i A t)
 ```
-<sub>`frag:9d63ea3f` · L196–200 · uses [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`IsSection`](#frag-1788bbf2), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca)</sub>
+<sub>`frag:9d63ea3f` · L196–200 · uses [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`IsSection`](#frag-1788bbf2), [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -352,7 +357,7 @@ TODO(agent): one line saying what this block is.
 /-- The line bundles L and M are isomorphic: L ⊗ M⁻¹ has a nowhere vanishing global section. -/
 def IsIsomorphic : Prop := ∃ u : ι × κ → PointFn X, (L.mul M.inv).IsFrame u
 ```
-<sub>`frag:fa2a2844` · L203–204 · uses [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`mul`](#frag-1e13489c), [`inv`](#frag-2a11b451)</sub>
+<sub>`frag:fa2a2844` · L203–204 · uses [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`mul`](#frag-1e13489c), [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`inv`](#frag-2a11b451), [`IsFrame`](#frag-9d63ea3f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

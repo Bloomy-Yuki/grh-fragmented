@@ -39,6 +39,7 @@ content_hash: 8e3a16f719b7
 - [`IsLabel`](../TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`IsIrreducibleChar`, `classInner`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-2be047f6) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`labelChar`](../TauFunctions.lean/07-labelChar.md#frag-98ba994b) · `src/Lib/LocalGL/Green/TauFunctions.lean`
+- [`Hall.evalGL`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`Hall`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`Lift`](../../Shintani/CosetDescent.lean/02-galActionGL-and-5-more.md#frag-c51b8421) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`IsLabel.induction_irreducible_mul`](../TauFunctions.lean/27-IsLabel.induction_irreducible_mul.md#frag-17c05de3) · `src/Lib/LocalGL/Green/TauFunctions.lean`
@@ -46,15 +47,19 @@ content_hash: 8e3a16f719b7
 - [`exists_lift_brauerLift`](../../Shintani/CosetDescent.lean/27-exists_lift_brauerLift.md#frag-c09acd8a) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`labelChar_eq_greenTau`](../TauFunctions.lean/16-charName_symm_apply-and-3-more.md#frag-94708712) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`virtualChars`](../../../General/Groups/CharacterTheory.lean/08-virtualChars.md#frag-a84b3dc0) · `src/Lib/General/Groups/CharacterTheory.lean`
+- [`Lift.evalGL_mem_virtualChars`](../../Shintani/CosetDescent.lean/13-Lift.lift_constOne-and-2-more.md#frag-30aed34a) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`classInner_evalGL`](../HallAlgebra.lean/34-classInner_evalGL.md#frag-29a43d31) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`rankInner_labelChar`](10-rankInner_labelChar.md#frag-c67eaa35)
 - [`labelChar_degree_bounds`](../TauFunctions.lean/34-labelChar_degree_bounds.md#frag-efa21687) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`isIrreducibleChar_and_mem_virtualChars_and_exists_mul`](../../../General/Groups/CharacterTheory.lean/39-isIrreducibleChar_and_mem_virtualChars_and_exists_mul.md#frag-1a80c5fa) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`isClassFunction_evalGL`](../../Shintani/CosetDescent.lean/05-Lift.hasCommonLift-and-4-more.md#frag-daf992b5) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
+- [`IsChar.exists_classInner_eq`](../../../General/Groups/CharacterTheory.lean/16-IsChar.exists_classInner_eq.md#frag-3c7df94f) · `src/Lib/General/Groups/CharacterTheory.lean`
 
 **Used by:**
 - [`sum_coeff_labelIdem_radicalHom`](../../../Adelic/TraceFormula/CuspidalType.lean/07-sum_coeff_labelIdem_radicalHom.md#frag-e768ace1) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
 - [`IsLabel.isChar_labelChar`](12-IsLabel.isChar_labelChar.md#frag-a5994938)
+- [`labelIdem_orthogonal`](15-labelIdem_orthogonal.md#frag-3826d885)
+- [`hyperplaneSum_mul_labelIdem`](17-hyperplaneSum_mul_labelIdem.md#frag-3491f50f)
 - [`lift_labelChar_of_not_isRoot_one`](../../Shintani/LiftingGreenCharacters.lean/19-lift_labelChar_of_not_isRoot_one.md#frag-6a78e718) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 <!-- /frag:links -->
 
@@ -76,7 +81,7 @@ over the monic irreducible factors P of c. -/
 lemma IsLabel.isIrreducibleChar_labelChar (hc : IsLabel (Fintype.card n) c) :
     IsIrreducibleChar ((labelChar T c).evalGL (n := n)) := by
 ```
-<sub>`frag:615359e8` · L294–301 · uses [`IsLabel`](../TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3), [`IsIrreducibleChar`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-2be047f6), [`labelChar`](../TauFunctions.lean/07-labelChar.md#frag-98ba994b)</sub>
+<sub>`frag:615359e8` · L294–301 · uses [`IsLabel`](../TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3), [`IsIrreducibleChar`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-2be047f6), [`labelChar`](../TauFunctions.lean/07-labelChar.md#frag-98ba994b), [`Hall.evalGL`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +121,7 @@ TODO(agent): one line saying what this block is.
     isClassFunction_evalGL (h_norm.trans_ne one_ne_zero) h_norm h_degree
     fun χ hχ _ _ ↦ hχ.exists_classInner_eq h_virtual
 ```
-<sub>`frag:30bd3882` · L303–322 · uses [`Hall`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`Lift`](../../Shintani/CosetDescent.lean/02-galActionGL-and-5-more.md#frag-c51b8421), [`labelChar`](../TauFunctions.lean/07-labelChar.md#frag-98ba994b), [`IsLabel.induction_irreducible_mul`](../TauFunctions.lean/27-IsLabel.induction_irreducible_mul.md#frag-17c05de3), [`greenTau`](../TauFunctions.lean/06-greenTau.md#frag-28e517fb), [`exists_lift_brauerLift`](../../Shintani/CosetDescent.lean/27-exists_lift_brauerLift.md#frag-c09acd8a), [`labelChar_eq_greenTau`](../TauFunctions.lean/16-charName_symm_apply-and-3-more.md#frag-94708712), [`virtualChars`](../../../General/Groups/CharacterTheory.lean/08-virtualChars.md#frag-a84b3dc0) +6 more</sub>
+<sub>`frag:30bd3882` · L303–322 · uses [`Hall`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`Lift`](../../Shintani/CosetDescent.lean/02-galActionGL-and-5-more.md#frag-c51b8421), [`labelChar`](../TauFunctions.lean/07-labelChar.md#frag-98ba994b), [`IsLabel.induction_irreducible_mul`](../TauFunctions.lean/27-IsLabel.induction_irreducible_mul.md#frag-17c05de3), [`greenTau`](../TauFunctions.lean/06-greenTau.md#frag-28e517fb), [`exists_lift_brauerLift`](../../Shintani/CosetDescent.lean/27-exists_lift_brauerLift.md#frag-c09acd8a), [`labelChar_eq_greenTau`](../TauFunctions.lean/16-charName_symm_apply-and-3-more.md#frag-94708712), [`virtualChars`](../../../General/Groups/CharacterTheory.lean/08-virtualChars.md#frag-a84b3dc0) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

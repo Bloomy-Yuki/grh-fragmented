@@ -38,7 +38,10 @@ content_hash: cc60fa764cae
 
 **Depends on:**
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`AbsGal`, `placesAboveM`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 - [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsConjSelfDualOfLevel`](../../GaloisRepresentations/SelmerHypotheses.lean/25-IsConjSelfDualOfLevel.md#frag-905cdd3d) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
@@ -87,7 +90,7 @@ lemma IsConjSelfDualOfLevel.inClass_localLattice {τ : (D.E →+* ℂ) → Multi
     (hu : IsLatticeIn R u) (w : placesDividing D.E ℓ) :
     InClass (crystallinityFilter w) (KillsAboveM 𝓡 w) (jumpSetAt τ w) (localLattice u w) := by
 ```
-<sub>`frag:4b8718d2` · L238–255 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsConjSelfDualOfLevel`](../../GaloisRepresentations/SelmerHypotheses.lean/25-IsConjSelfDualOfLevel.md#frag-905cdd3d), [`Selmer.IsLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/23-Selmer.IsLatticeIn.md#frag-0bf7ed60), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f) +4 more</sub>
+<sub>`frag:4b8718d2` · L238–255 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsConjSelfDualOfLevel`](../../GaloisRepresentations/SelmerHypotheses.lean/25-IsConjSelfDualOfLevel.md#frag-905cdd3d) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +127,7 @@ TODO(agent): one line saying what this block is.
   · -- `Q` kills `s` on every member of `𝓡`, in particular on `R`
     exact hu.isKilledBy_localLattice hs (h_kills R hR)
 ```
-<sub>`frag:2c796895` · L257–273 · uses [`IsLatticeIn.isAdmissible_localLattice`](05-IsLatticeIn.isAdmissible_localLattice.md#frag-aa99d3d5), [`placesAboveM`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-e8697966), [`crystallinityFilter`](08-complexEmbeddingAt-and-3-more.md#frag-10a29490), [`Gp`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`coefficientEmbedding_surjective`](../Basic.lean/20-coefficientEmbedding_surjective.md#frag-f9fa4c2e), [`coefficientEmbedding`](../Basic.lean/18-coefficientEmbedding-and-3-more.md#frag-9a6422d7), [`jump`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`localLattice`](03-localLattice.md#frag-b7b9b228) +4 more</sub>
+<sub>`frag:2c796895` · L257–273 · uses [`IsLatticeIn.isAdmissible_localLattice`](05-IsLatticeIn.isAdmissible_localLattice.md#frag-aa99d3d5), [`placesAboveM`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-e8697966), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`crystallinityFilter`](08-complexEmbeddingAt-and-3-more.md#frag-10a29490), [`Gp`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`coefficientEmbedding_surjective`](../Basic.lean/20-coefficientEmbedding_surjective.md#frag-f9fa4c2e), [`coefficientEmbedding`](../Basic.lean/18-coefficientEmbedding-and-3-more.md#frag-9a6422d7) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

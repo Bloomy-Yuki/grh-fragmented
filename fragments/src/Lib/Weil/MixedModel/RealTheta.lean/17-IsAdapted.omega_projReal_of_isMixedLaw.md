@@ -38,10 +38,12 @@ content_hash: abec32fee15d
 
 **Depends on:**
 - [`IsMixedLaw`](../IsotropicSplitting.lean/48-IsMixedLaw.md#frag-52d6c4cf) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
-- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`IsAdapted`](../IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`𝒮`, `realVec`, `ω`, `ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`IsAdapted`](../IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`projReal`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-b046fec5) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`realMatrix`](10-realMatrix.md#frag-03b5c7a0)
 - [`frameAt`](../IsotropicSplitting.lean/50-frameAt.md#frag-769a164e) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
@@ -49,6 +51,7 @@ content_hash: abec32fee15d
 - [`realVac`](../../Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554) · `src/Lib/Weil/Fock/Basic.lean`
 - [`star_mulVec_dotProduct`](../../../Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d) · `src/Lib/Base.lean`
 - [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342) · `src/Lib/General/Analysis/GaussianIntegral.lean`
+- [`measurePreserving_equiv`](../../Construction/WeilOperators.lean/33-measurePreserving_equiv.md#frag-d066f2e5) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`realCoordSum`](../../Fock/Basic.lean/17-realCoordSum.md#frag-a9794400) · `src/Lib/Weil/Fock/Basic.lean`
@@ -67,6 +70,7 @@ content_hash: abec32fee15d
 - [`Rep`](../../Construction/HeisenbergModel.lean/03-Rep.md#frag-1119c5ba) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`map_integrated_eq_integral_realVec`](02-map_integrated_eq_integral_realVec.md#frag-95aa5c85)
 - [`integral_beta_mul_realVac`](16-integral_beta_mul_realVac.md#frag-2af7fcc1)
+- [`_root_.MeasureTheory.MeasurePreserving.fubini`](../../../General/Measure/IdempotentKernel.lean/07-_root_.MeasureTheory.MeasurePreserving.fubini.md#frag-8a266f8f) · `src/Lib/General/Measure/IdempotentKernel.lean`
 
 **Used by:**
 - [`IsAdapted.exists_apply_zero_omega_integrated_eq`](18-IsAdapted.exists_apply_zero_omega_integrated_eq.md#frag-a5f75906)
@@ -93,7 +97,7 @@ lemma IsAdapted.omega_projReal_of_isMixedLaw (hT : D.IsMixedLaw T) {g : G E s}
     T (t.val⁻¹ᴴ *ᵥ realVec a) (V.ω g (V.projReal f)) =
       exp (-(Star.star a ⬝ᵥ a)) • V₀.projReal (T 0 (V.ω g (V.projReal f))) := by
 ```
-<sub>`frag:e28f182c` · L391–398 · uses [`IsMixedLaw`](../IsotropicSplitting.lean/48-IsMixedLaw.md#frag-52d6c4cf), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`IsAdapted`](../IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`realVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-6bd055e9), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`projReal`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-b046fec5)</sub>
+<sub>`frag:e28f182c` · L391–398 · uses [`IsMixedLaw`](../IsotropicSplitting.lean/48-IsMixedLaw.md#frag-52d6c4cf), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsAdapted`](../IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`realVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-6bd055e9) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -200,7 +204,7 @@ TODO(agent): one line saying what this block is.
   rw [h_zero]
   exact key a 1
 ```
-<sub>`frag:bb37be17` · L400–486 · uses [`realMatrix`](10-realMatrix.md#frag-03b5c7a0), [`frameAt`](../IsotropicSplitting.lean/50-frameAt.md#frag-769a164e), [`conjTranspose_realMatrix_mul_self`](13-conjTranspose_realMatrix_mul_self.md#frag-8d3d2738), [`realVac`](../../Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554), [`star_mulVec_dotProduct`](../../../Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d), [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342), [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) +21 more</sub>
+<sub>`frag:bb37be17` · L400–486 · uses [`realMatrix`](10-realMatrix.md#frag-03b5c7a0), [`frameAt`](../IsotropicSplitting.lean/50-frameAt.md#frag-769a164e), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`conjTranspose_realMatrix_mul_self`](13-conjTranspose_realMatrix_mul_self.md#frag-8d3d2738), [`realVac`](../../Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554), [`star_mulVec_dotProduct`](../../../Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d), [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342) +26 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

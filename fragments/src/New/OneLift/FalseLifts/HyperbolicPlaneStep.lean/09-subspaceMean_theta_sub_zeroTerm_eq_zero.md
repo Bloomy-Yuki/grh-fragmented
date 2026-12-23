@@ -38,23 +38,30 @@ content_hash: 05fa3a1002fe
 
 **Depends on:**
 - [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`, `ϱ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Space.rankOneMaps`](../../../../Lib/Weil/DualPair/KernelDecay.lean/02-Space.rankOneMaps.md#frag-1c0b442b) · `src/Lib/Weil/DualPair/KernelDecay.lean`
 - [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`homSource`](../../../../Lib/Weil/DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`Space.subspaceMean`](../../../../Lib/Weil/DualPair/ShortIsotropicVectors.lean/18-Space.subspaceMean.md#frag-2e6bab7b) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
 - [`matrixToVec`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`mem_span_rankOneMaps_iff`](../../../../Lib/Weil/DualPair/KernelDecay.lean/09-mem_span_rankOneMaps_iff.md#frag-a971e41b) · `src/Lib/Weil/DualPair/KernelDecay.lean`
 - [`isUnit_J`](../../../../Lib/Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
+- [`kAdelic`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`Space.vecAtPoint_hom`](../../../../Lib/Weil/DualPair/WeilAction.lean/09-Space.vecAtPoint_hom.md#frag-0e12b056) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`theta_sub_zeroTerm_rho_ratMap`](07-theta_sub_zeroTerm_rho_ratMap.md#frag-ce726c12)
 - [`ratVectors`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-87d6e1b8) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
+- [`isContPeriodic_along_k`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/02-isContPeriodic_along_k.md#frag-d7a18b22) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`zeroTerm_rho_kAdelic`, `zeroTerm_apply`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/05-zeroTerm_apply-and-2-more.md#frag-9a5a6ea0) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`theta_apply`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/46-apply_eq_rawTheta-and-6-more.md#frag-41ee9d00) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`isotropic_span_rankOneMaps`](../../../../Lib/Weil/DualPair/KernelDecay.lean/08-isotropic_span_rankOneMaps.md#frag-3655fbb7) · `src/Lib/Weil/DualPair/KernelDecay.lean`
 - [`Space.subspaceMean_span_range`](../../../../Lib/Weil/DualPair/ShortIsotropicVectors.lean/19-Space.subspaceMean_span_range.md#frag-9bd86d56) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
 - [`Space.isContPeriodic_ratPoints`](../../../../Lib/Weil/DualPair/ShortIsotropicVectors.lean/21-Space.isContPeriodic_ratPoints.md#frag-eb2b8219) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
 - [`quotMean`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
+- [`vecAtPoint`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`IsContPeriodic.integrable_out`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/38-IsContPeriodic.integrable_out-and-1-more.md#frag-bda0be9d) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
 - [`exists_norm_theta_sub_zeroTerm_le`](10-exists_norm_theta_sub_zeroTerm_le.md#frag-beca78fc)
@@ -81,7 +88,7 @@ lemma subspaceMean_theta_sub_zeroTerm_eq_zero (D : W'.Splitting W Unit) {d : Mat
       (fun u : n × m → 𝔸 E ↦
         (θ (W'.hom V) - θ (W.hom V) ∘L (D.homSource V).zeroTerm) (ϱ (W'.hom V) u φ)) = 0 := by
 ```
-<sub>`frag:badf1ea5` · L229–239 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space.rankOneMaps`](../../../../Lib/Weil/DualPair/KernelDecay.lean/02-Space.rankOneMaps.md#frag-1c0b442b), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`homSource`](../../../../Lib/Weil/DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809), [`ϱ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa)</sub>
+<sub>`frag:badf1ea5` · L229–239 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space.rankOneMaps`](../../../../Lib/Weil/DualPair/KernelDecay.lean/02-Space.rankOneMaps.md#frag-1c0b442b), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`homSource`](../../../../Lib/Weil/DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +143,7 @@ TODO(agent): one line saying what this block is.
   rw [quotMean, integral_sub h_int (integrable_const _), zeroTerm_apply]
   simp [quotMean]
 ```
-<sub>`frag:824b81c4` · L241–275 · uses [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`homSource`](../../../../Lib/Weil/DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809), [`Space.rankOneMaps`](../../../../Lib/Weil/DualPair/KernelDecay.lean/02-Space.rankOneMaps.md#frag-1c0b442b), [`matrixToVec`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`mem_span_rankOneMaps_iff`](../../../../Lib/Weil/DualPair/KernelDecay.lean/09-mem_span_rankOneMaps_iff.md#frag-a971e41b), [`isUnit_J`](../../../../Lib/Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) +10 more</sub>
+<sub>`frag:824b81c4` · L241–275 · uses [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`homSource`](../../../../Lib/Weil/DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809), [`Space.rankOneMaps`](../../../../Lib/Weil/DualPair/KernelDecay.lean/02-Space.rankOneMaps.md#frag-1c0b442b), [`matrixToVec`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`mem_span_rankOneMaps_iff`](../../../../Lib/Weil/DualPair/KernelDecay.lean/09-mem_span_rankOneMaps_iff.md#frag-a971e41b), [`isUnit_J`](../../../../Lib/Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

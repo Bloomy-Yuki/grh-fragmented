@@ -37,6 +37,8 @@ content_hash: 67bed2ce38e3
 
 **Depends on:**
 - [`Φ`, `k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`n`, `t`, `reducedHalfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`columnCount`](02-columnCount.md#frag-1fc6d610)
@@ -144,7 +146,7 @@ TODO(agent): one line saying what this block is.
 `κ_j(τ) = D.liftWeight j τ`. -/
 def lastEntry (j : ℕ) (τ : D.Φ) : ℤ := if j = 0 then 0 else (D.n (j - 1) / 2 - D.liftWeight j τ : ℤ)
 ```
-<sub>`frag:76bc1d4d` · L73–76 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e)</sub>
+<sub>`frag:76bc1d4d` · L73–76 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -169,7 +171,7 @@ keep their height under branching to `Y_m` (see `weightY_eq`). It is `Δ / 2 −
 `Δ / 2 = D.halfGap` half the gap, if `h ≥ k` and `h ≡ k` mod `t + 1`, and `0` otherwise. -/
 def keptColumns (h : ℕ) : ℕ := if D.k ≤ h ∧ D.t + 1 ∣ h - D.k then D.reducedHalfGap else 0
 ```
-<sub>`frag:1eb78309` · L79–83 · uses [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`reducedHalfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-9e1a3e5e)</sub>
+<sub>`frag:1eb78309` · L79–83 · uses [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`reducedHalfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-9e1a3e5e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -196,7 +198,7 @@ def columnsY (τ : D.Φ) (h : ℕ) : ℕ :=
 
 end New.Data
 ```
-<sub>`frag:e263315d` · L86–92 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`keptColumns`](#frag-1eb78309), [`columnCount`](02-columnCount.md#frag-1fc6d610)</sub>
+<sub>`frag:e263315d` · L86–92 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`keptColumns`](#frag-1eb78309), [`columnCount`](02-columnCount.md#frag-1fc6d610)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

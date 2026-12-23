@@ -38,6 +38,7 @@ content_hash: ca6092691ad1
 
 **Depends on:**
 - [`torsionValue`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-142fc74c) · `src/Lib/CM/Integrality/TorsionValues.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
 - [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b)
 - [`squarePair`](../TorsionValues.lean/17-squarePair.md#frag-898cc3d9) · `src/Lib/CM/Integrality/TorsionValues.lean`
@@ -71,7 +72,7 @@ the points `t / 2 ^ (i + 1)`, at the chosen place above `p`, with `d` prime `≡
 lemma norm_torsionValue_theta_halvingPoint (i : ℕ) :
     ‖ιₚ (C.torsionValue 1 C.θ (C.halvingPoint (i + 1)))‖ = 1 := by
 ```
-<sub>`frag:93072f38` · L313–319 · uses [`torsionValue`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-142fc74c), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b)</sub>
+<sub>`frag:93072f38` · L313–319 · uses [`torsionValue`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-142fc74c), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
     ‖ιₚ (C.torsionValue 1 C.θ (C.halvingPoint (i + 1)))‖ ^ 2 from norm_pow _ _] at h_det
   exact eq_one_of_sq_mul_eq_one (norm_nonneg _) h_le h_snd h_det
 ```
-<sub>`frag:87fd3c80` · L321–333 · uses [`squarePair`](../TorsionValues.lean/17-squarePair.md#frag-898cc3d9), [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b), [`squarePair_fst_eq_zero_iff`](../TorsionValues.lean/18-squarePair_fst_eq_zero_iff-and-2-more.md#frag-fd185712), [`norm_det_squarePair_halvingPoint`](17-norm_det_squarePair_halvingPoint.md#frag-5e777d22), [`two_pow_mul_halvingPoint_mem`](16-two_pow_mul_halvingPoint-and-5-more.md#frag-bafa60c1), [`torsionValue`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-142fc74c), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`hasIntegralValues_theta`](../TorsionValues.lean/28-hasIntegralValues_sigma-and-1-more.md#frag-17360690) +3 more</sub>
+<sub>`frag:87fd3c80` · L321–333 · uses [`squarePair`](../TorsionValues.lean/17-squarePair.md#frag-898cc3d9), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b), [`squarePair_fst_eq_zero_iff`](../TorsionValues.lean/18-squarePair_fst_eq_zero_iff-and-2-more.md#frag-fd185712), [`norm_det_squarePair_halvingPoint`](17-norm_det_squarePair_halvingPoint.md#frag-5e777d22), [`two_pow_mul_halvingPoint_mem`](16-two_pow_mul_halvingPoint-and-5-more.md#frag-bafa60c1), [`torsionValue`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-142fc74c), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

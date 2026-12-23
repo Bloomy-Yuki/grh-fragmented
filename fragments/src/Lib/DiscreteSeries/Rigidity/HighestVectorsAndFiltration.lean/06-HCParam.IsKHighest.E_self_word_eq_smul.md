@@ -38,6 +38,8 @@ content_hash: 2411ae5eeb3e
 
 **Depends on:**
 - [`HCParam.IsKHighest`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`word`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-4383775f) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`GlModule.E_self_E_apply_eq_smul`](03-GlModule.E_self_E_apply_eq_smul.md#frag-e1761399)
@@ -62,7 +64,7 @@ theorem HCParam.IsKHighest.E_self_word_eq_smul (hx : l.IsKHighest ρ ν x) (w : 
     (a : n) :
     ρ.E a a (ρ.word w x) = (wordWeight ν w a : ℂ) • ρ.word w x := by
 ```
-<sub>`frag:78ba7387` · L147–151 · uses [`HCParam.IsKHighest`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`word`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-4383775f)</sub>
+<sub>`frag:78ba7387` · L147–151 · uses [`HCParam.IsKHighest`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`word`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-4383775f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +93,7 @@ TODO(agent): one line saying what this block is.
     rw [show ρ.word ((c, d) :: w) x = ρ.E c d (ρ.word w x) by simp [word], h_wt]
     exact E_self_E_apply_eq_smul ih c d
 ```
-<sub>`frag:8a2f2316` · L153–161 · uses [`word`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-4383775f), [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`GlModule.E_self_E_apply_eq_smul`](03-GlModule.E_self_E_apply_eq_smul.md#frag-e1761399)</sub>
+<sub>`frag:8a2f2316` · L153–161 · uses [`word`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-4383775f), [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`GlModule.E_self_E_apply_eq_smul`](03-GlModule.E_self_E_apply_eq_smul.md#frag-e1761399)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

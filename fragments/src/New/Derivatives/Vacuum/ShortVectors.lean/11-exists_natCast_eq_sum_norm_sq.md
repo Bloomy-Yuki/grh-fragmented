@@ -38,6 +38,7 @@ content_hash: 35ba5bad4342
 
 **Depends on:**
 - [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`finiteImage`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_eq_intCast_of_mem_quadInt_of_conj_eq`](06-exists_eq_intCast_of_mem_quadInt_of_conj_eq.md#frag-82eed92d)
@@ -64,7 +65,7 @@ real and nonnegative. -/
 lemma exists_natCast_eq_sum_norm_sq {y : P.E s} (hy : finiteImage id y ∈ Ô (P.E s)) :
     ∃ ν : ℕ, (ν : ℝ) = ∑ τ : InfinitePlace (P.E s), ‖Φ τ y‖ ^ 2 := by
 ```
-<sub>`frag:19589cca` · L231–236 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`finiteImage`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec)</sub>
+<sub>`frag:19589cca` · L231–236 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`finiteImage`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 662cd38f7b4d
 
 **Depends on:**
 - [`Λ`, `twistedTranslate`, `θ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`twistedTranslate_theta_of_mem`](05-twistedTranslate_theta_of_mem.md#frag-eec136b7)
 - [`multiplier_eq_neg_sigmaSign`](07-multiplier_eq_neg_sigmaSign.md#frag-dc644d41)
 - [`sigmaSign`](../Basic.lean/05-sigmaSign.md#frag-2d086d0c) · `src/Lib/CM/Sigma/Basic.lean`
@@ -61,7 +62,7 @@ exactly when `l/2 ≡ t` modulo `Λ`, with `t` the point of order two of `C`. -/
 lemma twistedTranslate_theta_eq_neg_iff {l : ℂ} (hl : l ∈ C.Λ) :
     C.twistedTranslate 1 l C.θ = -C.θ ↔ l / 2 - C.t ∈ C.Λ := by
 ```
-<sub>`frag:90758047` · L159–163 · uses [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`twistedTranslate`](../Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
+<sub>`frag:90758047` · L159–163 · uses [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`twistedTranslate`](../Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +92,7 @@ TODO(agent): one line saying what this block is.
     have h_zero : -(-1 : ℂ) * C.θ 0 = -C.θ 0 := congrFun h_eq 0
     norm_num at h_zero
 ```
-<sub>`frag:b15031f7` · L165–174 · uses [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`twistedTranslate_theta_of_mem`](05-twistedTranslate_theta_of_mem.md#frag-eec136b7), [`multiplier_eq_neg_sigmaSign`](07-multiplier_eq_neg_sigmaSign.md#frag-dc644d41), [`sigmaSign`](../Basic.lean/05-sigmaSign.md#frag-2d086d0c), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
+<sub>`frag:b15031f7` · L165–174 · uses [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`twistedTranslate_theta_of_mem`](05-twistedTranslate_theta_of_mem.md#frag-eec136b7), [`multiplier_eq_neg_sigmaSign`](07-multiplier_eq_neg_sigmaSign.md#frag-dc644d41), [`sigmaSign`](../Basic.lean/05-sigmaSign.md#frag-2d086d0c), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

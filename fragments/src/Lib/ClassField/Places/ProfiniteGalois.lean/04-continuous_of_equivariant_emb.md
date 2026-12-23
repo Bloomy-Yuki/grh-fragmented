@@ -94,7 +94,7 @@ TODO(agent): one line saying what this block is.
     simpa only [hφ] using isLocallyConstant_smul (j x)
   exact h_const.desc _ j j.injective
 ```
-<sub>`frag:e180ee35` · L111–120 · uses [`isLocallyConstant_smul`](03-isLocallyConstant_smul-and-1-more.md#frag-e984a3ad)</sub>
+<sub>`frag:e180ee35` · L111–120 · uses [`isLocallyConstant_smul`](03-isLocallyConstant_smul-and-1-more.md#frag-e984a3ad), [`IsProGalois`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

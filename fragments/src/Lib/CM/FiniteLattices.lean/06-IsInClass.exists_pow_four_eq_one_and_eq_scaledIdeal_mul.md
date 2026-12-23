@@ -39,6 +39,7 @@ content_hash: 4d45912f6d7b
 **Depends on:**
 - [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`IsInClass`](../GoodReduction.lean/35-IsInClass.md#frag-76672bc9) · `src/Lib/CM/GoodReduction.lean`
+- [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20) · `src/Lib/CM/GoodReduction.lean`
 - [`QuadField.scaledIdeal`](../GoodReduction.lean/03-QuadField.scaledIdeal.md#frag-333f8d6b) · `src/Lib/CM/GoodReduction.lean`
 - [`IsInClass.exists_eq_scaledIdeal_mul`](../GoodReduction.lean/37-IsInClass.exists_eq_scaledIdeal_mul.md#frag-428d3591) · `src/Lib/CM/GoodReduction.lean`
@@ -65,7 +66,7 @@ lemma IsInClass.exists_pow_four_eq_one_and_eq_scaledIdeal_mul {𝒞 : ClassGroup
     (hC : C.IsInClass 𝒞) (hD : D.IsInClass 𝒞) :
     ∃ c : ℂˣ, c ^ 4 = 1 ∧ C.latticeModule = QuadField.scaledIdeal d (c, 1) * D.latticeModule := by
 ```
-<sub>`frag:77eeb38c` · L112–116 · uses [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`IsInClass`](../GoodReduction.lean/35-IsInClass.md#frag-76672bc9), [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20), [`QuadField.scaledIdeal`](../GoodReduction.lean/03-QuadField.scaledIdeal.md#frag-333f8d6b)</sub>
+<sub>`frag:77eeb38c` · L112–116 · uses [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`IsInClass`](../GoodReduction.lean/35-IsInClass.md#frag-76672bc9), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20), [`QuadField.scaledIdeal`](../GoodReduction.lean/03-QuadField.scaledIdeal.md#frag-333f8d6b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ TODO(agent): one line saying what this block is.
     simp only [QuadField.mem_scaledIdeal, Units.val_mul, mul_assoc, Units.mul_right_inj]
   exact ⟨c, Units.ext (by simpa using pow_four_eq_one_of_mul_mem_iff c.ne_zero h_mem), hc⟩
 ```
-<sub>`frag:35c309bb` · L118–125 · uses [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20), [`QuadField.scaledIdeal`](../GoodReduction.lean/03-QuadField.scaledIdeal.md#frag-333f8d6b), [`IsInClass.exists_eq_scaledIdeal_mul`](../GoodReduction.lean/37-IsInClass.exists_eq_scaledIdeal_mul.md#frag-428d3591), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`QuadField.mem_scaledIdeal`](../GoodReduction.lean/04-QuadField.mem_scaledIdeal.md#frag-24514f21), [`pow_four_eq_one_of_mul_mem_iff`](05-pow_four_eq_one_of_mul_mem_iff.md#frag-ed3a7214)</sub>
+<sub>`frag:35c309bb` · L118–125 · uses [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField.scaledIdeal`](../GoodReduction.lean/03-QuadField.scaledIdeal.md#frag-333f8d6b), [`IsInClass.exists_eq_scaledIdeal_mul`](../GoodReduction.lean/37-IsInClass.exists_eq_scaledIdeal_mul.md#frag-428d3591), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`QuadField.mem_scaledIdeal`](../GoodReduction.lean/04-QuadField.mem_scaledIdeal.md#frag-24514f21), [`pow_four_eq_one_of_mul_mem_iff`](05-pow_four_eq_one_of_mul_mem_iff.md#frag-ed3a7214)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

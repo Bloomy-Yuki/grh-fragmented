@@ -41,9 +41,9 @@ content_hash: ff4487eb0428
 
 **Depends on:**
 - [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`torsionValue_eq`](09-torsionValue_eq.md#frag-a1b448d4)
 - [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
-- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`twistedTranslate_comp_isogeny`](../../Sigma/ThetaSections.lean/27-twistedTranslate_comp_isogeny.md#frag-7ed6228a) · `src/Lib/CM/Sigma/ThetaSections.lean`
 
 **Used by:**
@@ -71,7 +71,7 @@ lemma torsionValue_mul (m n : ℕ) (F G : ℂ → ℂ) (u : ℂ) :
   simp only [torsionValue_eq, Pi.mul_apply]
   ring
 ```
-<sub>`frag:c523d984` · L154–158 · uses [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c), [`torsionValue_eq`](09-torsionValue_eq.md#frag-a1b448d4)</sub>
+<sub>`frag:c523d984` · L154–158 · uses [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`torsionValue_eq`](09-torsionValue_eq.md#frag-a1b448d4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +95,7 @@ lemma torsionValue_pow (k n : ℕ) (G : ℂ → ℂ) (u : ℂ) :
   simp only [torsionValue_eq, Pi.pow_apply]
   ring
 ```
-<sub>`frag:530ae1c6` · L161–164 · uses [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c), [`torsionValue_eq`](09-torsionValue_eq.md#frag-a1b448d4)</sub>
+<sub>`frag:530ae1c6` · L161–164 · uses [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`torsionValue_eq`](09-torsionValue_eq.md#frag-a1b448d4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +121,7 @@ lemma torsionValue_eq_mul_theta_pow {n : ℕ} {G : ℂ → ℂ} {u c : ℂ} (h :
   simp only [torsionValue_eq, h]
   ring
 ```
-<sub>`frag:5cb26632` · L167–172 · uses [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c), [`torsionValue_eq`](09-torsionValue_eq.md#frag-a1b448d4)</sub>
+<sub>`frag:5cb26632` · L167–172 · uses [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c), [`torsionValue_eq`](09-torsionValue_eq.md#frag-a1b448d4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

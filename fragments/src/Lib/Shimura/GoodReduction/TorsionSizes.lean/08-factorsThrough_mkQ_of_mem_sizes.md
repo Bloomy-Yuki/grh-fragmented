@@ -37,7 +37,9 @@ content_hash: 606795de340b
 **Source:** [`src/Lib/Shimura/GoodReduction/TorsionSizes.lean` L159–172](../../../../../../src/Lib/Shimura/GoodReduction/TorsionSizes.lean#L159-L172) · **File overview:** [TorsionSizes.lean](README.md)
 
 **Depends on:**
-- [`LatticeForm.sizes`, `torsionPoints`, `LatticeForm.sizeAt`](02-torsionPoints-and-5-more.md#frag-c66c26ef)
+- [`torsionPoints`, `LatticeForm.sizes`, `LatticeForm.sizeAt`](02-torsionPoints-and-5-more.md#frag-a7d03d66)
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`_root_.New.IsAppellHumbert.sizeAt_thetaShift`](07-_root_.New.IsAppellHumbert.sizeAt_thetaShift.md#frag-4e906c45)
 - [`thetaShift_of_mem`](../../ComplexTheta/AppellHumbertData.lean/26-thetaShift_of_mem.md#frag-5ea013f8) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`valuation_eq_one_of_pow_eq_one`](05-sizeAt_mul-and-2-more.md#frag-86bbdfa8)
 
@@ -62,7 +64,7 @@ points with the same class in `V ⧸ L`. -/
 lemma factorsThrough_mkQ_of_mem_sizes (hφ : φ ∈ B.sizes v) :
     FactorsThrough φ fun x : ↥(torsionPoints L) ↦ L.mkQ x := by
 ```
-<sub>`frag:c75d5e16` · L159–162 · uses [`LatticeForm.sizes`](02-torsionPoints-and-5-more.md#frag-c66c26ef), [`torsionPoints`](02-torsionPoints-and-5-more.md#frag-a7d03d66)</sub>
+<sub>`frag:c75d5e16` · L159–162 · uses [`torsionPoints`](02-torsionPoints-and-5-more.md#frag-a7d03d66), [`LatticeForm.sizes`](02-torsionPoints-and-5-more.md#frag-c66c26ef), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +93,7 @@ TODO(agent): one line saying what this block is.
     _ = B.sizeAt v f y := by
       simp [thetaShift_of_mem hf hxy, valuation_eq_one_of_pow_eq_one hn (hχ _ hxy), sizeAt]
 ```
-<sub>`frag:67ce3f96` · L164–172 · uses [`LatticeForm.sizeAt`](02-torsionPoints-and-5-more.md#frag-d7b2e9ec), [`torsionPoints`](02-torsionPoints-and-5-more.md#frag-a7d03d66), [`thetaShift_of_mem`](../../ComplexTheta/AppellHumbertData.lean/26-thetaShift_of_mem.md#frag-5ea013f8), [`valuation_eq_one_of_pow_eq_one`](05-sizeAt_mul-and-2-more.md#frag-86bbdfa8)</sub>
+<sub>`frag:67ce3f96` · L164–172 · uses [`LatticeForm.sizeAt`](02-torsionPoints-and-5-more.md#frag-d7b2e9ec), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`torsionPoints`](02-torsionPoints-and-5-more.md#frag-a7d03d66), [`_root_.New.IsAppellHumbert.sizeAt_thetaShift`](07-_root_.New.IsAppellHumbert.sizeAt_thetaShift.md#frag-4e906c45), [`thetaShift_of_mem`](../../ComplexTheta/AppellHumbertData.lean/26-thetaShift_of_mem.md#frag-5ea013f8), [`valuation_eq_one_of_pow_eq_one`](05-sizeAt_mul-and-2-more.md#frag-86bbdfa8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

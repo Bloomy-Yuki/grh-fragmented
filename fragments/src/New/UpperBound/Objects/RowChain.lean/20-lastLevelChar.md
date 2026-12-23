@@ -37,12 +37,15 @@ content_hash: c0653caff415
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`lastResidueLevel`](11-lastResidueLevel.md#frag-3da28ce9)
 - [`levelPlaces`](../Rows.lean/05-levelPlaces.md#frag-13404849) · `src/New/UpperBound/Objects/Rows.lean`
 - [`chainTamePart`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-6d6b76db) · `src/New/UpperBound/Objects/Rows.lean`
 - [`blockHom`](../../../../Lib/General/Groups/BesselGroups.lean/09-blockHom.md#frag-8b60c436) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`New.blockNumber`](02-New.blockNumber.md#frag-2191d953)
 - [`mem_parabolic_of_mem_lastResidueLevel`](13-mem_parabolic_of_mem_lastResidueLevel.md#frag-869fd1fe)
+- [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 
 **Used by:**
 - [`Θ`](../../../Determinant/Chain/NormOfChain.lean/05-fragment-and-1-more.md#frag-0af0119b) · `src/New/Determinant/Chain/NormOfChain.lean`
@@ -74,7 +77,7 @@ def lastLevelChar (ϑ : D.TameChar) : lastResidueLevel ϑ →* ℂ :=
             ((Pi.evalMonoidHom _ x).restrict fun _ hg ↦
               mem_parabolic_of_mem_lastResidueLevel ϑ hg x))))
 ```
-<sub>`frag:80caf2d0` · L382–394 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`lastResidueLevel`](11-lastResidueLevel.md#frag-3da28ce9), [`levelPlaces`](../Rows.lean/05-levelPlaces.md#frag-13404849), [`chainTamePart`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-6d6b76db), [`blockHom`](../../../../Lib/General/Groups/BesselGroups.lean/09-blockHom.md#frag-8b60c436), [`New.blockNumber`](02-New.blockNumber.md#frag-2191d953), [`mem_parabolic_of_mem_lastResidueLevel`](13-mem_parabolic_of_mem_lastResidueLevel.md#frag-869fd1fe)</sub>
+<sub>`frag:80caf2d0` · L382–394 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`lastResidueLevel`](11-lastResidueLevel.md#frag-3da28ce9), [`levelPlaces`](../Rows.lean/05-levelPlaces.md#frag-13404849), [`chainTamePart`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-6d6b76db), [`blockHom`](../../../../Lib/General/Groups/BesselGroups.lean/09-blockHom.md#frag-8b60c436), [`New.blockNumber`](02-New.blockNumber.md#frag-2191d953) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

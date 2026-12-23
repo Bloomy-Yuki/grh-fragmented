@@ -37,6 +37,7 @@ content_hash: aff79ab8adbd
 
 **Depends on:**
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`two_pow_dvd_q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-d7e5d4da) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`, `E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -63,7 +64,7 @@ lemma ne_two_of_not_dvd_q₁ (hp_not_dvd : ¬p ∣ P.q₁ s) : p ≠ 2 := by
   rintro rfl
   exact hp_not_dvd ((dvd_pow_self 2 s.succ_ne_zero).trans two_pow_dvd_q₁)
 ```
-<sub>`frag:1541d106` · L543–545 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`two_pow_dvd_q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-d7e5d4da)</sub>
+<sub>`frag:1541d106` · L543–545 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`two_pow_dvd_q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-d7e5d4da)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +90,7 @@ lemma isCoprime_q₀_of_not_dvd (hp_not_dvd : ¬p ∣ P.q₁ s) : IsCoprime (p :
   Nat.isCoprime_iff_coprime.2 <| hp.out.coprime_iff_not_dvd.2 fun h_dvd ↦
     hp_not_dvd (h_dvd.mul_right (towerDeg s))
 ```
-<sub>`frag:62d6402d` · L548–553 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`_root_.New.towerDeg`](../../../Reduction/Data/FieldsAndPlaces.lean/05-_root_.New.towerDeg.md#frag-7849c389)</sub>
+<sub>`frag:62d6402d` · L548–553 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`_root_.New.towerDeg`](../../../Reduction/Data/FieldsAndPlaces.lean/05-_root_.New.towerDeg.md#frag-7849c389)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

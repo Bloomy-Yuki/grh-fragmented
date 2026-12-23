@@ -38,12 +38,17 @@ content_hash: 5aedd580eecb
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsModerate`, `height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-4d16fb57) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`swap`](11-swap.md#frag-88fc0532)
 - [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.lift`](08-Space.lift.md#frag-2088a68b)
 
 **Used by:**
 - [`integrable_theta_mul`](19-integrable_theta_mul.md#frag-6a6f9e48)
+- [`lift_modDatum_eq_zero_of_mem_span`](../../../SiegelWeil/Reproduction.lean/09-lift_modDatum_eq_zero_of_mem_span.md#frag-9fb0b0b4) · `src/Lib/SiegelWeil/Reproduction.lean`
+- [`isHalfEdge_of_oscillatorPair`](../../Lift.lean/23-isHalfEdge_of_oscillatorPair.md#frag-5dd51ee9) · `src/Lib/Weil/Lift.lean`
+- [`DescentsVanish.bddAbove_lift`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/11-DescentsVanish.bddAbove_lift.md#frag-a46604e0) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 <!-- /frag:links -->
 
 <a id="frag-f8149f01"></a>
@@ -61,7 +66,7 @@ lemma isModerate (φ : X) (h : G E t) : S.IsModerate fun g : G E s ↦ K.θ (K.�
   obtain ⟨C, A, h_growth⟩ := K.swap.moderate_growth
   exact ⟨C * ‖φ‖ * T.height h ^ A, A, fun g ↦ by simpa [mul_pow, ← mul_assoc] using h_growth h g φ⟩
 ```
-<sub>`frag:f8149f01` · L392–396 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsModerate`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-4d16fb57), [`swap`](11-swap.md#frag-88fc0532), [`height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c)</sub>
+<sub>`frag:f8149f01` · L392–396 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsModerate`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-4d16fb57), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`swap`](11-swap.md#frag-88fc0532), [`height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +93,7 @@ omit [CompleteSpace X]
 lemma fixesLeft_lift : T.Γ.FixesLeft (lift K φ y) :=
   fun γ hγ h ↦ by simp [← K.rat_mul (one_mem _) hγ _ h, lift]
 ```
-<sub>`frag:fc4184ed` · L399–405 · uses [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space.lift`](08-Space.lift.md#frag-2088a68b)</sub>
+<sub>`frag:fc4184ed` · L399–405 · uses [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.lift`](08-Space.lift.md#frag-2088a68b), [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: eda40607a411
 
 **Depends on:**
 - [`G₁`, `FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`NormOnePairOccursFrom`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`Shape.n`, `Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -66,7 +67,7 @@ lemma RealPlace.norm_det_subframeBlock {γ : 𝔰.G₁} {i j : ℕ} {Z : 𝔰.Fr
     (hij : i = min 𝔰.ϱ j) :
     ‖(subframeBlock hi_le Z).det‖ = ‖(Z.submatrix (castLE hj) (castLE hj)).det‖ := by
 ```
-<sub>`frag:03af1648` · L835–842 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`NormOnePairOccursFrom`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`RealPlace.subframeBlock`](21-RealPlace.subframeCols-and-1-more.md#frag-dfa8dba3)</sub>
+<sub>`frag:03af1648` · L835–842 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`NormOnePairOccursFrom`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`RealPlace.subframeBlock`](21-RealPlace.subframeCols-and-1-more.md#frag-dfa8dba3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +110,7 @@ TODO(agent): one line saying what this block is.
     have h_id : subframeIndex (le_refl 𝔰.ϱ) = id := funext subframeIndex_self
     simp [subframeBlock, h_id]
 ```
-<sub>`frag:848ad56e` · L844–866 · uses [`RealPlace.exists_common_vector_of_normOnePairOccursFrom`](38-RealPlace.exists_common_vector_of_normOnePairOccursFrom.md#frag-44248382), [`RealPlace.subframeBlock`](21-RealPlace.subframeCols-and-1-more.md#frag-dfa8dba3), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`RealPlace.subframeIndex`](19-RealPlace.subframeIndex.md#frag-076b2876)</sub>
+<sub>`frag:848ad56e` · L844–866 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`RealPlace.exists_common_vector_of_normOnePairOccursFrom`](38-RealPlace.exists_common_vector_of_normOnePairOccursFrom.md#frag-44248382), [`RealPlace.subframeBlock`](21-RealPlace.subframeCols-and-1-more.md#frag-dfa8dba3), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`RealPlace.subframeIndex`](19-RealPlace.subframeIndex.md#frag-076b2876)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

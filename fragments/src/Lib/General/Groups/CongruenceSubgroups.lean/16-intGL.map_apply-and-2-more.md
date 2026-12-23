@@ -98,7 +98,7 @@ lemma intGL.map_eq_one :
     map f k = 1 ↔ ∀ i j : n, f (toMatrix k i j - toMatrix (1 : intGL n O) i j) = 0 := by
   simp only [← map_one (map f), GeneralLinearGroup.ext_iff, map_apply, map_sub, sub_eq_zero]
 ```
-<sub>`frag:aa27af2c` · L286–290 · uses [`intGL.map`](15-intGL.map.md#frag-4d385437), [`intGL.toMatrix`](13-intGL.toMatrix.md#frag-7eb650cc), [`intGL`](11-transposeGL-and-2-more.md#frag-b48bcd8a), [`intGL.map_apply`](#frag-37f10607)</sub>
+<sub>`frag:aa27af2c` · L286–290 · uses [`intGL.map`](15-intGL.map.md#frag-4d385437), [`intGL`](11-transposeGL-and-2-more.md#frag-b48bcd8a), [`intGL.toMatrix`](13-intGL.toMatrix.md#frag-7eb650cc), [`intGL.map_apply`](#frag-37f10607)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

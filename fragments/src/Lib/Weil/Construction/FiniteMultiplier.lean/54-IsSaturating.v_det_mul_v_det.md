@@ -47,6 +47,7 @@ content_hash: 10670ffd4ba5
 - [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`inv_val_eq_conjTranspose`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-86297c24) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`IsSaturating.inv`](24-IsSaturating.inv_mul_mem-and-9-more.md#frag-243842b7)
+- [`IsSaturating.v_det_eq_prod`](30-IsSaturating.v_det_eq_prod.md#frag-9c8a3326)
 - [`v_star_apply`](../../../Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-8443ce44) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
@@ -107,7 +108,7 @@ TODO(agent): one line saying what this block is.
     _ = ∏ i : ι, (max 1 (v ((d i).val (star w))))⁻¹ := by simp only [Units.coe_star, v_star_apply]
     _ = v (y.val.det (star w)) := (hy_diag.v_det_eq_prod hk hk' (star w)).symm
 ```
-<sub>`frag:33417b2f` · L1071–1086 · uses [`exists_eq_mul_diagGL_mul`](26-IsSaturating.mul_of_mem_intGL-and-1-more.md#frag-00813773), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`mem_intGL`](../../../General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4), [`star_mem_Ô`](../../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`inv_val_eq_conjTranspose`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-86297c24) +3 more</sub>
+<sub>`frag:33417b2f` · L1071–1086 · uses [`exists_eq_mul_diagGL_mul`](26-IsSaturating.mul_of_mem_intGL-and-1-more.md#frag-00813773), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`mem_intGL`](../../../General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4), [`star_mem_Ô`](../../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`inv_val_eq_conjTranspose`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-86297c24) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 5855d4f4d556
 
 **Depends on:**
 - [`zetaInt`](05-zetaInt.md#frag-fa46a62f)
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`isPrimitiveRoot_zeta`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-50336869) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
@@ -63,7 +64,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma coe_zetaInt : P.zetaInt s = P.ζ s := rfl
 ```
-<sub>`frag:b4d5c09d` · L93–94 · uses [`zetaInt`](05-zetaInt.md#frag-fa46a62f), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b)</sub>
+<sub>`frag:b4d5c09d` · L93–94 · uses [`zetaInt`](05-zetaInt.md#frag-fa46a62f), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -85,7 +86,7 @@ TODO(agent): one line saying what this block is.
 lemma isPrimitiveRoot_zetaInt : IsPrimitiveRoot (P.zetaInt s) (P.q₁ s) :=
   isPrimitiveRoot_zeta.toInteger_isPrimitiveRoot
 ```
-<sub>`frag:aef9ba3b` · L97–98 · uses [`zetaInt`](05-zetaInt.md#frag-fa46a62f), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`isPrimitiveRoot_zeta`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-50336869)</sub>
+<sub>`frag:aef9ba3b` · L97–98 · uses [`zetaInt`](05-zetaInt.md#frag-fa46a62f), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`isPrimitiveRoot_zeta`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-50336869)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

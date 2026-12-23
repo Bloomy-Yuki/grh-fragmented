@@ -41,6 +41,7 @@ content_hash: ccb204b30522
 - [`SmoothForm`](../SmoothAlgebraicForms.lean/02-SmoothForm.md#frag-4d0a7a2e) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`deltaFun`](12-deltaFun.md#frag-69161a6b)
 - [`mem_smoothFunctions_of_eigen`](07-mem_smoothFunctions_of_eigen.md#frag-b493a6a8)
+- [`HasFiniteType`](../../Hecke/ClassSums.lean/05-HasFiniteType.md#frag-33e1af72) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`rightRegular_deltaFun`](14-rightRegular_deltaFun.md#frag-1ea8e744)
 - [`deltaFun_map_mul`](15-deltaFun_map_mul.md#frag-63e52397)
 
@@ -82,7 +83,7 @@ noncomputable def deltaForm (x : G) : W →ₗ[ℂ] levelSpace (smoothFormRep e 
         deltaFun_map_mul e ρ χ x v⟩)
     fun v k ↦ Subtype.ext (rightRegular_deltaFun e ρ χ x v k)
 ```
-<sub>`frag:8319cd9d` · L219–230 · uses [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`smoothFormRep`](../SmoothAlgebraicForms.lean/03-smoothFormRep.md#frag-15e06883), [`SmoothForm`](../SmoothAlgebraicForms.lean/02-SmoothForm.md#frag-4d0a7a2e), [`deltaFun`](12-deltaFun.md#frag-69161a6b), [`mem_smoothFunctions_of_eigen`](07-mem_smoothFunctions_of_eigen.md#frag-b493a6a8), [`rightRegular_deltaFun`](14-rightRegular_deltaFun.md#frag-1ea8e744), [`deltaFun_map_mul`](15-deltaFun_map_mul.md#frag-63e52397)</sub>
+<sub>`frag:8319cd9d` · L219–230 · uses [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`smoothFormRep`](../SmoothAlgebraicForms.lean/03-smoothFormRep.md#frag-15e06883), [`SmoothForm`](../SmoothAlgebraicForms.lean/02-SmoothForm.md#frag-4d0a7a2e), [`deltaFun`](12-deltaFun.md#frag-69161a6b), [`mem_smoothFunctions_of_eigen`](07-mem_smoothFunctions_of_eigen.md#frag-b493a6a8), [`HasFiniteType`](../../Hecke/ClassSums.lean/05-HasFiniteType.md#frag-33e1af72), [`rightRegular_deltaFun`](14-rightRegular_deltaFun.md#frag-1ea8e744), [`deltaFun_map_mul`](15-deltaFun_map_mul.md#frag-63e52397)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

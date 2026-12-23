@@ -41,7 +41,8 @@ content_hash: 99bfc8548668
 - [`IsKernelExtension`](../SiegelLemma.lean/04-IsKernelExtension.md#frag-aa6b5f3c) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 - [`card_eq_finrank_colSpan`](../BorderedDeterminant.lean/16-card_eq_finrank_colSpan-and-2-more.md#frag-0b0509a0) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`nonempty_linkSplitting`](17-nonempty_linkSplitting.md#frag-ee14c3e6)
 <!-- /frag:links -->
 
 <a id="frag-66c5f9ad"></a>

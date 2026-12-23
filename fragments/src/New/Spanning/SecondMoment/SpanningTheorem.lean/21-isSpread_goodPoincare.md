@@ -38,6 +38,8 @@ content_hash: 3d65d42a5bfa
 **Depends on:**
 - [`IsSpread`, `hilbertSchmidtNorm`](../FewTranslates.lean/02-IsSpread-and-2-more.md#frag-689cd273) · `src/New/Spanning/SecondMoment/FewTranslates.lean`
 - [`goodPoincare`](05-goodPoincare-and-1-more.md#frag-e2ddc9f9)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`chosenGL`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`principalForms`, `principalRep`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a) · `src/New/UpperBound/Objects/Rows.lean`
@@ -78,7 +80,7 @@ dimension of the target, the preimage of `F` under one of them has dimension at 
 `D.bPlaces`, and `D_X` is the dimension of `D.SourceForm`. -/
 theorem isSpread_goodPoincare : IsSpread D.goodPoincare (3 / 2 * (8 * D.b ^ 2)⁻¹) := by
 ```
-<sub>`frag:14a2cbaa` · L364–371 · uses [`IsSpread`](../FewTranslates.lean/02-IsSpread-and-2-more.md#frag-689cd273), [`goodPoincare`](05-goodPoincare-and-1-more.md#frag-e2ddc9f9), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049)</sub>
+<sub>`frag:14a2cbaa` · L364–371 · uses [`IsSpread`](../FewTranslates.lean/02-IsSpread-and-2-more.md#frag-689cd273), [`goodPoincare`](05-goodPoincare-and-1-more.md#frag-e2ddc9f9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +129,7 @@ end Spreading
 
 end New.Data
 ```
-<sub>`frag:3408dff8` · L373–401 · uses [`chosenGL`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`principalRep`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-3aa06e3c), [`inner_formRep`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/23-inner_formRep-and-1-more.md#frag-51b81b11), [`e₀`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/25-e0.md#frag-41323edd), [`isCentralProj_e₀`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/26-isCentralProj_e0.md#frag-d335cf28), [`IsNearIsometry`](../FewTranslates.lean/10-IsNearIsometry.md#frag-e8266ab2) +11 more</sub>
+<sub>`frag:3408dff8` · L373–401 · uses [`chosenGL`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`principalRep`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-3aa06e3c), [`inner_formRep`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/23-inner_formRep-and-1-more.md#frag-51b81b11), [`e₀`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/25-e0.md#frag-41323edd) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: "149974359262"
 **Depends on:**
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`tensorDualExcept`](07-tensorDualExcept.md#frag-e1e27e95)
 - [`substitutionOperator`](../FrobeniusFactors.lean/02-frobGenericMatrix-and-9-more.md#frag-5371a428) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
 - [`conjFrobGenericMatrix`](../FrobeniusFactors.lean/20-conjFrobGenericMatrix.md#frag-64db96b0) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
@@ -75,7 +76,7 @@ def contractOtherCopies (r ℓ : ℕ) (l : ZMod N → Dual O (MvPolynomial (Fin 
   ∑ γ : Exponents N k n, (T.letterRep n g *ᵥ h) γ •
     tensorDualExcept l j (T.substitutionOperator r ℓ n (T.conjFrobGenericMatrix g) β γ)
 ```
-<sub>`frag:bd7b5fa9` · L301–312 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`tensorDualExcept`](07-tensorDualExcept.md#frag-e1e27e95), [`substitutionOperator`](../FrobeniusFactors.lean/02-frobGenericMatrix-and-9-more.md#frag-5371a428), [`conjFrobGenericMatrix`](../FrobeniusFactors.lean/20-conjFrobGenericMatrix.md#frag-64db96b0)</sub>
+<sub>`frag:bd7b5fa9` · L301–312 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`tensorDualExcept`](07-tensorDualExcept.md#frag-e1e27e95), [`substitutionOperator`](../FrobeniusFactors.lean/02-frobGenericMatrix-and-9-more.md#frag-5371a428), [`conjFrobGenericMatrix`](../FrobeniusFactors.lean/20-conjFrobGenericMatrix.md#frag-64db96b0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

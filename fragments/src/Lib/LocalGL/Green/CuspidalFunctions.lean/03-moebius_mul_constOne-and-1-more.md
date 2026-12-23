@@ -40,7 +40,7 @@ content_hash: ed2c64495547
 - [`moebius`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-132a8c8b) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`Hall.constOne`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-50f2590b) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`Hall.isUnit_constOne`](../HallAlgebra.lean/24-Hall.isUnit_constOne.md#frag-426737b2) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
-- [`StableSubspace`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-3000f6fc) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
+- [`StableSubspace`, `StableSubspace.endOnSub`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-3000f6fc) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`Hall.mul_simClassOf`](../HallAlgebra.lean/18-Hall.mul_simClassOf.md#frag-3cbbfef6) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 
 **Used by:**
@@ -99,7 +99,7 @@ lemma sum_moebius_simClassOf_endOnSub :
   rw [← moebius_mul_constOne]
   simp [mul_simClassOf, finsum_eq_sum_of_fintype]
 ```
-<sub>`frag:39d51037` · L105–110 · uses [`StableSubspace`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-3000f6fc), [`moebius`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-132a8c8b), [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc), [`Hall`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`moebius_mul_constOne`](#frag-82e4a114), [`Hall.mul_simClassOf`](../HallAlgebra.lean/18-Hall.mul_simClassOf.md#frag-3cbbfef6)</sub>
+<sub>`frag:39d51037` · L105–110 · uses [`StableSubspace`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-3000f6fc), [`moebius`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-132a8c8b), [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc), [`StableSubspace.endOnSub`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-f362731e), [`Hall`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`moebius_mul_constOne`](#frag-82e4a114), [`Hall.mul_simClassOf`](../HallAlgebra.lean/18-Hall.mul_simClassOf.md#frag-3cbbfef6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

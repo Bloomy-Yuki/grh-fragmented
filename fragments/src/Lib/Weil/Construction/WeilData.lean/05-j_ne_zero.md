@@ -55,6 +55,7 @@ content_hash: 747bf2709044
 - [`tsum_constTerm_agreesWithStringMap`](../../Periods/ConstantTerm.lean/27-tsum_constTerm_agreesWithStringMap.md#frag-ade08f18) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`centreCoeff_integral_eq_tsum`](../../Periods/DescentVanishing.lean/15-centreCoeff_integral_eq_tsum.md#frag-a88a7a68) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 - [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/19-New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched.md#frag-dc068af8) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`exists_poincareAt_eq_poincareMap_comp`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/28-exists_poincareAt_eq_poincareMap_comp.md#frag-312c1f4c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`gradingY`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 <!-- /frag:links -->
 

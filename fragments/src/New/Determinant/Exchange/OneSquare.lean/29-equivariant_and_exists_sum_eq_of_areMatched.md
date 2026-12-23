@@ -54,6 +54,7 @@ content_hash: cdb7dfefaf1b
 - [`pairTransposedLift_comp_pairLift_mul`](22-pairTransposedLift_comp_pairLift_mul.md#frag-2eaaafab)
 - [`pairLift_comp_pairTransposedLift_mul`](23-pairLift_comp_pairTransposedLift_mul.md#frag-3d6bb6c7)
 - [`exists_sum_pairLift_comp_pairTransposedLift_eq_smul`](28-exists_sum_pairLift_comp_pairTransposedLift_eq_smul.md#frag-9f83da65)
+- [`IsTameFor.exists_inv_rankTwist_inv`](06-IsTameFor.exists_inv_rankTwist_inv.md#frag-7335a3f5)
 
 **Used by:**
 - [`one_square_identity_of_isEdgeFamily`](30-one_square_identity_of_isEdgeFamily.md#frag-01bdf0c0)
@@ -184,7 +185,7 @@ TODO(agent): one line saying what this block is.
     exact pairLift_comp_pairTransposedLift_mul A' U₁ U₂ h_square.edge₁' h_square.edge₂' i h_tame'
   · exact exists_sum_pairLift_comp_pairTransposedLift_eq_smul A' A U₁ U₂ σ h_square
 ```
-<sub>`frag:dfbc7979` · L970–988 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`AutChar.spaceChar`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9), [`Exchange.IsTameFor`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/19-Exchange.IsTameFor.md#frag-30469a25), [`spaceChar_mul_spaceChar_eq_iff`](../TheoremForPartners.lean/25-spaceChar_mul_spaceChar_eq_iff.md#frag-c31c3580), [`pairTransposedLift_comp_pairLift_mul`](22-pairTransposedLift_comp_pairLift_mul.md#frag-2eaaafab), [`pairLift_comp_pairTransposedLift_mul`](23-pairLift_comp_pairTransposedLift_mul.md#frag-3d6bb6c7), [`exists_sum_pairLift_comp_pairTransposedLift_eq_smul`](28-exists_sum_pairLift_comp_pairTransposedLift_eq_smul.md#frag-9f83da65)</sub>
+<sub>`frag:dfbc7979` · L970–988 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`AutChar.spaceChar`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9), [`Exchange.IsTameFor`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/19-Exchange.IsTameFor.md#frag-30469a25), [`spaceChar_mul_spaceChar_eq_iff`](../TheoremForPartners.lean/25-spaceChar_mul_spaceChar_eq_iff.md#frag-c31c3580), [`pairTransposedLift_comp_pairLift_mul`](22-pairTransposedLift_comp_pairLift_mul.md#frag-2eaaafab), [`pairLift_comp_pairTransposedLift_mul`](23-pairLift_comp_pairTransposedLift_mul.md#frag-3d6bb6c7), [`exists_sum_pairLift_comp_pairTransposedLift_eq_smul`](28-exists_sum_pairLift_comp_pairTransposedLift_eq_smul.md#frag-9f83da65), [`IsTameFor.exists_inv_rankTwist_inv`](06-IsTameFor.exists_inv_rankTwist_inv.md#frag-7335a3f5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

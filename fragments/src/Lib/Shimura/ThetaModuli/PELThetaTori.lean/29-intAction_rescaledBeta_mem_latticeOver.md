@@ -37,7 +37,12 @@ content_hash: 299c52e508e4
 **Source:** [`src/Lib/Shimura/ThetaModuli/PELThetaTori.lean` L608–621](../../../../../../src/Lib/Shimura/ThetaModuli/PELThetaTori.lean#L608-L621) · **File overview:** [PELThetaTori.lean](README.md)
 
 **Depends on:**
+- [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
 - [`latticeOver`, `periodLattice`](23-latticeOver-and-4-more.md#frag-e472a704)
+- [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba)
 - [`PEL.rescaledBeta`](17-PEL.rescaledBeta.md#frag-b2663af6)
 - [`intAction_mem_periodLattice`](26-intAction_mem_periodLattice.md#frag-c7352581)
@@ -64,7 +69,7 @@ the lattice over `S` into itself. -/
 lemma intAction_rescaledBeta_mem_latticeOver (h_le : S ≤ D.dualTorsion) (hu : u ∈ x.latticeOver S) :
     x.intAction D.rescaledBeta u ∈ x.latticeOver S := by
 ```
-<sub>`frag:2a834d75` · L608–611 · uses [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba), [`PEL.rescaledBeta`](17-PEL.rescaledBeta.md#frag-b2663af6)</sub>
+<sub>`frag:2a834d75` · L608–611 · uses [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](03-PEL.md#frag-2cefcf8f), [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba), [`PEL.rescaledBeta`](17-PEL.rescaledBeta.md#frag-b2663af6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +98,7 @@ TODO(agent): one line saying what this block is.
   rw [h_eq]
   exact _root_.sub_mem (x.latticeOver_mono bot_le h_β) (nsmul_mem hu _)
 ```
-<sub>`frag:819aac04` · L613–621 · uses [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba), [`periodLattice`](23-latticeOver-and-4-more.md#frag-7ad7feb2), [`intAction_mem_periodLattice`](26-intAction_mem_periodLattice.md#frag-c7352581), [`card_nsmul_mem_periodLattice`](28-toAddSubgroup_latticeOver-and-2-more.md#frag-47f05265), [`latticeOver_mono`](24-torsionLift_zero-and-2-more.md#frag-5a956c3e), [`PEL.rescaledBeta`](17-PEL.rescaledBeta.md#frag-b2663af6)</sub>
+<sub>`frag:819aac04` · L613–621 · uses [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`periodLattice`](23-latticeOver-and-4-more.md#frag-7ad7feb2), [`intAction_mem_periodLattice`](26-intAction_mem_periodLattice.md#frag-c7352581), [`card_nsmul_mem_periodLattice`](28-toAddSubgroup_latticeOver-and-2-more.md#frag-47f05265) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

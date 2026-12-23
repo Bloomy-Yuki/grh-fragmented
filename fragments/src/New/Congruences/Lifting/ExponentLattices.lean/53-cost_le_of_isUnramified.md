@@ -38,6 +38,8 @@ content_hash: e807bb17cfa6
 
 **Depends on:**
 - [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`cost`](02-cost.md#frag-8bbcb41f)
 
 **Used by:**
@@ -64,7 +66,7 @@ lemma cost_le_of_isUnramified (hk : k.IsUnramified) (hn : (p : ℤ) ∣ n → n 
   have h_val : padicValInt p n = 0 := by grind [padicValInt.eq_zero_iff]
   simp [cost, h_val, h_different]
 ```
-<sub>`frag:8e3ababe` · L1021–1028 · uses [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895), [`cost`](02-cost.md#frag-8bbcb41f)</sub>
+<sub>`frag:8e3ababe` · L1021–1028 · uses [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`cost`](02-cost.md#frag-8bbcb41f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

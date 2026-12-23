@@ -40,6 +40,7 @@ content_hash: 85964dc11a9f
 - [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HodgeTest.sqZeroExt`](10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f)
 - [`hodgeCoeff`](12-hodgeCoeff-and-2-more.md#frag-defba2f4)
+- [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`mapₗ`](../../Etale/Basic.lean/36-mapl.md#frag-f1a4bac8) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
@@ -59,11 +60,12 @@ content_hash: 85964dc11a9f
 - [commands](../GrothendieckSymbol.lean/37-EtaleChart.exists_section_isCohomEquiv.md#frag-a88738eb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`HodgeH.map_comp`, `HodgeH.map_zero`](../GrothendieckSymbol.lean/40-HodgeH.map_comp-and-1-more.md#frag-3983a937) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`IsLocalSymbol`](../GrothendieckSymbol.lean/41-IsLocalSymbol.md#frag-69558345) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`IsLocalSymbol.map`](../GrothendieckSymbol.lean/42-IsLocalSymbol.map.md#frag-842140e5) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`IsPointSum`, `pointClass`](../GrothendieckSymbol.lean/43-IsPointSum-and-1-more.md#frag-433e076d) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`EtaleChart.exists_isLocalSymbol`](../GrothendieckSymbol.lean/45-EtaleChart.exists_isLocalSymbol.md#frag-85a97e4a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`IsPointSum.map_eq_smul_pointClass`](../GrothendieckSymbol.lean/46-IsPointSum.map_eq_smul_pointClass.md#frag-b5069bb5) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`IsPointSum.map_eq_pointClass`](../GrothendieckSymbol.lean/47-IsPointSum.map_eq_pointClass.md#frag-649b1203) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`IsPointSum.map_eq_sum_pointClass`](../GrothendieckSymbol.lean/48-IsPointSum.map_eq_sum_pointClass.md#frag-c829e8c8) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`IsPointSum.map_eq_sum_pointClass`](../GrothendieckSymbol.lean/48-IsPointSum.map_eq_sum_pointClass.md#frag-2954ed13) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`kunneth`](../Kunneth.lean/07-kunneth.md#frag-d65806ed) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
 - [`HodgeH.scale`](21-HodgeH.scale.md#frag-196d5ade)
 - [`HodgeH.baseChange`](23-HodgeTest.baseComparison-and-1-more.md#frag-7cd056bd)
@@ -132,7 +134,7 @@ TODO(agent): one line saying what this block is.
 abbrev HodgeH.map (α : N' ⟶ N) : HodgeH N q →ₗ[k] HodgeH N' q :=
   mapₗ k hodgeCoeff (whiskerLeft HodgeTest.sqZeroExt α) q
 ```
-<sub>`frag:38512370` · L275–277 · uses [`HodgeH`](#frag-666c807b), [`mapₗ`](../../Etale/Basic.lean/36-mapl.md#frag-f1a4bac8), [`hodgeCoeff`](12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`HodgeTest.sqZeroExt`](10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f)</sub>
+<sub>`frag:38512370` · L275–277 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HodgeH`](#frag-666c807b), [`mapₗ`](../../Etale/Basic.lean/36-mapl.md#frag-f1a4bac8), [`hodgeCoeff`](12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`HodgeTest.sqZeroExt`](10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 2a96a1ec3a0e
 
 **Depends on:**
 - [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`dualCols`, `UnipotentParams`, `isotropicCols`, `definiteCols`](../Basic.lean/08-G1-and-9-more.md#frag-ada6e5f7) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`_root_.New.Shape.freeCols`](05-_root_.New.Shape.freeCols.md#frag-7beb4927)
 - [`unipotentOf`](../Basic.lean/17-unipotentOf.md#frag-43e8e383) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -75,7 +76,7 @@ theorem lintegral_eq_unipotent_coords {K : Matrix 𝔰.BesselIndex (Fin 𝔰.ϱ)
         K ((unipotentOf q).val.val *
           (𝔰.dualCols + 𝔰.isotropicCols * ((2⁻¹ : ℂ) • hermOfReal t))) := by
 ```
-<sub>`frag:d97caa2a` · L210–221 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`dualCols`](../Basic.lean/08-G1-and-9-more.md#frag-ada6e5f7), [`_root_.New.Shape.freeCols`](05-_root_.New.Shape.freeCols.md#frag-7beb4927), [`UnipotentParams`](../Basic.lean/08-G1-and-9-more.md#frag-7af6305b), [`unipotentOf`](../Basic.lean/17-unipotentOf.md#frag-43e8e383), [`isotropicCols`](../Basic.lean/08-G1-and-9-more.md#frag-7bb435d4), [`hermOfReal`](../../Haar/GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-f25100c7)</sub>
+<sub>`frag:d97caa2a` · L210–221 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`dualCols`](../Basic.lean/08-G1-and-9-more.md#frag-ada6e5f7), [`_root_.New.Shape.freeCols`](05-_root_.New.Shape.freeCols.md#frag-7beb4927), [`UnipotentParams`](../Basic.lean/08-G1-and-9-more.md#frag-7af6305b), [`unipotentOf`](../Basic.lean/17-unipotentOf.md#frag-43e8e383), [`isotropicCols`](../Basic.lean/08-G1-and-9-more.md#frag-7bb435d4), [`hermOfReal`](../../Haar/GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-f25100c7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +120,7 @@ TODO(agent): one line saying what this block is.
         lintegral_prod, F, add_assoc, lintegral_const_mul']
       rw [lintegral_lintegral_swap (by fun_prop)]
 ```
-<sub>`frag:1d1e5c64` · L223–246 · uses [`dualCols`](../Basic.lean/08-G1-and-9-more.md#frag-ada6e5f7), [`isotropicCols`](../Basic.lean/08-G1-and-9-more.md#frag-7bb435d4), [`definiteCols`](../Basic.lean/08-G1-and-9-more.md#frag-0816a14b), [`measurePreserving_fromRows`](../../Haar/GramCoordinates.lean/05-measurePreserving_fromRows-and-1-more.md#frag-1a5587d9), [`measurePreserving_conjTranspose`](../../Haar/GramCoordinates.lean/12-measurePreserving_conjTranspose.md#frag-020e6791), [`skewOfReal`](../../../General/LinearAlgebra/HermitianMatrices.lean/16-skewOfReal.md#frag-01255770), [`hermOfReal`](../../Haar/GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-f25100c7), [`lintegral_eq_skewOfReal_add_hermOfReal`](../../Haar/GramCoordinates.lean/26-lintegral_eq_skewOfReal_add_hermOfReal.md#frag-9f94fcb9) +1 more</sub>
+<sub>`frag:1d1e5c64` · L223–246 · uses [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`dualCols`](../Basic.lean/08-G1-and-9-more.md#frag-ada6e5f7), [`isotropicCols`](../Basic.lean/08-G1-and-9-more.md#frag-7bb435d4), [`definiteCols`](../Basic.lean/08-G1-and-9-more.md#frag-0816a14b), [`measurePreserving_fromRows`](../../Haar/GramCoordinates.lean/05-measurePreserving_fromRows-and-1-more.md#frag-1a5587d9), [`measurePreserving_conjTranspose`](../../Haar/GramCoordinates.lean/12-measurePreserving_conjTranspose.md#frag-020e6791), [`skewOfReal`](../../../General/LinearAlgebra/HermitianMatrices.lean/16-skewOfReal.md#frag-01255770), [`hermOfReal`](../../Haar/GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-f25100c7) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

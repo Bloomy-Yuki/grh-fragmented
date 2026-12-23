@@ -40,6 +40,8 @@ content_hash: 08cfef78d233
 - [`AlgForm`, `Space.weightRep`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`classIntegral`](../../../Adelic/Hecke/ClassSums.lean/04-classIntegral.md#frag-5ea8fbba) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`stdRatPoints`](../../../Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Kernel`](07-Kernel.md#frag-62f79daf)
 - [`rightStabilizer`](../../../Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`classIntegral_map_mul_right`, `classIntegral_add`](../../../Adelic/Hecke/ClassSums.lean/23-classIntegral_add-and-1-more.md#frag-64a4f1bc) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`Kernel.integrand_mem_smoothInvariants`](09-Kernel.integrand_mem_smoothInvariants.md#frag-c085e44f)
@@ -48,6 +50,7 @@ content_hash: 08cfef78d233
 **Used by:**
 - [`New.exists_lift_ofAlgForm_eq_smul`](../DefiniteThetaLift.lean/05-New.exists_lift_ofAlgForm_eq_smul.md#frag-96d89f4a) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
 - [`Kernel.lift_equivariant`](11-Kernel.lift_equivariant.md#frag-3ed42dfd)
+- [`IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/33-IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator.md#frag-e8b8a702) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-7bcf3007"></a>
@@ -90,7 +93,7 @@ def Kernel.lift : S →ₗ[ℂ] AlgForm n κ e →ₗ[ℂ] AlgForm n' κ ea := b
     exact classIntegral_map_mul_right (DistribSMul.toAddMonoidHom _ c) 1
       (k.integrand_mem_smoothInvariants Φ φ h) (by simp)
 ```
-<sub>`frag:7bcf3007` · L199–228 · uses [`IsLevel`](../../../Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`AlgForm`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`classIntegral`](../../../Adelic/Hecke/ClassSums.lean/04-classIntegral.md#frag-5ea8fbba), [`stdRatPoints`](../../../Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`rightStabilizer`](../../../Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51), [`classIntegral_map_mul_right`](../../../Adelic/Hecke/ClassSums.lean/23-classIntegral_add-and-1-more.md#frag-64a4f1bc), [`Space.weightRep`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca), [`Kernel.integrand_mem_smoothInvariants`](09-Kernel.integrand_mem_smoothInvariants.md#frag-c085e44f) +2 more</sub>
+<sub>`frag:7bcf3007` · L199–228 · uses [`IsLevel`](../../../Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`AlgForm`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`classIntegral`](../../../Adelic/Hecke/ClassSums.lean/04-classIntegral.md#frag-5ea8fbba), [`stdRatPoints`](../../../Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Kernel`](07-Kernel.md#frag-62f79daf), [`rightStabilizer`](../../../Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51), [`classIntegral_map_mul_right`](../../../Adelic/Hecke/ClassSums.lean/23-classIntegral_add-and-1-more.md#frag-64a4f1bc) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

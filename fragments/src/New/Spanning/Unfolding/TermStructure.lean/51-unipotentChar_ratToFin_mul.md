@@ -37,6 +37,8 @@ content_hash: 5b2c1f51c57b
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`unipotentChar`](../Setup.lean/33-ideleM-and-4-more.md#frag-7a11114f) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`ratToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -69,7 +71,7 @@ lemma unipotentChar_ratToFin_mul {u u' : S.G E} (hu : u ∈ besselU) (hu' : u' �
   rw [map_mul, unipotentChar, h_sum, mul_add, AddChar.map_add_eq_mul, unipotentChar,
     unipotentChar]
 ```
-<sub>`frag:27316967` · L865–875 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`unipotentChar`](../Setup.lean/33-ideleM-and-4-more.md#frag-7a11114f), [`ratToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732), [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02), [`simpleRootSum_mul`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/50-simpleRootSum_mul.md#frag-717a8885), [`_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-6b2d27f5), [`ratToFin_mem_besselU_iff`](../BesselLevelStructure.lean/05-ratToFin_mem_besselU_iff.md#frag-b8d9b9d0)</sub>
+<sub>`frag:27316967` · L865–875 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`unipotentChar`](../Setup.lean/33-ideleM-and-4-more.md#frag-7a11114f), [`ratToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732), [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02), [`simpleRootSum_mul`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/50-simpleRootSum_mul.md#frag-717a8885), [`_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-6b2d27f5) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

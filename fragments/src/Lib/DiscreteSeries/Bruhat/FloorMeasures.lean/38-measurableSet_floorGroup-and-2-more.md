@@ -45,8 +45,9 @@ content_hash: 2782352878a8
 - [`mem_floorGroup`](../FloorGroups.lean/13-mem_floorGroup.md#frag-065e3ac3) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Place.heisenbergMeasure`](37-Place.heisenbergMeasure.md#frag-20d476f0)
-- [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`ae_mem_floorUnipotent`](45-ae_mem_floorUnipotent.md#frag-a04fbe5b)
@@ -99,7 +100,7 @@ lemma heisenbergMeasure_eq_dirac_one [H : IsHermitianUnit T.splitGram]
     (h : 𝔰.ϱ ≤ l) : heisenbergMeasure l = dirac (1 : T.G) :=
   dite_eq_right h.not_gt
 ```
-<sub>`frag:865ed001` · L757–760 · uses [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Place.heisenbergMeasure`](37-Place.heisenbergMeasure.md#frag-20d476f0), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4)</sub>
+<sub>`frag:865ed001` · L757–760 · uses [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Place.heisenbergMeasure`](37-Place.heisenbergMeasure.md#frag-20d476f0), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +123,7 @@ TODO(agent): one line saying what this block is.
 lemma continuous_orbitPoint : Continuous (orbitPoint b : T.G → 𝔰.BesselIndex → A) := by
   fun_prop [orbitPoint]
 ```
-<sub>`frag:65041bf4` · L763–765 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
+<sub>`frag:65041bf4` · L763–765 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

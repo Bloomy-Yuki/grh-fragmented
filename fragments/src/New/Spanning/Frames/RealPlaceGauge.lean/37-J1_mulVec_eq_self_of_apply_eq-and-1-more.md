@@ -39,6 +39,7 @@ content_hash: 1923b5e9cb49
 
 **Depends on:**
 - [`Shape.BesselIndex`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`eStar`, `Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b)
@@ -68,7 +69,7 @@ lemma J₁_mulVec_eq_self_of_apply_eq {w : 𝔰.BesselIndex → ℂ}
   obtain a | (i | ⟨⟩) | a := k <;>
     simp [mulVec_eq_sum, splitGram, middleGram, Matrix.one_apply, h_pair, h_z]
 ```
-<sub>`frag:81329b39` · L942–949 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e)</sub>
+<sub>`frag:81329b39` · L942–949 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ lemma RealPlaceSizes.card_freeIndex_complexData (hF : RealPlaceSizes 𝔰 ρ s b
   rw [card_fin, h_block, h_index]
   lia
 ```
-<sub>`frag:503e90fb` · L952–958 · uses [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b), [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
+<sub>`frag:503e90fb` · L952–958 · uses [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

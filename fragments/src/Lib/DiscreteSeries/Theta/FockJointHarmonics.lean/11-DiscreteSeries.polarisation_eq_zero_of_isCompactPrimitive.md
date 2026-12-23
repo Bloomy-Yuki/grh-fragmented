@@ -37,7 +37,9 @@ content_hash: 9de44705622e
 **Source:** [`src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean` L320–336](../../../../../../src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean#L320-L336) · **File overview:** [FockJointHarmonics.lean](README.md)
 
 **Depends on:**
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`polarisation`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-e1574b4f) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`DiscreteSeries.polarisation_one_eq_of_lt`](09-DiscreteSeries.polarisation_one_eq_of_lt.md#frag-9029e81c)
@@ -67,7 +69,7 @@ theorem DiscreteSeries.polarisation_eq_zero_of_isCompactPrimitive [DecidableEq R
     (h_lt : s * l b < s * l a) :
     T.polarisation P a b s = 0 := by
 ```
-<sub>`frag:14fa5ac5` · L320–328 · uses [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438), [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`polarisation`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-e1574b4f)</sub>
+<sub>`frag:14fa5ac5` · L320–328 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`polarisation`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-e1574b4f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ TODO(agent): one line saying what this block is.
   rw [← inner_self_eq_zero (𝕜 := ℂ)]
   simpa only [pol_eq] using inner_polarisation_eq_zero hl h_prim h_harm s hab
 ```
-<sub>`frag:c7cdc34a` · L330–336 · uses [`polarisation`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-e1574b4f), [`DiscreteSeries.polarisation_one_eq_of_lt`](09-DiscreteSeries.polarisation_one_eq_of_lt.md#frag-9029e81c), [`DiscreteSeries.inner_polarisation_eq_zero`](10-DiscreteSeries.inner_polarisation_eq_zero.md#frag-f094a6a2)</sub>
+<sub>`frag:c7cdc34a` · L330–336 · uses [`polarisation`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-e1574b4f), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`DiscreteSeries.polarisation_one_eq_of_lt`](09-DiscreteSeries.polarisation_one_eq_of_lt.md#frag-9029e81c), [`DiscreteSeries.inner_polarisation_eq_zero`](10-DiscreteSeries.inner_polarisation_eq_zero.md#frag-f094a6a2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

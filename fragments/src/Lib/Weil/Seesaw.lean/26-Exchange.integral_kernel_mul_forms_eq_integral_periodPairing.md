@@ -38,12 +38,13 @@ content_hash: f8e7c272af1d
 
 **Depends on:**
 - [`IsConjKernelPair`](04-IsConjKernelPair-and-1-more.md#frag-2fb1d4bc)
+- [`GInf`, `G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`Modulus`](../DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`ResidueRing`](../DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Space.ModerateWeight`](../DualPair/ThetaLiftConvergence.lean/09-Space.ModerateWeight.md#frag-6ee2a14c) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
-- [`GInf`, `G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.lift`](../DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`pairThetaKer`](../DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`modDatum`, `modKernel`](../DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-431e8323) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -93,7 +94,7 @@ lemma Exchange.integral_kernel_mul_forms_eq_integral_periodPairing
           ∂S'.quotMeasure ∂S.quotMeasure =
       ∫ r : GInf E t, α r * periodPairing hk' M r f U := by
 ```
-<sub>`frag:d6078891` · L622–643 · uses [`IsConjKernelPair`](04-IsConjKernelPair-and-1-more.md#frag-2fb1d4bc), [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`Modulus`](../DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](../DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Space.ModerateWeight`](../DualPair/ThetaLiftConvergence.lean/09-Space.ModerateWeight.md#frag-6ee2a14c), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Space.lift`](../DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b) +10 more</sub>
+<sub>`frag:d6078891` · L622–643 · uses [`IsConjKernelPair`](04-IsConjKernelPair-and-1-more.md#frag-2fb1d4bc), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`Modulus`](../DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](../DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Space.ModerateWeight`](../DualPair/ThetaLiftConvergence.lean/09-Space.ModerateWeight.md#frag-6ee2a14c), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

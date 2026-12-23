@@ -37,9 +37,11 @@ content_hash: f05c660e8672
 **Source:** [`src/Lib/Weil/DualPair/ThetaLiftConvergence.lean` L562–579](../../../../../../src/Lib/Weil/DualPair/ThetaLiftConvergence.lean#L562-L579) · **File overview:** [ThetaLiftConvergence.lean](README.md)
 
 **Depends on:**
-- [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.lift`](08-Space.lift.md#frag-2088a68b)
+- [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`swap`](11-swap.md#frag-88fc0532)
 - [`Space.ModerateWeight`](09-Space.ModerateWeight.md#frag-6ee2a14c)
@@ -49,6 +51,7 @@ content_hash: f05c660e8672
 - [`petersson_lift_eq_petersson_descent`](27-petersson_lift_eq_petersson_descent.md#frag-20f0eb72)
 - [`IsEdge.exists_petersson_lift_eq_mul`](../../Lift.lean/30-IsEdge.exists_petersson_lift_eq_mul.md#frag-db19c7cd) · `src/Lib/Weil/Lift.lean`
 - [`integral_mul_formLift_swap`](../../Lift.lean/32-coe_formLift-and-3-more.md#frag-ff1fccca) · `src/Lib/Weil/Lift.lean`
+- [`eq_mul_of_integral_pairTheta`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/17-eq_mul_of_integral_pairTheta.md#frag-d73ddc51) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-61ca5ca9"></a>
@@ -67,7 +70,7 @@ lemma integral_mul_lift_eq_integral_mul_lift_swap (hy : y ∈ S.rapidFunctions)
     ∫ h : G E t, y' h * lift K φ y h ∂T.quotMeasure =
       ∫ g : G E s, y g * lift K.swap φ y' g ∂S.quotMeasure := by
 ```
-<sub>`frag:61ca5ca9` · L562–567 · uses [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.lift`](08-Space.lift.md#frag-2088a68b), [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`swap`](11-swap.md#frag-88fc0532)</sub>
+<sub>`frag:61ca5ca9` · L562–567 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.lift`](08-Space.lift.md#frag-2088a68b), [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`swap`](11-swap.md#frag-88fc0532)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +101,7 @@ TODO(agent): one line saying what this block is.
         integral_integral_swap h_int
     _ = _ := by simp [mul_comm, mul_left_comm, lift, ← integral_const_mul]
 ```
-<sub>`frag:1eb29e4e` · L569–579 · uses [`Space.ModerateWeight`](09-Space.ModerateWeight.md#frag-6ee2a14c), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`integrable_prod_weightFn`](25-integrable_prod_weightFn.md#frag-b91f7369), [`Space.lift`](08-Space.lift.md#frag-2088a68b)</sub>
+<sub>`frag:1eb29e4e` · L569–579 · uses [`Space.ModerateWeight`](09-Space.ModerateWeight.md#frag-6ee2a14c), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`integrable_prod_weightFn`](25-integrable_prod_weightFn.md#frag-b91f7369), [`Space.lift`](08-Space.lift.md#frag-2088a68b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

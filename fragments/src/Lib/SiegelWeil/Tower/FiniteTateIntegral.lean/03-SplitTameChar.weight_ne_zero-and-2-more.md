@@ -88,7 +88,7 @@ of the character is not zero. -/
 theorem SplitTameChar.L_ne_zero {z : ℝ} (hz : 1 ≤ z) : 𝔠.character.L 𝔠.ramifiedPlaces z ≠ 0 :=
   𝔠.hasWeight.L_ne_zero 𝔠.ramifiedPlaces.finite_toSet 𝔠.weight_ne_zero hz
 ```
-<sub>`frag:282f86e5` · L76–79 · uses [`SplitTameChar.weight_ne_zero`](#frag-d30e94c4)</sub>
+<sub>`frag:282f86e5` · L76–79 · uses [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`SplitTameChar.weight_ne_zero`](#frag-d30e94c4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +111,7 @@ theorem lSharp_pos {z : ℝ} (hz : 1 ≤ z) : 0 < lSharp 𝔠 z :=
   mul_pos (norm_pos_iff.2 (𝔠.L_ne_zero hz))
     (Finset.prod_pos fun w _ ↦ rpow_pos_of_pos (by simp [FinPlace.q_bounds]) _)
 ```
-<sub>`frag:b20e6f0f` · L82–84 · uses [`lSharp`](02-lValueProd-and-2-more.md#frag-8337e226), [`SplitTameChar.L_ne_zero`](#frag-282f86e5), [`FinPlace.q_bounds`](../../../Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-44827621)</sub>
+<sub>`frag:b20e6f0f` · L82–84 · uses [`lSharp`](02-lValueProd-and-2-more.md#frag-8337e226), [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`SplitTameChar.L_ne_zero`](#frag-282f86e5), [`FinPlace.q_bounds`](../../../Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-44827621)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

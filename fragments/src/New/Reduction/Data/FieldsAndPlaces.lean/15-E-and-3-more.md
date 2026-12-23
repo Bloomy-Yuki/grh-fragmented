@@ -43,6 +43,7 @@ Here $K=\mathbb Q(\sqrt{-d})$, $\chi_K$ is its quadratic character, $\gamma$ is 
 
 **Depends on:**
 - [`q₁`](07-q1.md#frag-5634b076)
+- [`New.Parameters`](02-New.Parameters.md#frag-672c2ade)
 - [`K`](13-K-and-1-more.md#frag-ae0a4037)
 - [`chowlaSelbergConst`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-6306059c) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 
@@ -60,7 +61,7 @@ Here $K=\mathbb Q(\sqrt{-d})$, $\chi_K$ is its quadratic character, $\gamma$ is 
 - [`map_differentIdeal_adjoin_eq_span`](../../../Derivatives/Field/PrimeDecomposition.lean/11-map_differentIdeal_adjoin_eq_span.md#frag-d920df2c) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`span_derivative_cyclotomic_dvd_differentIdeal`](../../../Derivatives/Field/PrimeDecomposition.lean/12-span_derivative_cyclotomic_dvd_differentIdeal.md#frag-f6a00221) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`differentIdeal_eq_span_and_adjoin_eq_top`](../../../Derivatives/Field/PrimeDecomposition.lean/13-differentIdeal_eq_span_and_adjoin_eq_top.md#frag-ccdcadc3) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
-- [`differentIdeal_eq_span_derivative_cyclotomic`](../../../Derivatives/Field/PrimeDecomposition.lean/14-differentIdeal_eq_span_derivative_cyclotomic-and-2-more.md#frag-278af56f) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
+- [`differentIdeal_eq_span_derivative_cyclotomic`, `adjoin_eq_top_of_isPrimitiveRoot`](../../../Derivatives/Field/PrimeDecomposition.lean/14-differentIdeal_eq_span_derivative_cyclotomic-and-2-more.md#frag-278af56f) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`relDifferent_spec`](../../../Derivatives/Field/PrimeDecomposition.lean/15-relDifferent_spec.md#frag-e90044ac) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`relDifferentGen`](../../../Derivatives/Field/PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`differentIdeal_eq_span_relDifferentGen`, `differentIdeal_eq_span_relDifferentGen_mul`, `conductor_mem_differentIdeal`, `relDifferentGen_eq_prod_sub`](../../../Derivatives/Field/PrimeDecomposition.lean/17-relDifferentGen_dvd_q1-and-5-more.md#frag-e7491d23) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
@@ -93,6 +94,7 @@ Here $K=\mathbb Q(\sqrt{-d})$, $\chi_K$ is its quadratic character, $\gamma$ is 
 - [`exists_smul_eq_or_star`](../../../Derivatives/Field/PrimeDecomposition.lean/46-exists_smul_eq_or_star.md#frag-a40dc1a9) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`smul_eq_self_iff_of_inert`, `smul_eq_star_iff_of_inert`](../../../Derivatives/Field/PrimeDecomposition.lean/48-smul_eq_self_iff_of_inert-and-1-more.md#frag-71ffd133) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`natCast_dvd_pow_sub_galOfPlaceInt_star`](../../../Derivatives/Field/PrimeDecomposition.lean/49-natCast_dvd_pow_sub_galOfPlaceInt_star.md#frag-d56810f5) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
+- [`betaKInE_mul_star_notMem_of_star_eq`](../../../Derivatives/Field/PrimeDecomposition.lean/50-betaKInE_mul_star_notMem_of_star_eq.md#frag-15655506) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`not_dvd_q₁_of_star_eq`](../../../Derivatives/Field/PrimeDecomposition.lean/51-not_dvd_q1_of_star_eq.md#frag-7247be9f) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`natCast_eq_neg_one_of_star_eq`](../../../Derivatives/Field/PrimeDecomposition.lean/52-natCast_eq_neg_one_of_star_eq.md#frag-5bdc940b) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`q_eq_pow_lcm_of_inert`](../../../Derivatives/Field/PrimeDecomposition.lean/53-q_eq_pow_lcm_of_inert-and-3-more.md#frag-eb3bd038) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
@@ -147,7 +149,7 @@ Here $K=\mathbb Q(\sqrt{-d})$, $\chi_K$ is its quadratic character, $\gamma$ is 
 - [`sq_q₁_pow_card_infinitePlace_le`](../../../Derivatives/Vacuum/IntegralVacuum.lean/12-sq_q1_pow_card_infinitePlace_le.md#frag-a905d6e0) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`exists_mul_vacElem_integral_bounded`](../../../Derivatives/Vacuum/IntegralVacuum.lean/13-exists_mul_vacElem_integral_bounded.md#frag-44058e46) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`IsVacuumScale`](../../../Derivatives/Vacuum/IntegralVacuum.lean/15-IsVacuumScale.md#frag-a781fb48) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
-- [`intVacuum`, `integralAfter`](../../../Derivatives/Vacuum/IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-e0079d18) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`intVacuum`, `integralAfter`, `standardData`](../../../Derivatives/Vacuum/IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-e0079d18) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`intVacuum_finVec_eq_prod`, `norm_intVacuum_le_one`, `norm_gal_intVacuum_le`](../../../Derivatives/Vacuum/IntegralVacuum.lean/19-vacuumScale_ne_zero-and-3-more.md#frag-207768f8) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`norm_ringEquiv_intVacuum_le`](../../../Derivatives/Vacuum/IntegralVacuum.lean/21-norm_ringEquiv_intVacuum_le.md#frag-4c5bf4b9) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`norm_dataInner_self_le`](../../../Derivatives/Vacuum/IntegralVacuum.lean/22-norm_dataInner_self_le.md#frag-897f76a7) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
@@ -348,7 +350,7 @@ Definition of the field $E$.
 def E : Type := CyclotomicField (P.q₁ s) P.K
   deriving Field, Algebra P.K, NumberField
 ```
-<sub>`frag:0b2fd2c5` · L217–220 · uses [`q₁`](07-q1.md#frag-5634b076), [`K`](13-K-and-1-more.md#frag-ae0a4037)</sub>
+<sub>`frag:0b2fd2c5` · L217–220 · uses [`q₁`](07-q1.md#frag-5634b076), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`K`](13-K-and-1-more.md#frag-ae0a4037)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -368,7 +370,7 @@ Definition of $\Phi$.
 Gal(E/K) (`New.Parameters.galOfPlace`). -/
 protected abbrev Φ : Type := InfinitePlace (P.E s)
 ```
-<sub>`frag:b6fd2bec` · L223–225 · uses [`E`](#frag-0b2fd2c5)</sub>
+<sub>`frag:b6fd2bec` · L223–225 · uses [`E`](#frag-0b2fd2c5), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -388,7 +390,7 @@ Definition of $\Omega$ (`bigOmega`).
 root discriminant of E. -/
 def bigOmega : ℝ := Real.exp (chowlaSelbergConst P.d) * (2 * Real.pi / rootDiscr (P.E s))
 ```
-<sub>`frag:85c1d2ed` · L228–230 · uses [`chowlaSelbergConst`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-6306059c), [`E`](#frag-0b2fd2c5)</sub>
+<sub>`frag:85c1d2ed` · L228–230 · uses [`chowlaSelbergConst`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-6306059c), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`E`](#frag-0b2fd2c5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -406,7 +408,7 @@ Instance: $E/K$ is cyclotomic of order $q_1$.
 ```lean4
 instance : IsCyclotomicExtension {P.q₁ s} P.K (P.E s) := CyclotomicField.isCyclotomicExtension ..
 ```
-<sub>`frag:a5da9a10` · L233–233 · uses [`q₁`](07-q1.md#frag-5634b076), [`K`](13-K-and-1-more.md#frag-ae0a4037), [`E`](#frag-0b2fd2c5)</sub>
+<sub>`frag:a5da9a10` · L233–233 · uses [`q₁`](07-q1.md#frag-5634b076), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`K`](13-K-and-1-more.md#frag-ae0a4037), [`E`](#frag-0b2fd2c5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

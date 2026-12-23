@@ -35,7 +35,8 @@ content_hash: a103481036f3
 <!-- frag:links -->
 **Source:** [`src/Lib/DiscreteSeries/Haar/CayleyChart.lean` L274–285](../../../../../../src/Lib/DiscreteSeries/Haar/CayleyChart.lean#L274-L285) · **File overview:** [CayleyChart.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`HasGaussianIntegral`](../../../General/Measure/HaarNormalisation.lean/08-HasGaussianIntegral.md#frag-b722006d) · `src/Lib/General/Measure/HaarNormalisation.lean`
 
 **Used by:**
 - [`IsUnimodularHaar.of_freeEntries`](../../Bessel/UnipotentHaarMeasure.lean/07-IsUnimodularHaar.of_freeEntries.md#frag-dbf9081c) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
@@ -65,7 +66,7 @@ theorem lintegral_gaussian_eq_one : ∫⁻ x : V, ‖rexp (-π * q x)‖ₑ = 1 
     (.of_integral_ne_zero (h_one.trans_ne one_ne_zero))]
   simpa using h_one
 ```
-<sub>`frag:ab300e51` · L274–285</sub>
+<sub>`frag:ab300e51` · L274–285 · uses [`HasGaussianIntegral`](../../../General/Measure/HaarNormalisation.lean/08-HasGaussianIntegral.md#frag-b722006d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

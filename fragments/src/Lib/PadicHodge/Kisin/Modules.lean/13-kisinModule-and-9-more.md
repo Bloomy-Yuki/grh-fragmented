@@ -56,14 +56,17 @@ content_hash: da040fe9094f
 **Source:** [`src/Lib/PadicHodge/Kisin/Modules.lean` L295–346](../../../../../../src/Lib/PadicHodge/Kisin/Modules.lean#L295-L346) · **File overview:** [Modules.lean](README.md)
 
 **Depends on:**
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Ambient`, `wittMap`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4)
+- [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7)
+- [`Coeffs`](06-Coeffs.md#frag-44653798)
 - [`valueFieldPoints`](12-valueFieldPoints.md#frag-ee0a8f78)
 - [`kisinAinf`, `semilinearAct`](11-semilinearAct-and-2-more.md#frag-58d43f45)
 - [`Ainf`, `WittCFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`saturateBy`](02-instance-SMulCommClass-Z_-p-Ainf-WittCFlat-and-1-more.md#frag-7f333783)
-- [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7)
-- [`letterTeich`](05-Letter-and-5-more.md#frag-2b634752)
+- [`letterTeich`, `Letter`](05-Letter-and-5-more.md#frag-2b634752)
 
 **Used by:**
 - [`span_n_eq_kisinModule`](../FrameTheorem.lean/27-linearIndependent_n-and-2-more.md#frag-04748b2c) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
@@ -135,11 +138,11 @@ content_hash: da040fe9094f
 - [`exists_valueAt_depthStepOperator_sub_smul_mem`](../../../../New/Congruences/Lifting/ExponentLattices.lean/63-exists_valueAt_depthStepOperator_sub_smul_mem.md#frag-53affb31) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`exists_valueAt_sub_mem_hodgeFil_succ`](../../../../New/Congruences/Lifting/ExponentLattices.lean/64-exists_valueAt_sub_mem_hodgeFil_succ.md#frag-5a68ef03) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`Hom.wittMap_smul`, `Hom.comp_wittMap_mem_forms`](16-Hom.wittMap_smul-and-2-more.md#frag-f8f288dd)
-- [`Hom.wittMap_mem_withOrders`](../../../../New/Congruences/Lifting/ExponentLattices.lean/26-Hom.wittMap_mem_withOrders.md#frag-07508b20) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`JumpLattice.Hom.wittMap_mem_constantsModE`](../../../../New/Congruences/Lifting/LongGap.lean/05-JumpLattice.Hom.wittMap_mem_constantsModE-and-1-more.md#frag-a0377e38) · `src/New/Congruences/Lifting/LongGap.lean`
 - [`Hom.wittMap_mem_kisinAinf`](17-Hom.wittMap_mem_kisinAinf.md#frag-d0c5b5a9)
 - [`Hom.wittMap_letterProj`, `mem_letterPart_iff_mulZeta`](20-mem_letterPart_iff_mulZeta-and-2-more.md#frag-09f509d6)
 - [`valueAt_comp_wittMap`](40-valueAt_comp_wittMap.md#frag-1fe97e37)
+- [`Hom.wittMap_mem_withOrders`](../../../../New/Congruences/Lifting/ExponentLattices.lean/26-Hom.wittMap_mem_withOrders.md#frag-07508b20) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`JumpLattice.Hom.wittMap_mem_constantsModE`](../../../../New/Congruences/Lifting/LongGap.lean/05-JumpLattice.Hom.wittMap_mem_constantsModE-and-1-more.md#frag-a0377e38) · `src/New/Congruences/Lifting/LongGap.lean`
 - [`letterOp_pow_mk`](19-letterOp_pow_mk.md#frag-6f4cb2bd)
 - [`sum_letterProj`](41-sum_letterProj.md#frag-ade890e0)
 - [`exists_span_formsOfType_mod_pred`](42-exists_span_formsOfType_mod_pred.md#frag-aa73e5ea)
@@ -169,7 +172,7 @@ TODO(agent): one line saying what this block is.
 which all Γ'-equivariant forms take values in the field 𝒦₀ (`New.Lift.KummerChart.valueField`). -/
 abbrev kisinModule : Submodule k.S L.Ambient := valueFieldPoints L.kisinAinf
 ```
-<sub>`frag:ae7954d1` · L295–297 · uses [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`valueFieldPoints`](12-valueFieldPoints.md#frag-ee0a8f78), [`kisinAinf`](11-semilinearAct-and-2-more.md#frag-58d43f45)</sub>
+<sub>`frag:ae7954d1` · L295–297 · uses [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`valueFieldPoints`](12-valueFieldPoints.md#frag-ee0a8f78), [`kisinAinf`](11-semilinearAct-and-2-more.md#frag-58d43f45)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -192,7 +195,7 @@ TODO(agent): one line saying what this block is.
 of the x in W(C^♭)⊗L with φ^{−l}x in `New.Lift.KummerChart.JumpLattice.kisinAinf`. -/
 def frobKisinAinf : Submodule Ainf L.Ambient := L.kisinAinf.comap (semilinearAct (φ ^ l)⁻¹)
 ```
-<sub>`frag:481c0133` · L300–302 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`kisinAinf`](11-semilinearAct-and-2-more.md#frag-58d43f45), [`semilinearAct`](11-semilinearAct-and-2-more.md#frag-43964940), [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc)</sub>
+<sub>`frag:481c0133` · L300–302 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`kisinAinf`](11-semilinearAct-and-2-more.md#frag-58d43f45), [`semilinearAct`](11-semilinearAct-and-2-more.md#frag-43964940), [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -216,7 +219,7 @@ TODO(agent): one line saying what this block is.
 def kisinLocAinf : Submodule Ainf L.Ambient :=
   saturateBy (Submonoid.closure (range fun a ↦ (k.frobE a).1)) L.kisinAinf
 ```
-<sub>`frag:fbaed7a1` · L305–308 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`saturateBy`](02-instance-SMulCommClass-Z_-p-Ainf-WittCFlat-and-1-more.md#frag-7f333783), [`kisinAinf`](11-semilinearAct-and-2-more.md#frag-58d43f45)</sub>
+<sub>`frag:fbaed7a1` · L305–308 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`saturateBy`](02-instance-SMulCommClass-Z_-p-Ainf-WittCFlat-and-1-more.md#frag-7f333783), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`kisinAinf`](11-semilinearAct-and-2-more.md#frag-58d43f45)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -239,7 +242,7 @@ TODO(agent): one line saying what this block is.
 `New.Lift.KummerChart.JumpLattice.kisinLocAinf` on which all forms take values in the field 𝒦₀. -/
 def kisinLoc : Submodule k.S L.Ambient := L.valueFieldPoints kisinLocAinf
 ```
-<sub>`frag:4f2a9c77` · L311–313 · uses [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`valueFieldPoints`](12-valueFieldPoints.md#frag-ee0a8f78), [`kisinLocAinf`](#frag-fbaed7a1)</sub>
+<sub>`frag:4f2a9c77` · L311–313 · uses [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`valueFieldPoints`](12-valueFieldPoints.md#frag-ee0a8f78), [`kisinLocAinf`](#frag-fbaed7a1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -263,7 +266,7 @@ TODO(agent): one line saying what this block is.
 /-- A Γ-equivariant O-linear map L → L' between lattices over the same coefficients O. -/
 abbrev Hom : Type := L.ρ.IntertwiningMap L'.ρ
 ```
-<sub>`frag:4805e9ab` · L316–319</sub>
+<sub>`frag:4805e9ab` · L316–319 · uses [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -287,7 +290,7 @@ extension of scalars. -/
 abbrev Hom.wittMap {L' : JumpLattice O} (F : L.Hom L') : L.Ambient →ₗ[WittCFlat] L'.Ambient :=
   L.wittMap L' F.toLinearMap
 ```
-<sub>`frag:3dd3297f` · L322–325 · uses [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Hom`](#frag-4805e9ab), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`WittCFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`wittMap`](09-Letter.stepBack-and-6-more.md#frag-75cd5fbc)</sub>
+<sub>`frag:3dd3297f` · L322–325 · uses [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`Hom`](#frag-4805e9ab), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`WittCFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`wittMap`](09-Letter.stepBack-and-6-more.md#frag-75cd5fbc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -310,7 +313,7 @@ TODO(agent): one line saying what this block is.
 equivariant map from L to itself. -/
 def mulZeta : L.Hom L := ⟨LinearMap.lsmul O L.Carrier O.ζ, by aesop⟩
 ```
-<sub>`frag:77a43d7f` · L328–330 · uses [`Hom`](#frag-4805e9ab)</sub>
+<sub>`frag:77a43d7f` · L328–330 · uses [`Hom`](#frag-4805e9ab), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -333,7 +336,7 @@ TODO(agent): one line saying what this block is.
 lift of the letter i, as a scalar. -/
 def letterOp : L.Ambient →ₗ[WittCFlat] L.Ambient := k.letterTeich i⁻¹ • L.mulZeta.wittMap
 ```
-<sub>`frag:c409250f` · L333–335 · uses [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`WittCFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`letterTeich`](05-Letter-and-5-more.md#frag-2b634752), [`mulZeta`](#frag-77a43d7f)</sub>
+<sub>`frag:c409250f` · L333–335 · uses [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`WittCFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`letterTeich`](05-Letter-and-5-more.md#frag-2b634752), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Letter`](05-Letter-and-5-more.md#frag-4adbc929) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -356,7 +359,7 @@ TODO(agent): one line saying what this block is.
 Teichmüller lift ω(i). -/
 def letterPart : Submodule Ainf L.Ambient := (L.letterOp i - 1).ker.restrictScalars Ainf
 ```
-<sub>`frag:9dd967ff` · L338–340 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`letterOp`](#frag-c409250f)</sub>
+<sub>`frag:9dd967ff` · L338–340 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`letterOp`](#frag-c409250f), [`Letter`](05-Letter-and-5-more.md#frag-4adbc929)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -380,7 +383,7 @@ projects to the part at the letter i. -/
 def letterProj : L.Ambient →ₗ[WittCFlat] L.Ambient :=
   ⅟(card Letter : ℤ_[p]) • ∑ n ∈ Finset.range (card Letter), L.letterOp i ^ n
 ```
-<sub>`frag:8951ef17` · L343–346 · uses [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`WittCFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`letterOp`](#frag-c409250f)</sub>
+<sub>`frag:8951ef17` · L343–346 · uses [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`WittCFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`letterOp`](#frag-c409250f), [`Letter`](05-Letter-and-5-more.md#frag-4adbc929)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

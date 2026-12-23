@@ -37,6 +37,7 @@ content_hash: 930464f0663d
 
 **Depends on:**
 - [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HCParam.splitCoeff`](23-HCParam.splitCoeff.md#frag-af5c7abf)
 - [`splittable`](20-splittable.md#frag-1c1479e7)
 - [`flenstedJensen`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-f313e81e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
@@ -44,6 +45,7 @@ content_hash: 930464f0663d
 - [`splitCoeff_eq_flenstedJensen`](24-splitCoeff_eq_flenstedJensen.md#frag-d326c3d5)
 - [`isAnalyticFamily_flenstedJensen`](05-isAnalyticFamily_flenstedJensen.md#frag-dd84a6d3)
 - [`haarK`](../Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`DiscreteSeries.IsAnalyticFamily.analyticAt_integral`](../../../General/Analysis/HolomorphicIntegrals.lean/07-DiscreteSeries.IsAnalyticFamily.analyticAt_integral.md#frag-d6d38215) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -66,7 +68,7 @@ independence of the splitting; on the group itself the later proofs use
 theorem analyticOnNhd_splitCoeff {h : ℕ} (hl : l.HasGap h) :
     AnalyticOnNhd ℂ l.splitCoeff (splittable ε) := by
 ```
-<sub>`frag:a5494df7` · L616–623 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam.splitCoeff`](23-HCParam.splitCoeff.md#frag-af5c7abf), [`splittable`](20-splittable.md#frag-1c1479e7)</sub>
+<sub>`frag:a5494df7` · L616–623 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HCParam.splitCoeff`](23-HCParam.splitCoeff.md#frag-af5c7abf), [`splittable`](20-splittable.md#frag-1c1479e7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +98,7 @@ TODO(agent): one line saying what this block is.
 
 end New
 ```
-<sub>`frag:892c26ff` · L625–634 · uses [`flenstedJensen`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-f313e81e), [`eventually_isAccretive_inv_mul`](22-eventually_isAccretive_inv_mul-and-1-more.md#frag-6202d9dc), [`splitCoeff_eq_flenstedJensen`](24-splitCoeff_eq_flenstedJensen.md#frag-d326c3d5), [`isAnalyticFamily_flenstedJensen`](05-isAnalyticFamily_flenstedJensen.md#frag-dd84a6d3), [`haarK`](../Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736)</sub>
+<sub>`frag:892c26ff` · L625–634 · uses [`flenstedJensen`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-f313e81e), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`eventually_isAccretive_inv_mul`](22-eventually_isAccretive_inv_mul-and-1-more.md#frag-6202d9dc), [`splitCoeff_eq_flenstedJensen`](24-splitCoeff_eq_flenstedJensen.md#frag-d326c3d5), [`isAnalyticFamily_flenstedJensen`](05-isAnalyticFamily_flenstedJensen.md#frag-dd84a6d3), [`haarK`](../Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`DiscreteSeries.IsAnalyticFamily.analyticAt_integral`](../../../General/Analysis/HolomorphicIntegrals.lean/07-DiscreteSeries.IsAnalyticFamily.analyticAt_integral.md#frag-d6d38215)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

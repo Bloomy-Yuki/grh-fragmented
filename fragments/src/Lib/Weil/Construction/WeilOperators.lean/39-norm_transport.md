@@ -36,13 +36,15 @@ content_hash: 581f68d52dca
 **Source:** [`src/Lib/Weil/Construction/WeilOperators.lean` L936–946](../../../../../../src/Lib/Weil/Construction/WeilOperators.lean#L936-L946) · **File overview:** [WeilOperators.lean](README.md)
 
 **Depends on:**
+- [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`transport`](37-transport.md#frag-fa5b0fec)
 - [`norm_eq_integral_norm`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-48ff3b7c) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`transport_apply`](38-transport_apply.md#frag-44564cb6)
 - [`measurePreserving_equiv`](33-measurePreserving_equiv.md#frag-d066f2e5)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`norm_map`](../ProductsAndTransport.lean/17-norm_map-and-1-more.md#frag-d551513b) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 <!-- /frag:links -->
 
 <a id="frag-1ff898fc"></a>
@@ -66,7 +68,7 @@ end ModelTransport
 
 end
 ```
-<sub>`frag:1ff898fc` · L936–946 · uses [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`transport`](37-transport.md#frag-fa5b0fec), [`norm_eq_integral_norm`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-48ff3b7c), [`transport_apply`](38-transport_apply.md#frag-44564cb6), [`measurePreserving_equiv`](33-measurePreserving_equiv.md#frag-d066f2e5)</sub>
+<sub>`frag:1ff898fc` · L936–946 · uses [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`transport`](37-transport.md#frag-fa5b0fec), [`norm_eq_integral_norm`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-48ff3b7c), [`transport_apply`](38-transport_apply.md#frag-44564cb6), [`measurePreserving_equiv`](33-measurePreserving_equiv.md#frag-d066f2e5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 645935c1660f
 
 **Depends on:**
 - [`normLength`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/19-normLength.md#frag-7c24ea4a) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
+- [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 
 **Used by:**
 - [`exists_rootsOfUnity_ellVal_eval_le`](13-exists_rootsOfUnity_ellVal_eval_le.md#frag-27416d40)
@@ -86,7 +87,7 @@ lemma normLength_ne_top {b : ℕ∞} (hb : b ≠ ⊤) : O.normLength b ≠ ⊤ :
   lift b to ℕ using hb
   exact ENNReal.coe_ne_top
 ```
-<sub>`frag:bf9c4b1a` · L140–144 · uses [`normLength`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/19-normLength.md#frag-7c24ea4a)</sub>
+<sub>`frag:bf9c4b1a` · L140–144 · uses [`normLength`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/19-normLength.md#frag-7c24ea4a), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

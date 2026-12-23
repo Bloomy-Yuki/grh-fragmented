@@ -107,7 +107,7 @@ TODO(agent): one line saying what this block is.
     _ ≤ C * V.height g ^ B := mul_le_mul_of_nonneg_right (hC _ hγg) (pow_pos (height_pos g) B).le
     _ ≤ D := hD g γ hγ hγg
 ```
-<sub>`frag:2dc7a306` · L492–505 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`exists_mul_height_pow_le`](24-exists_mul_height_pow_le.md#frag-c6d175d9), [`height_pos`](22-one_le_height-and-1-more.md#frag-9393128f)</sub>
+<sub>`frag:2dc7a306` · L492–505 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`exists_mul_height_pow_le`](24-exists_mul_height_pow_le.md#frag-c6d175d9), [`height_pos`](22-one_le_height-and-1-more.md#frag-9393128f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

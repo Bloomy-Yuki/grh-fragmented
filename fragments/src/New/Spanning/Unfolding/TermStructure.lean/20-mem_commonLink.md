@@ -36,7 +36,10 @@ content_hash: f5d94b972454
 **Source:** [`src/New/Spanning/Unfolding/TermStructure.lean` L347–372](../../../../../../src/New/Spanning/Unfolding/TermStructure.lean#L347-L372) · **File overview:** [TermStructure.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`commonLink`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`linkedX₀`](03-frameSum-and-4-more.md#frag-a20f76b9)
 - [`linkIsometry`](../Link.lean/37-linkIsometry.md#frag-b2e98c85) · `src/New/Spanning/Unfolding/Link.lean`
 - [`mem_linkedX₀`](06-mem_linkedX0-and-1-more.md#frag-1cce275e)
@@ -68,7 +71,7 @@ with `X₀`-part `v` and zero `z⁺`-coordinate. -/
 theorem mem_commonLink : v ∈ commonLink γ γ' ↔
     v ∈ linkedX₀ γ ∧ linkIsometry γ (v ⊕ᵥ 0) = linkIsometry γ' (v ⊕ᵥ 0) := by
 ```
-<sub>`frag:2dca218d` · L347–353 · uses [`commonLink`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9), [`linkedX₀`](03-frameSum-and-4-more.md#frag-a20f76b9), [`linkIsometry`](../Link.lean/37-linkIsometry.md#frag-b2e98c85)</sub>
+<sub>`frag:2dca218d` · L347–353 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`commonLink`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`linkedX₀`](03-frameSum-and-4-more.md#frag-a20f76b9), [`linkIsometry`](../Link.lean/37-linkIsometry.md#frag-b2e98c85)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +109,7 @@ TODO(agent): one line saying what this block is.
       ⟨(congrFun h_target (inr ())).symm.trans hv, congrFun h_source (inr ())⟩⟩,
       funext fun i ↦ congrFun h_source (inl i)⟩
 ```
-<sub>`frag:18f6f4a8` · L355–372 · uses [`mem_linkedX₀`](06-mem_linkedX0-and-1-more.md#frag-1cce275e), [`mem_ker_zRowBlockDiagonal`](19-commonIsotropic_le_colSpan_frameImage_one-and-3-more.md#frag-ae67325f), [`linkSource`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`linkIsometry_linkSource`](../Link.lean/38-linkIsometry_linkSource-and-1-more.md#frag-0c266c8a), [`exists_mem_link_linkSource_eq`](../Link.lean/38-linkIsometry_linkSource-and-1-more.md#frag-b9f9e254), [`linkIsometry`](../Link.lean/37-linkIsometry.md#frag-b2e98c85), [`linkTarget`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ea99d361), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) +1 more</sub>
+<sub>`frag:18f6f4a8` · L355–372 · uses [`mem_linkedX₀`](06-mem_linkedX0-and-1-more.md#frag-1cce275e), [`mem_ker_zRowBlockDiagonal`](19-commonIsotropic_le_colSpan_frameImage_one-and-3-more.md#frag-ae67325f), [`linkSource`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`linkIsometry_linkSource`](../Link.lean/38-linkIsometry_linkSource-and-1-more.md#frag-0c266c8a), [`exists_mem_link_linkSource_eq`](../Link.lean/38-linkIsometry_linkSource-and-1-more.md#frag-b9f9e254), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

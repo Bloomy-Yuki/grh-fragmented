@@ -38,6 +38,7 @@ content_hash: a74798c36ca5
 
 **Depends on:**
 - [`FinPlace`](../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`heckePolyOnForms`](../../UpperBound/Objects/AuxiliaryPair.lean/22-heckePolyOnForms.md#frag-ab5ce5ac) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`exists_adjoint_heckePolyOnForms_comm`](25-exists_adjoint_heckePolyOnForms_comm.md#frag-aeb56a5b)
 - [`LevelForm.innerAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/25-LevelForm.innerAt.md#frag-c09dbd4c) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
@@ -66,7 +67,7 @@ lemma orthogonal_range_heckePolyOnForms_le_ker {w : FinPlace E} (hw : star w ≠
     inner_left_of_mem_orthogonal (mem_range_self _ (A' u)) hu
   exact eq_zero_of_innerAt_self 1 _ (by rw [h_adj, ← h_comm, h_orth])
 ```
-<sub>`frag:6c053676` · L568–576 · uses [`FinPlace`](../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`heckePolyOnForms`](../../UpperBound/Objects/AuxiliaryPair.lean/22-heckePolyOnForms.md#frag-ab5ce5ac), [`exists_adjoint_heckePolyOnForms_comm`](25-exists_adjoint_heckePolyOnForms_comm.md#frag-aeb56a5b), [`LevelForm.innerAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/25-LevelForm.innerAt.md#frag-c09dbd4c), [`LevelForm.eq_zero_of_innerAt_self`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/29-LevelForm.eq_zero_of_innerAt_self.md#frag-f8437904)</sub>
+<sub>`frag:6c053676` · L568–576 · uses [`FinPlace`](../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`heckePolyOnForms`](../../UpperBound/Objects/AuxiliaryPair.lean/22-heckePolyOnForms.md#frag-ab5ce5ac), [`exists_adjoint_heckePolyOnForms_comm`](25-exists_adjoint_heckePolyOnForms_comm.md#frag-aeb56a5b), [`LevelForm.innerAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/25-LevelForm.innerAt.md#frag-c09dbd4c), [`LevelForm.eq_zero_of_innerAt_self`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/29-LevelForm.eq_zero_of_innerAt_self.md#frag-f8437904)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

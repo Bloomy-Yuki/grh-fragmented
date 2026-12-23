@@ -38,9 +38,11 @@ content_hash: a5273efe18ed
 **Depends on:**
 - [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.det`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`modKernel`](../../../../Lib/Weil/DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`renameRowsCols`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-8564cd82) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`G.sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -73,7 +75,7 @@ lemma modKernel_single_sum_right {a₁ a₂ b₁ b₂ : AutChar E} (hb : b₁ * 
       modKernel A' U₁ b₁ a₁ 𝔪 (Pi.single y.toRows₁ 1) P₁ h g₁ *
         modKernel A' U₂ b₂ a₂ 𝔪 (Pi.single y.toRows₂ 1) P₂ h g₂ := by
 ```
-<sub>`frag:c1825ef7` · L262–273 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.det`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`modKernel`](../../../../Lib/Weil/DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704), [`sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`renameRowsCols`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-8564cd82), [`G.sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5)</sub>
+<sub>`frag:c1825ef7` · L262–273 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.det`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`modKernel`](../../../../Lib/Weil/DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ TODO(agent): one line saying what this block is.
     simpa [hb] using modKernel_twist A' U₂ b₁ a₂ 𝔪 ν₀ 1 _ P₂ h g₂
   rw [h_single, modKernel_sum_right, h_twist, mul_left_comm]
 ```
-<sub>`frag:557f8530` · L275–283 · uses [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`modKernel`](../../../../Lib/Weil/DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704), [`G.det`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`modKernel_twist`](../../../../Lib/Weil/DualPair/KernelLaws.lean/08-pairTheta_twist-and-1-more.md#frag-8e26ae20), [`modKernel_sum_right`](../../../../Lib/Weil/DualPair/KernelLaws.lean/15-modKernel_sum_right.md#frag-fd14761c)</sub>
+<sub>`frag:557f8530` · L275–283 · uses [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`modKernel`](../../../../Lib/Weil/DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`G.det`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`modKernel_twist`](../../../../Lib/Weil/DualPair/KernelLaws.lean/08-pairTheta_twist-and-1-more.md#frag-8e26ae20), [`modKernel_sum_right`](../../../../Lib/Weil/DualPair/KernelLaws.lean/15-modKernel_sum_right.md#frag-fd14761c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

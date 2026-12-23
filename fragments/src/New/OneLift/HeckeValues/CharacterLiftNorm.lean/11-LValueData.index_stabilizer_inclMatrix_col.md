@@ -41,6 +41,7 @@ content_hash: c69db27714a1
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`New.index_stabilizer_GL_vector`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/05-New.index_stabilizer_GL_vector.md#frag-801e85a4) · `src/Lib/General/LinearAlgebra/TensorChains.lean`
 
@@ -68,7 +69,7 @@ lemma LValueData.index_stabilizer_inclMatrix_col (w : FinPlace E) :
     ext fun _ ↦ funext_iff.trans Unique.forall_iff
   rw [h_stab, index_stabilizer_GL_vector (by simp [A, inclMatrix, funext_iff, Matrix.one_apply])]
 ```
-<sub>`frag:98c95528` · L275–284 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`New.index_stabilizer_GL_vector`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/05-New.index_stabilizer_GL_vector.md#frag-801e85a4)</sub>
+<sub>`frag:98c95528` · L275–284 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e), [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`New.index_stabilizer_GL_vector`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/05-New.index_stabilizer_GL_vector.md#frag-801e85a4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

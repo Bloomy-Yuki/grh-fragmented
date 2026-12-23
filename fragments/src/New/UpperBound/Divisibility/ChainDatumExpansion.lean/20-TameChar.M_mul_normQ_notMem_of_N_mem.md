@@ -38,6 +38,8 @@ content_hash: 736cd0adc7df
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -68,7 +70,7 @@ lemma TameChar.M_mul_normQ_notMem_of_N_mem (ϑ : D.TameChar) {w : FinPlace D.E}
       using D.not_isChosen_of_N_mem hw
   simpa [w.isPrime.mul_mem_iff_mem_or_mem, h_gProd] using ϑ.normQ_notMem_of_N_mem hw
 ```
-<sub>`frag:f395dc1c` · L343–350 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137), [`piM_mul_star`](../../../Derivatives/Field/ChosenPlaces.lean/03-piM_mul_star-and-2-more.md#frag-dcf6a956), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`not_isChosen_of_N_mem`](../../Size/ShortColumns.lean/19-not_isChosen_of_N_mem.md#frag-e6a25033) +1 more</sub>
+<sub>`frag:f395dc1c` · L343–350 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137), [`piM_mul_star`](../../../Derivatives/Field/ChosenPlaces.lean/03-piM_mul_star-and-2-more.md#frag-dcf6a956) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

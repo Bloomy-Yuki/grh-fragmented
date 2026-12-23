@@ -40,6 +40,8 @@ content_hash: 7e2d4b661cc7
 - [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`GInf`, `G`, `stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsPeriodIdentity`](28-IsPeriodIdentity.md#frag-0db7f948)
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`stdRowDatum`, `stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-8eeb2721) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 - [`semilocalChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/16-semilocalChar.md#frag-78573179) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`adaptedFrame`](../../../../Lib/Weil/MixedModel/Slices.lean/20-adaptedFrame.md#frag-f66309bc) · `src/Lib/Weil/MixedModel/Slices.lean`
@@ -65,6 +67,7 @@ content_hash: 7e2d4b661cc7
 - [`Space.quotMeasure`](../../../../Lib/Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`U.blockSumOne`, `U.sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-67449981) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`IntegralFrame.stdDatum`](../../../../Lib/Weil/TameGaussSum.lean/11-IntegralFrame.stdDatum.md#frag-663856eb) · `src/Lib/Weil/TameGaussSum.lean`
 - [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`thetaTerm_stdRowDatum_eq`](23-thetaTerm_stdRowDatum_eq.md#frag-5ae5fc62)
 - [`exists_blockSumOne_mul_mem_stdLevel`](16-exists_blockSumOne_mul_mem_stdLevel.md#frag-f273a9f0)
@@ -83,6 +86,7 @@ content_hash: 7e2d4b661cc7
 - [`realIdele`](../../../../Lib/SiegelWeil/Tower/RealConeIntegral.lean/02-realIdele.md#frag-6910d636) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
 - [`infiniteDet`](25-infiniteDet.md#frag-eee2c569)
 - [`det_eq_realIdele_mul_finIdeleIncl`](27-det_eq_realIdele_mul_finIdeleIncl.md#frag-9d48f5ac)
+- [`G.toUnitary`](../../../../Lib/Adelic/Unitary/Defs.lean/23-G.toUnitary.md#frag-121eb792) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ideleAbs_eq_one_of_mem_unitary`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/07-ideleAbs_eq_one_of_mem_unitary.md#frag-2f3ebc47) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`ideleAbs_finIdeleIncl_eq_one`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/03-ideleAbs_apply-and-4-more.md#frag-0149e438) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
@@ -94,6 +98,7 @@ content_hash: 7e2d4b661cc7
 - [`pairWeil`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`AutChar.baseChange_toUnits`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/07-AutChar.baseChange_toUnits.md#frag-9ae90812) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`G.adeleMatrix`](../../../../Lib/Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`IntegralFrame.blockRelations`](../../../../Lib/Weil/TameGaussSum.lean/10-IntegralFrame.blockRelations.md#frag-e9977ffe) · `src/Lib/Weil/TameGaussSum.lean`
 
 **Used by:**
 - [`exists_centreCoeff_eq_mul_of_isPeriodIdentity`](35-exists_centreCoeff_eq_mul_of_isPeriodIdentity.md#frag-dfba0cd9)
@@ -151,7 +156,7 @@ lemma exists_integral_thetaTerm_eq_of_periods {σ' : b ⊕ b ⊕ n ≃ m} {v : P
                 stdColDatum 𝔠.semilocalChar lFrame wᵀ)
                 𝔠.readsAt.star) p 1 y) := by
 ```
-<sub>`frag:b8dbbe09` · L872–913 · uses [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`IsPeriodIdentity`](28-IsPeriodIdentity.md#frag-0db7f948), [`stdRowDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-8eeb2721), [`semilocalChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/16-semilocalChar.md#frag-78573179), [`adaptedFrame`](../../../../Lib/Weil/MixedModel/Slices.lean/20-adaptedFrame.md#frag-f66309bc), [`SplitTameChar.readsAt`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/12-SplitTameChar.readsAt.md#frag-1d478c15), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) +24 more</sub>
+<sub>`frag:b8dbbe09` · L872–913 · uses [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`IsPeriodIdentity`](28-IsPeriodIdentity.md#frag-0db7f948), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`stdRowDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-8eeb2721), [`semilocalChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/16-semilocalChar.md#frag-78573179), [`adaptedFrame`](../../../../Lib/Weil/MixedModel/Slices.lean/20-adaptedFrame.md#frag-f66309bc) +27 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -248,7 +253,7 @@ TODO(agent): one line saying what this block is.
     B, G.adeleMatrix, Matrix.mul_assoc]
   field (disch := simp)
 ```
-<sub>`frag:bacfd4be` · L915–991 · uses [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`adaptedFrame`](../../../../Lib/Weil/MixedModel/Slices.lean/20-adaptedFrame.md#frag-f66309bc), [`SplitTameChar.readsAt`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/12-SplitTameChar.readsAt.md#frag-1d478c15), [`thetaTerm_stdRowDatum_eq`](23-thetaTerm_stdRowDatum_eq.md#frag-5ae5fc62), [`exists_blockSumOne_mul_mem_stdLevel`](16-exists_blockSumOne_mul_mem_stdLevel.md#frag-f273a9f0), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +38 more</sub>
+<sub>`frag:bacfd4be` · L915–991 · uses [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`adaptedFrame`](../../../../Lib/Weil/MixedModel/Slices.lean/20-adaptedFrame.md#frag-f66309bc), [`SplitTameChar.readsAt`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/12-SplitTameChar.readsAt.md#frag-1d478c15), [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`thetaTerm_stdRowDatum_eq`](23-thetaTerm_stdRowDatum_eq.md#frag-5ae5fc62), [`exists_blockSumOne_mul_mem_stdLevel`](16-exists_blockSumOne_mul_mem_stdLevel.md#frag-f273a9f0), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +42 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

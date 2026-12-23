@@ -43,6 +43,7 @@ content_hash: 5ac29298fcb0
 
 **Used by:**
 - [`BPlus.dvd_of_thetaBPlus_frobEnd_eq_zero`](35-BPlus.dvd_of_thetaBPlus_frobEnd_eq_zero.md#frag-f98122db)
+- [`frobEnd_pow_ainfToBPlus`](../../RadiusLemma.lean/07-frobEnd_pow_ainfToBPlus-and-1-more.md#frag-f87d6655) · `src/Lib/PadicHodge/RadiusLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-1be278f7"></a>

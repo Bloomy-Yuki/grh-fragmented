@@ -81,7 +81,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma Form.smul_apply (c : ℂ) (y : V.Form e) (x : G E s) : (c • y) x = c * y x := rfl
 ```
-<sub>`frag:fdedb48a` · L76–76 · uses [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba)</sub>
+<sub>`frag:fdedb48a` · L76–76 · uses [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

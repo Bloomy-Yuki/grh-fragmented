@@ -38,10 +38,10 @@ content_hash: 640022e7134f
 
 **Depends on:**
 - [`EtaleChart`](05-EtaleChart.md#frag-02e7344c)
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsSeparatedFunctor`, `IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-2d0b07d1)
 - [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b)
 - [`EtaleChart.prod`](42-EtaleChart.prod.md#frag-5cb13e21)
-- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`pointMap`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`EtaleChart.mem_locus_prod_iff`](43-EtaleChart.mem_locus_prod_iff.md#frag-e3b9173d)
 - [`EtaleChart.restrict`](35-EtaleChart.restrict.md#frag-4611ea3c)
@@ -67,7 +67,7 @@ and `b` is the image of a chart with as many coordinates as `b`. -/
 lemma EtaleChart.exists_locus_eq_inf (a : EtaleChart d X) [IsSeparatedFunctor X]
     (b : EtaleChart n X) : ∃ c : EtaleChart n X, c.locus = a.locus ⊓ b.locus := by
 ```
-<sub>`frag:b036243a` · L853–856 · uses [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`IsSeparatedFunctor`](03-affineSpace-and-9-more.md#frag-2d0b07d1), [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b)</sub>
+<sub>`frag:b036243a` · L853–856 · uses [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsSeparatedFunctor`](03-affineSpace-and-9-more.md#frag-2d0b07d1), [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +126,7 @@ TODO(agent): one line saying what this block is.
     simpa [h_range] using a.isOpenSubfunctor.inf b.isOpenSubfunctor
   exact ⟨b.restrict (φ := tensorInr ≫ π) (map_comp_apply ..) h_inj h_open, h_range⟩
 ```
-<sub>`frag:47ac7382` · L858–896 · uses [`EtaleChart.prod`](42-EtaleChart.prod.md#frag-5cb13e21), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsSeparatedFunctor`](03-affineSpace-and-9-more.md#frag-2d0b07d1), [`pointMap`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b), [`EtaleChart.mem_locus_prod_iff`](43-EtaleChart.mem_locus_prod_iff.md#frag-e3b9173d), [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa), [`EtaleChart.restrict`](35-EtaleChart.restrict.md#frag-4611ea3c) +1 more</sub>
+<sub>`frag:47ac7382` · L858–896 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`EtaleChart.prod`](42-EtaleChart.prod.md#frag-5cb13e21), [`IsSeparatedFunctor`](03-affineSpace-and-9-more.md#frag-2d0b07d1), [`pointMap`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b), [`EtaleChart.mem_locus_prod_iff`](43-EtaleChart.mem_locus_prod_iff.md#frag-e3b9173d), [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa), [`EtaleChart.restrict`](35-EtaleChart.restrict.md#frag-4611ea3c) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

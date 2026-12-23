@@ -36,6 +36,7 @@ content_hash: 612624f83773
 **Source:** [`src/New/UpperBound/Objects/AuxiliaryPair.lean` L229–237](../../../../../../src/New/UpperBound/Objects/AuxiliaryPair.lean#L229-L237) · **File overview:** [AuxiliaryPair.lean](README.md)
 
 **Depends on:**
+- [`DescentPair`](09-DescentPair.md#frag-37e6e5a8)
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
@@ -81,7 +82,7 @@ def residueBlockDatum (X : ∀ i : O.ChosenIndex ⊕ O.TwistIndex,
     ∏ i : O.TwistIndex, O.tamePart (O.placeAt (inr i)) ((X (Sum.inr i)).submatrix O.incl id).det
   else 0
 ```
-<sub>`frag:6adfb468` · L229–237 · uses [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
+<sub>`frag:6adfb468` · L229–237 · uses [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

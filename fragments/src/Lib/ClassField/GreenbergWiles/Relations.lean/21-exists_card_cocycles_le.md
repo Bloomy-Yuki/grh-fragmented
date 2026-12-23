@@ -37,8 +37,9 @@ content_hash: 769256ad6eff
 **Source:** [`src/Lib/ClassField/GreenbergWiles/Relations.lean` L606–649](../../../../../../src/Lib/ClassField/GreenbergWiles/Relations.lean#L606-L649) · **File overview:** [Relations.lean](README.md)
 
 **Depends on:**
-- [`RelationSetting`](03-RelationSetting.md#frag-4b97ca99)
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`RelationSetting`](03-RelationSetting.md#frag-4b97ca99)
 - [`cyclotomicChar`](../../Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-87dbbeb3) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`Avoids`](18-Avoids.md#frag-cea3398c)
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -47,12 +48,14 @@ content_hash: 769256ad6eff
 - [`exists_splitPlaces_forall_exists_mem_relations`](20-exists_splitPlaces_forall_exists_mem_relations.md#frag-1250c8f2)
 - [`HasFewCocycles`](../SplitPrimeReciprocity.lean/04-HasFewCocycles.md#frag-520639d9) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`PlaceAboveLevel`](../SelmerLevels.lean/04-PlaceAboveLevel-and-1-more.md#frag-8a9a96dd) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central`](../CocycleCounts.lean/22-New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central.md#frag-c8a03a7c) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
 - [`QZ`](../../GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`card_relations_ge`](../SelmerRelations.lean/10-card_relations_ge.md#frag-6ac059b1) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
 - [`cocycles_mono`](09-cocycles_mono-and-1-more.md#frag-b90d712a)
 - [`apply_eq_zero_of_notMem`](10-apply_eq_zero_of_notMem.md#frag-8ced89c7)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_length_cocycles_le`](../../../../New/Congruences/Selmer/Count.lean/16-exists_length_cocycles_le.md#frag-06c84d5c) · `src/New/Congruences/Selmer/Count.lean`
 <!-- /frag:links -->
 
 <a id="frag-0b7593da"></a>
@@ -80,7 +83,7 @@ theorem exists_card_cocycles_le {ℓ r : ℕ} [Fact ℓ.Prime] [IsTotallyComplex
         Nat.card (D.relations T) * Nat.card M * ∏ v ∈ D.localPrimes,
           Nat.card (D.localCocycles v) := by
 ```
-<sub>`frag:0b7593da` · L606–620 · uses [`RelationSetting`](03-RelationSetting.md#frag-4b97ca99), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cyclotomicChar`](../../Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-87dbbeb3), [`Avoids`](18-Avoids.md#frag-cea3398c), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`cocycles`](04-cocycles-and-1-more.md#frag-823ec41b), [`relations`](06-relations.md#frag-68488549), [`localCocycles`](04-cocycles-and-1-more.md#frag-ddc5dc49)</sub>
+<sub>`frag:0b7593da` · L606–620 · uses [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`RelationSetting`](03-RelationSetting.md#frag-4b97ca99), [`cyclotomicChar`](../../Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-87dbbeb3), [`Avoids`](18-Avoids.md#frag-cea3398c), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`cocycles`](04-cocycles-and-1-more.md#frag-823ec41b), [`relations`](06-relations.md#frag-68488549) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +131,7 @@ end New
 
 end
 ```
-<sub>`frag:04aae6bf` · L622–649 · uses [`exists_splitPlaces_forall_exists_mem_relations`](20-exists_splitPlaces_forall_exists_mem_relations.md#frag-1250c8f2), [`HasFewCocycles`](../SplitPrimeReciprocity.lean/04-HasFewCocycles.md#frag-520639d9), [`PlaceAboveLevel`](../SelmerLevels.lean/04-PlaceAboveLevel-and-1-more.md#frag-8a9a96dd), [`QZ`](../../GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`cocycles`](04-cocycles-and-1-more.md#frag-823ec41b), [`localCocycles`](04-cocycles-and-1-more.md#frag-ddc5dc49), [`card_relations_ge`](../SelmerRelations.lean/10-card_relations_ge.md#frag-6ac059b1), [`cocycles_mono`](09-cocycles_mono-and-1-more.md#frag-b90d712a) +2 more</sub>
+<sub>`frag:04aae6bf` · L622–649 · uses [`exists_splitPlaces_forall_exists_mem_relations`](20-exists_splitPlaces_forall_exists_mem_relations.md#frag-1250c8f2), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`HasFewCocycles`](../SplitPrimeReciprocity.lean/04-HasFewCocycles.md#frag-520639d9), [`PlaceAboveLevel`](../SelmerLevels.lean/04-PlaceAboveLevel-and-1-more.md#frag-8a9a96dd), [`New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central`](../CocycleCounts.lean/22-New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central.md#frag-c8a03a7c), [`QZ`](../../GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`cocycles`](04-cocycles-and-1-more.md#frag-823ec41b) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

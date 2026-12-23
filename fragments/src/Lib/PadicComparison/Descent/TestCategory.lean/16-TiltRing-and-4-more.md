@@ -41,17 +41,17 @@ content_hash: 77d4b4403806
 
 **Depends on:**
 - [`ProdRing`](14-ProdRing-and-3-more.md#frag-da5af654)
+- [`PadicTest`](13-PadicTest.md#frag-23861aed)
 - [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`tiltMap`](../../../PadicHodge/PeriodRings/AxTheorem.lean/02-tiltMap.md#frag-9e6782e6) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`Gp`, `OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
-- [`PadicTest`](13-PadicTest.md#frag-23861aed)
 - [`H.map`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
 - [`thickeningOver.teichmullerLift_epsTilt`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/08-thickeningOver.teichmullerLift_epsTilt.md#frag-48e44c84) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`exists_period_twist`](../../CrystallineFrobenius.lean/09-exists_period_twist.md#frag-dc17dd81) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`exists_faithfullyFlat_padicTest`](../AlmostDescent.lean/08-exists_faithfullyFlat_padicTest.md#frag-034106cf) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`map_J_tensorAction_eq_pull`](../../CrystallineFrobenius.lean/16-map_J_tensorAction_eq_pull.md#frag-d7f2a486) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`tilt`](17-tilt.md#frag-cedda30f)
 - [`dvd_of_untilt_dvd`](../TestCovers.lean/07-dvd_of_untilt_dvd.md#frag-9c696265) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`isPerfectTorsionFree_tilt`](../TestCovers.lean/08-isPerfectTorsionFree_tilt.md#frag-4328941c) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
@@ -82,7 +82,6 @@ content_hash: 77d4b4403806
 - [`PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq`](../../ToricTower.lean/29-PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq.md#frag-f03d8a78) · `src/Lib/PadicComparison/ToricTower.lean`
 - [`PadicTest.exists_rootSystem_periodicSeq`](../../ToricTower.lean/30-PadicTest.exists_rootSystem_periodicSeq.md#frag-6fb130d5) · `src/Lib/PadicComparison/ToricTower.lean`
 - [`PadicTest.isLine_compatibleRoots`](../../ToricTower.lean/31-PadicTest.isLine_compatibleRoots.md#frag-014d5e1c) · `src/Lib/PadicComparison/ToricTower.lean`
-- [`map_J_tensorAction_eq_pull`](../../CrystallineFrobenius.lean/16-map_J_tensorAction_eq_pull.md#frag-d7f2a486) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`PadicTest.genericStructureMap_twist`](../../HodgeTate/GaloisWeight.lean/02-PadicTest.genericStructureMap_twist.md#frag-3d6bfe6d) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
 - [`PadicTest.uniqueLift_comp_eq_uniqueLift_twist`](../../HodgeTate/GaloisWeight.lean/03-PadicTest.uniqueLift_comp_eq_uniqueLift_twist.md#frag-14b41a66) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
 - [`twistGenericCoeff`, `HodgeTatePair.galTwist`](../../HodgeTate/GaloisWeight.lean/05-twistGenericCoeff-and-2-more.md#frag-86ae5a10) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
@@ -97,6 +96,7 @@ content_hash: 77d4b4403806
 - [`New.Variety.exists_cancels_frobPow_locally`](../../CrystallineFrobenius.lean/06-New.Variety.exists_cancels_frobPow_locally.md#frag-9ee242ee) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`sum_linearFrob_apply_eq_zero`](../../CrystallineFrobenius.lean/17-sum_linearFrob_apply_eq_zero.md#frag-cb2e49da) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](../../CrystallineFrobenius.lean/18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md#frag-923c4a1d) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`exists_faithfullyFlat_padicTest`](../AlmostDescent.lean/08-exists_faithfullyFlat_padicTest.md#frag-9d50262a) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`testPoints`](21-periodAlg-and-1-more.md#frag-418e3198)
 - [`cellPoint`](../TestCovers.lean/02-cellPoint.md#frag-68892dc3) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`thetaIso`](../TestCovers.lean/11-thetaIso.md#frag-cc56d3ba) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
@@ -126,7 +126,7 @@ TODO(agent): one line saying what this block is.
 /-- The tilt S^♭ of the ring S of a p-adic test, the inverse limit of S/p along Frobenius. -/
 abbrev TiltRing : Type := PreTilt c.ProdRing p
 ```
-<sub>`frag:f4ddeb36` · L331–332 · uses [`ProdRing`](14-ProdRing-and-3-more.md#frag-da5af654)</sub>
+<sub>`frag:f4ddeb36` · L331–332 · uses [`ProdRing`](14-ProdRing-and-3-more.md#frag-da5af654), [`PadicTest`](13-PadicTest.md#frag-23861aed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -147,7 +147,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 instance : Algebra OFlat c.TiltRing := (tiltMap c.structureMap).toAlgebra
 ```
-<sub>`frag:4dde7b19` · L335–335 · uses [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`TiltRing`](#frag-f4ddeb36), [`tiltMap`](../../../PadicHodge/PeriodRings/AxTheorem.lean/02-tiltMap.md#frag-9e6782e6)</sub>
+<sub>`frag:4dde7b19` · L335–335 · uses [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`TiltRing`](#frag-f4ddeb36), [`PadicTest`](13-PadicTest.md#frag-23861aed), [`tiltMap`](../../../PadicHodge/PeriodRings/AxTheorem.lean/02-tiltMap.md#frag-9e6782e6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

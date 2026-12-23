@@ -39,6 +39,7 @@ content_hash: 5ce97d263c4c
 - [`OFlat`](03-FrobGal-and-5-more.md#frag-ad08605d)
 - [`OC`](../AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`IsAbsIntegrallyClosed`](../../../General/Algebra/AbsIntegrallyClosed.lean/02-frobPow-and-2-more.md#frag-bc7e9f28) · `src/Lib/General/Algebra/AbsIntegrallyClosed.lean`
+- [`exists_pow_eq`](../../../General/Algebra/AbsIntegrallyClosed.lean/06-exists_pow_eq.md#frag-21a745a1) · `src/Lib/General/Algebra/AbsIntegrallyClosed.lean`
 
 **Used by:**
 - [`OFlat.isAbsIntegrallyClosed`](17-OFlat.isAbsIntegrallyClosed.md#frag-65fb8671)
@@ -109,7 +110,7 @@ TODO(agent): one line saying what this block is.
     · exact ⟨b, .inr (by simp), by grw [h_eval, h_near, pow_succ']⟩
     · exact ⟨a, .inr h_root_a, by grw [h_eval, h_near, pow_succ']⟩
 ```
-<sub>`frag:3079670b` · L216–243 · uses [`IsAbsIntegrallyClosed`](../../../General/Algebra/AbsIntegrallyClosed.lean/02-frobPow-and-2-more.md#frag-bc7e9f28), [`OC`](../AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`OFlat`](03-FrobGal-and-5-more.md#frag-ad08605d)</sub>
+<sub>`frag:3079670b` · L216–243 · uses [`IsAbsIntegrallyClosed`](../../../General/Algebra/AbsIntegrallyClosed.lean/02-frobPow-and-2-more.md#frag-bc7e9f28), [`OC`](../AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`OFlat`](03-FrobGal-and-5-more.md#frag-ad08605d), [`exists_pow_eq`](../../../General/Algebra/AbsIntegrallyClosed.lean/06-exists_pow_eq.md#frag-21a745a1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

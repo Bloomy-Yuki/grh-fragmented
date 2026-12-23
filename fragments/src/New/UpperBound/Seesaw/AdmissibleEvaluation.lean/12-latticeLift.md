@@ -37,8 +37,11 @@ content_hash: 0d56c417fbf1
 
 **Depends on:**
 - [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`neighbourLift`](10-liftVector-and-4-more.md#frag-c347f80f)
+- [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`conjTranspose_latticeLift_mulVec_stackedStringMapFin`](13-conjTranspose_latticeLift_mulVec_stackedStringMapFin.md#frag-9540d362)
@@ -66,7 +69,7 @@ content_hash: 0d56c417fbf1
 def latticeLift : Matrix ((ι ⊕ ι'') × ι') (PairIndex X X'' × (X' ⊕ Unit)) (𝔸f E) :=
   D.neighbourLift P π u κ ⊗ₖ Y'.gradeZeroRowsᵀ
 ```
-<sub>`frag:5fa26a67` · L254–258 · uses [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`neighbourLift`](10-liftVector-and-4-more.md#frag-c347f80f)</sub>
+<sub>`frag:5fa26a67` · L254–258 · uses [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`neighbourLift`](10-liftVector-and-4-more.md#frag-c347f80f), [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

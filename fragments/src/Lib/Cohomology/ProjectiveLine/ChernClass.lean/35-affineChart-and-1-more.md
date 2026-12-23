@@ -40,6 +40,7 @@ content_hash: a4bba3b45d00
 - [`unimodularRow`, `projLineAlong`](24-projLinePow-and-3-more.md#frag-e88b8a30)
 - [`map`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`isUnit_fst_unimodularRow_map`](34-isUnit_fst_unimodularRow_map.md#frag-795afd6b)
+- [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`affinePt`](31-affinePt.md#frag-0cc300b2)
 - [`map_affinePt`](32-map_affinePt-and-2-more.md#frag-d94e30a7)
 
@@ -90,7 +91,7 @@ TODO(agent): one line saying what this block is.
 def basePt : (projLineAlong g).sections :=
   ⟨fun _ : C ↦ affinePt 1, fun {c d : C} (_ : c ⟶ d) ↦ by simp [map_affinePt]⟩
 ```
-<sub>`frag:8096d1eb` · L747–750 · uses [`projLineAlong`](24-projLinePow-and-3-more.md#frag-32d127c0), [`affinePt`](31-affinePt.md#frag-0cc300b2), [`map_affinePt`](32-map_affinePt-and-2-more.md#frag-d94e30a7)</sub>
+<sub>`frag:8096d1eb` · L747–750 · uses [`projLineAlong`](24-projLinePow-and-3-more.md#frag-32d127c0), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`affinePt`](31-affinePt.md#frag-0cc300b2), [`map_affinePt`](32-map_affinePt-and-2-more.md#frag-d94e30a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

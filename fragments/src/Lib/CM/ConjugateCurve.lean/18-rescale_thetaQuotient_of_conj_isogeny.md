@@ -37,7 +37,7 @@ content_hash: e81dd798ff11
 **Source:** [`src/Lib/CM/ConjugateCurve.lean` L451–482](../../../../../src/Lib/CM/ConjugateCurve.lean#L451-L482) · **File overview:** [ConjugateCurve.lean](README.md)
 
 **Depends on:**
-- [`PrimeSevenModEight`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
+- [`PrimeSevenModEight`, `QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`thetaQuotient`](02-thetaQuotient.md#frag-69d216d0)
 - [`exists_conj_isogeny_sections`](09-exists_conj_isogeny_sections.md#frag-2ad64c3e)
@@ -72,7 +72,7 @@ lemma rescale_thetaQuotient_of_conj_isogeny [PrimeSevenModEight d'] {C' D' : CML
     (h_isog : C'.IsIsogeny D'.periodPair (σ a) N) :
     rescale (σ a) (thetaQuotient D σ D') = thetaQuotient C σ C' ^ N := by
 ```
-<sub>`frag:bfcd411c` · L451–459 · uses [`PrimeSevenModEight`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`thetaQuotient`](02-thetaQuotient.md#frag-69d216d0)</sub>
+<sub>`frag:bfcd411c` · L451–459 · uses [`PrimeSevenModEight`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`thetaQuotient`](02-thetaQuotient.md#frag-69d216d0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +114,7 @@ TODO(agent): one line saying what this block is.
   rw [hθ, map_mul] at h_series
   exact mul_right_cancel₀ (ne_of_apply_ne (coeff 0) (by simp)) h_series
 ```
-<sub>`frag:4bf3f49b` · L461–482 · uses [`exists_conj_isogeny_sections`](09-exists_conj_isogeny_sections.md#frag-2ad64c3e), [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`theta_eq_zero_iff`](../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-89dca075), [`CMLattice.exists_eq_const_mul_twistedTranslate_theta`](17-CMLattice.exists_eq_const_mul_twistedTranslate_theta.md#frag-df21726c), [`comp_mul_mem_sections`](../Sigma/ThetaSections.lean/33-comp_mul_mem_sections.md#frag-c716ac1d), [`theta_mem`](../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-9c34ae63), [`taylorAtZero`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098) +4 more</sub>
+<sub>`frag:4bf3f49b` · L461–482 · uses [`exists_conj_isogeny_sections`](09-exists_conj_isogeny_sections.md#frag-2ad64c3e), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`theta_eq_zero_iff`](../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-89dca075), [`CMLattice.exists_eq_const_mul_twistedTranslate_theta`](17-CMLattice.exists_eq_const_mul_twistedTranslate_theta.md#frag-df21726c), [`comp_mul_mem_sections`](../Sigma/ThetaSections.lean/33-comp_mul_mem_sections.md#frag-c716ac1d), [`theta_mem`](../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-9c34ae63) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

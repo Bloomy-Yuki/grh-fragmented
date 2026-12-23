@@ -40,6 +40,7 @@ content_hash: 36ab61b3ead5
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Exchange.IsOrthoIntegral`](05-Exchange.IsOrthoIntegral.md#frag-44975a09)
 - [`snd_mem_Ô`, `conjTranspose_map_mul_map`](08-Exchange.isOrthoIntegral_hyperbolicSpace-and-4-more.md#frag-4b80f9c2)
+- [`mul`](09-mul.md#frag-49726327)
 
 **Used by:**
 - [`of_eq_submatrix_mul`](12-of_eq_submatrix_mul.md#frag-89667111)
@@ -88,7 +89,7 @@ TODO(agent): one line saying what this block is.
   subst h_eq
   exact h_cols.mul hC
 ```
-<sub>`frag:18c981b2` · L218–225 · uses [`Exchange.IsOrthoIntegral`](05-Exchange.IsOrthoIntegral.md#frag-44975a09), [`snd_mem_Ô`](08-Exchange.isOrthoIntegral_hyperbolicSpace-and-4-more.md#frag-4b80f9c2), [`conjTranspose_map_mul_map`](08-Exchange.isOrthoIntegral_hyperbolicSpace-and-4-more.md#frag-3494e9b2)</sub>
+<sub>`frag:18c981b2` · L218–225 · uses [`Exchange.IsOrthoIntegral`](05-Exchange.IsOrthoIntegral.md#frag-44975a09), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`snd_mem_Ô`](08-Exchange.isOrthoIntegral_hyperbolicSpace-and-4-more.md#frag-4b80f9c2), [`conjTranspose_map_mul_map`](08-Exchange.isOrthoIntegral_hyperbolicSpace-and-4-more.md#frag-3494e9b2), [`mul`](09-mul.md#frag-49726327)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

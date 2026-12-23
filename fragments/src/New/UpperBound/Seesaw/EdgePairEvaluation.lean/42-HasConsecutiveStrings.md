@@ -37,6 +37,7 @@ content_hash: 46d1aa75b2df
 
 **Depends on:**
 - [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`liftsNeighbours_middleDoubleLift`](../AdmissibleEvaluation.lean/25-liftsNeighbours_middleDoubleLift.md#frag-11d4cdc2) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
@@ -70,7 +71,7 @@ structure HasConsecutiveStrings (Y : Grading V N X s) (Y' : Grading V' N X' s')
   /-- The gradings `Y` and `Y'` have the same constant for the generic character. -/
   c_eq : Y'.genericConst = Y.genericConst
 ```
-<sub>`frag:5d321dd4` · L831–842 · uses [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435)</sub>
+<sub>`frag:5d321dd4` · L831–842 · uses [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

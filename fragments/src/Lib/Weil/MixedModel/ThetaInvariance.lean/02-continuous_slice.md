@@ -37,8 +37,10 @@ content_hash: 84707eacc881
 
 **Depends on:**
 - [`𝒮`, `ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`slice`](../ZeroTerm.lean/06-slice.md#frag-90eda251) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`zeroTerm`](../ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`lAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
@@ -64,7 +66,7 @@ lemma continuous_slice (f : 𝒮 V) : Continuous fun x : p → 𝔸 E ↦ D.slic
   change Continuous fun x : p → 𝔸 E ↦ D.zeroTerm (V.ϱ (D.lAdelic.mulVec x) f)
   fun_prop
 ```
-<sub>`frag:34098c54` · L84–91 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`slice`](../ZeroTerm.lean/06-slice.md#frag-90eda251), [`zeroTerm`](../ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`lAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0)</sub>
+<sub>`frag:34098c54` · L84–91 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`slice`](../ZeroTerm.lean/06-slice.md#frag-90eda251), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`zeroTerm`](../ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`lAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

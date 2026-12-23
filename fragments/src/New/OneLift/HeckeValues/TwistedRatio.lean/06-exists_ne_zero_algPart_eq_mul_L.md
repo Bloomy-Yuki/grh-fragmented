@@ -38,6 +38,9 @@ content_hash: dd63f737edaa
 
 **Depends on:**
 - [`HasLiftRank`, `rowLengthSum`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-ea839c44) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`algPart`, `trivialLift`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-ec21ebce) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -76,7 +79,7 @@ theorem exists_ne_zero_algPart_eq_mul_L (H : p.HasLiftRank n) :
       algPart H ϑ = A * (p.character * ϑ.toAutChar).L ({w : FinPlace D.E | D.IsChosen w} ∪ ϑ.Q)
         p.z := by
 ```
-<sub>`frag:51b3232f` · L180–190 · uses [`HasLiftRank`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-ea839c44), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`algPart`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-ec21ebce), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13)</sub>
+<sub>`frag:51b3232f` · L180–190 · uses [`HasLiftRank`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-ea839c44), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`algPart`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-ec21ebce), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +112,7 @@ TODO(agent): one line saying what this block is.
     _ = ‖scale‖ ^ 2 * C * (p.character * ϑ.toAutChar).L ({w | D.IsChosen w} ∪ ϑ.Q) p.z := by
         rw [h_norm_sq, L_inv_mul, mul_div_cancel_right₀ _ (pow_ne_zero _ h_level), ← mul_assoc]
 ```
-<sub>`frag:007d90eb` · L192–204 · uses [`exists_norm_sq_trivialLift_eq_mul_L`](02-exists_norm_sq_trivialLift_eq_mul_L.md#frag-3f5a7b94), [`vacuumScale`](../../../Derivatives/Vacuum/IntegralVacuum.lean/16-vacuumScale.md#frag-cad44361), [`jetScale`](../../../Derivatives/Vacuum/TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75), [`rowLengthSum`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-78055fc9), [`vacuumScale_pow_mul_pow_rowLengthSum_ne_zero`](03-cast_chosenGroupOrder_mul_denomBound_sq_ne_zero-and-5-more.md#frag-94e2ce02), [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137), [`algPart`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-ec21ebce), [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82) +3 more</sub>
+<sub>`frag:007d90eb` · L192–204 · uses [`exists_norm_sq_trivialLift_eq_mul_L`](02-exists_norm_sq_trivialLift_eq_mul_L.md#frag-3f5a7b94), [`vacuumScale`](../../../Derivatives/Vacuum/IntegralVacuum.lean/16-vacuumScale.md#frag-cad44361), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`jetScale`](../../../Derivatives/Vacuum/TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75), [`rowLengthSum`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-78055fc9), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`vacuumScale_pow_mul_pow_rowLengthSum_ne_zero`](03-cast_chosenGroupOrder_mul_denomBound_sq_ne_zero-and-5-more.md#frag-94e2ce02) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

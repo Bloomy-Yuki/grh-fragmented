@@ -37,6 +37,13 @@ content_hash: 4e3e5b3f3d30
 **Source:** [`src/Lib/Shimura/Uniformisation/TorusModel.lean` L478–489](../../../../../../src/Lib/Shimura/Uniformisation/TorusModel.lean#L478-L489) · **File overview:** [TorusModel.lean](README.md)
 
 **Depends on:**
+- [`_root_.New.ThetaTori.PeriodMap`](../../ThetaModuli/PELThetaTori.lean/13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ThetaObject.TorusModel`](02-ThetaObject.TorusModel.md#frag-8b62c300)
+- [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`lineBundle`](../../ThetaModuli/ThetaFamilyRigidity.lean/06-lineBundle.md#frag-37052a5c) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`IsTranslationLift`, `coordSection`](../../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-3a766c7c) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`isProjEmbedding`](../../ThetaModuli/ThetaFamilyRigidity.lean/07-isProjEmbedding.md#frag-27afe01b) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
@@ -70,7 +77,7 @@ lemma exists_isTranslationLift_of_dualLattice :
   fun b hb ↦
     ⟨m.card_nsmul_mem_of_mem_dualLattice b hb, m.exists_isTranslationLift_of_mem_dualLattice b hb⟩
 ```
-<sub>`frag:5e92ed85` · L478–489 · uses [`lineBundle`](../../ThetaModuli/ThetaFamilyRigidity.lean/06-lineBundle.md#frag-37052a5c), [`IsTranslationLift`](../../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-3a766c7c), [`coordSection`](../../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-c866a1c5), [`isProjEmbedding`](../../ThetaModuli/ThetaFamilyRigidity.lean/07-isProjEmbedding.md#frag-27afe01b), [`card_nsmul_mem_of_mem_dualLattice`](10-card_nsmul_mem_of_mem_dualLattice.md#frag-e5c6c0d0), [`exists_isTranslationLift_of_mem_dualLattice`](11-exists_isTranslationLift_of_mem_dualLattice.md#frag-4906e436)</sub>
+<sub>`frag:5e92ed85` · L478–489 · uses [`_root_.New.ThetaTori.PeriodMap`](../../ThetaModuli/PELThetaTori.lean/13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ThetaObject.TorusModel`](02-ThetaObject.TorusModel.md#frag-8b62c300), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`lineBundle`](../../ThetaModuli/ThetaFamilyRigidity.lean/06-lineBundle.md#frag-37052a5c) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

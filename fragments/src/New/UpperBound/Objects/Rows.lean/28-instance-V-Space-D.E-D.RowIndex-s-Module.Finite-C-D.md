@@ -37,17 +37,20 @@ content_hash: e184fc3a812b
 
 **Depends on:**
 - [`Φ`, `E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`paramW`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`principalForms`](17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a)
 - [`finite_levelSpace`](../../../../Lib/Adelic/AutomorphicForms/Cuspidality.lean/35-finite_levelSpace.md#frag-aeadde18) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`isCuspKernel_typeKernel_paramW`](27-isCuspKernel_typeKernel_paramW.md#frag-ce1d13af)
 - [`levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`chosenPlace`](../LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-d3217e5a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`isOpen_levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/22-isOpen_levelOf.md#frag-6ef8b3dc) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
+- [`HasGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -69,7 +72,7 @@ instance {V : Space D.E D.RowIndex s} : Module.Finite ℂ (D.principalForms V) :
 
 end RowKernel
 ```
-<sub>`frag:65164805` · L554–560 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`paramW`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`principalForms`](17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a) +5 more</sub>
+<sub>`frag:65164805` · L554–560 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`paramW`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

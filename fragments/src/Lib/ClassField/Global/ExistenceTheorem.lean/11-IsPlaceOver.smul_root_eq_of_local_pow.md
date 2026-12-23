@@ -49,7 +49,9 @@ content_hash: 51db1288637e
 - [`cyclotomicCharMod_eq_iff`](../../Places/DecompositionCyclotomic.lean/08-cyclotomicCharMod_eq_iff.md#frag-d39382d8) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`val_ideleAt_principalIdele`](04-idelesPowAt_one-and-2-more.md#frag-18b17d03)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_valuation`](../../GreenbergWiles/SplitPrimeReciprocity.lean/27-IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_v.md#frag-e40dfe21) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
+- [`grunwald`](../../Grunwald.lean/05-grunwald.md#frag-6589ee0b) · `src/Lib/ClassField/Grunwald.lean`
 <!-- /frag:links -->
 
 <a id="frag-399797f9"></a>

@@ -37,6 +37,8 @@ content_hash: 134a26a07543
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`unipotentChar`](../Setup.lean/33-ideleM-and-4-more.md#frag-7a11114f) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`ratToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732) · `src/New/Spanning/Unfolding/Setup.lean`
 
@@ -87,7 +89,7 @@ end New
 
 end FlagsAndCellRanks
 ```
-<sub>`frag:b84cf951` · L148–158 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`unipotentChar`](../Setup.lean/33-ideleM-and-4-more.md#frag-7a11114f), [`ratToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732)</sub>
+<sub>`frag:b84cf951` · L148–158 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`unipotentChar`](../Setup.lean/33-ideleM-and-4-more.md#frag-7a11114f), [`ratToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

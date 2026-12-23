@@ -51,6 +51,7 @@ content_hash: 00d4be6edfbe
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`WeylIndexFamily`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`weylNormSq_weylEval_permArray`](../../../../Lib/GLn/SchurModule/GramMatrix.lean/19-weylNormSq_weylEval_permArray.md#frag-8b3e974a) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 - [`weylEval`](../../../../Lib/GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-03f1f035) · `src/Lib/GLn/SchurModule/Basic.lean`
@@ -60,11 +61,14 @@ content_hash: 00d4be6edfbe
 - [`prod_q_chosenPlace`](../../../UpperBound/Objects/LiftChains.lean/22-prod_q_chosenPlace.md#frag-c8a69855) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`DescentPair.identityBlockIndicator`](../../../UpperBound/Objects/AuxiliaryPair.lean/30-DescentPair.identityBlockIndicator.md#frag-3b43d5d9) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`Parameters.sqrt_weylNormSq_schurJet_le_of_isVacuumCombination`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/34-Parameters.sqrt_weylNormSq_schurJet_le_of_isVacuumCombinatio.md#frag-e6f44517) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`charV_hasWeight`](../CharacterLift.lean/10-charW_hasWeight-and-2-more.md#frag-18cec6c5) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`Parameters.isVacuumCombination_of_isAdmissibleCombination`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/25-Parameters.isVacuumCombination_of_isAdmissibleCombination.md#frag-1970aaa1) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`isAdmissibleCombination_vacuumDatum`](../../../UpperBound/Kernels/ThetaLiftGauge.lean/20-isAdmissibleCombination_vacuumDatum.md#frag-ec36664c) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
+- [`isLiftWeight`](../CharacterLift.lean/09-isLiftWeight.md#frag-322bd1e4) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`Parameters.jetSizeBound`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/27-Parameters.jetSizeBound.md#frag-7877986f) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`schurGrowthExponent`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/32-schurGrowthExponent.md#frag-13e7afaa) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`diagramWeight`](../../../../Lib/GLn/SchurModule/Basic.lean/02-borelMul-and-9-more.md#frag-59c1a71c) · `src/Lib/GLn/SchurModule/Basic.lean`
+- [`LevelPlaces.levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/03-LevelPlaces.levelModulus.md#frag-5af2a258) · `src/Lib/General/Algebra/LevelModulus.lean`
 
 **Used by:**
 - [`New.Data.CriticalPair.norm_map_integralAlgebraicPart_le`](05-New.Data.CriticalPair.norm_map_integralAlgebraicPart_le.md#frag-6f7e660c)
@@ -132,7 +136,7 @@ TODO(agent): one line saying what this block is.
   simp [Parameters.jetSizeBound, schurGrowthExponent, diagramWeight,
     show (2 + 2 : ℝ) = 4 by norm_num]
 ```
-<sub>`frag:90e520ca` · L60–81 · uses [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82), [`weylNormSq`](../../../../Lib/GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e), [`WeylIndexFamily`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`weylNormSq_weylEval_permArray`](../../../../Lib/GLn/SchurModule/GramMatrix.lean/19-weylNormSq_weylEval_permArray.md#frag-8b3e974a), [`weylEval`](../../../../Lib/GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-03f1f035) +13 more</sub>
+<sub>`frag:90e520ca` · L60–81 · uses [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82), [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`weylNormSq`](../../../../Lib/GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e), [`WeylIndexFamily`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`weylNormSq_weylEval_permArray`](../../../../Lib/GLn/SchurModule/GramMatrix.lean/19-weylNormSq_weylEval_permArray.md#frag-8b3e974a) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

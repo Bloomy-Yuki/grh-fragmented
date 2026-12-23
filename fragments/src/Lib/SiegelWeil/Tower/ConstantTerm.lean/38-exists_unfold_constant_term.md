@@ -39,6 +39,7 @@ content_hash: ab66ce200774
 - [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`pairWeil`](../../../Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`𝔸`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -46,6 +47,7 @@ content_hash: ab66ce200774
 - [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`θ`](../../../Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`lineTerm`, `lineLevi`](../LineTerms.lean/02-lineRadical-and-2-more.md#frag-5e7b0e67) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`principalAdeleUnits`](../PrincipalIdeles.lean/02-principalAdeleUnits.md#frag-fae45d7a) · `src/Lib/SiegelWeil/Tower/PrincipalIdeles.lean`
 - [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`constTermAt`](03-constTermAt.md#frag-aac784e3)
@@ -99,7 +101,7 @@ lemma exists_unfold_constant_term :
         ∫ h : G E t', ∑' x : r' → E, constTermAt A (replicateCol Unit x) (F h) ∂V'.quotMeasure =
           c * integral ν Θ := by
 ```
-<sub>`frag:04dfc1b9` · L730–748 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`pairWeil`](../../../Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40) +7 more</sub>
+<sub>`frag:04dfc1b9` · L730–748 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`pairWeil`](../../../Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -158,7 +160,7 @@ end New.Exchange
 
 end
 ```
-<sub>`frag:48336143` · L750–788 · uses [`exists_integral_lineStabilizer`](31-exists_integral_lineStabilizer.md#frag-83b2614f), [`splittingLine`](23-splittingLine-and-1-more.md#frag-bbe38f7f), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`lineSum`](32-lineSum.md#frag-5dac7a25), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`lineSum_splittingLine`](33-lineSum_splittingLine.md#frag-be89abb3) +15 more</sub>
+<sub>`frag:48336143` · L750–788 · uses [`exists_integral_lineStabilizer`](31-exists_integral_lineStabilizer.md#frag-83b2614f), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`splittingLine`](23-splittingLine-and-1-more.md#frag-bbe38f7f), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`lineSum`](32-lineSum.md#frag-5dac7a25), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

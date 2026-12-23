@@ -37,10 +37,11 @@ content_hash: a4ea2804b7bb
 
 **Depends on:**
 - [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`torsionPoints`, `LatticeForm.thetaNorm`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 
 **Used by:**
-- [`formSpan_eq_normBall`](../../ThetaModuli/PELThetaTori.lean/55-formSpan_eq_normBall.md#frag-2fb028aa) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`formSpan_eq_normBall`](../../ThetaModuli/PELThetaTori.lean/55-formSpan_eq_normBall.md#frag-a0ffb851) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`mem_normBall`](12-mem_normBall.md#frag-f79cb8bf)
 - [`thetaShift_mem_normBall`](13-thetaShift_mem_normBall.md#frag-90c21d01)
 - [`exists_smul_thetaNorm_eq`](15-exists_smul_thetaNorm_eq.md#frag-7854ec3b)
@@ -50,6 +51,10 @@ content_hash: a4ea2804b7bb
 - [`exists_eq_smul_normBall`](19-exists_eq_smul_normBall.md#frag-475abc37)
 - [`finrank_reduction_eq`](20-finrank_reduction_eq.md#frag-b73a6926)
 - [`thetaNorm_lt_iff_coords`](21-thetaNorm_lt_iff_coords.md#frag-b00a0fdf)
+- [`range_aeval_thetaCoord_eq_normBall`](../RiemannRelation.lean/14-range_aeval_thetaCoord_eq_normBall.md#frag-2c57165f) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
+- [`isSmallForm_iff_forall_eval_map_eq_zero`](../RiemannRelation.lean/15-isSmallForm_iff_forall_eval_map_eq_zero.md#frag-a5549e24) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
+- [`isSmallForm_iff_forall_eval_map_eq_zero_of_ne_zero`](../RiemannRelation.lean/16-isSmallForm_iff_forall_eval_map_eq_zero_of_ne_zero.md#frag-d39a085f) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
+- [`isCutOutAt_reduction`](../RiemannRelation.lean/17-isCutOutAt_reduction.md#frag-7b5c1387) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 <!-- /frag:links -->
 
 <a id="frag-985d1b41"></a>
@@ -72,7 +77,7 @@ noncomputable def normBall (_ : HasGoodReduction B χ v r) (f : V → ℂ) :
       Submodule.comap ((LinearMap.proj 0 ∘ₗ B.thetaShift x).restrictScalars v.valuationSubring)
         (v.leSubmodule (B.thetaNorm v f))
 ```
-<sub>`frag:985d1b41` · L318–327 · uses [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94), [`torsionPoints`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66), [`LatticeForm.thetaNorm`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-8384c9a7)</sub>
+<sub>`frag:985d1b41` · L318–327 · uses [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`torsionPoints`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66), [`LatticeForm.thetaNorm`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-8384c9a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

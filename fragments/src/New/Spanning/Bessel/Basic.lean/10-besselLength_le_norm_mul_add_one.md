@@ -36,6 +36,8 @@ content_hash: fe1ddbb85829
 **Source:** [`src/New/Spanning/Bessel/Basic.lean` L134–136](../../../../../../src/New/Spanning/Bessel/Basic.lean#L134-L136) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
+- [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`besselLength`](02-besselLength.md#frag-39c24e8b)
 
 **Used by:**
@@ -56,7 +58,7 @@ lemma besselLength_le_norm_mul_add_one (hs : s ∈ besselS) :
     besselLength y ≤ ‖(s * y).val.val‖ + 1 :=
   csInf_le ⟨1, Set.forall_mem_range.mpr (by simp)⟩ ⟨⟨s, hs⟩, rfl⟩
 ```
-<sub>`frag:337f96e1` · L134–136 · uses [`besselLength`](02-besselLength.md#frag-39c24e8b)</sub>
+<sub>`frag:337f96e1` · L134–136 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`besselLength`](02-besselLength.md#frag-39c24e8b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -76,9 +76,11 @@ content_hash: 7ea683f039cb
 - [`exists_weylIndex_equiv`](30-exists_weylIndex_equiv.md#frag-70ec1fa7)
 - [`ClassEdges`](18-ClassEdges.md#frag-5d8d5fc9)
 - [`exists_schur_eq_map`](31-exists_schur_eq_map.md#frag-78a6024c)
+- [`localGL_rationalPart_mem_localIntGL`](24-localGL_rationalPart_mem_localIntGL.md#frag-808aba29)
 - [`p_mem_inducedPlace`](../MarkedPrimes.lean/12-IsSmallNonsplit.not_dvd_M_mul_N-and-3-more.md#frag-1fc03042) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`EdgeCoordinates`](../../ElementaryDivisors/ElementaryDivisorTheorem.lean/16-EdgeCoordinates.md#frag-a5e01c5a) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
 - [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`eq_of_origin_eq_of_mem_parahoric`](25-eq_of_origin_eq_of_mem_parahoric.md#frag-b51f4968)
 - [`classAut_levelX_zero_eq_bot`](../../Objects/Columns.lean/40-isBranchingMap_branching-and-1-more.md#frag-c5b7bca8) · `src/New/UpperBound/Objects/Columns.lean`
 - [`sourceFormOfValues`](33-sourceFormOfValues.md#frag-eba8d172)
 - [`letterRep`](../../ElementaryDivisors/TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
@@ -87,6 +89,7 @@ content_hash: 7ea683f039cb
 - [`levelSpace_ext_doubleCosets`](../../../../Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean/03-levelSpace_ext_doubleCosets.md#frag-7eda67fb) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 - [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`lastEntry`](../../Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d) · `src/New/UpperBound/Objects/Weights.lean`
+- [`heckeSplit_apply_rep`](26-heckeSplit_apply_rep.md#frag-edf7139d)
 - [`sourceFormOfValues_apply_rep`](34-sourceFormOfValues_apply_rep.md#frag-1795c095)
 - [`edgeHeckeOperator_apply`](../../ElementaryDivisors/ElementaryDivisorTheorem.lean/37-edgeHeckeOperator_apply.md#frag-72564aa0) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
 - [`Gf.ext`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -244,7 +247,7 @@ end New.Columns
 
 end TwistedHeckeType
 ```
-<sub>`frag:e7c8835c` · L837–922 · uses [`ceilLogLifts`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-ac035ab5), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`FinPlace.IsSplit`](../../../../Lib/Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`IsMarked.isSplit`](../MarkedPrimes.lean/23-IsMarked.natCast_mem_asIdeal-and-2-more.md#frag-84bfd4cb), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsMarked.valuation_natCast_eq_exp_neg_one`](../MarkedPrimes.lean/23-IsMarked.natCast_mem_asIdeal-and-2-more.md#frag-b72b5051), [`maxCompactAt`](../../../../Lib/Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) +47 more</sub>
+<sub>`frag:e7c8835c` · L837–922 · uses [`ceilLogLifts`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-ac035ab5), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`FinPlace.IsSplit`](../../../../Lib/Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`IsMarked.isSplit`](../MarkedPrimes.lean/23-IsMarked.natCast_mem_asIdeal-and-2-more.md#frag-84bfd4cb), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsMarked.valuation_natCast_eq_exp_neg_one`](../MarkedPrimes.lean/23-IsMarked.natCast_mem_asIdeal-and-2-more.md#frag-b72b5051), [`maxCompactAt`](../../../../Lib/Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) +50 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -46,11 +46,17 @@ content_hash: 819127f175d6
 - [`signedSpace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`New.G.inlLine`](08-New.G.inlLine.md#frag-40b9ca3e)
 - [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
+- [`move`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`archCoords`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-7ff2699d) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`New.Space.exists_isLastColumn`](11-New.Space.exists_isLastColumn.md#frag-5d05033a)
+- [`vecAtPoint`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G.adeleMatrix`](../../../../Lib/Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`mem_and_norm_le_of_vecAtPoint`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/20-mem_and_norm_le_of_vecAtPoint.md#frag-84aa236d) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`le_prod_opNorm`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/03-le_prod_opNorm.md#frag-47ede995) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`New.Space.IsLastColumn.norm_archCoords_one_le`](14-New.Space.IsLastColumn.norm_archCoords_one_le.md#frag-1775d1b5)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.Exchange.norm_poincare_period_sub_le`](25-New.Exchange.norm_poincare_period_sub_le.md#frag-f9f5fe4c)
 <!-- /frag:links -->
 
 <a id="frag-bae72d74"></a>
@@ -72,7 +78,7 @@ lemma New.Space.IsLastColumn.norm_archCoords_le {E n : Type} {s : n → ℤˣ} [
         ‖(((inlLine E s x)⁻¹ * γ * inlLine E s k).1 w : Matrix (n ⊕ Unit) (n ⊕ Unit) ℂ)‖) *
         Core.numInfPlaces E := by
 ```
-<sub>`frag:bae72d74` · L437–445 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`New.Space.IsLastColumn`](10-New.Space.IsLastColumn.md#frag-bb7ff28b), [`sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`signedSpace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`New.G.inlLine`](08-New.G.inlLine.md#frag-40b9ca3e) +1 more</sub>
+<sub>`frag:bae72d74` · L437–445 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`New.Space.IsLastColumn`](10-New.Space.IsLastColumn.md#frag-bb7ff28b), [`sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`signedSpace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`New.G.inlLine`](08-New.G.inlLine.md#frag-40b9ca3e) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +109,7 @@ TODO(agent): one line saying what this block is.
     (mem_and_norm_le_of_vecAtPoint y Zx y₀ g.adeleMatrix 1 (le_prod_opNorm g.1).2 vec_eq).2
   grw [norm_le, hy₀.norm_archCoords_one_le x, Nat.cast_one, one_mul]
 ```
-<sub>`frag:8c8e28ee` · L447–457 · uses [`sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`signedSpace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`New.G.inlLine`](08-New.G.inlLine.md#frag-40b9ca3e), [`New.Space.exists_isLastColumn`](11-New.Space.exists_isLastColumn.md#frag-5d05033a), [`mem_and_norm_le_of_vecAtPoint`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/20-mem_and_norm_le_of_vecAtPoint.md#frag-84aa236d), [`le_prod_opNorm`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/03-le_prod_opNorm.md#frag-47ede995)</sub>
+<sub>`frag:8c8e28ee` · L447–457 · uses [`sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`signedSpace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`New.G.inlLine`](08-New.G.inlLine.md#frag-40b9ca3e), [`New.Space.exists_isLastColumn`](11-New.Space.exists_isLastColumn.md#frag-5d05033a), [`vecAtPoint`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`G.adeleMatrix`](../../../../Lib/Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`archCoords`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-7ff2699d), [`mem_and_norm_le_of_vecAtPoint`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/20-mem_and_norm_le_of_vecAtPoint.md#frag-84aa236d) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

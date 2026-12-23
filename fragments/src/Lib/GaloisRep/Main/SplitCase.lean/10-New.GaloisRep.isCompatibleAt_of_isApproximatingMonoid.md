@@ -54,6 +54,10 @@ content_hash: 1b756336bfe3
 - [`HasJumpsAt`](../LocalConditions.lean/04-HasJumpsAt-and-1-more.md#frag-b7aa44d1) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`IsTraceLimit`](../../../PadicHodge/Limit/TraceLimit.lean/14-IsTraceLimit.md#frag-65ef39b6) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`IsApproximatingMonoid.tendstoUniformly`](../../Pseudocharacter/Pseudorepresentations.lean/14-IsApproximatingMonoid.tendstoUniformly.md#frag-2248d4f3) · `src/Lib/GaloisRep/Pseudocharacter/Pseudorepresentations.lean`
+- [`isGoodAt`](../../../PadicHodge/Limit/TraceLimit.lean/19-isGoodAt.md#frag-71493e2e) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`jumpsRelAt`](../../../PadicHodge/Limit/TraceLimit.lean/21-jumpsRelAt.md#frag-e085e74b) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`New.HasHeckePolyAt.isMonicOfDegree`](../Defs.lean/05-New.HasHeckePolyAt.isMonicOfDegree.md#frag-99170a14) · `src/Lib/GaloisRep/Main/Defs.lean`
+- [`polyKillsAt`](../../../PadicHodge/Limit/TraceLimit.lean/26-polyKillsAt.md#frag-64d91794) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`IsApproximatingMonoid.tendstoUniformly_eval`](../../Pseudocharacter/Pseudorepresentations.lean/16-IsApproximatingMonoid.tendstoUniformly_eval.md#frag-18681324) · `src/Lib/GaloisRep/Pseudocharacter/Pseudorepresentations.lean`
 
 **Used by:**
@@ -144,7 +148,7 @@ TODO(agent): one line saying what this block is.
     simpa [tr, d, mul_assoc, hc] using
       apx.tendstoUniformly_eval (c⁻¹ • .X 0 * .X 1) fun g ↦ ![d, tr g]
 ```
-<sub>`frag:08e5bdb3` · L343–368 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`HasJumpsAt`](../LocalConditions.lean/04-HasJumpsAt-and-1-more.md#frag-b7aa44d1), [`jumps`](../Defs.lean/03-jumps.md#frag-8d232b8e), [`IsTraceLimit`](../../../PadicHodge/Limit/TraceLimit.lean/14-IsTraceLimit.md#frag-65ef39b6), [`IsApproximatingMonoid.tendstoUniformly`](../../Pseudocharacter/Pseudorepresentations.lean/14-IsApproximatingMonoid.tendstoUniformly.md#frag-2248d4f3), [`IsApproximatingMonoid.tendstoUniformly_eval`](../../Pseudocharacter/Pseudorepresentations.lean/16-IsApproximatingMonoid.tendstoUniformly_eval.md#frag-18681324)</sub>
+<sub>`frag:08e5bdb3` · L343–368 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`HasJumpsAt`](../LocalConditions.lean/04-HasJumpsAt-and-1-more.md#frag-b7aa44d1), [`jumps`](../Defs.lean/03-jumps.md#frag-8d232b8e), [`IsTraceLimit`](../../../PadicHodge/Limit/TraceLimit.lean/14-IsTraceLimit.md#frag-65ef39b6), [`IsApproximatingMonoid.tendstoUniformly`](../../Pseudocharacter/Pseudorepresentations.lean/14-IsApproximatingMonoid.tendstoUniformly.md#frag-2248d4f3), [`isGoodAt`](../../../PadicHodge/Limit/TraceLimit.lean/19-isGoodAt.md#frag-71493e2e), [`jumpsRelAt`](../../../PadicHodge/Limit/TraceLimit.lean/21-jumpsRelAt.md#frag-e085e74b), [`New.HasHeckePolyAt.isMonicOfDegree`](../Defs.lean/05-New.HasHeckePolyAt.isMonicOfDegree.md#frag-99170a14) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,9 @@ content_hash: 1be5aa41da9d
 
 **Depends on:**
 - [`_root_.New.Data.FormTuples`](02-hookNumberMinus-and-5-more.md#frag-38540137)
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`SecondFactorClasses`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-ac4debb0) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -52,6 +55,7 @@ content_hash: 1be5aa41da9d
 - [`firstFactor`](19-firstFactor-and-1-more.md#frag-1945fb65)
 - [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`formTupleNormSq`](04-formTupleNormSq.md#frag-dfd7e8ef)
+- [`productForm`](../GluedLattices.lean/28-productForm.md#frag-5bd8c007) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`U.block`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-5aa2980e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`classAut`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`stdEmbFin`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-81629e7b) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -67,6 +71,7 @@ content_hash: 1be5aa41da9d
 - [`Rows.weylNormSq_deltaForm_le`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/15-Rows.weylNormSq_deltaForm_le.md#frag-6996225c) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`isOfFinOrder_level_char`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/34-isOfFinOrder_level_char.md#frag-60edef7d) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`weylNormSq_cartanProduct`](../../../../Lib/GLn/Dual.lean/34-weylNormSq_cartanProduct.md#frag-15fc4913) · `src/Lib/GLn/Dual.lean`
+- [`levelGroup`](../../../UpperBound/Objects/AuxiliaryPair.lean/10-levelGroup.md#frag-3a7ec2bd) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
 - [`normSqAt_glue_le`](43-normSqAt_glue_le.md#frag-0acd3f44)
@@ -96,7 +101,7 @@ lemma weylNormSq_evalForm_productForm_le (ζ : FormTuples j) (σ : ℂ ≃+* ℂ
         (firstFactor j 1 p.1 h) (ζ p))) ≤
       D.chosenGroupOrder ^ 2 * (exp (D.f * D.m * D.b * D.logB ^ 2) * formTupleNormSq σ ζ) := by
 ```
-<sub>`frag:a58c9670` · L775–788 · uses [`_root_.New.Data.FormTuples`](02-hookNumberMinus-and-5-more.md#frag-38540137), [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`SecondFactorClasses`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-ac4debb0), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) +9 more</sub>
+<sub>`frag:a58c9670` · L775–788 · uses [`_root_.New.Data.FormTuples`](02-hookNumberMinus-and-5-more.md#frag-38540137), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`SecondFactorClasses`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-ac4debb0), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -139,7 +144,7 @@ TODO(agent): one line saying what this block is.
         (mul_le_mul h_first h_second (weylNormSq_nonneg _) (exp_pos _).le)
         (mul_nonneg (weylNormSq_nonneg _) (weylNormSq_nonneg _)) (sq_nonneg _)
 ```
-<sub>`frag:6ad78873` · L790–812 · uses [`splittingV`](11-splittingV.md#frag-d6b1297e), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`U.block`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-5aa2980e), [`glueLattice`](14-glueLattice.md#frag-af6a45a4), [`classAut`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c) +19 more</sub>
+<sub>`frag:6ad78873` · L790–812 · uses [`splittingV`](11-splittingV.md#frag-d6b1297e), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) +23 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

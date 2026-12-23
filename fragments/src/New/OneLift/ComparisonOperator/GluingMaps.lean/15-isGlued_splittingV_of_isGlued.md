@@ -37,11 +37,16 @@ content_hash: 8a7e3cccc3aa
 
 **Depends on:**
 - [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
 - [`DividedLattice`](../GluedLattices.lean/16-DividedLattice.md#frag-3ebcc43a) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`splittingV`](11-splittingV.md#frag-d6b1297e)
+- [`_root_.New.LevelPlaces.chosenModulusSq`](../GluedLattices.lean/02-_root_.New.LevelPlaces.chosenModulusSq.md#frag-e5af91b1) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`IsGlued`](../GluedLattices.lean/26-IsGlued.md#frag-0919a024) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 
 **Used by:**
 - [`isGlued_glueLattice`](16-isGlued_glueLattice-and-1-more.md#frag-feb54f76)
@@ -65,7 +70,7 @@ lemma isGlued_splittingV_of_isGlued {ϑ' : D.Twist}
   -- the conditions on a lattice do not involve the twist, up to unfolding
   { hL with }
 ```
-<sub>`frag:e83f23b6` · L239–246 · uses [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`DividedLattice`](../GluedLattices.lean/16-DividedLattice.md#frag-3ebcc43a), [`splittingV`](11-splittingV.md#frag-d6b1297e)</sub>
+<sub>`frag:e83f23b6` · L239–246 · uses [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`DividedLattice`](../GluedLattices.lean/16-DividedLattice.md#frag-3ebcc43a) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

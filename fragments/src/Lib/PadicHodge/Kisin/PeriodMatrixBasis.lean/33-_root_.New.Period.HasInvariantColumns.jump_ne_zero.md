@@ -45,7 +45,8 @@ content_hash: 3a9fa69c461f
 - [`inv_mul_apply_of_isHodgeTateFrame`](../../Crystalline/HodgeTateJumps.lean/10-inv_mul_apply_of_isHodgeTateFrame.md#frag-3ec47f31) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [`isHodgeTateFrame_of_hodgeMatrix`](../../Crystalline/HodgeTateJumps.lean/05-isHodgeTateFrame_of_hodgeMatrix.md#frag-8d20cb00) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_map_eq_pow_smul_of_hasInvariantColumns`](36-exists_map_eq_pow_smul_of_hasInvariantColumns.md#frag-35750575)
 <!-- /frag:links -->
 
 <a id="frag-5ea9a2d6"></a>

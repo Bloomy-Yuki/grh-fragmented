@@ -38,6 +38,7 @@ content_hash: 7bcf4ff9a18f
 
 **Depends on:**
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`stdLevel.reduceFamily`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
@@ -80,7 +81,7 @@ lemma DescentPair.omega_fockDatum_eq_inv_prod_smul (k : stdLevel E r) {s : O.Cho
         (O.fockDatum ξ) =
       (∏ i : O.ChosenIndex, O.tamePart (O.chosenPlace i) (s i).val.det)⁻¹ • O.fockDatum ξ := by
 ```
-<sub>`frag:24ff4737` · L77–91 · uses [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`stdLevel.reduceFamily`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`pairThetaKernel`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-d5863ff0), [`liftResidue`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/39-liftResidue.md#frag-5c7cc126), [`firstBlockHom`](../../../UpperBound/Objects/AuxiliaryPair.lean/03-firstBlockHom.md#frag-d7a131f9), [`fockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-79b41f32)</sub>
+<sub>`frag:24ff4737` · L77–91 · uses [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`stdLevel.reduceFamily`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`pairThetaKernel`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-d5863ff0), [`liftResidue`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/39-liftResidue.md#frag-5c7cc126), [`firstBlockHom`](../../../UpperBound/Objects/AuxiliaryPair.lean/03-firstBlockHom.md#frag-d7a131f9) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +110,7 @@ TODO(agent): one line saying what this block is.
   change pairWeil O.W (stdSpace E n) O.charW O.charV ((1, k.val), 1, k'.val) (O.fockDatum ξ) = _
   rw [pairWeil_integrated_fin, h_fin, map_smul]
 ```
-<sub>`frag:81bb5b93` · L93–101 · uses [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`liftResidue`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/39-liftResidue.md#frag-5c7cc126), [`firstBlockHom`](../../../UpperBound/Objects/AuxiliaryPair.lean/03-firstBlockHom.md#frag-d7a131f9), [`pairWeil`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`charW`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-3aa37406), [`charV`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-da5efe5a), [`blockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-664f59f6) +4 more</sub>
+<sub>`frag:81bb5b93` · L93–101 · uses [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`liftResidue`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/39-liftResidue.md#frag-5c7cc126), [`firstBlockHom`](../../../UpperBound/Objects/AuxiliaryPair.lean/03-firstBlockHom.md#frag-d7a131f9), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`pairWeil`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`charW`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-3aa37406), [`charV`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-da5efe5a) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

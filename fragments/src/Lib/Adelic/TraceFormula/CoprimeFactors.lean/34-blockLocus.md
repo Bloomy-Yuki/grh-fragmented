@@ -37,6 +37,7 @@ content_hash: b327823191c7
 
 **Depends on:**
 - [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`charpolyLocus`](32-charpolyLocus.md#frag-2eb99d2c)
 
@@ -64,7 +65,7 @@ characteristic polynomials, up to scalars. -/
 def blockLocus (P p : (LocField w)[X]) (ε : Matrix n n (LocField w)) : Set (Gf E n) :=
   {y ∈ charpolyLocus n P | aeval (y.atPlace w).1 p = ε}
 ```
-<sub>`frag:727b2b11` · L517–523 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`charpolyLocus`](32-charpolyLocus.md#frag-2eb99d2c)</sub>
+<sub>`frag:727b2b11` · L517–523 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`charpolyLocus`](32-charpolyLocus.md#frag-2eb99d2c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

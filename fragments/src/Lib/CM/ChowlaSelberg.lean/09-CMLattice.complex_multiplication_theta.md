@@ -44,6 +44,8 @@ content_hash: aea0db6891b0
 - [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`CMLattice.IsComplexMultiplicationData`](08-CMLattice.IsComplexMultiplicationData.md#frag-8fe5d06b)
 - [`galConjugate`](../ConjugateCurve.lean/15-galConjugate.md#frag-288d0a40) · `src/Lib/CM/ConjugateCurve.lean`
+- [`CMLattice.exists_latticeModule_eq_scaledIdeal_sq`](06-CMLattice.exists_latticeModule_eq_scaledIdeal_sq.md#frag-5bf53b0b)
+- [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 - [`QuadField.mem_scaledIdeal`](../GoodReduction.lean/04-QuadField.mem_scaledIdeal.md#frag-24514f21) · `src/Lib/CM/GoodReduction.lean`
 - [`CMLattice.exists_finAdele_taylorVia_twistedTranslate_theta`](07-CMLattice.exists_finAdele_taylorVia_twistedTranslate_theta.md#frag-4b0da0e2)
 - [`QuadField.area_eq_of_eq_scaledIdeal`](../GoodReduction.lean/15-QuadField.area_eq_of_eq_scaledIdeal.md#frag-b3078424) · `src/Lib/CM/GoodReduction.lean`
@@ -125,7 +127,7 @@ TODO(agent): one line saying what this block is.
       exists_mul_mem_latticeModule := ⟨⟨𝔠.absNorm, Nat.pos_of_ne_zero hn⟩, h_multiple⟩
       taylorVia_twistedTranslate_theta := hβ }⟩
 ```
-<sub>`frag:451127b7` · L386–413 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`galConjugate`](../ConjugateCurve.lean/15-galConjugate.md#frag-288d0a40), [`QuadField.scaledIdeal`](../GoodReduction.lean/03-QuadField.scaledIdeal.md#frag-333f8d6b), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`QuadField.mem_scaledIdeal`](../GoodReduction.lean/04-QuadField.mem_scaledIdeal.md#frag-24514f21), [`CMLattice.exists_finAdele_taylorVia_twistedTranslate_theta`](07-CMLattice.exists_finAdele_taylorVia_twistedTranslate_theta.md#frag-4b0da0e2), [`QuadField.area_eq_of_eq_scaledIdeal`](../GoodReduction.lean/15-QuadField.area_eq_of_eq_scaledIdeal.md#frag-b3078424)</sub>
+<sub>`frag:451127b7` · L386–413 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`galConjugate`](../ConjugateCurve.lean/15-galConjugate.md#frag-288d0a40), [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20), [`QuadField.scaledIdeal`](../GoodReduction.lean/03-QuadField.scaledIdeal.md#frag-333f8d6b), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`CMLattice.exists_latticeModule_eq_scaledIdeal_sq`](06-CMLattice.exists_latticeModule_eq_scaledIdeal_sq.md#frag-5bf53b0b), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`QuadField.mem_scaledIdeal`](../GoodReduction.lean/04-QuadField.mem_scaledIdeal.md#frag-24514f21) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

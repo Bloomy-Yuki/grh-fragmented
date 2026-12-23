@@ -37,6 +37,8 @@ content_hash: 561e03d15e7f
 **Source:** [`src/Lib/Cohomology/Etale/BijectiveComparisons.lean` L828–895](../../../../../../src/Lib/Cohomology/Etale/BijectiveComparisons.lean#L828-L895) · **File overview:** [BijectiveComparisons.lean](README.md)
 
 **Depends on:**
+- [`Comparison`, `fibreProd.fst`, `fibreProd`, `cechFunctor`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`, `sigma`, `sigma.ι`, `cech.proj`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048)
 - [`freeAbMap`, `IsPointwiseSurjective`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`fibreProd.snd`, `pointMap`, `sigma.desc`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -44,15 +46,15 @@ content_hash: 561e03d15e7f
 - [`BijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/07-BijectiveUpTo.md#frag-ca460487) · `src/Lib/General/Algebra/LongExactSequences.lean`
 - [`pointMap_comp`](32-H.push_bijective_of_isIso-and-1-more.md#frag-4df56409)
 - [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`fibreProd.fst`, `fibreProd`, `cechFunctor`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-39828360) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`isPullback_fibreProd`](28-isPullback_fibreProd.md#frag-efdf03e0)
-- [`sigma`, `sigma.ι`, `cech.proj`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-aae3816d) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`IsBijective.precomp_of_bijective`](39-IsBijective.precomp_of_bijective.md#frag-00a3395d)
 - [`Comparison.bijective_iff_of_comm_sq`](../../../General/Algebra/LongExactSequences.lean/10-Comparison.bijective_iff_of_comm_sq-and-1-more.md#frag-0b085fb7) · `src/Lib/General/Algebra/LongExactSequences.lean`
 - [`map_pull_eq_pull_map`](../Basic.lean/41-map_pull_eq_pull_map.md#frag-9fdbbfc1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`New.Variety.H.sigma_bijective`](../../../General/Algebra/LongExactSequences.lean/26-New.Variety.H.sigma_bijective.md#frag-4325e827) · `src/Lib/General/Algebra/LongExactSequences.lean`
 - [`freeAb.hom_ext`](../Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`isPullback_iff`](27-isPullback_iff.md#frag-2edaca94)
 - [`bijectiveUpTo_of_cech_pred`](40-bijectiveUpTo_of_cech_pred.md#frag-c4aec608)
+- [`IsPointwiseSurjective.isCover`](25-IsPointwiseSurjective.isCover.md#frag-ce44b93e)
 
 **Used by:**
 - [`HasUniversalPoints.isBijective_of_isPullback`](44-HasUniversalPoints.isBijective_of_isPullback.md#frag-160257e9)
@@ -78,7 +80,7 @@ lemma isBijective_of_fibres (t : E ⟶ Y) (h_pb : IsPullback v p' (c.functor.whi
       c.IsBijective (freeAbMap (snd u (whiskerLeft c.functor (pointMap (t A x)))))) :
     c.IsBijective (freeAbMap v) := by
 ```
-<sub>`frag:02087eb1` · L828–835 · uses [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048), [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`fibreProd.snd`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4), [`pointMap`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9)</sub>
+<sub>`frag:02087eb1` · L828–835 · uses [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048), [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`fibreProd.snd`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4), [`pointMap`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -157,7 +159,7 @@ TODO(agent): one line saying what this block is.
     exact bijectiveUpTo_of_cech_pred h_sq hq.isCover hq'.isCover hv₁ fun m ↦
       ih (proj q m 0 ≫ q) (h_cech_pullback m) fun A z ↦ h_fib A _
 ```
-<sub>`frag:25d8ce2e` · L837–895 · uses [`allBijective_iff_forall_bijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/08-BijectiveUpTo.injective-and-2-more.md#frag-5c694ca6), [`BijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/07-BijectiveUpTo.md#frag-ca460487), [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048), [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`fibreProd.snd`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4), [`pointMap`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`pointMap_comp`](32-H.push_bijective_of_isIso-and-1-more.md#frag-4df56409), [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93) +15 more</sub>
+<sub>`frag:25d8ce2e` · L837–895 · uses [`allBijective_iff_forall_bijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/08-BijectiveUpTo.injective-and-2-more.md#frag-5c694ca6), [`BijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/07-BijectiveUpTo.md#frag-ca460487), [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048), [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`fibreProd.snd`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4), [`pointMap`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9) +19 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

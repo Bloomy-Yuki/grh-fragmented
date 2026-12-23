@@ -102,7 +102,7 @@ def zetaLinearSeries [DecidableEq n] (Ω : ℂˣ) (c : ℂ) (k : Fin (P.q₁ s))
   linearSeries fun y : NumberField.InfinitePlace (P.E s) × n ↦ if y.2 = j then
     Ω.val / P.q₁ s / P.areaScale * c * starRingEnd ℂ (Φ y.1 (P.ζ s ^ k.val)) else 0
 ```
-<sub>`frag:15b1f283` · L131–138 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`areaScale`](../TightFrames.lean/06-areaScale-and-2-more.md#frag-ef0e12ae), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b)</sub>
+<sub>`frag:15b1f283` · L131–138 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`areaScale`](../TightFrames.lean/06-areaScale-and-2-more.md#frag-ef0e12ae), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

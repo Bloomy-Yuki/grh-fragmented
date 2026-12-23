@@ -38,6 +38,7 @@ content_hash: 4f14ca04950f
 
 **Depends on:**
 - [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0)
+- [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`mul`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`landsIn_mul_opens_iff`, `IsHomogeneousCoords.landsIn_iff_isUnit`, `IsHomogeneousCoords.transition_eq_mul_inverse`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-79f62c33)
 
@@ -66,7 +67,7 @@ lemma isHomogeneousCoords_mul_prod (hv : L.IsHomogeneousCoords t v) {w : κ → 
     simp [hv.transition_eq_mul_inverse ha, hw.transition_eq_mul_inverse hb, mul_inverse_rev,
       mul_mul_mul_comm, mul_comm]
 ```
-<sub>`frag:be0d89f3` · L284–293 · uses [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0), [`mul`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c), [`landsIn_mul_opens_iff`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-79f62c33), [`IsHomogeneousCoords.landsIn_iff_isUnit`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-ad34876a), [`IsHomogeneousCoords.transition_eq_mul_inverse`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-8cccb936)</sub>
+<sub>`frag:be0d89f3` · L284–293 · uses [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`mul`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c), [`landsIn_mul_opens_iff`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-79f62c33), [`IsHomogeneousCoords.landsIn_iff_isUnit`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-ad34876a), [`IsHomogeneousCoords.transition_eq_mul_inverse`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-8cccb936)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

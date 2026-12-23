@@ -36,6 +36,7 @@ content_hash: ebae29d81be3
 **Source:** [`src/Lib/Shimura/ThetaModuli/PELThetaTori.lean` L185–201](../../../../../../src/Lib/Shimura/ThetaModuli/PELThetaTori.lean#L185-L201) · **File overview:** [PELThetaTori.lean](README.md)
 
 **Depends on:**
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
@@ -84,7 +85,7 @@ def IsGoodAt (w : Ideal (𝓞 E)) : Prop :=
     -- (e) a nonzero prime other than `w` also contains `p` and `β - b`
     ∃ v : FinPlace E, v ≠ w ∧ ↑p ∈ v.asIdeal ∧ D.β - b ∈ v.asIdeal
 ```
-<sub>`frag:5b7f7773` · L185–201 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
+<sub>`frag:5b7f7773` · L185–201 · uses [`PEL`](03-PEL.md#frag-2cefcf8f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

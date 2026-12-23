@@ -38,6 +38,7 @@ content_hash: 85ea9391fe45
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`closurePart`](04-closureIntegers-and-1-more.md#frag-13f1673d)
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Exchange.idemAdele`](../../../Adelic/Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.ext`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -68,7 +69,7 @@ lemma adeleMatrix_closurePart (g : G E s) :
   ext i k <;> by_cases h : i = k <;>
     simp [closurePart, componentOn, U.cutAt, cutGL, h]
 ```
-<sub>`frag:65f337c3` · L185–192 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`closurePart`](04-closureIntegers-and-1-more.md#frag-13f1673d), [`Exchange.idemAdele`](../../../Adelic/Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`Gf.ext`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b), [`Gf.componentOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/11-Gf.componentOn.md#frag-f99d22c0), [`cutGL`](../../../General/LinearAlgebra/IntegralLattices.lean/08-cutGL.md#frag-ed70c3ae)</sub>
+<sub>`frag:65f337c3` · L185–192 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`closurePart`](04-closureIntegers-and-1-more.md#frag-13f1673d), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Exchange.idemAdele`](../../../Adelic/Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`Gf.ext`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b), [`Gf.componentOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/11-Gf.componentOn.md#frag-f99d22c0), [`cutGL`](../../../General/LinearAlgebra/IntegralLattices.lean/08-cutGL.md#frag-ed70c3ae)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

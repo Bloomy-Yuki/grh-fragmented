@@ -39,6 +39,9 @@ content_hash: 6c4f54e214c3
 - [`Shape.MiddleIndex`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IndexNotBelow`, `eStarCols`](02-IndexNotBelow-and-2-more.md#frag-7503c273)
 - [`IsOrthogonalLift`](03-IsOrthogonalLift.md#frag-096cec27)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
 - [`IsOrthogonalLift.eq_mul_of_isotropicRows_mul_eq_zero`](../LinkLattice.lean/23-IsOrthogonalLift.eq_mul_of_isotropicRows_mul_eq_zero.md#frag-ab178763) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
@@ -70,7 +73,7 @@ lemma IsOrthogonalLift.apply_inl (hu : IsOrthogonalLift j γ v u) (i : IndexNotB
   exact ⟨fun a ↦ by simpa [Matrix.one_apply] using h_entry (inl a),
     fun b ↦ by simpa using h_entry (inr b)⟩
 ```
-<sub>`frag:87455be3` · L171–186 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IndexNotBelow`](02-IndexNotBelow-and-2-more.md#frag-7503c273), [`IsOrthogonalLift`](03-IsOrthogonalLift.md#frag-096cec27), [`eStarCols`](02-IndexNotBelow-and-2-more.md#frag-ab4aad06)</sub>
+<sub>`frag:87455be3` · L171–186 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IndexNotBelow`](02-IndexNotBelow-and-2-more.md#frag-7503c273), [`IsOrthogonalLift`](03-IsOrthogonalLift.md#frag-096cec27), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`eStarCols`](02-IndexNotBelow-and-2-more.md#frag-ab4aad06)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

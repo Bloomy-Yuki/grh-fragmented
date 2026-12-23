@@ -37,7 +37,10 @@ content_hash: 436d7729bffc
 
 **Depends on:**
 - [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`tendsto_sum_modelInner_heisenbergOp`](32-tendsto_sum_modelInner_heisenbergOp.md#frag-648317e1)
 
@@ -62,7 +65,7 @@ private noncomputable def ratSum (V : Space E n s) (u : Model (adelicHeisenberg 
     (fun S : Finset (n → E) ↦ ∑ γ ∈ S, modelInner u ∘L heisenbergOp (V.vecAtPoint γ))
     (tendsto_sum_modelInner_heisenbergOp V u)
 ```
-<sub>`frag:f806a92a` · L724–730 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`tendsto_sum_modelInner_heisenbergOp`](32-tendsto_sum_modelInner_heisenbergOp.md#frag-648317e1)</sub>
+<sub>`frag:f806a92a` · L724–730 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad), [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`tendsto_sum_modelInner_heisenbergOp`](32-tendsto_sum_modelInner_heisenbergOp.md#frag-648317e1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

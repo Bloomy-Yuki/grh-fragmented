@@ -39,7 +39,9 @@ content_hash: a14019f31ffc
 **Depends on:**
 - [`prodValuationRing`](06-prodValuationRing-and-3-more.md#frag-1f8121d6)
 - [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`killingPlaces`, `finiteValueSubring`](18-killingPlaces-and-1-more.md#frag-52a01d1e)
+- [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04)
 - [`denominator`, `numerator`](08-denominator-and-1-more.md#frag-a7bc9f5c)
 - [`fractionGraph`](10-fractionGraph.md#frag-a4f7a0b3)
 - [`isCoprime_denominator_numerator`](09-isCoprime_denominator_numerator.md#frag-a5759c92)
@@ -67,7 +69,7 @@ lemma mem_finiteValueSubring_iff {f : prodValuationRing (baseRingMap s ξ) ⟶ C
     ↑t ∈ finiteValueSubring z (⟨⟨⟦f⟧⟩, h_kill⟩ : killingPlaces z q C) ↔
       IsUnit (f (denominator t)) := by
 ```
-<sub>`frag:0169cec7` · L335–341 · uses [`prodValuationRing`](06-prodValuationRing-and-3-more.md#frag-1f8121d6), [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`killingPlaces`](18-killingPlaces-and-1-more.md#frag-52a01d1e), [`finiteValueSubring`](18-killingPlaces-and-1-more.md#frag-c989277f), [`denominator`](08-denominator-and-1-more.md#frag-a7bc9f5c)</sub>
+<sub>`frag:0169cec7` · L335–341 · uses [`prodValuationRing`](06-prodValuationRing-and-3-more.md#frag-1f8121d6), [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`killingPlaces`](18-killingPlaces-and-1-more.md#frag-52a01d1e), [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04), [`finiteValueSubring`](18-killingPlaces-and-1-more.md#frag-c989277f), [`denominator`](08-denominator-and-1-more.md#frag-a7bc9f5c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

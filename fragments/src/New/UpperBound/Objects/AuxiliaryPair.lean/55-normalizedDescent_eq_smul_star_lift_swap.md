@@ -38,6 +38,7 @@ content_hash: 74073f28230e
 
 **Depends on:**
 - [`FormV`](16-levelChar-and-1-more.md#frag-54a8c574)
+- [`DescentPair`](09-DescentPair.md#frag-37e6e5a8)
 - [`normalizedDescent`](21-normalizedDescent.md#frag-a4acd2ba)
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`columnCount`, `detExp`](12-columnCount-and-1-more.md#frag-b1f04adc)
@@ -64,6 +65,7 @@ content_hash: 74073f28230e
 - [`integral_mul_eq_classIntegral`](../../../../Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/18-integral_mul_eq_classIntegral.md#frag-b233fba0) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
 - [`isHCParam_paramV`](37-isHCParam_paramV.md#frag-200955cd)
 - [`classIntegral_eq_classSum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/11-classIntegral_eq_classSum.md#frag-ef2eef42) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`IsAutomorphic`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 
 **Used by:**
 - [`DescentPair.normalizedDescent_mul_eq_normalizedDescent_formAction`](../../../Determinant/Norms/AdjointThetaLift.lean/04-DescentPair.normalizedDescent_mul_eq_normalizedDescent_formA.md#frag-ec473cd1) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
@@ -93,7 +95,7 @@ lemma normalizedDescent_eq_smul_star_lift_swap (Ξ : O.FormV) :
       star (lift O.pairThetaKernel.swap (O.fockDatum (highestVector O.columnCount O.paramV))
         (star (ofAlgForm O.paramV 1 Ξ.val))) := by
 ```
-<sub>`frag:8d3de23a` · L1129–1139 · uses [`FormV`](16-levelChar-and-1-more.md#frag-54a8c574), [`normalizedDescent`](21-normalizedDescent.md#frag-a4acd2ba), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`columnCount`](12-columnCount-and-1-more.md#frag-b1f04adc), [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae), [`levelGroup`](10-levelGroup.md#frag-3a7ec2bd), [`Space.lift`](../../../../Lib/Weil/DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b), [`pairThetaKernel`](20-fockPoly-and-6-more.md#frag-d5863ff0) +4 more</sub>
+<sub>`frag:8d3de23a` · L1129–1139 · uses [`FormV`](16-levelChar-and-1-more.md#frag-54a8c574), [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`normalizedDescent`](21-normalizedDescent.md#frag-a4acd2ba), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`columnCount`](12-columnCount-and-1-more.md#frag-b1f04adc), [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae), [`levelGroup`](10-levelGroup.md#frag-3a7ec2bd), [`Space.lift`](../../../../Lib/Weil/DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -147,7 +149,7 @@ TODO(agent): one line saying what this block is.
 
 end New.DescentPair
 ```
-<sub>`frag:8c8b5b15` · L1141–1174 · uses [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`columnCount`](12-columnCount-and-1-more.md#frag-b1f04adc), [`highestVector`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-32a53e4a), [`paramV`](36-paramV.md#frag-01c13f1b), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`pairTheta`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +26 more</sub>
+<sub>`frag:8c8b5b15` · L1141–1174 · uses [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`columnCount`](12-columnCount-and-1-more.md#frag-b1f04adc), [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`highestVector`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-32a53e4a), [`paramV`](36-paramV.md#frag-01c13f1b), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`pairTheta`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0) +28 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

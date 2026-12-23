@@ -39,6 +39,7 @@ content_hash: 3dcb7cb8b083
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`idelesUnitOff`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`lineFinFactor`](06-lineFinFactor.md#frag-822461a9)
+- [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`idem_mul_mem_Ô`](../../../Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-e709dba6) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`mem_idelesUnitOff`](../../../ClassField/Places/Ideles.lean/03-locIdele_apply_self-and-9-more.md#frag-6309ca65) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`SplitTameChar.invOnUnits_mul_finPart_div_star_eq_one`](../../../ClassField/HeckeCharacter/TameModulus.lean/23-SplitTameChar.invOnUnits_mul_finPart_div_star_eq_one.md#frag-c7d9fa9c) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
@@ -64,7 +65,7 @@ lemma lineFinFactor_mul_finPart {u : (𝔸f E)ˣ} (hu : u ∈ idelesUnitOff ∅)
     (mem_idelesUnitOff.1 hu w (by simp)).le),
     mul_one, div_mul_eq_mul_div, 𝔠.invOnUnits_mul_finPart_div_star_eq_one hu]
 ```
-<sub>`frag:332de4f2` · L201–207 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idelesUnitOff`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1), [`lineFinFactor`](06-lineFinFactor.md#frag-822461a9), [`idem_mul_mem_Ô`](../../../Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-e709dba6), [`mem_idelesUnitOff`](../../../ClassField/Places/Ideles.lean/03-locIdele_apply_self-and-9-more.md#frag-6309ca65), [`SplitTameChar.invOnUnits_mul_finPart_div_star_eq_one`](../../../ClassField/HeckeCharacter/TameModulus.lean/23-SplitTameChar.invOnUnits_mul_finPart_div_star_eq_one.md#frag-c7d9fa9c)</sub>
+<sub>`frag:332de4f2` · L201–207 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idelesUnitOff`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1), [`lineFinFactor`](06-lineFinFactor.md#frag-822461a9), [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`idem_mul_mem_Ô`](../../../Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-e709dba6), [`mem_idelesUnitOff`](../../../ClassField/Places/Ideles.lean/03-locIdele_apply_self-and-9-more.md#frag-6309ca65), [`SplitTameChar.invOnUnits_mul_finPart_div_star_eq_one`](../../../ClassField/HeckeCharacter/TameModulus.lean/23-SplitTameChar.invOnUnits_mul_finPart_div_star_eq_one.md#frag-c7d9fa9c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

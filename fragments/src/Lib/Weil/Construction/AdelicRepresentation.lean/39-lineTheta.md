@@ -40,7 +40,8 @@ content_hash: 161cb6098255
 - [`WeilData`](../WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`signedSpace`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
-- [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`heisenbergOp`, `vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`exists_isThetaFunctional`](35-exists_isThetaFunctional.md#frag-15c689c1)
 
 **Used by:**
 - [`exists_isThetaFunctional_signedSpace`](40-exists_isThetaFunctional_signedSpace.md#frag-fd8c7fd9)
@@ -82,7 +83,7 @@ def lineTheta (c : ℤˣ) (a : 𝔸 E) : ℂ :=
   (signedSpace E fun _ ↦ c).exists_isThetaFunctional.choose
     (heisenbergOp (fun () ↦ a) IsVacuum.vacElem)
 ```
-<sub>`frag:d8377db7` · L862–885 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../WeilData.lean/03-WeilData.md#frag-4059d551), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`signedSpace`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696)</sub>
+<sub>`frag:d8377db7` · L862–885 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../WeilData.lean/03-WeilData.md#frag-4059d551), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`signedSpace`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696), [`exists_isThetaFunctional`](35-exists_isThetaFunctional.md#frag-15c689c1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

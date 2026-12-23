@@ -47,6 +47,7 @@ content_hash: 0200d8e6b3dd
 - [`IsSaturating`](../../Construction/FiniteMultiplier.lean/23-IsSaturating.md#frag-782e735a) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G.onHom_snd`](../WeilAction.lean/06-G.adeleMatrix_onHom-and-9-more.md#frag-950da0d0) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`IsSaturating.glMultiplier_transpose`](../../Construction/FiniteMultiplier.lean/41-glMultiplier_transposeGL-and-1-more.md#frag-c67e7705) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 
 **Used by:**
 - [`weilMatrixCoeff_mul`](../../../SiegelWeil/RallisInner/Doubling.lean/25-weilMatrixCoeff_mul.md#frag-86ecc3bc) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
@@ -110,7 +111,7 @@ TODO(agent): one line saying what this block is.
   rw [finMultiplier, h_sat.glMultiplier_transpose h_transpose, h_det, map_pow]
   rfl
 ```
-<sub>`frag:f9085e83` · L168–186 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`saturatingElem`](../../Construction/FiniteMultiplier.lean/32-saturatingElem.md#frag-6c2104cf), [`IsSaturating`](../../Construction/FiniteMultiplier.lean/23-IsSaturating.md#frag-782e735a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`G.onHom`](../Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551), [`G.onHom_snd`](../WeilAction.lean/06-G.adeleMatrix_onHom-and-9-more.md#frag-950da0d0), [`finMultiplier`](../../Construction/FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841)</sub>
+<sub>`frag:f9085e83` · L168–186 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`saturatingElem`](../../Construction/FiniteMultiplier.lean/32-saturatingElem.md#frag-6c2104cf), [`IsSaturating`](../../Construction/FiniteMultiplier.lean/23-IsSaturating.md#frag-782e735a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`G.onHom`](../Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551), [`G.onHom_snd`](../WeilAction.lean/06-G.adeleMatrix_onHom-and-9-more.md#frag-950da0d0), [`finMultiplier`](../../Construction/FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841), [`IsSaturating.glMultiplier_transpose`](../../Construction/FiniteMultiplier.lean/41-glMultiplier_transposeGL-and-1-more.md#frag-c67e7705)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

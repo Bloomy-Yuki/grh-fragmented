@@ -37,6 +37,8 @@ content_hash: 27afedbd0923
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`edgeMatrixCountBound`, `tupleAction`, `IsVerticalEdge`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-45578c8d) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`first`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-42265a57) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
@@ -51,6 +53,7 @@ content_hash: 27afedbd0923
 - [`IsSumOfRootsOfUnity`](../PathData.lean/27-IsSumOfRootsOfUnity.md#frag-f6b7d0d6) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`isSumOfRootsOfUnity_firstPointDatum`](16-isSumOfRootsOfUnity_firstPointDatum.md#frag-9abdb28f)
 - [`isOfFinOrder_edgeCharProd`](../PathData.lean/33-IsPathDatum.mono-and-6-more.md#frag-e59a1d90) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`mono`](../PathData.lean/28-zero-and-3-more.md#frag-d5228cc6) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`card_levelCosets_le`](26-card_levelCosets_le.md#frag-d1c1b397)
 
 **Used by:**
@@ -75,7 +78,7 @@ lemma isPathDatum_firstPathDatum (ϑ : D.MFoldTwist) :
     IsPathDatum (edgeMatrixCountBound ϑ ^ (2 * D.m)) (TwoGridPath.first D.m).edges
       (firstPathDatum ϑ) where
 ```
-<sub>`frag:9cc09314` · L735–742 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71), [`edgeMatrixCountBound`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-45578c8d), [`first`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-42265a57), [`firstPathDatum`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-7729e0cc)</sub>
+<sub>`frag:9cc09314` · L735–742 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71), [`edgeMatrixCountBound`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-45578c8d), [`first`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-42265a57), [`firstPathDatum`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-7729e0cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +122,7 @@ TODO(agent): one line saying what this block is.
       (isSumOfRootsOfUnity_firstPointDatum _).mul_left (isOfFinOrder_edgeCharProd _ _)
     exact h_sum.mono (by simpa using card_levelCosets_le)
 ```
-<sub>`frag:aba71ddf` · L744–767 · uses [`LevelCosets`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-de050567), [`columnPointDatum`](14-edgePointDatum-and-2-more.md#frag-d46970d6), [`tupleAction`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-5254e150), [`LevelCosets.family`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-764c9f55), [`columnPointDatum_congr`](15-columnPointDatum_congr.md#frag-8fc81056), [`mem_edges_first`](13-edges_column-and-1-more.md#frag-d5440262), [`firstPathDatum`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-7729e0cc), [`firstPointDatum`](14-edgePointDatum-and-2-more.md#frag-4b65adf9) +9 more</sub>
+<sub>`frag:aba71ddf` · L744–767 · uses [`LevelCosets`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-de050567), [`columnPointDatum`](14-edgePointDatum-and-2-more.md#frag-d46970d6), [`tupleAction`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-5254e150), [`LevelCosets.family`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-764c9f55), [`columnPointDatum_congr`](15-columnPointDatum_congr.md#frag-8fc81056), [`mem_edges_first`](13-edges_column-and-1-more.md#frag-d5440262), [`firstPathDatum`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-7729e0cc), [`firstPointDatum`](14-edgePointDatum-and-2-more.md#frag-4b65adf9) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

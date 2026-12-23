@@ -37,6 +37,8 @@ content_hash: 63ab7c9b55c3
 
 **Depends on:**
 - [`IsPotentiallyCrystalline`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`IsWeilPair`](../Basic.lean/06-IsWeilPair.md#frag-2704684d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`OverGp`](../Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`nearOne`](../Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`linearFrob`](../Basic.lean/12-jump-and-2-more.md#frag-070596fe) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
@@ -72,7 +74,7 @@ lemma baseChange_linearFrob (h' : IsPotentiallyCrystalline ρ') (f : T →ₗ[�
     (hf : ∀ᶠ g : Γ in nearOne Γ ⊔ pure s, ∀ x : T, f (ρ g x) = ρ' g (f x)) (x : Bmax ⊗[ℤ_[p]] T) :
     f.baseChange Bmax (linearFrob ρ s m x) = linearFrob ρ' s m (f.baseChange Bmax x) := by
 ```
-<sub>`frag:9243f7e0` · L452–463 · uses [`IsPotentiallyCrystalline`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`nearOne`](../Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`linearFrob`](../Basic.lean/12-jump-and-2-more.md#frag-070596fe)</sub>
+<sub>`frag:9243f7e0` · L452–463 · uses [`IsPotentiallyCrystalline`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`IsWeilPair`](../Basic.lean/06-IsWeilPair.md#frag-2704684d), [`OverGp`](../Basic.lean/02-OverGp.md#frag-ff0646e8), [`nearOne`](../Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`linearFrob`](../Basic.lean/12-jump-and-2-more.md#frag-070596fe)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +105,7 @@ TODO(agent): one line saying what this block is.
   | add y z _ _ hy hz => simp [hy, hz]
   | smul a y _ hy => simp [hy]
 ```
-<sub>`frag:4953bb04` · L465–475 · uses [`fixedPeriods.periodTensorMap_mem`](../Basic.lean/31-fixedPeriods.periodTensorMap_mem.md#frag-f15ed281), [`tensorAction_periodTensorMap`](../Basic.lean/28-tensorAction_periodTensorMap.md#frag-2ed3fb28), [`baseChange_eq_periodTensorMap`](../Basic.lean/27-baseChange_eq_periodTensorMap-and-1-more.md#frag-3df65cec)</sub>
+<sub>`frag:4953bb04` · L465–475 · uses [`IsPotentiallyCrystalline`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`fixedPeriods.periodTensorMap_mem`](../Basic.lean/31-fixedPeriods.periodTensorMap_mem.md#frag-f15ed281), [`tensorAction_periodTensorMap`](../Basic.lean/28-tensorAction_periodTensorMap.md#frag-2ed3fb28), [`baseChange_eq_periodTensorMap`](../Basic.lean/27-baseChange_eq_periodTensorMap-and-1-more.md#frag-3df65cec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

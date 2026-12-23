@@ -38,6 +38,7 @@ content_hash: 70d9a88a5a16
 
 **Depends on:**
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`BallBase`, `BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`positiveBall`, `formReflection`](07-positiveBall-and-1-more.md#frag-032484e8)
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -92,7 +93,7 @@ lemma exists_analyticFamily_positiveBall (e : (D.Index → ℂ) ≃L[ℂ] ℂ ×
         f.reflection b = formReflection H (star (e.symm (1, b))) ∧
         ⇑(f.torus b).realEquiv = ⇑(ballPeriod E e H (1, b)) := by
 ```
-<sub>`frag:5c47dbf0` · L591–609 · uses [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`positiveBall`](07-positiveBall-and-1-more.md#frag-032484e8), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsSignedFrameFor`](../AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-95f54f34), [`AnalyticFamily`](03-AnalyticFamily.md#frag-65703540), [`formReflection`](07-positiveBall-and-1-more.md#frag-1fc50b28), [`ballPeriod`](06-ballPeriod.md#frag-588d4eb2)</sub>
+<sub>`frag:5c47dbf0` · L591–609 · uses [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`positiveBall`](07-positiveBall-and-1-more.md#frag-032484e8), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsSignedFrameFor`](../AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-95f54f34), [`AnalyticFamily`](03-AnalyticFamily.md#frag-65703540), [`formReflection`](07-positiveBall-and-1-more.md#frag-1fc50b28) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -189,7 +190,7 @@ TODO(agent): one line saying what this block is.
       re_pos := h_pos }
   exact ⟨family, rfl, rfl, fun b hb ↦ by simp [family, x, hr_eq b hb, hQ, P, funext_iff]⟩
 ```
-<sub>`frag:670ecc74` · L611–687 · uses [`exists_form_along_ballPeriod`](12-exists_form_along_ballPeriod.md#frag-0f748173), [`positiveBall`](07-positiveBall-and-1-more.md#frag-032484e8), [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`ballPeriod`](06-ballPeriod.md#frag-588d4eb2), [`injective_of_re_pos`](13-_root_.Set.Nonempty.exists_retraction-and-1-more.md#frag-c92199d3) +14 more</sub>
+<sub>`frag:670ecc74` · L611–687 · uses [`exists_form_along_ballPeriod`](12-exists_form_along_ballPeriod.md#frag-0f748173), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`positiveBall`](07-positiveBall-and-1-more.md#frag-032484e8), [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`ballPeriod`](06-ballPeriod.md#frag-588d4eb2) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

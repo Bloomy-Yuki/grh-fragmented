@@ -37,8 +37,9 @@ content_hash: b3b390f7fb0f
 
 **Depends on:**
 - [`IsTest`, `TestRing`, `testIncl`, `locConstSpec`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-ee27562d) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`reprBy`, `liftCoeff`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsAcyclicOver`, `locConstClass`](06-locConstClass-and-1-more.md#frag-8232ecb0)
-- [`liftCoeff`, `reprBy`](../Basic.lean/03-H-and-9-more.md#frag-ea139dfe) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`Comparison.IsBijective`](../BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`isBijective_of_repr`](../BijectiveComparisons.lean/38-isBijective_of_repr.md#frag-f900ab5b) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`pointMap_id_bijective_of_fullyFaithful`](../BijectiveComparisons.lean/34-pointMap_id_bijective_of_fullyFaithful.md#frag-352fc80c) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
@@ -61,7 +62,7 @@ is, via q, the group of locally constant functions Spec B → Λ, and Hⁿ(T, Λ
 lemma IsAcyclicOver.of_bijective (hB : IsTest B) (hq : ∀ {C : TestRing}, Bijective (q C)) :
     IsAcyclicOver q Λ := by
 ```
-<sub>`frag:ccdd277e` · L400–403 · uses [`IsTest`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-ee27562d), [`TestRing`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d99cc31f), [`IsAcyclicOver`](06-locConstClass-and-1-more.md#frag-8232ecb0)</sub>
+<sub>`frag:ccdd277e` · L400–403 · uses [`IsTest`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-ee27562d), [`TestRing`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d99cc31f), [`testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`IsAcyclicOver`](06-locConstClass-and-1-more.md#frag-8232ecb0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ TODO(agent): one line saying what this block is.
   | zero => exact h_zero.surjective
   | succ n => exact fun x ↦ ⟨0, (h_van n).elim _ x⟩ -- the target group is trivial
 ```
-<sub>`frag:f8b09141` · L405–419 · uses [`testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`liftCoeff`](../Basic.lean/03-H-and-9-more.md#frag-ea139dfe), [`locConstSpec`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-2f1fbf2e), [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`isBijective_of_repr`](../BijectiveComparisons.lean/38-isBijective_of_repr.md#frag-f900ab5b), [`pointMap_id_bijective_of_fullyFaithful`](../BijectiveComparisons.lean/34-pointMap_id_bijective_of_fullyFaithful.md#frag-352fc80c), [`isBijective_reprBy_iff`](../BijectiveComparisons.lean/37-isBijective_reprBy_iff.md#frag-32a93106) +1 more</sub>
+<sub>`frag:f8b09141` · L405–419 · uses [`testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`liftCoeff`](../Basic.lean/03-H-and-9-more.md#frag-ea139dfe), [`locConstSpec`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-2f1fbf2e), [`Comparison.IsBijective`](../BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048), [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`isBijective_of_repr`](../BijectiveComparisons.lean/38-isBijective_of_repr.md#frag-f900ab5b), [`pointMap_id_bijective_of_fullyFaithful`](../BijectiveComparisons.lean/34-pointMap_id_bijective_of_fullyFaithful.md#frag-352fc80c) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

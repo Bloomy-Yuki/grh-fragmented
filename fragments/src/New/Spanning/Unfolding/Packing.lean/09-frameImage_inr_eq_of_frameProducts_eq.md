@@ -38,6 +38,8 @@ content_hash: ab923fc0a1fd
 
 **Depends on:**
 - [`G`, `frameProducts`, `ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.MiddleIndex`, `Shape.BesselIndex`, `Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -65,7 +67,7 @@ lemma frameImage_inr_eq_of_frameProducts_eq {g : S.G E} {a : Fin (𝔰.ϱ + 1)}
       frameImage (g : Matrix 𝔰.BesselIndex 𝔰.BesselIndex E) (Sum.inr i) a =
         frameImage 1 (Sum.inr i) a := by
 ```
-<sub>`frag:2f940c49` · L155–162 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
+<sub>`frag:2f940c49` · L155–162 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +121,7 @@ TODO(agent): one line saying what this block is.
   · exact sub_eq_zero.1 (congr_fun h_middle j)
   · exact sub_eq_zero.1 (h_dual i)
 ```
-<sub>`frag:312bf8b7` · L164–197 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783), [`eq_zero_of_ratMiddle_form_eq_zero`](../Terms.lean/11-eq_zero_of_ratMiddle_form_eq_zero.md#frag-0e883dcf)</sub>
+<sub>`frag:312bf8b7` · L164–197 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783), [`eq_zero_of_ratMiddle_form_eq_zero`](../Terms.lean/11-eq_zero_of_ratMiddle_form_eq_zero.md#frag-0e883dcf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

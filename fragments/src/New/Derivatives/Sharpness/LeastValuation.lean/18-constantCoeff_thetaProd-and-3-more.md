@@ -49,6 +49,7 @@ content_hash: ab2be560859b
 - [`isUnit_of_rescale_thetaProd_eq`](../Couplings.lean/25-isUnit_of_rescale_thetaProd_eq.md#frag-9c10361e) · `src/New/Derivatives/Sharpness/Couplings.lean`
 - [`constantCoeff_scaledThetaProd`](25-constantCoeff_scaledThetaProd.md#frag-babe4e1a)
 - [`leastValLE_zero_of_span`](31-leastValLE_zero_of_span.md#frag-d2bf53ad)
+- [`leastValLE_six_of_isCouplingFamily`](../Couplings.lean/28-leastValLE_six_of_isCouplingFamily.md#frag-00d7c6a0) · `src/New/Derivatives/Sharpness/Couplings.lean`
 - [`leastValLE_twelve_of_split`](../Cases.lean/26-leastValLE_twelve_of_split.md#frag-4f3017c6) · `src/New/Derivatives/Sharpness/Cases.lean`
 - [`leastValLE_six_of_isNearPair`](../Cases.lean/29-leastValLE_six_of_isNearPair.md#frag-8abd0ad4) · `src/New/Derivatives/Sharpness/Cases.lean`
 <!-- /frag:links -->

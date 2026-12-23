@@ -38,10 +38,14 @@ content_hash: 642dce71f6b4
 
 **Depends on:**
 - [`ChoiceIndex`, `firstFactorChar`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`firstFactorPairing`, `firstFactor`](19-firstFactor-and-1-more.md#frag-b7b67ff2)
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`firstFactorScale`](17-firstFactorScale.md#frag-be822ea9)
 - [`thirdExchangeLeftSide`](../ThreeExchanges.lean/21-thirdExchangeLeftSide.md#frag-ab6be91e) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`splittingV`](11-splittingV.md#frag-d6b1297e)
@@ -52,6 +56,7 @@ content_hash: 642dce71f6b4
 - [`kernelClassSum`](../GluedLattices.lean/15-kernelClassSum.md#frag-211fbfc6) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
 - [`kernelClassSum_smul`](../GluedForms.lean/02-kernelClassSum_smul.md#frag-774d027a) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`DividedSplitting.stackOverGenScalar`](../GluedLattices.lean/20-DividedSplitting.stackOverGenScalar.md#frag-66a06a9c) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 
 **Used by:**
 - [`exists_mul_firstFactorPairing_eq`](22-exists_mul_firstFactorPairing_eq.md#frag-3c37914b)
@@ -71,7 +76,7 @@ the class sum over `U(V″)` whose multiple by a number is the twist-free functi
 lemma firstFactorPairing_eq_mul_thirdExchangeLeftSide (i : ChoiceIndex j) (g : G D.E (D.signsW j)) :
     firstFactorPairing j ϑ i g = firstFactorScale j * thirdExchangeLeftSide ϑ j i g := by
 ```
-<sub>`frag:36f7fc7e` · L289–292 · uses [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`firstFactorPairing`](19-firstFactor-and-1-more.md#frag-b7b67ff2), [`firstFactorScale`](17-firstFactorScale.md#frag-be822ea9), [`thirdExchangeLeftSide`](../ThreeExchanges.lean/21-thirdExchangeLeftSide.md#frag-ab6be91e)</sub>
+<sub>`frag:36f7fc7e` · L289–292 · uses [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`firstFactorPairing`](19-firstFactor-and-1-more.md#frag-b7b67ff2) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +105,7 @@ TODO(agent): one line saying what this block is.
   exact (congrArg (kernelClassSum (D.descentPair ϑ j) (firstFactorChar ϑ j) _ _ · g) h_star).trans
     (kernelClassSum_smul (O := D.descentPair ϑ j) ..)
 ```
-<sub>`frag:22c349ec` · L294–302 · uses [`splittingV`](11-splittingV.md#frag-d6b1297e), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`firstFactor`](19-firstFactor-and-1-more.md#frag-1945fb65), [`firstFactorScale`](17-firstFactorScale.md#frag-be822ea9), [`leftSideSeries`](../LineCoordinates.lean/17-leftSideSeries.md#frag-3d372ead), [`thirdExchangeLeftSide_eq_kernelClassSum`](../ThreeExchanges.lean/30-thirdExchangeLeftSide_eq_kernelClassSum.md#frag-06ef3576) +5 more</sub>
+<sub>`frag:22c349ec` · L294–302 · uses [`splittingV`](11-splittingV.md#frag-d6b1297e), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

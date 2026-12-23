@@ -36,11 +36,11 @@ content_hash: 43dee176e5ec
 **Source:** [`src/New/Spanning/Bessel/Basic.lean` L884–922](../../../../../../src/New/Spanning/Bessel/Basic.lean#L884-L922) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
-- [`Shape.MiddleIndex`, `Shape.BesselIndex`, `Shape.k`, `Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.MiddleIndex`, `Shape.BesselIndex`, `Shape.Form`, `Shape.k`, `Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`isotropicFramePair`](43-framePair-and-1-more.md#frag-9d469b50)
 - [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`volU`, `sphereDensity`](../../../../Lib/DiscreteSeries/Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-19d58a2e) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
 
 **Used by:**
@@ -168,7 +168,7 @@ def linkMatrix : Matrix (𝔰.MiddleIndex ⊕ 𝔰.MiddleIndex) 𝔰.BesselIndex
   let m (x : T.G) : Matrix 𝔰.MiddleIndex 𝔰.BesselIndex R := x.val.val.toRows₂.toRows₁
   (m 1).fromRows (m γ⁻¹)
 ```
-<sub>`frag:44245809` · L884–890 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4)</sub>
+<sub>`frag:44245809` · L884–890 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -196,7 +196,7 @@ def link : Submodule R (𝔰.MiddleIndex ⊕ 𝔰.MiddleIndex → R) :=
 
 end LinkDefs
 ```
-<sub>`frag:6833494d` · L893–900 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`isotropicFramePair`](43-framePair-and-1-more.md#frag-9d469b50), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`linkMatrix`](#frag-44245809)</sub>
+<sub>`frag:6833494d` · L893–900 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`isotropicFramePair`](43-framePair-and-1-more.md#frag-9d469b50), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`linkMatrix`](#frag-44245809)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

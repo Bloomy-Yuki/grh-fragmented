@@ -39,6 +39,7 @@ content_hash: db9e0c6befc8
 
 **Depends on:**
 - [`integers`](03-integers.md#frag-6a44d18c)
+- [`IntegralPlace`](02-IntegralPlace.md#frag-6b7ab891)
 - [`modulus_inv`](../../../General/Measure/QuadricDisintegration.lean/16-modulus_inv-and-3-more.md#frag-817ffb30) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`one_le_genIndex`](../../../General/Measure/HaarModulus.lean/22-one_le_genIndex.md#frag-e581f745) · `src/Lib/General/Measure/HaarModulus.lean`
 
@@ -68,7 +69,7 @@ theorem modulus_le_volume {u : Aˣ} {S : Set A} (h_mul_mem : ∀ r ∈ P.integer
   calc P.modulus u = volume {x | u⁻¹.1 * x ∈ P.integers} := by simp [modulus_inv]
     _ ≤ volume S := measure_mono fun x hx ↦ by simpa using h_mul_mem _ hx
 ```
-<sub>`frag:9c2cb9f2` · L175–179 · uses [`integers`](03-integers.md#frag-6a44d18c), [`modulus_inv`](../../../General/Measure/QuadricDisintegration.lean/16-modulus_inv-and-3-more.md#frag-817ffb30)</sub>
+<sub>`frag:9c2cb9f2` · L175–179 · uses [`integers`](03-integers.md#frag-6a44d18c), [`IntegralPlace`](02-IntegralPlace.md#frag-6b7ab891), [`modulus_inv`](../../../General/Measure/QuadricDisintegration.lean/16-modulus_inv-and-3-more.md#frag-817ffb30)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +92,7 @@ TODO(agent): one line saying what this block is.
 theorem modulus_le_one (u : Aˣ) (hu_mem : u.val ∈ integers) : P.modulus u ≤ 1 := by
   simp [modulus_eq_inv_genIndex, one_le_genIndex hu_mem]
 ```
-<sub>`frag:c52ab941` · L182–184 · uses [`integers`](03-integers.md#frag-6a44d18c), [`one_le_genIndex`](../../../General/Measure/HaarModulus.lean/22-one_le_genIndex.md#frag-e581f745)</sub>
+<sub>`frag:c52ab941` · L182–184 · uses [`integers`](03-integers.md#frag-6a44d18c), [`IntegralPlace`](02-IntegralPlace.md#frag-6b7ab891), [`one_le_genIndex`](../../../General/Measure/HaarModulus.lean/22-one_le_genIndex.md#frag-e581f745)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

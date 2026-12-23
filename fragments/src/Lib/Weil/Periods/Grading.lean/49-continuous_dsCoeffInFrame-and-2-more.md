@@ -40,7 +40,8 @@ content_hash: f4bd0098d0d4
 
 **Depends on:**
 - [`IsHermitianInvolution`](../../../General/LinearAlgebra/HermitianMatrices.lean/14-IsHermitianInvolution-and-2-more.md#frag-1992e3b3) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
-- [`HCParam.dsCoeffInFrame`, `DiscreteSeries.frameEquiv`](48-DiscreteSeries.SignFrame-and-2-more.md#frag-65b8abbd)
+- [`HCParam.dsCoeffInFrame`, `DiscreteSeries.frameEquiv`, `DiscreteSeries.SignFrame`](48-DiscreteSeries.SignFrame-and-2-more.md#frag-65b8abbd)
+- [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`measurePreserving_haarU`](../../../DiscreteSeries/Haar/CayleyChart.lean/32-measurePreserving_haarU.md#frag-929ee95d) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
 - [`USign`, `U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
@@ -68,7 +69,7 @@ omit [IsHermitianInvolution J] in
 theorem continuous_dsCoeffInFrame : Continuous l.dsCoeffInFrame := by
   fun_prop [HCParam.dsCoeffInFrame]
 ```
-<sub>`frag:d109fc47` · L837–840 · uses [`IsHermitianInvolution`](../../../General/LinearAlgebra/HermitianMatrices.lean/14-IsHermitianInvolution-and-2-more.md#frag-1992e3b3), [`HCParam.dsCoeffInFrame`](48-DiscreteSeries.SignFrame-and-2-more.md#frag-65b8abbd)</sub>
+<sub>`frag:d109fc47` · L837–840 · uses [`IsHermitianInvolution`](../../../General/LinearAlgebra/HermitianMatrices.lean/14-IsHermitianInvolution-and-2-more.md#frag-1992e3b3), [`HCParam.dsCoeffInFrame`](48-DiscreteSeries.SignFrame-and-2-more.md#frag-65b8abbd), [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ lemma DiscreteSeries.measurePreserving_frameEquiv : MeasurePreserving (frameEqui
   -- the bijection is g ↦ p⁻¹ g p by definition, and it scales the form by 1
   measurePreserving_haarU p.matrix⁻¹ p.matrix 1 _ (by simp [p.gram_eq]) (fun _ ↦ rfl)
 ```
-<sub>`frag:f0358ab3` · L843–847 · uses [`DiscreteSeries.frameEquiv`](48-DiscreteSeries.SignFrame-and-2-more.md#frag-cc231da6), [`measurePreserving_haarU`](../../../DiscreteSeries/Haar/CayleyChart.lean/32-measurePreserving_haarU.md#frag-929ee95d)</sub>
+<sub>`frag:f0358ab3` · L843–847 · uses [`DiscreteSeries.frameEquiv`](48-DiscreteSeries.SignFrame-and-2-more.md#frag-cc231da6), [`DiscreteSeries.SignFrame`](48-DiscreteSeries.SignFrame-and-2-more.md#frag-e5f6f948), [`measurePreserving_haarU`](../../../DiscreteSeries/Haar/CayleyChart.lean/32-measurePreserving_haarU.md#frag-929ee95d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

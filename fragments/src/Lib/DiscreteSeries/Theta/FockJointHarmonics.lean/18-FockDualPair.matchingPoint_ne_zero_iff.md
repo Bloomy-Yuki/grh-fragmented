@@ -38,6 +38,8 @@ content_hash: 8a161eba0ec0
 
 **Depends on:**
 - [`FockDualPair.matchingPoint`](17-FockDualPair.matchingPoint.md#frag-a51e14e1)
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 
 **Used by:**
@@ -60,7 +62,7 @@ theorem FockDualPair.matchingPoint_ne_zero_iff (r : R) (c : C) :
     T.matchingPoint l l' (T.varEquiv (r, c)) ≠ 0 ↔ T.IsMatchedPair l l' r c := by
   rw [matchingPoint, Equiv.symm_apply_apply, ite_ne_right_iff, and_iff_left one_ne_zero]
 ```
-<sub>`frag:7a8560dc` · L451–455 · uses [`FockDualPair.matchingPoint`](17-FockDualPair.matchingPoint.md#frag-a51e14e1), [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61)</sub>
+<sub>`frag:7a8560dc` · L451–455 · uses [`FockDualPair.matchingPoint`](17-FockDualPair.matchingPoint.md#frag-a51e14e1), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

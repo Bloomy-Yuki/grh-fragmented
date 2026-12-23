@@ -44,6 +44,7 @@ content_hash: a072a8d5686e
 - [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`Lift.AdicBasis`](../../../General/Algebra/AdicCompletion.lean/34-Lift.AdicBasis.md#frag-02bfae41) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`Amax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`Amax.nonempty_adicBasis`](../../PeriodRings/CrystallineRings.lean/51-Amax.nonempty_adicBasis.md#frag-66cb43ca) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`IsTraceLimit`](14-IsTraceLimit.md#frag-65ef39b6)
 - [`groupRingHom`](../CrystallineLimit.lean/07-groupRingHom-and-1-more.md#frag-c0454a84) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`New.GaloisRep.eventually_trace_sub_sum_mem_closedBall`](07-New.GaloisRep.eventually_trace_sub_sum_mem_closedBall.md#frag-6f4b03ed)
@@ -74,7 +75,7 @@ lemma _root_.New.Period.nonempty_adicBasis_span_natCast (p : ℕ) [ThePrime p] :
   rw [← PadicInt.maximalIdeal_eq_span_p]
   exact nonempty_adicBasis _ PadicInt.maximalIdeal_eq_span_p
 ```
-<sub>`frag:5b6a5579` · L540–549 · uses [`PadicIso`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`_root_.New.GalRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`Lift.AdicBasis`](../../../General/Algebra/AdicCompletion.lean/34-Lift.AdicBasis.md#frag-02bfae41), [`Amax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d)</sub>
+<sub>`frag:5b6a5579` · L540–549 · uses [`PadicIso`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`_root_.New.GalRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`Lift.AdicBasis`](../../../General/Algebra/AdicCompletion.lean/34-Lift.AdicBasis.md#frag-02bfae41), [`Amax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +103,7 @@ lemma eventually_norm_trace_sub_le (h : IsTraceLimit r A F a ρ) {ε : ℝ} (hε
   simpa using eventually_trace_sub_sum_mem_closedBall (b := 1) (r := r) (ρ := ρ)
     (by simpa using h.tendstoUniformly_trace) hε
 ```
-<sub>`frag:3b20e854` · L552–559 · uses [`IsTraceLimit`](14-IsTraceLimit.md#frag-65ef39b6), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`groupRingHom`](../CrystallineLimit.lean/07-groupRingHom-and-1-more.md#frag-c0454a84), [`New.GaloisRep.eventually_trace_sub_sum_mem_closedBall`](07-New.GaloisRep.eventually_trace_sub_sum_mem_closedBall.md#frag-6f4b03ed)</sub>
+<sub>`frag:3b20e854` · L552–559 · uses [`IsTraceLimit`](14-IsTraceLimit.md#frag-65ef39b6), [`_root_.New.GalRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`groupRingHom`](../CrystallineLimit.lean/07-groupRingHom-and-1-more.md#frag-c0454a84), [`New.GaloisRep.eventually_trace_sub_sum_mem_closedBall`](07-New.GaloisRep.eventually_trace_sub_sum_mem_closedBall.md#frag-6f4b03ed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

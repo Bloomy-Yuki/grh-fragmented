@@ -36,10 +36,10 @@ content_hash: 8d0f32d2db08
 **Source:** [`src/Lib/Cohomology/Etale/FilteredLimits.lean` L333–369](../../../../../../src/Lib/Cohomology/Etale/FilteredLimits.lean#L333-L369) · **File overview:** [FilteredLimits.lean](README.md)
 
 **Depends on:**
+- [`TestRing`, `testIncl`, `locConstCoeff`, `locConstSpec`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d99cc31f) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsAcyclicOver`, `locConstClass`](06-locConstClass-and-1-more.md#frag-8232ecb0)
+- [`reprBy`, `freeAb`, `H.map`, `H`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCohomEquiv`, `Comparison.id`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`locConstCoeff`, `TestRing`, `locConstSpec`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`freeAb`, `H.map`, `H`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`bijective_const_of_isDomain`](08-bijective_const_of_isDomain.md#frag-f5027527)
 - [`map_locConstClass`](07-map_locConstClass.md#frag-19eeb415)
 - [`Comparison.bijective_iff_of_comm_sq`](../../../General/Algebra/LongExactSequences.lean/10-Comparison.bijective_iff_of_comm_sq-and-1-more.md#frag-0b085fb7) · `src/Lib/General/Algebra/LongExactSequences.lean`
@@ -64,7 +64,7 @@ lemma IsAcyclicOver.isCohomEquiv (hB : IsDomain B) (hB' : IsDomain B') (u : T' �
     (hT : IsAcyclicOver q Λ) (hT' : IsAcyclicOver q' Λ) :
     IsCohomEquiv (locConstCoeff Λ) (freeAb.map u) := by
 ```
-<sub>`frag:790b0c83` · L333–339 · uses [`IsAcyclicOver`](06-locConstClass-and-1-more.md#frag-8232ecb0), [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd)</sub>
+<sub>`frag:790b0c83` · L333–339 · uses [`TestRing`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d99cc31f), [`IsAcyclicOver`](06-locConstClass-and-1-more.md#frag-8232ecb0), [`testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +113,7 @@ TODO(agent): one line saying what this block is.
     exact ⟨fun x₁ x₂ _ ↦ (h_triv x₁).trans (h_triv x₂).symm,
       fun y ↦ ⟨0, (map_zero _).trans (h_triv' y).symm⟩⟩
 ```
-<sub>`frag:f8106f9b` · L341–369 · uses [`locConstClass`](06-locConstClass-and-1-more.md#frag-547fd957), [`bijective_const_of_isDomain`](08-bijective_const_of_isDomain.md#frag-f5027527), [`H.map`](../Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`TestRing`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d99cc31f), [`locConstSpec`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-2f1fbf2e), [`map_locConstClass`](07-map_locConstClass.md#frag-19eeb415) +3 more</sub>
+<sub>`frag:f8106f9b` · L341–369 · uses [`locConstClass`](06-locConstClass-and-1-more.md#frag-547fd957), [`TestRing`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d99cc31f), [`testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`bijective_const_of_isDomain`](08-bijective_const_of_isDomain.md#frag-f5027527), [`H.map`](../Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: c97678db9936
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Shape.BesselIndex`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsBesselFunction`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/31-IsBesselFunction.md#frag-99a04f6a) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -80,7 +81,7 @@ def RealPlace.HasSchurBound (W : 𝔰.G₁ → EuclideanSpace ℂ I)
       -- (c) Schur's bound for short words, at the price of `B ^ 2` for each letter
       (w.length ≤ 2 * 𝔰.n ^ 2 → SchurLe (V w) (ENNReal.ofReal (B ^ (2 * w.length)) * D))
 ```
-<sub>`frag:c2c54f64` · L990–1010 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsBesselFunction`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/31-IsBesselFunction.md#frag-99a04f6a), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`SchurLe`](52-InCut-and-4-more.md#frag-2451b393)</sub>
+<sub>`frag:c2c54f64` · L990–1010 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsBesselFunction`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/31-IsBesselFunction.md#frag-99a04f6a), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`SchurLe`](52-InCut-and-4-more.md#frag-2451b393)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -44,6 +44,8 @@ content_hash: 69123a9ae9a4
 - [`greenTau_eq`](../../Green/TauFunctions.lean/22-greenTau_eq.md#frag-1d8722c4) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`rankPart_greenCuspidal_pow`](../../Green/TauFunctions.lean/21-rankPart_greenCuspidal_pow.md#frag-1e5f3abe) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`lift_brauerLift_pow_of_forall_eq_one`](09-lift_brauerLift_pow_of_forall_eq_one.md#frag-200248dd)
+- [`Lift.mul`](../CosetDescent.lean/17-Lift.mul.md#frag-d0d7f481) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
+- [`Lift.rankPart_mulMoebius_mul_constOne`](../CosetDescent.lean/19-Lift.rankPart_mulMoebius_mul_constOne.md#frag-5ab530a6) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 
 **Used by:**
 - [`evalGL_labelChar_map`](12-evalGL_labelChar_map.md#frag-bbcb4358)
@@ -107,7 +109,7 @@ TODO(agent): one line saying what this block is.
     exact (lift_brauerLift_pow_of_forall_eq_one T h_gal h_roots _).rankPart_mulMoebius_mul_constOne
   simpa using h_lift_P.mul h_lift_c
 ```
-<sub>`frag:dba69319` · L471–487 · uses [`IsLabel.induction_irreducible_mul`](../../Green/TauFunctions.lean/27-IsLabel.induction_irreducible_mul.md#frag-17c05de3), [`Lift`](../CosetDescent.lean/02-galActionGL-and-5-more.md#frag-c51b8421), [`labelChar`](../../Green/TauFunctions.lean/07-labelChar.md#frag-98ba994b), [`labelChar_eq_greenTau`](../../Green/TauFunctions.lean/16-charName_symm_apply-and-3-more.md#frag-94708712), [`greenTau_eq`](../../Green/TauFunctions.lean/22-greenTau_eq.md#frag-1d8722c4), [`rankPart_greenCuspidal_pow`](../../Green/TauFunctions.lean/21-rankPart_greenCuspidal_pow.md#frag-1e5f3abe), [`lift_brauerLift_pow_of_forall_eq_one`](09-lift_brauerLift_pow_of_forall_eq_one.md#frag-200248dd)</sub>
+<sub>`frag:dba69319` · L471–487 · uses [`IsLabel.induction_irreducible_mul`](../../Green/TauFunctions.lean/27-IsLabel.induction_irreducible_mul.md#frag-17c05de3), [`Lift`](../CosetDescent.lean/02-galActionGL-and-5-more.md#frag-c51b8421), [`labelChar`](../../Green/TauFunctions.lean/07-labelChar.md#frag-98ba994b), [`labelChar_eq_greenTau`](../../Green/TauFunctions.lean/16-charName_symm_apply-and-3-more.md#frag-94708712), [`greenTau_eq`](../../Green/TauFunctions.lean/22-greenTau_eq.md#frag-1d8722c4), [`rankPart_greenCuspidal_pow`](../../Green/TauFunctions.lean/21-rankPart_greenCuspidal_pow.md#frag-1e5f3abe), [`lift_brauerLift_pow_of_forall_eq_one`](09-lift_brauerLift_pow_of_forall_eq_one.md#frag-200248dd), [`Lift.mul`](../CosetDescent.lean/17-Lift.mul.md#frag-d0d7f481) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

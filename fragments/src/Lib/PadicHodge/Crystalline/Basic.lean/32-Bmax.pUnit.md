@@ -40,6 +40,7 @@ content_hash: 5631a23f31c4
 - [`BPlus`, `Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 
 **Used by:**
+- [`Bmax.coe_pUnit`](33-Bmax.coe_pUnit.md#frag-4ba7108c)
 - [`exists_tate_twist_unit`](34-exists_tate_twist_unit.md#frag-61ca678f)
 - [`linearFrob_twist_cyclotomicGp`](../Regularity.lean/20-linearFrob_twist_cyclotomicGp.md#frag-57f4a90e) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 <!-- /frag:links -->

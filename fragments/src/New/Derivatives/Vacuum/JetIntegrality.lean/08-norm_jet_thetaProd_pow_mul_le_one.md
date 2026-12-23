@@ -38,6 +38,7 @@ content_hash: 66ce5c5d93ba
 
 **Depends on:**
 - [`multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/28-multiSeriesRing.md#frag-4926773d) · `src/Lib/CM/Integrality/LogTheta.lean`
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`jet`](../../../../Lib/GLn/SchurModule/Basic.lean/02-borelMul-and-9-more.md#frag-96a560b4) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`CMLattice.thetaProd`](../../FormalGroup/Resolution.lean/09-CMLattice.thetaProd.md#frag-ed2c8c31) · `src/New/Derivatives/FormalGroup/Resolution.lean`
 - [`norm_jet_le_one_of_pderiv_mem`](02-norm_jet_le_one_of_pderiv_mem.md#frag-b5e83287)
@@ -78,7 +79,7 @@ end New
 
 end ProductJetIntegrality
 ```
-<sub>`frag:ac7834ed` · L213–232 · uses [`multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/28-multiSeriesRing.md#frag-4926773d), [`jet`](../../../../Lib/GLn/SchurModule/Basic.lean/02-borelMul-and-9-more.md#frag-96a560b4), [`CMLattice.thetaProd`](../../FormalGroup/Resolution.lean/09-CMLattice.thetaProd.md#frag-ed2c8c31), [`norm_jet_le_one_of_pderiv_mem`](02-norm_jet_le_one_of_pderiv_mem.md#frag-b5e83287), [`norm_constantCoeff_le_of_mem_jetRing`](06-norm_constantCoeff_le_of_mem_jetRing.md#frag-ede801cd), [`pderiv_mem_jetRing`](07-pderiv_mem_jetRing.md#frag-fb9f0974), [`thetaProd_mem_jetRing`](05-mem_jetRing_of_mem_multiSeriesRing-and-4-more.md#frag-b23cc063), [`mem_jetRing_of_mem_multiSeriesRing`](05-mem_jetRing_of_mem_multiSeriesRing-and-4-more.md#frag-69e3ecff)</sub>
+<sub>`frag:ac7834ed` · L213–232 · uses [`multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/28-multiSeriesRing.md#frag-4926773d), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`jet`](../../../../Lib/GLn/SchurModule/Basic.lean/02-borelMul-and-9-more.md#frag-96a560b4), [`CMLattice.thetaProd`](../../FormalGroup/Resolution.lean/09-CMLattice.thetaProd.md#frag-ed2c8c31), [`norm_jet_le_one_of_pderiv_mem`](02-norm_jet_le_one_of_pderiv_mem.md#frag-b5e83287), [`norm_constantCoeff_le_of_mem_jetRing`](06-norm_constantCoeff_le_of_mem_jetRing.md#frag-ede801cd), [`pderiv_mem_jetRing`](07-pderiv_mem_jetRing.md#frag-fb9f0974), [`thetaProd_mem_jetRing`](05-mem_jetRing_of_mem_multiSeriesRing-and-4-more.md#frag-b23cc063) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

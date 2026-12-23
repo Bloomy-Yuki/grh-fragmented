@@ -38,6 +38,10 @@ content_hash: 030006277fb9
 **Depends on:**
 - [`IsConjApart`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-1779e506) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`chosenPlace`](../LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-d3217e5a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`q_eq_levelPrime`](../../../Derivatives/Field/ChosenPlaces.lean/05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-c0e96e76) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`isChosen_star_iff`](26-isChosen_star_iff-and-1-more.md#frag-0d8924e0)
 
@@ -71,7 +75,7 @@ instance isConjApart_chosenPlace : IsConjApart D.chosenPlace where
     rintro ⟨i, w, hw, hw_mem⟩ ⟨i', w', hw', hw'_mem⟩ (rfl : star w = w')
     exact (D.isChosen_star_iff hw_mem).1 hw' hw
 ```
-<sub>`frag:1e00254d` · L526–538 · uses [`IsConjApart`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-1779e506), [`chosenPlace`](../LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-d3217e5a), [`q_eq_levelPrime`](../../../Derivatives/Field/ChosenPlaces.lean/05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-c0e96e76), [`isChosen_star_iff`](26-isChosen_star_iff-and-1-more.md#frag-0d8924e0)</sub>
+<sub>`frag:1e00254d` · L526–538 · uses [`IsConjApart`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-1779e506), [`chosenPlace`](../LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-d3217e5a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`q_eq_levelPrime`](../../../Derivatives/Field/ChosenPlaces.lean/05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-c0e96e76), [`isChosen_star_iff`](26-isChosen_star_iff-and-1-more.md#frag-0d8924e0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

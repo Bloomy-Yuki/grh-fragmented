@@ -37,6 +37,7 @@ content_hash: a68b91d67046
 
 **Depends on:**
 - [`Space.adelicPoints`](10-Space.adelicPoints.md#frag-9c32b299)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
@@ -70,7 +71,7 @@ noncomputable def Space.ratPoints (Z : Submodule E (n → E)) : AddSubgroup (V.a
     rintro x ⟨γ, hγ, hx⟩
     exact ⟨-γ, neg_mem hγ, by simp [hx]⟩
 ```
-<sub>`frag:52e72eb6` · L245–255 · uses [`Space.adelicPoints`](10-Space.adelicPoints.md#frag-9c32b299), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35)</sub>
+<sub>`frag:52e72eb6` · L245–255 · uses [`Space.adelicPoints`](10-Space.adelicPoints.md#frag-9c32b299), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

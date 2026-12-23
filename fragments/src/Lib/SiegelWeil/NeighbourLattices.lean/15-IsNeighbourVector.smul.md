@@ -37,6 +37,7 @@ content_hash: ee581fd60315
 
 **Depends on:**
 - [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc)
+- [`FinPlace`, `𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`singleAdele`](../../Adelic/Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -66,7 +67,7 @@ lemma IsNeighbourVector.smul (hx : IsNeighbourVector w x) {c : LocField w} (hc :
     have hc_mem : singleAdele w c ∈ Ô E := singleAdele_mem_Ô hc.le
     simpa using mul_mem hc_mem (mul_mem (star_mem_Ô hc_mem) hx.norm_mem)
 ```
-<sub>`frag:a5e2b7fa` · L305–313 · uses [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc), [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`singleAdele`](../../Adelic/Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab), [`Ô`](../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`singleAdele_mem_Ô`](02-mem_O-_of_eq_zero_of_ne-and-4-more.md#frag-377403c5), [`star_mem_Ô`](../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2)</sub>
+<sub>`frag:a5e2b7fa` · L305–313 · uses [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`singleAdele`](../../Adelic/Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab), [`Ô`](../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`singleAdele_mem_Ô`](02-mem_O-_of_eq_zero_of_ne-and-4-more.md#frag-377403c5), [`star_mem_Ô`](../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

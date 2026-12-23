@@ -37,6 +37,7 @@ content_hash: 0eec604a8b26
 
 **Depends on:**
 - [`LocField`, `ResField`, `LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
 - [`coe_reduceGL`](../../../Adelic/TraceFormula/LineStabiliser.lean/12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-6c348bf5) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
@@ -92,7 +93,7 @@ others to 0. -/
 def residueOrZero (x : LocField w) : ResField w :=
   if h : v x ≤ 1 then residue (LocInt w) ⟨x, h⟩ else 0
 ```
-<sub>`frag:cb87abc0` · L180–185 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8)</sub>
+<sub>`frag:cb87abc0` · L180–185 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +117,7 @@ TODO(agent): one line saying what this block is.
 abbrev residueKer (z : Matrix m n (LocField w)) : Submodule (ResField w) (n → ResField w) :=
   (z.map residueOrZero).mulVecLin.ker
 ```
-<sub>`frag:e4c1f500` · L188–191 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`residueOrZero`](#frag-cb87abc0)</sub>
+<sub>`frag:e4c1f500` · L188–191 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`residueOrZero`](#frag-cb87abc0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

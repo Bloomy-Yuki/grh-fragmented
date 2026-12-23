@@ -37,6 +37,7 @@ content_hash: 724d340dc36b
 
 **Depends on:**
 - [`Shape.besselGraph`](03-Shape.besselGraph.md#frag-60b751c4)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`isClosed_of_entries_eq_one`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/30-isClosed_of_entries_eq_one.md#frag-6c501c31) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`mem_besselU`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-aff91f5c) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
@@ -55,7 +56,7 @@ TODO(agent): one line saying what this block is.
 instance : IsClosed (SetLike.coe 𝔰.besselGraph) :=
   (isClosed_of_entries_eq_one mem_besselU).preimage (by fun_prop)
 ```
-<sub>`frag:7a17d3d8` · L66–67 · uses [`Shape.besselGraph`](03-Shape.besselGraph.md#frag-60b751c4), [`isClosed_of_entries_eq_one`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/30-isClosed_of_entries_eq_one.md#frag-6c501c31), [`mem_besselU`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-aff91f5c)</sub>
+<sub>`frag:7a17d3d8` · L66–67 · uses [`Shape.besselGraph`](03-Shape.besselGraph.md#frag-60b751c4), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`isClosed_of_entries_eq_one`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/30-isClosed_of_entries_eq_one.md#frag-6c501c31), [`mem_besselU`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-aff91f5c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -77,7 +78,7 @@ TODO(agent): one line saying what this block is.
 instance : SecondCountableTopology 𝔰.besselGraph :=
   TopologicalSpace.Subtype.secondCountableTopology (SetLike.coe 𝔰.besselGraph)
 ```
-<sub>`frag:70a40bd8` · L70–71 · uses [`Shape.besselGraph`](03-Shape.besselGraph.md#frag-60b751c4)</sub>
+<sub>`frag:70a40bd8` · L70–71 · uses [`Shape.besselGraph`](03-Shape.besselGraph.md#frag-60b751c4), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

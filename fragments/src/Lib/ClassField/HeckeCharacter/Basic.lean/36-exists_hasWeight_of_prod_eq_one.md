@@ -38,6 +38,7 @@ content_hash: fdc9e3c96ff0
 
 **Depends on:**
 - [`FinPlace`, `𝔸f`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`reduceAt`](../../../Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`AutChar`](03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73)
@@ -74,7 +75,7 @@ lemma exists_hasWeight_of_prod_eq_one (hS : ∀ w : FinPlace E, w ∉ S → ψ w
         ∏ w ∈ S, ψ w (reduceAt w ⟨algebraMap E (𝔸f E) u, hu⟩) = 1) :
     ∃ μ : AutChar E, HasWeight μ e ψ := by
 ```
-<sub>`frag:7a5359f4` · L651–658 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduceAt`](../../../Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1), [`AutChar`](03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`AutChar.HasWeight`](08-AutChar.HasWeight.md#frag-fff010f2)</sub>
+<sub>`frag:7a5359f4` · L651–658 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduceAt`](../../../Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1), [`AutChar`](03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`AutChar.HasWeight`](08-AutChar.HasWeight.md#frag-fff010f2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +120,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨μ, hμ, -⟩ := exists_hasWeight (e := e) ((coeHom ℂ).comp χ) h_rat_ℂ hS h_formula
   exact ⟨μ, hμ⟩
 ```
-<sub>`frag:b90d9a7d` · L660–684 · uses [`integralU1`](10-integralU1.md#frag-a74fce16), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`reduceU1`](19-reduceU1.md#frag-957818fc), [`rationalU1`](09-rationalU1.md#frag-b7ddfb71), [`exists_unitary_of_mem_rationalU1`](29-exists_unitary_of_mem_rationalU1.md#frag-3c19d5a0), [`New.exists_monoidHom_extend`](../../../General/Groups/ProfiniteCharacters.lean/27-New.exists_monoidHom_extend.md#frag-0e3d4ff0), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) +4 more</sub>
+<sub>`frag:b90d9a7d` · L660–684 · uses [`integralU1`](10-integralU1.md#frag-a74fce16), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`reduceU1`](19-reduceU1.md#frag-957818fc), [`rationalU1`](09-rationalU1.md#frag-b7ddfb71), [`exists_unitary_of_mem_rationalU1`](29-exists_unitary_of_mem_rationalU1.md#frag-3c19d5a0), [`New.exists_monoidHom_extend`](../../../General/Groups/ProfiniteCharacters.lean/27-New.exists_monoidHom_extend.md#frag-0e3d4ff0) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

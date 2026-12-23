@@ -37,6 +37,8 @@ content_hash: e62522b92d29
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13) · `src/New/Derivatives/Field/ChosenPlaces.lean`
@@ -61,7 +63,7 @@ lemma TameChar.disjoint_isChosen_Q (ϑ : D.TameChar) :
   refine Set.disjoint_right.2 fun w hw ↦ ?_
   exact (D.normQ_mem_and_notMem_of_mem_Q ϑ (Or.inl hw)).right.left
 ```
-<sub>`frag:deeaf3ad` · L432–436 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`normQ_mem_and_notMem_of_mem_Q`](../../../UpperBound/Objects/Rows.lean/04-normQ_mem_and_notMem_of_mem_Q.md#frag-998c1cb7)</sub>
+<sub>`frag:deeaf3ad` · L432–436 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`normQ_mem_and_notMem_of_mem_Q`](../../../UpperBound/Objects/Rows.lean/04-normQ_mem_and_notMem_of_mem_Q.md#frag-998c1cb7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

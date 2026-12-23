@@ -37,6 +37,8 @@ content_hash: 72091d145bc0
 
 **Depends on:**
 - [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`heckeValueProd`](../ComparisonOperator/ThreeExchanges.lean/05-heckeValueProd.md#frag-e3832ce5) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`exists_norm_twistFactor_sq_eq`](../ComparisonOperator/GluingMaps.lean/24-exists_norm_twistFactor_sq_eq-and-4-more.md#frag-ca23458e) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
@@ -66,7 +68,7 @@ lemma heckeValueProd_div_eq (j : D.LiftIndex) (ϑ : D.Twist) :
   have hC_ne : C ≠ 0 := fun h ↦ by simpa [h, twistFactor_ne_zero] using hC 1
   rw [hC, hC, div_div_div_cancel_left' _ _ hC_ne]
 ```
-<sub>`frag:3c0ada78` · L219–228 · uses [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`heckeValueProd`](../ComparisonOperator/ThreeExchanges.lean/05-heckeValueProd.md#frag-e3832ce5), [`exists_norm_twistFactor_sq_eq`](../ComparisonOperator/GluingMaps.lean/24-exists_norm_twistFactor_sq_eq-and-4-more.md#frag-ca23458e), [`twistFactor_ne_zero`](../ComparisonOperator/GluingMaps.lean/57-twistFactor_ne_zero.md#frag-9fba7815)</sub>
+<sub>`frag:3c0ada78` · L219–228 · uses [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`heckeValueProd`](../ComparisonOperator/ThreeExchanges.lean/05-heckeValueProd.md#frag-e3832ce5), [`exists_norm_twistFactor_sq_eq`](../ComparisonOperator/GluingMaps.lean/24-exists_norm_twistFactor_sq_eq-and-4-more.md#frag-ca23458e), [`twistFactor_ne_zero`](../ComparisonOperator/GluingMaps.lean/57-twistFactor_ne_zero.md#frag-9fba7815)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

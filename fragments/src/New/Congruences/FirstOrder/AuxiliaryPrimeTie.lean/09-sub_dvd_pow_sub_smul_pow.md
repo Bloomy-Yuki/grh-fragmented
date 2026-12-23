@@ -38,7 +38,11 @@ content_hash: 340302f4d20e
 
 **Depends on:**
 - [`heckeAlgebra`](../../../../Lib/GaloisRep/TaylorWiles.lean/22-heckeAlgebra-and-1-more.md#frag-20d91a3c) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`BaseLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/04-BaseLevel.md#frag-3be4c7ca) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`TaylorWilesPlaces`](../../../../Lib/GaloisRep/TaylorWiles.lean/02-TaylorWilesPlaces.md#frag-89eab70b) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`EllAdicIntegers`](../../../../Lib/GaloisRep/Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 
 **Used by:**
@@ -70,7 +74,7 @@ lemma sub_dvd_pow_sub_smul_pow (A δ₀ : D.heckeAlgebra Q.place) (n₀ : EllAdi
   rw [← _root_.smul_pow]
   exact (Dvd.intro _ h_base.symm).trans (sub_dvd_pow_sub_pow ..)
 ```
-<sub>`frag:11ee8cc6` · L339–352 · uses [`heckeAlgebra`](../../../../Lib/GaloisRep/TaylorWiles.lean/22-heckeAlgebra-and-1-more.md#frag-20d91a3c), [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`EllAdicIntegers`](../../../../Lib/GaloisRep/Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af)</sub>
+<sub>`frag:11ee8cc6` · L339–352 · uses [`heckeAlgebra`](../../../../Lib/GaloisRep/TaylorWiles.lean/22-heckeAlgebra-and-1-more.md#frag-20d91a3c), [`BaseLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`TaylorWilesPlaces`](../../../../Lib/GaloisRep/TaylorWiles.lean/02-TaylorWilesPlaces.md#frag-89eab70b), [`EllAdicIntegers`](../../../../Lib/GaloisRep/Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

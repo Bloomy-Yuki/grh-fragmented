@@ -43,6 +43,7 @@ content_hash: ebe4b221c542
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`classSum`](../../Hecke/Basic.lean/06-classSum.md#frag-aeec5789) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Γf`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`letterPoly_highestVector_mem_holomorphicData`](../../../SiegelWeil/Reproduction.lean/07-letterPoly_highestVector_mem_holomorphicData.md#frag-cbd13d92) · `src/Lib/SiegelWeil/Reproduction.lean`
@@ -193,7 +194,7 @@ abbrev stdClassSum {X : Type*} [AddCommMonoid X] [Module ℚ X] :
     Subgroup (Gf E n) → (Gf E n → X) → X :=
   classSum (stdSpace E n).Γf
 ```
-<sub>`frag:c04c0024` · L419–427 · uses [`CMType`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`classSum`](../../Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9)</sub>
+<sub>`frag:c04c0024` · L419–427 · uses [`CMType`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`classSum`](../../Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Γf`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

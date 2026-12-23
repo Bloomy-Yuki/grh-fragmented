@@ -39,12 +39,18 @@ content_hash: 03a2f7c45c36
 
 **Depends on:**
 - [`Γ`, `ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`thetaTerm`](../../DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-cc943f5b) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
+- [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`thetaTerm_ratEmbed_mul`](../../DualPair/ThetaIntegrals.lean/03-thetaTerm_ratEmbed_mul.md#frag-d9b4831b) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
 - [`_root_.New.Space.ratStabilizer`](07-_root_.New.Space.ratStabilizer.md#frag-6a25fedd)
 - [`_root_.New.Space.mem_ratStabilizer`](08-_root_.New.Space.mem_ratStabilizer.md#frag-5de01b3e)
+- [`Subgroup.FixesLeft`](../../../Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-94190c4e) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
 - [`centreCoeff_eq_integral_ratStabilizer`](16-centreCoeff_eq_integral_ratStabilizer.md#frag-cb376419)
@@ -69,7 +75,7 @@ lemma thetaTerm_mul_ratEmbed_mul (hΓ : V.Γ.FixesLeft y) (γ : U V.J) (x : Matr
       D.thetaTerm V a b f g x h * y h := by
   rw [thetaTerm_ratEmbed_mul, hΓ (V.ratEmbed γ) ⟨γ, rfl⟩]
 ```
-<sub>`frag:cd022f65` · L238–244 · uses [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`thetaTerm`](../../DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-cc943f5b), [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`thetaTerm_ratEmbed_mul`](../../DualPair/ThetaIntegrals.lean/03-thetaTerm_ratEmbed_mul.md#frag-d9b4831b)</sub>
+<sub>`frag:cd022f65` · L238–244 · uses [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`thetaTerm`](../../DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-cc943f5b), [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +102,7 @@ lemma fixesLeft_thetaTerm_mul (hΓ : V.Γ.FixesLeft y) (x : Matrix m p E) :
   obtain ⟨γ, hγ, rfl⟩ := mem_ratStabilizer.mp hk
   simpa only [hγ] using D.thetaTerm_mul_ratEmbed_mul hΓ γ x h
 ```
-<sub>`frag:aebc810c` · L247–253 · uses [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`_root_.New.Space.ratStabilizer`](07-_root_.New.Space.ratStabilizer.md#frag-6a25fedd), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`thetaTerm`](../../DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-cc943f5b), [`_root_.New.Space.mem_ratStabilizer`](08-_root_.New.Space.mem_ratStabilizer.md#frag-5de01b3e), [`thetaTerm_mul_ratEmbed_mul`](#frag-cd022f65)</sub>
+<sub>`frag:aebc810c` · L247–253 · uses [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`_root_.New.Space.ratStabilizer`](07-_root_.New.Space.ratStabilizer.md#frag-6a25fedd), [`thetaTerm`](../../DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-cc943f5b), [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

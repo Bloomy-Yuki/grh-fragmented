@@ -37,9 +37,9 @@ content_hash: 1bb6ad21ba4b
 
 **Depends on:**
 - [`reduceGL`](04-reduceGL.md#frag-c9a9dd7f)
+- [`FinPlace`, `𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`GL_map_surjective`](03-GL_map_surjective.md#frag-12a50699)
 - [`LocInt`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
 - [`reduceGL_liftMatrix`](../../TraceFormula/LineStabiliser.lean/16-reduceGL_liftMatrix-and-1-more.md#frag-d0259c66) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
@@ -72,7 +72,7 @@ lemma reduceGL_surjective : Surjective (reduceGL (n := n) (w := w)) := fun s ↦
   -- The matrix `g`, read in GL_n(E_w), is integral, and its reduction is by definition that of `g`.
   exact ⟨⟨GeneralLinearGroup.map (LocInt w).subtype g, g, rfl⟩, rfl⟩
 ```
-<sub>`frag:f03df962` · L110–114 · uses [`reduceGL`](04-reduceGL.md#frag-c9a9dd7f), [`GL_map_surjective`](03-GL_map_surjective.md#frag-12a50699), [`LocInt`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8)</sub>
+<sub>`frag:f03df962` · L110–114 · uses [`reduceGL`](04-reduceGL.md#frag-c9a9dd7f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`GL_map_surjective`](03-GL_map_surjective.md#frag-12a50699), [`LocInt`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,7 +36,8 @@ content_hash: e781adf7b452
 **Source:** [`src/Lib/Cohomology/Etale/Basic.lean` L857–866](../../../../../../src/Lib/Cohomology/Etale/Basic.lean#L857-L866) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
-- [`H.map`, `H.push`](03-H-and-9-more.md#frag-e6fcd0ac)
+- [`H.map`, `H`, `H.push`](03-H-and-9-more.md#frag-e6fcd0ac)
+- [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)
 
 **Used by:**
 - [`cohomologyFunctor`](../FilteredLimits.lean/02-IsFilteredColimit-and-2-more.md#frag-971c27dd) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
@@ -51,6 +52,7 @@ content_hash: e781adf7b452
 - [`exists_period_map`](../../../PadicComparison/HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
 - [`ellAdicPull_frobEnd`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/04-ellAdicPull_frobEnd.md#frag-d14c29e4) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
 - [`IsCohomEquiv.of_isIso`](37-mapExactFunctor_restrictAlong_id-and-3-more.md#frag-ce7dc077)
+- [`IsCohomEquiv.comp_iff`](39-IsCohomEquiv.comp_iff-and-1-more.md#frag-daadb43d)
 - [`pull_whiskerRight`](40-pull_whiskerRight.md#frag-3635665a)
 - [`H.sum_map_eq_zero_of_relationLocus`](../DenseSubfunctors.lean/15-H.sum_map_eq_zero_of_relationLocus.md#frag-2f3f6f3f) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`ellAdicPull.comp`](../EllAdicCohomology.lean/03-ellAdicPull.comp.md#frag-179382cd) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
@@ -93,7 +95,7 @@ namespace H
 @[simp]
 lemma map_id : map F (𝟙 N) n x = x := by simp [map]
 ```
-<sub>`frag:d4746a98` · L857–860 · uses [`H.map`](03-H-and-9-more.md#frag-e6fcd0ac)</sub>
+<sub>`frag:d4746a98` · L857–860 · uses [`H.map`](03-H-and-9-more.md#frag-e6fcd0ac), [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H`](03-H-and-9-more.md#frag-9f2eca1b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +116,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma map_comp : map F (α' ≫ α) n x = map F α' n (map F α n x) := by simp [map]
 ```
-<sub>`frag:e1588403` · L863–863 · uses [`H.map`](03-H-and-9-more.md#frag-e6fcd0ac)</sub>
+<sub>`frag:e1588403` · L863–863 · uses [`H.map`](03-H-and-9-more.md#frag-e6fcd0ac), [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H`](03-H-and-9-more.md#frag-9f2eca1b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -135,7 +137,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma push_comp : push N (β ≫ β') n x = push N β' n (push N β n x) := by simp [H.push]
 ```
-<sub>`frag:c1ab1c93` · L866–866 · uses [`H.push`](03-H-and-9-more.md#frag-ff6e04ec)</sub>
+<sub>`frag:c1ab1c93` · L866–866 · uses [`H.push`](03-H-and-9-more.md#frag-ff6e04ec), [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H`](03-H-and-9-more.md#frag-9f2eca1b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

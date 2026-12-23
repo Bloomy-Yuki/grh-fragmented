@@ -37,8 +37,9 @@ content_hash: bd67c34d6472
 **Source:** [`src/New/Derivatives/Field/PrimeDecomposition.lean` L182–207](../../../../../../src/New/Derivatives/Field/PrimeDecomposition.lean#L182-L207) · **File overview:** [PrimeDecomposition.lean](README.md)
 
 **Depends on:**
-- [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
 - [`span_derivative_cyclotomic_dvd_differentIdeal`](12-span_derivative_cyclotomic_dvd_differentIdeal.md#frag-db844a90)
@@ -62,7 +63,7 @@ lemma map_differentIdeal_adjoin_eq_span (hz : IsPrimitiveRoot z (P.q₁ s)) :
     (differentIdeal ℤ (𝓞 ℚ⟮z.val⟯)).map (algebraMap (𝓞 ℚ⟮z.val⟯) (𝓞 (P.E s))) =
       span {(cyclotomic (P.q₁ s) (𝓞 (P.E s))).derivative.eval z} := by
 ```
-<sub>`frag:d920df2c` · L182–189 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5)</sub>
+<sub>`frag:d920df2c` · L182–189 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
   rw [h_cond, ← h_minpoly, map_span, Set.image_singleton, ← aeval_algebraMap_apply, h_image,
     ← eval_map_algebraMap, ← derivative_map, map_cyclotomic]
 ```
-<sub>`frag:b390b631` · L191–207 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5)</sub>
+<sub>`frag:b390b631` · L191–207 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

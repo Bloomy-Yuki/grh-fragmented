@@ -38,6 +38,9 @@ content_hash: c2128654d476
 
 **Depends on:**
 - [`HasLiftRank`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-ea839c44) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -77,7 +80,7 @@ lemma trivialLift_apply_eq_sum_smul (H : p.HasLiftRank n) (ϑ : D.TameChar) {ϑ'
       (ϑ'.toAutChar.1 (G.det (s := 1) (1, liftPoint ϑ a)) : ℂ)⁻¹ •
         pointKernel H (ϑ.pow 0) (liftPoint ϑ a) h := by
 ```
-<sub>`frag:19306de6` · L296–307 · uses [`HasLiftRank`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-ea839c44), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`trivialLift`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-5fb6ca57), [`TrivialLiftIndex`](11-TrivialLiftIndex-and-1-more.md#frag-36251e73), [`G.det`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`liftPoint`](11-TrivialLiftIndex-and-1-more.md#frag-829b68cc) +2 more</sub>
+<sub>`frag:19306de6` · L296–307 · uses [`HasLiftRank`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-ea839c44), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`trivialLift`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-5fb6ca57) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

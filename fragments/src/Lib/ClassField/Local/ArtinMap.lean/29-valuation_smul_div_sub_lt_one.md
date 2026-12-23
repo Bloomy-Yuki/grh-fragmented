@@ -37,22 +37,24 @@ content_hash: 5355a2854fa2
 **Source:** [`src/Lib/ClassField/Local/ArtinMap.lean` L855–940](../../../../../../src/Lib/ClassField/Local/ArtinMap.lean#L855-L940) · **File overview:** [ArtinMap.lean](README.md)
 
 **Depends on:**
+- [`IsPlaceOver`, `IsFrob`, `unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsLocalGalois`](../../Places/GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsLocalArtin`](../../GaloisCohomology/ContinuousCocycles.lean/23-IsLocalArtin.md#frag-d2810938) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`IsUniformiser`, `cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-77527e4c) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`residueCard`, `DiscreteUnits.ofBase`, `QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-6e90084f) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`valuation_residueCard_lt_one`](../../Places/LocalFields.lean/13-valuation_residueCard_lt_one.md#frag-472a1eb7) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`ne_zero_of_tame_root`](../../Places/TameInertia.lean/04-ne_zero_of_tame_root-and-1-more.md#frag-aede1045) · `src/Lib/ClassField/Places/TameInertia.lean`
-- [`IsFrob`, `unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`New.IsLocalArtin.exists_frob_of_isUniformiser`](08-New.IsLocalArtin.exists_frob_of_isUniformiser.md#frag-59217646)
 - [`New.IsLocalGalois.frobenius_spec`](../../Places/LocalFields.lean/04-New.IsLocalGalois.frobenius_spec.md#frag-407601ca) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`isOpen_ker_cyclotomicCharMod`](../../Places/DecompositionCyclotomic.lean/20-isOpen_ker_cyclotomicCharMod.md#frag-406d6e8a) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`cyclotomicCharMod_eq_one_of_mem_inertiaGroup`, `map_cyclotomicCharMod_mul`](../../Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-592c6727) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
+- [`IsFrob.cyclotomicCharMod_eq`](../../Places/DecompositionCyclotomic.lean/12-IsFrob.cyclotomicCharMod_eq.md#frag-9676c5c1) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`rootPowHom`](../../Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`exists_kummer_cocycle`](../../GaloisCohomology/KummerCyclicClasses.lean/18-exists_kummer_cocycle.md#frag-8a33f517) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
-- [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`cupProduct`](../../GaloisCohomology/KummerCyclicClasses.lean/11-cupProduct.md#frag-4057b29f) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`cyclicClass`](../../GaloisCohomology/ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
@@ -93,7 +95,7 @@ lemma valuation_smul_div_sub_lt_one {G k E : Type} [Group G] [TopologicalSpace G
     {y : E} (hy : y ^ (residueCard k B - 1) = algebraMap k E π) :
     B.valuation (g • y / y - algebraMap k E u) < 1 := by
 ```
-<sub>`frag:4d6bdf9d` · L855–870 · uses [`IsLocalGalois`](../../Places/GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542), [`IsLocalArtin`](../../GaloisCohomology/ContinuousCocycles.lean/23-IsLocalArtin.md#frag-d2810938), [`IsUniformiser`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-77527e4c), [`residueCard`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-6e90084f)</sub>
+<sub>`frag:4d6bdf9d` · L855–870 · uses [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsLocalGalois`](../../Places/GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542), [`IsLocalArtin`](../../GaloisCohomology/ContinuousCocycles.lean/23-IsLocalArtin.md#frag-d2810938), [`IsUniformiser`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-77527e4c), [`residueCard`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-6e90084f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -182,7 +184,7 @@ TODO(agent): one line saying what this block is.
   rw [h_kummer, h_eq, map_div₀, hr_unit, div_one]
   exact h_frob
 ```
-<sub>`frag:f1528acf` · L872–940 · uses [`residueCard`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-6e90084f), [`valuation_residueCard_lt_one`](../../Places/LocalFields.lean/13-valuation_residueCard_lt_one.md#frag-472a1eb7), [`ne_zero_of_tame_root`](../../Places/TameInertia.lean/04-ne_zero_of_tame_root-and-1-more.md#frag-aede1045), [`IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`New.IsLocalArtin.exists_frob_of_isUniformiser`](08-New.IsLocalArtin.exists_frob_of_isUniformiser.md#frag-59217646), [`cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`New.IsLocalGalois.frobenius_spec`](../../Places/LocalFields.lean/04-New.IsLocalGalois.frobenius_spec.md#frag-407601ca), [`isOpen_ker_cyclotomicCharMod`](../../Places/DecompositionCyclotomic.lean/20-isOpen_ker_cyclotomicCharMod.md#frag-406d6e8a) +19 more</sub>
+<sub>`frag:f1528acf` · L872–940 · uses [`residueCard`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-6e90084f), [`valuation_residueCard_lt_one`](../../Places/LocalFields.lean/13-valuation_residueCard_lt_one.md#frag-472a1eb7), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`ne_zero_of_tame_root`](../../Places/TameInertia.lean/04-ne_zero_of_tame_root-and-1-more.md#frag-aede1045), [`IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`New.IsLocalArtin.exists_frob_of_isUniformiser`](08-New.IsLocalArtin.exists_frob_of_isUniformiser.md#frag-59217646), [`cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`New.IsLocalGalois.frobenius_spec`](../../Places/LocalFields.lean/04-New.IsLocalGalois.frobenius_spec.md#frag-407601ca) +21 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 7ba7356b26c0
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932)
 - [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851)
 
@@ -66,7 +67,7 @@ lemma map_mem_ramified (T : π →ₗ[ℂ] π')
   obtain ⟨x, hx_one, ψ, rfl⟩ := hφ w
   exact ⟨x, hx_one, T ψ, by simp [hT]⟩
 ```
-<sub>`frag:4c12cfc6` · L616–625 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932), [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851)</sub>
+<sub>`frag:4c12cfc6` · L616–625 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932), [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

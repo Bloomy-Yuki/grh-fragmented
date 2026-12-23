@@ -49,6 +49,7 @@ content_hash: 51c9ef37de56
 - [`IdealFamily.constToZeros`](41-IdealFamily.constToZeros.md#frag-c6a3dfbe)
 - [`IdealFamily.isCohomEquiv_constToZeros`](43-IdealFamily.isCohomEquiv_constToZeros.md#frag-b4143e4a)
 - [`TorsionCoeff.pullbackAlong_oneLocConst_surjective`](44-TorsionCoeff.pullbackAlong_oneLocConst_surjective.md#frag-42f3a2cd)
+- [`isFiniteLerayHirsch_principal_open`](../../PadicComparison/Duality/GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-ff996b0c) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 <!-- /frag:links -->
 
 <a id="frag-9efb4890"></a>

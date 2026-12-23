@@ -41,6 +41,8 @@ content_hash: ed4e60964731
 **Used by:**
 - [`exists_isLieChart`](20-exists_isLieChart.md#frag-ddae1a81)
 - [`IsInfinitesimal.eq_zero_of_isUnit_and_nsmul_eq_zero_of_cast_eq_zero`](21-IsInfinitesimal.eq_zero_of_isUnit_and_nsmul_eq_zero_of_cast_.md#frag-23cc6bf7)
+- [`AgreeModEps.ringChar_smul_and_smul_eq_zero`](../../Deformation/TangentBound.lean/05-AgreeModEps.ringChar_smul_and_smul_eq_zero.md#frag-eef69f2a) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`_root_.New.Variety.finrank_tangent_le_card_index_sub_one`](../../Deformation/TangentBound.lean/20-_root_.New.Variety.finrank_tangent_le_card_index_sub_one.md#frag-87d0dcb2) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`IsInfinitesimal.precomp`](13-IsInfinitesimal.precomp.md#frag-5ec6d02b)
 - [`tangentCoords_comp`](15-tangentCoords_comp.md#frag-21345e70)
 <!-- /frag:links -->

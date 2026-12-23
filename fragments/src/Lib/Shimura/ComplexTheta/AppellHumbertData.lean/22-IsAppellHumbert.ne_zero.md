@@ -35,7 +35,9 @@ content_hash: 505602a47890
 <!-- frag:links -->
 **Source:** [`src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean` L379–380](../../../../../../src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean#L379-L380) · **File overview:** [AppellHumbertData.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806)
+- [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)
 
 **Used by:**
 - [`IsAppellHumbert.le_dualLattice`](23-IsAppellHumbert.le_dualLattice.md#frag-daa592a7)
@@ -55,7 +57,7 @@ content_hash: 505602a47890
 lemma IsAppellHumbert.ne_zero (hl : l ∈ L) : χ l ≠ 0 :=
   norm_ne_zero_iff.1 (by simp [hB.norm_eq_one l hl])
 ```
-<sub>`frag:6f4495ae` · L379–380</sub>
+<sub>`frag:6f4495ae` · L379–380 · uses [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806), [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

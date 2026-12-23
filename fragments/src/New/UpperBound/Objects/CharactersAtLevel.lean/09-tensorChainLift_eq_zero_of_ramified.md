@@ -39,11 +39,15 @@ content_hash: c10add3f66a9
 **Depends on:**
 - [`New.TensorChain`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-3f6c5cae) · `src/Lib/General/LinearAlgebra/TensorChains.lean`
 - [`homX`](../Columns.lean/44-homX.md#frag-61c1e79d) · `src/New/UpperBound/Objects/Columns.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`map`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/11-map.md#frag-443be78f) · `src/Lib/General/LinearAlgebra/TensorChains.lean`
 - [`liftKernel`](../Columns.lean/45-liftKernel.md#frag-b607e60f) · `src/New/UpperBound/Objects/Columns.lean`
+- [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`scalarFin`](../../../../Lib/Weil/DualPair/FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 - [`X`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`scalingGenerator`](../../Size/ShortColumns.lean/24-scalingGenerator.md#frag-28088f95) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`piNPlaces`](../Columns.lean/28-piNPlaces.md#frag-83b44058) · `src/New/UpperBound/Objects/Columns.lean`
 - [`SourceForm`](../Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05) · `src/New/UpperBound/Objects/Columns.lean`
 - [`ramifiedSourceForms`](../../Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`lift`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/08-liftInPairs-and-1-more.md#frag-74efb551) · `src/Lib/General/LinearAlgebra/TensorChains.lean`
@@ -53,6 +57,7 @@ content_hash: c10add3f66a9
 - [`exists_eq_sub_scalingGenerator`](../../Size/ShortColumns.lean/38-exists_eq_sub_scalingGenerator.md#frag-662a7ce0) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`tensorChainLift_sub_scaling_eq_zero`](08-tensorChainLift_sub_scaling_eq_zero.md#frag-adf93fa5)
 - [`isScalingAt_scalingGenerator`](../../Size/ShortColumns.lean/25-isScalingAt_scalingGenerator-and-1-more.md#frag-2a6d0e9b) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 
 **Used by:**
 - [`doubleLiftChain_eq_zero_of_ramified`](10-doubleLiftChain_eq_zero_of_ramified.md#frag-75640f7d)
@@ -86,7 +91,7 @@ theorem tensorChainLift_eq_zero_of_ramified {m j : ℕ} (hj : j < m)
   rw [hψ]
   exact D.tensorChainLift_sub_scaling_eq_zero ϑ w hj t (D.isScalingAt_scalingGenerator w) h_fix ψ
 ```
-<sub>`frag:8c4d7acc` · L158–175 · uses [`New.TensorChain`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-3f6c5cae), [`homX`](../Columns.lean/44-homX.md#frag-61c1e79d), [`map`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/11-map.md#frag-443be78f), [`liftKernel`](../Columns.lean/45-liftKernel.md#frag-b607e60f), [`scalarFin`](../../../../Lib/Weil/DualPair/FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b), [`X`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`scalingGenerator`](../../Size/ShortColumns.lean/24-scalingGenerator.md#frag-28088f95), [`SourceForm`](../Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05) +8 more</sub>
+<sub>`frag:8c4d7acc` · L158–175 · uses [`New.TensorChain`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-3f6c5cae), [`homX`](../Columns.lean/44-homX.md#frag-61c1e79d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`map`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/11-map.md#frag-443be78f), [`liftKernel`](../Columns.lean/45-liftKernel.md#frag-b607e60f), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`scalarFin`](../../../../Lib/Weil/DualPair/FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

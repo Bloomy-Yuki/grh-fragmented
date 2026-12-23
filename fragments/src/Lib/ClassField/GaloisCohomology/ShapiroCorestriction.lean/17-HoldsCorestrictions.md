@@ -42,6 +42,7 @@ content_hash: 04efc83ba648
 - [`funModule`](../ContinuousCocycles.lean/36-funModule-and-1-more.md#frag-a18df1c0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`shapiroZ1`](06-shapiroZ1-and-2-more.md#frag-1aaf7035)
 - [`sum`](../ContinuousCocycles.lean/37-sum.md#frag-2b420b8d) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`Hom.mapZ1`](../ContinuousCocycles.lean/38-Hom.mapZ1.md#frag-6976854a) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
 - [`DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le`](../../LocalDuality/DualityInequality.lean/03-DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le.md#frag-c6791ae6) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
@@ -80,7 +81,7 @@ structure HoldsCorestrictions (U : OpenSubgroup Γ) (Y' : AddSubgroup (Z1 (M.res
   exists_corestriction :
     ∀ y ∈ Y', ∃ F : ↥(Z1 (M.funModule U).ρ), M.shapiroZ1 U F = y ∧ (M.sum U).mapZ1 F ∈ Y
 ```
-<sub>`frag:a00f36c5` · L321–341 · uses [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Z1`](../ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`restrictTo`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`coboundary`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-713ebdd2), [`funModule`](../ContinuousCocycles.lean/36-funModule-and-1-more.md#frag-a18df1c0), [`shapiroZ1`](06-shapiroZ1-and-2-more.md#frag-1aaf7035), [`sum`](../ContinuousCocycles.lean/37-sum.md#frag-2b420b8d)</sub>
+<sub>`frag:a00f36c5` · L321–341 · uses [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Z1`](../ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`restrictTo`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`coboundary`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-713ebdd2), [`funModule`](../ContinuousCocycles.lean/36-funModule-and-1-more.md#frag-a18df1c0), [`shapiroZ1`](06-shapiroZ1-and-2-more.md#frag-1aaf7035), [`sum`](../ContinuousCocycles.lean/37-sum.md#frag-2b420b8d), [`Hom.mapZ1`](../ContinuousCocycles.lean/38-Hom.mapZ1.md#frag-6976854a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

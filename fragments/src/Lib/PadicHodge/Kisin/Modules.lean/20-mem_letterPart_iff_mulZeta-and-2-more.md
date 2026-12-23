@@ -39,9 +39,14 @@ content_hash: d9630926968b
 **Source:** [`src/Lib/PadicHodge/Kisin/Modules.lean` L469–484](../../../../../../src/Lib/PadicHodge/Kisin/Modules.lean#L469-L484) · **File overview:** [Modules.lean](README.md)
 
 **Depends on:**
-- [`letterPart`, `mulZeta`, `Hom.wittMap`, `letterProj`](13-kisinModule-and-9-more.md#frag-9dd967ff)
-- [`letterTeich`](05-Letter-and-5-more.md#frag-2b634752)
 - [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4)
+- [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7)
+- [`Coeffs`](06-Coeffs.md#frag-44653798)
+- [`letterPart`, `mulZeta`, `Hom.wittMap`, `Hom`, `letterProj`](13-kisinModule-and-9-more.md#frag-9dd967ff)
+- [`Letter`, `letterTeich`](05-Letter-and-5-more.md#frag-4adbc929)
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`galMonoid`](../KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`induction`](../../ArtinSchreierSequence.lean/09-induction-and-2-more.md#frag-9f332f02) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 
 **Used by:**
@@ -77,7 +82,7 @@ lemma mem_letterPart_iff_mulZeta :
     x ∈ letterPart i ↔ L.mulZeta.wittMap x = k.letterTeich i • x :=
   sub_eq_zero.trans (inv_smul_eq_iff (g := k.letterTeich.toHomUnits i))
 ```
-<sub>`frag:20e36447` · L469–472 · uses [`letterPart`](13-kisinModule-and-9-more.md#frag-9dd967ff), [`mulZeta`](13-kisinModule-and-9-more.md#frag-77a43d7f), [`letterTeich`](05-Letter-and-5-more.md#frag-2b634752)</sub>
+<sub>`frag:20e36447` · L469–472 · uses [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`letterPart`](13-kisinModule-and-9-more.md#frag-9dd967ff), [`Letter`](05-Letter-and-5-more.md#frag-4adbc929), [`mulZeta`](13-kisinModule-and-9-more.md#frag-77a43d7f), [`letterTeich`](05-Letter-and-5-more.md#frag-2b634752), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +104,7 @@ TODO(agent): one line saying what this block is.
 /-- The ring S of the chart acts on W(C^♭) ⊗ L through its inclusion in A_inf. -/
 lemma smul_eq_val_smul (s : k.S) : s • x = s.val • x := rfl
 ```
-<sub>`frag:e99e92f8` · L475–476</sub>
+<sub>`frag:e99e92f8` · L475–476 · uses [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +130,7 @@ TODO(agent): one line saying what this block is.
   | h_mk a t => simp [letterProj]
   | h_add x y hx hy => simp [hx, hy]
 ```
-<sub>`frag:09f509d6` · L479–484 · uses [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`Hom.wittMap`](13-kisinModule-and-9-more.md#frag-3dd3297f), [`letterProj`](13-kisinModule-and-9-more.md#frag-8951ef17), [`induction`](../../ArtinSchreierSequence.lean/09-induction-and-2-more.md#frag-9f332f02)</sub>
+<sub>`frag:09f509d6` · L479–484 · uses [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`Hom.wittMap`](13-kisinModule-and-9-more.md#frag-3dd3297f), [`Hom`](13-kisinModule-and-9-more.md#frag-4805e9ab), [`letterProj`](13-kisinModule-and-9-more.md#frag-8951ef17), [`Letter`](05-Letter-and-5-more.md#frag-4adbc929), [`induction`](../../ArtinSchreierSequence.lean/09-induction-and-2-more.md#frag-9f332f02)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

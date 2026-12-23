@@ -38,6 +38,8 @@ content_hash: 0d538061e967
 
 **Depends on:**
 - [`gridLevelForms`](../PathData.lean/14-levelIndex-and-1-more.md#frag-d20fb086) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`transposedChain`](../PathData.lean/22-transposedChain.md#frag-3664d12a) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`finite_levelSpace`](../../../../Lib/Adelic/AutomorphicForms/Cuspidality.lean/35-finite_levelSpace.md#frag-aeadde18) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`isConjKernelPair_gridKernel`](../PathData.lean/15-isConjKernelPair_gridKernel.md#frag-b9420410) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
@@ -78,7 +80,7 @@ TODO(agent): one line saying what this block is.
 lemma gridLevelForms_eq_map_transposedChain :
     D.gridLevelForms 0 = (D.gridLevelForms D.m).map (D.transposedChain 1 true 0) := by
 ```
-<sub>`frag:f7faa154` · L243–247 · uses [`gridLevelForms`](../PathData.lean/14-levelIndex-and-1-more.md#frag-d20fb086), [`transposedChain`](../PathData.lean/22-transposedChain.md#frag-3664d12a)</sub>
+<sub>`frag:f7faa154` · L243–247 · uses [`gridLevelForms`](../PathData.lean/14-levelIndex-and-1-more.md#frag-d20fb086), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`transposedChain`](../PathData.lean/22-transposedChain.md#frag-3664d12a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -138,7 +140,7 @@ TODO(agent): one line saying what this block is.
 
 end DescentOnto
 ```
-<sub>`frag:1e34b3e0` · L249–288 · uses [`gridLevelForms`](../PathData.lean/14-levelIndex-and-1-more.md#frag-d20fb086), [`finite_levelSpace`](../../../../Lib/Adelic/AutomorphicForms/Cuspidality.lean/35-finite_levelSpace.md#frag-aeadde18), [`isConjKernelPair_gridKernel`](../PathData.lean/15-isConjKernelPair_gridKernel.md#frag-b9420410), [`isOpen_principalLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/11-isOpen_principalLevel-and-1-more.md#frag-72710739), [`transposedChain`](../PathData.lean/22-transposedChain.md#frag-3664d12a), [`map_transposedChain_le_gridLevelForms`](08-map_transposedChain_le_gridLevelForms.md#frag-df200889), [`triangleBase`](../../Chain/TriangleLifts.lean/14-triangleBaseLevel-and-1-more.md#frag-9cbc89f7), [`conjForm`](../../../../Lib/Weil/Lift.lean/26-formLift-and-2-more.md#frag-cb00a0d0) +14 more</sub>
+<sub>`frag:1e34b3e0` · L249–288 · uses [`gridLevelForms`](../PathData.lean/14-levelIndex-and-1-more.md#frag-d20fb086), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`finite_levelSpace`](../../../../Lib/Adelic/AutomorphicForms/Cuspidality.lean/35-finite_levelSpace.md#frag-aeadde18), [`isConjKernelPair_gridKernel`](../PathData.lean/15-isConjKernelPair_gridKernel.md#frag-b9420410), [`isOpen_principalLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/11-isOpen_principalLevel-and-1-more.md#frag-72710739), [`transposedChain`](../PathData.lean/22-transposedChain.md#frag-3664d12a), [`map_transposedChain_le_gridLevelForms`](08-map_transposedChain_le_gridLevelForms.md#frag-df200889) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

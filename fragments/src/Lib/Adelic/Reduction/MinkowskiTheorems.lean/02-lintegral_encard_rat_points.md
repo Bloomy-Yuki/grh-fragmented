@@ -39,6 +39,7 @@ content_hash: 03e66ba465d1
 - [`𝔸`, `toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ideleAbs`](../../Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`ratVectors`](../../Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-87d6e1b8) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
+- [`_root_.Subgroup.quotMeasure`](../../QuotientMeasure/Basic.lean/05-_root_.Subgroup.quotMeasure.md#frag-569ff6ed) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`volume_map_mulVec_adele`](../../Adeles/IdeleModulus.lean/17-volume_map_mulVec_adele.md#frag-cd4582a3) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 
 **Used by:**
@@ -65,7 +66,7 @@ lemma lintegral_encard_rat_points {S : Set (n → 𝔸 E)} (hS : MeasurableSet S
       ∫⁻ x : n → 𝔸 E, {ξ : n → E |
         y⁻¹.val *ᵥ (toAdele ∘ ξ + x) ∈ S}.encard ∂(ratVectors E n).quotMeasure := by
 ```
-<sub>`frag:a1d382e3` · L59–66 · uses [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ideleAbs`](../../Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`ratVectors`](../../Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-87d6e1b8)</sub>
+<sub>`frag:a1d382e3` · L59–66 · uses [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ideleAbs`](../../Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`ratVectors`](../../Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-87d6e1b8), [`_root_.Subgroup.quotMeasure`](../../QuotientMeasure/Basic.lean/05-_root_.Subgroup.quotMeasure.md#frag-569ff6ed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
   let e : (n → E) ≃ ratVectors E n := .ofInjective _ (toAdele (E := E)).injective.comp_left
   exact_mod_cast encard_congr e.subtypeEquivOfSubtype.symm
 ```
-<sub>`frag:c7ddfc65` · L68–81 · uses [`ideleAbs`](../../Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`volume_map_mulVec_adele`](../../Adeles/IdeleModulus.lean/17-volume_map_mulVec_adele.md#frag-cd4582a3), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ratVectors`](../../Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-87d6e1b8), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
+<sub>`frag:c7ddfc65` · L68–81 · uses [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ideleAbs`](../../Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`volume_map_mulVec_adele`](../../Adeles/IdeleModulus.lean/17-volume_map_mulVec_adele.md#frag-cd4582a3), [`ratVectors`](../../Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-87d6e1b8), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`_root_.Subgroup.quotMeasure`](../../QuotientMeasure/Basic.lean/05-_root_.Subgroup.quotMeasure.md#frag-569ff6ed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

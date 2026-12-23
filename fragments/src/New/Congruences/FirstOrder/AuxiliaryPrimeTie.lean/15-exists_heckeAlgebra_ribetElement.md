@@ -38,11 +38,17 @@ content_hash: ed9029a16550
 
 **Depends on:**
 - [`IsGalRepTwist`](../TiedTraces.lean/14-IsGalRepTwist.md#frag-6f73d247) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`Eigensystem`](../../../../Lib/GaloisRep/TaylorWiles.lean/07-repOff-and-2-more.md#frag-b6bbb0a4) · `src/Lib/GaloisRep/TaylorWiles.lean`
-- [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212) · `src/Lib/GaloisRep/TaylorWiles.lean`
-- [`EllAdicIntegers`](../../../../Lib/GaloisRep/Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`IsTraceIdeal`](../FittingBlock.lean/06-IsTraceIdeal.md#frag-9a359598) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
+- [`Isotypic`](../../../../Lib/GaloisRep/Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
+- [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`EllAdicIntegers`](../../../../Lib/GaloisRep/Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`Eigensystem`](../../../../Lib/GaloisRep/TaylorWiles.lean/07-repOff-and-2-more.md#frag-b6bbb0a4) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`BaseLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/04-BaseLevel.md#frag-3be4c7ca) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`TaylorWilesPlaces`](../../../../Lib/GaloisRep/TaylorWiles.lean/02-TaylorWilesPlaces.md#frag-89eab70b) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`IsTraceIdeal`](../FittingBlock.lean/06-IsTraceIdeal.md#frag-9a359598) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
 - [`IsCommonRibetElement`](../FittingBlock.lean/12-IsCommonRibetElement.md#frag-677ebf7e) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
 - [`ellVal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`heckeAlgebra`](../../../../Lib/GaloisRep/TaylorWiles.lean/22-heckeAlgebra-and-1-more.md#frag-20d91a3c) · `src/Lib/GaloisRep/TaylorWiles.lean`
@@ -98,7 +104,7 @@ lemma exists_heckeAlgebra_ribetElement (hN : IsGalRepTwist N a) {ι : Type}
       (∀ x ∈ 𝓧, ∀ d < ∑ j : J, Finsupp.single j 1, (f.coeff d).val x = 0) ∧
       ellVal (m * (f.coeff (∑ j : J, Finsupp.single j 1)).val π) ≤ bound := by
 ```
-<sub>`frag:b4a583e3` · L576–609 · uses [`IsGalRepTwist`](../TiedTraces.lean/14-IsGalRepTwist.md#frag-6f73d247), [`Eigensystem`](../../../../Lib/GaloisRep/TaylorWiles.lean/07-repOff-and-2-more.md#frag-b6bbb0a4), [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`EllAdicIntegers`](../../../../Lib/GaloisRep/Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af), [`IsTraceIdeal`](../FittingBlock.lean/06-IsTraceIdeal.md#frag-9a359598), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsCommonRibetElement`](../FittingBlock.lean/12-IsCommonRibetElement.md#frag-677ebf7e), [`ellVal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476) +2 more</sub>
+<sub>`frag:b4a583e3` · L576–609 · uses [`IsGalRepTwist`](../TiedTraces.lean/14-IsGalRepTwist.md#frag-6f73d247), [`Isotypic`](../../../../Lib/GaloisRep/Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`EllAdicIntegers`](../../../../Lib/GaloisRep/Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af), [`Eigensystem`](../../../../Lib/GaloisRep/TaylorWiles.lean/07-repOff-and-2-more.md#frag-b6bbb0a4) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -158,7 +164,7 @@ TODO(agent): one line saying what this block is.
   choose β hβ hI using h_each
   exact ⟨β, f, hβ, hI, fun i x hx ↦ h_zero i ⟨x, hx⟩, fun x hx ↦ h_low ⟨x, hx⟩, h_top⟩
 ```
-<sub>`frag:627f36f9` · L611–650 · uses [`heckeAlgebra`](../../../../Lib/GaloisRep/TaylorWiles.lean/22-heckeAlgebra-and-1-more.md#frag-20d91a3c), [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`EllAdicIntegers`](../../../../Lib/GaloisRep/Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af), [`Eigensystem`](../../../../Lib/GaloisRep/TaylorWiles.lean/07-repOff-and-2-more.md#frag-b6bbb0a4), [`tiedIdeal`](../TiedTraces.lean/22-tiedIdeal.md#frag-0a9204f8), [`IsTraceIdeal`](../FittingBlock.lean/06-IsTraceIdeal.md#frag-9a359598), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`charpoly_coeff_mem_heckeAlgebra`](../TiedTraces.lean/16-charpoly_coeff_mem_heckeAlgebra.md#frag-a46276c5) +1 more</sub>
+<sub>`frag:627f36f9` · L611–650 · uses [`heckeAlgebra`](../../../../Lib/GaloisRep/TaylorWiles.lean/22-heckeAlgebra-and-1-more.md#frag-20d91a3c), [`BaseLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`TaylorWilesPlaces`](../../../../Lib/GaloisRep/TaylorWiles.lean/02-TaylorWilesPlaces.md#frag-89eab70b), [`EllAdicIntegers`](../../../../Lib/GaloisRep/Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af), [`Eigensystem`](../../../../Lib/GaloisRep/TaylorWiles.lean/07-repOff-and-2-more.md#frag-b6bbb0a4) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

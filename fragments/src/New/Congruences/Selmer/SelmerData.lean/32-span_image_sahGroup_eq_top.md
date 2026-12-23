@@ -38,6 +38,7 @@ content_hash: 98a386d91f63
 
 **Depends on:**
 - [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c)
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`sahGroup`](22-sahGroup.md#frag-60a48b98)
@@ -69,7 +70,7 @@ lemma span_image_sahGroup_eq_top {T : SelmerDatum ℓ S₀ g₀ O n} {a : O}
     (hz_unit : ∃ (g : Gal(Ω/E)) (j : n), IsUnit (z g j)) :
     Submodule.span O (z '' T.sahGroup) = ⊤ := by
 ```
-<sub>`frag:b76388a9` · L653–660 · uses [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`sahGroup`](22-sahGroup.md#frag-60a48b98)</sub>
+<sub>`frag:b76388a9` · L653–660 · uses [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`sahGroup`](22-sahGroup.md#frag-60a48b98)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

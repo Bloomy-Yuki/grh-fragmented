@@ -38,8 +38,10 @@ content_hash: 6239f1ae54f3
 **Depends on:**
 - [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`thetaTerm`](../../../Weil/DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-cc943f5b) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`lineRadical`](../LineTerms.lean/02-lineRadical-and-2-more.md#frag-64c14cf2) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 
@@ -75,7 +77,7 @@ def constTermAt (x : Matrix r Unit E) (f : 𝒮 (W'.hom V)) : ℂ :=
       ∂(ratMatrices E n Unit).quotMeasure
   else 0
 ```
-<sub>`frag:aac784e3` · L72–80 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`thetaTerm`](../../../Weil/DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-cc943f5b), [`lineRadical`](../LineTerms.lean/02-lineRadical-and-2-more.md#frag-64c14cf2), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56)</sub>
+<sub>`frag:aac784e3` · L72–80 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`thetaTerm`](../../../Weil/DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-cc943f5b), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`lineRadical`](../LineTerms.lean/02-lineRadical-and-2-more.md#frag-64c14cf2), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

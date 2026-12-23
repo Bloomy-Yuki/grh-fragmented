@@ -37,8 +37,10 @@ content_hash: 2101645cbbf0
 
 **Depends on:**
 - [`ProdRing`](../../Descent/TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 
 **Used by:**
+- [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`exists_isTodaCancellation_etaClass`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/23-exists_isTodaCancellation_etaClass.md#frag-904cf6bb) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`thickeningOver.mulMu_twist`](../GaloisWeight.lean/04-thickeningOver.mulMu_twist.md#frag-39cf7cd8) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
 - [`hodgeTateMap_galois_twist`](../GaloisWeight.lean/07-hodgeTateMap_galois_twist.md#frag-6b082012) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
@@ -56,10 +58,13 @@ content_hash: 2101645cbbf0
 - [`exact_mulMu_proj`](33-exact_mulMu_proj.md#frag-106c1e15)
 - [`PadicTest.bijective_generic_points`](../../Primitive/ComparisonTheorem.lean/02-PadicTest.bijective_generic_points.md#frag-39983de2) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 - [`instance (F : ModuleCat S ⥤ ModuleCat S) [F.Additive] : (mo…`](../../Primitive/PeriodCoefficients.lean/14-instance-F-ModuleCat-S-ModuleCat-S-F.Additive-mo.md#frag-6fee614b) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`PadicTest.nearZeros`](../../Primitive/PeriodCoefficients.lean/15-PadicTest.nearZeros.md#frag-345a5636) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`PadicTest.bijective_locConstAlg_map_algebraMap`](../../Primitive/PeriodCoefficients.lean/16-PadicTest.bijective_locConstAlg_map_algebraMap.md#frag-425eb91e) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`PadicTest.tiltNearZeros`](../../Primitive/PeriodCoefficients.lean/17-genericTestOver-and-1-more.md#frag-5443cc5e) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`locConstToTilt`](../../Primitive/PeriodCoefficients.lean/18-locConstToTilt.md#frag-919855b2) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`PadicTest.le_ker_of_tiltNearZeros_le_ker`](../../Primitive/PeriodCoefficients.lean/20-PadicTest.le_ker_of_tiltNearZeros_le_ker.md#frag-645c76bb) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`PadicTest.le_ker_of_tiltNearZeros_le_ker`](../../Primitive/PeriodCoefficients.lean/20-PadicTest.le_ker_of_tiltNearZeros_le_ker.md#frag-8a0a196a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`PadicTest.perfectRing_quotient_tiltNearZeros`](../../Primitive/PeriodCoefficients.lean/21-PadicTest.perfectRing_quotient_tiltNearZeros.md#frag-abb5531a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`PadicTest.mem_nearZeros_of_rTensor_eq_zero`](../../Primitive/PeriodCoefficients.lean/22-PadicTest.mem_nearZeros_of_rTensor_eq_zero.md#frag-b271f8fc) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`tiltTheory`](../../Primitive/PeriodCoefficients.lean/23-tiltTheory.md#frag-b101fe2c) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 <!-- /frag:links -->
 
@@ -75,7 +80,7 @@ content_hash: 2101645cbbf0
 /-- The ring R[1/p] obtained by inverting p in the ring R of a p-adic test. -/
 abbrev GenericRing : Type := Localization.Away (p : c.ProdRing)
 ```
-<sub>`frag:0114f308` · L42–43 · uses [`ProdRing`](../../Descent/TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654)</sub>
+<sub>`frag:0114f308` · L42–43 · uses [`ProdRing`](../../Descent/TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

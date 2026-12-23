@@ -37,7 +37,8 @@ content_hash: 10da190e8b5b
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`link`, `linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) · `src/New/Spanning/Bessel/Basic.lean`
 - [`orthogonal_isotropicFramePair_iff`](04-orthogonal_isotropicFramePair_iff.md#frag-8e298a3d)
 
@@ -60,7 +61,7 @@ for some `a`, `γ` maps the vector with blocks `(a, y', 0)` to a vector with las
 lemma mem_link {γ : T.G} {p : 𝔰.MiddleIndex ⊕ 𝔰.MiddleIndex → F} :
     p ∈ link γ ↔ ∃ a : Fin 𝔰.ϱ → F, (γ.val.val *ᵥ (a ⊕ᵥ (p ∘ inr ⊕ᵥ 0))) ∘ inr = p ∘ inl ⊕ᵥ 0 := by
 ```
-<sub>`frag:3394a8c3` · L108–112 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d)</sub>
+<sub>`frag:3394a8c3` · L108–112 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ TODO(agent): one line saying what this block is.
     ext (b | b)
     exacts [by simpa using congrFun ha (inl b), by simp]
 ```
-<sub>`frag:ef0d06d8` · L114–129 · uses [`orthogonal_isotropicFramePair_iff`](04-orthogonal_isotropicFramePair_iff.md#frag-8e298a3d), [`linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-44245809)</sub>
+<sub>`frag:ef0d06d8` · L114–129 · uses [`orthogonal_isotropicFramePair_iff`](04-orthogonal_isotropicFramePair_iff.md#frag-8e298a3d), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-44245809)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

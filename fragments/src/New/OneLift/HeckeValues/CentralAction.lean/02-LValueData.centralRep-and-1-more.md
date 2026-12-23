@@ -38,7 +38,10 @@ content_hash: 05f00608db39
 **Depends on:**
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`algFormCentralRep`](../../../UpperBound/Size/ShortColumns.lean/13-algFormCentralRep.md#frag-972b40f6) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`det`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/26-det.md#frag-6650319c) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`detFin`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -70,7 +73,7 @@ by scalar matrices. -/
 def LValueData.centralRep : Representation ℂ (Gf D.E Unit) Y.descentPair.FormV :=
   algFormCentralRep.comp (U.det (by simp))
 ```
-<sub>`frag:8edf714b` · L41–44 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`algFormCentralRep`](../../../UpperBound/Size/ShortColumns.lean/13-algFormCentralRep.md#frag-972b40f6), [`det`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/26-det.md#frag-6650319c)</sub>
+<sub>`frag:8edf714b` · L41–44 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e), [`algFormCentralRep`](../../../UpperBound/Size/ShortColumns.lean/13-algFormCentralRep.md#frag-972b40f6), [`det`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/26-det.md#frag-6650319c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +97,7 @@ character by which the kernel of the lift twists the action of `U(1)`. -/
 def LValueData.normalizedCentralOp (z : Gf D.E Unit) : Module.End ℂ Y.descentPair.FormV :=
   (Y.descentPair.charV.val (detFin 1 z) : ℂ) • Y.centralRep z
 ```
-<sub>`frag:e26f531b` · L47–50 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`detFin`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca), [`LValueData.centralRep`](#frag-8edf714b)</sub>
+<sub>`frag:e26f531b` · L47–50 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e), [`detFin`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca), [`LValueData.centralRep`](#frag-8edf714b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

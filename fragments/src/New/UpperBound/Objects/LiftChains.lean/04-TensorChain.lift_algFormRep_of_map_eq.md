@@ -39,6 +39,7 @@ content_hash: 5d5728f29a77
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Kernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/07-Kernel.md#frag-62f79daf) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 - [`New.TensorChain`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-3f6c5cae) · `src/Lib/General/LinearAlgebra/TensorChains.lean`
 - [`map`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/11-map.md#frag-443be78f) · `src/Lib/General/LinearAlgebra/TensorChains.lean`
 - [`AlgForm`, `algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
@@ -70,7 +71,7 @@ theorem TensorChain.lift_algFormRep_of_map_eq [WeilData E] {z : ∀ i : ℕ, Gf 
     lift (fun i : ℕ ↦ (k i).lift) (algFormRep κ (e 0) (z 0) φ) m t =
       lift (fun i : ℕ ↦ (k i).lift) φ m t := by
 ```
-<sub>`frag:fe4a3e4e` · L110–120 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`New.TensorChain`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-3f6c5cae), [`map`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/11-map.md#frag-443be78f), [`AlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`lift`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/08-liftInPairs-and-1-more.md#frag-74efb551), [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e)</sub>
+<sub>`frag:fe4a3e4e` · L110–120 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Kernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/07-Kernel.md#frag-62f79daf), [`New.TensorChain`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-3f6c5cae), [`map`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/11-map.md#frag-443be78f), [`AlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`lift`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/08-liftInPairs-and-1-more.md#frag-74efb551), [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +108,7 @@ TODO(agent): one line saying what this block is.
   rw [h_factors, h_fix] at h_equivariant
   simpa [ha, hj.not_ge] using h_equivariant.symm
 ```
-<sub>`frag:89203d00` · L122–138 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`TensorChain.lift_kernelLift_map_omega`](03-TensorChain.lift_kernelLift_map_omega.md#frag-883ed404), [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e)</sub>
+<sub>`frag:89203d00` · L122–138 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Kernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/07-Kernel.md#frag-62f79daf), [`TensorChain.lift_kernelLift_map_omega`](03-TensorChain.lift_kernelLift_map_omega.md#frag-883ed404), [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

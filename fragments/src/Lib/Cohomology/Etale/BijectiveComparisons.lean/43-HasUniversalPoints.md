@@ -37,16 +37,22 @@ content_hash: efc841615d6f
 **Source:** [`src/Lib/Cohomology/Etale/BijectiveComparisons.lean` L916–921](../../../../../../src/Lib/Cohomology/Etale/BijectiveComparisons.lean#L916-L921) · **File overview:** [BijectiveComparisons.lean](README.md)
 
 **Depends on:**
+- [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsUnivPoint`](42-IsUnivPoint.md#frag-64837f24)
 
 **Used by:**
 - [`HasUniversalPoints.isBijective_of_isPullback`](44-HasUniversalPoints.isBijective_of_isPullback.md#frag-9fca59b6)
 - [`HasUniversalPoints.isBijective`, `HasUniversalPoints.isBijective_subfunctor`](45-HasUniversalPoints.isBijective-and-1-more.md#frag-11ddb013)
 - [`HasUniversalPoints.isCohomEquiv_incl_iff`](46-HasUniversalPoints.isCohomEquiv_incl_iff.md#frag-3cff0fbd)
+- [`etaOneClass_eq_zero_of_hasUniversalPoints`](../../ProjectiveLine/ConstantLineFormula.lean/07-etaOneClass_eq_zero_of_hasUniversalPoints.md#frag-9faec28f) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`hasUniversalPoints_structurePt`](../../ProjectiveLine/ConstantLineFormula.lean/09-hasUniversalPoints_structurePt.md#frag-fe337466) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`isBijective_restrict_restrictScalars_iff`](../../SmoothBaseChange.lean/06-isBijective_restrict_restrictScalars_iff.md#frag-27a1d264) · `src/Lib/Cohomology/SmoothBaseChange.lean`
 - [`Comparison.HasUniversalPoints.on_elements`](../../TorsionTheories.lean/11-Comparison.HasUniversalPoints.on_elements.md#frag-3536e825) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`hasUniversalPoints_reprBy_elements`](../../TorsionTheories.lean/13-hasUniversalPoints_reprBy_elements.md#frag-2d2b47c4) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`hasUniversalPoints_elements`](../../TorsionTheories.lean/15-hasUniversalPoints_elements.md#frag-5f37b608) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`isCover_reprMap_of_forall_subsingleton`](../../../PadicComparison/Descent/AlmostDescent.lean/26-isCover_reprMap_of_forall_subsingleton.md#frag-a112fe83) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`bijective_iff_of_hasUniversalPoints`](../../../PadicComparison/Duality/LineIntegration.lean/13-bijective_iff_of_hasUniversalPoints.md#frag-54db2b01) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
 
 <a id="frag-3f5593a0"></a>
@@ -65,7 +71,7 @@ def HasUniversalPoints : Prop :=
   ∀ (A : C) (y : Y.obj A), ∃ (B : C') (x : Y'.obj B) (s : A ⟶ c.functor.obj B),
     c.IsUnivPoint u y x s
 ```
-<sub>`frag:3f5593a0` · L916–921 · uses [`IsUnivPoint`](42-IsUnivPoint.md#frag-64837f24)</sub>
+<sub>`frag:3f5593a0` · L916–921 · uses [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`IsUnivPoint`](42-IsUnivPoint.md#frag-64837f24)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

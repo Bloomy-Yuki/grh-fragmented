@@ -105,7 +105,7 @@ TODO(agent): one line saying what this block is.
       _ ≤ 2 * ((v.q.minFac : ℝ) ^ 2)⁻¹ := by grw [inv_anti₀ h_sq_pos h_sq_le]
       _ = 2 / v.q.minFac ^ 2 := by rw [div_eq_mul_inv]
 ```
-<sub>`frag:0444b66d` · L196–217 · uses [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`norm_neg_mul_cpow_le_inv_of_norm_le_one`](07-norm_neg_mul_cpow_le_rpow_of_norm_le_one-and-1-more.md#frag-f6e09ae2), [`FinPlace.one_lt_q`](../../../Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-ce6d4d8c)</sub>
+<sub>`frag:0444b66d` · L196–217 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`norm_neg_mul_cpow_le_inv_of_norm_le_one`](07-norm_neg_mul_cpow_le_rpow_of_norm_le_one-and-1-more.md#frag-f6e09ae2), [`FinPlace.one_lt_q`](../../../Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-ce6d4d8c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

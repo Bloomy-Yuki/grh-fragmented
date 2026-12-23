@@ -41,10 +41,10 @@ content_hash: 69429a0d8594
 - [`New.CongruenceChoice`](07-New.CongruenceChoice.md#frag-750d2ba8)
 - [`New.PairingSide`, `place`, `rootExponent`](08-New.PairingSide-and-3-more.md#frag-5f53f85c)
 - [`New.congruenceModulus`](14-New.congruenceModulus.md#frag-2de73af5)
+- [`cost`, `imposes`, `sourceCount`, `partnerCount`](10-sourceCount-and-4-more.md#frag-64ef600b)
 - [`sum_imposes_source`](11-sum_imposes_source.md#frag-a64f9a0e)
 - [`sum_imposes_partner`](12-sum_imposes_partner.md#frag-5367fe50)
 - [`sum_univ`](09-sum_univ.md#frag-61577e27)
-- [`cost`](10-sourceCount-and-4-more.md#frag-64ef600b)
 
 **Used by:**
 - [`New.exists_newDirection_dvd`](17-New.exists_newDirection_dvd.md#frag-bb51d22d)
@@ -78,7 +78,7 @@ lemma New.norm_rpow_sum_cost_eq_prod_congruenceModulus {p : ℕ} [Fact p.Prime] 
         ‖∏ i : S × Φ × PairingSide × Option (Fin h), congruenceModulus pr S root c τ h i‖ ^
           κ τ h := by
 ```
-<sub>`frag:d41c52bc` · L313–330 · uses [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`New.CongruenceChoice`](07-New.CongruenceChoice.md#frag-750d2ba8), [`New.PairingSide`](08-New.PairingSide-and-3-more.md#frag-5f53f85c), [`New.congruenceModulus`](14-New.congruenceModulus.md#frag-2de73af5)</sub>
+<sub>`frag:d41c52bc` · L313–330 · uses [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`New.CongruenceChoice`](07-New.CongruenceChoice.md#frag-750d2ba8), [`New.PairingSide`](08-New.PairingSide-and-3-more.md#frag-5f53f85c), [`New.congruenceModulus`](14-New.congruenceModulus.md#frag-2de73af5), [`cost`](10-sourceCount-and-4-more.md#frag-64ef600b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -140,7 +140,7 @@ TODO(agent): one line saying what this block is.
   simp (disch := exact fun _ _ ↦ by positivity) only [total_cost, norm_moduli,
     ← Real.rpow_mul_natCast (norm_nonneg π), Real.rpow_sum_of_nonneg (norm_nonneg π)]
 ```
-<sub>`frag:b88b0b6d` · L332–373 · uses [`New.PairingSide`](08-New.PairingSide-and-3-more.md#frag-5f53f85c), [`place`](08-New.PairingSide-and-3-more.md#frag-85d143a7), [`rootExponent`](08-New.PairingSide-and-3-more.md#frag-9e172a5c), [`New.congruenceModulus`](14-New.congruenceModulus.md#frag-2de73af5), [`sum_imposes_source`](11-sum_imposes_source.md#frag-a64f9a0e), [`sum_imposes_partner`](12-sum_imposes_partner.md#frag-5367fe50), [`sum_univ`](09-sum_univ.md#frag-61577e27), [`cost`](10-sourceCount-and-4-more.md#frag-64ef600b)</sub>
+<sub>`frag:b88b0b6d` · L332–373 · uses [`New.PairingSide`](08-New.PairingSide-and-3-more.md#frag-5f53f85c), [`place`](08-New.PairingSide-and-3-more.md#frag-85d143a7), [`rootExponent`](08-New.PairingSide-and-3-more.md#frag-9e172a5c), [`New.congruenceModulus`](14-New.congruenceModulus.md#frag-2de73af5), [`sum_imposes_source`](11-sum_imposes_source.md#frag-a64f9a0e), [`sum_imposes_partner`](12-sum_imposes_partner.md#frag-5367fe50), [`sum_univ`](09-sum_univ.md#frag-61577e27), [`cost`](10-sourceCount-and-4-more.md#frag-64ef600b) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

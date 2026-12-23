@@ -38,6 +38,8 @@ content_hash: b73733c8ae22
 
 **Depends on:**
 - [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)
+- [`IsVacuum`](04-IsVacuum.md#frag-81357a6a)
+- [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
 - [`modelInner`](21-modelInner.md#frag-90af4dad)
 - [`ext`](15-add_apply-and-6-more.md#frag-433397df)
 - [`integrable_norm_sq`](23-integrable_norm_sq.md#frag-1309e090)
@@ -46,9 +48,11 @@ content_hash: b73733c8ae22
 **Used by:**
 - [`realConv_holMinorsPi_eq_zero_of_lift_eq_zero`](../../../SiegelWeil/Reproduction.lean/08-realConv_holMinorsPi_eq_zero_of_lift_eq_zero.md#frag-db9a637a) · `src/Lib/SiegelWeil/Reproduction.lean`
 - [`eq_zero_of_dataInner_self`](../AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-f6df22e5) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`injective_apply_heisenbergOp`](../AdelicRepresentation.lean/38-injective_apply_heisenbergOp.md#frag-0a400d5b) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`isUnitaryRep_detTwist`](../../Fock/OscillatorPair.lean/17-isUnitaryRep_detTwist.md#frag-1037e3a7) · `src/Lib/Weil/Fock/OscillatorPair.lean`
 - [`hasDerivAt_realWeil`](../../Fock/PolynomialVectors.lean/19-hasDerivAt_realWeil.md#frag-8277e317) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
 - [`eq_zero_of_integrated_eq_zero`](../../MixedModel/RealTheta.lean/04-eq_zero_of_integrated_eq_zero-and-2-more.md#frag-1130de61) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`eq_of_integrated_zeroTerm_eq`](../../MixedModel/Slices.lean/05-eq_of_integrated_zeroTerm_eq.md#frag-4c884f40) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`carrierForm_ne_zero`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/11-carrierForm_ne_zero.md#frag-6e2b93cd) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 <!-- /frag:links -->
 
@@ -64,7 +68,7 @@ TODO(agent): one line saying what this block is.
 /-- The inner product of the model is definite: if ⟨v, v⟩ = 0, then v = 0. -/
 lemma eq_zero_of_modelInner_self {v : he.Model} (h : he.modelInner v v = 0) : v = 0 := by
 ```
-<sub>`frag:d78efad7` · L573–574 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`modelInner`](21-modelInner.md#frag-90af4dad)</sub>
+<sub>`frag:d78efad7` · L573–574 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`IsVacuum`](04-IsVacuum.md#frag-81357a6a), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`modelInner`](21-modelInner.md#frag-90af4dad)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

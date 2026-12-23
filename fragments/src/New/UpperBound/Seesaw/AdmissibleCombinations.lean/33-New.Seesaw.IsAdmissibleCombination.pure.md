@@ -39,6 +39,7 @@ content_hash: 0b1e734a6e70
 - [`New.Seesaw.IsAdmissibleCombination`](23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f)
 - [`pure`, `New.TensorChain`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-53f5f5de) · `src/Lib/General/LinearAlgebra/TensorChains.lean`
 - [`single`](25-smul_single-and-1-more.md#frag-696b0a2d)
+- [`of_eq_isOfFinOrder_smul`](29-of_eq_isOfFinOrder_smul.md#frag-c413a6db)
 - [`pure_congr`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/14-pure_congr.md#frag-c223a5e1) · `src/Lib/General/LinearAlgebra/TensorChains.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -114,7 +115,7 @@ TODO(agent): one line saying what this block is.
     change v m t ⊗ₜ[ℂ] w s = (1 : ℂ) • v m (y (2 * m), y (2 * m + 1)) ⊗ₜ[ℂ] w y
     simp [h_init, y]
 ```
-<sub>`frag:8ac45a79` · L744–766 · uses [`single`](25-smul_single-and-1-more.md#frag-696b0a2d), [`New.TensorChain`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-3f6c5cae), [`pure`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-53f5f5de), [`New.Seesaw.IsAdmissibleCombination`](23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f), [`pure_congr`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/14-pure_congr.md#frag-c223a5e1)</sub>
+<sub>`frag:8ac45a79` · L744–766 · uses [`single`](25-smul_single-and-1-more.md#frag-696b0a2d), [`New.TensorChain`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-3f6c5cae), [`pure`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-53f5f5de), [`New.Seesaw.IsAdmissibleCombination`](23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f), [`of_eq_isOfFinOrder_smul`](29-of_eq_isOfFinOrder_smul.md#frag-c413a6db), [`pure_congr`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/14-pure_congr.md#frag-c223a5e1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

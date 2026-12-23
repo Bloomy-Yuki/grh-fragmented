@@ -39,11 +39,15 @@ content_hash: 364223ac028d
 **Depends on:**
 - [`New.TensorChain`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-3f6c5cae) · `src/Lib/General/LinearAlgebra/TensorChains.lean`
 - [`homX`](../Columns.lean/44-homX.md#frag-61c1e79d) · `src/New/UpperBound/Objects/Columns.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`IsScalingAt`](../../Size/ShortColumns.lean/22-IsScalingAt.md#frag-657b2329) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`piNPlaces`](../Columns.lean/28-piNPlaces.md#frag-83b44058) · `src/New/UpperBound/Objects/Columns.lean`
 - [`map`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/11-map.md#frag-443be78f) · `src/Lib/General/LinearAlgebra/TensorChains.lean`
 - [`liftKernel`](../Columns.lean/45-liftKernel.md#frag-b607e60f) · `src/New/UpperBound/Objects/Columns.lean`
+- [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`scalarFin`](../../../../Lib/Weil/DualPair/FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 - [`X`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`FormX`](../Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06) · `src/New/UpperBound/Objects/Columns.lean`
@@ -51,6 +55,7 @@ content_hash: 364223ac028d
 - [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`columnCount`](../Weights.lean/02-columnCount.md#frag-1fc6d610) · `src/New/UpperBound/Objects/Weights.lean`
 - [`lastEntry`](../Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d) · `src/New/UpperBound/Objects/Weights.lean`
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`TensorChain.lift_algFormRep_of_map_eq`](../LiftChains.lean/04-TensorChain.lift_algFormRep_of_map_eq.md#frag-fe4a3e4e) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`liftKernel_omega_scaling`](04-liftKernel_omega_scaling.md#frag-30e956c3)
 - [`lift_sub`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/10-lift_sub.md#frag-2db8b9dd) · `src/Lib/General/LinearAlgebra/TensorChains.lean`
@@ -82,7 +87,7 @@ theorem tensorChainLift_sub_scaling_eq_zero {m j : ℕ} (hj : j < m)
     TensorChain.lift (fun i : ℕ ↦ (D.liftKernel ϑ i).lift)
       (ψ - algFormRep D.columnCount (D.lastEntry 0) (scalarFin (D.X 0) z) ψ) m t = 0 := by
 ```
-<sub>`frag:adf93fa5` · L134–146 · uses [`New.TensorChain`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-3f6c5cae), [`homX`](../Columns.lean/44-homX.md#frag-61c1e79d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsScalingAt`](../../Size/ShortColumns.lean/22-IsScalingAt.md#frag-657b2329), [`map`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/11-map.md#frag-443be78f), [`liftKernel`](../Columns.lean/45-liftKernel.md#frag-b607e60f), [`scalarFin`](../../../../Lib/Weil/DualPair/FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b) +6 more</sub>
+<sub>`frag:adf93fa5` · L134–146 · uses [`New.TensorChain`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-3f6c5cae), [`homX`](../Columns.lean/44-homX.md#frag-61c1e79d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsScalingAt`](../../Size/ShortColumns.lean/22-IsScalingAt.md#frag-657b2329), [`piNPlaces`](../Columns.lean/28-piNPlaces.md#frag-83b44058) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +115,7 @@ TODO(agent): one line saying what this block is.
         ψ
   rw [TensorChain.lift_sub, h_moved, sub_self]
 ```
-<sub>`frag:d0bdafd0` · L148–155 · uses [`lift`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/08-liftInPairs-and-1-more.md#frag-74efb551), [`liftKernel`](../Columns.lean/45-liftKernel.md#frag-b607e60f), [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`columnCount`](../Weights.lean/02-columnCount.md#frag-1fc6d610), [`lastEntry`](../Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d), [`scalarFin`](../../../../Lib/Weil/DualPair/FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b), [`X`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`TensorChain.lift_algFormRep_of_map_eq`](../LiftChains.lean/04-TensorChain.lift_algFormRep_of_map_eq.md#frag-fe4a3e4e) +2 more</sub>
+<sub>`frag:d0bdafd0` · L148–155 · uses [`lift`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/08-liftInPairs-and-1-more.md#frag-74efb551), [`liftKernel`](../Columns.lean/45-liftKernel.md#frag-b607e60f), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`columnCount`](../Weights.lean/02-columnCount.md#frag-1fc6d610), [`lastEntry`](../Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

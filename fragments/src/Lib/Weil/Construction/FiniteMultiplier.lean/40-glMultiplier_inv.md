@@ -37,6 +37,7 @@ content_hash: b2036b7818be
 
 **Depends on:**
 - [`glMultiplier`](36-glMultiplier.md#frag-56117ab7)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`chiFin`](34-chiAdelic-and-1-more.md#frag-48de798e)
 - [`exists_eq_mul_diagGL_mul`](26-IsSaturating.mul_of_mem_intGL-and-1-more.md#frag-00813773)
 - [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -63,7 +64,7 @@ Weil data. Here Δ_f(g) = χ_f(det u) (`New.glMultiplier`), where `u` is the cho
 uÔ^ι = Ô^ι ∩ g⁻¹Ô^ι. -/
 lemma glMultiplier_inv : glMultiplier g⁻¹ = chiFin g.det * glMultiplier g := by
 ```
-<sub>`frag:85b26f38` · L833–837 · uses [`glMultiplier`](36-glMultiplier.md#frag-56117ab7), [`chiFin`](34-chiAdelic-and-1-more.md#frag-48de798e)</sub>
+<sub>`frag:85b26f38` · L833–837 · uses [`glMultiplier`](36-glMultiplier.md#frag-56117ab7), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`chiFin`](34-chiAdelic-and-1-more.md#frag-48de798e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +92,7 @@ TODO(agent): one line saying what this block is.
     glMultiplier_mul_diagGL_mul hk hk', ← Finset.prod_mul_distrib]
   exact Finset.prod_congr rfl fun i _ ↦ chiFin_denominatorIdele_inv (d i)
 ```
-<sub>`frag:0304390b` · L839–846 · uses [`exists_eq_mul_diagGL_mul`](26-IsSaturating.mul_of_mem_intGL-and-1-more.md#frag-00813773), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`chiFin`](34-chiAdelic-and-1-more.md#frag-48de798e), [`chiFin_det_eq_one_of_mem`](37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-31f712ce), [`glMultiplier_mul_diagGL_mul`](37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-bd4f6cab), [`chiFin_denominatorIdele_inv`](38-chiFin_denominatorIdele_inv.md#frag-b087afaa)</sub>
+<sub>`frag:0304390b` · L839–846 · uses [`exists_eq_mul_diagGL_mul`](26-IsSaturating.mul_of_mem_intGL-and-1-more.md#frag-00813773), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`chiFin`](34-chiAdelic-and-1-more.md#frag-48de798e), [`chiFin_det_eq_one_of_mem`](37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-31f712ce), [`glMultiplier_mul_diagGL_mul`](37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-bd4f6cab), [`chiFin_denominatorIdele_inv`](38-chiFin_denominatorIdele_inv.md#frag-b087afaa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

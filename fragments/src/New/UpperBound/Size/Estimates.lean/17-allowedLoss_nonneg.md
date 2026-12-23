@@ -37,6 +37,8 @@ content_hash: aa56d0db7ab6
 
 **Depends on:**
 - [`allowedLoss`](16-allowedLoss.md#frag-2320ce59)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`loss`](../ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-b7a5e2ce) · `src/New/UpperBound/Size/ShortColumns.lean`
 
 **Used by:**
@@ -56,7 +58,7 @@ lemma allowedLoss_nonneg (p : ℕ) : 0 ≤ D.allowedLoss p := by
   unfold allowedLoss loss
   positivity
 ```
-<sub>`frag:44581745` · L349–351 · uses [`allowedLoss`](16-allowedLoss.md#frag-2320ce59), [`loss`](../ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-b7a5e2ce)</sub>
+<sub>`frag:44581745` · L349–351 · uses [`allowedLoss`](16-allowedLoss.md#frag-2320ce59), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`loss`](../ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-b7a5e2ce)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

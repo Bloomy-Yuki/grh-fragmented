@@ -38,6 +38,8 @@ content_hash: 0b1e49f409d3
 **Depends on:**
 - [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76) · `src/New/Spanning/Bessel/Basic.lean`
 - [`G`, `Classes`, `ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`amplitudeSum`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-343e4044) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`summable_amplitude`](../../Unfolding/AmplitudeSums.lean/27-summable_amplitude.md#frag-f5ccfdeb) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
 - [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -69,7 +71,7 @@ lemma hasSum_amplitudeSum_fibre {side : FullOrCut} {ι : Type} (f : S.G E → ι
       T ∩ f ⁻¹' {i} ∩ S.termsOver c s c' := by grind
   simp [amplitudeSum, ← tsum_image, _root_.tsum_subtype, Set.image, h_set]
 ```
-<sub>`frag:51caa4a4` · L741–753 · uses [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`amplitudeSum`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`summable_amplitude`](../../Unfolding/AmplitudeSums.lean/27-summable_amplitude.md#frag-f5ccfdeb), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56)</sub>
+<sub>`frag:51caa4a4` · L741–753 · uses [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`amplitudeSum`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`summable_amplitude`](../../Unfolding/AmplitudeSums.lean/27-summable_amplitude.md#frag-f5ccfdeb) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

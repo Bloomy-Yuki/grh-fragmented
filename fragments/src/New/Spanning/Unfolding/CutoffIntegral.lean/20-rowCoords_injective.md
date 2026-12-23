@@ -38,6 +38,7 @@ content_hash: 08f0cefd59ba
 **Depends on:**
 - [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`rowCoords`](12-freeRowCoords-and-2-more.md#frag-50d10fbf)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`injective_freeEntries_besselU`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/16-injective_freeEntries_besselU.md#frag-d4e3940b) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
 
 **Used by:**
@@ -61,7 +62,7 @@ lemma rowCoords_injective : Injective (rowCoords (E := E) (𝔰 := 𝔰)) := by
     (funext fun ⟨(a, j), hj⟩ ↦ congrFun₂ (congrFun h_free a) ⟨j, hj⟩ v)
     (funext fun a ↦ congrFun₂ h_im a v))
 ```
-<sub>`frag:2b4dd2ac` · L471–477 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`rowCoords`](12-freeRowCoords-and-2-more.md#frag-50d10fbf), [`injective_freeEntries_besselU`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/16-injective_freeEntries_besselU.md#frag-d4e3940b)</sub>
+<sub>`frag:2b4dd2ac` · L471–477 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`rowCoords`](12-freeRowCoords-and-2-more.md#frag-50d10fbf), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`injective_freeEntries_besselU`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/16-injective_freeEntries_besselU.md#frag-d4e3940b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

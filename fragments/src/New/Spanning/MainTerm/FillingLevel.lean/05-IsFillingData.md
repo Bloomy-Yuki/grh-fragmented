@@ -38,9 +38,12 @@ content_hash: 88f789cf2688
 **Depends on:**
 - [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`PlaceData`](../../Frames/Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`IntegralPlace.IsLargeLatticeData`](../../Frames/StandardLevel.lean/08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`charOnPlaces`](../GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 - [`ideleM`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8d2c778d) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -110,7 +113,7 @@ class IsFillingData [P : IntegralPlace (LocProd T)]
   /-- The modulus of `F` is the component of `M` at `T`. -/
   levelUnit_eq : F.levelUnit = S.ideleM.map (evalPlaces T)
 ```
-<sub>`frag:5a8c8e4c` · L100–111 · uses [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`PlaceData`](../../Frames/Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`IntegralPlace.IsLargeLatticeData`](../../Frames/StandardLevel.lean/08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7), [`charOnPlaces`](../GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176), [`ideleM`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8d2c778d) +1 more</sub>
+<sub>`frag:5a8c8e4c` · L100–111 · uses [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`PlaceData`](../../Frames/Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

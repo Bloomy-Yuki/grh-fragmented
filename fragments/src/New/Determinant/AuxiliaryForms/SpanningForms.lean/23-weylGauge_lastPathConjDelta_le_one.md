@@ -38,14 +38,17 @@ content_hash: 9c8c8f25dc02
 
 **Depends on:**
 - [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
-- [`integralAbove`, `weylGauge`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
-- [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
-- [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
-- [`lastPathColumns`, `lastPathDetExp`](../LastPath.lean/12-lastPathColumns-and-1-more.md#frag-95648e61) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`integralAbove`, `weylGauge`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
+- [`lastPathColumns`, `lastPathDetExp`](../LastPath.lean/12-lastPathColumns-and-1-more.md#frag-95648e61) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`lastPathToAlgForm`](../LastPath.lean/21-lastPathToAlgForm.md#frag-c13a55bf) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`lastPathConjDelta`](19-lastPathDelta-and-1-more.md#frag-540087c8)
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`lastPathToAlgForm_lastPathConjDelta`](20-lastPathToAlgForm_lastPathConjDelta.md#frag-173f4c7c)
 - [`Rows.weylGauge_deltaForm_le`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/14-Rows.weylGauge_deltaForm_le.md#frag-fb71e9ca) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -75,7 +78,7 @@ lemma weylGauge_lastPathConjDelta_le_one {p : ℕ} [Fact p.Prime] [PadicPlace p]
   refine (weylGauge_deltaForm_le (n := D.Y D.m) (by simp)).trans ?_
   simp [IsUltrametricDist.norm_intCast_le_one, weylGauge_le_one_iff, hx]
 ```
-<sub>`frag:e24304ef` · L646–655 · uses [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`integralAbove`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60), [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`lastPathColumns`](../LastPath.lean/12-lastPathColumns-and-1-more.md#frag-95648e61), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`weylGauge`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041) +7 more</sub>
+<sub>`frag:e24304ef` · L646–655 · uses [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`integralAbove`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

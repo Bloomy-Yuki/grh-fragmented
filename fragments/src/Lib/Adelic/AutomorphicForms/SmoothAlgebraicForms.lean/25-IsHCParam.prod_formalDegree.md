@@ -37,7 +37,9 @@ content_hash: c7627906c6d9
 
 **Depends on:**
 - [`IsHCParam`, `gramForm`, `highestVector`, `conjWeylRep`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
+- [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
+- [`formalDegree`, `dsCoeff`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`IsHCParam.gramForm_conjWeylRep_eq_dsCoeff`](24-IsHCParam.gramForm_conjWeylRep_eq_dsCoeff.md#frag-d9580c38)
 - [`dsCoeff_inv`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/07-dsCoeff_inv.md#frag-413c5ba0) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
@@ -48,6 +50,7 @@ content_hash: c7627906c6d9
 
 **Used by:**
 - [`realConv_typeKernel`](../AutomorphicAsAlgebraic.lean/08-realConv_typeKernel.md#frag-0756237b) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
+- [`finrank_principalForms_spaceW`](../../../../New/Spanning/SecondMoment/SpanningTheorem.lean/03-finrank_principalForms_spaceW.md#frag-cb8cba94) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-fa068a1e"></a>
@@ -69,7 +72,7 @@ representation of weight (κ, e) of a product of compact groups U(n). -/
 lemma IsHCParam.prod_formalDegree (h : IsHCParam κ e l) :
     ∏ w : Φ, (l w).formalDegree = Fintype.card (WeylIndex n κ) := by
 ```
-<sub>`frag:fa068a1e` · L575–583 · uses [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6)</sub>
+<sub>`frag:fa068a1e` · L575–583 · uses [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`formalDegree`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +121,7 @@ end WeightParameter
 
 end
 ```
-<sub>`frag:77d466d0` · L585–613 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`highestVector`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-32a53e4a), [`conjWeylRep`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-f9dcede3), [`IsHCParam.gramForm_conjWeylRep_eq_dsCoeff`](24-IsHCParam.gramForm_conjWeylRep_eq_dsCoeff.md#frag-d9580c38), [`dsCoeff_inv`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/07-dsCoeff_inv.md#frag-413c5ba0), [`IsHCParam.hasGap`](22-IsHCParam.hasGap.md#frag-c877aabb), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) +3 more</sub>
+<sub>`frag:77d466d0` · L585–613 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`highestVector`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-32a53e4a), [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`conjWeylRep`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-f9dcede3), [`IsHCParam.gramForm_conjWeylRep_eq_dsCoeff`](24-IsHCParam.gramForm_conjWeylRep_eq_dsCoeff.md#frag-d9580c38), [`dsCoeff_inv`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/07-dsCoeff_inv.md#frag-413c5ba0), [`IsHCParam.hasGap`](22-IsHCParam.hasGap.md#frag-c877aabb) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

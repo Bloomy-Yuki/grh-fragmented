@@ -38,12 +38,15 @@ content_hash: 47d0554d9389
 
 **Depends on:**
 - [`Λ`, `twistedTranslate`, `multiplier`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ThetaTori.normalizedShift`, `ThetaTori.canonicalMultiplier`](../../../../Lib/Shimura/ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`quadGen`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb) · `src/Lib/CM/Sigma/Basic.lean`
 - [`RealComplexForm`](../../../../Lib/Shimura/ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`multiplier_eq_canonicalMultiplier`](../../../../Lib/CM/Sigma/ThetaSections.lean/30-multiplier_eq_canonicalMultiplier.md#frag-c23396ec) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`riemannForm_pullForm`](../../../../Lib/Shimura/ComplexTheta/AppellHumbertData.lean/12-differentiable_thetaShift-and-4-more.md#frag-474ed8ca) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`RealComplexForm.thetaShift`](../../../../Lib/Shimura/ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-9f8027c5) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`thetaShift_prod`](../../../../Lib/Shimura/ComplexTheta/DimensionFormula.lean/28-thetaShift_prod.md#frag-5a44ced8) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 
@@ -74,7 +77,7 @@ lemma normalizedShift_prod_comp_of_mem_lattice
     ThetaTori.normalizedShift (∑ i : I × n, pullForm (A i) (m i.1 • C.hermitianForm))
       (conj (quadGen P.d) • 1) u (∏ i : I × n, f i ∘ A i) = ∏ i : I × n, f i ∘ A i := by
 ```
-<sub>`frag:a3878367` · L883–895 · uses [`Λ`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`twistedTranslate`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`multiplier`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-ae597ede), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`ThetaTori.normalizedShift`](../../../../Lib/Shimura/ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6), [`quadGen`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb)</sub>
+<sub>`frag:a3878367` · L883–895 · uses [`Λ`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`twistedTranslate`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`multiplier`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-ae597ede), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`ThetaTori.normalizedShift`](../../../../Lib/Shimura/ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6), [`quadGen`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +111,7 @@ TODO(agent): one line saying what this block is.
 
 end FrameProduct
 ```
-<sub>`frag:1ac8c9d9` · L897–910 · uses [`RealComplexForm`](../../../../Lib/Shimura/ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`ThetaTori.canonicalMultiplier`](../../../../Lib/Shimura/ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b), [`quadGen`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`multiplier`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-ae597ede), [`multiplier_eq_canonicalMultiplier`](../../../../Lib/CM/Sigma/ThetaSections.lean/30-multiplier_eq_canonicalMultiplier.md#frag-c23396ec), [`riemannForm_pullForm`](../../../../Lib/Shimura/ComplexTheta/AppellHumbertData.lean/12-differentiable_thetaShift-and-4-more.md#frag-474ed8ca), [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) +1 more</sub>
+<sub>`frag:1ac8c9d9` · L897–910 · uses [`RealComplexForm`](../../../../Lib/Shimura/ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`ThetaTori.canonicalMultiplier`](../../../../Lib/Shimura/ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b), [`quadGen`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`multiplier`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-ae597ede), [`multiplier_eq_canonicalMultiplier`](../../../../Lib/CM/Sigma/ThetaSections.lean/30-multiplier_eq_canonicalMultiplier.md#frag-c23396ec) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

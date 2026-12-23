@@ -37,6 +37,8 @@ content_hash: bd5048024127
 
 **Depends on:**
 - [`GridIndex`](02-GridIndex.md#frag-8e6efd31)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`card_gridIndex`](11-card_gridIndex-and-1-more.md#frag-0956a170)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -55,7 +57,7 @@ instance : Nonempty (D.GridIndex z i j) := by
   rw [← card_pos_iff, D.card_gridIndex]
   grind
 ```
-<sub>`frag:fd177d30` · L472–474 · uses [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`card_gridIndex`](11-card_gridIndex-and-1-more.md#frag-0956a170)</sub>
+<sub>`frag:fd177d30` · L472–474 · uses [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`card_gridIndex`](11-card_gridIndex-and-1-more.md#frag-0956a170)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: cb2580b200d5
 
 **Depends on:**
 - [`IsUnitaryCasimirGe`, `HCParam.casimirKValue`](08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531)
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`GlModule`](02-GlModule.md#frag-00f53042)
 - [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HCParam.IsKHighest`, `GlModule.casimir`](06-IsDerivedAction-and-5-more.md#frag-649743dd)
 - [`lowestKType`, `casimirValue`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
@@ -74,7 +76,7 @@ theorem HCParam.IsKHighest.sum_card_sq_add_mul_nonneg {x : H} (h_unitary : IsUni
     [hg : l.HasGap g] (hx_high : l.IsKHighest ρ (l.lowestKType + ν) x) (hx_ne : x ≠ 0) :
     0 ≤ ∑ a : n, (Fintype.card n ^ 2 + ν a * (ν a + l a)) := by
 ```
-<sub>`frag:d74f7ed0` · L455–463 · uses [`IsUnitaryCasimirGe`](08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531), [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam.IsKHighest`](06-IsDerivedAction-and-5-more.md#frag-649743dd), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6)</sub>
+<sub>`frag:d74f7ed0` · L455–463 · uses [`IsUnitaryCasimirGe`](08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`GlModule`](02-GlModule.md#frag-00f53042), [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam.IsKHighest`](06-IsDerivedAction-and-5-more.md#frag-649743dd), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -137,7 +139,7 @@ end New
 
 end
 ```
-<sub>`frag:50f8a319` · L465–507 · uses [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`twoRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-a30e80a4), [`GlModule.casimir`](06-IsDerivedAction-and-5-more.md#frag-5cb3b0f0), [`GlModule.casimirK`](07-GlModule.casimirK.md#frag-f7fc4d91), [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`GlModule.casimir_eq_diag_add_twoRho_add`](20-GlModule.casimir_eq_diag_add_twoRho_add.md#frag-80f1d787), [`HCParam.HasGap.neg`](../../FlenstedJensen/Defs.lean/16-HCParam.HasGap.mono-and-2-more.md#frag-bb35acd0), [`HCParam.IsKHighest.casimirK_eq_smul`](21-HCParam.IsKHighest.casimirK_eq_smul.md#frag-eec20a53) +6 more</sub>
+<sub>`frag:50f8a319` · L465–507 · uses [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`twoRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-a30e80a4), [`GlModule.casimir`](06-IsDerivedAction-and-5-more.md#frag-5cb3b0f0), [`GlModule`](02-GlModule.md#frag-00f53042), [`GlModule.casimirK`](07-GlModule.casimirK.md#frag-f7fc4d91), [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`GlModule.casimir_eq_diag_add_twoRho_add`](20-GlModule.casimir_eq_diag_add_twoRho_add.md#frag-80f1d787) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

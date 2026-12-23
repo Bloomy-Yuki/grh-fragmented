@@ -38,8 +38,12 @@ content_hash: 0feccd4f4731
 
 **Depends on:**
 - [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`ThetaTorus`](../../ThetaModuli/PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`valuation_thetaCoord_le_of_le_inf`](09-valuation_thetaCoord_le_of_le_inf.md#frag-78e9b028)
-- [`torsionPoints`, `LatticeForm.sizeAt`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`torsionPoints`, `LatticeForm.sizeAt`, `LatticeForm.sizes`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 - [`thetaNorm_thetaCoord`](../../ThetaModuli/PELThetaTori.lean/54-thetaNorm_thetaCoord.md#frag-da4cc9a8) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`le_iSup_of_mem_sizes`](../../GoodReduction/TorsionSizes.lean/16-le_iSup_of_mem_sizes.md#frag-1d808af9) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 - [`mul_shift_mem_sizes`](../../GoodReduction/TorsionSizes.lean/09-mul_shift_mem_sizes.md#frag-76b69db7) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
@@ -70,7 +74,7 @@ lemma exists_forall_valuation_thetaCoord_zero_le (h_good : HasGoodReduction x.au
     ∃ u : D.dualTorsion, ∀ i ∈ [u, -u, s - u], ∀ t : D.dualTorsion,
       v (x.thetaCoord t 0) ≤ v (x.thetaCoord i 0) := by
 ```
-<sub>`frag:7e3c5fc4` · L463–471 · uses [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94)</sub>
+<sub>`frag:7e3c5fc4` · L463–471 · uses [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94), [`ThetaTorus`](../../ThetaModuli/PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -135,7 +139,7 @@ TODO(agent): one line saying what this block is.
     exact le_of_mul_le_mul_right h_sup (pow_pos hρ D.paddedNorm)
   exact x.mul_sizeAt_le_inf_mul_thetaNorm_pow hr_eq (by simpa using hv) ho hu h_top h_le
 ```
-<sub>`frag:85084357` · L473–517 · uses [`valuation_thetaCoord_le_of_le_inf`](09-valuation_thetaCoord_le_of_le_inf.md#frag-78e9b028), [`torsionPoints`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66), [`LatticeForm.sizeAt`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-d7b2e9ec), [`thetaNorm_thetaCoord`](../../ThetaModuli/PELThetaTori.lean/54-thetaNorm_thetaCoord.md#frag-da4cc9a8), [`le_iSup_of_mem_sizes`](../../GoodReduction/TorsionSizes.lean/16-le_iSup_of_mem_sizes.md#frag-1d808af9), [`mul_shift_mem_sizes`](../../GoodReduction/TorsionSizes.lean/09-mul_shift_mem_sizes.md#frag-76b69db7), [`thetaSpace.pow`](../../ComplexTheta/AppellHumbertData.lean/32-thetaSpace.pow.md#frag-94332a8a), [`thetaNorm_pow`](../NormalGeneration.lean/09-thetaNorm_smul-and-3-more.md#frag-e1182724) +1 more</sub>
+<sub>`frag:85084357` · L473–517 · uses [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`ThetaTorus`](../../ThetaModuli/PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`valuation_thetaCoord_le_of_le_inf`](09-valuation_thetaCoord_le_of_le_inf.md#frag-78e9b028), [`torsionPoints`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66), [`LatticeForm.sizeAt`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-d7b2e9ec), [`thetaNorm_thetaCoord`](../../ThetaModuli/PELThetaTori.lean/54-thetaNorm_thetaCoord.md#frag-da4cc9a8) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

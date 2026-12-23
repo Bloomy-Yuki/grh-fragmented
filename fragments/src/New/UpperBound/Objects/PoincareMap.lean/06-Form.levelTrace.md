@@ -38,12 +38,15 @@ content_hash: 005eb5ca5871
 **Depends on:**
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 
 **Used by:**
 - [`Form.levelTrace_apply`](07-Form.levelTrace_apply.md#frag-fae17c3c)
 - [`Form.hasLevel_levelTrace`](08-Form.hasLevel_levelTrace.md#frag-a664ff21)
 - [`Form.integral_levelTrace_mul`](09-Form.integral_levelTrace_mul.md#frag-06c084c3)
+- [`integral_mul_poincareAt`](16-integral_mul_poincareAt.md#frag-8eb59624)
 <!-- /frag:links -->
 
 <a id="frag-f865d9cd"></a>
@@ -61,7 +64,7 @@ def Form.levelTrace (J K : Subgroup (Gf E n)) [Fintype (K ⧸ J.subgroupOf K)] (
     V.Form e :=
   ∑ q : K ⧸ J.subgroupOf K, V.formRep e q.out z
 ```
-<sub>`frag:f865d9cd` · L79–83 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b)</sub>
+<sub>`frag:f865d9cd` · L79–83 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

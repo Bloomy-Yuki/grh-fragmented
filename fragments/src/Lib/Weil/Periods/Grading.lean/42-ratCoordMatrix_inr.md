@@ -38,6 +38,7 @@ content_hash: 57e1958a0098
 **Depends on:**
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratCoordMatrixFin`](40-ratCoordMatrixFin.md#frag-48fe2e54)
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ratCoordMatrixFin_snd`, `ratCoordMatrix_eq`](41-ratCoordMatrix_eq-and-1-more.md#frag-3e1a3dd7)
@@ -72,7 +73,7 @@ lemma ratCoordMatrix_inr (g : Gf E ι) (a b : ι) :
   simpa [ratCoordMatrix_eq, mul_apply, Prod.fst_sum, funext_iff, apply_ite,
     Matrix.one_apply] using h_inf
 ```
-<sub>`frag:f97ddbeb` · L729–738 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`ratCoordMatrixFin`](40-ratCoordMatrixFin.md#frag-48fe2e54), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ratCoordMatrixFin_snd`](41-ratCoordMatrix_eq-and-1-more.md#frag-3e1a3dd7), [`ratCoordMatrix_eq`](41-ratCoordMatrix_eq-and-1-more.md#frag-04a12f21)</sub>
+<sub>`frag:f97ddbeb` · L729–738 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ratCoordMatrixFin`](40-ratCoordMatrixFin.md#frag-48fe2e54), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ratCoordMatrixFin_snd`](41-ratCoordMatrix_eq-and-1-more.md#frag-3e1a3dd7), [`ratCoordMatrix_eq`](41-ratCoordMatrix_eq-and-1-more.md#frag-04a12f21)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

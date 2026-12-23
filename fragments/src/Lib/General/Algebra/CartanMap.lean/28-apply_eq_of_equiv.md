@@ -40,7 +40,7 @@ content_hash: e74cec87eb2b
 - [`FiniteKilledFixedInj`](06-FiniteKilledFixedInj.md#frag-90fb177f)
 - [`IsMultiplicative`](27-IsMultiplicative.md#frag-b4aebe53)
 - [`IsHigmanProjective`](02-IsHigmanProjective-and-1-more.md#frag-dcd9792a)
-- [`IsShortExact`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eb1cf2b7) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`IsShortExact`, `Hom`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eb1cf2b7) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`FiniteKilledFixedInj.left_of_isShortExact`](07-FiniteKilledFixedInj.left_of_isShortExact.md#frag-450434be)
 
 **Used by:**
@@ -75,7 +75,7 @@ lemma apply_eq_of_equiv (h_mul : IsMultiplicative φ)
     ⟨injective_of_subsingleton _, fun a ↦ by simp, u.surjective⟩
   rw [h_mul h_exact hA, h_higman (hA.left_of_isShortExact h_exact) ⟨0, fun _ ↦ rfl⟩, one_mul]
 ```
-<sub>`frag:5e51f518` · L517–533 · uses [`New.DiscreteModule`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`FiniteKilledFixedInj`](06-FiniteKilledFixedInj.md#frag-90fb177f), [`IsMultiplicative`](27-IsMultiplicative.md#frag-b4aebe53), [`IsHigmanProjective`](02-IsHigmanProjective-and-1-more.md#frag-dcd9792a), [`IsShortExact`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eb1cf2b7), [`FiniteKilledFixedInj.left_of_isShortExact`](07-FiniteKilledFixedInj.left_of_isShortExact.md#frag-450434be)</sub>
+<sub>`frag:5e51f518` · L517–533 · uses [`New.DiscreteModule`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`FiniteKilledFixedInj`](06-FiniteKilledFixedInj.md#frag-90fb177f), [`IsMultiplicative`](27-IsMultiplicative.md#frag-b4aebe53), [`IsHigmanProjective`](02-IsHigmanProjective-and-1-more.md#frag-dcd9792a), [`IsShortExact`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eb1cf2b7), [`Hom`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-67267190), [`FiniteKilledFixedInj.left_of_isShortExact`](07-FiniteKilledFixedInj.left_of_isShortExact.md#frag-450434be)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

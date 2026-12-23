@@ -37,6 +37,7 @@ content_hash: 8c7b9210f6bd
 
 **Depends on:**
 - [`translatedY`, `translatedX`](40-fragment-and-7-more.md#frag-f9d892ce)
+- [`CMLattice`](39-CMLattice.md#frag-e8a086db)
 - [`New.derivWeierstrassP_eq_zero_iff`](36-New.derivWeierstrassP_eq_zero_iff.md#frag-a7aa7c57)
 
 **Used by:**
@@ -67,7 +68,7 @@ end New
 
 end CMLatticeDefs
 ```
-<sub>`frag:6cb23f44` · L836–848 · uses [`translatedY`](40-fragment-and-7-more.md#frag-f9d892ce), [`New.derivWeierstrassP_eq_zero_iff`](36-New.derivWeierstrassP_eq_zero_iff.md#frag-a7aa7c57), [`translatedX`](40-fragment-and-7-more.md#frag-bad0edad)</sub>
+<sub>`frag:6cb23f44` · L836–848 · uses [`translatedY`](40-fragment-and-7-more.md#frag-f9d892ce), [`CMLattice`](39-CMLattice.md#frag-e8a086db), [`New.derivWeierstrassP_eq_zero_iff`](36-New.derivWeierstrassP_eq_zero_iff.md#frag-a7aa7c57), [`translatedX`](40-fragment-and-7-more.md#frag-bad0edad)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

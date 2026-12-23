@@ -39,6 +39,7 @@ content_hash: 7c73c7c398c1
 **Depends on:**
 - [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/08-negLogTheta.md#frag-39b5834e) · `src/Lib/CM/Integrality/LogTheta.lean`
 - [`piPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/02-piPrime.md#frag-68d7abc5) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
@@ -72,7 +73,7 @@ lemma exists_negLogTheta_frobenius_congruence (hp : chiK d p ≠ 1) :
       (primeNorm d p : ℂ_[p]) • C.negLogTheta - rescale (ιₚ (piPrime d p)) C.negLogTheta =
         ιₚ (piPrime d p) • H := by
 ```
-<sub>`frag:3d8c2bd0` · L277–282 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/08-negLogTheta.md#frag-39b5834e), [`piPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/02-piPrime.md#frag-68d7abc5)</sub>
+<sub>`frag:3d8c2bd0` · L277–282 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/08-negLogTheta.md#frag-39b5834e), [`piPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/02-piPrime.md#frag-68d7abc5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +113,7 @@ end New
 
 end FrobeniusCongruence
 ```
-<sub>`frag:4e485e7a` · L284–303 · uses [`piPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/02-piPrime.md#frag-68d7abc5), [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`exists_rescale_theta_eq_pow_mul_one_add_smul`](11-exists_rescale_theta_eq_pow_mul_one_add_smul.md#frag-d4c2e425), [`piPrime_ne_zero`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/16-hasSum_div_pow_positivePartnerExponents-and-3-more.md#frag-abf50926), [`negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/08-negLogTheta.md#frag-39b5834e), [`constantCoeff_smul_sub_rescale`](../../../../Lib/General/Algebra/SeriesBounds.lean/03-derivative_expSubst-and-2-more.md#frag-9b9eccc9) +5 more</sub>
+<sub>`frag:4e485e7a` · L284–303 · uses [`piPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/02-piPrime.md#frag-68d7abc5), [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`exists_rescale_theta_eq_pow_mul_one_add_smul`](11-exists_rescale_theta_eq_pow_mul_one_add_smul.md#frag-d4c2e425), [`piPrime_ne_zero`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/16-hasSum_div_pow_positivePartnerExponents-and-3-more.md#frag-abf50926), [`negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/08-negLogTheta.md#frag-39b5834e) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

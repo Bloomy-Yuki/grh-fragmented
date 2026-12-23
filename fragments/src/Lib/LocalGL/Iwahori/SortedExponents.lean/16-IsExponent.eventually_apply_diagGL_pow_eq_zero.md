@@ -52,7 +52,8 @@ content_hash: eb25847b5d46
 - [`IsExponent.apply_monomial_translate`](../QuadraticRelation.lean/17-IsExponent.apply_monomial_translate.md#frag-e7089759) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
 - [`mem_proIwahori_iff_blockParahoric`](../QuadraticRelation.lean/02-mem_blockParahoric-and-1-more.md#frag-ba2b07e8) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_sorted_isIwahoriEigen_of_diagGL_smul`](19-exists_sorted_isIwahoriEigen_of_diagGL_smul.md#frag-1df567ba)
 <!-- /frag:links -->
 
 <a id="frag-5b03ce40"></a>

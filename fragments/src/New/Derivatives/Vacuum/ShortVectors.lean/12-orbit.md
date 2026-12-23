@@ -37,6 +37,7 @@ content_hash: 6367a3bca2a0
 
 **Depends on:**
 - [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ζ`, `galOfPlace`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
@@ -60,7 +61,7 @@ content_hash: 6367a3bca2a0
 noncomputable def orbit (y : P.E s) (x : Fin (P.q₁ s) × P.Φ s) : P.E s :=
   P.ζ s ^ x.1.val * P.galOfPlace s x.2 y
 ```
-<sub>`frag:bc37d955` · L249–252 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b), [`galOfPlace`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-80f7bc01)</sub>
+<sub>`frag:bc37d955` · L249–252 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b), [`galOfPlace`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-80f7bc01)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,8 +38,10 @@ content_hash: 7186022af821
 
 **Depends on:**
 - [`ActsOnFrame`](30-ActsOnFrame.md#frag-59ad676f)
-- [`𝔸`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`, `stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝔸`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`radicalElement`](37-radicalElement.md#frag-06870528)
 - [`levi`](33-levi.md#frag-58054cbb)
 - [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -106,7 +108,7 @@ lemma exists_eq_radicalElement_mul_levi (hk : D.ActsOnFrame g a) :
       t.val = a ∧
       g₀.adeleMatrix = D.iCoord * (g.adeleMatrix * D.iAdelic) := by
 ```
-<sub>`frag:e67201ac` · L862–870 · uses [`ActsOnFrame`](30-ActsOnFrame.md#frag-59ad676f), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`radicalElement`](37-radicalElement.md#frag-06870528), [`levi`](33-levi.md#frag-58054cbb), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed)</sub>
+<sub>`frag:e67201ac` · L862–870 · uses [`ActsOnFrame`](30-ActsOnFrame.md#frag-59ad676f), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`radicalElement`](37-radicalElement.md#frag-06870528), [`levi`](33-levi.md#frag-58054cbb), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -167,7 +169,7 @@ TODO(agent): one line saying what this block is.
   · -- The matrix of `g₀` is the `V₀`-block of `g`.
     simp [g₀, hg, Matrix.add_mul, Matrix.mul_assoc, Matrix.mul_add]
 ```
-<sub>`frag:89bc7793` · L872–912 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ActsOnFrame.isUnit`](32-ActsOnFrame.isUnit.md#frag-fb4edca5), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0), [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0), [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78) +10 more</sub>
+<sub>`frag:89bc7793` · L872–912 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ActsOnFrame.isUnit`](32-ActsOnFrame.isUnit.md#frag-fb4edca5), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,7 +38,9 @@ content_hash: af97a7bd0ff8
 
 **Depends on:**
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
-- [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`, `Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`Filling.isStable_hasCellRank`](../../Unfolding/Link.lean/13-Filling.isStable_hasCellRank.md#frag-e2d26b82) · `src/New/Spanning/Unfolding/Link.lean`
@@ -68,7 +70,7 @@ lemma HasCellRank.of_mem_doubleCoset {δ : S.G E}
   rw [inv_inv] at h_stable
   exact h_stable.2 h_rank
 ```
-<sub>`frag:042f6cc6` · L52–62 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Filling.isStable_hasCellRank`](../../Unfolding/Link.lean/13-Filling.isStable_hasCellRank.md#frag-e2d26b82)</sub>
+<sub>`frag:042f6cc6` · L52–62 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Filling.isStable_hasCellRank`](../../Unfolding/Link.lean/13-Filling.isStable_hasCellRank.md#frag-e2d26b82)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

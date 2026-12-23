@@ -37,6 +37,7 @@ content_hash: 998bef97a1c9
 **Source:** [`src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean` L92–105](../../../../../../src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean#L92-L105) · **File overview:** [AlgebraicValues.lean](README.md)
 
 **Depends on:**
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`principalIdele`, `idelesUnitOff`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`finIdeleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/11-instance-IsCMField-E-IsStarStable-O-E-and-1-more.md#frag-e74ff80c) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`ideleAbs_finIdeleIncl_eq_one`](../../../Adelic/Adeles/IdeleModulus.lean/03-ideleAbs_apply-and-4-more.md#frag-0149e438) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
@@ -62,7 +63,7 @@ theorem prod_norm_map_embeddings_eq_inv_finIdeleAbs_pow {N : ℕ} {γ : Kˣ}
     (h_unit : y ^ N / principalIdele γ ∈ idelesUnitOff ∅) (σ : ℂ →+* ℂ) :
     ∏ τ : K →+* ℂ, ‖σ (τ γ)‖ = (finIdeleAbs y ^ N)⁻¹ := by
 ```
-<sub>`frag:7eed38c1` · L92–97 · uses [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`idelesUnitOff`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1), [`finIdeleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/11-instance-IsCMField-E-IsStarStable-O-E-and-1-more.md#frag-e74ff80c)</sub>
+<sub>`frag:7eed38c1` · L92–97 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`idelesUnitOff`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1), [`finIdeleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/11-instance-IsCMField-E-IsStarStable-O-E-and-1-more.md#frag-e74ff80c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +90,7 @@ TODO(agent): one line saying what this block is.
     finIdeleAbs_principalIdele, ← norm_prod, ← map_prod, h_prod]
   simp
 ```
-<sub>`frag:014632f3` · L99–105 · uses [`finIdeleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/11-instance-IsCMField-E-IsStarStable-O-E-and-1-more.md#frag-e74ff80c), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`ideleAbs_finIdeleIncl_eq_one`](../../../Adelic/Adeles/IdeleModulus.lean/03-ideleAbs_apply-and-4-more.md#frag-0149e438), [`finIdeleAbs_principalIdele`](../../../Adelic/Adeles/IdeleModulus.lean/12-finIdeleAbs_apply-and-3-more.md#frag-07346665)</sub>
+<sub>`frag:014632f3` · L99–105 · uses [`finIdeleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/11-instance-IsCMField-E-IsStarStable-O-E-and-1-more.md#frag-e74ff80c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`ideleAbs_finIdeleIncl_eq_one`](../../../Adelic/Adeles/IdeleModulus.lean/03-ideleAbs_apply-and-4-more.md#frag-0149e438), [`finIdeleAbs_principalIdele`](../../../Adelic/Adeles/IdeleModulus.lean/12-finIdeleAbs_apply-and-3-more.md#frag-07346665)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

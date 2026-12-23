@@ -42,7 +42,9 @@ content_hash: 87e13f07e81e
 - [`idem`](../Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`eq_zero_of_forall_stdAddChar_mul_idemAdele`](24-eq_zero_of_forall_stdAddChar_mul_idemAdele.md#frag-c219fdd2)
 - [`strong_approximation`](25-strong_approximation.md#frag-e1134be1)
+- [`denseRange_Φ`](26-denseRange_.md#frag-c4decddd)
 - [`New.Exchange.denseRange_rat_matrix_add`](27-New.Exchange.denseRange_rat_matrix_add.md#frag-cad3eda9)
 - [`weak_approximation`](../../Unitary/WeakApproximation.lean/19-weak_approximation.md#frag-352a40c5) · `src/Lib/Adelic/Unitary/WeakApproximation.lean`
 - [`New.Exchange.IsAutFunction.apply_eq_apply_one`](../../../SiegelWeil/Formula/StrongApproximation.lean/04-New.Exchange.IsAutFunction.apply_eq_apply_one.md#frag-0bee8a02) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`

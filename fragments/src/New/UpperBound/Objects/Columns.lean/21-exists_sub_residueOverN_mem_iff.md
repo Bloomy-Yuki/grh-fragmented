@@ -38,7 +38,7 @@ content_hash: 88ac08ea5d85
 
 **Depends on:**
 - [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`residueOverN`](../LiftLawsModuloN.lean/03-residueOverN.md#frag-9edd5532) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -76,7 +76,7 @@ lemma exists_sub_residueOverN_mem_iff [h : IsSplitLevel P N] (z : 𝔸f E) :
     ∃ b : P → ZMod N, ∀ y : P → ZMod N,
       idem P * (z - residueOverN y) ∈ Ô E ↔ idem P * ((N : 𝔸f E) * z) ∈ Ô E ∧ b = y := by
 ```
-<sub>`frag:fe2dfbc6` · L409–417 · uses [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`residueOverN`](../LiftLawsModuloN.lean/03-residueOverN.md#frag-9edd5532), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214)</sub>
+<sub>`frag:fe2dfbc6` · L409–417 · uses [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`residueOverN`](../LiftLawsModuloN.lean/03-residueOverN.md#frag-9edd5532), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +108,7 @@ TODO(agent): one line saying what this block is.
     Function.invFun_eq (by simpa [mem_O_locProd, idem_mul_mem_Ô] using hz)
   exact (reduction_eq_iff_idem_mul_mem hx).symm
 ```
-<sub>`frag:eb85693f` · L419–430 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50), [`reduction`](../LiftLawsModuloN.lean/05-diagN-and-2-more.md#frag-b567c921), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`residueOverN`](../LiftLawsModuloN.lean/03-residueOverN.md#frag-9edd5532), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`mem_O_locProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/23-mem_O_locProd.md#frag-df9b73f1) +5 more</sub>
+<sub>`frag:eb85693f` · L419–430 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50), [`reduction`](../LiftLawsModuloN.lean/05-diagN-and-2-more.md#frag-b567c921), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`residueOverN`](../LiftLawsModuloN.lean/03-residueOverN.md#frag-9edd5532), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

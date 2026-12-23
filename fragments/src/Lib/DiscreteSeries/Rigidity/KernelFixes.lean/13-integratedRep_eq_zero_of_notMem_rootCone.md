@@ -38,14 +38,15 @@ content_hash: 66301567460f
 
 **Depends on:**
 - [`HasLargeGap`, `lowestKType`, `dsKernel`, `dsCoeff`, `formalDegree`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`, `toHCParam`, `kTypeNormSq`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsUnitaryRep`](../RepresentationsAndCasimirs.lean/03-IsUnitaryRep.md#frag-4e9e3ec5) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
-- [`IsDerivedAction`, `HCParam.IsKHighest`, `HCParam.rootCone`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`IsDerivedAction`, `HCParam.IsKHighest`, `HCParam.rootCone`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`integratedRep`](03-integratedRep.md#frag-492dffd6)
 - [`IsUnitaryRep.exists_innerProductSpace`](../HighestVectorsAndFiltration.lean/25-IsUnitaryRep.exists_innerProductSpace.md#frag-a37dd0a0) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 - [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HCParam.IsKHighest.isKDominant_of_isUnitaryRep`](12-HCParam.IsKHighest.isKDominant_of_isUnitaryRep.md#frag-a23487a5)
-- [`toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`maxCompactU`, `weightMinors`, `haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsUnitaryRep.form_apply_eq_form_inv_apply`](../HighestVectorsAndFiltration.lean/26-IsUnitaryRep.form_apply_eq_form_inv_apply.md#frag-edd495e0) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 - [`HCParam.IsKHighest.integral_conj_weightMinors_mul`](05-HCParam.IsKHighest.integral_conj_weightMinors_mul.md#frag-84886a4e)
@@ -83,7 +84,7 @@ theorem integratedRep_eq_zero_of_notMem_rootCone (hg : l.HasLargeGap A)
     (hv : l.IsKHighest ρ ν v) (hν_cone : ν - l.lowestKType ∉ l.rootCone) (y : USign ε) :
     integratedRep π l.dsKernel (π y (ι v)) = 0 := by
 ```
-<sub>`frag:a0d06a2d` · L304–313 · uses [`HasLargeGap`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`IsUnitaryRep`](../RepresentationsAndCasimirs.lean/03-IsUnitaryRep.md#frag-4e9e3ec5), [`IsDerivedAction`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb), [`HCParam.IsKHighest`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam.rootCone`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0fc7589d), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`integratedRep`](03-integratedRep.md#frag-492dffd6) +1 more</sub>
+<sub>`frag:a0d06a2d` · L304–313 · uses [`HasLargeGap`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsUnitaryRep`](../RepresentationsAndCasimirs.lean/03-IsUnitaryRep.md#frag-4e9e3ec5), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`IsDerivedAction`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb), [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`HCParam.IsKHighest`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -155,7 +156,7 @@ TODO(agent): one line saying what this block is.
     simp only [h_integrand, integral_const_mul, h_zero, mul_zero]
   simpa [h_self] using hu.pos w h_ne
 ```
-<sub>`frag:bdc17fa1` · L315–366 · uses [`IsUnitaryRep.exists_innerProductSpace`](../HighestVectorsAndFiltration.lean/25-IsUnitaryRep.exists_innerProductSpace.md#frag-a37dd0a0), [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`HCParam.IsKHighest.isKDominant_of_isUnitaryRep`](12-HCParam.IsKHighest.isKDominant_of_isUnitaryRep.md#frag-a23487a5), [`toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`IsUnitaryRep.form_apply_eq_form_inv_apply`](../HighestVectorsAndFiltration.lean/26-IsUnitaryRep.form_apply_eq_form_inv_apply.md#frag-edd495e0) +16 more</sub>
+<sub>`frag:bdc17fa1` · L315–366 · uses [`IsUnitaryRep.exists_innerProductSpace`](../HighestVectorsAndFiltration.lean/25-IsUnitaryRep.exists_innerProductSpace.md#frag-a37dd0a0), [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HCParam.IsKHighest.isKDominant_of_isUnitaryRep`](12-HCParam.IsKHighest.isKDominant_of_isUnitaryRep.md#frag-a23487a5), [`toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

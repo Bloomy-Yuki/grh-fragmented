@@ -46,8 +46,8 @@ content_hash: 2e975d6bd7b0
 - [`Weil.normNegOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`lastDoubleLift`](../EdgePairEvaluation.lean/53-lastDoubleLift.md#frag-3857ca3d) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`lastScaling`](27-lastScaling.md#frag-ccd61f7a)
+- [`LiftsNeighbours`, `liftVector`](10-liftVector-and-4-more.md#frag-bacb4550)
 - [`PairIndex.lastTarget`, `PairIndex.lastSource`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-e80f94d9) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`liftVector`](10-liftVector-and-4-more.md#frag-4cc88ede)
 - [`inv_xFin_flipSum_mulVec_mem_iff`](06-inv_xFin_flipSum_mulVec_mem_iff.md#frag-48ca45d8)
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`star_normNegOne_mul_self`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/34-star_normNegOne_mul_self.md#frag-24614c66) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -93,7 +93,7 @@ lemma liftsNeighbours_lastDoubleLift {V : Space E ι ε} {V' : Space E ι' ε'}
     (lastDoubleLift Y Y' Y'' h_string h_card hp hm).LiftsNeighbours π u (lastScaling X X'' δ)
       δ := by
 ```
-<sub>`frag:8a136d8d` · L761–784 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space.IsStd`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`HasConsecutiveStrings`](../EdgePairEvaluation.lean/42-HasConsecutiveStrings.md#frag-5d321dd4), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Grading.SpansLattice`](../AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333), [`Weil.normNegOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e), [`lastDoubleLift`](../EdgePairEvaluation.lean/53-lastDoubleLift.md#frag-3857ca3d) +1 more</sub>
+<sub>`frag:8a136d8d` · L761–784 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space.IsStd`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`HasConsecutiveStrings`](../EdgePairEvaluation.lean/42-HasConsecutiveStrings.md#frag-5d321dd4), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Grading.SpansLattice`](../AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333), [`Weil.normNegOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e), [`lastDoubleLift`](../EdgePairEvaluation.lean/53-lastDoubleLift.md#frag-3857ca3d) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

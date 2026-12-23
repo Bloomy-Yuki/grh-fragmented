@@ -38,6 +38,8 @@ content_hash: 0184302785a4
 **Depends on:**
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`degreePart`](08-degreePart.md#frag-da80e5c7)
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
 
 **Used by:**
@@ -59,7 +61,7 @@ omit [Fintype X] in
 lemma degreePart_apply (d : ℤ) (A : Matrix ι ι (𝔸 E)) (b a : ι) :
     Y.degreePart d A b a = if Y.gradeOf b = Y.gradeOf a + d then A b a else 0 := rfl
 ```
-<sub>`frag:70acedd3` · L147–149 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`degreePart`](08-degreePart.md#frag-da80e5c7), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951)</sub>
+<sub>`frag:70acedd3` · L147–149 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`degreePart`](08-degreePart.md#frag-da80e5c7), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

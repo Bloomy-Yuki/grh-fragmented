@@ -43,6 +43,7 @@ content_hash: 5a5481691938
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`mem_levelOf`](../../../Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-0f091f93) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`eq_one_of_reduceAt_eq_one`](51-eq_one_of_reduceAt_eq_one.md#frag-2e357541)
+- [`Γf`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`New.GaloisRep.exists_eigenform_rank_one`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/03-New.GaloisRep.exists_eigenform_rank_one.md#frag-f687e888) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
@@ -81,7 +82,7 @@ end NeatLevel
 
 end
 ```
-<sub>`frag:fecd15b7` · L1069–1090 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`levelOf`](../../../Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`classAut`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`mem_levelOf`](../../../Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-0f091f93), [`eq_one_of_reduceAt_eq_one`](51-eq_one_of_reduceAt_eq_one.md#frag-2e357541)</sub>
+<sub>`frag:fecd15b7` · L1069–1090 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`levelOf`](../../../Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`classAut`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`mem_levelOf`](../../../Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-0f091f93), [`eq_one_of_reduceAt_eq_one`](51-eq_one_of_reduceAt_eq_one.md#frag-2e357541) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: 2e68a89599b4
 
 **Depends on:**
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`RowChoice`, `FlatIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-1a88803d) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`E`, `Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`inFirstCols`](../DeterminantProducts.lean/03-twoSidedSubst-and-2-more.md#frag-7f4c6ed3) · `src/New/OneLift/ComparisonOperator/DeterminantProducts.lean`
@@ -69,7 +71,7 @@ lemma inFirstCols_stackedDetProd_mem_range (j : D.LiftIndex) (i : D.RowChoice)
     inFirstCols (stackedDetProd (posEquiv j) (constantRows j i Y)) ∈
       (MvPolynomial.map (MvPolynomial.map A.subtype)).range := by
 ```
-<sub>`frag:a9760441` · L711–719 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`RowChoice`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-1a88803d), [`FlatIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-63cd4156), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`inFirstCols`](../DeterminantProducts.lean/03-twoSidedSubst-and-2-more.md#frag-7f4c6ed3)</sub>
+<sub>`frag:a9760441` · L711–719 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`RowChoice`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-1a88803d), [`FlatIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-63cd4156), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`inFirstCols`](../DeterminantProducts.lean/03-twoSidedSubst-and-2-more.md#frag-7f4c6ed3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ TODO(agent): one line saying what this block is.
     · exact ⟨MvPolynomial.X (⟨τ, a⟩, b.val), by simp [inFirstCols]⟩
     · exact ⟨C (MvPolynomial.X (τ, a, b)), by simp [inFirstCols]⟩
 ```
-<sub>`frag:165c0254` · L721–733 · uses [`inFirstCols`](../DeterminantProducts.lean/03-twoSidedSubst-and-2-more.md#frag-7f4c6ed3), [`IsIntMatrix.det_mem`](../../../../Lib/General/Measure/HaarModulus.lean/21-IsIntMatrix.det_mem-and-1-more.md#frag-d1363115), [`posRank`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-1ff8cdda), [`AddedIndex`](13-RowChoice.classRep-and-6-more.md#frag-9f253293), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
+<sub>`frag:165c0254` · L721–733 · uses [`inFirstCols`](../DeterminantProducts.lean/03-twoSidedSubst-and-2-more.md#frag-7f4c6ed3), [`IsIntMatrix.det_mem`](../../../../Lib/General/Measure/HaarModulus.lean/21-IsIntMatrix.det_mem-and-1-more.md#frag-d1363115), [`posRank`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-1ff8cdda), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`AddedIndex`](13-RowChoice.classRep-and-6-more.md#frag-9f253293), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,10 +38,13 @@ content_hash: cfd31bdeab3a
 
 **Depends on:**
 - [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsPosFirstOrder`, `IsKDominant`, `HasHolGap`, `holMinors`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`nStar`](../ExchangeData.lean/14-nStar.md#frag-dc0edc26) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`twoRho`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-a30e80a4) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HasLargeGap`, `dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`two_mul_card_pow_three_le_nStar`](16-two_mul_card_pow_three_le_nStar-and-1-more.md#frag-ba6e5494)
 - [`dsCoeff_eq_holMinors`](../../../../Lib/DiscreteSeries/Holomorphic/ModelFunction.lean/25-dsCoeff_eq_holMinors.md#frag-b2000c6c) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
@@ -76,7 +79,7 @@ lemma hasLargeGap_and_dsCoeff_eq_holMinors (h_rank : card n ≤ D.t) (ho : IsPos
       Fintype.card_pos (α := n)]
   exact dsCoeff_eq_holMinors ho (8 * nStar D) (300 * nStar D) v hv_dom hv_gap hgap
 ```
-<sub>`frag:03fea61b` · L712–725 · uses [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`IsPosFirstOrder`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2), [`IsKDominant`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`HasHolGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-0608c149), [`nStar`](../ExchangeData.lean/14-nStar.md#frag-dc0edc26), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`twoRho`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-a30e80a4), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) +3 more</sub>
+<sub>`frag:03fea61b` · L712–725 · uses [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsPosFirstOrder`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2), [`IsKDominant`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`HasHolGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-0608c149), [`nStar`](../ExchangeData.lean/14-nStar.md#frag-dc0edc26), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

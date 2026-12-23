@@ -39,11 +39,14 @@ content_hash: 5caa99aaa510
 - [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 - [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`Selmer.IsLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/23-Selmer.IsLatticeIn.md#frag-0bf7ed60) · `src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`
 - [`IsLatticeIn.exists_algHom`](../../GaloisRepresentations/AttachedRepresentations.lean/10-IsLatticeIn.exists_algHom.md#frag-d526f53e) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`ribet_columns`](10-ribet_columns.md#frag-0b7ca73d)
 <!-- /frag:links -->
 
 <a id="frag-33364494"></a>
@@ -65,7 +68,7 @@ lemma IsLatticeIn.det_one_sub {O : CoeffRing ℓ} {R : GalRep ℓ D.E n}
   rw [Finsupp.linearCombination_single, neg_one_smul, neg_sub, ← hF, ← map_one F, ← map_sub]
   exact (hF_det _).1
 ```
-<sub>`frag:33364494` · L200–208 · uses [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`Selmer.IsLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/23-Selmer.IsLatticeIn.md#frag-0bf7ed60), [`IsLatticeIn.exists_algHom`](../../GaloisRepresentations/AttachedRepresentations.lean/10-IsLatticeIn.exists_algHom.md#frag-d526f53e)</sub>
+<sub>`frag:33364494` · L200–208 · uses [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`Selmer.IsLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/23-Selmer.IsLatticeIn.md#frag-0bf7ed60), [`IsLatticeIn.exists_algHom`](../../GaloisRepresentations/AttachedRepresentations.lean/10-IsLatticeIn.exists_algHom.md#frag-d526f53e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

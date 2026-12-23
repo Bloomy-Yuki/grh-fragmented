@@ -38,9 +38,9 @@ content_hash: 76034facc077
 **Depends on:**
 - [`GInf`, `G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`dilationGroup`](../../Reduction/FirstMinimumShortBases.lean/07-dilationGroup.md#frag-e3afd580) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`𝔸`, `𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`evalInf`](../../Unitary/Defs.lean/03-evalInf.md#frag-1c345c59) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`unipotentRadical`](03-unipotentRadical.md#frag-12ffb742)
-- [`𝔸`, `𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G.adeleMatrix`](../../Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`mk_one_mem_dilationGroup_iff`](02-mk_one_mem_dilationGroup_iff.md#frag-b60cba13)
 - [`mem_unipotentRadical_iff`](05-mem_unipotentRadical_iff.md#frag-45e33957)
@@ -66,7 +66,7 @@ theorem mk_one_mem_unipotentRadical {r : GInf E s}
     (hr : ∀ w : InfinitePlace E, (r w, 1) ∈ dilationGroup (m := n) (a.map (evalInf w))) :
     ((r, 1) : G E s) ∈ unipotentRadical s a := by
 ```
-<sub>`frag:cb32aeb8` · L106–110 · uses [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`dilationGroup`](../../Reduction/FirstMinimumShortBases.lean/07-dilationGroup.md#frag-e3afd580), [`evalInf`](../../Unitary/Defs.lean/03-evalInf.md#frag-1c345c59), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotentRadical`](03-unipotentRadical.md#frag-12ffb742)</sub>
+<sub>`frag:cb32aeb8` · L106–110 · uses [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`dilationGroup`](../../Reduction/FirstMinimumShortBases.lean/07-dilationGroup.md#frag-e3afd580), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`evalInf`](../../Unitary/Defs.lean/03-evalInf.md#frag-1c345c59), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotentRadical`](03-unipotentRadical.md#frag-12ffb742)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

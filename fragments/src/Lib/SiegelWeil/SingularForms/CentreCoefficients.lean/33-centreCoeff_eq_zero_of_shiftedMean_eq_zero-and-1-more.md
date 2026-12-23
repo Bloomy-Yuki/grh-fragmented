@@ -39,6 +39,9 @@ content_hash: db3e9eefc712
 
 **Depends on:**
 - [`kAdelic`, `iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`_root_.New.Exchange.IsAutFunction`](02-_root_.New.Exchange.IsAutFunction.md#frag-2567dd8f)
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`shiftedMean`](19-partialMean-and-1-more.md#frag-a2253e1e)
@@ -48,7 +51,8 @@ content_hash: db3e9eefc712
 - [`symm`](../../../Weil/MixedModel/IsotropicSplitting.lean/19-symm.md#frag-aab982fe) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`shiftedMean_symm_eq_smul`](32-shiftedMean_symm_eq_smul.md#frag-9b275bd0)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`centreCoeff_eq_zero_of_unimodular`](../UnimodularCoefficients.lean/39-centreCoeff_eq_zero_of_unimodular.md#frag-9adb5105) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-2ecc33a1"></a>
@@ -68,7 +72,7 @@ lemma centreCoeff_eq_zero_of_shiftedMean_eq_zero (hD : D.kAdelic = A.iAdelic * B
   simpa [lineShift_zero] using
     centreCoeff_eq_mul_of_shiftedMean_eq_smul (c := 0) (g := g) hD hf hT (by simp [h_zero]) 0 0
 ```
-<sub>`frag:2ecc33a1` · L627–633 · uses [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`_root_.New.Exchange.IsAutFunction`](02-_root_.New.Exchange.IsAutFunction.md#frag-2567dd8f), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`shiftedMean`](19-partialMean-and-1-more.md#frag-a2253e1e), [`centreCoeff`](../../../Adelic/Witt/IwasawaDecomposition.lean/18-centreCoeff.md#frag-63156215), [`lineShift_zero`](18-lineShift_add-and-4-more.md#frag-b3ad4ccd), [`centreCoeff_eq_mul_of_shiftedMean_eq_smul`](31-centreCoeff_eq_mul_of_shiftedMean_eq_smul.md#frag-73d86096)</sub>
+<sub>`frag:2ecc33a1` · L627–633 · uses [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`_root_.New.Exchange.IsAutFunction`](02-_root_.New.Exchange.IsAutFunction.md#frag-2567dd8f), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`shiftedMean`](19-partialMean-and-1-more.md#frag-a2253e1e) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +100,7 @@ lemma shiftedMean_symm_eq_zero (hD : D.kAdelic = A.iAdelic * B.kAdelic) (hf : Is
 
 end PartialMeans
 ```
-<sub>`frag:a561c08d` · L636–643 · uses [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`_root_.New.Exchange.IsAutFunction`](02-_root_.New.Exchange.IsAutFunction.md#frag-2567dd8f), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`shiftedMean`](19-partialMean-and-1-more.md#frag-a2253e1e), [`symm`](../../../Weil/MixedModel/IsotropicSplitting.lean/19-symm.md#frag-aab982fe), [`shiftedMean_symm_eq_smul`](32-shiftedMean_symm_eq_smul.md#frag-9b275bd0)</sub>
+<sub>`frag:a561c08d` · L636–643 · uses [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`_root_.New.Exchange.IsAutFunction`](02-_root_.New.Exchange.IsAutFunction.md#frag-2567dd8f), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`shiftedMean`](19-partialMean-and-1-more.md#frag-a2253e1e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

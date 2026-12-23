@@ -45,6 +45,7 @@ content_hash: 8dde51450a96
 - [`IsCutOut.map_cofactorForm_mem`](13-IsCutOut.map_cofactorForm_mem.md#frag-1adca9fe)
 - [`IsCutOut.ncard_diff_leadingExponents_le`](15-IsCutOut.ncard_diff_leadingExponents_le.md#frag-33c2bff0)
 - [`eq_map_and_flat_of_isCutOut`](17-eq_map_and_flat_of_isCutOut.md#frag-1c69b230)
+- [`isCutOutAt_reduction`](../../ThetaNormality/RiemannRelation.lean/17-isCutOutAt_reduction.md#frag-7b5c1387) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 <!-- /frag:links -->
 
 <a id="frag-e779ed56"></a>

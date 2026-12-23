@@ -37,7 +37,8 @@ content_hash: 9e14f6736e6d
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean` L584–591](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean#L584-L591) · **File overview:** [FloorGroups.lean](README.md)
 
 **Depends on:**
-- [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.BesselIndex`, `Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorOf`, `oppositeIndex`](02-floorOf-and-1-more.md#frag-ca51c894)
 - [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -64,7 +65,7 @@ lemma weylOn_apply_of_swapped {p : ℕ → A} (i : 𝔰.BesselIndex) {k : 𝔰.B
       else 0 := by
   simp [weylOn, hk]
 ```
-<sub>`frag:44391f43` · L584–591 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`oppositeIndex`](02-floorOf-and-1-more.md#frag-6f2210bf), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd)</sub>
+<sub>`frag:44391f43` · L584–591 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`oppositeIndex`](02-floorOf-and-1-more.md#frag-6f2210bf), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

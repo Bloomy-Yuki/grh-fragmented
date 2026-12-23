@@ -113,7 +113,7 @@ Proof by a degree count.
   have h_le : P.d - 1 ≤ 2 := Nat.le_of_mul_le_mul_right h_mul (Nat.totient_pos.2 (NeZero.pos _))
   exact absurd P.sixty_four_lt_d (by omega)
 ```
-<sub>`frag:b24ba014` · L546–567 · uses [`isPrimitiveRoot_zeta`](26-isPrimitiveRoot_zeta-and-5-more.md#frag-50336869), [`q₁`](07-q1.md#frag-5634b076), [`two_dvd_q₀`](08-two_dvd_q0-and-1-more.md#frag-59fcd4c4), [`toCycloField`](17-toCycloField.md#frag-7873ba02), [`E`](15-E-and-3-more.md#frag-0b2fd2c5), [`finrank_eq_two_mul_card_infinitePlace`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/05-finrank_eq_two_mul_card_infinitePlace-and-3-more.md#frag-864ffc10), [`placeMulEquiv`](21-galOfPlace-and-5-more.md#frag-d177cec8), [`totient_mul_totient_le_finrank`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/05-totient_mul_totient_le_finrank.md#frag-e3e1042d) +2 more</sub>
+<sub>`frag:b24ba014` · L546–567 · uses [`isPrimitiveRoot_zeta`](26-isPrimitiveRoot_zeta-and-5-more.md#frag-50336869), [`q₁`](07-q1.md#frag-5634b076), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`two_dvd_q₀`](08-two_dvd_q0-and-1-more.md#frag-59fcd4c4), [`toCycloField`](17-toCycloField.md#frag-7873ba02), [`E`](15-E-and-3-more.md#frag-0b2fd2c5), [`finrank_eq_two_mul_card_infinitePlace`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/05-finrank_eq_two_mul_card_infinitePlace-and-3-more.md#frag-864ffc10), [`placeMulEquiv`](21-galOfPlace-and-5-more.md#frag-d177cec8) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

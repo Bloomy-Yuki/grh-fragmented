@@ -37,8 +37,10 @@ content_hash: ed35924f824f
 
 **Depends on:**
 - [`fockSpace`, `vacVector`](22-fockSpace-and-4-more.md#frag-847e0d4f)
+- [`IsVacuum.modelSubmodule`](../../Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-49423749) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`realHeisenberg`](02-realHeisenberg.md#frag-3a63bbef)
 - [`holomorphicCoord`, `realVac`](03-realVac-and-2-more.md#frag-e56cd1f8)
+- [`ext`](../../Construction/HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-433397df) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`exists_hasDerivAt_realHeisenbergOp`](25-exists_hasDerivAt_realHeisenbergOp.md#frag-68a2149c)
 - [`holomorphicCoord_eq`](04-holomorphicCoord_eq.md#frag-ba7b1710)
 - [`raiseOp`, `lowerOp`](05-raiseOp-and-4-more.md#frag-bd60e1f7)
@@ -220,7 +222,7 @@ def polyVector (ε : ι → ℤˣ) : MvPolynomial ι ℂ →ₗ[ℂ] fockSpace �
         simp_all [heisenbergDeriv, holomorphicCoord_eq, sum_eq_single i]
         split <;> simp_all [units_ne_iff_eq_neg, raiseOp, lowerOp] <;> grind [I_sq]
 ```
-<sub>`frag:5dc10160` · L773–798 · uses [`fockSpace`](22-fockSpace-and-4-more.md#frag-847e0d4f), [`realHeisenberg`](02-realHeisenberg.md#frag-3a63bbef), [`holomorphicCoord`](03-realVac-and-2-more.md#frag-e56cd1f8), [`realVac`](03-realVac-and-2-more.md#frag-2d111554), [`vacVector`](22-fockSpace-and-4-more.md#frag-76de742e), [`exists_hasDerivAt_realHeisenbergOp`](25-exists_hasDerivAt_realHeisenbergOp.md#frag-68a2149c), [`holomorphicCoord_eq`](04-holomorphicCoord_eq.md#frag-ba7b1710), [`raiseOp`](05-raiseOp-and-4-more.md#frag-bd60e1f7) +1 more</sub>
+<sub>`frag:5dc10160` · L773–798 · uses [`fockSpace`](22-fockSpace-and-4-more.md#frag-847e0d4f), [`IsVacuum.modelSubmodule`](../../Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-49423749), [`realHeisenberg`](02-realHeisenberg.md#frag-3a63bbef), [`holomorphicCoord`](03-realVac-and-2-more.md#frag-e56cd1f8), [`realVac`](03-realVac-and-2-more.md#frag-2d111554), [`vacVector`](22-fockSpace-and-4-more.md#frag-76de742e), [`ext`](../../Construction/HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-433397df), [`exists_hasDerivAt_realHeisenbergOp`](25-exists_hasDerivAt_realHeisenbergOp.md#frag-68a2149c) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

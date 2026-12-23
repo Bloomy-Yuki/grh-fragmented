@@ -36,6 +36,9 @@ content_hash: 942e9ac97daf
 **Source:** [`src/New/Spanning/Unfolding/Moments.lean` L174–181](../../../../../../src/New/Spanning/Unfolding/Moments.lean#L174-L181) · **File overview:** [Moments.lean](README.md)
 
 **Depends on:**
+- [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`besselTranslate`](06-besselTranslate.md#frag-be111de8)
@@ -63,7 +66,7 @@ lemma besselTranslate_eq_zero {s : S.ResidueGL} (hs : s ∉ S.reducedImage besse
   ext φ x
   simp [besselTranslate, amplitudeSum_besselS_eq_zero hs, mulVec, dotProduct]
 ```
-<sub>`frag:e29178dc` · L174–181 · uses [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`besselTranslate`](06-besselTranslate.md#frag-be111de8), [`amplitudeSum_besselS_eq_zero`](../SquareExpansion.lean/20-amplitudeSum_besselS_eq_zero.md#frag-36fc493b)</sub>
+<sub>`frag:e29178dc` · L174–181 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`besselTranslate`](06-besselTranslate.md#frag-be111de8), [`amplitudeSum_besselS_eq_zero`](../SquareExpansion.lean/20-amplitudeSum_besselS_eq_zero.md#frag-36fc493b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

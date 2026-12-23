@@ -39,6 +39,9 @@ content_hash: 36e07bbcca76
 **Depends on:**
 - [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`, `Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`form_frameImage_mulVec`](08-form_frameImage_mulVec.md#frag-e5ae94a6)
 - [`frameImage_one_mulVec`](../BesselLevelStructure.lean/20-frameImage_one_mulVec-and-2-more.md#frag-1ecd34d4) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 
@@ -66,7 +69,7 @@ lemma star_mul_last_eq_of_frameImage_eq
       frameImage γ.val.val *ᵥ y) :
     star (x 𝔰.top) * x 𝔰.top = star (y 𝔰.top) * y 𝔰.top := by
 ```
-<sub>`frag:c21a6e8e` · L202–208 · uses [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb)</sub>
+<sub>`frag:c21a6e8e` · L202–208 · uses [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +98,7 @@ TODO(agent): one line saying what this block is.
       mul_assoc] using h_norm
   exact mul_left_cancel₀ (by simp [Nat.Prime.ne_zero]) h_scaled
 ```
-<sub>`frag:584160dd` · L210–218 · uses [`form_frameImage_mulVec`](08-form_frameImage_mulVec.md#frag-e5ae94a6), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`frameImage_one_mulVec`](../BesselLevelStructure.lean/20-frameImage_one_mulVec-and-2-more.md#frag-1ecd34d4)</sub>
+<sub>`frag:584160dd` · L210–218 · uses [`form_frameImage_mulVec`](08-form_frameImage_mulVec.md#frag-e5ae94a6), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`frameImage_one_mulVec`](../BesselLevelStructure.lean/20-frameImage_one_mulVec-and-2-more.md#frag-1ecd34d4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

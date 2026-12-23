@@ -44,6 +44,7 @@ content_hash: 3f01073e8faf
 - [`New.Variety.isProperOver_pointsToBase`](../../../General/Geometry/PointsOfProperSchemes.lean/08-New.Variety.isProperOver_pointsToBase.md#frag-29f89807) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
 - [`exists_point_over`](../../../General/Geometry/GeometricPoints.lean/04-exists_point_over.md#frag-3c1fb011) · `src/Lib/General/Geometry/GeometricPoints.lean`
 - [`pointsToBase`](../Basic.lean/15-pointsToBase.md#frag-ca81f928) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`hasCohomDenseImage_of_surjective`](24-hasCohomDenseImage_of_surjective.md#frag-736518dd)
 
 **Used by:**
 - [`New.Variety.ellAdicCohom.transfer`](30-New.Variety.ellAdicCohom.transfer.md#frag-296ac510)
@@ -125,7 +126,7 @@ TODO(agent): one line saying what this block is.
     congr(ULift.up (Spec.preimage $h_over))
   exact ⟨⟨(⟨x⟩, ω), h_base.trans hy⟩, Subtype.ext (Prod.ext (congrArg ULift.up hx) rfl)⟩
 ```
-<sub>`frag:afcca1dd` · L963–973 · uses [`New.Variety.isProperOver_pointsToBase`](../../../General/Geometry/PointsOfProperSchemes.lean/08-New.Variety.isProperOver_pointsToBase.md#frag-29f89807), [`exists_point_over`](../../../General/Geometry/GeometricPoints.lean/04-exists_point_over.md#frag-3c1fb011), [`pointsToBase`](../Basic.lean/15-pointsToBase.md#frag-ca81f928)</sub>
+<sub>`frag:afcca1dd` · L963–973 · uses [`New.Variety.isProperOver_pointsToBase`](../../../General/Geometry/PointsOfProperSchemes.lean/08-New.Variety.isProperOver_pointsToBase.md#frag-29f89807), [`exists_point_over`](../../../General/Geometry/GeometricPoints.lean/04-exists_point_over.md#frag-3c1fb011), [`pointsToBase`](../Basic.lean/15-pointsToBase.md#frag-ca81f928), [`hasCohomDenseImage_of_surjective`](24-hasCohomDenseImage_of_surjective.md#frag-736518dd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

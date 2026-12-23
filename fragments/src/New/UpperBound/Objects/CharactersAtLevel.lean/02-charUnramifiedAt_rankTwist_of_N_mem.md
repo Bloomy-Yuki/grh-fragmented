@@ -39,9 +39,12 @@ content_hash: ff55c282fcd9
 **Depends on:**
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`CharUnramifiedAt`](../../../../Lib/ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`rankTwist`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`chainChar`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-0ce4a4e6) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`normQ_mem_and_notMem_of_mem_Q`](../Rows.lean/04-normQ_mem_and_notMem_of_mem_Q.md#frag-998c1cb7) · `src/New/UpperBound/Objects/Rows.lean`
 - [`hasWeight_liftChar`, `liftTamePart`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-5465bcc9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`not_isChosen_of_N_mem`](../../Size/ShortColumns.lean/19-not_isChosen_of_N_mem.md#frag-e6a25033) · `src/New/UpperBound/Size/ShortColumns.lean`
@@ -75,7 +78,7 @@ lemma charUnramifiedAt_rankTwist_of_N_mem (n : Type*) [Fintype n] (w : FinPlace 
   apply D.hasWeight_liftChar.hasWeight_rankTwist.charUnramifiedAt <;>
     simp [liftTamePart, not_isChosen_of_N_mem, ϑ.tamePart_eq_one, hQ, hw_N, TameChar.pow]
 ```
-<sub>`frag:7d33114a` · L42–54 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`CharUnramifiedAt`](../../../../Lib/ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`rankTwist`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`chainChar`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-0ce4a4e6), [`normQ_mem_and_notMem_of_mem_Q`](../Rows.lean/04-normQ_mem_and_notMem_of_mem_Q.md#frag-998c1cb7), [`hasWeight_liftChar`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-5465bcc9), [`liftTamePart`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-01ee6540) +2 more</sub>
+<sub>`frag:7d33114a` · L42–54 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`CharUnramifiedAt`](../../../../Lib/ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`rankTwist`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`chainChar`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-0ce4a4e6), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

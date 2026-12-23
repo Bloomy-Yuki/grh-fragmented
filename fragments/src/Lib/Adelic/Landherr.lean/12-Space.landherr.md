@@ -45,6 +45,7 @@ content_hash: fad31de429a2
 
 **Used by:**
 - [`Space.exists_x_eq_and_ratEmbed_conj_eq`](13-Space.exists_x_eq_and_ratEmbed_conj_eq.md#frag-bf118cb0)
+- [`U.hasse_principle_coboundary`](17-U.hasse_principle_coboundary.md#frag-630b41d3)
 - [`New.Space.exists_splitting`](../Witt/IwasawaDecomposition.lean/08-New.Space.exists_splitting.md#frag-f6dbc9ea) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 <!-- /frag:links -->
 

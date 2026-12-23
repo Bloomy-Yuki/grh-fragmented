@@ -37,6 +37,8 @@ content_hash: 9d7d91841a66
 
 **Depends on:**
 - [`E`, `cyclotomicConductor`, `q₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Gp`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`complexEmbeddingOf`, `cmSign`](02-cmSign-and-1-more.md#frag-9a97044c)
 - [`betaKInE`, `sqrtNegDInE`](../../../Derivatives/Field/PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-1d134102) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
@@ -77,7 +79,7 @@ lemma cmSign_eq_of_mem_bPlaces {e : D.E →+* PadicAlgCl ℓ} {g g' : Gp ℓ}
     (hℓ_cond : ℓ ∣ D.cyclotomicConductor) :
     cmSign (complexEmbeddingOf e g) = cmSign (complexEmbeddingOf e g') := by
 ```
-<sub>`frag:b8450b25` · L297–307 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Gp`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`complexEmbeddingOf`](02-cmSign-and-1-more.md#frag-9a97044c), [`cyclotomicConductor`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-9cd7d4c0), [`cmSign`](02-cmSign-and-1-more.md#frag-1bf43c85)</sub>
+<sub>`frag:b8450b25` · L297–307 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Gp`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`complexEmbeddingOf`](02-cmSign-and-1-more.md#frag-9a97044c), [`cyclotomicConductor`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-9cd7d4c0), [`cmSign`](02-cmSign-and-1-more.md#frag-1bf43c85)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -149,7 +151,7 @@ TODO(agent): one line saying what this block is.
 
 end BPlaceSpacing
 ```
-<sub>`frag:a8f643f3` · L309–360 · uses [`cmSign`](02-cmSign-and-1-more.md#frag-1bf43c85), [`complexEmbeddingOf`](02-cmSign-and-1-more.md#frag-9a97044c), [`q₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97), [`betaKInE`](../../../Derivatives/Field/PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-1d134102), [`sqrtNegDInE`](../../../Derivatives/Field/PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-ad30895e), [`map_sqrtNegDInE_eq_cmSign_mul`](07-map_sqrtNegDInE_eq_cmSign_mul.md#frag-c105217c), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`betaKInE_mul_one_sub`](../../../Derivatives/Field/PrimeDecomposition.lean/08-coe_sqrtNegDInE-and-7-more.md#frag-680bfeb4) +10 more</sub>
+<sub>`frag:a8f643f3` · L309–360 · uses [`cmSign`](02-cmSign-and-1-more.md#frag-1bf43c85), [`complexEmbeddingOf`](02-cmSign-and-1-more.md#frag-9a97044c), [`q₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`betaKInE`](../../../Derivatives/Field/PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-1d134102), [`sqrtNegDInE`](../../../Derivatives/Field/PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-ad30895e), [`map_sqrtNegDInE_eq_cmSign_mul`](07-map_sqrtNegDInE_eq_cmSign_mul.md#frag-c105217c) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

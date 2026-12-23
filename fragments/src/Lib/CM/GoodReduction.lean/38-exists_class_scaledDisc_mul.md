@@ -43,6 +43,7 @@ content_hash: 450323358c43
 - [`IsInClass`](35-IsInClass.md#frag-76672bc9)
 - [`mem_quadInt_of_eq_quadGen_or_conj`](29-isOrderTwo_t-and-3-more.md#frag-795293bc)
 - [`halfIdeal`](32-halfIdeal.md#frag-76f79d31)
+- [`IsInClass.exists_eq_scaledIdeal_mul`](37-IsInClass.exists_eq_scaledIdeal_mul.md#frag-428d3591)
 - [`scaledDisc_two_isogeny`](34-scaledDisc_two_isogeny.md#frag-eb8d3fb7)
 - [`mul_mem_iff_of_halfIdeal`](33-mul_mem_iff_of_halfIdeal.md#frag-3b412a5e)
 
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨c, hc⟩ := hC.exists_eq_scaledIdeal_mul hD
   exact C.scaledDisc_two_isogeny hb c.ne_zero (C.mul_mem_iff_of_halfIdeal hb he hc)
 ```
-<sub>`frag:a1e0c467` · L771–777 · uses [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`mem_quadInt_of_eq_quadGen_or_conj`](29-isOrderTwo_t-and-3-more.md#frag-795293bc), [`halfIdeal`](32-halfIdeal.md#frag-76f79d31), [`scaledDisc_two_isogeny`](34-scaledDisc_two_isogeny.md#frag-eb8d3fb7), [`mul_mem_iff_of_halfIdeal`](33-mul_mem_iff_of_halfIdeal.md#frag-3b412a5e)</sub>
+<sub>`frag:a1e0c467` · L771–777 · uses [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`mem_quadInt_of_eq_quadGen_or_conj`](29-isOrderTwo_t-and-3-more.md#frag-795293bc), [`halfIdeal`](32-halfIdeal.md#frag-76f79d31), [`IsInClass.exists_eq_scaledIdeal_mul`](37-IsInClass.exists_eq_scaledIdeal_mul.md#frag-428d3591), [`scaledDisc_two_isogeny`](34-scaledDisc_two_isogeny.md#frag-eb8d3fb7), [`mul_mem_iff_of_halfIdeal`](33-mul_mem_iff_of_halfIdeal.md#frag-3b412a5e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

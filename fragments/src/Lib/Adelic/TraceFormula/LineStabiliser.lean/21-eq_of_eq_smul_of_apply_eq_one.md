@@ -37,6 +37,7 @@ content_hash: cd0f4a2e365a
 
 **Depends on:**
 - [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
 - [`lineRaise_eq_sum`](33-lineRaise_eq_sum.md#frag-9b56f469)
@@ -59,7 +60,7 @@ lemma eq_of_eq_smul_of_apply_eq_one {z z' : n → ResField w} {c : ResField w} (
   subst h_eq
   simp_all [show c = 1 by simpa [hz] using hz']
 ```
-<sub>`frag:7d41007d` · L422–427 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94)</sub>
+<sub>`frag:7d41007d` · L422–427 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

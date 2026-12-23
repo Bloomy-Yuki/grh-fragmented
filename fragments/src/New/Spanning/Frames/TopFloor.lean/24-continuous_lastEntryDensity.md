@@ -41,6 +41,7 @@ content_hash: 69a98c5009f5
 - [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436) · `src/New/Spanning/Bessel/Basic.lean`
 - [`PlaceData.IntermediateGroup`](../BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`IntegralPlace.IsLargeLatticeData`](../StandardLevel.lean/08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`PlaceData.lastEntryDensity`](22-PlaceData.lastEntryDensity.md#frag-bda2aba2)
 - [`Shape.BesselIndex`, `Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`PlaceData.congruenceSubgroup`](../StandardLevel.lean/05-PlaceData.congruenceSubgroup-and-1-more.md#frag-6cc0295b) · `src/New/Spanning/Frames/StandardLevel.lean`
@@ -59,8 +60,11 @@ content_hash: 69a98c5009f5
 - [`ae_measureH_mem_besselH`](../Levels.lean/03-ae_topFloorMeasure_mem_floorGroup-and-4-more.md#frag-f7d9424b) · `src/New/Spanning/Frames/Levels.lean`
 - [`floorGroup_anti`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-de3f7a22) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`IntegralPlace.ae_vectorOfLastEntry_mem_lastVectorQuadric`](../FiberMeasures.lean/15-IntegralPlace.ae_vectorOfLastEntry_mem_lastVectorQuadric.md#frag-247c7bfb) · `src/New/Spanning/Frames/FiberMeasures.lean`
+- [`Place.IsDisintegration.continuous_integral`](../FiberMeasures.lean/02-Place.IsDisintegration.continuous_integral.md#frag-e767b2aa) · `src/New/Spanning/Frames/FiberMeasures.lean`
+- [`_root_.New.Shape.Form.floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-bfb03d0f) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsFillingData.exists_intermediateGroup_sieveSystem`](../../MainTerm/FiniteSieveSystem.lean/10-IsFillingData.exists_intermediateGroup_sieveSystem.md#frag-6d8679a9) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
 <!-- /frag:links -->
 
 <a id="frag-50145beb"></a>
@@ -79,7 +83,7 @@ lemma continuous_lastEntryDensity {F : PlaceData ι (latticeMiddleGram 𝔰 N) (
     (Z : F.IntermediateGroup) [h : P.IsLargeLatticeData F] [IsOpenUnits A] (hN : π * star ↑π = N) :
     Continuous (lastEntryDensity π Z).uncurry := by
 ```
-<sub>`frag:50145beb` · L630–635 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436), [`PlaceData.IntermediateGroup`](../BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9), [`IntegralPlace.IsLargeLatticeData`](../StandardLevel.lean/08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7), [`PlaceData.lastEntryDensity`](22-PlaceData.lastEntryDensity.md#frag-bda2aba2)</sub>
+<sub>`frag:50145beb` · L630–635 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436), [`PlaceData.IntermediateGroup`](../BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9), [`IntegralPlace.IsLargeLatticeData`](../StandardLevel.lean/08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`PlaceData.lastEntryDensity`](22-PlaceData.lastEntryDensity.md#frag-bda2aba2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -153,7 +157,7 @@ TODO(agent): one line saying what this block is.
   filter_upwards [ae_vectorOfLastEntry_mem_lastVectorQuadric hN h.two_le_card _] with x hx
   rw [h_pairing, ← Φ_eq _ hx, ← h_add, hΦ]
 ```
-<sub>`frag:7dccfdde` · L637–690 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`PlaceData.congruenceSubgroup`](../StandardLevel.lean/05-PlaceData.congruenceSubgroup-and-1-more.md#frag-6cc0295b), [`lastVectorQuadric`](../FiberMeasures.lean/06-lastVectorQuadric.md#frag-5b4805e1), [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436), [`PlaceData.fiberPairing`](02-PlaceData.fiberPairing.md#frag-c618f141), [`exists_step_function_eqOn_fiberPairing`](20-exists_step_function_eqOn_fiberPairing.md#frag-7e026e94), [`vectorOfLastEntry`](../StandardLevel.lean/02-vectorOfLastEntry.md#frag-968d4da7), [`isClosedEmbedding_vectorOfLastEntry`](../FiberMeasures.lean/07-isClosedEmbedding_vectorOfLastEntry.md#frag-de31047b) +12 more</sub>
+<sub>`frag:7dccfdde` · L637–690 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`PlaceData.congruenceSubgroup`](../StandardLevel.lean/05-PlaceData.congruenceSubgroup-and-1-more.md#frag-6cc0295b), [`lastVectorQuadric`](../FiberMeasures.lean/06-lastVectorQuadric.md#frag-5b4805e1), [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436), [`PlaceData.fiberPairing`](02-PlaceData.fiberPairing.md#frag-c618f141), [`exists_step_function_eqOn_fiberPairing`](20-exists_step_function_eqOn_fiberPairing.md#frag-7e026e94), [`vectorOfLastEntry`](../StandardLevel.lean/02-vectorOfLastEntry.md#frag-968d4da7), [`isClosedEmbedding_vectorOfLastEntry`](../FiberMeasures.lean/07-isClosedEmbedding_vectorOfLastEntry.md#frag-de31047b) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

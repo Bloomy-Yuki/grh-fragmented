@@ -63,7 +63,7 @@ lemma SUnit.dirichlet_unit_theorem (hS : S.Finite) :
     Module.Finite ℤ (Additive (S.unit K)) ∧
     finrank ℤ (Additive (S.unit K)) + 1 = S.ncard + Fintype.card (InfinitePlace K) := by
 ```
-<sub>`frag:6db5c295` · L160–165</sub>
+<sub>`frag:6db5c295` · L160–165 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

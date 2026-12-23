@@ -37,6 +37,8 @@ content_hash: 30e8df3197d0
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b) · `src/New/Spanning/Unfolding/Link.lean`
 - [`framePerp`](03-frameSum-and-4-more.md#frag-724c3302)
 - [`mem_commonIsotropic`](../Link.lean/29-mem_commonIsotropic.md#frag-ecc4e840) · `src/New/Spanning/Unfolding/Link.lean`
@@ -64,7 +66,7 @@ lemma commonIsotropic_le_framePerp (γ : S.G E) : commonIsotropic γ ≤ framePe
   simp only [linkMatrix_mulVec, funext_iff] at h_zero
   exact mem_framePerp.2 ⟨hy_perp, h_zero (inl (inr ())), h_zero (inr (inr ()))⟩
 ```
-<sub>`frag:5a2aa250` · L267–272 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`framePerp`](03-frameSum-and-4-more.md#frag-724c3302), [`mem_commonIsotropic`](../Link.lean/29-mem_commonIsotropic.md#frag-ecc4e840), [`linkMatrix_mulVec`](../Link.lean/03-linkMatrix_mulVec.md#frag-49fe6fb9), [`mem_framePerp`](10-mem_framePerp.md#frag-f44999ed)</sub>
+<sub>`frag:5a2aa250` · L267–272 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`framePerp`](03-frameSum-and-4-more.md#frag-724c3302), [`mem_commonIsotropic`](../Link.lean/29-mem_commonIsotropic.md#frag-ecc4e840), [`linkMatrix_mulVec`](../Link.lean/03-linkMatrix_mulVec.md#frag-49fe6fb9), [`mem_framePerp`](10-mem_framePerp.md#frag-f44999ed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,8 +37,9 @@ content_hash: 4d44f81a6f57
 **Source:** [`src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean` L388–407](../../../../../../src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean#L388-L407) · **File overview:** [FinitePlaceDensity.lean](README.md)
 
 **Depends on:**
+- [`Shape.BesselIndex`, `Shape.Form`, `Shape.z`, `Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.splitGram`, `Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`Shape.z`, `Shape.top`, `Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`orbitPoint`](../../../DiscreteSeries/Bruhat/FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`topEichler`](18-topEichler.md#frag-365e0f57)
 - [`orbitPoint_eq_iff`](../../../DiscreteSeries/Bruhat/FloorGroups.lean/16-orbitPoint_eq_iff-and-1-more.md#frag-a86eef13) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -65,7 +66,7 @@ lemma orbitPoint_topEichler (h_norm : star e ⬝ᵥ T.splitGram *ᵥ e = T.split
     (h_unit : IsUnit (e (𝔰.besselFrame 𝔰.top))) :
     orbitPoint 𝔰.top (topEichler hu_dual hu_last e) = e := by
 ```
-<sub>`frag:cc1308e7` · L388–392 · uses [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.z`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`orbitPoint`](../../../DiscreteSeries/Bruhat/FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c), [`topEichler`](18-topEichler.md#frag-365e0f57)</sub>
+<sub>`frag:cc1308e7` · L388–392 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape.z`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`orbitPoint`](../../../DiscreteSeries/Bruhat/FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
     module
   simp [coe_topEichler, h_image, smul_smul, inverse_mul_cancel _ (by simpa using h_unit)]
 ```
-<sub>`frag:dfcdf1f7` · L394–407 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`orbitPoint_eq_iff`](../../../DiscreteSeries/Bruhat/FloorGroups.lean/16-orbitPoint_eq_iff-and-1-more.md#frag-a86eef13), [`Shape.z`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783), [`topEichlerMatrix`](16-topEichlerMatrix.md#frag-92845f0b), [`coe_topEichler`](19-coe_topEichler-and-1-more.md#frag-24ebf359)</sub>
+<sub>`frag:dfcdf1f7` · L394–407 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`orbitPoint_eq_iff`](../../../DiscreteSeries/Bruhat/FloorGroups.lean/16-orbitPoint_eq_iff-and-1-more.md#frag-a86eef13), [`Shape.z`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

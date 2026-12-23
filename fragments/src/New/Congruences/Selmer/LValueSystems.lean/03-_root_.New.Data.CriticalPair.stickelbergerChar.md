@@ -37,9 +37,13 @@ content_hash: 8d3435c088d9
 
 **Depends on:**
 - [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`avatar`](../../../../Lib/PadicHodge/Characters.lean/03-avatar.md#frag-4f2d6ca8) · `src/Lib/PadicHodge/Characters.lean`
 
 **Used by:**
+- [`stickelbergerChar_eq_one_of_mem_inertiaAbove`](05-stickelbergerChar_eq_one_of_mem_inertiaAbove.md#frag-d206b217)
 - [`stickelbergerChar_tameGenerator_ne_one_and_pow_eq_one`](06-stickelbergerChar_tameGenerator_ne_one_and_pow_eq_one.md#frag-e9316da2)
 - [`stickelbergerChar_mul_invAvatar_frob`](07-stickelbergerChar_mul_invAvatar_frob.md#frag-a4fe8d5d)
 - [`ellVal_stickelbergerChar_tameGenerator_sub_one_le`](11-ellVal_stickelbergerChar_tameGenerator_sub_one_le.md#frag-0d6dde93)
@@ -63,7 +67,7 @@ noncomputable def _root_.New.Data.CriticalPair.stickelbergerChar (p : D.Critical
     AbsGal D →* (PadicAlgCl ℓ)ˣ :=
   ((p.hasWeight.zpow (-δ : ℤˣ)).toAlgebraic 0 0).avatar
 ```
-<sub>`frag:767910b0` · L59–64 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719)</sub>
+<sub>`frag:767910b0` · L59–64 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`avatar`](../../../../Lib/PadicHodge/Characters.lean/03-avatar.md#frag-4f2d6ca8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

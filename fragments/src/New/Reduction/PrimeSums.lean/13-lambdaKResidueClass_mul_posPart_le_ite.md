@@ -42,6 +42,7 @@ $$\Lambda_{K,1}(n)\Big(\frac yn-\kappa(\sigma)\Big)^{+}\le\begin{cases}2y\,\Lamb
 - [`a`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`Φ`, `x₁`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`lambdaKResidueClass`](../Zeros/PrimeError.lean/02-lambdaKResidueClass-and-3-more.md#frag-dfcec411) · `src/New/Reduction/Zeros/PrimeError.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`lambdaKResidueClass_le_two_mul_vonMangoldt`](../Zeros/PrimeError.lean/04-lambdaKResidueClass_le_two_mul_vonMangoldt.md#frag-b6ae4d71) · `src/New/Reduction/Zeros/PrimeError.lean`
 - [`weight_mem_Icc`](../Data/LevelAndTwists.lean/02-weight_mem_Icc.md#frag-98436b5d) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
@@ -66,7 +67,7 @@ lemma lambdaKResidueClass_mul_posPart_le_ite {y : ℝ} (hy : 0 ≤ y) (hya : y �
     lambdaKResidueClass P.d 1 n * (y / n - D.weight σ : ℝ)⁺ ≤
       if n ∈ Ioc 0 ⌊D.x₁⌋₊ then 2 * y * (ArithmeticFunction.vonMangoldt n / n) else 0 := by
 ```
-<sub>`frag:ea744f19` · L203–209 · uses [`a`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`Φ`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`lambdaKResidueClass`](../Zeros/PrimeError.lean/02-lambdaKResidueClass-and-3-more.md#frag-dfcec411), [`x₁`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657)</sub>
+<sub>`frag:ea744f19` · L203–209 · uses [`a`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`Φ`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`lambdaKResidueClass`](../Zeros/PrimeError.lean/02-lambdaKResidueClass-and-3-more.md#frag-dfcec411), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`x₁`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

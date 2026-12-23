@@ -37,6 +37,7 @@ content_hash: 759dd593b1f2
 
 **Depends on:**
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`discreteTopology_Gamma`](08-discreteTopology_Gamma.md#frag-99211153)
 
@@ -60,7 +61,7 @@ end Space
 
 end New
 ```
-<sub>`frag:e611d595` · L131–137 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`discreteTopology_Gamma`](08-discreteTopology_Gamma.md#frag-99211153)</sub>
+<sub>`frag:e611d595` · L131–137 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`discreteTopology_Gamma`](08-discreteTopology_Gamma.md#frag-99211153)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

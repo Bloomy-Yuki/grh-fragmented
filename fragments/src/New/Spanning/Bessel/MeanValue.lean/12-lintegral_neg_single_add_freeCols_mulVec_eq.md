@@ -38,6 +38,7 @@ content_hash: "5176336602e8"
 
 **Depends on:**
 - [`Shape.BesselIndex`, `Shape.z`, `Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`UnipotentParams`, `isotropicCols`, `definiteCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-7af6305b) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`_root_.New.Shape.freeCols`](../../../../Lib/DiscreteSeries/Bessel/FrameFibre.lean/05-_root_.New.Shape.freeCols.md#frag-7beb4927) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
 - [`sphereMass`](10-sphereMass.md#frag-04e101c0)
@@ -75,7 +76,7 @@ theorem lintegral_neg_single_add_freeCols_mulVec_eq {K : (𝔰.BesselIndex → �
         K ((unipotentOf q * embedH h).val.val *ᵥ (-Pi.single 𝔰.z 1 + 𝔰.isotropicCols *ᵥ p.1 +
           𝔰.definiteCols *ᵥ √(1 + p.2) • Pi.single 𝔰.k₀ 1)) := by
 ```
-<sub>`frag:a55572b7` · L241–253 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`UnipotentParams`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-7af6305b), [`Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783), [`_root_.New.Shape.freeCols`](../../../../Lib/DiscreteSeries/Bessel/FrameFibre.lean/05-_root_.New.Shape.freeCols.md#frag-7beb4927), [`sphereMass`](10-sphereMass.md#frag-04e101c0), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`unipotentOf`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/17-unipotentOf.md#frag-43e8e383) +3 more</sub>
+<sub>`frag:a55572b7` · L241–253 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`UnipotentParams`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-7af6305b), [`Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783), [`_root_.New.Shape.freeCols`](../../../../Lib/DiscreteSeries/Bessel/FrameFibre.lean/05-_root_.New.Shape.freeCols.md#frag-7beb4927), [`sphereMass`](10-sphereMass.md#frag-04e101c0), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +125,7 @@ TODO(agent): one line saying what this block is.
       rw [lintegral_lintegral_swap (by fun_prop), ← lintegral_const_mul _ (by fun_prop)]
     _ = _ := by simp only [translated, h_act]
 ```
-<sub>`frag:558c5f0a` · L255–283 · uses [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`unipotentOf`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/17-unipotentOf.md#frag-43e8e383), [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783), [`isotropicCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-7bb435d4), [`definiteCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0816a14b), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`measurePreserving_sumElim`](../../../../Lib/General/Measure/QuadricDisintegration.lean/08-measurePreserving_sumElim-and-1-more.md#frag-482c066f) +3 more</sub>
+<sub>`frag:558c5f0a` · L255–283 · uses [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`unipotentOf`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/17-unipotentOf.md#frag-43e8e383), [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783), [`isotropicCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-7bb435d4), [`definiteCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0816a14b), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: 33e9aee2a8d6
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ConjFormY`, `transposedLiftY`](05-ConjFormY-and-1-more.md#frag-0ed80545)
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -50,6 +52,7 @@ content_hash: 33e9aee2a8d6
 - [`chainChar`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-0ce4a4e6) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`datumY`](../../Objects/RowChain.lean/06-datumY.md#frag-c38f9e9e) · `src/New/UpperBound/Objects/RowChain.lean`
 - [`isArrow_swap_thetaKernelY_datumY`](../../Objects/RowChain.lean/09-isArrow_thetaKernelY_datumY-and-1-more.md#frag-5626c7cc) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`coe_formLift`](../../../../Lib/Weil/Lift.lean/32-coe_formLift-and-3-more.md#frag-067a29e7) · `src/Lib/Weil/Lift.lean`
 
 **Used by:**
 - [`hasLevel_transposedLiftY`](09-hasLevel_transposedLiftY.md#frag-1f31ca65)
@@ -84,7 +87,7 @@ lemma transposedLiftY_apply (ϑ : D.TameChar) {j : ℕ} (hj : j < D.m) (z : D.Co
   have h_lift := congrFun ((isArrow_swap_thetaKernelY_datumY ϑ hj).coe_formLift z) g
   exact congrArg (fun c : ℂ ↦ (stdLevelIndex (levelY ϑ j) : ℂ) * c) h_lift
 ```
-<sub>`frag:606b1c5c` · L187–204 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`ConjFormY`](05-ConjFormY-and-1-more.md#frag-0ed80545), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`signsY`](../../Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d), [`transposedLiftY`](05-ConjFormY-and-1-more.md#frag-25a3f8ca), [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae), [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af) +7 more</sub>
+<sub>`frag:606b1c5c` · L187–204 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ConjFormY`](05-ConjFormY-and-1-more.md#frag-0ed80545), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`signsY`](../../Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d), [`transposedLiftY`](05-ConjFormY-and-1-more.md#frag-25a3f8ca) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

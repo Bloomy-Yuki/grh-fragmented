@@ -36,6 +36,7 @@ content_hash: 20ed2e5d09fd
 **Source:** [`src/Lib/PadicHodge/Kisin/Charts.lean` L672–682](../../../../../../src/Lib/PadicHodge/Kisin/Charts.lean#L672-L682) · **File overview:** [Charts.lean](README.md)
 
 **Depends on:**
+- [`Chart`](05-Chart.md#frag-d6ef49e9)
 - [`S`, `z`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1)
 - [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791)
 - [`frobE`](32-fragment-and-1-more.md#frag-55da642f)
@@ -66,7 +67,7 @@ end Chart
 
 end Chart
 ```
-<sub>`frag:3e7a4225` · L672–682 · uses [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`frobE`](32-fragment-and-1-more.md#frag-55da642f), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`weierstrass_division`](38-weierstrass_division.md#frag-0959e035)</sub>
+<sub>`frag:3e7a4225` · L672–682 · uses [`Chart`](05-Chart.md#frag-d6ef49e9), [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`frobE`](32-fragment-and-1-more.md#frag-55da642f), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`weierstrass_division`](38-weierstrass_division.md#frag-0959e035)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

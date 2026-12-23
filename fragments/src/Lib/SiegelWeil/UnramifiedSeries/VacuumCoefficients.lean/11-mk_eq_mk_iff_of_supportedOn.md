@@ -40,6 +40,7 @@ content_hash: d0dc5d847192
 - [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.supportedOn`, `localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.mem_stdLevel_iff_of_supportedOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/10-Gf.mem_stdLevel_iff_of_supportedOn-and-1-more.md#frag-183378ed) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`mem_localLevel`](../../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-da456619) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -66,7 +67,7 @@ lemma mk_eq_mk_iff_of_supportedOn {u u' : Gf E n} (hu : u ∈ supportedOn n A)
   rw [QuotientGroup.eq, Subgroup.mem_inf, and_iff_left (mul_mem (inv_mem hu) hu'),
     mem_stdLevel_iff_of_supportedOn (mul_mem (inv_mem hu) hu'), mem_localLevel]
 ```
-<sub>`frag:252eccf3` · L170–177 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.mem_stdLevel_iff_of_supportedOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/10-Gf.mem_stdLevel_iff_of_supportedOn-and-1-more.md#frag-183378ed), [`mem_localLevel`](../../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-da456619)</sub>
+<sub>`frag:252eccf3` · L170–177 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.mem_stdLevel_iff_of_supportedOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/10-Gf.mem_stdLevel_iff_of_supportedOn-and-1-more.md#frag-183378ed), [`mem_localLevel`](../../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-da456619)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

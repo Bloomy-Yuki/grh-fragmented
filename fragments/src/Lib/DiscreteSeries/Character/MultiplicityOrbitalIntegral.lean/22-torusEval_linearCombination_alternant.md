@@ -38,13 +38,15 @@ content_hash: af22e10b57e5
 
 **Depends on:**
 - [`New.Orbital.IsWeylFamily`](15-New.Orbital.IsWeylFamily.md#frag-208895e4)
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`alternant`](../WeylCharacterFormula.lean/06-alternant-and-1-more.md#frag-c5a3ed4e) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.Orbital.exists_laurent_orbital_integral`](33-New.Orbital.exists_laurent_orbital_integral.md#frag-8f66faf5)
 <!-- /frag:links -->
 
 <a id="frag-2c04e967"></a>
@@ -68,7 +70,7 @@ lemma torusEval_linearCombination_alternant (hXY : IsWeylFamily l X Y) {ι : Typ
 
 end New.Orbital.IsWeylFamily
 ```
-<sub>`frag:2c04e967` · L667–677 · uses [`New.Orbital.IsWeylFamily`](15-New.Orbital.IsWeylFamily.md#frag-208895e4), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189), [`alternant`](../WeylCharacterFormula.lean/06-alternant-and-1-more.md#frag-c5a3ed4e), [`_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758)</sub>
+<sub>`frag:2c04e967` · L667–677 · uses [`New.Orbital.IsWeylFamily`](15-New.Orbital.IsWeylFamily.md#frag-208895e4), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189), [`alternant`](../WeylCharacterFormula.lean/06-alternant-and-1-more.md#frag-c5a3ed4e), [`_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

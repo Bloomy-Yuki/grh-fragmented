@@ -37,7 +37,9 @@ content_hash: 7e9b6f587cb2
 
 **Depends on:**
 - [`𝒮`, `ω`, `ϱ`, `vacElem`](12-S-and-9-more.md#frag-e09bc767)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`map_eq_integral_dataInner`](17-dataInner_apply-and-8-more.md#frag-d58ca480)
 
@@ -65,7 +67,7 @@ lemma ext_of_vacElem {Y : Type*} [NormedAddCommGroup Y] [NormedSpace ℂ Y] [Com
     (h_eq : ∀ y : n → 𝔸 E, T (V.ω g (V.ϱ y V.vacElem)) = T' (V.ω g (V.ϱ y V.vacElem))) :
     T = T' := by
 ```
-<sub>`frag:9f7f0eaa` · L469–474 · uses [`𝒮`](12-S-and-9-more.md#frag-e09bc767), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ω`](12-S-and-9-more.md#frag-1bd85b2e), [`ϱ`](12-S-and-9-more.md#frag-7b9909aa), [`vacElem`](12-S-and-9-more.md#frag-d77d55bf)</sub>
+<sub>`frag:9f7f0eaa` · L469–474 · uses [`𝒮`](12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ω`](12-S-and-9-more.md#frag-1bd85b2e), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ϱ`](12-S-and-9-more.md#frag-7b9909aa), [`vacElem`](12-S-and-9-more.md#frag-d77d55bf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Space
 ```
-<sub>`frag:3a2f35c5` · L476–489 · uses [`ω`](12-S-and-9-more.md#frag-1bd85b2e), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`map_eq_integral_dataInner`](17-dataInner_apply-and-8-more.md#frag-d58ca480)</sub>
+<sub>`frag:3a2f35c5` · L476–489 · uses [`ω`](12-S-and-9-more.md#frag-1bd85b2e), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`map_eq_integral_dataInner`](17-dataInner_apply-and-8-more.md#frag-d58ca480)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 711d07f96d06
 
 **Depends on:**
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`eStar`, `BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
@@ -102,7 +103,7 @@ e*_b. -/
 def IsOrthogonalBelow (l : ℕ) (ω : 𝔰.BesselIndex → A) : Prop :=
   ∀ b : Fin 𝔰.ϱ, b.val < l → ω (eStar b) = 0
 ```
-<sub>`frag:f6c184fa` · L194–206 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326)</sub>
+<sub>`frag:f6c184fa` · L194–206 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +127,7 @@ lifts of one class. The indices of level at least l are those other than the e_b
 def CongrBelow (l : ℕ) (ω ω' : 𝔰.BesselIndex → A) : Prop :=
   ∀ k : 𝔰.BesselIndex, l ≤ level k → ω' k = ω k
 ```
-<sub>`frag:2282b24b` · L209–212 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd)</sub>
+<sub>`frag:2282b24b` · L209–212 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,7 +36,7 @@ content_hash: c886afb8deb7
 **Source:** [`src/Lib/Weil/MixedModel/SchwartzBruhat.lean` L466–500](../../../../../../src/Lib/Weil/MixedModel/SchwartzBruhat.lean#L466-L500) · **File overview:** [SchwartzBruhat.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`integralBox`, `boxIndicator`](02-integralBox-and-1-more.md#frag-657d618a)
 - [`semichar`](../../Construction/FiniteMultiplier.lean/08-semichar.md#frag-26368a4f) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -74,7 +74,7 @@ lemma schrodingerAct_boxIndicator {y : n → 𝔸f E} (hy : y ∈ integralBox n 
     semichar (idem S.conjClosure • y) • schrodingerAct S y (boxIndicator n S) =
       boxIndicator n S := by
 ```
-<sub>`frag:58c2ed2e` · L466–472 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`integralBox`](02-integralBox-and-1-more.md#frag-657d618a), [`semichar`](../../Construction/FiniteMultiplier.lean/08-semichar.md#frag-26368a4f), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`schrodingerAct`](08-schrodingerAct.md#frag-9dc428d1), [`boxIndicator`](02-integralBox-and-1-more.md#frag-90153bda)</sub>
+<sub>`frag:58c2ed2e` · L466–472 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`integralBox`](02-integralBox-and-1-more.md#frag-657d618a), [`semichar`](../../Construction/FiniteMultiplier.lean/08-semichar.md#frag-26368a4f), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`schrodingerAct`](08-schrodingerAct.md#frag-9dc428d1), [`boxIndicator`](02-integralBox-and-1-more.md#frag-90153bda)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +121,7 @@ TODO(agent): one line saying what this block is.
 
 end
 ```
-<sub>`frag:c71f975a` · L474–500 · uses [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`idem_conjClosure_eq_add_star`](19-idem_mul_star-and-1-more.md#frag-7ffd3292), [`idem_mul_self`](../../../Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5), [`idem_mul_star`](19-idem_mul_star-and-1-more.md#frag-bd63f8c7), [`_root_.New.stdLattice`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`smul_mem_stdLattice`](../../Construction/FiniteMultiplier.lean/16-_root_.New.latticeMeasure_stdLattice-and-3-more.md#frag-99db5864), [`idem_mem_Ô`](../../../Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-3de53e6b), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +8 more</sub>
+<sub>`frag:c71f975a` · L474–500 · uses [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`idem_conjClosure_eq_add_star`](19-idem_mul_star-and-1-more.md#frag-7ffd3292), [`idem_mul_self`](../../../Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5), [`idem_mul_star`](19-idem_mul_star-and-1-more.md#frag-bd63f8c7), [`_root_.New.stdLattice`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`smul_mem_stdLattice`](../../Construction/FiniteMultiplier.lean/16-_root_.New.latticeMeasure_stdLattice-and-3-more.md#frag-99db5864), [`idem_mem_Ô`](../../../Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-3de53e6b) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

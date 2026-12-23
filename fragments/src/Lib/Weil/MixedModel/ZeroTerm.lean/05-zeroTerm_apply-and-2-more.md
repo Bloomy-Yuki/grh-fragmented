@@ -41,11 +41,13 @@ content_hash: 6ae37ce0d0a9
 **Depends on:**
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`zeroTerm`](04-zeroTerm.md#frag-340f2b24)
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝒮`, `ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`ratVectors`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-87d6e1b8) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`iAdelic`, `kAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`exists_zeroTerm`](03-exists_zeroTerm.md#frag-96b1bb00)
-- [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`quotMean_translate`](../../../Adelic/QuotientMeasure/Basic.lean/38-IsContPeriodic.integrable_out-and-1-more.md#frag-2e41a049) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`isContPeriodic_along_k`](02-isContPeriodic_along_k.md#frag-d7a18b22)
@@ -61,9 +63,21 @@ content_hash: 6ae37ce0d0a9
 - [`zeroTerm_comp`](08-zeroTerm_comp.md#frag-057baaf9)
 - [`zeroTerm_congr`](10-zeroTerm_congr.md#frag-ea6e3280)
 - [`hasSum_theta_slice`](25-hasSum_theta_slice.md#frag-c790fd48)
+- [`constTerm_eq_theta_zeroTerm`](../../Periods/ConstantTerm.lean/16-constTerm_eq_theta_zeroTerm.md#frag-6f40e80a) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`constTerm_mul_of_mem_ratBessel`](../../Periods/ConstantTerm.lean/29-constTerm_mul_of_mem_ratBessel.md#frag-5b75e61d) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`norm_theta_sub_zeroTerm_le`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/06-norm_theta_sub_zeroTerm_le.md#frag-22a40334) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
+- [`subspaceMean_theta_sub_zeroTerm_eq_zero`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/09-subspaceMean_theta_sub_zeroTerm_eq_zero.md#frag-824b81c4) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
+- [`DescentsVanish.of_isEmpty`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/15-DescentsVanish.of_isEmpty.md#frag-f3d6ced9) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 - [`DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/05-DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm.md#frag-832ba33f) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-74a10810) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`zeroTerm_doubleDatum_rho`](../../../SiegelWeil/RallisInner/Doubling.lean/12-zeroTerm_doubleDatum_rho.md#frag-20c485ea) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`isMixedLaw_slice`](07-slice_zero-and-5-more.md#frag-5ade4038)
+- [`constTerm_eq_homBicharacter_mul`](../../Periods/ConstantTerm.lean/21-constTerm_eq_homBicharacter_mul.md#frag-940dfe04) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`theta_zeroTerm_stdColDatum_eq_zero`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/13-theta_zeroTerm_stdColDatum_eq_zero.md#frag-68e6eea6) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`theta_sub_zeroTerm_rho_ratMap`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/07-theta_sub_zeroTerm_rho_ratMap.md#frag-3e6835ac) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
+- [`DoubleLiftData.zeroTerm_stackedStringMap_planes`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/12-DoubleLiftData.zeroTerm_stackedStringMap_planes.md#frag-93dcb5d8) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`lineTerm_eq_comp_zeroTerm`](../../../SiegelWeil/Tower/LineTerms.lean/11-lineTerm_eq_comp_zeroTerm.md#frag-d3930a2c) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
+- [`lineTerm_eq_slice`](../../../SiegelWeil/Tower/LineTerms.lean/14-lineTerm_eq_slice.md#frag-72b16fc7) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 <!-- /frag:links -->
 
 <a id="frag-63a78822"></a>
@@ -80,7 +94,7 @@ lemma zeroTerm_apply (y : n₀ → 𝔸 E) : D.zeroTerm f y =
     quotMean (New.ratVectors E p) fun b : p → 𝔸 E ↦ f (D.iAdelic *ᵥ y + D.kAdelic *ᵥ b) :=
   D.exists_zeroTerm.choose_spec f y
 ```
-<sub>`frag:63a78822` · L148–151 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`zeroTerm`](04-zeroTerm.md#frag-340f2b24), [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`ratVectors`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-87d6e1b8), [`iAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`kAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`exists_zeroTerm`](03-exists_zeroTerm.md#frag-96b1bb00)</sub>
+<sub>`frag:63a78822` · L148–151 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`zeroTerm`](04-zeroTerm.md#frag-340f2b24), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`ratVectors`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-87d6e1b8), [`iAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +123,7 @@ lemma zeroTerm_rho_kAdelic : D.zeroTerm (V.ϱ (D.kAdelic *ᵥ x) f) = D.zeroTerm
   rw [zeroTerm_apply, zeroTerm_apply, ← quotMean_translate (D.isContPeriodic_along_k f y) x]
   simp [D.beta_eq_coords, add_assoc, mulVec_add]
 ```
-<sub>`frag:9a5a6ea0` · L154–162 · uses [`zeroTerm`](04-zeroTerm.md#frag-340f2b24), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`kAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`zeroTerm_apply`](#frag-63a78822), [`quotMean_translate`](../../../Adelic/QuotientMeasure/Basic.lean/38-IsContPeriodic.integrable_out-and-1-more.md#frag-2e41a049), [`isContPeriodic_along_k`](02-isContPeriodic_along_k.md#frag-d7a18b22), [`beta_eq_coords`](../RealTheta.lean/14-beta_eq_coords.md#frag-6b774123)</sub>
+<sub>`frag:9a5a6ea0` · L154–162 · uses [`zeroTerm`](04-zeroTerm.md#frag-340f2b24), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`kAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`zeroTerm_apply`](#frag-63a78822) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -132,7 +146,7 @@ lemma zeroTerm_rho_iAdelic : D.zeroTerm (V.ϱ (D.iAdelic *ᵥ x) f) = V₀.ϱ x 
   ext
   simp [zeroTerm_apply, D.beta_eq_coords, add_right_comm, mulVec_add]
 ```
-<sub>`frag:d93885cc` · L165–167 · uses [`zeroTerm`](04-zeroTerm.md#frag-340f2b24), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`iAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`beta_eq_coords`](../RealTheta.lean/14-beta_eq_coords.md#frag-6b774123)</sub>
+<sub>`frag:d93885cc` · L165–167 · uses [`zeroTerm`](04-zeroTerm.md#frag-340f2b24), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`iAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`beta_eq_coords`](../RealTheta.lean/14-beta_eq_coords.md#frag-6b774123)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

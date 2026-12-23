@@ -57,6 +57,7 @@ content_hash: b3fe34ccd714
 - [`dsCoeff_inv`](../../FlenstedJensen/PsiKTypes.lean/07-dsCoeff_inv.md#frag-413c5ba0) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`_root_.New.dsCoeff_schur_orthogonality`](../../FlenstedJensen/SquareIntegrability.lean/22-_root_.New.dsCoeff_schur_orthogonality.md#frag-5bcd275b) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`New.integral_conj_weightMinors_mul_dsCoeff_eq_zero`](../../FlenstedJensen/PsiKTypes.lean/20-New.integral_conj_weightMinors_mul_dsCoeff_eq_zero.md#frag-65ab5998) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`HCParam.IsKHighest.finite_filtration`](../../Rigidity/HighestVectorsAndFiltration.lean/08-HCParam.IsKHighest.finite_filtration.md#frag-7ca20b42) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 
 **Used by:**
 - [`New.Orbital.exists_classFun_orbital_integral`](32-New.Orbital.exists_classFun_orbital_integral.md#frag-9054e9f0)
@@ -149,7 +150,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Orbital
 ```
-<sub>`frag:7288139f` · L273–316 · uses [`HCParam.casimirKValue`](../../Rigidity/RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-c6e7b754), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`isKHighest_dsGenerator`](../../FlenstedJensen/SquareIntegrability.lean/14-isKHighest_dsGenerator.md#frag-79e92a3f), [`isUnitaryCasimirGe`](../../FlenstedJensen/SquareIntegrability.lean/35-isUnitaryCasimirGe.md#frag-7d91e327), [`HCParam.DsModule`](../../FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f), [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`HCParam.dsAction`](../../FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-741b23f9), [`HCParam.dsGenerator`](../../FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-28ebd08e) +17 more</sub>
+<sub>`frag:7288139f` · L273–316 · uses [`HCParam.casimirKValue`](../../Rigidity/RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-c6e7b754), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`isKHighest_dsGenerator`](../../FlenstedJensen/SquareIntegrability.lean/14-isKHighest_dsGenerator.md#frag-79e92a3f), [`isUnitaryCasimirGe`](../../FlenstedJensen/SquareIntegrability.lean/35-isUnitaryCasimirGe.md#frag-7d91e327), [`HCParam.DsModule`](../../FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f), [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`HCParam.dsAction`](../../FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-741b23f9), [`HCParam.dsGenerator`](../../FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-28ebd08e) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

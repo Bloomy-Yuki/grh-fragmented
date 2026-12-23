@@ -43,8 +43,10 @@ content_hash: 4fd5ea257f8d
 - [`detChar`](../../../LocalGL/Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-68dd0f25) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`Lift.mul`](../../../LocalGL/Shintani/CosetDescent.lean/17-Lift.mul.md#frag-d0d7f481) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`lift_detChar`](../../../LocalGL/Shintani/LiftingGreenCharacters.lean/13-lift_detChar.md#frag-04be1699) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`Hall.rankPart`](../../../LocalGL/Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one`](14-New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one.md#frag-f82f84b6)
 <!-- /frag:links -->
 
 <a id="frag-db2fc08e"></a>
@@ -72,7 +74,7 @@ lemma New.Lift.mul_prod_rankPart_detChar {k k' K : Type*} [Field k] [Field k'] [
   h_lift.mul (prod_hom_rel .one fun l _ _ h_rest ↦
     .mul (.rankPart_of_hasCommonLift (lift_detChar T (h_name l) (t l))) h_rest)
 ```
-<sub>`frag:db2fc08e` · L411–425 · uses [`IsFaithfulMulChar`](../../../LocalGL/Green/TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-ee8496a1), [`Hall`](../../../LocalGL/Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`Lift`](../../../LocalGL/Shintani/CosetDescent.lean/02-galActionGL-and-5-more.md#frag-c51b8421), [`charName`](../../../LocalGL/Green/TauFunctions.lean/15-charName.md#frag-94f85ae1), [`detChar`](../../../LocalGL/Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-68dd0f25), [`Lift.mul`](../../../LocalGL/Shintani/CosetDescent.lean/17-Lift.mul.md#frag-d0d7f481), [`lift_detChar`](../../../LocalGL/Shintani/LiftingGreenCharacters.lean/13-lift_detChar.md#frag-04be1699)</sub>
+<sub>`frag:db2fc08e` · L411–425 · uses [`IsFaithfulMulChar`](../../../LocalGL/Green/TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-ee8496a1), [`Hall`](../../../LocalGL/Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`Lift`](../../../LocalGL/Shintani/CosetDescent.lean/02-galActionGL-and-5-more.md#frag-c51b8421), [`charName`](../../../LocalGL/Green/TauFunctions.lean/15-charName.md#frag-94f85ae1), [`detChar`](../../../LocalGL/Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-68dd0f25), [`Lift.mul`](../../../LocalGL/Shintani/CosetDescent.lean/17-Lift.mul.md#frag-d0d7f481), [`lift_detChar`](../../../LocalGL/Shintani/LiftingGreenCharacters.lean/13-lift_detChar.md#frag-04be1699), [`Hall.rankPart`](../../../LocalGL/Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,12 +38,15 @@ content_hash: d41137dc41db
 **Depends on:**
 - [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`Space.weightRep`](04-Space.weightRep-and-6-more.md#frag-20ed14ca)
 - [`Space.forms`](07-Space.forms-and-1-more.md#frag-b8d69e42)
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`smoothInvariants`](../../Hecke/ClassSums.lean/07-smoothInvariants.md#frag-3840e413) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`Γf`, `embFin`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`rightStabilizer`](../../Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2) · `src/Lib/General/Topology.lean`
 
 **Used by:**
 - [`exists_isUnitary_formTranslation`](../HeckeEigenforms.lean/25-exists_isUnitary_formTranslation.md#frag-87baffa4) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
@@ -72,7 +75,7 @@ lemma pairing_mem_smoothInvariants
     (φ ψ : V.forms κ) :
     (fun g : Gf E n ↦ B (φ.val g) (ψ.val g)) ∈ smoothInvariants V.Γf := by
 ```
-<sub>`frag:8120cbbd` · L228–239 · uses [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space.weightRep`](04-Space.weightRep-and-6-more.md#frag-20ed14ca), [`Space.forms`](07-Space.forms-and-1-more.md#frag-b8d69e42), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`smoothInvariants`](../../Hecke/ClassSums.lean/07-smoothInvariants.md#frag-3840e413), [`Γf`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c)</sub>
+<sub>`frag:8120cbbd` · L228–239 · uses [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`Space.weightRep`](04-Space.weightRep-and-6-more.md#frag-20ed14ca), [`Space.forms`](07-Space.forms-and-1-more.md#frag-b8d69e42), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`smoothInvariants`](../../Hecke/ClassSums.lean/07-smoothInvariants.md#frag-3840e413) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +104,7 @@ TODO(agent): one line saying what this block is.
     have h_open : (rightStabilizer φ ⊓ rightStabilizer ψ).IsOpen := .inter hφ_smooth hψ_smooth
     exact Subgroup.isOpen_mono (fun k hk g ↦ by simp only [hk.1 g, hk.2 g]) h_open
 ```
-<sub>`frag:bfc2a5c7` · L241–249 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`embFin`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360), [`rightStabilizer`](../../Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51)</sub>
+<sub>`frag:bfc2a5c7` · L241–249 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Weight`](../../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`embFin`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360), [`rightStabilizer`](../../Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51), [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

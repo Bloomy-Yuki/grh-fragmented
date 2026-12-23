@@ -38,6 +38,8 @@ content_hash: d4437bcf2778
 
 **Depends on:**
 - [`G`, `Classes`, `latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`isotropicFramePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-9d469b50) · `src/New/Spanning/Bessel/Basic.lean`
 - [`ratGram`, `classCoord`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7) · `src/New/Spanning/Unfolding/Terms.lean`
@@ -72,7 +74,7 @@ lemma isotropicFramePair_mul_classCoord_eq_zero {γ : S.G E} {ρ : Type} [Fintyp
   rw [← Matrix.mul_assoc, framePair_translateByClassReps_mul_classCoord, h_orth]
   simp
 ```
-<sub>`frag:d7d55bd2` · L72–82 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`isotropicFramePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-9d469b50), [`ratGram`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba) +3 more</sub>
+<sub>`frag:d7d55bd2` · L72–82 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`isotropicFramePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-9d469b50), [`ratGram`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

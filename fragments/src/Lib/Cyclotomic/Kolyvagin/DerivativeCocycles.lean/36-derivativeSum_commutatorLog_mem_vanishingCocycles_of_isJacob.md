@@ -38,9 +38,9 @@ content_hash: c25f0f4c53d4
 
 **Depends on:**
 - [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2) · `src/Lib/Cyclotomic/Stickelberger.lean`
-- [`Ω`, `DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a)
+- [`ClosurePlace`, `DiscreteUnits`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a)
 - [`commutatorLog`](19-commutatorLog.md#frag-f59639f1)
 - [`vanishingCocycles`](../../../GaloisRep/Main/SelmerModules.lean/15-vanishingCocycles.md#frag-f82edd93) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`_root_.New.cyclotomicPowDirichlet`](../../../GaloisRep/Main/SelmerModules.lean/14-_root_.New.cyclotomicPowDirichlet.md#frag-de9d3573) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
@@ -83,7 +83,7 @@ private lemma derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacobiFamil
       vanishingCocycles (cyclotomicPowDirichlet l (e + 1) ψ) (QuotSpan (l ^ n : O))
         (inertiaOff N l (insert p I)) := by
 ```
-<sub>`frag:daf5876e` · L871–881 · uses [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`commutatorLog`](19-commutatorLog.md#frag-f59639f1), [`vanishingCocycles`](../../../GaloisRep/Main/SelmerModules.lean/15-vanishingCocycles.md#frag-f82edd93), [`_root_.New.cyclotomicPowDirichlet`](../../../GaloisRep/Main/SelmerModules.lean/14-_root_.New.cyclotomicPowDirichlet.md#frag-de9d3573), [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) +1 more</sub>
+<sub>`frag:daf5876e` · L871–881 · uses [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a), [`commutatorLog`](19-commutatorLog.md#frag-f59639f1), [`vanishingCocycles`](../../../GaloisRep/Main/SelmerModules.lean/15-vanishingCocycles.md#frag-f82edd93) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +136,7 @@ TODO(agent): one line saying what this block is.
         hgM hg (by simp [hlA]) (b := 0) (by simp) h_unit hx
     exact (h_congr (G' := 0) h_exponent_zero).trans (map_zero _)
 ```
-<sub>`frag:14ebef7a` · L883–915 · uses [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a), [`derivativeSum_congr`](16-derivativeSum_congr.md#frag-9ef124fa), [`derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily`](34-derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily.md#frag-d776d689), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`commutatorLog`](19-commutatorLog.md#frag-f59639f1), [`ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b), [`isLocallyConstant_commutatorLog`](21-isLocallyConstant_commutatorLog.md#frag-e40fbb28) +8 more</sub>
+<sub>`frag:14ebef7a` · L883–915 · uses [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a), [`derivativeSum_congr`](16-derivativeSum_congr.md#frag-9ef124fa), [`derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily`](34-derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily.md#frag-d776d689), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`commutatorLog`](19-commutatorLog.md#frag-f59639f1), [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

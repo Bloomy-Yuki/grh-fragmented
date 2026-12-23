@@ -37,6 +37,7 @@ content_hash: 79c90a0b8ac6
 **Source:** [`src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean` L64–82](../../../../../../src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean#L64-L82) · **File overview:** [ClassGaussSums.lean](README.md)
 
 **Depends on:**
+- [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`star_dotProduct_mulVec_comm`](../../../Adelic/Witt/WittTheorem.lean/03-star_dotProduct_mulVec_comm.md#frag-b2039605) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`psi_mul_trace`](03-psi_mul_trace.md#frag-8b4e57cf)
 
@@ -62,7 +63,7 @@ lemma conj_psi_mul_psi_add {J : Matrix κ κ A} (hJ : Jᴴ = J) (hψ : ∀ x : A
         P.ψ (P.element * b * (star (x + d) ⬝ᵥ J *ᵥ (x + d) - α)) =
       P.ψ (P.element * b * (star d ⬝ᵥ J *ᵥ d)) * P.ψ (b * (star x ⬝ᵥ J *ᵥ d)) := by
 ```
-<sub>`frag:f7a94bb2` · L64–71</sub>
+<sub>`frag:f7a94bb2` · L64–71 · uses [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
   rw [h_expand, P.ψ.map_add_eq_mul, ← mul_assoc, h_unit, one_mul, P.ψ.map_add_eq_mul,
     psi_mul_trace hψ hb]
 ```
-<sub>`frag:c24904c4` · L73–82 · uses [`star_dotProduct_mulVec_comm`](../../../Adelic/Witt/WittTheorem.lean/03-star_dotProduct_mulVec_comm.md#frag-b2039605), [`psi_mul_trace`](03-psi_mul_trace.md#frag-8b4e57cf)</sub>
+<sub>`frag:c24904c4` · L73–82 · uses [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`star_dotProduct_mulVec_comm`](../../../Adelic/Witt/WittTheorem.lean/03-star_dotProduct_mulVec_comm.md#frag-b2039605), [`psi_mul_trace`](03-psi_mul_trace.md#frag-8b4e57cf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

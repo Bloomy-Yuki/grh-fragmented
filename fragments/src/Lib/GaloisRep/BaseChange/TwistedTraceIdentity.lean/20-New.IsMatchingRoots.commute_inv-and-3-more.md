@@ -41,13 +41,16 @@ content_hash: 8c1fc3d75f33
 
 **Depends on:**
 - [`New.IsMatchingRoots`](15-New.IsMatchingRoots.md#frag-ea6f7a4c)
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`New.IsBaseChangeMaps`](14-New.IsBaseChangeMaps.md#frag-69fb6527)
 - [`twistedNorm`](../Defs.lean/02-twistedNorm.md#frag-36398821) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 
 **Used by:**
 - [`New.IsMatchingRoots.exists_bijOn_of_ne_zero`](23-New.IsMatchingRoots.exists_bijOn_of_ne_zero.md#frag-3d14514e)
 - [`New.IsMatchingRoots.apply_inv_mul_embFin_mul_eq`](21-New.IsMatchingRoots.apply_inv_mul_embFin_mul_eq.md#frag-dd4ffcae)
+- [`New.twisted_trace_identity`](24-New.twisted_trace_identity.md#frag-331c7574)
 <!-- /frag:links -->
 
 <a id="frag-673c3b87"></a>
@@ -66,7 +69,7 @@ private lemma New.IsMatchingRoots.commute_inv (R : New.IsMatchingRoots σ K f φ
   obtain ⟨-, hA, -⟩ := R.good_and_conj_of_semiconjBy ν h_good rfl
   exact Commute.inv_left (mul_eq_of_eq_mul_inv hA)
 ```
-<sub>`frag:673c3b87` · L752–757 · uses [`New.IsMatchingRoots`](15-New.IsMatchingRoots.md#frag-ea6f7a4c), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36)</sub>
+<sub>`frag:673c3b87` · L752–757 · uses [`New.IsMatchingRoots`](15-New.IsMatchingRoots.md#frag-ea6f7a4c), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +95,7 @@ private lemma New.IsMatchingRoots.semiconjBy_inv (R : New.IsMatchingRoots σ K f
   rw [H.map_apply_eq_self]
   exact R.commute_inv h_good
 ```
-<sub>`frag:58af2c01` · L760–765 · uses [`New.IsMatchingRoots`](15-New.IsMatchingRoots.md#frag-ea6f7a4c), [`New.IsBaseChangeMaps`](14-New.IsBaseChangeMaps.md#frag-69fb6527), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`New.IsMatchingRoots.commute_inv`](#frag-673c3b87)</sub>
+<sub>`frag:58af2c01` · L760–765 · uses [`New.IsMatchingRoots`](15-New.IsMatchingRoots.md#frag-ea6f7a4c), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`New.IsBaseChangeMaps`](14-New.IsBaseChangeMaps.md#frag-69fb6527), [`New.IsMatchingRoots.commute_inv`](#frag-673c3b87)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +121,7 @@ private lemma New.IsMatchingRoots.commute_map (R : New.IsMatchingRoots σ K f φ
   obtain ⟨-, -, hB⟩ := R.good_and_conj_of_semiconjBy ν h_good rfl
   exact mul_eq_of_eq_mul_inv hB
 ```
-<sub>`frag:dd9eabc3` · L768–773 · uses [`New.IsMatchingRoots`](15-New.IsMatchingRoots.md#frag-ea6f7a4c), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36)</sub>
+<sub>`frag:dd9eabc3` · L768–773 · uses [`New.IsMatchingRoots`](15-New.IsMatchingRoots.md#frag-ea6f7a4c), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -145,7 +148,7 @@ private lemma New.IsMatchingRoots.twistedNorm_inv (R : New.IsMatchingRoots σ K 
   rw [R.map_twistedNorm_eq h_good (R.semiconjBy_inv H h_good)]
   simp [twistedNorm]
 ```
-<sub>`frag:5e47e324` · L776–782 · uses [`New.IsMatchingRoots`](15-New.IsMatchingRoots.md#frag-ea6f7a4c), [`New.IsBaseChangeMaps`](14-New.IsBaseChangeMaps.md#frag-69fb6527), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`twistedNorm`](../Defs.lean/02-twistedNorm.md#frag-36398821), [`New.IsMatchingRoots.semiconjBy_inv`](#frag-58af2c01)</sub>
+<sub>`frag:5e47e324` · L776–782 · uses [`New.IsMatchingRoots`](15-New.IsMatchingRoots.md#frag-ea6f7a4c), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`New.IsBaseChangeMaps`](14-New.IsBaseChangeMaps.md#frag-69fb6527), [`twistedNorm`](../Defs.lean/02-twistedNorm.md#frag-36398821), [`New.IsMatchingRoots.semiconjBy_inv`](#frag-58af2c01)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

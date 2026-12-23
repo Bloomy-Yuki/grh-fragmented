@@ -38,6 +38,8 @@ content_hash: 3fe4122eb8b0
 
 **Depends on:**
 - [`IsChartOf`](../../Kisin/Charts.lean/13-IsChartOf.md#frag-03e8c09a) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`OverGp`](../Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`localFieldOf`](../Basic.lean/19-localFieldOf.md#frag-662c297b) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`S`, `FixesLambda`, `z`](../../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1) · `src/Lib/PadicHodge/Kisin/Charts.lean`
@@ -57,7 +59,9 @@ content_hash: 3fe4122eb8b0
 - [`exists_pow_dvd_sub_of_separable`](04-exists_pow_dvd_sub_of_separable.md#frag-219ed44d)
 - [`E`](../../Kisin/Charts.lean/20-E.md#frag-8b1e2845) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`associated_E_xi`](../../Kisin/Charts.lean/21-associated_E_xi-and-6-more.md#frag-084cc24c) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`BdRPlus.xi_pow_dvd_iff`](../../PeriodRings/CrystallineRings.lean/41-thetaBdR_algebraMap_BPlus-and-3-more.md#frag-f67961d1) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`extendToBPlus_mul`](../../Kisin/Bicommutant.lean/10-extendToBPlus_ainfToBPlus-and-2-more.md#frag-2b232ba1) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
+- [`BdRPlus.prime_xi`](../../PeriodRings/CrystallineRings.lean/47-BdRPlus.prime_xi.md#frag-1784b7b5) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 
 **Used by:**
 - [`Lift.Chart.IsChartOf.extendedCoord_eq_mul_of_eq_mul`](07-Lift.Chart.IsChartOf.extendedCoord_eq_mul_of_eq_mul.md#frag-a8bf373c)
@@ -85,7 +89,7 @@ lemma Lift.Chart.IsChartOf.dvd_extendToBPlus (hc : c.IsChartOf 𝒥.toGp) {ι : 
     ∑ l : ι, a l * algebraMap BPlus BdRPlus (y l) ∣
       ∑ l : ι, (a l : BdRPlus) * c.extendToBPlus f (y l) := by
 ```
-<sub>`frag:b0f135e8` · L170–180 · uses [`IsChartOf`](../../Kisin/Charts.lean/13-IsChartOf.md#frag-03e8c09a), [`localFieldOf`](../Basic.lean/19-localFieldOf.md#frag-662c297b), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](../../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`extendToBPlus`](../../Kisin/Bicommutant.lean/09-extendToBPlus.md#frag-ff22ca14)</sub>
+<sub>`frag:b0f135e8` · L170–180 · uses [`IsChartOf`](../../Kisin/Charts.lean/13-IsChartOf.md#frag-03e8c09a), [`Chart`](../../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9), [`OverGp`](../Basic.lean/02-OverGp.md#frag-ff0646e8), [`localFieldOf`](../Basic.lean/19-localFieldOf.md#frag-662c297b), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](../../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -159,7 +163,7 @@ TODO(agent): one line saying what this block is.
   simpa [← IsDiscreteValuationRing.addVal_le_iff_dvd, prime_xi.irreducible,
     ENat.forall_natCast_le_iff_le] using h_pow
 ```
-<sub>`frag:263f5faa` · L182–235 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`bicommutant`](../../Kisin/Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`thetaPhiInvS`](../../Kisin/Charts.lean/47-thetaPhiInvS.md#frag-69f5dc1a), [`thetaBPlus`](../../PeriodRings/CrystallineRings.lean/18-actBmax-and-3-more.md#frag-080ec7f0), [`S`](../../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`ainfToBPlus_mem_bicommutant`](../../Kisin/Bicommutant.lean/07-mem_bicommutant_iff-and-1-more.md#frag-72576fdb) +14 more</sub>
+<sub>`frag:263f5faa` · L182–235 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`bicommutant`](../../Kisin/Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`Chart`](../../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9), [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`thetaPhiInvS`](../../Kisin/Charts.lean/47-thetaPhiInvS.md#frag-69f5dc1a), [`thetaBPlus`](../../PeriodRings/CrystallineRings.lean/18-actBmax-and-3-more.md#frag-080ec7f0), [`S`](../../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,11 +38,14 @@ content_hash: ce0fc9b8022c
 
 **Depends on:**
 - [`IsWeakChainDatum`](../../Objects/Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76) · `src/New/UpperBound/Objects/Columns.lean`
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`Translations`, `translateDatum`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66) · `src/New/UpperBound/Objects/Columns.lean`
 - [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`IsMarked`](../MarkedPrimes.lean/03-IsMarked.md#frag-2ab13cba) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
-- [`Translations`, `translateDatum`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66) · `src/New/UpperBound/Objects/Columns.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`maxCompactAt`](../../../../Lib/Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e) · `src/Lib/Weil/Unramified/SplitHecke.lean`
@@ -53,6 +56,7 @@ content_hash: ce0fc9b8022c
 - [`IsMarked.charUnramifiedAt_rankTwist`](16-IsMarked.charUnramifiedAt_rankTwist.md#frag-a9ed89bf)
 - [`pairWeil_eq_smul_of_projOn_eq`](../../../../Lib/Weil/DualPair/FiniteAction.lean/09-pairWeil_eq_smul_of_projOn_eq.md#frag-5d4dc75c) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 - [`IsWeakChainDatum.projOn_translateDatum_eq_self`](17-IsWeakChainDatum.projOn_translateDatum_eq_self.md#frag-0d2054f0)
+- [`CharUnramifiedAt.det_maxCompactAt_eq_one`](../../../../Lib/Weil/Unramified/HeckeTransfer.lean/08-CharUnramifiedAt.det_maxCompactAt_eq_one.md#frag-348a22e6) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`IsMarked.isSplit`](../MarkedPrimes.lean/23-IsMarked.natCast_mem_asIdeal-and-2-more.md#frag-84bfd4cb) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 
 **Used by:**
@@ -82,7 +86,7 @@ lemma IsWeakChainDatum.liftKernel_omega_translateDatum_of_mem_maxCompactAt
     (hb : b ∈ maxCompactAt (D.X (j + 1)) l) :
     (D.liftKernel ϑ j).ω (1, b) (D.translateDatum x j) = D.translateDatum x j := by
 ```
-<sub>`frag:41b4cc49` · L778–790 · uses [`IsWeakChainDatum`](../../Objects/Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsMarked`](../MarkedPrimes.lean/03-IsMarked.md#frag-2ab13cba), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) +3 more</sub>
+<sub>`frag:41b4cc49` · L778–790 · uses [`IsWeakChainDatum`](../../Objects/Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +116,7 @@ TODO(agent): one line saying what this block is.
     (H.projOn_translateDatum_eq_self hQ hΛ hl hx j) (one_mem _) hb).trans ?_
   simp [h_unram.det_maxCompactAt_eq_one (hΛ.isSplit hl) hb, Prod.mk_one_one]
 ```
-<sub>`frag:15835f9f` · L792–801 · uses [`CharUnramifiedAt`](../../../../Lib/ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`rankTwist`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`chainChar`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-0ce4a4e6), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`IsMarked.charUnramifiedAt_rankTwist`](16-IsMarked.charUnramifiedAt_rankTwist.md#frag-a9ed89bf), [`pairWeil_eq_smul_of_projOn_eq`](../../../../Lib/Weil/DualPair/FiniteAction.lean/09-pairWeil_eq_smul_of_projOn_eq.md#frag-5d4dc75c), [`IsWeakChainDatum.projOn_translateDatum_eq_self`](17-IsWeakChainDatum.projOn_translateDatum_eq_self.md#frag-0d2054f0), [`IsMarked.isSplit`](../MarkedPrimes.lean/23-IsMarked.natCast_mem_asIdeal-and-2-more.md#frag-84bfd4cb)</sub>
+<sub>`frag:15835f9f` · L792–801 · uses [`CharUnramifiedAt`](../../../../Lib/ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`rankTwist`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`chainChar`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-0ce4a4e6), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`IsMarked.charUnramifiedAt_rankTwist`](16-IsMarked.charUnramifiedAt_rankTwist.md#frag-a9ed89bf) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

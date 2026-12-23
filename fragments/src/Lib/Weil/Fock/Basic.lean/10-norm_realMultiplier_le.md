@@ -37,10 +37,12 @@ content_hash: ff55d987e38a
 
 **Depends on:**
 - [`realMultiplier`](09-realMultiplier.md#frag-908ff84c)
+- [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`norm_principalMinor_le_pow`](../../../General/LinearAlgebra/HermitianMatrices.lean/06-norm_principalMinor_le_pow.md#frag-c987b932) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 - [`U.one_le_norm`](../../../General/LinearAlgebra/HermitianMatrices.lean/20-U.one_le_norm.md#frag-68018655) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
+- [`_root_.New.norm_realPairWeil_le`](../../DualPair/ThetaLiftConvergence.lean/06-_root_.New.norm_realPairWeil_le.md#frag-472e8254) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`_root_.New.exists_norm_pairWeil_mul_real_le`](../../DualPair/ThetaLiftConvergence.lean/07-_root_.New.exists_norm_pairWeil_mul_real_le.md#frag-4866052a) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`isUnitaryRep_detTwist`](../OscillatorPair.lean/17-isUnitaryRep_detTwist.md#frag-1037e3a7) · `src/Lib/Weil/Fock/OscillatorPair.lean`
 - [`New.Fock.norm_fockInner_realHeisenbergOp_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/03-New.Fock.norm_fockInner_realHeisenbergOp_le.md#frag-f73a6a1a) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
@@ -59,7 +61,7 @@ TODO(agent): one line saying what this block is.
 ‖u‖^{|ι|}, where ‖u‖ is the operator norm of the matrix of u. -/
 theorem norm_realMultiplier_le : ‖realMultiplier u‖ ≤ ‖u.val.val‖ ^ card ι := by
 ```
-<sub>`frag:2224b536` · L221–223 · uses [`realMultiplier`](09-realMultiplier.md#frag-908ff84c)</sub>
+<sub>`frag:2224b536` · L221–223 · uses [`realMultiplier`](09-realMultiplier.md#frag-908ff84c), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +92,7 @@ end New.Fock
 
 end FockSignProjections
 ```
-<sub>`frag:d87749c8` · L225–235 · uses [`realMultiplier`](09-realMultiplier.md#frag-908ff84c), [`norm_principalMinor_le_pow`](../../../General/LinearAlgebra/HermitianMatrices.lean/06-norm_principalMinor_le_pow.md#frag-c987b932), [`U.one_le_norm`](../../../General/LinearAlgebra/HermitianMatrices.lean/20-U.one_le_norm.md#frag-68018655)</sub>
+<sub>`frag:d87749c8` · L225–235 · uses [`realMultiplier`](09-realMultiplier.md#frag-908ff84c), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`norm_principalMinor_le_pow`](../../../General/LinearAlgebra/HermitianMatrices.lean/06-norm_principalMinor_le_pow.md#frag-c987b932), [`U.one_le_norm`](../../../General/LinearAlgebra/HermitianMatrices.lean/20-U.one_le_norm.md#frag-68018655)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

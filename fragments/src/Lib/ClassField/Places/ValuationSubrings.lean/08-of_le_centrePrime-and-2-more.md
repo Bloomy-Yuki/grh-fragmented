@@ -47,8 +47,18 @@ content_hash: 28f210bccfd3
 
 **Used by:**
 - [`isEquiv_placeOfEmb`](25-isEquiv_placeOfEmb-and-1-more.md#frag-98b83728)
+- [`exists_map_norm_eq_of_abelianLift_artinAt_eq_one`](../../Global/AlbertBrauerHasseNoether.lean/28-exists_map_norm_eq_of_abelianLift_artinAt_eq_one.md#frag-ec95b5f5) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`albert_brauer_hasse_noether`](../../Global/AlbertBrauerHasseNoether.lean/29-albert_brauer_hasse_noether.md#frag-4861916a) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`resH2_ker_cyclicClass_eq_zero`](../../Global/ArtinReciprocity.lean/11-resH2_ker_cyclicClass_eq_zero.md#frag-b7a57dd3) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
+- [`finite_relations`](../../GreenbergWiles/Relations.lean/08-finite_relations.md#frag-7f6df0ff) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
+- [`IsLargeLevel.SplitPlaces.snd_eq_zero_of_snd_generators_eq_zero`](../../GreenbergWiles/SplitPrimeReciprocity.lean/24-IsLargeLevel.SplitPlaces.snd_eq_zero_of_snd_generators_eq_ze.md#frag-430bd8ae) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`ramification_in_tower`](../DecompositionCompletion.lean/34-ramification_in_tower.md#frag-c2b42346) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`IsPlaceOver.exists_above`](21-IsPlaceOver.exists_above.md#frag-0df489c4)
+- [`artin_reciprocity_of_mem_component`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/14-artin_reciprocity_of_mem_component.md#frag-f3329d24) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`exists_notMem_placesDividing_isPlaceOver`](../../../Cyclotomic/OddSha.lean/07-exists_notMem_placesDividing_isPlaceOver.md#frag-1754a1c6) · `src/Lib/Cyclotomic/OddSha.lean`
+- [`exists_openNormalSubgroup_forall_eq_zero`](../../../../New/Congruences/Selmer/OneSystem.lean/17-exists_openNormalSubgroup_forall_eq_zero.md#frag-a51295ee) · `src/New/Congruences/Selmer/OneSystem.lean`
 - [`unique`](10-valuationVia_eq_one_iff-and-6-more.md#frag-13de4dac)
+- [`finite_ramified`](20-finite_ramified.md#frag-67179da3)
 - [`IsPlaceOver.exists_smul`](22-IsPlaceOver.exists_smul.md#frag-2a9f5cf3)
 - [`exists_ringHom_centrePrime_le_ker`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/08-exists_ringHom_centrePrime_le_ker.md#frag-26acb425) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 - [`IsTameExponent.exists_tower_of_unramified`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/10-IsTameExponent.exists_tower_of_unramified.md#frag-916e533d) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
@@ -123,7 +133,7 @@ TODO(agent): one line saying what this block is.
 lemma centrePrime_liesOver (h : IsPlaceOver A v) : (centrePrime Ω A).LiesOver v.asIdeal :=
   ⟨(ext fun x ↦ mem_centrePrime.trans (h x)).symm⟩
 ```
-<sub>`frag:efb7e476` · L144–146 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`centrePrime`](03-centrePrime.md#frag-d30be1da), [`mem_centrePrime`](04-mem_centrePrime.md#frag-249c5bcd)</sub>
+<sub>`frag:efb7e476` · L144–146 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`centrePrime`](03-centrePrime.md#frag-d30be1da), [`mem_centrePrime`](04-mem_centrePrime.md#frag-249c5bcd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

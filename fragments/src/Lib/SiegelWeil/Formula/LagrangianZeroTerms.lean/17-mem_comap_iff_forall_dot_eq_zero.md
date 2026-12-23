@@ -38,7 +38,9 @@ content_hash: 919d6527ac2f
 
 **Depends on:**
 - [`Lagrangian`](02-CompleteSplitting-and-2-more.md#frag-b1d7922b)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`colSpan`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78) · `src/Lib/Adelic/Witt/WittTheorem.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`star_mulVec_dotProduct`](../../../Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d) · `src/Lib/Base.lean`
 - [`forall_colSpan_dot_eq_zero_iff`](04-forall_colSpan_dot_eq_zero_iff.md#frag-19aa2bc8)
 - [`exists_mulVec_add_mulVec_of_orthogonal`](05-exists_mulVec_add_mulVec_of_orthogonal.md#frag-e525a019)
@@ -62,7 +64,7 @@ lemma mem_comap_iff_forall_dot_eq_zero {L : Lagrangian S} (hL : colSpan D₁.k �
     y ∈ L.val.comap D₁.i.mulVecLin ↔
       ∀ x ∈ L.val.comap D₁.i.mulVecLin, star x ⬝ᵥ S₁.J *ᵥ y = 0 := by
 ```
-<sub>`frag:e3549dba` · L288–292 · uses [`Lagrangian`](02-CompleteSplitting-and-2-more.md#frag-b1d7922b), [`colSpan`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78)</sub>
+<sub>`frag:e3549dba` · L288–292 · uses [`Lagrangian`](02-CompleteSplitting-and-2-more.md#frag-b1d7922b), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`colSpan`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +95,7 @@ TODO(agent): one line saying what this block is.
   have hw : D₁.i *ᵥ w ∈ L.val := (add_mem_cancel_left (hL ⟨a, rfl⟩)).1 hx
   rw [h_isometry, h w hw]
 ```
-<sub>`frag:1241c7b9` · L294–304 · uses [`star_mulVec_dotProduct`](../../../Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d), [`forall_colSpan_dot_eq_zero_iff`](04-forall_colSpan_dot_eq_zero_iff.md#frag-19aa2bc8), [`exists_mulVec_add_mulVec_of_orthogonal`](05-exists_mulVec_add_mulVec_of_orthogonal.md#frag-e525a019)</sub>
+<sub>`frag:1241c7b9` · L294–304 · uses [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`star_mulVec_dotProduct`](../../../Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d), [`forall_colSpan_dot_eq_zero_iff`](04-forall_colSpan_dot_eq_zero_iff.md#frag-19aa2bc8), [`exists_mulVec_add_mulVec_of_orthogonal`](05-exists_mulVec_add_mulVec_of_orthogonal.md#frag-e525a019)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

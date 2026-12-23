@@ -37,9 +37,15 @@ content_hash: da23dc99f862
 
 **Depends on:**
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`finHeisenberg`](../FiniteMultiplier.lean/13-finHeisenberg.md#frag-16b28c25) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`isVacuum_finVac`](../FiniteMultiplier.lean/22-isVacuum_finVac.md#frag-8009b44b) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
+- [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`weilOp`](../WeilOperators.lean/02-weilOp.md#frag-fe7061a9) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`modelInner_weilOp`](../WeilOperators.lean/10-modelInner_weilOp.md#frag-8a410531) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`finProjAction_cocycle_eq_one_of_mem`](09-finProjAction_cocycle_eq_one_of_mem.md#frag-b5652be7)
+- [`weilOp_inv_mul_weilOp_mul_weilOp`](../WeilOperators.lean/06-weilOp_inv_mul_weilOp_mul_weilOp.md#frag-de41677d) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`modelInner_vacElem`](../WeilOperators.lean/04-map_integrated_moveBy-and-1-more.md#frag-8c6f3329) · `src/Lib/Weil/Construction/WeilOperators.lean`
 
 **Used by:**
 - [`mem_cocycleRadical`](14-mem_cocycleRadical.md#frag-7967f4d5)
@@ -94,7 +100,7 @@ TODO(agent): one line saying what this block is.
     simpa [h_unit, ← Complex.mul_conj', mul_comm] using h_inner
   exact (pow_eq_one_iff_of_nonneg (norm_nonneg _) two_ne_zero).1 (mod_cast h_sq)
 ```
-<sub>`frag:5f09872f` · L315–331 · uses [`finHeisenberg`](../FiniteMultiplier.lean/13-finHeisenberg.md#frag-16b28c25), [`isVacuum_finVac`](../FiniteMultiplier.lean/22-isVacuum_finVac.md#frag-8009b44b), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`finProjAction_cocycle_eq_one_of_mem`](09-finProjAction_cocycle_eq_one_of_mem.md#frag-b5652be7)</sub>
+<sub>`frag:5f09872f` · L315–331 · uses [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`finHeisenberg`](../FiniteMultiplier.lean/13-finHeisenberg.md#frag-16b28c25), [`isVacuum_finVac`](../FiniteMultiplier.lean/22-isVacuum_finVac.md#frag-8009b44b), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad), [`weilOp`](../WeilOperators.lean/02-weilOp.md#frag-fe7061a9), [`modelInner_weilOp`](../WeilOperators.lean/10-modelInner_weilOp.md#frag-8a410531), [`finProjAction_cocycle_eq_one_of_mem`](09-finProjAction_cocycle_eq_one_of_mem.md#frag-b5652be7) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

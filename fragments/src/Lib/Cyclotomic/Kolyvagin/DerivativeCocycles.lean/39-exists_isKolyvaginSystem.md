@@ -54,6 +54,7 @@ content_hash: 43b82a082f64
 - [`derivativeSum_commutatorLog_self_eq_zero_of_isJacobiFamily`](35-derivativeSum_commutatorLog_self_eq_zero_of_isJacobiFamily.md#frag-7811ed7a)
 - [`exists_mem_inertiaGroup_derivativeSum_insert_eq_of_isJacobiFamily`](38-exists_mem_inertiaGroup_derivativeSum_insert_eq_of_isJacobiF.md#frag-c8a704f4)
 - [`cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiFamily`](33-cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiF.md#frag-6fb65caf)
+- [`exists_nsmul`](../../../ClassField/GaloisCohomology/KummerCyclicClasses.lean/05-exists_nsmul.md#frag-76664a9e) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 
 **Used by:**
 - [`exists_detecting_points_component`](../ReciprocityComponentBounds.lean/44-exists_detecting_points_component.md#frag-c58e93ac) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
@@ -164,7 +165,7 @@ TODO(agent): one line saying what this block is.
 
 end New.OddPart
 ```
-<sub>`frag:cd350c0c` · L1053–1100 · uses [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`Selmer.nsmul_quot_eq_zero`](../../../General/Algebra/FittingIdealsAndLengths.lean/06-relLength_bot-and-6-more.md#frag-1ccba349), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2), [`exists_isJacobiFamily`](../../Stickelberger.lean/15-exists_isJacobiFamily.md#frag-9b8b7e78), [`exists_monoidHom_units_zmod_eq_ofAdd_one`](08-exists_monoidHom_units_zmod_eq_ofAdd_one.md#frag-f948c597) +8 more</sub>
+<sub>`frag:cd350c0c` · L1053–1100 · uses [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`Selmer.nsmul_quot_eq_zero`](../../../General/Algebra/FittingIdealsAndLengths.lean/06-relLength_bot-and-6-more.md#frag-1ccba349), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2), [`exists_isJacobiFamily`](../../Stickelberger.lean/15-exists_isJacobiFamily.md#frag-9b8b7e78), [`exists_monoidHom_units_zmod_eq_ofAdd_one`](08-exists_monoidHom_units_zmod_eq_ofAdd_one.md#frag-f948c597) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

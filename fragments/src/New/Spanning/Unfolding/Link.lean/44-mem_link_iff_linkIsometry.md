@@ -37,6 +37,8 @@ content_hash: bf6776de5b70
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) · `src/New/Spanning/Bessel/Basic.lean`
 - [`linkIsometry`](37-linkIsometry.md#frag-b2e98c85)
@@ -69,7 +71,7 @@ lemma mem_link_iff_linkIsometry {γ : S.G E} {p : 𝔰.MiddleIndex ⊕ 𝔰.Midd
     rw [← linkIsometry_linkSource hq, h_source, h]
   rwa [← eq_of_linkSource_eq_of_linkTarget_eq h_source h_target]
 ```
-<sub>`frag:3a144ae2` · L812–820 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`linkIsometry`](37-linkIsometry.md#frag-b2e98c85), [`linkSource`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`linkTarget`](19-isotropicSpan-and-5-more.md#frag-ea99d361), [`linkIsometry_linkSource`](38-linkIsometry_linkSource-and-1-more.md#frag-0c266c8a), [`exists_mem_link_linkSource_eq`](38-linkIsometry_linkSource-and-1-more.md#frag-b9f9e254) +1 more</sub>
+<sub>`frag:3a144ae2` · L812–820 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`linkIsometry`](37-linkIsometry.md#frag-b2e98c85), [`linkSource`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`linkTarget`](19-isotropicSpan-and-5-more.md#frag-ea99d361) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

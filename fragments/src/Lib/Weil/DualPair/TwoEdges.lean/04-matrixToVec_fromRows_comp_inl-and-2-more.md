@@ -41,7 +41,9 @@ content_hash: fa6f575bc876
 **Depends on:**
 - [`matrixToVec`](../Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Seesaw.flipSpace`](../Flip.lean/06-Seesaw.flipSpace.md#frag-332ade32) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/27-G.neg.md#frag-fe0269a3) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.ratCoordMatrix`](../../Periods/Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6) · `src/Lib/Weil/Periods/Grading.lean`
 - [`ratCoordMatrix_eq`](../../Periods/Grading.lean/41-ratCoordMatrix_eq-and-1-more.md#frag-04a12f21) · `src/Lib/Weil/Periods/Grading.lean`
 
@@ -113,7 +115,7 @@ lemma ratCoordMatrix_flipSpace : (flipSpace V).ratCoordMatrix g.neg = V.ratCoord
   simp [ratCoordMatrix_eq, ← star_mul, flipSpace_x, ← smul_eq_diagonal_mul, ← map_inv,
     ← smul_eq_mul_diagonal, Matrix.mul_assoc, ← mul_smul]
 ```
-<sub>`frag:72abbbe4` · L129–132 · uses [`Seesaw.flipSpace`](../Flip.lean/06-Seesaw.flipSpace.md#frag-332ade32), [`G.neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/27-G.neg.md#frag-fe0269a3), [`Space.ratCoordMatrix`](../../Periods/Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`ratCoordMatrix_eq`](../../Periods/Grading.lean/41-ratCoordMatrix_eq-and-1-more.md#frag-04a12f21)</sub>
+<sub>`frag:72abbbe4` · L129–132 · uses [`Seesaw.flipSpace`](../Flip.lean/06-Seesaw.flipSpace.md#frag-332ade32), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G.neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/27-G.neg.md#frag-fe0269a3), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.ratCoordMatrix`](../../Periods/Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`ratCoordMatrix_eq`](../../Periods/Grading.lean/41-ratCoordMatrix_eq-and-1-more.md#frag-04a12f21)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

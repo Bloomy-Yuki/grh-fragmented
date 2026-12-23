@@ -37,7 +37,9 @@ content_hash: aeb06a9ff4aa
 **Source:** [`src/New/Spanning/Frames/QuadricVolumes.lean` L392–411](../../../../../../src/New/Spanning/Frames/QuadricVolumes.lean#L392-L411) · **File overview:** [QuadricVolumes.lean](README.md)
 
 **Depends on:**
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.BesselIndex`, `Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`sectionMeasure`](11-sectionPoint-and-1-more.md#frag-b04f94e6)
 - [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357) · `src/New/Spanning/Frames/Levels.lean`
 - [`Place.weylLaw`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/26-Place.weylLaw.md#frag-d806b5d4) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
@@ -66,7 +68,7 @@ lemma PlaceData.lintegral_floorQuadricMeasure_eq {f : (𝔰.BesselIndex → A) �
     ∫⁻ y : 𝔰.BesselIndex → A, f y ∂F.floorQuadricMeasure a.castSucc =
       ∫⁻ c : A, ∫⁻ y : 𝔰.BesselIndex → A, f y ∂sectionMeasure T a c := by
 ```
-<sub>`frag:b9037b19` · L392–398 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`sectionMeasure`](11-sectionPoint-and-1-more.md#frag-b04f94e6)</sub>
+<sub>`frag:b9037b19` · L392–398 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`sectionMeasure`](11-sectionPoint-and-1-more.md#frag-b04f94e6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +100,7 @@ TODO(agent): one line saying what this block is.
   simp only [sectionMeasure, lintegral_smul_measure, lintegral_map hf (measurable_sectionPoint _),
     ← orbitPoint_floorWeyl_inv_mul, Pi.mul_apply, smul_eq_mul]
 ```
-<sub>`frag:56aaa419` · L400–411 · uses [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357), [`Place.weylLaw`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/26-Place.weylLaw.md#frag-d806b5d4), [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0), [`measurePreserving_orbitPoint`](../Levels.lean/13-measurePreserving_orbitPoint.md#frag-b6efc1a3), [`sectionMeasure`](11-sectionPoint-and-1-more.md#frag-b04f94e6), [`measurable_sectionPoint`](12-measurable_sectionPoint.md#frag-3bb611c0), [`orbitPoint_floorWeyl_inv_mul`](13-orbitPoint_floorWeyl_inv_mul.md#frag-c6bb391c)</sub>
+<sub>`frag:56aaa419` · L400–411 · uses [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Place.weylLaw`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/26-Place.weylLaw.md#frag-d806b5d4), [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0), [`measurePreserving_orbitPoint`](../Levels.lean/13-measurePreserving_orbitPoint.md#frag-b6efc1a3), [`sectionMeasure`](11-sectionPoint-and-1-more.md#frag-b04f94e6) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

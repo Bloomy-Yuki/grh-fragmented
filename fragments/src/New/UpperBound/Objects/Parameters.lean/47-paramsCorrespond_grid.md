@@ -36,6 +36,8 @@ content_hash: a856f08c2336
 **Source:** [`src/New/UpperBound/Objects/Parameters.lean` L999–1018](../../../../../../src/New/UpperBound/Objects/Parameters.lean#L999-L1018) · **File overview:** [Parameters.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ParamsCorrespond`](../../../../Lib/Weil/Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-28f6232c) · `src/Lib/Weil/Lift.lean`
 - [`gridWeight`](10-signsY-and-3-more.md#frag-c1d07811)
 - [`GridIndex`](02-GridIndex.md#frag-8e6efd31)
@@ -77,7 +79,7 @@ lemma paramsCorrespond_grid (isLeft z : Bool) (o i j : ℕ) {weightGrid : Bool} 
 
 end Steps
 ```
-<sub>`frag:abeedbb2` · L999–1018 · uses [`ParamsCorrespond`](../../../../Lib/Weil/Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-28f6232c), [`gridWeight`](10-signsY-and-3-more.md#frag-c1d07811), [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`negIf`](../../../../Lib/Weil/Lift.lean/08-negIf.md#frag-01f81255), [`gridParam`](06-gridSigns-and-1-more.md#frag-bf5af8b1), [`gridSigns`](06-gridSigns-and-1-more.md#frag-761e250e), [`paramsCorrespond_grid_succ_right`](46-paramsCorrespond_grid_succ_right.md#frag-d11420fa), [`paramsCorrespond_grid_succ_left`](44-paramsCorrespond_grid_succ_left.md#frag-e646c08b)</sub>
+<sub>`frag:abeedbb2` · L999–1018 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ParamsCorrespond`](../../../../Lib/Weil/Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-28f6232c), [`gridWeight`](10-signsY-and-3-more.md#frag-c1d07811), [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`negIf`](../../../../Lib/Weil/Lift.lean/08-negIf.md#frag-01f81255), [`gridParam`](06-gridSigns-and-1-more.md#frag-bf5af8b1), [`gridSigns`](06-gridSigns-and-1-more.md#frag-761e250e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

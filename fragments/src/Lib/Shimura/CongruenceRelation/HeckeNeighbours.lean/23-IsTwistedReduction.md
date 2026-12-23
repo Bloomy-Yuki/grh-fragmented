@@ -38,6 +38,8 @@ content_hash: a6c58c7e7a14
 **Depends on:**
 - [`ThetaObject`, `groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`isGroupBaseChange`](../../ThetaModuli/ThetaFamilyRigidity.lean/14-isGroupBaseChange.md#frag-8fc2550a) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`frobeniusTwist`](22-frobeniusTwist.md#frag-d0cca927)
@@ -84,7 +86,7 @@ structure IsTwistedReduction (hx₀ : x₀.IsPullbackAlong (specMap π) y)
   pullSection_comp (a : 𝟙_ (Over (Spec (CommRingCat.of V))) ⟶ y.groupScheme) :
     hx₀.isGroupBaseChange.pullSection a ≫ g = hx.isGroupBaseChange.pullSection (a ≫ ψ)
 ```
-<sub>`frag:c06fcb71` · L578–596 · uses [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`isGroupBaseChange`](../../ThetaModuli/ThetaFamilyRigidity.lean/14-isGroupBaseChange.md#frag-8fc2550a), [`frobeniusTwist`](22-frobeniusTwist.md#frag-d0cca927), [`IsLinear`](../../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-2ba19d7d), [`pullSection_comp`](../../AbelianScheme/Basic.lean/16-pullSection_comp-and-3-more.md#frag-40a25cb5)</sub>
+<sub>`frag:c06fcb71` · L578–596 · uses [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`isGroupBaseChange`](../../ThetaModuli/ThetaFamilyRigidity.lean/14-isGroupBaseChange.md#frag-8fc2550a), [`frobeniusTwist`](22-frobeniusTwist.md#frag-d0cca927) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

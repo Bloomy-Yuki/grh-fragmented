@@ -38,7 +38,7 @@ content_hash: 69ab418e3a6d
 
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
-- [`𝔸`, `toAdele`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸`, `toAdele`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`adeleOfLocal`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/04-adeleOfLocal.md#frag-d5624d68) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 - [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
@@ -72,7 +72,7 @@ lemma mem_ratIntegralOff_of_transform_ne_zero {G : 𝔸 E → ℂ}
     (hy : ∫ z : 𝔸 E, New.stdAddChar E (toAdele (y / S.deltaE) * -z) * G z ≠ 0) :
     y ∈ ratIntegralOff T := by
 ```
-<sub>`frag:02a30dd0` · L288–296 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`adeleOfLocal`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/04-adeleOfLocal.md#frag-d5624d68), [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50), [`stdAddChar`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801), [`toAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b)</sub>
+<sub>`frag:02a30dd0` · L288–296 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`adeleOfLocal`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/04-adeleOfLocal.md#frag-d5624d68), [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50), [`stdAddChar`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801), [`toAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +114,7 @@ TODO(agent): one line saying what this block is.
   rw [selfDualChar_apply, h_arg, ← (mul_eq_right₀ hy).1 h_shift.symm]
   simp [New.stdAddChar, a']
 ```
-<sub>`frag:3755e9e1` · L298–319 · uses [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b), [`sub_adeleOfLocal_mem_iff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/09-mem_integralOff-and-7-more.md#frag-14043688), [`forall_selfDualChar_mul_eq_one_iff`](../../Unfolding/BesselLevelStructure.lean/32-forall_selfDualChar_mul_eq_one_iff.md#frag-2bdcdac0), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`adeleOfLocal`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/04-adeleOfLocal.md#frag-d5624d68), [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50), [`stdAddChar`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801), [`toAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) +3 more</sub>
+<sub>`frag:3755e9e1` · L298–319 · uses [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b), [`sub_adeleOfLocal_mem_iff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/09-mem_integralOff-and-7-more.md#frag-14043688), [`forall_selfDualChar_mul_eq_one_iff`](../../Unfolding/BesselLevelStructure.lean/32-forall_selfDualChar_mul_eq_one_iff.md#frag-2bdcdac0), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`adeleOfLocal`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/04-adeleOfLocal.md#frag-d5624d68), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50), [`stdAddChar`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

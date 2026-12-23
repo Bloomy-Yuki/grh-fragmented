@@ -36,7 +36,9 @@ content_hash: 1730d2288363
 **Source:** [`src/Lib/ClassField/GreenbergWiles/Relations.lean` L431–489](../../../../../../src/Lib/ClassField/GreenbergWiles/Relations.lean#L431-L489) · **File overview:** [Relations.lean](README.md)
 
 **Depends on:**
-- [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`RelationSetting`](03-RelationSetting.md#frag-4b97ca99)
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`Ω`, `DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
@@ -87,7 +89,7 @@ lemma isRelation_ite_form (hS : ∀ v ∈ D.localPrimes, ↑q ∈ v.asIdeal)
     (hsT : ∀ i : Gal(Ω/K) ⧸ O.toSubgroup, s.v i ∈ T) :
     D.IsRelation T fun g : Gal(Ω/K) ↦ if g ∈ D.subgroup then ν g else 0 := by
 ```
-<sub>`frag:eee83392` · L431–453 · uses [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e), [`cocycles`](04-cocycles-and-1-more.md#frag-823ec41b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsRelation`](05-IsRelation.md#frag-56dd6625)</sub>
+<sub>`frag:eee83392` · L431–453 · uses [`RelationSetting`](03-RelationSetting.md#frag-4b97ca99), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -142,7 +144,7 @@ TODO(agent): one line saying what this block is.
     exact D.form_sum_eq_zero hS hO φ_coset hγ hν p p_inj (fun j h ↦ hp j (hqT _ h))
       (fun i j h ↦ hp j (by simpa [← h] using hsT i)) hx
 ```
-<sub>`frag:8570b533` · L455–489 · uses [`form_eq_add`](12-form_eq_add.md#frag-34cf9cda), [`val_one_nsmul`](09-cocycles_mono-and-1-more.md#frag-d8aa7012), [`form_one_eq_zero`](13-form_one_eq_zero.md#frag-ac4b5eb1), [`form_eq_zero_of_mem_inertiaGroup`](14-form_eq_zero_of_mem_inertiaGroup.md#frag-4f58e79c), [`form_sum_eq_zero`](15-form_sum_eq_zero.md#frag-52a1102a)</sub>
+<sub>`frag:8570b533` · L455–489 · uses [`RelationSetting`](03-RelationSetting.md#frag-4b97ca99), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`form_eq_add`](12-form_eq_add.md#frag-34cf9cda), [`val_one_nsmul`](09-cocycles_mono-and-1-more.md#frag-d8aa7012), [`form_one_eq_zero`](13-form_one_eq_zero.md#frag-ac4b5eb1), [`form_eq_zero_of_mem_inertiaGroup`](14-form_eq_zero_of_mem_inertiaGroup.md#frag-4f58e79c), [`form_sum_eq_zero`](15-form_sum_eq_zero.md#frag-52a1102a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,17 +36,20 @@ content_hash: 28c88e9544fa
 **Source:** [`src/Lib/Weil/DualPair/FiniteAction.lean` L270–286](../../../../../../src/Lib/Weil/DualPair/FiniteAction.lean#L270-L286) · **File overview:** [FiniteAction.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsSchwartzBruhat`](../../MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`G`, `stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`matrixToVec`, `vecToMatrix`](../Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`pairWeil_apply`](../WeilAction.lean/11-pairChar_apply-and-2-more.md#frag-fe02d217) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`Space.omega_schrodingerOp_of_mem`](12-Space.omega_schrodingerOp_of_mem.md#frag-f13f744f)
 - [`G.onHom_atPlace_mem`, `onHom_snd_inv_mulVec`](02-Exchange.detOn_preimage_star-and-4-more.md#frag-032f9c8e)
 - [`mem_stdLevel_iff`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-51a51d57) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`schrodingerOp`](../../MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340) · `src/Lib/Weil/MixedModel/NamedData.lean`
 
 **Used by:**
 - [`pairWeil_modDatum_stdLevel`](../KernelLaws.lean/09-pairWeil_modDatum_stdLevel.md#frag-860d28c1) · `src/Lib/Weil/DualPair/KernelLaws.lean`
@@ -82,7 +85,7 @@ lemma pairWeil_schrodingerOp_of_mem (hA : A.IsConjDisjoint) {Ψ : (n' × n → �
 
 end PairFinite
 ```
-<sub>`frag:eb8a9c22` · L270–286 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsSchwartzBruhat`](../../MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`matrixToVec`](../Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9) +6 more</sub>
+<sub>`frag:eb8a9c22` · L270–286 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsSchwartzBruhat`](../../MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

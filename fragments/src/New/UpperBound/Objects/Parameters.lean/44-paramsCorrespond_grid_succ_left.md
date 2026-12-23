@@ -36,6 +36,8 @@ content_hash: 40d3e898c618
 **Source:** [`src/New/UpperBound/Objects/Parameters.lean` L940–962](../../../../../../src/New/UpperBound/Objects/Parameters.lean#L940-L962) · **File overview:** [Parameters.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ParamsCorrespond`](../../../../Lib/Weil/Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-28f6232c) · `src/Lib/Weil/Lift.lean`
 - [`gridWeight`](10-signsY-and-3-more.md#frag-c1d07811)
 - [`GridIndex`](02-GridIndex.md#frag-8e6efd31)
@@ -47,6 +49,8 @@ content_hash: 40d3e898c618
 - [`gridBlocks_succ_left`, `gridBlocks_subset`](31-gridBlocks_succ_left-and-4-more.md#frag-558bacf2)
 - [`isSeparated_gridCentres`](32-isSeparated_gridCentres.md#frag-b1a9d040)
 - [`mul_card_gridIndex_add_pow_three_le`](43-mul_card_gridIndex_add_pow_three_le.md#frag-0ae2c9fd)
+- [`IsParam`](../InsertBlock.lean/05-IsParam.md#frag-cf21d840) · `src/New/UpperBound/Objects/InsertBlock.lean`
+- [`IsParam.isBlockRule_neg_insert_of_up`](../InsertBlock.lean/20-IsParam.isBlockRule_neg_insert_of_up.md#frag-9dad74c3) · `src/New/UpperBound/Objects/InsertBlock.lean`
 
 **Used by:**
 - [`exists_isLiftWeight_isHCParam`](../../../Determinant/AuxiliaryForms/LastPath.lean/11-exists_isLiftWeight_isHCParam.md#frag-a8a707cf) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
@@ -72,7 +76,7 @@ lemma paramsCorrespond_grid_succ_left (z : Bool) (i j : ℕ) (hi : i + 1 ≤ D.m
       (-D.gridParam z 0 i j) (-D.gridParam z 0 (i + 1) j)
       (D.gridSigns z 0 i j) (D.gridSigns z 0 (i + 1) j) := by
 ```
-<sub>`frag:e646c08b` · L940–947 · uses [`ParamsCorrespond`](../../../../Lib/Weil/Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-28f6232c), [`gridWeight`](10-signsY-and-3-more.md#frag-c1d07811), [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`gridParam`](06-gridSigns-and-1-more.md#frag-bf5af8b1), [`gridSigns`](06-gridSigns-and-1-more.md#frag-761e250e)</sub>
+<sub>`frag:e646c08b` · L940–947 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ParamsCorrespond`](../../../../Lib/Weil/Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-28f6232c), [`gridWeight`](10-signsY-and-3-more.md#frag-c1d07811), [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`gridParam`](06-gridSigns-and-1-more.md#frag-bf5af8b1), [`gridSigns`](06-gridSigns-and-1-more.md#frag-761e250e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +110,7 @@ TODO(agent): one line saying what this block is.
     (inl_mem_disjSum.2 (mem_range.2 hi)) (by simp [gridBlocks])
     (D.mul_card_gridIndex_add_pow_three_le (by omega) hj hi hj) rfl
 ```
-<sub>`frag:53f8d096` · L949–962 · uses [`gridWeight`](10-signsY-and-3-more.md#frag-c1d07811), [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`gridCentres`](30-gridCentres-and-1-more.md#frag-e15cb84e), [`BlockIndex.card`](../LabelsAndIndexTypes.lean/17-BlockIndex.card.md#frag-4869377e), [`card_gridIndex_mod_two`](17-card_gridIndex_mod_two.md#frag-5250598c), [`gridBlocks`](30-gridCentres-and-1-more.md#frag-db103718), [`gridParam`](06-gridSigns-and-1-more.md#frag-bf5af8b1), [`isParam_gridParam`](42-isParam_gridParam.md#frag-5cd10dcc) +4 more</sub>
+<sub>`frag:53f8d096` · L949–962 · uses [`gridWeight`](10-signsY-and-3-more.md#frag-c1d07811), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`gridCentres`](30-gridCentres-and-1-more.md#frag-e15cb84e), [`BlockIndex.card`](../LabelsAndIndexTypes.lean/17-BlockIndex.card.md#frag-4869377e), [`card_gridIndex_mod_two`](17-card_gridIndex_mod_two.md#frag-5250598c), [`gridBlocks`](30-gridCentres-and-1-more.md#frag-db103718) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

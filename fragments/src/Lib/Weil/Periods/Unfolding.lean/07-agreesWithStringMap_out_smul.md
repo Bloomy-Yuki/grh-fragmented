@@ -37,6 +37,8 @@ content_hash: 0df306c62ef1
 
 **Depends on:**
 - [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114) · `src/Lib/Weil/Periods/Grading.lean`
 - [`Space.ratParabolic`](../ConstantTerm.lean/11-Space.ratParabolic-and-4-more.md#frag-8fe972f7) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
@@ -70,7 +72,7 @@ lemma agreesWithStringMap_out_smul (hd_le : d ≤ Y'.gradeOf ⊔ 0)
 
 end
 ```
-<sub>`frag:5af6574a` · L130–139 · uses [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114), [`Space.ratParabolic`](../ConstantTerm.lean/11-Space.ratParabolic-and-4-more.md#frag-8fe972f7), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200), [`AgreesWithStringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-85bbd887), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`agreesWithStringMap_congr_rat`](../ConstantTerm.lean/20-agreesWithStringMap_congr_rat.md#frag-d4e5db69) +1 more</sub>
+<sub>`frag:5af6574a` · L130–139 · uses [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114), [`Space.ratParabolic`](../ConstantTerm.lean/11-Space.ratParabolic-and-4-more.md#frag-8fe972f7), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200), [`AgreesWithStringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-85bbd887) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

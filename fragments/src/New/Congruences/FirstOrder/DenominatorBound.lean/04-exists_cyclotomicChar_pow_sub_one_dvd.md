@@ -45,9 +45,11 @@ content_hash: c0ca47f07ef9
 - [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`cyclotomicChar`](../../../../Lib/ClassField/Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-87dbbeb3) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`MonoidHom.IsGeneratorModKer`](../../../../Lib/General/Topology.lean/07-MonoidHom.IsGeneratorModKer.md#frag-3ee23227) · `src/Lib/General/Topology.lean`
 - [`New.Selmer.exists_isGeneratorModKer`](../../../../Lib/General/Topology.lean/11-New.Selmer.exists_isGeneratorModKer.md#frag-59d4c2e7) · `src/Lib/General/Topology.lean`
 - [`continuous_cyclotomicChar`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/19-continuous_cyclotomicChar.md#frag-c6542e4d) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`four_dvd_cyclotomicChar_sub_one`](../EvenClasses.lean/06-four_dvd_cyclotomicChar_sub_one.md#frag-7ed51cec) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
+- [`MonoidHom.IsGeneratorModKer.pow_sub_one_dvd`](../../../../Lib/General/Topology.lean/10-MonoidHom.IsGeneratorModKer.pow_sub_one_dvd.md#frag-475cd106) · `src/Lib/General/Topology.lean`
 - [`exists_isUnit_cyclotomicChar_pow_sub_one`](02-exists_isUnit_cyclotomicChar_pow_sub_one.md#frag-e68637dd)
 - [`exists_cyclotomicChar_pow_sub_one_dvd_pow_padicValNat`](03-exists_cyclotomicChar_pow_sub_one_dvd_pow_padicValNat.md#frag-07b7241f)
 
@@ -73,7 +75,7 @@ lemma exists_cyclotomicChar_pow_sub_one_dvd {P : Parameters} (D : Data P) (ℓ :
       ∃ γ : AbsGal D, (cyclotomicChar Ω ℓ).IsGeneratorModKer γ ∧
         ∀ a ∈ Set.Ioo 0 D.t, (cyclotomicChar Ω ℓ γ ^ a).val - 1 ∣ ℓ ^ h := by
 ```
-<sub>`frag:aca16852` · L127–135 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`cyclotomicChar`](../../../../Lib/ClassField/Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-87dbbeb3), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) +1 more</sub>
+<sub>`frag:aca16852` · L127–135 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`cyclotomicChar`](../../../../Lib/ClassField/Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-87dbbeb3), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +109,7 @@ TODO(agent): one line saying what this block is.
     exact ⟨padicValNat ℓ D.chosenGroupOrder, le_rfl, .inl hℓ, g₀, hg₀,
       fun a ha ↦ (h_gen a φ).trans (hφ a ha)⟩
 ```
-<sub>`frag:fd6182fc` · L137–150 · uses [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`cyclotomicChar`](../../../../Lib/ClassField/Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-87dbbeb3), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`New.Selmer.exists_isGeneratorModKer`](../../../../Lib/General/Topology.lean/11-New.Selmer.exists_isGeneratorModKer.md#frag-59d4c2e7), [`continuous_cyclotomicChar`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/19-continuous_cyclotomicChar.md#frag-c6542e4d), [`four_dvd_cyclotomicChar_sub_one`](../EvenClasses.lean/06-four_dvd_cyclotomicChar_sub_one.md#frag-7ed51cec), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25), [`exists_isUnit_cyclotomicChar_pow_sub_one`](02-exists_isUnit_cyclotomicChar_pow_sub_one.md#frag-e68637dd) +2 more</sub>
+<sub>`frag:fd6182fc` · L137–150 · uses [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`cyclotomicChar`](../../../../Lib/ClassField/Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-87dbbeb3), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`New.Selmer.exists_isGeneratorModKer`](../../../../Lib/General/Topology.lean/11-New.Selmer.exists_isGeneratorModKer.md#frag-59d4c2e7), [`continuous_cyclotomicChar`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/19-continuous_cyclotomicChar.md#frag-c6542e4d), [`four_dvd_cyclotomicChar_sub_one`](../EvenClasses.lean/06-four_dvd_cyclotomicChar_sub_one.md#frag-7ed51cec), [`MonoidHom.IsGeneratorModKer.pow_sub_one_dvd`](../../../../Lib/General/Topology.lean/10-MonoidHom.IsGeneratorModKer.pow_sub_one_dvd.md#frag-475cd106), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -49,7 +49,9 @@ content_hash: 8c595cb03806
 - [`HCParam.IsKHighest.norm_apply_le_mul_norm`](14-HCParam.IsKHighest.norm_apply_le_mul_norm.md#frag-0dd2cf8e)
 - [`GlModule.apply_mem_filtration_succ`](13-GlModule.apply_mem_filtration_succ.md#frag-0dceae58)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`mean_coefficient_eq_sum_norm_sq`](../../Character/MultiplicityOrbitalIntegral.lean/06-mean_coefficient_eq_sum_norm_sq.md#frag-d29e1e73) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`coeff_eq_dsCoeff_of_isKHighest`](../KernelFixes.lean/17-coeff_eq_dsCoeff_of_isKHighest.md#frag-4c2202a6) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 <!-- /frag:links -->
 
 <a id="frag-41f386d2"></a>

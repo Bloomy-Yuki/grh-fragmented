@@ -36,7 +36,7 @@ content_hash: 4c23d1c64efb
 **Source:** [`src/Lib/PadicHodge/Characters.lean` L374–412](../../../../../src/Lib/PadicHodge/Characters.lean#L374-L412) · **File overview:** [Characters.lean](README.md)
 
 **Depends on:**
-- [`Ω`, `decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`Ω`, `ClosurePlace`, `decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`PolyKillsAt`, `_root_.New.GalRep`, `decompRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`IsPotentiallyCrystalline`](../Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`isAdmissible_twist`](12-isAdmissible_twist.md#frag-0e14cb4e)
@@ -71,7 +71,7 @@ lemma PolyKillsAt.twist {s : Gal(Ω/E)} {Q : (PadicAlgCl ℓ)[X]} {c : PadicAlgC
     (hμ : PolyKillsAt ((GeneralLinearGroup.scalar (Fin 1)).comp μ) A s (X - C c)) :
     PolyKillsAt r' A s Q := by
 ```
-<sub>`frag:c03cf50c` · L374–381 · uses [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`PolyKillsAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4)</sub>
+<sub>`frag:c03cf50c` · L374–381 · uses [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`PolyKillsAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4), [`_root_.New.GalRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +121,7 @@ TODO(agent): one line saying what this block is.
     -- `linearFrob` commutes with the coefficients, so the factor `c` moves into the polynomial.
     exact ⟨pcr, by rwa [frob_twist, ← eval₂_comp_C_mul_X (commute_coeffEnd_linearFrob pcr_r hk)]⟩
 ```
-<sub>`frag:1b12076e` · L383–412 · uses [`_root_.New.GalRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`IsPotentiallyCrystalline`](../Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`decompRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`isAdmissible_twist`](12-isAdmissible_twist.md#frag-0e14cb4e), [`decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`linearFrob`](../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-070596fe), [`coeffEnd`](../Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-118977e3) +7 more</sub>
+<sub>`frag:1b12076e` · L383–412 · uses [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`_root_.New.GalRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`IsPotentiallyCrystalline`](../Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`decompRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`isAdmissible_twist`](12-isAdmissible_twist.md#frag-0e14cb4e), [`decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`linearFrob`](../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-070596fe) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

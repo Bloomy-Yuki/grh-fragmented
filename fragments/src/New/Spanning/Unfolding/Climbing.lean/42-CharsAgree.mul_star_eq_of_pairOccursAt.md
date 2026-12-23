@@ -38,6 +38,9 @@ content_hash: 400b1bc6de00
 
 **Depends on:**
 - [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`PairOccursAt`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ab954c27) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`CharsAgree.pairOccursAt_mono`](41-CharsAgree.pairOccursAt_mono.md#frag-94a037a3)
@@ -67,7 +70,7 @@ lemma CharsAgree.mul_star_eq_of_pairOccursAt (h_agree : S.CharsAgree γ) {μ μ'
     h_agree.pairOccursAt_mono h_occurs j.le_last
   rw [mul_comm, star_mul_last_eq_of_frameImage_eq hxy, mul_comm]
 ```
-<sub>`frag:f5b805f3` · L845–853 · uses [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`PairOccursAt`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ab954c27), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`CharsAgree.pairOccursAt_mono`](41-CharsAgree.pairOccursAt_mono.md#frag-94a037a3), [`star_mul_last_eq_of_frameImage_eq`](../Terms.lean/09-star_mul_last_eq_of_frameImage_eq.md#frag-c21a6e8e)</sub>
+<sub>`frag:f5b805f3` · L845–853 · uses [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`PairOccursAt`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ab954c27), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`CharsAgree.pairOccursAt_mono`](41-CharsAgree.pairOccursAt_mono.md#frag-94a037a3), [`star_mul_last_eq_of_frameImage_eq`](../Terms.lean/09-star_mul_last_eq_of_frameImage_eq.md#frag-c21a6e8e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

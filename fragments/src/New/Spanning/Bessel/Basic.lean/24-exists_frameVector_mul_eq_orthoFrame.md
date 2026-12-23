@@ -37,6 +37,7 @@ content_hash: 7a70471508fd
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameMatrix`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`gramSchmidtMatrix`, `orthoFrame`](22-orthoFrame-and-1-more.md#frag-9745fe26)
 - [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -66,7 +67,7 @@ rows and columns of the frame is `gramSchmidtMatrix y`, and for which `frameVect
 lemma exists_frameVector_mul_eq_orthoFrame (y : 𝔰.G₁) :
     ∃ u ∈ besselU, frameMatrix u = gramSchmidtMatrix y ∧ frameVector (u * y) = orthoFrame y := by
 ```
-<sub>`frag:bef925f5` · L384–388 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`frameMatrix`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711), [`gramSchmidtMatrix`](22-orthoFrame-and-1-more.md#frag-9745fe26), [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d), [`orthoFrame`](22-orthoFrame-and-1-more.md#frag-ce55e98e)</sub>
+<sub>`frag:bef925f5` · L384–388 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameMatrix`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711), [`gramSchmidtMatrix`](22-orthoFrame-and-1-more.md#frag-9745fe26), [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d), [`orthoFrame`](22-orthoFrame-and-1-more.md#frag-ce55e98e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ TODO(agent): one line saying what this block is.
     rw [← frameVector_eq_sum_orthoFrame, frameVector_eq_sum b hu, h_matrix]
   simpa +contextual [ih, gramSchmidtMatrix, unitriangularMatrix, sum_ite] using h_expansions_eq
 ```
-<sub>`frag:ec8ab6fc` · L390–399 · uses [`frameMatrix`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711), [`gramSchmidtMatrix`](22-orthoFrame-and-1-more.md#frag-9745fe26), [`exists_mem_besselU_frameMatrix_eq`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/07-exists_mem_besselU_frameMatrix_eq.md#frag-12c1831c), [`unitriangularMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/12-actOnCols-and-2-more.md#frag-811bd6f8), [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d), [`orthoFrame`](22-orthoFrame-and-1-more.md#frag-ce55e98e), [`frameVector_eq_sum_orthoFrame`](23-inner_orthoFrame_eq_zero_of_ne-and-1-more.md#frag-5c18d6e0), [`frameVector_eq_sum`](07-frameVector_eq_sum.md#frag-a3c03269)</sub>
+<sub>`frag:ec8ab6fc` · L390–399 · uses [`frameMatrix`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711), [`gramSchmidtMatrix`](22-orthoFrame-and-1-more.md#frag-9745fe26), [`exists_mem_besselU_frameMatrix_eq`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/07-exists_mem_besselU_frameMatrix_eq.md#frag-12c1831c), [`unitriangularMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/12-actOnCols-and-2-more.md#frag-811bd6f8), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d), [`orthoFrame`](22-orthoFrame-and-1-more.md#frag-ce55e98e), [`frameVector_eq_sum_orthoFrame`](23-inner_orthoFrame_eq_zero_of_ne-and-1-more.md#frag-5c18d6e0) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

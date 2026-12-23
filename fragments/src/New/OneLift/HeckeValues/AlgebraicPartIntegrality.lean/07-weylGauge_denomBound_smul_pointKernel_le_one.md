@@ -50,19 +50,24 @@ content_hash: 74fdf6c251d8
 - [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`standardData`](../../../Derivatives/Vacuum/IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-94ce4047) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`smul_vacuumDatum_mem_standardData`](../../../UpperBound/Kernels/ThetaLiftGauge.lean/18-smul_vacuumDatum_mem_standardData.md#frag-46dfec71) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`normQ_mul_M_pow_mem_modulus`](../../ComparisonOperator/FirstFactors.lean/03-normQ_mul_M_pow_mem_modulus.md#frag-bcb682d8) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
 - [`DescentPair.identityBlockIndicator`](../../../UpperBound/Objects/AuxiliaryPair.lean/30-DescentPair.identityBlockIndicator.md#frag-3b43d5d9) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`boxes`](../../../../Lib/Weil/Construction/ThetaJets.lean/04-boxes.md#frag-10bbc520) · `src/Lib/Weil/Construction/ThetaJets.lean`
+- [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`mixedWeight`](../../../../Lib/GLn/Dual.lean/19-mixedWeight-and-1-more.md#frag-35dbd596) · `src/Lib/GLn/Dual.lean`
 - [`thetaKernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/19-thetaKernel.md#frag-7199e005) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
+- [`isLiftWeight`](../CharacterLift.lean/09-isLiftWeight.md#frag-322bd1e4) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`jetScale`](../../../Derivatives/Vacuum/TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`charW_hasWeight`, `charV_hasWeight`](../CharacterLift.lean/10-charW_hasWeight-and-2-more.md#frag-18887782) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`smul_mem_raises_of_dvd`](../../../UpperBound/Kernels/ThetaLiftGauge.lean/13-smul_mem_raises_of_dvd.md#frag-f4b81c76) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`norm_star_piMBar_le_one`](../../../UpperBound/Divisibility/ChainValuation.lean/10-norm_star_piMBar_le_one.md#frag-c18fdd53) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
 - [`New.weylRep`](../../../../Lib/GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 - [`Exchange.schur_eq_one`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/05-Exchange.schur_eq_one.md#frag-ee789bb8) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
+- [`New.Kernel.raises`](../../../UpperBound/Kernels/ThetaLiftGauge.lean/03-New.Kernel.raises.md#frag-c1093caf) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 
 **Used by:**
 - [`denomBound_smul_trivialLift_mem_integralForms`](08-denomBound_smul_trivialLift_mem_integralForms.md#frag-55f4e6e7)
@@ -130,7 +135,7 @@ TODO(agent): one line saying what this block is.
   -- trivial, so `1` has gauge one
   simpa +contextual [weylGauge, weylRep, schur_eq_one] using! h_raises g h 1
 ```
-<sub>`frag:4ef20dd9` · L198–216 · uses [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`pointDatum`](04-instance-l-R-D.HasLogUpper-D.t-l-D.HasLogUpper-p.z-and-2-more.md#frag-41f41511), [`standardData`](../../../Derivatives/Vacuum/IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-94ce4047) +14 more</sub>
+<sub>`frag:4ef20dd9` · L198–216 · uses [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`pointDatum`](04-instance-l-R-D.HasLogUpper-D.t-l-D.HasLogUpper-p.z-and-2-more.md#frag-41f41511) +20 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 067af4fbdc51
 
 **Depends on:**
 - [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`denomIndex`](../../../General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-96c85ece) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
@@ -58,7 +59,7 @@ index: its index `denomIndex O a` is nonzero (an infinite index is `0`). -/
 lemma denomIndex_ne_zero (a : LocProd S) : denomIndex (O : Subring (LocProd S)) a ≠ 0 :=
   isCompact_O.relIndex_ne_zero_add (isOpen_O.preimage (continuous_const_mul _))
 ```
-<sub>`frag:3d9b170f` · L305–308 · uses [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`denomIndex`](../../../General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-96c85ece)</sub>
+<sub>`frag:3d9b170f` · L305–308 · uses [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`denomIndex`](../../../General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-96c85ece)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

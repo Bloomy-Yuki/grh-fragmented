@@ -38,6 +38,7 @@ content_hash: c2322be8adf4
 
 **Depends on:**
 - [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 
 **Used by:**
 - [`exists_unit_formIntegrandL1Norm_sq_le`](13-exists_unit_formIntegrandL1Norm_sq_le.md#frag-0f3622f1)
@@ -61,7 +62,7 @@ theorem exists_unit_common_divisor (ξ β : Aˣ) :
       η⁻¹ * β.val ∈ P.integers ∧
       ∃ c ∈ P.integers, η = ξ + c * β := by
 ```
-<sub>`frag:1872768c` · L365–372 · uses [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c)</sub>
+<sub>`frag:1872768c` · L365–372 · uses [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
       linear_combination (ξ⁻¹.val * x) * hβ + y * hd_inv
     rwa [hη_inv, hy_eq]
 ```
-<sub>`frag:39bee70a` · L374–392 · uses [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c)</sub>
+<sub>`frag:39bee70a` · L374–392 · uses [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

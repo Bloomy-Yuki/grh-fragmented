@@ -38,6 +38,10 @@ content_hash: cb7ec35a375b
 
 **Depends on:**
 - [`IsMarked`](../MarkedPrimes.lean/03-IsMarked.md#frag-2ab13cba) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d) · `src/New/UpperBound/Objects/Columns.lean`
 - [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
@@ -47,7 +51,8 @@ content_hash: cb7ec35a375b
 - [`ofSplitPlaces`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/17-ofSplitPlaces.md#frag-786fa793) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`heckeSplit`](../../../../Lib/Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`liftTargetRep`](29-liftTargetRep.md#frag-7f23c1b6)
-- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`New.Kernel.raises`](../../Kernels/ThetaLiftGauge.lean/03-New.Kernel.raises.md#frag-c1093caf) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`heckeGL`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`heckeFun_eq_sum_toFinset`](../../../../Lib/Adelic/Hecke/Basic.lean/14-heckeFun_eq_sum_toFinset-and-2-more.md#frag-36c3258d) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`ofSplitPlace`](../../../../Lib/Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -83,7 +88,7 @@ lemma IsMarked.ω_heckeSplit_mem_raises (hΛ : D.IsMarked Λ) (ϑ : D.TameChar) 
         (heckeSplit (liftTargetRep ϑ j) hl_split i ψ) ∈
       (D.liftKernel ϑ j).raises 1 1 c := by
 ```
-<sub>`frag:cd97f9d4` · L889–904 · uses [`IsMarked`](../MarkedPrimes.lean/03-IsMarked.md#frag-2ab13cba), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`basicDoubleCoset`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f), [`ofSplitPlaces`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/17-ofSplitPlaces.md#frag-786fa793) +2 more</sub>
+<sub>`frag:cd97f9d4` · L889–904 · uses [`IsMarked`](../MarkedPrimes.lean/03-IsMarked.md#frag-2ab13cba), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +121,7 @@ TODO(agent): one line saying what this block is.
     simp [k, ρ, Kernel.omega_omega, h_single]
   simpa [hu_mem, h_join] using h_raises u.out hu_mem
 ```
-<sub>`frag:6610af91` · L906–918 · uses [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`liftTargetRep`](29-liftTargetRep.md#frag-7f23c1b6), [`ofSplitPlaces`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/17-ofSplitPlaces.md#frag-786fa793), [`heckeSplit`](../../../../Lib/Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008) +5 more</sub>
+<sub>`frag:6610af91` · L906–918 · uses [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`liftTargetRep`](29-liftTargetRep.md#frag-7f23c1b6) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

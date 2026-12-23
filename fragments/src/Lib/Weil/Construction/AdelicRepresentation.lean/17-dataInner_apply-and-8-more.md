@@ -60,12 +60,14 @@ content_hash: de335bd06cfe
 - [`modelInner_heisenbergOp`](../HeisenbergModel.lean/25-modelInner_heisenbergOp.md#frag-7c5541f8) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`modelInner_weilRep`](../WeilOperators.lean/13-modelInner_weilRep.md#frag-c1a32771) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`eq_zero_of_modelInner_self`](../HeisenbergModel.lean/28-eq_zero_of_modelInner_self.md#frag-d78efad7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`modelInner_vacElem`](../WeilOperators.lean/04-map_integrated_moveBy-and-1-more.md#frag-8c6f3329) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`vacuumFn`](../WeilData.lean/06-vacuumFn.md#frag-8520e30c) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`conj_modelInner`](../HeisenbergModel.lean/24-modelInner_apply-and-1-more.md#frag-8dc8d1ef) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`adelicSum`](04-adelicSum.md#frag-6dd420eb)
+- [`OrthogonalSum.isVacuum`](../WeilOperators.lean/23-OrthogonalSum.isVacuum.md#frag-54d30e44) · `src/Lib/Weil/Construction/WeilOperators.lean`
 
 **Used by:**
 - [`ext_of_vacElem`](20-ext_of_vacElem.md#frag-3a2f35c5)
@@ -104,6 +106,7 @@ content_hash: de335bd06cfe
 - [`eq_zero_of_integrated_eq_zero`](../../MixedModel/RealTheta.lean/04-eq_zero_of_integrated_eq_zero-and-2-more.md#frag-1130de61) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`Space.entireTheta_vacElem_ne_zero`](../ThetaDictionary.lean/33-Space.entireThetaHom_apply-and-3-more.md#frag-00f5f33b) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
 - [`dataInner_finHeisenbergOp_rep_vacElem`](../VacuumProjections.lean/32-dataInner_finHeisenbergOp_rep_vacElem.md#frag-fd0ef4b9) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`exists_theta_boxProd_ne_zero`](../../MixedModel/ThetaInvariance.lean/21-exists_theta_boxProd_ne_zero.md#frag-85ebbbd9) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`zeroTerm_ne_zero`](../../MixedModel/ZeroTerm.lean/26-zeroTerm_ne_zero.md#frag-9ccc43f1) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`exists_intVacuum_ne_zero`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/23-exists_intVacuum_ne_zero.md#frag-0ffbb4c4) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`exists_map_schrodingerOp`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/08-exists_map_schrodingerOp.md#frag-b4e04a4b) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
@@ -162,7 +165,7 @@ lemma map_eq_integral_dataInner {Y : Type*} [NormedAddCommGroup Y] [NormedSpace 
   congr with y : 1
   exact congrArg (· • T (V.ϱ y V.vacElem)) (modelInner_heisenbergOp_vacElem y f).symm
 ```
-<sub>`frag:d58ca480` · L374–384 · uses [`𝒮`](12-S-and-9-more.md#frag-e09bc767), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`dataInner`](12-S-and-9-more.md#frag-9e32be34), [`ϱ`](12-S-and-9-more.md#frag-7b9909aa), [`vacElem`](12-S-and-9-more.md#frag-d77d55bf), [`vacuumMeasure`](06-weilMultiplier-and-3-more.md#frag-cabd9388), [`map_eq_integral`](../HeisenbergModel.lean/33-Rep.map_integrated-and-4-more.md#frag-aedcd91c), [`modelInner_heisenbergOp_vacElem`](../HeisenbergModel.lean/26-modelInner_heisenbergOp_vacElem.md#frag-6814432f)</sub>
+<sub>`frag:d58ca480` · L374–384 · uses [`𝒮`](12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`dataInner`](12-S-and-9-more.md#frag-9e32be34), [`ϱ`](12-S-and-9-more.md#frag-7b9909aa), [`vacElem`](12-S-and-9-more.md#frag-d77d55bf), [`vacuumMeasure`](06-weilMultiplier-and-3-more.md#frag-cabd9388), [`map_eq_integral`](../HeisenbergModel.lean/33-Rep.map_integrated-and-4-more.md#frag-aedcd91c) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -185,7 +188,7 @@ TODO(agent): one line saying what this block is.
 @[fun_prop]
 lemma continuous_omega : Continuous fun p : G E s × 𝒮 V ↦ V.ω p.1 p.2 := continuous_weilRep ..
 ```
-<sub>`frag:bfd43c21` · L387–389 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝒮`](12-S-and-9-more.md#frag-e09bc767), [`ω`](12-S-and-9-more.md#frag-1bd85b2e), [`continuous_weilRep`](../WeilOperators.lean/18-continuous_weilRep.md#frag-f27b0ff6)</sub>
+<sub>`frag:bfd43c21` · L387–389 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝒮`](12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ω`](12-S-and-9-more.md#frag-1bd85b2e), [`continuous_weilRep`](../WeilOperators.lean/18-continuous_weilRep.md#frag-f27b0ff6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -208,7 +211,7 @@ TODO(agent): one line saying what this block is.
 an adelic vector and f in 𝒮(V). -/
 lemma omega_rho : V.ω g (V.ϱ x f) = V.ϱ (g.adeleMatrix *ᵥ x) (V.ω g f) := weilRep_heisenbergOp ..
 ```
-<sub>`frag:7f558400` · L392–394 · uses [`ω`](12-S-and-9-more.md#frag-1bd85b2e), [`ϱ`](12-S-and-9-more.md#frag-7b9909aa), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`weilRep_heisenbergOp`](../WeilOperators.lean/14-weilRep_heisenbergOp-and-2-more.md#frag-9089e016)</sub>
+<sub>`frag:7f558400` · L392–394 · uses [`ω`](12-S-and-9-more.md#frag-1bd85b2e), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ϱ`](12-S-and-9-more.md#frag-7b9909aa), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝒮`](12-S-and-9-more.md#frag-e09bc767), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`weilRep_heisenbergOp`](../WeilOperators.lean/14-weilRep_heisenbergOp-and-2-more.md#frag-9089e016)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -231,7 +234,7 @@ TODO(agent): one line saying what this block is.
 lemma dataInner_rho : V.dataInner (V.ϱ x f) (V.ϱ x f') = V.dataInner f f' :=
   modelInner_heisenbergOp ..
 ```
-<sub>`frag:15c069d9` · L397–399 · uses [`dataInner`](12-S-and-9-more.md#frag-9e32be34), [`ϱ`](12-S-and-9-more.md#frag-7b9909aa), [`modelInner_heisenbergOp`](../HeisenbergModel.lean/25-modelInner_heisenbergOp.md#frag-7c5541f8)</sub>
+<sub>`frag:15c069d9` · L397–399 · uses [`dataInner`](12-S-and-9-more.md#frag-9e32be34), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ϱ`](12-S-and-9-more.md#frag-7b9909aa), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝒮`](12-S-and-9-more.md#frag-e09bc767), [`modelInner_heisenbergOp`](../HeisenbergModel.lean/25-modelInner_heisenbergOp.md#frag-7c5541f8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -253,7 +256,7 @@ TODO(agent): one line saying what this block is.
 /-- The Weil operators `ω g` keep the inner product. -/
 lemma dataInner_omega : V.dataInner (V.ω g f) (V.ω g f') = V.dataInner f f' := modelInner_weilRep ..
 ```
-<sub>`frag:e24ea380` · L402–403 · uses [`dataInner`](12-S-and-9-more.md#frag-9e32be34), [`ω`](12-S-and-9-more.md#frag-1bd85b2e), [`modelInner_weilRep`](../WeilOperators.lean/13-modelInner_weilRep.md#frag-c1a32771)</sub>
+<sub>`frag:e24ea380` · L402–403 · uses [`dataInner`](12-S-and-9-more.md#frag-9e32be34), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ω`](12-S-and-9-more.md#frag-1bd85b2e), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝒮`](12-S-and-9-more.md#frag-e09bc767), [`modelInner_weilRep`](../WeilOperators.lean/13-modelInner_weilRep.md#frag-c1a32771)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -276,7 +279,7 @@ TODO(agent): one line saying what this block is.
 lemma eq_zero_of_dataInner_self {f : 𝒮 V} : V.dataInner f f = 0 → f = 0 :=
   eq_zero_of_modelInner_self
 ```
-<sub>`frag:f6df22e5` · L406–408 · uses [`𝒮`](12-S-and-9-more.md#frag-e09bc767), [`dataInner`](12-S-and-9-more.md#frag-9e32be34), [`eq_zero_of_modelInner_self`](../HeisenbergModel.lean/28-eq_zero_of_modelInner_self.md#frag-d78efad7)</sub>
+<sub>`frag:f6df22e5` · L406–408 · uses [`𝒮`](12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`dataInner`](12-S-and-9-more.md#frag-9e32be34), [`eq_zero_of_modelInner_self`](../HeisenbergModel.lean/28-eq_zero_of_modelInner_self.md#frag-d78efad7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -302,7 +305,7 @@ lemma dataInner_vacElem_vacElem : V.dataInner V.vacElem V.vacElem = 1 := by
       (Heisenberg.IsVacuum.vacElem : Model (adelicHeisenberg E s)) 0 := modelInner_vacElem ..
   simp [h_eval, vacuumFn]
 ```
-<sub>`frag:584f420e` · L411–416 · uses [`dataInner`](12-S-and-9-more.md#frag-9e32be34), [`vacElem`](12-S-and-9-more.md#frag-d77d55bf), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`modelInner_vacElem`](../WeilOperators.lean/04-map_integrated_moveBy-and-1-more.md#frag-8c6f3329), [`vacuumFn`](../WeilData.lean/06-vacuumFn.md#frag-8520e30c)</sub>
+<sub>`frag:584f420e` · L411–416 · uses [`dataInner`](12-S-and-9-more.md#frag-9e32be34), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`vacElem`](12-S-and-9-more.md#frag-d77d55bf), [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`modelInner_vacElem`](../WeilOperators.lean/04-map_integrated_moveBy-and-1-more.md#frag-8c6f3329), [`vacuumFn`](../WeilData.lean/06-vacuumFn.md#frag-8520e30c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -329,7 +332,7 @@ lemma dataInner_vacElem_rho_vacElem : V.dataInner V.vacElem (V.ϱ y V.vacElem) =
   -- `V.ϱ` and `V.vacElem`.
   erw [← conj_modelInner, modelInner_heisenbergOp_vacElem, (adelicSum E s).isVacuum.conj_apply]
 ```
-<sub>`frag:c8273ecb` · L419–425 · uses [`dataInner`](12-S-and-9-more.md#frag-9e32be34), [`vacElem`](12-S-and-9-more.md#frag-d77d55bf), [`ϱ`](12-S-and-9-more.md#frag-7b9909aa), [`vacuumFn`](../WeilData.lean/06-vacuumFn.md#frag-8520e30c), [`conj_modelInner`](../HeisenbergModel.lean/24-modelInner_apply-and-1-more.md#frag-8dc8d1ef), [`modelInner_heisenbergOp_vacElem`](../HeisenbergModel.lean/26-modelInner_heisenbergOp_vacElem.md#frag-6814432f), [`adelicSum`](04-adelicSum.md#frag-6dd420eb)</sub>
+<sub>`frag:c8273ecb` · L419–425 · uses [`dataInner`](12-S-and-9-more.md#frag-9e32be34), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`vacElem`](12-S-and-9-more.md#frag-d77d55bf), [`ϱ`](12-S-and-9-more.md#frag-7b9909aa), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`vacuumFn`](../WeilData.lean/06-vacuumFn.md#frag-8520e30c), [`conj_modelInner`](../HeisenbergModel.lean/24-modelInner_apply-and-1-more.md#frag-8dc8d1ef), [`modelInner_heisenbergOp_vacElem`](../HeisenbergModel.lean/26-modelInner_heisenbergOp_vacElem.md#frag-6814432f) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

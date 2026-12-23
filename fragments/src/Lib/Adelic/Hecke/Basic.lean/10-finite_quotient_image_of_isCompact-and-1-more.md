@@ -46,6 +46,8 @@ content_hash: 64a5d5602b03
 - [`finite_range_inter_support`](../../../Shimura/TraceFormula/MarkedDefiniteSums.lean/08-finite_range_inter_support.md#frag-45885f5f) · `src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean`
 - [`cutPoints`](../../../../New/UpperBound/Seesaw/Cut.lean/06-cutPoints.md#frag-8b21d353) · `src/New/UpperBound/Seesaw/Cut.lean`
 - [`exists_finset_coverMultiplicity_dvd_pow`](../../../../New/UpperBound/Seesaw/IntegralAsCosetSum.lean/08-exists_finset_coverMultiplicity_dvd_pow.md#frag-67c07d55) · `src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean`
+- [`instance : ((levelGU n 𝔪).subgroupOf (levelGU n 𝔑)).FiniteI…`](../../../Shimura/HeckeTower/Model.lean/36-instance-levelGU-n-m-.subgroupOf-levelGU-n-N-.FiniteI.md#frag-a76c9150) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`exists_local_hecke_element`](../../../Shimura/TraceFormula/TestFunction.lean/03-exists_local_hecke_element.md#frag-a9307e7c) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-525a584e"></a>

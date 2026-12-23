@@ -37,8 +37,11 @@ content_hash: b5de20b58df4
 
 **Depends on:**
 - [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`lerayHirsch`](02-lerayHirsch-and-1-more.md#frag-7e081fa4)
+- [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`mapThenComp`](../Hodge/CupProduct.lean/15-mapThenComp.md#frag-e4e0cfdb) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`_root_.CategoryTheory.Abelian.Ext.toTotalH`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-24bbc14a) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
 - [`exists_basis_forms_lerayHirsch`](../Hodge/Kunneth.lean/04-exists_basis_forms_lerayHirsch.md#frag-c3d80c53) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
@@ -67,7 +70,7 @@ lemma lerayHirsch_single (i : I) (x : TotalH S G) :
     lerayHirsch θ S (.single i x) = .comp (.map Φ x) (θ i).toTotalH := by
   simp [lerayHirsch, mapThenComp]
 ```
-<sub>`frag:1cc7ecea` · L63–69 · uses [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`lerayHirsch`](02-lerayHirsch-and-1-more.md#frag-7e081fa4), [`mapThenComp`](../Hodge/CupProduct.lean/15-mapThenComp.md#frag-e4e0cfdb)</sub>
+<sub>`frag:1cc7ecea` · L63–69 · uses [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`lerayHirsch`](02-lerayHirsch-and-1-more.md#frag-7e081fa4), [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`mapThenComp`](../Hodge/CupProduct.lean/15-mapThenComp.md#frag-e4e0cfdb), [`_root_.CategoryTheory.Abelian.Ext.toTotalH`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-24bbc14a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

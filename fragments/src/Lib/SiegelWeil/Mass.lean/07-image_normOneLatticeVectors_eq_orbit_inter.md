@@ -47,6 +47,7 @@ content_hash: 95acfe137f43
 - [`stdSpace`](../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`exists_mulVec_eq_of_star_dotProduct_eq_one`, `exists_mem_stdLevel_mulVec_eq_of_norm_one`](06-replicateCol_gram_eq_one-and-2-more.md#frag-e13f9d09)
 - [`mem_stdLevel`](../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7afe4c25) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`embFin`](../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`classSum_card_norm_one_eq_mass`](08-classSum_card_norm_one_eq_mass.md#frag-82396b57)
@@ -121,7 +122,7 @@ TODO(agent): one line saying what this block is.
     rw [← hk]
     simpa [e] using mem_stdLevel.1 hk_mem i (.inr ())
 ```
-<sub>`frag:334fb0fa` · L160–185 · uses [`U`](../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`form_mulVec_mulVec`](../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-0b32633e), [`stdSpace`](../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`exists_mulVec_eq_of_star_dotProduct_eq_one`](06-replicateCol_gram_eq_one-and-2-more.md#frag-e13f9d09), [`exists_mem_stdLevel_mulVec_eq_of_norm_one`](06-replicateCol_gram_eq_one-and-2-more.md#frag-e6faf89c), [`mem_stdLevel`](../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7afe4c25)</sub>
+<sub>`frag:334fb0fa` · L160–185 · uses [`U`](../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`form_mulVec_mulVec`](../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-0b32633e), [`stdSpace`](../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`exists_mulVec_eq_of_star_dotProduct_eq_one`](06-replicateCol_gram_eq_one-and-2-more.md#frag-e13f9d09), [`exists_mem_stdLevel_mulVec_eq_of_norm_one`](06-replicateCol_gram_eq_one-and-2-more.md#frag-e6faf89c), [`mem_stdLevel`](../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7afe4c25) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

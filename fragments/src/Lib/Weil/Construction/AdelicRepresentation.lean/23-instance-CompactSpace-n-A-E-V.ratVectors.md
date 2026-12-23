@@ -38,6 +38,7 @@ content_hash: 914669217b84
 **Depends on:**
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ratVectors`](21-ratVectors.md#frag-7be325d9)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratVectors`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-87d6e1b8) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`mem_ratVectors_iff`](22-mem_ratVectors_iff.md#frag-e12218e0)
 
@@ -61,7 +62,7 @@ instance : CompactSpace ((n → 𝔸 E) ⧸ V.ratVectors) := by
     simp [QuotientAddGroup.leftRel_eq, mem_ratVectors_iff, mulVec_neg, Units.smul_def, mulVec_add]
   exact e.compactSpace
 ```
-<sub>`frag:5c5dde8b` · L519–525 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ratVectors`](21-ratVectors.md#frag-7be325d9), [`ratVectors`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-87d6e1b8), [`mem_ratVectors_iff`](22-mem_ratVectors_iff.md#frag-e12218e0)</sub>
+<sub>`frag:5c5dde8b` · L519–525 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ratVectors`](21-ratVectors.md#frag-7be325d9), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ratVectors`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-87d6e1b8), [`mem_ratVectors_iff`](22-mem_ratVectors_iff.md#frag-e12218e0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

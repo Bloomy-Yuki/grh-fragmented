@@ -36,6 +36,9 @@ content_hash: 9c1b994a7ee1
 **Source:** [`src/New/Spanning/Unfolding/Moments.lean` L783–787](../../../../../../src/New/Spanning/Unfolding/Moments.lean#L783-L787) · **File overview:** [Moments.lean](README.md)
 
 **Depends on:**
+- [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`reducedCharMean`](28-reducedChar-and-1-more.md#frag-f9fcabbd)
@@ -59,7 +62,7 @@ lemma reducedCharMean_conj (g s : S.ResidueGL) :
     S.reducedCharMean (g * s * g⁻¹) = S.reducedCharMean s :=
   expect_equiv (.mulRight g) (by simp) fun t _ ↦ by simp [mul_assoc]
 ```
-<sub>`frag:369c963d` · L783–787 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reducedCharMean`](28-reducedChar-and-1-more.md#frag-f9fcabbd)</sub>
+<sub>`frag:369c963d` · L783–787 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reducedCharMean`](28-reducedChar-and-1-more.md#frag-f9fcabbd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

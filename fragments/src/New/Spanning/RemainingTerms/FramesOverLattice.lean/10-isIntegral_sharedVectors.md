@@ -55,6 +55,8 @@ content_hash: 844919a90a4e
 - [`frameImage_translateByClassReps`](../../Unfolding/Terms.lean/26-frameImage_translateByClassReps.md#frag-b9d468df) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`classCoord_eq_fromBlocks`](../BorderedDeterminant.lean/07-classCoord_eq_fromBlocks.md#frag-ff874342) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`algebraMap_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/50-algebraMap_mem_O-and-2-more.md#frag-0246a550) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`IsIntMatrix.mul`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-12b7b623) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
+- [`IsIntMatrix.adjugate`](../../../../Lib/General/Measure/HaarModulus.lean/21-IsIntMatrix.det_mem-and-1-more.md#frag-a8bf2ca9) · `src/Lib/General/Measure/HaarModulus.lean`
 
 **Used by:**
 - [`IsFrameSet.encard_range_sharedVectors_le`](11-IsFrameSet.encard_range_sharedVectors_le.md#frag-e042e3c7)
@@ -118,7 +120,7 @@ TODO(agent): one line saying what this block is.
   · exact algebraMap_mem_Ô.1 (h_frame.mul hY.adjugate a k)
   · exact isIntegral_zero
 ```
-<sub>`frag:fe652af0` · L197–210 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`paddedLeading`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`isIntMatrix_paddedLeading`](../FrameCount.lean/22-isStarStable_comap_O-and-2-more.md#frag-baae2fe8), [`isIntegral_frameProducts`](../../Unfolding/Terms.lean/37-isIntegral_frameProducts.md#frag-4ac60188), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) +7 more</sub>
+<sub>`frag:fe652af0` · L197–210 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`paddedLeading`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`isIntMatrix_paddedLeading`](../FrameCount.lean/22-isStarStable_comap_O-and-2-more.md#frag-baae2fe8) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

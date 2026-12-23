@@ -37,6 +37,8 @@ content_hash: a5e3acca1dab
 
 **Depends on:**
 - [`inducedLength`, `lengthAt`](46-lengthAt-and-2-more.md#frag-7520add7)
+- [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`CongrBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b) · `src/New/Spanning/Frames/Lengths.lean`
 - [`inducedLength_nonneg`, `lengthAt_nonneg`](47-lengthAt_nonneg-and-3-more.md#frag-d2b26a96)
@@ -64,7 +66,7 @@ lemma inducedLength_sq_lt_iff :
     ciInf_lt_iff ⟨0, forall_mem_range.2 fun _ ↦ lengthAt_nonneg⟩]
   simp [lt_sqrt lengthAt_nonneg]
 ```
-<sub>`frag:01646455` · L1299–1307 · uses [`inducedLength`](46-lengthAt-and-2-more.md#frag-7520add7), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`CongrBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b), [`lengthAt`](46-lengthAt-and-2-more.md#frag-ecc5369b), [`inducedLength_nonneg`](47-lengthAt_nonneg-and-3-more.md#frag-d2b26a96), [`lengthAt_nonneg`](47-lengthAt_nonneg-and-3-more.md#frag-410b6184)</sub>
+<sub>`frag:01646455` · L1299–1307 · uses [`inducedLength`](46-lengthAt-and-2-more.md#frag-7520add7), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`CongrBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b), [`lengthAt`](46-lengthAt-and-2-more.md#frag-ecc5369b), [`inducedLength_nonneg`](47-lengthAt_nonneg-and-3-more.md#frag-d2b26a96), [`lengthAt_nonneg`](47-lengthAt_nonneg-and-3-more.md#frag-410b6184)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

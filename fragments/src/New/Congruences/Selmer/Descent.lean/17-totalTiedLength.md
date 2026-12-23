@@ -39,6 +39,8 @@ content_hash: 419d87b32af9
 - [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
+- [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`tiedSelmer`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-0370a5f0) · `src/New/Congruences/Selmer/SelmerData.lean`
 
 **Used by:**
 - [`exists_slope_totalTiedLength_lt`](18-exists_slope_totalTiedLength_lt.md#frag-2af16512)
@@ -66,7 +68,7 @@ def totalTiedLength [Fintype ι] (ϖ : O) (i₀ : ℕ) (J : Finset (FinPlace E))
     (x : FinPlace E → AuxPrimeData E (ℓ ^ N) × (ι → O)) : ℕ∞ :=
   ∑ p ∈ univ ×ˢ Icc 1 i₀, length O ((T p.1).tiedSelmer J J x p.1 (ϖ ^ p.2))
 ```
-<sub>`frag:de188237` · L530–539 · uses [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32)</sub>
+<sub>`frag:de188237` · L530–539 · uses [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`tiedSelmer`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-0370a5f0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

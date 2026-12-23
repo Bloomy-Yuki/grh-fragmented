@@ -37,6 +37,8 @@ content_hash: 95b2f36caab2
 
 **Depends on:**
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`RowChoice`, `FlatIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-1a88803d) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`E`, `Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`toPoly`](../../../../Lib/GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-a32a34a6) · `src/Lib/GLn/SchurModule/Basic.lean`
@@ -73,7 +75,7 @@ lemma toPoly_stackedDetProdCoords (j : D.LiftIndex) (i : D.RowChoice)
       (stackedDetProdCoords j i Y) =
       inFirstCols (stackedDetProd (posEquiv j) (constantRows j i Y)) := by
 ```
-<sub>`frag:742f9f72` · L653–662 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`RowChoice`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-1a88803d), [`FlatIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-63cd4156), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`toPoly`](../../../../Lib/GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-a32a34a6), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`untwistedDescentPair`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-4e1ec647) +5 more</sub>
+<sub>`frag:742f9f72` · L653–662 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`RowChoice`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-1a88803d), [`FlatIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-63cd4156), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`toPoly`](../../../../Lib/GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-a32a34a6), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ TODO(agent): one line saying what this block is.
     simpa using toPoly_comp_eval_stackedDetProdCoords j i Y (RingHom.id ℂ) z
   rw [← coeff_map, ← coeff_map, map_toPoly, h_spec]
 ```
-<sub>`frag:a5e21a22` · L664–672 · uses [`toPoly`](../../../../Lib/GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-a32a34a6), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`untwistedDescentPair`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-4e1ec647), [`stackedDetProdCoords`](15-stackedDetProdCoords-and-1-more.md#frag-ada1905a), [`inFirstCols`](../DeterminantProducts.lean/03-twoSidedSubst-and-2-more.md#frag-7f4c6ed3), [`stackedDetProd`](../DeterminantProducts.lean/03-twoSidedSubst-and-2-more.md#frag-ab8401ef), [`posEquiv`](13-RowChoice.classRep-and-6-more.md#frag-fa65a10f) +3 more</sub>
+<sub>`frag:a5e21a22` · L664–672 · uses [`toPoly`](../../../../Lib/GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-a32a34a6), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`untwistedDescentPair`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-4e1ec647), [`stackedDetProdCoords`](15-stackedDetProdCoords-and-1-more.md#frag-ada1905a), [`inFirstCols`](../DeterminantProducts.lean/03-twoSidedSubst-and-2-more.md#frag-7f4c6ed3) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

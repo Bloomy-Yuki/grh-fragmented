@@ -36,7 +36,8 @@ content_hash: e6aa72b14111
 **Source:** [`src/Lib/Shimura/GoodReduction/TorsionSizes.lean` L374–375](../../../../../../src/Lib/Shimura/GoodReduction/TorsionSizes.lean#L374-L375) · **File overview:** [TorsionSizes.lean](README.md)
 
 **Depends on:**
-- [`LatticeForm.sizes`, `torsionPoints`](02-torsionPoints-and-5-more.md#frag-c66c26ef)
+- [`torsionPoints`, `LatticeForm.sizes`](02-torsionPoints-and-5-more.md#frag-a7d03d66)
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`bddAbove_of_mem_sizes`](15-bddAbove_of_mem_sizes.md#frag-7012737d)
 
 **Used by:**
@@ -58,7 +59,7 @@ content_hash: e6aa72b14111
 lemma le_iSup_of_mem_sizes (hφ : φ ∈ B.sizes v) (x : ↥(torsionPoints L)) : φ x ≤ iSup φ :=
   le_ciSup (bddAbove_of_mem_sizes hφ) x
 ```
-<sub>`frag:1d808af9` · L374–375 · uses [`LatticeForm.sizes`](02-torsionPoints-and-5-more.md#frag-c66c26ef), [`torsionPoints`](02-torsionPoints-and-5-more.md#frag-a7d03d66), [`bddAbove_of_mem_sizes`](15-bddAbove_of_mem_sizes.md#frag-7012737d)</sub>
+<sub>`frag:1d808af9` · L374–375 · uses [`torsionPoints`](02-torsionPoints-and-5-more.md#frag-a7d03d66), [`LatticeForm.sizes`](02-torsionPoints-and-5-more.md#frag-c66c26ef), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`bddAbove_of_mem_sizes`](15-bddAbove_of_mem_sizes.md#frag-7012737d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

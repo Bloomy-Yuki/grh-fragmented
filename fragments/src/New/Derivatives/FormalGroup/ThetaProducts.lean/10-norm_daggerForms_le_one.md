@@ -40,6 +40,7 @@ content_hash: 79a2851945ed
 - [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsIntegralAbove`](../Resolution.lean/04-IsIntegralAbove.md#frag-90e3c004) · `src/New/Derivatives/FormalGroup/Resolution.lean`
+- [`IsIntegralAbove.norm_conj_le_one`](../Resolution.lean/06-IsIntegralAbove.norm_le_one-and-1-more.md#frag-e2ef00ef) · `src/New/Derivatives/FormalGroup/Resolution.lean`
 
 **Used by:**
 - [`exists_hasNormalForm`](16-exists_hasNormalForm.md#frag-a63ee18b)
@@ -63,7 +64,7 @@ lemma norm_daggerForms_le_one (P : Parameters) (s : ℕ) {p : ℕ} [Fact p.Prime
     ‖(daggerForms u j x : ℂ_[p])‖ ≤ 1 :=
   (hu j x.2).norm_conj_le_one _
 ```
-<sub>`frag:c1dd7fdc` · L246–253 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`IsIntegralAbove`](../Resolution.lean/04-IsIntegralAbove.md#frag-90e3c004), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec)</sub>
+<sub>`frag:c1dd7fdc` · L246–253 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`IsIntegralAbove`](../Resolution.lean/04-IsIntegralAbove.md#frag-90e3c004), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`IsIntegralAbove.norm_conj_le_one`](../Resolution.lean/06-IsIntegralAbove.norm_le_one-and-1-more.md#frag-e2ef00ef)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

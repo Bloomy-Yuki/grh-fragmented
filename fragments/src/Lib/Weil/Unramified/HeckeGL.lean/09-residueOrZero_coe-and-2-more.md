@@ -37,6 +37,7 @@ content_hash: 96742834df9e
 
 **Depends on:**
 - [`LocInt`, `LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`residueOrZero`](08-residueOrZero-and-1-more.md#frag-cb87abc0)
 - [`residue_eq_zero_iff_valuation_lt_one`](../../../LocalGL/Iwahori/ParahoricStructure.lean/05-residue_eq_zero_iff_valuation_lt_one-and-1-more.md#frag-07e103bd) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 
@@ -71,7 +72,7 @@ TODO(agent): one line saying what this block is.
 lemma residueOrZero_coe (y : LocInt w) : residueOrZero y.val = residue (LocInt w) y :=
   dite_eq_left y.prop
 ```
-<sub>`frag:a0ed9592` · L194–195 · uses [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`residueOrZero`](08-residueOrZero-and-1-more.md#frag-cb87abc0)</sub>
+<sub>`frag:a0ed9592` · L194–195 · uses [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`residueOrZero`](08-residueOrZero-and-1-more.md#frag-cb87abc0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +99,7 @@ lemma residueOrZero_eq_zero {x : LocField w} : residueOrZero x = 0 ↔ v x ≠ 1
   -- An integral element has residue `0` exactly when its valuation is `< 1`.
   exact (forall_congr' fun _ ↦ residue_eq_zero_iff_valuation_lt_one).trans (by grind)
 ```
-<sub>`frag:81388f58` · L198–204 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`residueOrZero`](08-residueOrZero-and-1-more.md#frag-cb87abc0), [`residue_eq_zero_iff_valuation_lt_one`](../../../LocalGL/Iwahori/ParahoricStructure.lean/05-residue_eq_zero_iff_valuation_lt_one-and-1-more.md#frag-07e103bd)</sub>
+<sub>`frag:81388f58` · L198–204 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`residueOrZero`](08-residueOrZero-and-1-more.md#frag-cb87abc0), [`residue_eq_zero_iff_valuation_lt_one`](../../../LocalGL/Iwahori/ParahoricStructure.lean/05-residue_eq_zero_iff_valuation_lt_one-and-1-more.md#frag-07e103bd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +122,7 @@ lemma residueOrZero_eq_zero_iff_lt {x : LocField w} (hx_le : v x ≤ 1) :
     residueOrZero x = 0 ↔ v x < 1 :=
   residueOrZero_eq_zero.trans hx_le.lt_iff_ne.symm
 ```
-<sub>`frag:5a2759de` · L207–209 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`residueOrZero`](08-residueOrZero-and-1-more.md#frag-cb87abc0), [`residueOrZero_eq_zero`](#frag-81388f58)</sub>
+<sub>`frag:5a2759de` · L207–209 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`residueOrZero`](08-residueOrZero-and-1-more.md#frag-cb87abc0), [`residueOrZero_eq_zero`](#frag-81388f58)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

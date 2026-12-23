@@ -37,6 +37,7 @@ content_hash: e45370fe3fa8
 
 **Depends on:**
 - [`adelicBox`](12-adelicBox.md#frag-7daab33e)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isOpen_Ô`](../../../Adelic/Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-306540e6) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
@@ -58,7 +59,7 @@ open scoped Classical in
 lemma isOpen_adelicBox (ρ : ℝ) : IsOpen (adelicBox d ρ) :=
   isOpen_ball.prod (isOpen_Ô.preimage (continuous_const_mul d.val))
 ```
-<sub>`frag:a64a2bb8` · L210–212 · uses [`adelicBox`](12-adelicBox.md#frag-7daab33e), [`isOpen_Ô`](../../../Adelic/Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-306540e6)</sub>
+<sub>`frag:a64a2bb8` · L210–212 · uses [`adelicBox`](12-adelicBox.md#frag-7daab33e), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`isOpen_Ô`](../../../Adelic/Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-306540e6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

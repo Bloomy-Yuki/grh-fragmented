@@ -37,6 +37,7 @@ content_hash: b08b11788e55
 **Source:** [`src/New/Appendix/DiscreteSeries/GaussianShape.lean` L159–201](../../../../../../src/New/Appendix/DiscreteSeries/GaussianShape.lean#L159-L201) · **File overview:** [GaussianShape.lean](README.md)
 
 **Depends on:**
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`unitaryLie`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/02-unitaryLie.md#frag-c4288e17) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`maxCompactU`, `weightMinors`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
@@ -81,7 +82,7 @@ lemma exists_weightMinors_conj_reducedExp_eq_cexp (hl : Function.Injective l)
         cexp ((intDiagonal w * Z).trace + (gapWeightedNormSq w Z / 4 : ℝ) + r) ∧
       ‖r‖ ≤ 10 ^ 5 * δ * (gapWeightedNormSq w Z + gapWeightedNormSq w k) := by
 ```
-<sub>`frag:92439a19` · L159–172 · uses [`unitaryLie`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/02-unitaryLie.md#frag-c4288e17), [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`maxCompactU`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`reducedExp`](../OneMinor.lean/08-reducedExp.md#frag-63cbe871), [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353)</sub>
+<sub>`frag:92439a19` · L159–172 · uses [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`unitaryLie`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/02-unitaryLie.md#frag-c4288e17), [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`maxCompactU`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`reducedExp`](../OneMinor.lean/08-reducedExp.md#frag-63cbe871), [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +130,7 @@ TODO(agent): one line saying what this block is.
   · refine (norm_sum_le_of_le _ fun t _ ↦ hr_le t).trans_eq ?_
     simp only [← mul_sum, sum_add_distrib, sum_norm_lie_coordProj_sq h_range]
 ```
-<sub>`frag:c09300ce` · L174–201 · uses [`maxCompactU_conjTranspose_mul_self`](08-maxCompactU_conjTranspose_mul_self.md#frag-a7376a4b), [`reducedExp`](../OneMinor.lean/08-reducedExp.md#frag-63cbe871), [`det_reducedExp`](../OneMinor.lean/09-det_reducedExp-and-1-more.md#frag-abdae006), [`principalMinor`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/05-principalMinor.md#frag-0640c3e0), [`coordProj`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/25-coordProj.md#frag-6037678f), [`exists_principalMinor_conj_reducedExp_eq_cexp`](../OneMinor.lean/26-exists_principalMinor_conj_reducedExp_eq_cexp.md#frag-bfaa4c55), [`mem_maxCompactU`](../../../../Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean/06-mem_maxCompactU.md#frag-2357a903), [`DiscreteSeries.neg_sum_abs_le_and_le_sum_abs`](../../../../Lib/General/LinearAlgebra/MinorProducts.lean/02-DiscreteSeries.neg_sum_abs_le_and_le_sum_abs-and-2-more.md#frag-14703ad5) +4 more</sub>
+<sub>`frag:c09300ce` · L174–201 · uses [`maxCompactU_conjTranspose_mul_self`](08-maxCompactU_conjTranspose_mul_self.md#frag-a7376a4b), [`reducedExp`](../OneMinor.lean/08-reducedExp.md#frag-63cbe871), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`det_reducedExp`](../OneMinor.lean/09-det_reducedExp-and-1-more.md#frag-abdae006), [`principalMinor`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/05-principalMinor.md#frag-0640c3e0), [`coordProj`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/25-coordProj.md#frag-6037678f), [`exists_principalMinor_conj_reducedExp_eq_cexp`](../OneMinor.lean/26-exists_principalMinor_conj_reducedExp_eq_cexp.md#frag-bfaa4c55), [`mem_maxCompactU`](../../../../Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean/06-mem_maxCompactU.md#frag-2357a903) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

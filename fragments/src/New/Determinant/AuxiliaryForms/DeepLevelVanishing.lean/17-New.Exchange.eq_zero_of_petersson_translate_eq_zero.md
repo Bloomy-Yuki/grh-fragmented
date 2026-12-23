@@ -38,6 +38,8 @@ content_hash: d74cf5677f8b
 
 **Depends on:**
 - [`E`, `cyclotomicConductor`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`New.Exchange.HasDeepLevelSizes`](03-New.Exchange.HasDeepLevelSizes.md#frag-86849234)
 - [`GInf`, `G`, `HasLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -45,6 +47,7 @@ content_hash: d74cf5677f8b
 - [`conj`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`New.U.inl`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/19-New.U.inl.md#frag-9d7727ef) · `src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`
 - [`IsForm`, `petersson`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`chosenLevel`](../../../UpperBound/Objects/LiftChains.lean/25-chosenLevel.md#frag-8c43dd59) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
@@ -53,6 +56,8 @@ content_hash: d74cf5677f8b
 - [`principalLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`gridLevelGen`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-84785a20) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`G.sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`HasLargeGap`, `dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`principalLevel_le_chosenLevel`](../../../UpperBound/Objects/LiftChains.lean/28-range_chosenPlace-and-1-more.md#frag-cbd4cce3) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -63,6 +68,7 @@ content_hash: d74cf5677f8b
 - [`New.Exchange.norm_le_half_of_firstMinimum_lt`](10-New.Exchange.norm_le_half_of_firstMinimum_lt.md#frag-7109156f)
 - [`piM_mul_star`](../../../Derivatives/Field/ChosenPlaces.lean/03-piM_mul_star-and-2-more.md#frag-dcf6a956) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`New.le_of_halving`](../../../../Lib/General/Analysis/MeanValueAndTaylor.lean/04-New.le_of_halving.md#frag-66b2ae79) · `src/Lib/General/Analysis/MeanValueAndTaylor.lean`
+- [`firstMinimum`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-1192dd31) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 
 **Used by:**
 - [`New.Exchange.exists_forall_eq_zero_of_petersson_restrict_eq_zero`](18-New.Exchange.exists_forall_eq_zero_of_petersson_restrict_eq_.md#frag-e1e8c5cc)
@@ -107,7 +113,7 @@ theorem New.Exchange.eq_zero_of_petersson_translate_eq_zero
       V.petersson y (fun x : G D.E s ↦ φ (G.sum (x, 1) * (ω, 1))) = 0) :
     y = 0 := by
 ```
-<sub>`frag:d83fc392` · L614–642 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`New.Exchange.HasDeepLevelSizes`](03-New.Exchange.HasDeepLevelSizes.md#frag-86849234), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`conj`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72), [`New.U.inl`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/19-New.U.inl.md#frag-9d7727ef), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +11 more</sub>
+<sub>`frag:d83fc392` · L614–642 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`New.Exchange.HasDeepLevelSizes`](03-New.Exchange.HasDeepLevelSizes.md#frag-86849234), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`conj`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -144,7 +150,7 @@ TODO(agent): one line saying what this block is.
   exact funext fun x ↦
     norm_le_zero_iff.1 (le_of_halving hC le_rfl (fun S _ hS x ↦ .inl (half S hS x)) x)
 ```
-<sub>`frag:9fd372d3` · L644–660 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22), [`HasLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`principalLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`principalLevel_le_chosenLevel`](../../../UpperBound/Objects/LiftChains.lean/28-range_chosenPlace-and-1-more.md#frag-cbd4cce3), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`cuspConst`](../../../../Lib/Adelic/AutomorphicForms/Cuspidality.lean/02-cuspConst.md#frag-22242793) +8 more</sub>
+<sub>`frag:9fd372d3` · L644–660 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22), [`HasLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`principalLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`principalLevel_le_chosenLevel`](../../../UpperBound/Objects/LiftChains.lean/28-range_chosenPlace-and-1-more.md#frag-cbd4cce3), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

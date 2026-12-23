@@ -39,6 +39,7 @@ content_hash: 4175746d3ad1
 - [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8)
 - [`TotalH.cup`](27-TotalH.cup.md#frag-9dc12ac0)
 - [`H`, `H.push`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`homClass`](17-homClass-and-1-more.md#frag-a1bcd739)
 - [`abTensor`](04-abTensor.md#frag-4cb1b054)
 - [`cup`](29-cup.md#frag-ff232eb4)
@@ -66,7 +67,7 @@ lemma TotalH.cup_of (h : b + a = n) :
       DirectSum.of (H ((abTensor.obj M).obj N) K) n (Variety.cup μ x y h) := by
   simp [cup, Variety.cup, h, push]
 ```
-<sub>`frag:b0acb4be` · L504–509 · uses [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8), [`TotalH.cup`](27-TotalH.cup.md#frag-9dc12ac0), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`homClass`](17-homClass-and-1-more.md#frag-a1bcd739), [`abTensor`](04-abTensor.md#frag-4cb1b054), [`cup`](29-cup.md#frag-ff232eb4), [`H.push`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-ff6e04ec)</sub>
+<sub>`frag:b0acb4be` · L504–509 · uses [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8), [`TotalH.cup`](27-TotalH.cup.md#frag-9dc12ac0), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`homClass`](17-homClass-and-1-more.md#frag-a1bcd739), [`abTensor`](04-abTensor.md#frag-4cb1b054), [`cup`](29-cup.md#frag-ff232eb4), [`H.push`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-ff6e04ec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

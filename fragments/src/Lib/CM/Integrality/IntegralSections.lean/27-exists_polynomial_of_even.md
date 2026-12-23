@@ -37,6 +37,7 @@ content_hash: f69c1527599b
 
 **Depends on:**
 - [`sections`, `Λ`, `θ`, `translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`HasIntegralValues`](../TorsionValues.lean/14-HasIntegralValues.md#frag-1414eebd) · `src/Lib/CM/Integrality/TorsionValues.lean`
 - [`IsIntegralEvenExpansion`](26-IsIntegralEvenExpansion.md#frag-db3fc2d4)
 - [`exists_eq_theta_pow_mul_eval_of_even`, `eq_of_mem_sections_of_eq_off_translate`](07-exists_eq_theta_pow_mul_eval_of_even-and-2-more.md#frag-5fbe04f4)
@@ -69,7 +70,7 @@ lemma exists_polynomial_of_even {f : ℂ → ℂ} {m : ℕ} (hf : f ∈ C.sectio
     (h_int : C.HasIntegralValues m f) (hf_even : f.Even) :
     ∃ R : Polynomial ℂ, C.IsIntegralEvenExpansion m f R := by
 ```
-<sub>`frag:eacc823a` · L512–520 · uses [`sections`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`HasIntegralValues`](../TorsionValues.lean/14-HasIntegralValues.md#frag-1414eebd), [`IsIntegralEvenExpansion`](26-IsIntegralEvenExpansion.md#frag-db3fc2d4)</sub>
+<sub>`frag:eacc823a` · L512–520 · uses [`sections`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`HasIntegralValues`](../TorsionValues.lean/14-HasIntegralValues.md#frag-1414eebd), [`IsIntegralEvenExpansion`](26-IsIntegralEvenExpansion.md#frag-db3fc2d4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +106,7 @@ TODO(agent): one line saying what this block is.
     congrFun (C.eq_of_mem_sections_of_eq_off_translate hf (by fun_prop) h_off),
     C.taylorVia_eq_of_eq_theta_pow_mul_eval h_eq⟩
 ```
-<sub>`frag:8dae607a` · L522–537 · uses [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`exists_eq_theta_pow_mul_eval_of_even`](07-exists_eq_theta_pow_mul_eval_of_even-and-2-more.md#frag-5fbe04f4), [`norm_coeff_le_one_of_hasIntegralValues`](24-norm_coeff_le_one_of_hasIntegralValues.md#frag-03b040f8), [`monomialSection`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac), [`theta_pow_mul_eval_eq_sum_range`](09-theta_pow_mul_eval_eq_sum_range.md#frag-95733d08), [`eq_of_mem_sections_of_eq_off_translate`](07-exists_eq_theta_pow_mul_eval_of_even-and-2-more.md#frag-e58b12d2) +1 more</sub>
+<sub>`frag:8dae607a` · L522–537 · uses [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`exists_eq_theta_pow_mul_eval_of_even`](07-exists_eq_theta_pow_mul_eval_of_even-and-2-more.md#frag-5fbe04f4), [`norm_coeff_le_one_of_hasIntegralValues`](24-norm_coeff_le_one_of_hasIntegralValues.md#frag-03b040f8), [`monomialSection`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac), [`theta_pow_mul_eval_eq_sum_range`](09-theta_pow_mul_eval_eq_sum_range.md#frag-95733d08) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,12 +38,13 @@ content_hash: 4d5ab6bc58ac
 **Depends on:**
 - [`IsLabel`](../TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`labelChar`](../TauFunctions.lean/07-labelChar.md#frag-98ba994b) · `src/Lib/LocalGL/Green/TauFunctions.lean`
+- [`Hall.rankPart`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`IsLabel.induction_irreducible_mul`](../TauFunctions.lean/27-IsLabel.induction_irreducible_mul.md#frag-17c05de3) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`Hall.ext`, `dim_simClassOf`](../HallAlgebra.lean/08-simClassOf_eq_of_equiv-and-5-more.md#frag-99ea6f00) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`labelChar_eq_greenTau`](../TauFunctions.lean/16-charName_symm_apply-and-3-more.md#frag-94708712) · `src/Lib/LocalGL/Green/TauFunctions.lean`
-- [`Hall.rankPart`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`Hall.mul_simClassOf`](../HallAlgebra.lean/18-Hall.mul_simClassOf.md#frag-3cbbfef6) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
+- [`StableSubspace.endOnQuot`, `StableSubspace.endOnSub`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-238654b1) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`greenTau_eq_zero_of_dim_ne`](../TauFunctions.lean/18-greenTau_eq_zero_of_dim_ne.md#frag-f0d23b30) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 
 **Used by:**
@@ -65,7 +66,7 @@ TODO(agent): one line saying what this block is.
 part of rank `r` is the whole of it. -/
 lemma rankPart_labelChar (hc : IsLabel r c) : (labelChar T c).rankPart r = labelChar T c := by
 ```
-<sub>`frag:a47a12d6` · L168–170 · uses [`IsLabel`](../TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3), [`labelChar`](../TauFunctions.lean/07-labelChar.md#frag-98ba994b)</sub>
+<sub>`frag:a47a12d6` · L168–170 · uses [`IsLabel`](../TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3), [`labelChar`](../TauFunctions.lean/07-labelChar.md#frag-98ba994b), [`Hall.rankPart`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
   · rw [← ih, rankPart, ite_eq_right (by omega), mul_zero]
   · rw [greenTau_eq_zero_of_dim_ne _ h_sub, zero_mul]
 ```
-<sub>`frag:22aeef67` · L172–185 · uses [`IsLabel.induction_irreducible_mul`](../TauFunctions.lean/27-IsLabel.induction_irreducible_mul.md#frag-17c05de3), [`Hall.ext`](../HallAlgebra.lean/08-simClassOf_eq_of_equiv-and-5-more.md#frag-99ea6f00), [`labelChar_eq_greenTau`](../TauFunctions.lean/16-charName_symm_apply-and-3-more.md#frag-94708712), [`Hall.rankPart`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd), [`Hall.mul_simClassOf`](../HallAlgebra.lean/18-Hall.mul_simClassOf.md#frag-3cbbfef6), [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc), [`dim_simClassOf`](../HallAlgebra.lean/08-simClassOf_eq_of_equiv-and-5-more.md#frag-00b70abf), [`greenTau_eq_zero_of_dim_ne`](../TauFunctions.lean/18-greenTau_eq_zero_of_dim_ne.md#frag-f0d23b30)</sub>
+<sub>`frag:22aeef67` · L172–185 · uses [`IsLabel.induction_irreducible_mul`](../TauFunctions.lean/27-IsLabel.induction_irreducible_mul.md#frag-17c05de3), [`Hall.ext`](../HallAlgebra.lean/08-simClassOf_eq_of_equiv-and-5-more.md#frag-99ea6f00), [`labelChar_eq_greenTau`](../TauFunctions.lean/16-charName_symm_apply-and-3-more.md#frag-94708712), [`Hall.rankPart`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd), [`Hall.mul_simClassOf`](../HallAlgebra.lean/18-Hall.mul_simClassOf.md#frag-3cbbfef6), [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc), [`StableSubspace.endOnQuot`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-238654b1), [`StableSubspace.endOnSub`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-f362731e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

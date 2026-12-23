@@ -37,6 +37,7 @@ content_hash: f777045df3de
 
 **Depends on:**
 - [`IsConjApart`, `stdLevel.reduceFamily`](18-IsConjApart-and-2-more.md#frag-1779e506)
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.supportedOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -72,7 +73,7 @@ conjugates. -/
 lemma exists_reduceFamily_eq [Finite ι] [IsConjApart w] (s : ∀ i : ι, GL n (ResField (w i))) :
     ∃ k : stdLevel E n, k.val ∈ supportedOn n (Set.range w) ∧ reduceFamily w k = s := by
 ```
-<sub>`frag:af551788` · L366–370 · uses [`IsConjApart`](18-IsConjApart-and-2-more.md#frag-1779e506), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.supportedOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`stdLevel.reduceFamily`](18-IsConjApart-and-2-more.md#frag-8e17e3c1)</sub>
+<sub>`frag:af551788` · L366–370 · uses [`IsConjApart`](18-IsConjApart-and-2-more.md#frag-1779e506), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.supportedOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`stdLevel.reduceFamily`](18-IsConjApart-and-2-more.md#frag-8e17e3c1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +107,7 @@ TODO(agent): one line saying what this block is.
   have hg : reduceFamily w g = Pi.mulSingle i (s i) := by rw [reduceFamily_ofSplitPlace i k, hk]
   exact ⟨g, hg_supp, hg⟩
 ```
-<sub>`frag:16a82ebd` · L372–385 · uses [`Gf.supportedOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`stdLevel.reduceFamily`](18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`localIntGL`](../Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`reduceGL`](04-reduceGL.md#frag-c9a9dd7f), [`reduceGL_surjective`](05-reduceGL_surjective-and-1-more.md#frag-f03df962), [`ofSplitPlace`](../Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`IsConjApart`](18-IsConjApart-and-2-more.md#frag-1779e506) +3 more</sub>
+<sub>`frag:16a82ebd` · L372–385 · uses [`Gf.supportedOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`stdLevel.reduceFamily`](18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`localIntGL`](../Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`reduceGL`](04-reduceGL.md#frag-c9a9dd7f), [`reduceGL_surjective`](05-reduceGL_surjective-and-1-more.md#frag-f03df962), [`ofSplitPlace`](../Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

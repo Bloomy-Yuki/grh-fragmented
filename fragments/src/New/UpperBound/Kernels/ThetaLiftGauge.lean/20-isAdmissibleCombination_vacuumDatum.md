@@ -38,14 +38,17 @@ content_hash: e380cd5b3f98
 
 **Depends on:**
 - [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.Seesaw.IsAdmissibleCombination`](../../Seesaw/AdmissibleCombinations.lean/23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`intVacuum`](../../../Derivatives/Vacuum/IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-e0079d18) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`vacuumScale`](../../../Derivatives/Vacuum/IntegralVacuum.lean/16-vacuumScale.md#frag-cad44361) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`vacuumDatum`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-f51f19f1) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`isAdmissibleCombination_vacuumDatum_of_sum_le`](19-isAdmissibleCombination_vacuumDatum_of_sum_le.md#frag-576a6e1d)
+- [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
 **Used by:**
 - [`New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/02-New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le.md#frag-90e520ca) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
@@ -79,7 +82,7 @@ lemma isAdmissibleCombination_vacuumDatum (M : ℝ)
   grw [hM]
   simp
 ```
-<sub>`frag:ec36664c` · L541–557 · uses [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`New.Seesaw.IsAdmissibleCombination`](../../Seesaw/AdmissibleCombinations.lean/23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`intVacuum`](../../../Derivatives/Vacuum/IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-e0079d18), [`vacuumScale`](../../../Derivatives/Vacuum/IntegralVacuum.lean/16-vacuumScale.md#frag-cad44361), [`vacuumDatum`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-f51f19f1) +1 more</sub>
+<sub>`frag:ec36664c` · L541–557 · uses [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Seesaw.IsAdmissibleCombination`](../../Seesaw/AdmissibleCombinations.lean/23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`intVacuum`](../../../Derivatives/Vacuum/IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-e0079d18) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

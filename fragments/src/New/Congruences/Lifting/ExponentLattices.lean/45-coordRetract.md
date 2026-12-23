@@ -38,6 +38,10 @@ content_hash: c96103a46dba
 
 **Depends on:**
 - [`kisinLocAinf`, `kisinLoc`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-fbaed7a1) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`exists_coordRetract`](44-exists_coordRetract.md#frag-9db888cb)
 
 **Used by:**
@@ -66,7 +70,7 @@ content_hash: c96103a46dba
 is the identity on S. This property is `coordRetract_smul`. -/
 def coordRetract : L.kisinLocAinf →ₗ[k.S] L.kisinLoc := L.exists_coordRetract.choose
 ```
-<sub>`frag:f8f8a16b` · L891–894 · uses [`kisinLocAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-fbaed7a1), [`kisinLoc`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-4f2a9c77), [`exists_coordRetract`](44-exists_coordRetract.md#frag-9db888cb)</sub>
+<sub>`frag:f8f8a16b` · L891–894 · uses [`kisinLocAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-fbaed7a1), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`kisinLoc`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-4f2a9c77), [`exists_coordRetract`](44-exists_coordRetract.md#frag-9db888cb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

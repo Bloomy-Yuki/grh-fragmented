@@ -41,15 +41,15 @@ content_hash: 0dba8a10dc52
 **Depends on:**
 - [`depthWeight`, `depth`, `volumeExponent`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-6b03706e) · `src/New/Spanning/Frames/Levels.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`measurable_depth`](07-depth_ne_zero-and-5-more.md#frag-ef305d8a)
 - [`invDepthWeight`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-98fb2ab0) · `src/New/Spanning/Frames/Correlations.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`measurableSet_isNear`](../Correlations.lean/11-measurableSet_isNear.md#frag-6021acb1) · `src/New/Spanning/Frames/Correlations.lean`
 - [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
-- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
 - [`FreeIndex`, `orthonormalPart`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c) · `src/New/Spanning/Frames/Levels.lean`
 - [`IsOrthogonalBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa) · `src/New/Spanning/Frames/Lengths.lean`
@@ -74,7 +74,7 @@ TODO(agent): one line saying what this block is.
     ∏ a : Fin 𝔰.ϱ with a.val < j, (F.depth a r.1 r.2)⁻¹ ^ F.volumeExponent
   exact measurable_prod _ fun a _ ↦ (F.measurable_depth (a := a)).inv.pow_const _
 ```
-<sub>`frag:ee4f7cfe` · L258–262 · uses [`depthWeight`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-6b03706e), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`volumeExponent`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b78ea115), [`measurable_depth`](07-depth_ne_zero-and-5-more.md#frag-ef305d8a)</sub>
+<sub>`frag:ee4f7cfe` · L258–262 · uses [`depthWeight`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-6b03706e), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`volumeExponent`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b78ea115), [`measurable_depth`](07-depth_ne_zero-and-5-more.md#frag-ef305d8a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +101,7 @@ lemma PlaceData.measurable_invDepthWeight : Measurable (F.invDepthWeight j x) :=
 
 end New.Floors
 ```
-<sub>`frag:77228d87` · L265–271 · uses [`invDepthWeight`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-98fb2ab0), [`measurableSet_isNear`](../Correlations.lean/11-measurableSet_isNear.md#frag-6021acb1)</sub>
+<sub>`frag:77228d87` · L265–271 · uses [`invDepthWeight`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-98fb2ab0), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`measurableSet_isNear`](../Correlations.lean/11-measurableSet_isNear.md#frag-6021acb1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,6 +36,7 @@ content_hash: 3170f4f8cc2a
 **Source:** [`src/Lib/Cohomology/LerayHirsch.lean` L101–110](../../../../../src/Lib/Cohomology/LerayHirsch.lean#L101-L110) · **File overview:** [LerayHirsch.lean](README.md)
 
 **Depends on:**
+- [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
@@ -65,7 +66,7 @@ def degreeTrunc (d : I → ℕ) (n : ℕ) :=
   (finsuppLequivDFinsupp (M := TotalH S G) ℤ).symm.conj
     (DFinsupp.mapRange.linearMap fun i ↦ lmap fun m ↦ if m + d i < n then .id else 0)
 ```
-<sub>`frag:b4335ecd` · L101–110 · uses [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2)</sub>
+<sub>`frag:b4335ecd` · L101–110 · uses [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

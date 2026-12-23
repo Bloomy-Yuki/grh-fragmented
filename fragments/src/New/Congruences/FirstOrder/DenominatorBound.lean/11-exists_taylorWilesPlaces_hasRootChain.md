@@ -70,6 +70,7 @@ content_hash: 9709ba1e9cac
 - [`IsWeakLift`](05-IsWeakLift.md#frag-8a3d8a77)
 - [`New.Patching.HasRootChain`](../../../../Lib/LocalGL/SphericalChainLemma.lean/02-New.Patching.HasRootChain.md#frag-ab7bdb66) · `src/Lib/LocalGL/SphericalChainLemma.lean`
 - [`normalizingAvatar`](../../GaloisRepresentations/SelmerHypotheses.lean/30-normalizingAvatar.md#frag-64b00f7f) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`MonoidHom.IsGeneratorModKer`](../../../../Lib/General/Topology.lean/07-MonoidHom.IsGeneratorModKer.md#frag-3ee23227) · `src/Lib/General/Topology.lean`
 - [`cyclotomicInv`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-9ab393c2) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`FrobeniusDatum`](../../../../Lib/GaloisRep/Main/Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`mostFrobeniiAt`](../../../../Lib/GaloisRep/Main/Defs.lean/09-mostFrobeniiAt.md#frag-c2b59a0c) · `src/Lib/GaloisRep/Main/Defs.lean`
@@ -144,7 +145,7 @@ lemma exists_taylorWilesPlaces_hasRootChain {P : Parameters} {D : Data P} {ℓ :
         HasRootChain (x.val.heckePolyAt (Q.place j)) ((e j).map (algebraMap EllAdicIntegers ℂ))
           (Q.place j).q (ιℓ.symm (normalizingAvatar O (Q.frobData j).frob).val)⁻¹ O.rankDiff := by
 ```
-<sub>`frag:8759a1a6` · L296–345 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) +29 more</sub>
+<sub>`frag:8759a1a6` · L296–345 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) +30 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

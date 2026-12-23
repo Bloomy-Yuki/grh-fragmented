@@ -54,6 +54,7 @@ content_hash: aeed8ba17ff4
 - [`adeleMap_star`, `adeleMap_injective`](../../../Adelic/Adeles/Basic.lean/82-adeleMap_mem_O-and-4-more.md#frag-68cd9bd4) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`mem_range_algebraMap_of_fixed_of_prime`](../../../Adelic/Landherr.lean/15-mem_range_algebraMap_of_fixed_of_prime.md#frag-8944dc74) · `src/Lib/Adelic/Landherr.lean`
+- [`embFin`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`New.twisted_trace_identity`](24-New.twisted_trace_identity.md#frag-331c7574)
@@ -129,7 +130,7 @@ TODO(agent): one line saying what this block is.
       mem_range_map _ (algebraMap E E').injective isUnit_one _ (M := M) (ext hM)
     exact ⟨γ, hγ⟩
 ```
-<sub>`frag:95edbb38` · L698–726 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`galoisGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-986e42fa), [`baseChangeGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-f36b2956), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`map`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214), [`U.hasse_principle_coboundary`](../../../Adelic/Landherr.lean/17-U.hasse_principle_coboundary.md#frag-f6a95089), [`adeleMap`](../../../Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-9d3b8de9) +8 more</sub>
+<sub>`frag:95edbb38` · L698–726 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`galoisGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-986e42fa), [`baseChangeGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-f36b2956), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`map`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214), [`U.hasse_principle_coboundary`](../../../Adelic/Landherr.lean/17-U.hasse_principle_coboundary.md#frag-f6a95089), [`adeleMap`](../../../Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-9d3b8de9) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

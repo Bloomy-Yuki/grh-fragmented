@@ -37,12 +37,15 @@ content_hash: de5a5ffc4c13
 
 **Depends on:**
 - [`EtaleChart`](05-EtaleChart.md#frag-02e7344c)
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsSquareZero`](06-IsSquareZero-and-2-more.md#frag-77c70d27)
 - [`etale_polyEval_iff`](33-etale_polyEval_iff.md#frag-3ac57bce)
 
 **Used by:**
 - [`EtaleChart.tangent_mem_range_of_jet`](../../../Cohomology/Hodge/FixedPointFormula.lean/06-EtaleChart.tangent_mem_range_of_jet.md#frag-d48e6b75) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`EtaleChart.bijective_pointMap_univPoint`](../../../Cohomology/Hodge/Site.lean/28-EtaleChart.bijective_pointMap_univPoint.md#frag-ac5d3265) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`New.Variety.exists_map_separating_class`](../../../Cohomology/PointClass/LinearIndependence.lean/19-New.Variety.exists_map_separating_class.md#frag-f5030ddd) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`IsChartCovered.pairRestrictBijective`](../../../PadicComparison/HodgeTate/Map.lean/37-IsChartCovered.pairRestrictBijective.md#frag-5ec6442a) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 
 <a id="frag-a3351909"></a>
@@ -65,7 +68,7 @@ lemma EtaleChart.lift_unique (a : EtaleChart d X) {π : B ⟶ A} (hπ : IsSquare
     etale_polyEval_iff.1 a.etale π hπ (t ≫ π) _ fun i ↦ rfl
   exact h_exists.unique ⟨h_comp, h_coord⟩ ⟨rfl, fun i ↦ rfl⟩
 ```
-<sub>`frag:a3351909` · L643–652 · uses [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`IsSquareZero`](06-IsSquareZero-and-2-more.md#frag-77c70d27), [`etale_polyEval_iff`](33-etale_polyEval_iff.md#frag-3ac57bce)</sub>
+<sub>`frag:a3351909` · L643–652 · uses [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsSquareZero`](06-IsSquareZero-and-2-more.md#frag-77c70d27), [`etale_polyEval_iff`](33-etale_polyEval_iff.md#frag-3ac57bce)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

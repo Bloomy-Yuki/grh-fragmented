@@ -43,6 +43,7 @@ content_hash: 54b5e1c43368
 - [`relFreeAb.π`, `relFreeAb`, `relFreeAb.mk`](../Basic.lean/57-abCoker-and-5-more.md#frag-9e832946) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`exact_of_app`](../Basic.lean/58-exact_of_app.md#frag-62481dd8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`isCohomEquiv_iff_subsingleton`](../../../General/Algebra/LongExactSequences.lean/24-isCohomEquiv_iff_subsingleton.md#frag-5cddf0b9) · `src/Lib/General/Algebra/LongExactSequences.lean`
 
 **Used by:**
@@ -125,7 +126,7 @@ lemma relFreeAb.isCohomEquiv_iff_subsingleton_rel (U : Subfunctor V) :
     IsCohomEquiv F (freeAb.map U.ι) ↔ ∀ n : ℕ, Subsingleton (H (relFreeAb U) F n) :=
   isCohomEquiv_iff_subsingleton (S := ⟨freeAb.map U.ι, π U, (shortExact U).1⟩) (shortExact U).2
 ```
-<sub>`frag:f5053368` · L66–70 · uses [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`H`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`relFreeAb`](../Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`isCohomEquiv_iff_subsingleton`](../../../General/Algebra/LongExactSequences.lean/24-isCohomEquiv_iff_subsingleton.md#frag-5cddf0b9), [`relFreeAb.π`](../Basic.lean/57-abCoker-and-5-more.md#frag-9e832946), [`relFreeAb.shortExact`](#frag-b2a037b4)</sub>
+<sub>`frag:f5053368` · L66–70 · uses [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`H`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`relFreeAb`](../Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`isCohomEquiv_iff_subsingleton`](../../../General/Algebra/LongExactSequences.lean/24-isCohomEquiv_iff_subsingleton.md#frag-5cddf0b9), [`relFreeAb.π`](../Basic.lean/57-abCoker-and-5-more.md#frag-9e832946), [`relFreeAb.shortExact`](#frag-b2a037b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

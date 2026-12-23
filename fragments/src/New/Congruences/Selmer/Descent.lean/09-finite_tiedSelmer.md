@@ -41,9 +41,11 @@ content_hash: 053a3c00823c
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`tiedSelmer`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-0370a5f0) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`finite_selmerModule`](../OneSystem.lean/08-finite_selmerModule.md#frag-06faf3a2) · `src/New/Congruences/Selmer/OneSystem.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_slope_totalTiedLength_lt`](18-exists_slope_totalTiedLength_lt.md#frag-c53bae90)
 <!-- /frag:links -->
 
 <a id="frag-6f686a4f"></a>
@@ -71,7 +73,7 @@ lemma finite_tiedSelmer (ha : a ∣ ℓ ^ M) (R J : Finset (FinPlace E))
   have : NeZero a := ⟨ne_zero_of_dvd_ne_zero (NeZero.ne _) ha⟩
   finite_selmerModule ha (T.isLocallyConstant M) (Finset.finite_toSet _) _
 ```
-<sub>`frag:6f686a4f` · L298–312 · uses [`PadicIntegerRing`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-0e44eed7), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`tiedSelmer`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-0370a5f0), [`finite_selmerModule`](../OneSystem.lean/08-finite_selmerModule.md#frag-06faf3a2)</sub>
+<sub>`frag:6f686a4f` · L298–312 · uses [`PadicIntegerRing`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-0e44eed7), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`tiedSelmer`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-0370a5f0), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`finite_selmerModule`](../OneSystem.lean/08-finite_selmerModule.md#frag-06faf3a2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,8 @@ content_hash: a8b8647f586a
 **Depends on:**
 - [`CharUnramifiedAt`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`AutChar.baseChange`](../../../ClassField/HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`maxCompactAt`](../SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e) · `src/Lib/Weil/Unramified/SplitHecke.lean`
@@ -47,7 +49,6 @@ content_hash: a8b8647f586a
 - [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`detOn_eq_prod`](../../MixedModel/SchwartzBruhat.lean/07-detOn_eq_prod.md#frag-15d27228) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
-- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`CharUnramifiedAt.apply_locFullIdele`](04-CharUnramifiedAt.apply_locFullIdele.md#frag-b80559ac)
 - [`New.mem_intGL_iff_det`](../../../General/LinearAlgebra/HermiteForm.lean/10-New.mem_intGL_iff_det.md#frag-0974f838) · `src/Lib/General/LinearAlgebra/HermiteForm.lean`
 - [`mem_stdLevel_iff`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-51a51d57) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -55,6 +56,8 @@ content_hash: a8b8647f586a
 **Used by:**
 - [`heckePolyOp_pairWeilTarget`](20-heckePolyOp_pairWeilTarget.md#frag-35c34830)
 - [`SiegelWeil.hasHeckePolynomial_of_apply_eq_smul_det`](26-SiegelWeil.hasHeckePolynomial_of_apply_eq_smul_det.md#frag-cc097974)
+- [`IsWeakChainDatum.liftKernel_omega_translateDatum_of_mem_maxCompactAt`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/27-IsWeakChainDatum.liftKernel_omega_translateDatum_of_mem_maxC.md#frag-15835f9f) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`liftKernel_omega_scaling`](../../../../New/UpperBound/Objects/CharactersAtLevel.lean/04-liftKernel_omega_scaling.md#frag-aa8cdbea) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-348a22e6"></a>
@@ -71,7 +74,7 @@ lemma CharUnramifiedAt.det_maxCompactAt_eq_one (ha : CharUnramifiedAt a.baseChan
     (hw : w.IsSplit) {g : Gf E n} {s : n → ℤˣ} (hg : g ∈ maxCompactAt n w) :
     a.val (detFin s g) = 1 := by
 ```
-<sub>`frag:348a22e6` · L151–154 · uses [`CharUnramifiedAt`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`AutChar.baseChange`](../../../ClassField/HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`maxCompactAt`](../SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e), [`detFin`](../../DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca)</sub>
+<sub>`frag:348a22e6` · L151–154 · uses [`CharUnramifiedAt`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`AutChar.baseChange`](../../../ClassField/HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`maxCompactAt`](../SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e), [`detFin`](../../DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +103,7 @@ TODO(agent): one line saying what this block is.
   · simp [hw]
   · simpa using hg_supp
 ```
-<sub>`frag:c2ce423a` · L156–164 · uses [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`detOn_eq_prod`](../../MixedModel/SchwartzBruhat.lean/07-detOn_eq_prod.md#frag-15d27228), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`CharUnramifiedAt.apply_locFullIdele`](04-CharUnramifiedAt.apply_locFullIdele.md#frag-b80559ac), [`New.mem_intGL_iff_det`](../../../General/LinearAlgebra/HermiteForm.lean/10-New.mem_intGL_iff_det.md#frag-0974f838), [`mem_stdLevel_iff`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-51a51d57)</sub>
+<sub>`frag:c2ce423a` · L156–164 · uses [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`detOn_eq_prod`](../../MixedModel/SchwartzBruhat.lean/07-detOn_eq_prod.md#frag-15d27228), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`CharUnramifiedAt.apply_locFullIdele`](04-CharUnramifiedAt.apply_locFullIdele.md#frag-b80559ac), [`New.mem_intGL_iff_det`](../../../General/LinearAlgebra/HermiteForm.lean/10-New.mem_intGL_iff_det.md#frag-0974f838) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

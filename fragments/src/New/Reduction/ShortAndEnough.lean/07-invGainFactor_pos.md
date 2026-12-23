@@ -37,6 +37,8 @@ The factor $c_B=\prod_l l^{-g_l}$ satisfies $c_B\gt 0$, so its logarithm can be 
 
 **Depends on:**
 - [`invGainFactor`](05-gainExponent-and-1-more.md#frag-9591e106)
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`prime_of_mem_smallNonsplitPrimes_union`](06-prime_of_mem_smallNonsplitPrimes_union.md#frag-b92a16dc)
 
 **Used by:**
@@ -56,7 +58,7 @@ Positivity of $c_B$.
 lemma invGainFactor_pos : 0 < D.invGainFactor :=
   prod_pos fun _ hl ↦ zpow_pos (mod_cast (D.prime_of_mem_smallNonsplitPrimes_union hl).pos) _
 ```
-<sub>`frag:3bbe9a49` · L117–118 · uses [`invGainFactor`](05-gainExponent-and-1-more.md#frag-9591e106), [`prime_of_mem_smallNonsplitPrimes_union`](06-prime_of_mem_smallNonsplitPrimes_union.md#frag-b92a16dc)</sub>
+<sub>`frag:3bbe9a49` · L117–118 · uses [`invGainFactor`](05-gainExponent-and-1-more.md#frag-9591e106), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`prime_of_mem_smallNonsplitPrimes_union`](06-prime_of_mem_smallNonsplitPrimes_union.md#frag-b92a16dc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

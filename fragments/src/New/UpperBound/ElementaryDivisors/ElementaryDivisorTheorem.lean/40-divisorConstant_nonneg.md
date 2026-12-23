@@ -38,6 +38,7 @@ content_hash: 51d5184e771e
 
 **Depends on:**
 - [`New.FrobeniusCycle.divisorConstant`](../Depth.lean/28-New.FrobeniusCycle.divisorConstant.md#frag-56556e82) · `src/New/UpperBound/ElementaryDivisors/Depth.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
 - [`exists_colengthDvd_range_pairingMap_mul_edgeRestriction`](45-exists_colengthDvd_range_pairingMap_mul_edgeRestriction.md#frag-3b06e852)
@@ -60,7 +61,7 @@ lemma divisorConstant_nonneg (k n r : ℕ) : 0 ≤ T.divisorConstant k n r := by
   rw [divisorConstant]
   positivity
 ```
-<sub>`frag:8c7e82c5` · L933–939 · uses [`New.FrobeniusCycle.divisorConstant`](../Depth.lean/28-New.FrobeniusCycle.divisorConstant.md#frag-56556e82)</sub>
+<sub>`frag:8c7e82c5` · L933–939 · uses [`New.FrobeniusCycle.divisorConstant`](../Depth.lean/28-New.FrobeniusCycle.divisorConstant.md#frag-56556e82), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

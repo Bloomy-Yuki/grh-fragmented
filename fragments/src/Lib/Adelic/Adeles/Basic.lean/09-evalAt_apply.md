@@ -36,7 +36,7 @@ content_hash: 1b49fcf04afd
 **Source:** [`src/Lib/Adelic/Adeles/Basic.lean` L190–190](../../../../../../src/Lib/Adelic/Adeles/Basic.lean#L190-L190) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9)
+- [`𝔸f`, `FinPlace`](03-instance-priority-and-9-more.md#frag-920b21c9)
 - [`evalAt`](08-evalAt.md#frag-f93e6d91)
 
 **Used by:**
@@ -75,7 +75,7 @@ content_hash: 1b49fcf04afd
 ```lean4
 @[simp] lemma evalAt_apply (x : 𝔸f E) : evalAt w x = x w := rfl
 ```
-<sub>`frag:97aeba03` · L190–190 · uses [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9), [`evalAt`](08-evalAt.md#frag-f93e6d91)</sub>
+<sub>`frag:97aeba03` · L190–190 · uses [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9), [`evalAt`](08-evalAt.md#frag-f93e6d91), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

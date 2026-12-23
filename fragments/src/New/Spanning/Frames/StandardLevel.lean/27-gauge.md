@@ -39,6 +39,11 @@ content_hash: 3c0217b0869f
 **Depends on:**
 - [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`IntegralPlace.IsLargeLatticeData`](08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7)
 - [`two_le_two_div_modulus`, `closePairs_eq`, `inv_modulus_pow_le`](19-closePairs_eq-and-2-more.md#frag-4d52435f)
 - [`data_normalised`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/04-data_normalised.md#frag-16cfb7c2) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`HasMatrixSize`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-3c0c0ae6) · `src/New/Spanning/Frames/Lengths.lean`
@@ -139,7 +144,7 @@ def gauge (α : Aˣ := 1) (hα : α.1 ∈ integers := by simp)
                      (h.idealZeta_mul_inv_modulus_pow_le hα (by simp only [blockRank]; nlinarith))⟩
   exists_commonBound _ hx _ hz := h.exists_isCommonBound hα (fun _ ↦ rfl) hx hz
 ```
-<sub>`frag:ab3f11ea` · L741–797 · uses [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`two_le_two_div_modulus`](19-closePairs_eq-and-2-more.md#frag-4d52435f), [`data_normalised`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/04-data_normalised.md#frag-16cfb7c2), [`HasMatrixSize`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-3c0c0ae6), [`unitaryLevel`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f), [`mem_intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4), [`closePairs_eq`](19-closePairs_eq-and-2-more.md#frag-2fdb3c26) +7 more</sub>
+<sub>`frag:ab3f11ea` · L741–797 · uses [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`IntegralPlace.IsLargeLatticeData`](08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7), [`two_le_two_div_modulus`](19-closePairs_eq-and-2-more.md#frag-4d52435f) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,10 +40,11 @@ content_hash: 4f46e4ebb4a0
 - [`ResidueGL`, `latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`FrameVector`, `vectorFixer`](../Climbing.lean/05-actionAt-and-2-more.md#frag-a9c44441) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`Shape.k`, `Shape.n`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Shape.Form.frameGram`, `frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`b_pos`](../Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-9c6ea7b9) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`card_resField_eq_levelPrime`](../Climbing.lean/29-classSum_sourceLevel_eq_sum-and-1-more.md#frag-7194e462) · `src/New/Spanning/Unfolding/Climbing.lean`
-- [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`mul_inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/08-signMatrix_one-and-3-more.md#frag-aa24ced3) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -88,7 +89,7 @@ lemma sum_leadingMinor_eq_zero_le [S.IsAdmissible] {V : Type*} [NormedAddCommGro
         (s.val 0 w).val) l.castSucc = 0, β s.val ≤
       3 * (∑ s : Γ, β s.val) / S.b ^ 10 := by
 ```
-<sub>`frag:17ae239f` · L344–362 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`FrameVector`](../Climbing.lean/05-actionAt-and-2-more.md#frag-a9c44441), [`vectorFixer`](../Climbing.lean/05-actionAt-and-2-more.md#frag-d7a5d1a5), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
+<sub>`frag:17ae239f` · L344–362 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`FrameVector`](../Climbing.lean/05-actionAt-and-2-more.md#frag-a9c44441), [`vectorFixer`](../Climbing.lean/05-actionAt-and-2-more.md#frag-d7a5d1a5), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -158,7 +159,7 @@ TODO(agent): one line saying what this block is.
       grw [h_card, Fintype.card_fin, Fin.val_castSucc, levelPrime_pow_mul_sqrt_le]
     _ = 3 * total := by field
 ```
-<sub>`frag:017153d7` · L364–413 · uses [`b_pos`](../Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-9c6ea7b9), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`card_resField_eq_levelPrime`](../Climbing.lean/29-classSum_sourceLevel_eq_sum-and-1-more.md#frag-7194e462), [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) +10 more</sub>
+<sub>`frag:017153d7` · L364–413 · uses [`b_pos`](../Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-9c6ea7b9), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`card_resField_eq_levelPrime`](../Climbing.lean/29-classSum_sourceLevel_eq_sum-and-1-more.md#frag-7194e462), [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,11 +36,13 @@ content_hash: 34fe19a62c67
 **Source:** [`src/Lib/Weil/Construction/AdelicRepresentation.lean` L1163–1179](../../../../../../src/Lib/Weil/Construction/AdelicRepresentation.lean#L1163-L1179) · **File overview:** [AdelicRepresentation.lean](README.md)
 
 **Depends on:**
-- [`dataInner`, `ϱ`](12-S-and-9-more.md#frag-9e32be34)
+- [`dataInner`, `𝒮`, `ϱ`](12-S-and-9-more.md#frag-9e32be34)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`θ`](42-rawTheta-and-1-more.md#frag-c3612c81)
 - [`isThetaFunctional_rawTheta`](44-isThetaFunctional_rawTheta.md#frag-26cc048f)
 - [`theta_eq_rawTheta`](43-theta_eq_rawTheta.md#frag-47b02952)
+- [`hasSum_modelInner`](31-hasSum_modelInner.md#frag-c7141ac4)
 
 **Used by:**
 - [`exists_norm_modKernel_sub_fockInner_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/12-exists_norm_modKernel_sub_fockInner_le.md#frag-929f4556) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
@@ -74,7 +76,7 @@ end New.Space
 
 end
 ```
-<sub>`frag:8af38050` · L1163–1179 · uses [`dataInner`](12-S-and-9-more.md#frag-9e32be34), [`ϱ`](12-S-and-9-more.md#frag-7b9909aa), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`θ`](42-rawTheta-and-1-more.md#frag-c3612c81), [`isThetaFunctional_rawTheta`](44-isThetaFunctional_rawTheta.md#frag-26cc048f), [`theta_eq_rawTheta`](43-theta_eq_rawTheta.md#frag-47b02952)</sub>
+<sub>`frag:8af38050` · L1163–1179 · uses [`dataInner`](12-S-and-9-more.md#frag-9e32be34), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](12-S-and-9-more.md#frag-e09bc767), [`ϱ`](12-S-and-9-more.md#frag-7b9909aa), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`θ`](42-rawTheta-and-1-more.md#frag-c3612c81), [`isThetaFunctional_rawTheta`](44-isThetaFunctional_rawTheta.md#frag-26cc048f), [`theta_eq_rawTheta`](43-theta_eq_rawTheta.md#frag-47b02952) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

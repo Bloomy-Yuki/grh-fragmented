@@ -46,6 +46,8 @@ content_hash: 1cc9adf80e16
 - [`Coeffs`](06-Coeffs.md#frag-44653798)
 - [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7)
 - [`Letter`, `letterFrob`](05-Letter-and-5-more.md#frag-4adbc929)
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`New.Lift.DiagTensor`](../../ArtinSchreierSequence.lean/07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 - [`overZp`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`WittCFlat`, `Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -53,7 +55,7 @@ content_hash: 1cc9adf80e16
 - [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 
 **Used by:**
-- [`phi_pow_smul_mem_letterPart_iff`](26-gal_smul_mem_letterPart-and-3-more.md#frag-7d330a88)
+- [`phi_pow_smul_mem_letterPart_iff`, `gal_smul_mem_letterPart`, `frobEUnit_pow_smul`](26-gal_smul_mem_letterPart-and-3-more.md#frag-7d330a88)
 - [`smul_sub_mem_withOrders_of_stdOrders_one`](../../../../New/Congruences/Lifting/CupProductBound.lean/31-smul_sub_mem_withOrders_of_stdOrders_one.md#frag-1587d088) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`Letter.IsNearestCut`](../../../../New/Congruences/Lifting/CutExponentBounds.lean/02-Letter.IsNearestCut.md#frag-06a83655) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
 - [`Letter.HasSignBefore`](../../../../New/Congruences/Lifting/CutExponentBounds.lean/03-Letter.HasSignBefore.md#frag-4090b213) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
@@ -163,7 +165,7 @@ content_hash: 1cc9adf80e16
 - [`letterProj_mem_stdOrdersPart`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/19-letterProj_mem_stdOrdersPart.md#frag-0eb1b0ac) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`frobEUnit_pow_smul_mem_frobKisinAinf_one`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/20-frobEUnit_pow_smul_mem_frobKisinAinf_one.md#frag-f281541f) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`JumpLattice.shiftedStdOrders`, `JumpLattice.constantsModE`](../../../../New/Congruences/Lifting/LongGap.lean/02-JumpLattice.shiftedStdOrders-and-1-more.md#frag-3abb55e6) · `src/New/Congruences/Lifting/LongGap.lean`
-- [`JumpLattice.shiftedStdOrders_zero`, `JumpLattice.mem_withOrders_shiftedStdOrders_of_le`](../../../../New/Congruences/Lifting/LongGap.lean/03-JumpLattice.mem_withOrders_shiftedStdOrders_of_le-and-2-more.md#frag-1d94dc54) · `src/New/Congruences/Lifting/LongGap.lean`
+- [`JumpLattice.shiftedStdOrders_zero`, `JumpLattice.mem_withOrders_shiftedStdOrders_of_le`, `JumpLattice.frobEUnit_zpow_smul_mem_withOrders_shiftedStdOrders`](../../../../New/Congruences/Lifting/LongGap.lean/03-JumpLattice.mem_withOrders_shiftedStdOrders_of_le-and-2-more.md#frag-1d94dc54) · `src/New/Congruences/Lifting/LongGap.lean`
 - [`JumpLattice.mem_withOrders_of_expansion_mem`](../../../../New/Congruences/Lifting/LongGap.lean/07-JumpLattice.mem_withOrders_of_expansion_mem.md#frag-1ac875f5) · `src/New/Congruences/Lifting/LongGap.lean`
 - [`JumpLattice.letterProj_mem_constantsModE`](../../../../New/Congruences/Lifting/LongGap.lean/08-JumpLattice.letterProj_mem_constantsModE.md#frag-3e99f371) · `src/New/Congruences/Lifting/LongGap.lean`
 - [`PairingSide.projTrivial_coeff_sub_mem_withOrders`](../../../../New/Congruences/Lifting/LongGap.lean/13-PairingSide.projTrivial_coeff_sub_mem_withOrders.md#frag-c4385c14) · `src/New/Congruences/Lifting/LongGap.lean`
@@ -193,6 +195,7 @@ content_hash: 1cc9adf80e16
 - [`apply_sum_sub_coord₀_smul_eq_zero_of_mem_crysForms`](../FrameTheorem.lean/40-apply_sum_sub_coord0_smul_eq_zero_of_mem_crysForms.md#frag-6152c963) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`mem_kisinModule_iff_crysForms`](../FrameTheorem.lean/41-mem_kisinModule_iff_crysForms.md#frag-d418901b) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`pow_smul_gal_sub_mem_span_of_dvd`](../FrameTheorem.lean/42-pow_smul_gal_sub_mem_span_of_dvd.md#frag-57855bf9) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`smul_mem_kisinAinf`](../FrameTheorem.lean/44-smul_mem_kisinAinf.md#frag-77186773) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`frobGroup_smul_smul`](10-frobGroup_smul_smul.md#frag-3b4cd8af)
 - [`semilinearAct`, `kisinAinf`, `crysForms`](11-semilinearAct-and-2-more.md#frag-43964940)
 - [`valueFieldPoints`](12-valueFieldPoints.md#frag-ee0a8f78)
@@ -200,21 +203,35 @@ content_hash: 1cc9adf80e16
 - [`fracSpan`, `formsOfType`](14-formsOfType-and-3-more.md#frag-e6eeb749)
 - [`valueAt`](15-valueAt.md#frag-4ebf202c)
 - [`Hom.wittMap_smul`, `wittMap_mem_ainfLattice`, `Hom.comp_wittMap_mem_forms`](16-Hom.wittMap_smul-and-2-more.md#frag-f8f288dd)
-- [`Hom.wittMap_letterProj`](20-mem_letterPart_iff_mulZeta-and-2-more.md#frag-09f509d6)
+- [`Hom.wittMap_mem_kisinAinf`](17-Hom.wittMap_mem_kisinAinf.md#frag-d0c5b5a9)
+- [`Hom.wittMap_mem_kisinModule`, `Hom.wittMap_mem_frobKisinAinf`](18-Hom.wittMap_mem_kisinModule-and-1-more.md#frag-2d3957c8)
+- [`mem_letterPart_iff_mulZeta`, `smul_eq_val_smul`, `Hom.wittMap_letterProj`](20-mem_letterPart_iff_mulZeta-and-2-more.md#frag-20e36447)
 - [`smul_letterProj`](21-smul_letterProj.md#frag-1617aa80)
 - [`gal_smul_letterProj`](22-gal_smul_letterProj.md#frag-59350947)
-- [`letterProj_mem_letterPart`](24-letterProj_mem_letterPart.md#frag-aafaf8e9)
+- [`letterProj_mem_letterPart`](24-letterProj_mem_letterPart.md#frag-0748b9b6)
+- [`mem_letterPart_iff_letterProj`](25-mem_letterPart_iff_letterProj.md#frag-43ebac39)
+- [`zTauUnit_smul`, `frobEUnit_smul`](28-zTauUnit_smul-and-1-more.md#frag-4e7f38c7)
+- [`apply_eq_of_mem_fracSpan`](31-apply_eq_of_mem_fracSpan.md#frag-0e3b017f)
+- [`form_gal_smul`](34-form_gal_smul.md#frag-b8271dca)
+- [`smul_mem_ainfLattice`](35-smul_mem_ainfLattice.md#frag-726cfd43)
+- [`smul_mem_fracSpan`](36-smul_mem_fracSpan.md#frag-c96249dc)
 - [`valueAt_frobEUnit_zpow_smul`](37-valueAt_frobEUnit_zpow_smul.md#frag-85e013ab)
 - [`valueAt_comp_wittMap`](40-valueAt_comp_wittMap.md#frag-1fe97e37)
 - [`sum_letterProj`](41-sum_letterProj.md#frag-cd4a36be)
-- [`valueAt_def`](../../../../New/Congruences/Lifting/ExponentLattices.lean/15-valueAt_def-and-5-more.md#frag-125776a7) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`valueAt_def`, `valueAt_zero`, `mem_kisinLocAinf_of_smul_of_dvd_frobE`, `frobE_smul_mem_kisinLocAinf_iff`, `mem_kisinLocAinf_of_mem_kisinLoc`](../../../../New/Congruences/Lifting/ExponentLattices.lean/15-valueAt_def-and-5-more.md#frag-125776a7) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`kisinLoc_induction`](../../../../New/Congruences/Lifting/ExponentLattices.lean/16-kisinLoc_induction.md#frag-2cb59156) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`frobEUnit_zpow_smul_mem_kisinLoc_iff`](../../../../New/Congruences/Lifting/ExponentLattices.lean/17-frobEUnit_zpow_smul_mem_kisinLoc_iff.md#frag-1e1609ed) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`frobEUnit_zpow_smul_mem_kisinLoc_iff`](../../../../New/Congruences/Lifting/ExponentLattices.lean/17-frobEUnit_zpow_smul_mem_kisinLoc_iff.md#frag-1e7da7e6) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`Hom.wittMap_mem_kisinLocAinf`](../../../../New/Congruences/Lifting/ExponentLattices.lean/18-Hom.wittMap_mem_kisinLocAinf.md#frag-8c487916) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`Hom.wittMap_mem_kisinLoc`](../../../../New/Congruences/Lifting/ExponentLattices.lean/19-Hom.wittMap_mem_kisinLoc.md#frag-2347337f) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`galMonoid_smul_mem_kisinLocAinf`](../../../../New/Congruences/Lifting/ExponentLattices.lean/21-galMonoid_smul_mem_kisinLocAinf.md#frag-b03fc2d3) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`galMonoid_smul_mem_kisinAinf`](../../../../New/Congruences/Lifting/ExponentLattices.lean/20-galMonoid_smul_mem_kisinAinf-and-1-more.md#frag-78821af9) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`galMonoid_smul_mem_kisinLocAinf`](../../../../New/Congruences/Lifting/ExponentLattices.lean/21-galMonoid_smul_mem_kisinLocAinf.md#frag-c4b2053f) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`mem_withOrders_of_smul`](../../../../New/Congruences/Lifting/ExponentLattices.lean/27-mem_withOrders_of_smul.md#frag-f085f4c7) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`frobEUnit_zpow_smul_mem_withOrders_add`](../../../../New/Congruences/Lifting/ExponentLattices.lean/28-frobEUnit_zpow_smul_mem_withOrders_add.md#frag-d97e606f) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`frobEUnit_zpow_smul_mem_withOrders_add_iff`](../../../../New/Congruences/Lifting/ExponentLattices.lean/30-frobEUnit_zpow_smul_mem_withOrders_add_iff.md#frag-fc193a15) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`prod_frobEUnit_zpow_smul_mem_withOrders_add_iff`](../../../../New/Congruences/Lifting/ExponentLattices.lean/31-prod_frobEUnit_zpow_smul_mem_withOrders_add_iff.md#frag-d18d07cf) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`prod_frobEUnit_zpow_smul_mem_kisinLoc_iff`](../../../../New/Congruences/Lifting/ExponentLattices.lean/32-prod_frobEUnit_zpow_smul_mem_kisinLoc_iff-and-1-more.md#frag-68a896d9) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`valueAt_smul_sub`](../../../../New/Congruences/Lifting/ExponentLattices.lean/33-valueAt_smul_sub.md#frag-c67b9658) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`smul_sub_mem_withOrders`](../../../../New/Congruences/Lifting/ExponentLattices.lean/34-smul_sub_mem_withOrders.md#frag-4f44d5d4) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`exists_zTau_smul_eq_smul_sub`](../../../../New/Congruences/Lifting/ExponentLattices.lean/36-exists_zTau_smul_eq_smul_sub.md#frag-fa1ad501) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`zTauUnit_inv_smul_sub_mem_kisinLocAinf`](../../../../New/Congruences/Lifting/ExponentLattices.lean/37-zTauUnit_inv_smul_sub_mem_kisinLocAinf.md#frag-9d4d394b) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`frobEUnit_pow_smul_phi_smul_mem_kisinModule`](../../../../New/Congruences/Lifting/ExponentLattices.lean/38-frobEUnit_pow_smul_phi_smul_mem_kisinModule.md#frag-518d8ca5) · `src/New/Congruences/Lifting/ExponentLattices.lean`
@@ -228,7 +245,9 @@ content_hash: 1cc9adf80e16
 - [`coordRetract_sum`](../../../../New/Congruences/Lifting/ExponentLattices.lean/47-coordRetract_sum.md#frag-eef5772d) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`coordRetract_of_mem_kisinLoc`](../../../../New/Congruences/Lifting/ExponentLattices.lean/48-coordRetract_of_mem_kisinLoc.md#frag-c5b6d0c5) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`zTauUnit_inv_smul_sub_mem_withOrders`](../../../../New/Congruences/Lifting/ExponentLattices.lean/51-zTauUnit_inv_smul_sub_mem_withOrders.md#frag-b8a07429) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`instance : Module ℤ_[p] L.kisinLoc`, `invariantsMod`](../../../../New/Congruences/Lifting/ExponentLattices.lean/52-instance-Module-Z_-p-L.kisinLoc-and-2-more.md#frag-ba091fe5) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`instance : Module ℤ_[p] L.kisinLoc`, `locKisinPart`, `invariantsMod`](../../../../New/Congruences/Lifting/ExponentLattices.lean/52-instance-Module-Z_-p-L.kisinLoc-and-2-more.md#frag-ba091fe5) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`exists_valueAt_sub_mem_hodgeFil`](../../../../New/Congruences/Lifting/ExponentLattices.lean/55-improvedOrders_le-and-4-more.md#frag-f50bc783) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`valueAt_smul_sub_mem_hodgeFil_of_sub_const_mem`](../../../../New/Congruences/Lifting/ExponentLattices.lean/56-valueAt_smul_sub_mem_hodgeFil_of_sub_const_mem.md#frag-c19d3809) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`mem_withOrders_improvedOrders`](../../../../New/Congruences/Lifting/ExponentLattices.lean/58-mem_withOrders_improvedOrders.md#frag-c942aa2f) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`depthStepOperator`](../../../../New/Congruences/Lifting/ExponentLattices.lean/61-depthStepOperator.md#frag-a73945a4) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`depthStepOperator_apply`, `depthStepOperator_singleton`](../../../../New/Congruences/Lifting/ExponentLattices.lean/62-depthStepOperator_apply-and-1-more.md#frag-508da1ea) · `src/New/Congruences/Lifting/ExponentLattices.lean`
@@ -238,21 +257,24 @@ content_hash: 1cc9adf80e16
 - [`wittPairing`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/02-wittPairing-and-1-more.md#frag-35113145) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`wittPairing_letterProj_left`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/03-wittPairing_letterProj_left.md#frag-2a8620db) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`wittPairing_mem_saturateBy`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/04-wittPairing_mem_saturateBy.md#frag-5e0efcb8) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`apply_mem_hodgeFil_of_forall_formsOfType`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/06-apply_mem_hodgeFil_of_forall_formsOfType.md#frag-dad5add4) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`valueAt_coordRetract_sub_mem_hodgeFil`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/07-valueAt_coordRetract_sub_mem_hodgeFil.md#frag-12c4935e) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`apply_phi_pow_succ_smul_mem_hodgeFil_zero`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/10-apply_phi_pow_succ_smul_mem_hodgeFil_zero.md#frag-63895902) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`mem_stdOrdersPart_iff`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/15-mem_stdOrdersPart_iff.md#frag-94508d0d) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`apply_smul_wittPairing_mem_hodgeFil`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/21-apply_smul_wittPairing_mem_hodgeFil.md#frag-87b3d39d) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`wittPairing_mem_ainfLattice`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/22-wittPairing_mem_ainfLattice.md#frag-a06d4dee) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`wittPairing_mem_kisinAinf`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/23-wittPairing_mem_kisinAinf.md#frag-5a92c3cf) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`JumpLattice.wittFq_smul_mem_constantsModE`](../../../../New/Congruences/Lifting/LongGap.lean/04-JumpLattice.wittFq_smul_mem_constantsModE.md#frag-62d6e99e) · `src/New/Congruences/Lifting/LongGap.lean`
+- [`JumpLattice.Hom.wittMap_mem_constantsModE`, `JumpLattice.frobEUnit_zero_smul`](../../../../New/Congruences/Lifting/LongGap.lean/05-JumpLattice.Hom.wittMap_mem_constantsModE-and-1-more.md#frag-a0377e38) · `src/New/Congruences/Lifting/LongGap.lean`
 - [`JumpLattice.exists_taylor_expansion_of_mem_stdOrdersPart`](../../../../New/Congruences/Lifting/LongGap.lean/10-JumpLattice.exists_taylor_expansion_of_mem_stdOrdersPart.md#frag-87e43bbf) · `src/New/Congruences/Lifting/LongGap.lean`
+- [`JumpLattice.frobEUnit_zpow_natCast_smul`](../../../../New/Congruences/Lifting/LongGap.lean/11-JumpLattice.frobEUnit_zpow_natCast_smul.md#frag-3b114dfe) · `src/New/Congruences/Lifting/LongGap.lean`
 - [`JumpLattice.exists_isMonicOfDegree_aeval_smul_mem`](../../../../New/Congruences/Lifting/LongGap.lean/12-JumpLattice.exists_isMonicOfDegree_aeval_smul_mem.md#frag-118ccd46) · `src/New/Congruences/Lifting/LongGap.lean`
+- [`z_smul_map_mem_smallPart`](../../../../New/Congruences/Lifting/SafeMoves.lean/04-z_smul_map_mem_smallPart.md#frag-028f4ab5) · `src/New/Congruences/Lifting/SafeMoves.lean`
 - [`JumpLattice.mem_withOrders_raisedOrdersAtZero_of_gap`](../../../../New/Congruences/Lifting/SidePoints.lean/10-JumpLattice.mem_withOrders_raisedOrdersAtZero_of_gap.md#frag-fe3f5544) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`ainfLattice_eq_range_latticeVec`](../FrameTheorem.lean/06-ainfLattice_eq_range_latticeVec.md#frag-b90fd7e0) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`n_mem_kisinAinf`](../FrameTheorem.lean/17-n_mem_kisinAinf.md#frag-03f4b27b) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`smul_mem_kisinAinf`](../FrameTheorem.lean/44-smul_mem_kisinAinf.md#frag-da95811f) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`Hom.wittMap_mem_kisinAinf`](17-Hom.wittMap_mem_kisinAinf.md#frag-c028317c)
 - [`ainfLattice_eq_span_basis`](30-ainfLattice_eq_span_basis.md#frag-025b4596)
-- [`smul_mem_ainfLattice`](35-smul_mem_ainfLattice.md#frag-726cfd43)
 - [`mk_one_mem_ainfLattice`, `letterProj_mk_mem_ainfLattice`](38-mk_one_mem_ainfLattice-and-1-more.md#frag-e1f4becf)
-- [`apply_mem_hodgeFil_of_forall_formsOfType`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/06-apply_mem_hodgeFil_of_forall_formsOfType.md#frag-ce9ee5c5) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`exists_functional_extend`](../FrameTheorem.lean/02-exists_functional_extend.md#frag-97396090) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`equivariant_iff_basisValues`](../FrameTheorem.lean/03-equivariant_iff_basisValues.md#frag-f8e63c00) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`mem_forms_iff`](../FrameTheorem.lean/13-mem_forms_iff.md#frag-4bcf2425) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
@@ -260,18 +282,13 @@ content_hash: 1cc9adf80e16
 - [`frobE_pow_smul_apply_comb`](../FrameTheorem.lean/15-frobE_pow_smul_apply_comb.md#frag-692a693f) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`frobE_pow_mul_apply_smul_n`](../FrameTheorem.lean/16-frobE_pow_mul_apply_smul_n.md#frag-78ae0db1) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms`](../FrameTheorem.lean/19-phiInvToBdR_frobE_pow_mul_mem_of_forall_crysForms.md#frag-564de797) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`basisValues`](29-basisValues.md#frag-6774cb58)
-- [`apply_eq_of_mem_fracSpan`](31-apply_eq_of_mem_fracSpan.md#frag-0e3b017f)
-- [`conjForm`](33-conjForm.md#frag-98acc4de)
-- [`exists_valueAt_sub_mem_hodgeFil`](../../../../New/Congruences/Lifting/ExponentLattices.lean/55-improvedOrders_le-and-4-more.md#frag-f50bc783) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`valueAt_smul_sub_mem_hodgeFil_of_sub_const_mem`](../../../../New/Congruences/Lifting/ExponentLattices.lean/56-valueAt_smul_sub_mem_hodgeFil_of_sub_const_mem.md#frag-c19d3809) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`ShiftsHodgeFil`, `RespectsGaloisAction`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/05-shiftedOrders-and-2-more.md#frag-e08f8d01) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`conjForm_mem_forms`](../FrameTheorem.lean/43-conjForm_mem_forms.md#frag-e56ccf65) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`form_gal_smul`](34-form_gal_smul.md#frag-b8271dca)
+- [`basisValues`](29-basisValues.md#frag-6774cb58)
+- [`conjForm`](33-conjForm.md#frag-98acc4de)
 - [`comp_letterProj_mem_forms`](39-comp_letterProj_mem_forms.md#frag-f17892bd)
-- [`exists_valueAt_sub_mem_hodgeFil_succ`](../../../../New/Congruences/Lifting/ExponentLattices.lean/64-exists_valueAt_sub_mem_hodgeFil_succ.md#frag-5a68ef03) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`ShiftsHodgeFil`, `RespectsGaloisAction`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/05-shiftedOrders-and-2-more.md#frag-e08f8d01) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`valueAt_coordRetract_mem_hodgeFil`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/08-valueAt_coordRetract_mem_hodgeFil.md#frag-decb5717) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`apply_phi_pow_succ_smul_mem_hodgeFil_zero`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/10-apply_phi_pow_succ_smul_mem_hodgeFil_zero.md#frag-63895902) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`exists_valueAt_sub_mem_hodgeFil_succ`](../../../../New/Congruences/Lifting/ExponentLattices.lean/64-exists_valueAt_sub_mem_hodgeFil_succ.md#frag-5a68ef03) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 <!-- /frag:links -->
 
 <a id="frag-acb11705"></a>
@@ -290,7 +307,7 @@ permutation x ↦ x^p, so that φ^a sends its Teichmüller lift to that of i. -/
 @[simp]
 abbrev Letter.stepBack : Letter := (k.letterFrob ^ a)⁻¹ i
 ```
-<sub>`frag:acb11705` · L204–209 · uses [`Coeffs`](06-Coeffs.md#frag-44653798), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Letter`](05-Letter-and-5-more.md#frag-4adbc929), [`letterFrob`](05-Letter-and-5-more.md#frag-880bf157)</sub>
+<sub>`frag:acb11705` · L204–209 · uses [`Coeffs`](06-Coeffs.md#frag-44653798), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Letter`](05-Letter-and-5-more.md#frag-4adbc929), [`letterFrob`](05-Letter-and-5-more.md#frag-880bf157), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -340,7 +357,7 @@ namespace JumpLattice
 /-- The module W(C^♭)⊗L for the lattice underlying L. -/
 abbrev Ambient : Type := DiagTensor (Rep.of (overZp L.ρ))
 ```
-<sub>`frag:b665d1a4` · L218–223 · uses [`New.Lift.DiagTensor`](../../ArtinSchreierSequence.lean/07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c), [`overZp`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500)</sub>
+<sub>`frag:b665d1a4` · L218–223 · uses [`New.Lift.DiagTensor`](../../ArtinSchreierSequence.lean/07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c), [`overZp`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -364,7 +381,7 @@ obtained by extension of scalars. -/
 abbrev wittMap (F : L.Carrier →ₗ[O] L'.Carrier) : L.Ambient →ₗ[WittCFlat] L'.Ambient :=
   DiagTensor.map F
 ```
-<sub>`frag:75cd5fbc` · L226–229 · uses [`Ambient`](#frag-b665d1a4), [`WittCFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`map`](../../ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-2ae263bf)</sub>
+<sub>`frag:75cd5fbc` · L226–229 · uses [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`Ambient`](#frag-b665d1a4), [`WittCFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`map`](../../ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-2ae263bf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -386,7 +403,7 @@ TODO(agent): one line saying what this block is.
 /-- The A_inf-submodule of W(C^♭) ⊗ L spanned by the elements 1 ⊗ y, y in L. -/
 def ainfLattice : Submodule Ainf L.Ambient := span Ainf (M := L.Ambient) (range (DiagTensor.mk 1))
 ```
-<sub>`frag:ebcc57bb` · L232–233 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Ambient`](#frag-b665d1a4), [`mk`](../../ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d)</sub>
+<sub>`frag:ebcc57bb` · L232–233 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Ambient`](#frag-b665d1a4), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`mk`](../../ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -408,7 +425,7 @@ TODO(agent): one line saying what this block is.
 /-- The type of A_inf-linear maps from W(C^♭) ⊗ L to B_dR. -/
 abbrev Functional : Type := L.Ambient →ₗ[Ainf] BdR
 ```
-<sub>`frag:c484559e` · L236–237 · uses [`Ambient`](#frag-b665d1a4), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93)</sub>
+<sub>`frag:c484559e` · L236–237 · uses [`Ambient`](#frag-b665d1a4), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -433,7 +450,7 @@ def forms : Set L.Functional :=
   {μ : L.Functional | ∀ (t : L.Carrier) (g : k.subgroup),
     μ (DiagTensor.mk 1 (L.ρ g t)) = toGp g.val • μ (DiagTensor.mk 1 t)}
 ```
-<sub>`frag:dfd51aea` · L240–244 · uses [`Functional`](#frag-c484559e), [`mk`](../../ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d)</sub>
+<sub>`frag:dfd51aea` · L240–244 · uses [`Functional`](#frag-c484559e), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`mk`](../../ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

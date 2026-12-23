@@ -113,7 +113,7 @@ TODO(agent): one line saying what this block is.
 abbrev locKisinPart : Submodule ℤ_[p] L.kisinLoc :=
   (Q.restrictScalars ℤ_[p]).comap (L.kisinLoc.subtype.restrictScalars ℤ_[p])
 ```
-<sub>`frag:3b5e9abc` · L1003–1006 · uses [`kisinLoc`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-4f2a9c77)</sub>
+<sub>`frag:3b5e9abc` · L1003–1006 · uses [`kisinLoc`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-4f2a9c77), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -143,7 +143,7 @@ def invariantsMod : Submodule ℤ_[p] L.Ambient :=
   (⨅ g : k.galMonoid, (Q.restrictScalars ℤ_[p]).comap (toLinearMap ℤ_[p] L.Ambient g - 1)).copy
     {x : L.Ambient | ∀ g : k.galMonoid, g • x - x ∈ Q} (by aesop)
 ```
-<sub>`frag:c6991373` · L1009–1018 · uses [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad)</sub>
+<sub>`frag:c6991373` · L1009–1018 · uses [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

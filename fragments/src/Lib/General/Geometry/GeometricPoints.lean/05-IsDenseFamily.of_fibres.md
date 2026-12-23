@@ -39,7 +39,8 @@ content_hash: b7527c3b6818
 - [`New.IsDenseFamily`](../DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-031506d2) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
 - [`exists_point_over`](04-exists_point_over.md#frag-3c1fb011)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`isSeparatingFamily_atGeneric_of_surjective`](../../../Shimura/ArcExtension.lean/03-isSeparatingFamily_atGeneric_of_surjective.md#frag-7612a929) · `src/Lib/Shimura/ArcExtension.lean`
 <!-- /frag:links -->
 
 <a id="frag-2bef08f0"></a>

@@ -39,6 +39,7 @@ content_hash: 2841502d976a
 **Depends on:**
 - [`PointFunctor`, `locConstSpec`, `mapOnTests`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`ValuativeLift`](../PlaceSpace.lean/11-ValuativeLift.md#frag-3fe2df04) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 - [`absIntegrallyClosedSubrings`](../SubringSplitting.lean/02-absIntegrallyClosedSubrings.md#frag-7bad13d0) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
 - [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`placesFiniteOn`](../PlaceSpace.lean/19-placesFiniteOn.md#frag-2e4e7c49) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
@@ -93,7 +94,7 @@ private lemma New.Variety.ResiduePlace.antitoneFamily_map_locConstClass_eq_of_ba
     (TestCohomology.antitoneFamily h_anti Λ n).map l (locConstClass (mapOnTests (v B)) n f) =
       locConstClass (mapOnTests (v B')) n ((quotientFunctor J _ ⋙ locConstSpec Λ).map l f) := by
 ```
-<sub>`frag:844a4472` · L291–320 · uses [`PointFunctor`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`absIntegrallyClosedSubrings`](../SubringSplitting.lean/02-absIntegrallyClosedSubrings.md#frag-7bad13d0), [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`placesFiniteOn`](../PlaceSpace.lean/19-placesFiniteOn.md#frag-2e4e7c49), [`absIntegrallyClosedSubrings.quotientFunctor`](../SubringSplitting.lean/06-absIntegrallyClosedSubrings.quotientFunctor.md#frag-bc537a0c), [`placeGraph`](../PlaceSpace.lean/16-placeGraph.md#frag-718cb161), [`locConstSpec`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-2f1fbf2e) +3 more</sub>
+<sub>`frag:844a4472` · L291–320 · uses [`PointFunctor`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`ValuativeLift`](../PlaceSpace.lean/11-ValuativeLift.md#frag-3fe2df04), [`absIntegrallyClosedSubrings`](../SubringSplitting.lean/02-absIntegrallyClosedSubrings.md#frag-7bad13d0), [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`placesFiniteOn`](../PlaceSpace.lean/19-placesFiniteOn.md#frag-2e4e7c49), [`absIntegrallyClosedSubrings.quotientFunctor`](../SubringSplitting.lean/06-absIntegrallyClosedSubrings.quotientFunctor.md#frag-bc537a0c), [`placeGraph`](../PlaceSpace.lean/16-placeGraph.md#frag-718cb161) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

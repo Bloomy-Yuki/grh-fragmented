@@ -65,7 +65,13 @@ content_hash: 3f8784e17a75
 - [`coneKernel`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/17-coneKernel-and-1-more.md#frag-6eabb009) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`LineValueFactors`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/18-LineValueFactors.md#frag-74ddfc19) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`coneKernel_eq`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/20-coneKernel_eq.md#frag-5ce94619) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`integrable_coneKernel`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/21-integrable_coneKernel.md#frag-74aa8c08) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`integral_coneKernel`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/22-integral_coneKernel.md#frag-8dc17741) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`continuousOn_integral_coneKernel`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/23-continuousOn_integral_coneKernel.md#frag-c089355e) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`lineValue_zero_of_factor`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/24-lineValue_zero_of_factor.md#frag-b22fea98) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`baseChange_mul_lineValue_eq_coneKernel_mul`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/25-baseChange_mul_lineValue_eq_coneKernel_mul.md#frag-ec30778a) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`integral_zetaIntegrand_of_one_lt`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/26-integral_zetaIntegrand_of_one_lt.md#frag-e25eb527) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`integral_zetaIntegrand_of_one_le`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/27-integral_zetaIntegrand_of_one_le.md#frag-ba860bee) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`exists_planeConstantTerm_eq_integral`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/29-exists_planeConstantTerm_eq_integral.md#frag-104e9a97) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`exists_zetaIntegral`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/30-exists_zetaIntegral.md#frag-77f14320) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`exists_planeConstantTerm_eq_thetaLarge`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/31-exists_planeConstantTerm_eq_thetaLarge.md#frag-61b1094d) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
@@ -120,6 +126,8 @@ content_hash: 3f8784e17a75
 - [`exists_stdClassSum_eq_of_exchange`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/22-exists_stdClassSum_eq_of_exchange.md#frag-fed9e059) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
 - [`SlicesVanishOutside`](../../../../New/Determinant/Exchange/LargeTriple.lean/04-SlicesVanishOutside.md#frag-bccc7b39) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`hasIntegrableTerms_localDatum_of_eq_stdDatum`](../../../../New/Determinant/Exchange/LargeTriple.lean/06-hasIntegrableTerms_localDatum_of_eq_stdDatum.md#frag-ea578dd3) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`thetaTerm_localDatum_of_eq_stdDatum`](../../../../New/Determinant/Exchange/LargeTriple.lean/07-thetaTerm_localDatum_of_eq_stdDatum.md#frag-4d09bbe2) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`centreCoeff_thetaIntegral_localDatum_eq_zero`](../../../../New/Determinant/Exchange/LargeTriple.lean/08-centreCoeff_thetaIntegral_localDatum_eq_zero.md#frag-cc376250) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`thetaTerm_eq_and_centreCoeff_eq_zero`](../../../../New/Determinant/Exchange/LargeTriple.lean/09-thetaTerm_eq_and_centreCoeff_eq_zero.md#frag-3287a9b3) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`thetaOnRealData_boxProd_eq_mul`](../../../../New/Determinant/Exchange/LargeTriple.lean/10-thetaOnRealData_boxProd_eq_mul.md#frag-95944ad3) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`thetaLarge_eq_apply_one_of_even_rank`](../../../../New/Determinant/Exchange/LargeTriple.lean/11-thetaLarge_eq_apply_one_of_even_rank.md#frag-8c3f2436) · `src/New/Determinant/Exchange/LargeTriple.lean`

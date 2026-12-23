@@ -42,6 +42,8 @@ content_hash: e6618e96522c
 - [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`HasEmptyRow`, `denomBound`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-5a2bf998) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b) · `src/New/UpperBound/Objects/LiftChains.lean`
@@ -85,7 +87,7 @@ def CriticalPair.trivialLiftClassSum (H : q.HasEmptyRow (Fin m)) (ϑ : D.TameCha
       (q.denomBound / ϑ.normQ ^ (m - 1) *
         gramForm 1 ((q.denomBound : ℂ) • trivialLift H.hasLiftRank ϑ h)) • F h
 ```
-<sub>`frag:49cd6dd7` · L203–219 · uses [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`HasEmptyRow`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-5a2bf998), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b) +7 more</sub>
+<sub>`frag:49cd6dd7` · L203–219 · uses [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`HasEmptyRow`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-5a2bf998), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

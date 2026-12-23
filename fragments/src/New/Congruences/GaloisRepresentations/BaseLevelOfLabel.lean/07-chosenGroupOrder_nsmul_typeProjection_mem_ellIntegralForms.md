@@ -38,12 +38,17 @@ content_hash: 072f6e5110f7
 
 **Depends on:**
 - [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsLiftSetting`](../SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`ellIntegralForms`](../../../../Lib/GaloisRep/TaylorWiles.lean/05-ellIntegralForms.md#frag-4b4166f3) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`typeProjection`](../SelmerHypotheses.lean/34-typeProjection-and-1-more.md#frag-185ebdd7) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`LevelForm.toSmoothForm`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/24-LevelForm.toSmoothForm.md#frag-38880072) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`card_GL_dvd_chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/26-isChosen_star_iff-and-1-more.md#frag-ffc7f907) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`tupleIdem`](../../../../Lib/LocalGL/Green/LabelCharacters.lean/18-tupleIdem.md#frag-7bc4aa60) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
@@ -51,7 +56,6 @@ content_hash: 072f6e5110f7
 - [`isCentralProj_tupleIdem`](../../../../Lib/LocalGL/Green/LabelCharacters.lean/19-isCentralProj_tupleIdem-and-2-more.md#frag-5e326609) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`isOfFinOrder_prod_tamePart_det`](../../../OneLift/TestedForms.lean/20-isOfFinOrder_prod_tamePart_det.md#frag-d09a50b1) · `src/New/OneLift/TestedForms.lean`
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`columnCount`, `detExp`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`Gf.componentOn`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/11-Gf.componentOn.md#frag-f99d22c0) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -60,6 +64,8 @@ content_hash: 072f6e5110f7
 - [`liftResidue`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/39-liftResidue.md#frag-5c7cc126) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`firstBlockHom`](../../../UpperBound/Objects/AuxiliaryPair.lean/03-firstBlockHom.md#frag-d7a131f9) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`toSmoothForm_typeProjection`](06-toSmoothForm_typeProjection.md#frag-b311be68)
+- [`New.IsCentralProj.isChar_card_mul_coeff`](../../../../Lib/General/Groups/CharacterTheory.lean/42-New.IsCentralProj.isChar_card_mul_coeff.md#frag-b8c2e176) · `src/Lib/General/Groups/CharacterTheory.lean`
+- [`Space.formTranslation`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 
 **Used by:**
 - [`exists_baseLevel`](21-exists_baseLevel.md#frag-4e0cbf49)
@@ -83,7 +89,7 @@ lemma chosenGroupOrder_nsmul_typeProjection_mem_ellIntegralForms {ϑ : D.Twist}
     (y : O.FormV) (hy : y.toSmoothForm ∈ BaseLevel.ellIntegralForms) :
     D.chosenGroupOrder • (typeProjection O c y).toSmoothForm ∈ BaseLevel.ellIntegralForms := by
 ```
-<sub>`frag:1185ebe9` · L192–199 · uses [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`IsLiftSetting`](../SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e), [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`ellIntegralForms`](../../../../Lib/GaloisRep/TaylorWiles.lean/05-ellIntegralForms.md#frag-4b4166f3), [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b), [`typeProjection`](../SelmerHypotheses.lean/34-typeProjection-and-1-more.md#frag-185ebdd7)</sub>
+<sub>`frag:1185ebe9` · L192–199 · uses [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`IsLiftSetting`](../SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e), [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -130,7 +136,7 @@ TODO(agent): one line saying what this block is.
   exact NormedField.valuation.integer.sum_mem fun g _ ↦
     mul_mem (natCast_mem _ t) (mul_mem (h_coef g) (mul_mem (h_root g) (h_val _)))
 ```
-<sub>`frag:ed98481f` · L201–227 · uses [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b), [`card_GL_dvd_chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/26-isChosen_star_iff-and-1-more.md#frag-ffc7f907), [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c), [`tupleIdem`](../../../../Lib/LocalGL/Green/LabelCharacters.lean/18-tupleIdem.md#frag-7bc4aa60), [`norm_le_one_of_isIntegral`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/23-norm_le_one_of_isIntegral-and-1-more.md#frag-a8685b3e), [`isCentralProj_tupleIdem`](../../../../Lib/LocalGL/Green/LabelCharacters.lean/19-isCentralProj_tupleIdem-and-2-more.md#frag-5e326609), [`isOfFinOrder_prod_tamePart_det`](../../../OneLift/TestedForms.lean/20-isOfFinOrder_prod_tamePart_det.md#frag-d09a50b1), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) +11 more</sub>
+<sub>`frag:ed98481f` · L201–227 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b), [`card_GL_dvd_chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/26-isChosen_star_iff-and-1-more.md#frag-ffc7f907), [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c), [`tupleIdem`](../../../../Lib/LocalGL/Green/LabelCharacters.lean/18-tupleIdem.md#frag-7bc4aa60) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -43,14 +43,29 @@ content_hash: feff119e991f
 
 **Used by:**
 - [commands](../CutTailBound.lean/01-imports.md#frag-5ccb6d70) · `src/New/Spanning/Bessel/CutTailBound.lean`
+- [`norm_frameEquiv`](../CutTailBound.lean/02-norm_frameEquiv.md#frag-394d38e6) · `src/New/Spanning/Bessel/CutTailBound.lean`
 - [`unitarySignFrameY`](../FillingData.lean/03-unitarySignFrameY.md#frag-3821db1e) · `src/New/Spanning/Bessel/FillingData.lean`
 - [`New.Filling.IsDiscreteSeriesBessel`](03-New.Filling.IsDiscreteSeriesBessel.md#frag-f3ca14c0)
 - [`besselPairHom`](08-besselPairHom.md#frag-c737290b)
+- [`subOnePair_besselPairHom_fst`](09-isProperMap_besselPairHom_fst-and-3-more.md#frag-e20bc129)
+- [`norm_frame_mulVec_le`](10-norm_frame_mulVec_le.md#frag-dcff4ec0)
+- [`IsPosition.exists_mul_eq_frameCols_and_besselLength_le`](11-IsPosition.exists_mul_eq_frameCols_and_besselLength_le.md#frag-58082b59)
+- [`initCols_eq_of_frame`](12-initCols_eq_of_frame.md#frag-be2f62d1)
+- [`lowersFlag_besselPairHom`](13-lowersFlag_besselPairHom.md#frag-e28fcdc2)
+- [`inducesOn_besselPairHom`](14-inducesOn_besselPairHom.md#frag-f696b89b)
+- [`exists_besselPairHom_fst_eq`](15-exists_besselPairHom_fst_eq.md#frag-ff46f0f5)
+- [`IsSteep.exists_stationary_point`](17-IsSteep.exists_stationary_point.md#frag-e60e78a0)
 - [`measurePreserving_unfold_besselGraphMeasure`](18-measurePreserving_unfold_besselGraphMeasure.md#frag-06740be9)
 - [commands](../SchurBound.lean/01-imports.md#frag-2ba23fe1) · `src/New/Spanning/Bessel/SchurBound.lean`
+- [`norm_frame_conj_single`](../SchurBound.lean/02-isBoundedMeasurable_formalDegree_mul_dsCoeffInFram-and-1-more.md#frag-98205ed6) · `src/New/Spanning/Bessel/SchurBound.lean`
+- [`exists_mem_filtration_smear_word`](../SchurBound.lean/03-exists_mem_filtration_smear_word.md#frag-e5fc1538) · `src/New/Spanning/Bessel/SchurBound.lean`
 - [`HCParam.HasLargeGap.norm_sq_eq_formalDegree_mul_integral`](../SchurBound.lean/06-HCParam.HasLargeGap.norm_sq_eq_formalDegree_mul_integral.md#frag-7ffe5130) · `src/New/Spanning/Bessel/SchurBound.lean`
+- [`exists_derivative_kernels`](../SchurBound.lean/07-exists_derivative_kernels.md#frag-35bcd227) · `src/New/Spanning/Bessel/SchurBound.lean`
 - [`realCoords`](../../Unfolding/BesselFormula.lean/05-realCoords.md#frag-4d0477f8) · `src/New/Spanning/Unfolding/BesselFormula.lean`
 - [commands](../../Unfolding/PoincareSeries.lean/01-imports.md#frag-bb77431f) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`realHomeomorph`](../../Unfolding/PoincareSeries.lean/08-realHomeomorph.md#frag-a5fa7383) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`realHomeomorph_mul`](../../Unfolding/PoincareSeries.lean/09-realHomeomorph_mul.md#frag-b248220d) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`hasLevel_mul_right`](../../Unfolding/PoincareSeries.lean/35-hasLevel_mul_right.md#frag-f16ae3b1) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 - [`gradeOf_eq_two_mul_sub_level`](../../Unfolding/PoincareSeries.lean/41-gradeOf_eq_two_mul_sub_level.md#frag-e166cdb3) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 - [`finrank_levelSpace_eq_sourceDim`](../../Unfolding/PoincareSeries.lean/51-finrank_levelSpace_eq_sourceDim.md#frag-c5421a9e) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 - [commands](../../Unfolding/SeriesPeriod.lean/01-imports.md#frag-44476f00) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`

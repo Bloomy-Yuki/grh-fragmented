@@ -121,7 +121,7 @@ TODO(agent): one line saying what this block is.
     zeroTerm_lagrangian_eq_theta, h_scale]
   simp [Circle.norm_coe, abs_of_nonneg]
 ```
-<sub>`frag:0f5fde97` · L499–509 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`splitWeil`](02-CompleteSplitting-and-2-more.md#frag-87677bbc), [`AutChar.spaceChar`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9), [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8), [`zeroTerm_lagrangian_eq_theta`](12-zeroTerm_lagrangian_eq_theta.md#frag-1e63eca7)</sub>
+<sub>`frag:0f5fde97` · L499–509 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`CompleteSplitting`](02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`splitWeil`](02-CompleteSplitting-and-2-more.md#frag-87677bbc), [`AutChar.spaceChar`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9), [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

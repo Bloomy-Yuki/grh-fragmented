@@ -166,7 +166,7 @@ TODO(agent): one line saying what this block is.
 /-- The rows of `Z` that belong to the isotropic vectors of the frame. -/
 abbrev isotropicRows : Matrix (Fin 𝔰.ϱ) (Fin (𝔰.ϱ + 1)) R := Z.submatrix (castSucc (n := 𝔰.ϱ)) id
 ```
-<sub>`frag:8464a3f6` · L400–401</sub>
+<sub>`frag:8464a3f6` · L400–401 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -189,7 +189,7 @@ TODO(agent): one line saying what this block is.
 def paddedLeading [CommRing R] : Matrix (Fin (𝔰.ϱ + 1)) (Fin (𝔰.ϱ + 1)) R :=
   of fun a b ↦ if a.1 < ↑j then Z a b else if a = b then 1 else 0
 ```
-<sub>`frag:aec2cb6c` · L404–406</sub>
+<sub>`frag:aec2cb6c` · L404–406 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

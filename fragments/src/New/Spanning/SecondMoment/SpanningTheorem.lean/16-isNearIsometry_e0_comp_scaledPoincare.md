@@ -39,6 +39,8 @@ content_hash: d683bf42de50
 **Depends on:**
 - [`IsNearIsometry`](../FewTranslates.lean/10-IsNearIsometry.md#frag-e8266ab2) · `src/New/Spanning/SecondMoment/FewTranslates.lean`
 - [`principalRep`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-3aa06e3c) · `src/New/UpperBound/Objects/Rows.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2) · `src/New/UpperBound/Objects/Rows.lean`
 - [`e₀`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/25-e0.md#frag-41323edd) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`scaledPoincare`](09-scaledPoincare.md#frag-6d78be8c)
@@ -75,7 +77,7 @@ theorem isNearIsometry_e₀_comp_scaledPoincare :
     D.inner_levelRepresentation
     h_central h_bad
 ```
-<sub>`frag:6bd76d6a` · L276–288 · uses [`IsNearIsometry`](../FewTranslates.lean/10-IsNearIsometry.md#frag-e8266ab2), [`principalRep`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-3aa06e3c), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`e₀`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/25-e0.md#frag-41323edd), [`scaledPoincare`](09-scaledPoincare.md#frag-6d78be8c), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`bad_types_rare`](15-bad_types_rare.md#frag-bdc2419c), [`hasAmplitudeBlocks_scaledPoincare`](10-hasAmplitudeBlocks_scaledPoincare.md#frag-ac04bba2) +1 more</sub>
+<sub>`frag:6bd76d6a` · L276–288 · uses [`IsNearIsometry`](../FewTranslates.lean/10-IsNearIsometry.md#frag-e8266ab2), [`principalRep`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-3aa06e3c), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`e₀`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/25-e0.md#frag-41323edd), [`scaledPoincare`](09-scaledPoincare.md#frag-6d78be8c), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

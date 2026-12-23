@@ -37,10 +37,11 @@ content_hash: 2d71a80131c7
 **Source:** [`src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean` L1081–1146](../../../../../../src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean#L1081-L1146) · **File overview:** [GrothendieckSymbol.lean](README.md)
 
 **Depends on:**
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsPointSum`, `pointClass`](43-IsPointSum-and-1-more.md#frag-433e076d)
+- [`HodgeH`, `HodgeH.map`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`relFreeAb`, `relFreeAb.π`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`offPoints`, `fieldLocus`, `ComesFromPoints`, `IsOpenSubfunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-b7bcdc58) · `src/Lib/General/Geometry/EtaleCharts.lean`
-- [`HodgeH.map`, `HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-38512370) · `src/Lib/Cohomology/Hodge/Site.lean`
-- [`relFreeAb.π`, `relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-9e832946) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`freeAb.hom_ext`](../../Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`relFreeAb.mk_eq_zero`](../../Etale/RelativeChains.lean/02-relFreeAb.shortExact-and-2-more.md#frag-49c298c3) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 - [`isOpenSubfunctor_offPoints`](../../../General/Geometry/EtaleCharts.lean/17-isOpenSubfunctor_offPoints.md#frag-d2b6b9c7) · `src/Lib/General/Geometry/EtaleCharts.lean`
@@ -52,9 +53,11 @@ content_hash: 2d71a80131c7
 - [`shortExact_triple`](../../Etale/RelativeChains.lean/17-shortExact_triple.md#frag-2bc8f3ac) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 - [`restrictAlong`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`relFreeAb.hom_ext`](../../Etale/Basic.lean/61-relFreeAb.hom_ext.md#frag-547820d6) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`IsPointSum.map_eq_smul_pointClass`](46-IsPointSum.map_eq_smul_pointClass.md#frag-b5069bb5)
 - [`π_map`](../../Etale/RelativeChains.lean/16-_map-and-1-more.md#frag-614979f3) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_diagonal_local_terms`](../FixedPointFormula.lean/19-exists_diagonal_local_terms.md#frag-fa4036e3) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 <!-- /frag:links -->
 
 <a id="frag-2954ed13"></a>
@@ -72,7 +75,7 @@ lemma IsPointSum.map_eq_sum_pointClass {s : Finset (X (CommAlgCat.of k k))}
     {n : X.obj (CommAlgCat.of k k) → k} (h_mult : IsPointSum s n ξ) (hU : U = offPoints s) :
     HodgeH.map (π U) ξ = ∑ z ∈ s, n z • pointClass d z := by
 ```
-<sub>`frag:2954ed13` · L1081–1085 · uses [`IsPointSum`](43-IsPointSum-and-1-more.md#frag-433e076d), [`offPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-b7bcdc58), [`HodgeH.map`](../Site.lean/19-HodgeH-and-1-more.md#frag-38512370), [`relFreeAb.π`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-9e832946), [`pointClass`](43-IsPointSum-and-1-more.md#frag-8f89598a)</sub>
+<sub>`frag:2954ed13` · L1081–1085 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsPointSum`](43-IsPointSum-and-1-more.md#frag-433e076d), [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`offPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-b7bcdc58), [`HodgeH.map`](../Site.lean/19-HodgeH-and-1-more.md#frag-38512370), [`relFreeAb.π`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-9e832946), [`pointClass`](43-IsPointSum-and-1-more.md#frag-8f89598a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -152,7 +155,7 @@ end New.Variety
 
 end
 ```
-<sub>`frag:c829e8c8` · L1087–1146 · uses [`relFreeAb.π`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-9e832946), [`freeAb.hom_ext`](../../Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e), [`relFreeAb.mk_eq_zero`](../../Etale/RelativeChains.lean/02-relFreeAb.shortExact-and-2-more.md#frag-49c298c3), [`offPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-b7bcdc58), [`fieldLocus`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-a4ba191c), [`ComesFromPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d02607d4), [`IsOpenSubfunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-58e5d8aa), [`isOpenSubfunctor_offPoints`](../../../General/Geometry/EtaleCharts.lean/17-isOpenSubfunctor_offPoints.md#frag-d2b6b9c7) +13 more</sub>
+<sub>`frag:c829e8c8` · L1087–1146 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`relFreeAb.π`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-9e832946), [`freeAb.hom_ext`](../../Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e), [`relFreeAb.mk_eq_zero`](../../Etale/RelativeChains.lean/02-relFreeAb.shortExact-and-2-more.md#frag-49c298c3), [`offPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-b7bcdc58), [`fieldLocus`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-a4ba191c), [`ComesFromPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d02607d4), [`IsOpenSubfunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-58e5d8aa) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

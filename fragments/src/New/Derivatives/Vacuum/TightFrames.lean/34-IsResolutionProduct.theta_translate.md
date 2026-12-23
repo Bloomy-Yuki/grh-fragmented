@@ -38,8 +38,10 @@ content_hash: 6e8cf95354df
 
 **Depends on:**
 - [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`𝒮`, `ϱ`, `finVec`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsResolutionProduct`](33-IsResolutionProduct.md#frag-090bd86b)
 - [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`finiteImage`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
@@ -70,7 +72,7 @@ lemma IsResolutionProduct.theta_translate {C : CMLattice P.d} {b : ℂ} {w : I �
       ∏ i : I × n, C.twistedTranslate (m i.1) (resolutionShift b w γ i) (f i) 0 := by
   simpa only [entireTheta_zero, map_zero] using hF.entireTheta_translate γ 0
 ```
-<sub>`frag:3765e2f2` · L767–775 · uses [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`IsResolutionProduct`](33-IsResolutionProduct.md#frag-090bd86b), [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`ϱ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finVec`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`finiteImage`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0) +3 more</sub>
+<sub>`frag:3765e2f2` · L767–775 · uses [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsResolutionProduct`](33-IsResolutionProduct.md#frag-090bd86b), [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`ϱ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

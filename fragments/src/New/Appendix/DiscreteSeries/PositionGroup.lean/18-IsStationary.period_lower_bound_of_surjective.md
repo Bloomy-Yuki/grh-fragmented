@@ -49,7 +49,9 @@ content_hash: 2e3e1485bdee
 - [`lowersFlag_positionSum`](05-lowersFlag_positionSum-and-2-more.md#frag-0c595747)
 - [`periodIntegrand`](14-periodIntegrand.md#frag-caef93de)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsSteep.exists_volume_le_mul_norm_integral_dsCoeff`](29-IsSteep.exists_volume_le_mul_norm_integral_dsCoeff.md#frag-402e2b59)
+- [`IsSteep.exists_stationary_point`](../../../Spanning/Bessel/LargeFunction.lean/17-IsSteep.exists_stationary_point.md#frag-e60e78a0) · `src/New/Spanning/Bessel/LargeFunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-e4253116"></a>

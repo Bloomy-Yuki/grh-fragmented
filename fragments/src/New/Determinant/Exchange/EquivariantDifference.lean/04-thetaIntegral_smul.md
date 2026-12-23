@@ -39,6 +39,7 @@ content_hash: 5d90c2634add
 - [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`thetaIntegral`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-888c86ca) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`pairTheta`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -62,7 +63,7 @@ lemma thetaIntegral_smul (α β : AutChar E) (c : ℂ) (f : 𝒮 (W.hom V)) (x :
     thetaIntegral W V α β (c • f) x = c * thetaIntegral W V α β f x := by
   simp [thetaIntegral, pairTheta, MeasureTheory.integral_const_mul]
 ```
-<sub>`frag:e1ee5bcd` · L72–75 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`thetaIntegral`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-888c86ca), [`pairTheta`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0)</sub>
+<sub>`frag:e1ee5bcd` · L72–75 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`thetaIntegral`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-888c86ca), [`pairTheta`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

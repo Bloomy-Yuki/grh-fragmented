@@ -38,8 +38,16 @@ content_hash: dbedc071f77f
 
 **Depends on:**
 - [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`realHomeomorph`](08-realHomeomorph.md#frag-a5fa7383)
+- [`Fits`](02-Fits.md#frag-0d753256)
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`DiscreteSeries.measurePreserving_frameEquiv`](../../../../Lib/Weil/Periods/Grading.lean/49-continuous_dsCoeffInFrame-and-2-more.md#frag-f0358ab3) · `src/Lib/Weil/Periods/Grading.lean`
 
 **Used by:**
@@ -61,7 +69,7 @@ theorem measurePreserving_realHomeomorph : MeasurePreserving X.realHomeomorph.to
   .symm X.realHomeomorph.symm.toMeasurableEquiv <| volume_preserving_pi fun _ ↦
     DiscreteSeries.measurePreserving_frameEquiv.comp (measurePreserving_mul_left _ _)
 ```
-<sub>`frag:aca2144e` · L639–643 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`realHomeomorph`](08-realHomeomorph.md#frag-a5fa7383), [`DiscreteSeries.measurePreserving_frameEquiv`](../../../../Lib/Weil/Periods/Grading.lean/49-continuous_dsCoeffInFrame-and-2-more.md#frag-f0358ab3)</sub>
+<sub>`frag:aca2144e` · L639–643 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`realHomeomorph`](08-realHomeomorph.md#frag-a5fa7383), [`Fits`](02-Fits.md#frag-0d753256), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

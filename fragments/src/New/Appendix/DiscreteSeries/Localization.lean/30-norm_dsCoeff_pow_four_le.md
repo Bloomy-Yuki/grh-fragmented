@@ -38,6 +38,7 @@ content_hash: 43ed2eca3330
 
 **Depends on:**
 - [`HasLargeGap`, `dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`noncompactPart`](02-noncompactPart.md#frag-c0bb9c9e)
 - [`blockDiagPart`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-5028ba54) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
@@ -66,7 +67,7 @@ by at least `2 c` where the signs `ε` differ. Then for `g` in `USign ε`, the u
 lemma norm_dsCoeff_pow_four_le {h : ℕ} [hg : l.HasLargeGap h] (g : USign ε) :
     ‖l.dsCoeff g‖ ^ 4 ≤ (1 + ‖noncompactPart ε g‖ ^ 2)⁻¹ ^ h := by
 ```
-<sub>`frag:eb57d259` · L566–572 · uses [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`noncompactPart`](02-noncompactPart.md#frag-c0bb9c9e)</sub>
+<sub>`frag:eb57d259` · L566–572 · uses [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`noncompactPart`](02-noncompactPart.md#frag-c0bb9c9e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +99,7 @@ TODO(agent): one line saying what this block is.
     _ = (‖(blockDiagPart ε g).det‖ ^ 2)⁻¹ ^ h := by simp [sq, mul_pow]
     _ ≤ (1 + ‖y‖ ^ 2)⁻¹ ^ h := by gcongr
 ```
-<sub>`frag:d0e1ed3c` · L574–585 · uses [`noncompactPart`](02-noncompactPart.md#frag-c0bb9c9e), [`blockDiagPart`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-5028ba54), [`one_add_norm_sq_le_norm_det_one_add`](28-one_add_norm_sq_le_norm_det_one_add.md#frag-d2c05014), [`conjTranspose_blockDiagPart_mul_blockDiagPart`](29-conjTranspose_blockDiagPart_mul_blockDiagPart.md#frag-6163fe59), [`dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`norm_dsCoeff_sq_mul_det_pow_le_one`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/10-norm_dsCoeff_sq_mul_det_pow_le_one.md#frag-b6a7085c)</sub>
+<sub>`frag:d0e1ed3c` · L574–585 · uses [`noncompactPart`](02-noncompactPart.md#frag-c0bb9c9e), [`blockDiagPart`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-5028ba54), [`one_add_norm_sq_le_norm_det_one_add`](28-one_add_norm_sq_le_norm_det_one_add.md#frag-d2c05014), [`conjTranspose_blockDiagPart_mul_blockDiagPart`](29-conjTranspose_blockDiagPart_mul_blockDiagPart.md#frag-6163fe59), [`dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`norm_dsCoeff_sq_mul_det_pow_le_one`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/10-norm_dsCoeff_sq_mul_det_pow_le_one.md#frag-b6a7085c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

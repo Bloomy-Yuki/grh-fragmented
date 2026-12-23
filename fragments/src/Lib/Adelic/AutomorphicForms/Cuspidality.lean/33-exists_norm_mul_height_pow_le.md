@@ -37,9 +37,10 @@ content_hash: a89d253956d0
 
 **Depends on:**
 - [`IsCuspKernel`](../RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`GInf`, `G`, `HasLevel`, `stdLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`G`, `HasLevel`, `stdLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`height`, `firstMinimum`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`isOpen_stdLevel`](../../Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7ff2595c) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -72,7 +73,7 @@ theorem exists_norm_mul_height_pow_le (he : IsCuspKernel B e) (K : OpenSubgroup 
     ∃ R : ℝ, ∀ {F : G E s → ℂ} {c : ℝ} (_h_form : V.IsForm e F) (_h_level : HasLevel F K)
       (_h_bound : ∀ g : G E s, ‖F g‖ ≤ c) (g : G E s), ‖F g‖ * V.height g ^ A ≤ c * R := by
 ```
-<sub>`frag:26896852` · L881–890 · uses [`IsCuspKernel`](../RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`HasLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c)</sub>
+<sub>`frag:26896852` · L881–890 · uses [`IsCuspKernel`](../RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`HasLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +119,7 @@ TODO(agent): one line saying what this block is.
     _ = c * ((δ ^ Fintype.card n * V.height g) / (δ₀ ⊓ 1) ^ Fintype.card n) ^ A := by ring
     _ = c * (κ / (δ₀ ⊓ 1) ^ Fintype.card n) ^ A := by rw [hδ]
 ```
-<sub>`frag:e640bb7b` · L892–917 · uses [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`firstMinimum`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-1192dd31), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`isOpen_stdLevel`](../../Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7ff2595c), [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`exists_norm_le_of_radicalCovered`](31-exists_norm_le_of_radicalCovered.md#frag-e919fee7), [`exists_cuspFrame_of_height`](32-exists_cuspFrame_of_height.md#frag-9198d8a0) +1 more</sub>
+<sub>`frag:e640bb7b` · L892–917 · uses [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`firstMinimum`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-1192dd31), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`isOpen_stdLevel`](../../Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7ff2595c), [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`exists_norm_le_of_radicalCovered`](31-exists_norm_le_of_radicalCovered.md#frag-e919fee7), [`exists_cuspFrame_of_height`](32-exists_cuspFrame_of_height.md#frag-9198d8a0) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

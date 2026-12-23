@@ -44,6 +44,8 @@ content_hash: e042c017208b
 - [`jetTangent`](05-jetTangent.md#frag-1d98db34)
 - [`SqZeroExt.fst`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-07f7c8cb) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`EtaleChart.mem_range_jetTangent_of_injective`](07-EtaleChart.mem_range_jetTangent_of_injective.md#frag-3f2aed91)
+- [`EtaleChart.locus`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-06a2a87b) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`EtaleChart.exists_linearEquiv_coordinate_jetTangent`](08-EtaleChart.exists_linearEquiv_coordinate_jetTangent.md#frag-79b1656c)
 
 **Used by:**
 - [`New.Variety.ellAdicCohom.woods_hole`](../../WoodsHole.lean/05-New.Variety.ellAdicCohom.woods_hole.md#frag-9c0cde14) · `src/Lib/Cohomology/WoodsHole.lean`
@@ -139,7 +141,7 @@ TODO(agent): one line saying what this block is.
         rw [LinearMap.toMatrix'_mulVec, hα_coord, hγ_coord, ← map_sub, sub_sub_cancel_left]
         simp
 ```
-<sub>`frag:cfa4025d` · L327–377 · uses [`jetTangent`](05-jetTangent.md#frag-1d98db34), [`SqZeroExt.fst`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-07f7c8cb), [`EtaleChart.mem_range_jetTangent_of_injective`](07-EtaleChart.mem_range_jetTangent_of_injective.md#frag-3f2aed91), [`restrictAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc)</sub>
+<sub>`frag:cfa4025d` · L327–377 · uses [`jetTangent`](05-jetTangent.md#frag-1d98db34), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`SqZeroExt.fst`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-07f7c8cb), [`EtaleChart.mem_range_jetTangent_of_injective`](07-EtaleChart.mem_range_jetTangent_of_injective.md#frag-3f2aed91), [`restrictAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc), [`EtaleChart.locus`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-06a2a87b), [`EtaleChart.exists_linearEquiv_coordinate_jetTangent`](08-EtaleChart.exists_linearEquiv_coordinate_jetTangent.md#frag-79b1656c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,9 +37,12 @@ content_hash: c1935afa9c60
 
 **Depends on:**
 - [`lineVector`](../../../../Lib/Weil/MixedModel/TargetZeroTerm.lean/11-lineVector.md#frag-fcc5cdf3) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
+- [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`stdForm`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`kAdelic`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`lCoord`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`coord_mul_frame`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/23-coord_mul_frame.md#frag-07cf9efc) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`atRealPlace`](../../../../Lib/SiegelWeil/SingularForms/CentreCoefficients.lean/12-atRealPlace-and-1-more.md#frag-900f21a3) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`gram_atRealPlace`](../../../../Lib/SiegelWeil/SingularForms/CentreCoefficients.lean/13-gram_atRealPlace.md#frag-c47dc568) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
@@ -69,7 +72,7 @@ lemma lineVector_isotropic (w : InfinitePlace E) :
   simpa [mul_apply, dotProduct, mulVec, lineVector, signMatrix, diagonal, mul_assoc] using
     congrFun₂ h_real () ()
 ```
-<sub>`frag:c37cc3bd` · L70–80 · uses [`lineVector`](../../../../Lib/Weil/MixedModel/TargetZeroTerm.lean/11-lineVector.md#frag-fcc5cdf3), [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`stdForm`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`kAdelic`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`coord_mul_frame`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/23-coord_mul_frame.md#frag-07cf9efc), [`atRealPlace`](../../../../Lib/SiegelWeil/SingularForms/CentreCoefficients.lean/12-atRealPlace-and-1-more.md#frag-900f21a3), [`gram_atRealPlace`](../../../../Lib/SiegelWeil/SingularForms/CentreCoefficients.lean/13-gram_atRealPlace.md#frag-c47dc568)</sub>
+<sub>`frag:c37cc3bd` · L70–80 · uses [`lineVector`](../../../../Lib/Weil/MixedModel/TargetZeroTerm.lean/11-lineVector.md#frag-fcc5cdf3), [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`stdForm`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`kAdelic`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`lCoord`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0), [`coord_mul_frame`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/23-coord_mul_frame.md#frag-07cf9efc) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

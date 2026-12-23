@@ -35,7 +35,8 @@ content_hash: 8c35fdfcfe28
 <!-- frag:links -->
 **Source:** [`src/Lib/CM/Integrality/IntegralSections.lean` L258–259](../../../../../../src/Lib/CM/Integrality/IntegralSections.lean#L258-L259) · **File overview:** [IntegralSections.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
 - [`two_pow_mul_halvingPoint`, `two_mul_halvingPoint_succ`, `two_pow_mul_halvingPoint_mem`, `isTorsion_halvingPoint`](16-two_pow_mul_halvingPoint-and-5-more.md#frag-431750bd)
@@ -60,7 +61,7 @@ content_hash: 8c35fdfcfe28
 /-- The points `tᵢ = t / 2 ^ i`, where `t` is the chosen point of order two modulo the lattice. -/
 noncomputable def halvingPoint (i : ℕ) : ℂ := C.t / 2 ^ i
 ```
-<sub>`frag:d1bd801b` · L258–259</sub>
+<sub>`frag:d1bd801b` · L258–259 · uses [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

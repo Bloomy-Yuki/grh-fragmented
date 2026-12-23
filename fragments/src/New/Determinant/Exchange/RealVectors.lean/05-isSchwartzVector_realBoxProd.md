@@ -37,7 +37,7 @@ content_hash: 6103c53a5c23
 **Source:** [`src/New/Determinant/Exchange/RealVectors.lean` L188–216](../../../../../../src/New/Determinant/Exchange/RealVectors.lean#L188-L216) · **File overview:** [RealVectors.lean](README.md)
 
 **Depends on:**
-- [`fockSpace`, `realHeisenbergOp`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f) · `src/Lib/Weil/Fock/Basic.lean`
+- [`fockSpace`, `realHeisenbergOp`, `vacVector`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f) · `src/Lib/Weil/Fock/Basic.lean`
 - [`_root_.New.Exchange.IsSchwartzVector`](../../../../Lib/Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`realBoxProd`](../../../../Lib/Weil/Fock/Basic.lean/30-realBoxProd.md#frag-3e8ce089) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realCoordSum`](../../../../Lib/Weil/Fock/Basic.lean/17-realCoordSum.md#frag-a9794400) · `src/Lib/Weil/Fock/Basic.lean`
@@ -110,7 +110,7 @@ TODO(agent): one line saying what this block is.
   exact ne_top_of_le_ne_top (mul_ne_top (mul_ne_top (isSchwartzVector_vacVector N) (hw N)) (hv N))
     outer_le
 ```
-<sub>`frag:57d9d31b` · L196–216 · uses [`realCoordSum`](../../../../Lib/Weil/Fock/Basic.lean/17-realCoordSum.md#frag-a9794400), [`fockSpace`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realHeisenbergOp`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-3aeb96c5), [`normalizedVolume`](../../../../Lib/General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342), [`fockMoment`](../../../../Lib/Weil/Fock/WeightedNorms.lean/02-fockMoment.md#frag-6dab8915), [`fockMoment_integral_le`](../../../../Lib/Weil/Fock/WeightedNorms.lean/09-fockMoment_integral_le.md#frag-283cea84), [`lintegral_fockMoment_smul_le`](../../../../Lib/Weil/Fock/WeightedNorms.lean/11-lintegral_fockMoment_smul_le.md#frag-dae36b03), [`fockMoment_realHeisenbergOp_le`](../../../../Lib/Weil/Fock/WeightedNorms.lean/04-fockMoment_realHeisenbergOp_le.md#frag-fca43eca) +2 more</sub>
+<sub>`frag:57d9d31b` · L196–216 · uses [`realCoordSum`](../../../../Lib/Weil/Fock/Basic.lean/17-realCoordSum.md#frag-a9794400), [`fockSpace`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realHeisenbergOp`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-3aeb96c5), [`vacVector`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e), [`normalizedVolume`](../../../../Lib/General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342), [`fockMoment`](../../../../Lib/Weil/Fock/WeightedNorms.lean/02-fockMoment.md#frag-6dab8915), [`fockMoment_integral_le`](../../../../Lib/Weil/Fock/WeightedNorms.lean/09-fockMoment_integral_le.md#frag-283cea84), [`lintegral_fockMoment_smul_le`](../../../../Lib/Weil/Fock/WeightedNorms.lean/11-lintegral_fockMoment_smul_le.md#frag-dae36b03) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

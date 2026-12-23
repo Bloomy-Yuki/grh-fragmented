@@ -58,19 +58,26 @@ content_hash: 8c68668f15cd
 - [`lt_of_hasLogBound`, `le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-2719c0f7) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`IsWeakChainDatum`](../../Objects/Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76) · `src/New/UpperBound/Objects/Columns.lean`
+- [`IsChainDatum.exists_isWeakChainDatum_compositeLift_eq`](../ChainDatumExpansion.lean/22-IsChainDatum.exists_isWeakChainDatum_compositeLift_eq.md#frag-22a259b6) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
 - [`gain_eq_zero`](../../Size/Estimates.lean/06-gain_eq_zero.md#frag-bb8434b6) · `src/New/UpperBound/Size/Estimates.lean`
 - [`chiK_eq_one_or_le_of_notMem_smallNonsplitPrimes`](12-chiK_eq_one_or_le_of_notMem_smallNonsplitPrimes.md#frag-c4516052)
+- [`IsWeakChainDatum.gaugeLe_restrictedChain_one`](05-IsWeakChainDatum.gaugeLe_restrictedChain_one.md#frag-66bf8c66)
 - [`collisionSum`](../../Size/ShortColumns.lean/04-collisionSum.md#frag-6303abde) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`mul_collisionSum_le_loss`](../JetExponent.lean/07-mul_collisionSum_le_loss.md#frag-a7da12d4) · `src/New/UpperBound/Divisibility/JetExponent.lean`
+- [`IsWeakChainDatum.gaugeLe_restrictedChain_collisionSum`](06-IsWeakChainDatum.gaugeLe_restrictedChain_collisionSum.md#frag-86f2101d)
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`, `f`, `b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`exists_isFullMark`](../MarkedPrimes.lean/13-exists_isFullMark.md#frag-e2f395c1) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`IsOntoUpToColength`](../../../Reduction/Lattices/Colength.lean/08-IsOntoUpToColength.md#frag-760866c6) · `src/New/Reduction/Lattices/Colength.lean`
+- [`IsMarked.scaledHeckeOperator`](../MarkedPrimes.lean/25-IsMarked.scaledHeckeOperator.md#frag-496f09f3) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
+- [`IsMarked.isOntoUpToColength_prod_scaledHeckeOperator_pow`](10-IsMarked.isOntoUpToColength_prod_scaledHeckeOperator_pow.md#frag-31d7c8f9)
+- [`IsChainDatum.gaugeLe_compositeLift_of_isFullMark`](13-IsChainDatum.gaugeLe_compositeLift_of_isFullMark.md#frag-88b46014)
 - [`HasLogBound.pos`](../../../Reduction/Data/Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`integralFormsAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/08-integralFormsAt.md#frag-d355b77f) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`upIntegralForms`](../SetupAtLevel.lean/14-upIntegralForms.md#frag-58606ed6) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
 - [`exists_colengthDvd_upIntegralForms_pow`](../ColengthAtLevel.lean/12-exists_colengthDvd_upIntegralForms_pow.md#frag-80070469) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
 - [`gaugeLe_compositeLift_at_N`](../ValuationAtLevel.lean/18-gaugeLe_compositeLift_at_N.md#frag-ab17c9cd) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`rpow_mono`](02-rpow_mono-and-2-more.md#frag-fa0bbf37)
 
 **Used by:**
 - [`exists_err_gaugeLe_compositeLift`](15-exists_err_gaugeLe_compositeLift.md#frag-1f269ce4)
@@ -185,7 +192,7 @@ TODO(agent): one line saying what this block is.
     rw [D.gain_eq_zero (.inr D.le_of_hasLogBound), sub_zero]
     exact D.gaugeLe_compositeLift_at_N hΨ h_ram hφ
 ```
-<sub>`frag:a7e06bf3` · L441–506 · uses [`loss`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-b7a5e2ce), [`le_loss`](../JetExponent.lean/05-heightOneColumns_eraseHeightOne-and-5-more.md#frag-4abc11ce), [`smallNonsplitPrimes`](../../Size/Estimates.lean/02-smallNonsplitPrimes.md#frag-4d37fcfa), [`IsExceptional`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-991a1b05), [`allowedLoss`](../../Size/Estimates.lean/16-allowedLoss.md#frag-2320ce59), [`mem_smallNonsplitPrimes_iff_isSmallNonsplit`](11-mem_smallNonsplitPrimes_iff_isSmallNonsplit.md#frag-fe151ad5), [`lt_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-2719c0f7), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) +27 more</sub>
+<sub>`frag:a7e06bf3` · L441–506 · uses [`loss`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-b7a5e2ce), [`le_loss`](../JetExponent.lean/05-heightOneColumns_eraseHeightOne-and-5-more.md#frag-4abc11ce), [`smallNonsplitPrimes`](../../Size/Estimates.lean/02-smallNonsplitPrimes.md#frag-4d37fcfa), [`IsExceptional`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-991a1b05), [`allowedLoss`](../../Size/Estimates.lean/16-allowedLoss.md#frag-2320ce59), [`mem_smallNonsplitPrimes_iff_isSmallNonsplit`](11-mem_smallNonsplitPrimes_iff_isSmallNonsplit.md#frag-fe151ad5), [`lt_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-2719c0f7), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) +34 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

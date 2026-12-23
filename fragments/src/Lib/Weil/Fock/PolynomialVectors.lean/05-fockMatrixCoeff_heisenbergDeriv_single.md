@@ -48,6 +48,7 @@ content_hash: 17a201fa2ddb
 - [`Rep`](../../Construction/HeisenbergModel.lean/03-Rep.md#frag-1119c5ba) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`New.Heisenberg`](../../Construction/HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`hasDerivAt_realHeisenbergOp`](../Basic.lean/28-polyVector_apply-and-2-more.md#frag-a93f26ef) · `src/Lib/Weil/Fock/Basic.lean`
+- [`HasDerivAt.map_clm`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-d942b259) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
 **Used by:**
 - [`fockMatrixCoeff_raiseOp`](06-fockMatrixCoeff_raiseOp.md#frag-5032925e)
@@ -107,7 +108,7 @@ TODO(agent): one line saying what this block is.
   simpa only [ContinuousLinearMap.comp_apply, h_move] using
     ((hasDerivAt_realHeisenbergOp ..).map_clm (fockInner (realWeil u P))).star
 ```
-<sub>`frag:332afe6b` · L100–113 · uses [`fockInner`](../Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46), [`realWeil`](../Basic.lean/22-fockSpace-and-4-more.md#frag-43bbac1f), [`realHeisenbergOp`](../Basic.lean/22-fockSpace-and-4-more.md#frag-3aeb96c5), [`polyVector`](../Basic.lean/26-polyVector.md#frag-5dc10160), [`conj_modelInner`](../../Construction/HeisenbergModel.lean/24-modelInner_apply-and-1-more.md#frag-8dc8d1ef), [`modelInner_heisenbergOp`](../../Construction/HeisenbergModel.lean/25-modelInner_heisenbergOp.md#frag-7c5541f8), [`weilRep_heisenbergOp`](../../Construction/WeilOperators.lean/14-weilRep_heisenbergOp-and-2-more.md#frag-9089e016), [`Rep`](../../Construction/HeisenbergModel.lean/03-Rep.md#frag-1119c5ba) +2 more</sub>
+<sub>`frag:332afe6b` · L100–113 · uses [`fockInner`](../Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46), [`realWeil`](../Basic.lean/22-fockSpace-and-4-more.md#frag-43bbac1f), [`realHeisenbergOp`](../Basic.lean/22-fockSpace-and-4-more.md#frag-3aeb96c5), [`polyVector`](../Basic.lean/26-polyVector.md#frag-5dc10160), [`conj_modelInner`](../../Construction/HeisenbergModel.lean/24-modelInner_apply-and-1-more.md#frag-8dc8d1ef), [`modelInner_heisenbergOp`](../../Construction/HeisenbergModel.lean/25-modelInner_heisenbergOp.md#frag-7c5541f8), [`weilRep_heisenbergOp`](../../Construction/WeilOperators.lean/14-weilRep_heisenbergOp-and-2-more.md#frag-9089e016), [`Rep`](../../Construction/HeisenbergModel.lean/03-Rep.md#frag-1119c5ba) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

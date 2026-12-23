@@ -37,12 +37,15 @@ content_hash: ae0dc1b06bad
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsArrow`](../../../../Lib/Weil/Lift.lean/26-formLift-and-2-more.md#frag-cf42fbab) · `src/Lib/Weil/Lift.lean`
 - [`thetaKernelY`, `pointDatumY`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-9f52c575) · `src/New/UpperBound/Objects/Rows.lean`
 - [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`paramY`, `signsY`](../Parameters.lean/10-signsY-and-3-more.md#frag-52b6087d) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`datumY`](06-datumY.md#frag-c38f9e9e)
 - [`paramsCorrespond_paramY`](07-paramsCorrespond_paramY.md#frag-23c6a594)
+- [`ParamsCorrespond.isEdge_jointHarmonic`](../../../../Lib/Weil/Lift.lean/25-ParamsCorrespond.isEdge_jointHarmonic.md#frag-09e5f250) · `src/Lib/Weil/Lift.lean`
 
 **Used by:**
 - [`isArrow_thetaKernelY_datumY`, `isArrow_swap_thetaKernelY_datumY`](09-isArrow_thetaKernelY_datumY-and-1-more.md#frag-b4b6849e)
@@ -73,7 +76,7 @@ lemma isArrow_datumY (ϑ : D.TameChar) {j : ℕ} (hj : j < D.m) :
   -- tensored with a finite datum is an arrow both ways.
   (paramsCorrespond_paramY hj).isEdge_jointHarmonic.isArrow _ _ (pointDatumY ϑ j).prop
 ```
-<sub>`frag:1ec83348` · L99–112 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`IsArrow`](../../../../Lib/Weil/Lift.lean/26-formLift-and-2-more.md#frag-cf42fbab), [`thetaKernelY`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-9f52c575), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`paramY`](../Parameters.lean/10-signsY-and-3-more.md#frag-52b6087d), [`signsY`](../Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d), [`datumY`](06-datumY.md#frag-c38f9e9e), [`paramsCorrespond_paramY`](07-paramsCorrespond_paramY.md#frag-23c6a594) +1 more</sub>
+<sub>`frag:1ec83348` · L99–112 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsArrow`](../../../../Lib/Weil/Lift.lean/26-formLift-and-2-more.md#frag-cf42fbab), [`thetaKernelY`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-9f52c575), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`paramY`](../Parameters.lean/10-signsY-and-3-more.md#frag-52b6087d), [`signsY`](../Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

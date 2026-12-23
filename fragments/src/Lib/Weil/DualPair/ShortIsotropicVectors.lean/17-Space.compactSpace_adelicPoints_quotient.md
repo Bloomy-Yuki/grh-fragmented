@@ -45,8 +45,10 @@ content_hash: 08631247c929
 - [`Space.adelicCombination`](14-Space.adelicCombination.md#frag-ac916142)
 - [`Space.ratVectors_le_comap_adelicCombination`](16-Space.ratVectors_le_comap_adelicCombination.md#frag-e59e175c)
 - [`Space.adelicCombination_surjective`, `Space.continuous_adelicCombination`](15-Space.continuous_adelicCombination-and-1-more.md#frag-642cc43c)
+- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
+- [`exists_norm_schrodingerOp_le_of_isShortPair`](../KernelDecay.lean/11-exists_norm_schrodingerOp_le_of_isShortPair.md#frag-11f36ef3) · `src/Lib/Weil/DualPair/KernelDecay.lean`
 - [`Space.subspaceMean`](18-Space.subspaceMean.md#frag-2e6bab7b)
 - [`Space.subspaceMean_span_range`](19-Space.subspaceMean_span_range.md#frag-9bd86d56)
 - [`Space.exists_eq_subspaceMean`](22-Space.exists_eq_subspaceMean.md#frag-a168ae68)
@@ -99,7 +101,7 @@ TODO(agent): one line saying what this block is.
   exact hψ_onto.compactSpace <| QuotientAddGroup.isOpenQuotientMap_mk.continuous_comp_iff.1
     (QuotientAddGroup.continuous_mk.comp (V.continuous_adelicCombination z))
 ```
-<sub>`frag:1eb1df94` · L330–340 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ratVectors`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-87d6e1b8), [`Space.adelicPoints`](10-Space.adelicPoints.md#frag-9c32b299), [`Space.ratPoints`](11-Space.ratPoints.md#frag-52e72eb6), [`Space.adelicCombination`](14-Space.adelicCombination.md#frag-ac916142), [`Space.ratVectors_le_comap_adelicCombination`](16-Space.ratVectors_le_comap_adelicCombination.md#frag-e59e175c), [`Space.adelicCombination_surjective`](15-Space.continuous_adelicCombination-and-1-more.md#frag-642cc43c), [`Space.continuous_adelicCombination`](15-Space.continuous_adelicCombination-and-1-more.md#frag-1e6dd45d)</sub>
+<sub>`frag:1eb1df94` · L330–340 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ratVectors`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-87d6e1b8), [`Space.adelicPoints`](10-Space.adelicPoints.md#frag-9c32b299), [`Space.ratPoints`](11-Space.ratPoints.md#frag-52e72eb6), [`Space.adelicCombination`](14-Space.adelicCombination.md#frag-ac916142), [`Space.ratVectors_le_comap_adelicCombination`](16-Space.ratVectors_le_comap_adelicCombination.md#frag-e59e175c), [`Space.adelicCombination_surjective`](15-Space.continuous_adelicCombination-and-1-more.md#frag-642cc43c), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

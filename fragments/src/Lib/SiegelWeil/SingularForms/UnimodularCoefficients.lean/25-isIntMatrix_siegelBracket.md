@@ -39,12 +39,12 @@ content_hash: dacebf8bf42e
 - [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
-- [`HasLevel`, `stdLevel`, `G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`HasLevel`, `G`, `stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`, `𝔸`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`_root_.New.Exchange.IsAutFunction`](../CentreCoefficients.lean/02-_root_.New.Exchange.IsAutFunction.md#frag-2567dd8f) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`IsBaseAdapted`](../../../Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`kAdelic`, `iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
-- [`𝔸`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`closurePart`, `closureIntegers`](04-closureIntegers-and-1-more.md#frag-13f1673d)
 - [`ActsOnFrame`](../../../Weil/MixedModel/IsotropicSplitting.lean/30-ActsOnFrame.md#frag-59ad676f) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`centreCoeff`](../../../Adelic/Witt/IwasawaDecomposition.lean/18-centreCoeff.md#frag-63156215) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
@@ -58,11 +58,14 @@ content_hash: dacebf8bf42e
 - [`radicalCentre`](../../../Adelic/Witt/IwasawaDecomposition.lean/13-radicalCentre.md#frag-93fa8b64) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`isIntMatrix_kAdelic_and_lCoord`](../../../Weil/MixedModel/AdaptedSplitting.lean/11-isIntMatrix_kAdelic_and_lCoord.md#frag-94a41f76) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`comp`](../../../Weil/MixedModel/IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`comp_kAdelic`](../../../Weil/MixedModel/ZeroTerm.lean/07-slice_zero-and-5-more.md#frag-4d59cc26) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`lCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
-- [`IsIntMatrix.one`](../../../General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-51e5f82d) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
+- [`adeleMatrix_radicalCentre`](../../../Adelic/Witt/IwasawaDecomposition.lean/14-adeleMatrix_radicalCentre.md#frag-2b7e38e4) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
+- [`IsIntMatrix.one`, `IsIntMatrix.mul`](../../../General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-51e5f82d) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`mem_stdLevel`](../../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7afe4c25) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`centreCoeff_mul_radicalCentre`](15-centreCoeff_mul_radicalCentre.md#frag-b22ba37b)
 - [`centreCoeff_mul_closurePart`](24-centreCoeff_mul_closurePart.md#frag-687847c5)
+- [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`isIntMatrix_siegelBracket`](34-isIntMatrix_siegelBracket.md#frag-cbe256d0)
@@ -94,7 +97,7 @@ lemma isIntMatrix_siegelBracket {T : Matrix p p E} {s₂ : n₂ → ℤˣ}
     (h_ne : D.centreCoeff T f X ≠ 0) :
     IsIntMatrix (closureIntegers S) (siegelBracket T γ) := by
 ```
-<sub>`frag:15991010` · L445–460 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`HasLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`_root_.New.Exchange.IsAutFunction`](../CentreCoefficients.lean/02-_root_.New.Exchange.IsAutFunction.md#frag-2567dd8f), [`IsBaseAdapted`](../../../Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c) +10 more</sub>
+<sub>`frag:15991010` · L445–460 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`HasLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -143,7 +146,7 @@ TODO(agent): one line saying what this block is.
   rw [h_trace] at h_char
   simpa [mul_assoc] using h_char
 ```
-<sub>`frag:f87f4a86` · L462–490 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`selfDualAddChar`](../../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12), [`Exchange.idemAdele`](../../../Adelic/Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24), [`siegelBracket`](10-siegelBracket.md#frag-8bfb2b66), [`forall_selfDualAddChar_mul_eq_one_iff`](../../../Weil/Construction/FiniteMultiplier.lean/05-forall_selfDualAddChar_mul_eq_one_iff.md#frag-8be84983), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsIntMatrix`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) +13 more</sub>
+<sub>`frag:f87f4a86` · L462–490 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`selfDualAddChar`](../../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12), [`Exchange.idemAdele`](../../../Adelic/Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`siegelBracket`](10-siegelBracket.md#frag-8bfb2b66), [`forall_selfDualAddChar_mul_eq_one_iff`](../../../Weil/Construction/FiniteMultiplier.lean/05-forall_selfDualAddChar_mul_eq_one_iff.md#frag-8be84983), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +21 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

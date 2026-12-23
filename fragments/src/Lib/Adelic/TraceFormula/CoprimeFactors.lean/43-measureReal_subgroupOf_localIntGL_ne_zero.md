@@ -38,6 +38,7 @@ content_hash: 28677401cc29
 
 **Depends on:**
 - [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`isCompact_localIntGL`, `isOpen_localIntGL`](../../Unitary/ComponentsAndBlockSums.lean/02-map_evalAt_cutGL-and-3-more.md#frag-d95479ad) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
@@ -64,7 +65,7 @@ lemma measureReal_subgroupOf_localIntGL_ne_zero {H : Subgroup (GL n (LocField w)
   rw [measureReal_ne_zero_iff h_compact.measure_ne_top]
   exact (Subgroup.subgroupOf_isOpen _ _ (isOpen_localIntGL w)).measure_ne_zero ν ⟨1, one_mem _⟩
 ```
-<sub>`frag:c78f3f03` · L704–712 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`isCompact_localIntGL`](../../Unitary/ComponentsAndBlockSums.lean/02-map_evalAt_cutGL-and-3-more.md#frag-d95479ad), [`isOpen_localIntGL`](../../Unitary/ComponentsAndBlockSums.lean/02-map_evalAt_cutGL-and-3-more.md#frag-696754f0)</sub>
+<sub>`frag:c78f3f03` · L704–712 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`isCompact_localIntGL`](../../Unitary/ComponentsAndBlockSums.lean/02-map_evalAt_cutGL-and-3-more.md#frag-d95479ad), [`isOpen_localIntGL`](../../Unitary/ComponentsAndBlockSums.lean/02-map_evalAt_cutGL-and-3-more.md#frag-696754f0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

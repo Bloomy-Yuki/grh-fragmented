@@ -37,6 +37,7 @@ content_hash: a8917c3c87bb
 
 **Depends on:**
 - [`rowCoords`](12-freeRowCoords-and-2-more.md#frag-50d10fbf)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`_root_.New.Shape.besselHaar`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`New.measurePreserving_sigma`](../../../../Lib/General/Measure/IntegralOperators.lean/02-New.measurePreserving_sigma.md#frag-1bc254bd) · `src/Lib/General/Measure/IntegralOperators.lean`
 - [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -65,7 +66,7 @@ lemma measurePreserving_rowCoords :
     MeasurePreserving (rowCoords (E := E) (𝔰 := 𝔰)) (.pi fun _ ↦ 𝔰.besselHaar)
       (volume.prod volume) := by
 ```
-<sub>`frag:49979b60` · L324–331 · uses [`rowCoords`](12-freeRowCoords-and-2-more.md#frag-50d10fbf), [`_root_.New.Shape.besselHaar`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768)</sub>
+<sub>`frag:49979b60` · L324–331 · uses [`rowCoords`](12-freeRowCoords-and-2-more.md#frag-50d10fbf), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`_root_.New.Shape.besselHaar`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
         (measurePreserving_arrowProdEquivProdArrow ..)).comp
     (measurePreserving_pi _ _ fun _ : InfinitePlace E ↦ measurePreserving_freeEntries_besselHaar)
 ```
-<sub>`frag:b20516f0` · L333–339 · uses [`New.measurePreserving_sigma`](../../../../Lib/General/Measure/IntegralOperators.lean/02-New.measurePreserving_sigma.md#frag-1bc254bd), [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`New.measurePreserving_flip`](../../../../Lib/General/Measure/IntegralOperators.lean/03-New.measurePreserving_curry-and-1-more.md#frag-8b722640), [`measurePreserving_freeEntries_besselHaar`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/18-measurePreserving_freeEntries_besselHaar.md#frag-e1af33a0)</sub>
+<sub>`frag:b20516f0` · L333–339 · uses [`New.measurePreserving_sigma`](../../../../Lib/General/Measure/IntegralOperators.lean/02-New.measurePreserving_sigma.md#frag-1bc254bd), [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`New.measurePreserving_flip`](../../../../Lib/General/Measure/IntegralOperators.lean/03-New.measurePreserving_curry-and-1-more.md#frag-8b722640), [`measurePreserving_freeEntries_besselHaar`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/18-measurePreserving_freeEntries_besselHaar.md#frag-e1af33a0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

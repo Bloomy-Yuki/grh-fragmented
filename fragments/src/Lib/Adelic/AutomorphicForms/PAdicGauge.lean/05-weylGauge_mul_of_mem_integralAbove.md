@@ -36,8 +36,8 @@ content_hash: 32c6eefa554c
 **Source:** [`src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean` L137–151](../../../../../../src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean#L137-L151) · **File overview:** [PAdicGauge.lean](README.md)
 
 **Depends on:**
-- [`integralAbove`, `weylGauge`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`integralAbove`, `weylGauge`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`New.weylRep`](../../../GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 - [`adeleExtension`](../../../ClassField/Places/ValuationSubrings.lean/32-adeleExtension.md#frag-f7d76440) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
@@ -75,7 +75,7 @@ that is integral at the primes above `p`. -/
 lemma weylGauge_mul_of_mem_integralAbove (hk : k ∈ integralAbove n p) :
     weylGauge κ e (g * k) ξ = weylGauge κ e g ξ := by
 ```
-<sub>`frag:109b6a1d` · L137–140 · uses [`integralAbove`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60), [`weylGauge`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041)</sub>
+<sub>`frag:109b6a1d` · L137–140 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`integralAbove`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60), [`weylGauge`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

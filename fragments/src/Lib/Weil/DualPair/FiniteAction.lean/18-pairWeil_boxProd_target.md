@@ -105,7 +105,7 @@ TODO(agent): one line saying what this block is.
 
 end Sums
 ```
-<sub>`frag:a7fcced2` · L397–407 · uses [`G.det`](../Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`G.onHom`](../Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551), [`boxProd`](../../Construction/ProductsAndTransport.lean/06-boxProd.md#frag-fde710aa), [`homSigns_sum_target`](15-homSigns_sum_target.md#frag-16b4889c), [`omega_boxProd`](../../Construction/ProductsAndTransport.lean/10-omega_boxProd.md#frag-f9280ed1), [`pairWeil_apply`](../WeilAction.lean/11-pairChar_apply-and-2-more.md#frag-fe02d217)</sub>
+<sub>`frag:a7fcced2` · L397–407 · uses [`G.det`](../Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G.onHom`](../Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551), [`boxProd`](../../Construction/ProductsAndTransport.lean/06-boxProd.md#frag-fde710aa), [`homSigns_sum_target`](15-homSigns_sum_target.md#frag-16b4889c), [`omega_boxProd`](../../Construction/ProductsAndTransport.lean/10-omega_boxProd.md#frag-f9280ed1) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

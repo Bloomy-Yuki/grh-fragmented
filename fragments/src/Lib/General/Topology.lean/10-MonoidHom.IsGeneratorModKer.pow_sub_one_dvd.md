@@ -38,7 +38,8 @@ content_hash: 37d35ef8d207
 
 **Depends on:** nothing else in this project.
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_cyclotomicChar_pow_sub_one_dvd`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/04-exists_cyclotomicChar_pow_sub_one_dvd.md#frag-fd6182fc) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-475cd106"></a>

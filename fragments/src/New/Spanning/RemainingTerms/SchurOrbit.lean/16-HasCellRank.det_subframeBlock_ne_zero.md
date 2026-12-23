@@ -39,11 +39,13 @@ content_hash: 9adf5a41f82f
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`, `frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`RealPlace.subframeBlock`](../OneRealPlace.lean/21-RealPlace.subframeCols-and-1-more.md#frag-dfa8dba3) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
 - [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`realM`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-d33f8059) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasCellRank.norm_det_subframeBlock`](08-HasCellRank.norm_det_subframeBlock.md#frag-126a7be5)
 
@@ -72,7 +74,7 @@ lemma HasCellRank.det_subframeBlock_ne_zero (h_rank : S.HasCellRank j γ) (v : I
   rw [← norm_pos_iff, h_rank.norm_det_subframeBlock]
   positivity
 ```
-<sub>`frag:cc64595b` · L364–374 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`RealPlace.subframeBlock`](../OneRealPlace.lean/21-RealPlace.subframeCols-and-1-more.md#frag-dfa8dba3), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`realM`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-d33f8059) +1 more</sub>
+<sub>`frag:cc64595b` · L364–374 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`RealPlace.subframeBlock`](../OneRealPlace.lean/21-RealPlace.subframeCols-and-1-more.md#frag-dfa8dba3), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

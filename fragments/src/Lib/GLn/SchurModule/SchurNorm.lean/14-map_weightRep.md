@@ -41,6 +41,7 @@ content_hash: 7a0e870842c7
 - [`WeylIndex`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`New.weylRep`](../SchurMatrix.lean/29-New.weylRep.md#frag-01e75152) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 - [`weylRep_map`](09-weylRep_map.md#frag-544f5124)
+- [`Space.weightRep`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 
 **Used by:**
 - [`weylGauge_embFin`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/04-weylGauge_embFin.md#frag-3a3da943) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
@@ -66,7 +67,7 @@ lemma map_weightRep (σ : ℂ →+* R) (γ : U (stdSpace E n).J) (v : WeylIndex 
   ext
   simp [stdSpace_weightRep_apply, σ.map_mulVec, weylRep_map]
 ```
-<sub>`frag:e1e193c0` · L371–377 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`WeylIndex`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`New.weylRep`](../SchurMatrix.lean/29-New.weylRep.md#frag-01e75152), [`weylRep_map`](09-weylRep_map.md#frag-544f5124)</sub>
+<sub>`frag:e1e193c0` · L371–377 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`WeylIndex`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`New.weylRep`](../SchurMatrix.lean/29-New.weylRep.md#frag-01e75152), [`weylRep_map`](09-weylRep_map.md#frag-544f5124), [`Space.weightRep`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

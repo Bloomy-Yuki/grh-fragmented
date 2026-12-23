@@ -37,6 +37,13 @@ content_hash: a12dd8b901cb
 
 **Depends on:**
 - [`Fits`](../PoincareSeries.lean/02-Fits.md#frag-0d753256) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdAddChar`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`toAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -77,7 +84,7 @@ imaginary element of `E` fixed by the Weil data. -/
 def besselChar (h : S.Fits V l kw Y η) (r : New.G E ε) : ℂ :=
   stdAddChar E (toAdele (-(S.M * S.deltaE : E)⁻¹) * simpleRootSum (h.adelicEquiv r))
 ```
-<sub>`frag:bc19f9b4` · L276–285 · uses [`Fits`](../PoincareSeries.lean/02-Fits.md#frag-0d753256), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`stdAddChar`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801), [`toAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`M`](../Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02), [`adelicEquiv`](../PoincareSeries.lean/05-ratEquiv-and-1-more.md#frag-2330e45a)</sub>
+<sub>`frag:bc19f9b4` · L276–285 · uses [`Fits`](../PoincareSeries.lean/02-Fits.md#frag-0d753256), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

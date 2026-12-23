@@ -37,7 +37,9 @@ content_hash: 35e0fb688e3f
 
 **Depends on:**
 - [`Rep`](03-Rep.md#frag-1119c5ba)
+- [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
 - [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)
+- [`IsVacuum`](04-IsVacuum.md#frag-81357a6a)
 - [`ext`, `norm_eq_integral_norm`, `smul_apply`, `add_apply`](15-add_apply-and-6-more.md#frag-433397df)
 
 **Used by:**
@@ -112,7 +114,7 @@ def heisenbergRep : H.Rep he.Model :=
       simpa [norm_map, integral_sub, h_int, ← norm_eq_integral_norm, ← sub_eq_add_neg] using
         (h_cont.tendsto a).const_sub ‖v‖ }
 ```
-<sub>`frag:d04fe2e9` · L424–463 · uses [`Rep`](03-Rep.md#frag-1119c5ba), [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`ext`](15-add_apply-and-6-more.md#frag-433397df), [`norm_eq_integral_norm`](15-add_apply-and-6-more.md#frag-48ff3b7c), [`smul_apply`](15-add_apply-and-6-more.md#frag-dcf5fea7), [`add_apply`](15-add_apply-and-6-more.md#frag-6ef75468)</sub>
+<sub>`frag:d04fe2e9` · L424–463 · uses [`Rep`](03-Rep.md#frag-1119c5ba), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`IsVacuum`](04-IsVacuum.md#frag-81357a6a), [`ext`](15-add_apply-and-6-more.md#frag-433397df), [`norm_eq_integral_norm`](15-add_apply-and-6-more.md#frag-48ff3b7c), [`smul_apply`](15-add_apply-and-6-more.md#frag-dcf5fea7), [`add_apply`](15-add_apply-and-6-more.md#frag-6ef75468)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

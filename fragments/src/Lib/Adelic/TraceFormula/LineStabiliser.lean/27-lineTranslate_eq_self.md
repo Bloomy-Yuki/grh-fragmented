@@ -37,6 +37,8 @@ content_hash: b2e396b82be2
 
 **Depends on:**
 - [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`LocField`, `ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78)
 - [`lineTranslate`](24-lineHecke-and-6-more.md#frag-d226c253)
 - [`exists_eq_smul_single_iff`](../LineCount.lean/03-exists_eq_smul_single_iff.md#frag-900934eb) · `src/Lib/Adelic/TraceFormula/LineCount.lean`
@@ -68,7 +70,7 @@ lemma lineTranslate_eq_self (hy : y ∈ levelSpace ρ (lineStabilizer w i)) (hz 
   rw [lineTranslate_eq_apply_of_col_eq_smul hy hz h_col, Subgroup.coe_one, map_one,
     Module.End.one_apply]
 ```
-<sub>`frag:07397897` · L551–560 · uses [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`lineTranslate`](24-lineHecke-and-6-more.md#frag-d226c253), [`exists_eq_smul_single_iff`](../LineCount.lean/03-exists_eq_smul_single_iff.md#frag-900934eb), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`lineTranslate_eq_apply_of_col_eq_smul`](26-lineTranslate_eq_apply_of_col_eq_smul.md#frag-4e04e9fc)</sub>
+<sub>`frag:07397897` · L551–560 · uses [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`lineTranslate`](24-lineHecke-and-6-more.md#frag-d226c253), [`exists_eq_smul_single_iff`](../LineCount.lean/03-exists_eq_smul_single_iff.md#frag-900934eb), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

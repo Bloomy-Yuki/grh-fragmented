@@ -36,12 +36,13 @@ content_hash: 69edd23430dc
 **Source:** [`src/Lib/PadicHodge/Crystalline/Regularity.lean` L408–434](../../../../../../src/Lib/PadicHodge/Crystalline/Regularity.lean#L408-L434) · **File overview:** [Regularity.lean](README.md)
 
 **Depends on:**
+- [`IsPotentiallyCrystalline`, `Dpcris`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsWeilPair`](../Basic.lean/06-IsWeilPair.md#frag-2704684d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`OverGp`](../Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`linearFrob`](../Basic.lean/12-jump-and-2-more.md#frag-070596fe) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`nearOne`](../Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`tensorAction`](../Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-d801845b) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
-- [`Dpcris`](../Basic.lean/10-Dpcris-and-3-more.md#frag-80d044e5) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`tensorAction_gp_eq_tensorAction_frobGal`](12-IsAdmissible.of_jointly_injective-and-1-more.md#frag-3947c71d)
 - [`tensorAction_tensorAction`](../Basic.lean/29-tensorAction_tensorAction-and-1-more.md#frag-83a7d2bd) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`linearFrob_apply`](14-linearFrob_apply.md#frag-71c9419c)
@@ -70,7 +71,7 @@ include h hs in
 lemma linearFrob_mul (ht : IsWeilPair (toGp t) k) :
     linearFrob ρ (s * t) (m + k) = linearFrob ρ s m * linearFrob ρ t k := by
 ```
-<sub>`frag:fb337b60` · L408–413 · uses [`IsWeilPair`](../Basic.lean/06-IsWeilPair.md#frag-2704684d), [`linearFrob`](../Basic.lean/12-jump-and-2-more.md#frag-070596fe)</sub>
+<sub>`frag:fb337b60` · L408–413 · uses [`IsPotentiallyCrystalline`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`IsWeilPair`](../Basic.lean/06-IsWeilPair.md#frag-2704684d), [`OverGp`](../Basic.lean/02-OverGp.md#frag-ff0646e8), [`linearFrob`](../Basic.lean/12-jump-and-2-more.md#frag-070596fe)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +111,7 @@ TODO(agent): one line saying what this block is.
     linearFrob_apply h hs h_mem, tensorAction_tensorAction]
   simp
 ```
-<sub>`frag:7c713847` · L415–434 · uses [`nearOne`](../Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`tensorAction`](../Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-d801845b), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`Dpcris`](../Basic.lean/10-Dpcris-and-3-more.md#frag-80d044e5), [`tensorAction_gp_eq_tensorAction_frobGal`](12-IsAdmissible.of_jointly_injective-and-1-more.md#frag-3947c71d), [`tensorAction_tensorAction`](../Basic.lean/29-tensorAction_tensorAction-and-1-more.md#frag-83a7d2bd), [`linearFrob_apply`](14-linearFrob_apply.md#frag-71c9419c), [`mul`](../../../ClassField/Places/TameInertia.lean/20-mul-and-1-more.md#frag-289253be)</sub>
+<sub>`frag:7c713847` · L415–434 · uses [`IsPotentiallyCrystalline`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`nearOne`](../Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`tensorAction`](../Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-d801845b), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`Dpcris`](../Basic.lean/10-Dpcris-and-3-more.md#frag-80d044e5), [`tensorAction_gp_eq_tensorAction_frobGal`](12-IsAdmissible.of_jointly_injective-and-1-more.md#frag-3947c71d), [`tensorAction_tensorAction`](../Basic.lean/29-tensorAction_tensorAction-and-1-more.md#frag-83a7d2bd), [`linearFrob_apply`](14-linearFrob_apply.md#frag-71c9419c) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

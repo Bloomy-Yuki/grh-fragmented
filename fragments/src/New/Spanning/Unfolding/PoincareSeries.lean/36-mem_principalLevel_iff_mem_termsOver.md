@@ -39,6 +39,7 @@ content_hash: c6e1b5e39ea1
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Classes`, `ResidueGL`, `GFin`, `latticeStabilizer`, `G`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`classRep`, `ratToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-44a42a53) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`principalLevel`, `reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -70,7 +71,7 @@ theorem mem_principalLevel_iff_mem_termsOver {S : Filling E 𝔰} {c : S.Classes
     (S.classRep c')⁻¹ * ((S.ratToFin γ)⁻¹ * (x * (k : S.GFin))) ∈ S.principalLevel ↔
       γ ∈ S.termsOver c s c' := by
 ```
-<sub>`frag:89e20870` · L730–741 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`classRep`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-44a42a53), [`principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550) +4 more</sub>
+<sub>`frag:89e20870` · L730–741 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`classRep`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-44a42a53), [`principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

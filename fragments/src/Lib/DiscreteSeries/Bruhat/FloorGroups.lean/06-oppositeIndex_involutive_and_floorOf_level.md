@@ -38,6 +38,7 @@ content_hash: 9ac1439105ce
 
 **Depends on:**
 - [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`oppositeIndex`, `floorOf`](02-floorOf-and-1-more.md#frag-6f2210bf)
 - [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`oppositeIndex_oppositeIndex`, `floorOf_oppositeIndex`](04-floorOf_level_cases-and-2-more.md#frag-03dfa5c6)
@@ -70,7 +71,7 @@ lemma oppositeIndex_involutive_and_floorOf_level (i : 𝔰.BesselIndex) :
     level (oppositeIndex i) + level i = 2 * 𝔰.ϱ :=
   ⟨oppositeIndex_oppositeIndex i, floorOf_oppositeIndex i, level_oppositeIndex_add_level i⟩
 ```
-<sub>`frag:cd482b44` · L124–130 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`oppositeIndex`](02-floorOf-and-1-more.md#frag-6f2210bf), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`oppositeIndex_oppositeIndex`](04-floorOf_level_cases-and-2-more.md#frag-03dfa5c6), [`floorOf_oppositeIndex`](04-floorOf_level_cases-and-2-more.md#frag-8102d0ec), [`level_oppositeIndex_add_level`](05-level_oppositeIndex_add_level.md#frag-cb61269b)</sub>
+<sub>`frag:cd482b44` · L124–130 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`oppositeIndex`](02-floorOf-and-1-more.md#frag-6f2210bf), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`oppositeIndex_oppositeIndex`](04-floorOf_level_cases-and-2-more.md#frag-03dfa5c6), [`floorOf_oppositeIndex`](04-floorOf_level_cases-and-2-more.md#frag-8102d0ec), [`level_oppositeIndex_add_level`](05-level_oppositeIndex_add_level.md#frag-cb61269b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

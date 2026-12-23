@@ -44,6 +44,8 @@ content_hash: 7239643be1d4
 - [`𝔸`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`planeConstantTerm`](05-planeConstantTerm.md#frag-3d10d028)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`scaleIdele`](../../../Weil/Construction/WeilData.lean/04-scaleIdele-and-1-more.md#frag-b518e7dd) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`thetaLarge`](../../../Weil/DualPair/ThetaIntegrals.lean/14-thetaLarge-and-1-more.md#frag-9b79801e) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
 - [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
@@ -122,7 +124,7 @@ theorem exists_zetaIntegral (σ' : b ⊕ r' ≃ n') (σ : b ⊕ r ≃ n) (hn : 2
                   coneIntegrand A X μ β x v p ∂haar.prod haar)
                   (stdRowDatum σ 𝔠.semilocalChar y) g := by
 ```
-<sub>`frag:77f14320` · L774–807 · uses [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`_root_.New.Exchange.IsSchwartzVector`](../../../Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`IsIntMatrix`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`planeConstantTerm`](05-planeConstantTerm.md#frag-3d10d028) +6 more</sub>
+<sub>`frag:77f14320` · L774–807 · uses [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`_root_.New.Exchange.IsSchwartzVector`](../../../Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`IsIntMatrix`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`planeConstantTerm`](05-planeConstantTerm.md#frag-3d10d028) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -197,7 +199,7 @@ TODO(agent): one line saying what this block is.
   push_cast
   ring
 ```
-<sub>`frag:4b98def3` · L809–863 · uses [`exists_planeConstantTerm_eq_integral`](29-exists_planeConstantTerm_eq_integral.md#frag-104e9a97), [`exists_lineValue_eq`](16-exists_lineValue_eq.md#frag-cae32059), [`idelesUnitOff`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1), [`measureReal_idelesUnitOff_empty_pos`](../FiniteTateIntegral.lean/13-measureReal_idelesUnitOff_empty_pos.md#frag-8d768776), [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`IsIntMatrix`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +22 more</sub>
+<sub>`frag:4b98def3` · L809–863 · uses [`exists_planeConstantTerm_eq_integral`](29-exists_planeConstantTerm_eq_integral.md#frag-104e9a97), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`exists_lineValue_eq`](16-exists_lineValue_eq.md#frag-cae32059), [`idelesUnitOff`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1), [`measureReal_idelesUnitOff_empty_pos`](../FiniteTateIntegral.lean/13-measureReal_idelesUnitOff_empty_pos.md#frag-8d768776), [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) +24 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

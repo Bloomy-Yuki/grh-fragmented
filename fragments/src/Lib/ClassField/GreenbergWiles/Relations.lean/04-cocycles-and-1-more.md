@@ -61,6 +61,13 @@ content_hash: b3a23e905ed1
 - [`card_torsionBy_cocycles_le`](../RelationsModL.lean/12-card_torsionBy_cocycles_le.md#frag-e5d1170c) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
 - [`card_torsionBy_cocycles_mul_pow_le`](../RelationsModL.lean/16-card_torsionBy_cocycles_mul_pow_le.md#frag-7c207d24) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
 - [`exists_pow_le_card_reductions`](../RelationsModL.lean/17-exists_pow_le_card_reductions.md#frag-e6d623a7) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
+- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-949f0c32) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
+- [`IsKummerMap.sum_eq_zero`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/36-IsKummerMap.sum_eq_zero.md#frag-bec0046a) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
+- [`mem_cocycles_tiedSetting`](../../../../New/Congruences/Selmer/Count.lean/11-mem_cocycles_tiedSetting.md#frag-86c7846e) · `src/New/Congruences/Selmer/Count.lean`
+- [`length_add_length_tiedSelmer_le`](../../../../New/Congruences/Selmer/Count.lean/15-length_add_length_tiedSelmer_le.md#frag-db6dcb67) · `src/New/Congruences/Selmer/Count.lean`
+- [`exists_length_cocycles_le`](../../../../New/Congruences/Selmer/Count.lean/16-exists_length_cocycles_le.md#frag-c90f2441) · `src/New/Congruences/Selmer/Count.lean`
+- [`exists_length_tiedSelmer_le`](../../../../New/Congruences/Selmer/Count.lean/20-exists_length_tiedSelmer_le.md#frag-4f005df6) · `src/New/Congruences/Selmer/Count.lean`
+- [`dualSelmer_frob_add_conj_frob_eq_zero`](../../../../New/Congruences/Selmer/Mirror.lean/17-dualSelmer_frob_add_conj_frob_eq_zero.md#frag-e931d37d) · `src/New/Congruences/Selmer/Mirror.lean`
 <!-- /frag:links -->
 
 <a id="frag-823ec41b"></a>
@@ -104,7 +111,7 @@ TODO(agent): one line saying what this block is.
 abbrev localCocycles (v : FinPlace K) : Submodule R (decompGroup Gal(Ω/K) (D.place v) → M) :=
   D.allowed v ⊓ Z1 (M.restrictTo (decompGroup Gal(Ω/K) (D.place v))).ρ
 ```
-<sub>`frag:ddc5dc49` · L118–120 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`restrictTo`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f)</sub>
+<sub>`frag:ddc5dc49` · L118–120 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`RelationSetting`](03-RelationSetting.md#frag-4b97ca99), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`restrictTo`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

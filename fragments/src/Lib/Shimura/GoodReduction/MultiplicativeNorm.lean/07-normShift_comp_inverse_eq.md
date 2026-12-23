@@ -38,6 +38,8 @@ content_hash: 3c22f9a6d4fc
 
 **Depends on:**
 - [`normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`action_comm`](../GaussSums.lean/04-action_comm.md#frag-bb75ce6f) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 
@@ -67,7 +69,7 @@ lemma normShift_comp_inverse_eq (hd : star c = d) (w : V) (f : V → ℂ) :
   simp [normalizedShift, riemannForm, h.adjoint, action_comm, ← hd, canonicalMultiplier,
     thetaShift_apply]
 ```
-<sub>`frag:3cea2a2f` · L146–154 · uses [`normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca), [`action_comm`](../GaussSums.lean/04-action_comm.md#frag-bb75ce6f), [`ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b)</sub>
+<sub>`frag:3cea2a2f` · L146–154 · uses [`normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`action_comm`](../GaussSums.lean/04-action_comm.md#frag-bb75ce6f), [`ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

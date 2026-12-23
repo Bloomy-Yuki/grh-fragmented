@@ -51,6 +51,7 @@ content_hash: c88f84b4bfee
 - [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`G.adeleMatrix_mul`, `G.adeleMatrix_one`](../../Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`exists_eq_radicalElement_mul_levi`](../../../Weil/MixedModel/IsotropicSplitting.lean/46-exists_eq_radicalElement_mul_levi.md#frag-e67201ac) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`IsAdapted.mul_of_mem_maxCompact`](12-IsAdapted.mul_of_mem_maxCompact.md#frag-496203b6)
 
 **Used by:**
 - [`_root_.New.Space.Splitting.exists_slice_omega_vacElem_of_isEmpty`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/25-_root_.New.Space.Splitting.exists_slice_omega_vacElem_of_isE.md#frag-8ab66b38) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
@@ -119,7 +120,7 @@ end New.Space.Splitting
 
 end
 ```
-<sub>`frag:cad91eec` · L674–696 · uses [`IsAdapted`](../../../Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`exists_isAdapted_and_frame_eq`](../../../Weil/MixedModel/IsotropicSplitting.lean/53-exists_isAdapted_and_frame_eq.md#frag-d5591d9d), [`exists_mem_maxCompact_actsOnFrame`](21-exists_mem_maxCompact_actsOnFrame.md#frag-c5d8b451), [`ActsOnFrame`](../../../Weil/MixedModel/IsotropicSplitting.lean/30-ActsOnFrame.md#frag-59ad676f), [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`G.adeleMatrix_mul`](../../Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949), [`G.adeleMatrix_one`](../../Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-c32ba79f), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528) +2 more</sub>
+<sub>`frag:cad91eec` · L674–696 · uses [`IsAdapted`](../../../Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`exists_isAdapted_and_frame_eq`](../../../Weil/MixedModel/IsotropicSplitting.lean/53-exists_isAdapted_and_frame_eq.md#frag-d5591d9d), [`exists_mem_maxCompact_actsOnFrame`](21-exists_mem_maxCompact_actsOnFrame.md#frag-c5d8b451), [`ActsOnFrame`](../../../Weil/MixedModel/IsotropicSplitting.lean/30-ActsOnFrame.md#frag-59ad676f), [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`G.adeleMatrix_mul`](../../Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949), [`G.adeleMatrix_one`](../../Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-c32ba79f), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

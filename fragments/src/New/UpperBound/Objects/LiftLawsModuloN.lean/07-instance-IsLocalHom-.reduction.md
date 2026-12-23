@@ -37,6 +37,8 @@ content_hash: 453f43143e13
 
 **Depends on:**
 - [`reduction`](05-diagN-and-2-more.md#frag-b567c921)
+- [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825)
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -52,7 +54,7 @@ content_hash: 453f43143e13
 ```lean4
 instance : IsLocalHom Λ.reduction := ⟨by simp [reduction, Pi.isUnit_iff]⟩
 ```
-<sub>`frag:8241e470` · L131–131 · uses [`reduction`](05-diagN-and-2-more.md#frag-b567c921)</sub>
+<sub>`frag:8241e470` · L131–131 · uses [`reduction`](05-diagN-and-2-more.md#frag-b567c921), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

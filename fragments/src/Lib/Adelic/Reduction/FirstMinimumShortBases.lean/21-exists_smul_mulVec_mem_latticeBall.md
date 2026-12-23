@@ -39,9 +39,12 @@ content_hash: 5f4fafb08d73
 **Depends on:**
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`ratEmbed`, `vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`baseLattice`](../../Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`latticeBall`, `archCoords`](08-archCoords-and-4-more.md#frag-0719ed8a)
 - [`exists_natCast_smul_mem_of_isCompact`](../../Adeles/Basic.lean/51-exists_natCast_smul_mem_of_isCompact.md#frag-acf10239) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isOpen_Ô`](../../Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-306540e6) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -51,6 +54,7 @@ content_hash: 5f4fafb08d73
 - [`G.adeleMatrix_mul`](../../Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`mem_baseLattice_of_vecAtPoint_eq`](18-mem_baseLattice_of_vecAtPoint_eq.md#frag-b7e4fe0e)
 - [`norm_archCoords_le_of_vecAtPoint_eq`](19-norm_archCoords_le_of_vecAtPoint_eq.md#frag-b296e36e)
+- [`G.adeleMatrix`](../../Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`exists_height_le_mul`](../../AutomorphicForms/Basic.lean/23-exists_height_le_mul.md#frag-288022ca) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
@@ -80,7 +84,7 @@ lemma exists_smul_mulVec_mem_latticeBall {Ω : Set (Gf E n)} (hΩ : IsCompact Ω
       ∀ y : n → E, y ∈ (V.move g').baseLattice →
         (c : E) • γ *ᵥ y ∈ (V.move g).latticeBall (c * R * ‖(V.move g').archCoords y‖) := by
 ```
-<sub>`frag:2450f6dd` · L512–524 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67)</sub>
+<sub>`frag:2450f6dd` · L512–524 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`baseLattice`](../../Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282), [`latticeBall`](08-archCoords-and-4-more.md#frag-0719ed8a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +117,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨mem_baseLattice_of_vecAtPoint_eq h_crd h_entries hy,
     norm_archCoords_le_of_vecAtPoint_eq (k := (g⁻¹ * V.ratEmbed γ * g').adeleMatrix) h_norm h_crd⟩
 ```
-<sub>`frag:8f31400c` · L526–538 · uses [`exists_natCast_smul_mem_of_isCompact`](../../Adeles/Basic.lean/51-exists_natCast_smul_mem_of_isCompact.md#frag-acf10239), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`isOpen_Ô`](../../Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-306540e6), [`Ô`](../../Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`vecAtPoint_move`](12-vecAtPoint_move.md#frag-b4d3eff7) +4 more</sub>
+<sub>`frag:8f31400c` · L526–538 · uses [`exists_natCast_smul_mem_of_isCompact`](../../Adeles/Basic.lean/51-exists_natCast_smul_mem_of_isCompact.md#frag-acf10239), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`isOpen_Ô`](../../Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-306540e6), [`Ô`](../../Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

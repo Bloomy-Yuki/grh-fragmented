@@ -38,16 +38,17 @@ content_hash: 7a9966918a12
 
 **Depends on:**
 - [`IsCohomContinuous`, `pullbackOver`](23-pullbackOver-and-2-more.md#frag-1f9a7111)
+- [`PointFunctor`, `locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsFilteredColimit`, `cohomologyFunctor`](02-IsFilteredColimit-and-2-more.md#frag-e3abdea3)
 - [`baseChangeFunctor`](27-baseChangeFunctor-and-1-more.md#frag-6c90ab60)
+- [`reprBy`, `freeAb`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`onTests`](12-onTests.md#frag-4b462c19)
-- [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`isFilteredColimit_iff_bijective`](03-isFilteredColimit_iff_bijective.md#frag-3f00326f)
 - [`allBijective_iff_forall_bijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/08-BijectiveUpTo.injective-and-2-more.md#frag-5c694ca6) · `src/Lib/General/Algebra/LongExactSequences.lean`
 - [`isPullback_fibreProd`](../BijectiveComparisons.lean/28-isPullback_fibreProd.md#frag-efdf03e0) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsProperOver.isTestCohomEquiv_field_extension`](../../ProperBaseChange/Theorem.lean/20-IsProperOver.isTestCohomEquiv_field_extension.md#frag-4025c804) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-d0a3f0d0"></a>
@@ -77,7 +78,7 @@ lemma IsCohomContinuous.isFilteredColimit_adjoin (h : IsCohomContinuous Λ X) (T
           -- the cocone of the inclusions in `T`
           ⟨_, NatTrans.mk fun _ ↦ (val _).toUnder⟩)) := by
 ```
-<sub>`frag:d0a3f0d0` · L852–868 · uses [`IsCohomContinuous`](23-pullbackOver-and-2-more.md#frag-1f9a7111), [`IsFilteredColimit`](02-IsFilteredColimit-and-2-more.md#frag-e3abdea3), [`baseChangeFunctor`](27-baseChangeFunctor-and-1-more.md#frag-6c90ab60), [`onTests`](12-onTests.md#frag-4b462c19), [`cohomologyFunctor`](02-IsFilteredColimit-and-2-more.md#frag-971c27dd), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd)</sub>
+<sub>`frag:d0a3f0d0` · L852–868 · uses [`IsCohomContinuous`](23-pullbackOver-and-2-more.md#frag-1f9a7111), [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`IsFilteredColimit`](02-IsFilteredColimit-and-2-more.md#frag-e3abdea3), [`baseChangeFunctor`](27-baseChangeFunctor-and-1-more.md#frag-6c90ab60), [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`onTests`](12-onTests.md#frag-4b462c19), [`cohomologyFunctor`](02-IsFilteredColimit-and-2-more.md#frag-971c27dd), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +110,7 @@ TODO(agent): one line saying what this block is.
   exact isColimitOf' _ _ (fun x ↦ ⟨{x}, ⟨x, by simp⟩, rfl⟩)
     fun i x y h_eq ↦ ⟨i, 𝟙 _, Subtype.ext h_eq⟩
 ```
-<sub>`frag:8483e76d` · L870–881 · uses [`isFilteredColimit_iff_bijective`](03-isFilteredColimit_iff_bijective.md#frag-3f00326f), [`allBijective_iff_forall_bijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/08-BijectiveUpTo.injective-and-2-more.md#frag-5c694ca6), [`pullbackOver`](23-pullbackOver-and-2-more.md#frag-3fcfcd86), [`isPullback_fibreProd`](../BijectiveComparisons.lean/28-isPullback_fibreProd.md#frag-efdf03e0)</sub>
+<sub>`frag:8483e76d` · L870–881 · uses [`isFilteredColimit_iff_bijective`](03-isFilteredColimit_iff_bijective.md#frag-3f00326f), [`allBijective_iff_forall_bijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/08-BijectiveUpTo.injective-and-2-more.md#frag-5c694ca6), [`pullbackOver`](23-pullbackOver-and-2-more.md#frag-3fcfcd86), [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`isPullback_fibreProd`](../BijectiveComparisons.lean/28-isPullback_fibreProd.md#frag-efdf03e0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

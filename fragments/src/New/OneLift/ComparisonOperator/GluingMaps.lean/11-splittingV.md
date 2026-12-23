@@ -38,8 +38,12 @@ content_hash: dae8f0ac2db7
 **Depends on:**
 - [`DividedSplitting`](../GluedLattices.lean/08-DividedSplitting.md#frag-85c0d5e6) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`SecondFactorIndex`, `CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`card_padIndex_sum_flatIndex_sum_secondFactorIndex`](08-card_padIndex_sum_flatIndex_sum_secondFactorIndex.md#frag-b588b837)
 - [`nonempty_carrierIndex_embedding_firstFactorIndex`](06-nonempty_carrierIndex_embedding_firstFactorIndex.md#frag-77287dcc)
 - [`hasColumnsBelow_colsPlus`](09-hasColumnsBelow_colsPlus.md#frag-d78a9ebc)
@@ -92,7 +96,7 @@ def splittingV : DividedSplitting (FirstFactorIndex j) D.SecondFactorIndex D.Car
   dividedEmb := (nonempty_carrierIndex_embedding_firstFactorIndex j).some
   hasColumnsBelow := ⟨hasColumnsBelow_colsPlus j ϑ, hasColumnsBelow_colsMinus j ϑ⟩
 ```
-<sub>`frag:d6b1297e` · L190–204 · uses [`DividedSplitting`](../GluedLattices.lean/08-DividedSplitting.md#frag-85c0d5e6), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`SecondFactorIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74), [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`card_padIndex_sum_flatIndex_sum_secondFactorIndex`](08-card_padIndex_sum_flatIndex_sum_secondFactorIndex.md#frag-b588b837), [`nonempty_carrierIndex_embedding_firstFactorIndex`](06-nonempty_carrierIndex_embedding_firstFactorIndex.md#frag-77287dcc), [`hasColumnsBelow_colsPlus`](09-hasColumnsBelow_colsPlus.md#frag-d78a9ebc) +1 more</sub>
+<sub>`frag:d6b1297e` · L190–204 · uses [`DividedSplitting`](../GluedLattices.lean/08-DividedSplitting.md#frag-85c0d5e6), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`SecondFactorIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74), [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

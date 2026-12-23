@@ -49,6 +49,7 @@ content_hash: fea24175014b
 - [`AreMatched`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/04-AreMatched.md#frag-4dfb19db) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`thetaIntegral`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-888c86ca) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`modDatum`](../../../../Lib/Weil/DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-431e8323) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`pairTheta`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Space.quotMeasure`](../../../../Lib/Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
@@ -102,7 +103,7 @@ theorem exchange_identity (σ : b ⊕ a ≃ n) (h_signs : negCount s = negCount 
                   pairTheta V' W α' (rankTwist ν⁻¹ n) (modDatum V' W 𝔪 Ψ v) (h, g)
                   ∂V'.quotMeasure := by
 ```
-<sub>`frag:c3d766f0` · L1088–1116 · uses [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2), [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`_root_.New.Exchange.IsSchwartzVector`](../../../../Lib/Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Exchange.IsTameFor`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/19-Exchange.IsTameFor.md#frag-30469a25), [`lValueProd`](../../../../Lib/SiegelWeil/Tower/FiniteTateIntegral.lean/02-lValueProd-and-2-more.md#frag-579e9da0) +10 more</sub>
+<sub>`frag:c3d766f0` · L1088–1116 · uses [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2), [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`_root_.New.Exchange.IsSchwartzVector`](../../../../Lib/Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Exchange.IsTameFor`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/19-Exchange.IsTameFor.md#frag-30469a25), [`lValueProd`](../../../../Lib/SiegelWeil/Tower/FiniteTateIntegral.lean/02-lValueProd-and-2-more.md#frag-579e9da0) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -162,7 +163,7 @@ end New.Exchange
 
 end
 ```
-<sub>`frag:d60ac17e` · L1118–1157 · uses [`exchange_theorem`](27-exchange_theorem.md#frag-aa84aa83), [`lValueProd`](../../../../Lib/SiegelWeil/Tower/FiniteTateIntegral.lean/02-lValueProd-and-2-more.md#frag-579e9da0), [`places`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`rankTwist`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`spaceChar_mul_spaceChar_eq_iff`](25-spaceChar_mul_spaceChar_eq_iff.md#frag-c31c3580), [`G.det`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +6 more</sub>
+<sub>`frag:d60ac17e` · L1118–1157 · uses [`exchange_theorem`](27-exchange_theorem.md#frag-aa84aa83), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`lValueProd`](../../../../Lib/SiegelWeil/Tower/FiniteTateIntegral.lean/02-lValueProd-and-2-more.md#frag-579e9da0), [`places`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`rankTwist`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`spaceChar_mul_spaceChar_eq_iff`](25-spaceChar_mul_spaceChar_eq_iff.md#frag-c31c3580), [`G.det`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

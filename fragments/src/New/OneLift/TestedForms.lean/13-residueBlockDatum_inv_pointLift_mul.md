@@ -37,6 +37,7 @@ content_hash: 13fa6ec70aea
 **Source:** [`src/New/OneLift/TestedForms.lean` L246–280](../../../../../src/New/OneLift/TestedForms.lean#L246-L280) · **File overview:** [TestedForms.lean](README.md)
 
 **Depends on:**
+- [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`ResField`](../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`residueBlockDatum`](../../UpperBound/Objects/AuxiliaryPair.lean/11-residueBlockDatum.md#frag-6adfb468) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`stdLevel.reduceAt`](../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -77,7 +78,7 @@ lemma residueBlockDatum_inv_pointLift_mul
         (stdLevel.reduceAt (O.placeAt i) (pointLift hY e)⁻¹).val * X i) =
       pointFormDatum Y e X := by
 ```
-<sub>`frag:9d94364d` · L246–260 · uses [`ResField`](../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`residueBlockDatum`](../../UpperBound/Objects/AuxiliaryPair.lean/11-residueBlockDatum.md#frag-6adfb468), [`stdLevel.reduceAt`](../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f), [`pointLift`](08-pointLift.md#frag-9b570b21), [`pointFormDatum`](12-pointFormDatum.md#frag-c8959452)</sub>
+<sub>`frag:9d94364d` · L246–260 · uses [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`ResField`](../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`residueBlockDatum`](../../UpperBound/Objects/AuxiliaryPair.lean/11-residueBlockDatum.md#frag-6adfb468), [`stdLevel.reduceAt`](../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f), [`pointLift`](08-pointLift.md#frag-9b570b21), [`pointFormDatum`](12-pointFormDatum.md#frag-c8959452)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +117,7 @@ TODO(agent): one line saying what this block is.
       Matrix.coe_units_inv, mul_inv_cancel_left_of_invertible]
   simp only [DescentPair.residueBlockDatum, pointFormDatum, h_chosen, h_twist]
 ```
-<sub>`frag:60ec458f` · L262–280 · uses [`stdLevel`](../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`pointLift`](08-pointLift.md#frag-9b570b21), [`IsPointLift`](02-IsPointLift.md#frag-c1c2ae7f), [`isPointLift_pointLift`](09-isPointLift_pointLift.md#frag-bc39ccaf), [`stdLevel.reduceAt`](../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f), [`inclMatrix`](../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`ResField`](../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`inclMatrix_transpose_mul`](../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/04-map_inclMatrix-and-3-more.md#frag-a89e2596) +2 more</sub>
+<sub>`frag:60ec458f` · L262–280 · uses [`stdLevel`](../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`pointLift`](08-pointLift.md#frag-9b570b21), [`IsPointLift`](02-IsPointLift.md#frag-c1c2ae7f), [`isPointLift_pointLift`](09-isPointLift_pointLift.md#frag-bc39ccaf), [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`stdLevel.reduceAt`](../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f), [`inclMatrix`](../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`ResField`](../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

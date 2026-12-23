@@ -38,7 +38,10 @@ content_hash: 7c6098dcdd46
 
 **Depends on:**
 - [`Shape.besselGraph`](../Average.lean/03-Shape.besselGraph.md#frag-60b751c4) · `src/New/Spanning/Bessel/Average.lean`
-- [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G₁`, `frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`New.DiscreteSeries.UnitarySignFrame`](02-New.DiscreteSeries.UnitarySignFrame.md#frag-c2fba7de)
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`LowersFlag`](../../../Appendix/DiscreteSeries/Positions.lean/04-LowersFlag-and-1-more.md#frag-8ecf344a) · `src/New/Appendix/DiscreteSeries/Positions.lean`
 - [`subOnePair`](../../../Appendix/DiscreteSeries/SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
 - [`besselPairHom`](08-besselPairHom.md#frag-c737290b)
@@ -72,7 +75,7 @@ lemma lowersFlag_besselPairHom (s : 𝔰.besselGraph)
   rw [subOnePair_besselPairHom_fst, Matrix.mul_assoc, h_frame, Matrix.mul_assoc, h_eq,
     initCols_eq_of_frame h_frame, Matrix.mul_assoc]
 ```
-<sub>`frag:e28fcdc2` · L326–336 · uses [`Shape.besselGraph`](../Average.lean/03-Shape.besselGraph.md#frag-60b751c4), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`LowersFlag`](../../../Appendix/DiscreteSeries/Positions.lean/04-LowersFlag-and-1-more.md#frag-8ecf344a), [`subOnePair`](../../../Appendix/DiscreteSeries/SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535), [`besselPairHom`](08-besselPairHom.md#frag-c737290b), [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02), [`exists_sub_one_mul_frameCols_eq`](05-exists_sub_one_mul_frameCols_eq.md#frag-32d3d6c6), [`subOnePair_besselPairHom_fst`](09-isProperMap_besselPairHom_fst-and-3-more.md#frag-e20bc129) +1 more</sub>
+<sub>`frag:e28fcdc2` · L326–336 · uses [`Shape.besselGraph`](../Average.lean/03-Shape.besselGraph.md#frag-60b751c4), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`New.DiscreteSeries.UnitarySignFrame`](02-New.DiscreteSeries.UnitarySignFrame.md#frag-c2fba7de), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`LowersFlag`](../../../Appendix/DiscreteSeries/Positions.lean/04-LowersFlag-and-1-more.md#frag-8ecf344a), [`subOnePair`](../../../Appendix/DiscreteSeries/SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

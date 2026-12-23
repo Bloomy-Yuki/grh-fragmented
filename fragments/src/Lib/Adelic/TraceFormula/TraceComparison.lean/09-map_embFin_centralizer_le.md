@@ -96,7 +96,7 @@ TODO(agent): one line saying what this block is.
   refine ⟨⟨a, ha'⟩, mem_centralizer_singleton_iff.2 (Subtype.ext h_comm.symm), ?_⟩
   simp [Gf.val_ext_iff, coe_embFin, h_conj a h_comm]
 ```
-<sub>`frag:41b994f3` · L337–344 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`mem_U`](../../../General/Groups/CongruenceSubgroups.lean/20-mem_U.md#frag-a5e5dfa5), [`mem_U_one_iff_gram_eq`](../OrbitalUnfolding.lean/06-mem_U_one_iff_gram_eq.md#frag-106f0a6f), [`gram_xFin`](../../../Weil/Periods/Grading.lean/43-gram_xFin.md#frag-ba9c5126), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`coe_embFin`](../../Adeles/StrongApproximation.lean/05-coe_embFin-and-1-more.md#frag-e9e9be6f)</sub>
+<sub>`frag:41b994f3` · L337–344 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`mem_U`](../../../General/Groups/CongruenceSubgroups.lean/20-mem_U.md#frag-a5e5dfa5), [`mem_U_one_iff_gram_eq`](../OrbitalUnfolding.lean/06-mem_U_one_iff_gram_eq.md#frag-106f0a6f), [`gram_xFin`](../../../Weil/Periods/Grading.lean/43-gram_xFin.md#frag-ba9c5126), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`coe_embFin`](../../Adeles/StrongApproximation.lean/05-coe_embFin-and-1-more.md#frag-e9e9be6f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

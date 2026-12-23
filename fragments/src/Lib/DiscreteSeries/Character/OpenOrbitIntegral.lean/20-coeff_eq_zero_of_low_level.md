@@ -37,11 +37,13 @@ content_hash: f4bac537befe
 
 **Depends on:**
 - [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`diagTorus`](../../FlenstedJensen/Defs.lean/19-diagTorus.md#frag-ffc9e409) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`offOrbitIntegral`](08-offOrbitIntegral.md#frag-75664d8e)
 - [`paramAddRho`, `weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 - [`exists_norm_offOrbitIntegral_le`](19-exists_norm_offOrbitIntegral_le.md#frag-25849104)
 - [`eq_mul_offOrbitIntegral_of_pos`](17-eq_mul_offOrbitIntegral_of_pos.md#frag-7ec1ab22)
 
@@ -73,7 +75,7 @@ lemma coeff_eq_zero_of_low_level (hg : l.HasGap h) {P Q : ℂ[n → ℤ]}
     (hQ : ∀ β : n → ℤ, Q.coeff β ≠ 0 → o ⬝ᵥ γ < o ⬝ᵥ paramAddRho l + o ⬝ᵥ β + h) :
     P.coeff γ = 0 := by
 ```
-<sub>`frag:5fce0bf9` · L601–614 · uses [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`diagTorus`](../../FlenstedJensen/Defs.lean/19-diagTorus.md#frag-ffc9e409), [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189), [`offOrbitIntegral`](08-offOrbitIntegral.md#frag-75664d8e), [`paramAddRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685)</sub>
+<sub>`frag:5fce0bf9` · L601–614 · uses [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`diagTorus`](../../FlenstedJensen/Defs.lean/19-diagTorus.md#frag-ffc9e409), [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189), [`offOrbitIntegral`](08-offOrbitIntegral.md#frag-75664d8e), [`paramAddRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -146,7 +148,7 @@ end New.Orbital
 
 end OrbitalOpenOrbit
 ```
-<sub>`frag:7a8e69f3` · L616–668 · uses [`paramAddRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`exists_norm_offOrbitIntegral_le`](19-exists_norm_offOrbitIntegral_le.md#frag-25849104), [`offOrbitIntegral`](08-offOrbitIntegral.md#frag-75664d8e), [`eq_mul_offOrbitIntegral_of_pos`](17-eq_mul_offOrbitIntegral_of_pos.md#frag-7ec1ab22)</sub>
+<sub>`frag:7a8e69f3` · L616–668 · uses [`paramAddRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`exists_norm_offOrbitIntegral_le`](19-exists_norm_offOrbitIntegral_le.md#frag-25849104), [`offOrbitIntegral`](08-offOrbitIntegral.md#frag-75664d8e), [`eq_mul_offOrbitIntegral_of_pos`](17-eq_mul_offOrbitIntegral_of_pos.md#frag-7ec1ab22)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

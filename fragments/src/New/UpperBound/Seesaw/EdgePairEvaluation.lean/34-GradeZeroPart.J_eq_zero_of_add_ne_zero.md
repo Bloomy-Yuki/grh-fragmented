@@ -39,6 +39,7 @@ content_hash: 59a60ef2a157
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`GradeZeroPart`](32-GradeZeroPart.md#frag-85d27978)
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`GradeZeroPart.proj_pos_mul_J`](35-GradeZeroPart.proj_pos_mul_J.md#frag-71bb0dbe)
@@ -64,7 +65,7 @@ lemma GradeZeroPart.J_eq_zero_of_add_ne_zero (Z : GradeZeroPart V V'' w) {a b : 
     (hab : w a + w b ≠ 0) : V.J a b = 0 :=
   by_contra fun h_ne ↦ hab (Z.grade_add_eq_zero a b h_ne)
 ```
-<sub>`frag:db3dfd88` · L701–710 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`GradeZeroPart`](32-GradeZeroPart.md#frag-85d27978)</sub>
+<sub>`frag:db3dfd88` · L701–710 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`GradeZeroPart`](32-GradeZeroPart.md#frag-85d27978), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

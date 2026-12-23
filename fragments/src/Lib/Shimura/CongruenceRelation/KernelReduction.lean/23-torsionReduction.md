@@ -37,6 +37,9 @@ content_hash: fb4e717c366e
 
 **Depends on:**
 - [`FullLevelStructure`](../../ThetaModuli/ThetaFamilyRigidity.lean/19-FullLevelStructure.md#frag-07368d3f) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
@@ -73,7 +76,7 @@ private noncomputable def torsionReduction (e : y.FullLevelStructure)
     simp [← ModuleObj.comp_smul, (mem_torsionBySet_iff _ _).1 s.property a, ← map_smul]⟩)
     (by simp [comp_add])
 ```
-<sub>`frag:db3cc971` · L802–812 · uses [`FullLevelStructure`](../../ThetaModuli/ThetaFamilyRigidity.lean/19-FullLevelStructure.md#frag-07368d3f), [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b), [`placeTorsion`](06-placeTorsion-and-1-more.md#frag-2535d930), [`isGroupBaseChange`](../../ThetaModuli/ThetaFamilyRigidity.lean/14-isGroupBaseChange.md#frag-8fc2550a) +2 more</sub>
+<sub>`frag:db3cc971` · L802–812 · uses [`FullLevelStructure`](../../ThetaModuli/ThetaFamilyRigidity.lean/19-FullLevelStructure.md#frag-07368d3f), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

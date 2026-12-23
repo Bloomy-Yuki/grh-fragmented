@@ -103,7 +103,7 @@ Statement and proof: $y\ge100$.
 lemma hundred_le (h_scale : P.IsLargeScale n y W) : 100 ≤ y := by
   linarith [h_scale.log_W_le, log_nonneg h_scale.one_le]
 ```
-<sub>`frag:3f1002b4` · L734–736 · uses [`Parameters.IsLargeScale`](27-Parameters.IsLargeScale.md#frag-07088e63), [`one_le`](#frag-fbda21f4)</sub>
+<sub>`frag:3f1002b4` · L734–736 · uses [`Parameters.IsLargeScale`](27-Parameters.IsLargeScale.md#frag-07088e63), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`one_le`](#frag-fbda21f4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -178,7 +178,7 @@ lemma two_pow_le (h_scale : P.IsLargeScale n y W) (hs : s ≤ 32 * y) : 2 ^ s �
   (h_scale.q₁_mul_d_le hs).trans' <| mod_cast Nat.le_of_dvd (mul_pos (NeZero.pos _) P.d_prime.pos)
     (((pow_dvd_pow 2 s.le_succ).trans P.two_pow_dvd_q₁).mul_right P.d)
 ```
-<sub>`frag:fa6cc973` · L751–754 · uses [`Parameters.IsLargeScale`](27-Parameters.IsLargeScale.md#frag-07088e63), [`q₁_mul_d_le`](#frag-0d8b3143), [`two_pow_dvd_q₁`](../FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-d7e5d4da)</sub>
+<sub>`frag:fa6cc973` · L751–754 · uses [`Parameters.IsLargeScale`](27-Parameters.IsLargeScale.md#frag-07088e63), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁_mul_d_le`](#frag-0d8b3143), [`two_pow_dvd_q₁`](../FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-d7e5d4da)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

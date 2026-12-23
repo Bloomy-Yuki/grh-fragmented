@@ -51,7 +51,8 @@ content_hash: e5f05713eeae
 - [`datumPoint_eq_iff`](../UniversalFamily.lean/26-isPointOf_datumPoint-and-2-more.md#frag-1a8a24d9) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`GraphClosure.exists_level_point_eq`](../UniversalFamily.lean/28-GraphClosure.exists_level_point_eq.md#frag-aad29be2) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.Variety.exists_model`](13-New.Variety.exists_model.md#frag-857ea4e3)
 <!-- /frag:links -->
 
 <a id="frag-df61824a"></a>

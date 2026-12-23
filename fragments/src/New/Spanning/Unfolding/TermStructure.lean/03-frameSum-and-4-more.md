@@ -127,7 +127,7 @@ TODO(agent): one line saying what this block is.
 def framePerp (γ : S.G E) : Submodule E (𝔰.BesselIndex → E) :=
   ((framePair γ)ᴴ * S.ratGram).mulVecLin.ker
 ```
-<sub>`frag:724c3302` · L76–78 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`framePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-37062abc), [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7)</sub>
+<sub>`frag:724c3302` · L76–78 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`framePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-37062abc), [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -153,7 +153,7 @@ def inclPositive : (𝔰.κ → E) →ₗ[E] (𝔰.MiddleIndex → E) where
   map_add' v w := by rw [← elim_add_add, add_zero]
   map_smul' c v := by ext (i | i) <;> simp
 ```
-<sub>`frag:8931009c` · L81–86 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9)</sub>
+<sub>`frag:8931009c` · L81–86 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -176,7 +176,7 @@ TODO(agent): one line saying what this block is.
 def linkedX₀ (γ : S.G E) : Submodule E (𝔰.κ → E) :=
   (inclPositive E 𝔰).range.comap (linkIsometry γ ∘ₗ inclPositive E 𝔰)
 ```
-<sub>`frag:a20f76b9` · L89–91 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`inclPositive`](#frag-8931009c), [`linkIsometry`](../Link.lean/37-linkIsometry.md#frag-b2e98c85)</sub>
+<sub>`frag:a20f76b9` · L89–91 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`inclPositive`](#frag-8931009c), [`linkIsometry`](../Link.lean/37-linkIsometry.md#frag-b2e98c85)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -199,7 +199,7 @@ TODO(agent): one line saying what this block is.
 def framePerpToX₀ (γ : S.G E) : framePerp γ →ₗ[E] (𝔰.κ → E) :=
   (LinearMap.funLeft E E 𝔰.indexX₀).domRestrict (framePerp γ)
 ```
-<sub>`frag:7cffd27f` · L94–96 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`framePerp`](#frag-724c3302), [`Shape.indexX₀`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c)</sub>
+<sub>`frag:7cffd27f` · L94–96 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`framePerp`](#frag-724c3302), [`Shape.indexX₀`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

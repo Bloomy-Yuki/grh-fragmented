@@ -37,11 +37,13 @@ content_hash: 77247059a1b0
 
 **Depends on:**
 - [`IsUnimodular`](28-IsUnimodular.md#frag-980f5ac6)
+- [`Shape.Form`, `Shape.BesselIndex`](../../Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.splitGram`](../../Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`Shape.BesselIndex`](../../Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`splitGram_mul_splitGram_eq_one`](32-mem_besselU-and-6-more.md#frag-8d4f2f87)
 - [`intGL`](../../Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`mem_intGL`](../../Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`_root_.Membership.mem.isIntMatrix_inv`](30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-0d83d5d1)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -60,7 +62,7 @@ subring R), then so is the Gram matrix `T.splitGram` of the space obtained by ad
 planes. -/
 lemma splitGram (hT : IsUnimodular R T) : IsUnimodular R T.splitGram := by
 ```
-<sub>`frag:dad06681` · L754–757 · uses [`IsUnimodular`](28-IsUnimodular.md#frag-980f5ac6), [`Shape.Form.splitGram`](../../Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c)</sub>
+<sub>`frag:dad06681` · L754–757 · uses [`IsUnimodular`](28-IsUnimodular.md#frag-980f5ac6), [`Shape.Form`](../../Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.splitGram`](../../Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ end IsUnimodular
 
 end UnimodularForms
 ```
-<sub>`frag:34f64e86` · L759–772 · uses [`Shape.BesselIndex`](../../Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.Form.splitGram`](../../Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`splitGram_mul_splitGram_eq_one`](32-mem_besselU-and-6-more.md#frag-8d4f2f87), [`intGL`](../../Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`mem_intGL`](../../Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4)</sub>
+<sub>`frag:34f64e86` · L759–772 · uses [`Shape.BesselIndex`](../../Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.splitGram`](../../Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`splitGram_mul_splitGram_eq_one`](32-mem_besselU-and-6-more.md#frag-8d4f2f87), [`intGL`](../../Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`mem_intGL`](../../Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4), [`_root_.Membership.mem.isIntMatrix_inv`](30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-0d83d5d1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

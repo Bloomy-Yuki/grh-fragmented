@@ -41,6 +41,7 @@ content_hash: 08801aed7b32
 - [`ResidueRing`, `reduction`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`modKernel`](../Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`primAddChar`](../Defs.lean/31-primAddChar.md#frag-48ae9dcc) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`flipPoly`](11-flipPoly.md#frag-36fc068c)
 - [`Modulus.flipScalar`](13-Modulus.flipScalar-and-1-more.md#frag-8c06e3d6)
@@ -82,7 +83,7 @@ lemma Exchange.exists_conj_modKernel_eq_swap (a b : AutChar E) :
             (matrixFourier 𝔪.primAddChar fun v : Matrix m n 𝔪.ResidueRing ↦ conj (D v))
             (flipPoly s t (P.map conj)) h (g * 𝔪.flipScalar n) := by
 ```
-<sub>`frag:cc579a30` · L563–577 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`modKernel`](../Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704), [`primAddChar`](../Defs.lean/31-primAddChar.md#frag-48ae9dcc), [`flipPoly`](11-flipPoly.md#frag-36fc068c), [`Modulus.flipScalar`](13-Modulus.flipScalar-and-1-more.md#frag-8c06e3d6)</sub>
+<sub>`frag:cc579a30` · L563–577 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`modKernel`](../Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`primAddChar`](../Defs.lean/31-primAddChar.md#frag-48ae9dcc), [`flipPoly`](11-flipPoly.md#frag-36fc068c), [`Modulus.flipScalar`](13-Modulus.flipScalar-and-1-more.md#frag-8c06e3d6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +124,7 @@ TODO(agent): one line saying what this block is.
   rw [h_neg a b 𝔪, h_flip, h_ft, mul_assoc]
   simp [inv_mul_cancel_comm]
 ```
-<sub>`frag:16947485` · L579–599 · uses [`exists_conj_modKernel_eq_mul_modKernel_neg`](../KernelLaws.lean/21-exists_conj_modKernel_eq_mul_modKernel_neg.md#frag-58a2f11f), [`Modulus.exists_modKernel_flip`](18-Modulus.exists_modKernel_flip.md#frag-466a4644), [`star_normNegOne_mul_self`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/34-star_normNegOne_mul_self.md#frag-24614c66), [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e), [`WeilData.upsilonU1`](../Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`primAddChar`](../Defs.lean/31-primAddChar.md#frag-48ae9dcc), [`reduction`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-39eeed39), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) +2 more</sub>
+<sub>`frag:16947485` · L579–599 · uses [`exists_conj_modKernel_eq_mul_modKernel_neg`](../KernelLaws.lean/21-exists_conj_modKernel_eq_mul_modKernel_neg.md#frag-58a2f11f), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Modulus.exists_modKernel_flip`](18-Modulus.exists_modKernel_flip.md#frag-466a4644), [`star_normNegOne_mul_self`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/34-star_normNegOne_mul_self.md#frag-24614c66), [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e), [`WeilData.upsilonU1`](../Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`primAddChar`](../Defs.lean/31-primAddChar.md#frag-48ae9dcc), [`reduction`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-39eeed39) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

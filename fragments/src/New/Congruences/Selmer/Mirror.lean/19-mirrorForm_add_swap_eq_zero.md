@@ -38,14 +38,15 @@ content_hash: ab748a428ed2
 
 **Depends on:**
 - [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
-- [`Ω`, `ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Ω`, `ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
+- [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
+- [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`dualSelmer`](../Count.lean/13-dualSelmer.md#frag-4fc06fe7) · `src/New/Congruences/Selmer/Count.lean`
 - [`tiedSelmer`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-0370a5f0) · `src/New/Congruences/Selmer/SelmerData.lean`
-- [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`IsNewAuxiliaryPrime`](../SelmerData.lean/16-IsNewAuxiliaryPrime.md#frag-37d67d01) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`frobInTameImage`](13-frobInTameImage.md#frag-27ae1871)
 - [`sahGroup`](../SelmerData.lean/22-sahGroup.md#frag-60a48b98) · `src/New/Congruences/Selmer/SelmerData.lean`
@@ -88,7 +89,7 @@ lemma mirrorForm_add_swap_eq_zero {hp : IsTiedPrimes ℓ S₀ V W N P₀ J x}
     (t : O) {h h' : Gal(Ω/E)} (hh : h ∈ T.sahGroup) (hh' : h' ∈ T.sahGroup) :
     mirrorForm z y t h h' + mirrorForm z y t h' h = 0 := by
 ```
-<sub>`frag:4cf599e4` · L494–510 · uses [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`dualSelmer`](../Count.lean/13-dualSelmer.md#frag-4fc06fe7) +6 more</sub>
+<sub>`frag:4cf599e4` · L494–510 · uses [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +122,7 @@ TODO(agent): one line saying what this block is.
     abel
   simpa [mirrorForm_self_eq_zero hy hz hz_frobInTameImage t, hh, hh', mul_mem] using h_expand.symm
 ```
-<sub>`frag:58a04048` · L512–524 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`reductionKer`](../Count.lean/03-reductionModule-and-1-more.md#frag-14ac57e7), [`mem_selmerModule_iff`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/02-mem_selmerModule_iff.md#frag-76240ec2), [`smul_eq_self_of_mem_reductionKer`](../Count.lean/04-mem_reductionKer-and-3-more.md#frag-e98d874c), [`sahGroup_le_reductionKerInfConj`](06-mem_reductionKerInfConj-and-2-more.md#frag-eaa4e1ec), [`mirrorForm`](12-mirrorForm.md#frag-afd97baa), [`characterModule_add_apply`](03-characterModule_add_apply-and-1-more.md#frag-0477da61), [`mirrorForm_self_eq_zero`](18-mirrorForm_self_eq_zero.md#frag-2496caad)</sub>
+<sub>`frag:58a04048` · L512–524 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`reductionKer`](../Count.lean/03-reductionModule-and-1-more.md#frag-14ac57e7), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`mem_selmerModule_iff`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/02-mem_selmerModule_iff.md#frag-76240ec2), [`smul_eq_self_of_mem_reductionKer`](../Count.lean/04-mem_reductionKer-and-3-more.md#frag-e98d874c), [`sahGroup_le_reductionKerInfConj`](06-mem_reductionKerInfConj-and-2-more.md#frag-eaa4e1ec), [`mirrorForm`](12-mirrorForm.md#frag-afd97baa) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: fe7c0fe1c560
 
 **Depends on:**
 - [`pairing`, `atPoint`](../Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
+- [`Pic`](../../../General/Geometry/LineBundles.lean/41-Pic.md#frag-1d6203b7) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsAdditive`](../Basic.lean/06-IsAdditive-and-2-more.md#frag-6cb39543) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`pull`](../../../General/Geometry/LineBundles.lean/48-pull.md#frag-5bdba080) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`pull_comp`](../../../General/Geometry/LineBundles.lean/49-pull_picClass-and-2-more.md#frag-3487761b) · `src/Lib/General/Geometry/LineBundles.lean`
@@ -63,7 +64,7 @@ TODO(agent): one line saying what this block is.
 in the `T`-points `x`, `y` of `A`. -/
 lemma pairing_comm : c.pairing x y = c.pairing y x := by grind [pairing]
 ```
-<sub>`frag:331a4faa` · L178–180 · uses [`pairing`](../Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc)</sub>
+<sub>`frag:331a4faa` · L178–180 · uses [`pairing`](../Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc), [`Pic`](../../../General/Geometry/LineBundles.lean/41-Pic.md#frag-1d6203b7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +89,7 @@ lemma pairing_comp [AddObj B] (f : B ⟶ A) [IsAdditive f] (x y : T ⟶ B) :
     (c.pull f.left).pairing x y = c.pairing (x ≫ f) (y ≫ f) := by
   simp [pairing, Pic.atPoint, ← c.pull_comp, ← comp_left, add_comp]
 ```
-<sub>`frag:3afa07bd` · L183–187 · uses [`IsAdditive`](../Basic.lean/06-IsAdditive-and-2-more.md#frag-6cb39543), [`pull`](../../../General/Geometry/LineBundles.lean/48-pull.md#frag-5bdba080), [`pairing`](../Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc), [`atPoint`](../Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-acd2b02e), [`pull_comp`](../../../General/Geometry/LineBundles.lean/49-pull_picClass-and-2-more.md#frag-3487761b)</sub>
+<sub>`frag:3afa07bd` · L183–187 · uses [`IsAdditive`](../Basic.lean/06-IsAdditive-and-2-more.md#frag-6cb39543), [`pull`](../../../General/Geometry/LineBundles.lean/48-pull.md#frag-5bdba080), [`Pic`](../../../General/Geometry/LineBundles.lean/41-Pic.md#frag-1d6203b7), [`pairing`](../Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc), [`atPoint`](../Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-acd2b02e), [`pull_comp`](../../../General/Geometry/LineBundles.lean/49-pull_picClass-and-2-more.md#frag-3487761b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

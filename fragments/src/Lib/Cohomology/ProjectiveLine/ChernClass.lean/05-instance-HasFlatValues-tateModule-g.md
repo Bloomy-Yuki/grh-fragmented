@@ -38,7 +38,7 @@ content_hash: e980acdd9149
 **Depends on:**
 - [`HasFlatValues`](../../Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`tateModule`](04-tateModule.md#frag-783af17f)
-- [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`TestOver`, `ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`Gm`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/07-Gm.md#frag-62dcfe94) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -61,7 +61,7 @@ instance : HasFlatValues (tateModule g) where
       HasUniqueDiv.of_isTorsionFree ℚᵐᵒᵖ (ℚ →+ (ringOf g ⋙ Gm) c)
     exact inferInstanceAs (Flat ℤ (AddMonoidHom.ker _))
 ```
-<sub>`frag:3ae48c5d` · L97–103 · uses [`HasFlatValues`](../../Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1), [`tateModule`](04-tateModule.md#frag-783af17f), [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`Gm`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/07-Gm.md#frag-62dcfe94)</sub>
+<sub>`frag:3ae48c5d` · L97–103 · uses [`HasFlatValues`](../../Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1), [`tateModule`](04-tateModule.md#frag-783af17f), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`Gm`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/07-Gm.md#frag-62dcfe94)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

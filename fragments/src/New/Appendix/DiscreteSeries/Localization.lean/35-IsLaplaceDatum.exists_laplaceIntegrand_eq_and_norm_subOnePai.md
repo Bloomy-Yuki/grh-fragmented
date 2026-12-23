@@ -38,6 +38,8 @@ content_hash: 301efd045871
 
 **Depends on:**
 - [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`noncompactPart`](02-noncompactPart.md#frag-c0bb9c9e)
 - [`_root_.New.HCParam.laplaceIntegrand`, `subOnePair`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
 - [`onBlock`, `offBlockIndicator`](09-offBlockIndicator-and-1-more.md#frag-a2e26b88)
@@ -81,7 +83,7 @@ lemma IsLaplaceDatum.exists_laplaceIntegrand_eq_and_norm_subOnePair_le
       ‖(subOnePair j t).1‖ ≤ 4 * r ∧
       ‖(subOnePair j t).2‖ ≤ 4 * r := by
 ```
-<sub>`frag:b771044e` · L713–728 · uses [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a), [`noncompactPart`](02-noncompactPart.md#frag-c0bb9c9e), [`_root_.New.HCParam.laplaceIntegrand`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4), [`subOnePair`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535)</sub>
+<sub>`frag:b771044e` · L713–728 · uses [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`noncompactPart`](02-noncompactPart.md#frag-c0bb9c9e), [`_root_.New.HCParam.laplaceIntegrand`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4), [`subOnePair`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -151,7 +153,7 @@ end Localization
 
 end
 ```
-<sub>`frag:e4811a62` · L730–779 · uses [`onBlock`](09-offBlockIndicator-and-1-more.md#frag-a2e26b88), [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353), [`offBlockIndicator`](09-offBlockIndicator-and-1-more.md#frag-2e88fc62), [`subOnePair`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535), [`norm_onBlock_gram_sub_one_le`](12-norm_onBlock_gram_sub_one_le.md#frag-62d21a87), [`IsLaplaceDatum.norm_intDiagonal_mul_subOnePair_sq_le`](31-IsLaplaceDatum.norm_intDiagonal_mul_subOnePair_sq_le.md#frag-fac010c9), [`exists_unitary_mul_posSemidef`](../SteepParameters.lean/02-exists_unitary_mul_posSemidef.md#frag-43591504), [`norm_sub_one_le_norm_mul_self_sub_one`](08-norm_sub_one_le_norm_mul_self_sub_one.md#frag-6408b641) +6 more</sub>
+<sub>`frag:e4811a62` · L730–779 · uses [`onBlock`](09-offBlockIndicator-and-1-more.md#frag-a2e26b88), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353), [`offBlockIndicator`](09-offBlockIndicator-and-1-more.md#frag-2e88fc62), [`subOnePair`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535), [`norm_onBlock_gram_sub_one_le`](12-norm_onBlock_gram_sub_one_le.md#frag-62d21a87), [`IsLaplaceDatum.norm_intDiagonal_mul_subOnePair_sq_le`](31-IsLaplaceDatum.norm_intDiagonal_mul_subOnePair_sq_le.md#frag-fac010c9), [`exists_unitary_mul_posSemidef`](../SteepParameters.lean/02-exists_unitary_mul_posSemidef.md#frag-43591504) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

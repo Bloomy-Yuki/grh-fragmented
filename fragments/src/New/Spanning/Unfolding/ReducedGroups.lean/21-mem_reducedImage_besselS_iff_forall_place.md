@@ -38,6 +38,8 @@ content_hash: 1782cd61e84a
 
 **Depends on:**
 - [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`mem_reducedImage_iff_forall_place`](20-mem_reducedImage_iff_forall_place.md#frag-0855960b)
 
@@ -61,7 +63,7 @@ theorem mem_reducedImage_besselS_iff_forall_place {s : S.ResidueGL} :
       ∀ (i : Fin 2) (w : S.chosenPlaces i), ∃ t ∈ S.reducedImage besselS, t i w = s i w :=
   S.mem_reducedImage_iff_forall_place fun _ ↦ Iff.rfl
 ```
-<sub>`frag:8980986b` · L439–445 · uses [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`mem_reducedImage_iff_forall_place`](20-mem_reducedImage_iff_forall_place.md#frag-0855960b)</sub>
+<sub>`frag:8980986b` · L439–445 · uses [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`mem_reducedImage_iff_forall_place`](20-mem_reducedImage_iff_forall_place.md#frag-0855960b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

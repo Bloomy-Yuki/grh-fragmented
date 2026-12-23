@@ -38,7 +38,9 @@ content_hash: 4ed275942ab7
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`reduction`, `residueEquiv`](05-diagN-and-2-more.md#frag-b567c921)
+- [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825)
 - [`residueAt`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-057a3447) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`residueAt_eq_zero`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/14-evalPlaces_mem_O-and-2-more.md#frag-e76a9824) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 
@@ -67,7 +69,7 @@ place `w` of `P`, where `c w` is read in `[0, N)`. -/
 lemma reduction_eq_iff {x : O (F := LocProd P)} {c : P → ZMod N} :
     Λ.reduction x = c ↔ ∀ w : P, v (((x : LocProd P) w - (c w).val) / N) ≤ 1 := by
 ```
-<sub>`frag:ba54be1d` · L109–116 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`reduction`](05-diagN-and-2-more.md#frag-b567c921)</sub>
+<sub>`frag:ba54be1d` · L109–116 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reduction`](05-diagN-and-2-more.md#frag-b567c921), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +100,7 @@ TODO(agent): one line saying what this block is.
     _ ↔ v (((x : LocProd P) w - (c w).val) / N) ≤ 1 := by
         simp [Λ.v_natCast, div_le_iff₀, ← lt_mul_exp_iff_le, ← exp_add]
 ```
-<sub>`frag:848efe2d` · L118–128 · uses [`reduction`](05-diagN-and-2-more.md#frag-b567c921), [`residueEquiv`](05-diagN-and-2-more.md#frag-a2873620), [`residueAt`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-057a3447), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`residueAt_eq_zero`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/14-evalPlaces_mem_O-and-2-more.md#frag-e76a9824)</sub>
+<sub>`frag:848efe2d` · L118–128 · uses [`reduction`](05-diagN-and-2-more.md#frag-b567c921), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`residueEquiv`](05-diagN-and-2-more.md#frag-a2873620), [`residueAt`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-057a3447), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`residueAt_eq_zero`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/14-evalPlaces_mem_O-and-2-more.md#frag-e76a9824)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

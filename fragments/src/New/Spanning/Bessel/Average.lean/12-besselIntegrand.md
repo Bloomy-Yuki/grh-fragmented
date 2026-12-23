@@ -41,6 +41,7 @@ content_hash: c34e4ee2ed3d
 - [`J₁`, `G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.besselGraph`](03-Shape.besselGraph.md#frag-60b751c4)
 - [`wave`](../../../../Lib/General/Groups/BesselGroups.lean/05-wave.md#frag-4e47bdb4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -82,7 +83,7 @@ def besselIntegrand (y : 𝔰.G₁) (s : 𝔰.besselGraph) : EuclideanSpace ℂ 
   l.dsCoeffInFrame (x⁻¹ * (s.1.1 * y)) • wave (-simpleRootSum s.1.1) •
     (besselValueRep rep s.1.2⁻¹).1 v
 ```
-<sub>`frag:97ab9153` · L158–169 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`DiscreteSeries.SignFrame`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-e5f6f948), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.besselGraph`](03-Shape.besselGraph.md#frag-60b751c4), [`HCParam.dsCoeffInFrame`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-65b8abbd) +3 more</sub>
+<sub>`frag:97ab9153` · L158–169 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`DiscreteSeries.SignFrame`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-e5f6f948), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.besselGraph`](03-Shape.besselGraph.md#frag-60b751c4) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

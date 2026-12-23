@@ -40,14 +40,15 @@ content_hash: e114b65b02ab
 - [`Gp`](../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`jump`](../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`matrixRep`, `_root_.New.HasHodgeTateWeight`](../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-98428bc9) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`IsEigenQuotient`](02-IsEigenQuotient.md#frag-06599898)
 - [`hodgeTateMaps`](../../PadicHodge/Crystalline/Basic.lean/11-hodgeTateMaps.md#frag-2b075868) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`hodgeTateMaps.pull`](../../PadicHodge/Crystalline/HodgeTateJumps.lean/15-hodgeTateMaps.pull.md#frag-b7f6705a) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [`mem_hodgeTateMaps_of_span`](../../PadicHodge/Crystalline/HodgeTateForms.lean/04-mem_hodgeTateMaps_of_span.md#frag-e9d7cd99) · `src/Lib/PadicHodge/Crystalline/HodgeTateForms.lean`
 - [`jump_eq_zero_iff`](../../PadicHodge/Crystalline/HodgeTateJumps.lean/18-jump_eq_zero_iff.md#frag-62c914df) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [`New.Variety.exists_words_comb_eq_zero`](../../General/LinearAlgebra/Eigenvalues.lean/09-New.Variety.exists_words_comb_eq_zero.md#frag-874aaf72) · `src/Lib/General/LinearAlgebra/Eigenvalues.lean`
+- [`IsCrystalline`, `tensorAction`](../../PadicHodge/Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-286170b5) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`New.Period.tate_eq_zero_of_cyclotomicGp_twist`](../../PadicHodge/TateSen.lean/06-New.Period.tate_eq_zero_of_cyclotomicGp_twist.md#frag-22ad30b0) · `src/Lib/PadicHodge/TateSen.lean`
 - [`nhds_one_le_map_nearOne`](../../PadicHodge/Crystalline/Basic.lean/22-nhds_one_le_map_nearOne.md#frag-dd4636ca) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
-- [`tensorAction`](../../PadicHodge/Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-d801845b) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`cyclotomicGp`](../../PadicHodge/PeriodRings/AxTheorem.lean/20-cyclotomicGp-and-1-more.md#frag-80758b15) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 
 **Used by:**
@@ -182,7 +183,7 @@ end New.Variety
 
 end EigenQuotient
 ```
-<sub>`frag:b021cbed` · L307–386 · uses [`hodgeTateMaps`](../../PadicHodge/Crystalline/Basic.lean/11-hodgeTateMaps.md#frag-2b075868), [`hodgeTateMaps.pull`](../../PadicHodge/Crystalline/HodgeTateJumps.lean/15-hodgeTateMaps.pull.md#frag-b7f6705a), [`matrixRep`](../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-98428bc9), [`mem_hodgeTateMaps_of_span`](../../PadicHodge/Crystalline/HodgeTateForms.lean/04-mem_hodgeTateMaps_of_span.md#frag-e9d7cd99), [`jump_eq_zero_iff`](../../PadicHodge/Crystalline/HodgeTateJumps.lean/18-jump_eq_zero_iff.md#frag-62c914df), [`New.Variety.exists_words_comb_eq_zero`](../../General/LinearAlgebra/Eigenvalues.lean/09-New.Variety.exists_words_comb_eq_zero.md#frag-874aaf72), [`New.Period.tate_eq_zero_of_cyclotomicGp_twist`](../../PadicHodge/TateSen.lean/06-New.Period.tate_eq_zero_of_cyclotomicGp_twist.md#frag-22ad30b0), [`nhds_one_le_map_nearOne`](../../PadicHodge/Crystalline/Basic.lean/22-nhds_one_le_map_nearOne.md#frag-dd4636ca) +2 more</sub>
+<sub>`frag:b021cbed` · L307–386 · uses [`IsEigenQuotient`](02-IsEigenQuotient.md#frag-06599898), [`hodgeTateMaps`](../../PadicHodge/Crystalline/Basic.lean/11-hodgeTateMaps.md#frag-2b075868), [`hodgeTateMaps.pull`](../../PadicHodge/Crystalline/HodgeTateJumps.lean/15-hodgeTateMaps.pull.md#frag-b7f6705a), [`matrixRep`](../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-98428bc9), [`mem_hodgeTateMaps_of_span`](../../PadicHodge/Crystalline/HodgeTateForms.lean/04-mem_hodgeTateMaps_of_span.md#frag-e9d7cd99), [`jump_eq_zero_iff`](../../PadicHodge/Crystalline/HodgeTateJumps.lean/18-jump_eq_zero_iff.md#frag-62c914df), [`New.Variety.exists_words_comb_eq_zero`](../../General/LinearAlgebra/Eigenvalues.lean/09-New.Variety.exists_words_comb_eq_zero.md#frag-874aaf72), [`IsCrystalline`](../../PadicHodge/Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-286170b5) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

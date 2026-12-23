@@ -38,6 +38,7 @@ content_hash: 0e14ac359c5c
 
 **Depends on:**
 - [`Classes`, `G`, `M`, `frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsLift`](17-IsLift.md#frag-89cfd7e4)
 - [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d) · `src/Lib/Adelic/Witt/WittTheorem.lean`
@@ -81,7 +82,7 @@ lemma IsLift.exists_conjTranspose_framePartX₀_mul_eq_neg {c : S.Classes} {r : 
     ∃ u ∈ S.classUnipotent₀ c,
       (framePartX₀ (u * γ))ᴴ * y = -((S.M : E) • ((isotropicRows (S.frameProducts γ))ᴴ * w')) := by
 ```
-<sub>`frag:2d1fd0f0` · L487–501 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsLift`](17-IsLift.md#frag-89cfd7e4), [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`colLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-643fe847), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad) +6 more</sub>
+<sub>`frag:2d1fd0f0` · L487–501 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsLift`](17-IsLift.md#frag-89cfd7e4), [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`colLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-643fe847), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +121,7 @@ TODO(agent): one line saying what this block is.
         rw [h_orth, h_product, Matrix.mul_sub, smul_sub]
         abel
 ```
-<sub>`frag:0003450e` · L503–521 · uses [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`classCoordX₀`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ee659e8a), [`exists_conjTranspose_mul_eq_of_row_mem`](20-exists_conjTranspose_mul_eq_of_row_mem.md#frag-0da7dc59), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) +5 more</sub>
+<sub>`frag:0003450e` · L503–521 · uses [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`classCoordX₀`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ee659e8a), [`exists_conjTranspose_mul_eq_of_row_mem`](20-exists_conjTranspose_mul_eq_of_row_mem.md#frag-0da7dc59), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

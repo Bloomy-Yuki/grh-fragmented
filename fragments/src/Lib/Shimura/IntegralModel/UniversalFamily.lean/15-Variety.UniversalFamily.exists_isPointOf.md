@@ -38,6 +38,7 @@ content_hash: 43e88d7ca576
 
 **Depends on:**
 - [`Variety.UniversalFamily`](11-Variety.UniversalFamily.md#frag-c3a3f954)
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
@@ -72,7 +73,7 @@ lemma Variety.UniversalFamily.exists_isPointOf (U : UniversalFamily D R) (𝔪 :
   rw [← hf.ballPoint_zero]
   exact ⟨homMk _, U.model (f, 0), rfl⟩
 ```
-<sub>`frag:87edee38` · L660–672 · uses [`Variety.UniversalFamily`](11-Variety.UniversalFamily.md#frag-c3a3f954), [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744), [`NonzeroTorsion`](../../HeckeTower/Model.lean/35-NonzeroTorsion-and-1-more.md#frag-6683433c), [`exists_isBallFamily`](../../Uniformisation/BallModel.lean/27-exists_isBallFamily.md#frag-aafdbc0d)</sub>
+<sub>`frag:87edee38` · L660–672 · uses [`Variety.UniversalFamily`](11-Variety.UniversalFamily.md#frag-c3a3f954), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744), [`NonzeroTorsion`](../../HeckeTower/Model.lean/35-NonzeroTorsion-and-1-more.md#frag-6683433c), [`exists_isBallFamily`](../../Uniformisation/BallModel.lean/27-exists_isBallFamily.md#frag-aafdbc0d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

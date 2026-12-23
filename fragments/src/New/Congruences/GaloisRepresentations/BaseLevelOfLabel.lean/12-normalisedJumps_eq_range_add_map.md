@@ -39,6 +39,8 @@ content_hash: 0f6749066021
 **Depends on:**
 - [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FitsParams`](../../../UpperBound/Objects/AuxiliaryPair.lean/38-FitsParams.md#frag-021606db) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`normalisedJumps`](09-normalisedJumps.md#frag-acdd6228)
 - [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
@@ -78,7 +80,7 @@ theorem normalisedJumps_eq_range_add_map (O : DescentPair D.E r n) (h_even : Eve
           ((O.rankDiff : ℤ) - 1 - cmSign σ * (l (NumberField.InfinitePlace.mk σ) c -
             2 * O.weight (NumberField.InfinitePlace.mk σ))) / 2 := by
 ```
-<sub>`frag:8c08fbee` · L350–362 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`FitsParams`](../../../UpperBound/Objects/AuxiliaryPair.lean/38-FitsParams.md#frag-021606db), [`normalisedJumps`](09-normalisedJumps.md#frag-acdd6228), [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a), [`cmSign`](../../LocalLoss/Basic.lean/02-cmSign-and-1-more.md#frag-1bf43c85)</sub>
+<sub>`frag:8c08fbee` · L350–362 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FitsParams`](../../../UpperBound/Objects/AuxiliaryPair.lean/38-FitsParams.md#frag-021606db), [`normalisedJumps`](09-normalisedJumps.md#frag-acdd6228), [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a), [`cmSign`](../../LocalLoss/Basic.lean/02-cmSign-and-1-more.md#frag-1bf43c85)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +131,7 @@ TODO(agent): one line saying what this block is.
       · exact .inl ⟨_, Nat.sub_one_sub_lt hb, by omega⟩
   · simp [normalisedJumps, jumps, DescentPair.rankDiff, h_lt.le]
 ```
-<sub>`frag:20eb3fd4` · L364–394 · uses [`normalisedJumps`](09-normalisedJumps.md#frag-acdd6228), [`New.Weight.nodup_jumps`](../../../../Lib/GaloisRep/Main/Defs.lean/06-New.Weight.nodup_jumps.md#frag-f01f11b3), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`detExp`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-e88664d9), [`normalisedJumps_eq_map_hcParameter`](11-normalisedJumps_eq_map_hcParameter.md#frag-8ca84ee1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`hcParameter`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-077bf9b3), [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2) +6 more</sub>
+<sub>`frag:20eb3fd4` · L364–394 · uses [`normalisedJumps`](09-normalisedJumps.md#frag-acdd6228), [`New.Weight.nodup_jumps`](../../../../Lib/GaloisRep/Main/Defs.lean/06-New.Weight.nodup_jumps.md#frag-f01f11b3), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`detExp`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-e88664d9), [`normalisedJumps_eq_map_hcParameter`](11-normalisedJumps_eq_map_hcParameter.md#frag-8ca84ee1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

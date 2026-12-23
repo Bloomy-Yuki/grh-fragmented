@@ -38,6 +38,7 @@ content_hash: 2a325f220a9d
 **Depends on:**
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsRapid`](../../Reduction/FirstMinimumShortBases.lean/09-IsRapid.md#frag-a293c3ff) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`height_pos`](22-one_le_height-and-1-more.md#frag-9393128f)
 
@@ -58,7 +59,7 @@ with ht the height of V) has rapid decay. -/
 theorem IsRapid.smul_add_smul {F' : G E s → ℂ} (hF : V.IsRapid F) (hF' : V.IsRapid F')
     (a b : ℂ) : V.IsRapid (a • F + b • F') := by
 ```
-<sub>`frag:347e3c2e` · L441–444 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsRapid`](../../Reduction/FirstMinimumShortBases.lean/09-IsRapid.md#frag-a293c3ff)</sub>
+<sub>`frag:347e3c2e` · L441–444 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsRapid`](../../Reduction/FirstMinimumShortBases.lean/09-IsRapid.md#frag-a293c3ff), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +89,7 @@ TODO(agent): one line saying what this block is.
       grw [norm_add_le, norm_smul, norm_smul, add_mul, mul_assoc, mul_assoc]
     _ ≤ ‖a‖ * C + ‖b‖ * C' := by grw [hC, hC']
 ```
-<sub>`frag:1f4c7457` · L446–455 · uses [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`height_pos`](22-one_le_height-and-1-more.md#frag-9393128f)</sub>
+<sub>`frag:1f4c7457` · L446–455 · uses [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`height_pos`](22-one_le_height-and-1-more.md#frag-9393128f), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

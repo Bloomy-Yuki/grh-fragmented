@@ -37,10 +37,13 @@ content_hash: 288366ee2b39
 
 **Depends on:**
 - [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`goodLift`](03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a)
 - [`integralForms`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/42-integralForms.md#frag-0f8b24eb) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
 - [`e₀`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/25-e0.md#frag-41323edd) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
 - [`New.Selmer.DenominatorLe.clearsProjection`](../../../Congruences/FitTwistsExist.lean/02-New.Selmer.DenominatorLe.clearsProjection.md#frag-92afbfa5) · `src/New/Congruences/FitTwistsExist.lean`
@@ -75,7 +78,7 @@ def ClearsProjection {ℓ : ℕ} [Fact ℓ.Prime] (ι : ℂ ≃+* PadicAlgCl ℓ
         (Λ ((D.goodLift ϑ j).range.orthogonalProjectionOnto y) : (D.descentPair ϑ j).FormV) ∈
           LevelPlaces.LevelForm.integralForms ⟨(algebraMap (PadicAlgCl ℓ) ℂ_[ℓ]).comp ι.toRingHom⟩
 ```
-<sub>`frag:78ba2c9c` · L169–185 · uses [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`goodLift`](03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a), [`integralForms`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/42-integralForms.md#frag-0f8b24eb), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`e₀`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/25-e0.md#frag-41323edd)</sub>
+<sub>`frag:78ba2c9c` · L169–185 · uses [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`goodLift`](03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a), [`integralForms`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/42-integralForms.md#frag-0f8b24eb), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`e₀`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/25-e0.md#frag-41323edd), [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

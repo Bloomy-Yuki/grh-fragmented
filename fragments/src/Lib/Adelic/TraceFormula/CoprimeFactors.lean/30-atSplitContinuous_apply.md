@@ -37,7 +37,9 @@ content_hash: b01110b42f0e
 
 **Depends on:**
 - [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`atSplitContinuous`](29-atSplitContinuous.md#frag-7dea351b)
+- [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
@@ -58,7 +60,7 @@ content_hash: b01110b42f0e
 lemma atSplitContinuous_apply (g : GL n (LocField w)) :
   atSplitContinuous hw g = ofSplitPlace hw g := rfl
 ```
-<sub>`frag:5066b233` · L481–482 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`atSplitContinuous`](29-atSplitContinuous.md#frag-7dea351b), [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1)</sub>
+<sub>`frag:5066b233` · L481–482 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`atSplitContinuous`](29-atSplitContinuous.md#frag-7dea351b), [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

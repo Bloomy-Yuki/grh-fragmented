@@ -38,9 +38,13 @@ content_hash: 135d9a5cb30f
 
 **Depends on:**
 - [`IsTurn`](04-IsTurn.md#frag-327aac28)
+- [`Corner`](02-Corner.md#frag-3a539caa)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`GridNode`, `NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`oldEdges`, `char`](03-oldEdges-and-2-more.md#frag-e05b220a)
-- [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`IsSumOfRootsOfUnity`](../PathData.lean/27-IsSumOfRootsOfUnity.md#frag-f6b7d0d6) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
@@ -70,7 +74,7 @@ lemma isSumOfRootsOfUnity_turned (hc : c.IsTurn ϑ w) (hΨ' : IsPathDatum N (c.o
     IsSumOfRootsOfUnity (card (Matrix B T (gridModulus ϑ).ResidueRing) * N)
       (c.turned ε ψ Ψ' S) := by
 ```
-<sub>`frag:1b2d2dae` · L546–553 · uses [`IsTurn`](04-IsTurn.md#frag-327aac28), [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71), [`oldEdges`](03-oldEdges-and-2-more.md#frag-e05b220a), [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`IsSumOfRootsOfUnity`](../PathData.lean/27-IsSumOfRootsOfUnity.md#frag-f6b7d0d6), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`turned`](05-oldMatrix-and-9-more.md#frag-ea091f88)</sub>
+<sub>`frag:1b2d2dae` · L546–553 · uses [`IsTurn`](04-IsTurn.md#frag-327aac28), [`Corner`](02-Corner.md#frag-3a539caa), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`GridNode`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9), [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71), [`oldEdges`](03-oldEdges-and-2-more.md#frag-e05b220a) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +105,7 @@ TODO(agent): one line saying what this block is.
 
 end Turned
 ```
-<sub>`frag:0a0646f5` · L555–565 · uses [`turned`](05-oldMatrix-and-9-more.md#frag-ea091f88), [`zero`](../PathData.lean/28-zero-and-3-more.md#frag-d58eb114), [`exists_turned_eq`](17-exists_turned_eq.md#frag-40b60d23), [`char`](03-oldEdges-and-2-more.md#frag-f68415b6), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be)</sub>
+<sub>`frag:0a0646f5` · L555–565 · uses [`turned`](05-oldMatrix-and-9-more.md#frag-ea091f88), [`Corner`](02-Corner.md#frag-3a539caa), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`zero`](../PathData.lean/28-zero-and-3-more.md#frag-d58eb114) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

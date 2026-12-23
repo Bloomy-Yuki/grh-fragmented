@@ -37,6 +37,8 @@ content_hash: 6b91c32af9c6
 
 **Depends on:**
 - [`lineTermReal`](../../../Weil/MixedModel/Slices.lean/10-lineTermReal.md#frag-25f5f9b8) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`tateVector`](16-tateVector.md#frag-1a4d78e6)
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`LineIndex`](../LineTerms.lean/07-LineIndex-and-1-more.md#frag-521ed842) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
@@ -49,6 +51,7 @@ content_hash: 6b91c32af9c6
 - [`slice_polyVector_apply`](15-slice_polyVector_apply.md#frag-02059018)
 - [`realVac`, `holomorphicCoord`](../../../Weil/Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554) · `src/Lib/Weil/Fock/Basic.lean`
 - [`star_dotProduct_self_eq_sum`](../../../General/Analysis/GaussianIntegral.lean/10-star_dotProduct_self_eq_sum-and-2-more.md#frag-d822b3e6) · `src/Lib/General/Analysis/GaussianIntegral.lean`
+- [`vacElem_apply`](../../../Weil/Construction/HeisenbergModel.lean/22-valueAt_apply-and-2-more.md#frag-54358e97) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`smul_apply`](../../../Weil/Construction/HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-dcf5fea7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`pairSign`](../../../DiscreteSeries/Theta/FockDualPair.lean/06-pairSign.md#frag-e875563b) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`holomorphicCoord_eq`](../../../Weil/Fock/Basic.lean/04-holomorphicCoord_eq.md#frag-ba7b1710) · `src/Lib/Weil/Fock/Basic.lean`
@@ -82,7 +85,7 @@ lemma lineTermReal_tateVector (hn : Fintype.card n' = 2) (m : InfinitePlace E �
       (Real.exp (-∑ w : InfinitePlace E, ‖a w‖ ^ 2) *
         ∏ w : InfinitePlace E, star (a w) ^ (2 * m w) : ℂ) • vacVector := by
 ```
-<sub>`frag:010b22e8` · L362–374 · uses [`lineTermReal`](../../../Weil/MixedModel/Slices.lean/10-lineTermReal.md#frag-25f5f9b8), [`tateVector`](16-tateVector.md#frag-1a4d78e6)</sub>
+<sub>`frag:010b22e8` · L362–374 · uses [`lineTermReal`](../../../Weil/MixedModel/Slices.lean/10-lineTermReal.md#frag-25f5f9b8), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`tateVector`](16-tateVector.md#frag-1a4d78e6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +139,7 @@ TODO(agent): one line saying what this block is.
         vacElem_apply]
       ring
 ```
-<sub>`frag:8941b05d` · L376–409 · uses [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`LineIndex`](../LineTerms.lean/07-LineIndex-and-1-more.md#frag-521ed842), [`framePoint`](05-framePoint.md#frag-079e6685), [`isAdapted_lineTermSplitting`](../LineTerms.lean/16-isAdapted_lineTermSplitting.md#frag-282c17d4), [`realSigns`](../../../Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`lineTermReal`](../../../Weil/MixedModel/Slices.lean/10-lineTermReal.md#frag-25f5f9b8), [`polyVector`](../../../Weil/Fock/Basic.lean/26-polyVector.md#frag-5dc10160) +11 more</sub>
+<sub>`frag:8941b05d` · L376–409 · uses [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`LineIndex`](../LineTerms.lean/07-LineIndex-and-1-more.md#frag-521ed842), [`framePoint`](05-framePoint.md#frag-079e6685), [`isAdapted_lineTermSplitting`](../LineTerms.lean/16-isAdapted_lineTermSplitting.md#frag-282c17d4), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`realSigns`](../../../Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: 74b5f60fdb33
 
 **Depends on:**
 - [`IsExceptional`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-991a1b05) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`, `Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`smul_eq_self_iff_of_inert`, `smul_eq_star_iff_of_inert`](../../../Derivatives/Field/PrimeDecomposition.lean/48-smul_eq_self_iff_of_inert-and-1-more.md#frag-71ffd133) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
@@ -64,7 +66,7 @@ conjugate. -/
 lemma IsExceptional.star_ne (h : D.IsExceptional p) {w : FinPlace D.E} (hw : ↑p ∈ w.asIdeal) :
     star w ≠ w := by
 ```
-<sub>`frag:8f7b3f36` · L200–203 · uses [`IsExceptional`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-991a1b05), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292)</sub>
+<sub>`frag:8f7b3f36` · L200–203 · uses [`IsExceptional`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-991a1b05), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +95,7 @@ TODO(agent): one line saying what this block is.
   exact hi_odd.not_two_dvd_nat
     ((D.m_even.two_dvd.trans h.m_dvd_orderOf).trans (orderOf_dvd_of_pow_eq_one hi_eq.symm))
 ```
-<sub>`frag:46cbf620` · L205–213 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`smul_eq_self_iff_of_inert`](../../../Derivatives/Field/PrimeDecomposition.lean/48-smul_eq_self_iff_of_inert-and-1-more.md#frag-71ffd133), [`IsExceptional.chiK_eq_neg_one`](06-IsExceptional.chiK_eq_neg_one-and-3-more.md#frag-2b9e1b90), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`smul_eq_star_iff_of_inert`](../../../Derivatives/Field/PrimeDecomposition.lean/48-smul_eq_self_iff_of_inert-and-1-more.md#frag-c51423b4), [`m_even`](../../../Reduction/Data/Magnitudes.lean/06-dvd_levelPrime_sub_one-and-2-more.md#frag-1bdd1401), [`IsExceptional.m_dvd_orderOf`](09-IsExceptional.m_dvd_orderOf.md#frag-7ed5d163)</sub>
+<sub>`frag:46cbf620` · L205–213 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`smul_eq_self_iff_of_inert`](../../../Derivatives/Field/PrimeDecomposition.lean/48-smul_eq_self_iff_of_inert-and-1-more.md#frag-71ffd133), [`IsExceptional.chiK_eq_neg_one`](06-IsExceptional.chiK_eq_neg_one-and-3-more.md#frag-2b9e1b90), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`smul_eq_star_iff_of_inert`](../../../Derivatives/Field/PrimeDecomposition.lean/48-smul_eq_self_iff_of_inert-and-1-more.md#frag-c51423b4), [`m_even`](../../../Reduction/Data/Magnitudes.lean/06-dvd_levelPrime_sub_one-and-2-more.md#frag-1bdd1401) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

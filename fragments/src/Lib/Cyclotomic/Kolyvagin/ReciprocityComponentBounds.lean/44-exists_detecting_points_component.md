@@ -55,6 +55,7 @@ content_hash: e8d0c5c9611a
 - [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`exists_isFrob_notMem`](18-exists_isFrob_notMem.md#frag-09dee9e0)
 - [`IsTight`](39-IsTight.md#frag-65093638)
+- [`IsTight.insert`](42-IsTight.insert.md#frag-cf15448e)
 - [`mem_decompGroup_of_isFrob`](02-apply_mul_of_mem_vanishingCocycles-and-4-more.md#frag-28d48fed)
 - [`IsKolyvaginSystem`](../DerivativeCocycles.lean/27-IsKolyvaginSystem.md#frag-f02296ca) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 - [`exists_isKolyvaginSystem`](../DerivativeCocycles.lean/39-exists_isKolyvaginSystem.md#frag-71c69f44) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
@@ -176,7 +177,7 @@ end ComponentBound
 
 end New.OddPart
 ```
-<sub>`frag:c58e93ac` · L1181–1240 · uses [`isUnit_two_of_two_lt`](28-isUnit_two_of_two_lt-and-1-more.md#frag-d4ec3268), [`isUnit_totient_mul`](26-isUnit_totient_mul.md#frag-3a3ea91c), [`exists_modEq_one_coprime_isUnit_pow_sub_one`](28-isUnit_two_of_two_lt-and-1-more.md#frag-e238d326), [`ne_zero_of_coprime`](23-ne_zero_of_coprime.md#frag-6ed33c98), [`exists_place_above`](19-exists_place_above.md#frag-7b1ec572), [`exists_inertia_cyclotomicPowDirichlet_eq`](07-exists_inertia_cyclotomicPowDirichlet_eq.md#frag-8ef7eb22), [`_root_.New.cyclotomicPowDirichlet`](../../../GaloisRep/Main/SelmerModules.lean/14-_root_.New.cyclotomicPowDirichlet.md#frag-de9d3573), [`exists_finset_forall_exists_isFrob`](37-exists_finset_forall_exists_isFrob.md#frag-efd33094) +21 more</sub>
+<sub>`frag:c58e93ac` · L1181–1240 · uses [`isUnit_two_of_two_lt`](28-isUnit_two_of_two_lt-and-1-more.md#frag-d4ec3268), [`isUnit_totient_mul`](26-isUnit_totient_mul.md#frag-3a3ea91c), [`exists_modEq_one_coprime_isUnit_pow_sub_one`](28-isUnit_two_of_two_lt-and-1-more.md#frag-e238d326), [`ne_zero_of_coprime`](23-ne_zero_of_coprime.md#frag-6ed33c98), [`exists_place_above`](19-exists_place_above.md#frag-7b1ec572), [`exists_inertia_cyclotomicPowDirichlet_eq`](07-exists_inertia_cyclotomicPowDirichlet_eq.md#frag-8ef7eb22), [`_root_.New.cyclotomicPowDirichlet`](../../../GaloisRep/Main/SelmerModules.lean/14-_root_.New.cyclotomicPowDirichlet.md#frag-de9d3573), [`exists_finset_forall_exists_isFrob`](37-exists_finset_forall_exists_isFrob.md#frag-efd33094) +22 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: e8418d466934
 
 **Depends on:**
 - [`GFin`, `G`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`ratToFin`, `toLatticeBasis`, `adelicToFin`, `ratToAdelic`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -71,7 +73,7 @@ in `K(M)`. -/
 lemma exists_besselU_approx {x : S.GFin} (hx : x ∈ besselU) (y : S.GFin) :
     ∃ u : S.G E, u ∈ besselU ∧ y⁻¹ * (x⁻¹ * S.ratToFin u) * y ∈ S.principalLevel := by
 ```
-<sub>`frag:f80514d1` · L815–820 · uses [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`ratToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732), [`principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b)</sub>
+<sub>`frag:f80514d1` · L815–820 · uses [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`ratToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732), [`principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +115,7 @@ TODO(agent): one line saying what this block is.
     simp [φ, ratToFin, adelicToFin, ratToAdelic, U.map]
   exact ⟨u, hu, by simpa [V, f, h_map] using hzV⟩
 ```
-<sub>`frag:a6dbbab6` · L822–843 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`toLatticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-87570e10), [`principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b), [`Subgroup.IsOpen`](../../../../Lib/General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2), [`principalLevel_eq_unitaryLevel`](36-principalLevel_eq_unitaryLevel.md#frag-b022bc32), [`isOpen_intGL`](../../../../Lib/Adelic/Unitary/Defs.lean/08-GL_ext_evalAt-and-4-more.md#frag-d8f09272) +8 more</sub>
+<sub>`frag:a6dbbab6` · L822–843 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`toLatticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-87570e10), [`principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b), [`Subgroup.IsOpen`](../../../../Lib/General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

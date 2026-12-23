@@ -37,6 +37,8 @@ content_hash: c8482e597a80
 
 **Depends on:**
 - [`degreePart`](08-degreePart.md#frag-da80e5c7)
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`degreePart_apply`](09-degreePart_apply.md#frag-70acedd3)
 
 **Used by:**
@@ -58,7 +60,7 @@ lemma degreePart_one {d : ℤ} (hd : d ≠ 0) : Y.degreePart d 1 = 0 := by
   rw [degreePart_apply, Matrix.zero_apply, ite_eq_right_iff]
   exact fun h_grade ↦ one_apply_ne (by rintro rfl; omega)
 ```
-<sub>`frag:512c41b0` · L161–165 · uses [`degreePart`](08-degreePart.md#frag-da80e5c7), [`degreePart_apply`](09-degreePart_apply.md#frag-70acedd3)</sub>
+<sub>`frag:512c41b0` · L161–165 · uses [`degreePart`](08-degreePart.md#frag-da80e5c7), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`degreePart_apply`](09-degreePart_apply.md#frag-70acedd3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

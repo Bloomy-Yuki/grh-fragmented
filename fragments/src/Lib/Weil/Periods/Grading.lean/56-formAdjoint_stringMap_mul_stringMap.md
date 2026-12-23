@@ -38,7 +38,9 @@ content_hash: cc21bad149d6
 
 **Depends on:**
 - [`Space.formAdjoint`](25-Space.formAdjoint.md#frag-27a14e9d)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stringMap`](23-stringReversal-and-4-more.md#frag-33425e68)
+- [`Grading`](03-Grading.md#frag-8d1e1435)
 - [`shift`](24-shift.md#frag-eafc9104)
 - [`formAdjoint_stringMap_mul_stringMap_eq_shift`](54-formAdjoint_stringMap_mul_stringMap_eq_shift.md#frag-9fa1fa4b)
 - [`stringMap_mul_formAdjoint_stringMap_eq_shift`](55-stringMap_mul_formAdjoint_stringMap_eq_shift.md#frag-b0ac8325)
@@ -75,7 +77,7 @@ end New.Grading
 
 end
 ```
-<sub>`frag:903d7b44` · L1013–1029 · uses [`Space.formAdjoint`](25-Space.formAdjoint.md#frag-27a14e9d), [`stringMap`](23-stringReversal-and-4-more.md#frag-33425e68), [`shift`](24-shift.md#frag-eafc9104), [`formAdjoint_stringMap_mul_stringMap_eq_shift`](54-formAdjoint_stringMap_mul_stringMap_eq_shift.md#frag-9fa1fa4b), [`stringMap_mul_formAdjoint_stringMap_eq_shift`](55-stringMap_mul_formAdjoint_stringMap_eq_shift.md#frag-b0ac8325)</sub>
+<sub>`frag:903d7b44` · L1013–1029 · uses [`Space.formAdjoint`](25-Space.formAdjoint.md#frag-27a14e9d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stringMap`](23-stringReversal-and-4-more.md#frag-33425e68), [`Grading`](03-Grading.md#frag-8d1e1435), [`shift`](24-shift.md#frag-eafc9104), [`formAdjoint_stringMap_mul_stringMap_eq_shift`](54-formAdjoint_stringMap_mul_stringMap_eq_shift.md#frag-9fa1fa4b), [`stringMap_mul_formAdjoint_stringMap_eq_shift`](55-stringMap_mul_formAdjoint_stringMap_eq_shift.md#frag-b0ac8325)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

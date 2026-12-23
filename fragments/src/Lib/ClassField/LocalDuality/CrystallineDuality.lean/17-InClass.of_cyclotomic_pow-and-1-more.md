@@ -36,6 +36,7 @@ content_hash: 528f80e4fb41
 **Source:** [`src/Lib/ClassField/LocalDuality/CrystallineDuality.lean` L293–308](../../../../../../src/Lib/ClassField/LocalDuality/CrystallineDuality.lean#L293-L308) · **File overview:** [CrystallineDuality.lean](README.md)
 
 **Depends on:**
+- [`GalLattice`](02-GalLattice.md#frag-383770f6)
 - [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`InClass`, `GalLattice.tateDual`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f)
 - [`isAdmissible_of_cyclotomicGp_zpow`](../../../PadicHodge/Crystalline/Basic.lean/39-IsCrystalline.isPotentiallyCrystalline-and-2-more.md#frag-d9cb0395) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
@@ -71,7 +72,7 @@ lemma InClass.of_cyclotomic_pow (c : ℤ) (h_action : ∀ (g : Γ) (x : L), L.ρ
   rw [hasJumps_of_cyclotomicGp_zpow c h_action u, Multiset.count_ne_zero] at hu
   exact Finset.mem_singleton.2 (Multiset.eq_of_mem_replicate hu)
 ```
-<sub>`frag:cf88894f` · L293–301 · uses [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`InClass`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`isAdmissible_of_cyclotomicGp_zpow`](../../../PadicHodge/Crystalline/Basic.lean/39-IsCrystalline.isPotentiallyCrystalline-and-2-more.md#frag-d9cb0395), [`hasJumps_of_cyclotomicGp_zpow`](../../../PadicHodge/Crystalline/HodgeTateJumps.lean/21-hasJumps_of_cyclotomicGp_zpow.md#frag-973378ea)</sub>
+<sub>`frag:cf88894f` · L293–301 · uses [`GalLattice`](02-GalLattice.md#frag-383770f6), [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`InClass`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`isAdmissible_of_cyclotomicGp_zpow`](../../../PadicHodge/Crystalline/Basic.lean/39-IsCrystalline.isPotentiallyCrystalline-and-2-more.md#frag-d9cb0395), [`hasJumps_of_cyclotomicGp_zpow`](../../../PadicHodge/Crystalline/HodgeTateJumps.lean/21-hasJumps_of_cyclotomicGp_zpow.md#frag-973378ea)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ lemma jump_tateDual (h : IsPotentiallyCrystalline L.ρ) (γ : O →ₐ[ℤ_[p]] 
     jump (tateDual L).ρ γ u = jump L.ρ γ (-u - 1) :=
   jump_eq_of_pairing h 1 1 (by simp [Units.smul_def])
 ```
-<sub>`frag:944a29f7` · L304–308 · uses [`IsPotentiallyCrystalline`](../../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`jump`](../../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`GalLattice.tateDual`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-819d5618), [`jump_eq_of_pairing`](../../../PadicHodge/Crystalline/HodgeTateJumps.lean/20-jump_eq_of_pairing.md#frag-1d2eb0ef)</sub>
+<sub>`frag:944a29f7` · L304–308 · uses [`IsPotentiallyCrystalline`](../../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`GalLattice`](02-GalLattice.md#frag-383770f6), [`jump`](../../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`GalLattice.tateDual`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-819d5618), [`jump_eq_of_pairing`](../../../PadicHodge/Crystalline/HodgeTateJumps.lean/20-jump_eq_of_pairing.md#frag-1d2eb0ef)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

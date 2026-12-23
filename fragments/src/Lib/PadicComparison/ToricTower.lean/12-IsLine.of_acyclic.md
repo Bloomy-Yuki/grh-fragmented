@@ -39,6 +39,7 @@ content_hash: 139b6c9095b9
 - [`TimesBNat`, `TimesBNat.fst`, `TimesBNat.incl`, `TimesBNat.shiftEnd`, `IsLine` …](02-TimesBNat-and-5-more.md#frag-6f34d434)
 - [`reprBy`, `reprMap`, `H`, `H.map`](../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsAcyclicAt`](../../General/Algebra/CohomologyBaseChange.lean/15-IsAcyclicAt-and-1-more.md#frag-d8b3a003) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
+- [`AbFunctor`](../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`KoszulExact`](11-KoszulExact.md#frag-eb2a9e7a)
 - [`TimesBNat.wangComplex`](09-TimesBNat.wangComplex.md#frag-c17b5016)
 - [`TimesBNat.shortExact_wangComplex`](10-TimesBNat.shortExact_wangComplex.md#frag-4b23d3b5)
@@ -50,6 +51,8 @@ content_hash: 139b6c9095b9
 - [`isBijective_reprBy_iff`](../../Cohomology/Etale/BijectiveComparisons.lean/37-isBijective_reprBy_iff.md#frag-32a93106) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`homOfValue_app`](../../Cohomology/Etale/BijectiveComparisons.lean/36-IsBijective.trans_iff-and-3-more.md#frag-e360cf25) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`contravariant`](../../General/Algebra/LongExactSequences.lean/11-contravariant.md#frag-751c2904) · `src/Lib/General/Algebra/LongExactSequences.lean`
+- [`Comparison.IsBijective`](../../Cohomology/Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`LongExactSeq.f_injective_of_g_surjective`](../../General/Algebra/LongExactSequences.lean/20-LongExactSeq.f_injective_of_g_surjective.md#frag-40c5d14a) · `src/Lib/General/Algebra/LongExactSequences.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -81,7 +84,7 @@ lemma IsLine.of_acyclic {Y : TimesBNat C ⥤ Type 1} {ψ : C ⥤ C'} {A : C} {E 
     (h_koszul : KoszulExact (F'.map i) (F'.map g)) :
     IsLine (ψ ⋙ F') q := by
 ```
-<sub>`frag:cd592827` · L252–268 · uses [`TimesBNat`](02-TimesBNat-and-5-more.md#frag-6f34d434), [`TimesBNat.fst`](02-TimesBNat-and-5-more.md#frag-030d1882), [`reprBy`](../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`TimesBNat.incl`](02-TimesBNat-and-5-more.md#frag-1d317250), [`IsAcyclicAt`](../../General/Algebra/CohomologyBaseChange.lean/15-IsAcyclicAt-and-1-more.md#frag-d8b3a003), [`reprMap`](../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-2e386cb7), [`TimesBNat.shiftEnd`](02-TimesBNat-and-5-more.md#frag-37db9578), [`KoszulExact`](11-KoszulExact.md#frag-eb2a9e7a) +1 more</sub>
+<sub>`frag:cd592827` · L252–268 · uses [`TimesBNat`](02-TimesBNat-and-5-more.md#frag-6f34d434), [`TimesBNat.fst`](02-TimesBNat-and-5-more.md#frag-030d1882), [`reprBy`](../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`TimesBNat.incl`](02-TimesBNat-and-5-more.md#frag-1d317250), [`IsAcyclicAt`](../../General/Algebra/CohomologyBaseChange.lean/15-IsAcyclicAt-and-1-more.md#frag-d8b3a003), [`AbFunctor`](../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`reprMap`](../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-2e386cb7), [`TimesBNat.shiftEnd`](02-TimesBNat-and-5-more.md#frag-37db9578) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -169,7 +172,7 @@ end New.Variety
 
 end WangSequence
 ```
-<sub>`frag:77b9e596` · L270–337 · uses [`TimesBNat`](02-TimesBNat-and-5-more.md#frag-6f34d434), [`TimesBNat.wangComplex`](09-TimesBNat.wangComplex.md#frag-c17b5016), [`TimesBNat.shortExact_wangComplex`](10-TimesBNat.shortExact_wangComplex.md#frag-4b23d3b5), [`TimesBNat.fst`](02-TimesBNat-and-5-more.md#frag-030d1882), [`TimesBNat.incl`](02-TimesBNat-and-5-more.md#frag-1d317250), [`TimesBNat.natWithShift`](02-TimesBNat-and-5-more.md#frag-7501a390), [`reprBy`](../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`homOfValue`](../../Cohomology/Etale/BijectiveComparisons.lean/35-homOfValue.md#frag-1a727daf) +10 more</sub>
+<sub>`frag:77b9e596` · L270–337 · uses [`TimesBNat`](02-TimesBNat-and-5-more.md#frag-6f34d434), [`TimesBNat.wangComplex`](09-TimesBNat.wangComplex.md#frag-c17b5016), [`TimesBNat.shortExact_wangComplex`](10-TimesBNat.shortExact_wangComplex.md#frag-4b23d3b5), [`TimesBNat.fst`](02-TimesBNat-and-5-more.md#frag-030d1882), [`TimesBNat.incl`](02-TimesBNat-and-5-more.md#frag-1d317250), [`TimesBNat.natWithShift`](02-TimesBNat-and-5-more.md#frag-7501a390), [`reprBy`](../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`AbFunctor`](../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

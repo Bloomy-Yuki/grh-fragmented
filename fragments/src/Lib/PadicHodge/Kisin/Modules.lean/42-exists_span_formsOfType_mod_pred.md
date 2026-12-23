@@ -39,11 +39,15 @@ content_hash: f8f5bbf3436d
 **Depends on:**
 - [`Letter`, `letterTeich`](05-Letter-and-5-more.md#frag-4adbc929)
 - [`jumpMultiplicity`, `formsOfType`](14-formsOfType-and-3-more.md#frag-7c4f5f71)
+- [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7)
+- [`Coeffs`](06-Coeffs.md#frag-44653798)
 - [`overZp`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`tUnit`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-6c9d2943) · `src/Lib/PadicHodge/TateSen.lean`
 - [`letterProj`, `mulZeta`](13-kisinModule-and-9-more.md#frag-8951ef17)
 - [`thetaBdR`](../../PeriodRings/CrystallineRings.lean/40-thetaEquiv-and-1-more.md#frag-67f976d9) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`χ`](../../Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`comp_letterProj_mem_forms`](39-comp_letterProj_mem_forms.md#frag-f17892bd)
 - [`smul_tUnit_zpow`](../../TateSen.lean/16-smul_tUnit_zpow.md#frag-15fd6388) · `src/Lib/PadicHodge/TateSen.lean`
@@ -81,7 +85,7 @@ lemma exists_span_formsOfType_mod_pred (i : Letter) (u : ℤ) :
       ∃ c : Fin r → PadicAlgCl p,
       μ - ∑ m : Fin r, c m • (ν m).val ∈ formsOfType i (u - 1) := by
 ```
-<sub>`frag:58d97091` · L737–748 · uses [`Letter`](05-Letter-and-5-more.md#frag-4adbc929), [`jumpMultiplicity`](14-formsOfType-and-3-more.md#frag-7c4f5f71), [`formsOfType`](14-formsOfType-and-3-more.md#frag-dd0c720e)</sub>
+<sub>`frag:58d97091` · L737–748 · uses [`Letter`](05-Letter-and-5-more.md#frag-4adbc929), [`jumpMultiplicity`](14-formsOfType-and-3-more.md#frag-7c4f5f71), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`formsOfType`](14-formsOfType-and-3-more.md#frag-dd0c720e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -163,7 +167,7 @@ TODO(agent): one line saying what this block is.
     simpa [← ha, ↓← smul_def', sub_smul, sum_smul] using!
       mul_mem_hodgeFil (n := -u) (algebraMap_mem_hodgeFil_one_iff.2 lead) (subset_span rfl)
 ```
-<sub>`frag:aa73e5ea` · L750–811 · uses [`formsOfType`](14-formsOfType-and-3-more.md#frag-dd0c720e), [`overZp`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`tUnit`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-6c9d2943), [`letterProj`](13-kisinModule-and-9-more.md#frag-8951ef17), [`thetaBdR`](../../PeriodRings/CrystallineRings.lean/40-thetaEquiv-and-1-more.md#frag-67f976d9), [`χ`](../../Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`comp_letterProj_mem_forms`](39-comp_letterProj_mem_forms.md#frag-f17892bd) +10 more</sub>
+<sub>`frag:aa73e5ea` · L750–811 · uses [`formsOfType`](14-formsOfType-and-3-more.md#frag-dd0c720e), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`overZp`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`tUnit`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-6c9d2943), [`letterProj`](13-kisinModule-and-9-more.md#frag-8951ef17), [`thetaBdR`](../../PeriodRings/CrystallineRings.lean/40-thetaEquiv-and-1-more.md#frag-67f976d9) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

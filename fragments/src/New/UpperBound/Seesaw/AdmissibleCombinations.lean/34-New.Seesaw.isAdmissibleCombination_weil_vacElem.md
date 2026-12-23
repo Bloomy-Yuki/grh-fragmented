@@ -50,6 +50,7 @@ content_hash: 958a607ba08f
 - [`omega_finHeisenbergOp`](../../../../Lib/Weil/Construction/VacuumProjections.lean/08-exists_rho_integrated_eq-and-4-more.md#frag-65ff3e64) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`omega_vacElem_sum`](../../../../Lib/Weil/Construction/VacuumProjections.lean/44-omega_vacElem_sum.md#frag-d760df7d) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`finHeisenbergOp_finHeisenbergOp`](../../../../Lib/Weil/Construction/VacuumProjections.lean/03-finHeisenbergOp_finHeisenbergOp.md#frag-1ec5f5fb) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`of_eq_isOfFinOrder_smul`](29-of_eq_isOfFinOrder_smul.md#frag-c413a6db)
 - [`isOfFinOrder_ψf`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/10-isOfFinOrder_-f-and-4-more.md#frag-fe71570c) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 
 **Used by:**
@@ -149,7 +150,7 @@ TODO(agent): one line saying what this block is.
 
 end MovedVacuumComb
 ```
-<sub>`frag:b2ccf9c9` · L798–832 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`norm_finMultiplier_sq`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-b6a0afbc), [`finMultiplier_ne_zero`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-bd922f22), [`selfDualAddChar`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12), [`traceOneAdele`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-6b0c5390), [`ω`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) +6 more</sub>
+<sub>`frag:b2ccf9c9` · L798–832 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`norm_finMultiplier_sq`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-b6a0afbc), [`finMultiplier_ne_zero`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-bd922f22), [`selfDualAddChar`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12), [`traceOneAdele`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-6b0c5390), [`ω`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

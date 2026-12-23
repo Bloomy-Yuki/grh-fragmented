@@ -36,11 +36,12 @@ content_hash: 6b4d7b684506
 **Source:** [`src/Lib/LocalGL/Iwahori/HeckeDegrees.lean` L668–701](../../../../../../src/Lib/LocalGL/Iwahori/HeckeDegrees.lean#L668-L701) · **File overview:** [HeckeDegrees.lean](README.md)
 
 **Depends on:**
+- [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelSpace`, `heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`localIntGL`, `basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`partialHecke`, `partialCosets`](11-partialCosets-and-1-more.md#frag-1b183e3b)
 - [`invTransposeGL`](../../../General/LinearAlgebra/IntegralLattices.lean/15-invTransposeGL.md#frag-19edd59d) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
-- [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`heckeFun_comp`](../../../Adelic/Hecke/Basic.lean/18-heckeFun_comp.md#frag-92f0053c) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`hasFiniteCosets_partialCosets`](13-hasFiniteCosets_partialCosets-and-1-more.md#frag-3d28d1c0)
@@ -70,7 +71,7 @@ lemma partialHecke_dual (hϖ : v ϖ.val = exp (-1)) {m : ℕ} {x : V}
     partialHecke (ρ.comp invTransposeGL.toMonoidHom) m j x =
       ρ (diagGL fun a : Fin N ↦ if a.val < m then 1 else ϖ⁻¹) (partialHecke ρ m i x) := by
 ```
-<sub>`frag:0b2399d8` · L668–674 · uses [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`partialHecke`](11-partialCosets-and-1-more.md#frag-1b183e3b), [`invTransposeGL`](../../../General/LinearAlgebra/IntegralLattices.lean/15-invTransposeGL.md#frag-19edd59d)</sub>
+<sub>`frag:0b2399d8` · L668–674 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`partialHecke`](11-partialCosets-and-1-more.md#frag-1b183e3b), [`invTransposeGL`](../../../General/LinearAlgebra/IntegralLattices.lean/15-invTransposeGL.md#frag-19edd59d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +117,7 @@ end HeckeCounts
 
 end
 ```
-<sub>`frag:94ec95ca` · L676–701 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`partialCosets`](11-partialCosets-and-1-more.md#frag-eef684e7), [`invTransposeGL`](../../../General/LinearAlgebra/IntegralLattices.lean/15-invTransposeGL.md#frag-19edd59d), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-47388c06), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`heckeFun_comp`](../../../Adelic/Hecke/Basic.lean/18-heckeFun_comp.md#frag-92f0053c) +3 more</sub>
+<sub>`frag:94ec95ca` · L676–701 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`partialCosets`](11-partialCosets-and-1-more.md#frag-eef684e7), [`invTransposeGL`](../../../General/LinearAlgebra/IntegralLattices.lean/15-invTransposeGL.md#frag-19edd59d), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-47388c06), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

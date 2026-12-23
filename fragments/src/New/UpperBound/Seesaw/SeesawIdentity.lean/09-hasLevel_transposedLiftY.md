@@ -37,6 +37,8 @@ content_hash: 712dfbf3f635
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ConjFormY`, `transposedLiftY`](05-ConjFormY-and-1-more.md#frag-0ed80545)
 - [`HasLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af) · `src/New/UpperBound/Objects/Rows.lean`
@@ -67,7 +69,7 @@ lemma hasLevel_transposedLiftY (ϑ : D.TameChar) {j : ℕ} (hj : j < D.m) (z : D
   conv_rhs => rw [← twistedPairWeil_datumY_of_mem_levelY ϑ hu, ← mul_apply_eq_comp,
     ← map_mul, Prod.mk_mul_mk, mul_one]
 ```
-<sub>`frag:1f31ca65` · L262–271 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`ConjFormY`](05-ConjFormY-and-1-more.md#frag-0ed80545), [`HasLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`transposedLiftY`](05-ConjFormY-and-1-more.md#frag-25a3f8ca), [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af), [`transposedLiftY_apply`](06-transposedLiftY_apply.md#frag-606b1c5c), [`twistedPairWeil_datumY_of_mem_levelY`](08-twistedPairWeil_datumY_of_mem_levelY.md#frag-98e40f56)</sub>
+<sub>`frag:1f31ca65` · L262–271 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ConjFormY`](05-ConjFormY-and-1-more.md#frag-0ed80545), [`HasLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`transposedLiftY`](05-ConjFormY-and-1-more.md#frag-25a3f8ca), [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af), [`transposedLiftY_apply`](06-transposedLiftY_apply.md#frag-606b1c5c) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

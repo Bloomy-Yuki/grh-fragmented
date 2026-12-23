@@ -37,6 +37,7 @@ content_hash: 90d3d0c46896
 **Source:** [`src/New/Derivatives/Field/PrimeDecomposition.lean` L598–604](../../../../../../src/New/Derivatives/Field/PrimeDecomposition.lean#L598-L604) · **File overview:** [PrimeDecomposition.lean](README.md)
 
 **Depends on:**
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`chiK_cases`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/31-chiK_cases.md#frag-1cbcfa38) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 
@@ -61,7 +62,7 @@ lemma chiK_pow_eq_one_or_neg_one (hp_not_dvd : ¬p ∣ P.d) (n : ℕ) :
   · simp [h_chi]
   · simpa [h_chi] using neg_one_pow_eq_or ℤ n
 ```
-<sub>`frag:9c63a925` · L598–604 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`chiK_cases`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/31-chiK_cases.md#frag-1cbcfa38)</sub>
+<sub>`frag:9c63a925` · L598–604 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`chiK_cases`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/31-chiK_cases.md#frag-1cbcfa38)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

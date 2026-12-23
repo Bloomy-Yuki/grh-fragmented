@@ -37,7 +37,10 @@ content_hash: 66d47994d588
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`partialCorrelation`](02-FloorMassLe-and-1-more.md#frag-530ae8c5)
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`quotientMeasureFrom`, `IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-00e79447) · `src/New/Spanning/Frames/Levels.lean`
 
@@ -118,7 +121,7 @@ structure IsPairingKernel : Prop where
   isNear_of_partialCorrelation_ne_zero : ∀ {l : ℕ} {g y : T.G},
     F.partialCorrelation l k g y ≠ 0 → F.IsNear l g
 ```
-<sub>`frag:918c307d` · L70–90 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`partialCorrelation`](02-FloorMassLe-and-1-more.md#frag-530ae8c5), [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02), [`quotientMeasureFrom`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-00e79447), [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658)</sub>
+<sub>`frag:918c307d` · L70–90 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`partialCorrelation`](02-FloorMassLe-and-1-more.md#frag-530ae8c5), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02), [`quotientMeasureFrom`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-00e79447), [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

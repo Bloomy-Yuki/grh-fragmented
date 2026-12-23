@@ -38,8 +38,12 @@ content_hash: c7099b18a9ad
 
 **Depends on:**
 - [`RealPlace.IsTriangularBasis`](26-RealPlace.IsTriangularBasis.md#frag-5e012748)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G₁`, `FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`RealPlace.exists_majorant_volumeRatio_inv_pow`](43-RealPlace.exists_majorant_volumeRatio_inv_pow.md#frag-396890c7)
 <!-- /frag:links -->
 
 <a id="frag-1d603440"></a>
@@ -62,7 +66,7 @@ lemma norm_det_eq_mul_norm_last (h : IsTriangularBasis hi y Z ω L) :
 
 end RealPlace.IsTriangularBasis
 ```
-<sub>`frag:1d603440` · L654–663 · uses [`RealPlace.IsTriangularBasis`](26-RealPlace.IsTriangularBasis.md#frag-5e012748)</sub>
+<sub>`frag:1d603440` · L654–663 · uses [`RealPlace.IsTriangularBasis`](26-RealPlace.IsTriangularBasis.md#frag-5e012748), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

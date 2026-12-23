@@ -39,6 +39,8 @@ content_hash: 7fe39401f350
 - [`𝔸`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HasLeftInv`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`Space.coordMatrix`](02-Space.coordMatrix.md#frag-7f08aaad)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.mul_coordMatrix_ne_zero`](03-Space.mul_coordMatrix_ne_zero.md#frag-881099c2)
 
 **Used by:**
@@ -70,7 +72,7 @@ lemma Space.coordMatrix_mul_ne_zero (hc : c ≠ 0) (X : GL p (𝔸 E)) {M : Matr
     conjTranspose_eq_zero.ne.2 (S.mul_coordMatrix_ne_zero hc X hM')
   simpa [Matrix.mul_assoc] using h_ne
 ```
-<sub>`frag:a6f11571` · L96–108 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`HasLeftInv`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`Space.coordMatrix`](02-Space.coordMatrix.md#frag-7f08aaad), [`Space.mul_coordMatrix_ne_zero`](03-Space.mul_coordMatrix_ne_zero.md#frag-881099c2)</sub>
+<sub>`frag:a6f11571` · L96–108 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`HasLeftInv`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`Space.coordMatrix`](02-Space.coordMatrix.md#frag-7f08aaad), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.mul_coordMatrix_ne_zero`](03-Space.mul_coordMatrix_ne_zero.md#frag-881099c2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,11 +37,16 @@ content_hash: d89219211484
 **Source:** [`src/New/Congruences/Lifting/HodgeExpansion.lean` L459–469](../../../../../../src/New/Congruences/Lifting/HodgeExpansion.lean#L459-L469) · **File overview:** [HodgeExpansion.lean](README.md)
 
 **Depends on:**
+- [`Ambient`, `stdOrders`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`valueFieldPoints`](../../../../Lib/PadicHodge/Kisin/Modules.lean/12-valueFieldPoints.md#frag-ee0a8f78) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`frobKisinAinf`, `letterProj`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-481c0133) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`stdOrdersPart`](../ExponentLattices.lean/14-stdOrdersPart.md#frag-6e9a6afa) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`withOrders`](../ExponentLattices.lean/13-withOrders.md#frag-d076e758) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`stdOrders`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-4e016f40) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`letterProj_mem_withOrders`](18-letterProj_mem_withOrders.md#frag-be8b0e15)
 - [`withOrders_le_kisinLocAinf`](../ExponentLattices.lean/22-mem_withOrders_iff-and-3-more.md#frag-d8473570) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`comp_letterProj_mem_forms`](../../../../Lib/PadicHodge/Kisin/Modules.lean/39-comp_letterProj_mem_forms.md#frag-f17892bd) · `src/Lib/PadicHodge/Kisin/Modules.lean`
@@ -72,7 +77,7 @@ lemma letterProj_mem_stdOrdersPart (hx : x ∈ L.valueFieldPoints (L.frobKisinAi
   exact ⟨⟨withOrders_le_kisinLocAinf h_std,
     fun μ hμ ↦ hx_value _ (comp_letterProj_mem_forms hμ)⟩, h_std⟩
 ```
-<sub>`frag:0eb1b0ac` · L459–469 · uses [`valueFieldPoints`](../../../../Lib/PadicHodge/Kisin/Modules.lean/12-valueFieldPoints.md#frag-ee0a8f78), [`frobKisinAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-481c0133), [`letterProj`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-8951ef17), [`stdOrdersPart`](../ExponentLattices.lean/14-stdOrdersPart.md#frag-6e9a6afa), [`withOrders`](../ExponentLattices.lean/13-withOrders.md#frag-d076e758), [`stdOrders`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-4e016f40), [`letterProj_mem_withOrders`](18-letterProj_mem_withOrders.md#frag-be8b0e15), [`withOrders_le_kisinLocAinf`](../ExponentLattices.lean/22-mem_withOrders_iff-and-3-more.md#frag-d8473570) +1 more</sub>
+<sub>`frag:0eb1b0ac` · L459–469 · uses [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`valueFieldPoints`](../../../../Lib/PadicHodge/Kisin/Modules.lean/12-valueFieldPoints.md#frag-ee0a8f78), [`frobKisinAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-481c0133), [`letterProj`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-8951ef17), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

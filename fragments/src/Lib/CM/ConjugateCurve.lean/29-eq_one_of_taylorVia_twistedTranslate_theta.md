@@ -40,6 +40,7 @@ content_hash: 48d4bb96f4db
 - [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`quadInt`, `taylorAtZero`, `taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95) · `src/Lib/CM/Sigma/Basic.lean`
 - [`Λ`, `θ`, `sections`, `twistedTranslate`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
+- [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`twistedTranslate_theta_comp_intCast_mul_mem`](25-twistedTranslate_theta_comp_intCast_mul_mem.md#frag-776751da)
 - [`exists_forall_apply_mul_eq_pow_mul`](26-exists_forall_apply_mul_eq_pow_mul.md#frag-0e9856f8)
 - [`twistedTranslate_add_self_apply_zero`](22-twistedTranslate_add_self_apply_zero.md#frag-a0e3ba4b)
@@ -77,7 +78,7 @@ lemma eq_one_of_taylorVia_twistedTranslate_theta {C D : CMLattice d} {n : ℤ} {
       taylorVia σ (fun z : ℂ ↦ D.twistedTranslate 1 (s * (2 * n ^ 2 * w')) D.θ (n * z))) :
     c = 1 := by
 ```
-<sub>`frag:f0e4eebe` · L689–706 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`quadInt`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`taylorAtZero`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`sections`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`twistedTranslate`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604)</sub>
+<sub>`frag:f0e4eebe` · L689–706 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`quadInt`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`taylorAtZero`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`sections`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +130,7 @@ TODO(agent): one line saying what this block is.
       ← h_plain] at h_shift
     exact (mul_eq_right₀ hp).1 h_shift
 ```
-<sub>`frag:c6a30347` · L708–739 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`sections`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`twistedTranslate_theta_comp_intCast_mul_mem`](25-twistedTranslate_theta_comp_intCast_mul_mem.md#frag-776751da), [`taylorAtZero`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`exists_forall_apply_mul_eq_pow_mul`](26-exists_forall_apply_mul_eq_pow_mul.md#frag-0e9856f8), [`twistedTranslate`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604) +2 more</sub>
+<sub>`frag:c6a30347` · L708–739 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`sections`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`twistedTranslate_theta_comp_intCast_mul_mem`](25-twistedTranslate_theta_comp_intCast_mul_mem.md#frag-776751da), [`taylorAtZero`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`exists_forall_apply_mul_eq_pow_mul`](26-exists_forall_apply_mul_eq_pow_mul.md#frag-0e9856f8) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

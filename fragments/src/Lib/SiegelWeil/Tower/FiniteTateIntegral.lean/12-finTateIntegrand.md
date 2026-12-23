@@ -38,6 +38,7 @@ content_hash: 3e74ecef362d
 **Depends on:**
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`lineFinFactor`](06-lineFinFactor.md#frag-822461a9)
+- [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 
 **Used by:**
 - [`integral_finTateIntegrand`](14-integral_finTateIntegrand.md#frag-605b398a)
@@ -59,7 +60,7 @@ of `𝔠.character` times the `x`-th power of the module. -/
 def finTateIntegrand (x : ℝ) (a : (𝔸f E)ˣ) : ℂ :=
   lineFinFactor 𝔠 1 a * 𝔠.character.baseChange.finPart a * (finIdeleAbs a ^ x : ℝ)
 ```
-<sub>`frag:5ab4299b` · L227–230 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`lineFinFactor`](06-lineFinFactor.md#frag-822461a9)</sub>
+<sub>`frag:5ab4299b` · L227–230 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`lineFinFactor`](06-lineFinFactor.md#frag-822461a9), [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 8cbd665535cb
 
 **Depends on:**
 - [`IsLargeDegree`](17-IsLargeDegree.md#frag-6bab0fef)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`q`, `P`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`mul_log_le_div`](22-congruencePrecision_le_mul_log-and-3-more.md#frag-036a166e)
 - [`one_lt_P`](../TwistingData.lean/08-one_lt_P-and-1-more.md#frag-16ca8c15) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
@@ -63,7 +64,7 @@ has `q = P ^ N` elements. Let the degree `n` be large: `0 < r ≤ k / 2`, `0 < �
 `(N k log q / θ) ^ 5 P ^ (3 r) ≤ n`. Then `(N k) ^ 5 ≤ n`, because `log q ≥ 1`. -/
 lemma mul_pow_le_degree (h_large : T.IsLargeDegree k n r θ) : (N * k) ^ 5 ≤ n := by
 ```
-<sub>`frag:793035b6` · L500–504 · uses [`IsLargeDegree`](17-IsLargeDegree.md#frag-6bab0fef)</sub>
+<sub>`frag:793035b6` · L500–504 · uses [`IsLargeDegree`](17-IsLargeDegree.md#frag-6bab0fef), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +95,7 @@ TODO(agent): one line saying what this block is.
         le_mul_of_one_le_right (by positivity) (one_le_pow₀ T.one_lt_P.le)
     _ ≤ n := h_large.le_degree
 ```
-<sub>`frag:0d736311` · L506–516 · uses [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`mul_log_le_div`](22-congruencePrecision_le_mul_log-and-3-more.md#frag-036a166e), [`one_lt_P`](../TwistingData.lean/08-one_lt_P-and-1-more.md#frag-16ca8c15)</sub>
+<sub>`frag:0d736311` · L506–516 · uses [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`mul_log_le_div`](22-congruencePrecision_le_mul_log-and-3-more.md#frag-036a166e), [`one_lt_P`](../TwistingData.lean/08-one_lt_P-and-1-more.md#frag-16ca8c15)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

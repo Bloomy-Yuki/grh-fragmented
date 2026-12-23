@@ -39,9 +39,12 @@ content_hash: c42e4618a679
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ActsOnFrame`](../../../Weil/MixedModel/IsotropicSplitting.lean/30-ActsOnFrame.md#frag-59ad676f) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`centreCoeff`](../../../Adelic/Witt/IwasawaDecomposition.lean/18-centreCoeff.md#frag-63156215) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`centreCoeff_rat_mul`](08-centreCoeff_rat_mul.md#frag-5fb653b0)
+- [`_root_.New.Exchange.IsAutFunction`](02-_root_.New.Exchange.IsAutFunction.md#frag-2567dd8f)
 
 **Used by:**
 - [`isContPeriodic_centreCoeff_lineShift`](23-isContPeriodic_centreCoeff_lineShift.md#frag-0566ab52)
@@ -67,7 +70,7 @@ lemma centreCoeff_rat_mul_of_actsOnFrame_one {γ : G E s} (hγ : γ ∈ W.Γ)
 
 end New.Space.Splitting
 ```
-<sub>`frag:3e352d98` · L168–175 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`ActsOnFrame`](../../../Weil/MixedModel/IsotropicSplitting.lean/30-ActsOnFrame.md#frag-59ad676f), [`centreCoeff`](../../../Adelic/Witt/IwasawaDecomposition.lean/18-centreCoeff.md#frag-63156215), [`centreCoeff_rat_mul`](08-centreCoeff_rat_mul.md#frag-5fb653b0)</sub>
+<sub>`frag:3e352d98` · L168–175 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ActsOnFrame`](../../../Weil/MixedModel/IsotropicSplitting.lean/30-ActsOnFrame.md#frag-59ad676f), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`centreCoeff`](../../../Adelic/Witt/IwasawaDecomposition.lean/18-centreCoeff.md#frag-63156215), [`centreCoeff_rat_mul`](08-centreCoeff_rat_mul.md#frag-5fb653b0), [`_root_.New.Exchange.IsAutFunction`](02-_root_.New.Exchange.IsAutFunction.md#frag-2567dd8f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

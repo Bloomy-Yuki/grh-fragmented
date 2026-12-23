@@ -38,6 +38,7 @@ content_hash: ca19bd09e423
 
 **Depends on:**
 - [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
@@ -91,7 +92,7 @@ lemma relLength_deepConstants_negativeWindowDepth_le {k : KummerChart Γ} {O : k
         (S.deepConstants i 0 (negativeWindowDepth a η W (b i))) ≤
       ↑((a + 1) * n i + (3 * (W + 1) * r (i.stepBack 1) + 6 * a * n (i.stepBack 1))) := by
 ```
-<sub>`frag:24965e0b` · L685–707 · uses [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`NoMultipleNear`](../SidePoints.lean/04-NoMultipleNear.md#frag-e15c0308), [`FitsWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4), [`relLength`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-dc015919) +4 more</sub>
+<sub>`frag:24965e0b` · L685–707 · uses [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`NoMultipleNear`](../SidePoints.lean/04-NoMultipleNear.md#frag-e15c0308), [`FitsWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: d6232646d94c
 **Source:** [`src/New/Spanning/RemainingTerms/ColumnLattice.lean` L50–60](../../../../../../src/New/Spanning/RemainingTerms/ColumnLattice.lean#L50-L60) · **File overview:** [ColumnLattice.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`conjColumnsAtInfinity`](02-conjColumnsAtInfinity.md#frag-e4a2e7f0)
 
 **Used by:**
@@ -59,7 +60,7 @@ lemma conjColumnsAtInfinity_apply (q : Matrix 𝔰.κ ι E) (v : InfinitePlace E
     conjColumnsAtInfinity E 𝔰 ι q v l a = star (Φ v (q a l)) :=
   rfl
 ```
-<sub>`frag:bb7d1ac2` · L50–53 · uses [`conjColumnsAtInfinity`](02-conjColumnsAtInfinity.md#frag-e4a2e7f0)</sub>
+<sub>`frag:bb7d1ac2` · L50–53 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`conjColumnsAtInfinity`](02-conjColumnsAtInfinity.md#frag-e4a2e7f0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -84,7 +85,7 @@ lemma conjColumnsAtInfinity_injective : Function.Injective (conjColumnsAtInfinit
   exact (Φ (Classical.arbitrary (InfinitePlace E))).injective
     (star_injective (congrFun₂ (congrFun h_eq _) l a))
 ```
-<sub>`frag:e368aebb` · L56–60 · uses [`conjColumnsAtInfinity`](02-conjColumnsAtInfinity.md#frag-e4a2e7f0)</sub>
+<sub>`frag:e368aebb` · L56–60 · uses [`conjColumnsAtInfinity`](02-conjColumnsAtInfinity.md#frag-e4a2e7f0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

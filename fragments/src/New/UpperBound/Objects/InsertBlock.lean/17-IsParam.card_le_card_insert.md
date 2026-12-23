@@ -38,6 +38,8 @@ content_hash: de55c23de79f
 
 **Depends on:**
 - [`IsParam`](05-IsParam.md#frag-cf21d840)
+- [`CentreSystem`](02-CentreSystem.md#frag-9f0f3b5f)
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`rank_insert`](06-IsSeparated.subset-and-2-more.md#frag-91b94341)
 
 **Used by:**
@@ -60,7 +62,7 @@ lemma IsParam.card_le_card_insert (hl : X.IsParam B σ l) (hl' : X.IsParam (inse
     (hcB : c ∉ B) : card n ≤ card n' := by
   simp [hl.card_eq, hl'.card_eq, rank_insert hcB]
 ```
-<sub>`frag:613129c3` · L289–293 · uses [`IsParam`](05-IsParam.md#frag-cf21d840), [`rank_insert`](06-IsSeparated.subset-and-2-more.md#frag-91b94341)</sub>
+<sub>`frag:613129c3` · L289–293 · uses [`IsParam`](05-IsParam.md#frag-cf21d840), [`CentreSystem`](02-CentreSystem.md#frag-9f0f3b5f), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`rank_insert`](06-IsSeparated.subset-and-2-more.md#frag-91b94341)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

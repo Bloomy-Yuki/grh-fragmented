@@ -40,14 +40,15 @@ content_hash: 5997f654d109
 - [`IsIwahoriEigen`](../../../LocalGL/Iwahori/ParahoricStructure.lean/13-IsIwahoriEigen.md#frag-34fe0f44) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`Patching.localFormRep`](../LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`, `IsEigenform`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`torusChar`, `normAbsChar`](../../../LocalGL/Iwahori/ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`LocField`, `FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`EmbeddedNumberField`](../../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`_root_.New.GalRep`, `IsFiniteTypeAt`, `PolyKillsAt`](../../Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`ClosurePlace`, `decompGroup`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`IsEigenform`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7013507b) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`Attached`](../../Main/AttachedRepresentations.lean/02-Attached.md#frag-75db6800) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 - [`IsPlaceOver`, `IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`FinPlace.q`, `LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localArtin`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`HasJumpsAt`](../../Main/LocalConditions.lean/04-HasJumpsAt-and-1-more.md#frag-b7aa44d1) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`jumps`](../../Main/Defs.lean/03-jumps.md#frag-8d232b8e) · `src/Lib/GaloisRep/Main/Defs.lean`
@@ -61,6 +62,7 @@ content_hash: 5997f654d109
 - [`exists_baseChange_isIwahoriEigen`](../../BaseChange/IwahoriEigenforms.lean/23-exists_baseChange_isIwahoriEigen.md#frag-faee79d1) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`New.GaloisRep.sphericalCompat_std`](../../Main/AllRanks.lean/12-New.GaloisRep.sphericalCompat_std.md#frag-f5c011d5) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`GaloisRep.DescendsAt`](../../Main/OddRank.lean/05-GaloisRep.DescendsAt.md#frag-c48bbef0) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`IsWeakBaseChange.descendsAt`](../../Main/OddRank.lean/10-IsWeakBaseChange.descendsAt.md#frag-3c4acab1) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`QZChar.abelianLift`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`QZChar.symmetrise`](../../../ClassField/Grunwald.lean/06-QZChar.symmetrise-and-1-more.md#frag-7c0d0ada) · `src/Lib/ClassField/Grunwald.lean`
 - [`artinAt`](../../../ClassField/Local/ArtinMap.lean/05-artinAt.md#frag-f09a1377) · `src/Lib/ClassField/Local/ArtinMap.lean`
@@ -69,6 +71,7 @@ content_hash: 5997f654d109
 - [`artinAt_eq_of_localArtin_eq`](../../../ClassField/Local/ArtinMap.lean/25-artinAt_eq_of_localArtin_eq.md#frag-69d29937) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`QZChar.ker`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`QZChar.stepField`](../../../ClassField/Grunwald.lean/09-QZChar.stepField.md#frag-02e94216) · `src/Lib/ClassField/Grunwald.lean`
+- [`exists_localArtin_eq`](../../../ClassField/Local/ArtinMap.lean/24-exists_localArtin_eq_of_mem_inertiaGroup-and-2-more.md#frag-3eee7406) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`IsIwahoriEigen.eq_of_localArtin_eq`](08-IsIwahoriEigen.eq_of_localArtin_eq.md#frag-ea59a592)
 - [`coe_normAbsChar_locField`](../../../LocalGL/Iwahori/HeckeDegrees.lean/09-coe_normAbsChar_locField.md#frag-3b1948fd) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`norm_localNorm`](../../../Adelic/Adeles/IdeleModulus.lean/30-norm_localNorm.md#frag-a68f5a2b) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
@@ -110,7 +113,7 @@ lemma GaloisRep.Attached.local_global_of_eigencharacter_of_pos
     HasJumpsAt r A (jumps κ (card n)) ∧
     PolyKillsAt r A s.val (∏ i : Fin (card n), (X - C (ιℓ (ξ i x)))) := by
 ```
-<sub>`frag:a0147c3a` · L371–389 · uses [`IsIwahoriEigen`](../../../LocalGL/Iwahori/ParahoricStructure.lean/13-IsIwahoriEigen.md#frag-34fe0f44), [`Patching.localFormRep`](../LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`torusChar`](../../../LocalGL/Iwahori/ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b), [`EmbeddedNumberField`](../../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922), [`_root_.New.GalRep`](../../Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsEigenform`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7013507b) +11 more</sub>
+<sub>`frag:a0147c3a` · L371–389 · uses [`IsIwahoriEigen`](../../../LocalGL/Iwahori/ParahoricStructure.lean/13-IsIwahoriEigen.md#frag-34fe0f44), [`Patching.localFormRep`](../LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`torusChar`](../../../LocalGL/Iwahori/ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`EmbeddedNumberField`](../../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -206,7 +209,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨h_down.isFiniteTypeAt hfin, h_down.hasJumpsAt _ hjump,
     h_down.polyKillsAt ⟨s, hs_sym, hs_μ⟩ _ hpoly⟩
 ```
-<sub>`frag:145e1124` · L391–466 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`normAbsChar`](../../../LocalGL/Iwahori/ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-ef33c99f), [`IsIwahoriEigen.finiteIndex_comap_zpowers`](07-IsIwahoriEigen.finiteIndex_comap_zpowers.md#frag-54e31d28), [`IsIwahoriEigen.order_eq_one_and_unramified`](09-IsIwahoriEigen.order_eq_one_and_unramified.md#frag-f8df164b), [`GaloisRep.Attached.local_global_of_eigencharacter_of_unramified`](12-GaloisRep.Attached.local_global_of_eigencharacter_of_unramif.md#frag-a64fe39f), [`exists_char_trivial_of_prime_dvd_index`](10-exists_char_trivial_of_prime_dvd_index.md#frag-5bbb4ceb), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`IsIwahoriEigen.char_pow_q_sub_one_eq_one`](03-IsIwahoriEigen.char_pow_q_sub_one_eq_one.md#frag-99e8cb15) +27 more</sub>
+<sub>`frag:145e1124` · L391–466 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`normAbsChar`](../../../LocalGL/Iwahori/ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-ef33c99f), [`IsIwahoriEigen.finiteIndex_comap_zpowers`](07-IsIwahoriEigen.finiteIndex_comap_zpowers.md#frag-54e31d28), [`IsIwahoriEigen.order_eq_one_and_unramified`](09-IsIwahoriEigen.order_eq_one_and_unramified.md#frag-f8df164b), [`GaloisRep.Attached.local_global_of_eigencharacter_of_unramified`](12-GaloisRep.Attached.local_global_of_eigencharacter_of_unramif.md#frag-a64fe39f), [`exists_char_trivial_of_prime_dvd_index`](10-exists_char_trivial_of_prime_dvd_index.md#frag-5bbb4ceb), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) +31 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

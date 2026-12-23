@@ -38,11 +38,13 @@ content_hash: cfcb09bb2e26
 
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`FinPlace`, `𝔸`, `toAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`ratPoint`](07-frequencyDecay-and-1-more.md#frag-1b1ae7b2)
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`globalChar`](05-globalChar.md#frag-8a68dbdf)
 - [`volÔ`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/04-volO.md#frag-a69b8f5b) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
-- [`𝔸`, `toAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`extendToAdeles`](15-extendToAdeles.md#frag-b1ad9345)
 - [`stdAddChar`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`mem_ratIntegralOff_of_transform_ne_zero`](14-mem_ratIntegralOff_of_transform_ne_zero.md#frag-02a30dd0)
@@ -92,7 +94,7 @@ lemma sum_ratPoint_le_mul_add_integral_of_fourier_le {r : InfinitePlace E → �
       volÔ E / (∏ v : InfinitePlace E, r v ^ 2) *
         (ε * M + ∫ x : (InfinitePlace E → ℂ) × LocProd T, F x) := by
 ```
-<sub>`frag:35a5813f` · L444–465 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`ratPoint`](07-frequencyDecay-and-1-more.md#frag-1b1ae7b2), [`globalChar`](05-globalChar.md#frag-8a68dbdf), [`volÔ`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/04-volO.md#frag-a69b8f5b)</sub>
+<sub>`frag:35a5813f` · L444–465 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`ratPoint`](07-frequencyDecay-and-1-more.md#frag-1b1ae7b2), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`globalChar`](05-globalChar.md#frag-8a68dbdf), [`volÔ`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/04-volO.md#frag-a69b8f5b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -164,7 +166,7 @@ TODO(agent): one line saying what this block is.
       (Set.indicator_nonneg fun z _ ↦ hF_nonneg _) (V.map ι) (forall_mem_map.2 fun t ht ↦
         lowerSemicontinuousAt_extendToAdeles T (hV t ht) (hF_lsc t ht)) h_all
 ```
-<sub>`frag:0f4e9736` · L467–518 · uses [`volÔ`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/04-volO.md#frag-a69b8f5b), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`extendToAdeles`](15-extendToAdeles.md#frag-b1ad9345), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`ratPoint`](07-frequencyDecay-and-1-more.md#frag-1b1ae7b2), [`stdAddChar`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801), [`toAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`globalChar`](05-globalChar.md#frag-8a68dbdf) +10 more</sub>
+<sub>`frag:0f4e9736` · L467–518 · uses [`volÔ`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/04-volO.md#frag-a69b8f5b), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`extendToAdeles`](15-extendToAdeles.md#frag-b1ad9345), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`ratPoint`](07-frequencyDecay-and-1-more.md#frag-1b1ae7b2), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`stdAddChar`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

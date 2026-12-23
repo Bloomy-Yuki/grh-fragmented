@@ -37,6 +37,8 @@ content_hash: 6312a36fd070
 
 **Depends on:**
 - [`orthoFrame`](22-orthoFrame-and-1-more.md#frag-ce55e98e)
+- [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`orthoFrame_ne_zero`](28-orthoFrame_ne_zero.md#frag-0a94234d)
 - [`inner_orthoFrame_eq_zero_of_ne`](23-inner_orthoFrame_eq_zero_of_ne-and-1-more.md#frag-691baaf0)
 
@@ -57,7 +59,7 @@ lemma linearIndependent_orthoFrame : LinearIndependent ℂ (orthoFrame y) :=
   linearIndependent_of_ne_zero_of_inner_eq_zero (orthoFrame_ne_zero y)
     fun _ _ ↦ inner_orthoFrame_eq_zero_of_ne y
 ```
-<sub>`frag:a160f1ea` · L475–477 · uses [`orthoFrame`](22-orthoFrame-and-1-more.md#frag-ce55e98e), [`orthoFrame_ne_zero`](28-orthoFrame_ne_zero.md#frag-0a94234d), [`inner_orthoFrame_eq_zero_of_ne`](23-inner_orthoFrame_eq_zero_of_ne-and-1-more.md#frag-691baaf0)</sub>
+<sub>`frag:a160f1ea` · L475–477 · uses [`orthoFrame`](22-orthoFrame-and-1-more.md#frag-ce55e98e), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`orthoFrame_ne_zero`](28-orthoFrame_ne_zero.md#frag-0a94234d), [`inner_orthoFrame_eq_zero_of_ne`](23-inner_orthoFrame_eq_zero_of_ne-and-1-more.md#frag-691baaf0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

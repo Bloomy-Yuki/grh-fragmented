@@ -52,6 +52,7 @@ content_hash: 5b30b85f540d
 - [`finVac`](../FiniteMultiplier.lean/11-finVac.md#frag-4cae930d) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`realVac`](../../Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554) · `src/Lib/Weil/Fock/Basic.lean`
 - [`mem_stdLattice`](../FiniteMultiplier.lean/14-isOpen_stdLattice-and-2-more.md#frag-9a8bb12b) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
+- [`OrthogonalSum`](../WeilOperators.lean/20-OrthogonalSum.md#frag-5e1c7efb) · `src/Lib/Weil/Construction/WeilOperators.lean`
 
 **Used by:**
 - [`adeleMatrix_mulVec_adelicSum`](05-adeleMatrix_mulVec_adelicSum.md#frag-9170ee9f)
@@ -125,7 +126,7 @@ def adelicSum :
         selfDualAddChar_apply]
     grind [conj_scaleIdele_mul, stdLattice.traceOneAdele]
 ```
-<sub>`frag:6dd420eb` · L87–120 · uses [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](03-realSigns.md#frag-299f7f33), [`finHeisenberg`](../FiniteMultiplier.lean/13-finHeisenberg.md#frag-16b28c25), [`vacuumFn`](../WeilData.lean/06-vacuumFn.md#frag-8520e30c), [`scaleIdele`](../WeilData.lean/04-scaleIdele-and-1-more.md#frag-b518e7dd), [`map_star_complex`](../../../Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-4fcc3324), [`stdAddChar`](../../../Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801) +9 more</sub>
+<sub>`frag:6dd420eb` · L87–120 · uses [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](03-realSigns.md#frag-299f7f33), [`finHeisenberg`](../FiniteMultiplier.lean/13-finHeisenberg.md#frag-16b28c25), [`vacuumFn`](../WeilData.lean/06-vacuumFn.md#frag-8520e30c), [`scaleIdele`](../WeilData.lean/04-scaleIdele-and-1-more.md#frag-b518e7dd), [`map_star_complex`](../../../Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-4fcc3324), [`stdAddChar`](../../../Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

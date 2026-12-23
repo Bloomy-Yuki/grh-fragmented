@@ -37,12 +37,15 @@ content_hash: dfd0671e782d
 **Source:** [`src/Lib/General/Geometry/EtaleCharts.lean` L966–974](../../../../../../src/Lib/General/Geometry/EtaleCharts.lean#L966-L974) · **File overview:** [EtaleCharts.lean](README.md)
 
 **Depends on:**
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`EtaleChart`](05-EtaleChart.md#frag-02e7344c)
 - [`pointMap`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b)
 - [`pointMap_comp`](../../../Cohomology/Etale/BijectiveComparisons.lean/32-H.push_bijective_of_isIso-and-1-more.md#frag-4df56409) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 
 **Used by:**
 - [`New.Variety.isChartCovered_graph_projection`](../../../Cohomology/PointClass/LinearIndependence.lean/11-New.Variety.isChartCovered_graph_projection.md#frag-cdbd5dec) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.exists_map_separating_class`](../../../Cohomology/PointClass/LinearIndependence.lean/19-New.Variety.exists_map_separating_class.md#frag-f5030ddd) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`EtaleChart.comap`](50-EtaleChart.comap.md#frag-d0e215ed)
 - [`IsChartCovered.comap`](51-IsChartCovered.comap.md#frag-1ed4380e)
 <!-- /frag:links -->
@@ -66,7 +69,7 @@ lemma EtaleChart.range_pointMap_eq_preimage_locus {y : Y.obj a.coordRing}
 
 end
 ```
-<sub>`frag:70ec8248` · L966–974 · uses [`pointMap`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b), [`pointMap_comp`](../../../Cohomology/Etale/BijectiveComparisons.lean/32-H.push_bijective_of_isIso-and-1-more.md#frag-4df56409)</sub>
+<sub>`frag:70ec8248` · L966–974 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`pointMap`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b), [`pointMap_comp`](../../../Cohomology/Etale/BijectiveComparisons.lean/32-H.push_bijective_of_isIso-and-1-more.md#frag-4df56409)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

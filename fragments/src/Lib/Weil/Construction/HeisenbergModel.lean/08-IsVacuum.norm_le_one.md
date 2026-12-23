@@ -37,6 +37,7 @@ content_hash: 41a92ec05537
 
 **Depends on:**
 - [`IsVacuum`](04-IsVacuum.md#frag-81357a6a)
+- [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
 - [`IsVacuum.integral_norm_sq_eq_one`](07-IsVacuum.integral_norm_sq_eq_one.md#frag-84af331a)
 
 **Used by:**
@@ -55,7 +56,7 @@ TODO(agent): one line saying what this block is.
 /-- A vacuum is bounded by one in absolute value. -/
 lemma IsVacuum.norm_le_one (he : H.IsVacuum μ e) : ‖e x‖ ≤ 1 := by
 ```
-<sub>`frag:5823b3a5` · L206–207 · uses [`IsVacuum`](04-IsVacuum.md#frag-81357a6a)</sub>
+<sub>`frag:5823b3a5` · L206–207 · uses [`IsVacuum`](04-IsVacuum.md#frag-81357a6a), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +90,7 @@ end New.Heisenberg
 
 end HeisenbergBasic
 ```
-<sub>`frag:c022ea7f` · L209–222 · uses [`IsVacuum.integral_norm_sq_eq_one`](07-IsVacuum.integral_norm_sq_eq_one.md#frag-84af331a)</sub>
+<sub>`frag:c022ea7f` · L209–222 · uses [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`IsVacuum.integral_norm_sq_eq_one`](07-IsVacuum.integral_norm_sq_eq_one.md#frag-84af331a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

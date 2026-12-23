@@ -37,6 +37,7 @@ content_hash: e8b0e64a336d
 
 **Depends on:**
 - [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
 - [`New.exists_order_isKDominant_dotProduct_eq_natCast`](16-New.exists_order_isKDominant_dotProduct_eq_natCast.md#frag-b181f3a7)
@@ -57,7 +58,7 @@ private theorem New.injective_and_lt_of_reverses_order (hg : l.HasGap h) {o : n 
     (ho : ∀ i j : n, l j < l i → o i < o j) :
     o.Injective ∧ ∀ i j : n, o i < o j → l j < l i := by
 ```
-<sub>`frag:dccd79d4` · L224–228 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7)</sub>
+<sub>`frag:dccd79d4` · L224–228 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -84,7 +85,7 @@ TODO(agent): one line saying what this block is.
   exact le_antisymm (not_lt.1 fun h_lt ↦ (ho i j h_lt).ne hij)
     (not_lt.1 fun h_lt ↦ (ho j i h_lt).ne' hij)
 ```
-<sub>`frag:a84652c0` · L230–236</sub>
+<sub>`frag:a84652c0` · L230–236 · uses [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

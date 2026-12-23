@@ -38,7 +38,11 @@ content_hash: aa3399750e65
 
 **Depends on:**
 - [`IsOffLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/08-IsOffLevel.md#frag-5302fd23) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`BaseLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/04-BaseLevel.md#frag-3be4c7ca) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`TaylorWilesPlaces`](../../../../Lib/GaloisRep/TaylorWiles.lean/02-TaylorWilesPlaces.md#frag-89eab70b) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`LocalChoice`](02-LocalChoice.md#frag-67c88107)
 - [`formsOfLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/07-repOff-and-2-more.md#frag-a63a3713) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`weightedSum`](../OnePrime.lean/34-weightedSum.md#frag-e5f94764) · `src/New/Congruences/FirstOrder/OnePrime.lean`
@@ -78,7 +82,7 @@ lemma weightedSum_indLine_mem_levelSpace (hQ : ∀ j : J, D.IsOffLevel ![] (Q.pl
     rw [mul_weightedSum]
     simp [hk]
 ```
-<sub>`frag:0ca4e89c` · L679–689 · uses [`IsOffLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/08-IsOffLevel.md#frag-5302fd23), [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`LocalChoice`](02-LocalChoice.md#frag-67c88107), [`formsOfLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/07-repOff-and-2-more.md#frag-a63a3713), [`weightedSum`](../OnePrime.lean/34-weightedSum.md#frag-e5f94764), [`lineRep`](07-placeRep-and-1-more.md#frag-c221e429), [`indLine`](04-indLine-and-2-more.md#frag-716cb5a7), [`Space.forms`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42) +5 more</sub>
+<sub>`frag:0ca4e89c` · L679–689 · uses [`IsOffLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/08-IsOffLevel.md#frag-5302fd23), [`BaseLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`TaylorWilesPlaces`](../../../../Lib/GaloisRep/TaylorWiles.lean/02-TaylorWilesPlaces.md#frag-89eab70b), [`LocalChoice`](02-LocalChoice.md#frag-67c88107), [`formsOfLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/07-repOff-and-2-more.md#frag-a63a3713) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

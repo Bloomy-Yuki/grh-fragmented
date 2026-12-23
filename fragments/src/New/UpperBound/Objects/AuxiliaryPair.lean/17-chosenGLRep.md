@@ -37,6 +37,7 @@ content_hash: cc55a646d45d
 
 **Depends on:**
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`DescentPair`](09-DescentPair.md#frag-37e6e5a8)
 - [`levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`descentResidueLevel`](05-descentResidueLevel.md#frag-f1337d75)
@@ -82,7 +83,7 @@ def chosenGLRep {W : Type*} [AddCommGroup W] [Module ℂ W] (π : Representation
   map_one' := by simp
   map_mul' := by simp [← smul_mul_smul, Finset.prod_mul_distrib]
 ```
-<sub>`frag:3e57cecc` · L299–311 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`descentResidueLevel`](05-descentResidueLevel.md#frag-f1337d75), [`levelChar`](16-levelChar-and-1-more.md#frag-d8355916), [`levelRep`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/43-levelRep.md#frag-acdca9ee), [`residueLevelChar`](13-residueLevelChar.md#frag-d7cd78e8), [`firstBlockHom`](03-firstBlockHom.md#frag-d7a131f9) +2 more</sub>
+<sub>`frag:3e57cecc` · L299–311 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`descentResidueLevel`](05-descentResidueLevel.md#frag-f1337d75), [`levelChar`](16-levelChar-and-1-more.md#frag-d8355916), [`levelRep`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/43-levelRep.md#frag-acdca9ee), [`residueLevelChar`](13-residueLevelChar.md#frag-d7cd78e8) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

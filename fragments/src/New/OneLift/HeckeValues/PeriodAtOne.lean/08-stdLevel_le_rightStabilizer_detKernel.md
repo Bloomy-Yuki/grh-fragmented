@@ -38,6 +38,7 @@ content_hash: 930367fcd8b3
 
 **Depends on:**
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`rightStabilizer`](../../../../Lib/Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`detFin`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -70,7 +71,7 @@ lemma stdLevel_le_rightStabilizer_detKernel
     stdLevel E n ≤ rightStabilizer
       (detKernel n α c 𝔪 fun x : Matrix n n 𝔪.ResidueRing ↦ 𝔪.charOfTamePart ψ x.det) := by
 ```
-<sub>`frag:c78c8b86` · L202–212 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`rightStabilizer`](../../../../Lib/Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51)</sub>
+<sub>`frag:c78c8b86` · L202–212 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`rightStabilizer`](../../../../Lib/Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
   simp only [detKernel, modKernelStdSpace]
   rw [modKernel_mul_stdLevel_right (k := ⟨k, hk⟩), h_datum]
 ```
-<sub>`frag:301ef709` · L214–222 · uses [`detFin`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca), [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`modKernelStdSpace`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-ad496f2b), [`modKernel_mul_stdLevel_right`](../../../../Lib/Weil/DualPair/KernelLaws.lean/11-modKernel_mul_stdLevel_right.md#frag-c9ef8aa9)</sub>
+<sub>`frag:301ef709` · L214–222 · uses [`detFin`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`modKernelStdSpace`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-ad496f2b), [`modKernel_mul_stdLevel_right`](../../../../Lib/Weil/DualPair/KernelLaws.lean/11-modKernel_mul_stdLevel_right.md#frag-c9ef8aa9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: f59944d59d9f
 **Source:** [`src/New/Spanning/RemainingTerms/Gain.lean` L605–658](../../../../../../src/New/Spanning/RemainingTerms/Gain.lean#L605-L658) · **File overview:** [Gain.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`saturatedLattice`](../Discriminants.lean/36-saturatedLattice.md#frag-2b7ee42c) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
 - [`gram_classCoordX₀`](../BorderedDeterminant.lean/09-gram_classCoordX0.md#frag-11a7715d) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
@@ -82,7 +83,7 @@ lemma sub_one_mulVec_mem_colSpan_isotropicFramePair {a : Fin 𝔰.ϱ → 𝔸f E
     ((S.translateByClassReps c c (γ' * γ⁻¹) : Matrix 𝔰.BesselIndex 𝔰.BesselIndex (𝔸f E)) - 1) *ᵥ y ∈
       colSpan (isotropicFramePair (S.translateByClassReps c c' γ')) := by
 ```
-<sub>`frag:c75d06a8` · L605–616 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`saturatedLattice`](../Discriminants.lean/36-saturatedLattice.md#frag-2b7ee42c), [`gram_classCoordX₀`](../BorderedDeterminant.lean/09-gram_classCoordX0.md#frag-11a7715d), [`commonLink`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`classCoordX₀`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ee659e8a), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f) +3 more</sub>
+<sub>`frag:c75d06a8` · L605–616 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`saturatedLattice`](../Discriminants.lean/36-saturatedLattice.md#frag-2b7ee42c), [`gram_classCoordX₀`](../BorderedDeterminant.lean/09-gram_classCoordX0.md#frag-11a7715d), [`commonLink`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`classCoordX₀`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ee659e8a), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -143,7 +144,7 @@ TODO(agent): one line saying what this block is.
   rw [h_image, classCoord_mul_isotropicFramePair]
   exact LinearMap.mem_range_self (isotropicFramePair (S.translateByClassReps c c' γ')).mulVecLin _
 ```
-<sub>`frag:917a5202` · L618–658 · uses [`exists_sublatticeBasis_eq_finAdeleMatrix_mul`](../SiegelLemma.lean/08-isPrimitiveMatrix_mul_sublatticeBasis-and-1-more.md#frag-86dc56ba), [`gram_classCoordX₀`](../BorderedDeterminant.lean/09-gram_classCoordX0.md#frag-11a7715d), [`commonLink`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9), [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`ratGram`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7) +10 more</sub>
+<sub>`frag:917a5202` · L618–658 · uses [`exists_sublatticeBasis_eq_finAdeleMatrix_mul`](../SiegelLemma.lean/08-isPrimitiveMatrix_mul_sublatticeBasis-and-1-more.md#frag-86dc56ba), [`gram_classCoordX₀`](../BorderedDeterminant.lean/09-gram_classCoordX0.md#frag-11a7715d), [`commonLink`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9), [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,9 +37,12 @@ content_hash: 6024c8361409
 
 **Depends on:**
 - [`HasLogBound`](../../../Reduction/Data/Magnitudes.lean/02-HasLogBound.md#frag-4ff461f8) · `src/New/Reduction/Data/Magnitudes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`RowIndex`](18-fragment-and-5-more.md#frag-bdf1ebd4)
 - [`card_rowIndex`](19-card_rowIndex.md#frag-36f3a5f8)
 - [`targetParameter`](../../../Reduction/Data/LevelAndTwists.lean/10-targetParameter.md#frag-81a1782a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
 - [`rowIndexOfNumber`](../../../OneLift/ComparisonOperator/ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-c30238aa) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
@@ -133,7 +136,7 @@ TODO(agent): one line saying what this block is.
 instance {u : Bool} {l : ℝ} [D.HasLogBound u D.r l] : D.HasLogBound u (card D.RowIndex) l := by
   rwa [D.card_rowIndex]
 ```
-<sub>`frag:c47d0c65` · L312–315 · uses [`HasLogBound`](../../../Reduction/Data/Magnitudes.lean/02-HasLogBound.md#frag-4ff461f8), [`RowIndex`](18-fragment-and-5-more.md#frag-bdf1ebd4), [`card_rowIndex`](19-card_rowIndex.md#frag-36f3a5f8)</sub>
+<sub>`frag:c47d0c65` · L312–315 · uses [`HasLogBound`](../../../Reduction/Data/Magnitudes.lean/02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`RowIndex`](18-fragment-and-5-more.md#frag-bdf1ebd4), [`card_rowIndex`](19-card_rowIndex.md#frag-36f3a5f8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -158,7 +161,7 @@ TODO(agent): one line saying what this block is.
 {0, …, r − 1}. -/
 def basisNumber : D.RowIndex ≃ Fin D.r := equivFinOfCardEq D.card_rowIndex
 ```
-<sub>`frag:be35be71` · L318–322 · uses [`RowIndex`](18-fragment-and-5-more.md#frag-bdf1ebd4), [`card_rowIndex`](19-card_rowIndex.md#frag-36f3a5f8)</sub>
+<sub>`frag:be35be71` · L318–322 · uses [`RowIndex`](18-fragment-and-5-more.md#frag-bdf1ebd4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`card_rowIndex`](19-card_rowIndex.md#frag-36f3a5f8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -184,7 +187,7 @@ w_a = `New.Data.liftWeight` a the weights of the lifts and h₂ = `D.halfGap` ha
 consecutive weights. -/
 def paramW (i : D.RowIndex) : ℤ := 2 * D.targetParameter τ (D.basisNumber i)
 ```
-<sub>`frag:2cedd564` · L325–330 · uses [`RowIndex`](18-fragment-and-5-more.md#frag-bdf1ebd4), [`targetParameter`](../../../Reduction/Data/LevelAndTwists.lean/10-targetParameter.md#frag-81a1782a), [`basisNumber`](#frag-be35be71)</sub>
+<sub>`frag:2cedd564` · L325–330 · uses [`RowIndex`](18-fragment-and-5-more.md#frag-bdf1ebd4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`targetParameter`](../../../Reduction/Data/LevelAndTwists.lean/10-targetParameter.md#frag-81a1782a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`basisNumber`](#frag-be35be71)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

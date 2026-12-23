@@ -37,6 +37,7 @@ content_hash: 8dab75b7e711
 **Source:** [`src/Lib/Cohomology/PointClass/ProjectiveSpace.lean` L129–146](../../../../../../src/Lib/Cohomology/PointClass/ProjectiveSpace.lean#L129-L146) · **File overview:** [ProjectiveSpace.lean](README.md)
 
 **Depends on:**
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`mk`](04-mk.md#frag-0f6f9461)
 - [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`affinePoint`](07-affinePoint.md#frag-692f8d9f)
@@ -65,7 +66,7 @@ lemma mk_mem_stdChart_iff {hv : span (Set.range v) = ⊤} :
     mk v hv ∈ Subfunctor.range (pointMap (affinePoint (A := of k (MvPolynomial (Fin d) k)) i X)) A ↔
       IsUnit (v i) := by
 ```
-<sub>`frag:1720f354` · L129–134 · uses [`mk`](04-mk.md#frag-0f6f9461), [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`affinePoint`](07-affinePoint.md#frag-692f8d9f)</sub>
+<sub>`frag:1720f354` · L129–134 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`mk`](04-mk.md#frag-0f6f9461), [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`affinePoint`](07-affinePoint.md#frag-692f8d9f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ TODO(agent): one line saying what this block is.
     refine ⟨⟨φ⟩, mk_eq_mk_iff_exists_unit.mpr ⟨u, ?_⟩⟩
     simp [φ, i.forall_iff_succAbove, ← hu, Units.smul_def, _root_.funext_iff]
 ```
-<sub>`frag:775c25cf` · L136–146 · uses [`mk_eq_mk_iff_exists_unit`](05-mk_eq_mk_iff_exists_unit.md#frag-f53fea60)</sub>
+<sub>`frag:775c25cf` · L136–146 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`mk_eq_mk_iff_exists_unit`](05-mk_eq_mk_iff_exists_unit.md#frag-f53fea60)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

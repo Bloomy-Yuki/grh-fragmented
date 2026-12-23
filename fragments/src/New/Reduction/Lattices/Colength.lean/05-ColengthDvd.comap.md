@@ -38,7 +38,8 @@ The property "the colength of $N$ in $M$ divides $z$" (families of $M$ are moved
 **Depends on:**
 - [`ColengthDvd`](02-ColengthDvd.md#frag-2d07059e)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`colengthDvd_integralFormsAt_diagPointN`](../../../UpperBound/Divisibility/ColengthAtLevel.lean/09-colengthDvd_integralFormsAt_diagPointN.md#frag-5e2268a7) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-34fb6abf"></a>

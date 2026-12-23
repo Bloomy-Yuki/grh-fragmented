@@ -39,6 +39,7 @@ content_hash: 51635d5755b7
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`DividedSplitting`](../../ComparisonOperator/GluedLattices.lean/08-DividedSplitting.md#frag-85c0d5e6) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`DividedLattice`](../../ComparisonOperator/GluedLattices.lean/16-DividedLattice.md#frag-3ebcc43a) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -80,7 +81,7 @@ lemma DividedSplitting.algFormRep_conj_block_eq_self {z : r ↪ l} (V : DividedS
     (hk : O.chosenModulusSq.reductionGL k = 1) :
     algFormRep O.columnCount O.detExp (L.point⁻¹ * U.block V.ε (1, k) * L.point) Ξ.val = Ξ.val := by
 ```
-<sub>`frag:30b34e3d` · L691–703 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`DividedSplitting`](../../ComparisonOperator/GluedLattices.lean/08-DividedSplitting.md#frag-85c0d5e6), [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`DividedLattice`](../../ComparisonOperator/GluedLattices.lean/16-DividedLattice.md#frag-3ebcc43a), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`detExp`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-e88664d9) +1 more</sub>
+<sub>`frag:30b34e3d` · L691–703 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`DividedSplitting`](../../ComparisonOperator/GluedLattices.lean/08-DividedSplitting.md#frag-85c0d5e6), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`DividedLattice`](../../ComparisonOperator/GluedLattices.lean/16-DividedLattice.md#frag-3ebcc43a), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +125,7 @@ TODO(agent): one line saying what this block is.
     h_mem'
     h_fixY
 ```
-<sub>`frag:3471d0cb` · L705–728 · uses [`map_block_eq_blockGL`](../../ComparisonOperator/GluedLattices.lean/03-map_block_eq_blockGL.md#frag-875e20da), [`Modulus.reductionGL`](../../../../Lib/Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64), [`DividedLattice.reduceAt_conj_eq_one`](../../ComparisonOperator/GluedLattices.lean/18-DividedLattice.reduceAt_conj_eq_one.md#frag-2e7cd47e), [`stdLevel.reduceAt`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`algFormRep_conj_block_apply_eq_self`](12-algFormRep_conj_block_apply_eq_self.md#frag-c3fe3b2d)</sub>
+<sub>`frag:3471d0cb` · L705–728 · uses [`map_block_eq_blockGL`](../../ComparisonOperator/GluedLattices.lean/03-map_block_eq_blockGL.md#frag-875e20da), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`Modulus.reductionGL`](../../../../Lib/Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64), [`DividedLattice.reduceAt_conj_eq_one`](../../ComparisonOperator/GluedLattices.lean/18-DividedLattice.reduceAt_conj_eq_one.md#frag-2e7cd47e), [`stdLevel.reduceAt`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

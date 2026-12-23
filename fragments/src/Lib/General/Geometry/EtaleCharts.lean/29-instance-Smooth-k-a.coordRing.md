@@ -37,6 +37,8 @@ content_hash: 3b9e7fe588d3
 
 **Depends on:**
 - [`EtaleChart.polyAlgebra`](28-polyEval-and-1-more.md#frag-27e2b524)
+- [`EtaleChart`](05-EtaleChart.md#frag-02e7344c)
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -78,7 +80,7 @@ instance : Smooth k a.coordRing := by
   have : Smooth (MvPolynomial (Fin d) k) a.coordRing := a.etale.instSmooth
   exact .comp k (MvPolynomial (Fin d) k) a.coordRing
 ```
-<sub>`frag:e344350e` · L545–550</sub>
+<sub>`frag:e344350e` · L545–550 · uses [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

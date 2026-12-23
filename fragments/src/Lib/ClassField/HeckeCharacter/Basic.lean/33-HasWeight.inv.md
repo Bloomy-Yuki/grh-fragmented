@@ -37,6 +37,9 @@ content_hash: 0a3fc5957bac
 
 **Depends on:**
 - [`AutChar.HasWeight`](08-AutChar.HasWeight.md#frag-fff010f2)
+- [`AutChar`](03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73)
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
 - [`HasWeight.zpow`](34-HasWeight.zpow.md#frag-717d648c)
@@ -62,7 +65,7 @@ instance HasWeight.inv [h : μ.HasWeight e ψ] : μ⁻¹.HasWeight (-e) ψ⁻¹ 
   finite_ramification := by simpa using h.finite_ramification
   apply_eq := by simp +contextual [apply_eq, MulChar.inv_apply_eq_inv', finprod_inv_distrib, field]
 ```
-<sub>`frag:55017564` · L593–596 · uses [`AutChar.HasWeight`](08-AutChar.HasWeight.md#frag-fff010f2)</sub>
+<sub>`frag:55017564` · L593–596 · uses [`AutChar.HasWeight`](08-AutChar.HasWeight.md#frag-fff010f2), [`AutChar`](03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

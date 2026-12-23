@@ -37,6 +37,9 @@ content_hash: 81fd7e5efaae
 
 **Depends on:**
 - [`Gauge`](05-Gauge.md#frag-cc8dcc5e)
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`floorMassLe_depth_pow`](../Depth.lean/12-floorMassLe_depth_pow.md#frag-d7f171e1) · `src/New/Spanning/Frames/Depth.lean`
@@ -73,7 +76,7 @@ content_hash: 81fd7e5efaae
 @[simp]
 lemma Gauge.one_le_loss (Γ : Gauge F) : 1 ≤ Γ.loss := one_le_two.trans Γ.two_le_loss
 ```
-<sub>`frag:424cb138` · L184–186 · uses [`Gauge`](05-Gauge.md#frag-cc8dcc5e)</sub>
+<sub>`frag:424cb138` · L184–186 · uses [`Gauge`](05-Gauge.md#frag-cc8dcc5e), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

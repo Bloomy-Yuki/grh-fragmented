@@ -44,6 +44,12 @@ content_hash: 68c5131a12fc
 - [`mem_sphericalAt_iff`](../../../Weil/Unramified/SplitHecke.lean/07-mem_sphericalAt_iff-and-1-more.md#frag-c2fb98c6) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 
 **Used by:**
+- [`New.GaloisRep.avatarCompatAt_of_isSplit`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/04-New.GaloisRep.avatarCompatAt_of_isSplit.md#frag-296b99a6) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
+- [`New.GaloisRep.exists_rep_of_cuspidal_type`](../SeedRepresentation.lean/22-New.GaloisRep.exists_rep_of_cuspidal_type.md#frag-37b7acc2) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid`](../SplitCase.lean/10-New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid.md#frag-08e5bdb3) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`New.GaloisRep.exists_attached_of_coeff_mem`](../SplitCase.lean/16-New.GaloisRep.exists_attached_of_coeff_mem.md#frag-72594e46) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`New.GaloisRep.sphericalCompat_of_split`](../SplitCase.lean/17-New.GaloisRep.sphericalCompat_of_split.md#frag-0cfa1b8b) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`exists_hasHeckePolyAt_scaleRoots_eq`](../ThetaLift.lean/12-exists_hasHeckePolyAt_scaleRoots_eq.md#frag-d8a6b50c) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
 - [`neg_coeff_eq_of_hasLiftHeckePolynomial`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/11-neg_coeff_eq_of_hasLiftHeckePolynomial.md#frag-72b647fe) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 <!-- /frag:links -->
 

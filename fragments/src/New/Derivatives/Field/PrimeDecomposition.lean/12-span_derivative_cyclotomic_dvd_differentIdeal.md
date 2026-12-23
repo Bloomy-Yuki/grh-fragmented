@@ -37,8 +37,9 @@ content_hash: 2ba8ebab347b
 **Source:** [`src/New/Derivatives/Field/PrimeDecomposition.lean` L210–227](../../../../../../src/New/Derivatives/Field/PrimeDecomposition.lean#L210-L227) · **File overview:** [PrimeDecomposition.lean](README.md)
 
 **Depends on:**
-- [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`sqrtNegDInE`](07-betaKInE-and-1-more.md#frag-ad30895e)
 - [`coprime_q₁_d`](../../../Reduction/Data/FieldsAndPlaces.lean/14-q1_mul_d_dvd_q2-and-1-more.md#frag-63d6a497) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
@@ -65,7 +66,7 @@ lemma span_derivative_cyclotomic_dvd_differentIdeal (hz : IsPrimitiveRoot z (P.q
     span {(cyclotomic (P.q₁ s) (𝓞 (P.E s))).derivative.eval z} ∣
       differentIdeal (𝓞 P.K) (𝓞 (P.E s)) := by
 ```
-<sub>`frag:f6a00221` · L210–214 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037)</sub>
+<sub>`frag:f6a00221` · L210–214 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
   exact IsDedekindDomain.map_differentIdeal_dvd_differentIdeal ℤ (𝓞 (P.E s)) (𝓞 P.K)
     (𝓞 ℚ⟮z.val⟯) h_coprime_different
 ```
-<sub>`frag:db844a90` · L216–227 · uses [`sqrtNegDInE`](07-betaKInE-and-1-more.md#frag-ad30895e), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`coprime_q₁_d`](../../../Reduction/Data/FieldsAndPlaces.lean/14-q1_mul_d_dvd_q2-and-1-more.md#frag-63d6a497), [`sqrtNegDInE_dvd_d`](08-coe_sqrtNegDInE-and-7-more.md#frag-16f00bd1), [`eval_derivative_cyclotomic_dvd_q₁`](10-eval_derivative_cyclotomic_dvd_q1.md#frag-a9a5b5fe), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`map_differentIdeal_eq_span_sqrtNegDInE`](08-coe_sqrtNegDInE-and-7-more.md#frag-851833e7) +1 more</sub>
+<sub>`frag:db844a90` · L216–227 · uses [`sqrtNegDInE`](07-betaKInE-and-1-more.md#frag-ad30895e), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`coprime_q₁_d`](../../../Reduction/Data/FieldsAndPlaces.lean/14-q1_mul_d_dvd_q2-and-1-more.md#frag-63d6a497), [`sqrtNegDInE_dvd_d`](08-coe_sqrtNegDInE-and-7-more.md#frag-16f00bd1), [`eval_derivative_cyclotomic_dvd_q₁`](10-eval_derivative_cyclotomic_dvd_q1.md#frag-a9a5b5fe), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

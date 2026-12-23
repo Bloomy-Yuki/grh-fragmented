@@ -37,16 +37,21 @@ content_hash: 7a07a8f5f769
 
 **Depends on:**
 - [`IsThetaFunctional`](25-IsRatInvariant-and-1-more.md#frag-0e4aa9a1)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`rawTheta`, `θ`](42-rawTheta-and-1-more.md#frag-75ebf9b8)
 - [`exists_isThetaFunctional`](35-exists_isThetaFunctional.md#frag-15c689c1)
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_isThetaFunctional_signedSpace`](40-exists_isThetaFunctional_signedSpace.md#frag-fd8c7fd9)
+- [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`weilRep`](../WeilOperators.lean/12-weilRep.md#frag-8d8dcc3b) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`adelicAction`](09-adelicAction.md#frag-9c3e95d9)
 - [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`vacuumFn`](../WeilData.lean/06-vacuumFn.md#frag-8520e30c) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`weilRep_heisenbergOp`](../WeilOperators.lean/14-weilRep_heisenbergOp-and-2-more.md#frag-9089e016) · `src/Lib/Weil/Construction/WeilOperators.lean`
 
 **Used by:**
+- [`zeroTerm_graphSplitting`](../../../SiegelWeil/RallisInner/Doubling.lean/11-zeroTerm_graphSplitting.md#frag-45800bc5) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`instance : FunLike (𝒮 V) (n → 𝔸 E) ℂ`](45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-5ac9a0df)
 - [`apply_vecAtPoint_add`](48-apply_vecAtPoint_add.md#frag-c5e5bfbd)
 - [`dataInner_eq_quotMean`](49-dataInner_eq_quotMean.md#frag-a8420375)
@@ -72,7 +77,7 @@ TODO(agent): one line saying what this block is.
 points, and |θ(ϱ(x)vac)|² has mean 1 over adelic vectors x modulo these. -/
 lemma isThetaFunctional_rawTheta : V.IsThetaFunctional V.rawTheta := by
 ```
-<sub>`frag:26cc048f` · L1020–1022 · uses [`IsThetaFunctional`](25-IsRatInvariant-and-1-more.md#frag-0e4aa9a1), [`rawTheta`](42-rawTheta-and-1-more.md#frag-75ebf9b8)</sub>
+<sub>`frag:26cc048f` · L1020–1022 · uses [`IsThetaFunctional`](25-IsRatInvariant-and-1-more.md#frag-0e4aa9a1), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`rawTheta`](42-rawTheta-and-1-more.md#frag-75ebf9b8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +109,7 @@ TODO(agent): one line saying what this block is.
       (weilRep adelicAction h_move.choose IsVacuum.vacElem) = 1 := by simp [vacuumFn]
   exact h_std.comp (φ := φ) _ _ h_move.choose_spec (weilRep_heisenbergOp adelicAction _) h_norm
 ```
-<sub>`frag:2788c67c` · L1024–1035 · uses [`θ`](42-rawTheta-and-1-more.md#frag-c3612c81), [`IsThetaFunctional`](25-IsRatInvariant-and-1-more.md#frag-0e4aa9a1), [`exists_isThetaFunctional`](35-exists_isThetaFunctional.md#frag-15c689c1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`exists_isThetaFunctional_signedSpace`](40-exists_isThetaFunctional_signedSpace.md#frag-fd8c7fd9), [`adelicAction`](09-adelicAction.md#frag-9c3e95d9), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696) +1 more</sub>
+<sub>`frag:2788c67c` · L1024–1035 · uses [`θ`](42-rawTheta-and-1-more.md#frag-c3612c81), [`IsThetaFunctional`](25-IsRatInvariant-and-1-more.md#frag-0e4aa9a1), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`exists_isThetaFunctional`](35-exists_isThetaFunctional.md#frag-15c689c1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`exists_isThetaFunctional_signedSpace`](40-exists_isThetaFunctional_signedSpace.md#frag-fd8c7fd9), [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

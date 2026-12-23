@@ -37,6 +37,7 @@ content_hash: b011ef43e218
 
 **Depends on:**
 - [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`fact_embFin_injective`](06-fact_embFin_injective.md#frag-6416660c)
 
 **Used by:**
@@ -66,7 +67,7 @@ content_hash: b011ef43e218
 lemma ratEmbed_injective : Injective V.ratEmbed :=
   .of_comp (f := Prod.snd) V.fact_embFin_injective.out
 ```
-<sub>`frag:d04b831c` · L114–115 · uses [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`fact_embFin_injective`](06-fact_embFin_injective.md#frag-6416660c)</sub>
+<sub>`frag:d04b831c` · L114–115 · uses [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`fact_embFin_injective`](06-fact_embFin_injective.md#frag-6416660c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

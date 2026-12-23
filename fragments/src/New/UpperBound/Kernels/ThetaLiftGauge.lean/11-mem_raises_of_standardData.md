@@ -39,6 +39,7 @@ content_hash: 1514273ae536
 **Depends on:**
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -51,6 +52,8 @@ content_hash: 1514273ae536
 - [`thetaKernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/19-thetaKernel.md#frag-7199e005) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 - [`jetScale`](../../../Derivatives/Vacuum/TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`boxes`](../../../../Lib/Weil/Construction/ThetaJets.lean/04-boxes.md#frag-10bbc520) · `src/Lib/Weil/Construction/ThetaJets.lean`
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`New.Kernel.raises`](03-New.Kernel.raises.md#frag-c1093caf)
 - [`omega_mem_raises_of_schurJet_le`](09-omega_mem_raises_of_schurJet_le.md#frag-2ef81d85)
 - [`embValRing`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`schur`](../../../../Lib/GLn/SchurModule/Basic.lean/12-schur.md#frag-75d0b57b) · `src/Lib/GLn/SchurModule/Basic.lean`
@@ -96,7 +99,7 @@ lemma mem_raises_of_standardData {c : ℂ} {K : Subgroup (Gf (P.E s) n)}
     Φ ∈ (thetaKernel hκ (c * P.jetScale s) ha hb K).raises 1 1
         ((‖ιₚ c‖ / ‖ιₚ (star (δ : ℂ) * P.d)‖) ^ boxes κ (card n')) := by
 ```
-<sub>`frag:206d0c5b` · L305–323 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`AutChar.HasWeight`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`IsLiftWeight`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/04-IsLiftWeight.md#frag-55b1a6c5) +6 more</sub>
+<sub>`frag:206d0c5b` · L305–323 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`AutChar.HasWeight`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -135,7 +138,7 @@ TODO(agent): one line saying what this block is.
   rw [h_entry, diagonalWeight_one, one_mul]
   simpa only [map_div₀, norm_div] using norm_jet_jetSeries_le_pow hδ hf c hQ
 ```
-<sub>`frag:e2fbccb7` · L325–343 · uses [`thetaKernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/19-thetaKernel.md#frag-7199e005), [`jetScale`](../../../Derivatives/Vacuum/TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75), [`omega_mem_raises_of_schurJet_le`](09-omega_mem_raises_of_schurJet_le.md#frag-2ef81d85), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`embValRing`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a), [`schur`](../../../../Lib/GLn/SchurModule/Basic.lean/12-schur.md#frag-75d0b57b), [`map_schur`](../../../../Lib/GLn/SchurModule/SchurMatrix.lean/23-map_schur.md#frag-a1e364bc), [`boxes`](../../../../Lib/Weil/Construction/ThetaJets.lean/04-boxes.md#frag-10bbc520) +5 more</sub>
+<sub>`frag:e2fbccb7` · L325–343 · uses [`thetaKernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/19-thetaKernel.md#frag-7199e005), [`jetScale`](../../../Derivatives/Vacuum/TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`omega_mem_raises_of_schurJet_le`](09-omega_mem_raises_of_schurJet_le.md#frag-2ef81d85), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`embValRing`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a), [`schur`](../../../../Lib/GLn/SchurModule/Basic.lean/12-schur.md#frag-75d0b57b), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -53,6 +53,7 @@ content_hash: f172fd8fbb1f
 - [`piPrime_mem_quadInt`](../PrimeNotation.lean/16-hasSum_div_pow_positivePartnerExponents-and-3-more.md#frag-ba1c6b2a) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`not_isUnit_piPrimeInt`](02-mem_normPairClosure_of_pow_eq_one-and-3-more.md#frag-3f645673)
 - [`insepDegree_piPrime_le`](../InseparableDegree.lean/22-insepDegree_piPrime_le.md#frag-12f1fbd9) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
+- [`generator_mem`](../IntegralParameter.lean/09-generator_mem.md#frag-82e982a5) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 
 **Used by:**
 - [`exists_rescale_piPrime_formalParam_eq`](08-exists_rescale_piPrime_formalParam_eq.md#frag-0d2b0089)
@@ -124,7 +125,7 @@ TODO(agent): one line saying what this block is.
     (mod_cast h_lt.trans (h_order.trans_le C.insepDegree_piPrime_le) :
       primeNorm d p + 1 ≤ primeNorm d p)
 ```
-<sub>`frag:af86985f` · L169–194 · uses [`one_lt_primeNorm`](../PrimeNotation.lean/03-exists_primeNorm_eq_pow-and-2-more.md#frag-825eacda), [`isSeriesGenerator_formalParam`](05-isSeriesGenerator_formalParam.md#frag-25024017), [`reducedOrder`](../InseparableDegree.lean/03-reducedOrder.md#frag-df3cdc4e), [`formalParam`](04-formalParam.md#frag-c7b24b54), [`reducedOrder_eq_one`](../InseparableDegree.lean/09-reducedOrder_eq_one.md#frag-4fc20160), [`constantCoeff_formalParam`](06-constantCoeff_formalParam-and-3-more.md#frag-8b0ba9e8), [`coeff_one_formalParam`](06-constantCoeff_formalParam-and-3-more.md#frag-b5d0d580), [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) +7 more</sub>
+<sub>`frag:af86985f` · L169–194 · uses [`one_lt_primeNorm`](../PrimeNotation.lean/03-exists_primeNorm_eq_pow-and-2-more.md#frag-825eacda), [`isSeriesGenerator_formalParam`](05-isSeriesGenerator_formalParam.md#frag-25024017), [`reducedOrder`](../InseparableDegree.lean/03-reducedOrder.md#frag-df3cdc4e), [`formalParam`](04-formalParam.md#frag-c7b24b54), [`reducedOrder_eq_one`](../InseparableDegree.lean/09-reducedOrder_eq_one.md#frag-4fc20160), [`constantCoeff_formalParam`](06-constantCoeff_formalParam-and-3-more.md#frag-8b0ba9e8), [`coeff_one_formalParam`](06-constantCoeff_formalParam-and-3-more.md#frag-b5d0d580), [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

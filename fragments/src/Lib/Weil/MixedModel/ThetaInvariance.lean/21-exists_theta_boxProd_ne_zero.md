@@ -36,6 +36,7 @@ content_hash: e2f2e393d0f2
 **Source:** [`src/Lib/Weil/MixedModel/ThetaInvariance.lean` L629–641](../../../../../../src/Lib/Weil/MixedModel/ThetaInvariance.lean#L629-L641) · **File overview:** [ThetaInvariance.lean](README.md)
 
 **Depends on:**
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`boxProd`](../../Construction/ProductsAndTransport.lean/06-boxProd.md#frag-fde710aa) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
@@ -44,6 +45,7 @@ content_hash: e2f2e393d0f2
 - [`theta_rho`](../../Construction/AdelicRepresentation.lean/50-theta_rho-and-1-more.md#frag-e0459b52) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`boxProd_vacElem`, `rho_boxProd`](../../Construction/ProductsAndTransport.lean/07-boxProd_val-and-4-more.md#frag-91ae41bc) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 - [`zero_apply`](../../Construction/AdelicRepresentation.lean/46-apply_eq_rawTheta-and-6-more.md#frag-6683b7bc) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`dataInner_vacElem_vacElem`](../../Construction/AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-584f420e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
 **Used by:**
 - [`theta_omega_ratEmbed`](22-theta_omega_ratEmbed.md#frag-a01d3355)
@@ -64,7 +66,7 @@ data f of V and y of V′. -/
 lemma exists_theta_boxProd_ne_zero :
     ∃ (f : 𝒮 V) (y : 𝒮 V'), (V.sum V').θ (boxProd signs_comp_refl f y) ≠ 0 := by
 ```
-<sub>`frag:f6397d23` · L629–633 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`boxProd`](../../Construction/ProductsAndTransport.lean/06-boxProd.md#frag-fde710aa), [`signs_comp_refl`](../IsotropicSplitting.lean/04-signs_comp_refl.md#frag-a8ba0634)</sub>
+<sub>`frag:f6397d23` · L629–633 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`boxProd`](../../Construction/ProductsAndTransport.lean/06-boxProd.md#frag-fde710aa), [`signs_comp_refl`](../IsotropicSplitting.lean/04-signs_comp_refl.md#frag-a8ba0634)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +93,7 @@ TODO(agent): one line saying what this block is.
       zero_apply]
   simpa [h_vac] using (V.sum V').dataInner_vacElem_vacElem
 ```
-<sub>`frag:85ebbbd9` · L635–641 · uses [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`theta_rho`](../../Construction/AdelicRepresentation.lean/50-theta_rho-and-1-more.md#frag-e0459b52), [`boxProd_vacElem`](../../Construction/ProductsAndTransport.lean/07-boxProd_val-and-4-more.md#frag-91ae41bc), [`signs_comp_refl`](../IsotropicSplitting.lean/04-signs_comp_refl.md#frag-a8ba0634), [`rho_boxProd`](../../Construction/ProductsAndTransport.lean/07-boxProd_val-and-4-more.md#frag-bd11da3c), [`zero_apply`](../../Construction/AdelicRepresentation.lean/46-apply_eq_rawTheta-and-6-more.md#frag-6683b7bc)</sub>
+<sub>`frag:85ebbbd9` · L635–641 · uses [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`theta_rho`](../../Construction/AdelicRepresentation.lean/50-theta_rho-and-1-more.md#frag-e0459b52), [`boxProd_vacElem`](../../Construction/ProductsAndTransport.lean/07-boxProd_val-and-4-more.md#frag-91ae41bc), [`signs_comp_refl`](../IsotropicSplitting.lean/04-signs_comp_refl.md#frag-a8ba0634), [`rho_boxProd`](../../Construction/ProductsAndTransport.lean/07-boxProd_val-and-4-more.md#frag-bd11da3c), [`zero_apply`](../../Construction/AdelicRepresentation.lean/46-apply_eq_rawTheta-and-6-more.md#frag-6683b7bc) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

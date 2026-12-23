@@ -38,6 +38,7 @@ content_hash: bec55c024b2c
 
 **Depends on:**
 - [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`CharUnramifiedAt`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`AutChar.baseChange`](../../../ClassField/HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
@@ -84,7 +85,7 @@ lemma SiegelWeil.hasHeckePolynomial_of_apply_eq_smul_det (hw : w.IsSplit) {s : n
     HasHeckePolynomial π hw
       (fun X : ℂ ↦ qPochhammer w.q (card n) (ρ.baseChange.atUniformizer w * X)) v := by
 ```
-<sub>`frag:dc69e8ca` · L698–708 · uses [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`CharUnramifiedAt`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`AutChar.baseChange`](../../../ClassField/HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`detFin`](../../DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca), [`HasHeckePolynomial`](../SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-3faf007e), [`New.SiegelWeil.qPochhammer`](../../../General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-4461dc29) +1 more</sub>
+<sub>`frag:dc69e8ca` · L698–708 · uses [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`CharUnramifiedAt`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`AutChar.baseChange`](../../../ClassField/HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`detFin`](../../DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca), [`HasHeckePolynomial`](../SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-3faf007e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +137,7 @@ TODO(agent): one line saying what this block is.
         simp only [hv, h_rep, smul_smul, h_coeff]
     _ = qPochhammer w.q (card n) (c * X) • v := by rw [← sum_smul, h_binom]
 ```
-<sub>`frag:cc097974` · L710–741 · uses [`AutChar.baseChange`](../../../ClassField/HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`sphericalAt`](../SplitHecke.lean/04-sphericalAt.md#frag-c4595a11), [`CharUnramifiedAt.det_maxCompactAt_eq_one`](08-CharUnramifiedAt.det_maxCompactAt_eq_one.md#frag-348a22e6), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`detFin`](../../DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`basicCosetRep`](../HeckeGL.lean/21-basicCosetRep.md#frag-5520d580) +12 more</sub>
+<sub>`frag:cc097974` · L710–741 · uses [`AutChar.baseChange`](../../../ClassField/HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`sphericalAt`](../SplitHecke.lean/04-sphericalAt.md#frag-c4595a11), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`CharUnramifiedAt.det_maxCompactAt_eq_one`](08-CharUnramifiedAt.det_maxCompactAt_eq_one.md#frag-348a22e6), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`detFin`](../../DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

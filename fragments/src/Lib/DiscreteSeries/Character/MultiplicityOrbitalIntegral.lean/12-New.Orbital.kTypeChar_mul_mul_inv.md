@@ -38,6 +38,7 @@ content_hash: 706ffe1a9a05
 **Depends on:**
 - [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`_root_.New.HCParam.kTypeChar`](../WeylCharacterFormula.lean/28-_root_.New.HCParam.kTypeChar.md#frag-d0daa460) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 
 **Used by:**
 - [`New.Orbital.exists_alternant_eq_rootProd_mul`](13-New.Orbital.exists_alternant_eq_rootProd_mul.md#frag-6645ebec)
@@ -60,7 +61,7 @@ lemma New.Orbital.kTypeChar_mul_mul_inv (ν : n → ℤ) (y k : maxCompactU ε) 
   rw [← integral_mul_left_eq_self _ y]
   simp [mul_assoc]
 ```
-<sub>`frag:f7bed6b2` · L451–457 · uses [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d)</sub>
+<sub>`frag:f7bed6b2` · L451–457 · uses [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`_root_.New.HCParam.kTypeChar`](../WeylCharacterFormula.lean/28-_root_.New.HCParam.kTypeChar.md#frag-d0daa460)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

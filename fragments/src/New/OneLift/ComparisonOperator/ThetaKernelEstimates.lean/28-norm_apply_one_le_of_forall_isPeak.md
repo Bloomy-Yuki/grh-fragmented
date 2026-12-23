@@ -38,6 +38,8 @@ content_hash: bdddd0573a08
 
 **Depends on:**
 - [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsPosFirstOrder`, `IsKDominant`, `HasHolGap`, `IsHolOfWeight`, `holMinorsPi`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`Φ`, `b`, `E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`nStar`](../ExchangeData.lean/14-nStar.md#frag-dc0edc26) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
@@ -53,6 +55,8 @@ content_hash: bdddd0573a08
 - [`norm_integral_mul_holMinorsPi_mul_le`](26-norm_integral_mul_holMinorsPi_mul_le.md#frag-b08df489)
 - [`isHolOfWeight_holMinorsPi`](../../../../Lib/DiscreteSeries/Holomorphic/ModelFunction.lean/06-isHolOfWeight_holMinorsPi.md#frag-63e3b0fd) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
 - [`integral_mul_norm_apply_one_mul_le`](27-integral_mul_norm_apply_one_mul_le.md#frag-68e8ee0b)
+- [`IsHolOfWeight.apply_mul_diagTorus`](../../../../Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean/13-IsHolOfWeight.apply_mul_diagTorus.md#frag-5815c2ad) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`IsHolOfWeight.circle_mean_holMinorsPi`](../../../../Lib/DiscreteSeries/Holomorphic/ModelFunction.lean/07-IsHolOfWeight.circle_mean_holMinorsPi.md#frag-ea1fd7d1) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
 
 **Used by:**
 - [`eq_zero_of_integral_choiceFn_thetaKernelPairing`](../ProductsSpan.lean/24-eq_zero_of_integral_choiceFn_thetaKernelPairing.md#frag-fbfa1b9f) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
@@ -96,7 +100,7 @@ theorem norm_apply_one_le_of_forall_isPeak (h_rank : card n ≤ D.t) (ho : IsPos
       ∫ h : GInf D.E s, star (F (x * (h, 1))) * K h * holMinorsPi s u' h = 0) :
     ‖K₀ 1‖ ≤ (4 * D.b ^ nStar D + 1) * δ := by
 ```
-<sub>`frag:89c4f475` · L1014–1041 · uses [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`IsPosFirstOrder`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsKDominant`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`HasHolGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-0608c149), [`nStar`](../ExchangeData.lean/14-nStar.md#frag-dc0edc26), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +7 more</sub>
+<sub>`frag:89c4f475` · L1014–1041 · uses [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsPosFirstOrder`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsKDominant`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`HasHolGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-0608c149), [`nStar`](../ExchangeData.lean/14-nStar.md#frag-dc0edc26) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -177,7 +181,7 @@ end New.Data
 
 end Isolation
 ```
-<sub>`frag:e7fc1b19` · L1043–1103 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`holMinorsPi`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-686776f2), [`integral_norm_holMinorsPi_sq_pos`](22-integral_norm_holMinorsPi_sq_pos.md#frag-8407c39c), [`diagTorus`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/19-diagTorus.md#frag-ffc9e409), [`New.Rows.IsPeak`](../../../../Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean/15-New.Rows.IsPeak.md#frag-71892d1a), [`of_norm_le`](../../../../Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean/16-norm_le-and-2-more.md#frag-5ffe92fd), [`IsHolOfWeight`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-cafff014) +10 more</sub>
+<sub>`frag:e7fc1b19` · L1043–1103 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`holMinorsPi`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-686776f2), [`integral_norm_holMinorsPi_sq_pos`](22-integral_norm_holMinorsPi_sq_pos.md#frag-8407c39c), [`diagTorus`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/19-diagTorus.md#frag-ffc9e409), [`New.Rows.IsPeak`](../../../../Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean/15-New.Rows.IsPeak.md#frag-71892d1a) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

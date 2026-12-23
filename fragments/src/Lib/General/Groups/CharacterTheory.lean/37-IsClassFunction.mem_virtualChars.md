@@ -39,9 +39,11 @@ content_hash: d7eb15c85a66
 - [`IsClassFunction`, `IsChar`, `classInner`](02-finMean-and-5-more.md#frag-1bd884ed)
 - [`virtualChars`](08-virtualChars.md#frag-a84b3dc0)
 - [`exists_isExpansionFamily`](35-exists_isExpansionFamily.md#frag-4a50bdfc)
+- [`IsChar.mem_virtualChars`](09-isChar_zero-and-6-more.md#frag-0f41534b)
 
 **Used by:**
 - [`isIrreducibleChar_and_mem_virtualChars_and_exists_mul`](39-isIrreducibleChar_and_mem_virtualChars_and_exists_mul.md#frag-1a80c5fa)
+- [`New.IsCentralProj.isChar_card_mul_coeff`](42-New.IsCentralProj.isChar_card_mul_coeff.md#frag-8c827c19)
 <!-- /frag:links -->
 
 <a id="frag-c222a31d"></a>
@@ -66,7 +68,7 @@ lemma IsClassFunction.mem_virtualChars (hf : IsClassFunction f)
   obtain ⟨m, hm⟩ := h_coeff (χ i) (hχ.isChar i)
   simpa [hm] using Subalgebra.smul_mem _ (hχ.isChar i).mem_virtualChars m
 ```
-<sub>`frag:c222a31d` · L709–720 · uses [`IsClassFunction`](02-finMean-and-5-more.md#frag-1bd884ed), [`IsChar`](02-finMean-and-5-more.md#frag-630a779a), [`classInner`](02-finMean-and-5-more.md#frag-87677f1e), [`virtualChars`](08-virtualChars.md#frag-a84b3dc0), [`exists_isExpansionFamily`](35-exists_isExpansionFamily.md#frag-4a50bdfc)</sub>
+<sub>`frag:c222a31d` · L709–720 · uses [`IsClassFunction`](02-finMean-and-5-more.md#frag-1bd884ed), [`IsChar`](02-finMean-and-5-more.md#frag-630a779a), [`classInner`](02-finMean-and-5-more.md#frag-87677f1e), [`virtualChars`](08-virtualChars.md#frag-a84b3dc0), [`exists_isExpansionFamily`](35-exists_isExpansionFamily.md#frag-4a50bdfc), [`IsChar.mem_virtualChars`](09-isChar_zero-and-6-more.md#frag-0f41534b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

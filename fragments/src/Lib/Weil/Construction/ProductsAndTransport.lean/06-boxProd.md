@@ -37,6 +37,8 @@ content_hash: 0491b1fbc4d9
 
 **Depends on:**
 - [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`OrthogonalSum.tmul`](../WeilOperators.lean/22-Rep.left-and-2-more.md#frag-e3e39053) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`adelicHeisenberg_beta_eq_prod`](../AdelicRepresentation.lean/15-adelicHeisenberg_beta_eq_prod.md#frag-da37210e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`vacuumFn_eq_prod`](../AdelicRepresentation.lean/16-vacuumFn_eq_prod.md#frag-02630258) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -55,6 +57,8 @@ content_hash: 0491b1fbc4d9
 - [`modKernel_block_right`](../../DualPair/KernelLaws.lean/14-modKernel_block_right.md#frag-26db230f) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`modKernel_sum_left`](../../DualPair/KernelLaws.lean/16-modKernel_sum_left.md#frag-e7018aad) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`modKernel_reindex`](../../DualPair/KernelLaws.lean/25-modKernel_reindex.md#frag-7b950482) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`arrowProduct`](../../DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-f41d76aa) · `src/Lib/Weil/DualPair/TwoEdges.lean`
+- [`arrowProduct_apply`](../../DualPair/TwoEdges.lean/03-arrowProduct_apply.md#frag-1e7ab1ea) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`Space.boxProd_projOn`](../../MixedModel/NamedData.lean/18-Space.boxProd_projOn.md#frag-20df17ae) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`Space.boxProd_schrodingerOp`](../../MixedModel/NamedData.lean/20-Space.boxProd_schrodingerOp.md#frag-cd488822) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`exists_theta_boxProd_eq_mul`](../../MixedModel/ThetaInvariance.lean/20-exists_theta_boxProd_eq_mul.md#frag-3670de3a) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
@@ -106,7 +110,7 @@ def boxProd : 𝒮 V₁ →L[ℂ] 𝒮 V₂ →L[ℂ] 𝒮 V :=
         -- As for `beta_equiv`.
         exact fun _ _ ↦ rfl }
 ```
-<sub>`frag:fde710aa` · L129–156 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`adelicHeisenberg_beta_eq_prod`](../AdelicRepresentation.lean/15-adelicHeisenberg_beta_eq_prod.md#frag-da37210e), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`vacuumFn_eq_prod`](../AdelicRepresentation.lean/16-vacuumFn_eq_prod.md#frag-02630258)</sub>
+<sub>`frag:fde710aa` · L129–156 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`OrthogonalSum.tmul`](../WeilOperators.lean/22-Rep.left-and-2-more.md#frag-e3e39053), [`adelicHeisenberg_beta_eq_prod`](../AdelicRepresentation.lean/15-adelicHeisenberg_beta_eq_prod.md#frag-da37210e), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`vacuumFn_eq_prod`](../AdelicRepresentation.lean/16-vacuumFn_eq_prod.md#frag-02630258)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

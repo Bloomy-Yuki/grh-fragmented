@@ -38,6 +38,8 @@ content_hash: 89f2fe77e70d
 **Depends on:**
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`signsY`](../Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`exists_space_isStd_of_le_and_gram_eq_of_lt`](13-exists_space_isStd_of_le_and_gram_eq_of_lt.md#frag-da5b8d01)
@@ -120,7 +122,7 @@ content_hash: 89f2fe77e70d
 - [`movedDatum`](../../Seesaw/UnfoldingStages.lean/15-movedDatum.md#frag-e2910b24) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`constTermAtStringMap_movedDatum`](../../Seesaw/UnfoldingStages.lean/17-constTermAtStringMap_movedDatum.md#frag-5a04f39f) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`unfoldStage`](../../Seesaw/UnfoldingStages.lean/18-unfoldStageOn-and-1-more.md#frag-998f3963) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`unfoldStage_update`, `continuous_unfoldStage`](../../Seesaw/UnfoldingStages.lean/21-unfoldStage_update-and-3-more.md#frag-29a46dbe) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`unfoldStage_update`, `continuous_unfoldStage`, `fixesLeft_ratBessel_unfoldStage`](../../Seesaw/UnfoldingStages.lean/21-unfoldStage_update-and-3-more.md#frag-29a46dbe) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`integral_unfoldStageOn`](../../Seesaw/UnfoldingStages.lean/22-integral_unfoldStageOn.md#frag-afe49671) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`exists_zeroTerm_eq_integrated`](../../Seesaw/UnfoldingStages.lean/23-exists_zeroTerm_eq_integrated.md#frag-b4503ec7) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`exists_unfoldStage_eq_algFormCoeff_of_sourceFn`](../../Seesaw/UnfoldingStages.lean/24-exists_unfoldStage_eq_algFormCoeff_of_sourceFn.md#frag-1b60d530) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
@@ -150,7 +152,7 @@ content_hash: 89f2fe77e70d
 def spaceY : Space D.E (D.Y j) (D.signsY j) :=
   (D.exists_space_isStd_of_le_and_gram_eq_of_lt j).choose
 ```
-<sub>`frag:48fc5aa2` · L263–267 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`signsY`](../Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d), [`exists_space_isStd_of_le_and_gram_eq_of_lt`](13-exists_space_isStd_of_le_and_gram_eq_of_lt.md#frag-da5b8d01)</sub>
+<sub>`frag:48fc5aa2` · L263–267 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`signsY`](../Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d), [`exists_space_isStd_of_le_and_gram_eq_of_lt`](13-exists_space_isStd_of_le_and_gram_eq_of_lt.md#frag-da5b8d01)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

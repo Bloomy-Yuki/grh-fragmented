@@ -37,6 +37,7 @@ content_hash: 15d733bc6e5d
 
 **Depends on:**
 - [`Shape.besselGraphMeasure`](07-Shape.besselGraphMeasure-and-2-more.md#frag-dd773935)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -52,7 +53,7 @@ content_hash: 15d733bc6e5d
 ```lean4
 instance : 𝔰.besselGraphMeasure.IsHaarMeasure where
 ```
-<sub>`frag:71bf7ec9` · L138–138 · uses [`Shape.besselGraphMeasure`](07-Shape.besselGraphMeasure-and-2-more.md#frag-dd773935)</sub>
+<sub>`frag:71bf7ec9` · L138–138 · uses [`Shape.besselGraphMeasure`](07-Shape.besselGraphMeasure-and-2-more.md#frag-dd773935), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

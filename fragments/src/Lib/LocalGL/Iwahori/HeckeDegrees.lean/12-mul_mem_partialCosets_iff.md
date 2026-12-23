@@ -39,9 +39,11 @@ content_hash: 6bf2a69b6410
 - [`blockParahoric`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`partialCosets`](11-partialCosets-and-1-more.md#frag-eef684e7)
 - [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`mem_blockParahoric`](../QuadraticRelation.lean/02-mem_blockParahoric-and-1-more.md#frag-37eaed70) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
 - [`mul_mul_mem_basicDoubleCoset`](../../../Weil/Unramified/HeckeGL.lean/15-mul_mul_mem_basicDoubleCoset.md#frag-fb05d67d) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`_root_.Membership.mem.isIntMatrix_inv`](../../../General/LinearAlgebra/IntegralLattices.lean/30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-0d83d5d1) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
 - [`sum_echelonRows_indicator_partialCosets_eq`](23-sum_echelonRows_indicator_partialCosets_eq.md#frag-8e59f32d)
@@ -69,7 +71,7 @@ lemma mul_mem_partialCosets_iff :
     -- (b)
     (k ∈ localIntGL (Fin N) w → (g * k ∈ partialCosets m j ↔ g ∈ partialCosets m j)) := by
 ```
-<sub>`frag:e71a4a3d` · L295–306 · uses [`blockParahoric`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa), [`partialCosets`](11-partialCosets-and-1-more.md#frag-eef684e7), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9)</sub>
+<sub>`frag:e71a4a3d` · L295–306 · uses [`blockParahoric`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa), [`partialCosets`](11-partialCosets-and-1-more.md#frag-eef684e7), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +115,7 @@ TODO(agent): one line saying what this block is.
   · simpa using h_mul_mul_mem (g * k) 1 k⁻¹ (inv_mem hk) (one_mem _) h
   · simpa using h_mul_mul_mem g 1 k hk (one_mem _) h
 ```
-<sub>`frag:b796e1ff` · L308–331 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`blockParahoric`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa), [`partialCosets`](11-partialCosets-and-1-more.md#frag-eef684e7), [`mem_blockParahoric`](../QuadraticRelation.lean/02-mem_blockParahoric-and-1-more.md#frag-37eaed70), [`mul_mul_mem_basicDoubleCoset`](../../../Weil/Unramified/HeckeGL.lean/15-mul_mul_mem_basicDoubleCoset.md#frag-fb05d67d)</sub>
+<sub>`frag:b796e1ff` · L308–331 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`blockParahoric`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa), [`partialCosets`](11-partialCosets-and-1-more.md#frag-eef684e7), [`mem_blockParahoric`](../QuadraticRelation.lean/02-mem_blockParahoric-and-1-more.md#frag-37eaed70), [`mul_mul_mem_basicDoubleCoset`](../../../Weil/Unramified/HeckeGL.lean/15-mul_mul_mem_basicDoubleCoset.md#frag-fb05d67d), [`_root_.Membership.mem.isIntMatrix_inv`](../../../General/LinearAlgebra/IntegralLattices.lean/30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-0d83d5d1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

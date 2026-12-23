@@ -38,21 +38,33 @@ content_hash: fed4f9ebf778
 
 **Depends on:**
 - [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IntegralPlace.IsLatticeData`](07-IntegralPlace.IsLatticeData.md#frag-cf607fa7)
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`idealZeta`](../../../../Lib/SiegelWeil/Mass.lean/09-idealZeta.md#frag-286c357b) · `src/Lib/SiegelWeil/Mass.lean`
 - [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
-- [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`box_eq`](../BesselVector.lean/20-box_eq-and-1-more.md#frag-09db5dc5) · `src/New/Spanning/Frames/BesselVector.lean`
+- [`leadingMinor_mem_of_besselOrbitalIntegral_ne_zero`](../BesselVector.lean/24-leadingMinor_mem_of_besselOrbitalIntegral_ne_zero.md#frag-a3c92c42) · `src/New/Spanning/Frames/BesselVector.lean`
+- [`unipotentMass_mul_inner_besselVector`](../BesselVector.lean/25-unipotentMass_mul_inner_besselVector.md#frag-db291112) · `src/New/Spanning/Frames/BesselVector.lean`
+- [`ascConv_setOf_mul_mem_le_one`](../BesselVector.lean/27-ascConv_setOf_mul_mem_le_one.md#frag-8fcebe1b) · `src/New/Spanning/Frames/BesselVector.lean`
+- [`lintegral_inner_besselVector_sq_mul_le`](../BesselVector.lean/31-lintegral_inner_besselVector_sq_mul_le.md#frag-ca4cca1b) · `src/New/Spanning/Frames/BesselVector.lean`
 - [commands](../FiniteDepth.lean/01-imports.md#frag-9e8f4c99) · `src/New/Spanning/Frames/FiniteDepth.lean`
+- [`inv_two_pow_le_groupMeasure`](../FiniteDepth.lean/02-inv_two_pow_le_groupMeasure.md#frag-19b32e1d) · `src/New/Spanning/Frames/FiniteDepth.lean`
+- [`prod_mem_of_formMajorant_ne_zero`](../FiniteDepth.lean/08-prod_mem_of_formMajorant_ne_zero.md#frag-1390bb0e) · `src/New/Spanning/Frames/FiniteDepth.lean`
 - [`exists_gauge_of_formMajorant_ne_zero`](../FiniteDepth.lean/11-exists_gauge_of_formMajorant_ne_zero.md#frag-00e5d48e) · `src/New/Spanning/Frames/FiniteDepth.lean`
 - [`mem_positions_of_formMajorant_ne_zero`](../FiniteDepth.lean/12-mem_positions_of_formMajorant_ne_zero.md#frag-c45a1c35) · `src/New/Spanning/Frames/FiniteDepth.lean`
 - [`exists_volume_stableProducts_le`](../FiniteDepth.lean/14-exists_volume_stableProducts_le.md#frag-36fc64df) · `src/New/Spanning/Frames/FiniteDepth.lean`
 - [commands](../FiniteShells.lean/01-imports.md#frag-1ac0e5e1) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`_root_.New.Floors.PlaceData.idealShell`](../FiniteShells.lean/02-_root_.New.Floors.PlaceData.idealShell.md#frag-e0bfd8f0) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`exists_denominator_ideal`](../FiniteShells.lean/03-exists_denominator_ideal.md#frag-65f28df9) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`exists_generator_of_mem_idealShell`](../FiniteShells.lean/04-exists_generator_of_mem_idealShell.md#frag-b321b5d1) · `src/New/Spanning/Frames/FiniteShells.lean`
 - [`hasDeepVector_of_mem_idealShell`](../FiniteShells.lean/05-hasDeepVector_of_mem_idealShell.md#frag-fbe49bcd) · `src/New/Spanning/Frames/FiniteShells.lean`
 - [`exists_gauge_idealShell_subset`](../FiniteShells.lean/06-exists_gauge_idealShell_subset.md#frag-fa470760) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`_root_.New.Floors.PlaceData.dyadicShell`](../FiniteShells.lean/07-_root_.New.Floors.PlaceData.dyadicShell.md#frag-742d5f3a) · `src/New/Spanning/Frames/FiniteShells.lean`
 - [`isShell_dyadicShell`](../FiniteShells.lean/09-isShell_dyadicShell.md#frag-db5c1fa5) · `src/New/Spanning/Frames/FiniteShells.lean`
 - [`lintegral_shells_le`](../FiniteShells.lean/10-lintegral_shells_le.md#frag-2aa90e6f) · `src/New/Spanning/Frames/FiniteShells.lean`
 - [`lintegral_formMajorant_ne_top`](../FiniteShells.lean/11-lintegral_formMajorant_ne_top.md#frag-b7c65fce) · `src/New/Spanning/Frames/FiniteShells.lean`
@@ -63,6 +75,22 @@ content_hash: fed4f9ebf778
 - [`setLIntegral_compl_congruenceSubgroup_le`](../FiniteShells.lean/22-setLIntegral_compl_congruenceSubgroup_le.md#frag-85015254) · `src/New/Spanning/Frames/FiniteShells.lean`
 - [`massIntegral_le_main_add_error`](../FiniteShells.lean/23-massIntegral_le_main_add_error.md#frag-f6f62801) · `src/New/Spanning/Frames/FiniteShells.lean`
 - [`closePairs_eq`](19-closePairs_eq-and-2-more.md#frag-2fdb3c26)
+- [`idealZeta_mul_inv_modulus_pow_le`](20-idealZeta_mul_inv_modulus_pow_le.md#frag-85a6047f)
+- [`boxSet_eq`, `isUnimodular_splitGram`, `isIntMatrix_basisMatrix`, `idealZeta_le_two`](21-boxSet_eq-and-3-more.md#frag-f2699727)
+- [`star_dotProduct_splitGram_mulVec_mem`](22-star_dotProduct_splitGram_mulVec_mem.md#frag-b90a6418)
+- [`exists_kernel_isDisintegration_coordinateBox_le`](23-exists_kernel_isDisintegration_coordinateBox_le.md#frag-1e98b99d)
+- [`mem_of_mem_productDifferences`](24-mem_of_mem_productDifferences.md#frag-b5b6fe43)
+- [`exists_intGL_mulVec_mem_commonVectors`](25-exists_intGL_mulVec_mem_commonVectors.md#frag-27792eee)
+- [`exists_isCommonBound`](26-exists_isCommonBound.md#frag-8fb7934e)
+- [`gauge`](27-gauge.md#frag-ab3f11ea)
+- [`leadingMinor_mem_of_isNear`](28-leadingMinor_mem_of_isNear.md#frag-615a4962)
+- [`exists_mul_heisenbergElem_mem_unitaryLevel_iff`](29-exists_mul_heisenbergElem_mem_unitaryLevel_iff.md#frag-658a2f44)
+- [`heisenbergMeasure_eq_floorModulus`](30-heisenbergMeasure_eq_floorModulus.md#frag-819db102)
+- [`ascConv_mconv_unitaryLevel_coset`](32-ascConv_mconv_unitaryLevel_coset.md#frag-5275e25e)
+- [`groupMeasure_boxSet_le`](33-groupMeasure_boxSet_le.md#frag-e5f48a67)
+- [`volume_intUnits_le_weylLaw_boxSet`](35-volume_intUnits_le_weylLaw_boxSet.md#frag-5df0f1c2)
+- [`le_partialGroupMeasure_boxSet`](36-le_partialGroupMeasure_boxSet.md#frag-146a5642)
+- [`isHaarMeasure_groupMeasure`](37-isHaarMeasure_groupMeasure.md#frag-04698272)
 - [`exists_gauge_isHead`](../TopCorrelation.lean/20-exists_gauge_isHead.md#frag-3aee1ee4) · `src/New/Spanning/Frames/TopCorrelation.lean`
 - [`eventually_scaledOrbitalIntegral_mul_eq_self`](../TopCorrelation.lean/21-eventually_scaledOrbitalIntegral_mul_eq_self.md#frag-7427e032) · `src/New/Spanning/Frames/TopCorrelation.lean`
 - [`exists_isCompact_scaledOrbitalIntegral_support`](../TopCorrelation.lean/22-exists_isCompact_scaledOrbitalIntegral_support.md#frag-d64fe0fe) · `src/New/Spanning/Frames/TopCorrelation.lean`
@@ -89,6 +117,7 @@ content_hash: fed4f9ebf778
 - [`sum_lastEntryDensity_nonneg`](../TopFloor.lean/27-sum_lastEntryDensity_nonneg.md#frag-fbcd6ab7) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`sum_lastEntryDensity_nonneg_and_eq_inv_mul_lintegral`](../TopFloor.lean/28-sum_lastEntryDensity_nonneg_and_eq_inv_mul_lintegral.md#frag-d375e4ba) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`IsFillingData`](../../MainTerm/FillingLevel.lean/05-IsFillingData.md#frag-5a8c8e4c) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`exists_isFillingData`](../../MainTerm/FillingLevel.lean/22-exists_isFillingData.md#frag-640804b9) · `src/New/Spanning/MainTerm/FillingLevel.lean`
 - [`IntegralPlace.IsLargeLatticeData.besselOrbitalIntegral_besselVector_apply`](../../MainTerm/KloostermanSum.lean/07-IntegralPlace.IsLargeLatticeData.besselOrbitalIntegral_besse.md#frag-9f2198d2) · `src/New/Spanning/MainTerm/KloostermanSum.lean`
 <!-- /frag:links -->
 
@@ -118,7 +147,7 @@ class IntegralPlace.IsLargeLatticeData (F : PlaceData ι T (m + 1)) :
   /-- The unitary group is unimodular: some left Haar measure is right invariant. -/
   unimodular : ∃ ν : Measure T.G, ν.IsHaarMeasure ∧ ν.IsMulRightInvariant
 ```
-<sub>`frag:d41d68c7` · L180–195 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`IntegralPlace.IsLatticeData`](07-IntegralPlace.IsLatticeData.md#frag-cf607fa7), [`idealZeta`](../../../../Lib/SiegelWeil/Mass.lean/09-idealZeta.md#frag-286c357b), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4)</sub>
+<sub>`frag:d41d68c7` · L180–195 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IntegralPlace.IsLatticeData`](07-IntegralPlace.IsLatticeData.md#frag-cf607fa7), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`idealZeta`](../../../../Lib/SiegelWeil/Mass.lean/09-idealZeta.md#frag-286c357b), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

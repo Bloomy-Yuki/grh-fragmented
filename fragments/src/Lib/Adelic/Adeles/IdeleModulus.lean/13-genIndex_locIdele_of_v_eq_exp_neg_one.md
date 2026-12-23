@@ -38,6 +38,7 @@ content_hash: 12e480d917ed
 
 **Depends on:**
 - [`LocField`, `FinPlace.q`](../Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`genIndex`](../../../General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`locIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`Ô`](../Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -67,7 +68,7 @@ elsewhere. Its generalised index `[Ô : a Ô]` is the order `w.q` of the residue
 lemma genIndex_locIdele_of_v_eq_exp_neg_one {x : (LocField w)ˣ} (hx : v x.val = exp (-1)) :
     genIndex (locIdele w x).val = w.q := by
 ```
-<sub>`frag:d5eb2510` · L271–274 · uses [`LocField`](../Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`genIndex`](../../../General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`locIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`FinPlace.q`](../Basic.lean/04-LocField-and-5-more.md#frag-1f30da52)</sub>
+<sub>`frag:d5eb2510` · L271–274 · uses [`LocField`](../Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`genIndex`](../../../General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`locIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`FinPlace.q`](../Basic.lean/04-LocField-and-5-more.md#frag-1f30da52)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
   rw [genIndex_eq_card isOpen_Ô isCompact_Ô h_mem (Units.isUnit _), h_ker,
     Nat.card_congr (quotientKerEquivOfSurjective (reduceAt_surjective w)).toEquiv, card_ResField]
 ```
-<sub>`frag:1f4f64f1` · L276–287 · uses [`locIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`Ô`](../Basic.lean/12-O.md#frag-dfbdf214), [`mem_Ô`](../Basic.lean/13-mem_O.md#frag-f5d1a4c4), [`reduceAt`](../Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1), [`exists_eq_mul_iff_v_le`](../Basic.lean/56-exists_eq_mul_iff_v_le.md#frag-635f71fb), [`genIndex_eq_card`](../../../General/Measure/HaarModulus.lean/16-genIndex_eq_card.md#frag-948204c9), [`isOpen_Ô`](../Basic.lean/48-isCompact_O-and-2-more.md#frag-306540e6), [`isCompact_Ô`](../Basic.lean/48-isCompact_O-and-2-more.md#frag-3b5e70ed) +2 more</sub>
+<sub>`frag:1f4f64f1` · L276–287 · uses [`locIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ô`](../Basic.lean/12-O.md#frag-dfbdf214), [`mem_Ô`](../Basic.lean/13-mem_O.md#frag-f5d1a4c4), [`reduceAt`](../Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1), [`exists_eq_mul_iff_v_le`](../Basic.lean/56-exists_eq_mul_iff_v_le.md#frag-635f71fb), [`genIndex_eq_card`](../../../General/Measure/HaarModulus.lean/16-genIndex_eq_card.md#frag-948204c9), [`isOpen_Ô`](../Basic.lean/48-isCompact_O-and-2-more.md#frag-306540e6) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

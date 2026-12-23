@@ -38,6 +38,8 @@ content_hash: f137ea2eba61
 
 **Depends on:**
 - [`goodForms`, `spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9) · `src/New/UpperBound/Objects/Rows.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`SecondFactorClasses`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-ac4debb0) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`SecondFactorFormValues`](02-hookNumberMinus-and-5-more.md#frag-c2e3614a)
@@ -45,9 +47,11 @@ content_hash: f137ea2eba61
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`firstFactorPairing`](19-firstFactor-and-1-more.md#frag-b7b67ff2)
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`mul_modKernel_mem_rapidFunctions`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/10-mul_modKernel_mem_rapidFunctions.md#frag-73b9a4c7) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
 - [`hasWeight_upsilonU1_zpow`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/06-upsilonU1_hasWeight-and-4-more.md#frag-0cc945ed) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`mul_firstFactorPairing_mem_rapidFunctions`](21-mul_firstFactorPairing_mem_rapidFunctions.md#frag-138f6e0d)
+- [`rapidFunctions`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 
 **Used by:**
 - [`inner_adjoint_glue_goodLift_eq_sum_integral`](32-inner_adjoint_glue_goodLift_eq_sum_integral.md#frag-0c3ce757)
@@ -74,7 +78,7 @@ lemma mul_mul_thetaKernelPairing_mem_rapidFunctions (y : D.goodForms (D.spaceW j
     mul_modKernel_mem_rapidFunctions (hasWeight_upsilonU1_zpow _) (by simp)
       (mul_firstFactorPairing_mem_rapidFunctions j ϑ y i) _ _ (1, c.out)
 ```
-<sub>`frag:6f6136d4` · L532–542 · uses [`goodForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`SecondFactorClasses`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-ac4debb0), [`SecondFactorFormValues`](02-hookNumberMinus-and-5-more.md#frag-c2e3614a), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a) +4 more</sub>
+<sub>`frag:6f6136d4` · L532–542 · uses [`goodForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`SecondFactorClasses`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-ac4debb0), [`SecondFactorFormValues`](02-hookNumberMinus-and-5-more.md#frag-c2e3614a), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

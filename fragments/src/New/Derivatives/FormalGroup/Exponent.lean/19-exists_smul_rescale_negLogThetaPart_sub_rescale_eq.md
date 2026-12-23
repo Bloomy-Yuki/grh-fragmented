@@ -41,6 +41,7 @@ content_hash: 1ca053b2981d
 - [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`varpiValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`formalParam`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/04-formalParam.md#frag-c7b24b54) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`New.seriesToCp`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 - [`negLogThetaPart`](12-negLogThetaPart-and-1-more.md#frag-b6365968)
 - [`piPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/02-piPrime.md#frag-68d7abc5) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
@@ -79,7 +80,7 @@ lemma exists_smul_rescale_negLogThetaPart_sub_rescale_eq {ϖ : ℂ_[p]} {Y : (va
           ((l : ℂ_[p]) • seriesToCp (Y ^ leastFlatDegree d p) +
             ϖ ^ (primeNorm d p - 1) • seriesToCp R) := by
 ```
-<sub>`frag:06436e76` · L340–354 · uses [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`varpiValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a), [`formalParam`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/04-formalParam.md#frag-c7b24b54), [`New.seriesToCp`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`negLogThetaPart`](12-negLogThetaPart-and-1-more.md#frag-b6365968), [`piPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/02-piPrime.md#frag-68d7abc5), [`leastFlatDegree`](02-leastFlatDegree.md#frag-ecece023)</sub>
+<sub>`frag:06436e76` · L340–354 · uses [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`varpiValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a), [`formalParam`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/04-formalParam.md#frag-c7b24b54), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`New.seriesToCp`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`negLogThetaPart`](12-negLogThetaPart-and-1-more.md#frag-b6365968), [`piPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/02-piPrime.md#frag-68d7abc5) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +119,7 @@ TODO(agent): one line saying what this block is.
       simp only [map_mul, map_pow, smul_pow, smul_mul_assoc]
       module
 ```
-<sub>`frag:5c9c1787` · L356–374 · uses [`piPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/02-piPrime.md#frag-68d7abc5), [`leastFlatDegree`](02-leastFlatDegree.md#frag-ecece023), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`negLogThetaPart`](12-negLogThetaPart-and-1-more.md#frag-b6365968), [`formalParam`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/04-formalParam.md#frag-c7b24b54), [`exists_smul_negLogThetaPart_sub_rescale_eq`](18-exists_smul_negLogThetaPart_sub_rescale_eq.md#frag-b6b48c9f), [`New.seriesToCp`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1) +2 more</sub>
+<sub>`frag:5c9c1787` · L356–374 · uses [`piPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/02-piPrime.md#frag-68d7abc5), [`leastFlatDegree`](02-leastFlatDegree.md#frag-ecece023), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`negLogThetaPart`](12-negLogThetaPart-and-1-more.md#frag-b6365968), [`formalParam`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/04-formalParam.md#frag-c7b24b54), [`exists_smul_negLogThetaPart_sub_rescale_eq`](18-exists_smul_negLogThetaPart_sub_rescale_eq.md#frag-b6b48c9f) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

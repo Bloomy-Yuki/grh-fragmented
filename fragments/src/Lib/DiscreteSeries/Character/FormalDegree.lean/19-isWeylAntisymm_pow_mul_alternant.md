@@ -43,6 +43,7 @@ content_hash: 6be5049d1bf7
 - [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`torusEval_rootProd_noncompact_comp`](../WeylCharacterFormula.lean/23-torusEval_rootProd_noncompact_comp.md#frag-2ac1ef50) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`isWeylAntisymm_alternant`](../WeylCharacterFormula.lean/20-isWeylAntisymm_alternant.md#frag-334ce1c2) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 
 **Used by:**
 - [`formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent`](21-formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent.md#frag-f78c6e52)
@@ -69,7 +70,7 @@ lemma isWeylAntisymm_pow_mul_alternant {ε : n → ℤˣ} {l : HCParam ε} (hl :
     (torusEval_comp_eq_mul_iff w).2 (isWeylAntisymm_alternant w hw) x
   simp only [map_mul, map_pow, D_invariant, alt_anti, mul_left_comm]
 ```
-<sub>`frag:c7992bae` · L393–403 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsWeylAntisymm`](../WeylCharacterFormula.lean/06-alternant-and-1-more.md#frag-31861bf5), [`alternant`](../WeylCharacterFormula.lean/06-alternant-and-1-more.md#frag-c5a3ed4e), [`torusEval_comp_eq_mul_iff`](../WeylCharacterFormula.lean/19-torusEval_comp_eq_mul_iff.md#frag-8aff02bb), [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189), [`torusEval_rootProd_noncompact_comp`](../WeylCharacterFormula.lean/23-torusEval_rootProd_noncompact_comp.md#frag-2ac1ef50), [`isWeylAntisymm_alternant`](../WeylCharacterFormula.lean/20-isWeylAntisymm_alternant.md#frag-334ce1c2)</sub>
+<sub>`frag:c7992bae` · L393–403 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsWeylAntisymm`](../WeylCharacterFormula.lean/06-alternant-and-1-more.md#frag-31861bf5), [`alternant`](../WeylCharacterFormula.lean/06-alternant-and-1-more.md#frag-c5a3ed4e), [`torusEval_comp_eq_mul_iff`](../WeylCharacterFormula.lean/19-torusEval_comp_eq_mul_iff.md#frag-8aff02bb), [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189), [`torusEval_rootProd_noncompact_comp`](../WeylCharacterFormula.lean/23-torusEval_rootProd_noncompact_comp.md#frag-2ac1ef50), [`isWeylAntisymm_alternant`](../WeylCharacterFormula.lean/20-isWeylAntisymm_alternant.md#frag-334ce1c2), [`_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,9 +39,11 @@ content_hash: 7a77ad713001
 **Depends on:**
 - [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`flipSum`, `tripleWeil`](02-flipSum-and-4-more.md#frag-73eac424)
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`G.sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`G.neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/27-G.neg.md#frag-fe0269a3) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`sum_mem_Gamma`](../../../Adelic/Unitary/RationalPoints.lean/12-sum_vecAtPoint-and-3-more.md#frag-5b100c42) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
@@ -69,7 +71,7 @@ lemma theta_tripleWeil_mul_mul_eq_of_mem_Gamma (f : 𝒮 (V'.hom (flipSum V V'')
     (V'.hom (flipSum V V'')).θ (tripleWeil a b (γ * g, δ * g', k) f) =
       (V'.hom (flipSum V V'')).θ (tripleWeil a b (g, g', k) f) := by
 ```
-<sub>`frag:75b42503` · L311–316 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`flipSum`](02-flipSum-and-4-more.md#frag-73eac424), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`tripleWeil`](02-flipSum-and-4-more.md#frag-895066da)</sub>
+<sub>`frag:75b42503` · L311–316 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`flipSum`](02-flipSum-and-4-more.md#frag-73eac424), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`tripleWeil`](02-flipSum-and-4-more.md#frag-895066da), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨δ, rfl⟩ := hδ
   simpa [pairTheta, pairWeil, ← G.sum.map_mul, tripleWeil] using h_aut
 ```
-<sub>`frag:28654d98` · L318–327 · uses [`G.sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5), [`G.neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/27-G.neg.md#frag-fe0269a3), [`flipSum`](02-flipSum-and-4-more.md#frag-73eac424), [`sum_mem_Gamma`](../../../Adelic/Unitary/RationalPoints.lean/12-sum_vecAtPoint-and-3-more.md#frag-5b100c42), [`Space.mem_Gamma_iff_ratCoordMatrix`](../../Periods/Grading.lean/14-Space.isEmbedding_ratCoordMatrix-and-2-more.md#frag-c6f2e939), [`pairTheta`](../Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0), [`pairThetaKer`](../WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) +1 more</sub>
+<sub>`frag:28654d98` · L318–327 · uses [`G.sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5), [`G.neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/27-G.neg.md#frag-fe0269a3), [`flipSum`](02-flipSum-and-4-more.md#frag-73eac424), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`sum_mem_Gamma`](../../../Adelic/Unitary/RationalPoints.lean/12-sum_vecAtPoint-and-3-more.md#frag-5b100c42), [`Space.mem_Gamma_iff_ratCoordMatrix`](../../Periods/Grading.lean/14-Space.isEmbedding_ratCoordMatrix-and-2-more.md#frag-c6f2e939), [`pairTheta`](../Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0), [`pairThetaKer`](../WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

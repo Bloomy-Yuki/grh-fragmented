@@ -39,6 +39,8 @@ content_hash: 619538aa4024
 **Depends on:**
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`AbsGal`, `placesAboveM`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 - [`IsTameGeneratorFamily`, `withConjInv`](../EvenClasses.lean/02-evenClasses-and-2-more.md#frag-4b2296f7) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
@@ -56,6 +58,7 @@ content_hash: 619538aa4024
 - [`DivisibleQuot`](../../../../Lib/General/Algebra/BlockFittingBound.lean/03-DivisibleQuot.md#frag-314498f6) · `src/Lib/General/Algebra/BlockFittingBound.lean`
 - [`crystallineColength`](../../LocalLoss/Basic.lean/18-coefficientEmbedding-and-3-more.md#frag-a16a9469) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`tateTwist`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-56d006e3) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
+- [`GalLattice.tateDual`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-819d5618) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`normLength_mono`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/22-normLength_natCast_of_irreducible-and-3-more.md#frag-d6a9ed4d) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
 - [`crystallineColength_le_sum_dualDefect`](../TraceRelations.lean/25-crystallineColength_le_sum_dualDefect.md#frag-720bc173) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
@@ -119,7 +122,7 @@ lemma exists_length_le_loss_add_crystallineSelmerLength {ν : ℕ} {w : K → Fi
           ∑ e : Fin t, O.normLength (crystallineColength (tateTwist ℓ D.E O e) u ν) ≤
         card r * localDefectBound D ℓ := by
 ```
-<sub>`frag:2036c938` · L211–250 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`IsTameGeneratorFamily`](../EvenClasses.lean/02-evenClasses-and-2-more.md#frag-4b2296f7), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`decompGroup`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`placeOver`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289) +13 more</sub>
+<sub>`frag:2036c938` · L211–250 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`IsTameGeneratorFamily`](../EvenClasses.lean/02-evenClasses-and-2-more.md#frag-4b2296f7), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -167,7 +170,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨b₀, lossT, length_ribetCocyclesVanishingOn_divisibleQuot_le u T _ γ hℓ_ne hℓ_unit
     fun M ↦ (h_main M).trans_eq hb₀.symm, hb₀, h_loc⟩
 ```
-<sub>`frag:eee8baea` · L252–279 · uses [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`dualDefect`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/09-dualDefect.md#frag-b4de9204), [`localLattice`](../../LocalLoss/LocalLattices.lean/03-localLattice.md#frag-b7b9b228), [`normLength`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/19-normLength.md#frag-7c24ea4a), [`crystallineColength`](../../LocalLoss/Basic.lean/18-coefficientEmbedding-and-3-more.md#frag-a16a9469), [`tateTwist`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-56d006e3), [`localDefectBound`](../TraceRelations.lean/04-localDefectBound-and-1-more.md#frag-ef50ac43) +11 more</sub>
+<sub>`frag:eee8baea` · L252–279 · uses [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`dualDefect`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/09-dualDefect.md#frag-b4de9204), [`localLattice`](../../LocalLoss/LocalLattices.lean/03-localLattice.md#frag-b7b9b228), [`normLength`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/19-normLength.md#frag-7c24ea4a), [`crystallineColength`](../../LocalLoss/Basic.lean/18-coefficientEmbedding-and-3-more.md#frag-a16a9469) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

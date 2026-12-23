@@ -46,6 +46,7 @@ content_hash: 67299f592b1a
 - [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f) · `src/New/UpperBound/Objects/Columns.lean`
 - [`schrodingerOpAtN`](08-schrodingerOpAtN-and-2-more.md#frag-08be8e27)
 - [`directDatum`, `lastColDatum`](../../Objects/LiftLawsModuloN.lean/20-lastRowDatum-and-5-more.md#frag-280cee57) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`nonInducedPlaces`](../SetupAtLevel.lean/02-nonInducedPlaces.md#frag-dadef0a9) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
@@ -96,7 +97,7 @@ lemma omega_schrodingerOpAtN_directDatum (ϑ : D.TameChar) (j : ℕ) (v : (D.hom
     (D.liftKernel ϑ j).ω (a, b) (D.schrodingerOpAtN ϑ j directDatum v) =
       D.schrodingerOpAtN ϑ j directDatum ((D.liftKernel ϑ j).ω (a, b) v) := by
 ```
-<sub>`frag:64b97e8c` · L473–489 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`levelX`](../../Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8), [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f), [`schrodingerOpAtN`](08-schrodingerOpAtN-and-2-more.md#frag-08be8e27) +1 more</sub>
+<sub>`frag:64b97e8c` · L473–489 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`levelX`](../../Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8), [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f), [`schrodingerOpAtN`](08-schrodingerOpAtN-and-2-more.md#frag-08be8e27) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -143,7 +144,7 @@ TODO(agent): one line saying what this block is.
   have h_right : a.1.1.1.map (evalPlaces _) = (atPlaces D.nonInducedPlaces a.1).1 := rfl
   simp [part, h_left, h_right, Matrix.mul_assoc, -val_map_apply]
 ```
-<sub>`frag:3c026d10` · L491–517 · uses [`levelX`](../../Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`nonInducedPlaces`](../SetupAtLevel.lean/02-nonInducedPlaces.md#frag-dadef0a9), [`_root_.New.atPlaces`](../../../../Lib/SiegelWeil/SingularForms/CentreCoefficients.lean/10-componentsAt-and-1-more.md#frag-9ff66780), [`diagPointN`](../SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-03603058), [`directDatum`](../../Objects/LiftLawsModuloN.lean/20-lastRowDatum-and-5-more.md#frag-280cee57), [`directDatum_mul_mul_of_mem_mirabolic`](../../Objects/LiftLawsModuloN.lean/33-directDatum_mul_mul_of_mem_mirabolic.md#frag-a34029ed) +14 more</sub>
+<sub>`frag:3c026d10` · L491–517 · uses [`levelX`](../../Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`nonInducedPlaces`](../SetupAtLevel.lean/02-nonInducedPlaces.md#frag-dadef0a9), [`_root_.New.atPlaces`](../../../../Lib/SiegelWeil/SingularForms/CentreCoefficients.lean/10-componentsAt-and-1-more.md#frag-9ff66780), [`diagPointN`](../SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-03603058) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

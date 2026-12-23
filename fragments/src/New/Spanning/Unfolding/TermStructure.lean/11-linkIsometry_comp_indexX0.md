@@ -36,9 +36,12 @@ content_hash: 8fb9c099f8a7
 **Source:** [`src/New/Spanning/Unfolding/TermStructure.lean` L211–219](../../../../../../src/New/Spanning/Unfolding/TermStructure.lean#L211-L219) · **File overview:** [TermStructure.lean](README.md)
 
 **Depends on:**
+- [`Shape.BesselIndex`, `Shape.indexX₀`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`framePerp`](03-frameSum-and-4-more.md#frag-724c3302)
+- [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`linkIsometry`](../Link.lean/37-linkIsometry.md#frag-b2e98c85) · `src/New/Spanning/Unfolding/Link.lean`
-- [`Shape.indexX₀`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`mem_framePerp`](10-mem_framePerp.md#frag-f44999ed)
 - [`linkSource`, `linkTarget`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-0c03c2dc) · `src/New/Spanning/Unfolding/Link.lean`
 - [`linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-44245809) · `src/New/Spanning/Bessel/Basic.lean`
@@ -69,7 +72,7 @@ lemma linkIsometry_comp_indexX₀ (hy : y ∈ framePerp γ) :
     linkIsometry_linkSource (linkMatrix_mulVec_mem_link hy_perp)
   rwa [linkSource_linkMatrix_mulVec, linkTarget_linkMatrix_mulVec, hy_z, hγy_z] at h_image
 ```
-<sub>`frag:9512f4db` · L211–219 · uses [`framePerp`](03-frameSum-and-4-more.md#frag-724c3302), [`linkIsometry`](../Link.lean/37-linkIsometry.md#frag-b2e98c85), [`Shape.indexX₀`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c), [`mem_framePerp`](10-mem_framePerp.md#frag-f44999ed), [`linkSource`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-44245809), [`linkTarget`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ea99d361), [`linkIsometry_linkSource`](../Link.lean/38-linkIsometry_linkSource-and-1-more.md#frag-0c266c8a) +3 more</sub>
+<sub>`frag:9512f4db` · L211–219 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`framePerp`](03-frameSum-and-4-more.md#frag-724c3302), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`linkIsometry`](../Link.lean/37-linkIsometry.md#frag-b2e98c85), [`Shape.indexX₀`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c), [`mem_framePerp`](10-mem_framePerp.md#frag-f44999ed) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

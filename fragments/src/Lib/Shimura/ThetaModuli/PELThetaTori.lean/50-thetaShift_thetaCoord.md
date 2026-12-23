@@ -38,6 +38,10 @@ content_hash: 2f8df1d235ba
 
 **Depends on:**
 - [`frameTorsionClass`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e)
 - [`periodPoint`, `multiplier`, `torsionLift`](23-latticeOver-and-4-more.md#frag-9902e891)
 - [`thetaCoord`](44-thetaCoord.md#frag-668b7754)
 - [`bicharacter`](38-bicharacter.md#frag-a492f247)
@@ -76,7 +80,7 @@ lemma thetaShift_thetaCoord (hy : frameTorsionClass g y = s) (t : D.dualTorsion)
           x.bicharacter (x.periodPoint_mem_latticeOver_of_frameTorsionClass_eq hy) t) •
         x.thetaCoord (s + t) := by
 ```
-<sub>`frag:ad568416` · L979–987 · uses [`frameTorsionClass`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243), [`periodPoint`](23-latticeOver-and-4-more.md#frag-9902e891), [`thetaCoord`](44-thetaCoord.md#frag-668b7754), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e), [`bicharacter`](38-bicharacter.md#frag-a492f247), [`periodPoint_mem_latticeOver_of_frameTorsionClass_eq`](49-periodPoint_mem_latticeOver_of_frameTorsionClass_eq.md#frag-ae9967b5)</sub>
+<sub>`frag:ad568416` · L979–987 · uses [`frameTorsionClass`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](03-PEL.md#frag-2cefcf8f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`periodPoint`](23-latticeOver-and-4-more.md#frag-9902e891), [`thetaCoord`](44-thetaCoord.md#frag-668b7754), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +126,7 @@ TODO(agent): one line saying what this block is.
   rw [h_shift_eq, h_law, h_phase, h_sum,
     ← x.thetaCoord_eq_normalizedShift (t := s + t) (y + ratLift g t) (by simp [hy]), mul_smul]
 ```
-<sub>`frag:47dab24c` · L989–1014 · uses [`periodPoint`](23-latticeOver-and-4-more.md#frag-9902e891), [`thetaCoord`](44-thetaCoord.md#frag-668b7754), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e), [`ThetaTori.normalizedShift`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6), [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba), [`PEL.rescaledBeta`](17-PEL.rescaledBeta.md#frag-b2663af6), [`ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b), [`torsionLift`](23-latticeOver-and-4-more.md#frag-c34e8c85) +7 more</sub>
+<sub>`frag:47dab24c` · L989–1014 · uses [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`periodPoint`](23-latticeOver-and-4-more.md#frag-9902e891), [`thetaCoord`](44-thetaCoord.md#frag-668b7754), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e), [`ThetaTori.normalizedShift`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

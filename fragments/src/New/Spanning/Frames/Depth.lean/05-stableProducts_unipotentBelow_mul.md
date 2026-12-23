@@ -38,8 +38,12 @@ content_hash: bf95d24de433
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`stableProducts`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-749643e9) · `src/New/Spanning/Frames/Levels.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`IsOrthogonalBelow`, `CongrBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa) · `src/New/Spanning/Frames/Lengths.lean`
+- [`IsOrthogonalBelow.congrBelow_mulVec`](../Lengths.lean/10-IsOrthogonalBelow.congrBelow_mulVec.md#frag-fe3d60d3) · `src/New/Spanning/Frames/Lengths.lean`
 
 **Used by:**
 - [`depth_unipotentBelow_mul`](07-depth_ne_zero-and-5-more.md#frag-cae5b47b)
@@ -59,7 +63,7 @@ when y alone is moved by an element ν of U_(<a) = `unipotentBelow a`. -/
 lemma stableProducts_unipotentBelow_mul {ν : T.G} (hν : ν ∈ unipotentBelow a) :
     F.stableProducts a x (x⁻¹ * (ν * y)) = F.stableProducts a x (x⁻¹ * y) := by
 ```
-<sub>`frag:8e95e028` · L106–109 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`stableProducts`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-749643e9)</sub>
+<sub>`frag:8e95e028` · L106–109 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`stableProducts`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-749643e9), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +92,7 @@ TODO(agent): one line saying what this block is.
   refine Subset.antisymm ?_ (h_subset hν)
   simpa using h_subset (y := ν * y) (inv_mem hν)
 ```
-<sub>`frag:63ea002a` · L111–119 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`stableProducts`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-749643e9), [`IsOrthogonalBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa), [`CongrBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b)</sub>
+<sub>`frag:63ea002a` · L111–119 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`stableProducts`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-749643e9), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`IsOrthogonalBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa), [`CongrBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b), [`IsOrthogonalBelow.congrBelow_mulVec`](../Lengths.lean/10-IsOrthogonalBelow.congrBelow_mulVec.md#frag-fe3d60d3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

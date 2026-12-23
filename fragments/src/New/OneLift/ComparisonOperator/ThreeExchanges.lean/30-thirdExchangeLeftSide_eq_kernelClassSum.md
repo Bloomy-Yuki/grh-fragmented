@@ -38,6 +38,9 @@ content_hash: e0fe4fc68b66
 
 **Depends on:**
 - [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`untwistedModulus`](../ExchangeData.lean/05-carrierCoeff-and-1-more.md#frag-2891c94c) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`ChoiceIndex`, `firstFactorChar`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
@@ -46,6 +49,7 @@ content_hash: e0fe4fc68b66
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`thirdExchangeLeftSide`](21-thirdExchangeLeftSide.md#frag-ab6be91e)
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`kernelClassSum`](../GluedLattices.lean/15-kernelClassSum.md#frag-211fbfc6) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
 - [`leftSideSeries`](../LineCoordinates.lean/17-leftSideSeries.md#frag-3d372ead) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
@@ -85,7 +89,7 @@ lemma thirdExchangeLeftSide_eq_kernelClassSum {a : Type} [Fintype a]
 
 end LineIdentity
 ```
-<sub>`frag:06ef3576` · L966–981 · uses [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`untwistedModulus`](../ExchangeData.lean/05-carrierCoeff-and-1-more.md#frag-2891c94c), [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`ChoiceIndex.matrix`](../LineCoordinates.lean/13-RowChoice.classRep-and-6-more.md#frag-adcd4d46), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a) +10 more</sub>
+<sub>`frag:06ef3576` · L966–981 · uses [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`untwistedModulus`](../ExchangeData.lean/05-carrierCoeff-and-1-more.md#frag-2891c94c), [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`ChoiceIndex.matrix`](../LineCoordinates.lean/13-RowChoice.classRep-and-6-more.md#frag-adcd4d46) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

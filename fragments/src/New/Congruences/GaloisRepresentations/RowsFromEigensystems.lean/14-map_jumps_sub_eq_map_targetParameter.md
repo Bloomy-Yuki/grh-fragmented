@@ -38,6 +38,8 @@ content_hash: 23289daecc2d
 
 **Depends on:**
 - [`Φ`, `E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsHCParam`, `hcParameter`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`jumps`](../../../../Lib/GaloisRep/Main/Defs.lean/03-jumps.md#frag-8d232b8e) · `src/Lib/GaloisRep/Main/Defs.lean`
@@ -76,7 +78,7 @@ lemma map_jumps_sub_eq_map_targetParameter {d : D.Φ → ℕ → ℕ} {κ : D.Φ
       (Multiset.range D.r).map fun q : ℕ ↦
         (D.t / 2 - cmSign σ * (D.targetParameter (NumberField.InfinitePlace.mk σ) q + w) : ℤ) := by
 ```
-<sub>`frag:e835f0bc` · L461–471 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsHCParam`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`jumps`](../../../../Lib/GaloisRep/Main/Defs.lean/03-jumps.md#frag-8d232b8e), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`cmSign`](../../LocalLoss/Basic.lean/02-cmSign-and-1-more.md#frag-1bf43c85), [`targetParameter`](../../../Reduction/Data/LevelAndTwists.lean/10-targetParameter.md#frag-81a1782a)</sub>
+<sub>`frag:e835f0bc` · L461–471 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsHCParam`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`jumps`](../../../../Lib/GaloisRep/Main/Defs.lean/03-jumps.md#frag-8d232b8e), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +109,7 @@ TODO(agent): one line saying what this block is.
     Units.val_one]
   grind [Data.t, D.r_odd]
 ```
-<sub>`frag:82df9650` · L473–483 · uses [`jumps`](../../../../Lib/GaloisRep/Main/Defs.lean/03-jumps.md#frag-8d232b8e), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`targetParameter`](../../../Reduction/Data/LevelAndTwists.lean/10-targetParameter.md#frag-81a1782a), [`IsHCParam.eq_hcParameter`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/19-IsHCParam.eq_hcParameter.md#frag-5a0d2e84), [`rowIndexOfNumber`](../../../OneLift/ComparisonOperator/ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-c30238aa), [`card_rowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/19-card_rowIndex.md#frag-36f3a5f8), [`hcParameter`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-077bf9b3), [`diagramWeight_apply`](../../../../Lib/GLn/SchurModule/Basic.lean/32-diagramWeight_apply-and-4-more.md#frag-ffa56f9e) +5 more</sub>
+<sub>`frag:82df9650` · L473–483 · uses [`jumps`](../../../../Lib/GaloisRep/Main/Defs.lean/03-jumps.md#frag-8d232b8e), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`targetParameter`](../../../Reduction/Data/LevelAndTwists.lean/10-targetParameter.md#frag-81a1782a), [`IsHCParam.eq_hcParameter`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/19-IsHCParam.eq_hcParameter.md#frag-5a0d2e84), [`rowIndexOfNumber`](../../../OneLift/ComparisonOperator/ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-c30238aa), [`card_rowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/19-card_rowIndex.md#frag-36f3a5f8) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

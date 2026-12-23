@@ -64,6 +64,7 @@ content_hash: ebeea286d001
 - [`standardData`](../../../Derivatives/Vacuum/IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-94ce4047) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`smul_vacuumDatum_mem_standardData`](../ThetaLiftGauge.lean/18-smul_vacuumDatum_mem_standardData.md#frag-46dfec71) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`jet`](../../../../Lib/GLn/SchurModule/Basic.lean/02-borelMul-and-9-more.md#frag-96a560b4) · `src/Lib/GLn/SchurModule/Basic.lean`
+- [`Space.jetSeries`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-b39ef381) · `src/Lib/Weil/Construction/ThetaJets.lean`
 - [`jetScale`](../../../Derivatives/Vacuum/TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`jet_jetSeries_pairWeil_vacuumDatum`](06-jet_jetSeries_pairWeil_vacuumDatum.md#frag-dee27878)
 - [`norm_jet_jetSeries_le_one`](../../../Derivatives/Vacuum/Divisibility.lean/02-norm_jet_jetSeries_le_one.md#frag-4c9e1a89) · `src/New/Derivatives/Vacuum/Divisibility.lean`
@@ -137,7 +138,7 @@ TODO(agent): one line saying what this block is.
   rw [← jet_eq, ← hQ₀]
   exact norm_jet_jetSeries_le_one (by simp [δ, ne]) (pairWeil_mem_standardData ha hb h_std hg hh) _
 ```
-<sub>`frag:d22cbd20` · L184–200 · uses [`embValRing`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) +12 more</sub>
+<sub>`frag:d22cbd20` · L184–200 · uses [`embValRing`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

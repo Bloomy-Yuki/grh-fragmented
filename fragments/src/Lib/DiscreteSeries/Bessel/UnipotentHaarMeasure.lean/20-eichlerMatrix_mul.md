@@ -36,6 +36,7 @@ content_hash: 1f70ea1b5b39
 **Source:** [`src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean` L685–692](../../../../../../src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean#L685-L692) · **File overview:** [UnipotentHaarMeasure.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`eichlerMatrix`](19-instance-IsUnimodularHaar-s.besselHaar-and-1-more.md#frag-46c168dd)
 - [`inclMatrix_gram_mul_eq_self`, `inclMatrix_gram_mul_eq_zero`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-ff5f693d) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
@@ -61,7 +62,7 @@ lemma eichlerMatrix_mul (ω ω' : Matrix 𝔰.κ (Fin 𝔰.ϱ) ℂ) (μ μ' : Ma
     Matrix.add_mul, Matrix.sub_mul, inclMatrix_gram_mul_eq_self, inclMatrix_gram_mul_eq_zero]
   abel
 ```
-<sub>`frag:66d467fe` · L685–692 · uses [`eichlerMatrix`](19-instance-IsUnimodularHaar-s.besselHaar-and-1-more.md#frag-46c168dd), [`inclMatrix_gram_mul_eq_self`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-ff5f693d), [`inclMatrix_gram_mul_eq_zero`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-5d188b4a)</sub>
+<sub>`frag:66d467fe` · L685–692 · uses [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`eichlerMatrix`](19-instance-IsUnimodularHaar-s.besselHaar-and-1-more.md#frag-46c168dd), [`inclMatrix_gram_mul_eq_self`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-ff5f693d), [`inclMatrix_gram_mul_eq_zero`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-5d188b4a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

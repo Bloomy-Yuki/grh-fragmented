@@ -37,12 +37,15 @@ content_hash: 0c698dc7ac57
 
 **Depends on:**
 - [`G`, `ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`PairOccursAt`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ab954c27) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`scalarIsometry`](02-scalarIsometry.md#frag-44267347)
 - [`mem_besselS_of_pairOccursAt`](08-mem_besselS_of_pairOccursAt.md#frag-b53da69d)
 - [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`val_scalarIsometry_inv_mul`](03-scalarIsometry_one-and-1-more.md#frag-a4020867)
+- [`Shape.Form.besselS`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/43-Shape.Form.besselH-and-1-more.md#frag-6c3f0a52) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
 - [`exists_scalar_mul_besselS`](14-exists_scalar_mul_besselS.md#frag-beac82c0)
@@ -69,7 +72,7 @@ lemma scalarIsometry_inv_mul_mem_besselS {γ : S.G E} {ζ : E} (hζ : ζ * star 
       star ζ • frameImage (γ : GL 𝔰.BesselIndex E).val := rfl
   rw [mulVec_smul, hxy, val_scalarIsometry_inv_mul, h_smul, smul_mulVec]
 ```
-<sub>`frag:641ca9d7` · L146–156 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`PairOccursAt`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ab954c27), [`scalarIsometry`](02-scalarIsometry.md#frag-44267347), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`mem_besselS_of_pairOccursAt`](08-mem_besselS_of_pairOccursAt.md#frag-b53da69d), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`val_scalarIsometry_inv_mul`](03-scalarIsometry_one-and-1-more.md#frag-a4020867)</sub>
+<sub>`frag:641ca9d7` · L146–156 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PairOccursAt`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ab954c27), [`scalarIsometry`](02-scalarIsometry.md#frag-44267347), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`mem_besselS_of_pairOccursAt`](08-mem_besselS_of_pairOccursAt.md#frag-b53da69d), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

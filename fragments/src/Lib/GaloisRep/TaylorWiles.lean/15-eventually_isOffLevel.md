@@ -40,8 +40,13 @@ content_hash: 767bee8f1ac9
 - [`PadicIso`](../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsOffLevel`](08-IsOffLevel.md#frag-5302fd23)
+- [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca)
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`Eigensystem`, `formsOfLevel`](07-repOff-and-2-more.md#frag-b6bbb0a4)
 - [`eigenformsAt`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-b82aa66e) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`Isotypic.heckeEigenvalues`](../Main/AllRanks.lean/18-Isotypic.heckeEigenvalues-and-2-more.md#frag-2ce308d8) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`_root_.New.Patching.Isotypic.eventually_le_eigenformsAt_of_fg`](14-_root_.New.Patching.Isotypic.eventually_le_eigenformsAt_of_f.md#frag-28401ec1)
 - [`eventually_notMem_star_notMem`](../Main/QuadraticStep.lean/02-IsSplitPrimeToDisc.isSplit_of_below-and-1-more.md#frag-85df8f78) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
 
 **Used by:**
@@ -64,7 +69,7 @@ omit [PadicIso ℓ] in
 places above `ℓ`, and each system of level `L` has its eigenvalues there. -/
 lemma eventually_isOffLevel : ∀ᶠ w : FinPlace E in cofinite, D.IsOffLevel L w := by
 ```
-<sub>`frag:1224bda0` · L333–336 · uses [`PadicIso`](../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsOffLevel`](08-IsOffLevel.md#frag-5302fd23)</sub>
+<sub>`frag:1224bda0` · L333–336 · uses [`PadicIso`](../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsOffLevel`](08-IsOffLevel.md#frag-5302fd23), [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +98,7 @@ TODO(agent): one line saying what this block is.
     with w ⟨hw_S, hw_star, hw_ell⟩ hw_eig
   exact ⟨hw_S, hw_star, hw_ell, hw_eig⟩
 ```
-<sub>`frag:36f1d53a` · L338–346 · uses [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Eigensystem`](07-repOff-and-2-more.md#frag-b6bbb0a4), [`formsOfLevel`](07-repOff-and-2-more.md#frag-a63a3713), [`eigenformsAt`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-b82aa66e), [`eventually_notMem_star_notMem`](../Main/QuadraticStep.lean/02-IsSplitPrimeToDisc.isSplit_of_below-and-1-more.md#frag-85df8f78)</sub>
+<sub>`frag:36f1d53a` · L338–346 · uses [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Eigensystem`](07-repOff-and-2-more.md#frag-b6bbb0a4), [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`formsOfLevel`](07-repOff-and-2-more.md#frag-a63a3713), [`eigenformsAt`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-b82aa66e), [`Isotypic.heckeEigenvalues`](../Main/AllRanks.lean/18-Isotypic.heckeEigenvalues-and-2-more.md#frag-2ce308d8) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

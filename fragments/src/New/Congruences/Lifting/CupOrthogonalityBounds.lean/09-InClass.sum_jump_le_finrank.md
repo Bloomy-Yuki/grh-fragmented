@@ -36,7 +36,9 @@ content_hash: 815fad722a3e
 **Source:** [`src/New/Congruences/Lifting/CupOrthogonalityBounds.lean` L188–196](../../../../../../src/New/Congruences/Lifting/CupOrthogonalityBounds.lean#L188-L196) · **File overview:** [CupOrthogonalityBounds.lean](README.md)
 
 **Depends on:**
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`jump`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`InClass.isPotentiallyCrystalline`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/04-InClass.isAdmissible-and-3-more.md#frag-cec5b7a4) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 
@@ -63,7 +65,7 @@ lemma InClass.sum_jump_le_finrank {F : Filter Γ} {K : Γ → O[X] → Prop} (hL
     _ ≤ ∑ u ∈ M.toFinset, M.count u := sum_le_sum_of_ne_zero (by simp)
     _ = finrank O L := M.toFinset_sum_count_eq.trans card_M
 ```
-<sub>`frag:fdba5d90` · L188–196 · uses [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`jump`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`InClass.isPotentiallyCrystalline`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/04-InClass.isAdmissible-and-3-more.md#frag-cec5b7a4)</sub>
+<sub>`frag:fdba5d90` · L188–196 · uses [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6), [`jump`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`InClass.isPotentiallyCrystalline`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/04-InClass.isAdmissible-and-3-more.md#frag-cec5b7a4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

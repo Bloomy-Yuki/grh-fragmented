@@ -45,8 +45,10 @@ content_hash: c555f8f23f39
 **Source:** [`src/New/Spanning/Frames/Lengths.lean` L403–464](../../../../../../src/New/Spanning/Frames/Lengths.lean#L403-L464) · **File overview:** [Lengths.lean](README.md)
 
 **Depends on:**
+- [`Size`](02-Size.md#frag-22ef7d11)
+- [`Shape.Form`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`CongrBelow`, `IsOrthogonalBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b)
 - [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) · `src/Lib/General/Groups/BesselGroups.lean`
 
@@ -82,12 +84,22 @@ content_hash: c555f8f23f39
 - [`hasMatrixSize_of_isHead`](../TwoGauges.lean/12-hasMatrixSize_of_isHead.md#frag-1d3fea80) · `src/New/Spanning/Frames/TwoGauges.lean`
 - [`hasShortDual_of_mem_stableProducts`](../Depth.lean/30-hasShortDual_of_mem_stableProducts.md#frag-573072e9) · `src/New/Spanning/Frames/Depth.lean`
 - [`exists_unit_mem_stableProducts_of_isHead`](../Depth.lean/33-exists_unit_mem_stableProducts_of_isHead.md#frag-30572d60) · `src/New/Spanning/Frames/Depth.lean`
+- [`RealPlaceSizes.lengthLeAt_of_lengthAt_le`](../RealPlaceGauge.lean/53-RealPlaceSizes.lengthLeAt_of_lengthAt_le.md#frag-6a83d563) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`RealPlaceSizes.lengthAt_le_of_lengthLeAt`](../RealPlaceGauge.lean/54-RealPlaceSizes.lengthAt_le_of_lengthLeAt.md#frag-2400da0a) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`GaugesDifferLe.on_whole_space_of_hasShortDual`](../TwoGauges.lean/04-GaugesDifferLe.on_whole_space_of_hasShortDual.md#frag-38f37b8c) · `src/New/Spanning/Frames/TwoGauges.lean`
+- [`exists_unit_formIntegrandL1Norm_sq_le`](../FiniteShells.lean/13-exists_unit_formIntegrandL1Norm_sq_le.md#frag-c57eac45) · `src/New/Spanning/Frames/FiniteShells.lean`
 - [`hasDeepVector_of_notMem_congruenceSubgroup`](../FiniteShells.lean/20-hasDeepVector_of_notMem_congruenceSubgroup.md#frag-37a03cb9) · `src/New/Spanning/Frames/FiniteShells.lean`
 - [`setLIntegral_compl_congruenceSubgroup_le_pow`](../FiniteShells.lean/21-setLIntegral_compl_congruenceSubgroup_le_pow.md#frag-ef2487f0) · `src/New/Spanning/Frames/FiniteShells.lean`
 - [`IsHead.star_head`](16-IsHead.star_head-and-4-more.md#frag-85c864e1)
 - [`IsCutBessel.norm_floorForm_zero_le`](../RealBandLimits.lean/22-IsCutBessel.norm_floorForm_zero_le.md#frag-1e88ceaa) · `src/New/Spanning/Frames/RealBandLimits.lean`
 - [`isHead_gauge_iff`](../RealShells.lean/09-isCut_complexData-and-7-more.md#frag-b60a5b0a) · `src/New/Spanning/Frames/RealShells.lean`
+- [`exists_gauge_isHead`](../RealShells.lean/10-exists_gauge_isHead.md#frag-145b8a6d) · `src/New/Spanning/Frames/RealShells.lean`
+- [`exists_sq_le_realDepth`](../RealShells.lean/14-exists_sq_le_realDepth.md#frag-e8eb3bff) · `src/New/Spanning/Frames/RealShells.lean`
+- [`hasDeepVector_of_notMem`](../RealShells.lean/15-hasDeepVector_of_notMem.md#frag-e47f890c) · `src/New/Spanning/Frames/RealShells.lean`
+- [`isShell_dyadicShell`](../RealShells.lean/19-isShell_dyadicShell.md#frag-bf5417e1) · `src/New/Spanning/Frames/RealShells.lean`
+- [`formConst_mul_lintegral_le`](../RealShells.lean/20-formConst_mul_lintegral_le.md#frag-d17d93eb) · `src/New/Spanning/Frames/RealShells.lean`
+- [`formConst_mul_setLIntegral_compl_positionBall_le`](../RealShells.lean/21-formConst_mul_setLIntegral_compl_positionBall_le.md#frag-bc772c72) · `src/New/Spanning/Frames/RealShells.lean`
+- [`norm_floorForm_le`](../RealShells.lean/25-norm_floorForm_le.md#frag-c19f8cf1) · `src/New/Spanning/Frames/RealShells.lean`
 <!-- /frag:links -->
 
 <a id="frag-363f80a1"></a>
@@ -104,7 +116,7 @@ namespace Size
 /-- The vectors of size i for the sizes `S`: all entries have size i. -/
 def vecsOfSize (i : ℕ) : Set (n → A) := {v : n → A | ∀ a : n, v a ∈ S.ofSize i}
 ```
-<sub>`frag:363f80a1` · L403–406</sub>
+<sub>`frag:363f80a1` · L403–406 · uses [`Size`](02-Size.md#frag-22ef7d11), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +138,7 @@ TODO(agent): one line saying what this block is.
 /-- A matrix has size i for the sizes `S` if all its entries have size i. -/
 def HasMatrixSize (i : ℕ) (X : Matrix l n A) : Prop := ∀ (a : l) (b : n), X a b ∈ S.ofSize i
 ```
-<sub>`frag:3c0c0ae6` · L409–410</sub>
+<sub>`frag:3c0c0ae6` · L409–410 · uses [`Size`](02-Size.md#frag-22ef7d11), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -150,7 +162,7 @@ L is the scale of the sizes `S`. -/
 def LengthLeAt (g : T.G) (i : ℕ) (y : 𝔰.BesselIndex → A) : Prop :=
   g⁻¹.val.val *ᵥ y ∈ S.vecsOfSize i
 ```
-<sub>`frag:20890cf7` · L413–416 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`vecsOfSize`](#frag-363f80a1)</sub>
+<sub>`frag:20890cf7` · L413–416 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`vecsOfSize`](#frag-363f80a1), [`Size`](02-Size.md#frag-22ef7d11)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -174,7 +186,7 @@ orthogonal to these e_b, this bounds the induced length of the class of y in Y^(
 def InducedLengthLe (g : T.G) (l i : ℕ) (y : 𝔰.BesselIndex → A) : Prop :=
   ∃ y' : 𝔰.BesselIndex → A, CongrBelow l y y' ∧ S.LengthLeAt g i y'
 ```
-<sub>`frag:af92d3da` · L419–422 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`CongrBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b), [`LengthLeAt`](#frag-20890cf7)</sub>
+<sub>`frag:af92d3da` · L419–422 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`CongrBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b), [`LengthLeAt`](#frag-20890cf7), [`Size`](02-Size.md#frag-22ef7d11)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -204,7 +216,7 @@ structure IsBalanced (g : T.G) (a : Fin 𝔰.ϱ) (i : ℕ) : Prop where
   exists_dual : ∃ ζ : 𝔰.BesselIndex → A, IsOrthogonalBelow a ζ ∧ ζ (eStar a) = 1 ∧ S.LengthLeAt g i
     ζ
 ```
-<sub>`frag:17bc11bb` · L425–434 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`InducedLengthLe`](#frag-af92d3da), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsOrthogonalBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`LengthLeAt`](#frag-20890cf7)</sub>
+<sub>`frag:17bc11bb` · L425–434 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`InducedLengthLe`](#frag-af92d3da), [`Size`](02-Size.md#frag-22ef7d11), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsOrthogonalBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -229,7 +241,7 @@ def AgreesModulo (r : Aˣ) (g g' : T.G) (l i : ℕ) (ω : 𝔰.BesselIndex → A
   ∃ ω' : 𝔰.BesselIndex → A, CongrBelow l ω ω' ∧
     r⁻¹.val • (g⁻¹.val.val *ᵥ ω - g'⁻¹.val.val *ᵥ ω') ∈ S.vecsOfSize i
 ```
-<sub>`frag:8bbf2139` · L437–441 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`CongrBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b), [`vecsOfSize`](#frag-363f80a1)</sub>
+<sub>`frag:8bbf2139` · L437–441 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`CongrBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b), [`vecsOfSize`](#frag-363f80a1), [`Size`](02-Size.md#frag-22ef7d11)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -256,7 +268,7 @@ def GaugesDifferLe (r : Aˣ) (g g' : T.G) (l t : ℕ) : Prop :=
   ∀ (i : ℕ) (ω : 𝔰.BesselIndex → A),
     IsOrthogonalBelow l ω → S.LengthLeAt g i ω → S.AgreesModulo r g g' l (i + t) ω
 ```
-<sub>`frag:4067baf5` · L444–450 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsOrthogonalBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa), [`LengthLeAt`](#frag-20890cf7), [`AgreesModulo`](#frag-8bbf2139)</sub>
+<sub>`frag:4067baf5` · L444–450 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsOrthogonalBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa), [`LengthLeAt`](#frag-20890cf7), [`Size`](02-Size.md#frag-22ef7d11), [`AgreesModulo`](#frag-8bbf2139)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -282,7 +294,7 @@ def HasShortDual (r : Aˣ) (g g' : T.G) (a : Fin 𝔰.ϱ) (i : ℕ) : Prop :=
   ∃ ζ : 𝔰.BesselIndex → A,
     IsOrthogonalBelow a ζ ∧ ζ (eStar a) = 1 ∧ S.LengthLeAt g i ζ ∧ S.AgreesModulo r g g' a i ζ
 ```
-<sub>`frag:5a6e21ac` · L453–458 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsOrthogonalBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`LengthLeAt`](#frag-20890cf7), [`AgreesModulo`](#frag-8bbf2139)</sub>
+<sub>`frag:5a6e21ac` · L453–458 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsOrthogonalBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`LengthLeAt`](#frag-20890cf7), [`Size`](02-Size.md#frag-22ef7d11) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -306,7 +318,7 @@ inverses of the products p₀ ⋯ p_(l-1), l ≤ j, have size 1. -/
 def IsHead (j : ℕ) (p : ℕ → Aˣ) : Prop :=
   ∀ l : ℕ, l ≤ j → (∏ a ∈ Finset.range l, p a)⁻¹.val ∈ S.ofSize 1
 ```
-<sub>`frag:fcbad233` · L461–464</sub>
+<sub>`frag:fcbad233` · L461–464 · uses [`Size`](02-Size.md#frag-22ef7d11), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

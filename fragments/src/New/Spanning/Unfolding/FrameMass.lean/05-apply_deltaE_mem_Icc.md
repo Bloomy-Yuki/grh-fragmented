@@ -37,6 +37,8 @@ content_hash: 9e38ff4b1cb0
 
 **Depends on:**
 - [`Φ`, `b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`deltaE`](../../../Derivatives/Field/PrimeDecomposition.lean/22-deltaE.md#frag-d2b0ae4d) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd) · `src/New/Reduction/Data/Magnitudes.lean`
 
@@ -59,7 +61,7 @@ where `b` is the weight of the data. -/
 lemma apply_deltaE_mem_Icc (v : D.Φ) : v (P.deltaE D.towerExp).val ∈ Set.Icc 2 D.b :=
   ⟨D.le_of_hasLogBound, D.le_of_hasLogBound⟩
 ```
-<sub>`frag:f9f0125a` · L94–97 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`deltaE`](../../../Derivatives/Field/PrimeDecomposition.lean/22-deltaE.md#frag-d2b0ae4d), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd)</sub>
+<sub>`frag:f9f0125a` · L94–97 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`deltaE`](../../../Derivatives/Field/PrimeDecomposition.lean/22-deltaE.md#frag-d2b0ae4d), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

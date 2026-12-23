@@ -38,6 +38,7 @@ content_hash: 954b6cb320fa
 
 **Depends on:**
 - [`Space.IsStd`](../../../Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0) · `src/Lib/Weil/Construction/ThetaJets.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsHCParam`, `gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -84,7 +85,7 @@ theorem classSum_gramForm_eq_mul_petersson [hV : V.IsStd] (h : IsHCParam (n := n
       (stdLevelIndex K : ℂ) * (card (WeylIndex n κ) : ℂ) *
         V.petersson (ofAlgForm l s φ) (ofAlgForm l s φ') := by
 ```
-<sub>`frag:a087567e` · L408–422 · uses [`Space.IsStd`](../../../Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`AlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`algFormRep`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`classSum`](../../Hecke/Basic.lean/06-classSum.md#frag-aeec5789) +5 more</sub>
+<sub>`frag:a087567e` · L408–422 · uses [`Space.IsStd`](../../../Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`AlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`algFormRep`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -130,7 +131,7 @@ end New
 
 end
 ```
-<sub>`frag:09c91483` · L424–449 · uses [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0), [`ofAlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-6070cfb7), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`classIntegral`](../../Hecke/ClassSums.lean/04-classIntegral.md#frag-5ea8fbba), [`stdRatPoints`](../../Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`integral_mul_eq_classIntegral`](18-integral_mul_eq_classIntegral.md#frag-b233fba0) +6 more</sub>
+<sub>`frag:09c91483` · L424–449 · uses [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ofAlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-6070cfb7), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`classIntegral`](../../Hecke/ClassSums.lean/04-classIntegral.md#frag-5ea8fbba), [`stdRatPoints`](../../Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

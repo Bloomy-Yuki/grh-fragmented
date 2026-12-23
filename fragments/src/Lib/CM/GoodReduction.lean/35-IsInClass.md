@@ -38,13 +38,17 @@ content_hash: 9be1a251a29e
 **Depends on:**
 - [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`CMLattice.latticeModule`](02-CMLattice.latticeModule.md#frag-6a5fcd20)
+- [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`QuadField.scaledIdeal`](03-QuadField.scaledIdeal.md#frag-333f8d6b)
 
 **Used by:**
 - [`IsInClass.exists_pow_four_eq_one_and_eq_scaledIdeal_mul`](../FiniteLattices.lean/06-IsInClass.exists_pow_four_eq_one_and_eq_scaledIdeal_mul.md#frag-77eeb38c) · `src/Lib/CM/FiniteLattices.lean`
-- [`exists_forall_isInClass`](36-exists_forall_isInClass.md#frag-f378fe5c)
+- [`finite_range_latticeModule`](../FiniteLattices.lean/07-finite_range_latticeModule.md#frag-ab1993e9) · `src/Lib/CM/FiniteLattices.lean`
+- [`exists_forall_isInClass`](36-exists_forall_isInClass.md#frag-221eb562)
 - [`IsInClass.exists_eq_scaledIdeal_mul`](37-IsInClass.exists_eq_scaledIdeal_mul.md#frag-428d3591)
 - [`exists_class_scaledDisc_mul`](38-exists_class_scaledDisc_mul.md#frag-74073851)
+- [`norm_scaledDisc_le_one`](39-norm_scaledDisc_le_one.md#frag-00b21281)
+- [`prod_scaledDisc_t`](40-prod_scaledDisc_t.md#frag-fd251f14)
 <!-- /frag:links -->
 
 <a id="frag-76672bc9"></a>
@@ -61,7 +65,7 @@ def IsInClass (𝒞 : ClassGroup (𝓞 (QuadField d))) : Prop :=
   ∃ (c : ℂˣ) (𝔞 : (FractionalIdeal (𝓞 (QuadField d))⁰ (QuadField d))ˣ),
     ClassGroup.mk (QuadField d) 𝔞 = 𝒞 ∧ C.latticeModule = scaledIdeal d (c, 𝔞)
 ```
-<sub>`frag:76672bc9` · L709–712 · uses [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`CMLattice.latticeModule`](02-CMLattice.latticeModule.md#frag-6a5fcd20), [`QuadField.scaledIdeal`](03-QuadField.scaledIdeal.md#frag-333f8d6b)</sub>
+<sub>`frag:76672bc9` · L709–712 · uses [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`CMLattice.latticeModule`](02-CMLattice.latticeModule.md#frag-6a5fcd20), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField.scaledIdeal`](03-QuadField.scaledIdeal.md#frag-333f8d6b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

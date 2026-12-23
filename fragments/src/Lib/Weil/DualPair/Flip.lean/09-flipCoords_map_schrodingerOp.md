@@ -40,7 +40,9 @@ content_hash: f410324f1414
 - [`IsSchwartzBruhat`](../../MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`flipCoords`](03-flipCoords.md#frag-1f5c93d0)
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`matrixToVec`, `vecToMatrix`](../Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`schrodingerOp`](../../MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`_root_.Set.IsConjDisjoint`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/05-_root_.Set.IsConjDisjoint.md#frag-9915de0b) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`star_idem`](../../../Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-a94dbaf5) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -71,7 +73,7 @@ lemma flipCoords_map_schrodingerOp {A : Set (FinPlace E)} (hA : A.IsConjDisjoint
         (fun y : a × n → 𝔸f E ↦ Ψ (matrixToVec ((c : 𝔸f E) • (vecToMatrix y)ᴴ)))
           (W.hom V').vacElem := by
 ```
-<sub>`frag:15bc4dcf` · L240–249 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsSchwartzBruhat`](../../MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d), [`flipCoords`](03-flipCoords.md#frag-1f5c93d0), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`matrixToVec`](../Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`vecToMatrix`](../Defs.lean/02-homSigns-and-2-more.md#frag-1761b970)</sub>
+<sub>`frag:15bc4dcf` · L240–249 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsSchwartzBruhat`](../../MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d), [`flipCoords`](03-flipCoords.md#frag-1f5c93d0), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`matrixToVec`](../Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`vecToMatrix`](../Defs.lean/02-homSigns-and-2-more.md#frag-1761b970) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

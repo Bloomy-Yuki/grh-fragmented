@@ -142,7 +142,7 @@ shifted weight `κ + (s + 1/2) Δ`. The rank `k` is even (`New.Data.k_even`). -/
 def targetParameter (v : D.Φ) (i : ℕ) : ℤ :=
   if i + 1 < D.k then D.k / 2 - 1 - i else -D.shiftedWeight (2 * (i + 1 - D.k) + 1) v
 ```
-<sub>`frag:81a1782a` · L171–178 · uses [`Φ`](../AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`k`](../AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`shiftedWeight`](../AdmissibleData.lean/06-M-and-7-more.md#frag-018e5942)</sub>
+<sub>`frag:81a1782a` · L171–178 · uses [`Φ`](../AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`k`](../AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`shiftedWeight`](../AdmissibleData.lean/06-M-and-7-more.md#frag-018e5942)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

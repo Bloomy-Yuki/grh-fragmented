@@ -43,6 +43,8 @@ content_hash: a71dd1cedea2
 - [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`fitsParams_descentPair`](../../../UpperBound/Objects/Rows.lean/43-fitsParams_descentPair.md#frag-15e2d549) · `src/New/UpperBound/Objects/Rows.lean`
+- [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`DescentPair.thetaLift`](06-DescentPair.thetaLift.md#frag-f3106f31)
 
 **Used by:**
 - [`New.Selmer.range_goodLift_le_span_hasLiftHeckePolynomial`](../../../Congruences/FitTwistsExist.lean/15-New.Selmer.range_goodLift_le_span_hasLiftHeckePolynomial.md#frag-0d2d248d) · `src/New/Congruences/FitTwistsExist.lean`
@@ -88,7 +90,7 @@ noncomputable def Data.singleLift (j : ℕ) :
       (D.principalForms (D.spaceW j))
   else 0
 ```
-<sub>`frag:24e61d66` · L268–278 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`fitsParams_descentPair`](../../../UpperBound/Objects/Rows.lean/43-fitsParams_descentPair.md#frag-15e2d549)</sub>
+<sub>`frag:24e61d66` · L268–278 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`fitsParams_descentPair`](../../../UpperBound/Objects/Rows.lean/43-fitsParams_descentPair.md#frag-15e2d549) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

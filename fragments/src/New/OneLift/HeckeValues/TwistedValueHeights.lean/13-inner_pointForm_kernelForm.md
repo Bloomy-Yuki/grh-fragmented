@@ -37,6 +37,9 @@ content_hash: 7d15e14e1ae1
 
 **Depends on:**
 - [`HasEmptyRow`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-5a2bf998) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`CriticalPair.IsMainPair`](../../../Determinant/Twist/FitTwists.lean/04-CriticalPair.IsMainPair.md#frag-fbcc8af4) · `src/New/Determinant/Twist/FitTwists.lean`
@@ -50,23 +53,27 @@ content_hash: 7d15e14e1ae1
 - [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`TameChar.one`](../../../Reduction/Data/LevelAndTwists.lean/19-instance-Coe-D.Twist-D.TameChar-and-2-more.md#frag-ba4e0e8a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`kernelForm`](../CharacterLift.lean/12-kernelForm.md#frag-ade70b39) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`pointForm`](../../TestedForms.lean/10-pointForm.md#frag-c09e3340) · `src/New/OneLift/TestedForms.lean`
 - [`U.blockSumOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-67449981) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`testColumn_injective`](12-testColumn_injective.md#frag-70cafab8)
 - [`twistRow`](10-twistRow.md#frag-22ba9114)
 - [`modKernel`](../../../../Lib/Weil/DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`LevelPlaces.levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/03-LevelPlaces.levelModulus.md#frag-5af2a258) · `src/Lib/General/Algebra/LevelModulus.lean`
 - [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`normQ_mem_and_notMem_of_mem_Q`](../../../UpperBound/Objects/Rows.lean/04-normQ_mem_and_notMem_of_mem_Q.md#frag-998c1cb7) · `src/New/UpperBound/Objects/Rows.lean`
 - [`levelPlaces`](../../../UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849) · `src/New/UpperBound/Objects/Rows.lean`
 - [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
-- [`LevelPlaces.levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/03-LevelPlaces.levelModulus.md#frag-5af2a258) · `src/Lib/General/Algebra/LevelModulus.lean`
+- [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`Rows.levelResidueAt`](../../../../Lib/General/Algebra/LevelModulus.lean/06-Rows.levelResidueAt.md#frag-d2918acb) · `src/Lib/General/Algebra/LevelModulus.lean`
 - [`pointFormDatum`](../../TestedForms.lean/12-pointFormDatum.md#frag-c8959452) · `src/New/OneLift/TestedForms.lean`
+- [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`testColumn`](11-testColumn.md#frag-592fc122)
 - [`Modulus.matrix_eq_iff_map_modulusResidue_eq`](../../../../Lib/General/Algebra/LevelModulus.lean/08-Modulus.matrix_eq_iff_map_modulusResidue_eq.md#frag-4d408d75) · `src/Lib/General/Algebra/LevelModulus.lean`
 - [`residueBlockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/11-residueBlockDatum.md#frag-6adfb468) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`normalizedDescent_eq_inner_kernelForm`](../CharacterLift.lean/21-normalizedDescent_eq_inner_kernelForm.md#frag-997f1010) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`normalizedDescent_pointForm`](../../TestedForms.lean/14-normalizedDescent_pointForm.md#frag-f87a9ad1) · `src/New/OneLift/TestedForms.lean`
 - [`modKernelBilin_apply`](../../../../Lib/Weil/DualPair/KernelLaws.lean/06-modKernelBilin_apply.md#frag-ff2c7a96) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`modKernel_factor`](../../../../Lib/Weil/DualPair/KernelLaws.lean/24-modKernel_factor.md#frag-d093b3c1) · `src/Lib/Weil/DualPair/KernelLaws.lean`
@@ -149,7 +156,7 @@ theorem inner_pointForm_kernelForm (hq : q.HasEmptyRow (Fin (2 * p.z - 20)))
         (lValueData hq₃.hasLiftRank u).kernelForm g h₃ i₃ *
         (lValueData hq.hasLiftRank u).kernelForm g h₁ i₁) := by
 ```
-<sub>`frag:1b61e229` · L359–397 · uses [`HasEmptyRow`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-5a2bf998), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`CriticalPair.IsMainPair`](../../../Determinant/Twist/FitTwists.lean/04-CriticalPair.IsMainPair.md#frag-fbcc8af4), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`RankOneIndex`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-8dab1ef6) +12 more</sub>
+<sub>`frag:1b61e229` · L359–397 · uses [`HasEmptyRow`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-5a2bf998), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`CriticalPair.IsMainPair`](../../../Determinant/Twist/FitTwists.lean/04-CriticalPair.IsMainPair.md#frag-fbcc8af4), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -224,7 +231,7 @@ TODO(agent): one line saying what this block is.
   · simp only [map_one, mul_one, rename_rename]
     rfl
 ```
-<sub>`frag:d80bddda` · L399–453 · uses [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`normQ_mem_and_notMem_of_mem_Q`](../../../UpperBound/Objects/Rows.lean/04-normQ_mem_and_notMem_of_mem_Q.md#frag-998c1cb7), [`levelPlaces`](../../../UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`LevelPlaces.levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/03-LevelPlaces.levelModulus.md#frag-5af2a258), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82) +15 more</sub>
+<sub>`frag:d80bddda` · L399–453 · uses [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`normQ_mem_and_notMem_of_mem_Q`](../../../UpperBound/Objects/Rows.lean/04-normQ_mem_and_notMem_of_mem_Q.md#frag-998c1cb7), [`levelPlaces`](../../../UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`LevelPlaces.levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/03-LevelPlaces.levelModulus.md#frag-5af2a258) +21 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

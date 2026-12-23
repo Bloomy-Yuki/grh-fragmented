@@ -38,7 +38,11 @@ content_hash: b6edb328ee48
 
 **Depends on:**
 - [`SidePairing`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-53fe6f49) · `src/New/Congruences/Lifting/SidePoints.lean`
+- [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`KillsCokernel`](../CupProductBound.lean/22-constantAt-and-2-more.md#frag-1312b14b) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`NoMultipleNear`](../SidePoints.lean/04-NoMultipleNear.md#frag-e15c0308) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`FitsWindows`, `twoWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4) · `src/New/Congruences/Lifting/SidePoints.lean`
@@ -48,7 +52,9 @@ content_hash: b6edb328ee48
 - [`sum_cost_le_of_noMultipleNear`](02-sum_cost_le_of_noMultipleNear.md#frag-7db8c517)
 - [`SidePairing.isScaledCupCoboundary_of_jumps_nonpos`](12-SidePairing.isScaledCupCoboundary_of_jumps_nonpos.md#frag-fc3c6470)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`KummerChart.crysCocycles_le_cupOrthogonal_of_no_small_neg_jump`](../CupOrthogonalityBounds.lean/13-KummerChart.crysCocycles_le_cupOrthogonal_of_no_small_neg_ju.md#frag-a5f7d1d6) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
+- [`hasCupExponent_of_isTameType`](../CupOrthogonalityBounds.lean/23-hasCupExponent_of_isTameType.md#frag-8ce50565) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-fc32450e"></a>
@@ -86,7 +92,7 @@ lemma SidePairing.isScaledCupCoboundary_of_killsCokernel (P : S.SidePairing S') 
     (c : S.paramLattice.Carrier) (c' : S'.paramLattice.Carrier) :
       P.IsScaledCupCoboundary H c c' := by
 ```
-<sub>`frag:fc32450e` · L390–414 · uses [`SidePairing`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-53fe6f49), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KillsCokernel`](../CupProductBound.lean/22-constantAt-and-2-more.md#frag-1312b14b), [`NoMultipleNear`](../SidePoints.lean/04-NoMultipleNear.md#frag-e15c0308), [`FitsWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4), [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895), [`KummerChart.differentBound`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-2cc6cf63)</sub>
+<sub>`frag:fc32450e` · L390–414 · uses [`SidePairing`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-53fe6f49), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KillsCokernel`](../CupProductBound.lean/22-constantAt-and-2-more.md#frag-1312b14b), [`NoMultipleNear`](../SidePoints.lean/04-NoMultipleNear.md#frag-e15c0308) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

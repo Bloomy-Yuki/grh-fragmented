@@ -38,6 +38,7 @@ content_hash: f63a6766556e
 
 **Depends on:**
 - [`IsSteep`](../SteepParameters.lean/04-IsSteep.md#frag-3e37e1ae) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`AreOppositeNodes`](02-AreOppositeNodes.md#frag-db3d5de4)
 - [`positionIsometry`](17-positionVec-and-1-more.md#frag-e2507f0a)
 - [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -70,7 +71,7 @@ lemma IsSteep.gram_positionIsometry_inr [DecidableEq X]
     ((positionIsometry e e' μ μ')ᴴ * signMatrix ε * positionIsometry e e' μ μ')
       (e' (Sum.inr j)) (e' (Sum.inr j')) = if j = j' then (-1) ^ j.val else 0 := by
 ```
-<sub>`frag:31f37cc7` · L586–593 · uses [`IsSteep`](../SteepParameters.lean/04-IsSteep.md#frag-3e37e1ae), [`AreOppositeNodes`](02-AreOppositeNodes.md#frag-db3d5de4), [`positionIsometry`](17-positionVec-and-1-more.md#frag-e2507f0a), [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639)</sub>
+<sub>`frag:31f37cc7` · L586–593 · uses [`IsSteep`](../SteepParameters.lean/04-IsSteep.md#frag-3e37e1ae), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`AreOppositeNodes`](02-AreOppositeNodes.md#frag-db3d5de4), [`positionIsometry`](17-positionVec-and-1-more.md#frag-e2507f0a), [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

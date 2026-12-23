@@ -47,7 +47,7 @@ content_hash: 7e62009a8dba
 - [`CMLattice.exists_eq_const_mul_twistedTranslate_theta`](../../../CM/ConjugateCurve.lean/17-CMLattice.exists_eq_const_mul_twistedTranslate_theta.md#frag-df21726c) · `src/Lib/CM/ConjugateCurve.lean`
 - [`rescale_thetaQuotient_of_conj_isogeny`](../../../CM/ConjugateCurve.lean/18-rescale_thetaQuotient_of_conj_isogeny.md#frag-bfcd411c) · `src/Lib/CM/ConjugateCurve.lean`
 - [`one_lt_norm_quadGen`](../../../CM/ConjugateCurve.lean/19-one_lt_norm_quadGen.md#frag-b7cef0a4) · `src/Lib/CM/ConjugateCurve.lean`
-- [`twistedTranslate_add_self_apply_neg`](../../../CM/ConjugateCurve.lean/21-taylorAtZero_monomialSection_eq_taylorVia-and-2-more.md#frag-418ef6da) · `src/Lib/CM/ConjugateCurve.lean`
+- [`twistedTranslate_add_self_apply_neg`, `taylorAtZero_monomialSection_eq_taylorVia`, `taylorAtZero_theta_eq_taylorVia`](../../../CM/ConjugateCurve.lean/21-taylorAtZero_monomialSection_eq_taylorVia-and-2-more.md#frag-418ef6da) · `src/Lib/CM/ConjugateCurve.lean`
 - [`mul_t_sub_t_mem`](../../../CM/FiniteLattices.lean/04-mul_t_sub_t_mem.md#frag-f90f9570) · `src/Lib/CM/FiniteLattices.lean`
 - [commands](../../../CM/FormalGroup/FormalParameter.lean/01-imports.md#frag-0d81fa98) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
 - [`reducedOrder_translatedX`](../../../CM/FormalGroup/InseparableDegree.lean/10-reducedOrder_translatedX.md#frag-41093e7f) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
@@ -141,7 +141,17 @@ content_hash: 7e62009a8dba
 - [`QuadField.exists_mk_eq_and_prod_eq_one`](../../../CM/ChowlaSelberg.lean/18-QuadField.exists_mk_eq_and_prod_eq_one.md#frag-4f9c2c65) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`CMLattice.prod_area_mul_norm_disc_galConjugate`](../../../CM/ChowlaSelberg.lean/19-CMLattice.prod_area_mul_norm_disc_galConjugate.md#frag-6adf6815) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`CMLattice.chowla_selberg`](../../../CM/ChowlaSelberg.lean/20-CMLattice.chowla_selberg.md#frag-b1fc1043) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`conj_isogeny_mul_mem_lattice`](../../../CM/ConjugateCurve.lean/10-conj_isogeny_mul_mem_lattice.md#frag-cbdd8d08) · `src/Lib/CM/ConjugateCurve.lean`
+- [`mul_t_mem_of_conj_isogeny_mul_t_mem`](../../../CM/ConjugateCurve.lean/11-mul_t_mem_of_conj_isogeny_mul_t_mem.md#frag-e8c2f937) · `src/Lib/CM/ConjugateCurve.lean`
+- [`exists_galConjugate_of_g₂_g₃`](../../../CM/ConjugateCurve.lean/13-exists_galConjugate_of_g2_g3.md#frag-9bd8a532) · `src/Lib/CM/ConjugateCurve.lean`
+- [`exists_galConjugate`](../../../CM/ConjugateCurve.lean/14-exists_galConjugate.md#frag-c22a55e7) · `src/Lib/CM/ConjugateCurve.lean`
+- [`galConjugate`](../../../CM/ConjugateCurve.lean/15-galConjugate.md#frag-288d0a40) · `src/Lib/CM/ConjugateCurve.lean`
+- [`galConjugate_a₁`](../../../CM/ConjugateCurve.lean/16-galConjugate_a1.md#frag-57395dab) · `src/Lib/CM/ConjugateCurve.lean`
+- [`thetaQuotient_eq_one`](../../../CM/ConjugateCurve.lean/20-thetaQuotient_eq_one.md#frag-67c2fd6a) · `src/Lib/CM/ConjugateCurve.lean`
 - [`twistedTranslate_theta_eq_of_isIntegral`](../../../CM/ConjugateCurve.lean/24-twistedTranslate_theta_eq_of_isIntegral.md#frag-848a4a57) · `src/Lib/CM/ConjugateCurve.lean`
+- [`exists_forall_apply_mul_eq_pow_mul`](../../../CM/ConjugateCurve.lean/26-exists_forall_apply_mul_eq_pow_mul.md#frag-0e9856f8) · `src/Lib/CM/ConjugateCurve.lean`
+- [`apply_mul_eq_zero_iff_of_transport`](../../../CM/ConjugateCurve.lean/27-apply_mul_eq_zero_iff_of_transport.md#frag-b02eaacc) · `src/Lib/CM/ConjugateCurve.lean`
+- [`eq_one_of_taylorVia_twistedTranslate_theta`](../../../CM/ConjugateCurve.lean/29-eq_one_of_taylorVia_twistedTranslate_theta.md#frag-f0e4eebe) · `src/Lib/CM/ConjugateCurve.lean`
 - [`exists_taylorVia_twistedTranslate_theta`](../../../CM/ConjugateCurve.lean/30-exists_taylorVia_twistedTranslate_theta.md#frag-c78887ac) · `src/Lib/CM/ConjugateCurve.lean`
 - [`IsInClass.exists_pow_four_eq_one_and_eq_scaledIdeal_mul`](../../../CM/FiniteLattices.lean/06-IsInClass.exists_pow_four_eq_one_and_eq_scaledIdeal_mul.md#frag-77eeb38c) · `src/Lib/CM/FiniteLattices.lean`
 - [`finite_range_latticeModule`](../../../CM/FiniteLattices.lean/07-finite_range_latticeModule.md#frag-ab1993e9) · `src/Lib/CM/FiniteLattices.lean`
@@ -150,6 +160,7 @@ content_hash: 7e62009a8dba
 - [`QuadField.mem_scaledIdeal`](../../../CM/GoodReduction.lean/04-QuadField.mem_scaledIdeal.md#frag-24514f21) · `src/Lib/CM/GoodReduction.lean`
 - [`QuadField.exists_eq_scaledIdeal_mul_of_mk_eq_one`](../../../CM/GoodReduction.lean/11-QuadField.exists_eq_scaledIdeal_mul_of_mk_eq_one.md#frag-afea1acf) · `src/Lib/CM/GoodReduction.lean`
 - [`CMLattice.exists_latticeModule_eq_scaledIdeal_mul`](../../../CM/GoodReduction.lean/13-CMLattice.exists_latticeModule_eq_scaledIdeal_mul.md#frag-e37c4b1b) · `src/Lib/CM/GoodReduction.lean`
+- [`QuadField.latticeEquiv`](../../../CM/GoodReduction.lean/14-QuadField.latticeEquiv.md#frag-69705fff) · `src/Lib/CM/GoodReduction.lean`
 - [`QuadField.area_eq_of_eq_scaledIdeal`](../../../CM/GoodReduction.lean/15-QuadField.area_eq_of_eq_scaledIdeal.md#frag-b3078424) · `src/Lib/CM/GoodReduction.lean`
 - [`halfIdeal`](../../../CM/GoodReduction.lean/32-halfIdeal.md#frag-76f79d31) · `src/Lib/CM/GoodReduction.lean`
 - [`mul_mem_iff_of_halfIdeal`](../../../CM/GoodReduction.lean/33-mul_mem_iff_of_halfIdeal.md#frag-3b412a5e) · `src/Lib/CM/GoodReduction.lean`

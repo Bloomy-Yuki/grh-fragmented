@@ -101,7 +101,7 @@ lemma card_Y_le {j : ℕ} (hj : j ≤ D.m) : Fintype.card (D.Y j) ≤ D.n D.m :=
   have h_card : Fintype.card (D.Y j) = D.r + j * D.t := by simp [← D.card_rowIndex]
   grind [n, D.r_add_one, Nat.mul_le_mul_right D.t hj]
 ```
-<sub>`frag:ec59cffa` · L581–584 · uses [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`card_rowIndex`](../LabelsAndIndexTypes.lean/19-card_rowIndex.md#frag-36f3a5f8), [`r_add_one`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-7f5f3d10)</sub>
+<sub>`frag:ec59cffa` · L581–584 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`card_rowIndex`](../LabelsAndIndexTypes.lean/19-card_rowIndex.md#frag-36f3a5f8), [`r_add_one`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-7f5f3d10)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

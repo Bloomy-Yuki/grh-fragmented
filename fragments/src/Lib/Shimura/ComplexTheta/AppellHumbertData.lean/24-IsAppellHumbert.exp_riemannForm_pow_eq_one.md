@@ -37,10 +37,14 @@ content_hash: 130eafa9ed70
 **Source:** [`src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean` L401–415](../../../../../../src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean#L401-L415) · **File overview:** [AppellHumbertData.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)
 - [`IsAppellHumbert.le_dualLattice`](23-IsAppellHumbert.le_dualLattice.md#frag-3ff687e4)
+- [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806)
 
 **Used by:**
+- [`norm_torsionValue_twistedTranslate`](../../../CM/Integrality/TorsionValues.lean/13-norm_torsionValue_twistedTranslate.md#frag-01020db9) · `src/Lib/CM/Integrality/TorsionValues.lean`
 - [`_root_.New.IsAppellHumbert.valuation_exp_riemannForm`](../../GoodReduction/TorsionSizes.lean/06-_root_.New.IsAppellHumbert.valuation_exp_riemannForm.md#frag-9db8c63e) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`mul_shift_mem_sizes`](../../GoodReduction/TorsionSizes.lean/09-mul_shift_mem_sizes.md#frag-e14e6ef0) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 <!-- /frag:links -->
 
 <a id="frag-51b55bb1"></a>
@@ -58,7 +62,7 @@ lemma IsAppellHumbert.exp_riemannForm_pow_eq_one {n m : ℕ} {b : V} (hna : n �
     (hmb : m • b ∈ L) :
     exp (π * I * B.riemannForm a b) ^ (2 * n * m) = 1 := by
 ```
-<sub>`frag:51b55bb1` · L401–405</sub>
+<sub>`frag:51b55bb1` · L401–405 · uses [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +91,7 @@ TODO(agent): one line saying what this block is.
   push_cast
   linear_combination (2 * π * I) * h_int
 ```
-<sub>`frag:3e280e36` · L407–415 · uses [`IsAppellHumbert.le_dualLattice`](23-IsAppellHumbert.le_dualLattice.md#frag-3ff687e4)</sub>
+<sub>`frag:3e280e36` · L407–415 · uses [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert.le_dualLattice`](23-IsAppellHumbert.le_dualLattice.md#frag-3ff687e4), [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

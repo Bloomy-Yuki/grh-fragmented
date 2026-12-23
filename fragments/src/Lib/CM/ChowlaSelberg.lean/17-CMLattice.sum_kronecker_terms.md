@@ -40,6 +40,8 @@ content_hash: 28f6d9b1e8b1
 - [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`QuadField.scaledIdeal`](../GoodReduction.lean/03-QuadField.scaledIdeal.md#frag-333f8d6b) · `src/Lib/CM/GoodReduction.lean`
 - [`chowlaSelbergConst`, `entireL`, `quadTwist`](../../General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-6306059c) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
+- [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20) · `src/Lib/CM/GoodReduction.lean`
+- [`PeriodPair.area`](../Sigma/Basic.lean/03-PeriodPair.area-and-2-more.md#frag-2a588ca5) · `src/Lib/CM/Sigma/Basic.lean`
 - [`New.kronecker_limit`](../KroneckerLimit.lean/22-New.kronecker_limit.md#frag-9f0a0fd0) · `src/Lib/CM/KroneckerLimit.lean`
 - [`CMLattice.riemannZeta₁_mul_entireL_eq_sum`](16-CMLattice.riemannZeta1_mul_entireL_eq_sum.md#frag-24f6f12c)
 - [`disc_eq`](../Sigma/ThetaSections.lean/12-g3_eq-and-4-more.md#frag-c5e3cc81) · `src/Lib/CM/Sigma/ThetaSections.lean`
@@ -73,7 +75,7 @@ lemma CMLattice.sum_kronecker_terms {E : ClassGroup (𝓞 (QuadField d)) → CML
           Real.log ‖(E c).a₁ ^ 4 - 64‖ / 6) =
       classNumber (QuadField d) * (2 * eulerMascheroniConstant - chowlaSelbergConst d) := by
 ```
-<sub>`frag:d21c586d` · L607–620 · uses [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField.scaledIdeal`](../GoodReduction.lean/03-QuadField.scaledIdeal.md#frag-333f8d6b), [`chowlaSelbergConst`](../../General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-6306059c)</sub>
+<sub>`frag:d21c586d` · L607–620 · uses [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField.scaledIdeal`](../GoodReduction.lean/03-QuadField.scaledIdeal.md#frag-333f8d6b), [`chowlaSelbergConst`](../../General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-6306059c), [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20), [`PeriodPair.area`](../Sigma/Basic.lean/03-PeriodPair.area-and-2-more.md#frag-2a588ca5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -132,7 +134,7 @@ TODO(agent): one line saying what this block is.
   field_simp [classNumber_ne_zero]
   ring
 ```
-<sub>`frag:d1e2130e` · L622–660 · uses [`New.kronecker_limit`](../KroneckerLimit.lean/22-New.kronecker_limit.md#frag-9f0a0fd0), [`entireL`](../../General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-7fc41bb9), [`quadTwist`](../../General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-e92afe68), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`CMLattice.riemannZeta₁_mul_entireL_eq_sum`](16-CMLattice.riemannZeta1_mul_entireL_eq_sum.md#frag-24f6f12c), [`disc_eq`](../Sigma/ThetaSections.lean/12-g3_eq-and-4-more.md#frag-c5e3cc81), [`analyticAt_entireL`](../../Analytic/EntireLFunction.lean/07-analyticAt_entireL.md#frag-c5aec307), [`chowlaSelbergConst`](../../General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-6306059c)</sub>
+<sub>`frag:d1e2130e` · L622–660 · uses [`New.kronecker_limit`](../KroneckerLimit.lean/22-New.kronecker_limit.md#frag-9f0a0fd0), [`entireL`](../../General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-7fc41bb9), [`quadTwist`](../../General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-e92afe68), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`CMLattice.riemannZeta₁_mul_entireL_eq_sum`](16-CMLattice.riemannZeta1_mul_entireL_eq_sum.md#frag-24f6f12c), [`disc_eq`](../Sigma/ThetaSections.lean/12-g3_eq-and-4-more.md#frag-c5e3cc81), [`analyticAt_entireL`](../../Analytic/EntireLFunction.lean/07-analyticAt_entireL.md#frag-c5aec307), [`chowlaSelbergConst`](../../General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-6306059c) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

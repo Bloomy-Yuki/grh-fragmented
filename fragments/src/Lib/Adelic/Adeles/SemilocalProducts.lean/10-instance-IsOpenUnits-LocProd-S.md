@@ -37,6 +37,7 @@ content_hash: cb36fc81d1c1
 
 **Depends on:**
 - [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -52,7 +53,7 @@ content_hash: cb36fc81d1c1
 ```lean4
 instance : IsOpenUnits (LocProd S) := ⟨Units.isOpenEmbedding_val⟩
 ```
-<sub>`frag:82062ce7` · L252–252 · uses [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb)</sub>
+<sub>`frag:82062ce7` · L252–252 · uses [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

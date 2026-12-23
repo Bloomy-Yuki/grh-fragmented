@@ -37,6 +37,8 @@ content_hash: 7943a7370cef
 
 **Depends on:**
 - [`Form`](15-formSubmodule-and-2-more.md#frag-191f786d)
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`GInf`, `G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`petersson`](06-petersson-and-1-more.md#frag-05ea89a0)
 - [`Form.petersson_eq_inner_toL2`](18-Form.petersson_eq_inner_toL2.md#frag-d94340a8)
 
@@ -64,7 +66,7 @@ instance peterssonCore : InnerProductSpace.Core ℂ (V.Form e) where
   smul_left F F' c := by simp only [Form.petersson_eq_inner_toL2, map_smul, inner_smul_left]
   definite F hF := Subtype.ext (F.isForm.eq_zero_of_petersson_self F.isForm.memLp hF)
 ```
-<sub>`frag:44fb1662` · L290–299 · uses [`Form`](15-formSubmodule-and-2-more.md#frag-191f786d), [`petersson`](06-petersson-and-1-more.md#frag-05ea89a0), [`Form.petersson_eq_inner_toL2`](18-Form.petersson_eq_inner_toL2.md#frag-d94340a8)</sub>
+<sub>`frag:44fb1662` · L290–299 · uses [`Form`](15-formSubmodule-and-2-more.md#frag-191f786d), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`petersson`](06-petersson-and-1-more.md#frag-05ea89a0), [`Form.petersson_eq_inner_toL2`](18-Form.petersson_eq_inner_toL2.md#frag-d94340a8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

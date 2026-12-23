@@ -38,6 +38,9 @@ content_hash: 20cf99f237a1
 **Depends on:**
 - [`cyclicSpan`](../../../LocalGL/Iwahori/ParahoricStructure.lean/28-cyclicSpan.md#frag-4b81bee6) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`Patching.localFormRep`, `Patching.embedAtSplit`](02-Patching.embedAtSplit-and-1-more.md#frag-27047a28)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`proIwahori`](../../../LocalGL/Iwahori/ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -99,7 +102,7 @@ instance :
   -- So it does on their span, and that component fixes `z`.
   exact (LinearMap.eqOn_span (eqOn_range.mpr (funext h_act)) hz).trans (z.prop ⟨_, hk_at⟩)
 ```
-<sub>`frag:ff5865e3` · L97–129 · uses [`cyclicSpan`](../../../LocalGL/Iwahori/ParahoricStructure.lean/28-cyclicSpan.md#frag-4b81bee6), [`Patching.localFormRep`](02-Patching.embedAtSplit-and-1-more.md#frag-27047a28), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`proIwahori`](../../../LocalGL/Iwahori/ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`reindexGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-4107d7fd), [`isOpen_proIwahori`](../../../LocalGL/Iwahori/ParahoricStructure.lean/11-isOpen_proIwahori.md#frag-835c013c), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +9 more</sub>
+<sub>`frag:ff5865e3` · L97–129 · uses [`cyclicSpan`](../../../LocalGL/Iwahori/ParahoricStructure.lean/28-cyclicSpan.md#frag-4b81bee6), [`Patching.localFormRep`](02-Patching.embedAtSplit-and-1-more.md#frag-27047a28), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`proIwahori`](../../../LocalGL/Iwahori/ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

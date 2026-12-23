@@ -48,6 +48,7 @@ content_hash: 1236be122a16
 - [`star_mem_Ô`](../../Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isOpen_intGL`, `isCompact_intGL`](08-GL_ext_evalAt-and-4-more.md#frag-d8f09272)
 - [`isOpen_Ô`, `isCompact_Ô`](../../Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-306540e6) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2) · `src/Lib/General/Topology.lean`
 - [`isClosed_U`](../../../General/Groups/CongruenceSubgroups.lean/28-isClosed_U.md#frag-f301ab7c) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
@@ -199,7 +200,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma isOpen_stdLevel : (stdLevel E n).IsOpen := (isOpen_intGL isOpen_Ô).preimage_val
 ```
-<sub>`frag:7ff2595c` · L436–436 · uses [`stdLevel`](12-stdLevel-and-6-more.md#frag-de8287b1), [`isOpen_intGL`](08-GL_ext_evalAt-and-4-more.md#frag-d8f09272), [`isOpen_Ô`](../../Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-306540e6)</sub>
+<sub>`frag:7ff2595c` · L436–436 · uses [`stdLevel`](12-stdLevel-and-6-more.md#frag-de8287b1), [`isOpen_intGL`](08-GL_ext_evalAt-and-4-more.md#frag-d8f09272), [`isOpen_Ô`](../../Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-306540e6), [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

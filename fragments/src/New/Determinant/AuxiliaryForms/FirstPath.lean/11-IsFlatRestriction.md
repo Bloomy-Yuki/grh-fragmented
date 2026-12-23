@@ -38,6 +38,8 @@ content_hash: 6b761f7f262f
 **Depends on:**
 - [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`gridLevelForms`](../PathData.lean/14-levelIndex-and-1-more.md#frag-d20fb086) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a) · `src/New/UpperBound/Objects/Rows.lean`
@@ -51,6 +53,8 @@ content_hash: 6b761f7f262f
 - [`conjForm`](../../../../Lib/Weil/Lift.lean/26-formLift-and-2-more.md#frag-cb00a0d0) · `src/Lib/Weil/Lift.lean`
 - [`gridKernel_zero_true_eq_star`](../GridFirstColumns.lean/08-gridKernel_zero_true_eq_star.md#frag-11145338) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`transposedChain`](../PathData.lean/22-transposedChain.md#frag-3664d12a) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`petersson`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 
 **Used by:**
 - [`exists_isFlatRestriction`](12-exists_isFlatRestriction.md#frag-3867b39c)
@@ -84,7 +88,7 @@ def IsFlatRestriction (g : GInf D.E (D.gridSigns true 0 0 0))
       diagonalPeriodForm ϑ zero_le g (conjForm D.gridKernel_zero_true_eq_star y)
         (D.transposedChain 1 true 0 φ)
 ```
-<sub>`frag:4fe4c903` · L338–352 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e), [`gridLevelForms`](../PathData.lean/14-levelIndex-and-1-more.md#frag-d20fb086), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) +7 more</sub>
+<sub>`frag:4fe4c903` · L338–352 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e), [`gridLevelForms`](../PathData.lean/14-levelIndex-and-1-more.md#frag-d20fb086), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -48,6 +48,8 @@ content_hash: bc888adab53f
 - [`exists_originFunctions_factorization_det_dvd`](../Edges.lean/36-exists_originFunctions_factorization_det_dvd.md#frag-a759e476) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
 - [`New.FrobeniusCycle.divisorConstant_map`](../Depth.lean/29-New.FrobeniusCycle.divisorConstant_map.md#frag-acc7c832) · `src/New/UpperBound/ElementaryDivisors/Depth.lean`
 - [`mulVec_mulVec_eq_self_of_mem_originFunctions`](../Edges.lean/37-mulVec_mulVec_eq_self_of_mem_originFunctions.md#frag-90519eee) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`deepForms`](../TwistingData.lean/07-defectConditions-and-1-more.md#frag-9813c45f) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`New.FrobeniusCycle.sum_finrank_deepForms_le`](../Depth.lean/33-New.FrobeniusCycle.sum_finrank_deepForms_le.md#frag-cb6472ca) · `src/New/UpperBound/ElementaryDivisors/Depth.lean`
 
 **Used by:**
 - [`exists_colengthDvd_range_pairingMap_mul_edgeRestriction`](45-exists_colengthDvd_range_pairingMap_mul_edgeRestriction.md#frag-3b06e852)
@@ -123,7 +125,7 @@ TODO(agent): one line saying what this block is.
       fun ψ hψ ↦ ⟨R *ᵥ ψ, T.mulVec_mulVec_eq_self_of_mem_originFunctions hR hQd hψ⟩
   exact ⟨Q, R, d, h_range, hR, hQd, hd.trans (pow_dvd_pow _ (Nat.mul_le_mul_left _ h_count))⟩
 ```
-<sub>`frag:c387b5eb` · L966–982 · uses [`map`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3), [`charP_residueField`](34-charP_residueField.md#frag-2e6bdd6c), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`depth`](../TwistingData.lean/05-P-and-9-more.md#frag-c61c75f9), [`originFunctions`](../Edges.lean/30-originFunctions.md#frag-064bd2b4), [`exists_originFunctions_factorization_det_dvd`](../Edges.lean/36-exists_originFunctions_factorization_det_dvd.md#frag-a759e476), [`New.FrobeniusCycle.divisorConstant`](../Depth.lean/28-New.FrobeniusCycle.divisorConstant.md#frag-56556e82), [`New.FrobeniusCycle.divisorConstant_map`](../Depth.lean/29-New.FrobeniusCycle.divisorConstant_map.md#frag-acc7c832) +1 more</sub>
+<sub>`frag:c387b5eb` · L966–982 · uses [`map`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3), [`charP_residueField`](34-charP_residueField.md#frag-2e6bdd6c), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`depth`](../TwistingData.lean/05-P-and-9-more.md#frag-c61c75f9), [`originFunctions`](../Edges.lean/30-originFunctions.md#frag-064bd2b4), [`exists_originFunctions_factorization_det_dvd`](../Edges.lean/36-exists_originFunctions_factorization_det_dvd.md#frag-a759e476), [`New.FrobeniusCycle.divisorConstant`](../Depth.lean/28-New.FrobeniusCycle.divisorConstant.md#frag-56556e82), [`New.FrobeniusCycle.divisorConstant_map`](../Depth.lean/29-New.FrobeniusCycle.divisorConstant_map.md#frag-acc7c832) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

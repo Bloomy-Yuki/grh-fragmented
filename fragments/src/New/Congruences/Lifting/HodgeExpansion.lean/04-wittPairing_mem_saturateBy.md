@@ -38,6 +38,8 @@ content_hash: 10531f94d237
 
 **Depends on:**
 - [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`saturateBy`](../../../../Lib/PadicHodge/Kisin/Modules.lean/02-instance-SMulCommClass-Z_-p-Ainf-WittCFlat-and-1-more.md#frag-7f333783) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`wittPairing`](02-wittPairing-and-1-more.md#frag-35113145)
@@ -68,7 +70,7 @@ lemma wittPairing_mem_saturateBy {y : A.Ambient} {T : Submonoid Ainf}
   obtain ⟨r', hr', hrx⟩ := hx
   exact ⟨r * r', mul_mem hr hr', by simpa [mul_smul] using h_pair hry hrx⟩
 ```
-<sub>`frag:5e0efcb8` · L103–113 · uses [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`saturateBy`](../../../../Lib/PadicHodge/Kisin/Modules.lean/02-instance-SMulCommClass-Z_-p-Ainf-WittCFlat-and-1-more.md#frag-7f333783), [`wittPairing`](02-wittPairing-and-1-more.md#frag-35113145)</sub>
+<sub>`frag:5e0efcb8` · L103–113 · uses [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`saturateBy`](../../../../Lib/PadicHodge/Kisin/Modules.lean/02-instance-SMulCommClass-Z_-p-Ainf-WittCFlat-and-1-more.md#frag-7f333783), [`wittPairing`](02-wittPairing-and-1-more.md#frag-35113145)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

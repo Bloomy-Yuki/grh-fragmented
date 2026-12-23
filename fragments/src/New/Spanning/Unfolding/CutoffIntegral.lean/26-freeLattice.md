@@ -37,6 +37,8 @@ content_hash: ff76a10eb38c
 
 **Depends on:**
 - [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`classLattice`](../../../../Lib/Shimura/Uniformisation/AdelicFrames.lean/17-classLattice.md#frag-8b652a7f) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
@@ -68,7 +70,7 @@ noncomputable def freeLattice (c : S.Classes) (a : Fin 𝔰.ϱ) :
   (Variety.classLattice (freeBlock c a)⁻¹ ⊥
     (ContinuousLinearEquiv.smulLeft (isUnit_basisScale_ratio S a).unit)).toAddSubmonoid
 ```
-<sub>`frag:4e8207fe` · L555–562 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`classLattice`](../../../../Lib/Shimura/Uniformisation/AdelicFrames.lean/17-classLattice.md#frag-8b652a7f), [`freeBlock`](23-freeBlock.md#frag-f5705241), [`isUnit_basisScale_ratio`](25-isUnit_basisScale_ratio.md#frag-7c61258a)</sub>
+<sub>`frag:4e8207fe` · L555–562 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`classLattice`](../../../../Lib/Shimura/Uniformisation/AdelicFrames.lean/17-classLattice.md#frag-8b652a7f), [`freeBlock`](23-freeBlock.md#frag-f5705241), [`isUnit_basisScale_ratio`](25-isUnit_basisScale_ratio.md#frag-7c61258a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

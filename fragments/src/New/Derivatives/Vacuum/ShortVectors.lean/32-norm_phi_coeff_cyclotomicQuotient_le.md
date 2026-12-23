@@ -38,6 +38,7 @@ content_hash: 2ac8939a9cbf
 
 **Depends on:**
 - [`Φ`, `E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`cyclotomicQuotient`](14-ceilLogQ1-and-2-more.md#frag-d0845233)
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`zetaInt`](../../Field/PrimeDecomposition.lean/05-zetaInt.md#frag-fa46a62f) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
@@ -63,7 +64,7 @@ any infinite place `τ`. -/
 lemma norm_phi_coeff_cyclotomicQuotient_le (τ : P.Φ s) (i : ℕ) :
     ‖Φ τ ((P.cyclotomicQuotient s).coeff i : P.E s)‖ ≤ P.q₁ s * 2 ^ P.q₀ := by
 ```
-<sub>`frag:89262523` · L681–685 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`cyclotomicQuotient`](14-ceilLogQ1-and-2-more.md#frag-d0845233), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076)</sub>
+<sub>`frag:89262523` · L681–685 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`cyclotomicQuotient`](14-ceilLogQ1-and-2-more.md#frag-d0845233), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
         gcongr
         exact (Nat.sub_le_of_le_add (by lia)).trans (P.q₁ s).totient_le
 ```
-<sub>`frag:68f5dfd0` · L687–702 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`zetaInt`](../../Field/PrimeDecomposition.lean/05-zetaInt.md#frag-fa46a62f), [`isPrimitiveRoot_zeta`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-50336869), [`cyclotomicQuotient`](14-ceilLogQ1-and-2-more.md#frag-d0845233), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`norm_coeff_cyclotomic_le`](31-norm_coeff_cyclotomic_le.md#frag-fe327327)</sub>
+<sub>`frag:68f5dfd0` · L687–702 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`zetaInt`](../../Field/PrimeDecomposition.lean/05-zetaInt.md#frag-fa46a62f), [`isPrimitiveRoot_zeta`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-50336869), [`cyclotomicQuotient`](14-ceilLogQ1-and-2-more.md#frag-d0845233), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`norm_coeff_cyclotomic_le`](31-norm_coeff_cyclotomic_le.md#frag-fe327327)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

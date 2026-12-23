@@ -40,7 +40,9 @@ content_hash: 6e4025b37dbe
 - [`dataInner_rho`, `dataInner_omega`, `dataInner_vacElem_vacElem`, `dataInner_vacElem_rho_vacElem`](17-dataInner_apply-and-8-more.md#frag-15c069d9)
 - [`dataInner_vacElem_omega_vacElem`](18-dataInner_vacElem_omega_vacElem.md#frag-b4c16f73)
 - [`θ`](42-rawTheta-and-1-more.md#frag-c3612c81)
-- [`ϱ`](12-S-and-9-more.md#frag-7b9909aa)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`ϱ`, `𝒮`](12-S-and-9-more.md#frag-7b9909aa)
+- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Rep`](../HeisenbergModel.lean/03-Rep.md#frag-1119c5ba) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
@@ -102,7 +104,7 @@ TODO(agent): one line saying what this block is.
 `V.ϱ y f` of `f` by `y` to the value `f y`. -/
 lemma theta_rho : V.θ (V.ϱ y f) = f y := by simp
 ```
-<sub>`frag:e0459b52` · L1153–1155 · uses [`θ`](42-rawTheta-and-1-more.md#frag-c3612c81), [`ϱ`](12-S-and-9-more.md#frag-7b9909aa)</sub>
+<sub>`frag:e0459b52` · L1153–1155 · uses [`θ`](42-rawTheta-and-1-more.md#frag-c3612c81), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ϱ`](12-S-and-9-more.md#frag-7b9909aa), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝒮`](12-S-and-9-more.md#frag-e09bc767)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +127,7 @@ TODO(agent): one line saying what this block is.
 lemma norm_apply_le : ‖f x‖ ≤ ‖V.θ‖ * ‖f‖ := by
   simpa [Heisenberg.Rep.norm_map] using V.θ.le_opNorm (V.ϱ x f)
 ```
-<sub>`frag:be5a5ce6` · L1158–1160 · uses [`θ`](42-rawTheta-and-1-more.md#frag-c3612c81), [`Rep`](../HeisenbergModel.lean/03-Rep.md#frag-1119c5ba), [`ϱ`](12-S-and-9-more.md#frag-7b9909aa)</sub>
+<sub>`frag:be5a5ce6` · L1158–1160 · uses [`𝒮`](12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`θ`](42-rawTheta-and-1-more.md#frag-c3612c81), [`Rep`](../HeisenbergModel.lean/03-Rep.md#frag-1119c5ba), [`ϱ`](12-S-and-9-more.md#frag-7b9909aa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

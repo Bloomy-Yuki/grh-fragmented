@@ -37,6 +37,7 @@ content_hash: 31f30747b98e
 
 **Depends on:**
 - [`New.Lift.DiagTensor`](07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c)
+- [`GroupOverGp`](../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`FrobGroup`, `FrobGroup.snd`](../Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`actionRep`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-133b77e9) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 deriving instance IsScalarTower R R' for DiagTensor ρ
 ```
-<sub>`frag:406cf8bb` · L241–241 · uses [`New.Lift.DiagTensor`](07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c)</sub>
+<sub>`frag:406cf8bb` · L241–241 · uses [`New.Lift.DiagTensor`](07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c), [`GroupOverGp`](../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +123,7 @@ instance : DistribMulAction (FrobGroup Γ) (DiagTensor ρ) :=
   .compHom (WittCFlat ⊗[ℤ_[p]] ρ)
     ((actionRep ℤ_[p] WittCFlat (.id (FrobGroup Γ))).tprod (ρ.ρ.comp FrobGroup.snd))
 ```
-<sub>`frag:385d1ac1` · L244–246 · uses [`FrobGroup`](../Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3), [`New.Lift.DiagTensor`](07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c), [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`actionRep`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-133b77e9), [`FrobGroup.snd`](../Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-354fa0c4)</sub>
+<sub>`frag:385d1ac1` · L244–246 · uses [`FrobGroup`](../Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3), [`GroupOverGp`](../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`New.Lift.DiagTensor`](07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c), [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`actionRep`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-133b77e9), [`FrobGroup.snd`](../Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-354fa0c4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -144,7 +145,7 @@ TODO(agent): one line saying what this block is.
 instance : SMulCommClass (FrobGroup Γ) ℤ_[p] (DiagTensor ρ) :=
   ⟨fun _ c x ↦ (TensorProduct.map _ _).map_smul c x⟩
 ```
-<sub>`frag:7f150363` · L249–250 · uses [`FrobGroup`](../Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3), [`New.Lift.DiagTensor`](07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c)</sub>
+<sub>`frag:7f150363` · L249–250 · uses [`FrobGroup`](../Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3), [`GroupOverGp`](../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`New.Lift.DiagTensor`](07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -167,7 +168,7 @@ TODO(agent): one line saying what this block is.
 `W(C^♭) ⊗ T'`. -/
 def map : DiagTensor ρ →ₗ[WittCFlat] DiagTensor ρ' := f.baseChange WittCFlat
 ```
-<sub>`frag:2ae263bf` · L253–255 · uses [`New.Lift.DiagTensor`](07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c), [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0)</sub>
+<sub>`frag:2ae263bf` · L253–255 · uses [`New.Lift.DiagTensor`](07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c), [`GroupOverGp`](../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -191,7 +192,7 @@ TODO(agent): one line saying what this block is.
 def pair : DiagTensor ρ →ₗ[WittCFlat] DiagTensor ρ' →ₗ[WittCFlat] DiagTensor ρ'' :=
   baseChangePairing b
 ```
-<sub>`frag:fc54f9a4` · L258–261 · uses [`New.Lift.DiagTensor`](07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c), [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`baseChangePairing`](../Crystalline/Basic.lean/23-instance-LinearOrder-Ideal-OFlat-and-1-more.md#frag-5ba4620a)</sub>
+<sub>`frag:fc54f9a4` · L258–261 · uses [`New.Lift.DiagTensor`](07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c), [`GroupOverGp`](../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`baseChangePairing`](../Crystalline/Basic.lean/23-instance-LinearOrder-Ideal-OFlat-and-1-more.md#frag-5ba4620a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -215,7 +216,7 @@ TODO(agent): one line saying what this block is.
 def mk : WittCFlat →ₗ[WittCFlat] ρ →ₗ[ℤ_[p]] DiagTensor ρ :=
   AlgebraTensorModule.mk ℤ_[p] WittCFlat WittCFlat ρ
 ```
-<sub>`frag:3546321d` · L264–267 · uses [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`New.Lift.DiagTensor`](07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c)</sub>
+<sub>`frag:3546321d` · L264–267 · uses [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`GroupOverGp`](../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`New.Lift.DiagTensor`](07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

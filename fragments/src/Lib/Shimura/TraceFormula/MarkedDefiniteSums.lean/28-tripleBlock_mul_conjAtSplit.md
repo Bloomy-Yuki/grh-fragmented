@@ -38,6 +38,7 @@ content_hash: 4d104690c525
 **Depends on:**
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`splittingRadical`](14-splittingRadical.md#frag-38779848)
 - [`localAut`](22-localAut.md#frag-9d0e056a)
 - [`tripleBlock`](25-tripleBlock.md#frag-d5721ab8)
@@ -65,7 +66,7 @@ lemma tripleBlock_mul_conjAtSplit (x : GL n (𝔸f E)) (y : GL n E) (μ : n)
     {b : GL n (LocField w₀.1)} (hb : b ∈ (splittingRadical (localAut w₀ y x)).range) :
     tripleBlock K w₀ (x * conjAtSplit w₀ b) y μ = tripleBlock K w₀ x y μ := by
 ```
-<sub>`frag:04ba2e96` · L480–484 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`splittingRadical`](14-splittingRadical.md#frag-38779848), [`localAut`](22-localAut.md#frag-9d0e056a), [`tripleBlock`](25-tripleBlock.md#frag-d5721ab8), [`conjAtSplit`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38)</sub>
+<sub>`frag:04ba2e96` · L480–484 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`splittingRadical`](14-splittingRadical.md#frag-38779848), [`localAut`](22-localAut.md#frag-9d0e056a), [`tripleBlock`](25-tripleBlock.md#frag-d5721ab8), [`conjAtSplit`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

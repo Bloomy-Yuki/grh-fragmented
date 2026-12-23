@@ -39,6 +39,7 @@ content_hash: 1b6023d92660
 **Depends on:**
 - [`G`, `stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`, `FinPlace`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`closurePart`](../../SingularForms/UnimodularCoefficients.lean/04-closureIntegers-and-1-more.md#frag-13f1673d) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
@@ -54,6 +55,7 @@ content_hash: 1b6023d92660
 - [`map_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-43c04ff2) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
 - [`adeleMatrix_ratEmbed`](../../../Adelic/Adeles/StrongApproximation.lean/03-adeleMatrix_ratEmbed.md#frag-52db25eb) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`iCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-4e96bff2) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`G.ext_adeleMatrix`](../../../Adelic/Unitary/WeakApproximation.lean/03-G.ext_adeleMatrix-and-1-more.md#frag-70066ef5) · `src/Lib/Adelic/Unitary/WeakApproximation.lean`
 - [`closurePart_radicalElement`](../../SingularForms/UnimodularCoefficients.lean/12-closurePart_radicalElement.md#frag-e85c6e48) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
@@ -85,7 +87,7 @@ lemma New.Exchange.exists_torus_mul_quasiReflection_fixes {D : G E s → ℂ}
       D (closurePart R (H.levi (a, W₀.ratEmbed (quasiReflection W₀.conjTranspose_J hJ v σ hσ))) * g)
         = D g := by
 ```
-<sub>`frag:febce35a` · L62–74 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`closurePart`](../../SingularForms/UnimodularCoefficients.lean/04-closureIntegers-and-1-more.md#frag-13f1673d), [`levi`](../../../Weil/MixedModel/IsotropicSplitting.lean/33-levi.md#frag-58054cbb), [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) +2 more</sub>
+<sub>`frag:febce35a` · L62–74 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`closurePart`](../../SingularForms/UnimodularCoefficients.lean/04-closureIntegers-and-1-more.md#frag-13f1673d), [`levi`](../../../Weil/MixedModel/IsotropicSplitting.lean/33-levi.md#frag-58054cbb) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -143,7 +145,7 @@ TODO(agent): one line saying what this block is.
     simp [u, M, closurePart_radicalElement, h_rad, mul_assoc]
   simpa [h_eq, closurePart_radicalElement, h_rad, ρ, mul_assoc] using h_fix
 ```
-<sub>`frag:7c85c5d0` · L76–113 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`quasiReflection`](../../../Adelic/Witt/WittTheorem.lean/04-quasiReflection.md#frag-8cd51e57), [`conjTranspose_J`](../../../Adelic/Unitary/GramMatrix.lean/06-isHermitian_J-and-1-more.md#frag-51c50bc2), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`stdForm_vecAtPoint`](../../../Adelic/Unitary/RationalPoints.lean/09-stdForm_vecAtPoint.md#frag-1857e15a), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +12 more</sub>
+<sub>`frag:7c85c5d0` · L76–113 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`quasiReflection`](../../../Adelic/Witt/WittTheorem.lean/04-quasiReflection.md#frag-8cd51e57), [`conjTranspose_J`](../../../Adelic/Unitary/GramMatrix.lean/06-isHermitian_J-and-1-more.md#frag-51c50bc2), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`stdForm_vecAtPoint`](../../../Adelic/Unitary/RationalPoints.lean/09-stdForm_vecAtPoint.md#frag-1857e15a) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

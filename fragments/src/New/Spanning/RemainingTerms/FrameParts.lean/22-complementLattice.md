@@ -37,6 +37,7 @@ content_hash: 0e25f70e88de
 
 **Depends on:**
 - [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -65,7 +66,7 @@ noncomputable def complementLattice (S : Filling E 𝔰) {r : ℕ} (c : S.Classe
     (y : Matrix 𝔰.κ (Fin r) E) : Submodule (Ô E) (𝔰.κ → 𝔸f E) :=
   saturatedLattice (S.gram_classCoordX₀ c) (LinearMap.ker yᴴ.mulVecLin)
 ```
-<sub>`frag:4557c5aa` · L524–530 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`saturatedLattice`](../Discriminants.lean/36-saturatedLattice.md#frag-2b7ee42c), [`gram_classCoordX₀`](../BorderedDeterminant.lean/09-gram_classCoordX0.md#frag-11a7715d)</sub>
+<sub>`frag:4557c5aa` · L524–530 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`saturatedLattice`](../Discriminants.lean/36-saturatedLattice.md#frag-2b7ee42c), [`gram_classCoordX₀`](../BorderedDeterminant.lean/09-gram_classCoordX0.md#frag-11a7715d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

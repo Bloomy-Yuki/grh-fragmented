@@ -38,12 +38,15 @@ content_hash: 127e84fef8f7
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.n`, `Shape.BesselIndex`, `Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`IsNear`, `FreeIndex`, `orthonormalPart`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658) · `src/New/Spanning/Frames/Levels.lean`
 - [`depth`, `volumeExponent`, `commonVectors`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206) · `src/New/Spanning/Frames/Levels.lean`
 - [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`floorModulus`](../Levels.lean/07-floorModulus-and-2-more.md#frag-5c3d19c5) · `src/New/Spanning/Frames/Levels.lean`
-- [`Shape.n`, `Shape.BesselIndex`, `Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsCommonBound`](../Levels.lean/06-IsCommonBound.md#frag-04394471) · `src/New/Spanning/Frames/Levels.lean`
 - [`floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -51,6 +54,7 @@ content_hash: 127e84fef8f7
 - [`IsOrthogonalBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa) · `src/New/Spanning/Frames/Lengths.lean`
 - [`weylElem_mulVec_eStar`](../QuadricVolumes.lean/18-weylElem_mulVec_eStar.md#frag-3b077435) · `src/New/Spanning/Frames/QuadricVolumes.lean`
 - [`mulVec_apply_inl_of_mem_floorGroup`](14-mulVec_apply_inl_of_mem_floorGroup.md#frag-46fded27)
+- [`IsCommonBound.depth_le`](08-IsCommonBound.depth_le.md#frag-c0087830)
 - [`congrBelow_sectionPoint_orbitPoint`](../QuadricVolumes.lean/20-congrBelow_sectionPoint_orbitPoint.md#frag-c7788bc8) · `src/New/Spanning/Frames/QuadricVolumes.lean`
 - [`measurableSet_vecsOfSize`](../Correlations.lean/17-measurableSet_vecsOfSize.md#frag-e9d2bec8) · `src/New/Spanning/Frames/Correlations.lean`
 - [`Gauge.sectionPoint_mem_vecsOfSize_of_isNear`](../QuadricVolumes.lean/22-Gauge.sectionPoint_mem_vecsOfSize_of_isNear.md#frag-9de7c06d) · `src/New/Spanning/Frames/QuadricVolumes.lean`
@@ -59,6 +63,7 @@ content_hash: 127e84fef8f7
 - [`measurable_sectionPoint`](../QuadricVolumes.lean/12-measurable_sectionPoint.md#frag-3bb611c0) · `src/New/Spanning/Frames/QuadricVolumes.lean`
 - [`lintegral_le_of_ae_imp`](../../../../Lib/General/Measure/QuadricDisintegration.lean/05-measurableEmbedding_units_val-and-5-more.md#frag-d35be35d) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`ae_mem_floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/45-ae_mem_floorUnipotent.md#frag-a04fbe5b) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`CongrBelow.orthonormalPart_conjTranspose_mulVec_eq`](../QuadricVolumes.lean/21-CongrBelow.orthonormalPart_conjTranspose_mulVec_eq.md#frag-0dca9fbd) · `src/New/Spanning/Frames/QuadricVolumes.lean`
 
 **Used by:**
 - [`lintegral_invDepthWeight_succ_le`](16-lintegral_invDepthWeight_succ_le.md#frag-bf69f77b)
@@ -85,7 +90,7 @@ lemma lintegral_depth_pow_section_le {y ν : T.G} (hp : Γ.IsHead (a + 1) p) (hx
         (fun z : T.G ↦ F.depth a z x ^ F.volumeExponent) (weylElem (a + 1) p * (n * ν) * y)
       ∂heisenbergMeasure a ≤ F.floorModulus a (p a)⁻¹ * Γ.loss ^ (10 ^ 6 * (𝔰.n * 𝔰.n)) := by
 ```
-<sub>`frag:914a6a0b` · L341–351 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658), [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`volumeExponent`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b78ea115), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221), [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0), [`floorModulus`](../Levels.lean/07-floorModulus-and-2-more.md#frag-5c3d19c5), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
+<sub>`frag:914a6a0b` · L341–351 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658), [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`volumeExponent`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b78ea115) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -161,7 +166,7 @@ TODO(agent): one line saying what this block is.
   grw [lintegral_le_of_ae_imp ae_mem_floorUnipotent h_point, h_heisenberg, h_section, floorModulus,
     mul_assoc]
 ```
-<sub>`frag:77cc934a` · L353–408 · uses [`FreeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c), [`orthonormalPart`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-52a5555e), [`IsCommonBound`](../Levels.lean/06-IsCommonBound.md#frag-04394471), [`commonVectors`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-57cc415b), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9), [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) +21 more</sub>
+<sub>`frag:77cc934a` · L353–408 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FreeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c), [`orthonormalPart`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-52a5555e), [`IsCommonBound`](../Levels.lean/06-IsCommonBound.md#frag-04394471), [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`commonVectors`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-57cc415b) +27 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

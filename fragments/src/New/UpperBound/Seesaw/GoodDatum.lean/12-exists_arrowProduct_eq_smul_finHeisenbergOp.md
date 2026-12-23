@@ -44,6 +44,7 @@ content_hash: 8e29fcd22767
 - [`selfOrConj`](../NeighbourLattice.lean/02-selfOrConj.md#frag-7aa67988) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`arrowProduct`, `flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-f41d76aa) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Weil.normNegOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`star_mem_weightedTranslations`](../NeighbourLattice.lean/05-star_mem_weightedTranslations.md#frag-3c23c4d8) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`star_normNegOne_mul_self`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/34-star_normNegOne_mul_self.md#frag-24614c66) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -83,7 +84,7 @@ lemma exists_arrowProduct_eq_smul_finHeisenbergOp {ι ι' ι'' : Type} [Fintype 
             ((V'.hom V'').finHeisenbergOp t₂ (V'.hom V'').vacElem) =
           ζ • (V'.hom (flipSum V V'')).finHeisenbergOp z (V'.hom (flipSum V V'')).vacElem := by
 ```
-<sub>`frag:4644f871` · L284–300 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`translations`](../AdmissibleCombinations.lean/06-weightedTranslations-and-1-more.md#frag-880bbbaa), [`weightedTranslations`](../AdmissibleCombinations.lean/06-weightedTranslations-and-1-more.md#frag-88f2c668), [`selfOrConj`](../NeighbourLattice.lean/02-selfOrConj.md#frag-7aa67988), [`arrowProduct`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-f41d76aa), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) +1 more</sub>
+<sub>`frag:4644f871` · L284–300 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`translations`](../AdmissibleCombinations.lean/06-weightedTranslations-and-1-more.md#frag-880bbbaa), [`weightedTranslations`](../AdmissibleCombinations.lean/06-weightedTranslations-and-1-more.md#frag-88f2c668), [`selfOrConj`](../NeighbourLattice.lean/02-selfOrConj.md#frag-7aa67988), [`arrowProduct`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-f41d76aa), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -130,7 +131,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Seesaw
 ```
-<sub>`frag:7232ba96` · L302–328 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Weil.normNegOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e), [`weightedTranslations`](../AdmissibleCombinations.lean/06-weightedTranslations-and-1-more.md#frag-88f2c668), [`selfOrConj`](../NeighbourLattice.lean/02-selfOrConj.md#frag-7aa67988), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`star_mem_weightedTranslations`](../NeighbourLattice.lean/05-star_mem_weightedTranslations.md#frag-3c23c4d8), [`star_normNegOne_mul_self`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/34-star_normNegOne_mul_self.md#frag-24614c66), [`semichar`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/08-semichar.md#frag-26368a4f) +6 more</sub>
+<sub>`frag:7232ba96` · L302–328 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Weil.normNegOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e), [`weightedTranslations`](../AdmissibleCombinations.lean/06-weightedTranslations-and-1-more.md#frag-88f2c668), [`selfOrConj`](../NeighbourLattice.lean/02-selfOrConj.md#frag-7aa67988), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`star_mem_weightedTranslations`](../NeighbourLattice.lean/05-star_mem_weightedTranslations.md#frag-3c23c4d8), [`star_normNegOne_mul_self`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/34-star_normNegOne_mul_self.md#frag-24614c66), [`semichar`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/08-semichar.md#frag-26368a4f) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

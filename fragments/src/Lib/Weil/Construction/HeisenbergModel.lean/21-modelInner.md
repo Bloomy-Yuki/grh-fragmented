@@ -37,13 +37,27 @@ content_hash: 1900dae22285
 
 **Depends on:**
 - [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)
+- [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
 - [`kernelIntegral`](20-kernelIntegral.md#frag-02823fd7)
 - [`valueAt`](19-heisenbergOp-and-2-more.md#frag-6a847983)
 - [`continuous`](17-continuous.md#frag-fca2e6c7)
 - [`norm_apply_le`](16-norm_apply_le.md#frag-99efa966)
 
 **Used by:**
+- [`dataInner`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`dataInner_apply`](../AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-0ff44059) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`summable_modelInner`](../AdelicRepresentation.lean/28-summable_modelInner.md#frag-28ef4e3e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`quotMean_eq_mul_modelInner`](../AdelicRepresentation.lean/30-quotMean_eq_mul_modelInner.md#frag-9e7d3c45) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`hasSum_modelInner`](../AdelicRepresentation.lean/31-hasSum_modelInner.md#frag-c7141ac4) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`tendsto_sum_modelInner_heisenbergOp`](../AdelicRepresentation.lean/32-tendsto_sum_modelInner_heisenbergOp.md#frag-648317e1) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`ratSum`](../AdelicRepresentation.lean/33-ratSum.md#frag-f806a92a) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`ratSum_apply`, `isRatInvariant_ratSum`](../AdelicRepresentation.lean/34-ratSum_apply-and-1-more.md#frag-168e8b5e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`exists_isThetaFunctional`](../AdelicRepresentation.lean/35-exists_isThetaFunctional.md#frag-0443393e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`exists_eq_apply_smul`](../AdelicRepresentation.lean/36-exists_eq_apply_smul.md#frag-91dd599f) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`exists_isThetaFunctional_signedSpace`](../AdelicRepresentation.lean/40-exists_isThetaFunctional_signedSpace.md#frag-c62b714d) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`IsThetaFunctional.comp`](../AdelicRepresentation.lean/41-IsThetaFunctional.comp.md#frag-057dac31) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`isThetaFunctional_rawTheta`](../AdelicRepresentation.lean/44-isThetaFunctional_rawTheta.md#frag-2788c67c) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`norm_cocycle_eq_one`](../FiniteCocycle.lean/10-norm_cocycle_eq_one.md#frag-5f09872f) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
 - [`modelInner_apply`, `conj_modelInner`](24-modelInner_apply-and-1-more.md#frag-4737a955)
 - [`modelInner_heisenbergOp`](25-modelInner_heisenbergOp.md#frag-7c5541f8)
 - [`modelInner_heisenbergOp_vacElem`](26-modelInner_heisenbergOp_vacElem.md#frag-6814432f)
@@ -58,6 +72,7 @@ content_hash: 1900dae22285
 - [`modelInner_weilRep`](../WeilOperators.lean/13-modelInner_weilRep.md#frag-c1a32771) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`conj_delta_mul_weilRep_vacElem`](../WeilOperators.lean/16-conj_delta_mul_weilRep_vacElem.md#frag-d369d9a8) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`OrthogonalSum.modelInner_tmul`](../WeilOperators.lean/26-OrthogonalSum.modelInner_tmul.md#frag-c017a811) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`fockInner`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46) · `src/Lib/Weil/Fock/Basic.lean`
 - [`dataInner_integrated`](../../MixedModel/RealTheta.lean/03-dataInner_integrated.md#frag-795261ad) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 <!-- /frag:links -->
 
@@ -75,7 +90,7 @@ conjugate-linear in the first argument. -/
 def modelInner : Model H →L⋆[ℂ] Model H →L[ℂ] ℂ :=
   kernelIntegral (starRingEnd ℂ) valueAt continuous norm_apply_le
 ```
-<sub>`frag:90af4dad` · L501–504 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`kernelIntegral`](20-kernelIntegral.md#frag-02823fd7), [`valueAt`](19-heisenbergOp-and-2-more.md#frag-6a847983), [`continuous`](17-continuous.md#frag-fca2e6c7), [`norm_apply_le`](16-norm_apply_le.md#frag-99efa966)</sub>
+<sub>`frag:90af4dad` · L501–504 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`kernelIntegral`](20-kernelIntegral.md#frag-02823fd7), [`valueAt`](19-heisenbergOp-and-2-more.md#frag-6a847983), [`continuous`](17-continuous.md#frag-fca2e6c7), [`norm_apply_le`](16-norm_apply_le.md#frag-99efa966)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

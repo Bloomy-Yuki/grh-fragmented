@@ -40,6 +40,7 @@ content_hash: 3228fac3af1a
 **Used by:**
 - [`complexPlace`](../../../DiscreteSeries/Bruhat/ComplexPlace.lean/02-complexPlace.md#frag-0b0e72b3) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 - [`instance : (volume (α`, `instance {m : Type} [Fintype m] : HasGaussianIntegral (V`](../../../DiscreteSeries/Haar/CayleyChart.lean/11-instance-volume-and-2-more.md#frag-2cb80c38) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
+- [`lintegral_gaussian_eq_one`](../../../DiscreteSeries/Haar/CayleyChart.lean/12-lintegral_gaussian_eq_one.md#frag-ab300e51) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
 - [`HasGaussianIntegral.measurePreserving`](../../../DiscreteSeries/Haar/CayleyChart.lean/13-HasGaussianIntegral.measurePreserving.md#frag-5fbe4857) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
 - [`lintegral_inv_add_rpow`](09-lintegral_inv_add_rpow.md#frag-0c289834)
 - [`instance : HasGaussianIntegral (1 / 2) fun x : ℝ ↦ x ^ 2`, `instance : HasGaussianIntegral 1 fun z : ℂ ↦ ‖z‖ ^ 2`](10-instance-HasGaussianIntegral-1-2-fun-x-R-x-2-and-1-more.md#frag-3c205774)

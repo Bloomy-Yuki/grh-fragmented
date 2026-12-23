@@ -37,6 +37,8 @@ content_hash: fb6e4ea3b52d
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`commonLink`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`linkedX₀`](03-frameSum-and-4-more.md#frag-a20f76b9)
 - [`mem_commonLink`](20-mem_commonLink.md#frag-2dca218d)
@@ -61,7 +63,7 @@ TODO(agent): one line saying what this block is.
 theorem commonLink_self (γ : S.G E) : commonLink γ γ = linkedX₀ γ :=
   Submodule.ext fun _ ↦ mem_commonLink.trans (and_iff_left rfl)
 ```
-<sub>`frag:75ba314e` · L375–377 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`commonLink`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9), [`linkedX₀`](03-frameSum-and-4-more.md#frag-a20f76b9), [`mem_commonLink`](20-mem_commonLink.md#frag-2dca218d)</sub>
+<sub>`frag:75ba314e` · L375–377 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`commonLink`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9), [`linkedX₀`](03-frameSum-and-4-more.md#frag-a20f76b9), [`mem_commonLink`](20-mem_commonLink.md#frag-2dca218d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +90,7 @@ lemma commonLink_le_linkedX₀_inf (γ γ' : S.G E) : commonLink γ γ' ≤ link
   obtain ⟨hv_mem, h_eq⟩ := mem_commonLink.1 hv
   exact ⟨hv_mem, mem_linkedX₀.2 (by rwa [← h_eq, ← mem_linkedX₀])⟩
 ```
-<sub>`frag:38f14eb5` · L380–386 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`commonLink`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9), [`linkedX₀`](03-frameSum-and-4-more.md#frag-a20f76b9), [`mem_commonLink`](20-mem_commonLink.md#frag-2dca218d), [`mem_linkedX₀`](06-mem_linkedX0-and-1-more.md#frag-1cce275e)</sub>
+<sub>`frag:38f14eb5` · L380–386 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`commonLink`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9), [`linkedX₀`](03-frameSum-and-4-more.md#frag-a20f76b9), [`mem_commonLink`](20-mem_commonLink.md#frag-2dca218d), [`mem_linkedX₀`](06-mem_linkedX0-and-1-more.md#frag-1cce275e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

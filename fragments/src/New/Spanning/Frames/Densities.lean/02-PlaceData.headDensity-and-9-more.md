@@ -57,7 +57,9 @@ content_hash: 5c9a5670a593
 
 **Depends on:**
 - [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
-- [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`Shape.Form.G`, `Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsBoundedMeasurable`](../../../../Lib/General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb) · `src/Lib/General/Measure/IdempotentKernel.lean`
 - [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -158,7 +160,7 @@ written as the `d a`-th power of a square root. -/
 def PlaceData.headDensity (_ : PlaceData ι T m) : ℝ≥0∞ :=
   ∏ a ∈ .range j, (P.modulus (p a * q a) ^ (2⁻¹ : ℝ)) ^ (𝔰.k + 1 + 2 * (𝔰.ϱ - (a + 1)))
 ```
-<sub>`frag:bf934ad1` · L63–67 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
+<sub>`frag:bf934ad1` · L63–67 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -180,7 +182,7 @@ TODO(agent): one line saying what this block is.
 /-- The correlation `⟨W x, W (d y)⟩` of two points, the second translated by `d`. -/
 @[simp] abbrev frameCorrelation (d x y : T.G) : ℂ := ⟪W x, W (d * y)⟫_ℂ
 ```
-<sub>`frag:644edf7a` · L70–71 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4)</sub>
+<sub>`frag:644edf7a` · L70–71 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -206,7 +208,7 @@ structure Place.IsBessel (η : Aˣ) : Prop extends IsBoundedMeasurable W where
   ψ(η · `simpleRootSum u`). -/
   map_unipotent_mul : ∀ u ∈ T.besselU, ∀ x : T.G, W (u * x) = ψ (η * simpleRootSum u) • W x
 ```
-<sub>`frag:e70c9edc` · L74–79 · uses [`IsBoundedMeasurable`](../../../../Lib/General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb), [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02)</sub>
+<sub>`frag:e70c9edc` · L74–79 · uses [`IsBoundedMeasurable`](../../../../Lib/General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5), [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -231,7 +233,7 @@ structure PlaceData.IsCut : Prop extends P.IsBessel W F.levelUnit⁻¹ where
   /-- W vanishes off the translates of the box `F.boxSet` by the Bessel unipotent group. -/
   exists_mul_mem_box : ∀ {x : T.G}, W x ≠ 0 → ∃ u ∈ T.besselU, u * x ∈ F.boxSet
 ```
-<sub>`frag:e97cb293` · L82–86 · uses [`Place.IsBessel`](#frag-e70c9edc), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5)</sub>
+<sub>`frag:e97cb293` · L82–86 · uses [`Place.IsBessel`](#frag-e70c9edc), [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -255,7 +257,7 @@ both variables, which stands for integration over 𝖴∖G. -/
 def PlaceData.pairingNormSq : ℝ≥0∞ :=
   ∫⁻ x : T.G, ∫⁻ y : T.G, ‖⟪W x, W y⟫_ℂ‖ₑ ^ 2 ∂F.quotientMeasureFrom 0 ∂F.quotientMeasureFrom 0
 ```
-<sub>`frag:b5f2c2fa` · L89–92 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`quotientMeasureFrom`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-00e79447)</sub>
+<sub>`frag:b5f2c2fa` · L89–92 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`quotientMeasureFrom`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-00e79447), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -281,7 +283,7 @@ def PlaceData.partialCorrelationProduct (d w g : T.G) : ℂ :=
   F.partialCorrelation j (frameCorrelation W 1) g (g * x) *
     conj (F.partialCorrelation j (frameCorrelation W d) (w⁻¹ * g) (w⁻¹ * g * x))
 ```
-<sub>`frag:2869d692` · L95–100 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`partialCorrelation`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-530ae8c5), [`frameCorrelation`](#frag-644edf7a)</sub>
+<sub>`frag:2869d692` · L95–100 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`partialCorrelation`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-530ae8c5), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`frameCorrelation`](#frag-644edf7a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -309,7 +311,7 @@ def PlaceData.formIntegrand (ω : T.G → ℂ) (g : T.G) : ℂ :=
     F.partialCorrelationProduct (j + 1) W x (weylRatio j p q) (σ * weylElem j p * τ⁻¹)
       (σ * g) ∂F.floorMeasure j ∂F.floorMeasure j
 ```
-<sub>`frag:a20677fe` · L103–110 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`PlaceData.partialCorrelationProduct`](#frag-2869d692), [`weylRatio`](../Lengths.lean/03-weylRatio.md#frag-7fab4a02), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221), [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357)</sub>
+<sub>`frag:a20677fe` · L103–110 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData.partialCorrelationProduct`](#frag-2869d692), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`weylRatio`](../Lengths.lean/03-weylRatio.md#frag-7fab4a02), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221), [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -336,7 +338,7 @@ def PlaceData.floorForm (ω : T.G → ℂ) : ℂ :=
     ∫ z : T.G × T.G, F.formIntegrand j p q W z.1 ω z.2 ∂F.groupMeasure.prod
       (F.partialGroupMeasure 0 j)
 ```
-<sub>`frag:81fc16b1` · L113–119 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`PlaceData.headDensity`](#frag-bf934ad1), [`PlaceData.formIntegrand`](#frag-a20677fe), [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f), [`partialGroupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-cf4bff32)</sub>
+<sub>`frag:81fc16b1` · L113–119 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData.headDensity`](#frag-bf934ad1), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`PlaceData.formIntegrand`](#frag-a20677fe), [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f), [`partialGroupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-cf4bff32)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -361,7 +363,7 @@ of the modulus of the double integral `New.Floors.PlaceData.formIntegrand` that 
 def PlaceData.formIntegrandL1Norm (ω : T.G → ℂ) : ℝ≥0∞ :=
   ∫⁻ g : T.G, ‖F.formIntegrand j p q W x ω g‖ₑ ∂F.partialGroupMeasure 0 j
 ```
-<sub>`frag:c5c82d4d` · L122–126 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`PlaceData.formIntegrand`](#frag-a20677fe), [`partialGroupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-cf4bff32)</sub>
+<sub>`frag:c5c82d4d` · L122–126 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData.formIntegrand`](#frag-a20677fe), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`partialGroupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-cf4bff32)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -389,7 +391,7 @@ def PlaceData.formMajorant : ℝ≥0∞ :=
     F.pivotL1Norm j (frameCorrelation W (weylRatio j p q)) ((weylElem j p)⁻¹ * g)
       ((weylElem j p)⁻¹ * g * x) ∂F.partialGroupMeasure 0 j
 ```
-<sub>`frag:7e10b1a0` · L129–136 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`pivotL1Norm`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-9e393cf4), [`frameCorrelation`](#frag-644edf7a), [`weylRatio`](../Lengths.lean/03-weylRatio.md#frag-7fab4a02), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221), [`partialGroupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-cf4bff32)</sub>
+<sub>`frag:7e10b1a0` · L129–136 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`pivotL1Norm`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-9e393cf4), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`frameCorrelation`](#frag-644edf7a), [`weylRatio`](../Lengths.lean/03-weylRatio.md#frag-7fab4a02), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

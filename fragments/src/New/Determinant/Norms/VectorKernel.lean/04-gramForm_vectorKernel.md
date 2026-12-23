@@ -37,6 +37,7 @@ content_hash: 33e4436d218b
 
 **Depends on:**
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
@@ -70,7 +71,7 @@ lemma gramForm_vectorKernel (g : G E O.signs) (h : Gf E n) (ζ : WeylIndex n O.c
     gramForm ζ (O.vectorKernel g h) =
       pairTheta O.W (stdSpace E n) O.charW O.charV (O.fockDatum (star ζ)) (g, 1, h) := by
 ```
-<sub>`frag:f3e29d53` · L72–77 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`gramForm`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`vectorKernel`](03-vectorKernel.md#frag-a993023f), [`pairTheta`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +3 more</sub>
+<sub>`frag:f3e29d53` · L72–77 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`gramForm`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`vectorKernel`](03-vectorKernel.md#frag-a993023f), [`pairTheta`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +102,7 @@ TODO(agent): one line saying what this block is.
     _ = pairTheta O.W (stdSpace E n) O.charW O.charV (O.fockDatum (star ζ)) (g, 1, h) :=
         Complex.conj_conj _
 ```
-<sub>`frag:0d77b7ef` · L79–89 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`weylGramOver_posDef`](../../../../Lib/GLn/SchurModule/WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1), [`gramForm`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`vectorKernel`](03-vectorKernel.md#frag-a993023f), [`conjKernel`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-ebf2556c), [`gramForm_apply`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/03-gramForm_apply.md#frag-398246f7), [`pairTheta`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0) +4 more</sub>
+<sub>`frag:0d77b7ef` · L79–89 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`weylGramOver_posDef`](../../../../Lib/GLn/SchurModule/WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1), [`gramForm`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`vectorKernel`](03-vectorKernel.md#frag-a993023f), [`conjKernel`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-ebf2556c), [`gramForm_apply`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/03-gramForm_apply.md#frag-398246f7) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

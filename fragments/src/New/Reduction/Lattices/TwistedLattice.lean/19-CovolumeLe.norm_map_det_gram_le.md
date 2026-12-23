@@ -40,12 +40,14 @@ $$\bigl|\sigma\bigl(\det\langle\Theta_1y_i,\Theta_1y_k\rangle\bigr)\bigr|\leq e^
 
 **Depends on:**
 - [`CovolumeLe`, `conjCoord`](17-conjCoord-and-2-more.md#frag-fc4364c6)
+- [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d)
 - [`conjAut`](06-conjAut.md#frag-7022e28e)
 - [`map_inner_lift_one`](18-map_inner_lift_one.md#frag-c518ebd0)
 - [`formGram`](../../../../Lib/General/LinearAlgebra/GramDeterminant.lean/05-formGram.md#frag-0b9142ef) · `src/Lib/General/LinearAlgebra/GramDeterminant.lean`
 - [`norm_det_pairing_sq_le`](../../../../Lib/General/LinearAlgebra/GramDeterminant.lean/08-norm_det_pairing_sq_le.md#frag-98577845) · `src/Lib/General/LinearAlgebra/GramDeterminant.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`covolume_add_index_nonneg`](28-covolume_add_index_nonneg.md#frag-58f7706d)
 <!-- /frag:links -->
 
 <a id="frag-1832cc84"></a>
@@ -66,7 +68,7 @@ matrix `L.gramMatrix` of the inner product. If `y` has covolume at most `c`, tha
 lemma CovolumeLe.norm_map_det_gram_le {y : S → V} {c : ℝ} (hy : L.CovolumeLe y c) (σ : ℂ ≃+* ℂ) :
     ‖σ (gram ℂ (L.lift 1 ∘ y)).det‖ ≤ exp c := by
 ```
-<sub>`frag:1832cc84` · L320–327 · uses [`CovolumeLe`](17-conjCoord-and-2-more.md#frag-fc4364c6)</sub>
+<sub>`frag:1832cc84` · L320–327 · uses [`CovolumeLe`](17-conjCoord-and-2-more.md#frag-fc4364c6), [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ Proof by a Cauchy–Schwarz inequality for determinants.
     _ ≤ exp c * exp c := mul_le_mul (hy (conjAut σ)) (hy σ) (norm_nonneg _) (exp_nonneg c)
     _ = exp c ^ 2 := (sq _).symm
 ```
-<sub>`frag:f47d92e5` · L329–342 · uses [`conjCoord`](17-conjCoord-and-2-more.md#frag-2c191892), [`conjAut`](06-conjAut.md#frag-7022e28e), [`map_inner_lift_one`](18-map_inner_lift_one.md#frag-c518ebd0), [`formGram`](../../../../Lib/General/LinearAlgebra/GramDeterminant.lean/05-formGram.md#frag-0b9142ef), [`norm_det_pairing_sq_le`](../../../../Lib/General/LinearAlgebra/GramDeterminant.lean/08-norm_det_pairing_sq_le.md#frag-98577845)</sub>
+<sub>`frag:f47d92e5` · L329–342 · uses [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d), [`conjCoord`](17-conjCoord-and-2-more.md#frag-2c191892), [`conjAut`](06-conjAut.md#frag-7022e28e), [`map_inner_lift_one`](18-map_inner_lift_one.md#frag-c518ebd0), [`formGram`](../../../../Lib/General/LinearAlgebra/GramDeterminant.lean/05-formGram.md#frag-0b9142ef), [`norm_det_pairing_sq_le`](../../../../Lib/General/LinearAlgebra/GramDeterminant.lean/08-norm_det_pairing_sq_le.md#frag-98577845)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

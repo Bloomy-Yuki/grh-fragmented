@@ -38,6 +38,7 @@ content_hash: 120b5731fc41
 **Depends on:**
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`natCast_notMem_sq`](../PrimeDecomposition.lean/43-natCast_notMem_sq.md#frag-5dff7fb8) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`not_dvd_q₁_mul_d_of_modEq_one`](../PrimeDecomposition.lean/53-q_eq_pow_lcm_of_inert-and-3-more.md#frag-1f3f6124) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
@@ -67,7 +68,7 @@ lemma star_mem_iff_notMem {w : FinPlace (P.E s)} (hp_mod : p ≡ 1 [MOD P.q₁ s
     (h_norm : a * star a = p * c) (h_coprime : p.Coprime c) :
     star a ∈ w.asIdeal ↔ a ∉ w.asIdeal := by
 ```
-<sub>`frag:329b160d` · L77–84 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076)</sub>
+<sub>`frag:329b160d` · L77–84 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
   · exact natCast_notMem_sq hp_mem (not_dvd_q₁_mul_d_of_modEq_one hp_mod) hp_sq
   · exact w.isPrime.notMem_of_isCoprime_of_mem h_coprime.cast hp_mem hc_mem
 ```
-<sub>`frag:6d4313a0` · L86–93 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`natCast_notMem_sq`](../PrimeDecomposition.lean/43-natCast_notMem_sq.md#frag-5dff7fb8), [`not_dvd_q₁_mul_d_of_modEq_one`](../PrimeDecomposition.lean/53-q_eq_pow_lcm_of_inert-and-3-more.md#frag-1f3f6124)</sub>
+<sub>`frag:6d4313a0` · L86–93 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`natCast_notMem_sq`](../PrimeDecomposition.lean/43-natCast_notMem_sq.md#frag-5dff7fb8), [`not_dvd_q₁_mul_d_of_modEq_one`](../PrimeDecomposition.lean/53-q_eq_pow_lcm_of_inert-and-3-more.md#frag-1f3f6124)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

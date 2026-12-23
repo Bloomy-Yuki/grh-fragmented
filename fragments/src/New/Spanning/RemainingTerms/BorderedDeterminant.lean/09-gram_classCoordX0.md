@@ -37,7 +37,9 @@ content_hash: c4f31b662847
 
 **Depends on:**
 - [`classCoordX₀`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ee659e8a) · `src/New/Spanning/Unfolding/Terms.lean`
-- [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Classes`, `latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`classCoord_eq_fromBlocks`](07-classCoord_eq_fromBlocks.md#frag-ff874342)
 - [`Shape.indexX₀`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -78,7 +80,7 @@ lemma gram_classCoordX₀ : (S.classCoordX₀ c)ᴴ * S.latticeMiddle (𝔸f E) 
   simpa [classCoord_eq_fromBlocks, splitGram, fromBlocks_conjTranspose, fromBlocks_multiply] using!
     congrArg (submatrix · 𝔰.indexX₀ 𝔰.indexX₀) (classCoord_conj_splitGram c)
 ```
-<sub>`frag:11a7715d` · L224–231 · uses [`classCoordX₀`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ee659e8a), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`classCoord_eq_fromBlocks`](07-classCoord_eq_fromBlocks.md#frag-ff874342), [`Shape.indexX₀`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c), [`classCoord_conj_splitGram`](../../Unfolding/Terms.lean/25-classCoord_conj_splitGram.md#frag-a68e1812)</sub>
+<sub>`frag:11a7715d` · L224–231 · uses [`classCoordX₀`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ee659e8a), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`classCoord_eq_fromBlocks`](07-classCoord_eq_fromBlocks.md#frag-ff874342), [`Shape.indexX₀`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

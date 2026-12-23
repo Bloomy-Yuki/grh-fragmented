@@ -37,11 +37,15 @@ content_hash: 95e7525a17a6
 **Source:** [`src/New/Congruences/Selmer/GeneralTheorem.lean` L93–102](../../../../../../src/New/Congruences/Selmer/GeneralTheorem.lean#L93-L102) · **File overview:** [GeneralTheorem.lean](README.md)
 
 **Depends on:**
+- [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ω`, `ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
+- [`StickelbergerSystem`](../StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
 - [`IsSmallTwist`](02-IsSmallTwist.md#frag-df387def)
 - [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`ellVal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
+- [`isTameGenerator_tameGenerator`](../../../../Lib/ClassField/Local/ArtinMap.lean/34-exists_isPrimitiveRoot_tameGenerator_smul_div-and-1-more.md#frag-dc9becc5) · `src/Lib/ClassField/Local/ArtinMap.lean`
 
 **Used by:**
 - [`IsSmallTwist.isAuxTwist`](../TwistingTheorem.lean/04-IsSmallTwist.isAuxTwist.md#frag-dbf4dab6) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
@@ -67,7 +71,7 @@ lemma IsSmallTwist.sum_ellVal_tameGenerator_sub_one_le {ε : ℝ≥0} {Q : Finse
     ∑ w ∈ Q ∪ Q.image star, ellVal (ψ (hA w).tameGenerator - 1) ≤ ε :=
   hψ.sum_le_of_isTameGenerator A hA _ fun w ↦ (hA w).isTameGenerator_tameGenerator
 ```
-<sub>`frag:c7e48b88` · L93–102 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsSmallTwist`](02-IsSmallTwist.md#frag-df387def), [`ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ellVal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476)</sub>
+<sub>`frag:c7e48b88` · L93–102 · uses [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`StickelbergerSystem`](../StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2), [`IsSmallTwist`](02-IsSmallTwist.md#frag-df387def), [`ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

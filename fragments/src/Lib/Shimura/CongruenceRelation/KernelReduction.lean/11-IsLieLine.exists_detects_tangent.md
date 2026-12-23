@@ -38,12 +38,15 @@ content_hash: 9b7c3a3e9663
 
 **Depends on:**
 - [`ThetaObject`, `groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`IsLieLine`](09-IsLieLine.md#frag-4058a348)
 - [`map`](../../../General/Geometry/PointsOfProperSchemes.lean/02-map.md#frag-57e53949) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
 - [`map_bijective`](../../../General/Geometry/PointsOfProperSchemes.lean/04-map_bijective.md#frag-985047b4) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_detecting_tangent_vectors`](12-exists_detecting_tangent_vectors.md#frag-5024fd2b)
 <!-- /frag:links -->
 
 <a id="frag-bdf14297"></a>
@@ -74,7 +77,7 @@ lemma IsLieLine.exists_detects_tangent {R : Type} [CommRing R] [Algebra R k]
     ∃ T : S, ∀ v : S →ₐ[R] k[ε],
       (∀ a : S, (v a).fst = o a) → (v T).snd = 0 → ∀ a : S, (v a).snd = 0 := by
 ```
-<sub>`frag:bdf14297` · L430–447 · uses [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`IsLieLine`](09-IsLieLine.md#frag-4058a348)</sub>
+<sub>`frag:bdf14297` · L430–447 · uses [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`IsLieLine`](09-IsLieLine.md#frag-4058a348)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -135,7 +138,7 @@ TODO(agent): one line saying what this block is.
   rw [ha_snd, mul_eq_zero]
   exact hvT.imp_right fun h ↦ hT h a
 ```
-<sub>`frag:810429f1` · L449–489 · uses [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`map`](../../../General/Geometry/PointsOfProperSchemes.lean/02-map.md#frag-57e53949), [`map_bijective`](../../../General/Geometry/PointsOfProperSchemes.lean/04-map_bijective.md#frag-985047b4)</sub>
+<sub>`frag:810429f1` · L449–489 · uses [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`map`](../../../General/Geometry/PointsOfProperSchemes.lean/02-map.md#frag-57e53949), [`map_bijective`](../../../General/Geometry/PointsOfProperSchemes.lean/04-map_bijective.md#frag-985047b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 92bd22f7f651
 
 **Depends on:**
 - [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc)
+- [`FinPlace`, `𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`polarResidue`](05-polarResidue-and-1-more.md#frag-7f905c55)
 - [`IsNeighbourVector.polarResidue_ne_zero`](13-IsNeighbourVector.polarResidue_ne_zero.md#frag-9cb0dc32)
@@ -60,7 +61,7 @@ noncomputable def IsNeighbourVector.line (hx : IsNeighbourVector w x) :
     Projectivization (ResField w) (n → ResField w) :=
   Projectivization.mk (ResField w) (fun j : n ↦ polarResidue (x j w)) hx.polarResidue_ne_zero
 ```
-<sub>`frag:de877639` · L299–302 · uses [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc), [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`polarResidue`](05-polarResidue-and-1-more.md#frag-7f905c55), [`IsNeighbourVector.polarResidue_ne_zero`](13-IsNeighbourVector.polarResidue_ne_zero.md#frag-9cb0dc32)</sub>
+<sub>`frag:de877639` · L299–302 · uses [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`polarResidue`](05-polarResidue-and-1-more.md#frag-7f905c55), [`IsNeighbourVector.polarResidue_ne_zero`](13-IsNeighbourVector.polarResidue_ne_zero.md#frag-9cb0dc32)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

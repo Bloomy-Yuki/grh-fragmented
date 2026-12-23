@@ -36,6 +36,8 @@ content_hash: e32eb1538551
 **Source:** [`src/New/Spanning/Unfolding/AmplitudeSums.lean` L218–223](../../../../../../src/New/Spanning/Unfolding/AmplitudeSums.lean#L218-L223) · **File overview:** [AmplitudeSums.lean](README.md)
 
 **Depends on:**
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`scaledBesselLength`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-70d6529b) · `src/New/Spanning/Bessel/Basic.lean`
 
@@ -71,7 +73,7 @@ variable (S) in
 noncomputable def scaledBesselLengthProd (y : InfinitePlace E → 𝔰.G₁) : ℝ :=
   ∏ v : InfinitePlace E, scaledBesselLength (y v) S.b
 ```
-<sub>`frag:bebabf3e` · L218–223 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`scaledBesselLength`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-70d6529b)</sub>
+<sub>`frag:bebabf3e` · L218–223 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`scaledBesselLength`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-70d6529b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

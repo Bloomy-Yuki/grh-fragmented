@@ -38,6 +38,7 @@ content_hash: ea79f40a7886
 
 **Depends on:**
 - [`S`, `z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`BPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 
@@ -62,7 +63,7 @@ lemma exists_p_pow_mul_ev_eq_add_z_pow_mul {N : ℕ} {ev : c.S⟦X⟧ →ₐ[c.S
     ∃ s : c.S, ∃ G' : c.S⟦X⟧,
       p ^ (2 * D) * ev G = ainfToBPlus s + ainfToBPlus c.z ^ (N * D) * ev G' := by
 ```
-<sub>`frag:0b3d7b11` · L210–215 · uses [`S`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`BPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a)</sub>
+<sub>`frag:0b3d7b11` · L210–215 · uses [`S`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9), [`BPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
       (simp [pow_mul, hX, C_eq_algebraMap, Subalgebra.algebraMap_def, sub_eq_zero]
        ring) ) p ^ 2 * hs
 ```
-<sub>`frag:d76c2a16` · L217–226 · uses [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a)</sub>
+<sub>`frag:d76c2a16` · L217–226 · uses [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

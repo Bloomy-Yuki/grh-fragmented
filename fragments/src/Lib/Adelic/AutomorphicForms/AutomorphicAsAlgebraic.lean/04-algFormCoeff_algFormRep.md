@@ -39,7 +39,7 @@ content_hash: 5592e2619e50
 - [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`algFormCoeff`, `algFormRep`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-977d2b45) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`algFormCoeff`, `algFormRep`, `AlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-977d2b45) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 
 **Used by:**
 - [`toAlgForm_formRep`](13-toAlgForm_formRep.md#frag-47ad2c73)
@@ -69,7 +69,7 @@ lemma algFormCoeff_algFormRep (L : (WeylIndex n κ → ℂ) →ₗ[ℂ] ℂ) (a 
   -- The archimedean component is unchanged, and `algFormRep` translates `φ` on the right by `a`.
   simp [algFormCoeff_apply]
 ```
-<sub>`frag:38f52683` · L81–90 · uses [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`algFormCoeff`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-977d2b45), [`algFormRep`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e)</sub>
+<sub>`frag:38f52683` · L81–90 · uses [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`algFormCoeff`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-977d2b45), [`algFormRep`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`AlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: 40ffcd0a0a19
 
 **Depends on:**
 - [`ResidueGL`, `latticeStabilizer`, `GFin`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`reducedImage`, `reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`MeetsAt`](../Climbing.lean/10-MeetsAt-and-1-more.md#frag-e236684f) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`actionAt`](../Climbing.lean/05-actionAt-and-2-more.md#frag-6a6dd005) · `src/New/Spanning/Unfolding/Climbing.lean`
@@ -66,7 +68,7 @@ lemma meetsAt_of_eq_of_mem_reducedImage {s t : S.ResidueGL} (ht : t ∈ S.reduce
     {i : Fin 2} (hs : s i = t i) (w : S.chosenPlaces i) (isConj : Bool) :
     S.MeetsAt s (⟨i, w⟩, isConj) := by
 ```
-<sub>`frag:c151482d` · L275–281 · uses [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`MeetsAt`](../Climbing.lean/10-MeetsAt-and-1-more.md#frag-e236684f)</sub>
+<sub>`frag:c151482d` · L275–281 · uses [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`MeetsAt`](../Climbing.lean/10-MeetsAt-and-1-more.md#frag-e236684f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +98,7 @@ TODO(agent): one line saying what this block is.
   · simp [h_col, ← Submonoid.one_def, Matrix.one_apply]
   · simp [hj, h_col, ← ZeroMemClass.zero_def]
 ```
-<sub>`frag:44d426be` · L283–292 · uses [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`actionAt`](../Climbing.lean/05-actionAt-and-2-more.md#frag-6a6dd005), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`apply_besselFrame_zero_of_mem_besselS`](15-apply_besselFrame_zero_of_mem_besselS.md#frag-3299422e), [`actionAt_reduction`](../Climbing.lean/47-actionAt_reduction-and-3-more.md#frag-5eaad4b2)</sub>
+<sub>`frag:44d426be` · L283–292 · uses [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`actionAt`](../Climbing.lean/05-actionAt-and-2-more.md#frag-6a6dd005), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`apply_besselFrame_zero_of_mem_besselS`](15-apply_besselFrame_zero_of_mem_besselS.md#frag-3299422e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

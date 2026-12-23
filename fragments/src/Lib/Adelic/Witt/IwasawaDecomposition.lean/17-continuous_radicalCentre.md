@@ -38,6 +38,8 @@ content_hash: 6164990f17b2
 
 **Depends on:**
 - [`radicalCentre`](13-radicalCentre.md#frag-93fa8b64)
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`, `toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
@@ -58,7 +60,7 @@ lemma continuous_radicalCentre : Continuous H.radicalCentre := by
   change Continuous fun M : Matrix p p (𝔸 E) ↦ H.radicalElement 0 (-toAdele (j * 2 : E) • M)
   fun_prop
 ```
-<sub>`frag:6546e721` · L440–443 · uses [`radicalCentre`](13-radicalCentre.md#frag-93fa8b64), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
+<sub>`frag:6546e721` · L440–443 · uses [`radicalCentre`](13-radicalCentre.md#frag-93fa8b64), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

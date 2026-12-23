@@ -41,13 +41,23 @@ content_hash: 78fc6f46f034
 - [`IntegralFrame.BlockRelations`](09-IntegralFrame.BlockRelations.md#frag-72e66df9)
 
 **Used by:**
+- [`homSlice_zero_planeDatum`](../../SiegelWeil/Tower/LargeSideConstantTerm.lean/06-homSlice_zero_planeDatum.md#frag-7d13f871) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
+- [`exists_lineValue_eq`](../../SiegelWeil/Tower/LargeSideConstantTerm.lean/16-exists_lineValue_eq.md#frag-ec0781cb) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`IntegralFrame.isIntMatrix_iff_blocks`](../MixedModel/Slices.lean/21-IntegralFrame.isIntMatrix_iff_blocks.md#frag-072a32c7) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`IntegralFrame.blocks_mul_K`](../MixedModel/Slices.lean/22-IntegralFrame.blocks_mul_K.md#frag-ceee1d87) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`IntegralFrame.stdDatum_blocks`](../MixedModel/Slices.lean/23-IntegralFrame.stdDatum_blocks.md#frag-e75c9b71) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`thetaTerm_stdColDatum_eq`](../../../New/Determinant/Exchange/LargeTriple.lean/24-thetaTerm_stdColDatum_eq.md#frag-ac2e0829) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`exists_integral_thetaTerm_eq_of_periods`](../../../New/Determinant/Exchange/LargeTriple.lean/32-exists_integral_thetaTerm_eq_of_periods.md#frag-bacfd4be) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`hasIntegrableTerms_and_centreCoeff_thetaSmall_eq_zero`](../../../New/Determinant/Exchange/LargeTriple.lean/34-hasIntegrableTerms_and_centreCoeff_thetaSmall_eq_zero.md#frag-a4833dd8) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`exists_thetaLarge_eq_smul_of_isPeriodIdentity`](../../../New/Determinant/Exchange/LargeTriple.lean/36-exists_thetaLarge_eq_smul_of_isPeriodIdentity.md#frag-85b938e8) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`stdColDatum_mul_transpose_mem_schwartzBruhat`](../../../New/Determinant/Exchange/RemovingPlanes.lean/11-stdColDatum_mul_transpose_mem_schwartzBruhat.md#frag-5223d7f7) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`RowColExchangeIdentity.of_planeConstantTerm_eq`](../../../New/Determinant/Exchange/RemovingPlanes.lean/16-RowColExchangeIdentity.of_planeConstantTerm_eq.md#frag-e472cec2) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 - [`IntegralFrame.exists_stdRowDatum_eq_stdDatum`](../../../New/Determinant/Exchange/StableSpacesStandardData.lean/02-IntegralFrame.exists_stdRowDatum_eq_stdDatum.md#frag-9efa8800) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`IntegralFrame.stdColDatum_shear_of_isIntMatrix`](../../../New/Determinant/Exchange/StableSpacesStandardData.lean/06-IntegralFrame.stdColDatum_shear_of_isIntMatrix.md#frag-18aa3eeb) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`IntegralFrame.stdColDatum_mul_sub_smul`](../../../New/Determinant/Exchange/StableSpacesStandardData.lean/09-IntegralFrame.stdColDatum_mul_sub_smul.md#frag-88174e37) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing`](../../../New/Determinant/Exchange/StableSpacesStandardData.lean/10-IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing.md#frag-141a6d82) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`New.Exchange.IsEquivariantLift.shearInvariant_stdColDatum`](../../../New/Determinant/Exchange/StableSpacesStandardData.lean/18-New.Exchange.IsEquivariantLift.shearInvariant_stdColDatum.md#frag-6851c794) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`ThetaLargeVanishes.of_add_plane`](../../../New/Determinant/Exchange/VanishingDescends.lean/05-ThetaLargeVanishes.of_add_plane.md#frag-aaedd76f) · `src/New/Determinant/Exchange/VanishingDescends.lean`
 <!-- /frag:links -->
 
 <a id="frag-e9977ffe"></a>

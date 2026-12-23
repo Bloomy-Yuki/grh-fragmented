@@ -44,7 +44,7 @@ content_hash: b739ee387f7f
 - [`Grading.SpansLattice`](../AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`Weil.normNegOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`middleDoubleLift`](../EdgePairEvaluation.lean/52-middleDoubleLift.md#frag-b5d2fb36) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`liftVector`](10-liftVector-and-4-more.md#frag-4cc88ede)
+- [`LiftsNeighbours`, `liftVector`](10-liftVector-and-4-more.md#frag-bacb4550)
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`inv_xFin_flipSum_mulVec_mem_iff`](06-inv_xFin_flipSum_mulVec_mem_iff.md#frag-48ca45d8)
 - [`inv_xFin_mulVec_mem_of_spansLattice`](02-inv_xFin_mulVec_mem_of_spansLattice.md#frag-ea81081d)
@@ -90,7 +90,7 @@ lemma liftsNeighbours_middleDoubleLift {V : Space E ι ε} {V' : Space E ι' ε'
     (h_scale : (flipScale E : 𝔸f E) * u = star (normNegOne (E := E) : 𝔸f E) * δ * u'') :
     (middleDoubleLift Y Y' Y'' h_string h_card hm).LiftsNeighbours π u 1 δ := by
 ```
-<sub>`frag:11d4cdc2` · L681–706 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`HasConsecutiveStrings`](../EdgePairEvaluation.lean/42-HasConsecutiveStrings.md#frag-5d321dd4), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Grading.SpansLattice`](../AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333), [`Weil.normNegOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e), [`middleDoubleLift`](../EdgePairEvaluation.lean/52-middleDoubleLift.md#frag-b5d2fb36)</sub>
+<sub>`frag:11d4cdc2` · L681–706 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`HasConsecutiveStrings`](../EdgePairEvaluation.lean/42-HasConsecutiveStrings.md#frag-5d321dd4), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Grading.SpansLattice`](../AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333), [`Weil.normNegOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e), [`middleDoubleLift`](../EdgePairEvaluation.lean/52-middleDoubleLift.md#frag-b5d2fb36), [`LiftsNeighbours`](10-liftVector-and-4-more.md#frag-bacb4550)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

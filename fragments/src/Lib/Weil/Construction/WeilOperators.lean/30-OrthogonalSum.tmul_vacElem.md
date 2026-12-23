@@ -38,12 +38,18 @@ content_hash: e57b316869a1
 
 **Depends on:**
 - [`OrthogonalSum.tmul`](22-Rep.left-and-2-more.md#frag-e3e39053)
+- [`OrthogonalSum`](20-OrthogonalSum.md#frag-5e1c7efb)
+- [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
 - [`realBoxProd_realHeisenbergOp_vacVector`](../../../SiegelWeil/Tower/TestVector.lean/14-realBoxProd_realHeisenbergOp_vacVector.md#frag-1fd80c29) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`boxProd_vacElem`](../ProductsAndTransport.lean/07-boxProd_val-and-4-more.md#frag-91ae41bc) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
+- [`omega_integrated`](../VacuumProjections.lean/15-omega_integrated.md#frag-a081f1ce) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`dataInner_vacElem_smul_vacElem`](../VacuumProjections.lean/16-dataInner_vacElem_smul_vacElem.md#frag-9a27f460) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`OrthogonalSum.heisenbergOp_equiv_vacElem`](31-OrthogonalSum.heisenbergOp_tmul-and-1-more.md#frag-db18e129)
+- [`integral_thetaOnRealData_eq_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/13-integral_thetaOnRealData_eq_zero.md#frag-4d22b69d) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-a6e87acd"></a>
@@ -63,7 +69,7 @@ x₂) ↦ v(x₁) w(x₂) in `Model H`, takes the pair of vacua `vacElem` (e₁ 
 lemma OrthogonalSum.tmul_vacElem : S.tmul vacElem vacElem = vacElem := by
   simp [← S.vac_equiv, IsVacuum.ext_iff]
 ```
-<sub>`frag:a6e87acd` · L751–757 · uses [`OrthogonalSum.tmul`](22-Rep.left-and-2-more.md#frag-e3e39053), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696), [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a)</sub>
+<sub>`frag:a6e87acd` · L751–757 · uses [`OrthogonalSum.tmul`](22-Rep.left-and-2-more.md#frag-e3e39053), [`OrthogonalSum`](20-OrthogonalSum.md#frag-5e1c7efb), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696), [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

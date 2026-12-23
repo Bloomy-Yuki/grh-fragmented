@@ -41,6 +41,7 @@ content_hash: 9bfcbf93d0b2
 
 **Depends on:**
 - [`FrameMatrix`, `frameCols`, `dualFrameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`invCorner`](02-invCorner-and-2-more.md#frag-102c0031)
 
@@ -81,7 +82,7 @@ TODO(agent): one line saying what this block is.
 /-- For a complex number x, the (ϱ+1)×(ϱ+1) diagonal matrix diag(1, …, 1, x). -/
 def diagLast (x : ℂ) : 𝔰.FrameMatrix := diagonal (snoc 1 x)
 ```
-<sub>`frag:488d1ab5` · L84–85 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9)</sub>
+<sub>`frag:488d1ab5` · L84–85 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +109,7 @@ def sectionCoeff (Z W : 𝔰.FrameMatrix) : 𝔰.FrameMatrix :=
   diagLast (𝔰 := 𝔰) 0 - 1 -
     diagLast (𝔰 := 𝔰) 0 * W⁻¹ * (1 - diagLast (𝔰 := 𝔰) 2⁻¹) * Z⁻¹ * diagLast (𝔰 := 𝔰) 2
 ```
-<sub>`frag:a3956b9c` · L88–94 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`diagLast`](#frag-488d1ab5)</sub>
+<sub>`frag:a3956b9c` · L88–94 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`diagLast`](#frag-488d1ab5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +137,7 @@ def sectionFrame (Z W : 𝔰.FrameMatrix) : Matrix 𝔰.BesselIndex (Fin (𝔰.�
   (𝔰.frameCols * sectionCoeff Z W +
       𝔰.dualFrameCols * diagLast (𝔰 := 𝔰) (1 - invCorner Z * invCorner W).sqrt) * Z
 ```
-<sub>`frag:75e04b70` · L97–104 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`sectionCoeff`](#frag-a3956b9c), [`dualFrameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-4e11cf38), [`diagLast`](#frag-488d1ab5), [`invCorner`](02-invCorner-and-2-more.md#frag-102c0031)</sub>
+<sub>`frag:75e04b70` · L97–104 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`sectionCoeff`](#frag-a3956b9c), [`dualFrameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-4e11cf38), [`diagLast`](#frag-488d1ab5), [`invCorner`](02-invCorner-and-2-more.md#frag-102c0031)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -167,7 +168,7 @@ def sectionMatrix (Z W : 𝔰.FrameMatrix) : Matrix 𝔰.BesselIndex 𝔰.Bessel
     ((𝔰.frameCols * W⁻¹ - sectionFrame Z W * sectionCoeff W Z) *
       diagLast (𝔰 := 𝔰) (1 - invCorner Z * invCorner W).sqrt⁻¹ - 𝔰.dualFrameCols) * 𝔰.dualFrameColsᴴ
 ```
-<sub>`frag:116be9a5` · L107–117 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`sectionFrame`](#frag-75e04b70), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`sectionCoeff`](#frag-a3956b9c), [`diagLast`](#frag-488d1ab5), [`invCorner`](02-invCorner-and-2-more.md#frag-102c0031), [`dualFrameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-4e11cf38)</sub>
+<sub>`frag:116be9a5` · L107–117 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`sectionFrame`](#frag-75e04b70), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`sectionCoeff`](#frag-a3956b9c), [`diagLast`](#frag-488d1ab5), [`invCorner`](02-invCorner-and-2-more.md#frag-102c0031) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

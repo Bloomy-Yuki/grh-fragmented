@@ -36,14 +36,16 @@ content_hash: 751350cb760b
 **Source:** [`src/Lib/Cohomology/Hodge/FixedPointFormula.lean` L111–175](../../../../../../src/Lib/Cohomology/Hodge/FixedPointFormula.lean#L111-L175) · **File overview:** [FixedPointFormula.lean](README.md)
 
 **Depends on:**
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsSeparatedFunctor`, `structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-2d0b07d1) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`ConstIfCoincident`, `IsCoincidenceSet`](02-ConstIfCoincident-and-1-more.md#frag-f4930b38)
 - [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c) · `src/Lib/General/Geometry/EtaleCharts.lean`
-- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`EtaleChart.locus`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-06a2a87b) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`New.nullstellensatz_exists_le_ker`](../../../General/Algebra/MultivariatePolynomials.lean/12-New.nullstellensatz_exists_le_ker.md#frag-10c00231) · `src/Lib/General/Algebra/MultivariatePolynomials.lean`
 - [`SqZeroExt.fst`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-07f7c8cb) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`New.exists_mem_colon_of_tangent`](../../../General/Algebra/MultivariatePolynomials.lean/13-New.exists_mem_colon_of_tangent.md#frag-694e229b) · `src/Lib/General/Algebra/MultivariatePolynomials.lean`
 - [`eq_comp_structureMap_of_ker_le`](../GrothendieckSymbol.lean/02-eq_comp_structureMap_of_ker_le.md#frag-4688c093) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`EtaleChart.eq_comp_of_map_point_eq`](../../../General/Geometry/EtaleCharts.lean/07-EtaleChart.mem_locus_iff-and-2-more.md#frag-4d04ee1a) · `src/Lib/General/Geometry/EtaleCharts.lean`
 
 **Used by:**
 - [`New.Variety.exists_map_separating_class`](../../PointClass/LinearIndependence.lean/19-New.Variety.exists_map_separating_class.md#frag-f5030ddd) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
@@ -71,7 +73,7 @@ lemma exists_isCoincidenceSet (u c : W ⟶ X) [IsAlgClosed k] [hX : IsSeparatedF
       ∃ i : ι, x ∈ (a i).locus.obj K) :
     ∃ s : Finset (W.obj (CommAlgCat.of k k)), IsCoincidenceSet u c s := by
 ```
-<sub>`frag:2b06fc85` · L111–121 · uses [`IsSeparatedFunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-2d0b07d1), [`ConstIfCoincident`](02-ConstIfCoincident-and-1-more.md#frag-f4930b38), [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsCoincidenceSet`](02-ConstIfCoincident-and-1-more.md#frag-5b3313ac)</sub>
+<sub>`frag:2b06fc85` · L111–121 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsSeparatedFunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-2d0b07d1), [`ConstIfCoincident`](02-ConstIfCoincident-and-1-more.md#frag-f4930b38), [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`IsCoincidenceSet`](02-ConstIfCoincident-and-1-more.md#frag-5b3313ac), [`EtaleChart.locus`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-06a2a87b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -144,7 +146,7 @@ TODO(agent): one line saying what this block is.
       eq_comp_structureMap_of_ker_le (h_ker.trans hp_ker)
     exact ⟨_, (h_mem _).mpr ⟨i, p, hp, rfl⟩, W.map_comp_apply (ofHom (o hp)) structureMap _⟩
 ```
-<sub>`frag:6af49aeb` · L123–175 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`New.nullstellensatz_exists_le_ker`](../../../General/Algebra/MultivariatePolynomials.lean/12-New.nullstellensatz_exists_le_ker.md#frag-10c00231), [`SqZeroExt.fst`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-07f7c8cb), [`structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-f9a36040), [`New.exists_mem_colon_of_tangent`](../../../General/Algebra/MultivariatePolynomials.lean/13-New.exists_mem_colon_of_tangent.md#frag-694e229b), [`eq_comp_structureMap_of_ker_le`](../GrothendieckSymbol.lean/02-eq_comp_structureMap_of_ker_le.md#frag-4688c093)</sub>
+<sub>`frag:6af49aeb` · L123–175 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`New.nullstellensatz_exists_le_ker`](../../../General/Algebra/MultivariatePolynomials.lean/12-New.nullstellensatz_exists_le_ker.md#frag-10c00231), [`SqZeroExt.fst`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-07f7c8cb), [`structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-f9a36040), [`New.exists_mem_colon_of_tangent`](../../../General/Algebra/MultivariatePolynomials.lean/13-New.exists_mem_colon_of_tangent.md#frag-694e229b), [`eq_comp_structureMap_of_ker_le`](../GrothendieckSymbol.lean/02-eq_comp_structureMap_of_ker_le.md#frag-4688c093), [`EtaleChart.eq_comp_of_map_point_eq`](../../../General/Geometry/EtaleCharts.lean/07-EtaleChart.mem_locus_iff-and-2-more.md#frag-4d04ee1a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

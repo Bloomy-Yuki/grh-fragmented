@@ -37,13 +37,14 @@ content_hash: 766905bc0e29
 
 **Depends on:**
 - [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`LocField`, `ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78)
 - [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`lineTranslate`](24-lineHecke-and-6-more.md#frag-d226c253)
 - [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`exists_col_eq`](../LineCount.lean/06-diag_ne_zero_of_col-and-4-more.md#frag-b2121a6f) · `src/Lib/Adelic/TraceFormula/LineCount.lean`
 - [`reduceGL_surjective`](../../Unitary/CongruenceLevels.lean/05-reduceGL_surjective-and-1-more.md#frag-f03df962) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
-- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`reduceGL_mul`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-67eb90f3)
 - [`lineTranslate_eq_apply_of_col_eq_smul`](26-lineTranslate_eq_apply_of_col_eq_smul.md#frag-4e04e9fc)
 
@@ -67,7 +68,7 @@ lemma apply_lineTranslate (hy : y ∈ levelSpace ρ (lineStabilizer w i)) (hz : 
     (k : localIntGL n w) :
     ρ k.1 (lineTranslate i ρ y z) = lineTranslate i ρ y ((reduceGL k).1 *ᵥ z) := by
 ```
-<sub>`frag:8213ced9` · L563–568 · uses [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`lineTranslate`](24-lineHecke-and-6-more.md#frag-d226c253), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f)</sub>
+<sub>`frag:8213ced9` · L563–568 · uses [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`lineTranslate`](24-lineHecke-and-6-more.md#frag-d226c253), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +99,7 @@ TODO(agent): one line saying what this block is.
     lineTranslate_eq_apply_of_col_eq_smul hy h_ne h_col, Subgroup.coe_mul,
     map_mul, Module.End.mul_apply]
 ```
-<sub>`frag:63b040ad` · L570–580 · uses [`exists_col_eq`](../LineCount.lean/06-diag_ne_zero_of_col-and-4-more.md#frag-b2121a6f), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`reduceGL_surjective`](../../Unitary/CongruenceLevels.lean/05-reduceGL_surjective-and-1-more.md#frag-f03df962), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`reduceGL_mul`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-67eb90f3), [`lineTranslate_eq_apply_of_col_eq_smul`](26-lineTranslate_eq_apply_of_col_eq_smul.md#frag-4e04e9fc)</sub>
+<sub>`frag:63b040ad` · L570–580 · uses [`exists_col_eq`](../LineCount.lean/06-diag_ne_zero_of_col-and-4-more.md#frag-b2121a6f), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`reduceGL_surjective`](../../Unitary/CongruenceLevels.lean/05-reduceGL_surjective-and-1-more.md#frag-f03df962), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`reduceGL_mul`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-67eb90f3), [`lineTranslate_eq_apply_of_col_eq_smul`](26-lineTranslate_eq_apply_of_col_eq_smul.md#frag-4e04e9fc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

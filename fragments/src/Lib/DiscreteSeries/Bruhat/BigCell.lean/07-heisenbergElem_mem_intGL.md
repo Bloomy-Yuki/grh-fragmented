@@ -38,14 +38,19 @@ content_hash: ea7315e37d32
 **Depends on:**
 - [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Shape.Form.splitGram`, `eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`TraceOne`](../../../General/Measure/QuadricDisintegration.lean/02-TraceOne-and-1-more.md#frag-e9f2eb3b) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`IsStarStable`](../../../General/LinearAlgebra/IntegralLattices.lean/24-IsStarStable.md#frag-c9dfa82b) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`IsUnimodular`](../../../General/LinearAlgebra/IntegralLattices.lean/28-IsUnimodular.md#frag-980f5ac6) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
-- [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`floorOf`, `oppositeIndex`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`_root_.New.Floors.TraceOne.heisenbergElem`](../FloorMeasures.lean/02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`intVectors`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`inclMatrix_val_mulVec`](../FloorGroups.lean/26-splitGram_col-and-4-more.md#frag-9b0b168c) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
+- [`splitGram_eq_ite_oppositeIndex`](../FloorGroups.lean/07-splitGram_eq_ite_oppositeIndex.md#frag-3f3f3394) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
+- [`heisenbergElem_mulVec`](../FloorMeasures.lean/03-heisenbergElem_mulVec.md#frag-550df4d4) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`single_mem_intVectors`](../../../General/LinearAlgebra/IntegralLattices.lean/40-single_mem_intVectors-and-1-more.md#frag-3491ffb1) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`mem_intGL_of_isIntMatrix`](06-weylElem_congr-and-1-more.md#frag-c4cbc5e8)
 - [`isIntMatrix`](../../../General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-09f014f7) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
@@ -75,7 +80,7 @@ lemma heisenbergElem_mem_intGL [IsHermitianUnit T.splitGram]
       Pi.single (eStar j) 1 ∈ intVectors R 𝔰.BesselIndex) :
     (TraceOne.heisenbergElem (T := T) j v).val ∈ intGL 𝔰.BesselIndex R := by
 ```
-<sub>`frag:27025b32` · L122–132 · uses [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`TraceOne`](../../../General/Measure/QuadricDisintegration.lean/02-TraceOne-and-1-more.md#frag-e9f2eb3b), [`IsStarStable`](../../../General/LinearAlgebra/IntegralLattices.lean/24-IsStarStable.md#frag-c9dfa82b), [`IsUnimodular`](../../../General/LinearAlgebra/IntegralLattices.lean/28-IsUnimodular.md#frag-980f5ac6), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`_root_.New.Floors.TraceOne.heisenbergElem`](../FloorMeasures.lean/02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) +2 more</sub>
+<sub>`frag:27025b32` · L122–132 · uses [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`TraceOne`](../../../General/Measure/QuadricDisintegration.lean/02-TraceOne-and-1-more.md#frag-e9f2eb3b), [`IsStarStable`](../../../General/LinearAlgebra/IntegralLattices.lean/24-IsStarStable.md#frag-c9dfa82b), [`IsUnimodular`](../../../General/LinearAlgebra/IntegralLattices.lean/28-IsUnimodular.md#frag-980f5ac6), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +122,7 @@ TODO(agent): one line saying what this block is.
   exact add_mem (add_mem (he a) (mul_mem (he _) (hw a)))
     (mul_mem (sub_mem (mul_mem hμ (he _)) h_form) (single_mem_intVectors (inl j) a))
 ```
-<sub>`frag:5f1e8638` · L134–155 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`TraceOne`](../../../General/Measure/QuadricDisintegration.lean/02-TraceOne-and-1-more.md#frag-e9f2eb3b), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`intVectors`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90), [`single_mem_intVectors`](../../../General/LinearAlgebra/IntegralLattices.lean/40-single_mem_intVectors-and-1-more.md#frag-3491ffb1), [`mem_intGL_of_isIntMatrix`](06-weylElem_congr-and-1-more.md#frag-c4cbc5e8) +3 more</sub>
+<sub>`frag:5f1e8638` · L134–155 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`TraceOne`](../../../General/Measure/QuadricDisintegration.lean/02-TraceOne-and-1-more.md#frag-e9f2eb3b), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`inclMatrix_val_mulVec`](../FloorGroups.lean/26-splitGram_col-and-4-more.md#frag-9b0b168c), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

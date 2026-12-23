@@ -37,6 +37,8 @@ content_hash: c9ae796d230e
 
 **Depends on:**
 - [`piNPlaces`](28-piNPlaces.md#frag-83b44058)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`f`, `Φ`, `E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`nonempty_infinitePlace_equiv_finPlace`](../../../Derivatives/Field/WeilData.lean/06-nonempty_infinitePlace_equiv_finPlace.md#frag-22e27af1) · `src/New/Derivatives/Field/WeilData.lean`
@@ -71,7 +73,7 @@ lemma card_piNPlaces : #D.piNPlaces = D.f := by
   simpa [and_iff_left_of_imp (D.isSplitLevel_piNPlaces.natCast_level_mem _), ← mem_piNPlaces] using
     e.cardinal_eq.symm
 ```
-<sub>`frag:b255f9e2` · L671–679 · uses [`piNPlaces`](28-piNPlaces.md#frag-83b44058), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`nonempty_infinitePlace_equiv_finPlace`](../../../Derivatives/Field/WeilData.lean/06-nonempty_infinitePlace_equiv_finPlace.md#frag-22e27af1), [`N_modEq_one`](../../../Reduction/Data/LevelAndTwists.lean/14-logLevelTarget_eq_logLevelMin-and-4-more.md#frag-0e8ab02f), [`piN_mul_star_eq_N_mul_one`](../LiftChains.lean/19-card_chosenPlace-and-3-more.md#frag-f2c2e2be) +2 more</sub>
+<sub>`frag:b255f9e2` · L671–679 · uses [`piNPlaces`](28-piNPlaces.md#frag-83b44058), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`nonempty_infinitePlace_equiv_finPlace`](../../../Derivatives/Field/WeilData.lean/06-nonempty_infinitePlace_equiv_finPlace.md#frag-22e27af1) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

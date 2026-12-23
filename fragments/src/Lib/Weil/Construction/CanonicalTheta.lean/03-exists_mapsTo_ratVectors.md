@@ -38,6 +38,7 @@ content_hash: 8f3b49a8a668
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratVectors`](../AdelicRepresentation.lean/21-ratVectors.md#frag-7be325d9) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.exists_x_eq_and_ratEmbed_conj_eq`](../../../Adelic/Landherr.lean/13-Space.exists_x_eq_and_ratEmbed_conj_eq.md#frag-c701b742) · `src/Lib/Adelic/Landherr.lean`
 - [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -69,7 +70,7 @@ lemma exists_mapsTo_ratVectors : ∃ g : G E s, ∀ γ ∈ V.ratVectors, g • �
   rintro γ ⟨y, rfl⟩
   exact ⟨a *ᵥ y, by simp [hx, adeleMatrix, RingHom.map_mulVec, vecAtPoint, comp_def]⟩
 ```
-<sub>`frag:b8ad7be1` · L91–101 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ratVectors`](../AdelicRepresentation.lean/21-ratVectors.md#frag-7be325d9), [`Space.exists_x_eq_and_ratEmbed_conj_eq`](../../../Adelic/Landherr.lean/13-Space.exists_x_eq_and_ratEmbed_conj_eq.md#frag-c701b742), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35)</sub>
+<sub>`frag:b8ad7be1` · L91–101 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ratVectors`](../AdelicRepresentation.lean/21-ratVectors.md#frag-7be325d9), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.exists_x_eq_and_ratEmbed_conj_eq`](../../../Adelic/Landherr.lean/13-Space.exists_x_eq_and_ratEmbed_conj_eq.md#frag-c701b742), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

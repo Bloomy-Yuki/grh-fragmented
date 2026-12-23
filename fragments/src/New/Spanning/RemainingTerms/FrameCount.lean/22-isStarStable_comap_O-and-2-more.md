@@ -46,8 +46,8 @@ content_hash: 3338b94f233e
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`star_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`frameModulus`](21-frameModulus.md#frag-ae8b0939)
 - [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`frameModulus`](21-frameModulus.md#frag-ae8b0939)
 - [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`paddedLeading`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 
@@ -103,7 +103,7 @@ nonzero. -/
 lemma frameModulus_ne_zero (h_minor : leadingMinor Z j ≠ 0) : S.frameModulus j Z ≠ 0 := by
   simp [frameModulus, h_minor, S.levelPrime_prime_and_ne, Nat.Prime.ne_zero]
 ```
-<sub>`frag:1ed70e92` · L559–563 · uses [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`frameModulus`](21-frameModulus.md#frag-ae8b0939)</sub>
+<sub>`frag:1ed70e92` · L559–563 · uses [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameModulus`](21-frameModulus.md#frag-ae8b0939), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

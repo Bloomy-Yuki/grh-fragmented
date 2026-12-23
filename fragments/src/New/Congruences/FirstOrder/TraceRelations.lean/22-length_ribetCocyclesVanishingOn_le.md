@@ -40,7 +40,10 @@ content_hash: 7630d0475967
 - [`IsTameGeneratorFamily`, `withConjInv`](../EvenClasses.lean/02-evenClasses-and-2-more.md#frag-4b2296f7) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`AbsGal`, `placesAboveM`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 - [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`ribetCocyclesVanishingOn`](../FittingBlock.lean/07-ribetCocyclesVanishingOn.md#frag-8ee225b3) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
@@ -85,7 +88,7 @@ lemma length_ribetCocyclesVanishingOn_le [Fintype Y] (hw : IsTameGeneratorFamily
     length O (ribetCocyclesVanishingOn u T (QuotSpan (ℓ ^ m : ↑O)) (.range (withConjInv τ)) γ) ≤
       crystallineColength T u m + length O (selmerCocycles T Q m γ) := by
 ```
-<sub>`frag:0404231a` · L556–572 · uses [`IsTameGeneratorFamily`](../EvenClasses.lean/02-evenClasses-and-2-more.md#frag-4b2296f7), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`placesAboveM`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-e8697966), [`ribetCocyclesVanishingOn`](../FittingBlock.lean/07-ribetCocyclesVanishingOn.md#frag-8ee225b3) +4 more</sub>
+<sub>`frag:0404231a` · L556–572 · uses [`IsTameGeneratorFamily`](../EvenClasses.lean/02-evenClasses-and-2-more.md#frag-4b2296f7), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +128,7 @@ TODO(agent): one line saying what this block is.
   rw [← relLength_add_length_inf Z Zf]
   exact add_le_add (relLength_mono (inf_le_left.trans inf_le_left) le_rfl) (length_mono h_selmer)
 ```
-<sub>`frag:c90ea378` · L574–593 · uses [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`ribetCocyclesVanishingOn`](../FittingBlock.lean/07-ribetCocyclesVanishingOn.md#frag-8ee225b3), [`withConjInv`](../EvenClasses.lean/02-evenClasses-and-2-more.md#frag-1b4fd8e2), [`obeying`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-447829c7), [`crysRelations`](../../LocalLoss/Basic.lean/18-coefficientEmbedding-and-3-more.md#frag-77b46379), [`selmerCocycles`](../../GaloisRepresentations/SelmerHypotheses.lean/17-selmerCocycles.md#frag-9edb9a10), [`mem_ribetCocyclesVanishingOn`](../FittingBlock.lean/08-mem_ribetCocyclesVanishingOn.md#frag-6a79a4c6) +9 more</sub>
+<sub>`frag:c90ea378` · L574–593 · uses [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`ribetCocyclesVanishingOn`](../FittingBlock.lean/07-ribetCocyclesVanishingOn.md#frag-8ee225b3), [`withConjInv`](../EvenClasses.lean/02-evenClasses-and-2-more.md#frag-1b4fd8e2), [`obeying`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-447829c7) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

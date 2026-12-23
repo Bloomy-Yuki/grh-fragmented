@@ -40,6 +40,8 @@ content_hash: ae206f84085c
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G`, `frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -74,7 +76,7 @@ lemma realFrameGram_ratToInf_congr {δ : S.G E} (hδ : S.frameProducts δ = S.fr
   ext a b
   simp [hδ]
 ```
-<sub>`frag:017bb152` · L138–149 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254)</sub>
+<sub>`frag:017bb152` · L138–149 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ lemma realFrameGram_inv_mul_ratToInf {u : 𝔰.G₁} (hu : u ∈ besselU0) {δ :
   simp [← realFrameGram_ratToInf_congr hδ, realFrameGram_mul_of_mem_besselFixer, hu,
     mem_besselFixer_of_mem_besselU0]
 ```
-<sub>`frag:dbcb7599` · L152–159 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`realFrameGram_ratToInf_congr`](#frag-017bb152), [`realFrameGram_mul_of_mem_besselFixer`](../../Bessel/Basic.lean/19-realFrameGram_mul_of_mem_besselFixer.md#frag-08c6fd8c), [`mem_besselFixer_of_mem_besselU0`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/46-frameMatrix_mul_besselH-and-3-more.md#frag-19517dcb)</sub>
+<sub>`frag:dbcb7599` · L152–159 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`realFrameGram_ratToInf_congr`](#frag-017bb152) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

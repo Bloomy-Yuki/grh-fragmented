@@ -56,9 +56,11 @@ content_hash: 7ea57e6ec161
 - [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`cyclotomicPlusMod_apply`](19-cyclotomicPlusMod_apply-and-2-more.md#frag-f5d7ac69)
 - [`ofGalPlus_toGalPlus`](09-toGalPlus_ofGalPlus-and-3-more.md#frag-bc2b218e)
+- [`IsRelation`](../../../../Lib/ClassField/GreenbergWiles/Relations.lean/05-IsRelation.md#frag-56dd6625) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
 
 **Used by:**
 - [`IsKummerMap.sum_eq_zero`](36-IsKummerMap.sum_eq_zero.md#frag-bec0046a)
+- [`New.Selmer.TriangleEntry.exists_mayFollow`](../TrianglePrimes.lean/15-New.Selmer.TriangleEntry.exists_mayFollow.md#frag-f94c3e37) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-7d509434"></a>
@@ -127,7 +129,7 @@ TODO(agent): one line saying what this block is.
       show cyclotomicCharMod Ω (ℓ ^ ν) (toGalPlus E g) = cyclotomicCharMod Ω (ℓ ^ ν) g from rfl,
         pow_succ']
 ```
-<sub>`frag:5ff3ab72` · L524–552 · uses [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ofZMod`](../../../../Lib/General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b), [`toGalPlus`](04-toGalPlus.md#frag-eb5ff756), [`cyclotomicCharMod`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`cyclotomicPlusMod`](18-cyclotomicPlusMod.md#frag-a685a62e), [`toGalPlus_mem_cyclotomicKerPlus_iff`](17-toGalPlus_mem_cyclotomicKerPlus_iff.md#frag-7c83037c), [`tateTwistPlus_ρ`](21-tateTwistPlus_-and-2-more.md#frag-1a716eaf) +11 more</sub>
+<sub>`frag:5ff3ab72` · L524–552 · uses [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ofZMod`](../../../../Lib/General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b), [`toGalPlus`](04-toGalPlus.md#frag-eb5ff756), [`cyclotomicCharMod`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`cyclotomicPlusMod`](18-cyclotomicPlusMod.md#frag-a685a62e), [`toGalPlus_mem_cyclotomicKerPlus_iff`](17-toGalPlus_mem_cyclotomicKerPlus_iff.md#frag-7c83037c), [`tateTwistPlus_ρ`](21-tateTwistPlus_-and-2-more.md#frag-1a716eaf) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

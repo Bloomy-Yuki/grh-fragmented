@@ -37,9 +37,18 @@ content_hash: 37c214713ad5
 
 **Depends on:**
 - [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`weylOn`](08-weylOn.md#frag-80ae30c5)
 
 **Used by:**
+- [`frameGram_weylElem_mul`](../BigCell.lean/03-frameGram_weylElem_mul.md#frag-50faa351) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
+- [`leadingMinor_weylElem_mul`](../BigCell.lean/04-leadingMinor_weylElem_mul.md#frag-2a5d8347) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
+- [`leadingMinor_weylElem_mul_of_last_entry`](../BigCell.lean/05-leadingMinor_weylElem_mul_of_last_entry.md#frag-cd24852e) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
+- [`exists_big_cell_decomp`](../BigCell.lean/12-exists_big_cell_decomp.md#frag-828bae45) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
+- [`big_cell_column_eq`](../BigCell.lean/13-big_cell_column_eq.md#frag-364f63f5) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
+- [`big_cell_unique`](../BigCell.lean/15-big_cell_unique.md#frag-540407b7) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
+- [`big_cell_factors_mem_intGL`](../BigCell.lean/16-big_cell_factors_mem_intGL.md#frag-69ccbec9) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 - [`weylElem_succ`](33-weylElem_succ.md#frag-debe1aaf)
 - [`weylElem_update`, `commute_weylElem`, `weylElem_star`, `weylElem_left_comm`, `weylElem_inv_left_comm` …](34-weylElem_update-and-7-more.md#frag-d7338a86)
 - [`normalizedOrbitalIntegral`](../../../../New/Spanning/Bessel/Basic.lean/54-normalizedOrbitalIntegral.md#frag-53176578) · `src/New/Spanning/Bessel/Basic.lean`
@@ -104,6 +113,28 @@ content_hash: 37c214713ad5
 - [`IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le`](../../../../New/Spanning/MainTerm/EnergyEstimate.lean/14-IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le.md#frag-d3f91528) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
 - [`sum_norm_sum_cosetAmplitude_sq_le`](../../../../New/Spanning/MainTerm/EnergyEstimate.lean/15-sum_norm_sum_cosetAmplitude_sq_le.md#frag-7db2e95a) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
 - [`linkSecondMoment_isOpenElement_le`](../../../../New/Spanning/MainTerm/EnergyEstimate.lean/16-linkSecondMoment_isOpenElement_le.md#frag-f8f0d6ab) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
+- [`ratToInf_weylElem`](../../../../New/Spanning/MainTerm/FillingLevel.lean/08-ratToInf_weylElem.md#frag-a97881e8) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`ratToInf_weylElem_mul`](../../../../New/Spanning/MainTerm/FillingLevel.lean/09-ratToInf_weylElem_mul.md#frag-e49058ff) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`translateByClassReps_weylElem_mul`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/05-translateByClassReps_weylElem_mul.md#frag-55622b55) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`entry_mem_entrySet`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/07-entry_mem_entrySet.md#frag-a38fa525) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`isIntegralOff_of_mem_termsOver`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/09-isIntegralOff_of_mem_termsOver.md#frag-b8da3d9e) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`isIntegralOff_weylElem_mul`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/10-isIntegralOff_weylElem_mul.md#frag-43432c03) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`NamesLink`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/11-NamesLink.md#frag-d8499601) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`injective_bigCellTerm`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/13-injective_bigCellTerm-and-1-more.md#frag-9549321a) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`head_and_last_mem_entrySet`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/14-head_and_last_mem_entrySet.md#frag-150fe26b) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`mem_termsOfLink_bigCell`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/15-mem_termsOfLink_bigCell.md#frag-8ebb1919) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`exists_amplitudeSum_eq_sum_cosetAmplitude`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/16-exists_amplitudeSum_eq_sum_cosetAmplitude.md#frag-b03ee9ef) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`toPlaces_translateByClassReps_weylElem_mul`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/18-toPlaces_translateByClassReps_weylElem_mul.md#frag-18741751) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`hasSum_besselOrbitalIntegral_cosetAmplitude`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/25-hasSum_besselOrbitalIntegral_cosetAmplitude.md#frag-251fdc6a) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`IsFillingData.cosetAmplitude_eq_kloostermanSum_smul`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/30-IsFillingData.cosetAmplitude_eq_kloostermanSum_smul.md#frag-cbc49f0c) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`IsFillingData.scaledOrbitalIntegral_smul_eq_cosetAmplitude`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/31-IsFillingData.scaledOrbitalIntegral_smul_eq_cosetAmplitude.md#frag-b0dfcdf2) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`IsFillingData.sum_sq_norm_sum_cosetAmplitude_le_headSumNormSq`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/19-IsFillingData.sum_sq_norm_sum_cosetAmplitude_le_headSumNormS.md#frag-09af02be) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le_fiberPairing`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/20-IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le_fiberPai.md#frag-46fc0e4b) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntryDensity`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/24-IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntr.md#frag-d200321f) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`Filling.frameDisc_weylElem_mul`](../../../../New/Spanning/Unfolding/Link.lean/14-Filling.frameDisc_weylElem_mul.md#frag-2af20734) · `src/New/Spanning/Unfolding/Link.lean`
+- [`Filling.mem_link_weylElem_mul_iff`](../../../../New/Spanning/Unfolding/Link.lean/15-Filling.mem_link_weylElem_mul_iff.md#frag-7d16d608) · `src/New/Spanning/Unfolding/Link.lean`
+- [`Filling.link_weylElem_mul_eq_iff`](../../../../New/Spanning/Unfolding/Link.lean/16-Filling.link_weylElem_mul_eq_iff.md#frag-e5c4d9bb) · `src/New/Spanning/Unfolding/Link.lean`
+- [`exists_eq_mul_floorWeyl_mul_of_mem_intGL`](../BigCell.lean/10-exists_eq_mul_floorWeyl_mul_of_mem_intGL.md#frag-8bdf33ab) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 - [`cellChart`](../ComplexPlace.lean/08-cellChart-and-2-more.md#frag-d9174f4d) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 - [`floorWeyl_mem_floorGroup`](30-weylOn_apply_of_not_swapped-and-1-more.md#frag-8fefa611)
 - [`Place.weylLaw`](../FloorMeasures.lean/26-Place.weylLaw.md#frag-d806b5d4) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
@@ -125,7 +156,7 @@ TODO(agent): one line saying what this block is.
 `e*_a ↦ e_a / p̄_a` on the pairs `a < l`, fixing the other basis vectors. -/
 def weylElem (p : ℕ → Aˣ) : T.G := weylOn (· < l) (p ·)
 ```
-<sub>`frag:f246c221` · L174–176 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`weylOn`](08-weylOn.md#frag-80ae30c5)</sub>
+<sub>`frag:f246c221` · L174–176 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`weylOn`](08-weylOn.md#frag-80ae30c5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -148,7 +179,7 @@ TODO(agent): one line saying what this block is.
 basis vectors; it is `1` if `l ≥ ϱ` or `c` is not a unit. -/
 def floorWeyl (c : A) : T.G := weylOn (· = l) fun _ ↦ c
 ```
-<sub>`frag:42a98a79` · L179–181 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`weylOn`](08-weylOn.md#frag-80ae30c5)</sub>
+<sub>`frag:42a98a79` · L179–181 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`weylOn`](08-weylOn.md#frag-80ae30c5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: 38038e1caf6f
 
 **Depends on:**
 - [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720)
+- [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7)
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsLaplaceHarmonic`](20-fockLaplacian-and-4-more.md#frag-d04c8a00)
 - [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`oscRows`](18-oscRows.md#frag-c3940438)
@@ -75,7 +77,7 @@ structure IsPreJointHarmonic : Prop where
   /-- The Laplacians of the columns kill `Φ`. -/
   isLaplaceHarmonic_swap : T.swap.IsLaplaceHarmonic Φ
 ```
-<sub>`frag:c69b3405` · L377–391 · uses [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`IsLaplaceHarmonic`](20-fockLaplacian-and-4-more.md#frag-d04c8a00), [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`oscRows`](18-oscRows.md#frag-c3940438), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6)</sub>
+<sub>`frag:c69b3405` · L377–391 · uses [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsLaplaceHarmonic`](20-fockLaplacian-and-4-more.md#frag-d04c8a00), [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`oscRows`](18-oscRows.md#frag-c3940438), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,9 +37,12 @@ content_hash: c9654112f27f
 
 **Depends on:**
 - [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e) · `src/Lib/Weil/Unramified/SplitHecke.lean`
-- [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Gf`, `localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelAlgebra`](../LevelAlgebra.lean/04-levelAlgebra.md#frag-7c471df5) · `src/Lib/Adelic/TraceFormula/LevelAlgebra.lean`
 - [`offRep`, `localRep`](04-offRep-and-1-more.md#frag-dabfe93c)
+- [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`cutLevel`](02-cutLevel-and-1-more.md#frag-a7d63c3d)
 - [`offAction`](10-offAction.md#frag-9de24d9e)
@@ -77,7 +80,7 @@ lemma coe_offAction_mul_localAction_apply (hK : maxCompactAt n w ≤ K) (hJ : J 
         coe_offAction_apply]
     _ = _ := by rw [map_mul, End.mul_apply, asAlgebraHom_mapDomain, asAlgebraHom_mapDomain]
 ```
-<sub>`frag:66a249af` · L219–231 · uses [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`levelAlgebra`](../LevelAlgebra.lean/04-levelAlgebra.md#frag-7c471df5), [`offRep`](04-offRep-and-1-more.md#frag-dabfe93c), [`localRep`](04-offRep-and-1-more.md#frag-f8fb237b), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`cutLevel`](02-cutLevel-and-1-more.md#frag-a7d63c3d), [`offAction`](10-offAction.md#frag-9de24d9e) +7 more</sub>
+<sub>`frag:66a249af` · L219–231 · uses [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`levelAlgebra`](../LevelAlgebra.lean/04-levelAlgebra.md#frag-7c471df5), [`offRep`](04-offRep-and-1-more.md#frag-dabfe93c), [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

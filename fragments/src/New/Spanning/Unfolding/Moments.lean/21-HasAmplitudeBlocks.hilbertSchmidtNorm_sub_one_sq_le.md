@@ -39,9 +39,11 @@ content_hash: c93f89c3443a
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HasAmplitudeBlocks`](03-HasAmplitudeBlocks.md#frag-5e50768d)
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`ResidueGL`, `Classes`, `BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`hilbertSchmidtNorm`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-cfb0da43) · `src/New/Spanning/SecondMoment/FewTranslates.lean`
 - [`sourceDim`](../Setup.lean/17-besselFn-and-3-more.md#frag-85538693) · `src/New/Spanning/Unfolding/Setup.lean`
-- [`Classes`, `BesselCoord`, `ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`besselTranslate`](06-besselTranslate.md#frag-be111de8)
 - [`HasAmplitudeBlocks.adjoint_comp_rep_mul_right`](15-HasAmplitudeBlocks.adjoint_comp_rep_mul_right.md#frag-b9b02f7d)
@@ -82,7 +84,7 @@ theorem HasAmplitudeBlocks.hilbertSchmidtNorm_sub_one_sq_le [HasPrimitiveRoot504
     (hP : S.HasAmplitudeBlocks ρ P) :
     hilbertSchmidtNorm (P.adjoint ∘ₗ P - 1) ^ 2 ≤ S.sourceDim / S.b ^ 12 := by
 ```
-<sub>`frag:534c132b` · L496–510 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`HasAmplitudeBlocks`](03-HasAmplitudeBlocks.md#frag-5e50768d), [`hilbertSchmidtNorm`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-cfb0da43), [`sourceDim`](../Setup.lean/17-besselFn-and-3-more.md#frag-85538693)</sub>
+<sub>`frag:534c132b` · L496–510 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`HasAmplitudeBlocks`](03-HasAmplitudeBlocks.md#frag-5e50768d), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`hilbertSchmidtNorm`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-cfb0da43) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +129,7 @@ TODO(agent): one line saying what this block is.
     _ ≤ (S.b ^ 12)⁻¹ * S.identitySecondMoment :=
       hP.sum_hilbertSchmidtNorm_sub_besselTranslate_sq_le 0
 ```
-<sub>`frag:a7077044` · L512–536 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`hilbertSchmidtNorm`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-cfb0da43), [`besselTranslate`](06-besselTranslate.md#frag-be111de8), [`HasAmplitudeBlocks.adjoint_comp_rep_mul_right`](15-HasAmplitudeBlocks.adjoint_comp_rep_mul_right.md#frag-b9b02f7d), [`hilbertSchmidtNorm_besselTranslate_comp`](13-hilbertSchmidtNorm_besselTranslate_comp.md#frag-21a1b998) +5 more</sub>
+<sub>`frag:a7077044` · L512–536 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`hilbertSchmidtNorm`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-cfb0da43), [`besselTranslate`](06-besselTranslate.md#frag-be111de8) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

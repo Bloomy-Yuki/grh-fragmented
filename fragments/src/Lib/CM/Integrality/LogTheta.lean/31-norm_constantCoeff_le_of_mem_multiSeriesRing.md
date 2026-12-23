@@ -38,6 +38,7 @@ content_hash: 997ae7261516
 
 **Depends on:**
 - [`multiSeriesRing`](28-multiSeriesRing.md#frag-4926773d)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`mem_multiSeriesRing_iff`](29-mem_multiSeriesRing_iff-and-2-more.md#frag-a1949c45)
 - [`constantCoeff_subst_translatedY_subst`](30-constantCoeff_subst_translatedY_subst.md#frag-2ea626c9)
 
@@ -60,7 +61,7 @@ lemma norm_constantCoeff_le_of_mem_multiSeriesRing (hH : H ∈ C.multiSeriesRing
   rw [constantCoeff_subst_translatedY_subst, constantCoeff_map]
   exact (constantCoeff G).2
 ```
-<sub>`frag:8e8def87` · L597–601 · uses [`multiSeriesRing`](28-multiSeriesRing.md#frag-4926773d), [`mem_multiSeriesRing_iff`](29-mem_multiSeriesRing_iff-and-2-more.md#frag-a1949c45), [`constantCoeff_subst_translatedY_subst`](30-constantCoeff_subst_translatedY_subst.md#frag-2ea626c9)</sub>
+<sub>`frag:8e8def87` · L597–601 · uses [`multiSeriesRing`](28-multiSeriesRing.md#frag-4926773d), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`mem_multiSeriesRing_iff`](29-mem_multiSeriesRing_iff-and-2-more.md#frag-a1949c45), [`constantCoeff_subst_translatedY_subst`](30-constantCoeff_subst_translatedY_subst.md#frag-2ea626c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

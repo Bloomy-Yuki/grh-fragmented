@@ -38,6 +38,8 @@ content_hash: 2a02aaa98006
 
 **Depends on:**
 - [`G`, `frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -65,7 +67,7 @@ lemma conjTranspose_mul_isotropicRows_eq_neg {γ γ' : S.G E} {ξ : Matrix (Fin 
     (h_add : frameImage γ'.val.val = frameImage γ.val.val + fromRows ξ 0) :
     ξᴴ * isotropicRows (S.frameProducts γ) = -((isotropicRows (S.frameProducts γ))ᴴ * ξ) := by
 ```
-<sub>`frag:172ee5ae` · L647–653 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851)</sub>
+<sub>`frag:172ee5ae` · L647–653 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +106,7 @@ TODO(agent): one line saying what this block is.
     h_right, h_isotropic, add_zero, add_assoc, add_eq_left] at h_gram
   exact eq_neg_of_add_eq_zero_right h_gram
 ```
-<sub>`frag:a80d5b09` · L655–673 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`ratGram`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851)</sub>
+<sub>`frag:a80d5b09` · L655–673 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`ratGram`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

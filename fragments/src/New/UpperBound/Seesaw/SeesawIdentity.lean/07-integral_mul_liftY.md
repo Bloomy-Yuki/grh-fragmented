@@ -37,6 +37,8 @@ content_hash: 414e650dcc8f
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ConjFormY`, `transposedLiftY`](05-ConjFormY-and-1-more.md#frag-0ed80545)
 - [`FormY`](../../Objects/RowChain.lean/04-instance-j-N-Nonempty-D.Y-j-and-1-more.md#frag-276a9ad9) · `src/New/UpperBound/Objects/RowChain.lean`
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -50,6 +52,7 @@ content_hash: 414e650dcc8f
 - [`formLift`](../../../../Lib/Weil/Lift.lean/26-formLift-and-2-more.md#frag-f13ab5cd) · `src/Lib/Weil/Lift.lean`
 - [`thetaKernelY`](../../Objects/Rows.lean/23-LevelReductionsY-and-3-more.md#frag-9f52c575) · `src/New/UpperBound/Objects/Rows.lean`
 - [`datumY`](../../Objects/RowChain.lean/06-datumY.md#frag-c38f9e9e) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`integral_mul_formLift_swap`](../../../../Lib/Weil/Lift.lean/32-coe_formLift-and-3-more.md#frag-ff1fccca) · `src/Lib/Weil/Lift.lean`
 
 **Used by:**
 - [`integral_mul_liftY_poincareAt`](15-integral_mul_liftY_poincareAt.md#frag-ef852225)
@@ -74,7 +77,7 @@ lemma integral_mul_liftY (ϑ : D.TameChar) {j : ℕ} (hj : j < D.m) (z : D.ConjF
     ∫ h : New.G D.E (D.signsY (j + 1)), z h * liftY ϑ j f h ∂(D.spaceY (j + 1)).quotMeasure =
       ∫ g : New.G D.E (D.signsY j), transposedLiftY ϑ j z g * f g ∂(D.spaceY j).quotMeasure := by
 ```
-<sub>`frag:483d85c3` · L207–214 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`ConjFormY`](05-ConjFormY-and-1-more.md#frag-0ed80545), [`FormY`](../../Objects/RowChain.lean/04-instance-j-N-Nonempty-D.Y-j-and-1-more.md#frag-276a9ad9), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`signsY`](../../Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d), [`liftY`](../../Objects/RowChain.lean/10-liftY.md#frag-c1beda91), [`spaceY`](../../Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2) +1 more</sub>
+<sub>`frag:483d85c3` · L207–214 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ConjFormY`](05-ConjFormY-and-1-more.md#frag-0ed80545), [`FormY`](../../Objects/RowChain.lean/04-instance-j-N-Nonempty-D.Y-j-and-1-more.md#frag-276a9ad9), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`signsY`](../../Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +116,7 @@ TODO(agent): one line saying what this block is.
           formLift (thetaKernelY ϑ j).swap _ _ (datumY ϑ j) z g := rfl
       rw [h_descent, mul_comm (f g), mul_assoc]
 ```
-<sub>`frag:74ae7b31` · L216–234 · uses [`isArrow_datumY`](../../Objects/RowChain.lean/08-isArrow_datumY.md#frag-1ec83348), [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae), [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af), [`formLift`](../../../../Lib/Weil/Lift.lean/26-formLift-and-2-more.md#frag-f13ab5cd), [`thetaKernelY`](../../Objects/Rows.lean/23-LevelReductionsY-and-3-more.md#frag-9f52c575), [`datumY`](../../Objects/RowChain.lean/06-datumY.md#frag-c38f9e9e), [`spaceY`](../../Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`liftY`](../../Objects/RowChain.lean/10-liftY.md#frag-c1beda91) +1 more</sub>
+<sub>`frag:74ae7b31` · L216–234 · uses [`isArrow_datumY`](../../Objects/RowChain.lean/08-isArrow_datumY.md#frag-1ec83348), [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae), [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af), [`formLift`](../../../../Lib/Weil/Lift.lean/26-formLift-and-2-more.md#frag-f13ab5cd), [`thetaKernelY`](../../Objects/Rows.lean/23-LevelReductionsY-and-3-more.md#frag-9f52c575), [`datumY`](../../Objects/RowChain.lean/06-datumY.md#frag-c38f9e9e), [`spaceY`](../../Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: 9b409d5435f9
 
 **Depends on:**
 - [`Form`](../Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 
 **Used by:**
@@ -63,7 +65,7 @@ content_hash: 9b409d5435f9
 ```lean4
 theorem inner_eq_petersson (y y' : V.Form e) : ⟪y, y'⟫_ℂ = V.petersson y y' := rfl
 ```
-<sub>`frag:f8b839b2` · L456–456 · uses [`Form`](../Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0)</sub>
+<sub>`frag:f8b839b2` · L456–456 · uses [`Form`](../Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

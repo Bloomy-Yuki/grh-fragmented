@@ -37,6 +37,7 @@ content_hash: 4045eaaa42cf
 
 **Depends on:**
 - [`IsProfiniteRing`](../../BaseChange/Defs.lean/04-IsTameAtLevel-and-2-more.md#frag-a6251c17) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
+- [`IsProfiniteRing.of_retract`](10-IsProfiniteRing.of_retract.md#frag-2b7719ac)
 
 **Used by:**
 - [`exists_isTwistedRoot_of_charpoly_eq`](../UnitaryGroups.lean/11-exists_isTwistedRoot_of_charpoly_eq.md#frag-188ef24c) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
       exact (hL' M hM).mono fun N hN ↦ by simpa using pi_dvd_iff.mp hN k
   exact h_pi.of_retract coords.toAddMonoidHom coords.symm coords.left_inv
 ```
-<sub>`frag:2cefc636` · L219–233 · uses [`IsProfiniteRing`](../../BaseChange/Defs.lean/04-IsTameAtLevel-and-2-more.md#frag-a6251c17)</sub>
+<sub>`frag:2cefc636` · L219–233 · uses [`IsProfiniteRing`](../../BaseChange/Defs.lean/04-IsTameAtLevel-and-2-more.md#frag-a6251c17), [`IsProfiniteRing.of_retract`](10-IsProfiniteRing.of_retract.md#frag-2b7719ac)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

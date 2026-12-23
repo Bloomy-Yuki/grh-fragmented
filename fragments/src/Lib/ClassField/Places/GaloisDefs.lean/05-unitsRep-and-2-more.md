@@ -118,7 +118,7 @@ content_hash: 6d0c20241b8b
 - [`exists_ordRat_eq_intCast`](../DecompositionCompletion.lean/33-exists_ordRat_eq_intCast.md#frag-d119158f) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`cyclotomicCharMod_eq_iff_unitsRep`](../DecompositionCyclotomic.lean/10-cyclotomicCharMod_eq_iff_unitsRep.md#frag-3569614b) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`cyclotomicCharMod_eq_one_iff`](../DecompositionCyclotomic.lean/11-cyclotomicCharMod_eq_one_iff.md#frag-5de03c8e) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
-- [`map_cyclotomicCharMod_mul`](../DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-7de14097) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
+- [`map_cyclotomicCharMod_mul`, `IsFrob.mem_ker_cyclotomicCharMod_iff`](../DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-7de14097) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`IsLocalGalois.exists_ordRat_eq_intCast`](../LocalFields.lean/20-IsLocalGalois.exists_ordRat_eq_intCast.md#frag-12c3bbd2) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`artin_reciprocity_of_mem_component`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/14-artin_reciprocity_of_mem_component.md#frag-f3329d24) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`exists_apply_eq_galUnitsRep_sub`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/15-exists_apply_eq_galUnitsRep_sub.md#frag-6d45e783) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
@@ -154,6 +154,7 @@ content_hash: 6d0c20241b8b
 - [`exists_isFrob`](../DecompositionCompletion.lean/28-exists_isFrob.md#frag-0cf15049) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`decompGroup_le`](../DecompositionCompletion.lean/37-decompGroup_le.md#frag-1849d7ea) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`eq_of_pow_eq_one_of_val_sub_lt`](../DecompositionCyclotomic.lean/05-eq_of_pow_eq_one_of_val_sub_lt.md#frag-430dd901) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
+- [`IsFrob.cyclotomicCharMod_eq`](../DecompositionCyclotomic.lean/12-IsFrob.cyclotomicCharMod_eq.md#frag-9676c5c1) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`IsFrob.cyclotomicChar_eq`](../DecompositionCyclotomic.lean/15-IsFrob.cyclotomicChar_eq.md#frag-1073615c) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`IsFrob.mem_decompGroup`, `IsFrob.valuation_sub_pow_lt_one`](06-IsFrob.mem_decompGroup-and-8-more.md#frag-f65a5302)
 - [`IsFrob.map`](07-IsFrob.map.md#frag-7696479e)
@@ -248,6 +249,10 @@ content_hash: 6d0c20241b8b
 - [`eq_zero_on_inertiaGroup_of_tameGenerator`](../../GaloisCohomology/TameSelmerCocycles.lean/11-eq_zero_on_inertiaGroup_of_tameGenerator.md#frag-ad86eaea) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
 - [`exists_map_norm_eq_of_abelianLift_artinAt_eq_one`](../../Global/AlbertBrauerHasseNoether.lean/28-exists_map_norm_eq_of_abelianLift_artinAt_eq_one.md#frag-ec95b5f5) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`ncard_above_mul_relIndex_eq_finrank`](../../Global/ArtinMap.lean/03-ncard_above_mul_relIndex_eq_finrank.md#frag-e20571fb) · `src/Lib/ClassField/Global/ArtinMap.lean`
+- [`q_eq_and_comap_ne_self_of_decompGroup_le`](../../Global/ArtinMap.lean/04-q_eq_and_comap_ne_self_of_decompGroup_le.md#frag-4828f289) · `src/Lib/ClassField/Global/ArtinMap.lean`
+- [`range_abelianLift_comp_artinAt`](../../Global/ArtinMap.lean/05-range_abelianLift_comp_artinAt.md#frag-5dc1fb16) · `src/Lib/ClassField/Global/ArtinMap.lean`
+- [`artinAt_trivial_iff_decompGroup_le`](../../Global/ArtinMap.lean/06-artinAt_trivial_iff_decompGroup_le.md#frag-8b514440) · `src/Lib/ClassField/Global/ArtinMap.lean`
+- [`artinAt_units_trivial_iff_inertiaGroup_le`](../../Global/ArtinMap.lean/07-artinAt_units_trivial_iff_inertiaGroup_le.md#frag-c864e6f4) · `src/Lib/ClassField/Global/ArtinMap.lean`
 - [`QZChar.eventually_artinAt_eq_one`](../../Global/ArtinMap.lean/09-QZChar.eventually_artinAt_eq_one.md#frag-280dbd1c) · `src/Lib/ClassField/Global/ArtinMap.lean`
 - [`artinMap_map_adeleNorm`](../../Global/ArtinMap.lean/13-artinMap_map_adeleNorm.md#frag-7b8793e4) · `src/Lib/ClassField/Global/ArtinMap.lean`
 - [`abelianLift_artinAt_eq_toHom_iff_of_tame`](../../Global/ArtinReciprocity.lean/04-abelianLift_artinAt_eq_toHom_iff_of_tame.md#frag-ab27f4d0) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
@@ -277,8 +282,24 @@ content_hash: 6d0c20241b8b
 - [`New.GaloisRep.exists_isStepOfLocalChar`](../../Grunwald.lean/27-New.GaloisRep.exists_isStepOfLocalChar.md#frag-a659ab61) · `src/Lib/ClassField/Grunwald.lean`
 - [`New.GaloisRep.exists_step_of_local_char`](../../Grunwald.lean/28-New.GaloisRep.exists_step_of_local_char.md#frag-0bc07a62) · `src/Lib/ClassField/Grunwald.lean`
 - [`inertiaAbove`](../../Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`isLocalArtin_comp_unitsMap`](../../Local/ArtinMap.lean/12-isLocalArtin_comp_unitsMap.md#frag-3e43b7fc) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`isLocalArtin_localArtin`](../../Local/ArtinMap.lean/13-isLocalArtin_localArtin.md#frag-c05249d8) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`finite_and_localNorm_eq_norm`](../../Local/ArtinMap.lean/14-finite_and_localNorm_eq_norm.md#frag-005acda1) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`_root_.New.IsPadicAt.below`](../../Local/ArtinMap.lean/15-_root_.New.IsPadicAt.below.md#frag-240a0450) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`_root_.New.IsNormCompatible`](../../Local/ArtinMap.lean/16-_root_.New.IsNormCompatible.md#frag-d3e08668) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`isNormCompatible`](../../Local/ArtinMap.lean/18-isNormCompatible.md#frag-d7d9c9db) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`localArtin_localNorm`](../../Local/ArtinMap.lean/19-localArtin_localNorm.md#frag-bf1342ea) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`exists_mem_inertiaGroup_localArtin_eq`](../../Local/ArtinMap.lean/22-exists_mem_inertiaGroup_localArtin_eq.md#frag-4ccf6f7b) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`artinAt_eq_of_localArtin_eq`](../../Local/ArtinMap.lean/25-artinAt_eq_of_localArtin_eq.md#frag-9c0a4090) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`abelianLift_artinAt`](../../Local/ArtinMap.lean/26-abelianLift_artinAt.md#frag-b91f9391) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`abelianLift_artinAt_principal`](../../Local/ArtinMap.lean/27-abelianLift_artinAt_principal.md#frag-31792331) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`abelianLift_artinAt_eq_one_iff`](../../Local/ArtinMap.lean/28-abelianLift_artinAt_eq_one_iff.md#frag-19746479) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`valuation_sub_lt_one_iff_of_localArtin_eq`](../../Local/ArtinMap.lean/30-valuation_sub_lt_one_iff_of_localArtin_eq.md#frag-051a2d57) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`exists_tameGenerator`](../../Local/ArtinMap.lean/32-exists_tameGenerator.md#frag-4119fcae) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`tameGenerator`](../../Local/ArtinMap.lean/33-tameGenerator.md#frag-349ce553) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`exists_isPrimitiveRoot_tameGenerator_smul_div`, `isTameGenerator_tameGenerator`](../../Local/ArtinMap.lean/34-exists_isPrimitiveRoot_tameGenerator_smul_div-and-1-more.md#frag-a484f7aa) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`IsTameUnit`](../../Local/ArtinMap.lean/37-IsTameUnit.md#frag-2af580aa) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`exists_isTameUnit`](../../Local/ArtinMap.lean/38-exists_isTameUnit.md#frag-fe582754) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`isPlaceOver_placeOfEmb`](../DecompositionCompletion.lean/16-isPlaceOver_placeOfEmb.md#frag-fb245ffa) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`exists_comap_intQpBar_eq`](../DecompositionCompletion.lean/17-exists_comap_intQpBar_eq.md#frag-154da835) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`IsPlaceOver.exists_isCompletionEmb`](../DecompositionCompletion.lean/20-IsPlaceOver.exists_isCompletionEmb.md#frag-e13a4d53) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`

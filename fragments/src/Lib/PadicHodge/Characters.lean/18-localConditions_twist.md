@@ -37,7 +37,7 @@ content_hash: cba1d96e14c2
 
 **Depends on:**
 - [`ClosurePlace`, `Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`IsFiniteTypeAt`, `IsGoodAt`, `PolyKillsAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-0467cd5e) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`_root_.New.GalRep`, `IsFiniteTypeAt`, `IsGoodAt`, `PolyKillsAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`JumpsRelAt`](../../GaloisRep/Main/LocalConditions.lean/03-JumpsRelAt.md#frag-dcd27ca1) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`HasJumpsAt`](../../GaloisRep/Main/LocalConditions.lean/04-HasJumpsAt-and-1-more.md#frag-b7aa44d1) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 
@@ -87,7 +87,7 @@ end New.GaloisRep
 
 end LocalTwist
 ```
-<sub>`frag:f4c59612` · L462–492 · uses [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsFiniteTypeAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-0467cd5e), [`IsGoodAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-44595a52), [`JumpsRelAt`](../../GaloisRep/Main/LocalConditions.lean/03-JumpsRelAt.md#frag-dcd27ca1), [`HasJumpsAt`](../../GaloisRep/Main/LocalConditions.lean/04-HasJumpsAt-and-1-more.md#frag-b7aa44d1), [`PolyKillsAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4)</sub>
+<sub>`frag:f4c59612` · L462–492 · uses [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`_root_.New.GalRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`IsFiniteTypeAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-0467cd5e), [`IsGoodAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-44595a52), [`JumpsRelAt`](../../GaloisRep/Main/LocalConditions.lean/03-JumpsRelAt.md#frag-dcd27ca1), [`HasJumpsAt`](../../GaloisRep/Main/LocalConditions.lean/04-HasJumpsAt-and-1-more.md#frag-b7aa44d1), [`PolyKillsAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

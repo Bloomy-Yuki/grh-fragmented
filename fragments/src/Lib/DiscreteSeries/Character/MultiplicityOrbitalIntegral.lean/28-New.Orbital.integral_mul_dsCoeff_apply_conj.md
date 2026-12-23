@@ -42,6 +42,7 @@ content_hash: 4b94dcdf85b7
 - [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`dsCoeff`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
 - [`New.Orbital.exists_classFun_orbital_integral`](32-New.Orbital.exists_classFun_orbital_integral.md#frag-9054e9f0)
@@ -71,7 +72,7 @@ lemma New.Orbital.integral_mul_dsCoeff_apply_conj {d : C(maxCompactU ε, ℂ)} {
   rw [integral_const_mul, ← integral_mul_left_eq_self _ y.val]
   simp [mul_assoc]
 ```
-<sub>`frag:db392e65` · L773–786 · uses [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758), [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e)</sub>
+<sub>`frag:db392e65` · L773–786 · uses [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758), [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,7 +36,9 @@ content_hash: b892265267d3
 **Source:** [`src/New/Spanning/Frames/Lengths.lean` L534–543](../../../../../../src/New/Spanning/Frames/Lengths.lean#L534-L543) · **File overview:** [Lengths.lean](README.md)
 
 **Depends on:**
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.BesselIndex`, `Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Size`](02-Size.md#frag-22ef7d11)
 - [`vecsOfSize`](15-vecsOfSize-and-8-more.md#frag-363f80a1)
 
 **Used by:**
@@ -64,7 +66,7 @@ lemma dotProduct_mem_ofSize (hw : ∀ a : 𝔰.BesselIndex, v a ≠ 0 → w a �
     · exact S.mul_mem_ofSize (hw a ha) (hv a)
   exact S.sum_mem_ofSize (by simp) h_term
 ```
-<sub>`frag:598d279e` · L534–543 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`vecsOfSize`](15-vecsOfSize-and-8-more.md#frag-363f80a1)</sub>
+<sub>`frag:598d279e` · L534–543 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Size`](02-Size.md#frag-22ef7d11), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`vecsOfSize`](15-vecsOfSize-and-8-more.md#frag-363f80a1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

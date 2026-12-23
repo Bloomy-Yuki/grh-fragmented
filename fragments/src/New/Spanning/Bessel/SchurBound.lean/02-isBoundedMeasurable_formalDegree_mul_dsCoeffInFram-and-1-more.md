@@ -39,12 +39,15 @@ content_hash: 4df8debcb3bd
 
 **Depends on:**
 - [`HasLargeGap`, `formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsBoundedMeasurable`](../../../../Lib/General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb) · `src/Lib/General/Measure/IdempotentKernel.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`HCParam.dsCoeffInFrame`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-65b8abbd) · `src/Lib/Weil/Periods/Grading.lean`
 - [`DiscreteSeries.norm_dsCoeff_le_one`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/15-DiscreteSeries.norm_dsCoeff_le_one.md#frag-efc3681f) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`isIdempotentKernel_dsCoeffInFrame`](../../../../Lib/Weil/Periods/Grading.lean/50-isIdempotentKernel_dsCoeffInFrame.md#frag-c9af657d) · `src/Lib/Weil/Periods/Grading.lean`
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`New.DiscreteSeries.UnitarySignFrame`](../LargeFunction.lean/02-New.DiscreteSeries.UnitarySignFrame.md#frag-c2fba7de) · `src/New/Spanning/Bessel/LargeFunction.lean`
 - [`l2_opNorm_single`](../../../../Lib/General/Analysis/GaussianIntegral.lean/02-l2_opNorm_single-and-2-more.md#frag-6b5d7f4e) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 
 **Used by:**
@@ -71,7 +74,7 @@ lemma isBoundedMeasurable_formalDegree_mul_dsCoeffInFrame (h_gap : l.HasLargeGap
     (norm_dsCoeff_le_one h_gap _) (norm_nonneg _))⟩
       (isIdempotentKernel_dsCoeffInFrame h_gap).continuous
 ```
-<sub>`frag:36f1a591` · L52–59 · uses [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`IsBoundedMeasurable`](../../../../Lib/General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`HCParam.dsCoeffInFrame`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-65b8abbd), [`DiscreteSeries.norm_dsCoeff_le_one`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/15-DiscreteSeries.norm_dsCoeff_le_one.md#frag-efc3681f), [`isIdempotentKernel_dsCoeffInFrame`](../../../../Lib/Weil/Periods/Grading.lean/50-isIdempotentKernel_dsCoeffInFrame.md#frag-c9af657d)</sub>
+<sub>`frag:36f1a591` · L52–59 · uses [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsBoundedMeasurable`](../../../../Lib/General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`HCParam.dsCoeffInFrame`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-65b8abbd) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +102,7 @@ lemma norm_frame_conj_single (i j : 𝔰.BesselIndex) :
     norm_mem_unitary_mul _ (Unitary.star_mem p.mem_unitary)]
   simp [l2_opNorm_single]
 ```
-<sub>`frag:98205ed6` · L62–69 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`l2_opNorm_single`](../../../../Lib/General/Analysis/GaussianIntegral.lean/02-l2_opNorm_single-and-2-more.md#frag-6b5d7f4e)</sub>
+<sub>`frag:98205ed6` · L62–69 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`New.DiscreteSeries.UnitarySignFrame`](../LargeFunction.lean/02-New.DiscreteSeries.UnitarySignFrame.md#frag-c2fba7de), [`l2_opNorm_single`](../../../../Lib/General/Analysis/GaussianIntegral.lean/02-l2_opNorm_single-and-2-more.md#frag-6b5d7f4e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

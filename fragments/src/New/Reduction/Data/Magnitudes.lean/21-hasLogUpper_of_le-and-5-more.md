@@ -48,6 +48,8 @@ with versions for $\le$ and for natural numbers, and rules passing bounds to sma
 
 **Depends on:**
 - [`HasLogUpper`, `HasLogLower`](07-HasLogUpper-and-1-more.md#frag-fd810c6c)
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`hasLogUpper_of_le_of_nonneg`](18-hasLogUpper_of_abs_le-and-1-more.md#frag-ed6169bd)
 - [`hasLogLower_iff`, `hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-70e84684)
 - [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)
@@ -279,7 +281,7 @@ is one of every `B ≤ A`. -/
 lemma hasLogUpper_of_le [D.HasLogUpper A l] (hBA : B ≤ A) : D.HasLogUpper B l :=
   hasLogUpper_of_le_of_nonneg (cast_le.2 hBA) B.cast_nonneg
 ```
-<sub>`frag:6fc90faf` · L427–430 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`hasLogUpper_of_le_of_nonneg`](18-hasLogUpper_of_abs_le-and-1-more.md#frag-ed6169bd)</sub>
+<sub>`frag:6fc90faf` · L427–430 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`hasLogUpper_of_le_of_nonneg`](18-hasLogUpper_of_abs_le-and-1-more.md#frag-ed6169bd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -299,7 +301,7 @@ Lower bounds for larger reals.
 lemma hasLogLower_of_le [D.HasLogLower G l'] (hGF : G ≤ F) : D.HasLogLower F l' :=
   D.hasLogLower_iff.2 ((D.hasLogLower_iff.1 inferInstance).trans hGF)
 ```
-<sub>`frag:fc2064c2` · L433–435 · uses [`HasLogLower`](07-HasLogUpper-and-1-more.md#frag-d2c0b94d), [`hasLogLower_iff`](08-hasLogUpper_iff-and-2-more.md#frag-70e84684)</sub>
+<sub>`frag:fc2064c2` · L433–435 · uses [`HasLogLower`](07-HasLogUpper-and-1-more.md#frag-d2c0b94d), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`hasLogLower_iff`](08-hasLogUpper_iff-and-2-more.md#frag-70e84684)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -335,7 +337,7 @@ protected lemma lt_of_hasLogBound : F < G :=
     _ < exp l' := exp_lt_exp.2 h_exp
     _ ≤ G := D.hasLogLower_iff.1 inferInstance
 ```
-<sub>`frag:2719c0f7` · L438–456 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`HasLogLower`](07-HasLogUpper-and-1-more.md#frag-d2c0b94d), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c), [`hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-2425df5c), [`hasLogLower_iff`](08-hasLogUpper_iff-and-2-more.md#frag-70e84684)</sub>
+<sub>`frag:2719c0f7` · L438–456 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`HasLogLower`](07-HasLogUpper-and-1-more.md#frag-d2c0b94d), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-2425df5c), [`hasLogLower_iff`](08-hasLogUpper_iff-and-2-more.md#frag-70e84684)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -354,7 +356,7 @@ Non-strict version.
 /-- If `|F| ≤ exp l`, `exp l' ≤ G` and `l < l'`, then `F ≤ G`. -/
 protected lemma le_of_hasLogBound : F ≤ G := (D.lt_of_hasLogBound h_exp).le
 ```
-<sub>`frag:e8535dcd` · L459–460 · uses [`lt_of_hasLogBound`](#frag-2719c0f7)</sub>
+<sub>`frag:e8535dcd` · L459–460 · uses [`lt_of_hasLogBound`](#frag-2719c0f7), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -373,7 +375,7 @@ Natural numbers, strict.
 /-- If natural numbers `A`, `B` satisfy `A ≤ exp l`, `exp l' ≤ B` and `l < l'`, then `A < B`. -/
 lemma nat_lt_of_hasLogBound : A < B := cast_lt.mp (D.lt_of_hasLogBound h_exp)
 ```
-<sub>`frag:f31592ac` · L463–464 · uses [`lt_of_hasLogBound`](#frag-2719c0f7)</sub>
+<sub>`frag:f31592ac` · L463–464 · uses [`lt_of_hasLogBound`](#frag-2719c0f7), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -394,7 +396,7 @@ lemma nat_le_of_hasLogBound : A ≤ B := (D.nat_lt_of_hasLogBound h_exp).le
 
 end
 ```
-<sub>`frag:b727450c` · L467–470 · uses [`nat_lt_of_hasLogBound`](#frag-f31592ac)</sub>
+<sub>`frag:b727450c` · L467–470 · uses [`nat_lt_of_hasLogBound`](#frag-f31592ac), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`scale_inequalities`](04-scale_inequalities.md#frag-04d5c15c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

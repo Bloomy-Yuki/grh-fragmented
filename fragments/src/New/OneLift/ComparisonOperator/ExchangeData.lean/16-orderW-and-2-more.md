@@ -39,10 +39,13 @@ content_hash: 27e708dc0060
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`untwistedDescentPair`](09-PadIndex-and-9-more.md#frag-4e1ec647)
 - [`HCParam`, `toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`New.staircaseWeight`](../../../../Lib/Weil/Lift.lean/02-New.staircaseWeight-and-1-more.md#frag-c5b68b45) · `src/Lib/Weil/Lift.lean`
 - [`SecondFactorIndex`](07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74)
 
@@ -83,7 +86,7 @@ def orderW (c : D.RowIndex) : ℤ :=
   if D.signsW j c = 1 then -1 - (untwistedDescentPair j).numbering c
   else (untwistedDescentPair j).numbering c
 ```
-<sub>`frag:b34003e6` · L442–450 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`untwistedDescentPair`](09-PadIndex-and-9-more.md#frag-4e1ec647)</sub>
+<sub>`frag:b34003e6` · L442–450 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`untwistedDescentPair`](09-PadIndex-and-9-more.md#frag-4e1ec647)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +111,7 @@ TODO(agent): one line saying what this block is.
 abbrev conjHolomorphicWeight : HCParam (D.signsW j) :=
   (toHCParam (D.signsW j) (-D.paramW τ)).lowestKType
 ```
-<sub>`frag:e477db18` · L453–457 · uses [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564)</sub>
+<sub>`frag:e477db18` · L453–457 · uses [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -134,7 +137,7 @@ def kernelWeight : D.RowIndex → ℤ :=
   staircaseWeight D.SecondFactorIndex (D.signsW j) (untwistedDescentPair j).numbering
     (Pi.single (-1) ((untwistedDescentPair j).colsMinus τ)) (-(D.m / 2 - j))
 ```
-<sub>`frag:e4b8db3c` · L460–465 · uses [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`New.staircaseWeight`](../../../../Lib/Weil/Lift.lean/02-New.staircaseWeight-and-1-more.md#frag-c5b68b45), [`SecondFactorIndex`](07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`untwistedDescentPair`](09-PadIndex-and-9-more.md#frag-4e1ec647)</sub>
+<sub>`frag:e4b8db3c` · L460–465 · uses [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.staircaseWeight`](../../../../Lib/Weil/Lift.lean/02-New.staircaseWeight-and-1-more.md#frag-c5b68b45), [`SecondFactorIndex`](07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`untwistedDescentPair`](09-PadIndex-and-9-more.md#frag-4e1ec647) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

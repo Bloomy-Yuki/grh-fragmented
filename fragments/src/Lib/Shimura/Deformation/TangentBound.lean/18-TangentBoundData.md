@@ -38,13 +38,16 @@ content_hash: ae6818e7afaf
 
 **Depends on:**
 - [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
-- [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
-- [`IsSqZeroExt`, `IsInfinitesimal`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-f31fe955) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
+- [`ThetaObject`, `groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`IsSqZeroExt`, `IsInfinitesimal`, `Variety.sqZeroReduction`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-f31fe955) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
 - [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`sqZeroMap`](11-sqZeroMap.md#frag-35223d80)
 - [`toSqZeroSpec`](12-toSqZeroSpec.md#frag-11c207d5)
 - [`isGroupBaseChange`](../../ThetaModuli/ThetaFamilyRigidity.lean/14-isGroupBaseChange.md#frag-8fc2550a) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`placeTorsion`](../../CongruenceRelation/KernelReduction.lean/06-placeTorsion-and-1-more.md#frag-2535d930) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
 
 **Used by:**
@@ -131,7 +134,7 @@ private structure TangentBoundData where
     toSqZeroSpec C ≫ Z = hp.isGroupBaseChange.pointEquiv y →
       logarithm (generator • liftPoint y.val) = logarithm (generator • Z)
 ```
-<sub>`frag:ee0f488e` · L633–702 · uses [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`IsSqZeroExt`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-f31fe955), [`IsInfinitesimal`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-b5de6580), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`sqZeroMap`](11-sqZeroMap.md#frag-35223d80), [`toSqZeroSpec`](12-toSqZeroSpec.md#frag-11c207d5) +2 more</sub>
+<sub>`frag:ee0f488e` · L633–702 · uses [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`IsSqZeroExt`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-f31fe955), [`IsInfinitesimal`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-b5de6580), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

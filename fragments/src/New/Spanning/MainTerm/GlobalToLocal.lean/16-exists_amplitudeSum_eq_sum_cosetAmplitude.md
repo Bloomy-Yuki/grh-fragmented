@@ -39,16 +39,20 @@ content_hash: d5a0f51febdb
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Classes`, `ResidueGL`, `frameProducts`, `G`, `latticeStabilizer` …](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.MiddleIndex`, `Shape.n`, `Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`entrySet`](../FillingLevel.lean/04-entrySet-and-1-more.md#frag-77cc44fe) · `src/New/Spanning/MainTerm/FillingLevel.lean`
 - [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`amplitudeSum`, `amplitude`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-343e4044) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`termsOfLink`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-bfce4069) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`termsOver`, `translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
-- [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`leadingMinor`, `Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`NamesLink`](11-NamesLink.md#frag-d8499601)
 - [`cosetAmplitude`, `IsIntegralOff`](../FillingLevel.lean/02-IsIntegralOff-and-2-more.md#frag-1279d7e6) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`padTuple`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-ed7f21dc) · `src/Lib/General/Measure/IntegralOperators.lean`
 - [`exists_big_cell_decomp`](../../../../Lib/DiscreteSeries/Bruhat/BigCell.lean/12-exists_big_cell_decomp.md#frag-828bae45) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 - [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) · `src/New/Spanning/Bessel/Basic.lean`
@@ -62,6 +66,7 @@ content_hash: d5a0f51febdb
 - [`weylElem_padTuple`, `injective_bigCellTerm`](13-injective_bigCellTerm-and-1-more.md#frag-5b962712)
 - [`summable_amplitude`](../../Unfolding/AmplitudeSums.lean/27-summable_amplitude.md#frag-f5ccfdeb) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
 - [`isIntegralOff_of_mem_termsOver`](09-isIntegralOff_of_mem_termsOver.md#frag-b8da3d9e)
+- [`mem_floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/13-mem_floorGroup.md#frag-065e3ac3) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`mem_termsOfLink_bigCell`](15-mem_termsOfLink_bigCell.md#frag-8ebb1919)
 
 **Used by:**
@@ -100,7 +105,7 @@ lemma exists_amplitudeSum_eq_sum_cosetAmplitude [WeilData E] [S.IsAdmissible] {c
         S.cosetAmplitude .cut c s c'
           (weylElem 𝔰.ϱ (padTuple (fun a : Fin 𝔰.ϱ ↦ (p a).val) t) * σ) := by
 ```
-<sub>`frag:b03ee9ef` · L398–419 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`entrySet`](../FillingLevel.lean/04-entrySet-and-1-more.md#frag-77cc44fe), [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b), [`amplitudeSum`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-343e4044) +10 more</sub>
+<sub>`frag:b03ee9ef` · L398–419 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`entrySet`](../FillingLevel.lean/04-entrySet-and-1-more.md#frag-77cc44fe) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -179,7 +184,7 @@ TODO(agent): one line saying what this block is.
   exact (h_sum.prod_fiberwise fun p ↦ (h_sum.summable.prod_factor p).hasSum).unique
     (hasSum_fintype _)
 ```
-<sub>`frag:f17ceeb3` · L421–479 · uses [`termsOfLink`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-bfce4069), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`amplitude`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-98704a8b), [`amplitudeSum`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`exists_big_cell_decomp`](../../../../Lib/DiscreteSeries/Bruhat/BigCell.lean/12-exists_big_cell_decomp.md#frag-828bae45), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`Filling.link_inv_mul_mul_of_mem_besselU`](../../Unfolding/Link.lean/11-Filling.link_inv_mul_mul_of_mem_besselU.md#frag-b6e0fbb2), [`Filling.link_weylElem_mul_eq_iff`](../../Unfolding/Link.lean/16-Filling.link_weylElem_mul_eq_iff.md#frag-e5c4d9bb) +20 more</sub>
+<sub>`frag:f17ceeb3` · L421–479 · uses [`termsOfLink`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-bfce4069), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`amplitude`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-98704a8b), [`amplitudeSum`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`exists_big_cell_decomp`](../../../../Lib/DiscreteSeries/Bruhat/BigCell.lean/12-exists_big_cell_decomp.md#frag-828bae45), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) +26 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

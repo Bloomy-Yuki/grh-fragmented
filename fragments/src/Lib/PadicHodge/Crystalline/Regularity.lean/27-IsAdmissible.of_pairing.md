@@ -36,8 +36,8 @@ content_hash: 6dcc51445c34
 **Source:** [`src/Lib/PadicHodge/Crystalline/Regularity.lean` L672–750](../../../../../../src/Lib/PadicHodge/Crystalline/Regularity.lean#L672-L750) · **File overview:** [Regularity.lean](README.md)
 
 **Depends on:**
+- [`nearOne`, `χ`](../Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsAdmissible`, `fixedPeriods`, `tensorAction`](../Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-8a04798e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
-- [`χ`](../Basic.lean/08-fragment-and-1-more.md#frag-37003112) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsWeilPair`](../Basic.lean/06-IsWeilPair.md#frag-2704684d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsKilledBy`, `coeffEnd`](../Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`charRep`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-cec49b61) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
@@ -48,6 +48,7 @@ content_hash: 6dcc51445c34
 - [`IsAdmissible.of_retraction`](11-IsAdmissible.of_retraction.md#frag-4bea37e5)
 - [`baseChangePairing_map`](../Basic.lean/25-baseChangePairing_map.md#frag-812e9dbf) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsPotentiallyCrystalline`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`IsAdmissible.mono`](../Basic.lean/37-IsAdmissible.mono.md#frag-bc465471) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`linearFrob`](../Basic.lean/12-jump-and-2-more.md#frag-070596fe) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`linearFrob_pow`](17-linearFrob_pow.md#frag-90c4df31)
 - [`linearFrob_baseChangePairing`](26-linearFrob_baseChangePairing.md#frag-6ccc9c8a)
@@ -88,7 +89,7 @@ lemma IsAdmissible.of_pairing [Module.Finite R T] [Free.{0} R T]
     IsAdmissible σ F ∧
     ∀ (s : Γ) (Q : R[X]), IsWeilPair (toGp s) 0 → IsKilledBy ρ s 0 Q → IsKilledBy σ s⁻¹ 0 Q := by
 ```
-<sub>`frag:65f1c553` · L672–690 · uses [`IsAdmissible`](../Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-8a04798e), [`χ`](../Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`IsWeilPair`](../Basic.lean/06-IsWeilPair.md#frag-2704684d), [`IsKilledBy`](../Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68)</sub>
+<sub>`frag:65f1c553` · L672–690 · uses [`nearOne`](../Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`IsAdmissible`](../Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-8a04798e), [`χ`](../Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`IsWeilPair`](../Basic.lean/06-IsWeilPair.md#frag-2704684d), [`IsKilledBy`](../Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -167,7 +168,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Period
 ```
-<sub>`frag:f3835dc8` · L692–750 · uses [`IsAdmissible`](../Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-8a04798e), [`charRep`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-cec49b61), [`χ`](../Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`isAdmissible_of_cyclotomicGp_zpow`](../Basic.lean/39-IsCrystalline.isPotentiallyCrystalline-and-2-more.md#frag-d9cb0395), [`exists_leftInverse_baseChange`](07-exists_leftInverse_baseChange.md#frag-82af922c), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`coeffEnd`](../Basic.lean/15-coeffEnd-and-1-more.md#frag-118977e3), [`baseChangePairing`](../Basic.lean/23-instance-LinearOrder-Ideal-OFlat-and-1-more.md#frag-5ba4620a) +13 more</sub>
+<sub>`frag:f3835dc8` · L692–750 · uses [`IsAdmissible`](../Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-8a04798e), [`charRep`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-cec49b61), [`χ`](../Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`isAdmissible_of_cyclotomicGp_zpow`](../Basic.lean/39-IsCrystalline.isPotentiallyCrystalline-and-2-more.md#frag-d9cb0395), [`exists_leftInverse_baseChange`](07-exists_leftInverse_baseChange.md#frag-82af922c), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`coeffEnd`](../Basic.lean/15-coeffEnd-and-1-more.md#frag-118977e3), [`baseChangePairing`](../Basic.lean/23-instance-LinearOrder-Ideal-OFlat-and-1-more.md#frag-5ba4620a) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: 204696695e3e
 **Depends on:**
 - [`hookNumber`](../../../../Lib/GLn/SchurModule/Basic.lean/07-hookNumber-and-7-more.md#frag-cdc7abd6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`lastPathColumns`](../LastPath.lean/12-lastPathColumns-and-1-more.md#frag-95648e61) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 
@@ -60,7 +62,7 @@ content_hash: 204696695e3e
 polynomial for the pairing by differentiation, a positive integer. -/
 abbrev dualHook : ℤ := hookNumber (D.lastPathColumns false) (rankAt fun _ : D.Φ ↦ D.Y D.m)
 ```
-<sub>`frag:dfdbc986` · L473–475 · uses [`hookNumber`](../../../../Lib/GLn/SchurModule/Basic.lean/07-hookNumber-and-7-more.md#frag-cdc7abd6), [`lastPathColumns`](../LastPath.lean/12-lastPathColumns-and-1-more.md#frag-95648e61), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a)</sub>
+<sub>`frag:dfdbc986` · L473–475 · uses [`hookNumber`](../../../../Lib/GLn/SchurModule/Basic.lean/07-hookNumber-and-7-more.md#frag-cdc7abd6), [`lastPathColumns`](../LastPath.lean/12-lastPathColumns-and-1-more.md#frag-95648e61), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,11 +39,12 @@ content_hash: b6f63fedc909
 **Depends on:**
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`𝒮`, `ω`, `dataInner`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340)
 - [`chiAdelic`, `chiFin`](../../Construction/FiniteMultiplier.lean/34-chiAdelic-and-1-more.md#frag-fb4ecdba) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`detOn`](../SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-abe72652) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`boxIndicator`](../SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`glMultiplier`](../../Construction/FiniteMultiplier.lean/36-glMultiplier.md#frag-56117ab7) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`cutGL`](../../../General/LinearAlgebra/IntegralLattices.lean/08-cutGL.md#frag-ed70c3ae) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
@@ -64,6 +65,7 @@ content_hash: b6f63fedc909
 - [`schrodingerOp_projOn`](06-schrodingerOp_projOn-and-1-more.md#frag-de82b352)
 
 **Used by:**
+- [`New.SiegelWeil.exists_zeroTerm_transferPoint_eq`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/36-New.SiegelWeil.exists_zeroTerm_transferPoint_eq.md#frag-6a91f151) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`pairWeil_schrodingerOp_of_mem_supportedOn`](../../DualPair/FiniteAction.lean/11-pairWeil_schrodingerOp_of_mem_supportedOn.md#frag-945c06ca) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 <!-- /frag:links -->
 
@@ -86,7 +88,7 @@ lemma omega_schrodingerOp_of_mem_supportedOn {g : Gf E n} (hg : g ∈ supportedO
       starRingEnd ℂ (chiAdelic (detOn S g.val)) •
         V.schrodingerOp S (fun x : n → 𝔸f E ↦ Ψ (↑g⁻¹ *ᵥ x)) f := by
 ```
-<sub>`frag:6b07f0b9` · L610–618 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`chiAdelic`](../../Construction/FiniteMultiplier.lean/34-chiAdelic-and-1-more.md#frag-fb4ecdba), [`detOn`](../SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-abe72652), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
+<sub>`frag:6b07f0b9` · L610–618 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -137,7 +139,7 @@ end New.Space
 
 end
 ```
-<sub>`frag:4ff65f26` · L620–650 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`boxIndicator`](../SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`glMultiplier`](../../Construction/FiniteMultiplier.lean/36-glMultiplier.md#frag-56117ab7), [`cutGL`](../../../General/LinearAlgebra/IntegralLattices.lean/08-cutGL.md#frag-ed70c3ae), [`idem_mul_self`](../../../Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5), [`projOn`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e) +17 more</sub>
+<sub>`frag:4ff65f26` · L620–650 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`boxIndicator`](../SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`glMultiplier`](../../Construction/FiniteMultiplier.lean/36-glMultiplier.md#frag-56117ab7), [`cutGL`](../../../General/LinearAlgebra/IntegralLattices.lean/08-cutGL.md#frag-ed70c3ae), [`idem_mul_self`](../../../Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5) +20 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

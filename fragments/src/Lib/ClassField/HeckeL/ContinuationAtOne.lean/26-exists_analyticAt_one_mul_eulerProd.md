@@ -38,7 +38,7 @@ content_hash: 269444f48126
 
 **Depends on:**
 - [`IsHeckeOfType`, `eulerProd`, `heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
-- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_idele_character`](17-exists_idele_character.md#frag-fae2916e)
 - [`exists_radius_tent_integral_ne_zero`](18-exists_radius_tent_integral_ne_zero.md#frag-80a72e30)
 - [`exists_level_tate_integral`](21-exists_level_tate_integral.md#frag-58a5d295)
@@ -49,6 +49,7 @@ content_hash: 269444f48126
 - [`integral_tsum_adelicTent_eq_integral_mul`](23-integral_tsum_adelicTent_eq_integral_mul.md#frag-0ff3f73e)
 - [`_root_.MeasureTheory.hasFiniteIntegral_mul_sub_mul_rpow_of_abs_sub_le`](24-_root_.MeasureTheory.hasFiniteIntegral_mul_sub_mul_rpow_of_a.md#frag-e041c708)
 - [`New.analyticOnNhd_integral_mul_rpow`](../../../General/Analysis/HolomorphicIntegrals.lean/19-New.analyticOnNhd_integral_mul_rpow.md#frag-1ba8c0d7) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
+- [`_root_.Subgroup.quotMeasure`](../../../Adelic/QuotientMeasure/Basic.lean/05-_root_.Subgroup.quotMeasure.md#frag-569ff6ed) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
 - [`exists_analyticAt_one_eulerProd`](27-exists_analyticAt_one_eulerProd.md#frag-935eb77a)
@@ -72,7 +73,7 @@ lemma exists_analyticAt_one_mul_eulerProd (h : IsHeckeOfType ψ n) (hψ_ne : ψ 
     ∃ (T : Finset (FinPlace K)) (F G : ℝ → ℂ), AnalyticAt ℝ F 1 ∧ AnalyticAt ℝ G 1 ∧ G 1 ≠ 0 ∧
       ∀ s : ℝ, 1 < s → F s = G s * eulerProd (heckeCoeff ψ T) s := by
 ```
-<sub>`frag:e1f1ec6c` · L769–776 · uses [`IsHeckeOfType`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`eulerProd`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7)</sub>
+<sub>`frag:e1f1ec6c` · L769–776 · uses [`IsHeckeOfType`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`eulerProd`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -171,7 +172,7 @@ TODO(agent): one line saying what this block is.
   have h_const_ne : (X c - 1) * κ ≠ 0 := mul_ne_zero (sub_ne_zero.mpr hc) hκ
   exact mul_ne_zero h_const_ne (hA_ne (by positivity))
 ```
-<sub>`frag:0bbab9b6` · L778–856 · uses [`exists_idele_character`](17-exists_idele_character.md#frag-fae2916e), [`exists_radius_tent_integral_ne_zero`](18-exists_radius_tent_integral_ne_zero.md#frag-80a72e30), [`exists_level_tate_integral`](21-exists_level_tate_integral.md#frag-58a5d295), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`principalIdeles`](../IdelicThetaSum.lean/03-principalIdeles-and-2-more.md#frag-91767e6c), [`adelicTent`](../IdelicThetaSum.lean/03-principalIdeles-and-2-more.md#frag-1b00c090), [`exists_abs_sub_thetaSum_le`](../IdelicThetaSum.lean/23-exists_abs_sub_thetaSum_le.md#frag-3047fea5), [`_root_.abs_sub_le_mul_rpow_of_forall_exists_abs_sub_le`](25-_root_.abs_sub_le_mul_rpow_of_forall_exists_abs_sub_le.md#frag-9253e307) +6 more</sub>
+<sub>`frag:0bbab9b6` · L778–856 · uses [`exists_idele_character`](17-exists_idele_character.md#frag-fae2916e), [`exists_radius_tent_integral_ne_zero`](18-exists_radius_tent_integral_ne_zero.md#frag-80a72e30), [`exists_level_tate_integral`](21-exists_level_tate_integral.md#frag-58a5d295), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`principalIdeles`](../IdelicThetaSum.lean/03-principalIdeles-and-2-more.md#frag-91767e6c), [`adelicTent`](../IdelicThetaSum.lean/03-principalIdeles-and-2-more.md#frag-1b00c090), [`exists_abs_sub_thetaSum_le`](../IdelicThetaSum.lean/23-exists_abs_sub_thetaSum_le.md#frag-3047fea5), [`_root_.abs_sub_le_mul_rpow_of_forall_exists_abs_sub_le`](25-_root_.abs_sub_le_mul_rpow_of_forall_exists_abs_sub_le.md#frag-9253e307) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

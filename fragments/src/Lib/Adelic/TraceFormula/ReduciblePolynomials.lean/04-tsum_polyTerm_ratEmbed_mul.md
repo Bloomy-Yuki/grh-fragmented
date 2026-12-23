@@ -38,7 +38,8 @@ content_hash: 080e6949e178
 **Depends on:**
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
-- [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G`, `GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`polyTerm`, `kernelTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-8be26b9c) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
 - [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
 
@@ -61,7 +62,7 @@ does not change when `x` is multiplied on the left by a rational point `δ`. -/
 lemma tsum_polyTerm_ratEmbed_mul (φ : Gf E n → ℂ) (S : Set E[X]) (δ : U V.J) (x : G E s) :
     ∑' γ : U V.J, V.polyTerm k φ S γ (V.ratEmbed δ * x) = ∑' γ : U V.J, V.polyTerm k φ S γ x := by
 ```
-<sub>`frag:f742c21d` · L88–92 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`polyTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-8be26b9c), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a)</sub>
+<sub>`frag:f742c21d` · L88–92 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`polyTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-8be26b9c), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +91,7 @@ TODO(agent): one line saying what this block is.
   simp only [MulEquiv.toEquiv_eq_coe, MulEquiv.coe_toEquiv, MulAut.conj_apply, kernelTerm,
     h_charpoly, h_point]
 ```
-<sub>`frag:15537bce` · L94–102 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`kernelTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-3491d5b0)</sub>
+<sub>`frag:15537bce` · L94–102 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`kernelTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-3491d5b0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

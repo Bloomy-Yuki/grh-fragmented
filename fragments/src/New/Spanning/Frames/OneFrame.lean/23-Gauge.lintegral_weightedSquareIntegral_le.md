@@ -38,12 +38,14 @@ content_hash: 89d5fa8f8480
 
 **Depends on:**
 - [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`groupMeasure`, `quotientMeasureFrom`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f) · `src/New/Spanning/Frames/Levels.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d) · `src/New/Spanning/Frames/Correlations.lean`
 - [`Gauge.positionsOfSize`](../Correlations.lean/08-Gauge.positionsOfSize.md#frag-a700db50) · `src/New/Spanning/Frames/Correlations.lean`
 - [`weightedSquareIntegral`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-5537ad14) · `src/New/Spanning/Frames/Correlations.lean`
-- [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorConst`](../Depth.lean/19-floorConst.md#frag-3c7b9271) · `src/New/Spanning/Frames/Depth.lean`
 - [`lintegral_weightedSquareIntegral_le_of_lintegral_le`](14-lintegral_weightedSquareIntegral_le_of_lintegral_le.md#frag-7b064d06)
 - [`Gauge.lintegral_weightedSquare_le`](22-Gauge.lintegral_weightedSquare_le.md#frag-5848a946)
@@ -73,7 +75,7 @@ theorem Gauge.lintegral_weightedSquareIntegral_le (Γ : Gauge F) [F.groupMeasure
   lintegral_weightedSquareIntegral_le_of_lintegral_le hK hj fun hjl hl ↦
     Γ.lintegral_weightedSquare_le hK hjl hl
 ```
-<sub>`frag:0cd1e065` · L704–714 · uses [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d), [`Gauge.positionsOfSize`](../Correlations.lean/08-Gauge.positionsOfSize.md#frag-a700db50), [`weightedSquareIntegral`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-5537ad14), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`floorConst`](../Depth.lean/19-floorConst.md#frag-3c7b9271) +3 more</sub>
+<sub>`frag:0cd1e065` · L704–714 · uses [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d), [`Gauge.positionsOfSize`](../Correlations.lean/08-Gauge.positionsOfSize.md#frag-a700db50) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

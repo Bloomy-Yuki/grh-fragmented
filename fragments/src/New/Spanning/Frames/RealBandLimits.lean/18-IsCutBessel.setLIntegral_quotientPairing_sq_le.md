@@ -39,6 +39,8 @@ content_hash: cfe59b542e43
 **Depends on:**
 - [`IsCutBessel`](../RealShells.lean/02-IsCutBessel.md#frag-1f93f1a4) · `src/New/Spanning/Frames/RealShells.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`quotientPairing`](09-quotientPairing.md#frag-d6cc9f20)
 - [`Shape.BesselIndex`, `Shape.r`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`positionBall`](../RealShells.lean/03-positionBall.md#frag-43c1b119) · `src/New/Spanning/Frames/RealShells.lean`
@@ -76,7 +78,7 @@ lemma IsCutBessel.setLIntegral_quotientPairing_sq_le (hF : IsCutBessel F rep ρ 
         ‖quotientPairing F F x‖ₑ ^ 2 ≤
       .ofReal ((1 + b⁻¹ ^ 12) ^ 2 / deg) * card I ^ 2 := by
 ```
-<sub>`frag:8b1443cf` · L503–517 · uses [`IsCutBessel`](../RealShells.lean/02-IsCutBessel.md#frag-1f93f1a4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`quotientPairing`](09-quotientPairing.md#frag-d6cc9f20), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`positionBall`](../RealShells.lean/03-positionBall.md#frag-43c1b119)</sub>
+<sub>`frag:8b1443cf` · L503–517 · uses [`IsCutBessel`](../RealShells.lean/02-IsCutBessel.md#frag-1f93f1a4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`quotientPairing`](09-quotientPairing.md#frag-d6cc9f20), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +138,7 @@ TODO(agent): one line saying what this block is.
       rw [div_eq_mul_inv, ofReal_mul (sq_nonneg _), ofReal_pow (by positivity) 2,
         ofReal_add zero_le_one (by positivity), ofReal_one, mul_assoc]
 ```
-<sub>`frag:0ec1e066` · L519–558 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`positionBall`](../RealShells.lean/03-positionBall.md#frag-43c1b119), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`quotientPairing`](09-quotientPairing.md#frag-d6cc9f20), [`IsCutBessel.norm_le_of_mem_positionBall`](16-IsCutBessel.norm_le_of_mem_positionBall.md#frag-67665786), [`sq_error_mul_ballBound_le`](17-sq_error_mul_ballBound_le.md#frag-99c57e0c), [`IsCutBessel.enorm_quotientPairing_sub_le`](12-IsCutBessel.enorm_quotientPairing_sub_le.md#frag-04671964) +1 more</sub>
+<sub>`frag:0ec1e066` · L519–558 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`positionBall`](../RealShells.lean/03-positionBall.md#frag-43c1b119), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`quotientPairing`](09-quotientPairing.md#frag-d6cc9f20), [`IsCutBessel.norm_le_of_mem_positionBall`](16-IsCutBessel.norm_le_of_mem_positionBall.md#frag-67665786), [`sq_error_mul_ballBound_le`](17-sq_error_mul_ballBound_le.md#frag-99c57e0c) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

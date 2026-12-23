@@ -38,6 +38,7 @@ content_hash: 79ec302e72b8
 **Depends on:**
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`dualComponent`, `invAutInFrame`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-c9539488) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 
 **Used by:**
@@ -70,7 +71,7 @@ component of `x⁻¹ y⁻¹ x` at `w₀`. -/
 def localAut (y : GL n E) (x : GL n (𝔸f E)) : GL n (LocField w₀.1) :=
   dualComponent w₀ (invAutInFrame y x)
 ```
-<sub>`frag:9d0e056a` · L402–405 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`dualComponent`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-c9539488), [`invAutInFrame`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-dc550b89)</sub>
+<sub>`frag:9d0e056a` · L402–405 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`dualComponent`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-c9539488), [`invAutInFrame`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-dc550b89)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

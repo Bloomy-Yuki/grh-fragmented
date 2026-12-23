@@ -38,6 +38,7 @@ content_hash: 487891e4b97b
 
 **Depends on:**
 - [`FrameMatrix`, `G₁`, `J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`hermOfReal`, `gramCoords`](../../../../Lib/DiscreteSeries/Haar/GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-f25100c7) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
 - [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`dualFrameOfGram`](07-dualFrameOfGram.md#frag-08b19f7e)
@@ -70,7 +71,7 @@ theorem gramCoords_dualFrameOfGram_mul {Z : 𝔰.FrameMatrix} (hZ : Z.det ≠ 0)
     gram_dualFrameOfGram (by simp [Matrix.mul_assoc]) h_corner]
   simp [← Matrix.mul_assoc, ← conjTranspose_mul, hZ]
 ```
-<sub>`frag:cf16b32f` · L499–508 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`hermOfReal`](../../../../Lib/DiscreteSeries/Haar/GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-f25100c7), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`gramCoords`](../../../../Lib/DiscreteSeries/Haar/GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-23b0e3b3), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`dualFrameOfGram`](07-dualFrameOfGram.md#frag-08b19f7e), [`gramCoords_U_mul`](../../../../Lib/DiscreteSeries/Haar/GramPolar.lean/03-IsHermitianInvolution.norm_det-and-2-more.md#frag-5f018b28) +3 more</sub>
+<sub>`frag:cf16b32f` · L499–508 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`hermOfReal`](../../../../Lib/DiscreteSeries/Haar/GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-f25100c7), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`gramCoords`](../../../../Lib/DiscreteSeries/Haar/GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-23b0e3b3), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`dualFrameOfGram`](07-dualFrameOfGram.md#frag-08b19f7e) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,7 +38,9 @@ content_hash: a678baae893e
 
 **Depends on:**
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HasLargeGap`, `formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`G₁`, `J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`IsBesselFunction`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/31-IsBesselFunction.md#frag-99a04f6a) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -47,11 +49,12 @@ content_hash: a678baae893e
 - [`_root_.New.formalDegree_pos`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/21-integrable-and-3-more.md#frag-c23a0ed5) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`isIdempotentKernel_dsCoeffInFrame`](../../../../Lib/Weil/Periods/Grading.lean/50-isIdempotentKernel_dsCoeffInFrame.md#frag-c9af657d) · `src/Lib/Weil/Periods/Grading.lean`
 - [`lintegral_enorm_sq`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/05-lintegral_enorm_sq.md#frag-66a6c77b) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
-- [`IsBoundedMeasurable.of_continuous`](../../../../Lib/General/Measure/IdempotentKernel.lean/04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-02c3ffb7) · `src/Lib/General/Measure/IdempotentKernel.lean`
+- [`IsBoundedMeasurable.of_continuous`, `IsBoundedMeasurable.memLp_top`](../../../../Lib/General/Measure/IdempotentKernel.lean/04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-02c3ffb7) · `src/Lib/General/Measure/IdempotentKernel.lean`
 - [`DiscreteSeries.norm_dsCoeff_le_one`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/15-DiscreteSeries.norm_dsCoeff_le_one.md#frag-efc3681f) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`DiscreteSeries.integral_comp_frameEquiv`](../../../../Lib/Weil/Periods/Grading.lean/49-continuous_dsCoeffInFrame-and-2-more.md#frag-c6ae8ddf) · `src/Lib/Weil/Periods/Grading.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_besselSystem`](../FillingData.lean/14-exists_besselSystem.md#frag-c65938ee) · `src/New/Spanning/Bessel/FillingData.lean`
 <!-- /frag:links -->
 
 <a id="frag-ff4fbf6e"></a>
@@ -78,7 +81,7 @@ theorem IsBesselFunction.lintegral_enorm_sq_integral_inner_translate
       ENNReal.ofReal l.formalDegree⁻¹ *
         (∫⁻ y : 𝔰.G₁, ‖F y‖ₑ ^ 2 ∂besselQuotMeasure) ^ 2 := by
 ```
-<sub>`frag:ff4fbf6e` · L246–259 · uses [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`IsBesselFunction`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/31-IsBesselFunction.md#frag-99a04f6a), [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005), [`convolve`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-6351cfe1), [`formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e) +1 more</sub>
+<sub>`frag:ff4fbf6e` · L246–259 · uses [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`IsBesselFunction`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/31-IsBesselFunction.md#frag-99a04f6a), [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +122,7 @@ TODO(agent): one line saying what this block is.
   rw [h_norm, lintegral_enorm_sq F_int hF.memLp_top, ← ofReal_norm,
     Complex.norm_of_nonneg (integral_nonneg fun _ ↦ sq_nonneg _)]
 ```
-<sub>`frag:178ea3bb` · L261–281 · uses [`formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`_root_.New.formalDegree_pos`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/21-integrable-and-3-more.md#frag-c23a0ed5), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005), [`HCParam.dsCoeffInFrame`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-65b8abbd), [`isIdempotentKernel_dsCoeffInFrame`](../../../../Lib/Weil/Periods/Grading.lean/50-isIdempotentKernel_dsCoeffInFrame.md#frag-c9af657d), [`lintegral_enorm_sq`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/05-lintegral_enorm_sq.md#frag-66a6c77b), [`IsBoundedMeasurable.of_continuous`](../../../../Lib/General/Measure/IdempotentKernel.lean/04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-02c3ffb7) +3 more</sub>
+<sub>`frag:178ea3bb` · L261–281 · uses [`formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`_root_.New.formalDegree_pos`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/21-integrable-and-3-more.md#frag-c23a0ed5), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005), [`HCParam.dsCoeffInFrame`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-65b8abbd), [`isIdempotentKernel_dsCoeffInFrame`](../../../../Lib/Weil/Periods/Grading.lean/50-isIdempotentKernel_dsCoeffInFrame.md#frag-c9af657d), [`lintegral_enorm_sq`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/05-lintegral_enorm_sq.md#frag-66a6c77b) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

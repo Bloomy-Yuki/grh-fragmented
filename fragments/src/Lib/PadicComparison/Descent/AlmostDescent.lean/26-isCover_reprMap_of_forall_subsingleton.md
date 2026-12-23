@@ -49,6 +49,7 @@ content_hash: 104c51d60b9b
 - [`almostCoeff`](02-tensorCoeff-and-1-more.md#frag-6ce15659)
 - [`HasUniversalPoints`](../../../Cohomology/Etale/BijectiveComparisons.lean/43-HasUniversalPoints.md#frag-3f5593a0) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`pointMap`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`HasUniversalPoints.isCohomEquiv_incl_iff`](../../../Cohomology/Etale/BijectiveComparisons.lean/46-HasUniversalPoints.isCohomEquiv_incl_iff.md#frag-3cff0fbd) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`relFreeAb.isCohomEquiv_iff_subsingleton_rel`](../../../Cohomology/Etale/RelativeChains.lean/02-relFreeAb.shortExact-and-2-more.md#frag-f5053368) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 
 **Used by:**
@@ -135,7 +136,7 @@ TODO(agent): one line saying what this block is.
       ULift.down_injective (ObjectProperty.hom_ext _ ?_)⟩
     ext
 ```
-<sub>`frag:a112fe83` · L790–828 · uses [`PerfectAlg`](../../../General/Algebra/PerfectAlgebras.lean/03-PerfectAlg-and-3-more.md#frag-3be37a01), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`restrictAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc), [`perfectAlgAlong`](24-perfectAlgAlong.md#frag-77b665fe), [`HasUniversalPoints`](../../../Cohomology/Etale/BijectiveComparisons.lean/43-HasUniversalPoints.md#frag-3f5593a0), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`almostCoeff`](02-tensorCoeff-and-1-more.md#frag-6ce15659), [`tensorWith.mk`](../TestCategory.lean/08-asModules-and-3-more.md#frag-2a555359) +4 more</sub>
+<sub>`frag:a112fe83` · L790–828 · uses [`PerfectAlg`](../../../General/Algebra/PerfectAlgebras.lean/03-PerfectAlg-and-3-more.md#frag-3be37a01), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`restrictAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc), [`perfectAlgAlong`](24-perfectAlgAlong.md#frag-77b665fe), [`HasUniversalPoints`](../../../Cohomology/Etale/BijectiveComparisons.lean/43-HasUniversalPoints.md#frag-3f5593a0), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`almostCoeff`](02-tensorCoeff-and-1-more.md#frag-6ce15659), [`tensorWith.mk`](../TestCategory.lean/08-asModules-and-3-more.md#frag-2a555359) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

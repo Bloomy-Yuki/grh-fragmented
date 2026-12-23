@@ -43,6 +43,8 @@ Here $\Theta_1$ is the chain of $m$ lifts for the trivial twist, main is the mai
 
 **Depends on:**
 - [`integralRamified`](13-integralRamified.md#frag-3ab339a1)
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`chosenGL`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`Θ`](../../Determinant/Chain/NormOfChain.lean/05-fragment-and-1-more.md#frag-0af0119b) · `src/New/Determinant/Chain/NormOfChain.lean`
 - [`normalizedPoincare`, `scaledInclusion`, `projectedPoincare`](11-seesawConst-and-3-more.md#frag-2e504d55)
@@ -103,7 +105,7 @@ theorem span_short_integralRamified_eq_top :
       (D.Θ 1 (D.normalizedPoincare s φ)).normSqAt σ ≤
         exp (D.mainAmount - D.m * D.totalRemainder + D.f * D.a * D.logB ^ 4)} = ⊤ := by
 ```
-<sub>`frag:2c4e75df` · L267–284 · uses [`integralRamified`](13-integralRamified.md#frag-3ab339a1), [`chosenGL`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`Θ`](../../Determinant/Chain/NormOfChain.lean/05-fragment-and-1-more.md#frag-0af0119b), [`normalizedPoincare`](11-seesawConst-and-3-more.md#frag-2e504d55), [`mainAmount`](../PrimeSums.lean/04-mainAmount-and-2-more.md#frag-9ba440b4), [`totalRemainder`](../PrimeSums.lean/04-mainAmount-and-2-more.md#frag-3169b991), [`f`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`a`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a)</sub>
+<sub>`frag:2c4e75df` · L267–284 · uses [`integralRamified`](13-integralRamified.md#frag-3ab339a1), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`chosenGL`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`Θ`](../../Determinant/Chain/NormOfChain.lean/05-fragment-and-1-more.md#frag-0af0119b), [`normalizedPoincare`](11-seesawConst-and-3-more.md#frag-2e504d55), [`mainAmount`](../PrimeSums.lean/04-mainAmount-and-2-more.md#frag-9ba440b4), [`totalRemainder`](../PrimeSums.lean/04-mainAmount-and-2-more.md#frag-3169b991) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -149,7 +151,7 @@ Proof: size of the composite lift.
   grw [D.normSqAt_normalizedPoincare, h_target, ← exp_add, exp_le_exp, β_def]
   linarith [D.log_invGainFactor_le]
 ```
-<sub>`frag:60945be7` · L286–314 · uses [`span_isShort_ramifiedSourceForms_eq_top`](../../UpperBound/Size/ShortColumns.lean/50-span_isShort_ramifiedSourceForms_eq_top.md#frag-11b577e6), [`PadicPlace`](../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`Translations`](../../UpperBound/Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`IsChainDatum`](../../UpperBound/Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-ec824cd1), [`MFoldTwist`](../Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`ramifiedSourceForms`](../../UpperBound/Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7), [`lowerChain`](../../UpperBound/Objects/RowChain.lean/14-lastLevel-and-2-more.md#frag-53848d34), [`poincare`](../../Spanning/Unfolding/SeriesPeriod.lean/29-besselPoint-and-2-more.md#frag-20887008) +23 more</sub>
+<sub>`frag:60945be7` · L286–314 · uses [`span_isShort_ramifiedSourceForms_eq_top`](../../UpperBound/Size/ShortColumns.lean/50-span_isShort_ramifiedSourceForms_eq_top.md#frag-11b577e6), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`PadicPlace`](../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`Translations`](../../UpperBound/Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`IsChainDatum`](../../UpperBound/Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-ec824cd1), [`MFoldTwist`](../Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`ramifiedSourceForms`](../../UpperBound/Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7) +25 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

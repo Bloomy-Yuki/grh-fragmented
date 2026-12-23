@@ -37,12 +37,20 @@ content_hash: d97f615d26d5
 
 **Depends on:**
 - [`IsCohomEquiv`, `Comparison.pull`](04-CoeffAction-and-9-more.md#frag-404690ff)
+- [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)
+- [`map_comp`](33-map_id-and-2-more.md#frag-e1588403)
 - [`H.push`, `H.map`](03-H-and-9-more.md#frag-ff6e04ec)
 
 **Used by:**
 - [`isCohomEquiv_iff_range`](../DenseSubfunctors.lean/04-isCohomEquiv_iff_range.md#frag-931f616f) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`IsCohomDense.isCohomEquiv_of_fromPreimage`](../DenseSubfunctors.lean/26-IsCohomDense.isCohomEquiv_of_fromPreimage.md#frag-5d6e6841) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
+- [`isCohomEquiv_of_locallyZero`](../RelativeChains.lean/11-isCohomEquiv_of_locallyZero.md#frag-4a1df8e6) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
+- [`EtaleChart.subsingleton_hodgeH_offDiagonal`](../../Hodge/DiagonalClass.lean/03-EtaleChart.subsingleton_hodgeH_offDiagonal.md#frag-41629b89) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
 - [`EtaleChart.exists_section_isCohomEquiv`](../../Hodge/GrothendieckSymbol.lean/37-EtaleChart.exists_section_isCohomEquiv.md#frag-d35b718b) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`subsingleton_H_cokernel_gluing`](../../ProjectiveLine/PerfectLine.lean/25-subsingleton_H_cokernel_gluing.md#frag-db373a92) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
+- [`exists_isLerayHirschBasis_of_isCohomDense`](../../ProjectiveLine/TiltedLineFormula.lean/08-exists_isLerayHirschBasis_of_isCohomDense.md#frag-8bd2abf3) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`isCohomEquiv_pushout_desc`](../../ProjectiveLine/TiltedLineFormula.lean/15-isCohomEquiv_pushout_desc.md#frag-a16ed213) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre_killingPlaces`](../../ProperBaseChange/Theorem.lean/14-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre_killin.md#frag-572099a9) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`H.push_bijective_of_points`](../DenseSubfunctors.lean/16-H.push_bijective_of_points.md#frag-f33d059c) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`smul_grothendieckSymbol_eq_fractionClass`](../../Hodge/GrothendieckSymbol.lean/18-smul_grothendieckSymbol_eq_fractionClass.md#frag-5322a0ce) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`H.pi_bijective`](../../../General/Algebra/LongExactSequences.lean/31-H.pi_bijective.md#frag-2baf8791) · `src/Lib/General/Algebra/LongExactSequences.lean`
@@ -69,7 +77,7 @@ lemma IsCohomEquiv.comp_iff (h' : IsCohomEquiv F α') :
   rw [show ⇑(H.map F (α' ≫ α) n) = H.map F α' n ∘ H.map F α n from funext (H.map_comp α' α)]
   exact (h' n).of_comp_iff' _
 ```
-<sub>`frag:daadb43d` · L923–931 · uses [`IsCohomEquiv`](04-CoeffAction-and-9-more.md#frag-404690ff)</sub>
+<sub>`frag:daadb43d` · L923–931 · uses [`IsCohomEquiv`](04-CoeffAction-and-9-more.md#frag-404690ff), [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`map_comp`](33-map_id-and-2-more.md#frag-e1588403)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +103,7 @@ lemma pull_id_eq_push : pull ⟨𝟭 C, β⟩ (𝟙 N) n = push N β n := by
   ext
   simp [mapExactFunctor_restrictAlong_id, pull, H.map, H.push, mapExtAddHom]
 ```
-<sub>`frag:755c2824` · L934–939 · uses [`Comparison.pull`](04-CoeffAction-and-9-more.md#frag-afb04ac7), [`H.push`](03-H-and-9-more.md#frag-ff6e04ec), [`H.map`](03-H-and-9-more.md#frag-e6fcd0ac)</sub>
+<sub>`frag:755c2824` · L934–939 · uses [`Comparison.pull`](04-CoeffAction-and-9-more.md#frag-afb04ac7), [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H.push`](03-H-and-9-more.md#frag-ff6e04ec), [`H.map`](03-H-and-9-more.md#frag-e6fcd0ac)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,8 +38,9 @@ content_hash: b36bd3a07a39
 
 **Depends on:**
 - [`IsPeriodMatrix`](10-IsPeriodMatrix.md#frag-ec41f219)
-- [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`E`](../Charts.lean/20-E.md#frag-8b1e2845) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
@@ -81,7 +82,7 @@ lemma exists_frobenius_preimage (hU : c.IsPeriodMatrix U h v) {x : d → Ainf} {
       U *ᵥ c.extendToBPlus f' ∘ y' = c.E.val ^ h • w' ∧
       ∀ i : d, frobEnd (w' i) = (v * c.E.val ^ h) • w i := by
 ```
-<sub>`frag:47b671e1` · L416–427 · uses [`IsPeriodMatrix`](10-IsPeriodMatrix.md#frag-ec41f219), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`extendToBPlus`](../Bicommutant.lean/09-extendToBPlus.md#frag-ff22ca14)</sub>
+<sub>`frag:47b671e1` · L416–427 · uses [`IsPeriodMatrix`](10-IsPeriodMatrix.md#frag-ec41f219), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`extendToBPlus`](../Bicommutant.lean/09-extendToBPlus.md#frag-ff22ca14)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -146,7 +147,7 @@ TODO(agent): one line saying what this block is.
     _ = frobEnd (ainfToBPlus c.E.val) ^ h * (v * c.E.val ^ h) • w i := by
       simp [hw, mulVec_smul, Units.smul_def, smul_def (A := BPlus), mul_left_comm, mul_assoc]
 ```
-<sub>`frag:37cdfd4a` · L429–473 · uses [`exists_mulVec_mulVec_eq_smul`](18-mulVec_injective-and-1-more.md#frag-ff5d6da7), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`frobEnd_bijective`](../../PeriodRings/Ainf.lean/43-frobEnd_bijective-and-6-more.md#frag-4d5d760e), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`mulVec_injective`](18-mulVec_injective-and-1-more.md#frag-72e683e4), [`exists_mulVec_eq_smul_of_frobEnd`](15-exists_mulVec_eq_smul_of_frobEnd.md#frag-ff67559d) +9 more</sub>
+<sub>`frag:37cdfd4a` · L429–473 · uses [`exists_mulVec_mulVec_eq_smul`](18-mulVec_injective-and-1-more.md#frag-ff5d6da7), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`frobEnd_bijective`](../../PeriodRings/Ainf.lean/43-frobEnd_bijective-and-6-more.md#frag-4d5d760e), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`mulVec_injective`](18-mulVec_injective-and-1-more.md#frag-72e683e4) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

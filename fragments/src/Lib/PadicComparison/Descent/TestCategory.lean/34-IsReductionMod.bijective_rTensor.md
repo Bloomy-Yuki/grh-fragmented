@@ -40,7 +40,8 @@ content_hash: 44c62a706efa
 - [`IsReductionMod`](26-perfectRing_locConstAlg-and-3-more.md#frag-71a390a8)
 - [`IsReductionMod.exact`, `IsReductionMod.surjective`](27-IsReductionMod.surjective-and-2-more.md#frag-9c82d692)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff`](../../Primitive/PeriodCoefficients.lean/11-CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff.md#frag-d1f4ab1a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-36655d62"></a>

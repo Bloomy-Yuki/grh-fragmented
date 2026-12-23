@@ -43,11 +43,16 @@ content_hash: 444761fcb846
 - [`New.IsLocalArtin.exists_frob_of_isUniformiser`](../../Local/ArtinMap.lean/08-New.IsLocalArtin.exists_frob_of_isUniformiser.md#frag-59217646) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`valuation_smul_div_sub_lt_one`](../../Local/ArtinMap.lean/29-valuation_smul_div_sub_lt_one.md#frag-4d6bdf9d) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`mem_zmultiples_of_index_prime`](../../Local/InvariantMap.lean/03-mem_zmultiples_of_index_prime.md#frag-e9ea0b30) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`mem_zmultiples_of_resH2_eq_zero`](../../Local/InvariantMap.lean/04-mem_zmultiples_of_resH2_eq_zero.md#frag-11df70eb) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`exists_isClassOfInvariant`](../../Local/InvariantMap.lean/05-exists_isClassOfInvariant.md#frag-7144f842) · `src/Lib/ClassField/Local/InvariantMap.lean`
 - [`pairMapH2_classOfInvariant_of_ordRat_eq`](../../Local/InvariantMap.lean/07-pairMapH2_classOfInvariant_of_ordRat_eq.md#frag-dc509303) · `src/Lib/ClassField/Local/InvariantMap.lean`
 - [`pairMapH2_classOfInvariant`](../../Local/InvariantMap.lean/08-pairMapH2_classOfInvariant.md#frag-1dfcebb7) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`_root_.New.Cohomology.resH2_classOfInvariant`](../../Local/InvariantMap.lean/09-_root_.New.Cohomology.resH2_classOfInvariant.md#frag-c918dd2f) · `src/Lib/ClassField/Local/InvariantMap.lean`
 - [`Period.dual_reduction_equivariant`](../../LocalDuality/CrystallineDuality.lean/34-Period.dual_reduction_equivariant.md#frag-4c0bd836) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_card_dvd`](../../LocalDuality/CrystallineDuality.lean/35-Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_.md#frag-0c984b8b) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [commands](../../LocalDuality/DualityInequality.lean/01-imports.md#frag-170f3cf9) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
+- [`card_mul_card_le_of_le_pairingAnnihilator`](../../LocalDuality/DualityInequality.lean/06-card_mul_card_le_of_le_pairingAnnihilator.md#frag-ad1bed37) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
+- [`DiscreteModule.local_duality_card_dvd`](../../LocalDuality/DualityInequality.lean/08-DiscreteModule.local_duality_card_dvd.md#frag-680ee79e) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 - [`New.exists_local_root_near_one`](../../LocalDuality/KummerFiniteness.lean/03-New.exists_local_root_near_one.md#frag-4a1cf807) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
 - [`New.IsLocalGalois.finite_quotient_span_singleton`](../../LocalDuality/KummerFiniteness.lean/04-New.IsLocalGalois.finite_quotient_span_singleton.md#frag-835f794c) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
 - [`New.IsLocalGalois.exists_surjective_ord`](../../LocalDuality/KummerFiniteness.lean/06-New.IsLocalGalois.exists_surjective_ord.md#frag-a1d73175) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
@@ -69,10 +74,16 @@ content_hash: 444761fcb846
 - [`valuation_residueCard_lt_one`](../LocalFields.lean/13-valuation_residueCard_lt_one.md#frag-472a1eb7) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`IsLocalExtension`](../LocalFields.lean/15-IsLocalExtension.md#frag-85ff46ec) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`ordRat_eq_nsmul_ordRat_of_valuationVia_eq_zpow`](../LocalFields.lean/16-ordRat_eq_nsmul_ordRat_of_valuationVia_eq_zpow.md#frag-02339ba5) · `src/Lib/ClassField/Places/LocalFields.lean`
+- [`index_le_of_isFrob_pow_mem`](../LocalFields.lean/17-index_le_of_isFrob_pow_mem.md#frag-ce4a4184) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`IsLocalGalois.isLocalExtension`](../LocalFields.lean/18-IsLocalGalois.isLocalExtension.md#frag-bc068945) · `src/Lib/ClassField/Places/LocalFields.lean`
+- [`IsLocalGalois.of_finite`, `IsLocalGalois.isLocalExtension_fixedFieldOf`](../LocalFields.lean/19-IsLocalGalois.of_finite-and-1-more.md#frag-0fde9505) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`IsLocalGalois.exists_ordRat_eq_intCast`](../LocalFields.lean/20-IsLocalGalois.exists_ordRat_eq_intCast.md#frag-2cfac979) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`exists_openNormalSubgroup_apply_eq`](../LocalFields.lean/21-exists_openNormalSubgroup_apply_eq.md#frag-5a5d7895) · `src/Lib/ClassField/Places/LocalFields.lean`
+- [`existsUnique_unramified_char`](../LocalFields.lean/22-existsUnique_unramified_char.md#frag-b6e2e02a) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`IsLocalGalois.exists_valuation_pow_inertia_index`](../TameInertia.lean/06-IsLocalGalois.exists_valuation_pow_inertia_index.md#frag-764d5573) · `src/Lib/ClassField/Places/TameInertia.lean`
+- [`Cohomology.exists_inertia_smul_eq_of_orbit_subset`](../TameInertia.lean/07-Cohomology.exists_inertia_smul_eq_of_orbit_subset.md#frag-8e0954db) · `src/Lib/ClassField/Places/TameInertia.lean`
+- [`IsLocalGalois.stabilizer_le_ker_of_pow_eq`](../TameInertia.lean/09-IsLocalGalois.stabilizer_le_ker_of_pow_eq.md#frag-488d622e) · `src/Lib/ClassField/Places/TameInertia.lean`
+- [`IsLocalGalois.stabilizer_le_ker_of_pow_eq_one`](../TameInertia.lean/12-IsLocalGalois.stabilizer_le_ker_of_pow_eq_one.md#frag-d024593d) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`associated_pow_neg_of_irreducible`](../../../PadicHodge/Kisin/KummerChartExistence.lean/16-associated_pow_neg_of_irreducible.md#frag-d70e6a41) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 <!-- /frag:links -->
 

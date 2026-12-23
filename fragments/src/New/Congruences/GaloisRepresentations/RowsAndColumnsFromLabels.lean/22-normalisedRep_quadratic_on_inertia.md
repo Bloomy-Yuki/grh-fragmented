@@ -38,10 +38,15 @@ content_hash: d6d51156c506
 
 **Depends on:**
 - [`IsLiftSetting`](../SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`IsAuxiliary`](../../Selmer/AuxiliaryPrimes.lean/04-IsAuxiliary.md#frag-6107d4fa) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`badPlaces`](../SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-1ec77384) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`columnCount`, `detExp`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
@@ -86,7 +91,7 @@ lemma normalisedRep_quadratic_on_inertia [DecidableEq n] [Nonempty n] (hc : IsLi
     ∀ g ∈ inertiaAbove (Set.conjClosure ϑ.Q),
       ((normalisedRep O R g).val - ϑ.invAvatar g • 1) * ((normalisedRep O R g).val - 1) = 0 := by
 ```
-<sub>`frag:0dc01518` · L771–787 · uses [`IsLiftSetting`](../SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e), [`IsAuxiliary`](../../Selmer/AuxiliaryPrimes.lean/04-IsAuxiliary.md#frag-6107d4fa), [`badPlaces`](../SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-1ec77384), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`detExp`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-e88664d9), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +7 more</sub>
+<sub>`frag:0dc01518` · L771–787 · uses [`IsLiftSetting`](../SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`IsAuxiliary`](../../Selmer/AuxiliaryPrimes.lean/04-IsAuxiliary.md#frag-6107d4fa) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +122,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Selmer
 ```
-<sub>`frag:c0e688a4` · L789–799 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`natCast_notMem_of_mem_conjClosure`](20-natCast_notMem_of_mem_conjClosure.md#frag-6267eeaa), [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-38538784), [`normalizingAvatar_eq_of_isFrob_inv`](../SelmerHypotheses.lean/31-normalizingAvatar_eq_of_isFrob_inv.md#frag-e8a913e2)</sub>
+<sub>`frag:c0e688a4` · L789–799 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`natCast_notMem_of_mem_conjClosure`](20-natCast_notMem_of_mem_conjClosure.md#frag-6267eeaa), [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-38538784), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`normalizingAvatar_eq_of_isFrob_inv`](../SelmerHypotheses.lean/31-normalizingAvatar_eq_of_isFrob_inv.md#frag-e8a913e2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

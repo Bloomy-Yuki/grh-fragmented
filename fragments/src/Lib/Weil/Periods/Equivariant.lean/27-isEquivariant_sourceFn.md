@@ -39,6 +39,8 @@ content_hash: e9a4d2e19e8b
 - [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`AlgForm`, `algFormCoeff`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`IsEquivariant`](22-IsEquivariant.md#frag-56c1fe8e)
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`sourceFn`](23-sourceFn.md#frag-b6e5873a)
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`isAutomorphic_algFormCoeff`](../../../Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/05-isAutomorphic_algFormCoeff.md#frag-b4d46207) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
@@ -59,9 +61,12 @@ content_hash: e9a4d2e19e8b
 - [`inclX_mem_ratBessel`](../Grading.lean/22-inclX_mem_ratBessel.md#frag-4d4c0eb1) · `src/Lib/Weil/Periods/Grading.lean`
 - [`unipotentChar_of_mem_Gamma`](20-unipotentChar_of_mem_Gamma.md#frag-689a4046)
 - [`mem_unipotent`](../Grading.lean/15-mem_unipotent.md#frag-3a78f48a) · `src/Lib/Weil/Periods/Grading.lean`
+- [`IsAutomorphic`](../../../Adelic/AutomorphicForms/Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 
 **Used by:**
 - [`exists_integral_poincareSeries_eq_period`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/27-exists_integral_poincareSeries_eq_period.md#frag-ab918dda) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`isEquivariant_sourceFn`](../../../../New/UpperBound/Objects/PoincareMap.lean/11-isEquivariant_sourceFn.md#frag-78e187f8) · `src/New/UpperBound/Objects/PoincareMap.lean`
+- [`isEquivariant_unfoldStageOn`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/21-unfoldStage_update-and-3-more.md#frag-ad839179) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-4e340343"></a>
@@ -80,7 +85,7 @@ TODO(agent): one line saying what this block is.
 lemma isEquivariant_sourceFn (hs : Odd s) (t : (WeylIndex X κ → ℂ) →ₗ[ℂ] ℂ)
     (φ : AlgForm (E := E) X κ e) : Y.IsEquivariant (Y.sourceFn t φ) := by
 ```
-<sub>`frag:4e340343` · L401–406 · uses [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`AlgForm`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`IsEquivariant`](22-IsEquivariant.md#frag-56c1fe8e), [`sourceFn`](23-sourceFn.md#frag-b6e5873a)</sub>
+<sub>`frag:4e340343` · L401–406 · uses [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`AlgForm`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`IsEquivariant`](22-IsEquivariant.md#frag-56c1fe8e), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`sourceFn`](23-sourceFn.md#frag-b6e5873a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +136,7 @@ TODO(agent): one line saying what this block is.
       Y.leviPart_eq_one_iff.mpr (Y.mem_unipotent.mpr fun b a h_lt ↦ hu b a (by omega))
     rw [sourceFn, h_mul, map_mul, h_levi, map_one, inv_one, mul_one, one_mul, mul_assoc, sourceFn]
 ```
-<sub>`frag:6b3453ed` · L408–438 · uses [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`algFormCoeff`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-977d2b45), [`isAutomorphic_algFormCoeff`](../../../Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/05-isAutomorphic_algFormCoeff.md#frag-b4d46207), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0) +15 more</sub>
+<sub>`frag:6b3453ed` · L408–438 · uses [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`algFormCoeff`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-977d2b45), [`isAutomorphic_algFormCoeff`](../../../Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/05-isAutomorphic_algFormCoeff.md#frag-b4d46207), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,10 +37,14 @@ content_hash: c01d6c24c426
 
 **Depends on:**
 - [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`shiftedEntry`](02-doubledBlock-and-2-more.md#frag-048fbf34)
 - [`isMatch_std_iff`](12-isMatch_std_iff.md#frag-c99d8ee6)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`isBlockRule_iff_isMatch_of_le`](16-isBlockRule_iff_isMatch_of_le.md#frag-adba67ad)
+- [`IsBlockRule.shiftedEntry_ne_zero`](21-IsBlockRule.shiftedEntry_ne_zero.md#frag-f4b66ac3)
+- [`le_div_two_add_of_paramsCorrespond`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/09-le_div_two_add_of_paramsCorrespond.md#frag-0ab864e9) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 <!-- /frag:links -->
 
 <a id="frag-0cc34832"></a>
@@ -62,7 +66,7 @@ lemma IsMatch.exists_row_of_le (h : IsMatch (.std t s γ (-γ')) l' (-l)) (hle :
   have hdiff : (card n : ℤ) - card n' ≤ 0 := by omega
   exact (hcols c).resolve_right (hdiff.trans (abs_nonneg _)).not_gt
 ```
-<sub>`frag:0cc34832` · L290–298 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`shiftedEntry`](02-doubledBlock-and-2-more.md#frag-048fbf34), [`isMatch_std_iff`](12-isMatch_std_iff.md#frag-c99d8ee6)</sub>
+<sub>`frag:0cc34832` · L290–298 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`shiftedEntry`](02-doubledBlock-and-2-more.md#frag-048fbf34), [`isMatch_std_iff`](12-isMatch_std_iff.md#frag-c99d8ee6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

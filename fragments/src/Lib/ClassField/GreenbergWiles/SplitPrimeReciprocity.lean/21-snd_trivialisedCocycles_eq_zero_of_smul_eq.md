@@ -38,6 +38,7 @@ content_hash: 4c4f511119bc
 
 **Depends on:**
 - [`TrivialOn`](../../../General/Algebra/CartanMap.lean/02-IsHigmanProjective-and-1-more.md#frag-ba542116) · `src/Lib/General/Algebra/CartanMap.lean`
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`PlaceAboveLevel`](../SelmerLevels.lean/04-PlaceAboveLevel-and-1-more.md#frag-8a9a96dd) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4)
 - [`mem_trivialisedCocycles`](03-mem_trivialisedCocycles.md#frag-19caef3d)
@@ -66,7 +67,7 @@ private lemma snd_trivialisedCocycles_eq_zero_of_smul_eq
   obtain ⟨-, hP_triv, -⟩ := mem_trivialisedCocycles.mp hP
   simpa [h_fix, h_triv _ q.prop] using hP_triv q y
 ```
-<sub>`frag:089f97a9` · L535–543 · uses [`TrivialOn`](../../../General/Algebra/CartanMap.lean/02-IsHigmanProjective-and-1-more.md#frag-ba542116), [`PlaceAboveLevel`](../SelmerLevels.lean/04-PlaceAboveLevel-and-1-more.md#frag-8a9a96dd), [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4), [`mem_trivialisedCocycles`](03-mem_trivialisedCocycles.md#frag-19caef3d)</sub>
+<sub>`frag:089f97a9` · L535–543 · uses [`TrivialOn`](../../../General/Algebra/CartanMap.lean/02-IsHigmanProjective-and-1-more.md#frag-ba542116), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`PlaceAboveLevel`](../SelmerLevels.lean/04-PlaceAboveLevel-and-1-more.md#frag-8a9a96dd), [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4), [`mem_trivialisedCocycles`](03-mem_trivialisedCocycles.md#frag-19caef3d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

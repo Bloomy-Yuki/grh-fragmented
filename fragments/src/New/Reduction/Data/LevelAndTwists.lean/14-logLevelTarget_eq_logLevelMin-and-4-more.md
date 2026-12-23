@@ -44,6 +44,8 @@ $$\log N_-\le\log N\le\log N_-+\sqrt{\log b},\qquad m\log b\le\log N\le 30\,m\lo
 
 **Depends on:**
 - [`logLevelTarget`](13-logLevelTarget.md#frag-94f8ce6a)
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.Parameters.logLevelMin`](../AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md#frag-45d79cd5) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`M`](../AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`Φ`, `cyclotomicConductor`](../AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -83,7 +85,7 @@ lemma logLevelTarget_eq_logLevelMin :
     D.logLevelTarget = P.logLevelMin D.towerExp D.m D.weight D.M D.logB :=
   rfl
 ```
-<sub>`frag:ab138bab` · L223–227 · uses [`logLevelTarget`](13-logLevelTarget.md#frag-94f8ce6a), [`New.Parameters.logLevelMin`](../AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md#frag-45d79cd5), [`M`](../AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda)</sub>
+<sub>`frag:ab138bab` · L223–227 · uses [`logLevelTarget`](13-logLevelTarget.md#frag-94f8ce6a), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Parameters.logLevelMin`](../AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md#frag-45d79cd5), [`M`](../AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +112,7 @@ lemma logLevelTarget_mem_Icc : D.logLevelTarget ∈ Icc (D.m * D.logB) (24 * D.m
   exact P.logLevelMin_mem_Icc h_two_le_m D.le_of_hasLogBound
     (fun τ ↦ ⟨h_one_le_weight τ, D.weight_le_b τ⟩) D.M_mem_Icc D.le_of_hasLogBound
 ```
-<sub>`frag:0847dfdb` · L230–239 · uses [`logLevelTarget`](13-logLevelTarget.md#frag-94f8ce6a), [`Φ`](../AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`le_of_hasLogBound`](../Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd), [`ten_thousand_le_m`](../Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-b29474d1), [`logLevelTarget_eq_logLevelMin`](#frag-ab138bab), [`Parameters.logLevelMin_mem_Icc`](../AdmissibleData.lean/11-Parameters.logLevelMin_mem_Icc.md#frag-749a43f4), [`weight_le_b`](04-weight_le_b-and-2-more.md#frag-0fc68d34), [`M_mem_Icc`](../Magnitudes.lean/27-M_mem_Icc.md#frag-80b7f513)</sub>
+<sub>`frag:0847dfdb` · L230–239 · uses [`logLevelTarget`](13-logLevelTarget.md#frag-94f8ce6a), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`le_of_hasLogBound`](../Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd), [`ten_thousand_le_m`](../Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-b29474d1), [`logLevelTarget_eq_logLevelMin`](#frag-ab138bab), [`Parameters.logLevelMin_mem_Icc`](../AdmissibleData.lean/11-Parameters.logLevelMin_mem_Icc.md#frag-749a43f4) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -133,7 +135,7 @@ lemma N_modEq_one : D.N ≡ 1 [MOD D.cyclotomicConductor] :=
   D.N_modEq_one_q₂_sq.of_dvd ((q₁_mul_d_dvd_q₂ : D.cyclotomicConductor ∣ P.q₂ D.towerExp).pow
     two_ne_zero)
 ```
-<sub>`frag:0e8ab02f` · L242–247 · uses [`cyclotomicConductor`](../AdmissibleData.lean/04-x-and-9-more.md#frag-9cd7d4c0), [`q₂`](../FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567)</sub>
+<sub>`frag:0e8ab02f` · L242–247 · uses [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`cyclotomicConductor`](../AdmissibleData.lean/04-x-and-9-more.md#frag-9cd7d4c0), [`q₂`](../FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -156,7 +158,7 @@ lemma log_N_mem_Icc_logLevelTarget :
   rw [logLevelTarget_eq_logLevelMin, M]
   exact D.log_N_mem
 ```
-<sub>`frag:23f5f09f` · L250–255 · uses [`logLevelTarget`](13-logLevelTarget.md#frag-94f8ce6a), [`logLevelTarget_eq_logLevelMin`](#frag-ab138bab), [`M`](../AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda)</sub>
+<sub>`frag:23f5f09f` · L250–255 · uses [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`logLevelTarget`](13-logLevelTarget.md#frag-94f8ce6a), [`logLevelTarget_eq_logLevelMin`](#frag-ab138bab), [`M`](../AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -179,7 +181,7 @@ lemma log_N_mem_Icc : Real.log D.N ∈ Icc (D.m * D.logB) (30 * D.m * D.logB) :=
   obtain ⟨h_log_ge, h_log_le⟩ := D.log_N_mem_Icc_logLevelTarget
   constructor <;> linarith
 ```
-<sub>`frag:fd6b66f5` · L258–263 · uses [`le_of_hasLogBound`](../Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd), [`logLevelTarget_mem_Icc`](#frag-0847dfdb), [`log_N_mem_Icc_logLevelTarget`](#frag-23f5f09f)</sub>
+<sub>`frag:fd6b66f5` · L258–263 · uses [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`le_of_hasLogBound`](../Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd), [`logLevelTarget_mem_Icc`](#frag-0847dfdb), [`log_N_mem_Icc_logLevelTarget`](#frag-23f5f09f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -35,7 +35,8 @@ content_hash: 490378e6c5bd
 <!-- frag:links -->
 **Source:** [`src/Lib/General/Geometry/EtaleCharts.lean` L553–559](../../../../../../src/Lib/General/Geometry/EtaleCharts.lean#L553-L559) · **File overview:** [EtaleCharts.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
 - [`existsUnique_lift_of_etale_polyEval`](31-existsUnique_lift_of_etale_polyEval.md#frag-bb266065)
@@ -59,7 +60,7 @@ lemma map_aeval_of_forall_eq {x : Fin d → R} {b : Fin d → A} (φ : R ⟶ A)
   rw [← funext hφ]
   exact comp_aeval_apply _ φ.hom p
 ```
-<sub>`frag:a3eadd45` · L553–559</sub>
+<sub>`frag:a3eadd45` · L553–559 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

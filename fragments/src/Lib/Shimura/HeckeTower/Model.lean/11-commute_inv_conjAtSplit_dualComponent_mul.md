@@ -40,6 +40,7 @@ content_hash: d5906b575fde
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`GU`](../../Uniformisation/AdelicFrames.lean/06-GU.md#frag-bf85dc1f) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`SplitFinPlace`](../HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`conjAtSplit`, `dualComponent`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`conjAtSplit_mem_GU`](04-conjAtSplit_unitary-and-4-more.md#frag-22d2393e)
 - [`commute_conjAtSplit`](06-commute_conjAtSplit.md#frag-2cd122ec)
@@ -69,7 +70,7 @@ lemma commute_inv_conjAtSplit_dualComponent_mul {κ : GL n (𝔸f E)} (hκ_GU : 
   have h_ker : (conjAtSplit w (dualComponent w κ))⁻¹ * κ ∈ (dualComponent w).ker := by simp
   exact commute_conjAtSplit ⟨h_GU, h_ker⟩ m
 ```
-<sub>`frag:9211e77e` · L315–324 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`GU`](../../Uniformisation/AdelicFrames.lean/06-GU.md#frag-bf85dc1f), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`conjAtSplit`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38), [`dualComponent`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-c9539488), [`conjAtSplit_mem_GU`](04-conjAtSplit_unitary-and-4-more.md#frag-22d2393e), [`commute_conjAtSplit`](06-commute_conjAtSplit.md#frag-2cd122ec)</sub>
+<sub>`frag:9211e77e` · L315–324 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`GU`](../../Uniformisation/AdelicFrames.lean/06-GU.md#frag-bf85dc1f), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`SplitFinPlace`](../HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`conjAtSplit`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38), [`dualComponent`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-c9539488), [`conjAtSplit_mem_GU`](04-conjAtSplit_unitary-and-4-more.md#frag-22d2393e), [`commute_conjAtSplit`](06-commute_conjAtSplit.md#frag-2cd122ec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

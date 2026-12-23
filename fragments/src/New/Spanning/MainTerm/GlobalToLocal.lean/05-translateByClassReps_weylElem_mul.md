@@ -38,8 +38,12 @@ content_hash: 8a39c091364c
 
 **Depends on:**
 - [`Classes`, `G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`weylOn`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/08-weylOn.md#frag-80ae30c5) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`coe_translateByClassReps`](../../Unfolding/BesselLevelStructure.lean/10-classBasis_eq_latticeBasis_mul_classRep-and-5-more.md#frag-ba8c9e30) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`classBasis`](../../Unfolding/BesselLevelStructure.lean/09-classBasis.md#frag-9f8e2876) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -67,7 +71,7 @@ lemma translateByClassReps_weylElem_mul (c c' : S.Classes) (p : ℕ → Eˣ) (σ
     S.translateByClassReps c c' (weylElem 𝔰.ϱ p * σ) =
       weylElem 𝔰.ϱ (Units.map (algebraMap E (𝔸f E)) ∘ p) * S.translateByClassReps c c' σ := by
 ```
-<sub>`frag:55622b55` · L159–163 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
+<sub>`frag:55622b55` · L159–163 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +101,7 @@ TODO(agent): one line saying what this block is.
 
 end
 ```
-<sub>`frag:1d860d60` · L165–174 · uses [`coe_translateByClassReps`](../../Unfolding/BesselLevelStructure.lean/10-classBasis_eq_latticeBasis_mul_classRep-and-5-more.md#frag-ba8c9e30), [`classBasis`](../../Unfolding/BesselLevelStructure.lean/09-classBasis.md#frag-9f8e2876), [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c), [`besselLatticeBasis`](../../Bessel/Basic.lean/40-besselLatticeBasis.md#frag-d8ed00e5), [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
+<sub>`frag:1d860d60` · L165–174 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221), [`weylOn`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/08-weylOn.md#frag-80ae30c5), [`coe_translateByClassReps`](../../Unfolding/BesselLevelStructure.lean/10-classBasis_eq_latticeBasis_mul_classRep-and-5-more.md#frag-ba8c9e30), [`classBasis`](../../Unfolding/BesselLevelStructure.lean/09-classBasis.md#frag-9f8e2876), [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c), [`besselLatticeBasis`](../../Bessel/Basic.lean/40-besselLatticeBasis.md#frag-d8ed00e5), [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

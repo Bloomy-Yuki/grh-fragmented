@@ -38,6 +38,7 @@ content_hash: 0e0d2d58bb20
 **Depends on:**
 - [`IsAbsIntegrallyClosed`](../../../General/Algebra/AbsIntegrallyClosed.lean/02-frobPow-and-2-more.md#frag-bc7e9f28) · `src/Lib/General/Algebra/AbsIntegrallyClosed.lean`
 - [`ProdRing`](../TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`PadicTest`](../TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`isTest`](03-isTest.md#frag-4e69a022)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -54,7 +55,7 @@ content_hash: 0e0d2d58bb20
 ```lean4
 instance : IsAbsIntegrallyClosed c.ProdRing := c.isTest.toIsAbsIntegrallyClosed
 ```
-<sub>`frag:6b73004b` · L93–93 · uses [`IsAbsIntegrallyClosed`](../../../General/Algebra/AbsIntegrallyClosed.lean/02-frobPow-and-2-more.md#frag-bc7e9f28), [`ProdRing`](../TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654), [`isTest`](03-isTest.md#frag-4e69a022)</sub>
+<sub>`frag:6b73004b` · L93–93 · uses [`IsAbsIntegrallyClosed`](../../../General/Algebra/AbsIntegrallyClosed.lean/02-frobPow-and-2-more.md#frag-bc7e9f28), [`ProdRing`](../TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654), [`PadicTest`](../TestCategory.lean/13-PadicTest.md#frag-23861aed), [`isTest`](03-isTest.md#frag-4e69a022)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

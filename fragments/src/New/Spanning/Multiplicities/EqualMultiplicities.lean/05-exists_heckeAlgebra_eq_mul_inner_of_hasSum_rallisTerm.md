@@ -40,6 +40,8 @@ content_hash: df44e7f71e4f
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`, `Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -50,6 +52,7 @@ content_hash: df44e7f71e4f
 - [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543) · `src/New/UpperBound/Objects/Rows.lean`
 - [`rallisTerm`](../../../Determinant/Norms/AdjointThetaLift.lean/33-rallisTerm-and-1-more.md#frag-6adc9f5b) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`heckeAlgebra`](../HeckeEigensystems.lean/14-heckeAlgebra.md#frag-cc34bd5b) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
+- [`HasGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`exists_rallisTerm_eq_inner`](04-exists_rallisTerm_eq_inner.md#frag-012b7593)
 - [`Gf.ext`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
@@ -91,7 +94,7 @@ lemma exists_heckeAlgebra_eq_mul_inner_of_hasSum_rallisTerm
       (∀ z y : D.principalForms V, B z y = a * inner ℂ z (p.val V y)) ∧
       ∀ z y : D.principalForms V', B' z y = a' * inner ℂ z (p.val V' y) := by
 ```
-<sub>`frag:c27b4428` · L152–175 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) +6 more</sub>
+<sub>`frag:c27b4428` · L152–175 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -148,7 +151,7 @@ TODO(agent): one line saying what this block is.
   · simp [← hB_eq, matrixCoeff]
   · simp [← hB'_eq, matrixCoeff]
 ```
-<sub>`frag:4aaf6e06` · L177–213 · uses [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`heckeAlgebra`](../HeckeEigensystems.lean/14-heckeAlgebra.md#frag-cc34bd5b), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543) +3 more</sub>
+<sub>`frag:4aaf6e06` · L177–213 · uses [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`heckeAlgebra`](../HeckeEigensystems.lean/14-heckeAlgebra.md#frag-cc34bd5b), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

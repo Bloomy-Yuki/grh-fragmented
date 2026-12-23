@@ -40,8 +40,10 @@ content_hash: ec1ab4567d46
 **Source:** [`src/New/Congruences/Lifting/CupOrthogonalityBounds.lean` L519–542](../../../../../../src/New/Congruences/Lifting/CupOrthogonalityBounds.lean#L519-L542) · **File overview:** [CupOrthogonalityBounds.lean](README.md)
 
 **Depends on:**
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`TameChart`](../TameCharts.lean/02-TameChart.md#frag-8aaf4750) · `src/New/Congruences/Lifting/TameCharts.lean`
 - [`exists_tameChart`](../TameCharts.lean/16-exists_tameChart.md#frag-87392f34) · `src/New/Congruences/Lifting/TameCharts.lean`
+- [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`KummerChart.differentBound`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-2cc6cf63) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`NoMultipleNear`](../SidePoints.lean/04-NoMultipleNear.md#frag-e15c0308) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`FitsWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4) · `src/New/Congruences/Lifting/SidePoints.lean`
@@ -67,7 +69,7 @@ lemma exists_tameChart_e_eq_lcm (h_surj : Surjective Γ.overGp.toGp) (hr : r < p
     (fun h_dvd ↦ hr.not_ge (l.out.dvd_factorial.1 h_dvd)) (Finset.lcm_dvd fun i hi ↦ ?_)
   exact Nat.pow_sub_one_dvd_pow_sub_one p (Nat.dvd_factorial (by grind) (mem_Icc.1 hi).2)
 ```
-<sub>`frag:295adbd0` · L519–525 · uses [`TameChart`](../TameCharts.lean/02-TameChart.md#frag-8aaf4750), [`exists_tameChart`](../TameCharts.lean/16-exists_tameChart.md#frag-87392f34)</sub>
+<sub>`frag:295adbd0` · L519–525 · uses [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`TameChart`](../TameCharts.lean/02-TameChart.md#frag-8aaf4750), [`exists_tameChart`](../TameCharts.lean/16-exists_tameChart.md#frag-87392f34), [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +93,7 @@ ramification index. -/
 lemma TameChart.differentBound_le_one (d : TameChart Γ) : d.differentBound ≤ 1 := by
   grind [KummerChart.differentBound, padicValNat.eq_zero_of_not_dvd d.tame]
 ```
-<sub>`frag:14b2b9d2` · L528–531 · uses [`TameChart`](../TameCharts.lean/02-TameChart.md#frag-8aaf4750), [`KummerChart.differentBound`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-2cc6cf63)</sub>
+<sub>`frag:14b2b9d2` · L528–531 · uses [`TameChart`](../TameCharts.lean/02-TameChart.md#frag-8aaf4750), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KummerChart.differentBound`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-2cc6cf63)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

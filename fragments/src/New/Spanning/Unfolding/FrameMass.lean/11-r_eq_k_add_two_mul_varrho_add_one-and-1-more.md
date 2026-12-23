@@ -38,6 +38,8 @@ content_hash: 2575a77c2daa
 **Source:** [`src/New/Spanning/Unfolding/FrameMass.lean` L185–194](../../../../../../src/New/Spanning/Unfolding/FrameMass.lean#L185-L194) · **File overview:** [FrameMass.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`ϱ`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`r_add_one`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-7f5f3d10) · `src/New/Reduction/Data/Magnitudes.lean`
@@ -64,7 +66,7 @@ TODO(agent): one line saying what this block is.
 lemma r_eq_k_add_two_mul_varrho_add_one : D.r = D.k + (2 * D.ϱ + 1) := by
   linarith [D.r_add_one, D.m_eq_two_mul_varrho_add_two]
 ```
-<sub>`frag:45d19e6b` · L185–188 · uses [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`ϱ`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`r_add_one`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-7f5f3d10), [`m_eq_two_mul_varrho_add_two`](../../../UpperBound/Objects/Columns.lean/47-m_eq_two_mul_varrho_add_two.md#frag-52959a74)</sub>
+<sub>`frag:45d19e6b` · L185–188 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`ϱ`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`r_add_one`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-7f5f3d10), [`m_eq_two_mul_varrho_add_two`](../../../UpperBound/Objects/Columns.lean/47-m_eq_two_mul_varrho_add_two.md#frag-52959a74)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +90,7 @@ is the number of hyperbolic planes. -/
 lemma cast_card_Ico_k_r : ((Ico D.k D.r).card : ℝ) = 2 * D.ϱ + 1 := by
   simp [D.r_eq_k_add_two_mul_varrho_add_one]
 ```
-<sub>`frag:86c8ac2d` · L191–194 · uses [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`ϱ`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`r_eq_k_add_two_mul_varrho_add_one`](#frag-45d19e6b)</sub>
+<sub>`frag:86c8ac2d` · L191–194 · uses [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ϱ`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`r_eq_k_add_two_mul_varrho_add_one`](#frag-45d19e6b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

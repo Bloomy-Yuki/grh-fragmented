@@ -38,6 +38,8 @@ content_hash: f774e143d320
 
 **Depends on:**
 - [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`kisinLoc`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-4f2a9c77) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`FrobGroup.φ`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`kisinLoc_induction`](16-kisinLoc_induction.md#frag-2cb59156)
@@ -70,7 +72,7 @@ lemma phi_smul_mem_kisinLoc {x : L.Ambient} (hx : x ∈ L.kisinLoc) : φ • x �
     rw [← frobEUnit_zpow_smul_mem_kisinLoc_iff (a := a + 1) (n := 1)]
     simpa [val_frobE, pow_succ', mul_smul, frobGroup_smul_smul] using ih
 ```
-<sub>`frag:2e5500ee` · L749–756 · uses [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`kisinLoc`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-4f2a9c77), [`FrobGroup.φ`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`kisinLoc_induction`](16-kisinLoc_induction.md#frag-2cb59156), [`frobEUnit_zpow_smul_mem_kisinLoc_iff`](17-frobEUnit_zpow_smul_mem_kisinLoc_iff.md#frag-1e7da7e6), [`jumpBound`](../../../../Lib/PadicHodge/Kisin/Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a), [`kisinModule_le_kisinLoc`](15-valueAt_def-and-5-more.md#frag-265b4dd0), [`frobEUnit_pow_smul_phi_smul_mem_kisinModule`](38-frobEUnit_pow_smul_phi_smul_mem_kisinModule.md#frag-518d8ca5) +2 more</sub>
+<sub>`frag:2e5500ee` · L749–756 · uses [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`kisinLoc`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-4f2a9c77), [`FrobGroup.φ`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`kisinLoc_induction`](16-kisinLoc_induction.md#frag-2cb59156), [`frobEUnit_zpow_smul_mem_kisinLoc_iff`](17-frobEUnit_zpow_smul_mem_kisinLoc_iff.md#frag-1e7da7e6), [`jumpBound`](../../../../Lib/PadicHodge/Kisin/Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

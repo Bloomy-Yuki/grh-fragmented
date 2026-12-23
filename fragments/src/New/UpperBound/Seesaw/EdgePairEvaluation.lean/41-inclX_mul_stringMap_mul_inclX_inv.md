@@ -40,7 +40,9 @@ content_hash: d5da2d476dfb
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.ratCoordMatrix`](../../../../Lib/Weil/Periods/Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`inclX`](../../../../Lib/Weil/Periods/Grading.lean/07-inclX.md#frag-f731f0c0) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
 - [`stringMap`](../../../../Lib/Weil/Periods/Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68) · `src/Lib/Weil/Periods/Grading.lean`
 - [`New.reindex_equiv`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`ratCoordMatrix_inclX`](../../../../Lib/Weil/Periods/Grading.lean/08-ratCoordMatrix_inclX.md#frag-07a2f4e0) · `src/Lib/Weil/Periods/Grading.lean`
@@ -68,7 +70,7 @@ lemma inclX_mul_stringMap_mul_inclX_inv (g : G E (1 : X → ℤˣ)) (g' : G E (1
   simp [← map_inv, stringMap, reindex_equiv Y.indexEquiv, reindex_equiv Y'.indexEquiv,
     ratCoordMatrix_inclX, ← Matrix.ext_iff, Matrix.mul_apply, Matrix.one_apply]
 ```
-<sub>`frag:cfff97a9` · L821–828 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.ratCoordMatrix`](../../../../Lib/Weil/Periods/Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`inclX`](../../../../Lib/Weil/Periods/Grading.lean/07-inclX.md#frag-f731f0c0), [`stringMap`](../../../../Lib/Weil/Periods/Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68), [`New.reindex_equiv`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`ratCoordMatrix_inclX`](../../../../Lib/Weil/Periods/Grading.lean/08-ratCoordMatrix_inclX.md#frag-07a2f4e0)</sub>
+<sub>`frag:cfff97a9` · L821–828 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.ratCoordMatrix`](../../../../Lib/Weil/Periods/Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`inclX`](../../../../Lib/Weil/Periods/Grading.lean/07-inclX.md#frag-f731f0c0), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`stringMap`](../../../../Lib/Weil/Periods/Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68), [`New.reindex_equiv`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

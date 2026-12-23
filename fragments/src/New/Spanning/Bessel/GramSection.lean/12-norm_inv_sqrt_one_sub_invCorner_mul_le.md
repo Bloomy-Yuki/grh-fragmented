@@ -38,6 +38,7 @@ content_hash: 625513b6921a
 
 **Depends on:**
 - [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`_root_.New.Shape.openCell`, `invCorner`, `oneSubNormSqInvCorner`](02-invCorner-and-2-more.md#frag-17050a39)
 - [`mem_openCell`](05-mem_openCell-and-2-more.md#frag-9e22e8bd)
 - [`oneSubNormSqInvCorner_pos`](07-mem_openCell_iff-and-6-more.md#frag-e5f261ba)
@@ -67,7 +68,7 @@ lemma norm_inv_sqrt_one_sub_invCorner_mul_le {Z W : 𝔰.FrameMatrix} (hZ : Z �
   grw [norm_inv, norm_complex_sqrt_eq_sqrt_norm, ← h_lower]
   simp [div_eq_mul_inv]
 ```
-<sub>`frag:312005c9` · L269–278 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`invCorner`](02-invCorner-and-2-more.md#frag-102c0031), [`oneSubNormSqInvCorner`](02-invCorner-and-2-more.md#frag-1de74ea5), [`mem_openCell`](05-mem_openCell-and-2-more.md#frag-9e22e8bd), [`oneSubNormSqInvCorner_pos`](07-mem_openCell_iff-and-6-more.md#frag-e5f261ba), [`norm_complex_sqrt_eq_sqrt_norm`](09-differentiableAt_sectionMatrix-and-2-more.md#frag-c32e246d)</sub>
+<sub>`frag:312005c9` · L269–278 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`invCorner`](02-invCorner-and-2-more.md#frag-102c0031), [`oneSubNormSqInvCorner`](02-invCorner-and-2-more.md#frag-1de74ea5), [`mem_openCell`](05-mem_openCell-and-2-more.md#frag-9e22e8bd), [`oneSubNormSqInvCorner_pos`](07-mem_openCell_iff-and-6-more.md#frag-e5f261ba), [`norm_complex_sqrt_eq_sqrt_norm`](09-differentiableAt_sectionMatrix-and-2-more.md#frag-c32e246d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

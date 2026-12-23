@@ -38,7 +38,7 @@ content_hash: cacf4739c1bc
 
 **Depends on:**
 - [`PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8)
-- [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca)
+- [`PointFn`, `LandsIn`](02-specMap-and-2-more.md#frag-53689701)
 - [`exists_ofSection`](25-exists_ofSection-and-3-more.md#frag-2e0e2fc3)
 - [`landsIn_fromSpecStalk`](19-landsIn_fromSpecStalk-and-2-more.md#frag-b54e8811)
 - [`exists_landsIn_of_isOpenCover`](10-LandsIn.mono-and-9-more.md#frag-6d2e1f0c)
@@ -47,6 +47,8 @@ content_hash: cacf4739c1bc
 
 **Used by:**
 - [`ext_of_dominant`](27-ext_of_dominant.md#frag-c4af13d8)
+- [`exists_isSection_eq_mul`](29-exists_isSection_eq_mul.md#frag-19bbe833)
+- [`eq_zero_of_apply_eq_zero_of_dominant`](../SerreTheorem.lean/12-eq_zero_of_apply_eq_zero_of_dominant.md#frag-27dad6ef) · `src/Lib/General/Geometry/SerreTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-e6b3c22e"></a>
@@ -68,7 +70,7 @@ lemma ext_of_dominant_of_isOpenCover (p : Y ⟶ X) [IsSchemeTheoreticallyDominan
       f A (t ≫ p) = g A (t ≫ p))
     (A : CommRingCat) (t : Spec A ⟶ X) (ht : LandsIn t U) : f A t = g A t := by
 ```
-<sub>`frag:e6b3c22e` · L615–623 · uses [`PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca)</sub>
+<sub>`frag:e6b3c22e` · L615–623 · uses [`PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8), [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

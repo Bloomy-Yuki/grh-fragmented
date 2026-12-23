@@ -38,6 +38,8 @@ content_hash: c06f7ec7a25f
 **Depends on:**
 - [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76) · `src/New/Spanning/Bessel/Basic.lean`
 - [`G`, `BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`besselFn`](../Setup.lean/17-besselFn-and-3-more.md#frag-74a11c68) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`ratToInf`, `ratToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -45,9 +47,9 @@ content_hash: c06f7ec7a25f
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`exists_eq_toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/04-exists_eq_toBesselH.md#frag-2b10304c) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`_root_.Membership.mem.ratToInf_mem_agreeWithOneOn`, `norm_selfDualChar`](../BesselLevelStructure.lean/12-simpleRootSum_ratToAdelic-and-2-more.md#frag-a70af143) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`unipotentChar`](../Setup.lean/33-ideleM-and-4-more.md#frag-7a11114f) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`besselFn_mul_of_eq_embedH`](27-besselFn_mul_of_eq_embedH.md#frag-05c98538)
-- [`norm_selfDualChar`](../BesselLevelStructure.lean/12-simpleRootSum_ratToAdelic-and-2-more.md#frag-9d1c3d60) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`kroneckerPi_mul`, `kroneckerPi_one`](../../../../Lib/General/Groups/BesselGroups.lean/04-kroneckerPi_mul-and-2-more.md#frag-60c5dccd) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
@@ -73,7 +75,7 @@ lemma exists_unitary_besselFn_mul {side : FullOrCut} {γ : S.G E} (hγ : γ ∈ 
     ∃ M ∈ unitaryGroup S.BesselCoord ℂ, ∀ y : NumberField.InfinitePlace E → 𝔰.G₁,
       S.besselFn side (S.ratToInf γ * y) = M *ᵥ S.besselFn side y := by
 ```
-<sub>`frag:45047f8a` · L440–446 · uses [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselFn`](../Setup.lean/17-besselFn-and-3-more.md#frag-74a11c68), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254)</sub>
+<sub>`frag:45047f8a` · L440–446 · uses [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselFn`](../Setup.lean/17-besselFn-and-3-more.md#frag-74a11c68), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +112,7 @@ TODO(agent): one line saying what this block is.
     Complex.star_def, mul_conj', norm_inv, h_norm]
   simp [kroneckerPi_one]
 ```
-<sub>`frag:8f1b1fc4` · L448–464 · uses [`_root_.New.mem_besselS`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/13-_root_.New.mem_besselS.md#frag-26efae7c), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`exists_eq_toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/04-exists_eq_toBesselH.md#frag-2b10304c), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`unipotentChar`](../Setup.lean/33-ideleM-and-4-more.md#frag-7a11114f), [`ratToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732) +4 more</sub>
+<sub>`frag:8f1b1fc4` · L448–464 · uses [`_root_.New.mem_besselS`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/13-_root_.New.mem_besselS.md#frag-26efae7c), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`exists_eq_toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/04-exists_eq_toBesselH.md#frag-2b10304c), [`_root_.Membership.mem.ratToInf_mem_agreeWithOneOn`](../BesselLevelStructure.lean/12-simpleRootSum_ratToAdelic-and-2-more.md#frag-a70af143) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

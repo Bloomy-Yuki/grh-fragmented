@@ -38,6 +38,7 @@ content_hash: e912c996660e
 
 **Depends on:**
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameModulus`](../FrameCount.lean/21-frameModulus.md#frag-ae8b0939) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -45,7 +46,10 @@ content_hash: e912c996660e
 - [`isStarStable_comap_Ô`, `isIntMatrix_paddedLeading`](../FrameCount.lean/22-isStarStable_comap_O-and-2-more.md#frag-96c28d81) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
 - [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`paddedLeading`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
+- [`IsIntMatrix.mul`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-12b7b623) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
+- [`IsIntMatrix.conjTranspose`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-faf51d96) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`IsIntMatrix.det_mem`](../../../../Lib/General/Measure/HaarModulus.lean/21-IsIntMatrix.det_mem-and-1-more.md#frag-d1363115) · `src/Lib/General/Measure/HaarModulus.lean`
 
 **Used by:**
 - [`IsFrameSet.encard_le_of_sharedVectors_eq`](../FramesOverLattice.lean/13-IsFrameSet.encard_le_of_sharedVectors_eq.md#frag-32df82a7) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
@@ -72,7 +76,7 @@ lemma frameModulus_mem_integralAdeles_of_isIntegral {j : Fin (𝔰.ϱ + 2)}
   have hY : IsIntMatrix O (paddedLeading j Z) := isIntMatrix_paddedLeading hZ
   exact nsmul_mem (hY.mul hY.conjTranspose).det_mem S.M
 ```
-<sub>`frag:5e27044f` · L706–716 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`frameModulus`](../FrameCount.lean/21-frameModulus.md#frag-ae8b0939), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`IsStarStable`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/24-IsStarStable.md#frag-c9dfa82b), [`isStarStable_comap_Ô`](../FrameCount.lean/22-isStarStable_comap_O-and-2-more.md#frag-96c28d81), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`paddedLeading`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c) +2 more</sub>
+<sub>`frag:5e27044f` · L706–716 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameModulus`](../FrameCount.lean/21-frameModulus.md#frag-ae8b0939), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`IsStarStable`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/24-IsStarStable.md#frag-c9dfa82b), [`isStarStable_comap_Ô`](../FrameCount.lean/22-isStarStable_comap_O-and-2-more.md#frag-96c28d81), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

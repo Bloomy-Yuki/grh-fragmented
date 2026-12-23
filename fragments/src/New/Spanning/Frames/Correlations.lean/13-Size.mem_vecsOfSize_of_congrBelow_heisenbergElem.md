@@ -38,7 +38,8 @@ content_hash: 0776c15f4661
 
 **Depends on:**
 - [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11) · `src/New/Spanning/Frames/Lengths.lean`
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`CongrBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b) · `src/New/Spanning/Frames/Lengths.lean`
 - [`_root_.New.Floors.TraceOne.heisenbergElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
@@ -76,7 +77,7 @@ lemma Size.mem_vecsOfSize_of_congrBelow_heisenbergElem {S : Size T} {u : Aˣ}
     u⁻¹ * (t.2.val - element * star (inclMatrix A Subtype.val *ᵥ t.1) ⬝ᵥ
       T.splitGram *ᵥ inclMatrix A Subtype.val *ᵥ t.1) ∈ S.ofSize i := by
 ```
-<sub>`frag:d751892b` · L325–336 · uses [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`CongrBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b), [`_root_.New.Floors.TraceOne.heisenbergElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`vecsOfSize`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-363f80a1), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) +1 more</sub>
+<sub>`frag:d751892b` · L325–336 · uses [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`CongrBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b), [`_root_.New.Floors.TraceOne.heisenbergElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +114,7 @@ TODO(agent): one line saying what this block is.
     have hv : v k = ω k := by simp [h_congr k h_level, h_ne]
     simpa [hv] using h_short k
 ```
-<sub>`frag:4206f5dd` · L338–354 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`inclMatrix_val_mulVec`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/26-splitGram_col-and-4-more.md#frag-9b0b168c), [`_root_.New.Floors.TraceOne.heisenbergElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`heisenbergElem_mulVec`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/03-heisenbergElem_mulVec.md#frag-550df4d4) +3 more</sub>
+<sub>`frag:4206f5dd` · L338–354 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`inclMatrix_val_mulVec`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/26-splitGram_col-and-4-more.md#frag-9b0b168c), [`_root_.New.Floors.TraceOne.heisenbergElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

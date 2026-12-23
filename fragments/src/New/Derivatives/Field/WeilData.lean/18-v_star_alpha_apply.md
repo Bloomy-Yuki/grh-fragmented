@@ -38,6 +38,7 @@ content_hash: 99e3c908d4a0
 **Depends on:**
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`α`](13-fragment.md#frag-ada03329)
 - [`betaKInE`](../PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-1d134102) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`relDifferentGen`](../PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
@@ -69,7 +70,7 @@ lemma v_star_alpha_apply (w : FinPlace (P.E s)) :
   rw [finAdele_star_apply, v_conjLoc, v_alpha_apply, valuation_star_relDifferentGen]
   simp only [mem_star_place]
 ```
-<sub>`frag:ba02868a` · L317–324 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`α`](13-fragment.md#frag-ada03329), [`betaKInE`](../PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-1d134102), [`relDifferentGen`](../PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282), [`finAdele_star_apply`](../../../../Lib/Adelic/Adeles/Basic.lean/65-finAdele_star_apply.md#frag-11b6f813), [`v_conjLoc`](../../../../Lib/Adelic/Adeles/Basic.lean/39-v_conjLoc.md#frag-5c5964a1), [`v_alpha_apply`](17-v_alpha_apply.md#frag-e6783dce) +2 more</sub>
+<sub>`frag:ba02868a` · L317–324 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`α`](13-fragment.md#frag-ada03329), [`betaKInE`](../PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-1d134102), [`relDifferentGen`](../PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282), [`finAdele_star_apply`](../../../../Lib/Adelic/Adeles/Basic.lean/65-finAdele_star_apply.md#frag-11b6f813), [`v_conjLoc`](../../../../Lib/Adelic/Adeles/Basic.lean/39-v_conjLoc.md#frag-5c5964a1) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

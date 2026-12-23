@@ -41,6 +41,7 @@ content_hash: 8322c1723e34
 - [`varpiValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`CMLattice.thetaProd`](../../FormalGroup/Resolution.lean/09-CMLattice.thetaProd.md#frag-ed2c8c31) · `src/New/Derivatives/FormalGroup/Resolution.lean`
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`New.seriesToCp`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 - [`scaledThetaProd`](../LeastValuation.lean/24-scaledThetaProd.md#frag-3ec31589) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
 - [`multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/28-multiSeriesRing.md#frag-4926773d) · `src/Lib/CM/Integrality/LogTheta.lean`
@@ -74,7 +75,7 @@ lemma exists_prod_rescale_rescale_thetaProd_eq [PadicPlace p] {J X : Type} [Fint
       ∏ c : Fin 6, ((C.thetaProd μ m).rescale fun _ : X ↦ ϖ).rescale (fun _ : X ↦ δ c) =
         seriesToCp U := by
 ```
-<sub>`frag:07014e9b` · L505–517 · uses [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`varpiValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`CMLattice.thetaProd`](../../FormalGroup/Resolution.lean/09-CMLattice.thetaProd.md#frag-ed2c8c31), [`New.seriesToCp`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1)</sub>
+<sub>`frag:07014e9b` · L505–517 · uses [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`varpiValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`CMLattice.thetaProd`](../../FormalGroup/Resolution.lean/09-CMLattice.thetaProd.md#frag-ed2c8c31), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`New.seriesToCp`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +107,7 @@ TODO(agent): one line saying what this block is.
   · simpa using (δ c).norm_le_one
   · simp only [hU, scaledThetaProd, map_prod, rescale_rescale, mul_comm]
 ```
-<sub>`frag:db9ec1a5` · L519–530 · uses [`scaledThetaProd`](../LeastValuation.lean/24-scaledThetaProd.md#frag-3ec31589), [`multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/28-multiSeriesRing.md#frag-4926773d), [`exists_scaledThetaProd_mem_mul_eq_one`](../LeastValuation.lean/29-exists_scaledThetaProd_mem_mul_eq_one.md#frag-133fce6f), [`New.seriesToCp`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`rescale_mem_range_seriesToCp_of_mem_multiSeriesRing`](../LeastValuation.lean/32-rescale_mem_range_seriesToCp_of_mem_multiSeriesRing.md#frag-7986c96e)</sub>
+<sub>`frag:db9ec1a5` · L519–530 · uses [`scaledThetaProd`](../LeastValuation.lean/24-scaledThetaProd.md#frag-3ec31589), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/28-multiSeriesRing.md#frag-4926773d), [`exists_scaledThetaProd_mem_mul_eq_one`](../LeastValuation.lean/29-exists_scaledThetaProd_mem_mul_eq_one.md#frag-133fce6f), [`New.seriesToCp`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`rescale_mem_range_seriesToCp_of_mem_multiSeriesRing`](../LeastValuation.lean/32-rescale_mem_range_seriesToCp_of_mem_multiSeriesRing.md#frag-7986c96e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

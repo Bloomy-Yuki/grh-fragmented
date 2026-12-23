@@ -37,6 +37,8 @@ content_hash: 50605aa6db25
 
 **Depends on:**
 - [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -68,7 +70,7 @@ lemma freeBlock_mulVec (c : S.Classes) (a : Fin 𝔰.ϱ) (l : 𝔰.BesselIndex �
   obtain ⟨M, h_basis, -⟩ := exists_classBasis_eq_fromBlocks c
   exact transpose_toSquareBlockProp_mulVec h_basis a l j
 ```
-<sub>`frag:bec0a1c7` · L529–533 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`freeBlock`](23-freeBlock.md#frag-f5705241), [`classBasis`](../BesselLevelStructure.lean/09-classBasis.md#frag-9f8e2876), [`exists_classBasis_eq_fromBlocks`](06-exists_classBasis_eq_fromBlocks.md#frag-ea7a11ae), [`transpose_toSquareBlockProp_mulVec`](09-transpose_toSquareBlockProp_mulVec.md#frag-049c0b91)</sub>
+<sub>`frag:bec0a1c7` · L529–533 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`freeBlock`](23-freeBlock.md#frag-f5705241), [`classBasis`](../BesselLevelStructure.lean/09-classBasis.md#frag-9f8e2876) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ lemma genIndex_det_freeBlock (c : S.Classes) (a : Fin 𝔰.ϱ) :
     det_toSquareBlockProp_isFreeEntry h_basis, h_basis]
   simp
 ```
-<sub>`frag:822bd4cd` · L536–541 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`freeBlock`](23-freeBlock.md#frag-f5705241), [`exists_classBasis_eq_fromBlocks`](06-exists_classBasis_eq_fromBlocks.md#frag-ea7a11ae), [`det_toSquareBlockProp_isFreeEntry`](08-det_toSquareBlockProp_isFreeEntry.md#frag-8dc11a94)</sub>
+<sub>`frag:822bd4cd` · L536–541 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`freeBlock`](23-freeBlock.md#frag-f5705241), [`exists_classBasis_eq_fromBlocks`](06-exists_classBasis_eq_fromBlocks.md#frag-ea7a11ae), [`det_toSquareBlockProp_isFreeEntry`](08-det_toSquareBlockProp_isFreeEntry.md#frag-8dc11a94)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -42,6 +42,7 @@ content_hash: c806575bf607
 - [`U.block`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-5aa2980e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`_root_.New.stdSpace_embFin`](../../../Adelic/Adeles/StrongApproximation.lean/05-coe_embFin-and-1-more.md#frag-ae936056) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`U.block_val`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/24-U.block_val.md#frag-0b639e66) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`embFin`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`lastPathPairing_lastPathChain_mem_smoothInvariants`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/33-lastPathPairing_lastPathChain_mem_smoothInvariants.md#frag-bd0b5a4d) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
@@ -77,7 +78,7 @@ end PrincipalLevelCriteria
 
 end
 ```
-<sub>`frag:9ece790f` · L709–727 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`U.block`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-5aa2980e), [`stdEmbFin`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-81629e7b), [`_root_.New.stdSpace_embFin`](../../../Adelic/Adeles/StrongApproximation.lean/05-coe_embFin-and-1-more.md#frag-ae936056), [`U.block_val`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/24-U.block_val.md#frag-0b639e66)</sub>
+<sub>`frag:9ece790f` · L709–727 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`U.block`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-5aa2980e), [`stdEmbFin`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-81629e7b), [`_root_.New.stdSpace_embFin`](../../../Adelic/Adeles/StrongApproximation.lean/05-coe_embFin-and-1-more.md#frag-ae936056), [`U.block_val`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/24-U.block_val.md#frag-0b639e66), [`embFin`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 37744adb9b0f
 
 **Depends on:**
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`inclHFin`, `toLatticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`middleInclusionMatrix`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-b45f6a03) · `src/New/Spanning/Bessel/Basic.lean`
@@ -67,7 +68,7 @@ lemma inclHFin_sub_one_eq {k : U (1 : Matrix 𝔰.κ 𝔰.κ (𝔸f E))} :
       (middleInclusionMatrix 𝔰 S.piN * ((k.val.val - 1) * scaleAt (star S.piN⁻¹.val) 𝔰.k₀)) 0)
       0 0 0) := by
 ```
-<sub>`frag:8a19cfd9` · L387–394 · uses [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`middleInclusionMatrix`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-b45f6a03), [`Filling.scaleAt`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-21ce42c5)</sub>
+<sub>`frag:8a19cfd9` · L387–394 · uses [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`middleInclusionMatrix`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-b45f6a03), [`Filling.scaleAt`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-21ce42c5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
   rw [h_conj, h_block]
   simp [B, besselLatticeBasis, fromBlocks_multiply, fromCols_mul_fromBlocks, Matrix.mul_assoc]
 ```
-<sub>`frag:fecd70bd` · L396–405 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`besselLatticeBasis`](../../Bessel/Basic.lean/40-besselLatticeBasis.md#frag-d8ed00e5), [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`toLatticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-87570e10)</sub>
+<sub>`frag:fecd70bd` · L396–405 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`besselLatticeBasis`](../../Bessel/Basic.lean/40-besselLatticeBasis.md#frag-d8ed00e5), [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`toLatticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-87570e10)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

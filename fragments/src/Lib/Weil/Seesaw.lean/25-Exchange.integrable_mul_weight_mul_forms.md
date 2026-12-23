@@ -41,6 +41,7 @@ content_hash: ccb2ffda4a62
 - [`WeilData`](../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`IsConjKernelPair`](04-IsConjKernelPair-and-1-more.md#frag-2fb1d4bc)
 - [`Space.ModerateWeight`](../DualPair/ThetaLiftConvergence.lean/09-Space.ModerateWeight.md#frag-6ee2a14c) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`Space.quotMeasure`](../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`IsConjKernelPair.form_mem_rapidFunctions`](14-IsConjKernelPair.form_mem_rapidFunctions-and-1-more.md#frag-b2b1d3bb)
@@ -77,7 +78,7 @@ lemma Exchange.integrable_mul_weight_mul_forms (hk' : IsConjKernelPair k')
   simpa [mul_assoc] using U.prop.isBoundedMeasurable.integrable_mul_comp
     (α.integrable.mul_prod h_int) fun p : GInf E t × G E s' ↦ M.comparisonMap p.2 * (p.1, 1)
 ```
-<sub>`frag:2a5361b0` · L603–619 · uses [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`WeilData`](../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsConjKernelPair`](04-IsConjKernelPair-and-1-more.md#frag-2fb1d4bc), [`Space.ModerateWeight`](../DualPair/ThetaLiftConvergence.lean/09-Space.ModerateWeight.md#frag-6ee2a14c), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.quotMeasure`](../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`IsConjKernelPair.form_mem_rapidFunctions`](14-IsConjKernelPair.form_mem_rapidFunctions-and-1-more.md#frag-b2b1d3bb)</sub>
+<sub>`frag:2a5361b0` · L603–619 · uses [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`WeilData`](../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsConjKernelPair`](04-IsConjKernelPair-and-1-more.md#frag-2fb1d4bc), [`Space.ModerateWeight`](../DualPair/ThetaLiftConvergence.lean/09-Space.ModerateWeight.md#frag-6ee2a14c), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.quotMeasure`](../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

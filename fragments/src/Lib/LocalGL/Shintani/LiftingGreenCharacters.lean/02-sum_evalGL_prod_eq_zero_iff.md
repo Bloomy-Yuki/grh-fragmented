@@ -40,11 +40,13 @@ content_hash: af1e01c29f9b
 - [`Lift`](../CosetDescent.lean/02-galActionGL-and-5-more.md#frag-c51b8421) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`blockHom`](../../../General/Groups/BesselGroups.lean/09-blockHom.md#frag-8b60c436) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Hall.rankPart`, `Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`IsChar`, `classInner`, `groupAlgElem`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-630a779a) · `src/Lib/General/Groups/CharacterTheory.lean`
-- [`isChar_of_mem_virtualChars`](../../../General/Groups/CharacterTheory.lean/09-isChar_zero-and-6-more.md#frag-2d85b9df) · `src/Lib/General/Groups/CharacterTheory.lean`
+- [`isChar_of_mem_virtualChars`, `IsChar.isClassFunction`](../../../General/Groups/CharacterTheory.lean/09-isChar_zero-and-6-more.md#frag-2d85b9df) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`Lift.evalGL_mem_virtualChars`](../CosetDescent.lean/13-Lift.lift_constOne-and-2-more.md#frag-30aed34a) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`comp_mem_virtualChars`](../../../General/Groups/CharacterTheory.lean/17-comp_mem_virtualChars.md#frag-7dd38ae9) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`classInner_evalGL_prod`](../../Green/HallAlgebra.lean/44-classInner_evalGL_prod.md#frag-8913fbf0) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
+- [`IsChar.asAlgebraHom_groupAlgElem_eq_zero_iff`](../../../General/Groups/CharacterTheory.lean/41-IsChar.asAlgebraHom_groupAlgElem_eq_zero_iff.md#frag-8f7617d5) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`asAlgebraHom_eq_sum`](../../../General/Groups/CharacterTheory.lean/19-IsClassFunction.commute-and-1-more.md#frag-498893a3) · `src/Lib/General/Groups/CharacterTheory.lean`
 
 **Used by:**
@@ -78,7 +80,7 @@ lemma sum_evalGL_prod_eq_zero_iff [Finite k]
       ∀ y : GL n k,
         ∑ᶠ p : parabolic b, star (∏ a : ι, (F a).evalGL (blockHom b a p)) • A (p * y) v = 0 := by
 ```
-<sub>`frag:5fb9cb9f` · L73–88 · uses [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`Lift`](../CosetDescent.lean/02-galActionGL-and-5-more.md#frag-c51b8421), [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`blockHom`](../../../General/Groups/BesselGroups.lean/09-blockHom.md#frag-8b60c436)</sub>
+<sub>`frag:5fb9cb9f` · L73–88 · uses [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`Lift`](../CosetDescent.lean/02-galActionGL-and-5-more.md#frag-c51b8421), [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`blockHom`](../../../General/Groups/BesselGroups.lean/09-blockHom.md#frag-8b60c436), [`Hall.rankPart`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd), [`Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +138,7 @@ TODO(agent): one line saying what this block is.
   · -- the case `y = 1` of the right side is the left side
     simpa using h_all 1
 ```
-<sub>`frag:ea0dfa44` · L90–127 · uses [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`blockHom`](../../../General/Groups/BesselGroups.lean/09-blockHom.md#frag-8b60c436), [`IsChar`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-630a779a), [`isChar_of_mem_virtualChars`](../../../General/Groups/CharacterTheory.lean/09-isChar_zero-and-6-more.md#frag-2d85b9df), [`Lift.evalGL_mem_virtualChars`](../CosetDescent.lean/13-Lift.lift_constOne-and-2-more.md#frag-30aed34a), [`comp_mem_virtualChars`](../../../General/Groups/CharacterTheory.lean/17-comp_mem_virtualChars.md#frag-7dd38ae9), [`classInner`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-87677f1e), [`classInner_evalGL_prod`](../../Green/HallAlgebra.lean/44-classInner_evalGL_prod.md#frag-8913fbf0) +2 more</sub>
+<sub>`frag:ea0dfa44` · L90–127 · uses [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`blockHom`](../../../General/Groups/BesselGroups.lean/09-blockHom.md#frag-8b60c436), [`IsChar`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-630a779a), [`isChar_of_mem_virtualChars`](../../../General/Groups/CharacterTheory.lean/09-isChar_zero-and-6-more.md#frag-2d85b9df), [`Lift.evalGL_mem_virtualChars`](../CosetDescent.lean/13-Lift.lift_constOne-and-2-more.md#frag-30aed34a), [`comp_mem_virtualChars`](../../../General/Groups/CharacterTheory.lean/17-comp_mem_virtualChars.md#frag-7dd38ae9), [`classInner`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-87677f1e), [`classInner_evalGL_prod`](../../Green/HallAlgebra.lean/44-classInner_evalGL_prod.md#frag-8913fbf0) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

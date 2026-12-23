@@ -39,6 +39,10 @@ content_hash: a4f18f44c0bd
 
 **Depends on:**
 - [`periodPoint`, `periodLattice`, `torsionLift`, `latticeOver`](23-latticeOver-and-4-more.md#frag-9902e891)
+- [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e)
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
+- [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`frameTorsionClass`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 
 **Used by:**
@@ -48,6 +52,7 @@ content_hash: a4f18f44c0bd
 - [`expMap_periodPoint_eq_iff`](../../Uniformisation/TorusModel.lean/07-expMap_periodPoint_eq_iff.md#frag-c1ea019f) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`ThetaTori.ThetaTorus.thetaCoord_add_torsionLift`](../FamilyFromPoints.lean/09-ThetaTori.ThetaTorus.thetaCoord_add_torsionLift.md#frag-4e586d18) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`ThetaTori.ThetaTorus.sum_bicharacter_sq_eq_zero`](../FamilyFromPoints.lean/10-ThetaTori.ThetaTorus.sum_bicharacter_sq_eq_zero.md#frag-e4d62e1e) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`Variety.exists_isRegularOn_bicharacter`](../FamilyFromPoints.lean/16-Variety.exists_isRegularOn_bicharacter.md#frag-6c17dac3) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`bicharacter_neg_eq_swap`](39-bicharacter_neg_eq_swap.md#frag-119bc2f7)
 - [`mem_lagrangian_of_bicharacter_sq`](40-mem_lagrangian_of_bicharacter_sq.md#frag-cdc36a4a)
 - [`valuation_multiplier_mul_bicharacter_eq_one`](52-valuation_multiplier_mul_bicharacter_eq_one.md#frag-13176866)
@@ -70,7 +75,7 @@ lemma sub_mem_periodLattice_iff :
       frameTorsionClass g y = frameTorsionClass g z := by
   simp [← map_sub, ← sub_eq_zero]
 ```
-<sub>`frag:7908a596` · L703–708 · uses [`periodPoint`](23-latticeOver-and-4-more.md#frag-9902e891), [`periodLattice`](23-latticeOver-and-4-more.md#frag-7ad7feb2), [`frameTorsionClass`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243)</sub>
+<sub>`frag:7908a596` · L703–708 · uses [`periodPoint`](23-latticeOver-and-4-more.md#frag-9902e891), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`periodLattice`](23-latticeOver-and-4-more.md#frag-7ad7feb2), [`frameTorsionClass`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +97,7 @@ TODO(agent): one line saying what this block is.
 lemma torsionLift_mem_latticeOver : x.torsionLift s ∈ x.latticeOver D.dualTorsion := by
   simp [torsionLift]
 ```
-<sub>`frag:f8374d3d` · L711–712 · uses [`torsionLift`](23-latticeOver-and-4-more.md#frag-c34e8c85), [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704)</sub>
+<sub>`frag:f8374d3d` · L711–712 · uses [`torsionLift`](23-latticeOver-and-4-more.md#frag-c34e8c85), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

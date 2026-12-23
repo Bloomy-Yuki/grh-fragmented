@@ -38,8 +38,11 @@ content_hash: f6d324a15a43
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`PlaceData.IntermediateGroup.besselVector`](13-PlaceData.IntermediateGroup.massRatio-and-1-more.md#frag-d26ebb79)
-- [`PlaceData.unipotentMass`](09-PlaceData.IntermediateGroup-and-2-more.md#frag-06b975d8)
+- [`PlaceData.IntermediateGroup`, `PlaceData.unipotentMass`](09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9)
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`ascConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8cb413c4) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`PlaceData.IntermediateGroup.isOpen`](16-PlaceData.IntermediateGroup.isOpen.md#frag-1ed81f49)
@@ -71,7 +74,7 @@ theorem enorm_sq_besselVector_mul_unipotentMass (y : T.G) :
     ‖Z.besselVector y‖ₑ ^ 2 * F.unipotentMass =
       ascConv heisenbergMeasure (𝔰.ϱ + 2) {u : T.G | u * y ∈ Z.val} := by
 ```
-<sub>`frag:e15ff4b7` · L563–570 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`PlaceData.IntermediateGroup.besselVector`](13-PlaceData.IntermediateGroup.massRatio-and-1-more.md#frag-d26ebb79), [`PlaceData.unipotentMass`](09-PlaceData.IntermediateGroup-and-2-more.md#frag-06b975d8), [`ascConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8cb413c4), [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0)</sub>
+<sub>`frag:e15ff4b7` · L563–570 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData.IntermediateGroup.besselVector`](13-PlaceData.IntermediateGroup.massRatio-and-1-more.md#frag-d26ebb79), [`PlaceData.IntermediateGroup`](09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`PlaceData.unipotentMass`](09-PlaceData.IntermediateGroup-and-2-more.md#frag-06b975d8), [`ascConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8cb413c4) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +119,7 @@ TODO(agent): one line saying what this block is.
       rw [h_unfold, enorm_smul, h_phase, mul_one, Real.enorm_of_nonneg measureReal_nonneg,
         ofReal_measureReal ((ascConv_setOf_mul_mem_le_one Z y).trans_lt one_lt_top).ne]
 ```
-<sub>`frag:ae5905a4` · L572–596 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`ascConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8cb413c4), [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0), [`PlaceData.IntermediateGroup.isOpen`](16-PlaceData.IntermediateGroup.isOpen.md#frag-1ed81f49), [`IntegralPlace.extendedBesselChar`](02-IntegralPlace.extendedBesselChar.md#frag-9e182106), [`IntegralPlace.extendedBesselChar_eq`](04-IntegralPlace.extendedBesselChar_eq.md#frag-4b373801), [`PlaceData.unipotentMass`](09-PlaceData.IntermediateGroup-and-2-more.md#frag-06b975d8), [`PlaceData.IntermediateGroup.besselVector`](13-PlaceData.IntermediateGroup.massRatio-and-1-more.md#frag-d26ebb79) +2 more</sub>
+<sub>`frag:ae5905a4` · L572–596 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ascConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8cb413c4), [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0), [`PlaceData.IntermediateGroup`](09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`PlaceData.IntermediateGroup.isOpen`](16-PlaceData.IntermediateGroup.isOpen.md#frag-1ed81f49) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

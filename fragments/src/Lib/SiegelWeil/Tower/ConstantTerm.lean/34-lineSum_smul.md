@@ -37,8 +37,13 @@ content_hash: c8f8b4e6eb83
 
 **Depends on:**
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`lineSum`](32-lineSum.md#frag-5dac7a25)
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`constTermAt_eq_integral`](05-constTermAt_eq_integral.md#frag-f7d5ab9a)
 - [`thetaTerm`](../../../Weil/DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-cc943f5b) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
@@ -66,7 +71,7 @@ to `V'.ratEmbed γ * h`, where `V'.ratEmbed γ` is the image of `γ` in the adel
 lemma lineSum_smul (γ : U V'.J) (y : Submodule E (r' → E)) (h : G E t') :
     lineSum A a b f g (γ • y) (V'.ratEmbed γ * h) = lineSum A a b f g y h := by
 ```
-<sub>`frag:d3e63cba` · L646–651 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`lineSum`](32-lineSum.md#frag-5dac7a25), [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a)</sub>
+<sub>`frag:d3e63cba` · L646–651 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`lineSum`](32-lineSum.md#frag-5dac7a25), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +104,7 @@ TODO(agent): one line saying what this block is.
   simpa [Splitting.thetaTerm, rep_apply_apply] using
     A.thetaTerm_ratEmbed_mul V' a b f (lineRadical A q * g) γ (replicateCol Unit x.val) h
 ```
-<sub>`frag:d8658c69` · L653–665 · uses [`lineSum`](32-lineSum.md#frag-5dac7a25), [`constTermAt_eq_integral`](05-constTermAt_eq_integral.md#frag-f7d5ab9a), [`thetaTerm`](../../../Weil/DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-cc943f5b), [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8), [`thetaTerm_ratEmbed_mul`](../../../Weil/DualPair/ThetaIntegrals.lean/03-thetaTerm_ratEmbed_mul.md#frag-d9b4831b), [`lineRadical`](../LineTerms.lean/02-lineRadical-and-2-more.md#frag-64c14cf2)</sub>
+<sub>`frag:d8658c69` · L653–665 · uses [`lineSum`](32-lineSum.md#frag-5dac7a25), [`constTermAt_eq_integral`](05-constTermAt_eq_integral.md#frag-f7d5ab9a), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`thetaTerm`](../../../Weil/DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-cc943f5b), [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8), [`thetaTerm_ratEmbed_mul`](../../../Weil/DualPair/ThetaIntegrals.lean/03-thetaTerm_ratEmbed_mul.md#frag-d9b4831b) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

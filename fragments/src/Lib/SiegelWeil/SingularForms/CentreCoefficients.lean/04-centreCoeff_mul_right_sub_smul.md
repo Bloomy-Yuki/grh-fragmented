@@ -39,10 +39,13 @@ content_hash: 586933ee56da
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`_root_.New.Exchange.IsAutFunction`](02-_root_.New.Exchange.IsAutFunction.md#frag-2567dd8f)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`centreCoeff`](../../../Adelic/Witt/IwasawaDecomposition.lean/18-centreCoeff.md#frag-63156215) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`quotMean_const_mul`](../../../Adelic/QuotientMeasure/Basic.lean/35-norm_quotMean_le-and-2-more.md#frag-a21fecda) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`isContPeriodic_mul`](../../../General/Analysis/FourierTransforms.lean/05-apply_ne_zero-and-4-more.md#frag-a66c0be5) · `src/Lib/General/Analysis/FourierTransforms.lean`
 - [`isContPeriodic_radicalCentre`](03-isContPeriodic_radicalCentre.md#frag-9f1cb013)
+- [`IsContPeriodic.integrable_out`](../../../Adelic/QuotientMeasure/Basic.lean/38-IsContPeriodic.integrable_out-and-1-more.md#frag-bda0be9d) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
 - [`centreCoeff_add`](05-centreCoeff_add.md#frag-fac63e0a)
@@ -71,7 +74,7 @@ lemma centreCoeff_mul_right_sub_smul {D' : G E s → ℂ} (hD : IsAutFunction W 
     (isContPeriodic_mul (H.isContPeriodic_radicalCentre hD (g * Y)) T).integrable_out
     ((isContPeriodic_mul (H.isContPeriodic_radicalCentre hD' g) T).integrable_out.const_mul c)
 ```
-<sub>`frag:53347e1b` · L84–95 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`_root_.New.Exchange.IsAutFunction`](02-_root_.New.Exchange.IsAutFunction.md#frag-2567dd8f), [`centreCoeff`](../../../Adelic/Witt/IwasawaDecomposition.lean/18-centreCoeff.md#frag-63156215), [`quotMean_const_mul`](../../../Adelic/QuotientMeasure/Basic.lean/35-norm_quotMean_le-and-2-more.md#frag-a21fecda), [`isContPeriodic_mul`](../../../General/Analysis/FourierTransforms.lean/05-apply_ne_zero-and-4-more.md#frag-a66c0be5), [`isContPeriodic_radicalCentre`](03-isContPeriodic_radicalCentre.md#frag-9f1cb013)</sub>
+<sub>`frag:53347e1b` · L84–95 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`_root_.New.Exchange.IsAutFunction`](02-_root_.New.Exchange.IsAutFunction.md#frag-2567dd8f), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`centreCoeff`](../../../Adelic/Witt/IwasawaDecomposition.lean/18-centreCoeff.md#frag-63156215), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`quotMean_const_mul`](../../../Adelic/QuotientMeasure/Basic.lean/35-norm_quotMean_le-and-2-more.md#frag-a21fecda), [`isContPeriodic_mul`](../../../General/Analysis/FourierTransforms.lean/05-apply_ne_zero-and-4-more.md#frag-a66c0be5), [`isContPeriodic_radicalCentre`](03-isContPeriodic_radicalCentre.md#frag-9f1cb013) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

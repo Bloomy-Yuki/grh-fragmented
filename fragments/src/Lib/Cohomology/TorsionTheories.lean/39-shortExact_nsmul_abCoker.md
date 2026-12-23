@@ -37,6 +37,7 @@ content_hash: 1f5eeeb8786c
 
 **Depends on:**
 - [`HasFlatValues`](../Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`abCoker.π`](../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-6fc9bfaa) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`shortExact_of_app`](../Etale/Basic.lean/59-shortExact_of_app.md#frag-881f5032) · `src/Lib/Cohomology/Etale/Basic.lean`
 
@@ -69,7 +70,7 @@ lemma shortExact_nsmul_abCoker :
   have h_flat : Module.Flat ℤ (N.obj c) := HasFlatValues.flat c
   exact (HasUniqueDiv.of_isTorsionFree ℤ _).nsmul_right_injective NeZero.out
 ```
-<sub>`frag:6a465f92` · L916–927 · uses [`HasFlatValues`](../Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1), [`abCoker.π`](../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-6fc9bfaa), [`shortExact_of_app`](../Etale/Basic.lean/59-shortExact_of_app.md#frag-881f5032)</sub>
+<sub>`frag:6a465f92` · L916–927 · uses [`HasFlatValues`](../Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`abCoker.π`](../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-6fc9bfaa), [`shortExact_of_app`](../Etale/Basic.lean/59-shortExact_of_app.md#frag-881f5032)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

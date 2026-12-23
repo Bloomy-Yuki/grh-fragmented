@@ -38,6 +38,8 @@ content_hash: 9a11613e9041
 **Depends on:**
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`inclHFin`, `toLatticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`besselLatticeBasis`](../../Bessel/Basic.lean/40-besselLatticeBasis.md#frag-d8ed00e5) · `src/New/Spanning/Bessel/Basic.lean`
 
 **Used by:**
@@ -67,7 +69,7 @@ lemma inclHFin_mem_besselH (k : U 1) : S.inclHFin k ∈ besselH := by
   simp [besselLatticeBasis, floorGroup, inclHFin, toLatticeBasis, Subgroup.mem_subgroupOf,
     val_toBesselH_apply_coe, fromBlocks_multiply, fromCols_mul_fromBlocks, Matrix.one_apply]
 ```
-<sub>`frag:1b918c8c` · L138–142 · uses [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`besselLatticeBasis`](../../Bessel/Basic.lean/40-besselLatticeBasis.md#frag-d8ed00e5), [`toLatticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-87570e10)</sub>
+<sub>`frag:1b918c8c` · L138–142 · uses [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`besselLatticeBasis`](../../Bessel/Basic.lean/40-besselLatticeBasis.md#frag-d8ed00e5), [`toLatticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-87570e10)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

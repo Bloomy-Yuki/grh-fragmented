@@ -37,10 +37,15 @@ content_hash: 7bad5656afbd
 
 **Depends on:**
 - [`AutChar.HasWeight`](08-AutChar.HasWeight.md#frag-fff010f2)
+- [`AutChar`](03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73)
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HasWeight.one`](31-HasWeight.one.md#frag-a168f093)
 - [`HasWeight.inv`](33-HasWeight.inv.md#frag-55017564)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`quotientPair`](../../../../New/Determinant/Chain/Moduli.lean/16-quotientPair.md#frag-432aade4) · `src/New/Determinant/Chain/Moduli.lean`
+- [`untwistedLiftChar_hasWeight`](../../../../New/Reduction/Data/LevelAndTwists.lean/20-untwistedLiftChar_hasWeight.md#frag-215e7ae0) · `src/New/Reduction/Data/LevelAndTwists.lean`
 <!-- /frag:links -->
 
 <a id="frag-717d648c"></a>
@@ -62,7 +67,7 @@ lemma HasWeight.zpow (h : μ.HasWeight e ψ) (n : ℤ) : (μ ^ n).HasWeight (n �
     rw [zpow_sub_one, zpow_sub_one, sub_smul, one_smul, sub_eq_add_neg]
     exact ih.mul (HasWeight.inv (h := h))
 ```
-<sub>`frag:717d648c` · L599–607 · uses [`AutChar.HasWeight`](08-AutChar.HasWeight.md#frag-fff010f2), [`HasWeight.one`](31-HasWeight.one.md#frag-a168f093), [`HasWeight.inv`](33-HasWeight.inv.md#frag-55017564)</sub>
+<sub>`frag:717d648c` · L599–607 · uses [`AutChar.HasWeight`](08-AutChar.HasWeight.md#frag-fff010f2), [`AutChar`](03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`HasWeight.one`](31-HasWeight.one.md#frag-a168f093), [`HasWeight.inv`](33-HasWeight.inv.md#frag-55017564)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

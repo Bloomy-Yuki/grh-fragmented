@@ -36,6 +36,7 @@ content_hash: 50576ea7e4c5
 **Source:** [`src/Lib/Weil/MixedModel/ThetaInvariance.lean` L579–599](../../../../../../src/Lib/Weil/MixedModel/ThetaInvariance.lean#L579-L599) · **File overview:** [ThetaInvariance.lean](README.md)
 
 **Depends on:**
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -77,7 +78,7 @@ noncomputable def diagonalSplitting : (V.sum V.neg).Splitting (stdSpace E Empty)
   gram_il := by simp
   card_eq := by simp [two_mul]
 ```
-<sub>`frag:b97650ed` · L579–599 · uses [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`isHermitian_J`](../../../Adelic/Unitary/GramMatrix.lean/06-isHermitian_J-and-1-more.md#frag-8b3ef262), [`isUnit_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a)</sub>
+<sub>`frag:b97650ed` · L579–599 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`isHermitian_J`](../../../Adelic/Unitary/GramMatrix.lean/06-isHermitian_J-and-1-more.md#frag-8b3ef262), [`isUnit_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

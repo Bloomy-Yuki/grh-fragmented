@@ -37,6 +37,7 @@ content_hash: b49a9ab8a3e4
 **Source:** [`src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean` L145–191](../../../../../../src/Lib/SiegelWeil/OneVector/StandardQuadrics.lean#L145-L191) · **File overview:** [StandardQuadrics.lean](README.md)
 
 **Depends on:**
+- [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`idealZeta`](../../Mass.lean/09-idealZeta.md#frag-286c357b) · `src/Lib/SiegelWeil/Mass.lean`
 - [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`coordinateBox`](../../../DiscreteSeries/Bruhat/QuadricBlocks.lean/02-coordinateBox.md#frag-24fe522c) · `src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`
@@ -80,7 +81,7 @@ theorem IntegralPlace.exists_kernel_isDisintegration_le {μ r : ℕ}
       ∀ (β : skewAdjoint A) (u : Aˣ), l β (coordinateBox κ {x : A | u.val * x ∈ P.integers}) ≤
         idealZeta P.integers μ * (P.modulus u)⁻¹ ^ r := by
 ```
-<sub>`frag:4d2e8f11` · L145–158 · uses [`idealZeta`](../../Mass.lean/09-idealZeta.md#frag-286c357b), [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`coordinateBox`](../../../DiscreteSeries/Bruhat/QuadricBlocks.lean/02-coordinateBox.md#frag-24fe522c)</sub>
+<sub>`frag:4d2e8f11` · L145–158 · uses [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`idealZeta`](../../Mass.lean/09-idealZeta.md#frag-286c357b), [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`coordinateBox`](../../../DiscreteSeries/Bruhat/QuadricBlocks.lean/02-coordinateBox.md#frag-24fe522c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -132,7 +133,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Floors
 ```
-<sub>`frag:249e0c6c` · L160–191 · uses [`planeSumGram`](../../../General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4), [`IntegralPlace.exists_hyperbolic_basis`](04-IntegralPlace.exists_hyperbolic_basis.md#frag-27549d9b), [`exists_kernel_eq_map`](../../../DiscreteSeries/Bruhat/QuadricBlocks.lean/05-exists_kernel_eq_map.md#frag-56f9c4fe), [`flatChart`](../../../General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-d639825c), [`IntegralPlace.isDisintegration_of_hyperbolic_basis`](05-IntegralPlace.isDisintegration_of_hyperbolic_basis.md#frag-6208ca8e), [`coordinateBox`](../../../DiscreteSeries/Bruhat/QuadricBlocks.lean/02-coordinateBox.md#frag-24fe522c), [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`residueClass`](../ResidueClasses.lean/04-residueClass.md#frag-230831c7) +6 more</sub>
+<sub>`frag:249e0c6c` · L160–191 · uses [`planeSumGram`](../../../General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4), [`IntegralPlace.exists_hyperbolic_basis`](04-IntegralPlace.exists_hyperbolic_basis.md#frag-27549d9b), [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`exists_kernel_eq_map`](../../../DiscreteSeries/Bruhat/QuadricBlocks.lean/05-exists_kernel_eq_map.md#frag-56f9c4fe), [`flatChart`](../../../General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-d639825c), [`IntegralPlace.isDisintegration_of_hyperbolic_basis`](05-IntegralPlace.isDisintegration_of_hyperbolic_basis.md#frag-6208ca8e), [`coordinateBox`](../../../DiscreteSeries/Bruhat/QuadricBlocks.lean/02-coordinateBox.md#frag-24fe522c), [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

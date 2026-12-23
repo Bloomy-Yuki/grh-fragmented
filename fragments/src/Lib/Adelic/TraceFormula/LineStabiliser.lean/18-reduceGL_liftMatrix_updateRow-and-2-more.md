@@ -40,6 +40,7 @@ content_hash: 7a8066a2328a
 
 **Depends on:**
 - [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`liftMatrix`](15-liftMatrix.md#frag-6d963114)
 - [`reduceGL_liftMatrix`](16-reduceGL_liftMatrix-and-1-more.md#frag-d0259c66)
@@ -72,7 +73,7 @@ lemma reduceGL_liftMatrix_updateRow (hξ : ξ i = 1) :
     (reduceGL (liftMatrix (updateRow 1 i ξ))).1 = updateRow 1 i ξ :=
   reduceGL_liftMatrix (by simp [det_updateRow_one, hξ])
 ```
-<sub>`frag:650f7da2` · L377–383 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`liftMatrix`](15-liftMatrix.md#frag-6d963114), [`reduceGL_liftMatrix`](16-reduceGL_liftMatrix-and-1-more.md#frag-d0259c66), [`det_updateRow_one`](../LineCount.lean/06-diag_ne_zero_of_col-and-4-more.md#frag-0cab62e1)</sub>
+<sub>`frag:650f7da2` · L377–383 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`liftMatrix`](15-liftMatrix.md#frag-6d963114), [`reduceGL_liftMatrix`](16-reduceGL_liftMatrix-and-1-more.md#frag-d0259c66), [`det_updateRow_one`](../LineCount.lean/06-diag_ne_zero_of_col-and-4-more.md#frag-0cab62e1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +98,7 @@ lemma reduceGL_liftMatrix_updateCol (hz : z i = 1) :
     (reduceGL (liftMatrix (updateCol 1 i z))).1 = updateCol 1 i z :=
   reduceGL_liftMatrix (by simp [det_updateCol_one, hz])
 ```
-<sub>`frag:1c84e548` · L386–390 · uses [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`liftMatrix`](15-liftMatrix.md#frag-6d963114), [`reduceGL_liftMatrix`](16-reduceGL_liftMatrix-and-1-more.md#frag-d0259c66), [`det_updateCol_one`](../LineCount.lean/06-diag_ne_zero_of_col-and-4-more.md#frag-dded6150)</sub>
+<sub>`frag:1c84e548` · L386–390 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`liftMatrix`](15-liftMatrix.md#frag-6d963114), [`reduceGL_liftMatrix`](16-reduceGL_liftMatrix-and-1-more.md#frag-d0259c66), [`det_updateCol_one`](../LineCount.lean/06-diag_ne_zero_of_col-and-4-more.md#frag-dded6150)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +121,7 @@ lemma col_reduceGL_liftMatrix_updateCol (hz : z i = 1) :
     (reduceGL (liftMatrix (updateCol 1 i z))).1.col i = z :=
   funext fun _ ↦ by simp [reduceGL_liftMatrix_updateCol hz]
 ```
-<sub>`frag:3b343255` · L393–395 · uses [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`liftMatrix`](15-liftMatrix.md#frag-6d963114), [`reduceGL_liftMatrix_updateCol`](#frag-1c84e548)</sub>
+<sub>`frag:3b343255` · L393–395 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`liftMatrix`](15-liftMatrix.md#frag-6d963114), [`reduceGL_liftMatrix_updateCol`](#frag-1c84e548)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

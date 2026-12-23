@@ -49,6 +49,7 @@ content_hash: 744a920bca94
 - [`residueUnit`](../OnePrime.lean/29-residueUnit.md#frag-2f4f4748) · `src/New/Congruences/FirstOrder/OnePrime.lean`
 
 **Used by:**
+- [`exists_mul_traceElement_tameGenerator_eq_frob`](../AuxiliaryPrimeTie.lean/05-exists_mul_traceElement_tameGenerator_eq_frob.md#frag-64820d73) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
 - [`transfer_indLine`](05-transfer_indLine.md#frag-d21f7e71)
 - [`mem_parahoricEigenspace_line`](11-mem_parahoricEigenspace_line.md#frag-759e1a31)
 - [`tameTrace_smul_eq_aevalHecke`](26-tameTrace_smul_eq_aevalHecke.md#frag-5a139a95)
@@ -105,7 +106,7 @@ TODO(agent): one line saying what this block is.
 noncomputable abbrev indDet : GL (Fin N) (ResField (Q.place j)) →* Multiplicative (ZMod m) :=
   P.ind.comp Matrix.GeneralLinearGroup.det
 ```
-<sub>`frag:0fbaf2fc` · L127–129 · uses [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212)</sub>
+<sub>`frag:0fbaf2fc` · L127–129 · uses [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`TaylorWilesPlaces`](../../../../Lib/GaloisRep/TaylorWiles.lean/02-TaylorWilesPlaces.md#frag-89eab70b), [`LocalChoice`](02-LocalChoice.md#frag-67c88107)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +130,7 @@ TODO(agent): one line saying what this block is.
 noncomputable def diamond : GL (Fin N) (ResField (Q.place j)) :=
   diagGL (Pi.mulSingle 0 (residueUnit P.tameUnit))
 ```
-<sub>`frag:a9ca8906` · L132–135 · uses [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`diagGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`residueUnit`](../OnePrime.lean/29-residueUnit.md#frag-2f4f4748)</sub>
+<sub>`frag:a9ca8906` · L132–135 · uses [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`TaylorWilesPlaces`](../../../../Lib/GaloisRep/TaylorWiles.lean/02-TaylorWilesPlaces.md#frag-89eab70b), [`diagGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`residueUnit`](../OnePrime.lean/29-residueUnit.md#frag-2f4f4748), [`LocalChoice`](02-LocalChoice.md#frag-67c88107)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

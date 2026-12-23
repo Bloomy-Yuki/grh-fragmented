@@ -38,6 +38,8 @@ content_hash: 4b01529894e1
 
 **Depends on:**
 - [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`levelRepresentation`](05-goodPoincare-and-1-more.md#frag-3dfcf2b2)
 - [`scaledPoincare`](09-scaledPoincare.md#frag-6d78be8c)
 - [`poincare`](../../Unfolding/SeriesPeriod.lean/29-besselPoint-and-2-more.md#frag-20887008) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
@@ -77,7 +79,7 @@ group. -/
 theorem hasAmplitudeBlocks_scaledPoincare :
     D.filling.HasAmplitudeBlocks D.levelRepresentation D.scaledPoincare := by
 ```
-<sub>`frag:ac04bba2` · L173–184 · uses [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`levelRepresentation`](05-goodPoincare-and-1-more.md#frag-3dfcf2b2), [`scaledPoincare`](09-scaledPoincare.md#frag-6d78be8c)</sub>
+<sub>`frag:ac04bba2` · L173–184 · uses [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`levelRepresentation`](05-goodPoincare-and-1-more.md#frag-3dfcf2b2), [`scaledPoincare`](09-scaledPoincare.md#frag-6d78be8c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +108,7 @@ TODO(agent): one line saying what this block is.
     fun _ ⟨c, i⟩ ⟨c', i'⟩ ↦ D.filling_fits.petersson_poincare c c' i i'
       (reduceFamily_liftResidue (w := D.chosenPlace) _)
 ```
-<sub>`frag:bbb0850f` · L186–194 · uses [`poincare`](../../Unfolding/SeriesPeriod.lean/29-besselPoint-and-2-more.md#frag-20887008), [`sourceFormCoords`](../../Unfolding/FillingAdmissible.lean/04-sourceFormCoords.md#frag-a5d8780a), [`filling_fits`](../../Unfolding/FillingAdmissible.lean/02-filling_fits.md#frag-4a38336f), [`poincare_eq_poincareMap_comp`](../../Unfolding/SeriesPeriod.lean/30-poincare_eq_poincareMap_comp.md#frag-66bbe1da), [`scaledPoincare`](09-scaledPoincare.md#frag-6d78be8c), [`hasAmplitudeBlocks_smul_of_inner_eq`](../../Unfolding/Moments.lean/04-hasAmplitudeBlocks_smul_of_inner_eq.md#frag-3c27b6af), [`measureReal_pos_of_isLevel`](../../../../Lib/Adelic/Reduction/DefiniteClassSums.lean/08-measureReal_eq_inv_stdLevelIndex-and-1-more.md#frag-5e365ed5), [`chosenLevel`](../../../UpperBound/Objects/LiftChains.lean/25-chosenLevel.md#frag-8c43dd59) +2 more</sub>
+<sub>`frag:bbb0850f` · L186–194 · uses [`poincare`](../../Unfolding/SeriesPeriod.lean/29-besselPoint-and-2-more.md#frag-20887008), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`sourceFormCoords`](../../Unfolding/FillingAdmissible.lean/04-sourceFormCoords.md#frag-a5d8780a), [`filling_fits`](../../Unfolding/FillingAdmissible.lean/02-filling_fits.md#frag-4a38336f), [`poincare_eq_poincareMap_comp`](../../Unfolding/SeriesPeriod.lean/30-poincare_eq_poincareMap_comp.md#frag-66bbe1da), [`scaledPoincare`](09-scaledPoincare.md#frag-6d78be8c), [`hasAmplitudeBlocks_smul_of_inner_eq`](../../Unfolding/Moments.lean/04-hasAmplitudeBlocks_smul_of_inner_eq.md#frag-3c27b6af) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

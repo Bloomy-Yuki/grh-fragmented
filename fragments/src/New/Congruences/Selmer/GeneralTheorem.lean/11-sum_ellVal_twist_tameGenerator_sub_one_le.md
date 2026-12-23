@@ -37,10 +37,14 @@ content_hash: 5ee5edd21b91
 **Source:** [`src/New/Congruences/Selmer/GeneralTheorem.lean` L273–300](../../../../../../src/New/Congruences/Selmer/GeneralTheorem.lean#L273-L300) · **File overview:** [GeneralTheorem.lean](README.md)
 
 **Depends on:**
+- [`TwistPolynomials`](../Line.lean/19-TwistPolynomials.md#frag-de78c382) · `src/New/Congruences/Selmer/Line.lean`
+- [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Ω`, `ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
+- [`StickelbergerSystem`](../StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
 - [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`ellVal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
-- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`ClosurePlace`, `Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaGroup`](../../../../Lib/ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsTameGenerator`](../../../../Lib/ClassField/Local/ArtinMap.lean/31-IsTameGenerator.md#frag-b0e5265e) · `src/Lib/ClassField/Local/ArtinMap.lean`
@@ -76,7 +80,7 @@ lemma sum_ellVal_twist_tameGenerator_sub_one_le
     (hγ : ∀ w : FinPlace E, IsTameGenerator (γ w)) :
     ∑ w ∈ X.auxPrimes ∪ X.auxPrimes.image star, ellVal (X.twist hζ (γ w) - 1) ≤ s₀ * (r : ℝ≥0) := by
 ```
-<sub>`frag:19a60c66` · L273–287 · uses [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`ellVal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`inertiaGroup`](../../../../Lib/ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsTameGenerator`](../../../../Lib/ClassField/Local/ArtinMap.lean/31-IsTameGenerator.md#frag-b0e5265e) +1 more</sub>
+<sub>`frag:19a60c66` · L273–287 · uses [`TwistPolynomials`](../Line.lean/19-TwistPolynomials.md#frag-de78c382), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`StickelbergerSystem`](../StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`ellVal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +112,7 @@ TODO(agent): one line saying what this block is.
     grw [card_union_le, card_image_le, ← two_mul, X.two_mul_card_le]
   grw [sum_le_card_nsmul _ _ _ h_term, h_card, nsmul_eq_mul]
 ```
-<sub>`frag:9e00610f` · L289–300 · uses [`ellVal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476), [`twist`](07-twist.md#frag-7eda752a), [`ellVal_twist_tameGenerator_sub_one_le`](10-ellVal_twist_tameGenerator_sub_one_le.md#frag-df08f339)</sub>
+<sub>`frag:9e00610f` · L289–300 · uses [`TwistPolynomials`](../Line.lean/19-TwistPolynomials.md#frag-de78c382), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`StickelbergerSystem`](../StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2), [`ellVal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476), [`twist`](07-twist.md#frag-7eda752a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

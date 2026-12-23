@@ -37,6 +37,8 @@ content_hash: add34af4fbf0
 
 **Depends on:**
 - [`stringPower`, `powerCoeff`](02-powerCoeff-and-1-more.md#frag-a521aa70)
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stringPower_eq_single`, `powerCoeff_of_lt`, `powerCoeff_of_le`](03-powerCoeff_of_lt-and-4-more.md#frag-f8fb3a8c)
 - [`gradedGram`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-8797489a) · `src/Lib/Weil/Periods/Grading.lean`
 
@@ -58,7 +60,7 @@ the hermitian form `V.J` to `-N` if `i + l = s - 1`, and to `0` otherwise. -/
 lemma form_stringPower (i l : Fin s) :
     star (Y.stringPower i) ⬝ᵥ V.J *ᵥ Y.stringPower l = if i.val + l + 1 = s then -N else 0 := by
 ```
-<sub>`frag:21170b47` · L143–146 · uses [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70)</sub>
+<sub>`frag:21170b47` · L143–146 · uses [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +108,7 @@ TODO(agent): one line saying what this block is.
       field_simp
   · simp [h_sum, show i ≠ l.rev by grind]
 ```
-<sub>`frag:8154b070` · L148–175 · uses [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70), [`powerCoeff`](02-powerCoeff-and-1-more.md#frag-8c62c8c0), [`stringPower_eq_single`](03-powerCoeff_of_lt-and-4-more.md#frag-f8fb3a8c), [`gradedGram`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-8797489a), [`powerCoeff_of_lt`](03-powerCoeff_of_lt-and-4-more.md#frag-d40a566f), [`powerCoeff_of_le`](03-powerCoeff_of_lt-and-4-more.md#frag-65ab2403)</sub>
+<sub>`frag:8154b070` · L148–175 · uses [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70), [`powerCoeff`](02-powerCoeff-and-1-more.md#frag-8c62c8c0), [`stringPower_eq_single`](03-powerCoeff_of_lt-and-4-more.md#frag-f8fb3a8c), [`gradedGram`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-8797489a), [`powerCoeff_of_lt`](03-powerCoeff_of_lt-and-4-more.md#frag-d40a566f), [`powerCoeff_of_le`](03-powerCoeff_of_lt-and-4-more.md#frag-65ab2403)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,7 @@ content_hash: a05ff71d3e17
 - [`AlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`New.compUpTo`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/02-New.compUpTo.md#frag-53fc5ade) · `src/Lib/General/LinearAlgebra/TensorChains.lean`
 - [`liftInPairs`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/08-liftInPairs-and-1-more.md#frag-861422f2) · `src/Lib/General/LinearAlgebra/TensorChains.lean`
+- [`Kernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/07-Kernel.md#frag-62f79daf) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`map`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/11-map.md#frag-443be78f) · `src/Lib/General/LinearAlgebra/TensorChains.lean`
 
@@ -70,7 +71,7 @@ def doubleLiftChain (Φ : (j : ℕ) → S (2 * j) ⊗[ℂ] S (2 * j + 1)) :
     ∀ p : ℕ, AlgForm (n (2 * 0)) κ (e (2 * 0)) →ₗ[ℂ] AlgForm (n (2 * p)) κ (e (2 * p)) :=
   compUpTo fun i ↦ liftInPairs (fun j ↦ (k j).lift) i (Φ i)
 ```
-<sub>`frag:529f7fa4` · L153–157 · uses [`AlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`New.compUpTo`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/02-New.compUpTo.md#frag-53fc5ade), [`liftInPairs`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/08-liftInPairs-and-1-more.md#frag-861422f2)</sub>
+<sub>`frag:529f7fa4` · L153–157 · uses [`AlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`New.compUpTo`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/02-New.compUpTo.md#frag-53fc5ade), [`liftInPairs`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/08-liftInPairs-and-1-more.md#frag-861422f2), [`Kernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/07-Kernel.md#frag-62f79daf), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ def twoKernelAction (a : ∀ j : ℕ, Gf E (n j)) (i : ℕ) :
   map ((k (2 * i)).ω (a (2 * i), a (2 * i + 1)))
     ((k (2 * i + 1)).ω (a (2 * i + 1), a (2 * i + 1 + 1)))
 ```
-<sub>`frag:e3b2d189` · L160–165 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`map`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/11-map.md#frag-443be78f)</sub>
+<sub>`frag:e3b2d189` · L160–165 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`map`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/11-map.md#frag-443be78f), [`Kernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/07-Kernel.md#frag-62f79daf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

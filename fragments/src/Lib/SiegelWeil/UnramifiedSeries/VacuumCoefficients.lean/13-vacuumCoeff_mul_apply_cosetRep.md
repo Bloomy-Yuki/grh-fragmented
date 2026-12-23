@@ -38,7 +38,9 @@ content_hash: 26556f6097ab
 
 **Depends on:**
 - [`IsUnramifiedOn`](05-IsUnramifiedOn.md#frag-27374788)
-- [`HasLevel`, `stdLevel`, `G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`HasLevel`, `G`, `stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.supportedOn`, `localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`vacuumCoeff`, `cosetRep`](03-vacuumCoeff-and-1-more.md#frag-063b1d90)
@@ -70,7 +72,7 @@ lemma vacuumCoeff_mul_apply_cosetRep (hb : IsUnramifiedOn b n A) (M : ℕ)
         y (g * (1, (cosetRep (u : Gf E n ⧸ localLevel n A)).val)) =
       vacuumCoeff M b u * y (g * (1, u)) := by
 ```
-<sub>`frag:0b9c14cc` · L188–196 · uses [`IsUnramifiedOn`](05-IsUnramifiedOn.md#frag-27374788), [`HasLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`vacuumCoeff`](03-vacuumCoeff-and-1-more.md#frag-063b1d90), [`cosetRep`](03-vacuumCoeff-and-1-more.md#frag-84c491a4) +1 more</sub>
+<sub>`frag:0b9c14cc` · L188–196 · uses [`IsUnramifiedOn`](05-IsUnramifiedOn.md#frag-27374788), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`HasLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ TODO(agent): one line saying what this block is.
     (mul_inv_cancel_left u _).symm
   rw [h_rep, h_coeff, h_assoc, hy j hj]
 ```
-<sub>`frag:abfb7f4c` · L198–206 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`cosetRep`](03-vacuumCoeff-and-1-more.md#frag-84c491a4), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`inv_mul_cosetRep_mem`](12-inv_mul_cosetRep_mem.md#frag-56e146da), [`vacuumCoeff`](03-vacuumCoeff-and-1-more.md#frag-063b1d90), [`vacuumCoeff_mul_mul_of_mem`](07-vacuumCoeff_mul_mul_of_mem.md#frag-e8b4f503)</sub>
+<sub>`frag:abfb7f4c` · L198–206 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`cosetRep`](03-vacuumCoeff-and-1-more.md#frag-84c491a4), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`inv_mul_cosetRep_mem`](12-inv_mul_cosetRep_mem.md#frag-56e146da), [`vacuumCoeff`](03-vacuumCoeff-and-1-more.md#frag-063b1d90) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

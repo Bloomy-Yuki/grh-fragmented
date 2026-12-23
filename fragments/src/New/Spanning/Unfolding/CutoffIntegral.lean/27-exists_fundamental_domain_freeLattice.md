@@ -38,6 +38,7 @@ content_hash: efced4877d58
 
 **Depends on:**
 - [`Classes`, `M`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`, `Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`frameScaleSq`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -78,7 +79,7 @@ lemma exists_fundamental_domain_freeLattice (c : S.Classes) (a : Fin 𝔰.ϱ) :
   exact ⟨F, hF_meas, by rw [hF_vol, genIndex_det_freeBlock, prod_norm_basisScale_sq_div_eq],
     hF_fund⟩
 ```
-<sub>`frag:160fd94c` · L565–580 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`M`](../Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`frameScaleSq`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013), [`volÔ`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/04-volO.md#frag-a69b8f5b), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`freeLattice`](26-freeLattice.md#frag-4e8207fe) +5 more</sub>
+<sub>`frag:160fd94c` · L565–580 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`M`](../Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`frameScaleSq`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013), [`volÔ`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/04-volO.md#frag-a69b8f5b), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

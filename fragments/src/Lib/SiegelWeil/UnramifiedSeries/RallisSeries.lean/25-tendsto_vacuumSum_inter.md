@@ -37,6 +37,7 @@ content_hash: 820f266f1db7
 
 **Depends on:**
 - [`IsUnramifiedOn`](../VacuumCoefficients.lean/05-IsUnramifiedOn.md#frag-27374788) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`vacuumSum`](20-vacuumSum.md#frag-c1347779)
 - [`Gf`, `localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -72,7 +73,7 @@ lemma tendsto_vacuumSum_inter (h_rank : 2 * card n < card m) (hb : IsUnramifiedO
     Filter.Tendsto (fun R : Finset (FinPlace E) ↦ vacuumSum n (card m) b (A ∩ R)) Filter.atTop
       (nhds (vacuumSum n (card m) b A)) := by
 ```
-<sub>`frag:c8a20e58` · L609–617 · uses [`IsUnramifiedOn`](../VacuumCoefficients.lean/05-IsUnramifiedOn.md#frag-27374788), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`vacuumSum`](20-vacuumSum.md#frag-c1347779)</sub>
+<sub>`frag:c8a20e58` · L609–617 · uses [`IsUnramifiedOn`](../VacuumCoefficients.lean/05-IsUnramifiedOn.md#frag-27374788), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`vacuumSum`](20-vacuumSum.md#frag-c1347779)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +129,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨g, rfl⟩ := QuotientGroup.mk_surjective q
   exact tendsto_const_nhds.congr' ((h_exhaust g).mono fun R hR ↦ (Set.indicator_of_mem hR c).symm)
 ```
-<sub>`frag:8b456632` · L619–654 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`vacuumCoeff`](../VacuumCoefficients.lean/03-vacuumCoeff-and-1-more.md#frag-063b1d90), [`cosetRep`](../VacuumCoefficients.lean/03-vacuumCoeff-and-1-more.md#frag-84c491a4), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`mk_cosetRep`](../VacuumCoefficients.lean/04-mk_cosetRep-and-2-more.md#frag-46c6d36e), [`vacuumSum`](20-vacuumSum.md#frag-c1347779), [`vacuumCoeff_cosetRep_mk`](21-rallisSeries_const-and-2-more.md#frag-fd2e7ac5) +8 more</sub>
+<sub>`frag:8b456632` · L619–654 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`vacuumCoeff`](../VacuumCoefficients.lean/03-vacuumCoeff-and-1-more.md#frag-063b1d90), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`cosetRep`](../VacuumCoefficients.lean/03-vacuumCoeff-and-1-more.md#frag-84c491a4), [`mk_cosetRep`](../VacuumCoefficients.lean/04-mk_cosetRep-and-2-more.md#frag-46c6d36e), [`vacuumSum`](20-vacuumSum.md#frag-c1347779) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

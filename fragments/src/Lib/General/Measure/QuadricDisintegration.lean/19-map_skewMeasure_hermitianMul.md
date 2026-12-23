@@ -38,6 +38,7 @@ content_hash: 2cc834a8e434
 
 **Depends on:**
 - [`hermitianMul`](04-skewPart-and-4-more.md#frag-9bd6ba61)
+- [`Place`](03-Place.md#frag-afd32028)
 - [`star_skewUnit_inv`](18-star_skewUnit_inv.md#frag-d7831ae3)
 - [`map_mul_volume`](17-map_mul_volume.md#frag-b2208de4)
 
@@ -61,7 +62,7 @@ by a hermitian unit `u` maps ν to (`modulus` u)^(-1/2) times ν. -/
 lemma map_skewMeasure_hermitianMul (hu : star u.val = u) :
     skewMeasure.map (hermitianMul u.val hu) = P.modulus u ^ (-(1 / 2) : ℝ) • skewMeasure := by
 ```
-<sub>`frag:f43e0e14` · L350–354 · uses [`hermitianMul`](04-skewPart-and-4-more.md#frag-9bd6ba61)</sub>
+<sub>`frag:f43e0e14` · L350–354 · uses [`hermitianMul`](04-skewPart-and-4-more.md#frag-9bd6ba61), [`Place`](03-Place.md#frag-afd32028)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +113,7 @@ TODO(agent): one line saying what this block is.
     _ = (P.modulus u ^ (-(1 / 2) : ℝ) • skewMeasure) S ^ 2 := by
         simp [mul_pow, ← rpow_mul_natCast, rpow_neg_one]
 ```
-<sub>`frag:f0dc0e77` · L356–386 · uses [`hermitianMul`](04-skewPart-and-4-more.md#frag-9bd6ba61), [`star_skewUnit_inv`](18-star_skewUnit_inv.md#frag-d7831ae3), [`map_mul_volume`](17-map_mul_volume.md#frag-b2208de4)</sub>
+<sub>`frag:f0dc0e77` · L356–386 · uses [`hermitianMul`](04-skewPart-and-4-more.md#frag-9bd6ba61), [`Place`](03-Place.md#frag-afd32028), [`star_skewUnit_inv`](18-star_skewUnit_inv.md#frag-d7831ae3), [`map_mul_volume`](17-map_mul_volume.md#frag-b2208de4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

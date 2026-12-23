@@ -38,10 +38,12 @@ content_hash: b490acf6697a
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`, `frameProducts`, `M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`kernelBound`](10-initialIsotropicIndex-and-3-more.md#frag-07424f15)
 - [`frameBoxRadius`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-31b8cd92) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`frameProducts`, `M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.k`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`two_le_b`, `two_le_M`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-262aac22) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`HasCellRank.norm_det_subframeBlock`](08-HasCellRank.norm_det_subframeBlock.md#frag-126a7be5)
@@ -75,7 +77,7 @@ lemma kernelBound_le (h_rank : S.HasCellRank j γ) (hj : j ≠ 0) (v : NumberFie
         ((S.b ^ 13 / S.M ^ 2) ^ min 𝔰.ϱ j * S.N ^ (j - 𝔰.ϱ) /
           ‖Φ v (leadingMinor (S.frameProducts γ) j)‖) ^ 𝔰.k := by
 ```
-<sub>`frag:85e1aa91` · L697–709 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`kernelBound`](10-initialIsotropicIndex-and-3-more.md#frag-07424f15), [`frameBoxRadius`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-31b8cd92), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
+<sub>`frag:85e1aa91` · L697–709 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`kernelBound`](10-initialIsotropicIndex-and-3-more.md#frag-07424f15), [`frameBoxRadius`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-31b8cd92), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -141,7 +143,7 @@ TODO(agent): one line saying what this block is.
         ((S.b ^ 13) ^ i * S.N ^ (j - 𝔰.ϱ) / ((S.M ^ 2) ^ i * δ)) ^ 𝔰.k := by gcongr
     _ = _ := by ring
 ```
-<sub>`frag:925e4352` · L711–756 · uses [`two_le_b`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-262aac22), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`two_le_M`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-045c5c1a), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`kernelBound`](10-initialIsotropicIndex-and-3-more.md#frag-07424f15), [`HasCellRank.norm_det_subframeBlock`](08-HasCellRank.norm_det_subframeBlock.md#frag-126a7be5), [`norm_det_shiftScaling`](22-norm_det_shiftScaling.md#frag-13986c4e) +4 more</sub>
+<sub>`frag:925e4352` · L711–756 · uses [`two_le_b`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-262aac22), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`two_le_M`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-045c5c1a), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

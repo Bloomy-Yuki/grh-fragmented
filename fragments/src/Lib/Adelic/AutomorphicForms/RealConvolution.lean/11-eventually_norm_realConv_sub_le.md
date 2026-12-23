@@ -37,7 +37,7 @@ content_hash: 08cfc464f752
 
 **Depends on:**
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`G`, `HasLevel`, `GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`GInf`, `G`, `HasLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb) · `src/Lib/General/Measure/IdempotentKernel.lean`
 - [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`tendsto_integral_norm_translate_sub`](10-tendsto_integral_norm_translate_sub.md#frag-96dfafa4)
@@ -69,7 +69,7 @@ lemma eventually_norm_realConv_sub_le (K : OpenSubgroup (Gf E n)) (hα : Integra
       (∀ x : GInf E s, α (z.1⁻¹ * x) ≠ α x → ‖F (g * (x, 1))‖ ≤ C) →
       ‖realConv α F (g * z) - realConv α F g‖ ≤ ε * ‖C‖ := by
 ```
-<sub>`frag:7c270c26` · L265–274 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb), [`HasLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde)</sub>
+<sub>`frag:7c270c26` · L265–274 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb), [`HasLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

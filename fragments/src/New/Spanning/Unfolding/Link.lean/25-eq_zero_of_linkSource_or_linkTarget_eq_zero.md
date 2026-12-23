@@ -38,6 +38,8 @@ content_hash: f12675b32124
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) · `src/New/Spanning/Bessel/Basic.lean`
 - [`linkSource`, `linkTarget`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc)
@@ -67,7 +69,7 @@ lemma eq_zero_of_linkSource_or_linkTarget_eq_zero {γ : S.G E}
     {p : 𝔰.MiddleIndex ⊕ 𝔰.MiddleIndex → E}
     (hp : p ∈ link γ) (h_zero : linkSource E 𝔰 p = 0 ∨ linkTarget E 𝔰 p = 0) : p = 0 := by
 ```
-<sub>`frag:b109f1cb` · L564–569 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`linkSource`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`linkTarget`](19-isotropicSpan-and-5-more.md#frag-ea99d361)</sub>
+<sub>`frag:b109f1cb` · L564–569 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`linkSource`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`linkTarget`](19-isotropicSpan-and-5-more.md#frag-ea99d361)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ TODO(agent): one line saying what this block is.
     · exact ⟨eq_zero_of_positiveGram_form_eq_zero (S := S) (by simp [h_norm, h]), h⟩
   exact eq_of_linkSource_eq_of_linkTarget_eq (by simp [h_source]) (by simp [h_target])
 ```
-<sub>`frag:bb4a5586` · L571–577 · uses [`form_linkSource_eq_form_linkTarget`](24-form_linkSource_eq_form_linkTarget.md#frag-aea68629), [`linkSource`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`linkTarget`](19-isotropicSpan-and-5-more.md#frag-ea99d361), [`eq_zero_of_positiveGram_form_eq_zero`](22-eq_zero_of_positiveGram_form_eq_zero.md#frag-93b89a06), [`eq_of_linkSource_eq_of_linkTarget_eq`](20-eq_of_linkSource_eq_of_linkTarget_eq.md#frag-48212b85)</sub>
+<sub>`frag:bb4a5586` · L571–577 · uses [`form_linkSource_eq_form_linkTarget`](24-form_linkSource_eq_form_linkTarget.md#frag-aea68629), [`linkSource`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`linkTarget`](19-isotropicSpan-and-5-more.md#frag-ea99d361), [`eq_zero_of_positiveGram_form_eq_zero`](22-eq_zero_of_positiveGram_form_eq_zero.md#frag-93b89a06), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`eq_of_linkSource_eq_of_linkTarget_eq`](20-eq_of_linkSource_eq_of_linkTarget_eq.md#frag-48212b85)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

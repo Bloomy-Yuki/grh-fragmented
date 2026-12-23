@@ -38,6 +38,10 @@ content_hash: 96d019081adb
 
 **Depends on:**
 - [`IsChosen`](02-piM-and-2-more.md#frag-9ca29f13)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`exists_levelPrime_mem_of_isChosen`, `q_eq_levelPrime`](05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-daa0a226)
@@ -66,7 +70,7 @@ character `T` of order q₂², where q₂ = `P.q₂ D.towerExp` is (q₀d)^(s+6)
 lemma exists_mulChar_orderOf_eq_sq_of_isChosen (hw : D.IsChosen w) :
     ∃ T : MulChar (ResField w) ℂ, orderOf T = P.q₂ D.towerExp ^ 2 := by
 ```
-<sub>`frag:c46544ae` · L145–151 · uses [`IsChosen`](02-piM-and-2-more.md#frag-9ca29f13), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567)</sub>
+<sub>`frag:c46544ae` · L145–151 · uses [`IsChosen`](02-piM-and-2-more.md#frag-9ca29f13), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +97,7 @@ TODO(agent): one line saying what this block is.
       D.dvd_levelPrime_sub_one i
   exact exists_mulChar_orderOf _ h_dvd (Complex.isPrimitiveRoot_exp _ (NeZero.ne _))
 ```
-<sub>`frag:5d9c89f8` · L153–159 · uses [`exists_levelPrime_mem_of_isChosen`](05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-daa0a226), [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`card_ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793), [`q_eq_levelPrime`](05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-c0e96e76), [`dvd_levelPrime_sub_one`](../../../Reduction/Data/Magnitudes.lean/06-dvd_levelPrime_sub_one-and-2-more.md#frag-9d98c48b)</sub>
+<sub>`frag:5d9c89f8` · L153–159 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`exists_levelPrime_mem_of_isChosen`](05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-daa0a226), [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`card_ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,12 +37,23 @@ content_hash: eece922a3762
 
 **Depends on:**
 - [`SourceForm`](../Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05) · `src/New/UpperBound/Objects/Columns.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`principalForms`](../Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a) · `src/New/UpperBound/Objects/Rows.lean`
 - [`spaceY`](../Rows.lean/14-spaceY.md#frag-48fc5aa2) · `src/New/UpperBound/Objects/Rows.lean`
 - [`gradingY`](../../Seesaw/EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
+- [`X`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`columnCount`](../Weights.lean/02-columnCount.md#frag-1fc6d610) · `src/New/UpperBound/Objects/Weights.lean`
+- [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`signsY`](../Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`isEquivariant_sourceFn`](11-isEquivariant_sourceFn.md#frag-78e187f8)
 - [`sourceFn_add`, `sourceFn_smul`](../../../../Lib/Weil/Periods/Equivariant.lean/26-sourceFn_inclX-and-5-more.md#frag-4a0fd633) · `src/Lib/Weil/Periods/Equivariant.lean`
 - [`Form.add_apply`, `Form.smul_apply`](05-Form.add_apply-and-1-more.md#frag-0d2ea6c4)
+- [`besselGroup`](../../../../Lib/Weil/Periods/Grading.lean/09-besselGroup.md#frag-1c1be7eb) · `src/Lib/Weil/Periods/Grading.lean`
+- [`sourceFn`](../../../../Lib/Weil/Periods/Equivariant.lean/23-sourceFn.md#frag-b6e5873a) · `src/Lib/Weil/Periods/Equivariant.lean`
+- [`besselMeasure`](../../../../Lib/Weil/Periods/BesselIntegral.lean/06-besselMeasure-and-3-more.md#frag-039abc3e) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 
 **Used by:**
 - [`besselPeriod_apply`](13-besselPeriod_apply.md#frag-bbe71f59)
@@ -79,7 +90,7 @@ def besselPeriod : D.SourceForm →ₗ[ℂ] D.principalForms (D.spaceY 0) →ₗ
     (fun c φ y ↦ by
       simp [Space.Form.smul_apply, mul_left_comm _ (conj c), integral_const_mul])
 ```
-<sub>`frag:78fd50b5` · L169–188 · uses [`SourceForm`](../Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`principalForms`](../Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../Rows.lean/14-spaceY.md#frag-48fc5aa2), [`gradingY`](../../Seesaw/EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e), [`isEquivariant_sourceFn`](11-isEquivariant_sourceFn.md#frag-78e187f8), [`sourceFn_add`](../../../../Lib/Weil/Periods/Equivariant.lean/26-sourceFn_inclX-and-5-more.md#frag-4a0fd633), [`sourceFn_smul`](../../../../Lib/Weil/Periods/Equivariant.lean/26-sourceFn_inclX-and-5-more.md#frag-f2e6173e), [`Form.add_apply`](05-Form.add_apply-and-1-more.md#frag-0d2ea6c4) +1 more</sub>
+<sub>`frag:78fd50b5` · L169–188 · uses [`SourceForm`](../Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`principalForms`](../Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../Rows.lean/14-spaceY.md#frag-48fc5aa2), [`gradingY`](../../Seesaw/EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`X`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

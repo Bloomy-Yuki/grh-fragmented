@@ -37,8 +37,9 @@ content_hash: 92b0f2502c7d
 
 **Depends on:**
 - [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.BesselIndex`, `Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`agreeWithOneOn`](../../../General/Groups/BesselGroups.lean/10-agreeWithOneOn.md#frag-595602a9) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`Shape.BesselIndex`, `Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894)
 
@@ -77,7 +78,7 @@ def _root_.New.Shape.Form.partialUnitriangularGroup : Subgroup T.G :=
     · have hk_floor : floorOf k ≤ level k + 1 := by grind
       exact .inl ⟨hkj.le.trans hji, by lia⟩).subgroupOf T.G
 ```
-<sub>`frag:d0c7de2c` · L209–222 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`agreeWithOneOn`](../../../General/Groups/BesselGroups.lean/10-agreeWithOneOn.md#frag-595602a9), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
+<sub>`frag:d0c7de2c` · L209–222 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`agreeWithOneOn`](../../../General/Groups/BesselGroups.lean/10-agreeWithOneOn.md#frag-595602a9), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

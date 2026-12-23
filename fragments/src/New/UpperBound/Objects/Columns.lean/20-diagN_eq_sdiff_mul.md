@@ -38,6 +38,7 @@ content_hash: 966378ffbb72
 **Depends on:**
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`diagN`](../LiftLawsModuloN.lean/05-diagN-and-2-more.md#frag-de206628) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
+- [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
 
 **Used by:**
 - [`integralFormsAt_one_le`](../../Divisibility/ColengthAtLevel.lean/07-integralFormsAt_one_le.md#frag-7153f1c4) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
@@ -58,7 +59,7 @@ open scoped Classical in
 lemma diagN_eq_sdiff_mul (S : Finset (FinPlace E)) : h.diagN n P = diagN n (P \ S) * diagN n S := by
   simp +contextual [diagN, ← map_mul, Pi.mul_def]
 ```
-<sub>`frag:3c8d6267` · L403–406 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`diagN`](../LiftLawsModuloN.lean/05-diagN-and-2-more.md#frag-de206628)</sub>
+<sub>`frag:3c8d6267` · L403–406 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`diagN`](../LiftLawsModuloN.lean/05-diagN-and-2-more.md#frag-de206628), [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,8 +39,14 @@ content_hash: 464f0196073c
 **Depends on:**
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`stdPrincipalLevel`](03-stdPrincipalLevel.md#frag-ee28c16d)
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`finiteEquiv`](10-finiteEquiv.md#frag-16ea3d9f)
+- [`Fits`](02-Fits.md#frag-0d753256)
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
 - [`principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`mem_levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-0f091f93) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`reduction_finiteEquiv_iff`](14-reduction_finiteEquiv_iff.md#frag-8edac9d8)
@@ -68,7 +74,7 @@ theorem mem_stdPrincipalLevel_iff {k : Gf E 𝔰.BesselIndex} :
     k ∈ S.stdPrincipalLevel ↔ X.finiteEquiv k ∈ S.principalLevel :=
   mem_levelOf.trans (by simp [principalLevel, reduction_finiteEquiv_iff])
 ```
-<sub>`frag:9902847c` · L263–268 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`stdPrincipalLevel`](03-stdPrincipalLevel.md#frag-ee28c16d), [`finiteEquiv`](10-finiteEquiv.md#frag-16ea3d9f), [`principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b), [`mem_levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-0f091f93), [`reduction_finiteEquiv_iff`](14-reduction_finiteEquiv_iff.md#frag-8edac9d8)</sub>
+<sub>`frag:9902847c` · L263–268 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`stdPrincipalLevel`](03-stdPrincipalLevel.md#frag-ee28c16d), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`finiteEquiv`](10-finiteEquiv.md#frag-16ea3d9f), [`Fits`](02-Fits.md#frag-0d753256), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

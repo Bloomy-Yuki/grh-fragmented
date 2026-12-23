@@ -37,6 +37,7 @@ content_hash: 802a9d19c7ef
 **Source:** [`src/Lib/General/Measure/QuadricDisintegration.lean` L448–465](../../../../../../src/Lib/General/Measure/QuadricDisintegration.lean#L448-L465) · **File overview:** [QuadricDisintegration.lean](README.md)
 
 **Depends on:**
+- [`Place`](03-Place.md#frag-afd32028)
 - [`map_mul_volume`](17-map_mul_volume.md#frag-b2208de4)
 
 **Used by:**
@@ -62,7 +63,7 @@ lemma skewMeasure_le_of_sub_mem {S : Set (skewAdjoint A)} {C : Set A} {x : ℝ�
       u * (P.element * skewUnit⁻¹.val * ((p - q).1 : A) + ((p - q).2 : A)) ∈ C)
     (h_vol : (P.modulus u)⁻¹ * volume C ≤ x ^ 2) : skewMeasure S ≤ x := by
 ```
-<sub>`frag:2b40fd46` · L448–455</sub>
+<sub>`frag:2b40fd46` · L448–455 · uses [`Place`](03-Place.md#frag-afd32028)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +92,7 @@ TODO(agent): one line saying what this block is.
         measure_le_of_sub_mem fun p hp ↦ ⟨p, fun q hq ↦ h_sub q hq p hp⟩
     _ ≤ x ^ 2 := (hF.measure_preimage_le C).trans h_vol
 ```
-<sub>`frag:6f09e1ca` · L457–465 · uses [`map_mul_volume`](17-map_mul_volume.md#frag-b2208de4)</sub>
+<sub>`frag:6f09e1ca` · L457–465 · uses [`Place`](03-Place.md#frag-afd32028), [`map_mul_volume`](17-map_mul_volume.md#frag-b2208de4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

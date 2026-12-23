@@ -40,6 +40,7 @@ content_hash: 212ac5a10ed6
 
 **Depends on:**
 - [`IsRelAffine`](19-IsRelAffine.md#frag-255da5da)
+- [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`unitPoints`](../Basic.lean/18-zeroPoints-and-2-more.md#frag-53f53c1c) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`reprBy`, `reprMap`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 
@@ -47,6 +48,7 @@ content_hash: 212ac5a10ed6
 - [`IsCohomContinuous.of_hasCohomDenseImage`](30-IsCohomContinuous.of_hasCohomDenseImage.md#frag-2ad1a2a8)
 - [`IsRelAffine.preimage`](../ProperFunctors.lean/02-IsRelAffine.preimage-and-1-more.md#frag-17054a65) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`IsRelAffine.hasCohomDenseImage_of_lifts`](../ProperFunctors.lean/18-IsRelAffine.hasCohomDenseImage_of_lifts.md#frag-1947bfe0) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`isRelAffine_pointMap`](../ProperFunctors.lean/20-isRelAffine_pointMap.md#frag-232ca5ed) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`isRelAffine_ι_of_forall_map_mem_iff`](21-isRelAffine_-_of_forall_map_mem_iff.md#frag-1048fcb5)
 - [`exists_notMem_map_unitPoints_ι_eq_zero_of_map_residue_eq_zero`](../../ProperBaseChange/Theorem.lean/24-exists_notMem_map_unitPoints_-_eq_zero_of_map_residue_eq_zer.md#frag-973e6988) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 <!-- /frag:links -->
@@ -67,7 +69,7 @@ lemma IsRelAffine.baseChange (hp : IsRelAffine p) (h_sq : IsPullback v q p u) :
     IsRelAffine (X := V) (Y := W) q :=
   IsRelAffine.of_isPullback h_sq hp
 ```
-<sub>`frag:0cc89cba` · L648–653 · uses [`IsRelAffine`](19-IsRelAffine.md#frag-255da5da)</sub>
+<sub>`frag:0cc89cba` · L648–653 · uses [`IsRelAffine`](19-IsRelAffine.md#frag-255da5da), [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +92,7 @@ lemma IsRelAffine.comp {v : W ⟶ X} (hv : IsRelAffine (X := W) (Y := X) v) (hp 
     IsRelAffine (v ≫ p) :=
   IsRelAffine.comp_mem v p hv hp
 ```
-<sub>`frag:480856dd` · L656–658 · uses [`IsRelAffine`](19-IsRelAffine.md#frag-255da5da)</sub>
+<sub>`frag:480856dd` · L656–658 · uses [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`IsRelAffine`](19-IsRelAffine.md#frag-255da5da)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

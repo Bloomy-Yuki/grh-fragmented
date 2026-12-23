@@ -39,6 +39,8 @@ content_hash: b2de0b394278
 **Depends on:**
 - [`IsCutBessel`](../RealShells.lean/02-IsCutBessel.md#frag-1f93f1a4) · `src/New/Spanning/Frames/RealShells.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`positionBall`](../RealShells.lean/03-positionBall.md#frag-43c1b119) · `src/New/Spanning/Frames/RealShells.lean`
 - [`Shape.r`, `Shape.n`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsCutBessel.rho_le_pow`, `IsCutBessel.r_eq_add`](15-IsCutBessel.rho_le_pow-and-1-more.md#frag-8e973176)
@@ -66,7 +68,7 @@ lemma IsCutBessel.norm_le_of_mem_positionBall (hF : IsCutBessel F rep ρ s b W f
     (hx : x ∈ positionBall 𝔰 (b ^ (6 * 𝔰.r) * ρ ^ (11 * 𝔰.n))) :
     ‖(x : Matrix 𝔰.BesselIndex 𝔰.BesselIndex ℂ)‖ ≤ b ^ (700 * 𝔰.n * 𝔰.r) := by
 ```
-<sub>`frag:67665786` · L445–452 · uses [`IsCutBessel`](../RealShells.lean/02-IsCutBessel.md#frag-1f93f1a4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`positionBall`](../RealShells.lean/03-positionBall.md#frag-43c1b119), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
+<sub>`frag:67665786` · L445–452 · uses [`IsCutBessel`](../RealShells.lean/02-IsCutBessel.md#frag-1f93f1a4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`positionBall`](../RealShells.lean/03-positionBall.md#frag-43c1b119), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

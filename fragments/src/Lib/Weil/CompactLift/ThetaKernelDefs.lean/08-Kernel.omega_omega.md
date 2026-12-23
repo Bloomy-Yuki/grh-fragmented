@@ -46,6 +46,7 @@ content_hash: 7f066e69188e
 - [`liftKernel_omega_heckeSplit`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/30-liftKernel_omega_heckeSplit.md#frag-a59f54e5) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`IsMarked.ω_heckeSplit_mem_raises`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/32-IsMarked.-_heckeSplit_mem_raises.md#frag-6610af91) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`New.Kernel.omega_mem_raises_iff`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/05-New.Kernel.omega_mem_raises_iff.md#frag-6f73b55f) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
+- [`omega_mem_raises_of_schurJet_le`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/09-omega_mem_raises_of_schurJet_le.md#frag-d6af93c3) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`IsJointlyInvariant.sum_chain_eq_sum_kernelProduct`](../../../../New/UpperBound/Objects/LiftChains.lean/13-IsJointlyInvariant.sum_chain_eq_sum_kernelProduct.md#frag-1fe39064) · `src/New/UpperBound/Objects/LiftChains.lean`
 <!-- /frag:links -->
 

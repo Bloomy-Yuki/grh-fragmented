@@ -37,10 +37,13 @@ content_hash: b5b6ca5e2665
 **Source:** [`src/Lib/Weil/Construction/WeilOperators.lean` L894–902](../../../../../../src/Lib/Weil/Construction/WeilOperators.lean#L894-L902) · **File overview:** [WeilOperators.lean](README.md)
 
 **Depends on:**
+- [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`map_integral_eq_integral_comp_equiv`](34-map_integral_eq_integral_comp_equiv.md#frag-2d34b210)
 - [`map_vacuum_comp_equiv`](35-map_vacuum_comp_equiv.md#frag-4867f73c)
 
 **Used by:**
+- [`map_omega`](../ProductsAndTransport.lean/18-map_omega.md#frag-9070c3be) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
+- [`map_integrated`](../ProductsAndTransport.lean/20-map_integrated.md#frag-944f5afe) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 - [`transport`](37-transport.md#frag-fa5b0fec)
 <!-- /frag:links -->
 
@@ -63,7 +66,7 @@ lemma map_integral_and_map_vacuum (_hβ : ∀ x y : W', σ (H.β (φ x) (φ y)) 
       ∀ x : W', σ (e (φ x)) = e' x :=
   ⟨map_integral_eq_integral_comp_equiv H H' hφ, map_vacuum_comp_equiv H' μ' hφ⟩
 ```
-<sub>`frag:e98db155` · L894–902 · uses [`map_integral_eq_integral_comp_equiv`](34-map_integral_eq_integral_comp_equiv.md#frag-2d34b210), [`map_vacuum_comp_equiv`](35-map_vacuum_comp_equiv.md#frag-4867f73c)</sub>
+<sub>`frag:e98db155` · L894–902 · uses [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`map_integral_eq_integral_comp_equiv`](34-map_integral_eq_integral_comp_equiv.md#frag-2d34b210), [`map_vacuum_comp_equiv`](35-map_vacuum_comp_equiv.md#frag-4867f73c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

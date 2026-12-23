@@ -38,6 +38,7 @@ content_hash: 0b2b69797f01
 **Depends on:**
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`U1ClassGroup`](05-U1ClassGroup-and-1-more.md#frag-19a30688)
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`galoisLift`](07-galoisLift.md#frag-cb25a03f)
 
 **Used by:**
@@ -81,7 +82,7 @@ extended linearly, at an element of the group ring of `Cl_Q`. -/
 def groupRingEval (f : Gal(Ω/E) → R) (a : MonoidAlgebra O (U1ClassGroup Q)) : R :=
   Finsupp.linearCombination O (fun c ↦ f (galoisLift c)) a.coeff
 ```
-<sub>`frag:677fc6da` · L183–189 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`U1ClassGroup`](05-U1ClassGroup-and-1-more.md#frag-19a30688), [`galoisLift`](07-galoisLift.md#frag-cb25a03f)</sub>
+<sub>`frag:677fc6da` · L183–189 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`U1ClassGroup`](05-U1ClassGroup-and-1-more.md#frag-19a30688), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`galoisLift`](07-galoisLift.md#frag-cb25a03f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

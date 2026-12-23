@@ -39,6 +39,8 @@ content_hash: a652095a4421
 
 **Depends on:**
 - [`reduceLatticeStabilizerH`](28-reduceLatticeStabilizerH.md#frag-337f37db)
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`isConjApart_chosenPlaces`](23-isConjApart_chosenPlaces.md#frag-4295a406)
 - [`exists_reduceFamily_eq`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/26-exists_reduceFamily_eq.md#frag-af551788) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`inclHFin_mem_latticeStabilizer_of_supportedOn`](22-inclHFin_mem_latticeStabilizer_of_supportedOn.md#frag-aa572912)
@@ -68,7 +70,7 @@ lemma reduceLatticeStabilizerH_surjective : Function.Surjective S.reduceLatticeS
   obtain ⟨k, hk_supp, hk_red⟩ := exists_reduceFamily_eq t
   exact ⟨⟨k, S.inclHFin_mem_latticeStabilizer_of_supportedOn k.2 hk_supp⟩, hk_red⟩
 ```
-<sub>`frag:7705c16e` · L530–537 · uses [`reduceLatticeStabilizerH`](28-reduceLatticeStabilizerH.md#frag-337f37db), [`isConjApart_chosenPlaces`](23-isConjApart_chosenPlaces.md#frag-4295a406), [`exists_reduceFamily_eq`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/26-exists_reduceFamily_eq.md#frag-af551788), [`inclHFin_mem_latticeStabilizer_of_supportedOn`](22-inclHFin_mem_latticeStabilizer_of_supportedOn.md#frag-aa572912)</sub>
+<sub>`frag:7705c16e` · L530–537 · uses [`reduceLatticeStabilizerH`](28-reduceLatticeStabilizerH.md#frag-337f37db), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`isConjApart_chosenPlaces`](23-isConjApart_chosenPlaces.md#frag-4295a406), [`exists_reduceFamily_eq`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/26-exists_reduceFamily_eq.md#frag-af551788), [`inclHFin_mem_latticeStabilizer_of_supportedOn`](22-inclHFin_mem_latticeStabilizer_of_supportedOn.md#frag-aa572912)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ lemma ker_toReducedImageBesselH : S.toReducedImageBesselH.ker = S.reduceLatticeS
   simp only [MonoidHom.mem_ker, Subtype.ext_iff, funext_iff, Sigma.forall]
   exact forall₂_congr (S.reduction_inclHFin_eq_one_iff k.2)
 ```
-<sub>`frag:d2e9a7ae` · L540–545 · uses [`toReducedImageBesselH`](26-toReducedImageBesselH.md#frag-f4c60f73), [`reduceLatticeStabilizerH`](28-reduceLatticeStabilizerH.md#frag-337f37db), [`reduction_inclHFin_eq_one_iff`](../Climbing.lean/28-reduction_inclHFin_eq_one_iff.md#frag-3655f87d)</sub>
+<sub>`frag:d2e9a7ae` · L540–545 · uses [`toReducedImageBesselH`](26-toReducedImageBesselH.md#frag-f4c60f73), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`reduceLatticeStabilizerH`](28-reduceLatticeStabilizerH.md#frag-337f37db), [`reduction_inclHFin_eq_one_iff`](../Climbing.lean/28-reduction_inclHFin_eq_one_iff.md#frag-3655f87d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

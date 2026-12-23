@@ -36,15 +36,19 @@ content_hash: b511982fd70f
 **Source:** [`src/New/Spanning/Frames/QuadricVolumes.lean` L98–129](../../../../../../src/New/Spanning/Frames/QuadricVolumes.lean#L98-L129) · **File overview:** [QuadricVolumes.lean](README.md)
 
 **Depends on:**
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.BesselIndex`, `Shape.n`, `Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FloorGroups.floorVolume`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/24-FloorGroups.floorVolume.md#frag-280ea19e) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`FloorPairs`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/31-FloorPairs-and-1-more.md#frag-39c8b824) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`blockRank`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-f156b292) · `src/New/Spanning/Frames/Levels.lean`
 - [`IsSolvedIn`](../../../../Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean/07-IsSolvedIn.md#frag-2b5b16e2) · `src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`
+- [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
 - [`isSolvedIn_volume`](../../../../Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean/08-isSolvedIn_volume.md#frag-91f7300c) · `src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`
 - [`IsDisintegration`](../../../../Lib/General/Measure/QuadricDisintegration.lean/13-IsDisintegration.md#frag-233cecf4) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`quadricMeasure`](../../../../Lib/General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-145da81f) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`Floors.hyperbolicGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-ba0b4a82) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`IsDisintegration.isSolvedIn_quadricMeasure`](../../../../Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean/16-IsDisintegration.isSolvedIn_quadricMeasure.md#frag-eaa52072) · `src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`
 
 **Used by:**
 - [`fourierSqNormLe_floorQuadricMeasure`](../QuadricPlancherel.lean/05-fourierSqNormLe_floorQuadricMeasure.md#frag-928b2325) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
@@ -72,7 +76,7 @@ lemma exists_isSolvedIn {ρ : Measure (𝔰.BesselIndex → A)}
       ∀ blk : Fin F.blockRank → ι, Function.Injective blk → ∀ j : ℕ,
         IsSolvedIn (inr ∘ inr ∘ inl ∘ blk) ρ₀ (Γ.ofSize j) (Γ.loss ^ (F.blockRank * (j + 1))) := by
 ```
-<sub>`frag:4fd19cc1` · L98–108 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`FloorGroups.floorVolume`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/24-FloorGroups.floorVolume.md#frag-280ea19e), [`FloorPairs`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/31-FloorPairs-and-1-more.md#frag-39c8b824), [`blockRank`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-f156b292), [`IsSolvedIn`](../../../../Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean/07-IsSolvedIn.md#frag-2b5b16e2)</sub>
+<sub>`frag:4fd19cc1` · L98–108 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FloorGroups.floorVolume`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/24-FloorGroups.floorVolume.md#frag-280ea19e), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`FloorPairs`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/31-FloorPairs-and-1-more.md#frag-39c8b824), [`blockRank`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-f156b292) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +116,7 @@ TODO(agent): one line saying what this block is.
     · -- the vectors of the block are orthonormal and orthogonal to the other basis vectors
       rintro i (k | k | k) <;> simp [Matrix.one_apply]
 ```
-<sub>`frag:aca344ae` · L110–129 · uses [`blockRank`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-f156b292), [`isSolvedIn_volume`](../../../../Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean/08-isSolvedIn_volume.md#frag-91f7300c), [`IsDisintegration`](../../../../Lib/General/Measure/QuadricDisintegration.lean/13-IsDisintegration.md#frag-233cecf4), [`quadricMeasure`](../../../../Lib/General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-145da81f), [`Floors.hyperbolicGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-ba0b4a82), [`FloorPairs`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/31-FloorPairs-and-1-more.md#frag-39c8b824)</sub>
+<sub>`frag:aca344ae` · L110–129 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`blockRank`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-f156b292), [`isSolvedIn_volume`](../../../../Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean/08-isSolvedIn_volume.md#frag-91f7300c), [`IsDisintegration`](../../../../Lib/General/Measure/QuadricDisintegration.lean/13-IsDisintegration.md#frag-233cecf4) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

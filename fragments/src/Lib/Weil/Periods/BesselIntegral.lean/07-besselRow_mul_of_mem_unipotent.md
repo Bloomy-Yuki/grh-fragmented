@@ -38,6 +38,8 @@ content_hash: 4bf7db355e14
 
 **Depends on:**
 - [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db) · `src/Lib/Weil/Periods/Grading.lean`
 - [`besselRow`](06-besselMeasure-and-3-more.md#frag-87b2fdbc)
@@ -66,7 +68,7 @@ private lemma besselRow_mul_of_mem_unipotent {q : Type*} (v : q ↪ {l : ι // Y
     {n m : G E ε} (hn : n ∈ Y.unipotent) (hm : m ∈ Y.unipotent) :
     Y.besselRow v (n * m) = Y.besselRow v n + Y.besselRow v m := by
 ```
-<sub>`frag:f388a29b` · L292–298 · uses [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db), [`besselRow`](06-besselMeasure-and-3-more.md#frag-87b2fdbc)</sub>
+<sub>`frag:f388a29b` · L292–298 · uses [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db), [`besselRow`](06-besselMeasure-and-3-more.md#frag-87b2fdbc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ TODO(agent): one line saying what this block is.
       (v p.fst) (Y.indexEquiv (.inl p.snd)) = 0 := cross _ _ h_grade
   simp only [besselRow, h_expand, Matrix.add_apply, h_cross_entry, add_zero, mul_add, Pi.add_apply]
 ```
-<sub>`frag:a68d7d4a` · L300–312 · uses [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`mem_unipotent`](../Grading.lean/15-mem_unipotent.md#frag-3a78f48a), [`besselRow`](06-besselMeasure-and-3-more.md#frag-87b2fdbc)</sub>
+<sub>`frag:a68d7d4a` · L300–312 · uses [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`mem_unipotent`](../Grading.lean/15-mem_unipotent.md#frag-3a78f48a), [`besselRow`](06-besselMeasure-and-3-more.md#frag-87b2fdbc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 4c43a0e3a7d3
 
 **Depends on:**
 - [`P`, `defectWeight`, `q`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`Exponents`, `defectThreshold`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`substitutionOperator`, `copyWeight`, `entryWeight`](02-frobGenericMatrix-and-9-more.md#frag-5371a428)
 - [`conjFrobGenericMatrix`](20-conjFrobGenericMatrix.md#frag-64db96b0)
@@ -88,7 +89,7 @@ lemma abs_defect_sub_copyWeight_le (ha : (a : ℕ) + 1 = (a' : ℕ)) (i : ZMod N
     |weight (T.defectWeight (i + ℓ) a a') (exponentOf β) - T.copyWeight ℓ a a' i ν| ≤
       defectThreshold k c := by
 ```
-<sub>`frag:73926961` · L772–797 · uses [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`substitutionOperator`](02-frobGenericMatrix-and-9-more.md#frag-5371a428), [`conjFrobGenericMatrix`](20-conjFrobGenericMatrix.md#frag-64db96b0), [`defectWeight`](../TwistingData.lean/05-P-and-9-more.md#frag-ebf857df), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0), [`copyWeight`](02-frobGenericMatrix-and-9-more.md#frag-28c1d3e9), [`defectThreshold`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-155b85fa)</sub>
+<sub>`frag:73926961` · L772–797 · uses [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`substitutionOperator`](02-frobGenericMatrix-and-9-more.md#frag-5371a428), [`conjFrobGenericMatrix`](20-conjFrobGenericMatrix.md#frag-64db96b0), [`defectWeight`](../TwistingData.lean/05-P-and-9-more.md#frag-ebf857df), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0), [`copyWeight`](02-frobGenericMatrix-and-9-more.md#frag-28c1d3e9) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -147,7 +148,7 @@ TODO(agent): one line saying what this block is.
     exact_mod_cast (by nlinarith [show 2 ≤ k by lia] : 2 * c + 2 ≤ 3 * k * c)
   exact abs_le.2 ⟨by linarith, by linarith⟩
 ```
-<sub>`frag:466632cc` · L799–837 · uses [`defectWeight`](../TwistingData.lean/05-P-and-9-more.md#frag-ebf857df), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0), [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c), [`copyWeight`](02-frobGenericMatrix-and-9-more.md#frag-28c1d3e9), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`one_lt_P`](../TwistingData.lean/08-one_lt_P-and-1-more.md#frag-16ca8c15), [`entryWeight`](02-frobGenericMatrix-and-9-more.md#frag-208b472f), [`weight_entryWeight`](24-weight_entryWeight.md#frag-318ed07f) +6 more</sub>
+<sub>`frag:466632cc` · L799–837 · uses [`defectWeight`](../TwistingData.lean/05-P-and-9-more.md#frag-ebf857df), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0), [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c), [`copyWeight`](02-frobGenericMatrix-and-9-more.md#frag-28c1d3e9), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`one_lt_P`](../TwistingData.lean/08-one_lt_P-and-1-more.md#frag-16ca8c15), [`entryWeight`](02-frobGenericMatrix-and-9-more.md#frag-208b472f) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

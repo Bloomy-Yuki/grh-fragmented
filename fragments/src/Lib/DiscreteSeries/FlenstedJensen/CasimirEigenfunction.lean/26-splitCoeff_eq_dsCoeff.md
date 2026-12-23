@@ -37,6 +37,7 @@ content_hash: fab89f2b7cc0
 
 **Depends on:**
 - [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`HCParam.splitCoeff`](23-HCParam.splitCoeff.md#frag-af5c7abf)
 - [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
@@ -66,7 +67,7 @@ theorem splitCoeff_eq_dsCoeff {h : ℕ} (hl : l.HasGap h) (g : USign ε) :
     l.splitCoeff g = l.dsCoeff g :=
   splitCoeff_eq_flenstedJensen hl (blockDiagPart_mem _) (isAccretive_blockDiagPart_inv_mul g).2
 ```
-<sub>`frag:67c32407` · L584–591 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`HCParam.splitCoeff`](23-HCParam.splitCoeff.md#frag-af5c7abf), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`splitCoeff_eq_flenstedJensen`](24-splitCoeff_eq_flenstedJensen.md#frag-d326c3d5), [`blockDiagPart_mem`](../../Holomorphic/MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-0059616a), [`New.isAccretive_blockDiagPart_inv_mul`](../../../General/LinearAlgebra/PolarDecomposition.lean/10-New.isAccretive_blockDiagPart_inv_mul.md#frag-77bee4a2)</sub>
+<sub>`frag:67c32407` · L584–591 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`HCParam.splitCoeff`](23-HCParam.splitCoeff.md#frag-af5c7abf), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`splitCoeff_eq_flenstedJensen`](24-splitCoeff_eq_flenstedJensen.md#frag-d326c3d5), [`blockDiagPart_mem`](../../Holomorphic/MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-0059616a), [`New.isAccretive_blockDiagPart_inv_mul`](../../../General/LinearAlgebra/PolarDecomposition.lean/10-New.isAccretive_blockDiagPart_inv_mul.md#frag-77bee4a2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

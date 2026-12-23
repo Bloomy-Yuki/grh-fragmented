@@ -38,6 +38,7 @@ content_hash: e632787aff2c
 
 **Depends on:**
 - [`contentIndex`](13-contentIndex.md#frag-001f4955)
+- [`IntegralPlace`](02-IntegralPlace.md#frag-6b7ab891)
 - [`measurableEmbedding_units_val`](../../../General/Measure/QuadricDisintegration.lean/05-measurableEmbedding_units_val-and-5-more.md#frag-6342eab7) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`integers`](03-integers.md#frag-6a44d18c)
 - [`isOpen_isCompact_volume_intVectors`](08-isOpen_isCompact_volume_intVectors.md#frag-7d3ffb41)
@@ -59,7 +60,7 @@ omit [DecidableEq ι] in
 @[fun_prop]
 theorem measurable_contentIndex {i : ι} : Measurable (P.contentIndex i) := by
 ```
-<sub>`frag:d4cbdbdb` · L240–243 · uses [`contentIndex`](13-contentIndex.md#frag-001f4955)</sub>
+<sub>`frag:d4cbdbdb` · L240–243 · uses [`contentIndex`](13-contentIndex.md#frag-001f4955), [`IntegralPlace`](02-IntegralPlace.md#frag-6b7ab891)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

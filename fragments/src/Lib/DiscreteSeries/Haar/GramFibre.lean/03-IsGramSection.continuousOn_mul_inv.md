@@ -41,7 +41,8 @@ content_hash: 83bd8f41cbc4
 - [`gramCoords`](../GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-23b0e3b3) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
 - [`continuous_gramCoords`](../GramCoordinates.lean/17-conjTranspose_hermOfReal-and-4-more.md#frag-80038e7c) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`LeGramFibre.le_haar`](04-LeGramFibre.le_haar.md#frag-f0e14a1e)
 <!-- /frag:links -->
 
 <a id="frag-94453a18"></a>

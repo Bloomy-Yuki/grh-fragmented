@@ -36,6 +36,7 @@ content_hash: 06e64ae9f5b9
 **Source:** [`src/Lib/CM/Sigma/ThetaSections.lean` L177–187](../../../../../../src/Lib/CM/Sigma/ThetaSections.lean#L177-L187) · **File overview:** [ThetaSections.lean](README.md)
 
 **Depends on:**
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`sigmaSign`](../Basic.lean/05-sigmaSign.md#frag-2d086d0c) · `src/Lib/CM/Sigma/Basic.lean`
 - [`sigma_mem_thetaSpace`](../Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-7c78afee) · `src/Lib/CM/Sigma/Basic.lean`
 
@@ -66,7 +67,7 @@ lemma sigma_add_two_t (z : ℂ) :
     ring
   rw [sigma_mem_thetaSpace.2 _ C.two_t_mem z, h_sign, h_exponent, neg_one_mul]
 ```
-<sub>`frag:895a713b` · L177–187 · uses [`sigmaSign`](../Basic.lean/05-sigmaSign.md#frag-2d086d0c), [`sigma_mem_thetaSpace`](../Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-7c78afee)</sub>
+<sub>`frag:895a713b` · L177–187 · uses [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`sigmaSign`](../Basic.lean/05-sigmaSign.md#frag-2d086d0c), [`sigma_mem_thetaSpace`](../Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-7c78afee)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

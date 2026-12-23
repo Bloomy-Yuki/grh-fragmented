@@ -37,7 +37,10 @@ content_hash: 537edc897e98
 
 **Depends on:**
 - [`GridIndex`](02-GridIndex.md#frag-8e6efd31)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`gridParam`](06-gridSigns-and-1-more.md#frag-bf5af8b1)
+- [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`gridBlockEquiv`](04-gridNumber-and-1-more.md#frag-7aae2ec4)
 - [`targetParameter`](../../../Reduction/Data/LevelAndTwists.lean/10-targetParameter.md#frag-81a1782a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -69,7 +72,7 @@ lemma neg_gridParam_true (x : D.GridIndex true i j) :
   rw [Pi.neg_apply, gridParam_true]
   rcases D.gridBlockEquiv x with (n | ⟨l, b⟩) | ⟨l, b⟩ <;> grind
 ```
-<sub>`frag:7ddca8ce` · L142–152 · uses [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`gridParam`](06-gridSigns-and-1-more.md#frag-bf5af8b1), [`gridBlockEquiv`](04-gridNumber-and-1-more.md#frag-7aae2ec4), [`targetParameter`](../../../Reduction/Data/LevelAndTwists.lean/10-targetParameter.md#frag-81a1782a), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`gridParam_true`](08-gridParam_true.md#frag-b80b6e0a)</sub>
+<sub>`frag:7ddca8ce` · L142–152 · uses [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridParam`](06-gridSigns-and-1-more.md#frag-bf5af8b1), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`gridBlockEquiv`](04-gridNumber-and-1-more.md#frag-7aae2ec4), [`targetParameter`](../../../Reduction/Data/LevelAndTwists.lean/10-targetParameter.md#frag-81a1782a), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

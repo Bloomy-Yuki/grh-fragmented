@@ -38,6 +38,7 @@ content_hash: ba397995985d
 
 **Depends on:**
 - [`BesselSystem`](../Basic.lean/59-BesselSystem.md#frag-8107fc94) · `src/New/Spanning/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FullOrCut`](../Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76) · `src/New/Spanning/Bessel/Basic.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`piKernel`](02-piKernel.md#frag-76a6ed11)
@@ -70,7 +71,7 @@ lemma integrableOn_smul_piKernel (X : ι → BesselSystem 𝔰 b f) (σ : FullOr
   exact (h_cont.continuousOn.integrableOn_compact hA).bdd_smul 1
     (hφ_meas.comp (measurable_const_mul t)).aestronglyMeasurable (.of_forall fun z ↦ hφ_le (t * z))
 ```
-<sub>`frag:5950695f` · L80–91 · uses [`BesselSystem`](../Basic.lean/59-BesselSystem.md#frag-8107fc94), [`FullOrCut`](../Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`piKernel`](02-piKernel.md#frag-76a6ed11), [`continuous_piKernel`](03-continuous_piKernel-and-2-more.md#frag-09a48ec0)</sub>
+<sub>`frag:5950695f` · L80–91 · uses [`BesselSystem`](../Basic.lean/59-BesselSystem.md#frag-8107fc94), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FullOrCut`](../Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`piKernel`](02-piKernel.md#frag-76a6ed11), [`continuous_piKernel`](03-continuous_piKernel-and-2-more.md#frag-09a48ec0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

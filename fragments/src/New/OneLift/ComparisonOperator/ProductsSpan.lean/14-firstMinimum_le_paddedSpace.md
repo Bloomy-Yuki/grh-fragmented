@@ -38,10 +38,15 @@ content_hash: 5e8e1e961481
 **Depends on:**
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b) · `src/New/UpperBound/Objects/Rows.lean`
 - [`paddedSpace`](13-paddedSpace.md#frag-a4a4664b)
 - [`G.sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`move`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`firstMinimum`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-1192dd31) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`one_le_firstMinimum`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/29-one_le_firstMinimum-and-1-more.md#frag-b0c68cf0) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`New.Rows.inf_le_firstMinimum_sum`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/42-New.Rows.inf_le_firstMinimum_sum.md#frag-cd452bc8) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
@@ -66,7 +71,7 @@ TODO(agent): one line saying what this block is.
 lemma firstMinimum_le_paddedSpace (g : New.G D.E (D.signsW j)) :
     ((D.spaceW j).move g).firstMinimum ≤ ((paddedSpace j).move (G.sum (g, 1))).firstMinimum := by
 ```
-<sub>`frag:753147a1` · L411–415 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`paddedSpace`](13-paddedSpace.md#frag-a4a4664b), [`G.sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5)</sub>
+<sub>`frag:753147a1` · L411–415 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`paddedSpace`](13-paddedSpace.md#frag-a4a4664b) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +98,7 @@ TODO(agent): one line saying what this block is.
       (Space.one_le_firstMinimum fun _ _ ↦ rfl)).trans inf_le_firstMinimum_sum
   grw [← inf_le_firstMinimum_sum, ← h_pad, inf_of_le_left Space.firstMinimum_le_one]
 ```
-<sub>`frag:762edf38` · L417–423 · uses [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`G.sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5), [`one_le_firstMinimum`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/29-one_le_firstMinimum-and-1-more.md#frag-b0c68cf0), [`New.Rows.inf_le_firstMinimum_sum`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/42-New.Rows.inf_le_firstMinimum_sum.md#frag-cd452bc8), [`firstMinimum_le_one`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/17-firstMinimum_le-and-1-more.md#frag-293ad75e)</sub>
+<sub>`frag:762edf38` · L417–423 · uses [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`G.sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5), [`one_le_firstMinimum`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/29-one_le_firstMinimum-and-1-more.md#frag-b0c68cf0), [`New.Rows.inf_le_firstMinimum_sum`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/42-New.Rows.inf_le_firstMinimum_sum.md#frag-cd452bc8) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

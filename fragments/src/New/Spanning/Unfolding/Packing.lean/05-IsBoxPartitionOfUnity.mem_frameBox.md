@@ -38,6 +38,8 @@ content_hash: 31fb8a524e23
 
 **Depends on:**
 - [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`IsBoxPartitionOfUnity`](../Setup.lean/16-IsBoxPartitionOfUnity.md#frag-c72b28c9) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`besselLength`](../../Bessel/Basic.lean/02-besselLength.md#frag-39c24e8b) · `src/New/Spanning/Bessel/Basic.lean`
@@ -45,7 +47,8 @@ content_hash: 31fb8a524e23
 - [`frameBox`](../../Bessel/Basic.lean/04-frameBox.md#frag-2379eef2) · `src/New/Spanning/Bessel/Basic.lean`
 - [`frameBoxRadius`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-31b8cd92) · `src/New/Spanning/Unfolding/Setup.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`enorm_amplitudeSum_le_orbitBound_top`](../../RemainingTerms/Size.lean/17-enorm_amplitudeSum_le_orbitBound_top.md#frag-acfca881) · `src/New/Spanning/RemainingTerms/Size.lean`
 <!-- /frag:links -->
 
 <a id="frag-185d58e0"></a>
@@ -76,7 +79,7 @@ lemma IsBoxPartitionOfUnity.mem_frameBox {c : S.Classes}
   gcongr
   nlinarith [S.ten_pow_five_le_varrho]
 ```
-<sub>`frag:185d58e0` · L98–115 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`IsBoxPartitionOfUnity`](../Setup.lean/16-IsBoxPartitionOfUnity.md#frag-c72b28c9), [`besselLength`](../../Bessel/Basic.lean/02-besselLength.md#frag-39c24e8b), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`frameBox`](../../Bessel/Basic.lean/04-frameBox.md#frag-2379eef2), [`frameBoxRadius`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-31b8cd92)</sub>
+<sub>`frag:185d58e0` · L98–115 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`IsBoxPartitionOfUnity`](../Setup.lean/16-IsBoxPartitionOfUnity.md#frag-c72b28c9), [`besselLength`](../../Bessel/Basic.lean/02-besselLength.md#frag-39c24e8b), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`frameBox`](../../Bessel/Basic.lean/04-frameBox.md#frag-2379eef2) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

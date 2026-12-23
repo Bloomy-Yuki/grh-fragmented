@@ -134,7 +134,7 @@ TODO(agent): one line saying what this block is.
       isOpenSubfunctor := isOpenSubfunctor_of_landsIn t t_map _ h_range }
   exact ⟨j.opensRange, hz, chart, h_range⟩
 ```
-<sub>`frag:b3364e89` · L406–438 · uses [`specMap`](../LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`exists_etale_coordinates_of_smooth`](13-exists_etale_coordinates_of_smooth.md#frag-322801aa), [`PointsIn`](../../../Cohomology/Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c), [`PointsIn.eq_of_left_eq`](11-left_comp_hom-and-3-more.md#frag-3ae83761), [`pointMap`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`landsIn_opensRange`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-06b4a828) +4 more</sub>
+<sub>`frag:b3364e89` · L406–438 · uses [`specMap`](../LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`exists_etale_coordinates_of_smooth`](13-exists_etale_coordinates_of_smooth.md#frag-322801aa), [`PointsIn`](../../../Cohomology/Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c), [`PointsIn.eq_of_left_eq`](11-left_comp_hom-and-3-more.md#frag-3ae83761), [`pointMap`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`landsIn_opensRange`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-06b4a828) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

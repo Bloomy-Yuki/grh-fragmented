@@ -37,8 +37,13 @@ content_hash: 831b8a425952
 **Source:** [`src/New/Congruences/Lifting/ExponentLattices.lean` L456–466](../../../../../../src/New/Congruences/Lifting/ExponentLattices.lean#L456-L466) · **File overview:** [ExponentLattices.lean](README.md)
 
 **Depends on:**
-- [`kisinLocAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-fbaed7a1) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`kisinLocAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-fbaed7a1) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`mem_kisinLocAinf_of_smul_of_dvd_frobE`](15-valueAt_def-and-5-more.md#frag-042255e2)
 - [`galMonoid_smul_frobE_dvd_frobE`, `galMonoid_smul_mem_kisinAinf`](20-galMonoid_smul_mem_kisinAinf-and-1-more.md#frag-ee725f1c)
 - [`saturateBy_induction`](../../../../Lib/PadicHodge/Kisin/Modules.lean/04-saturateBy_induction.md#frag-79318b68) · `src/Lib/PadicHodge/Kisin/Modules.lean`
@@ -63,7 +68,7 @@ TODO(agent): one line saying what this block is.
 Galois group Γ' of the chart (`k.galMonoid`). -/
 lemma galMonoid_smul_mem_kisinLocAinf (hx : x ∈ L.kisinLocAinf) : g • x ∈ L.kisinLocAinf := by
 ```
-<sub>`frag:c4b2053f` · L456–458 · uses [`kisinLocAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-fbaed7a1)</sub>
+<sub>`frag:c4b2053f` · L456–458 · uses [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`kisinLocAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-fbaed7a1), [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +95,7 @@ TODO(agent): one line saying what this block is.
   exact saturateBy_induction hx (fun y hy ↦ mem_saturateBy_of_mem (galMonoid_smul_mem_kisinAinf hy))
     h_step
 ```
-<sub>`frag:b03fc2d3` · L460–466 · uses [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`kisinLocAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-fbaed7a1), [`mem_kisinLocAinf_of_smul_of_dvd_frobE`](15-valueAt_def-and-5-more.md#frag-042255e2), [`galMonoid_smul_frobE_dvd_frobE`](20-galMonoid_smul_mem_kisinAinf-and-1-more.md#frag-ee725f1c), [`saturateBy_induction`](../../../../Lib/PadicHodge/Kisin/Modules.lean/04-saturateBy_induction.md#frag-79318b68), [`mem_saturateBy_of_mem`](../../../../Lib/PadicHodge/Kisin/Modules.lean/03-mem_saturateBy_of_mem-and-1-more.md#frag-97ece71c), [`galMonoid_smul_mem_kisinAinf`](20-galMonoid_smul_mem_kisinAinf-and-1-more.md#frag-78821af9)</sub>
+<sub>`frag:b03fc2d3` · L460–466 · uses [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`kisinLocAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-fbaed7a1), [`mem_kisinLocAinf_of_smul_of_dvd_frobE`](15-valueAt_def-and-5-more.md#frag-042255e2) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

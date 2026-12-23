@@ -58,7 +58,8 @@ content_hash: "765458e16109"
 - [`Exchange.hyperbolicSum`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`exists_isBaseAdapted_comp_removePlanes`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/13-exists_isBaseAdapted_comp_removePlanes.md#frag-8632ff05) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`comp`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
-- [`kAdelic`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`kAdelic`, `iAdelic`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`comp_kAdelic`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/07-slice_zero-and-5-more.md#frag-4d59cc26) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`Gf.supportedOn`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.supportedOn_compl`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-89764184) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`centreCoeff_eq_zero_of_unimodular`](../../../../Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean/39-centreCoeff_eq_zero_of_unimodular.md#frag-ae4e4db8) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
@@ -78,8 +79,10 @@ content_hash: "765458e16109"
 - [`j_ne_zero`](../../../../Lib/Weil/Construction/WeilData.lean/05-j_ne_zero.md#frag-d541df32) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`scaleIdele`](../../../../Lib/Weil/Construction/WeilData.lean/04-scaleIdele-and-1-more.md#frag-b518e7dd) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`New.Space.Splitting.centreCoeff_eq_zero_of_orthonormal`](15-New.Space.Splitting.centreCoeff_eq_zero_of_orthonormal.md#frag-a2dec1e8)
+- [`_root_.Membership.mem.isIntMatrix_inv`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-0d83d5d1) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_thetaLarge_eq_smul_of_isPeriodIdentity`](../LargeTriple.lean/36-exists_thetaLarge_eq_smul_of_isPeriodIdentity.md#frag-85b938e8) · `src/New/Determinant/Exchange/LargeTriple.lean`
 <!-- /frag:links -->
 
 <a id="frag-00d3f495"></a>
@@ -207,7 +210,7 @@ TODO(agent): one line saying what this block is.
 
 end StandardCoefficients
 ```
-<sub>`frag:dc068af8` · L814–882 · uses [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_eq_zero`](11-New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_.md#frag-63677acc), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-aa8be911), [`semilocalChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/16-semilocalChar.md#frag-78573179), [`adaptedFrame`](../../../../Lib/Weil/MixedModel/Slices.lean/20-adaptedFrame.md#frag-f66309bc), [`SplitTameChar.readsAt`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/12-SplitTameChar.readsAt.md#frag-1d478c15), [`_root_.New.Exchange.IsAutFunction`](../../../../Lib/SiegelWeil/SingularForms/CentreCoefficients.lean/02-_root_.New.Exchange.IsAutFunction.md#frag-2567dd8f), [`isPrimitiveMatrix_iff_int_and_unit_det`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/03-isPrimitiveMatrix_iff_int_and_unit_det.md#frag-6e92a773) +30 more</sub>
+<sub>`frag:dc068af8` · L814–882 · uses [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_eq_zero`](11-New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_.md#frag-63677acc), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-aa8be911), [`semilocalChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/16-semilocalChar.md#frag-78573179), [`adaptedFrame`](../../../../Lib/Weil/MixedModel/Slices.lean/20-adaptedFrame.md#frag-f66309bc), [`SplitTameChar.readsAt`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/12-SplitTameChar.readsAt.md#frag-1d478c15), [`_root_.New.Exchange.IsAutFunction`](../../../../Lib/SiegelWeil/SingularForms/CentreCoefficients.lean/02-_root_.New.Exchange.IsAutFunction.md#frag-2567dd8f), [`isPrimitiveMatrix_iff_int_and_unit_det`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/03-isPrimitiveMatrix_iff_int_and_unit_det.md#frag-6e92a773) +33 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 762c5ca68955
 **Source:** [`src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean` L249–317](../../../../../../src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean#L249-L317) · **File overview:** [FockJointHarmonics.lean](README.md)
 
 **Depends on:**
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`polarisation`, `fockLaplacian`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-e1574b4f) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
@@ -72,7 +73,7 @@ theorem DiscreteSeries.inner_polarisation_eq_zero [DecidableEq R] [DecidableEq C
     {a b : R} (hab : ε a = ε b) :
     ⟪T.polarisation P b a (-s), T.polarisation P a b s⟫_ℂ = 0 := by
 ```
-<sub>`frag:f094a6a2` · L249–258 · uses [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438), [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`polarisation`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-e1574b4f)</sub>
+<sub>`frag:f094a6a2` · L249–258 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438), [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`polarisation`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-e1574b4f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -150,7 +151,7 @@ TODO(agent): one line saying what this block is.
   rw [inner_pol s hab]
   obtain rfl | rfl := units_eq_one_or s <;> simp only [N_neg, N_zero]
 ```
-<sub>`frag:4a1436f3` · L260–317 · uses [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c), [`New.pderiv_comm`](../../../General/Algebra/MultivariatePolynomials.lean/02-New.pderiv_comm.md#frag-a2766553), [`polarisation`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-e1574b4f), [`pairSign`](../FockDualPair.lean/06-pairSign.md#frag-e875563b), [`inner_X_mul`](../FockDualPair.lean/34-inner_X_mul.md#frag-7f657b55), [`DiscreteSeries.polarisation_one_eq_of_lt`](09-DiscreteSeries.polarisation_one_eq_of_lt.md#frag-9029e81c), [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`fockLaplacian`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-328b6dd1) +3 more</sub>
+<sub>`frag:4a1436f3` · L260–317 · uses [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c), [`New.pderiv_comm`](../../../General/Algebra/MultivariatePolynomials.lean/02-New.pderiv_comm.md#frag-a2766553), [`polarisation`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-e1574b4f), [`pairSign`](../FockDualPair.lean/06-pairSign.md#frag-e875563b), [`inner_X_mul`](../FockDualPair.lean/34-inner_X_mul.md#frag-7f657b55), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`DiscreteSeries.polarisation_one_eq_of_lt`](09-DiscreteSeries.polarisation_one_eq_of_lt.md#frag-9029e81c), [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

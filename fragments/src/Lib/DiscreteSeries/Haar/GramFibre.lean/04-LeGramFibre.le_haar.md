@@ -42,10 +42,12 @@ content_hash: ab8af5de391c
 - [`exists_isGramSection`](../GramPolar.lean/06-exists_isGramSection.md#frag-e7346c7f) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 - [`isClosedEmbedding_U`](../CayleyChart.lean/03-exists_U_coe_eq-and-2-more.md#frag-d87d840a) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
 - [`gramCoords`](../GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-23b0e3b3) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
+- [`IsGramSection.continuousOn_mul_inv`](03-IsGramSection.continuousOn_mul_inv.md#frag-94453a18)
 - [`continuous_gramCoords`](../GramCoordinates.lean/17-conjTranspose_hermOfReal-and-4-more.md#frag-80038e7c) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
 - [`gramCoords_U_mul`](../GramPolar.lean/03-IsHermitianInvolution.norm_det-and-2-more.md#frag-5f018b28) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`_root_.New.LeGramFibre.mconv_embedH_le`](../../Bessel/FrameFibre.lean/04-_root_.New.LeGramFibre.mconv_embedH_le.md#frag-b19b17f9) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
 <!-- /frag:links -->
 
 <a id="frag-96fe0e40"></a>
@@ -115,7 +117,7 @@ TODO(agent): one line saying what this block is.
   rw [A.measure_eq_iInf_isOpen (c • volume)]
   exact le_iInf₂ fun O hAO ↦ le_iInf fun hO ↦ (measure_mono hAO).trans (h_open O hO)
 ```
-<sub>`frag:f0e14a1e` · L81–112 · uses [`exists_isGramSection`](../GramPolar.lean/06-exists_isGramSection.md#frag-e7346c7f), [`volU`](../CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-19d58a2e), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`isClosedEmbedding_U`](../CayleyChart.lean/03-exists_U_coe_eq-and-2-more.md#frag-d87d840a), [`gramCoords`](../GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-23b0e3b3), [`continuous_gramCoords`](../GramCoordinates.lean/17-conjTranspose_hermOfReal-and-4-more.md#frag-80038e7c), [`gramCoords_U_mul`](../GramPolar.lean/03-IsHermitianInvolution.norm_det-and-2-more.md#frag-5f018b28)</sub>
+<sub>`frag:f0e14a1e` · L81–112 · uses [`exists_isGramSection`](../GramPolar.lean/06-exists_isGramSection.md#frag-e7346c7f), [`volU`](../CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-19d58a2e), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`isClosedEmbedding_U`](../CayleyChart.lean/03-exists_U_coe_eq-and-2-more.md#frag-d87d840a), [`gramCoords`](../GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-23b0e3b3), [`IsGramSection.continuousOn_mul_inv`](03-IsGramSection.continuousOn_mul_inv.md#frag-94453a18), [`continuous_gramCoords`](../GramCoordinates.lean/17-conjTranspose_hermOfReal-and-4-more.md#frag-80038e7c), [`gramCoords_U_mul`](../GramPolar.lean/03-IsHermitianInvolution.norm_det-and-2-more.md#frag-5f018b28)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

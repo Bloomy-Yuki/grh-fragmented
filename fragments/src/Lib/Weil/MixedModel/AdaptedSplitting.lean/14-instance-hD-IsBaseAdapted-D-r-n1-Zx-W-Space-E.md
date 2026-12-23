@@ -37,10 +37,12 @@ content_hash: f5b31b713271
 
 **Depends on:**
 - [`IsBaseAdapted`](04-IsBaseAdapted-and-1-more.md#frag-5d74f69c)
-- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`comp`](../IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`lAdelic`, `kAdelic`, `iAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`of_eq_submatrix_mul`](../IsotropicSplitting.lean/12-of_eq_submatrix_mul.md#frag-89667111) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -72,7 +74,7 @@ end AdaptedStages
 
 end New.Exchange
 ```
-<sub>`frag:f483378f` · L342–358 · uses [`IsBaseAdapted`](04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`comp`](../IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5), [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef)</sub>
+<sub>`frag:f483378f` · L342–358 · uses [`IsBaseAdapted`](04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`comp`](../IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5), [`lAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0), [`kAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`iAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 3acf21f360b3
 
 **Depends on:**
 - [`reprBy`, `H`, `H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`unimodularLocus`, `symbolClass`](13-volumeForm-and-3-more.md#frag-f459ab78)
 - [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4) · `src/Lib/Cohomology/Hodge/Site.lean`
@@ -73,7 +74,7 @@ def grothendieckSymbol (g : Fin d → TrivSqZeroExt c.baseAlg (c.Index → c.bas
   H.map hodgeCoeff (relFreeAb.map (U := unimodular.whisker sqZeroExt) (pointMap ⟨g⟩) hg) d
     symbolClass
 ```
-<sub>`frag:e5444f64` · L313–323 · uses [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`unimodularLocus`](13-volumeForm-and-3-more.md#frag-f459ab78), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`map`](../../Etale/RelativeChains.lean/15-map.md#frag-239ea9df), [`unimodular`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d23aed11) +3 more</sub>
+<sub>`frag:e5444f64` · L313–323 · uses [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`unimodularLocus`](13-volumeForm-and-3-more.md#frag-f459ab78), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`map`](../../Etale/RelativeChains.lean/15-map.md#frag-239ea9df) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

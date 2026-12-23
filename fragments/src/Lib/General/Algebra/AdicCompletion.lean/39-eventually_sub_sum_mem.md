@@ -37,6 +37,7 @@ content_hash: 694ed099c7bb
 **Source:** [`src/Lib/General/Algebra/AdicCompletion.lean` L729–750](../../../../../../src/Lib/General/Algebra/AdicCompletion.lean#L729-L750) · **File overview:** [AdicCompletion.lean](README.md)
 
 **Depends on:**
+- [`Lift.AdicBasis`](34-Lift.AdicBasis.md#frag-02bfae41)
 - [`coord_sub_mem_pow`](38-nsmulRange.map_mem-and-2-more.md#frag-9c4d588e)
 
 **Used by:**
@@ -59,7 +60,7 @@ lemma eventually_sub_sum_mem (y : A) (n : ℕ) :
     ∀ᶠ F : Finset c.Index in Filter.atTop,
       y - ∑ i ∈ F, c.coord i y • c.b i ∈ I ^ n • (⊤ : Submodule S A) := by
 ```
-<sub>`frag:2c51114a` · L729–733</sub>
+<sub>`frag:2c51114a` · L729–733 · uses [`Lift.AdicBasis`](34-Lift.AdicBasis.md#frag-02bfae41)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
   rw [h_diff]
   exact sum_mem fun i _ ↦ smul_mem_smul (c.coord_sub_mem_pow hf i) mem_top
 ```
-<sub>`frag:f4418603` · L735–750 · uses [`coord_sub_mem_pow`](38-nsmulRange.map_mem-and-2-more.md#frag-9c4d588e)</sub>
+<sub>`frag:f4418603` · L735–750 · uses [`Lift.AdicBasis`](34-Lift.AdicBasis.md#frag-02bfae41), [`coord_sub_mem_pow`](38-nsmulRange.map_mem-and-2-more.md#frag-9c4d588e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,6 +36,7 @@ content_hash: f41279fddf32
 **Source:** [`src/New/UpperBound/Objects/AuxiliaryPair.lean` L128–140](../../../../../../src/New/UpperBound/Objects/AuxiliaryPair.lean#L128-L140) · **File overview:** [AuxiliaryPair.lean](README.md)
 
 **Depends on:**
+- [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`descentResidueLevel`](05-descentResidueLevel.md#frag-f1337d75)
@@ -72,7 +73,7 @@ lemma mem_descentResidueLevel_iff {g : ∀ i : S.ChosenIndex ⊕ S.TwistIndex, G
   simp only [descentResidueLevel, mem_pi, Set.mem_univ, true_implies, Sum.forall,
     mem_stabilizer_col_iff]
 ```
-<sub>`frag:ecb40e63` · L128–140 · uses [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`descentResidueLevel`](05-descentResidueLevel.md#frag-f1337d75), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`rangeParabolic`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/11-rangeParabolic.md#frag-54f65ab6), [`mem_stabilizer_col_iff`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/07-extendGL_mul_inclMatrix-and-5-more.md#frag-c2b4400f)</sub>
+<sub>`frag:ecb40e63` · L128–140 · uses [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`descentResidueLevel`](05-descentResidueLevel.md#frag-f1337d75), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`rangeParabolic`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/11-rangeParabolic.md#frag-54f65ab6), [`mem_stabilizer_col_iff`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/07-extendGL_mul_inclMatrix-and-5-more.md#frag-c2b4400f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

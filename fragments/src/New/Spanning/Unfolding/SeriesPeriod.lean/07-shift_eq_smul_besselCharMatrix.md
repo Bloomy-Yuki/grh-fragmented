@@ -38,6 +38,12 @@ content_hash: 5cc1bce55da7
 
 **Depends on:**
 - [`Fits`](../PoincareSeries.lean/02-Fits.md#frag-0d753256) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`shift`](../../../../Lib/Weil/Periods/Grading.lean/24-shift.md#frag-eafc9104) · `src/Lib/Weil/Periods/Grading.lean`
 - [`toAdele`, `𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`besselCharMatrix`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/02-besselCharMatrix.md#frag-0a037f3b) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
@@ -64,7 +70,7 @@ the basis of `V` in the standard way. Then the shift `𝔢 = Y.shift` of the gra
 lemma shift_eq_smul_besselCharMatrix (h : S.Fits V l kw Y η) :
     Y.shift = toAdele (Y.genericConst : E) • besselCharMatrix (S.ratMiddle (𝔸 E)) := by
 ```
-<sub>`frag:2042e24d` · L129–134 · uses [`Fits`](../PoincareSeries.lean/02-Fits.md#frag-0d753256), [`shift`](../../../../Lib/Weil/Periods/Grading.lean/24-shift.md#frag-eafc9104), [`toAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`besselCharMatrix`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/02-besselCharMatrix.md#frag-0a037f3b), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67)</sub>
+<sub>`frag:2042e24d` · L129–134 · uses [`Fits`](../PoincareSeries.lean/02-Fits.md#frag-0d753256), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`shift`](../../../../Lib/Weil/Periods/Grading.lean/24-shift.md#frag-eafc9104) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +101,7 @@ TODO(agent): one line saying what this block is.
     clear * -
     grind (splits := 20) [map_natCast]
 ```
-<sub>`frag:b2598ddc` · L136–146 · uses [`shift`](../../../../Lib/Weil/Periods/Grading.lean/24-shift.md#frag-eafc9104), [`besselCharMatrix`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/02-besselCharMatrix.md#frag-0a037f3b), [`New.Shape.besselIndexEquiv`](../../../UpperBound/Objects/Rows.lean/02-New.Shape.besselIndexEquiv.md#frag-4b562424)</sub>
+<sub>`frag:b2598ddc` · L136–146 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`shift`](../../../../Lib/Weil/Periods/Grading.lean/24-shift.md#frag-eafc9104), [`besselCharMatrix`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/02-besselCharMatrix.md#frag-0a037f3b), [`New.Shape.besselIndexEquiv`](../../../UpperBound/Objects/Rows.lean/02-New.Shape.besselIndexEquiv.md#frag-4b562424)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

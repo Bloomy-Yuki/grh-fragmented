@@ -38,6 +38,8 @@ content_hash: fb9be8915851
 **Depends on:**
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`AbsGal`, `badPlaces`, `placesAboveM`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
@@ -76,6 +78,8 @@ content_hash: fb9be8915851
 - [`eventually_exists_twistedLattice_and_block_lattices`](07-eventually_exists_twistedLattice_and_block_lattices.md#frag-a0921f73)
 - [`decompGroup`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`placeOver`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`IsFromU1.eq_one_of_mem_decompGroup`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/39-IsFromU1.eq_one_of_mem_decompGroup.md#frag-4e97d682) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`FinPlace.isPlaceOver_placeOver`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/11-FinPlace.isPlaceOver_placeOver.md#frag-a058cfc1) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`IsTameGeneratorFamily`, `withConjInv`](../EvenClasses.lean/02-evenClasses-and-2-more.md#frag-4b2296f7) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
 - [`exists_length_le_loss_add_crystallineSelmerLength`](09-exists_length_le_loss_add_crystallineSelmerLength.md#frag-2036c938)
 - [`exists_tame_relations`](../TraceRelations.lean/30-exists_tame_relations.md#frag-97c55d28) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
@@ -83,16 +87,22 @@ content_hash: fb9be8915851
 - [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`summandCoordIndexEquiv`](../TraceRelations.lean/16-summandCoordIndexEquiv.md#frag-84028532) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`blockDiagonal'_summandRep`](../TraceRelations.lean/17-blockDiagonal-_summandRep.md#frag-9e4e7602) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`IsTameGeneratorFamily.cyclotomicInv_withConjInv_eq_one_and_dvd`](../EvenClasses.lean/08-IsTameGeneratorFamily.cyclotomicInv_withConjInv_eq_one_and_d.md#frag-d2ee9510) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
 - [`restrictToCoeffRing`](../TraceRelations.lean/13-restrictToCoeffRing.md#frag-bab204d4) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`IsTraceIdeal.of_isLatticeIn`](../TraceRelations.lean/14-IsTraceIdeal.of_isLatticeIn.md#frag-ba4503a6) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`IsTameGeneratorFamily.dvd_eval_cyclotomicInv_sub_one`](04-IsTameGeneratorFamily.dvd_eval_cyclotomicInv_sub_one.md#frag-f1f3ebfd)
 - [`crystallineColength`](../../LocalLoss/Basic.lean/18-coefficientEmbedding-and-3-more.md#frag-a16a9469) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`shaOdd`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/12-shaOdd.md#frag-32464a5f) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`IsCharacterCocycle`](../FittingBlock.lean/10-IsCharacterCocycle.md#frag-45b979f5) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
 - [`HasTriangleCost`](../FittingBlock.lean/02-HasTriangleCost.md#frag-a6bd5312) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
 - [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`hasTriangleCost_of_isCharacterCocycle`](../TraceRelations.lean/23-hasTriangleCost_of_isCharacterCocycle.md#frag-c035f6ef) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`IsTwistedLattice.twistRep_apply_eq_of_eq_one`](../TraceRelations.lean/20-IsTwistedLattice.twistRep_apply_eq_of_eq_one.md#frag-55cc50d2) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`IsTwistedLattice.twistRep_eq_one_of_mem_inertiaAbove`](../TraceRelations.lean/21-IsTwistedLattice.twistRep_eq_one_of_mem_inertiaAbove.md#frag-42b882fb) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`IsTwistedLattice.cyclotomicChar_eq_one`](../../GaloisRepresentations/SelmerHypotheses.lean/19-IsTwistedLattice.cyclotomicChar_eq_one.md#frag-322bcabe) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`exists_isCommonRibetElement_addVal_le`](../RibetLemma.lean/18-exists_isCommonRibetElement_addVal_le.md#frag-5d2610c4) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
 - [`ellVal_add_le_of_addVal_le`](06-ellVal_add_le_of_addVal_le.md#frag-18a20dcf)
+- [`IsLatticeIn.det_one_sub`](08-IsLatticeIn.det_one_sub.md#frag-33364494)
 
 **Used by:**
 - [`exists_isCommonRibetElement_ellVal_le`](../DenominatorBound.lean/16-exists_isCommonRibetElement_ellVal_le.md#frag-78e1791e) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
@@ -165,7 +175,7 @@ lemma ribet_columns {ν : ℕ} {w : K → FinPlace D.E} {τ φ : K → AbsGal D}
       ellVal d + 2 * padicValNat ℓ D.chosenGroupOrder ≤
         sel + 2 * V.rankDiff * ram + card r * localDefectBound D ℓ + denominatorError D ℓ := by
 ```
-<sub>`frag:9d81e9ad` · L282–338 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`IsLiftSetting`](../../GaloisRepresentations/SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e) +21 more</sub>
+<sub>`frag:9d81e9ad` · L282–338 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) +23 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -263,7 +273,7 @@ TODO(agent): one line saying what this block is.
     hasTriangleCost_of_isCharacterCocycle h_tri hu'_cont hq hq_cover hu'_unr e
       (h_tw π).mem_inertiaAbove (h_detect e) hZ
 ```
-<sub>`frag:417810d7` · L340–417 · uses [`IsFromU1`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/08-IsFromU1.md#frag-3661f793), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a), [`SummandCoordIndex`](../../LocalLoss/Basic.lean/16-SummandCoordIndex-and-3-more.md#frag-2c2b71ee), [`IsConjSelfDual`](../../GaloisRepresentations/SelmerHypotheses.lean/15-IsConjSelfDual.md#frag-83412e9c), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719) +33 more</sub>
+<sub>`frag:417810d7` · L340–417 · uses [`IsFromU1`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/08-IsFromU1.md#frag-3661f793), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a), [`SummandCoordIndex`](../../LocalLoss/Basic.lean/16-SummandCoordIndex-and-3-more.md#frag-2c2b71ee), [`IsConjSelfDual`](../../GaloisRepresentations/SelmerHypotheses.lean/15-IsConjSelfDual.md#frag-83412e9c) +42 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -301,7 +311,7 @@ end RibetColumns
 
 end New.Selmer
 ```
-<sub>`frag:0b7ca73d` · L419–436 · uses [`exists_isCommonRibetElement_addVal_le`](../RibetLemma.lean/18-exists_isCommonRibetElement_addVal_le.md#frag-5d2610c4), [`restrictToCoeffRing`](../TraceRelations.lean/13-restrictToCoeffRing.md#frag-bab204d4), [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`ellVal_add_le_of_addVal_le`](06-ellVal_add_le_of_addVal_le.md#frag-18a20dcf)</sub>
+<sub>`frag:0b7ca73d` · L419–436 · uses [`exists_isCommonRibetElement_addVal_le`](../RibetLemma.lean/18-exists_isCommonRibetElement_addVal_le.md#frag-5d2610c4), [`restrictToCoeffRing`](../TraceRelations.lean/13-restrictToCoeffRing.md#frag-bab204d4), [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ellVal_add_le_of_addVal_le`](06-ellVal_add_le_of_addVal_le.md#frag-18a20dcf), [`IsLatticeIn.det_one_sub`](08-IsLatticeIn.det_one_sub.md#frag-33364494)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

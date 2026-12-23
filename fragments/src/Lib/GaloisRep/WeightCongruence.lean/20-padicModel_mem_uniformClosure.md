@@ -39,14 +39,15 @@ content_hash: ecd4203a7243
 - [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsLevel`](../../Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdSpace`](../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`padicComponents`](02-padicComponents.md#frag-ee6954db)
 - [`rightStabilizer`](../../Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`WeylIndex`, `WeylIndexFamily`](../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
-- [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`levelSpace`](../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`New.HasNoSmallRelations`](../../General/LinearAlgebra/MatrixPolynomials.lean/04-New.IsTraceNondeg-and-1-more.md#frag-9e496fbd) · `src/Lib/General/LinearAlgebra/MatrixPolynomials.lean`
 - [`New.weylRep`](../../GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 - [`uniformClosure`](../Pseudocharacter/Pseudorepresentations.lean/10-uniformClosure.md#frag-d25e8411) · `src/Lib/GaloisRep/Pseudocharacter/Pseudorepresentations.lean`
+- [`Space.formTranslation`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`transporter`](../../Adelic/AutomorphicForms/HeckeEigenforms.lean/08-transporter.md#frag-f62d3e9e) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 - [`mem_transporter`](../../Adelic/AutomorphicForms/HeckeEigenforms.lean/10-mem_transporter.md#frag-d1bf125b) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 - [`continuous_character_smul_form`](18-continuous_character_smul_form.md#frag-5ea270a6)
@@ -60,6 +61,7 @@ content_hash: ecd4203a7243
 - [`padicComponents_apply_mem_iSup_adjoin`](19-padicComponents_apply_mem_iSup_adjoin.md#frag-612d0eab)
 - [`exists_weylRep_eq_submatrix_kronecker`](17-exists_weylRep_eq_submatrix_kronecker.md#frag-fd2325ac)
 - [`deltaForm`](../../Adelic/AutomorphicForms/HeckeEigenforms.lean/16-deltaForm.md#frag-8319cd9d) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
+- [`embFin`](../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`New.GaloisRep.sphericalCompat_of_split`](../Main/SplitCase.lean/17-New.GaloisRep.sphericalCompat_of_split.md#frag-0cfa1b8b) · `src/Lib/GaloisRep/Main/SplitCase.lean`
@@ -120,7 +122,7 @@ lemma padicModel_mem_uniformClosure {K : Subgroup (Gf E (Fin N))} (hK : IsLevel 
         padicModel κ ν M φ ∈ span (PadicAlgCl l) D) :
     padicModel κ κ 1 f.val ∈ uniformClosure D := by
 ```
-<sub>`frag:0f447fce` · L655–677 · uses [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsLevel`](../../Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`stdSpace`](../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`padicComponents`](02-padicComponents.md#frag-ee6954db), [`rightStabilizer`](../../Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51), [`WeylIndex`](../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`levelSpace`](../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) +4 more</sub>
+<sub>`frag:0f447fce` · L655–677 · uses [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsLevel`](../../Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`stdSpace`](../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`padicComponents`](02-padicComponents.md#frag-ee6954db), [`rightStabilizer`](../../Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51), [`WeylIndex`](../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`levelSpace`](../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -219,7 +221,7 @@ TODO(agent): one line saying what this block is.
     rw [← h_eq]
     exact hD ν _ φ.2 (by simp +contextual [ν, e]) (by simpa +contextual [ν, e] using h_free) M hM
 ```
-<sub>`frag:c5055112` · L679–757 · uses [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`transporter`](../../Adelic/AutomorphicForms/HeckeEigenforms.lean/08-transporter.md#frag-f62d3e9e), [`stdSpace`](../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`mem_transporter`](../../Adelic/AutomorphicForms/HeckeEigenforms.lean/10-mem_transporter.md#frag-d1bf125b), [`WeylIndex`](../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`continuous_character_smul_form`](18-continuous_character_smul_form.md#frag-5ea270a6), [`New.weylRep`](../../GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152), [`padicComponents`](02-padicComponents.md#frag-ee6954db) +13 more</sub>
+<sub>`frag:c5055112` · L679–757 · uses [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`transporter`](../../Adelic/AutomorphicForms/HeckeEigenforms.lean/08-transporter.md#frag-f62d3e9e), [`stdSpace`](../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`mem_transporter`](../../Adelic/AutomorphicForms/HeckeEigenforms.lean/10-mem_transporter.md#frag-d1bf125b), [`WeylIndex`](../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`continuous_character_smul_form`](18-continuous_character_smul_form.md#frag-5ea270a6), [`New.weylRep`](../../GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

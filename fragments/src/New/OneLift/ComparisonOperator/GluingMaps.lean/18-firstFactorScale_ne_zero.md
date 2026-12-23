@@ -37,6 +37,9 @@ content_hash: 36523cf6c6a4
 
 **Depends on:**
 - [`firstFactorScale`](17-firstFactorScale.md#frag-be822ea9)
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`exists_isIntegralAndSmall_leftSideSeries`](../FirstFactors.lean/20-exists_isIntegralAndSmall_leftSideSeries.md#frag-81c4aa10) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
 
 **Used by:**
@@ -55,7 +58,7 @@ content_hash: 36523cf6c6a4
 lemma firstFactorScale_ne_zero : firstFactorScale j ≠ 0 :=
   (exists_isIntegralAndSmall_leftSideSeries j).choose_spec.1
 ```
-<sub>`frag:4bd8466b` · L269–270 · uses [`firstFactorScale`](17-firstFactorScale.md#frag-be822ea9), [`exists_isIntegralAndSmall_leftSideSeries`](../FirstFactors.lean/20-exists_isIntegralAndSmall_leftSideSeries.md#frag-81c4aa10)</sub>
+<sub>`frag:4bd8466b` · L269–270 · uses [`firstFactorScale`](17-firstFactorScale.md#frag-be822ea9), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`exists_isIntegralAndSmall_leftSideSeries`](../FirstFactors.lean/20-exists_isIntegralAndSmall_leftSideSeries.md#frag-81c4aa10)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

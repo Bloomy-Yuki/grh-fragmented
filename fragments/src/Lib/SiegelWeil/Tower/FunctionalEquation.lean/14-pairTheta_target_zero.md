@@ -49,6 +49,8 @@ content_hash: 82f8eb41096d
 - [`G.det`, `G.onHom`](../../../Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`homSigns`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`integrated`](../../../Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`vacElem`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`schrodingerOp_vacElem_of_isEmpty`](10-schrodingerOp_vacElem_of_isEmpty.md#frag-0a7ed2e9)
 - [`pairWeil_apply`](../../../Weil/DualPair/WeilAction.lean/11-pairChar_apply-and-2-more.md#frag-fe02d217) · `src/Lib/Weil/DualPair/WeilAction.lean`
 
@@ -106,7 +108,7 @@ TODO(agent): one line saying what this block is.
     Subsingleton.eq_one h]
   simp [H, mul_assoc]
 ```
-<sub>`frag:e4fec647` · L260–267 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`homSigns`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`localDatum`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-45a8b9cc), [`SplitTameChar.readsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/12-SplitTameChar.readsAt.md#frag-1d478c15), [`schrodingerOp_vacElem_of_isEmpty`](10-schrodingerOp_vacElem_of_isEmpty.md#frag-0a7ed2e9), [`pairTheta`](../../../Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0) +2 more</sub>
+<sub>`frag:e4fec647` · L260–267 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`homSigns`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`localDatum`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-45a8b9cc), [`SplitTameChar.readsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/12-SplitTameChar.readsAt.md#frag-1d478c15), [`integrated`](../../../Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819), [`vacElem`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

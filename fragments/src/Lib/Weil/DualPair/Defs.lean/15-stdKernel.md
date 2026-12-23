@@ -40,6 +40,7 @@ content_hash: ff8dd636b934
 - [`ResidueRing`](12-ResidueRing-and-5-more.md#frag-f4a26c32)
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`modKernel`](14-modDatum-and-1-more.md#frag-2ee74704)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdChar`](08-AutChar.spaceChar-and-2-more.md#frag-1b7975b0)
 
 **Used by:**
@@ -67,7 +68,7 @@ end ModulusKernel
 
 end New
 ```
-<sub>`frag:60274b55` · L310–318 · uses [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](12-ResidueRing-and-5-more.md#frag-f4a26c32), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`modKernel`](14-modDatum-and-1-more.md#frag-2ee74704), [`stdChar`](08-AutChar.spaceChar-and-2-more.md#frag-1b7975b0)</sub>
+<sub>`frag:60274b55` · L310–318 · uses [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](12-ResidueRing-and-5-more.md#frag-f4a26c32), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`modKernel`](14-modDatum-and-1-more.md#frag-2ee74704), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdChar`](08-AutChar.spaceChar-and-2-more.md#frag-1b7975b0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,10 +37,12 @@ content_hash: 7fa0f8aaa0a4
 
 **Depends on:**
 - [`S`, `z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`frobEnd`](../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`φ`](../Kisin/Charts.lean/32-fragment-and-1-more.md#frag-ad1c3e46) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`coe_phi_pow`](../Kisin/Charts.lean/34-coe_phi_pow.md#frag-70745911) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`BPlus.iterate_frobEnd_algebraMap`](../PeriodRings/CrystallineRings.lean/34-BPlus.iterate_frobEnd_algebraMap.md#frag-1be278f7) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`z_eq_teichmuller`](../Kisin/Charts.lean/14-z_eq_teichmuller.md#frag-00bf65c7) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 
 **Used by:**
@@ -62,7 +64,7 @@ lemma frobEnd_pow_ainfToBPlus (l : ℕ) (s : c.S) :
     (frobEnd ^ l) (ainfToBPlus s.val) = ainfToBPlus ((c.φ ^ l) s).val := by
   rw [coe_phi_pow, coe_pow, iterate_frobEnd_algebraMap]
 ```
-<sub>`frag:f87d6655` · L149–152 · uses [`S`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`frobEnd`](../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`φ`](../Kisin/Charts.lean/32-fragment-and-1-more.md#frag-ad1c3e46), [`coe_phi_pow`](../Kisin/Charts.lean/34-coe_phi_pow.md#frag-70745911)</sub>
+<sub>`frag:f87d6655` · L149–152 · uses [`S`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9), [`frobEnd`](../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`φ`](../Kisin/Charts.lean/32-fragment-and-1-more.md#frag-ad1c3e46), [`coe_phi_pow`](../Kisin/Charts.lean/34-coe_phi_pow.md#frag-70745911), [`BPlus.iterate_frobEnd_algebraMap`](../PeriodRings/CrystallineRings.lean/34-BPlus.iterate_frobEnd_algebraMap.md#frag-1be278f7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +89,7 @@ lemma frobEnd_pow_ainfToBPlus_z (l : ℕ) :
     (frobEnd ^ l) (ainfToBPlus c.z) = ainfToBPlus c.z ^ p ^ l := by
   simp [coe_pow, z_eq_teichmuller]
 ```
-<sub>`frag:c91f126c` · L155–159 · uses [`frobEnd`](../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`z_eq_teichmuller`](../Kisin/Charts.lean/14-z_eq_teichmuller.md#frag-00bf65c7)</sub>
+<sub>`frag:c91f126c` · L155–159 · uses [`frobEnd`](../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9), [`z_eq_teichmuller`](../Kisin/Charts.lean/14-z_eq_teichmuller.md#frag-00bf65c7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

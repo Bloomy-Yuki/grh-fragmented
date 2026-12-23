@@ -38,6 +38,8 @@ content_hash: "40e189268848"
 **Depends on:**
 - [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`coneIntegrand`](../RealConeIntegral.lean/04-coneIntegrand-and-2-more.md#frag-0faa9994) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`tateVector`](16-tateVector.md#frag-1a4d78e6)
 - [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`realIdele`](../RealConeIntegral.lean/02-realIdele.md#frag-6910d636) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
@@ -75,7 +77,7 @@ theorem coneIntegrand_tateVector (hs : Function.Bijective s') (m : InfinitePlace
       (Real.exp (-∑ w : InfinitePlace E, ‖p.2.val w‖ ^ 2) * ideleAbs (realIdele p.2) ^ z *
         ∏ w : InfinitePlace E, normSq (p.2.val w) ^ m w) • vacVector := by
 ```
-<sub>`frag:3767b233` · L412–425 · uses [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`coneIntegrand`](../RealConeIntegral.lean/04-coneIntegrand-and-2-more.md#frag-0faa9994), [`tateVector`](16-tateVector.md#frag-1a4d78e6), [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`realIdele`](../RealConeIntegral.lean/02-realIdele.md#frag-6910d636), [`vacVector`](../../../Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e)</sub>
+<sub>`frag:3767b233` · L412–425 · uses [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`coneIntegrand`](../RealConeIntegral.lean/04-coneIntegrand-and-2-more.md#frag-0faa9994), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`tateVector`](16-tateVector.md#frag-1a4d78e6), [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`realIdele`](../RealConeIntegral.lean/02-realIdele.md#frag-6910d636), [`vacVector`](../../../Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +119,7 @@ end New.Exchange
 
 end
 ```
-<sub>`frag:87532250` · L427–448 · uses [`piUnits_val_apply_ne_zero`](../PrincipalIdeles.lean/04-piUnits_val_apply_ne_zero.md#frag-8475ca35), [`coneIntegrand`](../RealConeIntegral.lean/04-coneIntegrand-and-2-more.md#frag-0faa9994), [`realPairWeil_tateVector`](18-realPairWeil_tateVector.md#frag-9b4c1bc7), [`mem_maxCompactU`](../../../DiscreteSeries/Holomorphic/MaximalCompactMinors.lean/06-mem_maxCompactU.md#frag-2357a903), [`lineTermReal_tateVector`](20-lineTermReal_tateVector.md#frag-010b22e8)</sub>
+<sub>`frag:87532250` · L427–448 · uses [`piUnits_val_apply_ne_zero`](../PrincipalIdeles.lean/04-piUnits_val_apply_ne_zero.md#frag-8475ca35), [`coneIntegrand`](../RealConeIntegral.lean/04-coneIntegrand-and-2-more.md#frag-0faa9994), [`realPairWeil_tateVector`](18-realPairWeil_tateVector.md#frag-9b4c1bc7), [`mem_maxCompactU`](../../../DiscreteSeries/Holomorphic/MaximalCompactMinors.lean/06-mem_maxCompactU.md#frag-2357a903), [`lineTermReal_tateVector`](20-lineTermReal_tateVector.md#frag-010b22e8), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

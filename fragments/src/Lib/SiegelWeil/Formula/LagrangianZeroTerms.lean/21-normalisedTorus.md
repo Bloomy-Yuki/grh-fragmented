@@ -38,8 +38,9 @@ content_hash: 6008744cba2f
 **Depends on:**
 - [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Lagrangian`, `splitWeil`, `CompleteSplitting`](02-CompleteSplitting-and-2-more.md#frag-b1d7922b)
 - [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
-- [`splitWeil`](02-CompleteSplitting-and-2-more.md#frag-87677bbc)
 - [`dyadicDiag`](../../../Adelic/Reduction/MinkowskiTheorems.lean/08-dyadicDiag-and-1-more.md#frag-9adb6295) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
 
 **Used by:**
@@ -70,7 +71,7 @@ def normalisedTorus : 𝒮 (S.hom T) →L[ℂ] 𝒮 (S.hom T) :=
   (((2 ^ Core.numInfPlaces E) ^ ∑ i : p, x i) ^ card m : ℂ)⁻¹ •
     splitWeil S T (P.levi (dyadicDiag (x ·), 1), 1)
 ```
-<sub>`frag:bd677ef8` · L380–385 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`splitWeil`](02-CompleteSplitting-and-2-more.md#frag-87677bbc), [`dyadicDiag`](../../../Adelic/Reduction/MinkowskiTheorems.lean/08-dyadicDiag-and-1-more.md#frag-9adb6295)</sub>
+<sub>`frag:bd677ef8` · L380–385 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Lagrangian`](02-CompleteSplitting-and-2-more.md#frag-b1d7922b), [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`splitWeil`](02-CompleteSplitting-and-2-more.md#frag-87677bbc), [`CompleteSplitting`](02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`dyadicDiag`](../../../Adelic/Reduction/MinkowskiTheorems.lean/08-dyadicDiag-and-1-more.md#frag-9adb6295)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

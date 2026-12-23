@@ -38,10 +38,11 @@ content_hash: 11c345a6089a
 **Depends on:**
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`ext`](../../Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`coordsAt`](../../Reduction/FirstMinimumShortBases.lean/23-coordsAt.md#frag-acc4951f) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`ext`](../../Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`vecAtPoint_move_mulVec`](02-vecAtPoint_move_mulVec.md#frag-0b881346)
 - [`G.adeleMatrix_fst`](../../Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-b6e3a62d) · `src/Lib/Adelic/Unitary/Defs.lean`
 
@@ -66,7 +67,7 @@ lemma norm_coordsAt_mulVec_le (x : G E s) (γ : U V.J) (w : InfinitePlace E) (b 
     ‖(V.move x).coordsAt w ((γ : Matrix n n E) *ᵥ b)‖ ≤
       ‖((x⁻¹ * V.ratEmbed γ * x).1 w : Matrix n n ℂ)‖ * ‖(V.move x).coordsAt w b‖ := by
 ```
-<sub>`frag:c6065753` · L48–54 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a)</sub>
+<sub>`frag:c6065753` · L48–54 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`coordsAt`](../../Reduction/FirstMinimumShortBases.lean/23-coordsAt.md#frag-acc4951f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +95,7 @@ TODO(agent): one line saying what this block is.
   rw [h_mulVec]
   exact l2_opNorm_mulVec _ _
 ```
-<sub>`frag:52a6a7a8` · L56–63 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`ext`](../../Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`coordsAt`](../../Reduction/FirstMinimumShortBases.lean/23-coordsAt.md#frag-acc4951f), [`vecAtPoint_move_mulVec`](02-vecAtPoint_move_mulVec.md#frag-0b881346), [`G.adeleMatrix_fst`](../../Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-b6e3a62d)</sub>
+<sub>`frag:52a6a7a8` · L56–63 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`ext`](../../Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`coordsAt`](../../Reduction/FirstMinimumShortBases.lean/23-coordsAt.md#frag-acc4951f), [`vecAtPoint_move_mulVec`](02-vecAtPoint_move_mulVec.md#frag-0b881346), [`G.adeleMatrix_fst`](../../Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-b6e3a62d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

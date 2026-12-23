@@ -38,8 +38,13 @@ content_hash: 4affdf146223
 
 **Depends on:**
 - [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`ThetaTorus`](../../ThetaModuli/PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`pow`](../NormalGeneration.lean/14-pow.md#frag-f656ad22) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 - [`map_homogeneousSubmodule_eq_formSpan`](../NormalGeneration.lean/07-map_homogeneousSubmodule_eq_formSpan.md#frag-d3ea8b85) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`normBall`](../NormalGeneration.lean/11-normBall.md#frag-985d1b41) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 
 **Used by:**
 - [`isSmallForm_iff_forall_eval_map_eq_zero`](15-isSmallForm_iff_forall_eval_map_eq_zero.md#frag-a5549e24)
@@ -69,7 +74,7 @@ private lemma range_aeval_thetaCoord_eq_normBall
   rw [LinearMap.range_domRestrict, map_homogeneousSubmodule_eq_formSpan,
     x.formSpan_eq_normBall v h_good]
 ```
-<sub>`frag:2c57165f` · L546–557 · uses [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94), [`pow`](../NormalGeneration.lean/14-pow.md#frag-f656ad22), [`map_homogeneousSubmodule_eq_formSpan`](../NormalGeneration.lean/07-map_homogeneousSubmodule_eq_formSpan.md#frag-d3ea8b85)</sub>
+<sub>`frag:2c57165f` · L546–557 · uses [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94), [`ThetaTorus`](../../ThetaModuli/PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`pow`](../NormalGeneration.lean/14-pow.md#frag-f656ad22), [`map_homogeneousSubmodule_eq_formSpan`](../NormalGeneration.lean/07-map_homogeneousSubmodule_eq_formSpan.md#frag-d3ea8b85), [`normBall`](../NormalGeneration.lean/11-normBall.md#frag-985d1b41)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 6a578a46b440
 
 **Depends on:**
 - [`New.Parameters.constantBound`](../../../Reduction/Data/AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md#frag-e0ec810e) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
@@ -68,7 +69,7 @@ noncomputable def Parameters.jetSizeBound (s : ℕ) (n n' : Type*) [Fintype n] [
   B * exp (P.constantBound * (P.q₁ s * card (n' × n) + 1) ^ 2 +
     card (P.Φ s × n' × n) * log (2 * L + 2) + w)
 ```
-<sub>`frag:7877986f` · L732–739 · uses [`New.Parameters.constantBound`](../../../Reduction/Data/AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md#frag-e0ec810e), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec)</sub>
+<sub>`frag:7877986f` · L732–739 · uses [`New.Parameters.constantBound`](../../../Reduction/Data/AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md#frag-e0ec810e), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,6 +40,7 @@ content_hash: ba19b272f6ec
 - [`QuadField`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`Weight`](../../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`New.Variety.twistedWeylRep`, `New.Variety.twistedWeylMatrix`](17-New.Variety.twistedWeylMatrix-and-1-more.md#frag-4c7959d8)
+- [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 - [`New.Variety.extendedEmbedding`](16-New.Variety.extendedEmbedding.md#frag-d2abae02)
 - [`New.Variety.apply_eq_ite_comp_eq`](15-New.Variety.apply_eq_ite_comp_eq.md#frag-6b0fc338)
 - [`New.Variety.conjugate_eq_iff_ne`](14-New.Variety.pair_star_eq_univ-and-2-more.md#frag-b0fdf8e2)
@@ -73,7 +74,7 @@ lemma New.Variety.exists_twistedWeylRep_scalar {E : Type} [Field E] [CMType E] {
           (GeneralLinearGroup.scalar (Fin a) (star (x.map i))) =
         (star s₀ x ^ (-A) * s₀ x ^ (-(m * a * Core.numInfPlaces E : ℕ) : ℤ)) • 1 := by
 ```
-<sub>`frag:4d141b8a` · L571–582 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`QuadField`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`Weight`](../../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`New.Variety.twistedWeylRep`](17-New.Variety.twistedWeylMatrix-and-1-more.md#frag-4c7959d8)</sub>
+<sub>`frag:4d141b8a` · L571–582 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`QuadField`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`Weight`](../../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`New.Variety.twistedWeylRep`](17-New.Variety.twistedWeylMatrix-and-1-more.md#frag-4c7959d8), [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +126,7 @@ TODO(agent): one line saying what this block is.
     OneHom.coe_mk, p, h_weight, h_twist, smul_smul, h_exponent]
   simp
 ```
-<sub>`frag:02135556` · L584–615 · uses [`New.Variety.extendedEmbedding`](16-New.Variety.extendedEmbedding.md#frag-d2abae02), [`New.Variety.apply_eq_ite_comp_eq`](15-New.Variety.apply_eq_ite_comp_eq.md#frag-6b0fc338), [`New.Variety.conjugate_eq_iff_ne`](14-New.Variety.pair_star_eq_univ-and-2-more.md#frag-b0fdf8e2), [`New.weylRep`](../../../GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152), [`New.Variety.weylRep_of_scalar`](13-New.Variety.weylRep_of_scalar.md#frag-3c15f557), [`prod_embeddings_eq_prod_pairs`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/15-prod_embeddings_eq_prod_pairs.md#frag-85035bcb), [`New.Variety.twistedWeylRep`](17-New.Variety.twistedWeylMatrix-and-1-more.md#frag-4c7959d8), [`New.Variety.twistedWeylMatrix`](17-New.Variety.twistedWeylMatrix-and-1-more.md#frag-3c8d604a)</sub>
+<sub>`frag:02135556` · L584–615 · uses [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`New.Variety.extendedEmbedding`](16-New.Variety.extendedEmbedding.md#frag-d2abae02), [`New.Variety.apply_eq_ite_comp_eq`](15-New.Variety.apply_eq_ite_comp_eq.md#frag-6b0fc338), [`New.Variety.conjugate_eq_iff_ne`](14-New.Variety.pair_star_eq_univ-and-2-more.md#frag-b0fdf8e2), [`New.weylRep`](../../../GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152), [`New.Variety.weylRep_of_scalar`](13-New.Variety.weylRep_of_scalar.md#frag-3c15f557), [`prod_embeddings_eq_prod_pairs`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/15-prod_embeddings_eq_prod_pairs.md#frag-85035bcb), [`New.Variety.twistedWeylRep`](17-New.Variety.twistedWeylMatrix-and-1-more.md#frag-4c7959d8) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

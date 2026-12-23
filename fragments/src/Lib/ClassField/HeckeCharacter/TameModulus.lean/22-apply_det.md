@@ -37,9 +37,13 @@ content_hash: 4def852e76e2
 
 **Depends on:**
 - [`Exchange.IsTameFor`](19-Exchange.IsTameFor.md#frag-30469a25)
+- [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`detFin`](../../../Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Modulus.reductionGL`](../../../Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`AutChar.HasWeight.apply_det_eq_charOfTamePart`](20-AutChar.HasWeight.apply_det_eq_charOfTamePart.md#frag-d41fc52b)
 
 **Used by:**
 - [`integral_modKernel_stackedDetProd`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/21-integral_modKernel_stackedDetProd.md#frag-5d42a59d) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
@@ -68,7 +72,7 @@ end Exchange.IsTameFor
 
 end New
 ```
-<sub>`frag:f7b5d7e3` · L395–403 · uses [`Exchange.IsTameFor`](19-Exchange.IsTameFor.md#frag-30469a25), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`detFin`](../../../Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca), [`Modulus.reductionGL`](../../../Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64)</sub>
+<sub>`frag:f7b5d7e3` · L395–403 · uses [`Exchange.IsTameFor`](19-Exchange.IsTameFor.md#frag-30469a25), [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`detFin`](../../../Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca), [`Modulus.reductionGL`](../../../Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64), [`AutChar.HasWeight.apply_det_eq_charOfTamePart`](20-AutChar.HasWeight.apply_det_eq_charOfTamePart.md#frag-d41fc52b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: d08cdb22098d
 **Depends on:**
 - [`ModuleObj`](../../AbelianScheme/Basic.lean/03-ModuleObj.md#frag-97bb3d1b) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`Pic`](../../../General/Geometry/LineBundles.lean/41-Pic.md#frag-1d6203b7) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`atPoint`, `pairing`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-acd2b02e) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`HasClassLaws`](../PELThetaTori.lean/09-HasClassLaws.md#frag-38eeaaea) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 
@@ -74,7 +75,7 @@ lemma PEL.hasClassLaws_of_riemann_relation {S : Scheme} {A : Over S} [AddObj A]
             y) :
     D.HasClassLaws c := by
 ```
-<sub>`frag:3785dd3b` · L484–502 · uses [`ModuleObj`](../../AbelianScheme/Basic.lean/03-ModuleObj.md#frag-97bb3d1b), [`Pic`](../../../General/Geometry/LineBundles.lean/41-Pic.md#frag-1d6203b7), [`atPoint`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-acd2b02e), [`HasClassLaws`](../PELThetaTori.lean/09-HasClassLaws.md#frag-38eeaaea)</sub>
+<sub>`frag:3785dd3b` · L484–502 · uses [`ModuleObj`](../../AbelianScheme/Basic.lean/03-ModuleObj.md#frag-97bb3d1b), [`Pic`](../../../General/Geometry/LineBundles.lean/41-Pic.md#frag-1d6203b7), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`atPoint`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-acd2b02e), [`HasClassLaws`](../PELThetaTori.lean/09-HasClassLaws.md#frag-38eeaaea)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -135,7 +136,7 @@ TODO(agent): one line saying what this block is.
     rw [Pic.pairing, add_comm (D.β • z) z]
     linear_combination (norm := abel) -h_ev
 ```
-<sub>`frag:fac3e8f5` · L504–544 · uses [`atPoint`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-acd2b02e), [`pairing`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc)</sub>
+<sub>`frag:fac3e8f5` · L504–544 · uses [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`atPoint`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-acd2b02e), [`pairing`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

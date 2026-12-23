@@ -43,7 +43,10 @@ content_hash: 50893f5d1f4c
 **Depends on:**
 - [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
 - [`classLattice`](../../Uniformisation/AdelicFrames.lean/17-classLattice.md#frag-8b652a7f) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e)
 - [`ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba)
 - [`PEL.rescaledBeta`](17-PEL.rescaledBeta.md#frag-b2663af6)
@@ -73,7 +76,10 @@ content_hash: 50893f5d1f4c
 - [`exists_thetaCoord_sign_smul`](51-exists_thetaCoord_sign_smul.md#frag-b85d695b)
 - [`valuation_multiplier_mul_bicharacter_eq_one`](52-valuation_multiplier_mul_bicharacter_eq_one.md#frag-16a58b54)
 - [`formSpan_eq_normBall`](55-formSpan_eq_normBall.md#frag-2fb028aa)
+- [`AnalyticFamily.exists_analytic_thetaCoord`](../../Uniformisation/BallModel.lean/05-AnalyticFamily.exists_analytic_thetaCoord.md#frag-fe1eda83) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [`exists_matrix_of_hom`](../../Uniformisation/TorusModel.lean/15-exists_matrix_of_hom.md#frag-d5c0d4d5) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`Variety.exists_linearMap_coe_eq_of_comp_eq_torsionLift`](../FamilyFromPoints.lean/23-Variety.exists_linearMap_coe_eq_of_comp_eq_torsionLift.md#frag-aebc04ac) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`Variety.exists_thetaFamily_of_points`](../FamilyFromPoints.lean/28-Variety.exists_thetaFamily_of_points.md#frag-e0e860d3) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`intAction_mem_periodLattice`](26-intAction_mem_periodLattice.md#frag-c7352581)
 - [`thetaCoord_eq_normalizedShift`](48-thetaCoord_eq_normalizedShift.md#frag-912cc168)
 - [`hasGoodReduction_one`](53-hasGoodReduction_one.md#frag-58f9bdaa)
@@ -92,12 +98,16 @@ content_hash: 50893f5d1f4c
 - [`fullStructure_torsionPoint_apply`, `torsionPoint_frameTorsionClass`](../../Uniformisation/TorusModel.lean/09-fullStructure_torsionPoint_apply-and-1-more.md#frag-b6321124) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`exists_isTranslationLift_of_mem_dualLattice`](../../Uniformisation/TorusModel.lean/11-exists_isTranslationLift_of_mem_dualLattice.md#frag-a778574b) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/02-New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAl.md#frag-29ffcf85) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`Variety.exists_linearMap_coe_eq_of_comp_eq_torsionLift`](../FamilyFromPoints.lean/23-Variety.exists_linearMap_coe_eq_of_comp_eq_torsionLift.md#frag-87e69690) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`Variety.exists_isRegularOn_bicharacter`](../FamilyFromPoints.lean/16-Variety.exists_isRegularOn_bicharacter.md#frag-6c17dac3) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`Variety.exists_isRegularOn_riemann_coefficient`](../FamilyFromPoints.lean/17-Variety.exists_isRegularOn_riemann_coefficient.md#frag-03795a03) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`Variety.exists_maps_of_riemann_relation`](../FamilyFromPoints.lean/18-Variety.exists_maps_of_riemann_relation.md#frag-69eb8e0d) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`Variety.exists_add_and_intAction`](../FamilyFromPoints.lean/20-Variety.exists_add_and_intAction.md#frag-ef9cfa57) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`Variety.hasClassLaws_picClass`](../FamilyFromPoints.lean/21-Variety.hasClassLaws_picClass.md#frag-7f270808) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`Variety.exists_isThetaStructure`](../FamilyFromPoints.lean/22-Variety.exists_isThetaStructure.md#frag-00f90fb0) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`thetaCoord`](44-thetaCoord.md#frag-668b7754)
 - [`thetaNorm_thetaCoord`](54-thetaNorm_thetaCoord.md#frag-0d4436b2)
 - [`hasPeakCharts_of_hasGoodReduction`](../UniversalFamily.lean/05-hasPeakCharts_of_hasGoodReduction.md#frag-ae0f1468) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 - [`isCutOutAt_reduction`](../../ThetaNormality/RiemannRelation.lean/17-isCutOutAt_reduction.md#frag-7b5c1387) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
-- [`AnalyticFamily.exists_analytic_thetaCoord`](../../Uniformisation/BallModel.lean/05-AnalyticFamily.exists_analytic_thetaCoord.md#frag-fe1eda83) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [`exists_torusModel_of_isPeriodMap`](../../Uniformisation/ModelExists.lean/04-exists_torusModel_of_isPeriodMap.md#frag-59023d61) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
 <!-- /frag:links -->
 
@@ -117,7 +127,7 @@ of E^n whose class with respect to g lies in S. -/
 abbrev latticeOver (S : AddSubgroup (AdelicTorsion E D.Index)) : Submodule ℤ V :=
   classLattice g S x.realEquiv
 ```
-<sub>`frag:e472a704` · L449–454 · uses [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`classLattice`](../../Uniformisation/AdelicFrames.lean/17-classLattice.md#frag-8b652a7f)</sub>
+<sub>`frag:e472a704` · L449–454 · uses [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](03-PEL.md#frag-2cefcf8f), [`classLattice`](../../Uniformisation/AdelicFrames.lean/17-classLattice.md#frag-8b652a7f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -142,7 +152,7 @@ TODO(agent): one line saying what this block is.
 integral. -/
 abbrev periodLattice : Submodule ℤ V := x.latticeOver ⊥
 ```
-<sub>`frag:7ad7feb2` · L457–461 · uses [`latticeOver`](#frag-e472a704)</sub>
+<sub>`frag:7ad7feb2` · L457–461 · uses [`latticeOver`](#frag-e472a704), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -165,7 +175,7 @@ TODO(agent): one line saying what this block is.
 |T|β − ⌊|T|/2⌋. -/
 abbrev multiplier : V → ℂ := canonicalMultiplier x.automorphyForm (x.intAction D.rescaledBeta)
 ```
-<sub>`frag:a542090e` · L464–466 · uses [`ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b), [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba), [`PEL.rescaledBeta`](17-PEL.rescaledBeta.md#frag-b2663af6)</sub>
+<sub>`frag:a542090e` · L464–466 · uses [`ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba), [`PEL.rescaledBeta`](17-PEL.rescaledBeta.md#frag-b2663af6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -188,7 +198,7 @@ TODO(agent): one line saying what this block is.
 real vectors (E ⊗ ℝ)^n. -/
 abbrev periodPoint (y : D.Index → E) : V := x.realEquiv (toRealVectors y)
 ```
-<sub>`frag:9902e891` · L469–471 · uses [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`toRealVectors`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-561fa202)</sub>
+<sub>`frag:9902e891` · L469–471 · uses [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](03-PEL.md#frag-2cefcf8f), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`toRealVectors`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-561fa202)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -211,7 +221,7 @@ TODO(agent): one line saying what this block is.
 representative of s in E^n. -/
 def torsionLift (s : AdelicTorsion E D.Index) : V := x.periodPoint (ratLift g s)
 ```
-<sub>`frag:c34e8c85` · L474–476 · uses [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`periodPoint`](#frag-9902e891), [`ratLift`](19-PEL.rTorsion-and-1-more.md#frag-df734ee5)</sub>
+<sub>`frag:c34e8c85` · L474–476 · uses [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](03-PEL.md#frag-2cefcf8f), [`periodPoint`](#frag-9902e891), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ratLift`](19-PEL.rTorsion-and-1-more.md#frag-df734ee5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

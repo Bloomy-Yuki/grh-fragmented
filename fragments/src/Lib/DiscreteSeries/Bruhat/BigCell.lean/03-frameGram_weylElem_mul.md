@@ -36,8 +36,10 @@ content_hash: 05086b954cbf
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/BigCell.lean` L63–74](../../../../../../src/Lib/DiscreteSeries/Bruhat/BigCell.lean#L63-L74) · **File overview:** [BigCell.lean](README.md)
 
 **Depends on:**
-- [`Shape.Form.frameGram`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form.G`, `Shape.Form.frameGram`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`weylElem`](../FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`coe_weylElem_mul`](02-coe_weylElem_mul.md#frag-54a59eb3)
 
 **Used by:**
@@ -68,7 +70,7 @@ theorem frameGram_weylElem_mul (hσ : σ ∈ floorGroup 𝔰.ϱ) :
   cases i using Fin.lastCases <;> cases k using Fin.lastCases <;>
     simp [frameGram, diagonal, toBlocks₂₂, toBlocks₁₁, Matrix.mul_apply, eq_comm]
 ```
-<sub>`frag:50faa351` · L63–74 · uses [`Shape.Form.frameGram`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385), [`Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`coe_weylElem_mul`](02-coe_weylElem_mul.md#frag-54a59eb3)</sub>
+<sub>`frag:50faa351` · L63–74 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.frameGram`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385), [`weylElem`](../FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221), [`Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`coe_weylElem_mul`](02-coe_weylElem_mul.md#frag-54a59eb3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -69,6 +69,7 @@ then $\Theta_\vartheta\,y$ is integral at $\iota$ for all $m$-fold twists $\vart
 - [`weylGauge_smul`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/06-weylGauge_smul-and-2-more.md#frag-9292e17d) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`Θ`](../../Determinant/Chain/NormOfChain.lean/05-fragment-and-1-more.md#frag-0af0119b) · `src/New/Determinant/Chain/NormOfChain.lean`
 - [`goodProjTranslate_mem_integralForms`](../../UpperBound/Size/ArchimedeanSize.lean/18-goodProjTranslate_mem_integralForms.md#frag-877e8f2a) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`zpow_neg_smul`](../../UpperBound/Divisibility/LocalDivisibility.lean/03-zpow_neg_smul.md#frag-d82e8c8a) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
 
 **Used by:**
 - [`indexLe_of_mem_image_normalizedPoincare`](19-indexLe_of_mem_image_normalizedPoincare.md#frag-e01f8667)
@@ -140,7 +141,7 @@ Proof.
   rw [h_smul]
   exact goodProjTranslate_mem_integralForms ι.place h_lift_mem s
 ```
-<sub>`frag:5d89f66d` · L341–367 · uses [`PadicPlace`](../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`place`](../Lattices/TwistedLattice.lean/02-conj-and-2-more.md#frag-82d431e5), [`mem_integralVectors_targetLattice`](../IntegralTargetForms.lean/04-mem_integralVectors_targetLattice-and-2-more.md#frag-3a96f134), [`Translations`](../../UpperBound/Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`IsChainDatum`](../../UpperBound/Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-ec824cd1), [`ramifiedSourceForms`](../../UpperBound/Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7), [`lowerChain`](../../UpperBound/Objects/RowChain.lean/14-lastLevel-and-2-more.md#frag-53848d34), [`poincare`](../../Spanning/Unfolding/SeriesPeriod.lean/29-besselPoint-and-2-more.md#frag-20887008) +17 more</sub>
+<sub>`frag:5d89f66d` · L341–367 · uses [`PadicPlace`](../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`place`](../Lattices/TwistedLattice.lean/02-conj-and-2-more.md#frag-82d431e5), [`mem_integralVectors_targetLattice`](../IntegralTargetForms.lean/04-mem_integralVectors_targetLattice-and-2-more.md#frag-3a96f134), [`Translations`](../../UpperBound/Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`IsChainDatum`](../../UpperBound/Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-ec824cd1), [`ramifiedSourceForms`](../../UpperBound/Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7), [`lowerChain`](../../UpperBound/Objects/RowChain.lean/14-lastLevel-and-2-more.md#frag-53848d34), [`poincare`](../../Spanning/Unfolding/SeriesPeriod.lean/29-besselPoint-and-2-more.md#frag-20887008) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 68ad817cf335
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`dyadicShell`](05-dyadicShell.md#frag-205bf484)
 - [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`positionBall`](03-positionBall.md#frag-43c1b119)
@@ -61,7 +62,7 @@ lemma notMem_positionBall_of_mem_dyadicShell {i : ℕ} {x : 𝔰.G₁} (hx : x �
     {T : ℝ} (one_le_T : 1 ≤ T) (h_half : 2 * T ^ (99 * 𝔰.n) ≤ 2 ^ i) :
     x ∉ positionBall 𝔰 T := by
 ```
-<sub>`frag:0e90570d` · L112–116 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`dyadicShell`](05-dyadicShell.md#frag-205bf484), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`positionBall`](03-positionBall.md#frag-43c1b119)</sub>
+<sub>`frag:0e90570d` · L112–116 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`dyadicShell`](05-dyadicShell.md#frag-205bf484), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`positionBall`](03-positionBall.md#frag-43c1b119)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +90,7 @@ TODO(agent): one line saying what this block is.
     have pow_le : T ^ (99 * 𝔰.n) ≤ 2 ^ i := by linarith [pow_succ' (2 : ℝ) i]
     exact i.not_succ_le_self (h_least fun a c ↦ (h_close a c).trans pow_le)
 ```
-<sub>`frag:dba9bc59` · L118–125 · uses [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
+<sub>`frag:dba9bc59` · L118–125 · uses [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

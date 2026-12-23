@@ -36,10 +36,11 @@ content_hash: db5979dd4220
 **Source:** [`src/Lib/GaloisRep/Main/LocalConditions.lean` L462–484](../../../../../../src/Lib/GaloisRep/Main/LocalConditions.lean#L462-L484) · **File overview:** [LocalConditions.lean](README.md)
 
 **Depends on:**
-- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`IsFiniteTypeAt`, `PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-0467cd5e)
+- [`Ω`, `ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`_root_.New.GalRep`, `IsFiniteTypeAt`, `PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc)
 - [`valuation_comap_eq_one`](20-valuation_comap_eq_one.md#frag-1975693c)
 - [`mem_inertiaGroup_comap_of_apply_mem_inertiaGroup`](10-mem_inertiaGroup_comap_of_apply_mem_inertiaGroup.md#frag-398f8ac5)
+- [`PadicPlaceEmbedding.isPotentiallyCrystalline_decompRep_of_comap`](17-PadicPlaceEmbedding.isPotentiallyCrystalline_decompRep_of_co.md#frag-595b4fed)
 
 **Used by:**
 - [`New.GaloisRep.local_clauses_of_retract`](24-New.GaloisRep.local_clauses_of_retract.md#frag-847cc4aa)
@@ -63,7 +64,7 @@ lemma isFiniteTypeAt_of_retract (hφ : ∀ (g : Gal(Ω/E')) (x : Ω), φ g (c x)
     (h_comm : ∀ g ∈ S, (r' g).val * P = P * (r (φ g)).val) (hP : P' * P = 1)
     (h_finite : IsFiniteTypeAt r' (A.comap ↑c)) : IsFiniteTypeAt r A := by
 ```
-<sub>`frag:3d1bb191` · L462–469 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsFiniteTypeAt`](02-_root_.New.GalRep-and-5-more.md#frag-0467cd5e)</sub>
+<sub>`frag:3d1bb191` · L462–469 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`_root_.New.GalRep`](02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`IsFiniteTypeAt`](02-_root_.New.GalRep-and-5-more.md#frag-0467cd5e), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
     let _ : PadicPlaceEmbedding E' (A.comap ↑c) ℓ := L.comap c hφ
     exact L.isPotentiallyCrystalline_decompRep_of_comap c hφ hS h_comm hP h_potCrys_r'
 ```
-<sub>`frag:7dc35c8c` · L471–484 · uses [`valuation_comap_eq_one`](20-valuation_comap_eq_one.md#frag-1975693c), [`mem_inertiaGroup_comap_of_apply_mem_inertiaGroup`](10-mem_inertiaGroup_comap_of_apply_mem_inertiaGroup.md#frag-398f8ac5), [`PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef)</sub>
+<sub>`frag:7dc35c8c` · L471–484 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`valuation_comap_eq_one`](20-valuation_comap_eq_one.md#frag-1975693c), [`mem_inertiaGroup_comap_of_apply_mem_inertiaGroup`](10-mem_inertiaGroup_comap_of_apply_mem_inertiaGroup.md#frag-398f8ac5), [`_root_.New.GalRep`](02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`PadicPlaceEmbedding.isPotentiallyCrystalline_decompRep_of_comap`](17-PadicPlaceEmbedding.isPotentiallyCrystalline_decompRep_of_co.md#frag-595b4fed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

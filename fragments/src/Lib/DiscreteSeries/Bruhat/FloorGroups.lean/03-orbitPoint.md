@@ -37,11 +37,13 @@ content_hash: 656fa5a6a1b2
 
 **Depends on:**
 - [`floorOf`, `oppositeIndex`](02-floorOf-and-1-more.md#frag-ca51c894)
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
+- [`exists_eq_mul_floorWeyl_mul_of_mem_intGL`](../BigCell.lean/10-exists_eq_mul_floorWeyl_mul_of_mem_intGL.md#frag-b3507e3c) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 - [`cartan_decomposition`](../ComplexPlace.lean/10-cartan_decomposition.md#frag-4d1998d0) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 - [`map_orbitPoint_cellLaw_top`](../ComplexPlace.lean/16-map_orbitPoint_cellLaw_top.md#frag-04d6e329) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 - [`orbitPoint_eq_iff`](16-orbitPoint_eq_iff-and-1-more.md#frag-a86eef13)
@@ -87,7 +89,12 @@ content_hash: 656fa5a6a1b2
 - [`exists_step_function_eqOn_fiberPairing`](../../../../New/Spanning/Frames/TopFloor.lean/20-exists_step_function_eqOn_fiberPairing.md#frag-aa5f2e86) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`floorForm_top_eq_integral_floorQuadric`](../../../../New/Spanning/Frames/TopFloor.lean/21-floorForm_top_eq_integral_floorQuadric.md#frag-93409f3e) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`continuous_lastEntryDensity`](../../../../New/Spanning/Frames/TopFloor.lean/24-continuous_lastEntryDensity.md#frag-7dccfdde) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`orbitPoint_top_translateByClassReps_inv`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/03-orbitPoint_top_translateByClassReps_inv.md#frag-244bec1a) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 - [`IsFillingData.classes_eq_and_eq_of_inv_mul_mem_congruenceSubgroup`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/17-IsFillingData.classes_eq_and_eq_of_inv_mul_mem_congruenceSub.md#frag-5fb6cf7c) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le_fiberPairing`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/20-IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le_fiberPai.md#frag-46fc0e4b) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`orbitPoint_toPlaces_translateByClassReps`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/21-orbitPoint_toPlaces_translateByClassReps.md#frag-4c0880a5) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`x₀Part_mem_integralOff`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/23-x0Part_mem_integralOff.md#frag-b14141ad) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntryDensity`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/24-IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntr.md#frag-34ad38cc) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-1437127b"></a>
@@ -126,7 +133,7 @@ frame `𝔰.besselFrame`. -/
 def orbitPoint (b : Fin (𝔰.ϱ + 1)) (g : T.G) : 𝔰.BesselIndex → A :=
   g⁻¹.val.val *ᵥ Pi.single (𝔰.besselFrame b) 1
 ```
-<sub>`frag:fcd4bf3c` · L90–93 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b)</sub>
+<sub>`frag:fcd4bf3c` · L90–93 · uses [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

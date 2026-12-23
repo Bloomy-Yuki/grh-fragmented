@@ -38,7 +38,10 @@ content_hash: 1bf71803f3c0
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658) · `src/New/Spanning/Frames/Levels.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`invDepthWeight`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-98fb2ab0) · `src/New/Spanning/Frames/Correlations.lean`
 - [`weylElem`, `floorWeyl`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`depthWeight`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-6b03706e) · `src/New/Spanning/Frames/Levels.lean`
@@ -74,7 +77,7 @@ lemma PlaceData.invDepthWeight_weylElem_of_isNear_succ {i : ℕ} {g : T.G}
     invDepthWeight_mul_left h_mem,
     invDepthWeight, Set.indicator_of_mem (s := {z | F.IsNear i z}) (h_near.anti i.le_succ)]
 ```
-<sub>`frag:41e9c79c` · L722–733 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658), [`invDepthWeight`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-98fb2ab0), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221), [`depthWeight`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-6b03706e), [`floorWeyl`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-42a98a79), [`_root_.New.mem_partialUnitriangularGroup_of_mem_floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/20-partialUnitriangularGroup_inf_floorGroup_last-and-1-more.md#frag-0e36f5a0), [`floorWeyl_mem_floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/30-weylOn_apply_of_not_swapped-and-1-more.md#frag-8fefa611) +3 more</sub>
+<sub>`frag:41e9c79c` · L722–733 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`invDepthWeight`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-98fb2ab0), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221), [`depthWeight`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-6b03706e) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

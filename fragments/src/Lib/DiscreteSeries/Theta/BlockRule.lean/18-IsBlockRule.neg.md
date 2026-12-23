@@ -37,9 +37,10 @@ content_hash: eee789427c0d
 
 **Depends on:**
 - [`IsBlockRule`](03-IsBlockRule.md#frag-128da08a)
-- [`toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`, `toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`shiftedEntry`, `doubledBlock`, `centredBlock`](02-doubledBlock-and-2-more.md#frag-048fbf34)
 - [`image_neg_centredBlock`](05-image_neg_centredBlock.md#frag-464b694c)
+- [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
 - [`IsBlockRule.neg_signs`](19-IsBlockRule.neg_signs.md#frag-23a88e5b)
@@ -63,7 +64,7 @@ parameter for the signs s. -/
 theorem IsBlockRule.neg (h : IsBlockRule γ γ' l l') :
     IsBlockRule (card n - γ) (card n' - γ') (toHCParam (-s) (-l)) (toHCParam t (-l')) := by
 ```
-<sub>`frag:3be5d534` · L342–349 · uses [`IsBlockRule`](03-IsBlockRule.md#frag-128da08a), [`toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d)</sub>
+<sub>`frag:3be5d534` · L342–349 · uses [`IsBlockRule`](03-IsBlockRule.md#frag-128da08a), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +103,7 @@ TODO(agent): one line saying what this block is.
   · intro c r heq hc
     simp [h.sign_of_pos c r (by simpa using heq) (by simpa using hc)]
 ```
-<sub>`frag:b1d8e78b` · L351–369 · uses [`shiftedEntry`](02-doubledBlock-and-2-more.md#frag-048fbf34), [`doubledBlock`](02-doubledBlock-and-2-more.md#frag-082caf5b), [`centredBlock`](02-doubledBlock-and-2-more.md#frag-574d17cf), [`image_neg_centredBlock`](05-image_neg_centredBlock.md#frag-464b694c), [`toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d)</sub>
+<sub>`frag:b1d8e78b` · L351–369 · uses [`shiftedEntry`](02-doubledBlock-and-2-more.md#frag-048fbf34), [`doubledBlock`](02-doubledBlock-and-2-more.md#frag-082caf5b), [`centredBlock`](02-doubledBlock-and-2-more.md#frag-574d17cf), [`image_neg_centredBlock`](05-image_neg_centredBlock.md#frag-464b694c), [`toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

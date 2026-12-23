@@ -37,15 +37,20 @@ content_hash: 683bc00f4130
 
 **Depends on:**
 - [`Eigensystem`](07-repOff-and-2-more.md#frag-b6bbb0a4)
+- [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Space.forms`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`Isotypic`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`diagOp`](17-diagOp.md#frag-59ca37da)
+- [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca)
 - [`Isotypic.iSupIndep_val`](../Main/AllRanks.lean/25-Isotypic.iSupIndep_val.md#frag-5585ca86) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 
 **Used by:**
 - [`systemAction`](21-systemAction.md#frag-4c736746)
 - [`localOperators.commute_heckeAction`](29-localOperators.commute_heckeAction.md#frag-dbf00f94)
 - [`diagOp_toSmoothForm_typeProjection`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/31-diagOp_toSmoothForm_typeProjection.md#frag-21fd62a6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_linearMap_eq_smul_mem_integralForms`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/33-exists_linearMap_eq_smul_mem_integralForms.md#frag-15d42d92) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`heckeEigenvalues_mem_heckeAlgebra`](../../../New/Congruences/FirstOrder/TiedTraces.lean/13-heckeEigenvalues_mem_heckeAlgebra.md#frag-419a0679) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`weightedSum_mul_heckeAction_eq_of_eigen`](../../../New/Congruences/FirstOrder/TiedTraces.lean/23-weightedSum_mul_heckeAction_eq_of_eigen.md#frag-f0662426) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`heckeAction_mul_norm_mul_eq_zero`](../../../New/Congruences/FirstOrder/TiedTraces.lean/33-heckeAction_mul_norm_mul_eq_zero.md#frag-da9d9237) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
@@ -65,7 +70,7 @@ omit [Finite J] in
 lemma diagOp_apply (x : Eigensystem L) {f : ↥(V.forms κ)} (hf : f ∈ (x : Isotypic V κ).val) :
     diagOp t f = ιℓ.symm (t x) • f := by
 ```
-<sub>`frag:15e19048` · L382–385 · uses [`Eigensystem`](07-repOff-and-2-more.md#frag-b6bbb0a4), [`Space.forms`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`Isotypic`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`diagOp`](17-diagOp.md#frag-59ca37da)</sub>
+<sub>`frag:15e19048` · L382–385 · uses [`Eigensystem`](07-repOff-and-2-more.md#frag-b6bbb0a4), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Space.forms`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`Isotypic`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`diagOp`](17-diagOp.md#frag-59ca37da), [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +100,7 @@ TODO(agent): one line saying what this block is.
         (.single x ⟨f, hf⟩)
   simp [diagOp, h_inv]
 ```
-<sub>`frag:4d27f542` · L387–396 · uses [`Eigensystem`](07-repOff-and-2-more.md#frag-b6bbb0a4), [`Isotypic`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`Isotypic.iSupIndep_val`](../Main/AllRanks.lean/25-Isotypic.iSupIndep_val.md#frag-5585ca86), [`diagOp`](17-diagOp.md#frag-59ca37da)</sub>
+<sub>`frag:4d27f542` · L387–396 · uses [`Eigensystem`](07-repOff-and-2-more.md#frag-b6bbb0a4), [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Isotypic`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`Isotypic.iSupIndep_val`](../Main/AllRanks.lean/25-Isotypic.iSupIndep_val.md#frag-5585ca86), [`diagOp`](17-diagOp.md#frag-59ca37da)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

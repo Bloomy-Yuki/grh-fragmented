@@ -39,6 +39,7 @@ content_hash: ea68fb59b0e3
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`HyperplaneSumsAnnihilate`](73-blockAction-and-1-more.md#frag-f4e45f6d)
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`hyperplaneGroup`](10-hyperplaneGroup.md#frag-6cb34dbf)
@@ -82,7 +83,7 @@ lemma sum_formAction_mulSingle_eq_zero {y : O.FormV} (h_sums : O.HyperplaneSumsA
       (O.tamePart (O.chosenPlace i))⁻¹ s.val.val.det • O.formAction (Pi.mulSingle i s.val) y =
         0 := by
 ```
-<sub>`frag:304a20b7` · L1399–1417 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`HyperplaneSumsAnnihilate`](73-blockAction-and-1-more.md#frag-f4e45f6d), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`hyperplaneGroup`](10-hyperplaneGroup.md#frag-6cb34dbf), [`formAction`](../../../UpperBound/Objects/AuxiliaryPair.lean/18-formAction-and-1-more.md#frag-ce760b0b)</sub>
+<sub>`frag:304a20b7` · L1399–1417 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`HyperplaneSumsAnnihilate`](73-blockAction-and-1-more.md#frag-f4e45f6d), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`hyperplaneGroup`](10-hyperplaneGroup.md#frag-6cb34dbf), [`formAction`](../../../UpperBound/Objects/AuxiliaryPair.lean/18-formAction-and-1-more.md#frag-ce760b0b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +114,7 @@ TODO(agent): one line saying what this block is.
     h_sums i rows (by simpa [rows] using hl)
   rwa [h_family, asAlgebraHom_piTensorElem_mulSingle, asAlgebraHom_hyperplaneSum] at h_sum
 ```
-<sub>`frag:dc336895` · L1419–1429 · uses [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`hyperplaneSum`](../../../../Lib/LocalGL/Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-f369af8e), [`hyperplaneSum_zero`](15-hyperplaneSum_zero.md#frag-ef9ce155), [`formAction`](../../../UpperBound/Objects/AuxiliaryPair.lean/18-formAction-and-1-more.md#frag-ce760b0b), [`piTensorElem`](../../../../Lib/General/Groups/CharacterTheory.lean/22-piTensorElem.md#frag-53c74758), [`asAlgebraHom_piTensorElem_mulSingle`](../../../../Lib/General/Groups/CharacterTheory.lean/23-asAlgebraHom_piTensorElem_mulSingle.md#frag-015a2834), [`asAlgebraHom_hyperplaneSum`](16-asAlgebraHom_hyperplaneSum.md#frag-aed62db9)</sub>
+<sub>`frag:dc336895` · L1419–1429 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`hyperplaneSum`](../../../../Lib/LocalGL/Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-f369af8e), [`hyperplaneSum_zero`](15-hyperplaneSum_zero.md#frag-ef9ce155), [`formAction`](../../../UpperBound/Objects/AuxiliaryPair.lean/18-formAction-and-1-more.md#frag-ce760b0b), [`piTensorElem`](../../../../Lib/General/Groups/CharacterTheory.lean/22-piTensorElem.md#frag-53c74758), [`asAlgebraHom_piTensorElem_mulSingle`](../../../../Lib/General/Groups/CharacterTheory.lean/23-asAlgebraHom_piTensorElem_mulSingle.md#frag-015a2834), [`asAlgebraHom_hyperplaneSum`](16-asAlgebraHom_hyperplaneSum.md#frag-aed62db9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,9 +37,12 @@ content_hash: 2b0374f712c7
 
 **Depends on:**
 - [`Shape.BesselIndex`, `Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`agreeWithOneOn`](../../../General/Groups/BesselGroups.lean/10-agreeWithOneOn.md#frag-595602a9) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894)
 - [`frameImage`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`floorOf_besselFrame`](15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-857f6589)
 
 **Used by:**
 - [`frameMatrix_mul_besselH`](46-frameMatrix_mul_besselH-and-3-more.md#frag-19cd0e90)
@@ -72,7 +75,7 @@ lemma frameImage_mul_of_mem_agreeWithOneOn {g : GL 𝔰.BesselIndex R}
     hg k _ (floorOf_besselFrame.trans_lt b.is_lt)
   simp [Matrix.mul_apply, h_col, Matrix.one_apply, -Fintype.sum_sum_type]
 ```
-<sub>`frag:e2e769ee` · L918–932 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`agreeWithOneOn`](../../../General/Groups/BesselGroups.lean/10-agreeWithOneOn.md#frag-595602a9), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`frameImage`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b)</sub>
+<sub>`frag:e2e769ee` · L918–932 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`agreeWithOneOn`](../../../General/Groups/BesselGroups.lean/10-agreeWithOneOn.md#frag-595602a9), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`frameImage`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`floorOf_besselFrame`](15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-857f6589)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

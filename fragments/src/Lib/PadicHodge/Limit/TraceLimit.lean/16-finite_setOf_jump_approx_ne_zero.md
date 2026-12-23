@@ -38,7 +38,9 @@ content_hash: 11cde44ff4b9
 
 **Depends on:**
 - [`IsTraceLimit`](14-IsTraceLimit.md#frag-65ef39b6)
-- [`PadicPlaceEmbedding`, `decompRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`_root_.New.GalRep`, `PadicPlaceEmbedding`, `decompRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`ClosurePlace`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`jump`](../../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`finite_setOf_jump_ne_zero`](12-finite_setOf_jump_ne_zero.md#frag-d8d402cd)
 
@@ -61,7 +63,7 @@ lemma finite_setOf_jump_approx_ne_zero (h : IsTraceLimit r A F a ρ) [PadicPlace
     {k : ℤ | ∃ (η : I) (i : ι η) (γ : PadicAlgCl ℓ →ₐ[ℤ_[ℓ]] ℂ_[ℓ]),
       jump (decompRep (ρ η i).rep A) γ k ≠ 0}.Finite := by
 ```
-<sub>`frag:b0a42758` · L562–566 · uses [`IsTraceLimit`](14-IsTraceLimit.md#frag-65ef39b6), [`PadicPlaceEmbedding`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`jump`](../../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`decompRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318)</sub>
+<sub>`frag:b0a42758` · L562–566 · uses [`IsTraceLimit`](14-IsTraceLimit.md#frag-65ef39b6), [`_root_.New.GalRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`PadicPlaceEmbedding`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`jump`](../../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`decompRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

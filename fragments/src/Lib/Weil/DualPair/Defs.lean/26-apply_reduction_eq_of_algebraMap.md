@@ -38,6 +38,7 @@ content_hash: 9ea42cdad963
 
 **Depends on:**
 - [`ResidueRing`, `reduction`](12-ResidueRing-and-5-more.md#frag-f4a26c32)
+- [`Modulus`](11-Modulus.md#frag-3acaf0aa)
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_dvd_algebraMap_sub`](../../../Adelic/Adeles/Basic.lean/59-exists_dvd_algebraMap_sub.md#frag-35bc1d09) · `src/Lib/Adelic/Adeles/Basic.lean`
 
@@ -61,7 +62,7 @@ lemma apply_reduction_eq_of_algebraMap {S : Type*} [CommRing S] {f : 𝔪.Residu
     {g : Ô E →+* S} (h_agree : ∀ a : 𝓞 E, f a = g (algebraMap (𝓞 E) (Ô E) a)) :
     f (𝔪.reduction x) = g x := by
 ```
-<sub>`frag:3edfe0c0` · L530–534 · uses [`ResidueRing`](12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39)</sub>
+<sub>`frag:3edfe0c0` · L530–534 · uses [`ResidueRing`](12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +90,7 @@ TODO(agent): one line saying what this block is.
   rw [← sub_eq_iff_comm.1 hc]
   simp [← h_agree, hfd]
 ```
-<sub>`frag:e2836577` · L536–543 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`exists_dvd_algebraMap_sub`](../../../Adelic/Adeles/Basic.lean/59-exists_dvd_algebraMap_sub.md#frag-35bc1d09), [`ResidueRing`](12-ResidueRing-and-5-more.md#frag-f4a26c32)</sub>
+<sub>`frag:e2836577` · L536–543 · uses [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`exists_dvd_algebraMap_sub`](../../../Adelic/Adeles/Basic.lean/59-exists_dvd_algebraMap_sub.md#frag-35bc1d09), [`ResidueRing`](12-ResidueRing-and-5-more.md#frag-f4a26c32)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

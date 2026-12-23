@@ -41,10 +41,12 @@ content_hash: 726c504dc10d
 - [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`preimage`](06-preimage-and-1-more.md#frag-5850a04f)
 - [`isCohomEquiv_iff_range`](04-isCohomEquiv_iff_range.md#frag-931f616f)
+- [`isCohomEquiv`](05-isCohomEquiv.md#frag-5c54ce0d)
 
 **Used by:**
 - [`mono`](08-mono-and-1-more.md#frag-a207a3d0)
 - [`inf`](09-inf.md#frag-19b5f88d)
+- [`HasPartitions.hasZariskiDescent`](24-HasPartitions.hasZariskiDescent.md#frag-02719c0d)
 <!-- /frag:links -->
 
 <a id="frag-c324c0c6"></a>
@@ -97,7 +99,7 @@ TODO(agent): one line saying what this block is.
   -- again the composite of the two inclusions has image `U_y ⊓ V_y`
   rwa [← freeAb.map_comp, isCohomEquiv_iff_range (U := U_y ⊓ V_y) (by aesop (add simp toFunctor))]
 ```
-<sub>`frag:715f0dce` · L135–151 · uses [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`pointMap`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`preimage`](06-preimage-and-1-more.md#frag-5850a04f), [`isCohomEquiv_iff_range`](04-isCohomEquiv_iff_range.md#frag-931f616f)</sub>
+<sub>`frag:715f0dce` · L135–151 · uses [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`pointMap`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`preimage`](06-preimage-and-1-more.md#frag-5850a04f), [`isCohomEquiv_iff_range`](04-isCohomEquiv_iff_range.md#frag-931f616f), [`isCohomEquiv`](05-isCohomEquiv.md#frag-5c54ce0d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

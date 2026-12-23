@@ -38,6 +38,7 @@ content_hash: 381716e8b2b0
 
 **Depends on:**
 - [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc)
+- [`FinPlace`, `𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`_root_.New.stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`polarResidue`, `neighbourResidues`](05-polarResidue-and-1-more.md#frag-7f905c55)
 - [`IsNeighbourVector.star_dotProduct_sub_eq_zero_of_ne`](17-IsNeighbourVector.star_dotProduct_sub_eq_zero_of_ne.md#frag-c964aaee)
@@ -66,7 +67,7 @@ lemma IsNeighbourVector.polarResidue_dot_sub_mem (hb : IsNeighbourVector w b)
     (hx : IsNeighbourVector w x) (h_sub : x - b ∈ stdLattice E n) :
     polarResidue ((star b ⬝ᵥ (x - b)) w) ∈ neighbourResidues w := by
 ```
-<sub>`frag:e0e72bb6` · L551–558 · uses [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc), [`_root_.New.stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`polarResidue`](05-polarResidue-and-1-more.md#frag-7f905c55), [`neighbourResidues`](05-polarResidue-and-1-more.md#frag-95819e39)</sub>
+<sub>`frag:e0e72bb6` · L551–558 · uses [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`polarResidue`](05-polarResidue-and-1-more.md#frag-7f905c55), [`neighbourResidues`](05-polarResidue-and-1-more.md#frag-95819e39)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ TODO(agent): one line saying what this block is.
   rw [h_trace]
   exact sub_mem (sub_mem hx.norm_mem hb.norm_mem) (stdLattice.star_dotProduct_mem h_sub h_sub)
 ```
-<sub>`frag:9a52e88f` · L560–566 · uses [`IsNeighbourVector.star_dotProduct_sub_eq_zero_of_ne`](17-IsNeighbourVector.star_dotProduct_sub_eq_zero_of_ne.md#frag-c964aaee), [`IsNeighbourVector.v_star_dotProduct_le`](18-IsNeighbourVector.v_star_dotProduct_le.md#frag-85e2a069), [`star_dotProduct_mem`](../../Weil/Construction/FiniteMultiplier.lean/16-_root_.New.latticeMeasure_stdLattice-and-3-more.md#frag-0d81b029)</sub>
+<sub>`frag:9a52e88f` · L560–566 · uses [`IsNeighbourVector.star_dotProduct_sub_eq_zero_of_ne`](17-IsNeighbourVector.star_dotProduct_sub_eq_zero_of_ne.md#frag-c964aaee), [`IsNeighbourVector.v_star_dotProduct_le`](18-IsNeighbourVector.v_star_dotProduct_le.md#frag-85e2a069), [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`star_dotProduct_mem`](../../Weil/Construction/FiniteMultiplier.lean/16-_root_.New.latticeMeasure_stdLattice-and-3-more.md#frag-0d81b029)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

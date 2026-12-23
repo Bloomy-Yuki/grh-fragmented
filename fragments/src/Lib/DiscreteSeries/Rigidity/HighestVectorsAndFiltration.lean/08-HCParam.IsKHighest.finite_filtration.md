@@ -37,6 +37,7 @@ content_hash: d4f780df4ce3
 
 **Depends on:**
 - [`HCParam.IsKHighest`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsUnitaryCasimirGe`, `word`, `HCParam.casimirKValue`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`filtration`](../RepresentationsAndCasimirs.lean/09-filtration.md#frag-83b33b63) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
@@ -51,6 +52,8 @@ content_hash: d4f780df4ce3
 - [`HCParam.IsKHighest.E_self_word_eq_smul`](06-HCParam.IsKHighest.E_self_word_eq_smul.md#frag-78ba7387)
 
 **Used by:**
+- [`exists_isKHighest_inner_eq_mean_coefficient`](../../Character/MultiplicityOrbitalIntegral.lean/05-exists_isKHighest_inner_eq_mean_coefficient.md#frag-53d8f68f) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`exists_kType_multiplicity`](../../Character/MultiplicityOrbitalIntegral.lean/07-exists_kType_multiplicity.md#frag-7288139f) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`New.sum_norm_sq_le_sum_re_inner_lie`](18-New.sum_norm_sq_le_sum_re_inner_lie.md#frag-38257b06)
 - [`New.exists_detecting_family`](21-New.exists_detecting_family.md#frag-d2b0ba5a)
 <!-- /frag:links -->
@@ -72,7 +75,7 @@ the least subspace containing `x` stable under the `E a b` with `ε a = ε b`, a
 theorem HCParam.IsKHighest.finite_filtration (hx : l.IsKHighest ρ ν x) [hg : l.HasGap g]
     (hρ : IsUnitaryCasimirGe l ρ) (s : ℕ) : Module.Finite ℂ (ρ.filtration ε x s) := by
 ```
-<sub>`frag:7ca20b42` · L218–224 · uses [`HCParam.IsKHighest`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`IsUnitaryCasimirGe`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531), [`filtration`](../RepresentationsAndCasimirs.lean/09-filtration.md#frag-83b33b63)</sub>
+<sub>`frag:7ca20b42` · L218–224 · uses [`HCParam.IsKHighest`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`IsUnitaryCasimirGe`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531), [`filtration`](../RepresentationsAndCasimirs.lean/09-filtration.md#frag-83b33b63)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -137,7 +140,7 @@ TODO(agent): one line saying what this block is.
 
 end HighestVectors
 ```
-<sub>`frag:a9e83c81` · L226–270 · uses [`filtration`](../RepresentationsAndCasimirs.lean/09-filtration.md#frag-83b33b63), [`word`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-4383775f), [`wordWeight`](02-wordWeight.md#frag-14251f5d), [`HCParam.IsKHighest.filtration_le_of_word_mem`](07-HCParam.IsKHighest.filtration_le_of_word_mem.md#frag-29776ca5), [`E_mem_filtration`](../RepresentationsAndCasimirs.lean/15-E_mem_filtration.md#frag-8accc8f2), [`self_mem_filtration`](../RepresentationsAndCasimirs.lean/14-filtration_mono-and-2-more.md#frag-d04c2c3e), [`HCParam.casimirKValue`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-c6e7b754), [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55) +4 more</sub>
+<sub>`frag:a9e83c81` · L226–270 · uses [`filtration`](../RepresentationsAndCasimirs.lean/09-filtration.md#frag-83b33b63), [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`word`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-4383775f), [`wordWeight`](02-wordWeight.md#frag-14251f5d), [`HCParam.IsKHighest.filtration_le_of_word_mem`](07-HCParam.IsKHighest.filtration_le_of_word_mem.md#frag-29776ca5), [`E_mem_filtration`](../RepresentationsAndCasimirs.lean/15-E_mem_filtration.md#frag-8accc8f2), [`self_mem_filtration`](../RepresentationsAndCasimirs.lean/14-filtration_mono-and-2-more.md#frag-d04c2c3e), [`HCParam.casimirKValue`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-c6e7b754) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

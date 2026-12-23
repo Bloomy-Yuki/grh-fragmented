@@ -37,6 +37,7 @@ content_hash: 4e6060cdcf15
 
 **Depends on:**
 - [`Shape.BesselIndex`, `Shape.k`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`hyperboloidMeasure`, `hyperboloidPoint`](11-hyperboloidPoint-and-1-more.md#frag-3a3a938b)
 - [`sphereDensity`](../../Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-815ff690) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -64,7 +65,7 @@ lemma lintegral_hyperboloidMeasure (Γ : ℝ) {g : (𝔰.BesselIndex → ℂ) �
   simp (disch := with_unfolding_all fun_prop) only [lintegral_map, volume_eq_prod, lintegral_prod,
     lintegral_const_mul, lintegral_withDensity_eq_lintegral_mul, Pi.mul_apply]
 ```
-<sub>`frag:75c5d4ed` · L321–328 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`hyperboloidMeasure`](11-hyperboloidPoint-and-1-more.md#frag-3a3a938b), [`sphereDensity`](../../Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-815ff690), [`Shape.k`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`hyperboloidPoint`](11-hyperboloidPoint-and-1-more.md#frag-84166074)</sub>
+<sub>`frag:75c5d4ed` · L321–328 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`hyperboloidMeasure`](11-hyperboloidPoint-and-1-more.md#frag-3a3a938b), [`sphereDensity`](../../Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-815ff690), [`Shape.k`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`hyperboloidPoint`](11-hyperboloidPoint-and-1-more.md#frag-84166074)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,6 +36,9 @@ content_hash: cec1b659ca89
 **Source:** [`src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean` L520–534](../../../../../../src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean#L520-L534) · **File overview:** [AppellHumbertData.lean](README.md)
 
 **Depends on:**
+- [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806)
+- [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)
+- [`RealComplexForm.thetaSpace`](06-RealComplexForm.thetaSpace.md#frag-3e28dbfa)
 - [`differentiable_of_mem_thetaSpace`, `apply_add_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-afa3dce7)
 
 **Used by:**
@@ -62,7 +65,7 @@ omit hB
 lemma thetaSpace.mul (hf : f ∈ B.thetaSpace χ) (hg : g ∈ B'.thetaSpace χ') :
     f * g ∈ (B + B').thetaSpace (χ * χ') := by
 ```
-<sub>`frag:17abc6f4` · L520–525</sub>
+<sub>`frag:17abc6f4` · L520–525 · uses [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806), [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`RealComplexForm.thetaSpace`](06-RealComplexForm.thetaSpace.md#frag-3e28dbfa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +93,7 @@ TODO(agent): one line saying what this block is.
     ← h_exp]
   ring
 ```
-<sub>`frag:39277c0c` · L527–534 · uses [`differentiable_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-afa3dce7), [`apply_add_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-35667327)</sub>
+<sub>`frag:39277c0c` · L527–534 · uses [`differentiable_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-afa3dce7), [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`apply_add_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-35667327)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

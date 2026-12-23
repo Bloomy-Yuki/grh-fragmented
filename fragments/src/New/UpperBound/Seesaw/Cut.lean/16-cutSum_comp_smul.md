@@ -37,11 +37,14 @@ content_hash: 0ed3feef3632
 
 **Depends on:**
 - [`ϱ`, `Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af) · `src/New/UpperBound/Objects/Rows.lean`
 - [`levelX`](../../Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8) · `src/New/UpperBound/Objects/Columns.lean`
 - [`gradingY`](../EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`inclXFin`](../../../../Lib/Weil/Periods/Grading.lean/44-besselFin-and-1-more.md#frag-ae386f95) · `src/Lib/Weil/Periods/Grading.lean`
 
 **Used by:**
 - [`isInvariant_seesawDatum`](../SeesawIdentity.lean/20-isInvariant_seesawDatum.md#frag-be19b1b9) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
@@ -69,7 +72,7 @@ lemma cutSum_comp_smul (k : ℕ) (hk : k ≤ 2 * D.ϱ + 2)
     (cutSum ϑ k hk fun c : ∀ i : ℕ, Gf D.E (D.Y i) ⧸ levelY ϑ i ↦ S fun i : ℕ ↦ h i • c i) =
       cutSum ϑ k hk S := by
 ```
-<sub>`frag:c7f14ce2` · L315–326 · uses [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af), [`levelX`](../../Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8), [`gradingY`](../EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e)</sub>
+<sub>`frag:c7f14ce2` · L315–326 · uses [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af), [`levelX`](../../Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

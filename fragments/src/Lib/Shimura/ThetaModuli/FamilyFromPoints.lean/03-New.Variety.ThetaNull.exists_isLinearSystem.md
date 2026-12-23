@@ -43,16 +43,18 @@ content_hash: 858e4a352f63
 - [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`New.Variety.ThetaNull.IsLocalCombination`](02-New.Variety.ThetaNull.IsLocalCombination.md#frag-20d5de77)
 - [`LineBundle.picClass`](../../../General/Geometry/LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b) · `src/Lib/General/Geometry/LineBundles.lean`
-- [`mul`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`mul`, `IsSection`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`pi`](../../../General/Geometry/ProjectiveSpace.lean/42-pi.md#frag-62b9b1f5) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`LandsIn`, `PointFn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
-- [`landsIn_iInf`, `landsIn_iff_mem`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-64588072) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`landsIn_iInf`, `landsIn_iff_mem`, `LineBundle.exists_landsIn`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-64588072) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`landsIn_inf`](../../../General/Geometry/LineBundles.lean/03-landsIn_inf-and-3-more.md#frag-14785b2c) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`pointFn_ext`](../../../General/Geometry/DenseComplexPoints.lean/06-pointFn_ext.md#frag-12fc77cc) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
 - [`PointFn.IsRegularOn`](../../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`ProjSpace`](../../../General/Geometry/ProjectiveSpace.lean/04-ProjSpace-and-3-more.md#frag-36c33089) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`ProjSpace.hyperplaneBundle`](../../../General/Geometry/ProjectiveSpace.lean/07-ProjSpace.hyperplaneBundle.md#frag-787d2054) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`exists_picClass_eq_pull_hyperplane`](../../../General/Geometry/ProjectiveSpace.lean/34-exists_picClass_eq_pull_hyperplane.md#frag-8940d89a) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`_root_.New.ProjSpace.isLinearSystem_hyperplaneBundle`](../../../General/Geometry/ProjectiveSpace.lean/13-_root_.New.ProjSpace.isLinearSystem_hyperplaneBundle.md#frag-90dc7904) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`IsHomogeneousCoords.landsIn_iff_isUnit`, `IsHomogeneousCoords.transition_eq_mul_inverse`](../../../General/Geometry/ProjectiveSpace.lean/11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-ad34876a) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 
 **Used by:**
 - [`Variety.exists_maps_of_riemann_relation`](18-Variety.exists_maps_of_riemann_relation.md#frag-54f03cef)
@@ -178,7 +180,7 @@ TODO(agent): one line saying what this block is.
 
 end LinearSystemExtension
 ```
-<sub>`frag:da099ebd` · L77–155 · uses [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`mul`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c), [`pi`](../../../General/Geometry/ProjectiveSpace.lean/42-pi.md#frag-62b9b1f5), [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`landsIn_iInf`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-64588072), [`PointFn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`landsIn_inf`](../../../General/Geometry/LineBundles.lean/03-landsIn_inf-and-3-more.md#frag-14785b2c), [`pointFn_ext`](../../../General/Geometry/DenseComplexPoints.lean/06-pointFn_ext.md#frag-12fc77cc) +5 more</sub>
+<sub>`frag:da099ebd` · L77–155 · uses [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`mul`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c), [`pi`](../../../General/Geometry/ProjectiveSpace.lean/42-pi.md#frag-62b9b1f5), [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`landsIn_iInf`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-64588072), [`PointFn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`IsSection`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`landsIn_inf`](../../../General/Geometry/LineBundles.lean/03-landsIn_inf-and-3-more.md#frag-14785b2c) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

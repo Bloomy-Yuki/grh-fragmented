@@ -37,6 +37,7 @@ content_hash: b43c8d1065c3
 
 **Depends on:**
 - [`IsSeparatedFunctor`](03-affineSpace-and-9-more.md#frag-2d0b07d1)
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`offDiagonal`](04-offDiagonal.md#frag-445835a1)
 
 **Used by:**
@@ -59,7 +60,7 @@ complement of the diagonal: their images in every field over `A` are distinct. -
 lemma mem_offDiagonal_of_ne [IsSeparatedFunctor X] (hA : IsField A) {x y : X.obj A} (hxy : x ≠ y) :
     (x, y) ∈ offDiagonal X A := by
 ```
-<sub>`frag:72158cfe` · L375–378 · uses [`IsSeparatedFunctor`](03-affineSpace-and-9-more.md#frag-2d0b07d1), [`offDiagonal`](04-offDiagonal.md#frag-445835a1)</sub>
+<sub>`frag:72158cfe` · L375–378 · uses [`IsSeparatedFunctor`](03-affineSpace-and-9-more.md#frag-2d0b07d1), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`offDiagonal`](04-offDiagonal.md#frag-445835a1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +89,7 @@ TODO(agent): one line saying what this block is.
   have : Nontrivial K := hK.nontrivial
   simpa [hJ_top, ker_ne_top] using (hJ K φ).1 h_eq
 ```
-<sub>`frag:711ab0f4` · L380–388 · uses [`IsSeparatedFunctor`](03-affineSpace-and-9-more.md#frag-2d0b07d1)</sub>
+<sub>`frag:711ab0f4` · L380–388 · uses [`IsSeparatedFunctor`](03-affineSpace-and-9-more.md#frag-2d0b07d1), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

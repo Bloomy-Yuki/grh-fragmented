@@ -40,6 +40,7 @@ content_hash: cbeb2db307d5
 - [`H`, `freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`abTensor`](../../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`projLineAlong`](24-projLinePow-and-3-more.md#frag-32d127c0)
+- [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`tateModule`](04-tateModule.md#frag-783af17f)
 - [`TorsionCoeff.etaTensor`](40-etaClass-and-1-more.md#frag-81533347)
 
@@ -70,7 +71,7 @@ def etaTensorClass (S : AbFunctor C) :
 
 end LineChernClass
 ```
-<sub>`frag:9d8f1344` · L834–841 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`abTensor`](../../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`projLineAlong`](24-projLinePow-and-3-more.md#frag-32d127c0), [`tateModule`](04-tateModule.md#frag-783af17f), [`TorsionCoeff.etaTensor`](40-etaClass-and-1-more.md#frag-81533347)</sub>
+<sub>`frag:9d8f1344` · L834–841 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`abTensor`](../../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`projLineAlong`](24-projLinePow-and-3-more.md#frag-32d127c0), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`tateModule`](04-tateModule.md#frag-783af17f), [`TorsionCoeff.etaTensor`](40-etaClass-and-1-more.md#frag-81533347)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

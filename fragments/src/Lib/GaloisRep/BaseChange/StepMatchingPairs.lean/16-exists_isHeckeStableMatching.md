@@ -38,6 +38,7 @@ content_hash: 148ca39b6145
 **Depends on:**
 - [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
+- [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsMatched`](../CommutingHeckeFamilies.lean/05-IsMatched.md#frag-80ae1173) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsHeckeStableMatching`](05-IsHeckeStableMatching.md#frag-5697dd44)
@@ -83,7 +84,7 @@ lemma exists_isHeckeStableMatching {μ : (𝔸f E)ˣ →* ℂˣ} (hσ : σ ≠ 1
     ∃ St : Set ((Gf E n → ℂ) × (Gf E' n → ℂ)),
       IsHeckeStableMatching σ μ S (localLevel n (placesAbove E' S)) St := by
 ```
-<sub>`frag:c6b44a50` · L567–577 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsMatched`](../CommutingHeckeFamilies.lean/05-IsMatched.md#frag-80ae1173), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsHeckeStableMatching`](05-IsHeckeStableMatching.md#frag-5697dd44), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`placesAbove`](../CommutingHeckeFamilies.lean/06-placesAbove.md#frag-8addae60)</sub>
+<sub>`frag:c6b44a50` · L567–577 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`IsMatched`](../CommutingHeckeFamilies.lean/05-IsMatched.md#frag-80ae1173), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsHeckeStableMatching`](05-IsHeckeStableMatching.md#frag-5697dd44), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

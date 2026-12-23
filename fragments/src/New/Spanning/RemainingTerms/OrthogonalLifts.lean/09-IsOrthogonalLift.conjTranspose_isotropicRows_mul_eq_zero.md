@@ -38,8 +38,12 @@ content_hash: 5cd3be449bac
 
 **Depends on:**
 - [`IsOrthogonalLift`](03-IsOrthogonalLift.md#frag-096cec27)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`, `frameProducts`, `ratMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape.MiddleIndex`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`IndexNotBelow`](02-IndexNotBelow-and-2-more.md#frag-7503c273)
 - [`isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
-- [`frameProducts`, `ratMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Filling.zRowBlockDiagonal`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-f461c146) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-44245809) · `src/New/Spanning/Bessel/Basic.lean`
 - [`IsOrthogonalLift.linkMatrix_mul_toCols₁`, `IsOrthogonalLift.orthogonal_toCols₁`](07-IsOrthogonalLift.orthogonal_toCols1-and-1-more.md#frag-a3928f56)
@@ -71,7 +75,7 @@ lemma IsOrthogonalLift.conjTranspose_isotropicRows_mul_eq_zero (hu : IsOrthogona
   rw [← neg_eq_zero, ← Matrix.mul_neg,
     isotropicRows_conjTranspose_mul_eq hu.orthogonal_toCols₁ h_last, h_middle, Matrix.mul_zero]
 ```
-<sub>`frag:b470dda5` · L214–223 · uses [`IsOrthogonalLift`](03-IsOrthogonalLift.md#frag-096cec27), [`isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Filling.zRowBlockDiagonal`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-f461c146), [`ratMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-44245809), [`IsOrthogonalLift.linkMatrix_mul_toCols₁`](07-IsOrthogonalLift.orthogonal_toCols1-and-1-more.md#frag-a3928f56), [`IsOrthogonalLift.toCols₁_eq_fromRows`](08-IsOrthogonalLift.toCols1_eq_fromRows.md#frag-743aa79c) +2 more</sub>
+<sub>`frag:b470dda5` · L214–223 · uses [`IsOrthogonalLift`](03-IsOrthogonalLift.md#frag-096cec27), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IndexNotBelow`](02-IndexNotBelow-and-2-more.md#frag-7503c273), [`isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

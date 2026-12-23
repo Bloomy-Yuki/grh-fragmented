@@ -40,9 +40,9 @@ content_hash: 82fff3707785
 - [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 - [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
-- [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`reduceModPow`, `unionWithConj`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`tiedSelmer`, `classRelations`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-0370a5f0) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`β`](../SelmerData.lean/05-globalTerm-and-4-more.md#frag-315d0bef) · `src/New/Congruences/Selmer/SelmerData.lean`
@@ -53,7 +53,7 @@ content_hash: 82fff3707785
 - [`BoundsSelmer`](07-BoundsSelmer-and-1-more.md#frag-4c4055c1)
 - [`exists_boundsSelmer_and_eval_dvd`](13-exists_boundsSelmer_and_eval_dvd.md#frag-702e2ced)
 - [`tiePolynomial`](../Untied.lean/12-tiePolynomial.md#frag-67075414) · `src/New/Congruences/Selmer/Untied.lean`
-- [`CoeffRing.coe_toIntQpBar`, `CoeffRing.toIntQpBar_comp_inclusion`](../../../../Lib/General/NumberTheory/CoefficientInclusion.lean/03-CoeffRing.coe_toIntQpBar-and-4-more.md#frag-92ae4797) · `src/Lib/General/NumberTheory/CoefficientInclusion.lean`
+- [`CoeffRing.coe_toIntQpBar`, `CoeffRing.toIntQpBar_comp_inclusion`, `CoeffRing.dvd_of_toIntQpBar_dvd`](../../../../Lib/General/NumberTheory/CoefficientInclusion.lean/03-CoeffRing.coe_toIntQpBar-and-4-more.md#frag-92ae4797) · `src/Lib/General/NumberTheory/CoefficientInclusion.lean`
 - [`normLength_addVal`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/21-normLength_addVal.md#frag-37addee9) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
 - [`normLength_mono`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/22-normLength_natCast_of_irreducible-and-3-more.md#frag-d6a9ed4d) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
 - [`gaussVal`](../../../../Lib/General/NumberTheory/GaussValuation.lean/10-gaussVal.md#frag-a360235a) · `src/Lib/General/NumberTheory/GaussValuation.lean`
@@ -65,7 +65,8 @@ content_hash: 82fff3707785
 - [`ellVal_val_mul`](../../../../Lib/General/NumberTheory/GaussValuation.lean/03-ellVal_val_mul.md#frag-136631f7) · `src/Lib/General/NumberTheory/GaussValuation.lean`
 - [`gaussVal_le_eval_zero`](../../../../Lib/General/NumberTheory/GaussValuation.lean/11-gaussVal_le_coeff-and-5-more.md#frag-48430cf9) · `src/Lib/General/NumberTheory/GaussValuation.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`nonempty_twistPolynomials_of_isTiedPrimes`](20-nonempty_twistPolynomials_of_isTiedPrimes.md#frag-e9c36238)
 <!-- /frag:links -->
 
 <a id="frag-d98f79bb"></a>
@@ -106,7 +107,7 @@ theorem exists_boundsSelmer_ellVal_eval_le {O : CoeffRing ℓ} (T : SelmerDatum 
       BoundsSelmer ℓ M (fun v : J ↦ (d v).1.character) T.ρ (unionWithConj T.places J)
         T.classRelations P := by
 ```
-<sub>`frag:d98f79bb` · L396–423 · uses [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194), [`tiedSelmer`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-0370a5f0) +8 more</sub>
+<sub>`frag:d98f79bb` · L396–423 · uses [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d), [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194), [`tiedSelmer`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-0370a5f0) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -159,7 +160,7 @@ TODO(agent): one line saying what this block is.
     _ ≤ O.normLength T.β + s₀ * (r : ℝ≥0) :=
       add_le_add ((gaussVal_le_eval_zero p₀).trans h_zero) h_tie
 ```
-<sub>`frag:a00ebb9a` · L425–457 · uses [`exists_boundsSelmer_and_eval_dvd`](13-exists_boundsSelmer_and_eval_dvd.md#frag-702e2ced), [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`CoeffRing.toIntQpBar`](../../../../Lib/General/NumberTheory/CoefficientInclusion.lean/02-CoeffRing.toIntQpBar.md#frag-a5948727), [`tiePolynomial`](../Untied.lean/12-tiePolynomial.md#frag-67075414), [`ellVal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476), [`normLength`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/19-normLength.md#frag-7c24ea4a), [`β`](../SelmerData.lean/05-globalTerm-and-4-more.md#frag-315d0bef), [`CoeffRing.coe_toIntQpBar`](../../../../Lib/General/NumberTheory/CoefficientInclusion.lean/03-CoeffRing.coe_toIntQpBar-and-4-more.md#frag-92ae4797) +14 more</sub>
+<sub>`frag:a00ebb9a` · L425–457 · uses [`exists_boundsSelmer_and_eval_dvd`](13-exists_boundsSelmer_and_eval_dvd.md#frag-702e2ced), [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`CoeffRing.toIntQpBar`](../../../../Lib/General/NumberTheory/CoefficientInclusion.lean/02-CoeffRing.toIntQpBar.md#frag-a5948727), [`tiePolynomial`](../Untied.lean/12-tiePolynomial.md#frag-67075414), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ellVal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476), [`normLength`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/19-normLength.md#frag-7c24ea4a), [`β`](../SelmerData.lean/05-globalTerm-and-4-more.md#frag-315d0bef) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

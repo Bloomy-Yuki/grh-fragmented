@@ -39,6 +39,8 @@ $$k+t+1\le r^{8}.$$
 
 **Depends on:**
 - [`k`](../AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`t`, `halfGap`](../AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`nat_le_of_hasLogBound`](21-hasLogUpper_of_le-and-5-more.md#frag-b727450c)
 - [`k_pos`, `hundred_mul_m_le_k`, `k_even`](31-hundred_mul_m_le_k-and-3-more.md#frag-ddb2f02b)
@@ -80,7 +82,7 @@ The half-gap is large.
 /-- The number `k + t + 1` is at most the half-gap `halfGap = r ^ 8`. -/
 lemma k_add_t_add_one_le_halfGap : D.k + D.t + 1 ≤ D.halfGap := D.nat_le_of_hasLogBound
 ```
-<sub>`frag:89b74f03` · L695–696 · uses [`k`](../AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`t`](../AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`halfGap`](../AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25), [`nat_le_of_hasLogBound`](21-hasLogUpper_of_le-and-5-more.md#frag-b727450c)</sub>
+<sub>`frag:89b74f03` · L695–696 · uses [`k`](../AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`t`](../AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`halfGap`](../AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25), [`nat_le_of_hasLogBound`](21-hasLogUpper_of_le-and-5-more.md#frag-b727450c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

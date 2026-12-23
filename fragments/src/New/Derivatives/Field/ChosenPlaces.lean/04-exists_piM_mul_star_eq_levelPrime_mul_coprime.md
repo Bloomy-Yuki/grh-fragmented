@@ -38,6 +38,8 @@ content_hash: 6982cf60b429
 
 **Depends on:**
 - [`piM`](02-piM-and-2-more.md#frag-1f36cb22)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`piM_mul_star`](03-piM_mul_star-and-2-more.md#frag-dcf6a956)
 
@@ -62,7 +64,7 @@ TODO(agent): one line saying what this block is.
 lemma exists_piM_mul_star_eq_levelPrime_mul_coprime {i : Fin 2} : ∃ c : ℕ,
     D.piM * star D.piM = D.levelPrime i * c ∧ (D.levelPrime i).Coprime c := by
 ```
-<sub>`frag:31667f89` · L100–104 · uses [`piM`](02-piM-and-2-more.md#frag-1f36cb22)</sub>
+<sub>`frag:31667f89` · L100–104 · uses [`piM`](02-piM-and-2-more.md#frag-1f36cb22), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +91,7 @@ TODO(agent): one line saying what this block is.
     fin_cases i <;> simp [M, mul_comm]
   exact ⟨D.levelPrime i.rev, by rw [piM_mul_star, h_prod, Nat.cast_mul], h_coprime⟩
 ```
-<sub>`frag:7ccd93af` · L106–112 · uses [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`piM_mul_star`](03-piM_mul_star-and-2-more.md#frag-dcf6a956)</sub>
+<sub>`frag:7ccd93af` · L106–112 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`piM_mul_star`](03-piM_mul_star-and-2-more.md#frag-dcf6a956)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

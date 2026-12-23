@@ -37,6 +37,8 @@ content_hash: 7da4b74ac618
 
 **Depends on:**
 - [`TriangleForm`, `triangleNegEquiv`](12-TriangleForm-and-3-more.md#frag-c69b9dc3)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`formNegEquiv`](03-formNegEquiv.md#frag-8a482b7f)
 - [`gridSpace`](../../AuxiliaryForms/PathData.lean/09-gridSpace.md#frag-0b41185d) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`gridParam`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-bf5af8b1) · `src/New/UpperBound/Objects/Parameters.lean`
@@ -60,7 +62,7 @@ lemma triangleNegEquiv_succ_apply (y : D.TriangleForm z 0 0) :
       formNegEquiv (D.gridSpace i z 0 0) (D.gridParam z i 0 0) (D.triangleNegEquiv z i y) :=
   rfl
 ```
-<sub>`frag:a22a81b7` · L268–272 · uses [`TriangleForm`](12-TriangleForm-and-3-more.md#frag-c69b9dc3), [`triangleNegEquiv`](12-TriangleForm-and-3-more.md#frag-2fac730e), [`formNegEquiv`](03-formNegEquiv.md#frag-8a482b7f), [`gridSpace`](../../AuxiliaryForms/PathData.lean/09-gridSpace.md#frag-0b41185d), [`gridParam`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-bf5af8b1)</sub>
+<sub>`frag:a22a81b7` · L268–272 · uses [`TriangleForm`](12-TriangleForm-and-3-more.md#frag-c69b9dc3), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`triangleNegEquiv`](12-TriangleForm-and-3-more.md#frag-2fac730e), [`formNegEquiv`](03-formNegEquiv.md#frag-8a482b7f), [`gridSpace`](../../AuxiliaryForms/PathData.lean/09-gridSpace.md#frag-0b41185d), [`gridParam`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-bf5af8b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

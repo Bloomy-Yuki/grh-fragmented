@@ -38,8 +38,9 @@ content_hash: 6a60064c4d7c
 
 **Depends on:**
 - [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11) · `src/New/Spanning/Frames/Lengths.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`CongrBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b) · `src/New/Spanning/Frames/Lengths.lean`
 - [`sectionPoint`](11-sectionPoint-and-1-more.md#frag-6b932627)
 - [`vecsOfSize`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-363f80a1) · `src/New/Spanning/Frames/Lengths.lean`
@@ -75,7 +76,7 @@ lemma Size.sectionPoint_mem_vecsOfSize {S : Size T} {c : A} {n : T.G} {z : 𝔰.
   · have h_floor : floorOf k < a := by grind [floorOf_level_cases k]
     simp [sectionPoint_apply_eq_zero_of_floorOf_lt hn h_floor, S.zero_one_mem_ofSize]
 ```
-<sub>`frag:835ab1da` · L441–453 · uses [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`CongrBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b), [`sectionPoint`](11-sectionPoint-and-1-more.md#frag-6b932627), [`vecsOfSize`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-363f80a1), [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894) +2 more</sub>
+<sub>`frag:835ab1da` · L441–453 · uses [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`CongrBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b), [`sectionPoint`](11-sectionPoint-and-1-more.md#frag-6b932627), [`vecsOfSize`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-363f80a1) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -60,6 +60,7 @@ content_hash: a7a32bf1b5f8
 - [`Comparison.IsBijective.baseChangeMap_bijective_iff`](../../../General/Algebra/CohomologyBaseChange.lean/16-Comparison.IsBijective.baseChangeMap_bijective_iff.md#frag-c4a29450) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
 
 **Used by:**
+- [`hasCrysComparison_of_witt`](../../Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`primitivePeriodMap_isBijective`](../Periods.lean/13-primitivePeriodMap_isBijective.md#frag-345cf9a7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 <!-- /frag:links -->
 

@@ -39,6 +39,8 @@ content_hash: f6e25167a387
 **Depends on:**
 - [`abelianDim`](../../Uniformisation/AdelicFrames.lean/05-abelianDim.md#frag-30740bc4) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`Variety.UniversalFamily`](11-Variety.UniversalFamily.md#frag-c3a3f954)
 
 **Used by:**
 - [`smoothOfRelativeDimension_fibrePower_one`](30-smoothOfRelativeDimension_fibrePower_one.md#frag-8ce9d8e8)
@@ -58,7 +60,7 @@ over S of relative dimension m times the dimension of 𝒜 (`New.Variety.abelian
 lemma smooth_fibrePower {m : ℕ} (e : κ ≃ Fin m) :
     SmoothOfRelativeDimension (m * abelianDim E D.Index) (U.family.fibrePower κ).hom := by
 ```
-<sub>`frag:ff41d087` · L1004–1007 · uses [`abelianDim`](../../Uniformisation/AdelicFrames.lean/05-abelianDim.md#frag-30740bc4), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c)</sub>
+<sub>`frag:ff41d087` · L1004–1007 · uses [`abelianDim`](../../Uniformisation/AdelicFrames.lean/05-abelianDim.md#frag-30740bc4), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`Variety.UniversalFamily`](11-Variety.UniversalFamily.md#frag-c3a3f954)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ TODO(agent): one line saying what this block is.
     Pi.reindex e (fun _ ↦ U.family.total) ≪≫ limit.isoLimitCone F
   simpa using smoothOfRelativeDimension_comp 0 (f := i.hom.left) (hg := hF)
 ```
-<sub>`frag:a88c1b12` · L1009–1027 · uses [`abelianDim`](../../Uniformisation/AdelicFrames.lean/05-abelianDim.md#frag-30740bc4), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c)</sub>
+<sub>`frag:a88c1b12` · L1009–1027 · uses [`Variety.UniversalFamily`](11-Variety.UniversalFamily.md#frag-c3a3f954), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`abelianDim`](../../Uniformisation/AdelicFrames.lean/05-abelianDim.md#frag-30740bc4), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

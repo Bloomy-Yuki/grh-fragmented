@@ -37,7 +37,7 @@ content_hash: 0d5406aff77d
 
 **Depends on:**
 - [`PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef)
-- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`decompComap`](11-decompComap.md#frag-c1154537)
 - [`PadicPlaceEmbedding.isOpenEmbedding_comp`](13-PadicPlaceEmbedding.isOpenEmbedding_comp.md#frag-318e2106)
 - [`PadicPlaceEmbedding.inducesPlace_comp`](12-PadicPlaceEmbedding.inducesPlace_comp.md#frag-d5280664)
@@ -69,7 +69,7 @@ private noncomputable abbrev PadicPlaceEmbedding.comap (L : PadicPlaceEmbedding 
     e := L.e.comp c,
     inducesPlace := L.inducesPlace_comp c hφ }
 ```
-<sub>`frag:47202dc8` · L329–337 · uses [`PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompComap`](11-decompComap.md#frag-c1154537), [`PadicPlaceEmbedding.isOpenEmbedding_comp`](13-PadicPlaceEmbedding.isOpenEmbedding_comp.md#frag-318e2106), [`PadicPlaceEmbedding.inducesPlace_comp`](12-PadicPlaceEmbedding.inducesPlace_comp.md#frag-d5280664)</sub>
+<sub>`frag:47202dc8` · L329–337 · uses [`PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompComap`](11-decompComap.md#frag-c1154537), [`PadicPlaceEmbedding.isOpenEmbedding_comp`](13-PadicPlaceEmbedding.isOpenEmbedding_comp.md#frag-318e2106), [`PadicPlaceEmbedding.inducesPlace_comp`](12-PadicPlaceEmbedding.inducesPlace_comp.md#frag-d5280664)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

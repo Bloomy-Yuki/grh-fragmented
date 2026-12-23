@@ -38,6 +38,7 @@ content_hash: 8ab20b605709
 **Depends on:**
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`depthScaling`](18-depthScaling.md#frag-28725bf0)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
@@ -78,7 +79,7 @@ def edgeRestriction (n r : ℕ) (src : E → X) (g : E → GL (Fin k) W) :
   of fun (x : E × Exponents N k n) (y : X × Exponents N k n) ↦
     if src x.1 = y.1 then (T.depthScaling k n r * T.letterRep n (g x.1)) x.2 y.2 else 0
 ```
-<sub>`frag:9987c360` · L530–543 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`depthScaling`](18-depthScaling.md#frag-28725bf0), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb)</sub>
+<sub>`frag:9987c360` · L530–543 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`depthScaling`](18-depthScaling.md#frag-28725bf0), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

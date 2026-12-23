@@ -37,6 +37,7 @@ content_hash: 1c74f8cbdeb2
 
 **Depends on:**
 - [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`Space.lift`](../../../../Lib/Weil/DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`pairThetaKer`](../../../../Lib/Weil/DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -46,6 +47,8 @@ content_hash: 1c74f8cbdeb2
 - [`realSigns`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`algFormCoeff`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-977d2b45) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
+- [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
 - [`descentPairing_translatedBlockFn_eq_zero`](70-descentPairing_translatedBlockFn_eq_zero.md#frag-7ab9c3e6)
@@ -69,7 +72,7 @@ def BlockDescentVanishes (y : O.FormV) : Prop :=
     (integrated (O.W.hom (stdSpace E n)) (polyVector (realSigns E (homSigns O.signs 1)) P)
       O.blockDatum.val) (star (algFormCoeff 1 u y.val)) = 0
 ```
-<sub>`frag:b6b60536` · L1184–1189 · uses [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`Space.lift`](../../../../Lib/Weil/DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b), [`pairThetaKer`](../../../../Lib/Weil/DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`charW`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-3aa37406), [`integrated`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819), [`polyVector`](../../../../Lib/Weil/Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`realSigns`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) +3 more</sub>
+<sub>`frag:b6b60536` · L1184–1189 · uses [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`Space.lift`](../../../../Lib/Weil/DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b), [`pairThetaKer`](../../../../Lib/Weil/DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`charW`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-3aa37406), [`integrated`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819), [`polyVector`](../../../../Lib/Weil/Fock/Basic.lean/26-polyVector.md#frag-5dc10160) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

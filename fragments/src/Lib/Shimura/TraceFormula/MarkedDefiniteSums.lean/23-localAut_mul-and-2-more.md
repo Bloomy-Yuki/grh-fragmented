@@ -41,6 +41,7 @@ content_hash: c9ea242b5b90
 **Depends on:**
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localAut`](22-localAut.md#frag-9d0e056a)
+- [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`dualComponent`, `conjAtSplit`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-c9539488) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`invAutInFrame_mul`](21-markedTriple_out-and-4-more.md#frag-79516ffe)
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -69,7 +70,7 @@ lemma localAut_mul (y : GL n E) (x k : GL n (𝔸f E)) :
     localAut w₀ y (x * k) = (dualComponent w₀ k)⁻¹ * localAut w₀ y x * dualComponent w₀ k := by
   simp [localAut, invAutInFrame_mul]
 ```
-<sub>`frag:e3da16f4` · L408–412 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`localAut`](22-localAut.md#frag-9d0e056a), [`dualComponent`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-c9539488), [`invAutInFrame_mul`](21-markedTriple_out-and-4-more.md#frag-79516ffe)</sub>
+<sub>`frag:e3da16f4` · L408–412 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`localAut`](22-localAut.md#frag-9d0e056a), [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`dualComponent`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-c9539488), [`invAutInFrame_mul`](21-markedTriple_out-and-4-more.md#frag-79516ffe)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ lemma localAut_mul_conjAtSplit (y : GL n E) (x : GL n (𝔸f E)) (a : GL n (LocF
     localAut w₀ y (x * conjAtSplit w₀ a) = a⁻¹ * localAut w₀ y x * a := by
   rw [localAut_mul, dualComponent_conjAtSplit]
 ```
-<sub>`frag:557d61dc` · L415–418 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`localAut`](22-localAut.md#frag-9d0e056a), [`conjAtSplit`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38), [`localAut_mul`](#frag-e3da16f4), [`dualComponent_conjAtSplit`](../../HeckeTower/Model.lean/04-conjAtSplit_unitary-and-4-more.md#frag-21b1acb5)</sub>
+<sub>`frag:557d61dc` · L415–418 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`localAut`](22-localAut.md#frag-9d0e056a), [`conjAtSplit`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38), [`localAut_mul`](#frag-e3da16f4), [`dualComponent_conjAtSplit`](../../HeckeTower/Model.lean/04-conjAtSplit_unitary-and-4-more.md#frag-21b1acb5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +117,7 @@ TODO(agent): one line saying what this block is.
 lemma coe_dualComponent (a : GL n (𝔸f E)) :
     (dualComponent w₀ a).val = (a⁻¹.val.map (evalAt w₀.1))ᵀ := rfl
 ```
-<sub>`frag:428955a1` · L421–423 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`dualComponent`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-c9539488), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91)</sub>
+<sub>`frag:428955a1` · L421–423 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`dualComponent`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-c9539488), [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

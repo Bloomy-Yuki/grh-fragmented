@@ -37,6 +37,7 @@ content_hash: 5a1d380956d4
 
 **Depends on:**
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsEllipticSimilitude`](../ChangingSigns.lean/04-IsEllipticSimilitude.md#frag-0f95bc1d) · `src/Lib/Adelic/TraceFormula/ChangingSigns.lean`
 - [`numberedRoots`](../../../Shimura/HeckeTower/HeckeData.lean/15-numberedRoots.md#frag-485b1741) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`exists_eigenbasis_diag_form`](../ChangingSigns.lean/06-exists_eigenbasis_diag_form.md#frag-e91487de) · `src/Lib/Adelic/TraceFormula/ChangingSigns.lean`
@@ -69,7 +70,7 @@ lemma card_perm_posDef {γ : U V.J} (hγ : IsEllipticSimilitude 1 γ V.J) (w : I
         (numberedRoots (Φ w) (γ : GL n E).val.charpoly) fun i : n ↦ s (σ.symm i))).PosDef} =
       #{σ : Perm n | s ∘ σ = s} := by
 ```
-<sub>`frag:40259987` · L559–566 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`IsEllipticSimilitude`](../ChangingSigns.lean/04-IsEllipticSimilitude.md#frag-0f95bc1d), [`numberedRoots`](../../../Shimura/HeckeTower/HeckeData.lean/15-numberedRoots.md#frag-485b1741)</sub>
+<sub>`frag:40259987` · L559–566 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsEllipticSimilitude`](../ChangingSigns.lean/04-IsEllipticSimilitude.md#frag-0f95bc1d), [`numberedRoots`](../../../Shimura/HeckeTower/HeckeData.lean/15-numberedRoots.md#frag-485b1741)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +118,7 @@ TODO(agent): one line saying what this block is.
   simp only [Perm.coe_one, id, eval_interpolate_univ_node, h_sign, symm_apply_apply, ← hτ]
   exact funext_iff.symm
 ```
-<sub>`frag:cde7a38e` · L568–595 · uses [`exists_eigenbasis_diag_form`](../ChangingSigns.lean/06-exists_eigenbasis_diag_form.md#frag-e91487de), [`evalInf`](../../Unitary/Defs.lean/03-evalInf.md#frag-1c345c59), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`gram_inv_of_gram_eq`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-9e132d70), [`gram_map_evalInf`](16-gram_map_evalInf.md#frag-740b003a), [`gram_mul_of_gram_eq`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-b3803452), [`sylvester_law_of_inertia`](../../../General/LinearAlgebra/Eigenvalues.lean/29-sylvester_law_of_inertia.md#frag-8b0c569f), [`eval_interpolate_univ_node`](../ChangingSigns.lean/03-isRoot_numberedRoots-and-1-more.md#frag-07935fa3)</sub>
+<sub>`frag:cde7a38e` · L568–595 · uses [`exists_eigenbasis_diag_form`](../ChangingSigns.lean/06-exists_eigenbasis_diag_form.md#frag-e91487de), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`evalInf`](../../Unitary/Defs.lean/03-evalInf.md#frag-1c345c59), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`gram_inv_of_gram_eq`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-9e132d70), [`gram_map_evalInf`](16-gram_map_evalInf.md#frag-740b003a), [`gram_mul_of_gram_eq`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-b3803452), [`sylvester_law_of_inertia`](../../../General/LinearAlgebra/Eigenvalues.lean/29-sylvester_law_of_inertia.md#frag-8b0c569f) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

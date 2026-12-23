@@ -38,17 +38,22 @@ content_hash: 565ef824dc06
 
 **Depends on:**
 - [`IsTwistedReduction`](23-IsTwistedReduction.md#frag-c06fcb71)
+- [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaObject`, `groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`pull`](../../../General/Geometry/LineBundles.lean/48-pull.md#frag-5bdba080) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`lineBundle`](../../ThetaModuli/ThetaFamilyRigidity.lean/06-lineBundle.md#frag-37052a5c) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`picClass_pull_absFrobenius`](../../../General/Geometry/SerreTheorem.lean/06-picClass_pull_absFrobenius.md#frag-2fa13d3d) · `src/Lib/General/Geometry/SerreTheorem.lean`
 - [`isProjEmbedding`](../../ThetaModuli/ThetaFamilyRigidity.lean/07-isProjEmbedding.md#frag-27afe01b) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`lineBundle_eq_pull`](../../ThetaModuli/ThetaFamilyRigidity.lean/15-lineBundle_eq_pull-and-1-more.md#frag-b9e3905c) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`isGroupBaseChange`](../../ThetaModuli/ThetaFamilyRigidity.lean/14-isGroupBaseChange.md#frag-8fc2550a) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
-- [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`frobeniusTwist`](22-frobeniusTwist.md#frag-d0cca927)
 - [`pull_picClass`, `pull_comp`](../../../General/Geometry/LineBundles.lean/49-pull_picClass-and-2-more.md#frag-d1b9ba9d) · `src/Lib/General/Geometry/LineBundles.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_isTwistedReduction_isIsogeny`](28-exists_isTwistedReduction_isIsogeny.md#frag-b8a41217)
 <!-- /frag:links -->
 
 <a id="frag-21dfb5fd"></a>
@@ -66,7 +71,7 @@ lemma IsTwistedReduction.pull_picClass_eq_nsmul (hg : IsTwistedReduction hx₀ h
     (hψ : pull ψ.left y'.lineBundle.picClass = r • y.lineBundle.picClass) :
     pull g.left x.lineBundle.picClass = (l ^ f * r) • x₀.lineBundle.picClass := by
 ```
-<sub>`frag:21dfb5fd` · L614–618 · uses [`IsTwistedReduction`](23-IsTwistedReduction.md#frag-c06fcb71), [`pull`](../../../General/Geometry/LineBundles.lean/48-pull.md#frag-5bdba080), [`lineBundle`](../../ThetaModuli/ThetaFamilyRigidity.lean/06-lineBundle.md#frag-37052a5c)</sub>
+<sub>`frag:21dfb5fd` · L614–618 · uses [`IsTwistedReduction`](23-IsTwistedReduction.md#frag-c06fcb71), [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`pull`](../../../General/Geometry/LineBundles.lean/48-pull.md#frag-5bdba080) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +99,7 @@ TODO(agent): one line saying what this block is.
     rw [hg.pointEquiv_comp]
   simpa [← pull_picClass, pull_comp, hψ, pointEquiv_apply, frobeniusTwist] using h_pull
 ```
-<sub>`frag:2420d7fb` · L620–627 · uses [`picClass_pull_absFrobenius`](../../../General/Geometry/SerreTheorem.lean/06-picClass_pull_absFrobenius.md#frag-2fa13d3d), [`isProjEmbedding`](../../ThetaModuli/ThetaFamilyRigidity.lean/07-isProjEmbedding.md#frag-27afe01b), [`lineBundle_eq_pull`](../../ThetaModuli/ThetaFamilyRigidity.lean/15-lineBundle_eq_pull-and-1-more.md#frag-b9e3905c), [`pull`](../../../General/Geometry/LineBundles.lean/48-pull.md#frag-5bdba080), [`isGroupBaseChange`](../../ThetaModuli/ThetaFamilyRigidity.lean/14-isGroupBaseChange.md#frag-8fc2550a), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`lineBundle`](../../ThetaModuli/ThetaFamilyRigidity.lean/06-lineBundle.md#frag-37052a5c), [`frobeniusTwist`](22-frobeniusTwist.md#frag-d0cca927) +2 more</sub>
+<sub>`frag:2420d7fb` · L620–627 · uses [`picClass_pull_absFrobenius`](../../../General/Geometry/SerreTheorem.lean/06-picClass_pull_absFrobenius.md#frag-2fa13d3d), [`isProjEmbedding`](../../ThetaModuli/ThetaFamilyRigidity.lean/07-isProjEmbedding.md#frag-27afe01b), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`lineBundle_eq_pull`](../../ThetaModuli/ThetaFamilyRigidity.lean/15-lineBundle_eq_pull-and-1-more.md#frag-b9e3905c), [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

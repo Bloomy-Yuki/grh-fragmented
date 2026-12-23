@@ -38,10 +38,13 @@ content_hash: 6175c2d0df29
 
 **Depends on:**
 - [`Shape.Form.G`, `Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`unitaryLevel`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IntegralPlace.extendedBesselChar`](02-IntegralPlace.extendedBesselChar.md#frag-9e182106)
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`inv_mul_simpleRootSum_mem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/52-inv_mul_simpleRootSum_mem.md#frag-a4363deb) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`simpleRootSum_mul`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/50-simpleRootSum_mul.md#frag-717a8885) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -52,7 +55,9 @@ content_hash: 6175c2d0df29
 - [`setLIntegral_congruenceSubgroup_integral_sq`](22-setLIntegral_congruenceSubgroup_integral_sq.md#frag-5d8c8918)
 - [`unipotentMass_mul_inner_besselVector`](25-unipotentMass_mul_inner_besselVector.md#frag-db291112)
 - [`enorm_sq_besselVector_mul_unipotentMass`](28-enorm_sq_besselVector_mul_unipotentMass.md#frag-ae5905a4)
+- [`extendedBesselChar_eq_prod_toFibers`](../FixedLines.lean/27-extendedBesselChar_eq_prod_toFibers.md#frag-da7fdfe6) · `src/New/Spanning/Frames/FixedLines.lean`
 - [`IsFillingData.extendedBesselChar_toPlaces_translateByClassReps`](../../MainTerm/GlobalToLocal.lean/28-IsFillingData.extendedBesselChar_toPlaces_translateByClassRe.md#frag-f3369a7a) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`extendedBesselChar_toPlaces_eq_reducedChar`](../../Unfolding/Moments.lean/31-extendedBesselChar_toPlaces_eq_reducedChar.md#frag-497d9700) · `src/New/Spanning/Unfolding/Moments.lean`
 <!-- /frag:links -->
 
 <a id="frag-4b373801"></a>
@@ -71,7 +76,7 @@ lemma IntegralPlace.extendedBesselChar_eq {y u : T.G} {g : Aˣ} (hu : u ∈ T.be
     (huy : u⁻¹ * y ∈ unitaryLevel integers g T.splitGram) :
     extendedBesselChar g y = P.ψ (g⁻¹.val * simpleRootSum u) := by
 ```
-<sub>`frag:4b373801` · L94–99 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5), [`unitaryLevel`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`IntegralPlace.extendedBesselChar`](02-IntegralPlace.extendedBesselChar.md#frag-9e182106), [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02)</sub>
+<sub>`frag:4b373801` · L94–99 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5), [`unitaryLevel`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`IntegralPlace.extendedBesselChar`](02-IntegralPlace.extendedBesselChar.md#frag-9e182106) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +113,7 @@ TODO(agent): one line saying what this block is.
       (mem_partialUnitriangularGroup_of_mem_besselU (mul_mem (inv_mem hv) hu)), mul_inv_cancel_left]
   rw [h_add, mul_add, P.ψ.map_add_eq_mul, h_triv, mul_one]
 ```
-<sub>`frag:4bc90642` · L101–117 · uses [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5), [`unitaryLevel`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`IntegralPlace.extendedBesselChar`](02-IntegralPlace.extendedBesselChar.md#frag-9e182106), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02), [`inv_mul_simpleRootSum_mem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/52-inv_mul_simpleRootSum_mem.md#frag-a4363deb) +2 more</sub>
+<sub>`frag:4bc90642` · L101–117 · uses [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`unitaryLevel`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`IntegralPlace.extendedBesselChar`](02-IntegralPlace.extendedBesselChar.md#frag-9e182106), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

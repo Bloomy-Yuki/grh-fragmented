@@ -38,10 +38,16 @@ content_hash: 8a50df4a3b8a
 
 **Depends on:**
 - [`lineStabilizer`](23-splittingLine-and-1-more.md#frag-0be22865)
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`radicalSubgroup`](15-radicalSubgroup.md#frag-78d0b786)
+- [`Subgroup.IsCocompact`](../../../Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-b130f41b) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
+- [`exists_isCompact_rat_mul_radicalElement_mem`](../../../Weil/MixedModel/IsotropicSplitting.lean/56-exists_isCompact_rat_mul_radicalElement_mem.md#frag-690ad480) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`isClosed_radicalSubgroup`, `mem_radicalSubgroup_iff`, `radicalElement_mem_radicalSubgroup`](16-mem_radicalSubgroup_iff-and-2-more.md#frag-50e45315)
 - [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`mem_lineStabilizer_iff`](24-mem_lineStabilizer_iff.md#frag-b673f92c)
+- [`actsOnFrame_radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/39-actsOnFrame_radicalElement-and-1-more.md#frag-e433c192) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`ActsOnFrame`](../../../Weil/MixedModel/IsotropicSplitting.lean/30-ActsOnFrame.md#frag-59ad676f) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
 - [`exists_integral_lineStabilizer`](31-exists_integral_lineStabilizer.md#frag-c94ff944)
@@ -61,7 +67,7 @@ line of `X`. -/
 lemma isCocompact_lineStabilizer_subgroupOf :
     ((lineStabilizer X).subgroupOf (radicalSubgroup X)).IsCocompact := by
 ```
-<sub>`frag:d55e3e23` · L554–557 · uses [`lineStabilizer`](23-splittingLine-and-1-more.md#frag-0be22865), [`radicalSubgroup`](15-radicalSubgroup.md#frag-78d0b786)</sub>
+<sub>`frag:d55e3e23` · L554–557 · uses [`lineStabilizer`](23-splittingLine-and-1-more.md#frag-0be22865), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`radicalSubgroup`](15-radicalSubgroup.md#frag-78d0b786), [`Subgroup.IsCocompact`](../../../Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-b130f41b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +94,7 @@ TODO(agent): one line saying what this block is.
     (mem_lineStabilizer_iff X _).2 ⟨hγ, 1, by simp [actsOnFrame_radicalElement, ActsOnFrame]⟩
   exact ⟨⟨_, radicalElement_mem_radicalSubgroup X y z⟩, h_stab, hγK⟩
 ```
-<sub>`frag:c919296e` · L559–565 · uses [`isClosed_radicalSubgroup`](16-mem_radicalSubgroup_iff-and-2-more.md#frag-50e45315), [`mem_radicalSubgroup_iff`](16-mem_radicalSubgroup_iff-and-2-more.md#frag-ccc0bcde), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`lineStabilizer`](23-splittingLine-and-1-more.md#frag-0be22865), [`mem_lineStabilizer_iff`](24-mem_lineStabilizer_iff.md#frag-b673f92c), [`radicalElement_mem_radicalSubgroup`](16-mem_radicalSubgroup_iff-and-2-more.md#frag-02e297d5)</sub>
+<sub>`frag:c919296e` · L559–565 · uses [`exists_isCompact_rat_mul_radicalElement_mem`](../../../Weil/MixedModel/IsotropicSplitting.lean/56-exists_isCompact_rat_mul_radicalElement_mem.md#frag-690ad480), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`isClosed_radicalSubgroup`](16-mem_radicalSubgroup_iff-and-2-more.md#frag-50e45315), [`mem_radicalSubgroup_iff`](16-mem_radicalSubgroup_iff-and-2-more.md#frag-ccc0bcde), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`lineStabilizer`](23-splittingLine-and-1-more.md#frag-0be22865), [`mem_lineStabilizer_iff`](24-mem_lineStabilizer_iff.md#frag-b673f92c) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

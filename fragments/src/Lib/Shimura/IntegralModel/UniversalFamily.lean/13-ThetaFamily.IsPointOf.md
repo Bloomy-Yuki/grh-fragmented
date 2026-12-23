@@ -38,7 +38,9 @@ content_hash: 0b63b9839439
 **Depends on:**
 - [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`ThetaFamily.fibrePower`, `ThetaObject.pointOf`](12-instance-S-Scheme-F-Discrete-Over-S-HasLimit-F-and-3-more.md#frag-42acdaf4)
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`NonzeroTorsion`](../../HeckeTower/Model.lean/35-NonzeroTorsion-and-1-more.md#frag-6683433c) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`FinComplexSpace`](../../ComplexTheta/AppellHumbertData.lean/04-FinComplexSpace.md#frag-1003025b) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
@@ -78,7 +80,7 @@ inductive ThetaFamily.IsPointOf (𝔪 : (𝓞 E)⁰) (a : ModuliPoint E D.Index 
       (h : t = x.pointOf ((fun s : NonzeroTorsion 𝔪 D.Index ↦ m.fullStructure.torsionPoint s.val) ⊕ᵥ
         (fun i : Fin ν ↦ m.π (a.markedPoint i))))
 ```
-<sub>`frag:ba4f729b` · L631–646 · uses [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`ThetaFamily.fibrePower`](12-instance-S-Scheme-F-Discrete-Over-S-HasLimit-F-and-3-more.md#frag-42acdaf4), [`NonzeroTorsion`](../../HeckeTower/Model.lean/35-NonzeroTorsion-and-1-more.md#frag-6683433c), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`FinComplexSpace`](../../ComplexTheta/AppellHumbertData.lean/04-FinComplexSpace.md#frag-1003025b), [`_root_.New.ThetaTori.PeriodMap`](../../ThetaModuli/PELThetaTori.lean/13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`ThetaObject.TorusModel`](../../Uniformisation/TorusModel.lean/02-ThetaObject.TorusModel.md#frag-8b62c300) +3 more</sub>
+<sub>`frag:ba4f729b` · L631–646 · uses [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`ThetaFamily.fibrePower`](12-instance-S-Scheme-F-Discrete-Over-S-HasLimit-F-and-3-more.md#frag-42acdaf4), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`NonzeroTorsion`](../../HeckeTower/Model.lean/35-NonzeroTorsion-and-1-more.md#frag-6683433c), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`FinComplexSpace`](../../ComplexTheta/AppellHumbertData.lean/04-FinComplexSpace.md#frag-1003025b) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

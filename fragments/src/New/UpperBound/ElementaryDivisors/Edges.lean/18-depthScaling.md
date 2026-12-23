@@ -37,6 +37,7 @@ content_hash: f3bb09e3b1cd
 
 **Depends on:**
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`depth`](../TwistingData.lean/05-P-and-9-more.md#frag-c61c75f9) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
@@ -73,7 +74,7 @@ and `r ≤ b`, or `s` is odd and `b < r`. -/
 def depthScaling (k n r : ℕ) : Matrix (Exponents N k n) (Exponents N k n) O :=
   diagonal fun β : Exponents N k n ↦ T.sqrtPrime ^ T.depth k n r β
 ```
-<sub>`frag:28725bf0` · L320–328 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`depth`](../TwistingData.lean/05-P-and-9-more.md#frag-c61c75f9)</sub>
+<sub>`frag:28725bf0` · L320–328 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`depth`](../TwistingData.lean/05-P-and-9-more.md#frag-c61c75f9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

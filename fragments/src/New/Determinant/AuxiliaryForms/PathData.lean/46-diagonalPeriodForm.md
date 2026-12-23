@@ -37,6 +37,8 @@ content_hash: f8e42c020005
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e) · `src/New/UpperBound/Objects/Parameters.lean`
@@ -49,6 +51,7 @@ content_hash: f8e42c020005
 - [`gridSpace_diag`](19-gridSpace_diag.md#frag-78209090)
 - [`Space.height_reindex`](../../../../Lib/Weil/Seesaw.lean/19-Space.height_reindex.md#frag-ab0c1b31) · `src/Lib/Weil/Seesaw.lean`
 - [`Space.height_sum_le`](../../../../Lib/Weil/DualPair/KernelDecay.lean/18-Space.height_sum_le.md#frag-5a84c3d0) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`Modulus.flipScalar`](../../../../Lib/Weil/DualPair/Flip.lean/13-Modulus.flipScalar-and-1-more.md#frag-8c06e3d6) · `src/Lib/Weil/DualPair/Flip.lean`
 
 **Used by:**
 - [`exists_forall_diagonalPeriodForm_ne_zero`](../FirstPath.lean/10-exists_forall_diagonalPeriodForm_ne_zero.md#frag-87051928) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
@@ -93,7 +96,7 @@ idele generating `𝔪 = gridModulus ϑ`. -/
       height_le := ⟨_, fun _ ↦ gridSpace_diag h ▸ (height_reindex ..).trans_le (height_sum_le ..)⟩ }
     g
 ```
-<sub>`frag:5e1232ad` · L871–887 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e), [`GridForm`](10-gridKernel-and-2-more.md#frag-0677beb8), [`Space.periodPairing`](../../../../Lib/Weil/Seesaw.lean/21-Space.periodPairing.md#frag-10f7126c), [`isConjKernelPair_gridKernel`](15-isConjKernelPair_gridKernel.md#frag-b9420410), [`gridDiagEquiv`](../../../UpperBound/Objects/Parameters.lean/15-gridDiagEquiv.md#frag-ca8d00d5) +5 more</sub>
+<sub>`frag:5e1232ad` · L871–887 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e), [`GridForm`](10-gridKernel-and-2-more.md#frag-0677beb8), [`Space.periodPairing`](../../../../Lib/Weil/Seesaw.lean/21-Space.periodPairing.md#frag-10f7126c) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -44,8 +44,13 @@ content_hash: f60e32b67d69
 - [`landsIn_basicOpen`](../LineBundles.lean/22-landsIn_basicOpen.md#frag-c9d00754) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
+- [`stalk_eq_zero_of_forall_factor`](../GeometricPoints.lean/18-stalk_eq_zero_of_forall_factor.md#frag-24a134d9) · `src/Lib/General/Geometry/GeometricPoints.lean`
+- [`thetaEval_injective`](../../../Shimura/ArcExtension.lean/10-thetaEval_injective.md#frag-b48a9f96) · `src/Lib/Shimura/ArcExtension.lean`
+- [`exists_section_of_hasThetaCoords`](../../../Shimura/ArcExtension.lean/20-exists_section_of_hasThetaCoords.md#frag-9b02c241) · `src/Lib/Shimura/ArcExtension.lean`
+- [`New.ThetaObject.TorusModel.pullSections_eq_smul_of_theta`](../../../Shimura/IntegralModel/UniversalFamily.lean/05-New.ThetaObject.TorusModel.pullSections_eq_smul_of_theta.md#frag-30b7a78e) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`New.Variety.ThetaNull.exists_isLinearSystem`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/03-New.Variety.ThetaNull.exists_isLinearSystem.md#frag-da099ebd) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`Variety.exists_isThetaStructure`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/22-Variety.exists_isThetaStructure.md#frag-02aee4d4) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`IsChartPresentation.mem_ker_stalk_iff`](../../../Shimura/ThetaModuli/FlatClosure.lean/26-IsChartPresentation.mem_ker_stalk_iff.md#frag-53833a6b) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
 - [`ThetaTori.PeriodMap.multiplier_eq_of_pullback`](../../../Shimura/Uniformisation/TorusModel.lean/03-ThetaTori.PeriodMap.multiplier_eq_of_pullback.md#frag-901e1811) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 <!-- /frag:links -->
 

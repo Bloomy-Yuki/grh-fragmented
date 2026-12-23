@@ -38,7 +38,9 @@ content_hash: 13152873f67c
 **Depends on:**
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`relations`](06-relations.md#frag-68488549)
+- [`RelationSetting`](03-RelationSetting.md#frag-4b97ca99)
 - [`IsRelation`](05-IsRelation.md#frag-56dd6625)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -57,7 +59,7 @@ content_hash: 13152873f67c
 @[simp] lemma mem_relations {T : Finset (FinPlace K)} {y : Gal(Ω/K) → CharacterModule M} :
     y ∈ D.relations T ↔ D.IsRelation T y := Iff.rfl
 ```
-<sub>`frag:aa2cb9c4` · L184–186 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`relations`](06-relations.md#frag-68488549), [`IsRelation`](05-IsRelation.md#frag-56dd6625)</sub>
+<sub>`frag:aa2cb9c4` · L184–186 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`relations`](06-relations.md#frag-68488549), [`RelationSetting`](03-RelationSetting.md#frag-4b97ca99), [`IsRelation`](05-IsRelation.md#frag-56dd6625)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: daaa03b60a7f
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`besselCutoff`](10-besselCutoff.md#frag-f7671a46)
 - [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`besselLength`](../Basic.lean/02-besselLength.md#frag-39c24e8b) · `src/New/Spanning/Bessel/Basic.lean`
@@ -65,7 +66,7 @@ noncomputable def besselCut (b : ℝ) (F : C(𝔰.G₁, EuclideanSpace ℂ I)) :
   toFun y := besselCutoff (b ^ (6 * 𝔰.n + 2)) (besselLength y) • F y
   continuous_toFun := by fun_prop [besselCutoff]
 ```
-<sub>`frag:1e2a0d7e` · L248–253 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselCutoff`](10-besselCutoff.md#frag-f7671a46), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`besselLength`](../Basic.lean/02-besselLength.md#frag-39c24e8b)</sub>
+<sub>`frag:1e2a0d7e` · L248–253 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`besselCutoff`](10-besselCutoff.md#frag-f7671a46), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`besselLength`](../Basic.lean/02-besselLength.md#frag-39c24e8b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

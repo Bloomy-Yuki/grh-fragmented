@@ -38,6 +38,8 @@ content_hash: c1c936d27118
 
 **Depends on:**
 - [`DoubleLiftData`](43-DoubleLiftData.md#frag-f20b85be)
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`, `ω`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -50,13 +52,19 @@ content_hash: c1c936d27118
 - [`removePlanes`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-57662bf2) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`hyperbolicSigns`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`G.adeleMatrix`](../../../../Lib/Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`kAdelic`, `iAdelic`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`ratMap`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Exchange.hyperbolicSum`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`blockGL`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/21-blockGL.md#frag-51bb7796) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`homTarget`](../../../../Lib/Weil/DualPair/MixedModel.lean/05-homTarget.md#frag-f0a1b357) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`G.det`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`pairWeil`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`homTarget_zeroTerm_pairWeil`](../../../../Lib/Weil/DualPair/MixedModel.lean/16-homTarget_zeroTerm_pairWeil.md#frag-0e6d9b9b) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`ActsOnFrame`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/30-ActsOnFrame.md#frag-59ad676f) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`zeroTerm_comp`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/08-zeroTerm_comp.md#frag-d01fbe1c) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`_root_.New.Seesaw.GradeZeroPart.zeroTerm_hom_omega`](49-_root_.New.Seesaw.GradeZeroPart.zeroTerm_hom_omega.md#frag-b62bc667)
 - [`gradeOf`](../../../../Lib/Weil/Periods/Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
 - [`rankTwist`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -64,6 +72,7 @@ content_hash: c1c936d27118
 - [`New.reindex_equiv`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`ratCoordMatrix_sum`](33-ratCoordMatrix_sum.md#frag-1368ae2a)
 - [`ratCoordMatrix_inclX`](../../../../Lib/Weil/Periods/Grading.lean/08-ratCoordMatrix_inclX.md#frag-07a2f4e0) · `src/Lib/Weil/Periods/Grading.lean`
+- [`zeroTerm`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 
 **Used by:**
 - [`finEval_arrowProduct_equivariant`](51-finEval_arrowProduct_equivariant.md#frag-ecccfaf8)
@@ -97,7 +106,7 @@ lemma zeroTerm_splitting_tripleWeil (D : DoubleLiftData X'' q Y Y' Y'') (a b : A
     D.splitting.zeroTerm (tripleWeil a b (Y.inclX g, Y'.inclX g', Y''.inclX k) f) =
       tripleWeil a b (g, g', D.embX k) (D.splitting.zeroTerm f) := by
 ```
-<sub>`frag:209f5892` · L990–1006 · uses [`DoubleLiftData`](43-DoubleLiftData.md#frag-f20b85be), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`splitting`](46-homZeroPart-and-1-more.md#frag-8bbb78f5), [`tripleWeil`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-895066da) +1 more</sub>
+<sub>`frag:209f5892` · L990–1006 · uses [`DoubleLiftData`](43-DoubleLiftData.md#frag-f20b85be), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -160,7 +169,7 @@ TODO(agent): one line saying what this block is.
   · -- It is intertwined with `r'` by the embedding, which is `D.intertwines`.
     simp [hyperbolicSum, r', r, D.intertwines, ratCoordMatrix_sum]
 ```
-<sub>`frag:12956168` · L1008–1050 · uses [`G.sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5), [`G.neg`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/27-G.neg.md#frag-fe0269a3), [`removePlanes`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-57662bf2), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`hyperbolicSigns`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`ratMap`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef), [`Exchange.hyperbolicSum`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49) +17 more</sub>
+<sub>`frag:12956168` · L1008–1050 · uses [`G.sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5), [`G.neg`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/27-G.neg.md#frag-fe0269a3), [`removePlanes`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-57662bf2), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`hyperbolicSigns`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`G.adeleMatrix`](../../../../Lib/Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`kAdelic`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) +27 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

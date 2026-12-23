@@ -38,8 +38,8 @@ content_hash: af290a3f2efa
 **Depends on:**
 - [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
-- [`placeOfEmb`](../ValuationSubrings.lean/24-placeOfEmb.md#frag-0567ebc1) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`placeOfEmb`](../ValuationSubrings.lean/24-placeOfEmb.md#frag-0567ebc1) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`comap_apply_lt_one_iff`](../GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-e09b1d08) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
@@ -66,7 +66,7 @@ lemma isPlaceOver_placeOfEmb :
     IsPlaceOver ((intQpBar p).comap j) (placeOfEmb (j.comp (algebraMap K Ω))) := by
   simp [IsPlaceOver, comap_apply_lt_one_iff]
 ```
-<sub>`frag:fb245ffa` · L349–355 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`placeOfEmb`](../ValuationSubrings.lean/24-placeOfEmb.md#frag-0567ebc1), [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`comap_apply_lt_one_iff`](../GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-e09b1d08)</sub>
+<sub>`frag:fb245ffa` · L349–355 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`placeOfEmb`](../ValuationSubrings.lean/24-placeOfEmb.md#frag-0567ebc1), [`comap_apply_lt_one_iff`](../GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-e09b1d08)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

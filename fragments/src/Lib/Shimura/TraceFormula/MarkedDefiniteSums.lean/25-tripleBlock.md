@@ -39,6 +39,7 @@ content_hash: f3cc587eb643
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`MarkedTriple`, `conjAtSplit`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`markedTriple`](20-markedTriple.md#frag-2d9c4665)
 - [`splittingRadical`](14-splittingRadical.md#frag-38779848)
 - [`localAut`](22-localAut.md#frag-9d0e056a)
@@ -71,7 +72,7 @@ def tripleBlock (x : GL n (𝔸f E)) (y : GL n E) (μ : n) : Set (MarkedTriple K
   range fun Y : Multiplicative (Matrix n n (LocField w₀.1)) ↦
     markedTriple K (x * conjAtSplit w₀ (splittingRadical (localAut w₀ y x) Y)) y μ
 ```
-<sub>`frag:d5721ab8` · L441–446 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`MarkedTriple`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`markedTriple`](20-markedTriple.md#frag-2d9c4665), [`conjAtSplit`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38), [`splittingRadical`](14-splittingRadical.md#frag-38779848), [`localAut`](22-localAut.md#frag-9d0e056a)</sub>
+<sub>`frag:d5721ab8` · L441–446 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`MarkedTriple`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`markedTriple`](20-markedTriple.md#frag-2d9c4665), [`conjAtSplit`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38), [`splittingRadical`](14-splittingRadical.md#frag-38779848), [`localAut`](22-localAut.md#frag-9d0e056a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

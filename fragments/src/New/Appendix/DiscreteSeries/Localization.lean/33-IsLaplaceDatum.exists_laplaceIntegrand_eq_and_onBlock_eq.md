@@ -38,6 +38,8 @@ content_hash: a69c63745f6a
 
 **Depends on:**
 - [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`_root_.New.HCParam.laplaceIntegrand`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
 - [`onBlock`](09-offBlockIndicator-and-1-more.md#frag-a2e26b88)
 - [`noncompactPart`](02-noncompactPart.md#frag-c0bb9c9e)
@@ -76,7 +78,7 @@ lemma IsLaplaceDatum.exists_laplaceIntegrand_eq_and_onBlock_eq (hj : IsLaplaceDa
       ‖noncompactPart ε (j t).1‖ = ‖noncompactPart ε (j s).1‖ ∧
       ‖noncompactPart η (j t).2‖ = ‖noncompactPart η (j s).2‖ := by
 ```
-<sub>`frag:d822ccf8` · L656–668 · uses [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a), [`_root_.New.HCParam.laplaceIntegrand`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4), [`onBlock`](09-offBlockIndicator-and-1-more.md#frag-a2e26b88), [`noncompactPart`](02-noncompactPart.md#frag-c0bb9c9e)</sub>
+<sub>`frag:d822ccf8` · L656–668 · uses [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`_root_.New.HCParam.laplaceIntegrand`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4), [`onBlock`](09-offBlockIndicator-and-1-more.md#frag-a2e26b88), [`noncompactPart`](02-noncompactPart.md#frag-c0bb9c9e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +128,7 @@ TODO(agent): one line saying what this block is.
     exact norm_noncompactPart_mul_of_mem_blockDiagAlg
       (mem_blockDiagAlg_of_sub_one_eq_inclMatrix hτ_sign hs₀_snd) _
 ```
-<sub>`frag:a06874b8` · L670–699 · uses [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`_root_.New.HCParam.phase`](../SteepParameters.lean/03-_root_.New.HCParam.phase.md#frag-3183250d), [`intDiagonal_mul_sub_one_eq_zero`](24-intDiagonal_mul_sub_one_eq_zero.md#frag-cbfb9891), [`dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`dsCoeff_mul_eq_of_sub_one_eq_inclMatrix`](25-dsCoeff_mul_eq_of_sub_one_eq_inclMatrix.md#frag-364dd7bf), [`_root_.New.HCParam.laplaceIntegrand`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4), [`norm_noncompactPart_mul_of_mem_blockDiagAlg`](26-norm_noncompactPart_mul_of_mem_blockDiagAlg.md#frag-b0370069) +1 more</sub>
+<sub>`frag:a06874b8` · L670–699 · uses [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`_root_.New.HCParam.phase`](../SteepParameters.lean/03-_root_.New.HCParam.phase.md#frag-3183250d), [`intDiagonal_mul_sub_one_eq_zero`](24-intDiagonal_mul_sub_one_eq_zero.md#frag-cbfb9891), [`dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`dsCoeff_mul_eq_of_sub_one_eq_inclMatrix`](25-dsCoeff_mul_eq_of_sub_one_eq_inclMatrix.md#frag-364dd7bf) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

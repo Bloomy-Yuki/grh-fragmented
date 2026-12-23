@@ -39,6 +39,7 @@ content_hash: 0a70058a054a
 **Depends on:**
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`edgeRestriction`](29-edgeRestriction.md#frag-9987c360)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`depthScaling`](18-depthScaling.md#frag-28725bf0)
 - [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
@@ -65,7 +66,7 @@ lemma transpose_edgeRestriction_mulVec [Fintype E] {r : ℕ} {src : E → X} {g 
         fun β : Exponents N k n ↦ ψ (e, β)) α := by
   simp [edgeRestriction, mulVec, dotProduct, Fintype.sum_prod_type, sum_filter, -transpose_mul]
 ```
-<sub>`frag:709729e7` · L577–585 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`edgeRestriction`](29-edgeRestriction.md#frag-9987c360), [`depthScaling`](18-depthScaling.md#frag-28725bf0), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb)</sub>
+<sub>`frag:709729e7` · L577–585 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`edgeRestriction`](29-edgeRestriction.md#frag-9987c360), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`depthScaling`](18-depthScaling.md#frag-28725bf0), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

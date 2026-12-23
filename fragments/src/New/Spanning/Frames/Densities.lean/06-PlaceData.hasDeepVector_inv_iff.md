@@ -38,6 +38,9 @@ content_hash: 9f4b0e4e4c59
 
 **Depends on:**
 - [`PlaceData.HasDeepVector`](05-PlaceData.HasDeepVector.md#frag-d15bacc6)
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`PlaceData.IsActive`](04-PlaceData.IsActive.md#frag-99f800e8)
 - [`stableProducts`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-749643e9) · `src/New/Spanning/Frames/Levels.lean`
@@ -67,7 +70,7 @@ lemma PlaceData.hasDeepVector_inv_iff {σ : ℝ≥0∞} : F.HasDeepVector j p q 
       ∃ a : Fin 𝔰.ϱ, j ≤ a ∧ volume (F.stableProducts a y x) ≤ σ := by
   simp only [HasDeepVector, le_depth_iff, inv_inv]
 ```
-<sub>`frag:042f86f0` · L166–174 · uses [`PlaceData.HasDeepVector`](05-PlaceData.HasDeepVector.md#frag-d15bacc6), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`PlaceData.IsActive`](04-PlaceData.IsActive.md#frag-99f800e8), [`stableProducts`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-749643e9), [`le_depth_iff`](../Depth.lean/07-depth_ne_zero-and-5-more.md#frag-f100ca79)</sub>
+<sub>`frag:042f86f0` · L166–174 · uses [`PlaceData.HasDeepVector`](05-PlaceData.HasDeepVector.md#frag-d15bacc6), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`PlaceData.IsActive`](04-PlaceData.IsActive.md#frag-99f800e8), [`stableProducts`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-749643e9), [`le_depth_iff`](../Depth.lean/07-depth_ne_zero-and-5-more.md#frag-f100ca79)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,13 +39,23 @@ content_hash: 150558ba1a37
 
 **Depends on:**
 - [`ActsOnFrame`](30-ActsOnFrame.md#frag-59ad676f)
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`radicalElement`](37-radicalElement.md#frag-06870528)
+- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`iAdelic`, `kAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed)
 - [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
+- [`exists_compact_parabolic_normal_form`](../../../SiegelWeil/Formula/WeilRange.lean/03-exists_compact_parabolic_normal_form.md#frag-09f018d6) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`exists_siegel_set`](../../../SiegelWeil/Formula/WeilRange.lean/04-exists_siegel_set.md#frag-3ad3749d) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`exists_summable_zeroTerm_bound`](../../../SiegelWeil/Formula/WeilRange.lean/08-exists_summable_zeroTerm_bound.md#frag-0e932094) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`borderedCentreCoeff_radicalElement_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/40-borderedCentreCoeff_radicalElement_mul.md#frag-f4b23d02) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`isCocompact_lineStabilizer_subgroupOf`](../../../SiegelWeil/Tower/ConstantTerm.lean/30-isCocompact_lineStabilizer_subgroupOf.md#frag-c919296e) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`lineTerm_pairWeil_radicalElement`](../../../SiegelWeil/Tower/ConstantTerm.lean/36-lineTerm_pairWeil_radicalElement.md#frag-82bab0a6) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`exists_eq_radicalElement_iff`](47-exists_eq_radicalElement_iff.md#frag-f1cef514)
+- [`exists_isIntMatrix_iFin_mul_add_isotropicBasisFin_mul`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/24-exists_isIntMatrix_iFin_mul_add_isotropicBasisFin_mul.md#frag-39aac8e4) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 <!-- /frag:links -->
 
 <a id="frag-e433c192"></a>
@@ -61,7 +71,7 @@ TODO(agent): one line saying what this block is.
 lemma actsOnFrame_radicalElement : D.ActsOnFrame (D.radicalElement c b) 1 := by
   simp [Matrix.mul_assoc, Matrix.mul_add, Matrix.add_mul, Matrix.sub_mul]
 ```
-<sub>`frag:e433c192` · L777–779 · uses [`ActsOnFrame`](30-ActsOnFrame.md#frag-59ad676f), [`radicalElement`](37-radicalElement.md#frag-06870528)</sub>
+<sub>`frag:e433c192` · L777–779 · uses [`ActsOnFrame`](30-ActsOnFrame.md#frag-59ad676f), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`radicalElement`](37-radicalElement.md#frag-06870528), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +97,7 @@ lemma radicalElement_mul_iAdelic :
       D.iAdelic + D.kAdelic * (cᴴ * stdForm E s₀) := by
   simp [Matrix.mul_assoc, Matrix.mul_add, Matrix.add_mul, Matrix.sub_mul]
 ```
-<sub>`frag:82b5fb8d` · L782–787 · uses [`radicalElement`](37-radicalElement.md#frag-06870528), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a)</sub>
+<sub>`frag:82b5fb8d` · L782–787 · uses [`radicalElement`](37-radicalElement.md#frag-06870528), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: f94de35cd2aa
 
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`swap`](11-swap.md#frag-88fc0532)
@@ -44,6 +46,7 @@ content_hash: f94de35cd2aa
 - [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
 **Used by:**
+- [`pairTheta_decay_of_onto`](../KernelDecay.lean/13-pairTheta_decay_of_onto.md#frag-699189fe) · `src/Lib/Weil/DualPair/KernelDecay.lean`
 - [`exists_norm_theta_mul_le`](18-exists_norm_theta_mul_le.md#frag-8c9ba693)
 <!-- /frag:links -->
 
@@ -62,7 +65,7 @@ lemma moderate_growth :
     ∃ (C : ℝ) (A : ℕ), ∀ (g : G E s) (h : G E t) (φ : X),
       ‖K.θ (K.ω (g, h) φ)‖ ≤ C * ‖φ‖ * (S.height g * T.height h) ^ A := by
 ```
-<sub>`frag:3a909ef1` · L367–371 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c)</sub>
+<sub>`frag:3a909ef1` · L367–371 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +102,7 @@ TODO(agent): one line saying what this block is.
         grw [K.θ.le_opNorm, ContinuousLinearMap.le_opNorm, norm_mul_le_of_le hγ_le hδ_le]
     _ = _ := by ring
 ```
-<sub>`frag:eef27944` · L373–389 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`swap`](11-swap.md#frag-88fc0532), [`height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`eventually_exists_norm_omega_le_mul_height_pow`](05-eventually_exists_norm_omega_le_mul_height_pow.md#frag-285e6fe8), [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8)</sub>
+<sub>`frag:eef27944` · L373–389 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`swap`](11-swap.md#frag-88fc0532), [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`eventually_exists_norm_omega_le_mul_height_pow`](05-eventually_exists_norm_omega_le_mul_height_pow.md#frag-285e6fe8), [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

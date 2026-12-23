@@ -37,6 +37,7 @@ content_hash: e04f334aa747
 
 **Depends on:**
 - [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`heckePolyEval`](../SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-08554c08) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`New.heckePolyCoeff`](../../../General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-7d1ff0c9) · `src/Lib/General/Combinatorics.lean`
 - [`card_ResField`](../../../Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -62,7 +63,7 @@ lemma heckePolyEval_sum_finrank_eq (y : Submodule (ResField w) (n → ResField w
         Module.finrank (ResField w) U = i}, y U) X =
       ∑ U : Submodule (ResField w) (n → ResField w), heckePolyCoeff X U • y U := by
 ```
-<sub>`frag:79fdd5a7` · L103–109 · uses [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`heckePolyEval`](../SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-08554c08), [`New.heckePolyCoeff`](../../../General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-7d1ff0c9)</sub>
+<sub>`frag:79fdd5a7` · L103–109 · uses [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`heckePolyEval`](../SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-08554c08), [`New.heckePolyCoeff`](../../../General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-7d1ff0c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +90,7 @@ TODO(agent): one line saying what this block is.
   refine sum_congr rfl fun i _ ↦ sum_congr rfl fun U hU ↦ ?_
   rw [heckePolyCoeff, (mem_filter.mp hU).right, card_ResField]
 ```
-<sub>`frag:9b9bf434` · L111–117 · uses [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`heckePolyEval`](../SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-08554c08), [`New.heckePolyCoeff`](../../../General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-7d1ff0c9), [`card_ResField`](../../../Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793)</sub>
+<sub>`frag:9b9bf434` · L111–117 · uses [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`heckePolyEval`](../SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-08554c08), [`New.heckePolyCoeff`](../../../General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-7d1ff0c9), [`card_ResField`](../../../Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

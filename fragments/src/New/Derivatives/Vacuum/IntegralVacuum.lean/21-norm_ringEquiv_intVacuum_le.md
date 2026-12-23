@@ -39,7 +39,9 @@ content_hash: 31d465bc5ac0
 **Depends on:**
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`intVacuum`](18-intVacuum-and-2-more.md#frag-e0079d18)
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finVec`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`vacuumBoundConst`](14-vacuumBoundConst.md#frag-cd79cb7c)
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
@@ -68,7 +70,7 @@ lemma norm_ringEquiv_intVacuum_le {x : n → 𝔸f (P.E s)} (σ : ℂ ≃+* ℂ)
   obtain ⟨σ', hσ'⟩ := P.exists_algEquiv_norm_eq σ
   exact (hσ' _).trans_le (norm_gal_intVacuum_le σ')
 ```
-<sub>`frag:4c5bf4b9` · L430–437 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`intVacuum`](18-intVacuum-and-2-more.md#frag-e0079d18), [`finVec`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`vacuumBoundConst`](14-vacuumBoundConst.md#frag-cd79cb7c), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`exists_algEquiv_norm_eq`](20-exists_algEquiv_norm_eq.md#frag-a53705de), [`norm_gal_intVacuum_le`](19-vacuumScale_ne_zero-and-3-more.md#frag-bebd326a)</sub>
+<sub>`frag:4c5bf4b9` · L430–437 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`intVacuum`](18-intVacuum-and-2-more.md#frag-e0079d18), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`finVec`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`vacuumBoundConst`](14-vacuumBoundConst.md#frag-cd79cb7c), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

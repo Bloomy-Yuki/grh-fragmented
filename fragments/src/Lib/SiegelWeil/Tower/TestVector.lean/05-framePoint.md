@@ -37,6 +37,9 @@ content_hash: aad67d2ecf08
 
 **Depends on:**
 - [`IsAdapted`](../../../Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../../../Weil/MixedModel/Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3) · `src/Lib/Weil/MixedModel/Slices.lean`
 
 **Used by:**
@@ -68,7 +71,7 @@ def framePoint (h : D.IsAdapted 1 b) (a : InfinitePlace E × r → ℂ) (z : Inf
     (c : InfinitePlace E × r → ℂ) : InfinitePlace E × n → ℂ :=
   h.mixedModel.L *ᵥ a + h.mixedModel.I *ᵥ z + h.mixedModel.K *ᵥ c
 ```
-<sub>`frag:079e6685` · L90–94 · uses [`IsAdapted`](../../../Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../../../Weil/MixedModel/Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3)</sub>
+<sub>`frag:079e6685` · L90–94 · uses [`IsAdapted`](../../../Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../../../Weil/MixedModel/Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

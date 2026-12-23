@@ -37,6 +37,8 @@ content_hash: 025f69ad84f8
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`piNPlaces`](../../Objects/Columns.lean/28-piNPlaces.md#frag-83b44058) · `src/New/UpperBound/Objects/Columns.lean`
@@ -65,7 +67,7 @@ lemma notMem_Q_of_mem_piNPlaces (ϑ : D.TameChar) {w : FinPlace D.E}
   obtain ⟨-, -, hN⟩ := D.normQ_mem_and_notMem_of_mem_Q ϑ (.inl hQ)
   exact hN ((D.isSplitLevel_piNPlaces.natCast_mem_iff w).2 hw)
 ```
-<sub>`frag:2aa15715` · L1116–1122 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`piNPlaces`](../../Objects/Columns.lean/28-piNPlaces.md#frag-83b44058), [`normQ_mem_and_notMem_of_mem_Q`](../../Objects/Rows.lean/04-normQ_mem_and_notMem_of_mem_Q.md#frag-998c1cb7), [`isSplitLevel_piNPlaces`](../../Objects/Columns.lean/30-isSplitLevel_piNPlaces.md#frag-bd5febb1)</sub>
+<sub>`frag:2aa15715` · L1116–1122 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`piNPlaces`](../../Objects/Columns.lean/28-piNPlaces.md#frag-83b44058), [`normQ_mem_and_notMem_of_mem_Q`](../../Objects/Rows.lean/04-normQ_mem_and_notMem_of_mem_Q.md#frag-998c1cb7), [`isSplitLevel_piNPlaces`](../../Objects/Columns.lean/30-isSplitLevel_piNPlaces.md#frag-bd5febb1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

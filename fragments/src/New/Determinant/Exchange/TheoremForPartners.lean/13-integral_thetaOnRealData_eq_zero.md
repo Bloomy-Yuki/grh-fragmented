@@ -61,6 +61,7 @@ content_hash: 6abea1653a4c
 - [`Space.quotMeasure`](../../../../Lib/Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`realCoordSum`](../../../../Lib/Weil/Fock/Basic.lean/17-realCoordSum.md#frag-a9794400) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realSigns_comp_split`](../../../../Lib/Weil/Construction/ProductsAndTransport.lean/05-realSigns_comp_split.md#frag-ea56b89b) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
+- [`vacVector`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e) · `src/Lib/Weil/Fock/Basic.lean`
 - [`fockMoment`](../../../../Lib/Weil/Fock/WeightedNorms.lean/02-fockMoment.md#frag-6dab8915) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`Rep`](../../../../Lib/Weil/Construction/HeisenbergModel.lean/03-Rep.md#frag-1119c5ba) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`fockMoment_smul`](../../../../Lib/Weil/Fock/WeightedNorms.lean/03-integrable_fockVector-and-4-more.md#frag-1233f282) · `src/Lib/Weil/Fock/WeightedNorms.lean`
@@ -70,6 +71,8 @@ content_hash: 6abea1653a4c
 - [`lintegral_fockMoment_smul_le`](../../../../Lib/Weil/Fock/WeightedNorms.lean/11-lintegral_fockMoment_smul_le.md#frag-dae36b03) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`isSchwartzVector_integral`](../../../../Lib/Weil/Fock/WeightedNorms.lean/10-isSchwartzVector_integral.md#frag-d51a5964) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`realBoxProd`](../../../../Lib/Weil/Fock/Basic.lean/30-realBoxProd.md#frag-3e8ce089) · `src/Lib/Weil/Fock/Basic.lean`
+- [`OrthogonalSum.heisenbergOp_tmul`](../../../../Lib/Weil/Construction/WeilOperators.lean/31-OrthogonalSum.heisenbergOp_tmul-and-1-more.md#frag-a206826a) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`OrthogonalSum.tmul_vacElem`](../../../../Lib/Weil/Construction/WeilOperators.lean/30-OrthogonalSum.tmul_vacElem.md#frag-a6e87acd) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`pairWeil`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`integrated`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -219,7 +222,7 @@ TODO(agent): one line saying what this block is.
     _ = ∫ u, L (w u • F u) ∂normalizedVolume _ := by simp only [h_product, map_smul]
     _ = L (∫ u, w u • F u ∂normalizedVolume _) := L.integral_comp_comm h_integrable
 ```
-<sub>`frag:4d22b69d` · L450–496 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`rankTwist`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`namedVector`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-2a9f30c1), [`stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-aa8be911), [`semilocalChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/16-semilocalChar.md#frag-78573179), [`SplitTameChar.readsAt`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/12-SplitTameChar.readsAt.md#frag-1d478c15) +22 more</sub>
+<sub>`frag:4d22b69d` · L450–496 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`rankTwist`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`namedVector`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-2a9f30c1), [`stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-aa8be911), [`semilocalChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/16-semilocalChar.md#frag-78573179), [`SplitTameChar.readsAt`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/12-SplitTameChar.readsAt.md#frag-1d478c15) +25 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

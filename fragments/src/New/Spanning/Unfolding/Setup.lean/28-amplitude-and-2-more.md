@@ -37,10 +37,13 @@ content_hash: be5ad8700bd1
 
 **Depends on:**
 - [`Classes`, `G`, `BesselCoord`, `ResidueGL`](03-M-and-9-more.md#frag-3f23a102)
+- [`Filling`](02-Filling.md#frag-3ff070d0)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`classCutoff`](26-classCutoff.md#frag-ba711383)
 - [`ratToInf`](12-latticeBasis-and-9-more.md#frag-eca86254)
 - [`besselKernel`](17-besselFn-and-3-more.md#frag-3b23b64f)
+- [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76) · `src/New/Spanning/Bessel/Basic.lean`
 - [`termsOver`](13-translateByClassReps-and-5-more.md#frag-2f104f56)
 
 **Used by:**
@@ -118,7 +121,7 @@ def amplitude (c c' : S.Classes) (γ : S.G E) : EuclideanSpace ℂ (S.BesselCoor
   ∫ y : InfinitePlace E → 𝔰.G₁,
     (S.classCutoff c y * S.classCutoff c' ((S.ratToInf γ)⁻¹ * y)).toReal • S.besselKernel side γ y
 ```
-<sub>`frag:98704a8b` · L748–752 · uses [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`G`](03-M-and-9-more.md#frag-60ce0a29), [`BesselCoord`](03-M-and-9-more.md#frag-55f320d9), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`classCutoff`](26-classCutoff.md#frag-ba711383), [`ratToInf`](12-latticeBasis-and-9-more.md#frag-eca86254), [`besselKernel`](17-besselFn-and-3-more.md#frag-3b23b64f)</sub>
+<sub>`frag:98704a8b` · L748–752 · uses [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](03-M-and-9-more.md#frag-60ce0a29), [`BesselCoord`](03-M-and-9-more.md#frag-55f320d9), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`classCutoff`](26-classCutoff.md#frag-ba711383), [`ratToInf`](12-latticeBasis-and-9-more.md#frag-eca86254) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -143,7 +146,7 @@ def amplitudeMajorant (c c' : S.Classes) (γ : S.G E) : ENNReal :=
   ∫⁻ y : InfinitePlace E → 𝔰.G₁,
     S.classCutoff c y * S.classCutoff c' ((S.ratToInf γ)⁻¹ * y) * ‖S.besselKernel side γ y‖ₑ
 ```
-<sub>`frag:c32711a0` · L755–759 · uses [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`G`](03-M-and-9-more.md#frag-60ce0a29), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`classCutoff`](26-classCutoff.md#frag-ba711383), [`ratToInf`](12-latticeBasis-and-9-more.md#frag-eca86254), [`besselKernel`](17-besselFn-and-3-more.md#frag-3b23b64f)</sub>
+<sub>`frag:c32711a0` · L755–759 · uses [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](03-M-and-9-more.md#frag-60ce0a29), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`classCutoff`](26-classCutoff.md#frag-ba711383), [`ratToInf`](12-latticeBasis-and-9-more.md#frag-eca86254), [`besselKernel`](17-besselFn-and-3-more.md#frag-3b23b64f) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -167,7 +170,7 @@ def amplitudeSum (T : Set (S.G E)) (c : S.Classes) (s : S.ResidueGL) (c' : S.Cla
     EuclideanSpace ℂ (S.BesselCoord × S.BesselCoord) :=
   ∑' γ : ↥(T ∩ S.termsOver c s c'), S.amplitude side c c' γ
 ```
-<sub>`frag:343e4044` · L762–765 · uses [`G`](03-M-and-9-more.md#frag-60ce0a29), [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](03-M-and-9-more.md#frag-23a67383), [`BesselCoord`](03-M-and-9-more.md#frag-55f320d9), [`termsOver`](13-translateByClassReps-and-5-more.md#frag-2f104f56), [`amplitude`](#frag-98704a8b)</sub>
+<sub>`frag:343e4044` · L762–765 · uses [`G`](03-M-and-9-more.md#frag-60ce0a29), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](03-M-and-9-more.md#frag-23a67383), [`BesselCoord`](03-M-and-9-more.md#frag-55f320d9), [`termsOver`](13-translateByClassReps-and-5-more.md#frag-2f104f56), [`amplitude`](#frag-98704a8b) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

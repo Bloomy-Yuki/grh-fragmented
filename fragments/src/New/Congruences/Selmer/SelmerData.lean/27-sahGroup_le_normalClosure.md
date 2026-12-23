@@ -39,12 +39,12 @@ content_hash: 52ee8a2318f3
 **Depends on:**
 - [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c)
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`sahGroup`](22-sahGroup.md#frag-60a48b98)
 - [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`idOrConjInv_mem_inertiaAbove`](../AuxiliaryPrimes.lean/15-idOrConjInv_mem_inertiaAbove.md#frag-3063c59f) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
-- [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`sahGroup_le`](23-commutator_-_mem-and-2-more.md#frag-c84814ae)
 
 **Used by:**
@@ -68,7 +68,7 @@ lemma sahGroup_le_normalClosure {T : SelmerDatum ℓ S₀ g₀ O n} {R : Set (Fi
     (hR : ∀ v ∈ T.places, v ∉ placesDividing E ℓ → v ∈ R ∧ star v ∈ R) :
     T.sahGroup ≤ normalClosure (inertiaAbove R) := by
 ```
-<sub>`frag:f934f7ec` · L564–570 · uses [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`sahGroup`](22-sahGroup.md#frag-60a48b98), [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb)</sub>
+<sub>`frag:f934f7ec` · L564–570 · uses [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`sahGroup`](22-sahGroup.md#frag-60a48b98), [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

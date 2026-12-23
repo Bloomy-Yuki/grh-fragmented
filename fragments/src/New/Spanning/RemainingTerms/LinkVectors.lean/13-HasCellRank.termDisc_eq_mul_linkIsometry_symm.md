@@ -38,9 +38,11 @@ content_hash: bb392e178dc0
 
 **Depends on:**
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`, `frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`leadingMinor`, `frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`linkIsometry`](../../Unfolding/Link.lean/37-linkIsometry.md#frag-b2e98c85) · `src/New/Spanning/Unfolding/Link.lean`
 - [`Shape.MiddleIndex`, `Shape.top`, `Shape.indexX₀`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HasCellRank.exists_linkIsometry_symm_eq_smul`](12-HasCellRank.exists_linkIsometry_symm_eq_smul.md#frag-bcd25024)
@@ -76,7 +78,7 @@ lemma HasCellRank.termDisc_eq_mul_linkIsometry_symm (hγ : S.HasCellRank j γ) :
         (1 - star ((linkIsometry γ).symm (Pi.single (inr ()) 1) (inr ())) *
           (linkIsometry γ).symm (Pi.single (inr ()) 1) (inr ())) := by
 ```
-<sub>`frag:3c66a7f8` · L279–288 · uses [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`linkIsometry`](../../Unfolding/Link.lean/37-linkIsometry.md#frag-b2e98c85)</sub>
+<sub>`frag:3c66a7f8` · L279–288 · uses [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`linkIsometry`](../../Unfolding/Link.lean/37-linkIsometry.md#frag-b2e98c85)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +129,7 @@ TODO(agent): one line saying what this block is.
     rw [h_coord, h_minor, termDisc, frameDisc, star_mul', star_neg, star_div₀, star_natCast]
     field_simp [star_ne_zero.2 hδ]
 ```
-<sub>`frag:c7c82cbc` · L290–320 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`linkIsometry`](../../Unfolding/Link.lean/37-linkIsometry.md#frag-b2e98c85), [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`HasCellRank.exists_linkIsometry_symm_eq_smul`](12-HasCellRank.exists_linkIsometry_symm_eq_smul.md#frag-bcd25024), [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a), [`dotProduct_positiveGram_mulVec_linkIsometry`](../../Unfolding/Link.lean/39-dotProduct_positiveGram_mulVec_linkIsometry.md#frag-88d92081), [`dotProduct_positiveGram_mulVec_eq_sum_add`](../../Unfolding/Link.lean/21-dotProduct_positiveGram_mulVec_eq_sum_add-and-1-more.md#frag-3213713e), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851) +8 more</sub>
+<sub>`frag:c7c82cbc` · L290–320 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`linkIsometry`](../../Unfolding/Link.lean/37-linkIsometry.md#frag-b2e98c85), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`HasCellRank.exists_linkIsometry_symm_eq_smul`](12-HasCellRank.exists_linkIsometry_symm_eq_smul.md#frag-bcd25024), [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

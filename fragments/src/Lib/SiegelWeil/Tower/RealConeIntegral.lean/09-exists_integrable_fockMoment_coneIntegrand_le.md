@@ -42,6 +42,8 @@ content_hash: 7732c0893538
 - [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`fockMoment`](../../../Weil/Fock/WeightedNorms.lean/02-fockMoment.md#frag-6dab8915) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`coneIntegrand`](04-coneIntegrand-and-2-more.md#frag-0faa9994)
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`exists_prod_norm_sq_rpow_le`](06-exists_prod_norm_sq_rpow_le.md#frag-7c296d59)
 - [`exists_fockMoment_lineTermReal_le`](07-exists_fockMoment_lineTermReal_le.md#frag-7b426b07)
 - [`integrable_prod_inv_one_add_log_sq`](../PrincipalIdeles.lean/05-integrable_prod_inv_one_add_log_sq.md#frag-67a279ed) · `src/Lib/SiegelWeil/Tower/PrincipalIdeles.lean`
@@ -50,11 +52,11 @@ content_hash: 7732c0893538
 - [`homSigns`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`pairHomInf`](../../../Weil/DualPair/WeilAction.lean/17-pairHomInf.md#frag-a1f8e9e6) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`GInf`, `G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`vacVector`, `realWeil`](../../../Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realMultiplier`](../../../Weil/Fock/Basic.lean/09-realMultiplier.md#frag-908ff84c) · `src/Lib/Weil/Fock/Basic.lean`
 - [`isSchwartzVector_vacVector`](../../../Weil/Fock/WeightedNorms.lean/08-isSchwartzVector_vacVector.md#frag-ebba93ca) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`New.DiscreteSeries.integrable_of_compactSpace`](../../../General/Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-215396b9) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`lineTermReal`](../../../Weil/MixedModel/Slices.lean/10-lineTermReal.md#frag-25f5f9b8) · `src/Lib/Weil/MixedModel/Slices.lean`
-- [`realWeil`](../../../Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-43bbac1f) · `src/Lib/Weil/Fock/Basic.lean`
 - [`fockMoment_coneIntegrand`](08-fockMoment_coneIntegrand.md#frag-6e0d396b)
 - [`fockMoment_realWeil_le`](../../../Weil/Fock/WeightedNorms.lean/20-fockMoment_realWeil_le.md#frag-86354491) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 
@@ -85,7 +87,7 @@ lemma exists_integrable_fockMoment_coneIntegrand_le (β : Bool) {z : ℝ} (hz : 
       ∀ p : maxCompact E t' × (InfinitePlace E → ℂ)ˣ,
         fockMoment N (coneIntegrand A X μ β z v p) ≤ ‖φ p‖ₑ := by
 ```
-<sub>`frag:6646e16a` · L181–192 · uses [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`_root_.New.Exchange.IsSchwartzVector`](../../../Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`fockMoment`](../../../Weil/Fock/WeightedNorms.lean/02-fockMoment.md#frag-6dab8915), [`coneIntegrand`](04-coneIntegrand-and-2-more.md#frag-0faa9994)</sub>
+<sub>`frag:6646e16a` · L181–192 · uses [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`_root_.New.Exchange.IsSchwartzVector`](../../../Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`fockMoment`](../../../Weil/Fock/WeightedNorms.lean/02-fockMoment.md#frag-6dab8915), [`coneIntegrand`](04-coneIntegrand-and-2-more.md#frag-0faa9994), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -139,7 +141,7 @@ TODO(agent): one line saying what this block is.
     _ ≤ K k * ‖L a‖ₑ := by grw [fockMoment_realWeil_le]
     _ = ‖(K k).toReal * L a‖ₑ := by rw [enorm_mul (K k).toReal, enorm_toReal (hK k)]
 ```
-<sub>`frag:445aa353` · L194–227 · uses [`exists_prod_norm_sq_rpow_le`](06-exists_prod_norm_sq_rpow_le.md#frag-7c296d59), [`exists_fockMoment_lineTermReal_le`](07-exists_fockMoment_lineTermReal_le.md#frag-7b426b07), [`integrable_prod_inv_one_add_log_sq`](../PrincipalIdeles.lean/05-integrable_prod_inv_one_add_log_sq.md#frag-67a279ed), [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`realSigns`](../../../Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`pairHomInf`](../../../Weil/DualPair/WeilAction.lean/17-pairHomInf.md#frag-a1f8e9e6) +12 more</sub>
+<sub>`frag:445aa353` · L194–227 · uses [`exists_prod_norm_sq_rpow_le`](06-exists_prod_norm_sq_rpow_le.md#frag-7c296d59), [`exists_fockMoment_lineTermReal_le`](07-exists_fockMoment_lineTermReal_le.md#frag-7b426b07), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`integrable_prod_inv_one_add_log_sq`](../PrincipalIdeles.lean/05-integrable_prod_inv_one_add_log_sq.md#frag-67a279ed), [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`realSigns`](../../../Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

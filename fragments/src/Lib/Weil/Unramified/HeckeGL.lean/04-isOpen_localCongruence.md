@@ -37,6 +37,7 @@ content_hash: b2989bc7c2f5
 
 **Depends on:**
 - [`localCongruence`](02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf)
+- [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2) · `src/Lib/General/Topology.lean`
 - [`isOpen_congruenceGL`](../../../Adelic/Unitary/Defs.lean/08-GL_ext_evalAt-and-4-more.md#frag-4ef17312) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`v_uniformizer`](../../../Adelic/Adeles/Basic.lean/07-v_uniformizer.md#frag-918d1e87) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -60,7 +61,7 @@ TODO(agent): one line saying what this block is.
 /-- The congruence subgroups `New.localCongruence` n w m are open in GL_n(E_w). -/
 lemma isOpen_localCongruence {m : ℕ} : (localCongruence n w m).IsOpen := by
 ```
-<sub>`frag:28a3c2e6` · L104–105 · uses [`localCongruence`](02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf)</sub>
+<sub>`frag:28a3c2e6` · L104–105 · uses [`localCongruence`](02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf), [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

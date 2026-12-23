@@ -38,6 +38,7 @@ content_hash: 7ee610c6c7de
 
 **Depends on:**
 - [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`LatticeSplitsAt`](02-LatticeSplitsAt.md#frag-9a76bd48)
@@ -73,7 +74,7 @@ lemma LatticeSplitsAt.idem_smul_sub_stringProj_mem {Y : Grading V N X s} {w : Fi
   rw [smul_sub]
   exact sub_mem ((V.lattice x).smul_mem ⟨_, idem_mem_Ô _⟩ hy) (mem_latticeMinus.1 h_minus).1
 ```
-<sub>`frag:2a65e80f` · L88–98 · uses [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`LatticeSplitsAt`](02-LatticeSplitsAt.md#frag-9a76bd48), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`lattice`](../../../../Lib/Weil/Periods/PointLattice.lean/04-lattice-and-1-more.md#frag-35cc3b43), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`stringProj`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-25531d22) +4 more</sub>
+<sub>`frag:2a65e80f` · L88–98 · uses [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`LatticeSplitsAt`](02-LatticeSplitsAt.md#frag-9a76bd48), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`lattice`](../../../../Lib/Weil/Periods/PointLattice.lean/04-lattice-and-1-more.md#frag-35cc3b43), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

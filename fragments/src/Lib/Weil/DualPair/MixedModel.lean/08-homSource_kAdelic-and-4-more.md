@@ -43,6 +43,8 @@ content_hash: 811490b59b18
 **Depends on:**
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`homSource`](04-homSource.md#frag-d5fe1809)
+- [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`dualFrame`](02-dualFrame.md#frag-70a121db)
 - [`kAdelic`, `lAdelic`, `iAdelic`](../../MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -54,10 +56,18 @@ content_hash: 811490b59b18
 - [`homTarget`](05-homTarget.md#frag-f0a1b357)
 
 **Used by:**
+- [`New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub`](../../../SiegelWeil/Formula/WeilRange.lean/10-New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub.md#frag-4f7ad37b) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`zeroTerm_doubleDatum_rho`](../../../SiegelWeil/RallisInner/Doubling.lean/12-zeroTerm_doubleDatum_rho.md#frag-20c485ea) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`homSlice_rho`](12-homSlice_rho.md#frag-f862fb5b)
 - [`homSource_zeroTerm_pairWeil`](15-homSource_zeroTerm_pairWeil.md#frag-3a1a0d8d)
+- [`frameAt_homSource`, `homSlice_eq_adapted_slice`](../../MixedModel/AdaptedSplitting.lean/07-frameAt_homSource-and-1-more.md#frag-ca30e132) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
+- [`theta_sub_zeroTerm_rho_ratMap`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/07-theta_sub_zeroTerm_rho_ratMap.md#frag-3e6835ac) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 - [`homSlice_eq_slice`](10-homSlice_eq_slice-and-1-more.md#frag-a2437b5a)
+- [`zeroTerm_isometrySplitting`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/14-zeroTerm_isometrySplitting.md#frag-44266327) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`constTermAt_smul_k`](../../../SiegelWeil/Tower/ConstantTerm.lean/08-constTermAt_smul_k.md#frag-f43acc0e) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`homTarget_zeroTerm_pairWeil`](16-homTarget_zeroTerm_pairWeil.md#frag-17e7342c)
+- [`frameAt_homTarget`](../../MixedModel/TargetZeroTerm.lean/03-frameAt_homTarget.md#frag-c695a8fa) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
+- [`theta_zeroTerm_stdColDatum_eq_zero`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/13-theta_zeroTerm_stdColDatum_eq_zero.md#frag-68e6eea6) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 <!-- /frag:links -->
 
 <a id="frag-6950fa26"></a>
@@ -79,7 +89,7 @@ lemma homSource_kAdelic : (D.homSource T).kAdelic = ↑T.dualFrame⁻¹ ⊗ₖ D
   simp [kAdelic, hom, homSource, Matrix.mul_assoc, map_kronecker, map_J_inv, transpose_map, map_J,
     ← mul_kronecker_mul, ← transpose_mul, dualFrame, lCoord]
 ```
-<sub>`frag:6950fa26` · L163–171 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`homSource`](04-homSource.md#frag-d5fe1809), [`dualFrame`](02-dualFrame.md#frag-70a121db), [`kAdelic`](../../MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`New.map_kronecker`](../Kronecker.lean/04-New.map_kronecker.md#frag-3637ba3f), [`map_J_inv`](../../../Adelic/Unitary/GramMatrix.lean/05-map_J_inv.md#frag-20ee0a53), [`map_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-43c04ff2) +1 more</sub>
+<sub>`frag:6950fa26` · L163–171 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`homSource`](04-homSource.md#frag-d5fe1809), [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`dualFrame`](02-dualFrame.md#frag-70a121db), [`kAdelic`](../../MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`New.map_kronecker`](../Kronecker.lean/04-New.map_kronecker.md#frag-3637ba3f) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +114,7 @@ lemma homSource_lAdelic : (D.homSource T).lAdelic = ↑T.x⁻¹ ⊗ₖ D.kCoord�
   simp [lAdelic, hom, homSource, Matrix.mul_assoc, map_kronecker, transpose_map, map_J,
     ← mul_kronecker_mul, ← transpose_mul, kCoord]
 ```
-<sub>`frag:92c91e34` · L174–178 · uses [`homSource`](04-homSource.md#frag-d5fe1809), [`lAdelic`](../../MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`New.map_kronecker`](../Kronecker.lean/04-New.map_kronecker.md#frag-3637ba3f), [`map_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-43c04ff2), [`kCoord`](../../MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-e257ff78)</sub>
+<sub>`frag:92c91e34` · L174–178 · uses [`homSource`](04-homSource.md#frag-d5fe1809), [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`lAdelic`](../../MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`New.map_kronecker`](../Kronecker.lean/04-New.map_kronecker.md#frag-3637ba3f), [`map_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-43c04ff2), [`kCoord`](../../MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-e257ff78)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +137,7 @@ lemma homSource_iAdelic : (D.homSource T).iAdelic = 1 ⊗ₖ D.iCoordᵀ := by
   simp [iAdelic, ratMap, hom, homSource, Matrix.mul_assoc, map_kronecker, transpose_map, map_J_inv,
     map_J, ← mul_kronecker_mul, ← transpose_mul, iCoord]
 ```
-<sub>`frag:17df8cfc` · L181–183 · uses [`homSource`](04-homSource.md#frag-d5fe1809), [`iAdelic`](../../MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`New.map_kronecker`](../Kronecker.lean/04-New.map_kronecker.md#frag-3637ba3f), [`map_J_inv`](../../../Adelic/Unitary/GramMatrix.lean/05-map_J_inv.md#frag-20ee0a53), [`map_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-43c04ff2), [`iCoord`](../../MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-4e96bff2)</sub>
+<sub>`frag:17df8cfc` · L181–183 · uses [`homSource`](04-homSource.md#frag-d5fe1809), [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`iAdelic`](../../MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`New.map_kronecker`](../Kronecker.lean/04-New.map_kronecker.md#frag-3637ba3f), [`map_J_inv`](../../../Adelic/Unitary/GramMatrix.lean/05-map_J_inv.md#frag-20ee0a53) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -150,7 +160,7 @@ lemma homTarget_kAdelic : (D.homTarget T).kAdelic = D.kAdelic ⊗ₖ T.dualFrame
   simp [kAdelic, hom, homTarget, map_kronecker, transpose_map, map_J, ← mul_kronecker_mul,
     ← transpose_mul, dualFrame]
 ```
-<sub>`frag:cb06baa2` · L186–188 · uses [`homTarget`](05-homTarget.md#frag-f0a1b357), [`kAdelic`](../../MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`New.map_kronecker`](../Kronecker.lean/04-New.map_kronecker.md#frag-3637ba3f), [`map_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-43c04ff2), [`dualFrame`](02-dualFrame.md#frag-70a121db)</sub>
+<sub>`frag:cb06baa2` · L186–188 · uses [`homTarget`](05-homTarget.md#frag-f0a1b357), [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`kAdelic`](../../MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`New.map_kronecker`](../Kronecker.lean/04-New.map_kronecker.md#frag-3637ba3f), [`map_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-43c04ff2), [`dualFrame`](02-dualFrame.md#frag-70a121db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -174,7 +184,7 @@ lemma homTarget_iAdelic : (D.homTarget T).iAdelic = D.iAdelic ⊗ₖ 1 := by
 
 end
 ```
-<sub>`frag:ee3ac2dc` · L191–194 · uses [`homTarget`](05-homTarget.md#frag-f0a1b357), [`iAdelic`](../../MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`New.map_kronecker`](../Kronecker.lean/04-New.map_kronecker.md#frag-3637ba3f)</sub>
+<sub>`frag:ee3ac2dc` · L191–194 · uses [`homTarget`](05-homTarget.md#frag-f0a1b357), [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`iAdelic`](../../MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`New.map_kronecker`](../Kronecker.lean/04-New.map_kronecker.md#frag-3637ba3f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

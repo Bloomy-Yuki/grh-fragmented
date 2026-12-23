@@ -39,6 +39,7 @@ content_hash: b89af32e48b1
 **Depends on:**
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`dvd_of_dvd_prime_pow_mul`](../../PeriodRings/CrystallineRings.lean/30-dvd_of_dvd_prime_pow_mul.md#frag-3904740b) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`Ainf.prime_p`](../../PeriodRings/Ainf.lean/58-tau_dvd_of_theta_frobEnd-and-1-more.md#frag-bbbbe592) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
 - [`dvd_dotProduct_of_spanning`](25-dvd_dotProduct_of_spanning.md#frag-e7048d11)
@@ -60,7 +61,7 @@ private lemma dvd_dotProduct_of_dvd_dotProduct_pow_smul {δ : Ainf} (hδ : ¬(p 
   rw [dotProduct_smul, nsmul_eq_mul, Nat.cast_pow] at h_dvd
   exact dvd_of_dvd_prime_pow_mul prime_p hδ h_dvd
 ```
-<sub>`frag:275ce2c1` · L583–588 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`dvd_of_dvd_prime_pow_mul`](../../PeriodRings/CrystallineRings.lean/30-dvd_of_dvd_prime_pow_mul.md#frag-3904740b)</sub>
+<sub>`frag:275ce2c1` · L583–588 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`dvd_of_dvd_prime_pow_mul`](../../PeriodRings/CrystallineRings.lean/30-dvd_of_dvd_prime_pow_mul.md#frag-3904740b), [`Ainf.prime_p`](../../PeriodRings/Ainf.lean/58-tau_dvd_of_theta_frobEnd-and-1-more.md#frag-bbbbe592)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

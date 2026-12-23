@@ -37,7 +37,7 @@ content_hash: 8b10ed598ee0
 
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`coe_star_ringOfIntegers`](../../../../Lib/Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-6db8cb94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`charOnPlaces`](../GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
@@ -93,7 +93,7 @@ at `-ϖ⁻¹` times `adeleOfLocal T x`, the extension of `x` by zero. Here `ϖ =
 lemma charOnPlaces_apply_eq_ψf (x : LocProd T) :
     S.charOnPlaces T x = (ψf E ((-S.deltaE.val⁻¹ : E) * adeleOfLocal T x) : ℂ) := rfl
 ```
-<sub>`frag:38db4334` · L542–546 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`charOnPlaces`](../GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176), [`ψf`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d), [`adeleOfLocal`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/04-adeleOfLocal.md#frag-d5624d68)</sub>
+<sub>`frag:38db4334` · L542–546 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`charOnPlaces`](../GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176), [`ψf`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d), [`adeleOfLocal`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/04-adeleOfLocal.md#frag-d5624d68)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

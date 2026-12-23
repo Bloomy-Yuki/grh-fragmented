@@ -49,6 +49,7 @@ content_hash: b72fc9cda387
 - [`comp_homeomorph`](../../../General/Measure/FibreMeasure.lean/09-comp_homeomorph.md#frag-c86ba419) · `src/Lib/General/Measure/FibreMeasure.lean`
 - [`LeGramFibre.append`](12-LeGramFibre.append.md#frag-00c932b2)
 - [`measurePreserving_toCol`](../GramCoordinates.lean/07-toCol_apply-and-1-more.md#frag-aff60c22) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
+- [`map`](../../../General/Measure/FibreMeasure.lean/12-map.md#frag-e230a6da) · `src/Lib/General/Measure/FibreMeasure.lean`
 
 **Used by:**
 - [`LeGramFibre.insert`](16-LeGramFibre.insert.md#frag-8dab24d0)
@@ -118,7 +119,7 @@ TODO(agent): one line saying what this block is.
   simpa (disch := fun_prop) only [(measurePreserving_toCol ι ℂ).map_eq, Measure.map_map, h_col,
     Function.comp_def] using h_moved.map (by fun_prop) (by fun_prop) (by fun_prop)
 ```
-<sub>`frag:e180a52f` · L325–345 · uses [`toCol`](../GramCoordinates.lean/06-toCol.md#frag-7c72c346), [`toCorner`](../GramCoordinates.lean/08-toCorner.md#frag-ef875fd3), [`gramCoords`](../GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-23b0e3b3), [`IsHermitianInvolution`](../../../General/LinearAlgebra/HermitianMatrices.lean/14-IsHermitianInvolution-and-2-more.md#frag-1992e3b3), [`toCorner_apply`](../GramCoordinates.lean/09-toCorner_apply-and-1-more.md#frag-6d528b35), [`skewCoords`](../../../General/LinearAlgebra/HermitianMatrices.lean/17-skewCoords.md#frag-37f8fd77), [`LeFibreMeasure`](../../../General/Measure/FibreMeasure.lean/04-LeFibreMeasure.md#frag-6ec2c5a8), [`comp_homeomorph`](../../../General/Measure/FibreMeasure.lean/09-comp_homeomorph.md#frag-c86ba419) +3 more</sub>
+<sub>`frag:e180a52f` · L325–345 · uses [`toCol`](../GramCoordinates.lean/06-toCol.md#frag-7c72c346), [`toCorner`](../GramCoordinates.lean/08-toCorner.md#frag-ef875fd3), [`gramCoords`](../GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-23b0e3b3), [`IsHermitianInvolution`](../../../General/LinearAlgebra/HermitianMatrices.lean/14-IsHermitianInvolution-and-2-more.md#frag-1992e3b3), [`toCorner_apply`](../GramCoordinates.lean/09-toCorner_apply-and-1-more.md#frag-6d528b35), [`skewCoords`](../../../General/LinearAlgebra/HermitianMatrices.lean/17-skewCoords.md#frag-37f8fd77), [`LeFibreMeasure`](../../../General/Measure/FibreMeasure.lean/04-LeFibreMeasure.md#frag-6ec2c5a8), [`comp_homeomorph`](../../../General/Measure/FibreMeasure.lean/09-comp_homeomorph.md#frag-c86ba419) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

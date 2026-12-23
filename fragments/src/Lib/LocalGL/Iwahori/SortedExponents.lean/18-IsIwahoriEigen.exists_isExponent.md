@@ -53,6 +53,7 @@ content_hash: 522160e1d708
 
 **Used by:**
 - [`IsIwahoriEigen.exists_hasHeckePolyAt`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/05-IsIwahoriEigen.exists_hasHeckePolyAt.md#frag-c1fb0bae) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`exists_sorted_isIwahoriEigen_of_diagGL_smul`](19-exists_sorted_isIwahoriEigen_of_diagGL_smul.md#frag-1df567ba)
 <!-- /frag:links -->
 
 <a id="frag-fdec9961"></a>

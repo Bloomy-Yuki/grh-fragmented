@@ -38,10 +38,11 @@ content_hash: b021302a5da9
 
 **Depends on:**
 - [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`skewPart`](../../../General/Measure/QuadricDisintegration.lean/04-skewPart-and-4-more.md#frag-68df0977) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Shape.Form.splitGram`, `eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`inclMatrix_val_mulVec`](../FloorGroups.lean/26-splitGram_col-and-4-more.md#frag-9b0b168c) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`star_dotProduct_mulVec_comm`](../../../Adelic/Witt/WittTheorem.lean/03-star_dotProduct_mulVec_comm.md#frag-b2039605) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
@@ -76,7 +77,7 @@ lemma heisenbergElem_mul :
               (element * star (inclMatrix A (↑) *ᵥ q.1) ⬝ᵥ T.splitGram *ᵥ inclMatrix A (↑) *ᵥ
                 p.1)) := by
 ```
-<sub>`frag:75e2e437` · L158–171 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`skewPart`](../../../General/Measure/QuadricDisintegration.lean/04-skewPart-and-4-more.md#frag-68df0977), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c)</sub>
+<sub>`frag:75e2e437` · L158–171 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`skewPart`](../../../General/Measure/QuadricDisintegration.lean/04-skewPart-and-4-more.md#frag-68df0977), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +111,7 @@ TODO(agent): one line saying what this block is.
   rw [eq_sub_of_add_eq' (element_add_star (A := A))]
   module
 ```
-<sub>`frag:4eb38037` · L173–186 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`inclMatrix_val_mulVec`](../FloorGroups.lean/26-splitGram_col-and-4-more.md#frag-9b0b168c), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`star_dotProduct_mulVec_comm`](../../../Adelic/Witt/WittTheorem.lean/03-star_dotProduct_mulVec_comm.md#frag-b2039605), [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40)</sub>
+<sub>`frag:4eb38037` · L173–186 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`inclMatrix_val_mulVec`](../FloorGroups.lean/26-splitGram_col-and-4-more.md#frag-9b0b168c), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`star_dotProduct_mulVec_comm`](../../../Adelic/Witt/WittTheorem.lean/03-star_dotProduct_mulVec_comm.md#frag-b2039605) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

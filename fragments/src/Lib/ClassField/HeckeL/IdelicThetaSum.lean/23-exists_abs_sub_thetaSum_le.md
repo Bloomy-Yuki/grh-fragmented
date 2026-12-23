@@ -42,6 +42,7 @@ content_hash: bb2d4cedc8ad
 - [`exists_hasFundDomain`](../../../Adelic/Adeles/AdditiveCharacter.lean/20-exists_hasFundDomain.md#frag-c9eba73b) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`exists_abs_sub_thetaSum_le_mul_rpow`](22-exists_abs_sub_thetaSum_le_mul_rpow.md#frag-65ddf32c)
 - [`discreteTopology_principalIdeles`](17-principalIdelesToRange_injective-and-1-more.md#frag-6acb6a79)
+- [`HasFundDomain.isCovolOneLattice`](../../../Adelic/Adeles/AdditiveCharacter.lean/18-HasFundDomain.isCovolOneLattice.md#frag-d50a025d) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 
 **Used by:**
 - [`exists_analyticAt_one_mul_eulerProd`](../ContinuationAtOne.lean/26-exists_analyticAt_one_mul_eulerProd.md#frag-0bbab9b6) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
@@ -103,7 +104,7 @@ end IdelicThetaSum
 
 end
 ```
-<sub>`frag:5e9c8141` · L470–485 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`exists_hasFundDomain`](../../../Adelic/Adeles/AdditiveCharacter.lean/20-exists_hasFundDomain.md#frag-c9eba73b), [`exists_abs_sub_thetaSum_le_mul_rpow`](22-exists_abs_sub_thetaSum_le_mul_rpow.md#frag-65ddf32c), [`discreteTopology_principalIdeles`](17-principalIdelesToRange_injective-and-1-more.md#frag-6acb6a79)</sub>
+<sub>`frag:5e9c8141` · L470–485 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`exists_hasFundDomain`](../../../Adelic/Adeles/AdditiveCharacter.lean/20-exists_hasFundDomain.md#frag-c9eba73b), [`exists_abs_sub_thetaSum_le_mul_rpow`](22-exists_abs_sub_thetaSum_le_mul_rpow.md#frag-65ddf32c), [`discreteTopology_principalIdeles`](17-principalIdelesToRange_injective-and-1-more.md#frag-6acb6a79), [`HasFundDomain.isCovolOneLattice`](../../../Adelic/Adeles/AdditiveCharacter.lean/18-HasFundDomain.isCovolOneLattice.md#frag-d50a025d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

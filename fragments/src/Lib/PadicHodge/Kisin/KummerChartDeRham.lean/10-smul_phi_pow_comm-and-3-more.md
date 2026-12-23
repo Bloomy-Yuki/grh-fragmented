@@ -41,6 +41,8 @@ content_hash: 5cad57856fd1
 
 **Depends on:**
 - [`FrobGroup`, `FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`FrobGroup.phi_pow_smul`](../KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-e34223e0) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`zTau`](02-galMonoid-and-1-more.md#frag-466f4ff3)
 - [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -80,7 +82,7 @@ lemma smul_phi_pow_comm {X : Type*} [MulAction (FrobGroup Γ) X] (x : X) :
     (Commute.prod (.all _ _) (.one_right _)).pow_right a
   simp only [Submonoid.smul_def, smul_smul, h_comm.eq]
 ```
-<sub>`frag:30b96024` · L195–202 · uses [`FrobGroup`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3), [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc)</sub>
+<sub>`frag:30b96024` · L195–202 · uses [`FrobGroup`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ TODO(agent): one line saying what this block is.
 /-- The coordinate z is a Teichmüller lift, so φ^a z = z^(p^a). -/
 lemma phi_pow_smul_z : φ ^ a • k.z.val = k.z ^ p ^ a := by simp [phi_pow_smul, k.z_eq_teichmuller]
 ```
-<sub>`frag:79c41281` · L205–206 · uses [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`FrobGroup.phi_pow_smul`](../KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-e34223e0)</sub>
+<sub>`frag:79c41281` · L205–206 · uses [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`FrobGroup.phi_pow_smul`](../KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-e34223e0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +127,7 @@ lemma zTau_dvd_phi_pow_smul (a : ℕ) : k.zTau ∣ φ ^ a • k.zTau := by
   simp [k.z_eq_teichmuller, phi_pow_smul, mul_dvd_mul, tau, sub_one_dvd_pow_sub_one, zTau,
     NeZero.ne]
 ```
-<sub>`frag:8ef44e6c` · L209–211 · uses [`zTau`](02-galMonoid-and-1-more.md#frag-466f4ff3), [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`FrobGroup.phi_pow_smul`](../KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-e34223e0), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492)</sub>
+<sub>`frag:8ef44e6c` · L209–211 · uses [`zTau`](02-galMonoid-and-1-more.md#frag-466f4ff3), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`FrobGroup.phi_pow_smul`](../KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-e34223e0), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

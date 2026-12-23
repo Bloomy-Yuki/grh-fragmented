@@ -37,6 +37,7 @@ content_hash: 2c03f261fe9c
 
 **Depends on:**
 - [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`stdAddChar`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`ψf`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`wave`](../../../../Lib/General/Groups/BesselGroups.lean/05-wave.md#frag-4e47bdb4) · `src/Lib/General/Groups/BesselGroups.lean`
 
@@ -60,7 +61,7 @@ lemma coe_stdAddChar_apply {E : Type*} [Field E] [NumberField E] (x : 𝔸 E) :
     (New.stdAddChar E x : ℂ) = fourierChar (-∑ v : InfinitePlace E, 2 * (x.1 v).re) * ψf E x.2 :=
   Circle.coe_mul _ _
 ```
-<sub>`frag:d49c078a` · L244–249 · uses [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ψf`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d)</sub>
+<sub>`frag:d49c078a` · L244–249 · uses [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`stdAddChar`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801), [`ψf`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

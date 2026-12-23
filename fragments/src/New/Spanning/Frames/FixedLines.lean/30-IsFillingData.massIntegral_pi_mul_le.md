@@ -38,9 +38,14 @@ content_hash: 54db5f582728
 
 **Depends on:**
 - [`IsFillingData`](../../MainTerm/FillingLevel.lean/05-IsFillingData.md#frag-5a8c8e4c) · `src/New/Spanning/MainTerm/FillingLevel.lean`
-- [`placeFiber`](17-placeFiber-and-1-more.md#frag-3635648f)
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`placeFiber`](17-placeFiber-and-1-more.md#frag-3635648f)
 - [`PlaceData.massIntegral`](../BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-d167e6a4) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`toFibers`](20-toFibers.md#frag-bb827fa6)
 - [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f) · `src/New/Spanning/Frames/Levels.lean`
@@ -73,7 +78,7 @@ lemma IsFillingData.massIntegral_pi_mul_le (h : S.IsFillingData T F)
       F.massIntegral ((Subgroup.pi .univ W).comap (S.toFibers T blk)) *
         F.groupMeasure ((Subgroup.pi .univ Y).comap (S.toFibers T blk)) := by
 ```
-<sub>`frag:9e7a3f8e` · L804–816 · uses [`IsFillingData`](../../MainTerm/FillingLevel.lean/05-IsFillingData.md#frag-5a8c8e4c), [`placeFiber`](17-placeFiber-and-1-more.md#frag-3635648f), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`PlaceData.massIntegral`](../BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-d167e6a4), [`toFibers`](20-toFibers.md#frag-bb827fa6), [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f)</sub>
+<sub>`frag:9e7a3f8e` · L804–816 · uses [`IsFillingData`](../../MainTerm/FillingLevel.lean/05-IsFillingData.md#frag-5a8c8e4c), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +121,7 @@ TODO(agent): one line saying what this block is.
 
 end Measures
 ```
-<sub>`frag:0db973ad` · L818–840 · uses [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`placeFiber`](17-placeFiber-and-1-more.md#frag-3635648f), [`PlaceData.massIntegral`](../BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-d167e6a4), [`toFibers`](20-toFibers.md#frag-bb827fa6), [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f), [`IsFillingData.exists_massIntegral_pi_eq`](29-IsFillingData.exists_massIntegral_pi_eq.md#frag-7d8ea7d2)</sub>
+<sub>`frag:0db973ad` · L818–840 · uses [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`placeFiber`](17-placeFiber-and-1-more.md#frag-3635648f), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`PlaceData.massIntegral`](../BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-d167e6a4), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

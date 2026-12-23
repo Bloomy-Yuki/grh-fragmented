@@ -37,8 +37,8 @@ content_hash: c72575834bd5
 **Source:** [`src/New/Spanning/RemainingTerms/SiegelLemma.lean` L278–323](../../../../../../src/New/Spanning/RemainingTerms/SiegelLemma.lean#L278-L323) · **File overview:** [SiegelLemma.lean](README.md)
 
 **Depends on:**
-- [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`IsIntMatrix`, `submoduleIndex`, `intVectors`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`finAdeleMatrix`](02-finAdeleMatrix.md#frag-44a30aad)
@@ -88,7 +88,7 @@ lemma sublatticeDiscriminant_mul_index_sq_le (hLH : L * H = 1) (V : Submodule E 
       0 < sublatticeDiscriminant hLH V ∧
       1 ≤ sublatticeIndex hLH V Y K := by
 ```
-<sub>`frag:f467df30` · L278–295 · uses [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`finAdeleMatrix`](02-finAdeleMatrix.md#frag-44a30aad), [`sublatticeDiscriminant`](09-sublatticeDiscriminant-and-1-more.md#frag-49316d17), [`sublatticeIndex`](09-sublatticeDiscriminant-and-1-more.md#frag-b0326021), [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577)</sub>
+<sub>`frag:f467df30` · L278–295 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`finAdeleMatrix`](02-finAdeleMatrix.md#frag-44a30aad), [`sublatticeDiscriminant`](09-sublatticeDiscriminant-and-1-more.md#frag-49316d17), [`sublatticeIndex`](09-sublatticeDiscriminant-and-1-more.md#frag-b0326021), [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

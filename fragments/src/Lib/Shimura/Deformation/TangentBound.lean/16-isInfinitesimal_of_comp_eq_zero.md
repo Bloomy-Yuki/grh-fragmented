@@ -39,7 +39,9 @@ content_hash: 4871d2edf97d
 **Depends on:**
 - [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`sqZeroMap`](11-sqZeroMap.md#frag-35223d80)
-- [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`groupScheme`, `ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`toSqZeroSpec`](12-toSqZeroSpec.md#frag-11c207d5)
 - [`IsInfinitesimal`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-b5de6580) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
 - [`eq_zero_iff_factors_zero_section`](../../AbelianScheme/Basic.lean/21-eq_zero_iff_factors_zero_section.md#frag-e1d5397e) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
@@ -67,7 +69,7 @@ lemma isInfinitesimal_of_comp_eq_zero
   simp [IsInfinitesimal, ↓eq_zero_iff_factors_zero_section]
   tauto
 ```
-<sub>`frag:c6709ee0` · L532–539 · uses [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`sqZeroMap`](11-sqZeroMap.md#frag-35223d80), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`toSqZeroSpec`](12-toSqZeroSpec.md#frag-11c207d5), [`IsInfinitesimal`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-b5de6580), [`eq_zero_iff_factors_zero_section`](../../AbelianScheme/Basic.lean/21-eq_zero_iff_factors_zero_section.md#frag-e1d5397e)</sub>
+<sub>`frag:c6709ee0` · L532–539 · uses [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`sqZeroMap`](11-sqZeroMap.md#frag-35223d80), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`toSqZeroSpec`](12-toSqZeroSpec.md#frag-11c207d5), [`IsInfinitesimal`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-b5de6580) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

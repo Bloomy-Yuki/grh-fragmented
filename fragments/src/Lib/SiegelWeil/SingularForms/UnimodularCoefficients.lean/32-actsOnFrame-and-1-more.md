@@ -38,7 +38,13 @@ content_hash: 4b9d41360af0
 **Depends on:**
 - [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`kAdelic`, `iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`ActsOnFrame`](../../../Weil/MixedModel/IsotropicSplitting.lean/30-ActsOnFrame.md#frag-59ad676f) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`StraightPoint`](30-StraightPoint.md#frag-392c27f1)
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`comp_kAdelic`](../../../Weil/MixedModel/ZeroTerm.lean/07-slice_zero-and-5-more.md#frag-4d59cc26) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 
 **Used by:**
 - [`exists_centreCoeff_ne_zero`](33-exists_centreCoeff_ne_zero.md#frag-b8bcf520)
@@ -64,7 +70,7 @@ lemma actsOnFrame (hD : D.kAdelic = A.iAdelic * B.kAdelic) : D.ActsOnFrame P.blo
     simpa [comp_kAdelic, fromCols_ext_iff, fromCols_mul_fromBlocks, ← hD] using P.actsOnFrame_comp
   exact h_blocks.2
 ```
-<sub>`frag:65b6de1c` · L640–645 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`ActsOnFrame`](../../../Weil/MixedModel/IsotropicSplitting.lean/30-ActsOnFrame.md#frag-59ad676f)</sub>
+<sub>`frag:65b6de1c` · L640–645 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`ActsOnFrame`](../../../Weil/MixedModel/IsotropicSplitting.lean/30-ActsOnFrame.md#frag-59ad676f), [`StraightPoint`](30-StraightPoint.md#frag-392c27f1) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +93,7 @@ omit [WeilData E] in
 lemma isUnit_det (hD : D.kAdelic = A.iAdelic * B.kAdelic) : IsUnit P.γ.det :=
   P.γ.isUnit_iff_isUnit_det.1 (P.actsOnFrame hD).isUnit
 ```
-<sub>`frag:f02a5b1e` · L648–650 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`actsOnFrame`](#frag-65b6de1c)</sub>
+<sub>`frag:f02a5b1e` · L648–650 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`StraightPoint`](30-StraightPoint.md#frag-392c27f1), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

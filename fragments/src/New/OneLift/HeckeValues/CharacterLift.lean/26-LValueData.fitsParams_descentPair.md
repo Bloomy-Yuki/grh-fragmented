@@ -42,6 +42,7 @@ content_hash: 8adc6be73187
 - [`ParamsCorrespond`](../../../../Lib/Weil/Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-28f6232c) · `src/Lib/Weil/Lift.lean`
 - [`LValueData.isHCParam_zero`](25-LValueData.isHCParam_zero.md#frag-c9e05c81)
 - [`isLiftWeight`](09-isLiftWeight.md#frag-322bd1e4)
+- [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`detExp`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-e88664d9) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`descentPair_colsPlus_apply`](07-descentPair_colsPlus_apply.md#frag-7caad7e8)
 
@@ -51,6 +52,7 @@ content_hash: 8adc6be73187
 - [`LValueData.hasLiftHeckePolynomial_trivialLift`](../CharacterLiftNorm.lean/09-LValueData.hasLiftHeckePolynomial_trivialLift.md#frag-5419e0eb) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`LValueData.inner_thetaLift_constForm_self`](../CharacterLiftNorm.lean/22-LValueData.inner_thetaLift_constForm_self.md#frag-9ee465f1) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`LValueData.formAction_trivialLift`](../TwistedRatio.lean/14-LValueData.formAction_trivialLift.md#frag-972f3323) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
+- [`isTestForm_trivialLiftClassSum_pointForm`](../TwistedValueHeights.lean/14-isTestForm_trivialLiftClassSum_pointForm.md#frag-77dbc5ea) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 <!-- /frag:links -->
 
 <a id="frag-876c0f07"></a>
@@ -107,7 +109,7 @@ TODO(agent): one line saying what this block is.
         rw [X.descentPair_colsPlus_apply, ite_eq_right h_ne]
       colsMinus_eq_zero := by simp }
 ```
-<sub>`frag:3537a6a4` · L552–566 · uses [`ParamsCorrespond`](../../../../Lib/Weil/Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-28f6232c), [`descentPair`](06-descentPair.md#frag-47fa366d), [`LValueData.isHCParam_zero`](25-LValueData.isHCParam_zero.md#frag-c9e05c81), [`isLiftWeight`](09-isLiftWeight.md#frag-322bd1e4), [`detExp`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-e88664d9), [`descentPair_colsPlus_apply`](07-descentPair_colsPlus_apply.md#frag-7caad7e8)</sub>
+<sub>`frag:3537a6a4` · L552–566 · uses [`ParamsCorrespond`](../../../../Lib/Weil/Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-28f6232c), [`descentPair`](06-descentPair.md#frag-47fa366d), [`LValueData.isHCParam_zero`](25-LValueData.isHCParam_zero.md#frag-c9e05c81), [`isLiftWeight`](09-isLiftWeight.md#frag-322bd1e4), [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2), [`detExp`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-e88664d9), [`descentPair_colsPlus_apply`](07-descentPair_colsPlus_apply.md#frag-7caad7e8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

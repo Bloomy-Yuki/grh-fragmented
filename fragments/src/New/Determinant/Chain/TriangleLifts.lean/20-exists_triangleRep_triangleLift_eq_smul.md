@@ -48,7 +48,9 @@ content_hash: a18ba793a60b
 - [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`Modulus.reductionGL`](../../../../Lib/Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`blockGL`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/21-blockGL.md#frag-51bb7796) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Rows.reductionGL_surjective`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/13-Rows.reductionGL_liftMod-and-1-more.md#frag-ddee79b2) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`inclMatrix_inl`](../SquareLaw.lean/04-sum_eq_sum_fromRows-and-3-more.md#frag-49f1a77b) · `src/New/Determinant/Chain/SquareLaw.lean`
@@ -59,6 +61,7 @@ content_hash: a18ba793a60b
 - [`pairChar`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-47e4c745) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`pointDatum`](../SquareLaw.lean/03-pointDatum-and-2-more.md#frag-da3b0a74) · `src/New/Determinant/Chain/SquareLaw.lean`
 - [`pairWeil_modDatum_single`](../../../../Lib/Weil/Seesaw.lean/03-pairWeil_modDatum_single.md#frag-79baf6de) · `src/Lib/Weil/Seesaw.lean`
+- [`formRep_formLift_of_eq_smul`](../../../../Lib/Weil/Lift.lean/32-coe_formLift-and-3-more.md#frag-dfa9d19f) · `src/Lib/Weil/Lift.lean`
 
 **Used by:**
 - [`mem_triangleBase_of_inner_eq_inner_triangleFirstLift`](24-mem_triangleBase_of_inner_eq_inner_triangleFirstLift.md#frag-4c3da045)
@@ -122,7 +125,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨g.val, pairChar _ _ _, Circle.norm_coe _, (h_edge.isArrow_lift _ _ (pointDatum _)
     ϑ).formRep_formLift_of_eq_smul (pairWeil_modDatum_single u g h_fix)⟩
 ```
-<sub>`frag:958b4e6b` · L362–379 · uses [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`blockGL`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/21-blockGL.md#frag-51bb7796), [`Rows.reductionGL_surjective`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/13-Rows.reductionGL_liftMod-and-1-more.md#frag-ddee79b2) +10 more</sub>
+<sub>`frag:958b4e6b` · L362–379 · uses [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`Modulus.reductionGL`](../../../../Lib/Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64), [`blockGL`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/21-blockGL.md#frag-51bb7796) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

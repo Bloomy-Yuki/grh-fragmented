@@ -38,10 +38,12 @@ content_hash: 0421189aa1a4
 
 **Depends on:**
 - [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4)
+- [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7)
+- [`Coeffs`](06-Coeffs.md#frag-44653798)
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`valueAt`](15-valueAt.md#frag-4ebf202c)
-- [`Hom.wittMap`](13-kisinModule-and-9-more.md#frag-3dd3297f)
+- [`Hom.wittMap`, `Hom`](13-kisinModule-and-9-more.md#frag-3dd3297f)
 
 **Used by:**
 - [`Hom.wittMap_mem_withOrders`](../../../../New/Congruences/Lifting/ExponentLattices.lean/26-Hom.wittMap_mem_withOrders.md#frag-74d1598b) · `src/New/Congruences/Lifting/ExponentLattices.lean`
@@ -60,7 +62,7 @@ content_hash: 0421189aa1a4
 lemma valueAt_comp_wittMap {μ : L'.Ambient →ₗ[Ainf] BdR} :
     valueAt a (μ ∘ₗ F.wittMap) x = valueAt a μ (F.wittMap x) := by simp [valueAt]
 ```
-<sub>`frag:1fe97e37` · L704–705 · uses [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`valueAt`](15-valueAt.md#frag-4ebf202c), [`Hom.wittMap`](13-kisinModule-and-9-more.md#frag-3dd3297f)</sub>
+<sub>`frag:1fe97e37` · L704–705 · uses [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`valueAt`](15-valueAt.md#frag-4ebf202c), [`Hom.wittMap`](13-kisinModule-and-9-more.md#frag-3dd3297f), [`Hom`](13-kisinModule-and-9-more.md#frag-4805e9ab)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

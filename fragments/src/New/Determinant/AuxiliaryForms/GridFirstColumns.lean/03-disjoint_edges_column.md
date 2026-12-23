@@ -37,6 +37,7 @@ content_hash: 91fef6be187e
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`column`](../GridPaths.lean/03-append-and-3-more.md#frag-6d0883c2) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
 - [`eq_and_le_of_mem_edges`](../PathData.lean/42-eq_and_le_of_mem_edges.md#frag-1ed29603) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 
@@ -63,7 +64,7 @@ lemma disjoint_edges_column {D : Data P} {b : ℕ} (hb : b ≤ D.m) :
   have hu_true : u.1 = true := (GridPath.eq_and_le_of_mem_edges h_true).1
   simp [hu_false] at hu_true
 ```
-<sub>`frag:9cf9d905` · L71–78 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`column`](../GridPaths.lean/03-append-and-3-more.md#frag-6d0883c2), [`eq_and_le_of_mem_edges`](../PathData.lean/42-eq_and_le_of_mem_edges.md#frag-1ed29603)</sub>
+<sub>`frag:9cf9d905` · L71–78 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`column`](../GridPaths.lean/03-append-and-3-more.md#frag-6d0883c2), [`eq_and_le_of_mem_edges`](../PathData.lean/42-eq_and_le_of_mem_edges.md#frag-1ed29603)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

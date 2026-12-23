@@ -37,6 +37,9 @@ content_hash: 9219daeaca6c
 
 **Depends on:**
 - [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 - [`summandRep`](../../LocalLoss/Basic.lean/16-SummandCoordIndex-and-3-more.md#frag-a5c49a0c) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`summandCoordIndexEquiv`](16-summandCoordIndexEquiv.md#frag-84028532)
 - [`cyclotomicInv`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-9ab393c2) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
@@ -63,7 +66,7 @@ lemma blockDiagonal'_summandRep (T : AbsGal D →* Matrix r r O) (g : AbsGal D) 
       reindex (summandCoordIndexEquiv r t) (summandCoordIndexEquiv r t)
         (fromBlocks (T g) 0 0 (diagonal fun e : Fin t ↦ cyclotomicInv ℓ D.E O g ^ e.val)) := by
 ```
-<sub>`frag:9e4e7602` · L409–414 · uses [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`summandRep`](../../LocalLoss/Basic.lean/16-SummandCoordIndex-and-3-more.md#frag-a5c49a0c), [`summandCoordIndexEquiv`](16-summandCoordIndexEquiv.md#frag-84028532), [`cyclotomicInv`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-9ab393c2), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292)</sub>
+<sub>`frag:9e4e7602` · L409–414 · uses [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`summandRep`](../../LocalLoss/Basic.lean/16-SummandCoordIndex-and-3-more.md#frag-a5c49a0c), [`summandCoordIndexEquiv`](16-summandCoordIndexEquiv.md#frag-84028532), [`cyclotomicInv`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-9ab393c2), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: 9b4e53e07fe4
 
 **Depends on:**
 - [`RowIndex`](18-fragment-and-5-more.md#frag-bdf1ebd4)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`posRank`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-1ff8cdda) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`basisNumber`](20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-be35be71)
 - [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7) · `src/New/Derivatives/Field/ChosenPlaces.lean`
@@ -205,7 +207,7 @@ TODO(agent): one line saying what this block is.
 `D.basisNumber i` in {0, …, r − 1} is at least `D.posRank j` = k + j − 1, and +1 otherwise. -/
 def signsW (i : D.RowIndex) : ℤˣ := if D.posRank j ≤ D.basisNumber i then (-1 : ℤˣ) else 1
 ```
-<sub>`frag:4fbbad8a` · L363–365 · uses [`RowIndex`](18-fragment-and-5-more.md#frag-bdf1ebd4), [`posRank`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-1ff8cdda), [`basisNumber`](20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-be35be71)</sub>
+<sub>`frag:4fbbad8a` · L363–365 · uses [`RowIndex`](18-fragment-and-5-more.md#frag-bdf1ebd4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`posRank`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-1ff8cdda), [`basisNumber`](20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-be35be71)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -230,7 +232,7 @@ finite places of E that divide both p_i and `D.piM`, the complex conjugate of th
 `D.piMBar` of K of norm p₀p₁. -/
 def chosenPlace (x : Σ i : Fin 2, D.ChosenPlace i) : New.FinPlace D.E := x.2.val
 ```
-<sub>`frag:d3217e5a` · L368–372 · uses [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292)</sub>
+<sub>`frag:d3217e5a` · L368–372 · uses [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -257,7 +259,7 @@ indexed by `New.Data.RowIndex`. -/
 abbrev chosenGL : Type := ∀ x : (i : Fin 2) × D.ChosenPlace i,
   GL D.RowIndex (ResField (D.chosenPlace x))
 ```
-<sub>`frag:406b6884` · L375–381 · uses [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7), [`RowIndex`](18-fragment-and-5-more.md#frag-bdf1ebd4), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`chosenPlace`](#frag-d3217e5a)</sub>
+<sub>`frag:406b6884` · L375–381 · uses [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`RowIndex`](18-fragment-and-5-more.md#frag-bdf1ebd4), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`chosenPlace`](#frag-d3217e5a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -279,7 +281,7 @@ TODO(agent): one line saying what this block is.
 /-- There are only finitely many chosen places above the prime p_i = `D.levelPrime i`. -/
 instance : Fintype (D.ChosenPlace i) := (D.finite_isChosen.sep _).fintype
 ```
-<sub>`frag:d69096f7` · L384–385 · uses [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7), [`finite_isChosen`](../../../Derivatives/Field/ChosenPlaces.lean/05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-96ac03f4)</sub>
+<sub>`frag:d69096f7` · L384–385 · uses [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`finite_isChosen`](../../../Derivatives/Field/ChosenPlaces.lean/05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-96ac03f4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

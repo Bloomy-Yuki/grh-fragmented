@@ -39,9 +39,15 @@ content_hash: 2c9f98d0ad6b
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`IsFillingData`](../FillingLevel.lean/05-IsFillingData.md#frag-5a8c8e4c) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`PlaceData`](../../Frames/Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`latticeMiddle`, `Classes`, `G`, `latticeStabilizer`, `M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76) · `src/New/Spanning/Bessel/Basic.lean`
 - [`PlaceData.IntermediateGroup`](../../Frames/BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9) · `src/New/Spanning/Frames/BesselVector.lean`
-- [`Classes`, `G`, `latticeStabilizer`, `M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`reduction`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`toPlaces`](../FillingLevel.lean/04-entrySet-and-1-more.md#frag-660b8e06) · `src/New/Spanning/MainTerm/FillingLevel.lean`
 - [`PlaceData.headDensity`](../../Frames/Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-bf934ad1) · `src/New/Spanning/Frames/Densities.lean`
@@ -52,6 +58,7 @@ content_hash: 2c9f98d0ad6b
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`besselFn`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-74a11c68) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`groupMeasure`](../../Frames/Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f) · `src/New/Spanning/Frames/Levels.lean`
 - [`PlaceData.congruenceSubgroup`](../../Frames/StandardLevel.lean/05-PlaceData.congruenceSubgroup-and-1-more.md#frag-6cc0295b) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`PlaceData.IntermediateGroup.Cosets`](../../Frames/BesselVector.lean/11-PlaceData.IntermediateGroup.Cosets.md#frag-fdeeb079) · `src/New/Spanning/Frames/BesselVector.lean`
@@ -60,6 +67,7 @@ content_hash: 2c9f98d0ad6b
 - [`PlaceData.scaledOrbitalIntegral`](../../Frames/TopCorrelation.lean/11-PlaceData.scaledOrbitalIntegral.md#frag-eafef6d8) · `src/New/Spanning/Frames/TopCorrelation.lean`
 - [`IsFillingData.scaledOrbitalIntegral_smul_eq_cosetAmplitude`](../GlobalToLocal.lean/31-IsFillingData.scaledOrbitalIntegral_smul_eq_cosetAmplitude.md#frag-b0dfcdf2) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 - [`isIntegralOff_weylElem_mul`](../GlobalToLocal.lean/10-isIntegralOff_weylElem_mul.md#frag-43432c03) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`IntegralPlace.unitaryLevel_le_unitaryLevel_one`](../../Frames/BesselVector.lean/08-IntegralPlace.unitaryLevel_le_unitaryLevel_one.md#frag-352ee51c) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`IsFillingData.reduction_eq_iff`](../GlobalToLocal.lean/20-IsFillingData.mem_principalLevel_iff-and-1-more.md#frag-522b5b6b) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 - [`PlaceData.headSumNormSq_eq_sum`](../../Frames/TopFloor.lean/07-PlaceData.headSumNormSq_eq_sum.md#frag-5cb2c27a) · `src/New/Spanning/Frames/TopFloor.lean`
 
@@ -109,7 +117,7 @@ lemma IsFillingData.sum_sq_norm_sum_cosetAmplitude_le_headSumNormSq [WeilData E]
       ENNReal.ofReal (F.headSumNormSq Z R (fun p : J ↦ Units.map (ratToPlaces T) ∘ a p)
         (S.toPlaces T (S.translateByClassReps c c' γ))⁻¹).re := by
 ```
-<sub>`frag:09af02be` · L571–602 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsFillingData`](../FillingLevel.lean/05-IsFillingData.md#frag-5a8c8e4c), [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`PlaceData.IntermediateGroup`](../../Frames/BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`latticeStabilizer`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`reduction`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c) +15 more</sub>
+<sub>`frag:09af02be` · L571–602 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsFillingData`](../FillingLevel.lean/05-IsFillingData.md#frag-5a8c8e4c), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`PlaceData`](../../Frames/Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba) +23 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -176,7 +184,7 @@ TODO(agent): one line saying what this block is.
     _ = _ := by
       rw [PlaceData.headSumNormSq_eq_sum, Complex.re_sum, ofReal_sum_of_nonneg fun x _ ↦ h_nonneg x]
 ```
-<sub>`frag:6f1d9adf` · L604–650 · uses [`PlaceData.IntermediateGroup.Cosets`](../../Frames/BesselVector.lean/11-PlaceData.IntermediateGroup.Cosets.md#frag-fdeeb079), [`toPlaces`](../FillingLevel.lean/04-entrySet-and-1-more.md#frag-660b8e06), [`PlaceData.congruenceSubgroup`](../../Frames/StandardLevel.lean/05-PlaceData.congruenceSubgroup-and-1-more.md#frag-6cc0295b), [`PlaceData.IntermediateGroup.exists_forall_mul_inv_mem_congruenceSubgroup_iff_eq`](../../Frames/BesselVector.lean/17-PlaceData.IntermediateGroup.exists_forall_mul_inv_mem_congru.md#frag-40cdb5b2), [`PlaceData.scaledOrbitalIntegral`](../../Frames/TopCorrelation.lean/11-PlaceData.scaledOrbitalIntegral.md#frag-eafef6d8), [`ratToPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-a7e71fdb), [`translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`groupMeasure`](../../Frames/Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f) +11 more</sub>
+<sub>`frag:6f1d9adf` · L604–650 · uses [`PlaceData.IntermediateGroup.Cosets`](../../Frames/BesselVector.lean/11-PlaceData.IntermediateGroup.Cosets.md#frag-fdeeb079), [`toPlaces`](../FillingLevel.lean/04-entrySet-and-1-more.md#frag-660b8e06), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`PlaceData.congruenceSubgroup`](../../Frames/StandardLevel.lean/05-PlaceData.congruenceSubgroup-and-1-more.md#frag-6cc0295b), [`PlaceData`](../../Frames/Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) +20 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

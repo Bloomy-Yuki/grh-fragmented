@@ -56,7 +56,10 @@ content_hash: 8d6bf39bb4b9
 - [`exists_isKHighest_inner_eq_mean_coefficient`](05-exists_isKHighest_inner_eq_mean_coefficient.md#frag-32b213cf)
 - [`isKHighest_dsGenerator`](../../FlenstedJensen/SquareIntegrability.lean/14-isKHighest_dsGenerator.md#frag-79e92a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`isUnitaryCasimirGe`](../../FlenstedJensen/SquareIntegrability.lean/35-isUnitaryCasimirGe.md#frag-7d91e327) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`IsDerivedAction.isCoeffMap`](../../Rigidity/HighestVectorsAndFiltration.lean/24-IsDerivedAction.isCoeffMap.md#frag-22a5dedc) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 - [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
+- [`HCParam.IsKHighest.integral_conj_weightMinors_mul`](../../Rigidity/KernelFixes.lean/05-HCParam.IsKHighest.integral_conj_weightMinors_mul.md#frag-84886a4e) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`HCParam.IsKHighest.coeffMap_eq_zero`](../../Rigidity/HighestVectorsAndFiltration.lean/23-HCParam.IsKHighest.coeffMap_eq_zero.md#frag-41f386d2) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 
 **Used by:**
 - [`exists_kType_multiplicity`](07-exists_kType_multiplicity.md#frag-7288139f)
@@ -158,7 +161,7 @@ TODO(agent): one line saying what this block is.
   simpa [φ_u, v_sum, v_b, b_u, ← mul_sum, sub_eq_zero, ← inv_mul_eq_iff_eq_mul₀, mul_assoc,
     ne_of_gt] using h_rep
 ```
-<sub>`frag:d29e1e73` · L210–256 · uses [`IsDerivedAction`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb), [`New.rightRegularL2`](../../FlenstedJensen/SquareIntegrability.lean/02-New.rightRegularL2.md#frag-92c9286a), [`toL2`](../../FlenstedJensen/SquareIntegrability.lean/23-toL2.md#frag-3ea926e1), [`HCParam.dsAction`](../../FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-741b23f9), [`isDerivedAction_toL2`](../../FlenstedJensen/SquareIntegrability.lean/28-isDerivedAction_toL2.md#frag-3b158337), [`HCParam.DsModule`](../../FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`HCParam.dsGenerator`](../../FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-28ebd08e) +14 more</sub>
+<sub>`frag:d29e1e73` · L210–256 · uses [`IsDerivedAction`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb), [`New.rightRegularL2`](../../FlenstedJensen/SquareIntegrability.lean/02-New.rightRegularL2.md#frag-92c9286a), [`toL2`](../../FlenstedJensen/SquareIntegrability.lean/23-toL2.md#frag-3ea926e1), [`HCParam.dsAction`](../../FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-741b23f9), [`isDerivedAction_toL2`](../../FlenstedJensen/SquareIntegrability.lean/28-isDerivedAction_toL2.md#frag-3b158337), [`HCParam.DsModule`](../../FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`HCParam.dsGenerator`](../../FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-28ebd08e) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

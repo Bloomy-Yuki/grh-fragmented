@@ -38,6 +38,7 @@ content_hash: 64ebbb6063f2
 
 **Depends on:**
 - [`G₁`, `J₁`, `frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`framePair`](../Basic.lean/43-framePair-and-1-more.md#frag-37062abc) · `src/New/Spanning/Bessel/Basic.lean`
 - [`diagLast`](04-diagLast-and-3-more.md#frag-488d1ab5)
 - [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -66,7 +67,7 @@ lemma conjTranspose_framePair_mul_mul (γ : 𝔰.G₁) :
     (framePair γ)ᴴ * 𝔰.J₁ * framePair γ =
       fromBlocks (diagLast 0 - 1) (realFrameGram γ) (realFrameGram γ)ᴴ (diagLast 0 - 1) := by
 ```
-<sub>`frag:db7f00ad` · L695–700 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`framePair`](../Basic.lean/43-framePair-and-1-more.md#frag-37062abc), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`diagLast`](04-diagLast-and-3-more.md#frag-488d1ab5), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48)</sub>
+<sub>`frag:db7f00ad` · L695–700 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`framePair`](../Basic.lean/43-framePair-and-1-more.md#frag-37062abc), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`diagLast`](04-diagLast-and-3-more.md#frag-488d1ab5), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
   rw [h_pair, conjTranspose_fromCols_eq_fromRows_conjTranspose, fromRows_mul,
     fromRows_mul_fromCols, frameCols_gram_frameCols, h_upper, h_lower, h_last]
 ```
-<sub>`frag:93923a0f` · L702–715 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`framePair`](../Basic.lean/43-framePair-and-1-more.md#frag-37062abc), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`mul_inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/08-signMatrix_one-and-3-more.md#frag-aa24ced3), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`realFrameGram_eq_conjTranspose_mul`](29-coe_gramSection-and-3-more.md#frag-32ad704b), [`diagLast`](04-diagLast-and-3-more.md#frag-488d1ab5) +1 more</sub>
+<sub>`frag:93923a0f` · L702–715 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`framePair`](../Basic.lean/43-framePair-and-1-more.md#frag-37062abc), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`mul_inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/08-signMatrix_one-and-3-more.md#frag-aa24ced3), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`realFrameGram_eq_conjTranspose_mul`](29-coe_gramSection-and-3-more.md#frag-32ad704b) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

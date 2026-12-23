@@ -38,15 +38,18 @@ content_hash: d2c2de012ea5
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.n`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`Gauge.positionsOfSize`](../Correlations.lean/08-Gauge.positionsOfSize.md#frag-a700db50) · `src/New/Spanning/Frames/Correlations.lean`
 - [`closeBelow`](21-closeBelow.md#frag-c5fec44b)
 - [`depth`, `volumeExponent`, `commonVectors`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206) · `src/New/Spanning/Frames/Levels.lean`
 - [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`floorModulus`](../Levels.lean/07-floorModulus-and-2-more.md#frag-5c3d19c5) · `src/New/Spanning/Frames/Levels.lean`
-- [`Shape.n`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FreeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c) · `src/New/Spanning/Frames/Levels.lean`
 - [`IsCommonBound`](../Levels.lean/06-IsCommonBound.md#frag-04394471) · `src/New/Spanning/Frames/Levels.lean`
 - [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
+- [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`form_mulVec_mulVec`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-0b32633e) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -86,7 +89,7 @@ lemma lintegral_heisenbergMeasure_inv_depth_le {g y : T.G} (hg : g ∈ F.boxSet)
         (fun z : T.G ↦ (F.depth a g (g⁻¹ * z))⁻¹ ^ F.volumeExponent) (n * y)
       ∂heisenbergMeasure a ≤ F.floorModulus a * Γ.loss ^ (4600 * 𝔰.n) := by
 ```
-<sub>`frag:4e24478e` · L640–651 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Gauge.positionsOfSize`](../Correlations.lean/08-Gauge.positionsOfSize.md#frag-a700db50), [`closeBelow`](21-closeBelow.md#frag-c5fec44b), [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`volumeExponent`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b78ea115), [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0), [`floorModulus`](../Levels.lean/07-floorModulus-and-2-more.md#frag-5c3d19c5), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
+<sub>`frag:4e24478e` · L640–651 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Gauge.positionsOfSize`](../Correlations.lean/08-Gauge.positionsOfSize.md#frag-a700db50), [`closeBelow`](21-closeBelow.md#frag-c5fec44b), [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`volumeExponent`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b78ea115) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -138,7 +141,7 @@ TODO(agent): one line saying what this block is.
   · exact Γ.exists_lift_of_mem_closeBelow a hg hy (heisenbergElem_mem_floorUnipotent a t) h_close
   · grw [one_mul, indicator_of_mem h_close, h_depth t]
 ```
-<sub>`frag:a3bd82cc` · L653–684 · uses [`FreeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c), [`IsCommonBound`](../Levels.lean/06-IsCommonBound.md#frag-04394471), [`commonVectors`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-57cc415b), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) +14 more</sub>
+<sub>`frag:a3bd82cc` · L653–684 · uses [`FreeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsCommonBound`](../Levels.lean/06-IsCommonBound.md#frag-04394471), [`commonVectors`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-57cc415b), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

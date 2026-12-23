@@ -37,6 +37,8 @@ content_hash: 65bbda403cfc
 
 **Depends on:**
 - [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`FinPlace`](../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -46,6 +48,9 @@ content_hash: 65bbda403cfc
 - [`range_goodLift_le`](../../Determinant/Chain/NormOfChain.lean/20-range_goodLift_le.md#frag-d3304ab1) · `src/New/Determinant/Chain/NormOfChain.lean`
 - [`range_tupleIdem_le`](../../Determinant/Chain/NormOfChain.lean/18-range_tupleIdem_le.md#frag-6dcdd4bd) · `src/New/Determinant/Chain/NormOfChain.lean`
 - [`heckePolyOnForms_liftHeckeRoot_singleLift_eq_zero`](../../Determinant/Norms/AdjointThetaLift.lean/49-heckePolyOnForms_liftHeckeRoot_singleLift_eq_zero.md#frag-3a85fa2b) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`groupAlgAction`](../TestedForms.lean/17-groupAlgAction-and-4-more.md#frag-9ba2df26) · `src/New/OneLift/TestedForms.lean`
+- [`heckePolyOnForms`](../../UpperBound/Objects/AuxiliaryPair.lean/22-heckePolyOnForms.md#frag-ab5ce5ac) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`liftHeckeRoot`](../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-0729d9a6) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
 - [`normSqAt_starProjection_range_goodLift_le`](23-normSqAt_starProjection_range_goodLift_le.md#frag-cf5c2b79)
@@ -72,7 +77,7 @@ lemma range_goodLift_le_range_inf_ker {j : D.LiftIndex} {ϑ : D.Twist} {w : FinP
   exact ⟨D.range_tupleIdem_le hc h_mem, D.heckePolyOnForms_liftHeckeRoot_singleLift_eq_zero ϑ hw hS
     y⟩
 ```
-<sub>`frag:da473c81` · L621–631 · uses [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`FinPlace`](../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`descentPair`](../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`goodLift`](../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a), [`e₀`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/25-e0.md#frag-41323edd), [`range_goodLift_le`](../../Determinant/Chain/NormOfChain.lean/20-range_goodLift_le.md#frag-d3304ab1) +2 more</sub>
+<sub>`frag:da473c81` · L621–631 · uses [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`FinPlace`](../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`descentPair`](../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`goodLift`](../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

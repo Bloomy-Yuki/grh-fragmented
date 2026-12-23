@@ -38,9 +38,13 @@ content_hash: f9dd785d2a28
 
 **Depends on:**
 - [`Frame`](08-Frame.md#frag-c5f5b98d)
+- [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Functional`, `Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-c484559e) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`crysForms`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-52db4fd3) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`kisinModule`](../Modules.lean/13-kisinModule-and-9-more.md#frag-ae7954d1) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
@@ -54,7 +58,8 @@ content_hash: f9dd785d2a28
 - [`smul_eq_val_smul`](../Modules.lean/20-mem_letterPart_iff_mulZeta-and-2-more.md#frag-e99e92f8) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`frobE_pow_smul_apply_comb`](15-frobE_pow_smul_apply_comb.md#frag-692a693f)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`frame_theorem`](34-frame_theorem.md#frag-f6df5822)
 <!-- /frag:links -->
 
 <a id="frag-2cea5b52"></a>
@@ -72,7 +77,7 @@ private lemma exists_mem_bicommutant_of_mem_kisinModule (F : Frame L) {μ : L.Fu
     (hμ_crys : μ ∈ L.crysForms) {y : L.Ambient} (hy : y ∈ L.kisinModule) :
     ∃ s ∈ k.bicommutant, k.E.val ^ L.jumpBound • μ y = algebraMap BPlus BdR s := by
 ```
-<sub>`frag:2cea5b52` · L651–655 · uses [`Frame`](08-Frame.md#frag-c5f5b98d), [`Functional`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-c484559e), [`crysForms`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-52db4fd3), [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`kisinModule`](../Modules.lean/13-kisinModule-and-9-more.md#frag-ae7954d1), [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93)</sub>
+<sub>`frag:2cea5b52` · L651–655 · uses [`Frame`](08-Frame.md#frag-c5f5b98d), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`Functional`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-c484559e), [`crysForms`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-52db4fd3), [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`kisinModule`](../Modules.lean/13-kisinModule-and-9-more.md#frag-ae7954d1), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +114,7 @@ TODO(agent): one line saying what this block is.
       dotProduct, vecMul, basisValues, Prod.mk_one_one, ← IsScalarTower.algebraMap_apply] using
       F.frobE_pow_smul_apply_comb μ 0 fun i ↦ (c i : Ainf)
 ```
-<sub>`frag:3e72cb26` · L657–673 · uses [`span_n_eq_kisinModule`](27-linearIndependent_n-and-2-more.md#frag-04748b2c), [`frobPowToBdR`](07-frobPowToBdR.md#frag-9733f800), [`basisValues`](../Modules.lean/29-basisValues.md#frag-6774cb58), [`mem_forms_iff`](13-mem_forms_iff.md#frag-4bcf2425), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`comb_zero_apply`](27-linearIndependent_n-and-2-more.md#frag-a9545a38), [`frobE`](../Charts.lean/32-fragment-and-1-more.md#frag-55da642f) +2 more</sub>
+<sub>`frag:3e72cb26` · L657–673 · uses [`span_n_eq_kisinModule`](27-linearIndependent_n-and-2-more.md#frag-04748b2c), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`frobPowToBdR`](07-frobPowToBdR.md#frag-9733f800), [`basisValues`](../Modules.lean/29-basisValues.md#frag-6774cb58), [`mem_forms_iff`](13-mem_forms_iff.md#frag-4bcf2425) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

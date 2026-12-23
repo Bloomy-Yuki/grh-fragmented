@@ -50,6 +50,7 @@ content_hash: 7c6c07944037
 - [`eventually_approx_sum_extendedCoord`](../../Kisin/Bicommutant.lean/23-eventually_approx_sum_extendedCoord.md#frag-96eff7c8) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`map_dvd_of_forall_mul_eq_smul_map`](../../Kisin/PeriodMatrixFrame.lean/09-map_dvd_of_forall_mul_eq_smul_map.md#frag-8d820f12) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
 - [`BPlus.dvd_of_thetaBPlus_frobEnd_eq_zero`](35-BPlus.dvd_of_thetaBPlus_frobEnd_eq_zero.md#frag-f98122db)
+- [`BdRPlus.exists_Ainf_approx`](42-BdRPlus.exists_Ainf_approx.md#frag-8ec87c85)
 - [`Bmax.exists_frobEnd_sub_eq_and_coe_eq`](../DeRhamPeriods.lean/24-Bmax.exists_frobEnd_sub_eq_and_coe_eq.md#frag-347be1bb) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 <!-- /frag:links -->
 

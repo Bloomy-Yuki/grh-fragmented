@@ -37,6 +37,7 @@ content_hash: 56a451b9d7e8
 
 **Depends on:**
 - [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
+- [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 - [`exists_conj_isogeny_sections`](09-exists_conj_isogeny_sections.md#frag-2ad64c3e)
 - [`isAppellHumbert_multiplier`](../Sigma/ThetaSections.lean/02-isAppellHumbert_multiplier.md#frag-335466b0) · `src/Lib/CM/Sigma/ThetaSections.lean`
@@ -65,7 +66,7 @@ lemma conj_isogeny_mul_mem_lattice {C' D' : CMLattice d'} {N : ℕ} (hC : C'.a�
     (hD : D'.a₁ = σ D.a₁) (ha : C.IsIsogeny D.periodPair a N) {l : ℂ} (hl : l ∈ C'.Λ) :
     σ a * l ∈ D'.Λ := by
 ```
-<sub>`frag:cbdd8d08` · L321–327 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80)</sub>
+<sub>`frag:cbdd8d08` · L321–327 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +95,7 @@ TODO(agent): one line saying what this block is.
     simp [hB_zero, C'.isAppellHumbert_multiplier.ne_zero hl]
   exact sigma_eq_zero_iff.1 (by simpa [hA_l, hB_l] using h_quot l)
 ```
-<sub>`frag:72241d12` · L329–337 · uses [`exists_conj_isogeny_sections`](09-exists_conj_isogeny_sections.md#frag-2ad64c3e), [`isAppellHumbert_multiplier`](../Sigma/ThetaSections.lean/02-isAppellHumbert_multiplier.md#frag-335466b0), [`sigma_eq_zero_iff`](../Sigma/Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-eceea77b)</sub>
+<sub>`frag:72241d12` · L329–337 · uses [`exists_conj_isogeny_sections`](09-exists_conj_isogeny_sections.md#frag-2ad64c3e), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`isAppellHumbert_multiplier`](../Sigma/ThetaSections.lean/02-isAppellHumbert_multiplier.md#frag-335466b0), [`sigma_eq_zero_iff`](../Sigma/Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-eceea77b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

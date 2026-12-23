@@ -38,7 +38,9 @@ content_hash: 2395c10577c2
 
 **Depends on:**
 - [`flatChart`](12-flatChart-and-1-more.md#frag-d639825c)
+- [`Place`](03-Place.md#frag-afd32028)
 - [`skewMeasure_le_of_sub_mem`](24-skewMeasure_le_of_sub_mem.md#frag-2b40fd46)
+- [`IsCompact.image_of_continuous`](../../Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-243c521d) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
 - [`isDisintegration_quadricMeasure`](32-isDisintegration_quadricMeasure.md#frag-589583c3)
@@ -120,7 +122,7 @@ TODO(agent): one line saying what this block is.
         simp [x, flatChart]
     simp [x, h_empty]
 ```
-<sub>`frag:47b3a37a` · L546–582 · uses [`flatChart`](12-flatChart-and-1-more.md#frag-d639825c), [`skewMeasure_le_of_sub_mem`](24-skewMeasure_le_of_sub_mem.md#frag-2b40fd46)</sub>
+<sub>`frag:47b3a37a` · L546–582 · uses [`Place`](03-Place.md#frag-afd32028), [`flatChart`](12-flatChart-and-1-more.md#frag-d639825c), [`skewMeasure_le_of_sub_mem`](24-skewMeasure_le_of_sub_mem.md#frag-2b40fd46), [`IsCompact.image_of_continuous`](../../Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-243c521d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

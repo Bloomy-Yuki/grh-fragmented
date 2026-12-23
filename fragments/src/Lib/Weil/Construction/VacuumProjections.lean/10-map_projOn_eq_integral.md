@@ -37,8 +37,9 @@ content_hash: 7124140d5d4f
 
 **Depends on:**
 - [`𝒮`, `ϱ`, `finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`projOn`, `finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`_root_.New.stdLattice`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`_root_.New.latticeMeasure`](../FiniteMultiplier.lean/15-_root_.New.latticeMeasure.md#frag-04b68ee5) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
@@ -67,7 +68,7 @@ lemma map_projOn_eq_integral (f : 𝒮 V) :
       ∫ y : n → 𝔸f E in stdLattice E n, L (V.finHeisenbergOp (idem S.conjClosure • y) f)
         ∂latticeMeasure E n := by
 ```
-<sub>`frag:6d407374` · L251–256 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.stdLattice`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`_root_.New.latticeMeasure`](../FiniteMultiplier.lean/15-_root_.New.latticeMeasure.md#frag-04b68ee5)</sub>
+<sub>`frag:6d407374` · L251–256 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.stdLattice`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
         fun_prop [finVec, semichar])
   rw [L.integral_comp_comm (h_int f), projOn, strongIntegral_apply _ _ h_int]
 ```
-<sub>`frag:23d19eb9` · L258–265 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`_root_.New.stdLattice`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`_root_.New.latticeMeasure`](../FiniteMultiplier.lean/15-_root_.New.latticeMeasure.md#frag-04b68ee5), [`isCompact_stdLattice`](../FiniteMultiplier.lean/14-isOpen_stdLattice-and-2-more.md#frag-12081fa0), [`semichar`](../FiniteMultiplier.lean/08-semichar.md#frag-26368a4f), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa) +3 more</sub>
+<sub>`frag:23d19eb9` · L258–265 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`_root_.New.stdLattice`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`_root_.New.latticeMeasure`](../FiniteMultiplier.lean/15-_root_.New.latticeMeasure.md#frag-04b68ee5), [`isCompact_stdLattice`](../FiniteMultiplier.lean/14-isOpen_stdLattice-and-2-more.md#frag-12081fa0) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

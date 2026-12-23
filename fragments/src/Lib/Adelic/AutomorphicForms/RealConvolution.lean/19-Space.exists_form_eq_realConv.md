@@ -38,8 +38,9 @@ content_hash: 91264da5de78
 **Depends on:**
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb) · `src/Lib/General/Measure/IdempotentKernel.lean`
+- [`G`, `HasLevel`, `GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`HasLevel`, `G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsIdempotentKernel`](../../../General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1) · `src/Lib/General/Measure/IdempotentKernel.lean`
 - [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`formRep`](../Basic.lean/21-formRep.md#frag-67b3dc7b) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
@@ -74,7 +75,7 @@ theorem Space.exists_form_eq_realConv (K : OpenSubgroup (Gf E n)) (hF : IsBounde
     (hF_rat : V.Γ.FixesLeft F) (hF_level : HasLevel F K) (hα : IsIdempotentKernel α) :
     ∃ y : levelSpace (V.formRep α) K.toSubgroup, (y.val : G E s → ℂ) = realConv α F := by
 ```
-<sub>`frag:00b74bc0` · L399–407 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`HasLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`IsIdempotentKernel`](../../../General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`formRep`](../Basic.lean/21-formRep.md#frag-67b3dc7b), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +1 more</sub>
+<sub>`frag:00b74bc0` · L399–407 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`HasLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`IsIdempotentKernel`](../../../General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +106,7 @@ end New
 
 end RealConvolution
 ```
-<sub>`frag:26460687` · L409–419 · uses [`Space.isAutomorphic_realConv`](18-Space.isAutomorphic_realConv.md#frag-6e7f57c1), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`IsIdempotentKernel.convolution_self`](../../../General/Measure/IdempotentKernel.lean/16-IsIdempotentKernel.convolution_self.md#frag-2f4e7bf8), [`realConv_realConv`](13-realConv_realConv.md#frag-9c083654), [`Space.mem_levelSpace_formRep_iff`](08-Space.formRep_apply-and-2-more.md#frag-663415da), [`hasLevel_realConv`](08-Space.formRep_apply-and-2-more.md#frag-5655cb83)</sub>
+<sub>`frag:26460687` · L409–419 · uses [`Space.isAutomorphic_realConv`](18-Space.isAutomorphic_realConv.md#frag-6e7f57c1), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsIdempotentKernel.convolution_self`](../../../General/Measure/IdempotentKernel.lean/16-IsIdempotentKernel.convolution_self.md#frag-2f4e7bf8), [`realConv_realConv`](13-realConv_realConv.md#frag-9c083654), [`Space.mem_levelSpace_formRep_iff`](08-Space.formRep_apply-and-2-more.md#frag-663415da), [`hasLevel_realConv`](08-Space.formRep_apply-and-2-more.md#frag-5655cb83)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

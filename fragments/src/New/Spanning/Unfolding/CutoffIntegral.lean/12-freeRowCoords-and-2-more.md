@@ -37,8 +37,10 @@ content_hash: c86da28796d6
 
 **Depends on:**
 - [`Shape.middleGram`, `eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`rowCoords_one`](19-inl_ne_coe_isFreeEntry-and-2-more.md#frag-5e7d551b)
@@ -68,7 +70,7 @@ def freeRowCoords (u : InfinitePlace E → (𝔰.middleGram (1 : ℂ)).besselU) 
     (j : {j : 𝔰.BesselIndex // IsFreeEntry (a, j)}) (v : InfinitePlace E) : ℂ :=
   (u v : Matrix 𝔰.BesselIndex 𝔰.BesselIndex ℂ) (inl a) j
 ```
-<sub>`frag:dd7039ae` · L301–305 · uses [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2)</sub>
+<sub>`frag:dd7039ae` · L301–305 · uses [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +95,7 @@ def imRowCoords (u : InfinitePlace E → (𝔰.middleGram (1 : ℂ)).besselU) (a
     (v : InfinitePlace E) : ℝ :=
   ((u v : Matrix 𝔰.BesselIndex 𝔰.BesselIndex ℂ) (inl a) (eStar a)).im
 ```
-<sub>`frag:13616572` · L308–312 · uses [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326)</sub>
+<sub>`frag:13616572` · L308–312 · uses [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +122,7 @@ def rowCoords (u : InfinitePlace E → (𝔰.middleGram (1 : ℂ)).besselU) :
       (Fin 𝔰.ϱ → InfinitePlace E → ℝ) :=
   (freeRowCoords u, imRowCoords u)
 ```
-<sub>`frag:50d10fbf` · L315–321 · uses [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`freeRowCoords`](#frag-dd7039ae), [`imRowCoords`](#frag-13616572)</sub>
+<sub>`frag:50d10fbf` · L315–321 · uses [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`freeRowCoords`](#frag-dd7039ae), [`imRowCoords`](#frag-13616572), [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

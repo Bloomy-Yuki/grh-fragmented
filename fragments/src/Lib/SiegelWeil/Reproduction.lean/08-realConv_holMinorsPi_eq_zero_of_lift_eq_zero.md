@@ -71,6 +71,7 @@ content_hash: 5d4d0da1b575
 - [`Modulus.mem_principalLevel_iff`](../../ClassField/HeckeCharacter/TameModulus.lean/17-Modulus.stdLevelIndex_levelOfSubgroup-and-1-more.md#frag-b81869a4) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`realConv_eq_zero_of_lift_eq_zero`](../RallisInner/SharpData.lean/12-realConv_eq_zero_of_lift_eq_zero.md#frag-4dca16be) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`eq_zero_of_modelInner_self`](../../Weil/Construction/HeisenbergModel.lean/28-eq_zero_of_modelInner_self.md#frag-d78efad7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`IsHolOfWeight.eq_holMinorsPi_mul`](../../DiscreteSeries/Holomorphic/ModelFunction.lean/09-IsHolOfWeight.eq_holMinorsPi_mul.md#frag-e1ab67cb) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
 
 **Used by:**
 - [`reproducing_formula_modKernel`](10-reproducing_formula_modKernel.md#frag-3855bc06)
@@ -156,7 +157,7 @@ TODO(agent): one line saying what this block is.
   have inner_ne : fockInner v₀ v₀ ≠ 0 := eq_zero_of_modelInner_self.mt (by simp [v₀, hQ₀_ne])
   exact (smul_eq_zero_iff_right inner_ne).1 (h_scale.symm.trans conv_zero)
 ```
-<sub>`frag:db9a637a` · L323–348 · uses [`PairFock`](../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`polyVector`](../../Weil/Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`ResidueRing`](../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`inclMatrix`](../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`fockInner`](../../Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46), [`realPairWeil`](../../Weil/DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323), [`conj_modelInner`](../../Weil/Construction/HeisenbergModel.lean/24-modelInner_apply-and-1-more.md#frag-8dc8d1ef) +16 more</sub>
+<sub>`frag:db9a637a` · L323–348 · uses [`PairFock`](../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`polyVector`](../../Weil/Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`ResidueRing`](../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`inclMatrix`](../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`fockInner`](../../Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46), [`realPairWeil`](../../Weil/DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323), [`conj_modelInner`](../../Weil/Construction/HeisenbergModel.lean/24-modelInner_apply-and-1-more.md#frag-8dc8d1ef) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

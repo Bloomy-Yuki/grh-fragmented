@@ -42,7 +42,10 @@ content_hash: d85441177ff7
 - [`tangentCoords_comp`](15-tangentCoords_comp.md#frag-21345e70)
 - [`tangentCoords_zero`](10-tangentCoords_zero.md#frag-59013744)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_isLieChart`](20-exists_isLieChart.md#frag-ddae1a81)
+- [`exists_isLieLine`](../../CongruenceRelation/KernelReduction.lean/10-exists_isLieLine.md#frag-f34159b7) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`exists_isTangentLog`](../../ThetaModuli/ThetaFamilyRigidity.lean/23-exists_isTangentLog.md#frag-cab1a2f0) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 <!-- /frag:links -->
 
 <a id="frag-4835384b"></a>

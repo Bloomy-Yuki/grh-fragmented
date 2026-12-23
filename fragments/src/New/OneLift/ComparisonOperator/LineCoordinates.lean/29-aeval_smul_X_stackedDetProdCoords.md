@@ -38,6 +38,8 @@ content_hash: fe3fdb57f1a6
 
 **Depends on:**
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`RowChoice`, `FlatIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-1a88803d) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`E`, `Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`WeylIndex`, `rankAt`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
@@ -78,7 +80,7 @@ lemma aeval_smul_X_stackedDetProdCoords (j : D.LiftIndex) (i : D.RowChoice)
           (card (FirstFactorIndex j) - h) * (untwistedDescentPair j).colsPlus τ h) •
         stackedDetProdCoords j i Y l := by
 ```
-<sub>`frag:d0c7182e` · L675–686 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`RowChoice`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-1a88803d), [`FlatIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-63cd4156), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`untwistedDescentPair`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-4e1ec647), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) +2 more</sub>
+<sub>`frag:d0c7182e` · L675–686 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`RowChoice`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-1a88803d), [`FlatIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-63cd4156), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +121,7 @@ TODO(agent): one line saying what this block is.
   rw [h_exp, pow_add, mul_smul] at h_subst
   exact smul_right_injective _ (pow_ne_zero _ hc) h_subst
 ```
-<sub>`frag:1015497e` · L688–708 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`untwistedDescentPair`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-4e1ec647), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`schur`](../../../../Lib/GLn/SchurModule/Basic.lean/12-schur.md#frag-75d0b57b), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`schur_smul`](../../../../Lib/GLn/SchurModule/SchurMatrix.lean/28-schur_smul.md#frag-f2811d9e), [`rankAt`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ed5b8c73), [`stackedDetProdCoords`](15-stackedDetProdCoords-and-1-more.md#frag-ada1905a) +5 more</sub>
+<sub>`frag:1015497e` · L688–708 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`untwistedDescentPair`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-4e1ec647), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`schur`](../../../../Lib/GLn/SchurModule/Basic.lean/12-schur.md#frag-75d0b57b), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`schur_smul`](../../../../Lib/GLn/SchurModule/SchurMatrix.lean/28-schur_smul.md#frag-f2811d9e) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

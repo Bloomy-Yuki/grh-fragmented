@@ -37,6 +37,8 @@ content_hash: b8fffe29ae2b
 **Source:** [`src/New/UpperBound/Objects/Parameters.lean` L975–996](../../../../../../src/New/UpperBound/Objects/Parameters.lean#L975-L996) · **File overview:** [Parameters.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ParamsCorrespond`](../../../../Lib/Weil/Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-28f6232c) · `src/Lib/Weil/Lift.lean`
 - [`gridWeight`](10-signsY-and-3-more.md#frag-c1d07811)
 - [`GridIndex`](02-GridIndex.md#frag-8e6efd31)
@@ -47,6 +49,8 @@ content_hash: b8fffe29ae2b
 - [`gridBlocks_succ_right`, `gridBlocks_subset`](31-gridBlocks_succ_left-and-4-more.md#frag-1c2264f5)
 - [`isSeparated_gridCentres`](32-isSeparated_gridCentres.md#frag-b1a9d040)
 - [`mul_card_gridIndex_add_pow_three_le`](43-mul_card_gridIndex_add_pow_three_le.md#frag-0ae2c9fd)
+- [`IsParam`](../InsertBlock.lean/05-IsParam.md#frag-cf21d840) · `src/New/UpperBound/Objects/InsertBlock.lean`
+- [`IsParam.isBlockRule_insert_of_down`](../InsertBlock.lean/19-IsParam.isBlockRule_insert_of_down.md#frag-e36ff0eb) · `src/New/UpperBound/Objects/InsertBlock.lean`
 
 **Used by:**
 - [`isEdgeFamily_grid_succ_right`](../../../Determinant/AuxiliaryForms/PathData.lean/18-isEdgeFamily_grid_succ_right.md#frag-2862d1e6) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
@@ -78,7 +82,7 @@ lemma paramsCorrespond_grid_succ_right (z : Bool) (o i j : ℕ) (hi : i ≤ D.m)
       (D.gridParam z o i j) (D.gridParam z o i (j + 1))
       (D.gridSigns z o i j) (D.gridSigns z o i (j + 1)) := by
 ```
-<sub>`frag:d11420fa` · L975–984 · uses [`ParamsCorrespond`](../../../../Lib/Weil/Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-28f6232c), [`gridWeight`](10-signsY-and-3-more.md#frag-c1d07811), [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`gridParam`](06-gridSigns-and-1-more.md#frag-bf5af8b1), [`gridSigns`](06-gridSigns-and-1-more.md#frag-761e250e)</sub>
+<sub>`frag:d11420fa` · L975–984 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ParamsCorrespond`](../../../../Lib/Weil/Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-28f6232c), [`gridWeight`](10-signsY-and-3-more.md#frag-c1d07811), [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`gridParam`](06-gridSigns-and-1-more.md#frag-bf5af8b1), [`gridSigns`](06-gridSigns-and-1-more.md#frag-761e250e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +113,7 @@ TODO(agent): one line saying what this block is.
     (D.gridBlocks_subset τ z hi (by omega)) h_centre (by simp [gridBlocks, add_comm])
     (D.mul_card_gridIndex_add_pow_three_le hi (by omega) hi (by omega)) rfl
 ```
-<sub>`frag:5b003d31` · L986–996 · uses [`gridCentres`](30-gridCentres-and-1-more.md#frag-e15cb84e), [`gridBlocks`](30-gridCentres-and-1-more.md#frag-db103718), [`gridParam`](06-gridSigns-and-1-more.md#frag-bf5af8b1), [`isParam_gridParam`](42-isParam_gridParam.md#frag-5cd10dcc), [`gridWeight_not`](45-gridWeight_not.md#frag-f182507e), [`gridBlocks_succ_right`](31-gridBlocks_succ_left-and-4-more.md#frag-1c2264f5), [`isSeparated_gridCentres`](32-isSeparated_gridCentres.md#frag-b1a9d040), [`gridBlocks_subset`](31-gridBlocks_succ_left-and-4-more.md#frag-884d4415) +1 more</sub>
+<sub>`frag:5b003d31` · L986–996 · uses [`gridCentres`](30-gridCentres-and-1-more.md#frag-e15cb84e), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridBlocks`](30-gridCentres-and-1-more.md#frag-db103718), [`gridParam`](06-gridSigns-and-1-more.md#frag-bf5af8b1), [`isParam_gridParam`](42-isParam_gridParam.md#frag-5cd10dcc), [`gridWeight_not`](45-gridWeight_not.md#frag-f182507e), [`gridBlocks_succ_right`](31-gridBlocks_succ_left-and-4-more.md#frag-1c2264f5) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,8 +36,10 @@ content_hash: 3032f85443b0
 **Source:** [`src/Lib/ClassField/GreenbergWiles/Relations.lean` L521–530](../../../../../../src/Lib/ClassField/GreenbergWiles/Relations.lean#L521-L530) · **File overview:** [Relations.lean](README.md)
 
 **Depends on:**
+- [`RelationSetting`](03-RelationSetting.md#frag-4b97ca99)
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`Ω`, `ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`ClosurePlace`, `Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
@@ -45,6 +47,7 @@ content_hash: 3032f85443b0
 - [`avoids_one`](19-avoids_one.md#frag-aa834ba3)
 - [`exists_splitPlaces_forall_exists_mem_relations`](20-exists_splitPlaces_forall_exists_mem_relations.md#frag-1250c8f2)
 - [`exists_card_cocycles_le`](21-exists_card_cocycles_le.md#frag-0b7593da)
+- [`tiedSetting_avoids`](../../../../New/Congruences/Selmer/Count.lean/12-tiedSetting_avoids.md#frag-a1526eda) · `src/New/Congruences/Selmer/Count.lean`
 <!-- /frag:links -->
 
 <a id="frag-cea3398c"></a>
@@ -67,7 +70,7 @@ structure Avoids (p : ℕ) : Prop where
   inertiaGroup_le (v : FinPlace K) (hv : ↑p ∈ v.asIdeal) (B : ClosurePlace)
     (hB : IsPlaceOver B v) : inertiaGroup Gal(Ω/K) B ≤ D.subgroup
 ```
-<sub>`frag:cea3398c` · L521–530 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e)</sub>
+<sub>`frag:cea3398c` · L521–530 · uses [`RelationSetting`](03-RelationSetting.md#frag-4b97ca99), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

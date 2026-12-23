@@ -39,8 +39,11 @@ content_hash: 3536a05fb930
 **Depends on:**
 - [`IsQuotientBasis`](../../../../Lib/General/NumberTheory/LatticeCovolumes.lean/16-IsQuotientBasis.md#frag-972e6139) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`latticeMiddle`, `GFin`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsIntMatrix`, `submoduleIndex`, `intVectors`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`framePair`, `isotropicFramePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-37062abc) · `src/New/Spanning/Bessel/Basic.lean`
 - [`colLattice`, `preimageLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-643fe847) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
@@ -48,7 +51,6 @@ content_hash: 3536a05fb930
 - [`listPair`](13-listPair.md#frag-372eef4e)
 - [`isotropicRowsIndex`, `torsionIndex`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-efc9ea9a) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`IndexBelow`, `isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-be1bff7b) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`isUnimodular_latticeMiddle`](../../Unfolding/BesselLevelStructure.lean/22-isUnimodular_latticeMiddle.md#frag-7bec2837) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`mul_basis_mul_coord`](../../../../Lib/General/NumberTheory/LatticeCovolumes.lean/17-mul_basis_mul_coord.md#frag-85d22dcc) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
 - [`orthogonal_symm`](../../../../Lib/General/NumberTheory/LatticeCovolumes.lean/15-orthogonal_symm.md#frag-6d9240d0) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
@@ -59,6 +61,7 @@ content_hash: 3536a05fb930
 - [`toRows₁_gram_framePair_isotropicFramePair`](17-toRows1_gram_framePair_isotropicFramePair.md#frag-797bf6ff)
 - [`torsionIndex_dvd_submoduleIndex`](18-torsionIndex_dvd_submoduleIndex.md#frag-ed0b26fc)
 - [`submoduleIndex_colLattice_dvd_preimageLattice`](15-submoduleIndex_colLattice_dvd_preimageLattice.md#frag-af03876e)
+- [`Shape.Form.frameGram`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`exists_lifts_linkDiscSq_le`](../LinkLattice.lean/11-exists_lifts_linkDiscSq_le.md#frag-8b2fe6a4) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
@@ -94,7 +97,7 @@ lemma isotropicRowsIndex_mul_dvd_submoduleIndex
       submoduleIndex (intVectors (Ô E) (IndexBelow j ⊕ IndexBelow j))
         (preimageLattice (Ô E) (q * listPair j k)) := by
 ```
-<sub>`frag:1c7ce0f1` · L447–466 · uses [`IsQuotientBasis`](../../../../Lib/General/NumberTheory/LatticeCovolumes.lean/16-IsQuotientBasis.md#frag-972e6139), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`framePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-37062abc), [`colLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-643fe847), [`isotropicFramePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-9d469b50) +8 more</sub>
+<sub>`frag:1c7ce0f1` · L447–466 · uses [`IsQuotientBasis`](../../../../Lib/General/NumberTheory/LatticeCovolumes.lean/16-IsQuotientBasis.md#frag-972e6139), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -184,7 +187,7 @@ end Index
 
 end New.Filling
 ```
-<sub>`frag:99afde7a` · L468–537 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`isotropicFramePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-9d469b50), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`colLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-643fe847), [`listPair`](13-listPair.md#frag-372eef4e), [`IndexBelow`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-be1bff7b) +18 more</sub>
+<sub>`frag:99afde7a` · L468–537 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`isotropicFramePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-9d469b50), [`GFin`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) +22 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

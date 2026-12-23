@@ -38,6 +38,8 @@ content_hash: cdbeafbffb28
 
 **Depends on:**
 - [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`CriticalPair.IsRamified`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-5b128f09) · `src/New/Determinant/Twist/FitTwists.lean`
 - [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`detPeriod`](../../../OneLift/HeckeValues/PeriodAtOne.lean/02-detKernel-and-1-more.md#frag-dcdc2e09) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
@@ -86,7 +88,7 @@ lemma exists_mul_norm_sq_detPeriod_eq {p : D.CriticalPair} (h_ram : p.IsRamified
           Exchange.lValueProd ({w : FinPlace D.E | D.IsChosen w} ∪ ϑ.Q)
             (p.character * ϑ.toAutChar)⁻¹ 1 := by
 ```
-<sub>`frag:390bbf54` · L169–188 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`CriticalPair.IsRamified`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-5b128f09), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`detPeriod`](../../../OneLift/HeckeValues/PeriodAtOne.lean/02-detKernel-and-1-more.md#frag-dcdc2e09), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`lValueProd`](../../../../Lib/SiegelWeil/Tower/FiniteTateIntegral.lean/02-lValueProd-and-2-more.md#frag-579e9da0) +3 more</sub>
+<sub>`frag:390bbf54` · L169–188 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`CriticalPair.IsRamified`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-5b128f09), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`detPeriod`](../../../OneLift/HeckeValues/PeriodAtOne.lean/02-detKernel-and-1-more.md#frag-dcdc2e09), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +122,7 @@ TODO(agent): one line saying what this block is.
     simpa [places_twistModulus, inv_mul_cancel_comm] using norm_γ
   grind [norm_zero]
 ```
-<sub>`frag:43c056fa` · L190–203 · uses [`exists_mul_stdClassSum_modKernelStdSpace_eq_one`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/06-exists_mul_stdClassSum_modKernelStdSpace_eq_one.md#frag-a0238dc8), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`detPeriod`](../../../OneLift/HeckeValues/PeriodAtOne.lean/02-detKernel-and-1-more.md#frag-dcdc2e09), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`isTameFor_of_hasWeight`](../../../OneLift/ComparisonOperator/ExchangeData.lean/32-isTameFor_of_hasWeight.md#frag-9cc94010), [`hasWeight_mul_upsilonU1`](06-hasWeight_mul_upsilonU1.md#frag-0894c223), [`lValueProd`](../../../../Lib/SiegelWeil/Tower/FiniteTateIntegral.lean/02-lValueProd-and-2-more.md#frag-579e9da0) +2 more</sub>
+<sub>`frag:43c056fa` · L190–203 · uses [`exists_mul_stdClassSum_modKernelStdSpace_eq_one`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/06-exists_mul_stdClassSum_modKernelStdSpace_eq_one.md#frag-a0238dc8), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`detPeriod`](../../../OneLift/HeckeValues/PeriodAtOne.lean/02-detKernel-and-1-more.md#frag-dcdc2e09), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`isTameFor_of_hasWeight`](../../../OneLift/ComparisonOperator/ExchangeData.lean/32-isTameFor_of_hasWeight.md#frag-9cc94010) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

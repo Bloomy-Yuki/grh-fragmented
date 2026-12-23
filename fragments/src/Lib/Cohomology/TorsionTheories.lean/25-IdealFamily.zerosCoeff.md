@@ -38,6 +38,7 @@ content_hash: f950d239455e
 **Depends on:**
 - [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IdealFamily`](21-IdealFamily-and-1-more.md#frag-75bdbdb9)
+- [`Comparison`](../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`map`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
@@ -46,6 +47,7 @@ content_hash: f950d239455e
 - [`Theory.isCohomDense_botLocus`](36-Theory.isCohomDense_botLocus.md#frag-86db49e9)
 - [`Theory.onZeros`](37-Theory.onZeros.md#frag-0c5cdd15)
 - [`IdealFamily.constToZeros`](41-IdealFamily.constToZeros.md#frag-c6a3dfbe)
+- [`isFiniteLerayHirsch_principal_open`](../../PadicComparison/Duality/GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-ff996b0c) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`zerosEquiv`](../../PadicComparison/Duality/LineIntegration.lean/03-zerosEquiv.md#frag-9f510dae) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`extendToZeros`](../../PadicComparison/Duality/LineIntegration.lean/04-extendToZeros.md#frag-ebc07f1c) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`isFiniteLerayHirsch_topPoints_of_surjective`](../../PadicComparison/Duality/LineIntegration.lean/30-isFiniteLerayHirsch_topPoints_of_surjective.md#frag-d3d4196c) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
@@ -70,7 +72,7 @@ def IdealFamily.zerosCoeff (G : AbFunctor C) {ι : C ⥤ CommRingCat.{0}} (I : I
   map f := AddCommGrpCat.ofHom
     (QuotientAddGroup.map _ _ (G.map f).hom fun x hx d g hd ↦ by simpa using hx d (f ≫ g) hd)
 ```
-<sub>`frag:4abaee7f` · L630–638 · uses [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`IdealFamily`](21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`map`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0)</sub>
+<sub>`frag:4abaee7f` · L630–638 · uses [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`IdealFamily`](21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`Comparison`](../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`map`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

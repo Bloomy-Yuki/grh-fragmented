@@ -38,6 +38,7 @@ content_hash: b57026cd0a24
 
 **Depends on:**
 - [`IsSteep`](../SteepParameters.lean/04-IsSteep.md#frag-3e37e1ae) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`IsSteep.conjTranspose_mul_signMatrix_mul_apply`](25-IsSteep.conjTranspose_mul_signMatrix_mul_apply.md#frag-28553273)
 
@@ -70,7 +71,7 @@ lemma IsSteep.conjTranspose_mul_signMatrix_mul_apply_of_real {α β : Type} (hl 
   rw [hl.conjTranspose_mul_signMatrix_mul_apply]
   simp [alternatingSignForm, hA_inl, hA_inr, hA'_inr]
 ```
-<sub>`frag:4adb65e8` · L534–546 · uses [`IsSteep`](../SteepParameters.lean/04-IsSteep.md#frag-3e37e1ae), [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`IsSteep.conjTranspose_mul_signMatrix_mul_apply`](25-IsSteep.conjTranspose_mul_signMatrix_mul_apply.md#frag-28553273)</sub>
+<sub>`frag:4adb65e8` · L534–546 · uses [`IsSteep`](../SteepParameters.lean/04-IsSteep.md#frag-3e37e1ae), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`IsSteep.conjTranspose_mul_signMatrix_mul_apply`](25-IsSteep.conjTranspose_mul_signMatrix_mul_apply.md#frag-28553273)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

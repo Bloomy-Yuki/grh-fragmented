@@ -38,7 +38,10 @@ content_hash: f00ed915dcde
 
 **Depends on:**
 - [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf)
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Letter`, `letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`liftIdeal`](22-constantAt-and-2-more.md#frag-d4056902)
 - [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`KummerChart.differentBound`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-2cc6cf63) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
@@ -69,7 +72,7 @@ lemma exists_p_pow_mul_z_pow_mem_liftIdeal_and_le {S : PairingSide O} {r a ω J 
       c ≤ J * (k.differentBound * ω + padicValNat p ω.factorial) ∧
       (n : ℝ) ≤ a / p ^ J + ω / (p - 1) := by
 ```
-<sub>`frag:f24c931d` · L1265–1275 · uses [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`liftIdeal`](22-constantAt-and-2-more.md#frag-d4056902), [`letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-880bf157), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`KummerChart.differentBound`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-2cc6cf63)</sub>
+<sub>`frag:f24c931d` · L1265–1275 · uses [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`liftIdeal`](22-constantAt-and-2-more.md#frag-d4056902), [`letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-880bf157), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +108,7 @@ TODO(agent): one line saying what this block is.
       _ ≤ (a / p ^ J + ω / (p - 1) + ω) / p := by gcongr
       _ = a / p ^ (J + 1) + ω / (p - 1) := by field
 ```
-<sub>`frag:c0728901` · L1277–1292 · uses [`letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-880bf157), [`KummerChart.differentBound`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-2cc6cf63), [`p_pow_mul_z_pow_div_mem_liftIdeal`](40-p_pow_mul_z_pow_div_mem_liftIdeal.md#frag-b62e37ca)</sub>
+<sub>`frag:c0728901` · L1277–1292 · uses [`letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-880bf157), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KummerChart.differentBound`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-2cc6cf63), [`p_pow_mul_z_pow_div_mem_liftIdeal`](40-p_pow_mul_z_pow_div_mem_liftIdeal.md#frag-b62e37ca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

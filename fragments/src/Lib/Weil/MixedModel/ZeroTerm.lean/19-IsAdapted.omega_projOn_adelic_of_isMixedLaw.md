@@ -58,7 +58,8 @@ content_hash: 2df1c3015bdb
 - [`idem_compl`](../../../Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-1ad00dcd) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsAdapted.omega_projOn_of_isMixedLaw`](18-IsAdapted.omega_projOn_of_isMixedLaw.md#frag-a6a0ed05)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`projOn_homSlice_zero`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/04-projOn_homSlice_zero.md#frag-d0c9c583) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 <!-- /frag:links -->
 
 <a id="frag-31bbaa27"></a>

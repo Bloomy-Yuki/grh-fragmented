@@ -37,6 +37,9 @@ content_hash: 9ff1f88b1d5a
 
 **Depends on:**
 - [`IsFrameSet`](06-IsFrameSet.md#frag-586e3c63)
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Classes`, `G`, `frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`Shape.k`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -48,11 +51,13 @@ content_hash: 9ff1f88b1d5a
 - [`colLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-643fe847) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 - [`varrho_add_two_le_b_pow`](09-varrho_add_two_le_b_pow.md#frag-7707029d)
-- [`Classes`, `G`, `frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`encard_le_of_encard_range_le`](02-encard_le_of_encard_range_le.md#frag-7dab79fc)
 - [`IsFrameSet.mono`](07-IsFrameSet.mono-and-1-more.md#frag-6d0957a4)
+- [`IsFrameSet.encard_range_frameProducts_le`](08-IsFrameSet.encard_range_frameProducts_le.md#frag-4b297781)
+- [`IsFrameSet.encard_le_of_frameProducts_eq`](17-IsFrameSet.encard_le_of_frameProducts_eq.md#frag-7d2cf7e8)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`encard_setOf_isNearTermAt_and_le_termLattice_le`](19-encard_setOf_isNearTermAt_and_le_termLattice_le.md#frag-1b56b58f)
 <!-- /frag:links -->
 
 <a id="frag-1df2893a"></a>
@@ -79,7 +84,7 @@ theorem IsFrameSet.encard_le (hB : S.IsFrameSet c B)
     (h_le_termLattice : ∀ p ∈ B, L ≤ S.termLattice c p.1 p.2) :
     B.encard ≤ ENNReal.ofReal (S.b ^ (2000 * 𝔰.n ^ 6 * (l + 1) * numInfPlaces E)) := by
 ```
-<sub>`frag:1df2893a` · L552–565 · uses [`IsFrameSet`](06-IsFrameSet.md#frag-586e3c63), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsLatticeOfRank`](../Discriminants.lean/17-IsLatticeOfRank.md#frag-d0845573), [`classLatticeX₀`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-ce0f2dc2), [`discriminant`](../Discriminants.lean/18-discriminant.md#frag-9e2f6d2d) +3 more</sub>
+<sub>`frag:1df2893a` · L552–565 · uses [`IsFrameSet`](06-IsFrameSet.md#frag-586e3c63), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -137,7 +142,7 @@ TODO(agent): one line saying what this block is.
 
 end Rounds
 ```
-<sub>`frag:d1ad4043` · L567–604 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`colLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-643fe847), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad), [`varrho_add_two_le_b_pow`](09-varrho_add_two_le_b_pow.md#frag-7707029d), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) +5 more</sub>
+<sub>`frag:d1ad4043` · L567–604 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`colLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-643fe847), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad), [`varrho_add_two_le_b_pow`](09-varrho_add_two_le_b_pow.md#frag-7707029d) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -35,7 +35,9 @@ content_hash: 6edc7599644f
 <!-- frag:links -->
 **Source:** [`src/Lib/Cohomology/Etale/BijectiveComparisons.lean` L898–913](../../../../../../src/Lib/Cohomology/Etale/BijectiveComparisons.lean#L898-L913) · **File overview:** [BijectiveComparisons.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
 - [`HasUniversalPoints`](43-HasUniversalPoints.md#frag-3f5593a0)
@@ -68,7 +70,7 @@ structure IsUnivPoint {A : C} (y : Y.obj A) {B : C'} (x : Y'.obj B) (s : A ⟶ c
   /-- The map `F A → F (c.functor B) → F' B` on coefficients is bijective. -/
   coeff_bijective : Bijective fun a : F.obj A ↦ c.coeffHom B (F.map s a)
 ```
-<sub>`frag:64837f24` · L898–913</sub>
+<sub>`frag:64837f24` · L898–913 · uses [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

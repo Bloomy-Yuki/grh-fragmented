@@ -37,6 +37,7 @@ content_hash: b45e8ee7e3be
 
 **Depends on:**
 - [`HasGap`](06-HasGap.md#frag-7c793ca7)
+- [`HCParam`](05-HCParam-and-3-more.md#frag-52a433a9)
 - [`paramAddRho`, `twoRho`](04-weightMinors-and-9-more.md#frag-d6b43685)
 - [`card_lt_add_card_gt_add_one`](12-card_lt_add_card_gt_add_one.md#frag-38791fbd)
 
@@ -67,7 +68,7 @@ theorem two_mul_paramAddRho (hg : l.HasGap h) (i : n) :
     grind [card_lt_add_card_gt_add_one hg.injective i, hg.parity i]
   rw [paramAddRho, Int.mul_ediv_cancel' h_even.two_dvd]
 ```
-<sub>`frag:13548a7e` · L333–342 · uses [`HasGap`](06-HasGap.md#frag-7c793ca7), [`paramAddRho`](04-weightMinors-and-9-more.md#frag-d6b43685), [`twoRho`](04-weightMinors-and-9-more.md#frag-a30e80a4), [`card_lt_add_card_gt_add_one`](12-card_lt_add_card_gt_add_one.md#frag-38791fbd)</sub>
+<sub>`frag:13548a7e` · L333–342 · uses [`HasGap`](06-HasGap.md#frag-7c793ca7), [`HCParam`](05-HCParam-and-3-more.md#frag-52a433a9), [`paramAddRho`](04-weightMinors-and-9-more.md#frag-d6b43685), [`twoRho`](04-weightMinors-and-9-more.md#frag-a30e80a4), [`card_lt_add_card_gt_add_one`](12-card_lt_add_card_gt_add_one.md#frag-38791fbd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

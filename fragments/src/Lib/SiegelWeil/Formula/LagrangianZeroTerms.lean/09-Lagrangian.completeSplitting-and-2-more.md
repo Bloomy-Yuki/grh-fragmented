@@ -39,7 +39,8 @@ content_hash: b820f2da4e86
 **Source:** [`src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean` L185–201](../../../../../../src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean#L185-L201) · **File overview:** [LagrangianZeroTerms.lean](README.md)
 
 **Depends on:**
-- [`CompleteSplitting`](02-CompleteSplitting-and-2-more.md#frag-fc89c7d8)
+- [`CompleteSplitting`, `Lagrangian`](02-CompleteSplitting-and-2-more.md#frag-fc89c7d8)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Lagrangian.exists_completeSplitting`](08-Lagrangian.exists_completeSplitting.md#frag-4ef6b0d7)
 
 **Used by:**
@@ -47,6 +48,7 @@ content_hash: b820f2da4e86
 - [`New.SiegelWeil.exists_zeroTerm_transferPoint_eq`](36-New.SiegelWeil.exists_zeroTerm_transferPoint_eq.md#frag-6a91f151)
 - [`New.SiegelWeil.tendsto_zeroTerm_of_notMem`](../WeilRange.lean/11-New.SiegelWeil.tendsto_zeroTerm_of_notMem.md#frag-37262b23) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`exists_graph_eq_of_zeroTerm_ne_zero`](../../RallisInner/Doubling.lean/15-exists_graph_eq_of_zeroTerm_ne_zero.md#frag-7b262a4e) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`New.SiegelWeil.siegel_weil`](../WeilRange.lean/16-New.SiegelWeil.siegel_weil.md#frag-b9f90c00) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`Lagrangian.zeroTerm`](11-Lagrangian.zeroTerm.md#frag-096c5f7b)
 - [`exists_lagrangian_equiv_containing`](18-exists_lagrangian_equiv_containing.md#frag-8e3a79c9)
 - [`lagrangian_isometrySplitting_comp_eq`](../WeilRange.lean/07-lagrangian_isometrySplitting_comp_eq.md#frag-91cb8921) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
@@ -70,7 +72,7 @@ def Lagrangian.completeSplitting :
     obtain ⟨r, P, hP⟩ := L.exists_completeSplitting
     exact ⟨⟨r, P⟩, hP⟩
 ```
-<sub>`frag:e9280fbc` · L185–191 · uses [`CompleteSplitting`](02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`Lagrangian.exists_completeSplitting`](08-Lagrangian.exists_completeSplitting.md#frag-4ef6b0d7)</sub>
+<sub>`frag:e9280fbc` · L185–191 · uses [`CompleteSplitting`](02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Lagrangian`](02-CompleteSplitting-and-2-more.md#frag-b1d7922b), [`Lagrangian.exists_completeSplitting`](08-Lagrangian.exists_completeSplitting.md#frag-4ef6b0d7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +94,7 @@ TODO(agent): one line saying what this block is.
 /-- The number of hyperbolic planes in the splitting chosen for the Lagrangian `L`. -/
 abbrev Lagrangian.numPlanes : ℕ := L.completeSplitting.val.fst
 ```
-<sub>`frag:b80000df` · L194–195 · uses [`Lagrangian.completeSplitting`](#frag-e9280fbc)</sub>
+<sub>`frag:b80000df` · L194–195 · uses [`Lagrangian.completeSplitting`](#frag-e9280fbc), [`Lagrangian`](02-CompleteSplitting-and-2-more.md#frag-b1d7922b), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +118,7 @@ TODO(agent): one line saying what this block is.
 abbrev Lagrangian.chosenSplitting : CompleteSplitting S (Fin L.numPlanes) :=
   L.completeSplitting.val.snd
 ```
-<sub>`frag:79fee6d0` · L198–201 · uses [`CompleteSplitting`](02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`Lagrangian.numPlanes`](#frag-b80000df), [`Lagrangian.completeSplitting`](#frag-e9280fbc)</sub>
+<sub>`frag:79fee6d0` · L198–201 · uses [`CompleteSplitting`](02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Lagrangian.numPlanes`](#frag-b80000df), [`Lagrangian`](02-CompleteSplitting-and-2-more.md#frag-b1d7922b), [`Lagrangian.completeSplitting`](#frag-e9280fbc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

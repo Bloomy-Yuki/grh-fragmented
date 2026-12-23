@@ -42,6 +42,7 @@ content_hash: 5a8445d76d27
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ResidueRing`, `places`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`SiegelWeil.IsSharpFn`](15-SiegelWeil.IsSharpFn.md#frag-f4234bb5)
+- [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`liftFn`](../../../Weil/DualPair/Defs.lean/13-liftFn.md#frag-62711b29) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`vecToMatrix`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -76,7 +77,7 @@ lemma SiegelWeil.IsSharpFn.isPrimitiveMatrix (hΨ : IsSharpFn S T b 𝔪 J Ψ) {
     (hw : w ∈ 𝔪.places) {x : m × n → 𝔸f E} (hx : 𝔪.liftFn (Ψ ∘ vecToMatrix) x ≠ 0) :
     IsPrimitiveMatrix (LocInt w).toSubring ((vecToMatrix x).map (evalAt w)) := by
 ```
-<sub>`frag:af5bba3d` · L524–533 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`SiegelWeil.IsSharpFn`](15-SiegelWeil.IsSharpFn.md#frag-f4234bb5), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`places`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +5 more</sub>
+<sub>`frag:af5bba3d` · L524–533 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`SiegelWeil.IsSharpFn`](15-SiegelWeil.IsSharpFn.md#frag-f4234bb5), [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`places`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +104,7 @@ TODO(agent): one line saying what this block is.
     rw [Matrix.mul_assoc, ← hk, Units.inv_mul]
   exact ⟨_, h_inv⟩
 ```
-<sub>`frag:8ce58332` · L535–541 · uses [`Rows.isPrimitiveMatrix_of_liftFn_ne_zero`](../../../Weil/DualPair/KernelDecay.lean/17-Rows.isPrimitiveMatrix_of_liftFn_ne_zero.md#frag-f56f3cad), [`vecToMatrix`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`Modulus.reductionGL`](../../../Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64), [`ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32)</sub>
+<sub>`frag:8ce58332` · L535–541 · uses [`Rows.isPrimitiveMatrix_of_liftFn_ne_zero`](../../../Weil/DualPair/KernelDecay.lean/17-Rows.isPrimitiveMatrix_of_liftFn_ne_zero.md#frag-f56f3cad), [`vecToMatrix`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`Modulus.reductionGL`](../../../Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64), [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

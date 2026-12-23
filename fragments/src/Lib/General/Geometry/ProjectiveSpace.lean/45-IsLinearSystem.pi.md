@@ -36,9 +36,13 @@ content_hash: f9fe13469bf4
 **Source:** [`src/Lib/General/Geometry/ProjectiveSpace.lean` L875–901](../../../../../../src/Lib/General/Geometry/ProjectiveSpace.lean#L875-L901) · **File overview:** [ProjectiveSpace.lean](README.md)
 
 **Depends on:**
+- [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`pi`](42-pi.md#frag-62b9b1f5)
+- [`IsLinearSystem`](12-IsLinearSystem.md#frag-2dbe73af)
 - [`landsIn_iInf`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-64588072) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0)
+- [`IsHomogeneousCoords.landsIn_iff_isUnit`, `IsHomogeneousCoords.transition_eq_mul_inverse`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-ad34876a)
 
 **Used by:**
 - [`pow`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/35-pow.md#frag-7cf1f2e2) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
@@ -56,7 +60,7 @@ TODO(agent): one line saying what this block is.
 /-- The Segre product of a finite family of linear systems is a linear system. -/
 lemma IsLinearSystem.pi (h : ∀ a : Λ, (N a).IsLinearSystem) : (pi N).IsLinearSystem where
 ```
-<sub>`frag:523509ea` · L875–876 · uses [`pi`](42-pi.md#frag-62b9b1f5)</sub>
+<sub>`frag:523509ea` · L875–876 · uses [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`pi`](42-pi.md#frag-62b9b1f5), [`IsLinearSystem`](12-IsLinearSystem.md#frag-2dbe73af)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +104,7 @@ TODO(agent): one line saying what this block is.
       rw [Ring.eq_mul_inverse_iff_mul_eq _ _ _ h_unit]
       simp [← prod_mul_distrib, h_mul]
 ```
-<sub>`frag:ccc17457` · L878–901 · uses [`landsIn_iInf`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-64588072), [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca)</sub>
+<sub>`frag:ccc17457` · L878–901 · uses [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`landsIn_iInf`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-64588072), [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0), [`IsHomogeneousCoords.landsIn_iff_isUnit`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-ad34876a), [`IsHomogeneousCoords.transition_eq_mul_inverse`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-8cccb936)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

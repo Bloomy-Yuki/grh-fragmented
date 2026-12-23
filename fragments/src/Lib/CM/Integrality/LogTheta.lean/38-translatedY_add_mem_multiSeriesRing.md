@@ -40,6 +40,7 @@ content_hash: 1593000d2abc
 - [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`taylorVia`, `linearSeries`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`translatedY`, `translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`multiSeriesRing`](28-multiSeriesRing.md#frag-4926773d)
 - [`subst_mem_multiSeriesRing`](36-subst_mem_multiSeriesRing.md#frag-7609e2c1)
 - [`taylorVia_translatedX_mem_integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/18-taylorVia_translatedX_mem_integralSeriesRing.md#frag-3e94fcb6) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
@@ -84,7 +85,7 @@ Elliptic Curves, IV.1 and IV.2) for the cubic of `C`, proved by Euler's addition
 lemma translatedY_add_mem_multiSeriesRing [PrimeSevenModEight d] :
     (taylorVia ιₚ C.translatedY).subst (linearSeries 1) ∈ C.multiSeriesRing !![1, 0; 0, 1] := by
 ```
-<sub>`frag:84a4e693` · L704–714 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`linearSeries`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`multiSeriesRing`](28-multiSeriesRing.md#frag-4926773d)</sub>
+<sub>`frag:84a4e693` · L704–714 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`linearSeries`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`multiSeriesRing`](28-multiSeriesRing.md#frag-4926773d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -163,7 +164,7 @@ end New
 
 end EulerAdditionFormula
 ```
-<sub>`frag:878237c5` · L716–774 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`linearSeries`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`multiSeriesRing`](28-multiSeriesRing.md#frag-4926773d), [`subst_mem_multiSeriesRing`](36-subst_mem_multiSeriesRing.md#frag-7609e2c1), [`taylorVia_translatedX_mem_integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/18-taylorVia_translatedX_mem_integralSeriesRing.md#frag-3e94fcb6), [`isSeriesGenerator_translatedY`](../../FormalGroup/IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b) +14 more</sub>
+<sub>`frag:878237c5` · L716–774 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`linearSeries`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`multiSeriesRing`](28-multiSeriesRing.md#frag-4926773d), [`subst_mem_multiSeriesRing`](36-subst_mem_multiSeriesRing.md#frag-7609e2c1), [`taylorVia_translatedX_mem_integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/18-taylorVia_translatedX_mem_integralSeriesRing.md#frag-3e94fcb6) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

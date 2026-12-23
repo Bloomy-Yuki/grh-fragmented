@@ -37,6 +37,7 @@ content_hash: 30fa0fd5e02f
 
 **Depends on:**
 - [`H`, `H.pushHom`, `H.push`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`tensorWith`, `tensorWith.mk`](08-asModules-and-3-more.md#frag-23d077af)
 - [`tensorWith.mk_add`](09-tensorWith.mk_add.md#frag-6562bbaa)
@@ -85,7 +86,7 @@ def baseChangeMap (n : ℕ) :
       -- By `push_comp`, as `tensorWith.mk T (t • m) Φ` is `tensorWith.mk T m Φ` followed by `t`.
       exact .symm (push_comp ..).symm
 ```
-<sub>`frag:09a5b542` · L204–221 · uses [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`tensorWith`](08-asModules-and-3-more.md#frag-23d077af), [`H.pushHom`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-731463c0), [`tensorWith.mk`](08-asModules-and-3-more.md#frag-2a555359), [`tensorWith.mk_add`](09-tensorWith.mk_add.md#frag-6562bbaa), [`H.push`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-ff6e04ec), [`tensorWith.mk_smul`](10-tensorWith.mk_smul.md#frag-e9e9e030) +1 more</sub>
+<sub>`frag:09a5b542` · L204–221 · uses [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`tensorWith`](08-asModules-and-3-more.md#frag-23d077af), [`H.pushHom`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-731463c0), [`tensorWith.mk`](08-asModules-and-3-more.md#frag-2a555359), [`tensorWith.mk_add`](09-tensorWith.mk_add.md#frag-6562bbaa), [`H.push`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-ff6e04ec) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

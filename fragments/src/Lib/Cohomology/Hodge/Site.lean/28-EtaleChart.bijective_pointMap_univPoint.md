@@ -41,6 +41,8 @@ content_hash: c0a0c9f20363
 - [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HodgeTest.sqZeroExt`](10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f)
 - [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`EtaleChart.univPoint`](26-EtaleChart.univPoint.md#frag-1072e21e)
 - [`HodgeTest.baseProj`](16-HodgeTest.baseProj.md#frag-e44eb019)
 - [`semilinearOfBasis`](08-HodgeTest.withIndex-and-1-more.md#frag-a50489a3)
@@ -70,7 +72,7 @@ morphism of pairs f : (R, R^d) → c to u followed by `sqZeroExt.map f`, is a bi
 lemma EtaleChart.bijective_pointMap_univPoint (c : HodgeTest k) :
     Bijective (pointMap (Y := HodgeTest.sqZeroExt ⋙ reprBy a.coordRing) ⟨a.univPoint⟩ c) := by
 ```
-<sub>`frag:003ea3ae` · L399–403 · uses [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`HodgeTest.sqZeroExt`](10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`EtaleChart.univPoint`](26-EtaleChart.univPoint.md#frag-1072e21e)</sub>
+<sub>`frag:003ea3ae` · L399–403 · uses [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`HodgeTest.sqZeroExt`](10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`EtaleChart.univPoint`](26-EtaleChart.univPoint.md#frag-1072e21e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +116,7 @@ TODO(agent): one line saying what this block is.
   exact bijective_iff_has_inverse.2 ⟨fun s ↦ ⟨inv s.down⟩,
     fun f ↦ ULift.down_injective (h_left f.down), fun s ↦ ULift.down_injective (h_right s.down)⟩
 ```
-<sub>`frag:ac5d3265` · L405–428 · uses [`HodgeTest.sqZeroExt`](10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`HodgeTest.baseProj`](16-HodgeTest.baseProj.md#frag-e44eb019), [`semilinearOfBasis`](08-HodgeTest.withIndex-and-1-more.md#frag-a50489a3), [`EtaleChart.univPoint`](26-EtaleChart.univPoint.md#frag-1072e21e), [`HodgeTest.sqZeroExt_map_comp_baseProj`](18-HodgeTest.snd_sqZeroExt_map_apply-and-2-more.md#frag-fc193827), [`EtaleChart.univPoint_comp_baseProj`](27-EtaleChart.univPoint_comp_baseProj-and-2-more.md#frag-ec115afb), [`HodgeTest.hom_ext`](17-HodgeTest.hom_ext.md#frag-022e9c53) +5 more</sub>
+<sub>`frag:ac5d3265` · L405–428 · uses [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HodgeTest.sqZeroExt`](10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`HodgeTest.baseProj`](16-HodgeTest.baseProj.md#frag-e44eb019), [`semilinearOfBasis`](08-HodgeTest.withIndex-and-1-more.md#frag-a50489a3), [`EtaleChart.univPoint`](26-EtaleChart.univPoint.md#frag-1072e21e), [`HodgeTest.sqZeroExt_map_comp_baseProj`](18-HodgeTest.snd_sqZeroExt_map_apply-and-2-more.md#frag-fc193827) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

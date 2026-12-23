@@ -37,9 +37,9 @@ content_hash: 824de904d1c2
 
 **Depends on:**
 - [`ReadsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/09-ReadsAt.md#frag-51a62771) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`schwartzBruhat`](../../../Adelic/Adeles/LocalFactors.lean/12-schwartzBruhat.md#frag-5b2db5bb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`IsSchwartzBruhat`](../../MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`vecToMatrix`, `matrixToVec`](../Defs.lean/02-homSigns-and-2-more.md#frag-1761b970) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
@@ -48,6 +48,7 @@ content_hash: 824de904d1c2
 - [`slice_localDatum`](../../MixedModel/Slices.lean/19-slice_localDatum.md#frag-90da110a) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`ReadsAt.pairWeil_localDatum_of_mem_supportedOn`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/05-ReadsAt.pairWeil_localDatum_of_mem_supportedOn.md#frag-df3f19b5) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
 - [`hasIntegrableTerms_localDatum_of_eq_stdDatum`](../../../../New/Determinant/Exchange/LargeTriple.lean/06-hasIntegrableTerms_localDatum_of_eq_stdDatum.md#frag-9e495f30) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`theta_zeroTerm_stdColDatum_eq_zero`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/13-theta_zeroTerm_stdColDatum_eq_zero.md#frag-68e6eea6) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 <!-- /frag:links -->
 
 <a id="frag-b981d5fc"></a>
@@ -65,7 +66,7 @@ vanishes outside `U`, then `y ↦ φ (π y)` is Schwartz–Bruhat above `A`. -/
 lemma ReadsAt.isSchwartzBruhat (h_read : ReadsAt A π) (hφ : φ ∈ schwartzBruhat U) :
     IsSchwartzBruhat A fun x : n' × n → 𝔸f E ↦ φ ((vecToMatrix x).map π) := by
 ```
-<sub>`frag:b981d5fc` · L397–401 · uses [`ReadsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/09-ReadsAt.md#frag-51a62771), [`schwartzBruhat`](../../../Adelic/Adeles/LocalFactors.lean/12-schwartzBruhat.md#frag-5b2db5bb), [`IsSchwartzBruhat`](../../MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`vecToMatrix`](../Defs.lean/02-homSigns-and-2-more.md#frag-1761b970)</sub>
+<sub>`frag:b981d5fc` · L397–401 · uses [`ReadsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/09-ReadsAt.md#frag-51a62771), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`schwartzBruhat`](../../../Adelic/Adeles/LocalFactors.lean/12-schwartzBruhat.md#frag-5b2db5bb), [`IsSchwartzBruhat`](../../MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d), [`vecToMatrix`](../Defs.lean/02-homSigns-and-2-more.md#frag-1761b970)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
 
 end
 ```
-<sub>`frag:39c047e6` · L403–412 · uses [`matrixToVec`](../Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`vecToMatrix`](../Defs.lean/02-homSigns-and-2-more.md#frag-1761b970)</sub>
+<sub>`frag:39c047e6` · L403–412 · uses [`matrixToVec`](../Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`vecToMatrix`](../Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

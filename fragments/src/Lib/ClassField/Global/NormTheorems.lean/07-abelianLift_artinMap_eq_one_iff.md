@@ -38,6 +38,7 @@ content_hash: dfac4d1ddb30
 **Depends on:**
 - [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`artinMap`](../../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`IsTotallyPositive`](../../Places/Ideles.lean/09-IsTotallyPositive.md#frag-77c50120) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`principalIdele`, `idelesUnitOff`, `ideleAt`, `locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac) · `src/Lib/ClassField/Places/Ideles.lean`
@@ -83,7 +84,7 @@ lemma abelianLift_artinMap_eq_one_iff (a : (𝔸f K)ˣ) :
       ∃ (x : Kˣ) (y : (𝔸f L)ˣ),
         IsTotallyPositive x.val ∧ a = principalIdele x * Units.map (adeleNorm K L) y := by
 ```
-<sub>`frag:23aa0401` · L185–191 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0), [`artinMap`](../../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21), [`IsTotallyPositive`](../../Places/Ideles.lean/09-IsTotallyPositive.md#frag-77c50120), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a)</sub>
+<sub>`frag:23aa0401` · L185–191 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0), [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`artinMap`](../../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21), [`IsTotallyPositive`](../../Places/Ideles.lean/09-IsTotallyPositive.md#frag-77c50120), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -163,7 +164,7 @@ TODO(agent): one line saying what this block is.
 
 end New
 ```
-<sub>`frag:7eb57df9` · L193–252 · uses [`IsTotallyPositive`](../../Places/Ideles.lean/09-IsTotallyPositive.md#frag-77c50120), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a), [`idelesUnitOff`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1), [`isCompact_idelesUnitOff_empty`](../../Places/Ideles.lean/04-isCompact_idelesUnitOff_empty-and-1-more.md#frag-693f7a5e), [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2), [`QZChar.eventually_artinAt_eq_one`](../ArtinMap.lean/09-QZChar.eventually_artinAt_eq_one.md#frag-2ea43f8a) +18 more</sub>
+<sub>`frag:7eb57df9` · L193–252 · uses [`IsTotallyPositive`](../../Places/Ideles.lean/09-IsTotallyPositive.md#frag-77c50120), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a), [`idelesUnitOff`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1), [`isCompact_idelesUnitOff_empty`](../../Places/Ideles.lean/04-isCompact_idelesUnitOff_empty-and-1-more.md#frag-693f7a5e), [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2), [`QZChar.eventually_artinAt_eq_one`](../ArtinMap.lean/09-QZChar.eventually_artinAt_eq_one.md#frag-2ea43f8a) +19 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

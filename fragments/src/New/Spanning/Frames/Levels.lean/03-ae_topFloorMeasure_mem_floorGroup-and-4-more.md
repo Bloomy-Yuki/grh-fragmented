@@ -43,7 +43,8 @@ content_hash: 9984e725b845
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`PlaceData`](02-PlaceData.md#frag-bd9f0c39)
-- [`Shape.n`, `Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.n`, `Shape.Form`, `Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`orbitPoint`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
@@ -100,7 +101,7 @@ lemma ae_topFloorMeasure_mem_floorGroup (F : PlaceData ι T m) : ∀ᵐ x : T.G 
   x ∈ floorGroup 𝔰.ϱ :=
   F.topFloorMeasure_mem_and_map_eq.left
 ```
-<sub>`frag:7a9bf2b7` · L121–124 · uses [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4)</sub>
+<sub>`frag:7a9bf2b7` · L121–124 · uses [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +127,7 @@ lemma map_orbitPoint_topFloorMeasure (F : PlaceData ι T m) :
     F.topFloorMeasure.map (orbitPoint 𝔰.top) = F.floorQuadricMeasure 𝔰.top :=
   F.topFloorMeasure_mem_and_map_eq.right
 ```
-<sub>`frag:a13c7d15` · L127–132 · uses [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`orbitPoint`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb)</sub>
+<sub>`frag:a13c7d15` · L127–132 · uses [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`orbitPoint`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -150,7 +151,7 @@ last frame vector. -/
 lemma ae_measureH_mem_besselH (F : PlaceData ι T m) : ∀ᵐ x : T.G ∂F.measureH, x ∈ besselH :=
   F.measureH_mem_and_invariant_and_le_one.left
 ```
-<sub>`frag:f7d9424b` · L135–138 · uses [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4)</sub>
+<sub>`frag:f7d9424b` · L135–138 · uses [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -175,7 +176,7 @@ lemma measureH_mconv_dirac (F : PlaceData ι T m) {s : T.G} (hs : s ∈ besselH)
   obtain ⟨-, h_right, -⟩ := F.measureH_mem_and_invariant_and_le_one
   exact h_right s hs
 ```
-<sub>`frag:bf6167ed` · L141–145 · uses [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4)</sub>
+<sub>`frag:bf6167ed` · L141–145 · uses [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -201,7 +202,7 @@ lemma measureH_setOf_mul_mem_boxSet_le_one (g : T.G) :
   obtain ⟨-, -, h_mass⟩ := F.measureH_mem_and_invariant_and_le_one
   exact h_mass g
 ```
-<sub>`frag:40fd919e` · L148–153 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4)</sub>
+<sub>`frag:40fd919e` · L148–153 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData`](02-PlaceData.md#frag-bd9f0c39)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -46,7 +46,7 @@ content_hash: 1adecda514d2
 - [`atGeneric`](../HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`IsPosRiemann`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`HolomorphicAt`](../HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-56783a19) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
-- [`pull`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`pull`, `IsFrame`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`LineBundle.picClass_eq_iff`](../../../General/Geometry/LineBundles.lean/43-LineBundle.picClass_eq_iff.md#frag-007ac90a) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`ComplexPoint`](../HolomorphicFamilies.lean/03-instance-ValuativeArc-C-and-2-more.md#frag-2445b47b) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
@@ -173,7 +173,7 @@ TODO(agent): one line saying what this block is.
     · simp [θ, χ, σ_add l hl, hL l hl, exp_add, fieldEq]
   exact ⟨B, χ, θ, hN.isLinearSystem, h_data, θ_mem, fun z ↦ h_lifts.smul (σ_ne z).isUnit⟩
 ```
-<sub>`frag:0d50acca` · L424–493 · uses [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`HasThetaCoords`](../HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582), [`atGeneric`](../HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`HolomorphicAt`](../HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-56783a19), [`pull`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`LineBundle.picClass_eq_iff`](../../../General/Geometry/LineBundles.lean/43-LineBundle.picClass_eq_iff.md#frag-007ac90a), [`ComplexPoint`](../HolomorphicFamilies.lean/03-instance-ValuativeArc-C-and-2-more.md#frag-2445b47b), [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) +6 more</sub>
+<sub>`frag:0d50acca` · L424–493 · uses [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`HasThetaCoords`](../HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582), [`atGeneric`](../HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`HolomorphicAt`](../HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-56783a19), [`pull`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`IsFrame`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-9d63ea3f), [`LineBundle.picClass_eq_iff`](../../../General/Geometry/LineBundles.lean/43-LineBundle.picClass_eq_iff.md#frag-007ac90a), [`ComplexPoint`](../HolomorphicFamilies.lean/03-instance-ValuativeArc-C-and-2-more.md#frag-2445b47b) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

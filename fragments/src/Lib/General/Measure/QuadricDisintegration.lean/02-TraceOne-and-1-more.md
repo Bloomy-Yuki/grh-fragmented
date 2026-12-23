@@ -54,6 +54,7 @@ content_hash: a2aa6f894441
 - [`heisenbergElem_mulVec_single_eStar`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/03-heisenbergElem_mulVec_single_eStar.md#frag-59394cc2) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`exists_integralPlace`](../../../../New/Spanning/MainTerm/FillingLevel.lean/18-exists_integralPlace.md#frag-069e9d81) · `src/New/Spanning/MainTerm/FillingLevel.lean`
 - [`exists_mem_besselU_eq_eichlerMap`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/21-exists_mem_besselU_eq_eichlerMap.md#frag-3ad2ae1d) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`instance : TraceOne (𝔸f E)`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/37-instance-TraceOne-Af-E.md#frag-81a91089) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`exists_eichler_mem_latticeStabilizer`](../../../../New/Spanning/Unfolding/Climbing.lean/49-exists_eichler_mem_latticeStabilizer.md#frag-91062a7d) · `src/New/Spanning/Unfolding/Climbing.lean`
 <!-- /frag:links -->
 

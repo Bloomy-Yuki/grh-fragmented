@@ -39,6 +39,7 @@ content_hash: d6ca8eafc5fb
 - [`QZChar`](12-QZChar.md#frag-d0b0f789)
 - [`H2`](07-H2-and-1-more.md#frag-6a099826)
 - [`carry_smul_mem_Z2`](14-carry_smul_mem_Z2.md#frag-f17a7dba)
+- [`QZ.carry`](09-actionRep-and-7-more.md#frag-2036b46e)
 
 **Used by:**
 - [`IsClassOfInvariant`](20-IsClassOfInvariant.md#frag-7b06a2ff)
@@ -107,7 +108,7 @@ end New
 
 end CyclicClass
 ```
-<sub>`frag:a0ec8896` · L269–294 · uses [`QZChar`](12-QZChar.md#frag-d0b0f789), [`H2`](07-H2-and-1-more.md#frag-6a099826), [`carry_smul_mem_Z2`](14-carry_smul_mem_Z2.md#frag-f17a7dba)</sub>
+<sub>`frag:a0ec8896` · L269–294 · uses [`QZChar`](12-QZChar.md#frag-d0b0f789), [`H2`](07-H2-and-1-more.md#frag-6a099826), [`carry_smul_mem_Z2`](14-carry_smul_mem_Z2.md#frag-f17a7dba), [`QZ.carry`](09-actionRep-and-7-more.md#frag-2036b46e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

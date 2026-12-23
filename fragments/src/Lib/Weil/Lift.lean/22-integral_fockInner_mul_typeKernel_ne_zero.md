@@ -40,11 +40,12 @@ content_hash: 368defed7907
 - [`WeilData`](../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`FockDualPair`](../../DiscreteSeries/Theta/FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`_root_.New.OscillatorPair`](../Fock/OscillatorPair.lean/21-_root_.New.OscillatorPair.md#frag-277684b2) · `src/Lib/Weil/Fock/OscillatorPair.lean`
-- [`IsJointHarmonic`](../../DiscreteSeries/Theta/FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`USign`](../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`fockSpace`, `fockInner`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f) · `src/Lib/Weil/Fock/Basic.lean`
+- [`IsJointHarmonic`](../../DiscreteSeries/Theta/FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`piTensor`](../Fock/Basic.lean/33-piTensor.md#frag-8746ce8b) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`piTensor`](../Fock/Basic.lean/33-piTensor.md#frag-8746ce8b) · `src/Lib/Weil/Fock/Basic.lean`
 - [`polyVector`](../Fock/Basic.lean/26-polyVector.md#frag-5dc10160) · `src/Lib/Weil/Fock/Basic.lean`
 - [`typeKernel`](../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`integratedRep`](../../DiscreteSeries/Rigidity/KernelFixes.lean/03-integratedRep.md#frag-492dffd6) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
@@ -52,6 +53,7 @@ content_hash: 368defed7907
 - [`fockInner_piTensor`](../Fock/Basic.lean/34-piTensor_apply-and-2-more.md#frag-ba641a15) · `src/Lib/Weil/Fock/Basic.lean`
 - [`integral_typeKernel_smul_piTensor`](18-integral_typeKernel_smul_piTensor.md#frag-0488c790)
 - [`isCuspKernel_typeKernel_neg_of_isJointHarmonic`](19-isCuspKernel_typeKernel_neg_of_isJointHarmonic.md#frag-a2478a77)
+- [`re_inner_integratedRep_pos`](../../DiscreteSeries/Theta/LocalCorrespondence.lean/23-re_inner_integratedRep_pos.md#frag-69806621) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 
 **Used by:**
 - [`isHalfEdge_of_oscillatorPair`](23-isHalfEdge_of_oscillatorPair.md#frag-5dd51ee9)
@@ -82,7 +84,7 @@ theorem integral_fockInner_mul_typeKernel_ne_zero {T : InfinitePlace E → FockD
     ∫ x : GInf E s, fockInner Φ₀ (Ω (x, 1) Φ₀) *
       (conj (typeKernel (-l) s x) / typeKernel (-l) s 1) ≠ 0 := by
 ```
-<sub>`frag:a6cde36c` · L626–640 · uses [`WeilData`](../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FockDualPair`](../../DiscreteSeries/Theta/FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`_root_.New.OscillatorPair`](../Fock/OscillatorPair.lean/21-_root_.New.OscillatorPair.md#frag-277684b2), [`IsJointHarmonic`](../../DiscreteSeries/Theta/FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c), [`fockSpace`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`piTensor`](../Fock/Basic.lean/33-piTensor.md#frag-8746ce8b), [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) +3 more</sub>
+<sub>`frag:a6cde36c` · L626–640 · uses [`WeilData`](../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FockDualPair`](../../DiscreteSeries/Theta/FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`_root_.New.OscillatorPair`](../Fock/OscillatorPair.lean/21-_root_.New.OscillatorPair.md#frag-277684b2), [`USign`](../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`fockSpace`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`IsJointHarmonic`](../../DiscreteSeries/Theta/FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +118,7 @@ TODO(agent): one line saying what this block is.
     (isCuspKernel_typeKernel_neg_of_isJointHarmonic hΦ).apply_one_ne_zero
   exact ne_zero_of_re_pos ((hp w).re_inner_integratedRep_pos (hΦ w))
 ```
-<sub>`frag:410a406e` · L642–655 · uses [`fockSpace`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`integratedRep`](../../DiscreteSeries/Rigidity/KernelFixes.lean/03-integratedRep.md#frag-492dffd6), [`polyVector`](../Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`typeKernel`](../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`conj_dsKernel_neg`](../../DiscreteSeries/Rigidity/KernelFixes.lean/02-continuous_dsKernel-and-1-more.md#frag-725a100e), [`fockInner`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46), [`fockInner_piTensor`](../Fock/Basic.lean/34-piTensor_apply-and-2-more.md#frag-ba641a15) +2 more</sub>
+<sub>`frag:410a406e` · L642–655 · uses [`fockSpace`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`integratedRep`](../../DiscreteSeries/Rigidity/KernelFixes.lean/03-integratedRep.md#frag-492dffd6), [`USign`](../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`polyVector`](../Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`typeKernel`](../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`conj_dsKernel_neg`](../../DiscreteSeries/Rigidity/KernelFixes.lean/02-continuous_dsKernel-and-1-more.md#frag-725a100e), [`fockInner`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,9 +37,9 @@ content_hash: 03119ffbfab7
 **Source:** [`src/Lib/PadicHodge/Limit/CrystallineLimit.lean` L609–650](../../../../../../src/Lib/PadicHodge/Limit/CrystallineLimit.lean#L609-L650) · **File overview:** [CrystallineLimit.lean](README.md)
 
 **Depends on:**
+- [`PadicRep`](04-PadicRep.md#frag-7e2ffede)
 - [`groupRingHom`](07-groupRingHom-and-1-more.md#frag-c0454a84)
 - [`nsmulRange`](../../../General/Algebra/AdicCompletion.lean/37-nsmulRange.md#frag-4a213a7f) · `src/Lib/General/Algebra/AdicCompletion.lean`
-- [`PadicRep`](04-PadicRep.md#frag-7e2ffede)
 - [`Amax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`nsmulRange.map_mem`](../../../General/Algebra/AdicCompletion.lean/38-nsmulRange.map_mem-and-2-more.md#frag-d38b017a) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
@@ -80,7 +80,7 @@ private lemma baseChange_mem_nsmulRange_and_eq_zero_of_eq_zero {T : AlgCat ℤ_[
     q.toLinearMap.baseChange Amax v ∈ nsmulRange (p ^ k) (Amax ⊗[ℤ_[p]] T) ∧
       ∀ l ≤ k, (π l).toLinearMap.baseChange Amax v = 0 := by
 ```
-<sub>`frag:a4c871a1` · L609–631 · uses [`groupRingHom`](07-groupRingHom-and-1-more.md#frag-c0454a84), [`nsmulRange`](../../../General/Algebra/AdicCompletion.lean/37-nsmulRange.md#frag-4a213a7f), [`PadicRep`](04-PadicRep.md#frag-7e2ffede), [`Amax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d)</sub>
+<sub>`frag:a4c871a1` · L609–631 · uses [`PadicRep`](04-PadicRep.md#frag-7e2ffede), [`groupRingHom`](07-groupRingHom-and-1-more.md#frag-c0454a84), [`nsmulRange`](../../../General/Algebra/AdicCompletion.lean/37-nsmulRange.md#frag-4a213a7f), [`Amax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

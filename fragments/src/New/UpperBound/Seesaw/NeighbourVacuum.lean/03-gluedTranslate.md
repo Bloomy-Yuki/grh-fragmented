@@ -40,6 +40,8 @@ content_hash: a0e814fb130d
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Seesaw.doubleLiftGluing`](../../Objects/Columns.lean/06-Seesaw.doubleLiftGluing.md#frag-8542a171) · `src/New/UpperBound/Objects/Columns.lean`
 - [`vacElem_mem_finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/46-vacElem_mem_finitePart.md#frag-5e037009) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`Space.heisenbergFinPart`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/05-schurCoeffPoly-and-1-more.md#frag-f2c0cb83) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 
 **Used by:**
 - [`exists_isAdmissibleCombination_evaluatedDatum`](../GoodDatum.lean/18-exists_isAdmissibleCombination_evaluatedDatum.md#frag-e3c3258a) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
@@ -71,7 +73,7 @@ def gluedTranslate (N : ℕ) [Fact N.Prime] (P : Finset (FinPlace E))
       ((stdSpace E X').hom (stdSpace E (X'' ⊕ Unit))).heisenbergFinPart t.2
         ⟨((stdSpace E X').hom (stdSpace E (X'' ⊕ Unit))).vacElem, vacElem_mem_finitePart⟩)
 ```
-<sub>`frag:f99cace8` · L62–73 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Seesaw.doubleLiftGluing`](../../Objects/Columns.lean/06-Seesaw.doubleLiftGluing.md#frag-8542a171), [`vacElem_mem_finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/46-vacElem_mem_finitePart.md#frag-5e037009)</sub>
+<sub>`frag:f99cace8` · L62–73 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Seesaw.doubleLiftGluing`](../../Objects/Columns.lean/06-Seesaw.doubleLiftGluing.md#frag-8542a171), [`vacElem_mem_finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/46-vacElem_mem_finitePart.md#frag-5e037009), [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`Space.heisenbergFinPart`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/05-schurCoeffPoly-and-1-more.md#frag-f2c0cb83)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

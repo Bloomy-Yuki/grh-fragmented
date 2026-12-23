@@ -37,6 +37,7 @@ content_hash: 0200d25af9aa
 **Source:** [`src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean` L216–247](../../../../../../src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean#L216-L247) · **File overview:** [ClassGaussSums.lean](README.md)
 
 **Depends on:**
+- [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`classGaussSum`](02-classGaussSum.md#frag-a42189d9)
 - [`residueClass`](../ResidueClasses.lean/04-residueClass.md#frag-230831c7) · `src/Lib/SiegelWeil/OneVector/ResidueClasses.lean`
 - [`isCompact_residueClass`, `isOpen_residueClass`, `isOpen_latticeMultiple`](../ResidueClasses.lean/05-isCompact_residueClass-and-3-more.md#frag-1056c254) · `src/Lib/SiegelWeil/OneVector/ResidueClasses.lean`
@@ -68,7 +69,7 @@ lemma integral_classGaussSum (h : P.IsDisintegration volume J l) (hJ : Jᴴ = J)
     ∫ b : skewAdjoint A, classGaussSum J g x₀ (P.skewUnit⁻¹.val * t) b ∂P.skewMeasure =
       (l t (residueClass g x₀)).toReal := by
 ```
-<sub>`frag:6ca92da7` · L216–226 · uses [`classGaussSum`](02-classGaussSum.md#frag-a42189d9), [`residueClass`](../ResidueClasses.lean/04-residueClass.md#frag-230831c7)</sub>
+<sub>`frag:6ca92da7` · L216–226 · uses [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`classGaussSum`](02-classGaussSum.md#frag-a42189d9), [`residueClass`](../ResidueClasses.lean/04-residueClass.md#frag-230831c7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +109,7 @@ TODO(agent): one line saying what this block is.
   simp only [← h_sum] at h_int ⊢
   exact integral_skewMeasure_eq_toReal_lintegral h hJ hψ hf h_supp t h_int
 ```
-<sub>`frag:051c9ed6` · L228–247 · uses [`residueClass`](../ResidueClasses.lean/04-residueClass.md#frag-230831c7), [`isCompact_residueClass`](../ResidueClasses.lean/05-isCompact_residueClass-and-3-more.md#frag-1056c254), [`isOpen_residueClass`](../ResidueClasses.lean/05-isCompact_residueClass-and-3-more.md#frag-351aa06a), [`classGaussSum`](02-classGaussSum.md#frag-a42189d9), [`isOpen_latticeMultiple`](../ResidueClasses.lean/05-isCompact_residueClass-and-3-more.md#frag-fd70a505), [`IntegralPlace.integral_skewMeasure_eq_toReal_lintegral`](../FinitePlaceDensity.lean/31-IntegralPlace.integral_skewMeasure_eq_toReal_lintegral.md#frag-3321b630)</sub>
+<sub>`frag:051c9ed6` · L228–247 · uses [`residueClass`](../ResidueClasses.lean/04-residueClass.md#frag-230831c7), [`isCompact_residueClass`](../ResidueClasses.lean/05-isCompact_residueClass-and-3-more.md#frag-1056c254), [`isOpen_residueClass`](../ResidueClasses.lean/05-isCompact_residueClass-and-3-more.md#frag-351aa06a), [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`classGaussSum`](02-classGaussSum.md#frag-a42189d9), [`isOpen_latticeMultiple`](../ResidueClasses.lean/05-isCompact_residueClass-and-3-more.md#frag-fd70a505), [`IntegralPlace.integral_skewMeasure_eq_toReal_lintegral`](../FinitePlaceDensity.lean/31-IntegralPlace.integral_skewMeasure_eq_toReal_lintegral.md#frag-3321b630)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

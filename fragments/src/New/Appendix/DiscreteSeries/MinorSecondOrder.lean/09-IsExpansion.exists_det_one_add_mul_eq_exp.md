@@ -45,7 +45,8 @@ content_hash: e5539a7dd87f
 - [`norm_trace_logOneAdd_sub_le`](04-norm_trace_logOneAdd_sub_le.md#frag-a72c5a53)
 - [`norm_trace_mul_le`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/06-norm_trace_mul_le-and-6-more.md#frag-a7c97f36) · `src/Lib/General/LinearAlgebra/MatricesNearIdentity.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_expMinor_eq_cexp`](13-exists_expMinor_eq_cexp.md#frag-049ade74)
 <!-- /frag:links -->
 
 <a id="frag-b636f189"></a>

@@ -37,10 +37,13 @@ content_hash: 77a7eaa4353b
 
 **Depends on:**
 - [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localIntGL`, `basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`partialHecke`, `partialCosets`](11-partialCosets-and-1-more.md#frag-1b183e3b)
 - [`New.mem_intGL_iff_det`](../../../General/LinearAlgebra/HermiteForm.lean/10-New.mem_intGL_iff_det.md#frag-0974f838) · `src/Lib/General/LinearAlgebra/HermiteForm.lean`
 - [`heckeGL_zero`](../../../Weil/Unramified/HeckeGL.lean/34-heckeGL_zero.md#frag-24d42bd7) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`_root_.Membership.mem.isIntMatrix_inv`](../../../General/LinearAlgebra/IntegralLattices.lean/30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-0d83d5d1) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
 - [`IsExponent.apply_partialHecke`](26-IsExponent.apply_partialHecke.md#frag-9ca155bd)
@@ -63,7 +66,7 @@ TODO(agent): one line saying what this block is.
 lemma partialHecke_zero_right {x : V} (hx : x ∈ levelSpace ρ (localIntGL (Fin N) w)) :
     partialHecke ρ m 0 x = x := by
 ```
-<sub>`frag:98ff4313` · L472–475 · uses [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`partialHecke`](11-partialCosets-and-1-more.md#frag-1b183e3b)</sub>
+<sub>`frag:98ff4313` · L472–475 · uses [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`partialHecke`](11-partialCosets-and-1-more.md#frag-1b183e3b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +93,7 @@ TODO(agent): one line saying what this block is.
   rw [partialHecke, h_cosets]
   exact heckeGL_zero hx
 ```
-<sub>`frag:ec563144` · L477–483 · uses [`partialCosets`](11-partialCosets-and-1-more.md#frag-eef684e7), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`New.mem_intGL_iff_det`](../../../General/LinearAlgebra/HermiteForm.lean/10-New.mem_intGL_iff_det.md#frag-0974f838), [`partialHecke`](11-partialCosets-and-1-more.md#frag-1b183e3b), [`heckeGL_zero`](../../../Weil/Unramified/HeckeGL.lean/34-heckeGL_zero.md#frag-24d42bd7)</sub>
+<sub>`frag:ec563144` · L477–483 · uses [`partialCosets`](11-partialCosets-and-1-more.md#frag-eef684e7), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`New.mem_intGL_iff_det`](../../../General/LinearAlgebra/HermiteForm.lean/10-New.mem_intGL_iff_det.md#frag-0974f838), [`partialHecke`](11-partialCosets-and-1-more.md#frag-1b183e3b), [`heckeGL_zero`](../../../Weil/Unramified/HeckeGL.lean/34-heckeGL_zero.md#frag-24d42bd7), [`_root_.Membership.mem.isIntMatrix_inv`](../../../General/LinearAlgebra/IntegralLattices.lean/30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-0d83d5d1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

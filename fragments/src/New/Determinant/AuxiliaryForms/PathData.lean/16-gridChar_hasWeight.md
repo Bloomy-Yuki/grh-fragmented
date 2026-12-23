@@ -37,9 +37,13 @@ content_hash: 61b07e559699
 
 **Depends on:**
 - [`gridChar`](10-gridKernel-and-2-more.md#frag-9fddc4d7)
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`gridWeight`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-c1d07811) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`gridTamePart`](12-gridTamePart-and-3-more.md#frag-61759184)
 - [`hasWeight_liftChar`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-5465bcc9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`AutChar.HasWeight`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 
 **Used by:**
 - [`gridChar_detFin_eq_one`](../FirstPath.lean/02-gridChar_detFin_eq_one.md#frag-e84a8a24) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
@@ -70,7 +74,7 @@ instance gridChar_hasWeight :
     (gridChar ϑ c l n).HasWeight (D.gridWeight c l n) (gridTamePart ϑ c l) :=
   D.hasWeight_liftChar.mul_upsilonU1_pow _
 ```
-<sub>`frag:1ded8c49` · L267–273 · uses [`gridChar`](10-gridKernel-and-2-more.md#frag-9fddc4d7), [`gridWeight`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-c1d07811), [`gridTamePart`](12-gridTamePart-and-3-more.md#frag-61759184), [`hasWeight_liftChar`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-5465bcc9)</sub>
+<sub>`frag:1ded8c49` · L267–273 · uses [`gridChar`](10-gridKernel-and-2-more.md#frag-9fddc4d7), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridWeight`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-c1d07811), [`gridTamePart`](12-gridTamePart-and-3-more.md#frag-61759184), [`hasWeight_liftChar`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-5465bcc9), [`AutChar.HasWeight`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

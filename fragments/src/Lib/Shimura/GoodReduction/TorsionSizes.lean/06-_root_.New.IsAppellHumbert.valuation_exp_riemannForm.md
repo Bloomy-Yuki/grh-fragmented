@@ -38,6 +38,7 @@ content_hash: ca9781770106
 
 **Depends on:**
 - [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`torsionPoints`](02-torsionPoints-and-5-more.md#frag-a7d03d66)
 - [`valuation_eq_one_of_pow_eq_one`](05-sizeAt_mul-and-2-more.md#frag-86bbdfa8)
 - [`IsAppellHumbert.exp_riemannForm_pow_eq_one`](../../ComplexTheta/AppellHumbertData.lean/24-IsAppellHumbert.exp_riemannForm_pow_eq_one.md#frag-51b55bb1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
@@ -67,7 +68,7 @@ lemma _root_.New.IsAppellHumbert.valuation_exp_riemannForm (hB : IsAppellHumbert
   exact valuation_eq_one_of_pow_eq_one (n := 2 * n * m) (by simp [hn, hm])
     (hB.exp_riemannForm_pow_eq_one ha hb)
 ```
-<sub>`frag:9db8c63e` · L139–148 · uses [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`torsionPoints`](02-torsionPoints-and-5-more.md#frag-a7d03d66), [`valuation_eq_one_of_pow_eq_one`](05-sizeAt_mul-and-2-more.md#frag-86bbdfa8), [`IsAppellHumbert.exp_riemannForm_pow_eq_one`](../../ComplexTheta/AppellHumbertData.lean/24-IsAppellHumbert.exp_riemannForm_pow_eq_one.md#frag-51b55bb1)</sub>
+<sub>`frag:9db8c63e` · L139–148 · uses [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`torsionPoints`](02-torsionPoints-and-5-more.md#frag-a7d03d66), [`valuation_eq_one_of_pow_eq_one`](05-sizeAt_mul-and-2-more.md#frag-86bbdfa8), [`IsAppellHumbert.exp_riemannForm_pow_eq_one`](../../ComplexTheta/AppellHumbertData.lean/24-IsAppellHumbert.exp_riemannForm_pow_eq_one.md#frag-51b55bb1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

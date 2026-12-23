@@ -108,7 +108,7 @@ lemma QZChar.isClosed_ker : IsClosed (QZChar.ker χ : Set Γ) := by
   rw [h_ker]
   exact (isClosed_discrete {0}).preimage χ.prop.left
 ```
-<sub>`frag:6f25ad6c` · L359–364 · uses [`QZ`](09-actionRep-and-7-more.md#frag-f5747a83)</sub>
+<sub>`frag:6f25ad6c` · L359–364 · uses [`QZ`](09-actionRep-and-7-more.md#frag-f5747a83), [`QZChar.mem_ker_iff`](#frag-15f51f18)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

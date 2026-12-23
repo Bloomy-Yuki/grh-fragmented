@@ -37,6 +37,7 @@ content_hash: 8b1fa076168c
 
 **Depends on:**
 - [`lower`](15-centre-and-4-more.md#frag-74f6e16b)
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`Fock.lowerOp_comm`](../FockDualPair.lean/03-Fock.lowerOp_comm.md#frag-9bea48ca) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`indexSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-f46f7a7c) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 
@@ -59,7 +60,7 @@ theorem lower_mul_lower (r r' : R) (c c' : C) :
   classical
   exact LinearMap.ext fun P ↦ lowerOp_comm T.indexSign _ _ P
 ```
-<sub>`frag:4d785f62` · L339–343 · uses [`lower`](15-centre-and-4-more.md#frag-74f6e16b), [`Fock.lowerOp_comm`](../FockDualPair.lean/03-Fock.lowerOp_comm.md#frag-9bea48ca), [`indexSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-f46f7a7c)</sub>
+<sub>`frag:4d785f62` · L339–343 · uses [`lower`](15-centre-and-4-more.md#frag-74f6e16b), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`Fock.lowerOp_comm`](../FockDualPair.lean/03-Fock.lowerOp_comm.md#frag-9bea48ca), [`indexSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-f46f7a7c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

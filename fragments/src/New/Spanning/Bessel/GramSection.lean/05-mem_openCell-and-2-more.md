@@ -40,6 +40,7 @@ content_hash: 2c47197d8aac
 
 **Depends on:**
 - [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`_root_.New.Shape.openCell`, `invCorner`](02-invCorner-and-2-more.md#frag-17050a39)
 
 **Used by:**
@@ -70,7 +71,7 @@ TODO(agent): one line saying what this block is.
 
 lemma mem_openCell {Z : 𝔰.FrameMatrix} : Z ∈ 𝔰.openCell ↔ det Z ≠ 0 ∧ ‖invCorner Z‖ < 1 := Iff.rfl
 ```
-<sub>`frag:9e22e8bd` · L120–122 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`invCorner`](02-invCorner-and-2-more.md#frag-102c0031)</sub>
+<sub>`frag:9e22e8bd` · L120–122 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`invCorner`](02-invCorner-and-2-more.md#frag-102c0031)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
 lemma invCorner_conjTranspose (Z : 𝔰.FrameMatrix) : invCorner Zᴴ = star (invCorner Z) := by
   simp [invCorner, ← conjTranspose_nonsing_inv]
 ```
-<sub>`frag:1e07b080` · L125–126 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`invCorner`](02-invCorner-and-2-more.md#frag-102c0031)</sub>
+<sub>`frag:1e07b080` · L125–126 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`invCorner`](02-invCorner-and-2-more.md#frag-102c0031)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +115,7 @@ TODO(agent): one line saying what this block is.
 lemma conjTranspose_mem_openCell_iff {Z : 𝔰.FrameMatrix} : Zᴴ ∈ 𝔰.openCell ↔ Z ∈ 𝔰.openCell := by
   simp [mem_openCell, invCorner_conjTranspose]
 ```
-<sub>`frag:199d225e` · L129–130 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`mem_openCell`](#frag-9e22e8bd), [`invCorner_conjTranspose`](#frag-1e07b080)</sub>
+<sub>`frag:199d225e` · L129–130 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`mem_openCell`](#frag-9e22e8bd), [`invCorner_conjTranspose`](#frag-1e07b080)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

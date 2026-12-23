@@ -38,7 +38,11 @@ content_hash: dae64a02cff3
 **Depends on:**
 - [`EllAdicIntegers`](../Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`integralEnd`](10-FormEnd-and-1-more.md#frag-88d23ded)
+- [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca)
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212)
+- [`TaylorWilesPlaces`](02-TaylorWilesPlaces.md#frag-89eab70b)
 - [`localGroupAlgebra`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-b1a07e28) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`formsOfLevel`](07-repOff-and-2-more.md#frag-a63a3713)
 
@@ -79,7 +83,7 @@ def localOperators : Subalgebra EllAdicIntegers (D.integralEnd Q.place) where
   add_mem' := fun ⟨a, ha⟩ ⟨b, hb⟩ ↦ ⟨a + b, by simp [ha, hb]⟩
   algebraMap_mem' r := ⟨r • 1, by simp⟩
 ```
-<sub>`frag:d128e847` · L556–568 · uses [`EllAdicIntegers`](../Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af), [`integralEnd`](10-FormEnd-and-1-more.md#frag-88d23ded), [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`localGroupAlgebra`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-b1a07e28), [`formsOfLevel`](07-repOff-and-2-more.md#frag-a63a3713)</sub>
+<sub>`frag:d128e847` · L556–568 · uses [`EllAdicIntegers`](../Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af), [`integralEnd`](10-FormEnd-and-1-more.md#frag-88d23ded), [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`TaylorWilesPlaces`](02-TaylorWilesPlaces.md#frag-89eab70b), [`localGroupAlgebra`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-b1a07e28) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

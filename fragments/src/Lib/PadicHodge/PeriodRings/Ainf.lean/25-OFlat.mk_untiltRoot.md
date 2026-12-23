@@ -37,9 +37,11 @@ content_hash: d6052737ca20
 
 **Depends on:**
 - [`OFlat.untiltRoot`](24-OFlat.untiltRoot.md#frag-c7d380d9)
+- [`OFlat`](03-FrobGal-and-5-more.md#frag-ad08605d)
 
 **Used by:**
 - [`eventually_coeff_smul_eq`](../../ArtinSchreierSequence.lean/04-eventually_coeff_smul_eq.md#frag-3f832322) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
+- [`exists_smul_teichmuller_eq`](../../Kisin/KummerChartExistence.lean/10-exists_smul_teichmuller_eq.md#frag-b0e5062e) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 <!-- /frag:links -->
 
 <a id="frag-b4b09537"></a>
@@ -54,7 +56,7 @@ content_hash: d6052737ca20
 /-- Modulo p, the untilt of the p^n-th root of x is the n-th coordinate of x. -/
 lemma OFlat.mk_untiltRoot : ↑(untiltRoot n x) = x.coeff n := by simp [untiltRoot]
 ```
-<sub>`frag:b4b09537` · L376–377 · uses [`OFlat.untiltRoot`](24-OFlat.untiltRoot.md#frag-c7d380d9)</sub>
+<sub>`frag:b4b09537` · L376–377 · uses [`OFlat.untiltRoot`](24-OFlat.untiltRoot.md#frag-c7d380d9), [`OFlat`](03-FrobGal-and-5-more.md#frag-ad08605d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

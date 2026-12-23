@@ -37,6 +37,8 @@ content_hash: 9b7f4ba474b6
 
 **Depends on:**
 - [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`IsTwistMeasure`](../ClassSums.lean/02-IsTwistMeasure.md#frag-4324d53a) · `src/New/Congruences/Selmer/ClassSums.lean`
 - [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
@@ -71,7 +73,7 @@ lemma norm_apply_twist {p : D.CriticalPair} {K : Finset ℕ} {m : ℕ} {F : D.Ta
     ‖ιℓ (F (ξ.toTameChar.zpowOfAuxiliary δ hξ ξ.tamePart_eq_one))‖ =
       ‖ιℓ (F .one)‖ * ‖ιℓ (p.ratio ξ δ)‖ ^ (m + 1) := by
 ```
-<sub>`frag:48bf9a29` · L294–305 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`IsTwistMeasure`](../ClassSums.lean/02-IsTwistMeasure.md#frag-4324d53a), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`IsAuxiliary`](../AuxiliaryPrimes.lean/04-IsAuxiliary.md#frag-6107d4fa), [`badPlaces`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-1ec77384), [`CriticalPair.ratio`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-ed86623c)</sub>
+<sub>`frag:48bf9a29` · L294–305 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`IsTwistMeasure`](../ClassSums.lean/02-IsTwistMeasure.md#frag-4324d53a), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`IsAuxiliary`](../AuxiliaryPrimes.lean/04-IsAuxiliary.md#frag-6107d4fa), [`badPlaces`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-1ec77384) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

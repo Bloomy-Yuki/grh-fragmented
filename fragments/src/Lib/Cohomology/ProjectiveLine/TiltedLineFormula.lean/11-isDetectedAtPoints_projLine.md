@@ -46,6 +46,8 @@ content_hash: d11a3d708ee5
 - [`IdealFamily`](../../TorsionTheories.lean/21-IdealFamily-and-1-more.md#frag-75bdbdb9) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`elementsProj`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`IsCohomDense`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`IdealFamily.pullToTests`](../../ProperBaseChange/Theorem.lean/29-IdealFamily.pullToTests.md#frag-3f760d6c) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`IdealFamily.isDetectedAtPoints_of_proper`](../../ProperBaseChange/Theorem.lean/32-IdealFamily.isDetectedAtPoints_of_proper.md#frag-0701ea30) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 
 **Used by:**
 - [`etaOneClass_residueTest_bot_eq_zero`](../ConstantLineFormula.lean/13-etaOneClass_residueTest_bot_eq_zero.md#frag-33d90905) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
@@ -107,7 +109,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Variety
 ```
-<sub>`frag:f43fb0e8` · L381–399 · uses [`projLinePow`](../ChernClass.lean/24-projLinePow-and-3-more.md#frag-03a4d2e8), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`IsProperOver`](../../ProperBaseChange/PlaceSpace.lean/02-IsProperOver.md#frag-db11591f), [`isProperOver_projLinePow`](../../ProperBaseChange/Theorem.lean/26-isProperOver_projLinePow.md#frag-cee607fd), [`projLine`](../ChernClass.lean/23-projLine.md#frag-8aee368c), [`IdealFamily`](../../TorsionTheories.lean/21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`elementsProj`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f), [`IsCohomDense`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe) +2 more</sub>
+<sub>`frag:f43fb0e8` · L381–399 · uses [`projLinePow`](../ChernClass.lean/24-projLinePow-and-3-more.md#frag-03a4d2e8), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`IsProperOver`](../../ProperBaseChange/PlaceSpace.lean/02-IsProperOver.md#frag-db11591f), [`isProperOver_projLinePow`](../../ProperBaseChange/Theorem.lean/26-isProperOver_projLinePow.md#frag-cee607fd), [`projLine`](../ChernClass.lean/23-projLine.md#frag-8aee368c), [`IdealFamily`](../../TorsionTheories.lean/21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`elementsProj`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f), [`IsCohomDense`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

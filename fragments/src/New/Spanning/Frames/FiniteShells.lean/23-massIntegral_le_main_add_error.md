@@ -38,10 +38,12 @@ content_hash: 8f035bd44cc0
 
 **Depends on:**
 - [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`, `Shape.n`, `Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`PlaceData.IntermediateGroup`, `PlaceData.massIntegral`, `PlaceData.unipotentMass`](../BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`IntegralPlace.IsLargeLatticeData`](../StandardLevel.lean/08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
-- [`Shape.n`, `Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f) · `src/New/Spanning/Frames/Levels.lean`
 - [`PlaceData.congruenceSubgroup`](../StandardLevel.lean/05-PlaceData.congruenceSubgroup-and-1-more.md#frag-6cc0295b) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d) · `src/New/Spanning/Frames/Correlations.lean`
@@ -54,10 +56,12 @@ content_hash: 8f035bd44cc0
 - [`IntegralPlace.extendedBesselChar`](../BesselVector.lean/02-IntegralPlace.extendedBesselChar.md#frag-9e182106) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`PlaceData.formMajorant_zero_eq`](../Gains.lean/12-PlaceData.formMajorant_zero_eq.md#frag-f7fddab6) · `src/New/Spanning/Frames/Gains.lean`
 - [`enorm_integral_extendedBesselChar_eq_enorm_mul`](../BesselVector.lean/33-enorm_integral_extendedBesselChar_eq_enorm_mul.md#frag-26da6d9c) · `src/New/Spanning/Frames/BesselVector.lean`
+- [`enorm_partialCorrelation_le`](../Correlations.lean/26-partialCorrelation_eq_integral_succ-and-1-more.md#frag-2c9b5514) · `src/New/Spanning/Frames/Correlations.lean`
 - [`setLIntegral_congruenceSubgroup_integral_sq`](../BesselVector.lean/22-setLIntegral_congruenceSubgroup_integral_sq.md#frag-0b79ca0a) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`setLIntegral_compl_congruenceSubgroup_le`](22-setLIntegral_compl_congruenceSubgroup_le.md#frag-85015254)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsFillingData.massIntegral_full_le`](../../MainTerm/FiniteSieveSystem.lean/03-IsFillingData.massIntegral_full_le.md#frag-c744785d) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
 <!-- /frag:links -->
 
 <a id="frag-f6f62801"></a>
@@ -84,7 +88,7 @@ theorem massIntegral_le_main_add_error {F : PlaceData ι T (m + 1)} (Z : F.Inter
     F.massIntegral Z ≤
       F.groupMeasure Z * F.groupMeasure F.congruenceSubgroup * (F.groupMeasure Z + Q⁻¹ ^ t) := by
 ```
-<sub>`frag:f6f62801` · L725–738 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`PlaceData.IntermediateGroup`](../BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9), [`IntegralPlace.IsLargeLatticeData`](../StandardLevel.lean/08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`PlaceData.massIntegral`](../BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-d167e6a4), [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f) +1 more</sub>
+<sub>`frag:f6f62801` · L725–738 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData.IntermediateGroup`](../BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9), [`IntegralPlace.IsLargeLatticeData`](../StandardLevel.lean/08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +140,7 @@ end New.Floors
 
 end
 ```
-<sub>`frag:dd80d92f` · L740–771 · uses [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d), [`frameCorrelation`](../Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-644edf7a), [`PlaceData.IntermediateGroup.besselVector`](../BesselVector.lean/13-PlaceData.IntermediateGroup.massRatio-and-1-more.md#frag-d26ebb79), [`gauge`](../StandardLevel.lean/27-gauge.md#frag-ab3f11ea), [`isCut_besselVector`](../BesselVector.lean/23-isCut_besselVector.md#frag-46fa10fc), [`PlaceData.congruenceSubgroup`](../StandardLevel.lean/05-PlaceData.congruenceSubgroup-and-1-more.md#frag-6cc0295b), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`measurableSet_unitaryLevel`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/24-measurableSet_unitaryLevel.md#frag-954a6409) +10 more</sub>
+<sub>`frag:dd80d92f` · L740–771 · uses [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d), [`frameCorrelation`](../Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-644edf7a), [`PlaceData.IntermediateGroup.besselVector`](../BesselVector.lean/13-PlaceData.IntermediateGroup.massRatio-and-1-more.md#frag-d26ebb79), [`gauge`](../StandardLevel.lean/27-gauge.md#frag-ab3f11ea), [`isCut_besselVector`](../BesselVector.lean/23-isCut_besselVector.md#frag-46fa10fc), [`PlaceData.congruenceSubgroup`](../StandardLevel.lean/05-PlaceData.congruenceSubgroup-and-1-more.md#frag-6cc0295b), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,6 +41,7 @@ content_hash: 2227ea5a750f
 - [`Ô`](../Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isOpen_Ô`](../Basic.lean/48-isCompact_O-and-2-more.md#frag-306540e6) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ψf_eq_one_of_mem`](../AdditiveCharacter.lean/11-f_coe-and-1-more.md#frag-3a93fd0b) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
+- [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2) · `src/Lib/General/Topology.lean`
 
 **Used by:**
 - [`New.isCompact_selfAdjointCodifferent`](34-New.isCompact_selfAdjointCodifferent.md#frag-3f4e00cd)
@@ -69,7 +70,7 @@ lemma New.isOpen_selfAdjointCodifferent (M : 𝔸f E) : (selfAdjointCodifferent 
   have hU_sub : U ⊆ selfAdjointCodifferent E M := fun z hz x hx ↦ ψf_eq_one_of_mem (mul_mem hz hx)
   exact isOpen_of_zero_mem_interior _ (mem_interior.2 ⟨U, hU_sub, hU_open, hU_zero⟩)
 ```
-<sub>`frag:95c710f8` · L775–784 · uses [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`New.selfAdjointCodifferent`](32-New.selfAdjointCodifferent.md#frag-6bb3c5c2), [`Ô`](../Basic.lean/12-O.md#frag-dfbdf214), [`isOpen_Ô`](../Basic.lean/48-isCompact_O-and-2-more.md#frag-306540e6), [`ψf_eq_one_of_mem`](../AdditiveCharacter.lean/11-f_coe-and-1-more.md#frag-3a93fd0b)</sub>
+<sub>`frag:95c710f8` · L775–784 · uses [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`New.selfAdjointCodifferent`](32-New.selfAdjointCodifferent.md#frag-6bb3c5c2), [`Ô`](../Basic.lean/12-O.md#frag-dfbdf214), [`isOpen_Ô`](../Basic.lean/48-isCompact_O-and-2-more.md#frag-306540e6), [`ψf_eq_one_of_mem`](../AdditiveCharacter.lean/11-f_coe-and-1-more.md#frag-3a93fd0b), [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

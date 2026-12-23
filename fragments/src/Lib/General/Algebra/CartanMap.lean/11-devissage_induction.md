@@ -38,7 +38,7 @@ content_hash: 8887afdf6dcd
 **Depends on:**
 - [`New.DiscreteModule`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`FiniteKilledFixedInj`](06-FiniteKilledFixedInj.md#frag-90fb177f)
-- [`Hom`, `IsShortExact`, `restrictTo`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-67267190) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`Hom`, `IsShortExact`, `restrictTo`, `H0`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-67267190) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`FiniteKilledFixedInj.left_of_isShortExact`](07-FiniteKilledFixedInj.left_of_isShortExact.md#frag-450434be)
 - [`FiniteKilledFixedInj.right_of_isShortExact`](08-FiniteKilledFixedInj.right_of_isShortExact.md#frag-68c67891)
 - [`submodule`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/32-submodule.md#frag-1348eb35) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
@@ -132,7 +132,7 @@ TODO(agent): one line saying what this block is.
   exact h_ext (B.isShortExact_submodule W hW_stable) _ (h_base _ _ hW_base)
     (ih _ (W.length_quotient_lt (W.ne_bot_iff.2 ⟨b, hb_mem, hb_ne⟩)) _)
 ```
-<sub>`frag:63aaf9e2` · L190–223 · uses [`New.DiscreteModule`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`restrictTo`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`submodule`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/32-submodule.md#frag-1348eb35), [`isShortExact_submodule`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/35-isShortExact_submodule.md#frag-7d924a26)</sub>
+<sub>`frag:63aaf9e2` · L190–223 · uses [`New.DiscreteModule`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`restrictTo`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`submodule`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/32-submodule.md#frag-1348eb35), [`isShortExact_submodule`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/35-isShortExact_submodule.md#frag-7d924a26), [`H0`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2734ad78), [`FiniteKilledFixedInj`](06-FiniteKilledFixedInj.md#frag-90fb177f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 5b3776804dee
 
 **Depends on:**
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Filling.scaleAt`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-21ce42c5) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`middleInclusionMatrix`](36-latticeMiddleGram-and-1-more.md#frag-b45f6a03)
 - [`fromCols_middleInclusionMatrix`](37-fromCols_middleInclusionMatrix.md#frag-3ee34b9b)
@@ -98,7 +99,7 @@ def besselLatticeBasis : GL 𝔰.BesselIndex R where
     · simp [← star_mul]
     · simp [mul_comm (star (↑p⁻¹ : R))]
 ```
-<sub>`frag:d8ed00e5` · L704–724 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Filling.scaleAt`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-21ce42c5), [`middleInclusionMatrix`](36-latticeMiddleGram-and-1-more.md#frag-b45f6a03), [`fromCols_middleInclusionMatrix`](37-fromCols_middleInclusionMatrix.md#frag-3ee34b9b), [`fromBlocks_one_mul_eq_one`](39-fromBlocks_one_mul_eq_one.md#frag-b3bf93f5), [`fromBlocks_scaleAt_mul_eq_one`](38-fromBlocks_scaleAt_mul_eq_one.md#frag-f1d9b016)</sub>
+<sub>`frag:d8ed00e5` · L704–724 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Filling.scaleAt`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-21ce42c5), [`middleInclusionMatrix`](36-latticeMiddleGram-and-1-more.md#frag-b45f6a03), [`fromCols_middleInclusionMatrix`](37-fromCols_middleInclusionMatrix.md#frag-3ee34b9b), [`fromBlocks_one_mul_eq_one`](39-fromBlocks_one_mul_eq_one.md#frag-b3bf93f5), [`fromBlocks_scaleAt_mul_eq_one`](38-fromBlocks_scaleAt_mul_eq_one.md#frag-f1d9b016)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

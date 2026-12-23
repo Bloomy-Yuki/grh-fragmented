@@ -38,6 +38,9 @@ content_hash: 53b6aba2f55d
 
 **Depends on:**
 - [`Functional`](09-Letter.stepBack-and-6-more.md#frag-c484559e)
+- [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7)
+- [`Coeffs`](06-Coeffs.md#frag-44653798)
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`FrobGroup.inr`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fda255ae) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 
 **Used by:**
@@ -45,6 +48,9 @@ content_hash: 53b6aba2f55d
 - [`conjForm_mem_forms`](../FrameTheorem.lean/43-conjForm_mem_forms.md#frag-e56ccf65) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`smul_mem_kisinAinf`](../FrameTheorem.lean/44-smul_mem_kisinAinf.md#frag-da95811f) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`form_gal_smul`](34-form_gal_smul.md#frag-9e108ddf)
+- [`conjForm_mem_crysForms`](../../../../New/Congruences/Lifting/TameCharts.lean/03-conjForm_mem_crysForms.md#frag-d6bb2c9b) · `src/New/Congruences/Lifting/TameCharts.lean`
+- [`sum_coeff_smul_conjForm_apply_eq_zero`](../../../../New/Congruences/Lifting/TameCharts.lean/04-sum_coeff_smul_conjForm_apply_eq_zero.md#frag-2d432dea) · `src/New/Congruences/Lifting/TameCharts.lean`
+- [`exists_z_smul_eq_sum_tameGen`](../../../../New/Congruences/Lifting/TameCharts.lean/05-exists_z_smul_eq_sum_tameGen.md#frag-e16e88e1) · `src/New/Congruences/Lifting/TameCharts.lean`
 <!-- /frag:links -->
 
 <a id="frag-98acc4de"></a>
@@ -62,7 +68,7 @@ x ↦ (toGp g)⁻¹ · μ(g x). -/
 noncomputable def conjForm (μ : L.Functional) (g : Γ) : L.Functional :=
   ⟨⟨fun x ↦ (toGp g)⁻¹ • μ (inr g • x), by simp⟩, by simp [smul_distrib_smul]⟩
 ```
-<sub>`frag:98acc4de` · L631–635 · uses [`Functional`](09-Letter.stepBack-and-6-more.md#frag-c484559e), [`FrobGroup.inr`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fda255ae)</sub>
+<sub>`frag:98acc4de` · L631–635 · uses [`Functional`](09-Letter.stepBack-and-6-more.md#frag-c484559e), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`FrobGroup.inr`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fda255ae)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

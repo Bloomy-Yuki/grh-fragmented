@@ -39,6 +39,7 @@ content_hash: 953eea9abe88
 **Depends on:**
 - [`LiftLaw`](23-LiftLaw.md#frag-5de22410)
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`inclGL`, `reductionGL`](09-inclGL-and-2-more.md#frag-2c661932)
 - [`lastColDatum`](20-lastRowDatum-and-5-more.md#frag-3501817f)
 
@@ -66,7 +67,7 @@ lemma inclGL_lastColDatum (H : LiftLaw π π' L γ) (k : GL (n' ⊕ Unit) (O (F 
     (y : n' ⊕ Unit → P → ZMod N) :
     π'.ρ (inclGL k) (L (lastColDatum y) φ) = L (lastColDatum (reductionGL k • y)) φ := by
 ```
-<sub>`frag:b01ab4b2` · L724–732 · uses [`LiftLaw`](23-LiftLaw.md#frag-5de22410), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932), [`lastColDatum`](20-lastRowDatum-and-5-more.md#frag-3501817f), [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90)</sub>
+<sub>`frag:b01ab4b2` · L724–732 · uses [`LiftLaw`](23-LiftLaw.md#frag-5de22410), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932), [`lastColDatum`](20-lastRowDatum-and-5-more.md#frag-3501817f), [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
 
 end
 ```
-<sub>`frag:8624a137` · L734–742 · uses [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90), [`lastColDatum`](20-lastRowDatum-and-5-more.md#frag-3501817f)</sub>
+<sub>`frag:8624a137` · L734–742 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`lastColDatum`](20-lastRowDatum-and-5-more.md#frag-3501817f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

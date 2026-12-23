@@ -38,8 +38,12 @@ content_hash: b844d878b33c
 
 **Depends on:**
 - [`stableProducts`, `IsShortFrom`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-749643e9) · `src/New/Spanning/Frames/Levels.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`isOpen_setOf_mem_stableProducts`](03-isOpen_setOf_mem_stableProducts.md#frag-8e0acc13)
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`IsShortFrom.isStable`](02-IsShortFrom.isStable.md#frag-7a09f341)
 - [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
@@ -61,7 +65,7 @@ nonzero finite volume. -/
 lemma volume_stableProducts_ne_zero_ne_top :
     volume (F.stableProducts a x y) ≠ 0 ∧ volume (F.stableProducts a x y) ≠ ∞ := by
 ```
-<sub>`frag:6de37211` · L122–126 · uses [`stableProducts`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-749643e9)</sub>
+<sub>`frag:6de37211` · L122–126 · uses [`stableProducts`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-749643e9), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +102,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨h_open.measure_ne_zero _ h_nonempty,
     measure_ne_top_of_subset h_subset h_compact.measure_ne_top⟩
 ```
-<sub>`frag:3cbb3277` · L128–144 · uses [`stableProducts`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-749643e9), [`isOpen_setOf_mem_stableProducts`](03-isOpen_setOf_mem_stableProducts.md#frag-8e0acc13), [`IsShortFrom`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-492f91c2), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326)</sub>
+<sub>`frag:3cbb3277` · L128–144 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`stableProducts`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-749643e9), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`isOpen_setOf_mem_stableProducts`](03-isOpen_setOf_mem_stableProducts.md#frag-8e0acc13), [`IsShortFrom`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-492f91c2), [`IsShortFrom.isStable`](02-IsShortFrom.isStable.md#frag-7a09f341) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

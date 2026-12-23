@@ -38,7 +38,10 @@ content_hash: 6b69f2e6b465
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`unipotentChar`](17-unipotentChar.md#frag-00c140cc)
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space.mem_Gamma_iff_ratCoordMatrix`](../Grading.lean/14-Space.isEmbedding_ratCoordMatrix-and-2-more.md#frag-c6f2e939) · `src/Lib/Weil/Periods/Grading.lean`
 - [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6) · `src/Lib/Weil/Periods/Grading.lean`
 - [`shift`](../Grading.lean/24-shift.md#frag-eafc9104) · `src/Lib/Weil/Periods/Grading.lean`
@@ -69,7 +72,7 @@ lemma unipotentChar_of_mem_Gamma {u : G E ε} (hu : u ∈ V.Γ) : Y.unipotentCha
   rw [unipotentChar, shift, h_mat, ← Matrix.map_mul, ← AddMonoidHom.map_trace, ← map_mul,
     stdAddChar_toAdele, Circle.coe_one]
 ```
-<sub>`frag:689a4046` · L277–286 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`unipotentChar`](17-unipotentChar.md#frag-00c140cc), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`shift`](../Grading.lean/24-shift.md#frag-eafc9104), [`stdAddChar_toAdele`](../../../Adelic/Adeles/StrongApproximation.lean/16-trace_eq_sum_-and-1-more.md#frag-aaf0fc90)</sub>
+<sub>`frag:689a4046` · L277–286 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`unipotentChar`](17-unipotentChar.md#frag-00c140cc), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space.mem_Gamma_iff_ratCoordMatrix`](../Grading.lean/14-Space.isEmbedding_ratCoordMatrix-and-2-more.md#frag-c6f2e939), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,11 +39,15 @@ content_hash: 52a90ba2677b
 **Depends on:**
 - [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11) · `src/New/Spanning/Frames/Lengths.lean`
 - [`InducedLengthLe`, `HasShortDual`, `GaugesDifferLe`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-af92d3da) · `src/New/Spanning/Frames/Lengths.lean`
 - [`GaugesDifferLe.of_succ`](03-GaugesDifferLe.of_succ.md#frag-5ae0263c)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`hasMatrixSize_inv_of_mem_unipotentBelow`](11-hasMatrixSize_inv_of_mem_unipotentBelow.md#frag-e3af8ba4)
 <!-- /frag:links -->
 
 <a id="frag-38f37b8c"></a>
@@ -69,7 +73,7 @@ lemma GaugesDifferLe.on_whole_space_of_hasShortDual {g' : T.G} {t : ℕ} (hr_sta
     (h_dual : ∀ a : Fin 𝔰.ϱ, a.val < j → S.HasShortDual r g g' a c)
     (h : S.GaugesDifferLe r g g' j t) : S.GaugesDifferLe r g g' 0 (t + (4 * c + 12) * j) := by
 ```
-<sub>`frag:38f37b8c` · L162–174 · uses [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`InducedLengthLe`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-af92d3da), [`HasShortDual`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-5a6e21ac), [`GaugesDifferLe`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-4067baf5)</sub>
+<sub>`frag:38f37b8c` · L162–174 · uses [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11), [`InducedLengthLe`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-af92d3da), [`HasShortDual`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-5a6e21ac) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +103,7 @@ TODO(agent): one line saying what this block is.
     exact ih j.is_lt.le (fun a ha ↦ hg a (ha.trans hj_lt)) (fun a ha ↦ hg' a (ha.trans hj_lt))
       (fun a ha ↦ h_dual a (ha.trans hj_lt)) h_step
 ```
-<sub>`frag:208984d9` · L176–185 · uses [`GaugesDifferLe`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-4067baf5), [`GaugesDifferLe.of_succ`](03-GaugesDifferLe.of_succ.md#frag-5ae0263c)</sub>
+<sub>`frag:208984d9` · L176–185 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`GaugesDifferLe`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-4067baf5), [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`GaugesDifferLe.of_succ`](03-GaugesDifferLe.of_succ.md#frag-5ae0263c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

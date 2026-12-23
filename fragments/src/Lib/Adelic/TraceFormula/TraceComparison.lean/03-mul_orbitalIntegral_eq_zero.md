@@ -39,8 +39,9 @@ content_hash: cbbbf7b32c01
 - [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
-- [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`GInf`, `G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`orbitalIntegral`, `orbitalIntegrand`](../OrbitalUnfolding.lean/05-signedClasses-and-3-more.md#frag-846dd930) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`tripleKernel`, `tripleMeasure`, `tripleRotate`](../OrbitalUnfolding.lean/20-tripleMeasure-and-2-more.md#frag-44713a8f) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
@@ -79,7 +80,7 @@ lemma mul_orbitalIntegral_eq_zero [Nonempty n] (hB : 13 * card n ^ 3 ≤ B)
       ∃ r : ℝ, ∀ y : GInf E s, H ((V.ratEmbed t).1 * y) = r + H y) :
     ℓ * V.orbitalIntegral e φ γ = 0 := by
 ```
-<sub>`frag:0498b5aa` · L111–125 · uses [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`orbitalIntegral`](../OrbitalUnfolding.lean/05-signedClasses-and-3-more.md#frag-846dd930)</sub>
+<sub>`frag:0498b5aa` · L111–125 · uses [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`orbitalIntegral`](../OrbitalUnfolding.lean/05-signedClasses-and-3-more.md#frag-846dd930)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -152,7 +153,7 @@ TODO(agent): one line saying what this block is.
         simp only [← h_orb, ← integral_const_mul, h_sum]
     _ = 0 := by rw [integral_add h₁₂ h₃, integral_add h₁ h₂, h₃₂, ← h₂₁, h_zero, add_zero, add_zero]
 ```
-<sub>`frag:eb52d991` · L127–179 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`tripleKernel`](../OrbitalUnfolding.lean/20-tripleMeasure-and-2-more.md#frag-44713a8f), [`tripleMeasure`](../OrbitalUnfolding.lean/20-tripleMeasure-and-2-more.md#frag-30c25731), [`le_prod_opNorm`](../../AutomorphicForms/RealConvolution.lean/03-le_prod_opNorm.md#frag-47ede995), [`integrable_mul_tripleKernel`](../OrbitalUnfolding.lean/23-integrable_mul_tripleKernel.md#frag-2ddb2bea), [`orbitalIntegral`](../OrbitalUnfolding.lean/05-signedClasses-and-3-more.md#frag-846dd930), [`integral_tripleMeasure`](../OrbitalUnfolding.lean/24-integral_tripleMeasure.md#frag-def4386c) +6 more</sub>
+<sub>`frag:eb52d991` · L127–179 · uses [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`tripleKernel`](../OrbitalUnfolding.lean/20-tripleMeasure-and-2-more.md#frag-44713a8f), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`tripleMeasure`](../OrbitalUnfolding.lean/20-tripleMeasure-and-2-more.md#frag-30c25731), [`le_prod_opNorm`](../../AutomorphicForms/RealConvolution.lean/03-le_prod_opNorm.md#frag-47ede995), [`integrable_mul_tripleKernel`](../OrbitalUnfolding.lean/23-integrable_mul_tripleKernel.md#frag-2ddb2bea), [`orbitalIntegral`](../OrbitalUnfolding.lean/05-signedClasses-and-3-more.md#frag-846dd930) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

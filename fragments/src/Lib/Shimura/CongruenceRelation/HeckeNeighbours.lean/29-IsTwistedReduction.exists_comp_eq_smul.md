@@ -38,6 +38,8 @@ content_hash: db64ef6beb82
 
 **Depends on:**
 - [`ThetaObject`, `groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsTwistedReduction`](23-IsTwistedReduction.md#frag-c06fcb71)
@@ -62,7 +64,8 @@ content_hash: db64ef6beb82
 - [`comp_absFrobenius`](../../../General/Geometry/SerreTheorem.lean/05-comp_absFrobenius-and-2-more.md#frag-aef2ce72) · `src/Lib/General/Geometry/SerreTheorem.lean`
 - [`ModuleObj`](../../AbelianScheme/Basic.lean/03-ModuleObj.md#frag-97bb3d1b) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_comp_eq_and_eq_of_sectionCount_eq`](34-exists_comp_eq_and_eq_of_sectionCount_eq.md#frag-ad9a8de3)
 <!-- /frag:links -->
 
 <a id="frag-a49f5a9f"></a>
@@ -107,7 +110,7 @@ lemma IsTwistedReduction.exists_comp_eq_smul [IsAlgClosed k] {V : ValuationSubri
       l ^ f * sectionCount e c a = l ^ f' * sectionCount e c' a) :
     ∃ ν : x₁.groupScheme ⟶ x₂.groupScheme, IsAdditive ν ∧ g ≫ ν = υ • g' := by
 ```
-<sub>`frag:a49f5a9f` · L719–750 · uses [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`IsTwistedReduction`](23-IsTwistedReduction.md#frag-c06fcb71), [`FullLevelStructure`](../../ThetaModuli/ThetaFamilyRigidity.lean/19-FullLevelStructure.md#frag-07368d3f), [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b), [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1) +4 more</sub>
+<sub>`frag:a49f5a9f` · L719–750 · uses [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`IsTwistedReduction`](23-IsTwistedReduction.md#frag-c06fcb71), [`FullLevelStructure`](../../ThetaModuli/ThetaFamilyRigidity.lean/19-FullLevelStructure.md#frag-07368d3f) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -166,7 +169,7 @@ TODO(agent): one line saying what this block is.
     (h_along f' _).1 ((hθ c' hc'_inj hc'_mem).vanishesAlong ψ' h_kills h_pow')
   simpa [ha, ← hg'.pointEquiv_comp, ← map_smul, ← ModuleObj.comp_smul] using h_frob
 ```
-<sub>`frag:e1db40fb` · L752–790 · uses [`IsLinear`](../../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-2ba19d7d), [`exists_isAdditive_comp_eq_of_isIsogeny`](../../AbelianScheme/IsogenyFlatness.lean/04-exists_isAdditive_comp_eq_of_isIsogeny.md#frag-ba9f42bf), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`isGroupBaseChange`](../../ThetaModuli/ThetaFamilyRigidity.lean/14-isGroupBaseChange.md#frag-8fc2550a), [`New.nullstellensatz_exists_le_ker`](../../../General/Algebra/MultivariatePolynomials.lean/12-New.nullstellensatz_exists_le_ker.md#frag-10c00231), [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1) +13 more</sub>
+<sub>`frag:e1db40fb` · L752–790 · uses [`IsLinear`](../../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-2ba19d7d), [`exists_isAdditive_comp_eq_of_isIsogeny`](../../AbelianScheme/IsogenyFlatness.lean/04-exists_isAdditive_comp_eq_of_isIsogeny.md#frag-ba9f42bf), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`isGroupBaseChange`](../../ThetaModuli/ThetaFamilyRigidity.lean/14-isGroupBaseChange.md#frag-8fc2550a), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`New.nullstellensatz_exists_le_ker`](../../../General/Algebra/MultivariatePolynomials.lean/12-New.nullstellensatz_exists_le_ker.md#frag-10c00231) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -51,7 +51,10 @@ content_hash: a6b19a540577
 - [`IsPlaceOver`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsCompatibleAt`](03-IsCompatibleAt.md#frag-74defb55)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.GaloisRep.exists_attached_mul_prod_X_sub_C`](../AllRanks.lean/11-New.GaloisRep.exists_attached_mul_prod_X_sub_C.md#frag-83e3c50a) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`New.GaloisRep.sphericalCompat_of_odd`](../OddRank.lean/15-New.GaloisRep.sphericalCompat_of_odd.md#frag-b1e52741) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`isRoot_hecke_chain`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/12-isRoot_hecke_chain.md#frag-6cd131bf) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
 <!-- /frag:links -->
 
 <a id="frag-ce4038d2"></a>

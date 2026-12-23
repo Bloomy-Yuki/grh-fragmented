@@ -37,6 +37,7 @@ content_hash: 706708271a97
 
 **Depends on:**
 - [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68) · `src/Lib/Weil/Periods/Grading.lean`
 - [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70)
@@ -65,7 +66,7 @@ lemma stringMap_mulVec_stringPower (Y' : Grading V' N X' (s - 1))
     (hc : Y'.genericConst = Y.genericConst) (i : Fin s) :
     Y.stringMap Y' *ᵥ toAdele ∘ Y.stringPower i = toAdele ∘ Y'.stringPower i := by
 ```
-<sub>`frag:98bf5519` · L251–258 · uses [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`stringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70)</sub>
+<sub>`frag:98bf5519` · L251–258 · uses [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
     by_cases hb : b.val = i <;>
       simp [stringPower, hb, ← Y.stringMap_factor_mul_powerCoeff Y' hc i]
 ```
-<sub>`frag:8cc0d14d` · L260–266 · uses [`stringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68), [`stringPower_eq_single`](03-powerCoeff_of_lt-and-4-more.md#frag-f8fb3a8c), [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70), [`stringMap_factor_mul_powerCoeff`](11-stringMap_factor_mul_powerCoeff.md#frag-26e66f2a)</sub>
+<sub>`frag:8cc0d14d` · L260–266 · uses [`stringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68), [`stringPower_eq_single`](03-powerCoeff_of_lt-and-4-more.md#frag-f8fb3a8c), [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70), [`stringMap_factor_mul_powerCoeff`](11-stringMap_factor_mul_powerCoeff.md#frag-26e66f2a), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

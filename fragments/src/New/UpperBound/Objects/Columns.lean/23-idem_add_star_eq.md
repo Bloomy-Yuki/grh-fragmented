@@ -36,10 +36,10 @@ content_hash: 199b8c9a9338
 **Source:** [`src/New/UpperBound/Objects/Columns.lean` L442–453](../../../../../../src/New/UpperBound/Objects/Columns.lean#L442-L453) · **File overview:** [Columns.lean](README.md)
 
 **Depends on:**
-- [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
+- [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf.ext`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`idem_apply`](../../../../Lib/Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-b80ed443) · `src/Lib/Adelic/Adeles/Basic.lean`
 
@@ -70,7 +70,7 @@ lemma idem_add_star_eq [hP : IsSplitLevel P N] (hS : IsSplitLevel S N) :
   simp [idem_apply]
   grind [hP.star_notMem w, hS.star_notMem w, hP.natCast_mem_iff w, hS.natCast_mem_iff w]
 ```
-<sub>`frag:81a8b27f` · L442–453 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Gf.ext`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b), [`idem_apply`](../../../../Lib/Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-b80ed443)</sub>
+<sub>`frag:81a8b27f` · L442–453 · uses [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Gf.ext`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b), [`idem_apply`](../../../../Lib/Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-b80ed443)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

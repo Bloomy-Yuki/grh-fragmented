@@ -63,6 +63,7 @@ content_hash: 4df5c6770d6d
 - [`liftsNeighbours_lastDoubleLift`](../AdmissibleEvaluation.lean/28-liftsNeighbours_lastDoubleLift.md#frag-8a136d8d) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
 - [`matchesDenominators_lastDoubleLift`](../AdmissibleEvaluation.lean/29-matchesDenominators_lastDoubleLift.md#frag-34190d29) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
 - [`v_star_piM_mul_chosenRatio`](04-v_star_piM_mul_chosenRatio.md#frag-48343bbe)
+- [`Space.IsStd`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0) · `src/Lib/Weil/Construction/ThetaJets.lean`
 
 **Used by:**
 - [`exists_isAdmissibleCombination_evaluatedDatum`](18-exists_isAdmissibleCombination_evaluatedDatum.md#frag-a03e1b1a)
@@ -144,7 +145,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Data
 ```
-<sub>`frag:b5e07b70` · L187–215 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`latticeScale`](../../Objects/Rows.lean/12-latticeScale-and-1-more.md#frag-76c8572d), [`Weil.normNegOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e), [`chosenRatio`](02-chosenRatio.md#frag-bfb0cf17), [`latticeScale_two_mul`](07-isScalingAtM_one-and-2-more.md#frag-e0e4bfbb), [`flipScale_mul_divStar_ideleA`](05-flipScale_mul_divStar_ideleA.md#frag-db46dfb5), [`doubleLiftEvalY`](../EdgePairEvaluation.lean/56-doubleLiftEvalY.md#frag-a51e6227) +15 more</sub>
+<sub>`frag:b5e07b70` · L187–215 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`latticeScale`](../../Objects/Rows.lean/12-latticeScale-and-1-more.md#frag-76c8572d), [`Weil.normNegOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e), [`chosenRatio`](02-chosenRatio.md#frag-bfb0cf17), [`latticeScale_two_mul`](07-isScalingAtM_one-and-2-more.md#frag-e0e4bfbb), [`flipScale_mul_divStar_ideleA`](05-flipScale_mul_divStar_ideleA.md#frag-db46dfb5), [`doubleLiftEvalY`](../EdgePairEvaluation.lean/56-doubleLiftEvalY.md#frag-a51e6227) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

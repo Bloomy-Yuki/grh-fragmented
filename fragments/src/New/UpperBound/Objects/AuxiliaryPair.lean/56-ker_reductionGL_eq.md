@@ -41,6 +41,7 @@ content_hash: 6950c1a9823f
 - [`LevelPlaces.levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/03-LevelPlaces.levelModulus.md#frag-5af2a258) · `src/Lib/General/Algebra/LevelModulus.lean`
 - [`stdLevel.reduceFamily`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`Modulus.reductionGL`](../../../../Lib/Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`Modulus.matrix_eq_iff_map_modulusResidue_eq`](../../../../Lib/General/Algebra/LevelModulus.lean/08-Modulus.matrix_eq_iff_map_modulusResidue_eq.md#frag-4d408d75) · `src/Lib/General/Algebra/LevelModulus.lean`
 - [`LevelPlaces.ideal_levelModulus_one`](../../../../Lib/General/Algebra/LevelModulus.lean/04-LevelPlaces.ideal_levelModulus_one-and-1-more.md#frag-e7c1278b) · `src/Lib/General/Algebra/LevelModulus.lean`
 - [`Rows.reductionGL_map_modulusResidue`](../../../../Lib/General/Algebra/LevelModulus.lean/09-Rows.reductionGL_map_modulusResidue.md#frag-754b6287) · `src/Lib/General/Algebra/LevelModulus.lean`
@@ -80,7 +81,7 @@ to `1` modulo each place of `X`. -/
 lemma ker_reductionGL_eq (X : LevelPlaces E) :
     (X.levelModulus 1).reductionGL.ker = (stdLevel.reduceFamily (n := N) X.placeAt).ker := by
 ```
-<sub>`frag:ec49aeb9` · L1177–1195 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1), [`LevelPlaces.levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/03-LevelPlaces.levelModulus.md#frag-5af2a258), [`stdLevel.reduceFamily`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51)</sub>
+<sub>`frag:ec49aeb9` · L1177–1195 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1), [`LevelPlaces.levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/03-LevelPlaces.levelModulus.md#frag-5af2a258), [`stdLevel.reduceFamily`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`Modulus.reductionGL`](../../../../Lib/Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

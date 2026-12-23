@@ -38,6 +38,7 @@ content_hash: 9585ff492c61
 
 **Depends on:**
 - [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`ComplexPoint`](../HolomorphicFamilies.lean/03-instance-ValuativeArc-C-and-2-more.md#frag-2445b47b) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`LineBundle.exists_landsIn`, `landsIn_iff_mem`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-9f45fb45) · `src/Lib/General/Geometry/LineBundles.lean`
@@ -72,7 +73,7 @@ continuous image of a closed subset of the unit sphere. -/
 lemma LineBundle.IsProjEmbedding.compactSpace_complexPoint (hN : N.IsProjEmbedding A.hom) :
     CompactSpace (ComplexPoint A) := by
 ```
-<sub>`frag:969382bb` · L654–658 · uses [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf), [`ComplexPoint`](../HolomorphicFamilies.lean/03-instance-ValuativeArc-C-and-2-more.md#frag-2445b47b)</sub>
+<sub>`frag:969382bb` · L654–658 · uses [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`ComplexPoint`](../HolomorphicFamilies.lean/03-instance-ValuativeArc-C-and-2-more.md#frag-2445b47b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -151,7 +152,7 @@ TODO(agent): one line saying what this block is.
   have hcK : c ∈ K := fun h ↦ landsIn_iff_mem.mp h ⟨_, h_base⟩
   exact ⟨⟨c, hcK⟩, OverMorphism.ext (by simpa [f, ← cancel_mono j, hs] using hc.symm)⟩
 ```
-<sub>`frag:17aec946` · L660–718 · uses [`ComplexPoint`](../HolomorphicFamilies.lean/03-instance-ValuativeArc-C-and-2-more.md#frag-2445b47b), [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0), [`LineBundle.exists_landsIn`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-9f45fb45), [`ProjSpace`](../../../General/Geometry/ProjectiveSpace.lean/04-ProjSpace-and-3-more.md#frag-36c33089), [`ProjSpace.hyperplaneBundle`](../../../General/Geometry/ProjectiveSpace.lean/07-ProjSpace.hyperplaneBundle.md#frag-787d2054), [`exists_isClosedImmersion`](../../../General/Geometry/ProjectiveSpace.lean/40-exists_isClosedImmersion.md#frag-f6d9292d), [`_root_.New.ProjSpace.exists_isHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/23-_root_.New.ProjSpace.exists_isHomogeneousCoords.md#frag-30c3ec58), [`HasGermAt`](../HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-cc535739) +7 more</sub>
+<sub>`frag:17aec946` · L660–718 · uses [`ComplexPoint`](../HolomorphicFamilies.lean/03-instance-ValuativeArc-C-and-2-more.md#frag-2445b47b), [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`LineBundle.exists_landsIn`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-9f45fb45), [`ProjSpace`](../../../General/Geometry/ProjectiveSpace.lean/04-ProjSpace-and-3-more.md#frag-36c33089), [`ProjSpace.hyperplaneBundle`](../../../General/Geometry/ProjectiveSpace.lean/07-ProjSpace.hyperplaneBundle.md#frag-787d2054), [`exists_isClosedImmersion`](../../../General/Geometry/ProjectiveSpace.lean/40-exists_isClosedImmersion.md#frag-f6d9292d), [`_root_.New.ProjSpace.exists_isHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/23-_root_.New.ProjSpace.exists_isHomogeneousCoords.md#frag-30c3ec58) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

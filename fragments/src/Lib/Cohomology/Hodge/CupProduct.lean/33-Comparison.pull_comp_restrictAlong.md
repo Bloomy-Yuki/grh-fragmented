@@ -41,6 +41,7 @@ content_hash: cbdd3973f32b
 - [`Comparison`, `Comparison.pull`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`H`, `restrictAlong`, `H.push`, `H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8)
+- [`_root_.CategoryTheory.Abelian.Ext.toTotalH`](13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-24bbc14a)
 - [`mapExactFunctor_naturality`](../../Etale/Basic.lean/32-mapExactFunctor_naturality.md#frag-13c5267f) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`mapExactFunctor_mapExactFunctor`](../../Etale/Basic.lean/31-mapExactFunctor_mapExactFunctor.md#frag-ce9a3a00) · `src/Lib/Cohomology/Etale/Basic.lean`
 
@@ -68,7 +69,7 @@ lemma Comparison.pull_comp_restrictAlong {F : AbFunctor C} {a b n : ℕ} {A : Ty
         (c.pull (whiskerRight η N) b x).toTotalH =
       (c.pull (whiskerRight η N') n ((ξ.mapExactFunctor (restrictAlong Θ)).comp x h)).toTotalH := by
 ```
-<sub>`frag:3bee3e64` · L572–579 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`Comparison`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`restrictAlong`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8), [`Comparison.pull`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7)</sub>
+<sub>`frag:3bee3e64` · L572–579 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`Comparison`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`restrictAlong`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8), [`Comparison.pull`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7), [`_root_.CategoryTheory.Abelian.Ext.toTotalH`](13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-24bbc14a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
   simpa [h, pull, H.map, H.push, mapExtAddHom, mapExactFunctor_comp,
     mapExactFunctor_mapExactFunctor, Ext.comp_assoc] using! h_total
 ```
-<sub>`frag:c26d7ee8` · L581–592 · uses [`H.push`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-ff6e04ec), [`restrictAlong`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`mapExactFunctor_naturality`](../../Etale/Basic.lean/32-mapExactFunctor_naturality.md#frag-13c5267f), [`Comparison.pull`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7), [`mapExactFunctor_mapExactFunctor`](../../Etale/Basic.lean/31-mapExactFunctor_mapExactFunctor.md#frag-ce9a3a00)</sub>
+<sub>`frag:c26d7ee8` · L581–592 · uses [`H.push`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-ff6e04ec), [`restrictAlong`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`mapExactFunctor_naturality`](../../Etale/Basic.lean/32-mapExactFunctor_naturality.md#frag-13c5267f), [`Comparison.pull`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7), [`mapExactFunctor_mapExactFunctor`](../../Etale/Basic.lean/31-mapExactFunctor_mapExactFunctor.md#frag-ce9a3a00), [`_root_.CategoryTheory.Abelian.Ext.toTotalH`](13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-24bbc14a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

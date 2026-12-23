@@ -39,8 +39,12 @@ $$(y_\iota y'_\iota)_\iota \text{ has height at most } c+c' .$$
 
 **Depends on:**
 - [`HeightLe`](03-HeightLe.md#frag-cc0bcb79)
+- [`PrimePadicIso`](02-PrimePadicIso.md#frag-a2b7b351)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`heightLe_inv_heckeValueProd_div`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/25-heightLe_inv_heckeValueProd_div.md#frag-a5da97d2) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`heightLe_liftDeterminant_ratio`](../../../OneLift/LiftVolumeHeight.lean/29-heightLe_liftDeterminant_ratio.md#frag-938cb516) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`covolume_add_index_nonneg`](../TwistedLattice.lean/28-covolume_add_index_nonneg.md#frag-58f7706d) · `src/New/Reduction/Lattices/TwistedLattice.lean`
 <!-- /frag:links -->
 
 <a id="frag-2c8d6238"></a>
@@ -57,7 +61,7 @@ isomorphism `ι.iso : ℂ ≃+* ℚ̄_l`, of height at most `c` and `c'`; then t
 `y * y'` has height at most `c + c'`. -/
 lemma mul (hy : HeightLe c y) (hy' : HeightLe c' y') : HeightLe (c + c') (y * y') := by
 ```
-<sub>`frag:2c8d6238` · L152–155 · uses [`HeightLe`](03-HeightLe.md#frag-cc0bcb79)</sub>
+<sub>`frag:2c8d6238` · L152–155 · uses [`HeightLe`](03-HeightLe.md#frag-cc0bcb79), [`PrimePadicIso`](02-PrimePadicIso.md#frag-a2b7b351)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +91,7 @@ Proof by multiplying multipliers.
   · simp only [Pi.add_apply, add_mul, sum_add_distrib]
     linarith [h_sum T hT, h_sum' T hT]
 ```
-<sub>`frag:19b4582a` · L157–169</sub>
+<sub>`frag:19b4582a` · L157–169 · uses [`PrimePadicIso`](02-PrimePadicIso.md#frag-a2b7b351)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

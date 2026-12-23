@@ -37,7 +37,10 @@ content_hash: bd540090e0ce
 
 **Depends on:**
 - [`GlobalHead`](22-GlobalHead-and-6-more.md#frag-ca9f1c34)
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`headWeight`](../SieveSystem.lean/02-dampedPower-and-1-more.md#frag-c3e4e534) · `src/New/Spanning/MainTerm/SieveSystem.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`finHeadWeight`](../../Unfolding/BesselLevelStructure.lean/18-finHeadWeight.md#frag-2f042f1c) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 
@@ -68,7 +71,7 @@ noncomputable def globalWeight (i : ℕ) (p : GlobalHead T) : ℝ :=
   (∏ v : InfinitePlace E, headWeight (S.b ^ (60 * 𝔰.n ^ 2)) (𝔰.n ^ 6) i ((·.1 v) ∘ p)) *
     finHeadWeight (𝔰.n ^ 6) i ((·.2) ∘ p)
 ```
-<sub>`frag:045ebe9b` · L1000–1006 · uses [`GlobalHead`](22-GlobalHead-and-6-more.md#frag-ca9f1c34), [`headWeight`](../SieveSystem.lean/02-dampedPower-and-1-more.md#frag-c3e4e534), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`finHeadWeight`](../../Unfolding/BesselLevelStructure.lean/18-finHeadWeight.md#frag-2f042f1c)</sub>
+<sub>`frag:045ebe9b` · L1000–1006 · uses [`GlobalHead`](22-GlobalHead-and-6-more.md#frag-ca9f1c34), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`headWeight`](../SieveSystem.lean/02-dampedPower-and-1-more.md#frag-c3e4e534), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`finHeadWeight`](../../Unfolding/BesselLevelStructure.lean/18-finHeadWeight.md#frag-2f042f1c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

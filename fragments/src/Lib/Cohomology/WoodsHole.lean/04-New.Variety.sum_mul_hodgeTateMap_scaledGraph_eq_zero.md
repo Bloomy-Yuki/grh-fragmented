@@ -44,7 +44,7 @@ content_hash: 0d0c809e86fb
 - [`freeAb`, `H.map`](../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`hodgeTateMap`](../../PadicComparison/HodgeTate/Map.lean/16-hodgeTateMap.md#frag-6a86489d) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`PairH`](../../PadicComparison/HodgeTate/Map.lean/15-PairH.md#frag-da28c46b) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`hodgeCoeff`](../Hodge/Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`hodgeCoeff`, `_root_.CategoryTheory.Functor.mulPairing`](../Hodge/Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`scaledGraph`](../Hodge/FixedPointFormula.lean/11-scaledGraph-and-1-more.md#frag-8a31c0cb) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`HodgeH.baseChange`](../Hodge/Site.lean/23-HodgeTest.baseComparison-and-1-more.md#frag-7cd056bd) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`freeAb.prod`](../Etale/RelativeChains.lean/06-freeAb.prod.md#frag-55c08af3) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
@@ -187,7 +187,7 @@ TODO(agent): one line saying what this block is.
       -univ_eq_attach, -LinearMap.smul_apply, -LinearMap.coe_smul, ← eval_X_pow (R := k),
       -eval_pow] using! fun hd ↦ congrArg M (h_wt hd)
 ```
-<sub>`frag:2e40cb1c` · L167–212 · uses [`CommAlg`](../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`algPointsOf`](../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-2661f6b5), [`restrictAlg`](../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc), [`algPoints`](../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-60b277ee), [`HodgeH`](../Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`freeAb`](../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`H.map`](../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`hodgeCoeff`](../Hodge/Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4) +14 more</sub>
+<sub>`frag:2e40cb1c` · L167–212 · uses [`CommAlg`](../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`algPointsOf`](../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-2661f6b5), [`restrictAlg`](../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc), [`algPoints`](../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-60b277ee), [`HodgeH`](../Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`freeAb`](../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`H.map`](../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`hodgeCoeff`](../Hodge/Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

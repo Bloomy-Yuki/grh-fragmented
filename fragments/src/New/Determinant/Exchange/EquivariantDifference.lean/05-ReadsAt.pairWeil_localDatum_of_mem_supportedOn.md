@@ -46,6 +46,7 @@ content_hash: 0d9a50e631d1
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.supportedOn`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`pairWeil`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`localDatum`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-45a8b9cc) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`AutChar.spaceChar`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`detOn`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-abe72652) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
@@ -90,7 +91,7 @@ lemma ReadsAt.pairWeil_localDatum_of_mem_supportedOn {F : Type} [SemilocalField 
     (hΨ := hπ.isSchwartzBruhat hφ) hg hh]
   simp
 ```
-<sub>`frag:df3f19b5` · L78–100 · uses [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ReadsAt`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/09-ReadsAt.md#frag-51a62771), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`schwartzBruhat`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/12-schwartzBruhat.md#frag-5b2db5bb), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +9 more</sub>
+<sub>`frag:df3f19b5` · L78–100 · uses [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ReadsAt`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/09-ReadsAt.md#frag-51a62771), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`schwartzBruhat`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/12-schwartzBruhat.md#frag-5b2db5bb), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

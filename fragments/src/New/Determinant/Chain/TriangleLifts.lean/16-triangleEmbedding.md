@@ -37,6 +37,8 @@ content_hash: 001643d6ff20
 
 **Depends on:**
 - [`triangleBase`](14-triangleBaseLevel-and-1-more.md#frag-9cbc89f7)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`TriangleForm`, `triangleNegEquiv`](12-TriangleForm-and-3-more.md#frag-c69b9dc3)
 
 **Used by:**
@@ -57,7 +59,7 @@ content_hash: 001643d6ff20
 abbrev triangleEmbedding : D.triangleBase z →ₗᵢ[ℂ] D.TriangleForm z i 0 :=
   (D.triangleNegEquiv z i).toLinearIsometry.comp (D.triangleBase z).subtypeₗᵢ
 ```
-<sub>`frag:67456460` · L295–298 · uses [`triangleBase`](14-triangleBaseLevel-and-1-more.md#frag-9cbc89f7), [`TriangleForm`](12-TriangleForm-and-3-more.md#frag-c69b9dc3), [`triangleNegEquiv`](12-TriangleForm-and-3-more.md#frag-2fac730e)</sub>
+<sub>`frag:67456460` · L295–298 · uses [`triangleBase`](14-triangleBaseLevel-and-1-more.md#frag-9cbc89f7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`TriangleForm`](12-TriangleForm-and-3-more.md#frag-c69b9dc3), [`triangleNegEquiv`](12-TriangleForm-and-3-more.md#frag-2fac730e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

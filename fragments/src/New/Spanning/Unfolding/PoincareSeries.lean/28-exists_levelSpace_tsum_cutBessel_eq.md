@@ -39,14 +39,22 @@ content_hash: 4a3a535c8389
 **Depends on:**
 - [`levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`typeKernel`, `realConv`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`stdPrincipalLevel`](03-stdPrincipalLevel.md#frag-ee28c16d)
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`G`, `HasLevel`, `GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Γ`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`cutBessel`](16-cutBessel.md#frag-0d25475c)
+- [`Fits`](02-Fits.md#frag-0d753256)
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Classes`, `BesselCoord`, `G`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`exists_tsum_enorm_cutBessel_le`](22-exists_tsum_enorm_cutBessel_le.md#frag-f55b0830)
-- [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`cosetProdEquiv`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/19-cosetProdEquiv.md#frag-1e9be324) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`ratEquiv`](05-ratEquiv-and-1-more.md#frag-632e195a)
@@ -74,7 +82,7 @@ theorem exists_levelSpace_tsum_cutBessel_eq :
     ∃ y : levelSpace (V.formRep (typeKernel l ε)) S.stdPrincipalLevel, ∀ g : New.G E ε,
       ∑' γ : V.Γ, X.cutBessel a (γ * g) = (y : V.Form (typeKernel l ε)) g := by
 ```
-<sub>`frag:d665aca6` · L559–564 · uses [`levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`stdPrincipalLevel`](03-stdPrincipalLevel.md#frag-ee28c16d), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`cutBessel`](16-cutBessel.md#frag-0d25475c), [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d)</sub>
+<sub>`frag:d665aca6` · L559–564 · uses [`levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`stdPrincipalLevel`](03-stdPrincipalLevel.md#frag-ee28c16d) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +130,7 @@ TODO(agent): one line saying what this block is.
       ENNReal.coe_ne_top h_bound
   exact ⟨y, fun g ↦ by simp only [hy, h_fix, h_group]⟩
 ```
-<sub>`frag:f354123d` · L566–593 · uses [`exists_tsum_enorm_cutBessel_le`](22-exists_tsum_enorm_cutBessel_le.md#frag-f55b0830), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`Γ`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`cosetProdEquiv`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/19-cosetProdEquiv.md#frag-1e9be324), [`ratEquiv`](05-ratEquiv-and-1-more.md#frag-632e195a), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`cutBessel`](16-cutBessel.md#frag-0d25475c) +9 more</sub>
+<sub>`frag:f354123d` · L566–593 · uses [`exists_tsum_enorm_cutBessel_le`](22-exists_tsum_enorm_cutBessel_le.md#frag-f55b0830), [`Fits`](02-Fits.md#frag-0d753256), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) +19 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

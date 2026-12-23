@@ -39,13 +39,15 @@ content_hash: dcb9bdee38ce
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`GInf`, `HasLevel`, `G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Form.levelTrace`](06-Form.levelTrace.md#frag-f865d9cd)
 - [`Space.quotMeasure`](../../../../Lib/Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`IsAutomorphic`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`integral_comp_mul_right`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/20-integral_comp_mul_right.md#frag-f193cfe9) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`Form.levelTrace_apply`](07-Form.levelTrace_apply.md#frag-fae17c3c)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`integral_mul_poincareAt`](16-integral_mul_poincareAt.md#frag-8eb59624)
 <!-- /frag:links -->
 
 <a id="frag-06c084c3"></a>
@@ -66,7 +68,7 @@ lemma Form.integral_levelTrace_mul {J : Subgroup (Gf E n)} (K : Subgroup (Gf E n
     ∫ x : G E s, z.levelTrace J K x * y x ∂V.quotMeasure =
       J.relIndex K * ∫ x : G E s, z x * y x ∂V.quotMeasure := by
 ```
-<sub>`frag:06c084c3` · L112–119 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`HasLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Form.levelTrace`](06-Form.levelTrace.md#frag-f865d9cd), [`Space.quotMeasure`](../../../../Lib/Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595)</sub>
+<sub>`frag:06c084c3` · L112–119 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`HasLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Form.levelTrace`](06-Form.levelTrace.md#frag-f865d9cd), [`Space.quotMeasure`](../../../../Lib/Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +102,7 @@ TODO(agent): one line saying what this block is.
 
 end Space
 ```
-<sub>`frag:76ffbdf0` · L121–134 · uses [`IsAutomorphic`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Space.quotMeasure`](../../../../Lib/Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`integral_comp_mul_right`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/20-integral_comp_mul_right.md#frag-f193cfe9), [`Form.levelTrace_apply`](07-Form.levelTrace_apply.md#frag-fae17c3c)</sub>
+<sub>`frag:76ffbdf0` · L121–134 · uses [`IsAutomorphic`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Space.quotMeasure`](../../../../Lib/Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`integral_comp_mul_right`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/20-integral_comp_mul_right.md#frag-f193cfe9), [`Form.levelTrace_apply`](07-Form.levelTrace_apply.md#frag-fae17c3c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

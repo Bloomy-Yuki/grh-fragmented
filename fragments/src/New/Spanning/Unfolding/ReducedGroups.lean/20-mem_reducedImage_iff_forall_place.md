@@ -38,7 +38,9 @@ content_hash: fb7b60b3e674
 
 **Depends on:**
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`GFin`, `ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`𝔸f`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -76,7 +78,7 @@ theorem mem_reducedImage_iff_forall_place {r : 𝔰.BesselIndex → 𝔰.BesselI
     s ∈ S.reducedImage B ↔
       ∀ (i : Fin 2) (w : S.chosenPlaces i), ∃ t ∈ S.reducedImage B, t i w = s i w := by
 ```
-<sub>`frag:0855960b` · L391–401 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1)</sub>
+<sub>`frag:0855960b` · L391–401 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -130,7 +132,7 @@ TODO(agent): one line saying what this block is.
       simp [h_ne]
     · simp [hj]
 ```
-<sub>`frag:fc878362` · L403–436 · uses [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`mem_range_map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/24-mem_range_map.md#frag-ed64a114), [`coe_star_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-3bf83781), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) +6 more</sub>
+<sub>`frag:fc878362` · L403–436 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`mem_range_map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/24-mem_range_map.md#frag-ed64a114) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

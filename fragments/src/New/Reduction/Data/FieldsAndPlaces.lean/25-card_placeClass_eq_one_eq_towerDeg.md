@@ -39,6 +39,7 @@ $$\#\lbrace v\in\Phi : v\equiv1\bmod q_0\rbrace=T .$$
 **Source:** [`src/New/Reduction/Data/FieldsAndPlaces.lean` L406–416](../../../../../../src/New/Reduction/Data/FieldsAndPlaces.lean#L406-L416) · **File overview:** [FieldsAndPlaces.lean](README.md)
 
 **Depends on:**
+- [`New.Parameters`](02-New.Parameters.md#frag-672c2ade)
 - [`q₁`](07-q1.md#frag-5634b076)
 - [`Φ`](15-E-and-3-more.md#frag-b6fd2bec)
 - [`placeClass`](21-galOfPlace-and-5-more.md#frag-a4d33d85)
@@ -70,7 +71,7 @@ lemma card_placeClass_eq_one_eq_towerDeg (h_dvd : P.q₀ ∣ P.q₁ s) :
   simpa [h_index, numInfPlaces_E, ne, Fintype.card_subtype] using
     (P.placeClass h_dvd).ker.card_mul_index
 ```
-<sub>`frag:c1ba9014` · L406–416 · uses [`q₁`](07-q1.md#frag-5634b076), [`Φ`](15-E-and-3-more.md#frag-b6fd2bec), [`placeClass`](21-galOfPlace-and-5-more.md#frag-a4d33d85), [`_root_.New.towerDeg`](05-_root_.New.towerDeg.md#frag-7849c389), [`numInfPlaces_E`](24-expand_towerDeg_cyclotomic-and-1-more.md#frag-e62dd53a)</sub>
+<sub>`frag:c1ba9014` · L406–416 · uses [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`q₁`](07-q1.md#frag-5634b076), [`Φ`](15-E-and-3-more.md#frag-b6fd2bec), [`placeClass`](21-galOfPlace-and-5-more.md#frag-a4d33d85), [`_root_.New.towerDeg`](05-_root_.New.towerDeg.md#frag-7849c389), [`numInfPlaces_E`](24-expand_towerDeg_cyclotomic-and-1-more.md#frag-e62dd53a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

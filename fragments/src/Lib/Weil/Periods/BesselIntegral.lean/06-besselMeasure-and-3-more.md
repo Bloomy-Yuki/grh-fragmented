@@ -41,6 +41,8 @@ content_hash: a941e9065405
 
 **Depends on:**
 - [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114) · `src/Lib/Weil/Periods/Grading.lean`
 - [`isFiniteMeasure_quotMeasure_of_cocompact`](../../../Adelic/QuotientMeasure/Basic.lean/32-isFiniteMeasure_quotMeasure_of_cocompact.md#frag-14198ccf) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`isCocompact_ratBessel`](04-isCocompact_ratBessel.md#frag-ec27ace5)
@@ -65,10 +67,19 @@ content_hash: a941e9065405
 - [`integral_besselGroup_unfold`](../Unfolding.lean/26-integral_besselGroup_unfold.md#frag-f18c8f84) · `src/Lib/Weil/Periods/Unfolding.lean`
 - [`exists_integral_besselMeasure_eq_sum`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/25-exists_integral_besselMeasure_eq_sum.md#frag-a8a0e44d) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`exists_integral_poincareSeries_eq_period`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/27-exists_integral_poincareSeries_eq_period.md#frag-0841f202) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_poincareAt_eq_poincareMap_comp`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/28-exists_poincareAt_eq_poincareMap_comp.md#frag-312c1f4c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`IsEquivariant.integrable_mul`](../../../../New/UpperBound/Objects/PoincareMap.lean/10-IsEquivariant.integrable_mul.md#frag-80ed754f) · `src/New/UpperBound/Objects/PoincareMap.lean`
+- [`besselPeriod`](../../../../New/UpperBound/Objects/PoincareMap.lean/12-besselPeriod.md#frag-78fd50b5) · `src/New/UpperBound/Objects/PoincareMap.lean`
+- [`besselPeriod_apply`](../../../../New/UpperBound/Objects/PoincareMap.lean/13-besselPeriod_apply.md#frag-bbe71f59) · `src/New/UpperBound/Objects/PoincareMap.lean`
+- [`inner_poincareAt`](../../../../New/UpperBound/Objects/PoincareMap.lean/15-inner_poincareAt-and-1-more.md#frag-b35a2c9c) · `src/New/UpperBound/Objects/PoincareMap.lean`
+- [`integral_mul_poincareAt`](../../../../New/UpperBound/Objects/PoincareMap.lean/16-integral_mul_poincareAt.md#frag-c40d0f27) · `src/New/UpperBound/Objects/PoincareMap.lean`
 - [`integral_quotMeasure_eq_integral_withDensity`](../../../../New/UpperBound/Seesaw/IntegralAsCosetSum.lean/12-integral_quotMeasure_eq_integral_withDensity.md#frag-1e3093fe) · `src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean`
 - [`_root_.New.Grading.exists_integral_eq_sum_over_cut`](../../../../New/UpperBound/Seesaw/IntegralAsCosetSum.lean/14-_root_.New.Grading.exists_integral_eq_sum_over_cut.md#frag-f53d3ee1) · `src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean`
+- [`integral_unfoldStageOn_mul_transposedLiftY`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/13-integral_unfoldStageOn_mul_transposedLiftY.md#frag-4a6673e1) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`integral_mul_liftY_poincareAt`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/15-integral_mul_liftY_poincareAt.md#frag-ef852225) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`exists_integral_mul_lowerChainUpTo_eq_cutSum`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/16-exists_integral_mul_lowerChainUpTo_eq_cutSum.md#frag-a0b56ab6) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-9bc9aef5) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`integral_unfoldStageOn`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/22-integral_unfoldStageOn.md#frag-afe49671) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`besselRow_mul_of_mem_unipotent`](07-besselRow_mul_of_mem_unipotent.md#frag-f388a29b)
 - [`besselRow_eq_of_ratCoordMatrix_eq_eichlerMap`](08-besselRow_eq_of_ratCoordMatrix_eq_eichlerMap.md#frag-4eae18ad)
 - [`exists_continuous_unipotent_besselRow_mul`](09-exists_continuous_unipotent_besselRow_mul.md#frag-1e11b950)
@@ -88,7 +99,7 @@ quotient of B by its rational points: Haar measure times a chosen cutoff. -/
 noncomputable abbrev besselMeasure : Measure Y.besselGroup :=
   (Y.ratBessel.subgroupOf Y.besselGroup).quotMeasure haar
 ```
-<sub>`frag:039abc3e` · L266–269 · uses [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114)</sub>
+<sub>`frag:039abc3e` · L266–269 · uses [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +123,7 @@ TODO(agent): one line saying what this block is.
 instance isFiniteMeasure_besselMeasure : IsFiniteMeasure Y.besselMeasure :=
   isFiniteMeasure_quotMeasure_of_cocompact _ Y.isCocompact_ratBessel
 ```
-<sub>`frag:dfbb94ac` · L272–275 · uses [`besselMeasure`](#frag-039abc3e), [`isFiniteMeasure_quotMeasure_of_cocompact`](../../../Adelic/QuotientMeasure/Basic.lean/32-isFiniteMeasure_quotMeasure_of_cocompact.md#frag-14198ccf), [`isCocompact_ratBessel`](04-isCocompact_ratBessel.md#frag-ec27ace5)</sub>
+<sub>`frag:dfbb94ac` · L272–275 · uses [`besselMeasure`](#frag-039abc3e), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`isFiniteMeasure_quotMeasure_of_cocompact`](../../../Adelic/QuotientMeasure/Basic.lean/32-isFiniteMeasure_quotMeasure_of_cocompact.md#frag-14198ccf), [`isCocompact_ratBessel`](04-isCocompact_ratBessel.md#frag-ec27ace5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +147,7 @@ unimodular, since its rational points have finite covolume. -/
 instance isMulRightInvariant_haar_besselGroup : IsMulRightInvariant (G := Y.besselGroup) haar :=
   isMulRightInvariant_of_finite_covolume Y.isFiniteMeasure_besselMeasure
 ```
-<sub>`frag:595329c3` · L278–281 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`isMulRightInvariant_of_finite_covolume`](../../../Adelic/QuotientMeasure/Basic.lean/29-isMulRightInvariant_of_finite_covolume.md#frag-1a456765), [`isFiniteMeasure_besselMeasure`](#frag-dfbb94ac)</sub>
+<sub>`frag:595329c3` · L278–281 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`isMulRightInvariant_of_finite_covolume`](../../../Adelic/QuotientMeasure/Basic.lean/29-isMulRightInvariant_of_finite_covolume.md#frag-1a456765), [`isFiniteMeasure_besselMeasure`](#frag-dfbb94ac)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -162,7 +173,7 @@ private noncomputable def besselRow {q : Type*} (v : q ↪ {l : ι // Y.gradeOf 
     (p : q × X) : 𝔸 E :=
   ↑Y.genericConst * (V.ratCoordMatrix n - 1) (v p.fst) (Y.indexEquiv (.inl p.snd))
 ```
-<sub>`frag:87b2fdbc` · L284–289 · uses [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6)</sub>
+<sub>`frag:87b2fdbc` · L284–289 · uses [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

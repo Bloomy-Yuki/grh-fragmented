@@ -38,6 +38,8 @@ content_hash: a1f63c3dc72f
 **Depends on:**
 - [`BlockIndex`](../LabelsAndIndexTypes.lean/12-BlockIndex-and-1-more.md#frag-04eb69f1) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`basisNumber`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-be35be71) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`GridIndex`](02-GridIndex.md#frag-8e6efd31)
 - [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -77,7 +79,7 @@ def gridNumber : ∀ z : Bool, BlockIndex D.RowIndex Unit z.toNat ≃ Fin (D.r +
   | false => D.basisNumber
   | true => (D.basisNumber.sumCongr finOneEquiv.symm).trans finSumFinEquiv
 ```
-<sub>`frag:761cd520` · L71–75 · uses [`BlockIndex`](../LabelsAndIndexTypes.lean/12-BlockIndex-and-1-more.md#frag-04eb69f1), [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`basisNumber`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-be35be71)</sub>
+<sub>`frag:761cd520` · L71–75 · uses [`BlockIndex`](../LabelsAndIndexTypes.lean/12-BlockIndex-and-1-more.md#frag-04eb69f1), [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`basisNumber`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-be35be71)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +106,7 @@ def gridBlockEquiv {z : Bool} {i : ℕ} : D.GridIndex z i j ≃
     (Fin (D.r + z.toNat) ⊕ Fin i × Fin (D.t + z.toNat)) ⊕ Fin j × Fin (D.t - z.toNat) :=
   equivSum (equivSum (D.gridNumber z) i) j
 ```
-<sub>`frag:7aae2ec4` · L78–84 · uses [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`BlockIndex.equivSum`](../LabelsAndIndexTypes.lean/14-BlockIndex.equivSum.md#frag-fc812614), [`gridNumber`](#frag-761cd520)</sub>
+<sub>`frag:7aae2ec4` · L78–84 · uses [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`BlockIndex.equivSum`](../LabelsAndIndexTypes.lean/14-BlockIndex.equivSum.md#frag-fc812614), [`gridNumber`](#frag-761cd520)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

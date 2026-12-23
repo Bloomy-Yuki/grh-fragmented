@@ -38,8 +38,10 @@ content_hash: 3da3651bf7f7
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027)
-- [`IsSplitLevel`](../../Objects/LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
+- [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7)
+- [`IsSplitLevel`](../../Objects/LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
 - [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsScalingAtM.idem_mul`](11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-1385cc39)
 
@@ -65,7 +67,7 @@ lemma IsScalingAtM.idem_mul_apply [Fact N.Prime] (hκ : IsScalingAtM N β δ κ)
     (hP : IsSplitLevel P N) (i : PairIndex X X'') : idem P * κ i = idem P := by
   rcases hκ.eq_one_or_eq i with h | h <;> simp [h, hκ.idem_mul hP]
 ```
-<sub>`frag:ab853823` · L558–564 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027), [`IsSplitLevel`](../../Objects/LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`IsScalingAtM.idem_mul`](11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-1385cc39)</sub>
+<sub>`frag:ab853823` · L558–564 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`IsSplitLevel`](../../Objects/LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

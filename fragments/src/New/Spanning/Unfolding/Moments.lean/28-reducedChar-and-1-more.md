@@ -37,9 +37,12 @@ content_hash: 4483066f94c0
 
 **Depends on:**
 - [`ResidueGL`, `latticeStabilizer`, `latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`unipotentChar`](../Setup.lean/33-ideleM-and-4-more.md#frag-7a11114f) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`trace_besselTranslate_eq_mul_reducedChar`](30-trace_besselTranslate_eq_mul_reducedChar.md#frag-4bc608ab)
@@ -69,7 +72,7 @@ noncomputable def reducedChar (s : S.ResidueGL) : ℂ :=
   else
     0
 ```
-<sub>`frag:f7acc5b7` · L766–774 · uses [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`unipotentChar`](../Setup.lean/33-ideleM-and-4-more.md#frag-7a11114f)</sub>
+<sub>`frag:f7acc5b7` · L766–774 · uses [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`unipotentChar`](../Setup.lean/33-ideleM-and-4-more.md#frag-7a11114f) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +96,7 @@ finite group `S.ResidueGL`. -/
 noncomputable def reducedCharMean (s : S.ResidueGL) : ℂ := 𝔼 g : S.ResidueGL,
   S.reducedChar (g * s * g⁻¹)
 ```
-<sub>`frag:f9fcabbd` · L777–780 · uses [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reducedChar`](#frag-f7acc5b7)</sub>
+<sub>`frag:f9fcabbd` · L777–780 · uses [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`reducedChar`](#frag-f7acc5b7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

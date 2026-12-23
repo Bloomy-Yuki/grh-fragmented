@@ -39,7 +39,17 @@ content_hash: 9c7b396334cf
 - [`orbitMeasure`](02-Subgroup.IsCocompact-and-5-more.md#frag-495b9207)
 
 **Used by:**
+- [`IsDualFamily.mul_le_integral_mul_of_le_sum`](../../Adeles/StrongApproximation.lean/30-IsDualFamily.mul_le_integral_mul_of_le_sum.md#frag-4766dbde) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`quotMeasure_bot`](22-quotMeasure_bot.md#frag-ffe1a365)
+- [`New.ofReal_mul_lintegral_quotMeasure_tsum`](../IwasawaUnfolding.lean/23-New.ofReal_mul_lintegral_quotMeasure_tsum.md#frag-84911ca6) · `src/Lib/Adelic/QuotientMeasure/IwasawaUnfolding.lean`
+- [`New.integral_quotMeasure_iwasawa`](../IwasawaUnfolding.lean/24-New.integral_quotMeasure_iwasawa.md#frag-2fa18269) · `src/Lib/Adelic/QuotientMeasure/IwasawaUnfolding.lean`
+- [`New.integral_quotMeasure_eq_integral_cosetMeasure`](../UnfoldingInStages.lean/05-New.integral_quotMeasure_eq_integral_cosetMeasure.md#frag-41c05395) · `src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`
+- [`New.integral_quotMeasure_eq_integral_cosetMeasure_prod`](../UnfoldingInStages.lean/09-New.integral_quotMeasure_eq_integral_cosetMeasure_prod.md#frag-10af656b) · `src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`
+- [`New.Exchange.exists_integral_stages_eq_mul`](../UnfoldingInStages.lean/10-New.Exchange.exists_integral_stages_eq_mul.md#frag-53c3612b) · `src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`
+- [`lintegral_encard_rat_points`](../../Reduction/MinkowskiTheorems.lean/02-lintegral_encard_rat_points.md#frag-a1d382e3) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
+- [`integral_tsum_adelicTent_eq_mul`](../../../ClassField/HeckeL/ContinuationAtOne.lean/22-integral_tsum_adelicTent_eq_mul.md#frag-8a410a8e) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
+- [`integral_tsum_adelicTent_eq_integral_mul`](../../../ClassField/HeckeL/ContinuationAtOne.lean/23-integral_tsum_adelicTent_eq_integral_mul.md#frag-0ff3f73e) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
+- [`exists_analyticAt_one_mul_eulerProd`](../../../ClassField/HeckeL/ContinuationAtOne.lean/26-exists_analyticAt_one_mul_eulerProd.md#frag-0bbab9b6) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
 <!-- /frag:links -->
 
 <a id="frag-569ff6ed"></a>

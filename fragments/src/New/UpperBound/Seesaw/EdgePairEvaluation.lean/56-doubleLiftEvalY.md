@@ -37,10 +37,13 @@ content_hash: 8ad9accfbd33
 
 **Depends on:**
 - [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`middleDoubleLift`](52-middleDoubleLift.md#frag-b5d2fb36)
 - [`gradingY`](54-gradingY.md#frag-35f3045e)
 - [`lastDoubleLift`](53-lastDoubleLift.md#frag-3857ca3d)
 - [`lastGrading`](55-lastGrading.md#frag-14175a38)
+- [`finEval`](47-finEval.md#frag-2ebf26c9)
 
 **Used by:**
 - [`evaluatedDatum`](58-evaluatedDatum.md#frag-4a7f453a)
@@ -80,7 +83,7 @@ def doubleLiftEvalY (i : ℕ) := by
   all_goals try simp [gradingY]
   all_goals grind
 ```
-<sub>`frag:a51e6227` · L1245–1260 · uses [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`middleDoubleLift`](52-middleDoubleLift.md#frag-b5d2fb36), [`gradingY`](54-gradingY.md#frag-35f3045e), [`lastDoubleLift`](53-lastDoubleLift.md#frag-3857ca3d), [`lastGrading`](55-lastGrading.md#frag-14175a38)</sub>
+<sub>`frag:a51e6227` · L1245–1260 · uses [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`middleDoubleLift`](52-middleDoubleLift.md#frag-b5d2fb36), [`gradingY`](54-gradingY.md#frag-35f3045e), [`lastDoubleLift`](53-lastDoubleLift.md#frag-3857ca3d), [`lastGrading`](55-lastGrading.md#frag-14175a38), [`finEval`](47-finEval.md#frag-2ebf26c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

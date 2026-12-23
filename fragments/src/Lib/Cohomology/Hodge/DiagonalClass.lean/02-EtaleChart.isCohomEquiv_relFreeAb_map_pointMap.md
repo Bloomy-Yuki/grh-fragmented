@@ -38,6 +38,7 @@ content_hash: 6e02a870032d
 
 **Depends on:**
 - [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`EtaleChart.locus`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-06a2a87b) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`IsCohomEquiv`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4) · `src/Lib/Cohomology/Hodge/Site.lean`
@@ -73,7 +74,7 @@ lemma EtaleChart.isCohomEquiv_relFreeAb_map_pointMap (c : EtaleChart d X) (U : S
     IsCohomEquiv hodgeCoeff (HodgeTest.sqZeroExt.whiskerLeft (relFreeAb.map (U := U.preimage W.ι)
       (pointMap (A := c.coordRing) ⟨c.point, hc.le c.coordRing c.point_mem_locus⟩) le_rfl)) := by
 ```
-<sub>`frag:a64af1bd` · L51–60 · uses [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`EtaleChart.locus`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-06a2a87b), [`IsCohomEquiv`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`map`](../../Etale/RelativeChains.lean/15-map.md#frag-239ea9df), [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`EtaleChart.point_mem_locus`](../../../General/Geometry/EtaleCharts.lean/26-EtaleChart.point_mem_locus-and-1-more.md#frag-d3eecef1)</sub>
+<sub>`frag:a64af1bd` · L51–60 · uses [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`EtaleChart.locus`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-06a2a87b), [`IsCohomEquiv`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`map`](../../Etale/RelativeChains.lean/15-map.md#frag-239ea9df), [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

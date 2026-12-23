@@ -38,7 +38,10 @@ content_hash: 9a80b01dba8d
 **Depends on:**
 - [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`IsExceptional`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-991a1b05) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`m_even`](../../../Reduction/Data/Magnitudes.lean/06-dvd_levelPrime_sub_one-and-2-more.md#frag-1bdd1401) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`IsExceptional.m_dvd_orderOf`](../MarkedPrimes.lean/09-IsExceptional.m_dvd_orderOf.md#frag-7ed5d163) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
@@ -74,7 +77,7 @@ lemma IsExceptional.card_residueField (h_served : D.IsExceptional p)
       q_eq_pow_lcm_of_inert hpl h_served.chiK_eq_neg_one
     _ = p ^ orderOf (D.placeOfInt (-p)) := by rw [Nat.lcm_eq_left h_even]
 ```
-<sub>`frag:f22ea5c4` · L294–308 · uses [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`IsExceptional`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-991a1b05), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`m_even`](../../../Reduction/Data/Magnitudes.lean/06-dvd_levelPrime_sub_one-and-2-more.md#frag-1bdd1401), [`IsExceptional.m_dvd_orderOf`](../MarkedPrimes.lean/09-IsExceptional.m_dvd_orderOf.md#frag-7ed5d163), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`q_eq_pow_lcm_of_inert`](../../../Derivatives/Field/PrimeDecomposition.lean/53-q_eq_pow_lcm_of_inert-and-3-more.md#frag-eb3bd038) +1 more</sub>
+<sub>`frag:f22ea5c4` · L294–308 · uses [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`IsExceptional`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-991a1b05), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`m_even`](../../../Reduction/Data/Magnitudes.lean/06-dvd_levelPrime_sub_one-and-2-more.md#frag-1bdd1401) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

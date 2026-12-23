@@ -42,6 +42,12 @@ content_hash: 1f8c39591fdd
 **Used by:**
 - [`IsPotentiallyCrystalline.holdsCorestrictions`](20-IsPotentiallyCrystalline.holdsCorestrictions.md#frag-e155c430)
 - [`IsPotentiallyCrystalline.exists_coboundary_eq_smul`](31-IsPotentiallyCrystalline.exists_coboundary_eq_smul.md#frag-28aac951)
+- [`Pairing.isCupCoboundary_of_eq_coboundary`](../../../New/Congruences/Lifting/CupProductBound.lean/12-Pairing.isCupCoboundary_of_eq_coboundary.md#frag-385038be) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`eventually_smul_sub_mem_smallPart`](../../../New/Congruences/Lifting/CupProductBound.lean/14-eventually_smul_sub_mem_smallPart.md#frag-37f87821) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Pairing.IsScaledCupCoboundary.of_isSafePath`](../../../New/Congruences/Lifting/CupProductBound.lean/17-Pairing.IsScaledCupCoboundary.of_isSafePath.md#frag-aa8da93c) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`New.Selmer.exists_crysCocycles_pow_smul_eq_coboundary`](../../../New/Congruences/LocalLoss/TateDualBound.lean/04-New.Selmer.exists_crysCocycles_pow_smul_eq_coboundary.md#frag-8be4edf7) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
+- [`New.Selmer.relLength_le_of_comesFromClass`](../../../New/Congruences/LocalLoss/TateDualBound.lean/05-New.Selmer.relLength_le_of_comesFromClass.md#frag-d272cbbc) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
+- [`New.Selmer.comesFromClass_of_mem_ribetCocycles`](../../../New/Congruences/LocalLoss/TateDualBound.lean/06-New.Selmer.comesFromClass_of_mem_ribetCocycles.md#frag-d3a80231) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
 - [`IsMainSummandLike.eventually_exists_selmerDatum`](../../../New/Congruences/Selmer/MainSummands.lean/15-IsMainSummandLike.eventually_exists_selmerDatum.md#frag-c81b418e) · `src/New/Congruences/Selmer/MainSummands.lean`
 <!-- /frag:links -->
 

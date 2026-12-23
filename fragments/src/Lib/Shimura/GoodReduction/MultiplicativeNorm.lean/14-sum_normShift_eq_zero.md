@@ -37,7 +37,9 @@ content_hash: 151e17b41758
 **Source:** [`src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean` L326–383](../../../../../../src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean#L326-L383) · **File overview:** [MultiplicativeNorm.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`multiplier`, `MulKernel`, `normShift`, `divLattice`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-dcac8d20) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`action_comm`](../GaussSums.lean/04-action_comm.md#frag-bb75ce6f) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`ThetaTori.mem_thetaSpace_iff_normalizedShift`](../../ComplexTheta/DimensionFormula.lean/29-ThetaTori.mem_thetaSpace_iff_normalizedShift.md#frag-42d5647c) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`normShift_comm`](03-normShift_comm-and-2-more.md#frag-70b50a27)
@@ -73,7 +75,7 @@ lemma sum_normShift_eq_zero (hd : star c = d) (hd_dual : ∀ a ∈ B.dualLattice
     (hz : z ≠ 0) (x : V) :
     ∑ k : h.MulKernel c, h.normShift (F c k.out) (h.normShift (F c z.out) t) x = 0 := by
 ```
-<sub>`frag:13239410` · L326–337 · uses [`multiplier`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-dcac8d20), [`MulKernel`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-6a4caa9c), [`normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca)</sub>
+<sub>`frag:13239410` · L326–337 · uses [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`multiplier`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-dcac8d20), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`MulKernel`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-6a4caa9c), [`normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -138,7 +140,7 @@ TODO(agent): one line saying what this block is.
   have z_mem : (z.out : V) ∈ L := by simpa [hab] using comb
   exact hz ((h.out_mem_iff_eq_zero _ z).mp z_mem)
 ```
-<sub>`frag:f5ad68e5` · L339–383 · uses [`action_comm`](../GaussSums.lean/04-action_comm.md#frag-bb75ce6f), [`normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca), [`ThetaTori.mem_thetaSpace_iff_normalizedShift`](../../ComplexTheta/DimensionFormula.lean/29-ThetaTori.mem_thetaSpace_iff_normalizedShift.md#frag-42d5647c), [`normShift_comm`](03-normShift_comm-and-2-more.md#frag-70b50a27), [`riemannPhase_eq_one`](../GaussSums.lean/09-riemannPhase_eq_one.md#frag-ab0a6946), [`MulKernel`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-6a4caa9c), [`normShift_sum_eq_char_smul`](../GaussSums.lean/16-normShift_sum_eq_char_smul.md#frag-d48fddf0), [`divLattice`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-29eba787) +4 more</sub>
+<sub>`frag:f5ad68e5` · L339–383 · uses [`action_comm`](../GaussSums.lean/04-action_comm.md#frag-bb75ce6f), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca), [`ThetaTori.mem_thetaSpace_iff_normalizedShift`](../../ComplexTheta/DimensionFormula.lean/29-ThetaTori.mem_thetaSpace_iff_normalizedShift.md#frag-42d5647c), [`normShift_comm`](03-normShift_comm-and-2-more.md#frag-70b50a27), [`riemannPhase_eq_one`](../GaussSums.lean/09-riemannPhase_eq_one.md#frag-ab0a6946), [`MulKernel`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-6a4caa9c) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

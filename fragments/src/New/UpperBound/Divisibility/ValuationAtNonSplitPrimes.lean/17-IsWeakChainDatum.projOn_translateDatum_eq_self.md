@@ -38,11 +38,14 @@ content_hash: "820e62981208"
 
 **Depends on:**
 - [`IsWeakChainDatum`](../../Objects/Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76) · `src/New/UpperBound/Objects/Columns.lean`
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`Translations`, `translateDatum`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66) · `src/New/UpperBound/Objects/Columns.lean`
 - [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`IsMarked`](../MarkedPrimes.lean/03-IsMarked.md#frag-2ab13cba) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
-- [`Translations`, `translateDatum`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66) · `src/New/UpperBound/Objects/Columns.lean`
 - [`projOn`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d) · `src/New/UpperBound/Objects/Columns.lean`
 - [`IsMarked.isSplit`](../MarkedPrimes.lean/23-IsMarked.natCast_mem_asIdeal-and-2-more.md#frag-84bfd4cb) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
@@ -81,7 +84,7 @@ lemma IsWeakChainDatum.projOn_translateDatum_eq_self (H : IsWeakChainDatum ϑ Ψ
     (H.support_subset _ hx) ?_)
   simp_all [star_eq_iff_star_eq, IsChosen, l.isPrime.mul_mem_iff_mem_or_mem]
 ```
-<sub>`frag:0d2054f0` · L425–439 · uses [`IsWeakChainDatum`](../../Objects/Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsMarked`](../MarkedPrimes.lean/03-IsMarked.md#frag-2ab13cba), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`projOn`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600), [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d) +6 more</sub>
+<sub>`frag:0d2054f0` · L425–439 · uses [`IsWeakChainDatum`](../../Objects/Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

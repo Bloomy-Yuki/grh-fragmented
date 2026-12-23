@@ -36,12 +36,15 @@ content_hash: e110016165ed
 **Source:** [`src/New/Spanning/Unfolding/TermStructure.lean` L157–174](../../../../../../src/New/Spanning/Unfolding/TermStructure.lean#L157-L174) · **File overview:** [TermStructure.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`, `Shape.top`, `Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`eStar`, `Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameImage_one_mulVec`, `frameImage_mulVec`](../BesselLevelStructure.lean/20-frameImage_one_mulVec-and-2-more.md#frag-1ecd34d4) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`splitGram_mulVec`](../Link.lean/02-splitGram_mulVec.md#frag-3b5e57d3) · `src/New/Spanning/Unfolding/Link.lean`
+- [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`form_mulVec_mulVec`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-0b32633e) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
@@ -68,7 +71,7 @@ lemma form_frameImage_one (x : Fin (𝔰.ϱ + 1) → E) (y : 𝔰.BesselIndex �
   rw [frameImage_one_mulVec, splitGram_mulVec]
   simp [dotProduct, mulVec, Shape.middleGram, init, sub_eq_add_neg, mul_left_comm]
 ```
-<sub>`frag:9f46b163` · L157–164 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783), [`frameImage_one_mulVec`](../BesselLevelStructure.lean/20-frameImage_one_mulVec-and-2-more.md#frag-1ecd34d4), [`splitGram_mulVec`](../Link.lean/02-splitGram_mulVec.md#frag-3b5e57d3) +1 more</sub>
+<sub>`frag:9f46b163` · L157–164 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +99,7 @@ lemma form_frameImage_coe (x : Fin (𝔰.ϱ + 1) → E) (y : 𝔰.BesselIndex �
   rw [← U.form_mulVec_mulVec γ (frameImage 1 *ᵥ x), frameImage_mulVec γ.val.val]
   simp
 ```
-<sub>`frag:748d601e` · L167–174 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`form_mulVec_mulVec`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-0b32633e), [`frameImage_mulVec`](../BesselLevelStructure.lean/20-frameImage_one_mulVec-and-2-more.md#frag-b087d057)</sub>
+<sub>`frag:748d601e` · L167–174 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`form_mulVec_mulVec`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-0b32633e), [`frameImage_mulVec`](../BesselLevelStructure.lean/20-frameImage_one_mulVec-and-2-more.md#frag-b087d057)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

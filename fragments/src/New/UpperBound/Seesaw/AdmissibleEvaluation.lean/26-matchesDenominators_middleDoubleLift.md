@@ -44,6 +44,7 @@ content_hash: 98ff7c13b17a
 - [`middleDoubleLift`](../EdgePairEvaluation.lean/52-middleDoubleLift.md#frag-b5d2fb36) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`selfOrConj`](../NeighbourLattice.lean/02-selfOrConj.md#frag-7aa67988) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`MatchesDenominators`](10-liftVector-and-4-more.md#frag-c7bc5ba8)
 
 **Used by:**
 - [`isAdmissibleEval_doubleLiftEvalY`](../GoodDatum.lean/08-isAdmissibleEval_doubleLiftEvalY.md#frag-b5e07b70) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
@@ -70,7 +71,7 @@ lemma matchesDenominators_middleDoubleLift {V : Space E ι ε} {V' : Space E ι'
   rintro (i | i) (b | b) h_ne w <;>
     simp_all [middleDoubleLift, selfOrConj, inclMatrix, Matrix.one_apply]
 ```
-<sub>`frag:e0d050b0` · L742–752 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`HasConsecutiveStrings`](../EdgePairEvaluation.lean/42-HasConsecutiveStrings.md#frag-5d321dd4), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`middleDoubleLift`](../EdgePairEvaluation.lean/52-middleDoubleLift.md#frag-b5d2fb36), [`selfOrConj`](../NeighbourLattice.lean/02-selfOrConj.md#frag-7aa67988), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
+<sub>`frag:e0d050b0` · L742–752 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`HasConsecutiveStrings`](../EdgePairEvaluation.lean/42-HasConsecutiveStrings.md#frag-5d321dd4), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`middleDoubleLift`](../EdgePairEvaluation.lean/52-middleDoubleLift.md#frag-b5d2fb36), [`selfOrConj`](../NeighbourLattice.lean/02-selfOrConj.md#frag-7aa67988), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`MatchesDenominators`](10-liftVector-and-4-more.md#frag-c7bc5ba8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

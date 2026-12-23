@@ -117,7 +117,7 @@ TODO(agent): one line saying what this block is.
   rw [← hx]
   exact DFunLike.congr_fun h_fix _
 ```
-<sub>`frag:0d9c4b31` · L164–175 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`cycloField`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-2cc8bc67), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`toCycloField`](../../../Reduction/Data/FieldsAndPlaces.lean/17-toCycloField.md#frag-7873ba02), [`cyclotomicConductor`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-9cd7d4c0), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292)</sub>
+<sub>`frag:0d9c4b31` · L164–175 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`cycloField`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-2cc8bc67), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`toCycloField`](../../../Reduction/Data/FieldsAndPlaces.lean/17-toCycloField.md#frag-7873ba02), [`cyclotomicConductor`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-9cd7d4c0), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

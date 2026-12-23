@@ -37,6 +37,7 @@ content_hash: 1613a8ddfaf2
 **Source:** [`src/Lib/General/Geometry/EtaleCharts.lean` L465–473](../../../../../../src/Lib/General/Geometry/EtaleCharts.lean#L465-L473) · **File overview:** [EtaleCharts.lean](README.md)
 
 **Depends on:**
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`CommAlg.toAway`](24-CommAlg.toAway.md#frag-6f35e793)
 
 **Used by:**
@@ -67,7 +68,7 @@ lemma CommAlg.exists_toAway_comp_iff (g : A) (φ : A ⟶ B) :
   · -- The factorization is the lift of `φ` to the localization.
     exact fun h_unit ↦ ⟨ofHom (liftAlgHom _ h_unit), by aesop⟩
 ```
-<sub>`frag:0c11a2c0` · L465–473 · uses [`CommAlg.toAway`](24-CommAlg.toAway.md#frag-6f35e793)</sub>
+<sub>`frag:0c11a2c0` · L465–473 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`CommAlg.toAway`](24-CommAlg.toAway.md#frag-6f35e793)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: fbb16fef86e8
 
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`IsSharp`](../../../../Lib/SiegelWeil/RallisInner/Doubling.lean/07-IsSharp.md#frag-8d23a03e) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`charV`, `blockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-da5efe5a) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
@@ -47,7 +48,10 @@ content_hash: fbb16fef86e8
 - [`DescentPair.blockDatum_eq_vacuumDatum`](19-DescentPair.blockDatum_eq_vacuumDatum.md#frag-7a56bb39)
 - [`DescentPair.isSharpFn_blockFn`](24-DescentPair.isSharpFn_blockFn.md#frag-8a64be8f)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_principalForms_eq_liftSeries`](35-exists_principalForms_eq_liftSeries.md#frag-de6e0aae)
+- [`singleLift_injective`](44-singleLift_injective.md#frag-640b8939)
+- [`exists_hasSum_rallisTerm_inner_singleLift`](45-exists_hasSum_rallisTerm_inner_singleLift.md#frag-a06304be)
 <!-- /frag:links -->
 
 <a id="frag-faf92d98"></a>
@@ -71,7 +75,7 @@ lemma DescentPair.isSharp_blockDatum [WeilData E]
   simpa only [blockMass, ← O.blockFn_normSq, ← h_index, blockDatum_eq_vacuumDatum] using
     O.isSharpFn_blockFn.isSharp hW
 ```
-<sub>`frag:faf92d98` · L639–649 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsSharp`](../../../../Lib/SiegelWeil/RallisInner/Doubling.lean/07-IsSharp.md#frag-8d23a03e), [`charV`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-da5efe5a), [`blockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-664f59f6), [`levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`DescentPair.blockMass`](25-DescentPair.blockMass.md#frag-18a3bed1), [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae), [`relIndex_levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/27-relIndex_levelOf.md#frag-fd788cd7) +3 more</sub>
+<sub>`frag:faf92d98` · L639–649 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`IsSharp`](../../../../Lib/SiegelWeil/RallisInner/Doubling.lean/07-IsSharp.md#frag-8d23a03e), [`charV`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-da5efe5a), [`blockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-664f59f6), [`levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`DescentPair.blockMass`](25-DescentPair.blockMass.md#frag-18a3bed1), [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

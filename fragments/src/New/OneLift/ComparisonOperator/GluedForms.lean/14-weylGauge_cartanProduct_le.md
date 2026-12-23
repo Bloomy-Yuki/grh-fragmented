@@ -37,11 +37,14 @@ content_hash: 21ff0520b835
 **Source:** [`src/New/OneLift/ComparisonOperator/GluedForms.lean` L587–662](../../../../../../src/New/OneLift/ComparisonOperator/GluedForms.lean#L587-L662) · **File overview:** [GluedForms.lean](README.md)
 
 **Depends on:**
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`DividedLattice`](../GluedLattices.lean/16-DividedLattice.md#frag-3ebcc43a) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`IsGlued`](../GluedLattices.lean/26-IsGlued.md#frag-0919a024) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`DividedSplitting`](../GluedLattices.lean/08-DividedSplitting.md#frag-85c0d5e6) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`weylGauge`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`columnCount`, `detExp`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`U.block`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-5aa2980e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`cartanProduct`](../../../../Lib/GLn/Dual.lean/29-cartanProduct.md#frag-581653ca) · `src/Lib/GLn/Dual.lean`
@@ -58,7 +61,8 @@ content_hash: 21ff0520b835
 - [`inv_val_eq_conjTranspose`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-86297c24) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`adeleExtension_star`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/35-adeleExtension_star.md#frag-5d39aa25) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`glue_mem_integralForms`](../GluingMaps.lean/33-glue_mem_integralForms.md#frag-c04cf265) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 <!-- /frag:links -->
 
 <a id="frag-aad80ae1"></a>
@@ -113,7 +117,7 @@ lemma weylGauge_cartanProduct_le [DecidableEq m] [DecidableEq N]
         (weylGauge (ι := ι) O.colsPlus 0 h y *
           weylGauge (ι := ⟨ιₚ.comp conj⟩) O.colsMinus 0 h' (star η)) := by
 ```
-<sub>`frag:6ef99819` · L590–609 · uses [`DividedLattice`](../GluedLattices.lean/16-DividedLattice.md#frag-3ebcc43a), [`IsGlued`](../GluedLattices.lean/26-IsGlued.md#frag-0919a024), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`weylGauge`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`detExp`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-e88664d9), [`U.block`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-5aa2980e) +2 more</sub>
+<sub>`frag:6ef99819` · L590–609 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`DividedLattice`](../GluedLattices.lean/16-DividedLattice.md#frag-3ebcc43a), [`IsGlued`](../GluedLattices.lean/26-IsGlued.md#frag-0919a024), [`DividedSplitting`](../GluedLattices.lean/08-DividedSplitting.md#frag-85c0d5e6), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`weylGauge`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -185,7 +189,7 @@ end New.Rows.DividedSplitting
 
 end
 ```
-<sub>`frag:e23683fa` · L611–662 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`U.block`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-5aa2980e), [`schur`](../../../../Lib/GLn/SchurModule/Basic.lean/12-schur.md#frag-75d0b57b), [`adeleExtension`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/32-adeleExtension.md#frag-f7d76440), [`weightEmbedding`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/36-weightEmbedding.md#frag-477d6024), [`weylGauge`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041), [`norm_schur_inv_cols_le_weylGauge`](13-norm_schur_inv_cols_le_weylGauge.md#frag-1d198d9d), [`New.reindex_equiv`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) +7 more</sub>
+<sub>`frag:e23683fa` · L611–662 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`U.block`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-5aa2980e), [`DividedSplitting`](../GluedLattices.lean/08-DividedSplitting.md#frag-85c0d5e6), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`schur`](../../../../Lib/GLn/SchurModule/Basic.lean/12-schur.md#frag-75d0b57b), [`adeleExtension`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/32-adeleExtension.md#frag-f7d76440), [`weightEmbedding`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/36-weightEmbedding.md#frag-477d6024), [`weylGauge`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

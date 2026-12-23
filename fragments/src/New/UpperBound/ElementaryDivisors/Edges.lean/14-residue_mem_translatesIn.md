@@ -39,6 +39,7 @@ content_hash: 4e59dd4fa1cf
 **Depends on:**
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`translatesIn`](../TwistingData.lean/06-translatesIn.md#frag-1ec27a7a) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`map`, `letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`mem_translatesIn_iff`](13-mem_translatesIn_iff.md#frag-b9bc080b)
 - [`letterRep_map`](../TwistingData.lean/17-letterRep_map-and-3-more.md#frag-8ebe016c) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
@@ -71,7 +72,7 @@ lemma residue_mem_translatesIn [IsLocalRing O] {τ : Fin k → ℕ} {B : Set (Ex
       residue O ((T.letterRep n g *ᵥ v) β) := by simp [letterRep_map, mulVec, dotProduct]
   simpa only [h_residue, Submodule.mem_bot, residue_eq_zero_iff] using hv g hg β hβ
 ```
-<sub>`frag:edd278c0` · L238–250 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`translatesIn`](../TwistingData.lean/06-translatesIn.md#frag-1ec27a7a), [`map`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3), [`mem_translatesIn_iff`](13-mem_translatesIn_iff.md#frag-b9bc080b), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`letterRep_map`](../TwistingData.lean/17-letterRep_map-and-3-more.md#frag-8ebe016c)</sub>
+<sub>`frag:edd278c0` · L238–250 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`translatesIn`](../TwistingData.lean/06-translatesIn.md#frag-1ec27a7a), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`map`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3), [`mem_translatesIn_iff`](13-mem_translatesIn_iff.md#frag-b9bc080b), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`letterRep_map`](../TwistingData.lean/17-letterRep_map-and-3-more.md#frag-8ebe016c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

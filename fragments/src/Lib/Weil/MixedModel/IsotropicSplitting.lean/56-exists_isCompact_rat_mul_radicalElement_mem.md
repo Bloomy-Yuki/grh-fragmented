@@ -38,6 +38,7 @@ content_hash: a409d1d796e2
 
 **Depends on:**
 - [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`, `stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`radicalElement`](37-radicalElement.md#frag-06870528)
@@ -46,7 +47,9 @@ content_hash: a409d1d796e2
 - [`radicalElement_mem_Gamma`](55-radicalElement_mem_Gamma.md#frag-be7fb4b6)
 - [`radicalElement_mul`](40-radicalElement_mul.md#frag-d77c6334)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`integral_thetaIntegral_lineRadical`](../../../SiegelWeil/Tower/ConstantTerm.lean/09-integral_thetaIntegral_lineRadical.md#frag-2c900a0d) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`isCocompact_lineStabilizer_subgroupOf`](../../../SiegelWeil/Tower/ConstantTerm.lean/30-isCocompact_lineStabilizer_subgroupOf.md#frag-c919296e) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-690ad480"></a>
@@ -68,7 +71,7 @@ lemma exists_isCompact_rat_mul_radicalElement_mem (D : V.Splitting V₀ p) :
         ∃ (y : Matrix n₀ p (𝔸 E)) (z : Matrix p p (𝔸 E)),
           D.radicalElement y z ∈ V.Γ ∧ D.radicalElement y z * D.radicalElement c b ∈ K := by
 ```
-<sub>`frag:690ad480` · L1084–1092 · uses [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`radicalElement`](37-radicalElement.md#frag-06870528), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc)</sub>
+<sub>`frag:690ad480` · L1084–1092 · uses [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`radicalElement`](37-radicalElement.md#frag-06870528), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +112,7 @@ TODO(agent): one line saying what this block is.
     simp [y, Matrix.mul_add]
   simp only [φ, h_first, radicalElement_mul, add_assoc]
 ```
-<sub>`frag:2cf7de0e` · L1094–1114 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`IsCovolOneLattice`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-562033a3), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`radicalElement`](37-radicalElement.md#frag-06870528), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`radicalElement_mem_Gamma`](55-radicalElement_mem_Gamma.md#frag-be7fb4b6) +1 more</sub>
+<sub>`frag:2cf7de0e` · L1094–1114 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`IsCovolOneLattice`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-562033a3), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`radicalElement`](37-radicalElement.md#frag-06870528), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

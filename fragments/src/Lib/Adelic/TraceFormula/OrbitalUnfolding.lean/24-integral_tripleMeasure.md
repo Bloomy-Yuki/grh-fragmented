@@ -37,6 +37,7 @@ content_hash: 6377ce2e0030
 
 **Depends on:**
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`, `GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`tripleMeasure`](20-tripleMeasure-and-2-more.md#frag-30c25731)
 - [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -67,7 +68,7 @@ lemma integral_tripleMeasure {γ : U V.J} {f : G E s × GInf E s × GInf E s →
   rw [← h_eq]
   exact integral_congr_ae (h_int.prod_right_ae.mono fun x ↦ integral_prod _)
 ```
-<sub>`frag:def4386c` · L655–665 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`tripleMeasure`](20-tripleMeasure-and-2-more.md#frag-30c25731), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a)</sub>
+<sub>`frag:def4386c` · L655–665 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`tripleMeasure`](20-tripleMeasure-and-2-more.md#frag-30c25731), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

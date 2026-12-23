@@ -38,8 +38,10 @@ content_hash: cebb48cd445b
 **Depends on:**
 - [`liftWeight_add_gap_le`](18-liftWeight_add_gap_le.md#frag-22367689)
 - [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
-- [`b`, `k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`Φ`, `b`, `k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`gridSigns`](06-gridSigns-and-1-more.md#frag-761e250e)
 - [`gridBlockEquiv`](04-gridNumber-and-1-more.md#frag-7aae2ec4)
 - [`entrySign_eq_neg_one_pow`](../LabelsAndIndexTypes.lean/21-entrySign_eq_neg_one_pow.md#frag-40dad382) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
@@ -63,7 +65,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 local grind_pattern liftWeight_add_gap_le => D.liftWeight a τ, D.liftWeight b τ
 ```
-<sub>`frag:5a47faf8` · L300–300 · uses [`liftWeight_add_gap_le`](18-liftWeight_add_gap_le.md#frag-22367689), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049)</sub>
+<sub>`frag:5a47faf8` · L300–300 · uses [`liftWeight_add_gap_le`](18-liftWeight_add_gap_le.md#frag-22367689), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -85,7 +87,7 @@ TODO(agent): one line saying what this block is.
 /-- For `m ≤ j` and offset `0`, all signs at the node `(i, j)` are `+1`. -/
 lemma gridSigns_eq_one (hj : D.m ≤ j) : D.gridSigns z 0 i j = 1 := by
 ```
-<sub>`frag:47ead65f` · L303–304 · uses [`gridSigns`](06-gridSigns-and-1-more.md#frag-761e250e)</sub>
+<sub>`frag:47ead65f` · L303–304 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridSigns`](06-gridSigns-and-1-more.md#frag-761e250e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +114,7 @@ TODO(agent): one line saying what this block is.
     simp [entrySign_eq_neg_one_pow, h_le, ← two_mul]
   all_goals rfl
 ```
-<sub>`frag:7fdb679e` · L306–312 · uses [`gridSigns`](06-gridSigns-and-1-more.md#frag-761e250e), [`gridBlockEquiv`](04-gridNumber-and-1-more.md#frag-7aae2ec4), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`entrySign_eq_neg_one_pow`](../LabelsAndIndexTypes.lean/21-entrySign_eq_neg_one_pow.md#frag-40dad382)</sub>
+<sub>`frag:7fdb679e` · L306–312 · uses [`gridSigns`](06-gridSigns-and-1-more.md#frag-761e250e), [`gridBlockEquiv`](04-gridNumber-and-1-more.md#frag-7aae2ec4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`entrySign_eq_neg_one_pow`](../LabelsAndIndexTypes.lean/21-entrySign_eq_neg_one_pow.md#frag-40dad382)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

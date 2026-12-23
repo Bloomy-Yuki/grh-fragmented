@@ -38,6 +38,8 @@ content_hash: b08a72d849d6
 
 **Depends on:**
 - [`Survives`](13-Survives.md#frag-a31ae112)
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`toAdele`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HasLeftInv`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
@@ -68,7 +70,7 @@ private lemma hasLeftInv_submatrix_of_survives {x : Matrix ι' ι E}
     (hx : Y.Survives Y' 0 (x.map toAdele)) :
     HasLeftInv (k := univ.filter fun a : ι ↦ 0 < Y.gradeOf a) (x.submatrix id (↑)) := by
 ```
-<sub>`frag:8917711c` · L754–759 · uses [`Survives`](13-Survives.md#frag-a31ae112), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`HasLeftInv`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951)</sub>
+<sub>`frag:8917711c` · L754–759 · uses [`Survives`](13-Survives.md#frag-a31ae112), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`HasLeftInv`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +129,7 @@ TODO(agent): one line saying what this block is.
   split_ifs at shift_eq <;> simp [Y.N_ne_zero_and_star_eq.1, Y.genericConst.prop.1,
     u_ne] at shift_eq
 ```
-<sub>`frag:40e72fe4` · L761–799 · uses [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`shift`](../Grading.lean/24-shift.md#frag-eafc9104), [`Space.formAdjoint`](../Grading.lean/25-Space.formAdjoint.md#frag-27a14e9d), [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`stringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68) +2 more</sub>
+<sub>`frag:40e72fe4` · L761–799 · uses [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`shift`](../Grading.lean/24-shift.md#frag-eafc9104), [`Space.formAdjoint`](../Grading.lean/25-Space.formAdjoint.md#frag-27a14e9d) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

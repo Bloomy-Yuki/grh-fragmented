@@ -37,8 +37,8 @@ content_hash: 9c5a81b224bd
 **Source:** [`src/Lib/PadicHodge/Characters.lean` L1000–1017](../../../../../src/Lib/PadicHodge/Characters.lean#L1000-L1017) · **File overview:** [Characters.lean](README.md)
 
 **Depends on:**
+- [`Ω`, `ClosurePlace`, `decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaGroup`](../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`Ω`, `decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`PolyKillsAt`, `decompRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`isKilledBy_X_sub_C_of_unramified_char`](37-isKilledBy_X_sub_C_of_unramified_char.md#frag-9d14804d)
 - [`isOpenEmbedding_toGp`, `eventually_eq_one_of_isWeilPair_zero`](40-isOpenEmbedding_toGp-and-1-more.md#frag-b9484b7b)
@@ -64,7 +64,7 @@ lemma polyKillsAt_X_sub_C_of_finite_image_inertia (hμ : Continuous μ)
     (hfin : (μ '' inertiaGroup Gal(Ω/E) A).Finite) (s : Gal(Ω/E)) :
     PolyKillsAt ((scalar m).comp μ) A s (X - C (μ s).val) := by
 ```
-<sub>`frag:c8d1eaf6` · L1000–1005 · uses [`inertiaGroup`](../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`PolyKillsAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4)</sub>
+<sub>`frag:c8d1eaf6` · L1000–1005 · uses [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaGroup`](../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`PolyKillsAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +95,7 @@ TODO(agent): one line saying what this block is.
 
 end FiniteInertiaImage
 ```
-<sub>`frag:e0cb97b4` · L1007–1017 · uses [`decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`isKilledBy_X_sub_C_of_unramified_char`](37-isKilledBy_X_sub_C_of_unramified_char.md#frag-9d14804d), [`isOpenEmbedding_toGp`](40-isOpenEmbedding_toGp-and-1-more.md#frag-b9484b7b), [`eventually_eq_one_of_isWeilPair_zero`](40-isOpenEmbedding_toGp-and-1-more.md#frag-30f066e8)</sub>
+<sub>`frag:e0cb97b4` · L1007–1017 · uses [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`decompRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`isKilledBy_X_sub_C_of_unramified_char`](37-isKilledBy_X_sub_C_of_unramified_char.md#frag-9d14804d), [`isOpenEmbedding_toGp`](40-isOpenEmbedding_toGp-and-1-more.md#frag-b9484b7b), [`eventually_eq_one_of_isWeilPair_zero`](40-isOpenEmbedding_toGp-and-1-more.md#frag-30f066e8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

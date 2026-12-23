@@ -40,6 +40,8 @@ content_hash: 656b93ee602a
 **Depends on:**
 - [`𝔸`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`homSlice`](09-homSlice.md#frag-ca6d01d2)
+- [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`homSource`](04-homSource.md#frag-d5fe1809)
 - [`matrixToVec`](../Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`slice`](../../MixedModel/ZeroTerm.lean/06-slice.md#frag-90eda251) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
@@ -48,10 +50,14 @@ content_hash: 656b93ee602a
 - [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`hasSum_theta_slice`](../../MixedModel/ZeroTerm.lean/25-hasSum_theta_slice.md#frag-e5c488f7) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 
 **Used by:**
-- [`exists_tsum_thetaTerm_le`](../ThetaIntegrals.lean/05-exists_tsum_thetaTerm_le.md#frag-d8d3db80) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
+- [`theta_normalisedTorus_le`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/23-theta_normalisedTorus_le.md#frag-b916fb3d) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`New.SiegelWeil.exists_mixedValue_eq_gaussian_mul`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/13-New.SiegelWeil.exists_mixedValue_eq_gaussian_mul.md#frag-72814e36) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`hasSum_constTermAt`](../../../SiegelWeil/Tower/ConstantTerm.lean/06-hasSum_constTermAt.md#frag-60070b85) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`exists_tsum_thetaTerm_le`](../ThetaIntegrals.lean/05-exists_tsum_thetaTerm_le.md#frag-d8d3db80) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
+- [`New.SiegelWeil.siegel_weil_fourierCoeff`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/11-New.SiegelWeil.siegel_weil_fourierCoeff.md#frag-ad87365f) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`hasSum_thetaTerm`](../../Periods/DescentVanishing.lean/11-radicalCentre_apply-and-1-more.md#frag-0d53f3e4) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 <!-- /frag:links -->
 
@@ -72,7 +78,7 @@ lemma homSlice_eq_slice (x : Matrix n' p (𝔸 E)) :
     D.homSlice T (T.x⁻¹.val * x) = (D.homSource T).slice (matrixToVec x) := by
   simp [homSlice, slice, homSource_lAdelic, kronecker_mulVec_eq_matrixToVec]
 ```
-<sub>`frag:a2437b5a` · L205–211 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`homSlice`](09-homSlice.md#frag-ca6d01d2), [`homSource`](04-homSource.md#frag-d5fe1809), [`matrixToVec`](../Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`slice`](../../MixedModel/ZeroTerm.lean/06-slice.md#frag-90eda251), [`homSource_lAdelic`](08-homSource_kAdelic-and-4-more.md#frag-92c91e34), [`kronecker_mulVec_eq_matrixToVec`](../WeilAction.lean/05-kronecker_mulVec_eq_matrixToVec.md#frag-51f9e559)</sub>
+<sub>`frag:a2437b5a` · L205–211 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`homSlice`](09-homSlice.md#frag-ca6d01d2), [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`homSource`](04-homSource.md#frag-d5fe1809), [`matrixToVec`](../Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`slice`](../../MixedModel/ZeroTerm.lean/06-slice.md#frag-90eda251), [`homSource_lAdelic`](08-homSource_kAdelic-and-4-more.md#frag-92c91e34) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +107,7 @@ lemma hasSum_theta_homSlice (f : 𝒮 (V.hom T)) :
   simp_rw [homSlice_eq_slice]
   exact (Equiv.curry n' p E).hasSum_iff.mp ((D.homSource T).hasSum_theta_slice f)
 ```
-<sub>`frag:49e870c1` · L214–222 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`homSlice`](09-homSlice.md#frag-ca6d01d2), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`homSlice_eq_slice`](#frag-a2437b5a), [`homSource`](04-homSource.md#frag-d5fe1809)</sub>
+<sub>`frag:49e870c1` · L214–222 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`homSlice`](09-homSlice.md#frag-ca6d01d2), [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`homSlice_eq_slice`](#frag-a2437b5a) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

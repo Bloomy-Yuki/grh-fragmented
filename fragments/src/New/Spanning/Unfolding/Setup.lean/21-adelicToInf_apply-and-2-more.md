@@ -37,6 +37,8 @@ content_hash: 19b814e852a0
 
 **Depends on:**
 - [`G`](03-M-and-9-more.md#frag-60ce0a29)
+- [`Filling`](02-Filling.md#frag-3ff070d0)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`𝔸`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`adelicToInf`, `ratToInf`, `ratToAdelic`, `ratToFin`, `latticeBasis`](12-latticeBasis-and-9-more.md#frag-2c007fbb)
@@ -72,7 +74,7 @@ lemma adelicToInf_apply (γ : S.G (𝔸 E)) (v : InfinitePlace E) (i j : 𝔰.Be
     (S.adelicToInf γ v).val i j = (γ.val i j).1 v * (S.basisScale v j / S.basisScale v i) := by
   simp! [adelicToInf, basisScaleGL, U.map, diagGL, fieldEq]
 ```
-<sub>`frag:240a1b91` · L605–611 · uses [`G`](03-M-and-9-more.md#frag-60ce0a29), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`adelicToInf`](12-latticeBasis-and-9-more.md#frag-2c007fbb), [`basisScale`](04-reduction-and-4-more.md#frag-8deece9e), [`basisScaleGL`](10-basisScaleGL.md#frag-2742210b), [`map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214), [`diagGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88)</sub>
+<sub>`frag:240a1b91` · L605–611 · uses [`G`](03-M-and-9-more.md#frag-60ce0a29), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`adelicToInf`](12-latticeBasis-and-9-more.md#frag-2c007fbb), [`basisScale`](04-reduction-and-4-more.md#frag-8deece9e), [`basisScaleGL`](10-basisScaleGL.md#frag-2742210b) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +102,7 @@ lemma ratToInf_apply (γ : S.G E) (v : InfinitePlace E) (i j : 𝔰.BesselIndex)
   -- The adelic image of γ has the components `Φ v γ` at infinity, by definition.
   S.adelicToInf_apply (S.ratToAdelic γ) v i j
 ```
-<sub>`frag:74642275` · L614–621 · uses [`G`](03-M-and-9-more.md#frag-60ce0a29), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`ratToInf`](12-latticeBasis-and-9-more.md#frag-eca86254), [`basisScale`](04-reduction-and-4-more.md#frag-8deece9e), [`adelicToInf_apply`](#frag-240a1b91), [`ratToAdelic`](12-latticeBasis-and-9-more.md#frag-a26e01dd)</sub>
+<sub>`frag:74642275` · L614–621 · uses [`G`](03-M-and-9-more.md#frag-60ce0a29), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`ratToInf`](12-latticeBasis-and-9-more.md#frag-eca86254), [`basisScale`](04-reduction-and-4-more.md#frag-8deece9e), [`adelicToInf_apply`](#frag-240a1b91), [`ratToAdelic`](12-latticeBasis-and-9-more.md#frag-a26e01dd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +128,7 @@ lemma coe_ratToFin (γ : S.G E) :
       S.latticeBasis⁻¹ * GeneralLinearGroup.map (algebraMap E (𝔸f E)) γ * S.latticeBasis :=
   rfl
 ```
-<sub>`frag:29529950` · L624–629 · uses [`G`](03-M-and-9-more.md#frag-60ce0a29), [`ratToFin`](12-latticeBasis-and-9-more.md#frag-864f1732), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`latticeBasis`](12-latticeBasis-and-9-more.md#frag-0b46cfef)</sub>
+<sub>`frag:29529950` · L624–629 · uses [`G`](03-M-and-9-more.md#frag-60ce0a29), [`ratToFin`](12-latticeBasis-and-9-more.md#frag-864f1732), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`latticeBasis`](12-latticeBasis-and-9-more.md#frag-0b46cfef)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

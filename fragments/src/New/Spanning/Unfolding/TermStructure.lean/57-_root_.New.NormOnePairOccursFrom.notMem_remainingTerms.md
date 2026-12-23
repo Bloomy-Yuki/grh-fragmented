@@ -38,6 +38,9 @@ content_hash: 30643cda7cec
 
 **Depends on:**
 - [`NormOnePairOccursFrom`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`remainingTerms`](55-remainingTerms.md#frag-ae04468b)
 - [`mem_remainingTerms_iff`, `flagSpan_zero`](56-mem_remainingTerms_iff-and-2-more.md#frag-c740846a)
 - [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -47,7 +50,8 @@ content_hash: 30643cda7cec
 - [`_root_.New.NormOnePairOccursFrom.flagSpan_one_sup_commonIsotropic`](40-_root_.New.NormOnePairOccursFrom.flagSpan_one_sup_commonIsot.md#frag-2cf7dd4b)
 - [`_root_.New.NormOnePairOccursFrom.flagSpan_coe_sup_commonIsotropic`](39-_root_.New.NormOnePairOccursFrom.flagSpan_coe_sup_commonIsot.md#frag-97345f56)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`AvoidsScalarCosets.amplitudeSum_compl_besselS_eq`](../SquareExpansion.lean/32-AvoidsScalarCosets.amplitudeSum_compl_besselS_eq.md#frag-8d5e49a4) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
 <!-- /frag:links -->
 
 <a id="frag-5f759f59"></a>
@@ -71,7 +75,7 @@ lemma _root_.New.NormOnePairOccursFrom.notMem_remainingTerms
     (h_occurs : NormOnePairOccursFrom 0 γ) :
     γ ∉ S.remainingTerms := by
 ```
-<sub>`frag:5f759f59` · L958–968 · uses [`NormOnePairOccursFrom`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304), [`remainingTerms`](55-remainingTerms.md#frag-ae04468b)</sub>
+<sub>`frag:5f759f59` · L958–968 · uses [`NormOnePairOccursFrom`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`remainingTerms`](55-remainingTerms.md#frag-ae04468b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +108,7 @@ TODO(agent): one line saying what this block is.
     rw [flagSpan_zero, bot_sup_eq] at h_one h_coe
     exact h_ne (h_one.symm.trans h_coe)
 ```
-<sub>`frag:dea6012c` · L970–982 · uses [`mem_remainingTerms_iff`](56-mem_remainingTerms_iff-and-2-more.md#frag-c740846a), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`termDisc_eq_zero_iff_exists`](../Link.lean/52-termDisc_eq_zero_iff_exists.md#frag-f97a065d), [`flagSpan`](33-flagSpan.md#frag-e41917e1), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`isotropicSpan`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ec4cff1e), [`_root_.New.NormOnePairOccursFrom.flagSpan_one_sup_commonIsotropic`](40-_root_.New.NormOnePairOccursFrom.flagSpan_one_sup_commonIsot.md#frag-2cf7dd4b), [`_root_.New.NormOnePairOccursFrom.flagSpan_coe_sup_commonIsotropic`](39-_root_.New.NormOnePairOccursFrom.flagSpan_coe_sup_commonIsot.md#frag-97345f56) +1 more</sub>
+<sub>`frag:dea6012c` · L970–982 · uses [`mem_remainingTerms_iff`](56-mem_remainingTerms_iff-and-2-more.md#frag-c740846a), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`termDisc_eq_zero_iff_exists`](../Link.lean/52-termDisc_eq_zero_iff_exists.md#frag-f97a065d), [`flagSpan`](33-flagSpan.md#frag-e41917e1), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 2601d7e060f5
 
 **Depends on:**
 - [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinComplexSpace`](../../ComplexTheta/AppellHumbertData.lean/04-FinComplexSpace.md#frag-1003025b) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`RealVectors`](../../Uniformisation/AdelicFrames.lean/14-RealVectors.md#frag-be57213a) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
@@ -50,20 +51,72 @@ content_hash: 2601d7e060f5
 **Used by:**
 - [`New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/02-New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAl.md#frag-5022eb86) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`atGeneric_comp_nsmul`](../../IntegralModel/UniversalFamily.lean/03-atGeneric_comp_nsmul.md#frag-6a167a1c) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`New.ThetaObject.TorusModel.exists_mem_thetaSpace_of_periodic`](../../IntegralModel/UniversalFamily.lean/04-New.ThetaObject.TorusModel.exists_mem_thetaSpace_of_periodic.md#frag-d79d1550) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`New.ThetaObject.TorusModel.pullSections_eq_smul_of_theta`](../../IntegralModel/UniversalFamily.lean/05-New.ThetaObject.TorusModel.pullSections_eq_smul_of_theta.md#frag-051dfb6b) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`New.ThetaObject.TorusModel.mem_map_span_of_periodic`](../../IntegralModel/UniversalFamily.lean/06-New.ThetaObject.TorusModel.mem_map_span_of_periodic.md#frag-296c3654) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`New.ThetaObject.TorusModel.sum_pullSections_translation_mem_map_span`](../../IntegralModel/UniversalFamily.lean/07-New.ThetaObject.TorusModel.sum_pullSections_translation_mem_.md#frag-1b047dc5) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/09-New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPul.md#frag-01cac1c9) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp_eq`](../../IntegralModel/UniversalFamily.lean/10-New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp.md#frag-c0153338) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`ThetaFamily.IsPointOf`](../../IntegralModel/UniversalFamily.lean/13-ThetaFamily.IsPointOf.md#frag-ba4f729b) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`ThetaObject.TorusModel.eq_and_comp_toFamily_eq_of_mem_levelGU`](../../IntegralModel/UniversalFamily.lean/23-ThetaObject.TorusModel.eq_and_comp_toFamily_eq_of_mem_levelG.md#frag-16282138) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`ratLift`](19-PEL.rTorsion-and-1-more.md#frag-df734ee5)
+- [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba)
 - [`ThetaTorus`](22-ThetaTorus.md#frag-184e97bf)
+- [`latticeOver`, `periodLattice`, `multiplier`, `periodPoint`, `torsionLift`](23-latticeOver-and-4-more.md#frag-e472a704)
+- [`torsionLift_zero`, `latticeOver_mono`](24-torsionLift_zero-and-2-more.md#frag-78141a00)
+- [`dualLattice_inf_latticeOver_top`](25-dualLattice_inf_latticeOver_top.md#frag-81a8d4fe)
+- [`intAction_mem_periodLattice`](26-intAction_mem_periodLattice.md#frag-c7352581)
+- [`nsmul_mem_latticeOver`](27-nsmul_mem_latticeOver.md#frag-ebb557fb)
+- [`relIndex_latticeOver`, `card_nsmul_mem_periodLattice`](28-toAddSubgroup_latticeOver-and-2-more.md#frag-ed9c8884)
+- [`intAction_rescaledBeta_mem_latticeOver`](29-intAction_rescaledBeta_mem_latticeOver.md#frag-2a834d75)
+- [`riemannForm_intAction_rescaledBeta`](30-riemannForm_intAction_rescaledBeta.md#frag-157230ff)
+- [`isAppellHumbert_of_le`](31-isAppellHumbert_of_le.md#frag-b058019a)
+- [`isAppellHumbert_periodLattice`, `isAppellHumbert_latticeOver_lagrangian`](32-isAppellHumbert_periodLattice-and-1-more.md#frag-964eec76)
+- [`dualLattice_le_latticeOver_top`](33-dualLattice_le_latticeOver_top.md#frag-bb8241fe)
+- [`dualLattice_periodLattice`](34-dualLattice_periodLattice.md#frag-7966289a)
+- [`discreteTopology_latticeOver_lagrangian`](35-discreteTopology_latticeOver_lagrangian.md#frag-4103a4fa)
+- [`sub_mem_periodLattice_iff`, `torsionLift_mem_latticeOver`](36-sub_mem_periodLattice_iff-and-1-more.md#frag-7908a596)
+- [`riemannPhase_rescaledBeta_eq`](37-riemannPhase_rescaledBeta_eq.md#frag-a803615d)
+- [`bicharacter`](38-bicharacter.md#frag-a492f247)
+- [`bicharacter_neg_eq_swap`](39-bicharacter_neg_eq_swap.md#frag-119bc2f7)
+- [`mem_lagrangian_of_bicharacter_sq`](40-mem_lagrangian_of_bicharacter_sq.md#frag-cdc36a4a)
+- [`exists_generator_thetaSpace`](41-exists_generator_thetaSpace.md#frag-29b67f37)
+- [`lagrangianTheta`](42-lagrangianTheta.md#frag-9ef8e3a9)
+- [`lagrangianTheta_mem_thetaSpace_lagrangian`, `lagrangianTheta_ne_zero`, `exists_smul_lagrangianTheta_eq`](43-lagrangianTheta_mem_thetaSpace_lagrangian-and-2-more.md#frag-f1810b7a)
+- [`thetaCoord`](44-thetaCoord.md#frag-668b7754)
+- [`thetaCoord_mem_thetaSpace`](45-thetaCoord_mem_thetaSpace.md#frag-304cf994)
+- [`thetaCoord_mem_thetaSpace_lagrangian`, `thetaCoord_ne_zero`](46-thetaCoord_mem_thetaSpace_lagrangian-and-1-more.md#frag-9c9e8f7c)
+- [`thetaCoord_eq_of_mem_lagrangian`](47-thetaCoord_eq_of_mem_lagrangian.md#frag-f17ff4e0)
 - [`thetaCoord_eq_normalizedShift`](48-thetaCoord_eq_normalizedShift.md#frag-93fb9d04)
+- [`periodPoint_mem_latticeOver_of_frameTorsionClass_eq`](49-periodPoint_mem_latticeOver_of_frameTorsionClass_eq.md#frag-ae9967b5)
+- [`thetaShift_thetaCoord`](50-thetaShift_thetaCoord.md#frag-ad568416)
+- [`exists_thetaCoord_sign_smul`](51-exists_thetaCoord_sign_smul.md#frag-52598a4c)
+- [`valuation_multiplier_mul_bicharacter_eq_one`](52-valuation_multiplier_mul_bicharacter_eq_one.md#frag-16a58b54)
+- [`hasGoodReduction_one`](53-hasGoodReduction_one.md#frag-8433ff0a)
+- [`thetaNorm_thetaCoord`](54-thetaNorm_thetaCoord.md#frag-da4cc9a8)
+- [`formSpan_eq_normBall`](55-formSpan_eq_normBall.md#frag-a0ffb851)
+- [`thetaCoord_vector_ne_zero`](56-thetaCoord_vector_ne_zero.md#frag-566303be)
 - [`New.ThetaTori.PeriodMap.isSignedFrameFor`](../../Uniformisation/BallModel.lean/02-New.ThetaTori.PeriodMap.isSignedFrameFor.md#frag-d01a0af3) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [`exists_torusModel_of_isPeriodMap`](../../Uniformisation/ModelExists.lean/04-exists_torusModel_of_isPeriodMap.md#frag-6b912161) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
 - [`exists_torusModel`](../../Uniformisation/ModelExists.lean/11-exists_torusModel.md#frag-55712098) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
 - [commands](../../Uniformisation/TorusModel.lean/01-imports.md#frag-2c2eeff1) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`ThetaObject.TorusModel`](../../Uniformisation/TorusModel.lean/02-ThetaObject.TorusModel.md#frag-8b62c300) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`ThetaTori.PeriodMap.multiplier_eq_of_pullback`](../../Uniformisation/TorusModel.lean/03-ThetaTori.PeriodMap.multiplier_eq_of_pullback.md#frag-5ed9e800) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFamily`](../../Uniformisation/TorusModel.lean/04-ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFam.md#frag-58176f6f) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`π`](../../Uniformisation/TorusModel.lean/05-fragment.md#frag-052511df) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`expMap_periodPoint_eq_iff`](../../Uniformisation/TorusModel.lean/07-expMap_periodPoint_eq_iff.md#frag-c1ea019f) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`fullStructure`](../../Uniformisation/TorusModel.lean/08-fullStructure.md#frag-e59c72f5) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`fullStructure_torsionPoint_apply`, `torsionPoint_frameTorsionClass`](../../Uniformisation/TorusModel.lean/09-fullStructure_torsionPoint_apply-and-1-more.md#frag-b6321124) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`card_nsmul_mem_of_mem_dualLattice`](../../Uniformisation/TorusModel.lean/10-card_nsmul_mem_of_mem_dualLattice.md#frag-e5c6c0d0) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`exists_isTranslationLift_of_mem_dualLattice`](../../Uniformisation/TorusModel.lean/11-exists_isTranslationLift_of_mem_dualLattice.md#frag-4906e436) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`exists_isTranslationLift_of_dualLattice`](../../Uniformisation/TorusModel.lean/12-exists_isTranslationLift_of_dualLattice.md#frag-5e92ed85) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`multiplier_eq_canonicalMultiplier`](../../Uniformisation/TorusModel.lean/13-multiplier_eq_canonicalMultiplier.md#frag-a65f20f1) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`torsionPoint_comp`](../../Uniformisation/TorusModel.lean/14-torsionPoint_comp.md#frag-0064f977) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`exists_isIsogenyOfMatrix`](../../Uniformisation/TorusModel.lean/18-exists_isIsogenyOfMatrix.md#frag-ad53b8c4) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`exists_matrix_of_hom`](../../Uniformisation/TorusModel.lean/15-exists_matrix_of_hom.md#frag-07c59310) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`baseHom_eq_baseHom`](../../Uniformisation/TorusModel.lean/16-baseHom_eq_baseHom.md#frag-ba239d2a) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`IsIsogenyOfMatrix`](../../Uniformisation/TorusModel.lean/17-IsIsogenyOfMatrix.md#frag-e9fa1e39) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`exists_isIsogenyOfMatrix`](../../Uniformisation/TorusModel.lean/18-exists_isIsogenyOfMatrix.md#frag-a1d87910) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`exists_isogeny`](../../Uniformisation/TorusModel.lean/19-exists_isogeny.md#frag-f91a2665) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-38926e5e"></a>
@@ -100,7 +153,7 @@ structure _root_.New.ThetaTori.PeriodMap (g : GL D.Index (𝔸f E)) (ℓ : Matri
   /-- The Riemann form of B is positive: its value at (u, i u) is positive for u ≠ 0. -/
   isPosRiemann : IsPosRiemann automorphyForm
 ```
-<sub>`frag:38926e5e` · L273–296 · uses [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`FinComplexSpace`](../../ComplexTheta/AppellHumbertData.lean/04-FinComplexSpace.md#frag-1003025b), [`RealVectors`](../../Uniformisation/AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`classLattice`](../../Uniformisation/AdelicFrames.lean/17-classLattice.md#frag-8b652a7f), [`IsFrameFor`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-a7f08d46), [`IsPeriodMap`](../../Uniformisation/AdelicFrames.lean/18-frameLattice-and-1-more.md#frag-b5a21ee9) +2 more</sub>
+<sub>`frag:38926e5e` · L273–296 · uses [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](03-PEL.md#frag-2cefcf8f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`FinComplexSpace`](../../ComplexTheta/AppellHumbertData.lean/04-FinComplexSpace.md#frag-1003025b), [`RealVectors`](../../Uniformisation/AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`classLattice`](../../Uniformisation/AdelicFrames.lean/17-classLattice.md#frag-8b652a7f), [`IsFrameFor`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-a7f08d46) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

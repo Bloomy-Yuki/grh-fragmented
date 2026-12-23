@@ -38,12 +38,14 @@ content_hash: bd00b0e4e94f
 
 **Depends on:**
 - [`stringReversal`, `mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
 - [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`hom_J_eq_zero_of_mapDegree_ne_neg`](13-hom_J_eq_zero_of_mapDegree_ne_neg.md#frag-51ded185)
 - [`inclMatrix_transpose_mul_self`](../../../General/LinearAlgebra/BlockEmbeddings.lean/04-map_inclMatrix-and-3-more.md#frag-1604a633) · `src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`
+- [`New.Space.exists_splitting`](../../../Adelic/Witt/IwasawaDecomposition.lean/08-New.Space.exists_splitting.md#frag-1d91f2a9) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 
 **Used by:**
 - [`exists_splitting_constTerm`](17-exists_splitting_constTerm.md#frag-45c06217)
@@ -72,7 +74,7 @@ lemma exists_splitting_k_eq_inclMatrix (hd : ∀ b : ι', d (Y'.stringReversal b
     ∃ (m : ℕ) (s₀ : Fin m → ℤˣ) (U : Space E (Fin m) s₀)
       (D : (V.hom V').Splitting U {r // 0 < Y.mapDegree d r}), D.k = inclMatrix E val := by
 ```
-<sub>`frag:07fc02b8` · L344–348 · uses [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
+<sub>`frag:07fc02b8` · L344–348 · uses [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +102,7 @@ TODO(agent): one line saying what this block is.
     simp [pos, Matrix.mul_apply, inclMatrix, Matrix.one_apply, h_pair]
   exact (V.hom V').exists_splitting ⟨_, inclMatrix_transpose_mul_self pos⟩ h_isotropic
 ```
-<sub>`frag:d12e77eb` · L350–357 · uses [`mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`hom_J_eq_zero_of_mapDegree_ne_neg`](13-hom_J_eq_zero_of_mapDegree_ne_neg.md#frag-51ded185), [`inclMatrix_transpose_mul_self`](../../../General/LinearAlgebra/BlockEmbeddings.lean/04-map_inclMatrix-and-3-more.md#frag-1604a633)</sub>
+<sub>`frag:d12e77eb` · L350–357 · uses [`mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`hom_J_eq_zero_of_mapDegree_ne_neg`](13-hom_J_eq_zero_of_mapDegree_ne_neg.md#frag-51ded185), [`inclMatrix_transpose_mul_self`](../../../General/LinearAlgebra/BlockEmbeddings.lean/04-map_inclMatrix-and-3-more.md#frag-1604a633) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

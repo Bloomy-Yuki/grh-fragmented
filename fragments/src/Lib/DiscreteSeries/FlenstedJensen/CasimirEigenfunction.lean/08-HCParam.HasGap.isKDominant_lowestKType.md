@@ -38,6 +38,7 @@ content_hash: 2e99bc8c1661
 
 **Depends on:**
 - [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsKDominant`](../Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`twoRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-a30e80a4) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
@@ -68,7 +69,7 @@ e_i − e_j with ε_i = ε_j that are positive for l, is K-dominant for the orde
 theorem HCParam.HasGap.isKDominant_lowestKType {h : ℕ} (hl : l.HasGap h) :
     IsKDominant ε (-l) l.lowestKType := by
 ```
-<sub>`frag:afac8021` · L194–198 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`IsKDominant`](../Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6)</sub>
+<sub>`frag:afac8021` · L194–198 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsKDominant`](../Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +110,7 @@ TODO(agent): one line saying what this block is.
 
 end
 ```
-<sub>`frag:f79660c6` · L200–220 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`twoRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-a30e80a4), [`two_mul_lowestKType`](../Defs.lean/14-two_mul_lowestKType.md#frag-bc38a68d)</sub>
+<sub>`frag:f79660c6` · L200–220 · uses [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`twoRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-a30e80a4), [`two_mul_lowestKType`](../Defs.lean/14-two_mul_lowestKType.md#frag-bc38a68d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

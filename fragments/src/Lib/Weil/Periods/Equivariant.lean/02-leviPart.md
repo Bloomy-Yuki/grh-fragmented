@@ -37,6 +37,8 @@ content_hash: cbc2453b846f
 
 **Depends on:**
 - [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`exists_besselGroup_proj`](../Grading.lean/38-exists_besselGroup_proj.md#frag-a1d8f13d) · `src/Lib/Weil/Periods/Grading.lean`
 
@@ -74,7 +76,7 @@ given by `New.Grading.exists_besselGroup_proj`, a retraction of `New.Grading.inc
 `U`. -/
 def leviPart : Y.besselGroup →* G E (1 : X → ℤˣ) := Y.exists_besselGroup_proj.choose
 ```
-<sub>`frag:fb08c153` · L45–50 · uses [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`exists_besselGroup_proj`](../Grading.lean/38-exists_besselGroup_proj.md#frag-a1d8f13d)</sub>
+<sub>`frag:fb08c153` · L45–50 · uses [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`exists_besselGroup_proj`](../Grading.lean/38-exists_besselGroup_proj.md#frag-a1d8f13d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -97,7 +97,7 @@ lemma New.HasPrimitiveRoot5040.exists_sq_eq_q_of_inert (hw : star w = w) :
     exists_mul_self_eq_neg_one_and_mul_star_eq_two (E := E)
   exact exists_sq_eq_q_of_star_eq hi_sq hi_star h_trace h_norm.symm.dvd hw
 ```
-<sub>`frag:7b9e7a5a` · L174–180 · uses [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`HasPrimitiveRoot5040.exists_mul_self_eq_neg_one_and_mul_star_eq_two`](../../../Adelic/Adeles/Basic.lean/36-HasPrimitiveRoot5040.exists_mul_self_eq_neg_one_and_mul_star.md#frag-812be00c), [`New.exists_sq_eq_q_of_star_eq`](05-New.exists_sq_eq_q_of_star_eq.md#frag-129eb6e4)</sub>
+<sub>`frag:7b9e7a5a` · L174–180 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`HasPrimitiveRoot5040.exists_mul_self_eq_neg_one_and_mul_star_eq_two`](../../../Adelic/Adeles/Basic.lean/36-HasPrimitiveRoot5040.exists_mul_self_eq_neg_one_and_mul_star.md#frag-812be00c), [`New.exists_sq_eq_q_of_star_eq`](05-New.exists_sq_eq_q_of_star_eq.md#frag-129eb6e4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,14 +38,17 @@ content_hash: 3bdf4378f589
 
 **Depends on:**
 - [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsPosFirstOrder`, `blockDiagAlg`, `holMinors`, `IsKDominant`, `IsBorelMatrix` …](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`flenstedJensen`, `lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-f313e81e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HCParam.HasGap.isKDominant_lowestKType_of_order`](21-HCParam.HasGap.isKDominant_lowestKType_of_order.md#frag-5781258a)
 - [`eventually_exists_eq_lower_mul_borel`](15-eventually_exists_eq_lower_mul_borel.md#frag-db666cc6)
 - [`mem_blockDiagAlg`](../MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-af570852) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
+- [`IsBorelMatrix.of_mem_blockDiagAlg`](14-IsBorelMatrix.of_mem_blockDiagAlg.md#frag-db6004f1)
 - [`dsCoeff_one`](../../FlenstedJensen/PsiKTypes.lean/05-dsCoeff_one.md#frag-def9e736) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`flenstedJensen_triangular_mul_mul_triangular`](../../FlenstedJensen/CasimirEigenfunction.lean/30-flenstedJensen_triangular_mul_mul_triangular.md#frag-9ce3f76e) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`holMinors_oppBorel_mul_mul_borel`](18-holMinors_oppBorel_mul_mul_borel.md#frag-7fbbc99e)
+- [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 
 **Used by:**
 - [`dsCoeff_eq_holMinors_lowestKType`](24-dsCoeff_eq_holMinors_lowestKType.md#frag-f1267663)
@@ -72,7 +75,7 @@ theorem eventually_flenstedJensen_eq_holMinors_of_mem_blockDiagAlg (hl : l.HasGa
     ∀ᶠ a : Matrix n n ℂ in 𝓝 1,
       a ∈ blockDiagAlg ε → l.flenstedJensen 1 a = holMinors ε l.lowestKType a := by
 ```
-<sub>`frag:ae1b71d3` · L594–604 · uses [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`IsPosFirstOrder`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2), [`blockDiagAlg`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`flenstedJensen`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-f313e81e), [`holMinors`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-65939c26), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6)</sub>
+<sub>`frag:ae1b71d3` · L594–604 · uses [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsPosFirstOrder`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2), [`blockDiagAlg`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`flenstedJensen`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-f313e81e), [`holMinors`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-65939c26), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +120,7 @@ TODO(agent): one line saying what this block is.
     _ = holMinors ε l.lowestKType ((1 + z) * b) := by
         rw [h_one, ← holMinors_oppBorel_mul_mul_borel ho h_dom hb' (by simp) hb, mul_one]
 ```
-<sub>`frag:f1bcafe5` · L606–630 · uses [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam.HasGap.isKDominant_lowestKType_of_order`](21-HCParam.HasGap.isKDominant_lowestKType_of_order.md#frag-5781258a), [`eventually_exists_eq_lower_mul_borel`](15-eventually_exists_eq_lower_mul_borel.md#frag-db666cc6), [`blockDiagAlg`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`mem_blockDiagAlg`](../MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-af570852), [`IsBorelMatrix`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e), [`flenstedJensen`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-f313e81e) +5 more</sub>
+<sub>`frag:f1bcafe5` · L606–630 · uses [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HCParam.HasGap.isKDominant_lowestKType_of_order`](21-HCParam.HasGap.isKDominant_lowestKType_of_order.md#frag-5781258a), [`eventually_exists_eq_lower_mul_borel`](15-eventually_exists_eq_lower_mul_borel.md#frag-db666cc6), [`blockDiagAlg`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`mem_blockDiagAlg`](../MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-af570852), [`IsBorelMatrix`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

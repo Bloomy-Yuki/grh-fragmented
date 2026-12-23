@@ -38,6 +38,7 @@ content_hash: 13c31e325f84
 
 **Depends on:**
 - [`countTerm`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-e6ec51c1) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`heckeAlgebra`](../../HeckeTower/HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`orbit`](19-orbit.md#frag-cde11d6e)
 - [`IsSignedFrame`, `toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-ad5764ff) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`countTerm_mk`](../../Transfer/MarkedPairs.lean/11-countTerm_mk.md#frag-c513f16c) · `src/Lib/Shimura/Transfer/MarkedPairs.lean`
@@ -63,7 +64,7 @@ TODO(agent): one line saying what this block is.
 /-- An orbit with a nonzero definite term is the orbit of some `(x_j K, y⁻¹, μ)`. -/
 lemma support_countTerm_subset_range_orbit : (countTerm False a w).support ⊆ range orbit := by
 ```
-<sub>`frag:de366004` · L501–502 · uses [`countTerm`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-e6ec51c1), [`orbit`](19-orbit.md#frag-cde11d6e)</sub>
+<sub>`frag:de366004` · L501–502 · uses [`countTerm`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-e6ec51c1), [`heckeAlgebra`](../../HeckeTower/HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9), [`orbit`](19-orbit.md#frag-cde11d6e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +95,7 @@ TODO(agent): one line saying what this block is.
 
 end DefiniteClass
 ```
-<sub>`frag:62bbfd54` · L504–514 · uses [`countTerm`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-e6ec51c1), [`IsSignedFrame`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-ad5764ff), [`countTerm_mk`](../../Transfer/MarkedPairs.lean/11-countTerm_mk.md#frag-c513f16c), [`eigenReflection`](../../HeckeTower/HeckeData.lean/17-eigenReflection.md#frag-f446773c), [`isSignedFrame_one_iff`](18-isSignedFrame_one_iff.md#frag-53afcc9d), [`toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`coset_eq_mk_iff`](16-coset_eq_mk_iff.md#frag-12a570e9)</sub>
+<sub>`frag:62bbfd54` · L504–514 · uses [`countTerm`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-e6ec51c1), [`heckeAlgebra`](../../HeckeTower/HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9), [`IsSignedFrame`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-ad5764ff), [`countTerm_mk`](../../Transfer/MarkedPairs.lean/11-countTerm_mk.md#frag-c513f16c), [`eigenReflection`](../../HeckeTower/HeckeData.lean/17-eigenReflection.md#frag-f446773c), [`isSignedFrame_one_iff`](18-isSignedFrame_one_iff.md#frag-53afcc9d), [`toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

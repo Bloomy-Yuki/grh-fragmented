@@ -36,6 +36,8 @@ content_hash: 5a35877ba589
 **Source:** [`src/New/Determinant/AuxiliaryForms/PathData.lean` L890–903](../../../../../../src/New/Determinant/AuxiliaryForms/PathData.lean#L890-L903) · **File overview:** [PathData.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`GridForm`](10-gridKernel-and-2-more.md#frag-0677beb8)
 - [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
@@ -46,6 +48,7 @@ content_hash: 5a35877ba589
 - [`TwoGridPath.edges`](44-TwoGridPath.edges.md#frag-3f5690c2)
 - [`diagonalPeriodForm`](46-diagonalPeriodForm.md#frag-5e1232ad)
 - [`diagonalIndex_le`](../GridPaths.lean/11-mem_squares-and-1-more.md#frag-66829c74) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
+- [`formMap`](39-columnEdge-and-3-more.md#frag-f9ca464d)
 
 **Used by:**
 - [`columnPeriod`](../DiagonalTurns.lean/14-columnPeriod.md#frag-a737d22b) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
@@ -77,7 +80,7 @@ variable (D) in
 /-- A twist, a conjugate form on `Y_m` and a form on `Ỹ^m_0`, of any levels. -/
 abbrev PeriodTriple : Type := D.MFoldTwist × D.GridForm false 0 D.m × D.GridForm true 0 D.m
 ```
-<sub>`frag:45afe882` · L890–892 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`GridForm`](10-gridKernel-and-2-more.md#frag-0677beb8)</sub>
+<sub>`frag:45afe882` · L890–892 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`GridForm`](10-gridKernel-and-2-more.md#frag-0677beb8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +109,7 @@ def gridPeriod (Γ : TwoGridPath D.m) (Ψ : ∀ ϑ : D.MFoldTwist, EdgeTuple ϑ 
     ((Γ.half false).formMap S false x.2.1)
     ((Γ.half true).formMap S true x.2.2)
 ```
-<sub>`frag:9d10aee8` · L895–903 · uses [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`EdgeTuple`](31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e), [`PeriodTriple`](#frag-45afe882), [`tuplesOn`](31-EdgeTuple-and-9-more.md#frag-7e697bf2) +3 more</sub>
+<sub>`frag:9d10aee8` · L895–903 · uses [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`EdgeTuple`](31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

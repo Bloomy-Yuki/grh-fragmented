@@ -37,6 +37,10 @@ content_hash: c10d1d644af5
 **Source:** [`src/Lib/Shimura/ThetaModuli/PELThetaTori.lean` L1142–1156](../../../../../../src/Lib/Shimura/ThetaModuli/PELThetaTori.lean#L1142-L1156) · **File overview:** [PELThetaTori.lean](README.md)
 
 **Depends on:**
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
+- [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e)
+- [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`thetaCoord`](44-thetaCoord.md#frag-668b7754)
 - [`torsionLift`](23-latticeOver-and-4-more.md#frag-c34e8c85)
 - [`thetaShift_thetaCoord`](50-thetaShift_thetaCoord.md#frag-ad568416)
@@ -67,7 +71,7 @@ lemma thetaNorm_thetaCoord (v : Valuation ℂ NNReal) (i : D.dualTorsion) :
     x.automorphyForm.thetaNorm v (x.thetaCoord i) = x.automorphyForm.thetaNorm v
       (x.thetaCoord 0) := by
 ```
-<sub>`frag:da4cc9a8` · L1142–1146 · uses [`thetaCoord`](44-thetaCoord.md#frag-668b7754)</sub>
+<sub>`frag:da4cc9a8` · L1142–1146 · uses [`PEL`](03-PEL.md#frag-2cefcf8f), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`thetaCoord`](44-thetaCoord.md#frag-668b7754)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +100,7 @@ TODO(agent): one line saying what this block is.
     _ = _ := x.hasGoodReduction_one.thetaNorm_thetaShift
         (x.dualLattice_periodLattice.ge (x.torsionLift_mem_latticeOver i))
 ```
-<sub>`frag:0d4436b2` · L1148–1156 · uses [`torsionLift`](23-latticeOver-and-4-more.md#frag-c34e8c85), [`thetaCoord`](44-thetaCoord.md#frag-668b7754), [`thetaShift_thetaCoord`](50-thetaShift_thetaCoord.md#frag-ad568416), [`frameTorsionClass_ratLift`](20-frameTorsionClass_ratLift.md#frag-1c20fd81), [`thetaNorm_smul`](../../ThetaNormality/NormalGeneration.lean/09-thetaNorm_smul-and-3-more.md#frag-a0579466), [`valuation_multiplier_mul_bicharacter_eq_one`](52-valuation_multiplier_mul_bicharacter_eq_one.md#frag-16a58b54), [`hasGoodReduction_one`](53-hasGoodReduction_one.md#frag-8433ff0a), [`dualLattice_periodLattice`](34-dualLattice_periodLattice.md#frag-7966289a) +1 more</sub>
+<sub>`frag:0d4436b2` · L1148–1156 · uses [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`torsionLift`](23-latticeOver-and-4-more.md#frag-c34e8c85), [`thetaCoord`](44-thetaCoord.md#frag-668b7754), [`thetaShift_thetaCoord`](50-thetaShift_thetaCoord.md#frag-ad568416), [`frameTorsionClass_ratLift`](20-frameTorsionClass_ratLift.md#frag-1c20fd81) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -69,6 +69,7 @@ content_hash: fcd5c2b695c1
 - [`genericStructureMap_coe`](05-genericStructureMap_coe.md#frag-f74b263a)
 - [`mapGeneric`](16-mapGeneric.md#frag-9c4caab2)
 - [`exists_periodAlg_iso_genericAlg`](24-exists_periodAlg_iso_genericAlg.md#frag-f561851e)
+- [`hasLineFormula_locallyConstant`](../../../Cohomology/ProjectiveLine/ConstantLineFormula.lean/15-hasLineFormula_locallyConstant.md#frag-dedec35f) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
 - [`exists_isTodaCancellation_etaClass`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/23-exists_isTodaCancellation_etaClass.md#frag-904cf6bb) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`PadicTest.genericStructureMap_twist`](../GaloisWeight.lean/02-PadicTest.genericStructureMap_twist.md#frag-3d6bfe6d) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
 - [`thetaGeneric_algebraMap_ainf`](07-thetaGeneric_algebraMap_ainf.md#frag-28e3999e)
@@ -154,7 +155,7 @@ TODO(agent): one line saying what this block is.
 /-- For a p-adic test c with ring R, the structure map ℂ_p → K = R[1/p]. -/
 def genericStructureMap : ℂ_[p] →+* c.GenericRing := algebraMap ℂ_[p] c.GenericRing
 ```
-<sub>`frag:45999b30` · L87–88 · uses [`GenericRing`](02-GenericRing.md#frag-0114f308)</sub>
+<sub>`frag:45999b30` · L87–88 · uses [`GenericRing`](02-GenericRing.md#frag-0114f308), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

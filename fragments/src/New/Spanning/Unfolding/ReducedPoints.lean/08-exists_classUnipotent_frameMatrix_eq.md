@@ -39,6 +39,8 @@ content_hash: 15156e33188e
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Classes`, `M`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`classUnipotent`, `translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`frameMatrix`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`, `Shape.indexX₀`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -75,7 +77,7 @@ lemma exists_classUnipotent_frameMatrix_eq [HasPrimitiveRoot5040 E] (c : S.Class
     {a b : Fin (𝔰.ϱ + 1)} (hab : a < b) (x : 𝓞 E) :
     ∃ u : S.classUnipotent c, frameMatrix u.val = 1 + Matrix.single a b (S.M * (x : E)) := by
 ```
-<sub>`frag:deb3c4aa` · L318–324 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`frameMatrix`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711), [`M`](../Setup.lean/03-M-and-9-more.md#frag-0472cb5f)</sub>
+<sub>`frag:deb3c4aa` · L318–324 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`frameMatrix`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711), [`M`](../Setup.lean/03-M-and-9-more.md#frag-0472cb5f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -135,7 +137,7 @@ TODO(agent): one line saying what this block is.
     simp [Matrix.one_apply, besselFrame_injective.eq_iff, single_apply, hl_frame _ h_range, h_star,
       h_diag, ite_and, eq_comm (a := a), eq_comm (a := b)]
 ```
-<sub>`frag:4791ff40` · L326–365 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.indexX₀`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`classBasis`](../BesselLevelStructure.lean/09-classBasis.md#frag-9f8e2876), [`intVectors`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`exists_integral_form_besselFrame`](07-exists_integral_form_besselFrame.md#frag-24a3572c) +10 more</sub>
+<sub>`frag:4791ff40` · L326–365 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.indexX₀`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`classBasis`](../BesselLevelStructure.lean/09-classBasis.md#frag-9f8e2876), [`intVectors`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`exists_integral_form_besselFrame`](07-exists_integral_form_besselFrame.md#frag-24a3572c) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

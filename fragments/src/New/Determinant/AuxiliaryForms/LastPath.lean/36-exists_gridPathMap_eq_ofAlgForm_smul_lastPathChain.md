@@ -69,6 +69,7 @@ content_hash: d795e65066df
 - [`gridChar_hasWeight`](../PathData.lean/16-gridChar_hasWeight.md#frag-1ded8c49) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`Modulus.stdLevelIndex_levelOfSubgroup`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/17-Modulus.stdLevelIndex_levelOfSubgroup-and-1-more.md#frag-7e7a9c6d) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`levelIndex_eq_card_GL_untwisted`](../PathData.lean/26-levelIndex_eq_card_GL_untwisted.md#frag-8b3af6b9) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`IsEdgeFamily.isArrow_modDatum`](../../../../Lib/Weil/Seesaw.lean/16-IsEdgeFamily.isArrow_modDatum.md#frag-6f1c9ebe) · `src/Lib/Weil/Seesaw.lean`
 
 **Used by:**
 - [`isProportional_lastPathPeriod`](37-isProportional_lastPathPeriod.md#frag-55abd114)
@@ -111,7 +112,7 @@ theorem exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain (D : Data P) (z : Boo
         ofAlgForm (-D.gridParam z 0 j D.m) (D.gridSigns z 0 j D.m)
           ((c * levelIndex ϑ z j D.m / levelIndex ϑ z 0 D.m) • lastPathChain S z j F) := by
 ```
-<sub>`frag:fc929b26` · L1062–1088 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8), [`row`](../GridPaths.lean/03-append-and-3-more.md#frag-f043e38b), [`ofAlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-6070cfb7), [`gridParam`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-bf5af8b1) +3 more</sub>
+<sub>`frag:fc929b26` · L1062–1088 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8), [`row`](../GridPaths.lean/03-append-and-3-more.md#frag-f043e38b), [`ofAlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-6070cfb7), [`gridParam`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-bf5af8b1) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -197,7 +198,7 @@ TODO(agent): one line saying what this block is.
       _ = _ := by
           rw [h_lower, h_chain, map_smul T, map_smul, smul_smul, h_const, smul_smul, map_smul]
 ```
-<sub>`frag:25f1e4a0` · L1090–1155 · uses [`ofAlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-6070cfb7), [`gridParam`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-bf5af8b1), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e), [`lastPathChain`](27-lastPathKernel-and-4-more.md#frag-d462e12e), [`row`](../GridPaths.lean/03-append-and-3-more.md#frag-f043e38b), [`formMap`](../PathData.lean/39-columnEdge-and-3-more.md#frag-f9ca464d), [`ofAlgForm_toAlgForm`](../../../../Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/12-ofAlgForm_toAlgForm-and-1-more.md#frag-3235640f), [`isHCParam_lastPathColumns`](13-isLiftWeight_lastPathColumns-and-2-more.md#frag-e3b15734) +27 more</sub>
+<sub>`frag:25f1e4a0` · L1090–1155 · uses [`ofAlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-6070cfb7), [`gridParam`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-bf5af8b1), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e), [`lastPathChain`](27-lastPathKernel-and-4-more.md#frag-d462e12e), [`row`](../GridPaths.lean/03-append-and-3-more.md#frag-f043e38b), [`formMap`](../PathData.lean/39-columnEdge-and-3-more.md#frag-f9ca464d), [`ofAlgForm_toAlgForm`](../../../../Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/12-ofAlgForm_toAlgForm-and-1-more.md#frag-3235640f), [`isHCParam_lastPathColumns`](13-isLiftWeight_lastPathColumns-and-2-more.md#frag-e3b15734) +29 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

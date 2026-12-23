@@ -37,7 +37,9 @@ content_hash: cca70f84c451
 
 **Depends on:**
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`invTransposeGL`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/15-invTransposeGL.md#frag-19edd59d) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
@@ -64,7 +66,7 @@ def invAdjoint : MulAut (Matrix 𝔰.BesselIndex 𝔰.BesselIndex F)ˣ :=
   letI : StarRing F := starRingOfComm
   MulAut.conj (isUnit (J := (S.latticeMiddle F).splitGram)).unit⁻¹ * invTransposeGL
 ```
-<sub>`frag:9849ccb3` · L539–543 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`invTransposeGL`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/15-invTransposeGL.md#frag-19edd59d)</sub>
+<sub>`frag:9849ccb3` · L539–543 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`invTransposeGL`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/15-invTransposeGL.md#frag-19edd59d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +90,7 @@ identity; J is the Gram matrix in the lattice basis. -/
 def idOrInvAdjoint (b : Bool) : MulAut (Matrix 𝔰.BesselIndex 𝔰.BesselIndex F)ˣ :=
   if b then S.invAdjoint else 1
 ```
-<sub>`frag:a1f84760` · L546–549 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`invAdjoint`](#frag-9849ccb3)</sub>
+<sub>`frag:a1f84760` · L546–549 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`invAdjoint`](#frag-9849ccb3), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

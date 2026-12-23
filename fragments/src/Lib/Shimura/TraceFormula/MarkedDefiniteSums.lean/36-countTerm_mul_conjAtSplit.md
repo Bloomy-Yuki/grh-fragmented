@@ -37,9 +37,12 @@ content_hash: b9fd7be40808
 
 **Depends on:**
 - [`IsSignedFrame`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-ad5764ff) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`eigenReflection`](../../HeckeTower/HeckeData.lean/17-eigenReflection.md#frag-f446773c) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`countTerm`, `heckeCosetFn`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-e6ec51c1) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`heckeAlgebra`](../../HeckeTower/HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`markedTriple`](20-markedTriple.md#frag-2d9c4665)
 - [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`conjAtSplit`, `invAutInFrame`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
@@ -71,7 +74,7 @@ lemma countTerm_mul_conjAtSplit (h_sign : IsSignedFrame x (eigenReflection ε y 
     simpa [isSignedFrame_mul_iff 1 (conjAtSplit_mem_GU a), ratConj_eigenReflection] using h_sign
   exact countTerm_mk.trans (ite_eq_left h_sign')
 ```
-<sub>`frag:bb74a497` · L585–593 · uses [`IsSignedFrame`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-ad5764ff), [`eigenReflection`](../../HeckeTower/HeckeData.lean/17-eigenReflection.md#frag-f446773c), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`countTerm`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-e6ec51c1), [`markedTriple`](20-markedTriple.md#frag-2d9c4665), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`conjAtSplit`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38), [`heckeCosetFn`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-da297562) +5 more</sub>
+<sub>`frag:bb74a497` · L585–593 · uses [`IsSignedFrame`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-ad5764ff), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`eigenReflection`](../../HeckeTower/HeckeData.lean/17-eigenReflection.md#frag-f446773c), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`countTerm`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-e6ec51c1), [`heckeAlgebra`](../../HeckeTower/HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9), [`markedTriple`](20-markedTriple.md#frag-2d9c4665) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 5034e6615f38
 **Depends on:**
 - [`ThetaTori.LatticeForm`, `RealComplexForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)
 - [`IsPosRiemann`](10-IsPosRiemann-and-2-more.md#frag-98ceb4fc)
+- [`RealComplexForm.riemannForm`](07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -91,7 +92,7 @@ TODO(agent): one line saying what this block is.
   have h_unit : ‖u‖⁻¹ • u ∈ Metric.sphere (0 : V) 1 := by simp [norm_smul, hu]
   simpa [smul_comm I, hu, norm_smul] using hA (‖u‖⁻¹ • u) h_unit
 ```
-<sub>`frag:863a3084` · L658–671 · uses [`RealComplexForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a)</sub>
+<sub>`frag:863a3084` · L658–671 · uses [`RealComplexForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a), [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsPosRiemann`](10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`RealComplexForm.riemannForm`](07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,6 +40,8 @@ content_hash: e8eb56ad8650
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`kAdelic`, `iAdelic`, `lAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679)
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`sum_frame_mul_coord_eq_one`](29-sum_frame_mul_coord_eq_one.md#frag-4b92c539)
 
 **Used by:**
@@ -65,7 +67,7 @@ private lemma eq_of_mul_kAdelic_of_mul_iAdelic_of_mul_lAdelic {M N : Matrix n n 
   rw [← M.mul_one, ← N.mul_one, ← D.sum_frame_mul_coord_eq_one]
   simp only [Matrix.mul_add, ← Matrix.mul_assoc, h_k, h_i, h_l]
 ```
-<sub>`frag:d9151d90` · L848–856 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0), [`sum_frame_mul_coord_eq_one`](29-sum_frame_mul_coord_eq_one.md#frag-4b92c539)</sub>
+<sub>`frag:d9151d90` · L848–856 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0), [`sum_frame_mul_coord_eq_one`](29-sum_frame_mul_coord_eq_one.md#frag-4b92c539)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

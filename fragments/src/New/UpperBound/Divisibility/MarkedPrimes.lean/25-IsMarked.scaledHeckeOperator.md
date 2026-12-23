@@ -37,6 +37,10 @@ content_hash: de705ca0096c
 
 **Depends on:**
 - [`IsMarked`](03-IsMarked.md#frag-2ab13cba)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`embValRing`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05) · `src/New/UpperBound/Objects/Columns.lean`
 - [`heckeScalingExponent`](04-IsFullMark-and-4-more.md#frag-8010ccbd)
@@ -54,6 +58,7 @@ content_hash: de705ca0096c
 **Used by:**
 - [`isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle`](../HeckeEdges.lean/36-isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle.md#frag-f8a6b7f2) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
 - [`IsMarked.isOntoUpToColength_prod_scaledHeckeOperator_pow`](../LocalDivisibility.lean/10-IsMarked.isOntoUpToColength_prod_scaledHeckeOperator_pow.md#frag-31d7c8f9) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`exists_colengthDvd_gaugeLe_compositeLift`](../LocalDivisibility.lean/14-exists_colengthDvd_gaugeLe_compositeLift.md#frag-a7e06bf3) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
 - [`IsMarked.isOntoUpToColength_scaledHeckeOperator`](../MarkOperator.lean/13-IsMarked.isOntoUpToColength_scaledHeckeOperator.md#frag-fcffb694) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
 - [`IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator`](../ValuationAtNonSplitPrimes.lean/33-IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator.md#frag-e8b8a702) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow`](../ValuationAtNonSplitPrimes.lean/34-IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow.md#frag-760155fd) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
@@ -83,7 +88,7 @@ noncomputable def IsMarked.scaledHeckeOperator (h : D.IsMarked Λ) (l : Λ) :
           heckeSplit_mem_levelSpace _ (D.ceilLogLifts p)
             (levelSpace_anti (h.maxCompactAt_le_levelX l.2) hv) IsLevel.le hv
 ```
-<sub>`frag:496f09f3` · L520–533 · uses [`IsMarked`](03-IsMarked.md#frag-2ab13cba), [`embValRing`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`heckeScalingExponent`](04-IsFullMark-and-4-more.md#frag-8010ccbd), [`heckeSplit`](../../../../Lib/Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008), [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`lastEntry`](../../Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d) +6 more</sub>
+<sub>`frag:496f09f3` · L520–533 · uses [`IsMarked`](03-IsMarked.md#frag-2ab13cba), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`embValRing`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`heckeScalingExponent`](04-IsFullMark-and-4-more.md#frag-8010ccbd) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

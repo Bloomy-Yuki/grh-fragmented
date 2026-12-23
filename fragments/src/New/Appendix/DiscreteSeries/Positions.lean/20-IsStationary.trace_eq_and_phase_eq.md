@@ -38,6 +38,7 @@ content_hash: c5dff869beb0
 
 **Depends on:**
 - [`IsStationary`](05-IsStationary.md#frag-08fc5029)
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`LowersFlag`, `InducesOn`](04-LowersFlag-and-1-more.md#frag-8ecf344a)
 - [`formAdjoint`](02-formAdjoint-and-1-more.md#frag-994a93c8)
 - [`_root_.New.HCParam.phase`](../SteepParameters.lean/03-_root_.New.HCParam.phase.md#frag-3183250d) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
@@ -73,7 +74,7 @@ end New.DiscreteSeries
 
 end
 ```
-<sub>`frag:ca06d5bb` · L513–529 · uses [`IsStationary`](05-IsStationary.md#frag-08fc5029), [`LowersFlag`](04-LowersFlag-and-1-more.md#frag-8ecf344a), [`InducesOn`](04-LowersFlag-and-1-more.md#frag-b5606ba1), [`formAdjoint`](02-formAdjoint-and-1-more.md#frag-994a93c8), [`_root_.New.HCParam.phase`](../SteepParameters.lean/03-_root_.New.HCParam.phase.md#frag-3183250d), [`IsStationary.phase_eq`](19-IsStationary.phase_eq.md#frag-0c7e1222)</sub>
+<sub>`frag:ca06d5bb` · L513–529 · uses [`IsStationary`](05-IsStationary.md#frag-08fc5029), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`LowersFlag`](04-LowersFlag-and-1-more.md#frag-8ecf344a), [`InducesOn`](04-LowersFlag-and-1-more.md#frag-b5606ba1), [`formAdjoint`](02-formAdjoint-and-1-more.md#frag-994a93c8), [`_root_.New.HCParam.phase`](../SteepParameters.lean/03-_root_.New.HCParam.phase.md#frag-3183250d), [`IsStationary.phase_eq`](19-IsStationary.phase_eq.md#frag-0c7e1222)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,19 +38,23 @@ content_hash: 5733e23968d9
 **Depends on:**
 - [`GalSemidirect`, `DescendsTo`](../../../LocalGL/Shintani/CosetDescent.lean/02-galActionGL-and-5-more.md#frag-cae79d18) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`ResField`, `LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsClassFunction`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-1bd884ed) · `src/Lib/General/Groups/CharacterTheory.lean`
+- [`Hall`](../../../LocalGL/Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`IsLocalMatching`](../PrimeDegreeTransfer.lean/03-IsLocalMatching.md#frag-d92ba5f9) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`localCongruence`](../../../Weil/Unramified/HeckeGL.lean/02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`inflateConj`](02-inflateConj.md#frag-315cd5fd)
 - [`Hall.evalGL`](../../../LocalGL/Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
 - [`exists_ne_one_and_frobeniusAlgEquivOfAlgebraic_apply_eq`](07-exists_ne_one_and_frobeniusAlgEquivOfAlgebraic_apply_eq.md#frag-177f48c3)
 - [`isLocalRetraction_ofSplitPlace`](../CommutingHeckeFamilies.lean/23-isLocalRetraction_ofSplitPlace.md#frag-ef9ed939) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsStepUnramifiedAt`](../CongruenceLevelMatching.lean/12-IsStepUnramifiedAt.md#frag-50051b02) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`locIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`exists_isBaseChangeLevel`](../CongruenceLevelMatching.lean/35-exists_isBaseChangeLevel.md#frag-4a2443cc) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
 - [`isOpen_stdLevel`](../../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7ff2595c) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -97,7 +101,7 @@ lemma isLocalMatching_shintani {S : GalSemidirect (ResField w) (ResField u) n �
         (localCongruence n u 0) {()} (fun _ ↦ inflateConj Ξ.evalGL)
         fun _ ↦ inflateConj fun g : GL n (ResField u) ↦ S ⟨g, φ⟩ := by
 ```
-<sub>`frag:e036896f` · L248–262 · uses [`GalSemidirect`](../../../LocalGL/Shintani/CosetDescent.lean/02-galActionGL-and-5-more.md#frag-cae79d18), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`IsClassFunction`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-1bd884ed), [`DescendsTo`](../../../LocalGL/Shintani/CosetDescent.lean/02-galActionGL-and-5-more.md#frag-74c0cf67), [`IsLocalMatching`](../PrimeDegreeTransfer.lean/03-IsLocalMatching.md#frag-d92ba5f9), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`localCongruence`](../../../Weil/Unramified/HeckeGL.lean/02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf), [`inflateConj`](02-inflateConj.md#frag-315cd5fd) +1 more</sub>
+<sub>`frag:e036896f` · L248–262 · uses [`GalSemidirect`](../../../LocalGL/Shintani/CosetDescent.lean/02-galActionGL-and-5-more.md#frag-cae79d18), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsClassFunction`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-1bd884ed), [`DescendsTo`](../../../LocalGL/Shintani/CosetDescent.lean/02-galActionGL-and-5-more.md#frag-74c0cf67), [`Hall`](../../../LocalGL/Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`IsLocalMatching`](../PrimeDegreeTransfer.lean/03-IsLocalMatching.md#frag-d92ba5f9), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -203,7 +207,7 @@ TODO(agent): one line saying what this block is.
         simp [h_not, inflateConj] at h_ne
       exact h_coset δ hδ (by simpa [K] using hδ_int)
 ```
-<sub>`frag:3129dbb8` · L264–349 · uses [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`exists_ne_one_and_frobeniusAlgEquivOfAlgebraic_apply_eq`](07-exists_ne_one_and_frobeniusAlgEquivOfAlgebraic_apply_eq.md#frag-177f48c3), [`isLocalRetraction_ofSplitPlace`](../CommutingHeckeFamilies.lean/23-isLocalRetraction_ofSplitPlace.md#frag-ef9ed939), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`IsStepUnramifiedAt`](../CongruenceLevelMatching.lean/12-IsStepUnramifiedAt.md#frag-50051b02) +20 more</sub>
+<sub>`frag:3129dbb8` · L264–349 · uses [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`exists_ne_one_and_frobeniusAlgEquivOfAlgebraic_apply_eq`](07-exists_ne_one_and_frobeniusAlgEquivOfAlgebraic_apply_eq.md#frag-177f48c3), [`isLocalRetraction_ofSplitPlace`](../CommutingHeckeFamilies.lean/23-isLocalRetraction_ofSplitPlace.md#frag-ef9ed939), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +25 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

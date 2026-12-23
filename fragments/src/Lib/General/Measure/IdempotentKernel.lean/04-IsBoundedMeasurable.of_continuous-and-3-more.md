@@ -52,9 +52,13 @@ content_hash: 3939af03488d
 - [`IsBoundedMeasurable.integral_inner_translate`](../../../DiscreteSeries/Bessel/SchurBound.lean/16-IsBoundedMeasurable.integral_inner_translate.md#frag-aad7ff0e) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
 - [`IsBoundedMeasurable.lintegral_sq_convolve_convolve_le`](../../../DiscreteSeries/Bessel/SchurBound.lean/29-IsBoundedMeasurable.lintegral_sq_convolve_convolve_le.md#frag-7b9a2df6) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
 - [`integrable_mul_smul_comp_mul`](11-integrable_mul_smul_comp_mul.md#frag-c0ae4b1d)
+- [`realConv_eq_zero_of_lift_eq_zero`](../../../SiegelWeil/RallisInner/SharpData.lean/12-realConv_eq_zero_of_lift_eq_zero.md#frag-7171c42d) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`Space.petersson_realConv_right`](../../../Adelic/AutomorphicForms/RealConvolution.lean/16-Space.petersson_realConv_right.md#frag-a7d98b80) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`IsBoundedMeasurable.continuous_convolve`](../../../DiscreteSeries/Bessel/SchurBound.lean/09-IsBoundedMeasurable.continuous_convolve.md#frag-fa2c48c0) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
+- [`IsIdempotentKernel.enorm_integral_convolve_sq_le`](../../../DiscreteSeries/Bessel/SchurBound.lean/26-IsIdempotentKernel.enorm_integral_convolve_sq_le.md#frag-fd2bde71) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
 - [`IsBoundedMeasurable.memLp_two`](../../../DiscreteSeries/Bessel/SchurBound.lean/27-IsBoundedMeasurable.memLp_two.md#frag-cd2755a5) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
+- [`besselBallVolume_le_of_period`](../../../../New/Spanning/Bessel/LargeFunction.lean/32-besselBallVolume_le_of_period.md#frag-168f8a40) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`New.IsCutPair.lintegral_sq_inner_cut_le`](../../../../New/Spanning/Bessel/Orthonormality.lean/07-New.IsCutPair.lintegral_sq_inner_cut_le.md#frag-7dd37b6c) · `src/New/Spanning/Bessel/Orthonormality.lean`
 - [`norm_realConv_mul_sub_le`](../../../Adelic/AutomorphicForms/RealConvolution.lean/09-norm_realConv_mul_sub_le.md#frag-5ac517dc) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`integral_mul_realConv`](../../../Adelic/AutomorphicForms/RealConvolution.lean/12-integral_mul_realConv.md#frag-106defa5) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`hasSum_integral_mul_rallisSeries`](../../../SiegelWeil/UnramifiedSeries/RallisSeries.lean/09-hasSum_integral_mul_rallisSeries.md#frag-250028b3) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
@@ -152,7 +156,7 @@ lemma IsBoundedMeasurable.integrable_mul_comp {F : Z → ℂ} (hF : IsBoundedMea
     Integrable (fun a : W ↦ c a * F (j a)) ν :=
   hc.mul_of_top_left (hF.comp hj).memLp_top
 ```
-<sub>`frag:07bd7ea4` · L77–82 · uses [`IsBoundedMeasurable`](02-IsBoundedMeasurable.md#frag-b15abefb), [`IsBoundedMeasurable.comp`](#frag-b8d8f5cf)</sub>
+<sub>`frag:07bd7ea4` · L77–82 · uses [`IsBoundedMeasurable`](02-IsBoundedMeasurable.md#frag-b15abefb), [`IsBoundedMeasurable.comp`](#frag-b8d8f5cf), [`IsBoundedMeasurable.memLp_top`](#frag-0acf3bc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

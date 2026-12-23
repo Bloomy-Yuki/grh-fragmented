@@ -48,6 +48,7 @@ content_hash: 02a110e695b4
 
 **Used by:**
 - [`RealPlaceSizes.leGramFibre_mconv_floorMeasure`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/15-RealPlaceSizes.leGramFibre_mconv_floorMeasure.md#frag-33040ff6) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`RealPlaceSizes.leGramFibre_partialGroupMeasure`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/17-RealPlaceSizes.leGramFibre_partialGroupMeasure.md#frag-94409deb) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 <!-- /frag:links -->
 
 <a id="frag-9ec050fb"></a>

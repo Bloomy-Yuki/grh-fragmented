@@ -39,8 +39,11 @@ content_hash: 1e7146a30070
 - [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`sourceFn`](23-sourceFn.md#frag-b6e5873a)
 - [`gramForm`, `conjWeylRep`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
+- [`AlgForm`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0) · `src/Lib/Weil/Periods/Grading.lean`
 - [`unipotent_le_besselGroup`](../Grading.lean/19-unipotent_le_besselGroup.md#frag-4bb91a09) · `src/Lib/Weil/Periods/Grading.lean`
 - [`inclX_mem_besselGroup`](../Grading.lean/18-inclX_mem_besselGroup.md#frag-0b643693) · `src/Lib/Weil/Periods/Grading.lean`
@@ -77,7 +80,7 @@ lemma sourceFn_gramForm_mul_inclX (v : WeylIndex X κ → ℂ) {u : G E ε} (hu 
     rw [← gramForm_conjWeylRep (e := e) a.1 v, Representation.self_inv_apply]
   rw [Y.sourceFn_mul (gramForm v) φ hu, algFormCoeff_apply, h_invariant]
 ```
-<sub>`frag:ad63e90a` · L345–360 · uses [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db), [`sourceFn`](23-sourceFn.md#frag-b6e5873a), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0), [`unipotent_le_besselGroup`](../Grading.lean/19-unipotent_le_besselGroup.md#frag-4bb91a09), [`inclX_mem_besselGroup`](../Grading.lean/18-inclX_mem_besselGroup.md#frag-0b643693) +4 more</sub>
+<sub>`frag:ad63e90a` · L345–360 · uses [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`sourceFn`](23-sourceFn.md#frag-b6e5873a), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`AlgForm`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

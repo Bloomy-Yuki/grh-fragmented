@@ -37,6 +37,8 @@ content_hash: c9a4503c9bba
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`, `b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`descentCentres`](37-descentCentres.md#frag-bd6bc47d)
@@ -44,6 +46,8 @@ content_hash: c9a4503c9bba
 - [`t`, `posRank`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`descentPair`](18-descentPair.md#frag-4422e573)
 - [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`IsParam`](../InsertBlock.lean/05-IsParam.md#frag-cf21d840) · `src/New/UpperBound/Objects/InsertBlock.lean`
+- [`paramV`](../AuxiliaryPair.lean/36-paramV.md#frag-01c13f1b) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`card_stem_gridCentres`](../Parameters.lean/31-gridBlocks_succ_left-and-4-more.md#frag-6eab991f) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`lowering`, `rank`, `block`, `entries`](../InsertBlock.lean/03-block-and-6-more.md#frag-0661507e) · `src/New/UpperBound/Objects/InsertBlock.lean`
 - [`r_odd`](../../../Reduction/Data/Magnitudes.lean/06-dvd_levelPrime_sub_one-and-2-more.md#frag-9f1abee4) · `src/New/Reduction/Data/Magnitudes.lean`
@@ -55,6 +59,8 @@ content_hash: c9a4503c9bba
 - [`entries_insert`](../InsertBlock.lean/06-IsSeparated.subset-and-2-more.md#frag-07a82c54) · `src/New/UpperBound/Objects/InsertBlock.lean`
 - [`mem_centredBlock`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/04-mem_doubledBlock-and-3-more.md#frag-b5595775) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
 - [`hcParameter_descentPair_sub`](40-hcParameter_descentPair_sub.md#frag-7a1588ff)
+- [`detExp`](../AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-e88664d9) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`isHCParam_paramV`](../AuxiliaryPair.lean/37-isHCParam_paramV.md#frag-200955cd) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
 - [`paramsCorrespond_descentPair`](42-paramsCorrespond_descentPair.md#frag-1a3530b3)
@@ -81,7 +87,7 @@ lemma isParam_paramV (ϑ : D.TameChar) (τ : D.Φ) (j : D.LiftIndex) :
       (toHCParam 1 fun x : D.RowIndex ⊕ Fin D.t ↦
         (D.descentPair ϑ j).paramV τ x - 2 * (D.m - j + D.liftWeight j τ - D.r / 2)) := by
 ```
-<sub>`frag:53414763` · L824–834 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`descentCentres`](37-descentCentres.md#frag-bd6bc47d), [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`descentPair`](18-descentPair.md#frag-4422e573), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e)</sub>
+<sub>`frag:53414763` · L824–834 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`descentCentres`](37-descentCentres.md#frag-bd6bc47d), [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -139,7 +145,7 @@ TODO(agent): one line saying what this block is.
         rw [D.hcParameter_descentPair_sub ϑ τ j (by omega)]
         grind
 ```
-<sub>`frag:3f9b03df` · L836–873 · uses [`descentCentres`](37-descentCentres.md#frag-bd6bc47d), [`card_stem_gridCentres`](../Parameters.lean/31-gridBlocks_succ_left-and-4-more.md#frag-6eab991f), [`lowering`](../InsertBlock.lean/03-block-and-6-more.md#frag-0661507e), [`r_odd`](../../../Reduction/Data/Magnitudes.lean/06-dvd_levelPrime_sub_one-and-2-more.md#frag-9f1abee4), [`sign_descentCentres`](38-descentCentres_centre-and-1-more.md#frag-00ecdbeb), [`card_rowIndex_sum_fin`](31-card_rowIndex_sum_fin.md#frag-07cb53f2), [`rank`](../InsertBlock.lean/03-block-and-6-more.md#frag-f331cfa5), [`gridCentres`](../Parameters.lean/30-gridCentres-and-1-more.md#frag-e15cb84e) +14 more</sub>
+<sub>`frag:3f9b03df` · L836–873 · uses [`descentCentres`](37-descentCentres.md#frag-bd6bc47d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`card_stem_gridCentres`](../Parameters.lean/31-gridBlocks_succ_left-and-4-more.md#frag-6eab991f), [`lowering`](../InsertBlock.lean/03-block-and-6-more.md#frag-0661507e), [`r_odd`](../../../Reduction/Data/Magnitudes.lean/06-dvd_levelPrime_sub_one-and-2-more.md#frag-9f1abee4), [`sign_descentCentres`](38-descentCentres_centre-and-1-more.md#frag-00ecdbeb), [`card_rowIndex_sum_fin`](31-card_rowIndex_sum_fin.md#frag-07cb53f2) +19 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

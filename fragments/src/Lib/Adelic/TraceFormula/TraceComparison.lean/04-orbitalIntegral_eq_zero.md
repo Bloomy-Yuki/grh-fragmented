@@ -39,7 +39,9 @@ content_hash: 4f90f021aa05
 - [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`GInf`, `G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`numberedRoots`](../../../Shimura/HeckeTower/HeckeData.lean/15-numberedRoots.md#frag-485b1741) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`orbitalIntegral`](../OrbitalUnfolding.lean/05-signedClasses-and-3-more.md#frag-846dd930) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -47,7 +49,6 @@ content_hash: 4f90f021aa05
 - [`evalInf`](../../Unitary/Defs.lean/03-evalInf.md#frag-1c345c59) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`coe_ratEmbed_fst`](../OrbitalUnfolding.lean/08-coe_ratEmbed_fst.md#frag-baf69e87) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`isRoot_numberedRoots`](../ChangingSigns.lean/03-isRoot_numberedRoots-and-1-more.md#frag-e8d5450f) · `src/Lib/Adelic/TraceFormula/ChangingSigns.lean`
-- [`GInf`, `G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`row_mul_eq_smul_of_commute`](../OrbitalUnfolding.lean/18-row_mul_eq_smul_of_commute.md#frag-1355a1bb) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`abs_log_norm_mul_sub_le`](../OrbitalUnfolding.lean/19-abs_log_norm_mul_sub_le.md#frag-2322d384) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`le_prod_opNorm`](../../AutomorphicForms/RealConvolution.lean/03-le_prod_opNorm.md#frag-47ede995) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
@@ -76,7 +77,7 @@ theorem orbitalIntegral_eq_zero [Nonempty n] (hB : 13 * card n ^ 3 ≤ B)
     (h_root : ‖numberedRoots (Φ w) (γ : GL n E).val.charpoly i‖ ≠ 1) :
     V.orbitalIntegral e φ γ = 0 := by
 ```
-<sub>`frag:4598a29e` · L182–190 · uses [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`numberedRoots`](../../../Shimura/HeckeTower/HeckeData.lean/15-numberedRoots.md#frag-485b1741), [`orbitalIntegral`](../OrbitalUnfolding.lean/05-signedClasses-and-3-more.md#frag-846dd930)</sub>
+<sub>`frag:4598a29e` · L182–190 · uses [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`numberedRoots`](../../../Shimura/HeckeTower/HeckeData.lean/15-numberedRoots.md#frag-485b1741), [`orbitalIntegral`](../OrbitalUnfolding.lean/05-signedClasses-and-3-more.md#frag-846dd930)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -134,7 +135,7 @@ TODO(agent): one line saying what this block is.
     V.mul_orbitalIntegral_eq_zero hB φ he hγ (by fun_prop) h_lip (hH hQA) h_cent
   exact (mul_eq_zero.1 h_mul_zero).resolve_left hℓ
 ```
-<sub>`frag:33bb565e` · L192–229 · uses [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`numberedRoots`](../../../Shimura/HeckeTower/HeckeData.lean/15-numberedRoots.md#frag-485b1741), [`isConj_diagonal_of_isRoot_charpoly`](../../../General/LinearAlgebra/Eigenvalues.lean/28-isConj_diagonal_of_isRoot_charpoly.md#frag-e9bc885c), [`evalInf`](../../Unitary/Defs.lean/03-evalInf.md#frag-1c345c59), [`coe_ratEmbed_fst`](../OrbitalUnfolding.lean/08-coe_ratEmbed_fst.md#frag-baf69e87), [`isRoot_numberedRoots`](../ChangingSigns.lean/03-isRoot_numberedRoots-and-1-more.md#frag-e8d5450f), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`row_mul_eq_smul_of_commute`](../OrbitalUnfolding.lean/18-row_mul_eq_smul_of_commute.md#frag-1355a1bb) +6 more</sub>
+<sub>`frag:33bb565e` · L192–229 · uses [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`numberedRoots`](../../../Shimura/HeckeTower/HeckeData.lean/15-numberedRoots.md#frag-485b1741), [`isConj_diagonal_of_isRoot_charpoly`](../../../General/LinearAlgebra/Eigenvalues.lean/28-isConj_diagonal_of_isRoot_charpoly.md#frag-e9bc885c), [`evalInf`](../../Unitary/Defs.lean/03-evalInf.md#frag-1c345c59), [`coe_ratEmbed_fst`](../OrbitalUnfolding.lean/08-coe_ratEmbed_fst.md#frag-baf69e87), [`isRoot_numberedRoots`](../ChangingSigns.lean/03-isRoot_numberedRoots-and-1-more.md#frag-e8d5450f), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

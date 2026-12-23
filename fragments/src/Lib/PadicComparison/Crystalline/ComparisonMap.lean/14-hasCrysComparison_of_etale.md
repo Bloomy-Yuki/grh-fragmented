@@ -58,6 +58,7 @@ content_hash: d7439997209d
 - [`crysThickening`](06-crysThickening.md#frag-4d52c2d1)
 - [`crysPeriodCoeff`](02-instance-Module.Flat-Amax-Bmax-and-2-more.md#frag-cba3dd55)
 - [`testToPdReduction`](08-testToPdReduction.md#frag-1ea87536)
+- [`IsClosedClass.iff_of_isIso`](../../../Cohomology/Etale/BijectiveComparisons.lean/18-IsClosedClass.iff_of_isIso-and-1-more.md#frag-def45b7e) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 
 **Used by:**
 - [`hasCrysComparison_chart`](25-hasCrysComparison_chart.md#frag-35ccfba9)
@@ -134,7 +135,7 @@ TODO(agent): one line saying what this block is.
 
 end CrystallineEtale
 ```
-<sub>`frag:756597e3` · L472–501 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`exists_etale_lift`](../../../General/Algebra/PerfectAlgebras.lean/23-exists_etale_lift.md#frag-6544f752), [`theta_surjective`](../../../PadicHodge/PeriodRings/Ainf.lean/43-frobEnd_bijective-and-6-more.md#frag-d496a243), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`perfectRing_of_etale`](../../../General/Algebra/PerfectAlgebras.lean/25-perfectRing_of_etale.md#frag-c3ee8f01), [`perfectRing_monoidAlgebra`](../../../General/Algebra/PerfectAlgebras.lean/05-perfectRing_monoidAlgebra.md#frag-e25c0df9), [`natCast_eq_zero_of_algebra_oFlat`](../../../General/Algebra/PerfectAlgebras.lean/04-natCast_eq_zero_of_algebra_oFlat-and-3-more.md#frag-9bab54d4) +17 more</sub>
+<sub>`frag:756597e3` · L472–501 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`exists_etale_lift`](../../../General/Algebra/PerfectAlgebras.lean/23-exists_etale_lift.md#frag-6544f752), [`theta_surjective`](../../../PadicHodge/PeriodRings/Ainf.lean/43-frobEnd_bijective-and-6-more.md#frag-d496a243), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`perfectRing_of_etale`](../../../General/Algebra/PerfectAlgebras.lean/25-perfectRing_of_etale.md#frag-c3ee8f01), [`perfectRing_monoidAlgebra`](../../../General/Algebra/PerfectAlgebras.lean/05-perfectRing_monoidAlgebra.md#frag-e25c0df9), [`natCast_eq_zero_of_algebra_oFlat`](../../../General/Algebra/PerfectAlgebras.lean/04-natCast_eq_zero_of_algebra_oFlat-and-3-more.md#frag-9bab54d4) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

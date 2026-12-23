@@ -38,6 +38,9 @@ content_hash: 44e6108f1747
 
 **Depends on:**
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Filling.exists_frameImage_eq_of_normOnePairOccursFrom`](../../Unfolding/Link.lean/08-Filling.exists_frameImage_eq_of_normOnePairOccursFrom.md#frag-06d6208e) · `src/New/Spanning/Unfolding/Link.lean`
@@ -66,7 +69,7 @@ lemma HasCellRank.exists_isotropic_inter_vector (hj : S.HasCellRank j γ) (d : F
       (∀ a : Fin 𝔰.ϱ, j.val ≤ a.val → x a.castSucc = d a) ∧
       γ⁻¹.val.val *ᵥ frameImage 1 *ᵥ x = frameImage 1 *ᵥ y := by
 ```
-<sub>`frag:27a83e58` · L81–88 · uses [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d)</sub>
+<sub>`frag:27a83e58` · L81–88 · uses [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +101,7 @@ TODO(agent): one line saying what this block is.
     simpa using hx a.castSucc ha
   · exact ⟨0, 0, rfl, rfl, fun a ha ↦ by omega, by simp⟩
 ```
-<sub>`frag:a09c3d2d` · L90–101 · uses [`Filling.exists_frameImage_eq_of_normOnePairOccursFrom`](../../Unfolding/Link.lean/08-Filling.exists_frameImage_eq_of_normOnePairOccursFrom.md#frag-06d6208e), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`star_mul_last_eq_of_frameImage_eq`](../../Unfolding/Terms.lean/09-star_mul_last_eq_of_frameImage_eq.md#frag-c21a6e8e), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`frameImage_mulVec`](../../Unfolding/BesselLevelStructure.lean/20-frameImage_one_mulVec-and-2-more.md#frag-b087d057)</sub>
+<sub>`frag:a09c3d2d` · L90–101 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Filling.exists_frameImage_eq_of_normOnePairOccursFrom`](../../Unfolding/Link.lean/08-Filling.exists_frameImage_eq_of_normOnePairOccursFrom.md#frag-06d6208e), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`star_mul_last_eq_of_frameImage_eq`](../../Unfolding/Terms.lean/09-star_mul_last_eq_of_frameImage_eq.md#frag-c21a6e8e), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`frameImage_mulVec`](../../Unfolding/BesselLevelStructure.lean/20-frameImage_one_mulVec-and-2-more.md#frag-b087d057)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

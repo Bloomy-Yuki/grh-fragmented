@@ -38,6 +38,7 @@ content_hash: b8cefa6d91ea
 
 **Depends on:**
 - [`AreMatched`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/04-AreMatched.md#frag-4dfb19db) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
+- [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-aa8be911) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 - [`intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -50,6 +51,7 @@ content_hash: b8cefa6d91ea
 - [`IsIntMatrix.mul`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-12b7b623) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`right_mul`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/21-right_mul.md#frag-15f7210c) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
 - [`norm_eq_one`](../../../../Lib/Weil/TameGaussSum.lean/03-norm_eq_one.md#frag-7d130ace) · `src/Lib/Weil/TameGaussSum.lean`
+- [`TameLocalChar`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/19-TameLocalChar.md#frag-1c59e55b) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 
 **Used by:**
 - [`match_mem_of_stdColDatum`](05-match_mem_of_stdColDatum.md#frag-b9d65646)
@@ -82,7 +84,7 @@ lemma match_mul_stdColDatum_translate (hΦΨ : AreMatched V.O e χ Φ Ψ) {p : M
     Ψ ((↑k⁻¹ : GL n F).val * x) * p ((d * k : GL n F).val * y) =
       ‖p ((d * k : GL n F).val * y)‖ * Ψ y := by
 ```
-<sub>`frag:d58b226c` · L107–123 · uses [`AreMatched`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/04-AreMatched.md#frag-4dfb19db), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-aa8be911), [`intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a)</sub>
+<sub>`frag:d58b226c` · L107–123 · uses [`AreMatched`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/04-AreMatched.md#frag-4dfb19db), [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-aa8be911), [`intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +129,7 @@ TODO(agent): one line saying what this block is.
   rw [hΨy, h_value]
   simp [h_norm, field]
 ```
-<sub>`frag:9c424f19` · L125–149 · uses [`stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-aa8be911), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`IsPrimitiveMatrix`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6f82884e), [`isIntMatrix_of_stdColDatum_ne_zero`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/07-isIntMatrix_of_stdColDatum_ne_zero.md#frag-debefdbc), [`intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`isPrimitiveMatrix_iff`](../../../../Lib/Adelic/Witt/WittTheorem.lean/19-isPrimitiveMatrix_iff.md#frag-71398517), [`IsIntegralUnit`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-9d5f0150), [`isPrimitiveMatrix_iff_int_and_unit_det`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/03-isPrimitiveMatrix_iff_int_and_unit_det.md#frag-6e92a773) +5 more</sub>
+<sub>`frag:9c424f19` · L125–149 · uses [`stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-aa8be911), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`IsPrimitiveMatrix`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6f82884e), [`isIntMatrix_of_stdColDatum_ne_zero`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/07-isIntMatrix_of_stdColDatum_ne_zero.md#frag-debefdbc), [`intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`isPrimitiveMatrix_iff`](../../../../Lib/Adelic/Witt/WittTheorem.lean/19-isPrimitiveMatrix_iff.md#frag-71398517), [`IsIntegralUnit`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-9d5f0150), [`isPrimitiveMatrix_iff_int_and_unit_det`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/03-isPrimitiveMatrix_iff_int_and_unit_det.md#frag-6e92a773) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

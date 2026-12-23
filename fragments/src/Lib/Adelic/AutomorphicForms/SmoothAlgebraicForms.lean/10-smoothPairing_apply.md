@@ -37,7 +37,9 @@ content_hash: cca948c41b96
 
 **Depends on:**
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
+- [`Weight`](../../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`Space.weightRep`](04-Space.weightRep-and-6-more.md#frag-20ed14ca)
 - [`Space.forms`](07-Space.forms-and-1-more.md#frag-b8d69e42)
 - [`smoothPairing`](09-smoothPairing.md#frag-717bbf6f)
@@ -68,7 +70,7 @@ lemma smoothPairing_apply
       classIntegral V.Γf (stdLevel E n) fun g : Gf E n ↦ B (φ.val g) (φ'.val g) :=
   rfl
 ```
-<sub>`frag:4f1fa144` · L268–275 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Space.weightRep`](04-Space.weightRep-and-6-more.md#frag-20ed14ca), [`Space.forms`](07-Space.forms-and-1-more.md#frag-b8d69e42), [`smoothPairing`](09-smoothPairing.md#frag-717bbf6f), [`classIntegral`](../../Hecke/ClassSums.lean/04-classIntegral.md#frag-5ea8fbba), [`Γf`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c), [`stdLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) +1 more</sub>
+<sub>`frag:4f1fa144` · L268–275 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Weight`](../../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`Space.weightRep`](04-Space.weightRep-and-6-more.md#frag-20ed14ca), [`Space.forms`](07-Space.forms-and-1-more.md#frag-b8d69e42), [`smoothPairing`](09-smoothPairing.md#frag-717bbf6f), [`classIntegral`](../../Hecke/ClassSums.lean/04-classIntegral.md#frag-5ea8fbba) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

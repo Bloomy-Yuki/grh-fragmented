@@ -39,6 +39,7 @@ content_hash: d494271c8531
 
 **Depends on:**
 - [`IsRiemannTuple`](03-IsRiemannTuple.md#frag-99bcdecf)
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -57,7 +58,7 @@ lemma IsRiemannTuple.sum_star_fst_mul_fst {p : K → 𝓞 E × 𝓞 E} (hp : IsR
     ∑ l : K, star (p l).1 * (p l).1 = D.paddedNorm :=
   And.left hp
 ```
-<sub>`frag:856c9c93` · L96–99 · uses [`IsRiemannTuple`](03-IsRiemannTuple.md#frag-99bcdecf)</sub>
+<sub>`frag:856c9c93` · L96–99 · uses [`IsRiemannTuple`](03-IsRiemannTuple.md#frag-99bcdecf), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -81,7 +82,7 @@ lemma IsRiemannTuple.sum_star_fst_mul_snd {p : K → 𝓞 E × 𝓞 E} (hp : IsR
     ∑ l : K, star (p l).1 * (p l).2 = 0 :=
   And.right hp
 ```
-<sub>`frag:9e527c43` · L102–105 · uses [`IsRiemannTuple`](03-IsRiemannTuple.md#frag-99bcdecf)</sub>
+<sub>`frag:9e527c43` · L102–105 · uses [`IsRiemannTuple`](03-IsRiemannTuple.md#frag-99bcdecf), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

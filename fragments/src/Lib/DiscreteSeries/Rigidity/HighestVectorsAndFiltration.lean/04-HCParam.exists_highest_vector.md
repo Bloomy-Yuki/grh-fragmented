@@ -37,7 +37,9 @@ content_hash: 982ad5ae0632
 
 **Depends on:**
 - [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`GlModule.IsCompactPrimitive`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-d33a5542) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`E_apply_E_apply`](../RepresentationsAndCasimirs.lean/10-map_single_mul_single-and-3-more.md#frag-448040fb) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`New.exists_eigenvector_of_commute`](../../../General/LinearAlgebra/Eigenvalues.lean/07-New.exists_eigenvector_of_commute.md#frag-b08095ec) · `src/Lib/General/LinearAlgebra/Eigenvalues.lean`
 - [`GlModule.E_self_E_apply_eq_smul`](03-GlModule.E_self_E_apply_eq_smul.md#frag-e1761399)
@@ -64,7 +66,7 @@ theorem HCParam.exists_highest_vector (W : Submodule ℂ H) [Module.Finite ℂ W
       -- `v` has weight `μ`, and the compact raising operators kill it
       (∀ a : n, ρ.E a a v = μ a • v) ∧ ρ.IsCompactPrimitive l v := by
 ```
-<sub>`frag:6d22d349` · L95–101 · uses [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`GlModule.IsCompactPrimitive`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-d33a5542)</sub>
+<sub>`frag:6d22d349` · L95–101 · uses [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`GlModule.IsCompactPrimitive`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-d33a5542), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +109,7 @@ TODO(agent): one line saying what this block is.
     ⟨ρ.E a b v, hW_stable a b hab hv, h_raise, fun c ↦ E_self_E_apply_eq_smul (hμ c) a b⟩
   exact (h_max _ h_mem).not_gt (by simpa)
 ```
-<sub>`frag:98d4051f` · L103–125 · uses [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`E_apply_E_apply`](../RepresentationsAndCasimirs.lean/10-map_single_mul_single-and-3-more.md#frag-448040fb), [`New.exists_eigenvector_of_commute`](../../../General/LinearAlgebra/Eigenvalues.lean/07-New.exists_eigenvector_of_commute.md#frag-b08095ec), [`GlModule.E_self_E_apply_eq_smul`](03-GlModule.E_self_E_apply_eq_smul.md#frag-e1761399)</sub>
+<sub>`frag:98d4051f` · L103–125 · uses [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`E_apply_E_apply`](../RepresentationsAndCasimirs.lean/10-map_single_mul_single-and-3-more.md#frag-448040fb), [`New.exists_eigenvector_of_commute`](../../../General/LinearAlgebra/Eigenvalues.lean/07-New.exists_eigenvector_of_commute.md#frag-b08095ec), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`GlModule.E_self_E_apply_eq_smul`](03-GlModule.E_self_E_apply_eq_smul.md#frag-e1761399)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: bc8dae2a66ae
 
 **Depends on:**
 - [`New.Exchange.HasDeepLevelSizes`](03-New.Exchange.HasDeepLevelSizes.md#frag-86849234)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`New.Exchange.HasDeepLevelSizes.sixteen_le`](04-New.Exchange.HasDeepLevelSizes.sixteen_le-and-1-more.md#frag-6cfae239)
 
@@ -63,7 +65,7 @@ lemma New.Exchange.HasDeepLevelSizes.pow_places_le_div
     (8 * (2000 * (card n + L + 1) ^ 6) ^ (2 * card n ^ 2) * 2 ^ (2 * A)) ^ D.f ≤
       m / (16 * β) / (β ^ N * (2 * β) ^ (3 * A)) ^ D.f := by
 ```
-<sub>`frag:75502308` · L176–183 · uses [`New.Exchange.HasDeepLevelSizes`](03-New.Exchange.HasDeepLevelSizes.md#frag-86849234), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568)</sub>
+<sub>`frag:75502308` · L176–183 · uses [`New.Exchange.HasDeepLevelSizes`](03-New.Exchange.HasDeepLevelSizes.md#frag-86849234), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ TODO(agent): one line saying what this block is.
 
 end
 ```
-<sub>`frag:83054aa6` · L185–200 · uses [`New.Exchange.HasDeepLevelSizes.sixteen_le`](04-New.Exchange.HasDeepLevelSizes.sixteen_le-and-1-more.md#frag-6cfae239), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568)</sub>
+<sub>`frag:83054aa6` · L185–200 · uses [`New.Exchange.HasDeepLevelSizes.sixteen_le`](04-New.Exchange.HasDeepLevelSizes.sixteen_le-and-1-more.md#frag-6cfae239), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

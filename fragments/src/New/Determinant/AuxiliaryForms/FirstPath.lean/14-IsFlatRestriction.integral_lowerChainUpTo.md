@@ -39,6 +39,8 @@ content_hash: 526a98e6e4d4
 **Depends on:**
 - [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`gridLevelForms`](../PathData.lean/14-levelIndex-and-1-more.md#frag-d20fb086) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a) · `src/New/UpperBound/Objects/Rows.lean`
@@ -67,8 +69,10 @@ content_hash: 526a98e6e4d4
 - [`card_GL_levelModulus`](../../../UpperBound/Objects/AuxiliaryPair.lean/58-card_GL_levelModulus.md#frag-444c0276) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`transposedChain_self`](../PathData.lean/23-transposedChain_of_lt-and-1-more.md#frag-7df6a251) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`integral_transposedChain_mul_weightedChain`](06-integral_transposedChain_mul_weightedChain.md#frag-2fd8c6aa)
+- [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_isPathDatum_integral_eq`](15-exists_isPathDatum_integral_eq.md#frag-f058c4fa)
 <!-- /frag:links -->
 
 <a id="frag-5ba8c848"></a>
@@ -94,7 +98,7 @@ lemma IsFlatRestriction.integral_lowerChainUpTo {g : GInf D.E (D.gridSigns true 
       diagonalPeriodForm ϑ zero_le g (transposedChain ϑ false 0 y')
         (D.transposedChain 1 true 0 φ) := by
 ```
-<sub>`frag:5ba8c848` · L394–406 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e), [`gridLevelForms`](../PathData.lean/14-levelIndex-and-1-more.md#frag-d20fb086), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`IsFlatRestriction`](11-IsFlatRestriction.md#frag-4fe4c903), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) +4 more</sub>
+<sub>`frag:5ba8c848` · L394–406 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e), [`gridLevelForms`](../PathData.lean/14-levelIndex-and-1-more.md#frag-d20fb086), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -141,7 +145,7 @@ TODO(agent): one line saying what this block is.
   simpa [transposedChain_self, h_chain] using!
     D.integral_transposedChain_mul_weightedChain false ϑ le_rfl (r φ).1 y'
 ```
-<sub>`frag:39c6ca14` · L408–434 · uses [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8), [`transposedChain`](../PathData.lean/22-transposedChain.md#frag-3664d12a), [`gridSpace`](../PathData.lean/09-gridSpace.md#frag-0b41185d), [`gridKernel`](../PathData.lean/10-gridKernel-and-2-more.md#frag-511795e9), [`conjForm`](../../../../Lib/Weil/Lift.lean/26-formLift-and-2-more.md#frag-cb00a0d0), [`isConjKernelPair_gridKernel`](../PathData.lean/15-isConjKernelPair_gridKernel.md#frag-b9420410), [`levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`levelY`](../../../UpperBound/Objects/Rows.lean/21-levelY.md#frag-3dee62af) +16 more</sub>
+<sub>`frag:39c6ca14` · L408–434 · uses [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`transposedChain`](../PathData.lean/22-transposedChain.md#frag-3664d12a), [`gridSpace`](../PathData.lean/09-gridSpace.md#frag-0b41185d), [`gridKernel`](../PathData.lean/10-gridKernel-and-2-more.md#frag-511795e9), [`conjForm`](../../../../Lib/Weil/Lift.lean/26-formLift-and-2-more.md#frag-cb00a0d0), [`isConjKernelPair_gridKernel`](../PathData.lean/15-isConjKernelPair_gridKernel.md#frag-b9420410) +19 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

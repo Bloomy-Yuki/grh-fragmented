@@ -40,12 +40,14 @@ content_hash: 282edb314e9b
 - [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) · `src/Lib/ClassField/Places/Ideles.lean`
+- [`locIdele`, `principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`finiteIndex_idele_subgroup_of_isOpen`](../../Places/Ideles.lean/16-finiteIndex_idele_subgroup_of_isOpen.md#frag-f5ba8211) · `src/Lib/ClassField/Places/Ideles.lean`
+- [`IsTotallyPositive`](../../Places/Ideles.lean/09-IsTotallyPositive.md#frag-77c50120) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`HasPrimeDensity.sum`](../../HeckeL/EulerProduct.lean/18-HasPrimeDensity.sum.md#frag-c563dbe2) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`hasPrimeDensity_addChar_uniformizer_of_adeleNorm_mem`](13-hasPrimeDensity_addChar_uniformizer_of_adeleNorm_mem.md#frag-96b20d10)
 - [`hasPrimeDensity_const`](../../HeckeL/EulerProduct.lean/20-hasPrimeDensity_const.md#frag-54fe3e4f) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
+- [`HasPrimeDensity.re_le_re`](../../HeckeL/EulerProduct.lean/19-HasPrimeDensity.re_le_re.md#frag-8c91f493) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 
 **Used by:**
 - [`New.second_inequality`](16-New.second_inequality.md#frag-319674ad)
@@ -98,7 +100,7 @@ TODO(agent): one line saying what this block is.
       (hasPrimeDensity_const 0) (h_not.mono ?_)).not_gt (by simp)
   simp +contextual [← map_add_eq_mul, sum_apply_eq_ite, neg_add_eq_sub, eq_iff_div_mem, sub_eq_zero]
 ```
-<sub>`frag:224285cf` · L354–362 · uses [`finiteIndex_idele_subgroup_of_isOpen`](../../Places/Ideles.lean/16-finiteIndex_idele_subgroup_of_isOpen.md#frag-f5ba8211), [`HasPrimeDensity.sum`](../../HeckeL/EulerProduct.lean/18-HasPrimeDensity.sum.md#frag-c563dbe2), [`hasPrimeDensity_addChar_uniformizer_of_adeleNorm_mem`](13-hasPrimeDensity_addChar_uniformizer_of_adeleNorm_mem.md#frag-96b20d10), [`hasPrimeDensity_const`](../../HeckeL/EulerProduct.lean/20-hasPrimeDensity_const.md#frag-54fe3e4f)</sub>
+<sub>`frag:224285cf` · L354–362 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finiteIndex_idele_subgroup_of_isOpen`](../../Places/Ideles.lean/16-finiteIndex_idele_subgroup_of_isOpen.md#frag-f5ba8211), [`IsTotallyPositive`](../../Places/Ideles.lean/09-IsTotallyPositive.md#frag-77c50120), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`HasPrimeDensity.sum`](../../HeckeL/EulerProduct.lean/18-HasPrimeDensity.sum.md#frag-c563dbe2), [`hasPrimeDensity_addChar_uniformizer_of_adeleNorm_mem`](13-hasPrimeDensity_addChar_uniformizer_of_adeleNorm_mem.md#frag-96b20d10), [`hasPrimeDensity_const`](../../HeckeL/EulerProduct.lean/20-hasPrimeDensity_const.md#frag-54fe3e4f), [`HasPrimeDensity.re_le_re`](../../HeckeL/EulerProduct.lean/19-HasPrimeDensity.re_le_re.md#frag-8c91f493)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

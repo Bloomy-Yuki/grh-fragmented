@@ -37,6 +37,8 @@ content_hash: 0d4257116f27
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`principalForms`](../Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a) · `src/New/UpperBound/Objects/Rows.lean`
 - [`spaceY`](../Rows.lean/14-spaceY.md#frag-48fc5aa2) · `src/New/UpperBound/Objects/Rows.lean`
 - [`lowerChain`, `lastLevel`](14-lastLevel-and-2-more.md#frag-53848d34)
@@ -47,6 +49,7 @@ content_hash: 0d4257116f27
 - [`levelOf.reduction`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/20-levelOf.reduction.md#frag-8de71884) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`levelPlaces`](../Rows.lean/05-levelPlaces.md#frag-13404849) · `src/New/UpperBound/Objects/Rows.lean`
 - [`lastResidueLevel`](11-lastResidueLevel.md#frag-3da28ce9)
+- [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`mem_levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-e1002804) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`mem_levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-0f091f93) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`LevelReductionsY`, `chainTamePart`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-4acf30de) · `src/New/UpperBound/Objects/Rows.lean`
@@ -83,7 +86,7 @@ lemma lowerChain_mem_levelSpace (ϑ : D.TameChar) (y : D.principalForms (D.space
       ((lastLevelChar ϑ).comp (levelOf.reduction (D.levelPlaces ϑ).placeAt
         (lastResidueLevel ϑ))) := by
 ```
-<sub>`frag:edafc02b` · L397–407 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`principalForms`](../Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../Rows.lean/14-spaceY.md#frag-48fc5aa2), [`lowerChain`](14-lastLevel-and-2-more.md#frag-53848d34), [`levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`columnsY`](../Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d), [`lastEntry`](../Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d) +5 more</sub>
+<sub>`frag:edafc02b` · L397–407 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`principalForms`](../Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../Rows.lean/14-spaceY.md#frag-48fc5aa2), [`lowerChain`](14-lastLevel-and-2-more.md#frag-53848d34), [`levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +129,7 @@ TODO(agent): one line saying what this block is.
   rw [← h_scalar, map_one, Module.End.one_apply]
   rfl
 ```
-<sub>`frag:68d267a3` · L409–431 · uses [`mem_levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-e1002804), [`mem_levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-0f091f93), [`LevelReductionsY`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-4acf30de), [`stdLevel.reduceFamily`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`levelPlaces`](../Rows.lean/05-levelPlaces.md#frag-13404849), [`New.blockNumber`](02-New.blockNumber.md#frag-2191d953), [`mem_parabolic_of_mem_lastResidueLevel`](13-mem_parabolic_of_mem_lastResidueLevel.md#frag-869fd1fe), [`BlockIndex.firstBlock`](../LabelsAndIndexTypes.lean/12-BlockIndex-and-1-more.md#frag-dce902ff) +5 more</sub>
+<sub>`frag:68d267a3` · L409–431 · uses [`mem_levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-e1002804), [`mem_levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-0f091f93), [`LevelReductionsY`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-4acf30de), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`stdLevel.reduceFamily`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`levelPlaces`](../Rows.lean/05-levelPlaces.md#frag-13404849), [`New.blockNumber`](02-New.blockNumber.md#frag-2191d953) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

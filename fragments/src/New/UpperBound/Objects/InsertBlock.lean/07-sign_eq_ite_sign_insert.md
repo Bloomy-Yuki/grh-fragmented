@@ -36,6 +36,7 @@ content_hash: 6f99941c2f22
 **Source:** [`src/New/UpperBound/Objects/InsertBlock.lean` L140–149](../../../../../../src/New/UpperBound/Objects/InsertBlock.lean#L140-L149) · **File overview:** [InsertBlock.lean](README.md)
 
 **Depends on:**
+- [`CentreSystem`](02-CentreSystem.md#frag-9f0f3b5f)
 - [`sign`, `CountsFor`](03-block-and-6-more.md#frag-fc7c0408)
 
 **Used by:**
@@ -63,7 +64,7 @@ lemma sign_eq_ite_sign_insert (hc : c ∈ X.centres) (hcB : c ∉ B) :
   · rw [card_insert_of_notMem (by simp), pow_succ, mul_neg_one]
   · rfl
 ```
-<sub>`frag:d16d6642` · L140–149 · uses [`sign`](03-block-and-6-more.md#frag-fc7c0408), [`CountsFor`](03-block-and-6-more.md#frag-a5ca7bcc)</sub>
+<sub>`frag:d16d6642` · L140–149 · uses [`CentreSystem`](02-CentreSystem.md#frag-9f0f3b5f), [`sign`](03-block-and-6-more.md#frag-fc7c0408), [`CountsFor`](03-block-and-6-more.md#frag-a5ca7bcc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

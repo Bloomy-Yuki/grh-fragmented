@@ -36,8 +36,11 @@ content_hash: 2c83264e111d
 **Source:** [`src/New/Spanning/Frames/QuadricPlancherel.lean` L116–126](../../../../../../src/New/Spanning/Frames/QuadricPlancherel.lean#L116-L126) · **File overview:** [QuadricPlancherel.lean](README.md)
 
 **Depends on:**
-- [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.n`, `Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FloorMassLe`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-a0d142b8) · `src/New/Spanning/Frames/Correlations.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
 - [`FreeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c) · `src/New/Spanning/Frames/Levels.lean`
 - [`floorMassLe_of_chart`](02-floorMassLe_of_chart.md#frag-75dbe7d7)
 - [`volume_coordinateBox`](../../../../Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean/03-volume_coordinateBox.md#frag-9ac3cd06) · `src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`
@@ -45,6 +48,7 @@ content_hash: 2c83264e111d
 
 **Used by:**
 - [`Gauge.isPairingKernel_frameCorrelation`](../Densities.lean/16-Gauge.isPairingKernel_frameCorrelation.md#frag-f08aa4dc) · `src/New/Spanning/Frames/Densities.lean`
+- [`floorMassLe`](../RealShells.lean/16-floorMassLe.md#frag-72755e0e) · `src/New/Spanning/Frames/RealShells.lean`
 <!-- /frag:links -->
 
 <a id="frag-b1fcbe72"></a>
@@ -68,7 +72,7 @@ lemma floorMassLe_one (b : Fin 𝔰.n) :
     (setLIntegral_one _).le.trans (volume_coordinateBox F.FreeIndex (Γ.ofSize 11)).le
   exact setLIntegral_orthonormalPart_le (φ := 1) (.inr rfl) h_vol measurable_one
 ```
-<sub>`frag:b1fcbe72` · L116–126 · uses [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`FloorMassLe`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-a0d142b8), [`FreeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c), [`floorMassLe_of_chart`](02-floorMassLe_of_chart.md#frag-75dbe7d7), [`volume_coordinateBox`](../../../../Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean/03-volume_coordinateBox.md#frag-9ac3cd06), [`setLIntegral_orthonormalPart_le`](../QuadricVolumes.lean/07-setLIntegral_orthonormalPart_le.md#frag-098c089a)</sub>
+<sub>`frag:b1fcbe72` · L116–126 · uses [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FloorMassLe`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-a0d142b8), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`FreeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c), [`floorMassLe_of_chart`](02-floorMassLe_of_chart.md#frag-75dbe7d7) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 67f35dec9a78
 
 **Depends on:**
 - [`levelGroup`](../../../UpperBound/Objects/AuxiliaryPair.lean/10-levelGroup.md#frag-3a7ec2bd) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelTranslate`](55-levelTranslate.md#frag-7fa5f76f)
 - [`levelChar`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-d8355916) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
@@ -60,7 +61,7 @@ content_hash: 67f35dec9a78
 lemma levelTranslate_apply (h : O.levelGroup) (Ψ : (n × r → 𝔸f E) → ℂ) (x : n × r → 𝔸f E) :
     O.levelTranslate h Ψ x = star (O.levelChar h) * Ψ (leftMul E r n h.val⁻¹ x) := rfl
 ```
-<sub>`frag:8e26fb7d` · L981–982 · uses [`levelGroup`](../../../UpperBound/Objects/AuxiliaryPair.lean/10-levelGroup.md#frag-3a7ec2bd), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`levelTranslate`](55-levelTranslate.md#frag-7fa5f76f), [`levelChar`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-d8355916), [`leftMul`](38-leftMul.md#frag-ca7dbe2d)</sub>
+<sub>`frag:8e26fb7d` · L981–982 · uses [`levelGroup`](../../../UpperBound/Objects/AuxiliaryPair.lean/10-levelGroup.md#frag-3a7ec2bd), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`levelTranslate`](55-levelTranslate.md#frag-7fa5f76f), [`levelChar`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-d8355916), [`leftMul`](38-leftMul.md#frag-ca7dbe2d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

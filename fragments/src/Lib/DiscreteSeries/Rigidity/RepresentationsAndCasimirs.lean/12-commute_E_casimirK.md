@@ -37,6 +37,7 @@ content_hash: 3375bb8c4840
 
 **Depends on:**
 - [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)
+- [`GlModule`](02-GlModule.md#frag-00f53042)
 - [`GlModule.casimirK`](07-GlModule.casimirK.md#frag-f7fc4d91)
 - [`GlModule.casimir`](06-IsDerivedAction-and-5-more.md#frag-5cb3b0f0)
 - [`commute_E_sum_E_mul_mul_E`](11-commute_E_sum_E_mul_mul_E.md#frag-0c1c5bbf)
@@ -60,7 +61,7 @@ theorem commute_E_casimirK (hab : ε a = ε b) : Commute (ρ.E a b) (ρ.casimirK
   simpa [casimir, sum_filter, one_apply] using
     ρ.commute_E_sum_E_mul_mul_E (fun s t ↦ if s = t then (1 : ℂ) else 0) hab (Commute.one_right _)
 ```
-<sub>`frag:c5c5a206` · L269–272 · uses [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`GlModule.casimirK`](07-GlModule.casimirK.md#frag-f7fc4d91), [`GlModule.casimir`](06-IsDerivedAction-and-5-more.md#frag-5cb3b0f0), [`commute_E_sum_E_mul_mul_E`](11-commute_E_sum_E_mul_mul_E.md#frag-0c1c5bbf)</sub>
+<sub>`frag:c5c5a206` · L269–272 · uses [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`GlModule`](02-GlModule.md#frag-00f53042), [`GlModule.casimirK`](07-GlModule.casimirK.md#frag-f7fc4d91), [`GlModule.casimir`](06-IsDerivedAction-and-5-more.md#frag-5cb3b0f0), [`commute_E_sum_E_mul_mul_E`](11-commute_E_sum_E_mul_mul_E.md#frag-0c1c5bbf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

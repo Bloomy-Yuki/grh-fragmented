@@ -37,9 +37,12 @@ content_hash: 1f808a885c54
 
 **Depends on:**
 - [`ϱ`, `Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af) · `src/New/UpperBound/Objects/Rows.lean`
+- [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`New.Seesaw.IsAdmissibleCombination`](../AdmissibleCombinations.lean/23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`localLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -87,7 +90,7 @@ end New.Data
 
 end
 ```
-<sub>`frag:f18aff2d` · L379–403 · uses [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af), [`New.Seesaw.IsAdmissibleCombination`](../AdmissibleCombinations.lean/23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f), [`localLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +5 more</sub>
+<sub>`frag:f18aff2d` · L379–403 · uses [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

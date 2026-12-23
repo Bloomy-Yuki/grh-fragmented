@@ -37,6 +37,8 @@ content_hash: d6674d84f93d
 
 **Depends on:**
 - [`GluingClasses`](08-GluingClasses.md#frag-6c58808c)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`ϱ`, `X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
@@ -65,7 +67,7 @@ open scoped Classical in
 `X_{2i+1}` and place `w ∣ π`. There are at most `N ^ (f m n_m / 2)` of them. -/
 lemma card_gluingClasses_le : Fintype.card D.GluingClasses ≤ D.N ^ (D.f * D.m * D.n D.m / 2) := by
 ```
-<sub>`frag:7c36fde9` · L213–216 · uses [`GluingClasses`](08-GluingClasses.md#frag-6c58808c), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610)</sub>
+<sub>`frag:7c36fde9` · L213–216 · uses [`GluingClasses`](08-GluingClasses.md#frag-6c58808c), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +105,7 @@ TODO(agent): one line saying what this block is.
     _ = D.N ^ (D.f * D.m * D.n D.m / 2) := by
       rw [h_exponent, Nat.mul_div_cancel _ two_pos, ← pow_mul]
 ```
-<sub>`frag:6d4b4ce2` · L218–235 · uses [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`m_eq_two_mul_varrho_add_two`](../../Objects/Columns.lean/47-m_eq_two_mul_varrho_add_two.md#frag-52959a74), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`piNPlaces`](../../Objects/Columns.lean/28-piNPlaces.md#frag-83b44058), [`card_piNPlaces`](../../Objects/Columns.lean/31-card_piNPlaces.md#frag-b255f9e2), [`card_X`](../../Objects/Columns.lean/35-card_X-and-2-more.md#frag-d0312750) +2 more</sub>
+<sub>`frag:6d4b4ce2` · L218–235 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`m_eq_two_mul_varrho_add_two`](../../Objects/Columns.lean/47-m_eq_two_mul_varrho_add_two.md#frag-52959a74), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`piNPlaces`](../../Objects/Columns.lean/28-piNPlaces.md#frag-83b44058) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

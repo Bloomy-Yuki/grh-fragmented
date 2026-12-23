@@ -58,6 +58,7 @@ content_hash: 80283dc00cc7
 - [`galoisLift`](../StickelbergerSystems.lean/07-galoisLift.md#frag-cb25a03f) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
 - [`groupRingEval_sum_single`](../StickelbergerSystems.lean/10-map_groupRingEval-and-1-more.md#frag-76b6ecd9) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
 - [`toAutChar_one_and_toTwist_one_and_Q_one`](../../../Determinant/Twist/FitTwists.lean/02-Twist.toAutChar_one-and-3-more.md#frag-c31547c7) · `src/New/Determinant/Twist/FitTwists.lean`
+- [`_root_.New.IsFromU1.apply_galoisLift`](../StickelbergerSystems.lean/08-_root_.New.IsFromU1.apply_galoisLift.md#frag-5ded41b1) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
 - [`invAvatar_eq_of_artinMap_eq`](../ClassSums.lean/14-invAvatar_eq_of_artinMap_eq.md#frag-8f14953e) · `src/New/Congruences/Selmer/ClassSums.lean`
 
 **Used by:**
@@ -150,7 +151,7 @@ TODO(agent): one line saying what this block is.
     rw [hΘ I hI, h_sum I hI _ rfl]
     simp only [map_sum, map_mul, h_char]
 ```
-<sub>`frag:eced120c` · L209–245 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsAuxiliary`](../AuxiliaryPrimes.lean/04-IsAuxiliary.md#frag-6107d4fa), [`badPlaces`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-1ec77384), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`integralAway`](../../../UpperBound/Seesaw/AdmissibleCombinations.lean/04-integralAway.md#frag-8afa2ddf), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) +15 more</sub>
+<sub>`frag:eced120c` · L209–245 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsAuxiliary`](../AuxiliaryPrimes.lean/04-IsAuxiliary.md#frag-6107d4fa), [`badPlaces`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-1ec77384), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`integralAway`](../../../UpperBound/Seesaw/AdmissibleCombinations.lean/04-integralAway.md#frag-8afa2ddf), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

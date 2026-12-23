@@ -53,6 +53,7 @@ content_hash: 3a0874c6ab21
 - [`norm_pow_sub_conj_partner_le`](07-norm_pow_sub_conj_partner_le.md#frag-ea4a12de)
 - [`piPrimeInt_dvd_natCast`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/22-piPrimeInt_dvd_natCast.md#frag-dddf7962) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`isUnit_integer_iff_norm_eq_one`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/05-map_pderiv-and-1-more.md#frag-11fe5770) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
+- [`_root_.Nat.Coprime.norm_natCast_eq_one`](../../../../Lib/General/Algebra/AdicCompletion.lean/09-_root_.Nat.Coprime.norm_natCast_eq_one.md#frag-21241522) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
 - [`dvd_pow_sub_sum_partner`](09-dvd_pow_sub_sum_partner.md#frag-c02fb93e)
@@ -118,7 +119,7 @@ TODO(agent): one line saying what this block is.
     exact h_int.sub (h_fermat.mul_right b)
   exact (piPrimeInt_dvd_iff (x := a ^ p ^ e - b)).1 (h_unit.dvd_mul_left.1 h_mul)
 ```
-<sub>`frag:8cd050b3` · L198–218 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`IsIntegralAbove.exists_mul_eq`](../Resolution.lean/05-IsIntegralAbove.exists_mul_eq.md#frag-459371a7), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`IsIntegralAbove.norm_conj_le_one`](../Resolution.lean/06-IsIntegralAbove.norm_le_one-and-1-more.md#frag-e2ef00ef), [`partner`](05-partner.md#frag-76920a7d), [`IsIntegralAbove.norm_le_one`](../Resolution.lean/06-IsIntegralAbove.norm_le_one-and-1-more.md#frag-abc1d984), [`piPrimeInt`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/20-piPrimeInt.md#frag-fdc0cb97) +6 more</sub>
+<sub>`frag:8cd050b3` · L198–218 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`IsIntegralAbove.exists_mul_eq`](../Resolution.lean/05-IsIntegralAbove.exists_mul_eq.md#frag-459371a7), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`IsIntegralAbove.norm_conj_le_one`](../Resolution.lean/06-IsIntegralAbove.norm_le_one-and-1-more.md#frag-e2ef00ef), [`partner`](05-partner.md#frag-76920a7d), [`IsIntegralAbove.norm_le_one`](../Resolution.lean/06-IsIntegralAbove.norm_le_one-and-1-more.md#frag-abc1d984), [`piPrimeInt`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/20-piPrimeInt.md#frag-fdc0cb97) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

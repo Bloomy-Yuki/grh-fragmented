@@ -48,6 +48,7 @@ content_hash: 2c4331f224a8
 - [`SplitTameChar.readsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/12-SplitTameChar.readsAt.md#frag-1d478c15) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`G.det`, `G.onHom`](../../../Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`homSigns`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`vacElem`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`schrodingerOp_vacElem_of_isEmpty`](10-schrodingerOp_vacElem_of_isEmpty.md#frag-0a7ed2e9)
 - [`projReal_eq_self_of_mem_finitePart`](../../../Weil/Construction/VacuumProjections.lean/50-projReal_eq_self_of_mem_finitePart.md#frag-07eff353) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`vacElem_mem_finitePart`](../../../Weil/Construction/VacuumProjections.lean/46-vacElem_mem_finitePart.md#frag-5e037009) · `src/Lib/Weil/Construction/VacuumProjections.lean`
@@ -105,7 +106,7 @@ TODO(agent): one line saying what this block is.
     theta_vacElem_of_isEmpty H]
   simp
 ```
-<sub>`frag:3ae4e2a7` · L279–287 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`homSigns`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`localDatum`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-45a8b9cc), [`vacVector`](../../../Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e), [`SplitTameChar.readsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/12-SplitTameChar.readsAt.md#frag-1d478c15), [`schrodingerOp_vacElem_of_isEmpty`](10-schrodingerOp_vacElem_of_isEmpty.md#frag-0a7ed2e9), [`projReal_eq_self_of_mem_finitePart`](../../../Weil/Construction/VacuumProjections.lean/50-projReal_eq_self_of_mem_finitePart.md#frag-07eff353) +5 more</sub>
+<sub>`frag:3ae4e2a7` · L279–287 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`homSigns`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`localDatum`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-45a8b9cc), [`vacVector`](../../../Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e), [`SplitTameChar.readsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/12-SplitTameChar.readsAt.md#frag-1d478c15), [`vacElem`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`schrodingerOp_vacElem_of_isEmpty`](10-schrodingerOp_vacElem_of_isEmpty.md#frag-0a7ed2e9) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

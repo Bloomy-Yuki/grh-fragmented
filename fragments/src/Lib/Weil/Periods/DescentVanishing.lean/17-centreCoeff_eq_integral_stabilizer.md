@@ -38,10 +38,16 @@ content_hash: 75ca8bdf103f
 
 **Depends on:**
 - [`HasIntegrableTerms`, `thetaTerm`](../../DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-1a76f42d) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
-- [`Γ`, `ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Γ`, `ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`centreCoeff`](../../../Adelic/Witt/IwasawaDecomposition.lean/18-centreCoeff.md#frag-63156215) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
+- [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`pairTheta`](../../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`_root_.New.Space.ratStabilizer`](07-_root_.New.Space.ratStabilizer.md#frag-6a25fedd)
@@ -50,6 +56,7 @@ content_hash: 75ca8bdf103f
 - [`centreCoeff_eq_integral_ratStabilizer`](16-centreCoeff_eq_integral_ratStabilizer.md#frag-8657521b)
 
 **Used by:**
+- [`DescentsVanish.integral_frameChar_eq_zero`](34-DescentsVanish.integral_frameChar_eq_zero.md#frag-39981acf)
 - [`exists_centreCoeff_eq_mul_of_isPeriodIdentity`](../../../../New/Determinant/Exchange/LargeTriple.lean/35-exists_centreCoeff_eq_mul_of_isPeriodIdentity.md#frag-dfba0cd9) · `src/New/Determinant/Exchange/LargeTriple.lean`
 <!-- /frag:links -->
 
@@ -83,7 +90,7 @@ lemma centreCoeff_eq_integral_stabilizer (h_int : D.HasIntegrableTerms V a b f g
 
 end New.Space.Splitting
 ```
-<sub>`frag:7dfb4ab8` · L333–352 · uses [`HasIntegrableTerms`](../../DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-1a76f42d), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`thetaTerm`](../../DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-cc943f5b), [`centreCoeff`](../../../Adelic/Witt/IwasawaDecomposition.lean/18-centreCoeff.md#frag-63156215), [`pairTheta`](../../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0) +5 more</sub>
+<sub>`frag:7dfb4ab8` · L333–352 · uses [`HasIntegrableTerms`](../../DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-1a76f42d), [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,13 +38,18 @@ content_hash: e46529bf7f44
 
 **Depends on:**
 - [`IsAdapted`](../IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`fockSpace`, `fockInner`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`𝒮`, `vacElem`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`integrated`, `projReal`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`zeroTerm`](../ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`slice_zero`](../ZeroTerm.lean/07-slice_zero-and-5-more.md#frag-5674b44c) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`vacuumFn`](../../Construction/WeilData.lean/06-vacuumFn.md#frag-8520e30c) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`slice_vacElem_eq_vacuumFactor_smul`](04-slice_vacElem_eq_vacuumFactor_smul.md#frag-45e2c787)
+- [`eq_zero_of_modelInner_self`](../../Construction/HeisenbergModel.lean/28-eq_zero_of_modelInner_self.md#frag-d78efad7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`dataInner_integrated`](../RealTheta.lean/03-dataInner_integrated.md#frag-b54fe6cf) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 
 **Used by:**
@@ -73,7 +78,7 @@ lemma eq_of_integrated_zeroTerm_eq (hD : D.IsAdapted 1 t) {v u : fockSpace (real
       V₀.integrated u (D.zeroTerm (V.projReal f))) :
     v = u := by
 ```
-<sub>`frag:3adf951e` · L97–103 · uses [`IsAdapted`](../IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`fockSpace`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`integrated`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819), [`zeroTerm`](../ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24), [`projReal`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-b046fec5)</sub>
+<sub>`frag:3adf951e` · L97–103 · uses [`IsAdapted`](../IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`fockSpace`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`integrated`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +107,7 @@ TODO(agent): one line saying what this block is.
   simpa [h_kill, -map_sub] using
     (V₀.dataInner_integrated (v - u) (v - u) V₀.vacElem V₀.vacElem).symm
 ```
-<sub>`frag:4c884f40` · L105–113 · uses [`zeroTerm`](../ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24), [`vacElem`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`vacuumFn`](../../Construction/WeilData.lean/06-vacuumFn.md#frag-8520e30c), [`slice_vacElem_eq_vacuumFactor_smul`](04-slice_vacElem_eq_vacuumFactor_smul.md#frag-45e2c787), [`integrated`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819), [`fockInner`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46), [`dataInner_integrated`](../RealTheta.lean/03-dataInner_integrated.md#frag-b54fe6cf)</sub>
+<sub>`frag:4c884f40` · L105–113 · uses [`zeroTerm`](../ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`vacElem`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`slice_zero`](../ZeroTerm.lean/07-slice_zero-and-5-more.md#frag-5674b44c), [`vacuumFn`](../../Construction/WeilData.lean/06-vacuumFn.md#frag-8520e30c), [`slice_vacElem_eq_vacuumFactor_smul`](04-slice_vacElem_eq_vacuumFactor_smul.md#frag-45e2c787), [`integrated`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: a9890a6abbb8
 
 **Depends on:**
 - [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HodgeTest.hom_ext`](17-HodgeTest.hom_ext.md#frag-022e9c53)
 - [`HodgeTest.comp_snd_apply`](07-HodgeTest.id_fst-and-3-more.md#frag-88c8c879)
 
@@ -74,7 +75,7 @@ def HodgeTest.scaleModule (F : HodgeTest k ⥤ C) : F ⟶ F :=
       𝟭 (HodgeTest k) ⟶ 𝟭 (HodgeTest k))
     F
 ```
-<sub>`frag:9f3f719e` · L280–292 · uses [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`HodgeTest.hom_ext`](17-HodgeTest.hom_ext.md#frag-022e9c53), [`HodgeTest.comp_snd_apply`](07-HodgeTest.id_fst-and-3-more.md#frag-88c8c879)</sub>
+<sub>`frag:9f3f719e` · L280–292 · uses [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HodgeTest.hom_ext`](17-HodgeTest.hom_ext.md#frag-022e9c53), [`HodgeTest.comp_snd_apply`](07-HodgeTest.id_fst-and-3-more.md#frag-88c8c879)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

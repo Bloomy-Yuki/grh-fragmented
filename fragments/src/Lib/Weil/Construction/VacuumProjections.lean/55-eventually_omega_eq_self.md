@@ -36,9 +36,10 @@ content_hash: 7dc7b60d54e2
 **Source:** [`src/Lib/Weil/Construction/VacuumProjections.lean` L1039–1077](../../../../../../src/Lib/Weil/Construction/VacuumProjections.lean#L1039-L1077) · **File overview:** [VacuumProjections.lean](README.md)
 
 **Depends on:**
+- [`𝒮`, `ω`, `ϱ`, `finVec`, `vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finitePart`](45-finitePart.md#frag-ed11d073)
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`ω`, `ϱ`, `finVec`, `vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isLocallyConstant_rho_finVec`](51-isLocallyConstant_rho_finVec.md#frag-02bb59de)
 - [`vacElem_mem_finitePart`](46-vacElem_mem_finitePart.md#frag-5e037009)
@@ -69,7 +70,7 @@ neighbourhood of 1 in the finite adelic unitary group. -/
 lemma eventually_omega_eq_self (hf : f ∈ V.finitePart) :
     ∀ᶠ k : Gf E n in nhds 1, V.ω (1, k) f = f := by
 ```
-<sub>`frag:87acf597` · L1039–1042 · uses [`finitePart`](45-finitePart.md#frag-ed11d073), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e)</sub>
+<sub>`frag:87acf597` · L1039–1042 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`finitePart`](45-finitePart.md#frag-ed11d073), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +111,7 @@ TODO(agent): one line saying what this block is.
     rw [omega_finHeisenbergOp, h_vac]
     simp [finHeisenbergOp, semichar, star_mulVec_dotProduct_mulVec, hk_z]
 ```
-<sub>`frag:e23beb3f` · L1044–1064 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`isLocallyConstant_rho_finVec`](51-isLocallyConstant_rho_finVec.md#frag-02bb59de), [`vacElem_mem_finitePart`](46-vacElem_mem_finitePart.md#frag-5e037009), [`isOpen_stdLevel`](../../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7ff2595c) +9 more</sub>
+<sub>`frag:e23beb3f` · L1044–1064 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`isLocallyConstant_rho_finVec`](51-isLocallyConstant_rho_finVec.md#frag-02bb59de), [`vacElem_mem_finitePart`](46-vacElem_mem_finitePart.md#frag-5e037009) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

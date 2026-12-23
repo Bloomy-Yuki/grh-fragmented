@@ -36,11 +36,13 @@ content_hash: 3e70ec9d0833
 **Source:** [`src/Lib/Weil/Construction/AdelicRepresentation.lean` L1139–1146](../../../../../../src/Lib/Weil/Construction/AdelicRepresentation.lean#L1139-L1146) · **File overview:** [AdelicRepresentation.lean](README.md)
 
 **Depends on:**
-- [`dataInner`](12-S-and-9-more.md#frag-9e32be34)
+- [`dataInner`, `𝒮`](12-S-and-9-more.md#frag-9e32be34)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`ratVectors`](21-ratVectors.md#frag-7be325d9)
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isThetaFunctional_rawTheta`](44-isThetaFunctional_rawTheta.md#frag-26cc048f)
+- [`quotMean_eq_mul_modelInner`](30-quotMean_eq_mul_modelInner.md#frag-9e7d3c45)
 
 **Used by:**
 - [`zeroTerm_graphSplitting`](../../../SiegelWeil/RallisInner/Doubling.lean/11-zeroTerm_graphSplitting.md#frag-45800bc5) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
@@ -65,7 +67,7 @@ lemma dataInner_eq_quotMean :
   obtain ⟨h_inv, h_mean⟩ := V.isThetaFunctional_rawTheta
   exact ((h_inv.quotMean_eq_mul_modelInner h_inv h_mean f f').trans (one_mul _)).symm
 ```
-<sub>`frag:a8420375` · L1139–1146 · uses [`dataInner`](12-S-and-9-more.md#frag-9e32be34), [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`ratVectors`](21-ratVectors.md#frag-7be325d9), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`isThetaFunctional_rawTheta`](44-isThetaFunctional_rawTheta.md#frag-26cc048f)</sub>
+<sub>`frag:a8420375` · L1139–1146 · uses [`dataInner`](12-S-and-9-more.md#frag-9e32be34), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](12-S-and-9-more.md#frag-e09bc767), [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`ratVectors`](21-ratVectors.md#frag-7be325d9), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`isThetaFunctional_rawTheta`](44-isThetaFunctional_rawTheta.md#frag-26cc048f), [`quotMean_eq_mul_modelInner`](30-quotMean_eq_mul_modelInner.md#frag-9e7d3c45)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

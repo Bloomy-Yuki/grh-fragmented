@@ -39,12 +39,15 @@ content_hash: a46ce5e0dfc6
 **Depends on:**
 - [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`last`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-30a3e58d) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`EdgeTuple`, `tuplesOn`, `NodeFamily`, `IsAdmissibleFamily`, `tupleAction` …](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`lastPathLevel`](24-lastPathLevel.md#frag-38fec8f9)
 - [`U.block`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-5aa2980e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`gridDiagEquiv`](../../../UpperBound/Objects/Parameters.lean/15-gridDiagEquiv.md#frag-ca8d00d5) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`New.TensorChain`, `pure`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-3f6c5cae) · `src/Lib/General/LinearAlgebra/TensorChains.lean`
 - [`LastPathFiniteDatum`, `LastPathVector`](14-LastPathVector-and-3-more.md#frag-f430748d)
-- [`tuplesOn`, `NodeFamily`, `IsAdmissibleFamily`, `EdgeTuple`, `tupleAction` …](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-7e697bf2) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`lastPathPairing`](16-lastPathPairing.md#frag-f54ddd82)
 - [`lastPathKernel`, `lastPathEdgeDatum`](27-lastPathKernel-and-4-more.md#frag-b43f6e87)
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -95,7 +98,7 @@ lemma IsPathDatum.sum_lastPathPairing_omega_invariant
       ∑ S ∈ tuplesOn ϑ (TwoGridPath.last D.m).edges, Ψ S * D.lastPathPairing
         (β (pure (lastPathEdgeDatum S false) D.m)) (β' (pure (lastPathEdgeDatum S true) D.m)) := by
 ```
-<sub>`frag:cb2535f2` · L788–805 · uses [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71), [`last`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-30a3e58d), [`lastPathLevel`](24-lastPathLevel.md#frag-38fec8f9), [`U.block`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-5aa2980e), [`gridDiagEquiv`](../../../UpperBound/Objects/Parameters.lean/15-gridDiagEquiv.md#frag-ca8d00d5), [`New.TensorChain`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-3f6c5cae), [`LastPathFiniteDatum`](14-LastPathVector-and-3-more.md#frag-f430748d), [`LastPathVector`](14-LastPathVector-and-3-more.md#frag-75770549) +5 more</sub>
+<sub>`frag:cb2535f2` · L788–805 · uses [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71), [`last`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-30a3e58d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`lastPathLevel`](24-lastPathLevel.md#frag-38fec8f9), [`U.block`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-5aa2980e) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -150,7 +153,7 @@ TODO(agent): one line saying what this block is.
     LinearMap.smul_apply, smul_eq_mul]
   ring
 ```
-<sub>`frag:01d0f733` · L807–841 · uses [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`nodeLevel`](../PathData.lean/13-nodeLevel.md#frag-6f8103f8), [`NodeFamily`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e6a71a7f), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31) +16 more</sub>
+<sub>`frag:01d0f733` · L807–841 · uses [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`nodeLevel`](../PathData.lean/13-nodeLevel.md#frag-6f8103f8) +19 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

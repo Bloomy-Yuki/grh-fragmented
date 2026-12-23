@@ -40,6 +40,7 @@ content_hash: 87e925ac1c5f
 - [`labelChar`](../../Green/TauFunctions.lean/07-labelChar.md#frag-98ba994b) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`galActionGL`](../CosetDescent.lean/02-galActionGL-and-5-more.md#frag-2147a41a) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`evalGL_labelChar_map`](12-evalGL_labelChar_map.md#frag-9d195f75)
+- [`Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 
 **Used by:**
 - [`lift_labelChar_of_not_isRoot_one`](19-lift_labelChar_of_not_isRoot_one.md#frag-6a78e718)
@@ -65,7 +66,7 @@ private lemma labelChar_map_evalGL_galActionGL {P : k[X]} {m : ℕ}
   change (labelChar T (P.map (algebraMap k k'))).evalGL (g.map σ) = _
   rw [evalGL_labelChar_map T σ hL', hσP]
 ```
-<sub>`frag:73aa0608` · L616–625 · uses [`IsLabel`](../../Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3), [`labelChar`](../../Green/TauFunctions.lean/07-labelChar.md#frag-98ba994b), [`galActionGL`](../CosetDescent.lean/02-galActionGL-and-5-more.md#frag-2147a41a), [`evalGL_labelChar_map`](12-evalGL_labelChar_map.md#frag-9d195f75)</sub>
+<sub>`frag:73aa0608` · L616–625 · uses [`IsLabel`](../../Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3), [`labelChar`](../../Green/TauFunctions.lean/07-labelChar.md#frag-98ba994b), [`galActionGL`](../CosetDescent.lean/02-galActionGL-and-5-more.md#frag-2147a41a), [`evalGL_labelChar_map`](12-evalGL_labelChar_map.md#frag-9d195f75), [`Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

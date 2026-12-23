@@ -39,7 +39,7 @@ content_hash: 75adf245ad7f
 - [`ComplexPoint`](../HolomorphicFamilies.lean/03-instance-ValuativeArc-C-and-2-more.md#frag-2445b47b) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`HolomorphicAt`, `IsFirstOrderConst`](../HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-56783a19) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
-- [`landsIn_iff_mem`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-deb58cd8) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`landsIn_iff_mem`, `LandsIn.mono`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-deb58cd8) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`PointFn.evalSection`](../../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-217d0a6d) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`PointFn.ofSection`](../../../General/Geometry/LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`ofSection_aeval_eq_eval`](15-ofSection_aeval_eq_eval.md#frag-c6d3f156)
@@ -175,7 +175,7 @@ TODO(agent): one line saying what this block is.
       fderiv_comp w (hc _).differentiableAt (pi h_an).differentiableAt]
     simp [isFirstOrderConst_iff.mp hv, ← Pi.zero_def, fderiv_pi, differentiableAt, h_an, h_lands]
 ```
-<sub>`frag:caa4bc15` · L582–651 · uses [`ComplexPoint`](../HolomorphicFamilies.lean/03-instance-ValuativeArc-C-and-2-more.md#frag-2445b47b), [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`landsIn_iff_mem`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-deb58cd8), [`PointFn.evalSection`](../../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-217d0a6d), [`PointFn.ofSection`](../../../General/Geometry/LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458), [`ofSection_aeval_eq_eval`](15-ofSection_aeval_eq_eval.md#frag-c6d3f156), [`exists_zero_set_chart`](14-exists_zero_set_chart.md#frag-a8b66405), [`surjective_fderiv_relations`](16-surjective_fderiv_relations.md#frag-877b84db) +5 more</sub>
+<sub>`frag:caa4bc15` · L582–651 · uses [`ComplexPoint`](../HolomorphicFamilies.lean/03-instance-ValuativeArc-C-and-2-more.md#frag-2445b47b), [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`landsIn_iff_mem`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-deb58cd8), [`LandsIn.mono`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-0cd17521), [`PointFn.evalSection`](../../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-217d0a6d), [`PointFn.ofSection`](../../../General/Geometry/LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458), [`ofSection_aeval_eq_eval`](15-ofSection_aeval_eq_eval.md#frag-c6d3f156), [`exists_zero_set_chart`](14-exists_zero_set_chart.md#frag-a8b66405) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

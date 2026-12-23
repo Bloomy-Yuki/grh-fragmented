@@ -38,6 +38,7 @@ content_hash: 13882cf3310d
 
 **Depends on:**
 - [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G`, `frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -72,7 +73,7 @@ lemma HasCellRank.exists_shared_frame_vector {S : Filling E 𝔰} {j : Fin (𝔰
     ∃ w : Fin (𝔰.ϱ + 1) → E, frameImage 1 *ᵥ w =
       frameImage γ.val.val *ᵥ col (paddedLeading j (S.frameProducts γ))⁻¹ b := by
 ```
-<sub>`frag:d42ed923` · L560–569 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`paddedLeading`](19-IndexBelow-and-2-more.md#frag-aec2cb6c), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851)</sub>
+<sub>`frag:d42ed923` · L560–569 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`paddedLeading`](19-IndexBelow-and-2-more.md#frag-aec2cb6c), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +118,7 @@ TODO(agent): one line saying what this block is.
     simp [← mulVec_single_one, ← h_col, h.leadingMinor_ne_zero]
   exact ⟨w, by rw [hx_col, hwx]⟩
 ```
-<sub>`frag:0b1cbe66` · L571–595 · uses [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`Filling.exists_frameImage_eq_of_normOnePairOccursFrom`](../../Unfolding/Link.lean/08-Filling.exists_frameImage_eq_of_normOnePairOccursFrom.md#frag-06d6208e), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`frameProducts_mulVec_of_frameImage_eq`](../../Unfolding/Terms.lean/10-frameProducts_mulVec_of_frameImage_eq.md#frag-54b674d8), [`paddedLeading`](19-IndexBelow-and-2-more.md#frag-aec2cb6c)</sub>
+<sub>`frag:0b1cbe66` · L571–595 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`Filling.exists_frameImage_eq_of_normOnePairOccursFrom`](../../Unfolding/Link.lean/08-Filling.exists_frameImage_eq_of_normOnePairOccursFrom.md#frag-06d6208e), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`frameProducts_mulVec_of_frameImage_eq`](../../Unfolding/Terms.lean/10-frameProducts_mulVec_of_frameImage_eq.md#frag-54b674d8), [`paddedLeading`](19-IndexBelow-and-2-more.md#frag-aec2cb6c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

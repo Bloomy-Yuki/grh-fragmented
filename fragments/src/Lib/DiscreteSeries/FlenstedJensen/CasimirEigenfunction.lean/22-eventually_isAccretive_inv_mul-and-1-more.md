@@ -36,6 +36,8 @@ content_hash: 49471cf4fe46
 **Source:** [`src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean` L531–542](../../../../../../src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean#L531-L542) · **File overview:** [CasimirEigenfunction.lean](README.md)
 
 **Depends on:**
+- [`Matrix.IsAccretive.setOf_mem_nhds`](../../../General/LinearAlgebra/PolarDecomposition.lean/06-Matrix.IsAccretive.setOf_mem_nhds.md#frag-c334d3df) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
+- [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 - [`splittable`](20-splittable.md#frag-1c1479e7)
 
 **Used by:**
@@ -57,7 +59,7 @@ theorem eventually_isAccretive_inv_mul {a g : Matrix n n ℂ} (h_acc : (a⁻¹ *
     ∀ᶠ x : Matrix n n ℂ in nhds g, (a⁻¹ * x).IsAccretive :=
   (continuous_const_mul a⁻¹).continuousAt.eventually h_acc.setOf_mem_nhds
 ```
-<sub>`frag:6202d9dc` · L531–534</sub>
+<sub>`frag:6202d9dc` · L531–534 · uses [`Matrix.IsAccretive.setOf_mem_nhds`](../../../General/LinearAlgebra/PolarDecomposition.lean/06-Matrix.IsAccretive.setOf_mem_nhds.md#frag-c334d3df), [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

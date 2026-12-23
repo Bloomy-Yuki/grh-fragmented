@@ -38,6 +38,8 @@ content_hash: 84cf57158ae0
 
 **Depends on:**
 - [`Letter`, `letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Letter.IsNearestCut`](02-Letter.IsNearestCut.md#frag-06a83655)
 - [`Letter.HasThinSuccessors`](05-Letter.HasThinSuccessors.md#frag-186f7e02)
 - [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705) · `src/Lib/PadicHodge/Kisin/Modules.lean`
@@ -67,7 +69,7 @@ lemma _root_.New.Lift.KummerChart.Letter.IsNearestCut.eq_zero_or_add_eq_of_hasTh
       T i → T ((k.letterFrob ^ s) i) → ¬T ((k.letterFrob ^ (s + t)) i))
     (hr : r < l) (h_thick : T (i.stepBack r)) : r = 0 ∨ r + (J + 1) = l := by
 ```
-<sub>`frag:69a83c8e` · L817–826 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`Letter.IsNearestCut`](02-Letter.IsNearestCut.md#frag-06a83655), [`Letter.HasThinSuccessors`](05-Letter.HasThinSuccessors.md#frag-186f7e02), [`letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-880bf157), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705)</sub>
+<sub>`frag:69a83c8e` · L817–826 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Letter.IsNearestCut`](02-Letter.IsNearestCut.md#frag-06a83655), [`Letter.HasThinSuccessors`](05-Letter.HasThinSuccessors.md#frag-186f7e02), [`letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-880bf157), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +100,7 @@ TODO(agent): one line saying what this block is.
       Letter.hasThinSuccessors_stepBack_add h_sparse i r (h_nearest.not_cut r ⟨hr_pos, hr⟩) h_thick
     exact h_nearest.not_cut (r + (J + 1)) (by grind) h_cut
 ```
-<sub>`frag:6eb480b4` · L828–838 · uses [`letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-880bf157), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705), [`Letter.hasThinSuccessors_stepBack_add`](06-Letter.hasThinSuccessors_stepBack_add.md#frag-dfe0415c)</sub>
+<sub>`frag:6eb480b4` · L828–838 · uses [`letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-880bf157), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705), [`Letter.hasThinSuccessors_stepBack_add`](06-Letter.hasThinSuccessors_stepBack_add.md#frag-dfe0415c), [`Letter.HasThinSuccessors`](05-Letter.HasThinSuccessors.md#frag-186f7e02)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,13 +37,13 @@ content_hash: 9b0ce8011912
 **Source:** [`src/Lib/Cohomology/Hodge/FixedPointFormula.lean` L906–951](../../../../../../src/Lib/Cohomology/Hodge/FixedPointFormula.lean#L906-L951) · **File overview:** [FixedPointFormula.lean](README.md)
 
 **Depends on:**
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`affineSpace`, `structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-123aff76) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`freeAb`, `H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`hodgeCoeff`, `HodgeTest.formBasis`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`constMap`](11-scaledGraph-and-1-more.md#frag-6a983f40)
-- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`projective_and_eval_bijective`](../../Etale/BijectiveComparisons.lean/33-projective_and_eval_bijective.md#frag-84974a61) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`HodgeTest.hom_ext`](../Site.lean/17-HodgeTest.hom_ext.md#frag-022e9c53) · `src/Lib/Cohomology/Hodge/Site.lean`
@@ -76,7 +76,7 @@ lemma map_constMap_eq_of_forall_affine_eq {z z' : X.obj (of k k)}
       H.map hodgeCoeff (freeAb.map
         (sqZeroExt.whiskerLeft (constMap (W := 𝟙_ (CommAlg k ⥤ Type 1)) z'))) a x := by
 ```
-<sub>`frag:ce3f2744` · L906–916 · uses [`affineSpace`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-123aff76), [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`constMap`](11-scaledGraph-and-1-more.md#frag-6a983f40), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
+<sub>`frag:ce3f2744` · L906–916 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`affineSpace`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-123aff76), [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`constMap`](11-scaledGraph-and-1-more.md#frag-6a983f40)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -130,7 +130,7 @@ TODO(agent): one line saying what this block is.
     exact h_val (form ≫ ⟨fun A ↦ ↾(⟨fun _ ↦ formBasis.repr ·.down i⟩), fun _ _ _ ↦ by
       ext; congrm ⟨fun _ ↦ $(repr_withIndex_map ..)⟩⟩)
 ```
-<sub>`frag:dbc13143` · L918–951 · uses [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`projective_and_eval_bijective`](../../Etale/BijectiveComparisons.lean/33-projective_and_eval_bijective.md#frag-84974a61), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`HodgeTest.hom_ext`](../Site.lean/17-HodgeTest.hom_ext.md#frag-022e9c53), [`structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-f9a36040), [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) +6 more</sub>
+<sub>`frag:dbc13143` · L918–951 · uses [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`projective_and_eval_bijective`](../../Etale/BijectiveComparisons.lean/33-projective_and_eval_bijective.md#frag-84974a61), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`HodgeTest.hom_ext`](../Site.lean/17-HodgeTest.hom_ext.md#frag-022e9c53), [`structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-f9a36040), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

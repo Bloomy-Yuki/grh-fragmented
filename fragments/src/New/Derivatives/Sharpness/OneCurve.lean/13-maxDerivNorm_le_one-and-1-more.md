@@ -37,6 +37,7 @@ content_hash: ff75baf2a287
 
 **Depends on:**
 - [`maxDerivNorm`](07-maxDerivNorm.md#frag-a6857049)
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`exists_norm_deriv_eq_maxDerivNorm`](09-exists_norm_deriv_eq_maxDerivNorm.md#frag-2b664961)
 - [`norm_deriv_le_one`](12-norm_deriv_le_one.md#frag-403c4102)
 - [`norm_deriv_le_maxDerivNorm`](10-norm_deriv_le_maxDerivNorm.md#frag-91a0dfc7)
@@ -58,7 +59,7 @@ lemma maxDerivNorm_le_one (n : ℕ) : C.maxDerivNorm (p := p) n ≤ 1 :=
   (C.exists_norm_deriv_eq_maxDerivNorm n).elim fun _g ⟨hg, h_eq⟩ ↦
     h_eq.ge.trans (norm_deriv_le_one hg n)
 ```
-<sub>`frag:6440ffb6` · L233–235 · uses [`maxDerivNorm`](07-maxDerivNorm.md#frag-a6857049), [`exists_norm_deriv_eq_maxDerivNorm`](09-exists_norm_deriv_eq_maxDerivNorm.md#frag-2b664961), [`norm_deriv_le_one`](12-norm_deriv_le_one.md#frag-403c4102)</sub>
+<sub>`frag:6440ffb6` · L233–235 · uses [`maxDerivNorm`](07-maxDerivNorm.md#frag-a6857049), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`exists_norm_deriv_eq_maxDerivNorm`](09-exists_norm_deriv_eq_maxDerivNorm.md#frag-2b664961), [`norm_deriv_le_one`](12-norm_deriv_le_one.md#frag-403c4102)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -82,7 +83,7 @@ TODO(agent): one line saying what this block is.
 lemma maxDerivNorm_zero : C.maxDerivNorm (p := p) 0 = 1 :=
   (C.maxDerivNorm_le_one 0).antisymm (by simpa using norm_deriv_le_maxDerivNorm (one_mem _) 0)
 ```
-<sub>`frag:ef6b78ea` · L238–241 · uses [`maxDerivNorm`](07-maxDerivNorm.md#frag-a6857049), [`maxDerivNorm_le_one`](#frag-6440ffb6), [`norm_deriv_le_maxDerivNorm`](10-norm_deriv_le_maxDerivNorm.md#frag-91a0dfc7)</sub>
+<sub>`frag:ef6b78ea` · L238–241 · uses [`maxDerivNorm`](07-maxDerivNorm.md#frag-a6857049), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`maxDerivNorm_le_one`](#frag-6440ffb6), [`norm_deriv_le_maxDerivNorm`](10-norm_deriv_le_maxDerivNorm.md#frag-91a0dfc7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

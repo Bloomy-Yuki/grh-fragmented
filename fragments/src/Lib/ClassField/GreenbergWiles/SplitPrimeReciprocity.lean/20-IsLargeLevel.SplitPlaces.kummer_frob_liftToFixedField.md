@@ -44,6 +44,7 @@ content_hash: 3f4cd122982f
 - [`DiscreteUnits`, `Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`rootPowHom`](../../Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`sUnits`](../SelmerLevels.lean/10-sUnits.md#frag-280166e4) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`fixedSUnitsRep`](../SelmerLevels.lean/13-fixedSUnitsRep.md#frag-46e5f00e) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
@@ -51,6 +52,7 @@ content_hash: 3f4cd122982f
 - [`map_cyclotomicCharMod_mul`](../../Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-7de14097) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`ext`](../../GaloisCohomology/KummerCyclicClasses.lean/02-ext.md#frag-330b9a07) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`SplitPlaces.liftToSubgroup`](../SelmerLevels.lean/19-SplitPlaces.liftToSubgroup.md#frag-cba3fc81) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`H0`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2734ad78) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
 - [`IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_zero`](26-IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_z.md#frag-4fe32d2a)
@@ -87,7 +89,7 @@ private lemma IsLargeLevel.SplitPlaces.kummer_frob_liftToFixedField
   ext
   simp [liftToFixedField, liftToSubgroup, mul_smul]
 ```
-<sub>`frag:881332fb` · L513–532 · uses [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`IsKummerMap`](18-IsKummerMap-and-1-more.md#frag-92e70c2d), [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`rootPowHom`](../../Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) +7 more</sub>
+<sub>`frag:881332fb` · L513–532 · uses [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`IsKummerMap`](18-IsKummerMap-and-1-more.md#frag-92e70c2d), [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`rootPowHom`](../../Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

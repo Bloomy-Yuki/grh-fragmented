@@ -38,6 +38,7 @@ content_hash: e58a4e83c961
 **Depends on:**
 - [`Ω`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`QZChar.symmetrise`](06-QZChar.symmetrise-and-1-more.md#frag-7c0d0ada)
+- [`QZChar`](../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`conjGal`](../../GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 
 **Used by:**
@@ -57,7 +58,7 @@ content_hash: e58a4e83c961
 private lemma QZChar.symmetrise_val_apply (g : Gal(Ω/E)) :
     (symmetrise χ).val g = χ.val g + χ.val (conjGal g) := rfl
 ```
-<sub>`frag:869aa5a0` · L293–295 · uses [`Ω`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QZChar.symmetrise`](06-QZChar.symmetrise-and-1-more.md#frag-7c0d0ada), [`conjGal`](../../GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0)</sub>
+<sub>`frag:869aa5a0` · L293–295 · uses [`Ω`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QZChar.symmetrise`](06-QZChar.symmetrise-and-1-more.md#frag-7c0d0ada), [`QZChar`](../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`conjGal`](../../GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,7 @@ content_hash: 831e9807a188
 **Depends on:**
 - [`FinPlace`, `𝔸`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stdAddChar`](../AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
+- [`Exchange.idemAdele`](23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24)
 - [`eq_zero_of_forall_stdAddChar_eq_one`](19-eq_zero_of_forall_stdAddChar_eq_one.md#frag-bbeca146)
 
 **Used by:**
@@ -65,7 +66,7 @@ lemma eq_zero_of_forall_stdAddChar_mul_idemAdele {S : Set (FinPlace E)} (hS : S.
   obtain ⟨w, hw⟩ := hS
   simpa [hw] using congrArg (fun y : 𝔸 E ↦ Valued.v (y.2 w)) h_zero
 ```
-<sub>`frag:c219fdd2` · L479–488 · uses [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸`](../Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`stdAddChar`](../AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801), [`eq_zero_of_forall_stdAddChar_eq_one`](19-eq_zero_of_forall_stdAddChar_eq_one.md#frag-bbeca146)</sub>
+<sub>`frag:c219fdd2` · L479–488 · uses [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸`](../Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`stdAddChar`](../AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801), [`Exchange.idemAdele`](23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24), [`eq_zero_of_forall_stdAddChar_eq_one`](19-eq_zero_of_forall_stdAddChar_eq_one.md#frag-bbeca146)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

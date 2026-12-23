@@ -37,6 +37,7 @@ content_hash: c132b2fa56d6
 
 **Depends on:**
 - [`glMultiplier`](36-glMultiplier.md#frag-56117ab7)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`chiFin`](34-chiAdelic-and-1-more.md#frag-48de798e)
 - [`glMultiplier_star`](43-glMultiplier_star.md#frag-8f84091a)
 - [`glMultiplier_inv`](40-glMultiplier_inv.md#frag-85b26f38)
@@ -64,7 +65,7 @@ lemma glMultiplier_star_inv_mul :
     glMultiplier (star b⁻¹) * glMultiplier b = ‖glMultiplier b‖ ^ 2 * conj (chiFin b.det) := by
   rw [glMultiplier_star, glMultiplier_inv, map_mul, mul_assoc, Complex.conj_mul', mul_comm]
 ```
-<sub>`frag:2070e61e` · L956–963 · uses [`glMultiplier`](36-glMultiplier.md#frag-56117ab7), [`chiFin`](34-chiAdelic-and-1-more.md#frag-48de798e), [`glMultiplier_star`](43-glMultiplier_star.md#frag-8f84091a), [`glMultiplier_inv`](40-glMultiplier_inv.md#frag-85b26f38)</sub>
+<sub>`frag:2070e61e` · L956–963 · uses [`glMultiplier`](36-glMultiplier.md#frag-56117ab7), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`chiFin`](34-chiAdelic-and-1-more.md#frag-48de798e), [`glMultiplier_star`](43-glMultiplier_star.md#frag-8f84091a), [`glMultiplier_inv`](40-glMultiplier_inv.md#frag-85b26f38)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

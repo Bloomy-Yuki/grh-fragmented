@@ -37,16 +37,19 @@ content_hash: ff0638146639
 
 **Depends on:**
 - [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`PadicPlace`](../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`descentPair`](../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
 - [`integralForms`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/42-integralForms.md#frag-0f8b24eb) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`comparisonOp`](08-comparisonOp.md#frag-76ffadc4)
+- [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`SecondFactorClasses`, `SecondFactorIndex`](../ComparisonOperator/ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-ac4debb0) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`U`](../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`stdSpace`](../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
-- [`integralAbove`](../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`integralAbove`, `Space.weightRep`](../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`exists_mul_mem_integralAbove`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/03-exists_mul_mem_integralAbove.md#frag-166ab833) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`exists_tight_frame_formTuples`](15-exists_tight_frame_formTuples.md#frag-c1158f42)
 - [`TightFrameIndex`](13-TightFrameIndex.md#frag-13201763)
@@ -61,6 +64,8 @@ content_hash: ff0638146639
 - [`card_classAut_dvd_chosenGroupOrder`](../../UpperBound/Objects/LiftChains.lean/31-card_classAut_dvd_chosenGroupOrder.md#frag-8892ef70) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`card_rowIndex_sum_fin_le_two_mul_n`](../ComparisonOperator/GluingMaps.lean/05-card_firstFactorIndex_le_two_mul_n-and-1-more.md#frag-1836db74) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`levelOf_le_stdLevel`](../../../Lib/Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-5ee67208) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
+- [`embFin`](../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`norm_nsmul_inner_le_one`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/43-norm_nsmul_inner_le_one.md#frag-cd6b8910) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 
 **Used by:**
 - [`isComparisonOperator_comparisonOp`](20-isComparisonOperator_comparisonOp.md#frag-892183dd)
@@ -86,7 +91,7 @@ lemma comparisonOp_mem_integralForms {j : D.LiftIndex} {ϑ : D.Twist} {l : ℕ} 
     (hφ : φ ∈ integralForms ι) :
     comparisonOp j ϑ φ ∈ integralForms ι := by
 ```
-<sub>`frag:7c280655` · L428–437 · uses [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`PadicPlace`](../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`descentPair`](../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`integralForms`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/42-integralForms.md#frag-0f8b24eb), [`comparisonOp`](08-comparisonOp.md#frag-76ffadc4)</sub>
+<sub>`frag:7c280655` · L428–437 · uses [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`PadicPlace`](../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`descentPair`](../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`integralForms`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/42-integralForms.md#frag-0f8b24eb), [`comparisonOp`](08-comparisonOp.md#frag-76ffadc4) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +134,7 @@ TODO(agent): one line saying what this block is.
       (card_rowIndex_sum_fin_le_two_mul_n D) levelOf_le_stdLevel) h_conj hφ
   exact (integralForms ι).smul_mem ⟨_, h_coeff⟩ (h_int ι a)
 ```
-<sub>`frag:0c75466a` · L439–461 · uses [`SecondFactorClasses`](../ComparisonOperator/ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-ac4debb0), [`U`](../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`E`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`SecondFactorIndex`](../ComparisonOperator/ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74), [`integralAbove`](../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60), [`exists_mul_mem_integralAbove`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/03-exists_mul_mem_integralAbove.md#frag-166ab833), [`exists_tight_frame_formTuples`](15-exists_tight_frame_formTuples.md#frag-c1158f42) +14 more</sub>
+<sub>`frag:0c75466a` · L439–461 · uses [`SecondFactorClasses`](../ComparisonOperator/ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-ac4debb0), [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`U`](../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`E`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`SecondFactorIndex`](../ComparisonOperator/ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74), [`integralAbove`](../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60) +19 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

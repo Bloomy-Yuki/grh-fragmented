@@ -37,6 +37,8 @@ content_hash: bb5dd372435e
 **Source:** [`src/New/UpperBound/Divisibility/ChainDatumExpansion.lean` L270–278](../../../../../../src/New/UpperBound/Divisibility/ChainDatumExpansion.lean#L270-L278) · **File overview:** [ChainDatumExpansion.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66) · `src/New/UpperBound/Objects/Columns.lean`
 - [`admissibleTranslations`, `supportedTranslations`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-752a5b11) · `src/New/UpperBound/Objects/Columns.lean`
 
@@ -63,7 +65,7 @@ lemma add_mem_admissibleTranslations_mul_N {q : ℕ} {t z : D.Translations}
   rw [Nat.cast_mul, w.isPrime.mul_mem_iff_mem_or_mem, not_or] at hw
   simpa [hz j k w hw.right] using ht j k w hw.left
 ```
-<sub>`frag:d7fbbe34` · L270–278 · uses [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`admissibleTranslations`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-752a5b11), [`supportedTranslations`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-092ab999)</sub>
+<sub>`frag:d7fbbe34` · L270–278 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`admissibleTranslations`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-752a5b11), [`supportedTranslations`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-092ab999)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

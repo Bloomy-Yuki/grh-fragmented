@@ -36,7 +36,9 @@ content_hash: 48af3bdeb386
 **Source:** [`src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean` L682–713](../../../../../../src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean#L682-L713) · **File overview:** [PAdicGauge.lean](README.md)
 
 **Depends on:**
-- [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467)
+- [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1)
+- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`placeAt`, `LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51)
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
@@ -74,7 +76,7 @@ lemma map_inner_self_eq {χ' : H →* ℂ} {e' : InfinitePlace E → ℤ}
     (ha : ∀ g : Gf E n, a g * star (a' g) = 1) :
     σ (inner ℂ φ φ) = star c' * c * inner ℂ ψ ψ := by
 ```
-<sub>`frag:2d634406` · L682–694 · uses [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6)</sub>
+<sub>`frag:2d634406` · L682–694 · uses [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +114,7 @@ TODO(agent): one line saying what this block is.
 
 end InnerProduct
 ```
-<sub>`frag:4a7d9f5b` · L696–713 · uses [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`gramForm_apply`](../../../GLn/SchurModule/SchurOrthogonality.lean/03-gramForm_apply.md#frag-398246f7), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`weylGram`](../../../GLn/SchurModule/Basic.lean/14-tableauWeight-and-2-more.md#frag-6e18d205), [`LevelForm.inner_eq_stdClassSum`](32-LevelForm.inner_eq_stdClassSum.md#frag-1e08835b), [`map_classSum`](../../Hecke/ClassSums.lean/16-classSum_one_pos-and-2-more.md#frag-46f7c071) +1 more</sub>
+<sub>`frag:4a7d9f5b` · L696–713 · uses [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`gramForm_apply`](../../../GLn/SchurModule/SchurOrthogonality.lean/03-gramForm_apply.md#frag-398246f7) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

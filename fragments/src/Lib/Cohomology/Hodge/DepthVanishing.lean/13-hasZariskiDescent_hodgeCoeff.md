@@ -41,7 +41,9 @@ content_hash: cf8b550f891f
 - [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`IsCohomDense`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`HodgeTest.baseProj`](../Site.lean/16-HodgeTest.baseProj.md#frag-e44eb019) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`isCohomEquiv_someUnitLocus_of_span_eq_top`](10-isCohomEquiv_someUnitLocus_of_span_eq_top.md#frag-745c48cd)
+- [`mono`](../../Etale/DenseSubfunctors.lean/08-mono-and-1-more.md#frag-a207a3d0) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 
 **Used by:**
 - [`exists_isLocalSymbol_of_charts_near_diagonal`](../DiagonalClass.lean/06-exists_isLocalSymbol_of_charts_near_diagonal.md#frag-50b9f275) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
@@ -106,7 +108,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Variety
 ```
-<sub>`frag:28033345` · L348–368 · uses [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`IsCohomDense`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`isCohomEquiv_someUnitLocus_of_span_eq_top`](10-isCohomEquiv_someUnitLocus_of_span_eq_top.md#frag-745c48cd)</sub>
+<sub>`frag:28033345` · L348–368 · uses [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`IsCohomDense`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`HodgeTest.baseProj`](../Site.lean/16-HodgeTest.baseProj.md#frag-e44eb019), [`isCohomEquiv_someUnitLocus_of_span_eq_top`](10-isCohomEquiv_someUnitLocus_of_span_eq_top.md#frag-745c48cd), [`mono`](../../Etale/DenseSubfunctors.lean/08-mono-and-1-more.md#frag-a207a3d0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

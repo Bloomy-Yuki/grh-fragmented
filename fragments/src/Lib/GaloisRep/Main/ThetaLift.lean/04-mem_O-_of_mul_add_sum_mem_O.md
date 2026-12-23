@@ -43,6 +43,7 @@ content_hash: d7f544613047
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`mem_Ô`](../../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`_root_.Membership.mem.isIntMatrix_inv`](../../../General/LinearAlgebra/IntegralLattices.lean/30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-0d83d5d1) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
 - [`weilMatrixCoeff_finHeisenbergOp_eq_zero`](05-weilMatrixCoeff_finHeisenbergOp_eq_zero.md#frag-41d2fb92)
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
     exact v.map_sub_le ((hg w hw).isIntMatrix_inv p j) (mem_Ô.mp h_one w)
   exact h_big.not_ge hD_le
 ```
-<sub>`frag:9d90dc85` · L136–152 · uses [`mem_Ô`](../../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214)</sub>
+<sub>`frag:9d90dc85` · L136–152 · uses [`mem_Ô`](../../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`_root_.Membership.mem.isIntMatrix_inv`](../../../General/LinearAlgebra/IntegralLattices.lean/30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-0d83d5d1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,10 +38,17 @@ content_hash: 39861387657c
 **Depends on:**
 - [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
 - [`edges`, `formMap`](39-columnEdge-and-3-more.md#frag-81ae9134)
+- [`EdgeTuple`](31-EdgeTuple-and-9-more.md#frag-4bf9962c)
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
+- [`columnPeriod_eq_mul_rowPeriod`](../DiagonalTurns.lean/26-columnPeriod_eq_mul_rowPeriod.md#frag-eb988b30) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
 - [`transposedChain_eq_sum`](../GridFirstColumns.lean/19-transposedChain_eq_sum.md#frag-ff56c0e5) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`pairing_transposedChain_eq_sum`](../GridFirstColumns.lean/21-pairing_transposedChain_eq_sum.md#frag-a4b760d6) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`sum_formMap_eq_of_squareLaw`](../Turns.lean/35-sum_formMap_eq_of_squareLaw.md#frag-41cf6b76) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`exists_transfersPeriods_off_diagonal`](../Turns.lean/36-exists_transfersPeriods_off_diagonal.md#frag-1d587efe) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 <!-- /frag:links -->
 
 <a id="frag-677fd96e"></a>
@@ -63,7 +70,7 @@ lemma formMap_congr (p : GridPath a₀ b₀ a b) (h_edges : ∀ e ∈ p.edges z,
     obtain ⟨h_last, h_old⟩ := h_edges
     rw [formMap, formMap, h_last, ih h_old]
 ```
-<sub>`frag:677fd96e` · L784–792 · uses [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca), [`edges`](39-columnEdge-and-3-more.md#frag-81ae9134), [`formMap`](39-columnEdge-and-3-more.md#frag-f9ca464d)</sub>
+<sub>`frag:677fd96e` · L784–792 · uses [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca), [`edges`](39-columnEdge-and-3-more.md#frag-81ae9134), [`EdgeTuple`](31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`formMap`](39-columnEdge-and-3-more.md#frag-f9ca464d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

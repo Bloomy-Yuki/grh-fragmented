@@ -36,8 +36,11 @@ content_hash: 1d266bf400fe
 **Source:** [`src/New/Congruences/Lifting/CupProductBound.lean` L203–216](../../../../../../src/New/Congruences/Lifting/CupProductBound.lean#L203-L216) · **File overview:** [CupProductBound.lean](README.md)
 
 **Depends on:**
+- [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf)
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`FrobGroup`, `FrobGroup.snd`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`extensionRep`](../../../../Lib/PadicHodge/BlochKato.lean/07-extensionRep.md#frag-41c6e83d) · `src/Lib/PadicHodge/BlochKato.lean`
-- [`FrobGroup.snd`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-354fa0c4) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`_root_.New.Lift.diagTensor_induction`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/09-induction-and-2-more.md#frag-147cb3e1) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 
 **Used by:**
@@ -70,7 +73,7 @@ lemma wittFst_smul (x : S.extensionLattice.Ambient) :
       (extensionRep S.cocycleMap (FrobGroup.snd n) (0, t.2)).1 := by simp [extensionRep]
   simp [h_fst]
 ```
-<sub>`frag:3a815584` · L203–216 · uses [`extensionRep`](../../../../Lib/PadicHodge/BlochKato.lean/07-extensionRep.md#frag-41c6e83d), [`FrobGroup.snd`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-354fa0c4), [`_root_.New.Lift.diagTensor_induction`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/09-induction-and-2-more.md#frag-147cb3e1)</sub>
+<sub>`frag:3a815584` · L203–216 · uses [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`FrobGroup`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`extensionRep`](../../../../Lib/PadicHodge/BlochKato.lean/07-extensionRep.md#frag-41c6e83d), [`FrobGroup.snd`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-354fa0c4), [`_root_.New.Lift.diagTensor_induction`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/09-induction-and-2-more.md#frag-147cb3e1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

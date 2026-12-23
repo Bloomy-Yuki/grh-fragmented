@@ -40,6 +40,7 @@ $$|\bar\iota(\det u')|\cdot|\iota(\operatorname{Gram}(\xi))|\cdot|\iota(\det u)|
 
 **Depends on:**
 - [`PrimePadicIso`](../Heights.lean/02-PrimePadicIso.md#frag-a2b7b351) · `src/New/Reduction/Lattices/Heights.lean`
+- [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d)
 - [`conj`](02-conj-and-2-more.md#frag-aed3e2e9)
 - [`conj_snd_apply`](03-conj_snd_apply-and-2-more.md#frag-5676a1e4)
 - [`norm_det_mul_det_gram_mul_det_le_one`](../../../../Lib/General/LinearAlgebra/GramDeterminant.lean/04-norm_det_mul_det_gram_mul_det_le_one.md#frag-9f2bbe08) · `src/Lib/General/LinearAlgebra/GramDeterminant.lean`
@@ -75,7 +76,7 @@ lemma norm_det_mul_det_gram_le_one {ι : PrimePadicIso} {ξ : T} (hξ : L.IsAllo
   exact norm_det_mul_det_gram_mul_det_le_one ι.iso.toRingHom fun i k ↦
     L.norm_inner_le_one ι hξ _ (hu' i) _ (hu k)
 ```
-<sub>`frag:febeb1ed` · L406–422 · uses [`PrimePadicIso`](../Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`conj`](02-conj-and-2-more.md#frag-aed3e2e9), [`conj_snd_apply`](03-conj_snd_apply-and-2-more.md#frag-5676a1e4), [`norm_det_mul_det_gram_mul_det_le_one`](../../../../Lib/General/LinearAlgebra/GramDeterminant.lean/04-norm_det_mul_det_gram_mul_det_le_one.md#frag-9f2bbe08)</sub>
+<sub>`frag:febeb1ed` · L406–422 · uses [`PrimePadicIso`](../Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d), [`conj`](02-conj-and-2-more.md#frag-aed3e2e9), [`conj_snd_apply`](03-conj_snd_apply-and-2-more.md#frag-5676a1e4), [`norm_det_mul_det_gram_mul_det_le_one`](../../../../Lib/General/LinearAlgebra/GramDeterminant.lean/04-norm_det_mul_det_gram_mul_det_le_one.md#frag-9f2bbe08)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

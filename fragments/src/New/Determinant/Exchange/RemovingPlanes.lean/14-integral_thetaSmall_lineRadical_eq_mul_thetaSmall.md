@@ -77,6 +77,8 @@ content_hash: 9d97e8ef8734
 - [`constTermAt`](../../../../Lib/SiegelWeil/Tower/ConstantTerm.lean/03-constTermAt.md#frag-aac784e3) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`New.Space.exists_splitting`](../../../../Lib/Adelic/Witt/IwasawaDecomposition.lean/08-New.Space.exists_splitting.md#frag-1d91f2a9) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`homTarget`](../../../../Lib/Weil/DualPair/MixedModel.lean/05-homTarget.md#frag-f0a1b357) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`kAdelic`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`constTermAt_smul_k`](../../../../Lib/SiegelWeil/Tower/ConstantTerm.lean/08-constTermAt_smul_k.md#frag-382a26ae) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`theta_zeroTerm_stdColDatum_eq_zero`](13-theta_zeroTerm_stdColDatum_eq_zero.md#frag-33254160)
 - [`constTermAt_zero`](../../../../Lib/SiegelWeil/Tower/ConstantTerm.lean/07-constTermAt_zero.md#frag-84231b7c) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
@@ -173,7 +175,7 @@ TODO(agent): one line saying what this block is.
   rw [replicateCol_zero, constTermAt_zero, h_levi, Matrix.mul_zero, h_zero]
   simp [α, β, pairTheta]
 ```
-<sub>`frag:2a86b3cb` · L448–489 · uses [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`localDatum`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-45a8b9cc), [`stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-aa8be911), [`semilocalChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/16-semilocalChar.md#frag-78573179), [`adaptedFrame`](../../../../Lib/Weil/MixedModel/Slices.lean/20-adaptedFrame.md#frag-f66309bc), [`SplitTameChar.readsAt`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/12-SplitTameChar.readsAt.md#frag-1d478c15), [`thetaSmall`](../EquivariantDifference.lean/02-thetaSmall.md#frag-ceb43363) +28 more</sub>
+<sub>`frag:2a86b3cb` · L448–489 · uses [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`localDatum`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-45a8b9cc), [`stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-aa8be911), [`semilocalChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/16-semilocalChar.md#frag-78573179), [`adaptedFrame`](../../../../Lib/Weil/MixedModel/Slices.lean/20-adaptedFrame.md#frag-f66309bc), [`SplitTameChar.readsAt`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/12-SplitTameChar.readsAt.md#frag-1d478c15) +31 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

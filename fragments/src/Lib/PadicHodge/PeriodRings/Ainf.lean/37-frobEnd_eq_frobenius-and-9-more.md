@@ -158,7 +158,7 @@ lemma frobEnd_teichmuller : frobEnd (teichmuller p t) = teichmuller p t ^ p := b
   rw [show frobEnd (teichmuller p t) = teichmuller p (frobEnd t) from smul_teichmuller _ t,
     OFlat.frobEnd_apply, map_pow]
 ```
-<sub>`frag:a11a7ec9` · L572–575 · uses [`frobEnd`](18-frobEnd-and-2-more.md#frag-db79c17f), [`smul_teichmuller`](#frag-6944c4ec), [`OFlat.frobEnd_apply`](28-OFlat.frobEnd_apply.md#frag-b5ad9981)</sub>
+<sub>`frag:a11a7ec9` · L572–575 · uses [`frobEnd`](18-frobEnd-and-2-more.md#frag-db79c17f), [`OFlat`](03-FrobGal-and-5-more.md#frag-ad08605d), [`smul_teichmuller`](#frag-6944c4ec), [`OFlat.frobEnd_apply`](28-OFlat.frobEnd_apply.md#frag-b5ad9981)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -231,7 +231,7 @@ TODO(agent): one line saying what this block is.
 lemma untilt_frobGal_smul : (m • t).untilt = (m.2 • t.untilt) ^ p ^ m.1.toAdd := by
   simpa using untilt_ofAdd_smul m.1.toAdd m.2 t
 ```
-<sub>`frag:67b3af61` · L593–594 · uses [`untilt_ofAdd_smul`](#frag-48a3fc8a)</sub>
+<sub>`frag:67b3af61` · L593–594 · uses [`FrobGal`](03-FrobGal-and-5-more.md#frag-0bcca950), [`OFlat`](03-FrobGal-and-5-more.md#frag-ad08605d), [`untilt_ofAdd_smul`](#frag-48a3fc8a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -256,7 +256,7 @@ lemma theta_smul : theta (g • a) = g • theta a := by
   have h_act : g • a = a.map (tiltMap (toRingHom _ _ g)) := WittVector.ext fun n ↦ pow_one _
   rw [h_act, fontaineTheta_map_tiltMap, toRingHom_apply]
 ```
-<sub>`frag:c807838a` · L597–601 · uses [`theta`](03-FrobGal-and-5-more.md#frag-1a4bae68), [`tiltMap`](../AxTheorem.lean/02-tiltMap.md#frag-9e6782e6), [`fontaineTheta_map_tiltMap`](../AxTheorem.lean/06-fontaineTheta_map_tiltMap.md#frag-60780d2b)</sub>
+<sub>`frag:c807838a` · L597–601 · uses [`theta`](03-FrobGal-and-5-more.md#frag-1a4bae68), [`Gp`](../AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`Ainf`](03-FrobGal-and-5-more.md#frag-f30299ea), [`tiltMap`](../AxTheorem.lean/02-tiltMap.md#frag-9e6782e6), [`fontaineTheta_map_tiltMap`](../AxTheorem.lean/06-fontaineTheta_map_tiltMap.md#frag-60780d2b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -278,7 +278,7 @@ TODO(agent): one line saying what this block is.
 lemma constantCoeff_frobEnd : constantCoeff (frobEnd a) = constantCoeff a ^ p := by
   rw [frobEnd_eq_frobenius, constantCoeff_apply, constantCoeff_apply, coeff_frobenius_charP]
 ```
-<sub>`frag:c87ce46a` · L604–605 · uses [`frobEnd`](18-frobEnd-and-2-more.md#frag-db79c17f), [`frobEnd_eq_frobenius`](#frag-55fcbff0)</sub>
+<sub>`frag:c87ce46a` · L604–605 · uses [`frobEnd`](18-frobEnd-and-2-more.md#frag-db79c17f), [`Ainf`](03-FrobGal-and-5-more.md#frag-f30299ea), [`frobEnd_eq_frobenius`](#frag-55fcbff0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -303,7 +303,7 @@ lemma constantCoeff_iterate_frobEnd (n : ℕ) :
   | zero => simp
   | succ n ih => rw [iterate_succ_apply', constantCoeff_frobEnd, ih, ← pow_mul, ← pow_succ]
 ```
-<sub>`frag:a3e548f5` · L608–612 · uses [`frobEnd`](18-frobEnd-and-2-more.md#frag-db79c17f), [`constantCoeff_frobEnd`](#frag-c87ce46a)</sub>
+<sub>`frag:a3e548f5` · L608–612 · uses [`frobEnd`](18-frobEnd-and-2-more.md#frag-db79c17f), [`Ainf`](03-FrobGal-and-5-more.md#frag-f30299ea), [`constantCoeff_frobEnd`](#frag-c87ce46a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

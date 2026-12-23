@@ -38,7 +38,8 @@ content_hash: ea1592b35157
 **Depends on:**
 - [`LeFibreMeasure`](04-LeFibreMeasure.md#frag-6ec2c5a8)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`leFibreMeasure_frameVector`](../../../DiscreteSeries/Bruhat/FloorFibre.lean/14-leFibreMeasure_frameVector.md#frag-dbd8ece9) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
 <!-- /frag:links -->
 
 <a id="frag-bd9c9fa7"></a>

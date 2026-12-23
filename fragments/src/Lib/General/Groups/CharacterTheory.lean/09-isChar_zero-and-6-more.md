@@ -56,10 +56,12 @@ content_hash: 36aa5930dc6b
 - [`sum_evalGL_prod_eq_zero_iff`](../../../LocalGL/Shintani/LiftingGreenCharacters.lean/02-sum_evalGL_prod_eq_zero_iff.md#frag-ea0dfa44) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`IsChar.exists_sum_addChar_zpowers`](11-IsChar.exists_sum_addChar_zpowers.md#frag-585ac130)
 - [`induceClassFn_mem_virtualChars`](../../../LocalGL/Shintani/CosetRootChoice.lean/06-induceClassFn_mem_virtualChars.md#frag-2807274e) · `src/Lib/LocalGL/Shintani/CosetRootChoice.lean`
+- [`IsClassFunction.mem_virtualChars`](37-IsClassFunction.mem_virtualChars.md#frag-c222a31d)
 - [`isClassFunction_of_mem_virtualChars`](18-isClassFunction_of_mem_virtualChars.md#frag-08e5856a)
 - [`descendsTo_induceClassFn_greenCuspidal_mulMoebius`](../../../LocalGL/Shintani/CosetDescent.lean/24-descendsTo_induceClassFn_greenCuspidal_mulMoebius.md#frag-1c188956) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`descendsTo_induceClassFn_of_rankInner_eq`](../../../LocalGL/Shintani/CosetDescent.lean/25-descendsTo_induceClassFn_of_rankInner_eq.md#frag-d9e041f8) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`lift_labelChar_of_not_isRoot_one`](../../../LocalGL/Shintani/LiftingGreenCharacters.lean/19-lift_labelChar_of_not_isRoot_one.md#frag-6a78e718) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`IsChar.exists_classInner_eq`](16-IsChar.exists_classInner_eq.md#frag-3a23cbdb)
 <!-- /frag:links -->
 
 <a id="frag-6c684e60"></a>

@@ -41,6 +41,7 @@ content_hash: 4de12d03e4f1
 **Depends on:**
 - [`IsIdOrConjWithSign`](31-frobElem-and-1-more.md#frag-20dea63b)
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
 - [`smul_eq_self_iff_exists_frobElem_pow`, `smul_eq_star_iff_exists_frobElem_pow`](41-smul_eq_self_iff_exists_frobElem_pow-and-1-more.md#frag-2793bcb4)
@@ -61,7 +62,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma isIdOrConjWithSign_refl : IsIdOrConjWithSign (RingEquiv.refl (𝓞 (P.E s))) 1 := .inl ⟨rfl, rfl⟩
 ```
-<sub>`frag:dd22275f` · L519–519 · uses [`IsIdOrConjWithSign`](31-frobElem-and-1-more.md#frag-20dea63b), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5)</sub>
+<sub>`frag:dd22275f` · L519–519 · uses [`IsIdOrConjWithSign`](31-frobElem-and-1-more.md#frag-20dea63b), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -83,7 +84,7 @@ TODO(agent): one line saying what this block is.
 lemma isIdOrConjWithSign_star : IsIdOrConjWithSign (starRingAut : 𝓞 (P.E s) ≃+* 𝓞 (P.E s)) (-1) :=
   .inr ⟨rfl, rfl⟩
 ```
-<sub>`frag:a379ed5b` · L522–523 · uses [`IsIdOrConjWithSign`](31-frobElem-and-1-more.md#frag-20dea63b), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5)</sub>
+<sub>`frag:a379ed5b` · L522–523 · uses [`IsIdOrConjWithSign`](31-frobElem-and-1-more.md#frag-20dea63b), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +107,7 @@ lemma IsIdOrConjWithSign.sign_eq_one_or_neg_one {c : 𝓞 (P.E s) ≃+* 𝓞 (P.
     (h_sign : IsIdOrConjWithSign c e) : e = 1 ∨ e = -1 :=
   h_sign.imp And.right And.right
 ```
-<sub>`frag:41ae5427` · L526–528 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`IsIdOrConjWithSign`](31-frobElem-and-1-more.md#frag-20dea63b)</sub>
+<sub>`frag:41ae5427` · L526–528 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsIdOrConjWithSign`](31-frobElem-and-1-more.md#frag-20dea63b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,18 +37,20 @@ content_hash: 4745696d2631
 **Source:** [`src/Lib/PadicHodge/Characters.lean` L227–248](../../../../../src/Lib/PadicHodge/Characters.lean#L227-L248) · **File overview:** [Characters.lean](README.md)
 
 **Depends on:**
-- [`PadicPlaceEmbedding`, `PolyKillsAt`, `decompRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
-- [`decompGroup`, `Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`PadicPlaceEmbedding`, `PolyKillsAt`, `_root_.New.GalRep`, `decompRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`ClosurePlace`, `decompGroup`, `Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsWeilPair`](../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsKilledBy`](../Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`linearFrob`](../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-070596fe) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`IsPotentiallyCrystalline.eventually_linearFrob_eq_one`](../Crystalline/Regularity.lean/23-IsPotentiallyCrystalline.eventually_linearFrob_eq_one.md#frag-bfd56efc) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`linearFrob_pow`](../Crystalline/Regularity.lean/17-linearFrob_pow.md#frag-90c4df31) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`pow`](../../ClassField/Places/TameInertia.lean/20-mul-and-1-more.md#frag-c58838d1) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`Bmax`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`commute_coeffEnd_linearFrob`](../Crystalline/Regularity.lean/19-commute_coeffEnd_linearFrob.md#frag-d1f01edd) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`map_eq_zero_of_roots`](../Crystalline/Regularity.lean/05-map_eq_zero_of_roots.md#frag-347b652b) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`isTameType_of_mem_placesAboveM`](../../../New/Congruences/FirstOrder/TraceRelations.lean/24-isTameType_of_mem_placesAboveM.md#frag-8c0d5bae) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 <!-- /frag:links -->
 
 <a id="frag-34eb4063"></a>
@@ -69,7 +71,7 @@ lemma PolyKillsAt.isKilledBy_of_roots [L : PadicPlaceEmbedding E A ℓ]
     (hP : PolyKillsAt r A s P) (h_roots : ∀ x : PadicAlgCl ℓ, P.IsRoot x → Q.IsRoot x) :
     IsKilledBy (decompRep r A) s 0 Q := by
 ```
-<sub>`frag:34eb4063` · L227–234 · uses [`PadicPlaceEmbedding`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsWeilPair`](../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`PolyKillsAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4), [`IsKilledBy`](../Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68), [`decompRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318)</sub>
+<sub>`frag:34eb4063` · L227–234 · uses [`PadicPlaceEmbedding`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsWeilPair`](../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`PolyKillsAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4), [`_root_.New.GalRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`IsKilledBy`](../Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ TODO(agent): one line saying what this block is.
     eval₂RingHom' _ _ (commute_coeffEnd_linearFrob h_pcr hs)
   exact ⟨h_pcr, map_eq_zero_of_roots φ ⟨N, hN, by simpa [φ] using h_order⟩ h_kill h_roots⟩
 ```
-<sub>`frag:e75fe0e6` · L236–248 · uses [`IsKilledBy`](../Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68), [`decompRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsWeilPair`](../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`linearFrob`](../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-070596fe), [`linearFrob_pow`](../Crystalline/Regularity.lean/17-linearFrob_pow.md#frag-90c4df31), [`pow`](../../ClassField/Places/TameInertia.lean/20-mul-and-1-more.md#frag-c58838d1) +3 more</sub>
+<sub>`frag:e75fe0e6` · L236–248 · uses [`IsKilledBy`](../Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68), [`decompRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`_root_.New.GalRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsWeilPair`](../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`linearFrob`](../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-070596fe) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

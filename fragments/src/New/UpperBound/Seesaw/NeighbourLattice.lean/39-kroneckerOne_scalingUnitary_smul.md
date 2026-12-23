@@ -39,8 +39,9 @@ content_hash: d67e5a115c91
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027)
-- [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7)
+- [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7)
 - [`kroneckerOne`](31-kroneckerOne-and-4-more.md#frag-c64e99c3)
 - [`scalingUnitary`](29-scalingUnitary-and-1-more.md#frag-d84ce415)
 - [`kroneckerOne_smul`](33-kroneckerOne_smul.md#frag-44610383)
@@ -66,7 +67,7 @@ lemma kroneckerOne_scalingUnitary_smul (hκ : IsScalingAtM N β δ κ)
   rw [kroneckerOne_smul]
   exact mulVec_diagonal κ _ i.1
 ```
-<sub>`frag:14801c18` · L813–820 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`kroneckerOne`](31-kroneckerOne-and-4-more.md#frag-c64e99c3), [`scalingUnitary`](29-scalingUnitary-and-1-more.md#frag-d84ce415), [`kroneckerOne_smul`](33-kroneckerOne_smul.md#frag-44610383)</sub>
+<sub>`frag:14801c18` · L813–820 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`kroneckerOne`](31-kroneckerOne-and-4-more.md#frag-c64e99c3), [`scalingUnitary`](29-scalingUnitary-and-1-more.md#frag-d84ce415), [`kroneckerOne_smul`](33-kroneckerOne_smul.md#frag-44610383)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

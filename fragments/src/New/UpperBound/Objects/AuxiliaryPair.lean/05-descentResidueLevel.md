@@ -36,6 +36,7 @@ content_hash: 00f1d34b5601
 **Source:** [`src/New/UpperBound/Objects/AuxiliaryPair.lean` L118–125](../../../../../../src/New/UpperBound/Objects/AuxiliaryPair.lean#L118-L125) · **File overview:** [AuxiliaryPair.lean](README.md)
 
 **Depends on:**
+- [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -91,7 +92,7 @@ def descentResidueLevel : Subgroup (∀ i : S.ChosenIndex ⊕ S.TwistIndex,
         (inclMatrix (ResField (S.placeAt (inl i))) u).col
     | .inr _ => rangeParabolic u
 ```
-<sub>`frag:f1337d75` · L118–125 · uses [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`rangeParabolic`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/11-rangeParabolic.md#frag-54f65ab6)</sub>
+<sub>`frag:f1337d75` · L118–125 · uses [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`rangeParabolic`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/11-rangeParabolic.md#frag-54f65ab6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

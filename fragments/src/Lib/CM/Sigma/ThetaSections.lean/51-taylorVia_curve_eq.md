@@ -38,6 +38,7 @@ content_hash: 3256f457296a
 **Depends on:**
 - [`taylorVia`](../Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`translatedY`, `translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`taylorAtZero_congr`](50-constantCoeff_taylorVia-and-3-more.md#frag-463de27f)
 - [`weierstrass_equation`](15-weierstrass_equation.md#frag-8139a0b5)
 
@@ -67,7 +68,7 @@ lemma taylorVia_curve_eq :
   simpa (disch := fun_prop) using
     congrArg (map ι) (C.taylorAtZero_congr fun z hz ↦ C.weierstrass_equation hz)
 ```
-<sub>`frag:1ecafa72` · L996–1004 · uses [`taylorVia`](../Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`taylorAtZero_congr`](50-constantCoeff_taylorVia-and-3-more.md#frag-463de27f), [`weierstrass_equation`](15-weierstrass_equation.md#frag-8139a0b5)</sub>
+<sub>`frag:1ecafa72` · L996–1004 · uses [`taylorVia`](../Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`taylorAtZero_congr`](50-constantCoeff_taylorVia-and-3-more.md#frag-463de27f), [`weierstrass_equation`](15-weierstrass_equation.md#frag-8139a0b5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

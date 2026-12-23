@@ -38,15 +38,18 @@ content_hash: f68b369378f3
 
 **Depends on:**
 - [`New.Orbital.IsStraightening`, `New.Orbital.virtualChar`](23-New.Orbital.IsStraightening-and-1-more.md#frag-a2f261e6)
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`alternant`](../WeylCharacterFormula.lean/06-alternant-and-1-more.md#frag-c5a3ed4e) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`coeff_alternant`, `exists_isWeylFamily`](24-coeff_alternant-and-2-more.md#frag-61090293)
 - [`integral_conj_kTypeChar`](03-integral_conj_kTypeChar.md#frag-2fd95051)
+- [`inner_toLp_mul`](20-inner_toLp_mul.md#frag-eb34d931)
 - [`weyl_denominator`](../WeylCharacterFormula.lean/39-weyl_denominator.md#frag-2a05ecbd) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 
 **Used by:**
 - [`orthonormal_virtualChar`](26-orthonormal_virtualChar.md#frag-417da2d2)
+- [`New.Orbital.exists_laurent_orbital_integral`](33-New.Orbital.exists_laurent_orbital_integral.md#frag-8f66faf5)
 <!-- /frag:links -->
 
 <a id="frag-f21edad4"></a>
@@ -64,7 +67,7 @@ lemma inner_virtualChar (hs : IsStraightening l s ν) (hl : l.Injective) (γ μ 
     ⟪toLp (E := ℂ) 2 (haarK ε) ℂ (virtualChar ε s ν γ),
       toLp (E := ℂ) 2 (haarK ε) ℂ (virtualChar ε s ν μ)⟫_ℂ = (alternant ε μ).coeff γ := by
 ```
-<sub>`frag:f21edad4` · L727–731 · uses [`New.Orbital.IsStraightening`](23-New.Orbital.IsStraightening-and-1-more.md#frag-a2f261e6), [`haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`New.Orbital.virtualChar`](23-New.Orbital.IsStraightening-and-1-more.md#frag-e8729bef), [`alternant`](../WeylCharacterFormula.lean/06-alternant-and-1-more.md#frag-c5a3ed4e)</sub>
+<sub>`frag:f21edad4` · L727–731 · uses [`New.Orbital.IsStraightening`](23-New.Orbital.IsStraightening-and-1-more.md#frag-a2f261e6), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`New.Orbital.virtualChar`](23-New.Orbital.IsStraightening-and-1-more.md#frag-e8729bef), [`alternant`](../WeylCharacterFormula.lean/06-alternant-and-1-more.md#frag-c5a3ed4e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +102,7 @@ TODO(agent): one line saying what this block is.
       simp only [inner_one]
     _ = _ := by rw [hY.alternant_eq μ, weyl_denominator hl, mul_comm, coeff_mul_apply_left]
 ```
-<sub>`frag:4302f417` · L733–747 · uses [`haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`New.Orbital.virtualChar`](23-New.Orbital.IsStraightening-and-1-more.md#frag-e8729bef), [`alternant`](../WeylCharacterFormula.lean/06-alternant-and-1-more.md#frag-c5a3ed4e), [`_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869), [`coeff_alternant`](24-coeff_alternant-and-2-more.md#frag-61090293), [`integral_conj_kTypeChar`](03-integral_conj_kTypeChar.md#frag-2fd95051), [`exists_isWeylFamily`](24-coeff_alternant-and-2-more.md#frag-49ce4143), [`weyl_denominator`](../WeylCharacterFormula.lean/39-weyl_denominator.md#frag-2a05ecbd)</sub>
+<sub>`frag:4302f417` · L733–747 · uses [`haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`New.Orbital.virtualChar`](23-New.Orbital.IsStraightening-and-1-more.md#frag-e8729bef), [`alternant`](../WeylCharacterFormula.lean/06-alternant-and-1-more.md#frag-c5a3ed4e), [`_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`coeff_alternant`](24-coeff_alternant-and-2-more.md#frag-61090293), [`integral_conj_kTypeChar`](03-integral_conj_kTypeChar.md#frag-2fd95051), [`exists_isWeylFamily`](24-coeff_alternant-and-2-more.md#frag-49ce4143) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

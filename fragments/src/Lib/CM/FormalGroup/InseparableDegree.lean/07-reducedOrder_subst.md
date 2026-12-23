@@ -37,6 +37,7 @@ content_hash: d5a91aa1f3bc
 
 **Depends on:**
 - [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`reducedOrder`](03-reducedOrder.md#frag-df3cdc4e)
 - [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
@@ -70,7 +71,7 @@ lemma reducedOrder_subst {T : ℂ_[p]⟦X⟧} (hT : T ∈ C.integralSeriesRing) 
     C.reducedOrder (subst T (seriesToCp g)) =
       (g.map (residue (valRingCp p))).order * C.reducedOrder T := by
 ```
-<sub>`frag:9080c0ff` · L113–119 · uses [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`reducedOrder`](03-reducedOrder.md#frag-df3cdc4e), [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1)</sub>
+<sub>`frag:9080c0ff` · L113–119 · uses [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`reducedOrder`](03-reducedOrder.md#frag-df3cdc4e), [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
     show map (residue (valRingCp p)) (subst u g) = subst (u.map _) (g.map _) from map_subst hu g,
     order_subst (by simp [← coeff_zero_eq_constantCoeff_apply, hu₀])]
 ```
-<sub>`frag:248e1c7c` · L121–134 · uses [`exists_eq_subst_of_mem_integralSeriesRing`](04-constantCoeff_taylorVia_translatedY-and-2-more.md#frag-b00543cc), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`constantCoeff_taylorVia_translatedY`](04-constantCoeff_taylorVia_translatedY-and-2-more.md#frag-4cbb6268), [`constantCoeff_subst_eq`](../IntegralParameter.lean/04-constantCoeff_rescale-and-2-more.md#frag-6e71bb4c), [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`reducedOrder_subst_translatedY`](05-reducedOrder_subst_translatedY.md#frag-8669dbfc), [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) +1 more</sub>
+<sub>`frag:248e1c7c` · L121–134 · uses [`exists_eq_subst_of_mem_integralSeriesRing`](04-constantCoeff_taylorVia_translatedY-and-2-more.md#frag-b00543cc), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`constantCoeff_taylorVia_translatedY`](04-constantCoeff_taylorVia_translatedY-and-2-more.md#frag-4cbb6268), [`constantCoeff_subst_eq`](../IntegralParameter.lean/04-constantCoeff_rescale-and-2-more.md#frag-6e71bb4c), [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`reducedOrder_subst_translatedY`](05-reducedOrder_subst_translatedY.md#frag-8669dbfc) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

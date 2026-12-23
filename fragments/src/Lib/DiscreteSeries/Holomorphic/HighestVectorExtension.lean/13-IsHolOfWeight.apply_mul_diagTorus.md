@@ -42,6 +42,7 @@ content_hash: 1929694135dc
 
 **Used by:**
 - [`IsHolOfWeight.eq_holMinorsPi_mul`](../ModelFunction.lean/09-IsHolOfWeight.eq_holMinorsPi_mul.md#frag-015a255e) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
+- [`norm_apply_one_le_of_forall_isPeak`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/28-norm_apply_one_le_of_forall_isPeak.md#frag-e7fc1b19) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 <!-- /frag:links -->
 
 <a id="frag-5815c2ad"></a>

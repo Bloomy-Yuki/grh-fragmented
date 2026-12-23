@@ -37,19 +37,22 @@ content_hash: e1e9aeb63aa5
 **Source:** [`src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean` L891–970](../../../../../../src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean#L891-L970) · **File overview:** [TwistedTraceIdentity.lean](README.md)
 
 **Depends on:**
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`twistedNorm`](../Defs.lean/02-twistedNorm.md#frag-36398821) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 - [`galoisGf`, `baseChangeGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-986e42fa) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 - [`New.IsBaseChangeMaps`](14-New.IsBaseChangeMaps.md#frag-69fb6527)
-- [`New.IsMatchingRoots`](15-New.IsMatchingRoots.md#frag-ea6f7a4c)
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
-- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`New.IsMatchingRoots`](15-New.IsMatchingRoots.md#frag-ea6f7a4c)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`embFin`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`New.IsBaseChangeMaps.semiconjBy_twistedNorm`](19-New.IsBaseChangeMaps.semiconjBy_twistedNorm.md#frag-eba78025)
 - [`New.IsBaseChangeMaps.twistedNorm_conj`](18-New.IsBaseChangeMaps.twistedNorm_conj.md#frag-885c9d96)
 - [`New.IsMatchingRoots.commute_inv`, `New.IsMatchingRoots.twistedNorm_inv`](20-New.IsMatchingRoots.commute_inv-and-3-more.md#frag-673c3b87)
 - [`map_twistedNorm`](../Defs.lean/07-map_twistedNorm.md#frag-3da732c4) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.twisted_trace_identity`](24-New.twisted_trace_identity.md#frag-331c7574)
 <!-- /frag:links -->
 
 <a id="frag-ef84a3f6"></a>
@@ -87,7 +90,7 @@ private lemma New.IsMatchingRoots.exists_bijOn_of_ne_zero [IsGalois E E']
           {g ∈ {g : U (1 : Matrix n n E') |
             (m p).fst⁻¹ * e g * x ∈ K ∧ g⁻¹ * (m p).snd * τ g = δ} | Good (j p.snd)} := by
 ```
-<sub>`frag:ef84a3f6` · L891–915 · uses [`twistedNorm`](../Defs.lean/02-twistedNorm.md#frag-36398821), [`galoisGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-986e42fa), [`New.IsBaseChangeMaps`](14-New.IsBaseChangeMaps.md#frag-69fb6527), [`New.IsMatchingRoots`](15-New.IsMatchingRoots.md#frag-ea6f7a4c), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`baseChangeGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-f36b2956), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9)</sub>
+<sub>`frag:ef84a3f6` · L891–915 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`twistedNorm`](../Defs.lean/02-twistedNorm.md#frag-36398821), [`galoisGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-986e42fa), [`New.IsBaseChangeMaps`](14-New.IsBaseChangeMaps.md#frag-69fb6527), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`New.IsMatchingRoots`](15-New.IsMatchingRoots.md#frag-ea6f7a4c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`baseChangeGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-f36b2956) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -161,7 +164,7 @@ TODO(agent): one line saying what this block is.
 
 end MatchingRoots
 ```
-<sub>`frag:3d14514e` · L917–970 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`twistedNorm`](../Defs.lean/02-twistedNorm.md#frag-36398821), [`New.IsBaseChangeMaps.semiconjBy_twistedNorm`](19-New.IsBaseChangeMaps.semiconjBy_twistedNorm.md#frag-eba78025), [`galoisGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-986e42fa), [`New.IsBaseChangeMaps.twistedNorm_conj`](18-New.IsBaseChangeMaps.twistedNorm_conj.md#frag-885c9d96), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`baseChangeGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-f36b2956), [`New.IsMatchingRoots.commute_inv`](20-New.IsMatchingRoots.commute_inv-and-3-more.md#frag-673c3b87) +2 more</sub>
+<sub>`frag:3d14514e` · L917–970 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`twistedNorm`](../Defs.lean/02-twistedNorm.md#frag-36398821), [`New.IsBaseChangeMaps.semiconjBy_twistedNorm`](19-New.IsBaseChangeMaps.semiconjBy_twistedNorm.md#frag-eba78025), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`galoisGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-986e42fa), [`New.IsBaseChangeMaps.twistedNorm_conj`](18-New.IsBaseChangeMaps.twistedNorm_conj.md#frag-885c9d96), [`baseChangeGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-f36b2956), [`New.IsMatchingRoots.commute_inv`](20-New.IsMatchingRoots.commute_inv-and-3-more.md#frag-673c3b87) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

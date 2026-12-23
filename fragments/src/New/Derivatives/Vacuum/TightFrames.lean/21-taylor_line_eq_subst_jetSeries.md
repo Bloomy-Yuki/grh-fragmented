@@ -37,6 +37,7 @@ content_hash: 9fd5ee057a49
 
 **Depends on:**
 - [`𝒮`, `realVec`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`taylorAtZero`, `linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098) · `src/Lib/CM/Sigma/Basic.lean`
 - [`entireTheta`](../../../../Lib/Weil/MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955) · `src/Lib/Weil/MixedModel/RealTheta.lean`
@@ -85,7 +86,7 @@ lemma taylor_line_eq_subst_jetSeries (hf : f ∈ V.finitePart) (a : ℂ)
     taylorAtZero (fun t : ℂ ↦ entireTheta f (a • t • v)) =
       (V.jetSeries a f).subst fun p : InfinitePlace E × n ↦ linearSeries fun _ : Unit ↦ v p := by
 ```
-<sub>`frag:7b557d08` · L506–520 · uses [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`taylorAtZero`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`entireTheta`](../../../../Lib/Weil/MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955), [`Space.jetSeries`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-b39ef381), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b)</sub>
+<sub>`frag:7b557d08` · L506–520 · uses [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`taylorAtZero`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`entireTheta`](../../../../Lib/Weil/MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955), [`Space.jetSeries`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-b39ef381), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +130,7 @@ TODO(agent): one line saying what this block is.
   rw [taylorAtZero, PowerSeries.coeff_mk, funext h_line, iteratedDeriv_integral_exp_mul_realVac,
     ← h_jet, mul_div_cancel_left₀ _ (Nat.cast_ne_zero.2 k.factorial_ne_zero)]
 ```
-<sub>`frag:6ef5aacb` · L522–545 · uses [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`realVac`](../../../../Lib/Weil/Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554), [`realVec`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-6bd055e9), [`entireTheta`](../../../../Lib/Weil/MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955), [`normalizedVolume`](../../../../Lib/General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342), [`entireTheta_eq_integral`](../../../../Lib/Weil/MixedModel/RealTheta.lean/07-entireTheta_eq_integral.md#frag-62e130e7), [`projReal_eq_self_of_mem_finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/50-projReal_eq_self_of_mem_finitePart.md#frag-07eff353), [`Space.jetSeries`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-b39ef381) +10 more</sub>
+<sub>`frag:6ef5aacb` · L522–545 · uses [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`realVac`](../../../../Lib/Weil/Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`realVec`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-6bd055e9), [`entireTheta`](../../../../Lib/Weil/MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955), [`normalizedVolume`](../../../../Lib/General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342), [`entireTheta_eq_integral`](../../../../Lib/Weil/MixedModel/RealTheta.lean/07-entireTheta_eq_integral.md#frag-62e130e7) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,6 +41,8 @@ content_hash: a96cea397950
 - [`Lift.exists_adicBasis`](35-Lift.exists_adicBasis.md#frag-65672f7a)
 - [`New.free_finite_of_rank_le`](36-New.free_finite_of_rank_le.md#frag-5cfa0a6c)
 - [`coord_sub_mem_pow`](38-nsmulRange.map_mem-and-2-more.md#frag-9c4d588e)
+- [`eventually_sub_sum_mem`](39-eventually_sub_sum_mem.md#frag-2c51114a)
+- [`mem_of_coord`, `eq_zero_of_coord`](40-mem_of_coord-and-1-more.md#frag-484364d8)
 - [`exists_adicBasis_coord_eq_self`](../../../PadicHodge/Kisin/Charts.lean/28-exists_adicBasis_coord_eq_self.md#frag-efaaa0de) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`adicBasis`](../../../PadicHodge/Kisin/Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`exists_monotone_coord_support`](../../../PadicHodge/Limit/CrystallineLimit.lean/15-exists_monotone_coord_support.md#frag-8f637dee) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`

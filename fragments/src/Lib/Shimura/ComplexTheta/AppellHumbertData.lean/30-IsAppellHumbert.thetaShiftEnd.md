@@ -36,7 +36,9 @@ content_hash: b17aa7f13325
 **Source:** [`src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean` L513–517](../../../../../../src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean#L513-L517) · **File overview:** [AppellHumbertData.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)
 - [`IsAppellHumbert.thetaShift_mem_of_mem_dualLattice`](29-IsAppellHumbert.thetaShift_mem_of_mem_dualLattice.md#frag-24490cad)
+- [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806)
 
 **Used by:**
 - [`IsAppellHumbert.exists_injective_to_dual_quotient`](../DimensionFormula.lean/15-IsAppellHumbert.exists_injective_to_dual_quotient.md#frag-041e1f4d) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
@@ -64,7 +66,7 @@ type (B, χ). -/
 abbrev IsAppellHumbert.thetaShiftEnd (a : B.dualLattice) : B.thetaSpace χ →ₗ[ℂ] B.thetaSpace χ :=
   (B.thetaShift a).restrict fun _ ↦ hB.thetaShift_mem_of_mem_dualLattice a.prop
 ```
-<sub>`frag:3c1ebfce` · L513–517 · uses [`IsAppellHumbert.thetaShift_mem_of_mem_dualLattice`](29-IsAppellHumbert.thetaShift_mem_of_mem_dualLattice.md#frag-24490cad)</sub>
+<sub>`frag:3c1ebfce` · L513–517 · uses [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert.thetaShift_mem_of_mem_dualLattice`](29-IsAppellHumbert.thetaShift_mem_of_mem_dualLattice.md#frag-24490cad), [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

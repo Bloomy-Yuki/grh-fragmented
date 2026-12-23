@@ -39,8 +39,10 @@ content_hash: 703cd2dd2b89
 **Depends on:**
 - [`Classes`, `G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HasLevelLifts`](../LinkLattice.lean/15-HasLevelLifts.md#frag-d0af6b27) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 - [`linkMetric`, `linkDiscSq`](../BorderedDeterminant.lean/05-linkMetric-and-1-more.md#frag-aec97c2b) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`IsPrimitiveMatrix`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6f82884e) · `src/Lib/Adelic/Witt/WittTheorem.lean`
@@ -49,11 +51,13 @@ content_hash: 703cd2dd2b89
 - [`isPrimitiveMatrix_iff`](../../../../Lib/Adelic/Witt/WittTheorem.lean/19-isPrimitiveMatrix_iff.md#frag-71398517) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`HasLevelLifts.mul`](../LinkLattice.lean/17-HasLevelLifts.mul.md#frag-078c9e80) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`HasLevelLifts.submatrix`](../LinkLattice.lean/18-HasLevelLifts.submatrix.md#frag-868bbe6c) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`IsAdelic`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/25-IsAdelic.md#frag-70545a74) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`genIndex_det_eq_one`](../../../../Lib/General/Measure/HaarModulus.lean/17-genIndex_det_eq_one.md#frag-3cecdb72) · `src/Lib/General/Measure/HaarModulus.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`nonempty_linkSplitting`](17-nonempty_linkSplitting.md#frag-ee14c3e6)
 <!-- /frag:links -->
 
 <a id="frag-8c3df9c5"></a>
@@ -84,7 +88,7 @@ lemma HasLevelLifts.exists_orthogonal_split [Fintype τ] [DecidableEq τ] {r : �
       HasLevelLifts c γ (finAdeleMatrix m * z + finAdeleMatrix y * v.val) ∧
       S.linkDiscSq m a * S.linkDiscSq y v = S.linkDiscSq (fromCols m y) f := by
 ```
-<sub>`frag:8c3df9c5` · L108–125 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`HasLevelLifts`](../LinkLattice.lean/15-HasLevelLifts.md#frag-d0af6b27), [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad), [`linkMetric`](../BorderedDeterminant.lean/05-linkMetric-and-1-more.md#frag-aec97c2b), [`linkDiscSq`](../BorderedDeterminant.lean/05-linkMetric-and-1-more.md#frag-1013b464)</sub>
+<sub>`frag:8c3df9c5` · L108–125 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`HasLevelLifts`](../LinkLattice.lean/15-HasLevelLifts.md#frag-d0af6b27), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +140,7 @@ TODO(agent): one line saying what this block is.
   simp only [linkDiscSq, h_gram, h_index, map_mul, Rat.cast_mul, abs_mul]
   ring
 ```
-<sub>`frag:06e74d76` · L127–158 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsPrimitiveMatrix`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6f82884e), [`exists_isPrimitiveMatrix_mul_fromBlocks`](../../../../Lib/General/NumberTheory/LatticeCovolumes.lean/08-exists_isPrimitiveMatrix_mul_fromBlocks.md#frag-5292d493), [`intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`isPrimitiveMatrix_iff`](../../../../Lib/Adelic/Witt/WittTheorem.lean/19-isPrimitiveMatrix_iff.md#frag-71398517), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad), [`HasLevelLifts`](../LinkLattice.lean/15-HasLevelLifts.md#frag-d0af6b27) +6 more</sub>
+<sub>`frag:06e74d76` · L127–158 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsPrimitiveMatrix`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6f82884e), [`exists_isPrimitiveMatrix_mul_fromBlocks`](../../../../Lib/General/NumberTheory/LatticeCovolumes.lean/08-exists_isPrimitiveMatrix_mul_fromBlocks.md#frag-5292d493), [`intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`isPrimitiveMatrix_iff`](../../../../Lib/Adelic/Witt/WittTheorem.lean/19-isPrimitiveMatrix_iff.md#frag-71398517), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad), [`HasLevelLifts`](../LinkLattice.lean/15-HasLevelLifts.md#frag-d0af6b27) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

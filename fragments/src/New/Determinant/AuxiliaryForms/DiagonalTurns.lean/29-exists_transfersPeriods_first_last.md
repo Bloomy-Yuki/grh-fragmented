@@ -38,6 +38,7 @@ content_hash: cbfc77474366
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`HasAbsUpToNormPower`](../../Chain/Moduli.lean/07-HasAbsUpToNormPower.md#frag-e4c02c0c) · `src/New/Determinant/Chain/Moduli.lean`
 - [`turnRatio`](../Turns.lean/22-turnRatio.md#frag-9fca7f7c) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
@@ -49,6 +50,7 @@ content_hash: cbfc77474366
 - [`HasAbsUpToNormPower.prod`](../../Chain/Moduli.lean/10-HasAbsUpToNormPower.prod.md#frag-d508bb84) · `src/New/Determinant/Chain/Moduli.lean`
 - [`turn_induction`](../GridPaths.lean/20-turn_induction.md#frag-9eab5bb0) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
 - [`TransfersPeriods.refl`](../Turns.lean/30-TransfersPeriods.refl-and-1-more.md#frag-80c62d9b) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`Turn.mem_product`](../GridPaths.lean/15-Turn.mem_product.md#frag-14918974) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
 
 **Used by:**
 - [`exists_integral_lowerChainUpTo_eq_lastPathPeriod`](../SpanningForms.lean/12-exists_integral_lowerChainUpTo_eq_lastPathPeriod.md#frag-4019f8c5) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
@@ -73,7 +75,7 @@ theorem exists_transfersPeriods_first_last (D : Data P) : ∃ c : D.MFoldTwist �
       (∏ s ∈ range D.m ×ˢ range D.m, D.turnRatio s.1 s.2) ∧
     TransfersPeriods (.first D.m) (.last D.m) (vectorCountBound ^ D.m ^ 2) c := by
 ```
-<sub>`frag:a54ac854` · L690–698 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`HasAbsUpToNormPower`](../../Chain/Moduli.lean/07-HasAbsUpToNormPower.md#frag-e4c02c0c), [`turnRatio`](../Turns.lean/22-turnRatio.md#frag-9fca7f7c), [`TransfersPeriods`](../Turns.lean/29-TransfersPeriods.md#frag-54443c2a), [`vectorCountBound`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e4bc5b70)</sub>
+<sub>`frag:a54ac854` · L690–698 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`HasAbsUpToNormPower`](../../Chain/Moduli.lean/07-HasAbsUpToNormPower.md#frag-e4c02c0c), [`turnRatio`](../Turns.lean/22-turnRatio.md#frag-9fca7f7c), [`TransfersPeriods`](../Turns.lean/29-TransfersPeriods.md#frag-54443c2a), [`vectorCountBound`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e4bc5b70)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +114,7 @@ end New.Data
 
 end
 ```
-<sub>`frag:b792b05a` · L700–718 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`HasAbsUpToNormPower`](../../Chain/Moduli.lean/07-HasAbsUpToNormPower.md#frag-e4c02c0c), [`turnRatio`](../Turns.lean/22-turnRatio.md#frag-9fca7f7c), [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`Turn`](../GridPaths.lean/09-Turn.md#frag-3deba320), [`TransfersPeriods`](../Turns.lean/29-TransfersPeriods.md#frag-54443c2a), [`vectorCountBound`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e4bc5b70), [`exists_transfersPeriods_of_turn`](28-exists_transfersPeriods_of_turn.md#frag-04589cb7) +3 more</sub>
+<sub>`frag:b792b05a` · L700–718 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`HasAbsUpToNormPower`](../../Chain/Moduli.lean/07-HasAbsUpToNormPower.md#frag-e4c02c0c), [`turnRatio`](../Turns.lean/22-turnRatio.md#frag-9fca7f7c), [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`Turn`](../GridPaths.lean/09-Turn.md#frag-3deba320), [`TransfersPeriods`](../Turns.lean/29-TransfersPeriods.md#frag-54443c2a), [`vectorCountBound`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e4bc5b70), [`exists_transfersPeriods_of_turn`](28-exists_transfersPeriods_of_turn.md#frag-04589cb7) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

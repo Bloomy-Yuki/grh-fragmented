@@ -37,6 +37,7 @@ content_hash: d884233bf846
 
 **Depends on:**
 - [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`continuous_locMap`](../Basic.lean/19-continuous_locMap.md#frag-e5299623) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -55,7 +56,7 @@ instance : ContinuousStar (LocProd S) where
   continuous_star := continuous_pi fun w ↦ (continuous_locMap (starRingEnd E)
     (star_eq_iff_star_eq.mp (star_star w.val))).comp (continuous_apply _)
 ```
-<sub>`frag:7d67fa24` · L454–456 · uses [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`continuous_locMap`](../Basic.lean/19-continuous_locMap.md#frag-e5299623)</sub>
+<sub>`frag:7d67fa24` · L454–456 · uses [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`continuous_locMap`](../Basic.lean/19-continuous_locMap.md#frag-e5299623)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

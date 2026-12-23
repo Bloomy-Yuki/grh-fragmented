@@ -38,6 +38,8 @@ content_hash: 8b3650a9c01e
 
 **Depends on:**
 - [`LiftLaw`](23-LiftLaw.md#frag-5de22410)
+- [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ramified`, `liftFn`](18-ramified-and-1-more.md#frag-6f5ef851)
 - [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932)
 - [`reduction`](05-diagN-and-2-more.md#frag-b567c921)
@@ -71,7 +73,7 @@ lemma apply_liftFn_eq_zero_of_smul_invariant (H : LiftLaw π π' L γ) (hφ : φ
       hf _ (x.isUnit.map reduction) hx_one]
   simp [h_fix]
 ```
-<sub>`frag:7e58e926` · L687–701 · uses [`LiftLaw`](23-LiftLaw.md#frag-5de22410), [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851), [`liftFn`](18-ramified-and-1-more.md#frag-957219e5), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932), [`reduction`](05-diagN-and-2-more.md#frag-b567c921)</sub>
+<sub>`frag:7e58e926` · L687–701 · uses [`LiftLaw`](23-LiftLaw.md#frag-5de22410), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851), [`liftFn`](18-ramified-and-1-more.md#frag-957219e5), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932), [`reduction`](05-diagN-and-2-more.md#frag-b567c921)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

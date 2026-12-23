@@ -37,6 +37,8 @@ content_hash: b1be67336238
 
 **Depends on:**
 - [`HodgeH`](../../../Cohomology/Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-666c807b) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`PairH`](15-PairH.md#frag-da28c46b)
 - [`TotalH.comp`](../../../Cohomology/Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`Comparison.restrict`](../../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
@@ -50,6 +52,7 @@ content_hash: b1be67336238
 - [`Comparison.pull`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`H.map`, `H.push`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`H.smul_eq_push`](../../../Cohomology/Etale/Basic.lean/28-H.smul_eq_push.md#frag-b3261c7d) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`_root_.CategoryTheory.Abelian.Ext.toTotalH`](../../../Cohomology/Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-24bbc14a) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
 - [`New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet`](../../../Cohomology/PointClass/LinearIndependence.lean/17-New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet.md#frag-c387d5cc) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
@@ -94,7 +97,7 @@ def hodgeTateMap {q : ℕ} (h : ℕ) : HodgeH N q →ₗ[k] PairH N where
       Comparison.pull, H.map, H.push, Functor.mapExtAddHom, H.smul_eq_push,
       Ext.mapExactFunctor_comp, Ext.mapExactFunctor_mk₀]
 ```
-<sub>`frag:6a86489d` · L423–436 · uses [`HodgeH`](../../../Cohomology/Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`PairH`](15-PairH.md#frag-da28c46b), [`TotalH.comp`](../../../Cohomology/Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`Comparison.restrict`](../../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`toHodgeTest`](04-testMap-and-6-more.md#frag-551ddaa1), [`hodgeCoeff`](../../../Cohomology/Hodge/Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`toSqZero`](09-toSqZero-and-4-more.md#frag-55a14bf8), [`contractionPow`](11-contractionPow.md#frag-979713fa) +8 more</sub>
+<sub>`frag:6a86489d` · L423–436 · uses [`HodgeH`](../../../Cohomology/Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`PairH`](15-PairH.md#frag-da28c46b), [`TotalH.comp`](../../../Cohomology/Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`Comparison.restrict`](../../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`toHodgeTest`](04-testMap-and-6-more.md#frag-551ddaa1), [`hodgeCoeff`](../../../Cohomology/Hodge/Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

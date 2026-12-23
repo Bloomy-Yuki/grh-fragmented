@@ -38,8 +38,10 @@ content_hash: fd441407630c
 
 **Depends on:**
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`𝔸f`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`stdLevel.reduceAt`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -79,7 +81,7 @@ lemma reduction_inclHFin_eq_one_iff {k : U (1 : Matrix 𝔰.κ 𝔰.κ (𝔸f E)
     S.reduction ⟨S.inclHFin k, h_mem⟩ i w = 1 ↔
       stdLevel.reduceAt w ⟨k, (S.inclHFin_mem_latticeStabilizer_iff.mp h_mem).1⟩ = 1 := by
 ```
-<sub>`frag:3655f87d` · L513–524 · uses [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`stdLevel.reduceAt`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f), [`inclHFin_mem_latticeStabilizer_iff`](27-inclHFin_mem_latticeStabilizer_iff.md#frag-9e55ddf0)</sub>
+<sub>`frag:3655f87d` · L513–524 · uses [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`stdLevel.reduceAt`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +117,7 @@ TODO(agent): one line saying what this block is.
   simpa [S.chosenPlaces_q i, h_unit, idele_inv_apply_and_ne_zero, apply_ite, ite_apply,
     middleInclusionMatrix, diagonal, Matrix.mul_apply] using h_row
 ```
-<sub>`frag:9fa9a96a` · L526–541 · uses [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`intGL.map_eq_one`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/16-intGL.map_apply-and-2-more.md#frag-aa27af2c), [`reduceAt_eq_zero`](../../../../Lib/Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-b27a3e56), [`stdLevel.reduceAt`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f), [`inclHFin_mem_latticeStabilizer_iff`](27-inclHFin_mem_latticeStabilizer_iff.md#frag-9e55ddf0), [`forall_inclHFin_sub_one_iff`](22-forall_inclHFin_sub_one_iff.md#frag-e8c67730) +4 more</sub>
+<sub>`frag:9fa9a96a` · L526–541 · uses [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`intGL.map_eq_one`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/16-intGL.map_apply-and-2-more.md#frag-aa27af2c), [`reduceAt_eq_zero`](../../../../Lib/Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-b27a3e56), [`stdLevel.reduceAt`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

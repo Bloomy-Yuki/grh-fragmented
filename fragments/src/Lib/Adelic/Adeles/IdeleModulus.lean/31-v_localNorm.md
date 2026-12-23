@@ -37,6 +37,7 @@ content_hash: f6650b250920
 
 **Depends on:**
 - [`FinPlace.below`](../Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.q`, `LocField`](../Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localNorm`](25-localNorm.md#frag-c6bd3081)
 - [`norm_localNorm`](30-norm_localNorm.md#frag-a68f5a2b)
@@ -70,7 +71,7 @@ end New
 
 end NormAbsValue
 ```
-<sub>`frag:cde13c0c` · L647–659 · uses [`FinPlace.below`](../Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`FinPlace.q`](../Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`LocField`](../Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`localNorm`](25-localNorm.md#frag-c6bd3081), [`norm_localNorm`](30-norm_localNorm.md#frag-a68f5a2b)</sub>
+<sub>`frag:cde13c0c` · L647–659 · uses [`FinPlace.below`](../Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.q`](../Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`LocField`](../Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`localNorm`](25-localNorm.md#frag-c6bd3081), [`norm_localNorm`](30-norm_localNorm.md#frag-a68f5a2b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

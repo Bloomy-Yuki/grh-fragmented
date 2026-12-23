@@ -37,6 +37,7 @@ content_hash: 22f5e3ae2ed3
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -73,7 +74,7 @@ theorem _root_.New.Data.isEigenform_of_hasHeckePolyAt [DecidableEq n] (D : Data 
 
 end DescentPair
 ```
-<sub>`frag:28bc9393` · L486–497 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`X`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`IsSplitOffLevel`](../../../Spanning/Multiplicities/HeckeEigensystems.lean/05-IsSplitOffLevel.md#frag-e2d81b5e), [`HasHeckePolyAt`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-83ab1a2d), [`IsEigenform`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7013507b) +3 more</sub>
+<sub>`frag:28bc9393` · L486–497 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`X`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`IsSplitOffLevel`](../../../Spanning/Multiplicities/HeckeEigensystems.lean/05-IsSplitOffLevel.md#frag-e2d81b5e), [`HasHeckePolyAt`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-83ab1a2d) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

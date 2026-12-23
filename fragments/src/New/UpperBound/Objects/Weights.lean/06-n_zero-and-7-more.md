@@ -115,7 +115,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma n_succ (j : ℕ) : D.n (j + 1) = D.n j + (D.t + 1) := by grind [n]
 ```
-<sub>`frag:c9a5f5e6` · L129–129 · uses [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc)</sub>
+<sub>`frag:c9a5f5e6` · L129–129 · uses [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +136,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma k_le_n (j : ℕ) : D.k ≤ D.n j := by simp [n]
 ```
-<sub>`frag:8426ab28` · L132–132 · uses [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610)</sub>
+<sub>`frag:8426ab28` · L132–132 · uses [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -157,7 +157,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma n_pos (j : ℕ) : 0 < D.n j := D.k_pos.trans_le (D.k_le_n j)
 ```
-<sub>`frag:25a94e31` · L135–135 · uses [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`k_pos`](../../../Reduction/Data/Magnitudes.lean/31-hundred_mul_m_le_k-and-3-more.md#frag-ddb2f02b), [`k_le_n`](#frag-8426ab28)</sub>
+<sub>`frag:25a94e31` · L135–135 · uses [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`k_pos`](../../../Reduction/Data/Magnitudes.lean/31-hundred_mul_m_le_k-and-3-more.md#frag-ddb2f02b), [`k_le_n`](#frag-8426ab28)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -179,7 +179,7 @@ TODO(agent): one line saying what this block is.
 /-- Each rank `n_j = k + j (t + 1)` is even, as `k` is even and `t` is odd. -/
 lemma n_even (j : ℕ) : Even (D.n j) := D.k_even.add (D.t_odd.add_one.mul_left j)
 ```
-<sub>`frag:fe1f396e` · L138–139 · uses [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`k_even`](../../../Reduction/Data/Magnitudes.lean/31-hundred_mul_m_le_k-and-3-more.md#frag-c4b74349), [`t_odd`](../../../Reduction/Data/Magnitudes.lean/32-t_odd.md#frag-e4ab4bb3)</sub>
+<sub>`frag:fe1f396e` · L138–139 · uses [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`k_even`](../../../Reduction/Data/Magnitudes.lean/31-hundred_mul_m_le_k-and-3-more.md#frag-c4b74349), [`t_odd`](../../../Reduction/Data/Magnitudes.lean/32-t_odd.md#frag-e4ab4bb3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -203,7 +203,7 @@ lemma liftWeight_add (j : ℕ) (τ : D.Φ) (i : ℕ) :
   simp only [liftWeight_eq]
   ring
 ```
-<sub>`frag:6a38ad8a` · L142–145 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`liftWeight_eq`](../../../Reduction/Data/Magnitudes.lean/05-cast_a-and-9-more.md#frag-7abb7ccf)</sub>
+<sub>`frag:6a38ad8a` · L142–145 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`liftWeight_eq`](../../../Reduction/Data/Magnitudes.lean/05-cast_a-and-9-more.md#frag-7abb7ccf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -225,7 +225,7 @@ TODO(agent): one line saying what this block is.
 lemma liftWeight_succ (j : ℕ) (τ : D.Φ) : D.liftWeight (j + 1) τ = D.liftWeight j τ + D.gap := by
   rw [liftWeight_add, one_mul]
 ```
-<sub>`frag:8a3cfc26` · L148–149 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`liftWeight_add`](#frag-6a38ad8a)</sub>
+<sub>`frag:8a3cfc26` · L148–149 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`liftWeight_add`](#frag-6a38ad8a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -247,7 +247,7 @@ TODO(agent): one line saying what this block is.
 lemma halfGap_le_liftWeight (j : ℕ) (τ : D.Φ) :
     D.halfGap ≤ D.liftWeight j τ := by simp [liftWeight_eq]
 ```
-<sub>`frag:20352beb` · L152–153 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`liftWeight_eq`](../../../Reduction/Data/Magnitudes.lean/05-cast_a-and-9-more.md#frag-7abb7ccf)</sub>
+<sub>`frag:20352beb` · L152–153 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`liftWeight_eq`](../../../Reduction/Data/Magnitudes.lean/05-cast_a-and-9-more.md#frag-7abb7ccf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

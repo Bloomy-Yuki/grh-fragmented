@@ -44,6 +44,7 @@ content_hash: 49704017c837
 - [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`modTransposedLift`](../../../../Lib/Weil/Seesaw.lean/02-kernelPair-and-2-more.md#frag-2c74c6d6) · `src/Lib/Weil/Seesaw.lean`
 - [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`modKernel`](../../../../Lib/Weil/DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -54,6 +55,7 @@ content_hash: 49704017c837
 - [`Space.lift`](../../../../Lib/Weil/DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`pairTheta`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`New.rep_apply_apply`](../../../../Lib/General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
+- [`coe_formLift`](../../../../Lib/Weil/Lift.lean/32-coe_formLift-and-3-more.md#frag-067a29e7) · `src/Lib/Weil/Lift.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -89,7 +91,7 @@ lemma Exchange.IsEdgeFamily.modTransposedLift_formRep_inv_apply
     ← ThetaKernel.lift_omega_left _ x.prop.toIsAutomorphic (1, u)]
   simp [Space.lift, modKernel, pairTheta, rep_apply_apply]
 ```
-<sub>`frag:9b551210` · L134–154 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`IsEdgeFamily`](../../../../Lib/Weil/Seesaw.lean/04-IsConjKernelPair-and-1-more.md#frag-29573692), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +10 more</sub>
+<sub>`frag:9b551210` · L134–154 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`IsEdgeFamily`](../../../../Lib/Weil/Seesaw.lean/04-IsConjKernelPair-and-1-more.md#frag-29573692), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

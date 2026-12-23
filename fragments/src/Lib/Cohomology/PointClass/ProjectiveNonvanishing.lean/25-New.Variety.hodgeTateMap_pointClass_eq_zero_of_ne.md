@@ -47,6 +47,7 @@ content_hash: 0866eecadb8a
 - [`constMap`, `scaledGraph`](../../Hodge/FixedPointFormula.lean/11-scaledGraph-and-1-more.md#frag-6a983f40) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`map_map_structureMap`](../../../General/Geometry/EtaleCharts.lean/16-map_map_structureMap.md#frag-f5aad43c) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`HasJacobianRatio`](../../Hodge/FixedPointFormula.lean/04-HasJacobianRatio.md#frag-1d2b5ae2) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`EtaleChart.eq_comp_of_map_point_eq`](../../../General/Geometry/EtaleCharts.lean/07-EtaleChart.mem_locus_iff-and-2-more.md#frag-4d04ee1a) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`HodgeH`, `HodgeH.map`](../../Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-666c807b) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`freeAb`, `H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HodgeH.scale`](../../Hodge/Site.lean/21-HodgeH.scale.md#frag-196d5ade) · `src/Lib/Cohomology/Hodge/Site.lean`
@@ -128,7 +129,7 @@ TODO(agent): one line saying what this block is.
   have h_pow_cast : ((2 ^ l : ℕ) : k) = (2 ^ d : ℕ) := by simpa [smul_left_inj h_ne] using h_two
   exact hl (Nat.pow_right_injective le_rfl (Nat.cast_injective h_pow_cast))
 ```
-<sub>`frag:69f555d7` · L834–864 · uses [`exists_diagonal_map_scaledGraph_eq_sum_pointClass`](../../Hodge/FixedPointFormula.lean/20-exists_diagonal_map_scaledGraph_eq_sum_pointClass.md#frag-d7e46406), [`IsCoincidenceSet`](../../Hodge/FixedPointFormula.lean/02-ConstIfCoincident-and-1-more.md#frag-5b3313ac), [`constMap`](../../Hodge/FixedPointFormula.lean/11-scaledGraph-and-1-more.md#frag-6a983f40), [`ConstIfCoincident`](../../Hodge/FixedPointFormula.lean/02-ConstIfCoincident-and-1-more.md#frag-f4930b38), [`map_map_structureMap`](../../../General/Geometry/EtaleCharts.lean/16-map_map_structureMap.md#frag-f5aad43c), [`HasJacobianRatio`](../../Hodge/FixedPointFormula.lean/04-HasJacobianRatio.md#frag-1d2b5ae2), [`HodgeH`](../../Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) +9 more</sub>
+<sub>`frag:69f555d7` · L834–864 · uses [`exists_diagonal_map_scaledGraph_eq_sum_pointClass`](../../Hodge/FixedPointFormula.lean/20-exists_diagonal_map_scaledGraph_eq_sum_pointClass.md#frag-d7e46406), [`IsCoincidenceSet`](../../Hodge/FixedPointFormula.lean/02-ConstIfCoincident-and-1-more.md#frag-5b3313ac), [`constMap`](../../Hodge/FixedPointFormula.lean/11-scaledGraph-and-1-more.md#frag-6a983f40), [`ConstIfCoincident`](../../Hodge/FixedPointFormula.lean/02-ConstIfCoincident-and-1-more.md#frag-f4930b38), [`map_map_structureMap`](../../../General/Geometry/EtaleCharts.lean/16-map_map_structureMap.md#frag-f5aad43c), [`HasJacobianRatio`](../../Hodge/FixedPointFormula.lean/04-HasJacobianRatio.md#frag-1d2b5ae2), [`EtaleChart.eq_comp_of_map_point_eq`](../../../General/Geometry/EtaleCharts.lean/07-EtaleChart.mem_locus_iff-and-2-more.md#frag-4d04ee1a), [`HodgeH`](../../Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-666c807b) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

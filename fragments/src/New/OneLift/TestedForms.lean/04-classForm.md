@@ -39,9 +39,12 @@ content_hash: 96b4060aef31
 - [`Gf`](../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`WeylIndex`](../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`columnCount`, `detExp`](../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`FormV`, `levelChar`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`deltaForm`](../../../Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean/16-deltaForm.md#frag-8319cd9d) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 - [`stdSpace`](../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`embFin`](../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space.weightRep`](../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 
 **Used by:**
 - [`normalizedDescent_classForm_mul`](../ComparisonOperator/GluedForms.lean/07-normalizedDescent_classForm_mul.md#frag-81c621e5) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
@@ -71,7 +74,7 @@ its vectors. -/
 noncomputable def classForm (h : Gf E n) : (WeylIndex n O.columnCount → ℂ) →ₗ[ℂ] O.FormV :=
   deltaForm (stdSpace E n).embFin ((stdSpace E n).weightRep O.columnCount O.detExp) O.levelChar h
 ```
-<sub>`frag:7ef00652` · L123–131 · uses [`Gf`](../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`columnCount`](../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`deltaForm`](../../../Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean/16-deltaForm.md#frag-8319cd9d), [`stdSpace`](../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`detExp`](../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-e88664d9), [`levelChar`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-d8355916)</sub>
+<sub>`frag:7ef00652` · L123–131 · uses [`Gf`](../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`columnCount`](../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`deltaForm`](../../../Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean/16-deltaForm.md#frag-8319cd9d), [`stdSpace`](../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`detExp`](../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-e88664d9) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

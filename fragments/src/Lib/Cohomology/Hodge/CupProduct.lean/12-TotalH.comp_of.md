@@ -37,6 +37,7 @@ content_hash: 2a8b7ff2bfc3
 
 **Depends on:**
 - [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8)
 - [`TotalH.comp_def`](11-TotalH.comp_def.md#frag-5f44a29f)
 
@@ -75,7 +76,7 @@ lemma TotalH.comp_of (x : H M N a) (y : H N F b) (h : a + b = n) :
   subst h
   simp [comp_def]
 ```
-<sub>`frag:3a0fa2cc` · L163–169 · uses [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8), [`TotalH.comp_def`](11-TotalH.comp_def.md#frag-5f44a29f)</sub>
+<sub>`frag:3a0fa2cc` · L163–169 · uses [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8), [`TotalH.comp_def`](11-TotalH.comp_def.md#frag-5f44a29f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

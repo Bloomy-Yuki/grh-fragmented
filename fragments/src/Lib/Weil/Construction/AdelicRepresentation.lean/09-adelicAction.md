@@ -56,6 +56,8 @@ content_hash: 59368f6095ad
 - [`OrthogonalSum`](../WeilOperators.lean/20-OrthogonalSum.md#frag-5e1c7efb) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`adelicSum`](04-adelicSum.md#frag-6dd420eb)
 - [`realVac`](../../Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554) · `src/Lib/Weil/Fock/Basic.lean`
+- [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`OrthogonalSum.integral_eq_integral_prod`](../WeilOperators.lean/24-OrthogonalSum.measurePreserving_equiv-and-1-more.md#frag-0a80055f) · `src/Lib/Weil/Construction/WeilOperators.lean`
 
 **Used by:**
 - [`weilMultiplier_inv`](10-weilMultiplier_inv.md#frag-0ea2822f)
@@ -105,7 +107,7 @@ def adelicAction : (adelicHeisenberg E s).MultiplierAction vacuumMeasure vacuumF
       ← integral_prod_mul, mul_mul_mul_comm _ _ (_ * _), mul_mul_mul_comm _ (realVac _),
       mul_mul_mul_comm _ (realMultiplier _)] using! h_mul.trans (one_mul 1)
 ```
-<sub>`frag:9c3e95d9` · L199–225 · uses [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`vacuumMeasure`](06-weilMultiplier-and-3-more.md#frag-cabd9388), [`vacuumFn`](../WeilData.lean/06-vacuumFn.md#frag-8520e30c), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`weilMultiplier`](06-weilMultiplier-and-3-more.md#frag-60659bd4), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`form_mulVec_mulVec`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-0b32633e), [`realAction`](../../Fock/Basic.lean/21-realAction.md#frag-c33e927c) +13 more</sub>
+<sub>`frag:9c3e95d9` · L199–225 · uses [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`vacuumMeasure`](06-weilMultiplier-and-3-more.md#frag-cabd9388), [`vacuumFn`](../WeilData.lean/06-vacuumFn.md#frag-8520e30c), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`weilMultiplier`](06-weilMultiplier-and-3-more.md#frag-60659bd4), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`form_mulVec_mulVec`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-0b32633e), [`realAction`](../../Fock/Basic.lean/21-realAction.md#frag-c33e927c) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

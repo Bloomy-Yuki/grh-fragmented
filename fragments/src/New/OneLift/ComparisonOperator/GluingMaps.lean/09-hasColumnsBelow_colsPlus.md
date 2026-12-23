@@ -39,8 +39,11 @@ content_hash: 7b8a0ff59821
 - [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`HasColumnsBelow`](../../../../Lib/GLn/Dual.lean/27-HasColumnsBelow.md#frag-b3969ba9) · `src/Lib/GLn/Dual.lean`
 - [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`t`, `posRank`, `halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
 - [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`hundred_mul_m_add_nine_lt_k`, `t_eq_five_mul_r`, `card_firstFactorIndex`](../ExchangeData.lean/17-kernelWeight_of_eq_one-and-5-more.md#frag-7a5a8bc4) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
@@ -73,7 +76,7 @@ of `V″` and below the rank of `V_j`. -/
 lemma hasColumnsBelow_colsPlus :
     HasColumnsBelow (D.RowIndex ⊕ Fin D.t) (FirstFactorIndex j) (D.descentPair ϑ j).colsPlus := by
 ```
-<sub>`frag:d78a9ebc` · L146–153 · uses [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`HasColumnsBelow`](../../../../Lib/GLn/Dual.lean/27-HasColumnsBelow.md#frag-b3969ba9), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573)</sub>
+<sub>`frag:d78a9ebc` · L146–153 · uses [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`HasColumnsBelow`](../../../../Lib/GLn/Dual.lean/27-HasColumnsBelow.md#frag-b3969ba9), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +112,7 @@ TODO(agent): one line saying what this block is.
     simp only [descentPair]
     omega
 ```
-<sub>`frag:31dd6654` · L155–170 · uses [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`hundred_mul_m_add_nine_lt_k`](../ExchangeData.lean/17-kernelWeight_of_eq_one-and-5-more.md#frag-7a5a8bc4), [`r_add_one`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-7f5f3d10), [`hasColumnsBelow_of_eq_zero`](07-hasColumnsBelow_of_eq_zero.md#frag-7e4566a3), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`t_eq_five_mul_r`](../ExchangeData.lean/17-kernelWeight_of_eq_one-and-5-more.md#frag-dc14d33b), [`card_firstFactorIndex`](../ExchangeData.lean/17-kernelWeight_of_eq_one-and-5-more.md#frag-bb4c2a90), [`card_rowIndex_sum_fin`](../../../UpperBound/Objects/Rows.lean/31-card_rowIndex_sum_fin.md#frag-07cb53f2) +6 more</sub>
+<sub>`frag:31dd6654` · L155–170 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`hundred_mul_m_add_nine_lt_k`](../ExchangeData.lean/17-kernelWeight_of_eq_one-and-5-more.md#frag-7a5a8bc4), [`r_add_one`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-7f5f3d10), [`hasColumnsBelow_of_eq_zero`](07-hasColumnsBelow_of_eq_zero.md#frag-7e4566a3), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`t_eq_five_mul_r`](../ExchangeData.lean/17-kernelWeight_of_eq_one-and-5-more.md#frag-dc14d33b) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: 79d8e50623c6
 
 **Depends on:**
 - [`G`, `ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameImage_mulVec`](../BesselLevelStructure.lean/20-frameImage_one_mulVec-and-2-more.md#frag-b087d057) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`form_mulVec_mulVec`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-0b32633e) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -62,7 +64,7 @@ lemma form_frameImage_mulVec (γ : S.G E) (y : Fin (𝔰.ϱ + 1) → E) :
       star (frameImage 1 *ᵥ y) ⬝ᵥ (S.ratMiddle E).splitGram *ᵥ frameImage 1 *ᵥ y := by
   rw [frameImage_mulVec γ.val.val, U.form_mulVec_mulVec γ]
 ```
-<sub>`frag:e5ae94a6` · L194–199 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`frameImage_mulVec`](../BesselLevelStructure.lean/20-frameImage_one_mulVec-and-2-more.md#frag-b087d057), [`form_mulVec_mulVec`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-0b32633e)</sub>
+<sub>`frag:e5ae94a6` · L194–199 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`frameImage_mulVec`](../BesselLevelStructure.lean/20-frameImage_one_mulVec-and-2-more.md#frag-b087d057), [`form_mulVec_mulVec`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-0b32633e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,11 @@ content_hash: 3806eb4098c2
 **Source:** [`src/New/Spanning/Frames/StandardLevel.lean` L584–597](../../../../../../src/New/Spanning/Frames/StandardLevel.lean#L584-L597) · **File overview:** [StandardLevel.lean](README.md)
 
 **Depends on:**
+- [`IntegralPlace.IsLargeLatticeData`](08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7)
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`blockRank`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-f156b292) · `src/New/Spanning/Frames/Levels.lean`
 - [`IsDisintegration`](../../../../Lib/General/Measure/QuadricDisintegration.lean/13-IsDisintegration.md#frag-233cecf4) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`coordinateBox`](../../../../Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean/02-coordinateBox.md#frag-24fe522c) · `src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`
@@ -74,7 +79,7 @@ lemma exists_kernel_isDisintegration_coordinateBox_le :
   exists_kernel_isDisintegration_le h.psi_add_star h.idealZeta_le_two
     (Fintype.card_fin _) (by lia)
 ```
-<sub>`frag:1e98b99d` · L584–597 · uses [`blockRank`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-f156b292), [`IsDisintegration`](../../../../Lib/General/Measure/QuadricDisintegration.lean/13-IsDisintegration.md#frag-233cecf4), [`coordinateBox`](../../../../Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean/02-coordinateBox.md#frag-24fe522c), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`idealZeta`](../../../../Lib/SiegelWeil/Mass.lean/09-idealZeta.md#frag-286c357b), [`IntegralPlace.exists_kernel_isDisintegration_le`](../../../../Lib/SiegelWeil/OneVector/StandardQuadrics.lean/06-IntegralPlace.exists_kernel_isDisintegration_le.md#frag-4d2e8f11), [`idealZeta_le_two`](21-boxSet_eq-and-3-more.md#frag-dcd226bc)</sub>
+<sub>`frag:1e98b99d` · L584–597 · uses [`IntegralPlace.IsLargeLatticeData`](08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`blockRank`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-f156b292), [`IsDisintegration`](../../../../Lib/General/Measure/QuadricDisintegration.lean/13-IsDisintegration.md#frag-233cecf4), [`coordinateBox`](../../../../Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean/02-coordinateBox.md#frag-24fe522c) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

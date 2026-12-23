@@ -38,15 +38,19 @@ content_hash: 2dc9851505cb
 **Depends on:**
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Space.adelicPoints`](10-Space.adelicPoints.md#frag-9c32b299)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.ratPoints`](11-Space.ratPoints.md#frag-52e72eb6)
 - [`Space.compactSpace_adelicPoints_quotient`](17-Space.compactSpace_adelicPoints_quotient.md#frag-26f90124)
 - [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
+- [`IsShortPair`](../KernelDecay.lean/03-IsShortPair.md#frag-80cbfd41) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`exists_norm_schrodingerOp_le_of_isShortPair`](../KernelDecay.lean/11-exists_norm_schrodingerOp_le_of_isShortPair.md#frag-11f36ef3) · `src/Lib/Weil/DualPair/KernelDecay.lean`
 - [`Space.subspaceMean_span_range`](19-Space.subspaceMean_span_range.md#frag-9bd86d56)
 - [`Space.exists_eq_subspaceMean`](22-Space.exists_eq_subspaceMean.md#frag-a168ae68)
 - [`Space.subspaceMean_rho`](23-Space.subspaceMean_rho.md#frag-6f958424)
 - [`Space.exists_norm_sub_subspaceMean_le`](28-Space.exists_norm_sub_subspaceMean_le.md#frag-dda6ff7c)
+- [`subspaceMean_theta_sub_zeroTerm_eq_zero`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/09-subspaceMean_theta_sub_zeroTerm_eq_zero.md#frag-badf1ea5) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 <!-- /frag:links -->
 
 <a id="frag-2e6bab7b"></a>
@@ -65,7 +69,7 @@ noncomputable def Space.subspaceMean (Z : Submodule E (n → E)) (F : (n → �
   haveI : CompactSpace (V.adelicPoints Z ⧸ V.ratPoints Z) := V.compactSpace_adelicPoints_quotient Z
   quotMean (V.ratPoints Z) fun x : V.adelicPoints Z ↦ F x
 ```
-<sub>`frag:2e6bab7b` · L343–348 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space.adelicPoints`](10-Space.adelicPoints.md#frag-9c32b299), [`Space.ratPoints`](11-Space.ratPoints.md#frag-52e72eb6), [`Space.compactSpace_adelicPoints_quotient`](17-Space.compactSpace_adelicPoints_quotient.md#frag-26f90124), [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4)</sub>
+<sub>`frag:2e6bab7b` · L343–348 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space.adelicPoints`](10-Space.adelicPoints.md#frag-9c32b299), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.ratPoints`](11-Space.ratPoints.md#frag-52e72eb6), [`Space.compactSpace_adelicPoints_quotient`](17-Space.compactSpace_adelicPoints_quotient.md#frag-26f90124), [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

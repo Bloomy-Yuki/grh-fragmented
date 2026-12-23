@@ -43,6 +43,8 @@ content_hash: f674a2e36eb4
 - [`IsTriangle.exists_chainCommutes`](15-IsTriangle.exists_chainCommutes.md#frag-8248889d)
 
 **Used by:**
+- [`eq_zero_of_weightedChain_triangleLift_eq_zero`](../../AuxiliaryForms/FirstPath.lean/07-eq_zero_of_weightedChain_triangleLift_eq_zero.md#frag-f901a338) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`lowerChainAtLevel_injective`](../ChainNorms.lean/25-lowerChainAtLevel_injective.md#frag-c56b15d2) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`IsTriangle.ne_zero_of_chainCommutes`](19-IsTriangle.ne_zero_of_chainCommutes.md#frag-aabc6b71)
 <!-- /frag:links -->
 

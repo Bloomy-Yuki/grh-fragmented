@@ -37,6 +37,7 @@ content_hash: ec4fe0bf2d42
 
 **Depends on:**
 - [`principalMinor`](../../../General/LinearAlgebra/HermitianMatrices.lean/05-principalMinor.md#frag-0640c3e0) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
+- [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
 - [`exists_integrable_fockMoment_coneIntegrand_le`](../../../SiegelWeil/Tower/RealConeIntegral.lean/09-exists_integrable_fockMoment_coneIntegrand_le.md#frag-445aa353) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
@@ -46,6 +47,7 @@ content_hash: ec4fe0bf2d42
 - [`omega_integrated`](../../Construction/VacuumProjections.lean/15-omega_integrated.md#frag-a081f1ce) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`projOn_omega`](../../Construction/VacuumProjections.lean/39-projOn_omega.md#frag-e4ce8864) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`conj_weilMultiplier_of_eq_neg`](../../DualPair/FiniteAction.lean/22-conj_weilMultiplier_of_eq_neg.md#frag-fcec474a) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`_root_.New.norm_realPairWeil_le`](../../DualPair/ThetaLiftConvergence.lean/06-_root_.New.norm_realPairWeil_le.md#frag-472e8254) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`_root_.New.exists_norm_pairWeil_mul_real_le`](../../DualPair/ThetaLiftConvergence.lean/07-_root_.New.exists_norm_pairWeil_mul_real_le.md#frag-4866052a) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`Fock.realMultiplier_of_mem_blockDiagAlg`](../../DualPair/WeilAction.lean/22-Fock.realMultiplier_of_mem_blockDiagAlg.md#frag-a4e04552) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`weilMultiplier_mul_of_mem_maxCompact`](../../DualPair/WeilAction.lean/25-weilMultiplier_mul_of_mem_maxCompact.md#frag-9ab6db03) · `src/Lib/Weil/DualPair/WeilAction.lean`
@@ -82,7 +84,7 @@ content_hash: ec4fe0bf2d42
 the indices of sign −1. -/
 noncomputable def realMultiplier : ℂ := starRingEnd ℂ (principalMinor u (ε · = -1))
 ```
-<sub>`frag:908ff84c` · L216–218 · uses [`principalMinor`](../../../General/LinearAlgebra/HermitianMatrices.lean/05-principalMinor.md#frag-0640c3e0)</sub>
+<sub>`frag:908ff84c` · L216–218 · uses [`principalMinor`](../../../General/LinearAlgebra/HermitianMatrices.lean/05-principalMinor.md#frag-0640c3e0), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

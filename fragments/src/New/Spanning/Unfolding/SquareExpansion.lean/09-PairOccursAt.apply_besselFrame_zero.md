@@ -37,11 +37,14 @@ content_hash: 35908ae55291
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`PairOccursAt`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ab954c27) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) · `src/Lib/General/Groups/BesselGroups.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_scalar_mul_besselS`](14-exists_scalar_mul_besselS.md#frag-beac82c0)
 <!-- /frag:links -->
 
 <a id="frag-abd51b26"></a>
@@ -62,7 +65,7 @@ lemma PairOccursAt.apply_besselFrame_zero {γ : S.G E} {ζ : E}
   simpa [mulVec_eq_sum, Fin.sum_univ_succ, hx, hy, h_zero, Matrix.one_apply] using
     congrFun hxy.symm (𝔰.besselFrame 0)
 ```
-<sub>`frag:abd51b26` · L136–143 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`PairOccursAt`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ab954c27), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b)</sub>
+<sub>`frag:abd51b26` · L136–143 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PairOccursAt`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ab954c27), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

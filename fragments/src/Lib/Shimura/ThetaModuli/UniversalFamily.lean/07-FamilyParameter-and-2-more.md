@@ -50,10 +50,17 @@ content_hash: 1a09d6bf03d3
 - [`exists_isHomogeneousCoords_levelCoords`](08-exists_isHomogeneousCoords_levelCoords.md#frag-f5b5d33f)
 - [`levelPoint`](09-levelPoint.md#frag-bf945938)
 - [`isHomogeneousCoords_levelPoint`](10-isHomogeneousCoords_levelPoint.md#frag-299a8ff3)
-- [`ThetaClosure`, `coordBundle`](11-ThetaClosure-and-3-more.md#frag-79c1f197)
+- [`ThetaClosure`, `coordBundle`, `complexPoint`, `toIntegers`](11-ThetaClosure-and-3-more.md#frag-79c1f197)
+- [`isLinearSystem_coordBundle`, `isHomogeneousCoords_complexPoint`](12-isLinearSystem_coordBundle-and-1-more.md#frag-cd703ad1)
+- [`hasProjEmbedding`](13-hasProjEmbedding.md#frag-4481a558)
+- [`isProjEmbedding_pi_coordBundle`](14-isProjEmbedding_pi_coordBundle.md#frag-84934007)
+- [`exists_arc_isGoodAt`](15-exists_arc_isGoodAt.md#frag-523f9933)
+- [`HasThetaFibres`](16-HasThetaFibres.md#frag-f3ba05bd)
+- [`exists_hasThetaFibres`](17-exists_hasThetaFibres.md#frag-a78ee850)
 - [`holomorphicAt_complexPoint`](18-holomorphicAt_complexPoint.md#frag-b5c1d358)
 - [`holomorphicAt_uniformisation`](19-holomorphicAt_uniformisation.md#frag-c9801a45)
 - [`point_eq_of_isLevelIso`](20-point_eq_of_isLevelIso.md#frag-93868f8b)
+- [`IsGenericParameter`](21-IsGenericParameter.md#frag-5854b76d)
 - [`exists_finite_isDenseFamily`](22-exists_finite_isDenseFamily.md#frag-2c4acfcc)
 - [`exists_smooth_near_arc`](23-exists_smooth_near_arc.md#frag-0c2b5c0c)
 <!-- /frag:links -->
@@ -96,7 +103,7 @@ abbrev FamilyParameter.torus (a : FamilyParameter D) :
     ThetaTorus D a.1.frame (a.1.reflection a.2) (BallFibre E D.Index) :=
   a.1.torus a.2
 ```
-<sub>`frag:cdd90942` · L206–209 · uses [`FamilyParameter`](#frag-d6fa3177), [`ThetaTorus`](../PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`BallFibre`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c)</sub>
+<sub>`frag:cdd90942` · L206–209 · uses [`FamilyParameter`](#frag-d6fa3177), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`ThetaTorus`](../PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`BallFibre`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +127,7 @@ abbrev FamilyParameter.levelCoords (a : FamilyParameter D) (ω : D.levelTorsion)
     (j : D.dualTorsion) : ℂ :=
   a.torus.thetaCoord j (a.torus.torsionLift ω)
 ```
-<sub>`frag:e2a3844b` · L212–215 · uses [`FamilyParameter`](#frag-d6fa3177), [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`FamilyParameter.torus`](#frag-cdd90942)</sub>
+<sub>`frag:e2a3844b` · L212–215 · uses [`FamilyParameter`](#frag-d6fa3177), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`FamilyParameter.torus`](#frag-cdd90942)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

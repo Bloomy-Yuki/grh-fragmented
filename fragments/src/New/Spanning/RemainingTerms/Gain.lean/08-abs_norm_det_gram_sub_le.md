@@ -38,7 +38,9 @@ content_hash: 169670051de3
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a) · `src/New/Spanning/Unfolding/Link.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`map_conjTranspose`](../SiegelLemma.lean/03-finAdeleMatrix_conjTranspose-and-3-more.md#frag-d3f29929) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 - [`positiveGram_posDef`](07-positiveGram_posDef.md#frag-c551d4f9)
 - [`ostrowski_taussky`](../../../../Lib/General/Analysis/GaussianIntegral.lean/04-ostrowski_taussky.md#frag-587b40e3) · `src/Lib/General/Analysis/GaussianIntegral.lean`
@@ -69,7 +71,7 @@ lemma abs_norm_det_gram_sub_le {i : ℕ} {b b' : Matrix 𝔰.MiddleIndex (Fin i)
       (2 ^ 2) ^ (2 * i * numInfPlaces E) *
         |(Algebra.norm ℚ (bᴴ * S.positiveGram * b).det : ℝ)| := by
 ```
-<sub>`frag:c9ec673b` · L129–138 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a)</sub>
+<sub>`frag:c9ec673b` · L129–138 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +123,7 @@ TODO(agent): one line saying what this block is.
         |(Algebra.norm ℚ (bᴴ * S.positiveGram * b).det : ℝ)| := by
       rw [abs_norm_det_smul h_two, ← mul_assoc, ← mul_pow, sq]
 ```
-<sub>`frag:19c221ca` · L140–171 · uses [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`map_conjTranspose`](../SiegelLemma.lean/03-finAdeleMatrix_conjTranspose-and-3-more.md#frag-d3f29929), [`positiveGram_posDef`](07-positiveGram_posDef.md#frag-c551d4f9), [`ostrowski_taussky`](../../../../Lib/General/Analysis/GaussianIntegral.lean/04-ostrowski_taussky.md#frag-587b40e3), [`abs_norm_eq_prod_norm_sq`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/14-f_star-and-1-more.md#frag-a2080643), [`abs_norm_det_smul`](06-abs_norm_det_smul.md#frag-020266af)</sub>
+<sub>`frag:19c221ca` · L140–171 · uses [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`map_conjTranspose`](../SiegelLemma.lean/03-finAdeleMatrix_conjTranspose-and-3-more.md#frag-d3f29929), [`positiveGram_posDef`](07-positiveGram_posDef.md#frag-c551d4f9), [`ostrowski_taussky`](../../../../Lib/General/Analysis/GaussianIntegral.lean/04-ostrowski_taussky.md#frag-587b40e3), [`abs_norm_eq_prod_norm_sq`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/14-f_star-and-1-more.md#frag-a2080643) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

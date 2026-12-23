@@ -37,6 +37,8 @@ content_hash: d5f0102e928f
 **Source:** [`src/New/Spanning/Frames/FiberMeasures.lean` L311–341](../../../../../../src/New/Spanning/Frames/FiberMeasures.lean#L311-L341) · **File overview:** [FiberMeasures.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`lastEntrySphereIndex`](03-Place.normFiberMeasure-and-1-more.md#frag-cde87387)
 - [`vectorOfLastEntry`](../StandardLevel.lean/02-vectorOfLastEntry.md#frag-968d4da7) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`lastVectorQuadric`](06-lastVectorQuadric.md#frag-5b4805e1)
@@ -75,7 +77,7 @@ lemma IntegralPlace.ae_vectorOfLastEntry_mem_lastVectorQuadric (hN : π * star (
     ∀ᵐ x : 𝔰.κ → A ∂P.normFiberMeasure 𝔰.κ (lastEntrySphereIndex π t),
       vectorOfLastEntry π t x ∈ lastVectorQuadric (latticeMiddleGram 𝔰 N) := by
 ```
-<sub>`frag:247c7bfb` · L311–320 · uses [`lastEntrySphereIndex`](03-Place.normFiberMeasure-and-1-more.md#frag-cde87387), [`vectorOfLastEntry`](../StandardLevel.lean/02-vectorOfLastEntry.md#frag-968d4da7), [`lastVectorQuadric`](06-lastVectorQuadric.md#frag-5b4805e1), [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436)</sub>
+<sub>`frag:247c7bfb` · L311–320 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`lastEntrySphereIndex`](03-Place.normFiberMeasure-and-1-more.md#frag-cde87387), [`vectorOfLastEntry`](../StandardLevel.lean/02-vectorOfLastEntry.md#frag-968d4da7), [`lastVectorQuadric`](06-lastVectorQuadric.md#frag-5b4805e1), [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +117,7 @@ TODO(agent): one line saying what this block is.
       _ = J 𝔰.z 𝔰.z := by simp [J, splitGram, latticeMiddleGram]
   exact ⟨h_vanish, h_norm⟩
 ```
-<sub>`frag:d6e7db38` · L322–341 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436), [`IntegralPlace.ae_normFiberMeasure_dotProduct_eq`](14-IntegralPlace.ae_normFiberMeasure_dotProduct_eq.md#frag-cb8634e1), [`lastEntrySphereIndex`](03-Place.normFiberMeasure-and-1-more.md#frag-cde87387), [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`vectorOfLastEntry`](../StandardLevel.lean/02-vectorOfLastEntry.md#frag-968d4da7), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`vectorOfLastEntry_eq_mulVec`](10-vectorOfLastEntry_eq_mulVec.md#frag-bbd8313b) +3 more</sub>
+<sub>`frag:d6e7db38` · L322–341 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436), [`IntegralPlace.ae_normFiberMeasure_dotProduct_eq`](14-IntegralPlace.ae_normFiberMeasure_dotProduct_eq.md#frag-cb8634e1), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`lastEntrySphereIndex`](03-Place.normFiberMeasure-and-1-more.md#frag-cde87387), [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`vectorOfLastEntry`](../StandardLevel.lean/02-vectorOfLastEntry.md#frag-968d4da7) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

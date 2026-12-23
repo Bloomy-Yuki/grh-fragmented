@@ -38,6 +38,7 @@ content_hash: 0ada77222e4f
 **Depends on:**
 - [`Modulus`](11-Modulus.md#frag-3acaf0aa)
 - [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39)
+- [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`apply_reduction_eq_of_algebraMap`](26-apply_reduction_eq_of_algebraMap.md#frag-3edfe0c0)
 - [`reduction_algebraMap`](19-isGenerator_generator-and-3-more.md#frag-3747db09)
 
@@ -63,7 +64,7 @@ lemma factor_reduction {𝔫 : Modulus E} (h_le : 𝔫.ideal ≤ 𝔪.ideal) :
 
 end
 ```
-<sub>`frag:ab4c0aae` · L546–553 · uses [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39), [`apply_reduction_eq_of_algebraMap`](26-apply_reduction_eq_of_algebraMap.md#frag-3edfe0c0), [`reduction_algebraMap`](19-isGenerator_generator-and-3-more.md#frag-3747db09)</sub>
+<sub>`frag:ab4c0aae` · L546–553 · uses [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`apply_reduction_eq_of_algebraMap`](26-apply_reduction_eq_of_algebraMap.md#frag-3edfe0c0), [`reduction_algebraMap`](19-isGenerator_generator-and-3-more.md#frag-3747db09)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

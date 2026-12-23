@@ -37,10 +37,11 @@ content_hash: 6fe4541862da
 
 **Depends on:**
 - [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`GInf`, `G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`geometricSide`](06-geometricSide.md#frag-145e3151)
-- [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`polyTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-8be26b9c) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
 - [`Space.quotMeasure`](../../Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
@@ -66,7 +67,7 @@ lemma geometricSide_apply (hB : 13 * Fintype.card n ^ 3 ≤ B) (he : IsCuspKerne
     (S : Set E[X]) (φ : TestFunction (Gf E n)) : V.geometricSide hB he S φ =
       ∫ x : G E s, ∑' γ : U V.J, V.polyTerm k φ S γ x ∂V.quotMeasure := rfl
 ```
-<sub>`frag:40454ac3` · L145–148 · uses [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`geometricSide`](06-geometricSide.md#frag-145e3151), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`polyTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-8be26b9c), [`Space.quotMeasure`](../../Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595)</sub>
+<sub>`frag:40454ac3` · L145–148 · uses [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`geometricSide`](06-geometricSide.md#frag-145e3151), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

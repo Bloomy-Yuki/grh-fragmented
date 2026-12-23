@@ -37,6 +37,7 @@ content_hash: e9d935a408f4
 
 **Depends on:**
 - [`HasLargeGap`, `dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`DiscreteSeries.norm_dsCoeff_le_one`](15-DiscreteSeries.norm_dsCoeff_le_one.md#frag-efc3681f)
 - [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -66,7 +67,7 @@ TODO(agent): one line saying what this block is.
 theorem norm_dsCoeff_sub_le [hg : l.HasLargeGap B] (hL : ∀ a : n, |l a| ≤ L) (x g : USign ε) :
     ‖l.dsCoeff (x * g :) - l.dsCoeff x‖ ≤ 100 * (card n + L + 1) ^ 5 * ‖g.val.val - 1‖ := by
 ```
-<sub>`frag:b7b62748` · L867–870 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e)</sub>
+<sub>`frag:b7b62748` · L867–870 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -143,7 +144,7 @@ TODO(agent): one line saying what this block is.
   simpa [γ, u, A] using (convex_Icc 0 1).norm_image_sub_le_of_norm_hasDerivWithin_le
     (fun t ht ↦ (hD t ht).hasDerivWithinAt) D_le zero_mem one_mem
 ```
-<sub>`frag:90f79e7e` · L872–928 · uses [`DiscreteSeries.norm_dsCoeff_le_one`](15-DiscreteSeries.norm_dsCoeff_le_one.md#frag-efc3681f), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00), [`IsHermitianInvolution.isUnit`](../../../General/LinearAlgebra/HermitianMatrices.lean/18-IsHermitianInvolution.isUnit-and-2-more.md#frag-20bfb4dd), [`conjTranspose_mul_signMatrix_mul_curve`](38-conjTranspose_mul_signMatrix_mul_curve.md#frag-8b2b1dda), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`hasDerivAt_curve`](../RightDerivatives.lean/16-hasDerivAt_curve.md#frag-d942dc6c), [`New.HCParam.dsCoeffSmooth`](../CasimirEigenfunction.lean/31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2) +2 more</sub>
+<sub>`frag:90f79e7e` · L872–928 · uses [`DiscreteSeries.norm_dsCoeff_le_one`](15-DiscreteSeries.norm_dsCoeff_le_one.md#frag-efc3681f), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00), [`IsHermitianInvolution.isUnit`](../../../General/LinearAlgebra/HermitianMatrices.lean/18-IsHermitianInvolution.isUnit-and-2-more.md#frag-20bfb4dd), [`conjTranspose_mul_signMatrix_mul_curve`](38-conjTranspose_mul_signMatrix_mul_curve.md#frag-8b2b1dda), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`hasDerivAt_curve`](../RightDerivatives.lean/16-hasDerivAt_curve.md#frag-d942dc6c) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

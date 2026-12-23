@@ -37,8 +37,10 @@ content_hash: 5100eac638e3
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean` L822–833](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean#L822-L833) · **File overview:** [FloorGroups.lean](README.md)
 
 **Depends on:**
+- [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`eStar`, `BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894)
 - [`level_le_or_exists_eq_eStar`](39-level_le_or_exists_eq_eStar.md#frag-c455dccd)
 
@@ -69,7 +71,7 @@ lemma unipotentBelow_mulVec_apply (hg : g ∈ unipotentBelow j)
   change g.val i k * v k = (1 : Matrix 𝔰.BesselIndex 𝔰.BesselIndex A) i k * v k
   grind [level_le_or_exists_eq_eStar k]
 ```
-<sub>`frag:7d7709b3` · L822–833 · uses [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`level_le_or_exists_eq_eStar`](39-level_le_or_exists_eq_eStar.md#frag-c455dccd)</sub>
+<sub>`frag:7d7709b3` · L822–833 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`level_le_or_exists_eq_eStar`](39-level_le_or_exists_eq_eStar.md#frag-c455dccd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

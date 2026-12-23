@@ -45,6 +45,9 @@ content_hash: 97de43cee680
 - [`HasJumpsAt`](../LocalConditions.lean/04-HasJumpsAt-and-1-more.md#frag-b7aa44d1) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`PadicRep`](../../../PadicHodge/Limit/CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`IsTraceLimit`](../../../PadicHodge/Limit/TraceLimit.lean/14-IsTraceLimit.md#frag-65ef39b6) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`isGoodAt`](../../../PadicHodge/Limit/TraceLimit.lean/19-isGoodAt.md#frag-71493e2e) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`jumpsRelAt`](../../../PadicHodge/Limit/TraceLimit.lean/21-jumpsRelAt.md#frag-e085e74b) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`polyKillsAt`](../../../PadicHodge/Limit/TraceLimit.lean/26-polyKillsAt.md#frag-64d91794) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 
 **Used by:**
 - [`New.GaloisRep.sphericalCompat_std`](12-New.GaloisRep.sphericalCompat_std.md#frag-bb84a44b)
@@ -120,7 +123,7 @@ TODO(agent): one line saying what this block is.
       (fun _ _ ↦ Nat.lt_add_one _) (fun _ ↦ Option.forall.mpr ⟨hρ_kill, hχ_kill⟩) fun d ↦ ?_
     simp +instances [tendstoUniformly_iff, htr, mul_sub, mul_sum, a, σ]
 ```
-<sub>`frag:1940cf24` · L191–211 · uses [`PadicRep`](../../../PadicHodge/Limit/CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`HasJumpsAt`](../LocalConditions.lean/04-HasJumpsAt-and-1-more.md#frag-b7aa44d1), [`IsTraceLimit`](../../../PadicHodge/Limit/TraceLimit.lean/14-IsTraceLimit.md#frag-65ef39b6)</sub>
+<sub>`frag:1940cf24` · L191–211 · uses [`PadicRep`](../../../PadicHodge/Limit/CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`HasJumpsAt`](../LocalConditions.lean/04-HasJumpsAt-and-1-more.md#frag-b7aa44d1), [`IsTraceLimit`](../../../PadicHodge/Limit/TraceLimit.lean/14-IsTraceLimit.md#frag-65ef39b6), [`isGoodAt`](../../../PadicHodge/Limit/TraceLimit.lean/19-isGoodAt.md#frag-71493e2e), [`jumpsRelAt`](../../../PadicHodge/Limit/TraceLimit.lean/21-jumpsRelAt.md#frag-e085e74b), [`polyKillsAt`](../../../PadicHodge/Limit/TraceLimit.lean/26-polyKillsAt.md#frag-64d91794)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

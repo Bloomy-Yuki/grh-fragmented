@@ -38,6 +38,7 @@ content_hash: ef26b6430c4a
 
 **Depends on:**
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`, `ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -68,7 +69,7 @@ lemma theta_omega_ratEmbed_of_splitting (γ : U V.J) [DecidableEq p]
     (D : V.Splitting (stdSpace E Empty) p) (f : 𝒮 V) :
     V.θ (V.ω (V.ratEmbed γ) f) = V.θ f := by
 ```
-<sub>`frag:e9d535ed` · L563–567 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a)</sub>
+<sub>`frag:e9d535ed` · L563–567 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ TODO(agent): one line saying what this block is.
   have h_mem : γ ∈ V.thetaStabilizer := by simp [h_top]
   exact h_mem f
 ```
-<sub>`frag:ae80e34b` · L569–576 · uses [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`siegelParabolic`](../IsotropicSplitting.lean/60-siegelParabolic.md#frag-1e30b031), [`thetaStabilizer`](16-thetaStabilizer.md#frag-14565009), [`theta_omega_ratEmbed_of_mul_k`](17-theta_omega_ratEmbed_of_mul_k.md#frag-742c09b3), [`siegelParabolic_sup_symm_eq_top`](../IsotropicSplitting.lean/65-siegelParabolic_sup_symm_eq_top.md#frag-3a814962), [`symm`](../IsotropicSplitting.lean/19-symm.md#frag-aab982fe)</sub>
+<sub>`frag:ae80e34b` · L569–576 · uses [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`siegelParabolic`](../IsotropicSplitting.lean/60-siegelParabolic.md#frag-1e30b031), [`thetaStabilizer`](16-thetaStabilizer.md#frag-14565009), [`theta_omega_ratEmbed_of_mul_k`](17-theta_omega_ratEmbed_of_mul_k.md#frag-742c09b3), [`siegelParabolic_sup_symm_eq_top`](../IsotropicSplitting.lean/65-siegelParabolic_sup_symm_eq_top.md#frag-3a814962), [`symm`](../IsotropicSplitting.lean/19-symm.md#frag-aab982fe)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

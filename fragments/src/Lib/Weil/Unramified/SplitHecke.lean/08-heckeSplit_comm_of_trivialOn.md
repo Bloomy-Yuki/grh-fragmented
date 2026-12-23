@@ -37,6 +37,7 @@ content_hash: 006d9dc4e897
 
 **Depends on:**
 - [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.trivialOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`heckeSplit`](02-maxCompactAt-and-1-more.md#frag-bf7b5008)
@@ -71,7 +72,7 @@ lemma heckeSplit_comm_of_trivialOn (hw : w.IsSplit) (j : ℕ) {g : Gf E n}
     _ = π (k * g) v := by rw [h_comm.eq]
     _ = π k (π g v) := by rw [map_mul, Module.End.mul_apply]
 ```
-<sub>`frag:c60d76a0` · L126–135 · uses [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.trivialOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`heckeSplit`](02-maxCompactAt-and-1-more.md#frag-bf7b5008), [`map_heckeSplit`](07-mem_sphericalAt_iff-and-1-more.md#frag-4ec0cc5a), [`Gf.commute_supportedOn_trivialOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-7c5db795)</sub>
+<sub>`frag:c60d76a0` · L126–135 · uses [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.trivialOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`heckeSplit`](02-maxCompactAt-and-1-more.md#frag-bf7b5008), [`map_heckeSplit`](07-mem_sphericalAt_iff-and-1-more.md#frag-4ec0cc5a), [`Gf.commute_supportedOn_trivialOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-7c5db795)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

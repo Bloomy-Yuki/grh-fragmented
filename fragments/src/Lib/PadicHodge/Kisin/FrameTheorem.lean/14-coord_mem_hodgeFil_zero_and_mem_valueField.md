@@ -38,6 +38,8 @@ content_hash: 3d0dd3e7d643
 
 **Depends on:**
 - [`Frame`](08-Frame.md#frag-c5f5b98d)
+- [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Functional`, `forms`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-c484559e) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`basisValues`](../Modules.lean/29-basisValues.md#frag-6774cb58) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`frobPowToBdR`](07-frobPowToBdR.md#frag-9733f800)
@@ -69,7 +71,7 @@ private lemma coord_mem_hodgeFil_zero_and_mem_valueField (F : Frame L) (m : ℕ)
       (basisValues μ ᵥ* (frobPowToBdR m).mapMatrix F.M) ν ∈ valueField 0 :=
   mem_hodgeFil_zero_and_mem_valueField_zero_of_fixed fun g ↦ (F.mem_forms_iff m).mp hμ g ν
 ```
-<sub>`frag:f67aa8b7` · L306–312 · uses [`Frame`](08-Frame.md#frag-c5f5b98d), [`Functional`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-c484559e), [`forms`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-dfd51aea), [`basisValues`](../Modules.lean/29-basisValues.md#frag-6774cb58), [`frobPowToBdR`](07-frobPowToBdR.md#frag-9733f800), [`hodgeFil`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e), [`KummerChart.valueField`](../KummerChartDeRham.lean/12-phiInvToBdR-and-1-more.md#frag-c9092447), [`mem_hodgeFil_zero_and_mem_valueField_zero_of_fixed`](../KummerChartDeRham.lean/22-mem_hodgeFil_zero_and_mem_valueField_zero_of_fixed.md#frag-a8231bb8) +1 more</sub>
+<sub>`frag:f67aa8b7` · L306–312 · uses [`Frame`](08-Frame.md#frag-c5f5b98d), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`Functional`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-c484559e), [`forms`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-dfd51aea), [`basisValues`](../Modules.lean/29-basisValues.md#frag-6774cb58), [`frobPowToBdR`](07-frobPowToBdR.md#frag-9733f800), [`hodgeFil`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

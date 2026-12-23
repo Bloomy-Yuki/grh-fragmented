@@ -37,8 +37,10 @@ content_hash: 690c2961a258
 
 **Depends on:**
 - [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAmpleType`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-7bd6e9a9) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 - [`ThetaTori.mem_dualLattice_nsmul`](../../ComplexTheta/AppellHumbertData.lean/16-mem_thetaSpace_iff-and-4-more.md#frag-9faf2eba) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`RealComplexForm.dualLattice`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-adf464c1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
 - [`formSpan_eq_normBall`](../../ThetaModuli/PELThetaTori.lean/55-formSpan_eq_normBall.md#frag-a0ffb851) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
@@ -66,7 +68,7 @@ omit [IsFullRankLattice L] in
 /-- Good reduction passes from (B, χ) to (r ^ j • B, χ ^ r ^ j), with the same `v` and `r`. -/
 lemma pow (j : ℕ) : HasGoodReduction (r ^ j • B) (χ ^ r ^ j) v r := by
 ```
-<sub>`frag:f656ad22` · L354–360 · uses [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94)</sub>
+<sub>`frag:f656ad22` · L354–360 · uses [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +95,7 @@ TODO(agent): one line saying what this block is.
     simpa [mul_smul] using hN_kills _ (mem_dualLattice_nsmul.mp ha)
   exact { h_amp, G with dual_torsion := ⟨N * r ^ j, by simp [hN_val, G.val_eq_one], h_tor⟩ }
 ```
-<sub>`frag:21d23e7d` · L362–368 · uses [`IsAmpleType`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-7bd6e9a9), [`ThetaTori.mem_dualLattice_nsmul`](../../ComplexTheta/AppellHumbertData.lean/16-mem_thetaSpace_iff-and-4-more.md#frag-9faf2eba)</sub>
+<sub>`frag:21d23e7d` · L362–368 · uses [`IsAmpleType`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-7bd6e9a9), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94), [`ThetaTori.mem_dualLattice_nsmul`](../../ComplexTheta/AppellHumbertData.lean/16-mem_thetaSpace_iff-and-4-more.md#frag-9faf2eba), [`RealComplexForm.dualLattice`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-adf464c1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

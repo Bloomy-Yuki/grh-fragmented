@@ -39,6 +39,7 @@ content_hash: 9df9708dd899
 **Depends on:**
 - [`IsAbelianScheme`](../../AbelianScheme/Basic.lean/04-IsAbelianScheme.md#frag-0f66705a) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`Uniformisation`](../HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`exists_holomorphic_chart`](19-exists_holomorphic_chart.md#frag-c00627f0)
 - [`ComplexPoint`](../HolomorphicFamilies.lean/03-instance-ValuativeArc-C-and-2-more.md#frag-2445b47b) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
@@ -72,7 +73,7 @@ lemma LineBundle.IsProjEmbedding.nonempty_uniformisation [IsAbelianScheme A]
     (hN : N.IsProjEmbedding A.hom) (hd : SmoothOfRelativeDimension d A.hom) :
     Nonempty (Uniformisation A (Fin d → ℂ)) := by
 ```
-<sub>`frag:37ca3674` · L760–765 · uses [`IsAbelianScheme`](../../AbelianScheme/Basic.lean/04-IsAbelianScheme.md#frag-0f66705a), [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf), [`Uniformisation`](../HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311)</sub>
+<sub>`frag:37ca3674` · L760–765 · uses [`IsAbelianScheme`](../../AbelianScheme/Basic.lean/04-IsAbelianScheme.md#frag-0f66705a), [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`Uniformisation`](../HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

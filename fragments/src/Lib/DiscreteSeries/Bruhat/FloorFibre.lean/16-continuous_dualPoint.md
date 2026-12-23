@@ -36,6 +36,7 @@ content_hash: fec7b9483523
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean` L284–285](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean#L284-L285) · **File overview:** [FloorFibre.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`dualPoint`](15-dualPoint.md#frag-42c4c370)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -53,7 +54,7 @@ content_hash: fec7b9483523
 @[fun_prop]
 lemma continuous_dualPoint (a : Fin 𝔰.ϱ) : Continuous (dualPoint a) := by fun_prop [dualPoint]
 ```
-<sub>`frag:5c4e09d8` · L284–285 · uses [`dualPoint`](15-dualPoint.md#frag-42c4c370)</sub>
+<sub>`frag:5c4e09d8` · L284–285 · uses [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`dualPoint`](15-dualPoint.md#frag-42c4c370)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

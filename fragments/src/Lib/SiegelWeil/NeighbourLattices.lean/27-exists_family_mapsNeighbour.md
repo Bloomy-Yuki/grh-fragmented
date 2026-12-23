@@ -47,10 +47,13 @@ content_hash: 8eef1fd4709b
 - [`MapsNeighbour`](04-MapsNeighbour.md#frag-3d48d2b6)
 - [`IsNeighbourVector.line`](14-IsNeighbourVector.line.md#frag-de877639)
 - [`_root_.New.stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
+- [`IsNeighbourVector.exists_mapsNeighbour`](23-IsNeighbourVector.exists_mapsNeighbour.md#frag-2c7106f6)
+- [`MapsNeighbour.of_polarResidue_eq`](26-MapsNeighbour.of_polarResidue_eq.md#frag-643e3b6b)
 - [`IsNeighbourVector.exists_smul_sub_mem`](16-IsNeighbourVector.exists_smul_sub_mem.md#frag-8e5a78f7)
 - [`singleAdele`](../../Adelic/Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsNeighbourVector.smul`](15-IsNeighbourVector.smul.md#frag-a5e2b7fa)
 - [`IsNeighbourVector.polarResidue_dot_sub_mem`](25-IsNeighbourVector.polarResidue_dot_sub_mem.md#frag-e0e72bb6)
+- [`MapsNeighbour.of_smul`](24-MapsNeighbour.of_smul.md#frag-b961a9da)
 
 **Used by:**
 - [`exists_steps_q_mul_norm_finMultiplier_le`](../UnramifiedSeries/VacuumCoefficients.lean/37-exists_steps_q_mul_norm_finMultiplier_le.md#frag-7deea2dd) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
@@ -131,7 +134,7 @@ TODO(agent): one line saying what this block is.
       hb.polarResidue_dot_sub_mem hx' h_sub⟩)
   exact ⟨p, (hρ p hb x' hx' h_sub rfl).of_smul hx hc⟩
 ```
-<sub>`frag:a4692fe0` · L617–647 · uses [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc), [`IsNeighbourVector.line`](14-IsNeighbourVector.line.md#frag-de877639), [`neighbourResidues`](05-polarResidue-and-1-more.md#frag-95819e39), [`Gf.supportedOn`](../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`_root_.New.stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`polarResidue`](05-polarResidue-and-1-more.md#frag-7f905c55) +5 more</sub>
+<sub>`frag:a4692fe0` · L617–647 · uses [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc), [`IsNeighbourVector.line`](14-IsNeighbourVector.line.md#frag-de877639), [`neighbourResidues`](05-polarResidue-and-1-more.md#frag-95819e39), [`Gf.supportedOn`](../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`_root_.New.stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`polarResidue`](05-polarResidue-and-1-more.md#frag-7f905c55) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

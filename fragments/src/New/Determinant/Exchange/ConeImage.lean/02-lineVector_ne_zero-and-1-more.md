@@ -37,6 +37,8 @@ content_hash: 638a4d069994
 
 **Depends on:**
 - [`lineVector`](../../../../Lib/Weil/MixedModel/TargetZeroTerm.lean/11-lineVector.md#frag-fcc5cdf3) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
+- [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`kCoord`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-e257ff78) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`kAdelic`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`coord_mul_frame`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/23-coord_mul_frame.md#frag-07cf9efc) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
@@ -63,7 +65,7 @@ lemma lineVector_ne_zero (w : InfinitePlace E) : lineVector X w ≠ 0 := by
   have h_entry (i : r') : (X.kAdelic i ()).1 w = 0 := congrFun h_zero i
   simp [mul_apply, Prod.fst_sum, h_entry] at h_dual
 ```
-<sub>`frag:a35f2066` · L56–62 · uses [`lineVector`](../../../../Lib/Weil/MixedModel/TargetZeroTerm.lean/11-lineVector.md#frag-fcc5cdf3), [`kCoord`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-e257ff78), [`kAdelic`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`coord_mul_frame`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/23-coord_mul_frame.md#frag-07cf9efc)</sub>
+<sub>`frag:a35f2066` · L56–62 · uses [`lineVector`](../../../../Lib/Weil/MixedModel/TargetZeroTerm.lean/11-lineVector.md#frag-fcc5cdf3), [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`kCoord`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-e257ff78), [`kAdelic`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`coord_mul_frame`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/23-coord_mul_frame.md#frag-07cf9efc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +88,7 @@ lemma sum_norm_sq_lineVector_pos (w : InfinitePlace E) : 0 < ∑ i : r', ‖line
   obtain ⟨i, hi⟩ : ∃ i, lineVector X w i ≠ 0 := Function.ne_iff.1 (lineVector_ne_zero X w)
   exact Finset.sum_pos' (fun _ _ ↦ sq_nonneg _) ⟨i, Finset.mem_univ i, by positivity⟩
 ```
-<sub>`frag:38762f6e` · L65–67 · uses [`lineVector`](../../../../Lib/Weil/MixedModel/TargetZeroTerm.lean/11-lineVector.md#frag-fcc5cdf3), [`lineVector_ne_zero`](#frag-a35f2066)</sub>
+<sub>`frag:38762f6e` · L65–67 · uses [`lineVector`](../../../../Lib/Weil/MixedModel/TargetZeroTerm.lean/11-lineVector.md#frag-fcc5cdf3), [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`lineVector_ne_zero`](#frag-a35f2066)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

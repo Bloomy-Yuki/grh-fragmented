@@ -38,6 +38,7 @@ content_hash: a25740045cef
 **Depends on:**
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`tripleBlock`](25-tripleBlock.md#frag-d5721ab8)
+- [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`smul_markedTriple`, `invAutInFrame_conj`](21-markedTriple_out-and-4-more.md#frag-c1c38a6a)
 - [`localAut`](22-localAut.md#frag-9d0e056a)
@@ -62,7 +63,7 @@ lemma smul_tripleBlock (z : GL n E) (x : GL n (𝔸f E)) (y : GL n E) (μ : n) :
   simp only [tripleBlock, smul_set_range, smul_markedTriple, localAut, invAutInFrame_conj,
     mul_assoc (toFinGL z)]
 ```
-<sub>`frag:dbbf2f5a` · L497–502 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`tripleBlock`](25-tripleBlock.md#frag-d5721ab8), [`toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9), [`smul_markedTriple`](21-markedTriple_out-and-4-more.md#frag-c1c38a6a), [`localAut`](22-localAut.md#frag-9d0e056a), [`invAutInFrame_conj`](21-markedTriple_out-and-4-more.md#frag-b20b2e86)</sub>
+<sub>`frag:dbbf2f5a` · L497–502 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`tripleBlock`](25-tripleBlock.md#frag-d5721ab8), [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9), [`smul_markedTriple`](21-markedTriple_out-and-4-more.md#frag-c1c38a6a), [`localAut`](22-localAut.md#frag-9d0e056a), [`invAutInFrame_conj`](21-markedTriple_out-and-4-more.md#frag-b20b2e86)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,17 +37,22 @@ content_hash: 6b3cd673b2a2
 
 **Depends on:**
 - [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d) · `src/New/UpperBound/Objects/Columns.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`nonInducedPlaces`](../SetupAtLevel.lean/02-nonInducedPlaces.md#frag-dadef0a9) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
 - [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06) · `src/New/UpperBound/Objects/Columns.lean`
 - [`liftAtN`](08-schrodingerOpAtN-and-2-more.md#frag-8b65b73b)
+- [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`smoothFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/03-smoothFormRep.md#frag-15e06883) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`diagPointN`](../SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-03603058) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
 - [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f) · `src/New/UpperBound/Objects/Columns.lean`
 - [`schrodingerOpAt`](../../Objects/Columns.lean/07-Space.vacuumProjFinPart-and-3-more.md#frag-70f0f82e) · `src/New/UpperBound/Objects/Columns.lean`
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`embFin`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`liftLaw_liftAtN`](11-liftLaw_liftAtN.md#frag-9cc686a5)
@@ -73,7 +78,7 @@ lemma liftAtN_apply (j : ℕ) (v : (D.homX j).finitePart)
         (smoothFormRep (stdSpace D.E (D.X j)).embFin _ (D.diagPointN j)⁻¹ φ)) := by
   simp [← (D.liftKernel ϑ j).lift_equivariant (D.diagPointN j), liftAtN]
 ```
-<sub>`frag:af240e34` · L296–304 · uses [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`nonInducedPlaces`](../SetupAtLevel.lean/02-nonInducedPlaces.md#frag-dadef0a9), [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06), [`liftAtN`](08-schrodingerOpAtN-and-2-more.md#frag-8b65b73b), [`smoothFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/03-smoothFormRep.md#frag-15e06883), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +4 more</sub>
+<sub>`frag:af240e34` · L296–304 · uses [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`nonInducedPlaces`](../SetupAtLevel.lean/02-nonInducedPlaces.md#frag-dadef0a9), [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06), [`liftAtN`](08-schrodingerOpAtN-and-2-more.md#frag-8b65b73b) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

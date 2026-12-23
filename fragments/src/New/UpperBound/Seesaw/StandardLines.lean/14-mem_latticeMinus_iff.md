@@ -39,6 +39,8 @@ content_hash: b929155d1127
 **Depends on:**
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Grading.SpansLattice`](../AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`latticeMinus`, `stringProj`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-99b3d72f) · `src/Lib/Weil/Periods/PointLattice.lean`
 - [`lineIdele`](02-lineIdele-and-1-more.md#frag-c5e94e0b)
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -71,7 +73,7 @@ lemma mem_latticeMinus_iff {y : ι → 𝔸f E} (hL : Y.SpansLattice a π u) :
   refine and_congr_right fun hy ↦ ?_
   simp [stringProj_eq_self_iff.1 hy]
 ```
-<sub>`frag:a86a80a3` · L309–318 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Grading.SpansLattice`](../AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333), [`latticeMinus`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-99b3d72f), [`stringProj`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-25531d22), [`lineIdele`](02-lineIdele-and-1-more.md#frag-c5e94e0b), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`mem_latticeMinus`](../../../../Lib/Weil/Periods/PointLattice.lean/13-stringProj_apply_inl-and-9-more.md#frag-acce06fa), [`mem_lattice_iff`](12-mem_lattice_iff.md#frag-c065abd2) +1 more</sub>
+<sub>`frag:a86a80a3` · L309–318 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Grading.SpansLattice`](../AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`latticeMinus`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-99b3d72f), [`stringProj`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-25531d22), [`lineIdele`](02-lineIdele-and-1-more.md#frag-c5e94e0b), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

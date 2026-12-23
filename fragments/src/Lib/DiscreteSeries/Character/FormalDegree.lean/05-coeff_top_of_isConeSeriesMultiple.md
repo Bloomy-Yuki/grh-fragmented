@@ -39,6 +39,7 @@ content_hash: 8bcf7d9c54dc
 **Depends on:**
 - [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`New.Orbital.IsConeSeriesMultiple`](../MultiplicityOrbitalIntegral.lean/08-New.Orbital.IsConeSeriesMultiple.md#frag-c9f9821c) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`_root_.New.HCParam.rootProd`, `_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`leadingMonomials`](../WeylCharacterFormula.lean/07-leadingMonomials.md#frag-662bb7ad) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`rootProd_mem_leadingMonomials`](../WeylCharacterFormula.lean/12-rootProd_mem_leadingMonomials.md#frag-d637fb12) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`mem_leadingMonomials_iff`](../WeylCharacterFormula.lean/08-mem_leadingMonomials_iff.md#frag-7884952d) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
@@ -72,7 +73,7 @@ lemma coeff_top_of_isConeSeriesMultiple {ε : n → ℤˣ} {l : HCParam ε} {o a
     (hab : a + k • (-l).lowerCount Ne = b) :
     P.coeff b = 1 ∧ ∀ γ : n → ℤ, P.coeff γ ≠ 0 → ∃ w : Perm n, ε ∘ w = ε ∧ o ⬝ᵥ γ ∘ w ≤ o ⬝ᵥ b := by
 ```
-<sub>`frag:2c01ff81` · L130–140 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`New.Orbital.IsConeSeriesMultiple`](../MultiplicityOrbitalIntegral.lean/08-New.Orbital.IsConeSeriesMultiple.md#frag-c9f9821c)</sub>
+<sub>`frag:2c01ff81` · L130–140 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`New.Orbital.IsConeSeriesMultiple`](../MultiplicityOrbitalIntegral.lean/08-New.Orbital.IsConeSeriesMultiple.md#frag-c9f9821c), [`_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155), [`_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -140,7 +141,7 @@ TODO(agent): one line saying what this block is.
   · obtain ⟨β, -, hβ⟩ := exists_ne_zero_of_sum_ne_zero hγ
     exact (exists_perm_level_le γ β hβ).imp fun w hw ↦ by grind
 ```
-<sub>`frag:94f38a42` · L142–189 · uses [`leadingMonomials`](../WeylCharacterFormula.lean/07-leadingMonomials.md#frag-662bb7ad), [`rootProd_mem_leadingMonomials`](../WeylCharacterFormula.lean/12-rootProd_mem_leadingMonomials.md#frag-d637fb12), [`mem_leadingMonomials_iff`](../WeylCharacterFormula.lean/08-mem_leadingMonomials_iff.md#frag-7884952d), [`alternant_apply`](../WeylCharacterFormula.lean/13-torusEval_rootProd-and-2-more.md#frag-78431441), [`torusEval_comp_eq_mul_iff`](../WeylCharacterFormula.lean/19-torusEval_comp_eq_mul_iff.md#frag-8aff02bb), [`torusEval_rootProd_noncompact_comp`](../WeylCharacterFormula.lean/23-torusEval_rootProd_noncompact_comp.md#frag-2ac1ef50), [`dotProduct_add_gain_le_comp_perm`](02-dotProduct_add_gain_le_comp_perm.md#frag-0679f128)</sub>
+<sub>`frag:94f38a42` · L142–189 · uses [`leadingMonomials`](../WeylCharacterFormula.lean/07-leadingMonomials.md#frag-662bb7ad), [`rootProd_mem_leadingMonomials`](../WeylCharacterFormula.lean/12-rootProd_mem_leadingMonomials.md#frag-d637fb12), [`mem_leadingMonomials_iff`](../WeylCharacterFormula.lean/08-mem_leadingMonomials_iff.md#frag-7884952d), [`alternant_apply`](../WeylCharacterFormula.lean/13-torusEval_rootProd-and-2-more.md#frag-78431441), [`torusEval_comp_eq_mul_iff`](../WeylCharacterFormula.lean/19-torusEval_comp_eq_mul_iff.md#frag-8aff02bb), [`torusEval_rootProd_noncompact_comp`](../WeylCharacterFormula.lean/23-torusEval_rootProd_noncompact_comp.md#frag-2ac1ef50), [`dotProduct_add_gain_le_comp_perm`](02-dotProduct_add_gain_le_comp_perm.md#frag-0679f128), [`_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 8eb438dcee59
 
 **Depends on:**
 - [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`cost`](../ExponentLattices.lean/02-cost.md#frag-8bbcb41f) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`sum_cost_zero_eq_padicValNat_factorial`](17-sum_cost_zero_eq_padicValNat_factorial.md#frag-1adbdcf7)
@@ -63,7 +64,7 @@ lemma sum_cost_zero_le {k : KummerChart Γ} (hk : k.IsUnramified) {N m : ℕ} (h
   refine le_of_mul_le_mul_left ?_ (tsub_pos_of_lt (Fact.out : p.Prime).one_lt)
   grw [sub_one_mul_padicValNat_factorial, Nat.sub_le, hN]
 ```
-<sub>`frag:31e4b856` · L623–629 · uses [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895), [`cost`](../ExponentLattices.lean/02-cost.md#frag-8bbcb41f), [`sum_cost_zero_eq_padicValNat_factorial`](17-sum_cost_zero_eq_padicValNat_factorial.md#frag-1adbdcf7)</sub>
+<sub>`frag:31e4b856` · L623–629 · uses [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895), [`cost`](../ExponentLattices.lean/02-cost.md#frag-8bbcb41f), [`sum_cost_zero_eq_padicValNat_factorial`](17-sum_cost_zero_eq_padicValNat_factorial.md#frag-1adbdcf7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: 8308b9df054e
 **Depends on:**
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`heckeAlgebra`](14-heckeAlgebra.md#frag-cc34bd5b)
 - [`IsSplitOffLevel`](05-IsSplitOffLevel.md#frag-e2d81b5e)
 - [`principalHeckeSplit`](10-principalHeckeSplit.md#frag-2d20de70)
@@ -69,7 +71,7 @@ def heckeOperator (x : FinPlace D.E × ℕ) : D.heckeAlgebra :=
     ⟨fun V ↦ D.principalHeckeSplit V hx x.2, D.principalHeckeSplit_mem_heckeAlgebra hx x.2⟩
   else 0
 ```
-<sub>`frag:ba915649` · L296–302 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`heckeAlgebra`](14-heckeAlgebra.md#frag-cc34bd5b), [`IsSplitOffLevel`](05-IsSplitOffLevel.md#frag-e2d81b5e), [`principalHeckeSplit`](10-principalHeckeSplit.md#frag-2d20de70), [`principalHeckeSplit_mem_heckeAlgebra`](18-principalHeckeSplit_mem_heckeAlgebra.md#frag-730077e6)</sub>
+<sub>`frag:ba915649` · L296–302 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`heckeAlgebra`](14-heckeAlgebra.md#frag-cc34bd5b), [`IsSplitOffLevel`](05-IsSplitOffLevel.md#frag-e2d81b5e), [`principalHeckeSplit`](10-principalHeckeSplit.md#frag-2d20de70), [`principalHeckeSplit_mem_heckeAlgebra`](18-principalHeckeSplit_mem_heckeAlgebra.md#frag-730077e6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

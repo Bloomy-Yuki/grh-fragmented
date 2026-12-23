@@ -36,6 +36,8 @@ content_hash: e340377a9170
 **Source:** [`src/New/Spanning/RemainingTerms/Count.lean` L116–123](../../../../../../src/New/Spanning/RemainingTerms/Count.lean#L116-L123) · **File overview:** [Count.lean](README.md)
 
 **Depends on:**
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Classes`, `G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`IsNearPairOverAgreeingBlock`](../Data.lean/03-IsNearPairOverAgreeingBlock-and-2-more.md#frag-21f04b9b) · `src/New/Spanning/RemainingTerms/Data.lean`
 - [`commonLink`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9) · `src/New/Spanning/Unfolding/Terms.lean`
@@ -67,7 +69,7 @@ def boundedDiscNearPairs (l : ℕ) (c c' : S.Classes) : Set (S.G E × S.G E) :=
     finrank E (commonLink q.1 q.2) + l = 𝔰.k ∧
     S.pairDiscriminant c c' q.1 q.2 ≤ S.discriminantBound}
 ```
-<sub>`frag:12ee57a6` · L116–123 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`IsNearPairOverAgreeingBlock`](../Data.lean/03-IsNearPairOverAgreeingBlock-and-2-more.md#frag-21f04b9b), [`commonLink`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`pairDiscriminant`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-726e1345), [`discriminantBound`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-e39cf498)</sub>
+<sub>`frag:12ee57a6` · L116–123 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`IsNearPairOverAgreeingBlock`](../Data.lean/03-IsNearPairOverAgreeingBlock-and-2-more.md#frag-21f04b9b), [`commonLink`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`pairDiscriminant`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-726e1345) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

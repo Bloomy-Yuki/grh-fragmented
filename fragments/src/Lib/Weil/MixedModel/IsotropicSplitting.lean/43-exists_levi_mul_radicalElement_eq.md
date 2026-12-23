@@ -39,6 +39,8 @@ content_hash: ca706e469a3b
 **Depends on:**
 - [`𝔸`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levi`](33-levi.md#frag-58054cbb)
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`radicalElement`](37-radicalElement.md#frag-06870528)
 - [`levi_conj_radicalElement`](42-levi_conj_radicalElement.md#frag-7a9f16ef)
 - [`radicalElement_mul`](40-radicalElement_mul.md#frag-d77c6334)
@@ -64,7 +66,7 @@ lemma exists_levi_mul_radicalElement_eq :
       D.levi (a, 1) * D.radicalElement c b' =
         D.radicalElement c b' * D.radicalElement c b * D.levi (a, 1) := by
 ```
-<sub>`frag:25a25cc6` · L820–825 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`levi`](33-levi.md#frag-58054cbb), [`radicalElement`](37-radicalElement.md#frag-06870528)</sub>
+<sub>`frag:25a25cc6` · L820–825 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`levi`](33-levi.md#frag-58054cbb), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`radicalElement`](37-radicalElement.md#frag-06870528)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -44,6 +44,8 @@ content_hash: 424f250b3d7d
 
 **Used by:**
 - [`KummerChart.universalSide`](../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/03-KummerChart.universalSide.md#frag-47d7fc50) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
+- [`finrank_crysCocycles_eq_add_neg_jumps`](../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/03-finrank_crysCocycles_eq_add_neg_jumps.md#frag-5b3935e7) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
+- [`normLength_dualDefect_le_of_hasCupExponent`](../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/04-normLength_dualDefect_le_of_hasCupExponent.md#frag-7edaac51) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
 - [`IsMainSummandLike.eventually_exists_selmerDatum`](../../../New/Congruences/Selmer/MainSummands.lean/15-IsMainSummandLike.eventually_exists_selmerDatum.md#frag-c81b418e) · `src/New/Congruences/Selmer/MainSummands.lean`
 <!-- /frag:links -->
 

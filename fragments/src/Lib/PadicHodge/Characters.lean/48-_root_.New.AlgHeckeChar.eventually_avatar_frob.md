@@ -39,8 +39,8 @@ content_hash: 7cdfa2e75600
 - [`FrobeniusDatum`](../../GaloisRep/Main/Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`mostFrobenii`](../../GaloisRep/Main/Defs.lean/08-mostFrobenii.md#frag-14315735) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`avatar`](03-avatar.md#frag-4f2d6ca8)
+- [`AlgHeckeChar`, `AlgHeckeChar.character`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`heckeCoeff`, `CharUnramifiedAt`](../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
-- [`AlgHeckeChar.character`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-e3ddaf72) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`eventually_unramified`](../../ClassField/Places/Ideles.lean/08-eventually_unramified.md#frag-d9a88f5e) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`finite_natCast_mem`](../../Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-6cf6bcdc) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -51,6 +51,7 @@ content_hash: 7cdfa2e75600
 - [`New.GaloisRep.exists_attached_mul_prod_X_sub_C`](../../GaloisRep/Main/AllRanks.lean/11-New.GaloisRep.exists_attached_mul_prod_X_sub_C.md#frag-83e3c50a) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`New.GaloisRep.sphericalCompat_std`](../../GaloisRep/Main/AllRanks.lean/12-New.GaloisRep.sphericalCompat_std.md#frag-bb84a44b) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`New.GaloisRep.Attached.exists_det_eq_avatar`](../../GaloisRep/Main/AttachedRepresentations.lean/20-New.GaloisRep.Attached.exists_det_eq_avatar.md#frag-b08207ea) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
+- [`eventually_trace_frob_eq_of_hasLiftHeckePolynomial`](../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/12-eventually_trace_frob_eq_of_hasLiftHeckePolynomial.md#frag-89f184a7) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 <!-- /frag:links -->
 
 <a id="frag-4a4066e9"></a>
@@ -74,7 +75,7 @@ lemma _root_.New.AlgHeckeChar.eventually_avatar_frob :
   exact eventually_mostFrobenii h_good fun y ⟨h_unr, hℓ⟩ ↦
     θ.avatar_frob y.isPlaceOver hℓ h_unr y.isFrob_inv
 ```
-<sub>`frag:4a4066e9` · L1110–1120 · uses [`FrobeniusDatum`](../../GaloisRep/Main/Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6), [`mostFrobenii`](../../GaloisRep/Main/Defs.lean/08-mostFrobenii.md#frag-14315735), [`avatar`](03-avatar.md#frag-4f2d6ca8), [`heckeCoeff`](../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7), [`AlgHeckeChar.character`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-e3ddaf72), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`CharUnramifiedAt`](../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`eventually_unramified`](../../ClassField/Places/Ideles.lean/08-eventually_unramified.md#frag-d9a88f5e) +3 more</sub>
+<sub>`frag:4a4066e9` · L1110–1120 · uses [`FrobeniusDatum`](../../GaloisRep/Main/Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6), [`mostFrobenii`](../../GaloisRep/Main/Defs.lean/08-mostFrobenii.md#frag-14315735), [`avatar`](03-avatar.md#frag-4f2d6ca8), [`AlgHeckeChar`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0), [`heckeCoeff`](../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7), [`AlgHeckeChar.character`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-e3ddaf72), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`CharUnramifiedAt`](../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

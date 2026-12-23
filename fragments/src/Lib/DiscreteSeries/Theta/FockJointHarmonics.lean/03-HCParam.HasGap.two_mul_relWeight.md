@@ -37,7 +37,9 @@ content_hash: 0a2a836440ab
 
 **Depends on:**
 - [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`relWeight`, `varSign`, `vacuumWeight`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-d96417e0) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`twoRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-a30e80a4) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`pairSign`](../FockDualPair.lean/06-pairSign.md#frag-e875563b) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`two_mul_lowestKType`](../../FlenstedJensen/Defs.lean/14-two_mul_lowestKType.md#frag-bc38a68d) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
@@ -67,7 +69,7 @@ of the row action and `η (r, c)` the sign of the variable `(r, c)`. -/
     2 * T.relWeight l r = l r + ∑ j : R, ε r * ε j * (l j - l r).sign -
       (2 * T.rowShift - (card C - ∑ c : C, (T.varSign (r, c) : ℤ))) := by
 ```
-<sub>`frag:ff91cd11` · L66–77 · uses [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`relWeight`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-d96417e0), [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c)</sub>
+<sub>`frag:ff91cd11` · L66–77 · uses [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`relWeight`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-d96417e0), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +103,7 @@ TODO(agent): one line saying what this block is.
   rw [relWeight, mul_sub, two_mul_lowestKType hg, vacuumWeight, ← rows, ← cols]
   ring
 ```
-<sub>`frag:a6470d98` · L79–92 · uses [`twoRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-a30e80a4), [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c), [`pairSign`](../FockDualPair.lean/06-pairSign.md#frag-e875563b), [`relWeight`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-d96417e0), [`two_mul_lowestKType`](../../FlenstedJensen/Defs.lean/14-two_mul_lowestKType.md#frag-bc38a68d), [`vacuumWeight`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-8860046b)</sub>
+<sub>`frag:a6470d98` · L79–92 · uses [`twoRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-a30e80a4), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c), [`pairSign`](../FockDualPair.lean/06-pairSign.md#frag-e875563b), [`relWeight`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-d96417e0), [`two_mul_lowestKType`](../../FlenstedJensen/Defs.lean/14-two_mul_lowestKType.md#frag-bc38a68d), [`vacuumWeight`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-8860046b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

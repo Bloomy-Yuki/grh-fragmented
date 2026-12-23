@@ -37,6 +37,8 @@ content_hash: d9abd31e5c32
 **Source:** [`src/New/Spanning/Unfolding/Moments.lean` L1080–1134](../../../../../../src/New/Spanning/Unfolding/Moments.lean#L1080-L1134) · **File overview:** [Moments.lean](README.md)
 
 **Depends on:**
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsCentralProj`](../../../../Lib/General/Groups/CharacterTheory.lean/20-IsCentralProj.md#frag-959ae135) · `src/Lib/General/Groups/CharacterTheory.lean`
@@ -98,7 +100,7 @@ lemma re_sum_coeff_mul_trace_besselTranslate_le {i : Fin 2}
           (S.besselTranslate (mulSingle i s))).re ≤
       (S.b ^ 4)⁻¹ * S.sourceDim := by
 ```
-<sub>`frag:e880b505` · L1082–1096 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`IsCentralProj`](../../../../Lib/General/Groups/CharacterTheory.lean/20-IsCentralProj.md#frag-959ae135), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`besselTranslate`](06-besselTranslate.md#frag-be111de8), [`sourceDim`](../Setup.lean/17-besselFn-and-3-more.md#frag-85538693)</sub>
+<sub>`frag:e880b505` · L1082–1096 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`IsCentralProj`](../../../../Lib/General/Groups/CharacterTheory.lean/20-IsCentralProj.md#frag-959ae135), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`besselTranslate`](06-besselTranslate.md#frag-be111de8) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -155,7 +157,7 @@ TODO(agent): one line saying what this block is.
 
 end BesselTrace
 ```
-<sub>`frag:7f9fc88f` · L1098–1134 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`besselTranslate`](06-besselTranslate.md#frag-be111de8), [`sourceDim`](../Setup.lean/17-besselFn-and-3-more.md#frag-85538693), [`reducedChar`](28-reducedChar-and-1-more.md#frag-f7acc5b7), [`trace_besselTranslate_eq_mul_reducedChar`](30-trace_besselTranslate_eq_mul_reducedChar.md#frag-4bc608ab) +4 more</sub>
+<sub>`frag:7f9fc88f` · L1098–1134 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`besselTranslate`](06-besselTranslate.md#frag-be111de8), [`sourceDim`](../Setup.lean/17-besselFn-and-3-more.md#frag-85538693) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

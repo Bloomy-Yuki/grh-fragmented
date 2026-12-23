@@ -36,13 +36,15 @@ content_hash: b9493fb4e954
 **Source:** [`src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean` L1073–1078](../../../../../../src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean#L1073-L1078) · **File overview:** [GrothendieckSymbol.lean](README.md)
 
 **Depends on:**
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HodgeH`, `HodgeH.map`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`relFreeAb`, `relFreeAb.π`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`offPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-b7bcdc58) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`IsPointSum`, `pointClass`](43-IsPointSum-and-1-more.md#frag-433e076d)
 - [`IsPointSum.map_eq_smul_pointClass`](46-IsPointSum.map_eq_smul_pointClass.md#frag-b5069bb5)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.Variety.IsPointSum.cup_pointClass`](../FixedPointFormula.lean/26-New.Variety.IsPointSum.cup_pointClass.md#frag-ed419692) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 <!-- /frag:links -->
 
 <a id="frag-649b1203"></a>
@@ -61,7 +63,7 @@ lemma IsPointSum.map_eq_pointClass {d : ℕ} {z : X (CommAlgCat.of k k)}
     HodgeH.map (π (offPoints {z})) ξ₀ = pointClass d z := by
   rw [h_mult.map_eq_smul_pointClass, Pi.one_apply, one_smul]
 ```
-<sub>`frag:649b1203` · L1073–1078 · uses [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`offPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-b7bcdc58), [`IsPointSum`](43-IsPointSum-and-1-more.md#frag-433e076d), [`HodgeH.map`](../Site.lean/19-HodgeH-and-1-more.md#frag-38512370), [`relFreeAb.π`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-9e832946), [`pointClass`](43-IsPointSum-and-1-more.md#frag-8f89598a), [`IsPointSum.map_eq_smul_pointClass`](46-IsPointSum.map_eq_smul_pointClass.md#frag-b5069bb5)</sub>
+<sub>`frag:649b1203` · L1073–1078 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`offPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-b7bcdc58), [`IsPointSum`](43-IsPointSum-and-1-more.md#frag-433e076d), [`HodgeH.map`](../Site.lean/19-HodgeH-and-1-more.md#frag-38512370), [`relFreeAb.π`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-9e832946), [`pointClass`](43-IsPointSum-and-1-more.md#frag-8f89598a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

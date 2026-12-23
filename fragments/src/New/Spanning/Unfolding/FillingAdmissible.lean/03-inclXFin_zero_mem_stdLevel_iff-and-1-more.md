@@ -38,6 +38,8 @@ content_hash: ad95f5cc3cfd
 **Depends on:**
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`X`, `Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`gradingY`](../../../UpperBound/Seesaw/EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -46,6 +48,7 @@ content_hash: ad95f5cc3cfd
 - [`piNIdele`](../../../UpperBound/Objects/Rows.lean/10-ideleA-and-1-more.md#frag-d9f09d02) · `src/New/UpperBound/Objects/Rows.lean`
 - [`filling_fits`](02-filling_fits.md#frag-4a38336f)
 - [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`inclXFin`](../../../../Lib/Weil/Periods/Grading.lean/44-besselFin-and-1-more.md#frag-ae386f95) · `src/Lib/Weil/Periods/Grading.lean`
 - [`chosenLevel`](../../../UpperBound/Objects/LiftChains.lean/25-chosenLevel.md#frag-8c43dd59) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`levelX`](../../../UpperBound/Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8) · `src/New/UpperBound/Objects/Columns.lean`
@@ -72,7 +75,7 @@ lemma inclXFin_zero_mem_stdLevel_iff {a : Gf D.E (D.X 0)} :
   -- Both sides say that `D.filling.inclHFin a` lies in `D.filling.latticeStabilizer`.
   (D.filling_fits.inclXFin_mem_stdLevel_iff a).trans D.filling.inclHFin_mem_latticeStabilizer_iff
 ```
-<sub>`frag:feeaf298` · L109–116 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`X`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`gradingY`](../../../UpperBound/Seesaw/EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`congruenceGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/17-congruenceGL.md#frag-b2f99b50), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) +3 more</sub>
+<sub>`frag:feeaf298` · L109–116 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`X`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`gradingY`](../../../UpperBound/Seesaw/EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +104,7 @@ lemma comap_inclXFin_zero_chosenLevel :
   -- `D.chosenLevel` is the standard principal level of the filling data.
   exact D.filling_fits.inclXFin_mem_stdPrincipalLevel_iff a
 ```
-<sub>`frag:205380ec` · L119–127 · uses [`chosenLevel`](../../../UpperBound/Objects/LiftChains.lean/25-chosenLevel.md#frag-8c43dd59), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`gradingY`](../../../UpperBound/Seesaw/EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e), [`levelX`](../../../UpperBound/Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8), [`levelX_zero_eq_comap`](../../Bessel/FillingData.lean/19-levelX_zero_eq_comap.md#frag-9d6c881d), [`filling_fits`](02-filling_fits.md#frag-4a38336f)</sub>
+<sub>`frag:205380ec` · L119–127 · uses [`chosenLevel`](../../../UpperBound/Objects/LiftChains.lean/25-chosenLevel.md#frag-8c43dd59), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`gradingY`](../../../UpperBound/Seesaw/EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e), [`levelX`](../../../UpperBound/Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8), [`levelX_zero_eq_comap`](../../Bessel/FillingData.lean/19-levelX_zero_eq_comap.md#frag-9d6c881d) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

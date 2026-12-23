@@ -37,7 +37,7 @@ content_hash: fb93b2cfa0a0
 
 **Depends on:**
 - [`idelesUnitOff`, `principalIdele`](02-principalIdele-and-5-more.md#frag-d21bb2d1)
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`idelesUnitOff_empty`](03-locIdele_apply_self-and-9-more.md#frag-f8be6c68)
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isCompact_Ô`](../../../Adelic/Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-3b5e70ed) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -97,7 +97,7 @@ lemma principalIdele_mem_idelesUnitOff {x : Kˣ} :
     principalIdele x ∈ idelesUnitOff S ↔ x ∈ S.unit K := by
   aesop
 ```
-<sub>`frag:f6c759c1` · L156–159 · uses [`principalIdele`](02-principalIdele-and-5-more.md#frag-74da99ac), [`idelesUnitOff`](02-principalIdele-and-5-more.md#frag-d21bb2d1)</sub>
+<sub>`frag:f6c759c1` · L156–159 · uses [`principalIdele`](02-principalIdele-and-5-more.md#frag-74da99ac), [`idelesUnitOff`](02-principalIdele-and-5-more.md#frag-d21bb2d1), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

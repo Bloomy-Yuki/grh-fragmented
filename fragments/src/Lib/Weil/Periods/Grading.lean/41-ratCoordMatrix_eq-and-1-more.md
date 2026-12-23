@@ -38,6 +38,7 @@ content_hash: cdf67398a834
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratCoordMatrixFin`](40-ratCoordMatrixFin.md#frag-48fe2e54)
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -71,7 +72,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma ratCoordMatrix_eq (g : G E ε) : V.ratCoordMatrix g = V.x * g.adeleMatrix * V.x⁻¹ := rfl
 ```
-<sub>`frag:04a12f21` · L717–717 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b)</sub>
+<sub>`frag:04a12f21` · L717–717 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +99,7 @@ lemma ratCoordMatrixFin_snd (g : G E ε) :
   simp_rw [ratCoordMatrix_eq, Matrix.map_mul]
   rfl
 ```
-<sub>`frag:3e1a3dd7` · L720–726 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ratCoordMatrixFin`](40-ratCoordMatrixFin.md#frag-48fe2e54), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ratCoordMatrix_eq`](#frag-04a12f21)</sub>
+<sub>`frag:3e1a3dd7` · L720–726 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ratCoordMatrixFin`](40-ratCoordMatrixFin.md#frag-48fe2e54), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ratCoordMatrix_eq`](#frag-04a12f21)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

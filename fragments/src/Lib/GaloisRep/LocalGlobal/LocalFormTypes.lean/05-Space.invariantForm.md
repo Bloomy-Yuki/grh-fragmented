@@ -36,6 +36,8 @@ content_hash: d848d1e87fea
 **Source:** [`src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean` L132–137](../../../../../../src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean#L132-L137) · **File overview:** [LocalFormTypes.lean](README.md)
 
 **Depends on:**
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`Space.forms`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`exists_isUnitary_formTranslation`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/25-exists_isUnitary_formTranslation.md#frag-4730f38a) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 
@@ -59,7 +61,7 @@ translation by the finite adelic unitary group is unitary (`New.IsUnitary`), cho
 noncomputable def Space.invariantForm : V.forms κ →ₗ⋆[ℂ] V.forms κ →ₗ[ℂ] ℂ :=
   (V.exists_isUnitary_formTranslation κ).choose
 ```
-<sub>`frag:51944109` · L132–137 · uses [`Space.forms`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`exists_isUnitary_formTranslation`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/25-exists_isUnitary_formTranslation.md#frag-4730f38a)</sub>
+<sub>`frag:51944109` · L132–137 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`Space.forms`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`exists_isUnitary_formTranslation`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/25-exists_isUnitary_formTranslation.md#frag-4730f38a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

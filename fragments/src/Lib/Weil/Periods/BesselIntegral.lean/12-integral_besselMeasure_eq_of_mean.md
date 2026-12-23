@@ -38,6 +38,8 @@ content_hash: 87e0bf4729b9
 
 **Depends on:**
 - [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6) · `src/Lib/Weil/Periods/Grading.lean`
@@ -51,6 +53,7 @@ content_hash: 87e0bf4729b9
 - [`ratVectors`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-87d6e1b8) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`besselMeasure`](06-besselMeasure-and-3-more.md#frag-039abc3e)
+- [`Subgroup.FixesLeft`](../../../Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-94190c4e) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`exists_besselGroup_proj`](../Grading.lean/38-exists_besselGroup_proj.md#frag-a1d8f13d) · `src/Lib/Weil/Periods/Grading.lean`
 - [`exists_continuous_unipotent_besselRow_mul`](09-exists_continuous_unipotent_besselRow_mul.md#frag-1e11b950)
 - [`isMulRightInvariant_haar_comap_Gamma`](10-isMulRightInvariant_haar_comap_Gamma.md#frag-07da3d2d)
@@ -101,7 +104,7 @@ lemma integral_besselMeasure_eq_of_mean {q : Type*} [Fintype q]
       ∫ r : Y.besselGroup, φ r ∂Y.besselMeasure =
         κ * ∫ a : G E (1 : X → ℤˣ), M a ∂(stdSpace E X).quotMeasure := by
 ```
-<sub>`frag:960b1d1d` · L422–446 · uses [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114), [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db), [`unipotent_le_besselGroup`](../Grading.lean/19-unipotent_le_besselGroup.md#frag-4bb91a09) +7 more</sub>
+<sub>`frag:960b1d1d` · L422–446 · uses [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -204,7 +207,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Grading
 ```
-<sub>`frag:e1625916` · L448–530 · uses [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0), [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db), [`inclX_mem_besselGroup`](../Grading.lean/18-inclX_mem_besselGroup.md#frag-0b643693), [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`exists_besselGroup_proj`](../Grading.lean/38-exists_besselGroup_proj.md#frag-a1d8f13d) +13 more</sub>
+<sub>`frag:e1625916` · L448–530 · uses [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0), [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db), [`inclX_mem_besselGroup`](../Grading.lean/18-inclX_mem_besselGroup.md#frag-0b643693), [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

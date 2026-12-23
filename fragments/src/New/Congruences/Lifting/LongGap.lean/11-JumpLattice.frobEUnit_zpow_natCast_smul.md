@@ -38,6 +38,11 @@ content_hash: "3e9157809002"
 
 **Depends on:**
 - [`frobEUnit`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-c6fd02d0) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`frobEUnit_pow_smul`](../../../../Lib/PadicHodge/Kisin/Modules.lean/26-gal_smul_mem_letterPart-and-3-more.md#frag-47694ba1) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 
 **Used by:**
@@ -58,7 +63,7 @@ lemma JumpLattice.frobEUnit_zpow_natCast_smul (a n : ℕ) :
   rw [zpow_natCast, frobEUnit_pow_smul]
   rfl
 ```
-<sub>`frag:3b114dfe` · L294–297 · uses [`frobEUnit`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-c6fd02d0), [`frobEUnit_pow_smul`](../../../../Lib/PadicHodge/Kisin/Modules.lean/26-gal_smul_mem_letterPart-and-3-more.md#frag-47694ba1)</sub>
+<sub>`frag:3b114dfe` · L294–297 · uses [`frobEUnit`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-c6fd02d0), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`frobEUnit_pow_smul`](../../../../Lib/PadicHodge/Kisin/Modules.lean/26-gal_smul_mem_letterPart-and-3-more.md#frag-47694ba1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: 0f5bde890be6
 
 **Depends on:**
 - [`Frame`](08-Frame.md#frag-c5f5b98d)
+- [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -68,7 +70,7 @@ private lemma smul_comb_eq_latticeVec (F : Frame L) (m : ℕ)
     (φ ^ m • tau ^ L.jumpBound) • F.comb m t =
       latticeVec L (F.Q.map (fun r : Ainf ↦ φ ^ m • r) *ᵥ t) := by
 ```
-<sub>`frag:8e9ac8bc` · L260–265 · uses [`Frame`](08-Frame.md#frag-c5f5b98d), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a), [`comb`](10-comb.md#frag-cb481266), [`latticeVec`](05-instance-IsTorsionFree-Ainf-L.Ambient-and-1-more.md#frag-3576022b)</sub>
+<sub>`frag:8e9ac8bc` · L260–265 · uses [`Frame`](08-Frame.md#frag-c5f5b98d), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a), [`comb`](10-comb.md#frag-cb481266) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +97,7 @@ TODO(agent): one line saying what this block is.
   simp [comb, smul_sum, smul_comm _ (t _), ← frobGroup_smul_smul, F.tau_pow_smul_n, ↓mulVec_eq_sum,
     -smul_pow', h_phi_col, Fintype.linearCombination_apply]
 ```
-<sub>`frag:e42cc88b` · L267–273 · uses [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`latticeVec`](05-instance-IsTorsionFree-Ainf-L.Ambient-and-1-more.md#frag-3576022b), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`frobGroup_smul_smul`](../Modules.lean/10-frobGroup_smul_smul.md#frag-3b4cd8af), [`comb`](10-comb.md#frag-cb481266)</sub>
+<sub>`frag:e42cc88b` · L267–273 · uses [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`latticeVec`](05-instance-IsTorsionFree-Ainf-L.Ambient-and-1-more.md#frag-3576022b), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`frobGroup_smul_smul`](../Modules.lean/10-frobGroup_smul_smul.md#frag-3b4cd8af), [`comb`](10-comb.md#frag-cb481266)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

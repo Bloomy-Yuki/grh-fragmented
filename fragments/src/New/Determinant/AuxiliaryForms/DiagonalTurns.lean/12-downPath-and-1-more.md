@@ -37,6 +37,8 @@ content_hash: a25da227edbb
 
 **Depends on:**
 - [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
 
 **Used by:**
@@ -62,7 +64,7 @@ TODO(agent): one line saying what this block is.
 abbrev downPath (q : Bool → GridPath 0 D.m j (j + 1)) : TwoGridPath D.m :=
   ⟨j, fun b : Bool ↦ (q b).down⟩
 ```
-<sub>`frag:aa985d5e` · L192–194 · uses [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca), [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27)</sub>
+<sub>`frag:aa985d5e` · L192–194 · uses [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -85,7 +87,7 @@ TODO(agent): one line saying what this block is.
 abbrev rightPath (q : Bool → GridPath 0 D.m j (j + 1)) : TwoGridPath D.m :=
   ⟨j + 1, fun b : Bool ↦ (q b).right⟩
 ```
-<sub>`frag:641f1c99` · L197–199 · uses [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca), [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27)</sub>
+<sub>`frag:641f1c99` · L197–199 · uses [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

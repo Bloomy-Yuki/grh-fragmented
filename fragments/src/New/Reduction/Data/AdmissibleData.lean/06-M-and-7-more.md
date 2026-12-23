@@ -49,6 +49,8 @@ Here $\sigma$ runs over the infinite places of the field $E$, $p_0,p_1$ are two 
 **Source:** [`src/New/Reduction/Data/AdmissibleData.lean` L262–301](../../../../../../src/New/Reduction/Data/AdmissibleData.lean#L262-L301) · **File overview:** [AdmissibleData.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](03-New.Data.md#frag-19156a9a)
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`, `f`](04-x-and-9-more.md#frag-d9fe85ed)
 - [`placeClass`](../FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-a4d33d85) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`_root_.New.towerDeg`](../FieldsAndPlaces.lean/05-_root_.New.towerDeg.md#frag-7849c389) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
@@ -371,7 +373,7 @@ The principal level.
 /-- The principal level `M = p₀ p₁`. -/
 def M : ℕ := D.levelPrime 0 * D.levelPrime 1 deriving NeZero
 ```
-<sub>`frag:09380bda` · L262–263</sub>
+<sub>`frag:09380bda` · L262–263 · uses [`New.Data`](03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -391,7 +393,7 @@ The $a$-places.
 def aPlaces : Finset D.Φ := {τ : D.Φ | P.placeClass (P.q₀.dvd_mul_right
   (towerDeg D.towerExp)) τ = 1}
 ```
-<sub>`frag:d386d25b` · L266–268 · uses [`Φ`](04-x-and-9-more.md#frag-d9fe85ed), [`placeClass`](../FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-a4d33d85), [`_root_.New.towerDeg`](../FieldsAndPlaces.lean/05-_root_.New.towerDeg.md#frag-7849c389)</sub>
+<sub>`frag:d386d25b` · L266–268 · uses [`Φ`](04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`placeClass`](../FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-a4d33d85), [`_root_.New.towerDeg`](../FieldsAndPlaces.lean/05-_root_.New.towerDeg.md#frag-7849c389)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -411,7 +413,7 @@ Shifted weight.
 gap. -/
 def shiftedWeight (i : ℕ) (σ : D.Φ) : ℕ := D.weight σ + (i + 1) * D.halfGap
 ```
-<sub>`frag:018e5942` · L271–273 · uses [`Φ`](04-x-and-9-more.md#frag-d9fe85ed), [`halfGap`](05-t-and-9-more.md#frag-2f96ba25)</sub>
+<sub>`frag:018e5942` · L271–273 · uses [`Φ`](04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`halfGap`](05-t-and-9-more.md#frag-2f96ba25)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -430,7 +432,7 @@ Weight of the $j$-th lift.
 /-- The weight `κ_j(σ) = κ(σ) + (j + 1/2) Δ` of the character of the `j`-th lift. -/
 def liftWeight (j : ℕ) (σ : D.Φ) : ℕ := D.shiftedWeight (2 * j) σ
 ```
-<sub>`frag:9838a89e` · L276–277 · uses [`Φ`](04-x-and-9-more.md#frag-d9fe85ed), [`shiftedWeight`](#frag-018e5942)</sub>
+<sub>`frag:9838a89e` · L276–277 · uses [`Φ`](04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`shiftedWeight`](#frag-018e5942)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -454,7 +456,7 @@ The prime sum.
 def primeSum (y : ℝ) (σ : D.Φ) : ℝ :=
   ∑ ν ∈ Finset.Icc 1 D.a, lambdaKResidueClass P.d 1 ν * (y / ν - D.weight (D.placeOfInt (-ν) * σ))⁺
 ```
-<sub>`frag:0ff7f584` · L280–284 · uses [`Φ`](04-x-and-9-more.md#frag-d9fe85ed), [`a`](05-t-and-9-more.md#frag-cede176a), [`lambdaKResidueClass`](../../Zeros/PrimeError.lean/02-lambdaKResidueClass-and-3-more.md#frag-dfcec411), [`placeOfInt`](05-t-and-9-more.md#frag-6addbd35)</sub>
+<sub>`frag:0ff7f584` · L280–284 · uses [`Φ`](04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`a`](05-t-and-9-more.md#frag-cede176a), [`lambdaKResidueClass`](../../Zeros/PrimeError.lean/02-lambdaKResidueClass-and-3-more.md#frag-dfcec411), [`placeOfInt`](05-t-and-9-more.md#frag-6addbd35)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -477,7 +479,7 @@ Unit of the error terms.
 /-- The unit of loss `f a log³ b`, with `f` the number of infinite places and `a = x b`. -/
 abbrev errorUnit : ℝ := D.f * D.a * D.logB ^ 3
 ```
-<sub>`frag:d5767f0a` · L287–288 · uses [`f`](04-x-and-9-more.md#frag-a768b568), [`a`](05-t-and-9-more.md#frag-cede176a)</sub>
+<sub>`frag:d5767f0a` · L287–288 · uses [`f`](04-x-and-9-more.md#frag-a768b568), [`New.Data`](03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`a`](05-t-and-9-more.md#frag-cede176a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -497,7 +499,7 @@ Size of a derivative of order $j$.
 `Ω = P.bigOmega D.towerExp = exp (γ - Re L'/L(1, χ_K)) 2π / rd_E`. -/
 def jetSize (j : ℕ) : ℝ := log j.factorial + j * log (D.M / P.bigOmega D.towerExp)
 ```
-<sub>`frag:1545fcc8` · L291–293 · uses [`M`](#frag-09380bda), [`bigOmega`](../FieldsAndPlaces.lean/15-E-and-3-more.md#frag-85c1d2ed)</sub>
+<sub>`frag:1545fcc8` · L291–293 · uses [`M`](#frag-09380bda), [`New.Data`](03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`bigOmega`](../FieldsAndPlaces.lean/15-E-and-3-more.md#frag-85c1d2ed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -524,7 +526,7 @@ def directionAmount : ℝ := ∑ σ : D.Φ, (D.jetSize (D.weight σ) - D.primeSu
 
 end New.Data
 ```
-<sub>`frag:1204b435` · L296–301 · uses [`Φ`](04-x-and-9-more.md#frag-d9fe85ed), [`jetSize`](#frag-1545fcc8), [`primeSum`](#frag-0ff7f584)</sub>
+<sub>`frag:1204b435` · L296–301 · uses [`Φ`](04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`jetSize`](#frag-1545fcc8), [`primeSum`](#frag-0ff7f584)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

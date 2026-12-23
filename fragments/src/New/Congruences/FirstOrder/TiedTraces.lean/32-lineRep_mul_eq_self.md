@@ -38,10 +38,18 @@ content_hash: 23d7e23d413d
 
 **Depends on:**
 - [`IsOffLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/08-IsOffLevel.md#frag-5302fd23) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`BaseLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/04-BaseLevel.md#frag-3be4c7ca) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`TaylorWilesPlaces`](../../../../Lib/GaloisRep/TaylorWiles.lean/02-TaylorWilesPlaces.md#frag-89eab70b) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`formsOfLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/07-repOff-and-2-more.md#frag-a63a3713) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`integralEnd`](../../../../Lib/GaloisRep/TaylorWiles.lean/10-FormEnd-and-1-more.md#frag-88d23ded) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`Space.forms`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`aevalHecke`](25-aevalHecke.md#frag-3e91b7d2)
+- [`LocalChoice`](02-LocalChoice.md#frag-67c88107)
+- [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`EllAdicIntegers`](../../../../Lib/GaloisRep/Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`weightedSum`](../OnePrime.lean/34-weightedSum.md#frag-e5f94764) · `src/New/Congruences/FirstOrder/OnePrime.lean`
 - [`lineRep`](07-placeRep-and-1-more.md#frag-c221e429)
 - [`indLine`](04-indLine-and-2-more.md#frag-716cb5a7)
@@ -79,7 +87,7 @@ lemma lineRep_mul_eq_self (hQ : ∀ j : J, D.IsOffLevel ![] (Q.place j))
       aevalHecke V κ P a p ((weightedSum (D.lineRep Q j) P.indLine f).val y))
     (k : residueLineStabilizer (ResField (Q.place j)) (card n)) : D.lineRep Q j k * B 1 = B 1 := by
 ```
-<sub>`frag:70f48244` · L769–776 · uses [`IsOffLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/08-IsOffLevel.md#frag-5302fd23), [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`formsOfLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/07-repOff-and-2-more.md#frag-a63a3713), [`Space.forms`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`aevalHecke`](25-aevalHecke.md#frag-3e91b7d2), [`weightedSum`](../OnePrime.lean/34-weightedSum.md#frag-e5f94764), [`lineRep`](07-placeRep-and-1-more.md#frag-c221e429), [`indLine`](04-indLine-and-2-more.md#frag-716cb5a7) +2 more</sub>
+<sub>`frag:70f48244` · L769–776 · uses [`IsOffLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/08-IsOffLevel.md#frag-5302fd23), [`BaseLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`TaylorWilesPlaces`](../../../../Lib/GaloisRep/TaylorWiles.lean/02-TaylorWilesPlaces.md#frag-89eab70b), [`formsOfLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/07-repOff-and-2-more.md#frag-a63a3713), [`integralEnd`](../../../../Lib/GaloisRep/TaylorWiles.lean/10-FormEnd-and-1-more.md#frag-88d23ded) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +126,7 @@ TODO(agent): one line saying what this block is.
   -- On forms, an element of the stabiliser acts through any of its lifts to the parahoric subgroup.
   simpa [← localFormRep_apply_eq_lineRep hQ hg₀] using B_fixed g₀ hg₀
 ```
-<sub>`frag:ad75036e` · L778–796 · uses [`reduceGL_surjective`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/05-reduceGL_surjective-and-1-more.md#frag-f03df962), [`blockParahoric`](../../../../Lib/LocalGL/Iwahori/ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa), [`reduceGL_mem_residueLineStabilizer_iff`](../OnePrime.lean/30-eq_residueUnit-and-4-more.md#frag-82cfbaad), [`weightedSum`](../OnePrime.lean/34-weightedSum.md#frag-e5f94764), [`lineRep`](07-placeRep-and-1-more.md#frag-c221e429), [`indLine`](04-indLine-and-2-more.md#frag-716cb5a7), [`parahoricEigenspace`](../../../../Lib/LocalGL/Iwahori/SphericalExponents.lean/16-parahoricEigenspace.md#frag-85e1964e), [`Patching.localFormRep`](../../../../Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28) +5 more</sub>
+<sub>`frag:ad75036e` · L778–796 · uses [`reduceGL_surjective`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/05-reduceGL_surjective-and-1-more.md#frag-f03df962), [`blockParahoric`](../../../../Lib/LocalGL/Iwahori/ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa), [`reduceGL_mem_residueLineStabilizer_iff`](../OnePrime.lean/30-eq_residueUnit-and-4-more.md#frag-82cfbaad), [`weightedSum`](../OnePrime.lean/34-weightedSum.md#frag-e5f94764), [`lineRep`](07-placeRep-and-1-more.md#frag-c221e429), [`BaseLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

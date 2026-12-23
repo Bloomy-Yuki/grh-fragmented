@@ -36,6 +36,7 @@ content_hash: e919d99d0cd8
 **Source:** [`src/Lib/CM/Sigma/ThetaSections.lean` L98–114](../../../../../../src/Lib/CM/Sigma/ThetaSections.lean#L98-L114) · **File overview:** [ThetaSections.lean](README.md)
 
 **Depends on:**
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`Λ`, `θ`, `twistedTranslate`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 - [`sigma_eq_zero_iff`, `deriv_sigma_ne_zero`](../Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-eceea77b) · `src/Lib/CM/Sigma/Basic.lean`
 
@@ -57,7 +58,7 @@ simple: where z + t lies in the lattice Λ, that is, where θ vanishes, the deri
 zero. -/
 lemma deriv_θ_ne_zero (hz : z + C.t ∈ C.Λ) : deriv C.θ z ≠ 0 := by
 ```
-<sub>`frag:0f771dd6` · L98–101 · uses [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
+<sub>`frag:0f771dd6` · L98–101 · uses [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +90,7 @@ TODO(agent): one line saying what this block is.
   rw [h_deriv]
   exact div_ne_zero (mul_ne_zero (exp_ne_zero _) (deriv_sigma_ne_zero hz)) hc_ne
 ```
-<sub>`frag:28fd6737` · L103–114 · uses [`twistedTranslate`](../Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`sigma_eq_zero_iff`](../Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-eceea77b), [`deriv_sigma_ne_zero`](../Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-2dc4f630)</sub>
+<sub>`frag:28fd6737` · L103–114 · uses [`twistedTranslate`](../Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`sigma_eq_zero_iff`](../Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-eceea77b), [`deriv_sigma_ne_zero`](../Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-2dc4f630)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

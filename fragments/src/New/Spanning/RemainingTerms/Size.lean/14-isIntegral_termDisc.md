@@ -37,6 +37,8 @@ content_hash: 9229ff7aa8ee
 
 **Depends on:**
 - [`Classes`, `ResidueGL`, `G`, `frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`isIntegral_frameProducts`](../../Unfolding/Terms.lean/37-isIntegral_frameProducts.md#frag-4ac60188) · `src/New/Spanning/Unfolding/Terms.lean`
@@ -68,7 +70,7 @@ lemma isIntegral_termDisc {c c' : S.Classes} {s : S.ResidueGL} {γ : S.G E}
   exact (h_det.mul (map_isIntegral_int (starRingEnd E) h_det)).sub
     (((isIntegral_natCast ..).pow 2).mul (h_minor.mul (map_isIntegral_int (starRingEnd E) h_minor)))
 ```
-<sub>`frag:0b8e9b4d` · L434–444 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`isIntegral_frameProducts`](../../Unfolding/Terms.lean/37-isIntegral_frameProducts.md#frag-4ac60188), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) +1 more</sub>
+<sub>`frag:0b8e9b4d` · L434–444 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

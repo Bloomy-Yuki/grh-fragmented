@@ -37,6 +37,9 @@ content_hash: ea0b4eaf872b
 
 **Depends on:**
 - [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
+- [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
+- [`IsInClass`](35-IsInClass.md#frag-76672bc9)
+- [`scaledDisc`](16-IsOrderTwo-and-1-more.md#frag-79c838a2)
 - [`exists_class_scaledDisc_mul`](38-exists_class_scaledDisc_mul.md#frag-74073851)
 - [`quadGen`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb) · `src/Lib/CM/Sigma/Basic.lean`
 
@@ -60,7 +63,7 @@ lemma prod_scaledDisc_t (hD : ∀ 𝒞 : ClassGroup (𝓞 (QuadField d)), (D �
     ∏ 𝒞 : ClassGroup (𝓞 (QuadField d)), (D 𝒞).scaledDisc (D 𝒞).t =
       (-1) ^ Fintype.card (ClassGroup (𝓞 (QuadField d))) := by
 ```
-<sub>`frag:fd251f14` · L823–828 · uses [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78)</sub>
+<sub>`frag:fd251f14` · L823–828 · uses [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`IsInClass`](35-IsInClass.md#frag-76672bc9), [`scaledDisc`](16-IsOrderTwo-and-1-more.md#frag-79c838a2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +103,7 @@ TODO(agent): one line saying what this block is.
 
 end Family
 ```
-<sub>`frag:0da3a956` · L830–849 · uses [`exists_class_scaledDisc_mul`](38-exists_class_scaledDisc_mul.md#frag-74073851), [`quadGen`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78)</sub>
+<sub>`frag:0da3a956` · L830–849 · uses [`exists_class_scaledDisc_mul`](38-exists_class_scaledDisc_mul.md#frag-74073851), [`quadGen`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`scaledDisc`](16-IsOrderTwo-and-1-more.md#frag-79c838a2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

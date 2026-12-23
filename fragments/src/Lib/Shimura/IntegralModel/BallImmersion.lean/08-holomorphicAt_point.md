@@ -38,9 +38,12 @@ content_hash: 79465320cdac
 
 **Depends on:**
 - [`GraphClosure`](../UniversalFamily.lean/25-GraphClosure.md#frag-a566bbc4) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`Variety.UniversalFamily`](../UniversalFamily.lean/11-Variety.UniversalFamily.md#frag-c3a3f954) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`AnalyticFamily`](../../Uniformisation/BallModel.lean/03-AnalyticFamily.md#frag-65703540) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [`RealVectors`](../../Uniformisation/AdelicFrames.lean/14-RealVectors.md#frag-be57213a) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
-- [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`BallBase`, `BallFibre`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`HolomorphicAt`](../../Uniformisation/HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-56783a19) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`AnalyticFamily.ballPoint`](../../Uniformisation/BallModel.lean/20-AnalyticFamily.ballPoint.md#frag-6fce54f3) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
@@ -75,7 +78,7 @@ lemma holomorphicAt_point (C : U.GraphClosure γ ν) {f : AnalyticFamily D}
     (p : BallBase D.Index × (Fin ν → BallFibre E D.Index)) (hp : p.1 ∈ f.domain) :
     HolomorphicAt (fun q ↦ (C.point (f.ballPoint P q)).left) p := by
 ```
-<sub>`frag:48855b44` · L307–316 · uses [`GraphClosure`](../UniversalFamily.lean/25-GraphClosure.md#frag-a566bbc4), [`AnalyticFamily`](../../Uniformisation/BallModel.lean/03-AnalyticFamily.md#frag-65703540), [`RealVectors`](../../Uniformisation/AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`BallBase`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`BallFibre`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`HolomorphicAt`](../../Uniformisation/HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-56783a19), [`AnalyticFamily.ballPoint`](../../Uniformisation/BallModel.lean/20-AnalyticFamily.ballPoint.md#frag-6fce54f3)</sub>
+<sub>`frag:48855b44` · L307–316 · uses [`GraphClosure`](../UniversalFamily.lean/25-GraphClosure.md#frag-a566bbc4), [`Variety.UniversalFamily`](../UniversalFamily.lean/11-Variety.UniversalFamily.md#frag-c3a3f954), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`AnalyticFamily`](../../Uniformisation/BallModel.lean/03-AnalyticFamily.md#frag-65703540), [`RealVectors`](../../Uniformisation/AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`BallBase`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +112,7 @@ TODO(agent): one line saying what this block is.
     (f := f.heckeTranslate (γ j).2) (P := P) p hp
   simpa only [h_component] using h_hol
 ```
-<sub>`frag:ad21d77a` · L318–331 · uses [`AnalyticFamily.ballPoint`](../../Uniformisation/BallModel.lean/20-AnalyticFamily.ballPoint.md#frag-6fce54f3), [`BallBase`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`BallFibre`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`AnalyticFamily.heckeTranslate`](../../Uniformisation/BallModel.lean/21-AnalyticFamily.heckeTranslate.md#frag-fef8af8c), [`ModuliPoint.act`](../../Uniformisation/AdelicFrames.lean/19-ModuliPoint.act.md#frag-f325f9e7), [`ReducedClosure.proj`](../../../General/Geometry/GaloisCovers.lean/12-instance-C-ReducedClosure-F-AlgebraicGeometry.IsRe-and-1-more.md#frag-a8c4af8d), [`Variety.UniversalFamily.datumPoint`](../UniversalFamily.lean/16-Variety.UniversalFamily.datumPoint.md#frag-937b6d04) +1 more</sub>
+<sub>`frag:ad21d77a` · L318–331 · uses [`AnalyticFamily.ballPoint`](../../Uniformisation/BallModel.lean/20-AnalyticFamily.ballPoint.md#frag-6fce54f3), [`BallBase`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`BallFibre`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`AnalyticFamily.heckeTranslate`](../../Uniformisation/BallModel.lean/21-AnalyticFamily.heckeTranslate.md#frag-fef8af8c), [`ModuliPoint.act`](../../Uniformisation/AdelicFrames.lean/19-ModuliPoint.act.md#frag-f325f9e7) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

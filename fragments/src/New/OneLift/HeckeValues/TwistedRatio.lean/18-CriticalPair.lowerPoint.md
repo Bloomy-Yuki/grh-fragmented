@@ -37,13 +37,20 @@ content_hash: 2c4efdb7ee15
 
 **Depends on:**
 - [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
 - [`exists_isTwistMeasure_of_z_eq_one`](../../../Congruences/Selmer/ClassSums.lean/10-exists_isTwistMeasure_of_z_eq_one.md#frag-c77f17dc) · `src/New/Congruences/Selmer/ClassSums.lean`
 - [`CriticalPair.ofReal_lRatioProd`](../../../Determinant/Chain/Moduli.lean/04-CriticalPair.L_inv-and-4-more.md#frag-d3219afa) · `src/New/Determinant/Chain/Moduli.lean`
 - [`CriticalPair.lRatioProd_one_pow`](../../../Determinant/Chain/Moduli.lean/06-CriticalPair.lRatioProd_one_pow.md#frag-2ca30fb0) · `src/New/Determinant/Chain/Moduli.lean`
+- [`HasSmallRatios.heightLe_inv_rpow_mul_prod`](../../../Determinant/Chain/Moduli.lean/14-HasSmallRatios.heightLe_inv_rpow_mul_prod.md#frag-87b1103f) · `src/New/Determinant/Chain/Moduli.lean`
 - [`CriticalPair.ratio_lowerPoint`](20-CriticalPair.ratio_lowerPoint.md#frag-d72cd528)
 - [`CriticalPair.lValueProd_eq_mul_prod_ratio_sq`](21-CriticalPair.lValueProd_eq_mul_prod_ratio_sq.md#frag-e071c5c4)
+- [`isMainPair_lowerPoint_exchangePair_none`](../TwistedValueHeights.lean/21-isMainPair_lowerPoint_exchangePair_none.md#frag-76e478f3) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`isRamified_lowerPoint_exchangePair`](../TwistedValueHeights.lean/22-isRamified_lowerPoint_exchangePair.md#frag-9a6e7cf1) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`heckeValueProd_eq_mul_prod_ratio_sq`](../TwistedValueHeights.lean/23-heckeValueProd_eq_mul_prod_ratio_sq.md#frag-a8cd68c4) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`exists_heckeValueProd_eq_mul_prod_ratio`](../TwistedValueHeights.lean/24-exists_heckeValueProd_eq_mul_prod_ratio.md#frag-16a787c3) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 <!-- /frag:links -->
 
 <a id="frag-30c349aa"></a>
@@ -66,7 +73,7 @@ def CriticalPair.lowerPoint (p : D.CriticalPair) (z : ℕ) : CriticalPair D :=
     le_negWeight := fun v ↦ sup_le (p.z_mem.left.trans (p.le_negWeight v))
       (inf_le_right.trans (p.le_negWeight v)) }
 ```
-<sub>`frag:30c349aa` · L420–429 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd)</sub>
+<sub>`frag:30c349aa` · L420–429 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

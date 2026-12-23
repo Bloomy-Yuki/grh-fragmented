@@ -42,20 +42,39 @@ content_hash: 0c1f609945e6
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`stdSpace`, `stdEmbFin`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`rightStabilizer`](../../../Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`Space.weightRep`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2) · `src/Lib/General/Topology.lean`
 
 **Used by:**
 - [`New.exists_lift_ofAlgForm_eq_smul`](../DefiniteThetaLift.lean/05-New.exists_lift_ofAlgForm_eq_smul.md#frag-96d89f4a) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
 - [`Kernel.omega_omega`](08-Kernel.omega_omega.md#frag-76184eff)
+- [`Kernel.integrand_mem_smoothInvariants`](09-Kernel.integrand_mem_smoothInvariants.md#frag-c085e44f)
+- [`Kernel.lift`](10-Kernel.lift.md#frag-7bcf3007)
+- [`Kernel.lift_equivariant`](11-Kernel.lift_equivariant.md#frag-3ed42dfd)
 - [`thetaKernel`](19-thetaKernel.md#frag-7199e005)
 - [`lastPathKernel`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/27-lastPathKernel-and-4-more.md#frag-b43f6e87) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`liftKernel`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/10-charW_hasWeight-and-2-more.md#frag-e4525317) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/33-IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator.md#frag-e8b8a702) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [commands](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/01-imports.md#frag-6cd17220) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
+- [`New.Kernel.raises`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/03-New.Kernel.raises.md#frag-c1093caf) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`New.Kernel.smul_mem_raises`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/04-New.Kernel.smul_mem_raises.md#frag-a3d46500) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`New.Kernel.omega_mem_raises_iff`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/05-New.Kernel.omega_mem_raises_iff.md#frag-6f73b55f) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`omega_mem_raises_of_schurJet_le`](../../../../New/UpperBound/Kernels/ThetaLiftGauge.lean/09-omega_mem_raises_of_schurJet_le.md#frag-d6af93c3) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`liftKernel`](../../../../New/UpperBound/Objects/Columns.lean/45-liftKernel.md#frag-b607e60f) · `src/New/UpperBound/Objects/Columns.lean`
 - [commands](../../../../New/UpperBound/Objects/LiftChains.lean/01-imports.md#frag-b09e3c7e) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`chain`](../../../../New/UpperBound/Objects/LiftChains.lean/02-chain.md#frag-0b80e894) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`TensorChain.lift_kernelLift_map_omega`](../../../../New/UpperBound/Objects/LiftChains.lean/03-TensorChain.lift_kernelLift_map_omega.md#frag-883ed404) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`TensorChain.lift_algFormRep_of_map_eq`](../../../../New/UpperBound/Objects/LiftChains.lean/04-TensorChain.lift_algFormRep_of_map_eq.md#frag-fe4a3e4e) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`chain_equivariant`](../../../../New/UpperBound/Objects/LiftChains.lean/05-chain_equivariant.md#frag-4bfe85f5) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`doubleLiftChain`, `twoKernelAction`](../../../../New/UpperBound/Objects/LiftChains.lean/06-doubleLiftChain-and-1-more.md#frag-529f7fa4) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`exists_linearMap_chain_eq_apply_pure`](../../../../New/UpperBound/Objects/LiftChains.lean/07-exists_linearMap_chain_eq_apply_pure.md#frag-0b267cba) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`IsJointlyInvariant`](../../../../New/UpperBound/Objects/LiftChains.lean/08-IsJointlyInvariant-and-1-more.md#frag-70e2620f) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`kernelProduct`](../../../../New/UpperBound/Objects/LiftChains.lean/10-kernelProduct.md#frag-05c349c6) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`kernelProduct_succ`](../../../../New/UpperBound/Objects/LiftChains.lean/11-kernelProduct_succ.md#frag-a277b66b) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`IsJointlyInvariant.sum_chain_eq_sum_kernelProduct`](../../../../New/UpperBound/Objects/LiftChains.lean/13-IsJointlyInvariant.sum_chain_eq_sum_kernelProduct.md#frag-a9ce0501) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`kernelProduct_induction`](../../../../New/UpperBound/Objects/LiftChains.lean/14-kernelProduct_induction.md#frag-4e848890) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`apply_kernelProduct_le_prod_mul`](../../../../New/UpperBound/Objects/LiftChains.lean/15-apply_kernelProduct_le_prod_mul.md#frag-169f7c00) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`IsJointlyInvariant.sum_chain_mem_nsmul`](../../../../New/UpperBound/Objects/LiftChains.lean/16-IsJointlyInvariant.sum_chain_mem_nsmul.md#frag-7346aeb9) · `src/New/UpperBound/Objects/LiftChains.lean`
 <!-- /frag:links -->
 
 <a id="frag-62f79daf"></a>
@@ -88,7 +107,7 @@ structure Kernel (K : Subgroup (Gf E n)) (S : Type*) [AddCommGroup S] [Module �
 
 end
 ```
-<sub>`frag:62f79daf` · L138–157 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`stdEmbFin`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-81629e7b), [`rightStabilizer`](../../../Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51)</sub>
+<sub>`frag:62f79daf` · L138–157 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`stdEmbFin`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-81629e7b), [`rightStabilizer`](../../../Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51), [`Space.weightRep`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

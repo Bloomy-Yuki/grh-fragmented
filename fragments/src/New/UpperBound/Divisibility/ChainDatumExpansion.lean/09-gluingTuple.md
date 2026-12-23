@@ -36,6 +36,8 @@ content_hash: 85524d3e85f2
 **Source:** [`src/New/UpperBound/Divisibility/ChainDatumExpansion.lean` L167–173](../../../../../../src/New/UpperBound/Divisibility/ChainDatumExpansion.lean#L167-L173) · **File overview:** [ChainDatumExpansion.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`GluingClasses`](08-GluingClasses.md#frag-6c58808c)
 - [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66) · `src/New/UpperBound/Objects/Columns.lean`
 - [`ϱ`, `InitIndex`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
@@ -68,7 +70,7 @@ noncomputable def gluingTuple (y : D.GluingClasses) : D.Translations :=
   ∑ i : Fin (D.ϱ + 1), (Pi.single (2 * (i : ℕ)) (poleColumn (D.InitIndex (2 * i)) (y i)) +
     Pi.single (2 * (i : ℕ) + 1) (poleRow (D.InitIndex (2 * i + 1 + 1)) (y i)))
 ```
-<sub>`frag:9d4b03a5` · L167–173 · uses [`GluingClasses`](08-GluingClasses.md#frag-6c58808c), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`Seesaw.poleColumn`](../../Objects/Columns.lean/04-Seesaw.poleColumn-and-1-more.md#frag-5def1ecb), [`InitIndex`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-1941a717), [`Seesaw.poleRow`](../../Objects/Columns.lean/04-Seesaw.poleColumn-and-1-more.md#frag-36d675ae)</sub>
+<sub>`frag:9d4b03a5` · L167–173 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GluingClasses`](08-GluingClasses.md#frag-6c58808c), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`Seesaw.poleColumn`](../../Objects/Columns.lean/04-Seesaw.poleColumn-and-1-more.md#frag-5def1ecb), [`InitIndex`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-1941a717), [`Seesaw.poleRow`](../../Objects/Columns.lean/04-Seesaw.poleColumn-and-1-more.md#frag-36d675ae)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

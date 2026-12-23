@@ -45,6 +45,7 @@ content_hash: 4aa35af8f41b
 - [`mem_centrePrime`](04-mem_centrePrime.md#frag-249c5bcd)
 - [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`smul_algebraMap_eq_algebraMap_smul`](../../../General/Algebra/AdicCompletion.lean/22-smul_algebraMap_eq_algebraMap_smul-and-1-more.md#frag-a7ee6c14) · `src/Lib/General/Algebra/AdicCompletion.lean`
+- [`centrePrime_liesOver`](08-of_le_centrePrime-and-2-more.md#frag-efb7e476)
 
 **Used by:**
 - [`exists_map_norm_eq_of_abelianLift_artinAt_eq_one`](../../Global/AlbertBrauerHasseNoether.lean/28-exists_map_norm_eq_of_abelianLift_artinAt_eq_one.md#frag-ec95b5f5) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
@@ -123,7 +124,7 @@ TODO(agent): one line saying what this block is.
     exact comap_mono ((span_singleton_le_iff_mem _).mpr h_mem)
   exact hv (dvd_iff_le.mpr hI_le)
 ```
-<sub>`frag:67179da3` · L330–356 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`isLocallyConstant_smul`](../ProfiniteGalois.lean/03-isLocallyConstant_smul-and-1-more.md#frag-e984a3ad), [`algebraMap_ringOfIntegers_mem`](02-algebraMap_ringOfIntegers_mem.md#frag-e3147c0d), [`centrePrime`](03-centrePrime.md#frag-d30be1da), [`mem_centrePrime`](04-mem_centrePrime.md#frag-249c5bcd), [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206) +1 more</sub>
+<sub>`frag:67179da3` · L330–356 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`isLocallyConstant_smul`](../ProfiniteGalois.lean/03-isLocallyConstant_smul-and-1-more.md#frag-e984a3ad), [`algebraMap_ringOfIntegers_mem`](02-algebraMap_ringOfIntegers_mem.md#frag-e3147c0d), [`centrePrime`](03-centrePrime.md#frag-d30be1da), [`mem_centrePrime`](04-mem_centrePrime.md#frag-249c5bcd), [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

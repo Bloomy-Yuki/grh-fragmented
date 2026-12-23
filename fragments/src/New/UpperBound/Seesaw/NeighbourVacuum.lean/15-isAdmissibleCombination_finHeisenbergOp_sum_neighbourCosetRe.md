@@ -38,9 +38,9 @@ content_hash: 3cfac4162b7d
 
 **Depends on:**
 - [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
+- [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsScalingAtM`](../NeighbourLattice.lean/08-IsScalingAtM.md#frag-6fee5027) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`weightedTranslations`, `translations`](../AdmissibleCombinations.lean/06-weightedTranslations-and-1-more.md#frag-88f2c668) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`selfOrConj`](../NeighbourLattice.lean/02-selfOrConj.md#frag-7aa67988) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`vanishingAbove`](../NeighbourLattice.lean/29-scalingUnitary-and-1-more.md#frag-4a6be6bd) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
@@ -51,6 +51,7 @@ content_hash: 3cfac4162b7d
 - [`arrowTensor`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-165897e0) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`stdPairSpace`](02-stdPairSpace.md#frag-ba56e1f0)
 - [`neighbourCosetRep`](../NeighbourLattice.lean/50-neighbourCosetRep.md#frag-14417a34) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`neighbourTranslation`](../NeighbourLattice.lean/09-neighbourAxis-and-4-more.md#frag-22d22ef7) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`finHeisenbergOp_neighbourTranslation_add`](07-finHeisenbergOp_neighbourTranslation_add.md#frag-f870114f)
@@ -62,8 +63,10 @@ content_hash: 3cfac4162b7d
 - [`selfDualAddChar`, `traceOneAdele`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`awayLattice_le_weightedTranslations`](../NeighbourLattice.lean/44-awayLattice_le_weightedTranslations.md#frag-34476ac9) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`exists_sum_finHeisenbergOp_neighbourTranslation_eq`](14-exists_sum_finHeisenbergOp_neighbourTranslation_eq.md#frag-7849da83)
+- [`finHeisenbergOp_finHeisenbergOp`](../../../../Lib/Weil/Construction/VacuumProjections.lean/03-finHeisenbergOp_finHeisenbergOp.md#frag-1ec5f5fb) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`isOfFinOrder_ψf`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/10-isOfFinOrder_-f-and-4-more.md#frag-fe71570c) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`leftInverse_arrowTensor`](../../../../Lib/Weil/DualPair/TwoEdges.lean/13-leftInverse_arrowTensor.md#frag-a4870cae) · `src/Lib/Weil/DualPair/TwoEdges.lean`
+- [`of_eq_isOfFinOrder_smul`](../AdmissibleCombinations.lean/29-of_eq_isOfFinOrder_smul.md#frag-c413a6db) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 
 **Used by:**
 - [`isAdmissibleEval_finEval`](../AdmissibleEvaluation.lean/24-isAdmissibleEval_finEval.md#frag-f1a1e662) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
@@ -110,7 +113,7 @@ theorem isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRep
           (stdPairSpace E X X' X'').finHeisenbergOp (neighbourCosetRep a)
             (stdPairSpace E X X' X'').vacElem))) := by
 ```
-<sub>`frag:2f2298ad` · L321–351 · uses [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`IsScalingAtM`](../NeighbourLattice.lean/08-IsScalingAtM.md#frag-6fee5027), [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`weightedTranslations`](../AdmissibleCombinations.lean/06-weightedTranslations-and-1-more.md#frag-88f2c668), [`selfOrConj`](../NeighbourLattice.lean/02-selfOrConj.md#frag-7aa67988), [`vanishingAbove`](../NeighbourLattice.lean/29-scalingUnitary-and-1-more.md#frag-4a6be6bd), [`New.Seesaw.IsAdmissibleCombination`](../AdmissibleCombinations.lean/23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f) +7 more</sub>
+<sub>`frag:2f2298ad` · L321–351 · uses [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsScalingAtM`](../NeighbourLattice.lean/08-IsScalingAtM.md#frag-6fee5027), [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`weightedTranslations`](../AdmissibleCombinations.lean/06-weightedTranslations-and-1-more.md#frag-88f2c668), [`selfOrConj`](../NeighbourLattice.lean/02-selfOrConj.md#frag-7aa67988), [`vanishingAbove`](../NeighbourLattice.lean/29-scalingUnitary-and-1-more.md#frag-4a6be6bd) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -177,7 +180,7 @@ end
 
 end New.Seesaw
 ```
-<sub>`frag:0f53b8e0` · L353–399 · uses [`stdPairSpace`](02-stdPairSpace.md#frag-ba56e1f0), [`AwayLatticeQuotient`](../NeighbourLattice.lean/31-kroneckerOne-and-4-more.md#frag-1afdb33c), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`neighbourTranslation`](../NeighbourLattice.lean/09-neighbourAxis-and-4-more.md#frag-22d22ef7), [`neighbourCosetRep`](../NeighbourLattice.lean/50-neighbourCosetRep.md#frag-14417a34), [`vanishingAbove`](../NeighbourLattice.lean/29-scalingUnitary-and-1-more.md#frag-4a6be6bd), [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`finHeisenbergOp_neighbourTranslation_add`](07-finHeisenbergOp_neighbourTranslation_add.md#frag-f870114f) +16 more</sub>
+<sub>`frag:0f53b8e0` · L353–399 · uses [`stdPairSpace`](02-stdPairSpace.md#frag-ba56e1f0), [`AwayLatticeQuotient`](../NeighbourLattice.lean/31-kroneckerOne-and-4-more.md#frag-1afdb33c), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`neighbourTranslation`](../NeighbourLattice.lean/09-neighbourAxis-and-4-more.md#frag-22d22ef7), [`neighbourCosetRep`](../NeighbourLattice.lean/50-neighbourCosetRep.md#frag-14417a34), [`vanishingAbove`](../NeighbourLattice.lean/29-scalingUnitary-and-1-more.md#frag-4a6be6bd) +20 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

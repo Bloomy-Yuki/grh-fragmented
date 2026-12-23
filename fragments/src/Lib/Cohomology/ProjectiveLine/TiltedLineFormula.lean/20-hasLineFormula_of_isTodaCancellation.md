@@ -41,17 +41,19 @@ content_hash: 26c3abf675dc
 - [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`freeAb`, `H`, `reprBy`, `restrictAlong`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`projLineAlong`](../ChernClass.lean/24-projLinePow-and-3-more.md#frag-32d127c0) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`onePointFunctor`](../../TorsionTheories.lean/02-onePointFunctor.md#frag-7a2e18ec) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`IsTodaCancellation`](13-IsTodaCancellation.md#frag-4492070f)
 - [`etaClass`](../ChernClass.lean/40-etaClass-and-1-more.md#frag-20ad7154) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`tateGen`](../ChernClass.lean/09-tateGen.md#frag-e39b790e) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`HasFlatValues`](../../Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`abTensor`](../../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`Theory`](../../TorsionTheories.lean/22-Theory.md#frag-faff0a9f) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`isLerayHirschBasis_of_reprBy`](../../LerayHirsch.lean/16-isLerayHirschBasis_of_reprBy.md#frag-1496d82e) · `src/Lib/Cohomology/LerayHirsch.lean`
 - [`isLerayHirschBasis_lineBasis_of_injective`](19-isLerayHirschBasis_lineBasis_of_injective.md#frag-345aef5a)
 - [`tateModule`](../ChernClass.lean/04-tateModule.md#frag-783af17f) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`TotalH.comp`](../../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
-- [`map`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`map`, `_root_.CategoryTheory.Abelian.Ext.toTotalH`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`pullbackAlong`](../../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`tensorPoint`](../../TorsionTheories.lean/03-tensorPoint.md#frag-7dea7f1f) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`IsTodaCancellation.pullbackAlong_comp_map_eq`](14-IsTodaCancellation.pullbackAlong_comp_map_eq.md#frag-2b878d2e)
@@ -65,6 +67,7 @@ content_hash: 26c3abf675dc
 - [`IsCohomEquiv.of_isIso`](../../Etale/Basic.lean/37-mapExactFunctor_restrictAlong_id-and-3-more.md#frag-ce7dc077) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`map_pullbackAlong`](../../Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-1ce84f66) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`comp_assoc`](../../Hodge/CupProduct.lean/16-comp_assoc.md#frag-e615fa6d) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`IsCohomEquiv.bijective_pullbackAlong`](../../Hodge/CupProduct.lean/26-IsCohomEquiv.bijective_pullbackAlong.md#frag-296dad98) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
 - [`hasLineFormula_tiltTheory`](24-hasLineFormula_tiltTheory.md#frag-ecf7052f)
@@ -113,7 +116,7 @@ lemma hasLineFormula_of_isTodaCancellation {B K : AbFunctor C} {i : W' ⟶ W} {�
       Subsingleton (H (abTensor S (cokernel i)) Θ.functor n)) :
     Θ.HasLineFormula := by
 ```
-<sub>`frag:0577e243` · L802–812 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`projLineAlong`](../ChernClass.lean/24-projLinePow-and-3-more.md#frag-32d127c0), [`onePointFunctor`](../../TorsionTheories.lean/02-onePointFunctor.md#frag-7a2e18ec), [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`IsTodaCancellation`](13-IsTodaCancellation.md#frag-4492070f), [`etaClass`](../ChernClass.lean/40-etaClass-and-1-more.md#frag-20ad7154), [`tateGen`](../ChernClass.lean/09-tateGen.md#frag-e39b790e) +3 more</sub>
+<sub>`frag:0577e243` · L802–812 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`projLineAlong`](../ChernClass.lean/24-projLinePow-and-3-more.md#frag-32d127c0), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`onePointFunctor`](../../TorsionTheories.lean/02-onePointFunctor.md#frag-7a2e18ec), [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`IsTodaCancellation`](13-IsTodaCancellation.md#frag-4492070f), [`etaClass`](../ChernClass.lean/40-etaClass-and-1-more.md#frag-20ad7154) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -205,7 +208,7 @@ TODO(agent): one line saying what this block is.
       (h_toda.pullbackAlong_comp_map_eq Φ h_acyclic_Φ _ m s h_eq).symm
     _ = sliceEquiv x := Θ.onElements.pullbackAlong_tensorPoint_comp_tateAction (S := π ⋙ S) _
 ```
-<sub>`frag:702d7822` · L814–885 · uses [`isLerayHirschBasis_of_reprBy`](../../LerayHirsch.lean/16-isLerayHirschBasis_of_reprBy.md#frag-1496d82e), [`isLerayHirschBasis_lineBasis_of_injective`](19-isLerayHirschBasis_lineBasis_of_injective.md#frag-345aef5a), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`abTensor`](../../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`tateModule`](../ChernClass.lean/04-tateModule.md#frag-783af17f) +20 more</sub>
+<sub>`frag:702d7822` · L814–885 · uses [`isLerayHirschBasis_of_reprBy`](../../LerayHirsch.lean/16-isLerayHirschBasis_of_reprBy.md#frag-1496d82e), [`isLerayHirschBasis_lineBasis_of_injective`](19-isLerayHirschBasis_lineBasis_of_injective.md#frag-345aef5a), [`Theory`](../../TorsionTheories.lean/22-Theory.md#frag-faff0a9f), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`abTensor`](../../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) +24 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

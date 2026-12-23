@@ -37,9 +37,13 @@ content_hash: b4f71cc9d7ab
 
 **Depends on:**
 - [`IsFrame`](07-PointFn.pull-and-8-more.md#frag-9d63ea3f)
-- [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca)
+- [`LineBundle`](06-LineBundle.md#frag-b1f0541f)
+- [`PointFn`, `LandsIn`](02-specMap-and-2-more.md#frag-53689701)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsIsomorphic.mul`](38-IsIsomorphic.mul.md#frag-1743fa41)
+- [`LineBundle.picClass_eq_of_le`](44-LineBundle.picClass_eq_of_le.md#frag-ee282a1c)
+- [`LineBundle.picClass_mul_inv`](45-LineBundle.picClass_mul_assoc-and-3-more.md#frag-734c39f9)
 <!-- /frag:links -->
 
 <a id="frag-9a5ba1df"></a>
@@ -66,7 +70,7 @@ lemma IsFrame.comp_of_le (hu : L.IsFrame u) (e : κ → ι)
   rw [h_transition a b A t ha hb]
   exact u_eq (e a) (e b) A t (ha.mono (h_le a)) (hb.mono (h_le b))
 ```
-<sub>`frag:9a5ba1df` · L894–907 · uses [`IsFrame`](07-PointFn.pull-and-8-more.md#frag-9d63ea3f), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca)</sub>
+<sub>`frag:9a5ba1df` · L894–907 · uses [`IsFrame`](07-PointFn.pull-and-8-more.md#frag-9d63ea3f), [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

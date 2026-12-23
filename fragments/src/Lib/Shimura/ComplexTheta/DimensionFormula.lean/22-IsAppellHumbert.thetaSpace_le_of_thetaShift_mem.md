@@ -37,10 +37,13 @@ content_hash: a03a212b71ba
 **Source:** [`src/Lib/Shimura/ComplexTheta/DimensionFormula.lean` L614–636](../../../../../../src/Lib/Shimura/ComplexTheta/DimensionFormula.lean#L614-L636) · **File overview:** [DimensionFormula.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert.thetaShiftEnd`](../AppellHumbertData.lean/30-IsAppellHumbert.thetaShiftEnd.md#frag-3c1ebfce) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert.span_range_thetaShiftEnd_eq_top`](20-IsAppellHumbert.span_range_thetaShiftEnd_eq_top.md#frag-64a27a13)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`bddAbove_of_mem_sizes`](../../GoodReduction/TorsionSizes.lean/15-bddAbove_of_mem_sizes.md#frag-62dae216) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 <!-- /frag:links -->
 
 <a id="frag-668b19ab"></a>
@@ -59,7 +62,7 @@ lemma IsAppellHumbert.thetaSpace_le_of_thetaShift_mem (hf : f ∈ B.thetaSpace �
     (S : Submodule ℂ (V → ℂ)) (hS : ∀ a ∈ B.dualLattice, B.thetaShift a f ∈ S) :
     B.thetaSpace χ ≤ S := by
 ```
-<sub>`frag:668b19ab` · L614–619</sub>
+<sub>`frag:668b19ab` · L614–619 · uses [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +98,7 @@ TODO(agent): one line saying what this block is.
   have h_value_mem : ((A ⟨f, hf⟩ : B.thetaSpace χ) : V → ℂ) ∈ S := hA_mem
   rwa [hA_apply] at h_value_mem
 ```
-<sub>`frag:5df2ad02` · L621–636 · uses [`IsAppellHumbert.thetaShiftEnd`](../AppellHumbertData.lean/30-IsAppellHumbert.thetaShiftEnd.md#frag-3c1ebfce), [`IsAppellHumbert.span_range_thetaShiftEnd_eq_top`](20-IsAppellHumbert.span_range_thetaShiftEnd_eq_top.md#frag-64a27a13)</sub>
+<sub>`frag:5df2ad02` · L621–636 · uses [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert.thetaShiftEnd`](../AppellHumbertData.lean/30-IsAppellHumbert.thetaShiftEnd.md#frag-3c1ebfce), [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`IsAppellHumbert.span_range_thetaShiftEnd_eq_top`](20-IsAppellHumbert.span_range_thetaShiftEnd_eq_top.md#frag-64a27a13)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

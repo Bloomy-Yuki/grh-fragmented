@@ -37,6 +37,7 @@ content_hash: c403e6c965e1
 
 **Depends on:**
 - [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
+- [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`exists_lattice_of_g₂_g₃`](../Sigma/Basic.lean/53-exists_lattice_of_g2_g3.md#frag-15ba43c1) · `src/Lib/CM/Sigma/Basic.lean`
 - [`weierstrass_disc_ne_zero`](../Sigma/Basic.lean/48-g2_pow_three_sub_g3_sq_eq_discriminant-and-1-more.md#frag-b935b22c) · `src/Lib/CM/Sigma/Basic.lean`
 - [`exists_galConjugate_of_g₂_g₃`](13-exists_galConjugate_of_g2_g3.md#frag-9bd8a532)
@@ -65,7 +66,7 @@ lemma exists_galConjugate : ∃ C' : CMLattice d, C'.a₁ = σ C.a₁ := by
   obtain ⟨C', -, h_a₁⟩ := C.exists_galConjugate_of_g₂_g₃ σ L hg₂ hg₃
   exact ⟨C', h_a₁⟩
 ```
-<sub>`frag:c22a55e7` · L408–416 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`exists_lattice_of_g₂_g₃`](../Sigma/Basic.lean/53-exists_lattice_of_g2_g3.md#frag-15ba43c1), [`weierstrass_disc_ne_zero`](../Sigma/Basic.lean/48-g2_pow_three_sub_g3_sq_eq_discriminant-and-1-more.md#frag-b935b22c), [`exists_galConjugate_of_g₂_g₃`](13-exists_galConjugate_of_g2_g3.md#frag-9bd8a532)</sub>
+<sub>`frag:c22a55e7` · L408–416 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`exists_lattice_of_g₂_g₃`](../Sigma/Basic.lean/53-exists_lattice_of_g2_g3.md#frag-15ba43c1), [`weierstrass_disc_ne_zero`](../Sigma/Basic.lean/48-g2_pow_three_sub_g3_sq_eq_discriminant-and-1-more.md#frag-b935b22c), [`exists_galConjugate_of_g₂_g₃`](13-exists_galConjugate_of_g2_g3.md#frag-9bd8a532)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

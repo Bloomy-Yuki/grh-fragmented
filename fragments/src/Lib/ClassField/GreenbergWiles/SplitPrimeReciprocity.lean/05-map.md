@@ -38,11 +38,14 @@ content_hash: eab45347486d
 
 **Depends on:**
 - [`Hom`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-67267190) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4)
 
 **Used by:**
+- [`New.IsLargeLevel.SplitPlaces.card_trivialised_eq_of_map_range_eq_top`](../CocycleCounts.lean/17-New.IsLargeLevel.SplitPlaces.card_trivialised_eq_of_map_rang.md#frag-5b64d78d) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
 - [`New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_hasFewCocycles`](../CocycleCounts.lean/19-New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_h.md#frag-6376e704) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
 - [`New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_restrictTo`](../CocycleCounts.lean/20-New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_r.md#frag-94f629bb) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central`](../CocycleCounts.lean/22-New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central.md#frag-0682f6ea) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
 - [`card_eq_of_isShortExact`](06-card_eq_of_isShortExact.md#frag-13b0ba7e)
 - [`hasFewCocycles_of_isShortExact`](11-hasFewCocycles_of_isShortExact.md#frag-b26827b8)
 <!-- /frag:links -->
@@ -70,7 +73,7 @@ def map (u : A.Hom B) : A.trivialisedCocycles X I →+ B.trivialisedCocycles X I
       · simpa using congrArg u (h_zero g hg)⟩)
     (by simp)
 ```
-<sub>`frag:da5a2bc6` · L84–96 · uses [`Hom`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-67267190), [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4)</sub>
+<sub>`frag:da5a2bc6` · L84–96 · uses [`Hom`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-67267190), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

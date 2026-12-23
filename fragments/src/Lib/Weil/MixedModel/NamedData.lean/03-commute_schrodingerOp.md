@@ -37,6 +37,7 @@ content_hash: f170e7eae716
 
 **Depends on:**
 - [`𝒮`, `ϱ`, `finVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`schrodingerOp`, `heisenbergCombination`](02-heisenbergCombination-and-1-more.md#frag-2e06c340)
 - [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -71,7 +72,7 @@ lemma commute_schrodingerOp {A : 𝒮 V →L[ℂ] 𝒮 V}
       (∀ i : n, ∀ w ∉ S.conjClosure, (y i).2 w = 0) → Commute A (V.ϱ y))
     (Ψ : (n → 𝔸f E) → ℂ) : Commute A (V.schrodingerOp S Ψ) := by
 ```
-<sub>`frag:55a8e23a` · L85–93 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340)</sub>
+<sub>`frag:55a8e23a` · L85–93 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +106,7 @@ TODO(agent): one line saying what this block is.
   ext f : 1
   simp [schrodingerOp, heisenbergCombination, Finsupp.sum, h_shift, h_proj]
 ```
-<sub>`frag:eabb7916` · L95–108 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`idem_of_notMem`](../../../Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-cc3a712f), [`projOn`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600), [`_root_.New.stdLattice`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281) +6 more</sub>
+<sub>`frag:eabb7916` · L95–108 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`idem_of_notMem`](../../../Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-cc3a712f), [`projOn`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

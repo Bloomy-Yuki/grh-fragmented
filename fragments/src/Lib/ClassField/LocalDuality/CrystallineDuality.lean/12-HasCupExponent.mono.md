@@ -39,7 +39,9 @@ content_hash: 11095e4e3671
 - [`GalLattice`](02-GalLattice.md#frag-383770f6)
 - [`HasCupExponent`](11-HasCupExponent.md#frag-05f4021e)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.Selmer.LettersReadThick.hasCupExponent_of_le`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/15-New.Selmer.LettersReadThick.hasCupExponent_of_le.md#frag-a2c7440e) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
+- [`New.Selmer.CrystallineSizes.hasCupExponent_of_cube_le`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/16-New.Selmer.CrystallineSizes.hasCupExponent_of_cube_le.md#frag-c7078c4a) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
 <!-- /frag:links -->
 
 <a id="frag-4c1a080a"></a>

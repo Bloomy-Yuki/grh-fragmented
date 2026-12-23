@@ -42,6 +42,7 @@ content_hash: fe35eb6eda6e
 - [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`tau`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`E`](../Kisin/Charts.lean/20-E.md#frag-8b1e2845) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`tau_pow_mul_z_pow_dvd_of_dvd_E_pow_mul`](03-tau_pow_mul_z_pow_dvd_of_dvd_E_pow_mul.md#frag-733e87b0)
 
@@ -68,7 +69,7 @@ lemma tau_mul_z_pow_dvd_of_dvd_E_pow_mul {n h : ℕ} {a : Ainf}
   rw [← pow_one tau] at h_dvd ⊢
   exact tau_pow_mul_z_pow_dvd_of_dvd_E_pow_mul h_dvd
 ```
-<sub>`frag:c5a68da8` · L94–99 · uses [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`tau`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`E`](../Kisin/Charts.lean/20-E.md#frag-8b1e2845), [`tau_pow_mul_z_pow_dvd_of_dvd_E_pow_mul`](03-tau_pow_mul_z_pow_dvd_of_dvd_E_pow_mul.md#frag-733e87b0)</sub>
+<sub>`frag:c5a68da8` · L94–99 · uses [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`tau`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9), [`E`](../Kisin/Charts.lean/20-E.md#frag-8b1e2845), [`tau_pow_mul_z_pow_dvd_of_dvd_E_pow_mul`](03-tau_pow_mul_z_pow_dvd_of_dvd_E_pow_mul.md#frag-733e87b0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -42,6 +42,7 @@ content_hash: 5f2712d49530
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finProjAction`](02-finProjAction.md#frag-e6d35339)
 - [`mem_cocycleRadical`](14-mem_cocycleRadical.md#frag-0312fbe1)
+- [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
 - [`adelicAction`](../AdelicRepresentation.lean/09-adelicAction.md#frag-9c3e95d9) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -70,7 +71,7 @@ end New.stdLattice
 
 end
 ```
-<sub>`frag:b0d5146c` · L490–500 · uses [`finHeisenberg`](../FiniteMultiplier.lean/13-finHeisenberg.md#frag-16b28c25), [`_root_.New.latticeMeasure`](../FiniteMultiplier.lean/15-_root_.New.latticeMeasure.md#frag-04b68ee5), [`finVac`](../FiniteMultiplier.lean/11-finVac.md#frag-4cae930d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`finProjAction`](02-finProjAction.md#frag-e6d35339), [`mem_cocycleRadical`](14-mem_cocycleRadical.md#frag-0312fbe1)</sub>
+<sub>`frag:b0d5146c` · L490–500 · uses [`finHeisenberg`](../FiniteMultiplier.lean/13-finHeisenberg.md#frag-16b28c25), [`_root_.New.latticeMeasure`](../FiniteMultiplier.lean/15-_root_.New.latticeMeasure.md#frag-04b68ee5), [`finVac`](../FiniteMultiplier.lean/11-finVac.md#frag-4cae930d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`finProjAction`](02-finProjAction.md#frag-e6d35339), [`mem_cocycleRadical`](14-mem_cocycleRadical.md#frag-0312fbe1), [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

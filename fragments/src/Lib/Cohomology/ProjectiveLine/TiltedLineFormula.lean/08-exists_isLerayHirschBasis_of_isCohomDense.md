@@ -38,7 +38,7 @@ content_hash: 1ab30e7f4582
 
 **Depends on:**
 - [`addCommGroupH`, `TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-2211ed45) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
-- [`InvertsPrime`, `locConstAlong`, `TestOver`, `TestOver.toTest`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`InvertsPrime`, `TestOver`, `locConstAlong`, `TestOver.toTest`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`TorsionCoeff`](../../TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`IsDetectedAtPoints`](../../ProperBaseChange/Theorem.lean/28-IsDetectedAtPoints.md#frag-810d0351) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`IsCohomDense`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -65,7 +65,9 @@ content_hash: 1ab30e7f4582
 - [`TotalH.comp`](../../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`pullbackAlong_pullbackAlong`](../../Hodge/CupProduct.lean/21-smul_eq_comp-and-6-more.md#frag-657f6f0f) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`Comparison.bijective_iff_of_comm_sq`](../../../General/Algebra/LongExactSequences.lean/10-Comparison.bijective_iff_of_comm_sq-and-1-more.md#frag-0b085fb7) · `src/Lib/General/Algebra/LongExactSequences.lean`
+- [`IsCohomEquiv.bijective_pullbackAlong`](../../Hodge/CupProduct.lean/26-IsCohomEquiv.bijective_pullbackAlong.md#frag-296dad98) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`mapThenComp`](../../Hodge/CupProduct.lean/15-mapThenComp.md#frag-e4e0cfdb) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`IsCohomEquiv.comp_iff`](../../Etale/Basic.lean/39-IsCohomEquiv.comp_iff-and-1-more.md#frag-daadb43d) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
 - [`hasLineFormula_of_lerayHirsch_ne_zero`](../ConstantLineFormula.lean/14-hasLineFormula_of_lerayHirsch_ne_zero.md#frag-91d68b19) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
@@ -127,7 +129,7 @@ lemma exists_isLerayHirschBasis_of_isCohomDense [InvertsPrime A ℓ] (M : Torsio
         ⟨⟩ ∈ IdealFamily.ofMaximalIdeal.botLocus c →
         IsLerayHirschBasis (fun i : b ↦ i.val.snd) (freeAb (reprBy c)) := by
 ```
-<sub>`frag:62c023b2` · L223–245 · uses [`InvertsPrime`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d), [`TorsionCoeff`](../../TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4), [`IsDetectedAtPoints`](../../ProperBaseChange/Theorem.lean/28-IsDetectedAtPoints.md#frag-810d0351), [`IsCohomDense`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`IdealFamily.ofMaximalIdeal`](02-IdealFamily.ofMaximalIdeal.md#frag-8934a9cd), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`restrictAlong`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`locConstAlong`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-e376fe5f) +6 more</sub>
+<sub>`frag:62c023b2` · L223–245 · uses [`InvertsPrime`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d), [`TorsionCoeff`](../../TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`IsDetectedAtPoints`](../../ProperBaseChange/Theorem.lean/28-IsDetectedAtPoints.md#frag-810d0351), [`IsCohomDense`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`IdealFamily.ofMaximalIdeal`](02-IdealFamily.ofMaximalIdeal.md#frag-8934a9cd), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`restrictAlong`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -232,7 +234,7 @@ TODO(agent): one line saying what this block is.
   simpa [lerayHirsch, mapThenComp, sum_mapRange_index, linearCombination, map_finsuppSum]
     using! h_sum
 ```
-<sub>`frag:8bd2abf3` · L247–331 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`TorsionCoeff.nsmul_totalH_eq_zero`](../../TorsionTheories.lean/38-TorsionCoeff.nsmul_totalH_eq_zero.md#frag-868c2978), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`locConstAlong`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-e376fe5f), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`onePointFunctor`](../../TorsionTheories.lean/02-onePointFunctor.md#frag-7a2e18ec), [`pullbackAlong`](../../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1) +25 more</sub>
+<sub>`frag:8bd2abf3` · L247–331 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`TorsionCoeff.nsmul_totalH_eq_zero`](../../TorsionTheories.lean/38-TorsionCoeff.nsmul_totalH_eq_zero.md#frag-868c2978), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`locConstAlong`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-e376fe5f), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`onePointFunctor`](../../TorsionTheories.lean/02-onePointFunctor.md#frag-7a2e18ec) +27 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

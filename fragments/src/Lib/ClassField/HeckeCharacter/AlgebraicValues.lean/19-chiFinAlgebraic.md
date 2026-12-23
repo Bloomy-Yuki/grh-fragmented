@@ -41,6 +41,7 @@ content_hash: 5e741f1a354a
 - [`AlgHeckeChar`](../../Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`IsHeckeOfType.toAlgebraic`](09-IsHeckeOfType.toAlgebraic.md#frag-af5ebf62)
 - [`HeckeChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-0215137d) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`HeckeChar.isHeckeOfType_finPart`](11-HeckeChar.isHeckeOfType_finPart.md#frag-2f989edb)
 
 **Used by:**
 - [`chiFinAlgebraic_exponent`](20-chiFinAlgebraic_apply-and-1-more.md#frag-c7555a14)
@@ -76,7 +77,7 @@ def chiFinAlgebraic : AlgHeckeChar E :=
       simpa using υ_unit (z.map (MonoidHom.inl (InfinitePlace E → ℂ) (𝔸f E)))
         ⟨one_mem _, one_mem _⟩)
 ```
-<sub>`frag:1cf8cda0` · L435–452 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`AlgHeckeChar`](../../Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0), [`IsHeckeOfType.toAlgebraic`](09-IsHeckeOfType.toAlgebraic.md#frag-af5ebf62), [`HeckeChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-0215137d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
+<sub>`frag:1cf8cda0` · L435–452 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`AlgHeckeChar`](../../Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0), [`IsHeckeOfType.toAlgebraic`](09-IsHeckeOfType.toAlgebraic.md#frag-af5ebf62), [`HeckeChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-0215137d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`HeckeChar.isHeckeOfType_finPart`](11-HeckeChar.isHeckeOfType_finPart.md#frag-2f989edb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

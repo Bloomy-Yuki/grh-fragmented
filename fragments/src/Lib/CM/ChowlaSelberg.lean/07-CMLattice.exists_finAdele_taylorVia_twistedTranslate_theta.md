@@ -44,7 +44,7 @@ content_hash: 54f2d22a411d
 - [`galConjugate`](../ConjugateCurve.lean/15-galConjugate.md#frag-288d0a40) · `src/Lib/CM/ConjugateCurve.lean`
 - [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`taylorVia`, `taylorAtZero`, `quadInt`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
-- [`twistedTranslate`, `θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604) · `src/Lib/CM/Sigma/Basic.lean`
+- [`twistedTranslate`, `θ`, `Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604) · `src/Lib/CM/Sigma/Basic.lean`
 - [`Ô`](../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_taylorVia_twistedTranslate_theta`](../ConjugateCurve.lean/30-exists_taylorVia_twistedTranslate_theta.md#frag-c78887ac) · `src/Lib/CM/ConjugateCurve.lean`
 - [`galConjugate_a₁`](../ConjugateCurve.lean/16-galConjugate_a1.md#frag-57395dab) · `src/Lib/CM/ConjugateCurve.lean`
@@ -53,6 +53,7 @@ content_hash: 54f2d22a411d
 - [`isCompact_Ô`](../../Adelic/Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-3b5e70ed) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_forall_mul_mem_Ô`](../../Adelic/Adeles/Basic.lean/53-exists_forall_mul_mem_O.md#frag-149567a6) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_mem_nhds_isIntegral_sub_div`](../../Adelic/Adeles/Basic.lean/54-exists_mem_nhds_isIntegral_sub_div.md#frag-4916a50f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`twistedTranslate_theta_eq_of_isIntegral`](../ConjugateCurve.lean/24-twistedTranslate_theta_eq_of_isIntegral.md#frag-848a4a57) · `src/Lib/CM/ConjugateCurve.lean`
 
 **Used by:**
 - [`CMLattice.complex_multiplication_theta`](09-CMLattice.complex_multiplication_theta.md#frag-451127b7)
@@ -146,7 +147,7 @@ TODO(agent): one line saying what this block is.
     (hU_int x' (b S * x) hx' (by rwa [map_mul])), h_point]
   exact hb S x (hS (mem_singleton_self x))
 ```
-<sub>`frag:00d794bd` · L303–342 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`galConjugate`](../ConjugateCurve.lean/15-galConjugate.md#frag-288d0a40), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`twistedTranslate`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) +10 more</sub>
+<sub>`frag:00d794bd` · L303–342 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`galConjugate`](../ConjugateCurve.lean/15-galConjugate.md#frag-288d0a40), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`twistedTranslate`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

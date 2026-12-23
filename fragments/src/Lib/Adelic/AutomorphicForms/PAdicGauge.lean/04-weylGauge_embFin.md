@@ -40,7 +40,9 @@ content_hash: 7eaefeeb5990
 - [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`weylGauge`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`weylGauge`, `Space.weightRep`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`embFin`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`adeleExtension`](../../../ClassField/Places/ValuationSubrings.lean/32-adeleExtension.md#frag-f7d76440) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`weightEmbedding`](../../../ClassField/Places/ValuationSubrings.lean/36-weightEmbedding.md#frag-477d6024) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`_root_.New.stdSpace_embFin`](../../Adeles/StrongApproximation.lean/05-coe_embFin-and-1-more.md#frag-ae936056) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
@@ -74,7 +76,7 @@ lemma weylGauge_embFin (γ : U (stdSpace E n).J) :
     weylGauge κ e ((stdSpace E n).embFin γ * g) ((stdSpace E n).weightRep κ e γ ξ) =
       weylGauge κ e g ξ := by
 ```
-<sub>`frag:9e173089` · L114–119 · uses [`PadicPlace`](../../../General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`weylGauge`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041)</sub>
+<sub>`frag:9e173089` · L114–119 · uses [`PadicPlace`](../../../General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`weylGauge`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`embFin`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360), [`Space.weightRep`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +110,7 @@ TODO(agent): one line saying what this block is.
     simp [mul_assoc]
   simp only [weylGauge, map_weightRep, mulVec_mulVec, ← map_mul, Pi.mul_def, h_cancel]
 ```
-<sub>`frag:3a3da943` · L121–134 · uses [`adeleExtension`](../../../ClassField/Places/ValuationSubrings.lean/32-adeleExtension.md#frag-f7d76440), [`weightEmbedding`](../../../ClassField/Places/ValuationSubrings.lean/36-weightEmbedding.md#frag-477d6024), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`_root_.New.stdSpace_embFin`](../../Adeles/StrongApproximation.lean/05-coe_embFin-and-1-more.md#frag-ae936056), [`adeleExtension_algebraMap`](../../../ClassField/Places/ValuationSubrings.lean/33-adeleExtension_algebraMap-and-3-more.md#frag-e674b38f), [`weylGauge`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041), [`map_weightRep`](../../../GLn/SchurModule/SchurNorm.lean/14-map_weightRep.md#frag-e1e193c0)</sub>
+<sub>`frag:3a3da943` · L121–134 · uses [`adeleExtension`](../../../ClassField/Places/ValuationSubrings.lean/32-adeleExtension.md#frag-f7d76440), [`weightEmbedding`](../../../ClassField/Places/ValuationSubrings.lean/36-weightEmbedding.md#frag-477d6024), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`_root_.New.stdSpace_embFin`](../../Adeles/StrongApproximation.lean/05-coe_embFin-and-1-more.md#frag-ae936056), [`adeleExtension_algebraMap`](../../../ClassField/Places/ValuationSubrings.lean/33-adeleExtension_algebraMap-and-3-more.md#frag-e674b38f), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`weylGauge`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041), [`map_weightRep`](../../../GLn/SchurModule/SchurNorm.lean/14-map_weightRep.md#frag-e1e193c0) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

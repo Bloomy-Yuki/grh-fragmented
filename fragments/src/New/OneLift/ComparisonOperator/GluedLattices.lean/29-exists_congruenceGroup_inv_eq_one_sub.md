@@ -38,6 +38,7 @@ content_hash: f43cc5c56206
 
 **Depends on:**
 - [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6)
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`genResidue`](12-genResidue.md#frag-e006f3f8)
 - [`congruenceGroup`](22-congruenceGroup.md#frag-a74a697f)
 - [`reduction_surjective`](../../../../Lib/Weil/DualPair/Defs.lean/19-isGenerator_generator-and-3-more.md#frag-0fd6a855) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -69,7 +70,7 @@ lemma exists_congruenceGroup_inv_eq_one_sub (V : DividedSplitting N m a O z)
     {Y : Matrix r r O.chosenModulusSq.ResidueRing} (hY : V.genResidue • Y = 0) :
     ∃ A : V.congruenceGroup, A⁻¹.val.val = 1 - Y := by
 ```
-<sub>`frag:ea44e615` · L596–603 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`genResidue`](12-genResidue.md#frag-e006f3f8), [`congruenceGroup`](22-congruenceGroup.md#frag-a74a697f)</sub>
+<sub>`frag:ea44e615` · L596–603 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`genResidue`](12-genResidue.md#frag-e006f3f8), [`congruenceGroup`](22-congruenceGroup.md#frag-a74a697f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨A, hA⟩ : IsUnit (1 - Y) := IsNilpotent.isUnit_one_sub ⟨2, h_sq⟩
   exact ⟨⟨A, by simp [V.mem_congruenceGroup_iff, hA, hY, smul_sub]⟩⁻¹, by simp [hA]⟩
 ```
-<sub>`frag:27c202f7` · L605–619 · uses [`reduction_surjective`](../../../../Lib/Weil/DualPair/Defs.lean/19-isGenerator_generator-and-3-more.md#frag-0fd6a855), [`_root_.New.DescentPair.genIdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-d2d25b2f), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`_root_.New.DescentPair.genIntAdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-0146f2fd), [`reduction_levelModulus_eq_zero_iff`](11-reduction_levelModulus_eq_zero_iff.md#frag-8c2b5fb1), [`Gf.ext`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b), [`mem_congruenceGroup_iff`](23-mem_congruenceGroup_iff.md#frag-57ae4f80)</sub>
+<sub>`frag:27c202f7` · L605–619 · uses [`reduction_surjective`](../../../../Lib/Weil/DualPair/Defs.lean/19-isGenerator_generator-and-3-more.md#frag-0fd6a855), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`_root_.New.DescentPair.genIdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-d2d25b2f), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`_root_.New.DescentPair.genIntAdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-0146f2fd), [`reduction_levelModulus_eq_zero_iff`](11-reduction_levelModulus_eq_zero_iff.md#frag-8c2b5fb1), [`Gf.ext`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b), [`mem_congruenceGroup_iff`](23-mem_congruenceGroup_iff.md#frag-57ae4f80)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

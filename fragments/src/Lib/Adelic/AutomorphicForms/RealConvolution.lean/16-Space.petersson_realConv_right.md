@@ -39,6 +39,7 @@ content_hash: f47aee7728f8
 - [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb) · `src/Lib/General/Measure/IdempotentKernel.lean`
 - [`G`, `GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`Space.quotMeasure`](../../Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`IsBoundedMeasurable.memLp_top`](../../../General/Measure/IdempotentKernel.lean/04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-0acf3bc8) · `src/Lib/General/Measure/IdempotentKernel.lean`
@@ -69,7 +70,7 @@ theorem Space.petersson_realConv_right (hF : IsBoundedMeasurable F) (hα : Integ
   have hF'_int : Integrable (star F') V.quotMeasure := hF'.memLp_top.star.integrable le_top
   simpa [petersson] using integral_mul_realConv hF hα hF'_int id measurable_id
 ```
-<sub>`frag:a7d98b80` · L355–362 · uses [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Space.quotMeasure`](../../Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`IsBoundedMeasurable.memLp_top`](../../../General/Measure/IdempotentKernel.lean/04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-0acf3bc8), [`integral_mul_realConv`](12-integral_mul_realConv.md#frag-106defa5)</sub>
+<sub>`frag:a7d98b80` · L355–362 · uses [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`Space.quotMeasure`](../../Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`IsBoundedMeasurable.memLp_top`](../../../General/Measure/IdempotentKernel.lean/04-IsBoundedMeasurable.of_continuous-and-3-more.md#frag-0acf3bc8) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

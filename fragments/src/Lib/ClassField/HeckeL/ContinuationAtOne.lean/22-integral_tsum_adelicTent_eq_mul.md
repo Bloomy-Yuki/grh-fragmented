@@ -39,6 +39,7 @@ content_hash: b9f9e4d7d564
 **Depends on:**
 - [`principalIdeles`, `adelicTent`](../IdelicThetaSum.lean/03-principalIdeles-and-2-more.md#frag-91767e6c) · `src/Lib/ClassField/HeckeL/IdelicThetaSum.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`_root_.Subgroup.quotMeasure`](../../../Adelic/QuotientMeasure/Basic.lean/05-_root_.Subgroup.quotMeasure.md#frag-569ff6ed) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`integral_quotMeasure_tsum`](../../../Adelic/QuotientMeasure/Basic.lean/25-integral_quotMeasure_tsum.md#frag-d2cef9b5) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`ideleModule_principal_eq_one`](../IdelicThetaSum.lean/08-ideleModule_principal_eq_one.md#frag-ce8e5f6b) · `src/Lib/ClassField/HeckeL/IdelicThetaSum.lean`
 
@@ -79,7 +80,7 @@ lemma integral_tsum_adelicTent_eq_mul [DiscreteTopology (principalIdeles K)]
         (ideleModule a ^ s : ℝ) ∂(principalIdeles K).quotMeasure (Measure.haar.prod .haar) =
       (∫ t : (mixedSpace K)ˣ, A t ∂.haar) * ∫ x : (𝔸f K)ˣ, B x ∂.haar := by
 ```
-<sub>`frag:8a410a8e` · L647–669 · uses [`principalIdeles`](../IdelicThetaSum.lean/03-principalIdeles-and-2-more.md#frag-91767e6c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adelicTent`](../IdelicThetaSum.lean/03-principalIdeles-and-2-more.md#frag-1b00c090)</sub>
+<sub>`frag:8a410a8e` · L647–669 · uses [`principalIdeles`](../IdelicThetaSum.lean/03-principalIdeles-and-2-more.md#frag-91767e6c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adelicTent`](../IdelicThetaSum.lean/03-principalIdeles-and-2-more.md#frag-1b00c090), [`_root_.Subgroup.quotMeasure`](../../../Adelic/QuotientMeasure/Basic.lean/05-_root_.Subgroup.quotMeasure.md#frag-569ff6ed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

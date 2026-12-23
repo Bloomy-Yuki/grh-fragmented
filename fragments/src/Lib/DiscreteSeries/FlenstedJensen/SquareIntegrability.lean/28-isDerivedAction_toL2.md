@@ -38,6 +38,7 @@ content_hash: d00f33abb810
 
 **Depends on:**
 - [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsDerivedAction`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`New.rightRegularL2`](02-New.rightRegularL2.md#frag-92c9286a)
 - [`toL2`](23-toL2.md#frag-3ea926e1)
@@ -73,7 +74,7 @@ translation on `L²`. -/
 theorem isDerivedAction_toL2 (hg : l.HasLargeGap A) :
     IsDerivedAction rightRegularL2 hg.toL2 l.dsAction := by
 ```
-<sub>`frag:3b158337` · L693–696 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`IsDerivedAction`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb), [`New.rightRegularL2`](02-New.rightRegularL2.md#frag-92c9286a), [`toL2`](23-toL2.md#frag-3ea926e1), [`HCParam.dsAction`](12-HCParam.DsModule-and-2-more.md#frag-741b23f9)</sub>
+<sub>`frag:3b158337` · L693–696 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsDerivedAction`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb), [`New.rightRegularL2`](02-New.rightRegularL2.md#frag-92c9286a), [`toL2`](23-toL2.md#frag-3ea926e1), [`HCParam.dsAction`](12-HCParam.DsModule-and-2-more.md#frag-741b23f9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
   simpa [hg.rightRegularL2_toL2_eq_smear hβ, ↓← hg.rightRegularL2_toL2_eq_smear hYβ] using
     hasDerivAt_smear _ β hg.continuous_rightRegularL2_toL2_dsGenerator (hasDerivAt_expU Y 1 0)
 ```
-<sub>`frag:a4b8decb` · L698–704 · uses [`exists_smear_dsCoeffSmooth_eq`](17-exists_smear_dsCoeffSmooth_eq.md#frag-02c446f7), [`smear`](../RightDerivatives.lean/23-smear.md#frag-0573cecc), [`New.HCParam.dsCoeffSmooth`](../CasimirEigenfunction.lean/31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2), [`bumpDeriv`](../RightDerivatives.lean/20-Bumps-and-1-more.md#frag-06c1afcd), [`HCParam.dsAction`](12-HCParam.DsModule-and-2-more.md#frag-741b23f9), [`rightDeriv_smear`](../RightDerivatives.lean/26-rightDeriv_smear.md#frag-bb0da38e), [`rightRegularL2_toL2_eq_smear`](27-rightRegularL2_toL2_eq_smear.md#frag-a12e99ff), [`hasDerivAt_smear`](../RightDerivatives.lean/25-hasDerivAt_smear.md#frag-c6d83840) +2 more</sub>
+<sub>`frag:a4b8decb` · L698–704 · uses [`exists_smear_dsCoeffSmooth_eq`](17-exists_smear_dsCoeffSmooth_eq.md#frag-02c446f7), [`smear`](../RightDerivatives.lean/23-smear.md#frag-0573cecc), [`New.HCParam.dsCoeffSmooth`](../CasimirEigenfunction.lean/31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`bumpDeriv`](../RightDerivatives.lean/20-Bumps-and-1-more.md#frag-06c1afcd), [`HCParam.dsAction`](12-HCParam.DsModule-and-2-more.md#frag-741b23f9), [`rightDeriv_smear`](../RightDerivatives.lean/26-rightDeriv_smear.md#frag-bb0da38e), [`rightRegularL2_toL2_eq_smear`](27-rightRegularL2_toL2_eq_smear.md#frag-a12e99ff) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

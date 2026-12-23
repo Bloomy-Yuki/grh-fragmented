@@ -45,6 +45,7 @@ content_hash: f955727e42ca
 - [`hasPrimeDensity_const`](../../HeckeL/EulerProduct.lean/20-hasPrimeDensity_const.md#frag-54fe3e4f) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`New.exists_mul_prod_eq_one`](10-New.exists_mul_prod_eq_one.md#frag-793aa3fc)
 - [`IsHeckeOfType`, `heckeCoeff`](../../HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
+- [`exists_hasPrimeDensity_neg_natCast`](../../HeckeL/ContinuationAtOne.lean/29-exists_hasPrimeDensity_neg_natCast.md#frag-562213d1) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -127,7 +128,7 @@ TODO(agent): one line saying what this block is.
   have hψ_apply (a : (𝔸f K)ˣ) : ψ a = f (Additive.ofMul ⟦a⟧) := rfl
   exact ⟨m, by simpa [heckeCoeff, hψ_apply] using hm⟩
 ```
-<sub>`frag:46691d6d` · L237–268 · uses [`hasPrimeDensity_const`](../../HeckeL/EulerProduct.lean/20-hasPrimeDensity_const.md#frag-54fe3e4f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsTotallyPositive`](../../Places/Ideles.lean/09-IsTotallyPositive.md#frag-77c50120), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`New.exists_mul_prod_eq_one`](10-New.exists_mul_prod_eq_one.md#frag-793aa3fc), [`IsHeckeOfType`](../../HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e), [`heckeCoeff`](../../HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7)</sub>
+<sub>`frag:46691d6d` · L237–268 · uses [`hasPrimeDensity_const`](../../HeckeL/EulerProduct.lean/20-hasPrimeDensity_const.md#frag-54fe3e4f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsTotallyPositive`](../../Places/Ideles.lean/09-IsTotallyPositive.md#frag-77c50120), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`New.exists_mul_prod_eq_one`](10-New.exists_mul_prod_eq_one.md#frag-793aa3fc), [`IsHeckeOfType`](../../HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e), [`exists_hasPrimeDensity_neg_natCast`](../../HeckeL/ContinuationAtOne.lean/29-exists_hasPrimeDensity_neg_natCast.md#frag-562213d1), [`heckeCoeff`](../../HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

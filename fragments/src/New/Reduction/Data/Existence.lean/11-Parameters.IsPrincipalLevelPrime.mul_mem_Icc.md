@@ -42,7 +42,8 @@ $$b^{20}\le p_0p_1\le b^{22}.$$
 - [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Parameters.IsPrincipalLevelPrime`](10-Parameters.IsPrincipalLevelPrime.md#frag-8d25c12a)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`Parameters.IsLargeScale.exists_isAdmissibleData`](33-Parameters.IsLargeScale.exists_isAdmissibleData.md#frag-2510d2eb)
 <!-- /frag:links -->
 
 <a id="frag-1cab378e"></a>

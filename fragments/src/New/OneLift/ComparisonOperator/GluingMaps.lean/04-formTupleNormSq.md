@@ -36,6 +36,9 @@ content_hash: 6884a54c9d25
 **Source:** [`src/New/OneLift/ComparisonOperator/GluingMaps.lean` L96–99](../../../../../../src/New/OneLift/ComparisonOperator/GluingMaps.lean#L96-L99) · **File overview:** [GluingMaps.lean](README.md)
 
 **Depends on:**
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`_root_.New.Data.FormTuples`](02-hookNumberMinus-and-5-more.md#frag-38540137)
 - [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`SecondFactorClasses`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-ac4debb0) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
@@ -62,7 +65,7 @@ variable {j} in
 def formTupleNormSq (σ : ℂ ≃+* ℂ) (ζ : FormTuples j) : ℝ :=
   ∑ b : ChoiceIndex j × D.SecondFactorClasses, weylNormSq (σ ∘ ζ b)
 ```
-<sub>`frag:dfd7e8ef` · L96–99 · uses [`_root_.New.Data.FormTuples`](02-hookNumberMinus-and-5-more.md#frag-38540137), [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`SecondFactorClasses`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-ac4debb0), [`weylNormSq`](../../../../Lib/GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e)</sub>
+<sub>`frag:dfd7e8ef` · L96–99 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`_root_.New.Data.FormTuples`](02-hookNumberMinus-and-5-more.md#frag-38540137), [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`SecondFactorClasses`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-ac4debb0), [`weylNormSq`](../../../../Lib/GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,10 +38,11 @@ content_hash: 26dc3c8fed15
 
 **Depends on:**
 - [`IsCohomContinuous`](../FilteredLimits.lean/23-pullbackOver-and-2-more.md#frag-1f9a7111) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`PointFunctor`, `locConstCoeff`, `testIncl`, `IsTestCohomEquiv`, `TestCohomology.map`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsZeroLocusFamily`](11-IsZeroLocusFamily.md#frag-96df41e5)
 - [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`locConstCoeff`, `testIncl`, `IsTestCohomEquiv`, `TestCohomology.map`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`mem_bot`, `antitone`, `antitone_preimage`](12-mem_bot-and-3-more.md#frag-c312bd6c)
+- [`IsCohomDense.isCohomEquiv_of_fromPreimage`](../DenseSubfunctors.lean/26-IsCohomDense.isCohomEquiv_of_fromPreimage.md#frag-77cfa262) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`TestCohomology.antitoneFamily`](../FilteredLimits.lean/25-TestCohomology.antitoneFamily.md#frag-0e52ad4a) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`TestCohomology.map_comp`](../FilteredLimits.lean/22-isRelAffine_zeroPoints-and-2-more.md#frag-f9d61cec) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`IsFilteredColimit`](../FilteredLimits.lean/02-IsFilteredColimit-and-2-more.md#frag-e3abdea3) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
@@ -80,7 +81,7 @@ lemma IsTestCohomEquiv.of_connected (hX : IsCohomContinuous Λ X)
       IsTestCohomEquiv Λ (fromPreimage (U a) u)) :
     IsTestCohomEquiv Λ u := by
 ```
-<sub>`frag:e189730a` · L436–449 · uses [`IsCohomContinuous`](../FilteredLimits.lean/23-pullbackOver-and-2-more.md#frag-1f9a7111), [`IsZeroLocusFamily`](11-IsZeroLocusFamily.md#frag-96df41e5), [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`IsTestCohomEquiv`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-11f697bb)</sub>
+<sub>`frag:e189730a` · L436–449 · uses [`IsCohomContinuous`](../FilteredLimits.lean/23-pullbackOver-and-2-more.md#frag-1f9a7111), [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`IsZeroLocusFamily`](11-IsZeroLocusFamily.md#frag-96df41e5), [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`IsTestCohomEquiv`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-11f697bb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -169,7 +170,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Variety
 ```
-<sub>`frag:8e03dff0` · L451–519 · uses [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`mem_bot`](12-mem_bot-and-3-more.md#frag-c312bd6c), [`TestCohomology.antitoneFamily`](../FilteredLimits.lean/25-TestCohomology.antitoneFamily.md#frag-0e52ad4a), [`antitone`](12-mem_bot-and-3-more.md#frag-ffc843ba), [`antitone_preimage`](12-mem_bot-and-3-more.md#frag-64d32e28), [`TestCohomology.map`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-090b4823) +7 more</sub>
+<sub>`frag:8e03dff0` · L451–519 · uses [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`mem_bot`](12-mem_bot-and-3-more.md#frag-c312bd6c), [`IsCohomDense.isCohomEquiv_of_fromPreimage`](../DenseSubfunctors.lean/26-IsCohomDense.isCohomEquiv_of_fromPreimage.md#frag-77cfa262), [`TestCohomology.antitoneFamily`](../FilteredLimits.lean/25-TestCohomology.antitoneFamily.md#frag-0e52ad4a), [`antitone`](12-mem_bot-and-3-more.md#frag-ffc843ba), [`antitone_preimage`](12-mem_bot-and-3-more.md#frag-64d32e28) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

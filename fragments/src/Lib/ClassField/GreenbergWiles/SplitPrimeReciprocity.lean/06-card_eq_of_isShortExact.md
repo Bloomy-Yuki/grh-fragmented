@@ -37,12 +37,14 @@ content_hash: 71d480cd7ff2
 **Source:** [`src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean` L99–132](../../../../../../src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean#L99-L132) · **File overview:** [SplitPrimeReciprocity.lean](README.md)
 
 **Depends on:**
-- [`IsShortExact`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eb1cf2b7) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`IsShortExact`, `Hom`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eb1cf2b7) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4)
 - [`map`](05-map.md#frag-da5a2bc6)
 - [`card_eq_mul_of_exact`](../../GaloisCohomology/ContinuousCocycles.lean/39-card_eq_mul_of_exact.md#frag-cadc4e60) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
+- [`New.IsLargeLevel.SplitPlaces.card_trivialised_eq_of_map_range_eq_top`](../CocycleCounts.lean/17-New.IsLargeLevel.SplitPlaces.card_trivialised_eq_of_map_rang.md#frag-34038359) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
 - [`hasFewCocycles_of_isShortExact`](11-hasFewCocycles_of_isShortExact.md#frag-42d0c163)
 <!-- /frag:links -->
 
@@ -65,7 +67,7 @@ lemma card_eq_of_isShortExact (h_ses : A.IsShortExact ι π) :
     Nat.card (B.trivialisedCocycles X I) =
       Nat.card (A.trivialisedCocycles X I) * Nat.card (map X I π).range := by
 ```
-<sub>`frag:13b0ba7e` · L99–107 · uses [`IsShortExact`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eb1cf2b7), [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4), [`map`](05-map.md#frag-da5a2bc6)</sub>
+<sub>`frag:13b0ba7e` · L99–107 · uses [`IsShortExact`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eb1cf2b7), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Hom`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-67267190), [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4), [`map`](05-map.md#frag-da5a2bc6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +111,7 @@ TODO(agent): one line saying what this block is.
   rw [← card_top, card_eq_mul_of_exact _ _ h_inj h_exact]
   simp
 ```
-<sub>`frag:7b1d518c` · L109–132 · uses [`map`](05-map.md#frag-da5a2bc6), [`card_eq_mul_of_exact`](../../GaloisCohomology/ContinuousCocycles.lean/39-card_eq_mul_of_exact.md#frag-cadc4e60)</sub>
+<sub>`frag:7b1d518c` · L109–132 · uses [`map`](05-map.md#frag-da5a2bc6), [`Hom`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-67267190), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`card_eq_mul_of_exact`](../../GaloisCohomology/ContinuousCocycles.lean/39-card_eq_mul_of_exact.md#frag-cadc4e60)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

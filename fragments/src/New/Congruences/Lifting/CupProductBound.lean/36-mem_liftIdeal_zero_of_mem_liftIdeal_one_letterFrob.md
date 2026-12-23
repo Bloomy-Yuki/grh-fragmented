@@ -38,6 +38,7 @@ content_hash: 6ab216cb699c
 
 **Depends on:**
 - [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf)
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Letter`, `letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`liftIdeal`](22-constantAt-and-2-more.md#frag-d4056902)
@@ -73,7 +74,7 @@ lemma mem_liftIdeal_zero_of_mem_liftIdeal_one_letterFrob {S : PairingSide O} {r 
     (h_cost : c + padicValNat p n.factorial ≤ κ + padicValNat p (p * a).factorial) :
     (p : Ainf) ^ κ * (k.z : Ainf) ^ a ∈ S.liftIdeal r 0 i := by
 ```
-<sub>`frag:3b470ef8` · L956–966 · uses [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`liftIdeal`](22-constantAt-and-2-more.md#frag-d4056902), [`letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-880bf157)</sub>
+<sub>`frag:3b470ef8` · L956–966 · uses [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`liftIdeal`](22-constantAt-and-2-more.md#frag-d4056902), [`letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-880bf157)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

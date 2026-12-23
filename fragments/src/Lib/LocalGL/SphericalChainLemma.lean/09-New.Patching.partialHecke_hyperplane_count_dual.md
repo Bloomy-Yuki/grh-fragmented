@@ -37,9 +37,10 @@ content_hash: bc9017800038
 **Source:** [`src/Lib/LocalGL/SphericalChainLemma.lean` L195–217](../../../../../src/Lib/LocalGL/SphericalChainLemma.lean#L195-L217) · **File overview:** [SphericalChainLemma.lean](README.md)
 
 **Depends on:**
+- [`LocField`, `FinPlace.q`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelSpace`](../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`localIntGL`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`LocField`, `FinPlace.q`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`diagGL`](../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`compactMean`](../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`proIwahori`](../Iwahori/ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
@@ -85,7 +86,7 @@ lemma New.Patching.partialHecke_hyperplane_count_dual {ϖ : (LocField w)ˣ}
   exact ⟨fun i j h_sum ↦ compactMean_apply_inv_partialHecke_one_succ hx hϖ h_sum,
     apply_inv_partialHecke_zero_top hx hϖ, eq_zero_of_partialHecke_zero_top hx hϖ⟩
 ```
-<sub>`frag:8bb8ad05` · L195–217 · uses [`levelSpace`](../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`localIntGL`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`diagGL`](../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`FinPlace.q`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`compactMean`](../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274), [`proIwahori`](../Iwahori/ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`partialHecke`](../Iwahori/HeckeDegrees.lean/11-partialCosets-and-1-more.md#frag-1b183e3b) +3 more</sub>
+<sub>`frag:8bb8ad05` · L195–217 · uses [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`levelSpace`](../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`localIntGL`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`diagGL`](../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`FinPlace.q`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`compactMean`](../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274), [`proIwahori`](../Iwahori/ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

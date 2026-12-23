@@ -37,6 +37,7 @@ content_hash: af0974fcb48b
 
 **Depends on:**
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`ballEnd`](23-fibreEnd-and-1-more.md#frag-53a81ab9)
 - [`New.det_one_sub_smul_eq_prod_roots`](../../../General/LinearAlgebra/Eigenvalues.lean/05-New.det_one_sub_smul_eq_prod_roots_of_isAlgClosed-and-2-more.md#frag-a26750a1) · `src/Lib/General/LinearAlgebra/Eigenvalues.lean`
 
@@ -68,7 +69,7 @@ private lemma det_one_sub_smul_ballEnd {ν : ℕ} (μ : ℂ)
             ((z.val.charpoly.map (Φ v)).roots.map
               fun r : ℂ ↦ 1 - t * Φ v.val (α i : E) * r).prod := by
 ```
-<sub>`frag:4d3bda19` · L864–877 · uses [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`ballEnd`](23-fibreEnd-and-1-more.md#frag-53a81ab9)</sub>
+<sub>`frag:4d3bda19` · L864–877 · uses [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`ballEnd`](23-fibreEnd-and-1-more.md#frag-53a81ab9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

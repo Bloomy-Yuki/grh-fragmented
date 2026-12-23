@@ -38,17 +38,19 @@ content_hash: deb1ba1f3260
 
 **Depends on:**
 - [`IsStable`](../Setup.lean/33-ideleM-and-4-more.md#frag-8a125326) · `src/New/Spanning/Unfolding/Setup.lean`
-- [`Classes`, `ResidueGL`, `G`, `BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`, `Classes`, `ResidueGL`, `BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`termsOver`, `classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`besselKernel`](../Setup.lean/17-besselFn-and-3-more.md#frag-3b23b64f) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76) · `src/New/Spanning/Bessel/Basic.lean`
 - [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`unipotentCovolume`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`mul_mul_inv_mem_inter_termsOver`](31-mul_mul_inv_mem_inter_termsOver.md#frag-00b673af)
 - [`measurePreserving_count`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/15-measurePreserving_count-and-1-more.md#frag-1994f2d3) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
-- [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76) · `src/New/Spanning/Bessel/Basic.lean`
 - [`besselFn_mul_of_mem_classUnipotent`](07-besselFn_mul_of_mem_classUnipotent.md#frag-17c6d3ac)
 - [`classCutoff`](../Setup.lean/26-classCutoff.md#frag-ba711383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`IsCutoff`, `orbitMeasure`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-971a1f9e) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
@@ -101,7 +103,7 @@ lemma hasSum_amplitudeSum_of_cutoff (hT : S.IsStable T) (c : S.Classes) (s : S.R
       φ γ y * ‖S.besselKernel side γ y - S.besselKernel .cut γ y‖ₑ ≤
       .ofReal (S.unipotentCovolume * (S.b ^ (𝔰.k ^ 3 * numInfPlaces E))⁻¹ / 2) := by
 ```
-<sub>`frag:04e35212` · L760–783 · uses [`IsStable`](../Setup.lean/33-ideleM-and-4-more.md#frag-8a125326), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254) +4 more</sub>
+<sub>`frag:04e35212` · L760–783 · uses [`IsStable`](../Setup.lean/33-ideleM-and-4-more.md#frag-8a125326), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -188,7 +190,7 @@ TODO(agent): one line saying what this block is.
       lintegral_le φ_cutoff diff_meas (by simp [kernel_smul])
     _ ≤ _ := (ENNReal.le_tsum c').trans (tsum_lintegral_enorm_besselKernel_sub_cut_le T c s)
 ```
-<sub>`frag:44599912` · L785–851 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`mul_mul_inv_mem_inter_termsOver`](31-mul_mul_inv_mem_inter_termsOver.md#frag-00b673af), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`measurePreserving_count`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/15-measurePreserving_count-and-1-more.md#frag-1994f2d3), [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76) +13 more</sub>
+<sub>`frag:44599912` · L785–851 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`mul_mul_inv_mem_inter_termsOver`](31-mul_mul_inv_mem_inter_termsOver.md#frag-00b673af), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -98,7 +98,7 @@ TODO(agent): one line saying what this block is.
 /-- The inclusion of the basis index set of Y_j in that of Y_{j+1} as the first summand. -/
 abbrev inclY : D.Y j ↪ D.Y (j + 1) := Function.Embedding.inl
 ```
-<sub>`frag:80b623a2` · L383–384 · uses [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a)</sub>
+<sub>`frag:80b623a2` · L383–384 · uses [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

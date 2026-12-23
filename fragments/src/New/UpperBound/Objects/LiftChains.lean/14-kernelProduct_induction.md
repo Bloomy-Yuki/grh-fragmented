@@ -39,6 +39,7 @@ content_hash: 7a0239ec2d00
 - [`IsLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
+- [`Kernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/07-Kernel.md#frag-62f79daf) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 - [`AlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`kernelProduct`](10-kernelProduct.md#frag-05c349c6)
 
@@ -72,7 +73,7 @@ lemma kernelProduct_induction (P : ∀ j : ℕ, Gf E (n j) → (WeylIndex (n j) 
   | zero => exact h_base (g 0)
   | succ j ih => exact h_step j j.lt_succ_self _ _ _ (ih fun i hi ↦ h_step i (by omega))
 ```
-<sub>`frag:4e848890` · L300–314 · uses [`IsLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`AlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`kernelProduct`](10-kernelProduct.md#frag-05c349c6)</sub>
+<sub>`frag:4e848890` · L300–314 · uses [`IsLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Kernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/07-Kernel.md#frag-62f79daf), [`AlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`kernelProduct`](10-kernelProduct.md#frag-05c349c6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

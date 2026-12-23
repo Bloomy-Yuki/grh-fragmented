@@ -38,6 +38,7 @@ $$\text{class modulo }m\text{ of the place named by }\nu\;=\;\nu\bmod m .$$
 **Source:** [`src/New/Reduction/Data/FieldsAndPlaces.lean` L472–476](../../../../../../src/New/Reduction/Data/FieldsAndPlaces.lean#L472-L476) · **File overview:** [FieldsAndPlaces.lean](README.md)
 
 **Depends on:**
+- [`New.Parameters`](02-New.Parameters.md#frag-672c2ade)
 - [`q₁`](07-q1.md#frag-5634b076)
 - [`placeClass`, `placeOfInt`](21-galOfPlace-and-5-more.md#frag-a4d33d85)
 - [`placeMulEquiv_placeOfInt`](27-placeMulEquiv_placeOfInt.md#frag-88fa2a04)
@@ -67,7 +68,7 @@ lemma placeClass_placeOfInt {ν : ℤ} (h_cop : IsCoprime ν P.q₀) {m : ℕ} {
     (P.placeClass h_dvd (P.placeOfInt s ν) : ZMod m) = ν := by
   simp [placeClass, unitsMap_val, placeMulEquiv_placeOfInt h_cop, h_dvd]
 ```
-<sub>`frag:700efa93` · L472–476 · uses [`q₁`](07-q1.md#frag-5634b076), [`placeClass`](21-galOfPlace-and-5-more.md#frag-a4d33d85), [`placeOfInt`](21-galOfPlace-and-5-more.md#frag-df31554b), [`placeMulEquiv_placeOfInt`](27-placeMulEquiv_placeOfInt.md#frag-88fa2a04)</sub>
+<sub>`frag:700efa93` · L472–476 · uses [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`q₁`](07-q1.md#frag-5634b076), [`placeClass`](21-galOfPlace-and-5-more.md#frag-a4d33d85), [`placeOfInt`](21-galOfPlace-and-5-more.md#frag-df31554b), [`placeMulEquiv_placeOfInt`](27-placeMulEquiv_placeOfInt.md#frag-88fa2a04)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

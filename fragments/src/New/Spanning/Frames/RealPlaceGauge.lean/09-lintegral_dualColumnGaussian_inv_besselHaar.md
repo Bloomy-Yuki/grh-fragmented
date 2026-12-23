@@ -38,9 +38,11 @@ content_hash: e876a1bd58b1
 
 **Depends on:**
 - [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`dualColumnGaussian`](02-dualColumnGaussian.md#frag-3eb501a8)
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`_root_.New.Shape.besselHaar`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`freeEntries`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/10-freeEntries.md#frag-93453f36) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -67,7 +69,7 @@ lemma lintegral_dualColumnGaussian_inv_besselHaar :
     ∫⁻ y : (𝔰.middleGram (1 : ℂ)).besselU,
       dualColumnGaussian 𝔰.ϱ (y : 𝔰.G₁)⁻¹ ∂𝔰.besselHaar = 1 := by
 ```
-<sub>`frag:b2ae413a` · L225–229 · uses [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`dualColumnGaussian`](02-dualColumnGaussian.md#frag-3eb501a8), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`_root_.New.Shape.besselHaar`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768)</sub>
+<sub>`frag:b2ae413a` · L225–229 · uses [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`dualColumnGaussian`](02-dualColumnGaussian.md#frag-3eb501a8), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`_root_.New.Shape.besselHaar`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768), [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +102,7 @@ TODO(agent): one line saying what this block is.
     _ = ∫⁻ x, gauss x := measurePreserving_freeEntries_besselHaar.lintegral_comp (by fun_prop)
     _ = 1 := lintegral_gaussian_eq_one
 ```
-<sub>`frag:3c628a0d` · L231–243 · uses [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`dualColumnGaussian`](02-dualColumnGaussian.md#frag-3eb501a8), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`_root_.New.Shape.besselHaar`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768), [`freeEntries`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/10-freeEntries.md#frag-93453f36), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`dualColumnGaussian_inv`](08-dualColumnGaussian_inv.md#frag-b4e3f685) +2 more</sub>
+<sub>`frag:3c628a0d` · L231–243 · uses [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`dualColumnGaussian`](02-dualColumnGaussian.md#frag-3eb501a8), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`_root_.New.Shape.besselHaar`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768), [`freeEntries`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/10-freeEntries.md#frag-93453f36), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

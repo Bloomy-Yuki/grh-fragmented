@@ -37,10 +37,14 @@ content_hash: 8241f8097a66
 
 **Depends on:**
 - [`_root_.New.Data.FormTuples`](02-hookNumberMinus-and-5-more.md#frag-38540137)
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`glue`](25-glue.md#frag-de4eadb8)
 - [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`f`, `b`, `E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`formTupleNormSq`](04-formTupleNormSq.md#frag-dfd7e8ef)
+- [`normSqAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/37-normSqAt.md#frag-76109ed1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -67,12 +71,14 @@ content_hash: 8241f8097a66
 - [`principalLevel_le_levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/21-inf_trivialOn_le_levelOf-and-1-more.md#frag-ce904af5) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`piM_sq_mem_placeAt_descentPair_one`](42-piM_sq_mem_placeAt_descentPair_one.md#frag-cefeec0f)
 - [`classSum`](../../../../Lib/Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789) · `src/Lib/Adelic/Hecke/Basic.lean`
-- [`normSqAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/37-normSqAt.md#frag-76109ed1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`_root_.New.Rows.apply_eq_evalForm`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/23-_root_.New.Rows.apply_eq_evalForm.md#frag-6ac8ca4c) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`mul_classSum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/40-classSum_comm-and-2-more.md#frag-62c85a4f) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`map_classSum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/16-classSum_one_pos-and-2-more.md#frag-46f7c071) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`classSum_le_card_mul_sq`](../../../../Lib/Adelic/Hecke/ClassSums.lean/43-classSum_le_card_mul_sq.md#frag-2a6622d8) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`M_pow_denominatorExponent_sq_mul_le_exp`](40-M_pow_denominatorExponent_sq_mul_le_exp.md#frag-0672ea93)
+- [`productForm`](../GluedLattices.lean/28-productForm.md#frag-5bd8c007) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`denominatorExponent`](../GluedForms.lean/11-denominatorExponent.md#frag-17a2e486) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`levelGroup`](../../../UpperBound/Objects/AuxiliaryPair.lean/10-levelGroup.md#frag-3a7ec2bd) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
 - [`normSqAt_comparisonOp_le`](../../LiftVolumeHeight.lean/19-normSqAt_comparisonOp_le.md#frag-38a272d8) · `src/New/OneLift/LiftVolumeHeight.lean`
@@ -95,7 +101,7 @@ lemma normSqAt_glue_le (ζ : FormTuples j) (σ : ℂ ≃+* ℂ) :
     (glue j (1 : D.Twist) ζ).normSqAt σ ≤
       exp (2 * (D.f * D.m * D.b * D.logB ^ 2)) * formTupleNormSq σ ζ := by
 ```
-<sub>`frag:6e75225f` · L825–831 · uses [`_root_.New.Data.FormTuples`](02-hookNumberMinus-and-5-more.md#frag-38540137), [`glue`](25-glue.md#frag-de4eadb8), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`formTupleNormSq`](04-formTupleNormSq.md#frag-dfd7e8ef)</sub>
+<sub>`frag:6e75225f` · L825–831 · uses [`_root_.New.Data.FormTuples`](02-hookNumberMinus-and-5-more.md#frag-38540137), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`glue`](25-glue.md#frag-de4eadb8), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -147,7 +153,7 @@ TODO(agent): one line saying what this block is.
     _ ≤ exp (D.f * D.m * D.b * D.logB ^ 2) * S := by
         grw [M_pow_denominatorExponent_sq_mul_le_exp j]
 ```
-<sub>`frag:0acd3f44` · L833–864 · uses [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`formTupleNormSq`](04-formTupleNormSq.md#frag-dfd7e8ef), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96) +31 more</sub>
+<sub>`frag:0acd3f44` · L833–864 · uses [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`formTupleNormSq`](04-formTupleNormSq.md#frag-dfd7e8ef), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) +37 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

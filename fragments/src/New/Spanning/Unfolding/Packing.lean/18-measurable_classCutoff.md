@@ -37,6 +37,8 @@ content_hash: 48df3ba60edb
 
 **Depends on:**
 - [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`classCutoff`](../Setup.lean/26-classCutoff.md#frag-ba711383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`exists_classCutoff_eq_mul`](../Setup.lean/27-exists_classCutoff_eq_mul.md#frag-98887ba4) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`isBoxPartitionOfUnity_reducedIndicator`](04-isBoxPartitionOfUnity_reducedIndicator.md#frag-472ba7e2)
@@ -65,7 +67,7 @@ end New.Filling
 
 end BoxPartition
 ```
-<sub>`frag:8f8f6c3d` · L557–566 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`classCutoff`](../Setup.lean/26-classCutoff.md#frag-ba711383), [`exists_classCutoff_eq_mul`](../Setup.lean/27-exists_classCutoff_eq_mul.md#frag-98887ba4), [`isBoxPartitionOfUnity_reducedIndicator`](04-isBoxPartitionOfUnity_reducedIndicator.md#frag-472ba7e2)</sub>
+<sub>`frag:8f8f6c3d` · L557–566 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`classCutoff`](../Setup.lean/26-classCutoff.md#frag-ba711383), [`exists_classCutoff_eq_mul`](../Setup.lean/27-exists_classCutoff_eq_mul.md#frag-98887ba4), [`isBoxPartitionOfUnity_reducedIndicator`](04-isBoxPartitionOfUnity_reducedIndicator.md#frag-472ba7e2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

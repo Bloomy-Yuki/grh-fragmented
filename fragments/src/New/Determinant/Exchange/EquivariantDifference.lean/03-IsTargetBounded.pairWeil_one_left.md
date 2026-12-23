@@ -46,7 +46,8 @@ content_hash: 2335dfe31ce4
 - [`pairWeil`, `pairTheta`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`New.rep_apply_apply`](../../../../Lib/General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_linear_thetaLarge`](12-exists_linear_thetaLarge.md#frag-56df9d00)
 <!-- /frag:links -->
 
 <a id="frag-29741219"></a>

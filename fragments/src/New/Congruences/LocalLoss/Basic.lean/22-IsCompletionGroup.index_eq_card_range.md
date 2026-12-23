@@ -38,8 +38,8 @@ content_hash: 8541a264b005
 
 **Depends on:**
 - [`Selmer.IsCompletionGroup`](../../../../Lib/ClassField/Places/DecompositionCompletion.lean/08-Selmer.IsCompletionGroup.md#frag-70ad898e) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
-- [`complexEmbeddingOf`](02-cmSign-and-1-more.md#frag-9a97044c)
 - [`Gp`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
+- [`complexEmbeddingOf`](02-cmSign-and-1-more.md#frag-9a97044c)
 - [`IsCompletionGroup.complexEmbeddingOf_eq_iff`](21-tateTwist_smul-and-1-more.md#frag-5d2be111)
 
 **Used by:**
@@ -68,7 +68,7 @@ lemma IsCompletionGroup.index_eq_card_range (hj : IsCompletionGroup e j) :
     ((Quotient.congr (Equiv.inv (Gp ℓ)) h_left).trans
       (quotientKerEquivRange (complexEmbeddingOf e)))
 ```
-<sub>`frag:af61f37e` · L635–645 · uses [`Selmer.IsCompletionGroup`](../../../../Lib/ClassField/Places/DecompositionCompletion.lean/08-Selmer.IsCompletionGroup.md#frag-70ad898e), [`complexEmbeddingOf`](02-cmSign-and-1-more.md#frag-9a97044c), [`Gp`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`IsCompletionGroup.complexEmbeddingOf_eq_iff`](21-tateTwist_smul-and-1-more.md#frag-5d2be111)</sub>
+<sub>`frag:af61f37e` · L635–645 · uses [`Selmer.IsCompletionGroup`](../../../../Lib/ClassField/Places/DecompositionCompletion.lean/08-Selmer.IsCompletionGroup.md#frag-70ad898e), [`Gp`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`complexEmbeddingOf`](02-cmSign-and-1-more.md#frag-9a97044c), [`IsCompletionGroup.complexEmbeddingOf_eq_iff`](21-tateTwist_smul-and-1-more.md#frag-5d2be111)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

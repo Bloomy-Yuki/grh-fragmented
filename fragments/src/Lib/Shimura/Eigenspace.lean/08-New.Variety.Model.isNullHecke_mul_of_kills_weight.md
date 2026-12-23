@@ -65,6 +65,7 @@ content_hash: adec167416e9
 - [`algPoints`](../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-60b277ee) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HodgeH.map_comp`](../../Cohomology/Hodge/GrothendieckSymbol.lean/40-HodgeH.map_comp-and-1-more.md#frag-3983a937) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`cosetFn`](../HeckeTower/HeckeData.lean/04-cosetFn.md#frag-e8c5cfe4) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`IsGaloisCovering.smoothOfRelativeDimension_baseChange`](../../General/Geometry/GaloisCovers.lean/31-IsGaloisCovering.smoothOfRelativeDimension_baseChange.md#frag-ac6d4acf) · `src/Lib/General/Geometry/GaloisCovers.lean`
 
 **Used by:**
 - [`New.Variety.Model.jumpsRelAt_of_isEigenQuotient`](09-New.Variety.Model.jumpsRelAt_of_isEigenQuotient.md#frag-11aa88dc)
@@ -163,7 +164,7 @@ TODO(agent): one line saying what this block is.
       smul_comm (ε.symm _), cosetSum, baseChange_comp, smul_sum] using
       congr(cosetSum (fun g ↦ Θ (baseChange _ _ $(hc_kill n v hv_weight))) b.val)
 ```
-<sub>`frag:5769f996` · L460–488 · uses [`IsCharted`](../../General/Geometry/EtaleCharts.lean/58-IsCharted.md#frag-38af2cd7), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`hasAtlas_algPointsOf`](../../General/Geometry/PointsOfProperSchemes.lean/15-hasAtlas_algPointsOf.md#frag-f9a9d01b), [`EmbeddedInQpBar`](../../PadicComparison/HodgeTate/GenericFibre.lean/04-EmbeddedInQpBar-and-2-more.md#frag-ab4d2bf5), [`Model.isNullHecke_of_isNullFamily`](../Transfer/Lefschetz.lean/25-Model.isNullHecke_of_isNullFamily.md#frag-3f1c1f35), [`New.Variety.ellAdicCohom.woods_hole`](../../Cohomology/WoodsHole.lean/05-New.Variety.ellAdicCohom.woods_hole.md#frag-290e5c25), [`New.Variety.exists_hasHodgeTateWeight`](../../PadicComparison/HodgeTate/PeriodMap.lean/06-New.Variety.exists_hasHodgeTateWeight.md#frag-efac18c5), [`freeAb`](../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) +6 more</sub>
+<sub>`frag:5769f996` · L460–488 · uses [`IsCharted`](../../General/Geometry/EtaleCharts.lean/58-IsCharted.md#frag-38af2cd7), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`hasAtlas_algPointsOf`](../../General/Geometry/PointsOfProperSchemes.lean/15-hasAtlas_algPointsOf.md#frag-f9a9d01b), [`EmbeddedInQpBar`](../../PadicComparison/HodgeTate/GenericFibre.lean/04-EmbeddedInQpBar-and-2-more.md#frag-ab4d2bf5), [`Model.isNullHecke_of_isNullFamily`](../Transfer/Lefschetz.lean/25-Model.isNullHecke_of_isNullFamily.md#frag-3f1c1f35), [`New.Variety.ellAdicCohom.woods_hole`](../../Cohomology/WoodsHole.lean/05-New.Variety.ellAdicCohom.woods_hole.md#frag-290e5c25), [`New.Variety.exists_hasHodgeTateWeight`](../../PadicComparison/HodgeTate/PeriodMap.lean/06-New.Variety.exists_hasHodgeTateWeight.md#frag-efac18c5), [`freeAb`](../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

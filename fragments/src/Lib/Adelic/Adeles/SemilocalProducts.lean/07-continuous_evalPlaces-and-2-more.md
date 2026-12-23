@@ -37,10 +37,10 @@ content_hash: 950bf2e57244
 
 **Depends on:**
 - [`evalPlaces`](03-evalPlaces.md#frag-a4aeee50)
+- [`FinPlace`, `𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`continuous_evalAt`](../Basic.lean/48-isCompact_O-and-2-more.md#frag-75296ff6) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`adeleOfLocal`](04-adeleOfLocal.md#frag-d5624d68)
-- [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`idem`](../Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`adeleOfLocal_apply`](05-adeleOfLocal_apply.md#frag-a22f60ce)
 
@@ -68,7 +68,7 @@ TODO(agent): one line saying what this block is.
 lemma continuous_evalPlaces : Continuous (evalPlaces P) :=
   continuous_pi fun w ↦ continuous_evalAt w.val
 ```
-<sub>`frag:aa9edc10` · L145–147 · uses [`evalPlaces`](03-evalPlaces.md#frag-a4aeee50), [`continuous_evalAt`](../Basic.lean/48-isCompact_O-and-2-more.md#frag-75296ff6)</sub>
+<sub>`frag:aa9edc10` · L145–147 · uses [`evalPlaces`](03-evalPlaces.md#frag-a4aeee50), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`continuous_evalAt`](../Basic.lean/48-isCompact_O-and-2-more.md#frag-75296ff6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +91,7 @@ TODO(agent): one line saying what this block is.
 lemma evalPlaces_adeleOfLocal (x : LocProd P) : evalPlaces P (adeleOfLocal P x) = x :=
   funext fun w ↦ dite_eq_left w.prop
 ```
-<sub>`frag:6ae08eed` · L150–152 · uses [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`evalPlaces`](03-evalPlaces.md#frag-a4aeee50), [`adeleOfLocal`](04-adeleOfLocal.md#frag-d5624d68)</sub>
+<sub>`frag:6ae08eed` · L150–152 · uses [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`evalPlaces`](03-evalPlaces.md#frag-a4aeee50), [`adeleOfLocal`](04-adeleOfLocal.md#frag-d5624d68)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +118,7 @@ lemma adeleOfLocal_evalPlaces (x : 𝔸f E) : adeleOfLocal P (evalPlaces P x) = 
 
 end LocalComponents
 ```
-<sub>`frag:b1a7c8d5` · L155–161 · uses [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adeleOfLocal`](04-adeleOfLocal.md#frag-d5624d68), [`evalPlaces`](03-evalPlaces.md#frag-a4aeee50), [`idem`](../Basic.lean/69-idem.md#frag-2ebffc9e), [`adeleOfLocal_apply`](05-adeleOfLocal_apply.md#frag-a22f60ce)</sub>
+<sub>`frag:b1a7c8d5` · L155–161 · uses [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adeleOfLocal`](04-adeleOfLocal.md#frag-d5624d68), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`evalPlaces`](03-evalPlaces.md#frag-a4aeee50), [`idem`](../Basic.lean/69-idem.md#frag-2ebffc9e), [`adeleOfLocal_apply`](05-adeleOfLocal_apply.md#frag-a22f60ce)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

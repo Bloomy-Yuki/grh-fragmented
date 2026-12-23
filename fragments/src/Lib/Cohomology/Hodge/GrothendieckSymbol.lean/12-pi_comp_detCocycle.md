@@ -39,7 +39,12 @@ content_hash: 82d75b1b5f0a
 - [`abCoker.π`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-6fc9bfaa) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`boundary`](../../Etale/BijectiveComparisons.lean/02-witnessed-and-2-more.md#frag-7e0ebe40) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`jouanolouRel`](06-jouanolouRel.md#frag-a2ada371)
+- [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`affineSpace`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-123aff76) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`detCocycle`](11-detCocycle.md#frag-c8a37e1a)
+- [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`detCochain`](09-detCochain.md#frag-72e5ac9a)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -59,7 +64,7 @@ lemma pi_comp_detCocycle :
     abCoker.π (boundary (jouanolouRel f) d) ≫ detCocycle f ω = detCochain ω :=
   rfl
 ```
-<sub>`frag:32bb4b8e` · L258–261 · uses [`abCoker.π`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-6fc9bfaa), [`boundary`](../../Etale/BijectiveComparisons.lean/02-witnessed-and-2-more.md#frag-7e0ebe40), [`jouanolouRel`](06-jouanolouRel.md#frag-a2ada371), [`detCocycle`](11-detCocycle.md#frag-c8a37e1a), [`detCochain`](09-detCochain.md#frag-72e5ac9a)</sub>
+<sub>`frag:32bb4b8e` · L258–261 · uses [`abCoker.π`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-6fc9bfaa), [`boundary`](../../Etale/BijectiveComparisons.lean/02-witnessed-and-2-more.md#frag-7e0ebe40), [`jouanolouRel`](06-jouanolouRel.md#frag-a2ada371), [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`affineSpace`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-123aff76), [`detCocycle`](11-detCocycle.md#frag-c8a37e1a), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

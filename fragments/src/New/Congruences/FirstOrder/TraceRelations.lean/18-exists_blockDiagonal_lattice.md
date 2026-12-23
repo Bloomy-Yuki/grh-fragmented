@@ -37,10 +37,13 @@ content_hash: c08fee916b82
 
 **Depends on:**
 - [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`New.IsTraceNondeg`](../../../../Lib/General/LinearAlgebra/MatrixPolynomials.lean/04-New.IsTraceNondeg-and-1-more.md#frag-b1a96be8) · `src/Lib/General/LinearAlgebra/MatrixPolynomials.lean`
 - [`cyclotomicInv`, `twistRep`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-9ab393c2) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
+- [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 - [`Selmer.IsLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/23-Selmer.IsLatticeIn.md#frag-0bf7ed60) · `src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`
 - [`SummandCoordIndex`, `summandRep`](../../LocalLoss/Basic.lean/16-SummandCoordIndex-and-3-more.md#frag-2c2b71ee) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`blockDiagonalAlgHom`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/03-blockDiagonalAlgHom.md#frag-86086a2d) · `src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`
@@ -78,7 +81,7 @@ lemma exists_blockDiagonal_lattice {ψ : AbsGal D →* PadicAlgCl ℓ} {R : GalR
     ∃ v : AbsGal D →* Matrix n n O, IsLatticeIn R' v ∧ ∀ g : AbsGal D, v g = reindex ϵ ϵ
       (blockDiagonal' fun i : Option (Fin t) ↦ summandRep (twistRep (.id O) ψ' R₀) i g) := by
 ```
-<sub>`frag:312cbc1f` · L426–440 · uses [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.IsTraceNondeg`](../../../../Lib/General/LinearAlgebra/MatrixPolynomials.lean/04-New.IsTraceNondeg-and-1-more.md#frag-b1a96be8), [`cyclotomicInv`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-9ab393c2), [`Selmer.IsLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/23-Selmer.IsLatticeIn.md#frag-0bf7ed60), [`twistRep`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-a6117b26), [`SummandCoordIndex`](../../LocalLoss/Basic.lean/16-SummandCoordIndex-and-3-more.md#frag-2c2b71ee) +1 more</sub>
+<sub>`frag:312cbc1f` · L426–440 · uses [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.IsTraceNondeg`](../../../../Lib/General/LinearAlgebra/MatrixPolynomials.lean/04-New.IsTraceNondeg-and-1-more.md#frag-b1a96be8), [`cyclotomicInv`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-9ab393c2), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -143,7 +146,7 @@ TODO(agent): one line saying what this block is.
   rw [h_map]
   simp [hZ, mul_assoc]
 ```
-<sub>`frag:3f3dddd2` · L442–486 · uses [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`twistRep`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-a6117b26), [`blockDiagonalAlgHom`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/03-blockDiagonalAlgHom.md#frag-86086a2d), [`SummandCoordIndex`](../../LocalLoss/Basic.lean/16-SummandCoordIndex-and-3-more.md#frag-2c2b71ee), [`summandRep`](../../LocalLoss/Basic.lean/16-SummandCoordIndex-and-3-more.md#frag-a5c49a0c), [`HasSemiprimeSpan`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/14-HasSemiprimeSpan.md#frag-97ac6bcc), [`IsLatticeIn.trace_eq`](../../GaloisRepresentations/AttachedRepresentations.lean/12-IsLatticeIn.trace_eq.md#frag-36eb900e), [`cyclotomicInv`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-9ab393c2) +3 more</sub>
+<sub>`frag:3f3dddd2` · L442–486 · uses [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`twistRep`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-a6117b26), [`blockDiagonalAlgHom`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/03-blockDiagonalAlgHom.md#frag-86086a2d), [`SummandCoordIndex`](../../LocalLoss/Basic.lean/16-SummandCoordIndex-and-3-more.md#frag-2c2b71ee), [`summandRep`](../../LocalLoss/Basic.lean/16-SummandCoordIndex-and-3-more.md#frag-a5c49a0c) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,8 @@ content_hash: a747674aae4d
 **Depends on:**
 - [`New.HasQuadSubfield`, `SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-90479670) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`ThetaObject`, `groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`FullLevelStructure`](../../ThetaModuli/ThetaFamilyRigidity.lean/19-FullLevelStructure.md#frag-07368d3f) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
@@ -86,7 +88,7 @@ lemma torsionPoint_comp_eq_zero_iff_mem {d₀ : ℕ} [HasQuadSubfield d₀ E] {V
     (v : D.Index → ResField w.val) :
     e.torsionPoint (σ v) ≫ ψ = 0 ↔ v ∈ C := by
 ```
-<sub>`frag:b004d0e1` · L437–454 · uses [`New.HasQuadSubfield`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-90479670), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`FullLevelStructure`](../../ThetaModuli/ThetaFamilyRigidity.lean/19-FullLevelStructure.md#frag-07368d3f), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +6 more</sub>
+<sub>`frag:b004d0e1` · L437–454 · uses [`New.HasQuadSubfield`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-90479670), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`FullLevelStructure`](../../ThetaModuli/ThetaFamilyRigidity.lean/19-FullLevelStructure.md#frag-07368d3f), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +119,7 @@ TODO(agent): one line saying what this block is.
 
 end HeckeIsogenyTorsion
 ```
-<sub>`frag:8f334477` · L456–466 · uses [`invHeckeIsogeny_mem_GUPlus`](../../HeckeTower/Model.lean/19-invHeckeIsogeny_mem_GUPlus.md#frag-a04a8d1e), [`basicCosetRep_mem_and_residueKer_eq`](../../../Weil/Unramified/HeckeGL.lean/22-basicCosetRep_mem_basicDoubleCoset-and-2-more.md#frag-14adbd93), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`invHeckeIsogeny`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-537e568d), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`invHeckeIsogeny_inv_at_eq_basicCosetRep`](04-invHeckeIsogeny_inv_at_eq_basicCosetRep.md#frag-552531b7)</sub>
+<sub>`frag:8f334477` · L456–466 · uses [`invHeckeIsogeny_mem_GUPlus`](../../HeckeTower/Model.lean/19-invHeckeIsogeny_mem_GUPlus.md#frag-a04a8d1e), [`basicCosetRep_mem_and_residueKer_eq`](../../../Weil/Unramified/HeckeGL.lean/22-basicCosetRep_mem_basicDoubleCoset-and-2-more.md#frag-14adbd93), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`invHeckeIsogeny`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-537e568d), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`invHeckeIsogeny_inv_at_eq_basicCosetRep`](04-invHeckeIsogeny_inv_at_eq_basicCosetRep.md#frag-552531b7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

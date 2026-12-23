@@ -39,6 +39,9 @@ content_hash: 54a409ef5cc8
 **Depends on:**
 - [`Exchange.IsTameFor`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/19-Exchange.IsTameFor.md#frag-30469a25) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543) · `src/New/UpperBound/Objects/Rows.lean`
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`twistedChiMPow`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-69bceada) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`carrierChar`, `DetIndex`, `firstFactorCharExp`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-cd5c1615) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -78,7 +81,7 @@ lemma isTameFor_twistedChiMPow_mul_carrierChar :
   rw [h_weight]
   exact (isTameFor_twistedChiMPow (c := 2) j ϑ).mul (carrierChar_hasWeight j)
 ```
-<sub>`frag:c977d369` · L699–713 · uses [`Exchange.IsTameFor`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/19-Exchange.IsTameFor.md#frag-30469a25), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`twistedChiMPow`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-69bceada), [`carrierChar`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-cd5c1615), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`DetIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-f309a0a9), [`twistedChiMod`](19-twistedChiMod.md#frag-0b95f2d9), [`firstFactorCharExp`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-02961f79) +4 more</sub>
+<sub>`frag:c977d369` · L699–713 · uses [`Exchange.IsTameFor`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/19-Exchange.IsTameFor.md#frag-30469a25), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`twistedChiMPow`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-69bceada), [`carrierChar`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-cd5c1615), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -42,11 +42,11 @@ content_hash: 020fe7050342
 **Source:** [`src/Lib/LocalGL/Green/HallAlgebra.lean` L207–249](../../../../../../src/Lib/LocalGL/Green/HallAlgebra.lean#L207-L249) · **File overview:** [HallAlgebra.lean](README.md)
 
 **Depends on:**
-- [`simClassOf`, `SimClass`](02-SimClass-and-2-more.md#frag-233d4ecc)
+- [`simClassOf`, `Hall`, `SimClass`](02-SimClass-and-2-more.md#frag-233d4ecc)
 - [`simClassOf_eq_iff`](07-simClassOf_eq_iff.md#frag-db3cd63d)
 - [`simClassOf_out`](03-simClassOf_out.md#frag-854df0bb)
 - [`SimClass.dim_mk`](05-SimClass.dim_mk.md#frag-d5fe0df7)
-- [`StableSubspace`](04-StableSubspace-and-3-more.md#frag-3000f6fc)
+- [`StableSubspace`, `StableSubspace.endOnSub`, `StableSubspace.endOnQuot`](04-StableSubspace-and-3-more.md#frag-3000f6fc)
 
 **Used by:**
 - [`isSemisimple_of_moebius_ne_zero`](../CuspidalFunctions.lean/04-isSemisimple_of_moebius_ne_zero.md#frag-41a235d6) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
@@ -208,7 +208,7 @@ lemma Hall.ext (H : ∀ (n : ℕ) (g : End k (Fin n → k)), f (simClassOf g) = 
   rw [← simClassOf_out c]
   exact H c.out.fst c.out.snd
 ```
-<sub>`frag:99ea6f00` · L230–239 · uses [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc), [`simClassOf_out`](03-simClassOf_out.md#frag-854df0bb)</sub>
+<sub>`frag:99ea6f00` · L230–239 · uses [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31), [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc), [`simClassOf_out`](03-simClassOf_out.md#frag-854df0bb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -236,7 +236,7 @@ lemma Hall.mul_apply (c : SimClass k) :
       ∑ᶠ W : StableSubspace c.out.2, f (simClassOf W.endOnSub) * h (simClassOf W.endOnQuot) :=
   rfl
 ```
-<sub>`frag:d0263fda` · L242–249 · uses [`SimClass`](02-SimClass-and-2-more.md#frag-e4ad9800), [`StableSubspace`](04-StableSubspace-and-3-more.md#frag-3000f6fc), [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc)</sub>
+<sub>`frag:d0263fda` · L242–249 · uses [`SimClass`](02-SimClass-and-2-more.md#frag-e4ad9800), [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31), [`StableSubspace`](04-StableSubspace-and-3-more.md#frag-3000f6fc), [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc), [`StableSubspace.endOnSub`](04-StableSubspace-and-3-more.md#frag-f362731e), [`StableSubspace.endOnQuot`](04-StableSubspace-and-3-more.md#frag-238654b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

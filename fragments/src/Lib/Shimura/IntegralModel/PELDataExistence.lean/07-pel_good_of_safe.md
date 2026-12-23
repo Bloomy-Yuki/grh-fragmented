@@ -46,6 +46,9 @@ content_hash: 5ed4028e85e1
 - [`IsSafe`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-86d1b7a2) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`IsGoodAt`](../../ThetaModuli/PELThetaTori.lean/08-IsGoodAt.md#frag-5b7f7773) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`IsSplitPrimeToDisc.exists_place_above_ne`](../../../GaloisRep/Main/QuadraticStep.lean/03-IsSplitPrimeToDisc.exists_place_above_ne.md#frag-46f41d6e) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
+- [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`New.GaloisRep.IsSplitPrimeToDisc.isSplit_and_prime_q`](../../HeckeTower/HeckeData.lean/11-New.GaloisRep.IsSplitPrimeToDisc.isSplit_and_prime_q.md#frag-0cb1f236) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`mapRingHom_algebraMap_eq`](06-mapRingHom_algebraMap_eq.md#frag-deee16c5)
 
 **Used by:**
@@ -122,7 +125,7 @@ TODO(agent): one line saying what this block is.
     exact IsPrime.notMem_of_isCoprime_of_mem h_coprime hb h_star_mem
   · exact h_conj𝔑 P' h_eq h𝔑P
 ```
-<sub>`frag:10bba10b` · L218–249 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`QuadField`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`betaK`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/16-betaK.md#frag-97775e3a), [`mapRingHom_algebraMap_eq`](06-mapRingHom_algebraMap_eq.md#frag-deee16c5)</sub>
+<sub>`frag:10bba10b` · L218–249 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`QuadField`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`IsSplitPrimeToDisc.exists_place_above_ne`](../../../GaloisRep/Main/QuadraticStep.lean/03-IsSplitPrimeToDisc.exists_place_above_ne.md#frag-46f41d6e), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`New.GaloisRep.IsSplitPrimeToDisc.isSplit_and_prime_q`](../../HeckeTower/HeckeData.lean/11-New.GaloisRep.IsSplitPrimeToDisc.isSplit_and_prime_q.md#frag-0cb1f236), [`betaK`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/16-betaK.md#frag-97775e3a), [`mapRingHom_algebraMap_eq`](06-mapRingHom_algebraMap_eq.md#frag-deee16c5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

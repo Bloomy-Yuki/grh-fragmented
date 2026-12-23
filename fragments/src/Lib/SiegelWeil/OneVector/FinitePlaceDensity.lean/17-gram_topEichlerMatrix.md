@@ -40,6 +40,7 @@ content_hash: 8d10aa280a09
 - [`Shape.Form`, `Shape.BesselIndex`, `Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Shape.Form.splitGram`, `Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`topEichlerMatrix`](16-topEichlerMatrix.md#frag-92845f0b)
 - [`star_dotProduct_mulVec_comm`](../../../Adelic/Witt/WittTheorem.lean/03-star_dotProduct_mulVec_comm.md#frag-b2039605) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`besselFrame_top`](../../../Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-ce31e2db) · `src/Lib/Adelic/Witt/WittTheorem.lean`
@@ -67,7 +68,7 @@ lemma gram_topEichlerMatrix {u : 𝔰.BesselIndex → A}
     (hu_last : u (𝔰.besselFrame 𝔰.top) = 0) (e : 𝔰.BesselIndex → A) :
     (topEichlerMatrix T u e)ᴴ * T.splitGram * topEichlerMatrix T u e = T.splitGram := by
 ```
-<sub>`frag:f79e527f` · L330–338 · uses [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`topEichlerMatrix`](16-topEichlerMatrix.md#frag-92845f0b)</sub>
+<sub>`frag:f79e527f` · L330–338 · uses [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`topEichlerMatrix`](16-topEichlerMatrix.md#frag-92845f0b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +109,7 @@ TODO(agent): one line saying what this block is.
   rw [mul_mul_apply, h_row]
   simpa [col] using h_isometry (Pi.single i 1) (Pi.single j 1)
 ```
-<sub>`frag:bbd06b1a` · L340–360 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`star_dotProduct_mulVec_comm`](../../../Adelic/Witt/WittTheorem.lean/03-star_dotProduct_mulVec_comm.md#frag-b2039605), [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`topEichlerMatrix`](16-topEichlerMatrix.md#frag-92845f0b), [`besselFrame_top`](../../../Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-ce31e2db)</sub>
+<sub>`frag:bbd06b1a` · L340–360 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`star_dotProduct_mulVec_comm`](../../../Adelic/Witt/WittTheorem.lean/03-star_dotProduct_mulVec_comm.md#frag-b2039605), [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

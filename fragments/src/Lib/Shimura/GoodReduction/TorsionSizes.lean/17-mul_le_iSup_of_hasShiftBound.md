@@ -37,7 +37,9 @@ content_hash: f799488467cd
 **Source:** [`src/Lib/Shimura/GoodReduction/TorsionSizes.lean` L378–415](../../../../../../src/Lib/Shimura/GoodReduction/TorsionSizes.lean#L378-L415) · **File overview:** [TorsionSizes.lean](README.md)
 
 **Depends on:**
-- [`LatticeForm.sizes`, `torsionPoints`](02-torsionPoints-and-5-more.md#frag-c66c26ef)
+- [`torsionPoints`, `LatticeForm.sizes`](02-torsionPoints-and-5-more.md#frag-a7d03d66)
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`LatticeForm.HasShiftBound`](04-LatticeForm.HasShiftBound.md#frag-e63fb9b8)
 - [`le_iSup_of_mem_sizes`](16-le_iSup_of_mem_sizes.md#frag-1d808af9)
 - [`mul_shift_mem_sizes`](09-mul_shift_mem_sizes.md#frag-76b69db7)
 - [`factorsThrough_mkQ_of_mem_sizes`](08-factorsThrough_mkQ_of_mem_sizes.md#frag-c75d5e16)
@@ -66,7 +68,7 @@ lemma mul_le_iSup_of_hasShiftBound (hφ : φ ∈ B.sizes v) (hψ : ψ ∈ B'.siz
     (h_shift : (B + B').HasShiftBound v (y - x - w) 1) :
     φ x * ψ y ≤ ⨆ z : ↥(torsionPoints L), φ z * ψ (z + w) := by
 ```
-<sub>`frag:d3180382` · L378–385 · uses [`LatticeForm.sizes`](02-torsionPoints-and-5-more.md#frag-c66c26ef), [`torsionPoints`](02-torsionPoints-and-5-more.md#frag-a7d03d66)</sub>
+<sub>`frag:d3180382` · L378–385 · uses [`torsionPoints`](02-torsionPoints-and-5-more.md#frag-a7d03d66), [`LatticeForm.sizes`](02-torsionPoints-and-5-more.md#frag-c66c26ef), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`LatticeForm.HasShiftBound`](04-LatticeForm.HasShiftBound.md#frag-e63fb9b8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

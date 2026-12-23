@@ -36,8 +36,9 @@ content_hash: 76440d2cf458
 **Source:** [`src/Lib/Weil/Construction/VacuumProjections.lean` L288–303](../../../../../../src/Lib/Weil/Construction/VacuumProjections.lean#L288-L303) · **File overview:** [VacuumProjections.lean](README.md)
 
 **Depends on:**
-- [`𝔸`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸`, `FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`𝒮`, `ϱ`, `finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`projOn`, `finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
@@ -69,7 +70,7 @@ TODO(agent): one line saying what this block is.
     (f : 𝒮 V) :
     V.projOn S (V.ϱ y f) = V.ϱ y (V.projOn S f) := by
 ```
-<sub>`frag:02623b52` · L288–291 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa)</sub>
+<sub>`frag:02623b52` · L288–291 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
       stdAddChar, stdForm, mulVec_diagonal, fst_sum, snd_sum, finVec]
   rw [projOn_eq_integral, V.map_projOn _ fun x _ ↦ h_comm x]
 ```
-<sub>`frag:2c267b18` · L293–303 · uses [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`rho_swap`](04-dataInner_finHeisenbergOp-and-4-more.md#frag-c44b459d), [`stdAddChar`](../../../Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801) +4 more</sub>
+<sub>`frag:2c267b18` · L293–303 · uses [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

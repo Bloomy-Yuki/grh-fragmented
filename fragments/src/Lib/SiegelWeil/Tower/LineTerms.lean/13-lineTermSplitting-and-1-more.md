@@ -37,8 +37,10 @@ content_hash: bfb7526f85d9
 
 **Depends on:**
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`LineIndex`](07-LineIndex-and-1-more.md#frag-521ed842)
 - [`planeSplitting`](08-planeSplitting.md#frag-1e39848e)
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`planeModel`](09-planeModel.md#frag-a2a1fad5)
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`blockGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/21-blockGL.md#frag-51bb7796) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -68,7 +70,7 @@ TODO(agent): one line saying what this block is.
 noncomputable def lineTermSplitting (β : Bool) : (W'.hom V').Splitting (W.hom V) (LineIndex n r) :=
   (planeSplitting A X).comp (planeModel W V β)
 ```
-<sub>`frag:f4321768` · L296–298 · uses [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`LineIndex`](07-LineIndex-and-1-more.md#frag-521ed842), [`planeSplitting`](08-planeSplitting.md#frag-1e39848e), [`planeModel`](09-planeModel.md#frag-a2a1fad5)</sub>
+<sub>`frag:f4321768` · L296–298 · uses [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`LineIndex`](07-LineIndex-and-1-more.md#frag-521ed842), [`planeSplitting`](08-planeSplitting.md#frag-1e39848e), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`planeModel`](09-planeModel.md#frag-a2a1fad5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +95,7 @@ the frame of `lineTermSplitting` is adapted (`isAdapted_lineTermSplitting`). -/
 noncomputable def lineTermBasis : GL (LineIndex n r) (𝔸 E) :=
   blockGL (blockGL (kroneckerGL 1 (transposeGL (blockGL (star W.x, 1))), adaptedHomBasis Unit V), 1)
 ```
-<sub>`frag:1865a3e2` · L301–305 · uses [`LineIndex`](07-LineIndex-and-1-more.md#frag-521ed842), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`blockGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/21-blockGL.md#frag-51bb7796), [`New.kroneckerGL`](../../../Weil/DualPair/Kronecker.lean/02-New.kroneckerGL.md#frag-d00f61e5), [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`adaptedHomBasis`](../../../Weil/MixedModel/AdaptedSplitting.lean/06-adaptedHomBasis.md#frag-a1e6e3fa)</sub>
+<sub>`frag:1865a3e2` · L301–305 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`LineIndex`](07-LineIndex-and-1-more.md#frag-521ed842), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`blockGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/21-blockGL.md#frag-51bb7796), [`New.kroneckerGL`](../../../Weil/DualPair/Kronecker.lean/02-New.kroneckerGL.md#frag-d00f61e5), [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`adaptedHomBasis`](../../../Weil/MixedModel/AdaptedSplitting.lean/06-adaptedHomBasis.md#frag-a1e6e3fa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -45,6 +45,7 @@ content_hash: ff7820ec37b3
 - [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`HCParam.rootCone`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0fc7589d) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`New.HCParam.dsCoeffSmooth`](../../FlenstedJensen/CasimirEigenfunction.lean/31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`exists_apply_conj_eq`](19-exists_apply_conj_eq.md#frag-0b25e10c)
 - [`torusEval_rootProd_noncompact_comp`](../WeylCharacterFormula.lean/23-torusEval_rootProd_noncompact_comp.md#frag-2ac1ef50) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
@@ -87,7 +88,7 @@ lemma New.Orbital.exists_classFun_orbital_integral [Nonempty n]
       (∀ γ : n → ℤ, ν γ = l.lowestKType → m γ = 1) ∧
       ∀ γ : n → ℤ, m γ ≠ 0 → ν γ - l.lowestKType ∈ l.rootCone := by
 ```
-<sub>`frag:8d8645e6` · L848–867 · uses [`HasLargeGap`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`New.Orbital.IsStraightening`](23-New.Orbital.IsStraightening-and-1-more.md#frag-a2f261e6), [`New.Orbital.IsWeylFamily`](15-New.Orbital.IsWeylFamily.md#frag-208895e4), [`New.Orbital.virtualChar`](23-New.Orbital.IsStraightening-and-1-more.md#frag-e8729bef), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758), [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189), [`formalDegree`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e) +5 more</sub>
+<sub>`frag:8d8645e6` · L848–867 · uses [`HasLargeGap`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`New.Orbital.IsStraightening`](23-New.Orbital.IsStraightening-and-1-more.md#frag-a2f261e6), [`New.Orbital.IsWeylFamily`](15-New.Orbital.IsWeylFamily.md#frag-208895e4), [`New.Orbital.virtualChar`](23-New.Orbital.IsStraightening-and-1-more.md#frag-e8729bef), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758), [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189), [`formalDegree`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

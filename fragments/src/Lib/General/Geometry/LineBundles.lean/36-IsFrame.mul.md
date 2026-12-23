@@ -37,6 +37,7 @@ content_hash: 6a1843ec8e05
 
 **Depends on:**
 - [`IsFrame`, `mul`](07-PointFn.pull-and-8-more.md#frag-9d63ea3f)
+- [`LineBundle`](06-LineBundle.md#frag-b1f0541f)
 - [`PointFn`, `LandsIn`](02-specMap-and-2-more.md#frag-53689701)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -55,7 +56,7 @@ TODO(agent): one line saying what this block is.
 lemma IsFrame.mul (hu : L.IsFrame u) {v : κ → PointFn X} (hv : M.IsFrame v) :
     (L.mul M).IsFrame fun i : ι × κ ↦ u i.1 * v i.2 := by
 ```
-<sub>`frag:ac354216` · L878–880 · uses [`IsFrame`](07-PointFn.pull-and-8-more.md#frag-9d63ea3f), [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`mul`](07-PointFn.pull-and-8-more.md#frag-1e13489c)</sub>
+<sub>`frag:ac354216` · L878–880 · uses [`IsFrame`](07-PointFn.pull-and-8-more.md#frag-9d63ea3f), [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`mul`](07-PointFn.pull-and-8-more.md#frag-1e13489c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -85,7 +86,7 @@ TODO(agent): one line saying what this block is.
     obtain ⟨ha, hb⟩ : LandsIn t (L.opens a) ∧ LandsIn t (M.opens b) := by simpa using hi
     exact (u_unit a A t ha).mul (v_unit b A t hb)
 ```
-<sub>`frag:d65e5dfe` · L882–891 · uses [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca)</sub>
+<sub>`frag:d65e5dfe` · L882–891 · uses [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca), [`LineBundle`](06-LineBundle.md#frag-b1f0541f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

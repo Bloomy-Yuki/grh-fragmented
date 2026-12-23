@@ -37,15 +37,22 @@ content_hash: 19f4d1e639c6
 
 **Depends on:**
 - [`FrobGroup`, `FrobGroup.inr`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
 - [`frobE_ne_zero`](05-frobE_ne_zero.md#frag-c7cfbdad)
+- [`zTau_mul_E_dvd_smul_sub`](11-zTau_mul_E_dvd_smul_sub.md#frag-84f0fc7f)
 - [`instance : MulSemiringAction k.galMonoid BdR`, `instance : SMulDistribClass k.galMonoid Ainf BdR`](14-instance-MulSemiringAction-k.galMonoid-BdR-and-1-more.md#frag-7cc3633b)
+- [`smul_phiInvToBdR`, `galMonoid_smul_mem_hodgeFil`](15-smul_phiInvToBdR-and-2-more.md#frag-b2e6720c)
 - [`smul_sub_mem_hodgeFil_of_valueField`](25-smul_sub_mem_hodgeFil_of_valueField.md#frag-eb2d9fbb)
 - [`Hom.wittMap_smul`](../Modules.lean/16-Hom.wittMap_smul-and-2-more.md#frag-f8f288dd) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`mem_letterPart_iff_mulZeta`](../Modules.lean/20-mem_letterPart_iff_mulZeta-and-2-more.md#frag-20e36447) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`gal_smul_letterProj`](../Modules.lean/22-gal_smul_letterProj.md#frag-59350947) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`gal_smul_mem_letterPart`](../Modules.lean/26-gal_smul_mem_letterPart-and-3-more.md#frag-abf50c9c) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`form_gal_smul`](../Modules.lean/34-form_gal_smul.md#frag-b8271dca) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Pairing.IsSafeMoveFst`, `Pairing.IsSafeMoveSnd`](../../../../New/Congruences/Lifting/CupProductBound.lean/07-Pairing.wittPairing-and-3-more.md#frag-9a75ab57) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`Pairing.phi_smul_sub_mem_smallPart`](../../../../New/Congruences/Lifting/CupProductBound.lean/15-Pairing.phi_smul_sub_mem_smallPart.md#frag-b5e41f07) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`Pairing.nsmul_modPairing_eq_coboundary`](../../../../New/Congruences/Lifting/CupProductBound.lean/16-Pairing.nsmul_modPairing_eq_coboundary.md#frag-2a1e59da) · `src/New/Congruences/Lifting/CupProductBound.lean`
@@ -60,7 +67,8 @@ content_hash: 19f4d1e639c6
 - [`exists_smul_frobE_eq_mul_and_zTau_mul_eq`](../../../../New/Congruences/Lifting/ExponentLattices.lean/09-exists_smul_frobE_eq_mul_and_zTau_mul_eq.md#frag-30a0f4fb) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`exists_frobE_dvd_smul_sum_sub_sum`](../../../../New/Congruences/Lifting/ExponentLattices.lean/12-exists_frobE_dvd_smul_sum_sub_sum.md#frag-f38a3ca4) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`valueAt_def`](../../../../New/Congruences/Lifting/ExponentLattices.lean/15-valueAt_def-and-5-more.md#frag-125776a7) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`galMonoid_smul_frobE_dvd_frobE`](../../../../New/Congruences/Lifting/ExponentLattices.lean/20-galMonoid_smul_mem_kisinAinf-and-1-more.md#frag-ee725f1c) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`galMonoid_smul_mem_kisinAinf`, `galMonoid_smul_frobE_dvd_frobE`](../../../../New/Congruences/Lifting/ExponentLattices.lean/20-galMonoid_smul_mem_kisinAinf-and-1-more.md#frag-78821af9) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`galMonoid_smul_mem_kisinLocAinf`](../../../../New/Congruences/Lifting/ExponentLattices.lean/21-galMonoid_smul_mem_kisinLocAinf.md#frag-c4b2053f) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`valueAt_smul_sub`](../../../../New/Congruences/Lifting/ExponentLattices.lean/33-valueAt_smul_sub.md#frag-c67b9658) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`smul_sub_mem_withOrders`](../../../../New/Congruences/Lifting/ExponentLattices.lean/34-smul_sub_mem_withOrders.md#frag-4f44d5d4) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`galMonoid_smul_eq_toGp_smul`](../../../../New/Congruences/Lifting/ExponentLattices.lean/35-galMonoid_smul_eq_toGp_smul.md#frag-34563b1a) · `src/New/Congruences/Lifting/ExponentLattices.lean`
@@ -90,7 +98,6 @@ content_hash: 19f4d1e639c6
 - [`exists_isOperatorOfCost_mem_hodgeFil_succ`](../../../../New/Congruences/Lifting/SidePoints.lean/33-exists_isOperatorOfCost_mem_hodgeFil_succ.md#frag-b9f6fd75) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`zTauUnit_inv_smul_sub_mem_kerWithOrders`](../../../../New/Congruences/Lifting/SidePoints.lean/36-zTauUnit_inv_smul_sub_mem_kerWithOrders-and-1-more.md#frag-f4a6897a) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`zTau_dvd_phi_pow_smul`, `not_frobE_dvd_zTau`](10-smul_phi_pow_comm-and-3-more.md#frag-8ef44e6c)
-- [`zTau_mul_E_dvd_smul_sub`](11-zTau_mul_E_dvd_smul_sub.md#frag-84f0fc7f)
 - [`zTauUnit_smul`](../Modules.lean/28-zTauUnit_smul-and-1-more.md#frag-4e7f38c7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`mem_liftIdeal_zero_of_mem_liftIdeal_one_letterFrob`](../../../../New/Congruences/Lifting/CupProductBound.lean/36-mem_liftIdeal_zero_of_mem_liftIdeal_one_letterFrob.md#frag-3ff9afb1) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`p_pow_mul_z_pow_pred_mem_liftIdeal`](../../../../New/Congruences/Lifting/CupProductBound.lean/38-p_pow_mul_z_pow_pred_mem_liftIdeal.md#frag-316ece65) · `src/New/Congruences/Lifting/CupProductBound.lean`
@@ -117,7 +124,7 @@ TODO(agent): one line saying what this block is.
 Kummer chart. -/
 def galMonoid : Submonoid (FrobGroup Γ) := MonoidHom.mrange (inr.comp k.subgroup.subtype)
 ```
-<sub>`frag:5e6724ad` · L50–54 · uses [`FrobGroup`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3), [`FrobGroup.inr`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fda255ae)</sub>
+<sub>`frag:5e6724ad` · L50–54 · uses [`FrobGroup`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`FrobGroup.inr`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fda255ae), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -139,7 +146,7 @@ TODO(agent): one line saying what this block is.
 /-- The element δ = zτ of A_inf, where z is the coordinate of the Kummer chart. -/
 def zTau : Ainf := tau * k.z
 ```
-<sub>`frag:466f4ff3` · L57–58 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492)</sub>
+<sub>`frag:466f4ff3` · L57–58 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -51,6 +51,7 @@ content_hash: 6c456ec9e671
 - [`measurePreserving_conj_bessel`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/05-measurePreserving_conj_bessel.md#frag-9c687384) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
 - [`mem_besselU`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-aff91f5c) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`besselS_le_normalizer_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/48-besselS_le_normalizer_besselU.md#frag-b2d0df2d) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
+- [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`New.IsBesselFunction.integral_mul_conj_eq`](03-New.IsBesselFunction.integral_mul_conj_eq.md#frag-8fbd8fc8)
@@ -114,7 +115,7 @@ TODO(agent): one line saying what this block is.
   -- Equivariance: `s * (u * y) = (s * u * s⁻¹) * (s * y)`.
   simp [Subgroup.smul_def, ← mul_assoc]
 ```
-<sub>`frag:b6fe0687` · L55–70 · uses [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`Shape.Form.besselS`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/43-Shape.Form.besselH-and-1-more.md#frag-6c3f0a52), [`_root_.New.mem_partialUnitriangularGroup_of_mem_floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/20-partialUnitriangularGroup_inf_floorGroup_last-and-1-more.md#frag-0e36f5a0), [`toBesselH_mem`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/03-toBesselH_mem.md#frag-07072f5c), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`New.identDistrib_orbitMeasure_comp`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/26-New.identDistrib_orbitMeasure_comp.md#frag-c822b257), [`measurePreserving_conj_bessel`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/05-measurePreserving_conj_bessel.md#frag-9c687384) +2 more</sub>
+<sub>`frag:b6fe0687` · L55–70 · uses [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`Shape.Form.besselS`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/43-Shape.Form.besselH-and-1-more.md#frag-6c3f0a52), [`_root_.New.mem_partialUnitriangularGroup_of_mem_floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/20-partialUnitriangularGroup_inf_floorGroup_last-and-1-more.md#frag-0e36f5a0), [`toBesselH_mem`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/03-toBesselH_mem.md#frag-07072f5c), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`New.identDistrib_orbitMeasure_comp`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/26-New.identDistrib_orbitMeasure_comp.md#frag-c822b257), [`measurePreserving_conj_bessel`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/05-measurePreserving_conj_bessel.md#frag-9c687384) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

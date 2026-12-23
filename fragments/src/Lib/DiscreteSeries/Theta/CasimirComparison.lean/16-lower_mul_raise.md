@@ -37,6 +37,7 @@ content_hash: 0b677112962f
 
 **Depends on:**
 - [`lower`, `raise`](15-centre-and-4-more.md#frag-74f6e16b)
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 
 **Used by:**
 - [`swap_oscRows_E_sub_centre`](21-swap_oscRows_E_sub_centre.md#frag-d0aebecf)
@@ -62,7 +63,7 @@ theorem lower_mul_raise (r r' : R) (c c' : C) : T.lower r c * T.raise r' c' =
   refine LinearMap.ext fun P ↦ ?_
   split_ifs with h <;> simp_all [lowerOp_raiseOp]
 ```
-<sub>`frag:3ff9c966` · L329–336 · uses [`lower`](15-centre-and-4-more.md#frag-74f6e16b), [`raise`](15-centre-and-4-more.md#frag-1ac97ba7)</sub>
+<sub>`frag:3ff9c966` · L329–336 · uses [`lower`](15-centre-and-4-more.md#frag-74f6e16b), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`raise`](15-centre-and-4-more.md#frag-1ac97ba7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

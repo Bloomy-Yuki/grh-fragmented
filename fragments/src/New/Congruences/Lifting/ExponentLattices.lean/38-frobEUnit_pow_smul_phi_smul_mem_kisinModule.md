@@ -38,8 +38,12 @@ content_hash: 681e63453c39
 
 **Depends on:**
 - [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`kisinModule`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-ae7954d1) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`frobEUnit`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-c6fd02d0) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`jumpBound`](../../../../Lib/PadicHodge/Kisin/Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`FrobGroup.φ`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`frame_theorem`](../../../../Lib/PadicHodge/Kisin/FrameTheorem.lean/34-frame_theorem.md#frag-36234c5b) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
@@ -66,7 +70,7 @@ lemma frobEUnit_pow_smul_phi_smul_mem_kisinModule {x : L.Ambient} (hx : x ∈ L.
     k.frobEUnit 0 ^ L.jumpBound • φ • x ∈ L.kisinModule :=
   L.frame_theorem.frobEUnit_pow_smul_phi_smul_mem_kisinModule x hx
 ```
-<sub>`frag:518d8ca5` · L739–746 · uses [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`kisinModule`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-ae7954d1), [`frobEUnit`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-c6fd02d0), [`jumpBound`](../../../../Lib/PadicHodge/Kisin/Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a), [`FrobGroup.φ`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`frame_theorem`](../../../../Lib/PadicHodge/Kisin/FrameTheorem.lean/34-frame_theorem.md#frag-36234c5b)</sub>
+<sub>`frag:518d8ca5` · L739–746 · uses [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`kisinModule`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-ae7954d1), [`frobEUnit`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-c6fd02d0), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`jumpBound`](../../../../Lib/PadicHodge/Kisin/Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

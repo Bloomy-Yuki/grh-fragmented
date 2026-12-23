@@ -37,6 +37,7 @@ content_hash: 0b4f1c5f76e6
 
 **Depends on:**
 - [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -66,7 +67,7 @@ def AvoidsScalarCosets (S : Filling E 𝔰) (Ω : Set S.ResidueGL) : Prop :=
   ∀ (ζ : E) (h_int : (ζ : 𝔸f E) ∈ Ô E), ζ * star ζ = 1 → ζ ≠ 1 →
     ∀ s ∈ Ω, ¬S.InScalarCoset ⟨ζ, h_int⟩ s
 ```
-<sub>`frag:e75859df` · L363–367 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`InScalarCoset`](../Climbing.lean/17-IsOpenElement-and-1-more.md#frag-1c07ff36)</sub>
+<sub>`frag:e75859df` · L363–367 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`InScalarCoset`](../Climbing.lean/17-IsOpenElement-and-1-more.md#frag-1c07ff36)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

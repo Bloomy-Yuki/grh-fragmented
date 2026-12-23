@@ -38,6 +38,9 @@ content_hash: 0eebba598bc3
 
 **Depends on:**
 - [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasCellRank`](../Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`NormOnePairOccursFrom`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304) · `src/New/Spanning/Unfolding/Terms.lean`
@@ -47,6 +50,7 @@ content_hash: 0eebba598bc3
 - [`CharsAgree.leadingMinor_ne_zero`](59-CharsAgree.leadingMinor_ne_zero.md#frag-b680f3bb)
 
 **Used by:**
+- [`hasCellRank_cellRank_of_mem`](../../RemainingTerms/Size.lean/23-hasCellRank_cellRank_of_mem.md#frag-ab6cecda) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [`CharsAgree.linkedX₀_eq_top`](../TermStructure.lean/27-CharsAgree.linkedX0_eq_top-and-3-more.md#frag-a2ccb03c) · `src/New/Spanning/Unfolding/TermStructure.lean`
 - [`CharsAgree.hasCellRank_of_add_finrank_eq`](../TermStructure.lean/47-CharsAgree.hasCellRank_of_add_finrank_eq.md#frag-95144742) · `src/New/Spanning/Unfolding/TermStructure.lean`
 <!-- /frag:links -->
@@ -68,7 +72,7 @@ products `h(f_a, γ f_b)` is nonzero; and `j ≤ ϱ`. -/
 lemma CharsAgree.exists_hasCellRank (h_agree : S.CharsAgree γ) (h_disc : S.termDisc γ = 0) :
     ∃ j : Fin (𝔰.ϱ + 2), S.HasCellRank j γ := by
 ```
-<sub>`frag:64a81d8f` · L1358–1364 · uses [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`HasCellRank`](../Terms.lean/03-HasCellRank.md#frag-b1216ab4)</sub>
+<sub>`frag:64a81d8f` · L1358–1364 · uses [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`HasCellRank`](../Terms.lean/03-HasCellRank.md#frag-b1216ab4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +108,7 @@ end New.Filling
 
 end
 ```
-<sub>`frag:2cadd034` · L1366–1381 · uses [`NormOnePairOccursFrom`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304), [`termDisc_eq_zero_iff_exists`](../Link.lean/52-termDisc_eq_zero_iff_exists.md#frag-f97a065d), [`frameImage_mulVec_eq_zero_iff`](../Link.lean/53-frameImage_mulVec_eq_zero_iff.md#frag-b388d07a), [`CharsAgree.exists_coords_ne_zero_of_common_vector`](58-CharsAgree.exists_coords_ne_zero_of_common_vector.md#frag-95a9ae49), [`CharsAgree.leadingMinor_ne_zero`](59-CharsAgree.leadingMinor_ne_zero.md#frag-b680f3bb)</sub>
+<sub>`frag:2cadd034` · L1366–1381 · uses [`NormOnePairOccursFrom`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`termDisc_eq_zero_iff_exists`](../Link.lean/52-termDisc_eq_zero_iff_exists.md#frag-f97a065d), [`frameImage_mulVec_eq_zero_iff`](../Link.lean/53-frameImage_mulVec_eq_zero_iff.md#frag-b388d07a), [`CharsAgree.exists_coords_ne_zero_of_common_vector`](58-CharsAgree.exists_coords_ne_zero_of_common_vector.md#frag-95a9ae49), [`CharsAgree.leadingMinor_ne_zero`](59-CharsAgree.leadingMinor_ne_zero.md#frag-b680f3bb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

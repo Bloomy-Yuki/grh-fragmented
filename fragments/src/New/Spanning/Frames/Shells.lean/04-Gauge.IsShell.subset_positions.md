@@ -38,12 +38,16 @@ content_hash: c6dc0b714878
 
 **Depends on:**
 - [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Gauge.IsShell`](03-Gauge.IsShell.md#frag-9c2f9fa5)
 - [`Gauge.positionsOfSize`](../Correlations.lean/08-Gauge.positionsOfSize.md#frag-a700db50) · `src/New/Spanning/Frames/Correlations.lean`
 
 **Used by:**
 - [`Gauge.IsShell.setLIntegral_formMajorant_le`](07-Gauge.IsShell.setLIntegral_formMajorant_le.md#frag-ba53bb25)
+- [`Gauge.lintegral_le_of_shells`](09-Gauge.lintegral_le_of_shells.md#frag-36e9da35)
 <!-- /frag:links -->
 
 <a id="frag-7e48eae9"></a>
@@ -65,7 +69,7 @@ lemma Gauge.IsShell.subset_positions {Γ : Gauge F} {j : ℕ} {p q : ℕ → Aˣ
   simp only [Gauge.positionsOfSize] at h_close
   exact h_close.1
 ```
-<sub>`frag:7e48eae9` · L72–80 · uses [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Gauge.IsShell`](03-Gauge.IsShell.md#frag-9c2f9fa5), [`Gauge.positionsOfSize`](../Correlations.lean/08-Gauge.positionsOfSize.md#frag-a700db50)</sub>
+<sub>`frag:7e48eae9` · L72–80 · uses [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Gauge.IsShell`](03-Gauge.IsShell.md#frag-9c2f9fa5), [`Gauge.positionsOfSize`](../Correlations.lean/08-Gauge.positionsOfSize.md#frag-a700db50)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

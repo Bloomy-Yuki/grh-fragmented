@@ -40,6 +40,7 @@ content_hash: 5be7cc0996bb
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`translatedBlockFn`](46-translatedBlockFn.md#frag-3cf9fc98)
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`levelGroup`](../../../UpperBound/Objects/AuxiliaryPair.lean/10-levelGroup.md#frag-3a7ec2bd) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`leftMul`](38-leftMul.md#frag-ca7dbe2d)
@@ -85,7 +86,7 @@ lemma exists_leftMul_eq_of_translatedBlockFn_ne_zero {A : Gf E r} {x : n × r �
     ∃ h : O.levelGroup, idem O.places • x = idem O.places • leftMul E r n h
       (matrixToVec (inclMatrix (𝔸f E) O.incl * ((A⁻¹ : Gf E r) : Matrix r r (𝔸f E)))) := by
 ```
-<sub>`frag:ea47c3ef` · L915–922 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`translatedBlockFn`](46-translatedBlockFn.md#frag-3cf9fc98), [`levelGroup`](../../../UpperBound/Objects/AuxiliaryPair.lean/10-levelGroup.md#frag-3a7ec2bd), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`leftMul`](38-leftMul.md#frag-ca7dbe2d), [`matrixToVec`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
+<sub>`frag:ea47c3ef` · L915–922 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`translatedBlockFn`](46-translatedBlockFn.md#frag-3cf9fc98), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`levelGroup`](../../../UpperBound/Objects/AuxiliaryPair.lean/10-levelGroup.md#frag-3a7ec2bd), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`leftMul`](38-leftMul.md#frag-ca7dbe2d), [`matrixToVec`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -150,7 +151,7 @@ TODO(agent): one line saying what this block is.
   rw [matrixAt_leftMul, matrixAt_inclMatrix_mul, ← Matrix.mul_assoc, h_comp,
     completeColumns_mul_inclMatrix, map_inv, Matrix.mul_assoc, Units.mul_inv, Matrix.mul_one]
 ```
-<sub>`frag:d48a33dc` · L924–968 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`matrixToVec`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`vecToMatrix`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`integralBox`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-657d618a), [`residueDatum_of_notMem`](52-exists_eq_map_of_mem_integralBox-and-1-more.md#frag-5bbc162a), [`residueBlockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/11-residueBlockDatum.md#frag-6adfb468), [`LocInt`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`matrixAt`](36-matrixAt.md#frag-6b1fbfe1) +20 more</sub>
+<sub>`frag:d48a33dc` · L924–968 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`matrixToVec`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`vecToMatrix`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`integralBox`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-657d618a), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`residueDatum_of_notMem`](52-exists_eq_map_of_mem_integralBox-and-1-more.md#frag-5bbc162a), [`residueBlockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/11-residueBlockDatum.md#frag-6adfb468), [`LocInt`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8) +21 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

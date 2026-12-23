@@ -38,20 +38,24 @@ content_hash: 0d800ad8b684
 
 **Depends on:**
 - [`PlaceData.IsCut`, `frameCorrelation`](../Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-e97cb293) · `src/New/Spanning/Frames/Densities.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`, `Shape.n`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
 - [`floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`IsNear`, `FreeIndex`, `floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658) · `src/New/Spanning/Frames/Levels.lean`
 - [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`partialCorrelation`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-530ae8c5) · `src/New/Spanning/Frames/Correlations.lean`
 - [`weylRatio`](../Lengths.lean/03-weylRatio.md#frag-7fab4a02) · `src/New/Spanning/Frames/Lengths.lean`
 - [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`floorModulus`](../Levels.lean/07-floorModulus-and-2-more.md#frag-5c3d19c5) · `src/New/Spanning/Frames/Levels.lean`
 - [`floorsConst`](../Depth.lean/13-floorsConst.md#frag-f2433de7) · `src/New/Spanning/Frames/Depth.lean`
 - [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d) · `src/New/Spanning/Frames/Correlations.lean`
 - [`Gauge.isPairingKernel_frameCorrelation`](../Densities.lean/16-Gauge.isPairingKernel_frameCorrelation.md#frag-d7e5a88b) · `src/New/Spanning/Frames/Densities.lean`
 - [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`simpleRootSum_weylRatio_conj`](../QuadricPlancherel.lean/09-simpleRootSum_weylRatio_conj.md#frag-2d090e4e) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
-- [`Shape.n`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`exists_hasMatrixSize_of_isNear`](../Depth.lean/29-exists_hasMatrixSize_of_isNear.md#frag-2e1f8fe0) · `src/New/Spanning/Frames/Depth.lean`
 - [`head_entries_mem_ofSize`](../TwoGauges.lean/09-head_entries_mem_ofSize.md#frag-6f00b9e0) · `src/New/Spanning/Frames/TwoGauges.lean`
 - [`CongrBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b) · `src/New/Spanning/Frames/Lengths.lean`
@@ -96,7 +100,7 @@ lemma Gauge.lintegral_heisenbergMeasure_le_of_heads (hk : F.IsCut W) {i : ℕ} (
         ∫⁻ σ : T.G, ‖F.partialCorrelation (i + 1 + 1) (frameCorrelation W (weylRatio (i + 1) p q))
           (σ * g) (σ * y)‖ₑ ^ 2 ∂F.floorMeasure (i + 1)) := by
 ```
-<sub>`frag:f9788bc5` · L637–656 · uses [`PlaceData.IsCut`](../Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-e97cb293), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9), [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221), [`partialCorrelation`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-530ae8c5), [`frameCorrelation`](../Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-644edf7a), [`weylRatio`](../Lengths.lean/03-weylRatio.md#frag-7fab4a02) +5 more</sub>
+<sub>`frag:f9788bc5` · L637–656 · uses [`PlaceData.IsCut`](../Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-e97cb293), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9), [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -178,7 +182,7 @@ TODO(agent): one line saying what this block is.
   grw [Γ.parseval_heisenbergMeasure_le i (-ξ * p i) (p i)⁻¹ 1 C ker₂ g y h_twist h_supp
     h_centre, h_modulus, pow_le_pow_right₀ Γ.one_le_loss h_exp]
 ```
-<sub>`frag:8d512371` · L658–719 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`weylRatio`](../Lengths.lean/03-weylRatio.md#frag-7fab4a02), [`frameCorrelation`](../Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-644edf7a), [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d), [`Gauge.isPairingKernel_frameCorrelation`](../Densities.lean/16-Gauge.isPairingKernel_frameCorrelation.md#frag-d7e5a88b), [`floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9), [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) +14 more</sub>
+<sub>`frag:8d512371` · L658–719 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`weylRatio`](../Lengths.lean/03-weylRatio.md#frag-7fab4a02), [`frameCorrelation`](../Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-644edf7a), [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Gauge.isPairingKernel_frameCorrelation`](../Densities.lean/16-Gauge.isPairingKernel_frameCorrelation.md#frag-d7e5a88b) +19 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

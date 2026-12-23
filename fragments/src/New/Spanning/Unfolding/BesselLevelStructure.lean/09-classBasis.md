@@ -38,6 +38,7 @@ content_hash: 3069e7a30fad
 **Depends on:**
 - [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`latticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-0b46cfef) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -81,7 +82,7 @@ Its columns form a basis of hΛ₀, where Λ₀ is the lattice spanned by the co
 noncomputable def classBasis (c : S.Classes) : GL 𝔰.BesselIndex (𝔸f E) :=
   (toBesselH 𝔰 (S.N : 𝔸f E) c.out).val * S.latticeBasis
 ```
-<sub>`frag:9f8e2876` · L169–174 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c), [`latticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-0b46cfef)</sub>
+<sub>`frag:9f8e2876` · L169–174 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c), [`latticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-0b46cfef)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

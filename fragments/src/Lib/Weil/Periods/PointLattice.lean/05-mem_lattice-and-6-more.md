@@ -46,6 +46,7 @@ content_hash: 62252bc4006d
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`lattice`, `formFin`](04-lattice-and-1-more.md#frag-35cc3b43)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`gram_mul_of_gram_eq`, `gram_inv_of_gram_eq`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-b3803452) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -83,7 +84,7 @@ variable {V} {x x' g : Gf E ι} {y z : ι → 𝔸f E}
 
 lemma mem_lattice : y ∈ V.lattice x ↔ ∀ i : ι, ((V.xFin * x.val)⁻¹.val *ᵥ y) i ∈ Ô E := Iff.rfl
 ```
-<sub>`frag:8250234a` · L93–95 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43), [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214)</sub>
+<sub>`frag:8250234a` · L93–95 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +108,7 @@ TODO(agent): one line saying what this block is.
 lemma mulVec_mem_lattice : (V.xFin * x.val).val *ᵥ y ∈ V.lattice x ↔ ∀ i : ι, y i ∈ Ô E := by
   rw [mem_lattice, mulVec_mulVec, Units.inv_mul, one_mulVec]
 ```
-<sub>`frag:c3170a05` · L98–101 · uses [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`mem_lattice`](#frag-8250234a)</sub>
+<sub>`frag:c3170a05` · L98–101 · uses [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`mem_lattice`](#frag-8250234a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +132,7 @@ lemma gram_xFin_mul_eq_one (x : Gf E ι) :
     (V.xFin * x.val).valᴴ * V.J.map (algebraMap E (𝔸f E)) * (V.xFin * x.val).val = 1 :=
   gram_mul_of_gram_eq V.gram_xFin x.2
 ```
-<sub>`frag:9327fad9` · L104–107 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`gram_mul_of_gram_eq`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-b3803452), [`gram_xFin`](../Grading.lean/43-gram_xFin.md#frag-ba9c5126)</sub>
+<sub>`frag:9327fad9` · L104–107 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`gram_mul_of_gram_eq`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-b3803452), [`gram_xFin`](../Grading.lean/43-gram_xFin.md#frag-ba9c5126)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -155,7 +156,7 @@ lemma gram_frame_inv (x : Gf E ι) :
     (V.xFin * x.val)⁻¹.valᴴ * (V.xFin * x.val)⁻¹.val = V.J.map (algebraMap E (𝔸f E)) := by
   simpa only [mul_one] using gram_inv_of_gram_eq (gram_xFin_mul_eq_one x)
 ```
-<sub>`frag:4904d2ce` · L110–113 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`gram_inv_of_gram_eq`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-9e132d70), [`gram_xFin_mul_eq_one`](#frag-9327fad9)</sub>
+<sub>`frag:4904d2ce` · L110–113 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`gram_inv_of_gram_eq`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-9e132d70), [`gram_xFin_mul_eq_one`](#frag-9327fad9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -180,7 +181,7 @@ lemma formFin_eq_dotProduct (x : Gf E ι) (y z : ι → 𝔸f E) :
     V.formFin y z = star ((V.xFin * x.val)⁻¹.val *ᵥ y) ⬝ᵥ (V.xFin * x.val)⁻¹.val *ᵥ z := by
   rw [formFin, ← gram_frame_inv x, ← mulVec_mulVec, dotProduct_mulVec, star_mulVec]
 ```
-<sub>`frag:4c74b474` · L116–120 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`formFin`](04-lattice-and-1-more.md#frag-8d986ee6), [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`gram_frame_inv`](#frag-4904d2ce)</sub>
+<sub>`frag:4c74b474` · L116–120 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`formFin`](04-lattice-and-1-more.md#frag-8d986ee6), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`gram_frame_inv`](#frag-4904d2ce)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -203,7 +204,7 @@ TODO(agent): one line saying what this block is.
 lemma star_formFin (y z : ι → 𝔸f E) : star (V.formFin y z) = V.formFin z y := by
   rw [formFin_eq_dotProduct 1, formFin_eq_dotProduct 1, ← star_dotProduct]
 ```
-<sub>`frag:8e8e3908` · L123–125 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`formFin`](04-lattice-and-1-more.md#frag-8d986ee6), [`formFin_eq_dotProduct`](#frag-4c74b474)</sub>
+<sub>`frag:8e8e3908` · L123–125 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`formFin`](04-lattice-and-1-more.md#frag-8d986ee6), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`formFin_eq_dotProduct`](#frag-4c74b474)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -227,7 +228,7 @@ lemma formFin_star_smul (c : 𝔸f E) (y z : ι → 𝔸f E) :
     V.formFin y (star c • z) = V.formFin (c • y) z := by
   simp only [formFin, mulVec_smul, dotProduct_smul, star_smul, smul_dotProduct]
 ```
-<sub>`frag:50dd6eac` · L128–131 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`formFin`](04-lattice-and-1-more.md#frag-8d986ee6)</sub>
+<sub>`frag:50dd6eac` · L128–131 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`formFin`](04-lattice-and-1-more.md#frag-8d986ee6), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

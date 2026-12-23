@@ -65,7 +65,7 @@ lemma mulMoebius_greenCuspidal_lsmul (η : K → ℂ) [Nontrivial V] :
       (((minpoly k z.gen).aroots K).map η).sum *
         Nat.card {e : V ≃ₗ[k] V // ∀ x : V, e (z.gen • x) = z.gen • e x} := by
 ```
-<sub>`frag:c5f22733` · L601–609 · uses [`greenCuspidal`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-63f4668d), [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc)</sub>
+<sub>`frag:c5f22733` · L601–609 · uses [`greenCuspidal`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-63f4668d), [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc), [`mulMoebius`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-7d6b01c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

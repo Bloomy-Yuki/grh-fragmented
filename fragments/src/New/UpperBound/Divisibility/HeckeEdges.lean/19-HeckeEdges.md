@@ -38,6 +38,7 @@ content_hash: d5b3d60f8f8e
 **Depends on:**
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`FinPlace.IsSplit`](../../../../Lib/Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`integralAbove`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
@@ -50,10 +51,15 @@ content_hash: d5b3d60f8f8e
 - [`edgeStep`](13-edgeStep.md#frag-f27a749a)
 - [`latticeGL`](05-latticeGL.md#frag-31436f5f)
 - [`blockScaling`](07-blockScaling.md#frag-6481b863)
+- [`embFin`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`nonempty_heckeEdges`](21-nonempty_heckeEdges.md#frag-069c33a4)
 - [`embFin_rationalPart`](22-embFin_rationalPart.md#frag-933a6b36)
+- [`rationalPart_eq`](23-rationalPart_eq.md#frag-12896e4a)
+- [`localGL_rationalPart_mem_localIntGL`](24-localGL_rationalPart_mem_localIntGL.md#frag-808aba29)
+- [`eq_of_origin_eq_of_mem_parahoric`](25-eq_of_origin_eq_of_mem_parahoric.md#frag-b51f4968)
+- [`heckeSplit_apply_rep`](26-heckeSplit_apply_rep.md#frag-edf7139d)
 - [`isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle`](36-isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle.md#frag-e7c8835c)
 <!-- /frag:links -->
 
@@ -100,7 +106,7 @@ structure HeckeEdges (K : Subgroup (Gf E n)) (hl : l.IsSplit) where
     (rationalPart (x, b)).val⁻¹ = latticeGL numbering l (originBasisChange (x, b)) *
       (blockScaling E numbering p r)⁻¹ * latticeGL numbering l b.out⁻¹
 ```
-<sub>`frag:287c7fd4` · L312–344 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`FinPlace.IsSplit`](../../../../Lib/Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`integralAbove`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60), [`ClassEdges`](18-ClassEdges.md#frag-5d8d5fc9), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +6 more</sub>
+<sub>`frag:287c7fd4` · L312–344 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`FinPlace.IsSplit`](../../../../Lib/Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`integralAbove`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60), [`ClassEdges`](18-ClassEdges.md#frag-5d8d5fc9), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

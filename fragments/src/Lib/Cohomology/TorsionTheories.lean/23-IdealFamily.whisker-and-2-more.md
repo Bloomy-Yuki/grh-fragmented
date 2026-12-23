@@ -41,6 +41,8 @@ content_hash: 573fd6d7e212
 **Depends on:**
 - [`TestOver`](19-InvertsPrime-and-4-more.md#frag-42ca373d)
 - [`IdealFamily`](21-IdealFamily-and-1-more.md#frag-75bdbdb9)
+- [`Comparison`](../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`onePointFunctor`](02-onePointFunctor.md#frag-7a2e18ec)
 - [`map`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
@@ -52,12 +54,17 @@ content_hash: 573fd6d7e212
 - [`exists_move_kernel`](../../PadicComparison/Duality/LineIntegration.lean/09-exists_move_kernel.md#frag-5aa0d187) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`botLocusBaseChange`](../ProperBaseChange/Theorem.lean/30-botLocusBaseChange.md#frag-02a7eb41) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`Theory.isCohomDense_botLocus`](36-Theory.isCohomDense_botLocus.md#frag-86db49e9)
+- [`isFiniteLerayHirsch_principal_open`](../../PadicComparison/Duality/GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-ff996b0c) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`Theory.mulClass_congr_of_eq_on_zeros`](../ProjectiveLine/ChernClass.lean/21-Theory.mulClass_congr_of_eq_on_zeros.md#frag-357fe474) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`exists_etaClass_supported_diagonal`](../ProjectiveLine/ChernClass.lean/49-exists_etaClass_supported_diagonal.md#frag-57ecd493) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`etaAt_swap`](../ProjectiveLine/TiltedLineFormula.lean/18-etaAt_swap.md#frag-01f4732c) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`Theory.isZariskiLocallyTop_ker_toZerosCoeff`](35-Theory.isZariskiLocallyTop_ker_toZerosCoeff.md#frag-6a458d73)
 - [`IdealFamily.constToZeros`](41-IdealFamily.constToZeros.md#frag-c6a3dfbe)
 - [`IdealFamily.constToZeros_zsmul_mk`](42-IdealFamily.constToZeros_zsmul_mk.md#frag-ecf9c4ea)
 - [`IdealFamily.isCohomEquiv_constToZeros`](43-IdealFamily.isCohomEquiv_constToZeros.md#frag-b4143e4a)
+- [`offClosedFibre`](../../PadicComparison/Duality/GoodPairs.lean/10-offClosedFibre-and-1-more.md#frag-61dcf097) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`isFiniteLerayHirsch_offClosedFibre_sup_testUnitLocus_preimage`](../../PadicComparison/Duality/GoodPairs.lean/22-isFiniteLerayHirsch_offClosedFibre_sup_testUnitLocus_preimag.md#frag-3a4da2f2) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
+- [`isFiniteLerayHirsch_standard_etale`](../../PadicComparison/Duality/GoodPairs.lean/23-isFiniteLerayHirsch_standard_etale.md#frag-6d64c1a4) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`zerosEquiv`](../../PadicComparison/Duality/LineIntegration.lean/03-zerosEquiv.md#frag-9f510dae) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`isZariskiLocallyTop_preimage_topLocus_inf_sup`](../../PadicComparison/Duality/LineIntegration.lean/07-isZariskiLocallyTop_preimage_topLocus_inf_sup.md#frag-7e773237) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
@@ -79,7 +86,7 @@ def IdealFamily.whisker (φ : C' ⥤ C) : IdealFamily (φ ⋙ ι) where
   ideal c := I.ideal (φ.obj c)
   map_eq f := I.map_eq (φ.map f)
 ```
-<sub>`frag:314d4a41` · L596–602 · uses [`TestOver`](19-InvertsPrime-and-4-more.md#frag-42ca373d), [`IdealFamily`](21-IdealFamily-and-1-more.md#frag-75bdbdb9)</sub>
+<sub>`frag:314d4a41` · L596–602 · uses [`TestOver`](19-InvertsPrime-and-4-more.md#frag-42ca373d), [`IdealFamily`](21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`Comparison`](../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +111,7 @@ def IdealFamily.botLocus : Subfunctor (onePointFunctor C) where
   obj c := {_x : (onePointFunctor C).obj c | I.ideal c = ⊥}
   map f := by simp_all [← I.map_eq f]
 ```
-<sub>`frag:ace728f3` · L605–609 · uses [`onePointFunctor`](02-onePointFunctor.md#frag-7a2e18ec), [`map`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0)</sub>
+<sub>`frag:ace728f3` · L605–609 · uses [`onePointFunctor`](02-onePointFunctor.md#frag-7a2e18ec), [`Comparison`](../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`IdealFamily`](21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`map`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +136,7 @@ def IdealFamily.topLocus : Subfunctor (onePointFunctor C) where
   obj c := {_x : (onePointFunctor C).obj c | I.ideal c = ⊤}
   map f := by grind [I.map_eq f, Ideal.map_top]
 ```
-<sub>`frag:4556a985` · L612–616 · uses [`onePointFunctor`](02-onePointFunctor.md#frag-7a2e18ec), [`map`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0)</sub>
+<sub>`frag:4556a985` · L612–616 · uses [`onePointFunctor`](02-onePointFunctor.md#frag-7a2e18ec), [`Comparison`](../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`IdealFamily`](21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`map`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

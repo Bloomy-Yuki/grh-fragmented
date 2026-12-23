@@ -41,6 +41,7 @@ content_hash: 4eb8e2256257
 - [`selmerModule`](../SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`selmerModuleMapOfInjective`](03-selmerModuleMapOfInjective.md#frag-19d2c5d9)
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
 - [`range_selmerModuleMapOfInjective`](05-range_selmerModuleMapOfInjective.md#frag-b7412ae5)
@@ -91,7 +92,7 @@ lemma selmerModuleMapOfInjective_injective {f : B →ₗ[O] B'} (hf : Function.I
   apply hf
   rw [← selmerModuleMapOfInjective_apply ρ S L hf z, h_eq, selmerModuleMapOfInjective_apply]
 ```
-<sub>`frag:f6a12894` · L89–95 · uses [`selmerModuleMapOfInjective`](03-selmerModuleMapOfInjective.md#frag-19d2c5d9), [`selmerModuleMapOfInjective_apply`](#frag-c8144873)</sub>
+<sub>`frag:f6a12894` · L89–95 · uses [`selmerModuleMapOfInjective`](03-selmerModuleMapOfInjective.md#frag-19d2c5d9), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`selmerModuleMapOfInjective_apply`](#frag-c8144873)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

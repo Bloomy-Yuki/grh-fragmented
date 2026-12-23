@@ -37,12 +37,14 @@ content_hash: 8b4e490fb7d8
 
 **Depends on:**
 - [`PointFn`](../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701) · `src/Lib/General/Geometry/LineBundles.lean`
-- [`mul`, `pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`mul`, `pull`, `IsFrame`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsPullbackVia`](02-IsPullbackVia.md#frag-9b960a77)
 - [`exists_section_mul`](../../General/Geometry/LineBundles.lean/31-exists_section_mul.md#frag-ff139ff7) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`isSection_val`](04-coordSection_val-and-1-more.md#frag-cf4fa182)
 - [`H0_ext`](05-H0_ext.md#frag-108ec4b9)
+- [`ext_of_dominant`](../../General/Geometry/LineBundles.lean/27-ext_of_dominant.md#frag-c4af13d8) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
 - [`exists_isSectionLift`](09-exists_isSectionLift.md#frag-9a36d89e)
@@ -64,7 +66,7 @@ lemma exists_isPullbackVia (u : κ × ι → PointFn Y.left)
     (hu : (N.mul (L.pull F.left).inv).IsFrame u) :
     ∃ Φ : ↥(L.H0 R) →ₗ[R] ↥(N.H0 R), IsPullbackVia N L F.left Φ u := by
 ```
-<sub>`frag:12eabcc8` · L160–164 · uses [`PointFn`](../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`mul`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c), [`pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`IsPullbackVia`](02-IsPullbackVia.md#frag-9b960a77)</sub>
+<sub>`frag:12eabcc8` · L160–164 · uses [`PointFn`](../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`mul`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`IsPullbackVia`](02-IsPullbackVia.md#frag-9b960a77), [`IsFrame`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-9d63ea3f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ TODO(agent): one line saying what this block is.
     refine H0_ext fun h₁ h₂ ↦ h₁.ext_of_dominant (𝟙 _) h₂ (L.pull F.left) fun a ↦ ?_
     simp +contextual [h_eq _ _ a, mul_add, mul_left_comm]
 ```
-<sub>`frag:46a50127` · L166–175 · uses [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`exists_section_mul`](../../General/Geometry/LineBundles.lean/31-exists_section_mul.md#frag-ff139ff7), [`isSection_val`](04-coordSection_val-and-1-more.md#frag-cf4fa182), [`H0_ext`](05-H0_ext.md#frag-108ec4b9), [`pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357)</sub>
+<sub>`frag:46a50127` · L166–175 · uses [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`exists_section_mul`](../../General/Geometry/LineBundles.lean/31-exists_section_mul.md#frag-ff139ff7), [`isSection_val`](04-coordSection_val-and-1-more.md#frag-cf4fa182), [`H0_ext`](05-H0_ext.md#frag-108ec4b9), [`ext_of_dominant`](../../General/Geometry/LineBundles.lean/27-ext_of_dominant.md#frag-c4af13d8), [`pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

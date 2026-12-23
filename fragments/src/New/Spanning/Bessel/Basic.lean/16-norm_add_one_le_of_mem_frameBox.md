@@ -36,10 +36,11 @@ content_hash: 1e1f22816063
 **Source:** [`src/New/Spanning/Bessel/Basic.lean` L225–265](../../../../../../src/New/Spanning/Bessel/Basic.lean#L225-L265) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
+- [`G₁`, `J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameBox`](04-frameBox.md#frag-2379eef2)
 - [`Shape.BesselIndex`, `Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`coe_inv`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-13e40d92) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`IsHermitianInvolution`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/14-IsHermitianInvolution-and-2-more.md#frag-1992e3b3) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 - [`U.one_le_norm`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/20-U.one_le_norm.md#frag-68018655) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
@@ -68,7 +69,7 @@ theorem norm_add_one_le_of_mem_frameBox (h_box : y ∈ frameBox M) (hM_one : 1 �
     (h_dual : ∀ a : Fin 𝔰.ϱ, ‖toLp 2 fun i : 𝔰.BesselIndex ↦ y⁻¹.val i (eStar a)‖ ≤ M) :
     ‖y.val.val‖ + 1 ≤ 8 * (𝔰.ϱ + 1) * M := by
 ```
-<sub>`frag:3a7ad99e` · L225–230 · uses [`frameBox`](04-frameBox.md#frag-2379eef2), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326)</sub>
+<sub>`frag:3a7ad99e` · L225–230 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameBox`](04-frameBox.md#frag-2379eef2), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +123,7 @@ TODO(agent): one line saying what this block is.
     le_of_mul_le_mul_right h_sq (by linarith)]
   nlinarith
 ```
-<sub>`frag:3cc4ccdf` · L232–265 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`coe_inv`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-13e40d92), [`IsHermitianInvolution`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/14-IsHermitianInvolution-and-2-more.md#frag-1992e3b3), [`U.one_le_norm`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/20-U.one_le_norm.md#frag-68018655), [`Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783), [`frameBox`](04-frameBox.md#frag-2379eef2), [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d) +4 more</sub>
+<sub>`frag:3cc4ccdf` · L232–265 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`coe_inv`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-13e40d92), [`IsHermitianInvolution`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/14-IsHermitianInvolution-and-2-more.md#frag-1992e3b3), [`U.one_le_norm`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/20-U.one_le_norm.md#frag-68018655), [`Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

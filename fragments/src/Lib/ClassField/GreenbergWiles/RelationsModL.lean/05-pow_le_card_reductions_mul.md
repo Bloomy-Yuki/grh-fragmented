@@ -37,9 +37,11 @@ content_hash: 50185b479515
 **Source:** [`src/Lib/ClassField/GreenbergWiles/RelationsModL.lean` L88–155](../../../../../../src/Lib/ClassField/GreenbergWiles/RelationsModL.lean#L88-L155) · **File overview:** [RelationsModL.lean](README.md)
 
 **Depends on:**
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`cocycles`](../Relations.lean/04-cocycles-and-1-more.md#frag-823ec41b) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
+- [`RelationSetting`](../Relations.lean/03-RelationSetting.md#frag-4b97ca99) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
 - [`relations`](../Relations.lean/06-relations.md#frag-68488549) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
 - [`reductions`](03-reductions-and-1-more.md#frag-1f6e0647)
 - [`selmerZ1.finite_unramified_cocycles`](../SelmerLevels.lean/09-selmerZ1.finite_unramified_cocycles.md#frag-4fb280a3) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
@@ -76,7 +78,7 @@ lemma pow_le_card_reductions_mul [Finite M] (ℓ : ℕ) {ι : Type} [Fintype ι]
     Nat.card {a : M // ℓ • a = 0} ^ card ι ≤
       Nat.card (D.reductions ℓ T) * Nat.card (Submodule.torsionBy ℕ (D.cocycles P) ℓ) := by
 ```
-<sub>`frag:571a85d7` · L88–100 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`cocycles`](../Relations.lean/04-cocycles-and-1-more.md#frag-823ec41b), [`relations`](../Relations.lean/06-relations.md#frag-68488549), [`reductions`](03-reductions-and-1-more.md#frag-1f6e0647)</sub>
+<sub>`frag:571a85d7` · L88–100 · uses [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`cocycles`](../Relations.lean/04-cocycles-and-1-more.md#frag-823ec41b), [`RelationSetting`](../Relations.lean/03-RelationSetting.md#frag-4b97ca99), [`relations`](../Relations.lean/06-relations.md#frag-68488549), [`reductions`](03-reductions-and-1-more.md#frag-1f6e0647)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -150,7 +152,7 @@ TODO(agent): one line saying what this block is.
 
 end RelationSetting
 ```
-<sub>`frag:a3f4c341` · L102–155 · uses [`cocycles`](../Relations.lean/04-cocycles-and-1-more.md#frag-823ec41b), [`selmerZ1.finite_unramified_cocycles`](../SelmerLevels.lean/09-selmerZ1.finite_unramified_cocycles.md#frag-4fb280a3), [`QZ`](../../GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`relations`](../Relations.lean/06-relations.md#frag-68488549), [`exists_extend`](../../../General/Groups/ProfiniteCharacters.lean/06-exists_extend-and-1-more.md#frag-50a7e4cb), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`reductions`](03-reductions-and-1-more.md#frag-1f6e0647), [`apply_eq_of_mkQ_eq`](04-apply_eq_of_mkQ_eq.md#frag-1c2de5a3) +2 more</sub>
+<sub>`frag:a3f4c341` · L102–155 · uses [`cocycles`](../Relations.lean/04-cocycles-and-1-more.md#frag-823ec41b), [`RelationSetting`](../Relations.lean/03-RelationSetting.md#frag-4b97ca99), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`selmerZ1.finite_unramified_cocycles`](../SelmerLevels.lean/09-selmerZ1.finite_unramified_cocycles.md#frag-4fb280a3), [`QZ`](../../GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`relations`](../Relations.lean/06-relations.md#frag-68488549), [`exists_extend`](../../../General/Groups/ProfiniteCharacters.lean/06-exists_extend-and-1-more.md#frag-50a7e4cb) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

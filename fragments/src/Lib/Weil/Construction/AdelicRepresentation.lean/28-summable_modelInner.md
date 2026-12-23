@@ -36,11 +36,18 @@ content_hash: 15521ef4c3d6
 **Source:** [`src/Lib/Weil/Construction/AdelicRepresentation.lean` L613–639](../../../../../../src/Lib/Weil/Construction/AdelicRepresentation.lean#L613-L639) · **File overview:** [AdelicRepresentation.lean](README.md)
 
 **Depends on:**
+- [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`vacuumFn`](../WeilData.lean/06-vacuumFn.md#frag-8520e30c) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`vacuumMeasure`](06-weilMultiplier-and-3-more.md#frag-cabd9388)
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`conj_modelInner`](../HeisenbergModel.lean/24-modelInner_apply-and-1-more.md#frag-8dc8d1ef) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`modelInner_heisenbergOp_vacElem`](../HeisenbergModel.lean/26-modelInner_heisenbergOp_vacElem.md#frag-6814432f) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`IsVacuum.wiener_bound`](../WeilOperators.lean/21-IsVacuum.wiener_bound.md#frag-239e8d4d) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`isCovolOneLattice_ratVectors.finite_preimage`](../../../Adelic/Adeles/AdditiveCharacter.lean/25-finite_setOf_toAdele_mem-and-2-more.md#frag-09a542b9) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 
 **Used by:**
@@ -63,7 +70,7 @@ summable. -/
 lemma summable_modelInner (f' f : Model (adelicHeisenberg E s)) :
     Summable fun γ : n → E ↦ modelInner f' (heisenbergOp (V.vecAtPoint γ) f) := by
 ```
-<sub>`frag:28ef4e3e` · L613–616 · uses [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35)</sub>
+<sub>`frag:28ef4e3e` · L613–616 · uses [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad), [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +112,7 @@ TODO(agent): one line saying what this block is.
   rw [← h_fin.cast_ncard_eq] at h_bound
   exact .of_enorm (ne_top_of_le_ne_top (by simp [ENNReal.mul_ne_top]) h_bound)
 ```
-<sub>`frag:06655fee` · L618–639 · uses [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`vacuumFn`](../WeilData.lean/06-vacuumFn.md#frag-8520e30c), [`vacuumMeasure`](06-weilMultiplier-and-3-more.md#frag-cabd9388), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`isCovolOneLattice_ratVectors.finite_preimage`](../../../Adelic/Adeles/AdditiveCharacter.lean/25-finite_setOf_toAdele_mem-and-2-more.md#frag-09a542b9)</sub>
+<sub>`frag:06655fee` · L618–639 · uses [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`vacuumFn`](../WeilData.lean/06-vacuumFn.md#frag-8520e30c), [`vacuumMeasure`](06-weilMultiplier-and-3-more.md#frag-cabd9388), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad), [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae), [`conj_modelInner`](../HeisenbergModel.lean/24-modelInner_apply-and-1-more.md#frag-8dc8d1ef) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

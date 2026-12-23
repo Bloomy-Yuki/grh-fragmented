@@ -41,15 +41,16 @@ content_hash: b7feb9532717
 
 **Depends on:**
 - [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13) · `src/New/Derivatives/Field/ChosenPlaces.lean`
-- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
-- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`goodForms`, `spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9) · `src/New/UpperBound/Objects/Rows.lean`
 - [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
 - [`Data.singleLift`](../../Norms/AdjointThetaLift.lean/10-Data.singleLift.md#frag-24e61d66) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
 - [`New.Selmer.exists_mFoldTwist_selmerLengthLe_inv_ratio_le`](../../../Congruences/FitTwistsExist.lean/16-New.Selmer.exists_mFoldTwist_selmerLengthLe_inv_ratio_le.md#frag-d8863aa8) · `src/New/Congruences/FitTwistsExist.lean`
@@ -60,16 +61,22 @@ content_hash: b7feb9532717
 - [`norm_apply_twist`](../../../Congruences/Selmer/LValueSystems.lean/13-norm_apply_twist.md#frag-48bf9a29) · `src/New/Congruences/Selmer/LValueSystems.lean`
 - [`exists_stickelbergerSystem_β_le_and_norm_eq`](../../../Congruences/Selmer/LValueSystems.lean/14-exists_stickelbergerSystem_-_le_and_norm_eq.md#frag-84827a87) · `src/New/Congruences/Selmer/LValueSystems.lean`
 - [`exists_stickelbergerSystem_ellVal_ratio_le`](../../../Congruences/Selmer/LValueSystems.lean/16-exists_stickelbergerSystem_ellVal_ratio_le.md#frag-211e271d) · `src/New/Congruences/Selmer/LValueSystems.lean`
+- [`exists_mFoldTwist_hasDivisibleSelmerLengthLe`](../../../Congruences/Selmer/TwistingTheorem.lean/12-exists_mFoldTwist_hasDivisibleSelmerLengthLe.md#frag-2b94ecbc) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 - [`CriticalPair.ofReal_lRatioProd`](../../Chain/Moduli.lean/04-CriticalPair.L_inv-and-4-more.md#frag-d3219afa) · `src/New/Determinant/Chain/Moduli.lean`
 - [`CriticalPair.lRatioProd_one_pow`](../../Chain/Moduli.lean/06-CriticalPair.lRatioProd_one_pow.md#frag-2ca30fb0) · `src/New/Determinant/Chain/Moduli.lean`
+- [`HasSmallRatios.heightLe_inv_rpow_mul_prod`](../../Chain/Moduli.lean/14-HasSmallRatios.heightLe_inv_rpow_mul_prod.md#frag-87b1103f) · `src/New/Determinant/Chain/Moduli.lean`
 - [`HasSmallRatios`](11-HasSmallRatios.md#frag-877357c2)
 - [`ratio_eq_algPart_div`](../../../OneLift/HeckeValues/TwistedRatio.lean/08-ratio_eq_algPart_div.md#frag-213f4edc) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
 - [`ratio_eq_integralAlgebraicPart_div`](../../../OneLift/HeckeValues/TwistedRatio.lean/11-ratio_eq_integralAlgebraicPart_div.md#frag-7817d44e) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
 - [`ratio_ne_zero`](../../../OneLift/HeckeValues/TwistedRatio.lean/12-ratio_ne_zero.md#frag-5de40d7c) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
 - [`star_ratio`, `ratio_ne_zero_and_real`](../../../OneLift/HeckeValues/TwistedRatio.lean/13-star_ratio-and-1-more.md#frag-471e60f8) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
 - [`CriticalPair.ratio_lowerPoint`](../../../OneLift/HeckeValues/TwistedRatio.lean/20-CriticalPair.ratio_lowerPoint.md#frag-d72cd528) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
+- [`CriticalPair.lValueProd_eq_mul_prod_ratio_sq`](../../../OneLift/HeckeValues/TwistedRatio.lean/21-CriticalPair.lValueProd_eq_mul_prod_ratio_sq.md#frag-e071c5c4) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
 - [`exists_isTestForm_le_norm_inner_trivialLift`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/19-exists_isTestForm_le_norm_inner_trivialLift.md#frag-f634f924) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`heightLe_inv_ratio`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/20-heightLe_inv_ratio.md#frag-de890c6e) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`heckeValueProd_eq_mul_prod_ratio_sq`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/23-heckeValueProd_eq_mul_prod_ratio_sq.md#frag-a8cd68c4) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`exists_heckeValueProd_eq_mul_prod_ratio`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/24-exists_heckeValueProd_eq_mul_prod_ratio.md#frag-6b1cc860) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`heightLe_inv_heckeValueProd_div`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/25-heightLe_inv_heckeValueProd_div.md#frag-a5da97d2) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`New.Selmer.exists_isMainSummand_mainPair`](../../../Congruences/FitTwistsExist.lean/14-New.Selmer.exists_isMainSummand_mainPair.md#frag-a5faeb38) · `src/New/Congruences/FitTwistsExist.lean`
 - [`isLiftSetting_mainPair`](../../../Congruences/GaloisRepresentations/AttachedRepresentations.lean/04-isLiftSetting_mainPair.md#frag-db15e8d6) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`CriticalPair.IsMainPair`](04-CriticalPair.IsMainPair.md#frag-fbcc8af4)
@@ -114,11 +121,14 @@ content_hash: b7feb9532717
 - [`exists_isTwistMeasure`](../../../Congruences/Selmer/ClassSums.lean/11-exists_isTwistMeasure.md#frag-557ab84b) · `src/New/Congruences/Selmer/ClassSums.lean`
 - [`stickelbergerChar_tameGenerator_ne_one_and_pow_eq_one`](../../../Congruences/Selmer/LValueSystems.lean/06-stickelbergerChar_tameGenerator_ne_one_and_pow_eq_one.md#frag-e9316da2) · `src/New/Congruences/Selmer/LValueSystems.lean`
 - [`ellVal_stickelbergerChar_tameGenerator_sub_one_le`](../../../Congruences/Selmer/LValueSystems.lean/11-ellVal_stickelbergerChar_tameGenerator_sub_one_le.md#frag-0d6dde93) · `src/New/Congruences/Selmer/LValueSystems.lean`
+- [`isRamified_squarePair`](../../AuxiliaryForms/Turns.lean/24-isRamified_squarePair-and-4-more.md#frag-576618fc) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`IsRamifiedRatio`](../../Chain/Moduli.lean/13-IsRamifiedRatio.md#frag-3fe065e2) · `src/New/Determinant/Chain/Moduli.lean`
+- [`isRamified_quotientPair`](../../Chain/Moduli.lean/17-quotientPair_character-and-1-more.md#frag-9d9eea6c) · `src/New/Determinant/Chain/Moduli.lean`
 - [`CriticalPair.isTameFor_mul`, `CriticalPair.isTameFor_mul_inv`](../../Chain/Moduli.lean/22-CriticalPair.isTameFor_mul-and-1-more.md#frag-84d66c52) · `src/New/Determinant/Chain/Moduli.lean`
 - [`CriticalPair.isTameFor_mul_and_lValueProd_eq`](../../Chain/Moduli.lean/24-CriticalPair.isTameFor_mul_and_lValueProd_eq.md#frag-29f72ba2) · `src/New/Determinant/Chain/Moduli.lean`
 - [`CriticalPair.isTameFor_inv_mul_pow`](../../Chain/Moduli.lean/25-CriticalPair.isTameFor_inv_mul_pow.md#frag-c26d790e) · `src/New/Determinant/Chain/Moduli.lean`
 - [`CriticalPair.IsMainPair.isRamified`](05-CriticalPair.IsMainPair.isRamified.md#frag-03aba31e)
+- [`isRamified_lowerPoint_exchangePair`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/22-isRamified_lowerPoint_exchangePair.md#frag-9a6e7cf1) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 <!-- /frag:links -->
 
 <a id="frag-ed86623c"></a>
@@ -140,7 +150,7 @@ noncomputable def CriticalPair.ratio (p : D.CriticalPair) (ϑ : D.TameChar) (s :
 
 end LValueRatio
 ```
-<sub>`frag:ed86623c` · L81–89 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13)</sub>
+<sub>`frag:ed86623c` · L81–89 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -206,7 +216,7 @@ noncomputable abbrev goodLift (ϑ : D.TameChar) (j : ℕ) :
     D.goodForms (D.spaceW j) →ₗ[ℂ] (D.descentPair ϑ j).FormV :=
   D.singleLift ϑ j ∘ₗ (D.goodForms (D.spaceW j)).subtype
 ```
-<sub>`frag:75bbe14a` · L111–119 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`goodForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`Data.singleLift`](../../Norms/AdjointThetaLift.lean/10-Data.singleLift.md#frag-24e61d66)</sub>
+<sub>`frag:75bbe14a` · L111–119 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`goodForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`Data.singleLift`](../../Norms/AdjointThetaLift.lean/10-Data.singleLift.md#frag-24e61d66), [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -231,7 +241,7 @@ the integer `D.piM` of norm `p₀ p₁` of the imaginary quadratic field `K`. -/
 def CriticalPair.IsRamified {D : Data P} (p : D.CriticalPair) : Prop :=
   ∀ w : FinPlace D.E, p.tamePart w ≠ 1 ↔ D.IsChosen w
 ```
-<sub>`frag:5b128f09` · L122–126 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13)</sub>
+<sub>`frag:5b128f09` · L122–126 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

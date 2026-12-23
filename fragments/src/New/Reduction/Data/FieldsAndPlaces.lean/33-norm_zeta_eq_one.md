@@ -39,6 +39,7 @@ $$N_{E/K}(\zeta)=1 .$$
 
 **Depends on:**
 - [`K`](13-K-and-1-more.md#frag-ae0a4037)
+- [`New.Parameters`](02-New.Parameters.md#frag-672c2ade)
 - [`ζ`](21-galOfPlace-and-5-more.md#frag-1ad7130b)
 - [`q₁`](07-q1.md#frag-5634b076)
 - [`isPrimitiveRoot_zeta`](26-isPrimitiveRoot_zeta-and-5-more.md#frag-50336869)
@@ -62,7 +63,7 @@ lemma norm_zeta_eq_one : Algebra.norm P.K (ζ P s) = 1 := by
   have h_le : 18480 ≤ P.q₁ s := Nat.le_of_dvd (NeZero.pos _) (P.dvd_q₀.mul_right _)
   exact isPrimitiveRoot_zeta.norm_eq_one (by omega) (P.irreducible_cyclotomic s)
 ```
-<sub>`frag:2ee51447` · L570–573 · uses [`K`](13-K-and-1-more.md#frag-ae0a4037), [`ζ`](21-galOfPlace-and-5-more.md#frag-1ad7130b), [`q₁`](07-q1.md#frag-5634b076), [`isPrimitiveRoot_zeta`](26-isPrimitiveRoot_zeta-and-5-more.md#frag-50336869), [`irreducible_cyclotomic`](16-irreducible_cyclotomic.md#frag-c1a07eef)</sub>
+<sub>`frag:2ee51447` · L570–573 · uses [`K`](13-K-and-1-more.md#frag-ae0a4037), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`ζ`](21-galOfPlace-and-5-more.md#frag-1ad7130b), [`q₁`](07-q1.md#frag-5634b076), [`isPrimitiveRoot_zeta`](26-isPrimitiveRoot_zeta-and-5-more.md#frag-50336869), [`irreducible_cyclotomic`](16-irreducible_cyclotomic.md#frag-c1a07eef)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

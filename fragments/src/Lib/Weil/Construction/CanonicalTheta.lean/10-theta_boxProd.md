@@ -48,6 +48,7 @@ content_hash: 487bdd7ebf15
 - [`mem_ratVectors`](../../../Adelic/Adeles/AdditiveCharacter.lean/16-mem_ratVectors-and-3-more.md#frag-6ec90ff1) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`mem_ratVectors_iff`](../AdelicRepresentation.lean/22-mem_ratVectors_iff.md#frag-e12218e0) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`theta_omega_rho_vacElem_eq_prod_lineTheta`](06-theta_omega_rho_vacElem_eq_prod_lineTheta.md#frag-2c287c14)
 - [`omega_boxProd`](../ProductsAndTransport.lean/10-omega_boxProd.md#frag-f9280ed1) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
@@ -131,7 +132,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Space
 ```
-<sub>`frag:182baa9e` · L206–242 · uses [`exists_mapsTo_ratVectors`](03-exists_mapsTo_ratVectors.md#frag-b8ad7be1), [`signedSpace`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`G.blockEmb`](../ProductsAndTransport.lean/02-G.blockEmb.md#frag-16ea2710), [`ratVectors`](../AdelicRepresentation.lean/21-ratVectors.md#frag-7be325d9), [`ratAdeles`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-f5e63ad5), [`mem_ratVectors`](../../../Adelic/Adeles/AdditiveCharacter.lean/16-mem_ratVectors-and-3-more.md#frag-6ec90ff1), [`mem_ratVectors_iff`](../AdelicRepresentation.lean/22-mem_ratVectors_iff.md#frag-e12218e0), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) +12 more</sub>
+<sub>`frag:182baa9e` · L206–242 · uses [`exists_mapsTo_ratVectors`](03-exists_mapsTo_ratVectors.md#frag-b8ad7be1), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`signedSpace`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`G.blockEmb`](../ProductsAndTransport.lean/02-G.blockEmb.md#frag-16ea2710), [`ratVectors`](../AdelicRepresentation.lean/21-ratVectors.md#frag-7be325d9), [`ratAdeles`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-f5e63ad5), [`mem_ratVectors`](../../../Adelic/Adeles/AdditiveCharacter.lean/16-mem_ratVectors-and-3-more.md#frag-6ec90ff1), [`mem_ratVectors_iff`](../AdelicRepresentation.lean/22-mem_ratVectors_iff.md#frag-e12218e0) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,6 +40,7 @@ content_hash: f52a18d1a6ec
 - [`bijective_totalH_iff_isBijective`](17-bijective_totalH_iff_isBijective.md#frag-446270bc)
 - [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`abTensor`](../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`AbFunctor`, `sigma`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`freeAb`, `restrictAlong`, `reprBy`](../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`elementsProj`](10-sectionLift-and-2-more.md#frag-ba599a0f)
 - [`TotalH.comp`](../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
@@ -51,10 +52,10 @@ content_hash: f52a18d1a6ec
 - [`mapThenComp`](../Hodge/CupProduct.lean/15-mapThenComp.md#frag-e4e0cfdb) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`IsCohomEquiv.of_isIso`](../Etale/Basic.lean/37-mapExactFunctor_restrictAlong_id-and-3-more.md#frag-ce7dc077) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`freeAb.prod`](../Etale/RelativeChains.lean/06-freeAb.prod.md#frag-55c08af3) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
-- [`sigma`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-aae3816d) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`hasUniversalPoints_elements`](15-hasUniversalPoints_elements.md#frag-5f37b608)
 - [`freeAb.hom_ext`](../Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`isPullback_iff`](../Etale/BijectiveComparisons.lean/27-isPullback_iff.md#frag-2edaca94) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`Devissage.allBijective_of_allBijective_sigma_reprBy`](../LerayHirsch.lean/15-Devissage.allBijective_of_allBijective_sigma_reprBy.md#frag-31e6f948) · `src/Lib/Cohomology/LerayHirsch.lean`
 
 **Used by:**
 - [`isLerayHirschBasis_lineBasis_of_basis`](../ProjectiveLine/ConstantLineFormula.lean/02-isLerayHirschBasis_lineBasis_of_basis.md#frag-d07094ba) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
@@ -126,7 +127,7 @@ def sliceEquiv :
       rintro z' ⟨_, h_lift⟩
       exact congrArg Prod.fst h_lift
 ```
-<sub>`frag:a83f1f84` · L475–506 · uses [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`abTensor`](../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054), [`freeAb`](../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`elementsProj`](10-sectionLift-and-2-more.md#frag-ba599a0f), [`TotalH.comp`](../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`map`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`restrictAlong`](../Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`Comparison.devissage`](../Etale/BijectiveComparisons.lean/20-Comparison.devissage.md#frag-cd85cadb) +12 more</sub>
+<sub>`frag:a83f1f84` · L475–506 · uses [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`abTensor`](../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`freeAb`](../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`elementsProj`](10-sectionLift-and-2-more.md#frag-ba599a0f), [`TotalH.comp`](../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`map`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`restrictAlong`](../Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,8 +38,12 @@ content_hash: d9d09c1b1039
 **Depends on:**
 - [`ThePrime`](../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca)
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`Eigensystem`, `formsOfLevel`](07-repOff-and-2-more.md#frag-b6bbb0a4)
 - [`eigenformsAt`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-b82aa66e) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`Isotypic.heckeEigenvalues`](../Main/AllRanks.lean/18-Isotypic.heckeEigenvalues-and-2-more.md#frag-2ce308d8) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 
 **Used by:**
 - [`eventually_isOffLevel`](15-eventually_isOffLevel.md#frag-1224bda0)
@@ -97,7 +101,7 @@ def IsOffLevel [ThePrime ℓ] (w : FinPlace E) : Prop :=
   -- (b) the forms of level `L` in each system have its eigenvalues at `w`
   ∀ x ∈ D.Eigensystem L, x.val ⊓ D.formsOfLevel L ≤ eigenformsAt V κ w (x.heckeEigenvalues w)
 ```
-<sub>`frag:5302fd23` · L188–199 · uses [`ThePrime`](../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Eigensystem`](07-repOff-and-2-more.md#frag-b6bbb0a4), [`formsOfLevel`](07-repOff-and-2-more.md#frag-a63a3713), [`eigenformsAt`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-b82aa66e)</sub>
+<sub>`frag:5302fd23` · L188–199 · uses [`ThePrime`](../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`Eigensystem`](07-repOff-and-2-more.md#frag-b6bbb0a4), [`formsOfLevel`](07-repOff-and-2-more.md#frag-a63a3713), [`eigenformsAt`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-b82aa66e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

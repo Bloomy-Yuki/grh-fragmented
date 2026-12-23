@@ -37,7 +37,8 @@ content_hash: bb7c10458f0a
 **Source:** [`src/Lib/SiegelWeil/Formula/WeilRange.lean` L269–292](../../../../../../src/Lib/SiegelWeil/Formula/WeilRange.lean#L269-L292) · **File overview:** [WeilRange.lean](README.md)
 
 **Depends on:**
-- [`Lagrangian`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-b1d7922b) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`Lagrangian`, `CompleteSplitting`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-b1d7922b) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Lagrangian.chosenSplitting`](../LagrangianZeroTerms.lean/09-Lagrangian.completeSplitting-and-2-more.md#frag-79fee6d0) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`CompleteSplitting.lagrangian`](../LagrangianZeroTerms.lean/06-mixedValue-and-1-more.md#frag-91d88c16) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
@@ -70,7 +71,7 @@ lemma lagrangian_isometrySplitting_comp_eq (L : Lagrangian S) {γ δ : U S.J} {y
     (h_frame : γ.val.val * P.k = δ.val.val * (P.k * y.val)) :
     CompleteSplitting.lagrangian ((isometrySplitting δ).comp P) = L := by
 ```
-<sub>`frag:91cb8921` · L269–277 · uses [`Lagrangian`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-b1d7922b), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Lagrangian.chosenSplitting`](../LagrangianZeroTerms.lean/09-Lagrangian.completeSplitting-and-2-more.md#frag-79fee6d0), [`CompleteSplitting.lagrangian`](../LagrangianZeroTerms.lean/06-mixedValue-and-1-more.md#frag-91d88c16), [`isometrySplitting`](../LagrangianZeroTerms.lean/13-isometrySplitting.md#frag-8e884832)</sub>
+<sub>`frag:91cb8921` · L269–277 · uses [`Lagrangian`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-b1d7922b), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Lagrangian.chosenSplitting`](../LagrangianZeroTerms.lean/09-Lagrangian.completeSplitting-and-2-more.md#frag-79fee6d0), [`CompleteSplitting`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`CompleteSplitting.lagrangian`](../LagrangianZeroTerms.lean/06-mixedValue-and-1-more.md#frag-91d88c16), [`isometrySplitting`](../LagrangianZeroTerms.lean/13-isometrySplitting.md#frag-8e884832)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
   rw [← congrArg Subtype.val L.lagrangian_chosenSplitting]
   exact forall_colSpan_dot_eq_zero_iff.2 h_dot
 ```
-<sub>`frag:d2f433c8` · L279–292 · uses [`Lagrangian.eq_of_le`](../LagrangianZeroTerms.lean/07-Lagrangian.eq_of_le.md#frag-03777f4e), [`Lagrangian.chosenSplitting`](../LagrangianZeroTerms.lean/09-Lagrangian.completeSplitting-and-2-more.md#frag-79fee6d0), [`isometrySplitting`](../LagrangianZeroTerms.lean/13-isometrySplitting.md#frag-8e884832), [`comp`](../../../Weil/MixedModel/IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5), [`Lagrangian.lagrangian_chosenSplitting`](../LagrangianZeroTerms.lean/10-Lagrangian.lagrangian_chosenSplitting.md#frag-2ffbcd05), [`forall_colSpan_dot_eq_zero_iff`](../LagrangianZeroTerms.lean/04-forall_colSpan_dot_eq_zero_iff.md#frag-19aa2bc8)</sub>
+<sub>`frag:d2f433c8` · L279–292 · uses [`Lagrangian.eq_of_le`](../LagrangianZeroTerms.lean/07-Lagrangian.eq_of_le.md#frag-03777f4e), [`Lagrangian.chosenSplitting`](../LagrangianZeroTerms.lean/09-Lagrangian.completeSplitting-and-2-more.md#frag-79fee6d0), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`CompleteSplitting`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`isometrySplitting`](../LagrangianZeroTerms.lean/13-isometrySplitting.md#frag-8e884832), [`comp`](../../../Weil/MixedModel/IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5), [`Lagrangian.lagrangian_chosenSplitting`](../LagrangianZeroTerms.lean/10-Lagrangian.lagrangian_chosenSplitting.md#frag-2ffbcd05), [`forall_colSpan_dot_eq_zero_iff`](../LagrangianZeroTerms.lean/04-forall_colSpan_dot_eq_zero_iff.md#frag-19aa2bc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

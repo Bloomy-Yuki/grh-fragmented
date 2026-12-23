@@ -38,6 +38,8 @@ content_hash: 05dbe6a7368d
 
 **Depends on:**
 - [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`CriticalPair.IsRamified`](../../Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-5b128f09) · `src/New/Determinant/Twist/FitTwists.lean`
 - [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`Exchange.IsTameFor`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/19-Exchange.IsTameFor.md#frag-30469a25) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
@@ -87,7 +89,7 @@ theorem CriticalPair.isTameFor_mul_and_lValueProd_eq (p : D.CriticalPair) (hp : 
           (ξ.normQ : ℝ) ^ p.z ^ 2 * D.lRatioProd p.character p.z ξ.toTameChar ^ 2 :=
   ⟨p.isTameFor_mul hp ξ e, p.isTameFor_mul_inv hp ξ e, p.lValueProd_mul_zpow_eq ξ e⟩
 ```
-<sub>`frag:29f72ba2` · L436–457 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`CriticalPair.IsRamified`](../../Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-5b128f09), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`Exchange.IsTameFor`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/19-Exchange.IsTameFor.md#frag-30469a25), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Modulus.charOfTamePart`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/18-Modulus.charOfTamePart.md#frag-9ef1e76d), [`lValueProd`](../../../../Lib/SiegelWeil/Tower/FiniteTateIntegral.lean/02-lValueProd-and-2-more.md#frag-579e9da0) +6 more</sub>
+<sub>`frag:29f72ba2` · L436–457 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`CriticalPair.IsRamified`](../../Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-5b128f09), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`Exchange.IsTameFor`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/19-Exchange.IsTameFor.md#frag-30469a25), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

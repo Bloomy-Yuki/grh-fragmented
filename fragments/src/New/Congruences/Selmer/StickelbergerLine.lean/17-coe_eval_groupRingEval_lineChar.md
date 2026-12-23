@@ -40,6 +40,7 @@ content_hash: 553448c08530
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`U1ClassGroup`](../StickelbergerSystems.lean/05-U1ClassGroup-and-1-more.md#frag-19a30688) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`groupRingEval`](../StickelbergerSystems.lean/09-groupRingEval.md#frag-677fc6da) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
 - [`lineChar`](14-lineChar.md#frag-0b105dc2)
 - [`coe_eval_groupRingEval`](16-coe_eval_groupRingEval.md#frag-efd5d8d2)
@@ -67,7 +68,7 @@ lemma coe_eval_groupRingEval_lineChar [NeZero q] (h : Gal(Ω/E) →* Multiplicat
   rw [coe_eval_groupRingEval]
   exact congrArg (groupRingEval · a) (funext fun g ↦ by simp [lineChar, AddChar.zmodChar_apply])
 ```
-<sub>`frag:cf4f8cbd` · L345–353 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`U1ClassGroup`](../StickelbergerSystems.lean/05-U1ClassGroup-and-1-more.md#frag-19a30688), [`groupRingEval`](../StickelbergerSystems.lean/09-groupRingEval.md#frag-677fc6da), [`lineChar`](14-lineChar.md#frag-0b105dc2), [`coe_eval_groupRingEval`](16-coe_eval_groupRingEval.md#frag-efd5d8d2)</sub>
+<sub>`frag:cf4f8cbd` · L345–353 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`U1ClassGroup`](../StickelbergerSystems.lean/05-U1ClassGroup-and-1-more.md#frag-19a30688), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`groupRingEval`](../StickelbergerSystems.lean/09-groupRingEval.md#frag-677fc6da), [`lineChar`](14-lineChar.md#frag-0b105dc2), [`coe_eval_groupRingEval`](16-coe_eval_groupRingEval.md#frag-efd5d8d2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

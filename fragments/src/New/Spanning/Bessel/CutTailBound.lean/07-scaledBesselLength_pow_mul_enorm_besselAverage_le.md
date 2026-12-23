@@ -38,11 +38,14 @@ content_hash: 69a4caf7c175
 
 **Depends on:**
 - [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`Shape.BesselIndex`, `Shape.n`, `Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`besselLength`](../Basic.lean/02-besselLength.md#frag-39c24e8b) · `src/New/Spanning/Bessel/Basic.lean`
-- [`Shape.n`, `Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`scaledBesselLength`](../Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-70d6529b) · `src/New/Spanning/Bessel/Basic.lean`
 - [`besselAverage`](../Average.lean/13-besselAverage.md#frag-d5059acd) · `src/New/Spanning/Bessel/Average.lean`
+- [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Shape.besselGraph`](../Average.lean/03-Shape.besselGraph.md#frag-60b751c4) · `src/New/Spanning/Bessel/Average.lean`
 - [`Shape.besselGraphMeasure`](../Average.lean/07-Shape.besselGraphMeasure-and-2-more.md#frag-dd773935) · `src/New/Spanning/Bessel/Average.lean`
 - [`enorm_besselAverage_le`](../LargeFunction.lean/29-enorm_besselAverage_le.md#frag-f3faa253) · `src/New/Spanning/Bessel/LargeFunction.lean`
@@ -81,7 +84,7 @@ lemma scaledBesselLength_pow_mul_enorm_besselAverage_le (h_gap : l.HasLargeGap A
         ENNReal.ofReal ((2 / ‖(x⁻¹ * (s.val.fst * y)).val.val‖) ^ (9 * 𝔰.r ^ 2))
         ∂𝔰.besselGraphMeasure := by
 ```
-<sub>`frag:e93cd39b` · L164–177 · uses [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselLength`](../Basic.lean/02-besselLength.md#frag-39c24e8b), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`scaledBesselLength`](../Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-70d6529b), [`besselAverage`](../Average.lean/13-besselAverage.md#frag-d5059acd), [`Shape.besselGraph`](../Average.lean/03-Shape.besselGraph.md#frag-60b751c4), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc) +1 more</sub>
+<sub>`frag:e93cd39b` · L164–177 · uses [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselLength`](../Basic.lean/02-besselLength.md#frag-39c24e8b), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`scaledBesselLength`](../Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-70d6529b) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +120,7 @@ TODO(agent): one line saying what this block is.
   · grw [scaledBesselLength, max_eq_right h_large, h_size, h_decay i hi, ← mul_assoc, ← mul_pow]
     simp [(one_pos.trans_le (U.one_le_norm g)).ne']
 ```
-<sub>`frag:f28ee18a` · L179–194 · uses [`enorm_besselAverage_le`](../LargeFunction.lean/29-enorm_besselAverage_le.md#frag-f3faa253), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`HCParam.dsCoeffInFrame`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-65b8abbd), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`norm_frameEquiv`](02-norm_frameEquiv.md#frag-394d38e6), [`norm_dsCoeffInFrame_le`](../LargeFunction.lean/22-norm_dsCoeffInFrame_le.md#frag-1715bf93), [`besselLength`](../Basic.lean/02-besselLength.md#frag-39c24e8b), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) +4 more</sub>
+<sub>`frag:f28ee18a` · L179–194 · uses [`enorm_besselAverage_le`](../LargeFunction.lean/29-enorm_besselAverage_le.md#frag-f3faa253), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HCParam.dsCoeffInFrame`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-65b8abbd), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`norm_frameEquiv`](02-norm_frameEquiv.md#frag-394d38e6) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

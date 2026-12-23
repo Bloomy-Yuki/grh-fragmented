@@ -37,6 +37,7 @@ content_hash: b831e8ddf93c
 
 **Depends on:**
 - [`localFieldOf`](19-localFieldOf.md#frag-662c297b)
+- [`OverGp`](02-OverGp.md#frag-ff0646e8)
 
 **Used by:**
 - [`crysCocycles.finrank_eq`](../../BlochKato.lean/29-crysCocycles.finrank_eq.md#frag-8e94819e) · `src/Lib/PadicHodge/BlochKato.lean`
@@ -59,7 +60,7 @@ content_hash: b831e8ddf93c
 lemma mem_localFieldOf {x : PadicAlgCl p} : x ∈ localFieldOf Γ ↔ ∀ g : Γ, 𝒥.toGp g x = x := by
   simp
 ```
-<sub>`frag:913fbb48` · L344–346 · uses [`localFieldOf`](19-localFieldOf.md#frag-662c297b)</sub>
+<sub>`frag:913fbb48` · L344–346 · uses [`localFieldOf`](19-localFieldOf.md#frag-662c297b), [`OverGp`](02-OverGp.md#frag-ff0646e8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

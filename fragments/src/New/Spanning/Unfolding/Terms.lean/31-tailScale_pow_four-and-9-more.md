@@ -57,6 +57,8 @@ content_hash: 1f625802c7a3
 
 **Depends on:**
 - [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`tailScale`, `identitySecondMoment`, `mainSecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`M`](../Setup.lean/03-M-and-9-more.md#frag-0472cb5f) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -128,7 +130,7 @@ lemma tailScale_pow_four [S.IsAdmissible] :
   push_cast
   ring_nf
 ```
-<sub>`frag:3f03b789` · L545–551 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`tailScale`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
+<sub>`frag:3f03b789` · L545–551 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`tailScale`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -154,7 +156,7 @@ lemma tailScale_pow_mul_identitySecondMoment_le [S.IsAdmissible] :
   rw [pow_mul _ 4 11, tailScale_pow_four, ← pow_mul']
   exact IsAdmissible.mul_identitySecondMoment_le
 ```
-<sub>`frag:e2d4dff5` · L554–559 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`tailScale`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e), [`identitySecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-bad32240), [`mainSecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55), [`tailScale_pow_four`](#frag-3f03b789)</sub>
+<sub>`frag:e2d4dff5` · L554–559 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`tailScale`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e), [`identitySecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-bad32240), [`mainSecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55), [`tailScale_pow_four`](#frag-3f03b789)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -175,7 +177,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma two_le_M : 2 ≤ S.M := by simp [two_le_iff, Nat.Prime.ne_one, Nat.Prime.ne_zero]
 ```
-<sub>`frag:045c5c1a` · L562–562 · uses [`M`](../Setup.lean/03-M-and-9-more.md#frag-0472cb5f)</sub>
+<sub>`frag:045c5c1a` · L562–562 · uses [`M`](../Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -196,7 +198,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma two_le_b : 2 ≤ S.b := by linarith [S.thousand_le_b]
 ```
-<sub>`frag:262aac22` · L565–565</sub>
+<sub>`frag:262aac22` · L565–565 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -217,7 +219,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma b_pos : 0 < S.b := by linarith [S.thousand_le_b]
 ```
-<sub>`frag:9c6ea7b9` · L568–568</sub>
+<sub>`frag:9c6ea7b9` · L568–568 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -239,7 +241,7 @@ TODO(agent): one line saying what this block is.
 lemma two_le_tailScale [S.IsAdmissible] : 2 ≤ S.tailScale :=
   two_le_b.trans (by simpa using pow_le_tailScale (S := S) (e := 1) NeZero.one_le)
 ```
-<sub>`frag:ff596025` · L571–572 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`tailScale`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e), [`two_le_b`](#frag-262aac22), [`pow_le_tailScale`](30-pow_le_tailScale.md#frag-17878be0)</sub>
+<sub>`frag:ff596025` · L571–572 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`tailScale`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e), [`two_le_b`](#frag-262aac22), [`pow_le_tailScale`](30-pow_le_tailScale.md#frag-17878be0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -260,7 +262,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma one_le_tailScale [S.IsAdmissible] : 1 ≤ S.tailScale := one_le_two.trans two_le_tailScale
 ```
-<sub>`frag:917dbee7` · L575–575 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`tailScale`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e), [`two_le_tailScale`](#frag-ff596025)</sub>
+<sub>`frag:917dbee7` · L575–575 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`tailScale`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e), [`two_le_tailScale`](#frag-ff596025)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -281,7 +283,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma identitySecondMoment_nonneg : 0 ≤ S.identitySecondMoment := by simp [identitySecondMoment]
 ```
-<sub>`frag:dff6883d` · L578–578 · uses [`identitySecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-bad32240)</sub>
+<sub>`frag:dff6883d` · L578–578 · uses [`identitySecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-bad32240), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -303,7 +305,7 @@ TODO(agent): one line saying what this block is.
 lemma mainSecondMoment_nonneg : 0 ≤ S.mainSecondMoment :=
   div_nonneg (sq_nonneg _) (mul_pos S.besselDegree_pos (mass_pos ..)).le
 ```
-<sub>`frag:dc83ac6b` · L581–582 · uses [`mainSecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55), [`besselDegree_pos`](../Setup.lean/18-besselDegree_pos.md#frag-4efb5c94), [`mass_pos`](../../../../Lib/SiegelWeil/Mass.lean/04-mass_pos.md#frag-e1afd8fd)</sub>
+<sub>`frag:dc83ac6b` · L581–582 · uses [`mainSecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`besselDegree_pos`](../Setup.lean/18-besselDegree_pos.md#frag-4efb5c94), [`mass_pos`](../../../../Lib/SiegelWeil/Mass.lean/04-mass_pos.md#frag-e1afd8fd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -328,7 +330,7 @@ lemma pairCountScale_pos : 0 < S.pairCountScale := by
   have hN : 0 < S.N := S.N_prime.pos
   positivity [Nat.card_pos (α := S.reducedImage besselS)]
 ```
-<sub>`frag:3258e3d6` · L585–589 · uses [`pairCountScale`](02-Filling.zRowBlockDiagonal-and-8-more.md#frag-f860777a), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1)</sub>
+<sub>`frag:3258e3d6` · L585–589 · uses [`pairCountScale`](02-Filling.zRowBlockDiagonal-and-8-more.md#frag-f860777a), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

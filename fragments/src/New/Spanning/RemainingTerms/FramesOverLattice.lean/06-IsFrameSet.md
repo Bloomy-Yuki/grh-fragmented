@@ -36,6 +36,8 @@ content_hash: 5ab710ef3c2a
 **Source:** [`src/New/Spanning/RemainingTerms/FramesOverLattice.lean` L113–124](../../../../../../src/New/Spanning/RemainingTerms/FramesOverLattice.lean#L113-L124) · **File overview:** [FramesOverLattice.lean](README.md)
 
 **Depends on:**
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Classes`, `G`, `ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`IsNear`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-c81775c9) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`termsOver`, `classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -76,7 +78,7 @@ structure IsFrameSet (c : S.Classes) (B : Set (S.Classes × S.G E)) : Prop where
   separated : ∀ p ∈ B, ∀ q ∈ B, ∀ u ∈ S.classUnipotent₀ c, ∀ u' ∈ S.classUnipotent₀ c,
     frameImage (u * p.2).val.val = frameImage (u' * q.2).val.val → p = q
 ```
-<sub>`frag:586e3c63` · L113–124 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`IsNear`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-c81775c9), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d)</sub>
+<sub>`frag:586e3c63` · L113–124 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`IsNear`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-c81775c9), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

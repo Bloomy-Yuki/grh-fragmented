@@ -37,9 +37,11 @@ content_hash: ab711159ee2e
 
 **Depends on:**
 - [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`isMatch_std_iff`](12-isMatch_std_iff.md#frag-c99d8ee6)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`isBlockRule_iff_isMatch`](17-isBlockRule_iff_isMatch.md#frag-eeb7ed81)
 <!-- /frag:links -->
 
 <a id="frag-40f99793"></a>
@@ -55,7 +57,7 @@ TODO(agent): one line saying what this block is.
 lemma IsMatch.std_symm (h : IsMatch (.std t s γ (-γ')) l' (-l)) :
     IsMatch (.std s t γ' (-γ)) l (-l') := by
 ```
-<sub>`frag:40f99793` · L265–267 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459)</sub>
+<sub>`frag:40f99793` · L265–267 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

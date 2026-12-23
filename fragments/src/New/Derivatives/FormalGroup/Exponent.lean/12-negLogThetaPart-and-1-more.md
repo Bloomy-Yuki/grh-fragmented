@@ -105,7 +105,7 @@ TODO(agent): one line saying what this block is.
 noncomputable def exponentSeries (ϖ : ℂ_[p]) : ℂ_[p]⟦X⟧ :=
   -(ϖ ^ (p + 1) / p)⁻¹ • rescale ϖ C.negLogThetaPart
 ```
-<sub>`frag:389fb242` · L214–217 · uses [`negLogThetaPart`](#frag-b6365968)</sub>
+<sub>`frag:389fb242` · L214–217 · uses [`negLogThetaPart`](#frag-b6365968), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -42,6 +42,7 @@ content_hash: 499293cdf22a
 - [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`evalPlaces`](../../../Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`mem_O_locProd`](../../../Adelic/Adeles/LocalFactors.lean/23-mem_O_locProd.md#frag-df9b73f1) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`mem_Ô`](../../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`residueAt`](13-residueAt-and-3-more.md#frag-057a3447)
@@ -74,7 +75,7 @@ omit [WeilData E]
 lemma evalPlaces_mem_O : ∀ x ∈ Ô E, evalPlaces P x ∈ O :=
   fun _ hx ↦ mem_O_locProd.mpr fun i ↦ mem_Ô.mp hx i
 ```
-<sub>`frag:1ce80dbe` · L340–343 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`evalPlaces`](../../../Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50), [`mem_O_locProd`](../../../Adelic/Adeles/LocalFactors.lean/23-mem_O_locProd.md#frag-df9b73f1), [`mem_Ô`](../../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4)</sub>
+<sub>`frag:1ce80dbe` · L340–343 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`evalPlaces`](../../../Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`mem_O_locProd`](../../../Adelic/Adeles/LocalFactors.lean/23-mem_O_locProd.md#frag-df9b73f1), [`mem_Ô`](../../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +102,7 @@ lemma isUnit_iff_residueAt_ne_zero {u : O} : IsUnit u ↔ ∀ i : P, residueAt i
     mem_O_locProd, forall_and]
   rfl
 ```
-<sub>`frag:d3e86545` · L346–352 · uses [`residueAt`](13-residueAt-and-3-more.md#frag-057a3447), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`mem_O_locProd`](../../../Adelic/Adeles/LocalFactors.lean/23-mem_O_locProd.md#frag-df9b73f1)</sub>
+<sub>`frag:d3e86545` · L346–352 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`residueAt`](13-residueAt-and-3-more.md#frag-057a3447), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`mem_O_locProd`](../../../Adelic/Adeles/LocalFactors.lean/23-mem_O_locProd.md#frag-df9b73f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +127,7 @@ below `1`. -/
 lemma residueAt_eq_zero {u : O} : residueAt i u = 0 ↔ Valued.v (u.val i) < 1 :=
   residue_eq_iff_valuation_sub_lt_one.trans (by simp)
 ```
-<sub>`frag:e76a9824` · L355–359 · uses [`residueAt`](13-residueAt-and-3-more.md#frag-057a3447), [`residue_eq_iff_valuation_sub_lt_one`](../../../Adelic/Adeles/Basic.lean/41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-df301f81)</sub>
+<sub>`frag:e76a9824` · L355–359 · uses [`residueAt`](13-residueAt-and-3-more.md#frag-057a3447), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`residue_eq_iff_valuation_sub_lt_one`](../../../Adelic/Adeles/Basic.lean/41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-df301f81)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

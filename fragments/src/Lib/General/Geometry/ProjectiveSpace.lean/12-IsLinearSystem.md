@@ -39,9 +39,11 @@ content_hash: 9dc40efbdff1
 - [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0)
+- [`PointFn.IsRegularOn`](../LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
 - [`exists_map_of_coords`](../DenseComplexPoints.lean/08-exists_map_of_coords.md#frag-935835d7) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
+- [`_root_.New.ProjSpace.isLinearSystem_hyperplaneBundle`](13-_root_.New.ProjSpace.isLinearSystem_hyperplaneBundle.md#frag-90dc7904)
 - [`IsLinearSystem.ext_of_transition_eq_mul`](14-IsLinearSystem.ext_of_transition_eq_mul.md#frag-f7b77d19)
 - [`IsLinearSystem.isSection`](15-IsLinearSystem.isSection.md#frag-8412c71b)
 - [`IsLinearSystem.pull`](16-IsLinearSystem.pull.md#frag-a38d80e7)
@@ -49,14 +51,38 @@ content_hash: 9dc40efbdff1
 - [`map`](20-map.md#frag-05546405)
 - [`IsProjEmbedding`](24-IsProjEmbedding.md#frag-c0e04fbf)
 - [`IsLinearSystem.exists_hom_projSpace`](35-IsLinearSystem.exists_hom_projSpace.md#frag-feb91241)
+- [`IsLinearSystem.pi`](45-IsLinearSystem.pi.md#frag-523509ea)
 - [`picClass_pull_absFrobenius`](../SerreTheorem.lean/06-picClass_pull_absFrobenius.md#frag-2fa13d3d) · `src/Lib/General/Geometry/SerreTheorem.lean`
+- [`eventually_span_coordSection`](../SerreTheorem.lean/13-eventually_span_coordSection.md#frag-d43fd4d8) · `src/Lib/General/Geometry/SerreTheorem.lean`
+- [`Variety.locallyQuasiFinite_of_pull_picClass`](../../../Shimura/AbelianScheme/Pairings.lean/02-Variety.locallyQuasiFinite_of_pull_picClass.md#frag-ad30aa4d) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [`lift_commutator_iff_weil_pairing`](../../../Shimura/ArcExtension.lean/13-lift_commutator_iff_weil_pairing.md#frag-778d20a9) · `src/Lib/Shimura/ArcExtension.lean`
+- [`apply_mem_of_forall_apply_sectionLift_mem`](../../../Shimura/IntegralModel/UniversalFamily.lean/08-apply_mem_of_forall_apply_sectionLift_mem.md#frag-9a089dc5) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp_eq`](../../../Shimura/IntegralModel/UniversalFamily.lean/10-New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp.md#frag-b62d6451) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [commands](../../../Shimura/ThetaGroup.lean/01-imports.md#frag-e707aa90) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`coordSection`](../../../Shimura/ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-c866a1c5) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`coordSection_val`](../../../Shimura/ThetaGroup.lean/04-coordSection_val-and-1-more.md#frag-75e6ecfd) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`IsSectionLift.pull_eq_of_coordSection`](../../../Shimura/ThetaGroup.lean/10-IsSectionLift.pull_eq_of_coordSection.md#frag-93afc5e9) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`exists_isSectionLift_coordSection`](../../../Shimura/ThetaGroup.lean/11-exists_isSectionLift_coordSection.md#frag-0fd03e4b) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`pullSections_coordSection`](../../../Shimura/ThetaGroup.lean/13-pullSections_coordSection.md#frag-78b65753) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`IsThetaStructure`](../../../Shimura/ThetaGroup.lean/20-IsThetaStructure.md#frag-d128137f) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`IsThetaStructure.pull_eq_of_intertwines`](../../../Shimura/ThetaGroup.lean/21-IsThetaStructure.pull_eq_of_intertwines.md#frag-990ff0a2) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`IsThetaStructure.pull_eq_of_picClass_eq`](../../../Shimura/ThetaGroup.lean/22-IsThetaStructure.pull_eq_of_picClass_eq.md#frag-52ce546d) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`IsThetaStructure.card_nsmul_eq_zero_of_isTranslationLift`](../../../Shimura/ThetaGroup.lean/23-IsThetaStructure.card_nsmul_eq_zero_of_isTranslationLift.md#frag-3be81919) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`New.Variety.ThetaNull.exists_isLinearSystem`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/03-New.Variety.ThetaNull.exists_isLinearSystem.md#frag-ab1b1ea8) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`Variety.exists_maps_of_riemann_relation`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/18-Variety.exists_maps_of_riemann_relation.md#frag-54f03cef) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`Variety.exists_isRegularOn_bicharacter`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/16-Variety.exists_isRegularOn_bicharacter.md#frag-6c17dac3) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`Variety.exists_isRegularOn_riemann_coefficient`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/17-Variety.exists_isRegularOn_riemann_coefficient.md#frag-03795a03) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`Variety.exists_maps_of_riemann_relation`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/18-Variety.exists_maps_of_riemann_relation.md#frag-69eb8e0d) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`Variety.exists_add_and_intAction`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/20-Variety.exists_add_and_intAction.md#frag-ef9cfa57) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`Variety.hasClassLaws_picClass`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/21-Variety.hasClassLaws_picClass.md#frag-7f270808) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`Variety.exists_isThetaStructure`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/22-Variety.exists_isThetaStructure.md#frag-00f90fb0) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`Variety.exists_thetaFamily_of_points`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/28-Variety.exists_thetaFamily_of_points.md#frag-29d0bdf5) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`isCutOut_of_isCutOutAt`](../../../Shimura/ThetaModuli/FlatClosure.lean/19-isCutOut_of_isCutOutAt.md#frag-7b68069b) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
+- [`flat_snd_and_iInf_ker_eq_of_isCutOutAt`](../../../Shimura/ThetaModuli/FlatClosure.lean/29-flat_snd_and_iInf_ker_eq_of_isCutOutAt.md#frag-b9d76ae2) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
+- [`exists_isFlatClosure`](../../../Shimura/ThetaModuli/FlatClosure.lean/31-exists_isFlatClosure.md#frag-e8f2e5ab) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
+- [`FullLevelStructure`](../../../Shimura/ThetaModuli/ThetaFamilyRigidity.lean/19-FullLevelStructure.md#frag-07368d3f) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`FullLevelStructure.exists_pullback`](../../../Shimura/ThetaModuli/ThetaFamilyRigidity.lean/26-FullLevelStructure.exists_pullback.md#frag-92c3fcda) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`exists_isCutOutAt_and_hasPeakCharts`](../../../Shimura/ThetaModuli/UniversalFamily.lean/06-exists_isCutOutAt_and_hasPeakCharts.md#frag-6123756c) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`isLinearSystem_coordBundle`](../../../Shimura/ThetaModuli/UniversalFamily.lean/12-isLinearSystem_coordBundle-and-1-more.md#frag-cd703ad1) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 - [`HasThetaCoords`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`exists_isHomogeneousCoords`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/13-exists_isHomogeneousCoords.md#frag-95be571e) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 <!-- /frag:links -->
@@ -84,7 +110,7 @@ structure IsLinearSystem (L : LineBundle X ι) : Prop where
   isHomogeneousCoords_transition {A : CommRingCat} {i : ι} {t : Spec A ⟶ X}
     (ht : LandsIn t (L.opens i)) : L.IsHomogeneousCoords t fun j : ι ↦ L.transition i j A t
 ```
-<sub>`frag:2dbe73af` · L210–222 · uses [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0)</sub>
+<sub>`frag:2dbe73af` · L210–222 · uses [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0), [`PointFn.IsRegularOn`](../LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

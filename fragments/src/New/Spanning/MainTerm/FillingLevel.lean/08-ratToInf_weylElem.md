@@ -41,8 +41,11 @@ content_hash: 3233f9bde3c0
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`GFin`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-8e207ca9) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`unitOrOne`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-2cc38518) · `src/Lib/General/Measure/IntegralOperators.lean`
 - [`frameScaleSq`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`weylOn`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/08-weylOn.md#frag-80ae30c5) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`basisScale`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-8deece9e) · `src/New/Spanning/Unfolding/Setup.lean`
 
@@ -73,7 +76,7 @@ lemma ratToInf_weylElem (p : ℕ → Eˣ) (v : InfinitePlace E) :
     S.ratToInf (weylElem 𝔰.ϱ p) v =
       weylElem 𝔰.ϱ (fun i : ℕ ↦ unitOrOne (S.frameScaleSq v i * Φ v (p i))) := by
 ```
-<sub>`frag:a97881e8` · L154–166 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`GFin`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`unitOrOne`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-2cc38518), [`frameScaleSq`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013)</sub>
+<sub>`frag:a97881e8` · L154–166 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`GFin`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221), [`unitOrOne`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-2cc38518) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +107,7 @@ TODO(agent): one line saying what this block is.
     · simp [field, ← Complex.ofReal_pow, hi, Nat.Prime.ne_zero]
     · simp
 ```
-<sub>`frag:98cfea5b` · L168–178 · uses [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`basisScale`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-8deece9e), [`frameScaleSq`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013), [`unitOrOne`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-2cc38518)</sub>
+<sub>`frag:98cfea5b` · L168–178 · uses [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221), [`weylOn`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/08-weylOn.md#frag-80ae30c5), [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`basisScale`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-8deece9e), [`frameScaleSq`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013), [`unitOrOne`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-2cc38518)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

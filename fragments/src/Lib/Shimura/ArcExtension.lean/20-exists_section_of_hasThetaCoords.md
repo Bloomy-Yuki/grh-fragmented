@@ -38,8 +38,11 @@ content_hash: b905d575304e
 
 **Depends on:**
 - [`IsAdditive`](../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-6cb39543) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
+- [`Uniformisation`](../Uniformisation/HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`ThetaTori.LatticeForm`](../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`pull`, `mul`, `IsFrame`, `IsSection`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`pow`](../../General/Geometry/ProjectiveSpace.lean/43-pow.md#frag-336ab386) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`LineBundle.picClass`](../../General/Geometry/LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b) · `src/Lib/General/Geometry/LineBundles.lean`
@@ -48,26 +51,33 @@ content_hash: b905d575304e
 - [`New.exists_reduced_closure`](../../General/Geometry/DenseComplexPoints.lean/04-New.exists_reduced_closure.md#frag-47486c94) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
 - [`isSeparatingFamily_atGeneric_of_surjective`](03-isSeparatingFamily_atGeneric_of_surjective.md#frag-5cf8c1e4)
 - [`exists_sections_of_translation_stable`](14-exists_sections_of_translation_stable.md#frag-9cd91841)
+- [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`IsTranslationLift`](../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-3a766c7c) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`exists_isTranslationLift_top_of_dualLattice`](16-exists_isTranslationLift_top_of_dualLattice.md#frag-23af3ff9)
 - [`pull`](../Uniformisation/HolomorphicFamilies.lean/34-pull.md#frag-182edb03) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`pow`](../Uniformisation/HolomorphicFamilies.lean/35-pow.md#frag-0145a273) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`_root_.New.HasThetaCoords.holomorphicAt`](04-_root_.New.HasThetaCoords.holomorphicAt.md#frag-e3bec7c0)
+- [`IsProjEmbedding`](../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`atGeneric_add_of_map_eq_zero`](../Uniformisation/HolomorphicFamilies.lean/33-Uniformisation.atGeneric_add-and-3-more.md#frag-96a150ed) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`LandsIn`, `PointFn`](../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
-- [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`translation`](../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-0e6ec9b5) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
-- [`_root_.New.LineBundle.H0.val_eq_zero_of_not_landsIn`, `_root_.New.LineBundle.H0.isRegularOn_val`, `_root_.New.LineBundle.H0.isSection_val`](02-_root_.New.LineBundle.H0.isSection_val-and-4-more.md#frag-5c15a3c7)
+- [`_root_.New.LineBundle.H0.val_eq_zero_of_not_landsIn`, `_root_.New.LineBundle.H0.isRegularOn_val`, `_root_.New.LineBundle.IsFrame.isUnit_apply`, `_root_.New.LineBundle.H0.isSection_val`](02-_root_.New.LineBundle.H0.isSection_val-and-4-more.md#frag-5c15a3c7)
 - [`translation_comp_eq_of_nsmul_mem`](17-translation_comp_eq_of_nsmul_mem.md#frag-32e2e8d7)
 - [`atGeneric_comp_translation`](18-atGeneric_comp_translation.md#frag-86303d21)
 - [`comp_translation_eq_translation_comp`](19-comp_translation_eq_translation_comp.md#frag-f41a9cfb)
 - [`IsHomogeneousCoords`](../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`PointFn.IsRegularOn`](../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8) · `src/Lib/General/Geometry/LineBundles.lean`
-- [`landsIn_iInf`](../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-64588072) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`landsIn_iInf`, `LineBundle.exists_landsIn`](../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-64588072) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`pointFn_ext`](../../General/Geometry/DenseComplexPoints.lean/06-pointFn_ext.md#frag-12fc77cc) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
 - [`U`](../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`exists_ne_zero`](../../General/Geometry/ProjectiveSpace.lean/21-mul-and-2-more.md#frag-1578e616) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`riemannForm_eq_of_isFrame`](../Uniformisation/HolomorphicFamilies.lean/39-riemannForm_eq_of_isFrame.md#frag-bde92d33) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`exists_picClass_eq_pull_hyperplane`](../../General/Geometry/ProjectiveSpace.lean/34-exists_picClass_eq_pull_hyperplane.md#frag-8940d89a) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`ProjSpace.hyperplaneBundle`](../../General/Geometry/ProjectiveSpace.lean/07-ProjSpace.hyperplaneBundle.md#frag-787d2054) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`exists_map_of_coords`](../../General/Geometry/DenseComplexPoints.lean/08-exists_map_of_coords.md#frag-935835d7) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
 - [`_root_.New.ProjSpace.isLinearSystem_hyperplaneBundle`](../../General/Geometry/ProjectiveSpace.lean/13-_root_.New.ProjSpace.isLinearSystem_hyperplaneBundle.md#frag-90dc7904) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`bijective_restrict_genericPt`](../Uniformisation/HolomorphicFamilies.lean/05-bijective_restrict_genericPt.md#frag-68514156) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`hom_ext`](../../General/Geometry/DenseComplexPoints.lean/07-hom_ext.md#frag-8bd6a23d) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
 
 **Used by:**
 - [`exists_hom_of_hasThetaCoords`](21-exists_hom_of_hasThetaCoords.md#frag-d16ddadc)
@@ -102,7 +112,7 @@ lemma exists_section_of_hasThetaCoords (π : A' ⟶ A) [IsAdditive π] {f : V �
       -- (c) `e` is a section of `π`
       e ≫ π = 𝟙 A := by
 ```
-<sub>`frag:4b14d252` · L463–481 · uses [`IsAdditive`](../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-6cb39543), [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582), [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`pow`](../../General/Geometry/ProjectiveSpace.lean/43-pow.md#frag-336ab386), [`LineBundle.picClass`](../../General/Geometry/LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b)</sub>
+<sub>`frag:4b14d252` · L463–481 · uses [`IsAdditive`](../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-6cb39543), [`Uniformisation`](../Uniformisation/HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311), [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582), [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`ThetaTori.LatticeForm`](../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`pow`](../../General/Geometry/ProjectiveSpace.lean/43-pow.md#frag-336ab386) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -200,7 +210,7 @@ TODO(agent): one line saying what this block is.
     -- At `ζ` the left side vanishes, and the right side is a unit times a power of `r j`.
     simpa [φ, hw_unit, h_zero, ha, hb, hi, hm0, hTπ, hTν, reassoc_of% hTν] using key
 ```
-<sub>`frag:9b02c241` · L483–560 · uses [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`LineBundle.picClass_eq_iff`](../../General/Geometry/LineBundles.lean/43-LineBundle.picClass_eq_iff.md#frag-007ac90a), [`New.IsSeparatingFamily`](../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-87297b4b), [`New.exists_reduced_closure`](../../General/Geometry/DenseComplexPoints.lean/04-New.exists_reduced_closure.md#frag-47486c94), [`isSeparatingFamily_atGeneric_of_surjective`](03-isSeparatingFamily_atGeneric_of_surjective.md#frag-5cf8c1e4), [`exists_sections_of_translation_stable`](14-exists_sections_of_translation_stable.md#frag-9cd91841), [`exists_isTranslationLift_top_of_dualLattice`](16-exists_isTranslationLift_top_of_dualLattice.md#frag-23af3ff9), [`pull`](../Uniformisation/HolomorphicFamilies.lean/34-pull.md#frag-182edb03) +21 more</sub>
+<sub>`frag:9b02c241` · L483–560 · uses [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`Uniformisation`](../Uniformisation/HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311), [`LineBundle.picClass_eq_iff`](../../General/Geometry/LineBundles.lean/43-LineBundle.picClass_eq_iff.md#frag-007ac90a), [`New.IsSeparatingFamily`](../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-87297b4b), [`New.exists_reduced_closure`](../../General/Geometry/DenseComplexPoints.lean/04-New.exists_reduced_closure.md#frag-47486c94), [`isSeparatingFamily_atGeneric_of_surjective`](03-isSeparatingFamily_atGeneric_of_surjective.md#frag-5cf8c1e4), [`exists_sections_of_translation_stable`](14-exists_sections_of_translation_stable.md#frag-9cd91841), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) +32 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -235,7 +245,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨e, fun z ↦ bijective_restrict_genericPt.injective (he z), by rw [heM, hW_cls],
     hA.hom_ext (by grind)⟩
 ```
-<sub>`frag:bdd0de91` · L562–576 · uses [`exists_picClass_eq_pull_hyperplane`](../../General/Geometry/ProjectiveSpace.lean/34-exists_picClass_eq_pull_hyperplane.md#frag-8940d89a), [`_root_.New.LineBundle.H0.isSection_val`](02-_root_.New.LineBundle.H0.isSection_val-and-4-more.md#frag-2066e45e), [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`ProjSpace.hyperplaneBundle`](../../General/Geometry/ProjectiveSpace.lean/07-ProjSpace.hyperplaneBundle.md#frag-787d2054), [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`IsHomogeneousCoords`](../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0), [`_root_.New.ProjSpace.isLinearSystem_hyperplaneBundle`](../../General/Geometry/ProjectiveSpace.lean/13-_root_.New.ProjSpace.isLinearSystem_hyperplaneBundle.md#frag-90dc7904), [`bijective_restrict_genericPt`](../Uniformisation/HolomorphicFamilies.lean/05-bijective_restrict_genericPt.md#frag-68514156)</sub>
+<sub>`frag:bdd0de91` · L562–576 · uses [`exists_picClass_eq_pull_hyperplane`](../../General/Geometry/ProjectiveSpace.lean/34-exists_picClass_eq_pull_hyperplane.md#frag-8940d89a), [`_root_.New.LineBundle.H0.isSection_val`](02-_root_.New.LineBundle.H0.isSection_val-and-4-more.md#frag-2066e45e), [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`ProjSpace.hyperplaneBundle`](../../General/Geometry/ProjectiveSpace.lean/07-ProjSpace.hyperplaneBundle.md#frag-787d2054), [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`Uniformisation`](../Uniformisation/HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311), [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,6 +41,8 @@ content_hash: 56548664f413
 - [`squares`](10-squares.md#frag-d7b54218)
 - [`squares_first`, `squares_last`](13-squares_first-and-1-more.md#frag-0cfb8cbc)
 - [`exists_turn`](19-exists_turn.md#frag-e52a21e0)
+- [`Turn.squares_eq`](14-Turn.squares_eq.md#frag-6d74b5d5)
+- [`Turn.mem_product`](15-Turn.mem_product.md#frag-14918974)
 
 **Used by:**
 - [`exists_transfersPeriods_first_last`](../DiagonalTurns.lean/29-exists_transfersPeriods_first_last.md#frag-b792b05a) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
@@ -108,7 +110,7 @@ end New
 
 end
 ```
-<sub>`frag:9da3c9a9` · L388–411 · uses [`TwoGridPath`](08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`squares`](10-squares.md#frag-d7b54218), [`squares_first`](13-squares_first-and-1-more.md#frag-0cfb8cbc), [`first`](08-TwoGridPath-and-2-more.md#frag-42265a57), [`last`](08-TwoGridPath-and-2-more.md#frag-30a3e58d), [`squares_last`](13-squares_first-and-1-more.md#frag-4af5086d), [`Turn`](09-Turn.md#frag-3deba320), [`exists_turn`](19-exists_turn.md#frag-e52a21e0)</sub>
+<sub>`frag:9da3c9a9` · L388–411 · uses [`TwoGridPath`](08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`squares`](10-squares.md#frag-d7b54218), [`squares_first`](13-squares_first-and-1-more.md#frag-0cfb8cbc), [`first`](08-TwoGridPath-and-2-more.md#frag-42265a57), [`last`](08-TwoGridPath-and-2-more.md#frag-30a3e58d), [`squares_last`](13-squares_first-and-1-more.md#frag-4af5086d), [`Turn`](09-Turn.md#frag-3deba320), [`exists_turn`](19-exists_turn.md#frag-e52a21e0) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

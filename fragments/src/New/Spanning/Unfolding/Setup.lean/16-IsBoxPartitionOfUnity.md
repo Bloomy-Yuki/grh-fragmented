@@ -37,6 +37,8 @@ content_hash: 947ee38e493d
 
 **Depends on:**
 - [`Classes`](03-M-and-9-more.md#frag-3f23a102)
+- [`Filling`](02-Filling.md#frag-3ff070d0)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`frameBox`](../../Bessel/Basic.lean/04-frameBox.md#frag-2379eef2) · `src/New/Spanning/Bessel/Basic.lean`
 - [`besselLength`](../../Bessel/Basic.lean/02-besselLength.md#frag-39c24e8b) · `src/New/Spanning/Bessel/Basic.lean`
@@ -85,7 +87,7 @@ structure IsBoxPartitionOfUnity (c : S.Classes) (ω : (InfinitePlace E → 𝔰.
   besselFixer_invariant (s y : InfinitePlace E → 𝔰.G₁) :
     (∀ v : InfinitePlace E, s v ∈ besselFixer) → ω (s * y) = ω y
 ```
-<sub>`frag:c72b28c9` · L487–509 · uses [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`frameBox`](../../Bessel/Basic.lean/04-frameBox.md#frag-2379eef2), [`besselLength`](../../Bessel/Basic.lean/02-besselLength.md#frag-39c24e8b), [`classUnipotent`](13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`classUnipotent₀`](13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`ratToInf`](12-latticeBasis-and-9-more.md#frag-eca86254)</sub>
+<sub>`frag:c72b28c9` · L487–509 · uses [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`frameBox`](../../Bessel/Basic.lean/04-frameBox.md#frag-2379eef2), [`besselLength`](../../Bessel/Basic.lean/02-besselLength.md#frag-39c24e8b), [`classUnipotent`](13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`classUnipotent₀`](13-translateByClassReps-and-5-more.md#frag-8a2dbcee) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

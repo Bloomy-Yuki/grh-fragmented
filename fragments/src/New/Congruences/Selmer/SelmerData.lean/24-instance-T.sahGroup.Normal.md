@@ -37,6 +37,8 @@ content_hash: 17636589d251
 
 **Depends on:**
 - [`sahGroup`](22-sahGroup.md#frag-60a48b98)
+- [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c)
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`sahGroup_le`, `commutator_γ_mem`, `commutator_conjGal_γ_mem`](23-commutator_-_mem-and-2-more.md#frag-c84814ae)
 
@@ -63,7 +65,7 @@ instance : T.sahGroup.Normal where
     · exact mul_mem (T.commutator_γ_mem _) (inv_mem (T.commutator_γ_mem g'))
     · exact mul_mem (T.commutator_conjGal_γ_mem _) (inv_mem (T.commutator_conjGal_γ_mem g'))
 ```
-<sub>`frag:9d706d22` · L522–531 · uses [`sahGroup`](22-sahGroup.md#frag-60a48b98), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`sahGroup_le`](23-commutator_-_mem-and-2-more.md#frag-c84814ae), [`commutator_γ_mem`](23-commutator_-_mem-and-2-more.md#frag-2cfcaa58), [`commutator_conjGal_γ_mem`](23-commutator_-_mem-and-2-more.md#frag-f37bac6d)</sub>
+<sub>`frag:9d706d22` · L522–531 · uses [`sahGroup`](22-sahGroup.md#frag-60a48b98), [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`sahGroup_le`](23-commutator_-_mem-and-2-more.md#frag-c84814ae), [`commutator_γ_mem`](23-commutator_-_mem-and-2-more.md#frag-2cfcaa58), [`commutator_conjGal_γ_mem`](23-commutator_-_mem-and-2-more.md#frag-f37bac6d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

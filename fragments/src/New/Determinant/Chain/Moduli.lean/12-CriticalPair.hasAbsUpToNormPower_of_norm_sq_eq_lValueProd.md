@@ -38,6 +38,8 @@ content_hash: a69d488b1005
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`lValueProd`](../../../../Lib/SiegelWeil/Tower/FiniteTateIntegral.lean/02-lValueProd-and-2-more.md#frag-579e9da0) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
 - [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543) · `src/New/UpperBound/Objects/Rows.lean`
@@ -47,7 +49,9 @@ content_hash: a69d488b1005
 - [`CriticalPair.lValueProd_mul_inv_eq`](05-CriticalPair.lValueProd_mul_inv_eq.md#frag-21e31bd6)
 - [`places_twistModulus`](../../../OneLift/ComparisonOperator/ExchangeData.lean/31-places_twistModulus.md#frag-9d1f8097) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_squareLaw_grid_hasAbsUpToNormPower`](../../AuxiliaryForms/Turns.lean/28-exists_squareLaw_grid_hasAbsUpToNormPower.md#frag-2502717f) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`exists_triangleLift_triangleTransposedLift_comm`](../ChainNorms.lean/08-exists_triangleLift_triangleTransposedLift_comm.md#frag-24db30af) · `src/New/Determinant/Chain/ChainNorms.lean`
 <!-- /frag:links -->
 
 <a id="frag-3bef29e8"></a>
@@ -70,7 +74,7 @@ lemma CriticalPair.hasAbsUpToNormPower_of_norm_sq_eq_lValueProd {c : D.MFoldTwis
       C * lValueProd (D.twistModulus ϑ e).places (p.character * ϑ.toAutChar ^ n)⁻¹ p.z) :
     D.HasAbsUpToNormPower c fun ϑ : D.MFoldTwist ↦ D.lRatioProd p.character p.z (ϑ.pow n) := by
 ```
-<sub>`frag:3bef29e8` · L221–230 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`lValueProd`](../../../../Lib/SiegelWeil/Tower/FiniteTateIntegral.lean/02-lValueProd-and-2-more.md#frag-579e9da0), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`HasAbsUpToNormPower`](07-HasAbsUpToNormPower.md#frag-e4c02c0c), [`lRatioProd`](03-lRatioProd.md#frag-aa5e4413)</sub>
+<sub>`frag:3bef29e8` · L221–230 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`lValueProd`](../../../../Lib/SiegelWeil/Tower/FiniteTateIntegral.lean/02-lValueProd-and-2-more.md#frag-579e9da0), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`HasAbsUpToNormPower`](07-HasAbsUpToNormPower.md#frag-e4c02c0c), [`lRatioProd`](03-lRatioProd.md#frag-aa5e4413)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +101,7 @@ TODO(agent): one line saying what this block is.
   rw [hc, places_twistModulus, h_prod, zpow_natCast]
   ring
 ```
-<sub>`frag:c945d756` · L232–238 · uses [`lValueProd`](../../../../Lib/SiegelWeil/Tower/FiniteTateIntegral.lean/02-lValueProd-and-2-more.md#frag-579e9da0), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`lRatioProd`](03-lRatioProd.md#frag-aa5e4413), [`CriticalPair.lValueProd_mul_inv_eq`](05-CriticalPair.lValueProd_mul_inv_eq.md#frag-21e31bd6), [`places_twistModulus`](../../../OneLift/ComparisonOperator/ExchangeData.lean/31-places_twistModulus.md#frag-9d1f8097)</sub>
+<sub>`frag:c945d756` · L232–238 · uses [`lValueProd`](../../../../Lib/SiegelWeil/Tower/FiniteTateIntegral.lean/02-lValueProd-and-2-more.md#frag-579e9da0), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`lRatioProd`](03-lRatioProd.md#frag-aa5e4413), [`CriticalPair.lValueProd_mul_inv_eq`](05-CriticalPair.lValueProd_mul_inv_eq.md#frag-21e31bd6), [`places_twistModulus`](../../../OneLift/ComparisonOperator/ExchangeData.lean/31-places_twistModulus.md#frag-9d1f8097)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

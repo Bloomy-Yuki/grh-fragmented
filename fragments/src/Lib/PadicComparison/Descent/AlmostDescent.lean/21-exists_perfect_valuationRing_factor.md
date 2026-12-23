@@ -149,7 +149,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨⟨.of S V, hV_perf⟩, α.toLinearMap, β.toLinearMap, rfl, inferInstance,
     iff_dvd_total.mpr hV_total⟩
 ```
-<sub>`frag:cda2da3c` · L554–617 · uses [`isReduced_of_perfectRing`](../../../General/Algebra/PerfectAlgebras.lean/06-isReduced_of_perfectRing.md#frag-5a1c27b7), [`perfectRing_of_pow_surjective`](../../../General/Algebra/PerfectAlgebras.lean/11-perfectRing_of_pow_surjective.md#frag-dfaa33a8), [`natCast_eq_zero_of_algebra_oFlat`](../../../General/Algebra/PerfectAlgebras.lean/04-natCast_eq_zero_of_algebra_oFlat-and-3-more.md#frag-9bab54d4)</sub>
+<sub>`frag:cda2da3c` · L554–617 · uses [`PerfectAlg`](../../../General/Algebra/PerfectAlgebras.lean/03-PerfectAlg-and-3-more.md#frag-3be37a01), [`isReduced_of_perfectRing`](../../../General/Algebra/PerfectAlgebras.lean/06-isReduced_of_perfectRing.md#frag-5a1c27b7), [`perfectRing_of_pow_surjective`](../../../General/Algebra/PerfectAlgebras.lean/11-perfectRing_of_pow_surjective.md#frag-dfaa33a8), [`natCast_eq_zero_of_algebra_oFlat`](../../../General/Algebra/PerfectAlgebras.lean/04-natCast_eq_zero_of_algebra_oFlat-and-3-more.md#frag-9bab54d4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

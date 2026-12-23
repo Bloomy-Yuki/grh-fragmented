@@ -41,6 +41,7 @@ $$x^{999}\le \frac{a}{x_1}\le\frac{b}{x^{999}}.$$
 - [`a`](../AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`x₁`, `x`, `b`](../AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`le_constantBound`](../Magnitudes.lean/03-le_constantBound.md#frag-c1b11e9d) · `src/New/Reduction/Data/Magnitudes.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -94,7 +95,7 @@ Proof by comparing logarithms.
         ≤ exp (D.logB - 999 * D.logX) := exp_le_exp.2 (by linarith [D.logX_le_logX₁])
       _ = D.b / D.x ^ 999 := by simp [exp_sub, ← exp_nat_mul]
 ```
-<sub>`frag:f1ab6bf9` · L207–219 · uses [`le_constantBound`](../Magnitudes.lean/03-le_constantBound.md#frag-c1b11e9d), [`a`](../AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`x₁`](../AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`x`](../AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`b`](../AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049)</sub>
+<sub>`frag:f1ab6bf9` · L207–219 · uses [`le_constantBound`](../Magnitudes.lean/03-le_constantBound.md#frag-c1b11e9d), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`a`](../AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`x₁`](../AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`x`](../AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`b`](../AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

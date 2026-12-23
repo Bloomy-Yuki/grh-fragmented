@@ -40,7 +40,8 @@ content_hash: a9d85fef11ac
 - [`IsIntMatrix`](22-intVectors-and-2-more.md#frag-c8700334)
 - [`IsIntMatrix.mul`](23-IsIntMatrix.add-and-7-more.md#frag-12b7b623)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`liftIntegralFn_mul`](39-liftIntegralFn_mul.md#frag-02af2418)
 <!-- /frag:links -->
 
 <a id="frag-574d80e9"></a>

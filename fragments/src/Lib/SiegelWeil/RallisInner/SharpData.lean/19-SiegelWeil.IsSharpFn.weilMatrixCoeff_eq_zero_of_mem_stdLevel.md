@@ -38,6 +38,11 @@ content_hash: d6a5b68d0baa
 
 **Depends on:**
 - [`SiegelWeil.IsSharpFn`](15-SiegelWeil.IsSharpFn.md#frag-f4234bb5)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`weilMatrixCoeff`](../Doubling.lean/06-cosetTerm-and-2-more.md#frag-cd72de87) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`vacuumDatum`](../../../Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-f51f19f1) · `src/Lib/Weil/DualPair/KernelLaws.lean`
@@ -74,7 +79,7 @@ lemma SiegelWeil.IsSharpFn.weilMatrixCoeff_eq_zero_of_mem_stdLevel_of_notMem
   rw [weilMatrixCoeff, pairWeil_stdLevel_vacuumDatum]
   simp [vacuumDatum, h_sum, ↓ isConjDisjoint_places, ↓ dataInner_schrodingerOp, ↓ localInner_liftFn]
 ```
-<sub>`frag:1ef70bd1` · L571–581 · uses [`SiegelWeil.IsSharpFn`](15-SiegelWeil.IsSharpFn.md#frag-f4234bb5), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`weilMatrixCoeff`](../Doubling.lean/06-cosetTerm-and-2-more.md#frag-cd72de87), [`vacuumDatum`](../../../Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-f51f19f1), [`vecToMatrix`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`Modulus.reductionGL`](../../../Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64), [`SiegelWeil.IsSharpFn.eq_zero_or_eq_zero`](17-SiegelWeil.IsSharpFn.eq_zero_or_eq_zero.md#frag-d3a431f8), [`SiegelWeil.pairWeil_stdLevel_vacuumDatum`](18-SiegelWeil.pairWeil_stdLevel_vacuumDatum.md#frag-ad280a9d) +3 more</sub>
+<sub>`frag:1ef70bd1` · L571–581 · uses [`SiegelWeil.IsSharpFn`](15-SiegelWeil.IsSharpFn.md#frag-f4234bb5), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`weilMatrixCoeff`](../Doubling.lean/06-cosetTerm-and-2-more.md#frag-cd72de87) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -42,6 +42,8 @@ content_hash: 7b572586bd4c
 
 **Used by:**
 - [`exists_tensorPush_ne_zero_of_isChain`](19-exists_tensorPush_ne_zero_of_isChain.md#frag-b9816f77)
+- [`exists_maximal_tensorPush_ne_zero`](20-exists_maximal_tensorPush_ne_zero.md#frag-f3d59549)
+- [`tensorPush_quotient_ne_zero`](22-tensorPush_quotient_ne_zero.md#frag-92ead70e)
 - [`faithfullyFlat_descent`](23-faithfullyFlat_descent.md#frag-565cf2a5)
 - [`exists_tensorPush_ne_zero_and_dvd_total`](25-exists_tensorPush_ne_zero_and_dvd_total.md#frag-2d844634)
 - [`isCover_reprMap_of_forall_subsingleton`](26-isCover_reprMap_of_forall_subsingleton.md#frag-3e23e50a)
@@ -58,7 +60,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 instance (priority := low) [Algebra V S] : Algebra V a.obj := .compHom _ (algebraMap V S)
 ```
-<sub>`frag:3e925bad` · L441–441</sub>
+<sub>`frag:3e925bad` · L441–441 · uses [`PerfectAlg`](../../../General/Algebra/PerfectAlgebras.lean/03-PerfectAlg-and-3-more.md#frag-3be37a01)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -79,7 +81,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 instance [Algebra V S] : IsScalarTower V S a.obj := .of_compHom ..
 ```
-<sub>`frag:f2e4cc82` · L444–444</sub>
+<sub>`frag:f2e4cc82` · L444–444 · uses [`PerfectAlg`](../../../General/Algebra/PerfectAlgebras.lean/03-PerfectAlg-and-3-more.md#frag-3be37a01)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 30ac471fd6f4
 **Depends on:**
 - [`HasLargeGap`, `formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`Shape.BesselIndex`, `Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`, `J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`HCParam.dsCoeffInFrame`, `DiscreteSeries.frameEquiv`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-65b8abbd) · `src/Lib/Weil/Periods/Grading.lean`
 - [`convolve`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-6351cfe1) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -50,14 +51,19 @@ content_hash: 30ac471fd6f4
 - [`isIdempotentKernel_dsCoeffInFrame`](../../../../Lib/Weil/Periods/Grading.lean/50-isIdempotentKernel_dsCoeffInFrame.md#frag-c9af657d) · `src/Lib/Weil/Periods/Grading.lean`
 - [`isBoundedMeasurable_formalDegree_mul_dsCoeffInFrame`](02-isBoundedMeasurable_formalDegree_mul_dsCoeffInFram-and-1-more.md#frag-36f1a591)
 - [`Bumps`, `bumpDeriv`](../../../../Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean/20-Bumps-and-1-more.md#frag-81203c6f) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
+- [`New.DiscreteSeries.UnitarySignFrame`](../LargeFunction.lean/02-New.DiscreteSeries.UnitarySignFrame.md#frag-c2fba7de) · `src/New/Spanning/Bessel/LargeFunction.lean`
 - [`DiscreteSeries.measurePreserving_frameEquiv`, `DiscreteSeries.integral_comp_frameEquiv`](../../../../Lib/Weil/Periods/Grading.lean/49-continuous_dsCoeffInFrame-and-2-more.md#frag-f0358ab3) · `src/Lib/Weil/Periods/Grading.lean`
 - [`convolve_formalDegree_mul_dsCoeffInFrame_comp_frameEquiv`](05-convolve_formalDegree_mul_dsCoeffInFrame_comp_frameEquiv.md#frag-f47a2975)
 - [`integrable_convolve`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/08-integrable_convolve.md#frag-602e94bd) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
+- [`IsBoundedMeasurable.convolve_assoc`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/12-IsBoundedMeasurable.convolve_assoc.md#frag-122a3e05) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
 - [`convolve_formalDegree_mul_dsCoeffInFrame_self`](04-convolve_formalDegree_mul_dsCoeffInFrame_self.md#frag-21d54b6e)
 - [`exists_mem_filtration_smear_word`](03-exists_mem_filtration_smear_word.md#frag-e5fc1538)
 - [`HCParam.HasLargeGap.norm_sq_eq_formalDegree_mul_integral`](06-HCParam.HasLargeGap.norm_sq_eq_formalDegree_mul_integral.md#frag-7ffe5130)
+- [`IsBoundedMeasurable.continuous_convolve`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/09-IsBoundedMeasurable.continuous_convolve.md#frag-ee4b7b83) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
 - [`hasDerivAt_smear`](../../../../Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean/25-hasDerivAt_smear.md#frag-c6d83840) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
 - [`conj`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`word`](../../../../Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-4383775f) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`apply_eq_sum`](../../../../Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean/10-map_single_mul_single-and-3-more.md#frag-df21f9c9) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 
 **Used by:**
 - [`IsBesselFunction.hasSchurBound_of_convolve_eq`](10-IsBesselFunction.hasSchurBound_of_convolve_eq.md#frag-20ebc3de)
@@ -98,7 +104,7 @@ theorem exists_derivative_kernels (h_gap : l.HasLargeGap A)
             (∑ a : 𝔰.BesselIndex, ∑ b : 𝔰.BesselIndex,
               Z a b • convolve F (X ((a, b) :: w)) (γ t)) t := by
 ```
-<sub>`frag:527b8e2c` · L164–188 · uses [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`HCParam.dsCoeffInFrame`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-65b8abbd), [`convolve`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-6351cfe1), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`IsBoundedMeasurable`](../../../../Lib/General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb)</sub>
+<sub>`frag:527b8e2c` · L164–188 · uses [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`HCParam.dsCoeffInFrame`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-65b8abbd), [`convolve`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-6351cfe1), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -172,7 +178,7 @@ TODO(agent): one line saying what this block is.
 
 end Kernels
 ```
-<sub>`frag:35bcd227` · L190–243 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`HCParam.dsCoeffInFrame`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-65b8abbd), [`smear`](../../../../Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean/23-smear.md#frag-0573cecc), [`New.HCParam.dsCoeffSmooth`](../../../../Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2), [`HCParam.dsGenerator`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-28ebd08e), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`exists_smear_dsCoeffSmooth_eq`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/17-exists_smear_dsCoeffSmooth_eq.md#frag-02c446f7) +18 more</sub>
+<sub>`frag:35bcd227` · L190–243 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`HCParam.dsCoeffInFrame`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-65b8abbd), [`smear`](../../../../Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean/23-smear.md#frag-0573cecc), [`New.HCParam.dsCoeffSmooth`](../../../../Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2), [`HCParam.dsGenerator`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-28ebd08e), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) +24 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

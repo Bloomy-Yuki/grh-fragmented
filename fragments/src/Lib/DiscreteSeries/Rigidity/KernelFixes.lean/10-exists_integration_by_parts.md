@@ -37,10 +37,13 @@ content_hash: 34a22d52145a
 
 **Depends on:**
 - [`HasLargeGap`, `dsKernel`, `formalDegree`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsUnitaryRep`](../RepresentationsAndCasimirs.lean/03-IsUnitaryRep.md#frag-4e9e3ec5) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
-- [`IsDerivedAction`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
-- [`integratedRep`](03-integratedRep.md#frag-492dffd6)
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`IsDerivedAction`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`integratedRep`](03-integratedRep.md#frag-492dffd6)
+- [`HCParam.DsModule`, `HCParam.dsGenerator`, `HCParam.dsAction`](../../FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`integrable_smul_rep`](06-integrable_smul_rep.md#frag-a86c2296)
 - [`integrable_mul_norm_pow`](../../FlenstedJensen/SquareIntegrability.lean/20-integrable_mul_norm_pow.md#frag-7732139b) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`New.strongIntegral_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/05-New.strongIntegral_apply-and-1-more.md#frag-2e294b7b) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
@@ -81,7 +84,7 @@ theorem exists_integration_by_parts (hg : l.HasLargeGap A) (hu : IsUnitaryRep A 
       ∀ (Y : Matrix n n ℂ) (f : (-l).DsModule) (v : M),
         P f (ι (ρ Y v)) = -P ((-l).dsAction Y f) (ι v) := by
 ```
-<sub>`frag:c231ff82` · L195–208 · uses [`HasLargeGap`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`IsUnitaryRep`](../RepresentationsAndCasimirs.lean/03-IsUnitaryRep.md#frag-4e9e3ec5), [`IsDerivedAction`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb), [`integratedRep`](03-integratedRep.md#frag-492dffd6), [`dsKernel`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-63aff901)</sub>
+<sub>`frag:c231ff82` · L195–208 · uses [`HasLargeGap`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsUnitaryRep`](../RepresentationsAndCasimirs.lean/03-IsUnitaryRep.md#frag-4e9e3ec5), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`IsDerivedAction`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb), [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`integratedRep`](03-integratedRep.md#frag-492dffd6), [`dsKernel`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-63aff901) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -148,7 +151,7 @@ TODO(agent): one line saying what this block is.
     simp [↓map_add, P, integratedRep, h_int, h_real, strongIntegral_apply]
     abel
 ```
-<sub>`frag:8bacd641` · L210–256 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`integrable_smul_rep`](06-integrable_smul_rep.md#frag-a86c2296), [`integrable_mul_norm_pow`](../../FlenstedJensen/SquareIntegrability.lean/20-integrable_mul_norm_pow.md#frag-7732139b), [`integratedRep`](03-integratedRep.md#frag-492dffd6), [`New.strongIntegral_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/05-New.strongIntegral_apply-and-1-more.md#frag-2e294b7b), [`unitaryLie`](../../FlenstedJensen/Defs.lean/02-unitaryLie.md#frag-c4288e17), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`expU`](../../FlenstedJensen/Defs.lean/03-expU.md#frag-05801e13) +6 more</sub>
+<sub>`frag:8bacd641` · L210–256 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`integrable_smul_rep`](06-integrable_smul_rep.md#frag-a86c2296), [`integrable_mul_norm_pow`](../../FlenstedJensen/SquareIntegrability.lean/20-integrable_mul_norm_pow.md#frag-7732139b), [`integratedRep`](03-integratedRep.md#frag-492dffd6), [`New.strongIntegral_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/05-New.strongIntegral_apply-and-1-more.md#frag-2e294b7b), [`unitaryLie`](../../FlenstedJensen/Defs.lean/02-unitaryLie.md#frag-c4288e17), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

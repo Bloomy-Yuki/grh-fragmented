@@ -37,6 +37,8 @@ content_hash: c650c6fc5635
 
 **Depends on:**
 - [`LevelForm`, `placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467)
+- [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1)
+- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stdLevelIndex`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`smoothPairing`](../SmoothAlgebraicForms.lean/09-smoothPairing.md#frag-717bbf6f) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
@@ -88,7 +90,7 @@ def LevelForm.innerAt :
             mulVec, mul_sum] using gramForm_map_weightRep σ γ u v)).compl₂
     (toSmoothForm (χ := χ)) ∘ₛₗ toSmoothForm (χ := χ) (e := e)
 ```
-<sub>`frag:c09dbd4c` · L555–569 · uses [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`stdLevelIndex`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`smoothPairing`](../SmoothAlgebraicForms.lean/09-smoothPairing.md#frag-717bbf6f), [`weylGramOver`](../../../GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-d5fe0dc8), [`gramForm_apply`](../../../GLn/SchurModule/SchurOrthogonality.lean/03-gramForm_apply.md#frag-398246f7), [`gramForm_map_weightRep`](../../../GLn/SchurModule/SchurNorm.lean/15-gramForm_map_weightRep.md#frag-9ffefb21) +1 more</sub>
+<sub>`frag:c09dbd4c` · L555–569 · uses [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`stdLevelIndex`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`smoothPairing`](../SmoothAlgebraicForms.lean/09-smoothPairing.md#frag-717bbf6f), [`weylGramOver`](../../../GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-d5fe0dc8) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -140,7 +140,7 @@ TODO(agent): one line saying what this block is.
     have h_dvd : Ψ f ∣ e * Ψ g := pi_dvd_iff.mpr fun t ↦ by simp [Ψ, e, apply_ite (ψ t f ∣ ·)]
     exact (monoidOf M).map_dvd_map.mpr ⟨e, he, h_dvd⟩
 ```
-<sub>`frag:56ea00de` · L469–510 · uses [`isReduced_of_perfectRing`](../../../General/Algebra/PerfectAlgebras.lean/06-isReduced_of_perfectRing.md#frag-5a1c27b7), [`perfectRing_of_pow_surjective`](../../../General/Algebra/PerfectAlgebras.lean/11-perfectRing_of_pow_surjective.md#frag-dfaa33a8), [`natCast_eq_zero_of_algebra_oFlat`](../../../General/Algebra/PerfectAlgebras.lean/04-natCast_eq_zero_of_algebra_oFlat-and-3-more.md#frag-9bab54d4), [`tensorPush`](10-tensorPush.md#frag-848bdd72), [`one_tmul_eq_zero_of_tensorPush`](17-one_tmul_eq_zero_of_tensorPush.md#frag-c96534dc), [`tensorPush_comp`](13-tensorCoeffMap_comp-and-3-more.md#frag-6661c428)</sub>
+<sub>`frag:56ea00de` · L469–510 · uses [`isReduced_of_perfectRing`](../../../General/Algebra/PerfectAlgebras.lean/06-isReduced_of_perfectRing.md#frag-5a1c27b7), [`perfectRing_of_pow_surjective`](../../../General/Algebra/PerfectAlgebras.lean/11-perfectRing_of_pow_surjective.md#frag-dfaa33a8), [`natCast_eq_zero_of_algebra_oFlat`](../../../General/Algebra/PerfectAlgebras.lean/04-natCast_eq_zero_of_algebra_oFlat-and-3-more.md#frag-9bab54d4), [`PerfectAlg`](../../../General/Algebra/PerfectAlgebras.lean/03-PerfectAlg-and-3-more.md#frag-3be37a01), [`tensorPush`](10-tensorPush.md#frag-848bdd72), [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`relFreeAbOfHom`](16-relFreeAbOfHom.md#frag-a60fdcda), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

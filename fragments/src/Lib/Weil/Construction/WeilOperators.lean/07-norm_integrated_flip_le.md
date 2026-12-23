@@ -38,6 +38,7 @@ content_hash: 6871dc9ce312
 
 **Depends on:**
 - [`Rep`](../HeisenbergModel.lean/03-Rep.md#frag-1119c5ba) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`Rep.integrated`](../HeisenbergModel.lean/30-Rep.integrated.md#frag-c69c7eb2) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`kernelIntegral`](../HeisenbergModel.lean/20-kernelIntegral.md#frag-02823fd7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
@@ -65,7 +66,7 @@ lemma norm_integrated_flip_le (R : H.Rep (Model H)) : ‖R.integrated.flip v‖ 
   · rw [one_mul]
   · exact zero_le_one
 ```
-<sub>`frag:8a287026` · L194–201 · uses [`Rep`](../HeisenbergModel.lean/03-Rep.md#frag-1119c5ba), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`Rep.integrated`](../HeisenbergModel.lean/30-Rep.integrated.md#frag-c69c7eb2), [`kernelIntegral`](../HeisenbergModel.lean/20-kernelIntegral.md#frag-02823fd7)</sub>
+<sub>`frag:8a287026` · L194–201 · uses [`Rep`](../HeisenbergModel.lean/03-Rep.md#frag-1119c5ba), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`Rep.integrated`](../HeisenbergModel.lean/30-Rep.integrated.md#frag-c69c7eb2), [`kernelIntegral`](../HeisenbergModel.lean/20-kernelIntegral.md#frag-02823fd7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

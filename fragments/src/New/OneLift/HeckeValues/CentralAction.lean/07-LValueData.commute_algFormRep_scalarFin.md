@@ -39,9 +39,12 @@ content_hash: f4b9e7f4b61b
 **Depends on:**
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`scalarFin`](../../../../Lib/Weil/DualPair/FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 - [`Seesaw.commute_scalarFin`](../../../../Lib/Weil/DualPair/FiniteAction.lean/04-Seesaw.commute_scalarFin.md#frag-8b4f633b) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 
@@ -65,7 +68,7 @@ lemma LValueData.commute_algFormRep_scalarFin (ν : unitary (𝔸f D.E)) (g : Gf
       (algFormRep Y.descentPair.columnCount Y.descentPair.detExp g) :=
   (commute_scalarFin g).map _
 ```
-<sub>`frag:6d6a17f8` · L124–129 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`scalarFin`](../../../../Lib/Weil/DualPair/FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b), [`Seesaw.commute_scalarFin`](../../../../Lib/Weil/DualPair/FiniteAction.lean/04-Seesaw.commute_scalarFin.md#frag-8b4f633b)</sub>
+<sub>`frag:6d6a17f8` · L124–129 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

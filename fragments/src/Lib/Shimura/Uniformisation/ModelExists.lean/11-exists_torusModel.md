@@ -37,11 +37,15 @@ content_hash: 4f9972671b46
 
 **Depends on:**
 - [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`_root_.New.ThetaTori.PeriodMap`](../../ThetaModuli/PELThetaTori.lean/13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`ThetaObject.TorusModel`](../TorusModel.lean/02-ThetaObject.TorusModel.md#frag-8b62c300) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`fullStructure`](../TorusModel.lean/08-fullStructure.md#frag-e59c72f5) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`FullLevelStructure`](../../ThetaModuli/ThetaFamilyRigidity.lean/19-FullLevelStructure.md#frag-07368d3f) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`IsReflection`](../AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-854bf726) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`isProjEmbedding`](../../ThetaModuli/ThetaFamilyRigidity.lean/07-isProjEmbedding.md#frag-27afe01b) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`smoothOfRelativeDimension`](../../ThetaModuli/ThetaFamilyRigidity.lean/05-smoothOfRelativeDimension.md#frag-1aadd2ab) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
@@ -53,6 +57,8 @@ content_hash: 4f9972671b46
 - [`expMap_apply_toRealVectors_eq_torsionPoint_of_two_smul_mem_ker`](08-expMap_apply_toRealVectors_eq_torsionPoint_of_two_smul_mem_k.md#frag-859502e9)
 - [`lattice_subset_range_of_expMap_eq_torsionPoint`](05-lattice_subset_range_of_expMap_eq_torsionPoint.md#frag-62231512)
 - [`bijective_of_lattice_subset_range`](09-bijective_of_lattice_subset_range.md#frag-3de9c4ec)
+- [`Uniformisation.linear_ext`](../HolomorphicFamilies.lean/30-Uniformisation.linear_ext.md#frag-cc2da253) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`Uniformisation.hasSignature_iff`](../HolomorphicFamilies.lean/29-Uniformisation.hasSignature_iff.md#frag-57df1740) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`isGroupBaseChange`](../../ThetaModuli/ThetaFamilyRigidity.lean/04-isGroupBaseChange.md#frag-5a5662c8) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`exists_matrix_torsionPoint_eq_expMap`](07-exists_matrix_torsionPoint_eq_expMap.md#frag-27801c16)
 - [`IsPeriodMap`](../AdelicFrames.lean/18-frameLattice-and-1-more.md#frag-b5a21ee9) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
@@ -83,7 +89,7 @@ lemma exists_torusModel
       ∃ᵉ (Y : ThetaTori.PeriodMap D g ℓ (Fin d → ℂ)) (m : x.TorusModel Y),
       m.fullStructure.torsionPoint = e.torsionPoint ∧ IsReflection ℓ := by
 ```
-<sub>`frag:55712098` · L406–415 · uses [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.ThetaTori.PeriodMap`](../../ThetaModuli/PELThetaTori.lean/13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`ThetaObject.TorusModel`](../TorusModel.lean/02-ThetaObject.TorusModel.md#frag-8b62c300), [`fullStructure`](../TorusModel.lean/08-fullStructure.md#frag-e59c72f5), [`IsReflection`](../AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-854bf726)</sub>
+<sub>`frag:55712098` · L406–415 · uses [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.ThetaTori.PeriodMap`](../../ThetaModuli/PELThetaTori.lean/13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`ThetaObject.TorusModel`](../TorusModel.lean/02-ThetaObject.TorusModel.md#frag-8b62c300) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -171,7 +177,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Variety
 ```
-<sub>`frag:6ec621c1` · L417–484 · uses [`isProjEmbedding`](../../ThetaModuli/ThetaFamilyRigidity.lean/07-isProjEmbedding.md#frag-27afe01b), [`smoothOfRelativeDimension`](../../ThetaModuli/ThetaFamilyRigidity.lean/05-smoothOfRelativeDimension.md#frag-1aadd2ab), [`cmEmbedding`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-a447bf97), [`exists_mixedEquiv`](../../../Adelic/Adeles/AdditiveCharacter.lean/19-exists_mixedEquiv.md#frag-755e8404), [`exists_expMap_apply_cmEmbedding_eq_smul`](06-exists_expMap_apply_cmEmbedding_eq_smul.md#frag-12bfea4a), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`frameTorsionClass`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243), [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a) +11 more</sub>
+<sub>`frag:6ec621c1` · L417–484 · uses [`isProjEmbedding`](../../ThetaModuli/ThetaFamilyRigidity.lean/07-isProjEmbedding.md#frag-27afe01b), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`smoothOfRelativeDimension`](../../ThetaModuli/ThetaFamilyRigidity.lean/05-smoothOfRelativeDimension.md#frag-1aadd2ab), [`cmEmbedding`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-a447bf97), [`exists_mixedEquiv`](../../../Adelic/Adeles/AdditiveCharacter.lean/19-exists_mixedEquiv.md#frag-755e8404), [`exists_expMap_apply_cmEmbedding_eq_smul`](06-exists_expMap_apply_cmEmbedding_eq_smul.md#frag-12bfea4a) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

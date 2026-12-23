@@ -39,13 +39,17 @@ content_hash: e358ec1ebe34
 **Depends on:**
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`classAut`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`chosenLevel`, `trivialLift`](../CharacterLift.lean/13-chosenLevel-and-1-more.md#frag-da6b2bc1) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`LValueData.normalizedCentralOp`](02-LValueData.centralRep-and-1-more.md#frag-e26f531b)
+- [`Γf`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`kernelForm`](../CharacterLift.lean/12-kernelForm.md#frag-ade70b39) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`kernelForm_invariant`](../CharacterLift.lean/14-kernelForm_invariant.md#frag-2a56c04a) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`apply_doubleCoset_out`](../../../../Lib/Adelic/Hecke/ClassSums.lean/12-apply_doubleCoset_out.md#frag-a8c8bd43) · `src/Lib/Adelic/Hecke/ClassSums.lean`
@@ -86,7 +90,7 @@ lemma LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent
     ∑ c : StdClasses Y.chosenLevel, Y.normalizedCentralOp (s c) y ∈
       Y.descentPair.normalizedDescent.ker := by
 ```
-<sub>`frag:7619b30f` · L210–225 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`classAut`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c), [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`chosenLevel`](../CharacterLift.lean/13-chosenLevel-and-1-more.md#frag-da6b2bc1), [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d) +2 more</sub>
+<sub>`frag:7619b30f` · L210–225 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`classAut`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c), [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`chosenLevel`](../CharacterLift.lean/13-chosenLevel-and-1-more.md#frag-da6b2bc1), [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +132,7 @@ TODO(agent): one line saying what this block is.
         rw [h_translate]
         exact mem_orthogonal_singleton_iff_inner_right.1 hy
 ```
-<sub>`frag:70bbd54a` · L227–248 · uses [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`chosenLevel`](../CharacterLift.lean/13-chosenLevel-and-1-more.md#frag-da6b2bc1), [`kernelForm`](../CharacterLift.lean/12-kernelForm.md#frag-ade70b39), [`kernelForm_invariant`](../CharacterLift.lean/14-kernelForm_invariant.md#frag-2a56c04a), [`apply_doubleCoset_out`](../../../../Lib/Adelic/Hecke/ClassSums.lean/12-apply_doubleCoset_out.md#frag-a8c8bd43), [`trivialLift`](../CharacterLift.lean/13-chosenLevel-and-1-more.md#frag-b03d1e40), [`stdClassSum`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-c04c0024), [`classSum`](../../../../Lib/Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789) +6 more</sub>
+<sub>`frag:70bbd54a` · L227–248 · uses [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`chosenLevel`](../CharacterLift.lean/13-chosenLevel-and-1-more.md#frag-da6b2bc1), [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`kernelForm`](../CharacterLift.lean/12-kernelForm.md#frag-ade70b39), [`kernelForm_invariant`](../CharacterLift.lean/14-kernelForm_invariant.md#frag-2a56c04a) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -63,15 +63,32 @@ content_hash: e60ad9f9dc0c
 - [`enorm_integral_besselKernel_le`](../../RemainingTerms/Size.lean/12-enorm_integral_besselKernel_le.md#frag-ce47f42b) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [`hasSum_amplitudeSum_fibre`](../../RemainingTerms/Size.lean/21-hasSum_amplitudeSum_fibre.md#frag-51caa4a4) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [commands](../../Unfolding/AmplitudeSums.lean/01-imports.md#frag-0b6ad93c) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
-- [`enorm_besselKernel_sub_cut_le`](../../Unfolding/AmplitudeSums.lean/18-enorm_besselKernel_sub_cut_le.md#frag-ce189669) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`besselFn_mul_of_mem_classUnipotent`](../../Unfolding/AmplitudeSums.lean/07-besselFn_mul_of_mem_classUnipotent.md#frag-17c6d3ac) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`besselKernel_besselU_mul`](../../Unfolding/AmplitudeSums.lean/08-besselKernel_besselU_mul.md#frag-2ee3361a) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`le_scaledBesselLengthProd_mul`](../../Unfolding/AmplitudeSums.lean/14-le_scaledBesselLengthProd_mul.md#frag-bc5ee8e4) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`pow_mul_pow_mul_prod_enorm_le`](../../Unfolding/AmplitudeSums.lean/15-pow_mul_pow_mul_prod_enorm_le.md#frag-e338b452) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`pow_mul_prod_enorm_le_majorant`](../../Unfolding/AmplitudeSums.lean/16-pow_mul_prod_enorm_le_majorant.md#frag-4410fcd8) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`pow_mul_prod_enorm_le_bound`](../../Unfolding/AmplitudeSums.lean/17-pow_mul_prod_enorm_le_bound.md#frag-868641c0) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`enorm_besselKernel_sub_cut_le`](../../Unfolding/AmplitudeSums.lean/18-enorm_besselKernel_sub_cut_le.md#frag-2f77e532) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
 - [`exists_tsum_classCutoff_mul_prod_enorm_le`](../../Unfolding/AmplitudeSums.lean/24-exists_tsum_classCutoff_mul_prod_enorm_le.md#frag-6586d29e) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
-- [`hasSum_amplitudeSum_of_cutoff`](../../Unfolding/AmplitudeSums.lean/33-hasSum_amplitudeSum_of_cutoff.md#frag-44599912) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`tsum_amplitudeMajorant_lt_top`](../../Unfolding/AmplitudeSums.lean/25-tsum_amplitudeMajorant_lt_top.md#frag-8d3eea65) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`tsum_lintegral_enorm_besselKernel_sub_cut_le`](../../Unfolding/AmplitudeSums.lean/26-tsum_lintegral_enorm_besselKernel_sub_cut_le.md#frag-e6586deb) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`summable_amplitude`](../../Unfolding/AmplitudeSums.lean/27-summable_amplitude.md#frag-f5ccfdeb) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`hasSum_amplitudeSum_of_cutoff`](../../Unfolding/AmplitudeSums.lean/33-hasSum_amplitudeSum_of_cutoff.md#frag-04e35212) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`amplitudeSum_mul_mul_inv`](../../Unfolding/AmplitudeSums.lean/34-amplitudeSum_mul_mul_inv.md#frag-21c3116f) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`amplitudeSum_besselU_mul`](../../Unfolding/AmplitudeSums.lean/35-amplitudeSum_besselU_mul.md#frag-45ca6a43) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`amplitudeSum_eq_zero_of_not_agrees`](../../Unfolding/AmplitudeSums.lean/36-amplitudeSum_eq_zero_of_not_agrees.md#frag-baa70dfc) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
 - [`besselFn_adelicToInf_mul_eq_prod_wave_smul`](../../Unfolding/BesselLevelStructure.lean/16-besselFn_adelicToInf_mul_eq_prod_wave_smul.md#frag-51c0ab76) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`besselFn_ratToInf_mul`](../../Unfolding/BesselLevelStructure.lean/17-besselFn_ratToInf_mul.md#frag-2c051474) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`integral_besselKernel_eq_zero_of_not_charsAgree`](../../Unfolding/Climbing.lean/31-integral_besselKernel_eq_zero_of_not_charsAgree.md#frag-1e68bdb1) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`amplitudeSum_eq_zero_of_not_charsAgree`](../../Unfolding/Climbing.lean/32-amplitudeSum_eq_zero_of_not_charsAgree.md#frag-8faefe0f) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [commands](../../Unfolding/CutoffIntegral.lean/01-imports.md#frag-faf9def0) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [`continuous_besselFn`, `continuous_besselKernel`](../../Unfolding/CutoffIntegral.lean/02-continuous_besselFn-and-1-more.md#frag-45568b1f) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [`enorm_besselKernel`](../../Unfolding/CutoffIntegral.lean/03-enorm_besselKernel.md#frag-e53c174e) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [`enorm_amplitude_le`](../../Unfolding/CutoffIntegral.lean/04-enorm_amplitude_le.md#frag-b551edca) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
 - [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`besselFn`, `besselKernel`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-74a11c68) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`amplitude`, `amplitudeMajorant`, `amplitudeSum`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-98704a8b) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`amplitudeSum_besselS_eq_zero`](../../Unfolding/SquareExpansion.lean/20-amplitudeSum_besselS_eq_zero.md#frag-36fc493b) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
 - [`besselFn_mul_of_eq_embedH`](../../Unfolding/SquareExpansion.lean/27-besselFn_mul_of_eq_embedH.md#frag-05c98538) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
 - [`exists_unitary_besselFn_mul`](../../Unfolding/SquareExpansion.lean/28-exists_unitary_besselFn_mul.md#frag-45047f8a) · `src/New/Spanning/Unfolding/SquareExpansion.lean`

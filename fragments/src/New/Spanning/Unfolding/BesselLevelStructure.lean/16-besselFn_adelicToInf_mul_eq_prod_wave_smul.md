@@ -38,6 +38,8 @@ content_hash: 43c4963a93fb
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76) · `src/New/Spanning/Bessel/Basic.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -69,7 +71,7 @@ lemma besselFn_adelicToInf_mul_eq_prod_wave_smul {x : S.G (𝔸 E)} {side : Full
     S.besselFn side (S.adelicToInf x * y) =
       (∏ v : InfinitePlace E, wave (simpleRootSum (S.adelicToInf x v))) • S.besselFn side y := by
 ```
-<sub>`frag:51c0ab76` · L337–344 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselFn`](../Setup.lean/17-besselFn-and-3-more.md#frag-74a11c68), [`adelicToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-2c007fbb), [`wave`](../../../../Lib/General/Groups/BesselGroups.lean/05-wave.md#frag-4e47bdb4), [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02)</sub>
+<sub>`frag:51c0ab76` · L337–344 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselFn`](../Setup.lean/17-besselFn-and-3-more.md#frag-74a11c68), [`adelicToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-2c007fbb) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ TODO(agent): one line saying what this block is.
   funext i
   simp [besselFn, h_loc, prod_mul_distrib]
 ```
-<sub>`frag:f42a0b23` · L346–355 · uses [`adelicToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-2c007fbb), [`conj_mem_unitriangular`](../../../../Lib/General/Groups/BesselGroups.lean/13-conj_mem_unitriangular.md#frag-49dd2a07), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`wave`](../../../../Lib/General/Groups/BesselGroups.lean/05-wave.md#frag-4e47bdb4), [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02), [`besselFn`](../Setup.lean/17-besselFn-and-3-more.md#frag-74a11c68)</sub>
+<sub>`frag:f42a0b23` · L346–355 · uses [`adelicToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-2c007fbb), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`conj_mem_unitriangular`](../../../../Lib/General/Groups/BesselGroups.lean/13-conj_mem_unitriangular.md#frag-49dd2a07), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`wave`](../../../../Lib/General/Groups/BesselGroups.lean/05-wave.md#frag-4e47bdb4), [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02), [`besselFn`](../Setup.lean/17-besselFn-and-3-more.md#frag-74a11c68)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

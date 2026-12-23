@@ -143,7 +143,7 @@ TODO(agent): one line saying what this block is.
     simpa using h_char (Pi.single i (star u)) (by simp [star_mem_Ô, hu, Pi.single_apply, apply_ite])
   simpa [↓map_smulₛₗ] using forall_ψf_mul_eq_one_iff.1 h_inv_diff d h_diff
 ```
-<sub>`frag:1ae82f12` · L735–764 · uses [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`xFin`](../../Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`denseRange_algebraMap_finAdele`](../../Adeles/Basic.lean/61-denseRange_algebraMap_finAdele.md#frag-d8bbcf1c), [`ψf`](../../Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d), [`isOpen_Ô`](../../Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-306540e6), [`stdForm_vecAtPoint`](../../Unitary/RationalPoints.lean/09-stdForm_vecAtPoint.md#frag-1857e15a), [`stdForm`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) +4 more</sub>
+<sub>`frag:1ae82f12` · L735–764 · uses [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`xFin`](../../Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`denseRange_algebraMap_finAdele`](../../Adeles/Basic.lean/61-denseRange_algebraMap_finAdele.md#frag-d8bbcf1c), [`ψf`](../../Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d), [`isOpen_Ô`](../../Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-306540e6), [`stdForm_vecAtPoint`](../../Unitary/RationalPoints.lean/09-stdForm_vecAtPoint.md#frag-1857e15a) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

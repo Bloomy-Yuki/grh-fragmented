@@ -37,6 +37,9 @@ content_hash: 76f2049edeb4
 
 **Depends on:**
 - [`periodLift`](53-periodLift.md#frag-d5a86e76)
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`eq_zero_of_integral_choiceFn_thetaKernelPairing`](../ProductsSpan.lean/24-eq_zero_of_integral_choiceFn_thetaKernelPairing.md#frag-7f295330) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`_root_.New.Data.FormTuples`](02-hookNumberMinus-and-5-more.md#frag-38540137)
 - [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
@@ -65,7 +68,7 @@ TODO(agent): one line saying what this block is.
 /-- The map `periodLift j` from good forms on `W_j` to tuples of forms on `V°` is injective. -/
 theorem periodLift_injective : Function.Injective (periodLift j) := by
 ```
-<sub>`frag:f63d35ad` · L1162–1165 · uses [`periodLift`](53-periodLift.md#frag-d5a86e76)</sub>
+<sub>`frag:f63d35ad` · L1162–1165 · uses [`periodLift`](53-periodLift.md#frag-d5a86e76), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +100,7 @@ TODO(agent): one line saying what this block is.
   -- What is left is `c°_i` times the integral to be shown `0`.
   simpa [η, glueFactor_ne_zero] using h_test.symm
 ```
-<sub>`frag:9755b602` · L1167–1178 · uses [`eq_zero_of_integral_choiceFn_thetaKernelPairing`](../ProductsSpan.lean/24-eq_zero_of_integral_choiceFn_thetaKernelPairing.md#frag-7f295330), [`_root_.New.Data.FormTuples`](02-hookNumberMinus-and-5-more.md#frag-38540137), [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`SecondFactorClasses`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-ac4debb0), [`inner_periodLift`](54-inner_periodLift-and-1-more.md#frag-666aac7f), [`thetaKernelPairing`](../ProductsSpan.lean/21-thetaKernelPairing.md#frag-ad8d8e85), [`modKernelBilin_apply`](../../../../Lib/Weil/DualPair/KernelLaws.lean/06-modKernelBilin_apply.md#frag-ff2c7a96), [`glueFactor_ne_zero`](51-glueFactor_ne_zero.md#frag-bf2dfed0)</sub>
+<sub>`frag:9755b602` · L1167–1178 · uses [`eq_zero_of_integral_choiceFn_thetaKernelPairing`](../ProductsSpan.lean/24-eq_zero_of_integral_choiceFn_thetaKernelPairing.md#frag-7f295330), [`_root_.New.Data.FormTuples`](02-hookNumberMinus-and-5-more.md#frag-38540137), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`SecondFactorClasses`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-ac4debb0), [`inner_periodLift`](54-inner_periodLift-and-1-more.md#frag-666aac7f) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

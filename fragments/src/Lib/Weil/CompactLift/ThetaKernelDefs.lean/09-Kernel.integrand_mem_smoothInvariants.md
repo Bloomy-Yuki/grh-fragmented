@@ -39,6 +39,7 @@ content_hash: 236ed6154aed
 **Depends on:**
 - [`AlgForm`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Kernel`](07-Kernel.md#frag-62f79daf)
 - [`smoothInvariants`](../../../Adelic/Hecke/ClassSums.lean/07-smoothInvariants.md#frag-3840e413) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`stdRatPoints`](../../../Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`rightStabilizer`](../../../Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51) · `src/Lib/Adelic/Hecke/ClassSums.lean`
@@ -46,8 +47,10 @@ content_hash: 236ed6154aed
 - [`mem_rightStabilizer`](../../../Adelic/Hecke/ClassSums.lean/03-mem_rightStabilizer.md#frag-f2bb28c8) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
+- [`New.exists_lift_ofAlgForm_eq_smul`](../DefiniteThetaLift.lean/05-New.exists_lift_ofAlgForm_eq_smul.md#frag-96d89f4a) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
 - [`Kernel.lift`](10-Kernel.lift.md#frag-7bcf3007)
 - [`Kernel.lift_equivariant`](11-Kernel.lift_equivariant.md#frag-3ed42dfd)
+- [`IsJointlyInvariant.sum_chain_eq_sum_kernelProduct`](../../../../New/UpperBound/Objects/LiftChains.lean/13-IsJointlyInvariant.sum_chain_eq_sum_kernelProduct.md#frag-1fe39064) · `src/New/UpperBound/Objects/LiftChains.lean`
 <!-- /frag:links -->
 
 <a id="frag-c085e44f"></a>
@@ -69,7 +72,7 @@ weight `(κ, e)` and `h ∈ G'_f`, the integrand `g ↦ jetMap(ω(g, h)Φ)(φ(g)
 lemma Kernel.integrand_mem_smoothInvariants (Φ : S) (φ : AlgForm n κ e) (h : Gf E n') :
     (fun g : Gf E n ↦ k.jetMap (k.ω (g, h) Φ) (φ.val g)) ∈ smoothInvariants stdRatPoints := by
 ```
-<sub>`frag:c085e44f` · L170–178 · uses [`AlgForm`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`smoothInvariants`](../../../Adelic/Hecke/ClassSums.lean/07-smoothInvariants.md#frag-3840e413), [`stdRatPoints`](../../../Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8)</sub>
+<sub>`frag:c085e44f` · L170–178 · uses [`AlgForm`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Kernel`](07-Kernel.md#frag-62f79daf), [`smoothInvariants`](../../../Adelic/Hecke/ClassSums.lean/07-smoothInvariants.md#frag-3840e413), [`stdRatPoints`](../../../Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +109,7 @@ TODO(agent): one line saying what this block is.
       simpa using mem_rightStabilizer.1 (Subgroup.mem_comap.1 ha_Φ) (g, h)
     rw [h_ω_eq, mem_rightStabilizer.1 ha_φ g]
 ```
-<sub>`frag:ae255e93` · L180–196 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`rightStabilizer`](../../../Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51), [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2), [`mem_rightStabilizer`](../../../Adelic/Hecke/ClassSums.lean/03-mem_rightStabilizer.md#frag-f2bb28c8)</sub>
+<sub>`frag:ae255e93` · L180–196 · uses [`Kernel`](07-Kernel.md#frag-62f79daf), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`rightStabilizer`](../../../Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51), [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2), [`mem_rightStabilizer`](../../../Adelic/Hecke/ClassSums.lean/03-mem_rightStabilizer.md#frag-f2bb28c8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

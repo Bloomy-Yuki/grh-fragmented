@@ -39,6 +39,7 @@ content_hash: "309545e09166"
 **Depends on:**
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`substitutionOperator`, `entryWeight`, `scaledIndexWeight`, `indexWeight`, `_root_.New.rootVector`](02-frobGenericMatrix-and-9-more.md#frag-5371a428)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`conjFrobGenericMatrix`](20-conjFrobGenericMatrix.md#frag-64db96b0)
 - [`gaussFiltration`](../RootLemma.lean/05-instance-w-R-IsRealFiltration-adicFiltration-w-and-1-more.md#frag-c6cadbfb) · `src/New/UpperBound/ElementaryDivisors/RootLemma.lean`
 - [`adicFiltration`](../RootLemma.lean/03-IsRealFiltration-and-1-more.md#frag-96a37017) · `src/New/UpperBound/ElementaryDivisors/RootLemma.lean`
@@ -87,7 +88,7 @@ lemma substitutionOperator_conj_mem_gaussFiltration (ha : (a : ℕ) + 1 = (a' : 
         (weight ((ε * (1 - 1 / T.q)) • T.defectWeight (i + ℓ) a a') (exponentOf β) -
           N * n * k * (ℓ + 2) / (2 * T.P ^ ℓ)) := by
 ```
-<sub>`frag:6b4a09f4` · L697–717 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`substitutionOperator`](02-frobGenericMatrix-and-9-more.md#frag-5371a428), [`conjFrobGenericMatrix`](20-conjFrobGenericMatrix.md#frag-64db96b0), [`gaussFiltration`](../RootLemma.lean/05-instance-w-R-IsRealFiltration-adicFiltration-w-and-1-more.md#frag-c6cadbfb), [`adicFiltration`](../RootLemma.lean/03-IsRealFiltration-and-1-more.md#frag-96a37017), [`entryWeight`](02-frobGenericMatrix-and-9-more.md#frag-208b472f), [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c), [`defectWeight`](../TwistingData.lean/05-P-and-9-more.md#frag-ebf857df) +2 more</sub>
+<sub>`frag:6b4a09f4` · L697–717 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`substitutionOperator`](02-frobGenericMatrix-and-9-more.md#frag-5371a428), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`conjFrobGenericMatrix`](20-conjFrobGenericMatrix.md#frag-64db96b0), [`gaussFiltration`](../RootLemma.lean/05-instance-w-R-IsRealFiltration-adicFiltration-w-and-1-more.md#frag-c6cadbfb), [`adicFiltration`](../RootLemma.lean/03-IsRealFiltration-and-1-more.md#frag-96a37017), [`entryWeight`](02-frobGenericMatrix-and-9-more.md#frag-208b472f), [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -144,7 +145,7 @@ TODO(agent): one line saying what this block is.
   rw [show (N * n * k * (ℓ + 2) / (2 * T.P ^ ℓ) : ℝ) = N * n * k * (ℓ + 2) * u by ring]
   exact T.substitutionOperator_mem _ α _ u hα_zero hα_sum h_last h_factor (by positivity)
 ```
-<sub>`frag:fe4fb1ec` · L719–755 · uses [`entryWeight`](02-frobGenericMatrix-and-9-more.md#frag-208b472f), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`abs_entryWeight_le`](26-abs_entryWeight_le.md#frag-bdeacab8), [`one_lt_P`](../TwistingData.lean/08-one_lt_P-and-1-more.md#frag-16ca8c15), [`scaledIndexWeight`](02-frobGenericMatrix-and-9-more.md#frag-f6b0fae9), [`abs_scaledIndexWeight_le`](25-abs_scaledIndexWeight_le.md#frag-82eea410), [`indexWeight`](02-frobGenericMatrix-and-9-more.md#frag-d07617b4), [`_root_.New.rootVector`](02-frobGenericMatrix-and-9-more.md#frag-d2d25f18) +10 more</sub>
+<sub>`frag:fe4fb1ec` · L719–755 · uses [`entryWeight`](02-frobGenericMatrix-and-9-more.md#frag-208b472f), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`abs_entryWeight_le`](26-abs_entryWeight_le.md#frag-bdeacab8), [`one_lt_P`](../TwistingData.lean/08-one_lt_P-and-1-more.md#frag-16ca8c15), [`scaledIndexWeight`](02-frobGenericMatrix-and-9-more.md#frag-f6b0fae9), [`abs_scaledIndexWeight_le`](25-abs_scaledIndexWeight_le.md#frag-82eea410), [`indexWeight`](02-frobGenericMatrix-and-9-more.md#frag-d07617b4) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

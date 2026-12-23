@@ -38,6 +38,7 @@ content_hash: 78c32273331b
 
 **Depends on:**
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b) · `src/Lib/CM/Sigma/Basic.lean`
 - [`dagger`](../../FormalGroup/Resolution.lean/02-dagger-and-1-more.md#frag-4f78a951) · `src/New/Derivatives/FormalGroup/Resolution.lean`
 - [`resolutionVectors`](02-resolutionVectors.md#frag-544bc199)
@@ -70,7 +71,7 @@ lemma map_linearSeries_smul_dagger_resolutionVectors {I : Type} (w : I → P.E s
   simp only [linearSeries, map_sum, MvPowerSeries.smul_eq_C_mul, map_mul, MvPowerSeries.map_C,
     MvPowerSeries.map_X, h_coeff]
 ```
-<sub>`frag:8706062a` · L462–473 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`dagger`](../../FormalGroup/Resolution.lean/02-dagger-and-1-more.md#frag-4f78a951), [`resolutionVectors`](02-resolutionVectors.md#frag-544bc199), [`daggerForms`](../../FormalGroup/Resolution.lean/07-daggerForms.md#frag-d839a180), [`dagger_resolutionVectors`](03-dagger_resolutionVectors.md#frag-d29f1b7e)</sub>
+<sub>`frag:8706062a` · L462–473 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`dagger`](../../FormalGroup/Resolution.lean/02-dagger-and-1-more.md#frag-4f78a951), [`resolutionVectors`](02-resolutionVectors.md#frag-544bc199), [`daggerForms`](../../FormalGroup/Resolution.lean/07-daggerForms.md#frag-d839a180), [`dagger_resolutionVectors`](03-dagger_resolutionVectors.md#frag-d29f1b7e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

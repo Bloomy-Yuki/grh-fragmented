@@ -38,6 +38,7 @@ content_hash: 9f0646b1e5b3
 
 **Depends on:**
 - [`G₁`, `UnipotentParams`, `J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`RealPlace.frameX₀Part`](02-frameVolume-and-1-more.md#frag-da8f85e6)
 - [`unipotentOf`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/17-unipotentOf.md#frag-43e8e383) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
@@ -65,7 +66,7 @@ lemma RealPlace.frameX₀Part_unipotentOf_inv_mul (γ : 𝔰.G₁) (q : 𝔰.Uni
     frameX₀Part ((unipotentOf q)⁻¹ * γ) =
       frameX₀Part γ + q.1ᴴ * Filling.isotropicRows (realFrameGram γ) := by
 ```
-<sub>`frag:8f739982` · L1092–1097 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`UnipotentParams`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-7af6305b), [`RealPlace.frameX₀Part`](02-frameVolume-and-1-more.md#frag-da8f85e6), [`unipotentOf`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/17-unipotentOf.md#frag-43e8e383), [`isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48)</sub>
+<sub>`frag:8f739982` · L1092–1097 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`UnipotentParams`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-7af6305b), [`RealPlace.frameX₀Part`](02-frameVolume-and-1-more.md#frag-da8f85e6), [`unipotentOf`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/17-unipotentOf.md#frag-43e8e383), [`isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +101,7 @@ end New
 
 end
 ```
-<sub>`frag:4ce4b8b7` · L1099–1113 · uses [`unipotentOf`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/17-unipotentOf.md#frag-43e8e383), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`coe_inv`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-13e40d92), [`RealPlace.frameX₀Part`](02-frameVolume-and-1-more.md#frag-da8f85e6), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
+<sub>`frag:4ce4b8b7` · L1099–1113 · uses [`unipotentOf`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/17-unipotentOf.md#frag-43e8e383), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`coe_inv`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-13e40d92), [`RealPlace.frameX₀Part`](02-frameVolume-and-1-more.md#frag-da8f85e6), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

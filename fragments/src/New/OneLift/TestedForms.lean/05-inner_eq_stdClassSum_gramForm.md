@@ -37,6 +37,7 @@ content_hash: 7b316e65e417
 
 **Depends on:**
 - [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`stdClassSum`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-c04c0024) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`levelGroup`](../../UpperBound/Objects/AuxiliaryPair.lean/10-levelGroup.md#frag-3a7ec2bd) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`Gf`](../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -64,7 +65,7 @@ lemma inner_eq_stdClassSum_gramForm (φ φ' : O.FormV) :
     inner ℂ φ φ' = stdClassSum O.levelGroup fun g : Gf E n ↦ gramForm (φ g) (φ' g) :=
   LevelPlaces.LevelForm.innerAt_eq_stdClassSum 1 φ φ'
 ```
-<sub>`frag:a4af7f0f` · L134–140 · uses [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`stdClassSum`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-c04c0024), [`levelGroup`](../../UpperBound/Objects/AuxiliaryPair.lean/10-levelGroup.md#frag-3a7ec2bd), [`Gf`](../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`gramForm`](../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`LevelForm.innerAt_eq_stdClassSum`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/27-LevelForm.innerAt_eq_stdClassSum.md#frag-ed91c40c)</sub>
+<sub>`frag:a4af7f0f` · L134–140 · uses [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`stdClassSum`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-c04c0024), [`levelGroup`](../../UpperBound/Objects/AuxiliaryPair.lean/10-levelGroup.md#frag-3a7ec2bd), [`Gf`](../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`gramForm`](../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`LevelForm.innerAt_eq_stdClassSum`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/27-LevelForm.innerAt_eq_stdClassSum.md#frag-ed91c40c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

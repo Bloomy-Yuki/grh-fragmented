@@ -38,6 +38,7 @@ content_hash: 5b9ac7c24fef
 **Depends on:**
 - [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`IsTorsion`](05-IsTorsion-and-1-more.md#frag-77d875d3)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`squarePair`](17-squarePair.md#frag-898cc3d9)
 - [`exists_ne_two_pow_modEq`](25-exists_ne_two_pow_modEq.md#frag-c87c69d3)
 - [`norm_squarePair_two_pow_mul`](24-norm_squarePair_two_pow_mul.md#frag-4177ded0)
@@ -66,7 +67,7 @@ every torsion point `u`. -/
 lemma norm_squarePair [PrimeSevenModEight d] {u : ℂ} (hu : C.IsTorsion u) :
     ‖C.squarePair (p := p) u‖ = 1 := by
 ```
-<sub>`frag:8370cfa3` · L389–392 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`IsTorsion`](05-IsTorsion-and-1-more.md#frag-77d875d3), [`squarePair`](17-squarePair.md#frag-898cc3d9)</sub>
+<sub>`frag:8370cfa3` · L389–392 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`IsTorsion`](05-IsTorsion-and-1-more.md#frag-77d875d3), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`squarePair`](17-squarePair.md#frag-898cc3d9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +103,7 @@ TODO(agent): one line saying what this block is.
     pow_right_injective₀ (norm_pos_iff.2 (C.squarePair_ne_zero u)) h_ne h_pow
   exact hij (Nat.pow_right_injective (by norm_num) h_exp).symm
 ```
-<sub>`frag:49c734eb` · L394–409 · uses [`exists_ne_two_pow_modEq`](25-exists_ne_two_pow_modEq.md#frag-c87c69d3), [`squarePair`](17-squarePair.md#frag-898cc3d9), [`norm_squarePair_two_pow_mul`](24-norm_squarePair_two_pow_mul.md#frag-4177ded0), [`norm_squarePair_add_of_mem`](19-norm_squarePair_add_of_mem.md#frag-6f500a18), [`IsTorsion.natCast_mul`](06-IsTorsion.of_mem-and-2-more.md#frag-3e1fb279), [`squarePair_ne_zero`](18-squarePair_fst_eq_zero_iff-and-2-more.md#frag-f58b0ef0)</sub>
+<sub>`frag:49c734eb` · L394–409 · uses [`exists_ne_two_pow_modEq`](25-exists_ne_two_pow_modEq.md#frag-c87c69d3), [`squarePair`](17-squarePair.md#frag-898cc3d9), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`norm_squarePair_two_pow_mul`](24-norm_squarePair_two_pow_mul.md#frag-4177ded0), [`norm_squarePair_add_of_mem`](19-norm_squarePair_add_of_mem.md#frag-6f500a18), [`IsTorsion.natCast_mul`](06-IsTorsion.of_mem-and-2-more.md#frag-3e1fb279), [`squarePair_ne_zero`](18-squarePair_fst_eq_zero_iff-and-2-more.md#frag-f58b0ef0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

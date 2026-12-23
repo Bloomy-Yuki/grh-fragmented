@@ -38,6 +38,8 @@ content_hash: 3fca26e26c3f
 
 **Depends on:**
 - [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`_root_.New.HCParam.phase`](../SteepParameters.lean/03-_root_.New.HCParam.phase.md#frag-3183250d) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
 - [`subOnePair`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
 - [`phase_sub`](15-phase_sub.md#frag-14ae4bc7)
@@ -63,7 +65,7 @@ the diagonal matrices of the weights of the lowest `K`-types of the parameters `
 lemma IsLaplaceDatum.phase_pow_mul (hj : IsLaplaceDatum l k j τ B e φ) (s : S) (i : ℕ) :
     l.phase k (subOnePair j s ^ i * subOnePair j s) = 0 ^ i * φ s := by
 ```
-<sub>`frag:afed0e01` · L313–319 · uses [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a), [`_root_.New.HCParam.phase`](../SteepParameters.lean/03-_root_.New.HCParam.phase.md#frag-3183250d), [`subOnePair`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535)</sub>
+<sub>`frag:afed0e01` · L313–319 · uses [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`_root_.New.HCParam.phase`](../SteepParameters.lean/03-_root_.New.HCParam.phase.md#frag-3183250d), [`subOnePair`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +102,7 @@ TODO(agent): one line saying what this block is.
     rw [h_split, phase_sub, ih, ih]
     ring
 ```
-<sub>`frag:f50d7549` · L321–337 · uses [`subOnePair`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535), [`_root_.New.HCParam.phase`](../SteepParameters.lean/03-_root_.New.HCParam.phase.md#frag-3183250d), [`phase_sub`](15-phase_sub.md#frag-14ae4bc7)</sub>
+<sub>`frag:f50d7549` · L321–337 · uses [`subOnePair`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`_root_.New.HCParam.phase`](../SteepParameters.lean/03-_root_.New.HCParam.phase.md#frag-3183250d), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`phase_sub`](15-phase_sub.md#frag-14ae4bc7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

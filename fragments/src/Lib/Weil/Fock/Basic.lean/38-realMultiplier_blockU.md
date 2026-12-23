@@ -38,10 +38,12 @@ content_hash: fbc5ee2f4fab
 **Depends on:**
 - [`realMultiplier`](09-realMultiplier.md#frag-908ff84c)
 - [`blockU`](37-blockU.md#frag-4e7042e6)
+- [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
 - [`adelicAction`](../../Construction/AdelicRepresentation.lean/09-adelicAction.md#frag-9c3e95d9) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`omega_integrated`](../../Construction/VacuumProjections.lean/15-omega_integrated.md#frag-a081f1ce) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`_root_.New.norm_realPairWeil_le`](../../DualPair/ThetaLiftConvergence.lean/06-_root_.New.norm_realPairWeil_le.md#frag-472e8254) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`realPairWeil_polyVector`](../../DualPair/WeilAction.lean/29-realPairWeil_polyVector.md#frag-a0e2d909) · `src/Lib/Weil/DualPair/WeilAction.lean`
 <!-- /frag:links -->
 
@@ -57,7 +59,7 @@ content_hash: fbc5ee2f4fab
 lemma realMultiplier_blockU : realMultiplier (blockU u) = ∏ τ : T, realMultiplier (u τ) := by
   simp [realMultiplier]
 ```
-<sub>`frag:aeb5129f` · L963–964 · uses [`realMultiplier`](09-realMultiplier.md#frag-908ff84c), [`blockU`](37-blockU.md#frag-4e7042e6)</sub>
+<sub>`frag:aeb5129f` · L963–964 · uses [`realMultiplier`](09-realMultiplier.md#frag-908ff84c), [`blockU`](37-blockU.md#frag-4e7042e6), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

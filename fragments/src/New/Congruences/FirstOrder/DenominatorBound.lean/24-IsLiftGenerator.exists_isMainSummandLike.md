@@ -58,6 +58,8 @@ content_hash: 032504860d01
 - [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`HasDivisibleSelmerLengthLe`](../../GaloisRepresentations/SelmerHypotheses.lean/21-HasDivisibleSelmerLengthLe.md#frag-31232e75) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`Isotypic.isEigenform`](../../../../Lib/GaloisRep/Main/AllRanks.lean/23-Isotypic.isEigenform.md#frag-7b87905c) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`Isotypic.attached_galRep`](../../../../Lib/GaloisRep/Main/AllRanks.lean/28-Isotypic.attached_galRep.md#frag-b51a1bc7) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 
 **Used by:**
 - [`IsLiftGenerator.exists_isMainSummandLike_hasTwistedLattice`](30-IsLiftGenerator.exists_isMainSummandLike_hasTwistedLattice.md#frag-e1962efe)
@@ -97,7 +99,7 @@ lemma IsLiftGenerator.exists_isMainSummandLike {P : Parameters} {D : Data P} {�
   have hR_O : IsMainSummandLike D O.rankDiff τ R := hR
   exact ⟨τ, R, hR_O, h_lift, γ, y, h_sel⟩
 ```
-<sub>`frag:a43a1686` · L866–889 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) +15 more</sub>
+<sub>`frag:a43a1686` · L866–889 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

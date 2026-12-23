@@ -37,8 +37,11 @@ content_hash: 389f21b47b7c
 
 **Depends on:**
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`finFrameVector`](11-finFrameVector-and-1-more.md#frag-e76b5816)
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`frameAt`](../IsotropicSplitting.lean/50-frameAt.md#frag-769a164e) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 
@@ -63,7 +66,7 @@ lemma smul_finFrameVector (c : 𝔸f E) :
     c • D.finFrameVector g t a w b = D.finFrameVector g t (c • a) (c • w) (c • b) := by
   simp [finFrameVector, frameAt, G.adeleMatrix, fromCols_map, mulVec_smul]
 ```
-<sub>`frag:22903614` · L354–360 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finFrameVector`](11-finFrameVector-and-1-more.md#frag-e76b5816), [`frameAt`](../IsotropicSplitting.lean/50-frameAt.md#frag-769a164e), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b)</sub>
+<sub>`frag:22903614` · L354–360 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finFrameVector`](11-finFrameVector-and-1-more.md#frag-e76b5816), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`frameAt`](../IsotropicSplitting.lean/50-frameAt.md#frag-769a164e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

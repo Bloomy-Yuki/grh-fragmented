@@ -36,6 +36,8 @@ content_hash: 448b002f7224
 **Source:** [`src/Lib/CM/ConjugateCurve.lean` L493–534](../../../../../src/Lib/CM/ConjugateCurve.lean#L493-L534) · **File overview:** [ConjugateCurve.lean](README.md)
 
 **Depends on:**
+- [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
+- [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`thetaQuotient`](02-thetaQuotient.md#frag-69d216d0)
 - [`quadGen`, `quadInt`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb) · `src/Lib/CM/Sigma/Basic.lean`
 - [`CMLattice.quadGen_mem_quadInt`](../../General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-7b172497) · `src/Lib/General/NumberTheory/SUnitsAndClassNumber.lean`
@@ -67,7 +69,7 @@ series of the theta function of `D` is the `σ`-conjugate of that of `C`: the qu
 1. -/
 lemma thetaQuotient_eq_one (hD : D.a₁ = σ C.a₁) : thetaQuotient C σ D = 1 := by
 ```
-<sub>`frag:67c2fd6a` · L493–500 · uses [`thetaQuotient`](02-thetaQuotient.md#frag-69d216d0)</sub>
+<sub>`frag:67c2fd6a` · L493–500 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`thetaQuotient`](02-thetaQuotient.md#frag-69d216d0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +122,7 @@ TODO(agent): one line saying what this block is.
   have h_real : ω = star ω := mul_left_cancel₀ hω_ne (by rw [← h_pow, sq])
   simp [ω, quadGen, Complex.ext_iff, NeZero.ne, eq_neg_iff_add_eq_zero] at h_real
 ```
-<sub>`frag:89ec5321` · L502–534 · uses [`thetaQuotient`](02-thetaQuotient.md#frag-69d216d0), [`quadGen`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`quadInt`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`CMLattice.quadGen_mem_quadInt`](../../General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-7b172497), [`one_lt_norm_quadGen`](19-one_lt_norm_quadGen.md#frag-b7cef0a4), [`exists_isIsogeny_of_mul_mem_lattice`](../Sigma/Basic.lean/08-exists_isIsogeny_of_mul_mem_lattice.md#frag-4829b6cd), [`area_pos`](../Sigma/Basic.lean/04-area_pos.md#frag-e129ebc3), [`rescale_thetaQuotient_of_conj_isogeny`](18-rescale_thetaQuotient_of_conj_isogeny.md#frag-bfcd411c)</sub>
+<sub>`frag:89ec5321` · L502–534 · uses [`thetaQuotient`](02-thetaQuotient.md#frag-69d216d0), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`quadGen`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`quadInt`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`CMLattice.quadGen_mem_quadInt`](../../General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-7b172497), [`one_lt_norm_quadGen`](19-one_lt_norm_quadGen.md#frag-b7cef0a4), [`exists_isIsogeny_of_mul_mem_lattice`](../Sigma/Basic.lean/08-exists_isIsogeny_of_mul_mem_lattice.md#frag-4829b6cd) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

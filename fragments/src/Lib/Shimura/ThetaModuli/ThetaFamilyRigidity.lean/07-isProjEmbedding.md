@@ -37,7 +37,9 @@ content_hash: ee75beb8bffc
 
 **Depends on:**
 - [`lineBundle`](06-lineBundle.md#frag-37052a5c)
-- [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80)
+- [`ThetaObject`, `groupScheme`](03-ThetaObject-and-2-more.md#frag-86d716ff)
+- [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8)
 
 **Used by:**
@@ -74,7 +76,7 @@ content_hash: ee75beb8bffc
 lemma isProjEmbedding : x.lineBundle.IsProjEmbedding x.groupScheme.hom :=
   X.embeds.of_isPullback x.isGroupBaseChange.isPullback
 ```
-<sub>`frag:27afe01b` · L159–161 · uses [`lineBundle`](06-lineBundle.md#frag-37052a5c), [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8)</sub>
+<sub>`frag:27afe01b` · L159–161 · uses [`lineBundle`](06-lineBundle.md#frag-37052a5c), [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

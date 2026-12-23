@@ -37,12 +37,13 @@ content_hash: 9bccbca09e5e
 
 **Depends on:**
 - [`localArtin`](../../GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`ClosurePlace`, `decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsPlaceOver.exists_isCompletionEmb`](../../Places/DecompositionCompletion.lean/20-IsPlaceOver.exists_isCompletionEmb.md#frag-e13a4d53) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`IsPlaceOver`, `unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`mem_of_forall_abelianLift`](../../../General/Groups/ProfiniteCharacters.lean/23-mem_of_forall_abelianLift.md#frag-e2958dad) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
-- [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`cyclicClass`](../../GaloisCohomology/ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
-- [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`isLocalArtin_localArtin`](13-isLocalArtin_localArtin.md#frag-2f161623)
 - [`Cohomology.char_eq_zero_of_cyclicClass_eq_zero`](../../LocalDuality/DualityInequality.lean/02-Cohomology.char_eq_zero_of_cyclicClass_eq_zero.md#frag-f102705c) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
@@ -72,7 +73,7 @@ decomposition group of `A` has dense range.
 A consequence of the local reciprocity law, stating only that the image is dense. -/
 lemma denseRange_localArtin : DenseRange (localArtin Γ A w) := by
 ```
-<sub>`frag:a0a07ec5` · L634–640 · uses [`localArtin`](../../GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9)</sub>
+<sub>`frag:a0a07ec5` · L634–640 · uses [`localArtin`](../../GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +106,7 @@ TODO(agent): one line saying what this block is.
     char_eq_zero_of_cyclicClass_eq_zero (k := LocField w) (A := intQpBar p) h_cyc g
   simp [abelianLift_mk, h_zero]
 ```
-<sub>`frag:c2c6242b` · L642–654 · uses [`IsPlaceOver.exists_isCompletionEmb`](../../Places/DecompositionCompletion.lean/20-IsPlaceOver.exists_isCompletionEmb.md#frag-e13a4d53), [`mem_of_forall_abelianLift`](../../../General/Groups/ProfiniteCharacters.lean/23-mem_of_forall_abelianLift.md#frag-e2958dad), [`localArtin`](../../GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`cyclicClass`](../../GaloisCohomology/ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5) +4 more</sub>
+<sub>`frag:c2c6242b` · L642–654 · uses [`IsPlaceOver.exists_isCompletionEmb`](../../Places/DecompositionCompletion.lean/20-IsPlaceOver.exists_isCompletionEmb.md#frag-e13a4d53), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`mem_of_forall_abelianLift`](../../../General/Groups/ProfiniteCharacters.lean/23-mem_of_forall_abelianLift.md#frag-e2958dad), [`localArtin`](../../GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -43,6 +43,8 @@ content_hash: a114a9c3732c
 **Depends on:**
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`M`, `GFin`, `ResidueGL`, `latticeStabilizer`, `G`](03-M-and-9-more.md#frag-0472cb5f)
+- [`Filling`](02-Filling.md#frag-3ff070d0)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`selfDualChar`](06-selfDualChar.md#frag-407075bb)
 - [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`reduction`](04-reduction-and-4-more.md#frag-d90bdd1c)
@@ -191,7 +193,7 @@ TODO(agent): one line saying what this block is.
 def ideleM : (𝔸f E)ˣ :=
   Units.map (algebraMap E (𝔸f E)).1 (Units.mk0 S.M (by simp [Nat.Prime.ne_zero]))
 ```
-<sub>`frag:8d2c778d` · L818–822 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`M`](03-M-and-9-more.md#frag-0472cb5f)</sub>
+<sub>`frag:8d2c778d` · L818–822 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`M`](03-M-and-9-more.md#frag-0472cb5f), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -214,7 +216,7 @@ TODO(agent): one line saying what this block is.
 entries just above the diagonal in the frame block of u. -/
 def unipotentChar (u : S.GFin) : ℂ := S.selfDualChar (S.ideleM⁻¹.val * simpleRootSum u)
 ```
-<sub>`frag:7a11114f` · L825–827 · uses [`GFin`](03-M-and-9-more.md#frag-8e207ca9), [`selfDualChar`](06-selfDualChar.md#frag-407075bb), [`ideleM`](#frag-8d2c778d), [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02)</sub>
+<sub>`frag:7a11114f` · L825–827 · uses [`GFin`](03-M-and-9-more.md#frag-8e207ca9), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`selfDualChar`](06-selfDualChar.md#frag-407075bb), [`ideleM`](#frag-8d2c778d), [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -239,7 +241,7 @@ def Agrees (s : S.ResidueGL) : Prop :=
   ∀ u u' : S.latticeStabilizer, u.val ∈ besselU → u'.val ∈ besselU →
     S.reduction u * s = s * S.reduction u' → S.unipotentChar u = S.unipotentChar u'
 ```
-<sub>`frag:42b11419` · L830–834 · uses [`ResidueGL`](03-M-and-9-more.md#frag-23a67383), [`latticeStabilizer`](03-M-and-9-more.md#frag-ddb6d550), [`reduction`](04-reduction-and-4-more.md#frag-d90bdd1c), [`unipotentChar`](#frag-7a11114f)</sub>
+<sub>`frag:42b11419` · L830–834 · uses [`ResidueGL`](03-M-and-9-more.md#frag-23a67383), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`latticeStabilizer`](03-M-and-9-more.md#frag-ddb6d550), [`reduction`](04-reduction-and-4-more.md#frag-d90bdd1c), [`unipotentChar`](#frag-7a11114f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -263,7 +265,7 @@ u⁻¹γu' lies in T if and only if γ does. -/
 def IsStable (T : Set (S.G E)) : Prop :=
   ∀ᵉ (u ∈ besselU) (u' ∈ besselU) (γ : S.G E), u⁻¹ * γ * u' ∈ T ↔ γ ∈ T
 ```
-<sub>`frag:8a125326` · L837–840 · uses [`G`](03-M-and-9-more.md#frag-60ce0a29)</sub>
+<sub>`frag:8a125326` · L837–840 · uses [`G`](03-M-and-9-more.md#frag-60ce0a29), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -287,7 +289,7 @@ TODO(agent): one line saying what this block is.
 def termsOfLink (Λ : Submodule E (𝔰.MiddleIndex ⊕ 𝔰.MiddleIndex → E)) : Set (S.G E) :=
   {γ : S.G E | S.termDisc γ ≠ 0 ∧ link γ = Λ}
 ```
-<sub>`frag:bfce4069` · L843–846 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`G`](03-M-and-9-more.md#frag-60ce0a29), [`termDisc`](08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d)</sub>
+<sub>`frag:bfce4069` · L843–846 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](03-M-and-9-more.md#frag-60ce0a29), [`Filling`](02-Filling.md#frag-3ff070d0), [`termDisc`](08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

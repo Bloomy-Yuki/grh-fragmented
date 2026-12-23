@@ -39,6 +39,7 @@ content_hash: 89a2f1d3ed05
 **Depends on:**
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`deepForms`](../TwistingData.lean/07-defectConditions-and-1-more.md#frag-9813c45f) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`depth`, `letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-c61c75f9) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
@@ -63,7 +64,7 @@ theorem letterRep_mulVec_eq_zero_of_mem_deepForms {n r τ : ℕ} {F : Exponents 
   -- With a single block, the Levi subgroup is all of `GL_k(W)`.
   exact Ideal.mem_bot.1 (hF g (fun i j hij ↦ absurd rfl hij) β hβ)
 ```
-<sub>`frag:8070048f` · L134–141 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`deepForms`](../TwistingData.lean/07-defectConditions-and-1-more.md#frag-9813c45f), [`depth`](../TwistingData.lean/05-P-and-9-more.md#frag-c61c75f9), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb)</sub>
+<sub>`frag:8070048f` · L134–141 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`deepForms`](../TwistingData.lean/07-defectConditions-and-1-more.md#frag-9813c45f), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`depth`](../TwistingData.lean/05-P-and-9-more.md#frag-c61c75f9), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: ae27d63346f2
 
 **Depends on:**
 - [`lowPowerForms`, `entryRow`, `entryCol`, `entryCoeff`](15-entryRow-and-3-more.md#frag-4fcd0fac)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`rootVar`, `deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-16b1d41b) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`deepOrder`](06-deepOrder.md#frag-88175184)
 - [`one_lt_P`](../TwistingData.lean/08-one_lt_P-and-1-more.md#frag-16ca8c15) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
@@ -62,7 +63,7 @@ lemma single_zero_mem_lowPowerForms {r m : ℕ} (hm : 2 * r + m = k) {L : Type} 
     {x : MvPolynomial (Fin k × ZMod N) K →+* L} (hx : Function.Injective x) (i : ZMod N)
     (b : Fin r) : Pi.single (b, 0) 1 ∈ T.lowPowerForms hm x i := by
 ```
-<sub>`frag:855a3f1a` · L355–359 · uses [`lowPowerForms`](15-entryRow-and-3-more.md#frag-4fcd0fac)</sub>
+<sub>`frag:855a3f1a` · L355–359 · uses [`lowPowerForms`](15-entryRow-and-3-more.md#frag-4fcd0fac), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +107,7 @@ TODO(agent): one line saying what this block is.
   refine sub_mem row_mem (Submodule.sum_mem _ fun ⟨b', l⟩ h_mem ↦ Submodule.smul_mem _ _ ?_)
   exact T.single_mem_lowPowerForms_of_ne_zero hm hx i b' (by simpa using h_mem)
 ```
-<sub>`frag:d234b2b9` · L361–384 · uses [`rootVar`](../TwistingData.lean/05-P-and-9-more.md#frag-16b1d41b), [`entryRow`](15-entryRow-and-3-more.md#frag-f2467f3c), [`entryCol`](15-entryRow-and-3-more.md#frag-cb27c1e6), [`entryCoeff`](15-entryRow-and-3-more.md#frag-e061e0c8), [`lowPowerForms`](15-entryRow-and-3-more.md#frag-4fcd0fac), [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3), [`deepOrder`](06-deepOrder.md#frag-88175184), [`one_lt_P`](../TwistingData.lean/08-one_lt_P-and-1-more.md#frag-16ca8c15) +1 more</sub>
+<sub>`frag:d234b2b9` · L361–384 · uses [`rootVar`](../TwistingData.lean/05-P-and-9-more.md#frag-16b1d41b), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`entryRow`](15-entryRow-and-3-more.md#frag-f2467f3c), [`entryCol`](15-entryRow-and-3-more.md#frag-cb27c1e6), [`entryCoeff`](15-entryRow-and-3-more.md#frag-e061e0c8), [`lowPowerForms`](15-entryRow-and-3-more.md#frag-4fcd0fac), [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3), [`deepOrder`](06-deepOrder.md#frag-88175184) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

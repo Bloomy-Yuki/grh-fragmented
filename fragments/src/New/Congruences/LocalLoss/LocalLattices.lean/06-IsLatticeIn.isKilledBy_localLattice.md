@@ -38,6 +38,9 @@ content_hash: c155e80c7035
 
 **Depends on:**
 - [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 - [`_root_.New.GalRep`, `decompRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`Selmer.IsLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/23-Selmer.IsLatticeIn.md#frag-0bf7ed60) · `src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`
@@ -80,7 +83,7 @@ lemma IsLatticeIn.isKilledBy_localLattice {u : AbsGal D →* Matrix n n O} {R : 
   exact .of_jointly_injective hs (fun _ ↦ F) (fun _ ↦ .of_forall fun g ↦ F_mulVec g)
     (fun x hx ↦ F_inj x (hx ())) le_top (fun _ : Unit ↦ h_kills) rfl fun _ ↦ F_smul
 ```
-<sub>`frag:cb2da5d5` · L143–158 · uses [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Selmer.IsLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/23-Selmer.IsLatticeIn.md#frag-0bf7ed60), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`decompGroup`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`placeOver`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289), [`IsWeilPair`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d) +5 more</sub>
+<sub>`frag:cb2da5d5` · L143–158 · uses [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Selmer.IsLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/23-Selmer.IsLatticeIn.md#frag-0bf7ed60), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

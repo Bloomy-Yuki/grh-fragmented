@@ -40,6 +40,7 @@ content_hash: 051a85869467
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`analyticAt_weightMinors`](../../../General/LinearAlgebra/MinorProducts.lean/05-analyticAt_weightMinors.md#frag-a4d4f9f7) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
+- [`IsKDominant.weightMinors_mul_borel`](../MaximalCompactMinors.lean/17-IsKDominant.weightMinors_mul_borel.md#frag-db7d904b) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 
 **Used by:**
 - [`integral_weightMinors_inv_mul_mul_weightMinors`](../../Character/OpenOrbitIntegral.lean/11-integral_weightMinors_inv_mul_mul_weightMinors.md#frag-2ed8518b) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
@@ -98,7 +99,7 @@ TODO(agent): one line saying what this block is.
   exact (analyticAt_weightMinors (det_ahb τ)).comp_of_eq
     (analyticAt_const.mul ((proj (R := ℂ) (φ := fun _ : Φ ↦ Matrix n n ℂ) τ).analyticAt _)) rfl
 ```
-<sub>`frag:11a30207` · L309–320 · uses [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-6892a721), [`analyticAt_weightMinors`](../../../General/LinearAlgebra/MinorProducts.lean/05-analyticAt_weightMinors.md#frag-a4d4f9f7)</sub>
+<sub>`frag:11a30207` · L309–320 · uses [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-6892a721), [`analyticAt_weightMinors`](../../../General/LinearAlgebra/MinorProducts.lean/05-analyticAt_weightMinors.md#frag-a4d4f9f7), [`IsKDominant.weightMinors_mul_borel`](../MaximalCompactMinors.lean/17-IsKDominant.weightMinors_mul_borel.md#frag-db7d904b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

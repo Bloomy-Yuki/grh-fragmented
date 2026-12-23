@@ -42,7 +42,8 @@ content_hash: 21c7b23a8566
 - [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`TimesBNat.shortExact_induced`](../../ToricTower.lean/06-TimesBNat.shortExact_induced.md#frag-fcebdfce) · `src/Lib/PadicComparison/ToricTower.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`Comparison.IsBijective.isBijectiveOn_of_compatibleRoots`](23-Comparison.IsBijective.isBijectiveOn_of_compatibleRoots.md#frag-ba8a763c)
 <!-- /frag:links -->
 
 <a id="frag-2b5dcbf0"></a>

@@ -39,6 +39,7 @@ content_hash: 0b0b54784819
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`toRatCoords`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-239b4619) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`ratCoordMatrix_inclX`](08-ratCoordMatrix_inclX.md#frag-07a2f4e0)
@@ -115,7 +116,7 @@ content_hash: 0b0b54784819
 - [`unipotent`](06-unipotent.md#frag-2b9ea3db)
 - [`besselGroup`](09-besselGroup.md#frag-1c1be7eb)
 - [`mem_besselGroup`](10-mem_besselGroup.md#frag-4a48c2a6)
-- [`Space.isEmbedding_ratCoordMatrix`, `Space.mem_Gamma_iff_ratCoordMatrix`](14-Space.isEmbedding_ratCoordMatrix-and-2-more.md#frag-b9d1ca00)
+- [`Space.isEmbedding_ratCoordMatrix`, `Space.mem_Gamma_iff_ratCoordMatrix`, `ratCoordMatrix_stdSpace`](14-Space.isEmbedding_ratCoordMatrix-and-2-more.md#frag-b9d1ca00)
 - [`mem_unipotent`](15-mem_unipotent.md#frag-3a78f48a)
 - [`hasDegreeGe_two_of_odd`](16-hasDegreeGe_two_of_odd.md#frag-b8af228c)
 - [`mem_besselGroup_iff_sub_one`](17-mem_besselGroup_iff_sub_one.md#frag-9ef11650)
@@ -211,7 +212,7 @@ def Space.ratCoordMatrix : G E ε →* Matrix ι ι (𝔸 E) where
   map_one' := by simp
   map_mul' := by simp
 ```
-<sub>`frag:b8c820a6` · L93–98 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`toRatCoords`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-239b4619)</sub>
+<sub>`frag:b8c820a6` · L93–98 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`toRatCoords`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-239b4619), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

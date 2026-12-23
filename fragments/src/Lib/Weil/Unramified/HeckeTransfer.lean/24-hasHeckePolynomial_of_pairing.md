@@ -39,16 +39,20 @@ content_hash: a8a1f9c5a0e5
 **Depends on:**
 - [`CharUnramifiedAt`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`AutChar.baseChange`](../../../ClassField/HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
-- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`pairWeil`](../../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`HasHeckePolynomial`](../SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-3faf007e) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`New.SiegelWeil.qPochhammer`](../../../General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-4461dc29) · `src/Lib/General/Combinatorics.lean`
 - [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`New.AutChar.frobValue`](02-New.AutChar.frobValue.md#frag-a50bdd67)
 - [`hecke_transfer_of_pairing`](22-hecke_transfer_of_pairing.md#frag-7b22a2c6)
+- [`projOn`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
 **Used by:**
 - [`hasHeckePolynomial_formLift`](25-hasHeckePolynomial_formLift.md#frag-dca9387b)
@@ -88,7 +92,7 @@ lemma hasHeckePolynomial_of_pairing (hk : card m = card n + k)
   obtain ⟨h_sph, h_hecke⟩ := hecke_transfer_of_pairing hk ha hb hw hf B hfM hB hv_sph
   exact ⟨h_sph, by simpa [hv_hecke, mul_smul] using h_hecke⟩
 ```
-<sub>`frag:87e2cc50` · L647–670 · uses [`CharUnramifiedAt`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`AutChar.baseChange`](../../../ClassField/HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`pairWeil`](../../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`HasHeckePolynomial`](../SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-3faf007e) +4 more</sub>
+<sub>`frag:87e2cc50` · L647–670 · uses [`CharUnramifiedAt`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`AutChar.baseChange`](../../../ClassField/HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

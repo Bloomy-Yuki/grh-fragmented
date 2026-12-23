@@ -37,6 +37,7 @@ content_hash: f36a96aa8bf9
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`realFrameGram`, `frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`frameVector_mul_of_mem_besselFixer`](06-frameVector_mul_of_mem_besselFixer.md#frag-aee55356)
 - [`realFrameGram_eq_inner`](18-realFrameGram_eq_inner.md#frag-9ad3195a)
@@ -60,7 +61,7 @@ TODO(agent): one line saying what this block is.
 theorem realFrameGram_mul_of_mem_besselFixer {s : 𝔰.G₁} (hs : s ∈ besselFixer) :
     realFrameGram (s * γ) = realFrameGram γ ∧ realFrameGram (γ * s) = realFrameGram γ := by
 ```
-<sub>`frag:08c6fd8c` · L294–297 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48)</sub>
+<sub>`frag:08c6fd8c` · L294–297 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +88,7 @@ TODO(agent): one line saying what this block is.
   · rw [realFrameGram_eq_inner (γ * s) 1, realFrameGram_eq_inner γ 1, _root_.mul_inv_rev, mul_assoc,
       frameVector_mul_of_mem_besselFixer (inv_mem hs)]
 ```
-<sub>`frag:2d560e08` · L299–305 · uses [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`frameVector_mul_of_mem_besselFixer`](06-frameVector_mul_of_mem_besselFixer.md#frag-aee55356), [`realFrameGram_eq_inner`](18-realFrameGram_eq_inner.md#frag-9ad3195a)</sub>
+<sub>`frag:2d560e08` · L299–305 · uses [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameVector_mul_of_mem_besselFixer`](06-frameVector_mul_of_mem_besselFixer.md#frag-aee55356), [`realFrameGram_eq_inner`](18-realFrameGram_eq_inner.md#frag-9ad3195a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -93,7 +93,7 @@ TODO(agent): one line saying what this block is.
 with the Petersson product. -/
 abbrev FormY (j : ℕ) : Type := (D.spaceY j).Form (typeKernel (D.paramY j) (D.signsY j))
 ```
-<sub>`frag:276a9ad9` · L68–70 · uses [`spaceY`](../Rows.lean/14-spaceY.md#frag-48fc5aa2), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`paramY`](../Parameters.lean/10-signsY-and-3-more.md#frag-52b6087d), [`signsY`](../Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d)</sub>
+<sub>`frag:276a9ad9` · L68–70 · uses [`spaceY`](../Rows.lean/14-spaceY.md#frag-48fc5aa2), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`paramY`](../Parameters.lean/10-signsY-and-3-more.md#frag-52b6087d), [`signsY`](../Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -56,16 +56,22 @@ content_hash: 7acaa04c052d
 - [`typeProjection_sub_starProjection_mem`](../../Congruences/FirstOrder/DenominatorBound.lean/19-typeProjection_sub_starProjection_mem.md#frag-456d70e3) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`IsLiftGenerator`](../../Congruences/FirstOrder/DenominatorBound.lean/20-IsLiftGenerator.md#frag-e608a6ba) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`typeProjection_sub_starProjection_mem_of_isOrthogonalToFalseLifts`](../../Congruences/FirstOrder/DenominatorBound.lean/28-typeProjection_sub_starProjection_mem_of_isOrthogonalToFalse.md#frag-e22840b6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`New.Selmer.range_goodLift_le_span_hasLiftHeckePolynomial`](../../Congruences/FitTwistsExist.lean/15-New.Selmer.range_goodLift_le_span_hasLiftHeckePolynomial.md#frag-2b8a4167) · `src/New/Congruences/FitTwistsExist.lean`
 - [`toSmoothForm_typeProjection`](../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/06-toSmoothForm_typeProjection.md#frag-27441991) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 - [`typeProjection`](../../Congruences/GaloisRepresentations/SelmerHypotheses.lean/34-typeProjection-and-1-more.md#frag-185ebdd7) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`singleLift_asAlgebraHom`](../../Determinant/Chain/NormOfChain.lean/19-singleLift_asAlgebraHom.md#frag-3989eba6) · `src/New/Determinant/Chain/NormOfChain.lean`
 - [`range_goodLift_le`](../../Determinant/Chain/NormOfChain.lean/20-range_goodLift_le.md#frag-d3304ab1) · `src/New/Determinant/Chain/NormOfChain.lean`
 - [`hyperplaneSum_apply_eq_zero`](../ComparisonOperator/GluingMaps.lean/44-hyperplaneSum_apply_eq_zero.md#frag-2b1b8e92) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`normalizedDescent_eq_zero_of_mem_orthogonal`](../ComparisonOperator/GluingMaps.lean/45-normalizedDescent_eq_zero_of_mem_orthogonal.md#frag-6863aac2) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`hyperplaneSum_apply_eq_zero_of_rank_one`](../FalseLifts/PeriodsOfFalseLifts.lean/10-hyperplaneSum_apply_eq_zero_of_rank_one.md#frag-3e02fc16) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`range_goodLift_le_range_inf_ker`](../LiftVolumeHeight.lean/22-range_goodLift_le_range_inf_ker.md#frag-da473c81) · `src/New/OneLift/LiftVolumeHeight.lean`
 - [`range_groupAlgAction_mem_invtSubmodule`](22-range_groupAlgAction_mem_invtSubmodule.md#frag-a95b9964)
 - [`innerAt_groupAlgAction`](24-innerAt_groupAlgAction.md#frag-e7d293a4)
 - [`mem_sup_ker_sup_range_of_isOrthogonalToFalseLifts`](30-mem_sup_ker_sup_range_of_isOrthogonalToFalseLifts.md#frag-c8369d45)
 - [`normSqAt_starProjection_le`](31-normSqAt_starProjection_le.md#frag-1f8bf037)
+- [`stdClassSum_gramForm_eq_zero_of_mem_falseLiftsAt`](../ComparisonOperator/GluingMaps.lean/47-stdClassSum_gramForm_eq_zero_of_mem_falseLiftsAt.md#frag-6316c1a6) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`sum_slice_eq_zero_of_mem_falseLiftsAt`](../ComparisonOperator/GluingMaps.lean/48-sum_slice_eq_zero_of_mem_falseLiftsAt.md#frag-8b638348) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`thetaKernelPairing_adjoint_glue_eq_zero`](../ComparisonOperator/GluingMaps.lean/49-thetaKernelPairing_adjoint_glue_eq_zero.md#frag-3ace0800) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`stdClassSum_gramForm_eq_zero_of_rank_one`](../FalseLifts/PeriodsOfFalseLifts.lean/11-stdClassSum_gramForm_eq_zero_of_rank_one.md#frag-0566a8f3) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`exists_linearMap_eq_smul_mem_integralForms`](../../Congruences/FirstOrder/DenominatorBound.lean/33-exists_linearMap_eq_smul_mem_integralForms.md#frag-b53a8931) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`exists_operator_ellVal_le_liftValuationBound`](../../Congruences/FirstOrder/DenominatorBound.lean/36-exists_operator_ellVal_le_liftValuationBound.md#frag-db746cb7) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
@@ -133,7 +139,7 @@ noncomputable abbrev falseLiftsAt {w : FinPlace E} (hw : star w ≠ w)
     (Z : Submodule ℂ O.FormV) : Submodule ℂ O.FormV :=
   (O.groupAlgAction e₀).range ⊓ (O.heckePolyOnForms hw hS (O.liftHeckeRoot w)).ker ⊓ Z
 ```
-<sub>`frag:f1ad8f10` · L393–400 · uses [`FinPlace`](../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`groupAlgAction`](#frag-9ba2df26), [`heckePolyOnForms`](../../UpperBound/Objects/AuxiliaryPair.lean/22-heckePolyOnForms.md#frag-ab5ce5ac), [`liftHeckeRoot`](../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-0729d9a6)</sub>
+<sub>`frag:f1ad8f10` · L393–400 · uses [`FinPlace`](../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`groupAlgAction`](#frag-9ba2df26), [`heckePolyOnForms`](../../UpperBound/Objects/AuxiliaryPair.lean/22-heckePolyOnForms.md#frag-ab5ce5ac), [`liftHeckeRoot`](../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-0729d9a6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -159,7 +165,7 @@ def IsOrthogonalToFalseLifts (e₀ : MonoidAlgebra ℂ (O.ChosenGL r)) (Z : Subm
   ∀ (w : FinPlace E) (hw : star w ≠ w) (hS : w ∉ O.places.conjClosure),
     y ∈ (O.falseLiftsAt hw hS e₀ Z)ᗮ
 ```
-<sub>`frag:943e8f51` · L403–408 · uses [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`FinPlace`](../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`falseLiftsAt`](#frag-f1ad8f10)</sub>
+<sub>`frag:943e8f51` · L403–408 · uses [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`FinPlace`](../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`falseLiftsAt`](#frag-f1ad8f10)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -190,7 +196,7 @@ def IsTestForm (l : ℕ) [Fact l.Prime] (Ξ : O.FormV) : Prop :=
   O.IsOrthogonalToFalseLifts (tupleIdem r fun _ : O.ChosenIndex ↦ Polynomial.X - 1)
     O.normalizedDescent.ker Ξ
 ```
-<sub>`frag:95656ee2` · L411–421 · uses [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`PadicPlace`](../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`integralForms`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/42-integralForms.md#frag-0f8b24eb), [`IsOrthogonalToFalseLifts`](#frag-943e8f51), [`normalizedDescent`](../../UpperBound/Objects/AuxiliaryPair.lean/21-normalizedDescent.md#frag-a4acd2ba)</sub>
+<sub>`frag:95656ee2` · L411–421 · uses [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`PadicPlace`](../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`integralForms`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/42-integralForms.md#frag-0f8b24eb), [`IsOrthogonalToFalseLifts`](#frag-943e8f51), [`normalizedDescent`](../../UpperBound/Objects/AuxiliaryPair.lean/21-normalizedDescent.md#frag-a4acd2ba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

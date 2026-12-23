@@ -38,6 +38,11 @@ content_hash: 28464651ac1d
 
 **Depends on:**
 - [`withOrders`](../ExponentLattices.lean/13-withOrders.md#frag-d076e758) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`stdOrders`, `ainfLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-4e016f40) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`saturateBy`](../../../../Lib/PadicHodge/Kisin/Modules.lean/02-instance-SMulCommClass-Z_-p-Ainf-WittCFlat-and-1-more.md#frag-7f333783) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`FrobGroup.φ`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
@@ -69,7 +74,7 @@ TODO(agent): one line saying what this block is.
 lemma mem_saturateBy_powers_of_mem_withOrders (hx : x ∈ L.withOrders i (stdOrders l)) :
     x ∈ saturateBy (Submonoid.powers (φ ^ l • tau)) L.ainfLattice := by
 ```
-<sub>`frag:5eada9a4` · L328–332 · uses [`withOrders`](../ExponentLattices.lean/13-withOrders.md#frag-d076e758), [`stdOrders`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-4e016f40), [`saturateBy`](../../../../Lib/PadicHodge/Kisin/Modules.lean/02-instance-SMulCommClass-Z_-p-Ainf-WittCFlat-and-1-more.md#frag-7f333783), [`FrobGroup.φ`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`tau`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`ainfLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-ebcc57bb)</sub>
+<sub>`frag:5eada9a4` · L328–332 · uses [`withOrders`](../ExponentLattices.lean/13-withOrders.md#frag-d076e758), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`stdOrders`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-4e016f40), [`saturateBy`](../../../../Lib/PadicHodge/Kisin/Modules.lean/02-instance-SMulCommClass-Z_-p-Ainf-WittCFlat-and-1-more.md#frag-7f333783) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +108,7 @@ TODO(agent): one line saying what this block is.
       exact mem_saturateBy_of_smul (frobE_dvd_phi_pow_tau h_lt) (by simp) ⟨r, hr, hry⟩
     · exact ⟨r, hr, smul_mem_ainfLattice_of_frobE_smul_mem hy h_ge hry⟩
 ```
-<sub>`frag:7c63893c` · L334–347 · uses [`kisinLocAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-fbaed7a1), [`withOrders_le_kisinLocAinf`](../ExponentLattices.lean/22-mem_withOrders_iff-and-3-more.md#frag-d8473570), [`saturateBy_induction`](../../../../Lib/PadicHodge/Kisin/Modules.lean/04-saturateBy_induction.md#frag-79318b68), [`mem_saturateBy_of_smul`](../../../../Lib/PadicHodge/Kisin/Modules.lean/03-mem_saturateBy_of_mem-and-1-more.md#frag-81f3fb97), [`mem_saturateBy_of_mem`](../../../../Lib/PadicHodge/Kisin/Modules.lean/03-mem_saturateBy_of_mem-and-1-more.md#frag-97ece71c), [`FrobGroup.phi_pow_smul`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-e34223e0), [`tau`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`frobE_dvd_phi_pow_tau`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/08-not_frobE_dvd_p-and-1-more.md#frag-f941a9af) +1 more</sub>
+<sub>`frag:7c63893c` · L334–347 · uses [`kisinLocAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-fbaed7a1), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`withOrders_le_kisinLocAinf`](../ExponentLattices.lean/22-mem_withOrders_iff-and-3-more.md#frag-d8473570), [`saturateBy_induction`](../../../../Lib/PadicHodge/Kisin/Modules.lean/04-saturateBy_induction.md#frag-79318b68), [`mem_saturateBy_of_smul`](../../../../Lib/PadicHodge/Kisin/Modules.lean/03-mem_saturateBy_of_mem-and-1-more.md#frag-81f3fb97), [`mem_saturateBy_of_mem`](../../../../Lib/PadicHodge/Kisin/Modules.lean/03-mem_saturateBy_of_mem-and-1-more.md#frag-97ece71c), [`FrobGroup.phi_pow_smul`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-e34223e0) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

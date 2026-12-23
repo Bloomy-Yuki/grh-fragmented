@@ -38,6 +38,7 @@ content_hash: 0318d9274c66
 **Depends on:**
 - [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsMatch`](25-IsMatch.md#frag-1829e459)
+- [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7)
 - [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720)
 - [`swap_swap`](09-swap_swap.md#frag-23995e44)
 
@@ -64,7 +65,7 @@ theorem IsMatch.swap {l' : HCParam ε'} {l : HCParam ε} (hm : IsMatch T l l') :
   left c := (hm.right c).imp_left fun ⟨r, hrc⟩ ↦ ⟨r, hrc.swap⟩
   right r := by simpa only [T.swap_swap] using (hm.left r).imp_left fun ⟨c, hrc⟩ ↦ ⟨c, hrc.swap⟩
 ```
-<sub>`frag:0f805edf` · L515–522 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsMatch`](25-IsMatch.md#frag-1829e459), [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`swap_swap`](09-swap_swap.md#frag-23995e44)</sub>
+<sub>`frag:0f805edf` · L515–522 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsMatch`](25-IsMatch.md#frag-1829e459), [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7), [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`swap_swap`](09-swap_swap.md#frag-23995e44)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

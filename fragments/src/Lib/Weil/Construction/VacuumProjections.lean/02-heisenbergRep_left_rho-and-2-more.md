@@ -40,7 +40,9 @@ content_hash: b30cef3ba4a6
 
 **Depends on:**
 - [`heisenbergRep`, `ϱ`, `realVec`, `finVec`, `𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c58946d9) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`adelicSum`](../AdelicRepresentation.lean/04-adelicSum.md#frag-6dd420eb) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Rep.left`](../WeilOperators.lean/22-Rep.left-and-2-more.md#frag-44cf7cde) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`selfDualAddChar`, `half`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`finHeisenberg`](../FiniteMultiplier.lean/13-finHeisenberg.md#frag-16b28c25) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
@@ -77,7 +79,7 @@ lemma heisenbergRep_left_rho (y : NumberField.InfinitePlace E × n → ℂ) :
     (V.heisenbergRep.left (adelicSum E s)).ρ y = V.ϱ (realVec y) := by
   simp [left]
 ```
-<sub>`frag:f077ee79` · L81–87 · uses [`heisenbergRep`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c58946d9), [`adelicSum`](../AdelicRepresentation.lean/04-adelicSum.md#frag-6dd420eb), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`realVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-6bd055e9)</sub>
+<sub>`frag:f077ee79` · L81–87 · uses [`heisenbergRep`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c58946d9), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`adelicSum`](../AdelicRepresentation.lean/04-adelicSum.md#frag-6dd420eb), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`realVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-6bd055e9), [`Rep.left`](../WeilOperators.lean/22-Rep.left-and-2-more.md#frag-44cf7cde)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +105,7 @@ lemma heisenbergRep_right_rho (y : n → 𝔸f E) :
   -- The embedding of `(0, y)` has real part `0` and the finite part of `finVec y`.
   congrArg V.ϱ (funext fun _ ↦ Prod.ext (mul_zero _) rfl)
 ```
-<sub>`frag:ee952b41` · L90–95 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`heisenbergRep`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c58946d9), [`adelicSum`](../AdelicRepresentation.lean/04-adelicSum.md#frag-6dd420eb), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c)</sub>
+<sub>`frag:ee952b41` · L90–95 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`heisenbergRep`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c58946d9), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`adelicSum`](../AdelicRepresentation.lean/04-adelicSum.md#frag-6dd420eb), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +131,7 @@ lemma rho_finVec_rho_finVec (x y : n → 𝔸f E) (f : 𝒮 V) :
       selfDualAddChar E (half * star y ⬝ᵥ x) • V.ϱ (finVec (x + y)) f := by
   simp [← heisenbergRep_right_rho, stdLattice.finHeisenberg, mul]
 ```
-<sub>`frag:16d628f9` · L98–103 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`selfDualAddChar`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12), [`half`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-c3522812), [`heisenbergRep_right_rho`](#frag-ee952b41), [`finHeisenberg`](../FiniteMultiplier.lean/13-finHeisenberg.md#frag-16b28c25)</sub>
+<sub>`frag:16d628f9` · L98–103 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`selfDualAddChar`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12), [`half`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-c3522812), [`heisenbergRep_right_rho`](#frag-ee952b41) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

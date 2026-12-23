@@ -36,6 +36,7 @@ content_hash: 573f1c03844d
 **Source:** [`src/Lib/CM/Integrality/Doubling.lean` L156–180](../../../../../../src/Lib/CM/Integrality/Doubling.lean#L156-L180) · **File overview:** [Doubling.lean](README.md)
 
 **Depends on:**
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`Λ`, `translatedX`, `θ`, `translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 - [`sigma_add_two_t`](../../Sigma/ThetaSections.lean/09-sigma_add_two_t.md#frag-895a713b) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`sigma_add_t`](02-isIsogeny_two-and-2-more.md#frag-425b47a7)
@@ -62,7 +63,7 @@ TODO(agent): one line saying what this block is.
 lemma sigma_two_mul_eq {z : ℂ} (hz : z + C.t ∉ C.Λ) :
     C.σ (2 * z) = deriv C.translatedX z * C.θ z ^ 4 := by
 ```
-<sub>`frag:d9cb64cb` · L156–159 · uses [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
+<sub>`frag:d9cb64cb` · L156–159 · uses [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +103,7 @@ TODO(agent): one line saying what this block is.
   refine mul_left_cancel₀ (pow_ne_zero 4 (exp_ne_zero _ : e ≠ 0)) ?_
   linear_combination -h_double
 ```
-<sub>`frag:021f3c54` · L161–180 · uses [`sigma_add_two_t`](../../Sigma/ThetaSections.lean/09-sigma_add_two_t.md#frag-895a713b), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`sigma_add_t`](02-isIsogeny_two-and-2-more.md#frag-425b47a7), [`twistedTranslate_t_sigma_zero_pow_four`](04-twistedTranslate_t_sigma_zero_pow_four.md#frag-8a213039), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`deriv_translatedX`](../../Sigma/ThetaSections.lean/12-g3_eq-and-4-more.md#frag-1873aba3), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`New.sigma_two_mul`](../../Sigma/Basic.lean/35-New.sigma_two_mul.md#frag-fcb0edc1)</sub>
+<sub>`frag:021f3c54` · L161–180 · uses [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`sigma_add_two_t`](../../Sigma/ThetaSections.lean/09-sigma_add_two_t.md#frag-895a713b), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`sigma_add_t`](02-isIsogeny_two-and-2-more.md#frag-425b47a7), [`twistedTranslate_t_sigma_zero_pow_four`](04-twistedTranslate_t_sigma_zero_pow_four.md#frag-8a213039), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`deriv_translatedX`](../../Sigma/ThetaSections.lean/12-g3_eq-and-4-more.md#frag-1873aba3), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

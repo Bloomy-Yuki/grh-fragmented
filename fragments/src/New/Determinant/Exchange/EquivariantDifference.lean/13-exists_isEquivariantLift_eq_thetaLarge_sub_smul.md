@@ -40,8 +40,10 @@ content_hash: c9474982a0db
 - [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`_root_.New.Exchange.IsSchwartzVector`](../../../../Lib/Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`SplitTameChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsEquivariantLift`](../../../../Lib/SiegelWeil/SingularForms/CentreCoefficients.lean/11-IsEquivariantLift.md#frag-bf7369a3) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`AreMatched`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/04-AreMatched.md#frag-4dfb19db) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
 - [`semilocalChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/16-semilocalChar.md#frag-78573179) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`thetaLarge`](../../../../Lib/Weil/DualPair/ThetaIntegrals.lean/14-thetaLarge-and-1-more.md#frag-9b79801e) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
@@ -64,6 +66,7 @@ content_hash: c9474982a0db
 - [`localChar_apply_of_isUnit`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/17-localChar_apply_of_isUnit.md#frag-3ae71b8d) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`mem_sameSectionPairs`](../MatchingPartners.lean/26-mem_sameSectionPairs.md#frag-26551937) · `src/New/Determinant/Exchange/MatchingPartners.lean`
 - [`tameLocalChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/19-tameLocalChar.md#frag-b31147da) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
+- [`IsTargetBounded.isAutFunction_thetaIntegral`](../../../../Lib/Weil/DualPair/ThetaIntegrals.lean/19-IsTargetBounded.isAutFunction_thetaIntegral.md#frag-1e14bc33) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
 
 **Used by:**
 - [`thetaLarge_eq_apply_one_of_even_rank`](../LargeTriple.lean/11-thetaLarge_eq_apply_one_of_even_rank.md#frag-00ff1b1c) · `src/New/Determinant/Exchange/LargeTriple.lean`
@@ -105,7 +108,7 @@ lemma exists_isEquivariantLift_eq_thetaLarge_sub_smul (σ : b ⊕ a ≃ n) (hn :
         IsLocallyConstant Ψ → AreMatched O σ 𝔠.semilocalChar Φ Ψ →
           Ψ ∈ M ∧ 𝒟 Ψ = thetaLarge W V 𝔠 v Φ - c • thetaSmall W V' 𝔠 v' Ψ := by
 ```
-<sub>`frag:c9cccee1` · L289–312 · uses [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`_root_.New.Exchange.IsSchwartzVector`](../../../../Lib/Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsEquivariantLift`](../../../../Lib/SiegelWeil/SingularForms/CentreCoefficients.lean/11-IsEquivariantLift.md#frag-bf7369a3), [`AreMatched`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/04-AreMatched.md#frag-4dfb19db), [`semilocalChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/16-semilocalChar.md#frag-78573179), [`thetaLarge`](../../../../Lib/Weil/DualPair/ThetaIntegrals.lean/14-thetaLarge-and-1-more.md#frag-9b79801e) +1 more</sub>
+<sub>`frag:c9cccee1` · L289–312 · uses [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`_root_.New.Exchange.IsSchwartzVector`](../../../../Lib/Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`SplitTameChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsEquivariantLift`](../../../../Lib/SiegelWeil/SingularForms/CentreCoefficients.lean/11-IsEquivariantLift.md#frag-bf7369a3), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AreMatched`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/04-AreMatched.md#frag-4dfb19db) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -183,7 +186,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Exchange
 ```
-<sub>`frag:8a14a7b9` · L314–371 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`localChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/10-localChar.md#frag-28dd7ba7), [`exists_linear_thetaLarge`](12-exists_linear_thetaLarge.md#frag-3812dcc7), [`exists_linear_thetaSmall`](11-exists_linear_thetaSmall.md#frag-76e77f50), [`sameSectionPairs`](../MatchingPartners.lean/12-sameSectionPairs.md#frag-236095db), [`schwartzBruhat`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/12-schwartzBruhat.md#frag-5b2db5bb), [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`thetaLarge`](../../../../Lib/Weil/DualPair/ThetaIntegrals.lean/14-thetaLarge-and-1-more.md#frag-9b79801e) +14 more</sub>
+<sub>`frag:8a14a7b9` · L314–371 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`SplitTameChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`localChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/10-localChar.md#frag-28dd7ba7), [`exists_linear_thetaLarge`](12-exists_linear_thetaLarge.md#frag-3812dcc7), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`exists_linear_thetaSmall`](11-exists_linear_thetaSmall.md#frag-76e77f50), [`sameSectionPairs`](../MatchingPartners.lean/12-sameSectionPairs.md#frag-236095db), [`schwartzBruhat`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/12-schwartzBruhat.md#frag-5b2db5bb) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

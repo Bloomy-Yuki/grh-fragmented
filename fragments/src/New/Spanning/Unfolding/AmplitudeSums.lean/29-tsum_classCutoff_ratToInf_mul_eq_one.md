@@ -38,10 +38,13 @@ content_hash: a45eddca63fb
 
 **Depends on:**
 - [`Classes`, `ResidueGL`, `ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`termsOver`, `classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`classCutoff`](../Setup.lean/26-classCutoff.md#frag-ba711383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape.Form.besselS`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/43-Shape.Form.besselH-and-1-more.md#frag-6c3f0a52) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`besselS_le_normalizer_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/48-besselS_le_normalizer_besselU.md#frag-b2d0df2d) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`mem_termsOver_iff_mul_mul_inv_mem`](28-mem_termsOver_iff_mul_mul_inv_mem.md#frag-61374c34)
 - [`tsum_classCutoff_eq_one`](../Packing.lean/08-tsum_classCutoff_eq_one.md#frag-2715efd1) · `src/New/Spanning/Unfolding/Packing.lean`
@@ -70,7 +73,7 @@ lemma tsum_classCutoff_ratToInf_mul_eq_one {c c₁ : S.Classes} {t : S.ResidueGL
     (y : InfinitePlace E → 𝔰.G₁) :
     ∑' u : S.classUnipotent c₁, S.classCutoff c (S.ratToInf σ * (S.ratToInf u * y)) = 1 := by
 ```
-<sub>`frag:27266fe0` · L694–703 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`classCutoff`](../Setup.lean/26-classCutoff.md#frag-ba711383), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254)</sub>
+<sub>`frag:27266fe0` · L694–703 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +102,7 @@ TODO(agent): one line saying what this block is.
   simpa [mul_assoc] using (((MulAut.conj σ).subtypeEquiv conj_mem).tsum_eq _).trans
     (tsum_classCutoff_eq_one c (S.ratToInf σ * y))
 ```
-<sub>`frag:c64dd81b` · L705–713 · uses [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`besselS_le_normalizer_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/48-besselS_le_normalizer_besselU.md#frag-b2d0df2d), [`mem_termsOver_iff_mul_mul_inv_mem`](28-mem_termsOver_iff_mul_mul_inv_mem.md#frag-61374c34), [`tsum_classCutoff_eq_one`](../Packing.lean/08-tsum_classCutoff_eq_one.md#frag-2715efd1), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254)</sub>
+<sub>`frag:c64dd81b` · L705–713 · uses [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`besselS_le_normalizer_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/48-besselS_le_normalizer_besselU.md#frag-b2d0df2d), [`mem_termsOver_iff_mul_mul_inv_mem`](28-mem_termsOver_iff_mul_mul_inv_mem.md#frag-61374c34), [`tsum_classCutoff_eq_one`](../Packing.lean/08-tsum_classCutoff_eq_one.md#frag-2715efd1), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,7 +39,9 @@ content_hash: 049d42555234
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`scaledBesselLengthProd`](11-scaledBesselLengthProd.md#frag-bebabf3e)
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`one_le_scaledBesselLength`](../../Bessel/Basic.lean/51-one_le_scaledBesselLength-and-1-more.md#frag-6e478e74) · `src/New/Spanning/Bessel/Basic.lean`
 - [`scaledBesselLength`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-70d6529b) · `src/New/Spanning/Bessel/Basic.lean`
 
@@ -65,7 +67,7 @@ TODO(agent): one line saying what this block is.
 lemma one_le_scaledBesselLengthProd (y : InfinitePlace E → 𝔰.G₁) : 1 ≤ S.scaledBesselLengthProd y :=
   Finset.one_le_prod₀ fun v _ ↦ one_le_scaledBesselLength (y v) S.b
 ```
-<sub>`frag:eaf854be` · L226–228 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`scaledBesselLengthProd`](11-scaledBesselLengthProd.md#frag-bebabf3e), [`one_le_scaledBesselLength`](../../Bessel/Basic.lean/51-one_le_scaledBesselLength-and-1-more.md#frag-6e478e74)</sub>
+<sub>`frag:eaf854be` · L226–228 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`scaledBesselLengthProd`](11-scaledBesselLengthProd.md#frag-bebabf3e), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`one_le_scaledBesselLength`](../../Bessel/Basic.lean/51-one_le_scaledBesselLength-and-1-more.md#frag-6e478e74)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +94,7 @@ lemma scaledBesselLength_le_scaledBesselLengthProd (y : InfinitePlace E → 𝔰
   exact le_mul_of_one_le_right (zero_le_one.trans (one_le_scaledBesselLength ..))
     (Finset.one_le_prod₀ fun w _ ↦ one_le_scaledBesselLength (y w) S.b)
 ```
-<sub>`frag:fcd7d9ee` · L231–237 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`scaledBesselLength`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-70d6529b), [`scaledBesselLengthProd`](11-scaledBesselLengthProd.md#frag-bebabf3e), [`one_le_scaledBesselLength`](../../Bessel/Basic.lean/51-one_le_scaledBesselLength-and-1-more.md#frag-6e478e74)</sub>
+<sub>`frag:fcd7d9ee` · L231–237 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`scaledBesselLength`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-70d6529b), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`scaledBesselLengthProd`](11-scaledBesselLengthProd.md#frag-bebabf3e), [`one_le_scaledBesselLength`](../../Bessel/Basic.lean/51-one_le_scaledBesselLength-and-1-more.md#frag-6e478e74)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 6cf3ceafe918
 
 **Depends on:**
 - [`latticeMultiple`](../ResidueClasses.lean/02-latticeMultiple.md#frag-912412f3) · `src/Lib/SiegelWeil/OneVector/ResidueClasses.lean`
+- [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 
 **Used by:**
 - [`enorm_classGaussSum_sq_le`](07-enorm_classGaussSum_sq_le.md#frag-43b2eddf)
@@ -62,7 +63,7 @@ content_hash: 6cf3ceafe918
 noncomputable def classGaussSum (J : Matrix κ κ A) (g : Aˣ) (x₀ : κ → A) (α b : A) : ℂ :=
   ∫ y : κ → A in latticeMultiple κ g, P.ψ (P.element * b * (star (x₀ + y) ⬝ᵥ J *ᵥ (x₀ + y) - α))
 ```
-<sub>`frag:a42189d9` · L47–50 · uses [`latticeMultiple`](../ResidueClasses.lean/02-latticeMultiple.md#frag-912412f3)</sub>
+<sub>`frag:a42189d9` · L47–50 · uses [`latticeMultiple`](../ResidueClasses.lean/02-latticeMultiple.md#frag-912412f3), [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

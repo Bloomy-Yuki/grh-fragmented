@@ -37,6 +37,8 @@ content_hash: f5715ef0c500
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) · `src/New/Spanning/Bessel/Basic.lean`
 - [`linkSourceEquiv`, `linkTargetEquiv`](35-linkSourceEquiv-and-1-more.md#frag-cb395364)
 - [`linkSource`, `linkTarget`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc)
@@ -57,7 +59,7 @@ TODO(agent): one line saying what this block is.
 lemma linkSourceEquiv_apply (γ : S.G E) (p : link γ) : linkSourceEquiv γ p = linkSource E 𝔰 p :=
   rfl
 ```
-<sub>`frag:68ea028a` · L715–716 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`linkSourceEquiv`](35-linkSourceEquiv-and-1-more.md#frag-cb395364), [`linkSource`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc)</sub>
+<sub>`frag:68ea028a` · L715–716 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`linkSourceEquiv`](35-linkSourceEquiv-and-1-more.md#frag-cb395364), [`linkSource`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -79,7 +81,7 @@ TODO(agent): one line saying what this block is.
 lemma linkTargetEquiv_apply (γ : S.G E) (p : link γ) : linkTargetEquiv γ p = linkTarget E 𝔰 p :=
   rfl
 ```
-<sub>`frag:876f9824` · L719–720 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`linkTargetEquiv`](35-linkSourceEquiv-and-1-more.md#frag-745b1b2d), [`linkTarget`](19-isotropicSpan-and-5-more.md#frag-ea99d361)</sub>
+<sub>`frag:876f9824` · L719–720 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`linkTargetEquiv`](35-linkSourceEquiv-and-1-more.md#frag-745b1b2d), [`linkTarget`](19-isotropicSpan-and-5-more.md#frag-ea99d361)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

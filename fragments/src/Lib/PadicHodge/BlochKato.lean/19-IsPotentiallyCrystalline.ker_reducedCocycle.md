@@ -38,6 +38,9 @@ content_hash: 44f661dc9c65
 
 **Depends on:**
 - [`IsPotentiallyCrystalline.reducedCocycle`](18-IsPotentiallyCrystalline.reducedCocycle.md#frag-bc614917)
+- [`IsPotentiallyCrystalline`](../Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`New.DiscreteModule`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`pPowMultiples`](11-pPowMultiples.md#frag-5ab8d5aa)
 - [`crysCocycles`](../Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`mem_of_smul_mem`](05-mem_of_smul_mem.md#frag-aeda8222)
@@ -63,7 +66,7 @@ crystalline cocycle. Here `ρ` is the action of `Γ` on `T`, `q : T →+ V` maps
 lemma IsPotentiallyCrystalline.ker_reducedCocycle :
     (h.reducedCocycle hj e k).ker = pPowMultiples ↥(crysCocycles ρ) m := by
 ```
-<sub>`frag:c729920a` · L479–485 · uses [`IsPotentiallyCrystalline.reducedCocycle`](18-IsPotentiallyCrystalline.reducedCocycle.md#frag-bc614917), [`pPowMultiples`](11-pPowMultiples.md#frag-5ab8d5aa), [`crysCocycles`](../Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2)</sub>
+<sub>`frag:c729920a` · L479–485 · uses [`IsPotentiallyCrystalline.reducedCocycle`](18-IsPotentiallyCrystalline.reducedCocycle.md#frag-bc614917), [`IsPotentiallyCrystalline`](../Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`New.DiscreteModule`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`pPowMultiples`](11-pPowMultiples.md#frag-5ab8d5aa), [`crysCocycles`](../Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +99,7 @@ TODO(agent): one line saying what this block is.
     exact ⟨b, mem_of_smul_mem h_ne h_smul_mem, hb⟩
   · exact fun ⟨b, _, hb⟩ ↦ ⟨b, hb⟩
 ```
-<sub>`frag:da96e755` · L487–499 · uses [`crysCocycles`](../Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`mem_of_smul_mem`](05-mem_of_smul_mem.md#frag-aeda8222)</sub>
+<sub>`frag:da96e755` · L487–499 · uses [`crysCocycles`](../Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`New.DiscreteModule`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`pPowMultiples`](11-pPowMultiples.md#frag-5ab8d5aa), [`mem_of_smul_mem`](05-mem_of_smul_mem.md#frag-aeda8222)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -53,6 +53,7 @@ content_hash: 24cc9016ee27
 - [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`KummerChart.hasCupExponent_sparse_thick`](../../Lifting/CupOrthogonalityBounds.lean/17-KummerChart.hasCupExponent_sparse_thick.md#frag-08b25238) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
 - [`New.Selmer.CrystallineSizes.differentBound_mul_add_log_le`](14-New.Selmer.CrystallineSizes.differentBound_mul_add_log_le.md#frag-42441110)
+- [`HasCupExponent.mono`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/12-HasCupExponent.mono.md#frag-4c1a080a) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 
 **Used by:**
 - [`New.Selmer.normLength_dualDefect_le_of_crystallineSizes`](19-New.Selmer.normLength_dualDefect_le_of_crystallineSizes.md#frag-d16e9b1b)
@@ -144,7 +145,7 @@ TODO(agent): one line saying what this block is.
       h_depth (h_sizes.differentBound_mul_add_log_le he hK)
   exact h_exp.mono (by lia)
 ```
-<sub>`frag:a2c7440e` · L406–435 · uses [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`theta`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`letterTeich`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-2b634752), [`letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-880bf157), [`HasCupExponent`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/11-HasCupExponent.md#frag-05f4021e), [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`KummerChart.hasCupExponent_sparse_thick`](../../Lifting/CupOrthogonalityBounds.lean/17-KummerChart.hasCupExponent_sparse_thick.md#frag-08b25238) +1 more</sub>
+<sub>`frag:a2c7440e` · L406–435 · uses [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`theta`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`letterTeich`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-2b634752), [`letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-880bf157), [`HasCupExponent`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/11-HasCupExponent.md#frag-05f4021e), [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`KummerChart.hasCupExponent_sparse_thick`](../../Lifting/CupOrthogonalityBounds.lean/17-KummerChart.hasCupExponent_sparse_thick.md#frag-08b25238) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

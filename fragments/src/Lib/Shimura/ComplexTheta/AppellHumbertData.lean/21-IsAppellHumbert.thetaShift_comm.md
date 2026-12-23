@@ -36,12 +36,15 @@ content_hash: d28dc227e593
 **Source:** [`src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean` L364–376](../../../../../../src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean#L364-L376) · **File overview:** [AppellHumbertData.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)
 - [`IsAppellHumbert.thetaShift_thetaShift`](17-IsAppellHumbert.thetaShift_thetaShift.md#frag-e11b753c)
+- [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806)
 - [`riemannForm_swap`](12-differentiable_thetaShift-and-4-more.md#frag-ea340d3f)
 - [`RealComplexForm.riemannPhase`](07-RealComplexForm.riemannForm-and-1-more.md#frag-88c21fe8)
 - [`coe_fourierChar_eq_exp`](03-coe_fourierChar_eq_exp.md#frag-c64fc033)
 
 **Used by:**
+- [`twistedTranslate_comp_mem`](../../../CM/Sigma/ThetaSections.lean/49-twistedTranslate_comp_mem.md#frag-47847633) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`IsAppellHumbert.exists_injective_to_dual_quotient`](../DimensionFormula.lean/15-IsAppellHumbert.exists_injective_to_dual_quotient.md#frag-041e1f4d) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`IsAppellHumbert.linearIndependent_thetaShiftEnd_out`](../DimensionFormula.lean/18-IsAppellHumbert.linearIndependent_thetaShiftEnd_out.md#frag-8d28f98e) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 <!-- /frag:links -->
@@ -59,7 +62,7 @@ TODO(agent): one line saying what this block is.
 lemma IsAppellHumbert.thetaShift_comm (u v : V) :
     B.thetaShift u (B.thetaShift v f) = B.riemannPhase u v • B.thetaShift v (B.thetaShift u f) := by
 ```
-<sub>`frag:d4564194` · L364–366</sub>
+<sub>`frag:d4564194` · L364–366 · uses [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +91,7 @@ TODO(agent): one line saying what this block is.
     ring_nf
   rw [h_phase]
 ```
-<sub>`frag:1e61473b` · L368–376 · uses [`IsAppellHumbert.thetaShift_thetaShift`](17-IsAppellHumbert.thetaShift_thetaShift.md#frag-e11b753c), [`riemannForm_swap`](12-differentiable_thetaShift-and-4-more.md#frag-ea340d3f), [`RealComplexForm.riemannPhase`](07-RealComplexForm.riemannForm-and-1-more.md#frag-88c21fe8), [`coe_fourierChar_eq_exp`](03-coe_fourierChar_eq_exp.md#frag-c64fc033)</sub>
+<sub>`frag:1e61473b` · L368–376 · uses [`IsAppellHumbert.thetaShift_thetaShift`](17-IsAppellHumbert.thetaShift_thetaShift.md#frag-e11b753c), [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806), [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`riemannForm_swap`](12-differentiable_thetaShift-and-4-more.md#frag-ea340d3f), [`RealComplexForm.riemannPhase`](07-RealComplexForm.riemannForm-and-1-more.md#frag-88c21fe8), [`coe_fourierChar_eq_exp`](03-coe_fourierChar_eq_exp.md#frag-c64fc033)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

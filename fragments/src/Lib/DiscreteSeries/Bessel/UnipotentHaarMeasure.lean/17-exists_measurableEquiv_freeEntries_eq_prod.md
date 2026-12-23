@@ -38,6 +38,7 @@ content_hash: e9580a674304
 
 **Depends on:**
 - [`IsFreeEntry`, `IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`UpperEntries`](../Basic.lean/12-actOnCols-and-2-more.md#frag-0864a458) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`Shape.n`, `Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -69,7 +70,7 @@ lemma exists_measurableEquiv_freeEntries_eq_prod :
         (fun y : {y : Fin 𝔰.n × Fin 𝔰.n // y.1 < y.2} ↦
           M (𝔰.besselFrame y.val.1) (𝔰.besselFrame y.val.2), freeEntries IsFreeEntry₀ M) := by
 ```
-<sub>`frag:ae1b1ff5` · L576–586 · uses [`IsFreeEntry`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`UpperEntries`](../Basic.lean/12-actOnCols-and-2-more.md#frag-0864a458), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-d4bc1ae8), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b)</sub>
+<sub>`frag:ae1b1ff5` · L576–586 · uses [`IsFreeEntry`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`UpperEntries`](../Basic.lean/12-actOnCols-and-2-more.md#frag-0864a458), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-d4bc1ae8), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +118,7 @@ TODO(agent): one line saying what this block is.
   change M (.inl (frame y).1) (frame y).2 = M (𝔰.besselFrame y.val.1) (𝔰.besselFrame y.val.2)
   rw [← besselFrame_castSucc, castSucc_castPred]
 ```
-<sub>`frag:60e6bcb5` · L588–615 · uses [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-d4bc1ae8), [`IsFreeEntry`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`UpperEntries`](../Basic.lean/12-actOnCols-and-2-more.md#frag-0864a458), [`besselFrame_castSucc`](../../../Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-67785ccb)</sub>
+<sub>`frag:60e6bcb5` · L588–615 · uses [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-d4bc1ae8), [`IsFreeEntry`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`UpperEntries`](../Basic.lean/12-actOnCols-and-2-more.md#frag-0864a458), [`besselFrame_castSucc`](../../../Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-67785ccb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

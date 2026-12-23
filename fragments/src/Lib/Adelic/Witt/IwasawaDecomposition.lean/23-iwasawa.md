@@ -40,6 +40,8 @@ content_hash: 8b156e3c8f42
 - [`New.maxCompact`](02-New.maxCompact.md#frag-11addb37)
 - [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ActsOnFrame`](../../../Weil/MixedModel/IsotropicSplitting.lean/30-ActsOnFrame.md#frag-59ad676f) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`levi`](../../../Weil/MixedModel/IsotropicSplitting.lean/33-levi.md#frag-58054cbb) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`exists_mem_maxCompact_actsOnFrame`](21-exists_mem_maxCompact_actsOnFrame.md#frag-c5d8b451)
@@ -47,6 +49,7 @@ content_hash: 8b156e3c8f42
 
 **Used by:**
 - [`New.Exchange.IsAutFunction.apply_eq_apply_one`](../../../SiegelWeil/Formula/StrongApproximation.lean/04-New.Exchange.IsAutFunction.apply_eq_apply_one.md#frag-0bee8a02) · `src/Lib/SiegelWeil/Formula/StrongApproximation.lean`
+- [`exists_mem_stdLevel_actsOnFrame_fromBlocks`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/27-exists_mem_stdLevel_actsOnFrame_fromBlocks.md#frag-51cee8bd) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 - [`exists_eq_radicalElement_mul_lineLevi_mul`](../../../SiegelWeil/Tower/ConstantTerm.lean/27-exists_eq_radicalElement_mul_lineLevi_mul.md#frag-f003674c) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`DescentsVanish.integral_homSlice_eq_zero`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/05-DescentsVanish.integral_homSlice_eq_zero.md#frag-20f6af71) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 <!-- /frag:links -->
@@ -81,7 +84,7 @@ lemma iwasawa (g : G E s) (wt : p → ℕ) :
   obtain rfl : t = b := Units.ext ht
   exact ⟨κ, hκ, t, h_triangular, h_frame, c, z, u, h_eq⟩
 ```
-<sub>`frag:65074bae` · L642–661 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`New.maxCompact`](02-New.maxCompact.md#frag-11addb37), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ActsOnFrame`](../../../Weil/MixedModel/IsotropicSplitting.lean/30-ActsOnFrame.md#frag-59ad676f), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`levi`](../../../Weil/MixedModel/IsotropicSplitting.lean/33-levi.md#frag-58054cbb), [`exists_mem_maxCompact_actsOnFrame`](21-exists_mem_maxCompact_actsOnFrame.md#frag-c5d8b451), [`exists_eq_radicalElement_mul_levi`](../../../Weil/MixedModel/IsotropicSplitting.lean/46-exists_eq_radicalElement_mul_levi.md#frag-e67201ac)</sub>
+<sub>`frag:65074bae` · L642–661 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`New.maxCompact`](02-New.maxCompact.md#frag-11addb37), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ActsOnFrame`](../../../Weil/MixedModel/IsotropicSplitting.lean/30-ActsOnFrame.md#frag-59ad676f), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`levi`](../../../Weil/MixedModel/IsotropicSplitting.lean/33-levi.md#frag-58054cbb) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,10 +39,13 @@ content_hash: e6530e8bbf67
 - [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`Shape.BesselIndex`, `Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Bumps`, `bumpDeriv`](../../../../Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean/20-Bumps-and-1-more.md#frag-81203c6f) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`smear`](../../../../Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean/23-smear.md#frag-0573cecc) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
 - [`New.HCParam.dsCoeffSmooth`](../../../../Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`HCParam.dsGenerator`, `HCParam.dsAction`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-28ebd08e) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`New.DiscreteSeries.UnitarySignFrame`](../LargeFunction.lean/02-New.DiscreteSeries.UnitarySignFrame.md#frag-c2fba7de) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`word`](../../../../Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-4383775f) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`self_mem_filtration`](../../../../Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean/14-filtration_mono-and-2-more.md#frag-d04c2c3e) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`norm_dsGenerator`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/33-norm_dsGenerator.md#frag-7a7fd1f7) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`isKHighest_dsGenerator`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/14-isKHighest_dsGenerator.md#frag-79e92a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
@@ -50,6 +53,7 @@ content_hash: e6530e8bbf67
 - [`abs_lowestKType_le`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/15-abs_lowestKType_le.md#frag-4e6330c3) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`rightDeriv_smear`](../../../../Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean/26-rightDeriv_smear.md#frag-bb0da38e) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
 - [`norm_frame_conj_single`](02-isBoundedMeasurable_formalDegree_mul_dsCoeffInFram-and-1-more.md#frag-98205ed6)
+- [`HCParam.IsKHighest.norm_apply_le_of_mem_filtration`](../../../../Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean/15-HCParam.IsKHighest.norm_apply_le_of_mem_filtration.md#frag-b25a09e7) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 
 **Used by:**
 - [`exists_derivative_kernels`](07-exists_derivative_kernels.md#frag-35bcd227)
@@ -80,7 +84,7 @@ lemma exists_mem_filtration_smear_word (h_gap : l.HasLargeGap A)
       (smear l.dsCoeffSmooth.val) ((bumpDeriv.adTwist p.matrix⁻¹).word w β) =
         (x : USign ε → ℂ) := by
 ```
-<sub>`frag:e5fc1538` · L72–86 · uses [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Bumps`](../../../../Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean/20-Bumps-and-1-more.md#frag-81203c6f), [`smear`](../../../../Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean/23-smear.md#frag-0573cecc), [`New.HCParam.dsCoeffSmooth`](../../../../Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2), [`HCParam.dsGenerator`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-28ebd08e), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`HCParam.dsAction`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-741b23f9) +2 more</sub>
+<sub>`frag:e5fc1538` · L72–86 · uses [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Bumps`](../../../../Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean/20-Bumps-and-1-more.md#frag-81203c6f), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`smear`](../../../../Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean/23-smear.md#frag-0573cecc), [`New.HCParam.dsCoeffSmooth`](../../../../Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2), [`HCParam.dsGenerator`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-28ebd08e), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +122,7 @@ TODO(agent): one line saying what this block is.
     grw [x_le]
     gcongr <;> linarith
 ```
-<sub>`frag:dbeea3c8` · L88–105 · uses [`self_mem_filtration`](../../../../Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean/14-filtration_mono-and-2-more.md#frag-d04c2c3e), [`norm_dsGenerator`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/33-norm_dsGenerator.md#frag-7a7fd1f7), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`HCParam.dsAction`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-741b23f9), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`isKHighest_dsGenerator`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/14-isKHighest_dsGenerator.md#frag-79e92a3f), [`isUnitaryCasimirGe`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/35-isUnitaryCasimirGe.md#frag-7d91e327), [`abs_lowestKType_le`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/15-abs_lowestKType_le.md#frag-4e6330c3) +2 more</sub>
+<sub>`frag:dbeea3c8` · L88–105 · uses [`self_mem_filtration`](../../../../Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean/14-filtration_mono-and-2-more.md#frag-d04c2c3e), [`norm_dsGenerator`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/33-norm_dsGenerator.md#frag-7a7fd1f7), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`New.DiscreteSeries.UnitarySignFrame`](../LargeFunction.lean/02-New.DiscreteSeries.UnitarySignFrame.md#frag-c2fba7de), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HCParam.dsAction`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-741b23f9), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`isKHighest_dsGenerator`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/14-isKHighest_dsGenerator.md#frag-79e92a3f) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

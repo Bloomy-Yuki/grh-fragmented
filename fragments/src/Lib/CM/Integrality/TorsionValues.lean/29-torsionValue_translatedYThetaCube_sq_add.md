@@ -39,6 +39,7 @@ content_hash: 2fe63013d4f1
 **Depends on:**
 - [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`translatedYThetaCube`, `θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3) · `src/Lib/CM/Sigma/Basic.lean`
 - [`torsionValue_eq`](09-torsionValue_eq.md#frag-a1b448d4)
 - [`translatedYThetaCube_sq_add`](../../Sigma/ThetaSections.lean/25-translatedYThetaCube_sq_add.md#frag-dcc7f947) · `src/Lib/CM/Sigma/ThetaSections.lean`
@@ -66,7 +67,7 @@ lemma torsionValue_translatedYThetaCube_sq_add [PrimeSevenModEight d] (u : ℂ) 
   simp only [torsionValue_eq]
   linear_combination exp (-(π * ‖u‖ ^ 2 / (2 * C.area))) ^ 6 * C.translatedYThetaCube_sq_add u
 ```
-<sub>`frag:b9954dbf` · L442–450 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c), [`translatedYThetaCube`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`torsionValue_eq`](09-torsionValue_eq.md#frag-a1b448d4), [`translatedYThetaCube_sq_add`](../../Sigma/ThetaSections.lean/25-translatedYThetaCube_sq_add.md#frag-dcc7f947)</sub>
+<sub>`frag:b9954dbf` · L442–450 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`translatedYThetaCube`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`torsionValue_eq`](09-torsionValue_eq.md#frag-a1b448d4), [`translatedYThetaCube_sq_add`](../../Sigma/ThetaSections.lean/25-translatedYThetaCube_sq_add.md#frag-dcc7f947)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

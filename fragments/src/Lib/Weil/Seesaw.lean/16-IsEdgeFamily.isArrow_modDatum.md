@@ -38,16 +38,26 @@ content_hash: a85894d667b0
 
 **Depends on:**
 - [`IsEdgeFamily`](04-IsConjKernelPair-and-1-more.md#frag-29573692)
+- [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsArrow`](../Lift.lean/26-formLift-and-2-more.md#frag-cf42fbab) · `src/Lib/Weil/Lift.lean`
 - [`pairThetaKer`](../DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`modDatum`](../DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-431e8323) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Modulus`](../DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`ResidueRing`](../DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`polyVector`](../Fock/Basic.lean/26-polyVector.md#frag-5dc10160) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`homSigns`](../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`IsEdgeFamily.isArrow_lift`](14-IsConjKernelPair.form_mem_rapidFunctions-and-1-more.md#frag-e02ae4be)
 - [`IsEdgeFamily.isArrow_swap`](15-IsEdgeFamily.isArrow_swap.md#frag-0e46bb00)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`formRep_transposedChain_eq_self`](../../../New/Determinant/AuxiliaryForms/FirstPath.lean/04-formRep_transposedChain_eq_self.md#frag-3d17f0e8) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`triangleRep_weightedChain_eq_self`](../../../New/Determinant/AuxiliaryForms/FirstPath.lean/05-triangleRep_weightedChain_eq_self.md#frag-0585169c) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`integral_transposedChain_mul_weightedChain`](../../../New/Determinant/AuxiliaryForms/FirstPath.lean/06-integral_transposedChain_mul_weightedChain.md#frag-ed05dd8f) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`formRep_formMap_column_tupleAction`](../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/10-formRep_formMap_column_tupleAction.md#frag-4dedebb1) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain`](../../../New/Determinant/AuxiliaryForms/LastPath.lean/36-exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain.md#frag-25f1e4a0) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 <!-- /frag:links -->
 
 <a id="frag-6f1c9ebe"></a>
@@ -69,7 +79,7 @@ theorem IsEdgeFamily.isArrow_modDatum (hP : IsEdgeFamily a k k' d P) {i : I} :
       (modDatum S T 𝔪 Ψ (polyVector (realSigns E (homSigns s s')) P)) :=
   ⟨hP.isArrow_lift S T Ψ i, hP.isArrow_swap S T Ψ i⟩
 ```
-<sub>`frag:6f1c9ebe` · L395–403 · uses [`IsEdgeFamily`](04-IsConjKernelPair-and-1-more.md#frag-29573692), [`IsArrow`](../Lift.lean/26-formLift-and-2-more.md#frag-cf42fbab), [`pairThetaKer`](../DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`modDatum`](../DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-431e8323), [`polyVector`](../Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`IsEdgeFamily.isArrow_lift`](14-IsConjKernelPair.form_mem_rapidFunctions-and-1-more.md#frag-e02ae4be) +1 more</sub>
+<sub>`frag:6f1c9ebe` · L395–403 · uses [`IsEdgeFamily`](04-IsConjKernelPair-and-1-more.md#frag-29573692), [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`IsArrow`](../Lift.lean/26-formLift-and-2-more.md#frag-cf42fbab), [`pairThetaKer`](../DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`modDatum`](../DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-431e8323), [`Modulus`](../DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

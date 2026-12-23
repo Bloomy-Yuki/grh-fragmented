@@ -39,9 +39,13 @@ content_hash: 5bad179cc15f
 **Depends on:**
 - [`WittCFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`overZp`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7)
+- [`Coeffs`](06-Coeffs.md#frag-44653798)
 - [`letterOp`, `mulZeta`](13-kisinModule-and-9-more.md#frag-c409250f)
+- [`Letter`, `letterTeich`](05-Letter-and-5-more.md#frag-4adbc929)
 - [`mk`](../../ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
-- [`letterTeich`](05-Letter-and-5-more.md#frag-2b634752)
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -68,7 +72,7 @@ lemma letterOp_pow_mk (n : ℕ) (a : WittCFlat) (t : Rep.of (overZp L.ρ)) :
     rw [pow_succ', Module.End.mul_apply, ih]
     simp [letterOp, pow_succ', mulZeta, smul_smul, mul_comm]
 ```
-<sub>`frag:6f4cb2bd` · L455–466 · uses [`WittCFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`overZp`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`letterOp`](13-kisinModule-and-9-more.md#frag-c409250f), [`mk`](../../ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d), [`letterTeich`](05-Letter-and-5-more.md#frag-2b634752), [`mulZeta`](13-kisinModule-and-9-more.md#frag-77a43d7f)</sub>
+<sub>`frag:6f4cb2bd` · L455–466 · uses [`WittCFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`overZp`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`letterOp`](13-kisinModule-and-9-more.md#frag-c409250f), [`Letter`](05-Letter-and-5-more.md#frag-4adbc929), [`mk`](../../ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d), [`letterTeich`](05-Letter-and-5-more.md#frag-2b634752) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

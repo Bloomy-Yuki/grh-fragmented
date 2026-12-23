@@ -38,7 +38,10 @@ content_hash: f7802d361d13
 
 **Depends on:**
 - [`IsMarked`](03-IsMarked.md#frag-2ab13cba)
-- [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`E`, `Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`IsMarked.inducedPlace_placeOfInt_neg_mul`](17-IsMarked.card_le-and-4-more.md#frag-f6745486)
@@ -68,7 +71,7 @@ lemma IsMarked.sum_inducedPlace_eq_sum_star (h : D.IsMarked Λ) (hl : l ∈ Λ) 
     ∑ τ : D.Φ with inducedPlace τ = l, G (D.liftWeight j τ) =
       ∑ τ : D.Φ with inducedPlace τ = star l, G (D.liftWeight j τ) := by
 ```
-<sub>`frag:31799550` · L416–424 · uses [`IsMarked`](03-IsMarked.md#frag-2ab13cba), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e)</sub>
+<sub>`frag:31799550` · L416–424 · uses [`IsMarked`](03-IsMarked.md#frag-2ab13cba), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +100,7 @@ TODO(agent): one line saying what this block is.
     simp [h.cast_weight_eq, h.inducedPlace_placeOfInt_neg_mul, h_mem]
   simp [liftWeight_eq, Nat.cast_injective h_weight]
 ```
-<sub>`frag:907adde1` · L426–434 · uses [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`IsMarked.inducedPlace_placeOfInt_neg_mul`](17-IsMarked.card_le-and-4-more.md#frag-f6745486), [`IsMarked.cast_weight_eq`](19-IsMarked.cast_weight_eq.md#frag-cb1fb964), [`liftWeight_eq`](../../../Reduction/Data/Magnitudes.lean/05-cast_a-and-9-more.md#frag-7abb7ccf)</sub>
+<sub>`frag:907adde1` · L426–434 · uses [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`IsMarked.inducedPlace_placeOfInt_neg_mul`](17-IsMarked.card_le-and-4-more.md#frag-f6745486), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsMarked.cast_weight_eq`](19-IsMarked.cast_weight_eq.md#frag-cb1fb964), [`liftWeight_eq`](../../../Reduction/Data/Magnitudes.lean/05-cast_a-and-9-more.md#frag-7abb7ccf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

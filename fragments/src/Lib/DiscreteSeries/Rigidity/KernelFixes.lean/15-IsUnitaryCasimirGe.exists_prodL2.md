@@ -38,10 +38,12 @@ content_hash: c2d15147f645
 **Depends on:**
 - [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`IsUnitaryCasimirGe`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`GlModule.casimirK`](../RepresentationsAndCasimirs.lean/07-GlModule.casimirK.md#frag-f7fc4d91) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`GlModule.casimir`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-5cb3b0f0) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`coeff_eq_dsCoeff_of_isKHighest`](17-coeff_eq_dsCoeff_of_isKHighest.md#frag-4c2202a6)
 <!-- /frag:links -->
 
 <a id="frag-c9590fcb"></a>
@@ -67,7 +69,7 @@ theorem IsUnitaryCasimirGe.exists_prodL2 {H₁ H₂ : Type*} [NormedAddCommGroup
       (∀ (Y : Matrix n n ℂ) (w : WithLp 2 (H₁ × H₂)), P Y w = toLp 2 (ρ₁ Y w.fst, ρ₂ Y w.snd)) ∧
       IsUnitaryCasimirGe l P := by
 ```
-<sub>`frag:c9590fcb` · L458–470 · uses [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`IsUnitaryCasimirGe`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531)</sub>
+<sub>`frag:c9590fcb` · L458–470 · uses [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`IsUnitaryCasimirGe`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

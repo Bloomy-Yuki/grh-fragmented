@@ -38,6 +38,8 @@ content_hash: 20bd1d85f38f
 
 **Depends on:**
 - [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FrameVector`](../Climbing.lean/05-actionAt-and-2-more.md#frag-a9c44441) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`fixer`](../Climbing.lean/14-fixer.md#frag-777935b8) · `src/New/Spanning/Unfolding/Climbing.lean`
@@ -68,7 +70,7 @@ lemma levelPrime_pow_le_meetNorm_of_mem_fixer [S.IsAdmissible]
     {vectors : ∀ w : S.chosenPlaces 0, S.FrameVector w} {s : S.ResidueGL}
     (hs : s ∈ S.fixer univ vectors) : S.levelPrime 0 ^ Core.numInfPlaces E ≤ S.meetNorm s := by
 ```
-<sub>`frag:3b3c9495` · L139–145 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`FrameVector`](../Climbing.lean/05-actionAt-and-2-more.md#frag-a9c44441), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`fixer`](../Climbing.lean/14-fixer.md#frag-777935b8), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`meetNorm`](../Climbing.lean/10-MeetsAt-and-1-more.md#frag-f983a917)</sub>
+<sub>`frag:3b3c9495` · L139–145 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FrameVector`](../Climbing.lean/05-actionAt-and-2-more.md#frag-a9c44441), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`fixer`](../Climbing.lean/14-fixer.md#frag-777935b8), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`meetNorm`](../Climbing.lean/10-MeetsAt-and-1-more.md#frag-f983a917)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +98,7 @@ TODO(agent): one line saying what this block is.
   rw [prod_image hφ.injOn]
   simp [φ, S.card_chosenPlaces]
 ```
-<sub>`frag:13baebc8` · L147–154 · uses [`MeetsAt`](../Climbing.lean/10-MeetsAt-and-1-more.md#frag-e236684f), [`meetsAt_of_mem_vectorFixer`](../Climbing.lean/11-meetsAt_of_mem_vectorFixer.md#frag-f7ffc68c), [`mem_fixer`](../Climbing.lean/15-mem_fixer-and-1-more.md#frag-1664941f), [`prod_le_meetNorm`](../Climbing.lean/12-prod_le_meetNorm.md#frag-ff46203f)</sub>
+<sub>`frag:13baebc8` · L147–154 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`MeetsAt`](../Climbing.lean/10-MeetsAt-and-1-more.md#frag-e236684f), [`meetsAt_of_mem_vectorFixer`](../Climbing.lean/11-meetsAt_of_mem_vectorFixer.md#frag-f7ffc68c), [`mem_fixer`](../Climbing.lean/15-mem_fixer-and-1-more.md#frag-1664941f), [`prod_le_meetNorm`](../Climbing.lean/12-prod_le_meetNorm.md#frag-ff46203f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

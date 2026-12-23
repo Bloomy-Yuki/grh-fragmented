@@ -38,11 +38,14 @@ content_hash: 67ccad9ac87c
 **Depends on:**
 - [`weylElem`, `floorWeyl`](09-weylElem-and-1-more.md#frag-f246c221)
 - [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorOf`, `oppositeIndex`](02-floorOf-and-1-more.md#frag-ca51c894)
 - [`oppositeIndex_involutive_and_floorOf_level`](06-oppositeIndex_involutive_and_floorOf_level.md#frag-cd482b44)
 - [`weylOn`](08-weylOn.md#frag-80ae30c5)
 
 **Used by:**
+- [`exists_integral_big_cell_decomp`](../BigCell.lean/11-exists_integral_big_cell_decomp.md#frag-81376ec7) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 - [`Gauge.integral_weight_mul_floorForm_succ`](../../../../New/Spanning/Frames/Densities.lean/21-Gauge.integral_weight_mul_floorForm_succ.md#frag-6ac07fe4) · `src/New/Spanning/Frames/Densities.lean`
 - [`lintegral_invDepthWeight_succ_le`](../../../../New/Spanning/Frames/Depth.lean/16-lintegral_invDepthWeight_succ_le.md#frag-bf69f77b) · `src/New/Spanning/Frames/Depth.lean`
 - [`PlaceData.invDepthWeight_weylElem_of_isNear_succ`](../../../../New/Spanning/Frames/Gains.lean/17-PlaceData.invDepthWeight_weylElem_of_isNear_succ.md#frag-41e9c79c) · `src/New/Spanning/Frames/Gains.lean`
@@ -61,7 +64,7 @@ TODO(agent): one line saying what this block is.
 the Weyl element of length `l`. -/
 lemma weylElem_succ : (weylElem (l + 1) p : T.G) = floorWeyl l (p l).val * weylElem l p := by
 ```
-<sub>`frag:debe1aaf` · L645–647 · uses [`weylElem`](09-weylElem-and-1-more.md#frag-f246c221), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`floorWeyl`](09-weylElem-and-1-more.md#frag-42a98a79)</sub>
+<sub>`frag:debe1aaf` · L645–647 · uses [`weylElem`](09-weylElem-and-1-more.md#frag-f246c221), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorWeyl`](09-weylElem-and-1-more.md#frag-42a98a79)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +96,7 @@ TODO(agent): one line saying what this block is.
     · simp [weylElem, weylOn, floorWeyl, Matrix.mul_apply, ← hl.left, hl.right]
     · simp [weylElem, weylOn, floorWeyl, Matrix.mul_apply, hk, h_iff, hl]
 ```
-<sub>`frag:cf00713d` · L649–660 · uses [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`oppositeIndex`](02-floorOf-and-1-more.md#frag-6f2210bf), [`oppositeIndex_involutive_and_floorOf_level`](06-oppositeIndex_involutive_and_floorOf_level.md#frag-cd482b44), [`weylElem`](09-weylElem-and-1-more.md#frag-f246c221), [`weylOn`](08-weylOn.md#frag-80ae30c5), [`floorWeyl`](09-weylElem-and-1-more.md#frag-42a98a79)</sub>
+<sub>`frag:cf00713d` · L649–660 · uses [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`oppositeIndex`](02-floorOf-and-1-more.md#frag-6f2210bf), [`oppositeIndex_involutive_and_floorOf_level`](06-oppositeIndex_involutive_and_floorOf_level.md#frag-cd482b44), [`weylElem`](09-weylElem-and-1-more.md#frag-f246c221), [`weylOn`](08-weylOn.md#frag-80ae30c5), [`floorWeyl`](09-weylElem-and-1-more.md#frag-42a98a79)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

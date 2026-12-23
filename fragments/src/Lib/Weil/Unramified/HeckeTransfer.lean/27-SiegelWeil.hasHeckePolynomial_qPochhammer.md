@@ -38,6 +38,7 @@ content_hash: f1c63ff3847f
 
 **Depends on:**
 - [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`HasHeckePolynomial`](../SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-3faf007e) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`New.SiegelWeil.qPochhammer`](../../../General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-4461dc29) · `src/Lib/General/Combinatorics.lean`
@@ -70,7 +71,7 @@ lemma SiegelWeil.hasHeckePolynomial_qPochhammer (hw : w.IsSplit) {v : W}
 
 end Transfer
 ```
-<sub>`frag:2f4a4a03` · L744–753 · uses [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`HasHeckePolynomial`](../SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-3faf007e), [`New.SiegelWeil.qPochhammer`](../../../General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-4461dc29), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`HeckeChar.atUniformizer`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-1b3859bd), [`SiegelWeil.hasHeckePolynomial_of_apply_eq_smul_det`](26-SiegelWeil.hasHeckePolynomial_of_apply_eq_smul_det.md#frag-dc69e8ca)</sub>
+<sub>`frag:2f4a4a03` · L744–753 · uses [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`HasHeckePolynomial`](../SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-3faf007e), [`New.SiegelWeil.qPochhammer`](../../../General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-4461dc29), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`HeckeChar.atUniformizer`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-1b3859bd), [`SiegelWeil.hasHeckePolynomial_of_apply_eq_smul_det`](26-SiegelWeil.hasHeckePolynomial_of_apply_eq_smul_det.md#frag-dc69e8ca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -43,6 +43,7 @@ content_hash: b08d5da364d8
 - [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`ker_reductionGL_eq`](56-ker_reductionGL_eq.md#frag-ec49aeb9)
 - [`Modulus.stdLevelIndex_levelOfSubgroup`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/17-Modulus.stdLevelIndex_levelOfSubgroup-and-1-more.md#frag-7e7a9c6d) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
+- [`Modulus.levelOfSubgroup`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/14-Modulus.levelOfSubgroup.md#frag-692a6cb3) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 
 **Used by:**
 - [`IsFlatRestriction.integral_lowerChainUpTo`](../../../Determinant/AuxiliaryForms/FirstPath.lean/14-IsFlatRestriction.integral_lowerChainUpTo.md#frag-39c6ca14) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
@@ -77,7 +78,7 @@ end New.LevelPlaces
 
 end
 ```
-<sub>`frag:444c0276` · L1218–1233 · uses [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1), [`LevelPlaces.levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/03-LevelPlaces.levelModulus.md#frag-5af2a258), [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae), [`levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`ker_reductionGL_eq`](56-ker_reductionGL_eq.md#frag-ec49aeb9), [`Modulus.stdLevelIndex_levelOfSubgroup`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/17-Modulus.stdLevelIndex_levelOfSubgroup-and-1-more.md#frag-7e7a9c6d)</sub>
+<sub>`frag:444c0276` · L1218–1233 · uses [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1), [`LevelPlaces.levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/03-LevelPlaces.levelModulus.md#frag-5af2a258), [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae), [`levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`ker_reductionGL_eq`](56-ker_reductionGL_eq.md#frag-ec49aeb9), [`Modulus.stdLevelIndex_levelOfSubgroup`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/17-Modulus.stdLevelIndex_levelOfSubgroup-and-1-more.md#frag-7e7a9c6d), [`Modulus.levelOfSubgroup`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/14-Modulus.levelOfSubgroup.md#frag-692a6cb3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

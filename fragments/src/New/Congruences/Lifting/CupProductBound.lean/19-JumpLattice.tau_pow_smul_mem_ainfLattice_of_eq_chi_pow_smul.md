@@ -57,6 +57,7 @@ content_hash: b800593725d3
 **Used by:**
 - [`JumpLattice.kisinModule_eq_span_of_trivial`](20-JumpLattice.kisinModule_eq_span_of_trivial.md#frag-90e51c69)
 - [`exists_lift_of_mem_liftIdeal`](30-exists_lift_of_mem_liftIdeal.md#frag-4787c0a5)
+- [`SidePairing.isSafe_of_orders`](../SafeMoves.lean/05-SidePairing.isSafe_of_orders.md#frag-b2946a2f) · `src/New/Congruences/Lifting/SafeMoves.lean`
 <!-- /frag:links -->
 
 <a id="frag-3373ae81"></a>

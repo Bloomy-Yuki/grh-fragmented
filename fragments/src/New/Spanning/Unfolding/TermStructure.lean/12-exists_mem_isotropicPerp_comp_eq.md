@@ -38,6 +38,8 @@ content_hash: 61be06f48b95
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`isotropicPerp`, `linkTarget`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ae4f6dfb) · `src/New/Spanning/Unfolding/Link.lean`
 - [`Shape.indexX₀`, `Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`linkIsometry`](../Link.lean/37-linkIsometry.md#frag-b2e98c85) · `src/New/Spanning/Unfolding/Link.lean`
@@ -70,7 +72,7 @@ lemma exists_mem_isotropicPerp_comp_eq (γ : S.G E) (v : 𝔰.κ → E) :
     ∃ y ∈ isotropicPerp γ, y ∘ 𝔰.indexX₀ = v ∧ (γ⁻¹.val.val *ᵥ y) 𝔰.z = 0 ∧
       linkIsometry γ (v ⊕ᵥ 0) (inr ()) = y 𝔰.z := by
 ```
-<sub>`frag:b7a9f1fb` · L222–228 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`isotropicPerp`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ae4f6dfb), [`Shape.indexX₀`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c), [`Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783), [`linkIsometry`](../Link.lean/37-linkIsometry.md#frag-b2e98c85)</sub>
+<sub>`frag:b7a9f1fb` · L222–228 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`isotropicPerp`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ae4f6dfb), [`Shape.indexX₀`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c), [`Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783), [`linkIsometry`](../Link.lean/37-linkIsometry.md#frag-b2e98c85)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +100,7 @@ TODO(agent): one line saying what this block is.
   refine ⟨y, hy, funext fun i ↦ congrFun h_source (inl i), congrFun h_source (inr ()), ?_⟩
   rw [h_link, linkTarget_linkMatrix_mulVec, elim_inr]
 ```
-<sub>`frag:83765881` · L230–237 · uses [`isotropicPerp`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ae4f6dfb), [`perpToPositive`](../Link.lean/40-perpToPositive.md#frag-38b2065e), [`ker_perpToPositive_and_surjective`](../Link.lean/43-perpToPositive_surjective-and-1-more.md#frag-e6706abd), [`perpToPositive_apply`](../Link.lean/41-perpToPositive_apply-and-1-more.md#frag-dcf45a7b), [`linkIsometry`](../Link.lean/37-linkIsometry.md#frag-b2e98c85), [`linkTarget`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ea99d361), [`linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-44245809), [`linkIsometry_linkSource`](../Link.lean/38-linkIsometry_linkSource-and-1-more.md#frag-0c266c8a) +3 more</sub>
+<sub>`frag:83765881` · L230–237 · uses [`isotropicPerp`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ae4f6dfb), [`perpToPositive`](../Link.lean/40-perpToPositive.md#frag-38b2065e), [`ker_perpToPositive_and_surjective`](../Link.lean/43-perpToPositive_surjective-and-1-more.md#frag-e6706abd), [`perpToPositive_apply`](../Link.lean/41-perpToPositive_apply-and-1-more.md#frag-dcf45a7b), [`linkIsometry`](../Link.lean/37-linkIsometry.md#frag-b2e98c85), [`linkTarget`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ea99d361), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-44245809) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,8 @@ content_hash: 7552864720b2
 - [`Matrix.IsAccretive`](../../Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 
 **Used by:**
+- [`eq_mul_offOrbitIntegral_of_pos`](../../../DiscreteSeries/Character/OpenOrbitIntegral.lean/17-eq_mul_offOrbitIntegral_of_pos.md#frag-e1c4e559) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
+- [`eventually_isAccretive_inv_mul`](../../../DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/22-eventually_isAccretive_inv_mul-and-1-more.md#frag-6202d9dc) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`exists_chart_exp_lowerLiePart_mul_borel`](../../../DiscreteSeries/FlenstedJensen/FlagDensities.lean/10-exists_chart_exp_lowerLiePart_mul_borel.md#frag-f6116091) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
 - [`New.eventually_forall_accretive_circleFactorization`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/15-New.eventually_forall_accretive_circleFactorization.md#frag-5b1911f0) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 <!-- /frag:links -->

@@ -38,9 +38,11 @@ content_hash: e880afdab210
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`stableProducts`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-749643e9) · `src/New/Spanning/Frames/Levels.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`IsOrthogonalBelow`, `CongrBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa) · `src/New/Spanning/Frames/Lengths.lean`
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`volume_stableProducts_ne_zero_ne_top`](06-volume_stableProducts_ne_zero_ne_top.md#frag-3cbb3277)
@@ -60,7 +62,7 @@ TODO(agent): one line saying what this block is.
 lemma isOpen_setOf_mem_stableProducts : IsOpen
   {((x, y), c) : (T.G × T.G) × A | c ∈ F.stableProducts a x y} := by
 ```
-<sub>`frag:8e0acc13` · L58–60 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`stableProducts`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-749643e9)</sub>
+<sub>`frag:8e0acc13` · L58–60 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`stableProducts`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-749643e9), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ TODO(agent): one line saying what this block is.
     · simp [h_eq, h_congr k hk]
   exact ⟨update w (eStar a) r.2, ⟨h_orth_update, _, h_congr_update, hr⟩, by simp⟩
 ```
-<sub>`frag:b2f7d690` · L62–83 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`IsOrthogonalBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`CongrBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b)</sub>
+<sub>`frag:b2f7d690` · L62–83 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`IsOrthogonalBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`CongrBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,8 +38,11 @@ content_hash: 6a358a1aa82f
 
 **Depends on:**
 - [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`PlaceData.IntermediateGroup`](../BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`IntegralPlace.IsLargeLatticeData`](../StandardLevel.lean/08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`PlaceData.unfoldedPairing`](16-PlaceData.unfoldedPairing.md#frag-a2f96321)
 - [`quotientMeasureFrom`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-00e79447) · `src/New/Spanning/Frames/Levels.lean`
@@ -47,6 +50,7 @@ content_hash: 6a358a1aa82f
 - [`exists_gauge_isHead`](20-exists_gauge_isHead.md#frag-3aee1ee4)
 - [`PlaceData.IntermediateGroup.Cosets`](../BesselVector.lean/11-PlaceData.IntermediateGroup.Cosets.md#frag-fdeeb079) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`frameCorrelation`](../Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-644edf7a) · `src/New/Spanning/Frames/Densities.lean`
+- [`Gauge.isPairingKernel_frameCorrelation_one`](../Densities.lean/17-Gauge.isPairingKernel_frameCorrelation_one.md#frag-e2128538) · `src/New/Spanning/Frames/Densities.lean`
 - [`isCut_besselVector`](../BesselVector.lean/23-isCut_besselVector.md#frag-46fa10fc) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
@@ -73,7 +77,7 @@ lemma exists_lintegral_enorm_unfoldedPairing_le {F : PlaceData ι T (m + 1)}
       ∫⁻ k : T.G, ‖unfoldedPairing Z p q (k * l) (y₁, y₂)‖ₑ ∂F.quotientMeasureFrom i ≤
         ‖⟪Z.besselVector y₁, Z.besselVector y₂⟫_ℂ‖ₑ * C := by
 ```
-<sub>`frag:956d7f0a` · L549–557 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`PlaceData.IntermediateGroup`](../BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9), [`IntegralPlace.IsLargeLatticeData`](../StandardLevel.lean/08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`PlaceData.unfoldedPairing`](16-PlaceData.unfoldedPairing.md#frag-a2f96321), [`quotientMeasureFrom`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-00e79447), [`PlaceData.IntermediateGroup.besselVector`](../BesselVector.lean/13-PlaceData.IntermediateGroup.massRatio-and-1-more.md#frag-d26ebb79)</sub>
+<sub>`frag:956d7f0a` · L549–557 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData.IntermediateGroup`](../BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9), [`IntegralPlace.IsLargeLatticeData`](../StandardLevel.lean/08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`PlaceData.unfoldedPairing`](16-PlaceData.unfoldedPairing.md#frag-a2f96321) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +112,7 @@ TODO(agent): one line saying what this block is.
       simp [W, a, b, unfoldedPairing, mul_assoc, ← ofReal_norm, lintegral_const_mul']
     _ ≤ ‖⟪W y₁, W y₂⟫_ℂ‖ₑ * C := by gcongr
 ```
-<sub>`frag:fc990cea` · L559–573 · uses [`exists_gauge_isHead`](20-exists_gauge_isHead.md#frag-3aee1ee4), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`PlaceData.IntermediateGroup.Cosets`](../BesselVector.lean/11-PlaceData.IntermediateGroup.Cosets.md#frag-fdeeb079), [`PlaceData.IntermediateGroup.besselVector`](../BesselVector.lean/13-PlaceData.IntermediateGroup.massRatio-and-1-more.md#frag-d26ebb79), [`frameCorrelation`](../Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-644edf7a), [`quotientMeasureFrom`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-00e79447), [`isCut_besselVector`](../BesselVector.lean/23-isCut_besselVector.md#frag-46fa10fc), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) +1 more</sub>
+<sub>`frag:fc990cea` · L559–573 · uses [`exists_gauge_isHead`](20-exists_gauge_isHead.md#frag-3aee1ee4), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData.IntermediateGroup.Cosets`](../BesselVector.lean/11-PlaceData.IntermediateGroup.Cosets.md#frag-fdeeb079), [`PlaceData.IntermediateGroup.besselVector`](../BesselVector.lean/13-PlaceData.IntermediateGroup.massRatio-and-1-more.md#frag-d26ebb79), [`frameCorrelation`](../Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-644edf7a), [`quotientMeasureFrom`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-00e79447) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

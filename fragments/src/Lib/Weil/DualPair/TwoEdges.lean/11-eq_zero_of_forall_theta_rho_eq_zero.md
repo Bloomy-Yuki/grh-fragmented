@@ -38,8 +38,11 @@ content_hash: b106f7e4e81a
 
 **Depends on:**
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`theta_rho`](../../Construction/AdelicRepresentation.lean/50-theta_rho-and-1-more.md#frag-e0459b52) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`data_ext`](../../Construction/AdelicRepresentation.lean/46-apply_eq_rawTheta-and-6-more.md#frag-5a63dcf5) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
 **Used by:**
 - [`injective_arrowTensor`](12-injective_arrowTensor.md#frag-c6c46d38)
@@ -63,7 +66,7 @@ private lemma eq_zero_of_forall_theta_rho_eq_zero {u : (V.hom V').finitePart}
   -- `θ (ϱ x f)` is the value `f x` (`theta_rho`), and data are determined by their values.
   Subtype.ext ((V.hom V').data_ext fun x ↦ by simpa [theta_rho] using h x)
 ```
-<sub>`frag:9af4c05a` · L229–236 · uses [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`theta_rho`](../../Construction/AdelicRepresentation.lean/50-theta_rho-and-1-more.md#frag-e0459b52)</sub>
+<sub>`frag:9af4c05a` · L229–236 · uses [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`theta_rho`](../../Construction/AdelicRepresentation.lean/50-theta_rho-and-1-more.md#frag-e0459b52), [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`data_ext`](../../Construction/AdelicRepresentation.lean/46-apply_eq_rawTheta-and-6-more.md#frag-5a63dcf5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

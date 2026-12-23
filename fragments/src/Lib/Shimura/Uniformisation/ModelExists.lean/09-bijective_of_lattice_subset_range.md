@@ -38,7 +38,9 @@ content_hash: 30956719620a
 
 **Depends on:**
 - [`Uniformisation`](../HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
-- [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`groupScheme`, `ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`abelianDim`](../AdelicFrames.lean/05-abelianDim.md#frag-30740bc4) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
@@ -66,7 +68,7 @@ lemma bijective_of_lattice_subset_range
     (h_lat : ∀ z ∈ u.lattice, ∃ y : D.Index → E, P (toRealVectors y) = z) :
     Function.Bijective P := by
 ```
-<sub>`frag:3de9c4ec` · L350–357 · uses [`Uniformisation`](../HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`abelianDim`](../AdelicFrames.lean/05-abelianDim.md#frag-30740bc4), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`toRealVectors`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-561fa202)</sub>
+<sub>`frag:3de9c4ec` · L350–357 · uses [`Uniformisation`](../HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`abelianDim`](../AdelicFrames.lean/05-abelianDim.md#frag-30740bc4), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +97,7 @@ TODO(agent): one line saying what this block is.
     simp [abelianDim.eq_1 E, mul_assoc, Module.finrank_pi_fintype]
   exact bijective_of_surjective_of_finrank_le P (range_eq_top.mp hP_onto) h_finrank
 ```
-<sub>`frag:f45b6a53` · L359–367 · uses [`toRealVectors`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-561fa202), [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`abelianDim`](../AdelicFrames.lean/05-abelianDim.md#frag-30740bc4)</sub>
+<sub>`frag:f45b6a53` · L359–367 · uses [`toRealVectors`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-561fa202), [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`abelianDim`](../AdelicFrames.lean/05-abelianDim.md#frag-30740bc4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

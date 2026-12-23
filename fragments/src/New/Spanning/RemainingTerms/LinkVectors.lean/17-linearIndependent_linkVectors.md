@@ -38,10 +38,14 @@ content_hash: db35d1938281
 
 **Depends on:**
 - [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`linkVectors`](02-linkVectors-and-1-more.md#frag-375aa790)
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`hasCellRank_last`](../../Unfolding/Terms.lean/18-hasCellRank_last.md#frag-95af2401) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a) · `src/New/Spanning/Unfolding/Link.lean`
+- [`HasCellRank.det_gram_linkVectors_mul`](15-HasCellRank.det_gram_linkVectors_mul.md#frag-698f3538)
 
 **Used by:**
 - [`linearIndependent_linkVectors_and_prod_norm_det`](19-linearIndependent_linkVectors_and_prod_norm_det.md#frag-78dd91b0)
@@ -62,7 +66,7 @@ independent. -/
 theorem linearIndependent_linkVectors (h_disc : S.termDisc γ ≠ 0) :
     LinearIndependent E (linkVectors γ).col := by
 ```
-<sub>`frag:04959abc` · L373–377 · uses [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`linkVectors`](02-linkVectors-and-1-more.md#frag-375aa790)</sub>
+<sub>`frag:04959abc` · L373–377 · uses [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`linkVectors`](02-linkVectors-and-1-more.md#frag-375aa790)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +93,7 @@ TODO(agent): one line saying what this block is.
     rw [← mulVec_mulVec, hx, mulVec_zero]
   exact mulVec_injective_iff.1 ((injective_iff_map_eq_zero (linkVectors γ).mulVecLin).2 h_ker)
 ```
-<sub>`frag:9d60ced2` · L379–385 · uses [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`hasCellRank_last`](../../Unfolding/Terms.lean/18-hasCellRank_last.md#frag-95af2401), [`linkVectors`](02-linkVectors-and-1-more.md#frag-375aa790), [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a)</sub>
+<sub>`frag:9d60ced2` · L379–385 · uses [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`hasCellRank_last`](../../Unfolding/Terms.lean/18-hasCellRank_last.md#frag-95af2401), [`linkVectors`](02-linkVectors-and-1-more.md#frag-375aa790), [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a), [`HasCellRank.det_gram_linkVectors_mul`](15-HasCellRank.det_gram_linkVectors_mul.md#frag-698f3538)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

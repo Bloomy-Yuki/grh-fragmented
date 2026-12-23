@@ -39,6 +39,8 @@ content_hash: 3551f40b2424
 - [`toHCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsIdempotentKernel`](../../../General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1) · `src/Lib/General/Measure/IdempotentKernel.lean`
 - [`typeKernel`](../Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`HasLargeGap`, `dsKernel`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam.HasLargeGap.isIdempotentKernel_dsKernel`](../../../DiscreteSeries/Rigidity/KernelFixes.lean/08-HCParam.HasLargeGap.isIdempotentKernel_dsKernel.md#frag-d9952a78) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 
 **Used by:**
 - [`isCuspKernel_typeKernel`](07-isCuspKernel_typeKernel.md#frag-91761c33)
@@ -62,7 +64,7 @@ theorem isIdempotentKernel_typeKernel [Nonempty n] {l : NumberField.InfinitePlac
     {B : ℕ} (h : ∀ w : NumberField.InfinitePlace E, (toHCParam s (l w)).HasLargeGap B) :
     IsIdempotentKernel (typeKernel (E := E) l s) := by
 ```
-<sub>`frag:08776359` · L121–128 · uses [`toHCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`IsIdempotentKernel`](../../../General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1), [`typeKernel`](../Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4)</sub>
+<sub>`frag:08776359` · L121–128 · uses [`toHCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`IsIdempotentKernel`](../../../General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1), [`typeKernel`](../Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`HasLargeGap`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +94,7 @@ TODO(agent): one line saying what this block is.
       convolution_eq := by simp [typeKernel, mul_assoc, ← prod_mul_distrib, ← prod_div_distrib,
         ← integral_fintype_prod_volume_eq_prod, ← (h_loc _).convolution_eq] }
 ```
-<sub>`frag:3bc50e0b` · L130–139 · uses [`IsIdempotentKernel`](../../../General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1), [`toHCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`typeKernel`](../Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4)</sub>
+<sub>`frag:3bc50e0b` · L130–139 · uses [`IsIdempotentKernel`](../../../General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1), [`toHCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`typeKernel`](../Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`dsKernel`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-63aff901), [`HCParam.HasLargeGap.isIdempotentKernel_dsKernel`](../../../DiscreteSeries/Rigidity/KernelFixes.lean/08-HCParam.HasLargeGap.isIdempotentKernel_dsKernel.md#frag-d9952a78)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

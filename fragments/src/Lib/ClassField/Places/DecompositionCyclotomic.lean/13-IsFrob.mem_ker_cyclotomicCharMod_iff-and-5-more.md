@@ -44,19 +44,21 @@ content_hash: 50f9ad0267e8
 **Depends on:**
 - [`cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`IsFrob.cyclotomicCharMod_eq`](12-IsFrob.cyclotomicCharMod_eq.md#frag-9676c5c1)
+- [`IsFrob`, `unitsRep`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`DiscreteUnits`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`unitsRep`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`cyclotomicCharMod_eq_iff_unitsRep`](10-cyclotomicCharMod_eq_iff_unitsRep.md#frag-3569614b)
 - [`cyclotomicChar`](../GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-87dbbeb3) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
+- [`existsUnique_unramified_char`](../LocalFields.lean/22-existsUnique_unramified_char.md#frag-b6e2e02a) · `src/Lib/ClassField/Places/LocalFields.lean`
+- [`exists_isFrob_notMem`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/18-exists_isFrob_notMem.md#frag-1d948bde) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`decompGroup_le_cycloGalGroup`](../../../GaloisRep/Main/SelmerModules.lean/18-decompGroup_le_cycloGalGroup.md#frag-120f644c) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
+- [`New.Selmer.exists_isAuxPrimeDataAt`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/10-New.Selmer.exists_isAuxPrimeDataAt.md#frag-32714a6c) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`artin_reciprocity_cyclotomic`](../../Global/ArtinReciprocity.lean/05-artin_reciprocity_cyclotomic.md#frag-5a5079a4) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
 - [`valuation_smul_div_sub_lt_one`](../../Local/ArtinMap.lean/29-valuation_smul_div_sub_lt_one.md#frag-f1528acf) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`existsUnique_unramified_char`](../LocalFields.lean/22-existsUnique_unramified_char.md#frag-b6e2e02a) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`finite_vanishingCocycles`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/06-finite_vanishingCocycles.md#frag-62324ac5) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`stickelberger`](../../../Cyclotomic/Stickelberger.lean/07-stickelberger.md#frag-b8a9fa44) · `src/Lib/Cyclotomic/Stickelberger.lean`
-- [`decompGroup_le_cycloGalGroup`](../../../GaloisRep/Main/SelmerModules.lean/18-decompGroup_le_cycloGalGroup.md#frag-120f644c) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`exists_isUnit_cyclotomicChar_pow_sub_one`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/02-exists_isUnit_cyclotomicChar_pow_sub_one.md#frag-b641933b) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`New.Selmer.mem_ker_inf_stabilizer_of_mem_normalClosure`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/09-New.Selmer.mem_ker_inf_stabilizer_of_mem_normalClosure.md#frag-fa7139f0) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`New.IsLargeLevel.exists_act_torsion_eq_nsmul`](../../GreenbergWiles/CocycleCounts.lean/03-New.IsLargeLevel.exists_act_torsion_eq_nsmul.md#frag-6458a7ce) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
@@ -112,7 +114,7 @@ lemma IsFrob.mem_ker_cyclotomicCharMod_iff :
 
 end
 ```
-<sub>`frag:a97cdd7f` · L236–243 · uses [`cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`IsFrob.cyclotomicCharMod_eq`](12-IsFrob.cyclotomicCharMod_eq.md#frag-9676c5c1)</sub>
+<sub>`frag:a97cdd7f` · L236–243 · uses [`cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`IsFrob.cyclotomicCharMod_eq`](12-IsFrob.cyclotomicCharMod_eq.md#frag-9676c5c1), [`IsFrob`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

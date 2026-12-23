@@ -36,7 +36,7 @@ content_hash: 7720f4a7b233
 **Source:** [`src/Lib/LocalGL/Green/HallAlgebra.lean` L252–266](../../../../../../src/Lib/LocalGL/Green/HallAlgebra.lean#L252-L266) · **File overview:** [HallAlgebra.lean](README.md)
 
 **Depends on:**
-- [`SimClass`](02-SimClass-and-2-more.md#frag-e4ad9800)
+- [`SimClass`, `Hall`](02-SimClass-and-2-more.md#frag-e4ad9800)
 - [`SimClass.dim`](04-StableSubspace-and-3-more.md#frag-8c83ee64)
 - [`Hall.mul_apply`, `dim_simClassOf`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-d0263fda)
 
@@ -62,7 +62,7 @@ lemma Hall.mul_apply_eq_zero_of_dim_lt {m n : ℕ} (hf : ∀ c : SimClass k, c.d
     (hh : ∀ c : SimClass k, c.dim < n → h c = 0) (c : SimClass k) (hc : c.dim < m + n) :
     (f * h) c = 0 := by
 ```
-<sub>`frag:a3aaf6c4` · L252–256 · uses [`SimClass`](02-SimClass-and-2-more.md#frag-e4ad9800), [`SimClass.dim`](04-StableSubspace-and-3-more.md#frag-8c83ee64)</sub>
+<sub>`frag:a3aaf6c4` · L252–256 · uses [`SimClass`](02-SimClass-and-2-more.md#frag-e4ad9800), [`SimClass.dim`](04-StableSubspace-and-3-more.md#frag-8c83ee64), [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

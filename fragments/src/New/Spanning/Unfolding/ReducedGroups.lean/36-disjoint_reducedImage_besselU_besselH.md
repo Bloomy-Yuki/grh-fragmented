@@ -38,6 +38,8 @@ content_hash: 46498e5a3011
 
 **Depends on:**
 - [`reducedImage`, `principalLevel`, `reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`coe_mem_principalLevel_iff_reduction_eq_one`](33-coe_mem_principalLevel_iff_reduction_eq_one.md#frag-08645d6f)
 - [`principalLevel_eq_unitaryLevel`](../BesselLevelStructure.lean/36-principalLevel_eq_unitaryLevel.md#frag-b022bc32) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
@@ -61,7 +63,7 @@ places meet in the identity only. -/
 lemma disjoint_reducedImage_besselU_besselH :
     Disjoint (S.reducedImage besselU) (S.reducedImage besselH) := by
 ```
-<sub>`frag:23d7d543` · L624–627 · uses [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1)</sub>
+<sub>`frag:23d7d543` · L624–627 · uses [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +91,7 @@ TODO(agent): one line saying what this block is.
   rw [principalLevel_eq_unitaryLevel] at h_prod ⊢
   exact mem_unitaryLevel_of_besselU_mul (inv_mem hu) hh h_prod
 ```
-<sub>`frag:8233a674` · L629–636 · uses [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b), [`coe_mem_principalLevel_iff_reduction_eq_one`](33-coe_mem_principalLevel_iff_reduction_eq_one.md#frag-08645d6f), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`principalLevel_eq_unitaryLevel`](../BesselLevelStructure.lean/36-principalLevel_eq_unitaryLevel.md#frag-b022bc32), [`mem_unitaryLevel_of_besselU_mul`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/54-mem_unitaryLevel_of_besselU_mul.md#frag-e5638059)</sub>
+<sub>`frag:8233a674` · L629–636 · uses [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b), [`coe_mem_principalLevel_iff_reduction_eq_one`](33-coe_mem_principalLevel_iff_reduction_eq_one.md#frag-08645d6f), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`principalLevel_eq_unitaryLevel`](../BesselLevelStructure.lean/36-principalLevel_eq_unitaryLevel.md#frag-b022bc32), [`mem_unitaryLevel_of_besselU_mul`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/54-mem_unitaryLevel_of_besselU_mul.md#frag-e5638059)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,7 @@ content_hash: f6bca2d4400c
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877)
 - [`z`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`E`](../Charts.lean/20-E.md#frag-8b1e2845) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`dvd_of_dvd_E_pow_mul`](30-dvd_of_dvd_E_pow_mul.md#frag-a82e0ef8)
 - [`not_p_dvd_z`, `exists_z_dvd_xi_sub_p_mul`](../Charts.lean/16-exists_z_dvd_xi_sub_p_mul-and-1-more.md#frag-c44e8eeb) · `src/Lib/PadicHodge/Kisin/Charts.lean`
@@ -73,7 +74,7 @@ end New.Lift
 
 end
 ```
-<sub>`frag:3c1de275` · L617–631 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877), [`z`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`dvd_of_dvd_E_pow_mul`](30-dvd_of_dvd_E_pow_mul.md#frag-a82e0ef8), [`not_p_dvd_z`](../Charts.lean/16-exists_z_dvd_xi_sub_p_mul-and-1-more.md#frag-c44e8eeb), [`exists_z_dvd_xi_sub_p_mul`](../Charts.lean/16-exists_z_dvd_xi_sub_p_mul-and-1-more.md#frag-e2a710f5), [`theta_z_ne_zero`](05-theta_z_dvd_p-and-1-more.md#frag-702de7d1)</sub>
+<sub>`frag:3c1de275` · L617–631 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877), [`z`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`dvd_of_dvd_E_pow_mul`](30-dvd_of_dvd_E_pow_mul.md#frag-a82e0ef8), [`not_p_dvd_z`](../Charts.lean/16-exists_z_dvd_xi_sub_p_mul-and-1-more.md#frag-c44e8eeb), [`exists_z_dvd_xi_sub_p_mul`](../Charts.lean/16-exists_z_dvd_xi_sub_p_mul-and-1-more.md#frag-e2a710f5) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

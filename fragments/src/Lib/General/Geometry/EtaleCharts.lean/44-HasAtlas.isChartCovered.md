@@ -37,10 +37,12 @@ content_hash: c4536da54f08
 
 **Depends on:**
 - [`HasAtlas`](22-HasAtlas.md#frag-4cd52700)
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsChartCovered`](21-IsChartCovered.md#frag-2cd4a9e0)
 
 **Used by:**
 - [`New.Variety.ellAdicCohom.woods_hole`](../../../Cohomology/WoodsHole.lean/05-New.Variety.ellAdicCohom.woods_hole.md#frag-9c0cde14) · `src/Lib/Cohomology/WoodsHole.lean`
+- [`New.Variety.exists_hasHodgeTateWeight`](../../../PadicComparison/HodgeTate/PeriodMap.lean/06-New.Variety.exists_hasHodgeTateWeight.md#frag-f01d5b29) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-d93d9f57"></a>
@@ -58,7 +60,7 @@ instance HasAtlas.isChartCovered [h : HasAtlas d X] : IsChartCovered d X := by
   obtain ⟨n, a, h_cover⟩ := h.exists_finite_charts
   exact ⟨fun K hK x ↦ (h_cover K hK x).elim fun i hi ↦ ⟨a i, hi⟩⟩
 ```
-<sub>`frag:d93d9f57` · L834–838 · uses [`HasAtlas`](22-HasAtlas.md#frag-4cd52700), [`IsChartCovered`](21-IsChartCovered.md#frag-2cd4a9e0)</sub>
+<sub>`frag:d93d9f57` · L834–838 · uses [`HasAtlas`](22-HasAtlas.md#frag-4cd52700), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsChartCovered`](21-IsChartCovered.md#frag-2cd4a9e0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

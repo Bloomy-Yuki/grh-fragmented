@@ -37,14 +37,16 @@ content_hash: b67fc1898057
 
 **Depends on:**
 - [`IsTraceLimit`](14-IsTraceLimit.md#frag-65ef39b6)
-- [`PadicPlaceEmbedding`, `decompRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`_root_.New.GalRep`, `PadicPlaceEmbedding`, `decompRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`ClosurePlace`, `Ω`, `decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`IsCrystalline`](../../Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-286170b5) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`exists_isCrystallineUpTo_tateTwistHom`](17-exists_isCrystallineUpTo_tateTwistHom.md#frag-b9d9eb02)
-- [`decompGroup`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`χ`](../../Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`viaGroupRing`](../CrystallineLimit.lean/07-groupRingHom-and-1-more.md#frag-d356e651) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`tateTwistHom`](10-tateTwistHom.md#frag-965c5766)
 - [`viaGroupRing_tateTwistHom`](11-viaGroupRing_tateTwistHom.md#frag-7d9bea9e)
+- [`IsAdmissible.tate_twist`](../../Crystalline/Basic.lean/36-IsAdmissible.tate_twist.md#frag-e065f9a7) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
 - [`isGoodAt`](19-isGoodAt.md#frag-5f8485e6)
@@ -65,7 +67,7 @@ decomposition group at `A` is crystalline. -/
 lemma isCrystalline (h : IsTraceLimit r A F a ρ) [PadicPlaceEmbedding E A ℓ] :
     IsCrystalline (decompRep r A) := by
 ```
-<sub>`frag:d6c89dfa` · L611–614 · uses [`IsTraceLimit`](14-IsTraceLimit.md#frag-65ef39b6), [`PadicPlaceEmbedding`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`IsCrystalline`](../../Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-286170b5), [`decompRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318)</sub>
+<sub>`frag:d6c89dfa` · L611–614 · uses [`IsTraceLimit`](14-IsTraceLimit.md#frag-65ef39b6), [`_root_.New.GalRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`PadicPlaceEmbedding`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`IsCrystalline`](../../Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-286170b5), [`decompRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +94,7 @@ TODO(agent): one line saying what this block is.
     simp [smul_smul, ← mul_pow]
   exact h_twist_crys.tate_twist d h_untwist
 ```
-<sub>`frag:204a0c88` · L616–622 · uses [`exists_isCrystallineUpTo_tateTwistHom`](17-exists_isCrystallineUpTo_tateTwistHom.md#frag-b9d9eb02), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`χ`](../../Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`viaGroupRing`](../CrystallineLimit.lean/07-groupRingHom-and-1-more.md#frag-d356e651), [`tateTwistHom`](10-tateTwistHom.md#frag-965c5766), [`viaGroupRing_tateTwistHom`](11-viaGroupRing_tateTwistHom.md#frag-7d9bea9e)</sub>
+<sub>`frag:204a0c88` · L616–622 · uses [`exists_isCrystallineUpTo_tateTwistHom`](17-exists_isCrystallineUpTo_tateTwistHom.md#frag-b9d9eb02), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`decompRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`_root_.New.GalRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`χ`](../../Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`viaGroupRing`](../CrystallineLimit.lean/07-groupRingHom-and-1-more.md#frag-d356e651) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

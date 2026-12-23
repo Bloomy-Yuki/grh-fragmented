@@ -37,7 +37,9 @@ content_hash: ef3d6610381a
 
 **Depends on:**
 - [`Shape.scaledVolumeRatio`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8) · `src/New/Spanning/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`realM`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-d33f8059) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.k`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 
@@ -67,7 +69,7 @@ noncomputable def decayConst : ℝ :=
   ∏ v : InfinitePlace E,
     𝔰.scaledVolumeRatio * (|S.realM v| ^ (2 * 𝔰.ϱ + 1) / (S.M * S.N)) ^ (𝔰.k - 𝔰.n ^ 7)
 ```
-<sub>`frag:fb3964dc` · L861–867 · uses [`Shape.scaledVolumeRatio`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8), [`realM`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-d33f8059), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
+<sub>`frag:fb3964dc` · L861–867 · uses [`Shape.scaledVolumeRatio`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`realM`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-d33f8059), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

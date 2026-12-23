@@ -39,8 +39,10 @@ content_hash: 46ca59d322f0
 **Depends on:**
 - [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436) · `src/New/Spanning/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`PlaceData.IntermediateGroup`](../BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`IntegralPlace.IsLargeLatticeData`](../StandardLevel.lean/08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`PlaceData.lastEntryDensity`](22-PlaceData.lastEntryDensity.md#frag-bda2aba2)
 - [`PlaceData.fiberPairing`](02-PlaceData.fiberPairing.md#frag-c618f141)
 - [`vectorOfLastEntry`](../StandardLevel.lean/02-vectorOfLastEntry.md#frag-968d4da7) · `src/New/Spanning/Frames/StandardLevel.lean`
@@ -51,7 +53,8 @@ content_hash: 46ca59d322f0
 - [`sum_fiberPairing_nonneg`](12-sum_fiberPairing_nonneg.md#frag-b2cb05f7)
 - [`_root_.New.Floors.PlaceData.sum_lastEntryDensity_eq`](26-_root_.New.Floors.PlaceData.sum_lastEntryDensity_eq.md#frag-b8c43ce7)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntryDensity`](../../MainTerm/SiegelTopBound.lean/24-IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntr.md#frag-34ad38cc) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-d375e4ba"></a>
@@ -81,7 +84,7 @@ lemma sum_lastEntryDensity_nonneg_and_eq_inv_mul_lintegral
             (∑ a : j, ∑ b : j, R a b * fiberPairing Z (ω a) (ω b) (vectorOfLastEntry π t x)).re
           ∂P.normFiberMeasure 𝔰.κ (lastEntrySphereIndex π t) := by
 ```
-<sub>`frag:d375e4ba` · L756–772 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436), [`PlaceData.IntermediateGroup`](../BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9), [`IntegralPlace.IsLargeLatticeData`](../StandardLevel.lean/08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7), [`PlaceData.lastEntryDensity`](22-PlaceData.lastEntryDensity.md#frag-bda2aba2), [`PlaceData.fiberPairing`](02-PlaceData.fiberPairing.md#frag-c618f141), [`vectorOfLastEntry`](../StandardLevel.lean/02-vectorOfLastEntry.md#frag-968d4da7), [`lastEntrySphereIndex`](../FiberMeasures.lean/03-Place.normFiberMeasure-and-1-more.md#frag-cde87387)</sub>
+<sub>`frag:d375e4ba` · L756–772 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData.IntermediateGroup`](../BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9), [`IntegralPlace.IsLargeLatticeData`](../StandardLevel.lean/08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`PlaceData.lastEntryDensity`](22-PlaceData.lastEntryDensity.md#frag-bda2aba2), [`PlaceData.fiberPairing`](02-PlaceData.fiberPairing.md#frag-c618f141) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +123,7 @@ end New.Floors
 
 end
 ```
-<sub>`frag:d19a9c55` · L774–792 · uses [`sum_lastEntryDensity_nonneg`](27-sum_lastEntryDensity_nonneg.md#frag-fbcd6ab7), [`lastEntrySphereIndex`](../FiberMeasures.lean/03-Place.normFiberMeasure-and-1-more.md#frag-cde87387), [`PlaceData.fiberPairing`](02-PlaceData.fiberPairing.md#frag-c618f141), [`vectorOfLastEntry`](../StandardLevel.lean/02-vectorOfLastEntry.md#frag-968d4da7), [`lintegral_ofReal_re_sum_sum_mul`](../TopCorrelation.lean/03-lintegral_ofReal_re_sum_sum_mul.md#frag-a48dab82), [`integrable_fiberPairing_vectorOfLastEntry`](25-integrable_fiberPairing_vectorOfLastEntry.md#frag-7c2a41e0), [`sum_fiberPairing_nonneg`](12-sum_fiberPairing_nonneg.md#frag-b2cb05f7), [`_root_.New.Floors.PlaceData.sum_lastEntryDensity_eq`](26-_root_.New.Floors.PlaceData.sum_lastEntryDensity_eq.md#frag-b8c43ce7)</sub>
+<sub>`frag:d19a9c55` · L774–792 · uses [`sum_lastEntryDensity_nonneg`](27-sum_lastEntryDensity_nonneg.md#frag-fbcd6ab7), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`lastEntrySphereIndex`](../FiberMeasures.lean/03-Place.normFiberMeasure-and-1-more.md#frag-cde87387), [`PlaceData.fiberPairing`](02-PlaceData.fiberPairing.md#frag-c618f141), [`vectorOfLastEntry`](../StandardLevel.lean/02-vectorOfLastEntry.md#frag-968d4da7), [`lintegral_ofReal_re_sum_sum_mul`](../TopCorrelation.lean/03-lintegral_ofReal_re_sum_sum_mul.md#frag-a48dab82), [`integrable_fiberPairing_vectorOfLastEntry`](25-integrable_fiberPairing_vectorOfLastEntry.md#frag-7c2a41e0) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

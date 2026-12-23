@@ -43,7 +43,9 @@ content_hash: d5fafcff8dc4
 **Used by:**
 - [`abelianLift_artinMap_eq_one_iff_prod_pos`](../CMSplittingCharacters.lean/10-abelianLift_artinMap_eq_one_iff_prod_pos.md#frag-92d420a6) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`subgroupOf_comap_idelesPowAt_le_range_powMonoidHom`](../ExistenceTheorem.lean/24-subgroupOf_comap_idelesPowAt_le_range_powMonoidHom.md#frag-4f91f1da) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`mem_sup_of_kummerChar_artinMap_eq_one`](../ExistenceTheorem.lean/25-mem_sup_of_kummerChar_artinMap_eq_one.md#frag-947b035b) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 - [`OddPart.exists_detecting_points_hom`](../ExistenceTheorem.lean/36-OddPart.exists_detecting_points_hom.md#frag-635f9f53) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_valuation`](../../GreenbergWiles/SplitPrimeReciprocity.lean/27-IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_v.md#frag-e40dfe21) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`notMem_range_toGalPlus`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/06-isOpenEmbedding_toGalPlus-and-8-more.md#frag-b30b402a) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 - [`mem_selmerZ1_of_mem_selmerModule`](../../../../New/Congruences/Selmer/SelmerData.lean/15-mem_selmerZ1_of_mem_selmerModule.md#frag-8032753b) · `src/New/Congruences/Selmer/SelmerData.lean`
 <!-- /frag:links -->

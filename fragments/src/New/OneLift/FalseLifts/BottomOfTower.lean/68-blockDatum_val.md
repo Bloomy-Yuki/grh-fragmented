@@ -37,6 +37,7 @@ content_hash: 6187fa6e22ce
 
 **Depends on:**
 - [`blockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-664f59f6) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`schrodingerOp`](../../../../Lib/Weil/MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`residueDatum`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/05-residueDatum.md#frag-a1b1eade) · `src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`
@@ -68,7 +69,7 @@ lemma blockDatum_val :
   rw [← liftFn_eq_residueDatum h_places, ← h_places]
   rfl
 ```
-<sub>`frag:02c5f556` · L1251–1259 · uses [`blockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-664f59f6), [`schrodingerOp`](../../../../Lib/Weil/MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`residueDatum`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/05-residueDatum.md#frag-a1b1eade), [`residueBlockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/11-residueBlockDatum.md#frag-6adfb468), [`vacElem`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`Rows.places_levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/05-Rows.places_levelModulus.md#frag-f925f74f), [`Rows.liftFn_eq_residueDatum`](../../../../Lib/General/Algebra/LevelModulus.lean/10-Rows.liftFn_eq_residueDatum.md#frag-9dc7eb0f)</sub>
+<sub>`frag:02c5f556` · L1251–1259 · uses [`blockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-664f59f6), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`schrodingerOp`](../../../../Lib/Weil/MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`residueDatum`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/05-residueDatum.md#frag-a1b1eade), [`residueBlockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/11-residueBlockDatum.md#frag-6adfb468), [`vacElem`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`Rows.places_levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/05-Rows.places_levelModulus.md#frag-f925f74f) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

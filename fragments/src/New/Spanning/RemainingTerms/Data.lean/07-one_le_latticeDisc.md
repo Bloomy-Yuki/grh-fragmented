@@ -36,7 +36,10 @@ content_hash: 5b688efda1de
 **Source:** [`src/New/Spanning/RemainingTerms/Data.lean` L162–173](../../../../../../src/New/Spanning/RemainingTerms/Data.lean#L162-L173) · **File overview:** [Data.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`latticeDisc`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-6edcf477) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`one_le_sublatticeDiscriminant`](../Discriminants.lean/38-one_le_sublatticeDiscriminant.md#frag-77f8a897) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
 - [`gram_classCoordX₀`](../BorderedDeterminant.lean/09-gram_classCoordX0.md#frag-11a7715d) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`isIntMatrix_conjTranspose_mul_of_classCoordX₀`](06-isIntMatrix_conjTranspose_mul_of_classCoordX0.md#frag-164a62f3)
@@ -67,7 +70,7 @@ end New.Filling
 
 end
 ```
-<sub>`frag:a32bfac8` · L162–173 · uses [`latticeDisc`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-6edcf477), [`one_le_sublatticeDiscriminant`](../Discriminants.lean/38-one_le_sublatticeDiscriminant.md#frag-77f8a897), [`gram_classCoordX₀`](../BorderedDeterminant.lean/09-gram_classCoordX0.md#frag-11a7715d), [`isIntMatrix_conjTranspose_mul_of_classCoordX₀`](06-isIntMatrix_conjTranspose_mul_of_classCoordX0.md#frag-164a62f3)</sub>
+<sub>`frag:a32bfac8` · L162–173 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`latticeDisc`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-6edcf477), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`one_le_sublatticeDiscriminant`](../Discriminants.lean/38-one_le_sublatticeDiscriminant.md#frag-77f8a897), [`gram_classCoordX₀`](../BorderedDeterminant.lean/09-gram_classCoordX0.md#frag-11a7715d), [`isIntMatrix_conjTranspose_mul_of_classCoordX₀`](06-isIntMatrix_conjTranspose_mul_of_classCoordX0.md#frag-164a62f3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

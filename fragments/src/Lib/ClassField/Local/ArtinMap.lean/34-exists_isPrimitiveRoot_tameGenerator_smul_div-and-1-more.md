@@ -38,9 +38,11 @@ content_hash: 8cbdf8098133
 **Source:** [`src/Lib/ClassField/Local/ArtinMap.lean` L1058–1068](../../../../../../src/Lib/ClassField/Local/ArtinMap.lean#L1058-L1068) · **File overview:** [ArtinMap.lean](README.md)
 
 **Depends on:**
-- [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsUniformiser`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-77527e4c) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`tameGenerator`](33-tameGenerator.md#frag-349ce553)
+- [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_tameGenerator`](32-exists_tameGenerator.md#frag-4119fcae)
 - [`IsTameGenerator`](31-IsTameGenerator.md#frag-b0e5265e)
 
@@ -48,6 +50,7 @@ content_hash: 8cbdf8098133
 - [`exists_isTameUnit`](38-exists_isTameUnit.md#frag-546a88f7)
 - [`exists_isTameExponent`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/09-exists_isTameExponent.md#frag-67342b57) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 - [`tame_inertia`](36-tame_inertia.md#frag-db46ab2a)
+- [`IsSmallTwist.sum_ellVal_tameGenerator_sub_one_le`](../../../../New/Congruences/Selmer/GeneralTheorem.lean/04-IsSmallTwist.sum_ellVal_tameGenerator_sub_one_le.md#frag-c7e48b88) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-a484f7aa"></a>
@@ -66,7 +69,7 @@ lemma exists_isPrimitiveRoot_tameGenerator_smul_div {n : ℕ} (hn : A.valuation 
       IsPrimitiveRoot (h.tameGenerator • y / y) n :=
   h.exists_tameGenerator.choose_spec n hn
 ```
-<sub>`frag:a484f7aa` · L1058–1063 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsUniformiser`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-77527e4c), [`tameGenerator`](33-tameGenerator.md#frag-349ce553), [`exists_tameGenerator`](32-exists_tameGenerator.md#frag-4119fcae)</sub>
+<sub>`frag:a484f7aa` · L1058–1063 · uses [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsUniformiser`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-77527e4c), [`tameGenerator`](33-tameGenerator.md#frag-349ce553), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`exists_tameGenerator`](32-exists_tameGenerator.md#frag-4119fcae)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +92,7 @@ TODO(agent): one line saying what this block is.
 lemma isTameGenerator_tameGenerator : IsTameGenerator h.tameGenerator :=
   fun _ hn ↦ h.exists_isPrimitiveRoot_tameGenerator_smul_div hn
 ```
-<sub>`frag:dc9becc5` · L1066–1068 · uses [`IsTameGenerator`](31-IsTameGenerator.md#frag-b0e5265e), [`tameGenerator`](33-tameGenerator.md#frag-349ce553), [`exists_isPrimitiveRoot_tameGenerator_smul_div`](#frag-a484f7aa)</sub>
+<sub>`frag:dc9becc5` · L1066–1068 · uses [`IsTameGenerator`](31-IsTameGenerator.md#frag-b0e5265e), [`tameGenerator`](33-tameGenerator.md#frag-349ce553), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`exists_isPrimitiveRoot_tameGenerator_smul_div`](#frag-a484f7aa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

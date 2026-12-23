@@ -38,6 +38,7 @@ content_hash: 28ecc68fe24b
 **Depends on:**
 - [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`bicommutant`](06-bicommutant.md#frag-ffb2d607)
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`mem_bicommutant_iff`](07-mem_bicommutant_iff-and-1-more.md#frag-1cee75c8)
 
 **Used by:**
@@ -62,7 +63,7 @@ TODO(agent): one line saying what this block is.
 lemma mem_bicommutant_of_mul {u v : BPlus} (hv : v ∈ c.bicommutant) (hv_ne : v ≠ 0)
     (hvu : v * u ∈ c.bicommutant) : u ∈ c.bicommutant := by
 ```
-<sub>`frag:f576f161` · L296–298 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`bicommutant`](06-bicommutant.md#frag-ffb2d607)</sub>
+<sub>`frag:f576f161` · L296–298 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`bicommutant`](06-bicommutant.md#frag-ffb2d607), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

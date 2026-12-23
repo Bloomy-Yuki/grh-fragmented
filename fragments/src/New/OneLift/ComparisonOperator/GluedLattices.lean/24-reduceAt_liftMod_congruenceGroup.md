@@ -38,6 +38,7 @@ content_hash: 2b85a9e33ecc
 
 **Depends on:**
 - [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6)
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`congruenceGroup`](22-congruenceGroup.md#frag-a74a697f)
 - [`stdLevel.reduceAt`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Rows.liftMod`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/12-Rows.liftMod.md#frag-771c1c7a) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
@@ -47,9 +48,11 @@ content_hash: 2b85a9e33ecc
 - [`mem_congruenceGroup_iff`](23-mem_congruenceGroup_iff.md#frag-57ae4f80)
 - [`Gf.ext`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`genResidue_smul_eq_inclMatrix_iff`](13-genResidue_smul_eq_inclMatrix_iff.md#frag-c1dbb131)
+- [`Modulus.reductionGL`](../../../../Lib/Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 
 **Used by:**
 - [`normalizedDescent_productForm`](../GluedForms.lean/09-normalizedDescent_productForm.md#frag-0d4a8729) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`goodForm_mul_liftMod_congruenceGroup`](../GluingMaps.lean/28-goodForm_mul_liftMod_congruenceGroup.md#frag-37141c24) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 <!-- /frag:links -->
 
 <a id="frag-126593f7"></a>
@@ -68,7 +71,7 @@ lemma reduceAt_liftMod_congruenceGroup (V : DividedSplitting N m a O z) (Y : V.c
     (i : O.ChosenIndex) :
     stdLevel.reduceAt (O.placeAt (inl i)) (liftMod Y.val) = 1 := by
 ```
-<sub>`frag:126593f7` · L505–510 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`congruenceGroup`](22-congruenceGroup.md#frag-a74a697f), [`stdLevel.reduceAt`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f), [`Rows.liftMod`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/12-Rows.liftMod.md#frag-771c1c7a)</sub>
+<sub>`frag:126593f7` · L505–510 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`congruenceGroup`](22-congruenceGroup.md#frag-a74a697f), [`stdLevel.reduceAt`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f), [`Rows.liftMod`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/12-Rows.liftMod.md#frag-771c1c7a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +100,7 @@ TODO(agent): one line saying what this block is.
   exact ext ((reductionGL_map_modulusResidue ..).symm.trans
     ((V.genResidue_smul_eq_inclMatrix_iff _ id).1 hY i))
 ```
-<sub>`frag:4bf86cff` · L512–520 · uses [`genResidue`](12-genResidue.md#frag-e006f3f8), [`Rows.liftMod`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/12-Rows.liftMod.md#frag-771c1c7a), [`reduceToChosenModulusSq`](05-reduceToChosenModulusSq.md#frag-cf5edfd3), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`mem_congruenceGroup_iff`](23-mem_congruenceGroup_iff.md#frag-57ae4f80), [`Gf.ext`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b), [`genResidue_smul_eq_inclMatrix_iff`](13-genResidue_smul_eq_inclMatrix_iff.md#frag-c1dbb131)</sub>
+<sub>`frag:4bf86cff` · L512–520 · uses [`genResidue`](12-genResidue.md#frag-e006f3f8), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`Rows.liftMod`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/12-Rows.liftMod.md#frag-771c1c7a), [`reduceToChosenModulusSq`](05-reduceToChosenModulusSq.md#frag-cf5edfd3), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`mem_congruenceGroup_iff`](23-mem_congruenceGroup_iff.md#frag-57ae4f80), [`Gf.ext`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b), [`genResidue_smul_eq_inclMatrix_iff`](13-genResidue_smul_eq_inclMatrix_iff.md#frag-c1dbb131) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

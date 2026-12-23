@@ -43,6 +43,8 @@ content_hash: 886718c7ecd8
 - [`chosenIdele`](../../Objects/Rows.lean/08-chosenIdele.md#frag-f3545908) · `src/New/UpperBound/Objects/Rows.lean`
 - [`𝔸f`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsChosen`, `piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`not_isChosen_of_N_mem`](../../Size/ShortColumns.lean/19-not_isChosen_of_N_mem.md#frag-e6a25033) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`idele_inv_apply_and_ne_zero`](../../../../Lib/Adelic/Adeles/Basic.lean/68-idele_inv_apply_and_ne_zero.md#frag-e4c0e0f9) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -97,7 +99,7 @@ lemma chosenRatio_apply_of_N_mem {w : FinPlace D.E} (hw : ↑D.N ∈ w.asIdeal) 
   simp [chosenRatio, idele_inv_apply_and_ne_zero, D.chosenIdele_apply_of_not_isChosen, h_self,
     h_conj]
 ```
-<sub>`frag:b5b812b7` · L59–64 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`chosenRatio`](02-chosenRatio.md#frag-bfb0cf17), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`not_isChosen_of_N_mem`](../../Size/ShortColumns.lean/19-not_isChosen_of_N_mem.md#frag-e6a25033), [`idele_inv_apply_and_ne_zero`](../../../../Lib/Adelic/Adeles/Basic.lean/68-idele_inv_apply_and_ne_zero.md#frag-e4c0e0f9), [`chosenIdele_apply_of_not_isChosen`](../../Objects/Rows.lean/09-valued_chosenIdele-and-1-more.md#frag-3cfe1f61)</sub>
+<sub>`frag:b5b812b7` · L59–64 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`chosenRatio`](02-chosenRatio.md#frag-bfb0cf17), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`not_isChosen_of_N_mem`](../../Size/ShortColumns.lean/19-not_isChosen_of_N_mem.md#frag-e6a25033), [`idele_inv_apply_and_ne_zero`](../../../../Lib/Adelic/Adeles/Basic.lean/68-idele_inv_apply_and_ne_zero.md#frag-e4c0e0f9) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +124,7 @@ lemma v_piM_eq_one_of_N_mem {w : FinPlace D.E} (hw : ↑D.N ∈ w.asIdeal) :
     Valued.v ((algebraMap (𝓞 D.E) (Ô D.E) D.piM : 𝔸f D.E) w) = 1 := by
   rw [← v_chosenIdele, D.chosenIdele_apply_of_not_isChosen (D.not_isChosen_of_N_mem hw).1, map_one]
 ```
-<sub>`frag:eddadd1b` · L67–71 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`v_chosenIdele`](../LevelIdeles.lean/03-v_chosenIdele.md#frag-50fa7074), [`chosenIdele_apply_of_not_isChosen`](../../Objects/Rows.lean/09-valued_chosenIdele-and-1-more.md#frag-3cfe1f61), [`not_isChosen_of_N_mem`](../../Size/ShortColumns.lean/19-not_isChosen_of_N_mem.md#frag-e6a25033)</sub>
+<sub>`frag:eddadd1b` · L67–71 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`v_chosenIdele`](../LevelIdeles.lean/03-v_chosenIdele.md#frag-50fa7074) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -44,6 +44,7 @@ content_hash: faefac5e7559
 - [`New.Shape.ConvolutionDerivIndex`](15-New.Shape.ConvolutionDerivIndex-and-1-more.md#frag-c3d6df26)
 - [`New.RealPlace.HasDerivWords`](10-New.RealPlace.HasDerivWords.md#frag-b8d9d5ca)
 - [`norm_apply_le_l2_opNorm`](../../../../Lib/General/Analysis/GaussianIntegral.lean/02-l2_opNorm_single-and-2-more.md#frag-5e01aac4) · `src/Lib/General/Analysis/GaussianIntegral.lean`
+- [`IsBoundedMeasurable.integrable_smul`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/11-IsBoundedMeasurable.integrable_smul.md#frag-528ec258) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
 
 **Used by:**
 - [`New.RealPlace.lintegral_gramSection_integral_le`](19-New.RealPlace.lintegral_gramSection_integral_le.md#frag-63c1a26c)
@@ -144,7 +145,7 @@ TODO(agent): one line saying what this block is.
       simp (disch := fun_prop) only [F', integral_finsetSum, integral_smul]
     _ ≤ _ := by grw [norm_sum_le, norm_smul_le, coeff_le t₀ t₀_mem]
 ```
-<sub>`frag:308fdca3` · L576–617 · uses [`New.Shape.ConvolutionDerivIndex`](15-New.Shape.ConvolutionDerivIndex-and-1-more.md#frag-c3d6df26), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`norm_apply_le_l2_opNorm`](../../../../Lib/General/Analysis/GaussianIntegral.lean/02-l2_opNorm_single-and-2-more.md#frag-5e01aac4)</sub>
+<sub>`frag:308fdca3` · L576–617 · uses [`New.Shape.ConvolutionDerivIndex`](15-New.Shape.ConvolutionDerivIndex-and-1-more.md#frag-c3d6df26), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`norm_apply_le_l2_opNorm`](../../../../Lib/General/Analysis/GaussianIntegral.lean/02-l2_opNorm_single-and-2-more.md#frag-5e01aac4), [`IsBoundedMeasurable.integrable_smul`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/11-IsBoundedMeasurable.integrable_smul.md#frag-528ec258)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

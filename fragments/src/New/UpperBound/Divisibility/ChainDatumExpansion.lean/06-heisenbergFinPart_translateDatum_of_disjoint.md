@@ -38,11 +38,14 @@ content_hash: 7b1bf1823d67
 
 **Depends on:**
 - [`Translations`, `translateDatum`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66) · `src/New/UpperBound/Objects/Columns.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`piNPlaces`](../../Objects/Columns.lean/28-piNPlaces.md#frag-83b44058) · `src/New/UpperBound/Objects/Columns.lean`
 - [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d) · `src/New/UpperBound/Objects/Columns.lean`
+- [`Space.heisenbergFinPart`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/05-schurCoeffPoly-and-1-more.md#frag-f2c0cb83) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 - [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`isSplitLevel_piNPlaces`](../../Objects/Columns.lean/30-isSplitLevel_piNPlaces.md#frag-bd5febb1) · `src/New/UpperBound/Objects/Columns.lean`
 - [`finHeisenbergOp_finHeisenbergOp`](../../../../Lib/Weil/Construction/VacuumProjections.lean/03-finHeisenbergOp_finHeisenbergOp.md#frag-1ec5f5fb) · `src/Lib/Weil/Construction/VacuumProjections.lean`
@@ -72,7 +75,7 @@ lemma heisenbergFinPart_translateDatum_of_disjoint {t : D.Translations}
     (D.homX j).heisenbergFinPart z (D.translateDatum t j) =
       (D.homX j).heisenbergFinPart (z + t j) (D.translateDatum 0 j) := by
 ```
-<sub>`frag:28715dd0` · L117–127 · uses [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`piNPlaces`](../../Objects/Columns.lean/28-piNPlaces.md#frag-83b44058), [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`translateDatum`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-a161c661)</sub>
+<sub>`frag:28715dd0` · L117–127 · uses [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`piNPlaces`](../../Objects/Columns.lean/28-piNPlaces.md#frag-83b44058) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +103,7 @@ TODO(agent): one line saying what this block is.
   ext1
   simp [translateDatum, finHeisenbergOp_finHeisenbergOp, dotProduct, h_orth]
 ```
-<sub>`frag:f3c006ff` · L129–136 · uses [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`isSplitLevel_piNPlaces`](../../Objects/Columns.lean/30-isSplitLevel_piNPlaces.md#frag-bd5febb1), [`translateDatum`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-a161c661), [`finHeisenbergOp_finHeisenbergOp`](../../../../Lib/Weil/Construction/VacuumProjections.lean/03-finHeisenbergOp_finHeisenbergOp.md#frag-1ec5f5fb)</sub>
+<sub>`frag:f3c006ff` · L129–136 · uses [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`isSplitLevel_piNPlaces`](../../Objects/Columns.lean/30-isSplitLevel_piNPlaces.md#frag-bd5febb1), [`translateDatum`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-a161c661), [`finHeisenbergOp_finHeisenbergOp`](../../../../Lib/Weil/Construction/VacuumProjections.lean/03-finHeisenbergOp_finHeisenbergOp.md#frag-1ec5f5fb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

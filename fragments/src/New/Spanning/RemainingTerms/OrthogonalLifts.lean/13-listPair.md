@@ -37,6 +37,7 @@ content_hash: 4067e82bdfc1
 
 **Depends on:**
 - [`Shape.Form`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IndexBelow`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-be1bff7b) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`isotropicFramePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-9d469b50) · `src/New/Spanning/Bessel/Basic.lean`
@@ -65,7 +66,7 @@ abbrev listPair {R : Type} [CommRing R] [StarRing R] {T : 𝔰.Form R} (j : Fin 
     Matrix 𝔰.BesselIndex (IndexBelow j ⊕ IndexBelow j) R :=
   (isotropicFramePair k).submatrix id (.map Subtype.val Subtype.val)
 ```
-<sub>`frag:372eef4e` · L280–285 · uses [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IndexBelow`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-be1bff7b), [`isotropicFramePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-9d469b50)</sub>
+<sub>`frag:372eef4e` · L280–285 · uses [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IndexBelow`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-be1bff7b), [`isotropicFramePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-9d469b50)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

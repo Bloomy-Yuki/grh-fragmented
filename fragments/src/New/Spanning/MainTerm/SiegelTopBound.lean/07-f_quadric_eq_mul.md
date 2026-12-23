@@ -36,9 +36,10 @@ content_hash: 365b2aaf23f7
 **Source:** [`src/New/Spanning/MainTerm/SiegelTopBound.lean` L138–182](../../../../../../src/New/Spanning/MainTerm/SiegelTopBound.lean#L138-L182) · **File overview:** [SiegelTopBound.lean](README.md)
 
 **Depends on:**
-- [`charOnPlaces`](../GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`charOnPlaces`](../GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 - [`localFrequency`](03-localFrequency.md#frag-e49fa0aa)
 - [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
@@ -83,7 +84,7 @@ lemma ψf_quadric_eq_mul (hψ : P.ψ = S.charOnPlaces T) {κ : Type} [Fintype κ
       ψf E ((2⁻¹ : E) * ((z : 𝔸f E) * (star w ⬝ᵥ w - (β - adeleOfLocal T (evalPlaces T β))))) *
         P.ψ (P.element * (b + S.localFrequency T z).val * (star y' ⬝ᵥ y' - evalPlaces T β)) := by
 ```
-<sub>`frag:faf722f6` · L138–152 · uses [`charOnPlaces`](../GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`localFrequency`](03-localFrequency.md#frag-e49fa0aa), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50), [`intVectors`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90), [`adeleOfLocal`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/04-adeleOfLocal.md#frag-d5624d68) +2 more</sub>
+<sub>`frag:faf722f6` · L138–152 · uses [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`charOnPlaces`](../GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`localFrequency`](03-localFrequency.md#frag-e49fa0aa), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -132,7 +133,7 @@ TODO(agent): one line saying what this block is.
     Circle.coe_mul, ψf_adelicFrequency_mul hψ _ (by simp [norm_star, hβ]),
     ψf_adelicFrequency_mul hψ _ (by simp [norm_star, hβ']), h_int, div_one, eval_x]
 ```
-<sub>`frag:5124fedd` · L154–182 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adeleOfLocal`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/04-adeleOfLocal.md#frag-d5624d68), [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`localFrequency`](03-localFrequency.md#frag-e49fa0aa), [`adeleOfLocal_star`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/22-adeleOfLocal_star.md#frag-3f271a0f), [`star_evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/21-star_evalPlaces.md#frag-e201a2fa), [`adeleOfLocal_evalPlaces_mul`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/09-mem_integralOff-and-7-more.md#frag-4502158e) +6 more</sub>
+<sub>`frag:5124fedd` · L154–182 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adeleOfLocal`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/04-adeleOfLocal.md#frag-d5624d68), [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`localFrequency`](03-localFrequency.md#frag-e49fa0aa), [`adeleOfLocal_star`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/22-adeleOfLocal_star.md#frag-3f271a0f), [`star_evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/21-star_evalPlaces.md#frag-e201a2fa), [`adeleOfLocal_evalPlaces_mul`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/09-mem_integralOff-and-7-more.md#frag-4502158e) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

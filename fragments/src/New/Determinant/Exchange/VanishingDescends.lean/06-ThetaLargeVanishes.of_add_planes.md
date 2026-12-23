@@ -39,15 +39,18 @@ content_hash: 80261c9c3e1c
 **Depends on:**
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ThetaLargeVanishes`](02-ThetaLargeVanishes.md#frag-adf96465)
+- [`SplitTameChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`exists_isBaseAdapted`](../RemovingPlanes.lean/08-exists_isBaseAdapted.md#frag-acd1dfad) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 - [`ThetaLargeVanishes.congr_spaces`](03-ThetaLargeVanishes.congr_spaces.md#frag-b316f04c)
 - [`hyperbolicSigns`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`negCount_sumElim_hyperbolicSigns_unit`](04-negCount_sumElim_hyperbolicSigns_unit.md#frag-048742a3)
 - [`Exchange.hyperbolicSum`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`ThetaLargeVanishes.of_add_plane`](05-ThetaLargeVanishes.of_add_plane.md#frag-a3142123)
 - [`removePlanes`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-57662bf2) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_equalRankThetaRatio_ne_zero`](../TheoremForPartners.lean/16-exists_equalRankThetaRatio_ne_zero.md#frag-f3ac2ccb) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-c0837b76"></a>
@@ -79,7 +82,7 @@ theorem ThetaLargeVanishes.of_add_planes {k : ℕ} {W' : Space E n' s'} {V' : Sp
     (h_negCount_W : negCount s' = j + negCount s) (h_negCount_V : negCount t' = j + negCount t) :
     ThetaLargeVanishes 𝔠 W V σ := by
 ```
-<sub>`frag:c0837b76` · L149–167 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ThetaLargeVanishes`](02-ThetaLargeVanishes.md#frag-adf96465), [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2)</sub>
+<sub>`frag:c0837b76` · L149–167 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ThetaLargeVanishes`](02-ThetaLargeVanishes.md#frag-adf96465), [`SplitTameChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +128,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Exchange
 ```
-<sub>`frag:8ed404f7` · L169–194 · uses [`exists_isBaseAdapted`](../RemovingPlanes.lean/08-exists_isBaseAdapted.md#frag-acd1dfad), [`ThetaLargeVanishes.congr_spaces`](03-ThetaLargeVanishes.congr_spaces.md#frag-b316f04c), [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2), [`hyperbolicSigns`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`negCount_sumElim_hyperbolicSigns_unit`](04-negCount_sumElim_hyperbolicSigns_unit.md#frag-048742a3), [`ThetaLargeVanishes`](02-ThetaLargeVanishes.md#frag-adf96465), [`Exchange.hyperbolicSum`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49), [`removePlanes`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-57662bf2)</sub>
+<sub>`frag:8ed404f7` · L169–194 · uses [`exists_isBaseAdapted`](../RemovingPlanes.lean/08-exists_isBaseAdapted.md#frag-acd1dfad), [`ThetaLargeVanishes.congr_spaces`](03-ThetaLargeVanishes.congr_spaces.md#frag-b316f04c), [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2), [`hyperbolicSigns`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`negCount_sumElim_hyperbolicSigns_unit`](04-negCount_sumElim_hyperbolicSigns_unit.md#frag-048742a3), [`ThetaLargeVanishes`](02-ThetaLargeVanishes.md#frag-adf96465), [`SplitTameChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`Exchange.hyperbolicSum`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

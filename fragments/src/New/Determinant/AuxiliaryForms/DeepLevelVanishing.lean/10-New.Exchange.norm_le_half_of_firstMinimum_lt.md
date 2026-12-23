@@ -38,15 +38,20 @@ content_hash: 0ae39ebc7aa1
 
 **Depends on:**
 - [`E`, `cyclotomicConductor`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`New.Exchange.HasDeepLevelSizes`](03-New.Exchange.HasDeepLevelSizes.md#frag-86849234)
 - [`G`, `HasLevel`, `GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsForm`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`typeKernel`, `realConv`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`principalLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`move`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`cuspConst`](../../../../Lib/Adelic/AutomorphicForms/Cuspidality.lean/02-cuspConst.md#frag-22242793) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`firstMinimum`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-1192dd31) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`New.Exchange.HasDeepLevelSizes.sixteen_le`, `New.Exchange.HasDeepLevelSizes.beta_le_m`](04-New.Exchange.HasDeepLevelSizes.sixteen_le-and-1-more.md#frag-6cfae239)
 - [`IsCuspKernel`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`isCuspKernel_typeKernel`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/07-isCuspKernel_typeKernel.md#frag-c081ccb4) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
@@ -87,7 +92,7 @@ lemma New.Exchange.norm_le_half_of_firstMinimum_lt {l : NumberField.InfinitePlac
       (m⁻¹ ^ 2 / (D.M * cuspConst D.E n D.cyclotomicConductor ^ 2)) ^ card n) :
     ‖y x‖ ≤ S / 2 := by
 ```
-<sub>`frag:7109156f` · L317–332 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`New.Exchange.HasDeepLevelSizes`](03-New.Exchange.HasDeepLevelSizes.md#frag-86849234), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsForm`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`HasLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`principalLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260) +4 more</sub>
+<sub>`frag:7109156f` · L317–332 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`New.Exchange.HasDeepLevelSizes`](03-New.Exchange.HasDeepLevelSizes.md#frag-86849234), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsForm`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -143,7 +148,7 @@ TODO(agent): one line saying what this block is.
     _ = S / 8 := by field
     _ ≤ S / 2 := by linarith
 ```
-<sub>`frag:03e95203` · L334–369 · uses [`New.Exchange.HasDeepLevelSizes.sixteen_le`](04-New.Exchange.HasDeepLevelSizes.sixteen_le-and-1-more.md#frag-6cfae239), [`New.Exchange.HasDeepLevelSizes.beta_le_m`](04-New.Exchange.HasDeepLevelSizes.sixteen_le-and-1-more.md#frag-066f0003), [`IsCuspKernel`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`isCuspKernel_typeKernel`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/07-isCuspKernel_typeKernel.md#frag-c081ccb4), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Exchange.typeKernelMajorant`](07-New.Exchange.typeKernelMajorant.md#frag-6ff22386) +7 more</sub>
+<sub>`frag:03e95203` · L334–369 · uses [`New.Exchange.HasDeepLevelSizes.sixteen_le`](04-New.Exchange.HasDeepLevelSizes.sixteen_le-and-1-more.md#frag-6cfae239), [`New.Exchange.HasDeepLevelSizes.beta_le_m`](04-New.Exchange.HasDeepLevelSizes.sixteen_le-and-1-more.md#frag-066f0003), [`IsCuspKernel`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`isCuspKernel_typeKernel`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/07-isCuspKernel_typeKernel.md#frag-c081ccb4), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

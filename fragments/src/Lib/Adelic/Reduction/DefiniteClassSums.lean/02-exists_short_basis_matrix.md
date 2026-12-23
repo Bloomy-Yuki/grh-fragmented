@@ -38,8 +38,10 @@ content_hash: a3aa841213e6
 **Depends on:**
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
-- [`height`](../FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`height`, `latticeBall`](../FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`shortBasisConst`](../FirstMinimumShortBases.lean/39-shortBasisConst.md#frag-809eac6f) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`exists_short_basis`](../FirstMinimumShortBases.lean/40-exists_short_basis.md#frag-c8ac36dd) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 
 **Used by:**
 - [`mahler_criterion`](04-mahler_criterion.md#frag-bedf707c)
@@ -69,7 +71,7 @@ lemma exists_short_basis_matrix :
   ⟨shortBasisConst E n (Ideal.absNorm (differentIdeal ℤ (𝓞 E))),
     fun g ↦ (V.move g).exists_short_basis (Ideal.absNorm_mem (differentIdeal ℤ (𝓞 E)))⟩
 ```
-<sub>`frag:a1908a7d` · L66–75 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`height`](../FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`shortBasisConst`](../FirstMinimumShortBases.lean/39-shortBasisConst.md#frag-809eac6f)</sub>
+<sub>`frag:a1908a7d` · L66–75 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`height`](../FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`shortBasisConst`](../FirstMinimumShortBases.lean/39-shortBasisConst.md#frag-809eac6f), [`latticeBall`](../FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-0719ed8a), [`exists_short_basis`](../FirstMinimumShortBases.lean/40-exists_short_basis.md#frag-c8ac36dd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

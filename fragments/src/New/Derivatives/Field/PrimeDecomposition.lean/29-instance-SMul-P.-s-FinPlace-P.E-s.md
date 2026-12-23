@@ -37,6 +37,7 @@ content_hash: 2dca7c099635
 
 **Depends on:**
 - [`Φ`, `E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.comap`](../../../../Lib/Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`galOfPlace`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-80f7bc01) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
@@ -57,7 +58,7 @@ content_hash: 2dca7c099635
 `galOfPlace s v` of `Gal(E/K)`. -/
 instance : SMul (P.Φ s) (FinPlace (P.E s)) := ⟨(FinPlace.comap <| P.galOfPlace s ·)⟩
 ```
-<sub>`frag:6a51723e` · L492–494 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`FinPlace.comap`](../../../../Lib/Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4), [`galOfPlace`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-80f7bc01)</sub>
+<sub>`frag:6a51723e` · L492–494 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`FinPlace.comap`](../../../../Lib/Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4), [`galOfPlace`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-80f7bc01)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

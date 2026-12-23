@@ -38,7 +38,10 @@ content_hash: d523508b8e84
 
 **Depends on:**
 - [`IsUnitaryRep`](../RepresentationsAndCasimirs.lean/03-IsUnitaryRep.md#frag-4e9e3ec5) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`IsDerivedAction`, `HCParam.IsKHighest`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsUnitaryRep.exists_innerProductSpace`](../HighestVectorsAndFiltration.lean/25-IsUnitaryRep.exists_innerProductSpace.md#frag-a37dd0a0) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 - [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
@@ -66,7 +69,7 @@ theorem HCParam.IsKHighest.isKDominant_of_isUnitaryRep (hu : IsUnitaryRep A π B
     (hd : IsDerivedAction π ι ρ) {ν : n → ℤ} (hv : l.IsKHighest ρ ν v) (hv_ne : ι v ≠ 0) :
     IsKDominant ε (-l) ν := by
 ```
-<sub>`frag:a23487a5` · L285–291 · uses [`IsUnitaryRep`](../RepresentationsAndCasimirs.lean/03-IsUnitaryRep.md#frag-4e9e3ec5), [`IsDerivedAction`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb), [`HCParam.IsKHighest`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542)</sub>
+<sub>`frag:a23487a5` · L285–291 · uses [`IsUnitaryRep`](../RepresentationsAndCasimirs.lean/03-IsUnitaryRep.md#frag-4e9e3ec5), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`IsDerivedAction`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb), [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`HCParam.IsKHighest`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +98,7 @@ TODO(agent): one line saying what this block is.
     simp_all [ρ.apply_apply_eq_swap_add_bracket, IsKHighest, sub_smul]
   simp_all [hu.pos (ι v) hv_ne]
 ```
-<sub>`frag:8b296c40` · L293–301 · uses [`IsUnitaryRep.exists_innerProductSpace`](../HighestVectorsAndFiltration.lean/25-IsUnitaryRep.exists_innerProductSpace.md#frag-a37dd0a0), [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`IsDerivedAction.form_E_eq_sign_mul`](../HighestVectorsAndFiltration.lean/27-IsDerivedAction.form_E_eq_sign_mul.md#frag-2baf1fb8), [`apply_apply_eq_swap_add_bracket`](../RepresentationsAndCasimirs.lean/10-map_single_mul_single-and-3-more.md#frag-cc126582), [`HCParam.IsKHighest`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd)</sub>
+<sub>`frag:8b296c40` · L293–301 · uses [`IsUnitaryRep.exists_innerProductSpace`](../HighestVectorsAndFiltration.lean/25-IsUnitaryRep.exists_innerProductSpace.md#frag-a37dd0a0), [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`IsDerivedAction.form_E_eq_sign_mul`](../HighestVectorsAndFiltration.lean/27-IsDerivedAction.form_E_eq_sign_mul.md#frag-2baf1fb8), [`apply_apply_eq_swap_add_bracket`](../RepresentationsAndCasimirs.lean/10-map_single_mul_single-and-3-more.md#frag-cc126582), [`HCParam.IsKHighest`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

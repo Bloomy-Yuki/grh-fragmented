@@ -38,6 +38,7 @@ content_hash: 4134dfd5b25d
 **Depends on:**
 - [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Shape.BesselIndex`, `Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`isotropicSpan`](19-isotropicSpan-and-5-more.md#frag-ec4cff1e)
 
 **Used by:**
@@ -67,7 +68,7 @@ lemma mem_isotropicSpan_one {y : 𝔰.BesselIndex → E} :
     refine ⟨fun a ↦ y (inl a), funext fun i ↦ ?_⟩
     rcases i with a | i <;> simp [mulVec, dotProduct, Matrix.one_apply, hy]
 ```
-<sub>`frag:3b0b8878` · L580–590 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`isotropicSpan`](19-isotropicSpan-and-5-more.md#frag-ec4cff1e), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9)</sub>
+<sub>`frag:3b0b8878` · L580–590 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`isotropicSpan`](19-isotropicSpan-and-5-more.md#frag-ec4cff1e), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

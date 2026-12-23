@@ -38,6 +38,7 @@ $$\text{place named by }\nu\ \longmapsto\ \nu\bmod q_1\qquad(\gcd(\nu,q_0)=1).$$
 **Source:** [`src/New/Reduction/Data/FieldsAndPlaces.lean` L458–469](../../../../../../src/New/Reduction/Data/FieldsAndPlaces.lean#L458-L469) · **File overview:** [FieldsAndPlaces.lean](README.md)
 
 **Depends on:**
+- [`New.Parameters`](02-New.Parameters.md#frag-672c2ade)
 - [`placeMulEquiv`, `placeOfInt`](21-galOfPlace-and-5-more.md#frag-d177cec8)
 - [`q₁`](07-q1.md#frag-5634b076)
 - [`two_dvd_q₀`, `three_dvd_q₀`](08-two_dvd_q0-and-1-more.md#frag-59fcd4c4)
@@ -62,7 +63,7 @@ residue of `ν` under the isomorphism of the group of places with `(ℤ/q₁)ˣ`
 lemma placeMulEquiv_placeOfInt {ν : ℤ} (h_cop : IsCoprime ν P.q₀) :
     (P.placeMulEquiv s (P.placeOfInt s ν) : ZMod (P.q₁ s)) = ν := by
 ```
-<sub>`frag:88fa2a04` · L458–461 · uses [`placeMulEquiv`](21-galOfPlace-and-5-more.md#frag-d177cec8), [`placeOfInt`](21-galOfPlace-and-5-more.md#frag-df31554b), [`q₁`](07-q1.md#frag-5634b076)</sub>
+<sub>`frag:88fa2a04` · L458–461 · uses [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`placeMulEquiv`](21-galOfPlace-and-5-more.md#frag-d177cec8), [`placeOfInt`](21-galOfPlace-and-5-more.md#frag-df31554b), [`q₁`](07-q1.md#frag-5634b076)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +87,7 @@ Proof: $\nu$ is a unit modulo $q_1$.
       h_cop.symm, h_two, h_three]
   simp [placeOfInt, h_unit]
 ```
-<sub>`frag:032ec2d6` · L463–469 · uses [`two_dvd_q₀`](08-two_dvd_q0-and-1-more.md#frag-59fcd4c4), [`three_dvd_q₀`](08-two_dvd_q0-and-1-more.md#frag-6e55e031), [`q₁`](07-q1.md#frag-5634b076), [`_root_.New.towerDeg`](05-_root_.New.towerDeg.md#frag-7849c389), [`placeOfInt`](21-galOfPlace-and-5-more.md#frag-df31554b)</sub>
+<sub>`frag:032ec2d6` · L463–469 · uses [`two_dvd_q₀`](08-two_dvd_q0-and-1-more.md#frag-59fcd4c4), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`three_dvd_q₀`](08-two_dvd_q0-and-1-more.md#frag-6e55e031), [`q₁`](07-q1.md#frag-5634b076), [`_root_.New.towerDeg`](05-_root_.New.towerDeg.md#frag-7849c389), [`placeOfInt`](21-galOfPlace-and-5-more.md#frag-df31554b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

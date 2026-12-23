@@ -38,7 +38,8 @@ content_hash: 11b1df3a8440
 
 **Depends on:**
 - [`inducedPrime`](../../ClassField/Places/ValuationSubrings.lean/26-complexToCp-and-1-more.md#frag-de2086d0) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
-- [`AlgHeckeChar.infinityType`, `AlgHeckeChar.character`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-7d83ab86) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`AlgHeckeChar.infinityType`, `AlgHeckeChar`, `AlgHeckeChar.character`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-7d83ab86) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`AvatarCompatAt`](46-AvatarCompatAt.md#frag-cf5a2518)
 - [`decompGroup`, `Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`localArtin`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
@@ -48,10 +49,12 @@ content_hash: 11b1df3a8440
 - [`inertiaGroup`](../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`finite_quotient_image_of_isCompact`](../../Adelic/Hecke/Basic.lean/10-finite_quotient_image_of_isCompact-and-1-more.md#frag-525a584e) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`isCompact_idelesUnitOff_empty`](../../ClassField/Places/Ideles.lean/04-isCompact_idelesUnitOff_empty-and-1-more.md#frag-693f7a5e) · `src/Lib/ClassField/Places/Ideles.lean`
+- [`exists_localArtin_eq_of_mem_inertiaGroup`](../../ClassField/Local/ArtinMap.lean/24-exists_localArtin_eq_of_mem_inertiaGroup-and-2-more.md#frag-987ba4ce) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`locIdele_mem_idelesUnitOff`](../../ClassField/Places/Ideles.lean/07-locIdele_mem_idelesUnitOff.md#frag-5ec7c4a7) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`HasJumpsAt`](../../GaloisRep/Main/LocalConditions.lean/04-HasJumpsAt-and-1-more.md#frag-b7aa44d1) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`hasJumpsAt_zero_of_finite_image_inertia`](44-hasJumpsAt_zero_of_finite_image_inertia.md#frag-c36dd39d)
 - [`continuous_avatar`](04-continuous_avatar-and-1-more.md#frag-12b8e2eb)
+- [`exists_localArtin_eq_of_isFrob_pow`](../../ClassField/Local/ArtinMap.lean/23-exists_localArtin_eq_of_isFrob_pow.md#frag-ff63a9f8) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`polyKillsAt_X_sub_C_of_finite_image_inertia`](42-polyKillsAt_X_sub_C_of_finite_image_inertia.md#frag-c8d1eaf6)
 
 **Used by:**
@@ -80,7 +83,7 @@ embeddings inducing w vanish. -/
 lemma avatarCompatAt_of_type_eq_zero
     (h_type : ∀ σ : E →+* ℂ, inducedPrime σ = w → θ.infinityType σ = 0) : AvatarCompatAt w θ := by
 ```
-<sub>`frag:8790d446` · L1123–1133 · uses [`inducedPrime`](../../ClassField/Places/ValuationSubrings.lean/26-complexToCp-and-1-more.md#frag-de2086d0), [`AlgHeckeChar.infinityType`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-7d83ab86), [`AvatarCompatAt`](46-AvatarCompatAt.md#frag-cf5a2518)</sub>
+<sub>`frag:8790d446` · L1123–1133 · uses [`inducedPrime`](../../ClassField/Places/ValuationSubrings.lean/26-complexToCp-and-1-more.md#frag-de2086d0), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`AlgHeckeChar.infinityType`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-7d83ab86), [`AlgHeckeChar`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0), [`AvatarCompatAt`](46-AvatarCompatAt.md#frag-cf5a2518)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +125,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨x, hx, hxs, by simpa [av_eq hxs] using
     polyKillsAt_X_sub_C_of_finite_image_inertia (m := Fin 1) (continuous_avatar θ) finite s⟩
 ```
-<sub>`frag:e93235d4` · L1135–1156 · uses [`decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`localArtin`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9), [`avatar`](03-avatar.md#frag-4f2d6ca8), [`AlgHeckeChar.character`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-e3ddaf72), [`locIdele`](../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`avatar_localArtin`](05-avatar_localArtin.md#frag-306c4849), [`inertiaGroup`](../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) +7 more</sub>
+<sub>`frag:e93235d4` · L1135–1156 · uses [`AlgHeckeChar`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`localArtin`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9), [`avatar`](03-avatar.md#frag-4f2d6ca8), [`AlgHeckeChar.character`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-e3ddaf72), [`locIdele`](../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,9 @@ content_hash: 6fc6db4d9aa1
 
 **Depends on:**
 - [`IsCutBessel`](../RealShells.lean/02-IsCutBessel.md#frag-1f93f1a4) · `src/New/Spanning/Frames/RealShells.lean`
+- [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`formConst`](../RealShells.lean/08-formConst.md#frag-88fe4abc) · `src/New/Spanning/Frames/RealShells.lean`
 - [`volU`](../../../../Lib/DiscreteSeries/Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-19d58a2e) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
 - [`Shape.k`, `Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -66,7 +69,7 @@ lemma IsCutBessel.enorm_formConst_mul_le_one (hF : IsCutBessel F rep ρ s b W f)
   simpa [← toReal_le_toReal, field, formConst, mul_eq_top, le_of_lt, ratio_ne_zero,
     ratio_ne_top, abs_of_pos] using ratio_le
 ```
-<sub>`frag:b454c0b7` · L605–614 · uses [`IsCutBessel`](../RealShells.lean/02-IsCutBessel.md#frag-1f93f1a4), [`formConst`](../RealShells.lean/08-formConst.md#frag-88fe4abc), [`volU`](../../../../Lib/DiscreteSeries/Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-19d58a2e), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc)</sub>
+<sub>`frag:b454c0b7` · L605–614 · uses [`IsCutBessel`](../RealShells.lean/02-IsCutBessel.md#frag-1f93f1a4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`formConst`](../RealShells.lean/08-formConst.md#frag-88fe4abc), [`volU`](../../../../Lib/DiscreteSeries/Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-19d58a2e), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

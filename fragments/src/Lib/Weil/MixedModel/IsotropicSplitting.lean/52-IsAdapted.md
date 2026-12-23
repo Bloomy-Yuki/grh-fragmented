@@ -38,12 +38,17 @@ content_hash: 8bfbc865a9fe
 **Depends on:**
 - [`Exchange.IsOrthoIntegral`](05-Exchange.IsOrthoIntegral.md#frag-44975a09)
 - [`frameAt`](50-frameAt.md#frag-769a164e)
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
 - [`IsAdapted.inv_mul_mem_maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/11-IsAdapted.inv_mul_mem_maxCompact.md#frag-cb6c8185) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`IsAdapted.mul_of_mem_maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/12-IsAdapted.mul_of_mem_maxCompact.md#frag-496203b6) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`exists_eq_radicalElement_mul_levi_mul_isAdapted`](../../../Adelic/Witt/IwasawaDecomposition.lean/24-exists_eq_radicalElement_mul_levi_mul_isAdapted.md#frag-894a2ae6) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`_root_.New.Space.Splitting.exists_slice_omega_vacElem_of_isEmpty`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/25-_root_.New.Space.Splitting.exists_slice_omega_vacElem_of_isE.md#frag-8ab66b38) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`isAdapted_lineTermSplitting`](../../../SiegelWeil/Tower/LineTerms.lean/16-isAdapted_lineTermSplitting.md#frag-282c17d4) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`frameAt_real_mul_conjTranspose`](../../../SiegelWeil/Tower/TestVector.lean/02-frameAt_real_mul_conjTranspose.md#frag-9f74a846) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
 - [`signMatrix_mul_frameAt_real`](../../../SiegelWeil/Tower/TestVector.lean/03-signMatrix_mul_frameAt_real.md#frag-8d6438bf) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
 - [`framePoint`](../../../SiegelWeil/Tower/TestVector.lean/05-framePoint.md#frag-079e6685) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
@@ -56,6 +61,7 @@ content_hash: 8bfbc865a9fe
 - [`exists_framePoint_eq_of_posProj_eq`](../../../SiegelWeil/Tower/TestVector.lean/12-exists_framePoint_eq_of_posProj_eq.md#frag-8ef55360) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
 - [`slice_realHeisenbergOp_vacElem_apply`](../../../SiegelWeil/Tower/TestVector.lean/13-slice_realHeisenbergOp_vacElem_apply.md#frag-aa52fe28) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
 - [`slice_polyVector_apply`](../../../SiegelWeil/Tower/TestVector.lean/15-slice_polyVector_apply.md#frag-02059018) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`isAdapted_homSource`](../AdaptedSplitting.lean/09-isAdapted_homSource.md#frag-5096a77c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`exists_isAdapted_and_frame_eq`](53-exists_isAdapted_and_frame_eq.md#frag-d5591d9d)
 - [`IsAdapted.omega_projReal_of_isMixedLaw`](../RealTheta.lean/17-IsAdapted.omega_projReal_of_isMixedLaw.md#frag-e28f182c) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`IsAdapted.exists_apply_zero_omega_integrated_eq`](../RealTheta.lean/18-IsAdapted.exists_apply_zero_omega_integrated_eq.md#frag-3153ab01) · `src/Lib/Weil/MixedModel/RealTheta.lean`
@@ -66,6 +72,9 @@ content_hash: 8bfbc865a9fe
 - [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`zeroTerm_integrated`](../Slices.lean/07-zeroTerm_integrated.md#frag-b6afc2a0) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`slice_integrated`](../Slices.lean/08-slice_integrated.md#frag-280ad750) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`slice_localDatum`](../Slices.lean/19-slice_localDatum.md#frag-05f25adc) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`isAdapted_homTarget`](../TargetZeroTerm.lean/04-isAdapted_homTarget.md#frag-572b9045) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
+- [`lineTermReal_true_eq_realTargetZeroTerm`](../TargetZeroTerm.lean/07-lineTermReal_true_eq_realTargetZeroTerm.md#frag-dc339633) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
 - [`IsAdapted.finFrameVector_mem_integralBox`](../ZeroTerm.lean/16-IsAdapted.finFrameVector_mem_integralBox.md#frag-caceaf46) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`IsAdapted.omega_projOn_of_isMixedLaw`](../ZeroTerm.lean/18-IsAdapted.omega_projOn_of_isMixedLaw.md#frag-a6a0ed05) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`IsAdapted.omega_projOn_adelic_of_isMixedLaw`](../ZeroTerm.lean/19-IsAdapted.omega_projOn_adelic_of_isMixedLaw.md#frag-31bbaa27) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
@@ -92,7 +101,7 @@ content_hash: 8bfbc865a9fe
 has orthonormal columns at every infinite place and integral finite entries. -/
 def IsAdapted : Prop := IsOrthoIntegral (D.frameAt g t)
 ```
-<sub>`frag:e6d632d5` · L979–981 · uses [`Exchange.IsOrthoIntegral`](05-Exchange.IsOrthoIntegral.md#frag-44975a09), [`frameAt`](50-frameAt.md#frag-769a164e)</sub>
+<sub>`frag:e6d632d5` · L979–981 · uses [`Exchange.IsOrthoIntegral`](05-Exchange.IsOrthoIntegral.md#frag-44975a09), [`frameAt`](50-frameAt.md#frag-769a164e), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

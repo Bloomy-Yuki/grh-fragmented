@@ -37,6 +37,7 @@ content_hash: d3ae595b67bf
 **Source:** [`src/New/Determinant/Norms/AdjointThetaLift.lean` L564–599](../../../../../../src/New/Determinant/Norms/AdjointThetaLift.lean#L564-L599) · **File overview:** [AdjointThetaLift.lean](README.md)
 
 **Depends on:**
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`DescentPair.blockFn`](18-DescentPair.blockFn.md#frag-5d49958b)
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levelOf`, `stdLevel.reduceFamily`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
@@ -75,7 +76,7 @@ lemma DescentPair.exists_reductionGL_eq_submatrix_of_blockFn_ne_zero
     ∃ k : stdLevel E r, k.val ∈ levelOf O.chosenPlace ⊥ ∧
       ((O.levelModulus 1).reductionGL k).val = x.submatrix O.incl id := by
 ```
-<sub>`frag:891fbeea` · L564–573 · uses [`DescentPair.blockFn`](18-DescentPair.blockFn.md#frag-5d49958b), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329)</sub>
+<sub>`frag:891fbeea` · L564–573 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`DescentPair.blockFn`](18-DescentPair.blockFn.md#frag-5d49958b), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +121,7 @@ TODO(agent): one line saying what this block is.
   rw [reductionGL_map_modulusResidue, ← submatrix_map]
   exact h_reduce i
 ```
-<sub>`frag:6fe6f0fe` · L575–599 · uses [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Rows.levelResidueAt`](../../../../Lib/General/Algebra/LevelModulus.lean/06-Rows.levelResidueAt.md#frag-d2918acb), [`DescentPair.blockFn`](18-DescentPair.blockFn.md#frag-5d49958b), [`residueBlockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/11-residueBlockDatum.md#frag-6adfb468), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`inclMatrix_transpose_mul`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/04-map_inclMatrix-and-3-more.md#frag-a89e2596), [`inclMatrix_transpose_mul_self`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/04-map_inclMatrix-and-3-more.md#frag-1604a633), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) +6 more</sub>
+<sub>`frag:6fe6f0fe` · L575–599 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Rows.levelResidueAt`](../../../../Lib/General/Algebra/LevelModulus.lean/06-Rows.levelResidueAt.md#frag-d2918acb), [`DescentPair.blockFn`](18-DescentPair.blockFn.md#frag-5d49958b), [`residueBlockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/11-residueBlockDatum.md#frag-6adfb468), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`inclMatrix_transpose_mul`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/04-map_inclMatrix-and-3-more.md#frag-a89e2596), [`inclMatrix_transpose_mul_self`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/04-map_inclMatrix-and-3-more.md#frag-1604a633) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

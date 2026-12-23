@@ -38,6 +38,7 @@ content_hash: 3b1021d85f0a
 
 **Depends on:**
 - [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.k`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -67,7 +68,7 @@ lemma pow_mul_mul_rootDiscr_pow_le_tailScale (S : Filling E 𝔰) [S.IsAdmissibl
       (200 * (numInfPlaces E * 𝔰.k) * rootDiscr E) ^ (numInfPlaces E * (𝔰.k + 1)) ≤
       S.tailScale := by
 ```
-<sub>`frag:53fe0b4f` · L751–758 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e)</sub>
+<sub>`frag:53fe0b4f` · L751–758 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +111,7 @@ TODO(agent): one line saying what this block is.
     _ = (S.b ^ (𝔰.k * numInfPlaces E)) ^ 250 := by ring
     _ = S.tailScale ^ 1000 := by rw [← tailScale_pow_four, ← pow_mul]
 ```
-<sub>`frag:1d4b31d5` · L760–782 · uses [`rootDiscr_pos`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/05-finrank_eq_two_mul_card_infinitePlace-and-3-more.md#frag-4becf115), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`tailScale_nonneg`](25-tailScale_nonneg.md#frag-866af558), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e), [`tailScale_pow_four`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-3f03b789)</sub>
+<sub>`frag:1d4b31d5` · L760–782 · uses [`rootDiscr_pos`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/05-finrank_eq_two_mul_card_infinitePlace-and-3-more.md#frag-4becf115), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`tailScale_nonneg`](25-tailScale_nonneg.md#frag-866af558), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e), [`tailScale_pow_four`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-3f03b789)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

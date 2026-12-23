@@ -38,6 +38,8 @@ content_hash: 65a06663ce1c
 **Depends on:**
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06) · `src/New/UpperBound/Objects/Columns.lean`
 - [`heckePolyOp`, `heckePolyEval`](../../../../Lib/Weil/Unramified/SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-28dd49d4) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
@@ -72,7 +74,7 @@ lemma heckePolyOp_mul_apply {l : FinPlace D.E} (hl_split : star l ≠ l) (e : �
   simp only [heckePolyOp, heckePolyEval, card_X, LinearMap.sum_apply, LinearMap.smul_apply,
     smul_smul, ← neg_mul, mul_pow, mul_comm (U ^ _), mul_right_comm]
 ```
-<sub>`frag:d7c1501b` · L559–568 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06), [`heckePolyOp`](../../../../Lib/Weil/Unramified/SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-28dd49d4), [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`lastEntry`](../../Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) +4 more</sub>
+<sub>`frag:d7c1501b` · L559–568 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06), [`heckePolyOp`](../../../../Lib/Weil/Unramified/SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-28dd49d4), [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

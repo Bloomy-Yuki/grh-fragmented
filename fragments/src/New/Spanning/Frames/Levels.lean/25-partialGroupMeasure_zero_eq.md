@@ -38,6 +38,8 @@ content_hash: aea868189025
 
 **Depends on:**
 - [`PlaceData`](02-PlaceData.md#frag-bd9f0c39)
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`partialGroupMeasure`, `floorMeasure`](04-floorMeasure-and-9-more.md#frag-cf4bff32)
 - [`ascConv`, `descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8cb413c4) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
@@ -74,7 +76,7 @@ TODO(agent): one line saying what this block is.
 lemma partialGroupMeasure_zero_eq {F : PlaceData ι T m} :
     F.partialGroupMeasure 0 j = ascConv heisenbergMeasure j ∗ₘ descConv F.floorMeasure 0 j := by
 ```
-<sub>`frag:bb917e47` · L763–767 · uses [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`partialGroupMeasure`](04-floorMeasure-and-9-more.md#frag-cf4bff32), [`ascConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8cb413c4), [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0), [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999), [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357)</sub>
+<sub>`frag:bb917e47` · L763–767 · uses [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`partialGroupMeasure`](04-floorMeasure-and-9-more.md#frag-cf4bff32), [`ascConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8cb413c4), [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0), [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999), [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

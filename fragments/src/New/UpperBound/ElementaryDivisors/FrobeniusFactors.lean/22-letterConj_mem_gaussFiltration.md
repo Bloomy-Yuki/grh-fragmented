@@ -40,8 +40,9 @@ content_hash: 983cff862a58
 - [`gaussFiltration`](../RootLemma.lean/05-instance-w-R-IsRealFiltration-adicFiltration-w-and-1-more.md#frag-c6cadbfb) · `src/New/UpperBound/ElementaryDivisors/RootLemma.lean`
 - [`adicFiltration`](../RootLemma.lean/03-IsRealFiltration-and-1-more.md#frag-96a37017) · `src/New/UpperBound/ElementaryDivisors/RootLemma.lean`
 - [`map`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
-- [`monomial_mem_gaussFiltration`](../RootLemma.lean/06-mem_gaussFiltration_iff-and-3-more.md#frag-061f320e) · `src/New/UpperBound/ElementaryDivisors/RootLemma.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`letterConj`](02-frobGenericMatrix-and-9-more.md#frag-e3643281)
+- [`monomial_mem_gaussFiltration`](../RootLemma.lean/06-mem_gaussFiltration_iff-and-3-more.md#frag-061f320e) · `src/New/UpperBound/ElementaryDivisors/RootLemma.lean`
 
 **Used by:**
 - [`conjFrobGenericMatrix_mem_gaussFiltration`](23-conjFrobGenericMatrix_mem_gaussFiltration.md#frag-593ec722)
@@ -65,7 +66,7 @@ lemma letterConj_mem_gaussFiltration {σ : Type} {w : O} {ω : σ → ℝ} {t : 
     (hY : ∀ b c : Fin k, Y b c ∈ gaussFiltration (adicFiltration w) ω t) (b c : Fin k) :
     (T.map C).letterConj h s Y b c ∈ gaussFiltration (adicFiltration w) ω t := by
 ```
-<sub>`frag:0231929e` · L558–565 · uses [`gaussFiltration`](../RootLemma.lean/05-instance-w-R-IsRealFiltration-adicFiltration-w-and-1-more.md#frag-c6cadbfb), [`adicFiltration`](../RootLemma.lean/03-IsRealFiltration-and-1-more.md#frag-96a37017), [`map`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3)</sub>
+<sub>`frag:0231929e` · L558–565 · uses [`gaussFiltration`](../RootLemma.lean/05-instance-w-R-IsRealFiltration-adicFiltration-w-and-1-more.md#frag-c6cadbfb), [`adicFiltration`](../RootLemma.lean/03-IsRealFiltration-and-1-more.md#frag-96a37017), [`map`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`letterConj`](02-frobGenericMatrix-and-9-more.md#frag-e3643281)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +95,7 @@ TODO(agent): one line saying what this block is.
   exact sum_mem fun j _ ↦ sum_mem fun i _ ↦ by
     simpa using mul_mem_graded (mul_mem_graded (hC _) (hY i j)) (hC _)
 ```
-<sub>`frag:8c01eeaf` · L567–575 · uses [`gaussFiltration`](../RootLemma.lean/05-instance-w-R-IsRealFiltration-adicFiltration-w-and-1-more.md#frag-c6cadbfb), [`adicFiltration`](../RootLemma.lean/03-IsRealFiltration-and-1-more.md#frag-96a37017), [`monomial_mem_gaussFiltration`](../RootLemma.lean/06-mem_gaussFiltration_iff-and-3-more.md#frag-061f320e), [`map`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3), [`letterConj`](02-frobGenericMatrix-and-9-more.md#frag-e3643281)</sub>
+<sub>`frag:8c01eeaf` · L567–575 · uses [`gaussFiltration`](../RootLemma.lean/05-instance-w-R-IsRealFiltration-adicFiltration-w-and-1-more.md#frag-c6cadbfb), [`adicFiltration`](../RootLemma.lean/03-IsRealFiltration-and-1-more.md#frag-96a37017), [`monomial_mem_gaussFiltration`](../RootLemma.lean/06-mem_gaussFiltration_iff-and-3-more.md#frag-061f320e), [`map`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`letterConj`](02-frobGenericMatrix-and-9-more.md#frag-e3643281)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

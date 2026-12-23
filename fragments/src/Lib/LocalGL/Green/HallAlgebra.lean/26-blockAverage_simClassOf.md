@@ -108,7 +108,7 @@ TODO(agent): one line saying what this block is.
   refine finMean_equiv (f.arrowCongr e).symm.toEquiv fun x ↦ congrArg F ?_
   exact simClassOf_eq_of_equiv (f.prodCongr e) (by simp [he, hf])
 ```
-<sub>`frag:604cc249` · L638–645 · uses [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc), [`exists_equiv_simClassOf_out`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-2c50f64b), [`finMean_equiv`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-5b0faccb), [`simClassOf_eq_of_equiv`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-070f6819)</sub>
+<sub>`frag:604cc249` · L638–645 · uses [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc), [`exists_equiv_simClassOf_out`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-2c50f64b), [`finMean_equiv`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-5b0faccb), [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31), [`simClassOf_eq_of_equiv`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-070f6819)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

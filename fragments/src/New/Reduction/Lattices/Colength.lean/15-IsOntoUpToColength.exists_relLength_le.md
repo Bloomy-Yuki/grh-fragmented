@@ -41,9 +41,11 @@ $$\mathrm{length}\,\frac{M}{M\cap(yM+p^nM)}\le l\cdot\mathrm{length}\,(\mathcal{
 **Depends on:**
 - [`IsOntoUpToColength`](08-IsOntoUpToColength.md#frag-760866c6)
 - [`relLength`, `DVR`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-dc015919) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
+- [`ColengthDvd.relLength_le`](14-ColengthDvd.relLength_le.md#frag-7c59c9a7)
 - [`length_quot_span_eq_addVal`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/12-length_quot_span_eq_addVal-and-1-more.md#frag-793eae76) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`elementary_divisors_length`](../../../UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean/48-elementary_divisors_length.md#frag-b345a07e) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-fa773b65"></a>
@@ -70,7 +72,7 @@ lemma IsOntoUpToColength.exists_relLength_le [IsDomain O] [IsDiscreteValuationRi
 
 end New
 ```
-<sub>`frag:fa773b65` · L275–288 · uses [`IsOntoUpToColength`](08-IsOntoUpToColength.md#frag-760866c6), [`relLength`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-dc015919), [`DVR`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-7c4b175a), [`length_quot_span_eq_addVal`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/12-length_quot_span_eq_addVal-and-1-more.md#frag-793eae76)</sub>
+<sub>`frag:fa773b65` · L275–288 · uses [`IsOntoUpToColength`](08-IsOntoUpToColength.md#frag-760866c6), [`relLength`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-dc015919), [`DVR`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-7c4b175a), [`ColengthDvd.relLength_le`](14-ColengthDvd.relLength_le.md#frag-7c59c9a7), [`length_quot_span_eq_addVal`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/12-length_quot_span_eq_addVal-and-1-more.md#frag-793eae76)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

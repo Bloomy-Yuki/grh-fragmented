@@ -44,10 +44,11 @@ content_hash: e48c4e099613
 - [`homSigns`, `vecToMatrix`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`𝔸`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`modDatum`](../../../../Lib/Weil/DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-431e8323) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`traceChar`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-b727762e) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
 - [`liftFn`](../../../../Lib/Weil/DualPair/Defs.lean/13-liftFn.md#frag-62711b29) · `src/Lib/Weil/DualPair/Defs.lean`
-- [`finCoord`, `realCoord`, `finVec`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-910d6df3) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`finCoord`, `realCoord`, `finVec`, `dataInner`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-910d6df3) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`vacuumFn`](../../../../Lib/Weil/Construction/WeilData.lean/06-vacuumFn.md#frag-8520e30c) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`reduction_surjective`](../../../../Lib/Weil/DualPair/Defs.lean/19-isGenerator_generator-and-3-more.md#frag-0fd6a855) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -103,7 +104,7 @@ lemma dataInner_traceChar {𝔪 : Modulus E} (t : Matrix n n' 𝔪.ResidueRing)
       𝔪.liftFn (traceChar t ∘ vecToMatrix) (finCoord z) *
         (fockInner v (realHeisenbergOp (realCoord z) w) * vacuumFn (finVec (finCoord z))) := by
 ```
-<sub>`frag:d5b46484` · L243–265 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`fockSpace`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realSigns`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) +10 more</sub>
+<sub>`frag:d5b46484` · L243–265 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`fockSpace`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realSigns`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

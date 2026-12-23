@@ -43,6 +43,7 @@ content_hash: 9523f8464eca
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`lengthAt`, `inducedLength`, `realDepth`](46-lengthAt-and-2-more.md#frag-ecc5369b)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`inducedLength_sq_lt_iff`](48-inducedLength_sq_lt_iff.md#frag-01646455)
@@ -66,7 +67,7 @@ variable {a : Fin 𝔰.ϱ} {g g' : 𝔰.G₁} {l : ℕ} {y : 𝔰.BesselIndex �
 
 lemma lengthAt_nonneg : 0 ≤ lengthAt g y := norm_nonneg _
 ```
-<sub>`frag:410b6184` · L1282–1286 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`lengthAt`](46-lengthAt-and-2-more.md#frag-ecc5369b)</sub>
+<sub>`frag:410b6184` · L1282–1286 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`lengthAt`](46-lengthAt-and-2-more.md#frag-ecc5369b), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +89,7 @@ TODO(agent): one line saying what this block is.
 lemma lengthAt_smul (c : ℂ) : lengthAt g (c • y) = ‖c‖ * lengthAt g y := by
   simp [lengthAt, norm_smul, mulVec_smul]
 ```
-<sub>`frag:24098a39` · L1289–1290 · uses [`lengthAt`](46-lengthAt-and-2-more.md#frag-ecc5369b)</sub>
+<sub>`frag:24098a39` · L1289–1290 · uses [`lengthAt`](46-lengthAt-and-2-more.md#frag-ecc5369b), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +110,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma inducedLength_nonneg : 0 ≤ inducedLength g l y := Real.iInf_nonneg fun _ ↦ lengthAt_nonneg
 ```
-<sub>`frag:d2b26a96` · L1293–1293 · uses [`inducedLength`](46-lengthAt-and-2-more.md#frag-7520add7), [`lengthAt_nonneg`](#frag-410b6184)</sub>
+<sub>`frag:d2b26a96` · L1293–1293 · uses [`inducedLength`](46-lengthAt-and-2-more.md#frag-7520add7), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`lengthAt_nonneg`](#frag-410b6184)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -130,7 +131,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma realDepth_nonneg : 0 ≤ realDepth a g g' := Real.iInf_nonneg fun _ ↦ by positivity
 ```
-<sub>`frag:616691ad` · L1296–1296 · uses [`realDepth`](46-lengthAt-and-2-more.md#frag-489f3a8d)</sub>
+<sub>`frag:616691ad` · L1296–1296 · uses [`realDepth`](46-lengthAt-and-2-more.md#frag-489f3a8d), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,6 +40,8 @@ content_hash: 221c7928fd8b
 
 **Depends on:**
 - [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf)
 - [`InClass.of_cyclotomic_pow`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/17-InClass.of_cyclotomic_pow-and-1-more.md#frag-cf88894f) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`KummerChart.PairingSide.extensionLattice`](03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d)
 - [`WittCFlat`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -92,7 +94,7 @@ abbrev KummerChart.PairingSide.trivialLattice : JumpLattice O where
   inClass := InClass.of_cyclotomic_pow 0 (by simp)
   embJumps_subset := by simp
 ```
-<sub>`frag:0cfba20d` · L93–101 · uses [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`InClass.of_cyclotomic_pow`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/17-InClass.of_cyclotomic_pow-and-1-more.md#frag-cf88894f)</sub>
+<sub>`frag:0cfba20d` · L93–101 · uses [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`InClass.of_cyclotomic_pow`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/17-InClass.of_cyclotomic_pow-and-1-more.md#frag-cf88894f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +118,7 @@ map of lattice data. -/
 abbrev KummerChart.PairingSide.projTrivial : S.extensionLattice.Hom S.trivialLattice :=
   ⟨LinearMap.snd O S.Carrier S.paramLattice.Carrier, fun _ ↦ rfl⟩
 ```
-<sub>`frag:63a21335` · L104–107 · uses [`KummerChart.PairingSide.extensionLattice`](03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`KummerChart.PairingSide.trivialLattice`](#frag-0cfba20d)</sub>
+<sub>`frag:63a21335` · L104–107 · uses [`KummerChart.PairingSide.extensionLattice`](03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`KummerChart.PairingSide.trivialLattice`](#frag-0cfba20d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -141,7 +143,7 @@ abbrev KummerChart.PairingSide.wittFst : S.extensionLattice.Ambient →ₗ[WittC
   S.kerLattice.Ambient :=
   S.extensionLattice.wittMap S.kerLattice (LinearMap.fst O S.Carrier S.paramLattice.Carrier)
 ```
-<sub>`frag:1c193bdc` · L110–114 · uses [`KummerChart.PairingSide.extensionLattice`](03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`WittCFlat`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0)</sub>
+<sub>`frag:1c193bdc` · L110–114 · uses [`KummerChart.PairingSide.extensionLattice`](03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`WittCFlat`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

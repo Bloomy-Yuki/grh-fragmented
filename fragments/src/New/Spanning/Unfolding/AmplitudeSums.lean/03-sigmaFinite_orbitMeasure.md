@@ -37,8 +37,10 @@ content_hash: 0f8de0c47c1a
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsUnimodularHaar`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/03-IsUnimodularHaar.md#frag-f5d81281) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
 - [`orbitMeasure`, `IsCutoff`, `chosenCutoff`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-495b9207) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
+- [`IsCutoff.ae_cutoff_lt_top`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/11-IsCutoff.ae_cutoff_lt_top.md#frag-4ba9d081) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -60,7 +62,7 @@ instance sigmaFinite_orbitMeasure
   have h_cutoff : IsCutoff ν (chosenCutoff ν) := Classical.epsilon_spec h.out
   .withDensity_of_ne_top (h_cutoff.ae_cutoff_lt_top.mono fun _ hy ↦ hy.ne)
 ```
-<sub>`frag:c963218a` · L78–84 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`IsUnimodularHaar`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/03-IsUnimodularHaar.md#frag-f5d81281), [`orbitMeasure`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-495b9207), [`IsCutoff`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-971a1f9e), [`chosenCutoff`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-4448f45a)</sub>
+<sub>`frag:c963218a` · L78–84 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsUnimodularHaar`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/03-IsUnimodularHaar.md#frag-f5d81281), [`orbitMeasure`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-495b9207), [`IsCutoff`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-971a1f9e), [`chosenCutoff`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-4448f45a), [`IsCutoff.ae_cutoff_lt_top`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/11-IsCutoff.ae_cutoff_lt_top.md#frag-4ba9d081)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

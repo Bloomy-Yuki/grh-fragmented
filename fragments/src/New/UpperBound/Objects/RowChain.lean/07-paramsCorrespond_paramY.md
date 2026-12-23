@@ -36,6 +36,8 @@ content_hash: 69fced71f20f
 **Source:** [`src/New/UpperBound/Objects/RowChain.lean` L89–96](../../../../../../src/New/UpperBound/Objects/RowChain.lean#L89-L96) · **File overview:** [RowChain.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ParamsCorrespond`](../../../../Lib/Weil/Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-28f6232c) · `src/Lib/Weil/Lift.lean`
 - [`gridWeight`, `paramY`, `signsY`](../Parameters.lean/10-signsY-and-3-more.md#frag-c1d07811) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
@@ -63,7 +65,7 @@ lemma paramsCorrespond_paramY {j : ℕ} (hj : j < D.m) :
   -- The node `(0, j)` of the grid is the space `Y_j`, and lift `j + 1` is a step of the grid.
   D.paramsCorrespond_grid_succ_right false 0 0 j D.m.zero_le hj (.inl rfl)
 ```
-<sub>`frag:23c6a594` · L89–96 · uses [`ParamsCorrespond`](../../../../Lib/Weil/Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-28f6232c), [`gridWeight`](../Parameters.lean/10-signsY-and-3-more.md#frag-c1d07811), [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`paramY`](../Parameters.lean/10-signsY-and-3-more.md#frag-52b6087d), [`signsY`](../Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d), [`paramsCorrespond_grid_succ_right`](../Parameters.lean/46-paramsCorrespond_grid_succ_right.md#frag-d11420fa)</sub>
+<sub>`frag:23c6a594` · L89–96 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ParamsCorrespond`](../../../../Lib/Weil/Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-28f6232c), [`gridWeight`](../Parameters.lean/10-signsY-and-3-more.md#frag-c1d07811), [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`paramY`](../Parameters.lean/10-signsY-and-3-more.md#frag-52b6087d), [`signsY`](../Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d), [`paramsCorrespond_grid_succ_right`](../Parameters.lean/46-paramsCorrespond_grid_succ_right.md#frag-d11420fa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

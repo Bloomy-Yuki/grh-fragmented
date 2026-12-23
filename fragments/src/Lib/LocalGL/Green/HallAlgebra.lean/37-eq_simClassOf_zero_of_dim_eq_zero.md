@@ -38,7 +38,7 @@ content_hash: 2312afb5b894
 
 **Depends on:**
 - [`SimClass.dim`](04-StableSubspace-and-3-more.md#frag-8c83ee64)
-- [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc)
+- [`SimClass`, `simClassOf`](02-SimClass-and-2-more.md#frag-e4ad9800)
 - [`simClassOf_out`](03-simClassOf_out.md#frag-854df0bb)
 - [`simClassOf_eq_of_equiv`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-070f6819)
 
@@ -67,7 +67,7 @@ lemma eq_simClassOf_zero_of_dim_eq_zero (h_dim : o.dim = 0) :
   rw [← simClassOf_out o]
   exact simClassOf_eq_of_equiv (.funCongrLeft k k (finCongr h_dim.symm)) (by subsingleton)
 ```
-<sub>`frag:62a8f5ec` · L1004–1010 · uses [`SimClass.dim`](04-StableSubspace-and-3-more.md#frag-8c83ee64), [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc), [`simClassOf_out`](03-simClassOf_out.md#frag-854df0bb), [`simClassOf_eq_of_equiv`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-070f6819)</sub>
+<sub>`frag:62a8f5ec` · L1004–1010 · uses [`SimClass.dim`](04-StableSubspace-and-3-more.md#frag-8c83ee64), [`SimClass`](02-SimClass-and-2-more.md#frag-e4ad9800), [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc), [`simClassOf_out`](03-simClassOf_out.md#frag-854df0bb), [`simClassOf_eq_of_equiv`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-070f6819)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

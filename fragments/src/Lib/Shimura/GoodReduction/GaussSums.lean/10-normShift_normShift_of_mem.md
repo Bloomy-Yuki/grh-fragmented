@@ -38,6 +38,7 @@ content_hash: a506363c4591
 
 **Depends on:**
 - [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0)
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`normShift`](07-multiplier-and-3-more.md#frag-cbb905ca)
 - [`isAppellHumbert`, `riemannForm_apply_beta_eq_sub`](08-map_divLattice_mem-and-3-more.md#frag-4430c89f)
 - [`riemannPhase_eq_one`](09-riemannPhase_eq_one.md#frag-ab0a6946)
@@ -63,7 +64,7 @@ lemma normShift_normShift_of_mem (h : IsHermitianAction L B F β) {u w : V} (hu 
   rw [h.isAppellHumbert.normalizedShift_normalizedShift h.riemannForm_apply_beta_eq_sub,
     h.riemannPhase_eq_one (h.riemannForm_integral u hu) (h.map_mem _ w hw), one_smul]
 ```
-<sub>`frag:66eb297e` · L183–188 · uses [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0), [`normShift`](07-multiplier-and-3-more.md#frag-cbb905ca), [`isAppellHumbert`](08-map_divLattice_mem-and-3-more.md#frag-4430c89f), [`riemannForm_apply_beta_eq_sub`](08-map_divLattice_mem-and-3-more.md#frag-9de389fd), [`riemannPhase_eq_one`](09-riemannPhase_eq_one.md#frag-ab0a6946)</sub>
+<sub>`frag:66eb297e` · L183–188 · uses [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`normShift`](07-multiplier-and-3-more.md#frag-cbb905ca), [`isAppellHumbert`](08-map_divLattice_mem-and-3-more.md#frag-4430c89f), [`riemannForm_apply_beta_eq_sub`](08-map_divLattice_mem-and-3-more.md#frag-9de389fd), [`riemannPhase_eq_one`](09-riemannPhase_eq_one.md#frag-ab0a6946)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: b11559e7642a
 **Depends on:**
 - [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levelGroup`](10-levelGroup.md#frag-3a7ec2bd)
+- [`DescentPair`](09-DescentPair.md#frag-37e6e5a8)
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`columnCount`, `detExp`](12-columnCount-and-1-more.md#frag-b1f04adc)
 - [`pairThetaKernel`, `fockDatum`, `charW`, `charV`, `blockDatum`](20-fockPoly-and-6-more.md#frag-d5863ff0)
@@ -79,7 +80,7 @@ lemma omega_fockDatum_star (x : GInf E 1) (k : O.levelGroup) (ξ : WeylIndex n O
     O.pairThetaKernel.ω (1, x, k.val) (O.fockDatum (star ξ)) =
       O.levelChar k • O.fockDatum (star (conjWeylRep O.columnCount O.detExp x ξ)) := by
 ```
-<sub>`frag:3fe23cd5` · L1077–1084 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`levelGroup`](10-levelGroup.md#frag-3a7ec2bd), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`columnCount`](12-columnCount-and-1-more.md#frag-b1f04adc), [`pairThetaKernel`](20-fockPoly-and-6-more.md#frag-d5863ff0), [`fockDatum`](20-fockPoly-and-6-more.md#frag-79b41f32), [`levelChar`](16-levelChar-and-1-more.md#frag-d8355916), [`conjWeylRep`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-f9dcede3) +1 more</sub>
+<sub>`frag:3fe23cd5` · L1077–1084 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`levelGroup`](10-levelGroup.md#frag-3a7ec2bd), [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`columnCount`](12-columnCount-and-1-more.md#frag-b1f04adc), [`pairThetaKernel`](20-fockPoly-and-6-more.md#frag-d5863ff0), [`fockDatum`](20-fockPoly-and-6-more.md#frag-79b41f32), [`levelChar`](16-levelChar-and-1-more.md#frag-d8355916) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +112,7 @@ TODO(agent): one line saying what this block is.
   refine (pairWeil_integrated_all 1 1 x k.val _ O.blockDatum.val).trans ?_
   rw [realPairWeil_fockPoly, h_fin, map_smul]
 ```
-<sub>`frag:1b782957` · L1086–1097 · uses [`levelOf.reduction`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/20-levelOf.reduction.md#frag-8de71884), [`descentResidueLevel`](05-descentResidueLevel.md#frag-f1337d75), [`stdLevel.reduceFamily`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`levelOf_le_stdLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-5ee67208), [`firstBlockHom`](03-firstBlockHom.md#frag-d7a131f9), [`pairWeil`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`charW`](20-fockPoly-and-6-more.md#frag-3aa37406) +6 more</sub>
+<sub>`frag:1b782957` · L1086–1097 · uses [`levelOf.reduction`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/20-levelOf.reduction.md#frag-8de71884), [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`descentResidueLevel`](05-descentResidueLevel.md#frag-f1337d75), [`stdLevel.reduceFamily`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`levelOf_le_stdLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-5ee67208), [`firstBlockHom`](03-firstBlockHom.md#frag-d7a131f9), [`pairWeil`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

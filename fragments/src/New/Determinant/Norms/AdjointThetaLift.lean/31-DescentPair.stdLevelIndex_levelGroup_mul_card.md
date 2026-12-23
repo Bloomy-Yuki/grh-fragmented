@@ -39,6 +39,7 @@ content_hash: c8655a74b1b4
 **Depends on:**
 - [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levelGroup`](../../../UpperBound/Objects/AuxiliaryPair.lean/10-levelGroup.md#frag-3a7ec2bd) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`relIndex_levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/27-relIndex_levelOf.md#frag-fd788cd7) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
@@ -72,7 +73,7 @@ lemma DescentPair.stdLevelIndex_levelGroup_mul_card :
     prod_sum_type, mul_assoc, ← prod_mul_distrib]
   exact congrArg _ (Finset.prod_congr rfl fun w _ ↦ index_rangeParabolic_mul_card_GL O.incl)
 ```
-<sub>`frag:c2e03cca` · L695–706 · uses [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae), [`levelGroup`](../../../UpperBound/Objects/AuxiliaryPair.lean/10-levelGroup.md#frag-3a7ec2bd), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`relIndex_levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/27-relIndex_levelOf.md#frag-fd788cd7), [`descentResidueLevel`](../../../UpperBound/Objects/AuxiliaryPair.lean/05-descentResidueLevel.md#frag-f1337d75), [`New.Seesaw.index_pi_univ`](../../../../Lib/General/Groups/IndexOfProduct.lean/02-New.Seesaw.index_pi_univ.md#frag-40fa4fb5), [`index_rangeParabolic_mul_card_GL`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/15-index_rangeParabolic_mul_card_GL.md#frag-60f24935)</sub>
+<sub>`frag:c2e03cca` · L695–706 · uses [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae), [`levelGroup`](../../../UpperBound/Objects/AuxiliaryPair.lean/10-levelGroup.md#frag-3a7ec2bd), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`relIndex_levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/27-relIndex_levelOf.md#frag-fd788cd7), [`descentResidueLevel`](../../../UpperBound/Objects/AuxiliaryPair.lean/05-descentResidueLevel.md#frag-f1337d75), [`New.Seesaw.index_pi_univ`](../../../../Lib/General/Groups/IndexOfProduct.lean/02-New.Seesaw.index_pi_univ.md#frag-40fa4fb5) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

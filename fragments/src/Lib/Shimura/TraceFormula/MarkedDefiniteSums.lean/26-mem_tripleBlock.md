@@ -39,6 +39,7 @@ content_hash: fd492a3c5c1f
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`MarkedTriple`, `conjAtSplit`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`tripleBlock`](25-tripleBlock.md#frag-d5721ab8)
+- [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`splittingRadical`](14-splittingRadical.md#frag-38779848)
 - [`localAut`](22-localAut.md#frag-9d0e056a)
 - [`markedTriple`](20-markedTriple.md#frag-2d9c4665)
@@ -66,7 +67,7 @@ lemma mem_tripleBlock {x : GL n (𝔸f E)} {y : GL n E} {μ : n} {p : MarkedTrip
       markedTriple K (x * conjAtSplit w₀ a) y μ = p := by
   simp [tripleBlock]
 ```
-<sub>`frag:177bab76` · L449–454 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`MarkedTriple`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504), [`tripleBlock`](25-tripleBlock.md#frag-d5721ab8), [`splittingRadical`](14-splittingRadical.md#frag-38779848), [`localAut`](22-localAut.md#frag-9d0e056a), [`markedTriple`](20-markedTriple.md#frag-2d9c4665), [`conjAtSplit`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38)</sub>
+<sub>`frag:177bab76` · L449–454 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`MarkedTriple`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504), [`tripleBlock`](25-tripleBlock.md#frag-d5721ab8), [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`splittingRadical`](14-splittingRadical.md#frag-38779848), [`localAut`](22-localAut.md#frag-9d0e056a), [`markedTriple`](20-markedTriple.md#frag-2d9c4665), [`conjAtSplit`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

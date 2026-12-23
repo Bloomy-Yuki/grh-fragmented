@@ -43,7 +43,8 @@ content_hash: eaef07c21080
 - [`ClosurePlace`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`PolyKillsAt.of_dvd`](../../../PadicHodge/Characters.lean/08-PolyKillsAt.of_dvd.md#frag-c9206951) · `src/Lib/PadicHodge/Characters.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.GaloisRep.sphericalCompat_std`](12-New.GaloisRep.sphericalCompat_std.md#frag-bb84a44b)
 <!-- /frag:links -->
 
 <a id="frag-737438d2"></a>

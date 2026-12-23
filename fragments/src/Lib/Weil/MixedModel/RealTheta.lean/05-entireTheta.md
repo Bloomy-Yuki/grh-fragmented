@@ -36,7 +36,8 @@ content_hash: 8308836fb59f
 **Source:** [`src/Lib/Weil/MixedModel/RealTheta.lean` L137–140](../../../../../../src/Lib/Weil/MixedModel/RealTheta.lean#L137-L140) · **File overview:** [RealTheta.lean](README.md)
 
 **Depends on:**
-- [`realVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-6bd055e9) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`𝒮`, `realVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`realVac`](../../Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554) · `src/Lib/Weil/Fock/Basic.lean`
 
 **Used by:**
@@ -85,7 +86,7 @@ coordinates, placed in the adelic vectors with finite part zero. -/
 noncomputable def entireTheta (y : NumberField.InfinitePlace E × n → ℂ) : ℂ :=
   f (realVec y) / realVac y
 ```
-<sub>`frag:a7516955` · L137–140 · uses [`realVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-6bd055e9), [`realVac`](../../Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554)</sub>
+<sub>`frag:a7516955` · L137–140 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`realVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-6bd055e9), [`realVac`](../../Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

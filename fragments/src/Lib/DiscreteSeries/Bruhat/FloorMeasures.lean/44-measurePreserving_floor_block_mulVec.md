@@ -39,8 +39,9 @@ content_hash: 1a756fba6848
 **Depends on:**
 - [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
-- [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`det`](../../../General/Groups/CongruenceSubgroups.lean/26-det.md#frag-6650319c) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`measurePreserving_mulVec`](../../../General/Measure/QuadricDisintegration.lean/15-measurePreserving_mulVec.md#frag-aa150657) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 
@@ -65,7 +66,7 @@ lemma measurePreserving_floor_block_mulVec [H : IsHermitianUnit T.splitGram]
     MeasurePreserving fun v : { a // l ≤ floorOf a } → A ↦
       (s : GL 𝔰.BesselIndex A).val.toSquareBlockProp (l ≤ floorOf ·) *ᵥ v := by
 ```
-<sub>`frag:c6247d55` · L821–826 · uses [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
+<sub>`frag:c6247d55` · L821–826 · uses [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +99,7 @@ TODO(agent): one line saying what this block is.
   rw [← h_det]
   exact h_unitary.1
 ```
-<sub>`frag:79d19c70` · L828–840 · uses [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`det`](../../../General/Groups/CongruenceSubgroups.lean/26-det.md#frag-6650319c), [`measurePreserving_mulVec`](../../../General/Measure/QuadricDisintegration.lean/15-measurePreserving_mulVec.md#frag-aa150657)</sub>
+<sub>`frag:79d19c70` · L828–840 · uses [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`det`](../../../General/Groups/CongruenceSubgroups.lean/26-det.md#frag-6650319c), [`measurePreserving_mulVec`](../../../General/Measure/QuadricDisintegration.lean/15-measurePreserving_mulVec.md#frag-aa150657)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

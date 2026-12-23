@@ -38,6 +38,7 @@ content_hash: ab2890c48d58
 
 **Depends on:**
 - [`quadGen`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb) · `src/Lib/CM/Sigma/Basic.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`betaK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/16-betaK.md#frag-97775e3a) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`star_betaK`, `betaK_mul_one_sub`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/17-coe_betaK-and-2-more.md#frag-84680850) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
@@ -65,7 +66,7 @@ and `K = ℚ(√-d)`. -/
 lemma isCoprime_of_pow_add_conj_pow_eq {t : ℤ} {j : ℕ} (hj : j ≠ 0)
     (ht : quadGen P.d ^ j + conj (quadGen P.d) ^ j = t) : IsCoprime t (P.q₁ s) := by
 ```
-<sub>`frag:3ba9e40e` · L438–443 · uses [`quadGen`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076)</sub>
+<sub>`frag:3ba9e40e` · L438–443 · uses [`quadGen`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +109,7 @@ TODO(agent): one line saying what this block is.
   have h_dvd : (p : 𝓞 P.K) ∣ t := mod_cast Int.cast_dvd_cast _ _ (Int.natCast_dvd.2 hpt)
   simp [Ideal.Quotient.eq_zero_iff_mem.2 (𝔭.mem_of_dvd h_dvd hp𝔭)] at h_one
 ```
-<sub>`frag:43101de5` · L445–467 · uses [`betaK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/16-betaK.md#frag-97775e3a), [`star_betaK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/17-coe_betaK-and-2-more.md#frag-84680850), [`coe_star_eq_conj`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/14-coe_star_eq_conj-and-2-more.md#frag-94978bac), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`betaK_mul_one_sub`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/17-coe_betaK-and-2-more.md#frag-ca369375), [`dvd_d_add_one_div_four_of_dvd_q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/09-dvd_d_add_one_div_four_of_dvd_q1.md#frag-06ae259e)</sub>
+<sub>`frag:43101de5` · L445–467 · uses [`betaK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/16-betaK.md#frag-97775e3a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`star_betaK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/17-coe_betaK-and-2-more.md#frag-84680850), [`coe_star_eq_conj`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/14-coe_star_eq_conj-and-2-more.md#frag-94978bac), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`betaK_mul_one_sub`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/17-coe_betaK-and-2-more.md#frag-ca369375), [`dvd_d_add_one_div_four_of_dvd_q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/09-dvd_d_add_one_div_four_of_dvd_q1.md#frag-06ae259e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

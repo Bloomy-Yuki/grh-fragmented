@@ -38,11 +38,13 @@ content_hash: 94d15af4f593
 
 **Depends on:**
 - [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`lengthAt`](46-lengthAt-and-2-more.md#frag-ecc5369b)
 - [`RealPlaceSizes.gauge`](44-RealPlaceSizes.gauge.md#frag-05586070)
 - [`RealPlaceSizes.mem_gauge_ofSize_iff`](45-RealPlaceSizes.mem_gauge_ofSize_iff-and-1-more.md#frag-1d350abd)
+- [`LengthLeAt`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-20890cf7) · `src/New/Spanning/Frames/Lengths.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -65,7 +67,7 @@ lemma RealPlaceSizes.lengthLeAt_of_lengthAt_le (hF : RealPlaceSizes 𝔰 ρ s b)
   rw [hF.mem_gauge_ofSize_iff hρ]
   exact (PiLp.norm_apply_le (toLp 2 (g⁻¹.val.val *ᵥ y)) k).trans h
 ```
-<sub>`frag:6a83d563` · L1401–1408 · uses [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`lengthAt`](46-lengthAt-and-2-more.md#frag-ecc5369b), [`RealPlaceSizes.gauge`](44-RealPlaceSizes.gauge.md#frag-05586070), [`RealPlaceSizes.mem_gauge_ofSize_iff`](45-RealPlaceSizes.mem_gauge_ofSize_iff-and-1-more.md#frag-1d350abd)</sub>
+<sub>`frag:6a83d563` · L1401–1408 · uses [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`lengthAt`](46-lengthAt-and-2-more.md#frag-ecc5369b), [`RealPlaceSizes.gauge`](44-RealPlaceSizes.gauge.md#frag-05586070), [`RealPlaceSizes.mem_gauge_ofSize_iff`](45-RealPlaceSizes.mem_gauge_ofSize_iff-and-1-more.md#frag-1d350abd), [`LengthLeAt`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-20890cf7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

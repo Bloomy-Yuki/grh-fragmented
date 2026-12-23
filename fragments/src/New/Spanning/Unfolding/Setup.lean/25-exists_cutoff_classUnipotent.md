@@ -37,6 +37,8 @@ content_hash: 6df880b13ddb
 
 **Depends on:**
 - [`Classes`](03-M-and-9-more.md#frag-3f23a102)
+- [`Filling`](02-Filling.md#frag-3ff070d0)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`classUnipotent`](13-translateByClassReps-and-5-more.md#frag-ff2f6d89)
 - [`ratToInf`](12-latticeBasis-and-9-more.md#frag-eca86254)
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -73,7 +75,7 @@ lemma exists_cutoff_classUnipotent {c : S.Classes} (K : Subgroup (S.classUnipote
       DiscreteTopology Γ ∧
       IsCutoff (H := Γ) Measure.count β := by
 ```
-<sub>`frag:68226984` · L693–705 · uses [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`classUnipotent`](13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`ratToInf`](12-latticeBasis-and-9-more.md#frag-eca86254), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`IsCutoff`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-971a1f9e)</sub>
+<sub>`frag:68226984` · L693–705 · uses [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`classUnipotent`](13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`ratToInf`](12-latticeBasis-and-9-more.md#frag-eca86254), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`IsCutoff`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-971a1f9e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +109,7 @@ TODO(agent): one line saying what this block is.
     _ = ∫⁻ γ : Γ, β (γ • y) ∂Measure.count := (lintegral_count _).symm
     _ = 1 := hβ_int y
 ```
-<sub>`frag:3a57789b` · L707–720 · uses [`discreteTopology_map_ratToInf`](24-discreteTopology_map_ratToInf.md#frag-0023b4b7), [`ratToInf`](12-latticeBasis-and-9-more.md#frag-eca86254), [`classUnipotent`](13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`hasCutoff_count`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/21-instance-DiscreteTopology-.subgroupOf-N-and-5-more.md#frag-6125befb)</sub>
+<sub>`frag:3a57789b` · L707–720 · uses [`discreteTopology_map_ratToInf`](24-discreteTopology_map_ratToInf.md#frag-0023b4b7), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ratToInf`](12-latticeBasis-and-9-more.md#frag-eca86254), [`classUnipotent`](13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`hasCutoff_count`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/21-instance-DiscreteTopology-.subgroupOf-N-and-5-more.md#frag-6125befb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

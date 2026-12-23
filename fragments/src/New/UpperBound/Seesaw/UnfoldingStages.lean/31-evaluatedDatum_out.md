@@ -37,6 +37,9 @@ content_hash: c9f7528c6d15
 
 **Depends on:**
 - [`evaluatedDatum`](../EdgePairEvaluation.lean/58-evaluatedDatum.md#frag-4a7f453a) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
@@ -68,7 +71,7 @@ lemma evaluatedDatum_out :
   simp [funext_iff, evaluatedDatum, translatedPointDatumY, out_eq, ← mk_mul_mk,
     liftWeilFin_pointDatumY ϑ _ (u _).2 (u _).2]
 ```
-<sub>`frag:24674e23` · L984–992 · uses [`evaluatedDatum`](../EdgePairEvaluation.lean/58-evaluatedDatum.md#frag-4a7f453a), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af), [`translatedPointDatumY`](../EdgePairEvaluation.lean/57-residueMatrixCount-and-1-more.md#frag-59f848db), [`liftWeilFin_pointDatumY`](27-liftWeilFin_pointDatumY.md#frag-6f41027c)</sub>
+<sub>`frag:24674e23` · L984–992 · uses [`evaluatedDatum`](../EdgePairEvaluation.lean/58-evaluatedDatum.md#frag-4a7f453a), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

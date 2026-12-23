@@ -39,9 +39,14 @@ content_hash: e3c3006b337e
 **Depends on:**
 - [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`IsLiftSetting`](../SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`IsPrimitivePolynomial`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/02-IsPrimitivePolynomial.md#frag-bbc82503) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`chiMLocal`](../../../Derivatives/Field/ChosenPlaces.lean/09-chiMLocal.md#frag-04eedf07) · `src/New/Derivatives/Field/ChosenPlaces.lean`
-- [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsCommonRootPower`](10-IsCommonRootPower.md#frag-75790389)
 - [`IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynomial`](11-IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynom.md#frag-43f3ad3b)
 - [`IsLiftSetting.exists_isCommonRootPower_of_eq_X_sub_one`](12-IsLiftSetting.exists_isCommonRootPower_of_eq_X_sub_one.md#frag-1a2fe028)
@@ -78,7 +83,7 @@ lemma IsLiftSetting.exists_isCommonRootPower (hc : IsLiftSetting O c ϑ) {i : O.
   · exact hc.exists_isCommonRootPower_of_isPrimitivePolynomial h_card h_primitive h_tamePart
   · exact hc.exists_isCommonRootPower_of_eq_X_sub_one h_card h_eq h_tamePart
 ```
-<sub>`frag:ff5a8c4a` · L463–480 · uses [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`IsLiftSetting`](../SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e), [`IsPrimitivePolynomial`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/02-IsPrimitivePolynomial.md#frag-bbc82503), [`chiMLocal`](../../../Derivatives/Field/ChosenPlaces.lean/09-chiMLocal.md#frag-04eedf07), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`IsCommonRootPower`](10-IsCommonRootPower.md#frag-75790389), [`IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynomial`](11-IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynom.md#frag-43f3ad3b), [`IsLiftSetting.exists_isCommonRootPower_of_eq_X_sub_one`](12-IsLiftSetting.exists_isCommonRootPower_of_eq_X_sub_one.md#frag-1a2fe028)</sub>
+<sub>`frag:ff5a8c4a` · L463–480 · uses [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`IsLiftSetting`](../SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,6 +40,7 @@ content_hash: 08586f260b5c
 - [`IsConjKernelPair`](04-IsConjKernelPair-and-1-more.md#frag-2fb1d4bc)
 - [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`Space.ModerateWeight`](../DualPair/ThetaLiftConvergence.lean/09-Space.ModerateWeight.md#frag-6ee2a14c) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`𝒮`](../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -78,7 +79,7 @@ lemma Exchange.integrable_kernel_mul_forms (hk : IsConjKernelPair k) (hk' : IsCo
   (pairThetaKer T' S' a b).swap.integrable_prod_weightFn (hk'.form_mem_rapidFunctions f) N
     (hk.form_mem_rapidFunctions y) φ
 ```
-<sub>`frag:ca2b83fe` · L547–561 · uses [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`IsConjKernelPair`](04-IsConjKernelPair-and-1-more.md#frag-2fb1d4bc), [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`Space.ModerateWeight`](../DualPair/ThetaLiftConvergence.lean/09-Space.ModerateWeight.md#frag-6ee2a14c), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`𝒮`](../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +4 more</sub>
+<sub>`frag:ca2b83fe` · L547–561 · uses [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`IsConjKernelPair`](04-IsConjKernelPair-and-1-more.md#frag-2fb1d4bc), [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`Space.ModerateWeight`](../DualPair/ThetaLiftConvergence.lean/09-Space.ModerateWeight.md#frag-6ee2a14c), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`𝒮`](../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

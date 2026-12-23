@@ -36,7 +36,7 @@ content_hash: 8a9da1fbbc8e
 **Source:** [`src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean` L437–443](../../../../../../src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean#L437-L443) · **File overview:** [CongruenceLevelMatching.lean](README.md)
 
 **Depends on:**
-- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsStepUnramifiedPlace`](11-IsStepUnramifiedPlace.md#frag-80229012)
 
@@ -71,7 +71,7 @@ def IsStepUnramifiedAt (w : FinPlace E) : Prop :=
 
 end
 ```
-<sub>`frag:50051b02` · L437–443 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`IsStepUnramifiedPlace`](11-IsStepUnramifiedPlace.md#frag-80229012)</sub>
+<sub>`frag:50051b02` · L437–443 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`IsStepUnramifiedPlace`](11-IsStepUnramifiedPlace.md#frag-80229012), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

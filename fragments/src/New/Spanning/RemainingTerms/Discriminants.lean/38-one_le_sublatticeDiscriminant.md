@@ -46,6 +46,8 @@ content_hash: 8a438e434f5c
 - [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`isPrimitiveMatrix_mul_sublatticeBasis`](../SiegelLemma.lean/08-isPrimitiveMatrix_mul_sublatticeBasis-and-1-more.md#frag-a7b692ef) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 - [`one_le_genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/22-one_le_genIndex.md#frag-e581f745) · `src/Lib/General/Measure/HaarModulus.lean`
+- [`IsIntMatrix.det_mem`](../../../../Lib/General/Measure/HaarModulus.lean/21-IsIntMatrix.det_mem-and-1-more.md#frag-d1363115) · `src/Lib/General/Measure/HaarModulus.lean`
+- [`IsLatticeOfRank.discriminant_pos`](23-IsLatticeOfRank.discriminant_pos.md#frag-dec1afac)
 
 **Used by:**
 - [`one_le_latticeDisc`](../Data.lean/07-one_le_latticeDisc.md#frag-a32bfac8) · `src/New/Spanning/RemainingTerms/Data.lean`
@@ -101,7 +103,7 @@ TODO(agent): one line saying what this block is.
     h_int m (isPrimitiveMatrix_mul_sublatticeBasis h_left_inv V).left
   exact Real.one_le_sqrt.2 (one_le_genIndex h_gram_int.det_mem h_unit)
 ```
-<sub>`frag:a6145e90` · L700–709 · uses [`sublatticeDiscriminant`](../SiegelLemma.lean/09-sublatticeDiscriminant-and-1-more.md#frag-49316d17), [`discriminant_saturatedLattice`](37-saturatedLattice_le-and-2-more.md#frag-ae930faf), [`isLatticeOfRank_saturatedLattice`](37-saturatedLattice_le-and-2-more.md#frag-9c97b5eb), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`sublatticeBasis`](../SiegelLemma.lean/07-sublatticeBasis.md#frag-8ecc1994), [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) +2 more</sub>
+<sub>`frag:a6145e90` · L700–709 · uses [`sublatticeDiscriminant`](../SiegelLemma.lean/09-sublatticeDiscriminant-and-1-more.md#frag-49316d17), [`discriminant_saturatedLattice`](37-saturatedLattice_le-and-2-more.md#frag-ae930faf), [`isLatticeOfRank_saturatedLattice`](37-saturatedLattice_le-and-2-more.md#frag-9c97b5eb), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`sublatticeBasis`](../SiegelLemma.lean/07-sublatticeBasis.md#frag-8ecc1994), [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

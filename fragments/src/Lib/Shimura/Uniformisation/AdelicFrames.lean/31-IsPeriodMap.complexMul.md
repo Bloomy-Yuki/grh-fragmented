@@ -37,6 +37,7 @@ content_hash: f525067ab3a9
 
 **Depends on:**
 - [`IsPeriodMap`](18-frameLattice-and-1-more.md#frag-b5a21ee9)
+- [`RealVectors`](14-RealVectors.md#frag-be57213a)
 - [`smul_eq_re_smul_add_im_smul`](27-smul_eq_re_smul_add_im_smul.md#frag-1f49c547)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -73,7 +74,7 @@ end New.Variety
 
 end PeriodMultiplication
 ```
-<sub>`frag:9e29f284` · L658–678 · uses [`IsPeriodMap`](18-frameLattice-and-1-more.md#frag-b5a21ee9), [`smul_eq_re_smul_add_im_smul`](27-smul_eq_re_smul_add_im_smul.md#frag-1f49c547)</sub>
+<sub>`frag:9e29f284` · L658–678 · uses [`IsPeriodMap`](18-frameLattice-and-1-more.md#frag-b5a21ee9), [`RealVectors`](14-RealVectors.md#frag-be57213a), [`smul_eq_re_smul_add_im_smul`](27-smul_eq_re_smul_add_im_smul.md#frag-1f49c547)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

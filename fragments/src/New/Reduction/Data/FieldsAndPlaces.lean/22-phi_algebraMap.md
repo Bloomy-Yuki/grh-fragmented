@@ -39,6 +39,7 @@ $$\Phi_v(x)=x\qquad(x\in K).$$
 
 **Depends on:**
 - [`E`, `Φ`](15-E-and-3-more.md#frag-0b2fd2c5)
+- [`New.Parameters`](02-New.Parameters.md#frag-672c2ade)
 - [`K`](13-K-and-1-more.md#frag-ae0a4037)
 
 **Used by:**
@@ -73,7 +74,7 @@ end New.Parameters
 
 end Parameters
 ```
-<sub>`frag:fc3d6126` · L346–354 · uses [`E`](15-E-and-3-more.md#frag-0b2fd2c5), [`K`](13-K-and-1-more.md#frag-ae0a4037), [`Φ`](15-E-and-3-more.md#frag-b6fd2bec)</sub>
+<sub>`frag:fc3d6126` · L346–354 · uses [`E`](15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`K`](13-K-and-1-more.md#frag-ae0a4037), [`Φ`](15-E-and-3-more.md#frag-b6fd2bec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

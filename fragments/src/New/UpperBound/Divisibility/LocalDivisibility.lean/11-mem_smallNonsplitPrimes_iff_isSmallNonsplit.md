@@ -39,6 +39,8 @@ content_hash: 5dbe0c298360
 **Depends on:**
 - [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`smallNonsplitPrimes`](../../Size/Estimates.lean/02-smallNonsplitPrimes.md#frag-4d37fcfa) · `src/New/UpperBound/Size/Estimates.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsSmallNonsplit`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-dc8fde8f) · `src/New/UpperBound/Size/ShortColumns.lean`
 
 **Used by:**
@@ -61,7 +63,7 @@ lemma mem_smallNonsplitPrimes_iff_isSmallNonsplit :
     p ∈ D.smallNonsplitPrimes ↔ D.IsSmallNonsplit p := by
   simp [Nat.lt_ceil, hp.1]
 ```
-<sub>`frag:fe151ad5` · L378–382 · uses [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`smallNonsplitPrimes`](../../Size/Estimates.lean/02-smallNonsplitPrimes.md#frag-4d37fcfa), [`IsSmallNonsplit`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-dc8fde8f)</sub>
+<sub>`frag:fe151ad5` · L378–382 · uses [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`smallNonsplitPrimes`](../../Size/Estimates.lean/02-smallNonsplitPrimes.md#frag-4d37fcfa), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsSmallNonsplit`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-dc8fde8f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

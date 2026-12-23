@@ -41,6 +41,7 @@ content_hash: e2dfe14783c0
 - [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`abTensor`](../../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`tateModule`](04-tateModule.md#frag-783af17f)
+- [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`isCohomEquiv_tensorPoint_tateGen`](13-isCohomEquiv_tensorPoint_tateGen.md#frag-c7315a7b)
 - [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 
@@ -77,7 +78,7 @@ def TorsionCoeff.tateAction : H ((abTensor.flip.obj (tateModule g)).obj M.functo
   surjInv (isCohomEquiv_tensorPoint_tateGen M.prime_smul_eq_zero M.zariski_descent 0).2
     (Abelian.Ext.mk₀ (𝟙 ((𝟭 (AbFunctor C)).obj M.functor)))
 ```
-<sub>`frag:5d62c9c2` · L307–316 · uses [`TorsionCoeff`](../../TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4), [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`abTensor`](../../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054), [`tateModule`](04-tateModule.md#frag-783af17f), [`isCohomEquiv_tensorPoint_tateGen`](13-isCohomEquiv_tensorPoint_tateGen.md#frag-c7315a7b), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)</sub>
+<sub>`frag:5d62c9c2` · L307–316 · uses [`TorsionCoeff`](../../TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4), [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`abTensor`](../../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054), [`tateModule`](04-tateModule.md#frag-783af17f), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`isCohomEquiv_tensorPoint_tateGen`](13-isCohomEquiv_tensorPoint_tateGen.md#frag-c7315a7b), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

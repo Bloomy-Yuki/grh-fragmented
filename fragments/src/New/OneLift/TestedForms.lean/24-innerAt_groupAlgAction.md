@@ -36,6 +36,7 @@ content_hash: 9c7901237916
 **Source:** [`src/New/OneLift/TestedForms.lean` L532–538](../../../../../src/New/OneLift/TestedForms.lean#L532-L538) · **File overview:** [TestedForms.lean](README.md)
 
 **Depends on:**
+- [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`IsCentralProj`](../../../Lib/General/Groups/CharacterTheory.lean/20-IsCentralProj.md#frag-959ae135) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`LevelForm.innerAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/25-LevelForm.innerAt.md#frag-c09dbd4c) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
@@ -68,7 +69,7 @@ lemma innerAt_groupAlgAction {e₀ : MonoidAlgebra ℂ (O.ChosenGL r)} (he : IsC
   have : Fintype (O.ChosenGL r) := Fintype.ofFinite _
   exact he.self_adjoint O.formAction σ (innerAt σ) (O.innerAt_formAction σ) x y
 ```
-<sub>`frag:e7d293a4` · L532–538 · uses [`IsCentralProj`](../../../Lib/General/Groups/CharacterTheory.lean/20-IsCentralProj.md#frag-959ae135), [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`LevelForm.innerAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/25-LevelForm.innerAt.md#frag-c09dbd4c), [`groupAlgAction`](17-groupAlgAction-and-4-more.md#frag-9ba2df26), [`self_adjoint`](../../../Lib/General/Groups/CharacterTheory.lean/45-self_adjoint.md#frag-13d7c796), [`formAction`](../../UpperBound/Objects/AuxiliaryPair.lean/18-formAction-and-1-more.md#frag-ce760b0b), [`innerAt_formAction`](21-innerAt_formAction.md#frag-e049d3f3)</sub>
+<sub>`frag:e7d293a4` · L532–538 · uses [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`IsCentralProj`](../../../Lib/General/Groups/CharacterTheory.lean/20-IsCentralProj.md#frag-959ae135), [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`LevelForm.innerAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/25-LevelForm.innerAt.md#frag-c09dbd4c), [`groupAlgAction`](17-groupAlgAction-and-4-more.md#frag-9ba2df26), [`self_adjoint`](../../../Lib/General/Groups/CharacterTheory.lean/45-self_adjoint.md#frag-13d7c796), [`formAction`](../../UpperBound/Objects/AuxiliaryPair.lean/18-formAction-and-1-more.md#frag-ce760b0b), [`innerAt_formAction`](21-innerAt_formAction.md#frag-e049d3f3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

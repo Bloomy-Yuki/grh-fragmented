@@ -36,7 +36,9 @@ content_hash: d21291920f20
 **Source:** [`src/New/Appendix/DiscreteSeries/SteepParameters.lean` L93–103](../../../../../../src/New/Appendix/DiscreteSeries/SteepParameters.lean#L93-L103) · **File overview:** [SteepParameters.lean](README.md)
 
 **Depends on:**
+- [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
 - [`IsLaplaceDatum.phase_pow_mul`](../Localization.lean/16-IsLaplaceDatum.phase_pow_mul.md#frag-afed0e01) · `src/New/Appendix/DiscreteSeries/Localization.lean`
@@ -79,7 +81,7 @@ TODO(agent): one line saying what this block is.
 abbrev subOnePair (s : S) : Matrix n n ℂ × Matrix m m ℂ :=
   ((((j s).1 : GL n ℂ) : Matrix n n ℂ) - 1, (((j s).2 : GL m ℂ) : Matrix m m ℂ) - 1)
 ```
-<sub>`frag:c20c7535` · L93–95</sub>
+<sub>`frag:c20c7535` · L93–95 · uses [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +107,7 @@ component of `j s`, times the conjugate of the coefficient of `k` at the second,
 def _root_.New.HCParam.laplaceIntegrand (s : S) : ℂ :=
   l.dsCoeff (j s).1 * conj (k.dsCoeff (j s).2) * cexp (-φ s)
 ```
-<sub>`frag:1ea070e4` · L98–103 · uses [`dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e)</sub>
+<sub>`frag:1ea070e4` · L98–103 · uses [`dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

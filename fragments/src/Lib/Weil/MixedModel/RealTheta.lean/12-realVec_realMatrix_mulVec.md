@@ -39,11 +39,14 @@ content_hash: 87f1e49e8c4a
 **Depends on:**
 - [`realVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-6bd055e9) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`realMatrix`](10-realMatrix.md#frag-03b5c7a0)
+- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 
 **Used by:**
 - [`IsAdapted.omega_projReal_of_isMixedLaw`](17-IsAdapted.omega_projReal_of_isMixedLaw.md#frag-bb37be17)
 - [`IsAdapted.exists_apply_zero_omega_integrated_eq`](18-IsAdapted.exists_apply_zero_omega_integrated_eq.md#frag-a5f75906)
+- [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`slice_integrated`](../Slices.lean/08-slice_integrated.md#frag-abfb1a7b) · `src/Lib/Weil/MixedModel/Slices.lean`
 <!-- /frag:links -->
 
 <a id="frag-f2af15ad"></a>
@@ -63,7 +66,7 @@ lemma realVec_realMatrix_mulVec (y : InfinitePlace E × p → ℂ) :
   · simp [realVec, realMatrix, mulVec_eq_sum, mul_assoc, fst_sum, blockDiagonal, sum_prod_type]
   · simp [realVec, realMatrix, mulVec_eq_sum, snd_sum, blockDiagonal, sum_prod_type]
 ```
-<sub>`frag:f2af15ad` · L301–307 · uses [`realVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-6bd055e9), [`realMatrix`](10-realMatrix.md#frag-03b5c7a0), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b)</sub>
+<sub>`frag:f2af15ad` · L301–307 · uses [`realVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-6bd055e9), [`realMatrix`](10-realMatrix.md#frag-03b5c7a0), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

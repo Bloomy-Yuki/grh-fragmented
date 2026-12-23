@@ -53,7 +53,8 @@ content_hash: 8ae7992197c0
 - [`integral_quotMeasure_eq_integral_withDensity`](12-integral_quotMeasure_eq_integral_withDensity.md#frag-1e3093fe)
 - [`integral_withDensity_mul_eq_mul`](13-integral_withDensity_mul_eq_mul.md#frag-3e844ffa)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_integral_mul_lowerChainUpTo_eq_cutSum`](../SeesawIdentity.lean/16-exists_integral_mul_lowerChainUpTo_eq_cutSum.md#frag-a0b56ab6) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-f53d3ee1"></a>

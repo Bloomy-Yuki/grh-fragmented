@@ -38,12 +38,19 @@ content_hash: 7b5e8058619c
 
 **Depends on:**
 - [`IsFillingData`](../FillingLevel.lean/05-IsFillingData.md#frag-5a8c8e4c) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`PlaceData`](../../Frames/Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`latticeMiddle`, `Classes`, `G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`ideleM`, `unipotentChar`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8d2c778d) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`integralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-60a7cd7d) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
-- [`Classes`, `G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`IsIntegralOff`](../FillingLevel.lean/02-IsIntegralOff-and-2-more.md#frag-5c54a2bd) · `src/New/Spanning/MainTerm/FillingLevel.lean`
 - [`translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`IntegralPlace.extendedBesselChar`](../../Frames/BesselVector.lean/02-IntegralPlace.extendedBesselChar.md#frag-9e182106) · `src/New/Spanning/Frames/BesselVector.lean`
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`toPlaces`](../FillingLevel.lean/04-entrySet-and-1-more.md#frag-660b8e06) · `src/New/Spanning/MainTerm/FillingLevel.lean`
 - [`ratToFin`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`IntegralPlace.extendedBesselChar_eq`](../../Frames/BesselVector.lean/04-IntegralPlace.extendedBesselChar_eq.md#frag-4b373801) · `src/New/Spanning/Frames/BesselVector.lean`
@@ -76,7 +83,7 @@ lemma IsFillingData.extendedBesselChar_toPlaces_translateByClassReps [hF : S.IsF
     P.extendedBesselChar F.levelUnit (S.toPlaces T (S.translateByClassReps c c u)) = S.unipotentChar
       (S.ratToFin u) := by
 ```
-<sub>`frag:227a0a51` · L828–838 · uses [`IsFillingData`](../FillingLevel.lean/05-IsFillingData.md#frag-5a8c8e4c), [`ideleM`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8d2c778d), [`integralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-60a7cd7d), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`IsIntegralOff`](../FillingLevel.lean/02-IsIntegralOff-and-2-more.md#frag-5c54a2bd), [`translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`IntegralPlace.extendedBesselChar`](../../Frames/BesselVector.lean/02-IntegralPlace.extendedBesselChar.md#frag-9e182106) +3 more</sub>
+<sub>`frag:227a0a51` · L828–838 · uses [`IsFillingData`](../FillingLevel.lean/05-IsFillingData.md#frag-5a8c8e4c), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`PlaceData`](../../Frames/Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +111,7 @@ TODO(agent): one line saying what this block is.
     unipotentChar_eq_of_mem_principalLevel hu' (ratToFin_mem_besselU_iff.mpr hu) c.out
       (by simp [translateByClassReps, mul_assoc])]
 ```
-<sub>`frag:f3369a7a` · L840–847 · uses [`translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`IntegralPlace.extendedBesselChar_eq`](../../Frames/BesselVector.lean/04-IntegralPlace.extendedBesselChar_eq.md#frag-4b373801), [`toPlaces`](../FillingLevel.lean/04-entrySet-and-1-more.md#frag-660b8e06), [`IsFillingData.psi_simpleRootSum_eq_unipotentChar`](21-IsFillingData.psi_simpleRootSum_eq_unipotentChar.md#frag-6f220753), [`unipotentChar_eq_of_mem_principalLevel`](../../Unfolding/BesselLevelStructure.lean/43-unipotentChar_eq_of_mem_principalLevel.md#frag-431c6e40), [`ratToFin_mem_besselU_iff`](../../Unfolding/BesselLevelStructure.lean/05-ratToFin_mem_besselU_iff.md#frag-b8d9b9d0)</sub>
+<sub>`frag:f3369a7a` · L840–847 · uses [`translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IntegralPlace.extendedBesselChar_eq`](../../Frames/BesselVector.lean/04-IntegralPlace.extendedBesselChar_eq.md#frag-4b373801), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`toPlaces`](../FillingLevel.lean/04-entrySet-and-1-more.md#frag-660b8e06) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

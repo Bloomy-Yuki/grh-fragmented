@@ -103,7 +103,7 @@ TODO(agent): one line saying what this block is.
   rw [← h_row, ← h_row]
   rfl
 ```
-<sub>`frag:002a39b0` · L743–749 · uses [`row`](../GridPaths.lean/03-append-and-3-more.md#frag-f043e38b), [`rowEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-5918b066), [`edges`](../PathData.lean/39-columnEdge-and-3-more.md#frag-81ae9134)</sub>
+<sub>`frag:002a39b0` · L743–749 · uses [`row`](../GridPaths.lean/03-append-and-3-more.md#frag-f043e38b), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`rowEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-5918b066), [`edges`](../PathData.lean/39-columnEdge-and-3-more.md#frag-81ae9134)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

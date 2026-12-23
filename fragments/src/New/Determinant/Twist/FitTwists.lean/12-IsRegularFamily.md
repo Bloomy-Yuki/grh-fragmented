@@ -38,6 +38,8 @@ content_hash: eed693266aca
 **Depends on:**
 - [`PrimePadicIso`](../../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351) · `src/New/Reduction/Lattices/Heights.lean`
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`HasSmallRatios`](11-HasSmallRatios.md#frag-877357c2)
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`IsDenominatorBound`](09-IsDenominatorBound.md#frag-5a8166df)
@@ -70,7 +72,7 @@ end FitTwists
 
 end New.Data
 ```
-<sub>`frag:0696a4d4` · L245–254 · uses [`PrimePadicIso`](../../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`HasSmallRatios`](11-HasSmallRatios.md#frag-877357c2), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`IsDenominatorBound`](09-IsDenominatorBound.md#frag-5a8166df)</sub>
+<sub>`frag:0696a4d4` · L245–254 · uses [`PrimePadicIso`](../../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`HasSmallRatios`](11-HasSmallRatios.md#frag-877357c2), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`IsDenominatorBound`](09-IsDenominatorBound.md#frag-5a8166df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

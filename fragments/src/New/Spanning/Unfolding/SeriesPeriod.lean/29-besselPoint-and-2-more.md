@@ -38,6 +38,8 @@ content_hash: 76feecd33812
 **Depends on:**
 - [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`signsY`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`exists_poincareAt_eq_poincareMap_comp`](28-exists_poincareAt_eq_poincareMap_comp.md#frag-9a48dd4d)
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
@@ -75,7 +77,7 @@ that represents the Bessel period of every source form `φ` is the Poincaré ser
 function. -/
 def besselPoint : GInf D.E (D.signsY 0) := D.exists_poincareAt_eq_poincareMap_comp.choose
 ```
-<sub>`frag:665c3aca` · L780–783 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`signsY`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d), [`exists_poincareAt_eq_poincareMap_comp`](28-exists_poincareAt_eq_poincareMap_comp.md#frag-9a48dd4d)</sub>
+<sub>`frag:665c3aca` · L780–783 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`signsY`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d), [`exists_poincareAt_eq_poincareMap_comp`](28-exists_poincareAt_eq_poincareMap_comp.md#frag-9a48dd4d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ by the Poincaré series. -/
 def besselForm : (WeylIndex (D.X 0) D.columnCount → ℂ) →ₗ[ℂ] ℂ :=
   D.exists_poincareAt_eq_poincareMap_comp.choose_spec.choose
 ```
-<sub>`frag:11ea7d35` · L786–789 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`X`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`columnCount`](../../../UpperBound/Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`exists_poincareAt_eq_poincareMap_comp`](28-exists_poincareAt_eq_poincareMap_comp.md#frag-9a48dd4d)</sub>
+<sub>`frag:11ea7d35` · L786–789 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`X`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`columnCount`](../../../UpperBound/Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`exists_poincareAt_eq_poincareMap_comp`](28-exists_poincareAt_eq_poincareMap_comp.md#frag-9a48dd4d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +126,7 @@ Poincaré series of the Bessel function. -/
 def poincare : D.SourceForm →ₗ[ℂ] D.principalForms (D.spaceY 0) :=
   D.poincareAt D.besselPoint D.besselForm
 ```
-<sub>`frag:20887008` · L792–796 · uses [`SourceForm`](../../../UpperBound/Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`poincareAt`](../../../UpperBound/Objects/PoincareMap.lean/14-poincareAt.md#frag-49b3d73b), [`besselPoint`](#frag-665c3aca), [`besselForm`](#frag-11ea7d35)</sub>
+<sub>`frag:20887008` · L792–796 · uses [`SourceForm`](../../../UpperBound/Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`poincareAt`](../../../UpperBound/Objects/PoincareMap.lean/14-poincareAt.md#frag-49b3d73b), [`besselPoint`](#frag-665c3aca), [`besselForm`](#frag-11ea7d35)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

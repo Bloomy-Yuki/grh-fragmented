@@ -115,7 +115,7 @@ TODO(agent): one line saying what this block is.
     rw [h_split]
     exact (P.self_dual v).2 hv_int _ (mul_mem (mul_mem P.element_mem P.skewUnit_inv_mem) hb)
 ```
-<sub>`frag:439e0c99` · L508–531 · uses [`skewPart`](../../../General/Measure/QuadricDisintegration.lean/04-skewPart-and-4-more.md#frag-68df0977)</sub>
+<sub>`frag:439e0c99` · L508–531 · uses [`IntegralPlace`](02-IntegralPlace.md#frag-6b7ab891), [`skewPart`](../../../General/Measure/QuadricDisintegration.lean/04-skewPart-and-4-more.md#frag-68df0977)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

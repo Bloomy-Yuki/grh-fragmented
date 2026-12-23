@@ -38,9 +38,11 @@ content_hash: c1bb772956da
 
 **Depends on:**
 - [`LevelForm.innerAt`](25-LevelForm.innerAt.md#frag-c09dbd4c)
+- [`LevelForm`, `placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467)
+- [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1)
+- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stdClassSum`](18-fockLetters-and-2-more.md#frag-c04c0024)
 - [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
-- [`placeAt`, `LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51)
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`stdLevelIndex`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -59,6 +61,7 @@ content_hash: c1bb772956da
 - [`classIntegral_eq_inv_smul_classSum`](../../Hecke/ClassSums.lean/21-classIntegral_eq_inv_smul_classSum.md#frag-f3b5dc0a) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`levelOf_le_stdLevel`](../../Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-5ee67208) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`map_classSum`](../../Hecke/ClassSums.lean/16-classSum_one_pos-and-2-more.md#frag-46f7c071) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`Space.weightRep`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 
 **Used by:**
 - [`LevelForm.conj_innerAt`](28-LevelForm.conj_innerAt.md#frag-ffc2798f)
@@ -92,7 +95,7 @@ lemma LevelForm.innerAt_eq_stdClassSum :
     innerAt σ φ φ' =
       σ⁻¹ (stdClassSum (levelOf S.placeAt H) fun g : Gf E n ↦ gramForm (σ ∘ φ g) (σ ∘ φ' g)) := by
 ```
-<sub>`frag:ed91c40c` · L578–586 · uses [`LevelForm.innerAt`](25-LevelForm.innerAt.md#frag-c09dbd4c), [`stdClassSum`](18-fockLetters-and-2-more.md#frag-c04c0024), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4)</sub>
+<sub>`frag:ed91c40c` · L578–586 · uses [`LevelForm.innerAt`](25-LevelForm.innerAt.md#frag-c09dbd4c), [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`stdClassSum`](18-fockLetters-and-2-more.md#frag-c04c0024), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +139,7 @@ TODO(agent): one line saying what this block is.
   rw [h_integral, classIntegral_eq_inv_smul_classSum h_left h_right levelOf_le_stdLevel]
   simp [f, Rat.smul_def, map_classSum]
 ```
-<sub>`frag:6348d7e1` · L588–611 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`LevelForm.innerAt`](25-LevelForm.innerAt.md#frag-c09dbd4c), [`stdLevelIndex`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`classIntegral`](../../Hecke/ClassSums.lean/04-classIntegral.md#frag-5ea8fbba), [`stdRatPoints`](../../Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8) +15 more</sub>
+<sub>`frag:6348d7e1` · L588–611 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`LevelForm.innerAt`](25-LevelForm.innerAt.md#frag-c09dbd4c), [`stdLevelIndex`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

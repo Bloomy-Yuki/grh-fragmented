@@ -110,6 +110,8 @@ content_hash: 3a261ea479b6
 - [commands](../TameInertia.lean/01-imports.md#frag-f03be8dd) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`valuation_smul_div_sub_one_lt_one`](../TameInertia.lean/02-valuation_smul_div_sub_one_lt_one.md#frag-2c037180) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`inertia_fixes_root_of_unit`](../TameInertia.lean/03-inertia_fixes_root_of_unit.md#frag-2d396de0) · `src/Lib/ClassField/Places/TameInertia.lean`
+- [`smul_root_eq_ratio_mul`](../TameInertia.lean/04-ne_zero_of_tame_root-and-1-more.md#frag-c052eac3) · `src/Lib/ClassField/Places/TameInertia.lean`
+- [`inertia_pow_smul_div`](../TameInertia.lean/05-inertia_pow_smul_div.md#frag-40cfdbff) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`IsLocalGalois.exists_valuation_pow_inertia_index`](../TameInertia.lean/06-IsLocalGalois.exists_valuation_pow_inertia_index.md#frag-764d5573) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`Cohomology.exists_inertia_smul_eq_of_orbit_subset`](../TameInertia.lean/07-Cohomology.exists_inertia_smul_eq_of_orbit_subset.md#frag-432d277b) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`IsLocalGalois.exists_inertia_smul_eq_of_pow_eq`](../TameInertia.lean/08-IsLocalGalois.exists_inertia_smul_eq_of_pow_eq.md#frag-41a12986) · `src/Lib/ClassField/Places/TameInertia.lean`

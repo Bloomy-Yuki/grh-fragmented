@@ -36,6 +36,8 @@ content_hash: 77c219ad4171
 **Source:** [`src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean` L768–775](../../../../../../src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean#L768-L775) · **File overview:** [ValuationAtNonSplitPrimes.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`ceilLogLifts`, `transferExponent`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-ac035ab5) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`t`, `n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -62,7 +64,7 @@ lemma mul_le_transferExponent {j : ℕ} (hj : j ≤ D.m) :
   calc j * (D.f * D.ceilLogLifts p * D.t) = D.ceilLogLifts p * D.f * (j * D.t) := by ring
     _ ≤ D.transferExponent p := Nat.mul_le_mul_left _ (h_rank.trans le_self_add)
 ```
-<sub>`frag:6113731c` · L768–775 · uses [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`ceilLogLifts`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-ac035ab5), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`transferExponent`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-d18d58d7), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610)</sub>
+<sub>`frag:6113731c` · L768–775 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`ceilLogLifts`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-ac035ab5), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`transferExponent`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-d18d58d7), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: 23a74153d880
 
 **Depends on:**
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`exists_isLiftWeight_isHCParam`](11-exists_isLiftWeight_isHCParam.md#frag-afa1694f)
 
 **Used by:**
@@ -75,7 +77,7 @@ TODO(agent): one line saying what this block is.
 /-- The column multiplicities of the weights along the half `z` of the last path. -/
 def lastPathColumns : D.Φ → ℕ → ℕ := (D.exists_isLiftWeight_isHCParam z).choose
 ```
-<sub>`frag:95648e61` · L430–431 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`exists_isLiftWeight_isHCParam`](11-exists_isLiftWeight_isHCParam.md#frag-afa1694f)</sub>
+<sub>`frag:95648e61` · L430–431 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`exists_isLiftWeight_isHCParam`](11-exists_isLiftWeight_isHCParam.md#frag-afa1694f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ TODO(agent): one line saying what this block is.
 /-- The exponents of the determinant in the weights along the half `z` of the last path. -/
 def lastPathDetExp : ℕ → D.Φ → ℤ := (D.exists_isLiftWeight_isHCParam z).choose_spec.choose
 ```
-<sub>`frag:890fe484` · L434–435 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`exists_isLiftWeight_isHCParam`](11-exists_isLiftWeight_isHCParam.md#frag-afa1694f)</sub>
+<sub>`frag:890fe484` · L434–435 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`exists_isLiftWeight_isHCParam`](11-exists_isLiftWeight_isHCParam.md#frag-afa1694f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

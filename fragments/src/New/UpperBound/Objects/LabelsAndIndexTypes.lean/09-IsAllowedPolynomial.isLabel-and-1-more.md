@@ -39,7 +39,9 @@ content_hash: 4b4b15b7ec33
 - [`IsAllowedPolynomial`](08-IsAllowedPolynomial.md#frag-2723834a)
 - [`IsLabel`](../../../../Lib/LocalGL/Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`isLiftSetting_descentPair`](../../../Congruences/GaloisRepresentations/AttachedRepresentations.lean/03-isLiftSetting_descentPair.md#frag-26b3ecce) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
+- [`hyperplaneSum_mul_e₀`](27-hyperplaneSum_mul_e0.md#frag-a471f752)
 <!-- /frag:links -->
 
 <a id="frag-3349c7f8"></a>

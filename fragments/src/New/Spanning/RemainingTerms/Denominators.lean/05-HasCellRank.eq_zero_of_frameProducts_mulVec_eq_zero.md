@@ -38,7 +38,9 @@ content_hash: 11f24b27ea38
 
 **Depends on:**
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
-- [`frameProducts`, `M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`, `frameProducts`, `M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`paddedLeading`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`det_paddedLeading`](../BorderedDeterminant.lean/20-det_paddedLeading.md#frag-2beb7c5c) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 
@@ -71,7 +73,7 @@ lemma HasCellRank.eq_zero_of_frameProducts_mulVec_eq_zero (hγ : S.HasCellRank j
   · simpa [paddedLeading, mulVec, dotProduct, ha] using h_below a ha
   · simpa [paddedLeading, mulVec, dotProduct, ha] using h_above a (not_lt.1 ha)
 ```
-<sub>`frag:ecc87a3b` · L109–123 · uses [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`paddedLeading`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c), [`det_paddedLeading`](../BorderedDeterminant.lean/20-det_paddedLeading.md#frag-2beb7c5c)</sub>
+<sub>`frag:ecc87a3b` · L109–123 · uses [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`paddedLeading`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c), [`det_paddedLeading`](../BorderedDeterminant.lean/20-det_paddedLeading.md#frag-2beb7c5c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

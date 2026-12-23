@@ -38,6 +38,8 @@ content_hash: 5d017c9a3477
 **Depends on:**
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`finite_natCast_mem`](../../../../Lib/Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-6cf6bcdc) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -86,7 +88,7 @@ content_hash: 5d017c9a3477
 - [`New.Selmer.denominatorLe_range_goodLift`](../../FitTwistsExist.lean/17-New.Selmer.denominatorLe_range_goodLift.md#frag-383eb90c) · `src/New/Congruences/FitTwistsExist.lean`
 - [`New.Selmer.denominatorLe_span_trivialLift`](../../FitTwistsExist.lean/18-New.Selmer.denominatorLe_span_trivialLift.md#frag-84caeac5) · `src/New/Congruences/FitTwistsExist.lean`
 - [`IsLatticeIn.exists_algHom`](../AttachedRepresentations.lean/10-IsLatticeIn.exists_algHom.md#frag-d526f53e) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`IsLatticeIn.eq_one`](../AttachedRepresentations.lean/11-IsLatticeIn.continuous-and-1-more.md#frag-b90ece02) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
+- [`IsLatticeIn.continuous`, `IsLatticeIn.eq_one`](../AttachedRepresentations.lean/11-IsLatticeIn.continuous-and-1-more.md#frag-f59b08f3) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`IsLatticeIn.trace_eq`](../AttachedRepresentations.lean/12-IsLatticeIn.trace_eq.md#frag-36eb900e) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`isTraceNondeg_transpose_inv`](../AttachedRepresentations.lean/15-isTraceNondeg_transpose_inv.md#frag-a7b6d76d) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`isFiniteTypeAt_and_hasJumpsAt_of_conjPlace`](../AttachedRepresentations.lean/17-isFiniteTypeAt_and_hasJumpsAt_of_conjPlace.md#frag-4c6134ec) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
@@ -128,9 +130,13 @@ content_hash: 5d017c9a3477
 - [`IsMainSummandLike.trace_lattice_conjGal`](../../Selmer/MainSummands.lean/04-IsMainSummandLike.trace_lattice_conjGal.md#frag-5278edbe) · `src/New/Congruences/Selmer/MainSummands.lean`
 - [`IsMainSummandLike.conjGal_inv_eq_smul_one`](../../Selmer/MainSummands.lean/05-IsMainSummandLike.conjGal_inv_eq_smul_one.md#frag-e1cb84f1) · `src/New/Congruences/Selmer/MainSummands.lean`
 - [`IsMainSummandLike.isUnit_of_eq_smul_one`](../../Selmer/MainSummands.lean/06-IsMainSummandLike.isUnit_of_eq_smul_one.md#frag-80f024f6) · `src/New/Congruences/Selmer/MainSummands.lean`
+- [`IsMainSummandLike.sum_finrank_crysCocyclesAt_le`](../../Selmer/MainSummands.lean/08-IsMainSummandLike.sum_finrank_crysCocyclesAt_le.md#frag-dbf84184) · `src/New/Congruences/Selmer/MainSummands.lean`
 - [`IsMainSummandLike.normLength_congruenceTerm_le`](../../Selmer/MainSummands.lean/09-IsMainSummandLike.normLength_congruenceTerm_le.md#frag-60633dcc) · `src/New/Congruences/Selmer/MainSummands.lean`
 - [`IsLatticeIn.normLength_addVal_det_sub_one`](../../Selmer/MainSummands.lean/10-IsLatticeIn.normLength_addVal_det_sub_one.md#frag-cf911d31) · `src/New/Congruences/Selmer/MainSummands.lean`
-- [`IsMainSummandLike.normLength_localTerm_le`](../../Selmer/MainSummands.lean/11-IsMainSummandLike.normLength_localTerm_le.md#frag-c3990776) · `src/New/Congruences/Selmer/MainSummands.lean`
+- [`IsMainSummandLike.normLength_localTerm_le`](../../Selmer/MainSummands.lean/11-IsMainSummandLike.normLength_localTerm_le.md#frag-433f2fd4) · `src/New/Congruences/Selmer/MainSummands.lean`
+- [`IsMainSummandLike.normLength_firstPrimeTerms_le`](../../Selmer/MainSummands.lean/12-IsMainSummandLike.normLength_firstPrimeTerms_le.md#frag-189c6bde) · `src/New/Congruences/Selmer/MainSummands.lean`
+- [`IsMainSummandLike.normLength_placeTerms_add_firstPrimeTerms_le`](../../Selmer/MainSummands.lean/13-IsMainSummandLike.normLength_placeTerms_add_firstPrimeTerms_.md#frag-36c89cd4) · `src/New/Congruences/Selmer/MainSummands.lean`
+- [`IsMainSummandLike.exists_mem_inertiaAbove_eq_smul_one_isUnit`](../../Selmer/MainSummands.lean/14-IsMainSummandLike.exists_mem_inertiaAbove_eq_smul_one_isUnit.md#frag-c8d035ce) · `src/New/Congruences/Selmer/MainSummands.lean`
 - [`SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe`](../../Selmer/TwistingTheorem.lean/07-SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe.md#frag-05bd067e) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 - [`invAvatar_pow`](../../Selmer/TwistingTheorem.lean/09-invAvatar_pow.md#frag-602d95e8) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 - [`tamePart_ne_one_of_invAvatar_ne_one`](../../Selmer/TwistingTheorem.lean/10-tamePart_ne_one_of_invAvatar_ne_one.md#frag-e6d13719) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
@@ -147,9 +153,6 @@ content_hash: 5d017c9a3477
 - [`IsMainSummandLike`](26-IsMainSummandLike.md#frag-ee094026)
 - [`IsConjSelfDualOfLevel.eq_one_of_mem_inertiaAbove`](../../LocalLoss/LocalLattices.lean/07-IsConjSelfDualOfLevel.eq_one_of_mem_inertiaAbove.md#frag-f03cf532) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
 - [`not_isChosen_of_notMem_badPlaces`](../../Selmer/LValueSystems.lean/02-not_isChosen_of_notMem_badPlaces.md#frag-86eb83d6) · `src/New/Congruences/Selmer/LValueSystems.lean`
-- [`IsMainSummandLike.normLength_firstPrimeTerms_le`](../../Selmer/MainSummands.lean/12-IsMainSummandLike.normLength_firstPrimeTerms_le.md#frag-189c6bde) · `src/New/Congruences/Selmer/MainSummands.lean`
-- [`IsMainSummandLike.normLength_placeTerms_add_firstPrimeTerms_le`](../../Selmer/MainSummands.lean/13-IsMainSummandLike.normLength_placeTerms_add_firstPrimeTerms_.md#frag-36c89cd4) · `src/New/Congruences/Selmer/MainSummands.lean`
-- [`IsMainSummandLike.exists_mem_inertiaAbove_eq_smul_one_isUnit`](../../Selmer/MainSummands.lean/14-IsMainSummandLike.exists_mem_inertiaAbove_eq_smul_one_isUnit.md#frag-c8d035ce) · `src/New/Congruences/Selmer/MainSummands.lean`
 - [`IsMainSummandLike.eventually_exists_selmerDatum`](../../Selmer/MainSummands.lean/15-IsMainSummandLike.eventually_exists_selmerDatum.md#frag-e26b9bf2) · `src/New/Congruences/Selmer/MainSummands.lean`
 - [`exists_selmerData_isTorsionLevel`](../../Selmer/TwistingTheorem.lean/11-exists_selmerData_isTorsionLevel.md#frag-41c1cbeb) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 - [`typeProjection_sub_starProjection_mem_of_isOrthogonalToFalseLifts`](../../FirstOrder/DenominatorBound.lean/28-typeProjection_sub_starProjection_mem_of_isOrthogonalToFalse.md#frag-e22840b6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
@@ -184,7 +187,7 @@ TODO(agent): one line saying what this block is.
 closure of E fixing E. -/
 abbrev AbsGal : Type := Gal(Ω/D.E)
 ```
-<sub>`frag:17e7a719` · L73–77 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292)</sub>
+<sub>`frag:17e7a719` · L73–77 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -207,7 +210,7 @@ TODO(agent): one line saying what this block is.
 def placesAboveM : Set (FinPlace D.E) :=
   {v : FinPlace D.E | ∃ i : Fin 2, ↑(D.levelPrime i) ∈ v.asIdeal}
 ```
-<sub>`frag:e8697966` · L80–82 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292)</sub>
+<sub>`frag:e8697966` · L80–82 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -231,7 +234,7 @@ the bad places. -/
 noncomputable def badPlaces : Finset (FinPlace D.E) :=
   (finite_natCast_mem (K := D.E) (ℓ * (D.M * D.N))).toFinset
 ```
-<sub>`frag:1ec77384` · L85–88 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`finite_natCast_mem`](../../../../Lib/Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-6cf6bcdc), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda)</sub>
+<sub>`frag:1ec77384` · L85–88 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`finite_natCast_mem`](../../../../Lib/Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-6cf6bcdc), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

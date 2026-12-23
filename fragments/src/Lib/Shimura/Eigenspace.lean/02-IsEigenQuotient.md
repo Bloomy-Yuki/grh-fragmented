@@ -41,6 +41,8 @@ content_hash: a91a9edf7472
 **Used by:**
 - [`exists_isEigenQuotient`](03-exists_isEigenQuotient.md#frag-4b5caf5a)
 - [`IsEigenQuotient.isCrystalline`](04-IsEigenQuotient.isCrystalline.md#frag-87d5cb62)
+- [`IsEigenQuotient.isKilledBy`](05-IsEigenQuotient.isKilledBy.md#frag-38a08194)
+- [`IsEigenQuotient.exists_sum_baseChange_eq_zero_of_jump_eq_zero`](06-IsEigenQuotient.exists_sum_baseChange_eq_zero_of_jump_eq_zer.md#frag-b021cbed)
 - [`New.Variety.Model.jumpsRelAt_of_isEigenQuotient`](09-New.Variety.Model.jumpsRelAt_of_isEigenQuotient.md#frag-66391d68)
 - [`New.Variety.Model.aeval_heckePoly_eq_zero_of_isEigenQuotient`](10-New.Variety.Model.aeval_heckePoly_eq_zero_of_isEigenQuotient.md#frag-6e1fadda)
 - [`New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient`](11-New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient.md#frag-6308ece5)

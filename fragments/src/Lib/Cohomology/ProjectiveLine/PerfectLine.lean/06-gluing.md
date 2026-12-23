@@ -39,6 +39,8 @@ content_hash: da0d4fd48b80
 - [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`tiltPointsSum`, `twoDiscs`](05-tiltPointsSum-and-1-more.md#frag-0263d9a5)
 - [`pointOrTorus`, `discToTorus`, `evalZero`](03-monoidAlg-and-4-more.md#frag-f01b0389)
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`freeAb.desc`](../../Etale/Basic.lean/50-freeAb.desc.md#frag-c739d075) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
@@ -76,7 +78,7 @@ abbrev gluing : freeAb (tiltPointsSum pointOrTorus ψ) ⟶ freeAb (twoDiscs ψ) 
         FreeAbelianGroup.of ⟨⟨false⟩, ⟨ψ.map (evalZero (pointOrTorus { down := false })) ≫ t.1⟩⟩)
     (by bound)
 ```
-<sub>`frag:bb541792` · L117–127 · uses [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`tiltPointsSum`](05-tiltPointsSum-and-1-more.md#frag-0263d9a5), [`pointOrTorus`](03-monoidAlg-and-4-more.md#frag-f01b0389), [`twoDiscs`](05-tiltPointsSum-and-1-more.md#frag-b04fbd1d), [`freeAb.desc`](../../Etale/Basic.lean/50-freeAb.desc.md#frag-c739d075), [`discToTorus`](03-monoidAlg-and-4-more.md#frag-20c61ac6), [`evalZero`](03-monoidAlg-and-4-more.md#frag-ebdc1ecd)</sub>
+<sub>`frag:bb541792` · L117–127 · uses [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`tiltPointsSum`](05-tiltPointsSum-and-1-more.md#frag-0263d9a5), [`pointOrTorus`](03-monoidAlg-and-4-more.md#frag-f01b0389), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`twoDiscs`](05-tiltPointsSum-and-1-more.md#frag-b04fbd1d), [`freeAb.desc`](../../Etale/Basic.lean/50-freeAb.desc.md#frag-c739d075), [`discToTorus`](03-monoidAlg-and-4-more.md#frag-20c61ac6) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

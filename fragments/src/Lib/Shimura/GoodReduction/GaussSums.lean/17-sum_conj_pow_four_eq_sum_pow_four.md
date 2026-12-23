@@ -131,7 +131,7 @@ TODO(agent): one line saying what this block is.
   exact Finset.sum_bijective (fun p ↦ M • p) (Finite.surjective_iff_bijective.mp M_surj)
     (by simp) (by simp)
 ```
-<sub>`frag:f2691791` · L300–332 · uses [`MulKernel`](07-multiplier-and-3-more.md#frag-6a4caa9c)</sub>
+<sub>`frag:f2691791` · L300–332 · uses [`MulKernel`](07-multiplier-and-3-more.md#frag-6a4caa9c), [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

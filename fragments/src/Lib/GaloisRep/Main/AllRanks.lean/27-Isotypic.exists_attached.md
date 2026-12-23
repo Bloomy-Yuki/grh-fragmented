@@ -38,13 +38,18 @@ content_hash: eb25b0c2d7e0
 **Depends on:**
 - [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`Space.IsStd`](../../../Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0) · `src/Lib/Weil/Construction/ThetaJets.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`Space.forms`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`Weight`](../Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
+- [`Isotypic`](16-localGroupAlgebra-and-2-more.md#frag-9964b080)
 - [`_root_.New.GalRep`](../LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`Attached`](../AttachedRepresentations.lean/02-Attached.md#frag-75db6800) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 - [`Isotypic.heckePolyAt`](18-Isotypic.heckeEigenvalues-and-2-more.md#frag-5fd70c1c)
 - [`New.GaloisRep.sphericalCompat_std`](12-New.GaloisRep.sphericalCompat_std.md#frag-f5c011d5)
 - [`Space.IsStd.eq_stdSpace`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/05-Space.IsStd.eq_stdSpace.md#frag-abcc5687) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`Isotypic.isEigenform`](23-Isotypic.isEigenform.md#frag-7b87905c)
+- [`SphericalCompat.exists_attached`](../AttachedRepresentations.lean/07-SphericalCompat.exists_attached.md#frag-8657f76c) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 
 **Used by:**
 - [`Isotypic.attached_galRep`](28-Isotypic.attached_galRep.md#frag-b51a1bc7)
@@ -70,7 +75,7 @@ lemma Isotypic.exists_attached [Algebra E Ω] [Nonempty n] [V.IsStd] [WeilData E
   exact (sphericalCompat_std Classical.ofNonempty).exists_attached
     (by simpa only [← Space.IsStd.eq_stdSpace V] using f.prop) (isEigenform hf hf_ne)
 ```
-<sub>`frag:1e9bef50` · L827–836 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`Space.IsStd`](../../../Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`_root_.New.GalRep`](../LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`Attached`](../AttachedRepresentations.lean/02-Attached.md#frag-75db6800), [`Isotypic.heckePolyAt`](18-Isotypic.heckeEigenvalues-and-2-more.md#frag-5fd70c1c), [`New.GaloisRep.sphericalCompat_std`](12-New.GaloisRep.sphericalCompat_std.md#frag-f5c011d5), [`Space.IsStd.eq_stdSpace`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/05-Space.IsStd.eq_stdSpace.md#frag-abcc5687) +1 more</sub>
+<sub>`frag:1e9bef50` · L827–836 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`Space.IsStd`](../../../Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space.forms`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`Weight`](../Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`Isotypic`](16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`_root_.New.GalRep`](../LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

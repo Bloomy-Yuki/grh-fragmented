@@ -37,12 +37,14 @@ content_hash: 5d75a5885225
 
 **Depends on:**
 - [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658) · `src/New/Spanning/Frames/Levels.lean`
 - [`floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`Gauge.positionsOfSize`](../Correlations.lean/08-Gauge.positionsOfSize.md#frag-a700db50) · `src/New/Spanning/Frames/Correlations.lean`
 - [`closeBelow`](../Depth.lean/21-closeBelow.md#frag-c5fec44b) · `src/New/Spanning/Frames/Depth.lean`
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`CongrBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b) · `src/New/Spanning/Frames/Lengths.lean`
 - [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`exists_floorGroup_mul_unipotentBelow`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/12-exists_floorGroup_mul_unipotentBelow.md#frag-578371dd) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
@@ -81,7 +83,7 @@ lemma Gauge.exists_centre_of_isNear (Γ : Gauge F) (a : Fin 𝔰.ϱ) {g y n₀ �
         CongrBelow a (((t * n₀ * (t * n)⁻¹).val.val - 1) *ᵥ Pi.single (eStar a) 1) v ∧
         F.levelUnit⁻¹.val • v ∈ Γ.vecsOfSize 17 := by
 ```
-<sub>`frag:24a69f1d` · L446–460 · uses [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658), [`floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9), [`Gauge.positionsOfSize`](../Correlations.lean/08-Gauge.positionsOfSize.md#frag-a700db50), [`closeBelow`](../Depth.lean/21-closeBelow.md#frag-c5fec44b), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`CongrBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b) +1 more</sub>
+<sub>`frag:24a69f1d` · L446–460 · uses [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658), [`floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9), [`Gauge.positionsOfSize`](../Correlations.lean/08-Gauge.positionsOfSize.md#frag-a700db50) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +133,7 @@ TODO(agent): one line saying what this block is.
     simpa [mul_assoc] using hy₀
   simpa [mul_assoc] using Γ.exists_lift_of_mem_closeBelow a h_box h_start h_move h_close
 ```
-<sub>`frag:4479ffd5` · L462–491 · uses [`exists_floorGroup_mul_unipotentBelow`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/12-exists_floorGroup_mul_unipotentBelow.md#frag-578371dd), [`partialUnitriangularGroup_anti`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-e4eda5e6), [`unipotentBelow_le_partialUnitriangularGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-c17b8b79), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9), [`exists_floorGroup_mul_floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/11-exists_floorGroup_mul_floorUnipotent.md#frag-bf3edb41), [`conj_mem_floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/24-conj_mem_floorUnipotent.md#frag-c9975780), [`conj_mem_unipotentBelow`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/23-conj_mem_unipotentBelow.md#frag-724dd6a5) +3 more</sub>
+<sub>`frag:4479ffd5` · L462–491 · uses [`exists_floorGroup_mul_unipotentBelow`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/12-exists_floorGroup_mul_unipotentBelow.md#frag-578371dd), [`partialUnitriangularGroup_anti`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-e4eda5e6), [`unipotentBelow_le_partialUnitriangularGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-c17b8b79), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9), [`exists_floorGroup_mul_floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/11-exists_floorGroup_mul_floorUnipotent.md#frag-bf3edb41) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

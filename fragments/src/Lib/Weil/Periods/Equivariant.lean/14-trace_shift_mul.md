@@ -38,6 +38,8 @@ content_hash: a2b1d882c9b6
 **Depends on:**
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`shift`](../Grading.lean/24-shift.md#frag-eafc9104) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`degreePart`](08-degreePart.md#frag-da80e5c7)
 - [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
 - [`degreePart_apply`](09-degreePart_apply.md#frag-70acedd3)
@@ -68,7 +70,7 @@ lemma trace_shift_mul (A : Matrix ι ι (𝔸 E)) :
   by_cases hab : Y.gradeOf b = Y.gradeOf a + 2 <;>
     simp [degreePart_apply, hab, Y.shift_apply_eq_zero]
 ```
-<sub>`frag:846d46a1` · L205–215 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`shift`](../Grading.lean/24-shift.md#frag-eafc9104), [`degreePart`](08-degreePart.md#frag-da80e5c7), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`degreePart_apply`](09-degreePart_apply.md#frag-70acedd3), [`shift_apply_eq_zero`](13-shift_apply_eq_zero.md#frag-b44978df)</sub>
+<sub>`frag:846d46a1` · L205–215 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`shift`](../Grading.lean/24-shift.md#frag-eafc9104), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`degreePart`](08-degreePart.md#frag-da80e5c7), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`degreePart_apply`](09-degreePart_apply.md#frag-70acedd3), [`shift_apply_eq_zero`](13-shift_apply_eq_zero.md#frag-b44978df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

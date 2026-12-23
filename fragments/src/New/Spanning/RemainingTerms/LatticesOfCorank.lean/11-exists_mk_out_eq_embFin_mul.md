@@ -38,12 +38,15 @@ content_hash: b7b80f6d618e
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`LatticeStabilizerCoset`](08-LatticeStabilizerCoset.md#frag-8995ea2c)
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Classes`, `latticeStabilizer`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`embFin`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`inclHFin`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`principalLevel`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -75,7 +78,7 @@ lemma exists_mk_out_eq_embFin_mul [S.IsAdmissible] (u : Gf E 𝔰.κ) (φ : S.La
       (y : S.LatticeStabilizerCoset) = φ ∧
       (⟦u * φ.out⟧ : S.Classes).out = (stdSpace E 𝔰.κ).embFin η * u * y := by
 ```
-<sub>`frag:dadcd600` · L260–271 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`LatticeStabilizerCoset`](08-LatticeStabilizerCoset.md#frag-8995ea2c), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102)</sub>
+<sub>`frag:dadcd600` · L260–271 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`LatticeStabilizerCoset`](08-LatticeStabilizerCoset.md#frag-8995ea2c), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +106,7 @@ TODO(agent): one line saying what this block is.
   refine ⟨η, φ.out * ⟨g, S.isLevel_sourceLevel.le hg⟩, ?_, h_out.trans (by simp [mul_assoc])⟩
   exact (QuotientGroup.mk_mul_of_mem φ.out hg_stab).trans φ.out_eq
 ```
-<sub>`frag:de751123` · L273–280 · uses [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`inclHFin`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`principalLevel`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`latticeStabilizer`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`principalLevel_eq_unitaryLevel`](../../Unfolding/BesselLevelStructure.lean/36-principalLevel_eq_unitaryLevel.md#frag-b022bc32)</sub>
+<sub>`frag:de751123` · L273–280 · uses [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`inclHFin`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`principalLevel`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

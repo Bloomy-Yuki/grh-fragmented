@@ -37,6 +37,8 @@ content_hash: 26dc2028cfc1
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`X`, `Y`, `ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610) · `src/New/UpperBound/Objects/Weights.lean`
@@ -84,7 +86,7 @@ lemma integrable_unfoldStage_mul (ϑ : D.TameChar)
   exact (integral_unfoldStageOn ϑ t φ ξ y k hk Y z.2.toIsAutomorphic
     (isRapid_conjFormY (lt_m_of_le hk) z)).1
 ```
-<sub>`frag:39be2bd8` · L297–312 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`signsY`](../../Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d) +11 more</sub>
+<sub>`frag:39be2bd8` · L297–312 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

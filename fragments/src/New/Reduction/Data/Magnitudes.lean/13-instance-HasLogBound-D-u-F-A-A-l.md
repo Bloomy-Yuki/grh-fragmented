@@ -37,6 +37,8 @@ Powers multiply exponents: a bound of exponent $l$ for $F$ gives one of exponent
 
 **Depends on:**
 - [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`hasLogLower_iff`, `hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-70e84684)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -63,7 +65,7 @@ instance : HasLogBound D u (F ^ A) (A * l) := by
     rw [exp_nat_mul, abs_pow]
     exact pow_le_pow_left₀ (abs_nonneg F) (D.hasLogUpper_iff.1 inferInstance) A
 ```
-<sub>`frag:ed627651` · L268–278 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`hasLogLower_iff`](08-hasLogUpper_iff-and-2-more.md#frag-70e84684), [`hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-2425df5c)</sub>
+<sub>`frag:ed627651` · L268–278 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`hasLogLower_iff`](08-hasLogUpper_iff-and-2-more.md#frag-70e84684), [`hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-2425df5c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

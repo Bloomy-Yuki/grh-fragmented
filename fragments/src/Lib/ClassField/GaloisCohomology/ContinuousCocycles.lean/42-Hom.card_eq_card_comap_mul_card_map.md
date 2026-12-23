@@ -37,12 +37,15 @@ content_hash: 8a87fdf905fc
 **Source:** [`src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean` L772–802](../../../../../../src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean#L772-L802) · **File overview:** [ContinuousCocycles.lean](README.md)
 
 **Depends on:**
+- [`Hom`](30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-67267190)
+- [`New.DiscreteModule`](28-New.DiscreteModule.md#frag-67c35618)
 - [`Z1`](03-Z1.md#frag-57b184f5)
 - [`Hom.mapZ1`](38-Hom.mapZ1.md#frag-6976854a)
 - [`mem_Z1_of_injective_of_comp_mem_Z1`](41-mem_Z1_of_injective_of_comp_mem_Z1.md#frag-1ece8a28)
 - [`card_eq_mul_of_exact`](39-card_eq_mul_of_exact.md#frag-cadc4e60)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`card_mul_card_le_of_le_pairingAnnihilator`](../../LocalDuality/DualityInequality.lean/06-card_mul_card_le_of_le_pairingAnnihilator.md#frag-ad1bed37) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 <!-- /frag:links -->
 
 <a id="frag-8f751423"></a>
@@ -61,7 +64,7 @@ lemma Hom.card_eq_card_comap_mul_card_map (hι : Injective ι) (h_exact : Exact 
     (W : AddSubgroup (New.Z1 N.ρ)) :
     Nat.card W = Nat.card (comap ι.mapZ1 W) * Nat.card (map π.mapZ1 W) := by
 ```
-<sub>`frag:8f751423` · L772–777 · uses [`Z1`](03-Z1.md#frag-57b184f5), [`Hom.mapZ1`](38-Hom.mapZ1.md#frag-6976854a)</sub>
+<sub>`frag:8f751423` · L772–777 · uses [`Hom`](30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-67267190), [`New.DiscreteModule`](28-New.DiscreteModule.md#frag-67c35618), [`Z1`](03-Z1.md#frag-57b184f5), [`Hom.mapZ1`](38-Hom.mapZ1.md#frag-6976854a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +108,7 @@ end CocycleCounts
 
 end
 ```
-<sub>`frag:e3193981` · L779–802 · uses [`Hom.mapZ1`](38-Hom.mapZ1.md#frag-6976854a), [`Z1`](03-Z1.md#frag-57b184f5), [`mem_Z1_of_injective_of_comp_mem_Z1`](41-mem_Z1_of_injective_of_comp_mem_Z1.md#frag-1ece8a28), [`card_eq_mul_of_exact`](39-card_eq_mul_of_exact.md#frag-cadc4e60)</sub>
+<sub>`frag:e3193981` · L779–802 · uses [`Hom.mapZ1`](38-Hom.mapZ1.md#frag-6976854a), [`Hom`](30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-67267190), [`New.DiscreteModule`](28-New.DiscreteModule.md#frag-67c35618), [`Z1`](03-Z1.md#frag-57b184f5), [`mem_Z1_of_injective_of_comp_mem_Z1`](41-mem_Z1_of_injective_of_comp_mem_Z1.md#frag-1ece8a28), [`card_eq_mul_of_exact`](39-card_eq_mul_of_exact.md#frag-cadc4e60)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

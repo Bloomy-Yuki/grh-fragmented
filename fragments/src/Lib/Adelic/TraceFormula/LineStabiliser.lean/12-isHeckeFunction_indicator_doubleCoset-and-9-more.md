@@ -57,12 +57,12 @@ content_hash: d0597d0a4c53
 
 **Depends on:**
 - [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsHeckeFunction`](../../Hecke/Basic.lean/13-HasFiniteCosets-and-1-more.md#frag-a4b8d268) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`lineStabilizer`, `lineElement`, `hyperplaneStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78)
 - [`isHeckeFunction_doubleCoset`](../../Hecke/Basic.lean/15-isHeckeFunction_doubleCoset.md#frag-bd2a1df9) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`isOpen_lineStabilizer`](10-lineStabilizer_le_localIntGL-and-1-more.md#frag-3652b798)
 - [`uniformizer`](../../Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`mem_intGL`](../../../General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
@@ -103,7 +103,7 @@ lemma isHeckeFunction_indicator_doubleCoset (t : GL n (LocField w)) :
       (lineStabilizer w i)).indicator (1 : GL n (LocField w) → ℂ)) :=
   isHeckeFunction_doubleCoset (isOpen_lineStabilizer w i) t
 ```
-<sub>`frag:b081c7c2` · L196–201 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`IsHeckeFunction`](../../Hecke/Basic.lean/13-HasFiniteCosets-and-1-more.md#frag-a4b8d268), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`isHeckeFunction_doubleCoset`](../../Hecke/Basic.lean/15-isHeckeFunction_doubleCoset.md#frag-bd2a1df9), [`isOpen_lineStabilizer`](10-lineStabilizer_le_localIntGL-and-1-more.md#frag-3652b798)</sub>
+<sub>`frag:b081c7c2` · L196–201 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsHeckeFunction`](../../Hecke/Basic.lean/13-HasFiniteCosets-and-1-more.md#frag-a4b8d268), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`isHeckeFunction_doubleCoset`](../../Hecke/Basic.lean/15-isHeckeFunction_doubleCoset.md#frag-bd2a1df9), [`isOpen_lineStabilizer`](10-lineStabilizer_le_localIntGL-and-1-more.md#frag-3652b798)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +126,7 @@ lemma coe_lineElement :
     (lineElement w i).val = diagonal fun j : n ↦ if j = i then (uniformizer w).val else 1 := by
   simp [lineElement, apply_ite Units.val]
 ```
-<sub>`frag:4cec302f` · L204–206 · uses [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5), [`uniformizer`](../../Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635)</sub>
+<sub>`frag:4cec302f` · L204–206 · uses [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`uniformizer`](../../Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -149,7 +149,7 @@ lemma coe_lineElement_inv :
     (lineElement w i)⁻¹.val = diagonal fun j : n ↦ if j = i then (uniformizer w).val⁻¹ else 1 := by
   simp [lineElement, ← map_inv, apply_ite Units.val, apply_ite Inv.inv]
 ```
-<sub>`frag:6d3c3cbf` · L209–211 · uses [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5), [`uniformizer`](../../Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635)</sub>
+<sub>`frag:6d3c3cbf` · L209–211 · uses [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`uniformizer`](../../Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -195,7 +195,7 @@ TODO(agent): one line saying what this block is.
 lemma reduceGL_mul (k l : localIntGL n w) :
     reduceGL (k * l : localIntGL n w) = reduceGL k * reduceGL l := reduceGL.map_mul k l
 ```
-<sub>`frag:67eb90f3` · L220–221 · uses [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f)</sub>
+<sub>`frag:67eb90f3` · L220–221 · uses [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -217,7 +217,7 @@ TODO(agent): one line saying what this block is.
 lemma reduceGL_inv (k : localIntGL n w) : reduceGL (k⁻¹ : localIntGL n w) = (reduceGL k)⁻¹ :=
   reduceGL.map_inv k
 ```
-<sub>`frag:66fea992` · L224–225 · uses [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f)</sub>
+<sub>`frag:66fea992` · L224–225 · uses [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -244,7 +244,7 @@ lemma coe_reduceGL (k : localIntGL n w) :
   -- The entries of `reduceGL k` are by definition the residues of the integral entries of `k`.
   exact (residueOrZero_coe ⟨k.1 a b, v_le_one_of_mem_localIntGL k.2 a b⟩).symm
 ```
-<sub>`frag:6c348bf5` · L228–234 · uses [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`residueOrZero`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0), [`residueOrZero_coe`](../../../Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-a0ed9592), [`v_le_one_of_mem_localIntGL`](#frag-f8da4287)</sub>
+<sub>`frag:6c348bf5` · L228–234 · uses [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`residueOrZero`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0), [`residueOrZero_coe`](../../../Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-a0ed9592), [`v_le_one_of_mem_localIntGL`](#frag-f8da4287)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -269,7 +269,7 @@ lemma reduceGL_apply_eq_zero_iff {a b : n} : (reduceGL k).1 a b = 0 ↔ v (k.1 a
   rw [coe_reduceGL, Matrix.map_apply, residueOrZero_eq_zero,
     (v_le_one_of_mem_localIntGL k.2 a b).lt_iff_ne]
 ```
-<sub>`frag:17319405` · L237–241 · uses [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`coe_reduceGL`](#frag-6c348bf5), [`residueOrZero_eq_zero`](../../../Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-81388f58), [`v_le_one_of_mem_localIntGL`](#frag-f8da4287)</sub>
+<sub>`frag:17319405` · L237–241 · uses [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`coe_reduceGL`](#frag-6c348bf5), [`residueOrZero_eq_zero`](../../../Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-81388f58), [`v_le_one_of_mem_localIntGL`](#frag-f8da4287)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -293,7 +293,7 @@ block upper triangular for `(· ≠ i)`. -/
 lemma coe_mem_lineStabilizer : k.1 ∈ lineStabilizer w i ↔ reduceGL k ∈ parabolic (· ≠ i) :=
   Subgroup.mem_map_iff_mem (localIntGL n w).subtype_injective
 ```
-<sub>`frag:ab946316` · L244–247 · uses [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9)</sub>
+<sub>`frag:ab946316` · L244–247 · uses [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -318,7 +318,7 @@ lemma coe_mem_hyperplaneStabilizer :
     k.1 ∈ hyperplaneStabilizer w i ↔ reduceGL k ∈ parabolic (· = i) :=
   Subgroup.mem_map_iff_mem (localIntGL n w).subtype_injective
 ```
-<sub>`frag:d60b185a` · L250–254 · uses [`hyperplaneStabilizer`](09-lineStabilizer-and-2-more.md#frag-69e64e88), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9)</sub>
+<sub>`frag:d60b185a` · L250–254 · uses [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`hyperplaneStabilizer`](09-lineStabilizer-and-2-more.md#frag-69e64e88), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

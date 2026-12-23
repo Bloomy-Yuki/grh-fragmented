@@ -54,6 +54,7 @@ content_hash: a41e58b6fd49
 - [`New.integral_gaussian_mul_stdAddChar`](16-New.integral_gaussian_mul_stdAddChar.md#frag-b81ba357)
 - [`New.SiegelWeil.siegel_weil_fourierCoeff`](11-New.SiegelWeil.siegel_weil_fourierCoeff.md#frag-9fe9f893)
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`New.star_adeleMatrix_mulVec_dotProduct`](09-New.star_adeleMatrix_mulVec_dotProduct.md#frag-bd33c89c)
 - [`New.integral_fourierChar_mul_gaussian_pow`](15-New.integral_fourierChar_mul_gaussian_pow.md#frag-8c25b013)
 - [`New.classSum_eq_mul_integral`](17-New.classSum_eq_mul_integral.md#frag-0d97a3a9)
@@ -194,7 +195,7 @@ TODO(agent): one line saying what this block is.
 
 end OneVector
 ```
-<sub>`frag:494ffd36` · L712–783 · uses [`IsSchwartzBruhat`](../../../Weil/MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`hyperbolicSpace`](../../../Weil/MixedModel/IsotropicSplitting.lean/03-hyperbolicSpace.md#frag-6295ae0f), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`mixedValue`](../../Formula/LagrangianZeroTerms.lean/06-mixedValue-and-1-more.md#frag-ed9c390e), [`New.hyperbolicSplitting`](../../../Weil/MixedModel/AdaptedSplitting.lean/03-New.hyperbolicSplitting.md#frag-4d9545e2) +13 more</sub>
+<sub>`frag:494ffd36` · L712–783 · uses [`IsSchwartzBruhat`](../../../Weil/MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`hyperbolicSpace`](../../../Weil/MixedModel/IsotropicSplitting.lean/03-hyperbolicSpace.md#frag-6295ae0f), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`mixedValue`](../../Formula/LagrangianZeroTerms.lean/06-mixedValue-and-1-more.md#frag-ed9c390e), [`New.hyperbolicSplitting`](../../../Weil/MixedModel/AdaptedSplitting.lean/03-New.hyperbolicSplitting.md#frag-4d9545e2) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

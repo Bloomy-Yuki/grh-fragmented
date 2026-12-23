@@ -38,6 +38,7 @@ content_hash: 9604dcc22095
 
 **Depends on:**
 - [`Λ`, `twistedTranslate`, `θ`, `multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`quadGen`](../Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb) · `src/Lib/CM/Sigma/Basic.lean`
 - [`isAppellHumbert_hermitianForm`](../Basic.lean/07-isAppellHumbert_hermitianForm.md#frag-d4800cc0) · `src/Lib/CM/Sigma/Basic.lean`
 - [`conj_mem_quadInt`, `CMLattice.quadGen_mem_quadInt`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-313466e9) · `src/Lib/General/NumberTheory/SUnitsAndClassNumber.lean`
@@ -67,7 +68,7 @@ theorem exists_int_twistedTranslate_theta_eq_neg_one_zpow {l : ℂ} (hl : l ∈ 
     ∃ n : ℤ, (n : ℝ) = ‖l‖ ^ 2 * √(d : ℝ) / (2 * C.area) ∧
       C.twistedTranslate 1 l C.θ = (-1 : ℂ) ^ n • C.θ := by
 ```
-<sub>`frag:737229b7` · L564–570 · uses [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`twistedTranslate`](../Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
+<sub>`frag:737229b7` · L564–570 · uses [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`twistedTranslate`](../Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +102,7 @@ TODO(agent): one line saying what this block is.
       _ = (-1 : ℂ) ^ n := by rw [hn, ofReal_intCast, mul_comm, exp_int_mul, exp_pi_mul_I]
   exact ⟨n, h_value, by rw [C.twistedTranslate_theta_of_mem hl, h_mult]⟩
 ```
-<sub>`frag:d80f3c92` · L572–585 · uses [`quadGen`](../Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`isAppellHumbert_hermitianForm`](../Basic.lean/07-isAppellHumbert_hermitianForm.md#frag-d4800cc0), [`conj_mem_quadInt`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-313466e9), [`CMLattice.quadGen_mem_quadInt`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-7b172497), [`riemannForm_hermitianForm`](../Basic.lean/06-sigmaSign_neg-and-5-more.md#frag-6ddcdb88), [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede), [`multiplier_eq_canonicalMultiplier`](30-multiplier_eq_canonicalMultiplier.md#frag-c23396ec), [`ThetaTori.canonicalMultiplier`](../../../Shimura/ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b) +1 more</sub>
+<sub>`frag:d80f3c92` · L572–585 · uses [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`quadGen`](../Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`isAppellHumbert_hermitianForm`](../Basic.lean/07-isAppellHumbert_hermitianForm.md#frag-d4800cc0), [`conj_mem_quadInt`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-313466e9), [`CMLattice.quadGen_mem_quadInt`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-7b172497), [`riemannForm_hermitianForm`](../Basic.lean/06-sigmaSign_neg-and-5-more.md#frag-6ddcdb88), [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede), [`multiplier_eq_canonicalMultiplier`](30-multiplier_eq_canonicalMultiplier.md#frag-c23396ec) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

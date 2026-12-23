@@ -38,6 +38,8 @@ content_hash: 41c8b884de85
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`HasAbsUpToNormPower`](../../Chain/Moduli.lean/07-HasAbsUpToNormPower.md#frag-e4c02c0c) · `src/New/Determinant/Chain/Moduli.lean`
 - [`turnRatio`](../Turns.lean/22-turnRatio.md#frag-9fca7f7c) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`gridLevelForms`](../PathData.lean/14-levelIndex-and-1-more.md#frag-d20fb086) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
@@ -113,7 +115,7 @@ lemma exists_lowerChain_integral_and_weylNormSq_le : ∃ c : D.MFoldTwist → �
           weylNormSq (σ ∘ (D.lowerChain .one (s • r φ)).val g) ≤
             exp (2 * D.x ^ 201 * D.b ^ 2) * B := by
 ```
-<sub>`frag:496907cf` · L702–726 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`HasAbsUpToNormPower`](../../Chain/Moduli.lean/07-HasAbsUpToNormPower.md#frag-e4c02c0c), [`turnRatio`](../Turns.lean/22-turnRatio.md#frag-9fca7f7c), [`gridLevelForms`](../PathData.lean/14-levelIndex-and-1-more.md#frag-d20fb086), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`GaugeLe`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-cb2d7021) +11 more</sub>
+<sub>`frag:496907cf` · L702–726 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`HasAbsUpToNormPower`](../../Chain/Moduli.lean/07-HasAbsUpToNormPower.md#frag-e4c02c0c), [`turnRatio`](../Turns.lean/22-turnRatio.md#frag-9fca7f7c), [`gridLevelForms`](../PathData.lean/14-levelIndex-and-1-more.md#frag-d20fb086), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -188,7 +190,7 @@ TODO(agent): one line saying what this block is.
   rw [mul_pow, sq_sqrt ((weylNormSq_nonneg _).trans (hB 1)), ← exp_nat_mul, Nat.cast_ofNat,
     ← mul_assoc]
 ```
-<sub>`frag:0f4792eb` · L728–782 · uses [`exists_dualPairing_eq_mul_lastPathPeriod`](25-exists_dualPairing_eq_mul_lastPathPeriod.md#frag-f53e87a6), [`exists_mul_lastPathPeriod_mem_embValRing`](08-exists_mul_lastPathPeriod_mem_embValRing.md#frag-28ad4160), [`dualHook`](15-dualHook.md#frag-dfdbc986), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`gridLevelForms`](../PathData.lean/14-levelIndex-and-1-more.md#frag-d20fb086), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) +22 more</sub>
+<sub>`frag:0f4792eb` · L728–782 · uses [`exists_dualPairing_eq_mul_lastPathPeriod`](25-exists_dualPairing_eq_mul_lastPathPeriod.md#frag-f53e87a6), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`exists_mul_lastPathPeriod_mem_embValRing`](08-exists_mul_lastPathPeriod_mem_embValRing.md#frag-28ad4160), [`dualHook`](15-dualHook.md#frag-dfdbc986), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`gridLevelForms`](../PathData.lean/14-levelIndex-and-1-more.md#frag-d20fb086), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +24 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

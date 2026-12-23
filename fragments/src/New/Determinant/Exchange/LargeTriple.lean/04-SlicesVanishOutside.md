@@ -36,7 +36,9 @@ content_hash: a1803ca6e2fb
 **Source:** [`src/New/Determinant/Exchange/LargeTriple.lean` L107–111](../../../../../../src/New/Determinant/Exchange/LargeTriple.lean#L107-L111) · **File overview:** [LargeTriple.lean](README.md)
 
 **Depends on:**
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsBaseAdapted`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
+- [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`New.Exchange.realSlice`](../../../../Lib/Weil/MixedModel/Slices.lean/11-New.Exchange.realSlice.md#frag-eb97021e) · `src/Lib/Weil/MixedModel/Slices.lean`
@@ -68,7 +70,7 @@ standard form with signs `t` is not represented by the signs `t'` at the infinit
 def SlicesVanishOutside [IsBaseAdapted D] (t' : b → ℤˣ) (v : PairFock E r t) : Prop :=
   ∀ x : Matrix a b (𝔸 E), realSlice D V x v ≠ 0 → RepresentedBy t' (xᴴ * stdForm E t * x)
 ```
-<sub>`frag:bccc7b39` · L107–111 · uses [`IsBaseAdapted`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`New.Exchange.realSlice`](../../../../Lib/Weil/MixedModel/Slices.lean/11-New.Exchange.realSlice.md#frag-eb97021e), [`RepresentedBy`](../../../../Lib/SiegelWeil/SingularForms/CentreCoefficients.lean/12-atRealPlace-and-1-more.md#frag-8402872e), [`stdForm`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a)</sub>
+<sub>`frag:bccc7b39` · L107–111 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsBaseAdapted`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`New.Exchange.realSlice`](../../../../Lib/Weil/MixedModel/Slices.lean/11-New.Exchange.realSlice.md#frag-eb97021e), [`RepresentedBy`](../../../../Lib/SiegelWeil/SingularForms/CentreCoefficients.lean/12-atRealPlace-and-1-more.md#frag-8402872e), [`stdForm`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

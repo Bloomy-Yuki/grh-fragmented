@@ -36,6 +36,8 @@ content_hash: fd592ab330b5
 **Source:** [`src/Lib/Cohomology/Hodge/Site.lean` L431–438](../../../../../../src/Lib/Cohomology/Hodge/Site.lean#L431-L438) · **File overview:** [Site.lean](README.md)
 
 **Depends on:**
+- [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HodgeTest.sqZeroExt`](10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f)
 - [`AllBijective`](../../Etale/Basic.lean/11-piAbFunctor-and-2-more.md#frag-492a3178) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
@@ -67,7 +69,7 @@ lemma EtaleChart.exists_univPoint :
           pointMap (Y := HodgeTest.sqZeroExt ⋙ reprBy a.coordRing) ⟨u⟩ c :=
   ⟨a.univPoint, a.leftInverse_fst_univPoint, a.bijective_pointMap_univPoint⟩
 ```
-<sub>`frag:cee4fc30` · L431–438 · uses [`HodgeTest.sqZeroExt`](10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`AllBijective`](../../Etale/Basic.lean/11-piAbFunctor-and-2-more.md#frag-492a3178), [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`EtaleChart.univPoint`](26-EtaleChart.univPoint.md#frag-1072e21e), [`EtaleChart.leftInverse_fst_univPoint`](27-EtaleChart.univPoint_comp_baseProj-and-2-more.md#frag-b88c528a), [`EtaleChart.bijective_pointMap_univPoint`](28-EtaleChart.bijective_pointMap_univPoint.md#frag-003ea3ae)</sub>
+<sub>`frag:cee4fc30` · L431–438 · uses [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HodgeTest.sqZeroExt`](10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`AllBijective`](../../Etale/Basic.lean/11-piAbFunctor-and-2-more.md#frag-492a3178), [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`EtaleChart.univPoint`](26-EtaleChart.univPoint.md#frag-1072e21e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

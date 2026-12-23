@@ -38,8 +38,12 @@ content_hash: 5c008cd31391
 
 **Depends on:**
 - [`PlaceData.IsCut`, `frameCorrelation`](../Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-e97cb293) · `src/New/Spanning/Frames/Densities.lean`
-- [`groupMeasure`, `partialGroupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f) · `src/New/Spanning/Frames/Levels.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
+- [`groupMeasure`, `partialGroupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f) · `src/New/Spanning/Frames/Levels.lean`
 - [`floorsConst`](../Depth.lean/13-floorsConst.md#frag-f2433de7) · `src/New/Spanning/Frames/Depth.lean`
 - [`weightedSquareSum`, `weightedSquareIntegral`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-961f3ef6) · `src/New/Spanning/Frames/Correlations.lean`
 - [`depthWeight`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-6b03706e) · `src/New/Spanning/Frames/Levels.lean`
@@ -49,8 +53,10 @@ content_hash: 5c008cd31391
 - [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d) · `src/New/Spanning/Frames/Correlations.lean`
 - [`Gauge.isPairingKernel_frameCorrelation_one`](../Densities.lean/17-Gauge.isPairingKernel_frameCorrelation_one.md#frag-e2128538) · `src/New/Spanning/Frames/Densities.lean`
 - [`Gauge.isPairingKernel_frameCorrelation`](../Densities.lean/16-Gauge.isPairingKernel_frameCorrelation.md#frag-d7e5a88b) · `src/New/Spanning/Frames/Densities.lean`
+- [`weightedSquareIntegral_le_weightedSquareIntegral_zero`](../OneFrame.lean/10-weightedSquareIntegral_le_weightedSquareIntegral_zero.md#frag-03bd0cba) · `src/New/Spanning/Frames/OneFrame.lean`
 - [`floorModulus`](../Levels.lean/07-floorModulus-and-2-more.md#frag-5c3d19c5) · `src/New/Spanning/Frames/Levels.lean`
 - [`Gauge.sq_lintegral_le_mul_lintegral`](02-Gauge.sq_lintegral_le_mul_lintegral.md#frag-b37ca88a)
+- [`fixesLeft_weightedSquareSum_and_eq_zero`](../OneFrame.lean/06-fixesLeft_weightedSquareSum_and_eq_zero.md#frag-1ac8b8b4) · `src/New/Spanning/Frames/OneFrame.lean`
 
 **Used by:**
 - [`Gauge.formMajorant_sq_le_of_floorMassLe`](09-Gauge.formMajorant_sq_le_of_floorMassLe.md#frag-969be84f)
@@ -83,7 +89,7 @@ theorem Gauge.sq_lintegral_le_weightedSquareProduct (hk : F.IsCut W) (hj : j ≤
         F.depthWeight j ((weylElem j p)⁻¹ * g) x)) :
     (∫⁻ g : T.G, f g ∂F.partialGroupMeasure 0 j) ^ 2 ≤ K * Γ.weightedSquareProduct j p q W x := by
 ```
-<sub>`frag:def55cd8` · L127–141 · uses [`PlaceData.IsCut`](../Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-e97cb293), [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`floorsConst`](../Depth.lean/13-floorsConst.md#frag-f2433de7), [`weightedSquareSum`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-961f3ef6), [`frameCorrelation`](../Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-644edf7a), [`depthWeight`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-6b03706e), [`weylRatio`](../Lengths.lean/03-weylRatio.md#frag-7fab4a02) +3 more</sub>
+<sub>`frag:def55cd8` · L127–141 · uses [`PlaceData.IsCut`](../Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-e97cb293), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f), [`floorsConst`](../Depth.lean/13-floorsConst.md#frag-f2433de7) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +124,7 @@ TODO(agent): one line saying what this block is.
         grw [h_norm, weightedSquareProduct]
         exact le_of_eq (by ring)
 ```
-<sub>`frag:8cff5ade` · L143–157 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`frameCorrelation`](../Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-644edf7a), [`weylRatio`](../Lengths.lean/03-weylRatio.md#frag-7fab4a02), [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d), [`Gauge.isPairingKernel_frameCorrelation_one`](../Densities.lean/17-Gauge.isPairingKernel_frameCorrelation_one.md#frag-e2128538), [`Gauge.isPairingKernel_frameCorrelation`](../Densities.lean/16-Gauge.isPairingKernel_frameCorrelation.md#frag-d7e5a88b), [`weightedSquareIntegral`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-5537ad14), [`partialGroupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-cf4bff32) +4 more</sub>
+<sub>`frag:8cff5ade` · L143–157 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameCorrelation`](../Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-644edf7a), [`weylRatio`](../Lengths.lean/03-weylRatio.md#frag-7fab4a02), [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Gauge.isPairingKernel_frameCorrelation_one`](../Densities.lean/17-Gauge.isPairingKernel_frameCorrelation_one.md#frag-e2128538) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

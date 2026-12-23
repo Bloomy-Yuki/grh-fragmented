@@ -36,8 +36,10 @@ content_hash: e07cb7da10c3
 **Source:** [`src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean` L475–493](../../../../../../src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean#L475-L493) · **File overview:** [AppellHumbertData.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)
 - [`mem_thetaSpace_iff`, `differentiable_of_mem_thetaSpace`, `IsAppellHumbert.sub_eq_riemannForm`, `apply_add_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-4a32871b)
 - [`differentiable_thetaShift`, `thetaShift_apply_apply`](12-differentiable_thetaShift-and-4-more.md#frag-93cfac1d)
+- [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806)
 - [`RealComplexForm.riemannPhase`](07-RealComplexForm.riemannForm-and-1-more.md#frag-88c21fe8)
 - [`coe_fourierChar_eq_exp`](03-coe_fourierChar_eq_exp.md#frag-c64fc033)
 
@@ -46,6 +48,8 @@ content_hash: e07cb7da10c3
 - [`theta_mem`](../../../CM/Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-9c34ae63) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`IsAppellHumbert.thetaShift_mem_of_mem_dualLattice`](29-IsAppellHumbert.thetaShift_mem_of_mem_dualLattice.md#frag-a2a0d6be)
 - [`New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zero`](../DimensionFormula.lean/26-New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zer.md#frag-1671cd88) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`mul_shift_mem_sizes`](../../GoodReduction/TorsionSizes.lean/09-mul_shift_mem_sizes.md#frag-e14e6ef0) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`LatticeForm.HasShiftBound.of_isPosRiemann_sub`](../../GoodReduction/TorsionSizes.lean/19-LatticeForm.HasShiftBound.of_isPosRiemann_sub.md#frag-1798a74f) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 - [`thetaCoord_mem_thetaSpace_lagrangian`](../../ThetaModuli/PELThetaTori.lean/46-thetaCoord_mem_thetaSpace_lagrangian-and-1-more.md#frag-9c9e8f7c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`normBall_pow`](../../ThetaNormality/NormalGeneration.lean/17-normBall_pow.md#frag-a54f86c3) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 <!-- /frag:links -->
@@ -64,7 +68,7 @@ TODO(agent): one line saying what this block is.
 lemma IsAppellHumbert.thetaShift_mem (hf : f ∈ B.thetaSpace χ) (a : V) :
     B.thetaShift a f ∈ B.thetaSpace fun l : V ↦ χ l * B.riemannPhase l a := by
 ```
-<sub>`frag:e7f6d768` · L475–478</sub>
+<sub>`frag:e7f6d768` · L475–478 · uses [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +102,7 @@ TODO(agent): one line saying what this block is.
     apply_add_of_mem_thetaSpace hf hl (z + a), RealComplexForm.riemannPhase, coe_fourierChar_eq_exp]
   linear_combination (χ l * f (z + a)) * h_exp
 ```
-<sub>`frag:94b20bff` · L480–493 · uses [`mem_thetaSpace_iff`](16-mem_thetaSpace_iff-and-4-more.md#frag-4a32871b), [`differentiable_thetaShift`](12-differentiable_thetaShift-and-4-more.md#frag-93cfac1d), [`differentiable_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-afa3dce7), [`IsAppellHumbert.sub_eq_riemannForm`](16-mem_thetaSpace_iff-and-4-more.md#frag-75897da9), [`thetaShift_apply_apply`](12-differentiable_thetaShift-and-4-more.md#frag-dba9816a), [`apply_add_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-35667327), [`RealComplexForm.riemannPhase`](07-RealComplexForm.riemannForm-and-1-more.md#frag-88c21fe8), [`coe_fourierChar_eq_exp`](03-coe_fourierChar_eq_exp.md#frag-c64fc033)</sub>
+<sub>`frag:94b20bff` · L480–493 · uses [`mem_thetaSpace_iff`](16-mem_thetaSpace_iff-and-4-more.md#frag-4a32871b), [`differentiable_thetaShift`](12-differentiable_thetaShift-and-4-more.md#frag-93cfac1d), [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`differentiable_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-afa3dce7), [`IsAppellHumbert.sub_eq_riemannForm`](16-mem_thetaSpace_iff-and-4-more.md#frag-75897da9), [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806), [`thetaShift_apply_apply`](12-differentiable_thetaShift-and-4-more.md#frag-dba9816a), [`apply_add_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-35667327) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,7 +39,7 @@ content_hash: 3f95dff5628a
 **Depends on:**
 - [`freeAb`, `H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`projLineAlong`](24-projLinePow-and-3-more.md#frag-32d127c0)
-- [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`TestOver`, `ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`Gm`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/07-Gm.md#frag-62dcfe94) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
 - [`cocycle`](36-cocycle.md#frag-3f90edcb)
 - [`tateModule`](04-tateModule.md#frag-783af17f)
@@ -71,7 +71,7 @@ lemma map_etaClass_eq_zero_of_coboundary (b : freeAb Y ⟶ freeAb (projLineAlong
       (cocycle g).component f (b c (FreeAbelianGroup.of x)) + u d (Y.map f x)) :
     H.map (tateModule g) b 2 (etaClass g) = 0 := by
 ```
-<sub>`frag:00bd5423` · L896–902 · uses [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`projLineAlong`](24-projLinePow-and-3-more.md#frag-32d127c0), [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`Gm`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/07-Gm.md#frag-62dcfe94), [`cocycle`](36-cocycle.md#frag-3f90edcb), [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`tateModule`](04-tateModule.md#frag-783af17f), [`etaClass`](40-etaClass-and-1-more.md#frag-20ad7154)</sub>
+<sub>`frag:00bd5423` · L896–902 · uses [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`projLineAlong`](24-projLinePow-and-3-more.md#frag-32d127c0), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`Gm`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/07-Gm.md#frag-62dcfe94), [`cocycle`](36-cocycle.md#frag-3f90edcb), [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`tateModule`](04-tateModule.md#frag-783af17f) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +107,7 @@ TODO(agent): one line saying what this block is.
   rw [h_lift, H.map_comp]
   exact (congrArg (H.map (tateModule g) b' 2) h_middle).trans (map_zero _)
 ```
-<sub>`frag:6025b4db` · L904–919 · uses [`cocycle`](36-cocycle.md#frag-3f90edcb), [`extension`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/10-extension.md#frag-233ae1f8), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`freeAb.desc`](../../Etale/Basic.lean/50-freeAb.desc.md#frag-c739d075), [`freeAb.hom_ext`](../../Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e), [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`tateModule`](04-tateModule.md#frag-783af17f), [`etaClass`](40-etaClass-and-1-more.md#frag-20ad7154) +1 more</sub>
+<sub>`frag:6025b4db` · L904–919 · uses [`cocycle`](36-cocycle.md#frag-3f90edcb), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`extension`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/10-extension.md#frag-233ae1f8), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`freeAb.desc`](../../Etale/Basic.lean/50-freeAb.desc.md#frag-c739d075), [`freeAb.hom_ext`](../../Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e), [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`tateModule`](04-tateModule.md#frag-783af17f) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

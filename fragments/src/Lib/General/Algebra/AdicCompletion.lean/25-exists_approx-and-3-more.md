@@ -71,7 +71,7 @@ TODO(agent): one line saying what this block is.
 lemma exists_approx (n : ℕ) : ∃ y : R, (π : AdicCompletion (span {π}) R) ^ n ∣ x - y :=
   ⟨(evalₐ (span {π}) n x).out, by simp⟩
 ```
-<sub>`frag:9e81123d` · L405–407</sub>
+<sub>`frag:9e81123d` · L405–407 · uses [`PrincipalCompletion`](23-PrincipalCompletion.md#frag-0791b5da)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +122,7 @@ lemma eq_zero_of_forall_pow_dvd (h_dvd : ∀ n : ℕ, (π : AdicCompletion (span
     x = 0 :=
   ext_evalₐ fun n ↦ by simpa using (pow_dvd_iff_evalₐ_eq_zero x n).1 (h_dvd n)
 ```
-<sub>`frag:47252e8e` · L420–422 · uses [`pow_dvd_iff_evalₐ_eq_zero`](24-pow_dvd_iff_evala_eq_zero.md#frag-ddb28899)</sub>
+<sub>`frag:47252e8e` · L420–422 · uses [`PrincipalCompletion`](23-PrincipalCompletion.md#frag-0791b5da), [`pow_dvd_iff_evalₐ_eq_zero`](24-pow_dvd_iff_evala_eq_zero.md#frag-ddb28899)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

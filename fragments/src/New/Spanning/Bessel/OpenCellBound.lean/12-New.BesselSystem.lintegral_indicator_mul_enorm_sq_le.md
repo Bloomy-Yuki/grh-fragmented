@@ -47,6 +47,7 @@ content_hash: e1dfe60cb469
 - [`frameMatrix`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`norm_apply_le_l2_opNorm`](../../../../Lib/General/Analysis/GaussianIntegral.lean/02-l2_opNorm_single-and-2-more.md#frag-5e01aac4) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 - [`U.norm_inv`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/19-U.norm_inv.md#frag-325a1472) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
+- [`enorm_besselS_mul`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/31-enorm_besselS_mul.md#frag-aced7685) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
 - [`New.lintegral_mul_le_of_frameMatrix_le`](../SobolevBound.lean/03-New.lintegral_mul_le_of_frameMatrix_le.md#frag-07e418cc) · `src/New/Spanning/Bessel/SobolevBound.lean`
 
 **Used by:**
@@ -111,7 +112,7 @@ TODO(agent): one line saying what this block is.
     (measurable_one.indicator hA) h_invariant h_fibre h_frame (by bound),
     X.isCutPair.lintegral_sq_full_eq]
 ```
-<sub>`frag:908b9a8f` · L384–397 · uses [`IsBesselFunction`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/31-IsBesselFunction.md#frag-99a04f6a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`frameMatrix`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711), [`norm_apply_le_l2_opNorm`](../../../../Lib/General/Analysis/GaussianIntegral.lean/02-l2_opNorm_single-and-2-more.md#frag-5e01aac4), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`U.norm_inv`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/19-U.norm_inv.md#frag-325a1472), [`New.lintegral_mul_le_of_frameMatrix_le`](../SobolevBound.lean/03-New.lintegral_mul_le_of_frameMatrix_le.md#frag-07e418cc)</sub>
+<sub>`frag:908b9a8f` · L384–397 · uses [`IsBesselFunction`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/31-IsBesselFunction.md#frag-99a04f6a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`frameMatrix`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711), [`norm_apply_le_l2_opNorm`](../../../../Lib/General/Analysis/GaussianIntegral.lean/02-l2_opNorm_single-and-2-more.md#frag-5e01aac4), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`U.norm_inv`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/19-U.norm_inv.md#frag-325a1472), [`enorm_besselS_mul`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/31-enorm_besselS_mul.md#frag-aced7685), [`New.lintegral_mul_le_of_frameMatrix_le`](../SobolevBound.lean/03-New.lintegral_mul_le_of_frameMatrix_le.md#frag-07e418cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

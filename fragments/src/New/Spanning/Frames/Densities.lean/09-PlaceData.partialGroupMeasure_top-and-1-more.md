@@ -39,10 +39,12 @@ content_hash: 3dabd0bc6d16
 
 **Depends on:**
 - [`partialGroupMeasure`, `floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-cf4bff32) · `src/New/Spanning/Frames/Levels.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`isClosedEmbedding_unitary_coe`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/40-isClosedEmbedding_unitary_coe-and-1-more.md#frag-64d63d6c) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 
 **Used by:**
@@ -50,6 +52,7 @@ content_hash: 3dabd0bc6d16
 - [`identDistrib_unfoldedPairing`](../TopCorrelation.lean/29-identDistrib_unfoldedPairing.md#frag-9212965b) · `src/New/Spanning/Frames/TopCorrelation.lean`
 - [`floorForm_top_eq_integral_floorQuadric`](../TopFloor.lean/21-floorForm_top_eq_integral_floorQuadric.md#frag-93409f3e) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`Gauge.inner_besselOrbitalIntegral`](15-Gauge.inner_besselOrbitalIntegral.md#frag-39242b11)
+- [`IsCutBessel.continuous_normalizedCellIntegral`](../RealBandLimits.lean/03-IsCutBessel.continuous_normalizedCellIntegral.md#frag-663363c1) · `src/New/Spanning/Frames/RealBandLimits.lean`
 - [`eventually_scaledOrbitalIntegral_mul_eq_self`](../TopCorrelation.lean/21-eventually_scaledOrbitalIntegral_mul_eq_self.md#frag-0dfd080f) · `src/New/Spanning/Frames/TopCorrelation.lean`
 - [`exists_isCompact_scaledOrbitalIntegral_support`](../TopCorrelation.lean/22-exists_isCompact_scaledOrbitalIntegral_support.md#frag-6d36ccb5) · `src/New/Spanning/Frames/TopCorrelation.lean`
 - [`integrable_unfoldedPairing`](../TopCorrelation.lean/26-integrable_unfoldedPairing.md#frag-e975d27f) · `src/New/Spanning/Frames/TopCorrelation.lean`
@@ -71,7 +74,7 @@ theorem PlaceData.partialGroupMeasure_top :
     F.partialGroupMeasure 𝔰.ϱ 2 = F.measureH ∗ₘ F.floorMeasure 𝔰.ϱ := by
   simp [descConv]
 ```
-<sub>`frag:37ebfd3e` · L230–235 · uses [`partialGroupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-cf4bff32), [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357), [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999)</sub>
+<sub>`frag:37ebfd3e` · L230–235 · uses [`partialGroupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-cf4bff32), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357), [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +99,7 @@ lemma Gauge.isCompact_hasMatrixSize {j : ℕ} (Γ : Gauge F) :
     IsCompact {y : T.G | Γ.HasMatrixSize j (y : Matrix 𝔰.BesselIndex 𝔰.BesselIndex A)} :=
   isClosedEmbedding_unitary_coe.isCompact_preimage (Γ.isCompact_ofSize _).matrix
 ```
-<sub>`frag:751c43d9` · L238–242 · uses [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`isClosedEmbedding_unitary_coe`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/40-isClosedEmbedding_unitary_coe-and-1-more.md#frag-64d63d6c)</sub>
+<sub>`frag:751c43d9` · L238–242 · uses [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`isClosedEmbedding_unitary_coe`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/40-isClosedEmbedding_unitary_coe-and-1-more.md#frag-64d63d6c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

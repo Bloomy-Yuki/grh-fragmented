@@ -36,10 +36,11 @@ content_hash: f74c8b161602
 **Source:** [`src/Lib/ClassField/Global/CMSplittingCharacters.lean` L862–885](../../../../../../src/Lib/ClassField/Global/CMSplittingCharacters.lean#L862-L885) · **File overview:** [CMSplittingCharacters.lean](README.md)
 
 **Depends on:**
+- [`ClosurePlace`, `Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsPlaceOver`, `IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`conjPlace`](34-conjPlace.md#frag-76b9f220)
 - [`cmConj`](../../../GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-0c053a8a) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
-- [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`cmConj_algebraMap`](../../../GaloisRep/Main/SelmerModules.lean/06-cmConj_algebraMap.md#frag-1cb4aeeb) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`comap_apply_lt_one_iff`](../../Places/GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-e09b1d08) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`mem_star_place`](../../../Adelic/Adeles/Basic.lean/31-mem_star_place.md#frag-726c9f20) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -55,6 +56,7 @@ content_hash: f74c8b161602
 - [`IsRepOfType.exists_map_pow_eq_one_and_ellVal_det_le`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/09-IsRepOfType.exists_map_pow_eq_one_and_ellVal_det_le.md#frag-d164db01) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-40e05e59) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`idOrConjInv_mem_inertiaAbove`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/15-idOrConjInv_mem_inertiaAbove.md#frag-3063c59f) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
+- [`exists_mem_inertiaAbove_twist_eq`](../../../../New/Congruences/Selmer/GeneralTheorem.lean/09-exists_mem_inertiaAbove_twist_eq.md#frag-16c566b3) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
 - [`isTameGeneratorFor_conjGal_inv`](../../../../New/Congruences/Selmer/Mirror.lean/02-isTameGeneratorFor_conjGal_inv.md#frag-20e1d8b8) · `src/New/Congruences/Selmer/Mirror.lean`
 - [`mem_reductionKerInfConj_of_mem_inertiaGroup`](../../../../New/Congruences/Selmer/Mirror.lean/07-mem_reductionKerInfConj_of_mem_inertiaGroup.md#frag-a0d31d7f) · `src/New/Congruences/Selmer/Mirror.lean`
 <!-- /frag:links -->
@@ -75,7 +77,7 @@ lemma conjPlace_conjPlace : conjPlace (conjPlace A) = A := by
   ext
   simp [conjPlace]
 ```
-<sub>`frag:0e650719` · L862–867</sub>
+<sub>`frag:0e650719` · L862–867 · uses [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +106,7 @@ lemma IsPlaceOver.conjPlace_star (h : IsPlaceOver A v) : IsPlaceOver (conjPlace 
   rw [conjPlace, comap_apply_lt_one_iff, h_conj, mem_star_place]
   exact h (star x)
 ```
-<sub>`frag:c3c4ff3e` · L870–878 · uses [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`conjPlace`](34-conjPlace.md#frag-76b9f220), [`cmConj`](../../../GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-0c053a8a), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cmConj_algebraMap`](../../../GaloisRep/Main/SelmerModules.lean/06-cmConj_algebraMap.md#frag-1cb4aeeb), [`comap_apply_lt_one_iff`](../../Places/GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-e09b1d08), [`mem_star_place`](../../../Adelic/Adeles/Basic.lean/31-mem_star_place.md#frag-726c9f20)</sub>
+<sub>`frag:c3c4ff3e` · L870–878 · uses [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`conjPlace`](34-conjPlace.md#frag-76b9f220), [`cmConj`](../../../GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-0c053a8a), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cmConj_algebraMap`](../../../GaloisRep/Main/SelmerModules.lean/06-cmConj_algebraMap.md#frag-1cb4aeeb), [`comap_apply_lt_one_iff`](../../Places/GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-e09b1d08) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +131,7 @@ lemma IsFrob.conjPlace_conjGal {q : ℕ} (hg : IsFrob A q g) :
     IsFrob (conjPlace A) q (conjGal g) :=
   map cmConj_conjGal_smul hg
 ```
-<sub>`frag:f9449b05` · L881–885 · uses [`IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`conjPlace`](34-conjPlace.md#frag-76b9f220), [`conjGal`](../../../GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0), [`IsFrob.map`](../../Places/GaloisDefs.lean/07-IsFrob.map.md#frag-7696479e), [`cmConj_conjGal_smul`](32-idOrConjInv_true-and-5-more.md#frag-5f506ce7)</sub>
+<sub>`frag:f9449b05` · L881–885 · uses [`IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`conjPlace`](34-conjPlace.md#frag-76b9f220), [`conjGal`](../../../GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0), [`IsFrob.map`](../../Places/GaloisDefs.lean/07-IsFrob.map.md#frag-7696479e), [`cmConj_conjGal_smul`](32-idOrConjInv_true-and-5-more.md#frag-5f506ce7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

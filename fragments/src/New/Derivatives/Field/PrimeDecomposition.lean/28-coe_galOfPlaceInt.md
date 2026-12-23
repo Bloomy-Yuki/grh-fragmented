@@ -37,6 +37,7 @@ content_hash: 37e7e0a366f2
 
 **Depends on:**
 - [`Φ`, `E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`galOfPlace`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-80f7bc01) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
@@ -58,7 +59,7 @@ content_hash: 37e7e0a366f2
 theorem coe_galOfPlaceInt {v : P.Φ s} (x : 𝓞 (P.E s)) :
     (galOfPlaceInt v x : P.E s) = P.galOfPlace s v x := rfl
 ```
-<sub>`frag:50de1fbc` · L487–489 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`galOfPlace`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-80f7bc01)</sub>
+<sub>`frag:50de1fbc` · L487–489 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`galOfPlace`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-80f7bc01)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

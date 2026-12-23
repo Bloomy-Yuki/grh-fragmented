@@ -38,8 +38,11 @@ content_hash: 42252ebe4229
 
 **Depends on:**
 - [`GraphClosure`](../UniversalFamily.lean/25-GraphClosure.md#frag-a566bbc4) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`Variety.UniversalFamily`](../UniversalFamily.lean/11-Variety.UniversalFamily.md#frag-c3a3f954) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`ThetaFamily.fibrePower`](../UniversalFamily.lean/12-instance-S-Scheme-F-Discrete-Over-S-HasLimit-F-and-3-more.md#frag-42acdaf4) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`NonzeroTorsion`](../../HeckeTower/Model.lean/35-NonzeroTorsion-and-1-more.md#frag-6683433c) · `src/Lib/Shimura/HeckeTower/Model.lean`
@@ -51,6 +54,7 @@ content_hash: 42252ebe4229
 - [`New.IsDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-031506d2) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
 - [`New.exists_valuative_arc_of_isDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/17-New.exists_valuative_arc_of_isDenseFamily.md#frag-59cfc7f7) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
 - [`isPointOf_datumPoint`](../UniversalFamily.lean/26-isPointOf_datumPoint-and-2-more.md#frag-f7d39410) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`AnalyticFamily.ballPoint`](../../Uniformisation/BallModel.lean/20-AnalyticFamily.ballPoint.md#frag-6fce54f3) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 
 **Used by:**
 - [`exists_arc_centre_eq`](10-exists_arc_centre_eq.md#frag-0b9fa6f5)
@@ -84,7 +88,7 @@ lemma exists_arc (C : U.GraphClosure γ ν) (z : C.scheme.left) :
         {a : ModuliPoint E D.Index ν},
         C.point b ≫ u = U.datumPoint 𝔪 a → U.family.IsPointOf 𝔪 a (α ≫ u.left) := by
 ```
-<sub>`frag:f16fffe5` · L334–350 · uses [`GraphClosure`](../UniversalFamily.lean/25-GraphClosure.md#frag-a566bbc4), [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`ThetaFamily.fibrePower`](../UniversalFamily.lean/12-instance-S-Scheme-F-Discrete-Over-S-HasLimit-F-and-3-more.md#frag-42acdaf4), [`NonzeroTorsion`](../../HeckeTower/Model.lean/35-NonzeroTorsion-and-1-more.md#frag-6683433c), [`Variety.UniversalFamily.datumPoint`](../UniversalFamily.lean/16-Variety.UniversalFamily.datumPoint.md#frag-937b6d04)</sub>
+<sub>`frag:f16fffe5` · L334–350 · uses [`GraphClosure`](../UniversalFamily.lean/25-GraphClosure.md#frag-a566bbc4), [`Variety.UniversalFamily`](../UniversalFamily.lean/11-Variety.UniversalFamily.md#frag-c3a3f954), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`ThetaFamily.fibrePower`](../UniversalFamily.lean/12-instance-S-Scheme-F-Discrete-Over-S-HasLimit-F-and-3-more.md#frag-42acdaf4) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -134,7 +138,7 @@ TODO(agent): one line saying what this block is.
   rw [reassoc_of% h_start, ← comp_left, h_u]
   exact isPointOf_datumPoint
 ```
-<sub>`frag:303facdc` · L352–381 · uses [`GraphClosure.exists_level_point_eq`](../UniversalFamily.lean/28-GraphClosure.exists_level_point_eq.md#frag-aad29be2), [`ModuliPoint.exists_finite_analyticFamily_isLevelIso`](06-ModuliPoint.exists_finite_analyticFamily_isLevelIso.md#frag-c702bd2a), [`exists_generic_member`](../../../General/Geometry/GaloisCovers.lean/10-exists_generic_member.md#frag-befc20cd), [`holomorphicAt_point`](08-holomorphicAt_point.md#frag-48855b44), [`New.IsDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-031506d2), [`New.exists_valuative_arc_of_isDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/17-New.exists_valuative_arc_of_isDenseFamily.md#frag-59cfc7f7), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`isPointOf_datumPoint`](../UniversalFamily.lean/26-isPointOf_datumPoint-and-2-more.md#frag-f7d39410)</sub>
+<sub>`frag:303facdc` · L352–381 · uses [`Variety.UniversalFamily`](../UniversalFamily.lean/11-Variety.UniversalFamily.md#frag-c3a3f954), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`GraphClosure.exists_level_point_eq`](../UniversalFamily.lean/28-GraphClosure.exists_level_point_eq.md#frag-aad29be2), [`ModuliPoint.exists_finite_analyticFamily_isLevelIso`](06-ModuliPoint.exists_finite_analyticFamily_isLevelIso.md#frag-c702bd2a), [`exists_generic_member`](../../../General/Geometry/GaloisCovers.lean/10-exists_generic_member.md#frag-befc20cd), [`holomorphicAt_point`](08-holomorphicAt_point.md#frag-48855b44), [`New.IsDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-031506d2), [`New.exists_valuative_arc_of_isDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/17-New.exists_valuative_arc_of_isDenseFamily.md#frag-59cfc7f7) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

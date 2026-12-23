@@ -40,6 +40,7 @@ content_hash: f77685e42458
 - [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`taylorVia`, `linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`θ`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`New.seriesToCp`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 - [`expSubst`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 - [`CMLattice.thetaProd`](../Resolution.lean/09-CMLattice.thetaProd.md#frag-ed2c8c31) · `src/New/Derivatives/FormalGroup/Resolution.lean`
@@ -73,7 +74,7 @@ lemma rescale_thetaProd_eq_mul_expSubst {κ : ℂ_[p]} {W Ξ : PowerSeries (valR
       seriesToCp (∏ i : I, W.subst (linearSeries (μ i)) ^ m i) *
         expSubst (κ • seriesToCp (∑ i : I, m i • Ξ.subst (linearSeries (μ i)))) := by
 ```
-<sub>`frag:e023b808` · L426–437 · uses [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`New.seriesToCp`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`expSubst`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23), [`CMLattice.thetaProd`](../Resolution.lean/09-CMLattice.thetaProd.md#frag-ed2c8c31), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b)</sub>
+<sub>`frag:e023b808` · L426–437 · uses [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`New.seriesToCp`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`expSubst`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23), [`CMLattice.thetaProd`](../Resolution.lean/09-CMLattice.thetaProd.md#frag-ed2c8c31), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +114,7 @@ TODO(agent): one line saying what this block is.
 
 end CMLattice
 ```
-<sub>`frag:10c11d76` · L439–458 · uses [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`constantCoeff_linearSeries`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/06-constantCoeff_linearSeries.md#frag-8e543f80), [`New.seriesToCp`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`expSubst`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23), [`rescale_subst_linearSeries_coe`](13-expSubst_nsmul-and-2-more.md#frag-321fdb17), [`seriesToCp_subst`](13-expSubst_nsmul-and-2-more.md#frag-85ff5fc3) +4 more</sub>
+<sub>`frag:10c11d76` · L439–458 · uses [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`constantCoeff_linearSeries`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/06-constantCoeff_linearSeries.md#frag-8e543f80), [`New.seriesToCp`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`expSubst`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23), [`rescale_subst_linearSeries_coe`](13-expSubst_nsmul-and-2-more.md#frag-321fdb17) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

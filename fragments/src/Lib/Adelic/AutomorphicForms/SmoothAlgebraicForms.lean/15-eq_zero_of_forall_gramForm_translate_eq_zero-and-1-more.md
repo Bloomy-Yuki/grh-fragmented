@@ -38,6 +38,7 @@ content_hash: 3cea49e75011
 **Source:** [`src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean` L375–394](../../../../../../src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean#L375-L394) · **File overview:** [SmoothAlgebraicForms.lean](README.md)
 
 **Depends on:**
+- [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`gramForm`, `highestVector`, `conjWeylRep`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
@@ -69,7 +70,7 @@ lemma eq_zero_of_forall_gramForm_translate_eq_zero [DecidableEq n]
   funext i
   exact apply_eq_zero_of_mul_gramForm_highestVector hl e (LinearMap.proj i) u (by simp [h_orth])
 ```
-<sub>`frag:7b46d045` · L375–384 · uses [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`highestVector`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-32a53e4a), [`conjWeylRep`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-f9dcede3), [`apply_eq_zero_of_mul_gramForm_highestVector`](14-apply_eq_zero_of_mul_gramForm_highestVector.md#frag-01a3b604)</sub>
+<sub>`frag:7b46d045` · L375–384 · uses [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`highestVector`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-32a53e4a), [`conjWeylRep`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-f9dcede3), [`apply_eq_zero_of_mul_gramForm_highestVector`](14-apply_eq_zero_of_mul_gramForm_highestVector.md#frag-01a3b604)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +98,7 @@ lemma eq_zero_of_forall_map_translate_highestVector_eq_zero [DecidableEq n]
     f = 0 := by
   exact LinearMap.ext fun u ↦ apply_eq_zero_of_mul_gramForm_highestVector hl e f u (by simp [hf])
 ```
-<sub>`frag:54dfdf7e` · L387–394 · uses [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`conjWeylRep`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-f9dcede3), [`highestVector`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-32a53e4a), [`apply_eq_zero_of_mul_gramForm_highestVector`](14-apply_eq_zero_of_mul_gramForm_highestVector.md#frag-01a3b604)</sub>
+<sub>`frag:54dfdf7e` · L387–394 · uses [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`conjWeylRep`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-f9dcede3), [`highestVector`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-32a53e4a), [`apply_eq_zero_of_mul_gramForm_highestVector`](14-apply_eq_zero_of_mul_gramForm_highestVector.md#frag-01a3b604)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

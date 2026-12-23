@@ -36,13 +36,16 @@ content_hash: be5b76da615f
 **Source:** [`src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean` L337–345](../../../../../../src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean#L337-L345) · **File overview:** [LargeSideConstantTerm.lean](README.md)
 
 **Depends on:**
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`AutChar.baseChange`](../../../ClassField/HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`lineValue`](09-lineValue.md#frag-dff5ff91)
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 
 **Used by:**
@@ -73,7 +76,7 @@ def zetaIntegrand (f : 𝒮 (W'.hom V')) (g : G E s) (u : (𝔸 E)ˣ) (x : ℝ)
     (∑' ξ : Eˣ, lineValue ν A X f g true (toAdele ξ.val * (p.1.1 * u : (𝔸 E)ˣ)) p.1.2 p.2) *
     (ideleAbs (p.1.1 * u) ^ x : ℝ)
 ```
-<sub>`frag:4575a5ad` · L337–345 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`AutChar.baseChange`](../../../ClassField/HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`lineValue`](09-lineValue.md#frag-dff5ff91), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) +1 more</sub>
+<sub>`frag:4575a5ad` · L337–345 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`AutChar.baseChange`](../../../ClassField/HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

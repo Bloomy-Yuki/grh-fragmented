@@ -40,7 +40,9 @@ content_hash: 3c43d9e814a7
 - [`latticeBasis`, `ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-0b46cfef) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Shape.BesselIndex`, `Shape.k`, `Shape.top`, `Shape.indexX₀`, `Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`integralOff`, `Filling.ratIntegralOff`, `ratToPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-60a7cd7d) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
+- [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`PlaceData`](../../Frames/Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
@@ -55,14 +57,15 @@ content_hash: 3c43d9e814a7
 - [`besselOrbitalIntegral`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-89bb452c) · `src/New/Spanning/Bessel/Basic.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`besselFn`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-74a11c68) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`PlaceData.headDensity`](../../Frames/Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-bf934ad1) · `src/New/Spanning/Frames/Densities.lean`
 - [`scaledSiegelConst`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-8548a98a) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`PlaceData.lastEntryDensity`](../../Frames/TopFloor.lean/22-PlaceData.lastEntryDensity.md#frag-bda2aba2) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`piNAt`](09-piNAt.md#frag-eb539c67)
 - [`PlaceData.IntermediateGroup.massRatio`](../../Frames/BesselVector.lean/13-PlaceData.IntermediateGroup.massRatio-and-1-more.md#frag-e0ea40f6) · `src/New/Spanning/Frames/BesselVector.lean`
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`mul_star_dotProduct_eq_last_frameProducts`](../GlobalToLocal.lean/04-mul_star_dotProduct_eq_last_frameProducts.md#frag-c5856642) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 - [`x₀Part_mem_integralOff`](23-x0Part_mem_integralOff.md#frag-b14141ad)
+- [`orbitPoint`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 - [`vectorOfLastEntry`](../../Frames/StandardLevel.lean/02-vectorOfLastEntry.md#frag-968d4da7) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`orbitPoint_toPlaces_translateByClassReps`](21-orbitPoint_toPlaces_translateByClassReps.md#frag-4c0880a5)
@@ -77,9 +80,11 @@ content_hash: 3c43d9e814a7
 - [`orbitPoint_mem_lastVectorQuadric`](../../Frames/TopFloor.lean/09-orbitPoint_mem_lastVectorQuadric.md#frag-5b81a8fc) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`translateByClassReps_mem_floorGroup`](../GlobalToLocal.lean/02-translateByClassReps_inv_mul_mul-and-1-more.md#frag-ed125548) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 - [`IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le_fiberPairing`](20-IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le_fiberPai.md#frag-46fc0e4b)
+- [`sum_lastEntryDensity_nonneg_and_eq_inv_mul_lintegral`](../../Frames/TopFloor.lean/28-sum_lastEntryDensity_nonneg_and_eq_inv_mul_lintegral.md#frag-d375e4ba) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`piNAt_mul_star`](10-piNAt_mul_star.md#frag-d8e63978)
 - [`IsFillingData.siegel_sum_le_lintegral_sphere`](22-IsFillingData.siegel_sum_le_lintegral_sphere.md#frag-72582f46)
 - [`IntegralPlace.ae_vectorOfLastEntry_mem_lastVectorQuadric`](../../Frames/FiberMeasures.lean/15-IntegralPlace.ae_vectorOfLastEntry_mem_lastVectorQuadric.md#frag-247c7bfb) · `src/New/Spanning/Frames/FiberMeasures.lean`
+- [`massRatio_ne_zero_and_ne_top`](../../Frames/BesselVector.lean/21-massRatio_ne_zero_and_ne_top.md#frag-e2831e51) · `src/New/Spanning/Frames/BesselVector.lean`
 
 **Used by:**
 - [`IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le`](../EnergyEstimate.lean/14-IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le.md#frag-b41c17c0) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
@@ -140,7 +145,7 @@ theorem IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntryDensity
         (F.lastEntryDensity (S.piNAt T) Z (Units.map (ratToPlaces T) ∘ a p)
           (Units.map (ratToPlaces T) ∘ a q) / Z.massRatio.toReal)).re := by
 ```
-<sub>`frag:d200321f` · L871–915 · uses [`latticeBasis`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-0b46cfef), [`intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`integralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-60a7cd7d), [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`PlaceData`](../../Frames/Levels.lean/02-PlaceData.md#frag-bd9f0c39) +25 more</sub>
+<sub>`frag:d200321f` · L871–915 · uses [`latticeBasis`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-0b46cfef), [`intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`integralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-60a7cd7d), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) +28 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -240,7 +245,7 @@ TODO(agent): one line saying what this block is.
             fun _ ↦ Ψ_eq _)]
         rfl
 ```
-<sub>`frag:34ad38cc` · L917–996 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`ratToPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-a7e71fdb), [`cosetAmplitude`](../FillingLevel.lean/02-IsIntegralOff-and-2-more.md#frag-1279d7e6), [`reduction`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Shape.indexX₀`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c), [`Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783) +29 more</sub>
+<sub>`frag:34ad38cc` · L917–996 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ratToPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-a7e71fdb), [`cosetAmplitude`](../FillingLevel.lean/02-IsIntegralOff-and-2-more.md#frag-1279d7e6), [`reduction`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) +34 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -275,7 +280,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Filling
 ```
-<sub>`frag:94b6f31e` · L998–1012 · uses [`PlaceData.IntermediateGroup.massRatio`](../../Frames/BesselVector.lean/13-PlaceData.IntermediateGroup.massRatio-and-1-more.md#frag-e0ea40f6), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`siegelConst`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-7e41d90a), [`PlaceData.lastEntryDensity`](../../Frames/TopFloor.lean/22-PlaceData.lastEntryDensity.md#frag-bda2aba2), [`piNAt`](09-piNAt.md#frag-eb539c67)</sub>
+<sub>`frag:94b6f31e` · L998–1012 · uses [`PlaceData.IntermediateGroup.massRatio`](../../Frames/BesselVector.lean/13-PlaceData.IntermediateGroup.massRatio-and-1-more.md#frag-e0ea40f6), [`massRatio_ne_zero_and_ne_top`](../../Frames/BesselVector.lean/21-massRatio_ne_zero_and_ne_top.md#frag-e2831e51), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`siegelConst`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-7e41d90a), [`PlaceData.lastEntryDensity`](../../Frames/TopFloor.lean/22-PlaceData.lastEntryDensity.md#frag-bda2aba2), [`piNAt`](09-piNAt.md#frag-eb539c67), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

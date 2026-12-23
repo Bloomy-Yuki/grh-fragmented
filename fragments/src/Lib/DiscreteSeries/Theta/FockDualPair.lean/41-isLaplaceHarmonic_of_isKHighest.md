@@ -40,6 +40,7 @@ content_hash: 913f3b248730
 - [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`oscRows`](18-oscRows.md#frag-c3940438)
+- [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7)
 - [`fockLaplacian`, `IsLaplaceHarmonic`](20-fockLaplacian-and-4-more.md#frag-328b6dd1)
 - [`pairSign`](06-pairSign.md#frag-e875563b)
 - [`glOp`, `raiseOp`, `lowerOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-0c813813) · `src/Lib/Weil/Fock/Basic.lean`
@@ -73,7 +74,7 @@ theorem isLaplaceHarmonic_of_isKHighest {ν : R → ℤ} {l : HCParam ε} {P : M
       T.fockLaplacian a b P = 0) :
     T.IsLaplaceHarmonic P := by
 ```
-<sub>`frag:890be9ae` · L714–724 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`oscRows`](18-oscRows.md#frag-c3940438), [`fockLaplacian`](20-fockLaplacian-and-4-more.md#frag-328b6dd1), [`IsLaplaceHarmonic`](20-fockLaplacian-and-4-more.md#frag-d04c8a00)</sub>
+<sub>`frag:890be9ae` · L714–724 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`oscRows`](18-oscRows.md#frag-c3940438), [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7), [`fockLaplacian`](20-fockLaplacian-and-4-more.md#frag-328b6dd1), [`IsLaplaceHarmonic`](20-fockLaplacian-and-4-more.md#frag-d04c8a00)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +122,7 @@ TODO(agent): one line saying what this block is.
   · rw [h_comm x z a b hxz, h_raise x z hxz h_lt]
     grind
 ```
-<sub>`frag:d6eb61c9` · L726–753 · uses [`oscRows`](18-oscRows.md#frag-c3940438), [`fockLaplacian`](20-fockLaplacian-and-4-more.md#frag-328b6dd1), [`pairSign`](06-pairSign.md#frag-e875563b), [`glOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-0c813813), [`Fock.raiseOp_comm`](02-Fock.raiseOp_comm.md#frag-285c9768), [`Fock.lowerOp_comm`](03-Fock.lowerOp_comm.md#frag-9bea48ca), [`Fock.lowerOp_raiseOp`](04-Fock.lowerOp_raiseOp.md#frag-e654c178), [`raiseOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-bd60e1f7) +2 more</sub>
+<sub>`frag:d6eb61c9` · L726–753 · uses [`oscRows`](18-oscRows.md#frag-c3940438), [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7), [`fockLaplacian`](20-fockLaplacian-and-4-more.md#frag-328b6dd1), [`pairSign`](06-pairSign.md#frag-e875563b), [`glOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-0c813813), [`Fock.raiseOp_comm`](02-Fock.raiseOp_comm.md#frag-285c9768), [`Fock.lowerOp_comm`](03-Fock.lowerOp_comm.md#frag-9bea48ca), [`Fock.lowerOp_raiseOp`](04-Fock.lowerOp_raiseOp.md#frag-e654c178) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

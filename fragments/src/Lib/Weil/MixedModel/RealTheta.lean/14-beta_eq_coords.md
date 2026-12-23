@@ -39,6 +39,8 @@ content_hash: bf2247bf6442
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`adelicHeisenberg`](../../Construction/WeilData.lean/08-adelicHeisenberg.md#frag-1af19378) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`kCoord`, `lCoord`, `iCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-e257ff78) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`sum_frame_mul_coord_eq_one`](../IsotropicSplitting.lean/29-sum_frame_mul_coord_eq_one.md#frag-4b92c539) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`star_mulVec_dotProduct`](../../../Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d) · `src/Lib/Base.lean`
 - [`conjTranspose_coord`](../IsotropicSplitting.lean/25-conjTranspose_coord.md#frag-8755c397) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
@@ -72,7 +74,7 @@ lemma beta_eq_coords (y y' : n → 𝔸 E) :
   simp [star_mulVec_dotProduct, conjTranspose_coord, field, Matrix.mul_assoc, mul_add,
     adelicHeisenberg, add_mulVec, mulVec_add, AddChar.map_add_eq_mul]
 ```
-<sub>`frag:6b774123` · L323–333 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`adelicHeisenberg`](../../Construction/WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`kCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-e257ff78), [`lCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0), [`iCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-4e96bff2), [`sum_frame_mul_coord_eq_one`](../IsotropicSplitting.lean/29-sum_frame_mul_coord_eq_one.md#frag-4b92c539), [`star_mulVec_dotProduct`](../../../Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d), [`conjTranspose_coord`](../IsotropicSplitting.lean/25-conjTranspose_coord.md#frag-8755c397)</sub>
+<sub>`frag:6b774123` · L323–333 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`adelicHeisenberg`](../../Construction/WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`kCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-e257ff78), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`lCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0), [`iCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-4e96bff2), [`sum_frame_mul_coord_eq_one`](../IsotropicSplitting.lean/29-sum_frame_mul_coord_eq_one.md#frag-4b92c539) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

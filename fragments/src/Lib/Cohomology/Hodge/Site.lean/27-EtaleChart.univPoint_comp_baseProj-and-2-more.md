@@ -40,6 +40,8 @@ content_hash: 5bfeb40654a8
 
 **Depends on:**
 - [`EtaleChart.univPoint`](26-EtaleChart.univPoint.md#frag-1072e21e)
+- [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HodgeTest.baseProj`](16-HodgeTest.baseProj.md#frag-e44eb019)
 - [`EtaleChart.existsUnique_univPoint`](25-EtaleChart.existsUnique_univPoint.md#frag-ba3263da)
 
@@ -61,7 +63,7 @@ private lemma EtaleChart.univPoint_comp_baseProj :
     a.univPoint ≫ baseProj ⟨a.coordRing, Fin d⟩ = 𝟙 a.coordRing :=
   (EtaleChart.existsUnique_univPoint a).exists.choose_spec.left
 ```
-<sub>`frag:ec115afb` · L384–386 · uses [`EtaleChart.univPoint`](26-EtaleChart.univPoint.md#frag-1072e21e), [`HodgeTest.baseProj`](16-HodgeTest.baseProj.md#frag-e44eb019), [`EtaleChart.existsUnique_univPoint`](25-EtaleChart.existsUnique_univPoint.md#frag-ba3263da)</sub>
+<sub>`frag:ec115afb` · L384–386 · uses [`EtaleChart.univPoint`](26-EtaleChart.univPoint.md#frag-1072e21e), [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HodgeTest.baseProj`](16-HodgeTest.baseProj.md#frag-e44eb019), [`EtaleChart.existsUnique_univPoint`](25-EtaleChart.existsUnique_univPoint.md#frag-ba3263da)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -84,7 +86,7 @@ private lemma EtaleChart.univPoint_coordinate (i : Fin d) :
     a.univPoint (a.coordinate i) = (a.coordinate i, single i 1) :=
   (EtaleChart.existsUnique_univPoint a).exists.choose_spec.right i
 ```
-<sub>`frag:2befb777` · L389–391 · uses [`EtaleChart.univPoint`](26-EtaleChart.univPoint.md#frag-1072e21e), [`EtaleChart.existsUnique_univPoint`](25-EtaleChart.existsUnique_univPoint.md#frag-ba3263da)</sub>
+<sub>`frag:2befb777` · L389–391 · uses [`EtaleChart.univPoint`](26-EtaleChart.univPoint.md#frag-1072e21e), [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`EtaleChart.existsUnique_univPoint`](25-EtaleChart.existsUnique_univPoint.md#frag-ba3263da)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +109,7 @@ lemma EtaleChart.leftInverse_fst_univPoint : LeftInverse fst a.univPoint :=
   -- The projection `baseProj` takes the first part, and after u it is the identity.
   fun r ↦ ConcreteCategory.congr_hom a.univPoint_comp_baseProj r
 ```
-<sub>`frag:b88c528a` · L394–396 · uses [`EtaleChart.univPoint`](26-EtaleChart.univPoint.md#frag-1072e21e), [`EtaleChart.univPoint_comp_baseProj`](#frag-ec115afb)</sub>
+<sub>`frag:b88c528a` · L394–396 · uses [`EtaleChart.univPoint`](26-EtaleChart.univPoint.md#frag-1072e21e), [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`EtaleChart.univPoint_comp_baseProj`](#frag-ec115afb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

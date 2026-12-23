@@ -38,6 +38,7 @@ content_hash: 1df98beb0cbd
 
 **Depends on:**
 - [`LocField`, `LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`localCongruence`](../../../Weil/Unramified/HeckeGL.lean/02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`intGL`, `transvectionGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -46,6 +47,7 @@ content_hash: 1df98beb0cbd
 - [`transvectionGL_mem_intGL`](../../../General/LinearAlgebra/HermiteForm.lean/02-transvectionGL_mem_intGL.md#frag-abe0e656) · `src/Lib/General/LinearAlgebra/HermiteForm.lean`
 - [`mem_localCongruence_zero`](../../../Weil/Unramified/HeckeGL.lean/05-mem_localCongruence_zero.md#frag-2cc8531e) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`reduceGL`](../../../Adelic/Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
+- [`New.IsValuationPair.smith_normal_form`](../../../General/LinearAlgebra/IntegralLattices.lean/14-New.IsValuationPair.smith_normal_form.md#frag-5a0fce89) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
 - [`exists_isCuspidalType`](05-exists_isCuspidalType.md#frag-f02656b7)
@@ -75,7 +77,7 @@ lemma exists_eq_one_add_mul_mul_and_map_trace_ne_zero (N : ℕ) {a : LocField w}
       1 + ε * Y * (1 - ε) = (k : GL (Fin N) (LocField w)).val ∧
       u (b.map Subtype.val * ((k : GL (Fin N) (LocField w)).val - 1)).trace ≠ 0 := by
 ```
-<sub>`frag:772018df` · L111–124 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`localCongruence`](../../../Weil/Unramified/HeckeGL.lean/02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf)</sub>
+<sub>`frag:772018df` · L111–124 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`localCongruence`](../../../Weil/Unramified/HeckeGL.lean/02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -145,7 +147,7 @@ TODO(agent): one line saying what this block is.
         diagonal]
     rwa [h_trace]
 ```
-<sub>`frag:4e3ec99e` · L126–175 · uses [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`isValuationPair_valuationSubring`](../../../General/LinearAlgebra/IntegralLattices.lean/06-isValuationPair_valuationSubring.md#frag-01984b1a), [`exists_ne_zero_of_irreducible_charpoly`](03-exists_ne_zero_of_irreducible_charpoly.md#frag-68758c5b), [`transvectionGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-543104f0), [`localCongruence`](../../../Weil/Unramified/HeckeGL.lean/02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf), [`transvectionGL_mem_intGL`](../../../General/LinearAlgebra/HermiteForm.lean/02-transvectionGL_mem_intGL.md#frag-abe0e656) +2 more</sub>
+<sub>`frag:4e3ec99e` · L126–175 · uses [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`isValuationPair_valuationSubring`](../../../General/LinearAlgebra/IntegralLattices.lean/06-isValuationPair_valuationSubring.md#frag-01984b1a), [`exists_ne_zero_of_irreducible_charpoly`](03-exists_ne_zero_of_irreducible_charpoly.md#frag-68758c5b), [`transvectionGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-543104f0), [`localCongruence`](../../../Weil/Unramified/HeckeGL.lean/02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

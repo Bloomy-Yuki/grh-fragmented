@@ -37,6 +37,7 @@ content_hash: bcfd36bcf345
 **Source:** [`src/Lib/CM/Integrality/IntegralSections.lean` L216–225](../../../../../../src/Lib/CM/Integrality/IntegralSections.lean#L216-L225) · **File overview:** [IntegralSections.lean](README.md)
 
 **Depends on:**
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`Λ`, `θ`, `translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 - [`taylorVia`, `taylorAtZero`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`taylorAtZero_congr`](../../Sigma/ThetaSections.lean/50-constantCoeff_taylorVia-and-3-more.md#frag-463de27f) · `src/Lib/CM/Sigma/ThetaSections.lean`
@@ -68,7 +69,7 @@ lemma taylorVia_eq_of_eq_theta_pow_mul_eval {P : Polynomial ℂ}
   simp (disch := fun_prop) only [taylorVia, C.taylorAtZero_congr h_eq, taylorAtZero_mul,
     taylorAtZero_pow, taylorAtZero_eval, map_mul, map_pow, h_eval]
 ```
-<sub>`frag:0b440c95` · L216–225 · uses [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`taylorAtZero`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`taylorAtZero_congr`](../../Sigma/ThetaSections.lean/50-constantCoeff_taylorVia-and-3-more.md#frag-463de27f), [`taylorAtZero_mul`](../../../General/Analysis/MeanValueAndTaylor.lean/08-taylorAtZero_mul.md#frag-9c9a1588), [`taylorAtZero_pow`](../../../General/Analysis/MeanValueAndTaylor.lean/10-taylorAtZero_pow.md#frag-fa89b826) +1 more</sub>
+<sub>`frag:0b440c95` · L216–225 · uses [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`taylorAtZero`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`taylorAtZero_congr`](../../Sigma/ThetaSections.lean/50-constantCoeff_taylorVia-and-3-more.md#frag-463de27f), [`taylorAtZero_mul`](../../../General/Analysis/MeanValueAndTaylor.lean/08-taylorAtZero_mul.md#frag-9c9a1588) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

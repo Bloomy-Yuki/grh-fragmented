@@ -37,17 +37,20 @@ content_hash: 6bffeeb63575
 
 **Depends on:**
 - [`𝒮`, `ω`, `vacElem`, `dataInner`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`zeroTerm`](../ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`levi`](../IsotropicSplitting.lean/33-levi.md#frag-58054cbb) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
-- [`chiAdelic`](../../Construction/FiniteMultiplier.lean/34-chiAdelic-and-1-more.md#frag-fb4ecdba) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
+- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`chiAdelic`](../../Construction/FiniteMultiplier.lean/34-chiAdelic-and-1-more.md#frag-fb4ecdba) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`exists_zeroTerm_omega_eq_smul`](07-exists_zeroTerm_omega_eq_smul.md#frag-2fdea21e)
 - [`levi_mul_iAdelic`, `actsOnFrame_levi`](../IsotropicSplitting.lean/34-levi_mul_lAdelic-and-2-more.md#frag-9ca61a97) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`exists_hyperbolic_levi_multiplier_nonneg`](04-exists_hyperbolic_levi_multiplier_nonneg.md#frag-c58a8631)
 - [`exists_isAdapted_and_frame_eq`](../IsotropicSplitting.lean/53-exists_isAdapted_and_frame_eq.md#frag-d5591d9d) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
-- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`vacuumFn`](../../Construction/WeilData.lean/06-vacuumFn.md#frag-8520e30c) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`slice`](../ZeroTerm.lean/06-slice.md#frag-90eda251) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`IsAdapted.slice_omega_vacElem`](../ZeroTerm.lean/27-IsAdapted.slice_omega_vacElem.md#frag-a2a8d092) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`levi_mulVec_lAdelic_mulVec_conjTranspose_mulVec`](11-levi_mulVec_lAdelic_mulVec_conjTranspose_mulVec.md#frag-916f43f6)
 - [`omega_rho`](../../Construction/AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-7f558400) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`integral_dataInner_slice`](06-integral_dataInner_slice.md#frag-a3519fd8)
@@ -104,7 +107,7 @@ one has ev ω(`D.levi (a, g₀)`) = χ_𝔸(det a)⁻¹ ω(g₀) ev. Here ev is 
 lemma zeroTerm_omega_levi (f : 𝒮 V) :
     D.zeroTerm (V.ω (D.levi (a, g₀)) f) = (chiAdelic a.det)⁻¹ • V₀.ω g₀ (D.zeroTerm f) := by
 ```
-<sub>`frag:7e19aa82` · L345–349 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`zeroTerm`](../ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`levi`](../IsotropicSplitting.lean/33-levi.md#frag-58054cbb), [`chiAdelic`](../../Construction/FiniteMultiplier.lean/34-chiAdelic-and-1-more.md#frag-fb4ecdba)</sub>
+<sub>`frag:7e19aa82` · L345–349 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`zeroTerm`](../ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`levi`](../IsotropicSplitting.lean/33-levi.md#frag-58054cbb), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -185,7 +188,7 @@ TODO(agent): one line saying what this block is.
   rw [hc, eq_inv_chiAdelic_of_norm_sq_of_phase a hI (integral_nonneg fun x ↦ by positivity) h_abs
     h_phase h_sign]
 ```
-<sub>`frag:892892df` · L351–411 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`levi`](../IsotropicSplitting.lean/33-levi.md#frag-58054cbb), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`zeroTerm`](../ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`exists_zeroTerm_omega_eq_smul`](07-exists_zeroTerm_omega_eq_smul.md#frag-2fdea21e), [`levi_mul_iAdelic`](../IsotropicSplitting.lean/34-levi_mul_lAdelic-and-2-more.md#frag-9ca61a97), [`actsOnFrame_levi`](../IsotropicSplitting.lean/34-levi_mul_lAdelic-and-2-more.md#frag-f455f09f) +20 more</sub>
+<sub>`frag:892892df` · L351–411 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`levi`](../IsotropicSplitting.lean/33-levi.md#frag-58054cbb), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`zeroTerm`](../ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e) +23 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

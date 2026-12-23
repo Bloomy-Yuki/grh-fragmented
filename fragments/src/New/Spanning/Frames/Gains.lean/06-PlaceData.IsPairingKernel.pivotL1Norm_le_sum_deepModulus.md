@@ -38,6 +38,8 @@ content_hash: 9ec6708b0aac
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d) · `src/New/Spanning/Frames/Correlations.lean`
 - [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206) · `src/New/Spanning/Frames/Levels.lean`
 - [`pivotL1Norm`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-9e393cf4) · `src/New/Spanning/Frames/Correlations.lean`
@@ -78,7 +80,7 @@ theorem PlaceData.IsPairingKernel.pivotL1Norm_le_sum_deepModulus {k : T.G → T.
     F.pivotL1Norm l k g (g * x) ≤ ∑ a : Fin 𝔰.ϱ with l ≤ a.val,
       ∫⁻ σ : T.G, F.deepModulus x D k a (σ * g) ∂descConv F.floorMeasure l (a - l + 1) := by
 ```
-<sub>`frag:e1fcb412` · L178–188 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d), [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`pivotL1Norm`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-9e393cf4), [`PlaceData.deepModulus`](04-PlaceData.deepModulus.md#frag-32b47dd3), [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999), [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357)</sub>
+<sub>`frag:e1fcb412` · L178–188 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d), [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`pivotL1Norm`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-9e393cf4), [`PlaceData.deepModulus`](04-PlaceData.deepModulus.md#frag-32b47dd3), [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -148,7 +150,7 @@ TODO(agent): one line saying what this block is.
               ∂descConv F.floorMeasure (l + 1) (a - l) :=
             sum_le_sum_of_subset (monotone_filter_right _ fun a _ ↦ Nat.le_of_succ_le)
 ```
-<sub>`frag:50cb054e` · L190–239 · uses [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`pivotL1Norm`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-9e393cf4), [`exists_ne_zero_of_pivotL1Norm_ne_zero`](../OneFrame.lean/02-exists_ne_zero_of_pivotL1Norm_ne_zero.md#frag-e4184782), [`PlaceData.deepModulus`](04-PlaceData.deepModulus.md#frag-32b47dd3), [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999), [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`lintegral_mconv_symm`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/49-lintegral_mconv_dirac-and-4-more.md#frag-c3a0a570) +6 more</sub>
+<sub>`frag:50cb054e` · L190–239 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`pivotL1Norm`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-9e393cf4), [`exists_ne_zero_of_pivotL1Norm_ne_zero`](../OneFrame.lean/02-exists_ne_zero_of_pivotL1Norm_ne_zero.md#frag-e4184782), [`PlaceData.deepModulus`](04-PlaceData.deepModulus.md#frag-32b47dd3), [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999), [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

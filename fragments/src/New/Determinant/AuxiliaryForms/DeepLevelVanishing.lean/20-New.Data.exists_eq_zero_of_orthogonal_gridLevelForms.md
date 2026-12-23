@@ -50,6 +50,7 @@ content_hash: 831b9e52c303
 - [`signsY`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`G.reindex`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/31-G.reindex.md#frag-a3fee131) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`gridSigns_true_zero`](../../../UpperBound/Objects/Parameters.lean/13-gridSigns_true_zero.md#frag-e7ed9e4c) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`petersson`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`IsSteep`](../../../Appendix/DiscreteSeries/SteepParameters.lean/04-IsSteep.md#frag-3e37e1ae) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
 - [`liftWeight`, `M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -66,6 +67,8 @@ content_hash: 831b9e52c303
 - [`hasGap_signsY_paramW`](../../../UpperBound/Objects/Rows.lean/25-instance-D.spaceW-D.m-.IsStd-and-1-more.md#frag-21c09565) · `src/New/UpperBound/Objects/Rows.lean`
 - [`hasGap_gridParam`](../../../UpperBound/Objects/Parameters.lean/40-hasGap_gridParam.md#frag-4b9ed18d) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HasGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`IsSteep.exists_volume_le_mul_norm_integral_dsCoeff`](../../../Appendix/DiscreteSeries/PositionGroup.lean/29-IsSteep.exists_volume_le_mul_norm_integral_dsCoeff.md#frag-85fde61e) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
 
 **Used by:**
 - [`exists_forall_diagonalPeriodForm_ne_zero`](../FirstPath.lean/10-exists_forall_diagonalPeriodForm_ne_zero.md#frag-7472beaa) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
@@ -95,7 +98,7 @@ lemma New.Data.exists_eq_zero_of_orthogonal_gridLevelForms {P : Parameters} (D :
             0) →
       y.val = 0 := by
 ```
-<sub>`frag:01065ecc` · L722–735 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a) +6 more</sub>
+<sub>`frag:01065ecc` · L722–735 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -182,7 +185,7 @@ TODO(agent): one line saying what this block is.
 
 end RowsReached
 ```
-<sub>`frag:698bc3f9` · L737–803 · uses [`InitIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-1941a717), [`ϱ`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsSteep`](../../../Appendix/DiscreteSeries/SteepParameters.lean/04-IsSteep.md#frag-3e37e1ae), [`gridParam`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-bf5af8b1), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`New.Data.exists_isSteep`](../DeepLevelPoincarePeriod.lean/03-New.Data.exists_isSteep.md#frag-8b4df740) +25 more</sub>
+<sub>`frag:698bc3f9` · L737–803 · uses [`InitIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-1941a717), [`ϱ`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsSteep`](../../../Appendix/DiscreteSeries/SteepParameters.lean/04-IsSteep.md#frag-3e37e1ae), [`gridParam`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-bf5af8b1), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`New.Data.exists_isSteep`](../DeepLevelPoincarePeriod.lean/03-New.Data.exists_isSteep.md#frag-8b4df740) +27 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

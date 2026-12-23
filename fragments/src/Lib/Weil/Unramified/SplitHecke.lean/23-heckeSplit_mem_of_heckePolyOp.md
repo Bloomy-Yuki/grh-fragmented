@@ -37,10 +37,11 @@ content_hash: 7f8c50abfc2e
 
 **Depends on:**
 - [`heckePolyOp`, `heckePolyEval`](19-heckePolyEval-and-2-more.md#frag-28dd49d4)
+- [`Gf`, `basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`heckeSplit`](02-maxCompactAt-and-1-more.md#frag-bf7b5008)
 - [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.q_bounds`](../../../Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-44827621) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`le_card_of_mem_basicDoubleCoset`](../HeckeGL.lean/25-le_card_of_mem_basicDoubleCoset.md#frag-cdb9ba2c) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`heckeSplit_eq_heckeFun`](03-heckeSplit_eq_heckeFun.md#frag-135c8886)
 - [`heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-47388c06) · `src/Lib/Adelic/Hecke/Basic.lean`
@@ -68,7 +69,7 @@ theorem heckeSplit_mem_of_heckePolyOp (N : Submodule ℂ (Module.End ℂ W))
     (hN_mem : ∀ X : ℂ, heckePolyOp π hw X ∈ N) (i : ℕ) :
     heckeSplit π hw i ∈ N := by
 ```
-<sub>`frag:30f5fc59` · L512–519 · uses [`heckePolyOp`](19-heckePolyEval-and-2-more.md#frag-28dd49d4), [`heckeSplit`](02-maxCompactAt-and-1-more.md#frag-bf7b5008)</sub>
+<sub>`frag:30f5fc59` · L512–519 · uses [`heckePolyOp`](19-heckePolyEval-and-2-more.md#frag-28dd49d4), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`heckeSplit`](02-maxCompactAt-and-1-more.md#frag-bf7b5008)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +112,7 @@ TODO(agent): one line saying what this block is.
       Set.eq_empty_of_forall_notMem fun g hg ↦ (le_card_of_mem_basicDoubleCoset hg).not_gt h_gt
     simp [heckeSplit_eq_heckeFun, h_empty, heckeFun]
 ```
-<sub>`frag:e25cb21e` · L521–543 · uses [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`heckeSplit`](02-maxCompactAt-and-1-more.md#frag-bf7b5008), [`heckePolyOp`](19-heckePolyEval-and-2-more.md#frag-28dd49d4), [`heckePolyEval`](19-heckePolyEval-and-2-more.md#frag-08554c08), [`FinPlace.q_bounds`](../../../Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-44827621), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`le_card_of_mem_basicDoubleCoset`](../HeckeGL.lean/25-le_card_of_mem_basicDoubleCoset.md#frag-cdb9ba2c), [`heckeSplit_eq_heckeFun`](03-heckeSplit_eq_heckeFun.md#frag-135c8886) +1 more</sub>
+<sub>`frag:e25cb21e` · L521–543 · uses [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`heckeSplit`](02-maxCompactAt-and-1-more.md#frag-bf7b5008), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`heckePolyOp`](19-heckePolyEval-and-2-more.md#frag-28dd49d4), [`heckePolyEval`](19-heckePolyEval-and-2-more.md#frag-08554c08), [`FinPlace.q_bounds`](../../../Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-44827621), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

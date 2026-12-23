@@ -50,6 +50,7 @@ content_hash: fdf75cb340f5
 - [`inner_trivialLift`](22-inner_trivialLift.md#frag-ae5d3fb9)
 - [`LValueData.trivialLift_eq_smul_thetaLift`](../CharacterLiftNorm.lean/07-LValueData.trivialLift_eq_smul_thetaLift.md#frag-db27a3d8) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`CriticalPair.smul_apply_trivialLiftClassSum`](../TwistedValueHeights.lean/08-CriticalPair.smul_apply_trivialLiftClassSum.md#frag-6445269f) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`inner_pointForm_kernelForm`](../TwistedValueHeights.lean/13-inner_pointForm_kernelForm.md#frag-d80bddda) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 <!-- /frag:links -->
 
 <a id="frag-997f1010"></a>

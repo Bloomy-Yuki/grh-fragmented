@@ -38,7 +38,7 @@ content_hash: 4485d5e8672b
 
 **Depends on:**
 - [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc)
-- [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`star_dotProduct_apply`](02-mem_O-_of_eq_zero_of_ne-and-4-more.md#frag-07d4cedf)
 
 **Used by:**
@@ -60,7 +60,7 @@ lemma IsNeighbourVector.star_dotProduct_sub_eq_zero_of_ne (hb : IsNeighbourVecto
     (hx : IsNeighbourVector w x) (u : FinPlace E) (hu : u ≠ w) : (star b ⬝ᵥ (x - b)) u = 0 := by
   simp [star_dotProduct_apply, hx.eq_zero_of_ne _ u hu, hb.eq_zero_of_ne _ u hu]
 ```
-<sub>`frag:c964aaee` · L336–339 · uses [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`star_dotProduct_apply`](02-mem_O-_of_eq_zero_of_ne-and-4-more.md#frag-07d4cedf)</sub>
+<sub>`frag:c964aaee` · L336–339 · uses [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`star_dotProduct_apply`](02-mem_O-_of_eq_zero_of_ne-and-4-more.md#frag-07d4cedf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

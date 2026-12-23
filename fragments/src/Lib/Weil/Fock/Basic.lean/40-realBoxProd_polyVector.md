@@ -38,7 +38,9 @@ content_hash: 404f9ae47e4e
 **Depends on:**
 - [`realBoxProd`](30-realBoxProd.md#frag-3e8ce089)
 - [`polyVector`](26-polyVector.md#frag-5dc10160)
+- [`ext`](../../Construction/HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-433397df) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`OrthogonalSum.tmul_apply`](../../Construction/WeilOperators.lean/25-OrthogonalSum.tmul_apply.md#frag-3ce41453) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`holomorphicCoord_eq`](04-holomorphicCoord_eq.md#frag-ba7b1710)
 - [`realVac`](03-realVac-and-2-more.md#frag-2d111554)
 
@@ -99,7 +101,7 @@ end New.Fock
 
 end
 ```
-<sub>`frag:d6a16f8d` · L992–1005 · uses [`realBoxProd`](30-realBoxProd.md#frag-3e8ce089), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`holomorphicCoord_eq`](04-holomorphicCoord_eq.md#frag-ba7b1710), [`realVac`](03-realVac-and-2-more.md#frag-2d111554)</sub>
+<sub>`frag:d6a16f8d` · L992–1005 · uses [`ext`](../../Construction/HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-433397df), [`realBoxProd`](30-realBoxProd.md#frag-3e8ce089), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`OrthogonalSum.tmul_apply`](../../Construction/WeilOperators.lean/25-OrthogonalSum.tmul_apply.md#frag-3ce41453), [`holomorphicCoord_eq`](04-holomorphicCoord_eq.md#frag-ba7b1710), [`realVac`](03-realVac-and-2-more.md#frag-2d111554)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

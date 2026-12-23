@@ -38,6 +38,7 @@ content_hash: 566f0d8bfd3c
 
 **Depends on:**
 - [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ResField`, `LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500)
 - [`exists_card_eq_finrank`](19-exists_card_eq_finrank.md#frag-eacf88c9)
@@ -67,7 +68,7 @@ TODO(agent): one line saying what this block is.
 lemma exists_mem_basicDoubleCoset_residueKer_eq :
     ∃ k ∈ basicDoubleCoset n w (finrank (ResField w) U), residueKer k.val = U := by
 ```
-<sub>`frag:48927531` · L396–399 · uses [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500)</sub>
+<sub>`frag:48927531` · L396–399 · uses [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +99,7 @@ TODO(agent): one line saying what this block is.
     exists_residueKer_eq_and_inv_mul_mem_localIntGL U hd_mem hd_finrank
   exact ⟨k, hk_mem, hk_ker⟩
 ```
-<sub>`frag:3ddf7c8a` · L401–411 · uses [`exists_card_eq_finrank`](19-exists_card_eq_finrank.md#frag-eacf88c9), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`diagGL_ite_mem_basicDoubleCoset`](13-diagGL_ite_mem_basicDoubleCoset.md#frag-c6b5c043), [`v_uniformizer`](../../../Adelic/Adeles/Basic.lean/07-v_uniformizer.md#frag-918d1e87) +3 more</sub>
+<sub>`frag:3ddf7c8a` · L401–411 · uses [`exists_card_eq_finrank`](19-exists_card_eq_finrank.md#frag-eacf88c9), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`diagGL_ite_mem_basicDoubleCoset`](13-diagGL_ite_mem_basicDoubleCoset.md#frag-c6b5c043) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

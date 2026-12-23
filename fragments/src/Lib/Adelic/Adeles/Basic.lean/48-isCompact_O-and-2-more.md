@@ -192,7 +192,7 @@ TODO(agent): one line saying what this block is.
 @[fun_prop]
 lemma continuous_evalAt : Continuous (evalAt w) := continuous_eval w
 ```
-<sub>`frag:75296ff6` · L721–722 · uses [`evalAt`](08-evalAt.md#frag-f93e6d91)</sub>
+<sub>`frag:75296ff6` · L721–722 · uses [`evalAt`](08-evalAt.md#frag-f93e6d91), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,10 @@ content_hash: e62624249b1c
 
 **Depends on:**
 - [`formsOfLevel`, `repOff`](07-repOff-and-2-more.md#frag-a63a3713)
+- [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca)
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
+- [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelSpace`](../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`Space.formTranslation`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`stdLevel`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -69,7 +73,7 @@ lemma formsOfLevel_le_levelSpace :
       levelSpace (V.formTranslation κ)
         (stdLevel E n ⊓ trivialOn n ↑((Set.finite_range L).toFinset ∪ D.places)) := by
 ```
-<sub>`frag:11dd994d` · L349–355 · uses [`formsOfLevel`](07-repOff-and-2-more.md#frag-a63a3713), [`levelSpace`](../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`Space.formTranslation`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098), [`stdLevel`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.trivialOn`](../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57)</sub>
+<sub>`frag:11dd994d` · L349–355 · uses [`formsOfLevel`](07-repOff-and-2-more.md#frag-a63a3713), [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`levelSpace`](../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`Space.formTranslation`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098), [`stdLevel`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +105,7 @@ TODO(agent): one line saying what this block is.
     _ = f := h_fix
     _ = _ := by simp
 ```
-<sub>`frag:52caf256` · L357–368 · uses [`mem_levelSpace`](../../Adelic/Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-e1002804), [`Gf.trivialOn`](../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`levelOf`](../../Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`inf_trivialOn_le_levelOf`](../../Adelic/Unitary/CongruenceLevels.lean/21-inf_trivialOn_le_levelOf-and-1-more.md#frag-b1dfc331), [`repOff`](07-repOff-and-2-more.md#frag-6c833e84), [`Space.formTranslation`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098), [`repOff_eq_of_mem_trivialOn`](09-repOff_eq_of_mem_trivialOn.md#frag-3308b9ad)</sub>
+<sub>`frag:52caf256` · L357–368 · uses [`mem_levelSpace`](../../Adelic/Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-e1002804), [`Gf.trivialOn`](../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`levelOf`](../../Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`inf_trivialOn_le_levelOf`](../../Adelic/Unitary/CongruenceLevels.lean/21-inf_trivialOn_le_levelOf-and-1-more.md#frag-b1dfc331) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

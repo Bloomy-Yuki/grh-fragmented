@@ -46,7 +46,9 @@ content_hash: 7faba18c0a52
 - [`Space.nonempty_cuspFrame`](12-Space.nonempty_cuspFrame.md#frag-9894bd7a)
 - [`Space.CuspFrame.radicalCovered`](20-Space.CuspFrame.radicalCovered.md#frag-2397e0de)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`Space.IsCuspidal.norm_le_of_firstMinimum_lt`](26-Space.IsCuspidal.norm_le_of_firstMinimum_lt.md#frag-4643176d)
+- [`exists_cuspFrame_of_height`](32-exists_cuspFrame_of_height.md#frag-42634a26)
 <!-- /frag:links -->
 
 <a id="frag-c7acf2e5"></a>

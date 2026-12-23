@@ -47,6 +47,7 @@ content_hash: d08d149d1acd
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`AutChar.HasWeight`](../../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`IsSharp`](../Doubling.lean/07-IsSharp.md#frag-8d23a03e) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`Form`](../../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
@@ -99,7 +100,7 @@ lemma rallis_inner_product_cosetTerm {γ : NumberField.InfinitePlace E → ℤ} 
           HasSum (fun q : Gf E n ⧸ localLevel n S₀ᶜ ↦ A * c * cosetTerm (card m) b S₀ᶜ y' y q)
             (T.petersson (L y') (L y)) := by
 ```
-<sub>`frag:c3501498` · L447–467 · uses [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`IsEdge`](../../../Weil/Lift.lean/16-IsEdge.md#frag-257b496c), [`realPairWeil`](../../../Weil/DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +11 more</sub>
+<sub>`frag:c3501498` · L447–467 · uses [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`IsEdge`](../../../Weil/Lift.lean/16-IsEdge.md#frag-257b496c), [`realPairWeil`](../../../Weil/DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -138,7 +139,7 @@ TODO(agent): one line saying what this block is.
 
 end New.SiegelWeil
 ```
-<sub>`frag:f2f1d5d4` · L469–487 · uses [`exists_petersson_formLift_eq_rallisSeries`](13-exists_petersson_formLift_eq_rallisSeries.md#frag-f3b41e25), [`Form`](../../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`petersson`](../../../Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0), [`rallisSeries`](../../UnramifiedSeries/VacuumCoefficients.lean/10-rallisSeries.md#frag-b169a956), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`vacuumCoeff`](../../UnramifiedSeries/VacuumCoefficients.lean/03-vacuumCoeff-and-1-more.md#frag-063b1d90), [`cosetRep`](../../UnramifiedSeries/VacuumCoefficients.lean/03-vacuumCoeff-and-1-more.md#frag-84c491a4) +2 more</sub>
+<sub>`frag:f2f1d5d4` · L469–487 · uses [`exists_petersson_formLift_eq_rallisSeries`](13-exists_petersson_formLift_eq_rallisSeries.md#frag-f3b41e25), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Form`](../../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`petersson`](../../../Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0), [`rallisSeries`](../../UnramifiedSeries/VacuumCoefficients.lean/10-rallisSeries.md#frag-b169a956), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`vacuumCoeff`](../../UnramifiedSeries/VacuumCoefficients.lean/03-vacuumCoeff-and-1-more.md#frag-063b1d90) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

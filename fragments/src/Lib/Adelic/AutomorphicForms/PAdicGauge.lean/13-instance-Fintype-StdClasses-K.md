@@ -39,6 +39,7 @@ content_hash: 7a1849197aba
 - [`HasFiniteType`](../../Hecke/ClassSums.lean/05-HasFiniteType.md#frag-33e1af72) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`stdRatPoints`](../../Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`StdClasses`](11-StdClasses.md#frag-314cf58a)
+- [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -56,7 +57,7 @@ variable [HasFiniteType stdRatPoints K] [Fact (χ =ᶠ[nhds 1] 1)]
 
 noncomputable instance : Fintype (StdClasses K) := @.ofFinite _ HasFiniteType.finite_classes
 ```
-<sub>`frag:86d85663` · L267–269 · uses [`HasFiniteType`](../../Hecke/ClassSums.lean/05-HasFiniteType.md#frag-33e1af72), [`stdRatPoints`](../../Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`StdClasses`](11-StdClasses.md#frag-314cf58a)</sub>
+<sub>`frag:86d85663` · L267–269 · uses [`HasFiniteType`](../../Hecke/ClassSums.lean/05-HasFiniteType.md#frag-33e1af72), [`stdRatPoints`](../../Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`StdClasses`](11-StdClasses.md#frag-314cf58a), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

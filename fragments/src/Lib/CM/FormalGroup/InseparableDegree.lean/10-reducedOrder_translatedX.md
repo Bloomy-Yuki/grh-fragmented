@@ -38,6 +38,7 @@ content_hash: 1d3214284a70
 **Depends on:**
 - [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`reducedOrder`](03-reducedOrder.md#frag-df3cdc4e)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`translatedX`, `translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad) · `src/Lib/CM/Sigma/Basic.lean`
 - [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
@@ -72,7 +73,7 @@ variable [PrimeSevenModEight d]
 modulo the maximal ideal) two. -/
 lemma reducedOrder_translatedX : C.reducedOrder (taylorVia ιₚ C.translatedX) = 2 := by
 ```
-<sub>`frag:41093e7f` · L161–165 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`reducedOrder`](03-reducedOrder.md#frag-df3cdc4e), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad)</sub>
+<sub>`frag:41093e7f` · L161–165 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`reducedOrder`](03-reducedOrder.md#frag-df3cdc4e), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +111,7 @@ TODO(agent): one line saying what this block is.
     C.reducedOrder x = C.reducedOrder (x * u) := by rw [C.reducedOrder_mul hx hu, hu₀, add_zero]
     _ = 2 := by rw [h_cubic, C.reducedOrder_mul hy hy, hy₁, one_add_one_eq_two]
 ```
-<sub>`frag:7d364452` · L167–184 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`taylorVia_translatedX_mem_integralSeriesRing`](../IntegralParameter.lean/18-taylorVia_translatedX_mem_integralSeriesRing.md#frag-3e94fcb6), [`isSeriesGenerator_translatedY`](../IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b), [`norm_a₁_le_one`](../../Integrality/TorsionValues.lean/04-norm_a1_le_one.md#frag-0f32a041), [`taylorVia_curve_eq`](../../Sigma/ThetaSections.lean/51-taylorVia_curve_eq.md#frag-1ecafa72) +7 more</sub>
+<sub>`frag:7d364452` · L167–184 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`taylorVia_translatedX_mem_integralSeriesRing`](../IntegralParameter.lean/18-taylorVia_translatedX_mem_integralSeriesRing.md#frag-3e94fcb6), [`isSeriesGenerator_translatedY`](../IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b), [`norm_a₁_le_one`](../../Integrality/TorsionValues.lean/04-norm_a1_le_one.md#frag-0f32a041) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

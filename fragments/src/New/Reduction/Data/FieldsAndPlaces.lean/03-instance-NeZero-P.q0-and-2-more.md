@@ -102,7 +102,7 @@ instance instPrimeSevenModEight : PrimeSevenModEight P.d where
   out := P.d_prime
   mod_eight := by grind [→ dvd_trans]
 ```
-<sub>`frag:f4d85008` · L87–92 · uses [`PrimeSevenModEight`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44)</sub>
+<sub>`frag:f4d85008` · L87–92 · uses [`PrimeSevenModEight`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

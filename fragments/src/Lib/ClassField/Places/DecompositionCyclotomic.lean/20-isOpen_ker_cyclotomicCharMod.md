@@ -37,6 +37,7 @@ content_hash: fbba97c9d25e
 
 **Depends on:**
 - [`cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`IsProGalois`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`cyclotomicCharMod_eq_of_isPrimitiveRoot`](07-cyclotomicCharMod_eq_of_isPrimitiveRoot.md#frag-2bd03887)
 
 **Used by:**
@@ -71,7 +72,7 @@ instance isOpen_ker_cyclotomicCharMod : Fact (cyclotomicCharMod (Γ := Γ) Ω N)
   refine ⟨isOpen_mono (fun g (hg : g • ζ = ζ) ↦ ?_) (G.isOpen_stabilizer ζ)⟩
   simpa using cyclotomicCharMod_eq_of_isPrimitiveRoot (g := g) (a := 1) hζ (by simpa)
 ```
-<sub>`frag:406d6e8a` · L363–371 · uses [`cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`cyclotomicCharMod_eq_of_isPrimitiveRoot`](07-cyclotomicCharMod_eq_of_isPrimitiveRoot.md#frag-2bd03887)</sub>
+<sub>`frag:406d6e8a` · L363–371 · uses [`cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`IsProGalois`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1), [`cyclotomicCharMod_eq_of_isPrimitiveRoot`](07-cyclotomicCharMod_eq_of_isPrimitiveRoot.md#frag-2bd03887)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

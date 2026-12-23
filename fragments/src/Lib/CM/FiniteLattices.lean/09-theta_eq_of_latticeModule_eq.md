@@ -38,6 +38,7 @@ content_hash: d8d79c46f865
 
 **Depends on:**
 - [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20) · `src/Lib/CM/GoodReduction.lean`
+- [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`θ`, `sections`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
 - [`area_eq_of_latticeModule_eq`](08-area_eq_of_latticeModule_eq.md#frag-79ad274d)
 - [`comp_mul_mem_sections`](../Sigma/ThetaSections.lean/33-comp_mul_mem_sections.md#frag-c716ac1d) · `src/Lib/CM/Sigma/ThetaSections.lean`
@@ -60,7 +61,7 @@ TODO(agent): one line saying what this block is.
 /-- The theta function `θ` of a CM lattice depends only on the underlying lattice. -/
 lemma theta_eq_of_latticeModule_eq (h : C.latticeModule = D.latticeModule) : C.θ = D.θ := by
 ```
-<sub>`frag:fa491425` · L160–161 · uses [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20), [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
+<sub>`frag:fa491425` · L160–161 · uses [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ TODO(agent): one line saying what this block is.
   have hc_one : c = 1 := by simpa [theta_zero] using congrFun hc 0
   simpa [hc_one] using hc
 ```
-<sub>`frag:1896cab2` · L163–175 · uses [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20), [`area_eq_of_latticeModule_eq`](08-area_eq_of_latticeModule_eq.md#frag-79ad274d), [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`sections`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`comp_mul_mem_sections`](../Sigma/ThetaSections.lean/33-comp_mul_mem_sections.md#frag-c716ac1d), [`theta_mem`](../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-9c34ae63), [`theta_zero`](../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-78e1a34a), [`IsAppellHumbert.finrank_thetaSpace_nsmul`](../Sigma/Basic.lean/12-IsAppellHumbert.finrank_thetaSpace_nsmul.md#frag-6a0167b2)</sub>
+<sub>`frag:1896cab2` · L163–175 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20), [`area_eq_of_latticeModule_eq`](08-area_eq_of_latticeModule_eq.md#frag-79ad274d), [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`sections`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`comp_mul_mem_sections`](../Sigma/ThetaSections.lean/33-comp_mul_mem_sections.md#frag-c716ac1d), [`theta_mem`](../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-9c34ae63), [`theta_zero`](../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-78e1a34a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

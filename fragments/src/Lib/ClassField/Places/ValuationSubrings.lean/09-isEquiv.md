@@ -37,11 +37,14 @@ content_hash: c9f84b2789dc
 
 **Depends on:**
 - [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`algebraMap_ringOfIntegers_mem`](02-algebraMap_ringOfIntegers_mem.md#frag-e3147c0d)
 
 **Used by:**
 - [`ordRat_ofBase`](../DecompositionCompletion.lean/31-ordRat_ofBase.md#frag-d88f6d90) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`valuationVia_eq_one_iff`, `isUniformiser_iff`](10-valuationVia_eq_one_iff-and-6-more.md#frag-7fa3b1a4)
+- [`IsPlaceOver.exists_smul`](22-IsPlaceOver.exists_smul.md#frag-2a9f5cf3)
+- [`isEquiv_placeOfEmb`](25-isEquiv_placeOfEmb-and-1-more.md#frag-98b83728)
 - [`apply_sqrt_eq_self_of_mem_pow`](../../../GaloisRep/Main/QuadraticStep.lean/07-apply_sqrt_eq_self_of_mem_pow.md#frag-1e642fc7) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
 - [`New.Selmer.valuation_pow_sub_one_lt_one_of_isFrob`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/06-New.Selmer.valuation_pow_sub_one_lt_one_of_isFrob.md#frag-f7b6db21) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 <!-- /frag:links -->
@@ -59,7 +62,7 @@ TODO(agent): one line saying what this block is.
 lemma isEquiv [NumberField K] (h : IsPlaceOver A v) :
     (A.valuation.comap (algebraMap K Ω)).IsEquiv (v.valuation K) := by
 ```
-<sub>`frag:711a9363` · L149–151 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2)</sub>
+<sub>`frag:711a9363` · L149–151 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +103,7 @@ TODO(agent): one line saying what this block is.
   simp [isEquiv_iff_valuationSubring, ← v.valuationSubringAtPrime_eq_valuationSubring,
     SetLike.ext_iff, h_eq]
 ```
-<sub>`frag:deb9cf29` · L153–173 · uses [`algebraMap_ringOfIntegers_mem`](02-algebraMap_ringOfIntegers_mem.md#frag-e3147c0d)</sub>
+<sub>`frag:deb9cf29` · L153–173 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`algebraMap_ringOfIntegers_mem`](02-algebraMap_ringOfIntegers_mem.md#frag-e3147c0d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

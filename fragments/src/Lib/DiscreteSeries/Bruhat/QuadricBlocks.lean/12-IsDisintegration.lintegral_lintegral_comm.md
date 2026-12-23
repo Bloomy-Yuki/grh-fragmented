@@ -41,7 +41,8 @@ content_hash: 037c167352d8
 - [`quadricIndex`](09-quadricIndex.md#frag-6b278f27)
 - [`IsDisintegration.lintegral_quadricIndex`](11-IsDisintegration.lintegral_quadricIndex.md#frag-812f93da)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsDisintegration.isSolvedIn_quadricMeasure`](16-IsDisintegration.isSolvedIn_quadricMeasure.md#frag-553353fb)
 <!-- /frag:links -->
 
 <a id="frag-2be4f942"></a>

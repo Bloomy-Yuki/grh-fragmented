@@ -47,6 +47,7 @@ content_hash: 2f1739abba83
 - [`taylorAtZero_comp_mul`](../../../General/Analysis/MeanValueAndTaylor.lean/06-taylorAtZero_comp_mul.md#frag-412d68f1) · `src/Lib/General/Analysis/MeanValueAndTaylor.lean`
 - [`exists_taylorVia_eq_theta_pow_mul`](../IntegralSections.lean/29-exists_taylorVia_eq_theta_pow_mul.md#frag-7e23afdd) · `src/Lib/CM/Integrality/IntegralSections.lean`
 - [`twistedTranslate_comp_mem`](../../Sigma/ThetaSections.lean/49-twistedTranslate_comp_mem.md#frag-2d908c17) · `src/Lib/CM/Sigma/ThetaSections.lean`
+- [`HasIntegralValues.comp_isogeny`](../TorsionValues.lean/15-HasIntegralValues.mul-and-2-more.md#frag-988f6e41) · `src/Lib/CM/Integrality/TorsionValues.lean`
 
 **Used by:**
 - [`CMLattice.exists_prod_twistedTranslate_eq_thetaProd_mul`](../../../../New/Derivatives/Vacuum/StandardDataProducts.lean/06-CMLattice.exists_prod_twistedTranslate_eq_thetaProd_mul.md#frag-aac84a88) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
@@ -112,7 +113,7 @@ TODO(agent): one line saying what this block is.
 
 end New.CMLattice
 ```
-<sub>`frag:6e3b4810` · L158–177 · uses [`area_pos`](../../Sigma/Basic.lean/04-area_pos.md#frag-e129ebc3), [`IsTorsion`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-77d875d3), [`HasIntegralValues`](../TorsionValues.lean/14-HasIntegralValues.md#frag-1414eebd), [`twistedTranslate`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`hasIntegralValues_theta`](../TorsionValues.lean/28-hasIntegralValues_sigma-and-1-more.md#frag-17360690), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`taylorAtZero_comp_mul`](../../../General/Analysis/MeanValueAndTaylor.lean/06-taylorAtZero_comp_mul.md#frag-412d68f1) +2 more</sub>
+<sub>`frag:6e3b4810` · L158–177 · uses [`area_pos`](../../Sigma/Basic.lean/04-area_pos.md#frag-e129ebc3), [`IsTorsion`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-77d875d3), [`HasIntegralValues`](../TorsionValues.lean/14-HasIntegralValues.md#frag-1414eebd), [`twistedTranslate`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`hasIntegralValues_theta`](../TorsionValues.lean/28-hasIntegralValues_sigma-and-1-more.md#frag-17360690), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`taylorAtZero_comp_mul`](../../../General/Analysis/MeanValueAndTaylor.lean/06-taylorAtZero_comp_mul.md#frag-412d68f1) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -43,8 +43,18 @@ content_hash: 7b896c969e20
 - [`linearFrob`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-070596fe) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`WittFq`](../../../../Lib/PadicHodge/Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`mem_liftIdeal_iff`](../CupProductBound.lean/23-mem_liftIdeal_iff-and-2-more.md#frag-e3eeecf5) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`constantAt_mem_stdOrdersPart`](../CupProductBound.lean/27-constantAt_mem_stdOrdersPart.md#frag-360a4e2c) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`frobKisinAinf_zero`](../../../../Lib/PadicHodge/Kisin/Modules.lean/26-gal_smul_mem_letterPart-and-3-more.md#frag-7bb8d438) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`mem_withOrders_stdOrders_iff`](../HodgeExpansion.lean/14-mem_withOrders_stdOrders_iff.md#frag-24e40f58) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`exists_z_smul_eq_sum_tameGen`](05-exists_z_smul_eq_sum_tameGen.md#frag-0248cffc)
 - [`FrobGroup.inr`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fda255ae) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`constantAt`](../CupProductBound.lean/22-constantAt-and-2-more.md#frag-03c16b50) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`smul_letterProj`](../../../../Lib/PadicHodge/Kisin/Modules.lean/21-smul_letterProj.md#frag-1617aa80) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`mem_letterPart_iff_letterProj`](../../../../Lib/PadicHodge/Kisin/Modules.lean/25-mem_letterPart_iff_letterProj.md#frag-43ebac39) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`letterProj_mem_letterPart`](../../../../Lib/PadicHodge/Kisin/Modules.lean/24-letterProj_mem_letterPart.md#frag-0748b9b6) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`frobGroup_smul_smul`](../../../../Lib/PadicHodge/Kisin/Modules.lean/10-frobGroup_smul_smul.md#frag-3b4cd8af) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`letterProj_mem_withOrders`](../HodgeExpansion.lean/18-letterProj_mem_withOrders.md#frag-be8b0e15) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`isUnit_algebraMap_wittCFlat_of_not_p_dvd`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/41-isUnit_algebraMap_wittCFlat_of_not_p_dvd.md#frag-37f8c93a) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
@@ -162,7 +172,7 @@ TODO(agent): one line saying what this block is.
       simp only [hzy, map_sum, LinearMap.map_smul_of_tower, h_act, sum_smul, smul_assoc]
     _ = d.z.val • b • S.constantAt i c := by simp [h_sum, mul_smul]
 ```
-<sub>`frag:493b576a` · L319–380 · uses [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`WittFq`](../../../../Lib/PadicHodge/Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`exists_z_smul_eq_sum_tameGen`](05-exists_z_smul_eq_sum_tameGen.md#frag-0248cffc), [`FrobGroup.inr`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fda255ae), [`isUnit_algebraMap_wittCFlat_of_not_p_dvd`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/41-isUnit_algebraMap_wittCFlat_of_not_p_dvd.md#frag-37f8c93a)</sub>
+<sub>`frag:493b576a` · L319–380 · uses [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`WittFq`](../../../../Lib/PadicHodge/Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`mem_liftIdeal_iff`](../CupProductBound.lean/23-mem_liftIdeal_iff-and-2-more.md#frag-e3eeecf5), [`constantAt_mem_stdOrdersPart`](../CupProductBound.lean/27-constantAt_mem_stdOrdersPart.md#frag-360a4e2c), [`frobKisinAinf_zero`](../../../../Lib/PadicHodge/Kisin/Modules.lean/26-gal_smul_mem_letterPart-and-3-more.md#frag-7bb8d438), [`mem_withOrders_stdOrders_iff`](../HodgeExpansion.lean/14-mem_withOrders_stdOrders_iff.md#frag-24e40f58), [`exists_z_smul_eq_sum_tameGen`](05-exists_z_smul_eq_sum_tameGen.md#frag-0248cffc), [`FrobGroup.inr`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fda255ae) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

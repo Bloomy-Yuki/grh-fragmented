@@ -37,7 +37,7 @@ content_hash: 6f272fbf54cb
 
 **Depends on:**
 - [`LocField`, `LocInt`, `FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsSaturating`](23-IsSaturating.md#frag-782e735a)
 - [`glMultiplier`](36-glMultiplier.md#frag-56117ab7)
@@ -75,7 +75,7 @@ lemma glMultiplier_eq_pow_of_local {y : (Matrix ι ι (LocField w))ˣ}
     (h_sat : IsSaturating (LocInt w).matrix (b.map (evalAt w)) y) :
     glMultiplier b = (υ.atUniformizer w * √w.q) ^ (-(v y.val.det).log).toNat := by
 ```
-<sub>`frag:7a35ac24` · L966–973 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`IsSaturating`](23-IsSaturating.md#frag-782e735a), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`glMultiplier`](36-glMultiplier.md#frag-56117ab7), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52)</sub>
+<sub>`frag:7a35ac24` · L966–973 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`IsSaturating`](23-IsSaturating.md#frag-782e735a), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`glMultiplier`](36-glMultiplier.md#frag-56117ab7), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +111,7 @@ TODO(agent): one line saying what this block is.
     rw [ideleAbs_locFullIdele, ← h_norm, Real.sqrt_inv, Complex.ofReal_inv]
   rw [glMultiplier, chiFin_congr h_val, map_pow, h_unif]
 ```
-<sub>`frag:3e5c3150` · L975–990 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`saturatingElem`](32-saturatingElem.md#frag-6c2104cf), [`locIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`IsIntMatrix.det_mem`](../../../General/Measure/HaarModulus.lean/21-IsIntMatrix.det_mem-and-1-more.md#frag-d1363115), [`IsSaturating.val_mem`](24-IsSaturating.inv_mul_mem-and-9-more.md#frag-dacf36f2), [`IsSaturating.v_det_saturatingElem`](33-IsSaturating.v_det_saturatingElem-and-1-more.md#frag-1f4d6ec3), [`v_det_saturatingElem_eq_one`](33-IsSaturating.v_det_saturatingElem-and-1-more.md#frag-ee34b247) +8 more</sub>
+<sub>`frag:3e5c3150` · L975–990 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`saturatingElem`](32-saturatingElem.md#frag-6c2104cf), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`locIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`IsIntMatrix.det_mem`](../../../General/Measure/HaarModulus.lean/21-IsIntMatrix.det_mem-and-1-more.md#frag-d1363115), [`IsSaturating.val_mem`](24-IsSaturating.inv_mul_mem-and-9-more.md#frag-dacf36f2), [`IsSaturating.v_det_saturatingElem`](33-IsSaturating.v_det_saturatingElem-and-1-more.md#frag-1f4d6ec3) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 5fcab9b64995
 
 **Depends on:**
 - [`IsChartPresentation`](21-IsChartPresentation.md#frag-cfe38127)
+- [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
 - [`exists_isFlatClosure`](31-exists_isFlatClosure.md#frag-5318b35a)
@@ -64,7 +65,7 @@ lemma isReduced_of_isChartPresentation (hu : ∀ c : J, IsChartPresentation L s 
 
 end Charts
 ```
-<sub>`frag:f4acac92` · L627–637 · uses [`IsChartPresentation`](21-IsChartPresentation.md#frag-cfe38127)</sub>
+<sub>`frag:f4acac92` · L627–637 · uses [`IsChartPresentation`](21-IsChartPresentation.md#frag-cfe38127), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

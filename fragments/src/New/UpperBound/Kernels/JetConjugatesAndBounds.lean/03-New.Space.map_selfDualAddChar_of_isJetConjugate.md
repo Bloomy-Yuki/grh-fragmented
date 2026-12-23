@@ -39,14 +39,16 @@ content_hash: 641d715e21ac
 **Depends on:**
 - [`CMType`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
-- [`𝒮`, `finVec`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`𝒮`, `finVec`, `ϱ`, `heisenbergRep`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsJetConjugate`](../../../../Lib/Weil/Construction/ThetaJets.lean/06-IsJetConjugate.md#frag-a2820de0) · `src/Lib/Weil/Construction/ThetaJets.lean`
 - [`selfDualAddChar`, `half`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`isLocallyConstant_rho_finVec`](../../../../Lib/Weil/Construction/VacuumProjections.lean/51-isLocallyConstant_rho_finVec.md#frag-02bb59de) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`exists_natCast_smul_mem_of_isCompact`](../../../../Lib/Adelic/Adeles/Basic.lean/51-exists_natCast_smul_mem_of_isCompact.md#frag-acf10239) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isUnit_natCast_finAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/50-algebraMap_mem_O-and-2-more.md#frag-a1e2ef81) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Space.jetSeries`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-b39ef381) · `src/Lib/Weil/Construction/ThetaJets.lean`
 - [`eq_zero_of_jetSeries_eq_zero`](../../../Derivatives/Vacuum/TightFrames.lean/22-eq_zero_of_jetSeries_eq_zero.md#frag-700d2643) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`rho_finVec_mem_finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/49-rho_finVec_mem_finitePart.md#frag-f5adb0a6) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`rho_finVec_rho_finVec`](../../../../Lib/Weil/Construction/VacuumProjections.lean/02-heisenbergRep_left_rho-and-2-more.md#frag-16d628f9) · `src/Lib/Weil/Construction/VacuumProjections.lean`
@@ -81,7 +83,7 @@ lemma New.Space.map_selfDualAddChar_of_isJetConjugate {E : Type} [Field E] [CMTy
       ((stdSpace E Unit).ϱ (finVec x) F) ((stdSpace E Unit).ϱ (finVec (b • x)) F'))
     (z : 𝔸f E) : σ (selfDualAddChar E z) = selfDualAddChar E (b * star b * z) := by
 ```
-<sub>`frag:987e9701` · L94–108 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`IsJetConjugate`](../../../../Lib/Weil/Construction/ThetaJets.lean/06-IsJetConjugate.md#frag-a2820de0), [`finVec`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`selfDualAddChar`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12)</sub>
+<sub>`frag:987e9701` · L94–108 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`IsJetConjugate`](../../../../Lib/Weil/Construction/ThetaJets.lean/06-IsJetConjugate.md#frag-a2820de0), [`finVec`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`selfDualAddChar`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -133,7 +135,7 @@ TODO(agent): one line saying what this block is.
     linear_combination b * star b * ((N : 𝔸f E) * x) * two_mul_half (E := E)
   rwa [h_left, h_right] at h_cmp
 ```
-<sub>`frag:fe37433f` · L110–141 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finVec`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`isLocallyConstant_rho_finVec`](../../../../Lib/Weil/Construction/VacuumProjections.lean/51-isLocallyConstant_rho_finVec.md#frag-02bb59de), [`exists_natCast_smul_mem_of_isCompact`](../../../../Lib/Adelic/Adeles/Basic.lean/51-exists_natCast_smul_mem_of_isCompact.md#frag-acf10239), [`isUnit_natCast_finAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/50-algebraMap_mem_O-and-2-more.md#frag-a1e2ef81), [`IsJetConjugate`](../../../../Lib/Weil/Construction/ThetaJets.lean/06-IsJetConjugate.md#frag-a2820de0) +6 more</sub>
+<sub>`frag:fe37433f` · L110–141 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ϱ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finVec`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`isLocallyConstant_rho_finVec`](../../../../Lib/Weil/Construction/VacuumProjections.lean/51-isLocallyConstant_rho_finVec.md#frag-02bb59de), [`exists_natCast_smul_mem_of_isCompact`](../../../../Lib/Adelic/Adeles/Basic.lean/51-exists_natCast_smul_mem_of_isCompact.md#frag-acf10239), [`isUnit_natCast_finAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/50-algebraMap_mem_O-and-2-more.md#frag-a1e2ef81) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

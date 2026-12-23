@@ -42,6 +42,8 @@ content_hash: 98a7dd14466e
 - [`IsKilledBy`, `coeffEnd`](../../PadicHodge/Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`matrixRep`, `IsPotentiallyCrystalline`](../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-98428bc9) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsEigenQuotient.isCrystalline`](04-IsEigenQuotient.isCrystalline.md#frag-87d5cb62)
+- [`IsEigenQuotient`](02-IsEigenQuotient.md#frag-06599898)
+- [`IsCrystalline`](../../PadicHodge/Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-286170b5) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`linearFrob_pow`](../../PadicHodge/Crystalline/Regularity.lean/17-linearFrob_pow.md#frag-90c4df31) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`baseChange_linearFrob`](../../PadicHodge/Crystalline/Regularity.lean/18-baseChange_linearFrob.md#frag-9243f7e0) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`pow`](../../ClassField/Places/TameInertia.lean/20-mul-and-1-more.md#frag-c58838d1) · `src/Lib/ClassField/Places/TameInertia.lean`
@@ -125,7 +127,7 @@ TODO(agent): one line saying what this block is.
   simp only [eval₂_finsetSum, C_mul_X_pow_eq_monomial, eval₂_monomial, LinearMap.sum_apply,
     End.mul_apply, h_frob, h_coef, map_sum]
 ```
-<sub>`frag:38a08194` · L253–285 · uses [`IsPotentiallyCrystalline`](../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`matrixRep`](../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-98428bc9), [`IsEigenQuotient.isCrystalline`](04-IsEigenQuotient.isCrystalline.md#frag-87d5cb62), [`Bmax`](../../PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`linearFrob`](../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-070596fe), [`linearFrob_pow`](../../PadicHodge/Crystalline/Regularity.lean/17-linearFrob_pow.md#frag-90c4df31), [`baseChange_linearFrob`](../../PadicHodge/Crystalline/Regularity.lean/18-baseChange_linearFrob.md#frag-9243f7e0), [`pow`](../../ClassField/Places/TameInertia.lean/20-mul-and-1-more.md#frag-c58838d1) +1 more</sub>
+<sub>`frag:38a08194` · L253–285 · uses [`IsPotentiallyCrystalline`](../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`matrixRep`](../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-98428bc9), [`IsEigenQuotient.isCrystalline`](04-IsEigenQuotient.isCrystalline.md#frag-87d5cb62), [`IsEigenQuotient`](02-IsEigenQuotient.md#frag-06599898), [`IsCrystalline`](../../PadicHodge/Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-286170b5), [`Bmax`](../../PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`linearFrob`](../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-070596fe), [`linearFrob_pow`](../../PadicHodge/Crystalline/Regularity.lean/17-linearFrob_pow.md#frag-90c4df31) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

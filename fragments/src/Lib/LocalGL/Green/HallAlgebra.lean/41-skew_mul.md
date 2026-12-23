@@ -36,7 +36,8 @@ content_hash: 9cd3d83be16d
 **Source:** [`src/Lib/LocalGL/Green/HallAlgebra.lean` L1067–1091](../../../../../../src/Lib/LocalGL/Green/HallAlgebra.lean#L1067-L1091) · **File overview:** [HallAlgebra.lean](README.md)
 
 **Depends on:**
-- [`skew`, `rankInner`](25-blockAverage-and-7-more.md#frag-31b09979)
+- [`skew`, `rankInner`, `IsCuspidal`](25-blockAverage-and-7-more.md#frag-31b09979)
+- [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31)
 - [`Hall.ext`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-99ea6f00)
 - [`Hall.add_apply`](10-Hall.add_apply-and-4-more.md#frag-6b8bc6da)
 - [`Hall.mul_simClassOf`](18-Hall.mul_simClassOf.md#frag-3cbbfef6)
@@ -70,7 +71,7 @@ Zelevinsky's PSH-algebra structure on class functions of finite general linear g
 Leibniz rule is stated. -/
 lemma skew_mul : skew d c (F * H) = skew d c F * H + F * skew d c H := by
 ```
-<sub>`frag:ee2fbdbd` · L1067–1075 · uses [`skew`](25-blockAverage-and-7-more.md#frag-31b09979)</sub>
+<sub>`frag:ee2fbdbd` · L1067–1075 · uses [`skew`](25-blockAverage-and-7-more.md#frag-31b09979), [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +106,7 @@ end SkewOperator
 
 end New.Hall
 ```
-<sub>`frag:39f3a5be` · L1077–1091 · uses [`Hall.ext`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-99ea6f00), [`skew`](25-blockAverage-and-7-more.md#frag-31b09979), [`rankInner`](25-blockAverage-and-7-more.md#frag-ee12d5ec), [`Hall.add_apply`](10-Hall.add_apply-and-4-more.md#frag-6b8bc6da), [`Hall.mul_simClassOf`](18-Hall.mul_simClassOf.md#frag-3cbbfef6), [`blockAverage_mul`](29-blockAverage_mul.md#frag-a34ec7bd), [`finMean_sum`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-8ff6ab35), [`rankInner_mul_of_isCuspidal`](39-rankInner_mul_of_isCuspidal.md#frag-04688ba1) +1 more</sub>
+<sub>`frag:39f3a5be` · L1077–1091 · uses [`Hall.ext`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-99ea6f00), [`skew`](25-blockAverage-and-7-more.md#frag-31b09979), [`rankInner`](25-blockAverage-and-7-more.md#frag-ee12d5ec), [`Hall.add_apply`](10-Hall.add_apply-and-4-more.md#frag-6b8bc6da), [`Hall.mul_simClassOf`](18-Hall.mul_simClassOf.md#frag-3cbbfef6), [`blockAverage_mul`](29-blockAverage_mul.md#frag-a34ec7bd), [`finMean_sum`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-8ff6ab35), [`rankInner_mul_of_isCuspidal`](39-rankInner_mul_of_isCuspidal.md#frag-04688ba1) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

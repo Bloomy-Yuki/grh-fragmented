@@ -37,6 +37,7 @@ content_hash: 77dedc617a43
 
 **Depends on:**
 - [`of_isIntegrallyClosedIn`](../AbsIntegrallyClosed.lean/04-of_isIntegrallyClosedIn.md#frag-d63b95ea) · `src/Lib/General/Algebra/AbsIntegrallyClosed.lean`
+- [`isAlgClosed`](../AbsIntegrallyClosed.lean/03-isAlgClosed-and-1-more.md#frag-3cc66342) · `src/Lib/General/Algebra/AbsIntegrallyClosed.lean`
 
 **Used by:**
 - [`New.Selmer.exists_integral_combination_norm_ge`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/02-New.Selmer.exists_integral_combination_norm_ge.md#frag-c0211666) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
@@ -125,7 +126,7 @@ TODO(agent): one line saying what this block is.
 
 end IntegralityPrinciple
 ```
-<sub>`frag:5d0ec32c` · L67–112 · uses [`of_isIntegrallyClosedIn`](../AbsIntegrallyClosed.lean/04-of_isIntegrallyClosedIn.md#frag-d63b95ea)</sub>
+<sub>`frag:5d0ec32c` · L67–112 · uses [`of_isIntegrallyClosedIn`](../AbsIntegrallyClosed.lean/04-of_isIntegrallyClosedIn.md#frag-d63b95ea), [`isAlgClosed`](../AbsIntegrallyClosed.lean/03-isAlgClosed-and-1-more.md#frag-3cc66342)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

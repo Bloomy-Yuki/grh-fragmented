@@ -45,7 +45,8 @@ content_hash: 6c5af90e0f9d
 - [`HeightLe`](../../../Reduction/Lattices/Heights.lean/03-HeightLe.md#frag-cc0bcb79) · `src/New/Reduction/Lattices/Heights.lean`
 - [`denominatorBudget`](../../../Determinant/Twist/FitTwists.lean/06-denominatorBudget.md#frag-ff45326d) · `src/New/Determinant/Twist/FitTwists.lean`
 - [`directionAmount`, `primeSum`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-1204b435) · `src/New/Reduction/Data/AdmissibleData.lean`
-- [`CriticalPair.ratio`, `RankOneIndex`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-ed86623c) · `src/New/Determinant/Twist/FitTwists.lean`
+- [`CriticalPair.ratio`, `RankOneIndex`, `CriticalPair.IsRamified`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-ed86623c) · `src/New/Determinant/Twist/FitTwists.lean`
+- [`MFoldTwist.powTwist`](../../../Reduction/Data/LevelAndTwists.lean/24-MFoldTwist.powTwist.md#frag-5b981a53) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`ten_thousand_le_m`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-b29474d1) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`HasLiftRank`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-ea839c44) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -68,6 +69,7 @@ content_hash: 6c5af90e0f9d
 - [`sum_localPrimeSumTotal_mul_log_le`](../../../UpperBound/Size/Estimates.lean/09-sum_localPrimeSumTotal_mul_log_le.md#frag-dcd44db4) · `src/New/UpperBound/Size/Estimates.lean`
 - [`heightLe_norm_trivialLift_sq`](../AlgebraicPartSize.lean/14-heightLe_norm_trivialLift_sq.md#frag-415e21d2) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`toAutChar_one_and_toTwist_one_and_Q_one`](../../../Determinant/Twist/FitTwists.lean/02-Twist.toAutChar_one-and-3-more.md#frag-c31547c7) · `src/New/Determinant/Twist/FitTwists.lean`
 - [`ratio_eq_algPart_div`](../TwistedRatio.lean/08-ratio_eq_algPart_div.md#frag-213f4edc) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
 - [`algPart`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-ec21ebce) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
@@ -99,7 +101,7 @@ theorem heightLe_inv_ratio {θ : PrimePadicIso → D.MFoldTwist} (hθ : D.IsRegu
     HeightLe (6 * D.denominatorBudget - D.directionAmount) fun ι : PrimePadicIso ↦
       (p.ratio ((θ ι).powTwist j))⁻¹ := by
 ```
-<sub>`frag:de890c6e` · L887–899 · uses [`PrimePadicIso`](../../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`IsRegularFamily`](../../../Determinant/Twist/FitTwists.lean/12-IsRegularFamily.md#frag-0696a4d4), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`CriticalPair.IsMainPair`](../../../Determinant/Twist/FitTwists.lean/04-CriticalPair.IsMainPair.md#frag-fbcc8af4), [`HeightLe`](../../../Reduction/Lattices/Heights.lean/03-HeightLe.md#frag-cc0bcb79), [`denominatorBudget`](../../../Determinant/Twist/FitTwists.lean/06-denominatorBudget.md#frag-ff45326d) +2 more</sub>
+<sub>`frag:de890c6e` · L887–899 · uses [`PrimePadicIso`](../../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`IsRegularFamily`](../../../Determinant/Twist/FitTwists.lean/12-IsRegularFamily.md#frag-0696a4d4), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`CriticalPair.IsMainPair`](../../../Determinant/Twist/FitTwists.lean/04-CriticalPair.IsMainPair.md#frag-fbcc8af4), [`HeightLe`](../../../Reduction/Lattices/Heights.lean/03-HeightLe.md#frag-cc0bcb79), [`denominatorBudget`](../../../Determinant/Twist/FitTwists.lean/06-denominatorBudget.md#frag-ff45326d) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -194,7 +196,7 @@ TODO(agent): one line saying what this block is.
   -- `‖φ‖²` is the product of the two pairings over the pairing of the projections.
   have h_ne : inner ℂ (Ξ ι) (φ ι) * inner ℂ (φ ι) (Ξ' ι) ≠ 0 := fun h ↦ by simpa [h] using h_pos ι
 ```
-<sub>`frag:3705544e` · L901–975 · uses [`ten_thousand_le_m`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-b29474d1), [`HasLiftRank`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-ea839c44), [`RankOneIndex`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-8dab1ef6), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`finite_isChosen`](../../../Derivatives/Field/ChosenPlaces.lean/05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-96ac03f4), [`chiMLocal`](../../../Derivatives/Field/ChosenPlaces.lean/09-chiMLocal.md#frag-04eedf07), [`chiMLocal_eq_one_of_not_isChosen`](../../../Derivatives/Field/ChosenPlaces.lean/10-chiMLocal_of_isChosen-and-2-more.md#frag-1949b51a) +25 more</sub>
+<sub>`frag:3705544e` · L901–975 · uses [`ten_thousand_le_m`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-b29474d1), [`HasLiftRank`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-ea839c44), [`RankOneIndex`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-8dab1ef6), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`finite_isChosen`](../../../Derivatives/Field/ChosenPlaces.lean/05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-96ac03f4), [`chiMLocal`](../../../Derivatives/Field/ChosenPlaces.lean/09-chiMLocal.md#frag-04eedf07), [`chiMLocal_eq_one_of_not_isChosen`](../../../Derivatives/Field/ChosenPlaces.lean/10-chiMLocal_of_isChosen-and-2-more.md#frag-1949b51a) +28 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -240,7 +242,7 @@ TODO(agent): one line saying what this block is.
   rw [map_mul, norm_mul, map_natCast]
   exact mul_le_of_le_one_left (norm_nonneg _) (norm_natCast_le_one ..)
 ```
-<sub>`frag:86fed9ab` · L977–1002 · uses [`CriticalPair.ratio`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-ed86623c), [`RankOneIndex`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-8dab1ef6), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`toAutChar_one_and_toTwist_one_and_Q_one`](../../../Determinant/Twist/FitTwists.lean/02-Twist.toAutChar_one-and-3-more.md#frag-c31547c7), [`ratio_eq_algPart_div`](../TwistedRatio.lean/08-ratio_eq_algPart_div.md#frag-213f4edc), [`algPart`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-ec21ebce)</sub>
+<sub>`frag:86fed9ab` · L977–1002 · uses [`CriticalPair.ratio`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-ed86623c), [`RankOneIndex`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-8dab1ef6), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137), [`toAutChar_one_and_toTwist_one_and_Q_one`](../../../Determinant/Twist/FitTwists.lean/02-Twist.toAutChar_one-and-3-more.md#frag-c31547c7), [`ratio_eq_algPart_div`](../TwistedRatio.lean/08-ratio_eq_algPart_div.md#frag-213f4edc), [`algPart`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-ec21ebce), [`MFoldTwist.powTwist`](../../../Reduction/Data/LevelAndTwists.lean/24-MFoldTwist.powTwist.md#frag-5b981a53)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

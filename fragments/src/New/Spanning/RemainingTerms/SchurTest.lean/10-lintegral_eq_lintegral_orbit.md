@@ -38,10 +38,12 @@ content_hash: 24381209e6fa
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`_root_.New.Shape.besselHaar₀`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`orbitMeasure`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-495b9207) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`measurePreserving_pi_orbitMeasure`](../../Unfolding/AmplitudeSums.lean/04-measurePreserving_pi_orbitMeasure.md#frag-4464df1a) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`Shape.Form.besselU0`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`lintegral_boxCutoff_le_of_average`](11-lintegral_boxCutoff_le_of_average.md#frag-b1972480)
@@ -74,7 +76,7 @@ lemma lintegral_eq_lintegral_orbit
   rw [← (measurePreserving_pi_orbitMeasure 𝔰.besselHaar₀).lintegral_comp hf,
     lintegral_prod _ (by fun_prop)]
 ```
-<sub>`frag:02958000` · L245–261 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`_root_.New.Shape.besselHaar₀`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b), [`orbitMeasure`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-495b9207), [`measurePreserving_pi_orbitMeasure`](../../Unfolding/AmplitudeSums.lean/04-measurePreserving_pi_orbitMeasure.md#frag-4464df1a)</sub>
+<sub>`frag:02958000` · L245–261 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`_root_.New.Shape.besselHaar₀`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b), [`orbitMeasure`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-495b9207), [`measurePreserving_pi_orbitMeasure`](../../Unfolding/AmplitudeSums.lean/04-measurePreserving_pi_orbitMeasure.md#frag-4464df1a), [`Shape.Form.besselU0`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

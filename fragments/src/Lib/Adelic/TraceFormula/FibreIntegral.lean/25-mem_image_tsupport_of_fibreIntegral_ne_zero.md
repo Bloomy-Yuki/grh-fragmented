@@ -38,6 +38,7 @@ content_hash: cd57cce3ae7d
 
 **Depends on:**
 - [`fibreIntegral`](23-fibreIntegral-and-1-more.md#frag-104064e9)
+- [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 
 **Used by:**
 - [`IsSlice.exists_isImage`](35-IsSlice.exists_isImage.md#frag-9a854554)
@@ -62,7 +63,7 @@ lemma mem_image_tsupport_of_fibreIntegral_ne_zero {g : Γ} {y : G}
     exact h_ne (by simp only [fibreIntegral, h_all, integral_zero])
   exact ⟨(g * h, (j h)⁻¹ * y * j h), subset_tsupport _ hΨ, by simp [mul_assoc]⟩
 ```
-<sub>`frag:26221eba` · L421–429 · uses [`fibreIntegral`](23-fibreIntegral-and-1-more.md#frag-104064e9)</sub>
+<sub>`frag:26221eba` · L421–429 · uses [`fibreIntegral`](23-fibreIntegral-and-1-more.md#frag-104064e9), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

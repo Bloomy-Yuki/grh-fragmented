@@ -37,9 +37,10 @@ content_hash: ac5bf9a6953d
 
 **Depends on:**
 - [`levelSpace`, `heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`LocField`, `ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localIntGL`, `basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`heckeGL`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`ResField`, `LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`basicCosetRep`](21-basicCosetRep.md#frag-5520d580)
 - [`invTransposeGL`](../../../General/LinearAlgebra/IntegralLattices.lean/15-invTransposeGL.md#frag-19edd59d) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
@@ -75,7 +76,7 @@ lemma heckeGL_eq_sum {x : W} (hx : x ∈ levelSpace (A := A) π (localIntGL n w)
       ∑ U ∈ {U : Submodule (ResField w) (n → ResField w) | finrank (ResField w) U = j},
         π (transposeGL (basicCosetRep U)) x := by
 ```
-<sub>`frag:37b30192` · L559–566 · uses [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`heckeGL`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`basicCosetRep`](21-basicCosetRep.md#frag-5520d580)</sub>
+<sub>`frag:37b30192` · L559–566 · uses [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`heckeGL`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`basicCosetRep`](21-basicCosetRep.md#frag-5520d580)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +119,7 @@ TODO(agent): one line saying what this block is.
         (isHeckeFunction_basicDoubleCoset j).left invTransposeGL.surjective h_Kw h_twist h_indicator
     _ = _ := heckeFun_basicDoubleCoset_inv hx'
 ```
-<sub>`frag:290281da` · L568–590 · uses [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`invTransposeGL`](../../../General/LinearAlgebra/IntegralLattices.lean/15-invTransposeGL.md#frag-19edd59d), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`transposeGL_mem_basicDoubleCoset`](27-transposeGL_mem_basicDoubleCoset.md#frag-7fa13e05), [`heckeGL`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce), [`heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-47388c06) +4 more</sub>
+<sub>`frag:290281da` · L568–590 · uses [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`invTransposeGL`](../../../General/LinearAlgebra/IntegralLattices.lean/15-invTransposeGL.md#frag-19edd59d), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`transposeGL_mem_basicDoubleCoset`](27-transposeGL_mem_basicDoubleCoset.md#frag-7fa13e05), [`heckeGL`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

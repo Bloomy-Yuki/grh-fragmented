@@ -37,6 +37,7 @@ content_hash: bcb2906949e7
 
 **Depends on:**
 - [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`polarResidue`](05-polarResidue-and-1-more.md#frag-7f905c55)
 - [`residueOrZero_eq_zero`](../../Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-81388f58) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`v_uniformizer`](../../Adelic/Adeles/Basic.lean/07-v_uniformizer.md#frag-918d1e87) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -66,7 +67,7 @@ lemma polarResidue_eq_zero_iff {s : LocField w} (hs : v s ≤ exp 1) :
   have h_lt : v s < 1 * exp 1 := by simpa using hs.lt_of_ne' h_ne
   exact (lt_mul_exp_iff_le one_ne_zero).1 h_lt
 ```
-<sub>`frag:96157783` · L149–157 · uses [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`polarResidue`](05-polarResidue-and-1-more.md#frag-7f905c55), [`residueOrZero_eq_zero`](../../Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-81388f58), [`v_uniformizer`](../../Adelic/Adeles/Basic.lean/07-v_uniformizer.md#frag-918d1e87)</sub>
+<sub>`frag:96157783` · L149–157 · uses [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`polarResidue`](05-polarResidue-and-1-more.md#frag-7f905c55), [`residueOrZero_eq_zero`](../../Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-81388f58), [`v_uniformizer`](../../Adelic/Adeles/Basic.lean/07-v_uniformizer.md#frag-918d1e87)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

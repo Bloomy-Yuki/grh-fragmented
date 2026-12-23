@@ -37,6 +37,8 @@ content_hash: f8f8b8b7d0cb
 
 **Depends on:**
 - [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.blockNumber`](02-New.blockNumber.md#frag-2191d953)
 
 **Used by:**
@@ -64,7 +66,7 @@ lemma det_toSquareBlock_toBlocks₁₁ (j : ℕ) {R : Type*} [CommRing R]
       (.subtypeEquivRight (by simp! [eq_comm]))
   exact det_submatrix_equiv_self σ (M.toSquareBlock (blockNumber (j + 1)) l.castSucc)
 ```
-<sub>`frag:6b840099` · L204–213 · uses [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`New.blockNumber`](02-New.blockNumber.md#frag-2191d953)</sub>
+<sub>`frag:6b840099` · L204–213 · uses [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.blockNumber`](02-New.blockNumber.md#frag-2191d953)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

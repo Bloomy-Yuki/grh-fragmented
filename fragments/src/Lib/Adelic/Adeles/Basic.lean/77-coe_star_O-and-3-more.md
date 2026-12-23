@@ -37,8 +37,8 @@ content_hash: 14c6101e8d8c
 
 **Depends on:**
 - [`Ô`](12-O.md#frag-dfbdf214)
+- [`𝔸f`, `FinPlace`](03-instance-priority-and-9-more.md#frag-920b21c9)
 - [`FinPlace.q`](04-LocField-and-5-more.md#frag-1f30da52)
-- [`FinPlace`, `𝔸f`](03-instance-priority-and-9-more.md#frag-05eff02d)
 
 **Used by:**
 - [`exists_map_eq_of_mem_latticeStabilizer`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/29-exists_map_eq_of_mem_latticeStabilizer.md#frag-6d185361) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
@@ -124,7 +124,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma v_star_apply : v (star x w) = v (x (star w)) := by simp
 ```
-<sub>`frag:8443ce44` · L1123–1125</sub>
+<sub>`frag:8443ce44` · L1123–1125 · uses [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -149,7 +149,7 @@ lemma q_star : (star w).q = w.q :=
   -- conjugation of `𝓞 E` induces a bijection of the quotients by the two prime ideals
   Nat.card_eq_of_bijective _ ⟨quotientMap_injective, quotientMap_surjective starRingAut.surjective⟩
 ```
-<sub>`frag:62378e37` · L1128–1132 · uses [`FinPlace.q`](04-LocField-and-5-more.md#frag-1f30da52)</sub>
+<sub>`frag:62378e37` · L1128–1132 · uses [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.q`](04-LocField-and-5-more.md#frag-1f30da52)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

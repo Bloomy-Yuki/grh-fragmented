@@ -37,7 +37,7 @@ content_hash: a0be5d040296
 **Source:** [`src/New/UpperBound/Objects/LiftLawsModuloN.lean` L656–667](../../../../../../src/New/UpperBound/Objects/LiftLawsModuloN.lean#L656-L667) · **File overview:** [LiftLawsModuloN.lean](README.md)
 
 **Depends on:**
-- [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`CMType`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825)
 - [`lastBasisVector`](11-diagNInv-and-2-more.md#frag-1a360044)
@@ -69,7 +69,7 @@ lemma exists_GL_smul_lastBasisVector {y : n ⊕ Unit → P → ZMod N}
   refine ⟨k, funext₂ fun a w ↦ ?_⟩
   simpa [Units.smul_def, hk] using congrFun (hg w) a
 ```
-<sub>`frag:3bb2bfe7` · L656–667 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`lastBasisVector`](11-diagNInv-and-2-more.md#frag-1a360044), [`New.exists_GL_smul_single`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/04-New.exists_GL_smul_single.md#frag-2b0a27ee)</sub>
+<sub>`frag:3bb2bfe7` · L656–667 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`lastBasisVector`](11-diagNInv-and-2-more.md#frag-1a360044), [`New.exists_GL_smul_single`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/04-New.exists_GL_smul_single.md#frag-2b0a27ee)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

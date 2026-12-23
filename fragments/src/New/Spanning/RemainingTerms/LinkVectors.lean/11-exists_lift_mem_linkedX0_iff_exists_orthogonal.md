@@ -38,6 +38,8 @@ content_hash: c4afddc9fe2a
 
 **Depends on:**
 - [`Classes`, `G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`isotropicPerp`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-ae4f6dfb) · `src/New/Spanning/Unfolding/Link.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`preimageLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-c1c9903e) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
@@ -85,7 +87,7 @@ theorem exists_lift_mem_linkedX₀_iff_exists_orthogonal (c : S.Classes) (γ : S
         ((frameImage (γ : Matrix 𝔰.BesselIndex 𝔰.BesselIndex E))ᴴ * S.ratGram) *ᵥ
           (a ⊕ᵥ ((v ⊕ᵥ 0) ⊕ᵥ 0)) = 0) := by
 ```
-<sub>`frag:d0a391e4` · L204–218 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`isotropicPerp`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-ae4f6dfb), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`preimageLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-c1c9903e), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`classCoord`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6a845f93), [`ideleM`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8d2c778d) +6 more</sub>
+<sub>`frag:d0a391e4` · L204–218 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`isotropicPerp`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-ae4f6dfb), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`preimageLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-c1c9903e), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +138,7 @@ TODO(agent): one line saying what this block is.
     rw [← h_image, linkIsometry_perpToPositive_apply]
     rfl
 ```
-<sub>`frag:958059ee` · L220–250 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`isotropicPerp`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-ae4f6dfb), [`perpToPositive`](../../Unfolding/Link.lean/40-perpToPositive.md#frag-38b2065e), [`Shape.indexX₀`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c), [`Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783), [`linkSource_linkMatrix_mulVec`](../../Unfolding/Link.lean/23-mem_isotropicPerp-and-6-more.md#frag-21de3ac4), [`mem_linkedX₀`](../../Unfolding/TermStructure.lean/06-mem_linkedX0-and-1-more.md#frag-1cce275e) +8 more</sub>
+<sub>`frag:958059ee` · L220–250 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`isotropicPerp`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-ae4f6dfb), [`perpToPositive`](../../Unfolding/Link.lean/40-perpToPositive.md#frag-38b2065e), [`Shape.indexX₀`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c), [`Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,6 +41,7 @@ content_hash: 0e0e72bccecc
 - [`IsAcyclicOnPerfect`](../../../PadicComparison/Descent/AlmostDescent.lean/29-IsAcyclicOnPerfect.md#frag-a0b6a122) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`moduleCoeff`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`tensorCoeff`](../../../PadicComparison/Descent/AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-69f64407) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`HasFlatBaseChange`](../../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-d72eab46) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`twoDiscs`, `tiltPointsSum`](05-tiltPointsSum-and-1-more.md#frag-b04fbd1d)
@@ -75,7 +76,7 @@ lemma isCohomEquiv_gluing_tilt (c : PadicTest)
   ⟨hasFlatBaseChange_freeAb_twoDiscs c, hasFlatBaseChange_freeAb_tiltPointsSum_pointOrTorus c,
     isCohomEquiv_tensorCoeff_gluing c h_acyclic⟩
 ```
-<sub>`frag:4bad65bd` · L447–456 · uses [`PadicTest`](../../../PadicComparison/Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`IsAcyclicOnPerfect`](../../../PadicComparison/Descent/AlmostDescent.lean/29-IsAcyclicOnPerfect.md#frag-a0b6a122), [`moduleCoeff`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`tensorCoeff`](../../../PadicComparison/Descent/AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-69f64407), [`HasFlatBaseChange`](../../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-d72eab46), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`twoDiscs`](05-tiltPointsSum-and-1-more.md#frag-b04fbd1d), [`tilt`](../../../PadicComparison/Descent/TestCategory.lean/17-tilt.md#frag-cedda30f) +7 more</sub>
+<sub>`frag:4bad65bd` · L447–456 · uses [`PadicTest`](../../../PadicComparison/Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`IsAcyclicOnPerfect`](../../../PadicComparison/Descent/AlmostDescent.lean/29-IsAcyclicOnPerfect.md#frag-a0b6a122), [`moduleCoeff`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`tensorCoeff`](../../../PadicComparison/Descent/AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-69f64407), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`HasFlatBaseChange`](../../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-d72eab46), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`twoDiscs`](05-tiltPointsSum-and-1-more.md#frag-b04fbd1d) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

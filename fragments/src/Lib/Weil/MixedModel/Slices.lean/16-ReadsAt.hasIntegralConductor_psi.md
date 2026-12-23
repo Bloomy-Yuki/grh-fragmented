@@ -38,6 +38,7 @@ content_hash: 31b212faeb1e
 
 **Depends on:**
 - [`ReadsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/09-ReadsAt.md#frag-51a62771) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HasIntegralConductor`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-fa167498) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`ReadsAt.ψ`](14-ReadsAt.md#frag-3ce72ff0)
 - [`continuous_selfDualAddChar`](../../Construction/FiniteMultiplier.lean/04-selfDualAddChar_apply-and-3-more.md#frag-a61c040d) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
@@ -69,7 +70,7 @@ TODO(agent): one line saying what this block is.
 of integers `O`: it is continuous, and `h.ψ (t * ·)` is trivial on `O` exactly for `t ∈ O`. -/
 lemma ReadsAt.hasIntegralConductor_psi (h : ReadsAt S π) : HasIntegralConductor h.ψ := by
 ```
-<sub>`frag:531a24c1` · L328–330 · uses [`ReadsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/09-ReadsAt.md#frag-51a62771), [`HasIntegralConductor`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-fa167498), [`ReadsAt.ψ`](14-ReadsAt.md#frag-3ce72ff0)</sub>
+<sub>`frag:531a24c1` · L328–330 · uses [`ReadsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/09-ReadsAt.md#frag-51a62771), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`HasIntegralConductor`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-fa167498), [`ReadsAt.ψ`](14-ReadsAt.md#frag-3ce72ff0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +106,7 @@ TODO(agent): one line saying what this block is.
           rw [← map_mul, h.psi_apply, mul_mul_mul_comm, idem_mul_self]
       _ = 1 := h_triv (idem S * u) ((h.mem_iff u).1 hs)
 ```
-<sub>`frag:eb036352` · L332–347 · uses [`continuous_selfDualAddChar`](../../Construction/FiniteMultiplier.lean/04-selfDualAddChar_apply-and-3-more.md#frag-a61c040d), [`ReadsAt.continuous_lift`](13-ReadsAt.continuous_lift_and_apply_lift-and-3-more.md#frag-d1460e60), [`ReadsAt.lift`](12-ReadsAt.lift.md#frag-a9cfe178), [`ReadsAt.apply_lift`](13-ReadsAt.continuous_lift_and_apply_lift-and-3-more.md#frag-782ca43f), [`forall_selfDualAddChar_mul_eq_one_iff`](../../Construction/FiniteMultiplier.lean/05-forall_selfDualAddChar_mul_eq_one_iff.md#frag-8be84983), [`idem_mem_Ô`](../../../Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-3de53e6b), [`selfDualAddChar`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) +3 more</sub>
+<sub>`frag:eb036352` · L332–347 · uses [`continuous_selfDualAddChar`](../../Construction/FiniteMultiplier.lean/04-selfDualAddChar_apply-and-3-more.md#frag-a61c040d), [`ReadsAt.continuous_lift`](13-ReadsAt.continuous_lift_and_apply_lift-and-3-more.md#frag-d1460e60), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ReadsAt.lift`](12-ReadsAt.lift.md#frag-a9cfe178), [`ReadsAt.apply_lift`](13-ReadsAt.continuous_lift_and_apply_lift-and-3-more.md#frag-782ca43f), [`forall_selfDualAddChar_mul_eq_one_iff`](../../Construction/FiniteMultiplier.lean/05-forall_selfDualAddChar_mul_eq_one_iff.md#frag-8be84983), [`idem_mem_Ô`](../../../Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-3de53e6b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

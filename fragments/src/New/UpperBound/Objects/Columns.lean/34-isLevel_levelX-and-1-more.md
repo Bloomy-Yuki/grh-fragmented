@@ -38,6 +38,8 @@ content_hash: 56d54f41fef7
 **Depends on:**
 - [`IsLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levelX`](32-levelX.md#frag-5a8e9ee8)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`levelOf_le_stdLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-5ee67208) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`principalLevel_le_levelX`](33-principalLevel_le_levelX.md#frag-7fd47c8d)
 - [`isOpen_principalLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/11-isOpen_principalLevel-and-1-more.md#frag-72710739) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
@@ -73,7 +75,7 @@ instance isLevel_levelX {j : ℕ} : IsLevel (D.levelX j) where
   le := inf_le_of_left_le levelOf_le_stdLevel
   isOpen := isOpen_mono (D.principalLevel_le_levelX j) (isOpen_principalLevel (by simp))
 ```
-<sub>`frag:2412cb7a` · L699–702 · uses [`IsLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`levelX`](32-levelX.md#frag-5a8e9ee8), [`levelOf_le_stdLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-5ee67208), [`principalLevel_le_levelX`](33-principalLevel_le_levelX.md#frag-7fd47c8d), [`isOpen_principalLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/11-isOpen_principalLevel-and-1-more.md#frag-72710739)</sub>
+<sub>`frag:2412cb7a` · L699–702 · uses [`IsLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`levelX`](32-levelX.md#frag-5a8e9ee8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`levelOf_le_stdLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-5ee67208), [`principalLevel_le_levelX`](33-principalLevel_le_levelX.md#frag-7fd47c8d), [`isOpen_principalLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/11-isOpen_principalLevel-and-1-more.md#frag-72710739)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ def lastIndexEquiv : D.Y D.m ≃ D.InitIndex D.m :=
     simp only [BlockIndex.card, card_sum, Fintype.card_fin, card_unique]
     grind [ϱ, n]
 ```
-<sub>`frag:e5ea14d9` · L705–710 · uses [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`InitIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-1941a717), [`BlockIndex.card`](../LabelsAndIndexTypes.lean/17-BlockIndex.card.md#frag-4869377e), [`ϱ`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610)</sub>
+<sub>`frag:e5ea14d9` · L705–710 · uses [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`InitIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-1941a717), [`BlockIndex.card`](../LabelsAndIndexTypes.lean/17-BlockIndex.card.md#frag-4869377e), [`ϱ`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

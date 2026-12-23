@@ -37,19 +37,23 @@ content_hash: 2e768d4f0850
 
 **Depends on:**
 - [`vecAtPoint`](32-toRatCoords-and-5-more.md#frag-32176b35)
+- [`Space`](31-Space.md#frag-1fe6e1f1)
 - [`Ô`](../../Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`New.exists_principal_near_of_mem_differentIdeal`](../../Adeles/SemilocalProducts.lean/02-New.exists_principal_near_of_mem_differentIdeal.md#frag-82146b40) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
+- [`exists_height_le_mul`](../../AutomorphicForms/Basic.lean/23-exists_height_le_mul.md#frag-288022ca) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`Space.exists_basis_prod_norm_le`](../../AutomorphicForms/Cuspidality.lean/10-Space.exists_basis_prod_norm_le.md#frag-e7c230ef) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`Space.one_le_norm_mul_of_span_eq_top`](../../AutomorphicForms/Cuspidality.lean/11-Space.one_le_norm_mul_of_span_eq_top.md#frag-67ae0b2c) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`Space.nonempty_cuspFrame`](../../AutomorphicForms/Cuspidality.lean/12-Space.nonempty_cuspFrame.md#frag-92d7c5ed) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`latticeBall`, `firstMinimum`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-0719ed8a) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
-- [`baseLattice_move_ratEmbed_mul`](../../Reduction/FirstMinimumShortBases.lean/14-baseLattice_move_ratEmbed_mul.md#frag-f726e17a) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`baseLattice_move_ratEmbed_mul`](../../Reduction/FirstMinimumShortBases.lean/14-baseLattice_move_ratEmbed_mul.md#frag-c1979c56) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`exists_smul_mem_baseLattice`](../../Reduction/FirstMinimumShortBases.lean/15-norm_archCoords_move_ratEmbed_mul_mulVec-and-1-more.md#frag-8cef05e5) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`le_firstMinimum_iff`](../../Reduction/FirstMinimumShortBases.lean/16-le_firstMinimum_iff.md#frag-e12e248b) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`firstMinimum_le`](../../Reduction/FirstMinimumShortBases.lean/17-firstMinimum_le-and-1-more.md#frag-13f13042) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`mem_baseLattice_of_vecAtPoint_eq`](../../Reduction/FirstMinimumShortBases.lean/18-mem_baseLattice_of_vecAtPoint_eq.md#frag-b7e4fe0e) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`mem_and_norm_le_of_vecAtPoint`](../../Reduction/FirstMinimumShortBases.lean/20-mem_and_norm_le_of_vecAtPoint.md#frag-84aa236d) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`exists_smul_mulVec_mem_latticeBall`](../../Reduction/FirstMinimumShortBases.lean/21-exists_smul_mulVec_mem_latticeBall.md#frag-2450f6dd) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`isIntegral_form`](../../Reduction/FirstMinimumShortBases.lean/22-isIntegral_form.md#frag-afce6d1c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`form_eq_zero_of_norm_mul_lt_one`](../../Reduction/FirstMinimumShortBases.lean/27-form_eq_zero_of_norm_mul_lt_one.md#frag-4ac16234) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`smul_mem_baseLattice_of_trace_int`](../../Reduction/FirstMinimumShortBases.lean/33-smul_mem_baseLattice_of_trace_int.md#frag-d5ace580) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
@@ -57,10 +61,22 @@ content_hash: 2e768d4f0850
 - [`exists_norm_sub_archCoords_le`](../../Reduction/FirstMinimumShortBases.lean/36-exists_norm_sub_archCoords_le.md#frag-ad077ccf) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`exists_short_basis`](../../Reduction/FirstMinimumShortBases.lean/40-exists_short_basis.md#frag-7bfdf037) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`New.Rows.inf_le_firstMinimum_sum`](../../Reduction/FirstMinimumShortBases.lean/42-New.Rows.inf_le_firstMinimum_sum.md#frag-b557fb92) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`mulVec_eq_self_of_norm_sub_one_le`](../../TraceFormula/KernelBound.lean/10-mulVec_eq_self_of_norm_sub_one_le.md#frag-32ec4d9d) · `src/Lib/Adelic/TraceFormula/KernelBound.lean`
+- [`exists_one_le_pow_mul_prod_norm`](../../TraceFormula/Stretch.lean/04-exists_one_le_pow_mul_prod_norm.md#frag-72adbcd0) · `src/Lib/Adelic/TraceFormula/Stretch.lean`
+- [`Space.exists_short_isotropic`](../../../Weil/DualPair/ShortIsotropicVectors.lean/05-Space.exists_short_isotropic.md#frag-c44d4e1e) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
+- [`Space.exists_rho_eq_realHeisenbergOp`](../../../Weil/DualPair/ShortIsotropicVectors.lean/25-Space.exists_rho_eq_realHeisenbergOp.md#frag-9667809b) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
+- [`_root_.New.Space.exists_height_mul_inv_le_max`](../../../Weil/DualPair/ThetaLiftConvergence.lean/03-_root_.New.Space.exists_height_mul_inv_le_max.md#frag-62739609) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`Space.height_reindex`](../../../Weil/Seesaw.lean/19-Space.height_reindex.md#frag-b36d227e) · `src/Lib/Weil/Seesaw.lean`
+- [`New.Space.IsLastColumn.le_norm_archCoords_sub`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/13-New.Space.IsLastColumn.le_norm_archCoords_sub.md#frag-b160cb39) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
 - [`le_norm_realCoord`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/07-le_norm_realCoord.md#frag-5c34342a) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 - [`le_norm_realCoord_sub`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/08-le_norm_realCoord_sub.md#frag-49fa0ac2) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 - [`tsum_inv_norm_realCoord_pow_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/09-tsum_inv_norm_realCoord_pow_le.md#frag-f9cb58d6) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`exists_norm_modKernel_sub_fockInner_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/12-exists_norm_modKernel_sub_fockInner_le.md#frag-929f4556) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`mulVec_mem_baseLattice`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/20-mulVec_mem_baseLattice.md#frag-cdba6760) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
+- [`one_le_norm_archCoords`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/21-one_le_norm_archCoords.md#frag-f13ee655) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
+- [`siegel_lemma`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/23-siegel_lemma.md#frag-aad125e5) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
+- [`exists_inv_sublatticeDiscriminant_pow_le_prod`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/24-exists_inv_sublatticeDiscriminant_pow_le_prod.md#frag-9c3cf568) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
+- [`tsum_sublatticeDiscriminant_inv_le`](../../../../New/Spanning/RemainingTerms/SiegelLemma.lean/25-tsum_sublatticeDiscriminant_inv_le.md#frag-d51a50ca) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-59d7d282"></a>
@@ -82,7 +98,7 @@ def baseLattice : AddSubgroup (n → E) where
 
 end Space
 ```
-<sub>`frag:59d7d282` · L614–622 · uses [`vecAtPoint`](32-toRatCoords-and-5-more.md#frag-32176b35), [`Ô`](../../Adeles/Basic.lean/12-O.md#frag-dfbdf214)</sub>
+<sub>`frag:59d7d282` · L614–622 · uses [`vecAtPoint`](32-toRatCoords-and-5-more.md#frag-32176b35), [`Space`](31-Space.md#frag-1fe6e1f1), [`Ô`](../../Adeles/Basic.lean/12-O.md#frag-dfbdf214)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

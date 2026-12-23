@@ -38,6 +38,8 @@ content_hash: 5daa2111d108
 
 **Depends on:**
 - [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsComparisonOperator`](07-IsComparisonOperator.md#frag-db1f5f3b)
 - [`comparisonOp`](08-comparisonOp.md#frag-76ffadc4)
 - [`heckeValueProd_div_eq`](09-heckeValueProd_div_eq.md#frag-3c0ada78)
@@ -78,7 +80,7 @@ the primes that do not divide `ϑ.normQ`, and `U_1` multiplies norms by at most
 theorem isComparisonOperator_comparisonOp (j : D.LiftIndex) :
     IsComparisonOperator j (comparisonOp j) where
 ```
-<sub>`frag:8b08a217` · L577–588 · uses [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`IsComparisonOperator`](07-IsComparisonOperator.md#frag-db1f5f3b), [`comparisonOp`](08-comparisonOp.md#frag-76ffadc4)</sub>
+<sub>`frag:8b08a217` · L577–588 · uses [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsComparisonOperator`](07-IsComparisonOperator.md#frag-db1f5f3b), [`comparisonOp`](08-comparisonOp.md#frag-76ffadc4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +122,7 @@ TODO(agent): one line saying what this block is.
 
 end Gluing
 ```
-<sub>`frag:892183dd` · L590–611 · uses [`heckeValueProd_div_eq`](09-heckeValueProd_div_eq.md#frag-3c0ada78), [`twistFactor_ne_zero`](../ComparisonOperator/GluingMaps.lean/57-twistFactor_ne_zero.md#frag-9fba7815), [`chosenGroupOrder`](../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b), [`hookNumberMinus`](../ComparisonOperator/GluingMaps.lean/02-hookNumberMinus-and-5-more.md#frag-3d6f8067), [`hookNumber_pos`](../../../Lib/GLn/SchurModule/WeylKernel.lean/02-hookNumber_pos.md#frag-70c316bd), [`periodLift`](../ComparisonOperator/GluingMaps.lean/53-periodLift.md#frag-d5a86e76), [`periodLift_injective`](../ComparisonOperator/GluingMaps.lean/56-periodLift_injective.md#frag-f63d35ad), [`inner_goodLift_comparisonOp`](11-inner_goodLift_comparisonOp.md#frag-db08f866) +3 more</sub>
+<sub>`frag:892183dd` · L590–611 · uses [`heckeValueProd_div_eq`](09-heckeValueProd_div_eq.md#frag-3c0ada78), [`twistFactor_ne_zero`](../ComparisonOperator/GluingMaps.lean/57-twistFactor_ne_zero.md#frag-9fba7815), [`chosenGroupOrder`](../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b), [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`hookNumberMinus`](../ComparisonOperator/GluingMaps.lean/02-hookNumberMinus-and-5-more.md#frag-3d6f8067), [`hookNumber_pos`](../../../Lib/GLn/SchurModule/WeylKernel.lean/02-hookNumber_pos.md#frag-70c316bd), [`periodLift`](../ComparisonOperator/GluingMaps.lean/53-periodLift.md#frag-d5a86e76) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

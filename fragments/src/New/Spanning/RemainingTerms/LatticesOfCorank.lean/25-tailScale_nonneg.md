@@ -38,6 +38,7 @@ content_hash: 0957fbcb83dd
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e) · `src/New/Spanning/Unfolding/Setup.lean`
 
@@ -66,7 +67,7 @@ lemma tailScale_nonneg (S : Filling E 𝔰) [S.IsAdmissible] : 0 ≤ S.tailScale
   rw [tailScale]
   positivity
 ```
-<sub>`frag:866af558` · L699–707 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e)</sub>
+<sub>`frag:866af558` · L699–707 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

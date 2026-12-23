@@ -40,6 +40,7 @@ content_hash: eef9f865974b
 - [`boxes`](../../../../Lib/Weil/Construction/ThetaJets.lean/04-boxes.md#frag-10bbc520) · `src/Lib/Weil/Construction/ThetaJets.lean`
 - [`FitsRanks`](../../../../Lib/GLn/SchurModule/Basic.lean/07-hookNumber-and-7-more.md#frag-2105d619) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`FitsRanks.refl`](../../../../Lib/GLn/SchurModule/SchurMatrix.lean/15-FitsRanks.refl-and-1-more.md#frag-179accba) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
+- [`FitsRanks.sum_diagramWeight_eq_boxes`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/16-FitsRanks.sum_diagramWeight_eq_boxes.md#frag-874b8ee3) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`diagramWeight_eq_zero_of_le_succ`](02-diagramWeight_eq_add_succ-and-1-more.md#frag-af31085e)
 
 **Used by:**
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
       (mem_Icc.1 (h_interlace w (card n - 1) (by lia))).1
   lia
 ```
-<sub>`frag:b3a831a6` · L128–140 · uses [`FitsRanks`](../../../../Lib/GLn/SchurModule/Basic.lean/07-hookNumber-and-7-more.md#frag-2105d619), [`FitsRanks.refl`](../../../../Lib/GLn/SchurModule/SchurMatrix.lean/15-FitsRanks.refl-and-1-more.md#frag-179accba), [`diagramWeight`](../../../../Lib/GLn/SchurModule/Basic.lean/02-borelMul-and-9-more.md#frag-59c1a71c), [`diagramWeight_eq_zero_of_le_succ`](02-diagramWeight_eq_add_succ-and-1-more.md#frag-af31085e)</sub>
+<sub>`frag:b3a831a6` · L128–140 · uses [`FitsRanks`](../../../../Lib/GLn/SchurModule/Basic.lean/07-hookNumber-and-7-more.md#frag-2105d619), [`FitsRanks.refl`](../../../../Lib/GLn/SchurModule/SchurMatrix.lean/15-FitsRanks.refl-and-1-more.md#frag-179accba), [`FitsRanks.sum_diagramWeight_eq_boxes`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/16-FitsRanks.sum_diagramWeight_eq_boxes.md#frag-874b8ee3), [`diagramWeight`](../../../../Lib/GLn/SchurModule/Basic.lean/02-borelMul-and-9-more.md#frag-59c1a71c), [`diagramWeight_eq_zero_of_le_succ`](02-diagramWeight_eq_add_succ-and-1-more.md#frag-af31085e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

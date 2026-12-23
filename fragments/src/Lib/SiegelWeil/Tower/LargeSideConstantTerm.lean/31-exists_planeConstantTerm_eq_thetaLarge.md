@@ -46,6 +46,8 @@ content_hash: bd79f3d7a8ab
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`planeConstantTerm`](05-planeConstantTerm.md#frag-3d10d028)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`thetaLarge`](../../../Weil/DualPair/ThetaIntegrals.lean/14-thetaLarge-and-1-more.md#frag-9b79801e) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
 - [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`coneIntegrand`](../RealConeIntegral.lean/04-coneIntegrand-and-2-more.md#frag-0faa9994) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
@@ -92,7 +94,7 @@ theorem exists_planeConstantTerm_eq_thetaLarge (σ' : b ⊕ r' ≃ n') (σ : b �
             coneIntegrand A X μ β (z + 1) v' p ∂haar.prod haar)
             (stdRowDatum σ 𝔠.semilocalChar y) g := by
 ```
-<sub>`frag:61b1094d` · L866–886 · uses [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`lSharp`](../FiniteTateIntegral.lean/02-lValueProd-and-2-more.md#frag-8337e226), [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`_root_.New.Exchange.IsSchwartzVector`](../../../Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`IsIntMatrix`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +6 more</sub>
+<sub>`frag:61b1094d` · L866–886 · uses [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`lSharp`](../FiniteTateIntegral.lean/02-lValueProd-and-2-more.md#frag-8337e226), [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`_root_.New.Exchange.IsSchwartzVector`](../../../Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`IsIntMatrix`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +128,7 @@ TODO(agent): one line saying what this block is.
   · obtain ⟨𝒵, -, h_term, h_zeta_eq⟩ := h_coeff_zeta v hv y hy u g hu
     rw [h_term, hz, h_zeta_eq β (z + 1) (by simp)]
 ```
-<sub>`frag:710a5ae2` · L888–901 · uses [`exists_zetaIntegral`](30-exists_zetaIntegral.md#frag-77f14320), [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`scaleIdele`](../../../Weil/Construction/WeilData.lean/04-scaleIdele-and-1-more.md#frag-b518e7dd), [`ideleAbs_pos`](../../../Adelic/Adeles/IdeleModulus.lean/03-ideleAbs_apply-and-4-more.md#frag-db25e654), [`lSharp`](../FiniteTateIntegral.lean/02-lValueProd-and-2-more.md#frag-8337e226)</sub>
+<sub>`frag:710a5ae2` · L888–901 · uses [`exists_zetaIntegral`](30-exists_zetaIntegral.md#frag-77f14320), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`scaleIdele`](../../../Weil/Construction/WeilData.lean/04-scaleIdele-and-1-more.md#frag-b518e7dd), [`ideleAbs_pos`](../../../Adelic/Adeles/IdeleModulus.lean/03-ideleAbs_apply-and-4-more.md#frag-db25e654), [`lSharp`](../FiniteTateIntegral.lean/02-lValueProd-and-2-more.md#frag-8337e226)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

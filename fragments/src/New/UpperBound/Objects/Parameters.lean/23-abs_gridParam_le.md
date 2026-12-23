@@ -36,9 +36,11 @@ content_hash: e924bf6be42d
 **Source:** [`src/New/UpperBound/Objects/Parameters.lean` L450–459](../../../../../../src/New/UpperBound/Objects/Parameters.lean#L450-L459) · **File overview:** [Parameters.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`GridIndex`](02-GridIndex.md#frag-8e6efd31)
 - [`gridParam`](06-gridSigns-and-1-more.md#frag-bf5af8b1)
-- [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`Φ`, `b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`liftWeight_le_two_mul_b`](../../../Reduction/Data/LevelAndTwists.lean/07-liftWeight_le_weight_add-and-1-more.md#frag-910b283b) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`gridBlockEquiv`](04-gridNumber-and-1-more.md#frag-7aae2ec4)
@@ -70,7 +72,7 @@ lemma abs_gridParam_le (hi : i ≤ D.m) (hj : j ≤ D.m) (x : D.GridIndex z i j)
   grw [← h_top, gridParam]
   rcases D.gridBlockEquiv x with (n | ⟨l, b⟩) | ⟨l, b⟩ <;> grind [targetParameter_eq]
 ```
-<sub>`frag:c25e4133` · L450–459 · uses [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`gridParam`](06-gridSigns-and-1-more.md#frag-bf5af8b1), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`liftWeight_le_two_mul_b`](../../../Reduction/Data/LevelAndTwists.lean/07-liftWeight_le_weight_add-and-1-more.md#frag-910b283b), [`gridBlockEquiv`](04-gridNumber-and-1-more.md#frag-7aae2ec4)</sub>
+<sub>`frag:c25e4133` · L450–459 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`gridParam`](06-gridSigns-and-1-more.md#frag-bf5af8b1), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`liftWeight_le_two_mul_b`](../../../Reduction/Data/LevelAndTwists.lean/07-liftWeight_le_weight_add-and-1-more.md#frag-910b283b) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

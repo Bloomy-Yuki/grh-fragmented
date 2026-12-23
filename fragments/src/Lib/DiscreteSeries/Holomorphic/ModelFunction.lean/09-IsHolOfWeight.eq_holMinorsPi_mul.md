@@ -42,7 +42,8 @@ content_hash: fe0a47aaf5e5
 - [`IsHolOfWeight.apply_mul_diagTorus`](../HighestVectorExtension.lean/13-IsHolOfWeight.apply_mul_diagTorus.md#frag-5815c2ad) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
 - [`IsHolOfWeight.circle_mean_holMinorsPi`](07-IsHolOfWeight.circle_mean_holMinorsPi.md#frag-ea1fd7d1)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`realConv_holMinorsPi_eq_zero_of_lift_eq_zero`](../../../SiegelWeil/Reproduction.lean/08-realConv_holMinorsPi_eq_zero_of_lift_eq_zero.md#frag-db9a637a) · `src/Lib/SiegelWeil/Reproduction.lean`
 <!-- /frag:links -->
 
 <a id="frag-e1ab67cb"></a>

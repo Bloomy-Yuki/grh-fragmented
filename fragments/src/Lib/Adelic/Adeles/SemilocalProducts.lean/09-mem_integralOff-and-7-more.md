@@ -170,7 +170,7 @@ TODO(agent): one line saying what this block is.
 lemma adeleOfLocal_mem_integralOff (x : LocProd S) : adeleOfLocal S x ∈ integralOff S :=
   (mem_integralOff S).2 fun w hw ↦ by simp [adeleOfLocal_apply, hw]
 ```
-<sub>`frag:1786c96d` · L210–212 · uses [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`adeleOfLocal`](04-adeleOfLocal.md#frag-d5624d68), [`integralOff`](08-integralOff-and-2-more.md#frag-60a7cd7d), [`mem_integralOff`](#frag-1f133095), [`adeleOfLocal_apply`](05-adeleOfLocal_apply.md#frag-a22f60ce)</sub>
+<sub>`frag:1786c96d` · L210–212 · uses [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`adeleOfLocal`](04-adeleOfLocal.md#frag-d5624d68), [`integralOff`](08-integralOff-and-2-more.md#frag-60a7cd7d), [`mem_integralOff`](#frag-1f133095), [`adeleOfLocal_apply`](05-adeleOfLocal_apply.md#frag-a22f60ce)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -196,7 +196,7 @@ lemma adeleOfLocal_evalPlaces_mul (a : LocProd S) (b : 𝔸f E) :
   rw [← evalPlaces_adeleOfLocal S a, ← map_mul, adeleOfLocal_evalPlaces, adeleOfLocal_evalPlaces,
     mul_left_comm]
 ```
-<sub>`frag:4502158e` · L215–220 · uses [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adeleOfLocal`](04-adeleOfLocal.md#frag-d5624d68), [`evalPlaces`](03-evalPlaces.md#frag-a4aeee50), [`evalPlaces_adeleOfLocal`](07-continuous_evalPlaces-and-2-more.md#frag-6ae08eed), [`adeleOfLocal_evalPlaces`](07-continuous_evalPlaces-and-2-more.md#frag-b1a7c8d5)</sub>
+<sub>`frag:4502158e` · L215–220 · uses [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adeleOfLocal`](04-adeleOfLocal.md#frag-d5624d68), [`evalPlaces`](03-evalPlaces.md#frag-a4aeee50), [`evalPlaces_adeleOfLocal`](07-continuous_evalPlaces-and-2-more.md#frag-6ae08eed), [`adeleOfLocal_evalPlaces`](07-continuous_evalPlaces-and-2-more.md#frag-b1a7c8d5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -224,7 +224,7 @@ lemma mem_Ô_iff {x : 𝔸f E} :
   by_cases hw : w ∈ S
   exacts [h_in ⟨w, hw⟩, h_off w hw]
 ```
-<sub>`frag:fce3fe28` · L223–230 · uses [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../Basic.lean/12-O.md#frag-dfbdf214), [`evalPlaces`](03-evalPlaces.md#frag-a4aeee50), [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`integralOff`](08-integralOff-and-2-more.md#frag-60a7cd7d), [`mem_O_locProd`](../LocalFactors.lean/23-mem_O_locProd.md#frag-df9b73f1), [`mem_integralOff`](#frag-1f133095), [`mem_Ô`](../Basic.lean/13-mem_O.md#frag-f5d1a4c4)</sub>
+<sub>`frag:fce3fe28` · L223–230 · uses [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../Basic.lean/12-O.md#frag-dfbdf214), [`evalPlaces`](03-evalPlaces.md#frag-a4aeee50), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`integralOff`](08-integralOff-and-2-more.md#frag-60a7cd7d), [`mem_O_locProd`](../LocalFactors.lean/23-mem_O_locProd.md#frag-df9b73f1), [`mem_integralOff`](#frag-1f133095) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -252,7 +252,7 @@ lemma locProd_O_eq_map_evalPlaces : (O : Subring (LocProd S)) = (Ô E).map (eval
   rintro ⟨y, hy, rfl⟩
   exact ((mem_Ô_iff S).1 hy).left
 ```
-<sub>`frag:1d9683ba` · L233–240 · uses [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`Ô`](../Basic.lean/12-O.md#frag-dfbdf214), [`evalPlaces`](03-evalPlaces.md#frag-a4aeee50), [`adeleOfLocal`](04-adeleOfLocal.md#frag-d5624d68), [`mem_Ô_iff`](#frag-fce3fe28), [`evalPlaces_adeleOfLocal`](07-continuous_evalPlaces-and-2-more.md#frag-6ae08eed)</sub>
+<sub>`frag:1d9683ba` · L233–240 · uses [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ô`](../Basic.lean/12-O.md#frag-dfbdf214), [`evalPlaces`](03-evalPlaces.md#frag-a4aeee50), [`adeleOfLocal`](04-adeleOfLocal.md#frag-d5624d68), [`mem_Ô_iff`](#frag-fce3fe28), [`evalPlaces_adeleOfLocal`](07-continuous_evalPlaces-and-2-more.md#frag-6ae08eed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -279,7 +279,7 @@ lemma sub_adeleOfLocal_mem_iff {x : 𝔸f E} :
   rw [mem_Ô_iff S, h_in, and_iff_right (zero_mem _), sub_eq_add_neg]
   exact add_mem_cancel_right (neg_mem (adeleOfLocal_mem_integralOff S _))
 ```
-<sub>`frag:14043688` · L243–249 · uses [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adeleOfLocal`](04-adeleOfLocal.md#frag-d5624d68), [`evalPlaces`](03-evalPlaces.md#frag-a4aeee50), [`Ô`](../Basic.lean/12-O.md#frag-dfbdf214), [`integralOff`](08-integralOff-and-2-more.md#frag-60a7cd7d), [`mem_Ô_iff`](#frag-fce3fe28), [`adeleOfLocal_mem_integralOff`](#frag-1786c96d)</sub>
+<sub>`frag:14043688` · L243–249 · uses [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adeleOfLocal`](04-adeleOfLocal.md#frag-d5624d68), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`evalPlaces`](03-evalPlaces.md#frag-a4aeee50), [`Ô`](../Basic.lean/12-O.md#frag-dfbdf214), [`integralOff`](08-integralOff-and-2-more.md#frag-60a7cd7d), [`mem_Ô_iff`](#frag-fce3fe28), [`adeleOfLocal_mem_integralOff`](#frag-1786c96d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

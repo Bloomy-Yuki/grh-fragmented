@@ -37,14 +37,18 @@ content_hash: e204ab600a86
 
 **Depends on:**
 - [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`slice`](06-slice.md#frag-90eda251)
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`toAdele`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_tsum_slice_le`](22-exists_tsum_slice_le.md#frag-d582aad7)
 - [`isCovolOneLattice_ratVectors.finite_preimage`](../../../Adelic/Adeles/AdditiveCharacter.lean/25-finite_setOf_toAdele_mem-and-2-more.md#frag-09a542b9) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 
 **Used by:**
+- [`exists_tsum_thetaTerm_le`](../../DualPair/ThetaIntegrals.lean/05-exists_tsum_thetaTerm_le.md#frag-d8d3db80) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
 - [`integrable_slice`](../ThetaInvariance.lean/03-integrable_slice.md#frag-d2666996) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`summable_norm_slice`](24-summable_norm_slice.md#frag-66852ce1)
+- [`exists_tsum_enorm_constTerm_le`](../../Periods/ConstantTerm.lean/24-exists_tsum_enorm_constTerm_le.md#frag-a6dd0c9f) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-0c7a164b"></a>
@@ -65,7 +69,7 @@ lemma tsum_enorm_slice_le :
   have h_fin : (φ ⁻¹' B).Finite := isCovolOneLattice_ratVectors.finite_preimage hB
   exact ⟨(φ ⁻¹' B).ncard * M, fun f ↦ by simpa [← h_fin.cast_ncard_eq] using! hM φ f⟩
 ```
-<sub>`frag:0c7a164b` · L752–759 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`slice`](06-slice.md#frag-90eda251), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`exists_tsum_slice_le`](22-exists_tsum_slice_le.md#frag-d582aad7), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`isCovolOneLattice_ratVectors.finite_preimage`](../../../Adelic/Adeles/AdditiveCharacter.lean/25-finite_setOf_toAdele_mem-and-2-more.md#frag-09a542b9)</sub>
+<sub>`frag:0c7a164b` · L752–759 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`slice`](06-slice.md#frag-90eda251), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`exists_tsum_slice_le`](22-exists_tsum_slice_le.md#frag-d582aad7), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`isCovolOneLattice_ratVectors.finite_preimage`](../../../Adelic/Adeles/AdditiveCharacter.lean/25-finite_setOf_toAdele_mem-and-2-more.md#frag-09a542b9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,10 +36,11 @@ content_hash: ddd5c80f1d23
 **Source:** [`src/Lib/Weil/Unramified/HeckeGL.lean` L149–177](../../../../../../src/Lib/Weil/Unramified/HeckeGL.lean#L149-L177) · **File overview:** [HeckeGL.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localCongruence`](02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf)
 - [`mem_localCongruence`](03-mem_localCongruence.md#frag-6d6a02b4)
 - [`New.v_matrix_mul_le`](../../../General/LinearAlgebra/HermiteForm.lean/09-New.v_matrix_mul_le.md#frag-5f60e1f1) · `src/Lib/General/LinearAlgebra/HermiteForm.lean`
-- [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`v_algebraMap_eq_intValuation`](../../../Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-defb59c2) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
@@ -61,7 +62,7 @@ lemma pow_pow_mem_localCongruence {q : ℕ} (hq : (q : NumberField.RingOfInteger
     (hg_zero : g ∈ localCongruence n w 0) (k : ℕ) :
     g ^ q ^ k ∈ localCongruence n w k := by
 ```
-<sub>`frag:4801aa3b` · L149–153 · uses [`localCongruence`](02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf)</sub>
+<sub>`frag:4801aa3b` · L149–153 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`localCongruence`](02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
         ← v_algebraMap_eq_intValuation]
     simpa [P, Matrix.sum_apply, one_apply] using add_mem h_sum h_q
 ```
-<sub>`frag:722ac363` · L155–177 · uses [`mem_localCongruence`](03-mem_localCongruence.md#frag-6d6a02b4), [`New.v_matrix_mul_le`](../../../General/LinearAlgebra/HermiteForm.lean/09-New.v_matrix_mul_le.md#frag-5f60e1f1), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`v_algebraMap_eq_intValuation`](../../../Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-defb59c2)</sub>
+<sub>`frag:722ac363` · L155–177 · uses [`mem_localCongruence`](03-mem_localCongruence.md#frag-6d6a02b4), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`New.v_matrix_mul_le`](../../../General/LinearAlgebra/HermiteForm.lean/09-New.v_matrix_mul_le.md#frag-5f60e1f1), [`v_algebraMap_eq_intValuation`](../../../Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-defb59c2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

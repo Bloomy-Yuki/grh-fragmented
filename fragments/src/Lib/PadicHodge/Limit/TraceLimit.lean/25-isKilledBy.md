@@ -37,12 +37,12 @@ content_hash: 0617a8fece32
 
 **Depends on:**
 - [`IsTraceLimit`](14-IsTraceLimit.md#frag-65ef39b6)
-- [`PadicPlaceEmbedding`, `PolyKillsAt`, `decompRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
-- [`Ω`, `decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`_root_.New.GalRep`, `PadicPlaceEmbedding`, `PolyKillsAt`, `decompRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`ClosurePlace`, `Ω`, `decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`IsWeilPair`](../../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsKilledBy`, `coeffEnd`](../../Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`isCrystalline`](18-isCrystalline.md#frag-d6c89dfa)
-- [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`exists_isCrystallineUpTo_tateTwistHom`](17-exists_isCrystallineUpTo_tateTwistHom.md#frag-b9d9eb02)
 - [`tateTwistHom`](10-tateTwistHom.md#frag-965c5766)
 - [`IsCrystallineUpTo`](../CrystallineLimit.lean/03-IsCrystallineUpTo.md#frag-f8d31525) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
@@ -60,6 +60,7 @@ content_hash: 0617a8fece32
 - [`linearFrob`](../../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-070596fe) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`periodTensorMap_injective`](../CrystallineLimit.lean/02-periodTensorMap_injective.md#frag-233b0477) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`New.tensor_eq_zero_of_separating`](../../../General/LinearAlgebra/TensorChains.lean/21-New.tensor_eq_zero_of_separating.md#frag-00ff36a2) · `src/Lib/General/LinearAlgebra/TensorChains.lean`
+- [`eq_zero_of_coord`](../../../General/Algebra/AdicCompletion.lean/40-mem_of_coord-and-1-more.md#frag-89b33c89) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
 - [`polyKillsAt`](26-polyKillsAt.md#frag-64d91794)
@@ -92,7 +93,7 @@ theorem isKilledBy (h : IsTraceLimit r A F a ρ) [L : PadicPlaceEmbedding E A �
     (hw : IsWeilPair (L.toGp ⟨s, hs⟩) k) :
     IsKilledBy (decompRep r A) ⟨s, hs⟩ k P := by
 ```
-<sub>`frag:8c3fe63a` · L814–830 · uses [`IsTraceLimit`](14-IsTraceLimit.md#frag-65ef39b6), [`PadicPlaceEmbedding`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`PolyKillsAt`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4), [`IsWeilPair`](../../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`IsKilledBy`](../../Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68), [`decompRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318)</sub>
+<sub>`frag:8c3fe63a` · L814–830 · uses [`IsTraceLimit`](14-IsTraceLimit.md#frag-65ef39b6), [`_root_.New.GalRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`PadicPlaceEmbedding`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`PolyKillsAt`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -195,7 +196,7 @@ TODO(agent): one line saying what this block is.
   simpa [hδ.ne_zero, Algebra.smul_def δ, (NeZero.of_faithfulSMul ℚ_[ℓ] _ ℓ).out,
     -map_eq_zero, -isUnit_map_iff] using h_scaled
 ```
-<sub>`frag:89ffec65` · L832–914 · uses [`isCrystalline`](18-isCrystalline.md#frag-d6c89dfa), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede), [`exists_isCrystallineUpTo_tateTwistHom`](17-exists_isCrystallineUpTo_tateTwistHom.md#frag-b9d9eb02), [`tateTwistHom`](10-tateTwistHom.md#frag-965c5766), [`IsCrystallineUpTo`](../CrystallineLimit.lean/03-IsCrystallineUpTo.md#frag-f8d31525), [`viaGroupRing`](../CrystallineLimit.lean/07-groupRingHom-and-1-more.md#frag-d356e651) +18 more</sub>
+<sub>`frag:89ffec65` · L832–914 · uses [`isCrystalline`](18-isCrystalline.md#frag-d6c89dfa), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede), [`_root_.New.GalRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`exists_isCrystallineUpTo_tateTwistHom`](17-exists_isCrystallineUpTo_tateTwistHom.md#frag-b9d9eb02), [`tateTwistHom`](10-tateTwistHom.md#frag-965c5766) +21 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: 9ca70b0c78bd
 
 **Depends on:**
 - [`errorUnit`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d5767f0a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
@@ -63,7 +65,7 @@ places of `E`, `b` the weight scale of the data and `a = x b` for `x` the length
 `m` is the number of lifts and `k = r + 1 - m`. -/
 noncomputable abbrev denominatorBudget : ℝ := D.errorUnit / (D.m * D.k)
 ```
-<sub>`frag:ff45326d` · L162–166 · uses [`errorUnit`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d5767f0a), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a)</sub>
+<sub>`frag:ff45326d` · L162–166 · uses [`errorUnit`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d5767f0a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

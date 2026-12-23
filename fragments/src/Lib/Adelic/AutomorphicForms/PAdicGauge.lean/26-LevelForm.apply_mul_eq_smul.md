@@ -39,7 +39,9 @@ content_hash: 14e5d911f2b9
 **Depends on:**
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
-- [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51)
+- [`placeAt`, `LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51)
+- [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1)
+- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelOf.reduction`](../../Unitary/CongruenceLevels.lean/20-levelOf.reduction.md#frag-8de71884) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 
 **Used by:**
@@ -60,7 +62,7 @@ lemma LevelForm.apply_mul_eq_smul {k : Gf E n} (hk : k ∈ levelOf S.placeAt H) 
     φ (g * k) = χ (levelOf.reduction S.placeAt H ⟨k, hk⟩) • φ g :=
   congrFun (congrArg Subtype.val (φ.2 ⟨k, hk⟩)) g
 ```
-<sub>`frag:b4296c24` · L572–575 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`levelOf.reduction`](../../Unitary/CongruenceLevels.lean/20-levelOf.reduction.md#frag-8de71884)</sub>
+<sub>`frag:b4296c24` · L572–575 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`levelOf.reduction`](../../Unitary/CongruenceLevels.lean/20-levelOf.reduction.md#frag-8de71884)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

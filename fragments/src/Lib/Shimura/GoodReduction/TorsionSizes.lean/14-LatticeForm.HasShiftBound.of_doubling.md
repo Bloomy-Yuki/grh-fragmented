@@ -38,7 +38,8 @@ content_hash: 0466e4faae07
 
 **Depends on:**
 - [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
-- [`torsionPoints`](02-torsionPoints-and-5-more.md#frag-a7d03d66)
+- [`torsionPoints`, `LatticeForm.sizes`](02-torsionPoints-and-5-more.md#frag-a7d03d66)
+- [`LatticeForm.HasShiftBound`](04-LatticeForm.HasShiftBound.md#frag-e63fb9b8)
 - [`mul_shift_mem_sizes`](09-mul_shift_mem_sizes.md#frag-76b69db7)
 
 **Used by:**
@@ -65,7 +66,7 @@ lemma LatticeForm.HasShiftBound.of_doubling {ι : Sort*} (B : ι → LatticeForm
       ∀ i : ι, (B i + B i).HasShiftBound v (w i) (D * C)) :
     ∀ i : ι, (B i).HasShiftBound v (w i) C := by
 ```
-<sub>`frag:a4a5ce1c` · L267–276 · uses [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`torsionPoints`](02-torsionPoints-and-5-more.md#frag-a7d03d66)</sub>
+<sub>`frag:a4a5ce1c` · L267–276 · uses [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`torsionPoints`](02-torsionPoints-and-5-more.md#frag-a7d03d66), [`LatticeForm.HasShiftBound`](04-LatticeForm.HasShiftBound.md#frag-e63fb9b8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
   calc φ y ^ 2 ≤ D * ⨆ x, φ x * φ (x + w i) := hD i φ hφ y
     _ ≤ C * ⨆ x, φ x * φ (x + w i) := by gcongr
 ```
-<sub>`frag:0612f5e9` · L278–296 · uses [`mul_shift_mem_sizes`](09-mul_shift_mem_sizes.md#frag-76b69db7)</sub>
+<sub>`frag:0612f5e9` · L278–296 · uses [`mul_shift_mem_sizes`](09-mul_shift_mem_sizes.md#frag-76b69db7), [`LatticeForm.HasShiftBound`](04-LatticeForm.HasShiftBound.md#frag-e63fb9b8), [`LatticeForm.sizes`](02-torsionPoints-and-5-more.md#frag-c66c26ef)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

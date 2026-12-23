@@ -37,15 +37,21 @@ content_hash: 3ea7d01f33a0
 
 **Depends on:**
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`conjTranspose_mul_J_mul_swap`](../../../Adelic/Unitary/GramMatrix.lean/07-conjTranspose_mul_J_mul_swap.md#frag-a039546b) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
 
 **Used by:**
+- [`planeSplitting`](../../../SiegelWeil/Tower/LineTerms.lean/08-planeSplitting.md#frag-1e39848e) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
+- [`lineTerm_eq_comp_zeroTerm`](../../../SiegelWeil/Tower/LineTerms.lean/11-lineTerm_eq_comp_zeroTerm.md#frag-d3930a2c) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`homSource`](../../DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`symm`](19-symm.md#frag-aab982fe)
 - [commands](21-kCoord-and-2-more.md#frag-ce1385db)
 - [`lCoord_mul_lAdelic`, `lCoord_mul_iAdelic`](22-kCoord_mul_kAdelic-and-8-more.md#frag-5551d685)
 - [`exists_mem_siegelParabolic_mul_l_eq`](61-exists_mem_siegelParabolic_mul_l_eq.md#frag-f6db0e9a)
 - [`k_mul_add_l_mul_eq_one`](64-k_mul_add_l_mul_eq_one.md#frag-98f59df3)
+- [`exists_equiv_constTerm_eq_theta_slice`](../../Periods/ConstantTerm.lean/22-exists_equiv_constTerm_eq_theta_slice.md#frag-841024fe) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`Lagrangian.exists_completeSplitting`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/08-Lagrangian.exists_completeSplitting.md#frag-f3ea1357) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 <!-- /frag:links -->
 
 <a id="frag-8b0e636f"></a>
@@ -64,7 +70,7 @@ omit [WeilData E]
 lemma gram_kl : D.kᴴ * V.J * D.l = 1 := by
   rw [V.conjTranspose_mul_J_mul_swap, D.gram_lk, conjTranspose_one]
 ```
-<sub>`frag:8b0e636f` · L397–402 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`conjTranspose_mul_J_mul_swap`](../../../Adelic/Unitary/GramMatrix.lean/07-conjTranspose_mul_J_mul_swap.md#frag-a039546b)</sub>
+<sub>`frag:8b0e636f` · L397–402 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`conjTranspose_mul_J_mul_swap`](../../../Adelic/Unitary/GramMatrix.lean/07-conjTranspose_mul_J_mul_swap.md#frag-a039546b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +92,7 @@ TODO(agent): one line saying what this block is.
 lemma gram_ki : D.kᴴ * V.J * D.i = 0 := by
   rw [V.conjTranspose_mul_J_mul_swap, D.gram_ik, conjTranspose_zero]
 ```
-<sub>`frag:974de53e` · L405–406 · uses [`conjTranspose_mul_J_mul_swap`](../../../Adelic/Unitary/GramMatrix.lean/07-conjTranspose_mul_J_mul_swap.md#frag-a039546b)</sub>
+<sub>`frag:974de53e` · L405–406 · uses [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`conjTranspose_mul_J_mul_swap`](../../../Adelic/Unitary/GramMatrix.lean/07-conjTranspose_mul_J_mul_swap.md#frag-a039546b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,11 +36,14 @@ content_hash: 377ef8291b8a
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean` L639–654](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean#L639-L654) · **File overview:** [FloorMeasures.lean](README.md)
 
 **Depends on:**
-- [`Shape.BesselIndex`, `Shape.MiddleIndex`, `SplitIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.BesselIndex`, `Shape.n`, `Shape.MiddleIndex`, `SplitIndex`, `Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FloorPairs`](31-FloorPairs-and-1-more.md#frag-39c8b824)
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`HyperbolicBasis`](25-HyperbolicBasis.md#frag-31ba82be)
 
 **Used by:**
+- [`leFibreMeasure_floorQuadric`](../FloorFibre.lean/12-leFibreMeasure_floorQuadric.md#frag-6f6e88ac) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
 - [`HyperbolicBasis.col_floorBasis`](33-HyperbolicBasis.col_floorBasis.md#frag-2d1d4d6d)
 - [`HyperbolicBasis.gram_floorBasis`](34-HyperbolicBasis.gram_floorBasis.md#frag-44abbf5e)
 - [`HyperbolicBasis.map_floorBasis_volume`](36-HyperbolicBasis.map_floorBasis_volume.md#frag-4400e801)
@@ -79,7 +82,7 @@ def HyperbolicBasis.floorBasis :
       (Sum.map (inr ∘ inl) inl ⊕ᵥ (inl ∘ inr ∘ inr ∘ inl ⊕ᵥ Sum.map (inr ∘ inr ∘ inr) inr))
   inclMatrix A incl * F.basisMatrix.fromBlocks 0 0 (diagonal (n := S ⊕ S) 1) * inclMatrix A order
 ```
-<sub>`frag:46a38783` · L639–654 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`FloorPairs`](31-FloorPairs-and-1-more.md#frag-39c8b824), [`Shape.MiddleIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`SplitIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-0a67783e), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
+<sub>`frag:46a38783` · L639–654 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FloorPairs`](31-FloorPairs-and-1-more.md#frag-39c8b824), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.MiddleIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`SplitIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-0a67783e), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`HyperbolicBasis`](25-HyperbolicBasis.md#frag-31ba82be) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

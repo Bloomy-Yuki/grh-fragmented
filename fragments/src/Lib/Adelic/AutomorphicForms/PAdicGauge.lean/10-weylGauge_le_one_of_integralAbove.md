@@ -36,13 +36,14 @@ content_hash: ca1240f0db28
 **Source:** [`src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean` L208–220](../../../../../../src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean#L208-L220) · **File overview:** [PAdicGauge.lean](README.md)
 
 **Depends on:**
-- [`AlgForm`, `integralAbove`, `weylGauge`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`AlgForm`, `integralAbove`, `weylGauge`, `Space.weightRep`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`exists_mul_mem_integralAbove`](03-exists_mul_mem_integralAbove.md#frag-166ab833)
 - [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`weylGauge_embFin`](04-weylGauge_embFin.md#frag-9e173089)
 - [`weylGauge_le_one_iff`](06-weylGauge_smul-and-2-more.md#frag-0b468001)
+- [`embFin`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`mem_integralForms_ofIso_iff`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/29-mem_integralForms_ofIso_iff.md#frag-d7656dd3) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
@@ -72,7 +73,7 @@ lemma weylGauge_le_one_of_integralAbove (φ : AlgForm (E := E) n κ e)
 
 end New
 ```
-<sub>`frag:a8c302f5` · L208–220 · uses [`AlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`integralAbove`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`weylGauge`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041), [`exists_mul_mem_integralAbove`](03-exists_mul_mem_integralAbove.md#frag-166ab833), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`weylGauge_embFin`](04-weylGauge_embFin.md#frag-9e173089) +1 more</sub>
+<sub>`frag:a8c302f5` · L208–220 · uses [`AlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`integralAbove`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`weylGauge`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041), [`exists_mul_mem_integralAbove`](03-exists_mul_mem_integralAbove.md#frag-166ab833), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`weylGauge_embFin`](04-weylGauge_embFin.md#frag-9e173089) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

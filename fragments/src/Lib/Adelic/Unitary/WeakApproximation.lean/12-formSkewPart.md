@@ -35,7 +35,8 @@ content_hash: 0c1b34b5ee4a
 <!-- frag:links -->
 **Source:** [`src/Lib/Adelic/Unitary/WeakApproximation.lean` L211–214](../../../../../../src/Lib/Adelic/Unitary/WeakApproximation.lean#L211-L214) · **File overview:** [WeakApproximation.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`conjTranspose_formSkewPart_mul`](13-conjTranspose_formSkewPart_mul.md#frag-576345ad)
@@ -57,7 +58,7 @@ content_hash: 0c1b34b5ee4a
 noncomputable def formSkewPart (C : Matrix n n E) : Matrix n n E :=
   (2 : E)⁻¹ • (C - V.J⁻¹ * Cᴴ * V.J)
 ```
-<sub>`frag:99376d2a` · L211–214</sub>
+<sub>`frag:99376d2a` · L211–214 · uses [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

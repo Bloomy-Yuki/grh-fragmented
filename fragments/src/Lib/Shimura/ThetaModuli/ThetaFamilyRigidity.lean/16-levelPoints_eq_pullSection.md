@@ -38,8 +38,12 @@ content_hash: 55cac39e1220
 
 **Depends on:**
 - [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`levelPoints`](08-levelPoints.md#frag-2f50dd9c)
 - [`isGroupBaseChange`](14-isGroupBaseChange.md#frag-8fc2550a)
+- [`IsPullbackAlong`](12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4)
+- [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff)
+- [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3)
 - [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8)
 - [`levelPoints_comp_toFamily`](09-levelPoints_comp_toFamily.md#frag-7e96d0dc)
 - [`comp_toFamily`](13-comp_toFamily.md#frag-0bcbec01)
@@ -70,7 +74,7 @@ lemma levelPoints_eq_pullSection (l : ↥D.levelTorsion) :
 
 end IsPullbackAlong
 ```
-<sub>`frag:973bfa59` · L291–299 · uses [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`levelPoints`](08-levelPoints.md#frag-2f50dd9c), [`isGroupBaseChange`](14-isGroupBaseChange.md#frag-8fc2550a), [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8), [`levelPoints_comp_toFamily`](09-levelPoints_comp_toFamily.md#frag-7e96d0dc), [`comp_toFamily`](13-comp_toFamily.md#frag-0bcbec01)</sub>
+<sub>`frag:973bfa59` · L291–299 · uses [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`levelPoints`](08-levelPoints.md#frag-2f50dd9c), [`isGroupBaseChange`](14-isGroupBaseChange.md#frag-8fc2550a), [`IsPullbackAlong`](12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3), [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

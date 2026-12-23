@@ -37,10 +37,16 @@ content_hash: afe66731d240
 
 **Depends on:**
 - [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HasLargeGap`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`gapThreshold`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-5c71ec21) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`integral_typeKernel_smul_piTensor`](../../../Weil/Lift.lean/18-integral_typeKernel_smul_piTensor.md#frag-0488c790) · `src/Lib/Weil/Lift.lean`
+- [`isCuspKernel_typeKernel_neg_of_isJointHarmonic`](../../../Weil/Lift.lean/19-isCuspKernel_typeKernel_neg_of_isJointHarmonic.md#frag-a2478a77) · `src/Lib/Weil/Lift.lean`
+- [`lift_piTensor_integratedRep`](../../../Weil/Lift.lean/20-lift_piTensor_integratedRep.md#frag-493f6067) · `src/Lib/Weil/Lift.lean`
+- [`isEdgeFamily_of_paramsCorrespond`](../../../Weil/Seesaw.lean/06-isEdgeFamily_of_paramsCorrespond.md#frag-3f7abd25) · `src/Lib/Weil/Seesaw.lean`
 <!-- /frag:links -->
 
 <a id="frag-85dfbaa6"></a>
@@ -57,7 +63,7 @@ TODO(agent): one line saying what this block is.
 theorem IsMatch.hasLargeGap [Fintype ι] (hm : IsMatch T l l') {A : ℕ} (hA : A ≤ Fintype.card ι) :
     l.HasLargeGap A := by
 ```
-<sub>`frag:85dfbaa6` · L95–98 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`HasLargeGap`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2)</sub>
+<sub>`frag:85dfbaa6` · L95–98 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HasLargeGap`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +93,7 @@ TODO(agent): one line saying what this block is.
         Nat.add_le_add_left ((hA.trans_eq card_eq).trans mul_le) _
     _ ≤ 500 * (card R + card C) ^ 3 := by ring_nf; lia
 ```
-<sub>`frag:6bb3fad0` · L100–109 · uses [`gapThreshold`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-5c71ec21)</sub>
+<sub>`frag:6bb3fad0` · L100–109 · uses [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`gapThreshold`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-5c71ec21)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

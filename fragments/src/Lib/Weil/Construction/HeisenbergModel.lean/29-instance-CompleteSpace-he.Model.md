@@ -37,9 +37,11 @@ content_hash: 1e16c591d47f
 
 **Depends on:**
 - [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)
+- [`IsVacuum`](04-IsVacuum.md#frag-81357a6a)
+- [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
 - [`IsVacuum.toL1`](14-instance-CoeFun-he.Model-fun-_-W-C-and-3-more.md#frag-3afdb162)
 - [`IsVacuum.integrable_mul_kernel`](12-IsVacuum.integrable_mul_kernel.md#frag-ce426cc9)
-- [`norm_eq_integral_norm`](15-add_apply-and-6-more.md#frag-48ff3b7c)
+- [`norm_eq_integral_norm`, `Model.integral_mul_beta_mul_eq`](15-add_apply-and-6-more.md#frag-48ff3b7c)
 - [`IsVacuum.norm_mul_beta_mul_le`](11-IsVacuum.norm_mul_beta_mul_le.md#frag-909a97a8)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -88,7 +90,7 @@ instance : CompleteSpace he.Model := by
   -- The topology of the model is induced from `L¹`.
   exact ⟨v, ((Topology.IsInducing.hasSum_iff ⟨rfl⟩ u v).mp h_sum).tendsto_sum_nat⟩
 ```
-<sub>`frag:b2ca788d` · L587–619 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`IsVacuum.toL1`](14-instance-CoeFun-he.Model-fun-_-W-C-and-3-more.md#frag-3afdb162), [`IsVacuum.integrable_mul_kernel`](12-IsVacuum.integrable_mul_kernel.md#frag-ce426cc9), [`norm_eq_integral_norm`](15-add_apply-and-6-more.md#frag-48ff3b7c), [`IsVacuum.norm_mul_beta_mul_le`](11-IsVacuum.norm_mul_beta_mul_le.md#frag-909a97a8)</sub>
+<sub>`frag:b2ca788d` · L587–619 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`IsVacuum`](04-IsVacuum.md#frag-81357a6a), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`IsVacuum.toL1`](14-instance-CoeFun-he.Model-fun-_-W-C-and-3-more.md#frag-3afdb162), [`IsVacuum.integrable_mul_kernel`](12-IsVacuum.integrable_mul_kernel.md#frag-ce426cc9), [`norm_eq_integral_norm`](15-add_apply-and-6-more.md#frag-48ff3b7c), [`IsVacuum.norm_mul_beta_mul_le`](11-IsVacuum.norm_mul_beta_mul_le.md#frag-909a97a8), [`Model.integral_mul_beta_mul_eq`](15-add_apply-and-6-more.md#frag-a7cefe0c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

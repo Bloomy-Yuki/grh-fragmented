@@ -40,7 +40,9 @@ content_hash: a0ca6711de65
 - [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsUniformiser.valuationVia_lt_one`](../LocalFields.lean/06-IsUniformiser.valuationVia_lt_one-and-1-more.md#frag-12ee03bd) · `src/Lib/ClassField/Places/LocalFields.lean`
+- [`IsUniformiser`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-77527e4c) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`IsLocalGalois.exists_valuation_pow_inertia_index`](06-IsLocalGalois.exists_valuation_pow_inertia_index.md#frag-764d5573)
+- [`IsLocalGalois`](../GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
 - [`IsLocalGalois.exists_inertia_smul_eq_of_pow_eq`](08-IsLocalGalois.exists_inertia_smul_eq_of_pow_eq.md#frag-5454275f)
@@ -108,7 +110,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨g, hg⟩ : ∃ g : inertiaGroup Γ A, g • x = y := orbit_eq.ge hy
   exact ⟨g, g.property, hg⟩
 ```
-<sub>`frag:8e0954db` · L157–180 · uses [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206), [`IsUniformiser.valuationVia_lt_one`](../LocalFields.lean/06-IsUniformiser.valuationVia_lt_one-and-1-more.md#frag-12ee03bd), [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`IsLocalGalois.exists_valuation_pow_inertia_index`](06-IsLocalGalois.exists_valuation_pow_inertia_index.md#frag-764d5573)</sub>
+<sub>`frag:8e0954db` · L157–180 · uses [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206), [`IsUniformiser.valuationVia_lt_one`](../LocalFields.lean/06-IsUniformiser.valuationVia_lt_one-and-1-more.md#frag-12ee03bd), [`IsUniformiser`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-77527e4c), [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`IsLocalGalois.exists_valuation_pow_inertia_index`](06-IsLocalGalois.exists_valuation_pow_inertia_index.md#frag-764d5573), [`IsLocalGalois`](../GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

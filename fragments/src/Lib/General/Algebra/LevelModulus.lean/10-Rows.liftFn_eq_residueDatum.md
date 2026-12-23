@@ -38,6 +38,7 @@ content_hash: 6fc005c2465a
 **Depends on:**
 - [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`places`, `ResidueRing`, `reduction`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ResField`, `LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`liftFn`](../../../Weil/DualPair/Defs.lean/13-liftFn.md#frag-62711b29) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Rows.modulusResidue`](../../../Weil/DualPair/KernelDecay.lean/15-Rows.modulusResidue.md#frag-aea2eee4) · `src/Lib/Weil/DualPair/KernelDecay.lean`
@@ -46,7 +47,6 @@ content_hash: 6fc005c2465a
 - [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`idem_mul_mem_Ô`](../../../Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-e709dba6) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`residueOrZero`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`reduceAt`](../../../Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`residueOrZero_coe`](../../../Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-a0ed9592) · `src/Lib/Weil/Unramified/HeckeGL.lean`
@@ -83,7 +83,7 @@ lemma Rows.liftFn_eq_residueDatum {𝔪 : Modulus E} (h_places : places 𝔪 = r
           vecToMatrix (m := n) (m' := n')) =
       residueDatum w f := by
 ```
-<sub>`frag:9dc7eb0f` · L182–193 · uses [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`places`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`liftFn`](../../../Weil/DualPair/Defs.lean/13-liftFn.md#frag-62711b29), [`ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Rows.modulusResidue`](../../../Weil/DualPair/KernelDecay.lean/15-Rows.modulusResidue.md#frag-aea2eee4), [`vecToMatrix`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`residueDatum`](../../LinearAlgebra/BlockEmbeddings.lean/05-residueDatum.md#frag-a1b1eade)</sub>
+<sub>`frag:9dc7eb0f` · L182–193 · uses [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`places`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`liftFn`](../../../Weil/DualPair/Defs.lean/13-liftFn.md#frag-62711b29), [`ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Rows.modulusResidue`](../../../Weil/DualPair/KernelDecay.lean/15-Rows.modulusResidue.md#frag-aea2eee4), [`vecToMatrix`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +116,7 @@ TODO(agent): one line saying what this block is.
   simp only [liftFn_apply, residueDatum, h_int]
   split_ifs <;> simp [h_res, map, vecToMatrix]
 ```
-<sub>`frag:08676887` · L195–207 · uses [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`places`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`idem_mul_mem_Ô`](../../../Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-e709dba6), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Rows.modulusResidue`](../../../Weil/DualPair/KernelDecay.lean/15-Rows.modulusResidue.md#frag-aea2eee4), [`reduction`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-39eeed39) +5 more</sub>
+<sub>`frag:08676887` · L195–207 · uses [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`places`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`idem_mul_mem_Ô`](../../../Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-e709dba6), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Rows.modulusResidue`](../../../Weil/DualPair/KernelDecay.lean/15-Rows.modulusResidue.md#frag-aea2eee4) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

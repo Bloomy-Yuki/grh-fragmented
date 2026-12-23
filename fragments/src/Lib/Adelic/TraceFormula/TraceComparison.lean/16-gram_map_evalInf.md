@@ -36,6 +36,7 @@ content_hash: bfa2368bd2d4
 **Source:** [`src/Lib/Adelic/TraceFormula/TraceComparison.lean` L550–556](../../../../../../src/Lib/Adelic/TraceFormula/TraceComparison.lean#L550-L556) · **File overview:** [TraceComparison.lean](README.md)
 
 **Depends on:**
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`evalInf`](../../Unitary/Defs.lean/03-evalInf.md#frag-1c345c59) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -63,7 +64,7 @@ lemma gram_map_evalInf (w : InfinitePlace E) :
     simp [V.gram_point, stdForm, signMatrix]
   rwa [map_conjTranspose_mul_mul (evalInf w) fun _ ↦ rfl, Matrix.map_map] at h_map
 ```
-<sub>`frag:740b003a` · L550–556 · uses [`evalInf`](../../Unitary/Defs.lean/03-evalInf.md#frag-1c345c59), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`stdForm`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`map_conjTranspose_mul_mul`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-e0ecec14)</sub>
+<sub>`frag:740b003a` · L550–556 · uses [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`evalInf`](../../Unitary/Defs.lean/03-evalInf.md#frag-1c345c59), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`stdForm`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`map_conjTranspose_mul_mul`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-e0ecec14)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

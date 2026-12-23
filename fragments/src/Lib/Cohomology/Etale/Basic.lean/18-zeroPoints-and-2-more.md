@@ -36,9 +36,10 @@ content_hash: de1c1a4b9a20
 **Source:** [`src/Lib/Cohomology/Etale/Basic.lean` L512–529](../../../../../../src/Lib/Cohomology/Etale/Basic.lean#L512-L529) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
+- [`PointFunctor`](13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e)
 - [`baseRingMap`](16-baseRingMap.md#frag-fa28cf00)
+- [`reprBy`, `reprMap`](03-H-and-9-more.md#frag-cc596e93)
 - [`fibreProd`](04-CoeffAction-and-9-more.md#frag-1c1ac80b)
-- [`reprMap`](03-H-and-9-more.md#frag-2e386cb7)
 
 **Used by:**
 - [`isRelAffine_zeroPoints`, `baseChangeOf.ext`](../FilteredLimits.lean/22-isRelAffine_zeroPoints-and-2-more.md#frag-93e3a41c) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
@@ -78,7 +79,7 @@ R → B sends I to 0. -/
 def zeroPoints : Subfunctor X :=
   Subfunctor.mk (fun _ ↦ {x | ∀ a ∈ I, baseRingMap s x a = 0}) (by aesop)
 ```
-<sub>`frag:5212a3c5` · L512–515 · uses [`baseRingMap`](16-baseRingMap.md#frag-fa28cf00)</sub>
+<sub>`frag:5212a3c5` · L512–515 · uses [`PointFunctor`](13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`baseRingMap`](16-baseRingMap.md#frag-fa28cf00), [`reprBy`](03-H-and-9-more.md#frag-cc596e93)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +103,7 @@ R → B sends every element of I to a unit. -/
 def unitPoints : Subfunctor X :=
   Subfunctor.mk (fun _ ↦ {x | ∀ a ∈ I, IsUnit (baseRingMap s x a)}) (by simp_all [IsUnit.map])
 ```
-<sub>`frag:53f53c1c` · L518–521 · uses [`baseRingMap`](16-baseRingMap.md#frag-fa28cf00)</sub>
+<sub>`frag:53f53c1c` · L518–521 · uses [`PointFunctor`](13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`baseRingMap`](16-baseRingMap.md#frag-fa28cf00), [`reprBy`](03-H-and-9-more.md#frag-cc596e93)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +129,7 @@ end New.Variety
 
 end TestCohomology
 ```
-<sub>`frag:7cf0e7fb` · L524–529 · uses [`fibreProd`](04-CoeffAction-and-9-more.md#frag-1c1ac80b), [`reprMap`](03-H-and-9-more.md#frag-2e386cb7)</sub>
+<sub>`frag:7cf0e7fb` · L524–529 · uses [`fibreProd`](04-CoeffAction-and-9-more.md#frag-1c1ac80b), [`PointFunctor`](13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`reprBy`](03-H-and-9-more.md#frag-cc596e93), [`reprMap`](03-H-and-9-more.md#frag-2e386cb7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

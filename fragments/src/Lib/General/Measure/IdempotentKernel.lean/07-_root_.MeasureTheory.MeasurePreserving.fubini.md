@@ -37,7 +37,13 @@ content_hash: f583a72b7abd
 
 **Depends on:** nothing else in this project.
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`integrable_quotMeasure_tsum`](../../../Adelic/QuotientMeasure/Basic.lean/23-integrable_quotMeasure_tsum.md#frag-6cd6f31a) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
+- [`integral_quotMeasure_tsum_eq`](../../../Adelic/QuotientMeasure/Basic.lean/24-integral_quotMeasure_tsum_eq.md#frag-6b346ee6) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
+- [`integral_quotMeasure_integral`](../../../Adelic/Reduction/DefiniteClassSums.lean/10-integral_quotMeasure_integral.md#frag-6829da91) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
+- [`inner_product_formula`](../../../SiegelWeil/RallisInner/Doubling.lean/24-inner_product_formula.md#frag-4338b91c) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`IsAdapted.omega_projReal_of_isMixedLaw`](../../../Weil/MixedModel/RealTheta.lean/17-IsAdapted.omega_projReal_of_isMixedLaw.md#frag-bb37be17) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`New.Space.hasSum_integral_translates`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/04-New.Space.hasSum_integral_translates.md#frag-e01ecae7) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-8a266f8f"></a>

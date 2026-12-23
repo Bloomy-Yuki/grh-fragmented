@@ -49,6 +49,7 @@ content_hash: b96c36fb8999
 - [`New.Variety.IsGaloisCovering.isCohomDense_permutedPairs`](29-New.Variety.IsGaloisCovering.isCohomDense_permutedPairs.md#frag-ada1b900)
 - [`H`, `freeAb`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`ellAdicPull.comp`](../EllAdicCohomology.lean/03-ellAdicPull.comp.md#frag-179382cd) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
+- [`IsCohomEquiv.bijective_ellAdicPull`](../EllAdicCohomology.lean/11-IsCohomEquiv.bijective_ellAdicPull.md#frag-8c00ba11) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
 
 **Used by:**
 - [`New.Variety.Model.exists_galois_rep`](../../../Shimura/Eigenspace.lean/12-New.Variety.Model.exists_galois_rep.md#frag-e984c15f) · `src/Lib/Shimura/Eigenspace.lean`
@@ -135,7 +136,7 @@ TODO(agent): one line saying what this block is.
 
 end Transfer
 ```
-<sub>`frag:296ac510` · L1025–1062 · uses [`geomPoints`](../EllAdicCohomology.lean/04-geomPoints.md#frag-40e2ced2), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`onTests`](../FilteredLimits.lean/12-onTests.md#frag-4b462c19), [`exists_transfer_map`](../RelativeChains.lean/14-exists_transfer_map.md#frag-64a12401), [`ellAdicCohom`](../EllAdicCohomology.lean/05-ellAdicCohom.md#frag-72dc8191), [`ellAdicPull`](../EllAdicCohomology.lean/02-ellAdicCoeff-and-1-more.md#frag-5f1b6e8a), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`New.Variety.IsGaloisCovering.hasCohomDenseImage_geomPoints`](28-New.Variety.IsGaloisCovering.hasCohomDenseImage_geomPoints.md#frag-262a3bfb) +7 more</sub>
+<sub>`frag:296ac510` · L1025–1062 · uses [`geomPoints`](../EllAdicCohomology.lean/04-geomPoints.md#frag-40e2ced2), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`onTests`](../FilteredLimits.lean/12-onTests.md#frag-4b462c19), [`exists_transfer_map`](../RelativeChains.lean/14-exists_transfer_map.md#frag-64a12401), [`ellAdicCohom`](../EllAdicCohomology.lean/05-ellAdicCohom.md#frag-72dc8191), [`ellAdicPull`](../EllAdicCohomology.lean/02-ellAdicCoeff-and-1-more.md#frag-5f1b6e8a), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`New.Variety.IsGaloisCovering.hasCohomDenseImage_geomPoints`](28-New.Variety.IsGaloisCovering.hasCohomDenseImage_geomPoints.md#frag-262a3bfb) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

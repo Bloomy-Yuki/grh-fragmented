@@ -37,6 +37,7 @@ content_hash: f8b52d24612c
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`SieveSystem`](../../MainTerm/SieveSystem.lean/04-SieveSystem.md#frag-99289dff) · `src/New/Spanning/MainTerm/SieveSystem.lean`
 - [`unitOrOne`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-2cc38518) · `src/Lib/General/Measure/IntegralOperators.lean`
 - [`wave`](../../../../Lib/General/Groups/BesselGroups.lean/05-wave.md#frag-4e47bdb4) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -83,7 +84,7 @@ def HasLocalBounds (b : ℝ) (W : 𝔰.G₁ → EuclideanSpace ℂ I) (deg : ℝ
     q 𝔰.ϱ = p 𝔰.ϱ →
     J 𝔰.n p q = inner ℂ (normalizedOrbitalIntegral σ W p) (normalizedOrbitalIntegral σ W q)
 ```
-<sub>`frag:f8e27bee` · L1023–1043 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`SieveSystem`](../../MainTerm/SieveSystem.lean/04-SieveSystem.md#frag-99289dff), [`unitOrOne`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-2cc38518), [`wave`](../../../../Lib/General/Groups/BesselGroups.lean/05-wave.md#frag-4e47bdb4), [`headWeight`](../../MainTerm/SieveSystem.lean/02-dampedPower-and-1-more.md#frag-c3e4e534), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.scaledVolumeRatio`](50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8), [`dampedPower`](../../MainTerm/SieveSystem.lean/02-dampedPower-and-1-more.md#frag-138fd9dc) +4 more</sub>
+<sub>`frag:f8e27bee` · L1023–1043 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`SieveSystem`](../../MainTerm/SieveSystem.lean/04-SieveSystem.md#frag-99289dff), [`unitOrOne`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-2cc38518), [`wave`](../../../../Lib/General/Groups/BesselGroups.lean/05-wave.md#frag-4e47bdb4), [`headWeight`](../../MainTerm/SieveSystem.lean/02-dampedPower-and-1-more.md#frag-c3e4e534), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.scaledVolumeRatio`](50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

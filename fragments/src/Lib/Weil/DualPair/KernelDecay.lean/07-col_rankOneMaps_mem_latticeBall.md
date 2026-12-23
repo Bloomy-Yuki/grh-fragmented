@@ -38,15 +38,17 @@ content_hash: dd192f023d57
 **Depends on:**
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G`, `stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.rankOneMaps`](02-Space.rankOneMaps.md#frag-1c0b442b)
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`G.onHom`](../Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`latticeBall`, `archCoords`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-0719ed8a) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.move_vecAtPoint_col`](04-Space.move_vecAtPoint_col.md#frag-8e706a16)
 - [`coordMatrix_rankOneMaps`](06-coordMatrix_rankOneMaps.md#frag-01ab07a1)
 - [`star_mem_Ô`](../../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`archCoords`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-7ff2699d) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`exists_norm_schrodingerOp_le_of_isShortPair`](11-exists_norm_schrodingerOp_le_of_isShortPair.md#frag-11f36ef3)
@@ -69,7 +71,7 @@ lemma col_rankOneMaps_mem_latticeBall {i : p} {j : q} {x y : ℝ}
     (hd : d.col i ∈ (T.move h).latticeBall x) (hc : c.col j ∈ (S.move g).latticeBall y) :
     (S.rankOneMaps d c).col (i, j) ∈ ((S.hom T).move (onHom (g, h))).latticeBall (x * y) := by
 ```
-<sub>`frag:e9715329` · L167–173 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`Space.rankOneMaps`](02-Space.rankOneMaps.md#frag-1c0b442b), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`G.onHom`](../Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551)</sub>
+<sub>`frag:e9715329` · L167–173 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.rankOneMaps`](02-Space.rankOneMaps.md#frag-1c0b442b), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`G.onHom`](../Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551), [`latticeBall`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-0719ed8a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +123,7 @@ TODO(agent): one line saying what this block is.
       rfl
     _ ≤ (x * y) ^ 2 := by grw [hd_le, hc_le, mul_pow]
 ```
-<sub>`frag:4e5d9392` · L175–206 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`G.onHom`](../Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551), [`Space.rankOneMaps`](02-Space.rankOneMaps.md#frag-1c0b442b), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`Space.move_vecAtPoint_col`](04-Space.move_vecAtPoint_col.md#frag-8e706a16), [`coordMatrix_rankOneMaps`](06-coordMatrix_rankOneMaps.md#frag-01ab07a1) +2 more</sub>
+<sub>`frag:4e5d9392` · L175–206 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`G.onHom`](../Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551), [`Space.rankOneMaps`](02-Space.rankOneMaps.md#frag-1c0b442b), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

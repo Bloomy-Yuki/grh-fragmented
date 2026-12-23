@@ -38,6 +38,7 @@ content_hash: 390745d6218c
 
 **Depends on:**
 - [`Shape.k`, `Shape.BesselIndex`, `Shape.MiddleIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`sphereDensity`](../../Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-815ff690) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
@@ -74,7 +75,7 @@ lemma lintegral_slice_eq_hyperboloid (hk : 1 < 𝔰.k) (c : ℂ)
         ∫⁻ u : U (1 : Matrix 𝔰.κ 𝔰.κ ℂ),
           f ((2 * t : ℝ), hyperboloidPoint (2 * t) (c, u)) := by
 ```
-<sub>`frag:1e72a09c` · L348–361 · uses [`Shape.k`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`Shape.MiddleIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`sphereDensity`](../../Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-815ff690), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`hyperboloidPoint`](11-hyperboloidPoint-and-1-more.md#frag-84166074)</sub>
+<sub>`frag:1e72a09c` · L348–361 · uses [`Shape.k`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`Shape.MiddleIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`sphereDensity`](../../Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-815ff690), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +121,7 @@ TODO(agent): one line saying what this block is.
     _ = _ := lintegral_congr fun t ↦ by
         simp [F, ← mul_assoc, ← ENNReal.ofReal_ofNat, ← ENNReal.ofReal_mul, mul_div_cancel₀]
 ```
-<sub>`frag:61407d4d` · L363–388 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`hyperboloidPoint`](11-hyperboloidPoint-and-1-more.md#frag-84166074), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`Shape.MiddleIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`sphereDensity`](../../Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-815ff690), [`Shape.k`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`lintegral_eq_polar`](04-lintegral_eq_polar.md#frag-c5290882) +1 more</sub>
+<sub>`frag:61407d4d` · L363–388 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`hyperboloidPoint`](11-hyperboloidPoint-and-1-more.md#frag-84166074), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`Shape.MiddleIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`sphereDensity`](../../Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-815ff690), [`Shape.k`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

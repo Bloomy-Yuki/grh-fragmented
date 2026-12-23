@@ -37,6 +37,7 @@ content_hash: 2732f4e63859
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`orthoFrame`](22-orthoFrame-and-1-more.md#frag-ce55e98e)
 - [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`continuous_frameVector`](05-continuous_frameVector.md#frag-8a8cbffc)
@@ -59,7 +60,7 @@ TODO(agent): one line saying what this block is.
 continuously on `y` in the unitary group `𝔰.G₁`. -/
 lemma continuous_orthoFrame : Continuous fun y : 𝔰.G₁ ↦ orthoFrame y a := by
 ```
-<sub>`frag:3fdc3c87` · L510–512 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`orthoFrame`](22-orthoFrame-and-1-more.md#frag-ce55e98e)</sub>
+<sub>`frag:3fdc3c87` · L510–512 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`orthoFrame`](22-orthoFrame-and-1-more.md#frag-ce55e98e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +89,7 @@ TODO(agent): one line saying what this block is.
   have := ih i (mem_Iio.1 hi)
   fun_prop (disch := simp [orthoFrame_ne_zero])
 ```
-<sub>`frag:0e68ec39` · L514–522 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`orthoFrame`](22-orthoFrame-and-1-more.md#frag-ce55e98e), [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d), [`continuous_frameVector`](05-continuous_frameVector.md#frag-8a8cbffc), [`orthoFrame_ne_zero`](28-orthoFrame_ne_zero.md#frag-0a94234d)</sub>
+<sub>`frag:0e68ec39` · L514–522 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`orthoFrame`](22-orthoFrame-and-1-more.md#frag-ce55e98e), [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d), [`continuous_frameVector`](05-continuous_frameVector.md#frag-8a8cbffc), [`orthoFrame_ne_zero`](28-orthoFrame_ne_zero.md#frag-0a94234d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

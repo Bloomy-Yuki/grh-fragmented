@@ -49,6 +49,8 @@ content_hash: 139ab81cc51f
 - [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`artinMap`](../../../../Lib/ClassField/Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`locIdele`](../../../../Lib/ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) · `src/Lib/ClassField/Places/Ideles.lean`
+- [`exists_localArtin_eq_of_mem_inertiaGroup`](../../../../Lib/ClassField/Local/ArtinMap.lean/24-exists_localArtin_eq_of_mem_inertiaGroup-and-2-more.md#frag-987ba4ce) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`artinAt_eq_of_localArtin_eq`](../../../../Lib/ClassField/Local/ArtinMap.lean/25-artinAt_eq_of_localArtin_eq.md#frag-69d29937) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`CharUnramifiedAt`](../../../../Lib/ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`invAvatar_eq_of_artinMap_eq`](../ClassSums.lean/14-invAvatar_eq_of_artinMap_eq.md#frag-8f14953e) · `src/New/Congruences/Selmer/ClassSums.lean`
 
@@ -107,7 +109,7 @@ TODO(agent): one line saying what this block is.
   apply h_ne
   simp [invAvatar_eq_of_artinMap_eq h_art, h_unr x hx_unit]
 ```
-<sub>`frag:2e8df6df` · L294–305 · uses [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`artinMap`](../../../../Lib/ClassField/Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`locIdele`](../../../../Lib/ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`CharUnramifiedAt`](../../../../Lib/ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`invAvatar_eq_of_artinMap_eq`](../ClassSums.lean/14-invAvatar_eq_of_artinMap_eq.md#frag-8f14953e)</sub>
+<sub>`frag:2e8df6df` · L294–305 · uses [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`artinMap`](../../../../Lib/ClassField/Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`locIdele`](../../../../Lib/ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`exists_localArtin_eq_of_mem_inertiaGroup`](../../../../Lib/ClassField/Local/ArtinMap.lean/24-exists_localArtin_eq_of_mem_inertiaGroup-and-2-more.md#frag-987ba4ce), [`artinAt_eq_of_localArtin_eq`](../../../../Lib/ClassField/Local/ArtinMap.lean/25-artinAt_eq_of_localArtin_eq.md#frag-69d29937), [`CharUnramifiedAt`](../../../../Lib/ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`invAvatar_eq_of_artinMap_eq`](../ClassSums.lean/14-invAvatar_eq_of_artinMap_eq.md#frag-8f14953e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

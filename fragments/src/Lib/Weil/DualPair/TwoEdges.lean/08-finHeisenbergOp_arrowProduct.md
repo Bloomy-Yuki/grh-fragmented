@@ -39,8 +39,12 @@ content_hash: 335d7444ea6b
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`finHeisenbergOp`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`flipSum`, `arrowProduct`](02-flipSum-and-4-more.md#frag-73eac424)
+- [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`semichar`](../../Construction/FiniteMultiplier.lean/08-semichar.md#frag-26368a4f) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`two_mul_half`](../../Construction/FiniteMultiplier.lean/06-traceOneAdele_mem-and-3-more.md#frag-ed617c2a) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`rho_boxProd`](../../Construction/ProductsAndTransport.lean/07-boxProd_val-and-4-more.md#frag-bd11da3c) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 - [`map_rho`](../../Construction/ProductsAndTransport.lean/16-map_rho.md#frag-720def31) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 - [`finVec_comp`](07-finVec_comp.md#frag-27015592)
@@ -73,7 +77,7 @@ lemma finHeisenbergOp_arrowProduct (y : (ι ⊕ ι'') × ι' → 𝔸f E) :
             (fun q : ι' × ι ↦ ((normNegOne : (Ô E)ˣ) : 𝔸f E) * star (y (Sum.inl q.2, q.1))) f)
           (finHeisenbergOp (V'.hom V'') (fun q : ι'' × ι' ↦ y (Sum.inr q.1, q.2)) f') := by
 ```
-<sub>`frag:7fafbe7d` · L177–186 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finHeisenbergOp`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`flipSum`](02-flipSum-and-4-more.md#frag-73eac424), [`arrowProduct`](02-flipSum-and-4-more.md#frag-f41d76aa), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214)</sub>
+<sub>`frag:7fafbe7d` · L177–186 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finHeisenbergOp`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`flipSum`](02-flipSum-and-4-more.md#frag-73eac424), [`arrowProduct`](02-flipSum-and-4-more.md#frag-f41d76aa), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`semichar`](../../Construction/FiniteMultiplier.lean/08-semichar.md#frag-26368a4f) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +113,7 @@ TODO(agent): one line saying what this block is.
   rw [finVec_comp, CoordChange.apply_finVec, h_scalar]
   rfl -- The vectors agree by the definitions of `finEquiv` and `finVec`.
 ```
-<sub>`frag:a7b6e692` · L188–203 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finHeisenbergOp`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`arrowProduct`](02-flipSum-and-4-more.md#frag-f41d76aa), [`rho_boxProd`](../../Construction/ProductsAndTransport.lean/07-boxProd_val-and-4-more.md#frag-bd11da3c), [`map_rho`](../../Construction/ProductsAndTransport.lean/16-map_rho.md#frag-720def31), [`finVec_comp`](07-finVec_comp.md#frag-27015592), [`apply_finVec`](../../Construction/ProductsAndTransport.lean/14-adelicSum_equiv_zero_fst-and-1-more.md#frag-c90aa68d)</sub>
+<sub>`frag:a7b6e692` · L188–203 · uses [`semichar`](../../Construction/FiniteMultiplier.lean/08-semichar.md#frag-26368a4f), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`two_mul_half`](../../Construction/FiniteMultiplier.lean/06-traceOneAdele_mem-and-3-more.md#frag-ed617c2a), [`finHeisenbergOp`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`arrowProduct`](02-flipSum-and-4-more.md#frag-f41d76aa), [`rho_boxProd`](../../Construction/ProductsAndTransport.lean/07-boxProd_val-and-4-more.md#frag-bd11da3c), [`map_rho`](../../Construction/ProductsAndTransport.lean/16-map_rho.md#frag-720def31) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

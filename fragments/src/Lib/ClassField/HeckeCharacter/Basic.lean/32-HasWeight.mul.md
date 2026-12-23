@@ -37,6 +37,7 @@ content_hash: c7c55c9104ba
 
 **Depends on:**
 - [`AutChar.HasWeight`](08-AutChar.HasWeight.md#frag-fff010f2)
+- [`AutChar`](03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73)
 - [`FinPlace`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`finprod_tame_eq_prod_reduceU1`](28-finprod_tame_eq_prod_reduceU1.md#frag-8b1a1a93)
@@ -62,7 +63,7 @@ has weight `e + e'` and tame part `ψ ψ'`. -/
 lemma HasWeight.mul (h : μ.HasWeight e ψ) (h' : ν.HasWeight e' ψ') :
     (μ * ν).HasWeight (e + e') (ψ * ψ') := by
 ```
-<sub>`frag:b93c7a02` · L565–568 · uses [`AutChar.HasWeight`](08-AutChar.HasWeight.md#frag-fff010f2)</sub>
+<sub>`frag:b93c7a02` · L565–568 · uses [`AutChar.HasWeight`](08-AutChar.HasWeight.md#frag-fff010f2), [`AutChar`](03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +104,7 @@ TODO(agent): one line saying what this block is.
     h_tame fun w ↦ reduceU1 w ⟨u, mem_integralU1_empty_of_snd_mem_Ô hu⟩]
   ring
 ```
-<sub>`frag:c54d31bb` · L570–590 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`finprod_tame_eq_prod_reduceU1`](28-finprod_tame_eq_prod_reduceU1.md#frag-8b1a1a93), [`reduceU1`](19-reduceU1.md#frag-957818fc), [`mem_integralU1_empty_of_snd_mem_Ô`](26-mem_integralU1_empty_of_snd_mem_O-and-6-more.md#frag-0ceda2db)</sub>
+<sub>`frag:c54d31bb` · L570–590 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`AutChar`](03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`finprod_tame_eq_prod_reduceU1`](28-finprod_tame_eq_prod_reduceU1.md#frag-8b1a1a93), [`reduceU1`](19-reduceU1.md#frag-957818fc), [`mem_integralU1_empty_of_snd_mem_Ô`](26-mem_integralU1_empty_of_snd_mem_O-and-6-more.md#frag-0ceda2db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

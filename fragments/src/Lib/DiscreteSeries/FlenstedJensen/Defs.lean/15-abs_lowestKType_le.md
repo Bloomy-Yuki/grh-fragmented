@@ -37,6 +37,7 @@ content_hash: 8691df11df2e
 
 **Depends on:**
 - [`HasGap`](06-HasGap.md#frag-7c793ca7)
+- [`HCParam`](05-HCParam-and-3-more.md#frag-52a433a9)
 - [`lowestKType`](07-HasLargeGap-and-6-more.md#frag-803237b6)
 - [`twoRho`](04-weightMinors-and-9-more.md#frag-a30e80a4)
 - [`two_mul_lowestKType`](14-two_mul_lowestKType.md#frag-bc38a68d)
@@ -70,7 +71,7 @@ theorem abs_lowestKType_le (hg : l.HasGap h) {L : ℕ} (hL : ∀ a : n, |l a| �
   have h_eq : |twoRho l (fun a b : n ↦ ε a = ε b) a| ≤ Fintype.card n := abs_twoRho_le _ a l
   grind [hL a]
 ```
-<sub>`frag:4e6330c3` · L369–380 · uses [`HasGap`](06-HasGap.md#frag-7c793ca7), [`lowestKType`](07-HasLargeGap-and-6-more.md#frag-803237b6), [`twoRho`](04-weightMinors-and-9-more.md#frag-a30e80a4), [`two_mul_lowestKType`](14-two_mul_lowestKType.md#frag-bc38a68d), [`abs_twoRho_le`](11-abs_twoRho_le-and-1-more.md#frag-88321cfd)</sub>
+<sub>`frag:4e6330c3` · L369–380 · uses [`HasGap`](06-HasGap.md#frag-7c793ca7), [`HCParam`](05-HCParam-and-3-more.md#frag-52a433a9), [`lowestKType`](07-HasLargeGap-and-6-more.md#frag-803237b6), [`twoRho`](04-weightMinors-and-9-more.md#frag-a30e80a4), [`two_mul_lowestKType`](14-two_mul_lowestKType.md#frag-bc38a68d), [`abs_twoRho_le`](11-abs_twoRho_le-and-1-more.md#frag-88321cfd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

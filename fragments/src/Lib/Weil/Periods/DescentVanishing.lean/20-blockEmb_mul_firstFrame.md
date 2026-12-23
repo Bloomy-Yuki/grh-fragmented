@@ -41,6 +41,7 @@ content_hash: b1523d018ec9
 - [`firstFrame`](19-firstFrame-and-5-more.md#frag-6064eafe)
 - [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`mem_range_secondBlock`](21-mem_range_secondBlock.md#frag-21836307)
@@ -63,7 +64,7 @@ lemma blockEmb_mul_firstFrame (g : G E (1 : n₁ → ℤˣ) × G E (1 : n₂ →
   simp [reindex_equiv o, blockEmb, firstFrame, inclMatrix, Matrix.mul_apply, ← ext_iff,
     Matrix.one_apply]
 ```
-<sub>`frag:364e57be` · L438–443 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.blockEmb`](../../Construction/ProductsAndTransport.lean/02-G.blockEmb.md#frag-16ea2710), [`firstFrame`](19-firstFrame-and-5-more.md#frag-6064eafe), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
+<sub>`frag:364e57be` · L438–443 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.blockEmb`](../../Construction/ProductsAndTransport.lean/02-G.blockEmb.md#frag-16ea2710), [`firstFrame`](19-firstFrame-and-5-more.md#frag-6064eafe), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

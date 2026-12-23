@@ -44,6 +44,8 @@ content_hash: fcda430e14d5
 
 **Used by:**
 - [`map_etaClass_eq_zero_of_coboundary`](../../../Cohomology/ProjectiveLine/ChernClass.lean/47-map_etaClass_eq_zero_of_coboundary.md#frag-6025b4db) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`exists_isTodaCancellation_etaClass_of_squares`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/22-exists_isTodaCancellation_etaClass_of_squares.md#frag-a8a5a4b1) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`exists_isTodaCancellation_etaClass`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/23-exists_isTodaCancellation_etaClass.md#frag-904cf6bb) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`shortExact_extension`](11-shortExact_extension.md#frag-19acfe12)
 - [`cohomClass_comp_eq_extClass`](13-cohomClass_comp_eq_extClass.md#frag-6901b5e6)
 - [`cohomClass_naturality`](14-cohomClass_naturality.md#frag-8a74ca88)

@@ -37,6 +37,8 @@ content_hash: 887426ef8857
 
 **Depends on:**
 - [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`InScalarCoset`](../Climbing.lean/17-IsOpenElement-and-1-more.md#frag-1c07ff36) · `src/New/Spanning/Unfolding/Climbing.lean`
 
@@ -57,7 +59,7 @@ content_hash: 887426ef8857
 lemma inScalarCoset_one {s : S.ResidueGL} (hs : s ∈ S.reducedImage besselS) : S.InScalarCoset 1 s :=
   ⟨s, hs, by simp⟩
 ```
-<sub>`frag:580e2c53` · L311–312 · uses [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`InScalarCoset`](../Climbing.lean/17-IsOpenElement-and-1-more.md#frag-1c07ff36)</sub>
+<sub>`frag:580e2c53` · L311–312 · uses [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`InScalarCoset`](../Climbing.lean/17-IsOpenElement-and-1-more.md#frag-1c07ff36)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

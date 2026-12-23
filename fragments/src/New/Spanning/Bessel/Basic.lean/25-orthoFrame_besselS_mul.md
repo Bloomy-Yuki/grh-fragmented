@@ -37,6 +37,7 @@ content_hash: 1f192a600397
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`orthoFrame`](22-orthoFrame-and-1-more.md#frag-ce55e98e)
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -71,7 +72,7 @@ e_ϱ, z) to itself plus a combination of the earlier ones. -/
 theorem orthoFrame_besselS_mul (y : 𝔰.G₁) {s : 𝔰.G₁} (hs : s ∈ besselS) :
     orthoFrame (s * y) = orthoFrame y := by
 ```
-<sub>`frag:16532c10` · L402–407 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`orthoFrame`](22-orthoFrame-and-1-more.md#frag-ce55e98e)</sub>
+<sub>`frag:16532c10` · L402–407 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`orthoFrame`](22-orthoFrame-and-1-more.md#frag-ce55e98e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +106,7 @@ TODO(agent): one line saying what this block is.
   · exact Submodule.smul_mem _ _ (Submodule.subset_span ⟨b, hba, rfl⟩)
   · simp [frameMatrix_unitriangular hu b a hab.le, hab.ne']
 ```
-<sub>`frag:f075ac48` · L409–422 · uses [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c), [`exists_besselU_mul_toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/05-exists_besselU_mul_toBesselH.md#frag-8887ec03), [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d), [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`frameVector_mul_of_mem_besselFixer`](06-frameVector_mul_of_mem_besselFixer.md#frag-aee55356), [`mem_besselFixer_of_mem_besselH`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/46-frameMatrix_mul_besselH-and-3-more.md#frag-005b8410), [`toBesselH_mem`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/03-toBesselH_mem.md#frag-07072f5c) +4 more</sub>
+<sub>`frag:f075ac48` · L409–422 · uses [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c), [`exists_besselU_mul_toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/05-exists_besselU_mul_toBesselH.md#frag-8887ec03), [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d), [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`frameVector_mul_of_mem_besselFixer`](06-frameVector_mul_of_mem_besselFixer.md#frag-aee55356), [`mem_besselFixer_of_mem_besselH`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/46-frameMatrix_mul_besselH-and-3-more.md#frag-005b8410) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

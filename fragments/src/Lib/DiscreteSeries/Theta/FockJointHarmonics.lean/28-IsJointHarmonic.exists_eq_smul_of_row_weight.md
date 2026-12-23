@@ -38,6 +38,8 @@ content_hash: f8745912e98f
 
 **Depends on:**
 - [`IsJointHarmonic`](../FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsTermwiseHarmonic`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-076d19cd) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
@@ -46,7 +48,9 @@ content_hash: f8745912e98f
 - [`IsPreJointHarmonic`](../FockDualPair.lean/21-IsPreJointHarmonic.md#frag-c69b3405) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`FockDualPair.IsTermwiseHarmonic.isLaplaceHarmonic`](14-FockDualPair.IsTermwiseHarmonic.isLaplaceHarmonic.md#frag-912252df)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`ParamsCorrespond.prod_eq_smul_jointHarmonic`](../../../Weil/Lift.lean/12-ParamsCorrespond.prod_eq_smul_jointHarmonic.md#frag-12076125) · `src/Lib/Weil/Lift.lean`
+- [`FitsParams.lowestKType_eq_staircaseWeight`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/49-FitsParams.lowestKType_eq_staircaseWeight.md#frag-1cd222d2) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 <!-- /frag:links -->
 
 <a id="frag-1b8d2f76"></a>
@@ -77,7 +81,7 @@ theorem IsJointHarmonic.exists_eq_smul_of_row_weight {Φ P : MvPolynomial ι ℂ
       h_harmonic_swap.isLaplaceHarmonic⟩
     exact hΦ.unique hP hΦ.isJointHighest.isPreJointHarmonic
 ```
-<sub>`frag:1b8d2f76` · L673–690 · uses [`IsJointHarmonic`](../FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c), [`IsTermwiseHarmonic`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-076d19cd), [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`IsPreJointHarmonic`](../FockDualPair.lean/21-IsPreJointHarmonic.md#frag-c69b3405), [`FockDualPair.IsTermwiseHarmonic.isLaplaceHarmonic`](14-FockDualPair.IsTermwiseHarmonic.isLaplaceHarmonic.md#frag-912252df)</sub>
+<sub>`frag:1b8d2f76` · L673–690 · uses [`IsJointHarmonic`](../FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsTermwiseHarmonic`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-076d19cd), [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

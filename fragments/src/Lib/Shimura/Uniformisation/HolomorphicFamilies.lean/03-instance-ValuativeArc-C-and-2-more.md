@@ -44,6 +44,7 @@ content_hash: af4da957aba9
 - [`atGeneric_eq`](07-atGeneric_eq.md#frag-f52da819)
 - [`lift`](17-lift.md#frag-e6f4a272)
 - [`instance : TopologicalSpace (ComplexPoint A)`](../LieExponential.lean/12-instance-TopologicalSpace-ComplexPoint-A.md#frag-06cf3a4c) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
+- [`continuousAt_complexPoint_iff`](../LieExponential.lean/13-continuousAt_complexPoint_iff.md#frag-2bcc3a95) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
 - [`ofSection_aeval_eq_eval`](../LieExponential.lean/15-ofSection_aeval_eq_eval.md#frag-c6d3f156) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
 - [`surjective_fderiv_relations`](../LieExponential.lean/16-surjective_fderiv_relations.md#frag-877b84db) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
 - [`exists_point_of_relations_eq_zero`](../LieExponential.lean/18-exists_point_of_relations_eq_zero.md#frag-850a4ac4) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`

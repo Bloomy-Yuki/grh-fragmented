@@ -49,6 +49,7 @@ content_hash: ba1a513cdd9e
 - [`isOpen_ker`](../../../General/Groups/ProfiniteCharacters.lean/17-abelianLift_mk-and-2-more.md#frag-01786f32) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
 - [`FinPlace.isPlaceOver_placeOver`](../../Places/ValuationSubrings.lean/11-FinPlace.isPlaceOver_placeOver.md#frag-a058cfc1) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`finite_setOf_valued_val_ne_one`](../../Places/Ideles.lean/03-locIdele_apply_self-and-9-more.md#frag-4eb6f86a) · `src/Lib/ClassField/Places/Ideles.lean`
+- [`artinAt_units_trivial_iff_inertiaGroup_le`](../ArtinMap.lean/07-artinAt_units_trivial_iff_inertiaGroup_le.md#frag-53eb2a58) · `src/Lib/ClassField/Global/ArtinMap.lean`
 
 **Used by:**
 - [`artin_reciprocity`](14-artin_reciprocity.md#frag-ea25fec6)
@@ -74,7 +75,7 @@ lemma finite_mulSupport_abelianLift_artinAt (χ : QZChar Γ) (x : Kˣ) :
     ((FinPlace.isPlaceOver_placeOver v).artinAt_units_trivial_iff_inertiaGroup_le χ).mpr hv.left _
       hv.right
 ```
-<sub>`frag:8d7338c7` · L352–361 · uses [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0), [`artinAt`](../../Local/ArtinMap.lean/05-artinAt.md#frag-f09a1377), [`ideleAt`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-7f56aaff), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`placeOver`](../../GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289) +5 more</sub>
+<sub>`frag:8d7338c7` · L352–361 · uses [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0), [`artinAt`](../../Local/ArtinMap.lean/05-artinAt.md#frag-f09a1377), [`ideleAt`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-7f56aaff), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`placeOver`](../../GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

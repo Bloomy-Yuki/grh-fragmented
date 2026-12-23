@@ -43,12 +43,13 @@ content_hash: a3ad1ff74adc
 **Source:** [`src/Lib/Adelic/TraceFormula/LineStabiliser.lean` L257–307](../../../../../../src/Lib/Adelic/TraceFormula/LineStabiliser.lean#L257-L307) · **File overview:** [LineStabiliser.lean](README.md)
 
 **Depends on:**
+- [`LocField`, `ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`lineStabilizer`, `hyperplaneStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78)
 - [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`coe_mem_lineStabilizer`, `reduceGL_apply_eq_zero_iff`, `coe_mem_hyperplaneStabilizer`, `reduceGL_mul`, `reduceGL_inv`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-ab946316)
 - [`mem_parabolic_ne`, `mem_parabolic_eq`](../LineCount.lean/02-prop_lt_iff_not_and-and-3-more.md#frag-d4ab3be3) · `src/Lib/Adelic/TraceFormula/LineCount.lean`
 - [`lineStabilizer_le_localIntGL`](10-lineStabilizer_le_localIntGL-and-1-more.md#frag-2b1153e4)
-- [`ResField`, `LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`inv_mul_mem_parabolic_ne`](../LineCount.lean/04-inv_mul_mem_parabolic_ne.md#frag-1c324397) · `src/Lib/Adelic/TraceFormula/LineCount.lean`
 - [`mul_inv_mem_parabolic_eq`](../LineCount.lean/05-mul_inv_mem_parabolic_eq.md#frag-4f1dce86) · `src/Lib/Adelic/TraceFormula/LineCount.lean`
@@ -83,7 +84,7 @@ lemma mem_lineStabilizer :
   have h_le : lineStabilizer w i ≤ localIntGL n w := lineStabilizer_le_localIntGL w i
   exact ⟨fun hg ↦ ⟨h_le hg, (h_iff (h_le hg)).1 hg⟩, fun ⟨hg, h_lt⟩ ↦ (h_iff hg).2 h_lt⟩
 ```
-<sub>`frag:54525a2b` · L257–264 · uses [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`coe_mem_lineStabilizer`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-ab946316), [`mem_parabolic_ne`](../LineCount.lean/02-prop_lt_iff_not_and-and-3-more.md#frag-d4ab3be3), [`reduceGL_apply_eq_zero_iff`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-17319405), [`lineStabilizer_le_localIntGL`](10-lineStabilizer_le_localIntGL-and-1-more.md#frag-2b1153e4)</sub>
+<sub>`frag:54525a2b` · L257–264 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`coe_mem_lineStabilizer`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-ab946316), [`mem_parabolic_ne`](../LineCount.lean/02-prop_lt_iff_not_and-and-3-more.md#frag-d4ab3be3), [`reduceGL_apply_eq_zero_iff`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-17319405), [`lineStabilizer_le_localIntGL`](10-lineStabilizer_le_localIntGL-and-1-more.md#frag-2b1153e4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +112,7 @@ lemma mem_hyperplaneStabilizer :
   have h_le : hyperplaneStabilizer w i ≤ localIntGL n w := Subgroup.map_subtype_le _
   exact ⟨fun hg ↦ ⟨h_le hg, (h_iff (h_le hg)).1 hg⟩, fun ⟨hg, h_lt⟩ ↦ (h_iff hg).2 h_lt⟩
 ```
-<sub>`frag:34d2e4c9` · L267–274 · uses [`hyperplaneStabilizer`](09-lineStabilizer-and-2-more.md#frag-69e64e88), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`coe_mem_hyperplaneStabilizer`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-d60b185a), [`mem_parabolic_eq`](../LineCount.lean/02-prop_lt_iff_not_and-and-3-more.md#frag-c8c71ef8), [`reduceGL_apply_eq_zero_iff`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-17319405)</sub>
+<sub>`frag:34d2e4c9` · L267–274 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`hyperplaneStabilizer`](09-lineStabilizer-and-2-more.md#frag-69e64e88), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`coe_mem_hyperplaneStabilizer`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-d60b185a), [`mem_parabolic_eq`](../LineCount.lean/02-prop_lt_iff_not_and-and-3-more.md#frag-c8c71ef8), [`reduceGL_apply_eq_zero_iff`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-17319405)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -137,7 +138,7 @@ lemma inv_mul_mem_lineStabilizer : k.1⁻¹ * l.1 ∈ lineStabilizer w i ↔
   rw [← Subgroup.coe_inv, ← Subgroup.coe_mul, coe_mem_lineStabilizer, reduceGL_mul, reduceGL_inv,
     inv_mul_mem_parabolic_ne]
 ```
-<sub>`frag:4b28f9cf` · L277–282 · uses [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`coe_mem_lineStabilizer`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-ab946316), [`reduceGL_mul`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-67eb90f3), [`reduceGL_inv`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-66fea992), [`inv_mul_mem_parabolic_ne`](../LineCount.lean/04-inv_mul_mem_parabolic_ne.md#frag-1c324397)</sub>
+<sub>`frag:4b28f9cf` · L277–282 · uses [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`coe_mem_lineStabilizer`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-ab946316), [`reduceGL_mul`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-67eb90f3), [`reduceGL_inv`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-66fea992) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -163,7 +164,7 @@ lemma mul_inv_mem_hyperplaneStabilizer : l.1 * k.1⁻¹ ∈ hyperplaneStabilizer
   rw [← Subgroup.coe_inv, ← Subgroup.coe_mul, coe_mem_hyperplaneStabilizer, reduceGL_mul,
     reduceGL_inv, mul_inv_mem_parabolic_eq]
 ```
-<sub>`frag:2d6b7d1e` · L285–290 · uses [`hyperplaneStabilizer`](09-lineStabilizer-and-2-more.md#frag-69e64e88), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`coe_mem_hyperplaneStabilizer`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-d60b185a), [`reduceGL_mul`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-67eb90f3), [`reduceGL_inv`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-66fea992), [`mul_inv_mem_parabolic_eq`](../LineCount.lean/05-mul_inv_mem_parabolic_eq.md#frag-4f1dce86)</sub>
+<sub>`frag:2d6b7d1e` · L285–290 · uses [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`hyperplaneStabilizer`](09-lineStabilizer-and-2-more.md#frag-69e64e88), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`coe_mem_hyperplaneStabilizer`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-d60b185a), [`reduceGL_mul`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-67eb90f3), [`reduceGL_inv`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-66fea992) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -186,7 +187,7 @@ TODO(agent): one line saying what this block is.
 lemma v_mul_uniformizer_lt_one_iff {x : LocField w} : v (x * (uniformizer w).1) < 1 ↔ v x ≤ 1 := by
   rw [← v_uniformizer_inv_mul_le_one_iff, mul_comm x, inv_mul_cancel_left₀ (uniformizer w).ne_zero]
 ```
-<sub>`frag:514bd3ee` · L293–295 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`uniformizer`](../../Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`v_uniformizer_inv_mul_le_one_iff`](../../Adeles/IdeleModulus.lean/08-v_uniformizer_inv_mul_le_one_iff-and-1-more.md#frag-f13257ba)</sub>
+<sub>`frag:514bd3ee` · L293–295 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`uniformizer`](../../Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`v_uniformizer_inv_mul_le_one_iff`](../../Adeles/IdeleModulus.lean/08-v_uniformizer_inv_mul_le_one_iff-and-1-more.md#frag-f13257ba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -208,7 +209,7 @@ TODO(agent): one line saying what this block is.
 lemma v_uniformizer_lt_one : v (uniformizer w).1 < 1 := by
   rw [← one_mul (uniformizer w).1, v_mul_uniformizer_lt_one_iff, map_one]
 ```
-<sub>`frag:6b873219` · L298–299 · uses [`uniformizer`](../../Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`v_mul_uniformizer_lt_one_iff`](#frag-514bd3ee)</sub>
+<sub>`frag:6b873219` · L298–299 · uses [`uniformizer`](../../Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`v_mul_uniformizer_lt_one_iff`](#frag-514bd3ee)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

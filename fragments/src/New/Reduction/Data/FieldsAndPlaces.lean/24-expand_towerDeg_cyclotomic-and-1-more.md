@@ -43,6 +43,7 @@ The count comes from an identity between cyclotomic polynomials.
 
 **Depends on:**
 - [`_root_.New.towerDeg`](05-_root_.New.towerDeg.md#frag-7849c389)
+- [`New.Parameters`](02-New.Parameters.md#frag-672c2ade)
 - [`q₁`](07-q1.md#frag-5634b076)
 - [`expand_pow_cyclotomic`](23-expand_pow_cyclotomic.md#frag-fa7aaee8)
 - [`two_dvd_q₀`, `three_dvd_q₀`](08-two_dvd_q0-and-1-more.md#frag-59fcd4c4)
@@ -77,7 +78,7 @@ lemma expand_towerDeg_cyclotomic :
   rw [q₁, towerDeg, expand_mul, expand_pow_cyclotomic Nat.prime_two P.two_dvd_q₀,
     expand_pow_cyclotomic Nat.prime_three (P.three_dvd_q₀.mul_right _), mul_right_comm, mul_assoc]
 ```
-<sub>`frag:71e33e07` · L390–394 · uses [`_root_.New.towerDeg`](05-_root_.New.towerDeg.md#frag-7849c389), [`q₁`](07-q1.md#frag-5634b076), [`expand_pow_cyclotomic`](23-expand_pow_cyclotomic.md#frag-fa7aaee8), [`two_dvd_q₀`](08-two_dvd_q0-and-1-more.md#frag-59fcd4c4), [`three_dvd_q₀`](08-two_dvd_q0-and-1-more.md#frag-6e55e031)</sub>
+<sub>`frag:71e33e07` · L390–394 · uses [`_root_.New.towerDeg`](05-_root_.New.towerDeg.md#frag-7849c389), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`q₁`](07-q1.md#frag-5634b076), [`expand_pow_cyclotomic`](23-expand_pow_cyclotomic.md#frag-fa7aaee8), [`two_dvd_q₀`](08-two_dvd_q0-and-1-more.md#frag-59fcd4c4), [`three_dvd_q₀`](08-two_dvd_q0-and-1-more.md#frag-6e55e031)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +102,7 @@ lemma numInfPlaces_E (s : ℕ) : Core.numInfPlaces (P.E s) = towerDeg s * P.q₀
     simp [← natDegree_cyclotomic _ ℂ, ← expand_towerDeg_cyclotomic, natDegree_expand]
   simp [card_congr (P.placeMulEquiv s).toEquiv, h_deg, mul_comm]
 ```
-<sub>`frag:e62dd53a` · L397–403 · uses [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`E`](15-E-and-3-more.md#frag-0b2fd2c5), [`_root_.New.towerDeg`](05-_root_.New.towerDeg.md#frag-7849c389), [`q₁`](07-q1.md#frag-5634b076), [`expand_towerDeg_cyclotomic`](#frag-71e33e07), [`placeMulEquiv`](21-galOfPlace-and-5-more.md#frag-d177cec8)</sub>
+<sub>`frag:e62dd53a` · L397–403 · uses [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`E`](15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`_root_.New.towerDeg`](05-_root_.New.towerDeg.md#frag-7849c389), [`q₁`](07-q1.md#frag-5634b076), [`expand_towerDeg_cyclotomic`](#frag-71e33e07), [`placeMulEquiv`](21-galOfPlace-and-5-more.md#frag-d177cec8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

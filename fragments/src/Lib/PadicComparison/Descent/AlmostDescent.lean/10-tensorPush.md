@@ -37,6 +37,7 @@ content_hash: e6e2e71940a9
 
 **Depends on:**
 - [`H`, `H.pushHom`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`tensorWith`](../TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`coeffMap`](../TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-73d2fffb) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
@@ -73,7 +74,7 @@ def tensorPush :
         Φ ⋙ tensorWith S M ⟶ Φ ⋙ tensorWith S M'))
       (by aesop)
 ```
-<sub>`frag:848bdd72` · L288–298 · uses [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`tensorWith`](../TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`H.pushHom`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-731463c0), [`coeffMap`](../TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-73d2fffb)</sub>
+<sub>`frag:848bdd72` · L288–298 · uses [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`tensorWith`](../TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`H.pushHom`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-731463c0), [`coeffMap`](../TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-73d2fffb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

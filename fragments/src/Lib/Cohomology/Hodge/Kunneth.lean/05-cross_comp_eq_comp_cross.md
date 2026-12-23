@@ -41,7 +41,7 @@ content_hash: 3fa196f314f3
 - [`abTensor`](../CupProduct.lean/04-abTensor.md#frag-4cb1b054) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`H`, `H.push`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`TotalH.comp`](../CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
-- [`map`](../CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`map`, `_root_.CategoryTheory.Abelian.Ext.toTotalH`](../CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`homClass`](../CupProduct.lean/17-homClass-and-1-more.md#frag-a1bcd739) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`naturality`, `homClass_comp`, `of_comp_homClass`](../CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-cb4a4814) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`map_comp_assoc`, `comp_assoc_of_sq`](../CupProduct.lean/21-smul_eq_comp-and-6-more.md#frag-9330fed4) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
@@ -73,7 +73,7 @@ private lemma cross_comp_eq_comp_cross {C : Type 1} [Category C] {M N F : AbFunc
       TotalH.comp (TotalH.map (abTensor.flip M) (TotalH.comp x.toTotalH (homClass ρ)))
         (homClass ((abTensor F).map f ≫ μ)) := by
 ```
-<sub>`frag:d9ea1ac4` · L202–213 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`HasFlatValues`](../CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1), [`abTensor`](../CupProduct.lean/04-abTensor.md#frag-4cb1b054), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`TotalH.comp`](../CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`map`](../CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`homClass`](../CupProduct.lean/17-homClass-and-1-more.md#frag-a1bcd739), [`H.push`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-ff6e04ec)</sub>
+<sub>`frag:d9ea1ac4` · L202–213 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`HasFlatValues`](../CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1), [`abTensor`](../CupProduct.lean/04-abTensor.md#frag-4cb1b054), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`TotalH.comp`](../CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`map`](../CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`homClass`](../CupProduct.lean/17-homClass-and-1-more.md#frag-a1bcd739), [`H.push`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-ff6e04ec) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

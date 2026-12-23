@@ -38,6 +38,7 @@ content_hash: 4d97ffdcbf05
 
 **Depends on:**
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`unitriangular`](../../../General/Groups/BesselGroups.lean/11-unitriangular.md#frag-1d4775f4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`mem_agreeWithOneOn`](../../../General/Groups/BesselGroups.lean/12-mem_agreeWithOneOn.md#frag-a970832d) · `src/Lib/General/Groups/BesselGroups.lean`
 
@@ -61,7 +62,7 @@ lemma mul_apply_sub_mul_apply_of_unitriangular {u : GL (Fin N) (LocField w)}
     {i l : Fin N} (h_below : ∀ a : Fin N, i < a → A a l = B a l) :
     (u.val * A) i l - (u.val * B) i l = A i l - B i l := by
 ```
-<sub>`frag:60e5fb31` · L73–78 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`unitriangular`](../../../General/Groups/BesselGroups.lean/11-unitriangular.md#frag-1d4775f4)</sub>
+<sub>`frag:60e5fb31` · L73–78 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`unitriangular`](../../../General/Groups/BesselGroups.lean/11-unitriangular.md#frag-1d4775f4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +91,7 @@ TODO(agent): one line saying what this block is.
     · simp [h_entry a ha.le, ha.ne']
     · simp [h_below a ha]
 ```
-<sub>`frag:6d093118` · L80–88 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`mem_agreeWithOneOn`](../../../General/Groups/BesselGroups.lean/12-mem_agreeWithOneOn.md#frag-a970832d)</sub>
+<sub>`frag:6d093118` · L80–88 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`mem_agreeWithOneOn`](../../../General/Groups/BesselGroups.lean/12-mem_agreeWithOneOn.md#frag-a970832d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,13 +38,14 @@ content_hash: 938b254c16eb
 **Source:** [`src/Lib/Cohomology/Hodge/CupProduct.lean` L480–492](../../../../../../src/Lib/Cohomology/Hodge/CupProduct.lean#L480-L492) · **File overview:** [CupProduct.lean](README.md)
 
 **Depends on:**
+- [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`TotalH.cup`](27-TotalH.cup.md#frag-9dc12ac0)
 - [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8)
+- [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2)
 - [`homClass`](17-homClass-and-1-more.md#frag-a1bcd739)
 - [`abTensor`](04-abTensor.md#frag-4cb1b054)
 - [`map_comp`](19-map_comp.md#frag-8349222d)
 - [`comp_assoc_of_eq`, `map_comp_assoc`](21-smul_eq_comp-and-6-more.md#frag-0bf2fdad)
-- [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`comp_assoc`](16-comp_assoc.md#frag-e615fa6d)
 - [`map_homClass`](18-map_of-and-1-more.md#frag-2c6df2ef)
 - [`map`](13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0)
@@ -70,7 +71,7 @@ lemma TotalH.cup_comp_homClass_left (β : F ⟶ F') :
     cup (comp x (homClass (F := F') β)) y = comp (cup x y) (homClass (abTensor.map β G)) := by
   simp [cup, map_comp, comp_assoc_of_eq, mapExactFunctor_mk₀]
 ```
-<sub>`frag:356d269c` · L480–483 · uses [`TotalH.cup`](27-TotalH.cup.md#frag-9dc12ac0), [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8), [`homClass`](17-homClass-and-1-more.md#frag-a1bcd739), [`abTensor`](04-abTensor.md#frag-4cb1b054), [`map_comp`](19-map_comp.md#frag-8349222d), [`comp_assoc_of_eq`](21-smul_eq_comp-and-6-more.md#frag-0bf2fdad)</sub>
+<sub>`frag:356d269c` · L480–483 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TotalH.cup`](27-TotalH.cup.md#frag-9dc12ac0), [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8), [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2), [`homClass`](17-homClass-and-1-more.md#frag-a1bcd739), [`abTensor`](04-abTensor.md#frag-4cb1b054), [`map_comp`](19-map_comp.md#frag-8349222d), [`comp_assoc_of_eq`](21-smul_eq_comp-and-6-more.md#frag-0bf2fdad)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +98,7 @@ lemma TotalH.cup_comp_homClass_right (γ : G ⟶ G') :
   rw [cup, cup, map_comp_assoc, comp_assoc, map_homClass, h_flip M, h_flip F]
   exact congrArg (comp (map (abTensor.obj M) y)) (naturality (abTensor.flip.map γ) x).symm
 ```
-<sub>`frag:f2ab90ef` · L486–492 · uses [`TotalH.cup`](27-TotalH.cup.md#frag-9dc12ac0), [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8), [`homClass`](17-homClass-and-1-more.md#frag-a1bcd739), [`abTensor`](04-abTensor.md#frag-4cb1b054), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`map_comp_assoc`](21-smul_eq_comp-and-6-more.md#frag-9330fed4), [`comp_assoc`](16-comp_assoc.md#frag-e615fa6d), [`map_homClass`](18-map_of-and-1-more.md#frag-2c6df2ef) +2 more</sub>
+<sub>`frag:f2ab90ef` · L486–492 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TotalH.cup`](27-TotalH.cup.md#frag-9dc12ac0), [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2), [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8), [`homClass`](17-homClass-and-1-more.md#frag-a1bcd739), [`abTensor`](04-abTensor.md#frag-4cb1b054), [`map_comp_assoc`](21-smul_eq_comp-and-6-more.md#frag-9330fed4), [`comp_assoc`](16-comp_assoc.md#frag-e615fa6d) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

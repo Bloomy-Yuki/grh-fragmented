@@ -38,9 +38,13 @@ content_hash: 05d2f3cd77bb
 **Depends on:**
 - [`HasColumnsBelow`](../../../../Lib/GLn/Dual.lean/27-HasColumnsBelow.md#frag-b3969ba9) · `src/Lib/GLn/Dual.lean`
 - [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`SecondFactorIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`hasColumnsBelow_of_eq_zero`](07-hasColumnsBelow_of_eq_zero.md#frag-7e4566a3)
 - [`card_rowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/19-card_rowIndex.md#frag-36f3a5f8) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 
@@ -63,7 +67,7 @@ least the rank of `V°` and below the rank of `V_j`. -/
 lemma hasColumnsBelow_colsMinus :
     HasColumnsBelow (D.RowIndex ⊕ Fin D.t) D.SecondFactorIndex (D.descentPair ϑ j).colsMinus := by
 ```
-<sub>`frag:e83a7e94` · L173–177 · uses [`HasColumnsBelow`](../../../../Lib/GLn/Dual.lean/27-HasColumnsBelow.md#frag-b3969ba9), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`SecondFactorIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573)</sub>
+<sub>`frag:e83a7e94` · L173–177 · uses [`HasColumnsBelow`](../../../../Lib/GLn/Dual.lean/27-HasColumnsBelow.md#frag-b3969ba9), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`SecondFactorIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +96,7 @@ TODO(agent): one line saying what this block is.
     simp only [descentPair, h_index]
     omega
 ```
-<sub>`frag:02ef61ec` · L179–187 · uses [`hasColumnsBelow_of_eq_zero`](07-hasColumnsBelow_of_eq_zero.md#frag-7e4566a3), [`card_rowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/19-card_rowIndex.md#frag-36f3a5f8), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573)</sub>
+<sub>`frag:02ef61ec` · L179–187 · uses [`hasColumnsBelow_of_eq_zero`](07-hasColumnsBelow_of_eq_zero.md#frag-7e4566a3), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`card_rowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/19-card_rowIndex.md#frag-36f3a5f8), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

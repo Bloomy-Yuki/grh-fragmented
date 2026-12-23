@@ -42,6 +42,7 @@ content_hash: ea76597abdc6
 - [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`AutChar.HasWeight`](../../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`places`, `ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`SiegelWeil.IsSharpFn`](15-SiegelWeil.IsSharpFn.md#frag-f4234bb5)
 - [`Modulus.levelOfSubgroup`](../../../ClassField/HeckeCharacter/TameModulus.lean/14-Modulus.levelOfSubgroup.md#frag-692a6cb3) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`Modulus.reductionGL`](../../../Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64) · `src/Lib/Weil/DualPair/KernelLaws.lean`
@@ -76,7 +77,7 @@ lemma SiegelWeil.isSharpFn_of_mul_eq_one (S : Space E n s) (T : Space E m t) (b 
     (hA : ∀ x : Matrix m n 𝔪.ResidueRing, F x ≠ 0 → A * x = 1) :
     IsSharpFn S T b 𝔪 (𝔪.levelOfSubgroup ⊥) F := by
 ```
-<sub>`frag:5b529dca` · L655–666 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`AutChar.HasWeight`](../../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`places`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`SiegelWeil.IsSharpFn`](15-SiegelWeil.IsSharpFn.md#frag-f4234bb5) +1 more</sub>
+<sub>`frag:5b529dca` · L655–666 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`AutChar.HasWeight`](../../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`places`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +108,7 @@ TODO(agent): one line saying what this block is.
   change pairWeil S T 1 b ((1, k.val), 1) (vacuumDatum S T 𝔪 F).1 = (vacuumDatum S T 𝔪 F).1
   simp [pairWeil_stdLevel_vacuumDatum, h_red, hb.apply_det_eq_charOfTamePart hψ k]
 ```
-<sub>`frag:2686e27a` · L668–678 · uses [`Modulus.reductionGL`](../../../Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64), [`pairWeil`](../../../Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`vacuumDatum`](../../../Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-f51f19f1), [`SiegelWeil.pairWeil_stdLevel_vacuumDatum`](18-SiegelWeil.pairWeil_stdLevel_vacuumDatum.md#frag-ad280a9d), [`AutChar.HasWeight.apply_det_eq_charOfTamePart`](../../../ClassField/HeckeCharacter/TameModulus.lean/20-AutChar.HasWeight.apply_det_eq_charOfTamePart.md#frag-d41fc52b)</sub>
+<sub>`frag:2686e27a` · L668–678 · uses [`Modulus.reductionGL`](../../../Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64), [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`pairWeil`](../../../Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`vacuumDatum`](../../../Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-f51f19f1), [`SiegelWeil.pairWeil_stdLevel_vacuumDatum`](18-SiegelWeil.pairWeil_stdLevel_vacuumDatum.md#frag-ad280a9d), [`AutChar.HasWeight.apply_det_eq_charOfTamePart`](../../../ClassField/HeckeCharacter/TameModulus.lean/20-AutChar.HasWeight.apply_det_eq_charOfTamePart.md#frag-d41fc52b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

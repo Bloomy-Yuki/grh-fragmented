@@ -38,8 +38,9 @@ content_hash: 71926f4a1d80
 
 **Depends on:**
 - [`IsFiniteLerayHirsch`](../LineIntegration.lean/24-IsFiniteLerayHirsch.md#frag-4dd12d51) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`ComparedTheory`](../LineIntegration.lean/18-ComparedTheory.md#frag-f80e9b25) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`TestOver`, `ringOf`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`relFreeAb`, `relFreeAb.π`, `abCoker.π`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`ringOf`, `TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`projLine`](../../../Cohomology/ProjectiveLine/ChernClass.lean/23-projLine.md#frag-8aee368c) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`affineChart`](../../../Cohomology/ProjectiveLine/ChernClass.lean/35-affineChart-and-1-more.md#frag-bf63716f) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`projLineAlong`](../../../Cohomology/ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-32d127c0) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
@@ -59,10 +60,12 @@ content_hash: 71926f4a1d80
 - [`isFiniteLerayHirsch_of_retract`](../LineIntegration.lean/28-isFiniteLerayHirsch_of_retract.md#frag-e2b6ba16) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`mulClassOp`](13-mulClassOp.md#frag-0b9c3b23)
 - [`relFreeAb.prod`](../../../Cohomology/Etale/RelativeChains.lean/25-relFreeAb.prod.md#frag-4bad2638) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
+- [`NaturalOp.integrate`](../LineIntegration.lean/22-NaturalOp.integrate.md#frag-bbb0feb9) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`TorsionCoeff.sliceEquiv_mulClass`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/17-TorsionCoeff.sliceEquiv_mulClass.md#frag-1a924904) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`map_restrictAlong_etaClass`](../../../Cohomology/ProjectiveLine/ChernClass.lean/45-map_restrictAlong_etaClass.md#frag-8b3102e1) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`map_comp_assoc`, `comp_assoc_of_sq`](../../../Cohomology/Hodge/CupProduct.lean/21-smul_eq_comp-and-6-more.md#frag-9330fed4) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`relFreeAb.hom_ext`](../../../Cohomology/Etale/Basic.lean/61-relFreeAb.hom_ext.md#frag-547820d6) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`_root_.CategoryTheory.Abelian.Ext.toTotalH`](../../../Cohomology/Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-24bbc14a) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
 - [`isFiniteLerayHirsch_standard_etale`](23-isFiniteLerayHirsch_standard_etale.md#frag-e61d713a)
@@ -109,7 +112,7 @@ lemma isFiniteLerayHirsch_of_prod_projLine
           (snd Y (ringOf (𝟭 (TestOver A)) ⋙ projLine))))) :
     D.IsFiniteLerayHirsch (relFreeAb V) := by
 ```
-<sub>`frag:b7777cfc` · L314–322 · uses [`IsFiniteLerayHirsch`](../LineIntegration.lean/24-IsFiniteLerayHirsch.md#frag-4dd12d51), [`relFreeAb`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`ringOf`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`projLine`](../../../Cohomology/ProjectiveLine/ChernClass.lean/23-projLine.md#frag-8aee368c), [`affineChart`](../../../Cohomology/ProjectiveLine/ChernClass.lean/35-affineChart-and-1-more.md#frag-bf63716f)</sub>
+<sub>`frag:b7777cfc` · L314–322 · uses [`IsFiniteLerayHirsch`](../LineIntegration.lean/24-IsFiniteLerayHirsch.md#frag-4dd12d51), [`ComparedTheory`](../LineIntegration.lean/18-ComparedTheory.md#frag-f80e9b25), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`relFreeAb`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`ringOf`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`projLine`](../../../Cohomology/ProjectiveLine/ChernClass.lean/23-projLine.md#frag-8aee368c), [`affineChart`](../../../Cohomology/ProjectiveLine/ChernClass.lean/35-affineChart-and-1-more.md#frag-bf63716f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -169,7 +172,7 @@ TODO(agent): one line saying what this block is.
   rw [← homClass_comp, ← homClass_comp]
   exact congrArg homClass (relFreeAb.hom_ext (U := .whisker ..))
 ```
-<sub>`frag:7a12cca2` · L324–363 · uses [`projLineAlong`](../../../Cohomology/ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-32d127c0), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`affineChart`](../../../Cohomology/ProjectiveLine/ChernClass.lean/35-affineChart-and-1-more.md#frag-bf63716f), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`relFreeAb`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`relFreeAb.shortExact`](../../../Cohomology/Etale/RelativeChains.lean/02-relFreeAb.shortExact-and-2-more.md#frag-b2a037b4), [`exact_triangle`](../../../Cohomology/Hodge/CupProduct.lean/23-exact_triangle.md#frag-caff1ded), [`tateModule`](../../../Cohomology/ProjectiveLine/ChernClass.lean/04-tateModule.md#frag-783af17f) +22 more</sub>
+<sub>`frag:7a12cca2` · L324–363 · uses [`projLineAlong`](../../../Cohomology/ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-32d127c0), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`affineChart`](../../../Cohomology/ProjectiveLine/ChernClass.lean/35-affineChart-and-1-more.md#frag-bf63716f), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`relFreeAb`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`relFreeAb.shortExact`](../../../Cohomology/Etale/RelativeChains.lean/02-relFreeAb.shortExact-and-2-more.md#frag-b2a037b4), [`exact_triangle`](../../../Cohomology/Hodge/CupProduct.lean/23-exact_triangle.md#frag-caff1ded), [`tateModule`](../../../Cohomology/ProjectiveLine/ChernClass.lean/04-tateModule.md#frag-783af17f) +25 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

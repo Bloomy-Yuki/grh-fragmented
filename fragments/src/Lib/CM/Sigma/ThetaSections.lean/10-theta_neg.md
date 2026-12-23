@@ -37,6 +37,7 @@ content_hash: 78faebeee137
 
 **Depends on:**
 - [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`sigma_add_two_t`](09-sigma_add_two_t.md#frag-895a713b)
 - [`hermitianForm_apply`](../Basic.lean/06-sigmaSign_neg-and-5-more.md#frag-ae06c921) · `src/Lib/CM/Sigma/Basic.lean`
 - [`sigma_neg`](../Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-e13275cf) · `src/Lib/CM/Sigma/Basic.lean`
@@ -63,7 +64,7 @@ of C, is even: θ(−z) = θ(z). -/
 @[simp]
 lemma theta_neg (z : ℂ) : C.θ (-z) = C.θ z := by
 ```
-<sub>`frag:a9ab2ba3` · L190–193 · uses [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
+<sub>`frag:a9ab2ba3` · L190–193 · uses [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +92,7 @@ TODO(agent): one line saying what this block is.
   rw [neg_add_eq_sub, ← neg_sub z, sigma_neg, h_period, two_mul, exp_add, exp_neg]
   field
 ```
-<sub>`frag:9cc86e7a` · L195–202 · uses [`sigma_add_two_t`](09-sigma_add_two_t.md#frag-895a713b), [`hermitianForm_apply`](../Basic.lean/06-sigmaSign_neg-and-5-more.md#frag-ae06c921), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`sigma_neg`](../Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-e13275cf)</sub>
+<sub>`frag:9cc86e7a` · L195–202 · uses [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`sigma_add_two_t`](09-sigma_add_two_t.md#frag-895a713b), [`hermitianForm_apply`](../Basic.lean/06-sigmaSign_neg-and-5-more.md#frag-ae06c921), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`sigma_neg`](../Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-e13275cf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

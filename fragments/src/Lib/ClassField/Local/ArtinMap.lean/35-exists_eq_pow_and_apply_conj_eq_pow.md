@@ -38,11 +38,13 @@ content_hash: b8dd0c022b10
 
 **Depends on:**
 - [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`Ω`, `decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`Ω`, `ClosurePlace`, `decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsTameGenerator`](31-IsTameGenerator.md#frag-b0e5265e)
-- [`IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`IsFrob`, `IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2) · `src/Lib/General/Topology.lean`
 - [`isLocalGalois_and_residueCard_eq_and_isUniformiser`](../../Places/DecompositionCompletion.lean/24-isLocalGalois_and_residueCard_eq_and_isUniformiser.md#frag-15e14453) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`IsLocalGalois.tame_inertia`](../../Places/TameInertia.lean/15-IsLocalGalois.tame_inertia.md#frag-6ba9a7af) · `src/Lib/ClassField/Places/TameInertia.lean`
 
 **Used by:**
 - [`tame_inertia`](36-tame_inertia.md#frag-db46ab2a)
@@ -72,7 +74,7 @@ lemma exists_eq_pow_and_apply_conj_eq_pow {γ : inertiaGroup Gal(Ω/K) A} (hγ :
     -- (b) conjugation by a `q`-Frobenius raises `f s` to the power `q`
     ∀ (q : ℕ) (φ : Gal(Ω/K)), IsFrob A q φ → f (φ * s * φ⁻¹) = f s ^ q := by
 ```
-<sub>`frag:c2ea7977` · L1071–1083 · uses [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsTameGenerator`](31-IsTameGenerator.md#frag-b0e5265e), [`IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0)</sub>
+<sub>`frag:c2ea7977` · L1071–1083 · uses [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsTameGenerator`](31-IsTameGenerator.md#frag-b0e5265e), [`IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +113,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨h_mem, h_conj⟩ := h_frob q ⟨φ, hφ.left⟩ hφ
   exact h_conj
 ```
-<sub>`frag:942123f5` · L1085–1103 · uses [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2), [`isLocalGalois_and_residueCard_eq_and_isUniformiser`](../../Places/DecompositionCompletion.lean/24-isLocalGalois_and_residueCard_eq_and_isUniformiser.md#frag-15e14453), [`IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0)</sub>
+<sub>`frag:942123f5` · L1085–1103 · uses [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2), [`isLocalGalois_and_residueCard_eq_and_isUniformiser`](../../Places/DecompositionCompletion.lean/24-isLocalGalois_and_residueCard_eq_and_isUniformiser.md#frag-15e14453), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

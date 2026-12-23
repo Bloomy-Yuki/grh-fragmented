@@ -37,16 +37,21 @@ content_hash: 2898ea0b0ed5
 
 **Depends on:**
 - [`Shape.n`, `Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`LeFibreMeasure`](../../../General/Measure/FibreMeasure.lean/04-LeFibreMeasure.md#frag-6ec2c5a8) · `src/Lib/General/Measure/FibreMeasure.lean`
 - [`FloorGroups.floorVolume`](../FloorMeasures.lean/24-FloorGroups.floorVolume.md#frag-280ea19e) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`J₁`](../../Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`complexBasis`](../ComplexPlace.lean/03-complexBasis.md#frag-90e63c62) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 - [`skewOfLevel`](06-skewOfLevel.md#frag-703ec075)
+- [`HyperbolicBasis.floorQuadricMeasure`](../FloorMeasures.lean/55-HyperbolicBasis.floorQuadricMeasure.md#frag-57fadeda) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`Floors.hyperbolicGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-ba0b4a82) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FloorPairs`](../FloorMeasures.lean/31-FloorPairs-and-1-more.md#frag-39c8b824) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`planeSumGram`](../../../General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`star_mulVec_dotProduct`](../../../Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d) · `src/Lib/Base.lean`
 - [`leFibreMeasure_quadricMeasure`](11-leFibreMeasure_quadricMeasure.md#frag-7d42037c)
+- [`HyperbolicBasis.floorBasis`](../FloorMeasures.lean/32-HyperbolicBasis.floorBasis.md#frag-46a38783) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`HyperbolicBasis.map_floorBasis_volume`](../FloorMeasures.lean/36-HyperbolicBasis.map_floorBasis_volume.md#frag-4400e801) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`HyperbolicBasis.gram_floorBasis`](../FloorMeasures.lean/34-HyperbolicBasis.gram_floorBasis.md#frag-44abbf5e) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 
 **Used by:**
 - [`leFibreMeasure_frameVector`](14-leFibreMeasure_frameVector.md#frag-dbd8ece9)
@@ -71,7 +76,7 @@ lemma leFibreMeasure_floorQuadric (b : Fin 𝔰.n) (t₀ : ℝ) :
       (fun y : 𝔰.BesselIndex → ℂ ↦ (star y ⬝ᵥ 𝔰.J₁ *ᵥ y).re) t₀
       ((2 : ENNReal)⁻¹ • (complexBasis 𝔰).floorQuadricMeasure b (skewOfLevel t₀)) := by
 ```
-<sub>`frag:786c46b0` · L198–206 · uses [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`LeFibreMeasure`](../../../General/Measure/FibreMeasure.lean/04-LeFibreMeasure.md#frag-6ec2c5a8), [`FloorGroups.floorVolume`](../FloorMeasures.lean/24-FloorGroups.floorVolume.md#frag-280ea19e), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`J₁`](../../Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`complexBasis`](../ComplexPlace.lean/03-complexBasis.md#frag-90e63c62), [`skewOfLevel`](06-skewOfLevel.md#frag-703ec075)</sub>
+<sub>`frag:786c46b0` · L198–206 · uses [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`LeFibreMeasure`](../../../General/Measure/FibreMeasure.lean/04-LeFibreMeasure.md#frag-6ec2c5a8), [`FloorGroups.floorVolume`](../FloorMeasures.lean/24-FloorGroups.floorVolume.md#frag-280ea19e), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`J₁`](../../Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`complexBasis`](../ComplexPlace.lean/03-complexBasis.md#frag-90e63c62), [`skewOfLevel`](06-skewOfLevel.md#frag-703ec075) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +112,7 @@ TODO(agent): one line saying what this block is.
   exact .map ((leFibreMeasure_quadricMeasure h_herm t₀).congr (.of_forall h_form))
     (by fun_prop) (by fun_prop) (by fun_prop)
 ```
-<sub>`frag:6f6e88ac` · L208–223 · uses [`Floors.hyperbolicGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-ba0b4a82), [`FloorPairs`](../FloorMeasures.lean/31-FloorPairs-and-1-more.md#frag-39c8b824), [`complexBasis`](../ComplexPlace.lean/03-complexBasis.md#frag-90e63c62), [`planeSumGram`](../../../General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4), [`J₁`](../../Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`star_mulVec_dotProduct`](../../../Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d), [`leFibreMeasure_quadricMeasure`](11-leFibreMeasure_quadricMeasure.md#frag-7d42037c)</sub>
+<sub>`frag:6f6e88ac` · L208–223 · uses [`Floors.hyperbolicGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-ba0b4a82), [`FloorPairs`](../FloorMeasures.lean/31-FloorPairs-and-1-more.md#frag-39c8b824), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`complexBasis`](../ComplexPlace.lean/03-complexBasis.md#frag-90e63c62), [`planeSumGram`](../../../General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4), [`J₁`](../../Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`star_mulVec_dotProduct`](../../../Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d), [`leFibreMeasure_quadricMeasure`](11-leFibreMeasure_quadricMeasure.md#frag-7d42037c) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

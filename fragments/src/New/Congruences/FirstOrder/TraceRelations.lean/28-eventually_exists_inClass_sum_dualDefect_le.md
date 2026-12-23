@@ -39,6 +39,8 @@ content_hash: f19e81965703
 **Depends on:**
 - [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`IsLiftSetting`](../../GaloisRepresentations/SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
@@ -54,7 +56,7 @@ content_hash: f19e81965703
 - [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`decompGroup`, `Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`placeOver`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
-- [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`InClass`, `GalLattice.tateDual`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`localLattice`](../../LocalLoss/LocalLattices.lean/03-localLattice.md#frag-b7b9b228) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
 - [`normLength`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/19-normLength.md#frag-7c24ea4a) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
 - [`dualDefect`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/09-dualDefect.md#frag-b4de9204) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
@@ -127,7 +129,7 @@ lemma eventually_exists_inClass_sum_dualDefect_le {V : DescentPair D.E r n}
           (dualDefect (InClass (F v) (C v) (U v)) (localLattice (summandRep T i) v).tateDual) ≤
           card r * localDefectBound D ℓ := by
 ```
-<sub>`frag:11dd2813` · L803–838 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`IsLiftSetting`](../../GaloisRepresentations/SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`IsMainSummandLike`](../../GaloisRepresentations/SelmerHypotheses.lean/26-IsMainSummandLike.md#frag-ee094026) +15 more</sub>
+<sub>`frag:11dd2813` · L803–838 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`IsLiftSetting`](../../GaloisRepresentations/SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -212,7 +214,7 @@ TODO(agent): one line saying what this block is.
   exact (sum_le_sum fun i _ ↦ sum_le_sum fun v _ ↦ h_defect i v).trans
     (sum_index_mul_defectBound_le h_summand.rank_mem.1 h_summand.t_le)
 ```
-<sub>`frag:3cb4d27f` · L840–904 · uses [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Selmer.summand_defect_le_at_place`](../../LocalLoss/CrystallineDefect.lean/20-New.Selmer.summand_defect_le_at_place.md#frag-360fb7a1), [`localChart`](../../LocalLoss/Basic.lean/17-localChart.md#frag-59340148), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`decompGroup`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`placeOver`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289), [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6) +27 more</sub>
+<sub>`frag:3cb4d27f` · L840–904 · uses [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Selmer.summand_defect_le_at_place`](../../LocalLoss/CrystallineDefect.lean/20-New.Selmer.summand_defect_le_at_place.md#frag-360fb7a1), [`localChart`](../../LocalLoss/Basic.lean/17-localChart.md#frag-59340148), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`decompGroup`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) +30 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

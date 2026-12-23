@@ -38,7 +38,9 @@ content_hash: 578f1ef7a1d4
 
 **Depends on:**
 - [`IsTraceLimit`](14-IsTraceLimit.md#frag-65ef39b6)
-- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`_root_.New.GalRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`ClosurePlace`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`groupRingHom`](../CrystallineLimit.lean/07-groupRingHom-and-1-more.md#frag-c0454a84) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`New.GaloisRep.matrix_eq_zero_of_relation_of_limit`](08-New.GaloisRep.matrix_eq_zero_of_relation_of_limit.md#frag-30078f48)
 
@@ -76,7 +78,7 @@ lemma eq_zero_of_relation (h : IsTraceLimit r A F a ρ) {n : ℕ} {P : (PadicAlg
   matrix_eq_zero_of_relation_of_limit F h.isTraceNondeg a ρ (range n)
     (c := fun l η x ↦ (Q η x).coeff l) h_coeff y hy_rel hM_eq
 ```
-<sub>`frag:0c8a4e42` · L718–736 · uses [`IsTraceLimit`](14-IsTraceLimit.md#frag-65ef39b6), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`groupRingHom`](../CrystallineLimit.lean/07-groupRingHom-and-1-more.md#frag-c0454a84), [`New.GaloisRep.matrix_eq_zero_of_relation_of_limit`](08-New.GaloisRep.matrix_eq_zero_of_relation_of_limit.md#frag-30078f48)</sub>
+<sub>`frag:0c8a4e42` · L718–736 · uses [`IsTraceLimit`](14-IsTraceLimit.md#frag-65ef39b6), [`_root_.New.GalRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`groupRingHom`](../CrystallineLimit.lean/07-groupRingHom-and-1-more.md#frag-c0454a84), [`New.GaloisRep.matrix_eq_zero_of_relation_of_limit`](08-New.GaloisRep.matrix_eq_zero_of_relation_of_limit.md#frag-30078f48)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

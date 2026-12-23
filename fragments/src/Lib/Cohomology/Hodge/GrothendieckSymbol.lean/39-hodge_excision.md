@@ -36,8 +36,8 @@ content_hash: 3f70ce587613
 **Source:** [`src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean` L936–957](../../../../../../src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean#L936-L957) · **File overview:** [GrothendieckSymbol.lean](README.md)
 
 **Depends on:**
-- [`IsOpenSubfunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-58e5d8aa) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`IsOpenSubfunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-58e5d8aa) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`IsCohomEquiv`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f) · `src/Lib/Cohomology/Hodge/Site.lean`
@@ -74,7 +74,7 @@ lemma hodge_excision {u : X' ⟶ X} [Mono u] (hu_open : IsOpenSubfunctor (Subfun
     {U' : Subfunctor X'} (hU' : U' = U.preimage u) :
     IsCohomEquiv hodgeCoeff (sqZeroExt.whiskerLeft (relFreeAb.map u hU'.le)) := by
 ```
-<sub>`frag:310e1356` · L936–943 · uses [`IsOpenSubfunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-58e5d8aa), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsCohomEquiv`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`map`](../../Etale/RelativeChains.lean/15-map.md#frag-239ea9df)</sub>
+<sub>`frag:310e1356` · L936–943 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsOpenSubfunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-58e5d8aa), [`IsCohomEquiv`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`map`](../../Etale/RelativeChains.lean/15-map.md#frag-239ea9df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: 52ada73e65ef
 
 **Depends on:**
 - [`localDefectBound`, `denominatorError`](04-localDefectBound-and-1-more.md#frag-ef50ac43)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`twistError`](../../GaloisRepresentations/SelmerHypotheses.lean/16-twistError.md#frag-be1e89ea) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b) · `src/New/UpperBound/Objects/LiftChains.lean`
@@ -68,7 +70,7 @@ noncomputable def clearingBound : NNReal :=
   localDefectBound D ℓ + (1 + 2 * D.t) * twistError ℓ D + (denominatorError D ℓ).toNNReal +
     padicValNat ℓ D.chosenGroupOrder
 ```
-<sub>`frag:98440859` · L135–141 · uses [`localDefectBound`](04-localDefectBound-and-1-more.md#frag-ef50ac43), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`twistError`](../../GaloisRepresentations/SelmerHypotheses.lean/16-twistError.md#frag-be1e89ea), [`denominatorError`](04-localDefectBound-and-1-more.md#frag-2ff1e3d0), [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b)</sub>
+<sub>`frag:98440859` · L135–141 · uses [`localDefectBound`](04-localDefectBound-and-1-more.md#frag-ef50ac43), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`twistError`](../../GaloisRepresentations/SelmerHypotheses.lean/16-twistError.md#frag-be1e89ea), [`denominatorError`](04-localDefectBound-and-1-more.md#frag-2ff1e3d0), [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

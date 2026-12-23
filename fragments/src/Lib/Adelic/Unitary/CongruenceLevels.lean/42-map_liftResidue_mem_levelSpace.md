@@ -37,7 +37,9 @@ content_hash: 710179023e5e
 
 **Depends on:**
 - [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`Gf`](../Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levelOf`, `stdLevel.reduceFamily`](18-IsConjApart-and-2-more.md#frag-84196329)
 - [`levelOf.reduction`](20-levelOf.reduction.md#frag-8de71884)
 - [`liftResidue`](39-liftResidue.md#frag-5c7cc126)
@@ -66,7 +68,7 @@ lemma map_liftResidue_mem_levelSpace {s : ∀ i : ι, GL n (ResField (w i))}
     (hv : v ∈ levelSpace π (levelOf w H) (χ.comp (levelOf.reduction w H))) :
     π (liftResidue s).val v ∈ levelSpace π (levelOf w H) (χ.comp (levelOf.reduction w H)) := by
 ```
-<sub>`frag:8350a672` · L587–592 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`levelOf`](18-IsConjApart-and-2-more.md#frag-84196329), [`levelOf.reduction`](20-levelOf.reduction.md#frag-8de71884), [`liftResidue`](39-liftResidue.md#frag-5c7cc126)</sub>
+<sub>`frag:8350a672` · L587–592 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`Gf`](../Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`levelOf`](18-IsConjApart-and-2-more.md#frag-84196329), [`levelOf.reduction`](20-levelOf.reduction.md#frag-8de71884), [`liftResidue`](39-liftResidue.md#frag-5c7cc126)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +103,7 @@ TODO(agent): one line saying what this block is.
     _ = π l.val (π c v) := by simp [c]
     _ = χ x • π l.val v := by rw [h_conj, hχ, map_smul]
 ```
-<sub>`frag:9e08b9ff` · L594–608 · uses [`mem_levelSpace`](../../Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-e1002804), [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`liftResidue`](39-liftResidue.md#frag-5c7cc126), [`levelOf.reduction`](20-levelOf.reduction.md#frag-8de71884), [`levelOf_le_stdLevel`](19-levelOf_le_stdLevel-and-1-more.md#frag-5ee67208), [`stdLevel.reduceFamily`](18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`levelSpace_levelOf_apply`](38-levelSpace_levelOf_apply.md#frag-9c95639b)</sub>
+<sub>`frag:9e08b9ff` · L594–608 · uses [`mem_levelSpace`](../../Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-e1002804), [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`liftResidue`](39-liftResidue.md#frag-5c7cc126), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`levelOf.reduction`](20-levelOf.reduction.md#frag-8de71884), [`levelOf_le_stdLevel`](19-levelOf_le_stdLevel-and-1-more.md#frag-5ee67208), [`stdLevel.reduceFamily`](18-IsConjApart-and-2-more.md#frag-8e17e3c1) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

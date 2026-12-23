@@ -37,10 +37,15 @@ content_hash: 8a722f829dd8
 
 **Depends on:**
 - [`IsAdapted`](../../../Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`framePoint`](05-framePoint.md#frag-079e6685)
+- [`realMatrix`](../../../Weil/MixedModel/RealTheta.lean/10-realMatrix.md#frag-03b5c7a0) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`frameAt`](../../../Weil/MixedModel/IsotropicSplitting.lean/50-frameAt.md#frag-769a164e) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`vecToMatrix`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
+- [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../../../Weil/MixedModel/Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`G.adeleMatrix_one`](../../../Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-c32ba79f) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
@@ -70,7 +75,7 @@ lemma framePoint_eq_mulVec (h : D.IsAdapted 1 b) (a : InfinitePlace E × r → �
   simp [vecToMatrix, framePoint, IsAdapted.mixedModel, mulVec, dotProduct, sum_prod_type,
     Splitting.frameAt, realMatrix, blockDiagonal, G.adeleMatrix_one, add_right_comm]
 ```
-<sub>`frag:4439b392` · L97–107 · uses [`IsAdapted`](../../../Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`framePoint`](05-framePoint.md#frag-079e6685), [`frameAt`](../../../Weil/MixedModel/IsotropicSplitting.lean/50-frameAt.md#frag-769a164e), [`vecToMatrix`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`G.adeleMatrix_one`](../../../Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-c32ba79f)</sub>
+<sub>`frag:4439b392` · L97–107 · uses [`IsAdapted`](../../../Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`framePoint`](05-framePoint.md#frag-079e6685), [`realMatrix`](../../../Weil/MixedModel/RealTheta.lean/10-realMatrix.md#frag-03b5c7a0), [`frameAt`](../../../Weil/MixedModel/IsotropicSplitting.lean/50-frameAt.md#frag-769a164e), [`vecToMatrix`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

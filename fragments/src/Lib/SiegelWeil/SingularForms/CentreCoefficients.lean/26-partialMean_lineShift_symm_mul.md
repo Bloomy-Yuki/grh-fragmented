@@ -38,9 +38,12 @@ content_hash: c3eb2840d989
 
 **Depends on:**
 - [`kAdelic`, `iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`_root_.New.Exchange.IsAutFunction`](02-_root_.New.Exchange.IsAutFunction.md#frag-2567dd8f)
-- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`partialMean`](19-partialMean-and-1-more.md#frag-ae5dc90a)
 - [`symm`](../../../Weil/MixedModel/IsotropicSplitting.lean/19-symm.md#frag-aab982fe) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`lineShift_add`](18-lineShift_add-and-4-more.md#frag-e5862fb6)
@@ -49,6 +52,7 @@ content_hash: c3eb2840d989
 
 **Used by:**
 - [`shiftedMean_symm_lineShift_mul`](29-shiftedMean_symm_lineShift_mul.md#frag-5fafa0b9)
+- [`New.Exchange.IsEquivariantLift.exists_linear_partialMean`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/17-New.Exchange.IsEquivariantLift.exists_linear_partialMean.md#frag-a28795bc) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 <!-- /frag:links -->
 
 <a id="frag-6509d0f6"></a>
@@ -68,7 +72,7 @@ lemma partialMean_lineShift_symm_mul (hD : D.kAdelic = A.iAdelic * B.kAdelic)
   simpa only [partialMean, lineShift_add, mul_assoc] using
     quotMean_translate (isContPeriodic_centreCoeff_lineShift (A := A.symm) hD hf g) b
 ```
-<sub>`frag:6509d0f6` · L510–516 · uses [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`_root_.New.Exchange.IsAutFunction`](02-_root_.New.Exchange.IsAutFunction.md#frag-2567dd8f), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`partialMean`](19-partialMean-and-1-more.md#frag-ae5dc90a), [`symm`](../../../Weil/MixedModel/IsotropicSplitting.lean/19-symm.md#frag-aab982fe), [`lineShift_add`](18-lineShift_add-and-4-more.md#frag-e5862fb6) +2 more</sub>
+<sub>`frag:6509d0f6` · L510–516 · uses [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`_root_.New.Exchange.IsAutFunction`](02-_root_.New.Exchange.IsAutFunction.md#frag-2567dd8f), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

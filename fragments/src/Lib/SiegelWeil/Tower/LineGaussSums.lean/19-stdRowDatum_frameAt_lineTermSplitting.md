@@ -38,6 +38,7 @@ content_hash: 97a6712dce85
 
 **Depends on:**
 - [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsBaseAdapted`](../../../Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`SemilocalField`](../../../Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`FinPlace`, `𝔸f`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -49,8 +50,10 @@ content_hash: 97a6712dce85
 - [`vecToMatrix`, `matrixToVec`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`lineTermSplitting`, `lineTermBasis`](../LineTerms.lean/13-lineTermSplitting-and-1-more.md#frag-f4321768) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`triangularForm`](16-triangularForm.md#frag-649f4846)
+- [`frameAt`](../../../Weil/MixedModel/IsotropicSplitting.lean/50-frameAt.md#frag-769a164e) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`frameAt_lineTermSplitting`](../LineTerms.lean/15-frameAt_lineTermSplitting.md#frag-7221c289) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`iCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-4e96bff2) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`submatrix_id_mul`](../../../Weil/TameGaussSum.lean/06-submatrix_id_mul.md#frag-f351813f) · `src/Lib/Weil/TameGaussSum.lean`
 
 **Used by:**
@@ -87,7 +90,7 @@ lemma stdRowDatum_frameAt_lineTermSplitting (X : V'.Splitting V Unit) [IsBaseAda
           (πf ∘ w ⊕ᵥ z ⊕ᵥ matrixToVec y))) =
       stdColDatum χ 1 (G * triangularForm σ β (π a.2) p y z * R) := by
 ```
-<sub>`frag:0214f0f2` · L427–446 · uses [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`IsBaseAdapted`](../../../Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`SemilocalField`](../../../Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ReadsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/09-ReadsAt.md#frag-51a62771), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`LineIndex`](../LineTerms.lean/07-LineIndex-and-1-more.md#frag-521ed842) +9 more</sub>
+<sub>`frag:0214f0f2` · L427–446 · uses [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsBaseAdapted`](../../../Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`SemilocalField`](../../../Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ReadsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/09-ReadsAt.md#frag-51a62771), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +122,7 @@ TODO(agent): one line saying what this block is.
     simp [Finset.mul_sum, diagonal, mul_add, mul_assoc, Matrix.mul_apply, Finset.sum_add_distrib]
   all_goals grind
 ```
-<sub>`frag:1a2e5c19` · L448–459 · uses [`stdColDatum`](02-stdColDatum-and-1-more.md#frag-aa8be911), [`frameAt_lineTermSplitting`](../LineTerms.lean/15-frameAt_lineTermSplitting.md#frag-7221c289), [`frameMatrix`](13-frameMatrix.md#frag-f3f8fb63), [`triangularForm`](16-triangularForm.md#frag-649f4846), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`adaptedFrame`](../../../Weil/MixedModel/Slices.lean/20-adaptedFrame.md#frag-f66309bc), [`vecToMatrix`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`matrixToVec`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9) +1 more</sub>
+<sub>`frag:1a2e5c19` · L448–459 · uses [`stdColDatum`](02-stdColDatum-and-1-more.md#frag-aa8be911), [`frameAt_lineTermSplitting`](../LineTerms.lean/15-frameAt_lineTermSplitting.md#frag-7221c289), [`frameMatrix`](13-frameMatrix.md#frag-f3f8fb63), [`triangularForm`](16-triangularForm.md#frag-649f4846), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`adaptedFrame`](../../../Weil/MixedModel/Slices.lean/20-adaptedFrame.md#frag-f66309bc), [`iCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-4e96bff2), [`vecToMatrix`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

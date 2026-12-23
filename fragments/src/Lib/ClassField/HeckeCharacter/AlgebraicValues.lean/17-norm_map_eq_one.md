@@ -37,7 +37,9 @@ content_hash: 4a48183d6a54
 
 **Depends on:**
 - [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
-- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`FinPlace`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_baseChangeAlgebraic_apply_eq`](16-exists_baseChangeAlgebraic_apply_eq.md#frag-27dc9c60)
 - [`baseChangeAlgebraic`](14-baseChangeAlgebraic.md#frag-2e874a7f)
 - [`baseChangeAlgebraic_exponent`](15-baseChangeAlgebraic_exponent.md#frag-4fc71aff)
@@ -61,7 +63,7 @@ lemma norm_map_eq_one [h : μ.HasWeight e ψ] (u : unitary (𝔸 E)) (hu : (u : 
     {F : Type*} [FunLike F ℂ ℂ] [RingHomClass F ℂ ℂ] (σ : F) :
     ‖σ (μ.val u)‖ = 1 := by
 ```
-<sub>`frag:1a728c01` · L393–397 · uses [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67)</sub>
+<sub>`frag:1a728c01` · L393–397 · uses [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

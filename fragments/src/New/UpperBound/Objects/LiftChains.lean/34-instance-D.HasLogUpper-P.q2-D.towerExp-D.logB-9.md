@@ -37,6 +37,8 @@ content_hash: 0146d6bb703a
 
 **Depends on:**
 - [`HasLogUpper`](../../../Reduction/Data/Magnitudes.lean/07-HasLogUpper-and-1-more.md#frag-fd810c6c) · `src/New/Reduction/Data/Magnitudes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`scale_inequalities`](../../../Reduction/Data/Magnitudes.lean/04-scale_inequalities.md#frag-04d5c15c) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -68,7 +70,7 @@ instance : D.HasLogUpper (P.q₂ D.towerExp) (D.logB / 9) := by
       _ ≤ D.logB / 9 := D.le_of_hasLogBound
   exact hasLogUpper_of_le_of_nonneg (D.q₂_le.trans h_pow) (Nat.cast_nonneg _)
 ```
-<sub>`frag:68a405d1` · L642–652 · uses [`HasLogUpper`](../../../Reduction/Data/Magnitudes.lean/07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567), [`scale_inequalities`](../../../Reduction/Data/Magnitudes.lean/04-scale_inequalities.md#frag-04d5c15c), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd), [`hasLogUpper_of_le_of_nonneg`](../../../Reduction/Data/Magnitudes.lean/18-hasLogUpper_of_abs_le-and-1-more.md#frag-ed6169bd), [`q₂_le`](../../../Reduction/Data/Sizes.lean/09-q2_le.md#frag-c42c13ff)</sub>
+<sub>`frag:68a405d1` · L642–652 · uses [`HasLogUpper`](../../../Reduction/Data/Magnitudes.lean/07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567), [`scale_inequalities`](../../../Reduction/Data/Magnitudes.lean/04-scale_inequalities.md#frag-04d5c15c), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd), [`hasLogUpper_of_le_of_nonneg`](../../../Reduction/Data/Magnitudes.lean/18-hasLogUpper_of_abs_le-and-1-more.md#frag-ed6169bd) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,9 +37,9 @@ content_hash: 3c24d49e942d
 **Source:** [`src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean` L433–450](../../../../../../src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean#L433-L450) · **File overview:** [SubringSplitting.lean](README.md)
 
 **Depends on:**
+- [`absIntegrallyClosedSubrings`](02-absIntegrallyClosedSubrings.md#frag-7bad13d0)
 - [`integralClosureAdjoin`](15-integralClosureAdjoin.md#frag-28f44f32)
 - [`absIntegrallyClosedSubrings.IsSplitting`](23-absIntegrallyClosedSubrings.IsSplitting.md#frag-d3af5e88)
-- [`absIntegrallyClosedSubrings`](02-absIntegrallyClosedSubrings.md#frag-7bad13d0)
 - [`le_integralClosureAdjoin`, `mem_integralClosureAdjoin`, `integralClosureAdjoin_le_iff`](16-integralClosureAdjoin_le_iff-and-3-more.md#frag-dfaf3bab)
 - [`IsAbsIntegrallyClosed`](../../../General/Algebra/AbsIntegrallyClosed.lean/02-frobPow-and-2-more.md#frag-bc7e9f28) · `src/Lib/General/Algebra/AbsIntegrallyClosed.lean`
 - [`IsAbsIntegrallyClosedLocal`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-e649ff64) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -65,7 +65,7 @@ lemma absIntegrallyClosedSubrings.isSplitting_of_integralClosureAdjoin [IsAlgClo
     (hB₂ : B₂.val = integralClosureAdjoin B.val t⁻¹) (hB₃ : B₃.val = B₁.val ⊔ B₂.val) :
     IsSplitting B B₁ B₂ B₃ := by
 ```
-<sub>`frag:988fecac` · L433–439 · uses [`integralClosureAdjoin`](15-integralClosureAdjoin.md#frag-28f44f32), [`absIntegrallyClosedSubrings.IsSplitting`](23-absIntegrallyClosedSubrings.IsSplitting.md#frag-d3af5e88)</sub>
+<sub>`frag:988fecac` · L433–439 · uses [`absIntegrallyClosedSubrings`](02-absIntegrallyClosedSubrings.md#frag-7bad13d0), [`integralClosureAdjoin`](15-integralClosureAdjoin.md#frag-28f44f32), [`absIntegrallyClosedSubrings.IsSplitting`](23-absIntegrallyClosedSubrings.IsSplitting.md#frag-d3af5e88)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

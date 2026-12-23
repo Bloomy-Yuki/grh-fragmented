@@ -39,12 +39,15 @@ content_hash: fb40007b1517
 **Depends on:**
 - [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`intUnits`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/23-intUnits.md#frag-a1f237f2) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
-- [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.n`, `Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f) · `src/New/Spanning/Frames/Levels.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`unitaryLevel`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`box_eq`](../BesselVector.lean/20-box_eq-and-1-more.md#frag-09db5dc5) · `src/New/Spanning/Frames/BesselVector.lean`
+- [`IntegralPlace.IsLargeLatticeData`](../StandardLevel.lean/08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`le_partialGroupMeasure_boxSet`](../StandardLevel.lean/36-le_partialGroupMeasure_boxSet.md#frag-9fe26cc3) · `src/New/Spanning/Frames/StandardLevel.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -67,7 +70,7 @@ theorem inv_two_pow_le_groupMeasure {B : ℝ≥0∞}
     (hB : 2 ≤ B ∧ volume ((P.integers : Set A) \ P.intUnits) ≤ B⁻¹) :
     2⁻¹ ^ 𝔰.n ≤ F.groupMeasure (unitaryLevel integers 1 T.splitGram) := by
 ```
-<sub>`frag:170a3372` · L62–68 · uses [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`intUnits`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/23-intUnits.md#frag-a1f237f2), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f), [`unitaryLevel`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c)</sub>
+<sub>`frag:170a3372` · L62–68 · uses [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`intUnits`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/23-intUnits.md#frag-a1f237f2), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`unitaryLevel`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +103,7 @@ TODO(agent): one line saying what this block is.
   grw [h_units, ← h.box_eq]
   exact h.le_partialGroupMeasure_boxSet 𝔰.ϱ 0 (zero_add _)
 ```
-<sub>`frag:19b32e1d` · L70–82 · uses [`intUnits`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/23-intUnits.md#frag-a1f237f2), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504), [`box_eq`](../BesselVector.lean/20-box_eq-and-1-more.md#frag-09db5dc5), [`le_partialGroupMeasure_boxSet`](../StandardLevel.lean/36-le_partialGroupMeasure_boxSet.md#frag-9fe26cc3)</sub>
+<sub>`frag:19b32e1d` · L70–82 · uses [`intUnits`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/23-intUnits.md#frag-a1f237f2), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504), [`box_eq`](../BesselVector.lean/20-box_eq-and-1-more.md#frag-09db5dc5), [`IntegralPlace.IsLargeLatticeData`](../StandardLevel.lean/08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,7 +39,9 @@ content_hash: ea234c30a692
 
 **Depends on:**
 - [`moveBy`](09-moveBy.md#frag-0216a8d2)
+- [`Rep`](03-Rep.md#frag-1119c5ba)
 - [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
+- [`MultiplierAction`](05-MultiplierAction.md#frag-a2300dd7)
 - [`IsVacuum`](04-IsVacuum.md#frag-81357a6a)
 - [`IsVacuum.norm_le_one`](08-IsVacuum.norm_le_one.md#frag-5823b3a5)
 
@@ -62,7 +64,7 @@ lemma moveBy_one : R.moveBy A 1 = R := by simp [moveBy]
 
 end New.Heisenberg.Rep
 ```
-<sub>`frag:de511718` · L252–255 · uses [`moveBy`](09-moveBy.md#frag-0216a8d2)</sub>
+<sub>`frag:de511718` · L252–255 · uses [`moveBy`](09-moveBy.md#frag-0216a8d2), [`Rep`](03-Rep.md#frag-1119c5ba), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`MultiplierAction`](05-MultiplierAction.md#frag-a2300dd7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,6 +36,8 @@ content_hash: e7c32d83b263
 **Source:** [`src/New/Determinant/Chain/Moduli.lean` L346–356](../../../../../../src/New/Determinant/Chain/Moduli.lean#L346-L356) · **File overview:** [Moduli.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsRamifiedRatio`](13-IsRamifiedRatio.md#frag-3fe065e2)
 - [`quotientRatio`](18-quotientRatio.md#frag-f84d8140)
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
@@ -68,7 +70,7 @@ lemma isRamifiedRatio_quotientRatio {i j : ℕ} (hij : i < j) (hj : j ≤ D.m) :
 
 end Moduli
 ```
-<sub>`frag:027812b1` · L346–356 · uses [`IsRamifiedRatio`](13-IsRamifiedRatio.md#frag-3fe065e2), [`quotientRatio`](18-quotientRatio.md#frag-f84d8140), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`quotientPair`](16-quotientPair.md#frag-432aade4), [`isRamified_quotientPair`](17-quotientPair_character-and-1-more.md#frag-9d9eea6c), [`quotientRatio_add_eq_lRatioProd`](19-quotientRatio_add_eq_lRatioProd.md#frag-f7a943c5)</sub>
+<sub>`frag:027812b1` · L346–356 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsRamifiedRatio`](13-IsRamifiedRatio.md#frag-3fe065e2), [`quotientRatio`](18-quotientRatio.md#frag-f84d8140), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`quotientPair`](16-quotientPair.md#frag-432aade4), [`isRamified_quotientPair`](17-quotientPair_character-and-1-more.md#frag-9d9eea6c), [`quotientRatio_add_eq_lRatioProd`](19-quotientRatio_add_eq_lRatioProd.md#frag-f7a943c5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

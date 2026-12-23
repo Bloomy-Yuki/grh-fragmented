@@ -37,6 +37,7 @@ content_hash: a21ea33bed21
 **Source:** [`src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean` L356–372](../../../../../../src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean#L356-L372) · **File overview:** [UnipotentHaarMeasure.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`, `Shape.indexX₀`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-d4bc1ae8) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -64,7 +65,7 @@ lemma sum_isFreeEntry₀_add_sum_diag (w : Fin 𝔰.ϱ × 𝔰.BesselIndex → �
     ∑ x : Subtype IsFreeEntry₀, w x.val + ∑ a : Fin 𝔰.ϱ, y a a =
       ∑ a : Fin 𝔰.ϱ, ∑ i : 𝔰.κ, w (a, 𝔰.indexX₀ i) + ∑ a : Fin 𝔰.ϱ, ∑ b : Fin 𝔰.ϱ, y b a := by
 ```
-<sub>`frag:681d50bb` · L356–364 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-d4bc1ae8), [`Shape.indexX₀`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c)</sub>
+<sub>`frag:681d50bb` · L356–364 · uses [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-d4bc1ae8), [`Shape.indexX₀`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +92,7 @@ TODO(agent): one line saying what this block is.
   rw [h_split, sum_sum_Ioi_add_eq_sum_sum_off_diag, add_assoc]
   simp [compl_eq_univ_sdiff]
 ```
-<sub>`frag:047695b3` · L366–372 · uses [`IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-d4bc1ae8), [`Shape.indexX₀`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c)</sub>
+<sub>`frag:047695b3` · L366–372 · uses [`IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-d4bc1ae8), [`Shape.indexX₀`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

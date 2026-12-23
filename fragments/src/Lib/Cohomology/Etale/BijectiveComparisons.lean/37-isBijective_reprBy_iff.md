@@ -38,11 +38,12 @@ content_hash: e6cc8a91266d
 
 **Depends on:**
 - [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048)
+- [`Comparison`, `Comparison.pull`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`reprBy`, `H`, `freeAb`, `H.map`, `H.push`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`homOfValue`](35-homOfValue.md#frag-1a727daf)
-- [`H`, `freeAb`, `reprBy`, `H.map`, `H.push`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`homReprEquiv`](../Basic.lean/53-freeAb.homEquiv-and-1-more.md#frag-7b1ffd5e) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`Comparison.pull`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`Comparison.bijective_iff_of_comm_sq`](../../../General/Algebra/LongExactSequences.lean/10-Comparison.bijective_iff_of_comm_sq-and-1-more.md#frag-0b085fb7) · `src/Lib/General/Algebra/LongExactSequences.lean`
 
 **Used by:**
@@ -97,7 +98,7 @@ lemma isBijective_reprBy_iff :
     c.IsBijective (freeAbMap u) ↔
       Bijective (c.homOfValue u) ∧ ∀ n : ℕ, Subsingleton (H (freeAb Y') F' (n + 1)) := by
 ```
-<sub>`frag:32a93106` · L733–740 · uses [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048), [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`homOfValue`](35-homOfValue.md#frag-1a727daf), [`H`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd)</sub>
+<sub>`frag:32a93106` · L733–740 · uses [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048), [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`homOfValue`](35-homOfValue.md#frag-1a727daf), [`H`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +128,7 @@ TODO(agent): one line saying what this block is.
     exact ⟨fun h ↦ h.surjective.subsingleton,
       fun h ↦ ⟨injective_of_subsingleton _, fun y ↦ ⟨0, h.allEq _ y⟩⟩⟩
 ```
-<sub>`frag:3fb7ddd9` · L742–751 · uses [`H`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`homReprEquiv`](../Basic.lean/53-freeAb.homEquiv-and-1-more.md#frag-7b1ffd5e), [`Comparison.pull`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7), [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`homOfValue`](35-homOfValue.md#frag-1a727daf), [`H.map`](../Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac) +2 more</sub>
+<sub>`frag:3fb7ddd9` · L742–751 · uses [`H`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`homReprEquiv`](../Basic.lean/53-freeAb.homEquiv-and-1-more.md#frag-7b1ffd5e), [`Comparison.pull`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7), [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

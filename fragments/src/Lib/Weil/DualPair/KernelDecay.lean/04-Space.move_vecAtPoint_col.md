@@ -43,6 +43,7 @@ content_hash: 748d6aac43e9
 - [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`Space.coordMatrix`](../ShortIsotropicVectors.lean/02-Space.coordMatrix.md#frag-7f08aaad) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
 - [`vecAtPoint_move`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/12-vecAtPoint_move.md#frag-b4d3eff7) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`col_rankOneMaps_mem_latticeBall`](07-col_rankOneMaps_mem_latticeBall.md#frag-4e5d9392)
@@ -72,7 +73,7 @@ lemma Space.move_vecAtPoint_col (j : q) :
     (S.move g).vecAtPoint (c.col j) = (S.coordMatrix g c).col j :=
   S.vecAtPoint_move g (c.col j)
 ```
-<sub>`frag:8e706a16` · L108–121 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`Space.coordMatrix`](../ShortIsotropicVectors.lean/02-Space.coordMatrix.md#frag-7f08aaad), [`vecAtPoint_move`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/12-vecAtPoint_move.md#frag-b4d3eff7)</sub>
+<sub>`frag:8e706a16` · L108–121 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`Space.coordMatrix`](../ShortIsotropicVectors.lean/02-Space.coordMatrix.md#frag-7f08aaad), [`vecAtPoint_move`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/12-vecAtPoint_move.md#frag-b4d3eff7), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

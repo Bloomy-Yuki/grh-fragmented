@@ -39,6 +39,7 @@ content_hash: 1d31bf8210e2
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`ofAlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-6070cfb7) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`paramV`](../../../UpperBound/Objects/AuxiliaryPair.lean/36-paramV.md#frag-01c13f1b) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`vectorKernelForm`](../VectorKernel.lean/08-vectorKernelForm.md#frag-c0738374) · `src/New/Determinant/Norms/VectorKernel.lean`
@@ -78,7 +79,7 @@ lemma DescentPair.ofAlgForm_vectorKernelForm [WeilData E] (g : G E O.signs) (h :
       pairTheta O.W (stdSpace E n) O.charW O.charV
         (O.fockDatum (highestVector O.columnCount O.paramV)) (g, h) := by
 ```
-<sub>`frag:9e36b1d6` · L388–396 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ofAlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-6070cfb7), [`paramV`](../../../UpperBound/Objects/AuxiliaryPair.lean/36-paramV.md#frag-01c13f1b), [`vectorKernelForm`](../VectorKernel.lean/08-vectorKernelForm.md#frag-c0738374), [`pairTheta`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`charW`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-3aa37406) +4 more</sub>
+<sub>`frag:9e36b1d6` · L388–396 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`ofAlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-6070cfb7), [`paramV`](../../../UpperBound/Objects/AuxiliaryPair.lean/36-paramV.md#frag-01c13f1b), [`vectorKernelForm`](../VectorKernel.lean/08-vectorKernelForm.md#frag-c0738374), [`pairTheta`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +113,7 @@ TODO(agent): one line saying what this block is.
         rw [gramForm_vectorKernel, pairTheta_mul, h_move]
     _ = _ := by simp [ζ]
 ```
-<sub>`frag:97a838ab` · L398–411 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`highestVector`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-32a53e4a), [`paramV`](../../../UpperBound/Objects/AuxiliaryPair.lean/36-paramV.md#frag-01c13f1b), [`pairWeil`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`charW`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-3aa37406), [`charV`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-da5efe5a) +13 more</sub>
+<sub>`frag:97a838ab` · L398–411 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`highestVector`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-32a53e4a), [`paramV`](../../../UpperBound/Objects/AuxiliaryPair.lean/36-paramV.md#frag-01c13f1b), [`pairWeil`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`charW`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-3aa37406) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

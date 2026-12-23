@@ -48,7 +48,8 @@ content_hash: 48c6efbefa38
 - [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localNorm`](../../../Adelic/Adeles/IdeleModulus.lean/25-localNorm.md#frag-c6bd3081) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`isStepUnramifiedPlace_of_mem_placesAbove`](18-isStepUnramifiedPlace_of_mem_placesAbove.md#frag-2ea87b95)
 <!-- /frag:links -->
 
 <a id="frag-40cd63f1"></a>
@@ -109,7 +110,7 @@ TODO(agent): one line saying what this block is.
     have h_norm : z = locIdele (u.below E) (localNorm E u y) := adeleNorm_locIdele u y
     rwa [map_mul, h_star, mul_one, h_norm] at h_sign
 ```
-<sub>`frag:dbe8f917` · L493–511 · uses [`map_star_CM`](../../../Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-0d27e464), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a), [`locIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`units_map_adeleNorm_star`](../../../Adelic/Adeles/IdeleModulus.lean/28-v_adeleNorm_eq_one-and-2-more.md#frag-4f40c1cd), [`star_locIdele`](../../../ClassField/Local/ArtinMap.lean/02-star_locIdele.md#frag-02f0f5a0), [`adeleNorm_locIdele`](../../../Adelic/Adeles/IdeleModulus.lean/27-adeleNorm_locIdele.md#frag-64a7b8ed), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) +1 more</sub>
+<sub>`frag:dbe8f917` · L493–511 · uses [`map_star_CM`](../../../Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-0d27e464), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a), [`locIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257), [`units_map_adeleNorm_star`](../../../Adelic/Adeles/IdeleModulus.lean/28-v_adeleNorm_eq_one-and-2-more.md#frag-4f40c1cd), [`star_locIdele`](../../../ClassField/Local/ArtinMap.lean/02-star_locIdele.md#frag-02f0f5a0), [`adeleNorm_locIdele`](../../../Adelic/Adeles/IdeleModulus.lean/27-adeleNorm_locIdele.md#frag-64a7b8ed) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

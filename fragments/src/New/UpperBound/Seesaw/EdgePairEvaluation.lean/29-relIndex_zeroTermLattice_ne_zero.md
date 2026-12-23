@@ -38,6 +38,7 @@ content_hash: 849d3be8e68e
 
 **Depends on:**
 - [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`_root_.New.stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`zeroTermLattice`](11-zeroTermLattice.md#frag-f3734f74)
 - [`exists_zeroTermLattice_eq_map`](25-exists_zeroTermLattice_eq_map.md#frag-4511f244)
@@ -64,7 +65,7 @@ lemma relIndex_zeroTermLattice_ne_zero (D : V.Splitting V₀ p) :
   obtain ⟨g, hg⟩ := exists_zeroTermLattice_eq_map D
   simpa [hg] using relIndex_map_stdLattice_ne_zero g
 ```
-<sub>`frag:3d64af2b` · L586–593 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`_root_.New.stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`zeroTermLattice`](11-zeroTermLattice.md#frag-f3734f74), [`exists_zeroTermLattice_eq_map`](25-exists_zeroTermLattice_eq_map.md#frag-4511f244), [`relIndex_map_stdLattice_ne_zero`](28-relIndex_map_stdLattice_ne_zero.md#frag-214fa43c)</sub>
+<sub>`frag:3d64af2b` · L586–593 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`_root_.New.stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`zeroTermLattice`](11-zeroTermLattice.md#frag-f3734f74), [`exists_zeroTermLattice_eq_map`](25-exists_zeroTermLattice_eq_map.md#frag-4511f244), [`relIndex_map_stdLattice_ne_zero`](28-relIndex_map_stdLattice_ne_zero.md#frag-214fa43c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

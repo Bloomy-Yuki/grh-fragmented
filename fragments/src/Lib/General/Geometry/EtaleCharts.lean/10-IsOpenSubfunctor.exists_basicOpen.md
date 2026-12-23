@@ -37,12 +37,13 @@ content_hash: 61af796f54ab
 **Source:** [`src/Lib/General/Geometry/EtaleCharts.lean` L263–279](../../../../../../src/Lib/General/Geometry/EtaleCharts.lean#L263-L279) · **File overview:** [EtaleCharts.lean](README.md)
 
 **Depends on:**
-- [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa)
 - [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa)
 - [`map_eq_top_iff_forall_isField`](08-map_eq_top_iff_forall_isField.md#frag-937b4b1d)
 
 **Used by:**
 - [`IsCoordsWithUnit.exists_mem_open_of_isUnit`](../../../Cohomology/PointClass/NoetherNormalization.lean/31-IsCoordsWithUnit.exists_mem_open_of_isUnit.md#frag-a1a434af) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
+- [`isZariskiLocallyTop_of_open_cover`](20-isZariskiLocallyTop_of_open_cover.md#frag-63dee481)
 - [`EtaleChart.isOpenSubfunctor_of_le_locus`](27-EtaleChart.isOpenSubfunctor_of_le_locus.md#frag-36c223ef)
 - [`IsOpenSubfunctor.exists_mem_locus_and_point_mem`](38-IsOpenSubfunctor.exists_mem_locus_and_point_mem.md#frag-9765c022)
 <!-- /frag:links -->
@@ -63,7 +64,7 @@ lemma IsOpenSubfunctor.exists_basicOpen (φ : A ⟶ B) (hV : IsOpenSubfunctor V)
     (hB : IsField B) (hx : X.map φ x ∈ V B) :
     ∃ f : A, φ f ≠ 0 ∧ ∀ (B' : CommAlg k) (ψ : A ⟶ B'), IsUnit (ψ f) → X.map ψ x ∈ V B' := by
 ```
-<sub>`frag:061accf4` · L263–268 · uses [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
+<sub>`frag:061accf4` · L263–268 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

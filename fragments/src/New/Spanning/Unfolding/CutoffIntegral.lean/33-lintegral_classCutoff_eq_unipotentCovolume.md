@@ -48,6 +48,7 @@ content_hash: 500c96226e64
 - [`classCutoff`](../Setup.lean/26-classCutoff.md#frag-ba711383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`_root_.New.Shape.besselHaar`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`unipotentCovolume`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`exists_box_existsUnique_rowCoords_mem`](32-exists_box_existsUnique_rowCoords_mem.md#frag-0f36006b)
 - [`lintegral_classCutoff_eq_measure`](14-lintegral_classCutoff_eq_measure.md#frag-19d8bf98)
 - [`measurePreserving_rowCoords`](13-measurePreserving_rowCoords.md#frag-49979b60)
@@ -81,7 +82,7 @@ lemma lintegral_classCutoff_eq_unipotentCovolume {E : Type} [Field E] [CMType E]
         S.classCutoff c (fun v : InfinitePlace E ↦ u v * y v) ∂(.pi fun _ ↦ 𝔰.besselHaar) =
       .ofReal S.unipotentCovolume := by
 ```
-<sub>`frag:15839af3` · L777–789 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) +3 more</sub>
+<sub>`frag:15839af3` · L777–789 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

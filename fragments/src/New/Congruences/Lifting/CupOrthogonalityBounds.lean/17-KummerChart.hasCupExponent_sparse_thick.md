@@ -37,14 +37,17 @@ content_hash: 27d9237033ae
 **Source:** [`src/New/Congruences/Lifting/CupOrthogonalityBounds.lean` L417–447](../../../../../../src/New/Congruences/Lifting/CupOrthogonalityBounds.lean#L417-L447) · **File overview:** [CupOrthogonalityBounds.lean](README.md)
 
 **Depends on:**
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`LetterRoot`, `Letter`, `letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-9920853a) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`FitsWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`KummerChart.letterJumps`](02-IsTameType-and-1-more.md#frag-1bb8c9a4)
 - [`KummerChart.IsUnramified`, `KummerChart.differentBound`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`HasCupExponent`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/11-HasCupExponent.md#frag-05f4021e) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`KummerChart.pow_smul_mem_cupOrthogonal_of_isScaledCupCoboundary`](12-KummerChart.pow_smul_mem_cupOrthogonal_of_isScaledCupCobound.md#frag-cb204329)
+- [`SidePairing.isScaledCupCoboundary_sparse_thick`](../CutExponentBounds.lean/30-SidePairing.isScaledCupCoboundary_sparse_thick.md#frag-66867b21) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
 
 **Used by:**
 - [`New.Selmer.LettersReadThick.hasCupExponent_of_le`](../../LocalLoss/CrystallineCocycles.lean/15-New.Selmer.LettersReadThick.hasCupExponent_of_le.md#frag-a2c7440e) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
@@ -91,7 +94,7 @@ lemma KummerChart.hasCupExponent_sparse_thick [TopologicalSpace Γ] (k : KummerC
     fun _ _ P c ↦ P.isScaledCupCoboundary_sparse_thick hη hU hU' hG hJ h_sparse
       h_unramified_or_sign h_depth hM c ⟨x, hx⟩
 ```
-<sub>`frag:08b25238` · L417–447 · uses [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`LetterRoot`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-9920853a), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`FitsWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4), [`KummerChart.letterJumps`](02-IsTameType-and-1-more.md#frag-1bb8c9a4), [`letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-880bf157), [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895) +3 more</sub>
+<sub>`frag:08b25238` · L417–447 · uses [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`LetterRoot`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-9920853a), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6), [`FitsWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4), [`KummerChart.letterJumps`](02-IsTameType-and-1-more.md#frag-1bb8c9a4) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

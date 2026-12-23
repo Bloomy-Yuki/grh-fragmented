@@ -36,6 +36,8 @@ content_hash: c9b3d1bf9d12
 **Source:** [`src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean` L136–143](../../../../../../src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean#L136-L143) · **File overview:** [LargeSideConstantTerm.lean](README.md)
 
 **Depends on:**
+- [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -45,6 +47,7 @@ content_hash: c9b3d1bf9d12
 - [`semilocalChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/16-semilocalChar.md#frag-78573179) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`adaptedFrame`](../../../Weil/MixedModel/Slices.lean/20-adaptedFrame.md#frag-f66309bc) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`SplitTameChar.readsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/12-SplitTameChar.readsAt.md#frag-1d478c15) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`lineRadical`](../LineTerms.lean/02-lineRadical-and-2-more.md#frag-64c14cf2) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`levi`](../../../Weil/MixedModel/IsotropicSplitting.lean/33-levi.md#frag-58054cbb) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`radicalMeasure`](../ConstantTerm.lean/02-radicalMeasure.md#frag-0c793e58) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
@@ -81,7 +84,7 @@ abbrev planeConstantTerm (σ' : b ⊕ r' ≃ n') (v : PairFock E s' t')
     thetaLarge W' V' 𝔠 v (stdRowDatum σ' 𝔠.semilocalChar (y * (adaptedFrame 𝔠.readsAt A).dualI))
     (lineRadical A q * A.levi (Matrix.GeneralLinearGroup.scalar Unit u, g)) ∂radicalMeasure
 ```
-<sub>`frag:3d10d028` · L136–143 · uses [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`thetaLarge`](../../../Weil/DualPair/ThetaIntegrals.lean/14-thetaLarge-and-1-more.md#frag-9b79801e), [`stdRowDatum`](../LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-8eeb2721), [`semilocalChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/16-semilocalChar.md#frag-78573179), [`adaptedFrame`](../../../Weil/MixedModel/Slices.lean/20-adaptedFrame.md#frag-f66309bc) +4 more</sub>
+<sub>`frag:3d10d028` · L136–143 · uses [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`thetaLarge`](../../../Weil/DualPair/ThetaIntegrals.lean/14-thetaLarge-and-1-more.md#frag-9b79801e), [`stdRowDatum`](../LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-8eeb2721) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

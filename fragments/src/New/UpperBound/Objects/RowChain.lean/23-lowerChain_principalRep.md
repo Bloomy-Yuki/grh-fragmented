@@ -37,6 +37,8 @@ content_hash: c3868e4b4911
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`chosenGL`](../LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`principalForms`, `principalRep`](../Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a) · `src/New/UpperBound/Objects/Rows.lean`
 - [`spaceY`](../Rows.lean/14-spaceY.md#frag-48fc5aa2) · `src/New/UpperBound/Objects/Rows.lean`
@@ -55,6 +57,7 @@ content_hash: c3868e4b4911
 - [`New.blockNumber_eq_zero_iff`](03-New.blockNumber_eq_zero_iff.md#frag-6860fb06)
 - [`algFormRep_lowerChain`](19-algFormRep_lowerChain.md#frag-25202c9d)
 - [`reduceFamily_liftResidue`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/40-liftResidue_mem_supportedOn-and-1-more.md#frag-07e7ac40) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
+- [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 
 **Used by:**
 - [`lowerChain_goodProjTranslate_apply`](../../Size/ArchimedeanSize.lean/17-lowerChain_goodProjTranslate_apply.md#frag-d3aac6cf) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
@@ -78,7 +81,7 @@ lemma lowerChain_principalRep (ϑ : D.TameChar) (s : D.chosenGL)
     lowerChain ϑ (D.principalRep (D.spaceY 0) s y) =
       algFormRep D.columnsY (D.lastEntry D.m) (firstBlockLift ϑ s) (lowerChain ϑ y) := by
 ```
-<sub>`frag:74752810` · L450–457 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`chosenGL`](../LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`principalForms`](../Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../Rows.lean/14-spaceY.md#frag-48fc5aa2), [`lowerChain`](14-lastLevel-and-2-more.md#frag-53848d34), [`principalRep`](../Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-3aa06e3c), [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`columnsY`](../Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d) +2 more</sub>
+<sub>`frag:74752810` · L450–457 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`chosenGL`](../LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`principalForms`](../Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../Rows.lean/14-spaceY.md#frag-48fc5aa2), [`lowerChain`](14-lastLevel-and-2-more.md#frag-53848d34), [`principalRep`](../Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-3aa06e3c) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -133,7 +136,7 @@ end RowChain
 
 end
 ```
-<sub>`frag:c1dded81` · L459–493 · uses [`LevelReductionsY`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-4acf30de), [`firstBlockHom`](../AuxiliaryPair.lean/03-firstBlockHom.md#frag-d7a131f9), [`levelPlaces`](../Rows.lean/05-levelPlaces.md#frag-13404849), [`BlockIndex.firstBlock`](../LabelsAndIndexTypes.lean/12-BlockIndex-and-1-more.md#frag-dce902ff), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`New.blockNumber`](02-New.blockNumber.md#frag-2191d953), [`extendGL_apply_of_notMem_range`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/07-extendGL_mul_inclMatrix-and-5-more.md#frag-93e3f70c) +6 more</sub>
+<sub>`frag:c1dded81` · L459–493 · uses [`LevelReductionsY`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-4acf30de), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`firstBlockHom`](../AuxiliaryPair.lean/03-firstBlockHom.md#frag-d7a131f9), [`levelPlaces`](../Rows.lean/05-levelPlaces.md#frag-13404849), [`BlockIndex.firstBlock`](../LabelsAndIndexTypes.lean/12-BlockIndex-and-1-more.md#frag-dce902ff), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

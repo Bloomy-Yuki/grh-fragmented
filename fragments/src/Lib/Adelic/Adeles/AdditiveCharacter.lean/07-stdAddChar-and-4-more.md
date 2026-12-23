@@ -100,6 +100,7 @@ content_hash: a1522b71fce8
 - [`thetaTerm_stdColDatum_eq`](../../../../New/Determinant/Exchange/LargeTriple.lean/24-thetaTerm_stdColDatum_eq.md#frag-4c66919f) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_eq_zero`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/11-New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_.md#frag-35004703) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`dataInner_traceChar`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/05-dataInner_traceChar.md#frag-ff0dd5aa) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`coe_stdAddChar_apply`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/12-coe_stdAddChar_apply-and-1-more.md#frag-d49c078a) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 - [`stdAddChar_div_deltaE`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/13-stdAddChar_div_deltaE.md#frag-0fae78c6) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 - [`mem_ratIntegralOff_of_transform_ne_zero`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/14-mem_ratIntegralOff_of_transform_ne_zero.md#frag-02a30dd0) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 - [`integral_stdAddChar_mul_extendToAdeles`](../../../../New/Spanning/MainTerm/GlobalSieve.lean/20-integral_stdAddChar_mul_extendToAdeles.md#frag-a1de4056) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
@@ -196,7 +197,7 @@ instance : MeasureSpace (LocField w) where
     addHaarMeasure ⟨⟨LocInt w, isCompact_LocInt w⟩,
       (Valued.isOpen_integer (LocField w)).interior_eq.substr (by simp)⟩
 ```
-<sub>`frag:2a1e803a` · L182–186 · uses [`LocField`](../Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`LocInt`](../Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`isCompact_LocInt`](../Basic.lean/45-isCompact_LocInt.md#frag-125dd5af)</sub>
+<sub>`frag:2a1e803a` · L182–186 · uses [`LocField`](../Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocInt`](../Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`isCompact_LocInt`](../Basic.lean/45-isCompact_LocInt.md#frag-125dd5af)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -217,7 +218,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 instance : IsAddHaarMeasure (volume (α := LocField w)) := isAddHaarMeasure_addHaarMeasure _
 ```
-<sub>`frag:f293828c` · L189–189 · uses [`LocField`](../Basic.lean/04-LocField-and-5-more.md#frag-1be7107f)</sub>
+<sub>`frag:f293828c` · L189–189 · uses [`LocField`](../Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

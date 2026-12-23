@@ -38,11 +38,14 @@ content_hash: 01d4ec76a386
 
 **Depends on:**
 - [`IsAutomorphic`](04-IsAutomorphic.md#frag-3f6b5d41)
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`rapidFunctions`](30-rapidFunctions.md#frag-837c4d59)
 - [`isRapid_of_isCocompact`](32-isRapid_of_isCocompact.md#frag-c9b7d245)
 - [`isCocompact_of_definite`](../../Reduction/DefiniteClassSums.lean/05-isCocompact_of_definite-and-2-more.md#frag-0e343f63) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
 
 **Used by:**
+- [`isForm_ofAlgForm`](../AutomorphicAsAlgebraic.lean/10-isForm_ofAlgForm.md#frag-3d79af55) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
 - [`DescentsVanish.of_schrodingerOp`](../../../Weil/Periods/DescentVanishing.lean/04-DescentsVanish.of_schrodingerOp.md#frag-f4f7ecea) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 - [`carrierForm_ne_zero`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/11-carrierForm_ne_zero.md#frag-6e2b93cd) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`DescentsVanish.bddAbove_lift`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/11-DescentsVanish.bddAbove_lift.md#frag-a46604e0) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
@@ -69,7 +72,7 @@ end New.Space
 
 end
 ```
-<sub>`frag:51cd2b97` · L508–517 · uses [`IsAutomorphic`](04-IsAutomorphic.md#frag-3f6b5d41), [`rapidFunctions`](30-rapidFunctions.md#frag-837c4d59), [`isRapid_of_isCocompact`](32-isRapid_of_isCocompact.md#frag-c9b7d245), [`isCocompact_of_definite`](../../Reduction/DefiniteClassSums.lean/05-isCocompact_of_definite-and-2-more.md#frag-0e343f63)</sub>
+<sub>`frag:51cd2b97` · L508–517 · uses [`IsAutomorphic`](04-IsAutomorphic.md#frag-3f6b5d41), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`rapidFunctions`](30-rapidFunctions.md#frag-837c4d59), [`isRapid_of_isCocompact`](32-isRapid_of_isCocompact.md#frag-c9b7d245), [`isCocompact_of_definite`](../../Reduction/DefiniteClassSums.lean/05-isCocompact_of_definite-and-2-more.md#frag-0e343f63)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

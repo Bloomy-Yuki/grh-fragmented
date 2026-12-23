@@ -37,15 +37,22 @@ content_hash: 13e454d4c6f7
 
 **Depends on:**
 - [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`New.HasConstFunctions`](../AbelianScheme/Basic.lean/25-New.HasConstFunctions.md#frag-2dd532d3) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`IsSectionLift`](03-IsSectionLift-and-2-more.md#frag-8dead5ab)
+- [`IsFrame.exists_eq_mul`](../../General/Geometry/LineBundles.lean/39-IsFrame.exists_eq_mul.md#frag-c25f70da) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`PointFn.ofSection`](../../General/Geometry/LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`H0_ext`](05-H0_ext.md#frag-108ec4b9)
+- [`ext_of_dominant`](../../General/Geometry/LineBundles.lean/27-ext_of_dominant.md#frag-c4af13d8) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`pull`, `mul`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`isRegularOn_ofSection`](../../General/Geometry/LineBundles.lean/17-isRegularOn_ofSection.md#frag-884a65d0) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`LandsIn`](../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`apply_mem_of_forall_apply_sectionLift_mem`](../IntegralModel/UniversalFamily.lean/08-apply_mem_of_forall_apply_sectionLift_mem.md#frag-5e793292) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`IsThetaStructure.pull_eq_of_picClass_eq`](22-IsThetaStructure.pull_eq_of_picClass_eq.md#frag-663f2a70)
+- [`IsThetaStructure.card_nsmul_eq_zero_of_isTranslationLift`](23-IsThetaStructure.card_nsmul_eq_zero_of_isTranslationLift.md#frag-1ec854a7)
+- [`FullLevelStructure.exists_pullback`](../ThetaModuli/ThetaFamilyRigidity.lean/26-FullLevelStructure.exists_pullback.md#frag-92c3fcda) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 <!-- /frag:links -->
 
 <a id="frag-831a695b"></a>
@@ -65,7 +72,7 @@ lemma IsSectionLift.exists_eq_smul {Ψ : L.H0 R → L'.H0 R'} [AddObj X']
     (hΨ_lift : IsSectionLift L' L f Ψ) :
     ∃ c : R', ∀ s : L.H0 R, Φ s = c • Ψ s := by
 ```
-<sub>`frag:831a695b` · L302–308 · uses [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`New.HasConstFunctions`](../AbelianScheme/Basic.lean/25-New.HasConstFunctions.md#frag-2dd532d3), [`IsSectionLift`](03-IsSectionLift-and-2-more.md#frag-8dead5ab)</sub>
+<sub>`frag:831a695b` · L302–308 · uses [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`New.HasConstFunctions`](../AbelianScheme/Basic.lean/25-New.HasConstFunctions.md#frag-2dd532d3), [`IsSectionLift`](03-IsSectionLift-and-2-more.md#frag-8dead5ab)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +106,7 @@ TODO(agent): one line saying what this block is.
   have h_lands : LandsIn t ((L'.mul (L.pull f).inv).opens (i, a)) := by tauto
   simp [hconst, hΦ s i a B t hi ha, hΨ s i a B t hi ha, hc (i, a) B t h_lands, mul_assoc]
 ```
-<sub>`frag:57b290fa` · L310–323 · uses [`PointFn.ofSection`](../../General/Geometry/LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458), [`H0_ext`](05-H0_ext.md#frag-108ec4b9), [`pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`isRegularOn_ofSection`](../../General/Geometry/LineBundles.lean/17-isRegularOn_ofSection.md#frag-884a65d0), [`LandsIn`](../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`mul`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c)</sub>
+<sub>`frag:57b290fa` · L310–323 · uses [`IsFrame.exists_eq_mul`](../../General/Geometry/LineBundles.lean/39-IsFrame.exists_eq_mul.md#frag-c25f70da), [`PointFn.ofSection`](../../General/Geometry/LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458), [`H0_ext`](05-H0_ext.md#frag-108ec4b9), [`ext_of_dominant`](../../General/Geometry/LineBundles.lean/27-ext_of_dominant.md#frag-c4af13d8), [`pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`isRegularOn_ofSection`](../../General/Geometry/LineBundles.lean/17-isRegularOn_ofSection.md#frag-884a65d0), [`LandsIn`](../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

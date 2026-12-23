@@ -38,7 +38,10 @@ content_hash: 839319a7b977
 
 **Depends on:**
 - [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Ambient`, `forms`, `ainfLattice`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`valueFieldPoints`](../Modules.lean/12-valueFieldPoints.md#frag-ee0a8f78) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`fracSpan`, `jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-e6eeb749) · `src/Lib/PadicHodge/Kisin/Modules.lean`
@@ -114,7 +117,7 @@ structure FrameProperties (L : JumpLattice O) : Prop where
       span Ainf (Set.range v) = L.kisinAinf ∧
       LinearIndependent Ainf v
 ```
-<sub>`frag:e3f8324f` · L740–787 · uses [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`valueFieldPoints`](../Modules.lean/12-valueFieldPoints.md#frag-ee0a8f78), [`fracSpan`](../Modules.lean/14-formsOfType-and-3-more.md#frag-e6eeb749), [`frobKisinAinf`](../Modules.lean/13-kisinModule-and-9-more.md#frag-481c0133), [`forms`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-dfd51aea), [`hodgeFil`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e) +11 more</sub>
+<sub>`frag:e3f8324f` · L740–787 · uses [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`valueFieldPoints`](../Modules.lean/12-valueFieldPoints.md#frag-ee0a8f78), [`fracSpan`](../Modules.lean/14-formsOfType-and-3-more.md#frag-e6eeb749) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

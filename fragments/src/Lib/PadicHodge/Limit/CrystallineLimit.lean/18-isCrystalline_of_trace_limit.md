@@ -36,8 +36,8 @@ content_hash: 94d01496efcd
 **Source:** [`src/Lib/PadicHodge/Limit/CrystallineLimit.lean` L653–757](../../../../../../src/Lib/PadicHodge/Limit/CrystallineLimit.lean#L653-L757) · **File overview:** [CrystallineLimit.lean](README.md)
 
 **Depends on:**
-- [`New.IsTraceNondeg`](../../../General/LinearAlgebra/MatrixPolynomials.lean/04-New.IsTraceNondeg-and-1-more.md#frag-b1a96be8) · `src/Lib/General/LinearAlgebra/MatrixPolynomials.lean`
 - [`PadicRep`](04-PadicRep.md#frag-7e2ffede)
+- [`New.IsTraceNondeg`](../../../General/LinearAlgebra/MatrixPolynomials.lean/04-New.IsTraceNondeg-and-1-more.md#frag-b1a96be8) · `src/Lib/General/LinearAlgebra/MatrixPolynomials.lean`
 - [`IsCrystallineUpTo`](03-IsCrystallineUpTo.md#frag-f8d31525)
 - [`viaGroupRing`, `groupRingHom`](07-groupRingHom-and-1-more.md#frag-d356e651)
 - [`IsCrystalline`, `fixedPeriods`, `tensorAction`](../../Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-286170b5) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
@@ -50,6 +50,7 @@ content_hash: 94d01496efcd
 - [`tensorAction_smul`](../../Crystalline/Basic.lean/27-baseChange_eq_periodTensorMap-and-1-more.md#frag-30663056) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`smul_algebraMap_eq_algebraMap_smul`](../../../General/Algebra/AdicCompletion.lean/22-smul_algebraMap_eq_algebraMap_smul-and-1-more.md#frag-a7ee6c14) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`finite_free_of_fixed_periods`](12-finite_free_of_fixed_periods.md#frag-a7414baf)
+- [`KummerChart.chart_isChartOf`](../../Kisin/KummerChartExistence.lean/14-KummerChart.chart_isChartOf.md#frag-ff53b3bb) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`exists_finite_groupRing_quotient`](09-exists_finite_groupRing_quotient.md#frag-5f9744d5)
 - [`exists_pos_mem_pow_of_norm_trace_le`](10-exists_pos_mem_pow_of_norm_trace_le.md#frag-10f15cdc)
 - [`nsmulRange`](../../../General/Algebra/AdicCompletion.lean/37-nsmulRange.md#frag-4a213a7f) · `src/Lib/General/Algebra/AdicCompletion.lean`
@@ -94,7 +95,7 @@ lemma isCrystalline_of_trace_limit [IsTopologicalGroup G]
       (∀ x : ι η, groupRingHom (X η x) y = 0) → ‖(groupRingHom R y).trace‖ ≤ ε) :
     IsCrystalline (viaGroupRing w R) := by
 ```
-<sub>`frag:731acb55` · L653–668 · uses [`New.IsTraceNondeg`](../../../General/LinearAlgebra/MatrixPolynomials.lean/04-New.IsTraceNondeg-and-1-more.md#frag-b1a96be8), [`PadicRep`](04-PadicRep.md#frag-7e2ffede), [`IsCrystallineUpTo`](03-IsCrystallineUpTo.md#frag-f8d31525), [`viaGroupRing`](07-groupRingHom-and-1-more.md#frag-d356e651), [`groupRingHom`](07-groupRingHom-and-1-more.md#frag-c0454a84), [`IsCrystalline`](../../Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-286170b5)</sub>
+<sub>`frag:731acb55` · L653–668 · uses [`PadicRep`](04-PadicRep.md#frag-7e2ffede), [`New.IsTraceNondeg`](../../../General/LinearAlgebra/MatrixPolynomials.lean/04-New.IsTraceNondeg-and-1-more.md#frag-b1a96be8), [`IsCrystallineUpTo`](03-IsCrystallineUpTo.md#frag-f8d31525), [`viaGroupRing`](07-groupRingHom-and-1-more.md#frag-d356e651), [`groupRingHom`](07-groupRingHom-and-1-more.md#frag-c0454a84), [`IsCrystalline`](../../Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-286170b5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -202,7 +203,7 @@ end New.Period
 
 end CrystallineLimit
 ```
-<sub>`frag:cc40d147` · L670–757 · uses [`exists_kummerChart`](../../Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-cd8592b2), [`New.Lift.uniform_period_bound`](06-New.Lift.uniform_period_bound.md#frag-fc8d2d58), [`Amax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`WittFq`](../../Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`fixedPeriods`](../../Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-2faa8575), [`actionRep`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-133b77e9), [`tensorAction_smul`](../../Crystalline/Basic.lean/27-baseChange_eq_periodTensorMap-and-1-more.md#frag-30663056) +17 more</sub>
+<sub>`frag:cc40d147` · L670–757 · uses [`exists_kummerChart`](../../Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-cd8592b2), [`New.Lift.uniform_period_bound`](06-New.Lift.uniform_period_bound.md#frag-fc8d2d58), [`Amax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`WittFq`](../../Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`fixedPeriods`](../../Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-2faa8575), [`actionRep`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-133b77e9), [`tensorAction_smul`](../../Crystalline/Basic.lean/27-baseChange_eq_periodTensorMap-and-1-more.md#frag-30663056) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

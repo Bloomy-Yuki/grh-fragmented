@@ -37,6 +37,7 @@ content_hash: d370d76046ac
 
 **Depends on:**
 - [`LongExactSeq`](../../General/Algebra/LongExactSequences.lean/02-LongExactSeq.md#frag-d375fc5c) · `src/Lib/General/Algebra/LongExactSequences.lean`
+- [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`truncMap`](08-truncMap.md#frag-9a798202)
 - [`degreeTrunc_comp_precomp`](07-degreeTrunc_comp_precomp-and-1-more.md#frag-b1bd9661)
 - [`truncMap.exact_of_exact`](10-truncMap.exact_of_exact.md#frag-55a1eb02)
@@ -76,7 +77,7 @@ def truncMap.longExact : LongExactSeq where
   exact_g_delta := exact_of_exact (exact_triangle h G).2.1
   exact_delta_f := exact_of_exact (exact_triangle h G).2.2
 ```
-<sub>`frag:cc3951d2` · L227–246 · uses [`LongExactSeq`](../../General/Algebra/LongExactSequences.lean/02-LongExactSeq.md#frag-d375fc5c), [`truncMap`](08-truncMap.md#frag-9a798202), [`degreeTrunc_comp_precomp`](07-degreeTrunc_comp_precomp-and-1-more.md#frag-b1bd9661), [`truncMap.exact_of_exact`](10-truncMap.exact_of_exact.md#frag-55a1eb02), [`exact_triangle`](../Hodge/CupProduct.lean/23-exact_triangle.md#frag-caff1ded)</sub>
+<sub>`frag:cc3951d2` · L227–246 · uses [`LongExactSeq`](../../General/Algebra/LongExactSequences.lean/02-LongExactSeq.md#frag-d375fc5c), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`truncMap`](08-truncMap.md#frag-9a798202), [`degreeTrunc_comp_precomp`](07-degreeTrunc_comp_precomp-and-1-more.md#frag-b1bd9661), [`truncMap.exact_of_exact`](10-truncMap.exact_of_exact.md#frag-55a1eb02), [`exact_triangle`](../Hodge/CupProduct.lean/23-exact_triangle.md#frag-caff1ded)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

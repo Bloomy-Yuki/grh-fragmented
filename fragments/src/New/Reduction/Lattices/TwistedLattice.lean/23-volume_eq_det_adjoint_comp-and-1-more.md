@@ -42,6 +42,7 @@ The first needs a finite-dimensional target space.
 **Source:** [`src/New/Reduction/Lattices/TwistedLattice.lean` L393–403](../../../../../../src/New/Reduction/Lattices/TwistedLattice.lean#L393-L403) · **File overview:** [TwistedLattice.lean](README.md)
 
 **Depends on:**
+- [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d)
 - [`volume`](22-volume.md#frag-beb47443)
 
 **Used by:**
@@ -65,7 +66,7 @@ lemma volume_eq_det_adjoint_comp (ξ : T) [Module.Finite ℂ (L.Space ξ)] :
     L.volume ξ = ((L.lift ξ).adjoint ∘ₗ L.lift ξ).det := by
   simp [volume, ← LinearMap.normDet_sq]
 ```
-<sub>`frag:7ad464be` · L393–399 · uses [`volume`](22-volume.md#frag-beb47443)</sub>
+<sub>`frag:7ad464be` · L393–399 · uses [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d), [`volume`](22-volume.md#frag-beb47443)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -84,7 +85,7 @@ Non-vanishing of the volume.
 lemma volume_ne_zero {ξ : T} (h_inj : Function.Injective (L.lift ξ)) : L.volume ξ ≠ 0 := by
   simp [volume, LinearMap.normDet_eq_zero_iff_ker_ne_bot, LinearMap.ker_eq_bot.2 h_inj]
 ```
-<sub>`frag:145c680c` · L402–403 · uses [`volume`](22-volume.md#frag-beb47443)</sub>
+<sub>`frag:145c680c` · L402–403 · uses [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d), [`volume`](22-volume.md#frag-beb47443)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

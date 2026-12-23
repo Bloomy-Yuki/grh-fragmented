@@ -37,6 +37,7 @@ content_hash: 533e5735bb8b
 
 **Depends on:**
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
 - [`heckeFun_iwahoriDoubleCoset_mul`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/22-heckeFun_iwahoriDoubleCoset_mul.md#frag-b2a605ca) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
@@ -60,7 +61,7 @@ cosets in `K0 t K0 / K0`, the factor in `New.heckeFun_iwahoriDoubleCoset_eq_iwah
 def iwahoriDegree (t : Fin N → (LocField w)ˣ) : ℂ :=
   ∏ p : Fin N × Fin N with p.1 < p.2, ‖(t p.2 / t p.1).1‖
 ```
-<sub>`frag:ce8385b8` · L66–70 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f)</sub>
+<sub>`frag:ce8385b8` · L66–70 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

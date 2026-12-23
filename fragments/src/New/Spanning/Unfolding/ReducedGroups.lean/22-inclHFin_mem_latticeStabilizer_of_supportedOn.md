@@ -38,8 +38,10 @@ content_hash: 450b8d43f6e7
 
 **Depends on:**
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.supportedOn`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -79,7 +81,7 @@ lemma inclHFin_mem_latticeStabilizer_of_supportedOn {k : Gf E 𝔰.κ} (hk : k �
       (Set.range fun p : Σ i : Fin 2, S.chosenPlaces i ↦ (p.2 : FinPlace E))) :
     S.inclHFin k ∈ S.latticeStabilizer := by
 ```
-<sub>`frag:aa572912` · L448–458 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.supportedOn`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550)</sub>
+<sub>`frag:aa572912` · L448–458 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.supportedOn`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +121,7 @@ TODO(agent): one line saying what this block is.
       exact congrArg (fun g : GL 𝔰.κ (LocField w) ↦ g 𝔰.k₀ j) h_one
     simp only [map_mul, h_entry, mul_zero, map_zero, zero_le_one]
 ```
-<sub>`frag:b5e98a0e` · L460–479 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`inclHFin_mem_latticeStabilizer_iff`](../Climbing.lean/27-inclHFin_mem_latticeStabilizer_iff.md#frag-9e55ddf0), [`Filling.mem_span_unit_iff`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-a0c64bed), [`mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4), [`evalAt`](../../../../Lib/Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`idele_inv_apply_and_ne_zero`](../../../../Lib/Adelic/Adeles/Basic.lean/68-idele_inv_apply_and_ne_zero.md#frag-e4c0e0f9), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +5 more</sub>
+<sub>`frag:b5e98a0e` · L460–479 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`inclHFin_mem_latticeStabilizer_iff`](../Climbing.lean/27-inclHFin_mem_latticeStabilizer_iff.md#frag-9e55ddf0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Filling.mem_span_unit_iff`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-a0c64bed), [`mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4), [`evalAt`](../../../../Lib/Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

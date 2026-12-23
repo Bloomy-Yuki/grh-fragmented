@@ -38,7 +38,9 @@ content_hash: 9f868f306331
 **Depends on:**
 - [`𝔸`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Space.formAdjoint`](../../../../Lib/Weil/Periods/Grading.lean/25-Space.formAdjoint.md#frag-27a14e9d) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stringMap`](../../../../Lib/Weil/Periods/Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
 - [`finCoord`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-910d6df3) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`homAtPoint`](../../../../Lib/Weil/DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-e2263a63) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424) · `src/Lib/Weil/DualPair/TwoEdges.lean`
@@ -75,7 +77,7 @@ TODO(agent): one line saying what this block is.
 def stackedStringMap : Matrix (ι ⊕ ι'') ι' (𝔸 E) :=
   fromRows (V.formAdjoint V' (Y.stringMap Y')) (Y'.stringMap Y'')
 ```
-<sub>`frag:d489a311` · L807–812 · uses [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space.formAdjoint`](../../../../Lib/Weil/Periods/Grading.lean/25-Space.formAdjoint.md#frag-27a14e9d), [`stringMap`](../../../../Lib/Weil/Periods/Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68)</sub>
+<sub>`frag:d489a311` · L807–812 · uses [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space.formAdjoint`](../../../../Lib/Weil/Periods/Grading.lean/25-Space.formAdjoint.md#frag-27a14e9d), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stringMap`](../../../../Lib/Weil/Periods/Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ multiplied by α⁻¹. -/
 def stackedStringMapFin : (ι ⊕ ι'') × ι' → 𝔸f E :=
   finCoord (V'.homAtPoint (flipSum V V'') (stackedStringMap Y Y' Y''))
 ```
-<sub>`frag:26087194` · L815–818 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finCoord`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-910d6df3), [`homAtPoint`](../../../../Lib/Weil/DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-e2263a63), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`stackedStringMap`](#frag-d489a311)</sub>
+<sub>`frag:26087194` · L815–818 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finCoord`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-910d6df3), [`homAtPoint`](../../../../Lib/Weil/DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-e2263a63), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`stackedStringMap`](#frag-d489a311), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

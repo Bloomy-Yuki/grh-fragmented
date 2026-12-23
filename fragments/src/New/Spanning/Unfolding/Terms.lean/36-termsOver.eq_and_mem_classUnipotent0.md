@@ -38,8 +38,10 @@ content_hash: ecad21781867
 
 **Depends on:**
 - [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`, `Classes`, `ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`termsOver`, `classUnipotent₀`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
-- [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`frameImage`, `frameMatrix`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameImage_inv_mul_eq_iff`](07-frameImage_inv_mul_eq_iff.md#frag-7e36d545)
 - [`termsOver.mul`, `termsOver.inv`](../BesselLevelStructure.lean/10-classBasis_eq_latticeBasis_mul_classRep-and-5-more.md#frag-7dc00672) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
@@ -71,7 +73,7 @@ lemma termsOver.eq_and_mem_classUnipotent₀ [S.IsAdmissible] (hγ : γ ∈ S.te
     (h_same_frame : frameImage γ.val.val = frameImage u.val.val) :
     c' = d ∧ γ⁻¹ * u ∈ S.classUnipotent₀ c' := by
 ```
-<sub>`frag:4c8f8747` · L663–669 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`classUnipotent₀`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee)</sub>
+<sub>`frag:4c8f8747` · L663–669 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +105,7 @@ TODO(agent): one line saying what this block is.
     simp [submatrix_submatrix, submatrix_one, besselFrame_injective]
   exact ⟨h_class, h_mem, mem_besselU0_iff.2 ⟨h_mem.1, h_frame⟩⟩
 ```
-<sub>`frag:75b01dc3` · L671–682 · uses [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`frameImage_inv_mul_eq_iff`](07-frameImage_inv_mul_eq_iff.md#frag-7e36d545), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`termsOver.mul`](../BesselLevelStructure.lean/10-classBasis_eq_latticeBasis_mul_classRep-and-5-more.md#frag-7dc00672), [`termsOver.inv`](../BesselLevelStructure.lean/10-classBasis_eq_latticeBasis_mul_classRep-and-5-more.md#frag-501d279b), [`eq_and_mem_classUnipotent_of_besselS`](../BesselLevelStructure.lean/46-eq_and_mem_classUnipotent_of_besselS.md#frag-f174fcc0), [`mem_besselS_of_frameImage_eq_one`](29-mem_besselS_of_frameImage_eq_one.md#frag-9b3ed5e8), [`frameMatrix`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711) +3 more</sub>
+<sub>`frag:75b01dc3` · L671–682 · uses [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameImage_inv_mul_eq_iff`](07-frameImage_inv_mul_eq_iff.md#frag-7e36d545), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`termsOver.mul`](../BesselLevelStructure.lean/10-classBasis_eq_latticeBasis_mul_classRep-and-5-more.md#frag-7dc00672) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,7 +40,7 @@ content_hash: 504b65760f63
 **Source:** [`src/Lib/LocalGL/Green/HallAlgebra.lean` L93–110](../../../../../../src/Lib/LocalGL/Green/HallAlgebra.lean#L93-L110) · **File overview:** [HallAlgebra.lean](README.md)
 
 **Depends on:**
-- [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31)
+- [`Hall`, `SimClass`](02-SimClass-and-2-more.md#frag-875e0b31)
 
 **Used by:**
 - [`sum_moebius_simClassOf_endOnSub`](../CuspidalFunctions.lean/03-moebius_mul_constOne-and-1-more.md#frag-39d51037) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
@@ -67,6 +67,7 @@ content_hash: 504b65760f63
 - [`charpoly_endOnSub_mul_endOnQuot`](31-charpoly_endOnSub_mul_endOnQuot.md#frag-e6f62b61)
 - [`rankInner_mul_eq_sum_skew`](35-rankInner_mul_eq_sum_skew.md#frag-9e261334)
 - [`evalGL_labelChar_mul_det`](../LabelCharacters.lean/23-evalGL_labelChar_mul_det.md#frag-b23176d0) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`rankPart_labelChar`](../LabelCharacters.lean/07-rankPart_labelChar.md#frag-22aeef67) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`moebius_eq_one_of_dim_eq_zero`](../CuspidalFunctions.lean/05-moebius_eq_one_of_dim_eq_zero.md#frag-756c8baf) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
 - [`greenCuspidal_eq_zero_of_dim_lt_one`](../CuspidalFunctions.lean/09-greenCuspidal_eq_zero_of_dim_lt_one.md#frag-5b49e5d4) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
 - [`SimClass.dim_mk`](05-SimClass.dim_mk.md#frag-d5fe0df7)
@@ -167,7 +168,7 @@ TODO(agent): one line saying what this block is.
 -/
 abbrev SimClass.dim : ℕ := c.out.1
 ```
-<sub>`frag:8c83ee64` · L108–110</sub>
+<sub>`frag:8c83ee64` · L108–110 · uses [`SimClass`](02-SimClass-and-2-more.md#frag-e4ad9800)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

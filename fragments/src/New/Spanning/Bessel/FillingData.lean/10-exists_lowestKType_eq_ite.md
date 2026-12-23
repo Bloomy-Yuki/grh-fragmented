@@ -37,11 +37,14 @@ content_hash: 8d652386f556
 
 **Depends on:**
 - [`Φ`, `k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`shape`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-e406cbec) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`IsHCParam`, `decreasingPosition`, `hcParameter`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`columnCount`](../../../UpperBound/Objects/Weights.lean/02-columnCount.md#frag-1fc6d610) · `src/New/UpperBound/Objects/Weights.lean`
 - [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`card_X₀`](02-card_X0.md#frag-78f67a16)
 - [`IsHCParam.exists_decreasingPosition_eq`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/20-IsHCParam.exists_decreasingPosition_eq.md#frag-9be3ca61) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c) · `src/New/Reduction/Data/Magnitudes.lean`
@@ -76,7 +79,7 @@ lemma exists_lowestKType_eq_ite (v : D.Φ) {u : Unit → D.shape.κ → ℤ}
         ↑(if j = i then D.columnCount v 1 else 0 : ℕ)) ∧
       ∀ j : D.shape.κ, |u () j| ≤ ↑(3 * D.a) := by
 ```
-<sub>`frag:b0efd0c4` · L239–250 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`shape`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-e406cbec), [`IsHCParam`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`columnCount`](../../../UpperBound/Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a)</sub>
+<sub>`frag:b0efd0c4` · L239–250 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`shape`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-e406cbec), [`IsHCParam`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`columnCount`](../../../UpperBound/Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +116,7 @@ TODO(agent): one line saying what this block is.
     rw [hu.eq_hcParameter () j, hcParameter, diagramWeight_apply, h_column, Pi.zero_apply]
     grind [columnCount, decreasingPosition]
 ```
-<sub>`frag:345dc67e` · L252–268 · uses [`shape`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-e406cbec), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`card_X₀`](02-card_X0.md#frag-78f67a16), [`IsHCParam.exists_decreasingPosition_eq`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/20-IsHCParam.exists_decreasingPosition_eq.md#frag-9be3ca61), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c), [`columnCount`](../../../UpperBound/Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`decreasingPosition`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-c9077270) +5 more</sub>
+<sub>`frag:345dc67e` · L252–268 · uses [`shape`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-e406cbec), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`card_X₀`](02-card_X0.md#frag-78f67a16), [`IsHCParam.exists_decreasingPosition_eq`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/20-IsHCParam.exists_decreasingPosition_eq.md#frag-9be3ca61), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

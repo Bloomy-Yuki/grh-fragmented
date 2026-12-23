@@ -36,6 +36,7 @@ content_hash: 95821fc5355c
 **Source:** [`src/Lib/General/NumberTheory/CoefficientRings.lean` L168–180](../../../../../../src/Lib/General/NumberTheory/CoefficientRings.lean#L168-L180) · **File overview:** [CoefficientRings.lean](README.md)
 
 **Depends on:**
+- [`CoeffRing`](07-CoeffRing-and-1-more.md#frag-6781965f)
 - [`CoeffRing.exists_mem_iff`](08-CoeffRing.exists_mem_iff-and-1-more.md#frag-6fee74d4)
 - [`isIntegral_padicInt_of_norm_le_one`](09-isIntegral_padicInt_of_norm_le_one.md#frag-0b7ab8f6)
 
@@ -65,7 +66,7 @@ instance : Module.Finite ℤ_[ℓ] O := by
   exact ⟨⟨⟨x, h_mem⟩, coe_isIntegral_iff.mp (isIntegral_padicInt_of_norm_le_one h_norm)⟩,
     trivial, rfl⟩
 ```
-<sub>`frag:f8570090` · L168–180 · uses [`CoeffRing.exists_mem_iff`](08-CoeffRing.exists_mem_iff-and-1-more.md#frag-6fee74d4), [`isIntegral_padicInt_of_norm_le_one`](09-isIntegral_padicInt_of_norm_le_one.md#frag-0b7ab8f6)</sub>
+<sub>`frag:f8570090` · L168–180 · uses [`CoeffRing`](07-CoeffRing-and-1-more.md#frag-6781965f), [`CoeffRing.exists_mem_iff`](08-CoeffRing.exists_mem_iff-and-1-more.md#frag-6fee74d4), [`isIntegral_padicInt_of_norm_le_one`](09-isIntegral_padicInt_of_norm_le_one.md#frag-0b7ab8f6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

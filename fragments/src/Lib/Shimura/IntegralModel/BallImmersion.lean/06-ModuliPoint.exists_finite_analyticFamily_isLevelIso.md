@@ -42,6 +42,7 @@ content_hash: 8576b3e3e0a6
 - [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`ModuliPoint.IsLevelIso`](../../Uniformisation/AdelicFrames.lean/20-ModuliPoint.IsLevelIso.md#frag-60c7ce2b) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`AnalyticFamily.ballPoint`](../../Uniformisation/BallModel.lean/20-AnalyticFamily.ballPoint.md#frag-6fce54f3) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_isBallFamily`](../../Uniformisation/BallModel.lean/27-exists_isBallFamily.md#frag-aafdbc0d) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [`New.Variety.finite_isSignedFrame_classes`](../../TraceFormula/DefiniteTrace.lean/08-New.Variety.finite_isSignedFrame_classes.md#frag-5b6618b6) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
@@ -74,7 +75,7 @@ lemma ModuliPoint.exists_finite_analyticFamily_isLevelIso (D : PEL E) (ν : ℕ)
       ∀ a : ModuliPoint E D.Index ν, ∃ k : κ, ∃ p ∈ (f k).domain.1 ×ˢ .univ, ∃ z : GL D.Index E,
         a.IsLevelIso (levelGU D.Index 𝔪) z ((f k).ballPoint 0 p) := by
 ```
-<sub>`frag:c702bd2a` · L202–211 · uses [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`AnalyticFamily`](../../Uniformisation/BallModel.lean/03-AnalyticFamily.md#frag-65703540), [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`ModuliPoint.IsLevelIso`](../../Uniformisation/AdelicFrames.lean/20-ModuliPoint.IsLevelIso.md#frag-60c7ce2b)</sub>
+<sub>`frag:c702bd2a` · L202–211 · uses [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`AnalyticFamily`](../../Uniformisation/BallModel.lean/03-AnalyticFamily.md#frag-65703540), [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`ModuliPoint.IsLevelIso`](../../Uniformisation/AdelicFrames.lean/20-ModuliPoint.IsLevelIso.md#frag-60c7ce2b), [`AnalyticFamily.ballPoint`](../../Uniformisation/BallModel.lean/20-AnalyticFamily.ballPoint.md#frag-6fce54f3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

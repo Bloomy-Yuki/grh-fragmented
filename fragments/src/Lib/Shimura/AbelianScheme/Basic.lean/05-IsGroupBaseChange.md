@@ -40,7 +40,8 @@ content_hash: 00ae75c2e9e7
 
 **Used by:**
 - [`pointEquiv`](14-pointEquiv.md#frag-105a78d4)
-- [`smul_id_comp`, `nsmul_id_comp`](16-pullSection_comp-and-3-more.md#frag-fb0f30f8)
+- [`pullSection`](15-pullSection.md#frag-ac8cd0dd)
+- [`pullSection_comp`, `atPoint_picClass_pull`, `smul_id_comp`, `nsmul_id_comp`](16-pullSection_comp-and-3-more.md#frag-40a25cb5)
 - [`translation_comp`](17-translation_comp.md#frag-85b19667)
 - [`exists_hom_baseChange`](18-exists_hom_baseChange.md#frag-cdb4680d)
 - [`isGroupBaseChange_counit`](../Pairings.lean/06-isGroupBaseChange_counit.md#frag-220c984b) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`

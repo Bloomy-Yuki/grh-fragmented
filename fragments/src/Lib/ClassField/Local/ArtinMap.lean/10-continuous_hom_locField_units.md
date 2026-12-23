@@ -37,6 +37,7 @@ content_hash: 03bcc0a7450b
 
 **Depends on:**
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`continuous_iff_forall_isOpen_ker_comp`](../../../General/Groups/ProfiniteCharacters.lean/26-continuous_iff_forall_isOpen_ker_comp.md#frag-0df82b80) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
 - [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2) · `src/Lib/General/Topology.lean`
 - [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
@@ -65,7 +66,7 @@ lemma continuous_hom_locField_units [IsTopologicalGroup Γ] [CompactSpace Γ]
     [TotallyDisconnectedSpace Γ] (f : (LocField w)ˣ →* TopologicalAbelianization Γ) :
     Continuous f := by
 ```
-<sub>`frag:b7c9ff8c` · L242–246 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f)</sub>
+<sub>`frag:b7c9ff8c` · L242–246 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

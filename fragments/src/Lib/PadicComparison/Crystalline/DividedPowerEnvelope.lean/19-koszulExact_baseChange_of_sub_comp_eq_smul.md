@@ -118,7 +118,7 @@ TODO(agent): one line saying what this block is.
   simpa [bc, KoszulExact, subset_def, IsFixedPt, Function.Injective, Surjective,
     ← ULift.down_inj] using h_koszul
 ```
-<sub>`frag:112f2688` · L490–515 · uses [`KoszulExact`](../../ToricTower.lean/11-KoszulExact.md#frag-eb2a9e7a), [`koszulExact_of_bijective_sub`](18-koszulExact_of_bijective_sub.md#frag-9b01870f)</sub>
+<sub>`frag:112f2688` · L490–515 · uses [`CrysTest`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-4223b912), [`KoszulExact`](../../ToricTower.lean/11-KoszulExact.md#frag-eb2a9e7a), [`koszulExact_of_bijective_sub`](18-koszulExact_of_bijective_sub.md#frag-9b01870f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,6 +36,7 @@ content_hash: b33c100e9499
 **Source:** [`src/New/OneLift/TestedForms.lean` L93–120](../../../../../src/New/OneLift/TestedForms.lean#L93-L120) · **File overview:** [TestedForms.lean](README.md)
 
 **Depends on:**
+- [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`ResField`](../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stdLevel`](../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsPointLift`](02-IsPointLift.md#frag-c1c2ae7f)
@@ -69,7 +70,7 @@ lemma exists_isPointLift {Y : ∀ i : O.ChosenIndex, Matrix n r (ResField (O.pla
     (hY : ∀ i : O.ChosenIndex, (Y i).mulVec.Injective) (e : r ↪ n) :
     ∃ k : stdLevel E n, IsPointLift Y e k := by
 ```
-<sub>`frag:b40cd2e0` · L93–99 · uses [`ResField`](../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`stdLevel`](../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`IsPointLift`](02-IsPointLift.md#frag-c1c2ae7f)</sub>
+<sub>`frag:b40cd2e0` · L93–99 · uses [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`ResField`](../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`stdLevel`](../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`IsPointLift`](02-IsPointLift.md#frag-c1c2ae7f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +110,7 @@ TODO(agent): one line saying what this block is.
       from congrFun h_red (.inr i)]
     exact hB i
 ```
-<sub>`frag:e3031a54` · L101–120 · uses [`ResField`](../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`inclMatrix`](../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`exists_GL_mul_inclMatrix`](../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/03-exists_GL_mul_inclMatrix.md#frag-b84729a3), [`inclMatrix_mulVecLin_injective`](../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/02-inclMatrix_mulVecLin_injective.md#frag-925ce455), [`stdLevel`](../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.supportedOn`](../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`stdLevel.reduceFamily`](../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`transposeGL`](../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264) +2 more</sub>
+<sub>`frag:e3031a54` · L101–120 · uses [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`ResField`](../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`inclMatrix`](../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`exists_GL_mul_inclMatrix`](../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/03-exists_GL_mul_inclMatrix.md#frag-b84729a3), [`inclMatrix_mulVecLin_injective`](../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/02-inclMatrix_mulVecLin_injective.md#frag-925ce455), [`stdLevel`](../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.supportedOn`](../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`stdLevel.reduceFamily`](../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

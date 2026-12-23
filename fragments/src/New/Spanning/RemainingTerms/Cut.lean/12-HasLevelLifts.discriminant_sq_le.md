@@ -38,6 +38,8 @@ content_hash: 10cb17895522
 
 **Depends on:**
 - [`Classes`, `G`, `ratMiddle`, `GFin`, `latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.MiddleIndex`, `Shape.BesselIndex`, `Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HasLeftInv`, `colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`link`, `linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) · `src/New/Spanning/Bessel/Basic.lean`
@@ -60,12 +62,14 @@ content_hash: 10cb17895522
 - [`translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`zRowBlockDiagonal_mul_linkMatrix_mul_classCoord`](02-zRowBlockDiagonal_mul_linkMatrix_mul_classCoord.md#frag-f25716a0)
 - [`isotropicFramePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-9d469b50) · `src/New/Spanning/Bessel/Basic.lean`
+- [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`isotropicFramePair_mul_classCoord_eq_zero`](03-isotropicFramePair_mul_classCoord_eq_zero.md#frag-d7d55bd2)
 - [`frameMiddle`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-360c031d) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`toRows_classCoord_mul`](04-toRows_classCoord_mul.md#frag-b92e00c5)
 - [`toRows₁_mul_eq_fromRows_zero`](10-toRows1_mul_eq_fromRows_zero.md#frag-22d50bf8)
 - [`IsIntMatrix`, `submoduleIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
+- [`Shape.Form.frameGram`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`New.Filling.isotropicRows_conjTranspose_mul_eq`](../BorderedDeterminant.lean/29-New.Filling.isotropicRows_conjTranspose_mul_eq.md#frag-eed32fdc) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`ideleM`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8d2c778d) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`colLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-643fe847) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
@@ -74,8 +78,10 @@ content_hash: 10cb17895522
 - [`submoduleIndex_termLattice`](09-submoduleIndex_termLattice.md#frag-d8680861)
 - [`sublatticeDiscriminant_mul_index_sq_le`](../SiegelLemma.lean/13-sublatticeDiscriminant_mul_index_sq_le.md#frag-f467df30) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 - [`isLatticeOfRank_saturatedLattice`, `discriminant_saturatedLattice`](../Discriminants.lean/37-saturatedLattice_le-and-2-more.md#frag-9c97b5eb) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`IsLatticeOfRank.of_le_and_discriminant_eq_mul_index`](../Discriminants.lean/30-IsLatticeOfRank.of_le_and_discriminant_eq_mul_index.md#frag-2380a0a4) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`nonempty_linkSplitting`](17-nonempty_linkSplitting.md#frag-ee14c3e6)
 <!-- /frag:links -->
 
 <a id="frag-cfdfd395"></a>
@@ -107,7 +113,7 @@ lemma HasLevelLifts.discriminant_sq_le {c : S.Classes} {γ : S.G E} {r : ℕ}
       IsLatticeOfRank (finrank E V) L ∧
       discriminant (finrank E V) L ^ 2 ≤ S.linkDiscSq m a := by
 ```
-<sub>`frag:cfdfd395` · L374–392 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`Filling.zRowBlockDiagonal`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-f461c146), [`ratMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-ec4adb96) +10 more</sub>
+<sub>`frag:cfdfd395` · L374–392 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -197,7 +203,7 @@ TODO(agent): one line saying what this block is.
   rw [h_disc_eq, discriminant_saturatedLattice]
   exact ⟨h_rank, h_lattice, h_le⟩
 ```
-<sub>`frag:0a6f8d2a` · L394–463 · uses [`linkMetric`](../BorderedDeterminant.lean/05-linkMetric-and-1-more.md#frag-aec97c2b), [`gram_linkMetric_eq_gram_toRows₁`](11-gram_linkMetric_eq_gram_toRows1.md#frag-371076b7), [`det_gram_linkMetric_ne_zero`](../BorderedDeterminant.lean/15-det_gram_linkMetric_ne_zero.md#frag-d39e2fda), [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`card_eq_finrank_colSpan`](../BorderedDeterminant.lean/16-card_eq_finrank_colSpan-and-2-more.md#frag-0b0509a0), [`linkDiscSq`](../BorderedDeterminant.lean/05-linkMetric-and-1-more.md#frag-1013b464), [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad) +37 more</sub>
+<sub>`frag:0a6f8d2a` · L394–463 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`linkMetric`](../BorderedDeterminant.lean/05-linkMetric-and-1-more.md#frag-aec97c2b), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`gram_linkMetric_eq_gram_toRows₁`](11-gram_linkMetric_eq_gram_toRows1.md#frag-371076b7), [`det_gram_linkMetric_ne_zero`](../BorderedDeterminant.lean/15-det_gram_linkMetric_ne_zero.md#frag-d39e2fda), [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`card_eq_finrank_colSpan`](../BorderedDeterminant.lean/16-card_eq_finrank_colSpan-and-2-more.md#frag-0b0509a0), [`linkDiscSq`](../BorderedDeterminant.lean/05-linkMetric-and-1-more.md#frag-1013b464) +42 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

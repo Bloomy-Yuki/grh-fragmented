@@ -44,6 +44,7 @@ content_hash: a82105519a0b
 - [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`rankTwist`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`HasEmptyRow`, `HasLiftRank`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-5a2bf998) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`AutChar.HasWeight`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`hasWeight_upsilonU1_pow`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/06-upsilonU1_hasWeight-and-4-more.md#frag-806fa46b) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -135,7 +136,7 @@ TODO(agent): one line saying what this block is.
   have h_rank : p.HasLiftRank n := ⟨hz, show 2 ≤ z by lia⟩
   exact ⟨p, ⟨h_twist, rfl⟩, fun _ ↦ rfl, h_rank⟩
 ```
-<sub>`frag:357cc894` · L432–456 · uses [`finite_isChosen`](../../../Derivatives/Field/ChosenPlaces.lean/05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-96ac03f4), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`hasWeight_upsilonU1_pow`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/06-upsilonU1_hasWeight-and-4-more.md#frag-806fa46b), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`rankTwist`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2) +1 more</sub>
+<sub>`frag:357cc894` · L432–456 · uses [`AutChar.HasWeight`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`finite_isChosen`](../../../Derivatives/Field/ChosenPlaces.lean/05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-96ac03f4), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`hasWeight_upsilonU1_pow`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/06-upsilonU1_hasWeight-and-4-more.md#frag-806fa46b), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

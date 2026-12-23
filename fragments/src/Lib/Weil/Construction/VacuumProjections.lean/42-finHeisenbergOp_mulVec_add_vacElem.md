@@ -41,6 +41,7 @@ content_hash: 5e4dd95b7ba4
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`_root_.New.stdLattice`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`vacElem`, `ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`finHeisenbergOp_add`](19-finHeisenbergOp_add.md#frag-7f816c70)
 - [`finHeisenbergOp_vacElem`](25-finHeisenbergOp_vacElem.md#frag-eb51987a)
@@ -72,7 +73,7 @@ lemma finHeisenbergOp_mulVec_add_vacElem {g : Gf E n} {x y : n → 𝔸f E} (hx 
     rw [V.finHeisenbergOp_add hx hy]
   simpa [finHeisenbergOp_vacElem hgy, rep_apply_apply, mk_one_one] using h_add
 ```
-<sub>`frag:228d4641` · L795–805 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.stdLattice`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`finHeisenbergOp_add`](19-finHeisenbergOp_add.md#frag-7f816c70), [`finHeisenbergOp_vacElem`](25-finHeisenbergOp_vacElem.md#frag-eb51987a) +1 more</sub>
+<sub>`frag:228d4641` · L795–805 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.stdLattice`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`finHeisenbergOp_add`](19-finHeisenbergOp_add.md#frag-7f816c70) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

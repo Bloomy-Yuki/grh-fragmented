@@ -41,14 +41,18 @@ content_hash: 6e9d90715e68
 - [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Shape.Form.besselS`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/43-Shape.Form.besselH-and-1-more.md#frag-6c3f0a52) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
+- [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`exists_besselU_mul_toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/05-exists_besselU_mul_toBesselH.md#frag-8887ec03) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`isUnit_natCast_N`](../BesselLevelStructure.lean/02-map_splitGram_latticeMiddle-and-2-more.md#frag-ce80191e) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdEmbFin`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-81629e7b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`ratToFin_toBesselH`](../BesselLevelStructure.lean/08-ratToFin_toBesselH.md#frag-2771d4dc) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`_root_.Membership.mem.translateByClassReps_mem_besselU`](../BesselLevelStructure.lean/10-classBasis_eq_latticeBasis_mul_classRep-and-5-more.md#frag-eb401de5) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`mem_unitaryLevel_of_besselU_mul`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/54-mem_unitaryLevel_of_besselU_mul.md#frag-e5638059) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`inclHFin_mem_besselH`](../BesselLevelStructure.lean/06-inclHFin_mem_besselH.md#frag-1b918c8c) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`unitaryLevel_one`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-f2349a70) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
@@ -81,7 +85,7 @@ lemma mem_besselU_of_reduction_eq_one {c : S.Classes} {γ : S.G E} {j : Fin 2}
     (hk_red : S.reduction k j = 1) :
     k.val ∈ (S.latticeMiddle (𝔸f E)).besselU := by
 ```
-<sub>`frag:185b3801` · L730–739 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
+<sub>`frag:185b3801` · L730–739 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +128,7 @@ TODO(agent): one line saying what this block is.
   -- Now `δ = 1`, hence `y = 1` and `k = k y⁻¹`.
   simpa [y] using hy
 ```
-<sub>`frag:8787b5d4` · L741–763 · uses [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c), [`exists_besselU_mul_toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/05-exists_besselU_mul_toBesselH.md#frag-8887ec03), [`isUnit_natCast_N`](../BesselLevelStructure.lean/02-map_splitGram_latticeMiddle-and-2-more.md#frag-ce80191e), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdEmbFin`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-81629e7b), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f) +10 more</sub>
+<sub>`frag:8787b5d4` · L741–763 · uses [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`exists_besselU_mul_toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/05-exists_besselU_mul_toBesselH.md#frag-8887ec03), [`isUnit_natCast_N`](../BesselLevelStructure.lean/02-map_splitGram_latticeMiddle-and-2-more.md#frag-ce80191e), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdEmbFin`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-81629e7b), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

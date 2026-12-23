@@ -38,6 +38,7 @@ content_hash: 0282b2e47672
 
 **Depends on:**
 - [`IsSchwartzBruhat`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`residueDatum`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/05-residueDatum.md#frag-a1b1eade) · `src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`
 - [`residueBlockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/11-residueBlockDatum.md#frag-6adfb468) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`isSchwartzBruhat_residueDatum`](../../../../Lib/General/Algebra/LevelModulus.lean/12-isSchwartzBruhat_residueDatum.md#frag-8b2c9c6a) · `src/Lib/General/Algebra/LevelModulus.lean`
@@ -63,7 +64,7 @@ lemma isSchwartzBruhat_residueDatum_residueBlockDatum :
     IsSchwartzBruhat O.places (residueDatum O.placeAt O.residueBlockDatum) :=
   isSchwartzBruhat_residueDatum O.residueBlockDatum O.apart.star_ne
 ```
-<sub>`frag:709b1a26` · L775–780 · uses [`IsSchwartzBruhat`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d), [`residueDatum`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/05-residueDatum.md#frag-a1b1eade), [`residueBlockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/11-residueBlockDatum.md#frag-6adfb468), [`isSchwartzBruhat_residueDatum`](../../../../Lib/General/Algebra/LevelModulus.lean/12-isSchwartzBruhat_residueDatum.md#frag-8b2c9c6a)</sub>
+<sub>`frag:709b1a26` · L775–780 · uses [`IsSchwartzBruhat`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`residueDatum`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/05-residueDatum.md#frag-a1b1eade), [`residueBlockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/11-residueBlockDatum.md#frag-6adfb468), [`isSchwartzBruhat_residueDatum`](../../../../Lib/General/Algebra/LevelModulus.lean/12-isSchwartzBruhat_residueDatum.md#frag-8b2c9c6a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

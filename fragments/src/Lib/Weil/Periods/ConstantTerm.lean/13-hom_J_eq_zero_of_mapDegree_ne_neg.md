@@ -39,6 +39,8 @@ content_hash: dec682742047
 **Depends on:**
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`stringReversal`, `mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`gradedGram`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-8797489a) · `src/Lib/Weil/Periods/Grading.lean`
 - [`J_inv_eq_gradedGram`](../Grading.lean/27-J_inv_eq_gradedGram.md#frag-61ed3d8d) · `src/Lib/Weil/Periods/Grading.lean`
@@ -66,7 +68,7 @@ only coordinates of opposite degrees. -/
 lemma hom_J_eq_zero_of_mapDegree_ne_neg (hd : ∀ b : ι', d (Y'.stringReversal b) = -d b)
     (a b : ι' × ι) (hab : Y.mapDegree d a ≠ -Y.mapDegree d b) : (V.hom V').J a b = 0 := by
 ```
-<sub>`frag:51ded185` · L323–327 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d)</sub>
+<sub>`frag:51ded185` · L323–327 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ TODO(agent): one line saying what this block is.
     rw [h_entry, Y.gradedGram_apply_eq_zero N⁻¹ h_source, mul_zero]
   · rw [h_entry, Y'.gradedGram_apply_eq_zero N h_target, zero_mul]
 ```
-<sub>`frag:ba6802d4` · L329–341 · uses [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`gradedGram`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-8797489a), [`J_inv_eq_gradedGram`](../Grading.lean/27-J_inv_eq_gradedGram.md#frag-61ed3d8d), [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`gradeOf_stringReversal`](../Grading.lean/26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-bed42484), [`gradedGram_apply_eq_zero`](12-gradedGram_apply_eq_zero.md#frag-f4e8dc5d)</sub>
+<sub>`frag:ba6802d4` · L329–341 · uses [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`gradedGram`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-8797489a), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`J_inv_eq_gradedGram`](../Grading.lean/27-J_inv_eq_gradedGram.md#frag-61ed3d8d), [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`gradeOf_stringReversal`](../Grading.lean/26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-bed42484) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

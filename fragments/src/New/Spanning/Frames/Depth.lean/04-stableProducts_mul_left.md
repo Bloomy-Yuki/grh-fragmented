@@ -37,7 +37,10 @@ content_hash: c7f8b24c61fc
 **Source:** [`src/New/Spanning/Frames/Depth.lean` L86–103](../../../../../../src/New/Spanning/Frames/Depth.lean#L86-L103) · **File overview:** [Depth.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`stableProducts`, `IsStable`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-749643e9) · `src/New/Spanning/Frames/Levels.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`partialUnitriangularGroup_mulVec_eStar`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/42-partialUnitriangularGroup_mulVec_eStar.md#frag-67f27ecc) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
@@ -59,7 +62,7 @@ are moved by an element ξ of R^(a+1) = `partialUnitriangularGroup (a + 1)`. -/
 lemma stableProducts_mul_left (hξ : ξ ∈ partialUnitriangularGroup (a + 1)) :
     F.stableProducts a (ξ * x) y = F.stableProducts a x y := by
 ```
-<sub>`frag:870e1fc2` · L86–89 · uses [`stableProducts`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-749643e9)</sub>
+<sub>`frag:870e1fc2` · L86–89 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`stableProducts`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-749643e9), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +95,7 @@ TODO(agent): one line saying what this block is.
   refine Subset.antisymm ?_ (h_subset hξ)
   simpa using h_subset (x := ξ * x) (inv_mem hξ)
 ```
-<sub>`frag:9bd4a42f` · L91–103 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`stableProducts`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-749643e9), [`IsStable`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-c2b10965), [`partialUnitriangularGroup_mulVec_eStar`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/42-partialUnitriangularGroup_mulVec_eStar.md#frag-67f27ecc)</sub>
+<sub>`frag:9bd4a42f` · L91–103 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`stableProducts`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-749643e9), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`IsStable`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-c2b10965), [`partialUnitriangularGroup_mulVec_eStar`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/42-partialUnitriangularGroup_mulVec_eStar.md#frag-67f27ecc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,9 +37,11 @@ content_hash: f673ff03ec9e
 
 **Depends on:**
 - [`Shape.r`, `Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsTube`](34-IsTube.md#frag-09399467)
+- [`Shape.Form.besselU0`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`homogeneousBall`](24-homogeneousBall.md#frag-82b14026)
 - [`isCompact_homogeneousBall`](31-isCompact_homogeneousBall.md#frag-2a2c9df2)
 - [`New.isCompact_U_norm_le`](../../Haar/TotalMass.lean/17-New.isCompact_U_norm_le-and-1-more.md#frag-157ab0d6) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
@@ -72,7 +74,7 @@ also meets every 𝖴⁰-orbit in `New.Shape.besselHaar₀`-measure at most thre
 theorem exists_tube {T : ℝ} (hT : 8 * 𝔰.r ≤ T) :
     ∃ (B : Set 𝔰.G₁) (Ω : Set (𝔰.middleGram (1 : ℂ)).besselU0), IsTube T B Ω := by
 ```
-<sub>`frag:df72fb06` · L959–966 · uses [`Shape.r`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`IsTube`](34-IsTube.md#frag-09399467)</sub>
+<sub>`frag:df72fb06` · L959–966 · uses [`Shape.r`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`IsTube`](34-IsTube.md#frag-09399467), [`Shape.Form.besselU0`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -132,7 +134,7 @@ end New.RealPlace
 
 end UnipotentMeasure
 ```
-<sub>`frag:f5ce0f9f` · L968–1007 · uses [`Shape.r`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`homogeneousBall`](24-homogeneousBall.md#frag-82b14026), [`isCompact_homogeneousBall`](31-isCompact_homogeneousBall.md#frag-2a2c9df2), [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`New.isCompact_U_norm_le`](../../Haar/TotalMass.lean/17-New.isCompact_U_norm_le-and-1-more.md#frag-157ab0d6), [`besselHaar₀_homogeneousBall_ne_zero`](28-besselHaar0_homogeneousBall_ne_zero.md#frag-c7f4848a) +5 more</sub>
+<sub>`frag:f5ce0f9f` · L968–1007 · uses [`Shape.r`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`homogeneousBall`](24-homogeneousBall.md#frag-82b14026), [`isCompact_homogeneousBall`](31-isCompact_homogeneousBall.md#frag-2a2c9df2), [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`New.isCompact_U_norm_le`](../../Haar/TotalMass.lean/17-New.isCompact_U_norm_le-and-1-more.md#frag-157ab0d6) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

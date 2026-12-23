@@ -46,7 +46,9 @@ content_hash: dd786abdc357
 - [`setLIntegral_comp_fst_le`](03-setLIntegral_comp_fst_le.md#frag-f5280ab9)
 - [`volume_coordinateBox`](../QuadricBlocks.lean/03-volume_coordinateBox.md#frag-9ac3cd06) · `src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`setLIntegral_orthonormalPart_le`](../../../../New/Spanning/Frames/QuadricVolumes.lean/07-setLIntegral_orthonormalPart_le.md#frag-73e6bcc6) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`groupMeasure_boxSet_le`](../../../../New/Spanning/Frames/StandardLevel.lean/33-groupMeasure_boxSet_le.md#frag-e5f48a67) · `src/New/Spanning/Frames/StandardLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-3353f3fe"></a>

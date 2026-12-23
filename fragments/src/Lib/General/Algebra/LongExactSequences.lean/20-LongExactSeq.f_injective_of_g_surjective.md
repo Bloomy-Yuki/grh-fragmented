@@ -40,7 +40,12 @@ content_hash: b31062570d96
 - [`LongExactSeq`](02-LongExactSeq.md#frag-d375fc5c)
 
 **Used by:**
+- [`TestCohomology.mayer_vietoris_injective_of_sub_surjective`](../../../Cohomology/Etale/ProperFunctors.lean/05-TestCohomology.mayer_vietoris_injective_of_sub_surjective.md#frag-154af160) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`cohomology_eq_zero_of_locallyZero`](../../../Cohomology/Etale/RelativeChains.lean/10-cohomology_eq_zero_of_locallyZero.md#frag-76d59e3b) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
+- [`isCohomEquiv_iff_subsingleton`](24-isCohomEquiv_iff_subsingleton.md#frag-2b3e0708)
+- [`isCohomEquiv_quotient_of_acyclic`](25-isCohomEquiv_quotient_of_acyclic.md#frag-0e870ede)
+- [`eq_of_tensorPush_eq`](../../../PadicComparison/Descent/AlmostDescent.lean/14-eq_of_tensorPush_eq.md#frag-c6fd2fa8) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`IsLine.of_acyclic`](../../../PadicComparison/ToricTower.lean/12-IsLine.of_acyclic.md#frag-77b9e596) · `src/Lib/PadicComparison/ToricTower.lean`
 <!-- /frag:links -->
 
 <a id="frag-40c5d14a"></a>

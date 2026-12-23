@@ -37,7 +37,10 @@ content_hash: 1fa1205a72c4
 
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`IsEigenform`](../Defs.lean/02-Weight-and-5-more.md#frag-7013507b) · `src/Lib/GaloisRep/Main/Defs.lean`
+- [`Space.forms`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`, `IsEigenform`](../Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
+- [`Isotypic`](16-localGroupAlgebra-and-2-more.md#frag-9964b080)
 - [`Isotypic.heckePolyAt`](18-Isotypic.heckeEigenvalues-and-2-more.md#frag-5fd70c1c)
 - [`Isotypic.mem_iff_eventually`, `hasHeckePolyAt_of_mem_eigenformsAt`](21-mem_eigenformsAt_iff-and-2-more.md#frag-8a8981b7)
 - [`New.isSplit_of_q_prime`](../../../General/NumberTheory/FrobeniusOrbits.lean/08-New.isSplit_of_q_prime.md#frag-0681a882) · `src/Lib/General/NumberTheory/FrobeniusOrbits.lean`
@@ -45,6 +48,7 @@ content_hash: 1fa1205a72c4
 **Used by:**
 - [`isParahoricCompatible_galRep`](../../LocalGlobal/IwahoriCompatibility.lean/16-isParahoricCompatible_galRep.md#frag-13f1df8c) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`Isotypic.exists_attached`](27-Isotypic.exists_attached.md#frag-1e9bef50)
+- [`IsLiftGenerator.exists_isMainSummandLike`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/24-IsLiftGenerator.exists_isMainSummandLike.md#frag-a43a1686) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`isRoot_hecke_chain`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/12-isRoot_hecke_chain.md#frag-6cd131bf) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
 - [`eventually_exists_hasRootChain`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/14-eventually_exists_hasRootChain.md#frag-2e171cf5) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
 <!-- /frag:links -->
@@ -66,7 +70,7 @@ lemma Isotypic.isEigenform [HasPrimitiveRoot5040 E] (hf : f ∈ x.val) (hf_ne : 
   exact ⟨by simpa using hf_ne, (mem_iff_eventually.mp hf).mono fun w hf_w hq_prime ↦
     ⟨isSplit_of_q_prime hq_prime, hasHeckePolyAt_of_mem_eigenformsAt hf_w _⟩⟩
 ```
-<sub>`frag:7b87905c` · L740–746 · uses [`HasPrimitiveRoot5040`](../../../Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsEigenform`](../Defs.lean/02-Weight-and-5-more.md#frag-7013507b), [`Isotypic.heckePolyAt`](18-Isotypic.heckeEigenvalues-and-2-more.md#frag-5fd70c1c), [`Isotypic.mem_iff_eventually`](21-mem_eigenformsAt_iff-and-2-more.md#frag-8a8981b7), [`New.isSplit_of_q_prime`](../../../General/NumberTheory/FrobeniusOrbits.lean/08-New.isSplit_of_q_prime.md#frag-0681a882), [`hasHeckePolyAt_of_mem_eigenformsAt`](21-mem_eigenformsAt_iff-and-2-more.md#frag-a046d74e)</sub>
+<sub>`frag:7b87905c` · L740–746 · uses [`HasPrimitiveRoot5040`](../../../Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Space.forms`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`Isotypic`](16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`IsEigenform`](../Defs.lean/02-Weight-and-5-more.md#frag-7013507b), [`Isotypic.heckePolyAt`](18-Isotypic.heckeEigenvalues-and-2-more.md#frag-5fd70c1c), [`Isotypic.mem_iff_eventually`](21-mem_eigenformsAt_iff-and-2-more.md#frag-8a8981b7) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

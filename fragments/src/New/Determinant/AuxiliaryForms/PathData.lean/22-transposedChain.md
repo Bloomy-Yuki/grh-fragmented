@@ -37,7 +37,10 @@ content_hash: c9865f0937da
 
 **Depends on:**
 - [`GridForm`](10-gridKernel-and-2-more.md#frag-0677beb8)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`pointTransposedLift`](21-pointTransposedLift.md#frag-6a81d46d)
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
 - [`formRep_transposedChain_eq_self`](../FirstPath.lean/04-formRep_transposedChain_eq_self.md#frag-cf0e65f0) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
@@ -78,7 +81,7 @@ def transposedChain (z : Bool) (b : ℕ) : D.GridForm z 0 D.m →ₗ[ℂ] D.Grid
   else
     0
 ```
-<sub>`frag:3664d12a` · L353–363 · uses [`GridForm`](10-gridKernel-and-2-more.md#frag-0677beb8), [`pointTransposedLift`](21-pointTransposedLift.md#frag-6a81d46d)</sub>
+<sub>`frag:3664d12a` · L353–363 · uses [`GridForm`](10-gridKernel-and-2-more.md#frag-0677beb8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`pointTransposedLift`](21-pointTransposedLift.md#frag-6a81d46d), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

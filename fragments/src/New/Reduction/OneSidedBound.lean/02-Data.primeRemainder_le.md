@@ -52,7 +52,8 @@ $$R_{q_0}(x)\le \frac{\varphi(q_0)\log^6 b}{m}+|R_{q_0}(x_1)|+\log b\,|R_1(x_1)|
 - [`star_inequality`](../MainInequality.lean/02-star_inequality.md#frag-781cdc54) · `src/New/Reduction/MainInequality.lean`
 - [`totalRemainder_eq`](../PrimeSums.lean/12-totalRemainder_eq.md#frag-5ef862a9) · `src/New/Reduction/PrimeSums.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`eventually_primeRemainder_natCast_le`](05-eventually_primeRemainder_natCast_le.md#frag-2c8b5b09)
 <!-- /frag:links -->
 
 <a id="frag-9b986023"></a>

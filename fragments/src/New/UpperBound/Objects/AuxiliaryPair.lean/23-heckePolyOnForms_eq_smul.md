@@ -38,6 +38,7 @@ content_hash: ff746a61b00f
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`DescentPair`](09-DescentPair.md#frag-37e6e5a8)
 - [`FormV`](16-levelChar-and-1-more.md#frag-54a8c574)
 - [`HasHeckePolynomial`, `heckePolyOp`](../../../../Lib/Weil/Unramified/SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-3faf007e) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`rightRegular`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-25912e41) · `src/Lib/Adelic/Hecke/Basic.lean`
@@ -80,7 +81,7 @@ lemma heckePolyOnForms_eq_smul {w : FinPlace E} (hw : star w ≠ w)
     map_heckePolyOp (Submodule.subtype _) X fun _ _ ↦ rfl
   exact Subtype.ext (Subtype.ext (h_incl.trans (h_eigen X)))
 ```
-<sub>`frag:502d4003` · L429–443 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FormV`](16-levelChar-and-1-more.md#frag-54a8c574), [`HasHeckePolynomial`](../../../../Lib/Weil/Unramified/SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-3faf007e), [`rightRegular`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-25912e41), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`columnCount`](12-columnCount-and-1-more.md#frag-b1f04adc) +5 more</sub>
+<sub>`frag:502d4003` · L429–443 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`FormV`](16-levelChar-and-1-more.md#frag-54a8c574), [`HasHeckePolynomial`](../../../../Lib/Weil/Unramified/SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-3faf007e), [`rightRegular`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-25912e41), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

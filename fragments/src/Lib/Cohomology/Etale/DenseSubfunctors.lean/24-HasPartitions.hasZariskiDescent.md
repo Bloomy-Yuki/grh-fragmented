@@ -38,6 +38,7 @@ content_hash: e813bc8a2fc2
 
 **Depends on:**
 - [`HasPartitions`](../Basic.lean/06-HasPartitions.md#frag-387b19aa) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsComparableRing`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-bee6ca99) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HasZariskiDescent`](../Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-33a9aa63) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -47,11 +48,13 @@ content_hash: e813bc8a2fc2
 - [`exists_dvd_idempotent_of_notMem`](18-exists_dvd_idempotent_of_notMem.md#frag-f8e55f16)
 - [`HasPartitions.isCohomDense_partition`](23-HasPartitions.isCohomDense_partition.md#frag-40e0bfd6)
 - [`isCohomEquiv`](05-isCohomEquiv.md#frag-5c54ce0d)
+- [`trans`](07-trans.md#frag-c324c0c6)
 - [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HasPartitions.eq_zero_of_zero_ring`](21-HasPartitions.eq_zero_of_zero_ring.md#frag-0e6e9bfc)
 
 **Used by:**
 - [`Theory.locallyConstant`](../../TorsionTheories.lean/31-Theory.locallyConstant.md#frag-2195e6c8) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](../../../PadicComparison/CrystallineFrobenius.lean/18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md#frag-923c4a1d) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`hasZariskiDescent_genericOver`](../../../PadicComparison/HodgeTate/GenericFibre.lean/27-hasZariskiDescent_genericOver.md#frag-a18c2313) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 <!-- /frag:links -->
 
@@ -77,7 +80,7 @@ lemma HasPartitions.hasZariskiDescent (hF : HasPartitions ι F) {κ : C ⥤ Comm
     (h_compare : ∀ A : C, IsComparableRing (η A)) :
     HasZariskiDescent κ F := by
 ```
-<sub>`frag:4c519938` · L504–515 · uses [`HasPartitions`](../Basic.lean/06-HasPartitions.md#frag-387b19aa), [`IsComparableRing`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-bee6ca99), [`HasZariskiDescent`](../Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-33a9aa63)</sub>
+<sub>`frag:4c519938` · L504–515 · uses [`HasPartitions`](../Basic.lean/06-HasPartitions.md#frag-387b19aa), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`IsComparableRing`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-bee6ca99), [`HasZariskiDescent`](../Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-33a9aa63)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -134,7 +137,7 @@ TODO(agent): one line saying what this block is.
 
 end Partitions
 ```
-<sub>`frag:02719c0d` · L517–553 · uses [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`pointMap`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`elemKillingMaps`](19-elemKillingMaps.md#frag-d4c8f2d1), [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`of_top_le`](06-preimage-and-1-more.md#frag-caf7a797), [`exists_dvd_idempotent_of_notMem`](18-exists_dvd_idempotent_of_notMem.md#frag-f8e55f16), [`HasPartitions.isCohomDense_partition`](23-HasPartitions.isCohomDense_partition.md#frag-40e0bfd6), [`isCohomEquiv`](05-isCohomEquiv.md#frag-5c54ce0d) +2 more</sub>
+<sub>`frag:02719c0d` · L517–553 · uses [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`pointMap`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`elemKillingMaps`](19-elemKillingMaps.md#frag-d4c8f2d1), [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`of_top_le`](06-preimage-and-1-more.md#frag-caf7a797), [`exists_dvd_idempotent_of_notMem`](18-exists_dvd_idempotent_of_notMem.md#frag-f8e55f16), [`HasPartitions.isCohomDense_partition`](23-HasPartitions.isCohomDense_partition.md#frag-40e0bfd6) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

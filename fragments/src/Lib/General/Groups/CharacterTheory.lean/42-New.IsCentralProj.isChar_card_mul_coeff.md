@@ -40,10 +40,13 @@ content_hash: dd98260e18f1
 - [`IsChar`, `IsClassFunction`, `classInner`, `finMean`](02-finMean-and-5-more.md#frag-630a779a)
 - [`IsCentralProj.isClassFunction`, `IsCentralProj.isIdempotentElem`](21-IsCentralProj.isIdempotentElem-and-1-more.md#frag-1cff48db)
 - [`isChar_of_mem_virtualChars`](09-isChar_zero-and-6-more.md#frag-2d85b9df)
+- [`IsClassFunction.mem_virtualChars`](37-IsClassFunction.mem_virtualChars.md#frag-c222a31d)
 - [`asAlgebraHom_eq_sum`](19-IsClassFunction.commute-and-1-more.md#frag-498893a3)
 
 **Used by:**
 - [`New.IsCentralProj.exists_character_eq_and_finrank_le_card`](43-New.IsCentralProj.exists_character_eq_and_finrank_le_card.md#frag-662e01bd)
+- [`self_adjoint`](45-self_adjoint.md#frag-d98855dc)
+- [`chosenGroupOrder_nsmul_typeProjection_mem_ellIntegralForms`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/07-chosenGroupOrder_nsmul_typeProjection_mem_ellIntegralForms.md#frag-ed98481f) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 - [`sum_norm_sq_coeff_of_isCentralProj`](../../../../New/Spanning/Unfolding/Moments.lean/26-sum_norm_sq_coeff_of_isCentralProj.md#frag-5b52ee0a) · `src/New/Spanning/Unfolding/Moments.lean`
 <!-- /frag:links -->
 
@@ -127,7 +130,7 @@ TODO(agent): one line saying what this block is.
   use Module.finrank ℂ (range (asAlgebraHom ρ.ρ e))
   rw [h_trace, (h.isIdempotentElem.map _).isProj_range.trace, eq_natCast]
 ```
-<sub>`frag:8c827c19` · L824–839 · uses [`IsClassFunction`](02-finMean-and-5-more.md#frag-1bd884ed), [`IsCentralProj.isClassFunction`](21-IsCentralProj.isIdempotentElem-and-1-more.md#frag-1cff48db), [`IsChar`](02-finMean-and-5-more.md#frag-630a779a), [`classInner`](02-finMean-and-5-more.md#frag-87677f1e), [`isChar_of_mem_virtualChars`](09-isChar_zero-and-6-more.md#frag-2d85b9df), [`finMean`](02-finMean-and-5-more.md#frag-a5112aef), [`asAlgebraHom_eq_sum`](19-IsClassFunction.commute-and-1-more.md#frag-498893a3), [`IsCentralProj.isIdempotentElem`](21-IsCentralProj.isIdempotentElem-and-1-more.md#frag-aebdbfe6)</sub>
+<sub>`frag:8c827c19` · L824–839 · uses [`IsClassFunction`](02-finMean-and-5-more.md#frag-1bd884ed), [`IsCentralProj.isClassFunction`](21-IsCentralProj.isIdempotentElem-and-1-more.md#frag-1cff48db), [`IsChar`](02-finMean-and-5-more.md#frag-630a779a), [`classInner`](02-finMean-and-5-more.md#frag-87677f1e), [`isChar_of_mem_virtualChars`](09-isChar_zero-and-6-more.md#frag-2d85b9df), [`IsClassFunction.mem_virtualChars`](37-IsClassFunction.mem_virtualChars.md#frag-c222a31d), [`finMean`](02-finMean-and-5-more.md#frag-a5112aef), [`asAlgebraHom_eq_sum`](19-IsClassFunction.commute-and-1-more.md#frag-498893a3) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

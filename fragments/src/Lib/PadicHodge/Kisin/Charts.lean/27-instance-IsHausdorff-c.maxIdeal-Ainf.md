@@ -37,7 +37,10 @@ content_hash: a2db776d3aab
 
 **Depends on:**
 - [`maxIdeal`](11-FixesLambda-and-4-more.md#frag-150cb204)
+- [`Chart`](05-Chart.md#frag-d6ef49e9)
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Ainf.isAdicComplete_span_pair`](../../PeriodRings/Ainf.lean/65-Ainf.isAdicComplete_span_pair.md#frag-b70de152) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Ainf.prime_p`](../../PeriodRings/Ainf.lean/58-tau_dvd_of_theta_frobEnd-and-1-more.md#frag-bbbbe592) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`maxIdeal_pow_smul_top_eq_restrictScalars`](25-maxIdeal_pow_smul_top_eq_restrictScalars.md#frag-082317c3)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -61,7 +64,7 @@ instance : IsHausdorff c.maxIdeal Ainf where
     refine h_haus_Ainf.haus' x fun n ↦ ?_
     simpa [SModEq.zero, c.maxIdeal_pow_smul_top_eq_restrictScalars] using hx n
 ```
-<sub>`frag:56076920` · L466–473 · uses [`maxIdeal`](11-FixesLambda-and-4-more.md#frag-150cb204), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`maxIdeal_pow_smul_top_eq_restrictScalars`](25-maxIdeal_pow_smul_top_eq_restrictScalars.md#frag-082317c3)</sub>
+<sub>`frag:56076920` · L466–473 · uses [`maxIdeal`](11-FixesLambda-and-4-more.md#frag-150cb204), [`Chart`](05-Chart.md#frag-d6ef49e9), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Ainf.isAdicComplete_span_pair`](../../PeriodRings/Ainf.lean/65-Ainf.isAdicComplete_span_pair.md#frag-b70de152), [`Ainf.prime_p`](../../PeriodRings/Ainf.lean/58-tau_dvd_of_theta_frobEnd-and-1-more.md#frag-bbbbe592), [`maxIdeal_pow_smul_top_eq_restrictScalars`](25-maxIdeal_pow_smul_top_eq_restrictScalars.md#frag-082317c3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

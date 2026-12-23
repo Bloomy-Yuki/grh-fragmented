@@ -37,9 +37,11 @@ content_hash: 064c2ab043c5
 
 **Depends on:**
 - [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0)
+- [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsLinearSystem`](12-IsLinearSystem.md#frag-2dbe73af)
 - [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsHomogeneousCoords.landsIn_iff_isUnit`, `IsHomogeneousCoords.transition_eq_mul_inverse`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-ad34876a)
+- [`LandsIn.comp`](../LineBundles.lean/03-landsIn_inf-and-3-more.md#frag-3c53741b) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -60,7 +62,7 @@ lemma map (hv : L.IsHomogeneousCoords t v) {R : CommRingCat} (hL : L.IsLinearSys
     (hi : IsUnit (v i)) (φ : A ⟶ R) :
     L.IsHomogeneousCoords (Spec.map (R := A) (S := R) φ ≫ t) (φ ∘ v) := by
 ```
-<sub>`frag:05546405` · L328–333 · uses [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0), [`IsLinearSystem`](12-IsLinearSystem.md#frag-2dbe73af)</sub>
+<sub>`frag:05546405` · L328–333 · uses [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsLinearSystem`](12-IsLinearSystem.md#frag-2dbe73af)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +90,7 @@ TODO(agent): one line saying what this block is.
   rw [h_eq]
   exact (hL.isHomogeneousCoords_transition (h_chart.comp _)).smul (hi.map φ.hom)
 ```
-<sub>`frag:eaffdab3` · L335–342 · uses [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`IsHomogeneousCoords.landsIn_iff_isUnit`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-ad34876a), [`IsHomogeneousCoords.transition_eq_mul_inverse`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-8cccb936)</sub>
+<sub>`frag:eaffdab3` · L335–342 · uses [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsHomogeneousCoords.landsIn_iff_isUnit`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-ad34876a), [`IsHomogeneousCoords.transition_eq_mul_inverse`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-8cccb936), [`LandsIn.comp`](../LineBundles.lean/03-landsIn_inf-and-3-more.md#frag-3c53741b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

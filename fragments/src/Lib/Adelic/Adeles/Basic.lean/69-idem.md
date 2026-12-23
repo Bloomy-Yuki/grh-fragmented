@@ -36,7 +36,7 @@ content_hash: 548f7e951691
 **Source:** [`src/Lib/Adelic/Adeles/Basic.lean` L1021–1025](../../../../../../src/Lib/Adelic/Adeles/Basic.lean#L1021-L1025) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9)
+- [`𝔸f`, `FinPlace`](03-instance-priority-and-9-more.md#frag-920b21c9)
 
 **Used by:**
 - [`idem_apply`, `idem_mem_Ô`](70-reduceAt_algebraMap-and-2-more.md#frag-b80ed443)
@@ -253,7 +253,7 @@ open scoped Classical in
 /-- The finite adele with component 1 at the places in S and 0 at the other places. -/
 noncomputable def idem : 𝔸f E := ⟨fun w ↦ if w ∈ S then 1 else 0, by simp [ite_mem]⟩
 ```
-<sub>`frag:2ebffc9e` · L1021–1025 · uses [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
+<sub>`frag:2ebffc9e` · L1021–1025 · uses [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

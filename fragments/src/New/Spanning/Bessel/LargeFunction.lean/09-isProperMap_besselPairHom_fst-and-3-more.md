@@ -41,11 +41,13 @@ content_hash: c4f992f3c820
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.besselGraph`](../Average.lean/03-Shape.besselGraph.md#frag-60b751c4) · `src/New/Spanning/Bessel/Average.lean`
 - [`besselPairHom`](08-besselPairHom.md#frag-c737290b)
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`DiscreteSeries.frameEquiv`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-cc231da6) · `src/Lib/Weil/Periods/Grading.lean`
 - [`subOnePair`](../../../Appendix/DiscreteSeries/SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`New.DiscreteSeries.UnitarySignFrame`](02-New.DiscreteSeries.UnitarySignFrame.md#frag-c2fba7de)
 - [`conj`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
@@ -72,7 +74,7 @@ lemma isProperMap_besselPairHom_fst (x : 𝔰.G₁) :
   exact ((Homeomorph.smul (x⁻¹ : ConjAct 𝔰.G₁)).trans frameEquiv.toHomeomorph).isProperMap.comp
     (isProperMap_fst_of_compactSpace.restrict inferInstance)
 ```
-<sub>`frag:6ceed0b0` · L195–200 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.besselGraph`](../Average.lean/03-Shape.besselGraph.md#frag-60b751c4), [`besselPairHom`](08-besselPairHom.md#frag-c737290b), [`DiscreteSeries.frameEquiv`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-cc231da6)</sub>
+<sub>`frag:6ceed0b0` · L195–200 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.besselGraph`](../Average.lean/03-Shape.besselGraph.md#frag-60b751c4), [`besselPairHom`](08-besselPairHom.md#frag-c737290b), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`DiscreteSeries.frameEquiv`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-cc231da6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ lemma subOnePair_besselPairHom_fst (s : 𝔰.besselGraph) (x : 𝔰.G₁) :
         (x.val * p.matrix).val := by
   simp [besselPairHom, frameEquiv, U.conj, mul_sub, sub_mul, mul_assoc]
 ```
-<sub>`frag:e20bc129` · L203–209 · uses [`Shape.besselGraph`](../Average.lean/03-Shape.besselGraph.md#frag-60b751c4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`subOnePair`](../../../Appendix/DiscreteSeries/SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535), [`besselPairHom`](08-besselPairHom.md#frag-c737290b), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`DiscreteSeries.frameEquiv`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-cc231da6), [`conj`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72)</sub>
+<sub>`frag:e20bc129` · L203–209 · uses [`Shape.besselGraph`](../Average.lean/03-Shape.besselGraph.md#frag-60b751c4), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`subOnePair`](../../../Appendix/DiscreteSeries/SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535), [`besselPairHom`](08-besselPairHom.md#frag-c737290b), [`New.DiscreteSeries.UnitarySignFrame`](02-New.DiscreteSeries.UnitarySignFrame.md#frag-c2fba7de), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`DiscreteSeries.frameEquiv`](../../../../Lib/Weil/Periods/Grading.lean/48-DiscreteSeries.SignFrame-and-2-more.md#frag-cc231da6) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +125,7 @@ lemma besselPairHom_snd_val (s : 𝔰.besselGraph) (x : 𝔰.G₁) :
     ((besselPairHom (ε := ε) x s).snd : Matrix 𝔰.κ 𝔰.κ ℂ) = (s.val.snd : Matrix 𝔰.κ 𝔰.κ ℂ) := by
   simp [besselPairHom]
 ```
-<sub>`frag:a087b1a7` · L212–215 · uses [`Shape.besselGraph`](../Average.lean/03-Shape.besselGraph.md#frag-60b751c4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselPairHom`](08-besselPairHom.md#frag-c737290b)</sub>
+<sub>`frag:a087b1a7` · L212–215 · uses [`Shape.besselGraph`](../Average.lean/03-Shape.besselGraph.md#frag-60b751c4), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselPairHom`](08-besselPairHom.md#frag-c737290b), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -147,7 +149,7 @@ lemma subOnePair_besselPairHom_snd (s : 𝔰.besselGraph) (x : 𝔰.G₁) :
     (subOnePair (besselPairHom (ε := ε) x) s).snd = (s.val.snd : Matrix 𝔰.κ 𝔰.κ ℂ) - 1 := by
   simp [besselPairHom_snd_val]
 ```
-<sub>`frag:3b08c63d` · L218–221 · uses [`Shape.besselGraph`](../Average.lean/03-Shape.besselGraph.md#frag-60b751c4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`subOnePair`](../../../Appendix/DiscreteSeries/SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535), [`besselPairHom`](08-besselPairHom.md#frag-c737290b), [`besselPairHom_snd_val`](#frag-a087b1a7)</sub>
+<sub>`frag:3b08c63d` · L218–221 · uses [`Shape.besselGraph`](../Average.lean/03-Shape.besselGraph.md#frag-60b751c4), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`subOnePair`](../../../Appendix/DiscreteSeries/SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535), [`besselPairHom`](08-besselPairHom.md#frag-c737290b), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`besselPairHom_snd_val`](#frag-a087b1a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,7 @@ content_hash: 9d65d2216fc7
 
 **Depends on:**
 - [`Shape.besselGraph`](03-Shape.besselGraph.md#frag-60b751c4)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`_root_.New.Shape.besselHaar`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`Shape.besselGraphChart`](06-Shape.besselGraphChart.md#frag-d2ebbc08)
 
@@ -81,7 +82,7 @@ TODO(agent): one line saying what this block is.
 def Shape.besselGraphMeasure : Measure 𝔰.besselGraph :=
   (𝔰.besselHaar.prod volume).map 𝔰.besselGraphChart
 ```
-<sub>`frag:dd773935` · L84–86 · uses [`Shape.besselGraph`](03-Shape.besselGraph.md#frag-60b751c4), [`_root_.New.Shape.besselHaar`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768), [`Shape.besselGraphChart`](06-Shape.besselGraphChart.md#frag-d2ebbc08)</sub>
+<sub>`frag:dd773935` · L84–86 · uses [`Shape.besselGraph`](03-Shape.besselGraph.md#frag-60b751c4), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`_root_.New.Shape.besselHaar`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768), [`Shape.besselGraphChart`](06-Shape.besselGraphChart.md#frag-d2ebbc08)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +104,7 @@ TODO(agent): one line saying what this block is.
 instance : 𝔰.besselGraphMeasure.IsOpenPosMeasure :=
   𝔰.besselGraphChart.continuous.isOpenPosMeasure_map 𝔰.besselGraphChart.surjective
 ```
-<sub>`frag:9568d000` · L89–90 · uses [`Shape.besselGraphMeasure`](#frag-dd773935), [`Shape.besselGraphChart`](06-Shape.besselGraphChart.md#frag-d2ebbc08)</sub>
+<sub>`frag:9568d000` · L89–90 · uses [`Shape.besselGraphMeasure`](#frag-dd773935), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.besselGraphChart`](06-Shape.besselGraphChart.md#frag-d2ebbc08)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +128,7 @@ instance Shape.besselGraphMeasure_finiteOnCompacts :
     IsFiniteMeasureOnCompacts 𝔰.besselGraphMeasure :=
   Measure.IsFiniteMeasureOnCompacts.map _ 𝔰.besselGraphChart
 ```
-<sub>`frag:ed2643f9` · L93–96 · uses [`Shape.besselGraphMeasure`](#frag-dd773935), [`Shape.besselGraphChart`](06-Shape.besselGraphChart.md#frag-d2ebbc08)</sub>
+<sub>`frag:ed2643f9` · L93–96 · uses [`Shape.besselGraphMeasure`](#frag-dd773935), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.besselGraphChart`](06-Shape.besselGraphChart.md#frag-d2ebbc08)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

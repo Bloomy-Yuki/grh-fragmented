@@ -37,10 +37,11 @@ content_hash: 7aa5a4bda526
 **Source:** [`src/Lib/ClassField/HeckeCharacter/TameModulus.lean` L291–300](../../../../../../src/Lib/ClassField/HeckeCharacter/TameModulus.lean#L291-L300) · **File overview:** [TameModulus.lean](README.md)
 
 **Depends on:**
+- [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`principalLevel`](../../../Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`Modulus.levelOfSubgroup`](14-Modulus.levelOfSubgroup.md#frag-692a6cb3)
+- [`ResidueRing`, `reduction`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`reduction`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-39eeed39) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Modulus.reductionGL`](../../../Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`map_eq_one_of_mem_principalLevel`](../../../Adelic/Unitary/CongruenceLevels.lean/09-mem_principalLevel-and-1-more.md#frag-04ee79bf) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
@@ -71,7 +72,7 @@ lemma Modulus.principalLevel_le_levelOfSubgroup (ha : a ∈ 𝔪.ideal) :
   have h_one : 𝔪.reductionGL ⟨k, hk_int⟩ = 1 := map_eq_one_of_mem_principalLevel hk h_red
   exact ⟨⟨k, hk_int⟩, H.ker_le_comap _ h_one, rfl⟩
 ```
-<sub>`frag:dd2d0da0` · L291–300 · uses [`principalLevel`](../../../Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`Modulus.levelOfSubgroup`](14-Modulus.levelOfSubgroup.md#frag-692a6cb3), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`reduction`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-39eeed39), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`Modulus.reductionGL`](../../../Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64), [`map_eq_one_of_mem_principalLevel`](../../../Adelic/Unitary/CongruenceLevels.lean/09-mem_principalLevel-and-1-more.md#frag-04ee79bf)</sub>
+<sub>`frag:dd2d0da0` · L291–300 · uses [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`principalLevel`](../../../Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`Modulus.levelOfSubgroup`](14-Modulus.levelOfSubgroup.md#frag-692a6cb3), [`ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`reduction`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-39eeed39), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`Modulus.reductionGL`](../../../Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

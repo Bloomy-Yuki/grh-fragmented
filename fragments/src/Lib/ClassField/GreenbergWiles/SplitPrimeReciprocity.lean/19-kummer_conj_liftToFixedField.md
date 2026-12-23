@@ -37,6 +37,7 @@ content_hash: a3dcee2ef72e
 
 **Depends on:**
 - [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`IsKummerMap`, `liftToFixedField`](18-IsKummerMap-and-1-more.md#frag-92e70c2d)
@@ -44,6 +45,8 @@ content_hash: a3dcee2ef72e
 - [`DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`SplitPlaces.decompGroup_le`](../SelmerLevels.lean/18-SplitPlaces.decompGroup_le.md#frag-097277a6) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`H0`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2734ad78) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`IsTameGeneratorFor.kummer_apply_conj`](16-IsTameGeneratorFor.kummer_apply_conj.md#frag-788ac44a)
 
 **Used by:**
 - [`IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_zero`](26-IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_z.md#frag-4fe32d2a)
@@ -79,7 +82,7 @@ private lemma kummer_conj_liftToFixedField {γ : ι → G}
   exact (hγ θ.fst).kummer_apply_conj hκ (s.isPlaceOver _) _ ((liftToFixedField s).isPlaceOver θ) hm
     (s.decompGroup_le ((s.isPlaceOver _).smul _)) _ x
 ```
-<sub>`frag:4856c566` · L492–510 · uses [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`IsKummerMap`](18-IsKummerMap-and-1-more.md#frag-92e70c2d), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846) +2 more</sub>
+<sub>`frag:4856c566` · L492–510 · uses [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e), [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`IsKummerMap`](18-IsKummerMap-and-1-more.md#frag-92e70c2d), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

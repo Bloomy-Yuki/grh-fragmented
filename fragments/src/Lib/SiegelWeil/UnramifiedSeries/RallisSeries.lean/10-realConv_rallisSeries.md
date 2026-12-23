@@ -39,7 +39,7 @@ content_hash: 536dc6247aa8
 - [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb) · `src/Lib/General/Measure/IdempotentKernel.lean`
-- [`GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G`, `GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`realConv`](../../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`rallisSeries`](../VacuumCoefficients.lean/10-rallisSeries.md#frag-b169a956) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
@@ -68,7 +68,7 @@ lemma realConv_rallisSeries (h_rank : 2 * card n < card m) (b : AutChar E)
     (A : Set (FinPlace E)) (hy : IsBoundedMeasurable y) {κ : GInf E s → ℂ} (hκ : Integrable κ) :
     realConv κ (rallisSeries (card m) b A y) = rallisSeries (card m) b A (realConv κ y) := by
 ```
-<sub>`frag:6f1c6ca1` · L289–293 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb), [`GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`realConv`](../../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`rallisSeries`](../VacuumCoefficients.lean/10-rallisSeries.md#frag-b169a956)</sub>
+<sub>`frag:6f1c6ca1` · L289–293 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`realConv`](../../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`rallisSeries`](../VacuumCoefficients.lean/10-rallisSeries.md#frag-b169a956)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +96,7 @@ TODO(agent): one line saying what this block is.
     (hasSum_integral_mul_rallisSeries h_rank b A hy hκ (by fun_prop)).tsum_eq
   simpa only [rallisSeries, realConv, h_comm] using h_sum.symm
 ```
-<sub>`frag:1ef7b7a5` · L295–302 · uses [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`vacuumCoeff`](../VacuumCoefficients.lean/03-vacuumCoeff-and-1-more.md#frag-063b1d90), [`cosetRep`](../VacuumCoefficients.lean/03-vacuumCoeff-and-1-more.md#frag-84c491a4), [`rallisSeries`](../VacuumCoefficients.lean/10-rallisSeries.md#frag-b169a956), [`hasSum_integral_mul_rallisSeries`](09-hasSum_integral_mul_rallisSeries.md#frag-4775eeee) +1 more</sub>
+<sub>`frag:1ef7b7a5` · L295–302 · uses [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`vacuumCoeff`](../VacuumCoefficients.lean/03-vacuumCoeff-and-1-more.md#frag-063b1d90), [`cosetRep`](../VacuumCoefficients.lean/03-vacuumCoeff-and-1-more.md#frag-84c491a4), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`rallisSeries`](../VacuumCoefficients.lean/10-rallisSeries.md#frag-b169a956) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

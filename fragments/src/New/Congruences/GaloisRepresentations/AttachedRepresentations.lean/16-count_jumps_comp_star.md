@@ -38,6 +38,8 @@ content_hash: 9d70bc87e7bc
 **Depends on:**
 - [`Weight`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`jumps`](../../../../Lib/GaloisRep/Main/Defs.lean/03-jumps.md#frag-8d232b8e) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`Φ_mk_eq_or_star_eq`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/14-_mk_eq_or_star_eq.md#frag-f2d61d3c) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 
@@ -65,7 +67,7 @@ lemma count_jumps_comp_star (κ : Weight D.E) (k : ℕ) (σ : D.E →+* ℂ) (u 
   congr! 2
   grind [Φ_mk_eq_or_star_eq, mk_conjugate_eq, Multiset.mem_range]
 ```
-<sub>`frag:46e5b04f` · L473–482 · uses [`Weight`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`jumps`](../../../../Lib/GaloisRep/Main/Defs.lean/03-jumps.md#frag-8d232b8e), [`Φ_mk_eq_or_star_eq`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/14-_mk_eq_or_star_eq.md#frag-f2d61d3c)</sub>
+<sub>`frag:46e5b04f` · L473–482 · uses [`Weight`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`jumps`](../../../../Lib/GaloisRep/Main/Defs.lean/03-jumps.md#frag-8d232b8e), [`Φ_mk_eq_or_star_eq`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/14-_mk_eq_or_star_eq.md#frag-f2d61d3c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

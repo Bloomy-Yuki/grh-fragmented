@@ -39,8 +39,8 @@ content_hash: 7763fd325728
 **Depends on:**
 - [`principalIdele`, `idelesUnitOff`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`idelesPowAt`](03-idelesPowAt.md#frag-1d3f56b6)
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`artinMap`](../../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_idele_classGroup_hom`](../../Places/Ideles.lean/12-exists_idele_classGroup_hom.md#frag-9c50f318) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`idelesUnitOff_mono`](../../Places/Ideles.lean/03-locIdele_apply_self-and-9-more.md#frag-bfb1ec53) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`artinMap_surjective`](../NormTheorems.lean/03-artinMap_surjective.md#frag-7bffa3f0) · `src/Lib/ClassField/Global/NormTheorems.lean`
@@ -66,7 +66,7 @@ private lemma index_map_artinMap_dvd_classNumber_mul_index (m : ℕ) :
     ((principalIdele.range ⊔ idelesPowAt S m ⊓ idelesUnitOff S).map (artinMap Γ)).index ∣
       classNumber K * (idelesPowAt S m).index := by
 ```
-<sub>`frag:d36b6af7` · L981–987 · uses [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`idelesPowAt`](03-idelesPowAt.md#frag-1d3f56b6), [`idelesUnitOff`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1), [`artinMap`](../../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21)</sub>
+<sub>`frag:d36b6af7` · L981–987 · uses [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`idelesPowAt`](03-idelesPowAt.md#frag-1d3f56b6), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`idelesUnitOff`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1), [`artinMap`](../../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +107,7 @@ TODO(agent): one line saying what this block is.
     _ ∣ classNumber K * N.index :=
       mul_dvd_mul h_class (h_rel.trans (relIndex_dvd_index_of_normal N _))
 ```
-<sub>`frag:e82bb0ee` · L989–1009 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idelesPowAt`](03-idelesPowAt.md#frag-1d3f56b6), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`idelesUnitOff`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1), [`exists_idele_classGroup_hom`](../../Places/Ideles.lean/12-exists_idele_classGroup_hom.md#frag-9c50f318), [`idelesUnitOff_mono`](../../Places/Ideles.lean/03-locIdele_apply_self-and-9-more.md#frag-bfb1ec53), [`artinMap`](../../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21), [`artinMap_surjective`](../NormTheorems.lean/03-artinMap_surjective.md#frag-7bffa3f0)</sub>
+<sub>`frag:e82bb0ee` · L989–1009 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idelesPowAt`](03-idelesPowAt.md#frag-1d3f56b6), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`idelesUnitOff`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1), [`exists_idele_classGroup_hom`](../../Places/Ideles.lean/12-exists_idele_classGroup_hom.md#frag-9c50f318), [`idelesUnitOff_mono`](../../Places/Ideles.lean/03-locIdele_apply_self-and-9-more.md#frag-bfb1ec53), [`artinMap`](../../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

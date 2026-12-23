@@ -43,6 +43,7 @@ content_hash: 76c247e037d7
 - [`powerPacking`](12-powerPacking.md#frag-95e7f266)
 - [`FrobeniusCycle.exists_eq_add_of_coeff_polyAction_powerPacking`](16-FrobeniusCycle.exists_eq_add_of_coeff_polyAction_powerPackin.md#frag-03370767)
 - [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0) · `src/Lib/GLn/SchurModule/Basic.lean`
+- [`Monomials.degree_eq`](../../../../Lib/GLn/SchurModule/Basic.lean/20-linSubst_eq_bind1-and-6-more.md#frag-2c9e0a25) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
 - [`FrobeniusCycle.div_mem_defectCone_inter_degreeSlab`](25-FrobeniusCycle.div_mem_defectCone_inter_degreeSlab.md#frag-5fe14626)
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
   rw [h_sum, Set.mem_Icc]
   constructor <;> linarith
 ```
-<sub>`frag:94db10fc` · L364–371 · uses [`FrobeniusCycle.exists_eq_add_of_coeff_polyAction_powerPacking`](16-FrobeniusCycle.exists_eq_add_of_coeff_polyAction_powerPackin.md#frag-03370767), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0)</sub>
+<sub>`frag:94db10fc` · L364–371 · uses [`FrobeniusCycle.exists_eq_add_of_coeff_polyAction_powerPacking`](16-FrobeniusCycle.exists_eq_add_of_coeff_polyAction_powerPackin.md#frag-03370767), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0), [`Monomials.degree_eq`](../../../../Lib/GLn/SchurModule/Basic.lean/20-linSubst_eq_bind1-and-6-more.md#frag-2c9e0a25)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

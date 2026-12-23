@@ -37,6 +37,8 @@ content_hash: 374ecaffb53c
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543) · `src/New/UpperBound/Objects/Rows.lean`
 - [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`chosenPlace`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-d3217e5a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
@@ -72,7 +74,7 @@ lemma card_residueRing_twistModulus (e : ℕ) (ϑ : D.TameChar) :
   rw [LevelPlaces.card_levelModulus_residueRing, h_twist]
   rfl
 ```
-<sub>`frag:be7e678e` · L40–50 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7), [`chosenPlace`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-d3217e5a), [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137), [`levelPlaces`](../../../UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`card_levelModulus_residueRing`](../../../UpperBound/Objects/AuxiliaryPair.lean/57-card_levelModulus_residueRing.md#frag-2085c50c)</sub>
+<sub>`frag:be7e678e` · L40–50 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7), [`chosenPlace`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-d3217e5a), [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137), [`levelPlaces`](../../../UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

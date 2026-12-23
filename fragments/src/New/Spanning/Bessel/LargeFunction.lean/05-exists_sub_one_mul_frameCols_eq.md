@@ -38,6 +38,7 @@ content_hash: e1d4c719ebf6
 
 **Depends on:**
 - [`Shape.besselGraph`](../Average.lean/03-Shape.besselGraph.md#frag-60b751c4) · `src/New/Spanning/Bessel/Average.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameCols`, `isotropicCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -71,7 +72,7 @@ lemma exists_sub_one_mul_frameCols_eq (s : 𝔰.besselGraph) :
         𝔰.isotropicCols * N ∧
       ∑ a : Fin 𝔰.ϱ, N a a.succ = simpleRootSum s.val.fst := by
 ```
-<sub>`frag:32d3d6c6` · L131–140 · uses [`Shape.besselGraph`](../Average.lean/03-Shape.besselGraph.md#frag-60b751c4), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`isotropicCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-7bb435d4), [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02)</sub>
+<sub>`frag:32d3d6c6` · L131–140 · uses [`Shape.besselGraph`](../Average.lean/03-Shape.besselGraph.md#frag-60b751c4), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`isotropicCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-7bb435d4), [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
   · simp [mul_apply, simpleRootSum, frameMatrix, val_toBesselH_apply_coe, Matrix.one_apply,
       ne_of_lt]
 ```
-<sub>`frag:ae9deda8` · L142–150 · uses [`Shape.besselGraphChart`](../Average.lean/06-Shape.besselGraphChart.md#frag-d2ebbc08), [`frameMatrix`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711), [`frameMatrix_unitriangular`](../../../../Lib/Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-8983bf34), [`apply_inr_of_mem_besselU`](../../../../Lib/Adelic/Witt/WittTheorem.lean/27-apply_inr_of_mem_besselU.md#frag-304a9080), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02)</sub>
+<sub>`frag:ae9deda8` · L142–150 · uses [`Shape.besselGraphChart`](../Average.lean/06-Shape.besselGraphChart.md#frag-d2ebbc08), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameMatrix`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711), [`frameMatrix_unitriangular`](../../../../Lib/Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-8983bf34), [`apply_inr_of_mem_besselU`](../../../../Lib/Adelic/Witt/WittTheorem.lean/27-apply_inr_of_mem_besselU.md#frag-304a9080), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

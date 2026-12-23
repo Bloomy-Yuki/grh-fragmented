@@ -37,7 +37,9 @@ content_hash: d8ff17de3bca
 **Source:** [`src/New/Congruences/Lifting/CupOrthogonalityBounds.lean` L450–459](../../../../../../src/New/Congruences/Lifting/CupOrthogonalityBounds.lean#L450-L459) · **File overview:** [CupOrthogonalityBounds.lean](README.md)
 
 **Depends on:**
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`linearFrob`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-070596fe) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Dpcris`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-80d044e5) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`map_nearOne`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/40-map_nearOne.md#frag-c31dec7d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
@@ -66,7 +68,7 @@ lemma KummerChart.linearFrob_comp_subtype (h_inj : Injective Γ.overGp.toGp)
   rw [linearFrob, linearFrob, Dpcris_eq]
   rfl
 ```
-<sub>`frag:0ef3a5ac` · L450–459 · uses [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6), [`linearFrob`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-070596fe), [`Dpcris`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-80d044e5), [`map_nearOne`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/40-map_nearOne.md#frag-c31dec7d), [`OverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8)</sub>
+<sub>`frag:0ef3a5ac` · L450–459 · uses [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`linearFrob`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-070596fe), [`Dpcris`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-80d044e5), [`map_nearOne`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/40-map_nearOne.md#frag-c31dec7d), [`OverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

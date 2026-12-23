@@ -45,6 +45,7 @@ content_hash: 32394f05ac94
 - [`evalAt`](../../Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`matrix_ext_evalAt`](02-matrix_ext_evalAt.md#frag-d8049061)
 - [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2) · `src/Lib/General/Topology.lean`
 - [`congruenceGL`](../../../General/Groups/CongruenceSubgroups.lean/17-congruenceGL.md#frag-b2f99b50) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
@@ -134,7 +135,7 @@ lemma isOpen_intGL [TopologicalSpace R] (h : IsOpen (O : Set R)) : (intGL n O).I
   rw [← units_matrix_eq_intGL]
   exact (O.matrix (n := n)).isOpen_units h.matrix
 ```
-<sub>`frag:d8f09272` · L128–132 · uses [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`units_matrix_eq_intGL`](#frag-5b5cfd1d)</sub>
+<sub>`frag:d8f09272` · L128–132 · uses [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`units_matrix_eq_intGL`](#frag-5b5cfd1d), [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -189,7 +190,7 @@ lemma isOpen_congruenceGL {m : Type*} {e : m → n} [Finite m] {M : Submodule O 
   change IsOpen {g ∈ intGL n O | ∀ (i : m) (j : n), (g.val - 1) (e i) j ∈ M}
   exact (isOpen_intGL hO).and (hM.matrix.preimage h_cont)
 ```
-<sub>`frag:4ef17312` · L145–151 · uses [`congruenceGL`](../../../General/Groups/CongruenceSubgroups.lean/17-congruenceGL.md#frag-b2f99b50), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`isOpen_intGL`](#frag-d8f09272)</sub>
+<sub>`frag:4ef17312` · L145–151 · uses [`congruenceGL`](../../../General/Groups/CongruenceSubgroups.lean/17-congruenceGL.md#frag-b2f99b50), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`isOpen_intGL`](#frag-d8f09272), [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

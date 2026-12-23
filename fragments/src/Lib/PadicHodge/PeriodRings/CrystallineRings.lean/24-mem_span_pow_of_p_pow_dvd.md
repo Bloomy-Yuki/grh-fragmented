@@ -48,6 +48,8 @@ content_hash: 928a4e1bd342
 - [`p_pow_dvd_of_dvd_aeval_mul`](22-p_pow_dvd_of_dvd_aeval_mul.md#frag-66cde164)
 
 **Used by:**
+- [`exists_extendToBPlus`](../../Kisin/Bicommutant.lean/08-exists_extendToBPlus.md#frag-b4bc34a2) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
+- [`exists_dotProduct_pow_smul_sub_mul_mem_span_pow`](../../Kisin/PeriodMatrixBasis.lean/24-exists_dotProduct_pow_smul_sub_mul_mem_span_pow.md#frag-d2a9e24a) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`instance : FaithfulSMul Ainf BPlus`](38-instance-FaithfulSMul-Ainf-BPlus.md#frag-45b2e23b)
 - [`New.Period.exists_Ainf_eq_of_contraction`](53-New.Period.exists_Ainf_eq_of_contraction.md#frag-8b9a52b8)
 <!-- /frag:links -->

@@ -38,6 +38,8 @@ content_hash: 68f607e2a15c
 
 **Depends on:**
 - [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`, `b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`IsKDominant`, `HasHolGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`flatKernelWeight`](07-flatKernelWeight.md#frag-0ce9f791)
@@ -75,7 +77,7 @@ lemma flatKernelWeight_antiholomorphicWeight_bounds (o : D.CarrierIndex → ℤ)
     (∀ w : D.Φ, HasHolGap (1 ⊕ᵥ -1) (antiholomorphicWeight j w) (300 * nStar D)) ∧
     ∀ (w : D.Φ) (i : D.CarrierIndex), |(antiholomorphicWeight j w i : ℝ)| ≤ 5 * D.b := by
 ```
-<sub>`frag:26f9ddcd` · L342–353 · uses [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsKDominant`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`flatKernelWeight`](07-flatKernelWeight.md#frag-0ce9f791), [`HasHolGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-0608c149), [`nStar`](../ExchangeData.lean/14-nStar.md#frag-dc0edc26), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049)</sub>
+<sub>`frag:26f9ddcd` · L342–353 · uses [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsKDominant`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`flatKernelWeight`](07-flatKernelWeight.md#frag-0ce9f791), [`HasHolGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-0608c149), [`nStar`](../ExchangeData.lean/14-nStar.md#frag-dc0edc26) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +108,7 @@ TODO(agent): one line saying what this block is.
     norm_cast
     cases i <;> simp [antiholomorphicWeight, -card_sum] <;> grind
 ```
-<sub>`frag:08830583` · L355–365 · uses [`nStar`](../ExchangeData.lean/14-nStar.md#frag-dc0edc26), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25), [`mul_nStar_add_t_le_halfGap`](../ExchangeData.lean/15-two_mul_r_le_b-and-4-more.md#frag-e15af783), [`flatKernelWeight`](07-flatKernelWeight.md#frag-0ce9f791), [`IsKDominant`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`reducedHalfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-9e1a3e5e), [`HasHolGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-0608c149) +3 more</sub>
+<sub>`frag:08830583` · L355–365 · uses [`nStar`](../ExchangeData.lean/14-nStar.md#frag-dc0edc26), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25), [`mul_nStar_add_t_le_halfGap`](../ExchangeData.lean/15-two_mul_r_le_b-and-4-more.md#frag-e15af783), [`flatKernelWeight`](07-flatKernelWeight.md#frag-0ce9f791), [`IsKDominant`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,23 +38,30 @@ content_hash: bee38db223fe
 
 **Depends on:**
 - [`HasEmptyRow`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-5a2bf998) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`CriticalPair.IsMainPair`](../../../Determinant/Twist/FitTwists.lean/04-CriticalPair.IsMainPair.md#frag-fbcc8af4) · `src/New/Determinant/Twist/FitTwists.lean`
-- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`Twist`, `TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`CriticalPair.HasEmptyRow.hasLiftRank`](../AlgebraicPartSize.lean/12-CriticalPair.HasEmptyRow.hasLiftRank.md#frag-6ea67573) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 - [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`RankOneIndex`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-8dab1ef6) · `src/New/Determinant/Twist/FitTwists.lean`
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`TameChar.one`](../../../Reduction/Data/LevelAndTwists.lean/19-instance-Coe-D.Twist-D.TameChar-and-2-more.md#frag-ba4e0e8a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`kernelForm`](../CharacterLift.lean/12-kernelForm.md#frag-ade70b39) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`stdClassSum`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-c04c0024) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`chosenLevel`](../CharacterLift.lean/13-chosenLevel-and-1-more.md#frag-da6b2bc1) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`vacuumScale`](../../../Derivatives/Vacuum/IntegralVacuum.lean/16-vacuumScale.md#frag-cad44361) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`integralAlgebraicPart`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-3e7273a6) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`modKernel`](../../../../Lib/Weil/DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`LevelPlaces.levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/03-LevelPlaces.levelModulus.md#frag-5af2a258) · `src/Lib/General/Algebra/LevelModulus.lean`
 - [`New.Rows.exists_int_weylRep_invariant_fockPoly_eq_smul_monomial`](../../ComparisonOperator/ExchangeData.lean/36-New.Rows.exists_int_weylRep_invariant_fockPoly_eq_smul_monom.md#frag-85c82c9e) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`pointForm`](../../TestedForms.lean/10-pointForm.md#frag-c09e3340) · `src/New/OneLift/TestedForms.lean`
 - [`U.blockSumOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-67449981) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -147,7 +154,7 @@ theorem exists_isTestForm_inner_kernelForm_eq {l : ℕ} [Fact l.Prime]
       -- `Ξ` is an integral test form
       X.descentPair.IsTestForm l Ξ := by
 ```
-<sub>`frag:36534bbb` · L583–624 · uses [`HasEmptyRow`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-5a2bf998), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`CriticalPair.IsMainPair`](../../../Determinant/Twist/FitTwists.lean/04-CriticalPair.IsMainPair.md#frag-fbcc8af4), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82), [`CriticalPair.HasEmptyRow.hasLiftRank`](../AlgebraicPartSize.lean/12-CriticalPair.HasEmptyRow.hasLiftRank.md#frag-6ea67573) +10 more</sub>
+<sub>`frag:36534bbb` · L583–624 · uses [`HasEmptyRow`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-5a2bf998), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`CriticalPair.IsMainPair`](../../../Determinant/Twist/FitTwists.lean/04-CriticalPair.IsMainPair.md#frag-fbcc8af4) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -210,7 +217,7 @@ TODO(agent): one line saying what this block is.
 
 end Seesaw
 ```
-<sub>`frag:080db785` · L626–668 · uses [`New.Rows.exists_int_weylRep_invariant_fockPoly_eq_smul_monomial`](../../ComparisonOperator/ExchangeData.lean/36-New.Rows.exists_int_weylRep_invariant_fockPoly_eq_smul_monom.md#frag-85c82c9e), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`pointForm`](../../TestedForms.lean/10-pointForm.md#frag-c09e3340), [`U.blockSumOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-67449981), [`testColumn_injective`](12-testColumn_injective.md#frag-70cafab8), [`twistRow`](10-twistRow.md#frag-22ba9114), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) +10 more</sub>
+<sub>`frag:080db785` · L626–668 · uses [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137), [`New.Rows.exists_int_weylRep_invariant_fockPoly_eq_smul_monomial`](../../ComparisonOperator/ExchangeData.lean/36-New.Rows.exists_int_weylRep_invariant_fockPoly_eq_smul_monom.md#frag-85c82c9e), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

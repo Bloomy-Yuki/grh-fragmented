@@ -39,6 +39,7 @@ content_hash: 98bad69628ed
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`weylGauge`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`PadicPlace`](../../../General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`embValRing`](07-GaugeLe-and-1-more.md#frag-6126151a)
 - [`adeleExtension`](../../../ClassField/Places/ValuationSubrings.lean/32-adeleExtension.md#frag-f7d76440) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
@@ -72,7 +73,7 @@ lemma _root_.New.gramForm_mem_embValRing {g : Gf E n} {u v : WeylIndex n κ → 
     (hu : weylGauge (ι := ⟨j.ιₚ.comp conj⟩) κ e g u ≤ 1)
     (hv : weylGauge (ι := j) κ e g v ≤ 1) : gramForm (n := n) u v ∈ embValRing (ι := j) := by
 ```
-<sub>`frag:9c8aec82` · L767–772 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`weylGauge`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`embValRing`](07-GaugeLe-and-1-more.md#frag-6126151a)</sub>
+<sub>`frag:9c8aec82` · L767–772 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`weylGauge`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041), [`PadicPlace`](../../../General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`embValRing`](07-GaugeLe-and-1-more.md#frag-6126151a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +119,7 @@ TODO(agent): one line saying what this block is.
   exact sum_mem fun i _ ↦ mul_mem ((norm_le_pi_norm x i).trans hx)
     (sum_mem fun k _ ↦ mul_mem (by simp [G]) ((norm_le_pi_norm y k).trans hy))
 ```
-<sub>`frag:2cc863a1` · L774–799 · uses [`adeleExtension`](../../../ClassField/Places/ValuationSubrings.lean/32-adeleExtension.md#frag-f7d76440), [`weightEmbedding`](../../../ClassField/Places/ValuationSubrings.lean/36-weightEmbedding.md#frag-477d6024), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`weylGramOver`](../../../GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-d5fe0dc8), [`New.weylRep`](../../../GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152), [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`weylGauge`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041), [`_root_.New.map_inv_weightEmbedding_comp_conj`](40-_root_.New.map_inv_weightEmbedding_comp_conj.md#frag-b91a509c) +3 more</sub>
+<sub>`frag:2cc863a1` · L774–799 · uses [`adeleExtension`](../../../ClassField/Places/ValuationSubrings.lean/32-adeleExtension.md#frag-f7d76440), [`weightEmbedding`](../../../ClassField/Places/ValuationSubrings.lean/36-weightEmbedding.md#frag-477d6024), [`PadicPlace`](../../../General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`weylGramOver`](../../../GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-d5fe0dc8), [`New.weylRep`](../../../GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152), [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`weylGauge`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

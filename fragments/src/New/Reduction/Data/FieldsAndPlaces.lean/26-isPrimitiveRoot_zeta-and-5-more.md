@@ -47,6 +47,7 @@ where $a(v)\in(\mathbb Z/q_1)^\times$ is the residue that names $v$.
 
 **Depends on:**
 - [`ζ`, `galOfPlace`, `placeMulEquiv`, `placeOfInt`](21-galOfPlace-and-5-more.md#frag-1ad7130b)
+- [`New.Parameters`](02-New.Parameters.md#frag-672c2ade)
 - [`q₁`](07-q1.md#frag-5634b076)
 - [`Φ`, `E`](15-E-and-3-more.md#frag-b6fd2bec)
 - [`two_dvd_q₀`](08-two_dvd_q0-and-1-more.md#frag-59fcd4c4)
@@ -109,7 +110,7 @@ $\zeta$ is primitive.
 ```lean4
 lemma isPrimitiveRoot_zeta : IsPrimitiveRoot (P.ζ s) (P.q₁ s) := zeta_spec ..
 ```
-<sub>`frag:50336869` · L419–419 · uses [`ζ`](21-galOfPlace-and-5-more.md#frag-1ad7130b), [`q₁`](07-q1.md#frag-5634b076)</sub>
+<sub>`frag:50336869` · L419–419 · uses [`ζ`](21-galOfPlace-and-5-more.md#frag-1ad7130b), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`q₁`](07-q1.md#frag-5634b076)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +132,7 @@ Embedding at a product of places.
 `P.galOfPlace s v'` of `P.E s` attached to `v'`: `Φ (v * v') x = Φ v (P.galOfPlace s v' x)`. -/
 lemma phi_mul (v v' : P.Φ s) (x : P.E s) : Φ (v * v') x = Φ v (P.galOfPlace s v' x) := by simp [Φ]
 ```
-<sub>`frag:7ae41fde` · L422–426 · uses [`Φ`](15-E-and-3-more.md#frag-b6fd2bec), [`E`](15-E-and-3-more.md#frag-0b2fd2c5), [`galOfPlace`](21-galOfPlace-and-5-more.md#frag-80f7bc01)</sub>
+<sub>`frag:7ae41fde` · L422–426 · uses [`Φ`](15-E-and-3-more.md#frag-b6fd2bec), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`E`](15-E-and-3-more.md#frag-0b2fd2c5), [`galOfPlace`](21-galOfPlace-and-5-more.md#frag-80f7bc01)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -155,7 +156,7 @@ lemma star_zeta : star (P.ζ s) = (P.ζ s)⁻¹ := by
     (isPrimitiveRoot_zeta.map_of_injective (Φ 1).injective).norm'_eq_one out
   exact (Φ 1).injective (by simp [inv_eq_conj h_norm])
 ```
-<sub>`frag:5198d237` · L429–435 · uses [`ζ`](21-galOfPlace-and-5-more.md#frag-1ad7130b), [`Φ`](15-E-and-3-more.md#frag-b6fd2bec), [`isPrimitiveRoot_zeta`](#frag-50336869)</sub>
+<sub>`frag:5198d237` · L429–435 · uses [`ζ`](21-galOfPlace-and-5-more.md#frag-1ad7130b), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`Φ`](15-E-and-3-more.md#frag-b6fd2bec), [`isPrimitiveRoot_zeta`](#frag-50336869)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -196,7 +197,7 @@ A power of $2$ dividing $q_1$.
 lemma two_pow_dvd_q₁ : 2 ^ (s + 1) ∣ P.q₁ s :=
   (dvd_of_eq (pow_succ' 2 s)).trans (mul_dvd_mul P.two_dvd_q₀ (dvd_mul_left _ _))
 ```
-<sub>`frag:d7e5d4da` · L445–446 · uses [`q₁`](07-q1.md#frag-5634b076), [`two_dvd_q₀`](08-two_dvd_q0-and-1-more.md#frag-59fcd4c4)</sub>
+<sub>`frag:d7e5d4da` · L445–446 · uses [`q₁`](07-q1.md#frag-5634b076), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`two_dvd_q₀`](08-two_dvd_q0-and-1-more.md#frag-59fcd4c4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -220,7 +221,7 @@ lemma placeOfInt_pow {ν : ℤ} (i : ℕ) : P.placeOfInt s ν ^ i = P.placeOfInt
     simp [placeOfInt, h_unit, h_unit.pow i, h_eq]
   · cases i <;> simp [placeOfInt, h_unit]
 ```
-<sub>`frag:69301a94` · L449–455 · uses [`placeOfInt`](21-galOfPlace-and-5-more.md#frag-df31554b), [`q₁`](07-q1.md#frag-5634b076)</sub>
+<sub>`frag:69301a94` · L449–455 · uses [`placeOfInt`](21-galOfPlace-and-5-more.md#frag-df31554b), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`q₁`](07-q1.md#frag-5634b076)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

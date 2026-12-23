@@ -45,6 +45,7 @@ content_hash: 7fdafc97f723
 - [`toAlgebraic`](../../../../Lib/ClassField/Avatar/HeckeBaseChange.lean/09-toAlgebraic.md#frag-973a6519) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
 - [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`cyclotomicCharIn`](../../../../Lib/ClassField/Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-0ad049d1) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`avatar`](../../../../Lib/PadicHodge/Characters.lean/03-avatar.md#frag-4f2d6ca8) · `src/Lib/PadicHodge/Characters.lean`
 - [`eventually_mostFrobenii`](../../../../Lib/GaloisRep/Main/Defs.lean/10-tendsto_mostFrobeniiAt-and-2-more.md#frag-c25236de) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`eventually_notMem_star_notMem`](../../../../Lib/GaloisRep/Main/QuadraticStep.lean/02-IsSplitPrimeToDisc.isSplit_of_below-and-1-more.md#frag-85df8f78) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
 - [`avatar_conjGal_mul_frob`](10-avatar_conjGal_mul_frob.md#frag-7ee11ca1)
@@ -74,7 +75,7 @@ lemma avatar_conjGal_mul_avatar {a : AutChar D.E} {e : NumberField.InfinitePlace
     (ha.toAlgebraic k j).avatar (conjGal g) * (ha.toAlgebraic k j).avatar g =
       cyclotomicCharIn (PadicAlgCl ℓ) Ω ℓ g ^ (2 * j - k) := by
 ```
-<sub>`frag:81ebb932` · L197–205 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`AutChar.HasWeight`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`toAlgebraic`](../../../../Lib/ClassField/Avatar/HeckeBaseChange.lean/09-toAlgebraic.md#frag-973a6519), [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0) +1 more</sub>
+<sub>`frag:81ebb932` · L197–205 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`AutChar.HasWeight`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`toAlgebraic`](../../../../Lib/ClassField/Avatar/HeckeBaseChange.lean/09-toAlgebraic.md#frag-973a6519), [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +107,7 @@ TODO(agent): one line saying what this block is.
   exact (dense_of_mostFrobenii h_frob).induction (fun _ hg ↦ hg)
     (isClosed_eq (by fun_prop) (by fun_prop)) g
 ```
-<sub>`frag:e337c09f` · L207–218 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`toAlgebraic`](../../../../Lib/ClassField/Avatar/HeckeBaseChange.lean/09-toAlgebraic.md#frag-973a6519), [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0), [`cyclotomicCharIn`](../../../../Lib/ClassField/Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-0ad049d1), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`eventually_mostFrobenii`](../../../../Lib/GaloisRep/Main/Defs.lean/10-tendsto_mostFrobeniiAt-and-2-more.md#frag-c25236de), [`eventually_notMem_star_notMem`](../../../../Lib/GaloisRep/Main/QuadraticStep.lean/02-IsSplitPrimeToDisc.isSplit_of_below-and-1-more.md#frag-85df8f78), [`avatar_conjGal_mul_frob`](10-avatar_conjGal_mul_frob.md#frag-7ee11ca1) +1 more</sub>
+<sub>`frag:e337c09f` · L207–218 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`toAlgebraic`](../../../../Lib/ClassField/Avatar/HeckeBaseChange.lean/09-toAlgebraic.md#frag-973a6519), [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0), [`cyclotomicCharIn`](../../../../Lib/ClassField/Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-0ad049d1), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`eventually_mostFrobenii`](../../../../Lib/GaloisRep/Main/Defs.lean/10-tendsto_mostFrobeniiAt-and-2-more.md#frag-c25236de), [`eventually_notMem_star_notMem`](../../../../Lib/GaloisRep/Main/QuadraticStep.lean/02-IsSplitPrimeToDisc.isSplit_of_below-and-1-more.md#frag-85df8f78), [`avatar_conjGal_mul_frob`](10-avatar_conjGal_mul_frob.md#frag-7ee11ca1) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

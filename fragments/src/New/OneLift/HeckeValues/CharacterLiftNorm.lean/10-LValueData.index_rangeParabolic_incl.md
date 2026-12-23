@@ -40,6 +40,7 @@ content_hash: 3939ae8194ce
 - [`rangeParabolic`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/11-rangeParabolic.md#frag-54f65ab6) · `src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`index_rangeParabolic`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/14-index_rangeParabolic.md#frag-1bc6234f) · `src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`
 - [`index_stabilizer_line`](../../../../Lib/Weil/Unramified/HeckeGL.lean/12-index_stabilizer_line.md#frag-dc206b09) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 
@@ -66,7 +67,7 @@ lemma LValueData.index_rangeParabolic_incl (w : FinPlace E) :
     (rangeParabolic (R := ResField w) X.descentPair.incl).index =
       ∑ j ∈ range (card n), Nat.card (ResField w) ^ j := by
 ```
-<sub>`frag:99c9f313` · L254–262 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`rangeParabolic`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/11-rangeParabolic.md#frag-54f65ab6), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d)</sub>
+<sub>`frag:99c9f313` · L254–262 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`rangeParabolic`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/11-rangeParabolic.md#frag-54f65ab6), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
     grind
   simp only [h_lt, and_imp, forall_eq]
 ```
-<sub>`frag:093eb409` · L264–272 · uses [`index_rangeParabolic`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/14-index_rangeParabolic.md#frag-1bc6234f), [`index_stabilizer_line`](../../../../Lib/Weil/Unramified/HeckeGL.lean/12-index_stabilizer_line.md#frag-dc206b09), [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d)</sub>
+<sub>`frag:093eb409` · L264–272 · uses [`index_rangeParabolic`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/14-index_rangeParabolic.md#frag-1bc6234f), [`index_stabilizer_line`](../../../../Lib/Weil/Unramified/HeckeGL.lean/12-index_stabilizer_line.md#frag-dc206b09), [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

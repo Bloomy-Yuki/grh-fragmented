@@ -38,6 +38,8 @@ content_hash: 99fe2df80f26
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`LevelReductionsY`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-4acf30de) · `src/New/UpperBound/Objects/Rows.lean`
 - [`lastResidueLevel`](11-lastResidueLevel.md#frag-3da28ce9)
 - [`levelPlaces`](../Rows.lean/05-levelPlaces.md#frag-13404849) · `src/New/UpperBound/Objects/Rows.lean`
@@ -73,7 +75,7 @@ lemma mem_parabolic_of_mem_lastResidueLevel (ϑ : D.TameChar) {g : LevelReductio
     exact one_mem _
   | inr x => exact h_tri x
 ```
-<sub>`frag:869fd1fe` · L169–181 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`LevelReductionsY`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-4acf30de), [`lastResidueLevel`](11-lastResidueLevel.md#frag-3da28ce9), [`levelPlaces`](../Rows.lean/05-levelPlaces.md#frag-13404849), [`parabolic`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`New.blockNumber`](02-New.blockNumber.md#frag-2191d953), [`mem_lastResidueLevel`](12-mem_lastResidueLevel-and-1-more.md#frag-7dd219dd)</sub>
+<sub>`frag:869fd1fe` · L169–181 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LevelReductionsY`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-4acf30de), [`lastResidueLevel`](11-lastResidueLevel.md#frag-3da28ce9), [`levelPlaces`](../Rows.lean/05-levelPlaces.md#frag-13404849), [`parabolic`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`New.blockNumber`](02-New.blockNumber.md#frag-2191d953) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

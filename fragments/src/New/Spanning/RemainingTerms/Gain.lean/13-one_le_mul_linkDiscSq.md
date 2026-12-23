@@ -37,14 +37,16 @@ content_hash: c9c612be7f86
 
 **Depends on:**
 - [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) · `src/New/Spanning/Bessel/Basic.lean`
+- [`G`, `M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`linkForm`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-9a79c88e) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
-- [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`linkDiscSq`](../BorderedDeterminant.lean/05-linkMetric-and-1-more.md#frag-1013b464) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`sourceCols`](09-sourceCols.md#frag-14530b0c)
 - [`linkIsometry`](../../Unfolding/Link.lean/37-linkIsometry.md#frag-b2e98c85) · `src/New/Spanning/Unfolding/Link.lean`
@@ -87,7 +89,7 @@ lemma one_le_mul_linkDiscSq {i : ℕ} {y y' : Matrix (𝔰.MiddleIndex ⊕ 𝔰.
     1 ≤ ((2 / S.M : ℝ) ^ (2 * i * numInfPlaces E)) ^ 2 *
       (S.linkDiscSq y v * S.linkDiscSq y' v') := by
 ```
-<sub>`frag:f7e5ece2` · L226–237 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`linkForm`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-9a79c88e), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad) +2 more</sub>
+<sub>`frag:f7e5ece2` · L226–237 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`linkForm`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-9a79c88e) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -156,7 +158,7 @@ TODO(agent): one line saying what this block is.
       simp only [div_eq_mul_inv, mul_pow, ← pow_mul, a, b]
       ring
 ```
-<sub>`frag:81732ca3` · L239–287 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`sourceCols`](09-sourceCols.md#frag-14530b0c), [`linkIsometry`](../../Unfolding/Link.lean/37-linkIsometry.md#frag-b2e98c85), [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a), [`conjTranspose_mul_mul_apply_eq_dotProduct`](10-conjTranspose_mul_mul_apply_eq_dotProduct.md#frag-5da6a8c6), [`dotProduct_positiveGram_mulVec_linkIsometry`](../../Unfolding/Link.lean/39-dotProduct_positiveGram_mulVec_linkIsometry.md#frag-88d92081), [`linkForm`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-9a79c88e), [`gram_linkForm_eq_gram_sourceCols_sub`](12-gram_linkForm_eq_gram_sourceCols_sub.md#frag-a1c3546e) +10 more</sub>
+<sub>`frag:81732ca3` · L239–287 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`sourceCols`](09-sourceCols.md#frag-14530b0c), [`linkIsometry`](../../Unfolding/Link.lean/37-linkIsometry.md#frag-b2e98c85), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a), [`conjTranspose_mul_mul_apply_eq_dotProduct`](10-conjTranspose_mul_mul_apply_eq_dotProduct.md#frag-5da6a8c6) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

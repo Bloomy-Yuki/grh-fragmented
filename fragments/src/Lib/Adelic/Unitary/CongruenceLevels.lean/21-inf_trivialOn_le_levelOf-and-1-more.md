@@ -38,7 +38,9 @@ content_hash: 850a43d1a287
 **Depends on:**
 - [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.trivialOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelOf`](18-IsConjApart-and-2-more.md#frag-84196329)
+- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`mem_levelOf`](19-levelOf_le_stdLevel-and-1-more.md#frag-0f091f93)
 - [`stdLevel.reduceAt_eq_one_of_atPlace`](17-stdLevel.reduceAt_eq_one_of_atPlace.md#frag-c00d23e8)
 - [`principalLevel`](08-principalLevel.md#frag-82b56260)
@@ -76,7 +78,7 @@ lemma inf_trivialOn_le_levelOf : stdLevel E n ⊓ trivialOn n (Set.range w) ≤ 
   fun _ ⟨hg, h_trivial⟩ ↦ mem_levelOf.2 ⟨hg, H.ker_le_comap _ <| funext fun i ↦
     reduceAt_eq_one_of_atPlace (by simp_all [trivialOn])⟩
 ```
-<sub>`frag:b1dfc331` · L310–313 · uses [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.trivialOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`levelOf`](18-IsConjApart-and-2-more.md#frag-84196329), [`mem_levelOf`](19-levelOf_le_stdLevel-and-1-more.md#frag-0f091f93), [`stdLevel.reduceAt_eq_one_of_atPlace`](17-stdLevel.reduceAt_eq_one_of_atPlace.md#frag-c00d23e8)</sub>
+<sub>`frag:b1dfc331` · L310–313 · uses [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.trivialOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`levelOf`](18-IsConjApart-and-2-more.md#frag-84196329), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`mem_levelOf`](19-levelOf_le_stdLevel-and-1-more.md#frag-0f091f93), [`stdLevel.reduceAt_eq_one_of_atPlace`](17-stdLevel.reduceAt_eq_one_of_atPlace.md#frag-c00d23e8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +105,7 @@ lemma principalLevel_le_levelOf (ha_mem : ∀ i : ι, a ∈ (w i).asIdeal) :
   fun _ hg ↦ mem_levelOf.2 ⟨hg.1, H.ker_le_comap _ <| funext fun i ↦
     map_eq_one_of_mem_principalLevel hg (algebraMap_ResField_eq_zero.2 (ha_mem i))⟩
 ```
-<sub>`frag:ce904af5` · L316–322 · uses [`principalLevel`](08-principalLevel.md#frag-82b56260), [`levelOf`](18-IsConjApart-and-2-more.md#frag-84196329), [`mem_levelOf`](19-levelOf_le_stdLevel-and-1-more.md#frag-0f091f93), [`map_eq_one_of_mem_principalLevel`](09-mem_principalLevel-and-1-more.md#frag-04ee79bf), [`algebraMap_ResField_eq_zero`](../../Adeles/Basic.lean/41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-2333189b)</sub>
+<sub>`frag:ce904af5` · L316–322 · uses [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`principalLevel`](08-principalLevel.md#frag-82b56260), [`levelOf`](18-IsConjApart-and-2-more.md#frag-84196329), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`mem_levelOf`](19-levelOf_le_stdLevel-and-1-more.md#frag-0f091f93), [`map_eq_one_of_mem_principalLevel`](09-mem_principalLevel-and-1-more.md#frag-04ee79bf), [`algebraMap_ResField_eq_zero`](../../Adeles/Basic.lean/41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-2333189b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

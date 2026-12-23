@@ -78,6 +78,7 @@ content_hash: d0d08d8c7fe3
 - [`mem_lattice_and_stringProj_eq_zero_iff`](../../../../New/UpperBound/Seesaw/StandardLines.lean/16-mem_lattice_and_stringProj_eq_zero_iff.md#frag-4aa8cda2) · `src/New/UpperBound/Seesaw/StandardLines.lean`
 - [`exists_place_generates_of_notMem_latticeMinus`](../../../../New/UpperBound/Seesaw/StandardLines.lean/22-exists_place_generates_of_notMem_latticeMinus.md#frag-04f895d1) · `src/New/UpperBound/Seesaw/StandardLines.lean`
 - [`HasBoundedOrbit.of_forall`](../../../../New/UpperBound/Seesaw/Sandwich.lean/11-HasBoundedOrbit.of_forall.md#frag-e71f9924) · `src/New/UpperBound/Seesaw/Sandwich.lean`
+- [`hasLatticeBounds_of_unfoldStage_ne_zero`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/39-hasLatticeBounds_of_unfoldStage_ne_zero.md#frag-5997472d) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`exists_finite_representatives`](../LatticeBounds.lean/10-exists_finite_representatives.md#frag-c553b94e) · `src/Lib/Weil/Periods/LatticeBounds.lean`
 - [`formFin_star_smul_mem`, `star_smul_latticePlus_le`, `star_smul_latticePlus_le_latticeMinus`](18-formFin_star_smul_mem-and-2-more.md#frag-87fc43cb)
 - [`exists_lattice_inclXFin_mul_eq`](20-exists_lattice_inclXFin_mul_eq.md#frag-61399002)
@@ -91,7 +92,9 @@ content_hash: d0d08d8c7fe3
 - [`exists_pole_of_notMem_latticeMinus`](../../../../New/UpperBound/Seesaw/StandardLines.lean/20-exists_pole_of_notMem_latticeMinus.md#frag-5744049e) · `src/New/UpperBound/Seesaw/StandardLines.lean`
 - [`odd_of_notMem_latticeMinus`](../../../../New/UpperBound/Seesaw/StandardLines.lean/21-odd_of_notMem_latticeMinus.md#frag-de1d40ba) · `src/New/UpperBound/Seesaw/StandardLines.lean`
 - [`odd_and_exists_place_of_notMem_latticeMinus`](../../../../New/UpperBound/Seesaw/StandardLines.lean/23-odd_and_exists_place_of_notMem_latticeMinus.md#frag-4c898881) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`map_stringMapFin_latticePlus_gradingY`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/36-map_stringMapFin_latticePlus_gradingY.md#frag-ce366277) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`stringSum_mem_latticePlus_iff`](../../../../New/UpperBound/Seesaw/StandardLines.lean/18-stringSum_mem_latticePlus_iff.md#frag-bfeda86f) · `src/New/UpperBound/Seesaw/StandardLines.lean`
+- [`IsStageCut`](../../../../New/UpperBound/Seesaw/Cut.lean/04-IsStageCut.md#frag-ded3de8c) · `src/New/UpperBound/Seesaw/Cut.lean`
 - [`stringMapFin_stringPower`](../StringPowers.lean/16-stringMapFin_stringPower.md#frag-47deb819) · `src/Lib/Weil/Periods/StringPowers.lean`
 - [`stringMapFin_stringSum`](../StringPowers.lean/17-stringMapFin_stringSum.md#frag-88938901) · `src/Lib/Weil/Periods/StringPowers.lean`
 <!-- /frag:links -->
@@ -139,7 +142,7 @@ TODO(agent): one line saying what this block is.
 def stringProj : (ι → 𝔸f E) →ₗ[𝔸f E] ι → 𝔸f E :=
   (diagonal fun i : ι ↦ if (Y.indexEquiv.symm i).isRight then 1 else 0).mulVecLin
 ```
-<sub>`frag:25531d22` · L214–216 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
+<sub>`frag:25531d22` · L214–216 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -162,7 +165,7 @@ TODO(agent): one line saying what this block is.
 `d` of each of its vectors `y`. -/
 def IsGraded (L : Submodule (Ô E) (ι → 𝔸f E)) : Prop := ∀ d : ℤ, ∀ y ∈ L, Y.gradeProj d y ∈ L
 ```
-<sub>`frag:aa4923b3` · L219–221 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`gradeProj`](#frag-50912653)</sub>
+<sub>`frag:aa4923b3` · L219–221 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`gradeProj`](#frag-50912653), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -185,7 +188,7 @@ TODO(agent): one line saying what this block is.
 def latticeMinus (x : Gf E ι) : Submodule (Ô E) (ι → 𝔸f E) :=
   V.lattice x ⊓ Y.stringProj.range.restrictScalars (Ô E)
 ```
-<sub>`frag:99b3d72f` · L224–226 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43), [`stringProj`](#frag-25531d22)</sub>
+<sub>`frag:99b3d72f` · L224–226 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stringProj`](#frag-25531d22), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -208,7 +211,7 @@ TODO(agent): one line saying what this block is.
 def latticePlus (x : Gf E ι) : Submodule (Ô E) (ι → 𝔸f E) :=
   (V.lattice x).map (Y.stringProj.restrictScalars (Ô E))
 ```
-<sub>`frag:2486e290` · L229–231 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43), [`stringProj`](#frag-25531d22)</sub>
+<sub>`frag:2486e290` · L229–231 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stringProj`](#frag-25531d22), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -235,7 +238,7 @@ structure HasLatticeBounds (q : 𝔸f E) (k : ℕ) (x : Gf E ι) : Prop where
   /-- `q ^ k Λ'⁻ ⊆ Λ⁻`. -/
   upper : q ^ k • Y.latticeMinus x ≤ Y.latticeMinus 1
 ```
-<sub>`frag:be975181` · L234–240 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`latticeMinus`](#frag-99b3d72f)</sub>
+<sub>`frag:be975181` · L234–240 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`latticeMinus`](#frag-99b3d72f), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -259,7 +262,7 @@ satisfies the bounds `New.Grading.HasLatticeBounds`. -/
 def HasBoundedOrbit (q : 𝔸f E) (k : ℕ) (x : Gf E ι) : Prop :=
   ∃ r ∈ Y.besselFin, Y.IsGraded (V.lattice (r * x)) ∧ Y.HasLatticeBounds q k (r * x)
 ```
-<sub>`frag:27bac2f5` · L243–246 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`besselFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20), [`IsGraded`](#frag-aa4923b3), [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43), [`HasLatticeBounds`](#frag-be975181)</sub>
+<sub>`frag:27bac2f5` · L243–246 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`besselFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsGraded`](#frag-aa4923b3), [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43), [`HasLatticeBounds`](#frag-be975181)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

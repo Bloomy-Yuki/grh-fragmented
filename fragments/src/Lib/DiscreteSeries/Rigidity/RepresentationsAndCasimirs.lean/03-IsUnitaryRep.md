@@ -48,6 +48,7 @@ content_hash: e2cacd4092bb
 - [commands](../KernelFixes.lean/04-re_integral_pos.md#frag-a8a217f5) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`HCParam.IsKHighest.integral_conj_weightMinors_mul`](../KernelFixes.lean/05-HCParam.IsKHighest.integral_conj_weightMinors_mul.md#frag-84886a4e) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`integrable_smul_rep`](../KernelFixes.lean/06-integrable_smul_rep.md#frag-a86c2296) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`map_integratedRep`](../KernelFixes.lean/07-map_integratedRep.md#frag-395f039a) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`exists_integration_by_parts`](../KernelFixes.lean/10-exists_integration_by_parts.md#frag-c231ff82) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`integratedRep_dsKernel_casimir`](../KernelFixes.lean/11-integratedRep_dsKernel_casimir.md#frag-ff102227) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`HCParam.IsKHighest.isKDominant_of_isUnitaryRep`](../KernelFixes.lean/12-HCParam.IsKHighest.isKDominant_of_isUnitaryRep.md#frag-a23487a5) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`

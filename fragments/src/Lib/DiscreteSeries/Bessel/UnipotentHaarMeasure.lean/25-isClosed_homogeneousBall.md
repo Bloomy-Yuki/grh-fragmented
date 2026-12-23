@@ -37,6 +37,7 @@ content_hash: c90e3b93a845
 
 **Depends on:**
 - [`homogeneousBall`](24-homogeneousBall.md#frag-82b14026)
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`besselHaar₀_homogeneousBall`](27-besselHaar0_homogeneousBall.md#frag-35cfa94f)
@@ -55,7 +56,7 @@ content_hash: c90e3b93a845
 lemma isClosed_homogeneousBall (ρ : ℝ) : IsClosed (homogeneousBall (𝔰 := 𝔰) ρ) := by
   apply IsClosed.and <;> exact isClosed_le (by fun_prop) continuous_const
 ```
-<sub>`frag:8d62ed28` · L774–775 · uses [`homogeneousBall`](24-homogeneousBall.md#frag-82b14026)</sub>
+<sub>`frag:8d62ed28` · L774–775 · uses [`homogeneousBall`](24-homogeneousBall.md#frag-82b14026), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

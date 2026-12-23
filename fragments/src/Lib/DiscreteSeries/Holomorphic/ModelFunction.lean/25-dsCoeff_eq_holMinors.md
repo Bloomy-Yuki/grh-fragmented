@@ -39,6 +39,7 @@ content_hash: bccc8ad65816
 - [`IsPosFirstOrder`, `IsKDominant`, `HasHolGap`, `holMinors`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`twoRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-a30e80a4) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HasLargeGap`, `dsCoeff`, `lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`twoRho_lt_twoRho`](../../FlenstedJensen/CasimirEigenfunction.lean/02-twoRho_lt_twoRho.md#frag-0acc357a) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`card_lt_add_card_gt_add_one`](../../FlenstedJensen/Defs.lean/12-card_lt_add_card_gt_add_one.md#frag-38791fbd) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
@@ -74,7 +75,7 @@ theorem dsCoeff_eq_holMinors {n : Type} [Fintype n] [DecidableEq n] {ε : n → 
     let l : HCParam ε := 2 * w + twoRho (-o) ⊤
     l.HasLargeGap A ∧ ∀ g : USign ε, l.dsCoeff g = holMinors ε w g := by
 ```
-<sub>`frag:b2000c6c` · L676–690 · uses [`IsPosFirstOrder`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2), [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`HasHolGap`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-0608c149), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`twoRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-a30e80a4), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`holMinors`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-65939c26)</sub>
+<sub>`frag:b2000c6c` · L676–690 · uses [`IsPosFirstOrder`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2), [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`HasHolGap`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-0608c149), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`twoRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-a30e80a4), [`HasLargeGap`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -145,7 +146,7 @@ end HolomorphicChamber
 
 end New
 ```
-<sub>`frag:35b3daac` · L692–742 · uses [`twoRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-a30e80a4), [`twoRho_lt_twoRho`](../../FlenstedJensen/CasimirEigenfunction.lean/02-twoRho_lt_twoRho.md#frag-0acc357a), [`IsPosFirstOrder`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2), [`card_lt_add_card_gt_add_one`](../../FlenstedJensen/Defs.lean/12-card_lt_add_card_gt_add_one.md#frag-38791fbd), [`two_mul_lowestKType`](../../FlenstedJensen/Defs.lean/14-two_mul_lowestKType.md#frag-bc38a68d), [`dsCoeff_eq_holMinors_lowestKType`](24-dsCoeff_eq_holMinors_lowestKType.md#frag-da261ba2)</sub>
+<sub>`frag:35b3daac` · L692–742 · uses [`twoRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-a30e80a4), [`twoRho_lt_twoRho`](../../FlenstedJensen/CasimirEigenfunction.lean/02-twoRho_lt_twoRho.md#frag-0acc357a), [`IsPosFirstOrder`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2), [`card_lt_add_card_gt_add_one`](../../FlenstedJensen/Defs.lean/12-card_lt_add_card_gt_add_one.md#frag-38791fbd), [`HasLargeGap`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`two_mul_lowestKType`](../../FlenstedJensen/Defs.lean/14-two_mul_lowestKType.md#frag-bc38a68d), [`dsCoeff_eq_holMinors_lowestKType`](24-dsCoeff_eq_holMinors_lowestKType.md#frag-da261ba2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

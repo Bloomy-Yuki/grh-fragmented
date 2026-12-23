@@ -39,6 +39,7 @@ content_hash: 4209411b710c
 **Depends on:**
 - [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -66,7 +67,7 @@ lemma rho_fromCols_zero_doubleDatum (f f' : 𝒮 (S.hom T)) (X : Matrix m n (�
       doubleDatum f' ((S.hom T).ϱ (matrixToVec X) f) := by
   simp [doubleDatum_apply, rho_fromCols_boxProd]
 ```
-<sub>`frag:f7d5ae5a` · L202–207 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e), [`matrixToVec`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`doubleDatum`](04-doubleDatum.md#frag-c5322794), [`doubleDatum_apply`](08-doubleDatum_apply-and-2-more.md#frag-85c811aa) +1 more</sub>
+<sub>`frag:f7d5ae5a` · L202–207 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e), [`matrixToVec`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`doubleDatum`](04-doubleDatum.md#frag-c5322794) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

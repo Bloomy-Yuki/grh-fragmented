@@ -37,8 +37,9 @@ content_hash: 749a5e7a6f61
 
 **Depends on:**
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝒮`, `ω`, `vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finitePart`](45-finitePart.md#frag-ed11d073)
-- [`ω`, `vacElem`, `𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`omega_finHeisenbergOp`](08-exists_rho_integrated_eq-and-4-more.md#frag-65ff3e64)
@@ -69,7 +70,7 @@ TODO(agent): one line saying what this block is.
 /-- The finite part is stable under ω(1, g) for finite adelic points g of the unitary group. -/
 lemma omega_mem_finitePart (g : Gf E n) (hf : f ∈ V.finitePart) : V.ω (1, g) f ∈ V.finitePart := by
 ```
-<sub>`frag:657b8325` · L999–1000 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`finitePart`](45-finitePart.md#frag-ed11d073), [`ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e)</sub>
+<sub>`frag:657b8325` · L999–1000 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`finitePart`](45-finitePart.md#frag-ed11d073), [`ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +104,7 @@ TODO(agent): one line saying what this block is.
   | add f₁ f₂ _ _ h₁ h₂ => simpa using add_mem h₁ h₂
   | smul c f₁ _ h₁ => simpa using smul_mem _ c h₁
 ```
-<sub>`frag:5a5a914a` · L1002–1015 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`finitePart`](45-finitePart.md#frag-ed11d073), [`omega_finHeisenbergOp`](08-exists_rho_integrated_eq-and-4-more.md#frag-65ff3e64), [`omega_vacElem_sum`](44-omega_vacElem_sum.md#frag-d760df7d), [`finHeisenbergOp_mem_finitePart`](47-finHeisenbergOp_mem_finitePart.md#frag-2d0b6a93), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767)</sub>
+<sub>`frag:5a5a914a` · L1002–1015 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`finitePart`](45-finitePart.md#frag-ed11d073), [`omega_finHeisenbergOp`](08-exists_rho_integrated_eq-and-4-more.md#frag-65ff3e64), [`omega_vacElem_sum`](44-omega_vacElem_sum.md#frag-d760df7d), [`finHeisenbergOp_mem_finitePart`](47-finHeisenbergOp_mem_finitePart.md#frag-2d0b6a93) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

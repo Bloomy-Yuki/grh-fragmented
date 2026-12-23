@@ -36,10 +36,11 @@ content_hash: e8c069b027b0
 **Source:** [`src/Lib/Weil/MixedModel/SchwartzBruhat.lean` L371–376](../../../../../../src/Lib/Weil/MixedModel/SchwartzBruhat.lean#L371-L376) · **File overview:** [SchwartzBruhat.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsSchwartzBruhat`](03-IsSchwartzBruhat.md#frag-6331077d)
 - [`cosetIndicator`](04-detOn-and-1-more.md#frag-3cc17f35)
 - [`isSchwartzBruhat_boxIndicator`](12-isSchwartzBruhat_boxIndicator.md#frag-1ebe1078)
+- [`comp_mulVec`](14-comp_add-and-1-more.md#frag-ef4a6634)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -60,7 +61,7 @@ instance (t : (𝔸f E)ˣ) (z : n → 𝔸f E) :
   -- `using!`: simp unfolds `boxIndicator` only in the goal, and unfolding it in the term times out.
   simpa [sub_eq_add_neg] using! (isSchwartzBruhat_boxIndicator.comp_add _).comp_mulVec (.scalar _ _)
 ```
-<sub>`frag:dba99500` · L371–376 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsSchwartzBruhat`](03-IsSchwartzBruhat.md#frag-6331077d), [`cosetIndicator`](04-detOn-and-1-more.md#frag-3cc17f35), [`isSchwartzBruhat_boxIndicator`](12-isSchwartzBruhat_boxIndicator.md#frag-1ebe1078)</sub>
+<sub>`frag:dba99500` · L371–376 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsSchwartzBruhat`](03-IsSchwartzBruhat.md#frag-6331077d), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`cosetIndicator`](04-detOn-and-1-more.md#frag-3cc17f35), [`isSchwartzBruhat_boxIndicator`](12-isSchwartzBruhat_boxIndicator.md#frag-1ebe1078), [`comp_mulVec`](14-comp_add-and-1-more.md#frag-ef4a6634)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

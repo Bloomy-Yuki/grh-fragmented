@@ -37,8 +37,8 @@ content_hash: cd1bba34cd4e
 
 **Depends on:**
 - [`conjGal`](../../../GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
+- [`Ω`, `ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`conjPlace`](34-conjPlace.md#frag-76b9f220)
 - [`IsFrob.conjPlace_conjGal`, `conjPlace_conjPlace`](35-conjPlace_conjPlace-and-2-more.md#frag-f9449b05)
 - [`IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) · `src/Lib/ClassField/Places/GaloisDefs.lean`
@@ -71,7 +71,7 @@ lemma conjGal_mem_inertiaGroup_iff :
     IsFrob.conjPlace_conjGal hg
   rwa [conjPlace_conjPlace, conjGal_conjGal] at h_frob
 ```
-<sub>`frag:10145c31` · L888–898 · uses [`conjGal`](../../../GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0), [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`conjPlace`](34-conjPlace.md#frag-76b9f220), [`IsFrob.conjPlace_conjGal`](35-conjPlace_conjPlace-and-2-more.md#frag-f9449b05), [`IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`conjPlace_conjPlace`](35-conjPlace_conjPlace-and-2-more.md#frag-0e650719), [`conjGal_conjGal`](32-idOrConjInv_true-and-5-more.md#frag-d445d8c1)</sub>
+<sub>`frag:10145c31` · L888–898 · uses [`conjGal`](../../../GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`conjPlace`](34-conjPlace.md#frag-76b9f220), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsFrob.conjPlace_conjGal`](35-conjPlace_conjPlace-and-2-more.md#frag-f9449b05), [`IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`conjPlace_conjPlace`](35-conjPlace_conjPlace-and-2-more.md#frag-0e650719) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

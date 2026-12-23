@@ -36,10 +36,14 @@ content_hash: d4afdd2224fc
 **Source:** [`src/Lib/Shimura/GoodReduction/TorsionSizes.lean` L175–197](../../../../../../src/Lib/Shimura/GoodReduction/TorsionSizes.lean#L175-L197) · **File overview:** [TorsionSizes.lean](README.md)
 
 **Depends on:**
-- [`LatticeForm.sizes`, `torsionPoints`, `IsAmpleType`, `LatticeForm.sizeAt`](02-torsionPoints-and-5-more.md#frag-c66c26ef)
+- [`torsionPoints`, `LatticeForm.sizes`, `IsAmpleType`, `LatticeForm.sizeAt`](02-torsionPoints-and-5-more.md#frag-a7d03d66)
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsPosRiemann`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`IsAppellHumbert.exp_riemannForm_pow_eq_one`](../../ComplexTheta/AppellHumbertData.lean/24-IsAppellHumbert.exp_riemannForm_pow_eq_one.md#frag-51b55bb1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`sizeAt_mul`](05-sizeAt_mul-and-2-more.md#frag-8a6f367a)
+- [`_root_.New.IsAppellHumbert.sizeAt_thetaShift`](07-_root_.New.IsAppellHumbert.sizeAt_thetaShift.md#frag-4e906c45)
 - [`thetaSpace.mul`](../../ComplexTheta/AppellHumbertData.lean/31-thetaSpace.mul.md#frag-17abc6f4) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`IsAppellHumbert.thetaShift_mem`](../../ComplexTheta/AppellHumbertData.lean/28-IsAppellHumbert.thetaShift_mem.md#frag-e7f6d768) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
 - [`hasShiftBound_one_of_ker`](../MultiplicativeNorm.lean/20-hasShiftBound_one_of_ker.md#frag-1e82d6cb) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
@@ -63,7 +67,7 @@ TODO(agent): one line saying what this block is.
 lemma mul_shift_mem_sizes (hφ : φ ∈ B.sizes v) (hψ : ψ ∈ B'.sizes v) (w : ↥(torsionPoints L)) :
     (fun x : ↥(torsionPoints L) ↦ φ x * ψ (x + w)) ∈ (B + B').sizes v := by
 ```
-<sub>`frag:76b69db7` · L175–178 · uses [`LatticeForm.sizes`](02-torsionPoints-and-5-more.md#frag-c66c26ef), [`torsionPoints`](02-torsionPoints-and-5-more.md#frag-a7d03d66)</sub>
+<sub>`frag:76b69db7` · L175–178 · uses [`torsionPoints`](02-torsionPoints-and-5-more.md#frag-a7d03d66), [`LatticeForm.sizes`](02-torsionPoints-and-5-more.md#frag-c66c26ef), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +105,7 @@ TODO(agent): one line saying what this block is.
     rw [sizeAt_mul, Pi.mul_apply, hB'.sizeAt_thetaShift ⟨w, r, hr, hrw⟩ x]
   exact h_eq.subst (sizes.of_mem_thetaSpace h_ample (mul hf (hB'.thetaShift_mem hg w)))
 ```
-<sub>`frag:e14e6ef0` · L180–197 · uses [`IsPosRiemann`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`IsAmpleType`](02-torsionPoints-and-5-more.md#frag-7bd6e9a9), [`torsionPoints`](02-torsionPoints-and-5-more.md#frag-a7d03d66), [`LatticeForm.sizeAt`](02-torsionPoints-and-5-more.md#frag-d7b2e9ec), [`sizeAt_mul`](05-sizeAt_mul-and-2-more.md#frag-8a6f367a), [`LatticeForm.sizes`](02-torsionPoints-and-5-more.md#frag-c66c26ef), [`thetaSpace.mul`](../../ComplexTheta/AppellHumbertData.lean/31-thetaSpace.mul.md#frag-17abc6f4)</sub>
+<sub>`frag:e14e6ef0` · L180–197 · uses [`IsPosRiemann`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert.exp_riemannForm_pow_eq_one`](../../ComplexTheta/AppellHumbertData.lean/24-IsAppellHumbert.exp_riemannForm_pow_eq_one.md#frag-51b55bb1), [`IsAmpleType`](02-torsionPoints-and-5-more.md#frag-7bd6e9a9), [`torsionPoints`](02-torsionPoints-and-5-more.md#frag-a7d03d66), [`LatticeForm.sizeAt`](02-torsionPoints-and-5-more.md#frag-d7b2e9ec), [`sizeAt_mul`](05-sizeAt_mul-and-2-more.md#frag-8a6f367a), [`_root_.New.IsAppellHumbert.sizeAt_thetaShift`](07-_root_.New.IsAppellHumbert.sizeAt_thetaShift.md#frag-4e906c45) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

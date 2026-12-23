@@ -38,7 +38,11 @@ content_hash: 9c6d279e4717
 
 **Depends on:**
 - [`IsOffLevel`](08-IsOffLevel.md#frag-5302fd23)
+- [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca)
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212)
+- [`TaylorWilesPlaces`](02-TaylorWilesPlaces.md#frag-89eab70b)
 - [`integralEnd`](10-FormEnd-and-1-more.md#frag-88d23ded)
 - [`localOperators`](25-localOperators.md#frag-d128e847)
 - [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -62,6 +66,8 @@ content_hash: 9c6d279e4717
 - [`reindexGL_atPlace_mem_proIwahori_of_mem_levelOf`](32-reindexGL_atPlace_mem_proIwahori_of_mem_levelOf.md#frag-77ee101c)
 - [`ofSplitPlace`](../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`localGroupAlgebra_le_endPreserving`](06-localGroupAlgebra_le_endPreserving.md#frag-2694e2d0)
+- [`IsHeckeFunction.heckeFun_mem`](../../Adelic/Hecke/Basic.lean/23-IsHeckeFunction.heckeFun_mem.md#frag-76d28c55) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`Gf.atPlace`](../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`exists_aevalHecke_weightedSum`](../../../New/Congruences/FirstOrder/TiedTraces.lean/30-exists_aevalHecke_weightedSum.md#frag-b23ccbb8) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
@@ -95,7 +101,7 @@ lemma exists_localOperators_aeval_hecke (hQ : ∀ j : J, D.IsOffLevel ![] (Q.pla
       ∀ y : ↥(formsOfLevel Q.place),
         (b.val y).val = aeval (heckeCoset ρ.ρ proIwahori g) G (a.val y).val := by
 ```
-<sub>`frag:40f241dc` · L701–718 · uses [`IsOffLevel`](08-IsOffLevel.md#frag-5302fd23), [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`integralEnd`](10-FormEnd-and-1-more.md#frag-88d23ded), [`localOperators`](25-localOperators.md#frag-d128e847), [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`EllAdicIntegers`](../Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af), [`Patching.localFormRep`](../LocalGlobal/LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28), [`formsOfLevel`](07-repOff-and-2-more.md#frag-a63a3713) +1 more</sub>
+<sub>`frag:40f241dc` · L701–718 · uses [`IsOffLevel`](08-IsOffLevel.md#frag-5302fd23), [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`TaylorWilesPlaces`](02-TaylorWilesPlaces.md#frag-89eab70b), [`integralEnd`](10-FormEnd-and-1-more.md#frag-88d23ded), [`localOperators`](25-localOperators.md#frag-d128e847) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -166,7 +172,7 @@ TODO(agent): one line saying what this block is.
   refine ⟨b, ⟨⟨T, T_local⟩ * a', fun y ↦ ?_⟩, fun y ↦ rfl⟩
   exact congrArg T (ha' y)
 ```
-<sub>`frag:a720f3ac` · L720–770 · uses [`localGroupAlgebra`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-b1a07e28), [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`endPreserving`](../Main/AllRanks.lean/15-endPreserving.md#frag-fdfd424d), [`EllAdicIntegers`](../Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af), [`levelSpace`](../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`heckeFun_mem_localGroupAlgebra`](../Main/AllRanks.lean/20-heckeFun_mem_localGroupAlgebra.md#frag-f857d7b0), [`isHeckeFunction_doubleCoset`](../../Adelic/Hecke/Basic.lean/15-isHeckeFunction_doubleCoset.md#frag-bd2a1df9), [`isOpen_proIwahori`](../../LocalGL/Iwahori/ParahoricStructure.lean/11-isOpen_proIwahori.md#frag-835c013c) +15 more</sub>
+<sub>`frag:a720f3ac` · L720–770 · uses [`localGroupAlgebra`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-b1a07e28), [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`TaylorWilesPlaces`](02-TaylorWilesPlaces.md#frag-89eab70b), [`endPreserving`](../Main/AllRanks.lean/15-endPreserving.md#frag-fdfd424d), [`EllAdicIntegers`](../Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af), [`levelSpace`](../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`heckeFun_mem_localGroupAlgebra`](../Main/AllRanks.lean/20-heckeFun_mem_localGroupAlgebra.md#frag-f857d7b0), [`isHeckeFunction_doubleCoset`](../../Adelic/Hecke/Basic.lean/15-isHeckeFunction_doubleCoset.md#frag-bd2a1df9) +21 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

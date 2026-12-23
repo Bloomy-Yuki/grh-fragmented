@@ -38,6 +38,7 @@ content_hash: 03d6a44e4e10
 
 **Depends on:**
 - [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Bumps`](../RightDerivatives.lean/20-Bumps-and-1-more.md#frag-81203c6f) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
 - [`smear`](../RightDerivatives.lean/23-smear.md#frag-0573cecc) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
@@ -71,7 +72,7 @@ theorem inner_smear_rightRegularL2_toL2_dsGenerator (hg : l.HasLargeGap A)
   (integral_inner (integrable_bump_inv_smul _ α
     (hg.continuous_rightRegularL2_toL2_dsGenerator.comp (continuous_const_mul g))) w).symm
 ```
-<sub>`frag:9f62f855` · L658–666 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`Bumps`](../RightDerivatives.lean/20-Bumps-and-1-more.md#frag-81203c6f), [`smear`](../RightDerivatives.lean/23-smear.md#frag-0573cecc), [`New.rightRegularL2`](02-New.rightRegularL2.md#frag-92c9286a), [`toL2`](23-toL2.md#frag-3ea926e1), [`HCParam.dsGenerator`](12-HCParam.DsModule-and-2-more.md#frag-28ebd08e), [`continuous_rightRegularL2_toL2_dsGenerator`](25-inner_toL2_rightRegularL2-and-1-more.md#frag-af263894) +1 more</sub>
+<sub>`frag:9f62f855` · L658–666 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`Bumps`](../RightDerivatives.lean/20-Bumps-and-1-more.md#frag-81203c6f), [`smear`](../RightDerivatives.lean/23-smear.md#frag-0573cecc), [`New.rightRegularL2`](02-New.rightRegularL2.md#frag-92c9286a), [`toL2`](23-toL2.md#frag-3ea926e1), [`HCParam.dsGenerator`](12-HCParam.DsModule-and-2-more.md#frag-28ebd08e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

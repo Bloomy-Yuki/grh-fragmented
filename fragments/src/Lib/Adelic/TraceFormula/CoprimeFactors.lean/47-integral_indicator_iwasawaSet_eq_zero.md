@@ -38,8 +38,10 @@ content_hash: 1c41a2e4473d
 
 **Depends on:**
 - [`LocField`, `LocInt`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf`, `localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`radicalHom`](../../../General/LinearAlgebra/IdempotentRadical.lean/04-radicalHom.md#frag-c2332a7e) · `src/Lib/General/LinearAlgebra/IdempotentRadical.lean`
 - [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`iwasawaSet`](07-iwasawaSet.md#frag-56eff167)
@@ -76,7 +78,7 @@ lemma integral_indicator_iwasawaSet_eq_zero (μ : Measure (GL n (LocField w))) [
     ∫ g : GL n (LocField w), (iwasawaSet hε (LocInt w).toSubring).indicator
       (fun g : GL n (LocField w) ↦ φ (ofSplitPlace hw g * y * (ofSplitPlace hw g)⁻¹)) g ∂μ = 0 := by
 ```
-<sub>`frag:63d52a73` · L788–802 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`radicalHom`](../../../General/LinearAlgebra/IdempotentRadical.lean/04-radicalHom.md#frag-c2332a7e), [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`iwasawaSet`](07-iwasawaSet.md#frag-56eff167), [`LocInt`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8)</sub>
+<sub>`frag:63d52a73` · L788–802 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`radicalHom`](../../../General/LinearAlgebra/IdempotentRadical.lean/04-radicalHom.md#frag-c2332a7e), [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +118,7 @@ TODO(agent): one line saying what this block is.
       _ = 0 := by simp [h_translate]
   simpa using h_card
 ```
-<sub>`frag:d83ef1fb` · L804–823 · uses [`radicalHom`](../../../General/LinearAlgebra/IdempotentRadical.lean/04-radicalHom.md#frag-c2332a7e), [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`exists_conj_eq_mul_radicalHom`](45-exists_conj_eq_mul_radicalHom.md#frag-f39ecda9), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`iwasawaSet`](07-iwasawaSet.md#frag-56eff167), [`LocInt`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`sum_indicator_iwasawaSet_mul_eq_zero`](46-sum_indicator_iwasawaSet_mul_eq_zero.md#frag-871cc21c), [`map_mul_right_eq_self_of_mem_range_radicalHom`](44-map_mul_right_eq_self_of_mem_range_radicalHom.md#frag-c99eabec)</sub>
+<sub>`frag:d83ef1fb` · L804–823 · uses [`radicalHom`](../../../General/LinearAlgebra/IdempotentRadical.lean/04-radicalHom.md#frag-c2332a7e), [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`exists_conj_eq_mul_radicalHom`](45-exists_conj_eq_mul_radicalHom.md#frag-f39ecda9), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`iwasawaSet`](07-iwasawaSet.md#frag-56eff167), [`LocInt`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

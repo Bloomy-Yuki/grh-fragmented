@@ -48,7 +48,12 @@ content_hash: 3fe40ade1b27
 - [`absIntegrallyClosedSubrings.isUnit_natCast_of_isUnit`](09-absIntegrallyClosedSubrings.isUnit_natCast_of_isUnit.md#frag-2356780d)
 - [`absIntegrallyClosedSubrings.exists_valuationSubring_mem_range_comap`](22-absIntegrallyClosedSubrings.exists_valuationSubring_mem_rang.md#frag-087e9110)
 - [`absIntegrallyClosedSubrings.IsSplitting`](23-absIntegrallyClosedSubrings.IsSplitting.md#frag-d3af5e88)
-- [`absIntegrallyClosedSubrings.isSplitting_of_integralClosureAdjoin`](27-absIntegrallyClosedSubrings.isSplitting_of_integralClosureAd.md#frag-4bbb3260)
+- [`absIntegrallyClosedSubrings.IsSplitting.left_le`, `absIntegrallyClosedSubrings.IsSplitting.right_le`](24-absIntegrallyClosedSubrings.IsSplitting.left_le-and-1-more.md#frag-ed81eafd)
+- [`absIntegrallyClosedSubrings.IsSplitting.inf_eq`](25-absIntegrallyClosedSubrings.IsSplitting.inf_eq.md#frag-82e89d7a)
+- [`absIntegrallyClosedSubrings.IsSplitting.mem_range_comap_or`](26-absIntegrallyClosedSubrings.IsSplitting.mem_range_comap_or.md#frag-8955aaa1)
+- [`absIntegrallyClosedSubrings.isSplitting_of_integralClosureAdjoin`](27-absIntegrallyClosedSubrings.isSplitting_of_integralClosureAd.md#frag-988fecac)
+- [`absIntegrallyClosedSubrings.IsSplitting.eq_zero_of_map_eq_zero`](28-absIntegrallyClosedSubrings.IsSplitting.eq_zero_of_map_eq_ze.md#frag-d3fc59d7)
+- [`absIntegrallyClosedSubrings.IsSplitting.exists_map_eq_and_map_eq`](29-absIntegrallyClosedSubrings.IsSplitting.exists_map_eq_and_ma.md#frag-6672bd02)
 - [`absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietorisExact`](30-absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietor.md#frag-899d9e0e)
 - [`New.Variety.absIntegrallyClosedSubrings.exists_cocone_iSup`](../Theorem.lean/02-New.Variety.absIntegrallyClosedSubrings.exists_cocone_iSup.md#frag-3382a28b) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`New.Variety.ResiduePlace.extendedIdeal_le_ker_residueValue_comp`](../Theorem.lean/05-New.Variety.ResiduePlace.extendedIdeal_le_ker_residueValue_c.md#frag-975d39a6) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`

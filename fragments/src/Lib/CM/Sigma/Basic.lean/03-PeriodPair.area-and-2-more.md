@@ -39,11 +39,20 @@ content_hash: 1279844b1173
 - [`ThetaTori.LatticeForm`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
+- [`CMLattice.IsComplexMultiplicationData`](../../ChowlaSelberg.lean/08-CMLattice.IsComplexMultiplicationData.md#frag-8fe5d06b) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`CMLattice.riemannZeta₁_mul_entireL_eq_sum`](../../ChowlaSelberg.lean/16-CMLattice.riemannZeta1_mul_entireL_eq_sum.md#frag-1ca5a372) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`CMLattice.sum_kronecker_terms`](../../ChowlaSelberg.lean/17-CMLattice.sum_kronecker_terms.md#frag-d21c586d) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`CMLattice.prod_area_mul_norm_disc_galConjugate`](../../ChowlaSelberg.lean/19-CMLattice.prod_area_mul_norm_disc_galConjugate.md#frag-6adf6815) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`CMLattice.chowla_selberg`](../../ChowlaSelberg.lean/20-CMLattice.chowla_selberg.md#frag-b1fc1043) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`QuadField.area_eq_of_eq_scaledIdeal`](../../GoodReduction.lean/15-QuadField.area_eq_of_eq_scaledIdeal.md#frag-e0948090) · `src/Lib/CM/GoodReduction.lean`
 - [`New.kronecker_limit`](../../KroneckerLimit.lean/22-New.kronecker_limit.md#frag-9f0a0fd0) · `src/Lib/CM/KroneckerLimit.lean`
 - [`area_pos`](04-area_pos.md#frag-e129ebc3)
 - [`exists_isIsogeny_of_mul_mem_lattice`](08-exists_isIsogeny_of_mul_mem_lattice.md#frag-1d09ab3d)
 - [`area_eq_norm_sq_mul_abs_im`](42-area_eq_norm_sq_mul_abs_im.md#frag-910c1dd3)
+- [`norm_gal_periodFactor_div_mul_areaScale_sq`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/26-norm_gal_periodFactor_div_mul_areaScale_sq.md#frag-3f98f17d) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`exists_isJetConjugate_translates`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/31-exists_isJetConjugate_translates.md#frag-c015c68a) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`norm_jetScale_sq`](../../../../New/Derivatives/Vacuum/Scale.lean/07-norm_jetScale_sq.md#frag-b1ca885c) · `src/New/Derivatives/Vacuum/Scale.lean`
+- [`area_mul_norm_chowlaSelbergUnit_sq`](../../../../New/Derivatives/Vacuum/TightFrames.lean/05-norm_iota_chowlaSelbergUnit-and-1-more.md#frag-997da8f8) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`hermitianForm_apply`](06-sigmaSign_neg-and-5-more.md#frag-ae06c921)
 - [`hermitianForm_mul_of_isIsogeny`](../ThetaSections.lean/26-hermitianForm_mul_of_isIsogeny.md#frag-7c8c0753) · `src/Lib/CM/Sigma/ThetaSections.lean`
 <!-- /frag:links -->

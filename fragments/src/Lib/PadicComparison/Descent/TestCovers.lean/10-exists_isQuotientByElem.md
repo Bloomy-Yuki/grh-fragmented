@@ -100,7 +100,7 @@ TODO(agent): one line saying what this block is.
     ⟨_, f.liftOfSurjective_comp hf_surj g (hf_ker.trans ((span_singleton_le_iff_mem _).mpr hg))⟩
   exact ⟨g₀, h_fac, fun g' hg' ↦ (AlgHom.cancel_right hf_surj).mp (hg'.trans h_fac.symm)⟩
 ```
-<sub>`frag:2fea12ed` · L179–195 · uses [`cellPoint`](02-cellPoint.md#frag-68892dc3), [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`ProdRing`](../TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654)</sub>
+<sub>`frag:2fea12ed` · L179–195 · uses [`cellPoint`](02-cellPoint.md#frag-68892dc3), [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`ProdRing`](../TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654), [`PadicTest`](../TestCategory.lean/13-PadicTest.md#frag-23861aed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

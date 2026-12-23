@@ -37,6 +37,7 @@ content_hash: 14e4ab42f8cc
 
 **Depends on:**
 - [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`New.HasPrimitiveRoot5040.exists_sq_eq_q_of_inert`](07-New.HasPrimitiveRoot5040.isSplit_of_two_mem-and-1-more.md#frag-7b9e7a5a)
 
@@ -77,7 +78,7 @@ lemma New.isSplit_of_q_prime (hq_prime : w.q.Prime) : w.IsSplit := by
 
 end InertResidue
 ```
-<sub>`frag:0681a882` · L183–192 · uses [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`New.HasPrimitiveRoot5040.exists_sq_eq_q_of_inert`](07-New.HasPrimitiveRoot5040.isSplit_of_two_mem-and-1-more.md#frag-7b9e7a5a)</sub>
+<sub>`frag:0681a882` · L183–192 · uses [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`New.HasPrimitiveRoot5040.exists_sq_eq_q_of_inert`](07-New.HasPrimitiveRoot5040.isSplit_of_two_mem-and-1-more.md#frag-7b9e7a5a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,7 +38,13 @@ content_hash: 4e7e8b797796
 
 **Depends on:**
 - [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4)
+- [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7)
+- [`Coeffs`](06-Coeffs.md#frag-44653798)
+- [`galMonoid`](../KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`letterProj`](13-kisinModule-and-9-more.md#frag-8951ef17)
+- [`Letter`](05-Letter-and-5-more.md#frag-4adbc929)
 - [`smul_letterProj`](21-smul_letterProj.md#frag-1617aa80)
 
 **Used by:**
@@ -68,7 +74,7 @@ lemma gal_smul_letterProj (x : L.Ambient) :
   rw [← hγ]
   exact (fixes γ).1 _
 ```
-<sub>`frag:59350947` · L498–505 · uses [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`letterProj`](13-kisinModule-and-9-more.md#frag-8951ef17), [`smul_letterProj`](21-smul_letterProj.md#frag-1617aa80)</sub>
+<sub>`frag:59350947` · L498–505 · uses [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`galMonoid`](../KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`letterProj`](13-kisinModule-and-9-more.md#frag-8951ef17), [`Letter`](05-Letter-and-5-more.md#frag-4adbc929) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

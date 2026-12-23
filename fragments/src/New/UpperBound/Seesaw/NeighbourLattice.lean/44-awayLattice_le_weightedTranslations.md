@@ -37,7 +37,7 @@ content_hash: 725a3d0bcaf2
 **Source:** [`src/New/UpperBound/Seesaw/NeighbourLattice.lean` L897–912](../../../../../../src/New/UpperBound/Seesaw/NeighbourLattice.lean#L897-L912) · **File overview:** [NeighbourLattice.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7)
 - [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
@@ -79,7 +79,7 @@ lemma awayLattice_le_weightedTranslations {π : (𝔸f E)ˣ} {β : Ô E} {δ : �
   exact mem_Ô.1 (mul_mem (hκ.selfOrConj_mul_mem i.1)
     ((mem_neighbourLattice_iff_of_mem_vanishingAbove hπ hκ hx_zero).1 hx i)) w
 ```
-<sub>`frag:34476ac9` · L897–912 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027), [`awayLattice`](31-kroneckerOne-and-4-more.md#frag-434ced3e), [`weightedTranslations`](../AdmissibleCombinations.lean/06-weightedTranslations-and-1-more.md#frag-88f2c668), [`selfOrConj`](02-selfOrConj.md#frag-7aa67988) +3 more</sub>
+<sub>`frag:34476ac9` · L897–912 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027), [`awayLattice`](31-kroneckerOne-and-4-more.md#frag-434ced3e), [`weightedTranslations`](../AdmissibleCombinations.lean/06-weightedTranslations-and-1-more.md#frag-88f2c668) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

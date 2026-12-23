@@ -37,14 +37,18 @@ content_hash: 58846e6cf4fb
 
 **Depends on:**
 - [`IsPlaceOver`, `IsFrob`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`residueCard`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-6e90084f) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`isLocalGalois_decompGroup`, `residueCard_fixedFieldOf_decompGroup`](25-isLocalGalois_decompGroup-and-2-more.md#frag-37966a40)
+- [`New.IsLocalGalois.frobenius_spec`](../LocalFields.lean/04-New.IsLocalGalois.frobenius_spec.md#frag-407601ca) · `src/Lib/ClassField/Places/LocalFields.lean`
 
 **Used by:**
 - [`length_localCocycles_le`](../../GaloisCohomology/TameSelmerCocycles.lean/09-length_localCocycles_le.md#frag-7037e816) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
+- [`sum_ord_smul_frob_eq_zero`](../../Global/ExistenceTheorem.lean/10-sum_ord_smul_frob_eq_zero.md#frag-37904347) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`isRoot_hecke_chain`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/12-isRoot_hecke_chain.md#frag-6cd131bf) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
 - [`eventually_span_eq_top_and_exists_scalar_of_tame_pair`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/15-eventually_span_eq_top_and_exists_scalar_of_tame_pair.md#frag-f2d4b329) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 <!-- /frag:links -->
 
@@ -67,7 +71,7 @@ lemma exists_isFrob (h : IsPlaceOver A v) : ∃ φ : Γ, IsFrob A v.q φ := by
   rw [h.residueCard_fixedFieldOf_decompGroup Γ] at hφ
   exact ⟨φ, hφ⟩
 ```
-<sub>`frag:0cf15049` · L680–688 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`IsFrob`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`residueCard`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-6e90084f), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`isLocalGalois_decompGroup`](25-isLocalGalois_decompGroup-and-2-more.md#frag-37966a40), [`residueCard_fixedFieldOf_decompGroup`](25-isLocalGalois_decompGroup-and-2-more.md#frag-1d0471b1)</sub>
+<sub>`frag:0cf15049` · L680–688 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsFrob`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`residueCard`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-6e90084f), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

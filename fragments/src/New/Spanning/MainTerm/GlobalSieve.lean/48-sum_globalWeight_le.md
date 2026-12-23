@@ -36,7 +36,10 @@ content_hash: a6d2b3c8e615
 **Source:** [`src/New/Spanning/MainTerm/GlobalSieve.lean` L1123–1158](../../../../../../src/New/Spanning/MainTerm/GlobalSieve.lean#L1123-L1158) · **File overview:** [GlobalSieve.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 - [`globalWeight`](43-globalWeight.md#frag-045ebe9b)
 - [`scaledHead`](22-GlobalHead-and-6-more.md#frag-de5f7606)
@@ -70,7 +73,7 @@ lemma sum_globalWeight_le [S.IsAdmissible] {A : Finset Eˣ}
     ∑ p : Fin i → A, S.globalWeight T i (S.scaledHead T p 1) ≤
       S.b ^ (130 * 𝔰.n ^ 9 * numInfPlaces E) := by
 ```
-<sub>`frag:1c914de7` · L1123–1131 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b), [`globalWeight`](43-globalWeight.md#frag-045ebe9b), [`scaledHead`](22-GlobalHead-and-6-more.md#frag-de5f7606), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
+<sub>`frag:1c914de7` · L1123–1131 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b), [`globalWeight`](43-globalWeight.md#frag-045ebe9b), [`scaledHead`](22-GlobalHead-and-6-more.md#frag-de5f7606), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +119,7 @@ TODO(agent): one line saying what this block is.
       simp only [Shape.n, hm]
       lia
 ```
-<sub>`frag:a9efd7ce` · L1133–1158 · uses [`globalWeight`](43-globalWeight.md#frag-045ebe9b), [`scaledHead`](22-GlobalHead-and-6-more.md#frag-de5f7606), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`encard_le_of_isIntegral_norm_le`](../../RemainingTerms/Box.lean/03-encard_le_of_isIntegral_norm_le.md#frag-ad60d9da), [`headProduct`](38-headProduct.md#frag-9ebe0044), [`isIntegral_headProduct_and_norm_le`](46-isIntegral_headProduct_and_norm_le.md#frag-07bdfc39), [`headProduct_injective`](40-headProduct_injective.md#frag-6138cd0e), [`globalWeight_scaledHead_le`](47-globalWeight_scaledHead_le.md#frag-91e37db8)</sub>
+<sub>`frag:a9efd7ce` · L1133–1158 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`globalWeight`](43-globalWeight.md#frag-045ebe9b), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`scaledHead`](22-GlobalHead-and-6-more.md#frag-de5f7606), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`encard_le_of_isIntegral_norm_le`](../../RemainingTerms/Box.lean/03-encard_le_of_isIntegral_norm_le.md#frag-ad60d9da), [`headProduct`](38-headProduct.md#frag-9ebe0044) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

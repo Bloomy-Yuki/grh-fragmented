@@ -36,8 +36,8 @@ content_hash: 7ccab3f90c6c
 **Source:** [`src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean` L991–1007](../../../../../../src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean#L991-L1007) · **File overview:** [CrystallineRings.lean](README.md)
 
 **Depends on:**
+- [`BdRPlus`, `BPlus`](02-Amax-and-3-more.md#frag-7138838b)
 - [`thetaBdR`](40-thetaEquiv-and-1-more.md#frag-67f976d9)
-- [`BPlus`, `BdRPlus`](02-Amax-and-3-more.md#frag-786feb02)
 - [`thetaBPlus`](18-actBmax-and-3-more.md#frag-080ec7f0)
 - [`thetaBPlus_surjective`](20-thetaBPlus_surjective.md#frag-b716534b)
 - [`thetaBdR_algebraMap_BPlus`](41-thetaBdR_algebraMap_BPlus-and-3-more.md#frag-eeee0c62)
@@ -47,6 +47,7 @@ content_hash: 7ccab3f90c6c
 
 **Used by:**
 - [`exists_isHodgeFrame`](../../Crystalline/HodgeTateJumps.lean/09-exists_isHodgeFrame.md#frag-5bcd8a08) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`mul_mem_hodgeFil_iff_of_not_frobE_dvd`](../../Kisin/KummerChartDeRham.lean/16-mul_mem_hodgeFil_iff_of_not_frobE_dvd.md#frag-f4a1b4e5) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`New.Period.exists_norm_thetaBdR_mul_le`](../../Limit/TraceLimit.lean/02-New.Period.exists_norm_thetaBdR_mul_le.md#frag-02c41807) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`BdRPlus.exists_associated_xi_pow`](45-BdRPlus.exists_associated_xi_pow.md#frag-82c39d16)
 - [`BdR.exists_sub_mem_of_smul_sub_mem`](../../TateSen.lean/17-BdR.exists_sub_mem_of_smul_sub_mem.md#frag-5f361128) · `src/Lib/PadicHodge/TateSen.lean`
@@ -65,7 +66,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma BdRPlus.isUnit_iff : IsUnit x ↔ thetaBdR x ≠ 0 := by
 ```
-<sub>`frag:7cdb8a59` · L991–993 · uses [`thetaBdR`](40-thetaEquiv-and-1-more.md#frag-67f976d9)</sub>
+<sub>`frag:7cdb8a59` · L991–993 · uses [`BdRPlus`](02-Amax-and-3-more.md#frag-7138838b), [`thetaBdR`](40-thetaEquiv-and-1-more.md#frag-67f976d9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +99,7 @@ TODO(agent): one line saying what this block is.
       @isUnit_of_dvd_sub _ _ _ _ _ isAdicComplete isUnit_one h_dvd
     exact isUnit_of_mul_isUnit_left h_unit
 ```
-<sub>`frag:0b7f0b7e` · L995–1007 · uses [`thetaBdR`](40-thetaEquiv-and-1-more.md#frag-67f976d9), [`BPlus`](02-Amax-and-3-more.md#frag-786feb02), [`thetaBPlus`](18-actBmax-and-3-more.md#frag-080ec7f0), [`thetaBPlus_surjective`](20-thetaBPlus_surjective.md#frag-b716534b), [`thetaBdR_algebraMap_BPlus`](41-thetaBdR_algebraMap_BPlus-and-3-more.md#frag-eeee0c62), [`BdRPlus`](02-Amax-and-3-more.md#frag-7138838b), [`thetaBdR_eq_zero_iff`](43-thetaBdR_eq_zero_iff.md#frag-13165d27), [`isUnit_of_dvd_sub`](../../../General/Algebra/AdicCompletion.lean/11-smodEq_span_pow_iff_dvd-and-2-more.md#frag-ef06137c) +1 more</sub>
+<sub>`frag:0b7f0b7e` · L995–1007 · uses [`thetaBdR`](40-thetaEquiv-and-1-more.md#frag-67f976d9), [`BPlus`](02-Amax-and-3-more.md#frag-786feb02), [`thetaBPlus`](18-actBmax-and-3-more.md#frag-080ec7f0), [`BdRPlus`](02-Amax-and-3-more.md#frag-7138838b), [`thetaBPlus_surjective`](20-thetaBPlus_surjective.md#frag-b716534b), [`thetaBdR_algebraMap_BPlus`](41-thetaBdR_algebraMap_BPlus-and-3-more.md#frag-eeee0c62), [`thetaBdR_eq_zero_iff`](43-thetaBdR_eq_zero_iff.md#frag-13165d27), [`isUnit_of_dvd_sub`](../../../General/Algebra/AdicCompletion.lean/11-smodEq_span_pow_iff_dvd-and-2-more.md#frag-ef06137c) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

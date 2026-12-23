@@ -36,9 +36,11 @@ content_hash: 276403a2474f
 **Source:** [`src/Lib/Adelic/AutomorphicForms/Basic.lean` L248–262](../../../../../../src/Lib/Adelic/AutomorphicForms/Basic.lean#L248-L262) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
-- [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G`, `GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsForm`](06-petersson-and-1-more.md#frag-bd30ff02)
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`isForm_zero`](13-isForm_zero.md#frag-6fa333dc)
+- [`IsForm.smul_add_smul`](14-IsForm.smul_add_smul.md#frag-c72a59a8)
 
 **Used by:**
 - [`formRep`](21-formRep.md#frag-67b3dc7b)
@@ -85,6 +87,7 @@ content_hash: 276403a2474f
 - [`Exchange.IsSeesawMatched`](../../../Weil/Seesaw.lean/27-Exchange.IsSeesawMatched.md#frag-b90ab2bc) · `src/Lib/Weil/Seesaw.lean`
 - [`Exchange.seesaw_periods`](../../../Weil/Seesaw.lean/28-Exchange.seesaw_periods.md#frag-530d2ac5) · `src/Lib/Weil/Seesaw.lean`
 - [`hasHeckePolynomial_formLift`](../../../Weil/Unramified/HeckeTransfer.lean/25-hasHeckePolynomial_formLift.md#frag-dca9387b) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`exists_isMainSummand_descentPair`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/16-exists_isMainSummand_descentPair.md#frag-e14de469) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 - [`gridLevelForms`](../../../../New/Determinant/AuxiliaryForms/PathData.lean/14-levelIndex-and-1-more.md#frag-d20fb086) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`formNegEquiv_apply_neg`, `formNegEquiv_formRep`](../../../../New/Determinant/Chain/TriangleLifts.lean/04-formNegEquiv_apply_neg-and-1-more.md#frag-742319f1) · `src/New/Determinant/Chain/TriangleLifts.lean`
 - [`Exchange.modTransposedLift_eq_sum`](../../../../New/Determinant/Chain/TriangleLifts.lean/05-Exchange.modTransposedLift_eq_sum.md#frag-bbd846b9) · `src/New/Determinant/Chain/TriangleLifts.lean`
@@ -99,6 +102,7 @@ content_hash: 276403a2474f
 - [`exists_sum_pairLift_comp_pairTransposedLift_eq_smul`](../../../../New/Determinant/Exchange/OneSquare.lean/28-exists_sum_pairLift_comp_pairTransposedLift_eq_smul.md#frag-9f83da65) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`equivariant_and_exists_sum_eq_of_areMatched`](../../../../New/Determinant/Exchange/OneSquare.lean/29-equivariant_and_exists_sum_eq_of_areMatched.md#frag-93fa1b76) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`one_square_identity_of_isEdgeFamily`](../../../../New/Determinant/Exchange/OneSquare.lean/30-one_square_identity_of_isEdgeFamily.md#frag-86fea685) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`exists_hasSum_rallisTerm_inner_singleLift`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/45-exists_hasSum_rallisTerm_inner_singleLift.md#frag-a06304be) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`exists_heckeAlgebra_inner_eq_inner_translate`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/03-exists_heckeAlgebra_inner_eq_inner_translate.md#frag-702ca601) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
 - [`heckeSplit_mem_principalForms`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/09-principalForms_le_sphericalAt-and-1-more.md#frag-ba2f30c5) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
 - [`commute_heckeAlgebra_principalRep`](../../../../New/Spanning/Multiplicities/HeckeEigensystems.lean/30-commute_heckeAlgebra_principalRep.md#frag-748f5230) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
@@ -127,7 +131,7 @@ def formSubmodule : Submodule ℂ (G E s → ℂ) :=
   ofLinearComb {F : G E s → ℂ | V.IsForm e F} ⟨0, isForm_zero V e⟩ fun F hF F' hF' a b ↦
     show V.IsForm e (a • F + b • F') from hF.smul_add_smul V e hF' a b
 ```
-<sub>`frag:3ee856e1` · L248–251 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsForm`](06-petersson-and-1-more.md#frag-bd30ff02), [`isForm_zero`](13-isForm_zero.md#frag-6fa333dc)</sub>
+<sub>`frag:3ee856e1` · L248–251 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsForm`](06-petersson-and-1-more.md#frag-bd30ff02), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`isForm_zero`](13-isForm_zero.md#frag-6fa333dc), [`IsForm.smul_add_smul`](14-IsForm.smul_add_smul.md#frag-c72a59a8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -152,7 +156,7 @@ def Form : Type :=
   V.formSubmodule e
   deriving AddCommGroup, Module ℂ
 ```
-<sub>`frag:191f786d` · L254–258 · uses [`formSubmodule`](#frag-3ee856e1)</sub>
+<sub>`frag:191f786d` · L254–258 · uses [`formSubmodule`](#frag-3ee856e1), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -174,7 +178,7 @@ TODO(agent): one line saying what this block is.
 -- A form is read as a function on the adelic points.
 instance : CoeFun (V.Form e) fun _ : V.Form e ↦ G E s → ℂ := ⟨(·.val)⟩
 ```
-<sub>`frag:254fa066` · L261–262 · uses [`Form`](#frag-191f786d), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba)</sub>
+<sub>`frag:254fa066` · L261–262 · uses [`Form`](#frag-191f786d), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

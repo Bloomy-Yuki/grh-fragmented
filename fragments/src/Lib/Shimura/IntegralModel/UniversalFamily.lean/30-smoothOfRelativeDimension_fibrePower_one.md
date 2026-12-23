@@ -39,6 +39,8 @@ content_hash: 9129a34320e6
 **Depends on:**
 - [`abelianDim`](../../Uniformisation/AdelicFrames.lean/05-abelianDim.md#frag-30740bc4) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`Variety.UniversalFamily`](11-Variety.UniversalFamily.md#frag-c3a3f954)
 - [`NonzeroTorsion`](../../HeckeTower/Model.lean/35-NonzeroTorsion-and-1-more.md#frag-6683433c) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`smooth_fibrePower`](29-smooth_fibrePower.md#frag-ff41d087)
 
@@ -64,7 +66,7 @@ private lemma smoothOfRelativeDimension_fibrePower_one (ν : ℕ) :
   have h_empty : IsEmpty (NonzeroTorsion (E := E) 1 D.Index) := ⟨by simp⟩
   exact smooth_fibrePower (Equiv.emptySum _ _)
 ```
-<sub>`frag:8ce9d8e8` · L1030–1036 · uses [`abelianDim`](../../Uniformisation/AdelicFrames.lean/05-abelianDim.md#frag-30740bc4), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`NonzeroTorsion`](../../HeckeTower/Model.lean/35-NonzeroTorsion-and-1-more.md#frag-6683433c), [`smooth_fibrePower`](29-smooth_fibrePower.md#frag-ff41d087)</sub>
+<sub>`frag:8ce9d8e8` · L1030–1036 · uses [`abelianDim`](../../Uniformisation/AdelicFrames.lean/05-abelianDim.md#frag-30740bc4), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`Variety.UniversalFamily`](11-Variety.UniversalFamily.md#frag-c3a3f954), [`NonzeroTorsion`](../../HeckeTower/Model.lean/35-NonzeroTorsion-and-1-more.md#frag-6683433c), [`smooth_fibrePower`](29-smooth_fibrePower.md#frag-ff41d087)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

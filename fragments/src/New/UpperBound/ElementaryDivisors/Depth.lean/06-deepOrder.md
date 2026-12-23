@@ -37,6 +37,7 @@ content_hash: ff953ea8d7d8
 
 **Depends on:**
 - [`P`, `deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
 - [`prod_deepOrder_le`](07-prod_deepOrder_le.md#frag-465026aa)
@@ -66,7 +67,7 @@ variable [NeZero N]
 def deepOrder (r : ℕ) (v : Fin k × ZMod N) : ℕ :=
   T.P ^ (T.deepIndicator r v * if 2 * r ≤ v.1 then 2 * r else 1)
 ```
-<sub>`frag:88175184` · L101–108 · uses [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3)</sub>
+<sub>`frag:88175184` · L101–108 · uses [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

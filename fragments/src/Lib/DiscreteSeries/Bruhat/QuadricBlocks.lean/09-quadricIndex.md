@@ -37,6 +37,7 @@ content_hash: 32062eb00cb1
 
 **Depends on:**
 - [`skewPart`](../../../General/Measure/QuadricDisintegration.lean/04-skewPart-and-4-more.md#frag-68df0977) · `src/Lib/General/Measure/QuadricDisintegration.lean`
+- [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 
 **Used by:**
 - [`IsDisintegration.lintegral_quadricIndex`](11-IsDisintegration.lintegral_quadricIndex.md#frag-812f93da)
@@ -58,7 +59,7 @@ content_hash: 32062eb00cb1
 δ the skew unit of the place. It is δr if r is hermitian. -/
 def quadricIndex (r : A) : skewAdjoint A := skewPart (P.element * P.skewUnit * r)
 ```
-<sub>`frag:6b278f27` · L114–116 · uses [`skewPart`](../../../General/Measure/QuadricDisintegration.lean/04-skewPart-and-4-more.md#frag-68df0977)</sub>
+<sub>`frag:6b278f27` · L114–116 · uses [`skewPart`](../../../General/Measure/QuadricDisintegration.lean/04-skewPart-and-4-more.md#frag-68df0977), [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

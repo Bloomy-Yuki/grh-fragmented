@@ -37,7 +37,10 @@ Two size records for the shifted weights: $\kappa_0\le e^{2}b$, and any lower bo
 
 **Depends on:**
 - [`HasLogUpper`, `HasLogLower`](../Magnitudes.lean/07-HasLogUpper-and-1-more.md#frag-fd810c6c) · `src/New/Reduction/Data/Magnitudes.lean`
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`liftWeight`](../AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`Φ`](../AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`hasLogUpper_of_le_of_nonneg`](../Magnitudes.lean/18-hasLogUpper_of_abs_le-and-1-more.md#frag-ed6169bd) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`liftWeight_le_two_mul_b`](07-liftWeight_le_weight_add-and-1-more.md#frag-910b283b)
 - [`hasLogLower_of_le`](../Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-fc2064c2) · `src/New/Reduction/Data/Magnitudes.lean`
@@ -61,7 +64,7 @@ instance : D.HasLogUpper (D.liftWeight 0 σ) (2 + D.logB) :=
   hasLogUpper_of_le_of_nonneg (D.liftWeight_le_two_mul_b (Nat.zero_le (2 * D.m)) σ)
     (D.liftWeight 0 σ).cast_nonneg
 ```
-<sub>`frag:785431a7` · L131–134 · uses [`HasLogUpper`](../Magnitudes.lean/07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`liftWeight`](../AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`hasLogUpper_of_le_of_nonneg`](../Magnitudes.lean/18-hasLogUpper_of_abs_le-and-1-more.md#frag-ed6169bd), [`liftWeight_le_two_mul_b`](07-liftWeight_le_weight_add-and-1-more.md#frag-910b283b)</sub>
+<sub>`frag:785431a7` · L131–134 · uses [`HasLogUpper`](../Magnitudes.lean/07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`liftWeight`](../AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`Φ`](../AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`hasLogUpper_of_le_of_nonneg`](../Magnitudes.lean/18-hasLogUpper_of_abs_le-and-1-more.md#frag-ed6169bd), [`liftWeight_le_two_mul_b`](07-liftWeight_le_weight_add-and-1-more.md#frag-910b283b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -83,7 +86,7 @@ instance {l : ℝ} [D.HasLogLower (D.weight σ) l] : D.HasLogLower (D.liftWeight
   D.hasLogLower_of_le <| (D.weight_le_liftWeight_sub j σ).trans
     (sub_le_self _ D.halfGap.cast_nonneg)
 ```
-<sub>`frag:1ff6f655` · L137–141 · uses [`HasLogLower`](../Magnitudes.lean/07-HasLogUpper-and-1-more.md#frag-d2c0b94d), [`liftWeight`](../AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`hasLogLower_of_le`](../Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-fc2064c2), [`weight_le_liftWeight_sub`](04-weight_le_b-and-2-more.md#frag-b2befefd), [`halfGap`](../AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25)</sub>
+<sub>`frag:1ff6f655` · L137–141 · uses [`HasLogLower`](../Magnitudes.lean/07-HasLogUpper-and-1-more.md#frag-d2c0b94d), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`liftWeight`](../AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`hasLogLower_of_le`](../Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-fc2064c2), [`weight_le_liftWeight_sub`](04-weight_le_b-and-2-more.md#frag-b2befefd), [`halfGap`](../AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

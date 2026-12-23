@@ -94,7 +94,7 @@ TODO(agent): one line saying what this block is.
   rw [twistedTranslate, twistedTranslate, thetaShift_apply, thetaShift_apply, h_form, h_form,
     mul_add]
 ```
-<sub>`frag:b4de4b6d` · L482–488 · uses [`hermitianForm_mul_of_isIsogeny`](26-hermitianForm_mul_of_isIsogeny.md#frag-7c8c0753), [`twistedTranslate`](../Basic.lean/40-fragment-and-7-more.md#frag-01840604)</sub>
+<sub>`frag:b4de4b6d` · L482–488 · uses [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`hermitianForm_mul_of_isIsogeny`](26-hermitianForm_mul_of_isIsogeny.md#frag-7c8c0753), [`twistedTranslate`](../Basic.lean/40-fragment-and-7-more.md#frag-01840604)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: 31cfa44586d7
 
 **Depends on:**
 - [`rootDisc`, `x`, `f`, `Φ`, `E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-04dfbc26) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`deltaE`](../PrimeDecomposition.lean/22-deltaE.md#frag-d2b0ae4d) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`prod_deltaE_eq_rootDiscr_pow`](../PrimeDecomposition.lean/24-prod_deltaE_eq_rootDiscr_pow.md#frag-74301870) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`hasLogLower_iff`, `hasLogUpper_iff`](../../../Reduction/Data/Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-70e84684) · `src/New/Reduction/Data/Magnitudes.lean`
@@ -59,7 +61,7 @@ TODO(agent): one line saying what this block is.
 /-- The root discriminant `rd_E = D.rootDisc` of the field `E = D.E` lies in `[x ^ 10, x ^ 12]`. -/
 lemma rootDisc_mem_Icc : D.rootDisc ∈ Set.Icc (D.x ^ 10) (D.x ^ 12) := by
 ```
-<sub>`frag:7822227a` · L474–475 · uses [`rootDisc`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-04dfbc26), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d)</sub>
+<sub>`frag:7822227a` · L474–475 · uses [`rootDisc`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-04dfbc26), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +93,7 @@ TODO(agent): one line saying what this block is.
   · refine le_of_pow_le_pow_left₀ (ne D.f) (by positivity) ?_
     grw [h_prod, h_upper, prod_const, card_univ]
 ```
-<sub>`frag:30deddd9` · L477–488 · uses [`rootDisc`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-04dfbc26), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`deltaE`](../PrimeDecomposition.lean/22-deltaE.md#frag-d2b0ae4d), [`prod_deltaE_eq_rootDiscr_pow`](../PrimeDecomposition.lean/24-prod_deltaE_eq_rootDiscr_pow.md#frag-74301870), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`hasLogLower_iff`](../../../Reduction/Data/Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-70e84684), [`hasLogBound_deltaE`](21-hasLogBound_deltaE.md#frag-ae085237) +3 more</sub>
+<sub>`frag:30deddd9` · L477–488 · uses [`rootDisc`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-04dfbc26), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`deltaE`](../PrimeDecomposition.lean/22-deltaE.md#frag-d2b0ae4d), [`prod_deltaE_eq_rootDiscr_pow`](../PrimeDecomposition.lean/24-prod_deltaE_eq_rootDiscr_pow.md#frag-74301870), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

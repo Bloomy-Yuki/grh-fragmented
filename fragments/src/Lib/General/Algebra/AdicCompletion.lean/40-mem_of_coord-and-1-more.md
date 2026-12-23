@@ -36,9 +36,12 @@ content_hash: f0e687bcef57
 **Source:** [`src/Lib/General/Algebra/AdicCompletion.lean` L753–769](../../../../../../src/Lib/General/Algebra/AdicCompletion.lean#L753-L769) · **File overview:** [AdicCompletion.lean](README.md)
 
 **Depends on:**
+- [`Lift.AdicBasis`](34-Lift.AdicBasis.md#frag-02bfae41)
 - [`eventually_sub_sum_mem`](39-eventually_sub_sum_mem.md#frag-2c51114a)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`bijective_pullₗ_toCrysBaseChange`](../../../PadicComparison/Crystalline/ComparisonMap.lean/34-bijective_pulll_toCrysBaseChange.md#frag-a86d6d70) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`isKilledBy`](../../../PadicHodge/Limit/TraceLimit.lean/25-isKilledBy.md#frag-89ffec65) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 <!-- /frag:links -->
 
 <a id="frag-484364d8"></a>
@@ -59,7 +62,7 @@ lemma mem_of_coord {P : Submodule S A} {n : ℕ} {y : A} (hP : I ^ n • ⊤ ≤
   obtain ⟨F, hF⟩ := (c.eventually_sub_sum_mem y n).exists
   exact (sub_mem_iff_left P (sum_mem fun i _ ↦ h i)).1 (hP hF)
 ```
-<sub>`frag:484364d8` · L753–760 · uses [`eventually_sub_sum_mem`](39-eventually_sub_sum_mem.md#frag-2c51114a)</sub>
+<sub>`frag:484364d8` · L753–760 · uses [`Lift.AdicBasis`](34-Lift.AdicBasis.md#frag-02bfae41), [`eventually_sub_sum_mem`](39-eventually_sub_sum_mem.md#frag-2c51114a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +89,7 @@ lemma eq_zero_of_coord [H : IsHausdorff I A] {y : A} (h : ∀ i : c.Index, c.coo
 
 end New.Lift.AdicBasis
 ```
-<sub>`frag:89b33c89` · L763–769 · uses [`mem_of_coord`](#frag-484364d8)</sub>
+<sub>`frag:89b33c89` · L763–769 · uses [`Lift.AdicBasis`](34-Lift.AdicBasis.md#frag-02bfae41), [`mem_of_coord`](#frag-484364d8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

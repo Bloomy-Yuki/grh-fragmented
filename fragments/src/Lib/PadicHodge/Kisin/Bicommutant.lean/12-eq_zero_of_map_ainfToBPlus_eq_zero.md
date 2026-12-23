@@ -45,6 +45,7 @@ content_hash: 4a2890ef12ab
 - [`mu`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`BPlus.exists_Ainf_approx`](../../PeriodRings/CrystallineRings.lean/33-BPlus.exists_Ainf_approx.md#frag-4495ba30) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`map_p_pow_mul`](03-map_p_pow_mul-and-1-more.md#frag-ec0b4415)
+- [`BPlus.isUnit_p`](../../PeriodRings/CrystallineRings.lean/06-BPlus.isUnit_p.md#frag-50e6e314) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 
 **Used by:**
 - [`smul_extendToBPlus_mem_bicommutant`](13-smul_extendToBPlus_mem_bicommutant.md#frag-7b0abd07)
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
       mul_assoc]
   exact mul_left_cancel₀ (pow_ne_zero m isUnit_p.ne_zero) hG_eq
 ```
-<sub>`frag:5ecf385e` · L240–250 · uses [`eq_zero_of_p_pow_amaxImage`](02-eq_zero_of_p_pow_amaxImage.md#frag-0736f89e), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`amaxImage`](../../PeriodRings/CrystallineRings.lean/03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877), [`mu`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9), [`BPlus.exists_Ainf_approx`](../../PeriodRings/CrystallineRings.lean/33-BPlus.exists_Ainf_approx.md#frag-4495ba30), [`map_p_pow_mul`](03-map_p_pow_mul-and-1-more.md#frag-ec0b4415)</sub>
+<sub>`frag:5ecf385e` · L240–250 · uses [`eq_zero_of_p_pow_amaxImage`](02-eq_zero_of_p_pow_amaxImage.md#frag-0736f89e), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`amaxImage`](../../PeriodRings/CrystallineRings.lean/03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877), [`mu`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9), [`BPlus.exists_Ainf_approx`](../../PeriodRings/CrystallineRings.lean/33-BPlus.exists_Ainf_approx.md#frag-4495ba30), [`map_p_pow_mul`](03-map_p_pow_mul-and-1-more.md#frag-ec0b4415) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

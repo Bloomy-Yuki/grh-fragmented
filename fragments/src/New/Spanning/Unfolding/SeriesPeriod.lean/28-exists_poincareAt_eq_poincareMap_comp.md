@@ -50,6 +50,7 @@ content_hash: a3b10ade7af1
 - [`sourceFormCoords`](../FillingAdmissible.lean/04-sourceFormCoords.md#frag-a5d8780a) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`gradingY`](../../../UpperBound/Seesaw/EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`j_ne_zero`](../../../../Lib/Weil/Construction/WeilData.lean/05-j_ne_zero.md#frag-d541df32) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`SourceForm`](../../../UpperBound/Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05) · `src/New/UpperBound/Objects/Columns.lean`
 - [`centralRep`](../../../UpperBound/Size/ShortColumns.lean/29-centralRep.md#frag-4f15abe0) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`latticeScale`](../../../UpperBound/Objects/Rows.lean/12-latticeScale-and-1-more.md#frag-76c8572d) · `src/New/UpperBound/Objects/Rows.lean`
@@ -59,6 +60,10 @@ content_hash: a3b10ade7af1
 - [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`inner_poincareAt`](../../../UpperBound/Objects/PoincareMap.lean/15-inner_poincareAt-and-1-more.md#frag-b35a2c9c) · `src/New/UpperBound/Objects/PoincareMap.lean`
+- [`IsForm`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`besselGroup`](../../../../Lib/Weil/Periods/Grading.lean/09-besselGroup.md#frag-1c1be7eb) · `src/Lib/Weil/Periods/Grading.lean`
+- [`sourceFn`](../../../../Lib/Weil/Periods/Equivariant.lean/23-sourceFn.md#frag-b6e5873a) · `src/Lib/Weil/Periods/Equivariant.lean`
+- [`besselMeasure`](../../../../Lib/Weil/Periods/BesselIntegral.lean/06-besselMeasure-and-3-more.md#frag-039abc3e) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 
 **Used by:**
 - [`besselPoint`, `besselForm`](29-besselPoint-and-2-more.md#frag-665c3aca)
@@ -142,7 +147,7 @@ TODO(agent): one line saying what this block is.
         rw [← D.filling_fits.coe_poincareMap]
         rfl
 ```
-<sub>`frag:312c1f4c` · L747–777 · uses [`gradingY`](../../../UpperBound/Seesaw/EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e), [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`filling_fits`](../FillingAdmissible.lean/02-filling_fits.md#frag-4a38336f), [`SourceForm`](../../../UpperBound/Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`centralRep`](../../../UpperBound/Size/ShortColumns.lean/29-centralRep.md#frag-4f15abe0), [`latticeScale`](../../../UpperBound/Objects/Rows.lean/12-latticeScale-and-1-more.md#frag-76c8572d), [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e) +12 more</sub>
+<sub>`frag:312c1f4c` · L747–777 · uses [`gradingY`](../../../UpperBound/Seesaw/EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e), [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`j_ne_zero`](../../../../Lib/Weil/Construction/WeilData.lean/05-j_ne_zero.md#frag-d541df32), [`filling_fits`](../FillingAdmissible.lean/02-filling_fits.md#frag-4a38336f), [`SourceForm`](../../../UpperBound/Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`centralRep`](../../../UpperBound/Size/ShortColumns.lean/29-centralRep.md#frag-4f15abe0), [`latticeScale`](../../../UpperBound/Objects/Rows.lean/12-latticeScale-and-1-more.md#frag-76c8572d) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

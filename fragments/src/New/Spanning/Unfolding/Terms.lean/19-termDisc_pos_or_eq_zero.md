@@ -37,6 +37,8 @@ content_hash: 8a494c8c61db
 
 **Depends on:**
 - [`G`, `frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`hasCellRank_last`](18-hasCellRank_last.md#frag-95af2401)
 - [`map_termDisc_eq_norm`](17-map_termDisc_eq_norm.md#frag-3fc77b32)
@@ -66,7 +68,7 @@ theorem termDisc_pos_or_eq_zero (γ : S.G E) :
   rw [map_termDisc_eq_norm, zero_lt_real, norm_pos_iff]
   exact (map_ne_zero (Φ v)).2 h_ne
 ```
-<sub>`frag:bb292f64` · L370–378 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`hasCellRank_last`](18-hasCellRank_last.md#frag-95af2401), [`map_termDisc_eq_norm`](17-map_termDisc_eq_norm.md#frag-3fc77b32)</sub>
+<sub>`frag:bb292f64` · L370–378 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`hasCellRank_last`](18-hasCellRank_last.md#frag-95af2401), [`map_termDisc_eq_norm`](17-map_termDisc_eq_norm.md#frag-3fc77b32)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

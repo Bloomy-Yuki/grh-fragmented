@@ -37,8 +37,9 @@ content_hash: ae8eb8a3c9a2
 
 **Depends on:**
 - [`IsFromU1`](../../../GaloisRep/Main/SelmerModules.lean/08-IsFromU1.md#frag-3661f793) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Ω`, `ClosurePlace`, `decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`decompGroup`, `Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localArtin`](../../GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`denseRange_localArtin`](../../Local/ArtinMap.lean/20-denseRange_localArtin.md#frag-a0a07ec5) · `src/Lib/ClassField/Local/ArtinMap.lean`
@@ -46,10 +47,11 @@ content_hash: ae8eb8a3c9a2
 - [`locIdele`, `ideleAt`, `idelesUnitOff`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`artinAt_eq_of_localArtin_eq`](../../Local/ArtinMap.lean/25-artinAt_eq_of_localArtin_eq.md#frag-69d29937) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`star_locIdele`](../../Local/ArtinMap.lean/02-star_locIdele.md#frag-02f0f5a0) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ideleAt_locIdele_of_ne`](../../Places/Ideles.lean/03-locIdele_apply_self-and-9-more.md#frag-f1bdb0bc) · `src/Lib/ClassField/Places/Ideles.lean`
 
 **Used by:**
+- [`ribet_columns`](../../../../New/Congruences/FirstOrder/RibetElement.lean/10-ribet_columns.md#frag-417810d7) · `src/New/Congruences/FirstOrder/RibetElement.lean`
+- [`IsTiedPrimes.insert_of_isNewAuxiliaryPrime`](../../../../New/Congruences/Selmer/SelmerData.lean/18-IsTiedPrimes.insert_of_isNewAuxiliaryPrime.md#frag-fce10610) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/07-SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe.md#frag-951cbcb4) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 <!-- /frag:links -->
 
@@ -71,7 +73,7 @@ lemma IsFromU1.eq_one_of_mem_decompGroup (h : IsFromU1 S I χ) (hv : v ∈ S)
     (hA : IsPlaceOver A v) (hg : g ∈ decompGroup Gal(Ω/E) A) :
     χ g = 1 := by
 ```
-<sub>`frag:4e97d682` · L933–940 · uses [`IsFromU1`](../../../GaloisRep/Main/SelmerModules.lean/08-IsFromU1.md#frag-3661f793), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e)</sub>
+<sub>`frag:4e97d682` · L933–940 · uses [`IsFromU1`](../../../GaloisRep/Main/SelmerModules.lean/08-IsFromU1.md#frag-3661f793), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +115,7 @@ TODO(agent): one line saying what this block is.
   · intro w hw
     simp [h_at_one _ _ w (Set.notMem_of_mem_sdiff hw)]
 ```
-<sub>`frag:aa600829` · L942–963 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`localArtin`](../../GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9), [`denseRange_localArtin`](../../Local/ArtinMap.lean/20-denseRange_localArtin.md#frag-a0a07ec5), [`artinMap`](../../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21), [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`artinAt_eq_of_localArtin_eq`](../../Local/ArtinMap.lean/25-artinAt_eq_of_localArtin_eq.md#frag-69d29937) +5 more</sub>
+<sub>`frag:aa600829` · L942–963 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`localArtin`](../../GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9), [`denseRange_localArtin`](../../Local/ArtinMap.lean/20-denseRange_localArtin.md#frag-a0a07ec5), [`artinMap`](../../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

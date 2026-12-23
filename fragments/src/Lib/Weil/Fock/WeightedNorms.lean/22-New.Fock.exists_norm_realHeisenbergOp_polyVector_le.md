@@ -44,6 +44,7 @@ content_hash: 7e11fa67e833
 - [`New.Heisenberg`](../../Construction/HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`New.Fock.hasDerivAt_realHeisenbergOp_realHeisenbergOp`](21-New.Fock.hasDerivAt_realHeisenbergOp_realHeisenbergOp.md#frag-2bb1be32)
+- [`HasDerivAt.map_clm`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-d942b259) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
 **Used by:**
 - [`New.Fock.exists_enorm_le_mul_fockMoment_of_norm_sub_le`](23-New.Fock.exists_enorm_le_mul_fockMoment_of_norm_sub_le.md#frag-195ec518)
@@ -151,7 +152,7 @@ TODO(agent): one line saying what this block is.
         simp only [m, mul_pow]
         ring
 ```
-<sub>`frag:66c8f38b` · L555–615 · uses [`polyVector`](../Basic.lean/26-polyVector.md#frag-5dc10160), [`Rep`](../../Construction/HeisenbergModel.lean/03-Rep.md#frag-1119c5ba), [`realHeisenbergOp`](../Basic.lean/22-fockSpace-and-4-more.md#frag-3aeb96c5), [`raiseOp`](../Basic.lean/05-raiseOp-and-4-more.md#frag-bd60e1f7), [`lowerOp`](../Basic.lean/05-raiseOp-and-4-more.md#frag-b32223b0), [`New.Heisenberg`](../../Construction/HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`heisenbergDeriv`](../Basic.lean/05-raiseOp-and-4-more.md#frag-e53e6949) +1 more</sub>
+<sub>`frag:66c8f38b` · L555–615 · uses [`polyVector`](../Basic.lean/26-polyVector.md#frag-5dc10160), [`Rep`](../../Construction/HeisenbergModel.lean/03-Rep.md#frag-1119c5ba), [`realHeisenbergOp`](../Basic.lean/22-fockSpace-and-4-more.md#frag-3aeb96c5), [`raiseOp`](../Basic.lean/05-raiseOp-and-4-more.md#frag-bd60e1f7), [`lowerOp`](../Basic.lean/05-raiseOp-and-4-more.md#frag-b32223b0), [`New.Heisenberg`](../../Construction/HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`heisenbergDeriv`](../Basic.lean/05-raiseOp-and-4-more.md#frag-e53e6949) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

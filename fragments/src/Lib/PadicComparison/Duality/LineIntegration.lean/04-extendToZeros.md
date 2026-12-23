@@ -38,10 +38,12 @@ content_hash: e3cf75f9fe85
 **Depends on:**
 - [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`abCoker`, `relFreeAb`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-4927a93c) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`TestOver`, `ringOf`, `locConstAlong`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`topPoints`, `atSectionMod`](02-projLinePow.component-and-3-more.md#frag-6119e1c7)
-- [`sectionLift`, `elementsProj`](../../../Cohomology/TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-6c2699c3) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`IdealFamily`](../../../Cohomology/TorsionTheories.lean/21-IdealFamily-and-1-more.md#frag-75bdbdb9) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`elementsProj`, `sectionLift`](../../../Cohomology/TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`Theory`](../../../Cohomology/TorsionTheories.lean/22-Theory.md#frag-faff0a9f) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`IdealFamily.zerosCoeff`](../../../Cohomology/TorsionTheories.lean/25-IdealFamily.zerosCoeff.md#frag-4abaee7f) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`locConstAlong`, `TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-e376fe5f) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`zerosEquiv`](03-zerosEquiv.md#frag-9f510dae)
 - [`pullbackAlong`](../../../Cohomology/Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
@@ -70,7 +72,7 @@ def extendToZeros :
         Θ.functor :=
   (I.zerosEquiv Θ q).symm.toAddMonoidHom.comp (pullbackAlong (I.atSectionMod q))
 ```
-<sub>`frag:ebc07f1c` · L120–128 · uses [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`abCoker`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-4927a93c), [`relFreeAb`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`topPoints`](02-projLinePow.component-and-3-more.md#frag-6119e1c7), [`sectionLift`](../../../Cohomology/TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-6c2699c3), [`IdealFamily.zerosCoeff`](../../../Cohomology/TorsionTheories.lean/25-IdealFamily.zerosCoeff.md#frag-4abaee7f), [`locConstAlong`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-e376fe5f), [`elementsProj`](../../../Cohomology/TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f) +4 more</sub>
+<sub>`frag:ebc07f1c` · L120–128 · uses [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`abCoker`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-4927a93c), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`relFreeAb`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`topPoints`](02-projLinePow.component-and-3-more.md#frag-6119e1c7), [`IdealFamily`](../../../Cohomology/TorsionTheories.lean/21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`ringOf`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`elementsProj`](../../../Cohomology/TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

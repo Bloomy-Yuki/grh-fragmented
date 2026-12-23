@@ -37,6 +37,7 @@ content_hash: b65b26e22169
 
 **Depends on:**
 - [`Filling.ratIntegralOff`, `ratToPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`dampedPower`](../SieveSystem.lean/02-dampedPower-and-1-more.md#frag-138fd9dc) · `src/New/Spanning/MainTerm/SieveSystem.lean`
 - [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`denomIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-96c85ece) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
@@ -73,7 +74,7 @@ lemma frequency_term_le {B : ℝ} (k : ℕ) {c : InfinitePlace E → ℂ} {x : I
         ((∏ v : InfinitePlace E, (max 1 ‖Φ v y‖)⁻¹ ^ 6) *
           (Ideal.absNorm (denominator y) : ℝ)⁻¹ ^ 3) := by
 ```
-<sub>`frag:f820a5bf` · L148–161 · uses [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b), [`dampedPower`](../SieveSystem.lean/02-dampedPower-and-1-more.md#frag-138fd9dc), [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`ratToPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-a7e71fdb), [`denomIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-96c85ece), [`denominator`](../Frequencies.lean/02-denominator.md#frag-623abaff)</sub>
+<sub>`frag:f820a5bf` · L148–161 · uses [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`dampedPower`](../SieveSystem.lean/02-dampedPower-and-1-more.md#frag-138fd9dc), [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`ratToPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-a7e71fdb), [`denomIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-96c85ece), [`denominator`](../Frequencies.lean/02-denominator.md#frag-623abaff)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +118,7 @@ TODO(agent): one line saying what this block is.
       rw [← mul_assoc, ← prod_pow, ← prod_mul_distrib]
     _ ≤ _ := by grw [h_inf, prod_mul_distrib, mul_assoc]
 ```
-<sub>`frag:b6940a37` · L163–186 · uses [`dampedPower`](../SieveSystem.lean/02-dampedPower-and-1-more.md#frag-138fd9dc), [`denominator`](../Frequencies.lean/02-denominator.md#frag-623abaff), [`denominator_ne_bot`](../Frequencies.lean/03-mem_denominator-and-1-more.md#frag-f6ba4615), [`denomIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-96c85ece), [`ratToPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-a7e71fdb), [`absNorm_denominator_le`](08-absNorm_denominator_le.md#frag-44aacebd), [`sqrt_genIndex_le_prod_norm`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/17-sqrt_genIndex_le_prod_norm.md#frag-57339fa1)</sub>
+<sub>`frag:b6940a37` · L163–186 · uses [`dampedPower`](../SieveSystem.lean/02-dampedPower-and-1-more.md#frag-138fd9dc), [`denominator`](../Frequencies.lean/02-denominator.md#frag-623abaff), [`denominator_ne_bot`](../Frequencies.lean/03-mem_denominator-and-1-more.md#frag-f6ba4615), [`denomIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-96c85ece), [`ratToPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-a7e71fdb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`absNorm_denominator_le`](08-absNorm_denominator_le.md#frag-44aacebd), [`sqrt_genIndex_le_prod_norm`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/17-sqrt_genIndex_le_prod_norm.md#frag-57339fa1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

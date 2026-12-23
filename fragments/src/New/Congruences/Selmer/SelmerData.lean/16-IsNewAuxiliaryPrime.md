@@ -134,7 +134,7 @@ structure IsNewAuxiliaryPrime (i : ι) (P : FinPlace E) (l : AuxPrimeData E (ℓ
   /-- `V i` holds at the Frobenius element `φ` and at `φ^{-c}`. -/
   apply_idOrConjInv_frob (b : Bool) : V i (idOrConjInv b l.frob)
 ```
-<sub>`frag:37d67d01` · L344–373 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`IsAuxPrimeDataAt`](../AuxiliaryPrimes.lean/03-IsAuxPrimeDataAt.md#frag-5fb5edf5), [`idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24)</sub>
+<sub>`frag:37d67d01` · L344–373 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`IsAuxPrimeDataAt`](../AuxiliaryPrimes.lean/03-IsAuxPrimeDataAt.md#frag-5fb5edf5), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

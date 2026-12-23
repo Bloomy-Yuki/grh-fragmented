@@ -39,9 +39,10 @@ content_hash: 50cdbe5450bb
 
 **Depends on:**
 - [`IsPeriodMatrix`](10-IsPeriodMatrix.md#frag-ec41f219)
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`E`](../Charts.lean/20-E.md#frag-8b1e2845) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
-- [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`E_ne_zero'`](11-E_ne_zero-and-1-more.md#frag-8a3313d6)
 
 **Used by:**
@@ -72,7 +73,7 @@ lemma mulVec_injective (hU : c.IsPeriodMatrix U h v) : Injective U.mulVec := by
     rw [← hW, det_mul, h_det, zero_mul]
   simp [smul_def (A := BPlus), c.E_ne_zero'] at h_det_eq
 ```
-<sub>`frag:72e683e4` · L366–375 · uses [`IsPeriodMatrix`](10-IsPeriodMatrix.md#frag-ec41f219), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`E_ne_zero'`](11-E_ne_zero-and-1-more.md#frag-8a3313d6)</sub>
+<sub>`frag:72e683e4` · L366–375 · uses [`IsPeriodMatrix`](10-IsPeriodMatrix.md#frag-ec41f219), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`E_ne_zero'`](11-E_ne_zero-and-1-more.md#frag-8a3313d6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +99,7 @@ lemma exists_mulVec_mulVec_eq_smul (hU : c.IsPeriodMatrix U h v) :
   obtain ⟨W, hW⟩ := hU.exists_mul_eq_smul_one
   exact ⟨W, fun x ↦ by rw [mulVec_mulVec, hW, smul_mulVec, one_mulVec]⟩
 ```
-<sub>`frag:ff5d6da7` · L378–383 · uses [`IsPeriodMatrix`](10-IsPeriodMatrix.md#frag-ec41f219), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492)</sub>
+<sub>`frag:ff5d6da7` · L378–383 · uses [`IsPeriodMatrix`](10-IsPeriodMatrix.md#frag-ec41f219), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

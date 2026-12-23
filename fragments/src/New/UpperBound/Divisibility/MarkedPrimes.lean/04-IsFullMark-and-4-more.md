@@ -42,13 +42,15 @@ content_hash: caa714214a85
 
 **Depends on:**
 - [`IsMarked`](03-IsMarked.md#frag-2ab13cba)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`E`, `Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8)
 - [`embValRing`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05) · `src/New/UpperBound/Objects/Columns.lean`
 - [`integralFormsAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/08-integralFormsAt.md#frag-d355b77f) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`Φ`, `E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
-- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
@@ -99,7 +101,7 @@ structure IsFullMark extends D.IsMarked Λ where
   /-- For each a-place, `Λ` contains its induced prime or the conjugate of that prime. -/
   mem_or_star_mem : ∀ τ ∈ D.aPlaces, inducedPlace τ ∈ Λ ∨ star (inducedPlace τ) ∈ Λ
 ```
-<sub>`frag:ae3e2280` · L72–76 · uses [`IsMarked`](03-IsMarked.md#frag-2ab13cba), [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8)</sub>
+<sub>`frag:ae3e2280` · L72–76 · uses [`IsMarked`](03-IsMarked.md#frag-2ab13cba), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +124,7 @@ TODO(agent): one line saying what this block is.
 abbrev integralSourceForms : Submodule embValRing D.SourceForm :=
   (integralFormsAt D.SourceForm 1).comap (D.SourceForm.subtype.restrictScalars embValRing)
 ```
-<sub>`frag:79dcc2fb` · L79–81 · uses [`embValRing`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`integralFormsAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/08-integralFormsAt.md#frag-d355b77f)</sub>
+<sub>`frag:79dcc2fb` · L79–81 · uses [`embValRing`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`integralFormsAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/08-integralFormsAt.md#frag-d355b77f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -146,7 +148,7 @@ open scoped Classical in
 lies in `Λ`. -/
 abbrev placesInducing : Finset D.Φ := {σ : D.Φ | inducedPlace σ ∈ Λ}
 ```
-<sub>`frag:de668c79` · L84–87 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8)</sub>
+<sub>`frag:de668c79` · L84–87 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -170,7 +172,7 @@ open scoped Classical in
 prime above `p` is conjugate to a prime of `Λ`. -/
 abbrev placesInducingConj : Finset D.Φ := {σ : D.Φ | star (inducedPlace σ) ∈ Λ}
 ```
-<sub>`frag:6014de8d` · L90–93 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8)</sub>
+<sub>`frag:6014de8d` · L90–93 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -194,7 +196,7 @@ open scoped Classical in
 `q₀`) that induce the prime `𝔩` at `ι`. -/
 def heckeScalingExponent (l : FinPlace D.E) : ℕ := D.a * #{τ ∈ D.aPlaces | inducedPlace τ = l}
 ```
-<sub>`frag:8010ccbd` · L96–99 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8)</sub>
+<sub>`frag:8010ccbd` · L96–99 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

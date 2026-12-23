@@ -37,6 +37,10 @@ content_hash: 5010f1b4053a
 **Source:** [`src/Lib/Shimura/ThetaModuli/PELThetaTori.lean` L687–692](../../../../../../src/Lib/Shimura/ThetaModuli/PELThetaTori.lean#L687-L692) · **File overview:** [PELThetaTori.lean](README.md)
 
 **Depends on:**
+- [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e)
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
+- [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704)
 - [`dualLattice_le_latticeOver_top`](33-dualLattice_le_latticeOver_top.md#frag-bb8241fe)
 - [`dualLattice_inf_latticeOver_top`](25-dualLattice_inf_latticeOver_top.md#frag-81a8d4fe)
@@ -70,7 +74,7 @@ lemma dualLattice_periodLattice : x.automorphyForm.dualLattice = x.latticeOver D
   rw [← inf_of_le_left x.dualLattice_le_latticeOver_top,
     x.dualLattice_inf_latticeOver_top D.mem_dualTorsion]
 ```
-<sub>`frag:7966289a` · L687–692 · uses [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`dualLattice_le_latticeOver_top`](33-dualLattice_le_latticeOver_top.md#frag-bb8241fe), [`dualLattice_inf_latticeOver_top`](25-dualLattice_inf_latticeOver_top.md#frag-81a8d4fe)</sub>
+<sub>`frag:7966289a` · L687–692 · uses [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`dualLattice_le_latticeOver_top`](33-dualLattice_le_latticeOver_top.md#frag-bb8241fe), [`dualLattice_inf_latticeOver_top`](25-dualLattice_inf_latticeOver_top.md#frag-81a8d4fe)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ The index bound can be weakened: if the family $y$ has index at most $\delta$ an
 
 **Depends on:**
 - [`IndexLe`](10-IndexLe.md#frag-7586ec63)
+- [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -56,7 +57,7 @@ lemma IndexLe.mono {y : S → V} {δ δ' : ℝ} (hy : L.IndexLe y δ) (hδ : δ 
   obtain ⟨e, he_nonneg, he_sum, hu⟩ := hy
   exact ⟨e, he_nonneg, fun U hU ↦ (he_sum U hU).trans hδ, hu⟩
 ```
-<sub>`frag:b3bee9c4` · L184–188 · uses [`IndexLe`](10-IndexLe.md#frag-7586ec63)</sub>
+<sub>`frag:b3bee9c4` · L184–188 · uses [`IndexLe`](10-IndexLe.md#frag-7586ec63), [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

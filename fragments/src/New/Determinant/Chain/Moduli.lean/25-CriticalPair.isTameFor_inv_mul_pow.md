@@ -38,6 +38,8 @@ content_hash: a72474964d40
 
 **Depends on:**
 - [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`CriticalPair.IsRamified`](../../Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-5b128f09) · `src/New/Determinant/Twist/FitTwists.lean`
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
@@ -48,7 +50,10 @@ content_hash: a72474964d40
 - [`CriticalPair.isTameFor_mul_and_lValueProd_eq`](24-CriticalPair.isTameFor_mul_and_lValueProd_eq.md#frag-29f72ba2)
 - [`MFoldTwist.powTwist`](../../../Reduction/Data/LevelAndTwists.lean/24-MFoldTwist.powTwist.md#frag-5b981a53) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_squareLaw_grid_hasAbsUpToNormPower`](../../AuxiliaryForms/Turns.lean/28-exists_squareLaw_grid_hasAbsUpToNormPower.md#frag-2502717f) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`exists_triangleLift_triangleTransposedLift_comm`](../ChainNorms.lean/08-exists_triangleLift_triangleTransposedLift_comm.md#frag-24db30af) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_triangleLift_triangleReversedLift_comm`](../ChainNorms.lean/11-exists_triangleLift_triangleReversedLift_comm.md#frag-16ac2058) · `src/New/Determinant/Chain/ChainNorms.lean`
 <!-- /frag:links -->
 
 <a id="frag-c26d790e"></a>
@@ -75,7 +80,7 @@ end New.Data
 
 end
 ```
-<sub>`frag:c26d790e` · L460–473 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`CriticalPair.IsRamified`](../../Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-5b128f09), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`Exchange.IsTameFor`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/19-Exchange.IsTameFor.md#frag-30469a25), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Modulus.charOfTamePart`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/18-Modulus.charOfTamePart.md#frag-9ef1e76d) +2 more</sub>
+<sub>`frag:c26d790e` · L460–473 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`CriticalPair.IsRamified`](../../Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-5b128f09), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`Exchange.IsTameFor`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/19-Exchange.IsTameFor.md#frag-30469a25), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

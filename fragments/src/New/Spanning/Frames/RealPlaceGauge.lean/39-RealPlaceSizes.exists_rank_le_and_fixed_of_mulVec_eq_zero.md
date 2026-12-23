@@ -38,6 +38,7 @@ content_hash: 222cd0ddd7f4
 
 **Depends on:**
 - [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`, `J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d)
 - [`Shape.n`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -74,7 +75,7 @@ lemma RealPlaceSizes.exists_rank_le_and_fixed_of_mulVec_eq_zero (hF : RealPlaceS
           𝔰.J₁ *ᵥ g.val.val *ᵥ hF.complexData.orthonormalPart *ᵥ w =
             g.val.val *ᵥ hF.complexData.orthonormalPart *ᵥ w := by
 ```
-<sub>`frag:f0d74477` · L973–987 · uses [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97)</sub>
+<sub>`frag:f0d74477` · L973–987 · uses [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +116,7 @@ TODO(agent): one line saying what this block is.
     rintro g (rfl | rfl)
     exacts [hN _ hx, hN _ hxy]
 ```
-<sub>`frag:4368bcd4` · L989–1009 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d), [`J₁_mulVec_eq_self_of_apply_eq`](37-J1_mulVec_eq_self_of_apply_eq-and-1-more.md#frag-81329b39), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e)</sub>
+<sub>`frag:4368bcd4` · L989–1009 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d), [`J₁_mulVec_eq_self_of_apply_eq`](37-J1_mulVec_eq_self_of_apply_eq-and-1-more.md#frag-81329b39), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

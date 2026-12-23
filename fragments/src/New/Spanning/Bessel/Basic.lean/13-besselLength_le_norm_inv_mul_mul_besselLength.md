@@ -38,6 +38,7 @@ content_hash: 383dc915ad5c
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`besselLength`](02-besselLength.md#frag-39c24e8b)
 - [`besselLength_le_norm_mul_add_one`](10-besselLength_le_norm_mul_add_one.md#frag-337f96e1)
 - [`U.one_le_norm`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/20-U.one_le_norm.md#frag-68018655) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
@@ -60,7 +61,7 @@ TODO(agent): one line saying what this block is.
 lemma besselLength_le_norm_inv_mul_mul_besselLength (x y : 𝔰.G₁) :
     besselLength y ≤ ‖(x⁻¹ * y).val.val‖ * besselLength x := by
 ```
-<sub>`frag:c3df2119` · L161–163 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselLength`](02-besselLength.md#frag-39c24e8b)</sub>
+<sub>`frag:c3df2119` · L161–163 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`besselLength`](02-besselLength.md#frag-39c24e8b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

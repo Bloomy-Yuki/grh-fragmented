@@ -37,6 +37,7 @@ content_hash: d3f1b2ea6d39
 
 **Depends on:**
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`UnitriangularClasses`, `unitriangularOfClasses`](06-UnitriangularClasses-and-1-more.md#frag-537cca4a)
 - [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
@@ -73,7 +74,7 @@ private lemma existsUnique_inv_mul_mem_proIwahori {t : Fin N → (LocField w)ˣ}
     {k : GL (Fin N) (LocField w)} (hk : k ∈ proIwahori) :
     ∃! c : UnitriangularClasses t ht, (k * diagGL t)⁻¹ * (r c * diagGL t) ∈ proIwahori := by
 ```
-<sub>`frag:e805fce7` · L151–161 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a), [`UnitriangularClasses`](06-UnitriangularClasses-and-1-more.md#frag-537cca4a), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`unitriangularOfClasses`](06-UnitriangularClasses-and-1-more.md#frag-6027f61c), [`unitriangular`](../../../General/Groups/BesselGroups.lean/11-unitriangular.md#frag-1d4775f4), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88)</sub>
+<sub>`frag:e805fce7` · L151–161 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a), [`UnitriangularClasses`](06-UnitriangularClasses-and-1-more.md#frag-537cca4a), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`unitriangularOfClasses`](06-UnitriangularClasses-and-1-more.md#frag-6027f61c), [`unitriangular`](../../../General/Groups/BesselGroups.lean/11-unitriangular.md#frag-1d4775f4), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -137,7 +138,7 @@ TODO(agent): one line saying what this block is.
     exact Ideal.Quotient.eq.mp (congrFun hcd ⟨(i, j), hij⟩)
   exact (existsUnique_congr h_iff).mpr (h_inj.bijective_of_finite.existsUnique 0)
 ```
-<sub>`frag:5e366c27` · L163–206 · uses [`unitriangular`](../../../General/Groups/BesselGroups.lean/11-unitriangular.md#frag-1d4775f4), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`exists_unipotent_conj_mem_proIwahori`](../ParahoricStructure.lean/24-exists_unipotent_conj_mem_proIwahori.md#frag-f318bebe), [`UnitriangularClasses`](06-UnitriangularClasses-and-1-more.md#frag-537cca4a), [`mem_proIwahori`](../ParahoricStructure.lean/18-mem_proIwahori.md#frag-b147059e), [`conj_mem_unitriangular`](../../../General/Groups/BesselGroups.lean/13-conj_mem_unitriangular.md#frag-49dd2a07) +3 more</sub>
+<sub>`frag:5e366c27` · L163–206 · uses [`unitriangular`](../../../General/Groups/BesselGroups.lean/11-unitriangular.md#frag-1d4775f4), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`exists_unipotent_conj_mem_proIwahori`](../ParahoricStructure.lean/24-exists_unipotent_conj_mem_proIwahori.md#frag-f318bebe), [`UnitriangularClasses`](06-UnitriangularClasses-and-1-more.md#frag-537cca4a), [`mem_proIwahori`](../ParahoricStructure.lean/18-mem_proIwahori.md#frag-b147059e) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

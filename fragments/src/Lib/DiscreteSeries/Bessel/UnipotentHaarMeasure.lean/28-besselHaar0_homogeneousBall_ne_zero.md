@@ -38,10 +38,12 @@ content_hash: 43a2f9e6390d
 
 **Depends on:**
 - [`_root_.New.Shape.besselHaar₀`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`homogeneousBall`](24-homogeneousBall.md#frag-82b14026)
 - [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`eichlerVectors`, `eichlerScalars`](22-eichlerVectors-and-1-more.md#frag-98ffa8bd)
 - [`inclMatrix_gram_eq_zero`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-978f506c) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape.Form.besselU0`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`exists_tube`](36-exists_tube.md#frag-f5ce0f9f)
@@ -65,7 +67,7 @@ lemma besselHaar₀_homogeneousBall_ne_zero {ρ : ℝ} (hρ : 0 < ρ) :
     · simpa [eichlerScalars, inclMatrix_gram_eq_zero] using pow_pos hρ 2
   exact (measure_pos_of_mem_nhds _ h_nhds).ne'
 ```
-<sub>`frag:c7f4848a` · L833–840 · uses [`_root_.New.Shape.besselHaar₀`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b), [`homogeneousBall`](24-homogeneousBall.md#frag-82b14026), [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`eichlerVectors`](22-eichlerVectors-and-1-more.md#frag-98ffa8bd), [`inclMatrix_gram_eq_zero`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-978f506c), [`eichlerScalars`](22-eichlerVectors-and-1-more.md#frag-262e8161)</sub>
+<sub>`frag:c7f4848a` · L833–840 · uses [`_root_.New.Shape.besselHaar₀`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`homogeneousBall`](24-homogeneousBall.md#frag-82b14026), [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`eichlerVectors`](22-eichlerVectors-and-1-more.md#frag-98ffa8bd), [`inclMatrix_gram_eq_zero`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-978f506c), [`eichlerScalars`](22-eichlerVectors-and-1-more.md#frag-262e8161), [`Shape.Form.besselU0`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

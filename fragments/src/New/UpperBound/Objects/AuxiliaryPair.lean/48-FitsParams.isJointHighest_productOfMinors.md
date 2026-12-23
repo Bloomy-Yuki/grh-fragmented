@@ -45,6 +45,8 @@ content_hash: 98d41e306b92
 - [`productOfMinors`](45-productOfMinors.md#frag-ca0e519f)
 - [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`New.staircaseWeight`](../../../../Lib/Weil/Lift.lean/02-New.staircaseWeight-and-1-more.md#frag-c5b68b45) · `src/Lib/Weil/Lift.lean`
+- [`IsJointHighest`](../../../../Lib/DiscreteSeries/Theta/FockDualPair.lean/22-IsJointHighest.md#frag-b5ca0ab5) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`New.isJointHighest_prod_det_pow_staircaseWeight`](../../../../Lib/Weil/Lift.lean/07-New.isJointHighest_prod_det_pow_staircaseWeight.md#frag-681a1569) · `src/Lib/Weil/Lift.lean`
 - [`isHCParam_paramV`](37-isHCParam_paramV.md#frag-200955cd)
 - [`decreasingPosition`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-c9077270) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
@@ -82,7 +84,7 @@ lemma FitsParams.isJointHighest_productOfMinors {O : DescentPair E r n}
         (fun η : ℤˣ ↦ if η = 1 then O.colsPlus w else O.colsMinus w)
         (-((Fintype.card n / 2 : ℕ) + O.weight w))) := by
 ```
-<sub>`frag:11b881d0` · L941–954 · uses [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`FitsParams`](38-FitsParams.md#frag-021606db), [`FockDualPair.std`](../../../../Lib/DiscreteSeries/Theta/FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-37829be6), [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2), [`paramV`](36-paramV.md#frag-01c13f1b), [`productOfMinors`](45-productOfMinors.md#frag-ca0e519f), [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`New.staircaseWeight`](../../../../Lib/Weil/Lift.lean/02-New.staircaseWeight-and-1-more.md#frag-c5b68b45)</sub>
+<sub>`frag:11b881d0` · L941–954 · uses [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`FitsParams`](38-FitsParams.md#frag-021606db), [`FockDualPair.std`](../../../../Lib/DiscreteSeries/Theta/FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-37829be6), [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2), [`paramV`](36-paramV.md#frag-01c13f1b), [`productOfMinors`](45-productOfMinors.md#frag-ca0e519f), [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`New.staircaseWeight`](../../../../Lib/Weil/Lift.lean/02-New.staircaseWeight-and-1-more.md#frag-c5b68b45) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

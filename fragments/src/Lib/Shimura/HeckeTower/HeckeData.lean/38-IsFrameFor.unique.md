@@ -37,16 +37,17 @@ content_hash: c64ecf083d0c
 
 **Depends on:**
 - [`IsFrameFor`, `IsScalarFrame`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-a7f08d46) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`finAdeleIncl`](../../../Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-2fe2293e) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`gram_inv_of_gram_eq`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-9e132d70) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`adeleBasis`](../../../Adelic/Adeles/Basic.lean/90-adeleBasis.md#frag-eecb3581) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`adeleCombination_repr`](../../../Adelic/Adeles/Basic.lean/86-adeleCombination_repr-and-1-more.md#frag-926540ae) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsScalarFrame.eq_one_of_mem_levelGU`](36-IsScalarFrame.eq_one_of_mem_levelGU.md#frag-1577c205)
 - [`levelGU`](23-invHeckeIsogeny-and-2-more.md#frag-51e437ba)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsSignedFrameFor.conjTranspose_mul_mul_eq_smul`](39-IsSignedFrameFor.conjTranspose_mul_mul_eq_smul.md#frag-84da863a)
 <!-- /frag:links -->
 
 <a id="frag-f0b66b7d"></a>
@@ -68,7 +69,7 @@ lemma IsFrameFor.unique (w : InfinitePlace E) (h : IsFrameFor β x) (h' : IsFram
     (hpos : (β.map (Φ w)).PosDef) (hpos' : (β'.map (Φ w)).PosDef) :
     β' = β := by
 ```
-<sub>`frag:f0b66b7d` · L710–718 · uses [`IsFrameFor`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-a7f08d46)</sub>
+<sub>`frag:f0b66b7d` · L710–718 · uses [`IsFrameFor`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-a7f08d46), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

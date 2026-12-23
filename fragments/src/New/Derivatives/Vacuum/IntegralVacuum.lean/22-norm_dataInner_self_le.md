@@ -37,8 +37,10 @@ content_hash: ab31959803db
 
 **Depends on:**
 - [`𝒮`, `finVec`, `dataInner`, `finCoord`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`𝔸f`, `𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`𝔸f`, `𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`dataInner_eq_quotMean`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/49-dataInner_eq_quotMean.md#frag-a8420375) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`norm_quotMean_le`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/35-norm_quotMean_le-and-2-more.md#frag-b07e5ef3) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`denseRange_Φ`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/26-denseRange_.md#frag-bbf7ba28) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
@@ -68,7 +70,7 @@ lemma norm_dataInner_self_le {f : 𝒮 V} {M : ℝ}
     (h_bound : ∀ x : n → 𝔸f (P.E s), ‖f (finVec x)‖ ≤ M) :
     ‖V.dataInner f f‖ ≤ M ^ 2 := by
 ```
-<sub>`frag:897f76a7` · L440–445 · uses [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`finVec`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`dataInner`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34)</sub>
+<sub>`frag:897f76a7` · L440–445 · uses [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finVec`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`dataInner`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ TODO(agent): one line saying what this block is.
   rw [← V.apply_vecAtPoint_add _ γ, h_point]
   simpa [sq, Heisenberg.norm_eq_one] using pow_le_pow_left₀ (norm_nonneg _) (h_bound x) 2
 ```
-<sub>`frag:cb2a1f22` · L447–460 · uses [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`dataInner_eq_quotMean`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/49-dataInner_eq_quotMean.md#frag-a8420375), [`norm_quotMean_le`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/35-norm_quotMean_le-and-2-more.md#frag-b07e5ef3), [`denseRange_Φ`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/26-denseRange_.md#frag-bbf7ba28), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finCoord`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-910d6df3), [`vecAtPoint`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) +5 more</sub>
+<sub>`frag:cb2a1f22` · L447–460 · uses [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`dataInner_eq_quotMean`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/49-dataInner_eq_quotMean.md#frag-a8420375), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`norm_quotMean_le`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/35-norm_quotMean_le-and-2-more.md#frag-b07e5ef3), [`denseRange_Φ`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/26-denseRange_.md#frag-bbf7ba28), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

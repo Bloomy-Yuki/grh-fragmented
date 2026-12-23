@@ -43,6 +43,8 @@ content_hash: 218c5ea8aa89
 - [`galConjugate`](../ConjugateCurve.lean/15-galConjugate.md#frag-288d0a40) · `src/Lib/CM/ConjugateCurve.lean`
 - [`taylorVia`, `taylorAtZero`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`twistedTranslate`, `θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604) · `src/Lib/CM/Sigma/Basic.lean`
+- [`PeriodPair.area`](../Sigma/Basic.lean/03-PeriodPair.area-and-2-more.md#frag-2a588ca5) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20) · `src/Lib/CM/GoodReduction.lean`
 
 **Used by:**
 - [`CMLattice.complex_multiplication_theta`](09-CMLattice.complex_multiplication_theta.md#frag-0af3da56)
@@ -82,7 +84,7 @@ structure CMLattice.IsComplexMultiplicationData (C : CMLattice d) (σ : Gal(ℂ/
         taylorVia σ (C.twistedTranslate 1 (x * Ω₀) C.θ) =
           taylorAtZero ((C.galConjugate σ).twistedTranslate 1 (x' * Ω) (C.galConjugate σ).θ)
 ```
-<sub>`frag:8fe5d06b` · L345–368 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`galConjugate`](../ConjugateCurve.lean/15-galConjugate.md#frag-288d0a40), [`taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`twistedTranslate`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`taylorAtZero`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098)</sub>
+<sub>`frag:8fe5d06b` · L345–368 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`galConjugate`](../ConjugateCurve.lean/15-galConjugate.md#frag-288d0a40), [`taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`twistedTranslate`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`taylorAtZero`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

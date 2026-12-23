@@ -37,8 +37,11 @@ content_hash: f9d983adce43
 
 **Depends on:**
 - [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Bmax`, `BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`overZp`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -131,7 +134,7 @@ private structure Frame (L : JumpLattice O) where
   /-- `τ ^ a • n i` has the coordinates of the column `i` of `Q`. -/
   tau_pow_smul_n (i : Fin (finrank ℤ_[p] L.Carrier)) : tau ^ L.jumpBound • n i = latticeVec L (Qᵀ i)
 ```
-<sub>`frag:c5f5b98d` · L187–229 · uses [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`overZp`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) +5 more</sub>
+<sub>`frag:c5f5b98d` · L187–229 · uses [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`overZp`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

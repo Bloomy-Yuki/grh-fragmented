@@ -39,6 +39,8 @@ content_hash: eeb4ba58d062
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb) · `src/Lib/Weil/Periods/Grading.lean`
 - [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`degreePart`](08-degreePart.md#frag-da80e5c7)
 - [`degreePart_apply`](09-degreePart_apply.md#frag-70acedd3)
 
@@ -63,7 +65,7 @@ lemma degreePart_eq_zero {d d' : ℤ} {A : Matrix ι ι (𝔸 E)}
   rw [degreePart_apply, Matrix.zero_apply, ite_eq_right_iff]
   exact fun h_grade ↦ hA b a (by omega)
 ```
-<sub>`frag:ac5f719b` · L152–158 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`degreePart`](08-degreePart.md#frag-da80e5c7), [`degreePart_apply`](09-degreePart_apply.md#frag-70acedd3)</sub>
+<sub>`frag:ac5f719b` · L152–158 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`degreePart`](08-degreePart.md#frag-da80e5c7), [`degreePart_apply`](09-degreePart_apply.md#frag-70acedd3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

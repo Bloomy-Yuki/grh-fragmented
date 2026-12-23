@@ -39,6 +39,8 @@ content_hash: 35f39c17113b
 **Depends on:**
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`InScalarCoset`, `IsOpenElement`](../Climbing.lean/17-IsOpenElement-and-1-more.md#frag-1c07ff36) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`reduceAt`](../../../../Lib/Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -48,7 +50,8 @@ content_hash: 35f39c17113b
 - [`apply_besselFrame_zero_of_mem_reducedImage`](16-apply_besselFrame_zero_of_mem_reducedImage.md#frag-935d8d50)
 - [`leadingMinor_frameGram_eq_zero`](04-leadingMinor_frameGram_eq_zero.md#frag-f82449a4)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`secondMoment_fixer_isOpenElement_le`](../MomentBounds.lean/11-secondMoment_fixer_isOpenElement_le.md#frag-041e8624) · `src/New/Spanning/Unfolding/MomentBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-ae07e3d3"></a>
@@ -66,7 +69,7 @@ under `s` vanishes. -/
 lemma InScalarCoset.not_isOpenElement {ζ : Ô E} {s : S.ResidueGL} (hs : S.InScalarCoset ζ s) :
     ¬S.IsOpenElement s := by
 ```
-<sub>`frag:ae07e3d3` · L295–299 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`InScalarCoset`](../Climbing.lean/17-IsOpenElement-and-1-more.md#frag-1c07ff36), [`IsOpenElement`](../Climbing.lean/17-IsOpenElement-and-1-more.md#frag-f498f387)</sub>
+<sub>`frag:ae07e3d3` · L295–299 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`InScalarCoset`](../Climbing.lean/17-IsOpenElement-and-1-more.md#frag-1c07ff36), [`IsOpenElement`](../Climbing.lean/17-IsOpenElement-and-1-more.md#frag-f498f387)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +97,7 @@ TODO(agent): one line saying what this block is.
     simp [h_eq, apply_besselFrame_zero_of_mem_reducedImage ht, hj]
   exact hw ⟨1, Nat.succ_lt_succ hϱ⟩ (leadingMinor_frameGram_eq_zero _ hϱ h_col one_pos)
 ```
-<sub>`frag:9987ee86` · L301–308 · uses [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`reduceAt`](../../../../Lib/Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`apply_besselFrame_zero_of_mem_reducedImage`](16-apply_besselFrame_zero_of_mem_reducedImage.md#frag-935d8d50), [`leadingMinor_frameGram_eq_zero`](04-leadingMinor_frameGram_eq_zero.md#frag-f82449a4)</sub>
+<sub>`frag:9987ee86` · L301–308 · uses [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`reduceAt`](../../../../Lib/Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`apply_besselFrame_zero_of_mem_reducedImage`](16-apply_besselFrame_zero_of_mem_reducedImage.md#frag-935d8d50) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

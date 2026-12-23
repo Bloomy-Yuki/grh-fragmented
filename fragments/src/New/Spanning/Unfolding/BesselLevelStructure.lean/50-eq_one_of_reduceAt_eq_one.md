@@ -37,6 +37,8 @@ content_hash: 425e1d8e5fae
 
 **Depends on:**
 - [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -44,6 +46,7 @@ content_hash: 425e1d8e5fae
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdLevel.reduceAt`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`embFin`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finrank_eq_two_mul_card_infinitePlace`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/05-finrank_eq_two_mul_card_infinitePlace-and-3-more.md#frag-864ffc10) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 - [`eq_one_of_reduceAt_eq_one`](../../../../Lib/Shimura/HeckeTower/HeckeData.lean/51-eq_one_of_reduceAt_eq_one.md#frag-2e357541) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 
@@ -74,7 +77,7 @@ lemma eq_one_of_reduceAt_eq_one [_hS : S.IsAdmissible] [HasPrimitiveRoot5040 E] 
       stdLevel.reduceAt w ⟨g⁻¹ * (stdSpace E n).embFin γ * g, h_int⟩ = 1) :
     γ = 1 := by
 ```
-<sub>`frag:c3056b5a` · L1007–1018 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`stdLevel.reduceAt`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f)</sub>
+<sub>`frag:c3056b5a` · L1007–1018 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +116,7 @@ end UnipotentApproximation
 
 end
 ```
-<sub>`frag:7175babc` · L1020–1038 · uses [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`finrank_eq_two_mul_card_infinitePlace`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/05-finrank_eq_two_mul_card_infinitePlace-and-3-more.md#frag-864ffc10), [`eq_one_of_reduceAt_eq_one`](../../../../Lib/Shimura/HeckeTower/HeckeData.lean/51-eq_one_of_reduceAt_eq_one.md#frag-2e357541)</sub>
+<sub>`frag:7175babc` · L1020–1038 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`finrank_eq_two_mul_card_infinitePlace`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/05-finrank_eq_two_mul_card_infinitePlace-and-3-more.md#frag-864ffc10), [`eq_one_of_reduceAt_eq_one`](../../../../Lib/Shimura/HeckeTower/HeckeData.lean/51-eq_one_of_reduceAt_eq_one.md#frag-2e357541)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

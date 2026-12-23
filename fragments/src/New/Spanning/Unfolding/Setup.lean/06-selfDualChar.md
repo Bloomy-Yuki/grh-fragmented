@@ -38,6 +38,8 @@ content_hash: 9c04b8fa6c8e
 **Depends on:**
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ψf`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
+- [`Filling`](02-Filling.md#frag-3ff070d0)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`forall_charOnPlaces_mul_eq_one_iff`](../../MainTerm/FillingLevel.lean/15-forall_charOnPlaces_mul_eq_one_iff.md#frag-77f26ba8) · `src/New/Spanning/MainTerm/FillingLevel.lean`
@@ -70,7 +72,7 @@ generates the different of E, the ring Ô is its own dual for this character. -/
 def selfDualChar : AddChar (𝔸f E) ℂ := (Circle.coeHom.compAddChar (ψf E)).mulShift
   ↑(-S.deltaE.val⁻¹)
 ```
-<sub>`frag:407075bb` · L262–265 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ψf`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d)</sub>
+<sub>`frag:407075bb` · L262–265 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ψf`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

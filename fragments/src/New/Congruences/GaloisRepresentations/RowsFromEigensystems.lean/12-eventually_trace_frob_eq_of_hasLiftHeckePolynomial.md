@@ -43,6 +43,8 @@ content_hash: c847e0f34330
 - [`IsLiftSetting`](../SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
@@ -56,9 +58,11 @@ content_hash: c847e0f34330
 - [`mostFrobenii`](../../../../Lib/GaloisRep/Main/Defs.lean/08-mostFrobenii.md#frag-14315735) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`normalizingAvatar`](../SelmerHypotheses.lean/30-normalizingAvatar.md#frag-64b00f7f) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`cyclotomicInv`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-9ab393c2) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
+- [`avatar`](../../../../Lib/PadicHodge/Characters.lean/03-avatar.md#frag-4f2d6ca8) · `src/Lib/PadicHodge/Characters.lean`
 - [`AlgHeckeChar`](../../../../Lib/ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`eventually_mostFrobenii`](../../../../Lib/GaloisRep/Main/Defs.lean/10-tendsto_mostFrobeniiAt-and-2-more.md#frag-c25236de) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`eventually_notMem_star_notMem`](../../../../Lib/GaloisRep/Main/QuadraticStep.lean/02-IsSplitPrimeToDisc.isSplit_of_below-and-1-more.md#frag-85df8f78) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
+- [`_root_.New.AlgHeckeChar.eventually_avatar_frob`](../../../../Lib/PadicHodge/Characters.lean/48-_root_.New.AlgHeckeChar.eventually_avatar_frob.md#frag-4a4066e9) · `src/Lib/PadicHodge/Characters.lean`
 - [`charV`, `charW`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-da5efe5a) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`heckeCoeff`](../../../../Lib/ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`toAlgebraic`](../../../../Lib/ClassField/Avatar/HeckeBaseChange.lean/09-toAlgebraic.md#frag-973a6519) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
@@ -107,7 +111,7 @@ lemma eventually_trace_frob_eq_of_hasLiftHeckePolynomial (ι : PadicIso ℓ) [De
             (((O.hasWeight.inv.toAlgebraic 0 a).avatar x.frob).val * ι.ιℓ (b x.place 1)) +
           ∑ e ∈ Finset.range V.rankDiff, cyclotomicInv ℓ D.E (PadicAlgCl ℓ) x.frob ^ e := by
 ```
-<sub>`frag:3a18f0fa` · L348–370 · uses [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`X`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`IsLiftSetting`](../SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e), [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +11 more</sub>
+<sub>`frag:3a18f0fa` · L348–370 · uses [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`X`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`IsLiftSetting`](../SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e), [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -157,7 +161,7 @@ TODO(agent): one line saying what this block is.
     normalizingAvatar_eq_of_isFrob_inv x.isPlaceOver hℓ 1 (by simpa using x.isFrob_inv)]
   simpa [mul_assoc] using congrArg ι.ιℓ normalised_eq
 ```
-<sub>`frag:89f184a7` · L372–401 · uses [`IsLiftSetting`](../SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e), [`AlgHeckeChar`](../../../../Lib/ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`eventually_mostFrobenii`](../../../../Lib/GaloisRep/Main/Defs.lean/10-tendsto_mostFrobeniiAt-and-2-more.md#frag-c25236de), [`eventually_notMem_star_notMem`](../../../../Lib/GaloisRep/Main/QuadraticStep.lean/02-IsSplitPrimeToDisc.isSplit_of_below-and-1-more.md#frag-85df8f78), [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a), [`charV`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-da5efe5a), [`heckeCoeff`](../../../../Lib/ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7) +9 more</sub>
+<sub>`frag:89f184a7` · L372–401 · uses [`IsLiftSetting`](../SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e), [`AlgHeckeChar`](../../../../Lib/ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`eventually_mostFrobenii`](../../../../Lib/GaloisRep/Main/Defs.lean/10-tendsto_mostFrobeniiAt-and-2-more.md#frag-c25236de), [`eventually_notMem_star_notMem`](../../../../Lib/GaloisRep/Main/QuadraticStep.lean/02-IsSplitPrimeToDisc.isSplit_of_below-and-1-more.md#frag-85df8f78), [`_root_.New.AlgHeckeChar.eventually_avatar_frob`](../../../../Lib/PadicHodge/Characters.lean/48-_root_.New.AlgHeckeChar.eventually_avatar_frob.md#frag-4a4066e9) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -129,7 +129,7 @@ TODO(agent): one line saying what this block is.
     _ ≤ (D.k + D.columnCount v 1).choose D.k := by grw [sub_le, choose_symm_add]
     _ ≤ (D.k + D.a) ^ D.k := by grw [choose_le_pow, h_degree]
 ```
-<sub>`frag:b34dc5ff` · L169–192 · uses [`filling_fits`](02-filling_fits.md#frag-4a38336f), [`columnCount`](../../../UpperBound/Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c), [`X`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`card_X₀`](../../Bessel/FillingData.lean/02-card_X0.md#frag-78f67a16) +4 more</sub>
+<sub>`frag:b34dc5ff` · L169–192 · uses [`filling_fits`](02-filling_fits.md#frag-4a38336f), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`columnCount`](../../../UpperBound/Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

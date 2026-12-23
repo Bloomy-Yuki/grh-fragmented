@@ -37,7 +37,9 @@ content_hash: 702e213c3b40
 
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`ResidueGL`, `GFin`, `latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`ResidueGL`, `G`, `Classes`, `GFin`, `latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`termsOver`, `translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`Shape.MiddleIndex`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -52,6 +54,7 @@ content_hash: 702e213c3b40
 - [`IsOrthogonalLift`](../OrthogonalLifts.lean/03-IsOrthogonalLift.md#frag-096cec27) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
 - [`exists_orthogonal_lift`](../OrthogonalLifts.lean/05-exists_orthogonal_lift.md#frag-77c3d732) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
 - [`ratGram`, `classCoord`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`IsOrthogonalLift.exists_basis_orthogonal`](02-IsOrthogonalLift.exists_basis_orthogonal.md#frag-1c510030)
 - [`classBasis`](../../Unfolding/BesselLevelStructure.lean/09-classBasis.md#frag-9f8e2876) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`classCoord_gram`](../BorderedDeterminant.lean/10-classCoord_gram.md#frag-d90977c2) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`IsIntMatrix`, `submoduleIndex`, `intVectors`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
@@ -60,6 +63,7 @@ content_hash: 702e213c3b40
 - [`exists_isQuotientBasis`](../../../../Lib/General/NumberTheory/LatticeCovolumes.lean/20-exists_isQuotientBasis.md#frag-f919ed40) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
 - [`isUnimodular_latticeMiddle`](../../Unfolding/BesselLevelStructure.lean/22-isUnimodular_latticeMiddle.md#frag-7bec2837) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`classOf`](03-classOf.md#frag-95881d72)
+- [`IsOrthogonalLift.exists_mul_classOf_eq_and_linkMatrix_mul_eq`](07-IsOrthogonalLift.exists_mul_classOf_eq_and_linkMatrix_mul_eq.md#frag-0ed66c40)
 - [`preimageLattice`, `colLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-c1c9903e) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`exists_preimageLattice_eq_colLattice`](../../../../Lib/General/NumberTheory/LatticeCovolumes.lean/09-exists_preimageLattice_eq_colLattice.md#frag-6cb8b1fa) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
 - [`framePair`, `isotropicFramePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-37062abc) · `src/New/Spanning/Bessel/Basic.lean`
@@ -69,8 +73,11 @@ content_hash: 702e213c3b40
 - [`card_eq_finrank_colSpan`, `classCoord_mul_framePair`](../BorderedDeterminant.lean/16-card_eq_finrank_colSpan-and-2-more.md#frag-0b0509a0) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`finrank_link`](../../Unfolding/Link.lean/33-finrank_link.md#frag-77baf999) · `src/New/Spanning/Unfolding/Link.lean`
 - [`listPair`](../OrthogonalLifts.lean/13-listPair.md#frag-372eef4e) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
+- [`IsOrthogonalLift.linkDiscSq_mul_sq_eq`](10-IsOrthogonalLift.linkDiscSq_mul_sq_eq.md#frag-a60931cb)
 - [`classCoord_orthogonal`](04-classCoord_orthogonal.md#frag-9e8012ee)
+- [`IsOrthogonalLift.toCols₁_mul_framePair`](../OrthogonalLifts.lean/10-IsOrthogonalLift.toCols1_mul_framePair.md#frag-330f0a95) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
 - [`isotropicRowsIndex_mul_dvd_submoduleIndex`](../OrthogonalLifts.lean/19-isotropicRowsIndex_mul_dvd_submoduleIndex.md#frag-1c7ce0f1) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
+- [`IsOrthogonalLift.col_mem_colLattice_isotropicFramePair`](08-IsOrthogonalLift.col_mem_colLattice_isotropicFramePair.md#frag-65c4653b)
 - [`HasCellRank.minorNorm_pos`](../BorderedDeterminant.lean/24-HasCellRank.minorNorm_pos.md#frag-1f594285) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`ne_zero_and_le_of_dvd`](../../../../Lib/General/NumberTheory/LatticeCovolumes.lean/03-ne_zero_and_le_of_dvd.md#frag-3e3ebd24) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
 
@@ -111,7 +118,7 @@ lemma exists_lifts_linkDiscSq_le [HasPrimitiveRoot5040 E] [DecidableEq τ]
       S.linkDiscSq v e * w ^ 2 ≤ S.minorNorm j γ ^ 2 ∧
       w ≠ 0 := by
 ```
-<sub>`frag:6f06ba3b` · L349–370 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) +9 more</sub>
+<sub>`frag:6f06ba3b` · L349–370 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -220,7 +227,7 @@ TODO(agent): one line saying what this block is.
   · unfold w
     exact_mod_cast h_ne
 ```
-<sub>`frag:8b2fe6a4` · L372–460 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IndexNotBelow`](../OrthogonalLifts.lean/02-IndexNotBelow-and-2-more.md#frag-7503c273), [`IsOrthogonalLift`](../OrthogonalLifts.lean/03-IsOrthogonalLift.md#frag-096cec27), [`exists_orthogonal_lift`](../OrthogonalLifts.lean/05-exists_orthogonal_lift.md#frag-77c3d732), [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`ratGram`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`classCoord`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6a845f93) +35 more</sub>
+<sub>`frag:8b2fe6a4` · L372–460 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IndexNotBelow`](../OrthogonalLifts.lean/02-IndexNotBelow-and-2-more.md#frag-7503c273), [`IsOrthogonalLift`](../OrthogonalLifts.lean/03-IsOrthogonalLift.md#frag-096cec27), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`exists_orthogonal_lift`](../OrthogonalLifts.lean/05-exists_orthogonal_lift.md#frag-77c3d732), [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d) +44 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

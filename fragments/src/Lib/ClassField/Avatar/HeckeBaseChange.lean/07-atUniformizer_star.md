@@ -36,13 +36,16 @@ content_hash: f99c63d224d1
 **Source:** [`src/Lib/ClassField/Avatar/HeckeBaseChange.lean` L146–165](../../../../../../src/Lib/ClassField/Avatar/HeckeBaseChange.lean#L146-L165) · **File overview:** [HeckeBaseChange.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`, `𝔸f`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`AutChar.baseChange`](../../HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`AutChar`, `HeckeChar.finPart`, `HeckeChar.atUniformizer`](../../HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`CharUnramifiedAt`](../../HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`charUnramifiedAt`](06-charUnramifiedAt.md#frag-7ebb432f)
-- [`𝔸f`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`AutChar.HasWeight`](../../HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`divStar`](../../HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
-- [`HeckeChar.finPart`, `HeckeChar.atUniformizer`](../../HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-327d6cb8) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`star_locIdele`](../../Local/ArtinMap.lean/02-star_locIdele.md#frag-02f0f5a0) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`CharUnramifiedAt.apply_locIdele_eq_zpow`](../../HeckeL/ContinuationAtOne.lean/02-CharUnramifiedAt.apply_locIdele_eq_zpow.md#frag-26ad8a08) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
 - [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635) · `src/Lib/Adelic/Adeles/Basic.lean`
 
@@ -51,6 +54,7 @@ content_hash: f99c63d224d1
 - [`vacuumCoeff_ofSplitPlace_uniformizer_zpow`](../../../SiegelWeil/RallisInner/SharpData.lean/31-vacuumCoeff_ofSplitPlace_uniformizer_zpow.md#frag-517f9bb3) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`exists_hasSum_vacuumCoeff_at_place`](../../../SiegelWeil/RallisInner/SharpData.lean/32-exists_hasSum_vacuumCoeff_at_place.md#frag-6b965ab1) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`avatar_conjGal_mul_frob`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/10-avatar_conjGal_mul_frob.md#frag-a59375da) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`integralAlgebraicPart_insert`](../../../../New/Congruences/Selmer/ClassSums.lean/04-integralAlgebraicPart_insert.md#frag-ac7a7400) · `src/New/Congruences/Selmer/ClassSums.lean`
 <!-- /frag:links -->
 
 <a id="frag-17a282a4"></a>
@@ -68,7 +72,7 @@ character `x ↦ ν (x / x̄)` takes mutually inverse values at the chosen unifo
 lemma atUniformizer_star (hψ_w : ψ w = 1) (hψ_star : ψ (star w) = 1) :
     ν.baseChange.atUniformizer (star w) = (ν.baseChange.atUniformizer w)⁻¹ := by
 ```
-<sub>`frag:17a282a4` · L146–150 · uses [`AutChar.baseChange`](../../HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820)</sub>
+<sub>`frag:17a282a4` · L146–150 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`AutChar.baseChange`](../../HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`AutChar`](../../HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +106,7 @@ TODO(agent): one line saying what this block is.
     Units.ext_iff]
     using h_star (locIdele w (uniformizer w))
 ```
-<sub>`frag:9b6720a2` · L152–165 · uses [`CharUnramifiedAt`](../../HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`AutChar.baseChange`](../../HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`charUnramifiedAt`](06-charUnramifiedAt.md#frag-7ebb432f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`divStar`](../../HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`HeckeChar.finPart`](../../HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-327d6cb8), [`star_locIdele`](../../Local/ArtinMap.lean/02-star_locIdele.md#frag-02f0f5a0) +3 more</sub>
+<sub>`frag:9b6720a2` · L152–165 · uses [`CharUnramifiedAt`](../../HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`AutChar.baseChange`](../../HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`AutChar`](../../HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`charUnramifiedAt`](06-charUnramifiedAt.md#frag-7ebb432f), [`AutChar.HasWeight`](../../HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

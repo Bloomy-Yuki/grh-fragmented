@@ -78,8 +78,12 @@ content_hash: d60a169ede2c
 - [`New.Space.Splitting.centreCoeff_eq_zero_of_orthonormal`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/15-New.Space.Splitting.centreCoeff_eq_zero_of_orthonormal.md#frag-a2dec1e8) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/19-New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched.md#frag-dc068af8) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`ThetaLargeVanishes.of_add_plane`](../../../../New/Determinant/Exchange/VanishingDescends.lean/05-ThetaLargeVanishes.of_add_plane.md#frag-aaedd76f) · `src/New/Determinant/Exchange/VanishingDescends.lean`
+- [`traceOneAdele`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-6b0c5390) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`traceOneAdele_add_star`](../FiniteMultiplier.lean/06-traceOneAdele_mem-and-3-more.md#frag-b9a79443) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`semichar_eq_ψf`](../FiniteMultiplier.lean/09-semichar_eq_-f.md#frag-45d80bbc) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
+- [`semichar_finiteImage`](../ThetaJets.lean/14-semichar_finiteImage.md#frag-6bb3f3f6) · `src/Lib/Weil/Construction/ThetaJets.lean`
+- [`traceOne_eq_betaKInE`](../../../../New/Derivatives/Field/WeilData.lean/26-weilData_j_eq-and-2-more.md#frag-edac8f0c) · `src/New/Derivatives/Field/WeilData.lean`
+- [`exists_isResolutionProduct_of_isTightFrame`](../../../../New/Derivatives/Vacuum/TightFrames.lean/39-exists_isResolutionProduct_of_isTightFrame.md#frag-dc04d8f7) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 <!-- /frag:links -->
 
 <a id="frag-9e26f8f2"></a>

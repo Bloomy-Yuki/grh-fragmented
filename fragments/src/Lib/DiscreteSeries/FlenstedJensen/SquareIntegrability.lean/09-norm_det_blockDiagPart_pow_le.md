@@ -37,6 +37,7 @@ content_hash: 2f51a9d83376
 
 **Depends on:**
 - [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`blockDiagPart`, `paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-5028ba54) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`blockDiagPart_eq`](../../Holomorphic/MaximalCompactMinors.lean/03-blockDiagPart_eq.md#frag-f36c3402) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
@@ -45,6 +46,7 @@ content_hash: 2f51a9d83376
 - [`weightMinors_add_ite`](../../../General/LinearAlgebra/MinorProducts.lean/07-weightMinors_add_ite.md#frag-2d1930e2) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
 - [`weightMinors_neg`](../../../General/LinearAlgebra/MinorProducts.lean/03-weightMinors_neg.md#frag-f7d5525f) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
 - [`weightMinors_unitary_inv`](../PsiKTypes.lean/02-weightMinors_unitary_inv.md#frag-3bd33fb4) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`Matrix.PosDef.isAccretive`](../../../General/Analysis/GaussianIntegral.lean/06-Matrix.PosDef.isAccretive-and-1-more.md#frag-2560f71a) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 - [`principalMinor`](../../../General/LinearAlgebra/HermitianMatrices.lean/05-principalMinor.md#frag-0640c3e0) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 - [`norm_principalMinor_blockDiagPart_le`](08-norm_principalMinor_blockDiagPart_le.md#frag-53c624ef)
 - [`HCParam.HasGap.mono`](../Defs.lean/16-HCParam.HasGap.mono-and-2-more.md#frag-3f7a74dd) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
@@ -74,7 +76,7 @@ theorem norm_det_blockDiagPart_pow_le {h : ℕ} (hg : l.HasGap h) {c : ℕ} (hc 
     (hg_pos : g.val.val.PosDef) :
     ‖(blockDiagPart ε g).det‖ ^ c ≤ ‖weightMinors (-paramAddRho l) g‖ ^ 2 := by
 ```
-<sub>`frag:04af7177` · L232–240 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`blockDiagPart`](../Defs.lean/04-weightMinors-and-9-more.md#frag-5028ba54), [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685)</sub>
+<sub>`frag:04af7177` · L232–240 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`blockDiagPart`](../Defs.lean/04-weightMinors-and-9-more.md#frag-5028ba54), [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +126,7 @@ TODO(agent): one line saying what this block is.
     mul_assoc, ← prod_mul_distrib, GeneralLinearGroup.det_ne_zero] using
     mul_le_mul_of_nonneg_left h_prod (show (0 : ℝ) ≤ (‖a.det‖ ^ B)⁻¹ by positivity)
 ```
-<sub>`frag:6f38fb8b` · L242–271 · uses [`blockDiagPart`](../Defs.lean/04-weightMinors-and-9-more.md#frag-5028ba54), [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`blockDiagPart_eq`](../../Holomorphic/MaximalCompactMinors.lean/03-blockDiagPart_eq.md#frag-f36c3402), [`U.inv_coe_eq_mul_conjTranspose_mul`](../../Holomorphic/MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-27508e02), [`principalMinor_of_forall`](../../../General/LinearAlgebra/HermitianMatrices.lean/11-continuous_principalMinor-and-7-more.md#frag-380a5fc5), [`weightMinors_add_ite`](../../../General/LinearAlgebra/MinorProducts.lean/07-weightMinors_add_ite.md#frag-2d1930e2), [`weightMinors_neg`](../../../General/LinearAlgebra/MinorProducts.lean/03-weightMinors_neg.md#frag-f7d5525f), [`weightMinors_unitary_inv`](../PsiKTypes.lean/02-weightMinors_unitary_inv.md#frag-3bd33fb4) +5 more</sub>
+<sub>`frag:6f38fb8b` · L242–271 · uses [`blockDiagPart`](../Defs.lean/04-weightMinors-and-9-more.md#frag-5028ba54), [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`blockDiagPart_eq`](../../Holomorphic/MaximalCompactMinors.lean/03-blockDiagPart_eq.md#frag-f36c3402), [`U.inv_coe_eq_mul_conjTranspose_mul`](../../Holomorphic/MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-27508e02), [`principalMinor_of_forall`](../../../General/LinearAlgebra/HermitianMatrices.lean/11-continuous_principalMinor-and-7-more.md#frag-380a5fc5), [`weightMinors_add_ite`](../../../General/LinearAlgebra/MinorProducts.lean/07-weightMinors_add_ite.md#frag-2d1930e2), [`weightMinors_neg`](../../../General/LinearAlgebra/MinorProducts.lean/03-weightMinors_neg.md#frag-f7d5525f) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

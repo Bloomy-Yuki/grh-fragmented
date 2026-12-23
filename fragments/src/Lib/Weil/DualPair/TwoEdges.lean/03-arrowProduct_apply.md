@@ -37,12 +37,15 @@ content_hash: 5229666203b2
 
 **Depends on:**
 - [`arrowProduct`, `flipSum`](02-flipSum-and-4-more.md#frag-f41d76aa)
+- [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`homSigns_sum_target`](../FiniteAction.lean/15-homSigns_sum_target.md#frag-16b4889c) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 - [`signs_comp_refl`](../../MixedModel/IsotropicSplitting.lean/04-signs_comp_refl.md#frag-a8ba0634) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`flipCoords`](../Flip.lean/03-flipCoords.md#frag-1f5c93d0) · `src/Lib/Weil/DualPair/Flip.lean`
 - [`star_normNegOne_mul_self`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/34-star_normNegOne_mul_self.md#frag-24614c66) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`Seesaw.flipSpace`](../Flip.lean/06-Seesaw.flipSpace.md#frag-332ade32) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`boxProd`](../../Construction/ProductsAndTransport.lean/06-boxProd.md#frag-fde710aa) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 
 **Used by:**
 - [`theta_arrowProduct`](05-theta_arrowProduct.md#frag-0b3ab571)
@@ -66,7 +69,7 @@ private lemma arrowProduct_apply :
         f' :=
   rfl
 ```
-<sub>`frag:1e7ab1ea` · L105–112 · uses [`arrowProduct`](02-flipSum-and-4-more.md#frag-f41d76aa), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`flipSum`](02-flipSum-and-4-more.md#frag-73eac424), [`homSigns_sum_target`](../FiniteAction.lean/15-homSigns_sum_target.md#frag-16b4889c), [`signs_comp_refl`](../../MixedModel/IsotropicSplitting.lean/04-signs_comp_refl.md#frag-a8ba0634), [`flipCoords`](../Flip.lean/03-flipCoords.md#frag-1f5c93d0), [`star_normNegOne_mul_self`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/34-star_normNegOne_mul_self.md#frag-24614c66), [`Seesaw.flipSpace`](../Flip.lean/06-Seesaw.flipSpace.md#frag-332ade32)</sub>
+<sub>`frag:1e7ab1ea` · L105–112 · uses [`arrowProduct`](02-flipSum-and-4-more.md#frag-f41d76aa), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`flipSum`](02-flipSum-and-4-more.md#frag-73eac424), [`homSigns_sum_target`](../FiniteAction.lean/15-homSigns_sum_target.md#frag-16b4889c), [`signs_comp_refl`](../../MixedModel/IsotropicSplitting.lean/04-signs_comp_refl.md#frag-a8ba0634), [`flipCoords`](../Flip.lean/03-flipCoords.md#frag-1f5c93d0) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

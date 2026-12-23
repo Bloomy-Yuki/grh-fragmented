@@ -44,10 +44,13 @@ content_hash: 6d9e5fd694ba
 - [`exists_pow_sub_mul_eq`](../../../General/Algebra/AbsIntegrallyClosed.lean/07-exists_pow_sub_mul_eq.md#frag-c1f88cf6) · `src/Lib/General/Algebra/AbsIntegrallyClosed.lean`
 
 **Used by:**
+- [`exists_const_of_frobenius_sub`](../../ArtinSchreierSequence.lean/16-exists_const_of_frobenius_sub.md#frag-5fb82d82) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
+- [`TateTwist.exists_eq_phi_smul_sub`](../../ArtinSchreierSequence.lean/22-TateTwist.exists_eq_phi_smul_sub.md#frag-df09f490) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 - [`Ainf.exists_frobEnd_sub_xi_pow_mul_eq`](60-Ainf.exists_frobEnd_sub_xi_pow_mul_eq.md#frag-6040d5a6)
 - [`WittCFlat.eventually_smul_sub_mem`](../../ArtinSchreierSequence.lean/06-WittCFlat.eventually_smul_sub_mem.md#frag-759dc451) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 - [`pow_dvd_of_pow_dvd_algebraMap_sub`](../../ArtinSchreierSequence.lean/17-pow_dvd_of_pow_dvd_algebraMap_sub.md#frag-5c4b1f82) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 - [`exists_crysPeriodAlgebra`](../../../PadicComparison/Crystalline/ComparisonMap.lean/05-exists_crysPeriodAlgebra.md#frag-78e4a43a) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`exists_adicBasis_coord_eq_self`](../../Kisin/Charts.lean/28-exists_adicBasis_coord_eq_self.md#frag-2d5cc960) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`Witt.dvd_of_mem_of_constantCoeff_dvd`](36-Witt.dvd_of_mem_of_constantCoeff_dvd.md#frag-76251b51)
 - [`Ainf.mem_radical_of_not_isUnit`](59-Ainf.mem_radical_of_not_isUnit.md#frag-6970afc5)
 - [`dvd_of_forall_exists_sub_mem_span_pow`](61-dvd_of_forall_exists_sub_mem_span_pow.md#frag-379f026d)

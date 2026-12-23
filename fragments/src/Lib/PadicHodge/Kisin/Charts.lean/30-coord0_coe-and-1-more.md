@@ -37,6 +37,7 @@ content_hash: 6fe560fd812e
 
 **Depends on:**
 - [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1)
+- [`Chart`](05-Chart.md#frag-d6ef49e9)
 - [`coord₀`](29-adicBasis-and-2-more.md#frag-9277232d)
 - [`exists_adicBasis_coord_eq_self`](28-exists_adicBasis_coord_eq_self.md#frag-efaaa0de)
 
@@ -61,7 +62,7 @@ TODO(agent): one line saying what this block is.
 lemma coord₀_coe : ∀ s : c.S, c.coord₀ s.val = s :=
   c.exists_adicBasis_coord_eq_self.choose_spec.choose_spec
 ```
-<sub>`frag:05b724f7` · L525–527 · uses [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`coord₀`](29-adicBasis-and-2-more.md#frag-9277232d), [`exists_adicBasis_coord_eq_self`](28-exists_adicBasis_coord_eq_self.md#frag-efaaa0de)</sub>
+<sub>`frag:05b724f7` · L525–527 · uses [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](05-Chart.md#frag-d6ef49e9), [`coord₀`](29-adicBasis-and-2-more.md#frag-9277232d), [`exists_adicBasis_coord_eq_self`](28-exists_adicBasis_coord_eq_self.md#frag-efaaa0de)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +88,7 @@ lemma dvd_iff_coe_dvd {a b : c.S} : a ∣ b ↔ a.val ∣ b := by
   rw [← c.coord₀_coe b, hx]
   exact map_smul _ a x
 ```
-<sub>`frag:80756046` · L530–535 · uses [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`coord₀`](29-adicBasis-and-2-more.md#frag-9277232d), [`coord₀_coe`](#frag-05b724f7)</sub>
+<sub>`frag:80756046` · L530–535 · uses [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](05-Chart.md#frag-d6ef49e9), [`coord₀`](29-adicBasis-and-2-more.md#frag-9277232d), [`coord₀_coe`](#frag-05b724f7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

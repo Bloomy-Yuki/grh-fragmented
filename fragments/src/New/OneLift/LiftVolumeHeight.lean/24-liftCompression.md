@@ -37,9 +37,12 @@ content_hash: 9bc49aacf8b8
 
 **Depends on:**
 - [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`descentPair`](../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
 - [`goodLift`](../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a) · `src/New/Determinant/Twist/FitTwists.lean`
+- [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
 - [`IsComparisonOperator.exists_normDet_sq_mul_det_eq`](25-IsComparisonOperator.exists_normDet_sq_mul_det_eq.md#frag-6c7f9239)
@@ -65,7 +68,7 @@ noncomputable def liftCompression {j : D.LiftIndex}
   (D.goodLift ϑ j).range.orthogonalProjectionOnto.toLinearMap ∘ₗ
     (U ϑ).domRestrict (D.goodLift ϑ j).range
 ```
-<sub>`frag:27aa6f4d` · L646–652 · uses [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`descentPair`](../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`goodLift`](../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a)</sub>
+<sub>`frag:27aa6f4d` · L646–652 · uses [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`descentPair`](../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`goodLift`](../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a), [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

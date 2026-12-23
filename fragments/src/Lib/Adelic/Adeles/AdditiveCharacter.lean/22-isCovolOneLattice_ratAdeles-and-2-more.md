@@ -41,6 +41,7 @@ content_hash: d477f894cf47
 **Depends on:**
 - [`IsCovolOneLattice`, `ratAdeles`, `ratVectors`, `ratMatrices`](15-ratAdeles-and-4-more.md#frag-562033a3)
 - [`exists_hasFundDomain_toAdele`](21-exists_hasFundDomain_toAdele.md#frag-180998a0)
+- [`HasFundDomain.isCovolOneLattice`](18-HasFundDomain.isCovolOneLattice.md#frag-d50a025d)
 
 **Used by:**
 - [`finite_setOf_toAdele_mem`, `isCovolOneLattice_ratVectors.finite_preimage`, `finite_setOf_map_toAdele_mem`](25-finite_setOf_toAdele_mem-and-2-more.md#frag-7626c85c)
@@ -62,7 +63,7 @@ instance isCovolOneLattice_ratAdeles : IsCovolOneLattice (ratAdeles E) := by
   obtain ⟨R, -, h_dom⟩ := exists_hasFundDomain_toAdele (E := E)
   exact h_dom.isCovolOneLattice
 ```
-<sub>`frag:658773e0` · L475–479 · uses [`IsCovolOneLattice`](15-ratAdeles-and-4-more.md#frag-562033a3), [`ratAdeles`](15-ratAdeles-and-4-more.md#frag-f5e63ad5), [`exists_hasFundDomain_toAdele`](21-exists_hasFundDomain_toAdele.md#frag-180998a0)</sub>
+<sub>`frag:658773e0` · L475–479 · uses [`IsCovolOneLattice`](15-ratAdeles-and-4-more.md#frag-562033a3), [`ratAdeles`](15-ratAdeles-and-4-more.md#frag-f5e63ad5), [`exists_hasFundDomain_toAdele`](21-exists_hasFundDomain_toAdele.md#frag-180998a0), [`HasFundDomain.isCovolOneLattice`](18-HasFundDomain.isCovolOneLattice.md#frag-d50a025d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,6 +40,7 @@ content_hash: 1440517ce742
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`fockSpace`, `realWeil`, `realHeisenbergOp`, `vacVector`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f) · `src/Lib/Weil/Fock/Basic.lean`
 - [`_root_.New.Exchange.IsSchwartzVector`](../../Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d) · `src/Lib/Weil/Fock/WeightedNorms.lean`
+- [`MixedModel`](02-MixedModel.md#frag-14b49c51)
 - [`principalMinor`](../../../General/LinearAlgebra/HermitianMatrices.lean/05-principalMinor.md#frag-0640c3e0) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 - [`fockMoment`](../../Fock/WeightedNorms.lean/02-fockMoment.md#frag-6dab8915) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342) · `src/Lib/General/Analysis/GaussianIntegral.lean`
@@ -48,9 +49,12 @@ content_hash: 1440517ce742
 - [`Rep`](../../Construction/HeisenbergModel.lean/03-Rep.md#frag-1119c5ba) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realHeisenberg_β_eq_fourierChar`](09-realHeisenberg_-_eq_fourierChar.md#frag-16437a6c)
+- [`weilRep`](../../Construction/WeilOperators.lean/12-weilRep.md#frag-8d8dcc3b) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`Rep.integrated_apply`](../../Construction/HeisenbergModel.lean/31-Rep.integrated_apply-and-1-more.md#frag-251b1cc0) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_isSchwartzVector_realSlice_eq`](../../../../New/Determinant/Exchange/RealVectors.lean/02-exists_isSchwartzVector_realSlice_eq.md#frag-b25d31ad) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`exists_isSchwartzVector_exchangeSection`](../../../../New/Determinant/Exchange/RealVectors.lean/17-exists_isSchwartzVector_exchangeSection.md#frag-53ce74ec) · `src/New/Determinant/Exchange/RealVectors.lean`
 <!-- /frag:links -->
 
 <a id="frag-e3d60f1e"></a>
@@ -72,7 +76,7 @@ lemma MixedModel.exists_isSchwartzVector_slice_eq {τ : (p → ℂ) → ℂ} (h�
     (hξ : IsSchwartzVector ξ) :
     ∃ Φ : fockSpace ε', IsSchwartzVector Φ ∧ ∀ x : p → ℂ, h.slice x Φ = τ x • realWeil (u x) ξ := by
 ```
-<sub>`frag:e3d60f1e` · L348–356 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`fockSpace`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`_root_.New.Exchange.IsSchwartzVector`](../../Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`realWeil`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-43bbac1f)</sub>
+<sub>`frag:e3d60f1e` · L348–356 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`fockSpace`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`_root_.New.Exchange.IsSchwartzVector`](../../Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`MixedModel`](02-MixedModel.md#frag-14b49c51), [`realWeil`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-43bbac1f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -163,7 +167,7 @@ end RapidSections
 
 end New.Fock
 ```
-<sub>`frag:a5883cb6` · L358–428 · uses [`principalMinor`](../../../General/LinearAlgebra/HermitianMatrices.lean/05-principalMinor.md#frag-0640c3e0), [`fockSpace`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realHeisenbergOp`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-3aeb96c5), [`vacVector`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e), [`fockMoment`](../../Fock/WeightedNorms.lean/02-fockMoment.md#frag-6dab8915), [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342), [`lintegral_fockMoment_realHeisenbergOp_fourier_ne_top`](08-lintegral_fockMoment_realHeisenbergOp_fourier_ne_top.md#frag-2cbcc586), [`isSchwartzVector_integral`](../../Fock/WeightedNorms.lean/10-isSchwartzVector_integral.md#frag-d51a5964) +4 more</sub>
+<sub>`frag:a5883cb6` · L358–428 · uses [`MixedModel`](02-MixedModel.md#frag-14b49c51), [`principalMinor`](../../../General/LinearAlgebra/HermitianMatrices.lean/05-principalMinor.md#frag-0640c3e0), [`fockSpace`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realHeisenbergOp`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-3aeb96c5), [`vacVector`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e), [`fockMoment`](../../Fock/WeightedNorms.lean/02-fockMoment.md#frag-6dab8915), [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342), [`lintegral_fockMoment_realHeisenbergOp_fourier_ne_top`](08-lintegral_fockMoment_realHeisenbergOp_fourier_ne_top.md#frag-2cbcc586) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

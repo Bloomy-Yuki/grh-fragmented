@@ -129,7 +129,7 @@ TODO(agent): one line saying what this block is.
   rw [hy]
   exact mul_mem hR₃ (pow_mem hS 3)
 ```
-<sub>`frag:077a44f1` · L82–111 · uses [`translatedYThetaCube`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3), [`sections`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`monomialSection`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac), [`monomialDeg`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-a6c6cec3), [`monomialSection_mem`](../../Sigma/ThetaSections.lean/39-monomialSection_mem.md#frag-80287632), [`exists_rescale_theta_eq_theta_pow_mul`](03-exists_rescale_theta_eq_theta_pow_mul.md#frag-70840352), [`integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) +13 more</sub>
+<sub>`frag:077a44f1` · L82–111 · uses [`translatedYThetaCube`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3), [`sections`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`monomialSection`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac), [`monomialDeg`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-a6c6cec3), [`monomialSection_mem`](../../Sigma/ThetaSections.lean/39-monomialSection_mem.md#frag-80287632), [`exists_rescale_theta_eq_theta_pow_mul`](03-exists_rescale_theta_eq_theta_pow_mul.md#frag-70840352), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

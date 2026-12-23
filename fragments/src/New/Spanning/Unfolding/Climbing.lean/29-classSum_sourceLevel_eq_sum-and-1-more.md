@@ -37,8 +37,10 @@ content_hash: a47a38ad6e0b
 
 **Depends on:**
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`classSum`](../../../../Lib/Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`card_ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -74,7 +76,7 @@ lemma classSum_sourceLevel_eq_sum (f : Gf E 𝔰.κ → ℝ) :
   rw [← finsum_eq_sum_of_fintype]
   exact finsum_congr fun c ↦ by simp [classAut_eq_bot]
 ```
-<sub>`frag:8a90be7b` · L544–551 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`classSum`](../../../../Lib/Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102)</sub>
+<sub>`frag:8a90be7b` · L544–551 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`classSum`](../../../../Lib/Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +102,7 @@ lemma card_resField_eq_levelPrime (i : Fin 2) (w : S.chosenPlaces i) :
 
 end New.Filling
 ```
-<sub>`frag:7194e462` · L554–559 · uses [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`card_ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793)</sub>
+<sub>`frag:7194e462` · L554–559 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`card_ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

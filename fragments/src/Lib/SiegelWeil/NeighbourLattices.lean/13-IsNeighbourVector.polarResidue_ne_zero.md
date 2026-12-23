@@ -37,7 +37,7 @@ content_hash: 2ec85fdf4ee0
 **Source:** [`src/Lib/SiegelWeil/NeighbourLattices.lean` L286–296](../../../../../src/Lib/SiegelWeil/NeighbourLattices.lean#L286-L296) · **File overview:** [NeighbourLattices.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc)
 - [`polarResidue`](05-polarResidue-and-1-more.md#frag-7f905c55)
 - [`polarResidue_eq_zero_iff`](07-polarResidue_eq_zero_iff.md#frag-96157783)
@@ -67,7 +67,7 @@ lemma IsNeighbourVector.polarResidue_ne_zero (hx : IsNeighbourVector w x) :
   refine Function.ne_iff.2 ⟨k, ?_⟩
   simp [polarResidue_eq_zero_iff (hx.v_le k), hk, ← exp_zero]
 ```
-<sub>`frag:9cb0dc32` · L286–296 · uses [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc), [`polarResidue`](05-polarResidue-and-1-more.md#frag-7f905c55), [`polarResidue_eq_zero_iff`](07-polarResidue_eq_zero_iff.md#frag-96157783)</sub>
+<sub>`frag:9cb0dc32` · L286–296 · uses [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`polarResidue`](05-polarResidue-and-1-more.md#frag-7f905c55), [`polarResidue_eq_zero_iff`](07-polarResidue_eq_zero_iff.md#frag-96157783)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

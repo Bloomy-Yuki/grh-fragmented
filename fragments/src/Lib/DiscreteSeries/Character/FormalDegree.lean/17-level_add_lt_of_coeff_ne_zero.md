@@ -41,6 +41,7 @@ content_hash: 456e943ee95d
 - [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`lowerCount_dotProduct_lt_of_coeff_ne_zero`](04-lowerCount_dotProduct_lt_of_coeff_ne_zero.md#frag-eb8ef62c)
 - [`prod_noncompact_neg`](07-prod_noncompact_neg.md#frag-823a441b)
+- [`_root_.New.HCParam.rootProd`, `_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 
 **Used by:**
 - [`coeff_pow_mul_alternant_one_of_level_le`](18-coeff_pow_mul_alternant_one_of_level_le.md#frag-83bec417)
@@ -70,7 +71,7 @@ lemma level_add_lt_of_coeff_ne_zero [Nonempty n] {ε : n → ℤˣ} {h : ℕ} {l
   exact lowerCount_dotProduct_lt_of_coeff_ne_zero l r
     (by simpa [prod_noncompact_neg hgap, smul_pow] using hγ)
 ```
-<sub>`frag:98b9d9b0` · L351–363 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-64577e40), [`lowerCount_dotProduct_lt_of_coeff_ne_zero`](04-lowerCount_dotProduct_lt_of_coeff_ne_zero.md#frag-eb8ef62c), [`prod_noncompact_neg`](07-prod_noncompact_neg.md#frag-823a441b)</sub>
+<sub>`frag:98b9d9b0` · L351–363 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-64577e40), [`lowerCount_dotProduct_lt_of_coeff_ne_zero`](04-lowerCount_dotProduct_lt_of_coeff_ne_zero.md#frag-eb8ef62c), [`prod_noncompact_neg`](07-prod_noncompact_neg.md#frag-823a441b), [`_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155), [`_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

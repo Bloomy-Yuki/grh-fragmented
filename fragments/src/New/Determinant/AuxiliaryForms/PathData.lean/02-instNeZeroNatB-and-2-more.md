@@ -36,11 +36,14 @@ content_hash: 5f746d650fcb
 **Source:** [`src/New/Determinant/AuxiliaryForms/PathData.lean` L61–72](../../../../../../src/New/Determinant/AuxiliaryForms/PathData.lean#L61-L72) · **File overview:** [PathData.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543) · `src/New/UpperBound/Objects/Rows.lean`
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
 - [`New.Exchange.HasDeepLevelSizes`](../DeepLevelVanishing.lean/03-New.Exchange.HasDeepLevelSizes.md#frag-86849234) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
@@ -104,14 +107,17 @@ content_hash: 5f746d650fcb
 - [`char`](../Turns.lean/03-oldEdges-and-2-more.md#frag-f68415b6) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`IsTurn`](../Turns.lean/04-IsTurn.md#frag-327aac28) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`oldMatrix`, `oldColumn`, `newMatrix`, `newRow`, `oldTuple` …](../Turns.lean/05-oldMatrix-and-9-more.md#frag-b91dbe54) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`oldColumn_oldTuple`](../Turns.lean/06-oldColumn_oldTuple-and-9-more.md#frag-14ba63d1) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`oldColumn_oldTuple`, `newRow_newTuple`, `oldTuple_apply_of_mem`, `newTuple_apply_of_mem`, `oldTuple_low` …](../Turns.lean/06-oldColumn_oldTuple-and-9-more.md#frag-14ba63d1) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`oldMatrix_oldTuple`, `newMatrix_newTuple`](../Turns.lean/07-oldMatrix_oldTuple-and-1-more.md#frag-5d2fed2d) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`sum_tuplesOn_oldEdges`](../Turns.lean/08-sum_tuplesOn_oldEdges.md#frag-3d4b9986) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`sum_tuplesOn_newEdges`](../Turns.lean/09-sum_tuplesOn_newEdges.md#frag-1dac81a2) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`columnFourier_congr`](../Turns.lean/10-columnFourier_congr.md#frag-3e79bd23) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`columnFourier_tupleAction`](../Turns.lean/11-columnFourier_tupleAction.md#frag-83af1242) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`hasLeftInv_of_columnFourier_ne_zero`](../Turns.lean/12-hasLeftInv_of_columnFourier_ne_zero.md#frag-b9e601bf) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`areMatched_columnFourier`](../Turns.lean/15-areMatched_columnFourier.md#frag-b19774b0) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`turned_tupleAction`](../Turns.lean/16-turned_tupleAction.md#frag-d131b50b) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`exists_turned_eq`](../Turns.lean/17-exists_turned_eq.md#frag-40b60d23) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`hasLeftInv_of_turned_ne_zero`](../Turns.lean/18-hasLeftInv_of_turned_ne_zero.md#frag-7083ec85) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`isSumOfRootsOfUnity_turned`](../Turns.lean/19-isSumOfRootsOfUnity_turned.md#frag-1b2d2dae) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`exists_isPathDatum`](../Turns.lean/20-exists_isPathDatum.md#frag-e60dfb8e) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`sum_eq_of_squareLaw`](../Turns.lean/21-sum_eq_of_squareLaw.md#frag-82346da3) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
@@ -134,7 +140,7 @@ TODO(agent): one line saying what this block is.
 /-- `D.natB` is nonzero. -/
 instance instNeZeroNatB : NeZero D.natB := .of_pos D.nat_le_of_hasLogBound
 ```
-<sub>`frag:68f8917a` · L61–62 · uses [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c)</sub>
+<sub>`frag:68f8917a` · L61–62 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -157,7 +163,7 @@ TODO(agent): one line saying what this block is.
 the product of the chosen places. -/
 abbrev gridLevelGen : NumberField.RingOfIntegers D.E := D.piM ^ D.natB
 ```
-<sub>`frag:84785a20` · L65–67 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22)</sub>
+<sub>`frag:84785a20` · L65–67 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -180,7 +186,7 @@ TODO(agent): one line saying what this block is.
 `D.natB`, times the product of the places of `ϑ`. -/
 abbrev gridModulus : Modulus D.E := D.twistModulus ϑ D.natB
 ```
-<sub>`frag:01d663be` · L70–72 · uses [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543)</sub>
+<sub>`frag:01d663be` · L70–72 · uses [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

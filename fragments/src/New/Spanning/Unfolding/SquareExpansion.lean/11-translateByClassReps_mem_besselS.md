@@ -38,6 +38,8 @@ content_hash: 336ceda60cbb
 
 **Depends on:**
 - [`G`, `Classes`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`exists_besselU_mul_toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/05-exists_besselU_mul_toBesselH.md#frag-8887ec03) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`isUnit_natCast_N`](../BesselLevelStructure.lean/02-map_splitGram_latticeMiddle-and-2-more.md#frag-ce80191e) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
@@ -72,7 +74,7 @@ finite adelic element `h_c⁻¹ γ h_c'` lies in the Bessel subgroup. -/
 lemma translateByClassReps_mem_besselS {γ : S.G E} (hγ : γ ∈ besselS) (c c' : S.Classes) :
     S.translateByClassReps c c' γ ∈ besselS := by
 ```
-<sub>`frag:44f5fddb` · L159–166 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f)</sub>
+<sub>`frag:44f5fddb` · L159–166 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +102,7 @@ TODO(agent): one line saying what this block is.
   exact mul_mem (mem_partialUnitriangularGroup_of_mem_besselU (ratToFin_mem_besselU_iff.2 hu))
     (h_rep _)
 ```
-<sub>`frag:a7ba4056` · L168–175 · uses [`exists_besselU_mul_toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/05-exists_besselU_mul_toBesselH.md#frag-8887ec03), [`isUnit_natCast_N`](../BesselLevelStructure.lean/02-map_splitGram_latticeMiddle-and-2-more.md#frag-ce80191e), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`_root_.New.mem_partialUnitriangularGroup_of_mem_floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/20-partialUnitriangularGroup_inf_floorGroup_last-and-1-more.md#frag-0e36f5a0), [`inclHFin_mem_besselH`](../BesselLevelStructure.lean/06-inclHFin_mem_besselH.md#frag-1b918c8c), [`ratToFin_toBesselH`](../BesselLevelStructure.lean/08-ratToFin_toBesselH.md#frag-2771d4dc), [`_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-6b2d27f5) +1 more</sub>
+<sub>`frag:a7ba4056` · L168–175 · uses [`exists_besselU_mul_toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/05-exists_besselU_mul_toBesselH.md#frag-8887ec03), [`isUnit_natCast_N`](../BesselLevelStructure.lean/02-map_splitGram_latticeMiddle-and-2-more.md#frag-ce80191e), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`_root_.New.mem_partialUnitriangularGroup_of_mem_floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/20-partialUnitriangularGroup_inf_floorGroup_last-and-1-more.md#frag-0e36f5a0), [`inclHFin_mem_besselH`](../BesselLevelStructure.lean/06-inclHFin_mem_besselH.md#frag-1b918c8c) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

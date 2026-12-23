@@ -38,6 +38,10 @@ content_hash: 56baa3a67d18
 
 **Depends on:**
 - [`thetaCoord`](44-thetaCoord.md#frag-668b7754)
+- [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e)
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
+- [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`multiplier`, `torsionLift`](23-latticeOver-and-4-more.md#frag-a542090e)
 - [`lagrangianTheta_mem_thetaSpace_lagrangian`](43-lagrangianTheta_mem_thetaSpace_lagrangian-and-2-more.md#frag-f1810b7a)
 - [`lagrangianTheta`](42-lagrangianTheta.md#frag-9ef8e3a9)
@@ -66,7 +70,7 @@ TODO(agent): one line saying what this block is.
 @[simp] lemma thetaCoord_mem_thetaSpace :
     x.thetaCoord t ∈ x.automorphyForm.thetaSpace x.multiplier := by
 ```
-<sub>`frag:304cf994` · L886–888 · uses [`thetaCoord`](44-thetaCoord.md#frag-668b7754), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e)</sub>
+<sub>`frag:304cf994` · L886–888 · uses [`thetaCoord`](44-thetaCoord.md#frag-668b7754), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +98,7 @@ TODO(agent): one line saying what this block is.
     simp [dualLattice_periodLattice, torsionLift]
   exact smul_mem _ _ (thetaShift_mem_of_mem_dualLattice h_dual h_gen)
 ```
-<sub>`frag:2cd7f86d` · L890–897 · uses [`lagrangianTheta_mem_thetaSpace_lagrangian`](43-lagrangianTheta_mem_thetaSpace_lagrangian-and-2-more.md#frag-f1810b7a), [`lagrangianTheta`](42-lagrangianTheta.md#frag-9ef8e3a9), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e), [`latticeOver_mono`](24-torsionLift_zero-and-2-more.md#frag-5a956c3e), [`torsionLift`](23-latticeOver-and-4-more.md#frag-c34e8c85), [`dualLattice_periodLattice`](34-dualLattice_periodLattice.md#frag-7966289a), [`IsAppellHumbert.thetaShift_mem_of_mem_dualLattice`](../../ComplexTheta/AppellHumbertData.lean/29-IsAppellHumbert.thetaShift_mem_of_mem_dualLattice.md#frag-24490cad)</sub>
+<sub>`frag:2cd7f86d` · L890–897 · uses [`lagrangianTheta_mem_thetaSpace_lagrangian`](43-lagrangianTheta_mem_thetaSpace_lagrangian-and-2-more.md#frag-f1810b7a), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`lagrangianTheta`](42-lagrangianTheta.md#frag-9ef8e3a9), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e), [`latticeOver_mono`](24-torsionLift_zero-and-2-more.md#frag-5a956c3e) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

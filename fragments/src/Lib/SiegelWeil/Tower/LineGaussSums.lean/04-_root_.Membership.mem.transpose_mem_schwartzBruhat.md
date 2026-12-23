@@ -41,7 +41,15 @@ content_hash: 760279142d9b
 - [`HasLeftInv`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`schwartzBruhat.comp`](../../../Adelic/Adeles/LocalFactors.lean/13-schwartzBruhat.comp.md#frag-f0a075dc) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`thetaSmall_translate_mul`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/08-thetaSmall_translate_mul.md#frag-10225bd9) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
+- [`exists_linear_thetaSmall`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/11-exists_linear_thetaSmall.md#frag-3564f079) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
+- [`thetaTerm_stdColDatum_eq`](../../../../New/Determinant/Exchange/LargeTriple.lean/24-thetaTerm_stdColDatum_eq.md#frag-ac2e0829) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`hasIntegrableTerms_and_centreCoeff_thetaSmall_eq_zero`](../../../../New/Determinant/Exchange/LargeTriple.lean/34-hasIntegrableTerms_and_centreCoeff_thetaSmall_eq_zero.md#frag-a4833dd8) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`exists_thetaLarge_eq_smul_of_isPeriodIdentity`](../../../../New/Determinant/Exchange/LargeTriple.lean/36-exists_thetaLarge_eq_smul_of_isPeriodIdentity.md#frag-85b938e8) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`mem_sameSectionPairs`](../../../../New/Determinant/Exchange/MatchingPartners.lean/26-mem_sameSectionPairs.md#frag-d3348442) · `src/New/Determinant/Exchange/MatchingPartners.lean`
+- [`stdColDatum_mul_transpose_mem_schwartzBruhat`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/11-stdColDatum_mul_transpose_mem_schwartzBruhat.md#frag-5223d7f7) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`theta_zeroTerm_stdColDatum_eq_zero`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/13-theta_zeroTerm_stdColDatum_eq_zero.md#frag-68e6eea6) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 <!-- /frag:links -->
 
 <a id="frag-58877313"></a>

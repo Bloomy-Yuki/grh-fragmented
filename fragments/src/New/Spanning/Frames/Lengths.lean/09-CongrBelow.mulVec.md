@@ -38,6 +38,7 @@ content_hash: 00ccef99c37f
 **Depends on:**
 - [`CongrBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b)
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`exists_eq_inl_of_level_lt`](08-le_level_eStar-and-9-more.md#frag-afe30cff)
 - [`mem_partialUnitriangularGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-60ef0879) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -63,7 +64,7 @@ lemma CongrBelow.mulVec (h : CongrBelow l ω ω') (hs : s ∈ partialUnitriangul
     CongrBelow l ((s : Matrix 𝔰.BesselIndex 𝔰.BesselIndex A) *ᵥ ω)
       ((s : Matrix 𝔰.BesselIndex 𝔰.BesselIndex A) *ᵥ ω') := by
 ```
-<sub>`frag:ed68fba4` · L287–294 · uses [`CongrBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
+<sub>`frag:ed68fba4` · L287–294 · uses [`CongrBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
         (Or.inl ⟨hb.trans_le hl, hn.trans_le hl⟩)
     rw [h_entry, one_apply_ne h_ne, zero_mul, zero_mul]
 ```
-<sub>`frag:c2581bcc` · L296–307 · uses [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`exists_eq_inl_of_level_lt`](08-le_level_eStar-and-9-more.md#frag-afe30cff), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`mem_partialUnitriangularGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-60ef0879)</sub>
+<sub>`frag:c2581bcc` · L296–307 · uses [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`exists_eq_inl_of_level_lt`](08-le_level_eStar-and-9-more.md#frag-afe30cff), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`mem_partialUnitriangularGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-60ef0879)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

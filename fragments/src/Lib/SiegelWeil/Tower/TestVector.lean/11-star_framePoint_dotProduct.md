@@ -37,9 +37,13 @@ content_hash: 78adaed7dd6d
 
 **Depends on:**
 - [`IsAdapted`](../../../Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`framePoint`](05-framePoint.md#frag-079e6685)
 - [`framePoint_eq_mulVec`](06-framePoint_eq_mulVec.md#frag-4439b392)
 - [`star_mulVec_dotProduct`](../../../Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d) · `src/Lib/Base.lean`
+- [`conjTranspose_realMatrix_mul_self`](../../../Weil/MixedModel/RealTheta.lean/13-conjTranspose_realMatrix_mul_self.md#frag-8d3d2738) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`vecToMatrix`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
@@ -65,7 +69,7 @@ lemma star_framePoint_dotProduct (h : D.IsAdapted 1 b) (a c : InfinitePlace E ×
   -- It remains to split the sum over the three blocks of coordinates.
   simp [vecToMatrix, sum_prod_type, sum_add_distrib, two_mul, dotProduct]
 ```
-<sub>`frag:7de6f6d4` · L171–179 · uses [`IsAdapted`](../../../Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`framePoint`](05-framePoint.md#frag-079e6685), [`framePoint_eq_mulVec`](06-framePoint_eq_mulVec.md#frag-4439b392), [`star_mulVec_dotProduct`](../../../Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d), [`vecToMatrix`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970)</sub>
+<sub>`frag:7de6f6d4` · L171–179 · uses [`IsAdapted`](../../../Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`framePoint`](05-framePoint.md#frag-079e6685), [`framePoint_eq_mulVec`](06-framePoint_eq_mulVec.md#frag-4439b392), [`star_mulVec_dotProduct`](../../../Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d), [`conjTranspose_realMatrix_mul_self`](../../../Weil/MixedModel/RealTheta.lean/13-conjTranspose_realMatrix_mul_self.md#frag-8d3d2738) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

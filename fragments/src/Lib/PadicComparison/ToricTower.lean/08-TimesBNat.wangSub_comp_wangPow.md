@@ -38,6 +38,7 @@ content_hash: 199339218f04
 
 **Depends on:**
 - [`TimesBNat.wangSub`, `TimesBNat.wangPow`](07-TimesBNat.wangSub-and-1-more.md#frag-2aa1d1ba)
+- [`TimesBNat`](02-TimesBNat-and-5-more.md#frag-6f34d434)
 - [`TimesBNat.shortExact_induced`](06-TimesBNat.shortExact_induced.md#frag-fcebdfce)
 
 **Used by:**
@@ -57,7 +58,7 @@ content_hash: 199339218f04
 lemma TimesBNat.wangSub_comp_wangPow : wangSub Y ≫ wangPow Y = 0 :=
   (shortExact_induced Y).fst
 ```
-<sub>`frag:11f7fe0f` · L229–231 · uses [`TimesBNat.wangSub`](07-TimesBNat.wangSub-and-1-more.md#frag-2aa1d1ba), [`TimesBNat.wangPow`](07-TimesBNat.wangSub-and-1-more.md#frag-1911c777), [`TimesBNat.shortExact_induced`](06-TimesBNat.shortExact_induced.md#frag-fcebdfce)</sub>
+<sub>`frag:11f7fe0f` · L229–231 · uses [`TimesBNat.wangSub`](07-TimesBNat.wangSub-and-1-more.md#frag-2aa1d1ba), [`TimesBNat`](02-TimesBNat-and-5-more.md#frag-6f34d434), [`TimesBNat.wangPow`](07-TimesBNat.wangSub-and-1-more.md#frag-1911c777), [`TimesBNat.shortExact_induced`](06-TimesBNat.shortExact_induced.md#frag-fcebdfce)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

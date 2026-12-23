@@ -36,6 +36,7 @@ content_hash: 4294ee3afdcb
 **Source:** [`src/Lib/PadicHodge/PeriodRings/Ainf.lean` L1121–1130](../../../../../../src/Lib/PadicHodge/PeriodRings/Ainf.lean#L1121-L1130) · **File overview:** [Ainf.lean](README.md)
 
 **Depends on:**
+- [`FrobGal`](03-FrobGal-and-5-more.md#frag-0bcca950)
 - [`xi`](12-tau-and-2-more.md#frag-2a04bcfd)
 - [`theta_eq_zero_iff_xi_dvd`](50-not_p_dvd_tau-and-4-more.md#frag-b09f81ba)
 - [`theta_smul`, `constantCoeff_iterate_frobEnd`](37-frobEnd_eq_frobenius-and-9-more.md#frag-c807838a)
@@ -61,7 +62,7 @@ TODO(agent): one line saying what this block is.
 /-- Every `m = (n, g)` in `FrobGal = ℕ × G_p`, acting as φⁿ g, maps `ξ` into the ideal `(p, ξ)`. -/
 lemma smul_xi_mem_span : m • xi ∈ span {↑p, xi} := by
 ```
-<sub>`frag:bc847c15` · L1121–1122 · uses [`xi`](12-tau-and-2-more.md#frag-2a04bcfd)</sub>
+<sub>`frag:bc847c15` · L1121–1122 · uses [`FrobGal`](03-FrobGal-and-5-more.md#frag-0bcca950), [`xi`](12-tau-and-2-more.md#frag-2a04bcfd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +89,7 @@ TODO(agent): one line saying what this block is.
   rw [mem_span_pair_iff, h_act, constantCoeff_iterate_frobEnd]
   exact dvd_pow (map_dvd constantCoeff h_xi_dvd) (pow_ne_zero _ (Fact.out : p.Prime).ne_zero)
 ```
-<sub>`frag:8a7f750b` · L1124–1130 · uses [`xi`](12-tau-and-2-more.md#frag-2a04bcfd), [`theta_eq_zero_iff_xi_dvd`](50-not_p_dvd_tau-and-4-more.md#frag-b09f81ba), [`theta_smul`](37-frobEnd_eq_frobenius-and-9-more.md#frag-c807838a), [`theta_xi`](45-theta_xi.md#frag-cc567be4), [`frobEnd`](18-frobEnd-and-2-more.md#frag-db79c17f), [`FrobGal.smul_def`](22-FrobGal.smul_def.md#frag-2ceccad9), [`Witt.mem_span_pair_iff`](35-Witt.artin_schreier_witt-and-2-more.md#frag-bd2d24b7), [`constantCoeff_iterate_frobEnd`](37-frobEnd_eq_frobenius-and-9-more.md#frag-a3e548f5)</sub>
+<sub>`frag:8a7f750b` · L1124–1130 · uses [`FrobGal`](03-FrobGal-and-5-more.md#frag-0bcca950), [`xi`](12-tau-and-2-more.md#frag-2a04bcfd), [`theta_eq_zero_iff_xi_dvd`](50-not_p_dvd_tau-and-4-more.md#frag-b09f81ba), [`theta_smul`](37-frobEnd_eq_frobenius-and-9-more.md#frag-c807838a), [`theta_xi`](45-theta_xi.md#frag-cc567be4), [`frobEnd`](18-frobEnd-and-2-more.md#frag-db79c17f), [`FrobGal.smul_def`](22-FrobGal.smul_def.md#frag-2ceccad9), [`Witt.mem_span_pair_iff`](35-Witt.artin_schreier_witt-and-2-more.md#frag-bd2d24b7) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

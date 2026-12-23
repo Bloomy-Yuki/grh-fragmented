@@ -38,7 +38,7 @@ content_hash: 4f931cd238ba
 **Depends on:**
 - [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`ofAlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-6070cfb7) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`ofAlgForm`, `AlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-6070cfb7) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`gramForm`, `conjWeylRep`, `highestVector`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`gramForm_conjWeylRep`](../../../GLn/SchurModule/SchurNorm.lean/13-gramForm_conjWeylRep.md#frag-1ade3cab) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
 - [`conj_gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/08-conj_gramForm.md#frag-4ec67276) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
@@ -65,7 +65,7 @@ lemma star_ofAlgForm (h : s = 1) (x : GInf E s) (g : Gf E n) :
   subst h
   simp [← gramForm_conjWeylRep (e := e) x⁻¹ (φ.1 _), conj_gramForm, algFormCoeff_apply]
 ```
-<sub>`frag:7522eef0` · L399–405 · uses [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ofAlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-6070cfb7), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`conjWeylRep`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-f9dcede3), [`highestVector`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-32a53e4a), [`gramForm_conjWeylRep`](../../../GLn/SchurModule/SchurNorm.lean/13-gramForm_conjWeylRep.md#frag-1ade3cab), [`conj_gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/08-conj_gramForm.md#frag-4ec67276)</sub>
+<sub>`frag:7522eef0` · L399–405 · uses [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ofAlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-6070cfb7), [`AlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`conjWeylRep`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-f9dcede3), [`highestVector`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-32a53e4a), [`gramForm_conjWeylRep`](../../../GLn/SchurModule/SchurNorm.lean/13-gramForm_conjWeylRep.md#frag-1ade3cab) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

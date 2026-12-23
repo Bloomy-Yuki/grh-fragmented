@@ -37,6 +37,8 @@ content_hash: 49aa6e811c9a
 
 **Depends on:**
 - [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 
 **Used by:**
@@ -61,7 +63,7 @@ theorem IsMatch.col_eq_of_isMatchedPair (hm : IsMatch T l l') {r : R} {c d : C}
     (hc : T.IsMatchedPair l l' r c) (hd : T.IsMatchedPair l l' r d) : c = d := by
   grind [hm.hasGap_column.injective]
 ```
-<sub>`frag:83e3ba16` · L112–115 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61)</sub>
+<sub>`frag:83e3ba16` · L112–115 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -85,7 +87,7 @@ theorem IsMatch.row_eq_of_isMatchedPair (hm : IsMatch T l l') {a r : R} {c : C}
     (ha : T.IsMatchedPair l l' a c) (hr : T.IsMatchedPair l l' r c) : a = r := by
   grind [hm.hasGap_row.injective]
 ```
-<sub>`frag:15184d30` · L118–121 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61)</sub>
+<sub>`frag:15184d30` · L118–121 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: f41a5aae06b8
 
 **Depends on:**
 - [`Φ`, `k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`targetParameter`](../../../Reduction/Data/LevelAndTwists.lean/10-targetParameter.md#frag-81a1782a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`twiceBlockEntry`](04-lastEntry-and-3-more.md#frag-5bd39699)
 - [`k_even`, `k_pos`](../../../Reduction/Data/Magnitudes.lean/31-hundred_mul_m_le_k-and-3-more.md#frag-c4b74349) · `src/New/Reduction/Data/Magnitudes.lean`
@@ -69,7 +71,7 @@ lemma two_mul_targetParameter_of_lt (τ : D.Φ) {p : ℕ} (hp : p + 1 < D.k) :
   rw [targetParameter, ite_eq_left hp, twiceBlockEntry]
   omega
 ```
-<sub>`frag:ba8a3873` · L420–429 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`targetParameter`](../../../Reduction/Data/LevelAndTwists.lean/10-targetParameter.md#frag-81a1782a), [`twiceBlockEntry`](04-lastEntry-and-3-more.md#frag-5bd39699), [`k_even`](../../../Reduction/Data/Magnitudes.lean/31-hundred_mul_m_le_k-and-3-more.md#frag-c4b74349)</sub>
+<sub>`frag:ba8a3873` · L420–429 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`targetParameter`](../../../Reduction/Data/LevelAndTwists.lean/10-targetParameter.md#frag-81a1782a), [`twiceBlockEntry`](04-lastEntry-and-3-more.md#frag-5bd39699), [`k_even`](../../../Reduction/Data/Magnitudes.lean/31-hundred_mul_m_le_k-and-3-more.md#frag-c4b74349)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +98,7 @@ lemma targetParameter_k_sub_one_add (τ : D.Φ) (i : ℕ) :
   have hk : 0 < D.k := D.k_pos
   rw [targetParameter_eq, ite_eq_right (by omega), show D.k - 1 + i + 2 - D.k = i + 1 by omega]
 ```
-<sub>`frag:2d221c16` · L432–438 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`targetParameter`](../../../Reduction/Data/LevelAndTwists.lean/10-targetParameter.md#frag-81a1782a), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`k_pos`](../../../Reduction/Data/Magnitudes.lean/31-hundred_mul_m_le_k-and-3-more.md#frag-ddb2f02b), [`targetParameter_eq`](../../../Reduction/Data/LevelAndTwists.lean/11-targetParameter_eq.md#frag-cb3e895b)</sub>
+<sub>`frag:2d221c16` · L432–438 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`targetParameter`](../../../Reduction/Data/LevelAndTwists.lean/10-targetParameter.md#frag-81a1782a), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`k_pos`](../../../Reduction/Data/Magnitudes.lean/31-hundred_mul_m_le_k-and-3-more.md#frag-ddb2f02b) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

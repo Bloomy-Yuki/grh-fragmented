@@ -38,7 +38,9 @@ content_hash: 84a20ded1e7a
 
 **Depends on:**
 - [`torsionPoints`, `LatticeForm.sizeAt`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`isAppellHumbert`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`ThetaTori.normalizedShift`, `ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`torsionAction`](02-torsionAction.md#frag-eda86673)
@@ -46,6 +48,7 @@ content_hash: 84a20ded1e7a
 **Used by:**
 - [`sizeAt_eq_normShift`](05-sizeAt_eq_normShift-and-1-more.md#frag-b0cc46db)
 - [`hasShiftBound_one_of_ker`](20-hasShiftBound_one_of_ker.md#frag-1e82d6cb)
+- [`hasShiftBound_of_torsionAction`](22-hasShiftBound_of_torsionAction.md#frag-59c15d0c)
 <!-- /frag:links -->
 
 <a id="frag-d4246b29"></a>
@@ -67,7 +70,7 @@ lemma sizeAt_add (x w : torsionPoints L) :
   simp [normalizedShift, LatticeForm.sizeAt,
     h.isAppellHumbert.valuation_exp_riemannForm (h.torsionAction β _), canonicalMultiplier]
 ```
-<sub>`frag:d4246b29` · L106–114 · uses [`torsionPoints`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66), [`LatticeForm.sizeAt`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-d7b2e9ec), [`normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca), [`isAppellHumbert`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f), [`ThetaTori.normalizedShift`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6), [`torsionAction`](02-torsionAction.md#frag-eda86673), [`ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b)</sub>
+<sub>`frag:d4246b29` · L106–114 · uses [`torsionPoints`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66), [`LatticeForm.sizeAt`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-d7b2e9ec), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`isAppellHumbert`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f), [`ThetaTori.normalizedShift`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6), [`torsionAction`](02-torsionAction.md#frag-eda86673) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

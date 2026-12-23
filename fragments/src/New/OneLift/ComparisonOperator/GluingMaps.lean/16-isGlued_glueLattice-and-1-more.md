@@ -37,9 +37,16 @@ content_hash: 69c7132f2ba6
 
 **Depends on:**
 - [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`splittingV`](11-splittingV.md#frag-d6b1297e)
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`glueLattice`](14-glueLattice.md#frag-af6a45a4)
 - [`isGlued_splittingV_of_isGlued`](15-isGlued_splittingV_of_isGlued.md#frag-e83f23b6)
+- [`IsGlued`](../GluedLattices.lean/26-IsGlued.md#frag-0919a024) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`exists_isGlued`](../GluedLattices.lean/38-exists_isGlued.md#frag-9e627cc0) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`DividedLattice.weilScalar`](../GluedLattices.lean/17-DividedLattice.reducedInverse-and-1-more.md#frag-371fea57) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 
 **Used by:**
 - [`conj_normalizedDescent_glue`](29-conj_normalizedDescent_glue.md#frag-dd13aa6a)
@@ -61,7 +68,7 @@ pair of conditions on the blocks `V″` and `V°`, and its inverse is integral o
 lemma isGlued_glueLattice (i : ChoiceIndex j) : (splittingV j ϑ).IsGlued i.1 (glueLattice j ϑ i) :=
   isGlued_splittingV_of_isGlued j ϑ ((splittingV j 1).exists_isGlued i.1).choose_spec
 ```
-<sub>`frag:feb54f76` · L249–253 · uses [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`splittingV`](11-splittingV.md#frag-d6b1297e), [`glueLattice`](14-glueLattice.md#frag-af6a45a4), [`isGlued_splittingV_of_isGlued`](15-isGlued_splittingV_of_isGlued.md#frag-e83f23b6)</sub>
+<sub>`frag:feb54f76` · L249–253 · uses [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`splittingV`](11-splittingV.md#frag-d6b1297e), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`glueLattice`](14-glueLattice.md#frag-af6a45a4), [`isGlued_splittingV_of_isGlued`](15-isGlued_splittingV_of_isGlued.md#frag-e83f23b6) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -84,7 +91,7 @@ TODO(agent): one line saying what this block is.
 lemma weilScalar_glueLattice (i : ChoiceIndex j) :
     (glueLattice j ϑ i).weilScalar = (glueLattice j 1 i).weilScalar := rfl
 ```
-<sub>`frag:6a91fe57` · L256–258 · uses [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`glueLattice`](14-glueLattice.md#frag-af6a45a4)</sub>
+<sub>`frag:6a91fe57` · L256–258 · uses [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`glueLattice`](14-glueLattice.md#frag-af6a45a4), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`DividedLattice.weilScalar`](../GluedLattices.lean/17-DividedLattice.reducedInverse-and-1-more.md#frag-371fea57)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

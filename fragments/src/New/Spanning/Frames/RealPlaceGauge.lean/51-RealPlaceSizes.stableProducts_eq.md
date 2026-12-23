@@ -38,6 +38,7 @@ content_hash: 7950d3960492
 
 **Depends on:**
 - [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d)
 - [`realDepth`, `lengthAt`](46-lengthAt-and-2-more.md#frag-489f3a8d)
@@ -64,7 +65,7 @@ with ‖c‖² d < 1. Here d = `realDepth a x (x * y)` is the depth of e_a at th
 lemma RealPlaceSizes.stableProducts_eq (hF : RealPlaceSizes 𝔰 ρ s b) (a : Fin 𝔰.ϱ) (x y : 𝔰.G₁) :
     hF.complexData.stableProducts a x y = {c : ℂ | ‖c‖ ^ 2 * realDepth a x (x * y) < 1} := by
 ```
-<sub>`frag:f1c49650` · L1358–1362 · uses [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d), [`realDepth`](46-lengthAt-and-2-more.md#frag-489f3a8d)</sub>
+<sub>`frag:f1c49650` · L1358–1362 · uses [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d), [`realDepth`](46-lengthAt-and-2-more.md#frag-489f3a8d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

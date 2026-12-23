@@ -37,6 +37,8 @@ content_hash: c84fef920b9e
 
 **Depends on:**
 - [`ResidueGL`, `latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`reducedImage`, `reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`_root_.New.mem_besselS`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/13-_root_.New.mem_besselS.md#frag-26efae7c) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`unitaryLevel_one`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-f2349a70) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
@@ -62,7 +64,7 @@ lemma mem_reducedImage_besselS {s : S.ResidueGL} :
     s ∈ S.reducedImage besselS ↔
       ∃ u ∈ S.reducedImage besselU, ∃ h ∈ S.reducedImage besselH, s = u * h := by
 ```
-<sub>`frag:7bc3da2d` · L639–644 · uses [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1)</sub>
+<sub>`frag:7bc3da2d` · L639–644 · uses [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +97,7 @@ TODO(agent): one line saying what this block is.
   · rintro ⟨u', ⟨u, hu, rfl⟩, h', ⟨h, hh, rfl⟩, rfl⟩
     exact ⟨u * h, mem_besselS.2 ⟨u, hu, h, hh, rfl⟩, S.reduction.map_mul u h⟩
 ```
-<sub>`frag:f0ac8dab` · L646–658 · uses [`_root_.New.mem_besselS`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/13-_root_.New.mem_besselS.md#frag-26efae7c), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`unitaryLevel_one`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-f2349a70), [`mem_unitaryLevel_of_besselU_mul`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/54-mem_unitaryLevel_of_besselU_mul.md#frag-e5638059), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c)</sub>
+<sub>`frag:f0ac8dab` · L646–658 · uses [`_root_.New.mem_besselS`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/13-_root_.New.mem_besselS.md#frag-26efae7c), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`unitaryLevel_one`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-f2349a70), [`mem_unitaryLevel_of_besselU_mul`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/54-mem_unitaryLevel_of_besselU_mul.md#frag-e5638059), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: cdef070694ea
 
 **Depends on:**
 - [`IsLinearSystem`](12-IsLinearSystem.md#frag-2dbe73af)
+- [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`ProjSpace`](04-ProjSpace-and-3-more.md#frag-36c33089)
 - [`ProjSpace.hyperplaneBundle`](07-ProjSpace.hyperplaneBundle.md#frag-787d2054)
 - [`exists_picClass_eq_pull_hyperplane`](34-exists_picClass_eq_pull_hyperplane.md#frag-8940d89a)
@@ -45,6 +46,7 @@ content_hash: cdef070694ea
 - [`IsLinearSystem.ext_of_transition_eq_mul`](14-IsLinearSystem.ext_of_transition_eq_mul.md#frag-f7b77d19)
 - [`_root_.New.ProjSpace.isLinearSystem_hyperplaneBundle`](13-_root_.New.ProjSpace.isLinearSystem_hyperplaneBundle.md#frag-90dc7904)
 - [`pull_comp`](../LineBundles.lean/28-transition_mul_transition-and-3-more.md#frag-8790363a) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`IsHomogeneousCoords.landsIn_iff_isUnit`, `IsHomogeneousCoords.transition_eq_mul_inverse`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-ad34876a)
 
 **Used by:**
 - [`exists_map_of_coords`](../DenseComplexPoints.lean/08-exists_map_of_coords.md#frag-30d8cc65) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
@@ -65,7 +67,7 @@ morphism `j` from `X` to `ProjSpace κ ⨯ S` over `S`. -/
 lemma IsLinearSystem.exists_hom_projSpace [Finite κ] (hN : N.IsLinearSystem) (s : X ⟶ S) :
     ∃ j : X ⟶ ProjSpace κ ⨯ S, j ≫ snd = s ∧ ((hyperplaneBundle κ).pull fst).pull j = N := by
 ```
-<sub>`frag:feb91241` · L645–649 · uses [`IsLinearSystem`](12-IsLinearSystem.md#frag-2dbe73af), [`ProjSpace`](04-ProjSpace-and-3-more.md#frag-36c33089), [`ProjSpace.hyperplaneBundle`](07-ProjSpace.hyperplaneBundle.md#frag-787d2054)</sub>
+<sub>`frag:feb91241` · L645–649 · uses [`IsLinearSystem`](12-IsLinearSystem.md#frag-2dbe73af), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`ProjSpace`](04-ProjSpace-and-3-more.md#frag-36c33089), [`ProjSpace.hyperplaneBundle`](07-ProjSpace.hyperplaneBundle.md#frag-787d2054)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +98,7 @@ TODO(agent): one line saying what this block is.
     grind [(hf i A t hi).transition_eq_mul_inverse h_unit, N.transition_self i A t hi]
   exact ⟨lift f s, lift_snd f s, by rw [← pull_comp, lift_fst, h_pull]⟩
 ```
-<sub>`frag:5fbd362b` · L651–661 · uses [`exists_picClass_eq_pull_hyperplane`](34-exists_picClass_eq_pull_hyperplane.md#frag-8940d89a), [`IsLinearSystem.isSection`](15-IsLinearSystem.isSection.md#frag-8412c71b), [`ProjSpace.hyperplaneBundle`](07-ProjSpace.hyperplaneBundle.md#frag-787d2054), [`IsLinearSystem.ext_of_transition_eq_mul`](14-IsLinearSystem.ext_of_transition_eq_mul.md#frag-f7b77d19), [`_root_.New.ProjSpace.isLinearSystem_hyperplaneBundle`](13-_root_.New.ProjSpace.isLinearSystem_hyperplaneBundle.md#frag-90dc7904), [`pull_comp`](../LineBundles.lean/28-transition_mul_transition-and-3-more.md#frag-8790363a)</sub>
+<sub>`frag:5fbd362b` · L651–661 · uses [`exists_picClass_eq_pull_hyperplane`](34-exists_picClass_eq_pull_hyperplane.md#frag-8940d89a), [`IsLinearSystem.isSection`](15-IsLinearSystem.isSection.md#frag-8412c71b), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`ProjSpace.hyperplaneBundle`](07-ProjSpace.hyperplaneBundle.md#frag-787d2054), [`IsLinearSystem.ext_of_transition_eq_mul`](14-IsLinearSystem.ext_of_transition_eq_mul.md#frag-f7b77d19), [`_root_.New.ProjSpace.isLinearSystem_hyperplaneBundle`](13-_root_.New.ProjSpace.isLinearSystem_hyperplaneBundle.md#frag-90dc7904), [`pull_comp`](../LineBundles.lean/28-transition_mul_transition-and-3-more.md#frag-8790363a), [`IsHomogeneousCoords.landsIn_iff_isUnit`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-ad34876a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

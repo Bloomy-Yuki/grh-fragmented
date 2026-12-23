@@ -37,6 +37,7 @@ content_hash: 41028f5326be
 **Source:** [`src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean` L119–121](../../../../../../src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean#L119-L121) · **File overview:** [PlaceSpace.lean](README.md)
 
 **Depends on:**
+- [`ResiduePlace`](05-ResiduePlace.md#frag-fcf48e6c)
 - [`PlaceField`](06-prodValuationRing-and-3-more.md#frag-049d3479)
 
 **Used by:**
@@ -57,7 +58,7 @@ lemma ne_zero_of_notMem_valuationSubring (h_notMem : ↑t ∉ j.valuationSubring
     ↑t ≠ (0 : j.PlaceField) :=
   fun h_zero ↦ by simp [h_zero] at h_notMem
 ```
-<sub>`frag:bd37b031` · L119–121 · uses [`PlaceField`](06-prodValuationRing-and-3-more.md#frag-049d3479)</sub>
+<sub>`frag:bd37b031` · L119–121 · uses [`ResiduePlace`](05-ResiduePlace.md#frag-fcf48e6c), [`PlaceField`](06-prodValuationRing-and-3-more.md#frag-049d3479)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

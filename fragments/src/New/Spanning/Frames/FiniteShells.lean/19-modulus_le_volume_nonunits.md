@@ -43,7 +43,8 @@ content_hash: 97bb9a420457
 - [`intUnits`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/23-intUnits.md#frag-a1f237f2) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`modulus_le_volume`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/09-modulus_le_volume-and-1-more.md#frag-9c2cb9f2) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsFillingData.massIntegral_mul_le_of_relIndex_eq`](../FixedLines.lean/15-IsFillingData.massIntegral_mul_le_of_relIndex_eq.md#frag-3abf628c) · `src/New/Spanning/Frames/FixedLines.lean`
 <!-- /frag:links -->
 
 <a id="frag-d9039865"></a>

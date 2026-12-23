@@ -37,6 +37,7 @@ content_hash: 383acc483849
 
 **Depends on:**
 - [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`realFrameGram`](../../Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`Shape.top`, `Shape.z`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -97,7 +98,7 @@ lemma cartan_decomposition {c : ℂ} {σ : (𝔰.middleGram (1 : ℂ)).G} (hσ :
     (hZ : realFrameGram σ 𝔰.top 𝔰.top = c) (hc : 1 < ‖c‖) :
     ∃ k k' : U 1, σ = embedH k * cellChart 𝔰 𝔰.ϱ c * embedH k' := by
 ```
-<sub>`frag:e2e83c4a` · L267–274 · uses [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`realFrameGram`](../../Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`embedH`](../../Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`cellChart`](08-cellChart-and-2-more.md#frag-d9174f4d)</sub>
+<sub>`frag:e2e83c4a` · L267–274 · uses [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`realFrameGram`](../../Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`embedH`](../../Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`cellChart`](08-cellChart-and-2-more.md#frag-d9174f4d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -144,7 +145,7 @@ TODO(agent): one line saying what this block is.
     exists_eq_toBesselH (partialUnitriangularGroup_inf_floorGroup_last.le h_mem) isUnit_one
   exact ⟨u, k', eq_mul_of_inv_mul_eq hk'⟩
 ```
-<sub>`frag:4d1998d0` · L276–302 · uses [`Shape.z`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783), [`apply_eq_one_apply_of_mem_floorGroup`](../FloorGroups.lean/15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-4898efa9), [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`exists_unitary_mulVec_eq`](../../Haar/TotalMass.lean/02-exists_unitary_mulVec_eq.md#frag-b192f8d2), [`orbitPoint`](../FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c), [`Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`embedH`](../../Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4) +8 more</sub>
+<sub>`frag:4d1998d0` · L276–302 · uses [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.z`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783), [`apply_eq_one_apply_of_mem_floorGroup`](../FloorGroups.lean/15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-4898efa9), [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`exists_unitary_mulVec_eq`](../../Haar/TotalMass.lean/02-exists_unitary_mulVec_eq.md#frag-b192f8d2), [`orbitPoint`](../FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c), [`Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

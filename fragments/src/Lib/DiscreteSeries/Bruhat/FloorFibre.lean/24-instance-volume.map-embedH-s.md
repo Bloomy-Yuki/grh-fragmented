@@ -37,6 +37,7 @@ content_hash: 6f9d46a35d13
 
 **Depends on:**
 - [`embedH`](../../Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`toBesselH`](../../Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -60,7 +61,7 @@ instance : (volume.map (embedH (𝔰 := 𝔰))).IsInvInvariant where
     rw [Measure.inv, Measure.map_map measurable_inv (by fun_prop), h_comm,
       ← Measure.map_map (by fun_prop) measurable_inv, map_inv_eq_self]
 ```
-<sub>`frag:b9e6b71d` · L466–473 · uses [`embedH`](../../Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`toBesselH`](../../Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c)</sub>
+<sub>`frag:b9e6b71d` · L466–473 · uses [`embedH`](../../Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`toBesselH`](../../Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

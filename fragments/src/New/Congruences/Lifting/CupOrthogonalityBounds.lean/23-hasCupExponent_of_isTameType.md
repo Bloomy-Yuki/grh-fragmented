@@ -36,7 +36,9 @@ content_hash: 05c2616a0525
 **Source:** [`src/New/Congruences/Lifting/CupOrthogonalityBounds.lean` L557–636](../../../../../../src/New/Congruences/Lifting/CupOrthogonalityBounds.lean#L557-L636) · **File overview:** [CupOrthogonalityBounds.lean](README.md)
 
 **Depends on:**
-- [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`InClass`, `GalLattice.tateDual`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`IsWeilPair`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsTameType`](02-IsTameType-and-1-more.md#frag-6a860a11)
 - [`FitsWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4) · `src/New/Congruences/Lifting/SidePoints.lean`
@@ -44,13 +46,17 @@ content_hash: 05c2616a0525
 - [`TameChart`](../TameCharts.lean/02-TameChart.md#frag-8aaf4750) · `src/New/Congruences/Lifting/TameCharts.lean`
 - [`exists_tameChart_e_eq_lcm`, `FitsWindows.le_add_add`, `noMultipleNear_of_add_lt`, `TameChart.differentBound_le_one`](21-exists_tameChart_e_eq_lcm-and-3-more.md#frag-295adbd0)
 - [`lcm_pow_sub_one_le`](10-lcm_pow_sub_one_le.md#frag-01579774)
+- [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`TameChart.inClass_of_pow_sub_one`](20-TameChart.inClass_of_pow_sub_one.md#frag-66e8dea8)
 - [`IsWeilPair.inv`](../../../../Lib/PadicHodge/Crystalline/Regularity.lean/06-IsWeilPair.inv.md#frag-932ecf79) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`IsKilledBy`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`exists_isKilledBy_tateDual_tensor`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/21-exists_isKilledBy_tateDual_tensor.md#frag-3d1ebb4e) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`Pairing.tateDualSide`](../CupProductBound.lean/06-Pairing.tateDualSide.md#frag-964a786b) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`NoMultipleNear`](../SidePoints.lean/04-NoMultipleNear.md#frag-e15c0308) · `src/New/Congruences/Lifting/SidePoints.lean`
+- [`SidePairing.isScaledCupCoboundary_of_killsCokernel`](../DeepPoints.lean/13-SidePairing.isScaledCupCoboundary_of_killsCokernel.md#frag-fc32450e) · `src/New/Congruences/Lifting/DeepPoints.lean`
 - [`killsCokernel_of_isKilledBy`](../TameCharts.lean/09-killsCokernel_of_isKilledBy.md#frag-3e06c2b1) · `src/New/Congruences/Lifting/TameCharts.lean`
 - [`InClass.isKilledBy_of_isWeilPair`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/04-InClass.isAdmissible-and-3-more.md#frag-7f7b6699) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`FitsWindows.neg_add_le_of_opposite`](22-FitsWindows.neg_add_le_of_opposite.md#frag-84a13faa)
 
 **Used by:**
 - [`New.Selmer.normLength_dualDefect_le_defectBound_of_isTameType`](../../LocalLoss/CrystallineDefect.lean/18-New.Selmer.normLength_dualDefect_le_defectBound_of_isTameTyp.md#frag-29b85029) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
@@ -84,7 +90,7 @@ lemma hasCupExponent_of_isTameType [TopologicalSpace Γ] (ho : IsOpenEmbedding �
     (hp : b + 6 * (W + η) + r ^ 2 * (N + 1) ^ 2 + 2 < p) :
     HasCupExponent (InClass F K U) L (3 * (r ^ 2 * (N + 1) ^ 2) + 150 * (η + W + 1)) := by
 ```
-<sub>`frag:c2909024` · L557–574 · uses [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`IsWeilPair`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`IsTameType`](02-IsTameType-and-1-more.md#frag-6a860a11), [`FitsWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4), [`HasCupExponent`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/11-HasCupExponent.md#frag-05f4021e)</sub>
+<sub>`frag:c2909024` · L557–574 · uses [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6), [`IsWeilPair`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`IsTameType`](02-IsTameType-and-1-more.md#frag-6a860a11), [`FitsWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4), [`HasCupExponent`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/11-HasCupExponent.md#frag-05f4021e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -165,7 +171,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Lift
 ```
-<sub>`frag:8ce50565` · L576–636 · uses [`TameChart`](../TameCharts.lean/02-TameChart.md#frag-8aaf4750), [`exists_tameChart_e_eq_lcm`](21-exists_tameChart_e_eq_lcm-and-3-more.md#frag-295adbd0), [`lcm_pow_sub_one_le`](10-lcm_pow_sub_one_le.md#frag-01579774), [`IsWeilPair`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`IsTameType`](02-IsTameType-and-1-more.md#frag-6a860a11), [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`TameChart.inClass_of_pow_sub_one`](20-TameChart.inClass_of_pow_sub_one.md#frag-66e8dea8), [`IsWeilPair.inv`](../../../../Lib/PadicHodge/Crystalline/Regularity.lean/06-IsWeilPair.inv.md#frag-932ecf79) +9 more</sub>
+<sub>`frag:8ce50565` · L576–636 · uses [`TameChart`](../TameCharts.lean/02-TameChart.md#frag-8aaf4750), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`exists_tameChart_e_eq_lcm`](21-exists_tameChart_e_eq_lcm-and-3-more.md#frag-295adbd0), [`lcm_pow_sub_one_le`](10-lcm_pow_sub_one_le.md#frag-01579774), [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`IsWeilPair`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`IsTameType`](02-IsTameType-and-1-more.md#frag-6a860a11), [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

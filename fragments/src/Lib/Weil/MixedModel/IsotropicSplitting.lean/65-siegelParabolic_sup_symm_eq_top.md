@@ -39,6 +39,9 @@ content_hash: e89aeaab9e68
 **Depends on:**
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`siegelParabolic`](60-siegelParabolic.md#frag-1e30b031)
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`symm`](19-symm.md#frag-aab982fe)
 - [`k_mul_add_l_mul_eq_one`](64-k_mul_add_l_mul_eq_one.md#frag-98f59df3)
 - [`gram_invariant`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-66dc5145) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -65,7 +68,7 @@ isotropic frames `D.k` and `D.l` generate the rational unitary group of `V`. -/
 lemma siegelParabolic_sup_symm_eq_top [WeilData E] :
     D.siegelParabolic ⊔ D.symm.siegelParabolic = ⊤ := by
 ```
-<sub>`frag:3a814962` · L1277–1280 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`siegelParabolic`](60-siegelParabolic.md#frag-1e30b031), [`symm`](19-symm.md#frag-aab982fe)</sub>
+<sub>`frag:3a814962` · L1277–1280 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`siegelParabolic`](60-siegelParabolic.md#frag-1e30b031), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`symm`](19-symm.md#frag-aab982fe)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +122,7 @@ end SiegelParabolic
 
 end
 ```
-<sub>`frag:956a048e` · L1282–1315 · uses [`k_mul_add_l_mul_eq_one`](64-k_mul_add_l_mul_eq_one.md#frag-98f59df3), [`gram_invariant`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-66dc5145), [`exists_skew_isUnit_add_smul`](59-exists_skew_isUnit_add_smul.md#frag-4ec4704b), [`conjTranspose_mul_add_eq_zero`](62-conjTranspose_mul_add_eq_zero.md#frag-8b8f24cd), [`siegelParabolic`](60-siegelParabolic.md#frag-1e30b031), [`exists_mem_siegelParabolic_mul_l_eq`](61-exists_mem_siegelParabolic_mul_l_eq.md#frag-5f2895c2), [`symm`](19-symm.md#frag-aab982fe), [`exists_mul_mem_siegelParabolic`](63-exists_mul_mem_siegelParabolic.md#frag-56afd810)</sub>
+<sub>`frag:956a048e` · L1282–1315 · uses [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`k_mul_add_l_mul_eq_one`](64-k_mul_add_l_mul_eq_one.md#frag-98f59df3), [`gram_invariant`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-66dc5145), [`exists_skew_isUnit_add_smul`](59-exists_skew_isUnit_add_smul.md#frag-4ec4704b), [`conjTranspose_mul_add_eq_zero`](62-conjTranspose_mul_add_eq_zero.md#frag-8b8f24cd), [`siegelParabolic`](60-siegelParabolic.md#frag-1e30b031) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

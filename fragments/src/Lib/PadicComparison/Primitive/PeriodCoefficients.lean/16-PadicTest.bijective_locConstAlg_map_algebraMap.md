@@ -39,6 +39,7 @@ content_hash: fef49d8c020e
 **Depends on:**
 - [`locConstAlg`](../../Descent/TestCategory.lean/25-locConstAlg-and-1-more.md#frag-e2a6d5a8) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`ProdRing`](../../Descent/TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`GenericRing`](../../HodgeTate/GenericFibre.lean/02-GenericRing.md#frag-0114f308) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`eq_zero_of_algebraMap_genericRing`](../../HodgeTate/GenericFibre.lean/03-eq_zero_of_algebraMap_genericRing.md#frag-0f710823) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`comapAddMonoidHom_surjective_of_isComparableRing`](../../Descent/TestCategory.lean/24-comapAddMonoidHom_surjective_of_isComparableRing.md#frag-1031bec9) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
@@ -65,7 +66,7 @@ variable (Ω : Type) [CommRing Ω] [Algebra Ω ℂ_[p]]
 lemma PadicTest.bijective_locConstAlg_map_algebraMap :
     Function.Bijective (locConstAlg.map (ofHom (algebraMap c.ProdRing c.GenericRing))).hom := by
 ```
-<sub>`frag:425eb91e` · L491–496 · uses [`locConstAlg`](../../Descent/TestCategory.lean/25-locConstAlg-and-1-more.md#frag-e2a6d5a8), [`ProdRing`](../../Descent/TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654), [`GenericRing`](../../HodgeTate/GenericFibre.lean/02-GenericRing.md#frag-0114f308)</sub>
+<sub>`frag:425eb91e` · L491–496 · uses [`locConstAlg`](../../Descent/TestCategory.lean/25-locConstAlg-and-1-more.md#frag-e2a6d5a8), [`ProdRing`](../../Descent/TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`GenericRing`](../../HodgeTate/GenericFibre.lean/02-GenericRing.md#frag-0114f308)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
     (c.isTest.isComparableRing_of_associated exists_associated_localization)⟩
   exact h_dense.equalizer x.continuous y.continuous (coe_inj.mpr hxy)
 ```
-<sub>`frag:594b6a6a` · L498–504 · uses [`ProdRing`](../../Descent/TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654), [`GenericRing`](../../HodgeTate/GenericFibre.lean/02-GenericRing.md#frag-0114f308), [`eq_zero_of_algebraMap_genericRing`](../../HodgeTate/GenericFibre.lean/03-eq_zero_of_algebraMap_genericRing.md#frag-0f710823), [`comapAddMonoidHom_surjective_of_isComparableRing`](../../Descent/TestCategory.lean/24-comapAddMonoidHom_surjective_of_isComparableRing.md#frag-1031bec9), [`isTest`](../../Descent/TestCovers.lean/03-isTest.md#frag-4e69a022), [`exists_associated_localization`](../../../Cohomology/Etale/Basic.lean/25-IsComparableRing.id-and-3-more.md#frag-9e7dd489)</sub>
+<sub>`frag:594b6a6a` · L498–504 · uses [`ProdRing`](../../Descent/TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`GenericRing`](../../HodgeTate/GenericFibre.lean/02-GenericRing.md#frag-0114f308), [`eq_zero_of_algebraMap_genericRing`](../../HodgeTate/GenericFibre.lean/03-eq_zero_of_algebraMap_genericRing.md#frag-0f710823), [`comapAddMonoidHom_surjective_of_isComparableRing`](../../Descent/TestCategory.lean/24-comapAddMonoidHom_surjective_of_isComparableRing.md#frag-1031bec9), [`isTest`](../../Descent/TestCovers.lean/03-isTest.md#frag-4e69a022), [`exists_associated_localization`](../../../Cohomology/Etale/Basic.lean/25-IsComparableRing.id-and-3-more.md#frag-9e7dd489)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

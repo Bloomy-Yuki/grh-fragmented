@@ -37,6 +37,13 @@ content_hash: fa43c157fbf6
 **Source:** [`src/Lib/Shimura/Uniformisation/TorusModel.lean` L453–475](../../../../../../src/Lib/Shimura/Uniformisation/TorusModel.lean#L453-L475) · **File overview:** [TorusModel.lean](README.md)
 
 **Depends on:**
+- [`_root_.New.ThetaTori.PeriodMap`](../../ThetaModuli/PELThetaTori.lean/13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ThetaObject.TorusModel`](02-ThetaObject.TorusModel.md#frag-8b62c300)
+- [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`lineBundle`](../../ThetaModuli/ThetaFamilyRigidity.lean/06-lineBundle.md#frag-37052a5c) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`IsTranslationLift`, `coordSection`](../../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-3a766c7c) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`isProjEmbedding`](../../ThetaModuli/ThetaFamilyRigidity.lean/07-isProjEmbedding.md#frag-27afe01b) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
@@ -71,7 +78,7 @@ lemma exists_isTranslationLift_of_mem_dualLattice :
       IsTranslationLift y.lineBundle (m.uniformisation.expMap b) Φ ∧
       span O (Set.range (coordSection y.isProjEmbedding.isLinearSystem)) ∈ Φ.invtSubmodule := by
 ```
-<sub>`frag:4906e436` · L453–460 · uses [`lineBundle`](../../ThetaModuli/ThetaFamilyRigidity.lean/06-lineBundle.md#frag-37052a5c), [`IsTranslationLift`](../../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-3a766c7c), [`coordSection`](../../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-c866a1c5), [`isProjEmbedding`](../../ThetaModuli/ThetaFamilyRigidity.lean/07-isProjEmbedding.md#frag-27afe01b)</sub>
+<sub>`frag:4906e436` · L453–460 · uses [`_root_.New.ThetaTori.PeriodMap`](../../ThetaModuli/PELThetaTori.lean/13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ThetaObject.TorusModel`](02-ThetaObject.TorusModel.md#frag-8b62c300), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`lineBundle`](../../ThetaModuli/ThetaFamilyRigidity.lean/06-lineBundle.md#frag-37052a5c) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +112,7 @@ TODO(agent): one line saying what this block is.
   refine ⟨Φ, by simpa [← h_point] using h_lift, span_le.mpr ?_⟩
   simp [h_coord, range_subset_iff, smul_mem, mem_span_of_mem]
 ```
-<sub>`frag:a778574b` · L462–475 · uses [`dualLattice_periodLattice`](../../ThetaModuli/PELThetaTori.lean/34-dualLattice_periodLattice.md#frag-7966289a), [`isThetaStructure`](../../ThetaModuli/ThetaFamilyRigidity.lean/28-isThetaStructure.md#frag-884c54ab), [`frameTorsionClass`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243), [`levelPoints`](../../ThetaModuli/ThetaFamilyRigidity.lean/08-levelPoints.md#frag-2f50dd9c), [`dualTorsion_le_levelTorsion`](../../ThetaModuli/PELThetaTori.lean/06-dualTorsion_le_levelTorsion.md#frag-3f257321), [`periodPoint`](../../ThetaModuli/PELThetaTori.lean/23-latticeOver-and-4-more.md#frag-9902e891), [`fullStructure`](08-fullStructure.md#frag-e59c72f5), [`torsionPoint_frameTorsionClass`](09-fullStructure_torsionPoint_apply-and-1-more.md#frag-6864cdc4)</sub>
+<sub>`frag:a778574b` · L462–475 · uses [`ThetaObject.TorusModel`](02-ThetaObject.TorusModel.md#frag-8b62c300), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`_root_.New.ThetaTori.PeriodMap`](../../ThetaModuli/PELThetaTori.lean/13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`dualLattice_periodLattice`](../../ThetaModuli/PELThetaTori.lean/34-dualLattice_periodLattice.md#frag-7966289a) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

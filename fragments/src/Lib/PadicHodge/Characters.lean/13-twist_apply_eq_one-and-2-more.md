@@ -39,8 +39,8 @@ content_hash: a5554edf78a6
 **Source:** [`src/Lib/PadicHodge/Characters.lean` L335–360](../../../../../src/Lib/PadicHodge/Characters.lean#L335-L360) · **File overview:** [Characters.lean](README.md)
 
 **Depends on:**
-- [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`IsFiniteTypeAt`, `IsGoodAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-0467cd5e) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`Ω`, `ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`_root_.New.GalRep`, `IsFiniteTypeAt`, `IsGoodAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`isAdmissible_twist`](12-isAdmissible_twist.md#frag-0e14cb4e)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -62,7 +62,7 @@ lemma twist_apply_eq_one (h_twist : ∀ g : Gal(Ω/E), (r' g).val = (μ g).val �
   have hμ_one : (μ s).val = 1 := by simpa [GeneralLinearGroup.ext_iff] using hμ
   exact Units.ext (by rw [h_twist, hr, hμ_one, one_smul])
 ```
-<sub>`frag:57288a04` · L335–340 · uses [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e)</sub>
+<sub>`frag:57288a04` · L335–340 · uses [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`_root_.New.GalRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +91,7 @@ lemma IsFiniteTypeAt.twist (hr : IsFiniteTypeAt r A)
   filter_upwards [hr.1 hℓ, hμ.1 hℓ] with s hr_one hμ_one hs
   exact twist_apply_eq_one h_twist (hr_one hs) (hμ_one hs)
 ```
-<sub>`frag:cca9317f` · L343–351 · uses [`IsFiniteTypeAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-0467cd5e), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`isAdmissible_twist`](12-isAdmissible_twist.md#frag-0e14cb4e), [`twist_apply_eq_one`](#frag-57288a04)</sub>
+<sub>`frag:cca9317f` · L343–351 · uses [`IsFiniteTypeAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-0467cd5e), [`_root_.New.GalRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`isAdmissible_twist`](12-isAdmissible_twist.md#frag-0e14cb4e), [`twist_apply_eq_one`](#frag-57288a04)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +118,7 @@ lemma IsGoodAt.twist (hr : IsGoodAt r A)
   ⟨fun hℓ s hs ↦ twist_apply_eq_one h_twist (hr.1 hℓ s hs) (hμ.1 hℓ s hs),
     isAdmissible_twist hr.2 h_twist hμ.2⟩
 ```
-<sub>`frag:aa4bb196` · L354–360 · uses [`IsGoodAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-44595a52), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`twist_apply_eq_one`](#frag-57288a04), [`isAdmissible_twist`](12-isAdmissible_twist.md#frag-0e14cb4e)</sub>
+<sub>`frag:aa4bb196` · L354–360 · uses [`IsGoodAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-44595a52), [`_root_.New.GalRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`twist_apply_eq_one`](#frag-57288a04), [`isAdmissible_twist`](12-isAdmissible_twist.md#frag-0e14cb4e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

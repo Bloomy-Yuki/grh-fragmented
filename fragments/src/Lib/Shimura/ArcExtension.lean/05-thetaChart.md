@@ -40,6 +40,7 @@ content_hash: 93da94f2c14c
 - [`ThetaTori.LatticeForm`](../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`exists_ne_zero`](../../General/Geometry/ProjectiveSpace.lean/21-mul-and-2-more.md#frag-1578e616) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 
 **Used by:**
 - [`apply_thetaChart_ne_zero`](06-apply_thetaChart_ne_zero.md#frag-c102c26a)
@@ -67,7 +68,7 @@ variable {L : LineBundle A.left κ} {χ : V → ℂ} {θ : V → κ → ℂ} {Λ
 private noncomputable def thetaChart (h : HasThetaCoords Λ (atGeneric s) L B χ θ) (z : V) : κ :=
   (h.hasFieldCoords z).exists_ne_zero.choose
 ```
-<sub>`frag:5f2d8743` · L143–151 · uses [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`ThetaTori.LatticeForm`](../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582), [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b)</sub>
+<sub>`frag:5f2d8743` · L143–151 · uses [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`ThetaTori.LatticeForm`](../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582), [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`exists_ne_zero`](../../General/Geometry/ProjectiveSpace.lean/21-mul-and-2-more.md#frag-1578e616)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

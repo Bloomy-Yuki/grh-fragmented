@@ -38,7 +38,10 @@ content_hash: b6356cca4f87
 
 **Depends on:**
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`q₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`E`, `q₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`chiMLocal`](09-chiMLocal.md#frag-04eedf07)
 - [`IsChosen`](02-piM-and-2-more.md#frag-9ca29f13)
 - [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
@@ -65,7 +68,7 @@ Then ω_w(x) = 1 for every x in the residue field with x^q₁ = 1. -/
 lemma chiMLocal_apply_eq_one_of_pow_q₁_eq_one {x : ResField w} (hx : x ^ D.q₁ = 1) :
     D.chiMLocal w x = 1 := by
 ```
-<sub>`frag:fbdb0ef3` · L194–198 · uses [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`q₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97), [`chiMLocal`](09-chiMLocal.md#frag-04eedf07)</sub>
+<sub>`frag:fbdb0ef3` · L194–198 · uses [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97), [`chiMLocal`](09-chiMLocal.md#frag-04eedf07)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +99,7 @@ TODO(agent): one line saying what this block is.
   · have hx_unit : IsUnit x := .of_pow_eq_one hx (NeZero.ne _)
     rw [D.chiMLocal_eq_one_of_not_isChosen hw, one_apply hx_unit]
 ```
-<sub>`frag:76cf3127` · L200–210 · uses [`IsChosen`](02-piM-and-2-more.md#frag-9ca29f13), [`q₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97), [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567), [`q₁_mul_d_dvd_q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/14-q1_mul_d_dvd_q2-and-1-more.md#frag-66cf14c7), [`chiMLocal`](09-chiMLocal.md#frag-04eedf07), [`chiMLocalRoot`](07-chiMLocalRoot.md#frag-1c6ee304), [`chiMLocal_of_isChosen`](10-chiMLocal_of_isChosen-and-2-more.md#frag-6fd5b522), [`chiMLocal_eq_one_of_not_isChosen`](10-chiMLocal_of_isChosen-and-2-more.md#frag-1949b51a)</sub>
+<sub>`frag:76cf3127` · L200–210 · uses [`IsChosen`](02-piM-and-2-more.md#frag-9ca29f13), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`q₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97), [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567), [`q₁_mul_d_dvd_q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/14-q1_mul_d_dvd_q2-and-1-more.md#frag-66cf14c7) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

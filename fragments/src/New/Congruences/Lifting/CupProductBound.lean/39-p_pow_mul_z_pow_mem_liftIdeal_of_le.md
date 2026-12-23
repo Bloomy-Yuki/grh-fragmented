@@ -38,8 +38,11 @@ content_hash: 45c0dcb28aa8
 
 **Depends on:**
 - [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf)
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`liftIdeal`](22-constantAt-and-2-more.md#frag-d4056902)
 - [`p_pow_mul_z_pow_pred_mem_liftIdeal`](38-p_pow_mul_z_pow_pred_mem_liftIdeal.md#frag-107ec3e7)
 
@@ -66,7 +69,7 @@ lemma p_pow_mul_z_pow_mem_liftIdeal_of_le {S : PairingSide O} {r c κ m n : ℕ}
     (h_cost : c + n + padicValNat p n.factorial ≤ κ + m + padicValNat p m.factorial) :
     (p : Ainf) ^ κ * k.z.val ^ m ∈ S.liftIdeal r 0 i := by
 ```
-<sub>`frag:864b7709` · L1092–1099 · uses [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`liftIdeal`](22-constantAt-and-2-more.md#frag-d4056902)</sub>
+<sub>`frag:864b7709` · L1092–1099 · uses [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`liftIdeal`](22-constantAt-and-2-more.md#frag-d4056902)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +98,7 @@ TODO(agent): one line saying what this block is.
     rw [Nat.factorial_succ, padicValNat.mul n.add_one_ne_zero n.factorial_ne_zero] at h_cost
     exact ih h_pred (by omega)
 ```
-<sub>`frag:0a455e09` · L1101–1109 · uses [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`liftIdeal`](22-constantAt-and-2-more.md#frag-d4056902), [`p_pow_mul_z_pow_pred_mem_liftIdeal`](38-p_pow_mul_z_pow_pred_mem_liftIdeal.md#frag-107ec3e7)</sub>
+<sub>`frag:0a455e09` · L1101–1109 · uses [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`liftIdeal`](22-constantAt-and-2-more.md#frag-d4056902), [`p_pow_mul_z_pow_pred_mem_liftIdeal`](38-p_pow_mul_z_pow_pred_mem_liftIdeal.md#frag-107ec3e7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

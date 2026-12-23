@@ -37,7 +37,12 @@ content_hash: d917ac35a1e3
 
 **Depends on:**
 - [`heckeAlgebra`](14-heckeAlgebra.md#frag-cc34bd5b)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`goodForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9) · `src/New/UpperBound/Objects/Rows.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`commute_heckeAlgebra_principalRep`](30-commute_heckeAlgebra_principalRep.md#frag-168a16fe)
 - [`e₀`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/25-e0.md#frag-41323edd) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 
@@ -70,7 +75,7 @@ def heckeOnGood : D.heckeAlgebra →* End ℂ (D.goodForms V) where
   map_one' := rfl
   map_mul' _ _ := rfl
 ```
-<sub>`frag:3eb6a37d` · L449–458 · uses [`heckeAlgebra`](14-heckeAlgebra.md#frag-cc34bd5b), [`goodForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9), [`commute_heckeAlgebra_principalRep`](30-commute_heckeAlgebra_principalRep.md#frag-168a16fe), [`e₀`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/25-e0.md#frag-41323edd)</sub>
+<sub>`frag:3eb6a37d` · L449–458 · uses [`heckeAlgebra`](14-heckeAlgebra.md#frag-cc34bd5b), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`goodForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`commute_heckeAlgebra_principalRep`](30-commute_heckeAlgebra_principalRep.md#frag-168a16fe) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

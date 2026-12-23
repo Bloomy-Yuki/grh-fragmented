@@ -37,6 +37,15 @@ content_hash: 979c02be9fb6
 
 **Depends on:**
 - [`cutBessel`](16-cutBessel.md#frag-0d25475c)
+- [`Fits`](02-Fits.md#frag-0d753256)
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Classes`, `BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Γ`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.quotMeasure`](../../../../Lib/Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`lintegral_orbitMeasure_lintegral`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/14-lintegral_orbitMeasure_lintegral.md#frag-90e570f6) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
@@ -61,7 +70,7 @@ TODO(agent): one line saying what this block is.
 on the adelic group. -/
 theorem integrable_cutBessel : Integrable (X.cutBessel a) := by
 ```
-<sub>`frag:ecad7fce` · L418–422 · uses [`cutBessel`](16-cutBessel.md#frag-0d25475c)</sub>
+<sub>`frag:ecad7fce` · L418–422 · uses [`cutBessel`](16-cutBessel.md#frag-0d25475c), [`Fits`](02-Fits.md#frag-0d753256), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +99,7 @@ TODO(agent): one line saying what this block is.
       exact IsFiniteMeasure.lintegral_lt_top_of_bounded_to_ennreal _
         (X.exists_tsum_enorm_cutBessel_le a)
 ```
-<sub>`frag:bd341596` · L424–432 · uses [`cutBessel`](16-cutBessel.md#frag-0d25475c), [`Γ`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space.quotMeasure`](../../../../Lib/Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`lintegral_orbitMeasure_lintegral`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/14-lintegral_orbitMeasure_lintegral.md#frag-90e570f6), [`exists_tsum_enorm_cutBessel_le`](22-exists_tsum_enorm_cutBessel_le.md#frag-f55b0830)</sub>
+<sub>`frag:bd341596` · L424–432 · uses [`cutBessel`](16-cutBessel.md#frag-0d25475c), [`Fits`](02-Fits.md#frag-0d753256), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

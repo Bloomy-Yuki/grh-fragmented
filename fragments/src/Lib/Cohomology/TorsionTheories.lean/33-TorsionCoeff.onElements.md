@@ -38,18 +38,20 @@ content_hash: 5ef4277008cc
 **Depends on:**
 - [`TorsionCoeff`](20-TorsionCoeff.md#frag-56bc14a4)
 - [`elementsProj`](10-sectionLift-and-2-more.md#frag-ba599a0f)
+- [`TestOver`, `ringOf`](19-InvertsPrime-and-4-more.md#frag-42ca373d)
 - [`U`](../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`reprBy`](../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`pointMap`](../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`map`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`IsZariskiLocallyTop`](../Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-d97d6bbd) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`ringOf`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb)
 - [`hasUniversalPoints_reprBy_elements`](13-hasUniversalPoints_reprBy_elements.md#frag-2d2b47c4)
+- [`HasUniversalPoints.isCohomEquiv_incl_iff`](../Etale/BijectiveComparisons.lean/46-HasUniversalPoints.isCohomEquiv_incl_iff.md#frag-3cff0fbd) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 
 **Used by:**
 - [`cupClass`](../ProjectiveLine/ChernClass.lean/58-cupClass-and-2-more.md#frag-06e68764) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`map_etaAt_onElements`](../ProjectiveLine/ChernClass.lean/61-map_etaAt_onElements.md#frag-0ddfee67) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`comp_pull_etaOneClass_eq_pullbackAlong_oneLocConst`](../ProjectiveLine/ConstantLineFormula.lean/06-comp_pull_etaOneClass_eq_pullbackAlong_oneLocConst.md#frag-5b03c5c1) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`etaOneClass_eq_zero_of_hasUniversalPoints`](../ProjectiveLine/ConstantLineFormula.lean/07-etaOneClass_eq_zero_of_hasUniversalPoints.md#frag-2473c8de) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
 - [`TorsionCoeff.sliceEquiv_mulClass`](../ProjectiveLine/TiltedLineFormula.lean/17-TorsionCoeff.sliceEquiv_mulClass.md#frag-b94a34c9) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`Theory.onElements`](34-Theory.onElements.md#frag-e8a6de4e)
 - [`map_foldr_etaAt`](../../PadicComparison/Duality/LineIntegration.lean/11-map_foldr_etaAt.md#frag-ae993cc0) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
@@ -92,7 +94,7 @@ protected def TorsionCoeff.onElements : TorsionCoeff (elementsProj X ⋙ g) wher
     ext @⟨d, x⟩ ⟨f : a.1 ⟶ d, rfl : X.map f a.2 = x⟩
     rfl
 ```
-<sub>`frag:f4f6080a` · L778–802 · uses [`TorsionCoeff`](20-TorsionCoeff.md#frag-56bc14a4), [`elementsProj`](10-sectionLift-and-2-more.md#frag-ba599a0f), [`U`](../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`reprBy`](../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`pointMap`](../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`map`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`IsZariskiLocallyTop`](../Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-d97d6bbd), [`ringOf`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb) +1 more</sub>
+<sub>`frag:f4f6080a` · L778–802 · uses [`TorsionCoeff`](20-TorsionCoeff.md#frag-56bc14a4), [`elementsProj`](10-sectionLift-and-2-more.md#frag-ba599a0f), [`TestOver`](19-InvertsPrime-and-4-more.md#frag-42ca373d), [`U`](../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`reprBy`](../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`pointMap`](../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`map`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`IsZariskiLocallyTop`](../Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-d97d6bbd) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

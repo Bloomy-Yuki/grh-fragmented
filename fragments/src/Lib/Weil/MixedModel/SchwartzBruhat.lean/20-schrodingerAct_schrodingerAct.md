@@ -37,7 +37,7 @@ content_hash: e842a0ce2d02
 
 **Depends on:**
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`schrodingerAct`](08-schrodingerAct.md#frag-9dc428d1)
 - [`finHeisenberg`](../../Construction/FiniteMultiplier.lean/13-finHeisenberg.md#frag-16b28c25) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -78,7 +78,7 @@ lemma schrodingerAct_schrodingerAct (y y' : n → 𝔸f E) (f : (n → 𝔸f E) 
       (stdLattice.finHeisenberg E n).β (idem S.conjClosure • y) (idem S.conjClosure • y') •
         schrodingerAct S (y + y') f := by
 ```
-<sub>`frag:403703ed` · L392–405 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`schrodingerAct`](08-schrodingerAct.md#frag-9dc428d1), [`finHeisenberg`](../../Construction/FiniteMultiplier.lean/13-finHeisenberg.md#frag-16b28c25), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e)</sub>
+<sub>`frag:403703ed` · L392–405 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`schrodingerAct`](08-schrodingerAct.md#frag-9dc428d1), [`finHeisenberg`](../../Construction/FiniteMultiplier.lean/13-finHeisenberg.md#frag-16b28c25), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +121,7 @@ TODO(agent): one line saying what this block is.
   rw [h_beta, ← mul_assoc, ← mul_assoc, ← map_add_eq_mul, ← map_add_eq_mul,
     selfDualAddChar_congr t (zero_mem _) h_exp, add_assoc x y y']
 ```
-<sub>`frag:088505a4` · L407–429 · uses [`schrodingerAct_apply`](09-schrodingerAct_apply.md#frag-69e012ee), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`half`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-c3522812), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`idem_mul_self`](../../../Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5), [`idem_conjClosure_eq_add_star`](19-idem_mul_star-and-1-more.md#frag-7ffd3292), [`star_half`](../../Construction/FiniteMultiplier.lean/06-traceOneAdele_mem-and-3-more.md#frag-d6c76316), [`idem_mul_star`](19-idem_mul_star-and-1-more.md#frag-bd63f8c7) +3 more</sub>
+<sub>`frag:088505a4` · L407–429 · uses [`schrodingerAct_apply`](09-schrodingerAct_apply.md#frag-69e012ee), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`half`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-c3522812), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`idem_mul_self`](../../../Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5), [`idem_conjClosure_eq_add_star`](19-idem_mul_star-and-1-more.md#frag-7ffd3292), [`star_half`](../../Construction/FiniteMultiplier.lean/06-traceOneAdele_mem-and-3-more.md#frag-d6c76316) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

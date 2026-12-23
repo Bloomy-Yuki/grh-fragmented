@@ -37,10 +37,10 @@ content_hash: da03ab6e6767
 
 **Depends on:**
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`, `ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`exists_theta_boxProd_ne_zero`](21-exists_theta_boxProd_ne_zero.md#frag-f6397d23)
@@ -75,7 +75,7 @@ A case of Weil's invariance of the theta distribution under rational points, for
 of a hermitian space V with a point, with the representation ω and the functional θ on 𝒮(V). -/
 lemma theta_omega_ratEmbed (γ : U V.J) (f : 𝒮 V) : V.θ (V.ω (V.ratEmbed γ) f) = V.θ f := by
 ```
-<sub>`frag:15f967c0` · L644–649 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a)</sub>
+<sub>`frag:15f967c0` · L644–649 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +112,7 @@ TODO(agent): one line saying what this block is.
       theta_omega_ratEmbed_of_splitting _ V.diagonalSplitting _
     _ = c * V.θ f := hc f
 ```
-<sub>`frag:a01d3355` · L651–667 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e), [`exists_theta_boxProd_ne_zero`](21-exists_theta_boxProd_ne_zero.md#frag-f6397d23), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`boxProd`](../../Construction/ProductsAndTransport.lean/06-boxProd.md#frag-fde710aa), [`signs_comp_refl`](../IsotropicSplitting.lean/04-signs_comp_refl.md#frag-a8ba0634), [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) +9 more</sub>
+<sub>`frag:a01d3355` · L651–667 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e), [`exists_theta_boxProd_ne_zero`](21-exists_theta_boxProd_ne_zero.md#frag-f6397d23), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`boxProd`](../../Construction/ProductsAndTransport.lean/06-boxProd.md#frag-fde710aa), [`signs_comp_refl`](../IsotropicSplitting.lean/04-signs_comp_refl.md#frag-a8ba0634) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

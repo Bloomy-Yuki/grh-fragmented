@@ -40,6 +40,7 @@ content_hash: 99e6b101f092
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`U1ClassGroup`](../StickelbergerSystems.lean/05-U1ClassGroup-and-1-more.md#frag-19a30688) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`groupRingEval`](../StickelbergerSystems.lean/09-groupRingEval.md#frag-677fc6da) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
 - [`universalChar`](../OneSystem.lean/03-universalChar.md#frag-c545f587) · `src/New/Congruences/Selmer/OneSystem.lean`
 - [`lineChar`](14-lineChar.md#frag-0b105dc2)
@@ -70,7 +71,7 @@ lemma eval_single_groupRingEval_universalChar [Fintype σ] [DecidableEq σ]
     MvPolynomial.eval (Pi.single j y) (groupRingEval (universalChar h) a) =
       (groupRingEval (lineChar (h j)) a : (intQpBar ℓ)[X]).eval y := by
 ```
-<sub>`frag:e6b72161` · L312–321 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`U1ClassGroup`](../StickelbergerSystems.lean/05-U1ClassGroup-and-1-more.md#frag-19a30688), [`groupRingEval`](../StickelbergerSystems.lean/09-groupRingEval.md#frag-677fc6da), [`universalChar`](../OneSystem.lean/03-universalChar.md#frag-c545f587), [`lineChar`](14-lineChar.md#frag-0b105dc2)</sub>
+<sub>`frag:e6b72161` · L312–321 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`U1ClassGroup`](../StickelbergerSystems.lean/05-U1ClassGroup-and-1-more.md#frag-19a30688), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`groupRingEval`](../StickelbergerSystems.lean/09-groupRingEval.md#frag-677fc6da), [`universalChar`](../OneSystem.lean/03-universalChar.md#frag-c545f587), [`lineChar`](14-lineChar.md#frag-0b105dc2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

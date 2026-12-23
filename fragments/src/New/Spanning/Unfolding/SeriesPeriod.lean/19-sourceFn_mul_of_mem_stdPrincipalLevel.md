@@ -39,6 +39,13 @@ content_hash: 49905720b1da
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`Fits`](../PoincareSeries.lean/02-Fits.md#frag-0d753256) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`M`](../Setup.lean/03-M-and-9-more.md#frag-0472cb5f) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
@@ -46,8 +53,6 @@ content_hash: 49905720b1da
 - [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`besselGroup`](../../../../Lib/Weil/Periods/Grading.lean/09-besselGroup.md#frag-1c1be7eb) · `src/Lib/Weil/Periods/Grading.lean`
 - [`besselFin`](../../../../Lib/Weil/Periods/Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20) · `src/Lib/Weil/Periods/Grading.lean`
-- [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`stdPrincipalLevel`](../PoincareSeries.lean/03-stdPrincipalLevel.md#frag-ee28c16d) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 - [`sourceFn`](../../../../Lib/Weil/Periods/Equivariant.lean/23-sourceFn.md#frag-b6e5873a) · `src/Lib/Weil/Periods/Equivariant.lean`
 - [`besselProdEquiv`](../../../../Lib/Weil/Periods/RealAndFinitePoints.lean/04-besselProdEquiv.md#frag-5925ac1d) · `src/Lib/Weil/Periods/RealAndFinitePoints.lean`
@@ -85,7 +90,7 @@ lemma sourceFn_mul_of_mem_stdPrincipalLevel [WeilData E] (h : S.Fits V l kw Y η
     Y.sourceFn t (algFormRep kw 0 η ψ.1) (r * Y.besselProdEquiv (1, k)) =
       Y.sourceFn t (algFormRep kw 0 η ψ.1) r := by
 ```
-<sub>`frag:3c741e6f` · L433–444 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Fits`](../PoincareSeries.lean/02-Fits.md#frag-0d753256), [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`M`](../Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`besselGroup`](../../../../Lib/Weil/Periods/Grading.lean/09-besselGroup.md#frag-1c1be7eb) +6 more</sub>
+<sub>`frag:3c741e6f` · L433–444 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Fits`](../PoincareSeries.lean/02-Fits.md#frag-0d753256), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +122,7 @@ TODO(agent): one line saying what this block is.
     map_mul, (Y.leviPart_eq_one_iff (r := u')).mpr hu, mul_one,
     Subgroup.coe_mul, h.besselChar_mul r.2 u'.2, h_char, mul_one]
 ```
-<sub>`frag:cebce67d` · L446–457 · uses [`exists_eq_unipotent_mul_inclX`](18-exists_eq_unipotent_mul_inclX.md#frag-e4dc7922), [`besselGroup`](../../../../Lib/Weil/Periods/Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`unipotent_le_besselGroup`](../../../../Lib/Weil/Periods/Grading.lean/19-unipotent_le_besselGroup.md#frag-4bb91a09), [`besselProdEquiv`](../../../../Lib/Weil/Periods/RealAndFinitePoints.lean/04-besselProdEquiv.md#frag-5925ac1d), [`inclX_mem_besselGroup`](../../../../Lib/Weil/Periods/Grading.lean/18-inclX_mem_besselGroup.md#frag-0b643693), [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`sourceFn_mul_inclX`](../../../../Lib/Weil/Periods/Equivariant.lean/26-sourceFn_inclX-and-5-more.md#frag-00bfebc5), [`sourceFn_eq_besselChar_mul`](09-sourceFn_eq_besselChar_mul.md#frag-7a81ba4b) +2 more</sub>
+<sub>`frag:cebce67d` · L446–457 · uses [`exists_eq_unipotent_mul_inclX`](18-exists_eq_unipotent_mul_inclX.md#frag-e4dc7922), [`besselGroup`](../../../../Lib/Weil/Periods/Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`unipotent_le_besselGroup`](../../../../Lib/Weil/Periods/Grading.lean/19-unipotent_le_besselGroup.md#frag-4bb91a09) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

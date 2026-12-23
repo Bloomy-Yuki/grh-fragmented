@@ -37,10 +37,13 @@ content_hash: 4a900d0a12d3
 
 **Depends on:**
 - [`CongrBelow`, `IsOrthogonalBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b)
+- [`Shape.BesselIndex`, `Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.splitGram`, `BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`exists_eq_inl_of_level_lt`](08-le_level_eStar-and-9-more.md#frag-afe30cff)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`CongrBelow.form_sub_form`](14-CongrBelow.form_sub_form.md#frag-a79c9207)
 <!-- /frag:links -->
 
 <a id="frag-c5aaa2c1"></a>
@@ -58,7 +61,7 @@ The product ⟨o, ω⟩ for the Gram matrix `T.splitGram` depends only on the cl
 lemma CongrBelow.form_eq_right (h : CongrBelow l ω ω') (ho : IsOrthogonalBelow l o) (hl : l ≤ 𝔰.ϱ) :
     star o ⬝ᵥ T.splitGram *ᵥ ω' = star o ⬝ᵥ T.splitGram *ᵥ ω := by
 ```
-<sub>`frag:c5aaa2c1` · L334–338 · uses [`CongrBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b), [`IsOrthogonalBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c)</sub>
+<sub>`frag:c5aaa2c1` · L334–338 · uses [`CongrBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsOrthogonalBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +89,7 @@ TODO(agent): one line saying what this block is.
     have h_zero : (star o ᵥ* T.splitGram) (inl b) = 0 := by simp [ho b hb]
     rw [h_zero, zero_mul, zero_mul]
 ```
-<sub>`frag:1e978e9e` · L340–347 · uses [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`exists_eq_inl_of_level_lt`](08-le_level_eStar-and-9-more.md#frag-afe30cff), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c)</sub>
+<sub>`frag:1e978e9e` · L340–347 · uses [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`exists_eq_inl_of_level_lt`](08-le_level_eStar-and-9-more.md#frag-afe30cff), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

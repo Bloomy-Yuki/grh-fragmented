@@ -41,7 +41,8 @@ content_hash: 136cd96202eb
 - [`intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`mem_intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`turned_tupleAction`](../../AuxiliaryForms/Turns.lean/16-turned_tupleAction.md#frag-48d9e66b) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 <!-- /frag:links -->
 
 <a id="frag-a0b30c9a"></a>

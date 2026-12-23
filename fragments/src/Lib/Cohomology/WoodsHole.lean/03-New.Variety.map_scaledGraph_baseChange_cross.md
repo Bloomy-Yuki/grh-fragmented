@@ -40,7 +40,7 @@ content_hash: 4a4b9d271d37
 - [`CommAlg`, `restrictAlg`](../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HodgeH`, `HodgeH.map`](../Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-666c807b) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`freeAb`, `H.map`](../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`hodgeCoeff`](../Hodge/Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`hodgeCoeff`, `_root_.CategoryTheory.Functor.mulPairing`](../Hodge/Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`scaledGraph`](../Hodge/FixedPointFormula.lean/11-scaledGraph-and-1-more.md#frag-8a31c0cb) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`HodgeH.baseChange`, `HodgeTest.baseComparison`](../Hodge/Site.lean/23-HodgeTest.baseComparison-and-1-more.md#frag-7cd056bd) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`freeAb.prod`](../Etale/RelativeChains.lean/06-freeAb.prod.md#frag-55c08af3) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
@@ -52,6 +52,7 @@ content_hash: 4a4b9d271d37
 - [`cup_map`](../Hodge/CupProduct.lean/31-cup_map.md#frag-5283c422) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`HodgeTest.scaleModule`](../Hodge/Site.lean/20-HodgeTest.scaleModule.md#frag-9f3f719e) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`freeAb.hom_ext`](../Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`Comparison.pull_cup`](../Hodge/CupProduct.lean/34-Comparison.pull_cup.md#frag-12c2b611) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
 - [`New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero`](04-New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero.md#frag-2e40cb1c)
@@ -81,7 +82,7 @@ lemma New.Variety.map_scaledGraph_baseChange_cross {E k : Type} [Field E] [CharZ
         (cup exteriorAlg.mulPairing (HodgeH.scale t (HodgeH.map (freeAbMap f) x.baseChange))
           (HodgeH.map (freeAbMap g) y.baseChange) e :) := by
 ```
-<sub>`frag:6a3af70f` · L102–115 · uses [`CommAlg`](../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`restrictAlg`](../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc), [`HodgeH`](../Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`freeAb`](../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`H.map`](../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`hodgeCoeff`](../Hodge/Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`scaledGraph`](../Hodge/FixedPointFormula.lean/11-scaledGraph-and-1-more.md#frag-8a31c0cb), [`HodgeH.baseChange`](../Hodge/Site.lean/23-HodgeTest.baseComparison-and-1-more.md#frag-7cd056bd) +4 more</sub>
+<sub>`frag:6a3af70f` · L102–115 · uses [`CommAlg`](../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`restrictAlg`](../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc), [`HodgeH`](../Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`freeAb`](../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`H.map`](../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`hodgeCoeff`](../Hodge/Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`scaledGraph`](../Hodge/FixedPointFormula.lean/11-scaledGraph-and-1-more.md#frag-8a31c0cb), [`HodgeH.baseChange`](../Hodge/Site.lean/23-HodgeTest.baseComparison-and-1-more.md#frag-7cd056bd) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +118,7 @@ TODO(agent): one line saying what this block is.
     (HodgeTest.scaleModule t _ ≫ whiskerLeft _ (freeAbMap f))
       (whiskerLeft _ (freeAbMap g)) freeAb.hom_ext
 ```
-<sub>`frag:63ac566c` · L117–132 · uses [`HodgeH.map`](../Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-38512370), [`freeAb.prod`](../Etale/RelativeChains.lean/06-freeAb.prod.md#frag-55c08af3), [`HodgeH.baseChange`](../Hodge/Site.lean/23-HodgeTest.baseComparison-and-1-more.md#frag-7cd056bd), [`HodgeH.baseChange_map`](../Hodge/Site.lean/24-HodgeH.baseChange_map.md#frag-82ae20dd), [`HodgeTest.baseComparison`](../Hodge/Site.lean/23-HodgeTest.baseComparison-and-1-more.md#frag-117285cc), [`abTensor_hom_ext`](../Hodge/CupProduct.lean/05-abTensor_hom_ext.md#frag-babb4b55), [`H.map`](../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`map_comp`](../Etale/Basic.lean/33-map_id-and-2-more.md#frag-e1588403) +4 more</sub>
+<sub>`frag:63ac566c` · L117–132 · uses [`HodgeH.map`](../Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-38512370), [`freeAb.prod`](../Etale/RelativeChains.lean/06-freeAb.prod.md#frag-55c08af3), [`_root_.CategoryTheory.Functor.mulPairing`](../Hodge/Site.lean/12-hodgeCoeff-and-2-more.md#frag-3711217f), [`HodgeH.baseChange`](../Hodge/Site.lean/23-HodgeTest.baseComparison-and-1-more.md#frag-7cd056bd), [`HodgeH.baseChange_map`](../Hodge/Site.lean/24-HodgeH.baseChange_map.md#frag-82ae20dd), [`HodgeTest.baseComparison`](../Hodge/Site.lean/23-HodgeTest.baseComparison-and-1-more.md#frag-117285cc), [`abTensor_hom_ext`](../Hodge/CupProduct.lean/05-abTensor_hom_ext.md#frag-babb4b55), [`H.map`](../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

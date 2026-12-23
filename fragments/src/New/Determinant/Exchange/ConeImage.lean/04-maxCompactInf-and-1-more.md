@@ -40,6 +40,8 @@ content_hash: 2e91f3a24859
 - [`New.maxCompact`](../../../../Lib/Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`GInf`, `G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`lineVector`](../../../../Lib/Weil/MixedModel/TargetZeroTerm.lean/11-lineVector.md#frag-fcc5cdf3) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
+- [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`conePoint_apply`](05-conePoint_apply.md#frag-45ca0b91)
@@ -93,7 +95,7 @@ entry at the infinite place `w`. -/
 def conePoint (p : maxCompact E t' × (InfinitePlace E → ℂ)ˣ) : InfinitePlace E × r' × Unit → ℂ :=
   fun q ↦ ((↑(maxCompactInf p.1 q.1)⁻¹ : Matrix r' r' ℂ) *ᵥ p.2.val q.1 • lineVector X q.1) q.2.1
 ```
-<sub>`frag:25d1d2d5` · L90–95 · uses [`New.maxCompact`](../../../../Lib/Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`maxCompactInf`](#frag-d0b4db42), [`lineVector`](../../../../Lib/Weil/MixedModel/TargetZeroTerm.lean/11-lineVector.md#frag-fcc5cdf3)</sub>
+<sub>`frag:25d1d2d5` · L90–95 · uses [`New.maxCompact`](../../../../Lib/Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`maxCompactInf`](#frag-d0b4db42), [`lineVector`](../../../../Lib/Weil/MixedModel/TargetZeroTerm.lean/11-lineVector.md#frag-fcc5cdf3), [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

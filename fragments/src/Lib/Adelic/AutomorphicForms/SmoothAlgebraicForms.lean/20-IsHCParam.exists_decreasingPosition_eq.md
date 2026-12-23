@@ -38,6 +38,7 @@ content_hash: a8a14edbf44a
 
 **Depends on:**
 - [`IsHCParam`, `decreasingPosition`, `hcParameter`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
+- [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`exists_decreasingPosition_eq_of_injective`, `IsHCParam.injective`, `decreasingPosition_lt_card_of_lt`](18-highestVector_cyclic-and-3-more.md#frag-7b048a8c)
 - [`IsHCParam.eq_hcParameter`](19-IsHCParam.eq_hcParameter.md#frag-5a0d2e84)
 
@@ -70,7 +71,7 @@ lemma IsHCParam.exists_decreasingPosition_eq (h : IsHCParam κ e l) (w : Φ) {q 
   obtain ⟨i, rfl⟩ := exists_decreasingPosition_eq_of_injective (h.injective w) hq
   exact ⟨i, rfl, h.eq_hcParameter w i, fun x hx ↦ decreasingPosition_lt_card_of_lt hx⟩
 ```
-<sub>`frag:9be3ca61` · L488–498 · uses [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`decreasingPosition`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-c9077270), [`hcParameter`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-077bf9b3), [`exists_decreasingPosition_eq_of_injective`](18-highestVector_cyclic-and-3-more.md#frag-7b048a8c), [`IsHCParam.injective`](18-highestVector_cyclic-and-3-more.md#frag-f23c6d95), [`IsHCParam.eq_hcParameter`](19-IsHCParam.eq_hcParameter.md#frag-5a0d2e84), [`decreasingPosition_lt_card_of_lt`](18-highestVector_cyclic-and-3-more.md#frag-fa664baa)</sub>
+<sub>`frag:9be3ca61` · L488–498 · uses [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`decreasingPosition`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-c9077270), [`hcParameter`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-077bf9b3), [`exists_decreasingPosition_eq_of_injective`](18-highestVector_cyclic-and-3-more.md#frag-7b048a8c), [`IsHCParam.injective`](18-highestVector_cyclic-and-3-more.md#frag-f23c6d95), [`IsHCParam.eq_hcParameter`](19-IsHCParam.eq_hcParameter.md#frag-5a0d2e84), [`decreasingPosition_lt_card_of_lt`](18-highestVector_cyclic-and-3-more.md#frag-fa664baa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

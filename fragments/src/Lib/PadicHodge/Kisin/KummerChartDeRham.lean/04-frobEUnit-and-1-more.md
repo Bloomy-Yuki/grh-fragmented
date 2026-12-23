@@ -40,6 +40,8 @@ content_hash: 90e5017babd6
 - [`not_p_dvd_val_frobE`](03-val_frobE-and-1-more.md#frag-4a30973c)
 - [`Ainf.prime_p`](../../PeriodRings/Ainf.lean/58-tau_dvd_of_theta_frobEnd-and-1-more.md#frag-bbbbe592) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`not_p_dvd_tau`](../../PeriodRings/Ainf.lean/50-not_p_dvd_tau-and-4-more.md#frag-90dbe19d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
 - [`frobEUnit_pow_smul_phi_smul_mem_kisinModule`](../FrameTheorem.lean/32-frobEUnit_pow_smul_phi_smul_mem_kisinModule.md#frag-1fbefe31) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
@@ -124,7 +126,7 @@ def zTauUnit : WittCFlatˣ :=
   (isUnit_algebraMap_wittCFlat_of_not_p_dvd
     (Ainf.prime_p.not_dvd_mul not_p_dvd_tau k.not_p_dvd_z)).unit
 ```
-<sub>`frag:9c13fba2` · L81–85 · uses [`isUnit_algebraMap_wittCFlat_of_not_p_dvd`](../../PeriodRings/Ainf.lean/41-isUnit_algebraMap_wittCFlat_of_not_p_dvd.md#frag-37f8c93a), [`Ainf.prime_p`](../../PeriodRings/Ainf.lean/58-tau_dvd_of_theta_frobEnd-and-1-more.md#frag-bbbbe592), [`not_p_dvd_tau`](../../PeriodRings/Ainf.lean/50-not_p_dvd_tau-and-4-more.md#frag-90dbe19d)</sub>
+<sub>`frag:9c13fba2` · L81–85 · uses [`isUnit_algebraMap_wittCFlat_of_not_p_dvd`](../../PeriodRings/Ainf.lean/41-isUnit_algebraMap_wittCFlat_of_not_p_dvd.md#frag-37f8c93a), [`Ainf.prime_p`](../../PeriodRings/Ainf.lean/58-tau_dvd_of_theta_frobEnd-and-1-more.md#frag-bbbbe592), [`not_p_dvd_tau`](../../PeriodRings/Ainf.lean/50-not_p_dvd_tau-and-4-more.md#frag-90dbe19d), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

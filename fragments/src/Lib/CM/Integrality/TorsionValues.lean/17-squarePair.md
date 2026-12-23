@@ -37,6 +37,7 @@ content_hash: d5aad1fd19ad
 
 **Depends on:**
 - [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
@@ -67,7 +68,7 @@ content_hash: d5aad1fd19ad
 noncomputable def squarePair (u : ℂ) : ℂ_[p] × ℂ_[p] :=
   (ιₚ (C.torsionValue 1 C.θ u) ^ 2, ιₚ (C.torsionValue 1 C.σ u) ^ 2)
 ```
-<sub>`frag:898cc3d9` · L275–277 · uses [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
+<sub>`frag:898cc3d9` · L275–277 · uses [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

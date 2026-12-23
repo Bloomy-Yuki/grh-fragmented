@@ -51,8 +51,24 @@ For the trivial twist the inner product also has a rational matrix, so that auto
 - [`targetLattice`](../../IntegralTargetForms.lean/03-targetLattice.md#frag-441a5056) · `src/New/Reduction/IntegralTargetForms.lean`
 - [`integralVectors`](08-integralVectors.md#frag-b7d9485c)
 - [`mem_integralVectors`](09-mem_integralVectors.md#frag-65d4f2bd)
-- [`conjCoord`](17-conjCoord-and-2-more.md#frag-2c191892)
+- [`IndexLe`](10-IndexLe.md#frag-7586ec63)
+- [`IndexLe.mono`](11-IndexLe.mono.md#frag-b3bee9c4)
+- [`IndexLe.of_comp_equiv`](12-IndexLe.of_comp_equiv.md#frag-8f4c0382)
+- [`indexLe_of_colengthDvd`](13-indexLe_of_colengthDvd.md#frag-ccf215cd)
+- [`IndexLe.sumElim`](14-IndexLe.sumElim.md#frag-99274a89)
+- [`indexLe_card_mul`](15-indexLe_card_mul.md#frag-2ca3ecbd)
+- [`conjCoord`, `normSqAt`, `CovolumeLe`](17-conjCoord-and-2-more.md#frag-2c191892)
+- [`map_inner_lift_one`](18-map_inner_lift_one.md#frag-c518ebd0)
+- [`CovolumeLe.norm_map_det_gram_le`](19-CovolumeLe.norm_map_det_gram_le.md#frag-1832cc84)
+- [`covolumeLe_of_normSqAt_le`](20-covolumeLe_of_normSqAt_le.md#frag-1774f7ba)
+- [`CovolumeLe.sumElim`](21-CovolumeLe.sumElim.md#frag-7df01b11)
 - [`volume`](22-volume.md#frag-beb47443)
+- [`volume_eq_det_adjoint_comp`, `volume_ne_zero`](23-volume_eq_det_adjoint_comp-and-1-more.md#frag-7ad464be)
+- [`norm_det_mul_det_gram_le_one`](24-norm_det_mul_det_gram_le_one.md#frag-febeb1ed)
+- [`exists_matrix_elim_mem_lattice`](25-exists_matrix_elim_mem_lattice.md#frag-b11119ce)
+- [`norm_pow_mul_det_gram_le`](26-norm_pow_mul_det_gram_le.md#frag-a786707b)
+- [`heightLe_pow_mul_det_gram`](27-heightLe_pow_mul_det_gram.md#frag-80233f8b)
+- [`covolume_add_index_nonneg`](28-covolume_add_index_nonneg.md#frag-3db6fa83)
 <!-- /frag:links -->
 
 <a id="frag-ed7b945d"></a>

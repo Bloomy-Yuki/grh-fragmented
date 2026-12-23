@@ -37,8 +37,8 @@ content_hash: 7853aac3e896
 **Source:** [`src/Lib/GaloisRep/Main/LocalConditions.lean` L427–452](../../../../../../src/Lib/GaloisRep/Main/LocalConditions.lean#L427-L452) · **File overview:** [LocalConditions.lean](README.md)
 
 **Depends on:**
-- [`PadicPlaceEmbedding`, `decompRep`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef)
-- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`PadicPlaceEmbedding`, `_root_.New.GalRep`, `decompRep`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef)
+- [`ClosurePlace`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`jump`](../../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`PadicPlaceEmbedding.comap`](14-PadicPlaceEmbedding.comap.md#frag-47202dc8)
 - [`jump_baseChange`](../../../PadicHodge/Crystalline/HodgeTateJumps.lean/16-jump_baseChange.md#frag-46a03cc9) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
@@ -46,7 +46,8 @@ content_hash: 7853aac3e896
 - [`hodgeTateMaps`](../../../PadicHodge/Crystalline/Basic.lean/11-hodgeTateMaps.md#frag-2b075868) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`PadicPlaceEmbedding.map_nearOne_comap`](15-PadicPlaceEmbedding.map_nearOne_comap-and-1-more.md#frag-cf45adc3)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`jumpsRelAt_of_retract`](22-jumpsRelAt_of_retract.md#frag-016fc3fe)
 <!-- /frag:links -->
 
 <a id="frag-da6ecac9"></a>
@@ -68,7 +69,7 @@ private lemma PadicPlaceEmbedding.jump_decompRep_comap
     jump (𝒥 := (L.comap c hφ).toOverGp) (decompRep r' (A.comap c.toRingHom)) γ u =
       jump (𝒥 := L.toOverGp) (decompRep r A) γ u := by
 ```
-<sub>`frag:da6ecac9` · L427–435 · uses [`PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`jump`](../../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`PadicPlaceEmbedding.comap`](14-PadicPlaceEmbedding.comap.md#frag-47202dc8), [`decompRep`](02-_root_.New.GalRep-and-5-more.md#frag-28036318)</sub>
+<sub>`frag:da6ecac9` · L427–435 · uses [`PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`_root_.New.GalRep`](02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`jump`](../../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`PadicPlaceEmbedding.comap`](14-PadicPlaceEmbedding.comap.md#frag-47202dc8), [`decompRep`](02-_root_.New.GalRep-and-5-more.md#frag-28036318)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
     rfl
   exact h_jump_r'.trans (LinearEquiv.finrank_eq (.ofEq _ _ h_maps))
 ```
-<sub>`frag:7fbdca61` · L437–452 · uses [`PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`PadicPlaceEmbedding.comap`](14-PadicPlaceEmbedding.comap.md#frag-47202dc8), [`jump`](../../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`decompRep`](02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`jump_baseChange`](../../../PadicHodge/Crystalline/HodgeTateJumps.lean/16-jump_baseChange.md#frag-46a03cc9), [`PadicPlaceEmbedding.eventually_toLin'_decompRep`](16-PadicPlaceEmbedding.eventually_toLin-_decompRep.md#frag-d9bf18c4), [`hodgeTateMaps`](../../../PadicHodge/Crystalline/Basic.lean/11-hodgeTateMaps.md#frag-2b075868), [`PadicPlaceEmbedding.map_nearOne_comap`](15-PadicPlaceEmbedding.map_nearOne_comap-and-1-more.md#frag-cf45adc3)</sub>
+<sub>`frag:7fbdca61` · L437–452 · uses [`PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`PadicPlaceEmbedding.comap`](14-PadicPlaceEmbedding.comap.md#frag-47202dc8), [`jump`](../../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`decompRep`](02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`_root_.New.GalRep`](02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`jump_baseChange`](../../../PadicHodge/Crystalline/HodgeTateJumps.lean/16-jump_baseChange.md#frag-46a03cc9) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

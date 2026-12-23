@@ -43,6 +43,7 @@ content_hash: 5185293c3d66
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`Modulus.flipScalar`](../../../../Lib/Weil/DualPair/Flip.lean/13-Modulus.flipScalar-and-1-more.md#frag-8c06e3d6) · `src/Lib/Weil/DualPair/Flip.lean`
 
 **Used by:**
 - [`exists_conj_modKernel_leftPair_eq`](13-exists_conj_modKernel_leftPair_eq.md#frag-50c00ae2)
@@ -69,7 +70,7 @@ abbrev reversalScalar {P : Parameters} (D : Data P) (z : Bool) (ϑ : D.MFoldTwis
     Gf D.E (D.GridIndex z 0 n) :=
   (triangleModulus z ϑ).flipScalar (D.GridIndex z 0 n)
 ```
-<sub>`frag:953f39e2` · L388–394 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f)</sub>
+<sub>`frag:953f39e2` · L388–394 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f), [`Modulus.flipScalar`](../../../../Lib/Weil/DualPair/Flip.lean/13-Modulus.flipScalar-and-1-more.md#frag-8c06e3d6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

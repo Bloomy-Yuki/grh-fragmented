@@ -36,8 +36,8 @@ content_hash: 8b0df14f1696
 **Source:** [`src/Lib/ClassField/Global/ExistenceTheorem.lean` L158–187](../../../../../../src/Lib/ClassField/Global/ExistenceTheorem.lean#L158-L187) · **File overview:** [ExistenceTheorem.lean](README.md)
 
 **Depends on:**
-- [`idelesPowAt`](03-idelesPowAt.md#frag-1d3f56b6)
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`idelesPowAt`](03-idelesPowAt.md#frag-1d3f56b6)
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ideleAt`, `locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-7f56aaff) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`ideleAt_locIdele`](../../Places/Ideles.lean/03-locIdele_apply_self-and-9-more.md#frag-faca8159) · `src/Lib/ClassField/Places/Ideles.lean`
@@ -65,7 +65,7 @@ lemma index_idelesPowAt_ne_zero_and_le [Fintype S] :
     (idelesPowAt S n).index ≠ 0 ∧
       (idelesPowAt S n).index ≤ n ^ (2 * S.ncard + finrank ℚ K) := by
 ```
-<sub>`frag:2b713754` · L158–162 · uses [`idelesPowAt`](03-idelesPowAt.md#frag-1d3f56b6)</sub>
+<sub>`frag:2b713754` · L158–162 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`idelesPowAt`](03-idelesPowAt.md#frag-1d3f56b6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

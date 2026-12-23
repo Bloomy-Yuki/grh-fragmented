@@ -36,6 +36,7 @@ content_hash: 8aee8f232ddc
 **Source:** [`src/Lib/General/NumberTheory/CoefficientRings.lean` L183–195](../../../../../../src/Lib/General/NumberTheory/CoefficientRings.lean#L183-L195) · **File overview:** [CoefficientRings.lean](README.md)
 
 **Depends on:**
+- [`CoeffRing`](07-CoeffRing-and-1-more.md#frag-6781965f)
 - [`CoeffRing.exists_mem_iff`, `CoeffRing.norm_le_one`](08-CoeffRing.exists_mem_iff-and-1-more.md#frag-6fee74d4)
 
 **Used by:**
@@ -59,7 +60,7 @@ TODO(agent): one line saying what this block is.
 /-- In a coefficient ring, x divides y exactly when the norm of y is at most the norm of x. -/
 lemma CoeffRing.dvd_iff_norm_le (x y : ↑O) : x ∣ y ↔ ‖y.val‖ ≤ ‖x.val‖ := by
 ```
-<sub>`frag:4037309d` · L183–184</sub>
+<sub>`frag:4037309d` · L183–184 · uses [`CoeffRing`](07-CoeffRing-and-1-more.md#frag-6781965f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +90,7 @@ TODO(agent): one line saying what this block is.
     have h_zero (hx : x.val = 0) : y.val = 0 := by simpa [hx] using h_le
     exact ⟨⟨y.val / x.val, h_quot⟩, Subtype.ext (mul_div_cancel_of_imp' h_zero).symm⟩
 ```
-<sub>`frag:886f8c6b` · L186–195 · uses [`CoeffRing.exists_mem_iff`](08-CoeffRing.exists_mem_iff-and-1-more.md#frag-6fee74d4), [`CoeffRing.norm_le_one`](08-CoeffRing.exists_mem_iff-and-1-more.md#frag-84f0a021)</sub>
+<sub>`frag:886f8c6b` · L186–195 · uses [`CoeffRing.exists_mem_iff`](08-CoeffRing.exists_mem_iff-and-1-more.md#frag-6fee74d4), [`CoeffRing`](07-CoeffRing-and-1-more.md#frag-6781965f), [`CoeffRing.norm_le_one`](08-CoeffRing.exists_mem_iff-and-1-more.md#frag-84f0a021)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

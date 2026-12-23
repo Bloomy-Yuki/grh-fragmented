@@ -37,7 +37,9 @@ content_hash: 9b55950bab97
 **Source:** [`src/Lib/ClassField/HeckeCharacter/TameModulus.lean` L149–154](../../../../../../src/Lib/ClassField/HeckeCharacter/TameModulus.lean#L149-L154) · **File overview:** [TameModulus.lean](README.md)
 
 **Depends on:**
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.trivialOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`_root_.New.atPlaces`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/10-componentsAt-and-1-more.md#frag-9ff66780) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.ext`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -65,7 +67,7 @@ lemma atPlaces_eq_one_of_mem_trivialOn (hk : k ∈ Gf.trivialOn n P) : atPlaces 
   ext i j w
   simp [atPlaces, evalPlaces, Matrix.one_apply, ite_apply, h_entry w.val w.property i j]
 ```
-<sub>`frag:42ca4dd5` · L149–154 · uses [`Gf.trivialOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`_root_.New.atPlaces`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/10-componentsAt-and-1-more.md#frag-9ff66780), [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`Gf.ext`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b), [`evalPlaces`](../../../Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50)</sub>
+<sub>`frag:42ca4dd5` · L149–154 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.trivialOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`_root_.New.atPlaces`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/10-componentsAt-and-1-more.md#frag-9ff66780), [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`Gf.ext`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b), [`evalPlaces`](../../../Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

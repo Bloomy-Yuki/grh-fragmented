@@ -38,6 +38,7 @@ content_hash: 9528832eb6f2
 **Depends on:**
 - [`theta`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`z`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`dvd_iff_coe_dvd`](../Charts.lean/30-coord0_coe-and-1-more.md#frag-80756046) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`z_dvd_E_sub_p`, `theta_E`](../Charts.lean/21-associated_E_xi-and-6-more.md#frag-88eb8704) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`OC`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
@@ -65,7 +66,7 @@ lemma theta_z_dvd_p : theta c.z ∣ p := by
   grw [c.dvd_iff_coe_dvd.mp c.z_dvd_E_sub_p]
   simp [theta_E]
 ```
-<sub>`frag:300230a1` · L84–88 · uses [`theta`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`z`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`dvd_iff_coe_dvd`](../Charts.lean/30-coord0_coe-and-1-more.md#frag-80756046), [`z_dvd_E_sub_p`](../Charts.lean/21-associated_E_xi-and-6-more.md#frag-88eb8704), [`theta_E`](../Charts.lean/21-associated_E_xi-and-6-more.md#frag-b277cbf4)</sub>
+<sub>`frag:300230a1` · L84–88 · uses [`theta`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`z`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`dvd_iff_coe_dvd`](../Charts.lean/30-coord0_coe-and-1-more.md#frag-80756046), [`z_dvd_E_sub_p`](../Charts.lean/21-associated_E_xi-and-6-more.md#frag-88eb8704), [`theta_E`](../Charts.lean/21-associated_E_xi-and-6-more.md#frag-b277cbf4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +89,7 @@ TODO(agent): one line saying what this block is.
 lemma theta_z_ne_zero : theta c.z ≠ 0 :=
   ne_zero_of_dvd_ne_zero (out : (p : OC) ≠ 0) c.theta_z_dvd_p
 ```
-<sub>`frag:702de7d1` · L91–93 · uses [`theta`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`z`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`OC`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`theta_z_dvd_p`](#frag-300230a1)</sub>
+<sub>`frag:702de7d1` · L91–93 · uses [`theta`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`z`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`OC`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`theta_z_dvd_p`](#frag-300230a1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

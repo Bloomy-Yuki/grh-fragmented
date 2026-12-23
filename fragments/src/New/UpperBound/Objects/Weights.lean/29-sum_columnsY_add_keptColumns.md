@@ -37,6 +37,8 @@ content_hash: f0fcb703022d
 
 **Depends on:**
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`columnsY`, `keptColumns`](04-lastEntry-and-3-more.md#frag-e263315d)
 - [`columnCount`](02-columnCount.md#frag-1fc6d610)
 - [`keptColumns_le_columnCount`](27-twiceBlockEntry_n_sub_one-and-4-more.md#frag-4327c566)
@@ -66,7 +68,7 @@ lemma sum_columnsY_add_keptColumns (τ : D.Φ) {u N : ℕ} (hN : u ≤ N) :
     rw [sum_Ico_succ_top hN, sum_Ico_succ_top (Nat.add_le_add_right hN 1), columnsY]
     grind [D.keptColumns_le_columnCount τ (N + 1)]
 ```
-<sub>`frag:69fbc77c` · L582–592 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`columnsY`](04-lastEntry-and-3-more.md#frag-e263315d), [`keptColumns`](04-lastEntry-and-3-more.md#frag-1eb78309), [`columnCount`](02-columnCount.md#frag-1fc6d610), [`keptColumns_le_columnCount`](27-twiceBlockEntry_n_sub_one-and-4-more.md#frag-4327c566)</sub>
+<sub>`frag:69fbc77c` · L582–592 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`columnsY`](04-lastEntry-and-3-more.md#frag-e263315d), [`keptColumns`](04-lastEntry-and-3-more.md#frag-1eb78309), [`columnCount`](02-columnCount.md#frag-1fc6d610), [`keptColumns_le_columnCount`](27-twiceBlockEntry_n_sub_one-and-4-more.md#frag-4327c566)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

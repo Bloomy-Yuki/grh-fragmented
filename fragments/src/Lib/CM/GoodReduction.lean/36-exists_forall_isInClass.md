@@ -38,11 +38,12 @@ content_hash: 1ca4d291ea89
 **Depends on:**
 - [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
-- [`CMLattice.exists_latticeModule_eq_scaledIdeal`](12-CMLattice.exists_latticeModule_eq_scaledIdeal.md#frag-d02ee383)
 - [`IsInClass`](35-IsInClass.md#frag-76672bc9)
+- [`CMLattice.exists_latticeModule_eq_scaledIdeal`](12-CMLattice.exists_latticeModule_eq_scaledIdeal.md#frag-d02ee383)
 - [`QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal`](10-QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal.md#frag-96b1e3bd)
 
 **Used by:**
+- [`finite_range_latticeModule`](../FiniteLattices.lean/07-finite_range_latticeModule.md#frag-ab1993e9) · `src/Lib/CM/FiniteLattices.lean`
 - [`norm_disc_eq_one`](41-norm_disc_eq_one.md#frag-d2888c14)
 <!-- /frag:links -->
 
@@ -61,7 +62,7 @@ lemma exists_forall_isInClass : ∃ D : ClassGroup (𝓞 (QuadField d)) → CMLa
     (∀ 𝒞 : ClassGroup (𝓞 (QuadField d)), (D 𝒞).IsInClass 𝒞) ∧
     ∃ 𝒞 : ClassGroup (𝓞 (QuadField d)), D 𝒞 = C := by
 ```
-<sub>`frag:221eb562` · L715–719 · uses [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
+<sub>`frag:221eb562` · L715–719 · uses [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`IsInClass`](35-IsInClass.md#frag-76672bc9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
   exact (Function.forall_update_iff D fun 𝒞 D' ↦ D'.IsInClass 𝒞).2
     ⟨⟨c, 𝔞, rfl, hC⟩, fun 𝒞 _ ↦ hD 𝒞⟩
 ```
-<sub>`frag:f378fe5c` · L721–731 · uses [`CMLattice.exists_latticeModule_eq_scaledIdeal`](12-CMLattice.exists_latticeModule_eq_scaledIdeal.md#frag-d02ee383), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`IsInClass`](35-IsInClass.md#frag-76672bc9), [`QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal`](10-QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal.md#frag-96b1e3bd)</sub>
+<sub>`frag:f378fe5c` · L721–731 · uses [`CMLattice.exists_latticeModule_eq_scaledIdeal`](12-CMLattice.exists_latticeModule_eq_scaledIdeal.md#frag-d02ee383), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`IsInClass`](35-IsInClass.md#frag-76672bc9), [`QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal`](10-QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal.md#frag-96b1e3bd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,7 +39,7 @@ content_hash: 30e5645d7afc
 - [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`TotalH.comp`](../../../Cohomology/Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
-- [`map`](../../../Cohomology/Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`map`, `_root_.CategoryTheory.Abelian.Ext.toTotalH`](../../../Cohomology/Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`TotalH.comp_of`](../../../Cohomology/Hodge/CupProduct.lean/12-TotalH.comp_of.md#frag-3a0fa2cc) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`extClass_anticomm`](03-extClass_anticomm.md#frag-f365c234)
 - [`map_comp`](../../../Cohomology/Hodge/CupProduct.lean/19-map_comp.md#frag-8349222d) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
@@ -119,7 +119,7 @@ TODO(agent): one line saying what this block is.
             (map Ψ (x.comp hT.extClass rfl).toTotalH) := by
           simp [← comp_of, map_comp, pow_add, comp_assoc]
 ```
-<sub>`frag:2f680fae` · L131–157 · uses [`TotalH.comp_of`](../../../Cohomology/Hodge/CupProduct.lean/12-TotalH.comp_of.md#frag-3a0fa2cc), [`TotalH.comp`](../../../Cohomology/Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`map`](../../../Cohomology/Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`extClass_anticomm`](03-extClass_anticomm.md#frag-f365c234), [`map_comp`](../../../Cohomology/Hodge/CupProduct.lean/19-map_comp.md#frag-8349222d), [`comp_assoc`](../../../Cohomology/Hodge/CupProduct.lean/16-comp_assoc.md#frag-e615fa6d), [`comp_assoc_of_eq`](../../../Cohomology/Hodge/CupProduct.lean/21-smul_eq_comp-and-6-more.md#frag-0bf2fdad)</sub>
+<sub>`frag:2f680fae` · L131–157 · uses [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TotalH.comp_of`](../../../Cohomology/Hodge/CupProduct.lean/12-TotalH.comp_of.md#frag-3a0fa2cc), [`TotalH.comp`](../../../Cohomology/Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`map`](../../../Cohomology/Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`extClass_anticomm`](03-extClass_anticomm.md#frag-f365c234), [`map_comp`](../../../Cohomology/Hodge/CupProduct.lean/19-map_comp.md#frag-8349222d), [`comp_assoc`](../../../Cohomology/Hodge/CupProduct.lean/16-comp_assoc.md#frag-e615fa6d) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

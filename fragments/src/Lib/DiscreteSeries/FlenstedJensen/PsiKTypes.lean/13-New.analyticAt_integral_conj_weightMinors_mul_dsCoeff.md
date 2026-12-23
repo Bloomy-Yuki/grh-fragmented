@@ -40,8 +40,10 @@ content_hash: 5ea295d5cd49
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`maxCompactU`, `weightMinors`, `haarK`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`DiscreteSeries.IsAnalyticFamily.of_analyticAt`](../../../General/Analysis/HolomorphicIntegrals.lean/12-DiscreteSeries.IsAnalyticFamily.of_analyticAt.md#frag-c47089f2) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 - [`HCParam.analyticAt_dsCoeff`](../CasimirEigenfunction.lean/06-HCParam.analyticAt_dsCoeff.md#frag-5ff409ca) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`DiscreteSeries.IsAnalyticFamily.analyticAt_integral`](../../../General/Analysis/HolomorphicIntegrals.lean/07-DiscreteSeries.IsAnalyticFamily.analyticAt_integral.md#frag-d6d38215) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
 **Used by:**
 - [`New.integral_conj_weightMinors_mul_dsCoeff_eq_mul_ite`](18-New.integral_conj_weightMinors_mul_dsCoeff_eq_mul_ite.md#frag-8eec58e7)
@@ -65,7 +67,7 @@ theorem New.analyticAt_integral_conj_weightMinors_mul_dsCoeff (ν : n → ℤ) (
       (fun z : Matrix n n ℂ ↦ ∫ k : maxCompactU ε,
         conj (weightMinors ν k) * l.dsCoeff (x * k * z) ∂haarK ε) b := by
 ```
-<sub>`frag:4ba0ddce` · L239–246 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`haarK`](../Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736)</sub>
+<sub>`frag:4ba0ddce` · L239–246 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`haarK`](../Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ TODO(agent): one line saying what this block is.
       have h_coeff := l.analyticAt_dsCoeff (x * k * b)
       fun_prop).analyticAt_integral (haarK ε)
 ```
-<sub>`frag:8dcf2b5d` · L248–256 · uses [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`DiscreteSeries.IsAnalyticFamily.of_analyticAt`](../../../General/Analysis/HolomorphicIntegrals.lean/12-DiscreteSeries.IsAnalyticFamily.of_analyticAt.md#frag-c47089f2), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`HCParam.analyticAt_dsCoeff`](../CasimirEigenfunction.lean/06-HCParam.analyticAt_dsCoeff.md#frag-5ff409ca), [`haarK`](../Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736)</sub>
+<sub>`frag:8dcf2b5d` · L248–256 · uses [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`DiscreteSeries.IsAnalyticFamily.of_analyticAt`](../../../General/Analysis/HolomorphicIntegrals.lean/12-DiscreteSeries.IsAnalyticFamily.of_analyticAt.md#frag-c47089f2), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HCParam.analyticAt_dsCoeff`](../CasimirEigenfunction.lean/06-HCParam.analyticAt_dsCoeff.md#frag-5ff409ca), [`haarK`](../Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`DiscreteSeries.IsAnalyticFamily.analyticAt_integral`](../../../General/Analysis/HolomorphicIntegrals.lean/07-DiscreteSeries.IsAnalyticFamily.analyticAt_integral.md#frag-d6d38215)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

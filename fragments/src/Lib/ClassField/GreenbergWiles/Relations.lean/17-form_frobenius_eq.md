@@ -36,6 +36,8 @@ content_hash: a8d16ffbb769
 **Source:** [`src/Lib/ClassField/GreenbergWiles/Relations.lean` L492–518](../../../../../../src/Lib/ClassField/GreenbergWiles/Relations.lean#L492-L518) · **File overview:** [Relations.lean](README.md)
 
 **Depends on:**
+- [`RelationSetting`](03-RelationSetting.md#frag-4b97ca99)
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`Ω`, `DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) · `src/Lib/ClassField/Places/GaloisDefs.lean`
@@ -76,7 +78,7 @@ lemma form_frobenius_eq (hS : ∀ v ∈ D.localPrimes, ↑q ∈ v.asIdeal)
       ∑ i : Gal(Ω/K) ⧸ (O.toOpenSubgroup : Subgroup Gal(Ω/K)), ν i (z (γ i)) = 0)
     (i : Gal(Ω/K) ⧸ O.toSubgroup) : ν (s.φ i) = ν i := by
 ```
-<sub>`frag:50b33cd3` · L492–508 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e), [`cocycles`](04-cocycles-and-1-more.md#frag-823ec41b)</sub>
+<sub>`frag:50b33cd3` · L492–508 · uses [`RelationSetting`](03-RelationSetting.md#frag-4b97ca99), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +107,7 @@ TODO(agent): one line saying what this block is.
 
 end Family
 ```
-<sub>`frag:bafdd40f` · L510–518 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`form_eq_add`](12-form_eq_add.md#frag-34cf9cda), [`form_one_eq_zero`](13-form_one_eq_zero.md#frag-ac4b5eb1)</sub>
+<sub>`frag:bafdd40f` · L510–518 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`form_eq_add`](12-form_eq_add.md#frag-34cf9cda), [`RelationSetting`](03-RelationSetting.md#frag-4b97ca99), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`form_one_eq_zero`](13-form_one_eq_zero.md#frag-ac4b5eb1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

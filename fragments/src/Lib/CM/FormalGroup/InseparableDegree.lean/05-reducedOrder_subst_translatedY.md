@@ -39,6 +39,7 @@ content_hash: ba4358bb0595
 **Depends on:**
 - [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`reducedOrder`](03-reducedOrder.md#frag-df3cdc4e)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce) · `src/Lib/CM/Sigma/Basic.lean`
 - [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
@@ -73,7 +74,7 @@ lemma reducedOrder_subst_translatedY (g : (valRingCp p)⟦X⟧) :
     C.isSeriesGenerator_translatedY.subst_injective.comp seriesToCp_injective
   rw [reducedOrder, Function.leftInverse_invFun h_inj g]
 ```
-<sub>`frag:8669dbfc` · L89–98 · uses [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`reducedOrder`](03-reducedOrder.md#frag-df3cdc4e), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`isSeriesGenerator_translatedY`](../IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b), [`seriesToCp_injective`](../IntegralParameter.lean/20-seriesToCp_injective.md#frag-bf212caa)</sub>
+<sub>`frag:8669dbfc` · L89–98 · uses [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`reducedOrder`](03-reducedOrder.md#frag-df3cdc4e), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`isSeriesGenerator_translatedY`](../IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b), [`seriesToCp_injective`](../IntegralParameter.lean/20-seriesToCp_injective.md#frag-bf212caa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

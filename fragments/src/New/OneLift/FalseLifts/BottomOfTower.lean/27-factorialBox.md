@@ -36,7 +36,7 @@ content_hash: 68e403e63473
 **Source:** [`src/New/OneLift/FalseLifts/BottomOfTower.lean` L494–498](../../../../../../src/New/OneLift/FalseLifts/BottomOfTower.lean#L494-L498) · **File overview:** [BottomOfTower.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`integralBox`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-657d618a) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`factorialIdele`](25-factorialIdele.md#frag-3ab6d388)
 
@@ -66,7 +66,7 @@ that `(i!)⁻¹ x` lies in `integralBox m S`, the vectors integral at these plac
 def factorialBox (i : ℕ) : AddSubgroup (m → 𝔸f E) :=
   (integralBox m S).comap (smulAddHom (𝔸f E) (m → 𝔸f E) (factorialIdele E i)⁻¹.val)
 ```
-<sub>`frag:8df631f1` · L494–498 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`integralBox`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-657d618a), [`factorialIdele`](25-factorialIdele.md#frag-3ab6d388)</sub>
+<sub>`frag:8df631f1` · L494–498 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`integralBox`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-657d618a), [`factorialIdele`](25-factorialIdele.md#frag-3ab6d388)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

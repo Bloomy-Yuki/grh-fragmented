@@ -37,6 +37,8 @@ content_hash: 541ce65c4cbf
 
 **Depends on:**
 - [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Agrees`](../Setup.lean/33-ideleM-and-4-more.md#frag-42b11419) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -83,7 +85,7 @@ lemma meetNorm_le_genIndex_det {k : S.latticeStabilizer} (hk : S.Agrees (S.reduc
     (S.meetNorm (S.reduction k) : ℝ) ≤
       genIndex (((framePair k.val)ᴴ * t).submatrix (lastIndices 𝔰 ρ) id).det := by
 ```
-<sub>`frag:29efa886` · L1223–1238 · uses [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`Agrees`](../Setup.lean/33-ideleM-and-4-more.md#frag-42b11419), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`framePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-37062abc) +3 more</sub>
+<sub>`frag:29efa886` · L1223–1238 · uses [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Agrees`](../Setup.lean/33-ideleM-and-4-more.md#frag-42b11419), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +128,7 @@ TODO(agent): one line saying what this block is.
   exact meetNorm_le_genIndex_star h_unit fun w h_meet ↦
     reduceAboveM_det_eq_zero_of_meetsAt hk h_meet ρ hK rfl h_left h_right
 ```
-<sub>`frag:80aaf945` · L1240–1262 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`IsIntMatrix.conjTranspose`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-faf51d96), [`intGL.map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/15-intGL.map.md#frag-4d385437), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`framePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-37062abc), [`lastIndices`](54-lastIndices.md#frag-2cf2a19c), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +2 more</sub>
+<sub>`frag:80aaf945` · L1240–1262 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`IsIntMatrix.conjTranspose`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-faf51d96), [`intGL.map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/15-intGL.map.md#frag-4d385437), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`framePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-37062abc), [`lastIndices`](54-lastIndices.md#frag-2cf2a19c) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

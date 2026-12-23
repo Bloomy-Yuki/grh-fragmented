@@ -67,7 +67,7 @@ lemma mem_bot (hU : IsZeroLocusFamily U) : x ∈ (U ⊥).obj A := by
   rw [← sSup_empty, hU.mem_sSup_iff]
   simp
 ```
-<sub>`frag:c312bd6c` · L324–331 · uses [`IsZeroLocusFamily`](11-IsZeroLocusFamily.md#frag-96df41e5)</sub>
+<sub>`frag:c312bd6c` · L324–331 · uses [`IsZeroLocusFamily`](11-IsZeroLocusFamily.md#frag-96df41e5), [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +92,7 @@ lemma mem_sup_iff (hU : IsZeroLocusFamily U) {a b : Ideal R} :
   rw [← sSup_pair, hU.mem_sSup_iff]
   simp
 ```
-<sub>`frag:517bfb29` · L334–338 · uses [`IsZeroLocusFamily`](11-IsZeroLocusFamily.md#frag-96df41e5)</sub>
+<sub>`frag:517bfb29` · L334–338 · uses [`IsZeroLocusFamily`](11-IsZeroLocusFamily.md#frag-96df41e5), [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +117,7 @@ lemma antitone (hU : IsZeroLocusFamily U) : Antitone U := by
   rw [← sup_eq_right.mpr hab] at hx
   exact (hU.mem_sup_iff.mp hx).left
 ```
-<sub>`frag:ffc843ba` · L341–345 · uses [`IsZeroLocusFamily`](11-IsZeroLocusFamily.md#frag-96df41e5), [`mem_sup_iff`](#frag-517bfb29)</sub>
+<sub>`frag:ffc843ba` · L341–345 · uses [`IsZeroLocusFamily`](11-IsZeroLocusFamily.md#frag-96df41e5), [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`mem_sup_iff`](#frag-517bfb29)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,11 +38,13 @@ content_hash: ab46021c072e
 
 **Depends on:**
 - [`IsCutBessel`](../RealShells.lean/02-IsCutBessel.md#frag-1f93f1a4) · `src/New/Spanning/Frames/RealShells.lean`
+- [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`wave`](../../../../Lib/General/Groups/BesselGroups.lean/05-wave.md#frag-4e47bdb4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`normalizedCellIntegral`](02-normalizedCellIntegral.md#frag-97612392)
 - [`unitOrOne`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-2cc38518) · `src/Lib/General/Measure/IntegralOperators.lean`
 - [`formConst`](../RealShells.lean/08-formConst.md#frag-88fe4abc) · `src/New/Spanning/Frames/RealShells.lean`
-- [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsCutBessel.descent_last_entry_of_norm_le_one`](07-IsCutBessel.descent_last_entry_of_norm_le_one.md#frag-0a1fcfc9)
@@ -76,7 +78,7 @@ lemma IsCutBessel.integrable_and_integral_wave_mul_inner_normalizedCellIntegral 
   hF.descent_last_entry_of_norm_le_one p q (φ := fun c ↦ wave (ξ * c)) (by fun_prop [wave])
     fun c ↦ (norm_wave (ξ * c)).le
 ```
-<sub>`frag:a09d25ab` · L265–278 · uses [`IsCutBessel`](../RealShells.lean/02-IsCutBessel.md#frag-1f93f1a4), [`wave`](../../../../Lib/General/Groups/BesselGroups.lean/05-wave.md#frag-4e47bdb4), [`normalizedCellIntegral`](02-normalizedCellIntegral.md#frag-97612392), [`unitOrOne`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-2cc38518), [`formConst`](../RealShells.lean/08-formConst.md#frag-88fe4abc), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) +2 more</sub>
+<sub>`frag:a09d25ab` · L265–278 · uses [`IsCutBessel`](../RealShells.lean/02-IsCutBessel.md#frag-1f93f1a4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`wave`](../../../../Lib/General/Groups/BesselGroups.lean/05-wave.md#frag-4e47bdb4), [`normalizedCellIntegral`](02-normalizedCellIntegral.md#frag-97612392), [`unitOrOne`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-2cc38518), [`formConst`](../RealShells.lean/08-formConst.md#frag-88fe4abc) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

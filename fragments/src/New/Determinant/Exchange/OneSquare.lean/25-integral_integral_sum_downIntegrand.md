@@ -39,12 +39,13 @@ content_hash: cb8160982b8b
 **Depends on:**
 - [`IsPairEdge`, `pairLift`, `pairTransposedLift`](../../../../Lib/Weil/Seesaw.lean/07-pairLift-and-2-more.md#frag-91a482f8) · `src/Lib/Weil/Seesaw.lean`
 - [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`GInf`, `G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`places`, `ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`rapidFunctions`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
-- [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`downIntegrand`](12-upIntegrand-and-1-more.md#frag-d892878f)
 - [`polyVector`](../../../../Lib/Weil/Fock/Basic.lean/26-polyVector.md#frag-5dc10160) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realSigns`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -96,7 +97,7 @@ lemma integral_integral_sum_downIntegrand (h₁ : IsPairEdge b₁' a₁' (star e
           (pairTransposedLift A' U₁ (b₁' i) (a₁' i) P₁' (Pi.single y.toRows₁ 1) e₁ e' f₁) g
         ∂U₂.quotMeasure := by
 ```
-<sub>`frag:38c0a244` · L678–700 · uses [`IsPairEdge`](../../../../Lib/Weil/Seesaw.lean/07-pairLift-and-2-more.md#frag-91a482f8), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`places`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`rapidFunctions`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59) +9 more</sub>
+<sub>`frag:38c0a244` · L678–700 · uses [`IsPairEdge`](../../../../Lib/Weil/Seesaw.lean/07-pairLift-and-2-more.md#frag-91a482f8), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`places`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +127,7 @@ TODO(agent): one line saying what this block is.
   rw [integral_downIntegrand A' U₁ U₂ ν₀ hb (h_int y hy),
     integral_transposedLift_mul_transposedLift _ _ _ h₁ h₂]
 ```
-<sub>`frag:a7fac021` · L702–711 · uses [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`polyVector`](../../../../Lib/Weil/Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`renameRowsCols`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-8564cd82), [`_root_.New.Exchange.IsSchwartzVector`](../../../../Lib/Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`fockMoment_polyVector_ne_top`](../../../../Lib/Weil/Fock/WeightedNorms.lean/07-fockMoment_polyVector_ne_top.md#frag-5f33e898), [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`downIntegrand`](12-upIntegrand-and-1-more.md#frag-d892878f), [`Space.quotMeasure`](../../../../Lib/Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) +4 more</sub>
+<sub>`frag:a7fac021` · L702–711 · uses [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`polyVector`](../../../../Lib/Weil/Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`renameRowsCols`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-8564cd82), [`_root_.New.Exchange.IsSchwartzVector`](../../../../Lib/Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`fockMoment_polyVector_ne_top`](../../../../Lib/Weil/Fock/WeightedNorms.lean/07-fockMoment_polyVector_ne_top.md#frag-5f33e898), [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`downIntegrand`](12-upIntegrand-and-1-more.md#frag-d892878f), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

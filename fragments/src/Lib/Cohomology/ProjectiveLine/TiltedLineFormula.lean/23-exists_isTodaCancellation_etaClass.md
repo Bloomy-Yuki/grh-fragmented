@@ -68,6 +68,7 @@ content_hash: 709c73204404
 - [`kummerSeq`](../ChernClass.lean/03-kummerSeq.md#frag-e5164ebb) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`projFirst`, `oneSub`, `origin`](../PerfectLine.lean/08-origin-and-2-more.md#frag-ec6468e2) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
 - [`Gm.ext`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/08-Gm.ext.md#frag-602a6363) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
+- [`extension`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/10-extension.md#frag-233ae1f8) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
 - [`freeAb.hom_ext`](../../Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`eq_and_eq_of_smul_unimodularRow_eq`](../ChernClass.lean/26-eq_and_eq_of_smul_unimodularRow_eq.md#frag-72788d36) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`discTwist`, `pointOrTorusTwist`](../PerfectLine.lean/10-pointOrTorusTwist-and-1-more.md#frag-a0d937a4) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
@@ -183,7 +184,7 @@ TODO(agent): one line saying what this block is.
   let κ : freeAb twoDiscs ⟶ (kummerSeq (genericTestOver A)).X₁ :=
     projFirst ≫ freeAb.map (toUnit _) ≫ tateGen _
 ```
-<sub>`frag:904cf6bb` · L956–1018 · uses [`compatibleRootsOfUnity`](../ChernClass.lean/07-compatibleRootsOfUnity.md#frag-92694bdf), [`exists_tilt_lift_compatibleRootsOfUnity`](21-exists_tilt_lift_compatibleRootsOfUnity.md#frag-218d762d), [`PadicTest`](../../../PadicComparison/Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`genericTestOver`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/17-genericTestOver-and-1-more.md#frag-825a29b7), [`unimodularRow`](../ChernClass.lean/24-projLinePow-and-3-more.md#frag-e88b8a30), [`exists_unit_smul_unimodularRow`](../ChernClass.lean/25-exists_unit_smul_unimodularRow.md#frag-14f59c3e), [`cocycle`](../ChernClass.lean/36-cocycle.md#frag-3f90edcb) +20 more</sub>
+<sub>`frag:904cf6bb` · L956–1018 · uses [`compatibleRootsOfUnity`](../ChernClass.lean/07-compatibleRootsOfUnity.md#frag-92694bdf), [`exists_tilt_lift_compatibleRootsOfUnity`](21-exists_tilt_lift_compatibleRootsOfUnity.md#frag-218d762d), [`PadicTest`](../../../PadicComparison/Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`genericTestOver`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/17-genericTestOver-and-1-more.md#frag-825a29b7), [`unimodularRow`](../ChernClass.lean/24-projLinePow-and-3-more.md#frag-e88b8a30), [`exists_unit_smul_unimodularRow`](../ChernClass.lean/25-exists_unit_smul_unimodularRow.md#frag-14f59c3e), [`cocycle`](../ChernClass.lean/36-cocycle.md#frag-3f90edcb) +21 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -258,7 +259,7 @@ TODO(agent): one line saying what this block is.
   have h_gen : origin ⟨true⟩ ≫ κ = tateGen (genericTestOver A) := hom_ext fun _ _ ↦ rfl
   exact exists_isTodaCancellation_etaClass_of_squares χ f α κ h_torus h_disc h_kummer h_gen
 ```
-<sub>`frag:9b147cec` · L1020–1074 · uses [`kummerSeq`](../ChernClass.lean/03-kummerSeq.md#frag-e5164ebb), [`genericTestOver`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/17-genericTestOver-and-1-more.md#frag-825a29b7), [`cocycle`](../ChernClass.lean/36-cocycle.md#frag-3f90edcb), [`gluing`](../PerfectLine.lean/06-gluing.md#frag-bb541792), [`freeAb.hom_ext`](../../Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e), [`unimodularRow`](../ChernClass.lean/24-projLinePow-and-3-more.md#frag-e88b8a30), [`eq_and_eq_of_smul_unimodularRow_eq`](../ChernClass.lean/26-eq_and_eq_of_smul_unimodularRow_eq.md#frag-72788d36), [`oneSub`](../PerfectLine.lean/08-origin-and-2-more.md#frag-97a1b8fa) +11 more</sub>
+<sub>`frag:9b147cec` · L1020–1074 · uses [`kummerSeq`](../ChernClass.lean/03-kummerSeq.md#frag-e5164ebb), [`genericTestOver`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/17-genericTestOver-and-1-more.md#frag-825a29b7), [`cocycle`](../ChernClass.lean/36-cocycle.md#frag-3f90edcb), [`gluing`](../PerfectLine.lean/06-gluing.md#frag-bb541792), [`freeAb.hom_ext`](../../Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e), [`unimodularRow`](../ChernClass.lean/24-projLinePow-and-3-more.md#frag-e88b8a30), [`eq_and_eq_of_smul_unimodularRow_eq`](../ChernClass.lean/26-eq_and_eq_of_smul_unimodularRow_eq.md#frag-72788d36), [`oneSub`](../PerfectLine.lean/08-origin-and-2-more.md#frag-97a1b8fa) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

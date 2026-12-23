@@ -37,6 +37,7 @@ content_hash: 126f123efe13
 
 **Depends on:**
 - [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1)
+- [`Chart`](05-Chart.md#frag-d6ef49e9)
 - [`φ`](32-fragment-and-1-more.md#frag-ad1c3e46)
 - [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
@@ -56,7 +57,7 @@ content_hash: 126f123efe13
 /-- The Frobenius `c.φ` of S is the Frobenius of A_inf on values. -/
 lemma coe_phi_apply (r : c.S) : (c.φ r).val = frobEnd r.val := rfl
 ```
-<sub>`frag:938efd02` · L571–572 · uses [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`φ`](32-fragment-and-1-more.md#frag-ad1c3e46), [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f)</sub>
+<sub>`frag:938efd02` · L571–572 · uses [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](05-Chart.md#frag-d6ef49e9), [`φ`](32-fragment-and-1-more.md#frag-ad1c3e46), [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

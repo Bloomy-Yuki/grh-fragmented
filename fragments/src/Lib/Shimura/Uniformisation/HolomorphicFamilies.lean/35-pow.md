@@ -37,6 +37,8 @@ content_hash: 5e686a2527c7
 
 **Depends on:**
 - [`HasThetaCoords`](10-HasThetaCoords.md#frag-92d40582)
+- [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`pow`](../../../General/Geometry/ProjectiveSpace.lean/43-pow.md#frag-336ab386) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`IsLinearSystem.pi`](../../../General/Geometry/ProjectiveSpace.lean/45-IsLinearSystem.pi.md#frag-523509ea) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`landsIn_iInf`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-64588072) · `src/Lib/General/Geometry/LineBundles.lean`
@@ -46,6 +48,7 @@ content_hash: 5e686a2527c7
 - [`lift_commutator_iff_weil_pairing`](../../ArcExtension.lean/13-lift_commutator_iff_weil_pairing.md#frag-4ae61a55) · `src/Lib/Shimura/ArcExtension.lean`
 - [`exists_section_of_hasThetaCoords`](../../ArcExtension.lean/20-exists_section_of_hasThetaCoords.md#frag-9b02c241) · `src/Lib/Shimura/ArcExtension.lean`
 - [`exists_hom_of_hasThetaCoords`](../../ArcExtension.lean/21-exists_hom_of_hasThetaCoords.md#frag-d16ddadc) · `src/Lib/Shimura/ArcExtension.lean`
+- [`New.ThetaObject.TorusModel.exists_mem_thetaSpace_of_periodic`](../../IntegralModel/UniversalFamily.lean/04-New.ThetaObject.TorusModel.exists_mem_thetaSpace_of_periodic.md#frag-d60d47a5) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 <!-- /frag:links -->
 
 <a id="frag-0145a273"></a>
@@ -63,7 +66,7 @@ lemma pow (h : HasThetaCoords L e N B χ θ) (m : ℕ) :
     HasThetaCoords L e (N.pow m) (m • B) (χ ^ m) fun (z : V) (i : Fin m → ι) ↦
       ∏ a : Fin m, θ z (i a) := by
 ```
-<sub>`frag:0145a273` · L907–911 · uses [`HasThetaCoords`](10-HasThetaCoords.md#frag-92d40582), [`pow`](../../../General/Geometry/ProjectiveSpace.lean/43-pow.md#frag-336ab386)</sub>
+<sub>`frag:0145a273` · L907–911 · uses [`HasThetaCoords`](10-HasThetaCoords.md#frag-92d40582), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`pow`](../../../General/Geometry/ProjectiveSpace.lean/43-pow.md#frag-336ab386)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +99,7 @@ TODO(agent): one line saying what this block is.
     simp +contextual [landsIn_iInf, LineBundle.pow, prod_eq_zero_iff, h.hasFieldCoords ..,
       IsHomogeneousCoords, prod_mul_distrib]
 ```
-<sub>`frag:7cf1f2e2` · L913–925 · uses [`IsLinearSystem.pi`](../../../General/Geometry/ProjectiveSpace.lean/45-IsLinearSystem.pi.md#frag-523509ea), [`pow`](../../../General/Geometry/ProjectiveSpace.lean/43-pow.md#frag-336ab386), [`landsIn_iInf`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-64588072), [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0)</sub>
+<sub>`frag:7cf1f2e2` · L913–925 · uses [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsLinearSystem.pi`](../../../General/Geometry/ProjectiveSpace.lean/45-IsLinearSystem.pi.md#frag-523509ea), [`pow`](../../../General/Geometry/ProjectiveSpace.lean/43-pow.md#frag-336ab386), [`landsIn_iInf`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-64588072), [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

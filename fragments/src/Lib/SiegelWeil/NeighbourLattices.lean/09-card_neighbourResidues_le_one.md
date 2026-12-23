@@ -38,6 +38,7 @@ content_hash: 3ca7f97202ea
 
 **Depends on:**
 - [`FinPlace.IsSplit`](../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`neighbourResidues`](05-polarResidue-and-1-more.md#frag-95819e39)
 - [`mem_Ô`](../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`polarResidue_eq_zero_iff`](07-polarResidue_eq_zero_iff.md#frag-96157783)
@@ -68,7 +69,7 @@ lemma card_neighbourResidues_le_one (hw : w.IsSplit) : Nat.card (neighbourResidu
     exact (polarResidue_eq_zero_iff h_le).2 h_int
   exact Finite.card_le_one_iff_subsingleton.2 (Set.subsingleton_of_forall_eq 0 h_zero).coe_sort
 ```
-<sub>`frag:413457b6` · L199–210 · uses [`FinPlace.IsSplit`](../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`neighbourResidues`](05-polarResidue-and-1-more.md#frag-95819e39), [`mem_Ô`](../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4), [`polarResidue_eq_zero_iff`](07-polarResidue_eq_zero_iff.md#frag-96157783)</sub>
+<sub>`frag:413457b6` · L199–210 · uses [`FinPlace.IsSplit`](../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`neighbourResidues`](05-polarResidue-and-1-more.md#frag-95819e39), [`mem_Ô`](../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4), [`polarResidue_eq_zero_iff`](07-polarResidue_eq_zero_iff.md#frag-96157783)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

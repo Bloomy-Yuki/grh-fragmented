@@ -37,6 +37,8 @@ content_hash: c6dda5104ad3
 
 **Depends on:**
 - [`ThetaObject`, `groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`IsLieLine`](09-IsLieLine.md#frag-4058a348)
@@ -44,7 +46,9 @@ content_hash: c6dda5104ad3
 - [`isGroupBaseChange`](../../ThetaModuli/ThetaFamilyRigidity.lean/04-isGroupBaseChange.md#frag-5a5662c8) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`IsInfinitesimal`, `IsSqZeroExt`, `isSqZeroExt_fstHom`, `tangentCoords`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-b5de6580) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
 - [`eq_zero_iff_factors_zero_section`](../../AbelianScheme/Basic.lean/21-eq_zero_iff_factors_zero_section.md#frag-e1d5397e) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
+- [`existsUnique_tangentCoords_eq`](../../AbelianScheme/TangentCoordinates.lean/14-existsUnique_tangentCoords_eq.md#frag-058a69c8) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
 - [`tangentCoords_comp`](../../AbelianScheme/TangentCoordinates.lean/15-tangentCoords_comp.md#frag-21345e70) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
+- [`map_tangentCoords_eq_zero`](../../AbelianScheme/TangentCoordinates.lean/16-map_tangentCoords_eq_zero.md#frag-4835384b) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
 
 **Used by:**
 - [`exists_detecting_tangent_vectors`](12-exists_detecting_tangent_vectors.md#frag-5024fd2b)
@@ -73,7 +77,7 @@ lemma exists_isLieLine {R : Type} [CommRing R] [IsLocalRing R] [Algebra R k]
     {b : ℤ} (hb : ρ (D.β - b) = 0) :
     ∃ L : k →+ (specOver R k[ε] ⟶ x.groupScheme), IsLieLine x ρ b L := by
 ```
-<sub>`frag:ee3bd82d` · L367–377 · uses [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`IsLieLine`](09-IsLieLine.md#frag-4058a348)</sub>
+<sub>`frag:ee3bd82d` · L367–377 · uses [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`IsLieLine`](09-IsLieLine.md#frag-4058a348)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -142,7 +146,7 @@ TODO(agent): one line saying what this block is.
       -map_sub, hb_zero, vecMulVec, dotProduct, mulVec, algebraMap_eq_inl', ← Algebra.smul_def,
       TrivSqZeroExt.ext_iff, fst_sum, snd_sum]
 ```
-<sub>`frag:f34159b7` · L379–427 · uses [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744), [`map`](../../../General/Geometry/PointsOfProperSchemes.lean/02-map.md#frag-57e53949), [`isGroupBaseChange`](../../ThetaModuli/ThetaFamilyRigidity.lean/04-isGroupBaseChange.md#frag-5a5662c8), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`IsInfinitesimal`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-b5de6580), [`eq_zero_iff_factors_zero_section`](../../AbelianScheme/Basic.lean/21-eq_zero_iff_factors_zero_section.md#frag-e1d5397e), [`IsSqZeroExt`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-f31fe955), [`isSqZeroExt_fstHom`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-b80f032e) +3 more</sub>
+<sub>`frag:f34159b7` · L379–427 · uses [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744), [`map`](../../../General/Geometry/PointsOfProperSchemes.lean/02-map.md#frag-57e53949), [`isGroupBaseChange`](../../ThetaModuli/ThetaFamilyRigidity.lean/04-isGroupBaseChange.md#frag-5a5662c8), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`IsInfinitesimal`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-b5de6580), [`eq_zero_iff_factors_zero_section`](../../AbelianScheme/Basic.lean/21-eq_zero_iff_factors_zero_section.md#frag-e1d5397e) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

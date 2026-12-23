@@ -38,7 +38,7 @@ content_hash: d3659703eb72
 
 **Depends on:**
 - [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`locConstCoeff`, `testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`locConstCoeff`, `PointFunctor`, `testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`isCohomEquiv_iff_range`](../DenseSubfunctors.lean/04-isCohomEquiv_iff_range.md#frag-931f616f) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
@@ -69,7 +69,7 @@ lemma TestCohomology.isCohomEquiv_sup_of_isCohomDense
     aesop (add simp [homOfLe, toFunctor])
   exact (isCohomEquiv_iff_range h_range).2 h_dense.isCohomEquiv
 ```
-<sub>`frag:b2589103` · L92–101 · uses [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`isCohomEquiv_iff_range`](../DenseSubfunctors.lean/04-isCohomEquiv_iff_range.md#frag-931f616f), [`isCohomEquiv`](../DenseSubfunctors.lean/05-isCohomEquiv.md#frag-5c54ce0d)</sub>
+<sub>`frag:b2589103` · L92–101 · uses [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`isCohomEquiv_iff_range`](../DenseSubfunctors.lean/04-isCohomEquiv_iff_range.md#frag-931f616f), [`isCohomEquiv`](../DenseSubfunctors.lean/05-isCohomEquiv.md#frag-5c54ce0d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

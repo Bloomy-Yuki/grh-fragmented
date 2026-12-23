@@ -39,6 +39,8 @@ content_hash: 7e6090ee95a5
 **Depends on:**
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`sahGroup`](22-sahGroup.md#frag-60a48b98)
+- [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c)
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`sahGroup_le`](23-commutator_-_mem-and-2-more.md#frag-c84814ae)
 - [`ρ_γ`, `ρ_conjGal_γ_inv`](21-_-and-2-more.md#frag-1228ad33)
 
@@ -62,7 +64,7 @@ TODO(agent): one line saying what this block is.
 `γ_*^c`, acts trivially through `T.ρ`, because `γ_*` and `γ_*^c` act by scalars. -/
 lemma ρ_eq_one_of_mem_sahGroup {h : Gal(Ω/E)} (hh : h ∈ T.sahGroup) : T.ρ h = 1 := by
 ```
-<sub>`frag:a80305f5` · L551–553 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`sahGroup`](22-sahGroup.md#frag-60a48b98)</sub>
+<sub>`frag:a80305f5` · L551–553 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`sahGroup`](22-sahGroup.md#frag-60a48b98), [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +91,7 @@ TODO(agent): one line saying what this block is.
   · exact h_comm T.ρ_γ g
   · simpa using (h_comm T.ρ_conjGal_γ_inv g).inv_right
 ```
-<sub>`frag:5073f6dc` · L555–561 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`sahGroup_le`](23-commutator_-_mem-and-2-more.md#frag-c84814ae), [`ρ_γ`](21-_-and-2-more.md#frag-1228ad33), [`ρ_conjGal_γ_inv`](21-_-and-2-more.md#frag-63398213)</sub>
+<sub>`frag:5073f6dc` · L555–561 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`sahGroup_le`](23-commutator_-_mem-and-2-more.md#frag-c84814ae), [`ρ_γ`](21-_-and-2-more.md#frag-1228ad33), [`ρ_conjGal_γ_inv`](21-_-and-2-more.md#frag-63398213)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,8 +37,10 @@ content_hash: 715ba527dfd8
 
 **Depends on:**
 - [`IsAutomorphic`](../../../Adelic/AutomorphicForms/Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.lift`](08-Space.lift.md#frag-2088a68b)
+- [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`theta_rat_mul`](12-theta_rat_mul.md#frag-52bf4755)
 - [`integral_comp_mul_right`](../../../Adelic/AutomorphicForms/RealConvolution.lean/20-integral_comp_mul_right.md#frag-f193cfe9) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
@@ -48,6 +50,8 @@ content_hash: 715ba527dfd8
 **Used by:**
 - [`lift_omega_left`](17-lift_omega_left.md#frag-ba997fef)
 - [`formRep_formLift`](../../Lift.lean/32-coe_formLift-and-3-more.md#frag-25166935) · `src/Lib/Weil/Lift.lean`
+- [`lift_swap_heckePolyOp`](../../Unramified/HeckeTransfer.lean/23-lift_swap_heckePolyOp.md#frag-e3d2c6dc) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`descentPairing_translate`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/66-descentPairing_translate.md#frag-ec352c43) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 <!-- /frag:links -->
 
 <a id="frag-f36dc7d4"></a>
@@ -64,7 +68,7 @@ lift of y with datum φ, at hl, equals the lift of g ↦ y(gk) with datum ω(k, 
 lemma lift_equivariant (hy : S.IsAutomorphic y) (φ : X) (k : G E s) (l h : G E t) :
     lift K φ y (h * l) = lift K (K.ω (k, l) φ) (fun g : G E s ↦ y (g * k)) h := by
 ```
-<sub>`frag:f36dc7d4` · L408–411 · uses [`IsAutomorphic`](../../../Adelic/AutomorphicForms/Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.lift`](08-Space.lift.md#frag-2088a68b)</sub>
+<sub>`frag:f36dc7d4` · L408–411 · uses [`IsAutomorphic`](../../../Adelic/AutomorphicForms/Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.lift`](08-Space.lift.md#frag-2088a68b), [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +96,7 @@ TODO(agent): one line saying what this block is.
       h_shift.symm
     _ = lift K (K.ω (k, l) φ) (fun g : G E s ↦ y (g * k)) h := by simp [lift, rep_apply_apply]
 ```
-<sub>`frag:7bc71b7f` · L413–420 · uses [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`theta_rat_mul`](12-theta_rat_mul.md#frag-52bf4755), [`integral_comp_mul_right`](../../../Adelic/AutomorphicForms/RealConvolution.lean/20-integral_comp_mul_right.md#frag-f193cfe9), [`Space.lift`](08-Space.lift.md#frag-2088a68b), [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8)</sub>
+<sub>`frag:7bc71b7f` · L413–420 · uses [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`theta_rat_mul`](12-theta_rat_mul.md#frag-52bf4755), [`integral_comp_mul_right`](../../../Adelic/AutomorphicForms/RealConvolution.lean/20-integral_comp_mul_right.md#frag-f193cfe9), [`Space.lift`](08-Space.lift.md#frag-2088a68b), [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -43,6 +43,7 @@ content_hash: b0ef1b55904d
 - [`dsCoeff`, `flenstedJensen`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`flenstedJensen_eq_of_accretive`](17-flenstedJensen_eq_of_accretive.md#frag-74a6771f)
 - [`blockDiagPart_mem`](../../Holomorphic/MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-0059616a) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
+- [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 
 **Used by:**
 - [`sign_mul_orbital_eq_integral_weightMinors_div`](../../Character/OpenOrbitIntegral.lean/10-sign_mul_orbital_eq_integral_weightMinors_div.md#frag-48065dd3) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
@@ -71,7 +72,7 @@ theorem dsCoeff_eq_flenstedJensen {l : HCParam ε} {m : ℕ} (hl : l.HasGap m) {
     l.dsCoeff g = l.flenstedJensen a (a⁻¹ * g) :=
   flenstedJensen_eq_of_accretive hl ha ha_acc (blockDiagPart_mem _) (by simp)
 ```
-<sub>`frag:adce149a` · L445–452 · uses [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`flenstedJensen`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-f313e81e), [`flenstedJensen_eq_of_accretive`](17-flenstedJensen_eq_of_accretive.md#frag-74a6771f), [`blockDiagPart_mem`](../../Holomorphic/MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-0059616a)</sub>
+<sub>`frag:adce149a` · L445–452 · uses [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`flenstedJensen`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-f313e81e), [`flenstedJensen_eq_of_accretive`](17-flenstedJensen_eq_of_accretive.md#frag-74a6771f), [`blockDiagPart_mem`](../../Holomorphic/MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-0059616a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

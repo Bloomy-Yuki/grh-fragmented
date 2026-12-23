@@ -35,7 +35,8 @@ content_hash: 4ab125ef3178
 <!-- frag:links -->
 **Source:** [`src/New/Spanning/RemainingTerms/ColumnLattice.lean` L41–47](../../../../../../src/New/Spanning/RemainingTerms/ColumnLattice.lean#L41-L47) · **File overview:** [ColumnLattice.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`conjColumnsAtInfinity_apply`, `conjColumnsAtInfinity_injective`](03-conjColumnsAtInfinity_apply-and-1-more.md#frag-bb7d1ac2)
@@ -66,7 +67,7 @@ def conjColumnsAtInfinity : Matrix 𝔰.κ ι E →+ (InfinitePlace E → ι →
   map_zero' := by simp [funext_iff]
   map_add' q q' := by simp [funext_iff]
 ```
-<sub>`frag:e4a2e7f0` · L41–47</sub>
+<sub>`frag:e4a2e7f0` · L41–47 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

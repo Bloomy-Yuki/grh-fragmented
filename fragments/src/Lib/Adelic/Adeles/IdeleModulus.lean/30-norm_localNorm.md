@@ -37,6 +37,7 @@ content_hash: b809d76ec71a
 
 **Depends on:**
 - [`LocField`](../Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localNorm`](25-localNorm.md#frag-c6bd3081)
 - [`finIdeleAbs_locIdele`](12-finIdeleAbs_apply-and-3-more.md#frag-40008cb9)
 - [`adeleNorm_locIdele`](27-adeleNorm_locIdele.md#frag-64a7b8ed)
@@ -65,7 +66,7 @@ lemma norm_localNorm (y : (LocField w)ˣ) : ‖(localNorm K w y).val‖ = ‖y.v
   -- below
   simp [← finIdeleAbs_locIdele, ← adeleNorm_locIdele, finIdeleAbs_adeleNorm]
 ```
-<sub>`frag:a68f5a2b` · L638–644 · uses [`LocField`](../Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`localNorm`](25-localNorm.md#frag-c6bd3081), [`finIdeleAbs_locIdele`](12-finIdeleAbs_apply-and-3-more.md#frag-40008cb9), [`adeleNorm_locIdele`](27-adeleNorm_locIdele.md#frag-64a7b8ed), [`finIdeleAbs_adeleNorm`](29-finIdeleAbs_adeleNorm.md#frag-639d229b)</sub>
+<sub>`frag:a68f5a2b` · L638–644 · uses [`LocField`](../Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localNorm`](25-localNorm.md#frag-c6bd3081), [`finIdeleAbs_locIdele`](12-finIdeleAbs_apply-and-3-more.md#frag-40008cb9), [`adeleNorm_locIdele`](27-adeleNorm_locIdele.md#frag-64a7b8ed), [`finIdeleAbs_adeleNorm`](29-finIdeleAbs_adeleNorm.md#frag-639d229b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

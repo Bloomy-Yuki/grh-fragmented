@@ -40,8 +40,11 @@ content_hash: c0144b7fc691
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`homSlice`](09-homSlice.md#frag-ca6d01d2)
+- [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`WeilData.upsilonU1`](../Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`levi`](../../MixedModel/IsotropicSplitting.lean/33-levi.md#frag-58054cbb) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`AutChar.spaceChar`](../Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -50,13 +53,17 @@ content_hash: c0144b7fc691
 - [`rho_pairWeil`](03-rho_pairWeil.md#frag-e0b6be8b)
 
 **Used by:**
+- [`mixedValue_splitWeil_levi`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/19-mixedValue_splitWeil_levi.md#frag-5a5cb7fc) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub`](../../../SiegelWeil/Formula/WeilRange.lean/10-New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub.md#frag-4f7ad37b) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`lineTerm_pairWeil_radicalElement`](../../../SiegelWeil/Tower/ConstantTerm.lean/36-lineTerm_pairWeil_radicalElement.md#frag-82bab0a6) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`exists_planeConstantTerm_eq_integral`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/29-exists_planeConstantTerm_eq_integral.md#frag-31593ac5) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`thetaTerm_ratEmbed_mul`](../ThetaIntegrals.lean/03-thetaTerm_ratEmbed_mul.md#frag-64e31e41) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
 - [`realSlice_realPairWeil`](../../MixedModel/TargetZeroTerm.lean/10-realSlice_realPairWeil.md#frag-566f9568) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
+- [`DescentsVanish.integral_frameChar_eq_zero`](../../Periods/DescentVanishing.lean/34-DescentsVanish.integral_frameChar_eq_zero.md#frag-39981acf) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`thetaTerm_localDatum_of_eq_stdDatum`](../../../../New/Determinant/Exchange/LargeTriple.lean/07-thetaTerm_localDatum_of_eq_stdDatum.md#frag-bb05e8d4) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`New.Exchange.homSlice_pairWeil_stabilizer_mul`](../../../../New/Determinant/Exchange/NegativeIndices.lean/14-New.Exchange.homSlice_pairWeil_stabilizer_mul.md#frag-5d6c74ee) · `src/New/Determinant/Exchange/NegativeIndices.lean`
 - [`integral_thetaSmall_lineRadical_eq_mul_thetaSmall`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/14-integral_thetaSmall_lineRadical_eq_mul_thetaSmall.md#frag-2a86b3cb) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`DescentsVanish.integral_homSlice_eq_zero`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/05-DescentsVanish.integral_homSlice_eq_zero.md#frag-20f6af71) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 <!-- /frag:links -->
 
 <a id="frag-3b6908a8"></a>
@@ -105,7 +112,7 @@ lemma homSlice_levi (m : GL p (𝔸 E)) (g₀ : G E s₀) (h : G E s') (x : Matr
   simp [D.homSource_zeroTerm_pairWeil T a b _ g₀ m, homSlice, levi, Matrix.mul_assoc,
     rho_pairWeil, Matrix.mul_add, Matrix.add_mul]
 ```
-<sub>`frag:09f7b7b4` · L405–416 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`homSlice`](09-homSlice.md#frag-ca6d01d2), [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`WeilData.upsilonU1`](../Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`levi`](../../MixedModel/IsotropicSplitting.lean/33-levi.md#frag-58054cbb) +4 more</sub>
+<sub>`frag:09f7b7b4` · L405–416 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`homSlice`](09-homSlice.md#frag-ca6d01d2), [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

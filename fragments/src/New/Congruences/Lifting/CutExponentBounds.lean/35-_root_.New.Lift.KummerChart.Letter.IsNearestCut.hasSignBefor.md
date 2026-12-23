@@ -38,6 +38,8 @@ content_hash: 2ca7c7402be7
 
 **Depends on:**
 - [`Letter`, `letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Letter.IsNearestCut`](02-Letter.IsNearestCut.md#frag-06a83655)
 - [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`Letter.HasSignBefore`](03-Letter.HasSignBefore.md#frag-4090b213)
@@ -81,7 +83,7 @@ lemma _root_.New.Lift.KummerChart.Letter.IsNearestCut.hasSignBefore_or_isLongGap
     i.HasSignBefore ε β η V l (ε (i.stepBack 0)) ∨
       i.IsLongGap ε s β η V 1 (b / p + 12 * K) (G + W) l 0 := by
 ```
-<sub>`frag:8b2571f5` · L998–1017 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`Letter.IsNearestCut`](02-Letter.IsNearestCut.md#frag-06a83655), [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895), [`letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-880bf157), [`Letter.HasSignBefore`](03-Letter.HasSignBefore.md#frag-4090b213), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705), [`Letter.IsLongGap`](04-Letter.IsLongGap.md#frag-fbf92358)</sub>
+<sub>`frag:8b2571f5` · L998–1017 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Letter.IsNearestCut`](02-Letter.IsNearestCut.md#frag-06a83655), [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895), [`letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-880bf157), [`Letter.HasSignBefore`](03-Letter.HasSignBefore.md#frag-4090b213), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

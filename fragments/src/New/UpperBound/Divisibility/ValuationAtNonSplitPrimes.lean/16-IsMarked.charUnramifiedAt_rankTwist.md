@@ -37,6 +37,9 @@ content_hash: b86be6450588
 **Source:** [`src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean` L409–422](../../../../../../src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean#L409-L422) · **File overview:** [ValuationAtNonSplitPrimes.lean](README.md)
 
 **Depends on:**
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`IsMarked`](../MarkedPrimes.lean/03-IsMarked.md#frag-2ab13cba) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
@@ -72,7 +75,7 @@ lemma IsMarked.charUnramifiedAt_rankTwist (hQ : p.Coprime ϑ.normQ)
     {Λ : Finset (FinPlace D.E)} (hΛ : D.IsMarked Λ) {l : FinPlace D.E} (hl : l ∈ Λ) (j k : ℕ) :
     CharUnramifiedAt (rankTwist (D.chainChar ϑ j) (D.X k)).baseChange.finPart l := by
 ```
-<sub>`frag:a9ed89bf` · L409–414 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsMarked`](../MarkedPrimes.lean/03-IsMarked.md#frag-2ab13cba), [`CharUnramifiedAt`](../../../../Lib/ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`rankTwist`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`chainChar`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-0ce4a4e6), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4)</sub>
+<sub>`frag:a9ed89bf` · L409–414 · uses [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsMarked`](../MarkedPrimes.lean/03-IsMarked.md#frag-2ab13cba), [`CharUnramifiedAt`](../../../../Lib/ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`rankTwist`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +102,7 @@ TODO(agent): one line saying what this block is.
   apply D.hasWeight_liftChar.hasWeight_rankTwist.charUnramifiedAt <;>
     simp_all [liftTamePart, IsChosen, TameChar.pow, ϑ.toTameChar.tamePart_eq_one]
 ```
-<sub>`frag:18e48ebf` · L416–422 · uses [`IsMarked.isSplit`](../MarkedPrimes.lean/23-IsMarked.natCast_mem_asIdeal-and-2-more.md#frag-84bfd4cb), [`IsMarked.notMem_asIdeal`](15-IsMarked.notMem_asIdeal.md#frag-0d46da8e), [`normQ_mem_and_notMem_of_mem_Q`](../../Objects/Rows.lean/04-normQ_mem_and_notMem_of_mem_Q.md#frag-998c1cb7), [`hasWeight_liftChar`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-5465bcc9), [`liftTamePart`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-01ee6540), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`TameChar.pow`](../../../Reduction/Data/LevelAndTwists.lean/22-TameChar.pow.md#frag-a92f2139)</sub>
+<sub>`frag:18e48ebf` · L416–422 · uses [`IsMarked.isSplit`](../MarkedPrimes.lean/23-IsMarked.natCast_mem_asIdeal-and-2-more.md#frag-84bfd4cb), [`IsMarked.notMem_asIdeal`](15-IsMarked.notMem_asIdeal.md#frag-0d46da8e), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`normQ_mem_and_notMem_of_mem_Q`](../../Objects/Rows.lean/04-normQ_mem_and_notMem_of_mem_Q.md#frag-998c1cb7), [`hasWeight_liftChar`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-5465bcc9), [`liftTamePart`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-01ee6540) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

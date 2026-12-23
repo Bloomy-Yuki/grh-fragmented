@@ -37,6 +37,8 @@ content_hash: 44a9605ebe6b
 
 **Depends on:**
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`weightY`](25-weightY.md#frag-f3030c70)
 - [`lastEntry`, `columnsY`, `keptColumns`](04-lastEntry-and-3-more.md#frag-76bc1d4d)
@@ -72,7 +74,7 @@ lemma weightY_eq (τ : D.Φ) {p : ℕ} (hp : p < D.n D.m - 1) :
   rw [weightY_eq_weightX_add, D.weightX_eq D.m τ (Nat.add_lt_of_lt_sub hp), h_telescope,
     Nat.cast_add, add_assoc]
 ```
-<sub>`frag:169180fa` · L595–605 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`weightY`](25-weightY.md#frag-f3030c70), [`lastEntry`](04-lastEntry-and-3-more.md#frag-76bc1d4d), [`columnsY`](04-lastEntry-and-3-more.md#frag-e263315d), [`columnCount`](02-columnCount.md#frag-1fc6d610), [`keptColumns`](04-lastEntry-and-3-more.md#frag-1eb78309), [`keptColumns_n_sub_one`](28-keptColumns_n_sub_one.md#frag-0443bc21) +4 more</sub>
+<sub>`frag:169180fa` · L595–605 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`weightY`](25-weightY.md#frag-f3030c70), [`lastEntry`](04-lastEntry-and-3-more.md#frag-76bc1d4d), [`columnsY`](04-lastEntry-and-3-more.md#frag-e263315d), [`columnCount`](02-columnCount.md#frag-1fc6d610) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

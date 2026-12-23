@@ -36,7 +36,11 @@ content_hash: 879d92139e93
 <!-- frag:links -->
 **Source:** [`src/Lib/Shimura/ThetaNormality/RiemannRelation.lean` L346–366](../../../../../../src/Lib/Shimura/ThetaNormality/RiemannRelation.lean#L346-L366) · **File overview:** [RiemannRelation.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`ThetaTorus`](../../ThetaModuli/PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
 - [`exists_forall_valuation_thetaCoord_zero_le`](11-exists_forall_valuation_thetaCoord_zero_le.md#frag-85084357)
@@ -59,7 +63,7 @@ private lemma valuation_thetaCoord_le_of_le_inf {s u o : D.dualTorsion}
     (h_best : v (x.thetaCoord o 0) ≤ v (x.thetaCoord (s - u) 0) ⊓ v (x.thetaCoord (-u) 0)) :
     ∀ i ∈ [u, -u, s - u], ∀ t : D.dualTorsion, v (x.thetaCoord t 0) ≤ v (x.thetaCoord i 0) := by
 ```
-<sub>`frag:78e9b028` · L346–352</sub>
+<sub>`frag:78e9b028` · L346–352 · uses [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`ThetaTorus`](../../ThetaModuli/PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +96,7 @@ TODO(agent): one line saying what this block is.
     _ ≤ v η * v (x.thetaCoord (-u) 0) := by grw [ho (-t), h_best.trans inf_le_right]
     _ = v (x.thetaCoord u 0) := by rw [h_symm u, map_mul]
 ```
-<sub>`frag:63d3285e` · L354–366</sub>
+<sub>`frag:63d3285e` · L354–366 · uses [`ThetaTorus`](../../ThetaModuli/PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

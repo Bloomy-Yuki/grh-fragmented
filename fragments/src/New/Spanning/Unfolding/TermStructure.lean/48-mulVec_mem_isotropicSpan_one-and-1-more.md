@@ -39,8 +39,10 @@ content_hash: 59d0cc57381c
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
-- [`isotropicSpan`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ec4cff1e) · `src/New/Spanning/Unfolding/Link.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`isotropicSpan`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ec4cff1e) · `src/New/Spanning/Unfolding/Link.lean`
 - [`mem_isotropicSpan_one`](../Link.lean/26-mem_isotropicSpan_one.md#frag-3b0b8878) · `src/New/Spanning/Unfolding/Link.lean`
 - [`apply_inr_of_mem_besselU`](../../../../Lib/Adelic/Witt/WittTheorem.lean/27-apply_inr_of_mem_besselU.md#frag-304a9080) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
@@ -66,7 +68,7 @@ lemma mulVec_mem_isotropicSpan_one {u : S.G E} (hu : u ∈ besselU) (hy : y ∈ 
   refine fun i ↦ Finset.sum_eq_zero ?_
   rintro (a | b) - <;> simp [apply_inr_of_mem_besselU hu, hy]
 ```
-<sub>`frag:13d1b396` · L819–826 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`isotropicSpan`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ec4cff1e), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`mem_isotropicSpan_one`](../Link.lean/26-mem_isotropicSpan_one.md#frag-3b0b8878), [`apply_inr_of_mem_besselU`](../../../../Lib/Adelic/Witt/WittTheorem.lean/27-apply_inr_of_mem_besselU.md#frag-304a9080)</sub>
+<sub>`frag:13d1b396` · L819–826 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`isotropicSpan`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ec4cff1e), [`mem_isotropicSpan_one`](../Link.lean/26-mem_isotropicSpan_one.md#frag-3b0b8878), [`apply_inr_of_mem_besselU`](../../../../Lib/Adelic/Witt/WittTheorem.lean/27-apply_inr_of_mem_besselU.md#frag-304a9080)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +94,7 @@ lemma mulVec_mem_isotropicSpan_one_iff {u : S.G E} (hu : u ∈ besselU) :
   ⟨fun h ↦ by simpa using mulVec_mem_isotropicSpan_one (inv_mem hu) h,
     mulVec_mem_isotropicSpan_one hu⟩
 ```
-<sub>`frag:fa523853` · L829–834 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`isotropicSpan`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ec4cff1e), [`mulVec_mem_isotropicSpan_one`](#frag-13d1b396)</sub>
+<sub>`frag:fa523853` · L829–834 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`isotropicSpan`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ec4cff1e), [`mulVec_mem_isotropicSpan_one`](#frag-13d1b396)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

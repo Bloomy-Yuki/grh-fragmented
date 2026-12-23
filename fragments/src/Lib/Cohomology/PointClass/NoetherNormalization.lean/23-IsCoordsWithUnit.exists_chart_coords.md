@@ -42,11 +42,14 @@ content_hash: c9c90bcf6d2e
 - [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`PointsIn.map`, `PointsIn`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-7068a910) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCoordsWithUnit`](22-IsCoordsWithUnit.md#frag-3d3c7db6)
+- [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`LandsIn`, `specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`LineBundle.exists_landsIn`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-9f45fb45) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsOpenSubfunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-58e5d8aa) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`isOpenSubfunctor_of_landsIn`](../../../General/Geometry/PointsOfProperSchemes.lean/10-isOpenSubfunctor_of_landsIn.md#frag-78c0f869) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
+- [`IsOpenSubfunctor.exists_mem_locus_and_point_mem`](../../../General/Geometry/EtaleCharts.lean/38-IsOpenSubfunctor.exists_mem_locus_and_point_mem.md#frag-0708660b) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`isUnit_transition`](../../../General/Geometry/LineBundles.lean/28-transition_mul_transition-and-3-more.md#frag-b3793af1) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
@@ -70,7 +73,7 @@ lemma IsCoordsWithUnit.exists_chart_coords (hK : IsField A) {d : ℕ}
     ∃ (c : EtaleChart d (algPointsOf k R Y)) (κ : c.coordRing ⟶ A) (w : ι → c.coordRing),
       PointsIn.map κ c.point = x ∧ IsCoordsWithUnit L c.point w := by
 ```
-<sub>`frag:051ad335` · L608–613 · uses [`IsChartCovered`](../../../General/Geometry/EtaleCharts.lean/21-IsChartCovered.md#frag-2cd4a9e0), [`algPointsOf`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-2661f6b5), [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`PointsIn.map`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-7068a910), [`IsCoordsWithUnit`](22-IsCoordsWithUnit.md#frag-3d3c7db6)</sub>
+<sub>`frag:051ad335` · L608–613 · uses [`IsChartCovered`](../../../General/Geometry/EtaleCharts.lean/21-IsChartCovered.md#frag-2cd4a9e0), [`algPointsOf`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-2661f6b5), [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`PointsIn.map`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-7068a910), [`PointsIn`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsCoordsWithUnit`](22-IsCoordsWithUnit.md#frag-3d3c7db6), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +111,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨c, _, fun j ↦ L.transition i j _ c.point.down.left, hκ, h_coords, i,
     L.isUnit_transition hc hc⟩
 ```
-<sub>`frag:5a2f17be` · L615–632 · uses [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`LineBundle.exists_landsIn`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-9f45fb45), [`algPointsOf`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-2661f6b5), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`PointsIn`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c), [`PointsIn.map`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-7068a910), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`IsOpenSubfunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-58e5d8aa) +3 more</sub>
+<sub>`frag:5a2f17be` · L615–632 · uses [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`PointsIn`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`LineBundle.exists_landsIn`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-9f45fb45), [`algPointsOf`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-2661f6b5), [`PointsIn.map`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-7068a910), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

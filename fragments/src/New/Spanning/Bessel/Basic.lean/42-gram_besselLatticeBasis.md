@@ -37,6 +37,7 @@ content_hash: 2102cdc5fe79
 
 **Depends on:**
 - [`besselLatticeBasis`](40-besselLatticeBasis.md#frag-d8ed00e5)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.middleGram`, `Shape.Form.splitGram`, `Floors.hyperbolicGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`latticeMiddleGram`](36-latticeMiddleGram-and-1-more.md#frag-c3863436)
 - [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -67,7 +68,7 @@ lemma gram_besselLatticeBasis (p : Rˣ) (N : R) (hN : p * star ↑p = N) :
     (besselLatticeBasis 𝔰 p).valᴴ * (𝔰.middleGram N).splitGram * besselLatticeBasis 𝔰 p =
       (latticeMiddleGram 𝔰 N).splitGram := by
 ```
-<sub>`frag:39292cb7` · L736–744 · uses [`besselLatticeBasis`](40-besselLatticeBasis.md#frag-d8ed00e5), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`latticeMiddleGram`](36-latticeMiddleGram-and-1-more.md#frag-c3863436)</sub>
+<sub>`frag:39292cb7` · L736–744 · uses [`besselLatticeBasis`](40-besselLatticeBasis.md#frag-d8ed00e5), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`latticeMiddleGram`](36-latticeMiddleGram-and-1-more.md#frag-c3863436)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
   simp [h_basis, Shape.Form.splitGram, Floors.hyperbolicGram, fromBlocks_conjTranspose,
     fromBlocks_multiply, fromBlocks_mul_fromRows, fromCols_mul_fromBlocks, ← h_mid]
 ```
-<sub>`frag:343e93e1` · L746–762 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Filling.scaleAt`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-21ce42c5), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`latticeMiddleGram`](36-latticeMiddleGram-and-1-more.md#frag-c3863436), [`besselLatticeBasis`](40-besselLatticeBasis.md#frag-d8ed00e5), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Floors.hyperbolicGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-ba0b4a82)</sub>
+<sub>`frag:343e93e1` · L746–762 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Filling.scaleAt`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-21ce42c5), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`latticeMiddleGram`](36-latticeMiddleGram-and-1-more.md#frag-c3863436), [`besselLatticeBasis`](40-besselLatticeBasis.md#frag-d8ed00e5), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Floors.hyperbolicGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-ba0b4a82)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

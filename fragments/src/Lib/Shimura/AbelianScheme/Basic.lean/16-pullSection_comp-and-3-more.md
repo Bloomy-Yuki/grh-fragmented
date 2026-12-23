@@ -41,18 +41,20 @@ content_hash: c7868d8246a3
 
 **Depends on:**
 - [`pullSection`](15-pullSection.md#frag-ac8cd0dd)
+- [`IsGroupBaseChange`](05-IsGroupBaseChange.md#frag-84896f30)
 - [`pointEquiv`](14-pointEquiv.md#frag-105a78d4)
 - [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`atPoint`](11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-acd2b02e)
 - [`pull`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`LineBundle.picClass`](../../../General/Geometry/LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b) · `src/Lib/General/Geometry/LineBundles.lean`
-- [`IsGroupBaseChange`](05-IsGroupBaseChange.md#frag-84896f30)
 - [`CategoryTheory.Over.left_comp_left_eq_of_map_comp_eq`](13-CategoryTheory.Over.left_comp_left_eq_of_map_comp_eq.md#frag-15c8a7cb)
 
 **Used by:**
 - [`IsTwistedReduction`](../../CongruenceRelation/HeckeNeighbours.lean/23-IsTwistedReduction.md#frag-c06fcb71) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`Uniformisation.hasSignature_iff`](../../Uniformisation/HolomorphicFamilies.lean/29-Uniformisation.hasSignature_iff.md#frag-84412e20) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`Variety.exists_uniformisation_pullback_of_isSeparatingFamily`](../../ThetaModuli/FamilyFromPoints.lean/26-Variety.exists_uniformisation_pullback_of_isSeparatingFamily.md#frag-735d8e05) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`Variety.exists_isThetaStructure`](../../ThetaModuli/FamilyFromPoints.lean/22-Variety.exists_isThetaStructure.md#frag-02aee4d4) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`instance [i : IsAbelianScheme B] : IsAbelianScheme (pullbac…`](../Pairings.lean/09-instance-i-IsAbelianScheme-B-IsAbelianScheme-pullbac.md#frag-3eae524d) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
 <!-- /frag:links -->
 
 <a id="frag-40a25cb5"></a>
@@ -68,7 +70,7 @@ TODO(agent): one line saying what this block is.
 lemma pullSection_comp (z : 𝟙_ (Over S) ⟶ A) : (h.pullSection z).left ≫ p.left = b ≫ z.left := by
   simp [pullSection, pointEquiv]
 ```
-<sub>`frag:40a25cb5` · L291–293 · uses [`pullSection`](15-pullSection.md#frag-ac8cd0dd), [`pointEquiv`](14-pointEquiv.md#frag-105a78d4)</sub>
+<sub>`frag:40a25cb5` · L291–293 · uses [`pullSection`](15-pullSection.md#frag-ac8cd0dd), [`IsGroupBaseChange`](05-IsGroupBaseChange.md#frag-84896f30), [`pointEquiv`](14-pointEquiv.md#frag-105a78d4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +97,7 @@ lemma atPoint_picClass_pull {T : Over S'} {ι : Type} {N : LineBundle A.left ι}
   -- by definition, both sides are the pull-back of the class of `N` along `x.left ≫ p.left`
   rfl
 ```
-<sub>`frag:038c76bc` · L296–302 · uses [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`atPoint`](11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-acd2b02e), [`pull`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`LineBundle.picClass`](../../../General/Geometry/LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b), [`pointEquiv`](14-pointEquiv.md#frag-105a78d4)</sub>
+<sub>`frag:038c76bc` · L296–302 · uses [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`atPoint`](11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-acd2b02e), [`pull`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`LineBundle.picClass`](../../../General/Geometry/LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b), [`pointEquiv`](14-pointEquiv.md#frag-105a78d4), [`IsGroupBaseChange`](05-IsGroupBaseChange.md#frag-84896f30)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

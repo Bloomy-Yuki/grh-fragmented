@@ -38,6 +38,7 @@ content_hash: 1bb8130f1b5a
 
 **Depends on:**
 - [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`lCoord`, `iCoord`, `kCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`kAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`sum_frame_mul_coord_eq_one`](../IsotropicSplitting.lean/29-sum_frame_mul_coord_eq_one.md#frag-4b92c539) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
@@ -65,7 +66,7 @@ lemma kAdelic_mul_kCoord_mul_kAdelic (D : V.Splitting V₀ p) (D' : V.Splitting 
   simpa [Matrix.add_mul, ← h_iCoord, h_lCoord, Matrix.mul_assoc] using
     congrArg (· * D'.kAdelic) D.sum_frame_mul_coord_eq_one
 ```
-<sub>`frag:8b8d1bd7` · L260–268 · uses [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`lCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0), [`kAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`iCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-4e96bff2), [`kCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-e257ff78), [`sum_frame_mul_coord_eq_one`](../IsotropicSplitting.lean/29-sum_frame_mul_coord_eq_one.md#frag-4b92c539)</sub>
+<sub>`frag:8b8d1bd7` · L260–268 · uses [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`lCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0), [`kAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`iCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-4e96bff2), [`kCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-e257ff78), [`sum_frame_mul_coord_eq_one`](../IsotropicSplitting.lean/29-sum_frame_mul_coord_eq_one.md#frag-4b92c539)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

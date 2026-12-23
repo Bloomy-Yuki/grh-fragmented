@@ -38,6 +38,7 @@ content_hash: 96a0c4c09cfc
 
 **Depends on:**
 - [`HasLargeGap`, `lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`kTypeNormSq_pos`](../../../../Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean/09-kTypeNormSq_pos.md#frag-25d0bfc2) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
 - [`one_le_pow_mul_kTypeNormSq`](02-one_le_pow_mul_kTypeNormSq.md#frag-f8fb8b1f)
 
@@ -64,7 +65,7 @@ lemma exp_neg_le_kTypeNormSq [Nonempty n] (hl : l.HasLargeGap A) (hL : ∀ i : n
     (hT_log : card n ^ 2 * Real.log (card n + L + 1) ≤ T) :
     Real.exp (-(5000 * T)) ≤ l.lowestKType.kTypeNormSq := by
 ```
-<sub>`frag:2d54cf66` · L67–75 · uses [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6)</sub>
+<sub>`frag:2d54cf66` · L67–75 · uses [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
 
 end Dimension
 ```
-<sub>`frag:3896d3ce` · L77–89 · uses [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`kTypeNormSq_pos`](../../../../Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean/09-kTypeNormSq_pos.md#frag-25d0bfc2), [`one_le_pow_mul_kTypeNormSq`](02-one_le_pow_mul_kTypeNormSq.md#frag-f8fb8b1f)</sub>
+<sub>`frag:3896d3ce` · L77–89 · uses [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`kTypeNormSq_pos`](../../../../Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean/09-kTypeNormSq_pos.md#frag-25d0bfc2), [`one_le_pow_mul_kTypeNormSq`](02-one_le_pow_mul_kTypeNormSq.md#frag-f8fb8b1f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

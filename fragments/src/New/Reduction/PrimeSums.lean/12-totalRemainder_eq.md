@@ -39,6 +39,8 @@ $$\mathrm{rem}=a\Big(\#\Phi_b\big(R_{q_0}(x)-R_{q_0}(x_1)\big)+\#\Phi_a\,R_1(x_1
 
 **Depends on:**
 - [`totalRemainder`](04-mainAmount-and-2-more.md#frag-3169b991)
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`a`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`primeRemainder`](../Zeros/PrimeError.lean/02-lambdaKResidueClass-and-3-more.md#frag-815c7f21) · `src/New/Reduction/Zeros/PrimeError.lean`
 - [`x`, `x₁`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -68,7 +70,7 @@ lemma totalRemainder_eq :
   rw [totalRemainder, sum_sub_distrib, sum_const, nsmul_eq_mul, sum_aPlaces_primeSum,
     card_aPlaces_mul_mainPrimeSum, add_sub_cancel_right]
 ```
-<sub>`frag:5ef862a9` · L193–200 · uses [`totalRemainder`](04-mainAmount-and-2-more.md#frag-3169b991), [`a`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`primeRemainder`](../Zeros/PrimeError.lean/02-lambdaKResidueClass-and-3-more.md#frag-815c7f21), [`x`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`x₁`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`aPlaces`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`sum_aPlaces_primeSum`](09-sum_aPlaces_primeSum.md#frag-4b2396ce), [`card_aPlaces_mul_mainPrimeSum`](11-card_aPlaces_mul_mainPrimeSum.md#frag-2d661e99)</sub>
+<sub>`frag:5ef862a9` · L193–200 · uses [`totalRemainder`](04-mainAmount-and-2-more.md#frag-3169b991), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`a`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`primeRemainder`](../Zeros/PrimeError.lean/02-lambdaKResidueClass-and-3-more.md#frag-815c7f21), [`x`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`x₁`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`aPlaces`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: e998f513a7eb
 
 **Depends on:**
 - [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`middlePower`](07-middlePower.md#frag-be2e7c67)
 - [`middlePower_eq_single`](08-middlePower_eq_single.md#frag-4b6ed850)
 
@@ -65,7 +67,7 @@ lemma middlePower_apply_eq_zero (hs : Odd s) {k : ι} (hk : Y.gradeOf k ≠ 0) :
   rintro rfl
   exact hk h_grade
 ```
-<sub>`frag:fc64545b` · L192–203 · uses [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`middlePower`](07-middlePower.md#frag-be2e7c67), [`middlePower_eq_single`](08-middlePower_eq_single.md#frag-4b6ed850)</sub>
+<sub>`frag:fc64545b` · L192–203 · uses [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`middlePower`](07-middlePower.md#frag-be2e7c67), [`middlePower_eq_single`](08-middlePower_eq_single.md#frag-4b6ed850)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

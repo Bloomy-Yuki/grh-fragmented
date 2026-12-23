@@ -37,16 +37,18 @@ content_hash: c9ece552ff60
 **Source:** [`src/Lib/ClassField/HeckeL/ContinuationAtOne.lean` L67–74](../../../../../../src/Lib/ClassField/HeckeL/ContinuationAtOne.lean#L67-L74) · **File overview:** [ContinuationAtOne.lean](README.md)
 
 **Depends on:**
-- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`CharUnramifiedAt`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`atUniformizer_star`](../../Avatar/HeckeBaseChange.lean/07-atUniformizer_star.md#frag-9b6720a2) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
 - [`_root_.New.AlgHeckeChar.avatar_frob`](../../../PadicHodge/Characters.lean/47-_root_.New.AlgHeckeChar.avatar_frob.md#frag-4d5606fa) · `src/Lib/PadicHodge/Characters.lean`
 - [`AvatarCompatAt.isSphericalAbove_of_unramified`](../../../PadicHodge/Characters.lean/50-AvatarCompatAt.isSphericalAbove_of_unramified.md#frag-587b1cc5) · `src/Lib/PadicHodge/Characters.lean`
 - [`CharUnramifiedAt.apply_locFullIdele`](../../../Weil/Unramified/HeckeTransfer.lean/04-CharUnramifiedAt.apply_locFullIdele.md#frag-b80559ac) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`normalizingAvatar_eq_of_isFrob_inv`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/31-normalizingAvatar_eq_of_isFrob_inv.md#frag-37817735) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 <!-- /frag:links -->
 
 <a id="frag-26ad8a08"></a>
@@ -67,7 +69,7 @@ lemma CharUnramifiedAt.apply_locIdele_eq_zpow {w : FinPlace K} (hψ : CharUnrami
     simp [-WithZero.inv_exp, WithZero.exp_neg]
   simpa [← div_eq_one] using hψ (x * uniformizer w ^ (v x.val).log) h_unit
 ```
-<sub>`frag:26ad8a08` · L67–74 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`CharUnramifiedAt`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635)</sub>
+<sub>`frag:26ad8a08` · L67–74 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`CharUnramifiedAt`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

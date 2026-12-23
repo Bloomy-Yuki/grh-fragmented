@@ -39,15 +39,18 @@ content_hash: 44576641854f
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`stdSpace`, `stdEmbFin`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levelGroup`](10-levelGroup.md#frag-3a7ec2bd)
+- [`DescentPair`](09-DescentPair.md#frag-37e6e5a8)
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`columnCount`, `detExp`](12-columnCount-and-1-more.md#frag-b1f04adc)
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`conjKernel`, `fockDatum`, `pairThetaKernel`](20-fockPoly-and-6-more.md#frag-ebf2556c)
 - [`levelChar`](16-levelChar-and-1-more.md#frag-d8355916)
+- [`Space.weightRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`isOfFinOrder_level_char`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/34-isOfFinOrder_level_char.md#frag-60edef7d) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`omega_fockDatum_star`](53-omega_fockDatum_star.md#frag-3fe23cd5)
 - [`pairTheta_mul`](../../../../Lib/Weil/DualPair/WeilAction.lean/15-pairTheta_mul-and-1-more.md#frag-50283b9a) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`ratEmbed`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`vectorKernel_equivariant`](../../../Determinant/Norms/VectorKernel.lean/06-vectorKernel_equivariant.md#frag-143fcf07) · `src/New/Determinant/Norms/VectorKernel.lean`
@@ -74,7 +77,7 @@ lemma conjKernel_equivariant (γ : U (stdSpace E n).J) (k : O.levelGroup)
         (O.levelChar k • (stdSpace E n).weightRep O.columnCount O.detExp γ v) =
       O.conjKernel g x v := by
 ```
-<sub>`frag:bc7b695b` · L1100–1108 · uses [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`levelGroup`](10-levelGroup.md#frag-3a7ec2bd), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`columnCount`](12-columnCount-and-1-more.md#frag-b1f04adc), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`conjKernel`](20-fockPoly-and-6-more.md#frag-ebf2556c) +3 more</sub>
+<sub>`frag:bc7b695b` · L1100–1108 · uses [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`levelGroup`](10-levelGroup.md#frag-3a7ec2bd), [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`columnCount`](12-columnCount-and-1-more.md#frag-b1f04adc), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +114,7 @@ TODO(agent): one line saying what this block is.
   -- The theta kernel is left invariant under rational points.
   exact congrArg conj (O.pairThetaKernel.swap.theta_rat_mul _ ⟨γ, rfl⟩ (1, x))
 ```
-<sub>`frag:3c090cb1` · L1110–1126 · uses [`levelChar`](16-levelChar-and-1-more.md#frag-d8355916), [`isOfFinOrder_level_char`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/34-isOfFinOrder_level_char.md#frag-60edef7d), [`fockDatum`](20-fockPoly-and-6-more.md#frag-79b41f32), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`columnCount`](12-columnCount-and-1-more.md#frag-b1f04adc), [`detExp`](12-columnCount-and-1-more.md#frag-e88664d9), [`pairThetaKernel`](20-fockPoly-and-6-more.md#frag-d5863ff0), [`omega_fockDatum_star`](53-omega_fockDatum_star.md#frag-3fe23cd5) +4 more</sub>
+<sub>`frag:3c090cb1` · L1110–1126 · uses [`levelChar`](16-levelChar-and-1-more.md#frag-d8355916), [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`isOfFinOrder_level_char`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/34-isOfFinOrder_level_char.md#frag-60edef7d), [`fockDatum`](20-fockPoly-and-6-more.md#frag-79b41f32), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`columnCount`](12-columnCount-and-1-more.md#frag-b1f04adc), [`detExp`](12-columnCount-and-1-more.md#frag-e88664d9), [`pairThetaKernel`](20-fockPoly-and-6-more.md#frag-d5863ff0) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

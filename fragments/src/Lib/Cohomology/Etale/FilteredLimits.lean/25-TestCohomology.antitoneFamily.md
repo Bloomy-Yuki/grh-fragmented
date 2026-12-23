@@ -37,9 +37,9 @@ content_hash: 3ea498e747fc
 **Source:** [`src/Lib/Cohomology/Etale/FilteredLimits.lean` L808–812](../../../../../../src/Lib/Cohomology/Etale/FilteredLimits.lean#L808-L812) · **File overview:** [FilteredLimits.lean](README.md)
 
 **Depends on:**
+- [`PointFunctor`, `locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`onTests`](12-onTests.md#frag-4b462c19)
 - [`cohomologyFunctor`](02-IsFilteredColimit-and-2-more.md#frag-971c27dd)
-- [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
@@ -65,7 +65,7 @@ noncomputable abbrev TestCohomology.antitoneFamily (Λ : Ab) (n : ℕ) : α ⥤ 
   CategoryTheory.Functor.mk (fun a ↦ Opposite.op (V a).toFunctor)
     (fun g ↦ (homOfLe (hV g.le)).op) ⋙ onTests.op ⋙ cohomologyFunctor (locConstCoeff Λ) n ⟨freeAb⟩
 ```
-<sub>`frag:0e52ad4a` · L808–812 · uses [`onTests`](12-onTests.md#frag-4b462c19), [`cohomologyFunctor`](02-IsFilteredColimit-and-2-more.md#frag-971c27dd), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd)</sub>
+<sub>`frag:0e52ad4a` · L808–812 · uses [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`onTests`](12-onTests.md#frag-4b462c19), [`cohomologyFunctor`](02-IsFilteredColimit-and-2-more.md#frag-971c27dd), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

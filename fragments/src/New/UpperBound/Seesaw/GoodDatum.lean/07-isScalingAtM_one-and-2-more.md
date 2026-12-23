@@ -40,6 +40,8 @@ content_hash: 7599e25ea066
 
 **Depends on:**
 - [`IsScalingAtM`](../NeighbourLattice.lean/08-IsScalingAtM.md#frag-6fee5027) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`E`, `b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22) · `src/New/Derivatives/Field/ChosenPlaces.lean`
@@ -75,7 +77,7 @@ lemma isScalingAtM_one :
       (1 : PairIndex X X'' → 𝔸f D.E) :=
   D.isScalingAtM_of_eq_one_or_eq (fun _ ↦ Or.inl rfl) fun _ ↦ rfl
 ```
-<sub>`frag:78638da3` · L141–147 · uses [`IsScalingAtM`](../NeighbourLattice.lean/08-IsScalingAtM.md#frag-6fee5027), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22), [`chosenRatio`](02-chosenRatio.md#frag-bfb0cf17), [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`isScalingAtM_of_eq_one_or_eq`](06-isScalingAtM_of_eq_one_or_eq.md#frag-959b1d90)</sub>
+<sub>`frag:78638da3` · L141–147 · uses [`IsScalingAtM`](../NeighbourLattice.lean/08-IsScalingAtM.md#frag-6fee5027), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22), [`chosenRatio`](02-chosenRatio.md#frag-bfb0cf17), [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ lemma isScalingAtM_lastScaling :
   refine D.isScalingAtM_of_eq_one_or_eq ?_ fun a ↦ by simp [lastScaling]
   rintro (a | b | c) <;> simp [lastScaling]
 ```
-<sub>`frag:35f5d819` · L150–156 · uses [`IsScalingAtM`](../NeighbourLattice.lean/08-IsScalingAtM.md#frag-6fee5027), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22), [`chosenRatio`](02-chosenRatio.md#frag-bfb0cf17), [`lastScaling`](../AdmissibleEvaluation.lean/27-lastScaling.md#frag-ccd61f7a), [`isScalingAtM_of_eq_one_or_eq`](06-isScalingAtM_of_eq_one_or_eq.md#frag-959b1d90), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049)</sub>
+<sub>`frag:35f5d819` · L150–156 · uses [`IsScalingAtM`](../NeighbourLattice.lean/08-IsScalingAtM.md#frag-6fee5027), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22), [`chosenRatio`](02-chosenRatio.md#frag-bfb0cf17), [`lastScaling`](../AdmissibleEvaluation.lean/27-lastScaling.md#frag-ccd61f7a) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -130,7 +132,7 @@ lemma latticeScale_two_mul {i : ℕ} (hi : i ≤ D.ϱ) :
   have h_exp : (D.m - 2 * i + 1) / 2 = (D.m - (2 * i + 2) + 1) / 2 + 1 := by lia
   rw [latticeScale, latticeScale, h_exp, pow_succ']
 ```
-<sub>`frag:e0e4bfbb` · L159–166 · uses [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`latticeScale`](../../Objects/Rows.lean/12-latticeScale-and-1-more.md#frag-76c8572d), [`divStar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12), [`ideleA`](../../Objects/Rows.lean/10-ideleA-and-1-more.md#frag-a914e09a), [`m_eq_two_mul_varrho_add_two`](../../Objects/Columns.lean/47-m_eq_two_mul_varrho_add_two.md#frag-52959a74)</sub>
+<sub>`frag:e0e4bfbb` · L159–166 · uses [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`latticeScale`](../../Objects/Rows.lean/12-latticeScale-and-1-more.md#frag-76c8572d), [`divStar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12), [`ideleA`](../../Objects/Rows.lean/10-ideleA-and-1-more.md#frag-a914e09a), [`m_eq_two_mul_varrho_add_two`](../../Objects/Columns.lean/47-m_eq_two_mul_varrho_add_two.md#frag-52959a74)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

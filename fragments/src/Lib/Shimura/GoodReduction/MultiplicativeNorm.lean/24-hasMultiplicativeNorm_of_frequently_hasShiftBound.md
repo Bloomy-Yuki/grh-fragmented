@@ -37,18 +37,20 @@ content_hash: fe2534665bda
 **Source:** [`src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean` L779–851](../../../../../../src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean#L779-L851) · **File overview:** [MultiplicativeNorm.lean](README.md)
 
 **Depends on:**
-- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
-- [`torsionPoints`, `HasMultiplicativeNorm`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`ThetaTori.LatticeForm`, `RealComplexForm.pullForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`torsionPoints`, `HasMultiplicativeNorm`, `LatticeForm.sizes`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 - [`LatticeForm.HasShiftBound`](../TorsionSizes.lean/04-LatticeForm.HasShiftBound.md#frag-e63fb9b8) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 - [`IsPosRiemann`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`isAmpleType`](03-normShift_comm-and-2-more.md#frag-578d184d)
-- [`MulKernel`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-6a4caa9c) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`MulKernel`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-6a4caa9c) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`nsmul`](../GaussSums.lean/13-nsmul.md#frag-f47a85d6) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`LatticeForm.HasShiftBound.of_doubling`](../TorsionSizes.lean/14-LatticeForm.HasShiftBound.of_doubling.md#frag-a4a5ce1c) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 - [`factorsThrough_mkQ_of_mem_sizes`](../TorsionSizes.lean/08-factorsThrough_mkQ_of_mem_sizes.md#frag-c75d5e16) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 - [`finite_range_nsmul_torsion`](../TorsionSizes.lean/10-finite_range_nsmul_torsion.md#frag-a8012491) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`eventually_hasShiftBound`](23-eventually_hasShiftBound.md#frag-660a181d)
 - [`action_injective`](../GaussSums.lean/05-action_injective.md#frag-28e556ce) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`hasShiftBound_of_torsionAction`](22-hasShiftBound_of_torsionAction.md#frag-f210ea4f)
 - [`torsionAction`](02-torsionAction.md#frag-eda86673)
 - [`bddAbove_of_mem_sizes`](../TorsionSizes.lean/15-bddAbove_of_mem_sizes.md#frag-7012737d) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 - [`mul_le_iSup_of_hasShiftBound`](../TorsionSizes.lean/17-mul_le_iSup_of_hasShiftBound.md#frag-d3180382) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
@@ -159,7 +161,7 @@ TODO(agent): one line saying what this block is.
     (bddAbove_of_mem_sizes hψ)).antisymm (iSup_mul_iSup_le fun x y ↦ ?_)
   simpa using mul_le_iSup_of_hasShiftBound hφ hψ (h_one (y - x - 0) (A + A'))
 ```
-<sub>`frag:c2774eef` · L791–851 · uses [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`torsionPoints`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66), [`LatticeForm.HasShiftBound`](../TorsionSizes.lean/04-LatticeForm.HasShiftBound.md#frag-e63fb9b8), [`IsPosRiemann`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`isAmpleType`](03-normShift_comm-and-2-more.md#frag-578d184d), [`MulKernel`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-6a4caa9c), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`nsmul`](../GaussSums.lean/13-nsmul.md#frag-f47a85d6) +7 more</sub>
+<sub>`frag:c2774eef` · L791–851 · uses [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`torsionPoints`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66), [`LatticeForm.HasShiftBound`](../TorsionSizes.lean/04-LatticeForm.HasShiftBound.md#frag-e63fb9b8), [`IsPosRiemann`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`isAmpleType`](03-normShift_comm-and-2-more.md#frag-578d184d), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`MulKernel`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-6a4caa9c), [`nsmul`](../GaussSums.lean/13-nsmul.md#frag-f47a85d6) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

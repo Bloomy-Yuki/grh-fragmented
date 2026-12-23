@@ -38,6 +38,7 @@ content_hash: 296f1edbb679
 **Depends on:**
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Space.adelicPoints`](10-Space.adelicPoints.md#frag-9c32b299)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.mem_adelicPoints_span_range_iff`](12-Space.mem_adelicPoints_span_range_iff.md#frag-8549d56b)
 
@@ -65,7 +66,7 @@ noncomputable def Space.adelicCombination (z : ι → n → E) :
       (V.mem_adelicPoints_span_range_iff z _).2 ⟨c, rfl⟩⟩)
     fun c c' ↦ Subtype.ext (by simp [add_smul, Finset.sum_add_distrib])
 ```
-<sub>`frag:ac916142` · L291–297 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space.adelicPoints`](10-Space.adelicPoints.md#frag-9c32b299), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`Space.mem_adelicPoints_span_range_iff`](12-Space.mem_adelicPoints_span_range_iff.md#frag-8549d56b)</sub>
+<sub>`frag:ac916142` · L291–297 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space.adelicPoints`](10-Space.adelicPoints.md#frag-9c32b299), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`Space.mem_adelicPoints_span_range_iff`](12-Space.mem_adelicPoints_span_range_iff.md#frag-8549d56b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

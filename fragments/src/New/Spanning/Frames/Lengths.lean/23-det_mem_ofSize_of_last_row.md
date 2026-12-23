@@ -37,7 +37,10 @@ content_hash: 691b95139541
 **Source:** [`src/New/Spanning/Frames/Lengths.lean` L651–671](../../../../../../src/New/Spanning/Frames/Lengths.lean#L651-L671) · **File overview:** [Lengths.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HasMatrixSize`, `vecsOfSize`](15-vecsOfSize-and-8-more.md#frag-3c0c0ae6)
+- [`Size`](02-Size.md#frag-22ef7d11)
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`neg_one_pow_mul_mem_ofSize`, `mem_ofSize_mono`](16-IsHead.star_head-and-4-more.md#frag-02b79fcb)
 - [`det_mem_ofSize`](22-det_mem_ofSize.md#frag-a16f88b5)
 - [`sum_fin_mem_ofSize`](17-sum_fin_mem_ofSize.md#frag-9841164a)
@@ -62,7 +65,7 @@ lemma det_mem_ofSize_of_last_row {j : ℕ} (Z : Matrix (Fin (j + 1)) (Fin (j + 1
     (h_rows : S.HasMatrixSize 7 (Z.submatrix castSucc id)) (h_last : Z (last j) ∈ S.vecsOfSize 9) :
     Z.det ∈ S.ofSize (9 * (j + 1)) := by
 ```
-<sub>`frag:b8673163` · L651–656 · uses [`HasMatrixSize`](15-vecsOfSize-and-8-more.md#frag-3c0c0ae6), [`vecsOfSize`](15-vecsOfSize-and-8-more.md#frag-363f80a1)</sub>
+<sub>`frag:b8673163` · L651–656 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HasMatrixSize`](15-vecsOfSize-and-8-more.md#frag-3c0c0ae6), [`Size`](02-Size.md#frag-22ef7d11), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`vecsOfSize`](15-vecsOfSize-and-8-more.md#frag-363f80a1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +99,7 @@ TODO(agent): one line saying what this block is.
   · rw [det_succ_row Z (last (j + 1))]
     exact mem_ofSize_mono (sum_fin_mem_ofSize (Nat.succ_le_succ hj) h_term)
 ```
-<sub>`frag:11cef3c6` · L658–671 · uses [`HasMatrixSize`](15-vecsOfSize-and-8-more.md#frag-3c0c0ae6), [`neg_one_pow_mul_mem_ofSize`](16-IsHead.star_head-and-4-more.md#frag-02b79fcb), [`det_mem_ofSize`](22-det_mem_ofSize.md#frag-a16f88b5), [`mem_ofSize_mono`](16-IsHead.star_head-and-4-more.md#frag-579ea20b), [`sum_fin_mem_ofSize`](17-sum_fin_mem_ofSize.md#frag-9841164a)</sub>
+<sub>`frag:11cef3c6` · L658–671 · uses [`HasMatrixSize`](15-vecsOfSize-and-8-more.md#frag-3c0c0ae6), [`Size`](02-Size.md#frag-22ef7d11), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`neg_one_pow_mul_mem_ofSize`](16-IsHead.star_head-and-4-more.md#frag-02b79fcb), [`det_mem_ofSize`](22-det_mem_ofSize.md#frag-a16f88b5), [`mem_ofSize_mono`](16-IsHead.star_head-and-4-more.md#frag-579ea20b), [`sum_fin_mem_ofSize`](17-sum_fin_mem_ofSize.md#frag-9841164a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: 87ed52d94f85
 
 **Depends on:**
 - [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
 - [`poincareScale_pos`](08-poincareScale_pos.md#frag-222e5d7e)
@@ -58,7 +60,7 @@ the principal level and `ν` the covolume of its unipotent points. -/
 noncomputable def poincareScale : ℝ :=
   √(MeasureTheory.volume.real D.filling.stdPrincipalLevel.carrier * D.filling.unipotentCovolume)⁻¹
 ```
-<sub>`frag:f319b87e` · L153–156 · uses [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d)</sub>
+<sub>`frag:f319b87e` · L153–156 · uses [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -44,6 +44,7 @@ content_hash: 6b4ee7546f63
 
 **Depends on:**
 - [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`isEquiv`](09-isEquiv.md#frag-711a9363)
 - [`centrePrime_liesOver`](08-of_le_centrePrime-and-2-more.md#frag-efb7e476)
@@ -53,31 +54,50 @@ content_hash: 6b4ee7546f63
 - [`smul_apply_smul_lt_one_iff`](../GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-02903e56) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
+- [`artin_reciprocity_cyclotomic`](../../Global/ArtinReciprocity.lean/05-artin_reciprocity_cyclotomic.md#frag-5a5079a4) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
+- [`kummerChar_ofBase_apply_eq_zero_of_mem_inertiaGroup`](../../Global/ExistenceTheorem.lean/20-kummerChar_ofBase_apply_eq_zero_of_mem_inertiaGroup.md#frag-192ec5f1) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 - [`ofBase_mem_sUnits`](../../GreenbergWiles/SelmerLevels.lean/15-ofBase_mem_sUnits.md#frag-3b8b7db8) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_valuation`](../../GreenbergWiles/SplitPrimeReciprocity.lean/27-IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_v.md#frag-e40dfe21) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`apply_eq_of_mem_inertiaGroup_of_sq_eq`](../../../GaloisRep/Main/QuadraticStep.lean/11-apply_eq_of_mem_inertiaGroup_of_sq_eq.md#frag-f5d28fb4) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
 - [`New.Selmer.valuation_pow_sub_one_lt_one_of_isFrob`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/06-New.Selmer.valuation_pow_sub_one_lt_one_of_isFrob.md#frag-f7b6db21) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
+- [`New.Selmer.mem_ker_inf_stabilizer_of_mem_normalClosure`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/09-New.Selmer.mem_ker_inf_stabilizer_of_mem_normalClosure.md#frag-fa7139f0) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`ramification_in_tower`](../DecompositionCompletion.lean/34-ramification_in_tower.md#frag-c2b42346) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`JumpsRelAt.congr`](../../../PadicHodge/Characters.lean/43-JumpsRelAt.congr.md#frag-b689bb67) · `src/Lib/PadicHodge/Characters.lean`
+- [`PlaceAboveLevel.bijective_orbits`](../../GreenbergWiles/SelmerLevels.lean/23-PlaceAboveLevel.bijective_orbits.md#frag-b4d3ba94) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`exists_trivialisation_of_mem`](../../GreenbergWiles/SelmerRelations.lean/02-exists_trivialisation_of_mem.md#frag-260bc826) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
+- [`trivialised_mem_selmer`](../../GreenbergWiles/SelmerRelations.lean/09-trivialised_mem_selmer.md#frag-93ad1337) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
 - [`IsPlaceOver.exists_isCompletionEmb`](../DecompositionCompletion.lean/20-IsPlaceOver.exists_isCompletionEmb.md#frag-6972bc06) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`exists_notMem_placesDividing_isPlaceOver`](../../../Cyclotomic/OddSha.lean/07-exists_notMem_placesDividing_isPlaceOver.md#frag-1754a1c6) · `src/Lib/Cyclotomic/OddSha.lean`
 - [`GaloisRep.PolyKillsAt.of_mul_frob_pow`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/04-GaloisRep.PolyKillsAt.of_mul_frob_pow.md#frag-475e9fe7) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`New.Variety.Model.aeval_heckePoly_eq_zero_of_isEigenQuotient`](../../../Shimura/Eigenspace.lean/10-New.Variety.Model.aeval_heckePoly_eq_zero_of_isEigenQuotient.md#frag-d203476d) · `src/Lib/Shimura/Eigenspace.lean`
 - [`New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient`](../../../Shimura/Eigenspace.lean/11-New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient.md#frag-a3498b16) · `src/Lib/Shimura/Eigenspace.lean`
+- [`New.Variety.Model.exists_galois_rep`](../../../Shimura/Eigenspace.lean/12-New.Variety.Model.exists_galois_rep.md#frag-e984c15f) · `src/Lib/Shimura/Eigenspace.lean`
+- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-1892c76d) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
+- [`apply_eq_zero_of_mem_obeying_crysRelations`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/04-apply_eq_zero_of_mem_obeying_crysRelations.md#frag-64485dd4) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
 - [`eq_zero_on_inertiaGroup_of_tameGenerator`](../../GaloisCohomology/TameSelmerCocycles.lean/11-eq_zero_on_inertiaGroup_of_tameGenerator.md#frag-ad86eaea) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
+- [`Selmer.cyclotomicChar_eq_one_of_mem_inertiaAbove`](../../Global/CMSplittingCharacters.lean/37-Selmer.cyclotomicChar_eq_one_of_mem_inertiaAbove.md#frag-ee09620f) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`form_eq_zero_of_mem_inertiaGroup`](../../GreenbergWiles/Relations.lean/14-form_eq_zero_of_mem_inertiaGroup.md#frag-d776c249) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
 - [`IsTameGeneratorFor.exists_apply_eq_nsmul`](../../GreenbergWiles/SplitPrimeReciprocity.lean/13-IsTameGeneratorFor.exists_apply_eq_nsmul.md#frag-fe2e68fc) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`kummer_eq_zero_of_mem_inertiaGroup`](../../GreenbergWiles/SplitPrimeReciprocity.lean/15-kummer_eq_zero_of_mem_inertiaGroup.md#frag-ac5052eb) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`IsLargeLevel.SplitPlaces.sum_ord_smul_kummer_frob_eq_zero`](../../GreenbergWiles/SplitPrimeReciprocity.lean/25-IsLargeLevel.SplitPlaces.sum_ord_smul_kummer_frob_eq_zero.md#frag-75ebe27b) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`finite_vanishingCocycles`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/06-finite_vanishingCocycles.md#frag-62324ac5) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`apply_eq_zero_of_mem_inertiaGroup_of_valuation_eq_one`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/08-apply_eq_zero_of_mem_inertiaGroup_of_valuation_eq_one.md#frag-f6d13007) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`exists_isFrob_notMem`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/18-exists_isFrob_notMem.md#frag-1d948bde) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`exists_isFrob_forall_isTrivialAbove`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/30-exists_isFrob_forall_isTrivialAbove.md#frag-c14bf173) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`isParahoricCompatible_galRep`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/16-isParahoricCompatible_galRep.md#frag-13f1df8c) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`exists_isTameExponent`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/09-exists_isTameExponent.md#frag-67342b57) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
+- [`New.GaloisRep.sphericalCompat_of_odd`](../../../GaloisRep/Main/OddRank.lean/15-New.GaloisRep.sphericalCompat_of_odd.md#frag-bc2367c8) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`isRoot_hecke_chain`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/12-isRoot_hecke_chain.md#frag-6cd131bf) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
+- [`pow_chosenGroupOrder_eq_one_of_mem_inertiaAbove`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/29-pow_chosenGroupOrder_eq_one_of_mem_inertiaAbove.md#frag-25a8f56a) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`IsRepOfType.exists_map_pow_eq_one_and_ellVal_det_le`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/09-IsRepOfType.exists_map_pow_eq_one_and_ellVal_det_le.md#frag-d164db01) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`IsRepOfType.isMainSummandLike`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/16-IsRepOfType.isMainSummandLike.md#frag-8e808c51) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-40e05e59) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`New.Selmer.exists_isAuxPrimeDataAt`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/10-New.Selmer.exists_isAuxPrimeDataAt.md#frag-32714a6c) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`ellVal_twist_tameGenerator_sub_one_le`](../../../../New/Congruences/Selmer/GeneralTheorem.lean/10-ellVal_twist_tameGenerator_sub_one_le.md#frag-6277cc12) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
 - [`sub_one_smul_eq_of_isAuxPrimeDataAt`](../../../../New/Congruences/Selmer/Untied.lean/18-sub_one_smul_eq_of_isAuxPrimeDataAt.md#frag-46a165ec) · `src/New/Congruences/Selmer/Untied.lean`
 - [`exists_reciprocity_character`](../../Global/ArtinReciprocity.lean/08-exists_reciprocity_character.md#frag-3066efb3) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
 - [`exists_isTameUnit`](../../Local/ArtinMap.lean/38-exists_isTameUnit.md#frag-546a88f7) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`artin_reciprocity_of_mem_component`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/14-artin_reciprocity_of_mem_component.md#frag-f3329d24) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`exists_isTameGeneratorFor`](../../GreenbergWiles/SelmerLevels.lean/03-exists_isTameGeneratorFor.md#frag-70e51321) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`IsTameGeneratorFor.kummer_apply_conj`](../../GreenbergWiles/SplitPrimeReciprocity.lean/16-IsTameGeneratorFor.kummer_apply_conj.md#frag-0769eaec) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`valuation_sub_lt_one_iff_of_localArtin_eq`](../../Local/ArtinMap.lean/30-valuation_sub_lt_one_iff_of_localArtin_eq.md#frag-051a2d57) · `src/Lib/ClassField/Local/ArtinMap.lean`
@@ -89,7 +109,6 @@ content_hash: 6b4ee7546f63
 - [`IsTameExponent.exists_tower_of_unramified`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/10-IsTameExponent.exists_tower_of_unramified.md#frag-916e533d) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 - [`isTameGeneratorFor_conjGal_inv`](../../../../New/Congruences/Selmer/Mirror.lean/02-isTameGeneratorFor_conjGal_inv.md#frag-20e1d8b8) · `src/New/Congruences/Selmer/Mirror.lean`
 - [`ordRat_smul`](../DecompositionCompletion.lean/32-ordRat_smul.md#frag-cabfa926) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
-- [`New.GaloisRep.sphericalCompat_of_odd`](../../../GaloisRep/Main/OddRank.lean/15-New.GaloisRep.sphericalCompat_of_odd.md#frag-bc2367c8) · `src/Lib/GaloisRep/Main/OddRank.lean`
 <!-- /frag:links -->
 
 <a id="frag-7fa3b1a4"></a>
@@ -105,7 +124,7 @@ lemma valuationVia_eq_one_iff [NumberField K] (h : IsPlaceOver A v) {x : K} :
     valuationVia K A x = 1 ↔ v.valuation K x = 1 :=
   h.isEquiv.eq_one_iff_eq_one
 ```
-<sub>`frag:7fa3b1a4` · L176–178 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206), [`isEquiv`](09-isEquiv.md#frag-711a9363)</sub>
+<sub>`frag:7fa3b1a4` · L176–178 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206), [`isEquiv`](09-isEquiv.md#frag-711a9363)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +148,7 @@ lemma unique (h : IsPlaceOver A v) (h' : IsPlaceOver A v') : v = v' :=
   -- Both primes are the centre of `A` in `𝓞 Ω`, pulled back to `𝓞 K`.
   v.ext (h.centrePrime_liesOver.over.trans h'.centrePrime_liesOver.over.symm)
 ```
-<sub>`frag:13de4dac` · L181–184 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`centrePrime_liesOver`](08-of_le_centrePrime-and-2-more.md#frag-efb7e476)</sub>
+<sub>`frag:13de4dac` · L181–184 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`centrePrime_liesOver`](08-of_le_centrePrime-and-2-more.md#frag-efb7e476)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -151,7 +170,7 @@ TODO(agent): one line saying what this block is.
 lemma valuation_natCast_lt_one_iff (h : IsPlaceOver A v) {n : ℕ} : A n < 1 ↔ ↑n ∈ v.asIdeal :=
   mod_cast h n
 ```
-<sub>`frag:1f937cd3` · L187–188 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2)</sub>
+<sub>`frag:1f937cd3` · L187–188 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -173,7 +192,7 @@ TODO(agent): one line saying what this block is.
 lemma valuation_natCast_eq_one_iff (h : IsPlaceOver A v) {n : ℕ} : A n = 1 ↔ ↑n ∉ v.asIdeal := by
   simp [← h n, le_antisymm_iff]
 ```
-<sub>`frag:9857e52f` · L191–192 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2)</sub>
+<sub>`frag:9857e52f` · L191–192 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -195,7 +214,7 @@ TODO(agent): one line saying what this block is.
 lemma valuation_q_lt_one [NumberField K] (h : IsPlaceOver A v) : A v.q < 1 :=
   h.valuation_natCast_lt_one_iff.mpr (absNorm_mem _)
 ```
-<sub>`frag:2f940d39` · L195–196 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`valuation_natCast_lt_one_iff`](#frag-1f937cd3)</sub>
+<sub>`frag:2f940d39` · L195–196 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`valuation_natCast_lt_one_iff`](#frag-1f937cd3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -220,7 +239,7 @@ lemma isUniformiser_iff [NumberField K] (h : IsPlaceOver A v) {π : K} :
     IsUniformiser A π ↔ v.valuation K π = exp (-1) :=
   isUniformiser_iff_of_isEquiv h.isEquiv (v.valuation_exists_uniformizer K)
 ```
-<sub>`frag:99a3e41d` · L199–203 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`IsUniformiser`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-77527e4c), [`isUniformiser_iff_of_isEquiv`](06-isUniformiser_iff_of_isEquiv.md#frag-bb35dda7), [`isEquiv`](09-isEquiv.md#frag-711a9363)</sub>
+<sub>`frag:99a3e41d` · L199–203 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsUniformiser`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-77527e4c), [`isUniformiser_iff_of_isEquiv`](06-isUniformiser_iff_of_isEquiv.md#frag-bb35dda7), [`isEquiv`](09-isEquiv.md#frag-711a9363)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -246,7 +265,7 @@ lemma smul (h : IsPlaceOver A v) [SMulCommClass Γ K Ω] (g : Γ) : IsPlaceOver 
 
 end IsPlaceOver
 ```
-<sub>`frag:6ef3e88d` · L206–211 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`smul_apply_smul_lt_one_iff`](../GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-02903e56)</sub>
+<sub>`frag:6ef3e88d` · L206–211 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`smul_apply_smul_lt_one_iff`](../GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-02903e56)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

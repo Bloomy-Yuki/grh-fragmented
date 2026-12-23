@@ -36,6 +36,7 @@ content_hash: 119c640e39a4
 **Source:** [`src/Lib/Adelic/Adeles/Basic.lean` L1076–1098](../../../../../../src/Lib/Adelic/Adeles/Basic.lean#L1076-L1098) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`, `𝔸f`](03-instance-priority-and-9-more.md#frag-05eff02d)
 - [`idem`](69-idem.md#frag-2ebffc9e)
 - [`Ô`](12-O.md#frag-dfbdf214)
 - [`mem_Ô`](13-mem_O.md#frag-f5d1a4c4)
@@ -115,7 +116,7 @@ variable {S x w}
 @[simp]
 lemma idem_of_mem (hw : w ∈ S) : idem S w = 1 := ite_eq_left hw
 ```
-<sub>`frag:4b10833a` · L1076–1079 · uses [`idem`](69-idem.md#frag-2ebffc9e)</sub>
+<sub>`frag:4b10833a` · L1076–1079 · uses [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d), [`idem`](69-idem.md#frag-2ebffc9e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -137,7 +138,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma idem_of_notMem (hw : w ∉ S) : idem S w = 0 := ite_eq_right hw
 ```
-<sub>`frag:cc3a712f` · L1082–1083 · uses [`idem`](69-idem.md#frag-2ebffc9e)</sub>
+<sub>`frag:cc3a712f` · L1082–1083 · uses [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d), [`idem`](69-idem.md#frag-2ebffc9e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -162,7 +163,7 @@ lemma idem_mul_mem_Ô : idem S * x ∈ Ô E ↔ ∀ w ∈ S, v (x w) ≤ 1 := by
   refine mem_Ô.trans (forall_congr' fun w ↦ ?_)
   by_cases hw : w ∈ S <;> simp [hw]
 ```
-<sub>`frag:e709dba6` · L1086–1090 · uses [`idem`](69-idem.md#frag-2ebffc9e), [`Ô`](12-O.md#frag-dfbdf214), [`mem_Ô`](13-mem_O.md#frag-f5d1a4c4)</sub>
+<sub>`frag:e709dba6` · L1086–1090 · uses [`idem`](69-idem.md#frag-2ebffc9e), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](12-O.md#frag-dfbdf214), [`mem_Ô`](13-mem_O.md#frag-f5d1a4c4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -188,7 +189,7 @@ lemma reduceAt_eq_zero {x : Ô E} : reduceAt w x = 0 ↔ v (x.val w) < 1 := by
   have h_residue : reduceAt w x = 0 ↔ v (x.val w - 0) < 1 := residue_eq_iff_valuation_sub_lt_one
   rwa [sub_zero] at h_residue
 ```
-<sub>`frag:b27a3e56` · L1093–1098 · uses [`Ô`](12-O.md#frag-dfbdf214), [`reduceAt`](14-reduceAt-and-5-more.md#frag-489e4de1), [`residue_eq_iff_valuation_sub_lt_one`](41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-df301f81)</sub>
+<sub>`frag:b27a3e56` · L1093–1098 · uses [`Ô`](12-O.md#frag-dfbdf214), [`reduceAt`](14-reduceAt-and-5-more.md#frag-489e4de1), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d), [`residue_eq_iff_valuation_sub_lt_one`](41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-df301f81)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

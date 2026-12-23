@@ -37,6 +37,10 @@ content_hash: 0a547749f929
 **Source:** [`src/New/Spanning/Frames/QuadricVolumes.lean` L216–244](../../../../../../src/New/Spanning/Frames/QuadricVolumes.lean#L216-L244) · **File overview:** [QuadricVolumes.lean](README.md)
 
 **Depends on:**
+- [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`skewMeasure_le_of_sub_mem`](../../../../Lib/General/Measure/QuadricDisintegration.lean/24-skewMeasure_le_of_sub_mem.md#frag-2b40fd46) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`sub_mem_ofSize`](../Lengths.lean/18-sub_mem_ofSize-and-4-more.md#frag-935d30f7) · `src/New/Spanning/Frames/Lengths.lean`
@@ -63,7 +67,7 @@ lemma skewMeasure_le_of_sub_mem_ofSize {S : Set (skewAdjoint A)} (u : Aˣ)
     (h_diff : ∀ β ∈ S, ∀ β' ∈ S, u⁻¹ * (β - β').val ∈ Γ.ofSize (j + 1)) :
     skewMeasure S ≤ Place.modulus u.val ^ (2⁻¹ : ℝ) * Γ.loss ^ (j + 2) := by
 ```
-<sub>`frag:e54062aa` · L216–221 · uses [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028)</sub>
+<sub>`frag:e54062aa` · L216–221 · uses [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +109,7 @@ TODO(agent): one line saying what this block is.
       _ = (Place.modulus u.val ^ (2⁻¹ : ℝ) * Γ.loss ^ (j + 2)) ^ 2 := by
           simp [mul_pow, ← rpow_mul_natCast, ← pow_mul]
 ```
-<sub>`frag:e20ee549` · L223–244 · uses [`skewMeasure_le_of_sub_mem`](../../../../Lib/General/Measure/QuadricDisintegration.lean/24-skewMeasure_le_of_sub_mem.md#frag-2b40fd46), [`sub_mem_ofSize`](../Lengths.lean/18-sub_mem_ofSize-and-4-more.md#frag-935d30f7), [`mem_ofSize_mono`](../Lengths.lean/16-IsHead.star_head-and-4-more.md#frag-579ea20b), [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028), [`Gauge.one_le_loss`](../Correlations.lean/06-Gauge.one_le_loss.md#frag-424cb138)</sub>
+<sub>`frag:e20ee549` · L223–244 · uses [`skewMeasure_le_of_sub_mem`](../../../../Lib/General/Measure/QuadricDisintegration.lean/24-skewMeasure_le_of_sub_mem.md#frag-2b40fd46), [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`sub_mem_ofSize`](../Lengths.lean/18-sub_mem_ofSize-and-4-more.md#frag-935d30f7), [`mem_ofSize_mono`](../Lengths.lean/16-IsHead.star_head-and-4-more.md#frag-579ea20b), [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: e3fcba5d3181
 
 **Depends on:**
 - [`IsProjEmbedding`](24-IsProjEmbedding.md#frag-c0e04fbf)
+- [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`pull`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
@@ -68,7 +69,7 @@ protected lemma IsProjEmbedding.of_isPullback {T : Scheme} {p : Y ⟶ X} {t : Y 
     have h_over : (x ≫ p) ≫ s = (y ≫ p) ≫ s := by simp [h_sq.w, reassoc_of% h_base]
     exact h_sq.hom_ext (hL.eq_of_transition_eq hx hy h_coord h_over) h_base
 ```
-<sub>`frag:e50823fd` · L429–439 · uses [`IsProjEmbedding`](24-IsProjEmbedding.md#frag-c0e04fbf), [`pull`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357)</sub>
+<sub>`frag:e50823fd` · L429–439 · uses [`IsProjEmbedding`](24-IsProjEmbedding.md#frag-c0e04fbf), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`pull`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

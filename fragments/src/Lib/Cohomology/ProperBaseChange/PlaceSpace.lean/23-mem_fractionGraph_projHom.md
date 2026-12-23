@@ -37,6 +37,7 @@ content_hash: 91919a5e86cb
 **Source:** [`src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean` L354–359](../../../../../../src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean#L354-L359) · **File overview:** [PlaceSpace.lean](README.md)
 
 **Depends on:**
+- [`ResiduePlace`](05-ResiduePlace.md#frag-fcf48e6c)
 - [`fractionGraph`](10-fractionGraph.md#frag-a4f7a0b3)
 - [`projHom`](06-prodValuationRing-and-3-more.md#frag-041ba761)
 - [`mem_fractionGraph`](12-mem_fractionGraph.md#frag-6002022a)
@@ -63,7 +64,7 @@ lemma mem_fractionGraph_projHom {φ : of j.valuationSubring ⟶ C} (t : P)
     (t, φ ⟨t, h_mem⟩) ∈ fractionGraph (j.projHom ≫ φ) := by
   simp [mem_fractionGraph, numerator, denominator, h_mem]
 ```
-<sub>`frag:4567c8ee` · L354–359 · uses [`fractionGraph`](10-fractionGraph.md#frag-a4f7a0b3), [`projHom`](06-prodValuationRing-and-3-more.md#frag-041ba761), [`mem_fractionGraph`](12-mem_fractionGraph.md#frag-6002022a), [`numerator`](08-denominator-and-1-more.md#frag-c691d6ed), [`denominator`](08-denominator-and-1-more.md#frag-a7bc9f5c)</sub>
+<sub>`frag:4567c8ee` · L354–359 · uses [`ResiduePlace`](05-ResiduePlace.md#frag-fcf48e6c), [`fractionGraph`](10-fractionGraph.md#frag-a4f7a0b3), [`projHom`](06-prodValuationRing-and-3-more.md#frag-041ba761), [`mem_fractionGraph`](12-mem_fractionGraph.md#frag-6002022a), [`numerator`](08-denominator-and-1-more.md#frag-c691d6ed), [`denominator`](08-denominator-and-1-more.md#frag-a7bc9f5c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -92,7 +92,7 @@ TODO(agent): one line saying what this block is.
     ext <;> simp
   exact Gm.ext.mpr (congrArg Units.val (eq_and_eq_of_smul_unimodularRow_eq h_smul).left)
 ```
-<sub>`frag:2e8d72f7` · L685–692 · uses [`Gm`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/07-Gm.md#frag-62dcfe94), [`rowUnit`](27-rowUnit.md#frag-6598270d), [`unimodularRow`](24-projLinePow-and-3-more.md#frag-e88b8a30), [`projLine`](23-projLine.md#frag-8aee368c), [`unimodularRow_map`](29-unimodularRow_map.md#frag-bc457bbc), [`Gm.ext`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/08-Gm.ext.md#frag-602a6363), [`eq_and_eq_of_smul_unimodularRow_eq`](26-eq_and_eq_of_smul_unimodularRow_eq.md#frag-72788d36)</sub>
+<sub>`frag:2e8d72f7` · L685–692 · uses [`Gm`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/07-Gm.md#frag-62dcfe94), [`rowUnit`](27-rowUnit.md#frag-6598270d), [`projLine`](23-projLine.md#frag-8aee368c), [`unimodularRow`](24-projLinePow-and-3-more.md#frag-e88b8a30), [`unimodularRow_map`](29-unimodularRow_map.md#frag-bc457bbc), [`Gm.ext`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/08-Gm.ext.md#frag-602a6363), [`eq_and_eq_of_smul_unimodularRow_eq`](26-eq_and_eq_of_smul_unimodularRow_eq.md#frag-72788d36)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

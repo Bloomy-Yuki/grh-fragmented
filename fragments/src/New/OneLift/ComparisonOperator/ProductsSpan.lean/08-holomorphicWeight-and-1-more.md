@@ -37,9 +37,12 @@ content_hash: f91354cd78b9
 
 **Depends on:**
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`reducedHalfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-9e1a3e5e) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`DetIndex`, `FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-f309a0a9) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
 - [`polyMatrixCoeff_paddedMinorProd`](09-polyMatrixCoeff_paddedMinorProd.md#frag-7f57ffbd)
@@ -66,7 +69,7 @@ of `m`. -/
 noncomputable def holomorphicWeight (w : D.Φ) : D.CarrierIndex → ℤ :=
   (fun _ ↦ D.reducedHalfGap) ⊕ᵥ fun _ ↦ card (DetIndex j w) + D.r + 2 * D.m
 ```
-<sub>`frag:1eb99706` · L270–278 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`reducedHalfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-9e1a3e5e), [`DetIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-f309a0a9)</sub>
+<sub>`frag:1eb99706` · L270–278 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`reducedHalfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-9e1a3e5e), [`DetIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-f309a0a9), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +95,7 @@ place `w` (the sum of the column counts `colsPlus` of `untwistedDescentPair j`, 
 noncomputable def antiholomorphicWeight (w : D.Φ) : D.CarrierIndex → ℤ :=
   (fun _ ↦ 0) ⊕ᵥ fun _ ↦ card (DetIndex j w) + card (FirstFactorIndex j) + 2 * D.m
 ```
-<sub>`frag:4a75a7f2` · L281–286 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`DetIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-f309a0a9), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061)</sub>
+<sub>`frag:4a75a7f2` · L281–286 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`DetIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-f309a0a9), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

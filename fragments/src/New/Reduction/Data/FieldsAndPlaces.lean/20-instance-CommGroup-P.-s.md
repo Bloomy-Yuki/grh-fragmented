@@ -43,6 +43,7 @@ is a bijection, and the group law is carried over from $\operatorname{Gal}(E/K)$
 
 **Depends on:**
 - [`Φ`, `E`](15-E-and-3-more.md#frag-b6fd2bec)
+- [`New.Parameters`](02-New.Parameters.md#frag-672c2ade)
 - [`K`](13-K-and-1-more.md#frag-ae0a4037)
 - [`algHom_eq_of_mk_eq`](19-algHom_eq_of_mk_eq.md#frag-30a8f8d5)
 
@@ -72,7 +73,7 @@ instance : CommGroup (P.Φ s) :=
           exists_smul_eq_of_comap_eq (k := P.K) (by subsingleton)
         exact ⟨g⁻¹, hg⟩)).symm.commGroup
 ```
-<sub>`frag:f84990fd` · L297–309 · uses [`Φ`](15-E-and-3-more.md#frag-b6fd2bec), [`E`](15-E-and-3-more.md#frag-0b2fd2c5), [`K`](13-K-and-1-more.md#frag-ae0a4037), [`algHom_eq_of_mk_eq`](19-algHom_eq_of_mk_eq.md#frag-30a8f8d5)</sub>
+<sub>`frag:f84990fd` · L297–309 · uses [`Φ`](15-E-and-3-more.md#frag-b6fd2bec), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`E`](15-E-and-3-more.md#frag-0b2fd2c5), [`K`](13-K-and-1-more.md#frag-ae0a4037), [`algHom_eq_of_mk_eq`](19-algHom_eq_of_mk_eq.md#frag-30a8f8d5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

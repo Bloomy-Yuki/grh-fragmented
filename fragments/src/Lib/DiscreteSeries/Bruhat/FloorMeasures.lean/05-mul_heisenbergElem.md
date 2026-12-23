@@ -37,9 +37,11 @@ content_hash: d3e52caa8bec
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean` L131–155](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean#L131-L155) · **File overview:** [FloorMeasures.lean](README.md)
 
 **Depends on:**
+- [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`_root_.New.Floors.TraceOne.heisenbergElem`](02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b)
 - [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
-- [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`inclMatrix_mulVec_floor_block`](../FloorGroups.lean/27-inclMatrix_mulVec_floor_block.md#frag-d382cbb2) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`orbitPoint`](../FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -74,7 +76,7 @@ lemma mul_heisenbergElem (h : s ∈ floorGroup (a + 1)) :
     s * heisenbergElem a p =
       heisenbergElem a (s.val.val.toSquareBlockProp (a + 1 ≤ floorOf ·) *ᵥ p.1, p.2) * s := by
 ```
-<sub>`frag:d2cbff1a` · L131–139 · uses [`_root_.New.Floors.TraceOne.heisenbergElem`](02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894)</sub>
+<sub>`frag:d2cbff1a` · L131–139 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`_root_.New.Floors.TraceOne.heisenbergElem`](02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +111,7 @@ TODO(agent): one line saying what this block is.
   refine ext_iff_mulVec.2 fun w ↦ ?_
   simp [h_block, ← hv, ← mulVec_mulVec, mulVec_add, mulVec_smul, h_fix, h_coord, form_mulVec_mulVec]
 ```
-<sub>`frag:5ac033ef` · L141–155 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`inclMatrix_mulVec_floor_block`](../FloorGroups.lean/27-inclMatrix_mulVec_floor_block.md#frag-d382cbb2), [`orbitPoint`](../FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`mem_partialUnitriangularGroup_succ_iff`](../FloorGroups.lean/17-mem_partialUnitriangularGroup_succ_iff.md#frag-faab3b29), [`_root_.New.mem_partialUnitriangularGroup_of_mem_floorGroup`](../FloorGroups.lean/20-partialUnitriangularGroup_inf_floorGroup_last-and-1-more.md#frag-0e36f5a0) +3 more</sub>
+<sub>`frag:5ac033ef` · L141–155 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`inclMatrix_mulVec_floor_block`](../FloorGroups.lean/27-inclMatrix_mulVec_floor_block.md#frag-d382cbb2), [`orbitPoint`](../FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

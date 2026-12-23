@@ -44,6 +44,7 @@ content_hash: 2a9bbeb678c8
 - [`QuadField.area_eq_of_eq_scaledIdeal`](../../../../Lib/CM/GoodReduction.lean/15-QuadField.area_eq_of_eq_scaledIdeal.md#frag-b3078424) · `src/Lib/CM/GoodReduction.lean`
 - [`latticeModule_cmCurve`](../TightFrames.lean/03-latticeModule_cmCurve.md#frag-a4773964) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`norm_gal_periodFactor_div_mul_areaScale_sq`](../IntegralVacuum.lean/26-norm_gal_periodFactor_div_mul_areaScale_sq.md#frag-3f98f17d) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`PeriodPair.area`](../../../../Lib/CM/Sigma/Basic.lean/03-PeriodPair.area-and-2-more.md#frag-2a588ca5) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
 - [`norm_conj_piMBar_mul_jetScale_sq`](../../Sharpness/Cases.lean/05-piMBar_mul_conj-and-3-more.md#frag-95c4ad5c) · `src/New/Derivatives/Sharpness/Cases.lean`
@@ -99,7 +100,7 @@ end Parameters
 
 end New
 ```
-<sub>`frag:b1ca885c` · L153–166 · uses [`cmCurve`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-fb041714), [`cmPeriod`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-592a470f), [`CMLattice.area_eq_of_a₁_eq`](05-CMLattice.area_eq_of_a1_eq.md#frag-42f7f542), [`QuadField.area_eq_of_eq_scaledIdeal`](../../../../Lib/CM/GoodReduction.lean/15-QuadField.area_eq_of_eq_scaledIdeal.md#frag-b3078424), [`latticeModule_cmCurve`](../TightFrames.lean/03-latticeModule_cmCurve.md#frag-a4773964), [`norm_gal_periodFactor_div_mul_areaScale_sq`](../IntegralVacuum.lean/26-norm_gal_periodFactor_div_mul_areaScale_sq.md#frag-3f98f17d), [`jetScale`](../TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75)</sub>
+<sub>`frag:b1ca885c` · L153–166 · uses [`cmCurve`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-fb041714), [`cmPeriod`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-592a470f), [`CMLattice.area_eq_of_a₁_eq`](05-CMLattice.area_eq_of_a1_eq.md#frag-42f7f542), [`QuadField.area_eq_of_eq_scaledIdeal`](../../../../Lib/CM/GoodReduction.lean/15-QuadField.area_eq_of_eq_scaledIdeal.md#frag-b3078424), [`latticeModule_cmCurve`](../TightFrames.lean/03-latticeModule_cmCurve.md#frag-a4773964), [`norm_gal_periodFactor_div_mul_areaScale_sq`](../IntegralVacuum.lean/26-norm_gal_periodFactor_div_mul_areaScale_sq.md#frag-3f98f17d), [`jetScale`](../TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75), [`PeriodPair.area`](../../../../Lib/CM/Sigma/Basic.lean/03-PeriodPair.area-and-2-more.md#frag-2a588ca5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

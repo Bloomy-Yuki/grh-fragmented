@@ -38,6 +38,9 @@ content_hash: fdbd2a0b9b63
 
 **Depends on:**
 - [`Agrees`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-42b11419) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`ResidueGL`, `G`, `Classes`, `M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`meetNorm`](../../Unfolding/Climbing.lean/10-MeetsAt-and-1-more.md#frag-f983a917) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`termsOver`, `translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
@@ -45,7 +48,6 @@ content_hash: fdbd2a0b9b63
 - [`discriminant`](../Discriminants.lean/18-discriminant.md#frag-9e2f6d2d) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
 - [`commonLink`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`commonPart`, `linkCorank`, `levelGauge`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-33f826c6) · `src/New/Spanning/RemainingTerms/Data.lean`
-- [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`one_le_meetNorm`](../../Unfolding/Climbing.lean/13-one_le_meetNorm.md#frag-50559ca6) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) · `src/New/Spanning/Bessel/Basic.lean`
 - [`linkCorank_eq_zero_iff`](03-linkCorank_eq_zero_iff.md#frag-b11de893)
@@ -118,7 +120,7 @@ lemma torsionIndex_mul_discriminant_commonPart_le (h_agrees : S.Agrees s)
       (2 / S.M) ^ (2 * S.linkCorank γ γ' * numInfPlaces E) *
         (S.levelGauge j c c' γ * S.levelGauge j' c c' γ') := by
 ```
-<sub>`frag:4391acd8` · L387–411 · uses [`Agrees`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-42b11419), [`meetNorm`](../../Unfolding/Climbing.lean/10-MeetsAt-and-1-more.md#frag-f983a917), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`torsionIndex`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-01d87d9a), [`translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`discriminant`](../Discriminants.lean/18-discriminant.md#frag-9e2f6d2d), [`commonLink`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9) +4 more</sub>
+<sub>`frag:4391acd8` · L387–411 · uses [`Agrees`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-42b11419), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`meetNorm`](../../Unfolding/Climbing.lean/10-MeetsAt-and-1-more.md#frag-f983a917), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -190,7 +192,7 @@ TODO(agent): one line saying what this block is.
       exacts [D.discriminant_sq_mul_le, D'.discriminant_sq_mul_le]
     _ = _ := by ring
 ```
-<sub>`frag:a537ad11` · L413–464 · uses [`linkCorank`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-c33559b8), [`meetNorm`](../../Unfolding/Climbing.lean/10-MeetsAt-and-1-more.md#frag-f983a917), [`one_le_meetNorm`](../../Unfolding/Climbing.lean/13-one_le_meetNorm.md#frag-50559ca6), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`linkCorank_eq_zero_iff`](03-linkCorank_eq_zero_iff.md#frag-b11de893), [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`termDisc_eq_zero_iff_of_link_eq`](05-termDisc_eq_zero_iff_of_link_eq.md#frag-1eed545f), [`LinkSplitting`](../Cut.lean/13-LinkSplitting.md#frag-20251d27) +11 more</sub>
+<sub>`frag:a537ad11` · L413–464 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`linkCorank`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-c33559b8), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`meetNorm`](../../Unfolding/Climbing.lean/10-MeetsAt-and-1-more.md#frag-f983a917), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`one_le_meetNorm`](../../Unfolding/Climbing.lean/13-one_le_meetNorm.md#frag-50559ca6), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

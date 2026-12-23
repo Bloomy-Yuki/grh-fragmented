@@ -37,8 +37,12 @@ content_hash: f3c7ec07f881
 
 **Depends on:**
 - [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`OrthogonalSum`](20-OrthogonalSum.md#frag-5e1c7efb)
 
 **Used by:**
+- [`isVacuum_vacuumFn`](../AdelicRepresentation.lean/06-weilMultiplier-and-3-more.md#frag-6a9ce06a) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`dataInner_vacElem_rho_vacElem`](../AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-c8273ecb) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`OrthogonalSum.measurePreserving_equiv`](24-OrthogonalSum.measurePreserving_equiv-and-1-more.md#frag-65534f6b)
 <!-- /frag:links -->
 
@@ -57,7 +61,7 @@ TODO(agent): one line saying what this block is.
 lemma OrthogonalSum.isVacuum [LocallyCompactSpace W₁] [LocallyCompactSpace W₂] :
     H.IsVacuum ((μ₁.prod μ₂).map S.equiv) e := by
 ```
-<sub>`frag:54d30e44` · L565–569 · uses [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a)</sub>
+<sub>`frag:54d30e44` · L565–569 · uses [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`OrthogonalSum`](20-OrthogonalSum.md#frag-5e1c7efb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +104,7 @@ TODO(agent): one line saying what this block is.
         rw [integrable_map_measure (by fun_prop) (by fun_prop)]
         simpa [Function.comp_def, vac_equiv] using h₁.integrable.mul_prod h₂.integrable }
 ```
-<sub>`frag:8bd87c30` · L571–593 · uses [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a)</sub>
+<sub>`frag:8bd87c30` · L571–593 · uses [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`OrthogonalSum`](20-OrthogonalSum.md#frag-5e1c7efb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

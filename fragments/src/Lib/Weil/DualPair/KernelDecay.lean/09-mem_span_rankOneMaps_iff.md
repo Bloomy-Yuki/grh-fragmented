@@ -38,6 +38,7 @@ content_hash: 9b9cd2fb0300
 **Depends on:**
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`Space.rankOneMaps`](02-Space.rankOneMaps.md#frag-1c0b442b)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`matrixToVec`, `vecToMatrix`](../Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`kronecker_mulVec_eq_matrixToVec`](../WeilAction.lean/05-kronecker_mulVec_eq_matrixToVec.md#frag-51f9e559) · `src/Lib/Weil/DualPair/WeilAction.lean`
 
@@ -61,7 +62,7 @@ lemma mem_span_rankOneMaps_iff {d : Matrix n' n' E} (hd : IsUnit d) {c : Matrix 
     γ ∈ Submodule.span E (Set.range (S.rankOneMaps d c).col) ↔
       ∃ z : Matrix n' q E, matrixToVec (z * (cᴴ * S.J)) = γ := by
 ```
-<sub>`frag:a971e41b` · L230–235 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space.rankOneMaps`](02-Space.rankOneMaps.md#frag-1c0b442b), [`matrixToVec`](../Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9)</sub>
+<sub>`frag:a971e41b` · L230–235 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space.rankOneMaps`](02-Space.rankOneMaps.md#frag-1c0b442b), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`matrixToVec`](../Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

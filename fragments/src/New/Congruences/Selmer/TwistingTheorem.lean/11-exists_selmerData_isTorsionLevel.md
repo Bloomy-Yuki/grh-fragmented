@@ -58,6 +58,7 @@ content_hash: c91cc5ab463f
 - [`localRelations`](../SelmerData.lean/07-localRelations.md#frag-38b65c5b) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`β`](../SelmerData.lean/05-globalTerm-and-4-more.md#frag-315d0bef) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`frequently_lt_card_residueField`](../../../../Lib/General/NumberTheory/LargeResidueField.lean/07-frequently_lt_card_residueField.md#frag-73a805b1) · `src/Lib/General/NumberTheory/LargeResidueField.lean`
+- [`IsMainSummandLike.eventually_exists_selmerDatum`](../MainSummands.lean/15-IsMainSummandLike.eventually_exists_selmerDatum.md#frag-e26b9bf2) · `src/New/Congruences/Selmer/MainSummands.lean`
 
 **Used by:**
 - [`exists_mFoldTwist_hasDivisibleSelmerLengthLe`](12-exists_mFoldTwist_hasDivisibleSelmerLengthLe.md#frag-2b94ecbc)
@@ -100,7 +101,7 @@ lemma exists_selmerData_isTorsionLevel {ℓ : ℕ} [ThePrime ℓ] {P : Parameter
       (∀ i : I, O.normLength (T i).β ≤ c) ∧
       IsTorsionLevel T (c + 2) := by
 ```
-<sub>`frag:41c1cbeb` · L308–334 · uses [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsMainSummandLike`](../../GaloisRepresentations/SelmerHypotheses.lean/26-IsMainSummandLike.md#frag-ee094026), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +13 more</sub>
+<sub>`frag:41c1cbeb` · L308–334 · uses [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsMainSummandLike`](../../GaloisRepresentations/SelmerHypotheses.lean/26-IsMainSummandLike.md#frag-ee094026), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -148,7 +149,7 @@ TODO(agent): one line saying what this block is.
 
 end Lemmas
 ```
-<sub>`frag:fc3572e8` · L336–363 · uses [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`badPlaces`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-1ec77384), [`FinPlace.isPlaceOver_placeOver`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/11-FinPlace.isPlaceOver_placeOver.md#frag-a058cfc1), [`Selmer.IsLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/23-Selmer.IsLatticeIn.md#frag-0bf7ed60), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`placesAboveM`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-e8697966) +7 more</sub>
+<sub>`frag:fc3572e8` · L336–363 · uses [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`badPlaces`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-1ec77384), [`FinPlace.isPlaceOver_placeOver`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/11-FinPlace.isPlaceOver_placeOver.md#frag-a058cfc1), [`Selmer.IsLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/23-Selmer.IsLatticeIn.md#frag-0bf7ed60), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`placesAboveM`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-e8697966) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

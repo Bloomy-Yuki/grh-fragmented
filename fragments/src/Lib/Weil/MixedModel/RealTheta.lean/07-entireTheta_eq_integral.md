@@ -37,9 +37,10 @@ content_hash: 8121b9edb96c
 
 **Depends on:**
 - [`projReal`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-b046fec5) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝒮`, `realVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`entireTheta`](05-entireTheta.md#frag-a7516955)
 - [`realVac`](../../Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554) · `src/Lib/Weil/Fock/Basic.lean`
-- [`realVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-6bd055e9) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 - [`realHeisenbergOp`, `vacVector`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-3aeb96c5) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -71,7 +72,7 @@ lemma entireTheta_eq_integral (hs : s = 1) (h_projReal : V.projReal f = f)
       Complex.exp (∑ p : NumberField.InfinitePlace E × n, y p * conj (w p)) *
         (realVac w * f (realVec w)) ∂normalizedVolume (NumberField.InfinitePlace E × n) := by
 ```
-<sub>`frag:62e130e7` · L174–181 · uses [`projReal`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-b046fec5), [`entireTheta`](05-entireTheta.md#frag-a7516955), [`realVac`](../../Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554), [`realVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-6bd055e9), [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342)</sub>
+<sub>`frag:62e130e7` · L174–181 · uses [`projReal`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-b046fec5), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`entireTheta`](05-entireTheta.md#frag-a7516955), [`realVac`](../../Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554), [`realVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-6bd055e9), [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +107,7 @@ TODO(agent): one line saying what this block is.
   congr with w
   field_simp
 ```
-<sub>`frag:48add9cd` · L183–197 · uses [`realVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-6bd055e9), [`realHeisenbergOp`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-3aeb96c5), [`vacVector`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342), [`theta_integrated`](04-eq_zero_of_integrated_eq_zero-and-2-more.md#frag-b6297aa6), [`integrated_realHeisenbergOp`](../../Construction/VacuumProjections.lean/06-integrated_realHeisenbergOp.md#frag-8ee6f6b6), [`theta_rho`](../../Construction/AdelicRepresentation.lean/50-theta_rho-and-1-more.md#frag-e0459b52) +4 more</sub>
+<sub>`frag:48add9cd` · L183–197 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`realVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-6bd055e9), [`realHeisenbergOp`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-3aeb96c5), [`vacVector`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342), [`theta_integrated`](04-eq_zero_of_integrated_eq_zero-and-2-more.md#frag-b6297aa6) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

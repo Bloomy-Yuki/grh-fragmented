@@ -42,6 +42,7 @@ content_hash: baf9cedf1ff0
 
 **Used by:**
 - [`pow_sub_one_smul_apply_eq_zero_of_mem_decompGroup`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/09-pow_sub_one_smul_apply_eq_zero_of_mem_decompGroup.md#frag-78fe7ff8) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`apply_eq_zero_of_toAlgAut_eq_conj`](../../../Cyclotomic/OddSha.lean/12-apply_eq_zero_of_toAlgAut_eq_conj.md#frag-1bf3ea51) · `src/Lib/Cyclotomic/OddSha.lean`
 - [`shaOdd`](12-shaOdd.md#frag-32464a5f)
 - [`mem_shaOdd`](13-mem_shaOdd.md#frag-c91ab9c3)
 - [`component`](16-inertiaOff-and-3-more.md#frag-b1f8deee)

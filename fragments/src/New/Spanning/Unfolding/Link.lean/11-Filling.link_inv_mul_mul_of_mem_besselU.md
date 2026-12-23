@@ -38,6 +38,8 @@ content_hash: 8c2d51ea7f2d
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) · `src/New/Spanning/Bessel/Basic.lean`
 - [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`orthogonal_isotropicFramePair_iff`](04-orthogonal_isotropicFramePair_iff.md#frag-8e298a3d)
@@ -67,7 +69,7 @@ on the middle space. Then the link of `u⁻¹ γ u'` is the link of `γ`. -/
 lemma Filling.link_inv_mul_mul_of_mem_besselU {γ u u' : T.G} (hu : u ∈ besselU)
     (hu' : u' ∈ besselU) : link (u⁻¹ * γ * u') = link γ := by
 ```
-<sub>`frag:b6e0fbb2` · L232–236 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d)</sub>
+<sub>`frag:b6e0fbb2` · L232–236 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ TODO(agent): one line saying what this block is.
   exact le_antisymm (by simpa [mul_assoc] using h_le (g := u⁻¹ * γ * u') hu hu')
     (by simpa using h_le (g := γ) (inv_mem hu) (inv_mem hu'))
 ```
-<sub>`frag:06025853` · L238–252 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`orthogonal_isotropicFramePair_iff`](04-orthogonal_isotropicFramePair_iff.md#frag-8e298a3d), [`mulVec_apply_inr_of_mem_besselU`](10-mulVec_apply_inr_of_mem_besselU.md#frag-ebbfcba1), [`linkMatrix_mulVec`](03-linkMatrix_mulVec.md#frag-49fe6fb9)</sub>
+<sub>`frag:06025853` · L238–252 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`orthogonal_isotropicFramePair_iff`](04-orthogonal_isotropicFramePair_iff.md#frag-8e298a3d), [`mulVec_apply_inr_of_mem_besselU`](10-mulVec_apply_inr_of_mem_besselU.md#frag-ebbfcba1), [`linkMatrix_mulVec`](03-linkMatrix_mulVec.md#frag-49fe6fb9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

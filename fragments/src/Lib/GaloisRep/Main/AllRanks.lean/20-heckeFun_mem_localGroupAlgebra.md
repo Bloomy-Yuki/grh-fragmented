@@ -38,9 +38,12 @@ content_hash: 71d1333239cd
 
 **Depends on:**
 - [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-47388c06) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`localGroupAlgebra`](16-localGroupAlgebra-and-2-more.md#frag-b1a07e28)
 - [`ofSplitPlace_mem_supportedOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-22391ddb) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -68,7 +71,7 @@ lemma heckeFun_mem_localGroupAlgebra {G : Type*} [Group G] (hw : w.IsSplit)
     heckeFun (((V.formTranslation κ).comp (ofSplitPlace hw)).comp θ) K (indicator s 1) ∈
       localGroupAlgebra w := by
 ```
-<sub>`frag:f857d7b0` · L678–684 · uses [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-47388c06), [`Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`localGroupAlgebra`](16-localGroupAlgebra-and-2-more.md#frag-b1a07e28)</sub>
+<sub>`frag:f857d7b0` · L678–684 · uses [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-47388c06), [`Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +100,7 @@ TODO(agent): one line saying what this block is.
     simpa [hq] using h_gen
   · simp [hq]
 ```
-<sub>`frag:7d8c5571` · L686–694 · uses [`Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`localGroupAlgebra`](16-localGroupAlgebra-and-2-more.md#frag-b1a07e28), [`ofSplitPlace_mem_supportedOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-22391ddb)</sub>
+<sub>`frag:7d8c5571` · L686–694 · uses [`Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`localGroupAlgebra`](16-localGroupAlgebra-and-2-more.md#frag-b1a07e28), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ofSplitPlace_mem_supportedOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-22391ddb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

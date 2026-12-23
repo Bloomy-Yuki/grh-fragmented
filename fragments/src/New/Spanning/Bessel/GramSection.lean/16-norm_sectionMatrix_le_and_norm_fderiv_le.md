@@ -38,6 +38,7 @@ content_hash: 098cfe1aed66
 
 **Depends on:**
 - [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsBoundedInCell`](03-IsBoundedInCell.md#frag-2bdd94a2)
 - [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5)
 - [`norm_fderiv_sectionMatrix_le`](15-norm_fderiv_sectionMatrix_le.md#frag-c59f80a4)
@@ -67,7 +68,7 @@ lemma norm_sectionMatrix_le_and_norm_fderiv_le {Z : 𝔰.FrameMatrix} {P r : ℝ
   ⟨(hball Z (mem_ball_self hr)).norm_sectionMatrix_le_pow hP,
     norm_fderiv_sectionMatrix_le hr hP hball⟩
 ```
-<sub>`frag:4de71411` · L356–366 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`IsBoundedInCell`](03-IsBoundedInCell.md#frag-2bdd94a2), [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5), [`norm_fderiv_sectionMatrix_le`](15-norm_fderiv_sectionMatrix_le.md#frag-c59f80a4)</sub>
+<sub>`frag:4de71411` · L356–366 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsBoundedInCell`](03-IsBoundedInCell.md#frag-2bdd94a2), [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5), [`norm_fderiv_sectionMatrix_le`](15-norm_fderiv_sectionMatrix_le.md#frag-c59f80a4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: cdc0eacde76a
 
 **Depends on:**
 - [`FitsParams`](../../../UpperBound/Objects/AuxiliaryPair.lean/38-FitsParams.md#frag-021606db) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`HyperplaneSumsAnnihilate`](../BottomOfTower.lean/73-blockAction-and-1-more.md#frag-f4e45f6d) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`normalizedDescent`](../../../UpperBound/Objects/AuxiliaryPair.lean/21-normalizedDescent.md#frag-a4acd2ba) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
@@ -123,7 +124,7 @@ lemma stdClassSum_gramForm_kernelVector_eq_zero (hO_fits : O.FitsParams l₀)
     stdClassSum K (fun h : Gf E l ↦
       gramForm (C (kernelVector O b 𝔪 Ψ κ g h)) (Ξ (U.block ε (h₁, h) * x))) = 0 := by
 ```
-<sub>`frag:d76b5a65` · L403–432 · uses [`FitsParams`](../../../UpperBound/Objects/AuxiliaryPair.lean/38-FitsParams.md#frag-021606db), [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`HyperplaneSumsAnnihilate`](../BottomOfTower.lean/73-blockAction-and-1-more.md#frag-f4e45f6d), [`normalizedDescent`](../../../UpperBound/Objects/AuxiliaryPair.lean/21-normalizedDescent.md#frag-a4acd2ba), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`heckePolyOnForms`](../../../UpperBound/Objects/AuxiliaryPair.lean/22-heckePolyOnForms.md#frag-ab5ce5ac), [`liftHeckeRoot`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-0729d9a6), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) +21 more</sub>
+<sub>`frag:d76b5a65` · L403–432 · uses [`FitsParams`](../../../UpperBound/Objects/AuxiliaryPair.lean/38-FitsParams.md#frag-021606db), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`HyperplaneSumsAnnihilate`](../BottomOfTower.lean/73-blockAction-and-1-more.md#frag-f4e45f6d), [`normalizedDescent`](../../../UpperBound/Objects/AuxiliaryPair.lean/21-normalizedDescent.md#frag-a4acd2ba), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`heckePolyOnForms`](../../../UpperBound/Objects/AuxiliaryPair.lean/22-heckePolyOnForms.md#frag-ab5ce5ac), [`liftHeckeRoot`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-0729d9a6) +22 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -173,7 +174,7 @@ TODO(agent): one line saying what this block is.
       congrArg (fun φ : AlgForm n O.columnCount O.detExp ↦ φ.val (U.block ε (h₁, h) * x)) (hΞ k hk)
   simp only [h_kernel, h_form]
 ```
-<sub>`frag:7c6eb888` · L434–463 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`modDatum`](../../../../Lib/Weil/DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-431e8323), [`polyVector`](../../../../Lib/Weil/Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`fockLetters`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-49e06fad), [`nablaBasis`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-3157a181), [`projOn`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600) +25 more</sub>
+<sub>`frag:7c6eb888` · L434–463 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`modDatum`](../../../../Lib/Weil/DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-431e8323), [`polyVector`](../../../../Lib/Weil/Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`fockLetters`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-49e06fad), [`nablaBasis`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-3157a181) +26 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

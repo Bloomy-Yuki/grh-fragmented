@@ -37,6 +37,7 @@ content_hash: f418e7155c25
 
 **Depends on:**
 - [`LocField`, `LocInt`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
 - [`exists_isAnnihilatingRow_of_max`](19-exists_isAnnihilatingRow_of_max.md#frag-18b626e0)
@@ -67,7 +68,7 @@ structure IsAnnihilatingRow (ι : r ↪ n) (chosen : Prop) (x : Matrix n r (LocF
   /-- At a place that is not chosen the part `λ'` of the row is zero modulo `w`. -/
   residue_eq_zero : ¬chosen → ∀ a : n, a ∉ Set.range ι → residue (LocInt w) (l a) = 0
 ```
-<sub>`frag:5791b359` · L308–318 · uses [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`LocInt`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8)</sub>
+<sub>`frag:5791b359` · L308–318 · uses [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocInt`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

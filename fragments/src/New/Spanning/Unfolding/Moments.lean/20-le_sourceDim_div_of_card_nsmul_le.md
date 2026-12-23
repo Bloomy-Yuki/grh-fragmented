@@ -37,6 +37,9 @@ content_hash: 14b9367cfdd8
 **Source:** [`src/New/Spanning/Unfolding/Moments.lean` L483–493](../../../../../../src/New/Spanning/Unfolding/Moments.lean#L483-L493) · **File overview:** [Moments.lean](README.md)
 
 **Depends on:**
+- [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`identitySecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-bad32240) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -68,7 +71,7 @@ lemma le_sourceDim_div_of_card_nsmul_le {y : ℝ}
     ← div_eq_inv_mul] at h_le
   exact le_of_mul_le_mul_left h_le (Nat.cast_pos.2 Nat.card_pos)
 ```
-<sub>`frag:800caa7b` · L483–493 · uses [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`identitySecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-bad32240), [`sourceDim`](../Setup.lean/17-besselFn-and-3-more.md#frag-85538693)</sub>
+<sub>`frag:800caa7b` · L483–493 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`identitySecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-bad32240), [`sourceDim`](../Setup.lean/17-besselFn-and-3-more.md#frag-85538693)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

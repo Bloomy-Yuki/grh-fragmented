@@ -37,7 +37,9 @@ content_hash: 228e1b19632f
 
 **Depends on:**
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
-- [`G`, `latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`, `Classes`, `latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`classUnipotent₀`, `translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.MiddleIndex`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameMiddle`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-360c031d) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
@@ -46,7 +48,7 @@ content_hash: 228e1b19632f
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form.frameGram`, `frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameImage_translateByClassReps`](../../Unfolding/Terms.lean/26-frameImage_translateByClassReps.md#frag-b9d468df) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`coe_translateByClassReps`](../../Unfolding/BesselLevelStructure.lean/10-classBasis_eq_latticeBasis_mul_classRep-and-5-more.md#frag-ba8c9e30) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`classCoord`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6a845f93) · `src/New/Spanning/Unfolding/Terms.lean`
@@ -82,7 +84,7 @@ lemma col_frameMiddle_sub_mem {δ : S.G E}
       S.ideleM • colLattice (Ô E)
         (isotropicRows ((S.latticeMiddle (𝔸f E)).frameGram (S.translateByClassReps c c' γ)))ᴴ := by
 ```
-<sub>`frag:1e0cac9c` · L93–103 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`frameMiddle`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-360c031d), [`translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`ideleM`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8d2c778d), [`colLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-643fe847) +4 more</sub>
+<sub>`frag:1e0cac9c` · L93–103 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`frameMiddle`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-360c031d) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -133,7 +135,7 @@ TODO(agent): one line saying what this block is.
   rw [h_diff]
   simp [row, g, mulVec_eq_sum, h_star, ← Units.smul_def, mul_comm]
 ```
-<sub>`frag:2923f866` · L105–135 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`frameImage_translateByClassReps`](../../Unfolding/Terms.lean/26-frameImage_translateByClassReps.md#frag-b9d468df), [`coe_translateByClassReps`](../../Unfolding/BesselLevelStructure.lean/10-classBasis_eq_latticeBasis_mul_classRep-and-5-more.md#frag-ba8c9e30), [`classCoord`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6a845f93), [`frameImage_mul_of_mem_besselU0`](../../Unfolding/Terms.lean/06-frameImage_mul-and-1-more.md#frag-afea8a29) +11 more</sub>
+<sub>`frag:2923f866` · L105–135 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

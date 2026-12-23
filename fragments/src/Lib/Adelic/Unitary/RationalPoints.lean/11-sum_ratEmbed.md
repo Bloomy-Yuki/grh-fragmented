@@ -36,6 +36,7 @@ content_hash: 916abcf56f29
 **Source:** [`src/Lib/Adelic/Unitary/RationalPoints.lean` L218–229](../../../../../../src/Lib/Adelic/Unitary/RationalPoints.lean#L218-L229) · **File overview:** [RationalPoints.lean](README.md)
 
 **Depends on:**
+- [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`sum`](../ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`G.sum`](../ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`ratEmbed`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -71,7 +72,7 @@ lemma sum_ratEmbed (γ : U V.J × U W.J) :
     _ = _ := by simp [sum, blockGL, U.sum, fromBlocks_map, fromBlocks_multiply,
       adeleMatrix_ratEmbed]
 ```
-<sub>`frag:637ca5c1` · L218–229 · uses [`sum`](../ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`G.sum`](../ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5), [`ratEmbed`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`G.ext_adeleMatrix`](../WeakApproximation.lean/03-G.ext_adeleMatrix-and-1-more.md#frag-70066ef5), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`adeleMatrix_ratEmbed`](../../Adeles/StrongApproximation.lean/03-adeleMatrix_ratEmbed.md#frag-52db25eb), [`blockGL`](../ComponentsAndBlockSums.lean/21-blockGL.md#frag-51bb7796)</sub>
+<sub>`frag:637ca5c1` · L218–229 · uses [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1), [`sum`](../ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`G.sum`](../ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5), [`ratEmbed`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`G.ext_adeleMatrix`](../WeakApproximation.lean/03-G.ext_adeleMatrix-and-1-more.md#frag-70066ef5), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`adeleMatrix_ratEmbed`](../../Adeles/StrongApproximation.lean/03-adeleMatrix_ratEmbed.md#frag-52db25eb), [`blockGL`](../ComponentsAndBlockSums.lean/21-blockGL.md#frag-51bb7796)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,7 +36,7 @@ content_hash: f79ca79cca33
 **Source:** [`src/Lib/PadicComparison/ToricTower.lean` L163–208](../../../../../src/Lib/PadicComparison/ToricTower.lean#L163-L208) · **File overview:** [ToricTower.lean](README.md)
 
 **Depends on:**
-- [`TimesBNat.fst`, `TimesBNat.incl`, `TimesBNat.natWithShift`, `TimesBNat.shiftEnd`, `TimesBNat`](02-TimesBNat-and-5-more.md#frag-030d1882)
+- [`TimesBNat.fst`, `TimesBNat.incl`, `TimesBNat`, `TimesBNat.natWithShift`, `TimesBNat.shiftEnd`](02-TimesBNat-and-5-more.md#frag-030d1882)
 - [`TimesBNat.shiftEnd_naturality`](05-TimesBNat.shiftEnd_naturality.md#frag-a24da9b8)
 - [`Comparison.id`](../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-ea07a652) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`wangRetraction`](04-wangRetraction.md#frag-9d2e2bd9)
@@ -73,7 +73,7 @@ lemma TimesBNat.shortExact_induced :
         fun _ _ f ↦ shiftEnd_naturality Y f⟩)
       w) := by
 ```
-<sub>`frag:fcebdfce` · L163–176 · uses [`TimesBNat.fst`](02-TimesBNat-and-5-more.md#frag-030d1882), [`TimesBNat.incl`](02-TimesBNat-and-5-more.md#frag-1d317250), [`TimesBNat.natWithShift`](02-TimesBNat-and-5-more.md#frag-7501a390), [`TimesBNat.shiftEnd`](02-TimesBNat-and-5-more.md#frag-37db9578), [`TimesBNat`](02-TimesBNat-and-5-more.md#frag-6f34d434), [`TimesBNat.shiftEnd_naturality`](05-TimesBNat.shiftEnd_naturality.md#frag-a24da9b8)</sub>
+<sub>`frag:fcebdfce` · L163–176 · uses [`TimesBNat.fst`](02-TimesBNat-and-5-more.md#frag-030d1882), [`TimesBNat.incl`](02-TimesBNat-and-5-more.md#frag-1d317250), [`TimesBNat`](02-TimesBNat-and-5-more.md#frag-6f34d434), [`TimesBNat.natWithShift`](02-TimesBNat-and-5-more.md#frag-7501a390), [`TimesBNat.shiftEnd`](02-TimesBNat-and-5-more.md#frag-37db9578), [`TimesBNat.shiftEnd_naturality`](05-TimesBNat.shiftEnd_naturality.md#frag-a24da9b8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +124,7 @@ TODO(agent): one line saying what this block is.
   exact shortExact_of_app (fun A ↦ (h_short A.1).ab_injective_f)
     (fun A ↦ exact_of_shortComplex_exact (h_short A.1).exact) fun A ↦ (h_short A.1).ab_surjective_g
 ```
-<sub>`frag:55d2b9e5` · L178–208 · uses [`TimesBNat.shiftEnd`](02-TimesBNat-and-5-more.md#frag-37db9578), [`Comparison.id`](../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-ea07a652), [`wangRetraction`](04-wangRetraction.md#frag-9d2e2bd9), [`shortExact_of_app`](../../Cohomology/Etale/Basic.lean/59-shortExact_of_app.md#frag-881f5032), [`exact_of_shortComplex_exact`](../../General/Algebra/LongExactSequences.lean/10-Comparison.bijective_iff_of_comm_sq-and-1-more.md#frag-ee26d204)</sub>
+<sub>`frag:55d2b9e5` · L178–208 · uses [`TimesBNat.shiftEnd`](02-TimesBNat-and-5-more.md#frag-37db9578), [`TimesBNat`](02-TimesBNat-and-5-more.md#frag-6f34d434), [`Comparison.id`](../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-ea07a652), [`wangRetraction`](04-wangRetraction.md#frag-9d2e2bd9), [`shortExact_of_app`](../../Cohomology/Etale/Basic.lean/59-shortExact_of_app.md#frag-881f5032), [`exact_of_shortComplex_exact`](../../General/Algebra/LongExactSequences.lean/10-Comparison.bijective_iff_of_comm_sq-and-1-more.md#frag-ee26d204)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

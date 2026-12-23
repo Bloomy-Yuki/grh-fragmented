@@ -39,6 +39,8 @@ content_hash: 51bece91d45a
 
 **Depends on:**
 - [`Φ`, `E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`inducedPlace`](../MarkedPrimes.lean/02-inducedPlace.md#frag-d7cab9e8) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`nonInducedPlaces`](02-nonInducedPlaces.md#frag-dadef0a9)
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -64,7 +66,7 @@ lemma star_inducedPlace_mem_nonInducedPlaces (τ : D.Φ) :
     star (D.inducedPlace τ) ∈ D.nonInducedPlaces := by
   classical exact mem_image_of_mem _ (mem_univ τ)
 ```
-<sub>`frag:77145baa` · L41–43 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`inducedPlace`](../MarkedPrimes.lean/02-inducedPlace.md#frag-d7cab9e8), [`nonInducedPlaces`](02-nonInducedPlaces.md#frag-dadef0a9)</sub>
+<sub>`frag:77145baa` · L41–43 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`inducedPlace`](../MarkedPrimes.lean/02-inducedPlace.md#frag-d7cab9e8), [`nonInducedPlaces`](02-nonInducedPlaces.md#frag-dadef0a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +90,7 @@ lemma natCast_mem_of_mem_nonInducedPlaces {w : FinPlace D.E} (hw : w ∈ D.nonIn
     ↑D.N ∈ w.asIdeal := by
   grind [p_mem_inducedPlace, mem_star_place, star_natCast, nonInducedPlaces]
 ```
-<sub>`frag:9786d45d` · L46–49 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`nonInducedPlaces`](02-nonInducedPlaces.md#frag-dadef0a9), [`p_mem_inducedPlace`](../MarkedPrimes.lean/12-IsSmallNonsplit.not_dvd_M_mul_N-and-3-more.md#frag-1fc03042), [`mem_star_place`](../../../../Lib/Adelic/Adeles/Basic.lean/31-mem_star_place.md#frag-726c9f20)</sub>
+<sub>`frag:9786d45d` · L46–49 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`nonInducedPlaces`](02-nonInducedPlaces.md#frag-dadef0a9), [`p_mem_inducedPlace`](../MarkedPrimes.lean/12-IsSmallNonsplit.not_dvd_M_mul_N-and-3-more.md#frag-1fc03042), [`mem_star_place`](../../../../Lib/Adelic/Adeles/Basic.lean/31-mem_star_place.md#frag-726c9f20)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

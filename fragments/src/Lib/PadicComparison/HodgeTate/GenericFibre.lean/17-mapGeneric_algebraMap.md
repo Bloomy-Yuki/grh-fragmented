@@ -38,6 +38,7 @@ content_hash: b35da64a155f
 
 **Depends on:**
 - [`ProdRing`](../../Descent/TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`mapGeneric`](16-mapGeneric.md#frag-9c4caab2)
 - [`GenericRing`](02-GenericRing.md#frag-0114f308)
 
@@ -64,7 +65,7 @@ lemma mapGeneric_algebraMap (x : c.ProdRing) :
       algebraMap d.ProdRing d.GenericRing (f.toRingHom x) :=
   lift_eq ..
 ```
-<sub>`frag:e5094e88` · L242–246 · uses [`ProdRing`](../../Descent/TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654), [`mapGeneric`](16-mapGeneric.md#frag-9c4caab2), [`GenericRing`](02-GenericRing.md#frag-0114f308)</sub>
+<sub>`frag:e5094e88` · L242–246 · uses [`ProdRing`](../../Descent/TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`mapGeneric`](16-mapGeneric.md#frag-9c4caab2), [`GenericRing`](02-GenericRing.md#frag-0114f308)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

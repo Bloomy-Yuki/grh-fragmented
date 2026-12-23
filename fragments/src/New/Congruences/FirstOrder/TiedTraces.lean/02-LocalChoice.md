@@ -46,7 +46,9 @@ content_hash: c076ca87b94f
 
 **Used by:**
 - [`nonempty_localChoice`](03-nonempty_localChoice.md#frag-d5540b0f)
-- [`indLine`](04-indLine-and-2-more.md#frag-716cb5a7)
+- [`indLine`, `indDet`, `diamond`](04-indLine-and-2-more.md#frag-716cb5a7)
+- [`transfer_indLine`](05-transfer_indLine.md#frag-d21f7e71)
+- [`indDet_diamond`](06-indDet_diamond.md#frag-a83cb5b0)
 - [`mem_parahoricEigenspace_line`](11-mem_parahoricEigenspace_line.md#frag-759e1a31)
 - [`mem_parahoricEigenspace_det`](12-mem_parahoricEigenspace_det.md#frag-e1fa5341)
 - [`tameTrace_smul_eq_diamond_sub_one`](24-tameTrace_smul_eq_diamond_sub_one.md#frag-0bac9935)
@@ -56,6 +58,8 @@ content_hash: c076ca87b94f
 - [`weightedSum_indLine_mem_levelSpace`](29-weightedSum_indLine_mem_levelSpace.md#frag-0ca4e89c)
 - [`exists_aevalHecke_weightedSum`](30-exists_aevalHecke_weightedSum.md#frag-d088c74f)
 - [`map_aevalHecke_valMinAbs_mul_tameTrace`](31-map_aevalHecke_valMinAbs_mul_tameTrace.md#frag-ff81e6af)
+- [`lineRep_mul_eq_self`](32-lineRep_mul_eq_self.md#frag-70f48244)
+- [`heckeAction_mul_norm_mul_eq_zero`](33-heckeAction_mul_norm_mul_eq_zero.md#frag-12648ab3)
 <!-- /frag:links -->
 
 <a id="frag-67c88107"></a>

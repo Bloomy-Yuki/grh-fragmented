@@ -38,6 +38,8 @@ content_hash: 96b4af0f4a0e
 
 **Depends on:**
 - [`MulKernel`, `divLattice`](07-multiplier-and-3-more.md#frag-6a4caa9c)
+- [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0)
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`isAppellHumbert`](08-map_divLattice_mem-and-3-more.md#frag-4430c89f)
 - [`action_injective`](05-action_injective.md#frag-28e556ce)
 - [`exp_mul_sub_eq_of_sub_mem`](21-exp_mul_sub_eq_of_sub_mem.md#frag-461f322d)
@@ -92,7 +94,7 @@ private lemma hasSum_poincareSeries_mulKernel {c κ : R} [NeZero κ] (hκ : κ =
           exp (B ((l : V) + x + z.out) (F (κ * c) ((l : V) + x + z.out))))
       (h.isAppellHumbert.poincareSeries (F (star c) x) (F c x)) := by
 ```
-<sub>`frag:095cad26` · L398–406 · uses [`MulKernel`](07-multiplier-and-3-more.md#frag-6a4caa9c), [`isAppellHumbert`](08-map_divLattice_mem-and-3-more.md#frag-4430c89f)</sub>
+<sub>`frag:095cad26` · L398–406 · uses [`MulKernel`](07-multiplier-and-3-more.md#frag-6a4caa9c), [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`isAppellHumbert`](08-map_divLattice_mem-and-3-more.md#frag-4430c89f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +138,7 @@ TODO(agent): one line saying what this block is.
     hκ, h.adjoint, action_comm, IsAppellHumbert.poincareTerm]
   grind
 ```
-<sub>`frag:6cd2b427` · L408–431 · uses [`isAppellHumbert`](08-map_divLattice_mem-and-3-more.md#frag-4430c89f), [`MulKernel`](07-multiplier-and-3-more.md#frag-6a4caa9c), [`divLattice`](07-multiplier-and-3-more.md#frag-29eba787), [`action_injective`](05-action_injective.md#frag-28e556ce), [`exp_mul_sub_eq_of_sub_mem`](21-exp_mul_sub_eq_of_sub_mem.md#frag-461f322d), [`multiplier_eq_exp`](12-multiplier_eq_exp.md#frag-f7a3ad19), [`action_comm`](04-action_comm.md#frag-bb75ce6f), [`IsAppellHumbert.poincareTerm`](../../ComplexTheta/AppellHumbertData.lean/15-instance-h-IsPosRiemann-B-NeZero-n-IsPosRiemann-n-and-2-more.md#frag-945bfa73)</sub>
+<sub>`frag:6cd2b427` · L408–431 · uses [`isAppellHumbert`](08-map_divLattice_mem-and-3-more.md#frag-4430c89f), [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`MulKernel`](07-multiplier-and-3-more.md#frag-6a4caa9c), [`divLattice`](07-multiplier-and-3-more.md#frag-29eba787), [`action_injective`](05-action_injective.md#frag-28e556ce), [`exp_mul_sub_eq_of_sub_mem`](21-exp_mul_sub_eq_of_sub_mem.md#frag-461f322d), [`multiplier_eq_exp`](12-multiplier_eq_exp.md#frag-f7a3ad19) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,15 +37,21 @@ content_hash: 37f26a6482fd
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean` L424–433](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean#L424-L433) · **File overview:** [FloorGroups.lean](README.md)
 
 **Depends on:**
+- [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894)
 - [`apply_eq_one_apply_of_mem_floorGroup`, `mem_unipotentBelow`](15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-4898efa9)
 
 **Used by:**
+- [`big_cell_factors_unique`](../BigCell.lean/14-big_cell_factors_unique.md#frag-dfcf183c) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 - [`unipotentBelow_induction`](../FloorMeasures.lean/15-unipotentBelow_induction.md#frag-7e3b867f) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`exists_eq_heisenbergElem_of_mem`](../FloorMeasures.lean/16-exists_eq_heisenbergElem_of_mem.md#frag-94b6b905) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`bijOn_mulVec_eStar`](../FloorMeasures.lean/17-bijOn_mulVec_eStar.md#frag-aac57632) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`existsUnique_prod_of_mem_unipotentBelow`](../FloorMeasures.lean/19-existsUnique_prod_of_mem_unipotentBelow.md#frag-5842cbae) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`heisenbergMeasure_mconv_dirac`](../FloorMeasures.lean/46-heisenbergMeasure_mconv_dirac.md#frag-380e250f) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`IsFillingData.classes_eq_and_eq_of_inv_mul_mem_congruenceSubgroup`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/17-IsFillingData.classes_eq_and_eq_of_inv_mul_mem_congruenceSub.md#frag-5fb6cf7c) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`New.besselU_dense`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/40-New.besselU_dense.md#frag-c7ebc1bb) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 <!-- /frag:links -->
 
 <a id="frag-821bf1da"></a>
@@ -68,7 +74,7 @@ lemma eq_one_of_mem_floorGroup_inf (hg : g ∈ floorGroup l ⊓ unipotentBelow j
   · -- Otherwise both indices are given the middle level `ϱ`.
     exact mem_unipotentBelow.1 hg_unipotent row col (by grind)
 ```
-<sub>`frag:821bf1da` · L424–433 · uses [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`apply_eq_one_apply_of_mem_floorGroup`](15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-4898efa9), [`mem_unipotentBelow`](15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-dc162d11)</sub>
+<sub>`frag:821bf1da` · L424–433 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`apply_eq_one_apply_of_mem_floorGroup`](15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-4898efa9), [`mem_unipotentBelow`](15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-dc162d11)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: 0549573fd03e
 
 **Depends on:**
 - [`HasClassLaws`](09-HasClassLaws.md#frag-38eeaaea)
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
+- [`Pic`](../../../General/Geometry/LineBundles.lean/41-Pic.md#frag-1d6203b7) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`atPoint`, `pairing`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-acd2b02e) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -63,7 +65,7 @@ end PEL
 
 end New
 ```
-<sub>`frag:4cc1108a` · L234–244 · uses [`HasClassLaws`](09-HasClassLaws.md#frag-38eeaaea), [`atPoint`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-acd2b02e), [`pairing`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc)</sub>
+<sub>`frag:4cc1108a` · L234–244 · uses [`HasClassLaws`](09-HasClassLaws.md#frag-38eeaaea), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Pic`](../../../General/Geometry/LineBundles.lean/41-Pic.md#frag-1d6203b7), [`atPoint`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-acd2b02e), [`pairing`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

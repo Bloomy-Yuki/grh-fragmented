@@ -37,10 +37,12 @@ content_hash: 87fa7bb14f9f
 **Source:** [`src/Lib/PadicHodge/Kisin/Modules.lean` L814–831](../../../../../../src/Lib/PadicHodge/Kisin/Modules.lean#L814-L831) · **File overview:** [Modules.lean](README.md)
 
 **Depends on:**
+- [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7)
+- [`Coeffs`](06-Coeffs.md#frag-44653798)
+- [`Letter`, `letterTeich`](05-Letter-and-5-more.md#frag-4adbc929)
 - [`formsOfType`, `jumpMultiplicity`](14-formsOfType-and-3-more.md#frag-dd0c720e)
 - [`exists_span_formsOfType_mod_pred`](42-exists_span_formsOfType_mod_pred.md#frag-58d97091)
 - [`theta`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
-- [`letterTeich`](05-Letter-and-5-more.md#frag-2b634752)
 
 **Used by:**
 - [`valueAt_mem_of_hodgeFil_le`](../../../../New/Congruences/Lifting/ExponentLattices.lean/50-valueAt_mem_of_hodgeFil_le.md#frag-d358ed77) · `src/New/Congruences/Lifting/ExponentLattices.lean`
@@ -59,7 +61,7 @@ TODO(agent): one line saying what this block is.
 lemma formsOfType_subset_pred_of_notMem (h : n ∉ L.jumpSet i) :
     L.formsOfType i n ⊆ L.formsOfType i (n - 1) := by
 ```
-<sub>`frag:27ad2e9c` · L814–816 · uses [`formsOfType`](14-formsOfType-and-3-more.md#frag-dd0c720e)</sub>
+<sub>`frag:27ad2e9c` · L814–816 · uses [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`Letter`](05-Letter-and-5-more.md#frag-4adbc929), [`formsOfType`](14-formsOfType-and-3-more.md#frag-dd0c720e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +95,7 @@ end New.Lift.KummerChart.JumpLattice
 
 end
 ```
-<sub>`frag:bd970396` · L818–831 · uses [`exists_span_formsOfType_mod_pred`](42-exists_span_formsOfType_mod_pred.md#frag-58d97091), [`jumpMultiplicity`](14-formsOfType-and-3-more.md#frag-7c4f5f71), [`theta`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`letterTeich`](05-Letter-and-5-more.md#frag-2b634752)</sub>
+<sub>`frag:bd970396` · L818–831 · uses [`exists_span_formsOfType_mod_pred`](42-exists_span_formsOfType_mod_pred.md#frag-58d97091), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`Letter`](05-Letter-and-5-more.md#frag-4adbc929), [`jumpMultiplicity`](14-formsOfType-and-3-more.md#frag-7c4f5f71), [`theta`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`letterTeich`](05-Letter-and-5-more.md#frag-2b634752)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

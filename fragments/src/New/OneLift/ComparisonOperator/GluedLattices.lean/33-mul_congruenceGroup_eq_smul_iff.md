@@ -38,6 +38,7 @@ content_hash: 649e21cb207c
 
 **Depends on:**
 - [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6)
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`congruenceGroup`](22-congruenceGroup.md#frag-a74a697f)
 - [`genResidue`](12-genResidue.md#frag-e006f3f8)
 - [`mem_congruenceGroup_iff`](23-mem_congruenceGroup_iff.md#frag-57ae4f80)
@@ -67,7 +68,7 @@ lemma mul_congruenceGroup_eq_smul_iff (V : DividedSplitting N m a O z)
   nth_rw 1 [← h_fix]
   exact Matrix.mul_left_inj_of_invertible (m := n) Y.val.val
 ```
-<sub>`frag:c1fd432e` · L713–723 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`congruenceGroup`](22-congruenceGroup.md#frag-a74a697f), [`genResidue`](12-genResidue.md#frag-e006f3f8), [`mem_congruenceGroup_iff`](23-mem_congruenceGroup_iff.md#frag-57ae4f80)</sub>
+<sub>`frag:c1fd432e` · L713–723 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`congruenceGroup`](22-congruenceGroup.md#frag-a74a697f), [`genResidue`](12-genResidue.md#frag-e006f3f8), [`mem_congruenceGroup_iff`](23-mem_congruenceGroup_iff.md#frag-57ae4f80)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

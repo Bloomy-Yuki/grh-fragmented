@@ -37,6 +37,8 @@ content_hash: 65ec84bcef7e
 
 **Depends on:**
 - [`Φ`, `E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`placeOfEmb`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/24-placeOfEmb.md#frag-0567ebc1) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 
@@ -93,7 +95,7 @@ content_hash: 65ec84bcef7e
 infinite place `σ` is read as the embedding of `E` into `ℂ` that the CM type selects. -/
 def inducedPlace (σ : D.Φ) : FinPlace D.E := placeOfEmb (ιₚ.comp (Φ σ))
 ```
-<sub>`frag:d7cab9e8` · L54–56 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`placeOfEmb`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/24-placeOfEmb.md#frag-0567ebc1)</sub>
+<sub>`frag:d7cab9e8` · L54–56 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`placeOfEmb`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/24-placeOfEmb.md#frag-0567ebc1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

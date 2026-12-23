@@ -40,6 +40,7 @@ $$\chi_K(p)\neq1\implies p\geq13 .$$
 
 **Depends on:**
 - [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
+- [`New.Parameters`](02-New.Parameters.md#frag-672c2ade)
 - [`chiK_eq_one_of_dvd`](11-chiK_eq_one_of_dvd.md#frag-b364e967)
 - [`_root_.New.towerDeg`](05-_root_.New.towerDeg.md#frag-7849c389)
 
@@ -66,7 +67,7 @@ lemma thirteen_le_of_chiK_ne_one {p : ℕ} (hp : p.Prime) (h_ne : chiK P.d p ≠
   have h_dvd : p ∣ 18480 := by interval_cases p <;> trivial
   exact h_ne (P.chiK_eq_one_of_dvd hp (h_dvd.trans (P.dvd_q₀.mul_right (towerDeg 0))))
 ```
-<sub>`frag:7447b1a3` · L180–185 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`chiK_eq_one_of_dvd`](11-chiK_eq_one_of_dvd.md#frag-b364e967), [`_root_.New.towerDeg`](05-_root_.New.towerDeg.md#frag-7849c389)</sub>
+<sub>`frag:7447b1a3` · L180–185 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`chiK_eq_one_of_dvd`](11-chiK_eq_one_of_dvd.md#frag-b364e967), [`_root_.New.towerDeg`](05-_root_.New.towerDeg.md#frag-7849c389)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

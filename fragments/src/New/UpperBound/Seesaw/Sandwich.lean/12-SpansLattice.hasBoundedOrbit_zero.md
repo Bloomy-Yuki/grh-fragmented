@@ -38,6 +38,7 @@ content_hash: 9db629fc0f90
 
 **Depends on:**
 - [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Grading.SpansLattice`](../AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -48,7 +49,8 @@ content_hash: 9db629fc0f90
 - [`lattice_eq_iff`](../../../../Lib/Weil/Periods/PointLattice.lean/09-lattice_eq_iff.md#frag-5f968d7f) · `src/Lib/Weil/Periods/PointLattice.lean`
 - [`isGraded`](../StandardLines.lean/13-isGraded.md#frag-6fcc2205) · `src/New/UpperBound/Seesaw/StandardLines.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`hasLatticeBounds_of_unfoldStage_ne_zero`](../UnfoldingStages.lean/39-hasLatticeBounds_of_unfoldStage_ne_zero.md#frag-97021564) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-f803030e"></a>
@@ -81,7 +83,7 @@ end New
 
 end
 ```
-<sub>`frag:f803030e` · L266–285 · uses [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Grading.SpansLattice`](../AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`besselFin`](../../../../Lib/Weil/Periods/Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`HasBoundedOrbit`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-27bac2f5), [`lattice`](../../../../Lib/Weil/Periods/PointLattice.lean/04-lattice-and-1-more.md#frag-35cc3b43) +3 more</sub>
+<sub>`frag:f803030e` · L266–285 · uses [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Grading.SpansLattice`](../AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`besselFin`](../../../../Lib/Weil/Periods/Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`HasBoundedOrbit`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-27bac2f5) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

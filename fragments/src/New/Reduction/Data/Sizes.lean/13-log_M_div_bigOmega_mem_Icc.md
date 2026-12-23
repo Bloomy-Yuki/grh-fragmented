@@ -39,6 +39,8 @@ $$20\log b\le\log\frac{M}{\Omega}\le 23\log b .$$
 
 **Depends on:**
 - [`M`](../AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`bigOmega`](../FieldsAndPlaces.lean/15-E-and-3-more.md#frag-85c1d2ed) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`b`](../AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`M_mem_Icc`](../Magnitudes.lean/27-M_mem_Icc.md#frag-80b7f513) · `src/New/Reduction/Data/Magnitudes.lean`
@@ -65,7 +67,7 @@ Statement.
 lemma log_M_div_bigOmega_mem_Icc :
     log (D.M / P.bigOmega D.towerExp) ∈ Icc (20 * D.logB) (23 * D.logB) := by
 ```
-<sub>`frag:d7d474d7` · L245–247 · uses [`M`](../AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`bigOmega`](../FieldsAndPlaces.lean/15-E-and-3-more.md#frag-85c1d2ed)</sub>
+<sub>`frag:d7d474d7` · L245–247 · uses [`M`](../AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`bigOmega`](../FieldsAndPlaces.lean/15-E-and-3-more.md#frag-85c1d2ed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +91,7 @@ Proof by two bounds on $M/\Omega$.
   · simpa using log_le_log (by positivity) h_lower
   · simpa using log_le_log (HasLogBound.pos D) h_upper
 ```
-<sub>`frag:dc389da0` · L249–255 · uses [`b`](../AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`M`](../AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`bigOmega`](../FieldsAndPlaces.lean/15-E-and-3-more.md#frag-85c1d2ed), [`M_mem_Icc`](../Magnitudes.lean/27-M_mem_Icc.md#frag-80b7f513), [`bigOmega_pos`](../../../Derivatives/Vacuum/IntegralVacuum.lean/24-bigOmega_pos.md#frag-0dbecf89), [`bigOmega_le_one`](12-levelPrime_mem_Ioo-and-1-more.md#frag-b4b275c1), [`le_of_hasLogBound`](../Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd), [`HasLogBound.pos`](../Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f)</sub>
+<sub>`frag:dc389da0` · L249–255 · uses [`b`](../AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`M`](../AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`bigOmega`](../FieldsAndPlaces.lean/15-E-and-3-more.md#frag-85c1d2ed), [`M_mem_Icc`](../Magnitudes.lean/27-M_mem_Icc.md#frag-80b7f513), [`bigOmega_pos`](../../../Derivatives/Vacuum/IntegralVacuum.lean/24-bigOmega_pos.md#frag-0dbecf89), [`bigOmega_le_one`](12-levelPrime_mem_Ioo-and-1-more.md#frag-b4b275c1) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: a09c2de6aa14
 
 **Depends on:**
 - [`Functional`, `Ambient`, `forms`, `ainfLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-c484559e) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`kisinLoc`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-4f2a9c77) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`valueAt`](../../../../Lib/PadicHodge/Kisin/Modules.lean/15-valueAt.md#frag-4ebf202c) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`KummerChart.valueField`, `phiInvToBdR`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/12-phiInvToBdR-and-1-more.md#frag-c9092447) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
@@ -52,6 +54,8 @@ content_hash: a09c2de6aa14
 - [`mem_saturateBy_of_mem`](../../../../Lib/PadicHodge/Kisin/Modules.lean/03-mem_saturateBy_of_mem-and-1-more.md#frag-97ece71c) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`tau_pow_smul_mem_kisinAinf`, `sum_map_smul_eq_zero_of_mem_kisinLoc`](42-sum_map_smul_eq_zero_of_mem_valueFieldPoints-and-2-more.md#frag-31a92c9c)
 - [`frobGroup_smul_smul`](../../../../Lib/PadicHodge/Kisin/Modules.lean/10-frobGroup_smul_smul.md#frag-3b4cd8af) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`phi_pow_smul_mem_kisinLoc`](40-phi_pow_smul_mem_kisinLoc-and-1-more.md#frag-4f6b53b5)
 - [`smul_eq_val_smul`](../../../../Lib/PadicHodge/Kisin/Modules.lean/20-mem_letterPart_iff_mulZeta-and-2-more.md#frag-e99e92f8) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`valueField_zero_le`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/21-valueField_zero_le.md#frag-77c64d83) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
@@ -81,7 +85,7 @@ the ring `k.bicommutant` and of φ^{−a}S. -/
 lemma valueAt_mem_valueField {a : ℕ} {μ : L.Functional} {x : L.Ambient} (hμ : μ ∈ L.forms)
     (hx : x ∈ L.kisinLoc) : valueAt a μ x ∈ valueField a := by
 ```
-<sub>`frag:f1e8e2b0` · L819–825 · uses [`Functional`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-c484559e), [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`forms`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-dfd51aea), [`kisinLoc`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-4f2a9c77), [`valueAt`](../../../../Lib/PadicHodge/Kisin/Modules.lean/15-valueAt.md#frag-4ebf202c), [`KummerChart.valueField`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/12-phiInvToBdR-and-1-more.md#frag-c9092447)</sub>
+<sub>`frag:f1e8e2b0` · L819–825 · uses [`Functional`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-c484559e), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`forms`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-dfd51aea), [`kisinLoc`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-4f2a9c77), [`valueAt`](../../../../Lib/PadicHodge/Kisin/Modules.lean/15-valueAt.md#frag-4ebf202c), [`KummerChart.valueField`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/12-phiInvToBdR-and-1-more.md#frag-c9092447)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -135,7 +139,7 @@ TODO(agent): one line saying what this block is.
   exact mul_mem (inv_mem (phiInvToBdR_mem_valueField _))
     (sum_mem fun l _ ↦ mul_mem (phiInvToBdR_mem_valueField _) (h_field l))
 ```
-<sub>`frag:b49e0d97` · L827–860 · uses [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`FrobGroup.φ`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`ainfLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-ebcc57bb), [`smul_mem_fracSpan`](../../../../Lib/PadicHodge/Kisin/Modules.lean/36-smul_mem_fracSpan.md#frag-c96249dc), [`kisinLocAinf_le_fracSpan`](32-prod_frobEUnit_zpow_smul_mem_kisinLoc_iff-and-1-more.md#frag-e2f5f289), [`mem_kisinLocAinf_of_mem_kisinLoc`](15-valueAt_def-and-5-more.md#frag-f4404d29), [`kisinLoc`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-4f2a9c77), [`tau`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) +14 more</sub>
+<sub>`frag:b49e0d97` · L827–860 · uses [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`FrobGroup.φ`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`ainfLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-ebcc57bb), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`smul_mem_fracSpan`](../../../../Lib/PadicHodge/Kisin/Modules.lean/36-smul_mem_fracSpan.md#frag-c96249dc), [`kisinLocAinf_le_fracSpan`](32-prod_frobEUnit_zpow_smul_mem_kisinLoc_iff-and-1-more.md#frag-e2f5f289), [`mem_kisinLocAinf_of_mem_kisinLoc`](15-valueAt_def-and-5-more.md#frag-f4404d29) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

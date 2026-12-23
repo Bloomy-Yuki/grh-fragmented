@@ -40,6 +40,8 @@ content_hash: fefb294b465d
 
 **Depends on:**
 - [`triangleBaseLevel`, `triangleBase`](14-triangleBaseLevel-and-1-more.md#frag-ac3c8c87)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31) · `src/New/UpperBound/Objects/Parameters.lean`
@@ -50,10 +52,12 @@ content_hash: fefb294b465d
 - [`triangleNegEquiv_triangleRep`](17-triangleNegEquiv_triangleRep.md#frag-a970ef0e)
 - [`mem_triangleBase_iff`](15-mem_triangleBase_iff.md#frag-e9acaa4d)
 - [`triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`levelY_le_chosenLevel`](../../../UpperBound/Objects/Rows.lean/22-levelY_le_chosenLevel.md#frag-a4b85742) · `src/New/UpperBound/Objects/Rows.lean`
 - [`ker_reductionGL_eq`](../../../UpperBound/Objects/AuxiliaryPair.lean/56-ker_reductionGL_eq.md#frag-ec49aeb9) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`Modulus.mem_principalLevel_iff`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/17-Modulus.stdLevelIndex_levelOfSubgroup-and-1-more.md#frag-b81869a4) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`gridModulus_one_ideal`](../../AuxiliaryForms/PathData.lean/03-gridModulus_one_ideal.md#frag-e762e16e) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`Modulus.levelOfSubgroup`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/14-Modulus.levelOfSubgroup.md#frag-692a6cb3) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 
 **Used by:**
 - [`mem_triangleBase_of_inner_eq_inner_triangleFirstLift`](24-mem_triangleBase_of_inner_eq_inner_triangleFirstLift.md#frag-4c3da045)
@@ -76,7 +80,7 @@ lemma triangleBaseLevel_le_stdLevel : D.triangleBaseLevel z ≤ stdLevel D.E (D.
   · exact levelOf_le_stdLevel
   · exact principalLevel_le_stdLevel
 ```
-<sub>`frag:d759e79a` · L315–320 · uses [`triangleBaseLevel`](14-triangleBaseLevel-and-1-more.md#frag-ac3c8c87), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`levelOf_le_stdLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-5ee67208), [`principalLevel_le_stdLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/11-isOpen_principalLevel-and-1-more.md#frag-a01ab73d)</sub>
+<sub>`frag:d759e79a` · L315–320 · uses [`triangleBaseLevel`](14-triangleBaseLevel-and-1-more.md#frag-ac3c8c87), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`levelOf_le_stdLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-5ee67208), [`principalLevel_le_stdLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/11-isOpen_principalLevel-and-1-more.md#frag-a01ab73d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +106,7 @@ lemma triangleRep_triangleNegEquiv_of_mem_triangleBaseLevel (y : D.triangleBase 
     D.triangleRep z i 0 u (D.triangleNegEquiv z i y) = D.triangleNegEquiv z i y := by
   rw [← triangleNegEquiv_triangleRep, (D.mem_triangleBase_iff z y).mp y.prop u hu]
 ```
-<sub>`frag:f3f8a03b` · L323–328 · uses [`triangleBase`](14-triangleBaseLevel-and-1-more.md#frag-9cbc89f7), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`triangleBaseLevel`](14-triangleBaseLevel-and-1-more.md#frag-ac3c8c87), [`triangleRep`](12-TriangleForm-and-3-more.md#frag-adb437a7), [`triangleNegEquiv`](12-TriangleForm-and-3-more.md#frag-2fac730e), [`triangleNegEquiv_triangleRep`](17-triangleNegEquiv_triangleRep.md#frag-a970ef0e) +1 more</sub>
+<sub>`frag:f3f8a03b` · L323–328 · uses [`triangleBase`](14-triangleBaseLevel-and-1-more.md#frag-9cbc89f7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`triangleBaseLevel`](14-triangleBaseLevel-and-1-more.md#frag-ac3c8c87), [`triangleRep`](12-TriangleForm-and-3-more.md#frag-adb437a7) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +133,7 @@ lemma levelOfSubgroup_bot_le_triangleBaseLevel :
   · exact D.levelY_le_chosenLevel ϑ 0 ⟨u, (LevelPlaces.ker_reductionGL_eq _).le hu_one, rfl⟩
   · exact (mem_principalLevel_iff gridModulus_one_ideal _).mpr hu_one
 ```
-<sub>`frag:e6c5eafb` · L331–337 · uses [`triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f), [`triangleBaseLevel`](14-triangleBaseLevel-and-1-more.md#frag-ac3c8c87), [`levelY_le_chosenLevel`](../../../UpperBound/Objects/Rows.lean/22-levelY_le_chosenLevel.md#frag-a4b85742), [`ker_reductionGL_eq`](../../../UpperBound/Objects/AuxiliaryPair.lean/56-ker_reductionGL_eq.md#frag-ec49aeb9), [`Modulus.mem_principalLevel_iff`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/17-Modulus.stdLevelIndex_levelOfSubgroup-and-1-more.md#frag-b81869a4), [`gridModulus_one_ideal`](../../AuxiliaryForms/PathData.lean/03-gridModulus_one_ideal.md#frag-e762e16e)</sub>
+<sub>`frag:e6c5eafb` · L331–337 · uses [`triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`triangleBaseLevel`](14-triangleBaseLevel-and-1-more.md#frag-ac3c8c87), [`levelY_le_chosenLevel`](../../../UpperBound/Objects/Rows.lean/22-levelY_le_chosenLevel.md#frag-a4b85742), [`ker_reductionGL_eq`](../../../UpperBound/Objects/AuxiliaryPair.lean/56-ker_reductionGL_eq.md#frag-ec49aeb9), [`Modulus.mem_principalLevel_iff`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/17-Modulus.stdLevelIndex_levelOfSubgroup-and-1-more.md#frag-b81869a4) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

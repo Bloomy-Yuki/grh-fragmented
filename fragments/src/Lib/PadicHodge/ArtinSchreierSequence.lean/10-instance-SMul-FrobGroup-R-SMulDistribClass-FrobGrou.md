@@ -37,6 +37,7 @@ content_hash: 31906f183eaa
 
 **Depends on:**
 - [`FrobGroup`](../Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`New.Lift.DiagTensor`](07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c)
 - [`induction`](09-induction-and-2-more.md#frag-9f332f02)
@@ -62,7 +63,7 @@ instance [SMul (FrobGroup Γ) R] [SMulDistribClass (FrobGroup Γ) R WittCFlat] :
     | h_mk a t => exact congrArg (mk · _) (smul_distrib_smul m r a)
     | h_add x y hx hy => rw [smul_add, smul_add, smul_add, smul_add, hx, hy]
 ```
-<sub>`frag:55eb6a80` · L294–300 · uses [`FrobGroup`](../Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3), [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`New.Lift.DiagTensor`](07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c), [`induction`](09-induction-and-2-more.md#frag-9f332f02), [`mk`](08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d)</sub>
+<sub>`frag:55eb6a80` · L294–300 · uses [`FrobGroup`](../Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3), [`GroupOverGp`](../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`New.Lift.DiagTensor`](07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c), [`induction`](09-induction-and-2-more.md#frag-9f332f02), [`mk`](08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

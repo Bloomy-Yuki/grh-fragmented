@@ -38,6 +38,8 @@ content_hash: 66063e35a4b7
 **Depends on:**
 - [`IsLevel`](../../../Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Modulus.levelOfSubgroup`](14-Modulus.levelOfSubgroup.md#frag-692a6cb3)
+- [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Modulus.principalLevel_le_levelOfSubgroup`](15-Modulus.principalLevel_le_levelOfSubgroup.md#frag-dd2d0da0)
 - [`isOpen_principalLevel`](../../../Adelic/Unitary/CongruenceLevels.lean/11-isOpen_principalLevel-and-1-more.md#frag-72710739) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 
@@ -60,7 +62,7 @@ instance : IsLevel (𝔪.levelOfSubgroup H) where
   isOpen := isOpen_mono (principalLevel_le_levelOfSubgroup 𝔪.ideal.absNorm_mem)
     (isOpen_principalLevel (by simp [ne_bot, absNorm_eq_zero_iff]))
 ```
-<sub>`frag:cbfc4e90` · L303–308 · uses [`IsLevel`](../../../Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`Modulus.levelOfSubgroup`](14-Modulus.levelOfSubgroup.md#frag-692a6cb3), [`Modulus.principalLevel_le_levelOfSubgroup`](15-Modulus.principalLevel_le_levelOfSubgroup.md#frag-dd2d0da0), [`isOpen_principalLevel`](../../../Adelic/Unitary/CongruenceLevels.lean/11-isOpen_principalLevel-and-1-more.md#frag-72710739)</sub>
+<sub>`frag:cbfc4e90` · L303–308 · uses [`IsLevel`](../../../Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`Modulus.levelOfSubgroup`](14-Modulus.levelOfSubgroup.md#frag-692a6cb3), [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus.principalLevel_le_levelOfSubgroup`](15-Modulus.principalLevel_le_levelOfSubgroup.md#frag-dd2d0da0), [`isOpen_principalLevel`](../../../Adelic/Unitary/CongruenceLevels.lean/11-isOpen_principalLevel-and-1-more.md#frag-72710739)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

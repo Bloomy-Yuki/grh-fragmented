@@ -96,7 +96,7 @@ lemma stdLevel.map_eq_one {g : stdLevel E n} :
         ⟨(1 : Matrix n n (𝔸f E)) i j, mem_stdLevel.mp (one_mem (stdLevel E n)) i j⟩) = 0 :=
   intGL.map_eq_one
 ```
-<sub>`frag:e79fe9f6` · L146–152 · uses [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`stdLevel.map`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-629b4e1c), [`𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`mem_stdLevel`](../Defs.lean/20-mem_localLevel-and-3-more.md#frag-7afe4c25), [`intGL.map_eq_one`](../../../General/Groups/CongruenceSubgroups.lean/16-intGL.map_apply-and-2-more.md#frag-aa27af2c)</sub>
+<sub>`frag:e79fe9f6` · L146–152 · uses [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`stdLevel.map`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-629b4e1c), [`Ô`](../../Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`mem_stdLevel`](../Defs.lean/20-mem_localLevel-and-3-more.md#frag-7afe4c25), [`intGL.map_eq_one`](../../../General/Groups/CongruenceSubgroups.lean/16-intGL.map_apply-and-2-more.md#frag-aa27af2c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

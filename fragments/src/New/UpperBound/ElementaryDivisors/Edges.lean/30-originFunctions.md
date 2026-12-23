@@ -37,6 +37,7 @@ content_hash: b21b012daac3
 
 **Depends on:**
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`edgeRestriction`](29-edgeRestriction.md#frag-9987c360)
 
 **Used by:**
@@ -73,7 +74,7 @@ def originFunctions (n r : ℕ) (src : E → X) (g : E → GL (Fin k) W) :
     rintro c ψ ⟨m, φ, hψ⟩
     exact ⟨m, c • φ, by rw [mulVec_smul, ← hψ, smul_comm]⟩
 ```
-<sub>`frag:064bd2b4` · L546–561 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`edgeRestriction`](29-edgeRestriction.md#frag-9987c360)</sub>
+<sub>`frag:064bd2b4` · L546–561 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`edgeRestriction`](29-edgeRestriction.md#frag-9987c360)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -128,7 +128,7 @@ at the conjugate places and `1` elsewhere. -/
 def neighbourScale : 𝔸f E :=
   idem P * ((π : 𝔸f E) - 1) + star (idem P) * (star (↑π⁻¹ : 𝔸f E) - 1)
 ```
-<sub>`frag:6fea3598` · L166–169 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e)</sub>
+<sub>`frag:6fea3598` · L166–169 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -153,7 +153,7 @@ it scales `ρ` by `1 + A` and fixes its orthogonal complement; its columns then 
 def neighbourMatrix : Matrix (PairIndex X X'') (PairIndex X X'') (𝔸f E) :=
   1 + neighbourScale P π • vecMulVec (neighbourAxis X X'' P) (star (neighbourAxis X X'' P))
 ```
-<sub>`frag:bb89b1db` · L172–176 · uses [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`neighbourScale`](#frag-6fea3598), [`neighbourAxis`](#frag-25c553f2)</sub>
+<sub>`frag:bb89b1db` · L172–176 · uses [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`neighbourScale`](#frag-6fea3598), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`neighbourAxis`](#frag-25c553f2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -178,7 +178,7 @@ def neighbourCoeff : PairIndex X X'' → 𝔸f E :=
   (0 ⊕ᵥ fun _ ↦ neighbourScale P π * (↑π⁻¹ : 𝔸f E) * star (idem P)) ⊕ᵥ
     (0 ⊕ᵥ fun _ ↦ neighbourScale P π * (↑π⁻¹ : 𝔸f E) * ((normNegOne (E := E) : 𝔸f E) * idem P))
 ```
-<sub>`frag:91d9d274` · L179–183 · uses [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`neighbourScale`](#frag-6fea3598), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`Weil.normNegOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e)</sub>
+<sub>`frag:91d9d274` · L179–183 · uses [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`neighbourScale`](#frag-6fea3598), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`Weil.normNegOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

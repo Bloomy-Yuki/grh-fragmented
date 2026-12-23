@@ -38,7 +38,13 @@ content_hash: 8fdc9a4554b2
 
 **Depends on:**
 - [`WittFq`](../../../../Lib/PadicHodge/Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`JumpLattice.constantsModE`](02-JumpLattice.shiftedStdOrders-and-1-more.md#frag-1b31f388)
+- [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`stdOrdersPart`](../ExponentLattices.lean/14-stdOrdersPart.md#frag-6e9a6afa) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`smul_eq_val_smul`](../../../../Lib/PadicHodge/Kisin/Modules.lean/20-mem_letterPart_iff_mulZeta-and-2-more.md#frag-e99e92f8) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`frobGroup_smul_smul`](../../../../Lib/PadicHodge/Kisin/Modules.lean/10-frobGroup_smul_smul.md#frag-3b4cd8af) · `src/Lib/PadicHodge/Kisin/Modules.lean`
@@ -67,7 +73,7 @@ lemma JumpLattice.wittFq_smul_mem_constantsModE (w : WittFq k.f)
   simpa [fixes, smul_eq_val_smul, frobGroup_smul_smul, smul_sub] using smul_mem _ _
     (hx_inv ⟨_, γ, rfl⟩)
 ```
-<sub>`frag:62d6e99e` · L104–113 · uses [`WittFq`](../../../../Lib/PadicHodge/Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`JumpLattice.constantsModE`](02-JumpLattice.shiftedStdOrders-and-1-more.md#frag-1b31f388), [`stdOrdersPart`](../ExponentLattices.lean/14-stdOrdersPart.md#frag-6e9a6afa), [`smul_eq_val_smul`](../../../../Lib/PadicHodge/Kisin/Modules.lean/20-mem_letterPart_iff_mulZeta-and-2-more.md#frag-e99e92f8), [`frobGroup_smul_smul`](../../../../Lib/PadicHodge/Kisin/Modules.lean/10-frobGroup_smul_smul.md#frag-3b4cd8af)</sub>
+<sub>`frag:62d6e99e` · L104–113 · uses [`WittFq`](../../../../Lib/PadicHodge/Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`JumpLattice.constantsModE`](02-JumpLattice.shiftedStdOrders-and-1-more.md#frag-1b31f388), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

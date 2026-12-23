@@ -37,6 +37,8 @@ content_hash: 649fd37fd26c
 
 **Depends on:**
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`frameMass`](../FrameMass.lean/07-unitSphereMass-and-1-more.md#frag-fde3482e) · `src/New/Spanning/Unfolding/FrameMass.lean`
 - [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d) · `src/New/Spanning/Bessel/FillingData.lean`
 - [`besselDegree`](../Setup.lean/17-besselFn-and-3-more.md#frag-d3272cd0) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -66,7 +68,7 @@ lemma prod_frameMass_mul_div_eq :
         D.filling.besselDegree := by
   rw [prod_div_distrib, prod_mul_distrib, prod_pow, Fintype.card_pi, Nat.cast_prod, besselDegree]
 ```
-<sub>`frag:4d9478c0` · L429–437 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`frameMass`](../FrameMass.lean/07-unitSphereMass-and-1-more.md#frag-fde3482e), [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`besselDegree`](../Setup.lean/17-besselFn-and-3-more.md#frag-d3272cd0)</sub>
+<sub>`frag:4d9478c0` · L429–437 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`frameMass`](../FrameMass.lean/07-unitSphereMass-and-1-more.md#frag-fde3482e), [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`besselDegree`](../Setup.lean/17-besselFn-and-3-more.md#frag-d3272cd0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

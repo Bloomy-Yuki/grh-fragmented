@@ -40,9 +40,27 @@ content_hash: a47623d892b5
 
 **Depends on:**
 - [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)
+- [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
 - [`heisenbergRep`](18-heisenbergRep.md#frag-d04fe2e9)
+- [`IsVacuum`](04-IsVacuum.md#frag-81357a6a)
 
 **Used by:**
+- [`realBoxProd_realHeisenbergOp_vacVector`](../../../SiegelWeil/Tower/TestVector.lean/14-realBoxProd_realHeisenbergOp_vacVector.md#frag-1fd80c29) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`IsRatInvariant`, `IsThetaFunctional`](../AdelicRepresentation.lean/25-IsRatInvariant-and-1-more.md#frag-6e88e250) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`IsThetaFunctional.quotMean_eq_one`](../AdelicRepresentation.lean/26-IsThetaFunctional.isRatInvariant-and-1-more.md#frag-2502b5b8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`summable_modelInner`](../AdelicRepresentation.lean/28-summable_modelInner.md#frag-28ef4e3e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`isContPeriodic`](../AdelicRepresentation.lean/29-isContPeriodic.md#frag-3cd4242a) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`quotMean_eq_mul_modelInner`](../AdelicRepresentation.lean/30-quotMean_eq_mul_modelInner.md#frag-9e7d3c45) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`hasSum_modelInner`](../AdelicRepresentation.lean/31-hasSum_modelInner.md#frag-c7141ac4) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`tendsto_sum_modelInner_heisenbergOp`](../AdelicRepresentation.lean/32-tendsto_sum_modelInner_heisenbergOp.md#frag-648317e1) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`ratSum`](../AdelicRepresentation.lean/33-ratSum.md#frag-f806a92a) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`ratSum_apply`, `isRatInvariant_ratSum`](../AdelicRepresentation.lean/34-ratSum_apply-and-1-more.md#frag-168e8b5e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`exists_isThetaFunctional`](../AdelicRepresentation.lean/35-exists_isThetaFunctional.md#frag-0443393e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`exists_eq_apply_smul`](../AdelicRepresentation.lean/36-exists_eq_apply_smul.md#frag-91dd599f) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`injective_apply_heisenbergOp`](../AdelicRepresentation.lean/38-injective_apply_heisenbergOp.md#frag-4bb5b61e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`lineTheta`](../AdelicRepresentation.lean/39-lineTheta.md#frag-d8377db7) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`exists_isThetaFunctional_signedSpace`](../AdelicRepresentation.lean/40-exists_isThetaFunctional_signedSpace.md#frag-fd8c7fd9) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`IsThetaFunctional.comp`](../AdelicRepresentation.lean/41-IsThetaFunctional.comp.md#frag-057dac31) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`heisenbergOp_apply`, `vacElem_apply`, `valueAt_apply`](22-valueAt_apply-and-2-more.md#frag-1d8c8658)
 - [`modelInner_heisenbergOp`](25-modelInner_heisenbergOp.md#frag-7c5541f8)
 - [`modelInner_heisenbergOp_vacElem`](26-modelInner_heisenbergOp_vacElem.md#frag-6814432f)
@@ -52,6 +70,7 @@ content_hash: a47623d892b5
 - [`exists_lift`](36-exists_lift.md#frag-003361c1)
 - [`integral_form_eq_mul_modelInner`](37-integral_form_eq_mul_modelInner.md#frag-c2f72a24)
 - [`form_eq_mul_modelInner`](38-form_eq_mul_modelInner.md#frag-cfe002c6)
+- [`omega_integrated`](../VacuumProjections.lean/15-omega_integrated.md#frag-a081f1ce) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`map_integrated_moveBy`, `modelInner_vacElem`](../WeilOperators.lean/04-map_integrated_moveBy-and-1-more.md#frag-e55e0fe8) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`integrated_moveBy_vacElem_eq_smul`](../WeilOperators.lean/05-integrated_moveBy_vacElem_eq_smul.md#frag-1f393aa1) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`weilOp_inv_mul_weilOp_mul_weilOp`](../WeilOperators.lean/06-weilOp_inv_mul_weilOp_mul_weilOp.md#frag-622e0045) · `src/Lib/Weil/Construction/WeilOperators.lean`
@@ -61,19 +80,10 @@ content_hash: a47623d892b5
 - [`IsVacuum.wiener_bound`](../WeilOperators.lean/21-IsVacuum.wiener_bound.md#frag-239e8d4d) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`OrthogonalSum.heisenbergOp_tmul`, `OrthogonalSum.heisenbergOp_equiv_vacElem`](../WeilOperators.lean/31-OrthogonalSum.heisenbergOp_tmul-and-1-more.md#frag-a206826a) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`OrthogonalSum.exists_restriction`](../WeilOperators.lean/32-OrthogonalSum.exists_restriction.md#frag-6e578590) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`realHeisenbergOp`, `vacVector`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-3aeb96c5) · `src/Lib/Weil/Fock/Basic.lean`
 - [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`dataInner_vacElem_omega_vacElem`](../AdelicRepresentation.lean/18-dataInner_vacElem_omega_vacElem.md#frag-b4c16f73) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`IsThetaFunctional`](../AdelicRepresentation.lean/25-IsRatInvariant-and-1-more.md#frag-0e4aa9a1) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`IsThetaFunctional.quotMean_eq_one`](../AdelicRepresentation.lean/26-IsThetaFunctional.isRatInvariant-and-1-more.md#frag-2502b5b8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`quotMean_eq_mul_modelInner`](../AdelicRepresentation.lean/30-quotMean_eq_mul_modelInner.md#frag-9e7d3c45) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`hasSum_modelInner`](../AdelicRepresentation.lean/31-hasSum_modelInner.md#frag-c7141ac4) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`exists_isThetaFunctional`](../AdelicRepresentation.lean/35-exists_isThetaFunctional.md#frag-0443393e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`exists_eq_apply_smul`](../AdelicRepresentation.lean/36-exists_eq_apply_smul.md#frag-91dd599f) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`lineTheta`](../AdelicRepresentation.lean/39-lineTheta.md#frag-d8377db7) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`exists_isThetaFunctional_signedSpace`](../AdelicRepresentation.lean/40-exists_isThetaFunctional_signedSpace.md#frag-fd8c7fd9) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`IsThetaFunctional.comp`](../AdelicRepresentation.lean/41-IsThetaFunctional.comp.md#frag-057dac31) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`isThetaFunctional_rawTheta`](../AdelicRepresentation.lean/44-isThetaFunctional_rawTheta.md#frag-2788c67c) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`omega_integrated`](../VacuumProjections.lean/15-omega_integrated.md#frag-a081f1ce) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`weilOp`](../WeilOperators.lean/02-weilOp.md#frag-fe7061a9) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`cocycleRadical`](../WeilOperators.lean/11-cocycleRadical.md#frag-04241fbd) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`conj_delta_mul_weilRep_vacElem`](../WeilOperators.lean/16-conj_delta_mul_weilRep_vacElem.md#frag-83e403f6) · `src/Lib/Weil/Construction/WeilOperators.lean`
@@ -82,12 +92,16 @@ content_hash: a47623d892b5
 - [`OrthogonalSum.tmul_apply`](../WeilOperators.lean/25-OrthogonalSum.tmul_apply.md#frag-a1c99129) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`OrthogonalSum.tmul_vacElem`](../WeilOperators.lean/30-OrthogonalSum.tmul_vacElem.md#frag-a6e87acd) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`slice_integrated`](../../MixedModel/Slices.lean/08-slice_integrated.md#frag-abfb1a7b) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`New.Fock.norm_fockInner_realHeisenbergOp_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/03-New.Fock.norm_fockInner_realHeisenbergOp_le.md#frag-f73a6a1a) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
+- [`slice_polyVector_apply`](../../../SiegelWeil/Tower/TestVector.lean/15-slice_polyVector_apply.md#frag-b77cfe1f) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
 - [`modelInner`](21-modelInner.md#frag-90af4dad)
 - [`integrated_eq_smul`](34-integrated_eq_smul.md#frag-af608f49)
+- [`exists_hasDerivAt_realHeisenbergOp`](../../Fock/Basic.lean/25-exists_hasDerivAt_realHeisenbergOp.md#frag-4bdecd60) · `src/Lib/Weil/Fock/Basic.lean`
 - [`piTensor`](../../Fock/Basic.lean/33-piTensor.md#frag-8746ce8b) · `src/Lib/Weil/Fock/Basic.lean`
 - [`valueAt_zero_polyVector_glOp_one`](../../Fock/PolynomialVectors.lean/16-valueAt_zero_polyVector_glOp_one.md#frag-144aef0e) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
 - [`fockMoment_integral_le`](../../Fock/WeightedNorms.lean/09-fockMoment_integral_le.md#frag-b4ba2b18) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`integral_piTensor_eq_integratedRep`](../../Lift.lean/17-integral_piTensor_eq_integratedRep.md#frag-b830682c) · `src/Lib/Weil/Lift.lean`
+- [`lintegral_fockMoment_realHeisenbergOp_fourier_ne_top`](../../MixedModel/FockSections.lean/08-lintegral_fockMoment_realHeisenbergOp_fourier_ne_top.md#frag-ebb1a9f3) · `src/Lib/Weil/MixedModel/FockSections.lean`
 <!-- /frag:links -->
 
 <a id="frag-34239bae"></a>
@@ -103,7 +117,7 @@ TODO(agent): one line saying what this block is.
 `z ↦ β x z * v (z - x)`. -/
 abbrev heisenbergOp : Model H →L[ℂ] Model H := heisenbergRep.ρ x
 ```
-<sub>`frag:34239bae` · L466–468 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`heisenbergRep`](18-heisenbergRep.md#frag-d04fe2e9)</sub>
+<sub>`frag:34239bae` · L466–468 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`heisenbergRep`](18-heisenbergRep.md#frag-d04fe2e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +139,7 @@ TODO(agent): one line saying what this block is.
 /-- The function e itself, viewed as an element of the reproducing space it defines. -/
 def vacElem : Model H := ⟨e, he.integrable, by simpa [he.apply_zero] using he.twisted_conv 0⟩
 ```
-<sub>`frag:f1961696` · L471–472 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)</sub>
+<sub>`frag:f1961696` · L471–472 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`IsVacuum`](04-IsVacuum.md#frag-81357a6a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -147,7 +161,7 @@ TODO(agent): one line saying what this block is.
 /-- The continuous linear functional on `Model H` that evaluates an element at the point `x`. -/
 def valueAt : Model H →L[ℂ] ℂ := mkContinuous (by use! (· x) <;> simp) 1 (by simp [coe])
 ```
-<sub>`frag:6a847983` · L475–476 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)</sub>
+<sub>`frag:6a847983` · L475–476 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

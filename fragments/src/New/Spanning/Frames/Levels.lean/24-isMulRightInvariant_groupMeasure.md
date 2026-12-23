@@ -38,6 +38,9 @@ content_hash: 9156c59e0428
 
 **Depends on:**
 - [`groupMeasure`](04-floorMeasure-and-9-more.md#frag-fff6d33f)
+- [`PlaceData`](02-PlaceData.md#frag-bd9f0c39)
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`partialGroupMeasure_mconv_dirac`](23-partialGroupMeasure_mconv_dirac.md#frag-b369abe6)
 
 **Used by:**
@@ -60,7 +63,7 @@ instance isMulRightInvariant_groupMeasure : F.groupMeasure.IsMulRightInvariant w
     have hg : g ∈ floorGroup 0 := by simp
     rw [← mconv_dirac, groupMeasure, partialGroupMeasure_mconv_dirac (zero_add (𝔰.ϱ + 2)) hg]
 ```
-<sub>`frag:29a36ce6` · L755–760 · uses [`groupMeasure`](04-floorMeasure-and-9-more.md#frag-fff6d33f), [`partialGroupMeasure_mconv_dirac`](23-partialGroupMeasure_mconv_dirac.md#frag-b369abe6)</sub>
+<sub>`frag:29a36ce6` · L755–760 · uses [`groupMeasure`](04-floorMeasure-and-9-more.md#frag-fff6d33f), [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`partialGroupMeasure_mconv_dirac`](23-partialGroupMeasure_mconv_dirac.md#frag-b369abe6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

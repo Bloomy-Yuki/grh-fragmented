@@ -42,13 +42,17 @@ content_hash: daf4a8e36e45
 - [`weilOp`](02-weilOp.md#frag-fe7061a9)
 - [`modelInner_weilRep`](13-modelInner_weilRep.md#frag-c1a32771)
 - [`weilRep`](12-weilRep.md#frag-8d8dcc3b)
+- [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`heisenbergOp`, `vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`Rep.integrated_apply`](../HeisenbergModel.lean/31-Rep.integrated_apply-and-1-more.md#frag-251b1cc0) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`moveBy`](../HeisenbergModel.lean/09-moveBy.md#frag-0216a8d2) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`integrated_apply_eq_integral`](../HeisenbergModel.lean/33-Rep.map_integrated-and-4-more.md#frag-300403b1) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
 - [`omega_rho`](../AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-7f558400) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`isThetaFunctional_rawTheta`](../AdelicRepresentation.lean/44-isThetaFunctional_rawTheta.md#frag-2788c67c) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`conj_delta_mul_weilRep_vacElem`](16-conj_delta_mul_weilRep_vacElem.md#frag-d369d9a8)
 - [`fockMatrixCoeff_heisenbergDeriv_single`](../../Fock/PolynomialVectors.lean/05-fockMatrixCoeff_heisenbergDeriv_single.md#frag-332afe6b) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
 - [`differentiableAt_realWeil_polyVector`](../../Fock/PolynomialVectors.lean/15-differentiableAt_realWeil_polyVector.md#frag-6939cbcd) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
@@ -93,7 +97,7 @@ lemma weilRep_heisenbergOp :
     weilRep A g (heisenbergOp x v) = heisenbergOp (g • x) (weilRep A g v) := by
   simp [weilRep]
 ```
-<sub>`frag:9089e016` · L282–287 · uses [`weilRep`](12-weilRep.md#frag-8d8dcc3b), [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae)</sub>
+<sub>`frag:9089e016` · L282–287 · uses [`weilRep`](12-weilRep.md#frag-8d8dcc3b), [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +124,7 @@ lemma weilRep_eq_integral :
   simp only [MeasurableEquiv.smul_apply, inv_smul_smul]
   simp [weilRep, Rep.integrated_apply, Rep.moveBy]
 ```
-<sub>`frag:d9d909b4` · L290–296 · uses [`weilRep`](12-weilRep.md#frag-8d8dcc3b), [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696), [`Rep.integrated_apply`](../HeisenbergModel.lean/31-Rep.integrated_apply-and-1-more.md#frag-251b1cc0), [`moveBy`](../HeisenbergModel.lean/09-moveBy.md#frag-0216a8d2)</sub>
+<sub>`frag:d9d909b4` · L290–296 · uses [`weilRep`](12-weilRep.md#frag-8d8dcc3b), [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696), [`Rep.integrated_apply`](../HeisenbergModel.lean/31-Rep.integrated_apply-and-1-more.md#frag-251b1cc0), [`moveBy`](../HeisenbergModel.lean/09-moveBy.md#frag-0216a8d2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -145,7 +149,7 @@ lemma weilRep_apply_eq_integral :
     weilRep A g v x = A.Δ g * ∫ y : W, v y * (H.β (g • y) x * e (x - g • y)) ∂μ := by
   simp [weilRep, integrated_apply_eq_integral]
 ```
-<sub>`frag:9d195e48` · L299–303 · uses [`weilRep`](12-weilRep.md#frag-8d8dcc3b), [`integrated_apply_eq_integral`](../HeisenbergModel.lean/33-Rep.map_integrated-and-4-more.md#frag-300403b1)</sub>
+<sub>`frag:9d195e48` · L299–303 · uses [`weilRep`](12-weilRep.md#frag-8d8dcc3b), [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`integrated_apply_eq_integral`](../HeisenbergModel.lean/33-Rep.map_integrated-and-4-more.md#frag-300403b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

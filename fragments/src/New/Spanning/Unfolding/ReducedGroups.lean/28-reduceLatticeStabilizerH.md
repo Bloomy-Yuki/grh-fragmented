@@ -37,8 +37,11 @@ content_hash: c68f533511ff
 
 **Depends on:**
 - [`latticeStabilizerH`](24-latticeStabilizerH.md#frag-921ed83b)
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`stdLevel.reduceFamily`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 
 **Used by:**
 - [`reduceLatticeStabilizerH_surjective`, `ker_toReducedImageBesselH`](29-reduceLatticeStabilizerH_surjective-and-1-more.md#frag-7705c16e)
@@ -60,7 +63,7 @@ def reduceLatticeStabilizerH : S.latticeStabilizerH →*
   (stdLevel.reduceFamily fun p : Σ i : Fin 2, S.chosenPlaces i ↦ (p.2 : FinPlace E)).comp
     S.latticeStabilizerH.subtype
 ```
-<sub>`frag:337f37db` · L522–527 · uses [`latticeStabilizerH`](24-latticeStabilizerH.md#frag-921ed83b), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
+<sub>`frag:337f37db` · L522–527 · uses [`latticeStabilizerH`](24-latticeStabilizerH.md#frag-921ed83b), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`stdLevel.reduceFamily`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,19 +40,29 @@ content_hash: d6c83070139d
 
 **Depends on:**
 - [`valueAt`, `vacElem`, `heisenbergOp`](19-heisenbergOp-and-2-more.md#frag-6a847983)
+- [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)
+- [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
+- [`IsVacuum`](04-IsVacuum.md#frag-81357a6a)
 
 **Used by:**
+- [`slice_polyVector_apply`](../../../SiegelWeil/Tower/TestVector.lean/15-slice_polyVector_apply.md#frag-b77cfe1f) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
 - [`exists_lift`](36-exists_lift.md#frag-1794f8e2)
+- [`map_integrated`](../ProductsAndTransport.lean/20-map_integrated.md#frag-944f5afe) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 - [`OrthogonalSum.tmul_apply`](../WeilOperators.lean/25-OrthogonalSum.tmul_apply.md#frag-a1c99129) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`OrthogonalSum.exists_restriction`](../WeilOperators.lean/32-OrthogonalSum.exists_restriction.md#frag-6e578590) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`hasDerivAt_realWeil`](../../Fock/PolynomialVectors.lean/19-hasDerivAt_realWeil.md#frag-8277e317) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
 - [`fockMoment_integral_le`](../../Fock/WeightedNorms.lean/09-fockMoment_integral_le.md#frag-b4ba2b18) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`smul_one_sub_partialKernelOp_apply`](../../Fock/WeightedNorms.lean/15-smul_one_sub_partialKernelOp_apply.md#frag-cf57c1d6) · `src/Lib/Weil/Fock/WeightedNorms.lean`
+- [`slice_realHeisenbergOp_vacElem_apply`](../../../SiegelWeil/Tower/TestVector.lean/13-slice_realHeisenbergOp_vacElem_apply.md#frag-c6226b7a) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`lineTermReal_tateVector`](../../../SiegelWeil/Tower/TestVector.lean/20-lineTermReal_tateVector.md#frag-8941b05d) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
 - [`modelInner_heisenbergOp_vacElem`](26-modelInner_heisenbergOp_vacElem.md#frag-6814432f)
 - [`integrated_vacElem`](33-Rep.map_integrated-and-4-more.md#frag-054127e4)
 - [`weilOp_inv_mul_weilOp_mul_weilOp`](../WeilOperators.lean/06-weilOp_inv_mul_weilOp_mul_weilOp.md#frag-622e0045) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`conj_delta_mul_weilRep_vacElem`](../WeilOperators.lean/16-conj_delta_mul_weilRep_vacElem.md#frag-d369d9a8) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`modelInner_heisenbergOp`](25-modelInner_heisenbergOp.md#frag-7c5541f8)
+- [`map_rho`](../ProductsAndTransport.lean/16-map_rho.md#frag-720def31) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
+- [`exists_hasDerivAt_realHeisenbergOp`](../../Fock/Basic.lean/25-exists_hasDerivAt_realHeisenbergOp.md#frag-4bdecd60) · `src/Lib/Weil/Fock/Basic.lean`
+- [`realHeisenbergOp_vacVector_apply`](../../MixedModel/FockSections.lean/05-realHeisenbergOp_vacVector_apply.md#frag-d714ca71) · `src/Lib/Weil/MixedModel/FockSections.lean`
 <!-- /frag:links -->
 
 <a id="frag-f6f7f656"></a>
@@ -67,7 +77,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma valueAt_apply : valueAt x v = v x := rfl
 ```
-<sub>`frag:f6f7f656` · L507–508 · uses [`valueAt`](19-heisenbergOp-and-2-more.md#frag-6a847983)</sub>
+<sub>`frag:f6f7f656` · L507–508 · uses [`valueAt`](19-heisenbergOp-and-2-more.md#frag-6a847983), [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +101,7 @@ lemma vacElem_apply : he.vacElem x = e x := rfl
 
 end
 ```
-<sub>`frag:54358e97` · L511–514 · uses [`vacElem`](19-heisenbergOp-and-2-more.md#frag-f1961696)</sub>
+<sub>`frag:54358e97` · L511–514 · uses [`vacElem`](19-heisenbergOp-and-2-more.md#frag-f1961696), [`IsVacuum`](04-IsVacuum.md#frag-81357a6a), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +123,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma heisenbergOp_apply (y : W) : heisenbergOp y v x = H.β y x * v (x - y) := rfl
 ```
-<sub>`frag:1d8c8658` · L517–518 · uses [`heisenbergOp`](19-heisenbergOp-and-2-more.md#frag-34239bae)</sub>
+<sub>`frag:1d8c8658` · L517–518 · uses [`heisenbergOp`](19-heisenbergOp-and-2-more.md#frag-34239bae), [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

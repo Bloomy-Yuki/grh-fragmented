@@ -90,7 +90,7 @@ lemma mulVec_mem_vanishingAbove {ι ι' : Type} {x : ι → 𝔸f E} [Fintype ι
     (hx : x ∈ vanishingAbove ι P) : M *ᵥ x ∈ vanishingAbove ι' P := by
   rw [mem_vanishingAbove, ← mulVec_smul, mem_vanishingAbove.1 hx, mulVec_zero]
 ```
-<sub>`frag:5a3a5268` · L612–614 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`vanishingAbove`](29-scalingUnitary-and-1-more.md#frag-4a6be6bd), [`mem_vanishingAbove`](#frag-6df898ee)</sub>
+<sub>`frag:5a3a5268` · L612–614 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`vanishingAbove`](29-scalingUnitary-and-1-more.md#frag-4a6be6bd), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`mem_vanishingAbove`](#frag-6df898ee)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -129,7 +129,7 @@ TODO(agent): one line saying what this block is.
     lintegral_mul_const _ (by fun_prop)]
   grw [Γ.floorMassLe_depth_pow a hx g]
 ```
-<sub>`frag:bd54684f` · L281–297 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658), [`measurableSet_isNear`](../Correlations.lean/11-measurableSet_isNear.md#frag-6021acb1), [`invDepthWeight`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-98fb2ab0), [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`volumeExponent`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b78ea115), [`depthWeight_succ`](../Depth.lean/09-depthWeight_succ-and-3-more.md#frag-d75b6bc0), [`_root_.New.mem_partialUnitriangularGroup_of_mem_floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/20-partialUnitriangularGroup_inf_floorGroup_last-and-1-more.md#frag-0e36f5a0) +4 more</sub>
+<sub>`frag:bd54684f` · L281–297 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`measurableSet_isNear`](../Correlations.lean/11-measurableSet_isNear.md#frag-6021acb1), [`invDepthWeight`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-98fb2ab0), [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,9 +40,14 @@ content_hash: a96e66816527
 - [`maxCompactU`, `weightMinors`, `haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
+- [`formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent`](../FormalDegree.lean/21-formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent.md#frag-f78c6e52) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
 - [`integral_mul_conj_kTypeChar`](../MultiplicityOrbitalIntegral.lean/02-integral_mul_conj_kTypeChar.md#frag-cece9876) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`integral_conj_kTypeChar`](../MultiplicityOrbitalIntegral.lean/03-integral_conj_kTypeChar.md#frag-2fd95051) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`exists_kType_multiplicity`](../MultiplicityOrbitalIntegral.lean/07-exists_kType_multiplicity.md#frag-d4eb2da9) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`New.Orbital.kTypeChar_mul_mul_inv`](../MultiplicityOrbitalIntegral.lean/12-New.Orbital.kTypeChar_mul_mul_inv.md#frag-f7bed6b2) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`New.Orbital.exists_alternant_eq_rootProd_mul`](../MultiplicityOrbitalIntegral.lean/13-New.Orbital.exists_alternant_eq_rootProd_mul.md#frag-6645ebec) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`New.Orbital.virtualChar`](../MultiplicityOrbitalIntegral.lean/23-New.Orbital.IsStraightening-and-1-more.md#frag-e8729bef) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`New.Orbital.inner_virtualChar_formalDegree_smul_integral`](../MultiplicityOrbitalIntegral.lean/29-New.Orbital.inner_virtualChar_formalDegree_smul_integral.md#frag-861e103e) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`kTypeNormSq_mul_kTypeChar_eq_integral`](../OpenOrbitIntegral.lean/12-kTypeNormSq_mul_kTypeChar_eq_integral.md#frag-b6313843) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
 - [`kTypeChar_diagTorusK_eq_trace_schur`](32-kTypeChar_diagTorusK_eq_trace_schur.md#frag-1cf213ca)
 - [`exists_kTypeChar_diagTorusK_eq_trace_schur`](35-exists_kTypeChar_diagTorusK_eq_trace_schur.md#frag-70bf4991)

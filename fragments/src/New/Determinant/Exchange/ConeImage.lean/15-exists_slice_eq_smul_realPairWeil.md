@@ -38,11 +38,14 @@ content_hash: f46c85f48a67
 
 **Depends on:**
 - [`IsBaseAdapted`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
+- [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`_root_.New.Exchange.IsSchwartzVector`](../../../../Lib/Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`isAdapted_homSource`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/09-isAdapted_homSource.md#frag-5096a77c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`realPairWeil`](../../../../Lib/Weil/DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../../../../Lib/Weil/MixedModel/Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`pairHomInf`](../../../../Lib/Weil/DualPair/WeilAction.lean/17-pairHomInf.md#frag-a1f8e9e6) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`pairHom`](../../../../Lib/Weil/Fock/OscillatorPair.lean/12-pairHom.md#frag-25b5538e) · `src/Lib/Weil/Fock/OscillatorPair.lean`
 
@@ -71,7 +74,7 @@ lemma exists_slice_eq_smul_realPairWeil [IsBaseAdapted A] (γ : InfinitePlace E 
     ∃ v' : PairFock E s' t', IsSchwartzVector v' ∧ ∀ x : InfinitePlace E × r' × Unit → ℂ,
       (isAdapted_homSource A V').mixedModel.slice x v' = β x • realPairWeil γ 0 (1, k x) v := by
 ```
-<sub>`frag:d7ae34a2` · L309–319 · uses [`IsBaseAdapted`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`_root_.New.Exchange.IsSchwartzVector`](../../../../Lib/Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`isAdapted_homSource`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/09-isAdapted_homSource.md#frag-5096a77c), [`realPairWeil`](../../../../Lib/Weil/DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323)</sub>
+<sub>`frag:d7ae34a2` · L309–319 · uses [`IsBaseAdapted`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`_root_.New.Exchange.IsSchwartzVector`](../../../../Lib/Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`isAdapted_homSource`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/09-isAdapted_homSource.md#frag-5096a77c), [`realPairWeil`](../../../../Lib/Weil/DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +120,7 @@ TODO(agent): one line saying what this block is.
       hβ_supp.smul_right h_family hv
   exact ⟨v', hv', fun x ↦ by simp [h_slice, realPairWeil_apply_apply, mul_smul]⟩
 ```
-<sub>`frag:379b40bc` · L321–346 · uses [`pairHomInf`](../../../../Lib/Weil/DualPair/WeilAction.lean/17-pairHomInf.md#frag-a1f8e9e6), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`pairHom`](../../../../Lib/Weil/Fock/OscillatorPair.lean/12-pairHom.md#frag-25b5538e), [`isAdapted_homSource`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/09-isAdapted_homSource.md#frag-5096a77c)</sub>
+<sub>`frag:379b40bc` · L321–346 · uses [`pairHomInf`](../../../../Lib/Weil/DualPair/WeilAction.lean/17-pairHomInf.md#frag-a1f8e9e6), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`pairHom`](../../../../Lib/Weil/Fock/OscillatorPair.lean/12-pairHom.md#frag-25b5538e), [`isAdapted_homSource`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/09-isAdapted_homSource.md#frag-5096a77c), [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../../../../Lib/Weil/MixedModel/Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

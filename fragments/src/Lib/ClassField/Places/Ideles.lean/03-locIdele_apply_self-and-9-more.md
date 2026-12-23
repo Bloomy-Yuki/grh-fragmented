@@ -57,10 +57,11 @@ content_hash: d494f6474c29
 
 **Depends on:**
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`locIdele`, `ideleAt`, `idelesUnitOff`](02-principalIdele-and-5-more.md#frag-ca187e23)
 - [`continuous_evalAt`, `isOpen_Ô`](../../../Adelic/Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-75296ff6) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2) · `src/Lib/General/Topology.lean`
 
 **Used by:**
 - [`index_idelesPowAt_ne_zero_and_le`](../../Global/ExistenceTheorem.lean/07-index_idelesPowAt_ne_zero_and_le.md#frag-2444f5a2) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
@@ -135,7 +136,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma locIdele_apply_self (x : (LocField v)ˣ) : (locIdele v x).val v = x := by simp [locIdele]
 ```
-<sub>`frag:a3b32cb7` · L94–95 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`locIdele`](02-principalIdele-and-5-more.md#frag-ca187e23)</sub>
+<sub>`frag:a3b32cb7` · L94–95 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`locIdele`](02-principalIdele-and-5-more.md#frag-ca187e23)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -180,7 +181,7 @@ TODO(agent): one line saying what this block is.
 @[fun_prop]
 lemma continuous_ideleAt : Continuous (ideleAt v) := (continuous_evalAt v).units_map
 ```
-<sub>`frag:2a89343f` · L103–104 · uses [`ideleAt`](02-principalIdele-and-5-more.md#frag-7f56aaff), [`continuous_evalAt`](../../../Adelic/Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-75296ff6)</sub>
+<sub>`frag:2a89343f` · L103–104 · uses [`ideleAt`](02-principalIdele-and-5-more.md#frag-7f56aaff), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`continuous_evalAt`](../../../Adelic/Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-75296ff6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -205,7 +206,7 @@ TODO(agent): one line saying what this block is.
 lemma finite_setOf_valued_val_ne_one : {v : FinPlace K | Valued.v (a.val v) ≠ 1}.Finite :=
   unitsEquiv_finite_valued_eq_one a
 ```
-<sub>`frag:4eb6f86a` · L107–111 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
+<sub>`frag:4eb6f86a` · L107–111 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -255,7 +256,7 @@ lemma isOpen_idelesUnitOff : (idelesUnitOff S).IsOpen := by
   refine Subgroup.isOpen_mono h_le ?_
   simpa only [idelesUnitOff_empty] using Submonoid.isOpen_units isOpen_Ô
 ```
-<sub>`frag:fff56a41` · L121–125 · uses [`idelesUnitOff`](02-principalIdele-and-5-more.md#frag-d21bb2d1), [`idelesUnitOff_empty`](#frag-f8be6c68), [`isOpen_Ô`](../../../Adelic/Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-306540e6)</sub>
+<sub>`frag:fff56a41` · L121–125 · uses [`idelesUnitOff`](02-principalIdele-and-5-more.md#frag-d21bb2d1), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`idelesUnitOff_empty`](#frag-f8be6c68), [`isOpen_Ô`](../../../Adelic/Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-306540e6), [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -303,7 +304,7 @@ TODO(agent): one line saying what this block is.
 lemma ideleAt_locIdele_of_ne (h_ne : w ≠ v) (x : (LocField v)ˣ) : ideleAt w (locIdele v x) = 1 :=
   ext (locIdele_apply_of_ne h_ne x)
 ```
-<sub>`frag:f1bdb0bc` · L135–137 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`ideleAt`](02-principalIdele-and-5-more.md#frag-7f56aaff), [`locIdele`](02-principalIdele-and-5-more.md#frag-ca187e23)</sub>
+<sub>`frag:f1bdb0bc` · L135–137 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`ideleAt`](02-principalIdele-and-5-more.md#frag-7f56aaff), [`locIdele`](02-principalIdele-and-5-more.md#frag-ca187e23)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -327,7 +328,7 @@ lemma mem_idelesUnitOff :
     a ∈ idelesUnitOff S ↔ ∀ v : FinPlace K, v ∉ S → Valued.v (a.val v) = 1 := by
   simp [idelesUnitOff, ← val_inj, ideleAt]
 ```
-<sub>`frag:6309ca65` · L140–143 · uses [`idelesUnitOff`](02-principalIdele-and-5-more.md#frag-d21bb2d1), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ideleAt`](02-principalIdele-and-5-more.md#frag-7f56aaff)</sub>
+<sub>`frag:6309ca65` · L140–143 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idelesUnitOff`](02-principalIdele-and-5-more.md#frag-d21bb2d1), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ideleAt`](02-principalIdele-and-5-more.md#frag-7f56aaff)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

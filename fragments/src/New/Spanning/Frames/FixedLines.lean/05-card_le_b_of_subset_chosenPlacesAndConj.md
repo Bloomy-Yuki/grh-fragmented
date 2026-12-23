@@ -38,6 +38,7 @@ content_hash: 97a9672d63eb
 
 **Depends on:**
 - [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`chosenPlacesAndConj`](02-chosenPlacesAndConj.md#frag-40c46a51)
 
@@ -60,7 +61,7 @@ theorem card_le_b_of_subset_chosenPlacesAndConj {S : Filling E 𝔰} {T : Finset
     (hT : T ⊆ S.chosenPlacesAndConj) :
     (#T : ℝ) ≤ S.b := by
 ```
-<sub>`frag:512917f7` · L94–98 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`chosenPlacesAndConj`](02-chosenPlacesAndConj.md#frag-40c46a51)</sub>
+<sub>`frag:512917f7` · L94–98 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`chosenPlacesAndConj`](02-chosenPlacesAndConj.md#frag-40c46a51)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

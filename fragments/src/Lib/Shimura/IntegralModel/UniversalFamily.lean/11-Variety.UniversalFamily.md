@@ -54,14 +54,33 @@ content_hash: 89aabf6d9e79
 **Used by:**
 - [`New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup`](../../CongruenceRelation/HeckeNeighbours.lean/35-New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup.md#frag-2f6a2a93) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`eq_of_forall_torsionClass_mulVec_eq`](../BallImmersion.lean/03-eq_of_forall_torsionClass_mulVec_eq.md#frag-0fbdca2c) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
+- [`UniversalFamily.isHolomorphicImmersionAt_datumPoint`](../BallImmersion.lean/07-UniversalFamily.isHolomorphicImmersionAt_datumPoint.md#frag-14420723) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
+- [`holomorphicAt_point`](../BallImmersion.lean/08-holomorphicAt_point.md#frag-48855b44) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
+- [`exists_arc`](../BallImmersion.lean/09-exists_arc.md#frag-f16fffe5) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
+- [`exists_arc_centre_eq`](../BallImmersion.lean/10-exists_arc_centre_eq.md#frag-5145fd15) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
+- [`point_surjective`](../BallImmersion.lean/11-point_surjective.md#frag-5ae51694) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 - [`New.Variety.UniversalFamily.GraphClosure.congruenceRelation`](../TowerExistence.lean/03-New.Variety.UniversalFamily.GraphClosure.congruenceRelation.md#frag-59a94b8b) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`New.Variety.UniversalFamily.GraphClosure.isTangentPoly_localTerm_of_translate`](../TowerExistence.lean/04-New.Variety.UniversalFamily.GraphClosure.isTangentPoly_local.md#frag-e7f4a83c) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`New.Variety.UniversalFamily.GraphClosure.exists_point_act_eq`](../TowerExistence.lean/05-New.Variety.UniversalFamily.GraphClosure.exists_point_act_eq.md#frag-df61824a) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`New.Variety.UniversalFamily.GraphClosure.exists_forall_eq_apply_mk_of_translate`](../TowerExistence.lean/06-New.Variety.UniversalFamily.GraphClosure.exists_forall_eq_ap.md#frag-405e04d2) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`TowerQuot`](../TowerExistence.lean/08-TowerQuot.md#frag-73a3858a) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`UniversalFamily.GraphClosure.point_comp_proj_towerPairs`](../TowerExistence.lean/10-UniversalFamily.GraphClosure.point_comp_proj_towerPairs.md#frag-65c73f67) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`UniversalFamily.GraphClosure.exists_deck_towerPairs`](../TowerExistence.lean/11-UniversalFamily.GraphClosure.exists_deck_towerPairs.md#frag-a44e5f23) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq`](../TowerExistence.lean/12-UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq.md#frag-3d840f0c) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`New.Variety.exists_model`](../TowerExistence.lean/13-New.Variety.exists_model.md#frag-4a348aab) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [commands, `instance {S : Scheme} {F : Discrete κ ⥤ Over S} : HasLimit F`](12-instance-S-Scheme-F-Discrete-Over-S-HasLimit-F-and-3-more.md#frag-9675a862)
 - [`Variety.UniversalFamily.exists_isPointOf`](15-Variety.UniversalFamily.exists_isPointOf.md#frag-87edee38)
+- [`Variety.UniversalFamily.datumPoint`](16-Variety.UniversalFamily.datumPoint.md#frag-937b6d04)
+- [`GraphClosure`](25-GraphClosure.md#frag-a566bbc4)
+- [`isPointOf_datumPoint`, `IsPointOf.eq_datumPoint`, `datumPoint_eq_iff`](26-isPointOf_datumPoint-and-2-more.md#frag-f7d39410)
+- [`instance (C : U.GraphClosure γ ν) : HasProjEmbedding C.sche…`](27-instance-HasProjEmbedding-X.total.hom-and-2-more.md#frag-6f40a5ba)
+- [`GraphClosure.exists_level_point_eq`](28-GraphClosure.exists_level_point_eq.md#frag-aad29be2)
+- [`smooth_fibrePower`](29-smooth_fibrePower.md#frag-ff41d087)
+- [`smoothOfRelativeDimension_fibrePower_one`](30-smoothOfRelativeDimension_fibrePower_one.md#frag-8ce9d8e8)
+- [`smoothOfRelativeDimension_fibrePower`](31-smoothOfRelativeDimension_fibrePower.md#frag-79bb962e)
+- [`isDenseFamily_datumPoint`](32-isDenseFamily_datumPoint.md#frag-313f3802)
+- [`exists_comp_datumPoint_act`](33-exists_comp_datumPoint_act.md#frag-0e54f6ac)
+- [`smooth_and_isDenseFamily_and_exists_comp_eq_act`](34-smooth_and_isDenseFamily_and_exists_comp_eq_act.md#frag-eafb11f8)
 - [`nonempty_universalFamily`](../../ThetaModuli/UniversalFamily.lean/24-nonempty_universalFamily.md#frag-a40026e2) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 <!-- /frag:links -->
 

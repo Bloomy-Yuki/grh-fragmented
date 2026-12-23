@@ -37,6 +37,7 @@ content_hash: 1a99a04b5fdd
 
 **Depends on:**
 - [`IsLayering`](04-IsLayering.md#frag-ca1ef5f0)
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`polarisation`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-e1574b4f) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`pairSign`](../FockDualPair.lean/06-pairSign.md#frag-e875563b) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
@@ -67,7 +68,7 @@ theorem IsLayering.polarisation_prod_det (H : IsLayering T l ν ρ κ) {P : MvPo
       (∑ t : L, ∑ i : I t,
         if ρ t i = b ∧ ρ t i = a ∧ T.varSign (b, κ t i) = s then 1 else 0) * P := by
 ```
-<sub>`frag:1f73dad0` · L155–165 · uses [`IsLayering`](04-IsLayering.md#frag-ca1ef5f0), [`polarisation`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-e1574b4f), [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c)</sub>
+<sub>`frag:1f73dad0` · L155–165 · uses [`IsLayering`](04-IsLayering.md#frag-ca1ef5f0), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`polarisation`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-e1574b4f), [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

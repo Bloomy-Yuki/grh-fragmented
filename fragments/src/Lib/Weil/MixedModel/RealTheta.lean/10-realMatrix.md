@@ -44,10 +44,15 @@ content_hash: 4e1fd5b05126
 - [`evalInf`](../../../Adelic/Unitary/Defs.lean/03-evalInf.md#frag-1c345c59) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
+- [`framePoint_eq_mulVec`](../../../SiegelWeil/Tower/TestVector.lean/06-framePoint_eq_mulVec.md#frag-4439b392) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`framePoint_apply`](../../../SiegelWeil/Tower/TestVector.lean/07-framePoint_apply.md#frag-640a4911) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`framePoint_lineTermSplitting_diag`](../../../SiegelWeil/Tower/TestVector.lean/19-framePoint_lineTermSplitting_diag.md#frag-1997215a) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
 - [`realVec_realMatrix_mulVec`](12-realVec_realMatrix_mulVec.md#frag-f2af15ad)
 - [`conjTranspose_realMatrix_mul_self`](13-conjTranspose_realMatrix_mul_self.md#frag-8d3d2738)
 - [`IsAdapted.omega_projReal_of_isMixedLaw`](17-IsAdapted.omega_projReal_of_isMixedLaw.md#frag-bb37be17)
 - [`IsAdapted.exists_apply_zero_omega_integrated_eq`](18-IsAdapted.exists_apply_zero_omega_integrated_eq.md#frag-a5f75906)
+- [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`slice_integrated`](../Slices.lean/08-slice_integrated.md#frag-abfb1a7b) · `src/Lib/Weil/MixedModel/Slices.lean`
 <!-- /frag:links -->
 
 <a id="frag-03b5c7a0"></a>

@@ -38,8 +38,11 @@ content_hash: 388c68caf3c1
 
 **Depends on:**
 - [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`heisenbergRep`](../HeisenbergModel.lean/18-heisenbergRep.md#frag-d04fe2e9) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`Rep.map_integrated`](../HeisenbergModel.lean/33-Rep.map_integrated-and-4-more.md#frag-1ca3d092) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`Rep.integrated`](../HeisenbergModel.lean/30-Rep.integrated.md#frag-c69c7eb2) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
 - [`weilOp_inv_mul_weilOp_mul_weilOp`](06-weilOp_inv_mul_weilOp_mul_weilOp.md#frag-622e0045)
@@ -67,7 +70,7 @@ lemma integrated_moveBy_integrated (x v w : Model H) :
   · rfl
   · simp [mul_smul]
 ```
-<sub>`frag:32b458fe` · L87–98 · uses [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`heisenbergRep`](../HeisenbergModel.lean/18-heisenbergRep.md#frag-d04fe2e9), [`Rep.map_integrated`](../HeisenbergModel.lean/33-Rep.map_integrated-and-4-more.md#frag-1ca3d092)</sub>
+<sub>`frag:32b458fe` · L87–98 · uses [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`heisenbergRep`](../HeisenbergModel.lean/18-heisenbergRep.md#frag-d04fe2e9), [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7), [`Rep.map_integrated`](../HeisenbergModel.lean/33-Rep.map_integrated-and-4-more.md#frag-1ca3d092), [`Rep.integrated`](../HeisenbergModel.lean/30-Rep.integrated.md#frag-c69c7eb2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

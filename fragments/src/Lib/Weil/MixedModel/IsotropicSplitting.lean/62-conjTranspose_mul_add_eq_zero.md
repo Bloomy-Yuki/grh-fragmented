@@ -38,6 +38,9 @@ content_hash: 1a00844281c7
 
 **Depends on:**
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`gram_invariant`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-66dc5145) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
@@ -66,7 +69,7 @@ lemma conjTranspose_mul_add_eq_zero (hg : g.val.val * D.k = D.k * a + D.l * c) :
       simp [Matrix.add_mul, Matrix.mul_add, h_gram, add_comm, -conjTranspose_mul]
     _ = 0 := by rw [← hg, U.gram_invariant, D.gram_kk]
 ```
-<sub>`frag:8b8f24cd` · L1231–1241 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`gram_invariant`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-66dc5145)</sub>
+<sub>`frag:8b8f24cd` · L1231–1241 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`gram_invariant`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-66dc5145)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

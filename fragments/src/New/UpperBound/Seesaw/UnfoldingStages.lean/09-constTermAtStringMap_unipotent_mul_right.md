@@ -38,6 +38,7 @@ content_hash: cb655534993a
 
 **Depends on:**
 - [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -76,7 +77,7 @@ lemma constTermAtStringMap_unipotent_mul_right {Y' : Grading V' N X' (s - 1)}
   simpa using Y.constTerm_mul (Y' := Y') Y'.gradeOf_stringReversal
     (.inr ⟨one_mem _, Y'.mem_unipotent.1 hn⟩) g h _
 ```
-<sub>`frag:a14e07e0` · L377–386 · uses [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotent`](../../../../Lib/Weil/Periods/Grading.lean/06-unipotent.md#frag-2b9ea3db), [`constTermAtStringMap`](../../../../Lib/Weil/Periods/ConstantTerm.lean/11-Space.ratParabolic-and-4-more.md#frag-ea15db20), [`constTerm`](../../../../Lib/Weil/Periods/ConstantTerm.lean/11-Space.ratParabolic-and-4-more.md#frag-a3054d9a) +7 more</sub>
+<sub>`frag:a14e07e0` · L377–386 · uses [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotent`](../../../../Lib/Weil/Periods/Grading.lean/06-unipotent.md#frag-2b9ea3db), [`constTermAtStringMap`](../../../../Lib/Weil/Periods/ConstantTerm.lean/11-Space.ratParabolic-and-4-more.md#frag-ea15db20) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

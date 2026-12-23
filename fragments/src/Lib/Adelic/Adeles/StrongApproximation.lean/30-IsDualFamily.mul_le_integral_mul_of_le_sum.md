@@ -42,6 +42,7 @@ content_hash: "370867645378"
 - [`ratAdeles`](../AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-f5e63ad5) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`quotMean`](../../QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`average_quotMeasure_eq_quotMean`](../../QuotientMeasure/Basic.lean/41-average_quotMeasure_eq_quotMean.md#frag-51bce845) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
+- [`_root_.Subgroup.quotMeasure`](../../QuotientMeasure/Basic.lean/05-_root_.Subgroup.quotMeasure.md#frag-569ff6ed) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
 - [`IsDualFamily.sum_le_of_fourier`](31-IsDualFamily.sum_le_of_fourier.md#frag-f9883bee)
@@ -120,7 +121,7 @@ TODO(agent): one line saying what this block is.
   exact integral_mono_ae (hη_int.mul_const c) h_int.integral_prod_left
     (h_int.prod_right_ae.mono h_inner)
 ```
-<sub>`frag:4766dbde` · L674–703 · uses [`𝔸`](../Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ratAdeles`](../AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-f5e63ad5), [`quotMean`](../../QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`average_quotMeasure_eq_quotMean`](../../QuotientMeasure/Basic.lean/41-average_quotMeasure_eq_quotMean.md#frag-51bce845)</sub>
+<sub>`frag:4766dbde` · L674–703 · uses [`𝔸`](../Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ratAdeles`](../AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-f5e63ad5), [`quotMean`](../../QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`average_quotMeasure_eq_quotMean`](../../QuotientMeasure/Basic.lean/41-average_quotMeasure_eq_quotMean.md#frag-51bce845), [`_root_.Subgroup.quotMeasure`](../../QuotientMeasure/Basic.lean/05-_root_.Subgroup.quotMeasure.md#frag-569ff6ed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

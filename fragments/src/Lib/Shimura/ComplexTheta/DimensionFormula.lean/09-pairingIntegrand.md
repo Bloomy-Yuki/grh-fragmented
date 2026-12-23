@@ -36,6 +36,7 @@ content_hash: b5797c614f6a
 **Source:** [`src/Lib/Shimura/ComplexTheta/DimensionFormula.lean` L276–282](../../../../../../src/Lib/Shimura/ComplexTheta/DimensionFormula.lean#L276-L282) · **File overview:** [DimensionFormula.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`linearPartForm`](07-linearPartForm.md#frag-125baab2)
 
 **Used by:**
@@ -63,7 +64,7 @@ private def pairingIntegrand {n : ℕ} (s t : Fin n → B.thetaSpace χ) (b : V)
     (linearPartForm B b b / 2).exp *
       ∑ i : Fin n, conj (B.thetaShift x (s i) 0) * B.thetaShift x (t i) b
 ```
-<sub>`frag:c59003b5` · L276–282 · uses [`linearPartForm`](07-linearPartForm.md#frag-125baab2)</sub>
+<sub>`frag:c59003b5` · L276–282 · uses [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`linearPartForm`](07-linearPartForm.md#frag-125baab2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

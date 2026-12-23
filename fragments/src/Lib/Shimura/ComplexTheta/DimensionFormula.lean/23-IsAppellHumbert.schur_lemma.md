@@ -36,7 +36,9 @@ content_hash: 6c9321333372
 **Source:** [`src/Lib/Shimura/ComplexTheta/DimensionFormula.lean` L639–649](../../../../../../src/Lib/Shimura/ComplexTheta/DimensionFormula.lean#L639-L649) · **File overview:** [DimensionFormula.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert.thetaShiftEnd`](../AppellHumbertData.lean/30-IsAppellHumbert.thetaShiftEnd.md#frag-3c1ebfce) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert.span_range_thetaShiftEnd_eq_top`](20-IsAppellHumbert.span_range_thetaShiftEnd_eq_top.md#frag-64a27a13)
 
 **Used by:**
@@ -64,7 +66,7 @@ lemma IsAppellHumbert.schur_lemma {Q : End ℂ (B.thetaSpace χ)}
       (hB.span_range_thetaShiftEnd_eq_top.ge mem_top)
   exact (Algebra.IsCentral.mem_center_iff ℂ).mp (Subring.mem_center_iff.mpr central)
 ```
-<sub>`frag:07c98d6c` · L639–649 · uses [`IsAppellHumbert.thetaShiftEnd`](../AppellHumbertData.lean/30-IsAppellHumbert.thetaShiftEnd.md#frag-3c1ebfce), [`IsAppellHumbert.span_range_thetaShiftEnd_eq_top`](20-IsAppellHumbert.span_range_thetaShiftEnd_eq_top.md#frag-64a27a13)</sub>
+<sub>`frag:07c98d6c` · L639–649 · uses [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert.thetaShiftEnd`](../AppellHumbertData.lean/30-IsAppellHumbert.thetaShiftEnd.md#frag-3c1ebfce), [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`IsAppellHumbert.span_range_thetaShiftEnd_eq_top`](20-IsAppellHumbert.span_range_thetaShiftEnd_eq_top.md#frag-64a27a13)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

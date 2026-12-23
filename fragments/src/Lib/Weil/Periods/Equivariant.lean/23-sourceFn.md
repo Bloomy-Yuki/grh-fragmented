@@ -39,6 +39,8 @@ content_hash: 673b1dc2fcb6
 - [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`AlgForm`, `algFormCoeff`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`unipotentChar`](17-unipotentChar.md#frag-00c140cc)
 - [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0) · `src/Lib/Weil/Periods/Grading.lean`
 - [`leviPart`](02-leviPart.md#frag-fb08c153)
@@ -54,6 +56,17 @@ content_hash: 673b1dc2fcb6
 - [`exists_dotProduct_besselFn_eq_integral`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/15-exists_dotProduct_besselFn_eq_integral.md#frag-48f3b752) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`sourceFn_mul_of_mem_stdPrincipalLevel`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/19-sourceFn_mul_of_mem_stdPrincipalLevel.md#frag-3c741e6f) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`exists_integral_poincareSeries_eq_period`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/27-exists_integral_poincareSeries_eq_period.md#frag-0841f202) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`exists_poincareAt_eq_poincareMap_comp`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/28-exists_poincareAt_eq_poincareMap_comp.md#frag-312c1f4c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`isEquivariant_sourceFn`](../../../../New/UpperBound/Objects/PoincareMap.lean/11-isEquivariant_sourceFn.md#frag-78e187f8) · `src/New/UpperBound/Objects/PoincareMap.lean`
+- [`besselPeriod`](../../../../New/UpperBound/Objects/PoincareMap.lean/12-besselPeriod.md#frag-78fd50b5) · `src/New/UpperBound/Objects/PoincareMap.lean`
+- [`besselPeriod_apply`](../../../../New/UpperBound/Objects/PoincareMap.lean/13-besselPeriod_apply.md#frag-bbe71f59) · `src/New/UpperBound/Objects/PoincareMap.lean`
+- [`inner_poincareAt`](../../../../New/UpperBound/Objects/PoincareMap.lean/15-inner_poincareAt-and-1-more.md#frag-b35a2c9c) · `src/New/UpperBound/Objects/PoincareMap.lean`
+- [`integral_mul_poincareAt`](../../../../New/UpperBound/Objects/PoincareMap.lean/16-integral_mul_poincareAt.md#frag-c40d0f27) · `src/New/UpperBound/Objects/PoincareMap.lean`
+- [`integral_mul_liftY_poincareAt`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/15-integral_mul_liftY_poincareAt.md#frag-ef852225) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`unfoldStageOn`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/18-unfoldStageOn-and-1-more.md#frag-5df21ae6) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`unfoldStageOn_zero`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/19-unfoldStageOn_zero-and-1-more.md#frag-8c1b5f62) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`exists_unfoldStage_eq_algFormCoeff_of_sourceFn`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/24-exists_unfoldStage_eq_algFormCoeff_of_sourceFn.md#frag-1b60d530) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`exists_unfoldStageOn_even_eq_sourceFn`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/25-exists_unfoldStageOn_even_eq_sourceFn.md#frag-fc49023d) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`unfoldStage_eq_zero_of_scalingGenerator`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/35-unfoldStage_eq_zero_of_scalingGenerator.md#frag-7bc0094d) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
@@ -77,7 +90,7 @@ def sourceFn (t : (WeylIndex X κ → ℂ) →ₗ[ℂ] ℂ) (φ : AlgForm (E := 
     (r : Y.besselGroup) : ℂ :=
   Y.unipotentChar (r * (Y.inclX (Y.leviPart r))⁻¹) * algFormCoeff 1 t φ (Y.leviPart r)
 ```
-<sub>`frag:b6e5873a` · L320–329 · uses [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`AlgForm`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`unipotentChar`](17-unipotentChar.md#frag-00c140cc), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0), [`leviPart`](02-leviPart.md#frag-fb08c153), [`algFormCoeff`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-977d2b45)</sub>
+<sub>`frag:b6e5873a` · L320–329 · uses [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`AlgForm`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`unipotentChar`](17-unipotentChar.md#frag-00c140cc), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0), [`leviPart`](02-leviPart.md#frag-fb08c153) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

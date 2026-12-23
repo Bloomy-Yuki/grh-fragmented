@@ -37,6 +37,7 @@ content_hash: 40bd5dcf2149
 
 **Depends on:**
 - [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`zeroTermLattice`](11-zeroTermLattice.md#frag-f3734f74)
 - [`_root_.New.stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
@@ -69,7 +70,7 @@ lemma exists_zeroTermLattice_eq_map (D : V.Splitting V₀ p) :
   exact ⟨g, le_antisymm (fun w hw ↦ ⟨g⁻¹ • w, (mem_zeroTermLattice_iff rfl hB).1 hw,
     smul_inv_smul g w⟩) (map_stdLattice_le_zeroTermLattice rfl hB)⟩
 ```
-<sub>`frag:4511f244` · L524–531 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`zeroTermLattice`](11-zeroTermLattice.md#frag-f3734f74), [`_root_.New.stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`exists_isIntMatrix_iFin_mul_add_isotropicBasisFin_mul`](24-exists_isIntMatrix_iFin_mul_add_isotropicBasisFin_mul.md#frag-20263eea), [`mem_zeroTermLattice_iff`](23-mem_zeroTermLattice_iff.md#frag-dff9871c), [`map_stdLattice_le_zeroTermLattice`](22-map_stdLattice_le_zeroTermLattice.md#frag-30dc1ee3)</sub>
+<sub>`frag:4511f244` · L524–531 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`zeroTermLattice`](11-zeroTermLattice.md#frag-f3734f74), [`_root_.New.stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`exists_isIntMatrix_iFin_mul_add_isotropicBasisFin_mul`](24-exists_isIntMatrix_iFin_mul_add_isotropicBasisFin_mul.md#frag-20263eea), [`mem_zeroTermLattice_iff`](23-mem_zeroTermLattice_iff.md#frag-dff9871c) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

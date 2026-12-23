@@ -102,7 +102,7 @@ TODO(agent): one line saying what this block is.
   refine ⟨a * c, by simpa [Circle.norm_coe] using h_norm, fun z hz ↦ funext fun g ↦ ?_⟩
   simp [h_move, h_eq z hz, mul_assoc]
 ```
-<sub>`frag:417f5b7a` · L505–514 · uses [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`thetaLarge`](../../../../Lib/Weil/DualPair/ThetaIntegrals.lean/14-thetaLarge-and-1-more.md#frag-9b79801e), [`exists_thetaLarge_eq_mul_thetaLarge`](06-exists_thetaLarge_eq_mul_thetaLarge.md#frag-aab1df31)</sub>
+<sub>`frag:417f5b7a` · L505–514 · uses [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`thetaLarge`](../../../../Lib/Weil/DualPair/ThetaIntegrals.lean/14-thetaLarge-and-1-more.md#frag-9b79801e), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`exists_thetaLarge_eq_mul_thetaLarge`](06-exists_thetaLarge_eq_mul_thetaLarge.md#frag-aab1df31)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

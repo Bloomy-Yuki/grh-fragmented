@@ -67,7 +67,7 @@ private lemma exists_le_rankInner_labelChar_mul_eq (hc : IsLabel r c) :
     ∃ B ≤ Nat.card k ^ r,
       rankInner r (labelChar T c) (identityIndicator k).mulMoebius * B = (-1) ^ r := by
 ```
-<sub>`frag:f7b9ec20` · L785–790 · uses [`IsLabel`](08-IsLabel-and-2-more.md#frag-a1e622f3), [`rankInner`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-ee12d5ec), [`labelChar`](07-labelChar.md#frag-98ba994b), [`identityIndicator`](30-powerBasisOne-and-1-more.md#frag-dd9c309f)</sub>
+<sub>`frag:f7b9ec20` · L785–790 · uses [`IsLabel`](08-IsLabel-and-2-more.md#frag-a1e622f3), [`rankInner`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-ee12d5ec), [`labelChar`](07-labelChar.md#frag-98ba994b), [`identityIndicator`](30-powerBasisOne-and-1-more.md#frag-dd9c309f), [`mulMoebius`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-7d6b01c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

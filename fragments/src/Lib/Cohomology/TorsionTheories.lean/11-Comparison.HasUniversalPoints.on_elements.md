@@ -37,10 +37,14 @@ content_hash: dced48c75e95
 **Source:** [`src/Lib/Cohomology/TorsionTheories.lean` L335–362](../../../../../src/Lib/Cohomology/TorsionTheories.lean#L335-L362) · **File overview:** [TorsionTheories.lean](README.md)
 
 **Depends on:**
+- [`Comparison`](../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HasUniversalPoints`](../Etale/BijectiveComparisons.lean/43-HasUniversalPoints.md#frag-3f5593a0) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`elementsProj`](10-sectionLift-and-2-more.md#frag-ba599a0f)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`etaOneClass_eq_zero_of_hasUniversalPoints`](../ProjectiveLine/ConstantLineFormula.lean/07-etaOneClass_eq_zero_of_hasUniversalPoints.md#frag-2473c8de) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`bijective_iff_of_hasUniversalPoints`](../../PadicComparison/Duality/LineIntegration.lean/13-bijective_iff_of_hasUniversalPoints.md#frag-b223f9ab) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
 
 <a id="frag-3536e825"></a>
@@ -64,7 +68,7 @@ lemma Comparison.HasUniversalPoints.on_elements {E' : C' ⥤ Type 1} {u : E' ⟶
         ((elementsProj (c.functor ⋙ X)).whiskerLeft c.coeffHom))
       (Y := elementsProj X ⋙ E) ((elementsProj (c.functor ⋙ X)).whiskerLeft u) := by
 ```
-<sub>`frag:3536e825` · L335–345 · uses [`HasUniversalPoints`](../Etale/BijectiveComparisons.lean/43-HasUniversalPoints.md#frag-3f5593a0), [`elementsProj`](10-sectionLift-and-2-more.md#frag-ba599a0f)</sub>
+<sub>`frag:3536e825` · L335–345 · uses [`Comparison`](../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`HasUniversalPoints`](../Etale/BijectiveComparisons.lean/43-HasUniversalPoints.md#frag-3f5593a0), [`elementsProj`](10-sectionLift-and-2-more.md#frag-ba599a0f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +104,7 @@ TODO(agent): one line saying what this block is.
     ext
     exact h_uniq g'.1 ⟨hg'_x, congrArg (·.1) hg'_comp⟩
 ```
-<sub>`frag:11041581` · L347–362</sub>
+<sub>`frag:11041581` · L347–362 · uses [`Comparison`](../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,6 +36,7 @@ content_hash: 70afd02bd23e
 **Source:** [`src/Lib/PadicHodge/ArtinSchreierSequence.lean` L354–367](../../../../../src/Lib/PadicHodge/ArtinSchreierSequence.lean#L354-L367) · **File overview:** [ArtinSchreierSequence.lean](README.md)
 
 **Depends on:**
+- [`GroupOverGp`](../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`New.Lift.DiagTensor`](07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c)
 - [`charRep`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-cec49b61) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`QuotSpan`](../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
@@ -63,7 +64,7 @@ lemma smul_mem_smallPart {m : ℕ} (g : Γ)
     {x : DiagTensor (Rep.of (charRep (QuotSpan ((p : ℤ_[p]) ^ m)) χ))} :
     x ∈ smallPart m → inr g • x ∈ smallPart m := by
 ```
-<sub>`frag:0a784878` · L354–357 · uses [`New.Lift.DiagTensor`](07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c), [`charRep`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-cec49b61), [`QuotSpan`](../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`χ`](../Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`smallPart`](13-smallPart.md#frag-a2ed6434), [`FrobGroup.inr`](../Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fda255ae)</sub>
+<sub>`frag:0a784878` · L354–357 · uses [`GroupOverGp`](../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`New.Lift.DiagTensor`](07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c), [`charRep`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-cec49b61), [`QuotSpan`](../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`χ`](../Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`smallPart`](13-smallPart.md#frag-a2ed6434), [`FrobGroup.inr`](../Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fda255ae)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

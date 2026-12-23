@@ -41,7 +41,6 @@ content_hash: 8afba310597b
 - [`OFlat`, `Ainf`, `theta`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`pFlat`](../TestCategory.lean/26-perfectRing_locConstAlg-and-3-more.md#frag-271f07b8) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`PadicTest`](../TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
-- [`TiltRing`, `algFunctor`](../TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`theta_eq_zero_iff_xi_dvd`](../../../PadicHodge/PeriodRings/Ainf.lean/50-not_p_dvd_tau-and-4-more.md#frag-b09f81ba) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`wittFunctor`](../TestCategory.lean/20-wittFunctor.md#frag-2174245b) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
@@ -50,6 +49,7 @@ content_hash: 8afba310597b
 - [`natCast_eq_zero_of_algebra_oFlat`](../../../General/Algebra/PerfectAlgebras.lean/04-natCast_eq_zero_of_algebra_oFlat-and-3-more.md#frag-9bab54d4) · `src/Lib/General/Algebra/PerfectAlgebras.lean`
 - [`IsCell`, `algBaseChange`](../TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-bd342d32) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`exists_cell_over`](../TestCovers.lean/19-exists_cell_over.md#frag-f496182d) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`algFunctor`](../TestCategory.lean/16-TiltRing-and-4-more.md#frag-f2fa9ef6) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`reprBy`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`cellPoint`](../TestCovers.lean/02-cellPoint.md#frag-68892dc3) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`homTiltIso`](../TestCovers.lean/14-homTiltIso.md#frag-9befbe34) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
@@ -80,7 +80,7 @@ lemma exists_faithfullyFlat_padicTest (V : CommAlg OFlat) [IsDomain V] [Valuatio
       φ.kerLift.FaithfullyFlat ∧
       ∀ v : V, φ v = 0 → algebraMap OFlat V pFlat ∣ v := by
 ```
-<sub>`frag:034106cf` · L203–213 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`pFlat`](../TestCategory.lean/26-perfectRing_locConstAlg-and-3-more.md#frag-271f07b8), [`PadicTest`](../TestCategory.lean/13-PadicTest.md#frag-23861aed), [`TiltRing`](../TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36)</sub>
+<sub>`frag:034106cf` · L203–213 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`pFlat`](../TestCategory.lean/26-perfectRing_locConstAlg-and-3-more.md#frag-271f07b8), [`PadicTest`](../TestCategory.lean/13-PadicTest.md#frag-23861aed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

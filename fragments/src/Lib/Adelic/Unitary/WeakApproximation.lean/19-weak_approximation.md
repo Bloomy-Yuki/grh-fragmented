@@ -38,12 +38,14 @@ content_hash: 48ca9b1d0cf3
 **Depends on:**
 - [`FinPlace`, `𝔸`, `toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Γ`, `toRatCoords`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.trivialOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf`](../Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Exchange.idemAdele`](../../Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`New.Exchange.denseRange_rat_matrix_add`](../../Adeles/StrongApproximation.lean/27-New.Exchange.denseRange_rat_matrix_add.md#frag-cad3eda9) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`cayleyMap`](15-cayleyMap.md#frag-84facd93)
+- [`G.adeleMatrix`](../Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`eventually_tendsto_cayleyMap`](16-eventually_tendsto_cayleyMap.md#frag-dc0231d8)
 - [`evalAt`](../../Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`continuous_evalAt`](../../Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-75296ff6) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -73,7 +75,7 @@ infinity and at the places of `S`. -/
 lemma weak_approximation {S : Set (FinPlace E)} (hS : S.Finite) :
     DenseRange fun p : V.Γ × trivialOn n S ↦ (p.1 : G E s) * (1, (p.2 : Gf E n)) := by
 ```
-<sub>`frag:c2c5950e` · L390–395 · uses [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Γ`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Gf.trivialOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`G`](../Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Gf`](../Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006)</sub>
+<sub>`frag:c2c5950e` · L390–395 · uses [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Γ`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf.trivialOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`G`](../Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Gf`](../Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -134,7 +136,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Space
 ```
-<sub>`frag:352a40c5` · L397–437 · uses [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Exchange.idemAdele`](../../Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`toRatCoords`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-239b4619), [`New.Exchange.denseRange_rat_matrix_add`](../../Adeles/StrongApproximation.lean/27-New.Exchange.denseRange_rat_matrix_add.md#frag-cad3eda9), [`cayleyMap`](15-cayleyMap.md#frag-84facd93), [`eventually_tendsto_cayleyMap`](16-eventually_tendsto_cayleyMap.md#frag-dc0231d8), [`evalAt`](../../Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91) +7 more</sub>
+<sub>`frag:352a40c5` · L397–437 · uses [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Exchange.idemAdele`](../../Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`toRatCoords`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-239b4619), [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1), [`New.Exchange.denseRange_rat_matrix_add`](../../Adeles/StrongApproximation.lean/27-New.Exchange.denseRange_rat_matrix_add.md#frag-cad3eda9), [`cayleyMap`](15-cayleyMap.md#frag-84facd93), [`G.adeleMatrix`](../Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

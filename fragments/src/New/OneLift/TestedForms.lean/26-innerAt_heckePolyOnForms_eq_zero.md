@@ -38,6 +38,7 @@ content_hash: f594e858309b
 
 **Depends on:**
 - [`FinPlace`](../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`heckePolyOnForms`](../../UpperBound/Objects/AuxiliaryPair.lean/22-heckePolyOnForms.md#frag-ab5ce5ac) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`LevelForm.innerAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/25-LevelForm.innerAt.md#frag-c09dbd4c) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
@@ -68,7 +69,7 @@ lemma innerAt_heckePolyOnForms_eq_zero {w : FinPlace E} (hw : star w ≠ w)
     simp [← h_adj, h_comm, hz]
   rw [h_adj, eq_zero_of_innerAt_self σ (A' z) h_self, map_zero]
 ```
-<sub>`frag:9ee89c1c` · L556–565 · uses [`FinPlace`](../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`heckePolyOnForms`](../../UpperBound/Objects/AuxiliaryPair.lean/22-heckePolyOnForms.md#frag-ab5ce5ac), [`LevelForm.innerAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/25-LevelForm.innerAt.md#frag-c09dbd4c), [`exists_adjoint_heckePolyOnForms_comm`](25-exists_adjoint_heckePolyOnForms_comm.md#frag-aeb56a5b), [`LevelForm.eq_zero_of_innerAt_self`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/29-LevelForm.eq_zero_of_innerAt_self.md#frag-f8437904)</sub>
+<sub>`frag:9ee89c1c` · L556–565 · uses [`FinPlace`](../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`heckePolyOnForms`](../../UpperBound/Objects/AuxiliaryPair.lean/22-heckePolyOnForms.md#frag-ab5ce5ac), [`LevelForm.innerAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/25-LevelForm.innerAt.md#frag-c09dbd4c), [`exists_adjoint_heckePolyOnForms_comm`](25-exists_adjoint_heckePolyOnForms_comm.md#frag-aeb56a5b), [`LevelForm.eq_zero_of_innerAt_self`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/29-LevelForm.eq_zero_of_innerAt_self.md#frag-f8437904)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

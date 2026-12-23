@@ -38,6 +38,8 @@ content_hash: 13be410f3cd6
 
 **Depends on:**
 - [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`relWeight`, `varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-d96417e0) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
@@ -70,7 +72,7 @@ theorem IsMatch.exists_isMatchedPair_of_outer (hm : IsMatch T l l') {r r' : R} {
     ∃ c' : C, T.IsMatchedPair l l' r' c' ∧ ε' c' = ε' c ∧
       (T.relWeight l r).natAbs ≤ (T.relWeight l r').natAbs := by
 ```
-<sub>`frag:970de170` · L304–313 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61), [`relWeight`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-d96417e0), [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c)</sub>
+<sub>`frag:970de170` · L304–313 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61), [`relWeight`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-d96417e0), [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +106,7 @@ TODO(agent): one line saying what this block is.
     Units.ext (h_sign'.trans (h_same_sign.trans h_sign.symm))
   exact ⟨c', h_pair', by simpa [pairSign, h_row] using h_var, by grind⟩
 ```
-<sub>`frag:bbe7e115` · L315–328 · uses [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`IsMatch.exists_isMatchedPair_of_relWeight_ne_zero`](09-IsMatch.exists_isMatchedPair_of_relWeight_ne_zero.md#frag-4d4936ac), [`IsMatch.col_eq_of_isMatchedPair`](../FockJointHarmonics.lean/05-IsMatch.col_eq_of_isMatchedPair-and-1-more.md#frag-83e3ba16), [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c), [`relWeight`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-d96417e0), [`pairSign`](../FockDualPair.lean/06-pairSign.md#frag-e875563b)</sub>
+<sub>`frag:bbe7e115` · L315–328 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`IsMatch.exists_isMatchedPair_of_relWeight_ne_zero`](09-IsMatch.exists_isMatchedPair_of_relWeight_ne_zero.md#frag-4d4936ac), [`IsMatch.col_eq_of_isMatchedPair`](../FockJointHarmonics.lean/05-IsMatch.col_eq_of_isMatchedPair-and-1-more.md#frag-83e3ba16), [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`relWeight`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-d96417e0) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -68,13 +68,16 @@ content_hash: 4ea27b97bfda
 - [`CongruenceRelation`](../../Cohomology/Etale/Basic.lean/48-CongruenceRelation.md#frag-e1de53ea) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`Cancels`](../../Cohomology/Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-92b71daf) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsEigenQuotient`](02-IsEigenQuotient.md#frag-06599898)
+- [`valuation_natCast_lt_one_iff`](../../ClassField/Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-1f937cd3) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`IsEigenQuotient.isCrystalline`](04-IsEigenQuotient.isCrystalline.md#frag-87d5cb62)
 - [`New.Variety.Model.jumpsRelAt_of_isEigenQuotient`](09-New.Variety.Model.jumpsRelAt_of_isEigenQuotient.md#frag-66391d68)
 - [`New.Variety.Model.aeval_heckePoly_eq_zero_of_isEigenQuotient`](10-New.Variety.Model.aeval_heckePoly_eq_zero_of_isEigenQuotient.md#frag-6e1fadda)
 - [`New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient`](11-New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient.md#frag-6308ece5)
 - [`galoisAction_eq_one_of_inertia`](../CongruenceRelation/EichlerShimura.lean/06-galoisAction_eq_one_of_inertia.md#frag-4624a247) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
+- [`IsGaloisCovering.smoothOfRelativeDimension_baseChange`](../../General/Geometry/GaloisCovers.lean/31-IsGaloisCovering.smoothOfRelativeDimension_baseChange.md#frag-ac6d4acf) · `src/Lib/General/Geometry/GaloisCovers.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.GaloisRep.exists_padicRep_of_pel`](../../GaloisRep/Main/SeedRepresentation.lean/15-New.GaloisRep.exists_padicRep_of_pel.md#frag-b6c14f63) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
 <!-- /frag:links -->
 
 <a id="frag-060a722a"></a>
@@ -196,7 +199,7 @@ TODO(agent): one line saying what this block is.
 
 end GaloisRep
 ```
-<sub>`frag:e984c15f` · L726–793 · uses [`IsCharted`](../../General/Geometry/EtaleCharts.lean/58-IsCharted.md#frag-38af2cd7), [`hasAtlas_algPointsOf`](../../General/Geometry/PointsOfProperSchemes.lean/15-hasAtlas_algPointsOf.md#frag-f9a9d01b), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`New.Variety.ellAdicCohom.transfer`](../../Cohomology/Etale/ProperFunctors.lean/30-New.Variety.ellAdicCohom.transfer.md#frag-76eb0daa), [`SafePlace`](../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-93b67080), [`invHeckeIsogeny`](../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-537e568d), [`invHeckeIsogeny_mem_GUPlus`](../HeckeTower/Model.lean/19-invHeckeIsogeny_mem_GUPlus.md#frag-a04a8d1e), [`Model.exists_isHeckeAction`](../HeckeTower/Model.lean/29-Model.exists_isHeckeAction.md#frag-5235db44) +21 more</sub>
+<sub>`frag:e984c15f` · L726–793 · uses [`IsCharted`](../../General/Geometry/EtaleCharts.lean/58-IsCharted.md#frag-38af2cd7), [`hasAtlas_algPointsOf`](../../General/Geometry/PointsOfProperSchemes.lean/15-hasAtlas_algPointsOf.md#frag-f9a9d01b), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`New.Variety.ellAdicCohom.transfer`](../../Cohomology/Etale/ProperFunctors.lean/30-New.Variety.ellAdicCohom.transfer.md#frag-76eb0daa), [`SafePlace`](../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-93b67080), [`invHeckeIsogeny`](../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-537e568d), [`invHeckeIsogeny_mem_GUPlus`](../HeckeTower/Model.lean/19-invHeckeIsogeny_mem_GUPlus.md#frag-a04a8d1e), [`Model.exists_isHeckeAction`](../HeckeTower/Model.lean/29-Model.exists_isHeckeAction.md#frag-5235db44) +23 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

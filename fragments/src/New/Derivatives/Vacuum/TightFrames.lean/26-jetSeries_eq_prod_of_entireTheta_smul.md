@@ -37,6 +37,8 @@ content_hash: 36639c731275
 **Source:** [`src/New/Derivatives/Vacuum/TightFrames.lean` L614–650](../../../../../../src/New/Derivatives/Vacuum/TightFrames.lean#L614-L650) · **File overview:** [TightFrames.lean](README.md)
 
 **Depends on:**
+- [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`entireTheta`](../../../../Lib/Weil/MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`Space.jetSeries`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-b39ef381) · `src/Lib/Weil/Construction/ThetaJets.lean`
@@ -70,7 +72,7 @@ lemma jetSeries_eq_prod_of_entireTheta_smul (hf : f ∈ V.finitePart) {I : Type*
     (h_prod : ∀ z : InfinitePlace E × n → ℂ, entireTheta f (c • z) = ∏ i : I, G i (μ i ⬝ᵥ z)) :
     V.jetSeries c f = ∏ i : I, (taylorAtZero (G i)).subst (linearSeries (μ i)) := by
 ```
-<sub>`frag:c7f1a7df` · L614–623 · uses [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`entireTheta`](../../../../Lib/Weil/MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955), [`Space.jetSeries`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-b39ef381), [`taylorAtZero`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b)</sub>
+<sub>`frag:c7f1a7df` · L614–623 · uses [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`entireTheta`](../../../../Lib/Weil/MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955), [`Space.jetSeries`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-b39ef381), [`taylorAtZero`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +118,7 @@ TODO(agent): one line saying what this block is.
       rw [taylorAtZero_prod_comp_mul hG, map_prod]
       simp only [h_factor]
 ```
-<sub>`frag:53c61f1d` · L625–650 · uses [`_root_.New.mvPowerSeries_eq_of_forall_line`](24-_root_.New.mvPowerSeries_eq_of_forall_line.md#frag-159f52ee), [`taylorAtZero`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`Space.jetSeries`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-b39ef381), [`entireTheta`](../../../../Lib/Weil/MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955), [`taylor_line_eq_subst_jetSeries`](21-taylor_line_eq_subst_jetSeries.md#frag-7b557d08), [`_root_.New.taylorAtZero_prod_comp_mul`](23-_root_.New.taylorAtZero_prod_comp_mul.md#frag-4fd5623b)</sub>
+<sub>`frag:53c61f1d` · L625–650 · uses [`_root_.New.mvPowerSeries_eq_of_forall_line`](24-_root_.New.mvPowerSeries_eq_of_forall_line.md#frag-159f52ee), [`taylorAtZero`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`Space.jetSeries`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-b39ef381), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`entireTheta`](../../../../Lib/Weil/MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955), [`taylor_line_eq_subst_jetSeries`](21-taylor_line_eq_subst_jetSeries.md#frag-7b557d08) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

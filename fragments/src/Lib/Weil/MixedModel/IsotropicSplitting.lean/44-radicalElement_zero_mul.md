@@ -39,8 +39,12 @@ content_hash: dd048c265c27
 **Depends on:**
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`radicalElement`](37-radicalElement.md#frag-06870528)
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_compact_parabolic_normal_form`](../../../SiegelWeil/Formula/WeilRange.lean/03-exists_compact_parabolic_normal_form.md#frag-09f018d6) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`exists_summable_zeroTerm_bound`](../../../SiegelWeil/Formula/WeilRange.lean/08-exists_summable_zeroTerm_bound.md#frag-0e932094) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 <!-- /frag:links -->
 
 <a id="frag-02aa8541"></a>
@@ -57,7 +61,7 @@ lemma radicalElement_zero_mul (b' : Matrix p p (𝔸 E)) :
     D.radicalElement 0 b * D.radicalElement c b' = D.radicalElement c (b + b') := by
   simp [Matrix.mul_assoc, Matrix.mul_add, Matrix.add_mul]
 ```
-<sub>`frag:02aa8541` · L842–845 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`radicalElement`](37-radicalElement.md#frag-06870528)</sub>
+<sub>`frag:02aa8541` · L842–845 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`radicalElement`](37-radicalElement.md#frag-06870528), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,9 @@ content_hash: 35d4f1a436b5
 
 **Depends on:**
 - [`posRank`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-1ff8cdda) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`AddedIndex`, `regroupEquiv`](../LineCoordinates.lean/13-RowChoice.classRep-and-6-more.md#frag-9f253293) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 - [`CarrierIndex`, `rowIndexOfNumber`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`FirstFactorIndex`, `negIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
@@ -70,7 +73,7 @@ def signOrder : (Fin (D.posRank j) ⊕ AddedIndex j) ⊕ Fin D.m ≃ D.CarrierIn
     -- different basis numbers give different vectors
     grind [Equiv.injective]
 ```
-<sub>`frag:ffc3bab6` · L600–609 · uses [`posRank`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-1ff8cdda), [`AddedIndex`](../LineCoordinates.lean/13-RowChoice.classRep-and-6-more.md#frag-9f253293), [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`regroupEquiv`](../LineCoordinates.lean/13-RowChoice.classRep-and-6-more.md#frag-2f22f93f), [`rowIndexOfNumber`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-c30238aa), [`negIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-4a220a24), [`card_rowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/19-card_rowIndex.md#frag-36f3a5f8)</sub>
+<sub>`frag:ffc3bab6` · L600–609 · uses [`posRank`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-1ff8cdda), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`AddedIndex`](../LineCoordinates.lean/13-RowChoice.classRep-and-6-more.md#frag-9f253293), [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`regroupEquiv`](../LineCoordinates.lean/13-RowChoice.classRep-and-6-more.md#frag-2f22f93f) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

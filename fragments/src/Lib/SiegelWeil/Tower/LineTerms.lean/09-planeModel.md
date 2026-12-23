@@ -36,6 +36,7 @@ content_hash: 12a55a5dc5e4
 **Source:** [`src/Lib/SiegelWeil/Tower/LineTerms.lean` L228–234](../../../../../../src/Lib/SiegelWeil/Tower/LineTerms.lean#L228-L234) · **File overview:** [LineTerms.lean](README.md)
 
 **Depends on:**
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Exchange.hyperbolicSum`](../../../Weil/MixedModel/IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`removePlanes`](../../../Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-57662bf2) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
@@ -66,7 +67,7 @@ noncomputable def planeModel (β : Bool) :
     (hyperbolicSum (Unit × Unit) (W.hom V)).Splitting (W.hom V) (Unit × Unit) :=
   cond β (removePlanes (Unit × Unit) (W.hom V)) (removePlanes (Unit × Unit) (W.hom V)).symm
 ```
-<sub>`frag:a2a1fad5` · L228–234 · uses [`Exchange.hyperbolicSum`](../../../Weil/MixedModel/IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`removePlanes`](../../../Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-57662bf2)</sub>
+<sub>`frag:a2a1fad5` · L228–234 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Exchange.hyperbolicSum`](../../../Weil/MixedModel/IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`removePlanes`](../../../Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-57662bf2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

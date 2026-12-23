@@ -39,6 +39,7 @@ content_hash: c220a971724a
 
 **Depends on:**
 - [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
 - [`polarisationForm`](12-polarisationForm.md#frag-dc12a978)
 - [`toRealVectors`, `frameCoords`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-561fa202) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`trace_eq_sum_Φ`](../../../Adelic/Adeles/StrongApproximation.lean/16-trace_eq_sum_-and-1-more.md#frag-bf92d3b6) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
@@ -65,7 +66,7 @@ lemma polarisationForm_toRealVectors (y z : D.Index → E) :
       Algebra.trace ℚ E (D.ξ * star z ⬝ᵥ β *ᵥ y) := by
   simp [polarisationForm, trace_eq_sum_Φ, mulVec, dotProduct]
 ```
-<sub>`frag:d6fd2c3e` · L322–328 · uses [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`polarisationForm`](12-polarisationForm.md#frag-dc12a978), [`toRealVectors`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-561fa202), [`trace_eq_sum_Φ`](../../../Adelic/Adeles/StrongApproximation.lean/16-trace_eq_sum_-and-1-more.md#frag-bf92d3b6)</sub>
+<sub>`frag:d6fd2c3e` · L322–328 · uses [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](03-PEL.md#frag-2cefcf8f), [`polarisationForm`](12-polarisationForm.md#frag-dc12a978), [`toRealVectors`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-561fa202), [`trace_eq_sum_Φ`](../../../Adelic/Adeles/StrongApproximation.lean/16-trace_eq_sum_-and-1-more.md#frag-bf92d3b6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +89,7 @@ private lemma frameCoords_eq_mulVec (y : D.Index → E) :
     frameCoords g y = (g⁻¹).val *ᵥ (algebraMap E (𝔸f E) ∘ y) :=
   rfl
 ```
-<sub>`frag:55199db6` · L331–333 · uses [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`frameCoords`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-ab0decc8), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
+<sub>`frag:55199db6` · L331–333 · uses [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](03-PEL.md#frag-2cefcf8f), [`frameCoords`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-ab0decc8), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

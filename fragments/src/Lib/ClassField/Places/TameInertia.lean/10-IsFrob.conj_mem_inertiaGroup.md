@@ -36,11 +36,13 @@ content_hash: ee58d8dc3c93
 **Source:** [`src/Lib/ClassField/Places/TameInertia.lean` L246–254](../../../../../../src/Lib/ClassField/Places/TameInertia.lean#L246-L254) · **File overview:** [TameInertia.lean](README.md)
 
 **Depends on:**
+- [`IsUniformiser`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-77527e4c) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`IsFrob`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
 - [`IsLocalGalois.map_conj_eq_pow_of_isFrob`](14-IsLocalGalois.map_conj_eq_pow_of_isFrob.md#frag-4f6f5a28)
+- [`IsLocalGalois.tame_inertia`](15-IsLocalGalois.tame_inertia.md#frag-6ba9a7af)
 <!-- /frag:links -->
 
 <a id="frag-027a909b"></a>
@@ -62,7 +64,7 @@ lemma IsFrob.conj_mem_inertiaGroup {q : ℕ} {φ : Γ} (hφ : IsFrob A q φ) (s 
   open Pointwise in rw [MulAction.mem_stabilizer_iff.mp hφ.1] at h_conj
   exact h_conj
 ```
-<sub>`frag:027a909b` · L246–254 · uses [`IsFrob`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8)</sub>
+<sub>`frag:027a909b` · L246–254 · uses [`IsUniformiser`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-77527e4c), [`IsFrob`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,7 +37,8 @@ content_hash: c208a7f29c2d
 
 **Depends on:**
 - [`PointFn`, `LandsIn`](../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701) · `src/Lib/General/Geometry/LineBundles.lean`
-- [`mul`, `pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`mul`, `pull`, `IsFrame`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
@@ -65,7 +66,7 @@ def IsPullbackVia (u : κ × ι → PointFn X'.left) : Prop :=
   ∀ (s : L.H0 R) (i : κ) (a : ι) (B : CommRingCat) (t : Spec B ⟶ X'.left), LandsIn t (L'.opens i) →
     LandsIn (t ≫ f) (L.opens a) → (Φ s).val i B t = u (i, a) B t * s.val a B (t ≫ f)
 ```
-<sub>`frag:9b960a77` · L68–77 · uses [`PointFn`](../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`mul`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c), [`pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`LandsIn`](../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca)</sub>
+<sub>`frag:9b960a77` · L68–77 · uses [`PointFn`](../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`mul`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`LandsIn`](../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`IsFrame`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-9d63ea3f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

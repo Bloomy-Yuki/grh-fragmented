@@ -38,6 +38,7 @@ content_hash: e31dadaa5f43
 
 **Depends on:**
 - [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsBoundedInCell`](03-IsBoundedInCell.md#frag-2bdd94a2)
 - [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5)
 - [`norm_sectionMatrix_le_pow`](13-norm_sectionMatrix_le_pow.md#frag-4e02f875)
@@ -64,7 +65,7 @@ lemma IsBoundedInCell.norm_sectionMatrix_le_pow {Z : 𝔰.FrameMatrix} {P : ℝ}
     (conjTranspose_mem_openCell_iff.2 hZ.mem_openCell) ?_
   simpa [← conjTranspose_nonsing_inv, l2_opNorm_conjTranspose] using hZ.norm_inv_le
 ```
-<sub>`frag:99786d2f` · L316–323 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`IsBoundedInCell`](03-IsBoundedInCell.md#frag-2bdd94a2), [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5), [`norm_sectionMatrix_le_pow`](13-norm_sectionMatrix_le_pow.md#frag-4e02f875), [`conjTranspose_mem_openCell_iff`](05-mem_openCell-and-2-more.md#frag-199d225e)</sub>
+<sub>`frag:99786d2f` · L316–323 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsBoundedInCell`](03-IsBoundedInCell.md#frag-2bdd94a2), [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5), [`norm_sectionMatrix_le_pow`](13-norm_sectionMatrix_le_pow.md#frag-4e02f875), [`conjTranspose_mem_openCell_iff`](05-mem_openCell-and-2-more.md#frag-199d225e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

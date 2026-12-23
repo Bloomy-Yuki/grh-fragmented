@@ -42,6 +42,8 @@ content_hash: 1eb0d87d672e
 
 **Depends on:**
 - [`conjAtSplit`, `dualComponent`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`SplitFinPlace`](../HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`entryConj`](03-entryConj.md#frag-df20acc2)
@@ -50,6 +52,7 @@ content_hash: 1eb0d87d672e
 - [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`invTransposeGL`](../../../General/LinearAlgebra/IntegralLattices.lean/15-invTransposeGL.md#frag-19edd59d) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`atPlace_ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/18-atPlace_ofSplitPlace.md#frag-f97cb341) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`atPlace_ofSplitPlace_of_ne`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-1a4dce28) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
@@ -80,7 +83,7 @@ lemma conjAtSplit_unitary : (conjAtSplit w g).1ᴴ * conjAtSplit w g = 1 := by
   simpa [U] using show conjAtSplit w g ∈ U (1 : Matrix n n (𝔸f E)) from
     (entryConj (ofSplitPlace w.2 g)).property
 ```
-<sub>`frag:3da17f71` · L198–201 · uses [`conjAtSplit`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`entryConj`](03-entryConj.md#frag-df20acc2), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1)</sub>
+<sub>`frag:3da17f71` · L198–201 · uses [`conjAtSplit`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38), [`SplitFinPlace`](../HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`entryConj`](03-entryConj.md#frag-df20acc2), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +106,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma conjAtSplit_mem_GU : conjAtSplit w g ∈ GU E n := ⟨1, rfl, 1, by simp⟩
 ```
-<sub>`frag:22d2393e` · L204–206 · uses [`conjAtSplit`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38), [`GU`](../../Uniformisation/AdelicFrames.lean/06-GU.md#frag-bf85dc1f)</sub>
+<sub>`frag:22d2393e` · L204–206 · uses [`conjAtSplit`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38), [`SplitFinPlace`](../HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`GU`](../../Uniformisation/AdelicFrames.lean/06-GU.md#frag-bf85dc1f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +130,7 @@ lemma evalAt_conjAtSplit : (conjAtSplit w g).map (evalAt w.1) = invTransposeGL g
   show invTransposeGL ((ofSplitPlace w.2 g).atPlace w.1) = invTransposeGL g
   rw [atPlace_ofSplitPlace]
 ```
-<sub>`frag:8a9b174c` · L209–212 · uses [`conjAtSplit`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`invTransposeGL`](../../../General/LinearAlgebra/IntegralLattices.lean/15-invTransposeGL.md#frag-19edd59d), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`atPlace_ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/18-atPlace_ofSplitPlace.md#frag-f97cb341)</sub>
+<sub>`frag:8a9b174c` · L209–212 · uses [`conjAtSplit`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38), [`SplitFinPlace`](../HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`invTransposeGL`](../../../General/LinearAlgebra/IntegralLattices.lean/15-invTransposeGL.md#frag-19edd59d), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`atPlace_ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/18-atPlace_ofSplitPlace.md#frag-f97cb341), [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -151,7 +154,7 @@ lemma evalAt_conjAtSplit_of_ne {u : FinPlace E} (hu : u ≠ w.val) (hu' : star u
     (conjAtSplit w g).map (evalAt u) = 1 :=
   invTransposeGL.map_eq_one_iff.mpr (atPlace_ofSplitPlace_of_ne w.2 _ hu hu')
 ```
-<sub>`frag:86f2a9c6` · L215–218 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`conjAtSplit`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`invTransposeGL`](../../../General/LinearAlgebra/IntegralLattices.lean/15-invTransposeGL.md#frag-19edd59d), [`atPlace_ofSplitPlace_of_ne`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-1a4dce28)</sub>
+<sub>`frag:86f2a9c6` · L215–218 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`SplitFinPlace`](../HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`conjAtSplit`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`invTransposeGL`](../../../General/LinearAlgebra/IntegralLattices.lean/15-invTransposeGL.md#frag-19edd59d), [`atPlace_ofSplitPlace_of_ne`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-1a4dce28)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -173,7 +176,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma dualComponent_conjAtSplit : dualComponent w (conjAtSplit w g) = g := by simp [dualComponent]
 ```
-<sub>`frag:21b1acb5` · L221–222 · uses [`dualComponent`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-c9539488), [`conjAtSplit`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38)</sub>
+<sub>`frag:21b1acb5` · L221–222 · uses [`dualComponent`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-c9539488), [`SplitFinPlace`](../HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`conjAtSplit`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

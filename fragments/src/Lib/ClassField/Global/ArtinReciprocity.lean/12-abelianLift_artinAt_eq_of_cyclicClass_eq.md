@@ -49,6 +49,7 @@ content_hash: 18343fb3583b
 - [`placeOver`](../../GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`FinPlace.isPlaceOver_placeOver`](../../Places/ValuationSubrings.lean/11-FinPlace.isPlaceOver_placeOver.md#frag-a058cfc1) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
+- [`resH2`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
 - [`artin_reciprocity`](14-artin_reciprocity.md#frag-ea25fec6)
@@ -106,7 +107,7 @@ TODO(agent): one line saying what this block is.
     Γ).left.isClassOfInvariant_classOfInvariant.left
   rw [h_inv, h_inv, h_eq]
 ```
-<sub>`frag:f75e1bfd` · L443–454 · uses [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`Cohomology.classOfInvariant`](../../GaloisCohomology/ContinuousCocycles.lean/21-Cohomology.classOfInvariant.md#frag-d13affe3), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`placeOver`](../../GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0), [`artinAt`](../../Local/ArtinMap.lean/05-artinAt.md#frag-f09a1377), [`ideleAt`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-7f56aaff) +6 more</sub>
+<sub>`frag:f75e1bfd` · L443–454 · uses [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`Cohomology.classOfInvariant`](../../GaloisCohomology/ContinuousCocycles.lean/21-Cohomology.classOfInvariant.md#frag-d13affe3), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`placeOver`](../../GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0), [`artinAt`](../../Local/ArtinMap.lean/05-artinAt.md#frag-f09a1377), [`ideleAt`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-7f56aaff) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

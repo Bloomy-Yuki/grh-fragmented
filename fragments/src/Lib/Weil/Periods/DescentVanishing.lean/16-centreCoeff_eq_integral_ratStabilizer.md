@@ -38,10 +38,16 @@ content_hash: ccb41ebf7eab
 
 **Depends on:**
 - [`HasIntegrableTerms`, `thetaTerm`](../../DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-1a76f42d) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
-- [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`_root_.New.Space.ratStabilizer`](07-_root_.New.Space.ratStabilizer.md#frag-6a25fedd)
 - [`centreCoeff`](../../../Adelic/Witt/IwasawaDecomposition.lean/18-centreCoeff.md#frag-63156215) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
+- [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`pairTheta`](../../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`centreCoeff_integral_eq_tsum`](15-centreCoeff_integral_eq_tsum.md#frag-02d9680c)
@@ -77,7 +83,7 @@ lemma centreCoeff_eq_integral_ratStabilizer (h_int : D.HasIntegrableTerms V a b 
         (fun k : G E s ↦ ∫ h : G E t, pairTheta W V a b f (k, h) * y h ∂V.quotMeasure) g =
       ∫ h : G E t, D.thetaTerm V a b f g x h * y h ∂(V.ratStabilizer x).quotMeasure := by
 ```
-<sub>`frag:8657521b` · L309–320 · uses [`HasIntegrableTerms`](../../DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-1a76f42d), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`thetaTerm`](../../DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-cc943f5b), [`_root_.New.Space.ratStabilizer`](07-_root_.New.Space.ratStabilizer.md#frag-6a25fedd), [`centreCoeff`](../../../Adelic/Witt/IwasawaDecomposition.lean/18-centreCoeff.md#frag-63156215), [`pairTheta`](../../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0), [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595)</sub>
+<sub>`frag:8657521b` · L309–320 · uses [`HasIntegrableTerms`](../../DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-1a76f42d), [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +112,7 @@ TODO(agent): one line saying what this block is.
     rfl (gram_eq_iff_mem_orbit h_gram) (.inl h_int)
   exact ⟨h_integrable, h_sum⟩
 ```
-<sub>`frag:cb376419` · L322–330 · uses [`centreCoeff_integral_eq_tsum`](15-centreCoeff_integral_eq_tsum.md#frag-02d9680c), [`New.integral_tsum_orbit_of_lt_top_or_integrable`](../../../Adelic/QuotientMeasure/IwasawaUnfolding.lean/14-New.integral_tsum_orbit_of_lt_top_or_integrable.md#frag-46c44a9f), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`_root_.New.Space.ratStabilizer`](07-_root_.New.Space.ratStabilizer.md#frag-6a25fedd), [`ratEmbed_injective`](../../../Adelic/Adeles/StrongApproximation.lean/07-ratEmbed_injective.md#frag-d04b831c), [`thetaTerm`](../../DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-cc943f5b), [`thetaTerm_mul_ratEmbed_mul`](13-thetaTerm_mul_ratEmbed_mul-and-1-more.md#frag-cd022f65), [`_root_.New.Space.gram_eq_iff_mem_orbit`](10-_root_.New.Space.gram_eq_iff_mem_orbit.md#frag-ff4dbab6)</sub>
+<sub>`frag:cb376419` · L322–330 · uses [`centreCoeff_integral_eq_tsum`](15-centreCoeff_integral_eq_tsum.md#frag-02d9680c), [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`New.integral_tsum_orbit_of_lt_top_or_integrable`](../../../Adelic/QuotientMeasure/IwasawaUnfolding.lean/14-New.integral_tsum_orbit_of_lt_top_or_integrable.md#frag-46c44a9f), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`_root_.New.Space.ratStabilizer`](07-_root_.New.Space.ratStabilizer.md#frag-6a25fedd), [`ratEmbed_injective`](../../../Adelic/Adeles/StrongApproximation.lean/07-ratEmbed_injective.md#frag-d04b831c), [`thetaTerm`](../../DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-cc943f5b) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

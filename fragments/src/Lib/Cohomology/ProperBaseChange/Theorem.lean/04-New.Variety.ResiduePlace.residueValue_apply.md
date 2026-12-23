@@ -38,6 +38,9 @@ content_hash: e1c6ab7f6e4f
 
 **Depends on:**
 - [`killingPlaces`](../PlaceSpace.lean/18-killingPlaces-and-1-more.md#frag-52a01d1e) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
+- [`ValuativeLift`](../PlaceSpace.lean/11-ValuativeLift.md#frag-3fe2df04) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
+- [`PointFunctor`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`placeGraph`](../PlaceSpace.lean/16-placeGraph.md#frag-718cb161) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 - [`New.Variety.ResiduePlace.residueValue`](03-New.Variety.ResiduePlace.residueValue.md#frag-d8f0cfee)
 
@@ -62,7 +65,7 @@ private lemma New.Variety.ResiduePlace.residueValue_apply {C : CommRingCat}
     residueValue y ⟨_, ⟨(t, c), h_graph⟩, rfl⟩ = c :=
   liftOfSurjective_comp_apply ..
 ```
-<sub>`frag:ae9d4348` · L159–163 · uses [`killingPlaces`](../PlaceSpace.lean/18-killingPlaces-and-1-more.md#frag-52a01d1e), [`placeGraph`](../PlaceSpace.lean/16-placeGraph.md#frag-718cb161), [`New.Variety.ResiduePlace.residueValue`](03-New.Variety.ResiduePlace.residueValue.md#frag-d8f0cfee)</sub>
+<sub>`frag:ae9d4348` · L159–163 · uses [`killingPlaces`](../PlaceSpace.lean/18-killingPlaces-and-1-more.md#frag-52a01d1e), [`ValuativeLift`](../PlaceSpace.lean/11-ValuativeLift.md#frag-3fe2df04), [`PointFunctor`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`placeGraph`](../PlaceSpace.lean/16-placeGraph.md#frag-718cb161), [`New.Variety.ResiduePlace.residueValue`](03-New.Variety.ResiduePlace.residueValue.md#frag-d8f0cfee)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

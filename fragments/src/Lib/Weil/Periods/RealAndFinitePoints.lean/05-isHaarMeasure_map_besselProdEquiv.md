@@ -38,6 +38,8 @@ content_hash: 19c7766f542c
 
 **Depends on:**
 - [`besselProdEquiv`](04-besselProdEquiv.md#frag-5925ac1d)
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb) · `src/Lib/Weil/Periods/Grading.lean`
 - [`besselReal`](../Equivariant.lean/29-besselReal-and-1-more.md#frag-a7c7bea0) · `src/Lib/Weil/Periods/Equivariant.lean`
 - [`besselFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20) · `src/Lib/Weil/Periods/Grading.lean`
@@ -64,7 +66,7 @@ lemma isHaarMeasure_map_besselProdEquiv :
     prod.instIsHaarMeasure haar haar
   Y.besselProdEquiv.isHaarMeasure_map _
 ```
-<sub>`frag:89f86a02` · L109–115 · uses [`besselProdEquiv`](04-besselProdEquiv.md#frag-5925ac1d), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`besselReal`](../Equivariant.lean/29-besselReal-and-1-more.md#frag-a7c7bea0), [`besselFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20)</sub>
+<sub>`frag:89f86a02` · L109–115 · uses [`besselProdEquiv`](04-besselProdEquiv.md#frag-5925ac1d), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`besselReal`](../Equivariant.lean/29-besselReal-and-1-more.md#frag-a7c7bea0), [`besselFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: ac779094c53d
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`f`, `E`, `cyclotomicConductor`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`cuspConst`](../../../../Lib/Adelic/AutomorphicForms/Cuspidality.lean/02-cuspConst.md#frag-22242793) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
@@ -94,7 +95,7 @@ structure New.Exchange.HasDeepLevelSizes (D : Data P) (n : Type) [Fintype n] (A 
   pow_le_norm_gridLevelGen : ∀ w : NumberField.InfinitePlace D.E,
     m ^ (3 * card n + 2) ≤ ‖Φ w D.gridLevelGen.val‖
 ```
-<sub>`frag:86849234` · L124–152 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`cuspConst`](../../../../Lib/Adelic/AutomorphicForms/Cuspidality.lean/02-cuspConst.md#frag-22242793), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`cyclotomicConductor`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-9cd7d4c0), [`gridLevelGen`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-84785a20)</sub>
+<sub>`frag:86849234` · L124–152 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`cuspConst`](../../../../Lib/Adelic/AutomorphicForms/Cuspidality.lean/02-cuspConst.md#frag-22242793), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`cyclotomicConductor`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-9cd7d4c0), [`gridLevelGen`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-84785a20)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,13 +40,15 @@ content_hash: f12423b879d8
 
 **Depends on:**
 - [`ω`, `vacElem`, `dataInner`, `ϱ`](12-S-and-9-more.md#frag-1bd85b2e)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`weilMultiplier`](06-weilMultiplier-and-3-more.md#frag-60659bd4)
 - [`norm_weilRep_le`](../WeilOperators.lean/17-norm_weilRep_le.md#frag-3f8703ce) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`adelicAction`](09-adelicAction.md#frag-9c3e95d9)
+- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`vacuumFn`](../WeilData.lean/06-vacuumFn.md#frag-8520e30c) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`omega_rho`, `dataInner_omega`, `dataInner_vacElem_rho_vacElem`](17-dataInner_apply-and-8-more.md#frag-7f558400)
 - [`G.adeleMatrix_mul`, `G.adeleMatrix_one`](../../../Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`dataInner_vacElem_omega_vacElem`](18-dataInner_vacElem_omega_vacElem.md#frag-b4c16f73)
 
 **Used by:**
@@ -68,7 +70,7 @@ TODO(agent): one line saying what this block is.
 lemma norm_omega_le : ‖V.ω g‖ ≤ ‖V.vacElem‖ * ‖weilMultiplier g‖ :=
   norm_weilRep_le adelicAction g
 ```
-<sub>`frag:37d6ffb3` · L442–444 · uses [`ω`](12-S-and-9-more.md#frag-1bd85b2e), [`vacElem`](12-S-and-9-more.md#frag-d77d55bf), [`weilMultiplier`](06-weilMultiplier-and-3-more.md#frag-60659bd4), [`norm_weilRep_le`](../WeilOperators.lean/17-norm_weilRep_le.md#frag-3f8703ce), [`adelicAction`](09-adelicAction.md#frag-9c3e95d9)</sub>
+<sub>`frag:37d6ffb3` · L442–444 · uses [`ω`](12-S-and-9-more.md#frag-1bd85b2e), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`vacElem`](12-S-and-9-more.md#frag-d77d55bf), [`weilMultiplier`](06-weilMultiplier-and-3-more.md#frag-60659bd4), [`norm_weilRep_le`](../WeilOperators.lean/17-norm_weilRep_le.md#frag-3f8703ce), [`adelicAction`](09-adelicAction.md#frag-9c3e95d9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +100,7 @@ lemma dataInner_omega_vacElem_rho :
       one_mulVec]
   rw [h_move, dataInner_omega, dataInner_vacElem_rho_vacElem]
 ```
-<sub>`frag:80cf4050` · L447–456 · uses [`dataInner`](12-S-and-9-more.md#frag-9e32be34), [`ω`](12-S-and-9-more.md#frag-1bd85b2e), [`vacElem`](12-S-and-9-more.md#frag-d77d55bf), [`ϱ`](12-S-and-9-more.md#frag-7b9909aa), [`vacuumFn`](../WeilData.lean/06-vacuumFn.md#frag-8520e30c), [`omega_rho`](17-dataInner_apply-and-8-more.md#frag-7f558400), [`G.adeleMatrix_mul`](../../../Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949), [`G.adeleMatrix_one`](../../../Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-c32ba79f) +2 more</sub>
+<sub>`frag:80cf4050` · L447–456 · uses [`dataInner`](12-S-and-9-more.md#frag-9e32be34), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ω`](12-S-and-9-more.md#frag-1bd85b2e), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`vacElem`](12-S-and-9-more.md#frag-d77d55bf), [`ϱ`](12-S-and-9-more.md#frag-7b9909aa), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`vacuumFn`](../WeilData.lean/06-vacuumFn.md#frag-8520e30c) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +128,7 @@ lemma dataInner_omega_vacElem_omega (h : G E s) :
     simp [← mul_apply_eq_comp, ← map_mul, mul_assoc]
   rw [h_move, dataInner_omega, dataInner_vacElem_omega_vacElem]
 ```
-<sub>`frag:fe366908` · L459–466 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`dataInner`](12-S-and-9-more.md#frag-9e32be34), [`ω`](12-S-and-9-more.md#frag-1bd85b2e), [`vacElem`](12-S-and-9-more.md#frag-d77d55bf), [`weilMultiplier`](06-weilMultiplier-and-3-more.md#frag-60659bd4), [`dataInner_omega`](17-dataInner_apply-and-8-more.md#frag-e24ea380), [`dataInner_vacElem_omega_vacElem`](18-dataInner_vacElem_omega_vacElem.md#frag-b4c16f73)</sub>
+<sub>`frag:fe366908` · L459–466 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`dataInner`](12-S-and-9-more.md#frag-9e32be34), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ω`](12-S-and-9-more.md#frag-1bd85b2e), [`vacElem`](12-S-and-9-more.md#frag-d77d55bf), [`weilMultiplier`](06-weilMultiplier-and-3-more.md#frag-60659bd4), [`dataInner_omega`](17-dataInner_apply-and-8-more.md#frag-e24ea380), [`dataInner_vacElem_omega_vacElem`](18-dataInner_vacElem_omega_vacElem.md#frag-b4c16f73)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,13 +37,17 @@ content_hash: 94a3ed2b8105
 
 **Depends on:**
 - [`ϱ`, `Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`, `k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af) · `src/New/UpperBound/Objects/Rows.lean`
+- [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`coverMultiplicity`](../IntegralAsCosetSum.lean/02-coverMultiplicity.md#frag-3d6dbcf8) · `src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean`
 - [`gradingY`](../EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`cutPoints`](06-cutPoints.md#frag-8b21d353)
+- [`besselFin`](../../../../Lib/Weil/Periods/Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20) · `src/Lib/Weil/Periods/Grading.lean`
 
 **Used by:**
 - [`exists_cutMultiplicity_dvd`](09-mk_mem_cutPoints_zero-and-3-more.md#frag-e0dec062)
@@ -67,7 +71,7 @@ def cutMultiplicity : ∀ j : ℕ, j ≤ 2 * D.ϱ + 1 → Gf D.E (D.Y j) ⧸ lev
   | k + 1, hk => coverMultiplicity (D.gradingY (k + 1) hk).besselFin (stdLevel D.E (D.Y (k + 1)))
       (cutPoints ϑ (k + 1) hk)
 ```
-<sub>`frag:28cd6b5d` · L148–154 · uses [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`coverMultiplicity`](../IntegralAsCosetSum.lean/02-coverMultiplicity.md#frag-3d6dbcf8), [`gradingY`](../EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e) +2 more</sub>
+<sub>`frag:28cd6b5d` · L148–154 · uses [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

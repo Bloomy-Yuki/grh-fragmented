@@ -38,9 +38,9 @@ content_hash: 9a851eaf8dab
 
 **Depends on:**
 - [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsHeckeFunction`](../../../Adelic/Hecke/Basic.lean/13-HasFiniteCosets-and-1-more.md#frag-a4b8d268) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`IsLocalRetraction`, `HeckeCommute`](../CommutingHeckeFamilies.lean/16-IsLocalRetraction-and-1-more.md#frag-4448a006) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
@@ -58,12 +58,14 @@ content_hash: 9a851eaf8dab
 - [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`maxCompactAt`, `heckeSplit`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`IsTransferLevel.isSplit_of_below_mem`, `IsTransferLevel.maxCompactAt_le_of_below_mem`, `IsTransferLevel.supportedOn_le_comap`, `IsTransferLevel.supportedOn_le_of_below_mem`](24-IsTransferLevel.isSplit_of_below_mem-and-3-more.md#frag-9daf001a)
 - [`IsTransferLevel.exists_isCommutingHeckeFamily_comap`](25-IsTransferLevel.exists_isCommutingHeckeFamily_comap.md#frag-3363a44f)
 - [`exists_isHeckeFunctionRelation`](../CommutingHeckeFamilies.lean/22-exists_isHeckeFunctionRelation.md#frag-fabf0689) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
 - [`New.twisted_trace_identity`](../TwistedTraceIdentity.lean/24-New.twisted_trace_identity.md#frag-4bcdda4f) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
 - [`continuous_baseChangeGf`](../CommutingHeckeFamilies.lean/09-continuous_baseChangeGf-and-3-more.md#frag-734679d8) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
 - [`exists_isHeckeStableMatching`](../StepMatchingPairs.lean/16-exists_isHeckeStableMatching.md#frag-c6b44a50) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
+- [`finite_formTranslation_levelSpace`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/26-finite_formTranslation_levelSpace.md#frag-65e7d85b) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 - [`apply_mem_inf_iInf_maxGenEigenspace_of_commute_restrict`](../../../General/LinearAlgebra/Eigenvalues.lean/17-apply_mem_inf_iInf_maxGenEigenspace_of_commute_restrict.md#frag-eca8a5b0) · `src/Lib/General/LinearAlgebra/Eigenvalues.lean`
 - [`trace_restrict_heckeFamily_ne_zero_of_hasNonzeroTraceAround`](18-trace_restrict_heckeFamily_ne_zero_of_hasNonzeroTraceAround.md#frag-46b4504a)
 - [`exists_eigenvector_of_trace_identity`](../../../General/LinearAlgebra/Eigenvalues.lean/24-exists_eigenvector_of_trace_identity.md#frag-e9dc928b) · `src/Lib/General/LinearAlgebra/Eigenvalues.lean`
@@ -122,7 +124,7 @@ private lemma exists_eigenvector_of_isTransferLevel [hμ : IsStep (E := E) E' μ
         ∀ (u : FinPlace E') (hu : u.IsSplit), u.below E = w → ∀ i : ℕ,
           heckeSplit ((stdSpace E' n).formTranslation κ.baseChange) hu i g = t i • g := by
 ```
-<sub>`frag:fbf6a207` · L738–776 · uses [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsHeckeFunction`](../../../Adelic/Hecke/Basic.lean/13-HasFiniteCosets-and-1-more.md#frag-a4b8d268), [`IsLocalRetraction`](../CommutingHeckeFamilies.lean/16-IsLocalRetraction-and-1-more.md#frag-4448a006), [`placesAbove`](../CommutingHeckeFamilies.lean/06-placesAbove.md#frag-8addae60) +16 more</sub>
+<sub>`frag:fbf6a207` · L738–776 · uses [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsHeckeFunction`](../../../Adelic/Hecke/Basic.lean/13-HasFiniteCosets-and-1-more.md#frag-a4b8d268), [`IsLocalRetraction`](../CommutingHeckeFamilies.lean/16-IsLocalRetraction-and-1-more.md#frag-4448a006) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -219,7 +221,7 @@ TODO(agent): one line saying what this block is.
         hR.spherical_mul hq w j (h_level.supportedOn_le_comap w.property),
         hR'.spherical_mul hq' u' j (h_level.supportedOn_le_of_below_mem (U_mem w))⟩
 ```
-<sub>`frag:f6c04d7f` · L778–854 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`New.Weight.baseChange`](../TwistedTraceIdentity.lean/09-New.Weight.baseChange.md#frag-8f915444), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`placesAbove`](../CommutingHeckeFamilies.lean/06-placesAbove.md#frag-8addae60), [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) +12 more</sub>
+<sub>`frag:f6c04d7f` · L778–854 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`New.Weight.baseChange`](../TwistedTraceIdentity.lean/09-New.Weight.baseChange.md#frag-8f915444), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`placesAbove`](../CommutingHeckeFamilies.lean/06-placesAbove.md#frag-8addae60), [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -285,7 +287,7 @@ TODO(agent): one line saying what this block is.
       (fun u' v' ↦ Θ_twist (.inr (lift u', i)) (.inr (lift v', i))) ⟨u, hu_below⟩ ⟨U x, hU x⟩
   exact (g_eig' (.inr (lift ⟨u, hu_below⟩, i))).trans (by rw [Θ_u, Θ_U])
 ```
-<sub>`frag:ffc90ac5` · L856–901 · uses [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`baseChangeGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-f36b2956), [`apply_mem_inf_iInf_maxGenEigenspace_of_commute_restrict`](../../../General/LinearAlgebra/Eigenvalues.lean/17-apply_mem_inf_iInf_maxGenEigenspace_of_commute_restrict.md#frag-eca8a5b0), [`trace_restrict_heckeFamily_ne_zero_of_hasNonzeroTraceAround`](18-trace_restrict_heckeFamily_ne_zero_of_hasNonzeroTraceAround.md#frag-46b4504a), [`exists_eigenvector_of_trace_identity`](../../../General/LinearAlgebra/Eigenvalues.lean/24-exists_eigenvector_of_trace_identity.md#frag-e9dc928b), [`localFormTranslation`](11-localFormTranslation.md#frag-f949a3c9), [`New.Weight.baseChange`](../TwistedTraceIdentity.lean/09-New.Weight.baseChange.md#frag-8f915444) +4 more</sub>
+<sub>`frag:ffc90ac5` · L856–901 · uses [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`baseChangeGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-f36b2956), [`apply_mem_inf_iInf_maxGenEigenspace_of_commute_restrict`](../../../General/LinearAlgebra/Eigenvalues.lean/17-apply_mem_inf_iInf_maxGenEigenspace_of_commute_restrict.md#frag-eca8a5b0), [`trace_restrict_heckeFamily_ne_zero_of_hasNonzeroTraceAround`](18-trace_restrict_heckeFamily_ne_zero_of_hasNonzeroTraceAround.md#frag-46b4504a), [`exists_eigenvector_of_trace_identity`](../../../General/LinearAlgebra/Eigenvalues.lean/24-exists_eigenvector_of_trace_identity.md#frag-e9dc928b), [`localFormTranslation`](11-localFormTranslation.md#frag-f949a3c9), [`New.Weight.baseChange`](../TwistedTraceIdentity.lean/09-New.Weight.baseChange.md#frag-8f915444) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

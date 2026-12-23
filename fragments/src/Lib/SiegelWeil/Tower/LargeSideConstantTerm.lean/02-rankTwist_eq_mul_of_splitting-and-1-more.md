@@ -39,10 +39,13 @@ content_hash: 367e92d435b6
 
 **Depends on:**
 - [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`rankTwist`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`WeilData.upsilonU1`](../../../Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`localDatum`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-45a8b9cc) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`SplitTameChar.readsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/12-SplitTameChar.readsAt.md#frag-1d478c15) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`smul_schrodingerOp`](../../../Weil/MixedModel/NamedData.lean/06-schrodingerOp_projOn-and-1-more.md#frag-ae835a24) · `src/Lib/Weil/MixedModel/NamedData.lean`
@@ -75,7 +78,7 @@ theorem rankTwist_eq_mul_of_splitting [Fintype b] [DecidableEq b] (A : W'.Splitt
     rankTwist ν n' = rankTwist ν n * upsilonU1 ^ card b := by
   rw [rankTwist, rankTwist, A.card_eq, Nat.add_mul_div_left _ _ two_pos, pow_add, mul_assoc]
 ```
-<sub>`frag:6a603f3c` · L75–79 · uses [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`rankTwist`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`WeilData.upsilonU1`](../../../Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0)</sub>
+<sub>`frag:6a603f3c` · L75–79 · uses [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`rankTwist`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`WeilData.upsilonU1`](../../../Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +105,7 @@ theorem smul_localDatum (c : ℂ) (v : PairFock E s t)
   rw [← map_smul, smul_schrodingerOp]
   rfl
 ```
-<sub>`frag:a9aea0f0` · L82–88 · uses [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`localDatum`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-45a8b9cc), [`SplitTameChar.readsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/12-SplitTameChar.readsAt.md#frag-1d478c15), [`smul_schrodingerOp`](../../../Weil/MixedModel/NamedData.lean/06-schrodingerOp_projOn-and-1-more.md#frag-ae835a24)</sub>
+<sub>`frag:a9aea0f0` · L82–88 · uses [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`localDatum`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-45a8b9cc), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`SplitTameChar.readsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/12-SplitTameChar.readsAt.md#frag-1d478c15), [`smul_schrodingerOp`](../../../Weil/MixedModel/NamedData.lean/06-schrodingerOp_projOn-and-1-more.md#frag-ae835a24)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

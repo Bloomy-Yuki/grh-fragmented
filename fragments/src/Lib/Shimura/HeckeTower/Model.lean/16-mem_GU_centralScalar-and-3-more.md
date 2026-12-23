@@ -50,6 +50,7 @@ content_hash: 2ba29602074e
 - [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`IsScalarFrame`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-f4b3b7c6) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`heckeSum`, `invHeckeIsogeny`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-fdce7bbd) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`SplitFinPlace`](../HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`spanOn`](../HeckeData.lean/02-spanOn.md#frag-45d16a39) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 
 **Used by:**
@@ -153,7 +154,7 @@ TODO(agent): one line saying what this block is.
 lemma heckeSum_mem_spanOn {j : ℕ} : heckeSum n k w j ∈ spanOn k (range (invHeckeIsogeny w)) :=
   sum_mem fun U _ ↦ Submodule.subset_span ⟨invHeckeIsogeny w U, ⟨U, rfl⟩, rfl⟩
 ```
-<sub>`frag:f5302e4b` · L423–426 · uses [`heckeSum`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-fdce7bbd), [`spanOn`](../HeckeData.lean/02-spanOn.md#frag-45d16a39), [`invHeckeIsogeny`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-537e568d)</sub>
+<sub>`frag:f5302e4b` · L423–426 · uses [`heckeSum`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-fdce7bbd), [`SplitFinPlace`](../HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`spanOn`](../HeckeData.lean/02-spanOn.md#frag-45d16a39), [`invHeckeIsogeny`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-537e568d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

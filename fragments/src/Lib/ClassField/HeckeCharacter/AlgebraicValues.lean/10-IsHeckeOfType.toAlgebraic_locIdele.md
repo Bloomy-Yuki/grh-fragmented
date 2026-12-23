@@ -37,7 +37,7 @@ content_hash: 5353a5dac0be
 
 **Depends on:**
 - [`IsHeckeOfType`](../../HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
-- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocField`, `FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsHeckeOfType.toAlgebraic`](09-IsHeckeOfType.toAlgebraic.md#frag-af5ebf62)
 - [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) · `src/Lib/ClassField/Places/Ideles.lean`
@@ -68,7 +68,7 @@ lemma IsHeckeOfType.toAlgebraic_locIdele
       ψ (locIdele w x) * √w.q ^ (k * (Valued.v x.val).log) := by
   simp [toAlgebraic, norm_locField_eq_q_zpow, sqrt_eq_rpow, zpow_mul', ← rpow_zpow_comm]
 ```
-<sub>`frag:8b6bdf30` · L272–283 · uses [`IsHeckeOfType`](../../HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`IsHeckeOfType.toAlgebraic`](09-IsHeckeOfType.toAlgebraic.md#frag-af5ebf62), [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`norm_locField_eq_q_zpow`](../../../Adelic/Adeles/IdeleModulus.lean/08-v_uniformizer_inv_mul_le_one_iff-and-1-more.md#frag-cbc0da02)</sub>
+<sub>`frag:8b6bdf30` · L272–283 · uses [`IsHeckeOfType`](../../HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`IsHeckeOfType.toAlgebraic`](09-IsHeckeOfType.toAlgebraic.md#frag-af5ebf62), [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`norm_locField_eq_q_zpow`](../../../Adelic/Adeles/IdeleModulus.lean/08-v_uniformizer_inv_mul_le_one_iff-and-1-more.md#frag-cbc0da02)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

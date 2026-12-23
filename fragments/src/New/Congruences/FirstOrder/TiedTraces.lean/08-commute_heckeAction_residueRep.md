@@ -38,7 +38,11 @@ content_hash: d67464c448c3
 
 **Depends on:**
 - [`IsOffLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/08-IsOffLevel.md#frag-5302fd23) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`BaseLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/04-BaseLevel.md#frag-3be4c7ca) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`TaylorWilesPlaces`](../../../../Lib/GaloisRep/TaylorWiles.lean/02-TaylorWilesPlaces.md#frag-89eab70b) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`Space.IsStd`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0) · `src/Lib/Weil/Construction/ThetaJets.lean`
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`heckeAlgebra`, `heckeAction`](../../../../Lib/GaloisRep/TaylorWiles.lean/22-heckeAlgebra-and-1-more.md#frag-20d91a3c) · `src/Lib/GaloisRep/TaylorWiles.lean`
@@ -76,7 +80,7 @@ lemma commute_heckeAction_residueRep (hQ : ∀ j : J, D.IsOffLevel ![] (Q.place 
   simpa [Submonoid.mem_centralizer_iff, commute_iff_eq] using
     localOperators.commute_heckeAction (residueRep_mem_localOperators hQ (g j)) s
 ```
-<sub>`frag:cde45a6e` · L178–190 · uses [`IsOffLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/08-IsOffLevel.md#frag-5302fd23), [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`Space.IsStd`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`heckeAlgebra`](../../../../Lib/GaloisRep/TaylorWiles.lean/22-heckeAlgebra-and-1-more.md#frag-20d91a3c), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`heckeAction`](../../../../Lib/GaloisRep/TaylorWiles.lean/22-heckeAlgebra-and-1-more.md#frag-ee7dcf0c), [`residueRep`](../../../../Lib/GaloisRep/TaylorWiles.lean/26-residueRep.md#frag-04509f30) +2 more</sub>
+<sub>`frag:cde45a6e` · L178–190 · uses [`IsOffLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/08-IsOffLevel.md#frag-5302fd23), [`BaseLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`TaylorWilesPlaces`](../../../../Lib/GaloisRep/TaylorWiles.lean/02-TaylorWilesPlaces.md#frag-89eab70b), [`Space.IsStd`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

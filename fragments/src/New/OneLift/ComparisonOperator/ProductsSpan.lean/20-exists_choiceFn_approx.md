@@ -38,12 +38,17 @@ content_hash: f5726fb2817d
 **Depends on:**
 - [`GInf`, `G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`, `b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b) · `src/New/UpperBound/Objects/Rows.lean`
 - [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`choiceFn`](../ExchangeData.lean/12-choiceFn.md#frag-1e4e8eaa) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`nStar`](../ExchangeData.lean/14-nStar.md#frag-dc0edc26) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`maxOpNorm`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/06-maxOpNorm.md#frag-e345ea0c) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
+- [`move`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`firstMinimum`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-1192dd31) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`carrierForm`](../ExchangeData.lean/04-carrierForm.md#frag-363edba8) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`signedSpace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
@@ -107,7 +112,7 @@ theorem exists_choiceFn_approx : ∃ (F₀ : GInf D.E (D.signsW j) → ℂ) (C :
         ‖∑ i : ChoiceIndex j, c i * choiceFn j i (g * (h, 1)) - F₀ h‖ ≤
           2 * (D.b ^ (19 * nStar D))⁻¹ * ‖F₀ 1‖ * maxOpNorm h ^ (6 * nStar D) := by
 ```
-<sub>`frag:572768f4` · L625–637 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`choiceFn`](../ExchangeData.lean/12-choiceFn.md#frag-1e4e8eaa) +2 more</sub>
+<sub>`frag:572768f4` · L625–637 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -216,7 +221,7 @@ TODO(agent): one line saying what this block is.
 
 end NaturalFormNear
 ```
-<sub>`frag:c690dd47` · L639–727 · uses [`carrierForm`](../ExchangeData.lean/04-carrierForm.md#frag-363edba8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`signedSpace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`rapidOfLevel`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-bfc3b732), [`IsPosFirstOrder`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2), [`IsAdelicHol`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-f37f5cd6), [`carrierForm_mem_rapidOfLevel_and_isAdelicHol`](../ThreeExchanges.lean/09-carrierForm_mem_rapidOfLevel_and_isAdelicHol.md#frag-f34adbda) +42 more</sub>
+<sub>`frag:c690dd47` · L639–727 · uses [`carrierForm`](../ExchangeData.lean/04-carrierForm.md#frag-363edba8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`signedSpace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`rapidOfLevel`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-bfc3b732), [`IsPosFirstOrder`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2) +47 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

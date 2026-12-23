@@ -52,6 +52,7 @@ content_hash: 074f95f082c1
 - [`Seesaw.doubleLiftGluing`](06-Seesaw.doubleLiftGluing.md#frag-8542a171)
 - [`InitIndex`, `X`, `ϱ`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-1941a717) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`piNPlaces`](28-piNPlaces.md#frag-83b44058)
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`Translations`, `translateDatum`](46-Translations-and-3-more.md#frag-683a2c66)
 - [`translations`](../../Seesaw/AdmissibleCombinations.lean/06-weightedTranslations-and-1-more.md#frag-880bbbaa) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22) · `src/New/Derivatives/Field/ChosenPlaces.lean`
@@ -140,7 +141,7 @@ noncomputable def gluedDoubleLiftDatum (v : ∀ j : ℕ, (D.homX j).finitePart) 
     (D.InitIndex (2 * i + 1 + 1))
     (v (2 * i) ⊗ₜ v (2 * i + 1))
 ```
-<sub>`frag:b94b522b` · L974–997 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`homX`](44-homX.md#frag-61c1e79d), [`Seesaw.doubleLiftGluing`](06-Seesaw.doubleLiftGluing.md#frag-8542a171), [`InitIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-1941a717), [`X`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`piNPlaces`](28-piNPlaces.md#frag-83b44058)</sub>
+<sub>`frag:b94b522b` · L974–997 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`homX`](44-homX.md#frag-61c1e79d), [`Seesaw.doubleLiftGluing`](06-Seesaw.doubleLiftGluing.md#frag-8542a171), [`InitIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-1941a717), [`X`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`piNPlaces`](28-piNPlaces.md#frag-83b44058) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -164,7 +165,7 @@ by the conjugate of `D.piM`. -/
 def admissibleTranslations (q : ℕ) : Set D.Translations :=
   {t : D.Translations | ∀ j : ℕ, t j ∈ translations (D.X (j + 1) × D.X j) q (star ↑D.piM)}
 ```
-<sub>`frag:752a5b11` · L1000–1003 · uses [`Translations`](46-Translations-and-3-more.md#frag-683a2c66), [`translations`](../../Seesaw/AdmissibleCombinations.lean/06-weightedTranslations-and-1-more.md#frag-880bbbaa), [`X`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22)</sub>
+<sub>`frag:752a5b11` · L1000–1003 · uses [`Translations`](46-Translations-and-3-more.md#frag-683a2c66), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`translations`](../../Seesaw/AdmissibleCombinations.lean/06-weightedTranslations-and-1-more.md#frag-880bbbaa), [`X`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -188,7 +189,7 @@ abbrev ChainTensor (D : Data P) : Type :=
   TensorChain (fun i : ℕ ↦ (D.homX (2 * i)).finitePart ⊗[ℂ] (D.homX (2 * i + 1)).finitePart)
     (D.ϱ + 1)
 ```
-<sub>`frag:5801fb3a` · L1006–1009 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.TensorChain`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-3f6c5cae), [`homX`](44-homX.md#frag-61c1e79d), [`ϱ`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad)</sub>
+<sub>`frag:5801fb3a` · L1006–1009 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.TensorChain`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-3f6c5cae), [`homX`](44-homX.md#frag-61c1e79d), [`ϱ`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -213,7 +214,7 @@ def ChainTensor.IsInvariant (ϑ : D.TameChar) (w : D.ChainTensor) : Prop :=
   ∀ b : ∀ j : ℕ, D.levelX j, b (2 * D.ϱ + 2) = 1 →
     TensorChain.map (twoKernelAction (D.liftKernel ϑ) fun j : ℕ ↦ b j) (D.ϱ + 1) w = w
 ```
-<sub>`frag:9fa009ae` · L1012–1016 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`ChainTensor`](#frag-5801fb3a), [`levelX`](32-levelX.md#frag-5a8e9ee8), [`ϱ`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`map`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/11-map.md#frag-443be78f), [`twoKernelAction`](../LiftChains.lean/06-doubleLiftChain-and-1-more.md#frag-e3b2d189), [`liftKernel`](45-liftKernel.md#frag-b607e60f)</sub>
+<sub>`frag:9fa009ae` · L1012–1016 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ChainTensor`](#frag-5801fb3a), [`levelX`](32-levelX.md#frag-5a8e9ee8), [`ϱ`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`map`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/11-map.md#frag-443be78f), [`twoKernelAction`](../LiftChains.lean/06-doubleLiftChain-and-1-more.md#frag-e3b2d189) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -237,7 +238,7 @@ variable (D) in
 noncomputable def gluedVacuum (t : D.Translations) : D.ChainTensor :=
   TensorChain.pure (D.gluedDoubleLiftDatum (D.translateDatum t)) (D.ϱ + 1)
 ```
-<sub>`frag:3dc01322` · L1019–1022 · uses [`Translations`](46-Translations-and-3-more.md#frag-683a2c66), [`ChainTensor`](#frag-5801fb3a), [`pure`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-53f5f5de), [`gluedDoubleLiftDatum`](#frag-b94b522b), [`translateDatum`](46-Translations-and-3-more.md#frag-a161c661), [`ϱ`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad)</sub>
+<sub>`frag:3dc01322` · L1019–1022 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Translations`](46-Translations-and-3-more.md#frag-683a2c66), [`ChainTensor`](#frag-5801fb3a), [`pure`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-53f5f5de), [`gluedDoubleLiftDatum`](#frag-b94b522b), [`translateDatum`](46-Translations-and-3-more.md#frag-a161c661), [`ϱ`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -261,7 +262,7 @@ noncomputable def plainTensor (Ψ : D.Translations →₀ ℂ) : D.ChainTensor :
   Ψ.sum fun (x : D.Translations) (c : ℂ) ↦ c • TensorChain.pure
     (fun i : ℕ ↦ D.translateDatum x (2 * i) ⊗ₜ D.translateDatum x (2 * i + 1)) (D.ϱ + 1)
 ```
-<sub>`frag:0da5a6fc` · L1025–1028 · uses [`Translations`](46-Translations-and-3-more.md#frag-683a2c66), [`ChainTensor`](#frag-5801fb3a), [`pure`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-53f5f5de), [`translateDatum`](46-Translations-and-3-more.md#frag-a161c661), [`ϱ`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad)</sub>
+<sub>`frag:0da5a6fc` · L1025–1028 · uses [`Translations`](46-Translations-and-3-more.md#frag-683a2c66), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ChainTensor`](#frag-5801fb3a), [`pure`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-53f5f5de), [`translateDatum`](46-Translations-and-3-more.md#frag-a161c661), [`ϱ`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -284,7 +285,7 @@ TODO(agent): one line saying what this block is.
 noncomputable def gluedTensor (Ψ : D.Translations →₀ ℂ) : D.ChainTensor :=
   Ψ.sum fun (x : D.Translations) (c : ℂ) ↦ c • D.gluedVacuum x
 ```
-<sub>`frag:c1393e6a` · L1031–1033 · uses [`Translations`](46-Translations-and-3-more.md#frag-683a2c66), [`ChainTensor`](#frag-5801fb3a), [`gluedVacuum`](#frag-3dc01322)</sub>
+<sub>`frag:c1393e6a` · L1031–1033 · uses [`Translations`](46-Translations-and-3-more.md#frag-683a2c66), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ChainTensor`](#frag-5801fb3a), [`gluedVacuum`](#frag-3dc01322)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -307,7 +308,7 @@ TODO(agent): one line saying what this block is.
 def supportedTranslations (q : ℕ) : Set D.Translations :=
   {t | ∀ (j : ℕ) (i : D.X (j + 1) × D.X j) (w : FinPlace D.E), ↑q ∉ w.asIdeal → t j i w = 0}
 ```
-<sub>`frag:092ab999` · L1036–1038 · uses [`Translations`](46-Translations-and-3-more.md#frag-683a2c66), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`X`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292)</sub>
+<sub>`frag:092ab999` · L1036–1038 · uses [`Translations`](46-Translations-and-3-more.md#frag-683a2c66), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`X`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -338,7 +339,7 @@ structure IsChainDatum (Ψ : D.Translations →₀ ℂ) : Prop extends IsAdmissi
   /-- The glued tensor is jointly invariant. -/
   isInvariant : (gluedTensor Ψ).IsInvariant ϑ
 ```
-<sub>`frag:ec824cd1` · L1041–1051 · uses [`Translations`](46-Translations-and-3-more.md#frag-683a2c66), [`IsAdmissibleCoeffs`](../../Seesaw/AdmissibleCombinations.lean/05-IsAdmissibleCoeffs.md#frag-076b99bb), [`admissibleTranslations`](#frag-752a5b11), [`supportedTranslations`](#frag-092ab999), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`gluedTensor`](#frag-c1393e6a)</sub>
+<sub>`frag:ec824cd1` · L1041–1051 · uses [`Translations`](46-Translations-and-3-more.md#frag-683a2c66), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsAdmissibleCoeffs`](../../Seesaw/AdmissibleCombinations.lean/05-IsAdmissibleCoeffs.md#frag-076b99bb), [`admissibleTranslations`](#frag-752a5b11), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`supportedTranslations`](#frag-092ab999), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

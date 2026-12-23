@@ -38,10 +38,19 @@ content_hash: c2d335da36ed
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 
 **Used by:**
+- [`New.SiegelWeil.siegel_weil`](../../../SiegelWeil/Formula/WeilRange.lean/16-New.SiegelWeil.siegel_weil.md#frag-b9f90c00) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`exists_doubling_le_height`](../../../SiegelWeil/RallisInner/Doubling.lean/21-exists_doubling_le_height.md#frag-06c932e3) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`mul_modKernel_mem_rapidFunctions`](../HolomorphicData.lean/10-mul_modKernel_mem_rapidFunctions.md#frag-fee57dcb) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
+- [`IsTargetBounded.isAutFunction_thetaIntegral`](../ThetaIntegrals.lean/19-IsTargetBounded.isAutFunction_thetaIntegral.md#frag-ac69313d) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
 - [`isAutomorphic`](13-isAutomorphic.md#frag-675a6edf)
 - [`lift_equivariant`](16-lift_equivariant.md#frag-7bc71b7f)
+- [`integral_mul_modKernel_sum_translates`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/11-integral_mul_modKernel_sum_translates.md#frag-d44ba19d) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
+- [`carrierForm_mem_rapidOfLevel_and_isAdelicHol`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/09-carrierForm_mem_rapidOfLevel_and_isAdelicHol.md#frag-ef516697) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`exists_norm_theta_sub_zeroTerm_le`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/10-exists_norm_theta_sub_zeroTerm_le.md#frag-beca78fc) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 <!-- /frag:links -->
 
 <a id="frag-52bf4755"></a>
@@ -59,7 +68,7 @@ lemma theta_rat_mul {h : G E t} :
     ∀ γ ∈ S.Γ, ∀ g : G E s, K.θ (K.ω (γ * g, h) φ) = K.θ (K.ω (g, h) φ) :=
   fun γ hγ g ↦ by simpa only [one_mul] using K.rat_mul hγ (one_mem _) g h φ
 ```
-<sub>`frag:52bf4755` · L349–353 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc)</sub>
+<sub>`frag:52bf4755` · L349–353 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

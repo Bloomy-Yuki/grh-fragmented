@@ -39,6 +39,7 @@ content_hash: 7aa4c6fb2b63
 - [`LeFibreMeasure`](04-LeFibreMeasure.md#frag-6ec2c5a8)
 
 **Used by:**
+- [`LeGramFibre.append`](../../../DiscreteSeries/Haar/GramFibre.lean/12-LeGramFibre.append.md#frag-d46d6488) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
 - [`LeGramFibre.append_vector`](../../../DiscreteSeries/Haar/GramFibre.lean/13-LeGramFibre.append_vector.md#frag-e180a52f) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
 <!-- /frag:links -->
 

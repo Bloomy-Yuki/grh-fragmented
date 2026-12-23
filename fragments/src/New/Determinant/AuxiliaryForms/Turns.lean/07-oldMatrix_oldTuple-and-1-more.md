@@ -39,7 +39,14 @@ content_hash: ebc86be6cbc3
 
 **Depends on:**
 - [`IsTurn`](04-IsTurn.md#frag-327aac28)
+- [`Corner`](02-Corner.md#frag-3a539caa)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`GridNode`, `NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`oldMatrix`, `oldTuple`, `newMatrix`, `newTuple`](05-oldMatrix-and-9-more.md#frag-b91dbe54)
+- [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 
 **Used by:**
 - [`sum_eq_of_squareLaw`](21-sum_eq_of_squareLaw.md#frag-3b01572c)
@@ -58,7 +65,7 @@ TODO(agent): one line saying what this block is.
 lemma oldMatrix_oldTuple (hc : c.IsTurn ϑ w) : c.oldMatrix (c.oldTuple S y v) = y := by
   simp [oldMatrix, oldTuple, hc.fst_ne_snd]
 ```
-<sub>`frag:5d2fed2d` · L265–266 · uses [`IsTurn`](04-IsTurn.md#frag-327aac28), [`oldMatrix`](05-oldMatrix-and-9-more.md#frag-b91dbe54), [`oldTuple`](05-oldMatrix-and-9-more.md#frag-e8b70589)</sub>
+<sub>`frag:5d2fed2d` · L265–266 · uses [`IsTurn`](04-IsTurn.md#frag-327aac28), [`Corner`](02-Corner.md#frag-3a539caa), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`GridNode`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9), [`oldMatrix`](05-oldMatrix-and-9-more.md#frag-b91dbe54), [`oldTuple`](05-oldMatrix-and-9-more.md#frag-e8b70589) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -84,7 +91,7 @@ end IsTurn
 
 end Tuples
 ```
-<sub>`frag:3d32a486` · L269–274 · uses [`IsTurn`](04-IsTurn.md#frag-327aac28), [`newMatrix`](05-oldMatrix-and-9-more.md#frag-6d2de6b5), [`newTuple`](05-oldMatrix-and-9-more.md#frag-e3a557de)</sub>
+<sub>`frag:3d32a486` · L269–274 · uses [`IsTurn`](04-IsTurn.md#frag-327aac28), [`Corner`](02-Corner.md#frag-3a539caa), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`GridNode`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9), [`newMatrix`](05-oldMatrix-and-9-more.md#frag-6d2de6b5), [`newTuple`](05-oldMatrix-and-9-more.md#frag-e3a557de) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

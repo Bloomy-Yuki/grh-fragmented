@@ -39,11 +39,13 @@ content_hash: 1a732315a8ae
 **Depends on:**
 - [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`DescentsVanish`](../../../../Lib/Weil/Periods/DescentVanishing.lean/02-DescentsVanish.md#frag-82655855) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsAutomorphic`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`IsBaseAdapted`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`IsSchwartzBruhat`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
-- [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.lift`](../../../../Lib/Weil/DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`pairThetaKer`](../../../../Lib/Weil/DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -66,9 +68,12 @@ content_hash: 1a732315a8ae
 - [`pairWeil`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`homSlice_zero`](../../../../Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean/03-homSlice_zero.md#frag-710ef7de) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`DescentsVanish.integral_homSlice_eq_zero`](05-DescentsVanish.integral_homSlice_eq_zero.md#frag-8e1383b5)
+- [`integrable_theta_mul`](../../../../Lib/Weil/DualPair/ThetaLiftConvergence.lean/19-integrable_theta_mul.md#frag-6a6f9e48) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`fixesLeft_lift`](../../../../Lib/Weil/DualPair/ThetaLiftConvergence.lean/15-isModerate-and-1-more.md#frag-fc4184ed) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`lift_pairThetaKer_swap_apply`](03-lift_pairThetaKer_swap_apply.md#frag-a8e1749f)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`descentsVanish_add_planes`](16-descentsVanish_add_planes.md#frag-4b484378)
 <!-- /frag:links -->
 
 <a id="frag-21d841c7"></a>
@@ -95,7 +100,7 @@ lemma DescentsVanish.bddAbove_lift {A : Set (FinPlace E)} (hA : A.IsConjDisjoint
       (integrated (W'.hom V) (polyVector (realSigns E (homSigns t 1)) P)
         (schrodingerOp (W'.hom V) A Ψ (vacElem (W'.hom V)))) Y g‖) := by
 ```
-<sub>`frag:21d841c7` · L338–351 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`DescentsVanish`](../../../../Lib/Weil/Periods/DescentVanishing.lean/02-DescentsVanish.md#frag-82655855), [`IsAutomorphic`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41), [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`IsBaseAdapted`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsSchwartzBruhat`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +10 more</sub>
+<sub>`frag:21d841c7` · L338–351 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`DescentsVanish`](../../../../Lib/Weil/Periods/DescentVanishing.lean/02-DescentsVanish.md#frag-82655855), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsAutomorphic`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41), [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`IsBaseAdapted`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -145,7 +150,7 @@ TODO(agent): one line saying what this block is.
     simp [F, ℓ, sub_mul]
   simpa only [h_eq] using norm_integral_le_of_norm_le_const hF_bound
 ```
-<sub>`frag:a46604e0` · L353–382 · uses [`ThetaKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`pairThetaKer`](../../../../Lib/Weil/DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`integrated`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819), [`polyVector`](../../../../Lib/Weil/Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`realSigns`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) +18 more</sub>
+<sub>`frag:a46604e0` · L353–382 · uses [`ThetaKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`pairThetaKer`](../../../../Lib/Weil/DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`integrated`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819) +22 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

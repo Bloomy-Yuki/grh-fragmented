@@ -37,6 +37,7 @@ content_hash: 94468d020cf0
 
 **Depends on:**
 - [`G₁`, `frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameVolume`](02-frameVolume-and-1-more.md#frag-374125cc)
 - [`mem_besselU0_iff_unipotentOf`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/29-mem_besselU0_iff_unipotentOf.md#frag-2257007a) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`inclMatrix_gram_eq_zero`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-978f506c) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -60,7 +61,7 @@ every vector of the frame. -/
 lemma frameVolume_mul_left (hγ : γ ∈ besselU0) (y : 𝔰.G₁) :
     frameVolume (γ * y) = frameVolume y := by
 ```
-<sub>`frag:58ddb814` · L102–105 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`frameVolume`](02-frameVolume-and-1-more.md#frag-374125cc)</sub>
+<sub>`frag:58ddb814` · L102–105 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameVolume`](02-frameVolume-and-1-more.md#frag-374125cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +89,7 @@ TODO(agent): one line saying what this block is.
   simp only [frameVolume, _root_.mul_inv_rev, Subgroup.coe_mul, Units.val_mul, Matrix.mul_assoc,
     h_fix]
 ```
-<sub>`frag:837a140c` · L107–114 · uses [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`mem_besselU0_iff_unipotentOf`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/29-mem_besselU0_iff_unipotentOf.md#frag-2257007a), [`inclMatrix_gram_eq_zero`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-978f506c), [`frameVolume`](02-frameVolume-and-1-more.md#frag-374125cc)</sub>
+<sub>`frag:837a140c` · L107–114 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`mem_besselU0_iff_unipotentOf`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/29-mem_besselU0_iff_unipotentOf.md#frag-2257007a), [`inclMatrix_gram_eq_zero`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-978f506c), [`frameVolume`](02-frameVolume-and-1-more.md#frag-374125cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,14 +41,18 @@ content_hash: c53a5301ce8c
 **Depends on:**
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Isotypic.exists_heckeEigenvalues`](17-Isotypic.exists_heckeEigenvalues.md#frag-764bee65)
-- [`heckePoly`](../Defs.lean/02-Weight-and-5-more.md#frag-637e9040) · `src/Lib/GaloisRep/Main/Defs.lean`
+- [`Isotypic`](16-localGroupAlgebra-and-2-more.md#frag-9964b080)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`, `heckePoly`](../Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`Attached`](../AttachedRepresentations.lean/02-Attached.md#frag-75db6800) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 
 **Used by:**
 - [`Isotypic.mem_iff_eventually`](21-mem_eigenformsAt_iff-and-2-more.md#frag-8a8981b7)
+- [`IsOffLevel`](../../TaylorWiles.lean/08-IsOffLevel.md#frag-5302fd23) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`_root_.New.Patching.Isotypic.eventually_le_eigenformsAt_of_fg`](../../TaylorWiles.lean/14-_root_.New.Patching.Isotypic.eventually_le_eigenformsAt_of_f.md#frag-28401ec1) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`eventually_isOffLevel`](../../TaylorWiles.lean/15-eventually_isOffLevel.md#frag-36f1d53a) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`isParahoricCompatible_galRep`](../../LocalGlobal/IwahoriCompatibility.lean/16-isParahoricCompatible_galRep.md#frag-13f1df8c) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`Isotypic.isEigenform`](23-Isotypic.isEigenform.md#frag-7b87905c)
 - [`Isotypic.attached_galRep_of_exists`](26-Isotypic.attached_galRep_of_exists.md#frag-885fad71)
@@ -56,10 +60,12 @@ content_hash: c53a5301ce8c
 - [`Isotypic.attached_galRep`](28-Isotypic.attached_galRep.md#frag-b51a1bc7)
 - [`exists_heckePolyOnForms_eq_zero`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/18-exists_heckePolyOnForms_eq_zero.md#frag-47aca46e) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`eventually_exists_hasRootChain`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/14-eventually_exists_hasRootChain.md#frag-e27313f9) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
+- [`exists_baseLevel`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/21-exists_baseLevel.md#frag-4e0cbf49) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 - [`hecke_eq_frob_on_parahoricEigenspace`](../../LocalGlobal/IwahoriCompatibility.lean/18-hecke_eq_frob_on_parahoricEigenspace.md#frag-93af9719) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`IsWeakLift`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/05-IsWeakLift.md#frag-8a3d8a77) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`IsLiftWithTwistedLattice`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/07-IsLiftWithTwistedLattice.md#frag-de46d34e) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`exists_taylorWilesPlaces_hasRootChain`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/11-exists_taylorWilesPlaces_hasRootChain.md#frag-8759a1a6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_isCommonRibetElement_ellVal_le`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/16-exists_isCommonRibetElement_ellVal_le.md#frag-d464fe9a) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`IsLiftGenerator.exists_isMainSummandLike`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/24-IsLiftGenerator.exists_isMainSummandLike.md#frag-a43a1686) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`IsLiftGenerator.exists_isMainSummandLike_hasTwistedLattice`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/30-IsLiftGenerator.exists_isMainSummandLike_hasTwistedLattice.md#frag-e1962efe) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`isRoot_hecke_chain`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/12-isRoot_hecke_chain.md#frag-9a7e71e8) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
@@ -81,7 +87,7 @@ TODO(agent): one line saying what this block is.
 space is x (`Isotypic.exists_heckeEigenvalues`). -/
 abbrev Isotypic.heckeEigenvalues : FinPlace E → ℕ → ℂ := x.exists_heckeEigenvalues.choose
 ```
-<sub>`frag:2ce308d8` · L643–645 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Isotypic.exists_heckeEigenvalues`](17-Isotypic.exists_heckeEigenvalues.md#frag-764bee65)</sub>
+<sub>`frag:2ce308d8` · L643–645 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Isotypic.exists_heckeEigenvalues`](17-Isotypic.exists_heckeEigenvalues.md#frag-764bee65), [`Isotypic`](16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +111,7 @@ at w. -/
 abbrev Isotypic.heckePolyAt (w : FinPlace E) : Polynomial ℂ :=
   heckePoly w.q (card n) (x.heckeEigenvalues w)
 ```
-<sub>`frag:5fd70c1c` · L648–651 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`heckePoly`](../Defs.lean/02-Weight-and-5-more.md#frag-637e9040), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`Isotypic.heckeEigenvalues`](#frag-2ce308d8)</sub>
+<sub>`frag:5fd70c1c` · L648–651 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`heckePoly`](../Defs.lean/02-Weight-and-5-more.md#frag-637e9040), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`Isotypic.heckeEigenvalues`](#frag-2ce308d8), [`Isotypic`](16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +137,7 @@ def Isotypic.galRep [Algebra E Ω] : Gal(Ω/E) →* GL n (PadicAlgCl ℓ) :=
 
 end
 ```
-<sub>`frag:abbecd78` · L654–659 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`Attached`](../AttachedRepresentations.lean/02-Attached.md#frag-75db6800), [`Isotypic.heckePolyAt`](#frag-5fd70c1c)</sub>
+<sub>`frag:abbecd78` · L654–659 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`Attached`](../AttachedRepresentations.lean/02-Attached.md#frag-75db6800), [`Isotypic.heckePolyAt`](#frag-5fd70c1c), [`Isotypic`](16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

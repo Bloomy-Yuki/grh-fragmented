@@ -38,11 +38,15 @@ content_hash: 58e312f5e8e7
 **Depends on:**
 - [`PrimePadicIso`](../../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351) · `src/New/Reduction/Lattices/Heights.lean`
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`CriticalPair.IsRamified`, `CriticalPair.ratio`](03-CriticalPair.ratio-and-3-more.md#frag-5b128f09)
 - [`HeightLe`](../../../Reduction/Lattices/Heights.lean/03-HeightLe.md#frag-cc0bcb79) · `src/New/Reduction/Lattices/Heights.lean`
 - [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`MFoldTwist.powTwist`](../../../Reduction/Data/LevelAndTwists.lean/24-MFoldTwist.powTwist.md#frag-5b981a53) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
 - [`HasSmallRatios.heightLe_inv_rpow_mul_prod`](../../Chain/Moduli.lean/14-HasSmallRatios.heightLe_inv_rpow_mul_prod.md#frag-3c93e4a5) · `src/New/Determinant/Chain/Moduli.lean`
@@ -74,7 +78,7 @@ structure HasSmallRatios (θ : PrimePadicIso → D.MFoldTwist) : Prop where
   height_le (j : D.LiftIndex) (p : D.CriticalPair) (s : ℤˣ) (hp : p.IsRamified) :
     HeightLe (D.x₁) fun ι : PrimePadicIso ↦ (p.ratio ((θ ι).powTwist j) s)⁻¹
 ```
-<sub>`frag:877357c2` · L232–242 · uses [`PrimePadicIso`](../../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`CriticalPair.IsRamified`](03-CriticalPair.ratio-and-3-more.md#frag-5b128f09), [`HeightLe`](../../../Reduction/Lattices/Heights.lean/03-HeightLe.md#frag-cc0bcb79), [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`CriticalPair.ratio`](03-CriticalPair.ratio-and-3-more.md#frag-ed86623c)</sub>
+<sub>`frag:877357c2` · L232–242 · uses [`PrimePadicIso`](../../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`CriticalPair.IsRamified`](03-CriticalPair.ratio-and-3-more.md#frag-5b128f09), [`HeightLe`](../../../Reduction/Lattices/Heights.lean/03-HeightLe.md#frag-cc0bcb79) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

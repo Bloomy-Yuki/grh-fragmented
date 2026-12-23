@@ -38,6 +38,8 @@ content_hash: b53d1900789b
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`chainDeterminant`](../../Chain/NormOfChain.lean/05-fragment-and-1-more.md#frag-bd454c9d) · `src/New/Determinant/Chain/NormOfChain.lean`
 - [`quotientRatio`](../../Chain/Moduli.lean/18-quotientRatio.md#frag-f84d8140) · `src/New/Determinant/Chain/Moduli.lean`
 - [`targetDim`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c55362ea) · `src/New/UpperBound/Objects/Rows.lean`
@@ -78,7 +80,7 @@ lemma exists_chainDeterminant_one_div_eq :
   rw [← inv_div, h_ratio, mul_inv, inv_pow, ← prod_inv_distrib]
   simp only [inv_div]
 ```
-<sub>`frag:69dcf90b` · L164–183 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`chainDeterminant`](../../Chain/NormOfChain.lean/05-fragment-and-1-more.md#frag-bd454c9d), [`quotientRatio`](../../Chain/Moduli.lean/18-quotientRatio.md#frag-f84d8140), [`targetDim`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c55362ea), [`liftDeterminant`](../../Chain/NormOfChain.lean/03-liftDeterminant.md#frag-658b1da2), [`exists_chainDeterminant_pos_and_div_chainDeterminant_one_eq`](../../Chain/NormOfChain.lean/16-exists_chainDeterminant_pos_and_div_chainDeterminant_one_eq.md#frag-9d907874)</sub>
+<sub>`frag:69dcf90b` · L164–183 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`chainDeterminant`](../../Chain/NormOfChain.lean/05-fragment-and-1-more.md#frag-bd454c9d), [`quotientRatio`](../../Chain/Moduli.lean/18-quotientRatio.md#frag-f84d8140), [`targetDim`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c55362ea), [`liftDeterminant`](../../Chain/NormOfChain.lean/03-liftDeterminant.md#frag-658b1da2), [`exists_chainDeterminant_pos_and_div_chainDeterminant_one_eq`](../../Chain/NormOfChain.lean/16-exists_chainDeterminant_pos_and_div_chainDeterminant_one_eq.md#frag-9d907874)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

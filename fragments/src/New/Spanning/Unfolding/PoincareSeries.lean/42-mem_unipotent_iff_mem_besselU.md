@@ -38,10 +38,16 @@ content_hash: d17f508482dd
 
 **Depends on:**
 - [`Fits`](02-Fits.md#frag-0d753256)
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`unipotent`](../../../../Lib/Weil/Periods/Grading.lean/06-unipotent.md#frag-2b9ea3db) · `src/Lib/Weil/Periods/Grading.lean`
 - [`adelicEquiv`](05-ratEquiv-and-1-more.md#frag-2330e45a)
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`gradeOf`](../../../../Lib/Weil/Periods/Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
 - [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`gradeOf_eq_two_mul_sub_level`](41-gradeOf_eq_two_mul_sub_level.md#frag-e166cdb3)
@@ -67,7 +73,7 @@ group `besselU` of the adelic group of S. -/
 lemma mem_unipotent_iff_mem_besselU (X : S.Fits V l kw Y η) {g : New.G E ε} :
     g ∈ Y.unipotent ↔ X.adelicEquiv g ∈ besselU := by
 ```
-<sub>`frag:22ad1bc2` · L913–916 · uses [`Fits`](02-Fits.md#frag-0d753256), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotent`](../../../../Lib/Weil/Periods/Grading.lean/06-unipotent.md#frag-2b9ea3db), [`adelicEquiv`](05-ratEquiv-and-1-more.md#frag-2330e45a)</sub>
+<sub>`frag:22ad1bc2` · L913–916 · uses [`Fits`](02-Fits.md#frag-0d753256), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +100,7 @@ TODO(agent): one line saying what this block is.
     lia
   exact forall₂_congr fun i j ↦ imp_congr_left (h_entry i j)
 ```
-<sub>`frag:2e2fe00b` · L918–924 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`gradeOf`](../../../../Lib/Weil/Periods/Grading.lean/04-gradeOf.md#frag-87d30951), [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`gradeOf_eq_two_mul_sub_level`](41-gradeOf_eq_two_mul_sub_level.md#frag-e166cdb3)</sub>
+<sub>`frag:2e2fe00b` · L918–924 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`gradeOf`](../../../../Lib/Weil/Periods/Grading.lean/04-gradeOf.md#frag-87d30951), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`gradeOf_eq_two_mul_sub_level`](41-gradeOf_eq_two_mul_sub_level.md#frag-e166cdb3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

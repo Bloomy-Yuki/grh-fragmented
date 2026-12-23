@@ -38,17 +38,22 @@ content_hash: 506a0c69d460
 
 **Depends on:**
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`artinAt`](../../Local/ArtinMap.lean/05-artinAt.md#frag-f09a1377) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`QZChar.ker`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`exists_localArtin_eq_of_mem_inertiaGroup`](../../Local/ArtinMap.lean/24-exists_localArtin_eq_of_mem_inertiaGroup-and-2-more.md#frag-987ba4ce) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`QZChar.mem_ker_iff_abelianLift_eq_one`](02-QZChar.toHom_eq_abelianLift-and-1-more.md#frag-ae94d6ac)
 - [`artinAt_eq_of_localArtin_eq`](../../Local/ArtinMap.lean/25-artinAt_eq_of_localArtin_eq.md#frag-69d29937) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`exists_mem_inertiaGroup_localArtin_eq`](../../Local/ArtinMap.lean/22-exists_mem_inertiaGroup_localArtin_eq.md#frag-1f633bd1) · `src/Lib/ClassField/Local/ArtinMap.lean`
 
 **Used by:**
 - [`abelianLift_artinAt_of_inertiaGroup_le_ker`](08-abelianLift_artinAt_of_inertiaGroup_le_ker.md#frag-ec8e367f)
+- [`finite_mulSupport_abelianLift_artinAt`](../ArtinReciprocity.lean/09-finite_mulSupport_abelianLift_artinAt.md#frag-8d7338c7) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
 - [`New.GaloisRep.exists_isStepOfLocalChar`](../../Grunwald.lean/27-New.GaloisRep.exists_isStepOfLocalChar.md#frag-f19e2678) · `src/Lib/ClassField/Grunwald.lean`
 - [`New.GaloisRep.exists_isStepOfLocalChar_inert`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/12-New.GaloisRep.exists_isStepOfLocalChar_inert.md#frag-089e5eb7) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 - [`New.GaloisRep.isStepUnramifiedAt_of_decompGroup_le`](../../../GaloisRep/Main/OddRank.lean/13-New.GaloisRep.isStepUnramifiedAt_of_decompGroup_le.md#frag-70a243d3) · `src/Lib/GaloisRep/Main/OddRank.lean`
@@ -72,7 +77,7 @@ lemma artinAt_units_trivial_iff_inertiaGroup_le :
     (∀ x : (LocField v)ˣ, Valued.v x.val = 1 → abelianLift χ (New.artinAt Γ v x) = 1) ↔
       inertiaGroup Γ A ≤ ker χ := by
 ```
-<sub>`frag:53eb2a58` · L150–157 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0), [`artinAt`](../../Local/ArtinMap.lean/05-artinAt.md#frag-f09a1377), [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`QZChar.ker`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0)</sub>
+<sub>`frag:53eb2a58` · L150–157 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0), [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`artinAt`](../../Local/ArtinMap.lean/05-artinAt.md#frag-f09a1377), [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`QZChar.ker`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +107,7 @@ TODO(agent): one line saying what this block is.
     rw [h.artinAt_eq_of_localArtin_eq hg_art, ← mem_ker_iff_abelianLift_eq_one]
     exact h_ine hg_ine
 ```
-<sub>`frag:c864e6f4` · L159–168 · uses [`exists_localArtin_eq_of_mem_inertiaGroup`](../../Local/ArtinMap.lean/24-exists_localArtin_eq_of_mem_inertiaGroup-and-2-more.md#frag-987ba4ce), [`QZChar.mem_ker_iff_abelianLift_eq_one`](02-QZChar.toHom_eq_abelianLift-and-1-more.md#frag-ae94d6ac), [`artinAt_eq_of_localArtin_eq`](../../Local/ArtinMap.lean/25-artinAt_eq_of_localArtin_eq.md#frag-69d29937), [`exists_mem_inertiaGroup_localArtin_eq`](../../Local/ArtinMap.lean/22-exists_mem_inertiaGroup_localArtin_eq.md#frag-1f633bd1)</sub>
+<sub>`frag:c864e6f4` · L159–168 · uses [`exists_localArtin_eq_of_mem_inertiaGroup`](../../Local/ArtinMap.lean/24-exists_localArtin_eq_of_mem_inertiaGroup-and-2-more.md#frag-987ba4ce), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`QZChar.mem_ker_iff_abelianLift_eq_one`](02-QZChar.toHom_eq_abelianLift-and-1-more.md#frag-ae94d6ac), [`artinAt_eq_of_localArtin_eq`](../../Local/ArtinMap.lean/25-artinAt_eq_of_localArtin_eq.md#frag-69d29937), [`exists_mem_inertiaGroup_localArtin_eq`](../../Local/ArtinMap.lean/22-exists_mem_inertiaGroup_localArtin_eq.md#frag-1f633bd1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

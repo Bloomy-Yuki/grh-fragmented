@@ -41,6 +41,7 @@ content_hash: 22bdb2491841
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`polyTerm`, `kernelTerm`](03-kernelTerm-and-2-more.md#frag-8be26b9c)
 - [`TestFunction.exists_isLevel_invariant`](../KernelBound.lean/03-TestFunction.exists_isLevel_invariant.md#frag-bf0d352e) · `src/Lib/Adelic/TraceFormula/KernelBound.lean`
 - [`exists_cuspFrame_of_height`](../../AutomorphicForms/Cuspidality.lean/32-exists_cuspFrame_of_height.md#frag-9198d8a0) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
@@ -79,7 +80,7 @@ theorem exists_norm_tsum_polyTerm_le {B : ℕ} {k : GInf E s → ℂ} (hB : 13 *
     (φ : TestFunction (Gf E n)) (he : IsCuspKernel B k) :
     ∃ D : ℝ, ∀ (x : G E s) (S : Set E[X]), ‖∑' γ : U V.J, V.polyTerm k φ S γ x‖ ≤ D := by
 ```
-<sub>`frag:e6ce01fb` · L466–472 · uses [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`polyTerm`](03-kernelTerm-and-2-more.md#frag-8be26b9c)</sub>
+<sub>`frag:e6ce01fb` · L466–472 · uses [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`polyTerm`](03-kernelTerm-and-2-more.md#frag-8be26b9c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -144,7 +145,7 @@ end New
 
 end
 ```
-<sub>`frag:61d53c08` · L474–518 · uses [`TestFunction.exists_isLevel_invariant`](../KernelBound.lean/03-TestFunction.exists_isLevel_invariant.md#frag-bf0d352e), [`exists_cuspFrame_of_height`](../../AutomorphicForms/Cuspidality.lean/32-exists_cuspFrame_of_height.md#frag-9198d8a0), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`exists_tsum_enorm_kernelTerm_le_height`](15-exists_tsum_enorm_kernelTerm_le_height.md#frag-c04ada32), [`eight_mul_sq_lt_of_thirteen_mul_cube_le`](02-norm_tsum_le_of_tsum_enorm_le-and-2-more.md#frag-10154d29), [`exists_tsum_enorm_kernelTerm_le_of_notMem`](18-exists_tsum_enorm_kernelTerm_le_of_notMem.md#frag-bf8f697b), [`exists_norm_partialKernel_spanStabilizer_le`](20-exists_norm_partialKernel_spanStabilizer_le.md#frag-01053e3b) +11 more</sub>
+<sub>`frag:61d53c08` · L474–518 · uses [`TestFunction.exists_isLevel_invariant`](../KernelBound.lean/03-TestFunction.exists_isLevel_invariant.md#frag-bf0d352e), [`exists_cuspFrame_of_height`](../../AutomorphicForms/Cuspidality.lean/32-exists_cuspFrame_of_height.md#frag-9198d8a0), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`exists_tsum_enorm_kernelTerm_le_height`](15-exists_tsum_enorm_kernelTerm_le_height.md#frag-c04ada32), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`eight_mul_sq_lt_of_thirteen_mul_cube_le`](02-norm_tsum_le_of_tsum_enorm_le-and-2-more.md#frag-10154d29), [`exists_tsum_enorm_kernelTerm_le_of_notMem`](18-exists_tsum_enorm_kernelTerm_le_of_notMem.md#frag-bf8f697b) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

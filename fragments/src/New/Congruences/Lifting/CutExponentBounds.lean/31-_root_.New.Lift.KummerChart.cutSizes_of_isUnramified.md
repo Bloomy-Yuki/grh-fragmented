@@ -38,6 +38,8 @@ content_hash: 58d582ecf3b3
 
 **Depends on:**
 - [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`CutSizes`](08-CutSizes.md#frag-cd5c4787)
 - [`_root_.New.Lift.KummerChart.IsUnramified.eight_mul_e_le_sq`](26-_root_.New.Lift.KummerChart.IsUnramified.eight_mul_e_le_sq.md#frag-20a1712c)
@@ -69,7 +71,7 @@ lemma _root_.New.Lift.KummerChart.cutSizes_of_isUnramified {s β : k.Letter → 
       (12 * (2 * (3 * K + p.log (2 * (b + W))) + 4 * K) + 1) (b + W) K 1 (b / p + 12 * K)
       (G + W) := by
 ```
-<sub>`frag:d33072d5` · L901–913 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895), [`CutSizes`](08-CutSizes.md#frag-cd5c4787)</sub>
+<sub>`frag:d33072d5` · L901–913 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895), [`CutSizes`](08-CutSizes.md#frag-cd5c4787)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +122,7 @@ TODO(agent): one line saying what this block is.
         grw [hβ_le i]
         omega }
 ```
-<sub>`frag:fc167b92` · L915–945 · uses [`_root_.New.Lift.KummerChart.IsUnramified.eight_mul_e_le_sq`](26-_root_.New.Lift.KummerChart.IsUnramified.eight_mul_e_le_sq.md#frag-20a1712c)</sub>
+<sub>`frag:fc167b92` · L915–945 · uses [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`_root_.New.Lift.KummerChart.IsUnramified.eight_mul_e_le_sq`](26-_root_.New.Lift.KummerChart.IsUnramified.eight_mul_e_le_sq.md#frag-20a1712c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

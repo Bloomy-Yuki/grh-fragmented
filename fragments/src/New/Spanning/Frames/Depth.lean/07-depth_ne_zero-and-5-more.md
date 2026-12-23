@@ -43,9 +43,12 @@ content_hash: 93f076b21800
 
 **Depends on:**
 - [`depth`, `stableProducts`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206) · `src/New/Spanning/Frames/Levels.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`volume_stableProducts_ne_zero_ne_top`](06-volume_stableProducts_ne_zero_ne_top.md#frag-6de37211)
 - [`stableProducts_mul_left`](04-stableProducts_mul_left.md#frag-870e1fc2)
-- [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`stableProducts_unipotentBelow_mul`](05-stableProducts_unipotentBelow_mul.md#frag-8e95e028)
 - [`isOpen_setOf_mem_stableProducts`](03-isOpen_setOf_mem_stableProducts.md#frag-8e0acc13)
 
@@ -73,7 +76,7 @@ TODO(agent): one line saying what this block is.
 lemma depth_ne_zero : F.depth a x y ≠ 0 :=
   ENNReal.inv_ne_zero.2 volume_stableProducts_ne_zero_ne_top.right
 ```
-<sub>`frag:ada0dda5` · L147–149 · uses [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`volume_stableProducts_ne_zero_ne_top`](06-volume_stableProducts_ne_zero_ne_top.md#frag-6de37211)</sub>
+<sub>`frag:ada0dda5` · L147–149 · uses [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`volume_stableProducts_ne_zero_ne_top`](06-volume_stableProducts_ne_zero_ne_top.md#frag-6de37211)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +99,7 @@ TODO(agent): one line saying what this block is.
 lemma depth_ne_top : F.depth a x y ≠ ∞ :=
   ENNReal.inv_ne_top.2 volume_stableProducts_ne_zero_ne_top.left
 ```
-<sub>`frag:d7a97aba` · L152–154 · uses [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`volume_stableProducts_ne_zero_ne_top`](06-volume_stableProducts_ne_zero_ne_top.md#frag-6de37211)</sub>
+<sub>`frag:d7a97aba` · L152–154 · uses [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`volume_stableProducts_ne_zero_ne_top`](06-volume_stableProducts_ne_zero_ne_top.md#frag-6de37211)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +124,7 @@ lemma depth_mul_left (hξ : ξ ∈ partialUnitriangularGroup (a + 1)) :
     F.depth a (ξ * x) y = F.depth a x y := by
   rw [depth, depth, stableProducts_mul_left hξ]
 ```
-<sub>`frag:d99dcf9b` · L157–161 · uses [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`stableProducts_mul_left`](04-stableProducts_mul_left.md#frag-870e1fc2)</sub>
+<sub>`frag:d99dcf9b` · L157–161 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`stableProducts_mul_left`](04-stableProducts_mul_left.md#frag-870e1fc2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -146,7 +149,7 @@ lemma depth_unipotentBelow_mul {ν : T.G} (hν : ν ∈ unipotentBelow a) :
     F.depth a x (x⁻¹ * (ν * y)) = F.depth a x (x⁻¹ * y) := by
   rw [depth, depth, stableProducts_unipotentBelow_mul hν]
 ```
-<sub>`frag:cae5b47b` · L164–168 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`stableProducts_unipotentBelow_mul`](05-stableProducts_unipotentBelow_mul.md#frag-8e95e028)</sub>
+<sub>`frag:cae5b47b` · L164–168 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`stableProducts_unipotentBelow_mul`](05-stableProducts_unipotentBelow_mul.md#frag-8e95e028)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -168,7 +171,7 @@ TODO(agent): one line saying what this block is.
 lemma le_depth_iff {D : ℝ≥0∞} : D ≤ F.depth a x y ↔ volume (F.stableProducts a x y) ≤ D⁻¹ :=
   ENNReal.le_inv_iff_le_inv
 ```
-<sub>`frag:f100ca79` · L171–172 · uses [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`stableProducts`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-749643e9)</sub>
+<sub>`frag:f100ca79` · L171–172 · uses [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`stableProducts`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-749643e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -191,7 +194,7 @@ TODO(agent): one line saying what this block is.
 @[fun_prop] lemma measurable_depth : Measurable ↿(F.depth a) :=
   (measurable_measure_prodMk_left isOpen_setOf_mem_stableProducts.measurableSet).inv
 ```
-<sub>`frag:ef305d8a` · L175–177 · uses [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`isOpen_setOf_mem_stableProducts`](03-isOpen_setOf_mem_stableProducts.md#frag-8e0acc13)</sub>
+<sub>`frag:ef305d8a` · L175–177 · uses [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`isOpen_setOf_mem_stableProducts`](03-isOpen_setOf_mem_stableProducts.md#frag-8e0acc13)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

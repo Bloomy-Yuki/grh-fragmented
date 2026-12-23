@@ -43,6 +43,7 @@ content_hash: 3138732fd1b4
 - [`genericCoeff`](../GenericFibre.lean/23-genericCoeff.md#frag-abf4cf87) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`genericOver`](../GenericFibre.lean/25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`toGeneric`](09-toSqZero-and-4-more.md#frag-c588687c)
+- [`Comparison.IsBijective`](../../../Cohomology/Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 
 **Used by:**
 - [`pairRestrictBijective_relFreeAb_of_isOpenSubfunctor`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/09-pairRestrictBijective_relFreeAb_of_isOpenSubfunctor.md#frag-f1791300) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
@@ -82,7 +83,7 @@ def PairRestrictBijective (N : CommAlg k ⥤ AddCommGrpCat) : Prop :=
   (Comparison.restrict HodgeTatePair.toTest genericCoeff).IsBijective (N := genericOver ⋙ N)
     (Functor.whiskerRight toGeneric N)
 ```
-<sub>`frag:27288c78` · L717–736 · uses [`EmbeddedInQpBar`](../GenericFibre.lean/04-EmbeddedInQpBar-and-2-more.md#frag-ab4d2bf5), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`Comparison.restrict`](../../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`toTest`](04-testMap-and-6-more.md#frag-0e2d4425), [`genericCoeff`](../GenericFibre.lean/23-genericCoeff.md#frag-abf4cf87), [`genericOver`](../GenericFibre.lean/25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6), [`toGeneric`](09-toSqZero-and-4-more.md#frag-c588687c)</sub>
+<sub>`frag:27288c78` · L717–736 · uses [`EmbeddedInQpBar`](../GenericFibre.lean/04-EmbeddedInQpBar-and-2-more.md#frag-ab4d2bf5), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`Comparison.restrict`](../../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`toTest`](04-testMap-and-6-more.md#frag-0e2d4425), [`genericCoeff`](../GenericFibre.lean/23-genericCoeff.md#frag-abf4cf87), [`genericOver`](../GenericFibre.lean/25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6), [`toGeneric`](09-toSqZero-and-4-more.md#frag-c588687c), [`Comparison.IsBijective`](../../../Cohomology/Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

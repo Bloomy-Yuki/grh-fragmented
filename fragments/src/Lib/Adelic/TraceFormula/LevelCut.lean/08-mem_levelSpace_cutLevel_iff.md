@@ -37,10 +37,13 @@ content_hash: 30d2a48a07bf
 
 **Depends on:**
 - [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e) · `src/Lib/Weil/Unramified/SplitHecke.lean`
-- [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Gf`, `localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`cutLevel`](02-cutLevel-and-1-more.md#frag-a7d63c3d)
 - [`offRep`, `localRep`](04-offRep-and-1-more.md#frag-dabfe93c)
+- [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`offPlace`](../OffPlace.lean/02-offPlace.md#frag-cf0b7606) · `src/Lib/Adelic/TraceFormula/OffPlace.lean`
 - [`ofSplitPlace_mem_of_maxCompactAt_le`](03-commute_offPlace_ofSplitPlace-and-1-more.md#frag-79897c07)
 - [`mem_stdLevel_iff`](../../Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-51a51d57) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -49,6 +52,7 @@ content_hash: 30d2a48a07bf
 - [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`atPlace_ofSplitPlace`](../../Unitary/Defs.lean/18-atPlace_ofSplitPlace.md#frag-f97cb341) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`apply_eq_offRep_localRep`](05-apply_eq_offRep_localRep-and-2-more.md#frag-c77b3a7d)
+- [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`mem_levelSpace_iff_offRep_localRep`](09-mem_levelSpace_iff_offRep_localRep.md#frag-01e5e28b)
@@ -74,7 +78,7 @@ lemma mem_levelSpace_cutLevel_iff (hK : maxCompactAt n w ≤ K) (hJ : J ≤ loca
     y ∈ levelSpace ρ (cutLevel K w J) ↔
       y ∈ levelSpace (offRep hw ρ) K ∧ y ∈ levelSpace (localRep hw ρ) J := by
 ```
-<sub>`frag:1c692210` · L133–138 · uses [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`cutLevel`](02-cutLevel-and-1-more.md#frag-a7d63c3d), [`offRep`](04-offRep-and-1-more.md#frag-dabfe93c), [`localRep`](04-offRep-and-1-more.md#frag-f8fb237b)</sub>
+<sub>`frag:1c692210` · L133–138 · uses [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`cutLevel`](02-cutLevel-and-1-more.md#frag-a7d63c3d), [`offRep`](04-offRep-and-1-more.md#frag-dabfe93c) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +109,7 @@ TODO(agent): one line saying what this block is.
     rw [apply_eq_offRep_localRep hw, h_local ⟨k.atPlace w, hk_local⟩, MonoidHom.one_apply, one_smul]
     exact h_off ⟨k, hk⟩
 ```
-<sub>`frag:d8c97494` · L140–150 · uses [`offPlace`](../OffPlace.lean/02-offPlace.md#frag-cf0b7606), [`ofSplitPlace_mem_of_maxCompactAt_le`](03-commute_offPlace_ofSplitPlace-and-1-more.md#frag-79897c07), [`mem_stdLevel_iff`](../../Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-51a51d57), [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`atPlace_offPlace`](../OffPlace.lean/03-offPlace_apply-and-1-more.md#frag-ca0b69f3), [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`atPlace_ofSplitPlace`](../../Unitary/Defs.lean/18-atPlace_ofSplitPlace.md#frag-f97cb341), [`apply_eq_offRep_localRep`](05-apply_eq_offRep_localRep-and-2-more.md#frag-c77b3a7d)</sub>
+<sub>`frag:d8c97494` · L140–150 · uses [`offPlace`](../OffPlace.lean/02-offPlace.md#frag-cf0b7606), [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ofSplitPlace_mem_of_maxCompactAt_le`](03-commute_offPlace_ofSplitPlace-and-1-more.md#frag-79897c07), [`mem_stdLevel_iff`](../../Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-51a51d57), [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`atPlace_offPlace`](../OffPlace.lean/03-offPlace_apply-and-1-more.md#frag-ca0b69f3) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,11 +39,13 @@ content_hash: 38cb4a54c0c6
 **Depends on:**
 - [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436) · `src/New/Spanning/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HyperbolicBasis`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/25-HyperbolicBasis.md#frag-31ba82be) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`planeSumGram`](../../../../Lib/General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`vectorOfLastEntry`](../StandardLevel.lean/02-vectorOfLastEntry.md#frag-968d4da7) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`flatChart`](../../../../Lib/General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-d639825c) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`lastEntrySphereIndex`](03-Place.normFiberMeasure-and-1-more.md#frag-cde87387)
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`HyperbolicBasis.floorQuadricMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/55-HyperbolicBasis.floorQuadricMeasure.md#frag-57fadeda) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`Shape.top`, `Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`middleBasisMatrix`](08-middleBasisMatrix.md#frag-b254b8a3)
@@ -87,7 +89,7 @@ lemma HyperbolicBasis.measurePreserving_vectorOfLastEntry_flatChart
       (((P.modulus π)⁻¹ • volume).prod (volume.prod P.skewMeasure))
         (F.floorQuadricMeasure 𝔰.top) := by
 ```
-<sub>`frag:670a80b0` · L413–428 · uses [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436), [`HyperbolicBasis`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/25-HyperbolicBasis.md#frag-31ba82be), [`planeSumGram`](../../../../Lib/General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4), [`vectorOfLastEntry`](../StandardLevel.lean/02-vectorOfLastEntry.md#frag-968d4da7), [`flatChart`](../../../../Lib/General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-d639825c), [`lastEntrySphereIndex`](03-Place.normFiberMeasure-and-1-more.md#frag-cde87387), [`HyperbolicBasis.floorQuadricMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/55-HyperbolicBasis.floorQuadricMeasure.md#frag-57fadeda) +1 more</sub>
+<sub>`frag:670a80b0` · L413–428 · uses [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HyperbolicBasis`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/25-HyperbolicBasis.md#frag-31ba82be), [`planeSumGram`](../../../../Lib/General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4), [`vectorOfLastEntry`](../StandardLevel.lean/02-vectorOfLastEntry.md#frag-968d4da7), [`flatChart`](../../../../Lib/General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-d639825c), [`lastEntrySphereIndex`](03-Place.normFiberMeasure-and-1-more.md#frag-cde87387) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -170,7 +172,7 @@ TODO(agent): one line saying what this block is.
   exact (h_chart.comp (measurePreserving_append_last P.skewMeasure scale)).congr (by fun_prop)
     (.of_forall fun ⟨t, ⟨s, w⟩, a⟩ ↦ chart_eq_tailVector t s w a)
 ```
-<sub>`frag:b6a23de7` · L430–492 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`middleBasisMatrix`](08-middleBasisMatrix.md#frag-b254b8a3), [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436), [`planeSumGram`](../../../../Lib/General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4), [`gram_mul`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-f5d263f1), [`gram_middleBasisMatrix`](09-gram_middleBasisMatrix.md#frag-b2a18106), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) +10 more</sub>
+<sub>`frag:b6a23de7` · L430–492 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`middleBasisMatrix`](08-middleBasisMatrix.md#frag-b254b8a3), [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436), [`planeSumGram`](../../../../Lib/General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4), [`gram_mul`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-f5d263f1), [`gram_middleBasisMatrix`](09-gram_middleBasisMatrix.md#frag-b2a18106), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

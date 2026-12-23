@@ -112,7 +112,7 @@ theorem integral_piTensor_eq_integratedRep {A : ℕ}
     Integrable F ∧ ∫ x : GInf E s, F x =
       T (piTensor fun w : InfinitePlace E ↦ integratedRep (π w) (k w) (v w)) := by
 ```
-<sub>`frag:ff103343` · L437–452 · uses [`IsUnitaryRep`](../../DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean/03-IsUnitaryRep.md#frag-4e9e3ec5), [`fockInner`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46), [`USign`](../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`fockSpace`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`integratedRep`](../../DiscreteSeries/Rigidity/KernelFixes.lean/03-integratedRep.md#frag-492dffd6)</sub>
+<sub>`frag:ff103343` · L437–452 · uses [`IsUnitaryRep`](../../DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean/03-IsUnitaryRep.md#frag-4e9e3ec5), [`USign`](../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`fockSpace`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`fockInner`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46), [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`integratedRep`](../../DiscreteSeries/Rigidity/KernelFixes.lean/03-integratedRep.md#frag-492dffd6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -150,7 +150,7 @@ TODO(agent): one line saying what this block is.
         simp only [map_integratedRep (hπ _) (hk _)]
   exact ⟨T.integrable_comp F₀_int, (T.integral_comp_comm F₀_int).trans (congrArg T F₀_eq)⟩
 ```
-<sub>`frag:b830682c` · L454–471 · uses [`fockSpace`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`USign`](../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`integrable_smul_rep`](../../DiscreteSeries/Rigidity/KernelFixes.lean/06-integrable_smul_rep.md#frag-a86c2296), [`integratedRep`](../../DiscreteSeries/Rigidity/KernelFixes.lean/03-integratedRep.md#frag-492dffd6), [`ext`](../Construction/HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-433397df), [`valueAt`](../Construction/HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-6a847983) +1 more</sub>
+<sub>`frag:b830682c` · L454–471 · uses [`fockSpace`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`USign`](../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`integrable_smul_rep`](../../DiscreteSeries/Rigidity/KernelFixes.lean/06-integrable_smul_rep.md#frag-a86c2296), [`integratedRep`](../../DiscreteSeries/Rigidity/KernelFixes.lean/03-integratedRep.md#frag-492dffd6), [`ext`](../Construction/HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-433397df), [`valueAt`](../Construction/HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-6a847983) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

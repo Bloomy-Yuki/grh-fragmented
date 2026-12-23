@@ -38,7 +38,10 @@ content_hash: 2e7dc211bae0
 
 **Depends on:**
 - [`GridNode`, `NodeIndex`](12-gridTamePart-and-3-more.md#frag-c1b70db9)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be)
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`edgeMatrixCountBound`](31-EdgeTuple-and-9-more.md#frag-45578c8d)
 - [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`card_gridIndex_le`](../../../UpperBound/Objects/Parameters.lean/24-card_gridIndex_le.md#frag-3aa64cae) · `src/New/UpperBound/Objects/Parameters.lean`
@@ -70,7 +73,7 @@ lemma card_matrix_le_edgeMatrixCountBound {p q : GridNode} (hp : p.2 ≤ (D.m, D
   rw [card_congr Matrix.of.symm, card_fun, card_fun, ← pow_mul, edgeMatrixCountBound, sq]
   exact Nat.pow_le_pow_right Fintype.card_pos (Nat.mul_le_mul hq_card hp_card)
 ```
-<sub>`frag:25e6c0b8` · L702–713 · uses [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9), [`NodeIndex`](12-gridTamePart-and-3-more.md#frag-adb17fd5), [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`edgeMatrixCountBound`](31-EdgeTuple-and-9-more.md#frag-45578c8d), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`card_gridIndex_le`](../../../UpperBound/Objects/Parameters.lean/24-card_gridIndex_le.md#frag-3aa64cae)</sub>
+<sub>`frag:25e6c0b8` · L702–713 · uses [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`NodeIndex`](12-gridTamePart-and-3-more.md#frag-adb17fd5), [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`edgeMatrixCountBound`](31-EdgeTuple-and-9-more.md#frag-45578c8d), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

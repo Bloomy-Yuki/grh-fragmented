@@ -46,7 +46,8 @@ content_hash: 649226ecd8bc
 - [`HasJumpsAt`](../LocalConditions.lean/04-HasJumpsAt-and-1-more.md#frag-b7aa44d1) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`jumps`](../Defs.lean/03-jumps.md#frag-8d232b8e) · `src/Lib/GaloisRep/Main/Defs.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.GaloisRep.exists_attached_mul_prod_X_sub_C`](../AllRanks.lean/11-New.GaloisRep.exists_attached_mul_prod_X_sub_C.md#frag-83e3c50a) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 <!-- /frag:links -->
 
 <a id="frag-8450a243"></a>

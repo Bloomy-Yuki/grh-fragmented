@@ -38,11 +38,14 @@ content_hash: a81f270d35a6
 
 **Depends on:**
 - [`IsResidueDomain`](../../Unfolding/Setup.lean/14-IsResidueDomain.md#frag-61caf3cc) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`reducedPoints`, `ratTriangle`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-e9a7750f) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`measurable_gramSchmidtMatrix`](../../Bessel/Basic.lean/33-continuous_gramSchmidtMatrix-and-1-more.md#frag-a7cba8b8) · `src/New/Spanning/Bessel/Basic.lean`
 
 **Used by:**
+- [`measurableSet_boxedPoints`](17-measurableSet_boxedPoints.md#frag-293d9559)
 - [`IsResidueDomain.isBoxPartitionOfUnity`](../../Unfolding/ReducedPoints.lean/17-IsResidueDomain.isBoxPartitionOfUnity.md#frag-02087dc0) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
 <!-- /frag:links -->
 
@@ -67,7 +70,7 @@ lemma IsResidueDomain.measurableSet_reducedPoints (hD : S.IsResidueDomain D) :
   simp only [reducedPoints, ofPred_forall]
   exact .iInter fun a ↦ .iInter fun b ↦ .iInter fun _ ↦ h_entry a b hD.measurableSet
 ```
-<sub>`frag:a0d58f74` · L259–269 · uses [`IsResidueDomain`](../../Unfolding/Setup.lean/14-IsResidueDomain.md#frag-61caf3cc), [`reducedPoints`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-e9a7750f), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`ratTriangle`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-fe824889), [`measurable_gramSchmidtMatrix`](../../Bessel/Basic.lean/33-continuous_gramSchmidtMatrix-and-1-more.md#frag-a7cba8b8)</sub>
+<sub>`frag:a0d58f74` · L259–269 · uses [`IsResidueDomain`](../../Unfolding/Setup.lean/14-IsResidueDomain.md#frag-61caf3cc), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`reducedPoints`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-e9a7750f), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`ratTriangle`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-fe824889), [`measurable_gramSchmidtMatrix`](../../Bessel/Basic.lean/33-continuous_gramSchmidtMatrix-and-1-more.md#frag-a7cba8b8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

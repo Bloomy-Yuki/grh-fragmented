@@ -80,6 +80,7 @@ content_hash: 3e52e7f86908
 - [`spaceChar_div_sqrt_ideleAbs_pow`](../../Unramified/HeckeTransfer.lean/12-spaceChar_div_sqrt_ideleAbs_pow.md#frag-c0dbbdc7) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`IsSaturating.v_det_eq_prod`](30-IsSaturating.v_det_eq_prod.md#frag-94c671ab)
 - [`IsSaturating.glMultiplier_eq`](37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-4ef64422)
+- [`glMultiplier_mul_of_map_evalAt_eq_one`](44-glMultiplier_mul_of_map_evalAt_eq_one.md#frag-db68d88c)
 <!-- /frag:links -->
 
 <a id="frag-94f31afa"></a>
@@ -315,7 +316,7 @@ lemma IsSaturating.map_evalAt (h : IsSaturating (Ô E).matrix b u) (w : FinPlace
     IsSaturating (LocInt w).matrix (b.map (evalAt w)) (u.map (evalAt w)) :=
   h.map_of_le_comap (evalAt w).mapMatrix fun _ hx i j ↦ mem_Ô.1 (hx i j) w
 ```
-<sub>`frag:cb3d2bc2` · L593–597 · uses [`IsSaturating`](23-IsSaturating.md#frag-782e735a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`IsSaturating.map_of_le_comap`](#frag-4d3a6b52), [`mem_Ô`](../../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4)</sub>
+<sub>`frag:cb3d2bc2` · L593–597 · uses [`IsSaturating`](23-IsSaturating.md#frag-782e735a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`IsSaturating.map_of_le_comap`](#frag-4d3a6b52), [`mem_Ô`](../../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

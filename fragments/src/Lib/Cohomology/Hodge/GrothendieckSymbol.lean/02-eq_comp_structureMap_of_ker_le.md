@@ -37,6 +37,7 @@ content_hash: f47cfa7cdd5f
 **Source:** [`src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean` L73–81](../../../../../../src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean#L73-L81) · **File overview:** [GrothendieckSymbol.lean](README.md)
 
 **Depends on:**
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-f9a36040) · `src/Lib/General/Geometry/EtaleCharts.lean`
 
 **Used by:**
@@ -63,7 +64,7 @@ lemma eq_comp_structureMap_of_ker_le {ζ : R ⟶ CommAlgCat.of k k} {φ : R ⟶ 
   have h_zero : φ (r - algebraMap k R (ζ r)) = 0 := mem_ker.mp (h_ker (by simp))
   simpa [sub_eq_zero] using h_zero
 ```
-<sub>`frag:4688c093` · L73–81 · uses [`structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-f9a36040)</sub>
+<sub>`frag:4688c093` · L73–81 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-f9a36040)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,6 +41,7 @@ content_hash: 5d4f830fed7c
 - [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`modTransposedLift`](../../../../Lib/Weil/Seesaw.lean/02-kernelPair-and-2-more.md#frag-2c74c6d6) · `src/Lib/Weil/Seesaw.lean`
 - [`modDatum_eq_sum`](../../../../Lib/Weil/DualPair/KernelDecay.lean/19-modDatum_eq_sum.md#frag-0e511e73) · `src/Lib/Weil/DualPair/KernelDecay.lean`
 
@@ -68,7 +69,7 @@ lemma Exchange.modTransposedLift_eq_sum (α : ∀ (M : Type) [Fintype M], AutCha
   rw [modTransposedLift, modDatum_eq_sum]
   simp
 ```
-<sub>`frag:bbd846b9` · L99–108 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`modTransposedLift`](../../../../Lib/Weil/Seesaw.lean/02-kernelPair-and-2-more.md#frag-2c74c6d6), [`modDatum_eq_sum`](../../../../Lib/Weil/DualPair/KernelDecay.lean/19-modDatum_eq_sum.md#frag-0e511e73)</sub>
+<sub>`frag:bbd846b9` · L99–108 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`modTransposedLift`](../../../../Lib/Weil/Seesaw.lean/02-kernelPair-and-2-more.md#frag-2c74c6d6), [`modDatum_eq_sum`](../../../../Lib/Weil/DualPair/KernelDecay.lean/19-modDatum_eq_sum.md#frag-0e511e73)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

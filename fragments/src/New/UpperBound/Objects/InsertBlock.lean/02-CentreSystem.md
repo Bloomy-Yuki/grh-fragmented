@@ -38,8 +38,17 @@ content_hash: 356681e6dd92
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`block`](03-block-and-6-more.md#frag-cb428f69)
-- [`IsSeparated.subset`, `entries_insert`](06-IsSeparated.subset-and-2-more.md#frag-0a7620a1)
+- [`block`, `entries`, `rank`, `lowering`, `CountsFor` …](03-block-and-6-more.md#frag-cb428f69)
+- [`IsParam`](05-IsParam.md#frag-cf21d840)
+- [`IsSeparated.subset`, `entries_insert`, `rank_insert`](06-IsSeparated.subset-and-2-more.md#frag-0a7620a1)
+- [`sign_eq_ite_sign_insert`](07-sign_eq_ite_sign_insert.md#frag-d16d6642)
+- [`IsSeparated.card_entries`](10-IsSeparated.card_entries.md#frag-b2dec08f)
+- [`IsSeparated.odd_add_card_of_mem_entries`](11-IsSeparated.odd_add_card_of_mem_entries.md#frag-0abef1d2)
+- [`IsParam.add_lowering_mem`, `IsParam.neg_signs`](13-IsParam.add_lowering_mem-and-1-more.md#frag-a5be741b)
+- [`IsParam.exists_not_countsFor_iff_of_sign_ne`](14-IsParam.exists_not_countsFor_iff_of_sign_ne.md#frag-4f380ce8)
+- [`IsParam.card_le_card_insert`](17-IsParam.card_le_card_insert.md#frag-613129c3)
+- [`IsParam.isBlockRule_insert_of_down`](19-IsParam.isBlockRule_insert_of_down.md#frag-e36ff0eb)
+- [`IsParam.isBlockRule_neg_insert_of_up`](20-IsParam.isBlockRule_neg_insert_of_up.md#frag-9dad74c3)
 - [`gridCentres`](../Parameters.lean/30-gridCentres-and-1-more.md#frag-e15cb84e) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`descentCentres`](../Rows.lean/37-descentCentres.md#frag-bd6bc47d) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->

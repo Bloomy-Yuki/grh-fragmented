@@ -40,6 +40,7 @@ content_hash: c878e47e9bbf
 - [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`piPrime`](../PrimeNotation.lean/02-piPrime.md#frag-68d7abc5) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`formalParam`](04-formalParam.md#frag-c7b24b54)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 - [`primeNorm`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`piPrimeInt`](../PrimeNotation.lean/20-piPrimeInt.md#frag-fdc0cb97) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
@@ -48,8 +49,10 @@ content_hash: c878e47e9bbf
 - [`isSeriesGenerator_translatedY`](../IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 - [`rescale_translatedY_mem_of_mem_quadInt`](../InseparableDegree.lean/12-rescale_translatedY_mem_of_mem_quadInt.md#frag-ef41bb74) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
 - [`piPrime_mem_quadInt`](../PrimeNotation.lean/16-hasSum_div_pow_positivePartnerExponents-and-3-more.md#frag-ba1c6b2a) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
+- [`generator_mem`](../IntegralParameter.lean/09-generator_mem.md#frag-82e982a5) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 - [`mem_integralSeriesRing_iff_exists_subst_formalParam`, `congruencePart_subst_formalParam`, `constantCoeff_formalParam`, `coeff_one_formalParam`](06-constantCoeff_formalParam-and-3-more.md#frag-976cd7ff)
 - [`congruencePart`](../IntegralParameter.lean/21-congruencePart.md#frag-b4422d98) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
+- [`IsSeriesGenerator.subst_injective`](../IntegralParameter.lean/25-IsSeriesGenerator.subst_injective.md#frag-66fcf695) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 - [`congruencePart_rescale`, `congruencePart_congruencePart`, `coeff_congruencePart`](../IntegralParameter.lean/22-coeff_congruencePart-and-3-more.md#frag-3f3cc7a3) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 - [`constantCoeff_rescale`, `constantCoeff_subst_eq`](../IntegralParameter.lean/04-constantCoeff_rescale-and-2-more.md#frag-6dc18a04) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 - [`constantCoeff_seriesToCp`, `coeff_seriesToCp`](../IntegralParameter.lean/02-seriesToCp_eq_map-and-3-more.md#frag-47ad17b3) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
@@ -82,7 +85,7 @@ lemma exists_rescale_piPrime_formalParam_eq : ∃ g : (valRingCp p)⟦X⟧,
     coeff 1 g = piPrimeInt d ∧
     IsUnit (coeff (primeNorm d p) g) := by
 ```
-<sub>`frag:021cffa9` · L197–207 · uses [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`piPrime`](../PrimeNotation.lean/02-piPrime.md#frag-68d7abc5), [`formalParam`](04-formalParam.md#frag-c7b24b54), [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`primeNorm`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`piPrimeInt`](../PrimeNotation.lean/20-piPrimeInt.md#frag-fdc0cb97)</sub>
+<sub>`frag:021cffa9` · L197–207 · uses [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`piPrime`](../PrimeNotation.lean/02-piPrime.md#frag-68d7abc5), [`formalParam`](04-formalParam.md#frag-c7b24b54), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`primeNorm`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`piPrimeInt`](../PrimeNotation.lean/20-piPrimeInt.md#frag-fdc0cb97)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +130,7 @@ TODO(agent): one line saying what this block is.
     exact ((Nat.modEq_iff_exists_eq_add h_pos).1 h_mod.symm).imp fun i hi ↦ by simp [hi, mul_comm]
   exact ⟨g, hg, h_degree, hg₁, C.isUnit_coeff_primeNorm_of_rescale_formalParam_eq hg h_degree hg₁⟩
 ```
-<sub>`frag:0d2b0089` · L209–233 · uses [`isSeriesGenerator_formalParam`](05-isSeriesGenerator_formalParam.md#frag-25024017), [`piPrime`](../PrimeNotation.lean/02-piPrime.md#frag-68d7abc5), [`formalParam`](04-formalParam.md#frag-c7b24b54), [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`isSeriesGenerator_translatedY`](../IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b), [`rescale_translatedY_mem_of_mem_quadInt`](../InseparableDegree.lean/12-rescale_translatedY_mem_of_mem_quadInt.md#frag-ef41bb74), [`piPrime_mem_quadInt`](../PrimeNotation.lean/16-hasSum_div_pow_positivePartnerExponents-and-3-more.md#frag-ba1c6b2a), [`mem_integralSeriesRing_iff_exists_subst_formalParam`](06-constantCoeff_formalParam-and-3-more.md#frag-976cd7ff) +17 more</sub>
+<sub>`frag:0d2b0089` · L209–233 · uses [`isSeriesGenerator_formalParam`](05-isSeriesGenerator_formalParam.md#frag-25024017), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`piPrime`](../PrimeNotation.lean/02-piPrime.md#frag-68d7abc5), [`formalParam`](04-formalParam.md#frag-c7b24b54), [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`isSeriesGenerator_translatedY`](../IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b), [`rescale_translatedY_mem_of_mem_quadInt`](../InseparableDegree.lean/12-rescale_translatedY_mem_of_mem_quadInt.md#frag-ef41bb74), [`piPrime_mem_quadInt`](../PrimeNotation.lean/16-hasSum_div_pow_positivePartnerExponents-and-3-more.md#frag-ba1c6b2a) +20 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

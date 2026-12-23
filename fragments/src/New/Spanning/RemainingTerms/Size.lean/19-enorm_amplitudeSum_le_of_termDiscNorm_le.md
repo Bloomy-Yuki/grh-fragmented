@@ -38,10 +38,12 @@ content_hash: 474ae498842b
 
 **Depends on:**
 - [`IsStable`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8a125326) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`, `Classes`, `ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`termDiscNorm`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-7bf8cb0f) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`minorNorm`, `IsNearRepresentative`, `maxGauge`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-f7e38b01) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
-- [`Classes`, `ResidueGL`, `G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`termsOver`, `classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`amplitudeSum`, `amplitudeMajorant`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-343e4044) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`unipotentCovolume`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -50,6 +52,7 @@ content_hash: 474ae498842b
 - [`isNear_of_amplitudeMajorant_ne_zero`](18-isNear_of_amplitudeMajorant_ne_zero.md#frag-01dc8a28)
 - [`tsum_amplitudeMajorant_orbit_le`](../SchurOrbit.lean/31-tsum_amplitudeMajorant_orbit_le.md#frag-f35a8f34) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`enorm_amplitude_le`](../../Unfolding/CutoffIntegral.lean/04-enorm_amplitude_le.md#frag-b551edca) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [`IsNear.mul_of_mem_besselU0`](../../Unfolding/Terms.lean/28-IsNear.mul_of_mem_besselU0.md#frag-ae09a3b8) · `src/New/Spanning/Unfolding/Terms.lean`
 
 **Used by:**
 - [`enorm_amplitudeSum_le_orbitBound`](20-enorm_amplitudeSum_le_orbitBound.md#frag-2bb56b08)
@@ -86,7 +89,7 @@ lemma enorm_amplitudeSum_le_of_termDiscNorm_le (hT : S.IsStable T) {j : Fin (�
         ENNReal.ofReal (S.unipotentCovolume * S.orbitBound j (S.maxGauge j c c' γ))
       else 0 := by
 ```
-<sub>`frag:8f0e5d59` · L607–627 · uses [`IsStable`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8a125326), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`termDiscNorm`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-7bf8cb0f), [`minorNorm`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-f7e38b01), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`amplitudeSum`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-343e4044) +4 more</sub>
+<sub>`frag:8f0e5d59` · L607–627 · uses [`IsStable`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8a125326), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`termDiscNorm`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-7bf8cb0f), [`minorNorm`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-f7e38b01), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -151,7 +154,7 @@ TODO(agent): one line saying what this block is.
     _ = ∑' δ : X, ∑' γ : rep ⁻¹' {δ}, S.amplitudeMajorant .cut c c' γ := (tsum_fiberwise _ rep).symm
     _ ≤ _ := ENNReal.tsum_le_tsum fibre_le
 ```
-<sub>`frag:9e3856cf` · L629–673 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`termsOver.mul`](../../Unfolding/BesselLevelStructure.lean/10-classBasis_eq_latticeBasis_mul_classRep-and-5-more.md#frag-7dc00672), [`amplitudeMajorant`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-c32711a0), [`IsNearRepresentative`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-7e0802c6), [`unipotentCovolume`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91), [`orbitBound`](../OrbitSize.lean/02-cellRankSecondMoment-and-1-more.md#frag-a0d36886) +4 more</sub>
+<sub>`frag:9e3856cf` · L629–673 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`termsOver.mul`](../../Unfolding/BesselLevelStructure.lean/10-classBasis_eq_latticeBasis_mul_classRep-and-5-more.md#frag-7dc00672), [`amplitudeMajorant`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-c32711a0), [`IsNearRepresentative`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-7e0802c6) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

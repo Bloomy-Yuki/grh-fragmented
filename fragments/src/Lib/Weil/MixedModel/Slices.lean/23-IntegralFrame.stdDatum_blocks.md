@@ -45,7 +45,8 @@ content_hash: 251cd3c22ed4
 - [`IntegralFrame.isIntMatrix_iff_blocks`](21-IntegralFrame.isIntMatrix_iff_blocks.md#frag-473db55f)
 - [`IntegralFrame.blocks_mul_K`](22-IntegralFrame.blocks_mul_K.md#frag-ceee1d87)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`ReadsAt.homSlice_localDatum`](26-ReadsAt.homSlice_localDatum.md#frag-1428af14)
 <!-- /frag:links -->
 
 <a id="frag-e35682e0"></a>

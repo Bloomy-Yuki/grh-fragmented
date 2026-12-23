@@ -37,6 +37,8 @@ content_hash: 8b975b9bfdff
 
 **Depends on:**
 - [`middlePower`](07-middlePower.md#frag-be2e7c67)
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70)
 - [`form_stringPower`](06-form_stringPower.md#frag-21170b47)
 
@@ -62,7 +64,7 @@ lemma form_middlePower (hs : Odd s) : star Y.middlePower ⬝ᵥ V.J *ᵥ Y.middl
     Y.form_stringPower ⟨n, by omega⟩ ⟨n, by omega⟩
   rw [middlePower, show s / 2 = n by omega, h_form, ite_eq_left (by omega)]
 ```
-<sub>`frag:5ca5bc5d` · L206–214 · uses [`middlePower`](07-middlePower.md#frag-be2e7c67), [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70), [`form_stringPower`](06-form_stringPower.md#frag-21170b47)</sub>
+<sub>`frag:5ca5bc5d` · L206–214 · uses [`middlePower`](07-middlePower.md#frag-be2e7c67), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70), [`form_stringPower`](06-form_stringPower.md#frag-21170b47)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

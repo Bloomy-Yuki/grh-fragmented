@@ -37,8 +37,13 @@ content_hash: c4fb30a1c13b
 
 **Depends on:**
 - [`_root_.New.Variety.HasProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/36-_root_.New.Variety.HasProjEmbedding.md#frag-53144584) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`ThetaFamily.fibrePower`](12-instance-S-Scheme-F-Discrete-Over-S-HasLimit-F-and-3-more.md#frag-42acdaf4)
 - [`GraphClosure`](25-GraphClosure.md#frag-a566bbc4)
+- [`Variety.UniversalFamily`](11-Variety.UniversalFamily.md#frag-c3a3f954)
+- [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -55,7 +60,7 @@ TODO(agent): one line saying what this block is.
 /-- The abelian scheme of a theta family is projective over the base, by its embedding. -/
 instance : HasProjEmbedding X.total.hom := ⟨X.embeds⟩
 ```
-<sub>`frag:303f4ab0` · L965–966 · uses [`_root_.New.Variety.HasProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/36-_root_.New.Variety.HasProjEmbedding.md#frag-53144584)</sub>
+<sub>`frag:303f4ab0` · L965–966 · uses [`_root_.New.Variety.HasProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/36-_root_.New.Variety.HasProjEmbedding.md#frag-53144584), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -77,7 +82,7 @@ TODO(agent): one line saying what this block is.
 /-- A fibre power of the abelian scheme of a theta family is projective over the base. -/
 instance : HasProjEmbedding (X.fibrePower κ).hom := .of_isClosedImmersion_pi (𝟙 _)
 ```
-<sub>`frag:e559feab` · L969–970 · uses [`_root_.New.Variety.HasProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/36-_root_.New.Variety.HasProjEmbedding.md#frag-53144584), [`ThetaFamily.fibrePower`](12-instance-S-Scheme-F-Discrete-Over-S-HasLimit-F-and-3-more.md#frag-42acdaf4)</sub>
+<sub>`frag:e559feab` · L969–970 · uses [`_root_.New.Variety.HasProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/36-_root_.New.Variety.HasProjEmbedding.md#frag-53144584), [`ThetaFamily.fibrePower`](12-instance-S-Scheme-F-Discrete-Over-S-HasLimit-F-and-3-more.md#frag-42acdaf4), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +105,7 @@ TODO(agent): one line saying what this block is.
 powers. -/
 instance (C : U.GraphClosure γ ν) : HasProjEmbedding C.scheme.hom := .of_isClosedImmersion_pi C.incl
 ```
-<sub>`frag:6f40a5ba` · L973–975 · uses [`GraphClosure`](25-GraphClosure.md#frag-a566bbc4), [`_root_.New.Variety.HasProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/36-_root_.New.Variety.HasProjEmbedding.md#frag-53144584)</sub>
+<sub>`frag:6f40a5ba` · L973–975 · uses [`GraphClosure`](25-GraphClosure.md#frag-a566bbc4), [`Variety.UniversalFamily`](11-Variety.UniversalFamily.md#frag-c3a3f954), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`_root_.New.Variety.HasProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/36-_root_.New.Variety.HasProjEmbedding.md#frag-53144584)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

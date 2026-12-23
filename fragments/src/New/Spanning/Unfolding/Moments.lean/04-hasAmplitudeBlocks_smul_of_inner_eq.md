@@ -38,6 +38,9 @@ content_hash: 26104a822ca6
 
 **Depends on:**
 - [`ResidueGL`, `Classes`, `BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasAmplitudeBlocks`](03-HasAmplitudeBlocks.md#frag-5e50768d)
 - [`unipotentCovolume`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -82,7 +85,7 @@ lemma hasAmplitudeBlocks_smul_of_inner_eq {c : ℝ} (hc : 0 < c)
   push_cast
   field [ofReal_ne_zero.2 hc.ne']
 ```
-<sub>`frag:3c27b6af` · L103–127 · uses [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`HasAmplitudeBlocks`](03-HasAmplitudeBlocks.md#frag-5e50768d), [`unipotentCovolume`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91), [`unipotentCovolume_pos`](../Setup.lean/32-unipotentCovolume_pos.md#frag-14ad27aa)</sub>
+<sub>`frag:3c27b6af` · L103–127 · uses [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`HasAmplitudeBlocks`](03-HasAmplitudeBlocks.md#frag-5e50768d) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

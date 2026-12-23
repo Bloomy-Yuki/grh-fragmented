@@ -39,12 +39,14 @@ content_hash: 359df58ce269
 **Depends on:**
 - [`New.IsBaseChangeMaps`](14-New.IsBaseChangeMaps.md#frag-69fb6527)
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`twistedNorm`](../Defs.lean/02-twistedNorm.md#frag-36398821) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 - [`galoisGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-986e42fa) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 - [`New.IsBaseChangeMaps.twistedNorm_conj`](18-New.IsBaseChangeMaps.twistedNorm_conj.md#frag-885c9d96)
 - [`map_twistedNorm`](../Defs.lean/07-map_twistedNorm.md#frag-3da732c4) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 
 **Used by:**
+- [`New.exists_isMatchingRoots`](22-New.exists_isMatchingRoots.md#frag-64fef051)
 - [`New.IsMatchingRoots.exists_bijOn_of_ne_zero`](23-New.IsMatchingRoots.exists_bijOn_of_ne_zero.md#frag-3d14514e)
 <!-- /frag:links -->
 
@@ -62,7 +64,7 @@ private lemma New.IsBaseChangeMaps.semiconjBy_twistedNorm [IsGalois E E']
     (H : New.IsBaseChangeMaps σ j ω e) (δ : U (1 : Matrix n n E')) :
     SemiconjBy δ (ω (twistedNorm ω (finrank E E') δ)) (twistedNorm ω (finrank E E') δ) := by
 ```
-<sub>`frag:eba78025` · L738–741 · uses [`New.IsBaseChangeMaps`](14-New.IsBaseChangeMaps.md#frag-69fb6527), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`twistedNorm`](../Defs.lean/02-twistedNorm.md#frag-36398821)</sub>
+<sub>`frag:eba78025` · L738–741 · uses [`New.IsBaseChangeMaps`](14-New.IsBaseChangeMaps.md#frag-69fb6527), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`twistedNorm`](../Defs.lean/02-twistedNorm.md#frag-36398821)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +91,7 @@ TODO(agent): one line saying what this block is.
   simpa [← H.map_apply_eq_galoisGf, ← map_twistedNorm e H.map_apply_eq_galoisGf,
     map_twistedNorm ω (fun _ ↦ rfl), mul_assoc] using h_conj
 ```
-<sub>`frag:32e7d09d` · L743–749 · uses [`twistedNorm`](../Defs.lean/02-twistedNorm.md#frag-36398821), [`galoisGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-986e42fa), [`New.IsBaseChangeMaps.twistedNorm_conj`](18-New.IsBaseChangeMaps.twistedNorm_conj.md#frag-885c9d96), [`map_twistedNorm`](../Defs.lean/07-map_twistedNorm.md#frag-3da732c4)</sub>
+<sub>`frag:32e7d09d` · L743–749 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`twistedNorm`](../Defs.lean/02-twistedNorm.md#frag-36398821), [`galoisGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-986e42fa), [`New.IsBaseChangeMaps.twistedNorm_conj`](18-New.IsBaseChangeMaps.twistedNorm_conj.md#frag-885c9d96), [`map_twistedNorm`](../Defs.lean/07-map_twistedNorm.md#frag-3da732c4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

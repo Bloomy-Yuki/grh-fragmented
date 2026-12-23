@@ -38,6 +38,8 @@ content_hash: b46a936421f3
 
 **Depends on:**
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`RowChoice`, `shortRows`, `FlatIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-1a88803d) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`Φ`, `E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`DetIndex`, `FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-f309a0a9) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
@@ -79,7 +81,7 @@ lemma sqrt_weylNormSq_smul_eval_stackedDetProdCoords_le (j : D.LiftIndex) (i : D
     √(weylNormSq (σ ∘ eval z ∘ (H • stackedDetProdCoords j i (D.shortRows i)))) ≤
       √((H : ℝ) ^ 2 * (D.M ^ 9) ^ ((12 * D.m + 1) * q)) := by
 ```
-<sub>`frag:f2fba9c5` · L414–425 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`RowChoice`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-1a88803d), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`DetIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-f309a0a9), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`AddedIndex`](../LineCoordinates.lean/13-RowChoice.classRep-and-6-more.md#frag-9f253293), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`weylNormSq`](../../../../Lib/GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e) +2 more</sub>
+<sub>`frag:f2fba9c5` · L414–425 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`RowChoice`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-1a88803d), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`DetIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-f309a0a9), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`AddedIndex`](../LineCoordinates.lean/13-RowChoice.classRep-and-6-more.md#frag-9f253293) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +117,7 @@ TODO(agent): one line saying what this block is.
   · simp
   · exact D.le_of_hasLogBound
 ```
-<sub>`frag:e09b7672` · L427–442 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`FlatIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-63cd4156), [`shortRows`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-f05cf9f1), [`shortBasisConst`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/39-shortBasisConst.md#frag-809eac6f), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`exists_short_basis_stdSpace`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/41-exists_short_basis_stdSpace.md#frag-1a34c2e7), [`conductor_mem_differentIdeal`](../../../Derivatives/Field/PrimeDecomposition.lean/17-relDifferentGen_dvd_q1-and-5-more.md#frag-f23f5245), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) +7 more</sub>
+<sub>`frag:e09b7672` · L427–442 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FlatIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-63cd4156), [`shortRows`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-f05cf9f1), [`shortBasisConst`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/39-shortBasisConst.md#frag-809eac6f), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`exists_short_basis_stdSpace`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/41-exists_short_basis_stdSpace.md#frag-1a34c2e7) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

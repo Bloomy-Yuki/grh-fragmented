@@ -42,6 +42,7 @@ content_hash: 3af940b0ca73
 - [`isCompact_intGL`](../../../Adelic/Unitary/Defs.lean/08-GL_ext_evalAt-and-4-more.md#frag-5d3f3085) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`isCompact_Ô`](../../../Adelic/Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-3b5e70ed) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Variety.isOpen_congruenceGL_span`](../../../Adelic/Unitary/CongruenceLevels.lean/10-Variety.isOpen_congruenceGL_span.md#frag-460d895a) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
+- [`_root_.IsCompact.relIndex_ne_zero`](../../../Adelic/Hecke/Basic.lean/10-finite_quotient_image_of_isCompact-and-1-more.md#frag-e3001e09) · `src/Lib/Adelic/Hecke/Basic.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -72,7 +73,7 @@ end TowerLevels
 
 end
 ```
-<sub>`frag:a76c9150` · L977–992 · uses [`levelGU`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`isCompact_intGL`](../../../Adelic/Unitary/Defs.lean/08-GL_ext_evalAt-and-4-more.md#frag-5d3f3085), [`isCompact_Ô`](../../../Adelic/Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-3b5e70ed), [`Variety.isOpen_congruenceGL_span`](../../../Adelic/Unitary/CongruenceLevels.lean/10-Variety.isOpen_congruenceGL_span.md#frag-460d895a)</sub>
+<sub>`frag:a76c9150` · L977–992 · uses [`levelGU`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`isCompact_intGL`](../../../Adelic/Unitary/Defs.lean/08-GL_ext_evalAt-and-4-more.md#frag-5d3f3085), [`isCompact_Ô`](../../../Adelic/Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-3b5e70ed), [`Variety.isOpen_congruenceGL_span`](../../../Adelic/Unitary/CongruenceLevels.lean/10-Variety.isOpen_congruenceGL_span.md#frag-460d895a), [`_root_.IsCompact.relIndex_ne_zero`](../../../Adelic/Hecke/Basic.lean/10-finite_quotient_image_of_isCompact-and-1-more.md#frag-e3001e09)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

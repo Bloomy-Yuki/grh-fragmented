@@ -44,10 +44,11 @@ content_hash: 70ec55c66ee4
 - [`ω`, `vacElem`, `finCoord`, `𝒮`, `ϱ` …](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`move`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`vecAtPoint`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`archCoords`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-7ff2699d) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`New.Parameters.one_le_norm_archCoords_sub`](11-New.Parameters.one_le_norm_archCoords_sub.md#frag-b6ce2795)
 - [`tsum_le_of_separated`](../../../../Lib/General/Analysis/PackingAndSobolev.lean/03-tsum_le_of_separated.md#frag-dd2d01ec) · `src/Lib/General/Analysis/PackingAndSobolev.lean`
-- [`vecAtPoint`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`vacuumFn`](../../../../Lib/Weil/Construction/WeilData.lean/06-vacuumFn.md#frag-8520e30c) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`vecAtPoint_move`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/12-vecAtPoint_move.md#frag-b4d3eff7) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`dataInner_omega_vacElem_rho`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/19-norm_omega_le-and-2-more.md#frag-80cf4050) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -151,7 +152,7 @@ TODO(agent): one line saying what this block is.
   rw [← exp_nat_mul, ← exp_add, ← exp_add, ← exp_nat_mul, exp_le_exp]
   simpa [D] using sqrt_mul_sq_add_le_of_le (d := P.d) h_dim
 ```
-<sub>`frag:0c8ae358` · L412–457 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`move`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`finCoord`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-910d6df3), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`New.Parameters.one_le_norm_archCoords_sub`](11-New.Parameters.one_le_norm_archCoords_sub.md#frag-b6ce2795), [`tsum_le_of_separated`](../../../../Lib/General/Analysis/PackingAndSobolev.lean/03-tsum_le_of_separated.md#frag-dd2d01ec) +21 more</sub>
+<sub>`frag:0c8ae358` · L412–457 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`move`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`finCoord`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-910d6df3), [`vecAtPoint`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`archCoords`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-7ff2699d) +22 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

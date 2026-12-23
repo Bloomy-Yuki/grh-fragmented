@@ -44,6 +44,7 @@ content_hash: 919d1cdf26d1
 - [`HCParam.IsKHighest.isKDominant_of_isUnitaryRep`](../KernelFixes.lean/12-HCParam.IsKHighest.isKDominant_of_isUnitaryRep.md#frag-8b296c40) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`integratedRep_eq_zero_of_notMem_rootCone`](../KernelFixes.lean/13-integratedRep_eq_zero_of_notMem_rootCone.md#frag-bdc17fa1) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`coeff_eq_dsCoeff_of_isKHighest`](../KernelFixes.lean/17-coeff_eq_dsCoeff_of_isKHighest.md#frag-4c2202a6) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`polyMatrixCoeff_paddedMinorProd_ne_zero_and_bounded`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/05-polyMatrixCoeff_paddedMinorProd_ne_zero_and_bounded.md#frag-0ccceef4) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 <!-- /frag:links -->
 
 <a id="frag-a37dd0a0"></a>

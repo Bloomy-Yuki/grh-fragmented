@@ -38,14 +38,18 @@ content_hash: 470207b66687
 
 **Depends on:**
 - [`PlaceData.IsCut`](02-PlaceData.headDensity-and-9-more.md#frag-e97cb293)
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form.G`, `Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658) · `src/New/Spanning/Frames/Levels.lean`
-- [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-6b2d27f5) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
 - [`Gauge.leadingMinor_mem_ofSize_of_besselOrbitalIntegral_ne_zero`](12-Gauge.leadingMinor_mem_ofSize_of_besselOrbitalIntegral_ne_ze.md#frag-9efae15a)
 - [`Gauge.hasMatrixSize_of_ne_zero`](14-Gauge.hasMatrixSize_of_ne_zero.md#frag-775c2206)
 - [`Gauge.isPairingKernel_frameCorrelation`](16-Gauge.isPairingKernel_frameCorrelation.md#frag-f08aa4dc)
+- [`prod_mem_of_formMajorant_ne_zero`](../FiniteDepth.lean/08-prod_mem_of_formMajorant_ne_zero.md#frag-1390bb0e) · `src/New/Spanning/Frames/FiniteDepth.lean`
 - [`Gauge.formMajorant_sq_le_of_hasDeepVector`](../Gains.lean/10-Gauge.formMajorant_sq_le_of_hasDeepVector.md#frag-8ca5617c) · `src/New/Spanning/Frames/Gains.lean`
 <!-- /frag:links -->
 
@@ -64,7 +68,7 @@ theorem PlaceData.IsCut.isNear_of_ne_zero (hk : F.IsCut W) (h : W x ≠ 0) : F.I
   obtain ⟨u, hu, hu_box⟩ : ∃ u ∈ T.besselU, u * x ∈ F.boxSet := hk.exists_mul_mem_box h
   exact ⟨u, mem_partialUnitriangularGroup_of_mem_besselU hu, hu_box⟩
 ```
-<sub>`frag:9bb922c2` · L276–280 · uses [`PlaceData.IsCut`](02-PlaceData.headDensity-and-9-more.md#frag-e97cb293), [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658), [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5), [`_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-6b2d27f5)</sub>
+<sub>`frag:9bb922c2` · L276–280 · uses [`PlaceData.IsCut`](02-PlaceData.headDensity-and-9-more.md#frag-e97cb293), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658), [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5), [`_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-6b2d27f5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

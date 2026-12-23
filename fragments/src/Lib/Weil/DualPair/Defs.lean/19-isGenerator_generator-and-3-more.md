@@ -41,6 +41,7 @@ content_hash: 6c3834966a65
 
 **Depends on:**
 - [`IsGenerator`](16-IsGenerator.md#frag-bdb0d617)
+- [`Modulus`](11-Modulus.md#frag-3acaf0aa)
 - [`generator`](18-generator.md#frag-c5fea6a4)
 - [`exists_generator`](17-exists_generator.md#frag-e4fde767)
 - [`places`, `reduction`](12-ResidueRing-and-5-more.md#frag-06262d03)
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma isGenerator_generator : 𝔪.IsGenerator 𝔪.generator := 𝔪.exists_generator.choose_spec
 ```
-<sub>`frag:fbbb9954` · L371–371 · uses [`IsGenerator`](16-IsGenerator.md#frag-bdb0d617), [`generator`](18-generator.md#frag-c5fea6a4), [`exists_generator`](17-exists_generator.md#frag-e4fde767)</sub>
+<sub>`frag:fbbb9954` · L371–371 · uses [`IsGenerator`](16-IsGenerator.md#frag-bdb0d617), [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`generator`](18-generator.md#frag-c5fea6a4), [`exists_generator`](17-exists_generator.md#frag-e4fde767)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +121,7 @@ TODO(agent): one line saying what this block is.
 lemma isConjDisjoint_places : 𝔪.places.IsConjDisjoint :=
   Set.disjoint_left.2 𝔪.not_le_star
 ```
-<sub>`frag:e3975637` · L374–376 · uses [`places`](12-ResidueRing-and-5-more.md#frag-06262d03)</sub>
+<sub>`frag:e3975637` · L374–376 · uses [`places`](12-ResidueRing-and-5-more.md#frag-06262d03), [`Modulus`](11-Modulus.md#frag-3acaf0aa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -144,7 +145,7 @@ TODO(agent): one line saying what this block is.
 lemma reduction_algebraMap (a : 𝓞 E) : 𝔪.reduction (algebraMap (𝓞 E) (Ô E) a) = a :=
   (exists_reduction_and_idele_generator 𝔪.ne_bot).choose_spec.left a
 ```
-<sub>`frag:3747db09` · L379–382 · uses [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`exists_reduction_and_idele_generator`](../../../Adelic/Adeles/LocalFactors.lean/05-exists_reduction_and_idele_generator.md#frag-8e407d63)</sub>
+<sub>`frag:3747db09` · L379–382 · uses [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39), [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`exists_reduction_and_idele_generator`](../../../Adelic/Adeles/LocalFactors.lean/05-exists_reduction_and_idele_generator.md#frag-8e407d63)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -167,7 +168,7 @@ lemma reduction_surjective : Surjective 𝔪.reduction := by
   rintro ⟨a⟩
   exact ⟨algebraMap (𝓞 E) (Ô E) a, 𝔪.reduction_algebraMap a⟩
 ```
-<sub>`frag:0fd6a855` · L385–387 · uses [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduction_algebraMap`](#frag-3747db09)</sub>
+<sub>`frag:0fd6a855` · L385–387 · uses [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39), [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduction_algebraMap`](#frag-3747db09)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

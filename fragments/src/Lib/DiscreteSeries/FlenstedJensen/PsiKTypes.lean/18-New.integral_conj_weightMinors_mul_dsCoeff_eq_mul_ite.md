@@ -38,6 +38,7 @@ content_hash: aa30b4054f0c
 
 **Depends on:**
 - [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`IsKDominant`](../Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`lowestKType`, `dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
@@ -74,7 +75,7 @@ private theorem New.integral_conj_weightMinors_mul_dsCoeff_eq_mul_ite (hg : l.Ha
       l.lowestKType.kTypeNormSq * (l.dsCoeff x * l.dsCoeff b) *
         if ν = l.lowestKType then 1 else 0 := by
 ```
-<sub>`frag:eb7a6e5a` · L468–477 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`IsKDominant`](../Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam.rootCone`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0fc7589d), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e) +1 more</sub>
+<sub>`frag:eb7a6e5a` · L468–477 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`IsKDominant`](../Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam.rootCone`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0fc7589d), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +113,7 @@ TODO(agent): one line saying what this block is.
         (eventually_integral_conj_weightMinors_mul_dsCoeff hg x hν h_cone)
   exact congrFun (AnalyticOnNhd.eq_of_eventuallyEq (fun t _ ↦ hP t) (fun t _ ↦ hQ t) h_near) 1
 ```
-<sub>`frag:8eec58e7` · L479–496 · uses [`exists_analytic_path`](../../Holomorphic/HighestVectorExtension.lean/11-exists_analytic_path.md#frag-cceb0fac), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`haarK`](../Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`New.analyticAt_integral_conj_weightMinors_mul_dsCoeff`](13-New.analyticAt_integral_conj_weightMinors_mul_dsCoeff.md#frag-4ba0ddce), [`HCParam.analyticAt_dsCoeff`](../CasimirEigenfunction.lean/06-HCParam.analyticAt_dsCoeff.md#frag-5ff409ca) +2 more</sub>
+<sub>`frag:8eec58e7` · L479–496 · uses [`exists_analytic_path`](../../Holomorphic/HighestVectorExtension.lean/11-exists_analytic_path.md#frag-cceb0fac), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`haarK`](../Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`New.analyticAt_integral_conj_weightMinors_mul_dsCoeff`](13-New.analyticAt_integral_conj_weightMinors_mul_dsCoeff.md#frag-4ba0ddce) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

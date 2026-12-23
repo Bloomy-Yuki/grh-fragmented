@@ -37,6 +37,7 @@ content_hash: d4bf16c135fb
 
 **Depends on:**
 - [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`map`](15-map.md#frag-239ea9df)
 - [`H`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -67,7 +68,7 @@ lemma isCohomEquiv_of_le {U' U : Subfunctor V} (h_le : U' ≤ U)
     (h_dense : IsCohomDense F (U'.preimage U.ι)) :
     IsCohomEquiv F (map (𝟙 V) h_le) := by
 ```
-<sub>`frag:ec874201` · L353–357 · uses [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`map`](15-map.md#frag-239ea9df)</sub>
+<sub>`frag:ec874201` · L353–357 · uses [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`map`](15-map.md#frag-239ea9df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
   convert isCohomEquiv_quotient_of_acyclic (shortExact_triple U.ι U').2
       fun n x ↦ (h_acyclic n).1 x 0 <;> congr <;> simp_all
 ```
-<sub>`frag:939554a1` · L359–366 · uses [`H`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`relFreeAb`](../Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`relFreeAb.isCohomEquiv_iff_subsingleton_rel`](02-relFreeAb.shortExact-and-2-more.md#frag-f5053368), [`isCohomEquiv`](../DenseSubfunctors.lean/05-isCohomEquiv.md#frag-5c54ce0d), [`isCohomEquiv_quotient_of_acyclic`](../../../General/Algebra/LongExactSequences.lean/25-isCohomEquiv_quotient_of_acyclic.md#frag-0e870ede), [`shortExact_triple`](17-shortExact_triple.md#frag-2bc8f3ac)</sub>
+<sub>`frag:939554a1` · L359–366 · uses [`H`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`relFreeAb`](../Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`relFreeAb.isCohomEquiv_iff_subsingleton_rel`](02-relFreeAb.shortExact-and-2-more.md#frag-f5053368), [`isCohomEquiv`](../DenseSubfunctors.lean/05-isCohomEquiv.md#frag-5c54ce0d), [`isCohomEquiv_quotient_of_acyclic`](../../../General/Algebra/LongExactSequences.lean/25-isCohomEquiv_quotient_of_acyclic.md#frag-0e870ede), [`shortExact_triple`](17-shortExact_triple.md#frag-2bc8f3ac)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

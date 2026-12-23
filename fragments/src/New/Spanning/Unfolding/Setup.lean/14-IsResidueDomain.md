@@ -36,6 +36,8 @@ content_hash: bd597dfbb575
 **Source:** [`src/New/Spanning/Unfolding/Setup.lean` L457–465](../../../../../../src/New/Spanning/Unfolding/Setup.lean#L457-L465) · **File overview:** [Setup.lean](README.md)
 
 **Depends on:**
+- [`Filling`](02-Filling.md#frag-3ff070d0)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`levelMultiples`](13-translateByClassReps-and-5-more.md#frag-d66ce443)
 
 **Used by:**
@@ -71,7 +73,7 @@ structure IsResidueDomain (D : Set (InfinitePlace E → ℂ)) : Prop where
   /-- Every tuple has exactly one translate by `M 𝓞_E` in `D`. -/
   existsUnique_add_mem (w : InfinitePlace E → ℂ) : ∃! l : S.levelMultiples, l.val + w ∈ D
 ```
-<sub>`frag:61caf3cc` · L457–465 · uses [`levelMultiples`](13-translateByClassReps-and-5-more.md#frag-d66ce443)</sub>
+<sub>`frag:61caf3cc` · L457–465 · uses [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`levelMultiples`](13-translateByClassReps-and-5-more.md#frag-d66ce443)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

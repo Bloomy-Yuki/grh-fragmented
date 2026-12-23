@@ -38,7 +38,9 @@ content_hash: 116ae5ab69b3
 
 **Depends on:**
 - [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
-- [`letterTeich`, `letterFrob`](05-Letter-and-5-more.md#frag-2b634752)
+- [`letterTeich`, `Letter`, `letterFrob`](05-Letter-and-5-more.md#frag-2b634752)
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`FrobGroup.phi_pow_smul`](../KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-e34223e0) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 
 **Used by:**
@@ -64,7 +66,7 @@ lemma phi_pow_smul_letterTeich :
     map_teichmuller]
   simp
 ```
-<sub>`frag:0631bc8c` · L508–515 · uses [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`letterTeich`](05-Letter-and-5-more.md#frag-2b634752), [`letterFrob`](05-Letter-and-5-more.md#frag-880bf157), [`FrobGroup.phi_pow_smul`](../KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-e34223e0)</sub>
+<sub>`frag:0631bc8c` · L508–515 · uses [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`letterTeich`](05-Letter-and-5-more.md#frag-2b634752), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Letter`](05-Letter-and-5-more.md#frag-4adbc929), [`letterFrob`](05-Letter-and-5-more.md#frag-880bf157), [`FrobGroup.phi_pow_smul`](../KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-e34223e0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

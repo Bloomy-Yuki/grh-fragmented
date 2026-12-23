@@ -43,6 +43,7 @@ content_hash: b0b83987a5cf
 
 **Used by:**
 - [`IsSqZeroExt.surjective_specMap`](07-IsSqZeroExt.surjective_specMap.md#frag-a1f7e648)
+- [`exists_isEtaleChart`](09-exists_isEtaleChart.md#frag-9b1f957d)
 <!-- /frag:links -->
 
 <a id="frag-51dc860d"></a>

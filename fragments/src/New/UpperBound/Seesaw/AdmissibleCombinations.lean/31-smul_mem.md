@@ -41,7 +41,8 @@ content_hash: 17211ed41b99
 - [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`embValRing`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`smul_schrodingerOp_mem_standardData`](../../Kernels/ThetaLiftGauge.lean/16-smul_schrodingerOp_mem_standardData.md#frag-9b6c88a1) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 <!-- /frag:links -->
 
 <a id="frag-fdad1631"></a>

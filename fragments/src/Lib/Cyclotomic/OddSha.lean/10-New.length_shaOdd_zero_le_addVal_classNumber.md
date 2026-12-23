@@ -47,6 +47,7 @@ content_hash: a7c0cd5c4e64
 - [`mem_selmerModule_iff`](../../ClassField/GaloisCohomology/TameSelmerCocycles.lean/02-mem_selmerModule_iff.md#frag-76240ec2) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
 - [`tateTwist`](../../GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-56d006e3) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`placesDividing`](../../GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
+- [`FinPlace.isPlaceOver_placeOver`](../../ClassField/Places/ValuationSubrings.lean/11-FinPlace.isPlaceOver_placeOver.md#frag-a058cfc1) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`OddPart.length_le_of_detecting_points`](../../General/Algebra/FittingIdealsAndLengths.lean/14-OddPart.length_le_of_detecting_points.md#frag-e4537776) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 
 **Used by:**
@@ -134,7 +135,7 @@ TODO(agent): one line saying what this block is.
     _ ≤ addVal O (classNumber E) :=
       addVal_le_iff_dvd.mpr (Nat.cast_dvd_cast (by simpa [iInf_of_isEmpty] using h_dvd))
 ```
-<sub>`frag:b039c7d5` · L338–360 · uses [`OddPart.exists_detecting_points_hom`](../../ClassField/Global/ExistenceTheorem.lean/36-OddPart.exists_detecting_points_hom.md#frag-b4c72940), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`QuotSpan`](../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`shaOdd`](../../GaloisRep/Main/SelmerModules.lean/12-shaOdd.md#frag-32464a5f), [`mem_shaOdd`](../../GaloisRep/Main/SelmerModules.lean/13-mem_shaOdd.md#frag-c91ab9c3), [`mem_selmerModule_iff`](../../ClassField/GaloisCohomology/TameSelmerCocycles.lean/02-mem_selmerModule_iff.md#frag-76240ec2), [`tateTwist`](../../GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-56d006e3) +2 more</sub>
+<sub>`frag:b039c7d5` · L338–360 · uses [`OddPart.exists_detecting_points_hom`](../../ClassField/Global/ExistenceTheorem.lean/36-OddPart.exists_detecting_points_hom.md#frag-b4c72940), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`QuotSpan`](../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`shaOdd`](../../GaloisRep/Main/SelmerModules.lean/12-shaOdd.md#frag-32464a5f), [`mem_shaOdd`](../../GaloisRep/Main/SelmerModules.lean/13-mem_shaOdd.md#frag-c91ab9c3), [`mem_selmerModule_iff`](../../ClassField/GaloisCohomology/TameSelmerCocycles.lean/02-mem_selmerModule_iff.md#frag-76240ec2), [`tateTwist`](../../GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-56d006e3) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

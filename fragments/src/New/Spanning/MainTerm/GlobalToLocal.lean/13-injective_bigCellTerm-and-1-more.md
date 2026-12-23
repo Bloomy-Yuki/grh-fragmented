@@ -37,9 +37,13 @@ content_hash: ddea26315b74
 
 **Depends on:**
 - [`G`, `ratMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`entrySet`](../FillingLevel.lean/04-entrySet-and-1-more.md#frag-77cc44fe) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`padTuple`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-ed7f21dc) · `src/Lib/General/Measure/IntegralOperators.lean`
 - [`big_cell_unique`](../../../../Lib/DiscreteSeries/Bruhat/BigCell.lean/15-big_cell_unique.md#frag-540407b7) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
+- [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`weylElem_congr`](../../../../Lib/DiscreteSeries/Bruhat/BigCell.lean/06-weylElem_congr-and-1-more.md#frag-a133f413) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 
 **Used by:**
@@ -64,7 +68,7 @@ lemma injective_bigCellTerm {σ : S.G E} (hσ : σ ∈ floorGroup 𝔰.ϱ) (t : 
       i.2.1.val * (weylElem 𝔰.ϱ (padTuple (fun a : Fin 𝔰.ϱ ↦ (i.1 a).val) t) * σ) * i.2.2.val⁻¹ :=
   fun _ _ h ↦ by simpa [Prod.ext_iff, funext_iff, padTuple] using big_cell_unique hσ h
 ```
-<sub>`frag:9549321a` · L336–342 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`entrySet`](../FillingLevel.lean/04-entrySet-and-1-more.md#frag-77cc44fe), [`ratMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`padTuple`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-ed7f21dc), [`big_cell_unique`](../../../../Lib/DiscreteSeries/Bruhat/BigCell.lean/15-big_cell_unique.md#frag-540407b7)</sub>
+<sub>`frag:9549321a` · L336–342 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`entrySet`](../FillingLevel.lean/04-entrySet-and-1-more.md#frag-77cc44fe), [`ratMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221), [`padTuple`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-ed7f21dc), [`big_cell_unique`](../../../../Lib/DiscreteSeries/Bruhat/BigCell.lean/15-big_cell_unique.md#frag-540407b7) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +95,7 @@ lemma weylElem_padTuple (p : ℕ → Eˣ) (t : Eˣ) :
 
 end
 ```
-<sub>`frag:5b962712` · L345–351 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`padTuple`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-ed7f21dc), [`weylElem_congr`](../../../../Lib/DiscreteSeries/Bruhat/BigCell.lean/06-weylElem_congr-and-1-more.md#frag-a133f413)</sub>
+<sub>`frag:5b962712` · L345–351 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`padTuple`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-ed7f21dc), [`weylElem_congr`](../../../../Lib/DiscreteSeries/Bruhat/BigCell.lean/06-weylElem_congr-and-1-more.md#frag-a133f413)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

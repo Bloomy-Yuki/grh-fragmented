@@ -37,6 +37,10 @@ content_hash: b449ac1390c8
 
 **Depends on:**
 - [`IsChosen`](02-piM-and-2-more.md#frag-9ca29f13)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`chiMLocalRoot`](07-chiMLocalRoot.md#frag-1c6ee304)
 - [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`exists_mulChar_orderOf_eq_sq_of_isChosen`](06-exists_mulChar_orderOf_eq_sq_of_isChosen.md#frag-c46544ae)
@@ -58,7 +62,7 @@ lemma orderOf_chiMLocalRoot (hw : D.IsChosen w) :
     orderOf (D.chiMLocalRoot hw) = P.q₂ D.towerExp ^ 2 :=
   (D.exists_mulChar_orderOf_eq_sq_of_isChosen hw).choose_spec
 ```
-<sub>`frag:322fb68b` · L167–169 · uses [`IsChosen`](02-piM-and-2-more.md#frag-9ca29f13), [`chiMLocalRoot`](07-chiMLocalRoot.md#frag-1c6ee304), [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567), [`exists_mulChar_orderOf_eq_sq_of_isChosen`](06-exists_mulChar_orderOf_eq_sq_of_isChosen.md#frag-c46544ae)</sub>
+<sub>`frag:322fb68b` · L167–169 · uses [`IsChosen`](02-piM-and-2-more.md#frag-9ca29f13), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`chiMLocalRoot`](07-chiMLocalRoot.md#frag-1c6ee304), [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567), [`exists_mulChar_orderOf_eq_sq_of_isChosen`](06-exists_mulChar_orderOf_eq_sq_of_isChosen.md#frag-c46544ae)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

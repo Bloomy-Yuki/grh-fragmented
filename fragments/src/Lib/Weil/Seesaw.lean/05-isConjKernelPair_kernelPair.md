@@ -69,7 +69,7 @@ theorem isConjKernelPair_kernelPair {d : Bool} [Nonempty n]
     (h_gap_d : ∀ w : InfinitePlace E, (toHCParam s (negIf d l w)).HasLargeGap 0) :
     IsConjKernelPair (kernelPair l s) := by
 ```
-<sub>`frag:84fda2c9` · L151–158 · uses [`WeilData`](../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`toHCParam`](../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`negIf`](../Lift.lean/08-negIf.md#frag-01f81255), [`IsConjKernelPair`](04-IsConjKernelPair-and-1-more.md#frag-2fb1d4bc), [`kernelPair`](02-kernelPair-and-2-more.md#frag-c07c7890)</sub>
+<sub>`frag:84fda2c9` · L151–158 · uses [`WeilData`](../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`toHCParam`](../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`negIf`](../Lift.lean/08-negIf.md#frag-01f81255), [`IsConjKernelPair`](04-IsConjKernelPair-and-1-more.md#frag-2fb1d4bc), [`kernelPair`](02-kernelPair-and-2-more.md#frag-c07c7890), [`HasLargeGap`](../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

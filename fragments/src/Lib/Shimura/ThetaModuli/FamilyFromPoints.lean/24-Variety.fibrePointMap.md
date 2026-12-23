@@ -39,6 +39,7 @@ content_hash: 3c4b6dfbf6dd
 - [`CMBase`](../../Uniformisation/AdelicFrames.lean/02-CMBase.md#frag-92afa7d9) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`ModuleObj`](../../AbelianScheme/Basic.lean/03-ModuleObj.md#frag-97bb3d1b) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`isGroupBaseChange_counit`](../../AbelianScheme/Pairings.lean/06-isGroupBaseChange_counit.md#frag-220c984b) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [`pointEquiv`](../../AbelianScheme/Basic.lean/14-pointEquiv.md#frag-105a78d4) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 
 **Used by:**
 - [`Variety.fibrePointMap_left`](25-Variety.fibrePointMap_left.md#frag-5a62c040)
@@ -63,7 +64,7 @@ noncomputable def Variety.fibrePointMap {E : Type} [Field E] [CMBase E] {S : Sch
     (Over.mk η ⟶ A) →ₗ[𝓞 E] (𝟙_ (Over (Spec (CommRingCat.of ℂ))) ⟶ (Over.pullback η).obj A) :=
   ((isGroupBaseChange_counit (O := 𝓞 E) (A := A) η).pointEquiv (T := 𝟙_ _)).symm.toLinearMap
 ```
-<sub>`frag:d796413d` · L973–978 · uses [`CMBase`](../../Uniformisation/AdelicFrames.lean/02-CMBase.md#frag-92afa7d9), [`ModuleObj`](../../AbelianScheme/Basic.lean/03-ModuleObj.md#frag-97bb3d1b), [`isGroupBaseChange_counit`](../../AbelianScheme/Pairings.lean/06-isGroupBaseChange_counit.md#frag-220c984b)</sub>
+<sub>`frag:d796413d` · L973–978 · uses [`CMBase`](../../Uniformisation/AdelicFrames.lean/02-CMBase.md#frag-92afa7d9), [`ModuleObj`](../../AbelianScheme/Basic.lean/03-ModuleObj.md#frag-97bb3d1b), [`isGroupBaseChange_counit`](../../AbelianScheme/Pairings.lean/06-isGroupBaseChange_counit.md#frag-220c984b), [`pointEquiv`](../../AbelianScheme/Basic.lean/14-pointEquiv.md#frag-105a78d4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

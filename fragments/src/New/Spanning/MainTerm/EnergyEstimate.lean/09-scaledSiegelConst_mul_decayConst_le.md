@@ -38,6 +38,8 @@ content_hash: 8341284bae17
 
 **Depends on:**
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`scaledSiegelConst`, `identitySecondMoment`, `unipotentOrder`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-8548a98a) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.n`, `Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`BesselCoord`, `M`, `Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-55f320d9) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -107,7 +109,7 @@ lemma scaledSiegelConst_mul_decayConst_le [S.IsAdmissible] :
       S.b ^ (𝔰.n ^ 9 * Core.numInfPlaces E) *
         (Fintype.card S.BesselCoord * S.identitySecondMoment * S.unipotentCovolume ^ 2) := by
 ```
-<sub>`frag:5a40cc20` · L188–202 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`scaledSiegelConst`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-8548a98a), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`BesselCoord`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`frameScaleProd`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-b3e3bff4), [`Shape.openCellConst`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-8f2308c7), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`decayConst`](../GlobalSieve.lean/35-decayConst.md#frag-fb3964dc) +2 more</sub>
+<sub>`frag:5a40cc20` · L188–202 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`scaledSiegelConst`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-8548a98a), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`BesselCoord`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`frameScaleProd`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-b3e3bff4), [`Shape.openCellConst`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-8f2308c7) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -199,7 +201,7 @@ TODO(agent): one line saying what this block is.
   rw [h_left, h_right, pow_mul, mul_left_comm, ← mul_pow, h_place, mul_comm B]
   gcongr
 ```
-<sub>`frag:528f762a` · L204–275 · uses [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`two_le_M`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-045c5c1a), [`one_le_rootDiscr`](../../../Reduction/Data/AdmissibleData.lean/07-one_le_rootDiscr.md#frag-41e3628b), [`rootDiscr_pos`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/05-finrank_eq_two_mul_card_infinitePlace-and-3-more.md#frag-4becf115), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.openCellConst`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-8f2308c7), [`Shape.scaledVolumeRatio`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8) +19 more</sub>
+<sub>`frag:528f762a` · L204–275 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`two_le_M`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-045c5c1a), [`one_le_rootDiscr`](../../../Reduction/Data/AdmissibleData.lean/07-one_le_rootDiscr.md#frag-41e3628b), [`rootDiscr_pos`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/05-finrank_eq_two_mul_card_infinitePlace-and-3-more.md#frag-4becf115), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) +21 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

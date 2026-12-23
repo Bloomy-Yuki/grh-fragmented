@@ -60,6 +60,7 @@ content_hash: 846686cf0e7b
 - [`HasTwistedLattice`](../../GaloisRepresentations/SelmerHypotheses.lean/20-HasTwistedLattice-and-1-more.md#frag-e7f01395) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`HasDivisibleSelmerLengthLe`](../../GaloisRepresentations/SelmerHypotheses.lean/21-HasDivisibleSelmerLengthLe.md#frag-31232e75) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`IsLiftGenerator.exists_isMainSummandLike`](24-IsLiftGenerator.exists_isMainSummandLike.md#frag-a43a1686)
+- [`HasDivisibleSelmerLengthLe.hasTwistedLattice`](../../GaloisRepresentations/SelmerHypotheses.lean/23-HasDivisibleSelmerLengthLe.hasTwistedLattice.md#frag-2803ae6d) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 
 **Used by:**
 - [`exists_linearMap_eq_smul_mem_integralForms`](33-exists_linearMap_eq_smul_mem_integralForms.md#frag-15d42d92)
@@ -100,7 +101,7 @@ lemma IsLiftGenerator.exists_isMainSummandLike_hasTwistedLattice {P : Parameters
   · obtain ⟨τ, R, hR, h_trace, γ, y, h_sel⟩ := hv.exists_isMainSummandLike hx
     exact ⟨τ, R, hR, h_trace, γ, y, h_sel.hasTwistedLattice, fun h ↦ absurd h h_eq⟩
 ```
-<sub>`frag:e1962efe` · L1002–1026 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) +17 more</sub>
+<sub>`frag:e1962efe` · L1002–1026 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

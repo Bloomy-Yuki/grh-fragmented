@@ -39,12 +39,16 @@ content_hash: 363951fe243c
 **Depends on:**
 - [`HeckeEdges`](19-HeckeEdges.md#frag-287c7fd4)
 - [`IsLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`ParahoricCosets`](../../ElementaryDivisors/Edges.lean/02-ParahoricCosets.md#frag-775f9a6c) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
 - [`valuationRingAt`](02-valuationRingAt-and-1-more.md#frag-8635c19f)
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace.IsSplit`](../../../../Lib/Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ofSplitPlace`](../../../../Lib/Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`edgeStep`](13-edgeStep.md#frag-f27a749a)
+- [`embFin`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`localGL_rationalPart_mem_localIntGL`](24-localGL_rationalPart_mem_localIntGL.md#frag-c028d4db)
@@ -74,7 +78,7 @@ lemma embFin_rationalPart (x : StdClasses K) (b : ParahoricCosets (valuationRing
         (C.levelPart (x, b)).val⁻¹ * (C.rep (C.origin (x, b)))⁻¹ := by
   simp [C.rep_mul_edgeStep_eq]
 ```
-<sub>`frag:933a6b36` · L392–404 · uses [`HeckeEdges`](19-HeckeEdges.md#frag-287c7fd4), [`IsLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`ParahoricCosets`](../../ElementaryDivisors/Edges.lean/02-ParahoricCosets.md#frag-775f9a6c), [`valuationRingAt`](02-valuationRingAt-and-1-more.md#frag-8635c19f), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`ofSplitPlace`](../../../../Lib/Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`edgeStep`](13-edgeStep.md#frag-f27a749a)</sub>
+<sub>`frag:933a6b36` · L392–404 · uses [`HeckeEdges`](19-HeckeEdges.md#frag-287c7fd4), [`IsLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`ParahoricCosets`](../../ElementaryDivisors/Edges.lean/02-ParahoricCosets.md#frag-775f9a6c), [`valuationRingAt`](02-valuationRingAt-and-1-more.md#frag-8635c19f), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

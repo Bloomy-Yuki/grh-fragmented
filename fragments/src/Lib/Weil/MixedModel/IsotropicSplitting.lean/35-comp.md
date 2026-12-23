@@ -37,6 +37,7 @@ content_hash: 321e4c3121b1
 
 **Depends on:**
 - [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`exists_lagrangian_equiv_containing`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/18-exists_lagrangian_equiv_containing.md#frag-8e3a79c9) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
@@ -89,7 +90,7 @@ def comp [Fintype q] [DecidableEq q] (D' : V₀.Splitting V₁ q) : V.Splitting 
       conjTranspose_fromCols_eq_fromRows_conjTranspose] <;>
     simp [Matrix.mul_assoc]
 ```
-<sub>`frag:74fc5ba5` · L724–734 · uses [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)</sub>
+<sub>`frag:74fc5ba5` · L724–734 · uses [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

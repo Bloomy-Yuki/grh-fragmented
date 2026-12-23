@@ -38,6 +38,7 @@ content_hash: b62364568524
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`k`, `x`, `x₁`, `b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`_root_.New.l₀`](../../../Reduction/Data/FieldsAndPlaces.lean/03-instance-NeZero-P.q0-and-2-more.md#frag-b8bff493) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -69,7 +70,7 @@ lemma error_le_padicValNat_lossProduct (D : Data P) {p : ℕ} [hp : Fact p.Prime
     3 * (D.logB + 2) + D.x ^ 42 + 1 + l₀ D.towerExp * (D.a / D.x₁) + 2 * D.b / (D.k * p) ≤
       padicValNat p (D.lossProduct l) := by
 ```
-<sub>`frag:1e5bac6d` · L500–506 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`_root_.New.l₀`](../../../Reduction/Data/FieldsAndPlaces.lean/03-instance-NeZero-P.q0-and-2-more.md#frag-b8bff493), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`lossProduct`](11-lossFactorCount-and-1-more.md#frag-f6ab38e8)</sub>
+<sub>`frag:1e5bac6d` · L500–506 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`_root_.New.l₀`](../../../Reduction/Data/FieldsAndPlaces.lean/03-instance-NeZero-P.q0-and-2-more.md#frag-b8bff493), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

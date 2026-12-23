@@ -37,12 +37,15 @@ content_hash: 663ba2ebb6bd
 
 **Depends on:**
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`goodLift`](../../Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a) · `src/New/Determinant/Twist/FitTwists.lean`
 - [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
 - [`targetDim`, `spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c55362ea) · `src/New/UpperBound/Objects/Rows.lean`
 - [`rallisOnGood`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/10-rallisOnGood.md#frag-4fdfb8c9) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
 - [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2) · `src/New/UpperBound/Objects/Rows.lean`
+- [`DescentPair.twistFactor`](../../Norms/AdjointThetaLift.lean/29-DescentPair.twistFactor-and-1-more.md#frag-7e31f54b) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`exists_adjoint_singleLift_comp_eq`](../../Norms/AdjointThetaLift.lean/47-exists_adjoint_singleLift_comp_eq.md#frag-0052a6f7) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`targetDim_eq_finrank_goodForms_spaceW`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/16-targetDim_eq_finrank_goodForms_spaceW.md#frag-c23bb9f7) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
 - [`det_rallisOnGood_eq`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/12-det_rallisOnGood_eq.md#frag-528714c1) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
@@ -76,7 +79,7 @@ lemma exists_normDet_goodLift_sq_eq (j : D.LiftIndex) :
         (A * (D.descentPair ϑ j).twistFactor) ^ D.targetDim *
           (D.rallisOnGood (D.spaceY 0) ϑ j).det := by
 ```
-<sub>`frag:f216cc65` · L124–136 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`goodLift`](../../Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`targetDim`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c55362ea), [`rallisOnGood`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/10-rallisOnGood.md#frag-4fdfb8c9), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2)</sub>
+<sub>`frag:f216cc65` · L124–136 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`goodLift`](../../Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`targetDim`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c55362ea), [`rallisOnGood`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/10-rallisOnGood.md#frag-4fdfb8c9) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +110,7 @@ TODO(agent): one line saying what this block is.
         rw [h_norm, LinearMap.smul_apply, inner_smul_right]
         rfl
 ```
-<sub>`frag:ab88fa32` · L138–148 · uses [`exists_adjoint_singleLift_comp_eq`](../../Norms/AdjointThetaLift.lean/47-exists_adjoint_singleLift_comp_eq.md#frag-0052a6f7), [`targetDim_eq_finrank_goodForms_spaceW`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/16-targetDim_eq_finrank_goodForms_spaceW.md#frag-c23bb9f7), [`det_rallisOnGood_eq`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/12-det_rallisOnGood_eq.md#frag-528714c1), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`_root_.New.normDet_sq_eq_pow_mul_det`](02-_root_.New.normDet_sq_eq_pow_mul_det.md#frag-b822e3b3), [`goodLift`](../../Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a), [`Data.singleLift`](../../Norms/AdjointThetaLift.lean/10-Data.singleLift.md#frag-24e61d66) +2 more</sub>
+<sub>`frag:ab88fa32` · L138–148 · uses [`exists_adjoint_singleLift_comp_eq`](../../Norms/AdjointThetaLift.lean/47-exists_adjoint_singleLift_comp_eq.md#frag-0052a6f7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`targetDim_eq_finrank_goodForms_spaceW`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/16-targetDim_eq_finrank_goodForms_spaceW.md#frag-c23bb9f7), [`det_rallisOnGood_eq`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/12-det_rallisOnGood_eq.md#frag-528714c1), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`_root_.New.normDet_sq_eq_pow_mul_det`](02-_root_.New.normDet_sq_eq_pow_mul_det.md#frag-b822e3b3) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,6 +40,8 @@ content_hash: db24c86259ab
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb) · `src/Lib/Weil/Periods/Grading.lean`
 - [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6) · `src/Lib/Weil/Periods/Grading.lean`
 - [`mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6) · `src/Lib/Weil/Periods/Grading.lean`
@@ -72,7 +74,7 @@ lemma hasDegreeGe_ratCoordMatrix_onHom_sub_one {γ : G E ε} {δ : G E ε'} (hγ
     HasDegreeGe (Y.mapDegree d) (Y.mapDegree d) 1
       ((V.hom V').ratCoordMatrix (G.onHom (γ, δ)) - 1) := by
 ```
-<sub>`frag:5c90c9d1` · L765–772 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`G.onHom`](../../DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551)</sub>
+<sub>`frag:5c90c9d1` · L765–772 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +113,7 @@ TODO(agent): one line saying what this block is.
   · rw [δ_eq h_target.le, one_apply_ne (ne_of_apply_ne d h_target.ne), zero_mul, zero_mul]
   · rw [γ_eq h_source.le, one_apply_ne (ne_of_apply_ne Y.gradeOf h_source.ne), mul_zero, mul_zero]
 ```
-<sub>`frag:036bfdbf` · L774–792 · uses [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`mem_unipotent`](../Grading.lean/15-mem_unipotent.md#frag-3a78f48a), [`ratCoordMatrix_onHom`](02-New.Seesaw.x_inv_mulVec_matrixToVec-and-1-more.md#frag-fa176194)</sub>
+<sub>`frag:036bfdbf` · L774–792 · uses [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`mem_unipotent`](../Grading.lean/15-mem_unipotent.md#frag-3a78f48a), [`ratCoordMatrix_onHom`](02-New.Seesaw.x_inv_mulVec_matrixToVec-and-1-more.md#frag-fa176194)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

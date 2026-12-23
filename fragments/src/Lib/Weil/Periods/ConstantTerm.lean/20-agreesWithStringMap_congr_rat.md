@@ -39,6 +39,8 @@ content_hash: a57f9d9233f4
 **Depends on:**
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`nonnegMaps`, `AgreesWithStringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200) · `src/Lib/Weil/Periods/Grading.lean`
 
@@ -67,7 +69,7 @@ lemma agreesWithStringMap_congr_rat (hd_le : d ≤ Y'.gradeOf ⊔ 0) {w w' : rat
   have h_neg : d b < Y.gradeOf a + 0 := (hd_le b).trans_lt (by simp [ha, hba])
   exact (sub_eq_zero.1 (eq_iff_sub_mem.1 hw b a h_neg)).congr_left
 ```
-<sub>`frag:d4e5db69` · L488–497 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200), [`AgreesWithStringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-85bbd887)</sub>
+<sub>`frag:d4e5db69` · L488–497 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200), [`AgreesWithStringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-85bbd887)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

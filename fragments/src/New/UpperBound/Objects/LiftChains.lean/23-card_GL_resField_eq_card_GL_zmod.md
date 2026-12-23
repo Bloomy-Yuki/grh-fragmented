@@ -38,6 +38,8 @@ content_hash: 3bde416de0ef
 
 **Depends on:**
 - [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`card_ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`q_eq_levelPrime`](../../../Derivatives/Field/ChosenPlaces.lean/05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-c0e96e76) · `src/New/Derivatives/Field/ChosenPlaces.lean`
@@ -60,7 +62,7 @@ field at `w` has the same order as GL_l over the field with p_i elements. -/
 lemma card_GL_resField_eq_card_GL_zmod (w : D.ChosenPlace i) (l : ℕ) :
     Nat.card (GL (Fin l) (ResField w.val)) = Nat.card (GL (Fin l) (ZMod (D.levelPrime i))) := by
 ```
-<sub>`frag:2515e381` · L470–473 · uses [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94)</sub>
+<sub>`frag:2515e381` · L470–473 · uses [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +90,7 @@ TODO(agent): one line saying what this block is.
     ZMod.ringEquivOfPrime _ (D.levelPrime_prime i) h_card
   exact Nat.card_congr (Units.mapEquiv e.symm.mapMatrix.toMulEquiv).toEquiv
 ```
-<sub>`frag:2ce179ee` · L475–482 · uses [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`card_ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793), [`q_eq_levelPrime`](../../../Derivatives/Field/ChosenPlaces.lean/05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-c0e96e76)</sub>
+<sub>`frag:2ce179ee` · L475–482 · uses [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`card_ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793), [`q_eq_levelPrime`](../../../Derivatives/Field/ChosenPlaces.lean/05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-c0e96e76)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

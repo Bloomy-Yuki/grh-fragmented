@@ -38,7 +38,11 @@ content_hash: bbde921273f0
 
 **Depends on:**
 - [`Space.forms`, `Space.formTranslation`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`Eigensystem`, `formsOfLevel`, `repOff`](07-repOff-and-2-more.md#frag-b6bbb0a4)
+- [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca)
+- [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Isotypic`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`le_span_isSphericalOff`](../../Adelic/AutomorphicForms/HeckeEigenforms.lean/31-le_span_isSphericalOff.md#frag-91b06512) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 - [`formsOfLevel_le_levelSpace`](16-formsOfLevel_le_levelSpace.md#frag-11dd994d)
@@ -57,6 +61,7 @@ content_hash: bbde921273f0
 - [`heckeSplit_comm_of_atPlace_mem`](../../Weil/Unramified/SplitHecke.lean/11-heckeSplit_comm_of_atPlace_mem.md#frag-09741d43) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`levelOf`](../../Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`exists_isotypic_of_isSphericalOff`](../Main/AllRanks.lean/24-exists_isotypic_of_isSphericalOff.md#frag-9f6caeae) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`Gf.atPlace`](../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`formEnd_ext`](20-formEnd_ext.md#frag-9598d4d2)
@@ -102,7 +107,7 @@ lemma formsOfLevel_le_of_eigensystem {N : Submodule ℂ (V.forms κ)}
     (hN : ∀ x : D.Eigensystem L, (x : Isotypic V κ).val ⊓ D.formsOfLevel L ≤ N) :
     D.formsOfLevel L ≤ N := by
 ```
-<sub>`frag:763f6316` · L402–406 · uses [`Space.forms`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`Eigensystem`](07-repOff-and-2-more.md#frag-b6bbb0a4), [`Isotypic`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`formsOfLevel`](07-repOff-and-2-more.md#frag-a63a3713)</sub>
+<sub>`frag:763f6316` · L402–406 · uses [`Space.forms`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`Eigensystem`](07-repOff-and-2-more.md#frag-b6bbb0a4), [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Isotypic`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`formsOfLevel`](07-repOff-and-2-more.md#frag-a63a3713)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -160,7 +165,7 @@ TODO(agent): one line saying what this block is.
     have hx : x ∈ D.Eigensystem L := ⟨f, ⟨hfx, hf⟩, hf_ne⟩
     exact hN ⟨x, hx⟩ ⟨hfx, hf⟩
 ```
-<sub>`frag:a6942502` · L408–445 · uses [`le_span_isSphericalOff`](../../Adelic/AutomorphicForms/HeckeEigenforms.lean/31-le_span_isSphericalOff.md#frag-91b06512), [`formsOfLevel_le_levelSpace`](16-formsOfLevel_le_levelSpace.md#frag-11dd994d), [`stdLevel`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Space.formTranslation`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098), [`Gf.componentOn`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/11-Gf.componentOn.md#frag-f99d22c0), [`heckeSplit`](../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008), [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.trivialOn`](../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57) +15 more</sub>
+<sub>`frag:a6942502` · L408–445 · uses [`le_span_isSphericalOff`](../../Adelic/AutomorphicForms/HeckeEigenforms.lean/31-le_span_isSphericalOff.md#frag-91b06512), [`formsOfLevel_le_levelSpace`](16-formsOfLevel_le_levelSpace.md#frag-11dd994d), [`stdLevel`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Space.formTranslation`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`Gf.componentOn`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/11-Gf.componentOn.md#frag-f99d22c0), [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca) +20 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

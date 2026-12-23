@@ -36,10 +36,12 @@ content_hash: 1fd9177e968c
 <!-- frag:links -->
 **Source:** [`src/Lib/Cohomology/TorsionTheories.lean` L619–627](../../../../../src/Lib/Cohomology/TorsionTheories.lean#L619-L627) · **File overview:** [TorsionTheories.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`IdealFamily`](21-IdealFamily-and-1-more.md#frag-75bdbdb9)
 
 **Used by:**
 - [`Theory.isZariskiLocallyTop_ker_toZerosCoeff`](35-Theory.isZariskiLocallyTop_ker_toZerosCoeff.md#frag-bdec33a7)
+- [`isFiniteLerayHirsch_principal_open`](../../PadicComparison/Duality/GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-5823de57) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`isZariskiLocallyTop_preimage_topLocus_inf_sup`](../../PadicComparison/Duality/LineIntegration.lean/07-isZariskiLocallyTop_preimage_topLocus_inf_sup.md#frag-267bc5c0) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
 
@@ -62,7 +64,7 @@ lemma IdealFamily.exists_notMem_eq_top {c : C} {m : Ideal (ι.obj c)} (h_not_le 
   exact ⟨a, ham, fun d f hf ↦
     eq_top_of_isUnit_mem _ ((I.map_eq f).le (mem_map_of_mem _ haI)) hf⟩
 ```
-<sub>`frag:9a50659f` · L619–627</sub>
+<sub>`frag:9a50659f` · L619–627 · uses [`IdealFamily`](21-IdealFamily-and-1-more.md#frag-75bdbdb9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,12 +38,13 @@ content_hash: d14a789e37ca
 
 **Depends on:**
 - [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`, `compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`dsCoeff`, `lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
-- [`compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-64577e40) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`offOrbitIntegral`](08-offOrbitIntegral.md#frag-75664d8e)
+- [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 - [`weightMinors`, `paramAddRho`, `twoRho`, `maxCompactU`, `haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsBorelMatrix`, `diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`weightMinors_conjTranspose_mul_mul_borel`](13-weightMinors_conjTranspose_mul_mul_borel.md#frag-44bff302)
@@ -83,7 +84,7 @@ lemma orbital_eq_char_sub_offOrbitIntegral (hg : l.HasGap h) :
         l.compactForm.lowestKType.kTypeNormSq * l.compactForm.lowestKType.kTypeChar (diagTorusK x) -
           offOrbitIntegral l (signMatrix ε * diagTorus ε x) := by
 ```
-<sub>`frag:ee8f38ac` · L403–415 · uses [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-64577e40), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758), [`offOrbitIntegral`](08-offOrbitIntegral.md#frag-75664d8e)</sub>
+<sub>`frag:ee8f38ac` · L403–415 · uses [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-64577e40), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758), [`offOrbitIntegral`](08-offOrbitIntegral.md#frag-75664d8e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -138,7 +139,7 @@ TODO(agent): one line saying what this block is.
   rw [sign_mul_orbital_eq_integral_weightMinors_div hg x hx F_int,
     kTypeNormSq_mul_kTypeChar_eq_integral hg x hx, F_orbit, K_eq_U]
 ```
-<sub>`frag:90befe24` · L417–451 · uses [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-64577e40), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`paramAddRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`IsBorelMatrix`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e), [`diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-6892a721), [`twoRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-a30e80a4) +13 more</sub>
+<sub>`frag:90befe24` · L417–451 · uses [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-64577e40), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`paramAddRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`IsBorelMatrix`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e), [`diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-6892a721) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

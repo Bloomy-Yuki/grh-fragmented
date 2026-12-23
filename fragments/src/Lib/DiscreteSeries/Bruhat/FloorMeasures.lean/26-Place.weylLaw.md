@@ -37,8 +37,9 @@ content_hash: 5096dffa8ef5
 
 **Depends on:**
 - [`HyperbolicBasis`](25-HyperbolicBasis.md#frag-31ba82be)
-- [`Shape.n`, `Shape.k`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.n`, `Shape.Form`, `Shape.k`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorWeyl`](../FloorGroups.lean/09-weylElem-and-1-more.md#frag-42a98a79) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
@@ -68,7 +69,7 @@ abbrev Place.weylLaw (l : ℕ) : Measure T.G :=
   (volume.withDensity fun c ↦ modulus c ^ (𝔰.k + 1 + 2 * (𝔰.ϱ - (l + 1)))).map fun c ↦
     (floorWeyl l c)⁻¹
 ```
-<sub>`frag:d806b5d4` · L576–582 · uses [`HyperbolicBasis`](25-HyperbolicBasis.md#frag-31ba82be), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.k`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`floorWeyl`](../FloorGroups.lean/09-weylElem-and-1-more.md#frag-42a98a79)</sub>
+<sub>`frag:d806b5d4` · L576–582 · uses [`HyperbolicBasis`](25-HyperbolicBasis.md#frag-31ba82be), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.k`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`floorWeyl`](../FloorGroups.lean/09-weylElem-and-1-more.md#frag-42a98a79)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

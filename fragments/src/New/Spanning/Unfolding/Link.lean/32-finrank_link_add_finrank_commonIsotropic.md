@@ -38,6 +38,8 @@ content_hash: 227ca293fe79
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`link`, `linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) · `src/New/Spanning/Bessel/Basic.lean`
 - [`commonIsotropic`, `isotropicPerp`](19-isotropicSpan-and-5-more.md#frag-d8a0d87b)
 - [`mem_commonIsotropic`](29-mem_commonIsotropic.md#frag-ecc4e840)
@@ -68,7 +70,7 @@ lemma finrank_link_add_finrank_commonIsotropic (γ : S.G E) :
     LinearMap.range_domRestrict, LinearMap.ker_domRestrict, ← Submodule.finrank_map_subtype_eq,
     Submodule.map_comap_subtype, ← h_ker, link_eq_map]
 ```
-<sub>`frag:71aa6a4a` · L662–672 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`commonIsotropic`](19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`isotropicPerp`](19-isotropicSpan-and-5-more.md#frag-ae4f6dfb), [`linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-44245809), [`mem_commonIsotropic`](29-mem_commonIsotropic.md#frag-ecc4e840), [`link_eq_map`](23-mem_isotropicPerp-and-6-more.md#frag-64854cf4)</sub>
+<sub>`frag:71aa6a4a` · L662–672 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`commonIsotropic`](19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`isotropicPerp`](19-isotropicSpan-and-5-more.md#frag-ae4f6dfb), [`linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-44245809), [`mem_commonIsotropic`](29-mem_commonIsotropic.md#frag-ecc4e840) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

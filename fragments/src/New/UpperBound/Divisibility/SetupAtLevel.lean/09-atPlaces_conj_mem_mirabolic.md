@@ -37,6 +37,8 @@ content_hash: 4353598018af
 
 **Depends on:**
 - [`levelX`](../../Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8) · `src/New/UpperBound/Objects/Columns.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`_root_.New.atPlaces`](../../../../Lib/SiegelWeil/SingularForms/CentreCoefficients.lean/10-componentsAt-and-1-more.md#frag-9ff66780) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`nonInducedPlaces`](02-nonInducedPlaces.md#frag-dadef0a9)
 - [`diagPointN`](05-diagPoint-and-4-more.md#frag-03603058)
@@ -76,7 +78,7 @@ of the unitary group of the hermitian space `X_j` (basis `D.X j`) that lie in th
 lemma atPlaces_conj_mem_mirabolic {j : ℕ} (k : D.levelX j) :
     atPlaces D.nonInducedPlaces ((D.diagPointN j)⁻¹ * k.val * D.diagPointN j) ∈ mirabolic := by
 ```
-<sub>`frag:94712efc` · L209–218 · uses [`levelX`](../../Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8), [`_root_.New.atPlaces`](../../../../Lib/SiegelWeil/SingularForms/CentreCoefficients.lean/10-componentsAt-and-1-more.md#frag-9ff66780), [`nonInducedPlaces`](02-nonInducedPlaces.md#frag-dadef0a9), [`diagPointN`](05-diagPoint-and-4-more.md#frag-03603058), [`mirabolic`](../../Objects/LiftLawsModuloN.lean/16-mirabolic.md#frag-2e5ddc43)</sub>
+<sub>`frag:94712efc` · L209–218 · uses [`levelX`](../../Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`_root_.New.atPlaces`](../../../../Lib/SiegelWeil/SingularForms/CentreCoefficients.lean/10-componentsAt-and-1-more.md#frag-9ff66780), [`nonInducedPlaces`](02-nonInducedPlaces.md#frag-dadef0a9), [`diagPointN`](05-diagPoint-and-4-more.md#frag-03603058), [`mirabolic`](../../Objects/LiftLawsModuloN.lean/16-mirabolic.md#frag-2e5ddc43)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +112,7 @@ TODO(agent): one line saying what this block is.
   have h_last : (reductionGL a).valᵀ (.inr ()) = lastBasisVector := (ite_ne_right_iff.1 h_col).1
   exact ⟨a, (mulVec_single_one ..).trans h_last, ha⟩
 ```
-<sub>`frag:55133b88` · L220–233 · uses [`levelX`](../../Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8), [`directDatum`](../../Objects/LiftLawsModuloN.lean/20-lastRowDatum-and-5-more.md#frag-280cee57), [`_root_.New.atPlaces`](../../../../Lib/SiegelWeil/SingularForms/CentreCoefficients.lean/10-componentsAt-and-1-more.md#frag-9ff66780), [`nonInducedPlaces`](02-nonInducedPlaces.md#frag-dadef0a9), [`diagPointN`](05-diagPoint-and-4-more.md#frag-03603058), [`mem_levelX`](../../Size/ShortColumns.lean/20-mem_levelX.md#frag-010d1e9f), [`directDatum_conj_ne_zero_iff`](08-directDatum_conj_ne_zero_iff.md#frag-8a910ae3), [`mem_stdLevel_iff`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-51a51d57) +4 more</sub>
+<sub>`frag:55133b88` · L220–233 · uses [`levelX`](../../Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`directDatum`](../../Objects/LiftLawsModuloN.lean/20-lastRowDatum-and-5-more.md#frag-280cee57), [`_root_.New.atPlaces`](../../../../Lib/SiegelWeil/SingularForms/CentreCoefficients.lean/10-componentsAt-and-1-more.md#frag-9ff66780), [`nonInducedPlaces`](02-nonInducedPlaces.md#frag-dadef0a9), [`diagPointN`](05-diagPoint-and-4-more.md#frag-03603058), [`mem_levelX`](../../Size/ShortColumns.lean/20-mem_levelX.md#frag-010d1e9f) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

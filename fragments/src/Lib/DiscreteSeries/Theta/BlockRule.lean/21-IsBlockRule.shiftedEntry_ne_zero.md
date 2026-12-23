@@ -37,10 +37,13 @@ content_hash: c529afc64cb9
 
 **Depends on:**
 - [`IsBlockRule`](03-IsBlockRule.md#frag-128da08a)
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`shiftedEntry`](02-doubledBlock-and-2-more.md#frag-048fbf34)
 - [`isBlockRule_iff_isMatch`](17-isBlockRule_iff_isMatch.md#frag-eeb7ed81)
+- [`IsMatch.exists_row_of_le`](15-IsMatch.exists_row_of_le.md#frag-0cc34832)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`isBlockRule_iff_of_offsets`](22-isBlockRule_iff_of_offsets.md#frag-e0ec59f0)
 <!-- /frag:links -->
 
 <a id="frag-f4b66ac3"></a>
@@ -61,7 +64,7 @@ lemma IsBlockRule.shiftedEntry_ne_zero (h : IsBlockRule γ γ' l l') (hle : card
   rw [hr, hzero, mul_zero] at hlt
   exact (abs_nonneg _).not_gt hlt
 ```
-<sub>`frag:f4b66ac3` · L403–410 · uses [`IsBlockRule`](03-IsBlockRule.md#frag-128da08a), [`shiftedEntry`](02-doubledBlock-and-2-more.md#frag-048fbf34), [`isBlockRule_iff_isMatch`](17-isBlockRule_iff_isMatch.md#frag-eeb7ed81)</sub>
+<sub>`frag:f4b66ac3` · L403–410 · uses [`IsBlockRule`](03-IsBlockRule.md#frag-128da08a), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`shiftedEntry`](02-doubledBlock-and-2-more.md#frag-048fbf34), [`isBlockRule_iff_isMatch`](17-isBlockRule_iff_isMatch.md#frag-eeb7ed81), [`IsMatch.exists_row_of_le`](15-IsMatch.exists_row_of_le.md#frag-0cc34832)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

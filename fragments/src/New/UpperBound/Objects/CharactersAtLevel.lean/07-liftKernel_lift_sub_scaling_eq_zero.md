@@ -39,9 +39,13 @@ content_hash: 7d93d259383d
 **Depends on:**
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsScalingAt`](../../Size/ShortColumns.lean/22-IsScalingAt.md#frag-657b2329) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`piNPlaces`](../Columns.lean/28-piNPlaces.md#frag-83b44058) · `src/New/UpperBound/Objects/Columns.lean`
 - [`homX`](../Columns.lean/44-homX.md#frag-61c1e79d) · `src/New/UpperBound/Objects/Columns.lean`
 - [`liftKernel`](../Columns.lean/45-liftKernel.md#frag-b607e60f) · `src/New/UpperBound/Objects/Columns.lean`
+- [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`scalarFin`](../../../../Lib/Weil/DualPair/FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 - [`X`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`FormX`](../Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06) · `src/New/UpperBound/Objects/Columns.lean`
@@ -49,6 +53,7 @@ content_hash: 7d93d259383d
 - [`columnCount`](../Weights.lean/02-columnCount.md#frag-1fc6d610) · `src/New/UpperBound/Objects/Weights.lean`
 - [`lastEntry`](../Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d) · `src/New/UpperBound/Objects/Weights.lean`
 - [`liftKernel_lift_sub_scaling`](06-liftKernel_lift_sub_scaling.md#frag-eece8bb3)
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -77,7 +82,7 @@ theorem liftKernel_lift_sub_scaling_eq_zero {z : unitary (𝔸f D.E)} (hz : D.Is
     simpa [h_fix] using (D.liftKernel ϑ j).lift_equivariant 1 (scalarFin (D.X (j + 1)) z) Φ ψ
   rw [D.liftKernel_lift_sub_scaling ϑ j w hz, ← h_lift_fixed, sub_self]
 ```
-<sub>`frag:db868c7e` · L118–131 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsScalingAt`](../../Size/ShortColumns.lean/22-IsScalingAt.md#frag-657b2329), [`homX`](../Columns.lean/44-homX.md#frag-61c1e79d), [`liftKernel`](../Columns.lean/45-liftKernel.md#frag-b607e60f), [`scalarFin`](../../../../Lib/Weil/DualPair/FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b), [`X`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`FormX`](../Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06) +4 more</sub>
+<sub>`frag:db868c7e` · L118–131 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsScalingAt`](../../Size/ShortColumns.lean/22-IsScalingAt.md#frag-657b2329), [`piNPlaces`](../Columns.lean/28-piNPlaces.md#frag-83b44058), [`homX`](../Columns.lean/44-homX.md#frag-61c1e79d), [`liftKernel`](../Columns.lean/45-liftKernel.md#frag-b607e60f) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

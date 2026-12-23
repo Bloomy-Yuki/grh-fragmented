@@ -39,6 +39,7 @@ content_hash: 5f0866ab5a92
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`ratToFin`, `inclHFin`, `toLatticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`stdEmbFin`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-81629e7b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`coe_ratToFin`](../Setup.lean/21-adelicToInf_apply-and-2-more.md#frag-29529950) · `src/New/Spanning/Unfolding/Setup.lean`
 
@@ -66,7 +67,7 @@ lemma ratToFin_toBesselH (γ : U 1) :
   simp [stdSpace_embFin γ, coe_ratToFin, val_toBesselH_apply_coe, fromBlocks_map, inclHFin,
     toLatticeBasis]
 ```
-<sub>`frag:2771d4dc` · L160–166 · uses [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`ratToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732), [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`stdEmbFin`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-81629e7b), [`coe_ratToFin`](../Setup.lean/21-adelicToInf_apply-and-2-more.md#frag-29529950), [`toLatticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-87570e10)</sub>
+<sub>`frag:2771d4dc` · L160–166 · uses [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`ratToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732), [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`stdEmbFin`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-81629e7b), [`coe_ratToFin`](../Setup.lean/21-adelicToInf_apply-and-2-more.md#frag-29529950), [`toLatticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-87570e10)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

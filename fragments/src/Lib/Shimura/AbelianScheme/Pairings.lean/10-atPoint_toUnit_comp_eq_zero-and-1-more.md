@@ -87,7 +87,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma atPoint_zero {T : Over (Spec R)} : c.atPoint (T := T) 0 = 0 := atPoint_toUnit_comp_eq_zero _
 ```
-<sub>`frag:98459f02` · L219–220 · uses [`atPoint`](../Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-acd2b02e), [`atPoint_toUnit_comp_eq_zero`](#frag-cad423c0)</sub>
+<sub>`frag:98459f02` · L219–220 · uses [`atPoint`](../Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-acd2b02e), [`Pic`](../../../General/Geometry/LineBundles.lean/41-Pic.md#frag-1d6203b7), [`atPoint_toUnit_comp_eq_zero`](#frag-cad423c0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

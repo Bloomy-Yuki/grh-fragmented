@@ -36,7 +36,8 @@ content_hash: 9a072c1b2e7e
 **Source:** [`src/New/OneLift/FalseLifts/BottomOfTower.lean` L367–398](../../../../../../src/New/OneLift/FalseLifts/BottomOfTower.lean#L367-L398) · **File overview:** [BottomOfTower.lean](README.md)
 
 **Depends on:**
-- [`LocInt`, `LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`LocField`, `LocInt`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsAnnihilatingRow`](18-IsAnnihilatingRow.md#frag-5791b359)
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`inclMatrix_mulVec_vecMul`, `inclMatrix_mulVec_apply_embedding`, `inclMatrix_mulVec_apply_of_notMem_range`](02-submatrix_inclMatrix-and-4-more.md#frag-b7ac6247)
@@ -64,7 +65,7 @@ lemma exists_isAnnihilatingRow_of_one_le (h_unit : IsUnit (x.submatrix ι id).de
     (h_gt : ¬chosen → 1 < v ((x * (x.submatrix ι id)⁻¹) a b₀)) :
     ∃ l : n → LocInt w, IsAnnihilatingRow ι chosen x l := by
 ```
-<sub>`frag:5daed329` · L367–374 · uses [`LocInt`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`IsAnnihilatingRow`](18-IsAnnihilatingRow.md#frag-5791b359)</sub>
+<sub>`frag:5daed329` · L367–374 · uses [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocInt`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`IsAnnihilatingRow`](18-IsAnnihilatingRow.md#frag-5791b359)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +108,7 @@ TODO(agent): one line saying what this block is.
     · simpa only [μ_apply] using (μ_le c hc).trans h_ge
   · simpa only [μ_apply] using (μ_le c hc).trans_lt (h_gt h_not)
 ```
-<sub>`frag:6e3b9bf6` · L376–398 · uses [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`inclMatrix_mulVec_vecMul`](02-submatrix_inclMatrix-and-4-more.md#frag-b7ac6247), [`inclMatrix_mulVec_apply_embedding`](02-submatrix_inclMatrix-and-4-more.md#frag-e084cfea), [`inclMatrix_mulVec_apply_of_notMem_range`](02-submatrix_inclMatrix-and-4-more.md#frag-912c8a32), [`exists_isAnnihilatingRow_of_max`](19-exists_isAnnihilatingRow_of_max.md#frag-18b626e0)</sub>
+<sub>`frag:6e3b9bf6` · L376–398 · uses [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`inclMatrix_mulVec_vecMul`](02-submatrix_inclMatrix-and-4-more.md#frag-b7ac6247), [`inclMatrix_mulVec_apply_embedding`](02-submatrix_inclMatrix-and-4-more.md#frag-e084cfea), [`inclMatrix_mulVec_apply_of_notMem_range`](02-submatrix_inclMatrix-and-4-more.md#frag-912c8a32), [`exists_isAnnihilatingRow_of_max`](19-exists_isAnnihilatingRow_of_max.md#frag-18b626e0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

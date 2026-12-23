@@ -48,6 +48,7 @@ content_hash: 88ead97b7d53
 - [`New.Shape.fixerMeasure`](04-New.Shape.FrameCoord-and-4-more.md#frag-57a0f679)
 - [`Shape.n`, `Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`_root_.New.besselQuotMeasure`, `_root_.New.Shape.besselHaar₀`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape.Form.besselU0`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`isUnimodularHaar_besselHaar₀`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/15-isUnimodularHaar_besselHaar0.md#frag-ce337fbc) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
 - [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`_root_.New.Shape.openCell`](../GramSection.lean/02-invCorner-and-2-more.md#frag-17050a39) · `src/New/Spanning/Bessel/GramSection.lean`
@@ -93,7 +94,7 @@ lemma New.RealPlace.lintegral_lintegral_gramSection_le {𝔰 : Shape} {P c : ℝ
           w (gramSection Z * ((ω.2 : 𝔰.G₁) * embedH ω.1)⁻¹) ∂𝔰.fixerMeasure c ≤
       ENNReal.ofReal ((2 * P ^ 2) ^ (2 * 𝔰.n ^ 2)) * ∫⁻ γ : 𝔰.G₁, w γ ∂besselQuotMeasure := by
 ```
-<sub>`frag:ff75ec1f` · L252–266 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b), [`IsBoundedInCell`](../GramSection.lean/03-IsBoundedInCell.md#frag-2bdd94a2), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`gramSection`](../GramSection.lean/27-gramSection.md#frag-9584201d) +4 more</sub>
+<sub>`frag:ff75ec1f` · L252–266 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b), [`IsBoundedInCell`](../GramSection.lean/03-IsBoundedInCell.md#frag-2bdd94a2), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`gramSection`](../GramSection.lean/27-gramSection.md#frag-9584201d) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

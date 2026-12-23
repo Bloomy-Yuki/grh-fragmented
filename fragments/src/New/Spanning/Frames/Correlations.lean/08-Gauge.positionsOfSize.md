@@ -37,6 +37,9 @@ content_hash: da5fdf9a075d
 
 **Depends on:**
 - [`Gauge`](05-Gauge.md#frag-cc8dcc5e)
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
@@ -57,6 +60,8 @@ content_hash: da5fdf9a075d
 - [`Gauge.lintegral_weightedSquare_le`](../OneFrame.lean/22-Gauge.lintegral_weightedSquare_le.md#frag-5848a946) · `src/New/Spanning/Frames/OneFrame.lean`
 - [`Gauge.lintegral_weightedSquareIntegral_le`](../OneFrame.lean/23-Gauge.lintegral_weightedSquareIntegral_le.md#frag-0cd1e065) · `src/New/Spanning/Frames/OneFrame.lean`
 - [`Gauge.headDensity_mul_lintegral_le_mul_pairingNormSq`](../OneFrame.lean/25-Gauge.headDensity_mul_lintegral_le_mul_pairingNormSq.md#frag-3541ff5d) · `src/New/Spanning/Frames/OneFrame.lean`
+- [`isShell_dyadicShell`](../RealShells.lean/19-isShell_dyadicShell.md#frag-db3204ba) · `src/New/Spanning/Frames/RealShells.lean`
+- [`Gauge.IsShell`](../Shells.lean/03-Gauge.IsShell.md#frag-9c2f9fa5) · `src/New/Spanning/Frames/Shells.lean`
 - [`Gauge.IsShell.subset_positions`](../Shells.lean/04-Gauge.IsShell.subset_positions.md#frag-7e48eae9) · `src/New/Spanning/Frames/Shells.lean`
 <!-- /frag:links -->
 
@@ -80,7 +85,7 @@ end New.Floors
 
 end
 ```
-<sub>`frag:a700db50` · L203–212 · uses [`Gauge`](05-Gauge.md#frag-cc8dcc5e), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4)</sub>
+<sub>`frag:a700db50` · L203–212 · uses [`Gauge`](05-Gauge.md#frag-cc8dcc5e), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

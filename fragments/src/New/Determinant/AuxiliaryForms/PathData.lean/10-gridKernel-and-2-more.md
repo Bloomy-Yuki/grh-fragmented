@@ -38,11 +38,14 @@ content_hash: 3ad12ac8eed6
 **Depends on:**
 - [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`gridSigns`, `gridParam`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`kernelPair`](../../../../Lib/Weil/Seesaw.lean/02-kernelPair-and-2-more.md#frag-c07c7890) · `src/Lib/Weil/Seesaw.lean`
 - [`gridSpace`](09-gridSpace.md#frag-0b41185d)
 - [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`liftChar`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-88c5ea09) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`TameChar.one`](../../../Reduction/Data/LevelAndTwists.lean/19-instance-Coe-D.Twist-D.TameChar-and-2-more.md#frag-ba4e0e8a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0) · `src/Lib/Weil/DualPair/Defs.lean`
 
@@ -133,7 +136,7 @@ TODO(agent): one line saying what this block is.
 def gridKernel (z : Bool) (i j : ℕ) : Bool → GInf D.E (D.gridSigns z 0 i j) → ℂ :=
   kernelPair (D.gridParam z 0 i j) (D.gridSigns z 0 i j)
 ```
-<sub>`frag:511795e9` · L178–181 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e), [`kernelPair`](../../../../Lib/Weil/Seesaw.lean/02-kernelPair-and-2-more.md#frag-c07c7890), [`gridParam`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-bf5af8b1)</sub>
+<sub>`frag:511795e9` · L178–181 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e), [`kernelPair`](../../../../Lib/Weil/Seesaw.lean/02-kernelPair-and-2-more.md#frag-c07c7890), [`gridParam`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-bf5af8b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -156,7 +159,7 @@ TODO(agent): one line saying what this block is.
 conjugate forms in grid `Y`, and forms in grid `Ỹ`, whose `gridParam` carries the opposite sign. -/
 abbrev GridForm (z : Bool) (a b : ℕ) : Type := (D.gridSpace 0 z a b).Form (D.gridKernel z a b true)
 ```
-<sub>`frag:0677beb8` · L184–186 · uses [`gridSpace`](09-gridSpace.md#frag-0b41185d), [`gridKernel`](#frag-511795e9)</sub>
+<sub>`frag:0677beb8` · L184–186 · uses [`gridSpace`](09-gridSpace.md#frag-0b41185d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridKernel`](#frag-511795e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -184,7 +187,7 @@ def gridChar : AutChar D.E :=
   D.liftChar (bif c then ϑ.pow (l + 1) else TameChar.one) (l + 1) *
     WeilData.upsilonU1 ^ ((card n + (!c).toNat) / 2)
 ```
-<sub>`frag:9fddc4d7` · L189–196 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`liftChar`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-88c5ea09), [`TameChar.one`](../../../Reduction/Data/LevelAndTwists.lean/19-instance-Coe-D.Twist-D.TameChar-and-2-more.md#frag-ba4e0e8a), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0)</sub>
+<sub>`frag:9fddc4d7` · L189–196 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`liftChar`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-88c5ea09), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`TameChar.one`](../../../Reduction/Data/LevelAndTwists.lean/19-instance-Coe-D.Twist-D.TameChar-and-2-more.md#frag-ba4e0e8a), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,9 +37,9 @@ content_hash: 204094520ffd
 
 **Depends on:**
 - [`LocField`, `ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`residueOrZero`](../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`uniformizer`](../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`FinPlace`, `𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
@@ -75,7 +75,7 @@ integral). -/
 noncomputable def polarResidue (s : LocField w) : ResField w :=
   residueOrZero ((uniformizer w).val * s)
 ```
-<sub>`frag:7f905c55` · L122–125 · uses [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`residueOrZero`](../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0), [`uniformizer`](../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635)</sub>
+<sub>`frag:7f905c55` · L122–125 · uses [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`residueOrZero`](../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0), [`uniformizer`](../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

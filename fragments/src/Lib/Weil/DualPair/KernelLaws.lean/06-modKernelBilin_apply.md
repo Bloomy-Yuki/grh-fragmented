@@ -38,7 +38,10 @@ content_hash: a60972821638
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`modKernelBilin`](05-modKernelBilin.md#frag-4f873c2d)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`modKernel`](../Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
@@ -76,7 +79,7 @@ lemma modKernelBilin_apply (g : G E s) (h : G E s') (Ψ : Matrix n' n 𝔪.Resid
     modKernelBilin S T a b 𝔪 g h Ψ P = modKernel S T a b 𝔪 Ψ P g h :=
   rfl
 ```
-<sub>`frag:ff2c7a96` · L107–111 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`modKernelBilin`](05-modKernelBilin.md#frag-4f873c2d), [`modKernel`](../Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704)</sub>
+<sub>`frag:ff2c7a96` · L107–111 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa), [`modKernelBilin`](05-modKernelBilin.md#frag-4f873c2d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`modKernel`](../Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

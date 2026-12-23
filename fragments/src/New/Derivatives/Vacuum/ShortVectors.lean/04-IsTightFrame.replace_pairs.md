@@ -39,7 +39,8 @@ content_hash: fb6523b9bf50
 - [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
 - [`sum_mul_conj_eq_ofReal_iff`, `finiteImage_add_mem`](02-finiteImage_add_mem-and-3-more.md#frag-247d2538)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_isTightFrame_factor_eq_add`](25-exists_isTightFrame_factor_eq_add.md#frag-6211016b)
 <!-- /frag:links -->
 
 <a id="frag-05b1ce68"></a>

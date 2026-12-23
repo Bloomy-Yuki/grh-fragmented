@@ -36,6 +36,7 @@ content_hash: 5752dcca7507
 **Source:** [`src/Lib/CM/ConjugateCurve.lean` L130–160](../../../../../src/Lib/CM/ConjugateCurve.lean#L130-L160) · **File overview:** [ConjugateCurve.lean](README.md)
 
 **Depends on:**
+- [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`Λ`, `θ`, `translatedYThetaCube`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 - [`translatedYThetaCube_sq_add`](../Sigma/ThetaSections.lean/25-translatedYThetaCube_sq_add.md#frag-dcc7f947) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`sigma_eq_zero_iff`](../Sigma/Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-eceea77b) · `src/Lib/CM/Sigma/Basic.lean`
@@ -62,7 +63,7 @@ lemma exists_conjugate_factor_of_mem {z : ℂ} (hz : z + C'.t ∈ C'.Λ) :
       C'.σ z ^ 2 = μ ^ 2 * σ (C.σ C.t ^ 2) ∧
       C'.translatedYThetaCube z = μ ^ 3 * σ (C.translatedYThetaCube C.t) := by
 ```
-<sub>`frag:7d8b1102` · L130–137 · uses [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedYThetaCube`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3)</sub>
+<sub>`frag:7d8b1102` · L130–137 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedYThetaCube`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
     by simp [hθz, hθt], ?_, by rw [hμ₃, hr, div_mul_cancel₀ _ hGt]⟩
   rw [hμ₂, map_pow, ← mul_pow, hq, div_mul_cancel₀ _ hσt]
 ```
-<sub>`frag:260295d8` · L139–160 · uses [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedYThetaCube`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3), [`translatedYThetaCube_sq_add`](../Sigma/ThetaSections.lean/25-translatedYThetaCube_sq_add.md#frag-dcc7f947), [`sigma_eq_zero_iff`](../Sigma/Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-eceea77b)</sub>
+<sub>`frag:260295d8` · L139–160 · uses [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`translatedYThetaCube`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3), [`translatedYThetaCube_sq_add`](../Sigma/ThetaSections.lean/25-translatedYThetaCube_sq_add.md#frag-dcc7f947), [`sigma_eq_zero_iff`](../Sigma/Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-eceea77b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

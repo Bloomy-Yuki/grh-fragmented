@@ -38,7 +38,11 @@ content_hash: b81c448b052c
 
 **Depends on:**
 - [`IsRiemannTuple`](03-IsRiemannTuple.md#frag-99bcdecf)
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`thetaProduct`](05-doubledCoeffs-and-1-more.md#frag-0fab3b6b)
+- [`ThetaTorus`](../../ThetaModuli/PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`PEL.rTorsion`, `ratLift`](../../ThetaModuli/PELThetaTori.lean/19-PEL.rTorsion-and-1-more.md#frag-ae80091c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`dualLattice_nsmul_le`](../NormalGeneration.lean/09-thetaNorm_smul-and-3-more.md#frag-dda94b75) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 - [`nsmul_mem_latticeOver`](../../ThetaModuli/PELThetaTori.lean/27-nsmul_mem_latticeOver.md#frag-ebb557fb) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
@@ -46,16 +50,20 @@ content_hash: b81c448b052c
 - [`thetaShift_thetaProduct`](06-thetaShift_thetaProduct.md#frag-3633e2bb)
 - [`PEL.lagrangian_le_dualTorsion`](../../ThetaModuli/PELThetaTori.lean/18-PEL.lagrangian_le_dualTorsion.md#frag-20224d10) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`thetaShift_of_mem`](../../ComplexTheta/AppellHumbertData.lean/26-thetaShift_of_mem.md#frag-5ea013f8) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
-- [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`frameTorsionClass`, `toRealVectors`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`torsionLift`, `periodPoint`](../../ThetaModuli/PELThetaTori.lean/23-latticeOver-and-4-more.md#frag-c34e8c85) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`IsAppellHumbert.sum_shift_mul_shift`](../NormalGeneration.lean/03-IsAppellHumbert.sum_shift_mul_shift.md#frag-37b975c4) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 - [`PEL.rescaledBeta`](../../ThetaModuli/PELThetaTori.lean/17-PEL.rescaledBeta.md#frag-b2663af6) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`thetaShift_periodPoint_thetaProduct`](07-thetaShift_periodPoint_thetaProduct.md#frag-e3ee192f)
+- [`RealComplexForm.dualLattice`, `RealComplexForm.thetaShift`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-adf464c1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`RealComplexForm.thetaSpace`](../../ComplexTheta/AppellHumbertData.lean/06-RealComplexForm.thetaSpace.md#frag-3e28dbfa) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`IsAppellHumbert.mul_riemannPhase`](../../ComplexTheta/AppellHumbertData.lean/20-IsAppellHumbert.mul_riemannPhase.md#frag-db6d9d2b) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
+- [`Variety.exists_isRegularOn_riemann_coefficient`](../../ThetaModuli/FamilyFromPoints.lean/17-Variety.exists_isRegularOn_riemann_coefficient.md#frag-d4585bb7) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`mul_sizeAt_le_inf_mul_thetaNorm_pow`](10-mul_sizeAt_le_inf_mul_thetaNorm_pow.md#frag-ee790891)
 <!-- /frag:links -->
 
@@ -86,7 +94,7 @@ lemma riemann_relation {p : K → 𝓞 E × 𝓞 E} (hp : IsRiemannTuple p D)
           x.thetaProduct p (μ - (fun c : 𝓞 E × 𝓞 E ↦ c.1 • s) ∘ p) w 0 *
             x.thetaProduct q (μ' + (fun c : 𝓞 E × 𝓞 E ↦ c.1 • s) ∘ q) w z := by
 ```
-<sub>`frag:e70adafb` · L238–254 · uses [`IsRiemannTuple`](03-IsRiemannTuple.md#frag-99bcdecf), [`thetaProduct`](05-doubledCoeffs-and-1-more.md#frag-0fab3b6b), [`PEL.rTorsion`](../../ThetaModuli/PELThetaTori.lean/19-PEL.rTorsion-and-1-more.md#frag-ae80091c)</sub>
+<sub>`frag:e70adafb` · L238–254 · uses [`IsRiemannTuple`](03-IsRiemannTuple.md#frag-99bcdecf), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`thetaProduct`](05-doubledCoeffs-and-1-more.md#frag-0fab3b6b), [`ThetaTorus`](../../ThetaModuli/PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`PEL.rTorsion`](../../ThetaModuli/PELThetaTori.lean/19-PEL.rTorsion-and-1-more.md#frag-ae80091c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -194,7 +202,7 @@ TODO(agent): one line saying what this block is.
   simp [ht, ht', field, sub_eq_add_neg, ← smul_neg, periodPoint, canonicalMultiplier, exp_neg,
     thetaProduct, h_neg_s, h_multiplier_sq]
 ```
-<sub>`frag:36896159` · L256–343 · uses [`PEL.rTorsion`](../../ThetaModuli/PELThetaTori.lean/19-PEL.rTorsion-and-1-more.md#frag-ae80091c), [`dualLattice_nsmul_le`](../NormalGeneration.lean/09-thetaNorm_smul-and-3-more.md#frag-dda94b75), [`IsRiemannTuple`](03-IsRiemannTuple.md#frag-99bcdecf), [`thetaProduct`](05-doubledCoeffs-and-1-more.md#frag-0fab3b6b), [`nsmul_mem_latticeOver`](../../ThetaModuli/PELThetaTori.lean/27-nsmul_mem_latticeOver.md#frag-ebb557fb), [`intAction_mem_periodLattice`](../../ThetaModuli/PELThetaTori.lean/26-intAction_mem_periodLattice.md#frag-c7352581), [`thetaShift_thetaProduct`](06-thetaShift_thetaProduct.md#frag-3633e2bb), [`PEL.lagrangian_le_dualTorsion`](../../ThetaModuli/PELThetaTori.lean/18-PEL.lagrangian_le_dualTorsion.md#frag-20224d10) +12 more</sub>
+<sub>`frag:36896159` · L256–343 · uses [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`ThetaTorus`](../../ThetaModuli/PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`PEL.rTorsion`](../../ThetaModuli/PELThetaTori.lean/19-PEL.rTorsion-and-1-more.md#frag-ae80091c), [`dualLattice_nsmul_le`](../NormalGeneration.lean/09-thetaNorm_smul-and-3-more.md#frag-dda94b75), [`IsRiemannTuple`](03-IsRiemannTuple.md#frag-99bcdecf), [`thetaProduct`](05-doubledCoeffs-and-1-more.md#frag-0fab3b6b) +20 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

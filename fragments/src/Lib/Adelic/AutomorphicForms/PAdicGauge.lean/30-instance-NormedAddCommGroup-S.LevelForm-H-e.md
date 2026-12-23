@@ -37,6 +37,8 @@ content_hash: 681dca41b0cb
 
 **Depends on:**
 - [`LevelForm`, `placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467)
+- [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1)
+- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LevelForm.conj_innerAt`](28-LevelForm.conj_innerAt.md#frag-ffc2798f)
 - [`LevelForm.innerAt`](25-LevelForm.innerAt.md#frag-c09dbd4c)
 - [`classSum`](../../Hecke/Basic.lean/06-classSum.md#frag-aeec5789) · `src/Lib/Adelic/Hecke/Basic.lean`
@@ -77,7 +79,7 @@ instance : NormedAddCommGroup (S.LevelForm H χ κ e) :=
         smul_left := by simp
         definite := LevelForm.eq_zero_of_innerAt_self 1 })
 ```
-<sub>`frag:9fdc2c30` · L636–650 · uses [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`LevelForm.conj_innerAt`](28-LevelForm.conj_innerAt.md#frag-ffc2798f), [`LevelForm.innerAt`](25-LevelForm.innerAt.md#frag-c09dbd4c), [`classSum`](../../Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`stdRatPoints`](../../Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +5 more</sub>
+<sub>`frag:9fdc2c30` · L636–650 · uses [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`LevelForm.conj_innerAt`](28-LevelForm.conj_innerAt.md#frag-ffc2798f), [`LevelForm.innerAt`](25-LevelForm.innerAt.md#frag-c09dbd4c), [`classSum`](../../Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`stdRatPoints`](../../Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

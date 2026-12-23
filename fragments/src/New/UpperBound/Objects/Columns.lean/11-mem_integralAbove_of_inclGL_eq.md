@@ -39,13 +39,14 @@ content_hash: 1c4e47da69ab
 **Depends on:**
 - [`Gf`, `localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`inclGL`](../LiftLawsModuloN.lean/09-inclGL-and-2-more.md#frag-2c661932) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
 - [`_root_.New.atPlaces`](../../../../Lib/SiegelWeil/SingularForms/CentreCoefficients.lean/10-componentsAt-and-1-more.md#frag-9ff66780) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`integralAbove`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
-- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf.atPlace`](../../../../Lib/Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`mem_intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
 - [`Gf.atPlace_star_mem_iff`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-1c23dace) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
@@ -77,7 +78,7 @@ lemma mem_integralAbove_of_inclGL_eq {g : Gf E n} {a : GL n (O (F := LocProd P))
 
 end
 ```
-<sub>`frag:ab74ebdb` · L203–216 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`inclGL`](../LiftLawsModuloN.lean/09-inclGL-and-2-more.md#frag-2c661932), [`_root_.New.atPlaces`](../../../../Lib/SiegelWeil/SingularForms/CentreCoefficients.lean/10-componentsAt-and-1-more.md#frag-9ff66780), [`integralAbove`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.atPlace`](../../../../Lib/Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) +3 more</sub>
+<sub>`frag:ab74ebdb` · L203–216 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`inclGL`](../LiftLawsModuloN.lean/09-inclGL-and-2-more.md#frag-2c661932), [`_root_.New.atPlaces`](../../../../Lib/SiegelWeil/SingularForms/CentreCoefficients.lean/10-componentsAt-and-1-more.md#frag-9ff66780), [`integralAbove`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60), [`Gf.atPlace`](../../../../Lib/Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

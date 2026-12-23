@@ -38,14 +38,17 @@ content_hash: a874df029072
 
 **Depends on:**
 - [`IsGoodOver`](02-IsGoodOver.md#frag-c454b926)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`New.IsDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-031506d2) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
-- [`complexPoint`, `toIntegers`](11-ThetaClosure-and-3-more.md#frag-84c36e5d)
+- [`complexPoint`, `ThetaClosure`, `toIntegers`](11-ThetaClosure-and-3-more.md#frag-84c36e5d)
+- [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177)
 - [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsGoodAt`](../PELThetaTori.lean/08-IsGoodAt.md#frag-5b7f7773) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`New.exists_valuative_arc_of_isDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/17-New.exists_valuative_arc_of_isDenseFamily.md#frag-59cfc7f7) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
 
 **Used by:**
 - [`exists_hasThetaFibres`](17-exists_hasThetaFibres.md#frag-a78ee850)
+- [`nonempty_universalFamily`](24-nonempty_universalFamily.md#frag-176e0748)
 <!-- /frag:links -->
 
 <a id="frag-523f9933"></a>
@@ -70,7 +73,7 @@ lemma exists_arc_isGoodAt (hR_good : IsGoodOver D R)
       D.IsGoodAt
         ((maximalIdeal v.valuationSubring).comap (Spec.preimage (α ≫ C.toIntegers)).hom) := by
 ```
-<sub>`frag:523f9933` · L298–309 · uses [`IsGoodOver`](02-IsGoodOver.md#frag-c454b926), [`New.IsDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-031506d2), [`complexPoint`](11-ThetaClosure-and-3-more.md#frag-84c36e5d), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`IsGoodAt`](../PELThetaTori.lean/08-IsGoodAt.md#frag-5b7f7773), [`toIntegers`](11-ThetaClosure-and-3-more.md#frag-a8d8ad36)</sub>
+<sub>`frag:523f9933` · L298–309 · uses [`IsGoodOver`](02-IsGoodOver.md#frag-c454b926), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`New.IsDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-031506d2), [`complexPoint`](11-ThetaClosure-and-3-more.md#frag-84c36e5d), [`ThetaClosure`](11-ThetaClosure-and-3-more.md#frag-79c1f197), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`IsGoodAt`](../PELThetaTori.lean/08-IsGoodAt.md#frag-5b7f7773) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +110,7 @@ TODO(agent): one line saying what this block is.
   rw [h_ideal, hw]
   exact hR_good m hm
 ```
-<sub>`frag:dcf9cbe9` · L311–327 · uses [`New.exists_valuative_arc_of_isDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/17-New.exists_valuative_arc_of_isDenseFamily.md#frag-59cfc7f7), [`toIntegers`](11-ThetaClosure-and-3-more.md#frag-a8d8ad36)</sub>
+<sub>`frag:dcf9cbe9` · L311–327 · uses [`ThetaClosure`](11-ThetaClosure-and-3-more.md#frag-79c1f197), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`New.exists_valuative_arc_of_isDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/17-New.exists_valuative_arc_of_isDenseFamily.md#frag-59cfc7f7), [`toIntegers`](11-ThetaClosure-and-3-more.md#frag-a8d8ad36)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

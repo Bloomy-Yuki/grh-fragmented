@@ -38,8 +38,11 @@ content_hash: c8d9f850508b
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsStable`](../Setup.lean/33-ideleM-and-4-more.md#frag-8a125326) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`ratMiddle`, `G`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`isStable_besselS`](../AmplitudeSums.lean/02-isStable_besselS.md#frag-a72aeed1) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`Shape.Form.besselS`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/43-Shape.Form.besselH-and-1-more.md#frag-6c3f0a52) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
 - [`AvoidsScalarCosets.amplitudeSum_compl_besselS_eq`](32-AvoidsScalarCosets.amplitudeSum_compl_besselS_eq.md#frag-8d5e49a4)
@@ -60,7 +63,7 @@ lemma isStable_compl_besselS [HasPrimitiveRoot5040 E] :
     S.IsStable ((S.ratMiddle E).besselS : Set (S.G E))ᶜ :=
   fun u hu u' hu' γ ↦ (S.isStable_besselS u hu u' hu' γ).not
 ```
-<sub>`frag:7e8d1503` · L330–334 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsStable`](../Setup.lean/33-ideleM-and-4-more.md#frag-8a125326), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`isStable_besselS`](../AmplitudeSums.lean/02-isStable_besselS.md#frag-a72aeed1)</sub>
+<sub>`frag:7e8d1503` · L330–334 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsStable`](../Setup.lean/33-ideleM-and-4-more.md#frag-8a125326), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`isStable_besselS`](../AmplitudeSums.lean/02-isStable_besselS.md#frag-a72aeed1), [`Shape.Form.besselS`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/43-Shape.Form.besselH-and-1-more.md#frag-6c3f0a52)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,9 +40,11 @@ content_hash: 94859809281f
 - [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`E`](../Charts.lean/20-E.md#frag-8b1e2845) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Witt.p_dvd_iff`](../../PeriodRings/Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-67fffd72) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
 - [`IsPeriodMatrix.exists_frame`](16-IsPeriodMatrix.exists_frame.md#frag-19e038cb)
@@ -68,7 +70,7 @@ lemma constantCoeff_eq_zero_of_p_dvd_mulVec {U Z : Matrix d d BPlus} {Q : Matrix
     (s : d → c.S) (hs : ∀ j : d, ↑p ∣ (Q *ᵥ fun i : d ↦ (s i : Ainf)) j) (i : d) :
     π (s i).val = 0 := by
 ```
-<sub>`frag:5a96e271` · L393–402 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1)</sub>
+<sub>`frag:5a96e271` · L393–402 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +106,7 @@ TODO(agent): one line saying what this block is.
     rfl
   exact p_dvd_iff.mp ⟨s' i, congrFun h_s_eq i⟩
 ```
-<sub>`frag:e6e17efc` · L404–419 · uses [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea)</sub>
+<sub>`frag:e6e17efc` · L404–419 · uses [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Witt.p_dvd_iff`](../../PeriodRings/Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-67fffd72)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

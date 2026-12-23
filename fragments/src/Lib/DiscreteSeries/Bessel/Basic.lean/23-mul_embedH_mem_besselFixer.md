@@ -37,6 +37,7 @@ content_hash: fa749aa27538
 
 **Depends on:**
 - [`G₁`](08-G1-and-9-more.md#frag-ad37fb22)
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`embedH`](18-embedH.md#frag-b2b28ba4)
 - [`mem_besselFixer_of_mem_besselU0`, `mem_besselFixer_of_mem_besselH`](../../Bruhat/FloorGroups.lean/46-frameMatrix_mul_besselH-and-3-more.md#frag-19517dcb) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -62,7 +63,7 @@ lemma mul_embedH_mem_besselFixer {u : 𝔰.G₁} (hu : u ∈ besselU0)
     (h : U (1 : Matrix 𝔰.κ 𝔰.κ ℂ)) : u * embedH h ∈ besselFixer :=
   mul_mem (mem_besselFixer_of_mem_besselU0 hu) (mem_besselFixer_of_mem_besselH (toBesselH_mem h))
 ```
-<sub>`frag:a0623a0c` · L540–543 · uses [`G₁`](08-G1-and-9-more.md#frag-ad37fb22), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`embedH`](18-embedH.md#frag-b2b28ba4), [`mem_besselFixer_of_mem_besselU0`](../../Bruhat/FloorGroups.lean/46-frameMatrix_mul_besselH-and-3-more.md#frag-19517dcb), [`mem_besselFixer_of_mem_besselH`](../../Bruhat/FloorGroups.lean/46-frameMatrix_mul_besselH-and-3-more.md#frag-005b8410), [`toBesselH_mem`](03-toBesselH_mem.md#frag-07072f5c)</sub>
+<sub>`frag:a0623a0c` · L540–543 · uses [`G₁`](08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`embedH`](18-embedH.md#frag-b2b28ba4), [`mem_besselFixer_of_mem_besselU0`](../../Bruhat/FloorGroups.lean/46-frameMatrix_mul_besselH-and-3-more.md#frag-19517dcb), [`mem_besselFixer_of_mem_besselH`](../../Bruhat/FloorGroups.lean/46-frameMatrix_mul_besselH-and-3-more.md#frag-005b8410), [`toBesselH_mem`](03-toBesselH_mem.md#frag-07072f5c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

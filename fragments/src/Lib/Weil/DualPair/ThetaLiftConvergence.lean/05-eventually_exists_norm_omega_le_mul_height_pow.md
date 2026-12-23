@@ -39,6 +39,8 @@ content_hash: 2dd205fcc5bb
 **Depends on:**
 - [`G`, `GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`_root_.New.Space.exists_reduction_norm_le_height`](04-_root_.New.Space.exists_reduction_norm_le_height.md#frag-16735cce)
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -47,6 +49,7 @@ content_hash: 2dd205fcc5bb
 
 **Used by:**
 - [`moderate_growth`](14-moderate_growth.md#frag-eef27944)
+- [`exists_tsum_enorm_classTerm_mul_le`](../../Periods/Unfolding.lean/24-exists_tsum_enorm_classTerm_mul_le.md#frag-64eec301) · `src/Lib/Weil/Periods/Unfolding.lean`
 <!-- /frag:links -->
 
 <a id="frag-285e6fe8"></a>
@@ -65,7 +68,7 @@ theorem eventually_exists_norm_omega_le_mul_height_pow (g₀ : G E s) :
     ∀ᶠ a : ℕ in Filter.atTop, ∀ g : G E t, ∃ γ ∈ V.Γ,
       ‖Θ.ω (g₀, γ * g)‖ ≤ 2 ^ a * V.height g ^ a := by
 ```
-<sub>`frag:285e6fe8` · L189–194 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c)</sub>
+<sub>`frag:285e6fe8` · L189–194 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +116,7 @@ TODO(agent): one line saying what this block is.
     simpa only [inv_mul_cancel_right] using h_prod h_mem l h_factors
   exact ⟨γ, hγ, by grw [h_le, pow_right_comm, h_length]⟩
 ```
-<sub>`frag:97d32c6a` · L196–223 · uses [`_root_.New.Space.exists_reduction_norm_le_height`](04-_root_.New.Space.exists_reduction_norm_le_height.md#frag-16735cce), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`New.isCompact_U_norm_le`](../../../DiscreteSeries/Haar/TotalMass.lean/17-New.isCompact_U_norm_le-and-1-more.md#frag-157ab0d6), [`exists_norm_le_of_isCompact`](02-exists_norm_le_of_isCompact.md#frag-f8bbd3dd), [`GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a)</sub>
+<sub>`frag:97d32c6a` · L196–223 · uses [`_root_.New.Space.exists_reduction_norm_le_height`](04-_root_.New.Space.exists_reduction_norm_le_height.md#frag-16735cce), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`New.isCompact_U_norm_le`](../../../DiscreteSeries/Haar/TotalMass.lean/17-New.isCompact_U_norm_le-and-1-more.md#frag-157ab0d6), [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`exists_norm_le_of_isCompact`](02-exists_norm_le_of_isCompact.md#frag-f8bbd3dd), [`GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

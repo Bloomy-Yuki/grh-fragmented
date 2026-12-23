@@ -40,7 +40,12 @@ content_hash: 1d1be5e6ed48
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`index_re_le_sum_of_hasPrimeDensity`](../../Global/AlbertBrauerHasseNoether.lean/12-index_re_le_sum_of_hasPrimeDensity.md#frag-609e66dc) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`New.frequently_prime_uniformizer_div_mem_of_adeleNorm_mem`](../../Global/AlbertBrauerHasseNoether.lean/15-New.frequently_prime_uniformizer_div_mem_of_adeleNorm_mem.md#frag-224285cf) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`artinMap_surjective`](../../Global/NormTheorems.lean/03-artinMap_surjective.md#frag-e091d257) · `src/Lib/ClassField/Global/NormTheorems.lean`
+- [`eulerProd_ne_zero`](../ContinuationAtOne.lean/31-eulerProd_ne_zero.md#frag-7f3671d7) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
+- [`frequently_prime_q`](21-frequently_prime_q.md#frag-cd1dbbf0)
 <!-- /frag:links -->
 
 <a id="frag-8c91f493"></a>

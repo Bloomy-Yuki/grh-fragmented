@@ -41,6 +41,7 @@ content_hash: f3b519bcfcca
 
 **Depends on:**
 - [`𝒮`, `vacElem`, `ϱ`, `finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.entireThetaHom`](32-Space.entireThetaHom.md#frag-1f2df073)
 - [`entireTheta`](../../MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`eq_zero_of_apply_realVec_eq_zero`](../../MixedModel/RealTheta.lean/06-eq_zero_of_apply_realVec_eq_zero.md#frag-2bbed9bb) · `src/Lib/Weil/MixedModel/RealTheta.lean`
@@ -59,6 +60,7 @@ content_hash: f3b519bcfcca
 - [`Space.entireTheta_finHeisenbergOp`](35-Space.entireTheta_finHeisenbergOp.md#frag-5df2862a)
 - [`Space.isThetaFunction_iff`](41-Space.isThetaFunction_iff.md#frag-36ee3f94)
 - [`Space.range_apply_finVec_eq_range_ratShift_entireTheta`](34-Space.range_apply_finVec_eq_range_ratShift_entireTheta.md#frag-82ce8a32)
+- [`exists_mul_vacElem_integral_bounded`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/13-exists_mul_vacElem_integral_bounded.md#frag-7aaba4f1) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 <!-- /frag:links -->
 
 <a id="frag-ca436674"></a>
@@ -72,7 +74,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma Space.entireThetaHom_apply (φ : 𝒮 V) : V.entireThetaHom φ = entireTheta φ := rfl
 ```
-<sub>`frag:ca436674` · L495–495 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.entireThetaHom`](32-Space.entireThetaHom.md#frag-1f2df073), [`entireTheta`](../../MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955)</sub>
+<sub>`frag:ca436674` · L495–495 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.entireThetaHom`](32-Space.entireThetaHom.md#frag-1f2df073), [`entireTheta`](../../MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +100,7 @@ lemma Space.injective_entireThetaHom : Function.Injective V.entireThetaHom := by
   -- The denominator in the theta function is an exponential, so it does not vanish.
   simpa [entireThetaHom, entireTheta, Fock.realVac] using congrFun hφ z
 ```
-<sub>`frag:e0c228d1` · L498–503 · uses [`Space.entireThetaHom`](32-Space.entireThetaHom.md#frag-1f2df073), [`eq_zero_of_apply_realVec_eq_zero`](../../MixedModel/RealTheta.lean/06-eq_zero_of_apply_realVec_eq_zero.md#frag-2bbed9bb), [`entireTheta`](../../MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955), [`realVac`](../../Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554)</sub>
+<sub>`frag:e0c228d1` · L498–503 · uses [`Space.entireThetaHom`](32-Space.entireThetaHom.md#frag-1f2df073), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`eq_zero_of_apply_realVec_eq_zero`](../../MixedModel/RealTheta.lean/06-eq_zero_of_apply_realVec_eq_zero.md#frag-2bbed9bb), [`entireTheta`](../../MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955), [`realVac`](../../Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +127,7 @@ lemma Space.entireTheta_vacElem_ne_zero : entireTheta V.vacElem ≠ 0 := fun h_z
   simpa [V.injective_entireThetaHom (h_zero.trans (map_zero _).symm)] using
     V.dataInner_vacElem_vacElem
 ```
-<sub>`frag:00f5f33b` · L506–512 · uses [`entireTheta`](../../MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`Space.injective_entireThetaHom`](#frag-e0c228d1), [`dataInner_vacElem_vacElem`](../AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-584f420e)</sub>
+<sub>`frag:00f5f33b` · L506–512 · uses [`entireTheta`](../../MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.injective_entireThetaHom`](#frag-e0c228d1), [`dataInner_vacElem_vacElem`](../AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-584f420e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -156,7 +158,7 @@ lemma Space.entireTheta_rho (γ : n → E) (φ : 𝒮 V) :
     entireTheta (V.ϱ (finVec (finiteImage γ)) φ) = ratShift (-γ) (entireTheta φ) := by
   rw [entireTheta_translate_finiteImage γ V fockForm_apply, ratShift, realImage_neg]
 ```
-<sub>`frag:34be6901` · L515–525 · uses [`Space.IsStd`](../ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`entireTheta`](../../MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`finiteImage`](../../../General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0), [`ratShift`](10-ratShift-and-2-more.md#frag-be75cef0), [`entireTheta_translate_finiteImage`](../ThetaJets.lean/12-entireTheta_translate_finiteImage.md#frag-6a9c8b6d) +2 more</sub>
+<sub>`frag:34be6901` · L515–525 · uses [`Space.IsStd`](../ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`entireTheta`](../../MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`finiteImage`](../../../General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0), [`ratShift`](10-ratShift-and-2-more.md#frag-be75cef0) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

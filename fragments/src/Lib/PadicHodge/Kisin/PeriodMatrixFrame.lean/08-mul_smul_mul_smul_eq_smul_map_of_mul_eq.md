@@ -40,6 +40,7 @@ content_hash: 5ee49527cb73
 - [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`Ainf`, `FrobGal`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`E`](../Charts.lean/20-E.md#frag-8b1e2845) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 
 **Used by:**
@@ -64,7 +65,7 @@ lemma mul_smul_mul_smul_eq_smul_map_of_mul_eq {U Z : Matrix d d BPlus} {Q : Matr
     (hE : w * ainfToBPlus (m • c.E.val) = ainfToBPlus (c.E.val * r)) :
     U * w ^ h • (F * m • Z) = c.E.val ^ h • (r ^ h • ρ * m • Q).map ainfToBPlus := by
 ```
-<sub>`frag:4df0b71e` · L260–266 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`FrobGal`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-0bcca950)</sub>
+<sub>`frag:4df0b71e` · L260–266 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`FrobGal`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-0bcca950)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

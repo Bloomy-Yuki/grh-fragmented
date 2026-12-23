@@ -38,13 +38,14 @@ content_hash: aa145b1a1f09
 
 **Depends on:**
 - [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`varpiValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`HasNormalForm`](../NormalForm.lean/02-coupling-and-2-more.md#frag-2652d1bf) · `src/New/Derivatives/Divisibility/NormalForm.lean`
 - [`partnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-38662d6a) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
-- [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`boxes`](../../../../Lib/Weil/Construction/ThetaJets.lean/04-boxes.md#frag-10bbc520) · `src/Lib/Weil/Construction/ThetaJets.lean`
 - [`jet`](../../../../Lib/GLn/SchurModule/Basic.lean/02-borelMul-and-9-more.md#frag-96a560b4) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`minorProd`](04-minorProd-and-1-more.md#frag-741d4a9e)
@@ -103,7 +104,7 @@ theorem norm_jet_minorProd_le_of_charges [DecidableEq n'] (hp : chiK P.d p ≠ 1
           gammaPrime P.d p * (B - boxes (eraseHeightOne κ marked) N) -
           card (P.Φ s) * N ^ 3 * (1 + Real.logb p (max B 1 : ℕ))) : ℝ) := by
 ```
-<sub>`frag:e8919968` · L694–725 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`varpiValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a), [`HasNormalForm`](../NormalForm.lean/02-coupling-and-2-more.md#frag-2652d1bf), [`partnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-38662d6a), [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) +7 more</sub>
+<sub>`frag:e8919968` · L694–725 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`varpiValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a), [`HasNormalForm`](../NormalForm.lean/02-coupling-and-2-more.md#frag-2652d1bf), [`partnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-38662d6a), [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -135,7 +136,7 @@ TODO(agent): one line saying what this block is.
   rw [fillingCharge_congr (w := w') (fun τ h b h_occurs ↦ ite_eq_right h_occurs) i']
   linarith [h_error, mul_sum_deductionTerm_le P.d p (P.partner s p) κ N marked (p.log B)]
 ```
-<sub>`frag:ba50830b` · L727–738 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`partnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-38662d6a), [`IsChargeExponent`](15-IsChargeExponent-and-1-more.md#frag-84ee1c10), [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d), [`norm_jet_minorProd_le_of_isChargeExponent`](31-norm_jet_minorProd_le_of_isChargeExponent.md#frag-85124ff1), [`fillingCharge_congr`](17-fillingCharge_congr.md#frag-f8928d77), [`mul_sum_deductionTerm_le`](30-mul_sum_deductionTerm_le.md#frag-9938233a)</sub>
+<sub>`frag:ba50830b` · L727–738 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`partnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-38662d6a), [`IsChargeExponent`](15-IsChargeExponent-and-1-more.md#frag-84ee1c10), [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d), [`norm_jet_minorProd_le_of_isChargeExponent`](31-norm_jet_minorProd_le_of_isChargeExponent.md#frag-85124ff1), [`fillingCharge_congr`](17-fillingCharge_congr.md#frag-f8928d77), [`mul_sum_deductionTerm_le`](30-mul_sum_deductionTerm_le.md#frag-9938233a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

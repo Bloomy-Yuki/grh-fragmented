@@ -37,12 +37,13 @@ content_hash: 773c10d054aa
 **Source:** [`src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean` L466–473](../../../../../../src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean#L466-L473) · **File overview:** [GrothendieckSymbol.lean](README.md)
 
 **Depends on:**
+- [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`someUnitLocus`](../DepthVanishing.lean/03-someUnitLocus.md#frag-0d9b520e) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
 - [`unimodular`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d23aed11) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`IsInducedByCoords`, `unimodularLocus`, `symbolClass`](13-volumeForm-and-3-more.md#frag-10322725)
-- [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`H.map`, `reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`grothendieckSymbol`](15-grothendieckSymbol.md#frag-e5444f64)
 - [`map`](../../Etale/RelativeChains.lean/15-map.md#frag-239ea9df) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
@@ -71,7 +72,7 @@ lemma IsInducedByCoords.map_symbolClass {v : Fin d → c.baseAlg}
     relFreeAb.hom_ext hα
   rw [h_map, grothendieckSymbol]
 ```
-<sub>`frag:077bc558` · L466–473 · uses [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`someUnitLocus`](../DepthVanishing.lean/03-someUnitLocus.md#frag-0d9b520e), [`unimodular`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d23aed11), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`IsInducedByCoords`](13-volumeForm-and-3-more.md#frag-10322725), [`unimodularLocus`](13-volumeForm-and-3-more.md#frag-f459ab78), [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4) +5 more</sub>
+<sub>`frag:077bc558` · L466–473 · uses [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`someUnitLocus`](../DepthVanishing.lean/03-someUnitLocus.md#frag-0d9b520e), [`unimodular`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d23aed11), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`IsInducedByCoords`](13-volumeForm-and-3-more.md#frag-10322725), [`unimodularLocus`](13-volumeForm-and-3-more.md#frag-f459ab78), [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

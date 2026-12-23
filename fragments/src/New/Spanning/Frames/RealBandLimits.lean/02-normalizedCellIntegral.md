@@ -36,6 +36,8 @@ content_hash: cc171ccd1998
 **Source:** [`src/New/Spanning/Frames/RealBandLimits.lean` L72–77](../../../../../../src/New/Spanning/Frames/RealBandLimits.lean#L72-L77) · **File overview:** [RealBandLimits.lean](README.md)
 
 **Depends on:**
+- [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`normalizedOrbitalIntegral`](../../Bessel/Basic.lean/54-normalizedOrbitalIntegral.md#frag-53176578) · `src/New/Spanning/Bessel/Basic.lean`
 - [`cellChart`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/08-cellChart-and-2-more.md#frag-d9174f4d) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 
@@ -63,7 +65,7 @@ variable (F) in
 noncomputable def normalizedCellIntegral (p : ℕ → ℂˣ) : EuclideanSpace ℂ (I × I) :=
   normalizedOrbitalIntegral (cellChart 𝔰 𝔰.ϱ (p 𝔰.ϱ)) F p
 ```
-<sub>`frag:97612392` · L72–77 · uses [`normalizedOrbitalIntegral`](../../Bessel/Basic.lean/54-normalizedOrbitalIntegral.md#frag-53176578), [`cellChart`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/08-cellChart-and-2-more.md#frag-d9174f4d)</sub>
+<sub>`frag:97612392` · L72–77 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`normalizedOrbitalIntegral`](../../Bessel/Basic.lean/54-normalizedOrbitalIntegral.md#frag-53176578), [`cellChart`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/08-cellChart-and-2-more.md#frag-d9174f4d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

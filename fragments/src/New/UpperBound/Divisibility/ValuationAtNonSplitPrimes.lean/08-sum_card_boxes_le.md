@@ -38,6 +38,8 @@ content_hash: fdb0b09664f4
 **Depends on:**
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610) · `src/New/UpperBound/Objects/Weights.lean`
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -72,7 +74,7 @@ lemma sum_card_boxes_le {j r : ℕ} (T : WeylIndex (D.X (j + 1)) D.columnCount) 
         (#{b : Fin h | (T τ).1 h c b ∈ I} + #{b : Fin h | h.1 = 1 ∧ (T τ).1 h c b ∉ I}) ≤
       (if τ ∈ D.aPlaces then D.a else 0) + r * D.lowColumns j τ := by
 ```
-<sub>`frag:3406eef3` · L117–128 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`lowColumns`](../JetExponent.lean/02-lowColumns-and-3-more.md#frag-0d0f4c48)</sub>
+<sub>`frag:3406eef3` · L117–128 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +110,7 @@ TODO(agent): one line saying what this block is.
   grw [sum_le_sum fun h _ ↦ h_height h]
   simp only [h_top, lowColumns, mul_sum, ← card_X, sum_range, sum_add_distrib, le_refl]
 ```
-<sub>`frag:8a5daf8a` · L130–145 · uses [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`tableau_col_injective`](../../../../Lib/GLn/SchurModule/SchurMatrix.lean/30-tableau_col_injective.md#frag-96719b82), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`lowColumns`](../JetExponent.lean/02-lowColumns-and-3-more.md#frag-0d0f4c48), [`card_X`](../../Objects/Columns.lean/35-card_X-and-2-more.md#frag-d0312750)</sub>
+<sub>`frag:8a5daf8a` · L130–145 · uses [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`tableau_col_injective`](../../../../Lib/GLn/SchurModule/SchurMatrix.lean/30-tableau_col_injective.md#frag-96719b82), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

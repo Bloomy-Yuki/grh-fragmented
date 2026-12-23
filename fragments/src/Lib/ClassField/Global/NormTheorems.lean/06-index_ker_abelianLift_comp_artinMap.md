@@ -37,6 +37,7 @@ content_hash: 22207d1d6e16
 
 **Depends on:**
 - [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`artinMap`](../../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`artinMap_surjective`](03-artinMap_surjective.md#frag-7bffa3f0)
 - [`QZChar.ker`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
@@ -62,7 +63,7 @@ omit [IsGalois K L] in
 lemma index_ker_abelianLift_comp_artinMap :
     ((abelianLift χ).comp (artinMap Γ)).ker.index = finrank K L := by
 ```
-<sub>`frag:992950f9` · L170–174 · uses [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0), [`artinMap`](../../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21)</sub>
+<sub>`frag:992950f9` · L170–174 · uses [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0), [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`artinMap`](../../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +90,7 @@ TODO(agent): one line saying what this block is.
     _ = (ker χ).index := (index_comap_of_surjective _ (mk'_surjective _)).symm
     _ = finrank K L := (eq_fixingSubgroup_of_isProGalois (Γ := Γ) (L := L)).right
 ```
-<sub>`frag:65399bb0` · L176–182 · uses [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0), [`artinMap_surjective`](03-artinMap_surjective.md#frag-7bffa3f0), [`QZChar.ker`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0), [`eq_fixingSubgroup_of_isProGalois`](../../Places/ProfiniteGalois.lean/14-fixedFieldOf_fixingSubgroup-and-3-more.md#frag-b8b26fa6)</sub>
+<sub>`frag:65399bb0` · L176–182 · uses [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0), [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`artinMap_surjective`](03-artinMap_surjective.md#frag-7bffa3f0), [`QZChar.ker`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0), [`eq_fixingSubgroup_of_isProGalois`](../../Places/ProfiniteGalois.lean/14-fixedFieldOf_fixingSubgroup-and-3-more.md#frag-b8b26fa6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

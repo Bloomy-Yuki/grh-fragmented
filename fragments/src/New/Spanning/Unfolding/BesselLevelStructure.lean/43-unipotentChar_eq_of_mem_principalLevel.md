@@ -38,6 +38,8 @@ content_hash: 9d8f2a71fc33
 
 **Depends on:**
 - [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -81,7 +83,7 @@ lemma unipotentChar_eq_of_mem_principalLevel {u v : S.GFin} (hu : u ∈ besselU)
     (h_mem : u⁻¹ * ((S.inclHFin g)⁻¹ * v * S.inclHFin g) ∈ S.principalLevel) :
     S.unipotentChar v = S.unipotentChar u := by
 ```
-<sub>`frag:431c6e40` · L846–854 · uses [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b), [`unipotentChar`](../Setup.lean/33-ideleM-and-4-more.md#frag-7a11114f)</sub>
+<sub>`frag:431c6e40` · L846–854 · uses [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b), [`unipotentChar`](../Setup.lean/33-ideleM-and-4-more.md#frag-7a11114f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +122,7 @@ TODO(agent): one line saying what this block is.
   simp [unipotentChar, h_add, mul_add, S.selfDualChar.map_add_eq_mul,
     S.selfDualChar_eq_one_of_mem _ h_int]
 ```
-<sub>`frag:17e3c68b` · L856–874 · uses [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-6b2d27f5), [`_root_.New.mem_partialUnitriangularGroup_of_mem_floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/20-partialUnitriangularGroup_inf_floorGroup_last-and-1-more.md#frag-0e36f5a0), [`inclHFin_mem_besselH`](06-inclHFin_mem_besselH.md#frag-1b918c8c), [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02), [`simpleRootSum_mul`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/50-simpleRootSum_mul.md#frag-717a8885), [`ideleM`](../Setup.lean/33-ideleM-and-4-more.md#frag-8d2c778d) +6 more</sub>
+<sub>`frag:17e3c68b` · L856–874 · uses [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-6b2d27f5), [`_root_.New.mem_partialUnitriangularGroup_of_mem_floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/20-partialUnitriangularGroup_inf_floorGroup_last-and-1-more.md#frag-0e36f5a0), [`inclHFin_mem_besselH`](06-inclHFin_mem_besselH.md#frag-1b918c8c), [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

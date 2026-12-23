@@ -37,6 +37,7 @@ content_hash: 8376afceccdb
 
 **Depends on:**
 - [`G₁`, `FrameMatrix`, `J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`RealPlace.dualProducts`](24-RealPlace.dualProducts.md#frag-33c8e085)
 - [`IsHermitianInvolution.det_ne_zero`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/15-IsHermitianInvolution.det_ne_zero.md#frag-420a7f85) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
@@ -87,7 +88,7 @@ structure RealPlace.IsTriangularBasis (y : 𝔰.G₁) (Z : 𝔰.FrameMatrix)
 
 end Subframe
 ```
-<sub>`frag:5e012748` · L499–518 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`RealPlace.dualProducts`](24-RealPlace.dualProducts.md#frag-33c8e085), [`IsHermitianInvolution.det_ne_zero`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/15-IsHermitianInvolution.det_ne_zero.md#frag-420a7f85)</sub>
+<sub>`frag:5e012748` · L499–518 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`RealPlace.dualProducts`](24-RealPlace.dualProducts.md#frag-33c8e085), [`IsHermitianInvolution.det_ne_zero`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/15-IsHermitianInvolution.det_ne_zero.md#frag-420a7f85)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -49,6 +49,7 @@ content_hash: 7db847ce7a2f
 - [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`fockMoment`](../../Fock/WeightedNorms.lean/02-fockMoment.md#frag-6dab8915) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`integrated`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`latticeBall`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-0719ed8a) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`New.Fock.exists_enorm_le_mul_fockMoment_of_norm_sub_le`](../../Fock/WeightedNorms.lean/23-New.Fock.exists_enorm_le_mul_fockMoment_of_norm_sub_le.md#frag-5f5c8e37) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`Space.exists_rho_eq_realHeisenbergOp`](25-Space.exists_rho_eq_realHeisenbergOp.md#frag-7394d25b)
 - [`Space.rho_omega`](26-Space.rho_omega.md#frag-4296233e)
@@ -88,7 +89,7 @@ lemma Space.exists_norm_le_of_differences {E n : Type} [Field E] [CMType E] [Wei
       ∀ v : fockSpace (realSigns E s), fockMoment l v ≠ ⊤ →
       ‖Λ (V.ω g (V.integrated v f₀))‖ ≤ C * ‖Λ ∘L V.ω g‖ * δ ^ l * (fockMoment l v).toReal := by
 ```
-<sub>`frag:93c841a7` · L525–544 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa) +7 more</sub>
+<sub>`frag:93c841a7` · L525–544 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: f0d91f6e9de1
 
 **Depends on:**
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
 - [`constTermAt_smul_k`](../../../SiegelWeil/Tower/ConstantTerm.lean/08-constTermAt_smul_k.md#frag-f43acc0e) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
@@ -51,6 +53,13 @@ content_hash: f0d91f6e9de1
 - [`lineTermReal_true_eq_realTargetZeroTerm`](../../MixedModel/TargetZeroTerm.lean/07-lineTermReal_true_eq_realTargetZeroTerm.md#frag-dc339633) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
 - [`exists_realTargetZeroTerm_realPairWeil`](../../MixedModel/TargetZeroTerm.lean/13-exists_realTargetZeroTerm_realPairWeil.md#frag-bd85bcd9) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
 - [`theta_zeroTerm_stdColDatum_eq_zero`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/13-theta_zeroTerm_stdColDatum_eq_zero.md#frag-33254160) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`integral_thetaSmall_lineRadical_eq_mul_thetaSmall`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/14-integral_thetaSmall_lineRadical_eq_mul_thetaSmall.md#frag-2a86b3cb) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`latticeLift_eq_latticeUnitary_add_isotropic`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/14-latticeLift_eq_latticeUnitary_add_isotropic.md#frag-3397797a) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`splitting`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/46-homZeroPart-and-1-more.md#frag-8bbb78f5) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`zeroTerm_splitting_tripleWeil`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/50-zeroTerm_splitting_tripleWeil.md#frag-12956168) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/07-DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap.md#frag-0b4ab8c2) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`DoubleLiftData.zeroTerm_stackedStringMap_planes`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/12-DoubleLiftData.zeroTerm_stackedStringMap_planes.md#frag-ad379ba5) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-74a10810) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-f0a1b357"></a>
@@ -78,7 +87,7 @@ def homTarget : (T.hom V).Splitting (T.hom V₀) (p × n') where
     simp [D.card_eq]
     ring
 ```
-<sub>`frag:f0a1b357` · L113–127 · uses [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d)</sub>
+<sub>`frag:f0a1b357` · L113–127 · uses [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,7 @@ content_hash: 087af53cb5a1
 **Depends on:**
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`selfDualAddChar`, `traceOneAdele`, `half`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`semichar`](../FiniteMultiplier.lean/08-semichar.md#frag-26368a4f) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
@@ -57,11 +58,13 @@ content_hash: 087af53cb5a1
 - [`finHeisenbergOp_mem_standardData`](../../../../New/Derivatives/Vacuum/JetIntegrality.lean/10-finHeisenbergOp_mem_standardData.md#frag-3fbd158f) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
 - [`heisenbergFinPart_translateDatum_of_disjoint`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/06-heisenbergFinPart_translateDatum_of_disjoint.md#frag-f3c006ff) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
 - [`gluedVacuum_eq_sum_translates`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/16-gluedVacuum_eq_sum_translates.md#frag-a2e3908f) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`exists_supported_translateDatum_eq`](../../../../New/UpperBound/Divisibility/ChainValuation.lean/05-exists_supported_translateDatum_eq.md#frag-499ec02d) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
 - [`New.Seesaw.isAdmissibleCombination_weil_vacElem`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/34-New.Seesaw.isAdmissibleCombination_weil_vacElem.md#frag-b2ccf9c9) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`exists_finEval_finHeisenbergOp_vacElem`](../../../../New/UpperBound/Seesaw/AdmissibleEvaluation.lean/22-exists_finEval_finHeisenbergOp_vacElem.md#frag-f13c4dd3) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
 - [`exists_finHeisenbergOp_add_vacElem`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/16-exists_finHeisenbergOp_add_vacElem.md#frag-36c3c9e6) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`exists_zeroTermFin_finHeisenbergOp_eq_smul`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/31-exists_zeroTermFin_finHeisenbergOp_eq_smul.md#frag-614de069) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`finHeisenbergOp_neighbourTranslation_add`](../../../../New/UpperBound/Seesaw/NeighbourVacuum.lean/07-finHeisenbergOp_neighbourTranslation_add.md#frag-f870114f) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
+- [`isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRep`](../../../../New/UpperBound/Seesaw/NeighbourVacuum.lean/15-isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRe.md#frag-0f53b8e0) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
 <!-- /frag:links -->
 
 <a id="frag-1ec5f5fb"></a>
@@ -79,7 +82,7 @@ lemma finHeisenbergOp_finHeisenbergOp (x y : n → 𝔸f E) (f : 𝒮 V) :
     V.finHeisenbergOp x (V.finHeisenbergOp y f) =
       selfDualAddChar E (star traceOneAdele * star y ⬝ᵥ x) • V.finHeisenbergOp (x + y) f := by
 ```
-<sub>`frag:1ec5f5fb` · L106–110 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`selfDualAddChar`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12), [`traceOneAdele`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-6b0c5390)</sub>
+<sub>`frag:1ec5f5fb` · L106–110 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`selfDualAddChar`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12), [`traceOneAdele`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-6b0c5390)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

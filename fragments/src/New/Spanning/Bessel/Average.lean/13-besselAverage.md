@@ -37,8 +37,12 @@ content_hash: b392dcc0663b
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.besselGraph`](03-Shape.besselGraph.md#frag-60b751c4)
 - [`besselIntegrand`](12-besselIntegrand.md#frag-97ab9153)
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Shape.besselGraphMeasure`](07-Shape.besselGraphMeasure-and-2-more.md#frag-dd773935)
 
 **Used by:**
@@ -77,7 +81,7 @@ end New
 
 end
 ```
-<sub>`frag:d5059acd` · L172–181 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.besselGraph`](03-Shape.besselGraph.md#frag-60b751c4), [`besselIntegrand`](12-besselIntegrand.md#frag-97ab9153), [`Shape.besselGraphMeasure`](07-Shape.besselGraphMeasure-and-2-more.md#frag-dd773935)</sub>
+<sub>`frag:d5059acd` · L172–181 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.besselGraph`](03-Shape.besselGraph.md#frag-60b751c4), [`besselIntegrand`](12-besselIntegrand.md#frag-97ab9153), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape.besselGraphMeasure`](07-Shape.besselGraphMeasure-and-2-more.md#frag-dd773935)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

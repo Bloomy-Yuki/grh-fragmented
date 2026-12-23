@@ -80,6 +80,7 @@ content_hash: 215f31d9bdd1
 - [`fockPoly_eq_schurCoeffPoly`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/17-fockPoly_eq_schurCoeffPoly.md#frag-da50ade5) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`DescentPair.exists_invariant_pairing_eq_innerAt`](../../../../New/OneLift/TestedForms.lean/15-DescentPair.exists_invariant_pairing_eq_innerAt.md#frag-bc49eff5) · `src/New/OneLift/TestedForms.lean`
 - [`letterPoly`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-753e9af2) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`_root_.New.exists_isRoot_cubic_constantCoeff_eq_zero`](../../../CM/FormalGroup/IntegralParameter.lean/17-_root_.New.exists_isRoot_cubic_constantCoeff_eq_zero.md#frag-88aadd2d) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 - [`detPowToPoly`](../../Branching/IntegralMap.lean/04-branchKernel-and-1-more.md#frag-5a702a12) · `src/Lib/GLn/Branching/IntegralMap.lean`
 - [`exists_eval_detPowToPoly_eq_mul_branchKernel`](../../Branching/IntegralMap.lean/09-exists_eval_detPowToPoly_eq_mul_branchKernel.md#frag-2135067a) · `src/Lib/GLn/Branching/IntegralMap.lean`
 - [`exists_smul_weylKernel_mul_eq_toPoly`](../../Branching/NormBound.lean/16-exists_smul_weylKernel_mul_eq_toPoly.md#frag-f496b1e9) · `src/Lib/GLn/Branching/NormBound.lean`

@@ -41,13 +41,15 @@ content_hash: 242f370b64bc
 
 **Depends on:**
 - [`IsChosen`, `piM`](02-piM-and-2-more.md#frag-9ca29f13)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`piM_mul_star`](03-piM_mul_star-and-2-more.md#frag-dcf6a956)
 - [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`q_eq_of_modEq_one`](../WeilData.lean/02-smul_eq_self_iff_eq_one-and-1-more.md#frag-96e143e9) · `src/New/Derivatives/Field/WeilData.lean`
 - [`levelPrime_modEq_one`](../../../Reduction/Data/Magnitudes.lean/05-cast_a-and-9-more.md#frag-fe700ec4) · `src/New/Reduction/Data/Magnitudes.lean`
-- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
 - [`exists_mulChar_orderOf_eq_sq_of_isChosen`](06-exists_mulChar_orderOf_eq_sq_of_isChosen.md#frag-5d9c89f8)
@@ -98,7 +100,7 @@ lemma exists_levelPrime_mem_of_isChosen (hw : D.IsChosen w) :
   rw [piM_mul_star, M, Nat.cast_mul] at h_mem
   exact Fin.exists_fin_two.2 (w.isPrime.mem_or_mem h_mem)
 ```
-<sub>`frag:daa0a226` · L115–123 · uses [`IsChosen`](02-piM-and-2-more.md#frag-9ca29f13), [`piM`](02-piM-and-2-more.md#frag-1f36cb22), [`piM_mul_star`](03-piM_mul_star-and-2-more.md#frag-dcf6a956), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda)</sub>
+<sub>`frag:daa0a226` · L115–123 · uses [`IsChosen`](02-piM-and-2-more.md#frag-9ca29f13), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`piM`](02-piM-and-2-more.md#frag-1f36cb22), [`piM_mul_star`](03-piM_mul_star-and-2-more.md#frag-dcf6a956), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +126,7 @@ lemma isChosen_iff : D.IsChosen w ↔ ∃ i : Fin 2, D.IsChosen w ∧ ↑(D.leve
   ⟨fun hw ↦ (D.exists_levelPrime_mem_of_isChosen hw).imp fun _ h_mem ↦ ⟨hw, h_mem⟩,
     fun ⟨_, hw, _⟩ ↦ hw⟩
 ```
-<sub>`frag:f09bc185` · L126–131 · uses [`IsChosen`](02-piM-and-2-more.md#frag-9ca29f13), [`exists_levelPrime_mem_of_isChosen`](#frag-daa0a226)</sub>
+<sub>`frag:f09bc185` · L126–131 · uses [`IsChosen`](02-piM-and-2-more.md#frag-9ca29f13), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`exists_levelPrime_mem_of_isChosen`](#frag-daa0a226)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -149,7 +151,7 @@ degree one. -/
 lemma q_eq_levelPrime (hw : ↑(D.levelPrime i) ∈ w.asIdeal) : w.q = D.levelPrime i :=
   q_eq_of_modEq_one (D.levelPrime_modEq_one i) hw
 ```
-<sub>`frag:c0e96e76` · L134–138 · uses [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`q_eq_of_modEq_one`](../WeilData.lean/02-smul_eq_self_iff_eq_one-and-1-more.md#frag-96e143e9), [`levelPrime_modEq_one`](../../../Reduction/Data/Magnitudes.lean/05-cast_a-and-9-more.md#frag-fe700ec4)</sub>
+<sub>`frag:c0e96e76` · L134–138 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`q_eq_of_modEq_one`](../WeilData.lean/02-smul_eq_self_iff_eq_one-and-1-more.md#frag-96e143e9), [`levelPrime_modEq_one`](../../../Reduction/Data/Magnitudes.lean/05-cast_a-and-9-more.md#frag-fe700ec4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -171,7 +173,7 @@ TODO(agent): one line saying what this block is.
 lemma finite_isChosen : {w : FinPlace D.E | D.IsChosen w}.Finite := by
   simp [IsChosen, ← dvd_span_singleton, finite_factors]
 ```
-<sub>`frag:96ac03f4` · L141–142 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsChosen`](02-piM-and-2-more.md#frag-9ca29f13)</sub>
+<sub>`frag:96ac03f4` · L141–142 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsChosen`](02-piM-and-2-more.md#frag-9ca29f13)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

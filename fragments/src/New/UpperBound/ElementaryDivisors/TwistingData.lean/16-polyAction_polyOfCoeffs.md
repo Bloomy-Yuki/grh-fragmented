@@ -44,7 +44,7 @@ content_hash: 04ddb6066c1e
 - [`linSubst`](../../../../Lib/GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-a4ccc598) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`Monomials`](../../../../Lib/GLn/SchurModule/Basic.lean/19-Monomials.md#frag-2863462c) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`symPowMatrix`](../../../../Lib/GLn/SchurModule/Basic.lean/21-symPowMatrix.md#frag-e7a9082a) · `src/Lib/GLn/SchurModule/Basic.lean`
-- [`sum_monomials_eq_of_isHomogeneous`](../../../../Lib/GLn/SchurModule/Basic.lean/20-linSubst_eq_bind1-and-6-more.md#frag-e45d11e5) · `src/Lib/GLn/SchurModule/Basic.lean`
+- [`sum_monomials_eq_of_isHomogeneous`, `Monomials.isHomogeneous_linSubst`](../../../../Lib/GLn/SchurModule/Basic.lean/20-linSubst_eq_bind1-and-6-more.md#frag-e45d11e5) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`kroneckerPi`](../../../../Lib/General/Groups/BesselGroups.lean/03-kroneckerPi.md#frag-73849197) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
@@ -110,7 +110,7 @@ TODO(agent): one line saying what this block is.
         simp [mono, monomial_eq, polyOfCoeffs, exponentOf, prod_prod_type_right, mulVec_eq_sum,
           smul_eq_C_mul, Finset.mul_sum]
 ```
-<sub>`frag:e1264eda` · L356–372 · uses [`Exponents`](02-Exponents-and-2-more.md#frag-67db6330), [`linSubst`](../../../../Lib/GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-a4ccc598), [`letterMatrix`](05-P-and-9-more.md#frag-cbd262de), [`Monomials`](../../../../Lib/GLn/SchurModule/Basic.lean/19-Monomials.md#frag-2863462c), [`symPowMatrix`](../../../../Lib/GLn/SchurModule/Basic.lean/21-symPowMatrix.md#frag-e7a9082a), [`sum_monomials_eq_of_isHomogeneous`](../../../../Lib/GLn/SchurModule/Basic.lean/20-linSubst_eq_bind1-and-6-more.md#frag-e45d11e5), [`polyAction`](05-P-and-9-more.md#frag-40623704), [`polyOfCoeffs`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-9b3d2a8e) +3 more</sub>
+<sub>`frag:e1264eda` · L356–372 · uses [`Exponents`](02-Exponents-and-2-more.md#frag-67db6330), [`linSubst`](../../../../Lib/GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-a4ccc598), [`letterMatrix`](05-P-and-9-more.md#frag-cbd262de), [`Monomials`](../../../../Lib/GLn/SchurModule/Basic.lean/19-Monomials.md#frag-2863462c), [`symPowMatrix`](../../../../Lib/GLn/SchurModule/Basic.lean/21-symPowMatrix.md#frag-e7a9082a), [`sum_monomials_eq_of_isHomogeneous`](../../../../Lib/GLn/SchurModule/Basic.lean/20-linSubst_eq_bind1-and-6-more.md#frag-e45d11e5), [`polyAction`](05-P-and-9-more.md#frag-40623704), [`polyOfCoeffs`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-9b3d2a8e) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

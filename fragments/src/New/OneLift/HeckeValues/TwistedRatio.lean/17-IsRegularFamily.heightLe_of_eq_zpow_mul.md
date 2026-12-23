@@ -43,6 +43,7 @@ content_hash: 509a90bc6b29
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`IsRegularFamily`](../../../Determinant/Twist/FitTwists.lean/12-IsRegularFamily.md#frag-0696a4d4) · `src/New/Determinant/Twist/FitTwists.lean`
 - [`HeightLe`](../../../Reduction/Lattices/Heights.lean/03-HeightLe.md#frag-cc0bcb79) · `src/New/Reduction/Lattices/Heights.lean`
+- [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`rpow_mul`](../../../Reduction/Lattices/Heights.lean/06-rpow_mul.md#frag-505c3c03) · `src/New/Reduction/Lattices/Heights.lean`
 
 **Used by:**
@@ -88,7 +89,7 @@ lemma IsRegularFamily.heightLe_of_eq_zpow_mul {c c' : ℝ} {y y' : PrimePadicIso
     (hc : c ≤ c') (hy : ∀ ι : PrimePadicIso, y' ι ≠ 0 → ∃ k : ℤ, y' ι = (θ ι).normQ ^ k * y ι) :
     HeightLe c' y' := by
 ```
-<sub>`frag:053c9f5a` · L381–409 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`PrimePadicIso`](../../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`IsRegularFamily`](../../../Determinant/Twist/FitTwists.lean/12-IsRegularFamily.md#frag-0696a4d4), [`HeightLe`](../../../Reduction/Lattices/Heights.lean/03-HeightLe.md#frag-cc0bcb79)</sub>
+<sub>`frag:053c9f5a` · L381–409 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`PrimePadicIso`](../../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`IsRegularFamily`](../../../Determinant/Twist/FitTwists.lean/12-IsRegularFamily.md#frag-0696a4d4), [`HeightLe`](../../../Reduction/Lattices/Heights.lean/03-HeightLe.md#frag-cc0bcb79), [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

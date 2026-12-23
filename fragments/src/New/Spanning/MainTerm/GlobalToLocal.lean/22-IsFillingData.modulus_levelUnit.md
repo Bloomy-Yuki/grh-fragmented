@@ -38,9 +38,16 @@ content_hash: afa49e73516e
 
 **Depends on:**
 - [`IsFillingData`](../FillingLevel.lean/05-IsFillingData.md#frag-5a8c8e4c) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`PlaceData`](../../Frames/Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`latticeMiddle`, `M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`ideleM`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8d2c778d) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`integralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-60a7cd7d) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
-- [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`ideleM_val`, `ideleM_mem`](../../Unfolding/BesselLevelStructure.lean/31-ideleM_val-and-1-more.md#frag-f6cd77b7) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`_root_.New.Floors.IntegralPlace.modulus_evalPlaces_rpow_half`](19-_root_.New.Floors.IntegralPlace.modulus_evalPlaces_rpow_half.md#frag-88d2d1c5)
 - [`mem_Ô_iff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/09-mem_integralOff-and-7-more.md#frag-fce3fe28) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
@@ -72,7 +79,7 @@ theorem IsFillingData.modulus_levelUnit [hF : S.IsFillingData T F]
       P.modulus_evalPlaces_rpow_half ⟨((mem_Ô_iff T).1 S.ideleM_mem).2, hM_inv.out⟩
   rw [← h_rat, ← rpow_natCast, Nat.cast_ofNat, rpow_inv_rpow two_ne_zero]
 ```
-<sub>`frag:dbfa5a97` · L581–592 · uses [`IsFillingData`](../FillingLevel.lean/05-IsFillingData.md#frag-5a8c8e4c), [`ideleM`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8d2c778d), [`integralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-60a7cd7d), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`ideleM_val`](../../Unfolding/BesselLevelStructure.lean/31-ideleM_val-and-1-more.md#frag-f6cd77b7), [`_root_.New.Floors.IntegralPlace.modulus_evalPlaces_rpow_half`](19-_root_.New.Floors.IntegralPlace.modulus_evalPlaces_rpow_half.md#frag-88d2d1c5), [`mem_Ô_iff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/09-mem_integralOff-and-7-more.md#frag-fce3fe28), [`ideleM_mem`](../../Unfolding/BesselLevelStructure.lean/31-ideleM_val-and-1-more.md#frag-d915d709)</sub>
+<sub>`frag:dbfa5a97` · L581–592 · uses [`IsFillingData`](../FillingLevel.lean/05-IsFillingData.md#frag-5a8c8e4c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`PlaceData`](../../Frames/Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

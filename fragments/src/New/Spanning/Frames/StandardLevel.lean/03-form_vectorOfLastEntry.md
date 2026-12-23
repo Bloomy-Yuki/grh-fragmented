@@ -37,6 +37,7 @@ content_hash: 7a9e3c9d2bfa
 
 **Depends on:**
 - [`Shape.BesselIndex`, `Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436) · `src/New/Spanning/Bessel/Basic.lean`
 - [`vectorOfLastEntry`](02-vectorOfLastEntry.md#frag-968d4da7)
 - [`besselLatticeBasis`](../../Bessel/Basic.lean/40-besselLatticeBasis.md#frag-d8ed00e5) · `src/New/Spanning/Bessel/Basic.lean`
@@ -71,7 +72,7 @@ lemma form_vectorOfLastEntry (hN : π * star ↑π = N) :
     -- (b) the pairing h(z, e)
     (J *ᵥ e) 𝔰.z = t := by
 ```
-<sub>`frag:c8fa4f7f` · L69–80 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436), [`vectorOfLastEntry`](02-vectorOfLastEntry.md#frag-968d4da7), [`Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783)</sub>
+<sub>`frag:c8fa4f7f` · L69–80 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436), [`vectorOfLastEntry`](02-vectorOfLastEntry.md#frag-968d4da7), [`Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +113,7 @@ TODO(agent): one line saying what this block is.
   · rw [h_pair, ← h_cancel]
     simp [B, v, besselLatticeBasis, splitGram, middleGram, mulVec, dotProduct, Matrix.one_apply]
 ```
-<sub>`frag:b0119ccd` · L82–102 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`besselLatticeBasis`](../../Bessel/Basic.lean/40-besselLatticeBasis.md#frag-d8ed00e5), [`vectorOfLastEntry`](02-vectorOfLastEntry.md#frag-968d4da7), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`gram_besselLatticeBasis`](../../Bessel/Basic.lean/42-gram_besselLatticeBasis.md#frag-39292cb7), [`star_mulVec_dotProduct`](../../../../Lib/Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d)</sub>
+<sub>`frag:b0119ccd` · L82–102 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`besselLatticeBasis`](../../Bessel/Basic.lean/40-besselLatticeBasis.md#frag-d8ed00e5), [`vectorOfLastEntry`](02-vectorOfLastEntry.md#frag-968d4da7), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`gram_besselLatticeBasis`](../../Bessel/Basic.lean/42-gram_besselLatticeBasis.md#frag-39292cb7), [`star_mulVec_dotProduct`](../../../../Lib/Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

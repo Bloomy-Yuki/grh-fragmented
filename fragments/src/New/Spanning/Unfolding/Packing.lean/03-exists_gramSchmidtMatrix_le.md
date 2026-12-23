@@ -38,6 +38,8 @@ content_hash: 313ae1a77779
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`classUnipotent`, `classUnipotent₀`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -46,6 +48,8 @@ content_hash: 313ae1a77779
 - [`IsResidueDomain`](../Setup.lean/14-IsResidueDomain.md#frag-61caf3cc) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`exists_isResidueDomain`](../../RemainingTerms/Box.lean/06-exists_isResidueDomain.md#frag-b4d2b43f) · `src/New/Spanning/RemainingTerms/Box.lean`
 - [`reducedPoints`](../Setup.lean/15-ratTriangle-and-2-more.md#frag-e9a7750f) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset`](../ReducedPoints.lean/16-IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset.md#frag-a48c315c) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
+- [`IsResidueDomain.norm_gramSchmidtMatrix_le`](../../RemainingTerms/Box.lean/14-IsResidueDomain.norm_gramSchmidtMatrix_le.md#frag-2dcc0eaf) · `src/New/Spanning/RemainingTerms/Box.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -75,7 +79,7 @@ lemma exists_gramSchmidtMatrix_le [HasPrimitiveRoot5040 E] [S.IsAdmissible]
     hD.exists_mul_mem_reducedPoints_iff_rightCoset c y
   exact ⟨u, hD.norm_gramSchmidtMatrix_le ((hu u).2 (by simp))⟩
 ```
-<sub>`frag:b49a089e` · L73–87 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`gramSchmidtMatrix`](../../Bessel/Basic.lean/22-orthoFrame-and-1-more.md#frag-9745fe26), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`IsResidueDomain`](../Setup.lean/14-IsResidueDomain.md#frag-61caf3cc) +3 more</sub>
+<sub>`frag:b49a089e` · L73–87 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`gramSchmidtMatrix`](../../Bessel/Basic.lean/22-orthoFrame-and-1-more.md#frag-9745fe26) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

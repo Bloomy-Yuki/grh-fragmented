@@ -39,6 +39,7 @@ content_hash: 32b83f377eda
 **Depends on:**
 - [`BPlus`, `Amax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`adicBasis`](../Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`amaxImage`](../../PeriodRings/CrystallineRings.lean/03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`extendedCoord`](11-extendedCoord.md#frag-81fdb5e9)
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -47,6 +48,7 @@ content_hash: 32b83f377eda
 - [`BPlus.exists_Ainf_approx`](../../PeriodRings/CrystallineRings.lean/33-BPlus.exists_Ainf_approx.md#frag-4495ba30) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`maxIdeal`, `S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-150cb204) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`exists_maxIdeal_pow_le`](../Charts.lean/26-exists_maxIdeal_pow_le.md#frag-70eb5349) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Amax.p_pow_dvd_of_mem_pow`](../../PeriodRings/CrystallineRings.lean/11-Amax.p_pow_dvd_of_mem_pow.md#frag-bfb23ca0) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`extendToBPlus_mem_amaxImage`, `extendToBPlus_ainfToBPlus`](10-extendToBPlus_ainfToBPlus-and-2-more.md#frag-780e7015)
 - [`map_p_pow_mul`](03-map_p_pow_mul-and-1-more.md#frag-ec0b4415)
 
@@ -72,7 +74,7 @@ lemma eventually_approx_sum_extendedCoord (y : BPlus) (m : ℕ) :
     ∀ᶠ F : Finset c.adicBasis.Index in Filter.atTop, ∃ w ∈ amaxImage,
       y - ∑ i ∈ F, c.adicBasis.b i • c.extendedCoord i y = p ^ m * w := by
 ```
-<sub>`frag:5698e186` · L444–450 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`adicBasis`](../Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69), [`amaxImage`](../../PeriodRings/CrystallineRings.lean/03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3), [`extendedCoord`](11-extendedCoord.md#frag-81fdb5e9)</sub>
+<sub>`frag:5698e186` · L444–450 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`adicBasis`](../Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`amaxImage`](../../PeriodRings/CrystallineRings.lean/03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3), [`extendedCoord`](11-extendedCoord.md#frag-81fdb5e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +124,7 @@ TODO(agent): one line saying what this block is.
     smul_def, map_p_pow_mul, pow_add, mul_assoc, extendToBPlus_ainfToBPlus, IsUnit.ne_zero] using
     h_applied
 ```
-<sub>`frag:96eff7c8` · L452–481 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`amaxImage`](../../PeriodRings/CrystallineRings.lean/03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877), [`mu`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9), [`BPlus.exists_Ainf_approx`](../../PeriodRings/CrystallineRings.lean/33-BPlus.exists_Ainf_approx.md#frag-4495ba30), [`maxIdeal`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-150cb204), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1) +8 more</sub>
+<sub>`frag:96eff7c8` · L452–481 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`amaxImage`](../../PeriodRings/CrystallineRings.lean/03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877), [`mu`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9), [`BPlus.exists_Ainf_approx`](../../PeriodRings/CrystallineRings.lean/33-BPlus.exists_Ainf_approx.md#frag-4495ba30), [`maxIdeal`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-150cb204), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

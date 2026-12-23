@@ -42,7 +42,8 @@ content_hash: 7ebb770fd171
 - [`eventuallyEq_of_eq_far_right`](05-eventuallyEq_of_eq_far_right.md#frag-5b1f2763)
 - [`exists_Ioi_subset_integrableExpSet`](07-exists_Ioi_subset_integrableExpSet.md#frag-5e21f1eb)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.LFunction_ne_zero_of_primeRemainder_le`](../../../New/Reduction/Zeros/Criterion.lean/02-New.LFunction_ne_zero_of_primeRemainder_le.md#frag-2ad71cf0) · `src/New/Reduction/Zeros/Criterion.lean`
 <!-- /frag:links -->
 
 <a id="frag-e052b48b"></a>

@@ -39,6 +39,7 @@ content_hash: 31aea39646cf
 **Depends on:**
 - [`torsionPoints`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 - [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`action_comm`](../GaussSums.lean/04-action_comm.md#frag-bb75ce6f) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`riemannForm_def`](../../ComplexTheta/AppellHumbertData.lean/08-riemannForm_def.md#frag-fc5d4edb) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`action_injective`](../GaussSums.lean/05-action_injective.md#frag-28e556ce) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
@@ -67,7 +68,7 @@ private lemma isHermitianAction_pullForm : IsHermitianAction L (B.pullForm (F c)
   grind [IsHermitianAction, pullForm_apply_apply, action_comm, riemannForm_def,
     (action_injective c).ne]
 ```
-<sub>`frag:51e3bdc7` · L608–617 · uses [`torsionPoints`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`action_comm`](../GaussSums.lean/04-action_comm.md#frag-bb75ce6f), [`riemannForm_def`](../../ComplexTheta/AppellHumbertData.lean/08-riemannForm_def.md#frag-fc5d4edb), [`action_injective`](../GaussSums.lean/05-action_injective.md#frag-28e556ce)</sub>
+<sub>`frag:51e3bdc7` · L608–617 · uses [`torsionPoints`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`action_comm`](../GaussSums.lean/04-action_comm.md#frag-bb75ce6f), [`riemannForm_def`](../../ComplexTheta/AppellHumbertData.lean/08-riemannForm_def.md#frag-fc5d4edb), [`action_injective`](../GaussSums.lean/05-action_injective.md#frag-28e556ce)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

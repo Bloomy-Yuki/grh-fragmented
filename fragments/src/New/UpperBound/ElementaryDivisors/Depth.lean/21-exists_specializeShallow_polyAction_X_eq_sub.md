@@ -38,6 +38,7 @@ content_hash: df7df6f3bc70
 
 **Depends on:**
 - [`deepIndicator`, `polyAction`, `letterMatrix`, `rootVar`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`specializeShallow`](10-specializeShallow.md#frag-d15e0c33)
 - [`entryFormValue`](19-entryFormValue.md#frag-5dccce95)
 - [`entryRow`, `entryCol`, `entryCoeff`](15-entryRow-and-3-more.md#frag-f2467f3c)
@@ -76,7 +77,7 @@ lemma exists_specializeShallow_polyAction_X_eq_sub [NeZero N]
     ∃ g : GL (Fin k) W, ∀ v : Fin k × ZMod N, T.deepIndicator r v ≠ 0 →
       T.specializeShallow r x (T.polyAction g⁻¹ (X v)) = X v - C (T.entryFormValue hm x y v) := by
 ```
-<sub>`frag:79fb0d8e` · L430–448 · uses [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3), [`specializeShallow`](10-specializeShallow.md#frag-d15e0c33), [`polyAction`](../TwistingData.lean/05-P-and-9-more.md#frag-40623704), [`entryFormValue`](19-entryFormValue.md#frag-5dccce95)</sub>
+<sub>`frag:79fb0d8e` · L430–448 · uses [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`specializeShallow`](10-specializeShallow.md#frag-d15e0c33), [`polyAction`](../TwistingData.lean/05-P-and-9-more.md#frag-40623704), [`entryFormValue`](19-entryFormValue.md#frag-5dccce95)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -137,7 +138,7 @@ TODO(agent): one line saying what this block is.
 
 end Points
 ```
-<sub>`frag:653a5682` · L450–490 · uses [`entryRow`](15-entryRow-and-3-more.md#frag-f2467f3c), [`entryCol`](15-entryRow-and-3-more.md#frag-cb27c1e6), [`letterMatrix`](../TwistingData.lean/05-P-and-9-more.md#frag-cbd262de), [`polyAction`](../TwistingData.lean/05-P-and-9-more.md#frag-40623704), [`entryCoeff`](15-entryRow-and-3-more.md#frag-e061e0c8), [`rootVar`](../TwistingData.lean/05-P-and-9-more.md#frag-16b1d41b), [`polyAction_X`](../TwistingData.lean/14-p_dvd_letterMatrix_of_mem_parahoric-and-1-more.md#frag-eeacb43c), [`specializeShallow`](10-specializeShallow.md#frag-d15e0c33) +2 more</sub>
+<sub>`frag:653a5682` · L450–490 · uses [`entryRow`](15-entryRow-and-3-more.md#frag-f2467f3c), [`entryCol`](15-entryRow-and-3-more.md#frag-cb27c1e6), [`letterMatrix`](../TwistingData.lean/05-P-and-9-more.md#frag-cbd262de), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`polyAction`](../TwistingData.lean/05-P-and-9-more.md#frag-40623704), [`entryCoeff`](15-entryRow-and-3-more.md#frag-e061e0c8), [`rootVar`](../TwistingData.lean/05-P-and-9-more.md#frag-16b1d41b), [`polyAction_X`](../TwistingData.lean/14-p_dvd_letterMatrix_of_mem_parahoric-and-1-more.md#frag-eeacb43c) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -50,6 +50,7 @@ content_hash: 814bce83d70e
 - [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`fockMoment`](../../Fock/WeightedNorms.lean/02-fockMoment.md#frag-6dab8915) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`integrated`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`latticeBall`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-0719ed8a) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`Space.exists_norm_le_of_differences`](27-Space.exists_norm_le_of_differences.md#frag-93c841a7)
 - [`Space.compactSpace_adelicPoints_quotient`](17-Space.compactSpace_adelicPoints_quotient.md#frag-26f90124)
 - [`Space.adelicPoints`](10-Space.adelicPoints.md#frag-9c32b299)
@@ -59,6 +60,7 @@ content_hash: 814bce83d70e
 - [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`Space.ratPoints`](11-Space.ratPoints.md#frag-52e72eb6)
 - [`Space.isContPeriodic_ratPoints`](21-Space.isContPeriodic_ratPoints.md#frag-eb2b8219)
+- [`IsContPeriodic.integrable_out`](../../../Adelic/QuotientMeasure/Basic.lean/38-IsContPeriodic.integrable_out-and-1-more.md#frag-bda0be9d) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
 - [`exists_norm_schrodingerOp_le_of_isShortPair`](../KernelDecay.lean/11-exists_norm_schrodingerOp_le_of_isShortPair.md#frag-11f36ef3) · `src/Lib/Weil/DualPair/KernelDecay.lean`
@@ -95,7 +97,7 @@ theorem Space.exists_norm_sub_subspaceMean_le {E n : Type} [Field E] [CMType E] 
       ‖(Λ - Λ₀) (V.ω g (V.integrated v f₀))‖ ≤
         C * ‖Λ ∘L V.ω g‖ * δ ^ l * (fockMoment l v).toReal := by
 ```
-<sub>`frag:dda6ff7c` · L577–597 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa) +8 more</sub>
+<sub>`frag:dda6ff7c` · L577–597 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -157,7 +159,7 @@ end New
 
 end
 ```
-<sub>`frag:2b834020` · L599–640 · uses [`Space.exists_norm_le_of_differences`](27-Space.exists_norm_le_of_differences.md#frag-93c841a7), [`Space.compactSpace_adelicPoints_quotient`](17-Space.compactSpace_adelicPoints_quotient.md#frag-26f90124), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`Space.adelicPoints`](10-Space.adelicPoints.md#frag-9c32b299), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`Space.rho_omega`](26-Space.rho_omega.md#frag-4296233e), [`heisenbergRep`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c58946d9), [`norm_quotMean_le`](../../../Adelic/QuotientMeasure/Basic.lean/35-norm_quotMean_le-and-2-more.md#frag-b07e5ef3) +10 more</sub>
+<sub>`frag:2b834020` · L599–640 · uses [`Space.exists_norm_le_of_differences`](27-Space.exists_norm_le_of_differences.md#frag-93c841a7), [`Space.compactSpace_adelicPoints_quotient`](17-Space.compactSpace_adelicPoints_quotient.md#frag-26f90124), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`Space.adelicPoints`](10-Space.adelicPoints.md#frag-9c32b299), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`Space.rho_omega`](26-Space.rho_omega.md#frag-4296233e), [`heisenbergRep`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c58946d9), [`norm_quotMean_le`](../../../Adelic/QuotientMeasure/Basic.lean/35-norm_quotMean_le-and-2-more.md#frag-b07e5ef3) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

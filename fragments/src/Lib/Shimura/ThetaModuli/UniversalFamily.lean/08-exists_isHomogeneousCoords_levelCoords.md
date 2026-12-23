@@ -38,11 +38,13 @@ content_hash: a22ecf8dc04f
 
 **Depends on:**
 - [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`FamilyParameter`, `FamilyParameter.levelCoords`, `FamilyParameter.torus`](07-FamilyParameter-and-2-more.md#frag-d6fa3177)
 - [`ProjSpace`](../../../General/Geometry/ProjectiveSpace.lean/04-ProjSpace-and-3-more.md#frag-36c33089) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`ProjSpace.hyperplaneBundle`](../../../General/Geometry/ProjectiveSpace.lean/07-ProjSpace.hyperplaneBundle.md#frag-787d2054) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`_root_.New.ProjSpace.exists_isHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/23-_root_.New.ProjSpace.exists_isHomogeneousCoords.md#frag-30c3ec58) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 
 **Used by:**
 - [`levelPoint`](09-levelPoint.md#frag-bf945938)
@@ -69,7 +71,7 @@ lemma exists_isHomogeneousCoords_levelCoords (R : Subalgebra (𝓞 E) E) (ω : D
     Function.ne_iff.mp (a.torus.thetaCoord_vector_ne_zero _)
   exact exists_isHomogeneousCoords (specOver R ℂ).hom hj.isUnit
 ```
-<sub>`frag:f5b5d33f` · L218–227 · uses [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`ProjSpace`](../../../General/Geometry/ProjectiveSpace.lean/04-ProjSpace-and-3-more.md#frag-36c33089), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744), [`ProjSpace.hyperplaneBundle`](../../../General/Geometry/ProjectiveSpace.lean/07-ProjSpace.hyperplaneBundle.md#frag-787d2054), [`FamilyParameter.levelCoords`](07-FamilyParameter-and-2-more.md#frag-e2a3844b), [`FamilyParameter.torus`](07-FamilyParameter-and-2-more.md#frag-cdd90942), [`_root_.New.ProjSpace.exists_isHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/23-_root_.New.ProjSpace.exists_isHomogeneousCoords.md#frag-30c3ec58)</sub>
+<sub>`frag:f5b5d33f` · L218–227 · uses [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`ProjSpace`](../../../General/Geometry/ProjectiveSpace.lean/04-ProjSpace-and-3-more.md#frag-36c33089), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744), [`ProjSpace.hyperplaneBundle`](../../../General/Geometry/ProjectiveSpace.lean/07-ProjSpace.hyperplaneBundle.md#frag-787d2054), [`FamilyParameter.levelCoords`](07-FamilyParameter-and-2-more.md#frag-e2a3844b), [`FamilyParameter.torus`](07-FamilyParameter-and-2-more.md#frag-cdd90942) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

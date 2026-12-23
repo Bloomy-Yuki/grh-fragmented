@@ -37,6 +37,7 @@ content_hash: 4e290fe18b30
 
 **Depends on:**
 - [`AlgHeckeChar`, `AlgHeckeChar.infinityType`, `AlgHeckeChar.character`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ω`, `decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsPlaceOver`, `IsFrob`](../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`_root_.New.GalRep`, `IsFiniteTypeAt`, `PolyKillsAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
@@ -85,7 +86,7 @@ def AvatarCompatAt : Prop :=
         localArtin Gal(Ω/E) A w x = (⟨s, inv_mem h.1⟩ : decompGroup Gal(Ω/E) A) ∧
         PolyKillsAt r A s (X - C (ιℓ (θ.character (locIdele w x))))
 ```
-<sub>`frag:cf5a2518` · L1076–1096 · uses [`AlgHeckeChar`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsPlaceOver`](../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`_root_.New.GalRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`avatar`](03-avatar.md#frag-4f2d6ca8), [`IsFiniteTypeAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-0467cd5e), [`HasJumpsAt`](../../GaloisRep/Main/LocalConditions.lean/04-HasJumpsAt-and-1-more.md#frag-b7aa44d1), [`AlgHeckeChar.infinityType`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-7d83ab86) +7 more</sub>
+<sub>`frag:cf5a2518` · L1076–1096 · uses [`AlgHeckeChar`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsPlaceOver`](../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`_root_.New.GalRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`avatar`](03-avatar.md#frag-4f2d6ca8), [`IsFiniteTypeAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-0467cd5e), [`HasJumpsAt`](../../GaloisRep/Main/LocalConditions.lean/04-HasJumpsAt-and-1-more.md#frag-b7aa44d1) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

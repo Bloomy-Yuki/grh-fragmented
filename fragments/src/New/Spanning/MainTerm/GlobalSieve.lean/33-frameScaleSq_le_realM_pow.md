@@ -38,6 +38,8 @@ content_hash: ce5562865c50
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameScaleSq`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`realM`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-d33f8059) · `src/New/Spanning/Unfolding/Setup.lean`
 
@@ -68,7 +70,7 @@ lemma frameScaleSq_le_realM_pow [S.IsAdmissible] (v : InfinitePlace E) (a : ℕ)
   gcongr
   exacts [S.one_le_abs_realM v, Nat.sub_le _ _]
 ```
-<sub>`frag:23be1c98` · L828–839 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`frameScaleSq`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013), [`realM`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-d33f8059)</sub>
+<sub>`frag:23be1c98` · L828–839 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameScaleSq`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013), [`realM`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-d33f8059)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

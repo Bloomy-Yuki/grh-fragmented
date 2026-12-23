@@ -39,6 +39,7 @@ content_hash: 9d20ca382acf
 **Depends on:**
 - [`quadInt`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95) · `src/Lib/CM/Sigma/Basic.lean`
 - [`negLogTheta`](08-negLogTheta.md#frag-39b5834e)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`constantCoeff_smul_sub_rescale`](../../../General/Algebra/SeriesBounds.lean/03-derivative_expSubst-and-2-more.md#frag-9b9eccc9) · `src/Lib/General/Algebra/SeriesBounds.lean`
 - [`constantCoeff_negLogTheta`, `coeff_one_negLogTheta`](09-constantCoeff_taylorVia_theta-and-5-more.md#frag-77a3ba83)
@@ -67,7 +68,7 @@ integral in `ℂ_p`: it is the coefficient of `y²` in `exp (a ā g(z) - g(a z))
 lemma mul_coeff_two_negLogTheta_mem_valRingCp {a : ℂ} (ha : a ∈ quadInt d) :
     ιₚ (a * (conj a - a)) * coeff 2 C.negLogTheta ∈ valRingCp p := by
 ```
-<sub>`frag:5926b1e3` · L365–369 · uses [`quadInt`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`negLogTheta`](08-negLogTheta.md#frag-39b5834e), [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31)</sub>
+<sub>`frag:5926b1e3` · L365–369 · uses [`quadInt`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`negLogTheta`](08-negLogTheta.md#frag-39b5834e), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +104,7 @@ TODO(agent): one line saying what this block is.
   -- An element of `valRingCp p` is by definition one of norm at most `1`.
   rwa [h_exp_two, h_two] at h_norm
 ```
-<sub>`frag:4bac2fea` · L371–386 · uses [`negLogTheta`](08-negLogTheta.md#frag-39b5834e), [`constantCoeff_smul_sub_rescale`](../../../General/Algebra/SeriesBounds.lean/03-derivative_expSubst-and-2-more.md#frag-9b9eccc9), [`constantCoeff_negLogTheta`](09-constantCoeff_taylorVia_theta-and-5-more.md#frag-77a3ba83), [`coeff_one_negLogTheta`](09-constantCoeff_taylorVia_theta-and-5-more.md#frag-9c644ed3), [`expSubst`](../../../General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23), [`coeff_one_subst`](../../FormalGroup/IntegralParameter.lean/05-coeff_one_subst.md#frag-3cd8c67a), [`coeff_two_subst`](04-coeff_two_subst.md#frag-fc6c0d16), [`isSeriesGenerator_translatedY`](../../FormalGroup/IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b) +1 more</sub>
+<sub>`frag:4bac2fea` · L371–386 · uses [`negLogTheta`](08-negLogTheta.md#frag-39b5834e), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`constantCoeff_smul_sub_rescale`](../../../General/Algebra/SeriesBounds.lean/03-derivative_expSubst-and-2-more.md#frag-9b9eccc9), [`constantCoeff_negLogTheta`](09-constantCoeff_taylorVia_theta-and-5-more.md#frag-77a3ba83), [`coeff_one_negLogTheta`](09-constantCoeff_taylorVia_theta-and-5-more.md#frag-9c644ed3), [`expSubst`](../../../General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23), [`coeff_one_subst`](../../FormalGroup/IntegralParameter.lean/05-coeff_one_subst.md#frag-3cd8c67a), [`coeff_two_subst`](04-coeff_two_subst.md#frag-fc6c0d16) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

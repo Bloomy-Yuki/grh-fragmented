@@ -37,6 +37,8 @@ content_hash: e952cf35e262
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`flagSpan`](33-flagSpan.md#frag-e41917e1)
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -61,7 +63,7 @@ TODO(agent): one line saying what this block is.
 lemma finrank_flagSpan_coe (γ : S.G E) (j : Fin (𝔰.ϱ + 2)) :
     finrank E (flagSpan (γ : Matrix 𝔰.BesselIndex 𝔰.BesselIndex E) j) = j := by
 ```
-<sub>`frag:aec6cbf9` · L580–583 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`flagSpan`](33-flagSpan.md#frag-e41917e1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
+<sub>`frag:aec6cbf9` · L580–583 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`flagSpan`](33-flagSpan.md#frag-e41917e1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +92,7 @@ TODO(agent): one line saying what this block is.
     LinearMap.finrank_range_of_inj (HasLeftInv.injective_mulVec ⟨g⁻¹.val.submatrix e id, h_left⟩),
     finrank_fin_fun]
 ```
-<sub>`frag:4ff98fb1` · L585–593 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`besselFrame_injective`](../../../../Lib/Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-af1a4b55), [`flagSpan`](33-flagSpan.md#frag-e41917e1), [`HasLeftInv.injective_mulVec`](../../../../Lib/Adelic/Witt/WittTheorem.lean/06-HasLeftInv.injective_mulVec-and-2-more.md#frag-e72c6e01)</sub>
+<sub>`frag:4ff98fb1` · L585–593 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`besselFrame_injective`](../../../../Lib/Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-af1a4b55), [`flagSpan`](33-flagSpan.md#frag-e41917e1), [`HasLeftInv.injective_mulVec`](../../../../Lib/Adelic/Witt/WittTheorem.lean/06-HasLeftInv.injective_mulVec-and-2-more.md#frag-e72c6e01)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

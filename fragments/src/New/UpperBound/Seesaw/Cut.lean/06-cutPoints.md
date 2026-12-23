@@ -37,9 +37,12 @@ content_hash: d57bd171578c
 
 **Depends on:**
 - [`ϱ`, `Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`, `k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af) · `src/New/UpperBound/Objects/Rows.lean`
+- [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`finite_quotient_image_of_isCompact`](../../../../Lib/Adelic/Hecke/Basic.lean/10-finite_quotient_image_of_isCompact-and-1-more.md#frag-525a584e) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`IsLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsLevel.isCompact`](../../../../Lib/Adelic/Unitary/Defs.lean/28-IsLevel.isCompact.md#frag-ccb40c00) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -75,7 +78,7 @@ def cutPoints : ∀ j : ℕ, j ≤ 2 * D.ϱ + 1 → Finset (Gf D.E (D.Y j) ⧸ l
       (IsLevel.isCompact (K := D.chosenLevel))).toFinset
   | k + 1, hk => (exists_isStageCut ϑ (k + 1) hk).choose
 ```
-<sub>`frag:8b21d353` · L133–139 · uses [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af), [`finite_quotient_image_of_isCompact`](../../../../Lib/Adelic/Hecke/Basic.lean/10-finite_quotient_image_of_isCompact-and-1-more.md#frag-525a584e), [`IsLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`IsLevel.isCompact`](../../../../Lib/Adelic/Unitary/Defs.lean/28-IsLevel.isCompact.md#frag-ccb40c00) +3 more</sub>
+<sub>`frag:8b21d353` · L133–139 · uses [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

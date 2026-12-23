@@ -37,6 +37,9 @@ content_hash: c5467de587e9
 **Source:** [`src/Lib/Weil/MixedModel/IsotropicSplitting.lean` L1267–1274](../../../../../../src/Lib/Weil/MixedModel/IsotropicSplitting.lean#L1267-L1274) · **File overview:** [IsotropicSplitting.lean](README.md)
 
 **Depends on:**
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`gram_kl`](18-gram_kl-and-1-more.md#frag-8b0e636f)
 
 **Used by:**
@@ -61,7 +64,7 @@ lemma k_mul_add_l_mul_eq_one : D.k * (D.lᴴ * V.J) + D.l * (D.kᴴ * V.J) = 1 :
   rw [← fromCols_mul_fromRows, mul_eq_one_comm_of_card_eq _ _ _ h_card, fromRows_mul_fromCols,
     D.gram_lk, D.gram_ll, D.gram_kk, D.gram_kl, fromBlocks_one]
 ```
-<sub>`frag:98f59df3` · L1267–1274 · uses [`gram_kl`](18-gram_kl-and-1-more.md#frag-8b0e636f)</sub>
+<sub>`frag:98f59df3` · L1267–1274 · uses [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`gram_kl`](18-gram_kl-and-1-more.md#frag-8b0e636f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

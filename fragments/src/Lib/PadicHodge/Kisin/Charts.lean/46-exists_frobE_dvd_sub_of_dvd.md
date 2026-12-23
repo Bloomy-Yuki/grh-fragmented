@@ -39,6 +39,7 @@ content_hash: 9d542d48fc37
 **Depends on:**
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1)
+- [`Chart`](05-Chart.md#frag-d6ef49e9)
 - [`thetaPhiInv`](40-thetaPhiInv.md#frag-e3a6c901)
 - [`frobE`](32-fragment-and-1-more.md#frag-55da642f)
 - [`theta_surjective`](../../PeriodRings/Ainf.lean/43-frobEnd_bijective-and-6-more.md#frag-d496a243) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -66,7 +67,7 @@ lemma exists_frobE_dvd_sub_of_dvd (f : Ainf →ₗ[c.S] c.S) (α : c.S) (r : Ain
     (h : thetaPhiInv n α.val ∣ thetaPhiInv n r) :
     ∃ x : c.S, c.frobE n ∣ f r - α * x := by
 ```
-<sub>`frag:619dc8d2` · L780–786 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`thetaPhiInv`](40-thetaPhiInv.md#frag-e3a6c901), [`frobE`](32-fragment-and-1-more.md#frag-55da642f)</sub>
+<sub>`frag:619dc8d2` · L780–786 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](05-Chart.md#frag-d6ef49e9), [`thetaPhiInv`](40-thetaPhiInv.md#frag-e3a6c901), [`frobE`](32-fragment-and-1-more.md#frag-55da642f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +95,7 @@ TODO(agent): one line saying what this block is.
   have h_f : f r - α * f a = c.frobE n * f b := by simpa [map_smul] using congrArg f hb
   exact ⟨f a, f b, h_f⟩
 ```
-<sub>`frag:57123598` · L788–795 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`thetaPhiInv`](40-thetaPhiInv.md#frag-e3a6c901), [`theta_surjective`](../../PeriodRings/Ainf.lean/43-frobEnd_bijective-and-6-more.md#frag-d496a243), [`frobE`](32-fragment-and-1-more.md#frag-55da642f), [`frobE_dvd_iff`](44-frobE_dvd_iff.md#frag-5b205c5f)</sub>
+<sub>`frag:57123598` · L788–795 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`thetaPhiInv`](40-thetaPhiInv.md#frag-e3a6c901), [`theta_surjective`](../../PeriodRings/Ainf.lean/43-frobEnd_bijective-and-6-more.md#frag-d496a243), [`frobE`](32-fragment-and-1-more.md#frag-55da642f), [`Chart`](05-Chart.md#frag-d6ef49e9), [`frobE_dvd_iff`](44-frobE_dvd_iff.md#frag-5b205c5f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

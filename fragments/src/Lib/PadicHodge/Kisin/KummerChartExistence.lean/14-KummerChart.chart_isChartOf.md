@@ -35,9 +35,15 @@ content_hash: 7e91947c1607
 <!-- frag:links -->
 **Source:** [`src/Lib/PadicHodge/Kisin/KummerChartExistence.lean` L326–331](../../../../../../src/Lib/PadicHodge/Kisin/KummerChartExistence.lean#L326-L331) · **File overview:** [KummerChartExistence.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`KummerChart`](11-KummerChart.md#frag-5bee81e8)
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
+- [`Period.Bmax.exists_witt_ratio`](../../Crystalline/FixedRatios.lean/11-Period.Bmax.exists_witt_ratio.md#frag-13b962e1) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
+- [`New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia_fixes`](../../Crystalline/Regularity.lean/28-New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia.md#frag-b5d33ca9) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`New.Lift.uniform_period_bound`](../../Limit/CrystallineLimit.lean/06-New.Lift.uniform_period_bound.md#frag-27ff3246) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
+- [`isCrystalline_of_trace_limit`](../../Limit/CrystallineLimit.lean/18-isCrystalline_of_trace_limit.md#frag-cc40d147) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`New.Selmer.complexEmbeddingOf_eq_of_coefficientEmbedding_eq`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/06-New.Selmer.complexEmbeddingOf_eq_of_coefficientEmbedding_eq.md#frag-41711573) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 <!-- /frag:links -->
 
@@ -57,7 +63,7 @@ lemma KummerChart.chart_isChartOf : k.chart.IsChartOf Γ.overGp.toGp := by
   obtain ⟨g, hg⟩ := k.isChartOf σ hσ
   exact ⟨g, hg⟩
 ```
-<sub>`frag:ff53b3bb` · L326–331</sub>
+<sub>`frag:ff53b3bb` · L326–331 · uses [`KummerChart`](11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

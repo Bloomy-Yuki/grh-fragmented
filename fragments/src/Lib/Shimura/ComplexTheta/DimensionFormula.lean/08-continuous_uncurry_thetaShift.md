@@ -36,6 +36,9 @@ content_hash: 961a36c6a894
 **Source:** [`src/Lib/Shimura/ComplexTheta/DimensionFormula.lean` L268–273](../../../../../../src/Lib/Shimura/ComplexTheta/DimensionFormula.lean#L268-L273) · **File overview:** [DimensionFormula.lean](README.md)
 
 **Depends on:**
+- [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`IsPosRiemann`](../AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`differentiable_of_mem_thetaSpace`](../AppellHumbertData.lean/16-mem_thetaSpace_iff-and-4-more.md#frag-afa3dce7) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
@@ -59,7 +62,7 @@ private lemma continuous_uncurry_thetaShift (f : B.thetaSpace χ) :
     Continuous ↿(fun u : V ↦ B.thetaShift u f) :=
   .mul (by fun_prop) ((differentiable_of_mem_thetaSpace f.prop).continuous.comp (by fun_prop))
 ```
-<sub>`frag:0fad7d91` · L268–273 · uses [`differentiable_of_mem_thetaSpace`](../AppellHumbertData.lean/16-mem_thetaSpace_iff-and-4-more.md#frag-afa3dce7)</sub>
+<sub>`frag:0fad7d91` · L268–273 · uses [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsPosRiemann`](../AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`differentiable_of_mem_thetaSpace`](../AppellHumbertData.lean/16-mem_thetaSpace_iff-and-4-more.md#frag-afa3dce7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

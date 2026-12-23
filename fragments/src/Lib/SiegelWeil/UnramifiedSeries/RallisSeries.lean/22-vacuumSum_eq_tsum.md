@@ -37,6 +37,8 @@ content_hash: ae9ffd864f47
 
 **Depends on:**
 - [`IsUnramifiedOn`](../VacuumCoefficients.lean/05-IsUnramifiedOn.md#frag-27374788) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.supportedOn`, `localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`vacuumSum`](20-vacuumSum.md#frag-c1347779)
@@ -71,7 +73,7 @@ lemma vacuumSum_eq_tsum (hb : IsUnramifiedOn b n A) (M : ℕ) {ι : Type*} {r : 
   rw [vacuumSum, ← (Equiv.ofBijective _ h_bij).tsum_eq]
   exact tsum_congr fun γ ↦ vacuumCoeff_cosetRep_mk hb M (h_supp γ)
 ```
-<sub>`frag:a5d7cfa8` · L570–582 · uses [`IsUnramifiedOn`](../VacuumCoefficients.lean/05-IsUnramifiedOn.md#frag-27374788), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`vacuumSum`](20-vacuumSum.md#frag-c1347779), [`vacuumCoeff`](../VacuumCoefficients.lean/03-vacuumCoeff-and-1-more.md#frag-063b1d90), [`vacuumCoeff_cosetRep_mk`](21-rallisSeries_const-and-2-more.md#frag-fd2e7ac5)</sub>
+<sub>`frag:a5d7cfa8` · L570–582 · uses [`IsUnramifiedOn`](../VacuumCoefficients.lean/05-IsUnramifiedOn.md#frag-27374788), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`vacuumSum`](20-vacuumSum.md#frag-c1347779), [`vacuumCoeff`](../VacuumCoefficients.lean/03-vacuumCoeff-and-1-more.md#frag-063b1d90) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

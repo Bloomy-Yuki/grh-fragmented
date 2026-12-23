@@ -38,6 +38,8 @@ content_hash: c83b1cc51ec9
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`radicalSubgroup`](15-radicalSubgroup.md#frag-78d0b786)
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`radicalHaar`, `radicalHomeomorph`](17-radicalHomeomorph-and-1-more.md#frag-9a941610)
 - [`RadicalCoord`, `radicalPoint`](10-RadicalCoord-and-2-more.md#frag-6053fc2d)
 
@@ -60,7 +62,7 @@ lemma lintegral_radicalHaar (f : G E t' → ENNReal) :
       ∫⁻ q : RadicalCoord E r, f (radicalPoint X q) ∂volume.prod addHaar :=
   (radicalHomeomorph X).measurableEmbedding.lintegral_map _
 ```
-<sub>`frag:72df378c` · L353–357 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`radicalSubgroup`](15-radicalSubgroup.md#frag-78d0b786), [`radicalHaar`](17-radicalHomeomorph-and-1-more.md#frag-9a941610), [`RadicalCoord`](10-RadicalCoord-and-2-more.md#frag-6053fc2d), [`radicalPoint`](10-RadicalCoord-and-2-more.md#frag-0459ca82), [`radicalHomeomorph`](17-radicalHomeomorph-and-1-more.md#frag-230ce00f)</sub>
+<sub>`frag:72df378c` · L353–357 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`radicalSubgroup`](15-radicalSubgroup.md#frag-78d0b786), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`radicalHaar`](17-radicalHomeomorph-and-1-more.md#frag-9a941610), [`RadicalCoord`](10-RadicalCoord-and-2-more.md#frag-6053fc2d), [`radicalPoint`](10-RadicalCoord-and-2-more.md#frag-0459ca82), [`radicalHomeomorph`](17-radicalHomeomorph-and-1-more.md#frag-230ce00f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

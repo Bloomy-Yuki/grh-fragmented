@@ -36,7 +36,8 @@ content_hash: 6fad8bb3953f
 <!-- frag:links -->
 **Source:** [`src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean` L592–621](../../../../../../src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean#L592-L621) · **File overview:** [FinitePlaceDensity.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`IntegralPlace`](02-IntegralPlace.md#frag-6b7ab891)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -61,7 +62,7 @@ lemma Place.IsDisintegration.setLIntegral_slab (h : P.IsDisintegration volume J 
       ∫⁻ b : skewAdjoint A in {b : skewAdjoint A | c * b.1 ∈ O},
         ∫⁻ x : κ → A, f x ∂l (b + t) ∂P.skewMeasure := by
 ```
-<sub>`frag:d6387a9c` · L592–601</sub>
+<sub>`frag:d6387a9c` · L592–601 · uses [`IntegralPlace`](02-IntegralPlace.md#frag-6b7ab891)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
     _ = _ := lintegral_congr fun b ↦ by
       by_cases hb : c * b.1 ∈ O <;> simp [indicator, mem_W, hb]
 ```
-<sub>`frag:8faa6152` · L603–621</sub>
+<sub>`frag:8faa6152` · L603–621 · uses [`IntegralPlace`](02-IntegralPlace.md#frag-6b7ab891)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,6 +41,8 @@ content_hash: ba5c40225e4b
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb) · `src/Lib/Weil/Periods/Grading.lean`
 - [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsPrimitiveMatrix`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6f82884e) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`isValuationPair_Ô`](../../../Adelic/Adeles/IdeleModulus.lean/10-isValuationPair_O.md#frag-22134edc) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`isPrimitiveMatrix_iff`](../../../Adelic/Witt/WittTheorem.lean/19-isPrimitiveMatrix_iff.md#frag-71398517) · `src/Lib/Adelic/Witt/WittTheorem.lean`
@@ -70,7 +72,7 @@ lemma exists_basis_hasDegreeGe (Z : GL ι (𝔸f E)) :
       HasDegreeGe Y.gradeOf Y.gradeOf 0 b.val ∧
       HasDegreeGe Y.gradeOf Y.gradeOf 0 b⁻¹.val := by
 ```
-<sub>`frag:39223c3b` · L205–214 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951)</sub>
+<sub>`frag:39223c3b` · L205–214 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ TODO(agent): one line saying what this block is.
     simpa only [isPrimitiveMatrix_iff, ← Units.val_mul, Units.val_inj, exists_eq_right] using h_prim
   exact ⟨b, h_mem, h_deg h_tri, h_deg ((parabolic wt).inv_mem h_tri)⟩
 ```
-<sub>`frag:10aaf7be` · L216–227 · uses [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`IsPrimitiveMatrix`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6f82884e), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`isValuationPair_Ô`](../../../Adelic/Adeles/IdeleModulus.lean/10-isValuationPair_O.md#frag-22134edc), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`isPrimitiveMatrix_iff`](../../../Adelic/Witt/WittTheorem.lean/19-isPrimitiveMatrix_iff.md#frag-71398517) +1 more</sub>
+<sub>`frag:10aaf7be` · L216–227 · uses [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`IsPrimitiveMatrix`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6f82884e), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`isValuationPair_Ô`](../../../Adelic/Adeles/IdeleModulus.lean/10-isValuationPair_O.md#frag-22134edc) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

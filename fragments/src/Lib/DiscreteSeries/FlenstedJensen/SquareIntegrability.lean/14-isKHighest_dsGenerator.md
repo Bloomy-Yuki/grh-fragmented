@@ -50,6 +50,7 @@ content_hash: 809d0f077c4a
 - [`dsCoeff_neg_mul_borel_inv`](13-dsCoeff_neg_mul_borel_inv.md#frag-f83a6c01)
 - [`rightDeriv_apply_eq_of_hasFDerivAt`](../RightDerivatives.lean/18-rightDeriv_apply_eq_of_hasFDerivAt.md#frag-ccf133c2) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
 - [`fderiv_eq_of_borel_equivariant`](../CasimirEigenfunction.lean/04-fderiv_eq_of_borel_equivariant.md#frag-270d4f04) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`HCParam.analyticAt_dsCoeff`](../CasimirEigenfunction.lean/06-HCParam.analyticAt_dsCoeff.md#frag-5ff409ca) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 
 **Used by:**
 - [`exists_isKHighest_inner_eq_mean_coefficient`](../../Character/MultiplicityOrbitalIntegral.lean/05-exists_isKHighest_inner_eq_mean_coefficient.md#frag-53d8f68f) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
@@ -118,7 +119,7 @@ TODO(agent): one line saying what this block is.
   exact fderiv_eq_of_borel_equivariant ε h_diff.hasFDerivAt h_le h_sign (g * ·) h_equiv
     fun t ↦ by simp [mul_add, -smul_single]
 ```
-<sub>`frag:335ae394` · L395–412 · uses [`rightDeriv`](../RightDerivatives.lean/14-rightDeriv.md#frag-ea69a1bf), [`New.HCParam.dsCoeffSmooth`](../CasimirEigenfunction.lean/31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff_inv`](../PsiKTypes.lean/07-dsCoeff_inv.md#frag-413c5ba0), [`HCParam.HasGap.neg`](../Defs.lean/16-HCParam.HasGap.mono-and-2-more.md#frag-bb35acd0), [`DiscreteSeries.analyticAt_matrix_inv`](../CasimirEigenfunction.lean/03-DiscreteSeries.analyticAt_matrix_inv.md#frag-e1401e10) +6 more</sub>
+<sub>`frag:335ae394` · L395–412 · uses [`rightDeriv`](../RightDerivatives.lean/14-rightDeriv.md#frag-ea69a1bf), [`New.HCParam.dsCoeffSmooth`](../CasimirEigenfunction.lean/31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff_inv`](../PsiKTypes.lean/07-dsCoeff_inv.md#frag-413c5ba0), [`HCParam.HasGap.neg`](../Defs.lean/16-HCParam.HasGap.mono-and-2-more.md#frag-bb35acd0), [`DiscreteSeries.analyticAt_matrix_inv`](../CasimirEigenfunction.lean/03-DiscreteSeries.analyticAt_matrix_inv.md#frag-e1401e10) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: d309459aa918
 
 **Depends on:**
 - [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ratCoordMatrixFin`](../../../../Lib/Weil/Periods/Grading.lean/40-ratCoordMatrixFin.md#frag-48fe2e54) · `src/Lib/Weil/Periods/Grading.lean`
 - [`inclXFin`](../../../../Lib/Weil/Periods/Grading.lean/44-besselFin-and-1-more.md#frag-ae386f95) · `src/Lib/Weil/Periods/Grading.lean`
@@ -69,7 +70,7 @@ lemma inclXFin_scalarFin_mulVec {Y : Grading V N X s} (z : unitary (𝔸f E)) (y
     simp [ratCoordMatrixFin_inclXFin, submatrix_mulVec_equiv, fromBlocks_mulVec,
       stringProj_apply_inl, stringProj_apply_inr, sub_mul, scalarFin]
 ```
-<sub>`frag:ed0960fd` · L76–85 · uses [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ratCoordMatrixFin`](../../../../Lib/Weil/Periods/Grading.lean/40-ratCoordMatrixFin.md#frag-48fe2e54), [`inclXFin`](../../../../Lib/Weil/Periods/Grading.lean/44-besselFin-and-1-more.md#frag-ae386f95), [`scalarFin`](../../../../Lib/Weil/DualPair/FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b), [`stringProj`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-25531d22), [`ratCoordMatrixFin_inclXFin`](../../../../Lib/Weil/Periods/Grading.lean/45-ratCoordMatrixFin_inclXFin-and-1-more.md#frag-fc501482), [`stringProj_apply_inl`](../../../../Lib/Weil/Periods/PointLattice.lean/13-stringProj_apply_inl-and-9-more.md#frag-71efacec) +1 more</sub>
+<sub>`frag:ed0960fd` · L76–85 · uses [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ratCoordMatrixFin`](../../../../Lib/Weil/Periods/Grading.lean/40-ratCoordMatrixFin.md#frag-48fe2e54), [`inclXFin`](../../../../Lib/Weil/Periods/Grading.lean/44-besselFin-and-1-more.md#frag-ae386f95), [`scalarFin`](../../../../Lib/Weil/DualPair/FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b), [`stringProj`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-25531d22), [`ratCoordMatrixFin_inclXFin`](../../../../Lib/Weil/Periods/Grading.lean/45-ratCoordMatrixFin_inclXFin-and-1-more.md#frag-fc501482) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

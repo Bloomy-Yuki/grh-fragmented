@@ -38,10 +38,13 @@ content_hash: f2b5fb70dde8
 
 **Depends on:**
 - [`_root_.New.Exchange.IsSchwartzVector`](../../../Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d) · `src/Lib/Weil/Fock/WeightedNorms.lean`
+- [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`coneKernel`](17-coneKernel-and-1-more.md#frag-6eabb009)
+- [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`integrable_coneKernel`](21-integrable_coneKernel.md#frag-74aa8c08)
 - [`New.analyticOnNhd_integral_mul_rpow`](../../../General/Analysis/HolomorphicIntegrals.lean/19-New.analyticOnNhd_integral_mul_rpow.md#frag-1ba8c0d7) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 - [`ideleAbs_pos`](../../../Adelic/Adeles/IdeleModulus.lean/03-ideleAbs_apply-and-4-more.md#frag-db25e654) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
@@ -68,7 +71,7 @@ theorem continuousOn_integral_coneKernel (hv : IsSchwartzVector v) {x₁ : ℝ} 
         coneKernel 𝔠 A X σ v y g β x p ∂V.quotMeasure.prod (haar.prod haar))
       (Icc 1 x₁) := by
 ```
-<sub>`frag:c089355e` · L532–538 · uses [`_root_.New.Exchange.IsSchwartzVector`](../../../Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`coneKernel`](17-coneKernel-and-1-more.md#frag-6eabb009), [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595)</sub>
+<sub>`frag:c089355e` · L532–538 · uses [`_root_.New.Exchange.IsSchwartzVector`](../../../Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`coneKernel`](17-coneKernel-and-1-more.md#frag-6eabb009), [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +102,7 @@ TODO(agent): one line saying what this block is.
 
 end
 ```
-<sub>`frag:c9710930` · L540–550 · uses [`coneKernel`](17-coneKernel-and-1-more.md#frag-6eabb009), [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`integrable_coneKernel`](21-integrable_coneKernel.md#frag-74aa8c08), [`New.analyticOnNhd_integral_mul_rpow`](../../../General/Analysis/HolomorphicIntegrals.lean/19-New.analyticOnNhd_integral_mul_rpow.md#frag-1ba8c0d7), [`ideleAbs_pos`](../../../Adelic/Adeles/IdeleModulus.lean/03-ideleAbs_apply-and-4-more.md#frag-db25e654), [`continuous_ideleAbs_realIdele`](../RealConeIntegral.lean/03-ideleAbs_realIdele_eq_prod-and-1-more.md#frag-690c7271)</sub>
+<sub>`frag:c9710930` · L540–550 · uses [`coneKernel`](17-coneKernel-and-1-more.md#frag-6eabb009), [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`integrable_coneKernel`](21-integrable_coneKernel.md#frag-74aa8c08), [`New.analyticOnNhd_integral_mul_rpow`](../../../General/Analysis/HolomorphicIntegrals.lean/19-New.analyticOnNhd_integral_mul_rpow.md#frag-1ba8c0d7), [`ideleAbs_pos`](../../../Adelic/Adeles/IdeleModulus.lean/03-ideleAbs_apply-and-4-more.md#frag-db25e654) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

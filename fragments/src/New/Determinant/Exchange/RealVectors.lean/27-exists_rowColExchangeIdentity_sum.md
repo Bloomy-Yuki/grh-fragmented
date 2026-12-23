@@ -38,8 +38,8 @@ content_hash: 3c28540ce7bf
 
 **Depends on:**
 - [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
-- [`IsBaseAdapted`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`IsBaseAdapted`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`_root_.New.Exchange.IsSchwartzVector`](../../../../Lib/Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`fockSpace`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f) · `src/Lib/Weil/Fock/Basic.lean`
@@ -61,6 +61,7 @@ content_hash: 3c28540ce7bf
 - [`SlicesVanishOutside`](../LargeTriple.lean/04-SlicesVanishOutside.md#frag-bccc7b39) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`atRealPlace`](../../../../Lib/SiegelWeil/SingularForms/CentreCoefficients.lean/12-atRealPlace-and-1-more.md#frag-900f21a3) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`exchangeSection`](15-exchangeSection.md#frag-76123cd3)
+- [`IsWittBump.exists_mul_fromRows_mul_eq_of_ne_zero`](24-IsWittBump.exists_mul_fromRows_mul_eq_of_ne_zero.md#frag-6cca86af)
 - [`gram_atRealPlace`](../../../../Lib/SiegelWeil/SingularForms/CentreCoefficients.lean/13-gram_atRealPlace.md#frag-c47dc568) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsPeriodIdentity`](../LargeTriple.lean/28-IsPeriodIdentity.md#frag-0db7f948) · `src/New/Determinant/Exchange/LargeTriple.lean`
@@ -68,7 +69,9 @@ content_hash: 3c28540ce7bf
 - [`stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-aa8be911) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 - [`semilocalChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/16-semilocalChar.md#frag-78573179) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`Space.lift`](../../../../Lib/Weil/DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`IsWittBump.isPeriodIdentity`](26-IsWittBump.isPeriodIdentity.md#frag-04e3651a)
 - [`rowColExchangeIdentity_of_periods`](../LargeTriple.lean/37-rowColExchangeIdentity_of_periods.md#frag-0a0c8741) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`IsWittBump.eventually_bump_frameProjection_ne_zero`](25-IsWittBump.eventually_bump_frameProjection_ne_zero.md#frag-581bc5d7)
 
 **Used by:**
 - [`exists_rowColExchangeIdentity_of_even_rank`](../TheoremForPartners.lean/11-exists_rowColExchangeIdentity_of_even_rank.md#frag-705aa1e2) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
@@ -105,7 +108,7 @@ theorem exists_rowColExchangeIdentity_sum (D : X.Splitting W₁ b) [IsBaseAdapte
       RowColExchangeIdentity X (V'.sum W₁) V' μ e Φ Λ fun 𝔠 : SplitTameChar E μ ↦
         equalRankThetaRatio W₁ 𝔠 v₁ := by
 ```
-<sub>`frag:f7a2fe80` · L778–798 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`IsBaseAdapted`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`_root_.New.Exchange.IsSchwartzVector`](../../../../Lib/Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`fockSpace`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realSigns`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) +6 more</sub>
+<sub>`frag:f7a2fe80` · L778–798 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsBaseAdapted`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`_root_.New.Exchange.IsSchwartzVector`](../../../../Lib/Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`fockSpace`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realSigns`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -157,7 +160,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Exchange
 ```
-<sub>`frag:b36ba364` · L800–831 · uses [`exists_contDiff_witt_and_bump`](09-exists_contDiff_witt_and_bump.md#frag-baa40f24), [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`gram_signMatrix_fromRows_one_zero`](23-gram_signMatrix_fromRows_one_zero.md#frag-831730cb), [`IsHermitianInvolution.det_ne_zero`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/15-IsHermitianInvolution.det_ne_zero.md#frag-420a7f85), [`frameProjection`](14-frameProjection-and-1-more.md#frag-6449b184), [`exists_isSchwartzVector_realSlice_bump`](16-exists_isSchwartzVector_realSlice_bump.md#frag-62b45093), [`exists_isSchwartzVector_exchangeSection`](17-exists_isSchwartzVector_exchangeSection.md#frag-e757d6f3), [`SlicesVanishOutside`](../LargeTriple.lean/04-SlicesVanishOutside.md#frag-bccc7b39) +12 more</sub>
+<sub>`frag:b36ba364` · L800–831 · uses [`exists_contDiff_witt_and_bump`](09-exists_contDiff_witt_and_bump.md#frag-baa40f24), [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`gram_signMatrix_fromRows_one_zero`](23-gram_signMatrix_fromRows_one_zero.md#frag-831730cb), [`IsHermitianInvolution.det_ne_zero`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/15-IsHermitianInvolution.det_ne_zero.md#frag-420a7f85), [`frameProjection`](14-frameProjection-and-1-more.md#frag-6449b184), [`exists_isSchwartzVector_realSlice_bump`](16-exists_isSchwartzVector_realSlice_bump.md#frag-62b45093), [`exists_isSchwartzVector_exchangeSection`](17-exists_isSchwartzVector_exchangeSection.md#frag-e757d6f3), [`SlicesVanishOutside`](../LargeTriple.lean/04-SlicesVanishOutside.md#frag-bccc7b39) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

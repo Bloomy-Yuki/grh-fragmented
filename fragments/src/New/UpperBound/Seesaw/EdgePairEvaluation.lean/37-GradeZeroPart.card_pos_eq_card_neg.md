@@ -38,6 +38,7 @@ content_hash: 1685a7f4fda1
 
 **Depends on:**
 - [`GradeZeroPart`](32-GradeZeroPart.md#frag-85d27978)
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`GradeZeroPart.proj_pos_mul_J`](35-GradeZeroPart.proj_pos_mul_J.md#frag-71bb0dbe)
 
 **Used by:**
@@ -57,7 +58,7 @@ TODO(agent): one line saying what this block is.
 lemma GradeZeroPart.card_pos_eq_card_neg (Z : GradeZeroPart V V'' w) :
     Fintype.card {i : ι // 0 < w i} = Fintype.card {i : ι // w i < 0} := by
 ```
-<sub>`frag:411d0bb0` · L735–737 · uses [`GradeZeroPart`](32-GradeZeroPart.md#frag-85d27978)</sub>
+<sub>`frag:411d0bb0` · L735–737 · uses [`GradeZeroPart`](32-GradeZeroPart.md#frag-85d27978), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +87,7 @@ TODO(agent): one line saying what this block is.
 
 end
 ```
-<sub>`frag:e91d3781` · L739–747 · uses [`GradeZeroPart.proj_pos_mul_J`](35-GradeZeroPart.proj_pos_mul_J.md#frag-71bb0dbe)</sub>
+<sub>`frag:e91d3781` · L739–747 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GradeZeroPart.proj_pos_mul_J`](35-GradeZeroPart.proj_pos_mul_J.md#frag-71bb0dbe)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

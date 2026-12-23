@@ -38,7 +38,8 @@ content_hash: de529335a7d6
 
 **Depends on:**
 - [`New.cosetMeasure`](04-New.cosetMeasure.md#frag-0e0f5976)
-- [`HasCutoff`, `orbitMeasure`](../Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-c7ea95a2) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
+- [`Subgroup.FixesLeft`, `HasCutoff`, `orbitMeasure`](../Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-94190c4e) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
+- [`_root_.Subgroup.quotMeasure`](../Basic.lean/05-_root_.Subgroup.quotMeasure.md#frag-569ff6ed) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`hasCutoff_of_proper`](../Basic.lean/17-hasCutoff_of_proper.md#frag-a453c3e8) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`measurePreserving_orbitMeasure`](../Basic.lean/12-IsCutoff.integral_orbitMeasure-and-1-more.md#frag-30e5a81b) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`New.integral_quotMeasure_stages`](03-New.integral_quotMeasure_stages.md#frag-ce9068f5)
@@ -68,7 +69,7 @@ lemma New.integral_quotMeasure_eq_integral_cosetMeasure [T2Space H]
     ∫ g : G, F g ∂(Λ.map i).quotMeasure μ =
       ∫ g : G, ∫ a : H, F (i a * g) ∂Λ.quotMeasure ν ∂cosetMeasure μ ν i := by
 ```
-<sub>`frag:41c05395` · L128–138 · uses [`New.cosetMeasure`](04-New.cosetMeasure.md#frag-0e0f5976)</sub>
+<sub>`frag:41c05395` · L128–138 · uses [`New.cosetMeasure`](04-New.cosetMeasure.md#frag-0e0f5976), [`Subgroup.FixesLeft`](../Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-94190c4e), [`_root_.Subgroup.quotMeasure`](../Basic.lean/05-_root_.Subgroup.quotMeasure.md#frag-569ff6ed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

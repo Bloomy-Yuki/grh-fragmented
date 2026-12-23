@@ -38,6 +38,7 @@ content_hash: adc10737d8d1
 
 **Depends on:**
 - [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20) · `src/Lib/CM/GoodReduction.lean`
+- [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`CMLattice.exists_latticeModule_eq_scaledIdeal`](../GoodReduction.lean/12-CMLattice.exists_latticeModule_eq_scaledIdeal.md#frag-d02ee383) · `src/Lib/CM/GoodReduction.lean`
 - [`QuadField.area_eq_of_eq_scaledIdeal`](../GoodReduction.lean/15-QuadField.area_eq_of_eq_scaledIdeal.md#frag-b3078424) · `src/Lib/CM/GoodReduction.lean`
 
@@ -61,7 +62,7 @@ lemma area_eq_of_latticeModule_eq (h : C.latticeModule = D.latticeModule) : C.ar
   obtain ⟨x, hx⟩ := D.exists_latticeModule_eq_scaledIdeal
   rw [QuadField.area_eq_of_eq_scaledIdeal hx, QuadField.area_eq_of_eq_scaledIdeal (h.trans hx)]
 ```
-<sub>`frag:79ad274d` · L153–157 · uses [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20), [`CMLattice.exists_latticeModule_eq_scaledIdeal`](../GoodReduction.lean/12-CMLattice.exists_latticeModule_eq_scaledIdeal.md#frag-d02ee383), [`QuadField.area_eq_of_eq_scaledIdeal`](../GoodReduction.lean/15-QuadField.area_eq_of_eq_scaledIdeal.md#frag-b3078424)</sub>
+<sub>`frag:79ad274d` · L153–157 · uses [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`CMLattice.exists_latticeModule_eq_scaledIdeal`](../GoodReduction.lean/12-CMLattice.exists_latticeModule_eq_scaledIdeal.md#frag-d02ee383), [`QuadField.area_eq_of_eq_scaledIdeal`](../GoodReduction.lean/15-QuadField.area_eq_of_eq_scaledIdeal.md#frag-b3078424)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

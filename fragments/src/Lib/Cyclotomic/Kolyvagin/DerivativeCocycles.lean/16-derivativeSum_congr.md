@@ -39,6 +39,7 @@ content_hash: ff7c0264d920
 - [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a)
 - [`cyclotomicPowDirichlet_smul_derivativeSum`](14-cyclotomicPowDirichlet_smul_derivativeSum.md#frag-b8bc1a9e)
+- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
 - [`derivativeSum_commutatorLog_eq_of_isJacobiFamily`](31-derivativeSum_commutatorLog_eq_of_isJacobiFamily.md#frag-3f27b8f8)
@@ -66,7 +67,7 @@ lemma derivativeSum_congr (hM : N * l ^ n ∣ M) (hS : ∀ q ∈ S, (q : ℕ) �
   simpa using cyclotomicPowDirichlet_smul_derivativeSum (g := 1) (a := 1) (e := e) (ψ := ψ) hM hS
     (by simp) h_shift (fun {x} hx ↦ by simpa using hG hx)
 ```
-<sub>`frag:9ef124fa` · L343–352 · uses [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a), [`cyclotomicPowDirichlet_smul_derivativeSum`](14-cyclotomicPowDirichlet_smul_derivativeSum.md#frag-b8bc1a9e)</sub>
+<sub>`frag:9ef124fa` · L343–352 · uses [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a), [`cyclotomicPowDirichlet_smul_derivativeSum`](14-cyclotomicPowDirichlet_smul_derivativeSum.md#frag-b8bc1a9e), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

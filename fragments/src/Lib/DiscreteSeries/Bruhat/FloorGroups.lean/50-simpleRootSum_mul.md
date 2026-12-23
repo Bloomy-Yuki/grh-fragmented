@@ -36,8 +36,10 @@ content_hash: efd2057c456f
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean` L1015–1031](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean#L1015-L1031) · **File overview:** [FloorGroups.lean](README.md)
 
 **Depends on:**
+- [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`simpleRootSum`](49-simpleRootSum.md#frag-a16f5a02)
-- [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`level_besselFrame`](../../../Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-b6d1e13e) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
@@ -65,7 +67,7 @@ subgroup S. -/
 lemma simpleRootSum_mul (hh : h ∈ besselS) (hu : u ∈ besselS) :
     simpleRootSum (h * u) = simpleRootSum h + simpleRootSum u := by
 ```
-<sub>`frag:717a8885` · L1015–1018 · uses [`simpleRootSum`](49-simpleRootSum.md#frag-a16f5a02)</sub>
+<sub>`frag:717a8885` · L1015–1018 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`simpleRootSum`](49-simpleRootSum.md#frag-a16f5a02)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ TODO(agent): one line saying what this block is.
   have hu_diag : u.val y y = 1 := by grind [one_apply_eq (n := 𝔰.BesselIndex) (α := R)]
   rw [h_entry, h_diag, hu_diag, mul_one, one_mul]
 ```
-<sub>`frag:b24f9d42` · L1020–1031 · uses [`simpleRootSum`](49-simpleRootSum.md#frag-a16f5a02), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`level_besselFrame`](../../../Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-b6d1e13e)</sub>
+<sub>`frag:b24f9d42` · L1020–1031 · uses [`simpleRootSum`](49-simpleRootSum.md#frag-a16f5a02), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`level_besselFrame`](../../../Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-b6d1e13e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

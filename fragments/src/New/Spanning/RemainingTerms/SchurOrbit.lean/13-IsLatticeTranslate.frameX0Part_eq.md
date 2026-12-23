@@ -37,8 +37,10 @@ content_hash: 4f7dd84edb27
 **Source:** [`src/New/Spanning/RemainingTerms/SchurOrbit.lean` L264–300](../../../../../../src/New/Spanning/RemainingTerms/SchurOrbit.lean#L264-L300) · **File overview:** [SchurOrbit.lean](README.md)
 
 **Depends on:**
-- [`G`, `M`, `frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`G`, `Classes`, `M`, `frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsLatticeTranslate`](11-IsLatticeTranslate.md#frag-66dcee70)
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`RealPlace.frameX₀Part`](../OneRealPlace.lean/02-frameVolume-and-1-more.md#frag-da8f85e6) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
 - [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`shiftScaling`, `initialIsotropicIndex`](10-initialIsotropicIndex-and-3-more.md#frag-c748c2ef)
@@ -77,7 +79,7 @@ lemma IsLatticeTranslate.frameX₀Part_eq {p p₀ : S.G E} {q : Matrix 𝔰.κ (
         (isotropicRows (realFrameGram (S.ratToInf γ v))).submatrix (initialIsotropicIndex j)
           id := by
 ```
-<sub>`frag:d89f9054` · L264–273 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`IsLatticeTranslate`](11-IsLatticeTranslate.md#frag-66dcee70), [`RealPlace.frameX₀Part`](../OneRealPlace.lean/02-frameVolume-and-1-more.md#frag-da8f85e6), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`shiftScaling`](10-initialIsotropicIndex-and-3-more.md#frag-c748c2ef), [`conjColumnsAtInfinity`](../ColumnLattice.lean/02-conjColumnsAtInfinity.md#frag-e4a2e7f0), [`isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48) +1 more</sub>
+<sub>`frag:d89f9054` · L264–273 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsLatticeTranslate`](11-IsLatticeTranslate.md#frag-66dcee70), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`RealPlace.frameX₀Part`](../OneRealPlace.lean/02-frameVolume-and-1-more.md#frag-da8f85e6), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`shiftScaling`](10-initialIsotropicIndex-and-3-more.md#frag-c748c2ef) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +125,7 @@ TODO(agent): one line saying what this block is.
   simp [frameX₀Part, inclMatrix, mul_apply, Matrix.one_apply, h_entry, add_mul, mul_sum, sum_mul,
     h_one, -Nat.cast_mul]
 ```
-<sub>`frag:92c364eb` · L275–300 · uses [`Shape.indexX₀`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`initialIsotropicIndex`](10-initialIsotropicIndex-and-3-more.md#frag-caaf5629), [`basisScale`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-8deece9e), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254) +7 more</sub>
+<sub>`frag:92c364eb` · L275–300 · uses [`Shape.indexX₀`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`initialIsotropicIndex`](10-initialIsotropicIndex-and-3-more.md#frag-caaf5629) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

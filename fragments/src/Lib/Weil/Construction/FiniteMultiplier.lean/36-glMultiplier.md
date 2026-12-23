@@ -38,6 +38,7 @@ content_hash: cee9f8fa2f09
 **Depends on:**
 - [`chiFin`](34-chiAdelic-and-1-more.md#frag-48de798e)
 - [`saturatingElem`](32-saturatingElem.md#frag-6c2104cf)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
 - [`glMultiplier_singleGL_uniformizer_zpow`](../../../SiegelWeil/RallisInner/SharpData.lean/29-glMultiplier_singleGL_uniformizer_zpow.md#frag-b6239941) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
@@ -76,7 +77,7 @@ content_hash: cee9f8fa2f09
 g, with uÔ^ι = Ô^ι ∩ g⁻¹Ô^ι. -/
 def glMultiplier : ℂ := chiFin (GeneralLinearGroup.det (saturatingElem g).val)
 ```
-<sub>`frag:56117ab7` · L763–765 · uses [`chiFin`](34-chiAdelic-and-1-more.md#frag-48de798e), [`saturatingElem`](32-saturatingElem.md#frag-6c2104cf)</sub>
+<sub>`frag:56117ab7` · L763–765 · uses [`chiFin`](34-chiAdelic-and-1-more.md#frag-48de798e), [`saturatingElem`](32-saturatingElem.md#frag-6c2104cf), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

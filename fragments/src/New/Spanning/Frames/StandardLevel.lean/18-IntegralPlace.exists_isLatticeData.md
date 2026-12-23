@@ -39,10 +39,12 @@ content_hash: 6a9c482c9b1c
 **Depends on:**
 - [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436) · `src/New/Spanning/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`Shape.k`, `Shape.Form`, `Shape.BesselIndex`, `Shape.indexX₀`, `Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`IntegralPlace.IsLatticeData`](07-IntegralPlace.IsLatticeData.md#frag-cf607fa7)
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`Shape.Form.G`, `Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`unitaryLevel`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Shape.Form.splitGram`, `Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -56,7 +58,8 @@ content_hash: 6a9c482c9b1c
 - [`IntegralPlace.isOpen_congruentPairs_and_isCompact_closure`](06-IntegralPlace.isOpen_congruentPairs_and_isCompact_closure.md#frag-a386822e)
 - [`unitaryLevel_open_compact`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/10-unitaryLevel_open_compact.md#frag-36a33136) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_isFillingData`](../../MainTerm/FillingLevel.lean/22-exists_isFillingData.md#frag-640804b9) · `src/New/Spanning/MainTerm/FillingLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-0875df86"></a>
@@ -77,7 +80,7 @@ theorem IntegralPlace.exists_isLatticeData {N : A}
     (hg : g.val ∈ integers ∧ star g.val = g) (hm : 𝔰.k = Fintype.card ι + 2 * m + 1) :
     ∃ F : PlaceData ι (latticeMiddleGram 𝔰 N) m, P.IsLatticeData F ∧ F.levelUnit = g := by
 ```
-<sub>`frag:0875df86` · L466–473 · uses [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`IntegralPlace.IsLatticeData`](07-IntegralPlace.IsLatticeData.md#frag-cf607fa7)</sub>
+<sub>`frag:0875df86` · L466–473 · uses [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`IntegralPlace.IsLatticeData`](07-IntegralPlace.IsLatticeData.md#frag-cf607fa7), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +132,7 @@ TODO(agent): one line saying what this block is.
                                               unitaryLevel_open_compact.1.mul_left.measurableSet⟩ }
   exact ⟨F, ⟨⟨h_unimod, hB, hg⟩, ⟨θ_box, rfl, η_box, rfl, rfl⟩, x, hx_dual, hx_last⟩, rfl⟩
 ```
-<sub>`frag:9a82b04e` · L475–506 · uses [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`unitaryLevel`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`IsUnimodular`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/28-IsUnimodular.md#frag-980f5ac6), [`isUnimodular_latticeMiddleGram`](../../Unfolding/BesselLevelStructure.lean/19-isUnimodular_latticeMiddleGram.md#frag-625c5eca) +13 more</sub>
+<sub>`frag:9a82b04e` · L475–506 · uses [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`unitaryLevel`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`IsUnimodular`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/28-IsUnimodular.md#frag-980f5ac6) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

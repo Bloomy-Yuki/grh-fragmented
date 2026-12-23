@@ -37,6 +37,8 @@ content_hash: 700414599ab5
 
 **Depends on:**
 - [`Shape.Form.G`, `Shape.Form.besselU`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.besselH`](43-Shape.Form.besselH-and-1-more.md#frag-b91592b2)
 - [`unitaryLevel`](../../../General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -66,7 +68,7 @@ lemma div_mem_unitaryLevel_of_besselU_mul {h h' u u' y : T.G} (hh : h ∈ T.bess
     (h_level' : u' * (h' * y) ∈ unitaryLevel Q g T.splitGram) :
     h' / h ∈ unitaryLevel Q g T.splitGram := by
 ```
-<sub>`frag:9543fb96` · L1110–1117 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form.besselH`](43-Shape.Form.besselH-and-1-more.md#frag-b91592b2), [`Shape.Form.besselU`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5), [`unitaryLevel`](../../../General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c)</sub>
+<sub>`frag:9543fb96` · L1110–1117 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.besselH`](43-Shape.Form.besselH-and-1-more.md#frag-b91592b2), [`Shape.Form.besselU`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5), [`unitaryLevel`](../../../General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ end New
 
 end
 ```
-<sub>`frag:c282bf8c` · L1119–1131 · uses [`Shape.Form.besselH`](43-Shape.Form.besselH-and-1-more.md#frag-b91592b2), [`Shape.Form.besselU`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5), [`besselS_le_normalizer_besselU`](48-besselS_le_normalizer_besselU.md#frag-b2d0df2d), [`_root_.New.mem_partialUnitriangularGroup_of_mem_floorGroup`](20-partialUnitriangularGroup_inf_floorGroup_last-and-1-more.md#frag-0e36f5a0), [`mem_unitaryLevel_of_besselU_mul`](54-mem_unitaryLevel_of_besselU_mul.md#frag-e5638059)</sub>
+<sub>`frag:c282bf8c` · L1119–1131 · uses [`Shape.Form.besselH`](43-Shape.Form.besselH-and-1-more.md#frag-b91592b2), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.besselU`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5), [`besselS_le_normalizer_besselU`](48-besselS_le_normalizer_besselU.md#frag-b2d0df2d), [`_root_.New.mem_partialUnitriangularGroup_of_mem_floorGroup`](20-partialUnitriangularGroup_inf_floorGroup_last-and-1-more.md#frag-0e36f5a0), [`mem_unitaryLevel_of_besselU_mul`](54-mem_unitaryLevel_of_besselU_mul.md#frag-e5638059)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

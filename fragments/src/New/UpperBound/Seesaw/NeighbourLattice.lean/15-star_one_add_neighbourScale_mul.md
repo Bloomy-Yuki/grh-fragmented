@@ -39,8 +39,8 @@ content_hash: f8de258b4d46
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
+- [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`neighbourScale`](09-neighbourAxis-and-4-more.md#frag-6fea3598)
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`idem_mul_star`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/19-idem_mul_star-and-1-more.md#frag-bd63f8c7) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`IsSplitSquarefree.isConjDisjoint`, `star_idem_mul_self`, `star_mul_star_inv`](11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-db0443bc)
@@ -72,7 +72,7 @@ conjugate is `1`. -/
 lemma star_one_add_neighbourScale_mul (hπ : IsSplitSquarefree P (N : E) π) :
     star (1 + neighbourScale P π) * (1 + neighbourScale P π) = 1 := by
 ```
-<sub>`frag:d929c314` · L314–325 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`neighbourScale`](09-neighbourAxis-and-4-more.md#frag-6fea3598)</sub>
+<sub>`frag:d929c314` · L314–325 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`neighbourScale`](09-neighbourAxis-and-4-more.md#frag-6fea3598)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +108,7 @@ TODO(agent): one line saying what this block is.
       ring
     _ = 1 := by simp [h_inv, idem_mul_self, star_idem_mul_self, π.mul_inv, star_mul_star_inv π]
 ```
-<sub>`frag:520ccd52` · L327–342 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`neighbourScale`](09-neighbourAxis-and-4-more.md#frag-6fea3598), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`idem_mul_star`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/19-idem_mul_star-and-1-more.md#frag-bd63f8c7), [`IsSplitSquarefree.isConjDisjoint`](11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-db0443bc), [`idem_mul_self`](../../../../Lib/Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5), [`star_idem_mul_self`](11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-46701681), [`star_mul_star_inv`](11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-6d6a3bb5)</sub>
+<sub>`frag:520ccd52` · L327–342 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`neighbourScale`](09-neighbourAxis-and-4-more.md#frag-6fea3598), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`idem_mul_star`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/19-idem_mul_star-and-1-more.md#frag-bd63f8c7), [`IsSplitSquarefree.isConjDisjoint`](11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-db0443bc), [`idem_mul_self`](../../../../Lib/Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5), [`star_idem_mul_self`](11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-46701681) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

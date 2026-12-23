@@ -140,7 +140,7 @@ TODO(agent): one line saying what this block is.
 abbrev triangleRep : Representation ℂ (Gf D.E (D.GridIndex z 0 n)) (D.TriangleForm z i n) :=
   formRep (D.gridSpace i z 0 n) (typeKernel (D.gridParam z i 0 n) (D.gridSigns z i 0 n))
 ```
-<sub>`frag:adb437a7` · L240–243 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`TriangleForm`](#frag-c69b9dc3), [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b), [`gridSpace`](../../AuxiliaryForms/PathData.lean/09-gridSpace.md#frag-0b41185d), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`gridParam`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-bf5af8b1) +1 more</sub>
+<sub>`frag:adb437a7` · L240–243 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`TriangleForm`](#frag-c69b9dc3), [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b), [`gridSpace`](../../AuxiliaryForms/PathData.lean/09-gridSpace.md#frag-0b41185d) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -172,7 +172,7 @@ def triangleLift : D.TriangleForm z i n →ₗ[ℂ] D.TriangleForm z i (n + 1) :
     (typeKernel (D.gridParam z i 0 n) (D.gridSigns z i 0 n))
     (typeKernel (D.gridParam z i 0 (n + 1)) (D.gridSigns z i 0 (n + 1)))
 ```
-<sub>`frag:c723c416` · L246–257 · uses [`TriangleForm`](#frag-c69b9dc3), [`modLift`](../../../../Lib/Weil/Seesaw.lean/02-kernelPair-and-2-more.md#frag-8546e98e), [`gridSpace`](../../AuxiliaryForms/PathData.lean/09-gridSpace.md#frag-0b41185d), [`gridChar`](../../AuxiliaryForms/PathData.lean/10-gridKernel-and-2-more.md#frag-9fddc4d7), [`gridHarmonic`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1f1c35a6), [`pointDatum`](../SquareLaw.lean/03-pointDatum-and-2-more.md#frag-da3b0a74), [`triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) +2 more</sub>
+<sub>`frag:c723c416` · L246–257 · uses [`TriangleForm`](#frag-c69b9dc3), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`modLift`](../../../../Lib/Weil/Seesaw.lean/02-kernelPair-and-2-more.md#frag-8546e98e), [`gridSpace`](../../AuxiliaryForms/PathData.lean/09-gridSpace.md#frag-0b41185d), [`gridChar`](../../AuxiliaryForms/PathData.lean/10-gridKernel-and-2-more.md#frag-9fddc4d7), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`gridHarmonic`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1f1c35a6) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -198,7 +198,7 @@ def triangleNegEquiv : ∀ i : ℕ, D.TriangleForm z 0 0 ≃ₗᵢ[ℂ] D.Triang
   -- each row is the opposite space of the row before it
   | i + 1 => (triangleNegEquiv i).trans (formNegEquiv (D.gridSpace i z 0 0) (D.gridParam z i 0 0))
 ```
-<sub>`frag:2fac730e` · L260–265 · uses [`TriangleForm`](#frag-c69b9dc3), [`formNegEquiv`](03-formNegEquiv.md#frag-8a482b7f), [`gridSpace`](../../AuxiliaryForms/PathData.lean/09-gridSpace.md#frag-0b41185d), [`gridParam`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-bf5af8b1)</sub>
+<sub>`frag:2fac730e` · L260–265 · uses [`TriangleForm`](#frag-c69b9dc3), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`formNegEquiv`](03-formNegEquiv.md#frag-8a482b7f), [`gridSpace`](../../AuxiliaryForms/PathData.lean/09-gridSpace.md#frag-0b41185d), [`gridParam`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-bf5af8b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

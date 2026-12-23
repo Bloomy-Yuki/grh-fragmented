@@ -37,6 +37,8 @@ content_hash: 9c088a9baf18
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`HasAbsUpToNormPower`](../../Chain/Moduli.lean/07-HasAbsUpToNormPower.md#frag-e4c02c0c) · `src/New/Determinant/Chain/Moduli.lean`
 - [`turnRatio`](../Turns.lean/22-turnRatio.md#frag-9fca7f7c) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a) · `src/New/UpperBound/Objects/Rows.lean`
@@ -83,7 +85,7 @@ lemma exists_span_short_lifts_eq_top : ∃ c : D.MFoldTwist → ℂˣ,
       ∀ (σ : ℂ ≃+* ℂ) (g : Gf D.E (D.Y D.m)),
         weylNormSq (σ ∘ (D.lowerChain .one y).val g) ≤ exp (D.x ^ 202 * D.b ^ 2)} = ⊤ := by
 ```
-<sub>`frag:71d38b2a` · L814–829 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`HasAbsUpToNormPower`](../../Chain/Moduli.lean/07-HasAbsUpToNormPower.md#frag-e4c02c0c), [`turnRatio`](../Turns.lean/22-turnRatio.md#frag-9fca7f7c), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`lowerChainAtLevel`](../../../UpperBound/Objects/RowChain.lean/22-lowerChainAtLevel-and-1-more.md#frag-c0de42dc), [`integralForms`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/42-integralForms.md#frag-0f8b24eb) +7 more</sub>
+<sub>`frag:71d38b2a` · L814–829 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`HasAbsUpToNormPower`](../../Chain/Moduli.lean/07-HasAbsUpToNormPower.md#frag-e4c02c0c), [`turnRatio`](../Turns.lean/22-turnRatio.md#frag-9fca7f7c), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +121,7 @@ end New.Data
 
 end
 ```
-<sub>`frag:949bb374` · L831–846 · uses [`exists_lowerChain_integral_and_weylNormSq_le`](26-exists_lowerChain_integral_and_weylNormSq_le.md#frag-496907cf), [`span_isShort_eq_top_gridLevelForms`](27-span_isShort_eq_top_gridLevelForms.md#frag-29f9a15c), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd)</sub>
+<sub>`frag:949bb374` · L831–846 · uses [`exists_lowerChain_integral_and_weylNormSq_le`](26-exists_lowerChain_integral_and_weylNormSq_le.md#frag-496907cf), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`span_isShort_eq_top_gridLevelForms`](27-span_isShort_eq_top_gridLevelForms.md#frag-29f9a15c), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

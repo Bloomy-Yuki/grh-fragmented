@@ -37,6 +37,8 @@ content_hash: a5853e9f06f5
 
 **Depends on:**
 - [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`weylOn_apply_of_not_swapped`](30-weylOn_apply_of_not_swapped-and-1-more.md#frag-0fd5a4a7)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -56,7 +58,7 @@ lemma weylElem_zero : (weylElem 0 p : T.G) = 1 := by
   ext i k
   exact weylOn_apply_of_not_swapped i (by simp)
 ```
-<sub>`frag:3473714b` · L639–642 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`weylOn_apply_of_not_swapped`](30-weylOn_apply_of_not_swapped-and-1-more.md#frag-0fd5a4a7)</sub>
+<sub>`frag:3473714b` · L639–642 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`weylOn_apply_of_not_swapped`](30-weylOn_apply_of_not_swapped-and-1-more.md#frag-0fd5a4a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

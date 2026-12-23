@@ -60,6 +60,7 @@ content_hash: 736f808e135f
 - [`lerayHirsch_single`](../../LerayHirsch.lean/03-lerayHirsch_single.md#frag-1cc7ecea) · `src/Lib/Cohomology/LerayHirsch.lean`
 - [`pullbackAlong_cross_sectionEquiv`](03-pullbackAlong_cross_sectionEquiv.md#frag-7a9b392d)
 - [`exteriorMap_smul`](../Site.lean/04-exteriorMap_smul.md#frag-73b95629) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`IsCohomEquiv.bijective_pullbackAlong`](../CupProduct.lean/26-IsCohomEquiv.bijective_pullbackAlong.md#frag-296dad98) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
 - [`bijective_lerayHirsch_reprBy`](06-bijective_lerayHirsch_reprBy.md#frag-c45b324a)
@@ -192,7 +193,7 @@ TODO(agent): one line saying what this block is.
   rw [smulTower_apply, exteriorMap_smul, exteriorMap_smul, ofVectorSpace_apply_self]
   rfl
 ```
-<sub>`frag:c3d80c53` · L117–199 · uses [`HodgeTest.formBasis`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-96b8a3fb), [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`semilinearOfBasis`](../Site.lean/08-HodgeTest.withIndex-and-1-more.md#frag-a50489a3), [`semilinearOfBasis_single`](../Site.lean/09-semilinearOfBasis_single.md#frag-edc3adb2), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`existsUnique_tensor_desc`](../../../General/Geometry/EtaleCharts.lean/40-existsUnique_tensor_desc.md#frag-46e92472), [`HodgeTest.hom_ext`](../Site.lean/17-HodgeTest.hom_ext.md#frag-022e9c53) +15 more</sub>
+<sub>`frag:c3d80c53` · L117–199 · uses [`HodgeTest.formBasis`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-96b8a3fb), [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`semilinearOfBasis`](../Site.lean/08-HodgeTest.withIndex-and-1-more.md#frag-a50489a3), [`semilinearOfBasis_single`](../Site.lean/09-semilinearOfBasis_single.md#frag-edc3adb2), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`existsUnique_tensor_desc`](../../../General/Geometry/EtaleCharts.lean/40-existsUnique_tensor_desc.md#frag-46e92472), [`HodgeTest.hom_ext`](../Site.lean/17-HodgeTest.hom_ext.md#frag-022e9c53) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

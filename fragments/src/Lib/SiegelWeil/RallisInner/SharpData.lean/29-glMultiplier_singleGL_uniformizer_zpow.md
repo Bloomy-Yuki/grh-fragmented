@@ -39,6 +39,7 @@ content_hash: f33d1b7bdaa5
 **Depends on:**
 - [`glMultiplier`](../../../Weil/Construction/FiniteMultiplier.lean/36-glMultiplier.md#frag-56117ab7) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`singleGL`](../../../Adelic/Unitary/Defs.lean/05-singleGL.md#frag-54bc06f7) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.q`, `LocField`, `LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`v_uniformizer`](../../../Adelic/Adeles/Basic.lean/07-v_uniformizer.md#frag-918d1e87) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -67,7 +68,7 @@ lemma glMultiplier_singleGL_uniformizer_zpow (z : ℤ) :
     glMultiplier (singleGL w (diagGL fun _ : Unit ↦ uniformizer w ^ z)) =
       (υ.atUniformizer w * √w.q) ^ (-z).toNat := by
 ```
-<sub>`frag:b6239941` · L806–811 · uses [`glMultiplier`](../../../Weil/Construction/FiniteMultiplier.lean/36-glMultiplier.md#frag-56117ab7), [`singleGL`](../../../Adelic/Unitary/Defs.lean/05-singleGL.md#frag-54bc06f7), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52)</sub>
+<sub>`frag:b6239941` · L806–811 · uses [`glMultiplier`](../../../Weil/Construction/FiniteMultiplier.lean/36-glMultiplier.md#frag-56117ab7), [`singleGL`](../../../Adelic/Unitary/Defs.lean/05-singleGL.md#frag-54bc06f7), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
   have h_ord : (-(v y.val.det).log).toNat = (-z).toNat := by cases z <;> simp [y]
   rw [glMultiplier_eq_pow_of_local (by simp +contextual [g]) h_sat, h_ord]
 ```
-<sub>`frag:e6713207` · L813–824 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`v_uniformizer`](../../../Adelic/Adeles/Basic.lean/07-v_uniformizer.md#frag-918d1e87), [`IsSaturating`](../../../Weil/Construction/FiniteMultiplier.lean/23-IsSaturating.md#frag-782e735a), [`singleGL`](../../../Adelic/Unitary/Defs.lean/05-singleGL.md#frag-54bc06f7), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`mem_subring_matrix_iff`](../../../Weil/Construction/FiniteMultiplier.lean/24-IsSaturating.inv_mul_mem-and-9-more.md#frag-35f07c46) +1 more</sub>
+<sub>`frag:e6713207` · L813–824 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`v_uniformizer`](../../../Adelic/Adeles/Basic.lean/07-v_uniformizer.md#frag-918d1e87), [`IsSaturating`](../../../Weil/Construction/FiniteMultiplier.lean/23-IsSaturating.md#frag-782e735a), [`singleGL`](../../../Adelic/Unitary/Defs.lean/05-singleGL.md#frag-54bc06f7), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

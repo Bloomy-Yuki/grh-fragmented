@@ -41,6 +41,7 @@ content_hash: 81989945a178
 - [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`Cohomology.classOfInvariant`](../../GaloisCohomology/ContinuousCocycles.lean/21-Cohomology.classOfInvariant.md#frag-d13affe3) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`_root_.New.Cohomology.resH2_classOfInvariant`](09-_root_.New.Cohomology.resH2_classOfInvariant.md#frag-beeeb718)
+- [`resH2`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
 - [`classOfInvariant_bijective`](11-classOfInvariant_bijective.md#frag-81c2d9f7)
@@ -62,7 +63,7 @@ lemma resH2_classOfInvariant_eq_zero {r : QZ} (h_kill : V.index • r = 0) :
   rw [resH2_classOfInvariant V, h_kill]
   exact map_zero _
 ```
-<sub>`frag:14c3c398` · L318–321 · uses [`QZ`](../../GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`Cohomology.classOfInvariant`](../../GaloisCohomology/ContinuousCocycles.lean/21-Cohomology.classOfInvariant.md#frag-d13affe3), [`_root_.New.Cohomology.resH2_classOfInvariant`](09-_root_.New.Cohomology.resH2_classOfInvariant.md#frag-beeeb718)</sub>
+<sub>`frag:14c3c398` · L318–321 · uses [`QZ`](../../GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`Cohomology.classOfInvariant`](../../GaloisCohomology/ContinuousCocycles.lean/21-Cohomology.classOfInvariant.md#frag-d13affe3), [`_root_.New.Cohomology.resH2_classOfInvariant`](09-_root_.New.Cohomology.resH2_classOfInvariant.md#frag-beeeb718), [`resH2`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

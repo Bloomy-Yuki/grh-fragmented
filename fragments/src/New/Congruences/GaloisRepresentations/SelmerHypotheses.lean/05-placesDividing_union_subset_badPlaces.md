@@ -39,6 +39,8 @@ content_hash: 28325fba28c0
 **Depends on:**
 - [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`placesAboveM`, `badPlaces`](04-AbsGal-and-2-more.md#frag-e8697966)
 - [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
 
@@ -65,7 +67,7 @@ TODO(agent): one line saying what this block is.
 lemma placesDividing_union_subset_badPlaces :
     placesDividing D.E ℓ ∪ placesAboveM D ⊆ badPlaces D ℓ := by
 ```
-<sub>`frag:daa93b18` · L91–93 · uses [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`placesAboveM`](04-AbsGal-and-2-more.md#frag-e8697966), [`badPlaces`](04-AbsGal-and-2-more.md#frag-1ec77384)</sub>
+<sub>`frag:daa93b18` · L91–93 · uses [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`placesAboveM`](04-AbsGal-and-2-more.md#frag-e8697966), [`badPlaces`](04-AbsGal-and-2-more.md#frag-1ec77384)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +94,7 @@ TODO(agent): one line saying what this block is.
   · have h_dvd : D.levelPrime i ∣ D.M := by fin_cases i <;> simp [Data.M]
     exact w.asIdeal.mem_of_dvd (Nat.cast_dvd_cast ((h_dvd.mul_right D.N).mul_left ℓ)) hi
 ```
-<sub>`frag:4d018b8e` · L95–101 · uses [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`badPlaces`](04-AbsGal-and-2-more.md#frag-1ec77384)</sub>
+<sub>`frag:4d018b8e` · L95–101 · uses [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`badPlaces`](04-AbsGal-and-2-more.md#frag-1ec77384)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

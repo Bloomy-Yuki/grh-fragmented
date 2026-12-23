@@ -38,7 +38,10 @@ content_hash: e0a65a45dfaf
 
 **Depends on:**
 - [`IsMainSummandLike`](../../GaloisRepresentations/SelmerHypotheses.lean/26-IsMainSummandLike.md#frag-ee094026) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 - [`finrank_eq_two_mul_card_infinitePlace`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/05-finrank_eq_two_mul_card_infinitePlace-and-3-more.md#frag-864ffc10) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 
@@ -61,7 +64,7 @@ of infinite places of `D.E` times `card n`. -/
 lemma IsMainSummandLike.sum_countP_neg_le (hrow : IsMainSummandLike D t J R) :
     ∑ σ : D.E →+* ℂ, (J σ).countP (· < 0) ≤ Core.numInfPlaces D.E * card n := by
 ```
-<sub>`frag:6276bf17` · L112–116 · uses [`IsMainSummandLike`](../../GaloisRepresentations/SelmerHypotheses.lean/26-IsMainSummandLike.md#frag-ee094026), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d)</sub>
+<sub>`frag:6276bf17` · L112–116 · uses [`IsMainSummandLike`](../../GaloisRepresentations/SelmerHypotheses.lean/26-IsMainSummandLike.md#frag-ee094026), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +92,7 @@ TODO(agent): one line saying what this block is.
     _ = 2 * (Core.numInfPlaces D.E * card n) := by
       simp [Embeddings.card, finrank_eq_two_mul_card_infinitePlace, mul_assoc]
 ```
-<sub>`frag:275b2a8f` · L118–125 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`finrank_eq_two_mul_card_infinitePlace`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/05-finrank_eq_two_mul_card_infinitePlace-and-3-more.md#frag-864ffc10)</sub>
+<sub>`frag:275b2a8f` · L118–125 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`finrank_eq_two_mul_card_infinitePlace`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/05-finrank_eq_two_mul_card_infinitePlace-and-3-more.md#frag-864ffc10)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

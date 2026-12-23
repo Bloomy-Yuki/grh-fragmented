@@ -42,6 +42,7 @@ content_hash: fcfa38ed9528
 
 **Used by:**
 - [`ker_theta`](../../../PadicComparison/Descent/TestCovers.lean/09-ker_theta.md#frag-c4a79530) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`eq_zero_of_forall_thetaPhiInv_eq_zero`](../../Kisin/Charts.lean/45-eq_zero_of_forall_thetaPhiInv_eq_zero.md#frag-f7d70208) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`theta_eq_zero_iff_dvd_of_untilt_dvd`](39-theta_eq_zero_iff_dvd_of_untilt_dvd.md#frag-d419d0c3)
 - [`mu_dvd_of_theta_frobEnd`](57-mu_dvd_of_theta_frobEnd.md#frag-1115a66d)
 - [`dvd_of_forall_exists_sub_mem_span_pow`](61-dvd_of_forall_exists_sub_mem_span_pow.md#frag-379f026d)

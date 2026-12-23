@@ -93,7 +93,7 @@ TODO(agent): one line saying what this block is.
   rw [sub_eq_iff_eq_add'] at ha
   simp only [ha, map_add, map_mul, map_natCast, CharP.cast_eq_zero, zero_mul, add_zero]
 ```
-<sub>`frag:419a2595` · L421–429 · uses [`partnerPowerSum`](16-partnerPowerSum.md#frag-09cb40ee), [`summable_smul_partnerPowerSum`](22-summable_smul_partnerPowerSum.md#frag-fe999204), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`couplingSum`](02-coupling-and-2-more.md#frag-945554ee), [`C_dvd_iff_forall_dvd_coeff`](../../../../Lib/General/Algebra/SeriesCongruences.lean/16-C_dvd_iff_forall_dvd_coeff.md#frag-91b55fc0), [`dvd_pderiv_couplingSum_sub`](23-dvd_pderiv_couplingSum_sub.md#frag-59826532)</sub>
+<sub>`frag:419a2595` · L421–429 · uses [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`partnerPowerSum`](16-partnerPowerSum.md#frag-09cb40ee), [`summable_smul_partnerPowerSum`](22-summable_smul_partnerPowerSum.md#frag-fe999204), [`couplingSum`](02-coupling-and-2-more.md#frag-945554ee), [`C_dvd_iff_forall_dvd_coeff`](../../../../Lib/General/Algebra/SeriesCongruences.lean/16-C_dvd_iff_forall_dvd_coeff.md#frag-91b55fc0), [`dvd_pderiv_couplingSum_sub`](23-dvd_pderiv_couplingSum_sub.md#frag-59826532)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

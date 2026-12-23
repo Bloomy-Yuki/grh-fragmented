@@ -147,7 +147,7 @@ TODO(agent): one line saying what this block is.
     · simp [h_symbol]
     · simp [h_ne, h_symbol, h_neg]
 ```
-<sub>`frag:10689860` · L564–607 · uses [`QuadField`](06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`charP_quotient`](21-exists_natCast_mem-and-3-more.md#frag-148ab7bf), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`q_eq_pow_inertiaDeg`](21-exists_natCast_mem-and-3-more.md#frag-73af03ea), [`inertiaDeg_dvd_iff_forall_pow_eq`](22-inertiaDeg_dvd_iff_forall_pow_eq.md#frag-e9979411), [`betaK`](16-betaK.md#frag-97775e3a), [`different_eq_span_and_adjoin_betaK`](20-different_eq_span_and_adjoin_betaK.md#frag-beed974b), [`betaK_mul_one_sub`](17-coe_betaK-and-2-more.md#frag-ca369375) +6 more</sub>
+<sub>`frag:10689860` · L564–607 · uses [`QuadField`](06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`charP_quotient`](21-exists_natCast_mem-and-3-more.md#frag-148ab7bf), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`q_eq_pow_inertiaDeg`](21-exists_natCast_mem-and-3-more.md#frag-73af03ea), [`inertiaDeg_dvd_iff_forall_pow_eq`](22-inertiaDeg_dvd_iff_forall_pow_eq.md#frag-e9979411), [`betaK`](16-betaK.md#frag-97775e3a), [`different_eq_span_and_adjoin_betaK`](20-different_eq_span_and_adjoin_betaK.md#frag-beed974b) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

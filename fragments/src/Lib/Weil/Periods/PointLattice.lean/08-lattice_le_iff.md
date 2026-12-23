@@ -37,6 +37,8 @@ content_hash: 5edcf7491d0a
 
 **Depends on:**
 - [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`Gf.coe_mul`, `Gf.coe_inv`](../../../Adelic/Unitary/Defs.lean/11-Gf.coe_mul-and-6-more.md#frag-61ace51a) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -63,7 +65,7 @@ TODO(agent): one line saying what this block is.
 is integral, that is, lies in `stdLevel E ι`. -/
 lemma lattice_le_iff : V.lattice x' ≤ V.lattice x ↔ x⁻¹ * x' ∈ stdLevel E ι := by
 ```
-<sub>`frag:16c234d0` · L154–156 · uses [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1)</sub>
+<sub>`frag:16c234d0` · L154–156 · uses [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ TODO(agent): one line saying what this block is.
   · rw [mem_lattice, h_frame, Units.val_mul, ← mulVec_mulVec]
     exact IsIntMatrix.mulVec (mem_stdLevel.1 h) hy
 ```
-<sub>`frag:bbafe736` · L158–168 · uses [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`Gf.coe_mul`](../../../Adelic/Unitary/Defs.lean/11-Gf.coe_mul-and-6-more.md#frag-61ace51a), [`Gf.coe_inv`](../../../Adelic/Unitary/Defs.lean/11-Gf.coe_mul-and-6-more.md#frag-116173da), [`mem_stdLevel`](../../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7afe4c25), [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43), [`mulVec_mem_lattice`](05-mem_lattice-and-6-more.md#frag-c3170a05), [`single_mem_intVectors`](../../../General/LinearAlgebra/IntegralLattices.lean/40-single_mem_intVectors-and-1-more.md#frag-3491ffb1), [`mem_lattice`](05-mem_lattice-and-6-more.md#frag-8250234a) +1 more</sub>
+<sub>`frag:bbafe736` · L158–168 · uses [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.coe_mul`](../../../Adelic/Unitary/Defs.lean/11-Gf.coe_mul-and-6-more.md#frag-61ace51a), [`Gf.coe_inv`](../../../Adelic/Unitary/Defs.lean/11-Gf.coe_mul-and-6-more.md#frag-116173da), [`mem_stdLevel`](../../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7afe4c25), [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43), [`mulVec_mem_lattice`](05-mem_lattice-and-6-more.md#frag-c3170a05) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

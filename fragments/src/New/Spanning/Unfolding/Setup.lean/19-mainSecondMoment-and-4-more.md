@@ -42,6 +42,8 @@ content_hash: 8a3998240a4e
 
 **Depends on:**
 - [`sourceDim`, `besselDegree`](17-besselFn-and-3-more.md#frag-85538693)
+- [`Filling`](02-Filling.md#frag-3ff070d0)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`mass`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-0aedeaa9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Shape.r`, `Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`M`, `Classes`](03-M-and-9-more.md#frag-0472cb5f)
@@ -128,7 +130,7 @@ TODO(agent): one line saying what this block is.
 the standard lattice of rank dim V. -/
 def mainSecondMoment : ℝ := S.sourceDim ^ 2 / (S.besselDegree * mass E 𝔰.r)
 ```
-<sub>`frag:b23c0d55` · L538–540 · uses [`sourceDim`](17-besselFn-and-3-more.md#frag-85538693), [`besselDegree`](17-besselFn-and-3-more.md#frag-d3272cd0), [`mass`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-0aedeaa9), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc)</sub>
+<sub>`frag:b23c0d55` · L538–540 · uses [`sourceDim`](17-besselFn-and-3-more.md#frag-85538693), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`besselDegree`](17-besselFn-and-3-more.md#frag-d3272cd0), [`mass`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-0aedeaa9), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -151,7 +153,7 @@ TODO(agent): one line saying what this block is.
 of the reduction of the integral points of 𝖴. -/
 abbrev unipotentOrder : ℕ := S.M ^ (numInfPlaces E * (𝔰.ϱ * (2 * 𝔰.k + 2 * 𝔰.ϱ + 1)))
 ```
-<sub>`frag:89818237` · L543–545 · uses [`M`](03-M-and-9-more.md#frag-0472cb5f), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
+<sub>`frag:89818237` · L543–545 · uses [`M`](03-M-and-9-more.md#frag-0472cb5f), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -176,7 +178,7 @@ places. -/
 def scaledSiegelConst : ℝ :=
   Nat.card (S.reducedImage besselS) * S.unipotentOrder * Fintype.card S.Classes * S.siegelConst
 ```
-<sub>`frag:8548a98a` · L548–552 · uses [`reducedImage`](04-reduction-and-4-more.md#frag-09660af1), [`unipotentOrder`](#frag-89818237), [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`siegelConst`](08-frameScaleSq-and-4-more.md#frag-7e41d90a)</sub>
+<sub>`frag:8548a98a` · L548–552 · uses [`reducedImage`](04-reduction-and-4-more.md#frag-09660af1), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`unipotentOrder`](#frag-89818237), [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`siegelConst`](08-frameScaleSq-and-4-more.md#frag-7e41d90a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -199,7 +201,7 @@ TODO(agent): one line saying what this block is.
 `ResidueGL`. -/
 def identitySecondMoment : ℝ := Nat.card (S.reducedImage besselS) * S.sourceDim
 ```
-<sub>`frag:bad32240` · L555–557 · uses [`reducedImage`](04-reduction-and-4-more.md#frag-09660af1), [`sourceDim`](17-besselFn-and-3-more.md#frag-85538693)</sub>
+<sub>`frag:bad32240` · L555–557 · uses [`reducedImage`](04-reduction-and-4-more.md#frag-09660af1), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`sourceDim`](17-besselFn-and-3-more.md#frag-85538693)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -221,7 +223,7 @@ TODO(agent): one line saying what this block is.
 /-- The real number τ = b^{kf/4}, with k = |κ| and f the number of infinite places of E. -/
 def tailScale : ℝ := S.b ^ (𝔰.k * numInfPlaces E / 4 : ℝ)
 ```
-<sub>`frag:fa52758e` · L560–561 · uses [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
+<sub>`frag:fa52758e` · L560–561 · uses [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

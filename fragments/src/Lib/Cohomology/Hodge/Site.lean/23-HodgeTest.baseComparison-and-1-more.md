@@ -100,7 +100,7 @@ that over k of N restricted to k-algebras. -/
 def HodgeH.baseChange : HodgeH N q →+ HodgeH (restrictAlg E k ⋙ N) q :=
   baseComparison.pull (whiskerRight (𝟙 (HodgeTest.sqZeroExt ⋙ restrictAlg E k)) N) q
 ```
-<sub>`frag:7cd056bd` · L347–350 · uses [`HodgeH`](19-HodgeH-and-1-more.md#frag-666c807b), [`restrictAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc), [`HodgeTest.baseComparison`](#frag-117285cc), [`HodgeTest.sqZeroExt`](10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f)</sub>
+<sub>`frag:7cd056bd` · L347–350 · uses [`HodgeH`](19-HodgeH-and-1-more.md#frag-666c807b), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`restrictAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc), [`HodgeTest.baseComparison`](#frag-117285cc), [`HodgeTest.sqZeroExt`](10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

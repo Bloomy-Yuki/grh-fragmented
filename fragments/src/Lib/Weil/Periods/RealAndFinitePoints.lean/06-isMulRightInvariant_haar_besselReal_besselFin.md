@@ -38,6 +38,8 @@ content_hash: e70bac314075
 
 **Depends on:**
 - [`besselReal`](../Equivariant.lean/29-besselReal-and-1-more.md#frag-a7c7bea0) · `src/Lib/Weil/Periods/Equivariant.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`besselFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20) · `src/Lib/Weil/Periods/Grading.lean`
 - [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb) · `src/Lib/Weil/Periods/Grading.lean`
 - [`besselProdEquiv`](04-besselProdEquiv.md#frag-5925ac1d)
@@ -63,7 +65,7 @@ theorem isMulRightInvariant_haar_besselReal_besselFin [Fintype X] :
     (haar : Measure Y.besselReal).IsMulRightInvariant ∧
     (haar : Measure Y.besselFin).IsMulRightInvariant := by
 ```
-<sub>`frag:f3939745` · L118–122 · uses [`besselReal`](../Equivariant.lean/29-besselReal-and-1-more.md#frag-a7c7bea0), [`besselFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20)</sub>
+<sub>`frag:f3939745` · L118–122 · uses [`besselReal`](../Equivariant.lean/29-besselReal-and-1-more.md#frag-a7c7bea0), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`besselFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +98,7 @@ TODO(agent): one line saying what this block is.
     exact IsMulRightInvariant.comap ν (f := Y.besselProdEquiv.toMulEquiv.toMonoidHom) h_emb
   exact isMulRightInvariant_of_prod h_prod
 ```
-<sub>`frag:b82b9f26` · L124–136 · uses [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`besselProdEquiv`](04-besselProdEquiv.md#frag-5925ac1d), [`isHaarMeasure_map_besselProdEquiv`](05-isHaarMeasure_map_besselProdEquiv.md#frag-89f86a02), [`besselReal`](../Equivariant.lean/29-besselReal-and-1-more.md#frag-a7c7bea0), [`besselFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20), [`New.isMulRightInvariant_of_prod`](02-New.isMulRightInvariant_of_prod.md#frag-eeabe80a)</sub>
+<sub>`frag:b82b9f26` · L124–136 · uses [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`besselProdEquiv`](04-besselProdEquiv.md#frag-5925ac1d), [`isHaarMeasure_map_besselProdEquiv`](05-isHaarMeasure_map_besselProdEquiv.md#frag-89f86a02), [`besselReal`](../Equivariant.lean/29-besselReal-and-1-more.md#frag-a7c7bea0), [`besselFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20), [`New.isMulRightInvariant_of_prod`](02-New.isMulRightInvariant_of_prod.md#frag-eeabe80a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,6 +40,9 @@ content_hash: a35042ea266e
 - [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HasLevelLifts`](15-HasLevelLifts.md#frag-d0af6b27)
+- [`Classes`, `G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HasIntegralLifts`](../BorderedDeterminant.lean/08-HasIntegralLifts.md#frag-58c1fdd0) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -64,7 +67,7 @@ lemma HasLevelLifts.hasIntegralLifts (h_lift : HasLevelLifts c γ m) : HasIntegr
   obtain ⟨ρ, _, t, w, h_orth, h_int, -, h_eq⟩ := h_lift
   exact ⟨ρ, _, t, w, h_orth, h_int, h_eq⟩
 ```
-<sub>`frag:c372c5c6` · L535–543 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`HasLevelLifts`](15-HasLevelLifts.md#frag-d0af6b27), [`HasIntegralLifts`](../BorderedDeterminant.lean/08-HasIntegralLifts.md#frag-58c1fdd0)</sub>
+<sub>`frag:c372c5c6` · L535–543 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`HasLevelLifts`](15-HasLevelLifts.md#frag-d0af6b27), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`HasIntegralLifts`](../BorderedDeterminant.lean/08-HasIntegralLifts.md#frag-58c1fdd0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

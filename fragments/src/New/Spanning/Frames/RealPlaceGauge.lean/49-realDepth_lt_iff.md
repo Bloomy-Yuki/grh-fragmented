@@ -36,12 +36,14 @@ content_hash: 3d7b0f2be276
 **Source:** [`src/New/Spanning/Frames/RealPlaceGauge.lean` L1310–1342](../../../../../../src/New/Spanning/Frames/RealPlaceGauge.lean#L1310-L1342) · **File overview:** [RealPlaceGauge.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`realDepth`, `lengthAt`, `inducedLength`](46-lengthAt-and-2-more.md#frag-489f3a8d)
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsOrthogonalBelow`, `CongrBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa) · `src/New/Spanning/Frames/Lengths.lean`
 - [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`inducedLength_sq_lt_iff`](48-inducedLength_sq_lt_iff.md#frag-01646455)
+- [`CongrBelow.apply_eStar`](../Lengths.lean/08-le_level_eStar-and-9-more.md#frag-accaa66a) · `src/New/Spanning/Frames/Lengths.lean`
 
 **Used by:**
 - [`RealPlaceSizes.stableProducts_eq`](51-RealPlaceSizes.stableProducts_eq.md#frag-cd134a96)
@@ -64,7 +66,7 @@ lemma realDepth_lt_iff {a : Fin 𝔰.ϱ} {g g' : 𝔰.G₁} {t : ℝ} :
       ∃ ζ ζ' : 𝔰.BesselIndex → ℂ, IsOrthogonalBelow a ζ ∧ ζ (eStar a) = 1 ∧ CongrBelow a ζ ζ' ∧
         lengthAt g ζ ^ 2 + lengthAt g' ζ' ^ 2 < t := by
 ```
-<sub>`frag:61dced70` · L1310–1316 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`realDepth`](46-lengthAt-and-2-more.md#frag-489f3a8d), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsOrthogonalBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`CongrBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b), [`lengthAt`](46-lengthAt-and-2-more.md#frag-ecc5369b)</sub>
+<sub>`frag:61dced70` · L1310–1316 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`realDepth`](46-lengthAt-and-2-more.md#frag-489f3a8d), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsOrthogonalBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`CongrBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b), [`lengthAt`](46-lengthAt-and-2-more.md#frag-ecc5369b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +111,7 @@ TODO(agent): one line saying what this block is.
       inducedLength_sq_lt_iff.2 ⟨ζ, .refl a ζ, lt_sub_comm.1 h_lt₂⟩
     exact ⟨⟨ζ, h_orth, h_one⟩, lt_sub_iff_add_lt.1 h_lt₁⟩
 ```
-<sub>`frag:f6257462` · L1318–1342 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsOrthogonalBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`inducedLength`](46-lengthAt-and-2-more.md#frag-7520add7), [`realDepth`](46-lengthAt-and-2-more.md#frag-489f3a8d), [`CongrBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b), [`lengthAt`](46-lengthAt-and-2-more.md#frag-ecc5369b), [`inducedLength_sq_lt_iff`](48-inducedLength_sq_lt_iff.md#frag-01646455)</sub>
+<sub>`frag:f6257462` · L1318–1342 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsOrthogonalBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`inducedLength`](46-lengthAt-and-2-more.md#frag-7520add7), [`realDepth`](46-lengthAt-and-2-more.md#frag-489f3a8d), [`CongrBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b), [`lengthAt`](46-lengthAt-and-2-more.md#frag-ecc5369b) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

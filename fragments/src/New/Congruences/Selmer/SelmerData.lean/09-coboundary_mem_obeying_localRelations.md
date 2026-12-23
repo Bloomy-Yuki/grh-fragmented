@@ -39,6 +39,8 @@ content_hash: e76700d3faa9
 **Depends on:**
 - [`QuotSpan`, `obeying`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`Ω`, `decompGroup`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c)
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localRelations`](07-localRelations.md#frag-38b65c5b)
 - [`mem_obeying_localRelations_iff`](08-mem_obeying_localRelations_iff.md#frag-47971662)
 - [`placeOver`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
@@ -64,7 +66,7 @@ coboundary with values in `O ^ n`, which lies in each `Z_w`. -/
 lemma coboundary_mem_obeying_localRelations (a : O) (b : n → QuotSpan a) :
     (fun g : Gal(Ω/E) ↦ T.ρ g • b - b) ∈ obeying (O := O) T.localRelations (QuotSpan a) := by
 ```
-<sub>`frag:ff2990eb` · L221–226 · uses [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`obeying`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-447829c7), [`localRelations`](07-localRelations.md#frag-38b65c5b)</sub>
+<sub>`frag:ff2990eb` · L221–226 · uses [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`obeying`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-447829c7), [`localRelations`](07-localRelations.md#frag-38b65c5b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +94,7 @@ TODO(agent): one line saying what this block is.
     simp [Matrix.Module.smul_apply, hc, Algebra.smul_def]
   simpa only [h_red] using mkQ_mem_obeying_relationsOn _ (T.coboundary_mem_Z w c)
 ```
-<sub>`frag:9f7ab400` · L228–235 · uses [`mem_obeying_localRelations_iff`](08-mem_obeying_localRelations_iff.md#frag-47971662), [`decompGroup`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`placeOver`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289), [`mkQ_mem_obeying_relationsOn`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/06-relLength_bot-and-6-more.md#frag-f8d42750)</sub>
+<sub>`frag:9f7ab400` · L228–235 · uses [`mem_obeying_localRelations_iff`](08-mem_obeying_localRelations_iff.md#frag-47971662), [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompGroup`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`placeOver`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289), [`mkQ_mem_obeying_relationsOn`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/06-relLength_bot-and-6-more.md#frag-f8d42750)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

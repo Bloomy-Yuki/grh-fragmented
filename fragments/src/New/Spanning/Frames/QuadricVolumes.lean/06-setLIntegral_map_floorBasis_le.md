@@ -38,7 +38,10 @@ content_hash: 78b2b518ce4b
 
 **Depends on:**
 - [`FloorPairs`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/31-FloorPairs-and-1-more.md#frag-39c8b824) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.n`, `Shape.BesselIndex`, `Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`measurableSet_vecsOfSize`](../Correlations.lean/17-measurableSet_vecsOfSize.md#frag-e9d2bec8) · `src/New/Spanning/Frames/Correlations.lean`
 - [`mem_vecsOfSize_of_floorBasis_mulVec`](02-mem_vecsOfSize_of_floorBasis_mulVec.md#frag-d4b69341)
 
@@ -71,7 +74,7 @@ lemma setLIntegral_map_floorBasis_le
   · rw [indicator_of_mem hx, indicator_of_mem (mem_vecsOfSize_of_floorBasis_mulVec hx)]
   · simp [indicator_of_notMem hx]
 ```
-<sub>`frag:9ebeaaec` · L158–171 · uses [`FloorPairs`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/31-FloorPairs-and-1-more.md#frag-39c8b824), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`measurableSet_vecsOfSize`](../Correlations.lean/17-measurableSet_vecsOfSize.md#frag-e9d2bec8), [`mem_vecsOfSize_of_floorBasis_mulVec`](02-mem_vecsOfSize_of_floorBasis_mulVec.md#frag-d4b69341)</sub>
+<sub>`frag:9ebeaaec` · L158–171 · uses [`FloorPairs`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/31-FloorPairs-and-1-more.md#frag-39c8b824), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`measurableSet_vecsOfSize`](../Correlations.lean/17-measurableSet_vecsOfSize.md#frag-e9d2bec8) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

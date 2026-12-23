@@ -38,20 +38,24 @@ content_hash: c18aa46d52f2
 
 **Depends on:**
 - [`IsMixedLaw`](../IsotropicSplitting.lean/48-IsMixedLaw.md#frag-52d6c4cf) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
-- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝒮`, `ω`, `realVec`, `ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsAdapted`](../IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`IsVacuum.Model`](../../Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`𝒮`, `ω`, `realVec`, `ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`integrated`, `projReal`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`realMatrix`](10-realMatrix.md#frag-03b5c7a0)
 - [`lCoord`, `kCoord`, `iCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`adelicHeisenberg`](../../Construction/WeilData.lean/08-adelicHeisenberg.md#frag-1af19378) · `src/Lib/Weil/Construction/WeilData.lean`
-- [`fockSpace`, `realHeisenbergOp`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f) · `src/Lib/Weil/Fock/Basic.lean`
+- [`fockSpace`, `realHeisenbergOp`, `vacVector`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f) · `src/Lib/Weil/Fock/Basic.lean`
 - [`norm_sq_le_re_star_dotProduct_self`](../../../General/Analysis/GaussianIntegral.lean/10-star_dotProduct_self_eq_sum-and-2-more.md#frag-577baa7e) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 - [`Rep`](../../Construction/HeisenbergModel.lean/03-Rep.md#frag-1119c5ba) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`exists_lift`](../../Construction/HeisenbergModel.lean/36-exists_lift.md#frag-003361c1) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`IsAdapted.omega_projReal_of_isMixedLaw`](17-IsAdapted.omega_projReal_of_isMixedLaw.md#frag-e28f182c)
 - [`realVec_realMatrix_mulVec`](12-realVec_realMatrix_mulVec.md#frag-f2af15ad)
 - [`integrated_realHeisenbergOp`](../../Construction/VacuumProjections.lean/06-integrated_realHeisenbergOp.md#frag-8ee6f6b6) · `src/Lib/Weil/Construction/VacuumProjections.lean`
@@ -82,7 +86,7 @@ lemma IsAdapted.exists_apply_zero_omega_integrated_eq (hT : D.IsMixedLaw T) {g :
       ∀ (v : Model (realHeisenberg (realSigns E s))) (f : 𝒮 V),
       T 0 (V.ω g (V.integrated v f)) = V₀.integrated (L v) (T 0 (V.ω g (V.projReal f))) := by
 ```
-<sub>`frag:3153ab01` · L489–497 · uses [`IsMixedLaw`](../IsotropicSplitting.lean/48-IsMixedLaw.md#frag-52d6c4cf), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`IsAdapted`](../IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e) +2 more</sub>
+<sub>`frag:3153ab01` · L489–497 · uses [`IsMixedLaw`](../IsotropicSplitting.lean/48-IsMixedLaw.md#frag-52d6c4cf), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsAdapted`](../IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`IsVacuum.Model`](../../Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -145,7 +149,7 @@ TODO(agent): one line saying what this block is.
           rw [integrated_realHeisenbergOp, omega_rho]
   exact (hL (V₀.integrated.flip (T 0 u)) (T 0 ∘L V.ω g ∘L V.integrated.flip f) h_translate v).symm
 ```
-<sub>`frag:a5f75906` · L499–541 · uses [`realMatrix`](10-realMatrix.md#frag-03b5c7a0), [`lCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`adelicHeisenberg`](../../Construction/WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`realVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-6bd055e9), [`kCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-e257ff78), [`fockSpace`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) +15 more</sub>
+<sub>`frag:a5f75906` · L499–541 · uses [`realMatrix`](10-realMatrix.md#frag-03b5c7a0), [`lCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`adelicHeisenberg`](../../Construction/WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`realVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-6bd055e9), [`kCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-e257ff78) +19 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

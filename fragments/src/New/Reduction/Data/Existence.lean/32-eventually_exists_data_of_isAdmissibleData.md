@@ -47,6 +47,7 @@ $$x^\varepsilon\le\log b\le x^\varepsilon+1,\qquad \log x_1\ge x^{\varepsilon/6}
 - [`Data.HasFields`](26-Data.HasFields.md#frag-f7f74207)
 - [`Parameters.exists_eventually_isLargeScale`](28-Parameters.exists_eventually_isLargeScale.md#frag-f23ea169)
 - [`rpow_div_six_pow_six`](24-ite_mul_div_mem_Icc-and-2-more.md#frag-939a0a96)
+- [`Parameters.IsAdmissibleData.exists_hasFields`](31-Parameters.IsAdmissibleData.exists_hasFields.md#frag-c600bdd3)
 
 **Used by:**
 - [`eventually_exists_data`](34-eventually_exists_data.md#frag-3e90b2cc)
@@ -77,7 +78,7 @@ theorem eventually_exists_data_of_isAdmissibleData (P : Parameters) {ε : ℝ} (
   filter_upwards [h_scale] with x hx m r s b T g α N β h_adm
   simpa only [rpow_div_six_pow_six] using h_adm.exists_hasFields hx
 ```
-<sub>`frag:330d1568` · L854–868 · uses [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`K`](../FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`E`](../FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`Parameters.IsAdmissibleData`](25-Parameters.IsAdmissibleData.md#frag-f85b0181), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`Data.HasFields`](26-Data.HasFields.md#frag-f7f74207), [`Parameters.exists_eventually_isLargeScale`](28-Parameters.exists_eventually_isLargeScale.md#frag-f23ea169) +1 more</sub>
+<sub>`frag:330d1568` · L854–868 · uses [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`K`](../FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`E`](../FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`Parameters.IsAdmissibleData`](25-Parameters.IsAdmissibleData.md#frag-f85b0181), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`Data.HasFields`](26-Data.HasFields.md#frag-f7f74207), [`Parameters.exists_eventually_isLargeScale`](28-Parameters.exists_eventually_isLargeScale.md#frag-f23ea169) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

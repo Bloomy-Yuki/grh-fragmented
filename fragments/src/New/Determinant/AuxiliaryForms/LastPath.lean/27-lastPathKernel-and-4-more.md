@@ -43,8 +43,11 @@ content_hash: 77edd74eb3ed
 **Depends on:**
 - [`Kernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/07-Kernel.md#frag-62f79daf) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 - [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`lastPathColumns`, `lastPathDetExp`](12-lastPathColumns-and-1-more.md#frag-95648e61)
 - [`lastPathLevel`](24-lastPathLevel.md#frag-38fec8f9)
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`LastPathFiniteDatum`, `LastPathForm`](14-LastPathVector-and-3-more.md#frag-f430748d)
 - [`thetaKernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/19-thetaKernel.md#frag-7199e005) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 - [`isLiftWeight_lastPathColumns`](13-isLiftWeight_lastPathColumns-and-2-more.md#frag-7945d200)
@@ -56,11 +59,11 @@ content_hash: 77edd74eb3ed
 - [`U.block`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-5aa2980e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`gridDiagEquiv`](../../../UpperBound/Objects/Parameters.lean/15-gridDiagEquiv.md#frag-ca8d00d5) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`Modulus.flipScalar`](../../../../Lib/Weil/DualPair/Flip.lean/13-Modulus.flipScalar-and-1-more.md#frag-8c06e3d6) · `src/Lib/Weil/DualPair/Flip.lean`
 - [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`lastPathToAlgForm`](21-lastPathToAlgForm.md#frag-c13a55bf)
 - [`levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
-- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`vacuumScale`](../../../Derivatives/Vacuum/IntegralVacuum.lean/16-vacuumScale.md#frag-cad44361) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`vacuumDatum`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-f51f19f1) · `src/Lib/Weil/DualPair/KernelLaws.lean`
@@ -104,7 +107,7 @@ def lastPathKernel : Kernel (D.LastPathIndex z j) (D.LastPathIndex z (j + 1)) (D
     (gridChar_hasWeight_lastPathDetExp ϑ z j) (gridChar_hasWeight ϑ z j (D.LastPathIndex z (j + 1)))
     (lastPathLevel ϑ z j)
 ```
-<sub>`frag:b43f6e87` · L666–674 · uses [`Kernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/07-Kernel.md#frag-62f79daf), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`lastPathColumns`](12-lastPathColumns-and-1-more.md#frag-95648e61), [`lastPathDetExp`](12-lastPathColumns-and-1-more.md#frag-890fe484), [`lastPathLevel`](24-lastPathLevel.md#frag-38fec8f9), [`LastPathFiniteDatum`](14-LastPathVector-and-3-more.md#frag-f430748d), [`thetaKernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/19-thetaKernel.md#frag-7199e005), [`isLiftWeight_lastPathColumns`](13-isLiftWeight_lastPathColumns-and-2-more.md#frag-7945d200) +3 more</sub>
+<sub>`frag:b43f6e87` · L666–674 · uses [`Kernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/07-Kernel.md#frag-62f79daf), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`lastPathColumns`](12-lastPathColumns-and-1-more.md#frag-95648e61), [`lastPathDetExp`](12-lastPathColumns-and-1-more.md#frag-890fe484), [`lastPathLevel`](24-lastPathLevel.md#frag-38fec8f9), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +132,7 @@ def lastPathBlockPoint (h : Gf D.E (D.LastPathIndex false D.m)) :
     Gf D.E (D.LastPathIndex true D.m) :=
   U.block (D.gridDiagEquiv D.m) (h, (gridModulus ϑ).flipScalar ^ D.m)
 ```
-<sub>`frag:bf0b73de` · L677–681 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`U.block`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-5aa2980e), [`gridDiagEquiv`](../../../UpperBound/Objects/Parameters.lean/15-gridDiagEquiv.md#frag-ca8d00d5), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be)</sub>
+<sub>`frag:bf0b73de` · L677–681 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`U.block`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-5aa2980e), [`gridDiagEquiv`](../../../UpperBound/Objects/Parameters.lean/15-gridDiagEquiv.md#frag-ca8d00d5), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -156,7 +159,7 @@ abbrev FixedByOuterLevels (y : ∀ z : Bool, D.GridForm z 0 D.m) : Prop :=
 
 end Twist
 ```
-<sub>`frag:48cc2137` · L684–690 · uses [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8), [`lastPathToAlgForm`](21-lastPathToAlgForm.md#frag-c13a55bf), [`levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`lastPathColumns`](12-lastPathColumns-and-1-more.md#frag-95648e61), [`lastPathDetExp`](12-lastPathColumns-and-1-more.md#frag-890fe484), [`lastPathLevel`](24-lastPathLevel.md#frag-38fec8f9)</sub>
+<sub>`frag:48cc2137` · L684–690 · uses [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`lastPathToAlgForm`](21-lastPathToAlgForm.md#frag-c13a55bf), [`levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`lastPathColumns`](12-lastPathColumns-and-1-more.md#frag-95648e61), [`lastPathDetExp`](12-lastPathColumns-and-1-more.md#frag-890fe484) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -184,7 +187,7 @@ def lastPathEdgeDatum (S : EdgeTuple ϑ) (z : Bool) (j : ℕ) : D.LastPathFinite
     vacuumDatum (stdSpace D.E (D.LastPathIndex z j)) (stdSpace D.E (D.LastPathIndex z (j + 1)))
       (gridModulus ϑ) (Pi.single (S (rowEdge z j D.m)) 1)
 ```
-<sub>`frag:a388cb94` · L693–700 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`LastPathFiniteDatum`](14-LastPathVector-and-3-more.md#frag-f430748d), [`vacuumScale`](../../../Derivatives/Vacuum/IntegralVacuum.lean/16-vacuumScale.md#frag-cad44361), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`vacuumDatum`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-f51f19f1), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +2 more</sub>
+<sub>`frag:a388cb94` · L693–700 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LastPathFiniteDatum`](14-LastPathVector-and-3-more.md#frag-f430748d), [`vacuumScale`](../../../Derivatives/Vacuum/IntegralVacuum.lean/16-vacuumScale.md#frag-cad44361), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`vacuumDatum`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-f51f19f1) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -209,7 +212,7 @@ abbrev lastPathChain (S : EdgeTuple ϑ) (z : Bool) (j : ℕ) (F : D.GridForm z 0
     D.LastPathForm z j :=
   chain (lastPathKernel ϑ z) (lastPathEdgeDatum S z) j (D.lastPathToAlgForm z F)
 ```
-<sub>`frag:d462e12e` · L703–707 · uses [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8), [`LastPathForm`](14-LastPathVector-and-3-more.md#frag-2c6715ec), [`chain`](../../../UpperBound/Objects/LiftChains.lean/02-chain.md#frag-0b80e894), [`lastPathKernel`](#frag-b43f6e87), [`lastPathEdgeDatum`](#frag-a388cb94), [`lastPathToAlgForm`](21-lastPathToAlgForm.md#frag-c13a55bf)</sub>
+<sub>`frag:d462e12e` · L703–707 · uses [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8), [`LastPathForm`](14-LastPathVector-and-3-more.md#frag-2c6715ec), [`chain`](../../../UpperBound/Objects/LiftChains.lean/02-chain.md#frag-0b80e894), [`lastPathKernel`](#frag-b43f6e87) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

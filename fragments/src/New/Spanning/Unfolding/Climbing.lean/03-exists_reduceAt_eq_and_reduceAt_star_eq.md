@@ -37,6 +37,8 @@ content_hash: 907c15aee46e
 **Source:** [`src/New/Spanning/Unfolding/Climbing.lean` L79–118](../../../../../../src/New/Spanning/Unfolding/Climbing.lean#L79-L118) · **File overview:** [Climbing.lean](README.md)
 
 **Depends on:**
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -69,7 +71,7 @@ lemma exists_reduceAt_eq_and_reduceAt_star_eq
       New.reduceAt (p.snd : FinPlace E) y = t p ∧
       New.reduceAt (p.snd : FinPlace E) (star y) = t' p := by
 ```
-<sub>`frag:63413604` · L79–87 · uses [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduceAt`](../../../../Lib/Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1)</sub>
+<sub>`frag:63413604` · L79–87 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduceAt`](../../../../Lib/Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +121,7 @@ TODO(agent): one line saying what this block is.
   · simp [lift, Algebra.smul_def, h_idem, surjInv_eq]
   · simp [Algebra.smul_def, h_star_idem]
 ```
-<sub>`frag:2179c137` · L89–118 · uses [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduceAt`](../../../../Lib/Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1), [`algebraMap_ResField_surjective`](../../../../Lib/Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-0f31ffd0), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`idem_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-3de53e6b), [`star_idem`](../../../../Lib/Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-a94dbaf5)</sub>
+<sub>`frag:2179c137` · L89–118 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduceAt`](../../../../Lib/Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1), [`algebraMap_ResField_surjective`](../../../../Lib/Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-0f31ffd0), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

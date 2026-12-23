@@ -40,7 +40,13 @@ content_hash: 7e9a78a1ca00
 - [`IsAdmissibleCoeffs`](05-IsAdmissibleCoeffs.md#frag-076b99bb)
 
 **Used by:**
+- [`isAdmissibleCombination_sum_ungluedVacuum`](../../Divisibility/ChainDatumExpansion.lean/18-isAdmissibleCombination_sum_ungluedVacuum.md#frag-0cef5b2e) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`IsChainDatum.exists_isWeakChainDatum_compositeLift_eq`](../../Divisibility/ChainDatumExpansion.lean/22-IsChainDatum.exists_isWeakChainDatum_compositeLift_eq.md#frag-2d55b6f4) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`isAdmissibleCombination_vacuumDatum_of_sum_le`](../../Kernels/ThetaLiftGauge.lean/19-isAdmissibleCombination_vacuumDatum_of_sum_le.md#frag-41a21cd0) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`bind_one`](27-bind_one-and-2-more.md#frag-25f02b7a)
+- [`map_bilinear`](30-map_bilinear.md#frag-38510205)
+- [`isAdmissibleCombination_schrodingerOp_of_reduction`](37-isAdmissibleCombination_schrodingerOp_of_reduction.md#frag-552cf96c)
+- [`exists_isAdmissibleCombination_evaluatedDatum`](../GoodDatum.lean/18-exists_isAdmissibleCombination_evaluatedDatum.md#frag-a03e1b1a) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 <!-- /frag:links -->
 
 <a id="frag-f6a8ac64"></a>

@@ -37,6 +37,7 @@ content_hash: 4a084e3d74c6
 
 **Depends on:**
 - [`Comparison`](04-CoeffAction-and-9-more.md#frag-098c4add)
+- [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)
 
 **Used by:**
 - [`pull_trans`](42-pull_trans.md#frag-5154803b)
@@ -59,7 +60,7 @@ abbrev Comparison.trans : Comparison F F'' where
   functor := c'.functor ⋙ c.functor
   coeffHom := c'.functor.whiskerLeft c.coeffHom ≫ c'.coeffHom
 ```
-<sub>`frag:0d4dedfd` · L916–920 · uses [`Comparison`](04-CoeffAction-and-9-more.md#frag-098c4add)</sub>
+<sub>`frag:0d4dedfd` · L916–920 · uses [`Comparison`](04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

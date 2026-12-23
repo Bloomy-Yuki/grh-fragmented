@@ -37,12 +37,12 @@ content_hash: a9be4ec9af22
 **Source:** [`src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean` L347–393](../../../../../../src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean#L347-L393) · **File overview:** [GrothendieckSymbol.lean](README.md)
 
 **Depends on:**
+- [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`unimodularLocus`, `volumeForm`](13-volumeForm-and-3-more.md#frag-f459ab78)
 - [`grothendieckSymbol`](15-grothendieckSymbol.md#frag-e5444f64)
 - [`fractionClass`, `formOfExteriorPower`](17-formOfExteriorPower-and-1-more.md#frag-b9ae5d21)
-- [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`affineSpace`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-123aff76) · `src/Lib/General/Geometry/EtaleCharts.lean`
-- [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`naturality`](../CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-cb4a4814) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`jouanolouRel`](06-jouanolouRel.md#frag-a2ada371)
 - [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -104,7 +104,7 @@ lemma smul_grothendieckSymbol_eq_fractionClass (hf : U ≤ unimodularLocus f)
     a • grothendieckSymbol g hg =
       fractionClass hf ((algebraMap k c.baseAlg a * M.det) • ιMulti c.baseAlg d (snd ∘ g)) := by
 ```
-<sub>`frag:4e962b62` · L350–359 · uses [`unimodularLocus`](13-volumeForm-and-3-more.md#frag-f459ab78), [`grothendieckSymbol`](15-grothendieckSymbol.md#frag-e5444f64), [`fractionClass`](17-formOfExteriorPower-and-1-more.md#frag-b9ae5d21)</sub>
+<sub>`frag:4e962b62` · L350–359 · uses [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`unimodularLocus`](13-volumeForm-and-3-more.md#frag-f459ab78), [`grothendieckSymbol`](15-grothendieckSymbol.md#frag-e5444f64), [`fractionClass`](17-formOfExteriorPower-and-1-more.md#frag-b9ae5d21)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

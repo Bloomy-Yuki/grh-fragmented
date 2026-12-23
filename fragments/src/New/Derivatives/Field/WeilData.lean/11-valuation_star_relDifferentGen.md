@@ -39,6 +39,7 @@ content_hash: ec55b1e9a964
 **Depends on:**
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`relDifferentGen`](../PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`valuation_map_relDifferentGen`](10-valuation_map_relDifferentGen.md#frag-bc72c78c)
 - [`valuation_star`](../../../../Lib/Adelic/Adeles/Basic.lean/40-valuation_star.md#frag-121ab0bc) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -64,7 +65,7 @@ lemma valuation_star_relDifferentGen (w : FinPlace (P.E s)) :
   rw [← valuation_map_relDifferentGen (starRingEnd _) star_injective (star w)]
   exact valuation_star w _
 ```
-<sub>`frag:968c1f72` · L247–253 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`relDifferentGen`](../PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282), [`valuation_map_relDifferentGen`](10-valuation_map_relDifferentGen.md#frag-bc72c78c), [`valuation_star`](../../../../Lib/Adelic/Adeles/Basic.lean/40-valuation_star.md#frag-121ab0bc)</sub>
+<sub>`frag:968c1f72` · L247–253 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`relDifferentGen`](../PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282), [`valuation_map_relDifferentGen`](10-valuation_map_relDifferentGen.md#frag-bc72c78c), [`valuation_star`](../../../../Lib/Adelic/Adeles/Basic.lean/40-valuation_star.md#frag-121ab0bc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

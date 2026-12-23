@@ -40,6 +40,7 @@ content_hash: a1f4925146ee
 - [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdKernel`](../Defs.lean/15-stdKernel.md#frag-60274b55) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.det`](../Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`negCount`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -82,7 +83,7 @@ lemma exists_stdKernel_neg_left :
             stdKernel S.neg T 𝔪 (fun x : Matrix n' n 𝔪.ResidueRing ↦ conj (Ψ (𝔪.normNegOne⁻¹ • x)))
               (MvPolynomial.map conj P) (G.neg g) h := by
 ```
-<sub>`frag:b45fc78c` · L437–454 · uses [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`stdKernel`](../Defs.lean/15-stdKernel.md#frag-60274b55), [`G.det`](../Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`negCount`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2), [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e), [`Modulus.normNegOne`](19-Modulus.normNegOne.md#frag-dc206deb) +1 more</sub>
+<sub>`frag:b45fc78c` · L437–454 · uses [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`stdKernel`](../Defs.lean/15-stdKernel.md#frag-60274b55), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G.det`](../Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`negCount`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2), [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +115,7 @@ TODO(agent): one line saying what this block is.
     simp [μ, stdChar, zpow_sub₀, div_eq_mul_inv]
   rw [h_conj, h_char_S, h_char_T, modKernel_twist, h_factor, mul_assoc]
 ```
-<sub>`frag:1a49b2f0` · L456–467 · uses [`exists_conj_modKernel_eq_mul_modKernel_neg`](21-exists_conj_modKernel_eq_mul_modKernel_neg.md#frag-58a2f11f), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`stdChar`](../Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-1b7975b0), [`stdChar_neg`](../Defs.lean/09-stdChar_sum-and-1-more.md#frag-8bdb7e49), [`G.det`](../Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`G.neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/27-G.neg.md#frag-fe0269a3), [`negCount`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2), [`modKernel_twist`](08-pairTheta_twist-and-1-more.md#frag-8e26ae20)</sub>
+<sub>`frag:1a49b2f0` · L456–467 · uses [`exists_conj_modKernel_eq_mul_modKernel_neg`](21-exists_conj_modKernel_eq_mul_modKernel_neg.md#frag-58a2f11f), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`stdChar`](../Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-1b7975b0), [`stdChar_neg`](../Defs.lean/09-stdChar_sum-and-1-more.md#frag-8bdb7e49), [`G.det`](../Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`G.neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/27-G.neg.md#frag-fe0269a3), [`negCount`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

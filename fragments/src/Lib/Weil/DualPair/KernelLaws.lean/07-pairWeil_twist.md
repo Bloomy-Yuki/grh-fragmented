@@ -39,6 +39,7 @@ content_hash: 701f8a3f570c
 - [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`pairWeil`, `pairChar`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.det`](../Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`pairWeil_apply`](../WeilAction.lean/11-pairChar_apply-and-2-more.md#frag-fe02d217) · `src/Lib/Weil/DualPair/WeilAction.lean`
@@ -67,7 +68,7 @@ lemma pairWeil_twist (μ μ' : AutChar E) (g : G E s) (h : G E s') :
   ext f
   simp [pairWeil_apply, h_char, mul_smul]
 ```
-<sub>`frag:d2458614` · L114–123 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`G.det`](../Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`pairChar`](../Defs.lean/10-pairChar-and-2-more.md#frag-47e4c745), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`pairWeil_apply`](../WeilAction.lean/11-pairChar_apply-and-2-more.md#frag-fe02d217)</sub>
+<sub>`frag:d2458614` · L114–123 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G.det`](../Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`pairChar`](../Defs.lean/10-pairChar-and-2-more.md#frag-47e4c745), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`pairWeil_apply`](../WeilAction.lean/11-pairChar_apply-and-2-more.md#frag-fe02d217)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

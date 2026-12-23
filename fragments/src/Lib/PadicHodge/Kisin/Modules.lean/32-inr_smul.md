@@ -38,6 +38,7 @@ content_hash: 3274a8bdebb0
 
 **Depends on:**
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`FrobGroup.inr`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fda255ae) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 
 **Used by:**
@@ -57,7 +58,7 @@ content_hash: 3274a8bdebb0
 @[simp]
 lemma inr_smul {r : Ainf} (g : Γ) : inr g • r = toGp g • r := rfl
 ```
-<sub>`frag:44839cef` · L626–628 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`FrobGroup.inr`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fda255ae)</sub>
+<sub>`frag:44839cef` · L626–628 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`FrobGroup.inr`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fda255ae)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

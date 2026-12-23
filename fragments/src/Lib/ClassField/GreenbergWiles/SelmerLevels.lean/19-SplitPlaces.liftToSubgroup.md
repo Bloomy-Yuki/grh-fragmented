@@ -43,6 +43,8 @@ content_hash: 26b1f6813fba
 - [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`SplitPlaces.decompGroup_le`](18-SplitPlaces.decompGroup_le.md#frag-097277a6)
+- [`IsPlaceOver.exists_above`](../../Places/ValuationSubrings.lean/21-IsPlaceOver.exists_above.md#frag-6847a7b2) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
+- [`ramification_in_tower`](../../Places/DecompositionCompletion.lean/34-ramification_in_tower.md#frag-6e679e04) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 
 **Used by:**
 - [`New.IsLargeLevel.SplitPlaces.card_trivialised_restrict_of_isHigmanProjective`](../CocycleCounts.lean/16-New.IsLargeLevel.SplitPlaces.card_trivialised_restrict_of_is.md#frag-a685c8bf) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
@@ -118,7 +120,7 @@ def SplitPlaces.liftToSubgroup (B : OpenSubgroup G) (Q : OpenNormalSubgroup B.1)
     exact hv ⟨(i, a), (hw _).unique
       (by simpa [smul_smul, ← ha] using! hC.smul (⟨_, QuotientGroup.eq.1 (hσ a)⟩ : B.1))⟩
 ```
-<sub>`frag:cba3fc81` · L364–421 · uses [`cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`SplitPlaces`](14-SplitPlaces.md#frag-bdcf4c55), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`SplitPlaces.decompGroup_le`](18-SplitPlaces.decompGroup_le.md#frag-097277a6)</sub>
+<sub>`frag:cba3fc81` · L364–421 · uses [`cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`SplitPlaces`](14-SplitPlaces.md#frag-bdcf4c55), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`SplitPlaces.decompGroup_le`](18-SplitPlaces.decompGroup_le.md#frag-097277a6) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

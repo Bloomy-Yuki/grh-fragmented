@@ -41,12 +41,14 @@ content_hash: 7fa3e4eb71b1
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9)
 - [`kummerReductions`, `reductionModL`](40-reductionModL-and-1-more.md#frag-16375abf)
+- [`reductions`](../../../../Lib/ClassField/GreenbergWiles/RelationsModL.lean/03-reductions-and-1-more.md#frag-1f6e0647) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
 - [`finite_kummerReductions`](43-finite_kummerReductions.md#frag-bfaeeafb)
 - [`IsKummerMap`](28-IsKummerMap.md#frag-00df526d)
 - [`toGalPlus_mem_cyclotomicKerPlus_iff`](17-toGalPlus_mem_cyclotomicKerPlus_iff.md#frag-7c83037c)
 - [`natCast_dvd_sub_of_cast_eq`](41-natCast_dvd_sub_of_cast_eq.md#frag-67c32828)
 - [`ofZMod`](../../../../Lib/General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
 - [`toGalPlus`](04-toGalPlus.md#frag-eb5ff756)
+- [`relations`](../../../../Lib/ClassField/GreenbergWiles/Relations.lean/06-relations.md#frag-68488549) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
 
 **Used by:**
 - [`exists_card_lt_finrank_kummerReductions`](45-exists_card_lt_finrank_kummerReductions.md#frag-5b5752e4)
@@ -73,7 +75,7 @@ lemma card_reductions_le {ν : ℕ} (e : ℕ) {I : Type} [Finite I]
     (T : Finset (FinPlace (maximalRealSubfield E))) :
     Nat.card ((kummerSetting e hx).reductions ℓ T) ≤ Nat.card (kummerReductions e hx T) := by
 ```
-<sub>`frag:f3f2407a` · L858–868 · uses [`FrobeniusDatum`](../../../../Lib/GaloisRep/Main/Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6), [`IsNuSplitPlace`](02-IsNuSplitPlace-and-1-more.md#frag-a6e2d849), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9), [`kummerReductions`](40-reductionModL-and-1-more.md#frag-16375abf)</sub>
+<sub>`frag:f3f2407a` · L858–868 · uses [`FrobeniusDatum`](../../../../Lib/GaloisRep/Main/Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6), [`IsNuSplitPlace`](02-IsNuSplitPlace-and-1-more.md#frag-a6e2d849), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9), [`kummerReductions`](40-reductionModL-and-1-more.md#frag-16375abf), [`reductions`](../../../../Lib/ClassField/GreenbergWiles/RelationsModL.lean/03-reductions-and-1-more.md#frag-1f6e0647)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +121,7 @@ TODO(agent): one line saying what this block is.
     rfl
   · simp [(y f).2.eq_zero_of_notMem σ hσ, (y f').2.eq_zero_of_notMem σ hσ]
 ```
-<sub>`frag:857f39af` · L870–895 · uses [`kummerReductions`](40-reductionModL-and-1-more.md#frag-16375abf), [`finite_kummerReductions`](43-finite_kummerReductions.md#frag-bfaeeafb), [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9), [`IsKummerMap`](28-IsKummerMap.md#frag-00df526d), [`reductionModL`](40-reductionModL-and-1-more.md#frag-60694cf2), [`toGalPlus_mem_cyclotomicKerPlus_iff`](17-toGalPlus_mem_cyclotomicKerPlus_iff.md#frag-7c83037c), [`natCast_dvd_sub_of_cast_eq`](41-natCast_dvd_sub_of_cast_eq.md#frag-67c32828), [`ofZMod`](../../../../Lib/General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b) +1 more</sub>
+<sub>`frag:857f39af` · L870–895 · uses [`kummerReductions`](40-reductionModL-and-1-more.md#frag-16375abf), [`finite_kummerReductions`](43-finite_kummerReductions.md#frag-bfaeeafb), [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9), [`IsKummerMap`](28-IsKummerMap.md#frag-00df526d), [`reductionModL`](40-reductionModL-and-1-more.md#frag-60694cf2), [`toGalPlus_mem_cyclotomicKerPlus_iff`](17-toGalPlus_mem_cyclotomicKerPlus_iff.md#frag-7c83037c), [`natCast_dvd_sub_of_cast_eq`](41-natCast_dvd_sub_of_cast_eq.md#frag-67c32828), [`ofZMod`](../../../../Lib/General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

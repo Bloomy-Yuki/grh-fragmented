@@ -37,6 +37,8 @@ content_hash: 7d7a0e0e9474
 
 **Depends on:**
 - [`radicalHaar`, `radicalHomeomorph`](17-radicalHomeomorph-and-1-more.md#frag-9a941610)
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`RadicalCoord`, `hermitianPart`](10-RadicalCoord-and-2-more.md#frag-6053fc2d)
 - [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -71,7 +73,7 @@ instance isHaarMeasure_radicalHaar : IsHaarMeasure (radicalHaar X) := by
   exact { IsFiniteMeasureOnCompacts.map _ e, h_inv,
     e.continuous.isOpenPosMeasure_map e.surjective with }
 ```
-<sub>`frag:889c393f` · L335–350 · uses [`radicalHaar`](17-radicalHomeomorph-and-1-more.md#frag-9a941610), [`radicalHomeomorph`](17-radicalHomeomorph-and-1-more.md#frag-230ce00f), [`RadicalCoord`](10-RadicalCoord-and-2-more.md#frag-6053fc2d), [`hermitianPart`](10-RadicalCoord-and-2-more.md#frag-a4351673), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`radicalPoint_mul`](14-radicalPoint_mul.md#frag-d6d98d67)</sub>
+<sub>`frag:889c393f` · L335–350 · uses [`radicalHaar`](17-radicalHomeomorph-and-1-more.md#frag-9a941610), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`radicalHomeomorph`](17-radicalHomeomorph-and-1-more.md#frag-230ce00f), [`RadicalCoord`](10-RadicalCoord-and-2-more.md#frag-6053fc2d), [`hermitianPart`](10-RadicalCoord-and-2-more.md#frag-a4351673), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

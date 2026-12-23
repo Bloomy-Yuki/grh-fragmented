@@ -37,6 +37,7 @@ content_hash: b7ac31d27474
 
 **Depends on:**
 - [`maxDerivNorm`](07-maxDerivNorm.md#frag-a6857049)
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`norm_deriv_le_maxDerivNorm`](10-norm_deriv_le_maxDerivNorm.md#frag-91a0dfc7)
 - [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 
@@ -57,7 +58,7 @@ content_hash: b7ac31d27474
 lemma maxDerivNorm_nonneg (n : ℕ) : 0 ≤ C.maxDerivNorm (p := p) n :=
   (norm_nonneg _).trans (norm_deriv_le_maxDerivNorm (zero_mem C.integralSeriesRing) n)
 ```
-<sub>`frag:b4456829` · L210–211 · uses [`maxDerivNorm`](07-maxDerivNorm.md#frag-a6857049), [`norm_deriv_le_maxDerivNorm`](10-norm_deriv_le_maxDerivNorm.md#frag-91a0dfc7), [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673)</sub>
+<sub>`frag:b4456829` · L210–211 · uses [`maxDerivNorm`](07-maxDerivNorm.md#frag-a6857049), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`norm_deriv_le_maxDerivNorm`](10-norm_deriv_le_maxDerivNorm.md#frag-91a0dfc7), [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

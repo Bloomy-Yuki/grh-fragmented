@@ -48,15 +48,21 @@ content_hash: f6a57b98b018
 - [`pull_comp`, `pull_id`](49-pull_picClass-and-2-more.md#frag-3487761b)
 - [`eq_zero_of_isLocalRing`](50-eq_zero_of_isLocalRing.md#frag-820627f8)
 - [`instance [IsIso f] : IsIso f.left`, `atPoint`, `pairing`](../../../Shimura/AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-b0c58eab) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
+- [`ParallelogramLaw`](../../../Shimura/AbelianScheme/Basic.lean/12-ParallelogramLaw.md#frag-bba27ab5) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`Variety.locallyQuasiFinite_of_pull_picClass`](../../../Shimura/AbelianScheme/Pairings.lean/02-Variety.locallyQuasiFinite_of_pull_picClass.md#frag-0fd86376) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
 - [`Pic.ParallelogramLaw.pairing_add_add_pairing_sub`](../../../Shimura/AbelianScheme/Pairings.lean/03-Pic.ParallelogramLaw.pairing_add_add_pairing_sub.md#frag-bc10a5b4) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
-- [`atPoint_toUnit_comp_eq_zero`](../../../Shimura/AbelianScheme/Pairings.lean/10-atPoint_toUnit_comp_eq_zero-and-1-more.md#frag-cad423c0) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [`Pic.ParallelogramLaw.pairing_nsmul_left`](../../../Shimura/AbelianScheme/Pairings.lean/04-Pic.ParallelogramLaw.pairing_nsmul_left.md#frag-497e59fb) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [`Pic.ParallelogramLaw.nsmul_pairing_eq_pairing_nsmul`](../../../Shimura/AbelianScheme/Pairings.lean/05-Pic.ParallelogramLaw.nsmul_pairing_eq_pairing_nsmul.md#frag-42317572) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [`pairing_comm`, `pairing_comp`](../../../Shimura/AbelianScheme/Pairings.lean/07-pairing_comm-and-1-more.md#frag-331a4faa) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [`atPoint_toUnit_comp_eq_zero`, `atPoint_zero`](../../../Shimura/AbelianScheme/Pairings.lean/10-atPoint_toUnit_comp_eq_zero-and-1-more.md#frag-cad423c0) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [`pull_nsmul_eq_sq_smul`](../../../Shimura/AbelianScheme/Pairings.lean/11-pull_nsmul_eq_sq_smul.md#frag-f3f7f19e) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
 - [`New.Variety.eq_pull_zero_section`](../../../Shimura/AbelianScheme/Pairings.lean/15-New.Variety.eq_pull_zero_section.md#frag-babf44c4) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
 - [`New.Variety.pairing_eq_of_fpqc_cover`](../../../Shimura/AbelianScheme/Pairings.lean/16-New.Variety.pairing_eq_of_fpqc_cover.md#frag-19854194) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
 - [`PEL.hasClassLaws_of_riemann_relation`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/15-PEL.hasClassLaws_of_riemann_relation.md#frag-3785dd3b) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`Variety.hasClassLaws_picClass`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/21-Variety.hasClassLaws_picClass.md#frag-fdd7598a) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`HasClassLaws`](../../../Shimura/ThetaModuli/PELThetaTori.lean/09-HasClassLaws.md#frag-38eeaaea) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`parallelogramLaw`](../../../Shimura/ThetaModuli/PELThetaTori.lean/10-parallelogramLaw-and-1-more.md#frag-ad8a7b71) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`parallelogramLaw`, `pairing_smul_beta`](../../../Shimura/ThetaModuli/PELThetaTori.lean/10-parallelogramLaw-and-1-more.md#frag-ad8a7b71) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`atPoint_eq`](../../../Shimura/ThetaModuli/PELThetaTori.lean/11-atPoint_eq.md#frag-4cc1108a) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`pairing_pow_smul_adjoint`](../../../Shimura/ThetaModuli/ThetaFamilyRigidity.lean/11-pairing_pow_smul_adjoint.md#frag-0d96cead) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 <!-- /frag:links -->
 

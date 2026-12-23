@@ -38,7 +38,9 @@ content_hash: 9db1d7e0b0ae
 
 **Depends on:**
 - [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`TrivialOn`](../../../General/Algebra/CartanMap.lean/02-IsHigmanProjective-and-1-more.md#frag-ba542116) · `src/Lib/General/Algebra/CartanMap.lean`
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`IsKummerMap`, `liftToFixedField`](18-IsKummerMap-and-1-more.md#frag-92e70c2d)
@@ -49,10 +51,12 @@ content_hash: 9db1d7e0b0ae
 - [`PlaceAboveLevel`](../SelmerLevels.lean/04-PlaceAboveLevel-and-1-more.md#frag-8a9a96dd) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4)
 - [`fixedSUnitsRep`](../SelmerLevels.lean/13-fixedSUnitsRep.md#frag-46e5f00e) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`H0`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2734ad78) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`fixedFieldOf`, `cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`SplitPlaces.decompGroup_le`](../SelmerLevels.lean/18-SplitPlaces.decompGroup_le.md#frag-097277a6) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`sUnits`](../SelmerLevels.lean/10-sUnits.md#frag-280166e4) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`IsLargeLevel.SplitPlaces.kummer_frob_liftToFixedField`](20-IsLargeLevel.SplitPlaces.kummer_frob_liftToFixedField.md#frag-881332fb)
+- [`snd_mem_Z1`](07-snd_mem_Z1.md#frag-97c1d53a)
 - [`mem_trivialisedCocycles`](03-mem_trivialisedCocycles.md#frag-19caef3d)
 - [`eq_zero_of_forall_hom_eq_zero`](../../../General/Groups/ProfiniteCharacters.lean/06-exists_extend-and-1-more.md#frag-19128a6d) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
 - [`bijective_ofZMod_comp`](../../../General/Groups/ProfiniteCharacters.lean/11-bijective_ofZMod_comp.md#frag-5c286503) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
@@ -98,7 +102,7 @@ private lemma IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_zero {�
     ∑ θ : ι × G ⧸ U.toOpenSubgroup.toSubgroup,
       b (fixedSUnitsRep N U θ.snd y) θ.fst • V.ρ θ.snd.out⁻¹ (P.snd (γ θ.fst)) = 0 := by
 ```
-<sub>`frag:200383e8` · L657–672 · uses [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e), [`TrivialOn`](../../../General/Algebra/CartanMap.lean/02-IsHigmanProjective-and-1-more.md#frag-ba542116), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`IsKummerMap`](18-IsKummerMap-and-1-more.md#frag-92e70c2d), [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) +5 more</sub>
+<sub>`frag:200383e8` · L657–672 · uses [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e), [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`TrivialOn`](../../../General/Algebra/CartanMap.lean/02-IsHigmanProjective-and-1-more.md#frag-ba542116), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`IsKummerMap`](18-IsKummerMap-and-1-more.md#frag-92e70c2d), [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -168,7 +172,7 @@ TODO(agent): one line saying what this block is.
   simpa [← map_zsmul, χ, ZMod.map_smul, l_γ, κ_φ ⟨y, y_fix⟩ y_unit, mul_comm (b _ _),
     mul_left_comm (Int.cast _), mul_assoc] using h_sum
 ```
-<sub>`frag:4fe32d2a` · L674–723 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`liftToFixedField`](18-IsKummerMap-and-1-more.md#frag-b25b002d), [`rootPowHom`](../../Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf), [`SplitPlaces.decompGroup_le`](../SelmerLevels.lean/18-SplitPlaces.decompGroup_le.md#frag-097277a6), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`sUnits`](../SelmerLevels.lean/10-sUnits.md#frag-280166e4), [`cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846) +19 more</sub>
+<sub>`frag:4fe32d2a` · L674–723 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`liftToFixedField`](18-IsKummerMap-and-1-more.md#frag-b25b002d), [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`rootPowHom`](../../Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf), [`SplitPlaces.decompGroup_le`](../SelmerLevels.lean/18-SplitPlaces.decompGroup_le.md#frag-097277a6), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`sUnits`](../SelmerLevels.lean/10-sUnits.md#frag-280166e4) +23 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

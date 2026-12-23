@@ -37,7 +37,7 @@ content_hash: c73326619947
 **Source:** [`src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean` L308–317](../../../../../../src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean#L308-L317) · **File overview:** [StepMatchingPairs.lean](README.md)
 
 **Depends on:**
-- [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`CMType`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf`, `localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`FinPlace.comap`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -68,7 +68,7 @@ lemma atPlace_iterate_galoisGf_mem_localIntGL (i : ℕ) {k : Gf E' n}
   | zero => exact hk
   | succ i ih => exact ih ((map_locMap_mem_intGL_iff _).2 hk)
 ```
-<sub>`frag:430912f9` · L308–317 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`FinPlace.comap`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`galoisGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-986e42fa), [`map_locMap_mem_intGL_iff`](../CommutingHeckeFamilies.lean/10-map_locMap_mem_intGL_iff.md#frag-cef8d5b7)</sub>
+<sub>`frag:430912f9` · L308–317 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`FinPlace.comap`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`galoisGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-986e42fa), [`map_locMap_mem_intGL_iff`](../CommutingHeckeFamilies.lean/10-map_locMap_mem_intGL_iff.md#frag-cef8d5b7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

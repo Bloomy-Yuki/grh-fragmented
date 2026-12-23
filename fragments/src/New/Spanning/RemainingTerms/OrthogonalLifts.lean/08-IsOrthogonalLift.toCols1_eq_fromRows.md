@@ -38,11 +38,17 @@ content_hash: "117173754936"
 
 **Depends on:**
 - [`IsOrthogonalLift`](03-IsOrthogonalLift.md#frag-096cec27)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape.MiddleIndex`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`IndexNotBelow`](02-IndexNotBelow-and-2-more.md#frag-7503c273)
 - [`linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-44245809) · `src/New/Spanning/Bessel/Basic.lean`
 - [`IsOrthogonalLift.linkMatrix_mul_toCols₁`, `IsOrthogonalLift.orthogonal_toCols₁`](07-IsOrthogonalLift.orthogonal_toCols1-and-1-more.md#frag-a3928f56)
 
 **Used by:**
 - [`IsOrthogonalLift.col_mem_colLattice_isotropicFramePair`](../LinkLattice.lean/08-IsOrthogonalLift.col_mem_colLattice_isotropicFramePair.md#frag-9e913eb8) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`hasLevelLifts_of_col_mem`](../LinkLattice.lean/24-hasLevelLifts_of_col_mem.md#frag-0d0e6704) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`IsOrthogonalLift.conjTranspose_isotropicRows_mul_eq_zero`](09-IsOrthogonalLift.conjTranspose_isotropicRows_mul_eq_zero.md#frag-b470dda5)
 - [`IsOrthogonalLift.toCols₁_mul_framePair`](10-IsOrthogonalLift.toCols1_mul_framePair.md#frag-da96cc42)
 - [`IsOrthogonalLift.toCols₁_mul_self`](11-IsOrthogonalLift.toCols1_mul_self.md#frag-57ca9a0e)
@@ -67,7 +73,7 @@ lemma IsOrthogonalLift.toCols₁_eq_fromRows (hu : IsOrthogonalLift j γ v u) :
   · simpa [Matrix.mul_apply, Matrix.one_apply, splitGram, apply_ite star] using
       congrFun₂ hu.orthogonal_toCols₁ (inl a) y
 ```
-<sub>`frag:743aa79c` · L203–211 · uses [`IsOrthogonalLift`](03-IsOrthogonalLift.md#frag-096cec27), [`linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-44245809), [`IsOrthogonalLift.linkMatrix_mul_toCols₁`](07-IsOrthogonalLift.orthogonal_toCols1-and-1-more.md#frag-a3928f56), [`IsOrthogonalLift.orthogonal_toCols₁`](07-IsOrthogonalLift.orthogonal_toCols1-and-1-more.md#frag-893555d1)</sub>
+<sub>`frag:743aa79c` · L203–211 · uses [`IsOrthogonalLift`](03-IsOrthogonalLift.md#frag-096cec27), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IndexNotBelow`](02-IndexNotBelow-and-2-more.md#frag-7503c273), [`linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-44245809) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: 0034400a1a73
 
 **Depends on:**
 - [`IsChartOf`](../Charts.lean/13-IsChartOf.md#frag-03e8c09a) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`OverGp`](../../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsCrystalline`](../../Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-286170b5) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`jump`](../../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Bmax`, `BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
@@ -91,7 +93,7 @@ lemma IsChartOf.exists_isPeriodMatrixOf (hc : IsChartOf c 𝒥.toGp) (h : IsCrys
     ∃ (M : GL ι Bmax) (U : Matrix ι ι BPlus) (v : Ainfˣ),
       c.IsPeriodMatrixOf ρ a b e M.val U v := by
 ```
-<sub>`frag:16e78454` · L1011–1025 · uses [`IsChartOf`](../Charts.lean/13-IsChartOf.md#frag-03e8c09a), [`IsCrystalline`](../../Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-286170b5), [`jump`](../../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`IsPeriodMatrixOf`](28-IsPeriodMatrixOf.md#frag-ad19fd77)</sub>
+<sub>`frag:16e78454` · L1011–1025 · uses [`IsChartOf`](../Charts.lean/13-IsChartOf.md#frag-03e8c09a), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`OverGp`](../../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`IsCrystalline`](../../Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-286170b5), [`jump`](../../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`IsPeriodMatrixOf`](28-IsPeriodMatrixOf.md#frag-ad19fd77)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -186,7 +188,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Lift.Chart
 ```
-<sub>`frag:222f40f5` · L1027–1101 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`injective_BPlus_Bmax`](../../PeriodRings/CrystallineRings.lean/50-injective_BPlus_Bmax.md#frag-1eee1f09), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`mu`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9), [`associated_E_mul_tau_mu`](06-associated_E_mul_tau_mu-and-1-more.md#frag-53718aa4), [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607) +18 more</sub>
+<sub>`frag:222f40f5` · L1027–1101 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`injective_BPlus_Bmax`](../../PeriodRings/CrystallineRings.lean/50-injective_BPlus_Bmax.md#frag-1eee1f09), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`mu`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9), [`associated_E_mul_tau_mu`](06-associated_E_mul_tau_mu-and-1-more.md#frag-53718aa4) +19 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

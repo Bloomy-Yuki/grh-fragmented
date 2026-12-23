@@ -39,8 +39,9 @@ content_hash: 5725ca46d00c
 **Depends on:**
 - [`IsClosedClass`](../../../Cohomology/Etale/BijectiveComparisons.lean/17-IsClosedClass.md#frag-6e6c6265) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`IsFiniteLerayHirsch`](24-IsFiniteLerayHirsch.md#frag-4dd12d51)
-- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`ComparedTheory`](18-ComparedTheory.md#frag-f80e9b25)
 - [`TestOver`, `locConstAlong`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsLerayHirschBasis`](../../../Cohomology/LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-6416372b) · `src/Lib/Cohomology/LerayHirsch.lean`
 - [`isClosedClass_isLerayHirschBasis`](../../../Cohomology/LerayHirsch.lean/14-isClosedClass_isLerayHirschBasis.md#frag-0d2bc276) · `src/Lib/Cohomology/LerayHirsch.lean`
 - [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -52,6 +53,7 @@ content_hash: 5725ca46d00c
 **Used by:**
 - [`isFiniteLerayHirsch_principal_open`](../GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-5823de57) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`ComparedTheory.isFiniteLerayHirsch_freeAb_iff_relFreeAb`](../../Primitive/ComparisonTheorem.lean/04-ComparedTheory.isFiniteLerayHirsch_freeAb_iff_relFreeAb.md#frag-9b9cd253) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`finite_and_primitive_comparison`](../../Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-8df1491d) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-41ba38de"></a>
@@ -68,7 +70,7 @@ a short exact sequence `0 → X₁ → X₂ → X₃ → 0` with `D.IsFiniteLera
 and only if for `X₃`. -/
 lemma isClosedClass_isFiniteLerayHirsch : IsClosedClass D.IsFiniteLerayHirsch := by
 ```
-<sub>`frag:41ba38de` · L650–653 · uses [`IsClosedClass`](../../../Cohomology/Etale/BijectiveComparisons.lean/17-IsClosedClass.md#frag-6e6c6265), [`IsFiniteLerayHirsch`](24-IsFiniteLerayHirsch.md#frag-4dd12d51)</sub>
+<sub>`frag:41ba38de` · L650–653 · uses [`IsClosedClass`](../../../Cohomology/Etale/BijectiveComparisons.lean/17-IsClosedClass.md#frag-6e6c6265), [`IsFiniteLerayHirsch`](24-IsFiniteLerayHirsch.md#frag-4dd12d51), [`ComparedTheory`](18-ComparedTheory.md#frag-f80e9b25), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +114,7 @@ TODO(agent): one line saying what this block is.
       exact finite_of_exact h_exact_mid
   exact h_bij_iff.and h_fin_iff
 ```
-<sub>`frag:760d6056` · L655–678 · uses [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`locConstAlong`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-e376fe5f), [`IsClosedClass`](../../../Cohomology/Etale/BijectiveComparisons.lean/17-IsClosedClass.md#frag-6e6c6265), [`IsLerayHirschBasis`](../../../Cohomology/LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-6416372b), [`isClosedClass_isLerayHirschBasis`](../../../Cohomology/LerayHirsch.lean/14-isClosedClass_isLerayHirschBasis.md#frag-0d2bc276), [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`H.subsingleton_of_id_eq_zero`](../../../Cohomology/Etale/BijectiveComparisons.lean/18-IsClosedClass.iff_of_isIso-and-1-more.md#frag-32150de6) +3 more</sub>
+<sub>`frag:760d6056` · L655–678 · uses [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`locConstAlong`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-e376fe5f), [`IsClosedClass`](../../../Cohomology/Etale/BijectiveComparisons.lean/17-IsClosedClass.md#frag-6e6c6265), [`IsLerayHirschBasis`](../../../Cohomology/LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-6416372b), [`ComparedTheory`](18-ComparedTheory.md#frag-f80e9b25), [`isClosedClass_isLerayHirschBasis`](../../../Cohomology/LerayHirsch.lean/14-isClosedClass_isLerayHirschBasis.md#frag-0d2bc276), [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

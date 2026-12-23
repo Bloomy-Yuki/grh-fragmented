@@ -37,6 +37,7 @@ content_hash: e12c030ae6f2
 
 **Depends on:**
 - [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -84,7 +85,7 @@ instance {S : Filling E 𝔰} {c : S.Classes} [HasPrimitiveRoot5040 E] [S.IsAdmi
 
 end Columns
 ```
-<sub>`frag:60a271dc` · L134–159 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`columnLattice`](06-columnLattice.md#frag-695ad440), [`mem_columnLattice`](07-mem_columnLattice.md#frag-dbd91f4d), [`conjColumnsAtInfinity`](02-conjColumnsAtInfinity.md#frag-e4a2e7f0), [`col_eq_zero_of_norm_lt_one`](../FrameCount.lean/03-col_eq_zero_of_norm_lt_one.md#frag-28ada89f)</sub>
+<sub>`frag:60a271dc` · L134–159 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`columnLattice`](06-columnLattice.md#frag-695ad440), [`mem_columnLattice`](07-mem_columnLattice.md#frag-dbd91f4d), [`conjColumnsAtInfinity`](02-conjColumnsAtInfinity.md#frag-e4a2e7f0) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

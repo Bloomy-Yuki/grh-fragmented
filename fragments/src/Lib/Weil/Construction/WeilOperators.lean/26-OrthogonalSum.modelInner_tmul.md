@@ -38,13 +38,17 @@ content_hash: c5e667ee63ba
 
 **Depends on:**
 - [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`OrthogonalSum.tmul`](22-Rep.left-and-2-more.md#frag-e3e39053)
+- [`OrthogonalSum`](20-OrthogonalSum.md#frag-5e1c7efb)
 - [`modelInner_apply`](../HeisenbergModel.lean/24-modelInner_apply-and-1-more.md#frag-4737a955) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`OrthogonalSum.integral_eq_integral_prod`](24-OrthogonalSum.measurePreserving_equiv-and-1-more.md#frag-0a80055f)
 - [`OrthogonalSum.tmul_apply`](25-OrthogonalSum.tmul_apply.md#frag-3ce41453)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`dataInner_boxProd`](../ProductsAndTransport.lean/07-boxProd_val-and-4-more.md#frag-364f0c20) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
+- [`dataInner_integrated`](../../MixedModel/RealTheta.lean/03-dataInner_integrated.md#frag-795261ad) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 <!-- /frag:links -->
 
 <a id="frag-c017a811"></a>
@@ -65,7 +69,7 @@ lemma OrthogonalSum.modelInner_tmul [LocallyCompactSpace W] [LocallyCompactSpace
     [LocallyCompactSpace W₂] (v v' : Model H₁) (w w' : Model H₂) :
     modelInner (S.tmul v w) (S.tmul v' w') = modelInner v v' * modelInner w w' := by
 ```
-<sub>`frag:c017a811` · L645–652 · uses [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad), [`OrthogonalSum.tmul`](22-Rep.left-and-2-more.md#frag-e3e39053)</sub>
+<sub>`frag:c017a811` · L645–652 · uses [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad), [`OrthogonalSum.tmul`](22-Rep.left-and-2-more.md#frag-e3e39053), [`OrthogonalSum`](20-OrthogonalSum.md#frag-5e1c7efb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +103,7 @@ TODO(agent): one line saying what this block is.
     _ = modelInner v v' * modelInner w w' := by
       rw [modelInner_apply, modelInner_apply]
 ```
-<sub>`frag:cf4bfb8f` · L654–667 · uses [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad), [`OrthogonalSum.tmul`](22-Rep.left-and-2-more.md#frag-e3e39053), [`modelInner_apply`](../HeisenbergModel.lean/24-modelInner_apply-and-1-more.md#frag-4737a955), [`OrthogonalSum.integral_eq_integral_prod`](24-OrthogonalSum.measurePreserving_equiv-and-1-more.md#frag-0a80055f), [`OrthogonalSum.tmul_apply`](25-OrthogonalSum.tmul_apply.md#frag-3ce41453)</sub>
+<sub>`frag:cf4bfb8f` · L654–667 · uses [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad), [`OrthogonalSum.tmul`](22-Rep.left-and-2-more.md#frag-e3e39053), [`OrthogonalSum`](20-OrthogonalSum.md#frag-5e1c7efb), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`modelInner_apply`](../HeisenbergModel.lean/24-modelInner_apply-and-1-more.md#frag-4737a955), [`OrthogonalSum.integral_eq_integral_prod`](24-OrthogonalSum.measurePreserving_equiv-and-1-more.md#frag-0a80055f), [`OrthogonalSum.tmul_apply`](25-OrthogonalSum.tmul_apply.md#frag-3ce41453)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,11 +38,14 @@ content_hash: 5b6d3f41937f
 
 **Depends on:**
 - [`periodLattice`, `periodPoint`](23-latticeOver-and-4-more.md#frag-7ad7feb2)
+- [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e)
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
+- [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba)
 - [`mem_classLattice`, `toRealVectors_smul`](../../Uniformisation/AdelicFrames.lean/21-ker_frameTorsionClass_one-and-6-more.md#frag-a7a46de9) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`toRealVectors`, `frameTorsionClass`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-561fa202) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
-- [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
 - [`mem_latticeOver`](24-torsionLift_zero-and-2-more.md#frag-77c51333)
 
 **Used by:**
@@ -66,7 +69,7 @@ TODO(agent): one line saying what this block is.
 lemma intAction_mem_periodLattice (c : 𝓞 E) :
     ∀ l ∈ x.periodLattice, x.intAction c l ∈ x.periodLattice := by
 ```
-<sub>`frag:c7352581` · L547–549 · uses [`periodLattice`](23-latticeOver-and-4-more.md#frag-7ad7feb2), [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba)</sub>
+<sub>`frag:c7352581` · L547–549 · uses [`periodLattice`](23-latticeOver-and-4-more.md#frag-7ad7feb2), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +99,7 @@ TODO(agent): one line saying what this block is.
   rw [h_image]
   exact x.mem_latticeOver.mpr h_class
 ```
-<sub>`frag:5f1e9a64` · L551–560 · uses [`mem_classLattice`](../../Uniformisation/AdelicFrames.lean/21-ker_frameTorsionClass_one-and-6-more.md#frag-a7a46de9), [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba), [`toRealVectors`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-561fa202), [`periodPoint`](23-latticeOver-and-4-more.md#frag-9902e891), [`toRealVectors_smul`](../../Uniformisation/AdelicFrames.lean/21-ker_frameTorsionClass_one-and-6-more.md#frag-fcb50efb), [`frameTorsionClass`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243), [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c) +1 more</sub>
+<sub>`frag:5f1e9a64` · L551–560 · uses [`mem_classLattice`](../../Uniformisation/AdelicFrames.lean/21-ker_frameTorsionClass_one-and-6-more.md#frag-a7a46de9), [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`toRealVectors`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-561fa202), [`periodPoint`](23-latticeOver-and-4-more.md#frag-9902e891) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

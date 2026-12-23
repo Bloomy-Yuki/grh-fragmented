@@ -36,7 +36,8 @@ content_hash: d582f7d0fc82
 <!-- frag:links -->
 **Source:** [`src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean` L642–644](../../../../../../src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean#L642-L644) · **File overview:** [ContinuousCocycles.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`New.DiscreteModule`](28-New.DiscreteModule.md#frag-67c35618)
 
 **Used by:**
 - [`quotient`](34-quotient.md#frag-e2fea1b9)
@@ -55,7 +56,7 @@ private lemma discreteTopology_quotient : DiscreteTopology (A.V ⧸ W) :=
   discreteTopology_iff_forall_isOpen.mpr fun s ↦
     (W.isOpenQuotientMap_mkQ.isQuotientMap.isOpen_preimage (s := s)).mp (isOpen_discrete _)
 ```
-<sub>`frag:89f7936e` · L642–644</sub>
+<sub>`frag:89f7936e` · L642–644 · uses [`New.DiscreteModule`](28-New.DiscreteModule.md#frag-67c35618)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

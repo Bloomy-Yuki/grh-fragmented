@@ -39,6 +39,7 @@ content_hash: 130dbbe4a4c0
 **Depends on:**
 - [`reprBy`, `H.map`, `freeAb`](../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsAcyclicAt`](../../General/Algebra/CohomologyBaseChange.lean/15-IsAcyclicAt-and-1-more.md#frag-d8b3a003) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
+- [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`surjective_restrict_of_quotient_sieve`](07-surjective_restrict_of_quotient_sieve.md#frag-39c71f7f)
 - [`map_eq_zero_of_dies_along_quotient_sieve`](08-map_eq_zero_of_dies_along_quotient_sieve.md#frag-7a385ebc)
 
@@ -73,7 +74,7 @@ lemma surjective_and_map_eq_zero_of_quotient_sieve {A : C'} {R : Subfunctor (rep
   ⟨fun h_onto n ↦ surjective_restrict_of_quotient_sieve φ q h_factor h_mem h_acyclic h_onto n,
     fun x h_dies ↦ map_eq_zero_of_dies_along_quotient_sieve φ q h_mem h_acyclic x h_dies⟩
 ```
-<sub>`frag:4ececc0a` · L297–313 · uses [`reprBy`](../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`IsAcyclicAt`](../../General/Algebra/CohomologyBaseChange.lean/15-IsAcyclicAt-and-1-more.md#frag-d8b3a003), [`H.map`](../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`freeAb`](../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`surjective_restrict_of_quotient_sieve`](07-surjective_restrict_of_quotient_sieve.md#frag-39c71f7f), [`map_eq_zero_of_dies_along_quotient_sieve`](08-map_eq_zero_of_dies_along_quotient_sieve.md#frag-7a385ebc)</sub>
+<sub>`frag:4ececc0a` · L297–313 · uses [`reprBy`](../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`IsAcyclicAt`](../../General/Algebra/CohomologyBaseChange.lean/15-IsAcyclicAt-and-1-more.md#frag-d8b3a003), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H.map`](../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`freeAb`](../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`surjective_restrict_of_quotient_sieve`](07-surjective_restrict_of_quotient_sieve.md#frag-39c71f7f), [`map_eq_zero_of_dies_along_quotient_sieve`](08-map_eq_zero_of_dies_along_quotient_sieve.md#frag-7a385ebc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -46,7 +46,8 @@ content_hash: 2e6dacaa8e58
 - [`gram_signMatrix_fromRows_one_zero`](23-gram_signMatrix_fromRows_one_zero.md#frag-831730cb)
 - [`IsHermitianInvolution.det_ne_zero`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/15-IsHermitianInvolution.det_ne_zero.md#frag-420a7f85) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_rowColExchangeIdentity_sum`](27-exists_rowColExchangeIdentity_sum.md#frag-b36ba364)
 <!-- /frag:links -->
 
 <a id="frag-581bc5d7"></a>

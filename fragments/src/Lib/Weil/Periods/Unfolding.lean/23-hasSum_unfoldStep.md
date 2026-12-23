@@ -37,13 +37,17 @@ content_hash: 77ce5f5a2553
 
 **Depends on:**
 - [`IsEquivariant`](../Equivariant.lean/22-IsEquivariant.md#frag-56c1fe8e) · `src/Lib/Weil/Periods/Equivariant.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb) · `src/Lib/Weil/Periods/Grading.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114) · `src/Lib/Weil/Periods/Grading.lean`
 - [`unfoldStep`](../ConstantTerm.lean/11-Space.ratParabolic-and-4-more.md#frag-9451c4ee) · `src/Lib/Weil/Periods/ConstantTerm.lean`
-- [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb) · `src/Lib/Weil/Periods/Grading.lean`
-- [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`twistedPairWeil`](../../DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-68058b4d) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`besselMeasure`](../BesselIntegral.lean/06-besselMeasure-and-3-more.md#frag-039abc3e) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 - [`exists_equiv_agreeingTranslates`](22-exists_equiv_agreeingTranslates.md#frag-d00a96fe)
@@ -76,7 +80,7 @@ lemma hasSum_unfoldStep (hW : Y.IsEquivariant W) (h : G E ε') :
       (∫ r : Y.besselGroup, W r * θ (V.hom V') (twistedPairWeil α (r.1, h) Φ)
         ∂Y.besselMeasure) := by
 ```
-<sub>`frag:28d62e9c` · L464–471 · uses [`IsEquivariant`](../Equivariant.lean/22-IsEquivariant.md#frag-56c1fe8e), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114), [`unfoldStep`](../ConstantTerm.lean/11-Space.ratParabolic-and-4-more.md#frag-9451c4ee), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) +2 more</sub>
+<sub>`frag:28d62e9c` · L464–471 · uses [`IsEquivariant`](../Equivariant.lean/22-IsEquivariant.md#frag-56c1fe8e), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114), [`unfoldStep`](../ConstantTerm.lean/11-Space.ratParabolic-and-4-more.md#frag-9451c4ee) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +115,7 @@ TODO(agent): one line saying what this block is.
       (tsum_integral_classTerm_agreeingClasses Y' α Φ hW _)
   exact (e.hasSum_iff.2 all_translates).prod_fiberwise one_translate
 ```
-<sub>`frag:13e6949d` · L473–487 · uses [`exists_equiv_agreeingTranslates`](22-exists_equiv_agreeingTranslates.md#frag-d00a96fe), [`agreeingTranslates`](17-agreeingTranslates.md#frag-80478181), [`classTerm`](08-classTerm.md#frag-8941f033), [`besselMeasure`](../BesselIntegral.lean/06-besselMeasure-and-3-more.md#frag-039abc3e), [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`twistedPairWeil`](../../DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-68058b4d), [`hasSum_integral_classTerm`](13-hasSum_integral_classTerm.md#frag-295c6449) +7 more</sub>
+<sub>`frag:13e6949d` · L473–487 · uses [`exists_equiv_agreeingTranslates`](22-exists_equiv_agreeingTranslates.md#frag-d00a96fe), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`agreeingTranslates`](17-agreeingTranslates.md#frag-80478181), [`classTerm`](08-classTerm.md#frag-8941f033) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

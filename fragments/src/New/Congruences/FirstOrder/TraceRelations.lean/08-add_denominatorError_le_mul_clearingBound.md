@@ -37,6 +37,8 @@ content_hash: 1889c476ecc0
 **Source:** [`src/New/Congruences/FirstOrder/TraceRelations.lean` L144–168](../../../../../../src/New/Congruences/FirstOrder/TraceRelations.lean#L144-L168) · **File overview:** [TraceRelations.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`twistError`](../../GaloisRepresentations/SelmerHypotheses.lean/16-twistError.md#frag-be1e89ea) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`localDefectBound`, `denominatorError`](04-localDefectBound-and-1-more.md#frag-ef50ac43)
@@ -71,7 +73,7 @@ lemma add_denominatorError_le_mul_clearingBound {r' t' : ℕ} (hr' : r' ∈ Set.
     sel + 2 * t' * ram + r' * localDefectBound D ℓ + denominatorError D ℓ +
       padicValNat ℓ D.chosenGroupOrder ≤ r' * clearingBound D ℓ := by
 ```
-<sub>`frag:9e5248ff` · L144–156 · uses [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`twistError`](../../GaloisRepresentations/SelmerHypotheses.lean/16-twistError.md#frag-be1e89ea), [`localDefectBound`](04-localDefectBound-and-1-more.md#frag-ef50ac43), [`denominatorError`](04-localDefectBound-and-1-more.md#frag-2ff1e3d0), [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b), [`clearingBound`](07-clearingBound.md#frag-98440859)</sub>
+<sub>`frag:9e5248ff` · L144–156 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`twistError`](../../GaloisRepresentations/SelmerHypotheses.lean/16-twistError.md#frag-be1e89ea), [`localDefectBound`](04-localDefectBound-and-1-more.md#frag-ef50ac43), [`denominatorError`](04-localDefectBound-and-1-more.md#frag-2ff1e3d0), [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b), [`clearingBound`](07-clearingBound.md#frag-98440859)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ TODO(agent): one line saying what this block is.
       simp [clearingBound, err, loc, v, coe_toNNReal (denominatorError_ne_top D ℓ), mul_add,
         add_assoc]
 ```
-<sub>`frag:5d3781d3` · L158–168 · uses [`twistError`](../../GaloisRepresentations/SelmerHypotheses.lean/16-twistError.md#frag-be1e89ea), [`localDefectBound`](04-localDefectBound-and-1-more.md#frag-ef50ac43), [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`denominatorError`](04-localDefectBound-and-1-more.md#frag-2ff1e3d0), [`clearingBound`](07-clearingBound.md#frag-98440859), [`denominatorError_ne_top`](06-denominatorError_ne_top.md#frag-e6ebe138)</sub>
+<sub>`frag:5d3781d3` · L158–168 · uses [`twistError`](../../GaloisRepresentations/SelmerHypotheses.lean/16-twistError.md#frag-be1e89ea), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`localDefectBound`](04-localDefectBound-and-1-more.md#frag-ef50ac43), [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`denominatorError`](04-localDefectBound-and-1-more.md#frag-2ff1e3d0), [`clearingBound`](07-clearingBound.md#frag-98440859) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

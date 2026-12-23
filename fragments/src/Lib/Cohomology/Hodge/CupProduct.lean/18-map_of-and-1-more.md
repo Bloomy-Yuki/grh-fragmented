@@ -37,6 +37,7 @@ content_hash: f3ec69a76c8f
 
 **Depends on:**
 - [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`map`](13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0)
 - [`map_def`](14-map_def-and-1-more.md#frag-c0fc2302)
 - [`homClass`](17-homClass-and-1-more.md#frag-a1bcd739)
@@ -90,7 +91,7 @@ lemma map_of (x : H N F a) :
       DirectSum.of (H (Φ.obj N) (Φ.obj F)) a (x.mapExactFunctor Φ) := by
   simp [map_def]
 ```
-<sub>`frag:8271682b` · L234–239 · uses [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`map`](13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`map_def`](14-map_def-and-1-more.md#frag-c0fc2302)</sub>
+<sub>`frag:8271682b` · L234–239 · uses [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`map`](13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`map_def`](14-map_def-and-1-more.md#frag-c0fc2302)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +112,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma map_homClass : map Φ (homClass f) = homClass (Φ.map f) := by simp [mapExactFunctor_mk₀]
 ```
-<sub>`frag:2c6df2ef` · L242–242 · uses [`map`](13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`homClass`](17-homClass-and-1-more.md#frag-a1bcd739)</sub>
+<sub>`frag:2c6df2ef` · L242–242 · uses [`map`](13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`homClass`](17-homClass-and-1-more.md#frag-a1bcd739)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -43,7 +43,9 @@ content_hash: 926bff48a35c
 - [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`integrated`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`G.onHom_eq`](06-G.adeleMatrix_onHom-and-9-more.md#frag-e24e706e)
 - [`omega_integrated`](../../Construction/VacuumProjections.lean/15-omega_integrated.md#frag-b43bb4d1) · `src/Lib/Weil/Construction/VacuumProjections.lean`
@@ -85,7 +87,7 @@ lemma pairWeil_integrated_fin (k : Gf E n) (k' : Gf E n')
       integrated (S.hom T) v (pairWeil S T a b ((1, k), 1, k') f) := by
   simp [← Pi.one_def, pairWeil, G.onHom_eq, Prod.mk_one_one, omega_integrated]
 ```
-<sub>`frag:a3c9e4ea` · L697–704 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsVacuum.Model`](../../Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) +3 more</sub>
+<sub>`frag:a3c9e4ea` · L697–704 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsVacuum.Model`](../../Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

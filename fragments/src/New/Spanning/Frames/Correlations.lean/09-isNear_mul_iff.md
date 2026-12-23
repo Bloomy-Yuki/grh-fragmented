@@ -108,7 +108,7 @@ TODO(agent): one line saying what this block is.
     refine ⟨η * ξ⁻¹, mul_mem hη (inv_mem hξ), ?_⟩
     rwa [mul_assoc, inv_mul_cancel_left]
 ```
-<sub>`frag:0ccf5db3` · L234–240</sub>
+<sub>`frag:0ccf5db3` · L234–240 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

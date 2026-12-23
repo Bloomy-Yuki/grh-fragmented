@@ -37,7 +37,7 @@ content_hash: 57438f6ccfa6
 
 **Depends on:**
 - [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
-- [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
 - [`adeleOfLocal_apply`](05-adeleOfLocal_apply.md#frag-a22f60ce)
@@ -92,7 +92,7 @@ noncomputable def adeleOfLocal : LocProd P →ₙ+* 𝔸f E where
     congrm ⟨fun w ↦ ?_, _⟩
     by_cases h : w ∈ P <;> simp [h]
 ```
-<sub>`frag:d5624d68` · L109–124 · uses [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
+<sub>`frag:d5624d68` · L109–124 · uses [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

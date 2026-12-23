@@ -39,12 +39,14 @@ content_hash: 2592c7c7de22
 - [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`GInf`, `stdLevel`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ResidueRing`](../DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Modulus`](../DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`IsVacuum.Model`](../Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`realHeisenberg`](../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`homSigns`](../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Modulus.reductionGL`](../DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`pairWeil`, `pairChar`](../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`modDatum`](../DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-431e8323) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`ext`](../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`pairWeil_modDatum_stdLevel`](../DualPair/KernelLaws.lean/09-pairWeil_modDatum_stdLevel.md#frag-d7a990b2) · `src/Lib/Weil/DualPair/KernelLaws.lean`
@@ -85,7 +87,7 @@ theorem pairWeil_modDatum_single {a b : AutChar E} {x y : Matrix n' n 𝔪.Resid
     pairWeil S T a b g (modDatum S T 𝔪 (Pi.single x 1) v) =
       pairChar a b g • modDatum S T 𝔪 (Pi.single y 1) v := by
 ```
-<sub>`frag:79baf6de` · L104–120 · uses [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`ResidueRing`](../DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`IsVacuum.Model`](../Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`realHeisenberg`](../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`stdLevel`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) +4 more</sub>
+<sub>`frag:79baf6de` · L104–120 · uses [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`ResidueRing`](../DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus`](../DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`IsVacuum.Model`](../Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`realHeisenberg`](../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +117,7 @@ TODO(agent): one line saying what this block is.
   rw [pairWeil_modDatum_stdLevel, h_single]
   simp [g]
 ```
-<sub>`frag:508bbb2e` · L122–131 · uses [`ResidueRing`](../DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus.reductionGL`](../DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64), [`ext`](../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`pairWeil_modDatum_stdLevel`](../DualPair/KernelLaws.lean/09-pairWeil_modDatum_stdLevel.md#frag-d7a990b2)</sub>
+<sub>`frag:508bbb2e` · L122–131 · uses [`ResidueRing`](../DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus`](../DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`Modulus.reductionGL`](../DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64), [`ext`](../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`pairWeil_modDatum_stdLevel`](../DualPair/KernelLaws.lean/09-pairWeil_modDatum_stdLevel.md#frag-d7a990b2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

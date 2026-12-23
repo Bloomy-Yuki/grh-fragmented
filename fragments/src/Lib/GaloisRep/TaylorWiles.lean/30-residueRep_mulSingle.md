@@ -38,7 +38,11 @@ content_hash: d00f9c1203ca
 
 **Depends on:**
 - [`IsOffLevel`](08-IsOffLevel.md#frag-5302fd23)
+- [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca)
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212)
+- [`TaylorWilesPlaces`](02-TaylorWilesPlaces.md#frag-89eab70b)
 - [`localIntGL`, `Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`formsOfLevel`, `repOff`](07-repOff-and-2-more.md#frag-a63a3713)
 - [`residueRep`](26-residueRep.md#frag-04509f30)
@@ -88,7 +92,7 @@ lemma residueRep_mulSingle [DecidableEq J] (hQ : ∀ j : J, D.IsOffLevel ![] (Q.
     ((D.residueRep Q (Pi.mulSingle j (reduceGL k))).val y).val =
       localFormRep V κ (Q.apart.star_ne j j) k y := by
 ```
-<sub>`frag:5218783a` · L638–651 · uses [`IsOffLevel`](08-IsOffLevel.md#frag-5302fd23), [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`localIntGL`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`formsOfLevel`](07-repOff-and-2-more.md#frag-a63a3713), [`residueRep`](26-residueRep.md#frag-04509f30), [`reduceGL`](../../Adelic/Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`Patching.localFormRep`](../LocalGlobal/LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28)</sub>
+<sub>`frag:5218783a` · L638–651 · uses [`IsOffLevel`](08-IsOffLevel.md#frag-5302fd23), [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`TaylorWilesPlaces`](02-TaylorWilesPlaces.md#frag-89eab70b), [`localIntGL`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`formsOfLevel`](07-repOff-and-2-more.md#frag-a63a3713) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +129,7 @@ TODO(agent): one line saying what this block is.
         apply_liftResidue_eq (χ := 1) ⟨_, (Submodule.mem_inf.1 y.prop).2⟩ x x_red
     _ = V.formTranslation κ x y := by rw [repOff_eq_of_mem_trivialOn _ x_off]
 ```
-<sub>`frag:739f0a0d` · L653–669 · uses [`reindexGL`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-4107d7fd), [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`localIntGL`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`stdLevel`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`ofSplitPlace`](../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`stdLevel.reduceFamily`](../../Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`reindexResidueGL`](24-reindexResidueGL.md#frag-2f52d0cc) +11 more</sub>
+<sub>`frag:739f0a0d` · L653–669 · uses [`reindexGL`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-4107d7fd), [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`TaylorWilesPlaces`](02-TaylorWilesPlaces.md#frag-89eab70b), [`localIntGL`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`stdLevel`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`ofSplitPlace`](../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`stdLevel.reduceFamily`](../../Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -47,6 +47,7 @@ content_hash: 831a7b43314f
 - [`Period.IsPotentiallyCrystalline.relIndex_dvd_of_orthogonal`](../../ClassField/LocalDuality/CrystallineDuality.lean/36-Period.IsPotentiallyCrystalline.relIndex_dvd_of_orthogonal.md#frag-cd068dc0) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`index_pPowMultiples`](12-index_pPowMultiples.md#frag-8b4badbf)
 - [`IsPotentiallyCrystalline.comp_mem_Z1`](17-IsPotentiallyCrystalline.comp_mem_Z1.md#frag-31b15e9a)
+- [`IsPotentiallyCrystalline.reducedCocycle`](18-IsPotentiallyCrystalline.reducedCocycle.md#frag-bc614917)
 - [`IsPotentiallyCrystalline.ker_reducedCocycle`](19-IsPotentiallyCrystalline.ker_reducedCocycle.md#frag-c729920a)
 - [`IsPotentiallyCrystalline.holdsCorestrictions`](20-IsPotentiallyCrystalline.holdsCorestrictions.md#frag-d8ec10a8)
 - [`finrank_wittFq`](../Kisin/Modules.lean/27-finrank_wittFq.md#frag-e70ee957) · `src/Lib/PadicHodge/Kisin/Modules.lean`

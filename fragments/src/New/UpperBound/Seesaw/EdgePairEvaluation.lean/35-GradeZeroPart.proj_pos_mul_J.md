@@ -37,6 +37,7 @@ content_hash: 1708d1f42445
 
 **Depends on:**
 - [`GradeZeroPart`](32-GradeZeroPart.md#frag-85d27978)
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`GradeZeroPart.J_eq_zero_of_add_ne_zero`](34-GradeZeroPart.J_eq_zero_of_add_ne_zero.md#frag-db3dfd88)
 
@@ -64,7 +65,7 @@ lemma GradeZeroPart.proj_pos_mul_J (Z : GradeZeroPart V V'' w) :
   · simp [show 0 < w a ↔ w b < 0 by omega]
   · simp [Z.J_eq_zero_of_add_ne_zero hab]
 ```
-<sub>`frag:71bb0dbe` · L713–721 · uses [`GradeZeroPart`](32-GradeZeroPart.md#frag-85d27978), [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`GradeZeroPart.J_eq_zero_of_add_ne_zero`](34-GradeZeroPart.J_eq_zero_of_add_ne_zero.md#frag-db3dfd88)</sub>
+<sub>`frag:71bb0dbe` · L713–721 · uses [`GradeZeroPart`](32-GradeZeroPart.md#frag-85d27978), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`GradeZeroPart.J_eq_zero_of_add_ne_zero`](34-GradeZeroPart.J_eq_zero_of_add_ne_zero.md#frag-db3dfd88)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

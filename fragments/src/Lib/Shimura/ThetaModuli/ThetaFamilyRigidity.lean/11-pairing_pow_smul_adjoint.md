@@ -36,11 +36,13 @@ content_hash: 302c0d32fbb3
 **Source:** [`src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean` L188–238](../../../../../../src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean#L188-L238) · **File overview:** [ThetaFamilyRigidity.lean](README.md)
 
 **Depends on:**
-- [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80)
+- [`groupScheme`, `ThetaObject`](03-ThetaObject-and-2-more.md#frag-0ea4cb80)
+- [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`lineBundle`](06-lineBundle.md#frag-37052a5c)
 - [`Pic`](../../../General/Geometry/LineBundles.lean/41-Pic.md#frag-1d6203b7) · `src/Lib/General/Geometry/LineBundles.lean`
-- [`hasClassLaws`](10-hasClassLaws.md#frag-23330e13)
 - [`pairing`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
+- [`hasClassLaws`](10-hasClassLaws.md#frag-23330e13)
 - [`pairing_comm`](../../AbelianScheme/Pairings.lean/07-pairing_comm-and-1-more.md#frag-331a4faa) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
 - [`one`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-ddc814c8) · `src/Lib/General/Geometry/LineBundles.lean`
 
@@ -65,7 +67,7 @@ lemma pairing_pow_smul_adjoint (b : ℤ) (k : ℕ) {T : Over S} :
       x.lineBundle.picClass.pairing ((D.β - b) ^ k • y) z =
         x.lineBundle.picClass.pairing y ((Star.star D.β - b) ^ k • z) := by
 ```
-<sub>`frag:d2d009d8` · L188–193 · uses [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`lineBundle`](06-lineBundle.md#frag-37052a5c)</sub>
+<sub>`frag:d2d009d8` · L188–193 · uses [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`lineBundle`](06-lineBundle.md#frag-37052a5c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +131,7 @@ TODO(agent): one line saying what this block is.
   | zero => simp
   | succ k ih => rw [pow_succ, mul_smul, ih, h_adjoint, pow_succ', mul_smul]
 ```
-<sub>`frag:0d96cead` · L195–238 · uses [`Pic`](../../../General/Geometry/LineBundles.lean/41-Pic.md#frag-1d6203b7), [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`lineBundle`](06-lineBundle.md#frag-37052a5c), [`hasClassLaws`](10-hasClassLaws.md#frag-23330e13), [`pairing`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc), [`pairing_comm`](../../AbelianScheme/Pairings.lean/07-pairing_comm-and-1-more.md#frag-331a4faa), [`one`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-ddc814c8)</sub>
+<sub>`frag:0d96cead` · L195–238 · uses [`Pic`](../../../General/Geometry/LineBundles.lean/41-Pic.md#frag-1d6203b7), [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`lineBundle`](06-lineBundle.md#frag-37052a5c), [`pairing`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc), [`hasClassLaws`](10-hasClassLaws.md#frag-23330e13) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

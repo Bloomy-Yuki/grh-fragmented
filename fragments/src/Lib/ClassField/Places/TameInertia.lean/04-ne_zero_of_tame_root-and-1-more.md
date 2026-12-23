@@ -36,6 +36,7 @@ content_hash: 34c227bdc2f1
 **Source:** [`src/Lib/ClassField/Places/TameInertia.lean` L89–106](../../../../../../src/Lib/ClassField/Places/TameInertia.lean#L89-L106) · **File overview:** [TameInertia.lean](README.md)
 
 **Depends on:**
+- [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertia_fixes_root_of_unit`](03-inertia_fixes_root_of_unit.md#frag-2d396de0)
 
 **Used by:**
@@ -95,7 +96,7 @@ lemma smul_root_eq_ratio_mul {b : Ω} (hb : b ^ n = algebraMap k Ω π) : s • 
     simpa [smul_div₀'] using inertia_fixes_root_of_unit hs hn root (by simp) (by simp)
   grind [smul_ne_zero_iff_ne, ne_zero_of_tame_root hn hy, ne_zero_of_tame_root hn hb]
 ```
-<sub>`frag:c052eac3` · L96–106 · uses [`inertia_fixes_root_of_unit`](03-inertia_fixes_root_of_unit.md#frag-2d396de0), [`ne_zero_of_tame_root`](#frag-aede1045)</sub>
+<sub>`frag:c052eac3` · L96–106 · uses [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`inertia_fixes_root_of_unit`](03-inertia_fixes_root_of_unit.md#frag-2d396de0), [`ne_zero_of_tame_root`](#frag-aede1045)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

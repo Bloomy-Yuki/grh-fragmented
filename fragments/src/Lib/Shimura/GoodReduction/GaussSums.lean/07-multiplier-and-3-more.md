@@ -41,6 +41,7 @@ content_hash: b26a67b2c0c0
 
 **Depends on:**
 - [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0)
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`ThetaTori.canonicalMultiplier`, `ThetaTori.normalizedShift`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 
 **Used by:**
@@ -94,7 +95,7 @@ form of B. The hermitian data only fix `B`, `F` and `β`. -/
 @[simp]
 abbrev multiplier (_ : IsHermitianAction L B F β) : V → ℂ := canonicalMultiplier B (F β)
 ```
-<sub>`frag:dcac8d20` · L112–119 · uses [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b)</sub>
+<sub>`frag:dcac8d20` · L112–119 · uses [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +121,7 @@ hermitian data only fix `B`, `F` and `β`. -/
 abbrev normShift (_ : IsHermitianAction L B F β) : V → (V → ℂ) →ₗ[ℂ] V → ℂ :=
   normalizedShift B (F β)
 ```
-<sub>`frag:cbb905ca` · L122–127 · uses [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.normalizedShift`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6)</sub>
+<sub>`frag:cbb905ca` · L122–127 · uses [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`ThetaTori.normalizedShift`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -144,7 +145,7 @@ through F. The hermitian data only fix `L` and `F`. -/
 def divLattice (_ : IsHermitianAction L B F β) (a : R) : AddSubgroup V :=
   L.toAddSubgroup.comap (F a).toAddMonoidHom
 ```
-<sub>`frag:29eba787` · L130–133 · uses [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0)</sub>
+<sub>`frag:29eba787` · L130–133 · uses [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -166,7 +167,7 @@ TODO(agent): one line saying what this block is.
 /-- The kernel a⁻¹L / L of multiplication by a on the torus V/L. -/
 abbrev MulKernel : Type := h.divLattice a ⧸ L.toAddSubgroup.addSubgroupOf (h.divLattice a)
 ```
-<sub>`frag:6a4caa9c` · L136–137 · uses [`divLattice`](#frag-29eba787)</sub>
+<sub>`frag:6a4caa9c` · L136–137 · uses [`divLattice`](#frag-29eba787), [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

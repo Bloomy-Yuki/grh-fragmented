@@ -37,7 +37,9 @@ content_hash: 7f2903f8bd68
 
 **Depends on:**
 - [`Exchange.IsTameFor`](19-Exchange.IsTameFor.md#frag-30469a25)
+- [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 
 **Used by:**
@@ -62,7 +64,7 @@ lemma inv (h : IsTameFor 𝔪 ν e χ) : IsTameFor 𝔪 ν⁻¹ (-e) χ⁻¹ := 
   ext x
   simp [charOfTamePart_apply, inv_apply_eq_inv, finprod_eq_prod_of_fintype]
 ```
-<sub>`frag:ae3ccaf1` · L378–385 · uses [`Exchange.IsTameFor`](19-Exchange.IsTameFor.md#frag-30469a25)</sub>
+<sub>`frag:ae3ccaf1` · L378–385 · uses [`Exchange.IsTameFor`](19-Exchange.IsTameFor.md#frag-30469a25), [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +89,7 @@ lemma mul (h : IsTameFor 𝔪 ν e χ) {μ : AutChar E} {d : InfinitePlace E →
   obtain ⟨h_ne, ψ, hν, h_ram, rfl⟩ := h
   exact ⟨h_ne, ψ, by simpa using hν.mul hμ, h_ram, rfl⟩
 ```
-<sub>`frag:01dee822` · L388–392 · uses [`Exchange.IsTameFor`](19-Exchange.IsTameFor.md#frag-30469a25), [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2)</sub>
+<sub>`frag:01dee822` · L388–392 · uses [`Exchange.IsTameFor`](19-Exchange.IsTameFor.md#frag-30469a25), [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,11 +41,11 @@ content_hash: cfd233f011ab
 - [`IsAcyclicOnPerfect`](../../../PadicComparison/Descent/AlmostDescent.lean/29-IsAcyclicOnPerfect.md#frag-a0b6a122) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`moduleCoeff`, `CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`tensorCoeff`](../../../PadicComparison/Descent/AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-69f64407) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`IsCohomEquiv`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`tilt`](../../../PadicComparison/Descent/TestCategory.lean/17-tilt.md#frag-cedda30f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`gluing`](06-gluing.md#frag-bb541792)
 - [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`asModules`, `tensorWith`](../../../PadicComparison/Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`tiltPointsSum`](05-tiltPointsSum-and-1-more.md#frag-0263d9a5)
 - [`perfectRing_tensorLeft_tilt`](15-perfectRing_tensorLeft_tilt.md#frag-d07f11ab)
@@ -60,6 +60,7 @@ content_hash: cfd233f011ab
 - [`glueLinear`](19-glueLinear.md#frag-a55a7b23)
 - [`bijective_glueLinear`](20-bijective_glueLinear.md#frag-1405a8e4)
 - [`subsingleton_H_freeAb_tiltPointsSum`](16-subsingleton_H_freeAb_tiltPointsSum.md#frag-143f8364)
+- [`homOfValue`](../../Etale/BijectiveComparisons.lean/35-homOfValue.md#frag-1a727daf) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 
 **Used by:**
 - [`isCohomEquiv_gluing_tilt`](23-isCohomEquiv_gluing_tilt.md#frag-4bad65bd)
@@ -86,7 +87,7 @@ lemma isCohomEquiv_tensorCoeff_gluing (c : PadicTest)
     (h_acyclic : IsAcyclicOnPerfect (moduleCoeff (tensorCoeff N))) :
     IsCohomEquiv (tilt ⋙ moduleCoeff (tensorCoeff N)) (gluing (tensorLeft (tilt c))) := by
 ```
-<sub>`frag:18e7ec0d` · L370–379 · uses [`PadicTest`](../../../PadicComparison/Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`IsAcyclicOnPerfect`](../../../PadicComparison/Descent/AlmostDescent.lean/29-IsAcyclicOnPerfect.md#frag-a0b6a122), [`moduleCoeff`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`tensorCoeff`](../../../PadicComparison/Descent/AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-69f64407), [`IsCohomEquiv`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`tilt`](../../../PadicComparison/Descent/TestCategory.lean/17-tilt.md#frag-cedda30f), [`gluing`](06-gluing.md#frag-bb541792)</sub>
+<sub>`frag:18e7ec0d` · L370–379 · uses [`PadicTest`](../../../PadicComparison/Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`IsAcyclicOnPerfect`](../../../PadicComparison/Descent/AlmostDescent.lean/29-IsAcyclicOnPerfect.md#frag-a0b6a122), [`moduleCoeff`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`tensorCoeff`](../../../PadicComparison/Descent/AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-69f64407), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`IsCohomEquiv`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`tilt`](../../../PadicComparison/Descent/TestCategory.lean/17-tilt.md#frag-cedda30f), [`gluing`](06-gluing.md#frag-bb541792)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -170,7 +171,7 @@ TODO(agent): one line saying what this block is.
     exact ⟨fun x y _ ↦ (h_vanish _ h_perf_discs).elim x y,
       fun y ↦ ⟨0, (h_vanish _ perfectRing_pointOrTorus).elim _ y⟩⟩
 ```
-<sub>`frag:fa100695` · L381–444 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`moduleCoeff`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`tensorCoeff`](../../../PadicComparison/Descent/AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-69f64407), [`tilt`](../../../PadicComparison/Descent/TestCategory.lean/17-tilt.md#frag-cedda30f), [`asModules`](../../../PadicComparison/Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da), [`tensorWith`](../../../PadicComparison/Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af) +16 more</sub>
+<sub>`frag:fa100695` · L381–444 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`moduleCoeff`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`tensorCoeff`](../../../PadicComparison/Descent/AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-69f64407), [`tilt`](../../../PadicComparison/Descent/TestCategory.lean/17-tilt.md#frag-cedda30f), [`asModules`](../../../PadicComparison/Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da), [`tensorWith`](../../../PadicComparison/Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

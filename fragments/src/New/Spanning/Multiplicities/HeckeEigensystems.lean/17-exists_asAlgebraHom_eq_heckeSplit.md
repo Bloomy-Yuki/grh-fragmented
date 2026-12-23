@@ -39,6 +39,8 @@ content_hash: 2ac882a12481
 **Depends on:**
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsSplitOffLevel`](05-IsSplitOffLevel.md#frag-e2d81b5e)
 - [`offLevelGroup`](07-offLevelGroup.md#frag-880f1b17)
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -73,7 +75,7 @@ lemma exists_asAlgebraHom_eq_heckeSplit {w : FinPlace D.E} (hw : D.IsSplitOffLev
       (ρ : Representation ℂ (Gf D.E D.RowIndex) W),
       ρ.asAlgebraHom (mapDomain D.offLevelGroup.subtype a) = heckeSplit ρ hw.isSplit i := by
 ```
-<sub>`frag:7eb6a3ac` · L253–260 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsSplitOffLevel`](05-IsSplitOffLevel.md#frag-e2d81b5e), [`offLevelGroup`](07-offLevelGroup.md#frag-880f1b17), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`heckeSplit`](../../../../Lib/Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008)</sub>
+<sub>`frag:7eb6a3ac` · L253–260 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsSplitOffLevel`](05-IsSplitOffLevel.md#frag-e2d81b5e), [`offLevelGroup`](07-offLevelGroup.md#frag-880f1b17), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +103,7 @@ TODO(agent): one line saying what this block is.
   -- Both sides are the sum of `ρ (ofSplitPlace g) y` over the cosets `g K_w` in the double coset.
   simp [ι, heckeSplit, heckeGL, heckeFun_eq_sum_toFinset, one_def]
 ```
-<sub>`frag:3279a08b` · L262–269 · uses [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`offLevelGroup`](07-offLevelGroup.md#frag-880f1b17), [`ofSplitPlace`](../../../../Lib/Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`IsSplitOffLevel.ofSplitPlace_mem`](08-IsSplitOffLevel.ofSplitPlace_mem.md#frag-c4571831), [`heckeGL`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce), [`asAlgebraHom_mapDomain`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/02-asAlgebraHom_mapDomain.md#frag-35c04be5), [`heckeSplit`](../../../../Lib/Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008) +1 more</sub>
+<sub>`frag:3279a08b` · L262–269 · uses [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`offLevelGroup`](07-offLevelGroup.md#frag-880f1b17), [`ofSplitPlace`](../../../../Lib/Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`IsSplitOffLevel.ofSplitPlace_mem`](08-IsSplitOffLevel.ofSplitPlace_mem.md#frag-c4571831), [`heckeGL`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

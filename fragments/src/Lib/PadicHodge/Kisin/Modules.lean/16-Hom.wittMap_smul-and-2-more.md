@@ -116,7 +116,7 @@ lemma wittMap_mem_ainfLattice (F : L.Carrier →ₗ[O.O] L'.Carrier) :
     x ∈ L.ainfLattice → L.wittMap L' F x ∈ L'.ainfLattice := fun hx ↦
   mapsTo_span (f := (L.wittMap L' F).restrictScalars Ainf) (by simp) hx
 ```
-<sub>`frag:3861acdc` · L411–415 · uses [`ainfLattice`](09-Letter.stepBack-and-6-more.md#frag-ebcc57bb), [`wittMap`](09-Letter.stepBack-and-6-more.md#frag-75cd5fbc), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea)</sub>
+<sub>`frag:3861acdc` · L411–415 · uses [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`ainfLattice`](09-Letter.stepBack-and-6-more.md#frag-ebcc57bb), [`wittMap`](09-Letter.stepBack-and-6-more.md#frag-75cd5fbc), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -143,7 +143,7 @@ lemma Hom.comp_wittMap_mem_forms {μ : L'.Functional} :
   -- `F.wittMap (1 ⊗ t) = 1 ⊗ F t`, and `F` commutes with `ρ g`.
   simpa [F.isIntertwining] using hμ (F t) g
 ```
-<sub>`frag:fc02f77f` · L418–424 · uses [`Functional`](09-Letter.stepBack-and-6-more.md#frag-c484559e), [`forms`](09-Letter.stepBack-and-6-more.md#frag-dfd51aea), [`Hom.wittMap`](13-kisinModule-and-9-more.md#frag-3dd3297f)</sub>
+<sub>`frag:fc02f77f` · L418–424 · uses [`Functional`](09-Letter.stepBack-and-6-more.md#frag-c484559e), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`forms`](09-Letter.stepBack-and-6-more.md#frag-dfd51aea), [`Hom.wittMap`](13-kisinModule-and-9-more.md#frag-3dd3297f), [`Hom`](13-kisinModule-and-9-more.md#frag-4805e9ab)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

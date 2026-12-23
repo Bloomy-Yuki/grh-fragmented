@@ -38,6 +38,7 @@ content_hash: da7dba53918d
 
 **Depends on:**
 - [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G`, `frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
@@ -79,7 +80,7 @@ lemma HasCellRank.abs_norm_det_updateRow_paddedLeading {S : Filling E 𝔰} {j :
         (S.frameProducts γ 𝔰.top)).det : ℝ)| =
       S.N ^ (2 * numInfPlaces E) * S.minorNorm j γ := by
 ```
-<sub>`frag:a6efaf0d` · L733–744 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`paddedLeading`](19-IndexBelow-and-2-more.md#frag-aec2cb6c), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`minorNorm`](21-frameMiddle-and-9-more.md#frag-f7e38b01)</sub>
+<sub>`frag:a6efaf0d` · L733–744 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`paddedLeading`](19-IndexBelow-and-2-more.md#frag-aec2cb6c), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +123,7 @@ TODO(agent): one line saying what this block is.
     show j.val - 𝔰.ϱ = 0 by omega, abs_norm_eq_prod_norm_sq, abs_norm_eq_prod_norm_sq]
   simp [mul_pow, h_unit, Finset.prod_mul_distrib, ← pow_mul]
 ```
-<sub>`frag:d4204116` · L746–768 · uses [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`paddedLeading`](19-IndexBelow-and-2-more.md#frag-aec2cb6c), [`det_paddedLeading`](20-det_paddedLeading.md#frag-2beb7c5c), [`minorNorm`](21-frameMiddle-and-9-more.md#frag-f7e38b01), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`HasCellRank.exists_shared_frame_vector`](27-HasCellRank.exists_shared_frame_vector.md#frag-d42ed923), [`HasCellRank.paddedLeading_mul_inv`](26-HasCellRank.paddedLeading_mul_inv.md#frag-a04d25e0) +4 more</sub>
+<sub>`frag:d4204116` · L746–768 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`paddedLeading`](19-IndexBelow-and-2-more.md#frag-aec2cb6c), [`det_paddedLeading`](20-det_paddedLeading.md#frag-2beb7c5c), [`minorNorm`](21-frameMiddle-and-9-more.md#frag-f7e38b01), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`HasCellRank.exists_shared_frame_vector`](27-HasCellRank.exists_shared_frame_vector.md#frag-d42ed923) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

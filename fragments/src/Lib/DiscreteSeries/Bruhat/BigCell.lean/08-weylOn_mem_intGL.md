@@ -39,9 +39,10 @@ content_hash: 3f33e7b3e733
 - [`IsStarStable`](../../../General/LinearAlgebra/IntegralLattices.lean/24-IsStarStable.md#frag-c9dfa82b) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`IsUnimodular`](../../../General/LinearAlgebra/IntegralLattices.lean/28-IsUnimodular.md#frag-980f5ac6) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
-- [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`mem_intGL_of_isIntMatrix`](06-weylElem_congr-and-1-more.md#frag-c4cbc5e8)
 
 **Used by:**
@@ -73,7 +74,7 @@ lemma weylOn_mem_intGL {R : Subring A} [IsStarStable R] (hT : IsUnimodular R T.s
     by simpa [Ring.inverse_star] using IsStarStable.star_mem (hx _ h_swap.1).2,
     zero_mem R, one_mem R, zero_mem R]
 ```
-<sub>`frag:ffb6f447` · L158–170 · uses [`IsStarStable`](../../../General/LinearAlgebra/IntegralLattices.lean/24-IsStarStable.md#frag-c9dfa82b), [`IsUnimodular`](../../../General/LinearAlgebra/IntegralLattices.lean/28-IsUnimodular.md#frag-980f5ac6), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`mem_intGL_of_isIntMatrix`](06-weylElem_congr-and-1-more.md#frag-c4cbc5e8)</sub>
+<sub>`frag:ffb6f447` · L158–170 · uses [`IsStarStable`](../../../General/LinearAlgebra/IntegralLattices.lean/24-IsStarStable.md#frag-c9dfa82b), [`IsUnimodular`](../../../General/LinearAlgebra/IntegralLattices.lean/28-IsUnimodular.md#frag-980f5ac6), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

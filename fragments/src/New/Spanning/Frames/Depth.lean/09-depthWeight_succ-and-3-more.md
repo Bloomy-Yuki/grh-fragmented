@@ -41,6 +41,10 @@ content_hash: 15c41fadd774
 
 **Depends on:**
 - [`depthWeight`, `depth`, `volumeExponent`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-6b03706e) · `src/New/Spanning/Frames/Levels.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`depth_ne_zero`, `depth_ne_top`, `depth_mul_left`](07-depth_ne_zero-and-5-more.md#frag-ada0dda5)
 
 **Used by:**
@@ -66,7 +70,7 @@ lemma depthWeight_succ :
     F.depthWeight (a + 1) x y = F.depthWeight a x y * (F.depth a x y)⁻¹ ^ F.volumeExponent := by
   simp [depthWeight, filter_gt_eq_Iio, prod_Iio_mul_eq_prod_Iic, filter_ge_eq_Iic]
 ```
-<sub>`frag:d75b6bc0` · L217–221 · uses [`depthWeight`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-6b03706e), [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`volumeExponent`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b78ea115)</sub>
+<sub>`frag:d75b6bc0` · L217–221 · uses [`depthWeight`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-6b03706e), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`volumeExponent`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b78ea115)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +94,7 @@ TODO(agent): one line saying what this block is.
     F.depthWeight j x y ≠ 0 ∧ F.depthWeight j x y ≠ ∞ := by
   simp [depthWeight, depth_ne_zero, depth_ne_top, prod_ne_top, prod_eq_zero_iff]
 ```
-<sub>`frag:f85c2c52` · L224–227 · uses [`depthWeight`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-6b03706e), [`depth_ne_zero`](07-depth_ne_zero-and-5-more.md#frag-ada0dda5), [`depth_ne_top`](07-depth_ne_zero-and-5-more.md#frag-d7a97aba)</sub>
+<sub>`frag:f85c2c52` · L224–227 · uses [`depthWeight`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-6b03706e), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`depth_ne_zero`](07-depth_ne_zero-and-5-more.md#frag-ada0dda5), [`depth_ne_top`](07-depth_ne_zero-and-5-more.md#frag-d7a97aba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +120,7 @@ lemma depthWeight_div_succ :
   simp [depthWeight_succ, division_def, ENNReal.mul_inv, ENNReal.mul_inv_cancel_left,
     ENNReal.inv_pow]
 ```
-<sub>`frag:98e186ae` · L230–235 · uses [`depthWeight`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-6b03706e), [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`volumeExponent`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b78ea115), [`depthWeight_succ`](#frag-d75b6bc0)</sub>
+<sub>`frag:98e186ae` · L230–235 · uses [`depthWeight`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-6b03706e), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`volumeExponent`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b78ea115), [`depthWeight_succ`](#frag-d75b6bc0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -143,7 +147,7 @@ element ξ of `partialUnitriangularGroup j`. -/
   have h_succ : ξ ∈ partialUnitriangularGroup (a + 1) := by grind
   rw [depth_mul_left h_succ]
 ```
-<sub>`frag:2d3cd6f9` · L238–244 · uses [`depthWeight`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-6b03706e), [`depth_mul_left`](07-depth_ne_zero-and-5-more.md#frag-d99dcf9b)</sub>
+<sub>`frag:2d3cd6f9` · L238–244 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`depthWeight`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-6b03706e), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`depth_mul_left`](07-depth_ne_zero-and-5-more.md#frag-d99dcf9b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

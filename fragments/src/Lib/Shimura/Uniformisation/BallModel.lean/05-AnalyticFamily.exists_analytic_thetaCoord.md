@@ -38,14 +38,20 @@ content_hash: f7624b381ff3
 
 **Depends on:**
 - [`AnalyticFamily`](03-AnalyticFamily.md#frag-65703540)
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`BallBase`, `BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`thetaCoord`](../../ThetaModuli/PELThetaTori.lean/44-thetaCoord.md#frag-668b7754) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`mem_classLattice`](../AdelicFrames.lean/21-ker_frameTorsionClass_one-and-6-more.md#frag-a7a46de9) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`IsAppellHumbert.poincareTerm`, `IsAppellHumbert.poincareSeries`](../../ComplexTheta/AppellHumbertData.lean/15-instance-h-IsPosRiemann-B-NeZero-n-IsPosRiemann-n-and-2-more.md#frag-945bfa73) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`ThetaTori.canonicalMultiplier`, `ThetaTori.normalizedShift`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
-- [`torsionLift`](../../ThetaModuli/PELThetaTori.lean/23-latticeOver-and-4-more.md#frag-c34e8c85) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PeriodMap.intAction`](../../ThetaModuli/PELThetaTori.lean/21-PeriodMap.intAction.md#frag-47a7dcba) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`torsionLift`, `latticeOver`](../../ThetaModuli/PELThetaTori.lean/23-latticeOver-and-4-more.md#frag-c34e8c85) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`eventually_isUnit_of_analyticAt_of_apply_ne_zero`](04-eventually_isUnit_of_analyticAt_of_apply_ne_zero.md#frag-27f289d8)
+- [`lagrangianTheta`](../../ThetaModuli/PELThetaTori.lean/42-lagrangianTheta.md#frag-9ef8e3a9) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`isAppellHumbert_latticeOver_lagrangian`](../../ThetaModuli/PELThetaTori.lean/32-isAppellHumbert_periodLattice-and-1-more.md#frag-bab8650b) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`exists_smul_lagrangianTheta_eq`](../../ThetaModuli/PELThetaTori.lean/43-lagrangianTheta_mem_thetaSpace_lagrangian-and-2-more.md#frag-d3e28067) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 
 **Used by:**
 - [`holomorphicAt_complexPoint`](../../ThetaModuli/UniversalFamily.lean/18-holomorphicAt_complexPoint.md#frag-7b37b75c) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
@@ -76,7 +82,7 @@ lemma AnalyticFamily.exists_analytic_thetaCoord (f : AnalyticFamily D) {b₀ : B
           (b₀, z)) ∧
       ∀ᶠ b : BallBase D.Index in nhds b₀, IsUnit (c b) := by
 ```
-<sub>`frag:5a4affa1` · L197–210 · uses [`AnalyticFamily`](03-AnalyticFamily.md#frag-65703540), [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa)</sub>
+<sub>`frag:5a4affa1` · L197–210 · uses [`AnalyticFamily`](03-AnalyticFamily.md#frag-65703540), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`thetaCoord`](../../ThetaModuli/PELThetaTori.lean/44-thetaCoord.md#frag-668b7754)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -180,7 +186,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Variety
 ```
-<sub>`frag:fe1eda83` · L212–295 · uses [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`mem_classLattice`](../AdelicFrames.lean/21-ker_frameTorsionClass_one-and-6-more.md#frag-a7a46de9), [`IsAppellHumbert.poincareTerm`](../../ComplexTheta/AppellHumbertData.lean/15-instance-h-IsPosRiemann-B-NeZero-n-IsPosRiemann-n-and-2-more.md#frag-945bfa73), [`ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b), [`IsAppellHumbert.poincareSeries`](../../ComplexTheta/AppellHumbertData.lean/15-instance-h-IsPosRiemann-B-NeZero-n-IsPosRiemann-n-and-2-more.md#frag-a5b6212a) +3 more</sub>
+<sub>`frag:fe1eda83` · L212–295 · uses [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`mem_classLattice`](../AdelicFrames.lean/21-ker_frameTorsionClass_one-and-6-more.md#frag-a7a46de9), [`IsAppellHumbert.poincareTerm`](../../ComplexTheta/AppellHumbertData.lean/15-instance-h-IsPosRiemann-B-NeZero-n-IsPosRiemann-n-and-2-more.md#frag-945bfa73), [`ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

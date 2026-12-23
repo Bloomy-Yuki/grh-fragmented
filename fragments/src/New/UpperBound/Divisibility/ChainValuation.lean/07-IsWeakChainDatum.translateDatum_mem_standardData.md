@@ -38,8 +38,11 @@ content_hash: 22d0997b1e0f
 
 **Depends on:**
 - [`IsWeakChainDatum`](../../Objects/Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76) · `src/New/UpperBound/Objects/Columns.lean`
-- [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Translations`, `translateDatum`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66) · `src/New/UpperBound/Objects/Columns.lean`
+- [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`standardData`, `integralAfter`](../../../Derivatives/Vacuum/IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-94ce4047) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
@@ -48,6 +51,7 @@ content_hash: 22d0997b1e0f
 - [`natCast_notMem_and_star_notMem_piNPlaces_of_ne`](02-natCast_notMem_and_star_notMem_piNPlaces_of_ne.md#frag-1f167741)
 - [`piM_mul_star`](../../../Derivatives/Field/ChosenPlaces.lean/03-piM_mul_star-and-2-more.md#frag-dcf6a956) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`natCast_mem_iff_dvd`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/21-exists_natCast_mem-and-3-more.md#frag-e2ece18a) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 
 **Used by:**
 - [`IsWeakChainDatum.gaugeLe_restrictedChain_one`](../LocalDivisibility.lean/05-IsWeakChainDatum.gaugeLe_restrictedChain_one.md#frag-849dd27e) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
@@ -76,7 +80,7 @@ lemma IsWeakChainDatum.translateDatum_mem_standardData (h_weak : IsWeakChainDatu
     (hδ : δ = D.piMBar ∨ ¬p ∣ D.M) :
     (D.translateDatum x j).val ∈ Parameters.standardData (homX j) δ := by
 ```
-<sub>`frag:2e69c7cb` · L178–188 · uses [`IsWeakChainDatum`](../../Objects/Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`translateDatum`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-a161c661), [`standardData`](../../../Derivatives/Vacuum/IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-94ce4047), [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d)</sub>
+<sub>`frag:2e69c7cb` · L178–188 · uses [`IsWeakChainDatum`](../../Objects/Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +114,7 @@ TODO(agent): one line saying what this block is.
 
 end StandardData
 ```
-<sub>`frag:de43e779` · L190–203 · uses [`integralAfter`](../../../Derivatives/Vacuum/IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-ab192b79), [`mem_integralAfter_of_mem_admissibleTranslations`](03-mem_integralAfter_of_mem_admissibleTranslations.md#frag-e6d11ba3), [`natCast_notMem_and_star_notMem_piNPlaces_of_ne`](02-natCast_notMem_and_star_notMem_piNPlaces_of_ne.md#frag-1f167741), [`piM_mul_star`](../../../Derivatives/Field/ChosenPlaces.lean/03-piM_mul_star-and-2-more.md#frag-dcf6a956), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13)</sub>
+<sub>`frag:de43e779` · L190–203 · uses [`integralAfter`](../../../Derivatives/Vacuum/IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-ab192b79), [`mem_integralAfter_of_mem_admissibleTranslations`](03-mem_integralAfter_of_mem_admissibleTranslations.md#frag-e6d11ba3), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`natCast_notMem_and_star_notMem_piNPlaces_of_ne`](02-natCast_notMem_and_star_notMem_piNPlaces_of_ne.md#frag-1f167741), [`piM_mul_star`](../../../Derivatives/Field/ChosenPlaces.lean/03-piM_mul_star-and-2-more.md#frag-dcf6a956), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`natCast_mem_iff_dvd`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/21-exists_natCast_mem-and-3-more.md#frag-e2ece18a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

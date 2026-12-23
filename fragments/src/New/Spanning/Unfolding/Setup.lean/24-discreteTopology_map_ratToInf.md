@@ -38,6 +38,8 @@ content_hash: 08ddbba70a3e
 
 **Depends on:**
 - [`Classes`](03-M-and-9-more.md#frag-3f23a102)
+- [`Filling`](02-Filling.md#frag-3ff070d0)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`classUnipotent`](13-translateByClassReps-and-5-more.md#frag-ff2f6d89)
 - [`ratToInf`](12-latticeBasis-and-9-more.md#frag-eca86254)
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -62,7 +64,7 @@ class c. The image of any subgroup `K` of 𝖴_c(M) at the infinite places (`rat
 lemma discreteTopology_map_ratToInf {c : S.Classes} (K : Subgroup (S.classUnipotent c)) :
     DiscreteTopology (Subgroup.map (S.ratToInf.domRestrict (S.classUnipotent c)) K) := by
 ```
-<sub>`frag:0023b4b7` · L671–674 · uses [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`classUnipotent`](13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`ratToInf`](12-latticeBasis-and-9-more.md#frag-eca86254)</sub>
+<sub>`frag:0023b4b7` · L671–674 · uses [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`classUnipotent`](13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`ratToInf`](12-latticeBasis-and-9-more.md#frag-eca86254)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ TODO(agent): one line saying what this block is.
   rintro ⟨_, u, hu, rfl⟩ hγ
   exact ⟨hγ, u, rfl⟩
 ```
-<sub>`frag:65bd4ad2` · L676–690 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`ratToInf`](12-latticeBasis-and-9-more.md#frag-eca86254), [`classUnipotent`](13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`finite_classUnipotent_inter_compact`](23-finite_classUnipotent_inter_compact.md#frag-3d5f4a4e)</sub>
+<sub>`frag:65bd4ad2` · L676–690 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ratToInf`](12-latticeBasis-and-9-more.md#frag-eca86254), [`Filling`](02-Filling.md#frag-3ff070d0), [`classUnipotent`](13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`finite_classUnipotent_inter_compact`](23-finite_classUnipotent_inter_compact.md#frag-3d5f4a4e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 0b6e5e097b53
 **Depends on:**
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`liftFn`](13-liftFn.md#frag-62711b29)
+- [`Modulus`](11-Modulus.md#frag-3acaf0aa)
 - [`reduction`, `places`](12-ResidueRing-and-5-more.md#frag-39eeed39)
 - [`cosetIndicator`](../../MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-3cc17f35) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`generator`](18-generator.md#frag-c5fea6a4)
@@ -71,7 +72,7 @@ lemma liftFn_single (x₀ : n → Ô E) :
     𝔪.liftFn (Pi.single (𝔪.reduction ∘ x₀) 1) =
       cosetIndicator 𝔪.places 𝔪.generator fun i : n ↦ x₀ i := by
 ```
-<sub>`frag:1a7d9c27` · L475–480 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`liftFn`](13-liftFn.md#frag-62711b29), [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39), [`cosetIndicator`](../../MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-3cc17f35), [`places`](12-ResidueRing-and-5-more.md#frag-06262d03), [`generator`](18-generator.md#frag-c5fea6a4)</sub>
+<sub>`frag:1a7d9c27` · L475–480 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`liftFn`](13-liftFn.md#frag-62711b29), [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39), [`cosetIndicator`](../../MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-3cc17f35), [`places`](12-ResidueRing-and-5-more.md#frag-06262d03), [`generator`](18-generator.md#frag-c5fea6a4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +117,7 @@ TODO(agent): one line saying what this block is.
         (mul_mem (idem_mem_Ô _) (x₀ i).property)
     rw [liftFn_apply, dite_eq_right hx, cosetIndicator, boxIndicator_apply, ite_eq_right h_not_mem]
 ```
-<sub>`frag:351cacfc` · L482–506 · uses [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`places`](12-ResidueRing-and-5-more.md#frag-06262d03), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39), [`generator`](18-generator.md#frag-c5fea6a4), [`reduction_idem_mul`](23-reduction_idem_mul-and-1-more.md#frag-fdd2e222), [`reduction_eq_zero_iff_generator_inv_mul_mem`](21-generator_mem-and-5-more.md#frag-c8bf7c14) +7 more</sub>
+<sub>`frag:351cacfc` · L482–506 · uses [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`places`](12-ResidueRing-and-5-more.md#frag-06262d03), [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39), [`generator`](18-generator.md#frag-c5fea6a4), [`reduction_idem_mul`](23-reduction_idem_mul-and-1-more.md#frag-fdd2e222) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

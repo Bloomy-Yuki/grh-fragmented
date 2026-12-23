@@ -37,9 +37,13 @@ content_hash: 164b3f4710f7
 **Source:** [`src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean` L261–282](../../../../../../src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean#L261-L282) · **File overview:** [AdmissibleEvaluation.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`latticeLift`](12-latticeLift.md#frag-5fa26a67)
+- [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`stackedStringMapFin`, `stackedStringMap`](../EdgePairEvaluation.lean/40-stackedStringMap-and-1-more.md#frag-26087194) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`mul_inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/08-signMatrix_one-and-3-more.md#frag-aa24ced3) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -76,7 +80,7 @@ these maps only move vectors of the strings. -/
 lemma conjTranspose_latticeLift_mulVec_stackedStringMapFin :
     (D.latticeLift P π u κ)ᴴ *ᵥ stackedStringMapFin Y Y' Y'' = 0 := by
 ```
-<sub>`frag:9540d362` · L261–270 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`latticeLift`](12-latticeLift.md#frag-5fa26a67), [`stackedStringMapFin`](../EdgePairEvaluation.lean/40-stackedStringMap-and-1-more.md#frag-26087194)</sub>
+<sub>`frag:9540d362` · L261–270 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`latticeLift`](12-latticeLift.md#frag-5fa26a67), [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +111,7 @@ TODO(agent): one line saying what this block is.
     vecToMatrix_matrixToVec]
   simp [Matrix.mul_assoc, conjTranspose_gradeZeroRows, h_vanish]
 ```
-<sub>`frag:fba0bf14` · L272–282 · uses [`stackedStringMap`](../EdgePairEvaluation.lean/40-stackedStringMap-and-1-more.md#frag-d489a311), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`mul_inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/08-signMatrix_one-and-3-more.md#frag-aa24ced3), [`formAdjoint_apply`](../../../../Lib/Weil/Periods/Grading.lean/28-formAdjoint_apply.md#frag-a194fdcf), [`stringMap`](../../../../Lib/Weil/Periods/Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68), [`stringReversal`](../../../../Lib/Weil/Periods/Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`New.reindex_equiv`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) +7 more</sub>
+<sub>`frag:fba0bf14` · L272–282 · uses [`stackedStringMap`](../EdgePairEvaluation.lean/40-stackedStringMap-and-1-more.md#frag-d489a311), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`mul_inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/08-signMatrix_one-and-3-more.md#frag-aa24ced3), [`formAdjoint_apply`](../../../../Lib/Weil/Periods/Grading.lean/28-formAdjoint_apply.md#frag-a194fdcf), [`stringMap`](../../../../Lib/Weil/Periods/Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

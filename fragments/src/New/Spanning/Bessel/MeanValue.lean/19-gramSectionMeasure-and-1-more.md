@@ -91,7 +91,7 @@ instance : SFinite (gramSectionMeasure 𝔰) := by
   unfold gramSectionMeasure
   infer_instance
 ```
-<sub>`frag:dd49ee9f` · L494–496 · uses [`gramSectionMeasure`](#frag-db8f0140)</sub>
+<sub>`frag:dd49ee9f` · L494–496 · uses [`gramSectionMeasure`](#frag-db8f0140), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

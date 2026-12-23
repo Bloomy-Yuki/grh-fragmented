@@ -42,6 +42,8 @@ content_hash: 39991bf52b3c
 - [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`freeAb`, `reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`PadicTest`](../../../PadicComparison/Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`onePointFunctor`](../../TorsionTheories.lean/02-onePointFunctor.md#frag-7a2e18ec) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`twoDiscs`, `tiltPointsSum`](05-tiltPointsSum-and-1-more.md#frag-b04fbd1d)
 - [`freeAb.desc`](../../Etale/Basic.lean/50-freeAb.desc.md#frag-c739d075) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`evalZero`](03-monoidAlg-and-4-more.md#frag-ebdc1ecd)
@@ -77,7 +79,7 @@ abbrev origin : freeAb X ⟶ freeAb twoDiscs :=
     congr
     simp
 ```
-<sub>`frag:cc85013d` · L134–144 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`twoDiscs`](05-tiltPointsSum-and-1-more.md#frag-b04fbd1d), [`freeAb.desc`](../../Etale/Basic.lean/50-freeAb.desc.md#frag-c739d075), [`evalZero`](03-monoidAlg-and-4-more.md#frag-ebdc1ecd)</sub>
+<sub>`frag:cc85013d` · L134–144 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`PadicTest`](../../../PadicComparison/Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`onePointFunctor`](../../TorsionTheories.lean/02-onePointFunctor.md#frag-7a2e18ec), [`twoDiscs`](05-tiltPointsSum-and-1-more.md#frag-b04fbd1d), [`freeAb.desc`](../../Etale/Basic.lean/50-freeAb.desc.md#frag-c739d075), [`evalZero`](03-monoidAlg-and-4-more.md#frag-ebdc1ecd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +103,7 @@ of the first part and sends those of the second to 0. -/
 abbrev projFirst : freeAb (tiltPointsSum B) ⟶ freeAb (tilt ⋙ reprBy (B ⟨true⟩)) :=
   freeAb.desc (fun | _, ⟨⟨true⟩, t⟩ => FreeAbelianGroup.of t | _, ⟨⟨false⟩, _⟩ => 0) (by bound)
 ```
-<sub>`frag:ec6468e2` · L147–150 · uses [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`tiltPointsSum`](05-tiltPointsSum-and-1-more.md#frag-0263d9a5), [`tilt`](../../../PadicComparison/Descent/TestCategory.lean/17-tilt.md#frag-cedda30f), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`freeAb.desc`](../../Etale/Basic.lean/50-freeAb.desc.md#frag-c739d075)</sub>
+<sub>`frag:ec6468e2` · L147–150 · uses [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`tiltPointsSum`](05-tiltPointsSum-and-1-more.md#frag-0263d9a5), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`tilt`](../../../PadicComparison/Descent/TestCategory.lean/17-tilt.md#frag-cedda30f), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`freeAb.desc`](../../Etale/Basic.lean/50-freeAb.desc.md#frag-c739d075)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +127,7 @@ TODO(agent): one line saying what this block is.
 abbrev oneSub : freeAb (tiltPointsSum B) ⟶ freeAb (tiltPointsSum B) :=
   freeAb.desc (fun _ x ↦ .of x - .of ⟨x.fst, ⟨Δ x.fst ≫ x.2.down⟩⟩) (by bound)
 ```
-<sub>`frag:97a1b8fa` · L153–156 · uses [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`tiltPointsSum`](05-tiltPointsSum-and-1-more.md#frag-0263d9a5), [`freeAb.desc`](../../Etale/Basic.lean/50-freeAb.desc.md#frag-c739d075)</sub>
+<sub>`frag:97a1b8fa` · L153–156 · uses [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`tiltPointsSum`](05-tiltPointsSum-and-1-more.md#frag-0263d9a5), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`freeAb.desc`](../../Etale/Basic.lean/50-freeAb.desc.md#frag-c739d075)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

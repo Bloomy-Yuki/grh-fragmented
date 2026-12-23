@@ -44,7 +44,7 @@ content_hash: 47c7fafea318
 - [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`DualVector`](13-DualVector-and-1-more.md#frag-ce061f77)
 - [`levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
-- [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`algFormRep`, `Space.weightRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`lastPathColumns`, `lastPathDetExp`](../LastPath.lean/12-lastPathColumns-and-1-more.md#frag-95648e61) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`levelY`](../../../UpperBound/Objects/Rows.lean/21-levelY.md#frag-3dee62af) · `src/New/UpperBound/Objects/Rows.lean`
 - [`deltaForm`](../../../../Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean/16-deltaForm.md#frag-8319cd9d) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
@@ -82,7 +82,7 @@ def lastPathDelta :
   deltaForm stdEmbFin
     ((stdSpace D.E (D.Y D.m)).weightRep (D.lastPathColumns false) (D.lastPathDetExp false 0)) 1 x v
 ```
-<sub>`frag:66559ec2` · L538–547 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`DualVector`](13-DualVector-and-1-more.md#frag-ce061f77), [`levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) +7 more</sub>
+<sub>`frag:66559ec2` · L538–547 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`DualVector`](13-DualVector-and-1-more.md#frag-ce061f77), [`levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +105,7 @@ TODO(agent): one line saying what this block is.
 def lastPathConjDelta : D.GridForm false 0 D.m :=
   (D.lastPathToAlgForm false).symm (lastPathDelta ϑ x v).val
 ```
-<sub>`frag:540087c8` · L550–552 · uses [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8), [`lastPathToAlgForm`](../LastPath.lean/21-lastPathToAlgForm.md#frag-c13a55bf), [`lastPathDelta`](#frag-66559ec2)</sub>
+<sub>`frag:540087c8` · L550–552 · uses [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`lastPathToAlgForm`](../LastPath.lean/21-lastPathToAlgForm.md#frag-c13a55bf), [`lastPathDelta`](#frag-66559ec2), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

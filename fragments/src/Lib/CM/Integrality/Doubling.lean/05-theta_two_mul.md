@@ -37,6 +37,7 @@ content_hash: 8c889237291f
 
 **Depends on:**
 - [`θ`, `translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`theta_add_mul_theta_sub`](../../Sigma/ThetaSections.lean/16-theta_add_mul_theta_sub.md#frag-e8da7562) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`sigma_sq_eq_translatedX_mul_theta_sq`](../../Sigma/ThetaSections.lean/21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`theta_zero`](../../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-78e1a34a) · `src/Lib/CM/Sigma/ThetaSections.lean`
@@ -58,7 +59,7 @@ TODO(agent): one line saying what this block is.
 `θ(2 z) = θ(z) ^ 4 - σ(z) ^ 4`. -/
 lemma theta_two_mul (z : ℂ) : C.θ (2 * z) = C.θ z ^ 4 - C.σ z ^ 4 := by
 ```
-<sub>`frag:98caa7cb` · L140–142 · uses [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
+<sub>`frag:98caa7cb` · L140–142 · uses [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +89,7 @@ TODO(agent): one line saying what this block is.
   rw [sub_self, theta_zero, mul_one, ← two_mul] at h_add
   linear_combination h_add + C.σ z ^ 2 * hσ
 ```
-<sub>`frag:482e44a0` · L144–153 · uses [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`theta_add_mul_theta_sub`](../../Sigma/ThetaSections.lean/16-theta_add_mul_theta_sub.md#frag-e8da7562), [`sigma_sq_eq_translatedX_mul_theta_sq`](../../Sigma/ThetaSections.lean/21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8), [`theta_zero`](../../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-78e1a34a)</sub>
+<sub>`frag:482e44a0` · L144–153 · uses [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`theta_add_mul_theta_sub`](../../Sigma/ThetaSections.lean/16-theta_add_mul_theta_sub.md#frag-e8da7562), [`sigma_sq_eq_translatedX_mul_theta_sq`](../../Sigma/ThetaSections.lean/21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8), [`theta_zero`](../../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-78e1a34a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -71,6 +71,7 @@ content_hash: a94b851544fb
 - [`stdAddChar`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`stdAddChar_inv_two_mul_add_star`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/20-f_inv_two_mul_add_star-and-1-more.md#frag-c63000db) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`atPlaces_eq_one_of_mem_trivialOn`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/07-atPlaces_eq_one_of_mem_trivialOn.md#frag-42ca4dd5) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
+- [`IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing`](10-IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing.md#frag-d98895cf)
 
 **Used by:**
 - [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched`](19-New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched.md#frag-dc068af8)
@@ -202,7 +203,7 @@ TODO(agent): one line saying what this block is.
     simpa [Ψ₀, atPlaces_eq_one_of_mem_trivialOn hg, h_components] using! (hΛ_shear T (1, g) w).2
   · exact (hΛ_eq T _ h_frame).trans (h_coeff T (eq_neg_of_add_eq_zero_left hT) hP g hg)
 ```
-<sub>`frag:35004703` · L457–505 · uses [`exists_linear_centreCoeff`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/24-exists_linear_centreCoeff.md#frag-fdd03d7b), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-aa8be911), [`semilocalChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/16-semilocalChar.md#frag-78573179), [`adaptedFrame`](../../../../Lib/Weil/MixedModel/Slices.lean/20-adaptedFrame.md#frag-f66309bc), [`SplitTameChar.readsAt`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/12-SplitTameChar.readsAt.md#frag-1d478c15), [`invDifferentIdele`](../../../../Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean/08-invDifferentIdele.md#frag-fa6af458), [`toAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) +19 more</sub>
+<sub>`frag:35004703` · L457–505 · uses [`exists_linear_centreCoeff`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/24-exists_linear_centreCoeff.md#frag-fdd03d7b), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-aa8be911), [`semilocalChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/16-semilocalChar.md#frag-78573179), [`adaptedFrame`](../../../../Lib/Weil/MixedModel/Slices.lean/20-adaptedFrame.md#frag-f66309bc), [`SplitTameChar.readsAt`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/12-SplitTameChar.readsAt.md#frag-1d478c15), [`invDifferentIdele`](../../../../Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean/08-invDifferentIdele.md#frag-fa6af458), [`toAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) +20 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

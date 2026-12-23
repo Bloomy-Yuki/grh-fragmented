@@ -37,8 +37,10 @@ content_hash: 9e8bcb6081f9
 
 **Depends on:**
 - [`Shape.BesselIndex`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`leadingMinor`, `Shape.Form.frameGram`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`map_splitGram_latticeMiddle`](../../Unfolding/BesselLevelStructure.lean/02-map_splitGram_latticeMiddle-and-2-more.md#frag-60168097) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 
 **Used by:**
@@ -64,7 +66,7 @@ lemma leadingMinor_frameGram_map {R R' : Type} [CommRing R] [CommRing R'] (φ : 
     ← S.map_splitGram_latticeMiddle φ, ← Matrix.map_mul, RingHom.mapMatrix_apply, submatrix_map,
     submatrix_map]
 ```
-<sub>`frag:ca8fc8f6` · L57–65 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`Shape.Form.frameGram`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385), [`map_splitGram_latticeMiddle`](../../Unfolding/BesselLevelStructure.lean/02-map_splitGram_latticeMiddle-and-2-more.md#frag-60168097)</sub>
+<sub>`frag:ca8fc8f6` · L57–65 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape.Form.frameGram`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385), [`map_splitGram_latticeMiddle`](../../Unfolding/BesselLevelStructure.lean/02-map_splitGram_latticeMiddle-and-2-more.md#frag-60168097)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

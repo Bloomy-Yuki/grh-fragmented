@@ -37,8 +37,10 @@ Index bounds add under union of families: if $y$ has index at most $\delta$ and 
 
 **Depends on:**
 - [`IndexLe`](10-IndexLe.md#frag-7586ec63)
+- [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`indexLe_card_mul`](15-indexLe_card_mul.md#frag-c2b61f03)
 <!-- /frag:links -->
 
 <a id="frag-99274a89"></a>
@@ -55,7 +57,7 @@ union `Sum.elim y y'` has index at most `δ + δ'`. -/
 lemma IndexLe.sumElim {y : S → V} {y' : S' → V} {δ δ' : ℝ} (hy : L.IndexLe y δ)
     (hy' : L.IndexLe y' δ') : L.IndexLe (Sum.elim y y') (δ + δ') := by
 ```
-<sub>`frag:99274a89` · L227–230 · uses [`IndexLe`](10-IndexLe.md#frag-7586ec63)</sub>
+<sub>`frag:99274a89` · L227–230 · uses [`IndexLe`](10-IndexLe.md#frag-7586ec63), [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

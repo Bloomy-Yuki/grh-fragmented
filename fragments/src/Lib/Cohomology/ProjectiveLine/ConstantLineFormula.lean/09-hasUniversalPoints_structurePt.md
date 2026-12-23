@@ -40,6 +40,7 @@ content_hash: 521edb22cb6d
 - [`Comparison.restrict`](../../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`TestOver.restrictScalars`, `TestOver.structurePt`](08-TestOver.restrictScalars-and-1-more.md#frag-18927a53)
 - [`Theory.locallyConstant`](../../TorsionTheories.lean/31-Theory.locallyConstant.md#frag-2195e6c8) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`HasUniversalPoints`](../../Etale/BijectiveComparisons.lean/43-HasUniversalPoints.md#frag-3f5593a0) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`CommAlg.homOfRingHom`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-28d0a24e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`locConstCoeff`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -67,7 +68,7 @@ lemma hasUniversalPoints_structurePt :
       Theory.locallyConstant.functor).HasUniversalPoints
       (TestOver.structurePt A k) := by
 ```
-<sub>`frag:fe337466` · L262–269 · uses [`Comparison.restrict`](../../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`TestOver.restrictScalars`](08-TestOver.restrictScalars-and-1-more.md#frag-18927a53), [`Theory.locallyConstant`](../../TorsionTheories.lean/31-Theory.locallyConstant.md#frag-2195e6c8), [`TestOver.structurePt`](08-TestOver.restrictScalars-and-1-more.md#frag-04838300)</sub>
+<sub>`frag:fe337466` · L262–269 · uses [`Comparison.restrict`](../../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`TestOver.restrictScalars`](08-TestOver.restrictScalars-and-1-more.md#frag-18927a53), [`Theory.locallyConstant`](../../TorsionTheories.lean/31-Theory.locallyConstant.md#frag-2195e6c8), [`TestOver.structurePt`](08-TestOver.restrictScalars-and-1-more.md#frag-04838300), [`HasUniversalPoints`](../../Etale/BijectiveComparisons.lean/43-HasUniversalPoints.md#frag-3f5593a0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

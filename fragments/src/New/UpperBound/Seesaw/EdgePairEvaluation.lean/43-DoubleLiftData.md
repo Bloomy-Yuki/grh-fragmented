@@ -37,6 +37,8 @@ content_hash: 6edbe0900827
 
 **Depends on:**
 - [`HasConsecutiveStrings`](42-HasConsecutiveStrings.md#frag-5d321dd4)
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`GradeZeroPart`](32-GradeZeroPart.md#frag-85d27978)
 - [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`Exchange.hyperbolicSum`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
@@ -51,9 +53,22 @@ content_hash: 6edbe0900827
 - [`hyperbolicSigns`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`G.neg`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/27-G.neg.md#frag-fe0269a3) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`stackedStringMap`](40-stackedStringMap-and-1-more.md#frag-d489a311)
+- [`G.adeleMatrix`](../../../../Lib/Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`liftVector`](../AdmissibleEvaluation.lean/10-liftVector-and-4-more.md#frag-4cc88ede) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`liftVector`, `LiftsNeighbours`, `MatchesDenominators`, `neighbourLift`](../AdmissibleEvaluation.lean/10-liftVector-and-4-more.md#frag-4cc88ede) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`latticeLift`](../AdmissibleEvaluation.lean/12-latticeLift.md#frag-5fa26a67) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`conjTranspose_latticeLift_mulVec_stackedStringMapFin`](../AdmissibleEvaluation.lean/13-conjTranspose_latticeLift_mulVec_stackedStringMapFin.md#frag-9540d362) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`latticeLift_eq_latticeUnitary_add_isotropic`](../AdmissibleEvaluation.lean/14-latticeLift_eq_latticeUnitary_add_isotropic.md#frag-b77d72f3) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`isIntMatrix_latticeLift`](../AdmissibleEvaluation.lean/15-isIntMatrix_latticeLift.md#frag-be3d6a58) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`zeroTermLattice_splitting_eq`](../AdmissibleEvaluation.lean/16-zeroTermLattice_splitting_eq.md#frag-a7f7472b) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`evalAt_liftVector_eq_zero`](../AdmissibleEvaluation.lean/17-evalAt_liftVector_eq_zero.md#frag-e458e0ee) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`evalAt_neighbourLift_eq_zero`](../AdmissibleEvaluation.lean/18-evalAt_neighbourLift_eq_zero.md#frag-d2f55eb3) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`conjTranspose_latticeLift_mulVec_mem`](../AdmissibleEvaluation.lean/19-conjTranspose_latticeLift_mulVec_mem.md#frag-8e078c35) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`latticeUnitary_mulVec_conjTranspose_latticeLift_mulVec`](../AdmissibleEvaluation.lean/20-latticeUnitary_mulVec_conjTranspose_latticeLift_mulVec.md#frag-a8dbb6de) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`conjTranspose_iFin_mulVec_mem`](../AdmissibleEvaluation.lean/21-conjTranspose_iFin_mulVec_mem.md#frag-6a1dd367) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`exists_finEval_finHeisenbergOp_vacElem`](../AdmissibleEvaluation.lean/22-exists_finEval_finHeisenbergOp_vacElem.md#frag-4f045daa) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
+- [`exists_zeroTermFin_splitting_vacElem_eq_sum`](../AdmissibleEvaluation.lean/23-exists_zeroTermFin_splitting_vacElem_eq_sum.md#frag-66a488d0) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
 - [`isAdmissibleEval_finEval`](../AdmissibleEvaluation.lean/24-isAdmissibleEval_finEval.md#frag-d7f28c65) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
 - [`even_length_middle`](44-even_length_middle.md#frag-aea786dc)
 - [`even_gradeOf`](45-even_gradeOf.md#frag-207497b8)
@@ -115,7 +130,7 @@ structure DoubleLiftData extends HasConsecutiveStrings Y Y' Y'' where
     stackedStringMap Y Y' Y'' (zeroPart.index a) l = ∑ k : q, if l = gradeOne k then
       toAdele (zeroPart.incl (zeroPart.index a) (Sum.inl (Sum.inr k)) * Y'.genericConst) else 0
 ```
-<sub>`frag:f20b85be` · L845–874 · uses [`HasConsecutiveStrings`](42-HasConsecutiveStrings.md#frag-5d321dd4), [`GradeZeroPart`](32-GradeZeroPart.md#frag-85d27978), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`Exchange.hyperbolicSum`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`gradeOf`](../../../../Lib/Weil/Periods/Grading.lean/04-gradeOf.md#frag-87d30951), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.det`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc) +7 more</sub>
+<sub>`frag:f20b85be` · L845–874 · uses [`HasConsecutiveStrings`](42-HasConsecutiveStrings.md#frag-5d321dd4), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GradeZeroPart`](32-GradeZeroPart.md#frag-85d27978), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`Exchange.hyperbolicSum`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`gradeOf`](../../../../Lib/Weil/Periods/Grading.lean/04-gradeOf.md#frag-87d30951) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

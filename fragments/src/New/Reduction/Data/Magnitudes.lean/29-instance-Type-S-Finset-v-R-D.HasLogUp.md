@@ -40,6 +40,8 @@ $$\Big|\sum_{y\in S}v_y\Big|\le e^{l+l'}.$$
 
 **Depends on:**
 - [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c)
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-2425df5c)
 - [`hasLogUpper_of_abs_le`](18-hasLogUpper_of_abs_le-and-1-more.md#frag-0214d6a4)
 
@@ -68,7 +70,7 @@ instance {κ : Type*} {S : Finset κ} {v : κ → ℝ} [D.HasLogUpper #S l]
       _ = #S * exp l' := by simp
   exact hasLogUpper_of_abs_le h_sum
 ```
-<sub>`frag:f4adb50a` · L624–635 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-2425df5c), [`hasLogUpper_of_abs_le`](18-hasLogUpper_of_abs_le-and-1-more.md#frag-0214d6a4)</sub>
+<sub>`frag:f4adb50a` · L624–635 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-2425df5c), [`hasLogUpper_of_abs_le`](18-hasLogUpper_of_abs_le-and-1-more.md#frag-0214d6a4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: e92ab092942a
 
 **Depends on:**
 - [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353) · `src/Lib/General/LinearAlgebra/MatricesNearIdentity.lean`
 - [`subOnePair`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
 - [`noncompactPart`](02-noncompactPart.md#frag-c0bb9c9e)
@@ -73,7 +75,7 @@ lemma IsLaplaceDatum.norm_intDiagonal_mul_subOnePair_sq_le (hj : IsLaplaceDatum 
     ‖intDiagonal (offBlockIndicator e) * (subOnePair j s).1‖ ^ 2 ≤
       6 * (‖noncompactPart ε (j s).1‖ ^ 2 + ‖noncompactPart η (j s).2‖ ^ 2) := by
 ```
-<sub>`frag:fac010c9` · L588–600 · uses [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a), [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353), [`subOnePair`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535), [`noncompactPart`](02-noncompactPart.md#frag-c0bb9c9e)</sub>
+<sub>`frag:fac010c9` · L588–600 · uses [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353), [`subOnePair`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535), [`noncompactPart`](02-noncompactPart.md#frag-c0bb9c9e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +121,7 @@ TODO(agent): one line saying what this block is.
     rw [← sub_eq_zero, ← sub_re, ← hj.re_phase_eq_zero s, ← hj.phase_eq s, phase]
   exact le_of_mul_le_mul_left (by linarith) (zero_lt_one.trans_le hB)
 ```
-<sub>`frag:ba1e8ee4` · L602–627 · uses [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353), [`subOnePair`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535), [`noncompactPart`](02-noncompactPart.md#frag-c0bb9c9e), [`norm_sq_add_re_trace_le`](04-norm_sq_add_re_trace_le.md#frag-e62cb03f), [`_root_.New.HCParam.phase`](../SteepParameters.lean/03-_root_.New.HCParam.phase.md#frag-3183250d)</sub>
+<sub>`frag:ba1e8ee4` · L602–627 · uses [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353), [`subOnePair`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`noncompactPart`](02-noncompactPart.md#frag-c0bb9c9e), [`norm_sq_add_re_trace_le`](04-norm_sq_add_re_trace_le.md#frag-e62cb03f), [`_root_.New.HCParam.phase`](../SteepParameters.lean/03-_root_.New.HCParam.phase.md#frag-3183250d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

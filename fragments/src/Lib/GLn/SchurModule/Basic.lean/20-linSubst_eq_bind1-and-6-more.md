@@ -52,14 +52,16 @@ content_hash: e0361a518cef
 - [`fockInner_detTwist_pos`](../../../Weil/Fock/OscillatorPair.lean/19-fockInner_detTwist_pos.md#frag-138cce75) · `src/Lib/Weil/Fock/OscillatorPair.lean`
 - [`polyAction`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/05-P-and-9-more.md#frag-40623704) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`symPowMatrix_map`](23-symPowMatrix_map.md#frag-40142a4f)
+- [`FrobeniusCycle.sum_mem_Icc_of_coeff_polyAction_powerPacking`](../../../../New/UpperBound/ElementaryDivisors/DefectCount.lean/17-FrobeniusCycle.sum_mem_Icc_of_coeff_polyAction_powerPacking.md#frag-94db10fc) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
 - [`New.mul_sum_exponentOf`](../../../../New/UpperBound/ElementaryDivisors/Depth.lean/30-New.mul_sum_exponentOf.md#frag-71847026) · `src/New/UpperBound/ElementaryDivisors/Depth.lean`
 - [`exists_isEdgePairing`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/28-exists_isEdgePairing.md#frag-f03cdcb1) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
 - [`substitutionOperator_mem`](../../../../New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean/15-substitutionOperator_mem.md#frag-5509b6e9) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
+- [`abs_defect_sub_mul_le_one`](../../../../New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean/29-abs_defect_sub_mul_le_one.md#frag-345728cb) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
 - [`eq_top_of_eval_monomial`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/19-eq_top_of_eval_monomial.md#frag-670b4c18) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
-- [`coeff_linSubst_monomial_eq_zero`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/06-coeff_linSubst_monomial_eq_zero.md#frag-826ef30d) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
 - [`exists_equiv_schur_one_row_eq_symPowMatrix`](../SchurMatrix.lean/41-exists_equiv_schur_one_row_eq_symPowMatrix.md#frag-8202d604) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
-- [`schurMap_apply_monomial`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/22-schurMap_apply_monomial.md#frag-907d6242) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
+- [`coeff_linSubst_monomial_eq_zero`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/06-coeff_linSubst_monomial_eq_zero.md#frag-826ef30d) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
 - [`polyAction_polyOfCoeffs`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/16-polyAction_polyOfCoeffs.md#frag-e1264eda) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`schurMap_apply_monomial`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/22-schurMap_apply_monomial.md#frag-907d6242) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
 <!-- /frag:links -->
 
 <a id="frag-95dc2d1f"></a>
@@ -194,7 +196,7 @@ lemma Monomials.isHomogeneous_linSubst : (linSubst A (monomial α 1)).IsHomogene
   simpa only [one_mul] using
     (isHomogeneous_monomial (1 : R) α.degree_eq).aeval _ Aᵀ.toMvPolynomial_isHomogeneous
 ```
-<sub>`frag:99ba0b1f` · L559–562 · uses [`linSubst`](16-weylGramOver-and-3-more.md#frag-a4ccc598), [`linSubst_eq_bind₁`](#frag-95dc2d1f), [`Monomials.degree_eq`](#frag-2c9e0a25)</sub>
+<sub>`frag:99ba0b1f` · L559–562 · uses [`linSubst`](16-weylGramOver-and-3-more.md#frag-a4ccc598), [`Monomials`](19-Monomials.md#frag-2863462c), [`linSubst_eq_bind₁`](#frag-95dc2d1f), [`Monomials.degree_eq`](#frag-2c9e0a25)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

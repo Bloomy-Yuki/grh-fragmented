@@ -37,6 +37,7 @@ content_hash: 390901d5a135
 
 **Depends on:**
 - [`idem`](69-idem.md#frag-2ebffc9e)
+- [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)
 
 **Used by:**
 - [`map_evalAt_cutGL`](../../Unitary/ComponentsAndBlockSums.lean/02-map_evalAt_cutGL-and-3-more.md#frag-44f44a92) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -107,7 +108,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma idem_mul_self : idem S * idem S = idem S := by aesop
 ```
-<sub>`frag:ab93dae5` · L1057–1057 · uses [`idem`](69-idem.md#frag-2ebffc9e)</sub>
+<sub>`frag:ab93dae5` · L1057–1057 · uses [`idem`](69-idem.md#frag-2ebffc9e), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +129,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma idem_compl : idem Sᶜ = 1 - idem S := by aesop
 ```
-<sub>`frag:1ad00dcd` · L1060–1060 · uses [`idem`](69-idem.md#frag-2ebffc9e)</sub>
+<sub>`frag:1ad00dcd` · L1060–1060 · uses [`idem`](69-idem.md#frag-2ebffc9e), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

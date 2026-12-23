@@ -37,8 +37,8 @@ content_hash: 09fa5f2df403
 **Source:** [`src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean` L105–120](../../../../../../src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean#L105-L120) · **File overview:** [DerivativeCocycles.lean](README.md)
 
 **Depends on:**
+- [`Ω`, `ClosurePlace`, `DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`Ω`, `DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`cycloGalGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`cyclotomicCharMod_eq_one_iff`](../../../ClassField/Places/DecompositionCyclotomic.lean/11-cyclotomicCharMod_eq_one_iff.md#frag-5de03c8e) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`ext`](../../../ClassField/GaloisCohomology/KummerCyclicClasses.lean/02-ext.md#frag-330b9a07) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
@@ -66,7 +66,7 @@ lemma mem_cycloGalGroup_of_mem_inertiaGroup [NeZero M] (hg : g ∈ inertiaGroup 
     (ha : B a = 1) (hM : m * a = M) (hgm : g ∈ cycloGalGroup m) :
     g ∈ cycloGalGroup M := by
 ```
-<sub>`frag:043fc7e3` · L105–109 · uses [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cycloGalGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298)</sub>
+<sub>`frag:043fc7e3` · L105–109 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`cycloGalGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +96,7 @@ TODO(agent): one line saying what this block is.
   rw [val_toMul_galUnitsRep]
   exact inertia_fixes_root_of_unit hg ha rfl h_unit h_fix_val
 ```
-<sub>`frag:e48b6bdb` · L111–120 · uses [`cyclotomicCharMod_eq_one_iff`](../../../ClassField/Places/DecompositionCyclotomic.lean/11-cyclotomicCharMod_eq_one_iff.md#frag-5de03c8e), [`ext`](../../../ClassField/GaloisCohomology/KummerCyclicClasses.lean/02-ext.md#frag-330b9a07), [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`val_toMul_galUnitsRep`](02-mem_principalUnits_iff-and-1-more.md#frag-5cf5ce6d), [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`inertia_fixes_root_of_unit`](../../../ClassField/Places/TameInertia.lean/03-inertia_fixes_root_of_unit.md#frag-2d396de0)</sub>
+<sub>`frag:e48b6bdb` · L111–120 · uses [`cyclotomicCharMod_eq_one_iff`](../../../ClassField/Places/DecompositionCyclotomic.lean/11-cyclotomicCharMod_eq_one_iff.md#frag-5de03c8e), [`ext`](../../../ClassField/GaloisCohomology/KummerCyclicClasses.lean/02-ext.md#frag-330b9a07), [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`val_toMul_galUnitsRep`](02-mem_principalUnits_iff-and-1-more.md#frag-5cf5ce6d), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`inertia_fixes_root_of_unit`](../../../ClassField/Places/TameInertia.lean/03-inertia_fixes_root_of_unit.md#frag-2d396de0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,12 +37,14 @@ content_hash: 888cacc283d7
 
 **Depends on:**
 - [`embFin`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`coe_embFin`](05-coe_embFin-and-1-more.md#frag-e9e9be6f)
 
 **Used by:**
 - [`ratEmbed_injective`](07-ratEmbed_injective.md#frag-d04b831c)
 - [`integral_quotMeasure_eq_classSum`](../../Reduction/DefiniteClassSums.lean/12-integral_quotMeasure_eq_classSum.md#frag-5be3235c) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
+- [`exists_classIntegral_eq`](../../TraceFormula/TraceComparison.lean/11-exists_classIntegral_eq.md#frag-17097c80) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 <!-- /frag:links -->
 
 <a id="frag-6416660c"></a>
@@ -58,7 +60,7 @@ content_hash: 888cacc283d7
 instance fact_embFin_injective : Fact (Injective V.embFin) :=
   ⟨by simp [Injective, Gf.val_ext_iff, coe_embFin, GeneralLinearGroup.ext_iff]⟩
 ```
-<sub>`frag:6416660c` · L109–111 · uses [`embFin`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`coe_embFin`](05-coe_embFin-and-1-more.md#frag-e9e9be6f)</sub>
+<sub>`frag:6416660c` · L109–111 · uses [`embFin`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`coe_embFin`](05-coe_embFin-and-1-more.md#frag-e9e9be6f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

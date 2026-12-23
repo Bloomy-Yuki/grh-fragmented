@@ -41,7 +41,9 @@ content_hash: 748b2e876783
 - [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`landsIn_iff_mem`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-deb58cd8) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsInfinitesimal`, `tangentCoords`, `isSqZeroExt_fstHom`, `IsSqZeroExt`](03-IsSqZeroExt-and-5-more.md#frag-b5de6580)
+- [`existsUnique_tangentCoords_eq`](14-existsUnique_tangentCoords_eq.md#frag-058a69c8)
 - [`IsInfinitesimal.smul`](12-IsInfinitesimal.smul-and-1-more.md#frag-25537027)
+- [`map_tangentCoords_eq_zero`](16-map_tangentCoords_eq_zero.md#frag-4835384b)
 - [`map`](../../../General/Geometry/PointsOfProperSchemes.lean/02-map.md#frag-57e53949) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
 - [`tangentCoords_comp`](15-tangentCoords_comp.md#frag-21345e70)
 - [`IsLieChart.of_isEtaleChart`](19-IsLieChart.of_isEtaleChart.md#frag-4f6d1388)
@@ -161,7 +163,7 @@ TODO(agent): one line saying what this block is.
       simp [funext_iff, dotProduct]
     simpa using h_split
 ```
-<sub>`frag:ddae1a81` · L445–512 · uses [`exists_isEtaleChart`](09-exists_isEtaleChart.md#frag-8923b931), [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`landsIn_iff_mem`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-deb58cd8), [`IsInfinitesimal`](03-IsSqZeroExt-and-5-more.md#frag-b5de6580), [`tangentCoords`](03-IsSqZeroExt-and-5-more.md#frag-9afe63fa), [`isSqZeroExt_fstHom`](03-IsSqZeroExt-and-5-more.md#frag-b80f032e), [`IsSqZeroExt`](03-IsSqZeroExt-and-5-more.md#frag-f31fe955), [`IsInfinitesimal.smul`](12-IsInfinitesimal.smul-and-1-more.md#frag-25537027) +3 more</sub>
+<sub>`frag:ddae1a81` · L445–512 · uses [`exists_isEtaleChart`](09-exists_isEtaleChart.md#frag-8923b931), [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`landsIn_iff_mem`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-deb58cd8), [`IsInfinitesimal`](03-IsSqZeroExt-and-5-more.md#frag-b5de6580), [`tangentCoords`](03-IsSqZeroExt-and-5-more.md#frag-9afe63fa), [`existsUnique_tangentCoords_eq`](14-existsUnique_tangentCoords_eq.md#frag-058a69c8), [`isSqZeroExt_fstHom`](03-IsSqZeroExt-and-5-more.md#frag-b80f032e), [`IsSqZeroExt`](03-IsSqZeroExt-and-5-more.md#frag-f31fe955) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,10 +37,11 @@ content_hash: 7a742336187d
 **Source:** [`src/Lib/ClassField/Local/ArtinMap.lean` L686–739](../../../../../../src/Lib/ClassField/Local/ArtinMap.lean#L686-L739) · **File overview:** [ArtinMap.lean](README.md)
 
 **Depends on:**
-- [`IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`IsFrob`, `IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`FinPlace.q`, `LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localArtin`](../../GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
-- [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`isLocalGalois_and_residueCard_eq_and_isUniformiser`](../../Places/DecompositionCompletion.lean/24-isLocalGalois_and_residueCard_eq_and_isUniformiser.md#frag-15e14453) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_isFrob_localArtin_eq_inv`](21-exists_isFrob_localArtin_eq_inv.md#frag-0db00502)
@@ -62,6 +63,7 @@ content_hash: 7a742336187d
 
 **Used by:**
 - [`exists_localArtin_eq_of_mem_inertiaGroup`, `exists_localArtin_eq_of_isFrob`, `exists_localArtin_eq`](24-exists_localArtin_eq_of_mem_inertiaGroup-and-2-more.md#frag-987ba4ce)
+- [`avatarCompatAt_of_type_eq_zero`](../../../PadicHodge/Characters.lean/49-avatarCompatAt_of_type_eq_zero.md#frag-e93235d4) · `src/Lib/PadicHodge/Characters.lean`
 - [`normalizingAvatar_eq_of_isFrob_inv`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/31-normalizingAvatar_eq_of_isFrob_inv.md#frag-37817735) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 <!-- /frag:links -->
 
@@ -83,7 +85,7 @@ lemma exists_localArtin_eq_of_isFrob_pow {g : Γ} {n : ℕ} (hg : IsFrob A (w.q 
     ∃ x : (LocField w)ˣ, v x.val = exp (-(n : ℤ)) ∧
       localArtin Γ A w x = (⟨g, inv_mem_iff.mp hg.left⟩ : decompGroup Γ A) := by
 ```
-<sub>`frag:ff63a9f8` · L686–693 · uses [`IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`localArtin`](../../GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5)</sub>
+<sub>`frag:ff63a9f8` · L686–693 · uses [`IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`localArtin`](../../GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -148,7 +150,7 @@ TODO(agent): one line saying what this block is.
       abelianLift ψ σ = abelianLift χ σ := h.denseRange_localArtin.eq mem_E
   exact (agree s).symm.trans (ψ_unr s s_mem)
 ```
-<sub>`frag:ca0e4062` · L695–739 · uses [`isLocalGalois_and_residueCard_eq_and_isUniformiser`](../../Places/DecompositionCompletion.lean/24-isLocalGalois_and_residueCard_eq_and_isUniformiser.md#frag-15e14453), [`IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`localArtin`](../../GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`exists_isFrob_localArtin_eq_inv`](21-exists_isFrob_localArtin_eq_inv.md#frag-0db00502), [`v_uniformizer`](../../../Adelic/Adeles/Basic.lean/07-v_uniformizer.md#frag-918d1e87), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) +20 more</sub>
+<sub>`frag:ca0e4062` · L695–739 · uses [`isLocalGalois_and_residueCard_eq_and_isUniformiser`](../../Places/DecompositionCompletion.lean/24-isLocalGalois_and_residueCard_eq_and_isUniformiser.md#frag-15e14453), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`localArtin`](../../GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635) +23 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

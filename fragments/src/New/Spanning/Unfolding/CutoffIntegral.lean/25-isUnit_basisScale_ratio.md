@@ -38,6 +38,7 @@ content_hash: e545436d3da7
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`M`](../Setup.lean/03-M-and-9-more.md#frag-0472cb5f) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -67,7 +68,7 @@ lemma isUnit_basisScale_ratio (a : Fin 𝔰.ϱ) :
       (S.M : ℂ) / S.basisScale v (inl a) * S.basisScale v j := by
   simp [Nat.Prime.ne_zero, Pi.isUnit_iff]
 ```
-<sub>`frag:7c61258a` · L544–552 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`M`](../Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`basisScale`](../Setup.lean/04-reduction-and-4-more.md#frag-8deece9e)</sub>
+<sub>`frag:7c61258a` · L544–552 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`M`](../Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`basisScale`](../Setup.lean/04-reduction-and-4-more.md#frag-8deece9e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

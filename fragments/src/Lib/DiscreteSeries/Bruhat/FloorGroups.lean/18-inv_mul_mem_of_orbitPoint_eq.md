@@ -37,15 +37,20 @@ content_hash: 627d61943c51
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean` L332–347](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean#L332-L347) · **File overview:** [FloorGroups.lean](README.md)
 
 **Depends on:**
+- [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`orbitPoint`](03-orbitPoint.md#frag-fcd4bf3c)
 - [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`mem_partialUnitriangularGroup_succ_iff`](17-mem_partialUnitriangularGroup_succ_iff.md#frag-faab3b29)
 - [`orbitPoint_eq_iff`](16-orbitPoint_eq_iff-and-1-more.md#frag-a86eef13)
 
 **Used by:**
+- [`exists_eq_mul_floorWeyl_mul_of_mem_intGL`](../BigCell.lean/10-exists_eq_mul_floorWeyl_mul_of_mem_intGL.md#frag-b3507e3c) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 - [`cartan_decomposition`](../ComplexPlace.lean/10-cartan_decomposition.md#frag-4d1998d0) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 - [`exists_factor_orbitPoint`](../FloorMeasures.lean/57-exists_factor_orbitPoint.md#frag-1eece287) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`mul_inv_mem_besselH_of_orbitPoint_eq`](../../../../New/Spanning/Frames/TopFloor.lean/03-mul_inv_mem_besselH_of_orbitPoint_eq.md#frag-4b08928e) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`IsFillingData.classes_eq_and_eq_of_inv_mul_mem_congruenceSubgroup`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/17-IsFillingData.classes_eq_and_eq_of_inv_mul_mem_congruenceSub.md#frag-5fb6cf7c) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-dbcd38ab"></a>
@@ -63,7 +68,7 @@ lemma inv_mul_mem_of_orbitPoint_eq (hσ : σ ∈ floorGroup b) (hτ : τ ∈ flo
     (h_orbit : orbitPoint b σ⁻¹ = orbitPoint b τ⁻¹) :
     σ⁻¹ * τ ∈ partialUnitriangularGroup (b + 1) ⊓ floorGroup b := by
 ```
-<sub>`frag:dbcd38ab` · L332–336 · uses [`orbitPoint`](03-orbitPoint.md#frag-fcd4bf3c)</sub>
+<sub>`frag:dbcd38ab` · L332–336 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`orbitPoint`](03-orbitPoint.md#frag-fcd4bf3c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +98,7 @@ TODO(agent): one line saying what this block is.
     _ = σ⁻¹.val.val *ᵥ σ.val.val *ᵥ Pi.single (𝔰.besselFrame b) 1 := by rw [h_image]
     _ = Pi.single (𝔰.besselFrame b) 1 := by simp [mulVec_mulVec, -mulVec_single]
 ```
-<sub>`frag:8c72e192` · L338–347 · uses [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`orbitPoint`](03-orbitPoint.md#frag-fcd4bf3c), [`mem_partialUnitriangularGroup_succ_iff`](17-mem_partialUnitriangularGroup_succ_iff.md#frag-faab3b29), [`orbitPoint_eq_iff`](16-orbitPoint_eq_iff-and-1-more.md#frag-a86eef13)</sub>
+<sub>`frag:8c72e192` · L338–347 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`orbitPoint`](03-orbitPoint.md#frag-fcd4bf3c), [`mem_partialUnitriangularGroup_succ_iff`](17-mem_partialUnitriangularGroup_succ_iff.md#frag-faab3b29), [`orbitPoint_eq_iff`](16-orbitPoint_eq_iff-and-1-more.md#frag-a86eef13)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

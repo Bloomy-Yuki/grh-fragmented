@@ -39,7 +39,7 @@ content_hash: cd9b3404dd72
 
 **Depends on:**
 - [`PlaceEmbedding`](../../../Adelic/Adeles/Basic.lean/02-PlaceEmbedding.md#frag-52b243d0) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsHeckeOfType`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac) · `src/Lib/ClassField/Places/Ideles.lean`
 
@@ -88,7 +88,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 private lemma isOpen_ker (hψ : IsHeckeOfType ψ n) : ψ.ker.IsOpen := hψ.left
 ```
-<sub>`frag:1fbff3b8` · L204–204 · uses [`IsHeckeOfType`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e)</sub>
+<sub>`frag:1fbff3b8` · L204–204 · uses [`IsHeckeOfType`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +112,7 @@ private lemma apply_principalIdele_mul_prod_eq_one (hψ : IsHeckeOfType ψ n) (x
     (ψ (principalIdele x) : ℂ) * ∏ w : InfinitePlace K, (Φ w x.val / ‖Φ w x‖) ^ n w = 1 :=
   hψ.right x
 ```
-<sub>`frag:fac7b989` · L207–210 · uses [`IsHeckeOfType`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac)</sub>
+<sub>`frag:fac7b989` · L207–210 · uses [`IsHeckeOfType`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

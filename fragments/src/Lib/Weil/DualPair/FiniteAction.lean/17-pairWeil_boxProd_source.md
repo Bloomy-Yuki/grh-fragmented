@@ -39,8 +39,10 @@ content_hash: 7d7062ab9d46
 - [`G`, `stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`G.sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`boxProd`](../../Construction/ProductsAndTransport.lean/06-boxProd.md#frag-fde710aa) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 - [`homSigns_sum_source`](16-homSigns_sum_source-and-2-more.md#frag-3f2b5332)
@@ -72,7 +74,7 @@ lemma pairWeil_boxProd_source (h : G E s') (f : 𝒮 (V₁.hom T)) (f' : 𝒮 (V
       boxProd homSigns_sum_source (pairWeil V₁ T b a (g₁, h) f)
         (pairWeil V₂ T b' a (g₂, h) f') := by
 ```
-<sub>`frag:f26de8b6` · L369–375 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`G.sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5), [`boxProd`](../../Construction/ProductsAndTransport.lean/06-boxProd.md#frag-fde710aa), [`homSigns_sum_source`](16-homSigns_sum_source-and-2-more.md#frag-3f2b5332)</sub>
+<sub>`frag:f26de8b6` · L369–375 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`G.sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +102,7 @@ TODO(agent): one line saying what this block is.
   simp [pairWeil_apply, det_eq, h_ω]
   module
 ```
-<sub>`frag:f6398ddc` · L377–384 · uses [`G.sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5), [`G.det`](../Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`G.onHom`](../Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551), [`boxProd`](../../Construction/ProductsAndTransport.lean/06-boxProd.md#frag-fde710aa), [`homSigns_sum_source`](16-homSigns_sum_source-and-2-more.md#frag-3f2b5332), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`omega_boxProd`](../../Construction/ProductsAndTransport.lean/10-omega_boxProd.md#frag-f9280ed1) +3 more</sub>
+<sub>`frag:f6398ddc` · L377–384 · uses [`G.sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.det`](../Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G.onHom`](../Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551), [`boxProd`](../../Construction/ProductsAndTransport.lean/06-boxProd.md#frag-fde710aa), [`homSigns_sum_source`](16-homSigns_sum_source-and-2-more.md#frag-3f2b5332) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

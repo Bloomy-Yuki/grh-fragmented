@@ -37,12 +37,12 @@ content_hash: 4e6ad6312db4
 **Source:** [`src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean` L860–926](../../../../../../src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean#L860-L926) · **File overview:** [UnimodularCoefficients.lean](README.md)
 
 **Depends on:**
-- [`HasLevel`, `stdLevel`, `G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`HasLevel`, `G`, `stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`_root_.New.Exchange.IsAutFunction`](../CentreCoefficients.lean/02-_root_.New.Exchange.IsAutFunction.md#frag-2567dd8f) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
-- [`FinPlace`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`IsBaseAdapted`](../../../Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`kAdelic`, `iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
@@ -57,6 +57,7 @@ content_hash: 4e6ad6312db4
 - [`centreCoeff`](../../../Adelic/Witt/IwasawaDecomposition.lean/18-centreCoeff.md#frag-63156215) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`StraightPoint`](30-StraightPoint.md#frag-392c27f1)
 - [`shiftedMean`](../CentreCoefficients.lean/19-partialMean-and-1-more.md#frag-a2253e1e) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`centreCoeff_eq_zero_of_shiftedMean_eq_zero`, `shiftedMean_symm_eq_zero`](../CentreCoefficients.lean/33-centreCoeff_eq_zero_of_shiftedMean_eq_zero-and-1-more.md#frag-2ecc33a1) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`exists_mem_stdLevel_actsOnFrame_fromBlocks`](27-exists_mem_stdLevel_actsOnFrame_fromBlocks.md#frag-51cee8bd)
 - [`lineShift`](../CentreCoefficients.lean/17-lineShift.md#frag-551b01e5) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`exists_straightPoint`](35-exists_straightPoint.md#frag-d23d3923)
@@ -113,7 +114,7 @@ theorem centreCoeff_eq_zero_of_unimodular (hK : HasLevel f (stdLevel E n ⊓ sup
     {g : G E s} (hg : g ∈ D.frameStabilizer (1 - idemAdele S.conjClosure)) :
     D.centreCoeff T f g = 0 := by
 ```
-<sub>`frag:ae4e4db8` · L860–887 · uses [`HasLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`_root_.New.Exchange.IsAutFunction`](../CentreCoefficients.lean/02-_root_.New.Exchange.IsAutFunction.md#frag-2567dd8f), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) +14 more</sub>
+<sub>`frag:ae4e4db8` · L860–887 · uses [`HasLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`_root_.New.Exchange.IsAutFunction`](../CentreCoefficients.lean/02-_root_.New.Exchange.IsAutFunction.md#frag-2567dd8f), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -171,7 +172,7 @@ end New.Exchange
 
 end
 ```
-<sub>`frag:9adb5105` · L889–926 · uses [`StraightPoint`](30-StraightPoint.md#frag-392c27f1), [`shiftedMean`](../CentreCoefficients.lean/19-partialMean-and-1-more.md#frag-a2253e1e), [`exists_mem_stdLevel_actsOnFrame_fromBlocks`](27-exists_mem_stdLevel_actsOnFrame_fromBlocks.md#frag-51cee8bd), [`lineShift`](../CentreCoefficients.lean/17-lineShift.md#frag-551b01e5), [`exists_straightPoint`](35-exists_straightPoint.md#frag-d23d3923), [`AgreesOnClosure.lineShift_mul`](20-AgreesOnClosure.closurePart_self-and-3-more.md#frag-5748ccdd), [`dualIndex`](17-dualIndex.md#frag-d4567885), [`symm`](../../../Weil/MixedModel/IsotropicSplitting.lean/19-symm.md#frag-aab982fe) +12 more</sub>
+<sub>`frag:9adb5105` · L889–926 · uses [`StraightPoint`](30-StraightPoint.md#frag-392c27f1), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`shiftedMean`](../CentreCoefficients.lean/19-partialMean-and-1-more.md#frag-a2253e1e), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`centreCoeff_eq_zero_of_shiftedMean_eq_zero`](../CentreCoefficients.lean/33-centreCoeff_eq_zero_of_shiftedMean_eq_zero-and-1-more.md#frag-2ecc33a1), [`exists_mem_stdLevel_actsOnFrame_fromBlocks`](27-exists_mem_stdLevel_actsOnFrame_fromBlocks.md#frag-51cee8bd) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

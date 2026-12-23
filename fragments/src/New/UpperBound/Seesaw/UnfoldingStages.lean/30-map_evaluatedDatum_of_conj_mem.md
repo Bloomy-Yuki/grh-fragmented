@@ -37,6 +37,8 @@ content_hash: 9e9ee4cd0bef
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`Y`, `ϱ`, `X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
@@ -44,6 +46,7 @@ content_hash: 9e9ee4cd0bef
 - [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af) · `src/New/UpperBound/Objects/Rows.lean`
 - [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f) · `src/New/UpperBound/Objects/Columns.lean`
 - [`evaluatedDatum`](../EdgePairEvaluation.lean/58-evaluatedDatum.md#frag-4a7f453a) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`inclXFin`](../../../../Lib/Weil/Periods/Grading.lean/44-besselFin-and-1-more.md#frag-ae386f95) · `src/Lib/Weil/Periods/Grading.lean`
 - [`spaceY`](../../Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2) · `src/New/UpperBound/Objects/Rows.lean`
 - [`translatedPointDatumY`](../EdgePairEvaluation.lean/57-residueMatrixCount-and-1-more.md#frag-59f848db) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`liftWeilFin`, `arrowProduct`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-1b021002) · `src/Lib/Weil/DualPair/TwoEdges.lean`
@@ -51,6 +54,7 @@ content_hash: 9e9ee4cd0bef
 - [`liftWeilFin_translatedPointDatumY`](29-liftWeilFin_translatedPointDatumY.md#frag-460ac1b0)
 - [`doubleLiftEvalY`](../EdgePairEvaluation.lean/56-doubleLiftEvalY.md#frag-a51e6227) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`doubleLiftEvalY_inclXFin`](28-doubleLiftEvalY_inclXFin.md#frag-db98bf8a)
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 
 **Used by:**
 - [`unfoldStage_eq_zero_of_scalingGenerator`](35-unfoldStage_eq_zero_of_scalingGenerator.md#frag-7bc0094d)
@@ -78,7 +82,7 @@ lemma map_evaluatedDatum_of_conj_mem (ϑ : D.TameChar) (y : ∀ k : ℕ, Gf D.E 
     TensorProduct.map .id ((D.liftKernel ϑ (2 * i + 1)).ω (1, u)) (evaluatedDatum ϑ y i) =
       evaluatedDatum ϑ y i := by
 ```
-<sub>`frag:5175c204` · L954–965 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`gradingY`](../EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e), [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af) +2 more</sub>
+<sub>`frag:5175c204` · L954–965 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +117,7 @@ TODO(agent): one line saying what this block is.
   rw [fix_lower] at equivariant
   exact equivariant.symm
 ```
-<sub>`frag:9ab0f64d` · L967–981 · uses [`spaceY`](../../Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`translatedPointDatumY`](../EdgePairEvaluation.lean/57-residueMatrixCount-and-1-more.md#frag-59f848db), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`gradingY`](../EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e), [`liftWeilFin`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-1b021002), [`chainChar`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-0ce4a4e6) +4 more</sub>
+<sub>`frag:9ab0f64d` · L967–981 · uses [`spaceY`](../../Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`translatedPointDatumY`](../EdgePairEvaluation.lean/57-residueMatrixCount-and-1-more.md#frag-59f848db), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`gradingY`](../EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

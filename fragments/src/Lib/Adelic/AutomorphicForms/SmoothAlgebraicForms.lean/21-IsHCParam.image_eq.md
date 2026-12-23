@@ -37,6 +37,7 @@ content_hash: cc2325b8f738
 
 **Depends on:**
 - [`IsHCParam`, `hcParameter`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
+- [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsHCParam.exists_decreasingPosition_eq`](20-IsHCParam.exists_decreasingPosition_eq.md#frag-9be3ca61)
 
 **Used by:**
@@ -61,7 +62,7 @@ lemma IsHCParam.image_eq (h : IsHCParam κ e l) (w : Φ) :
   obtain ⟨i, -, hi, -⟩ := h.exists_decreasingPosition_eq w hp
   exact ⟨i, hi.trans hy⟩
 ```
-<sub>`frag:4cb78b16` · L501–508 · uses [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`hcParameter`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-077bf9b3), [`IsHCParam.exists_decreasingPosition_eq`](20-IsHCParam.exists_decreasingPosition_eq.md#frag-9be3ca61)</sub>
+<sub>`frag:4cb78b16` · L501–508 · uses [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`hcParameter`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-077bf9b3), [`IsHCParam.exists_decreasingPosition_eq`](20-IsHCParam.exists_decreasingPosition_eq.md#frag-9be3ca61)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

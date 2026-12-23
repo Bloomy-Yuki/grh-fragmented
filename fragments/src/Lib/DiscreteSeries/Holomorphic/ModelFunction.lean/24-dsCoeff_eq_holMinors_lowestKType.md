@@ -37,6 +37,7 @@ content_hash: 135156d8b029
 
 **Depends on:**
 - [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsPosFirstOrder`, `holMinors`, `IsKDominant`, `IsBorelMatrix`, `diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`dsCoeff`, `lowestKType`, `flenstedJensen`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
@@ -47,6 +48,7 @@ content_hash: 135156d8b029
 - [`eventually_exists_eq_corner_mul_mul_corner`](16-eventually_exists_eq_corner_mul_mul_corner.md#frag-a220fec5)
 - [`eventually_flenstedJensen_eq_holMinors_of_mem_blockDiagAlg`](23-eventually_flenstedJensen_eq_holMinors_of_mem_blockDiagAlg.md#frag-ae1b71d3)
 - [`IsInCornerBlock`](10-IsInCornerBlock.md#frag-b8b39225)
+- [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 - [`IsInCornerBlock.isBorelMatrix_and_diagChar_eq_one`](13-IsInCornerBlock.isBorelMatrix_and_diagChar_eq_one.md#frag-a598818a)
 - [`dsCoeff_eq_flenstedJensen`](../../FlenstedJensen/CasimirEigenfunction.lean/18-dsCoeff_eq_flenstedJensen.md#frag-adce149a) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`flenstedJensen_corner_mul_mul_corner`](22-flenstedJensen_corner_mul_mul_corner.md#frag-175c127b)
@@ -76,7 +78,7 @@ theorem dsCoeff_eq_holMinors_lowestKType (hl : l.HasGap h) (ho : IsPosFirstOrder
     (h_cross : ∀ i j : n, ε i = 1 → ε j = -1 → l i < l j) (g : USign ε) :
     l.dsCoeff g = holMinors ε l.lowestKType g := by
 ```
-<sub>`frag:da261ba2` · L633–642 · uses [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`IsPosFirstOrder`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`holMinors`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-65939c26), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6)</sub>
+<sub>`frag:da261ba2` · L633–642 · uses [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsPosFirstOrder`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`holMinors`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-65939c26), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +128,7 @@ TODO(agent): one line saying what this block is.
 
 end
 ```
-<sub>`frag:f1267663` · L644–673 · uses [`USign.eq_of_analyticAt_of_eventually_eq`](20-USign.eq_of_analyticAt_of_eventually_eq.md#frag-bfd60207), [`HCParam.analyticAt_dsCoeff`](../../FlenstedJensen/CasimirEigenfunction.lean/06-HCParam.analyticAt_dsCoeff.md#frag-5ff409ca), [`analyticAt_holMinors`](19-analyticAt_holMinors.md#frag-98378e20), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`HCParam.HasGap.isKDominant_lowestKType_of_order`](21-HCParam.HasGap.isKDominant_lowestKType_of_order.md#frag-5781258a), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`eventually_exists_eq_corner_mul_mul_corner`](16-eventually_exists_eq_corner_mul_mul_corner.md#frag-a220fec5) +11 more</sub>
+<sub>`frag:f1267663` · L644–673 · uses [`USign.eq_of_analyticAt_of_eventually_eq`](20-USign.eq_of_analyticAt_of_eventually_eq.md#frag-bfd60207), [`HCParam.analyticAt_dsCoeff`](../../FlenstedJensen/CasimirEigenfunction.lean/06-HCParam.analyticAt_dsCoeff.md#frag-5ff409ca), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`analyticAt_holMinors`](19-analyticAt_holMinors.md#frag-98378e20), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`HCParam.HasGap.isKDominant_lowestKType_of_order`](21-HCParam.HasGap.isKDominant_lowestKType_of_order.md#frag-5781258a), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

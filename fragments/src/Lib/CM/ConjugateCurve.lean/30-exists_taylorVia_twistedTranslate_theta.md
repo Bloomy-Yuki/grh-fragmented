@@ -37,9 +37,10 @@ content_hash: 202f7a00af7a
 **Source:** [`src/Lib/CM/ConjugateCurve.lean` L742–812](../../../../../src/Lib/CM/ConjugateCurve.lean#L742-L812) · **File overview:** [ConjugateCurve.lean](README.md)
 
 **Depends on:**
+- [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
+- [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20) · `src/Lib/CM/GoodReduction.lean`
 - [`quadInt`, `taylorVia`, `taylorAtZero`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95) · `src/Lib/CM/Sigma/Basic.lean`
-- [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`twistedTranslate`, `θ`, `Λ`, `sections`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604) · `src/Lib/CM/Sigma/Basic.lean`
 - [`exists_conjugate_section`](08-exists_conjugate_section.md#frag-d83eb74f)
 - [`thetaQuotient_eq_one`](20-thetaQuotient_eq_one.md#frag-67c2fd6a)
@@ -77,7 +78,7 @@ lemma exists_taylorVia_twistedTranslate_theta (hD : D.a₁ = σ C.a₁) (Ω : �
     ∃ v ∈ D.latticeModule, ∀ s ∈ S, taylorVia σ (C.twistedTranslate 1 (s * Ω) C.θ) =
       taylorAtZero (D.twistedTranslate 1 (s * v) D.θ) := by
 ```
-<sub>`frag:c78887ac` · L742–752 · uses [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20), [`quadInt`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`twistedTranslate`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`taylorAtZero`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098)</sub>
+<sub>`frag:c78887ac` · L742–752 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20), [`quadInt`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`twistedTranslate`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`taylorAtZero`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -156,7 +157,7 @@ end New
 
 end ConjugateCurve
 ```
-<sub>`frag:bc80295e` · L754–812 · uses [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`sections`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`taylorAtZero`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`exists_conjugate_section`](08-exists_conjugate_section.md#frag-d83eb74f), [`thetaQuotient_eq_one`](20-thetaQuotient_eq_one.md#frag-67c2fd6a), [`quadInt`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`monomialSection`](../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac) +10 more</sub>
+<sub>`frag:bc80295e` · L754–812 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`sections`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`taylorAtZero`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`exists_conjugate_section`](08-exists_conjugate_section.md#frag-d83eb74f), [`thetaQuotient_eq_one`](20-thetaQuotient_eq_one.md#frag-67c2fd6a) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

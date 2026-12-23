@@ -38,6 +38,8 @@ content_hash: 59be7bb56789
 **Depends on:**
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`piN_ne_zero`](27-piN_ne_zero.md#frag-c2d6e38e)
 
 **Used by:**
@@ -63,6 +65,12 @@ content_hash: 59be7bb56789
 - [`liftInPairs_gluedDoubleLiftDatum`](../../Divisibility/ValuationAtLevel.lean/14-liftInPairs_gluedDoubleLiftDatum.md#frag-e62560e9) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain`](../../Divisibility/ValuationAtLevel.lean/15-doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain.md#frag-7ddc9e6f) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`liftKernel_omega_scaling`](../CharactersAtLevel.lean/04-liftKernel_omega_scaling.md#frag-30e956c3) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
+- [`liftKernel_lift_scaling`](../CharactersAtLevel.lean/05-liftKernel_lift_scaling.md#frag-9c1ba8fd) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
+- [`liftKernel_lift_sub_scaling`](../CharactersAtLevel.lean/06-liftKernel_lift_sub_scaling.md#frag-eece8bb3) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
+- [`liftKernel_lift_sub_scaling_eq_zero`](../CharactersAtLevel.lean/07-liftKernel_lift_sub_scaling_eq_zero.md#frag-db868c7e) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
+- [`tensorChainLift_sub_scaling_eq_zero`](../CharactersAtLevel.lean/08-tensorChainLift_sub_scaling_eq_zero.md#frag-adf93fa5) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
+- [`tensorChainLift_eq_zero_of_ramified`](../CharactersAtLevel.lean/09-tensorChainLift_eq_zero_of_ramified.md#frag-8c4d7acc) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
+- [`doubleLiftChain_eq_zero_of_ramified`](../CharactersAtLevel.lean/10-doubleLiftChain_eq_zero_of_ramified.md#frag-0e34b837) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
 - [`mem_piNPlaces`, `star_mem_piNPlaces_iff`](29-mem_piNPlaces-and-1-more.md#frag-5f2b93e0)
 - [`isSplitLevel_piNPlaces`](30-isSplitLevel_piNPlaces.md#frag-bd5febb1)
 - [`card_piNPlaces`](31-card_piNPlaces.md#frag-b255f9e2)
@@ -110,7 +118,7 @@ content_hash: 59be7bb56789
 def piNPlaces : Finset (FinPlace D.E) :=
   (finite_factors (span_singleton_eq_bot.ne.mpr D.piN_ne_zero)).toFinset
 ```
-<sub>`frag:83b44058` · L637–639 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`piN_ne_zero`](27-piN_ne_zero.md#frag-c2d6e38e)</sub>
+<sub>`frag:83b44058` · L637–639 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`piN_ne_zero`](27-piN_ne_zero.md#frag-c2d6e38e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 5cd027ea3ebd
 
 **Depends on:**
 - [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`oppositeIndex`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-6f2210bf) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`involutive_oppositeIndex`](04-involutive_oppositeIndex.md#frag-3673c6a0)
 
@@ -65,7 +66,7 @@ lemma range_oppositeIndex_val (p : 𝔰.BesselIndex → Prop) :
     simpa [involutive_oppositeIndex j.1] using j.2
   · exact fun hi ↦ ⟨⟨oppositeIndex i, hi⟩, involutive_oppositeIndex i⟩
 ```
-<sub>`frag:a4edcbca` · L93–102 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`oppositeIndex`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-6f2210bf), [`involutive_oppositeIndex`](04-involutive_oppositeIndex.md#frag-3673c6a0)</sub>
+<sub>`frag:a4edcbca` · L93–102 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`oppositeIndex`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-6f2210bf), [`involutive_oppositeIndex`](04-involutive_oppositeIndex.md#frag-3673c6a0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

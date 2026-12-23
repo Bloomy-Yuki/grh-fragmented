@@ -38,6 +38,7 @@ content_hash: a912d3647826
 
 **Depends on:**
 - [`Shape.besselGraph`](../Average.lean/03-Shape.besselGraph.md#frag-60b751c4) · `src/New/Spanning/Bessel/Average.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`, `Shape.indexX₀`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`definiteCols`, `isotropicCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0816a14b) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`Shape.besselGraphChart`](../Average.lean/06-Shape.besselGraphChart.md#frag-d2ebbc08) · `src/New/Spanning/Bessel/Average.lean`
@@ -70,7 +71,7 @@ lemma exists_sub_one_mul_definiteCols_eq (s : 𝔰.besselGraph) :
   simp [← Matrix.ext_iff, mul_apply, apply_inr_of_mem_besselU hu, inclMatrix,
     val_toBesselH_apply_coe, Matrix.one_apply]
 ```
-<sub>`frag:cd827f8c` · L153–164 · uses [`Shape.besselGraph`](../Average.lean/03-Shape.besselGraph.md#frag-60b751c4), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`definiteCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0816a14b), [`isotropicCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-7bb435d4), [`Shape.besselGraphChart`](../Average.lean/06-Shape.besselGraphChart.md#frag-d2ebbc08), [`Shape.indexX₀`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c), [`apply_inr_of_mem_besselU`](../../../../Lib/Adelic/Witt/WittTheorem.lean/27-apply_inr_of_mem_besselU.md#frag-304a9080), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
+<sub>`frag:cd827f8c` · L153–164 · uses [`Shape.besselGraph`](../Average.lean/03-Shape.besselGraph.md#frag-60b751c4), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`definiteCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0816a14b), [`isotropicCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-7bb435d4), [`Shape.besselGraphChart`](../Average.lean/06-Shape.besselGraphChart.md#frag-d2ebbc08), [`Shape.indexX₀`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c), [`apply_inr_of_mem_besselU`](../../../../Lib/Adelic/Witt/WittTheorem.lean/27-apply_inr_of_mem_besselU.md#frag-304a9080) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

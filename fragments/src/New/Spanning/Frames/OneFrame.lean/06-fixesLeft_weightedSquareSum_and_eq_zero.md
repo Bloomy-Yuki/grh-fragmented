@@ -38,6 +38,9 @@ content_hash: 21336c5ef36e
 
 **Depends on:**
 - [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d) · `src/New/Spanning/Frames/Correlations.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`weightedSquareSum`, `weightedSquare`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-961f3ef6) · `src/New/Spanning/Frames/Correlations.lean`
 - [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658) · `src/New/Spanning/Frames/Levels.lean`
@@ -47,8 +50,11 @@ content_hash: 21336c5ef36e
 - [`lintegral_floorMeasure_mul_right`](../Levels.lean/21-lintegral_floorMeasure_mul_right.md#frag-dfbaade8) · `src/New/Spanning/Frames/Levels.lean`
 - [`exists_ne_zero_of_ae`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/54-exists_ne_zero_of_ae.md#frag-b2f77a17) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`ae_floorMeasure_mem`](../Levels.lean/15-ae_floorMeasure_mem.md#frag-ceee2fc9) · `src/New/Spanning/Frames/Levels.lean`
+- [`IsNear.of_floorGroup_mul`](../Correlations.lean/10-IsNear.anti-and-1-more.md#frag-3d53f345) · `src/New/Spanning/Frames/Correlations.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`Gauge.sq_lintegral_le_weightedSquareProduct`](../Gains.lean/03-Gauge.sq_lintegral_le_weightedSquareProduct.md#frag-8cff5ade) · `src/New/Spanning/Frames/Gains.lean`
+- [`Gauge.formIntegrandL1Norm_sq_le_of_heads`](../Gains.lean/22-Gauge.formIntegrandL1Norm_sq_le_of_heads.md#frag-5d994a7c) · `src/New/Spanning/Frames/Gains.lean`
 <!-- /frag:links -->
 
 <a id="frag-1ac8b8b4"></a>
@@ -68,7 +74,7 @@ lemma fixesLeft_weightedSquareSum_and_eq_zero (hk : F.IsPairingKernel j k d) (x 
     (partialUnitriangularGroup j).FixesLeft (F.weightedSquareSum k x j) ∧
     ∀ g : T.G, ¬F.IsNear j g → F.weightedSquareSum k x j g = 0 := by
 ```
-<sub>`frag:1ac8b8b4` · L139–145 · uses [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`weightedSquareSum`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-961f3ef6), [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658)</sub>
+<sub>`frag:1ac8b8b4` · L139–145 · uses [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`weightedSquareSum`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-961f3ef6), [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +125,7 @@ TODO(agent): one line saying what this block is.
       have h_far : ¬F.IsNear (j + 1) (σ * g) := fun h_near ↦ hg (h_near.of_floorGroup_mul hσ)
       exact h_integrand (by rw [h_square_far _ h_far, h_sum_far _ h_far, add_zero])
 ```
-<sub>`frag:a6529691` · L147–177 · uses [`weightedSquareSum`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-961f3ef6), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658), [`mono`](../Correlations.lean/21-stronglyMeasurable_partialCorrelation-and-1-more.md#frag-eea216d8), [`weightedSquare`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-eb966b61), [`fixesLeft_weightedSquare_and_eq_zero`](05-fixesLeft_weightedSquare_and_eq_zero.md#frag-e8708123), [`Subgroup.FixesLeft`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-94190c4e), [`lintegral_floorMeasure_mul_right`](../Levels.lean/21-lintegral_floorMeasure_mul_right.md#frag-dfbaade8) +2 more</sub>
+<sub>`frag:a6529691` · L147–177 · uses [`weightedSquareSum`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-961f3ef6), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658), [`mono`](../Correlations.lean/21-stronglyMeasurable_partialCorrelation-and-1-more.md#frag-eea216d8), [`weightedSquare`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-eb966b61) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,12 +37,15 @@ content_hash: 3ec325c921fe
 
 **Depends on:**
 - [`IsLayering`](04-IsLayering.md#frag-ca1ef5f0)
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`IsJointHighest`](../FockDualPair.lean/22-IsJointHighest.md#frag-b5ca0ab5) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`IsLayering.isKHighest_and_isTermwiseHarmonic`](06-IsLayering.isKHighest_and_isTermwiseHarmonic.md#frag-e0e964f0)
 
 **Used by:**
 - [`IsLayering.isJointHighest_of_eq_prod_det`](08-IsLayering.isJointHighest_of_eq_prod_det.md#frag-6acc9914)
+- [`IsMatch.exists_isJointHarmonic`](14-IsMatch.exists_isJointHarmonic.md#frag-c94d5ad1)
 <!-- /frag:links -->
 
 <a id="frag-280a202a"></a>
@@ -63,7 +66,7 @@ theorem IsLayering.isJointHighest_prod_det (H : IsLayering T l ν ρ κ)
     T.IsJointHighest l l' (∏ t : L, det (of fun i j : I t ↦ X (T.varEquiv (ρ t i, κ t j))))
       ν ν' := by
 ```
-<sub>`frag:280a202a` · L239–246 · uses [`IsLayering`](04-IsLayering.md#frag-ca1ef5f0), [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`IsJointHighest`](../FockDualPair.lean/22-IsJointHighest.md#frag-b5ca0ab5)</sub>
+<sub>`frag:280a202a` · L239–246 · uses [`IsLayering`](04-IsLayering.md#frag-ca1ef5f0), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`IsJointHighest`](../FockDualPair.lean/22-IsJointHighest.md#frag-b5ca0ab5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +102,7 @@ TODO(agent): one line saying what this block is.
     H.isKHighest_and_isTermwiseHarmonic (P := P) (by simp only [hP, det_transpose])
   exact ⟨h_ne, h_col_highest, h_col_harmonic, h_row_highest, h_row_harmonic⟩
 ```
-<sub>`frag:cad95e9f` · L248–263 · uses [`IsLayering.isKHighest_and_isTermwiseHarmonic`](06-IsLayering.isKHighest_and_isTermwiseHarmonic.md#frag-e0e964f0)</sub>
+<sub>`frag:cad95e9f` · L248–263 · uses [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`IsLayering.isKHighest_and_isTermwiseHarmonic`](06-IsLayering.isKHighest_and_isTermwiseHarmonic.md#frag-e0e964f0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

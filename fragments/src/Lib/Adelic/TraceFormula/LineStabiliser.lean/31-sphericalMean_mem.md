@@ -37,10 +37,11 @@ content_hash: 5a511f6eb4cd
 
 **Depends on:**
 - [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`LocField`, `ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78)
 - [`sphericalMean`](24-lineHecke-and-6-more.md#frag-72fd78ae)
 - [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`mem_levelSpace`](../../Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-e1002804) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`liftMatrix`](15-liftMatrix.md#frag-6d963114)
 - [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
@@ -66,7 +67,7 @@ TODO(agent): one line saying what this block is.
 lemma sphericalMean_mem (hy : y ∈ levelSpace ρ (lineStabilizer w i)) :
     sphericalMean ρ y ∈ levelSpace ρ (localIntGL n w) := by
 ```
-<sub>`frag:26580d80` · L616–619 · uses [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`sphericalMean`](24-lineHecke-and-6-more.md#frag-72fd78ae), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9)</sub>
+<sub>`frag:26580d80` · L616–619 · uses [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`sphericalMean`](24-lineHecke-and-6-more.md#frag-72fd78ae), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
     Fintype.sum_equiv (Equiv.mulLeft (reduceGL k)) _
       (fun g ↦ ρ (liftMatrix g.1).1 y) h_term]
 ```
-<sub>`frag:aec856c2` · L621–631 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`mem_levelSpace`](../../Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-e1002804), [`liftMatrix`](15-liftMatrix.md#frag-6d963114), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`reduceGL_mul`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-67eb90f3), [`reduceGL_liftMatrix_val`](16-reduceGL_liftMatrix-and-1-more.md#frag-838e27f1), [`apply_liftMatrix_eq`](30-apply_liftMatrix_eq-and-2-more.md#frag-c61f2a11), [`sphericalMean_apply`](30-apply_liftMatrix_eq-and-2-more.md#frag-d549e979)</sub>
+<sub>`frag:aec856c2` · L621–631 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`mem_levelSpace`](../../Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-e1002804), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`liftMatrix`](15-liftMatrix.md#frag-6d963114), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`reduceGL_mul`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-67eb90f3), [`reduceGL_liftMatrix_val`](16-reduceGL_liftMatrix-and-1-more.md#frag-838e27f1) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

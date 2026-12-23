@@ -38,6 +38,7 @@ content_hash: b02d464db102
 **Depends on:**
 - [`measurePreserving_orbitMeasure`](12-IsCutoff.integral_orbitMeasure-and-1-more.md#frag-30e5a81b)
 - [`integral_count_eq_tsum`](15-measurePreserving_count-and-1-more.md#frag-46b6b6cc)
+- [`_root_.MeasureTheory.MeasurePreserving.fubini`](../../../General/Measure/IdempotentKernel.lean/07-_root_.MeasureTheory.MeasurePreserving.fubini.md#frag-8a266f8f) · `src/Lib/General/Measure/IdempotentKernel.lean`
 
 **Used by:**
 - [`integral_quotMeasure_tsum`](25-integral_quotMeasure_tsum.md#frag-d2cef9b5)
@@ -85,7 +86,7 @@ TODO(agent): one line saying what this block is.
     (measurePreserving_orbitMeasure (ν := (count : Measure Γ))).fubini hf
   simpa only [integral_count_eq_tsum] using h_prod.integral_prod_left
 ```
-<sub>`frag:6cd6f31a` · L511–517 · uses [`measurePreserving_orbitMeasure`](12-IsCutoff.integral_orbitMeasure-and-1-more.md#frag-30e5a81b), [`integral_count_eq_tsum`](15-measurePreserving_count-and-1-more.md#frag-46b6b6cc)</sub>
+<sub>`frag:6cd6f31a` · L511–517 · uses [`measurePreserving_orbitMeasure`](12-IsCutoff.integral_orbitMeasure-and-1-more.md#frag-30e5a81b), [`integral_count_eq_tsum`](15-measurePreserving_count-and-1-more.md#frag-46b6b6cc), [`_root_.MeasureTheory.MeasurePreserving.fubini`](../../../General/Measure/IdempotentKernel.lean/07-_root_.MeasureTheory.MeasurePreserving.fubini.md#frag-8a266f8f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

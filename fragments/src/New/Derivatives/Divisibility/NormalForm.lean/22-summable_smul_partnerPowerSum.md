@@ -36,6 +36,7 @@ content_hash: 911b6c3dddc5
 **Source:** [`src/New/Derivatives/Divisibility/NormalForm.lean` L377–386](../../../../../../src/New/Derivatives/Divisibility/NormalForm.lean#L377-L386) · **File overview:** [NormalForm.lean](README.md)
 
 **Depends on:**
+- [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`partnerPowerSum`](16-partnerPowerSum.md#frag-09cb40ee)
 - [`summable_of_finite_order_le`](../../../../Lib/General/Algebra/SeriesCongruences.lean/19-continuous_pderiv-and-1-more.md#frag-7a8c4e93) · `src/Lib/General/Algebra/SeriesCongruences.lean`
 - [`le_order_partnerPowerSum`](21-le_order_partnerPowerSum.md#frag-65fe3fe4)
@@ -65,7 +66,7 @@ lemma summable_smul_partnerPowerSum (y : Φ × c) :
     ((le_order_partnerPowerSum e y).trans le_order_smul).trans he
   exact (Nat.lt_pow_self (Fact.out : p.Prime).one_lt).le.trans (Nat.cast_le.1 h_le)
 ```
-<sub>`frag:fe999204` · L377–386 · uses [`partnerPowerSum`](16-partnerPowerSum.md#frag-09cb40ee), [`summable_of_finite_order_le`](../../../../Lib/General/Algebra/SeriesCongruences.lean/19-continuous_pderiv-and-1-more.md#frag-7a8c4e93), [`le_order_partnerPowerSum`](21-le_order_partnerPowerSum.md#frag-65fe3fe4)</sub>
+<sub>`frag:fe999204` · L377–386 · uses [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`partnerPowerSum`](16-partnerPowerSum.md#frag-09cb40ee), [`summable_of_finite_order_le`](../../../../Lib/General/Algebra/SeriesCongruences.lean/19-continuous_pderiv-and-1-more.md#frag-7a8c4e93), [`le_order_partnerPowerSum`](21-le_order_partnerPowerSum.md#frag-65fe3fe4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

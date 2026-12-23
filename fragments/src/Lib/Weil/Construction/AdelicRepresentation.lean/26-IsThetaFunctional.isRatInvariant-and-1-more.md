@@ -39,10 +39,13 @@ content_hash: 5711284574ac
 
 **Depends on:**
 - [`IsThetaFunctional`, `IsRatInvariant`](25-IsRatInvariant-and-1-more.md#frag-0e4aa9a1)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`ratVectors`](21-ratVectors.md#frag-7be325d9)
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`heisenbergOp`, `vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
 - [`exists_eq_apply_smul`](36-exists_eq_apply_smul.md#frag-91dd599f)
@@ -62,7 +65,7 @@ variable {V ℓ ℓ' θ}
 
 lemma IsThetaFunctional.isRatInvariant (h : V.IsThetaFunctional θ) : V.IsRatInvariant θ := h.1
 ```
-<sub>`frag:67ecde00` · L554–556 · uses [`IsThetaFunctional`](25-IsRatInvariant-and-1-more.md#frag-0e4aa9a1), [`IsRatInvariant`](25-IsRatInvariant-and-1-more.md#frag-6e88e250)</sub>
+<sub>`frag:67ecde00` · L554–556 · uses [`IsThetaFunctional`](25-IsRatInvariant-and-1-more.md#frag-0e4aa9a1), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`IsRatInvariant`](25-IsRatInvariant-and-1-more.md#frag-6e88e250)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +91,7 @@ lemma IsThetaFunctional.quotMean_eq_one (h : V.IsThetaFunctional θ) :
       θ (heisenbergOp x IsVacuum.vacElem) * conj (θ (heisenbergOp x IsVacuum.vacElem))) = 1 :=
   h.2
 ```
-<sub>`frag:2502b5b8` · L559–564 · uses [`IsThetaFunctional`](25-IsRatInvariant-and-1-more.md#frag-0e4aa9a1), [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`ratVectors`](21-ratVectors.md#frag-7be325d9), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696)</sub>
+<sub>`frag:2502b5b8` · L559–564 · uses [`IsThetaFunctional`](25-IsRatInvariant-and-1-more.md#frag-0e4aa9a1), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`ratVectors`](21-ratVectors.md#frag-7be325d9), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

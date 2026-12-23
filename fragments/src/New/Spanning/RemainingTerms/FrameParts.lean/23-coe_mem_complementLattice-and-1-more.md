@@ -39,6 +39,8 @@ content_hash: 2ca2c59fdfbb
 
 **Depends on:**
 - [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`classLatticeX₀`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-ce0f2dc2) · `src/New/Spanning/RemainingTerms/Data.lean`
 - [`complementLattice`](22-complementLattice.md#frag-4557c5aa)
@@ -72,7 +74,7 @@ lemma coe_mem_complementLattice {c : S.Classes} {r : ℕ} {y : Matrix 𝔰.κ (F
     ((↑) : E → 𝔸f E) ∘ v ∈ S.complementLattice c y :=
   coe_mem_saturatedLattice (S.gram_classCoordX₀ c) h_orthogonal hv
 ```
-<sub>`frag:da5fba8f` · L533–538 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`classLatticeX₀`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-ce0f2dc2), [`complementLattice`](22-complementLattice.md#frag-4557c5aa), [`coe_mem_saturatedLattice`](08-coe_mem_saturatedLattice.md#frag-39b3b2e0), [`gram_classCoordX₀`](../BorderedDeterminant.lean/09-gram_classCoordX0.md#frag-11a7715d)</sub>
+<sub>`frag:da5fba8f` · L533–538 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`classLatticeX₀`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-ce0f2dc2), [`complementLattice`](22-complementLattice.md#frag-4557c5aa), [`coe_mem_saturatedLattice`](08-coe_mem_saturatedLattice.md#frag-39b3b2e0), [`gram_classCoordX₀`](../BorderedDeterminant.lean/09-gram_classCoordX0.md#frag-11a7715d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ lemma submoduleIndex_smul_complementLattice {c : S.Classes} {r : ℕ} {y : Matri
   rw [complementLattice, submoduleIndex_smul_saturatedLattice _ _ hd,
     finrank_ker_conjTranspose h_rank hy]
 ```
-<sub>`frag:d31f4276` · L541–550 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`submoduleIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-0cc942e2), [`complementLattice`](22-complementLattice.md#frag-4557c5aa), [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577) +2 more</sub>
+<sub>`frag:d31f4276` · L541–550 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`submoduleIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-0cc942e2) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

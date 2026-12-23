@@ -65,6 +65,7 @@ content_hash: c6f597b611f5
 - [`IsCommonRibetElement`](../FittingBlock.lean/12-IsCommonRibetElement.md#frag-677ebf7e) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
 - [`ellVal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`liftValuationBound`](08-liftValuationBound.md#frag-6536072e)
+- [`Isotypic.galRep`](../../../../Lib/GaloisRep/Main/AllRanks.lean/18-Isotypic.heckeEigenvalues-and-2-more.md#frag-abbecd78) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`ribet_columns`](../RibetElement.lean/10-ribet_columns.md#frag-9d81e9ad) · `src/New/Congruences/FirstOrder/RibetElement.lean`
 - [`ellVal_mul_le`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/14-ellVal_mul_le.md#frag-3c420f4d) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
 - [`ellVal_pow`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/15-ellVal_pow.md#frag-abddf946) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
@@ -127,7 +128,7 @@ lemma exists_isCommonRibetElement_ellVal_le {P : Parameters} {D : Data P} {ℓ :
         (fun (g : AbsGal D) (x : Y) ↦ (1 - (normalisedRep O (sys x).galRep g).val).det) x₀ d ∧
       ellVal (ℓ := ℓ) (D.chosenGroupOrder ^ 2 * d) ≤ liftValuationBound ℓ O ram sel := by
 ```
-<sub>`frag:d464fe9a` · L490–532 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) +24 more</sub>
+<sub>`frag:d464fe9a` · L490–532 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) +25 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -46,7 +46,9 @@ content_hash: 3e8990a59526
 - [`abCoker.π`, `abCoker`](../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-6fc9bfaa) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`LocalIso.isCohomEquiv`](../Etale/RelativeChains.lean/12-LocalIso.isCohomEquiv.md#frag-6878cb30) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`Theory.mulClass_congr_of_eq_on_zeros`](../ProjectiveLine/ChernClass.lean/21-Theory.mulClass_congr_of_eq_on_zeros.md#frag-85a15042) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`isFiniteLerayHirsch_principal_open`](../../PadicComparison/Duality/GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-ff996b0c) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 <!-- /frag:links -->
 
 <a id="frag-e8e4a8ff"></a>

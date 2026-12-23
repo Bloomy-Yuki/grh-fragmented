@@ -39,6 +39,7 @@ content_hash: a7b0e4be52cb
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`_root_.New.Space.Splitting.iFin`, `_root_.New.Space.Splitting.isotropicBasisFin`](10-_root_.New.Space.Splitting.iFin-and-1-more.md#frag-db0e3ae5)
@@ -79,7 +80,7 @@ lemma conjTranspose_mulVec_iFin_add_isotropicBasisFin {D : V.Splitting V₀ p} {
   rw [← finFrameVector_zero, hB_def, U.inv_val_eq_conjTranspose]
   simp [add_mulVec, ← mulVec_mulVec, h_perp, h_class]
 ```
-<sub>`frag:4d288e85` · L442–458 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.Space.Splitting.iFin`](10-_root_.New.Space.Splitting.iFin-and-1-more.md#frag-db0e3ae5), [`_root_.New.Space.Splitting.isotropicBasisFin`](10-_root_.New.Space.Splitting.iFin-and-1-more.md#frag-d8c0dde1), [`finFrameVector`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/11-finFrameVector-and-1-more.md#frag-e76b5816), [`conjTranspose_isotropicBasisFin_iFin_mulVec_finFrameVector`](13-conjTranspose_isotropicBasisFin_iFin_mulVec_finFrameVector.md#frag-dca233b5) +2 more</sub>
+<sub>`frag:4d288e85` · L442–458 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.Space.Splitting.iFin`](10-_root_.New.Space.Splitting.iFin-and-1-more.md#frag-db0e3ae5), [`_root_.New.Space.Splitting.isotropicBasisFin`](10-_root_.New.Space.Splitting.iFin-and-1-more.md#frag-d8c0dde1), [`finFrameVector`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/11-finFrameVector-and-1-more.md#frag-e76b5816) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

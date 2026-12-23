@@ -38,11 +38,14 @@ content_hash: 01037b8141a4
 
 **Depends on:**
 - [`IsBaseAdapted`](../AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`PairFock`](../../DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`_root_.New.Exchange.IsSchwartzVector`](../../Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`realTargetZeroTerm`](05-realTargetZeroTerm.md#frag-fd7c7559)
 - [`isAdapted_homTarget`](04-isAdapted_homTarget.md#frag-572b9045)
 - [`realWeil`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-43bbac1f) · `src/Lib/Weil/Fock/Basic.lean`
+- [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3) · `src/Lib/Weil/MixedModel/Slices.lean`
 
 **Used by:**
 - [`exists_coneIntegrand_eq_smul`](../../../../New/Determinant/Exchange/ConeImage.lean/16-exists_coneIntegrand_eq_smul.md#frag-1b070acf) · `src/New/Determinant/Exchange/ConeImage.lean`
@@ -69,7 +72,7 @@ lemma exists_realTargetZeroTerm_eq [IsBaseAdapted X] {v : PairFock E s t}
     (hv : IsSchwartzVector v) :
     ∃ v' : PairFock E s t', IsSchwartzVector v' ∧ realTargetZeroTerm W X v' = v := by
 ```
-<sub>`frag:32cb57a2` · L186–196 · uses [`IsBaseAdapted`](../AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`PairFock`](../../DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`_root_.New.Exchange.IsSchwartzVector`](../../Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`realTargetZeroTerm`](05-realTargetZeroTerm.md#frag-fd7c7559)</sub>
+<sub>`frag:32cb57a2` · L186–196 · uses [`IsBaseAdapted`](../AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`PairFock`](../../DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`_root_.New.Exchange.IsSchwartzVector`](../../Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`realTargetZeroTerm`](05-realTargetZeroTerm.md#frag-fd7c7559)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +108,7 @@ TODO(agent): one line saying what this block is.
 
 end TargetZeroTerm
 ```
-<sub>`frag:003fd976` · L198–213 · uses [`PairFock`](../../DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`_root_.New.Exchange.IsSchwartzVector`](../../Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`isAdapted_homTarget`](04-isAdapted_homTarget.md#frag-572b9045), [`realWeil`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-43bbac1f), [`realTargetZeroTerm`](05-realTargetZeroTerm.md#frag-fd7c7559)</sub>
+<sub>`frag:003fd976` · L198–213 · uses [`PairFock`](../../DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`_root_.New.Exchange.IsSchwartzVector`](../../Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`isAdapted_homTarget`](04-isAdapted_homTarget.md#frag-572b9045), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`realWeil`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-43bbac1f), [`realTargetZeroTerm`](05-realTargetZeroTerm.md#frag-fd7c7559), [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

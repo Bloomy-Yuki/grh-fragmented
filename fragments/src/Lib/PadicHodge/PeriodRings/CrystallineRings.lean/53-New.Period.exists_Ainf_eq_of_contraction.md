@@ -51,6 +51,7 @@ content_hash: 64af16165480
 - [`mem_span_pow_of_p_pow_dvd`](24-mem_span_pow_of_p_pow_dvd.md#frag-eee83892)
 - [`eq_of_forall_pow_dvd_sub`](../../../General/Algebra/AdicCompletion.lean/11-smodEq_span_pow_iff_dvd-and-2-more.md#frag-c7bb7fcd) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`Amax.p_pow_dvd_of_mem_pow`](11-Amax.p_pow_dvd_of_mem_pow.md#frag-bfb23ca0)
+- [`exists_p_pow_mul_eq_add`](23-exists_p_pow_mul_eq_add.md#frag-ff78d30b)
 
 **Used by:**
 - [`Bmax.exists_padic_eq_of_frobEnd_fixed`](../../Crystalline/FixedRatios.lean/03-Bmax.exists_padic_eq_of_frobEnd_fixed.md#frag-767ddb96) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
@@ -164,7 +165,7 @@ end Contraction
 
 end
 ```
-<sub>`frag:8b9a52b8` · L1126–1193 · uses [`Amax`](02-Amax-and-3-more.md#frag-b456e51d), [`BPlus`](02-Amax-and-3-more.md#frag-786feb02), [`Ainf`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`tau`](../Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`exists_tau_dvd_xi_sub_p_mul`](27-tau_dvd_xi_sub_p-and-1-more.md#frag-78daa476), [`frobEnd_algebraMap`](../Ainf.lean/30-frobEnd_algebraMap.md#frag-ca3f50ef), [`xi_mul_tau`](../Ainf.lean/13-xi_mul_tau.md#frag-3d54dbb4), [`p_mul_X`](08-p_mul_X.md#frag-80f22181) +6 more</sub>
+<sub>`frag:8b9a52b8` · L1126–1193 · uses [`Amax`](02-Amax-and-3-more.md#frag-b456e51d), [`BPlus`](02-Amax-and-3-more.md#frag-786feb02), [`Ainf`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`tau`](../Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`exists_tau_dvd_xi_sub_p_mul`](27-tau_dvd_xi_sub_p-and-1-more.md#frag-78daa476), [`frobEnd_algebraMap`](../Ainf.lean/30-frobEnd_algebraMap.md#frag-ca3f50ef), [`xi_mul_tau`](../Ainf.lean/13-xi_mul_tau.md#frag-3d54dbb4), [`p_mul_X`](08-p_mul_X.md#frag-80f22181) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

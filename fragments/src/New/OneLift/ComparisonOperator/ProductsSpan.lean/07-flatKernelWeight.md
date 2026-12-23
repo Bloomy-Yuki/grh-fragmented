@@ -36,6 +36,8 @@ content_hash: d6470f457b17
 **Source:** [`src/New/OneLift/ComparisonOperator/ProductsSpan.lean` L261–267](../../../../../../src/New/OneLift/ComparisonOperator/ProductsSpan.lean#L261-L267) · **File overview:** [ProductsSpan.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`reducedHalfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-9e1a3e5e) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -64,7 +66,7 @@ entry `a` at the signs `+1` and `b` at the signs `-1` of `S`. -/
 def flatKernelWeight (_ : D.Φ) : D.CarrierIndex → ℤ :=
   (fun _ ↦ -D.reducedHalfGap) ⊕ᵥ fun _ ↦ 6 * D.m + 1
 ```
-<sub>`frag:0ce9f791` · L261–267 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`reducedHalfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-9e1a3e5e)</sub>
+<sub>`frag:0ce9f791` · L261–267 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`reducedHalfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-9e1a3e5e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

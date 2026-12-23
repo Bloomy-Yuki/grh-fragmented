@@ -40,20 +40,38 @@ content_hash: 6cc74a25cd2f
 
 **Used by:**
 - [`someUnitLocus`](../../../Cohomology/Hodge/DepthVanishing.lean/03-someUnitLocus.md#frag-0d9b520e) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
+- [`commaUnitLocus`](../../../Cohomology/Hodge/DepthVanishing.lean/07-commaUnitLocus.md#frag-81817338) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
+- [`IsClosedClass.relFreeAb_iSup_commaUnitLocus`](../../../Cohomology/Hodge/DepthVanishing.lean/08-IsClosedClass.relFreeAb_iSup_commaUnitLocus.md#frag-ec11b78d) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
+- [`DepthVanishing.subsingleton_of_isWeaklyRegular`](../../../Cohomology/Hodge/DepthVanishing.lean/09-DepthVanishing.subsingleton_of_isWeaklyRegular.md#frag-4198f03d) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
+- [`isCohomEquiv_someUnitLocus_of_span_eq_top`](../../../Cohomology/Hodge/DepthVanishing.lean/10-isCohomEquiv_someUnitLocus_of_span_eq_top.md#frag-745c48cd) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
+- [`hodge_vanishing_along_diagonal`](../../../Cohomology/Hodge/DepthVanishing.lean/12-hodge_vanishing_along_diagonal.md#frag-e1b2101c) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
 - [`apply_tangent_sub_sum_eq_zero`](../../../Cohomology/Hodge/FixedPointFormula.lean/17-apply_tangent_sub_sum_eq_zero.md#frag-d252e40e) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`map_pointMap_map_scaledGraph_eq_smul_symbolClass`](../../../Cohomology/Hodge/FixedPointFormula.lean/18-map_pointMap_map_scaledGraph_eq_smul_symbolClass.md#frag-c90e86c7) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`map_constMap_eq_of_forall_affine_eq`](../../../Cohomology/Hodge/FixedPointFormula.lean/23-map_constMap_eq_of_forall_affine_eq.md#frag-dbc13143) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`jouanolouRel`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/06-jouanolouRel.md#frag-a2ada371) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`exists_jouanolouRel_of_unimodular`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/07-exists_jouanolouRel_of_unimodular.md#frag-2ed3895d) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`instance : Module c.baseAlg (hodgeCoeff.obj c)`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/08-instance-Module-c.baseAlg-hodgeCoeff.obj-c.md#frag-dad35fb4) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`IsInducedByCoords`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/13-volumeForm-and-3-more.md#frag-10322725) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`detCochain`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/09-detCochain.md#frag-72e5ac9a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`sum_minor_eq_mul_det`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/10-sum_minor_eq_mul_det.md#frag-f3803797) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`detCocycle`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/11-detCocycle.md#frag-c8a37e1a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`pi_comp_detCocycle`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/12-pi_comp_detCocycle.md#frag-32bb4b8e) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`IsInducedByCoords`, `unimodularLocus`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/13-volumeForm-and-3-more.md#frag-10322725) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`someUnitLocus_le_unimodularLocus`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/14-someUnitLocus_le_unimodularLocus.md#frag-b33cc5c6) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`grothendieckSymbol`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/15-grothendieckSymbol.md#frag-e5444f64) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`exists_jouanolouRel_of_le_unimodularLocus`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/16-exists_jouanolouRel_of_le_unimodularLocus.md#frag-cf29c600) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`smul_grothendieckSymbol_eq_fractionClass`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/18-smul_grothendieckSymbol_eq_fractionClass.md#frag-5322a0ce) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`fractionClass_smul_eq_zero`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/19-fractionClass_smul_eq_zero.md#frag-addfe09b) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`formOfExteriorPower`, `fractionClass`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/17-formOfExteriorPower-and-1-more.md#frag-e45803ae) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`smul_grothendieckSymbol_eq_fractionClass`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/18-smul_grothendieckSymbol_eq_fractionClass.md#frag-4e962b62) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`fractionClass_smul_eq_zero`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/19-fractionClass_smul_eq_zero.md#frag-df4ad335) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`grothendieckSymbol_transformation`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/20-grothendieckSymbol_transformation.md#frag-f3f06fcc) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`IsInducedByCoords.map_symbolClass`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/21-IsInducedByCoords.map_symbolClass.md#frag-077bc558) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`symbolClass_transformation`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/22-symbolClass_transformation.md#frag-7a9d2c90) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`symbolClass_one`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/23-symbolClass_one.md#frag-62ade685) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`snocRel`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/26-snocRel.md#frag-b923355a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`exists_snocRel`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/27-exists_snocRel.md#frag-07f35860) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`relFreeAb.tmul_mk_congr`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/28-relFreeAb.tmul_mk_congr.md#frag-53d7983f) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`snocRel.firstPoint`, `snocRel.lastPoint`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/29-snocRel.firstPoint-and-1-more.md#frag-0a3ac2cd) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`snocRel.dropLast`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/30-snocRel.dropLast.md#frag-8d8c1a6c) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`snocRel.detTensor`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/33-snocRel.detTensor.md#frag-a4cac604) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`snocRel.exists_detTensor_boundary_eq`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/34-snocRel.exists_detTensor_boundary_eq.md#frag-b2c86dd7) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`symbolClass_succ`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-490ceaeb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`formCoord`, `formTensor`](../../../Cohomology/Hodge/Kunneth.lean/02-formCoord-and-1-more.md#frag-340f99f7) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
@@ -67,8 +85,10 @@ content_hash: 6cc74a25cd2f
 - [`HodgeTest.sqZeroExt`](../../../Cohomology/Hodge/Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`exteriorAlg`](../../../Cohomology/Hodge/Site.lean/11-exteriorAlg.md#frag-65548870) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`hodgeCoeff`, `_root_.CategoryTheory.Functor.mulPairing`, `HodgeTest.formBasis`](../../../Cohomology/Hodge/Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`exteriorMap_formBasis`](../../../Cohomology/Hodge/Site.lean/13-exteriorMap_formBasis.md#frag-0173eb5c) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`HodgeTest.baseProj`](../../../Cohomology/Hodge/Site.lean/16-HodgeTest.baseProj.md#frag-e44eb019) · `src/Lib/Cohomology/Hodge/Site.lean`
-- [`HodgeTest.baseProj_apply`](../../../Cohomology/Hodge/Site.lean/18-HodgeTest.snd_sqZeroExt_map_apply-and-2-more.md#frag-eccf4efc) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`HodgeTest.hom_ext`](../../../Cohomology/Hodge/Site.lean/17-HodgeTest.hom_ext.md#frag-022e9c53) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`HodgeTest.snd_sqZeroExt_map_apply`, `HodgeTest.baseProj_apply`, `HodgeTest.sqZeroExt_map_comp_baseProj`](../../../Cohomology/Hodge/Site.lean/18-HodgeTest.snd_sqZeroExt_map_apply-and-2-more.md#frag-abe610d1) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`HodgeTest.scaleModule`](../../../Cohomology/Hodge/Site.lean/20-HodgeTest.scaleModule.md#frag-9f3f719e) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`HodgeTest.existsUnique_lift_away`](../../../Cohomology/Hodge/Site.lean/22-HodgeTest.existsUnique_lift_away.md#frag-c509cd3b) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`EtaleChart.bijective_pointMap_univPoint`](../../../Cohomology/Hodge/Site.lean/28-EtaleChart.bijective_pointMap_univPoint.md#frag-003ea3ae) · `src/Lib/Cohomology/Hodge/Site.lean`

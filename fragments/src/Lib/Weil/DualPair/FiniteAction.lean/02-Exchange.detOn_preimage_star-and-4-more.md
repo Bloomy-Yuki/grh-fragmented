@@ -43,11 +43,11 @@ content_hash: 508c2c4784ac
 **Depends on:**
 - [`Gf`, `localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`detOn`](../../MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-abe72652) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf.ext`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`cutGL`](../../../General/LinearAlgebra/IntegralLattices.lean/08-cutGL.md#frag-ed70c3ae) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`star_idem`](../../../Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-a94dbaf5) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G.onHom`](../Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`matrixToVec`, `vecToMatrix`](../Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`kronecker_mulVec_eq_matrixToVec`](../WeilAction.lean/05-kronecker_mulVec_eq_matrixToVec.md#frag-51f9e559) · `src/Lib/Weil/DualPair/WeilAction.lean`
@@ -84,7 +84,7 @@ lemma Exchange.detOn_preimage_star (g : Gf E n) :
     detOn (star ⁻¹' A) g.val = star (detOn A g.val)⁻¹ := by
   ext <;> simp [detOn, cutGL, star_idem, ← det_conjTranspose, inv_eq_left_inv g.prop]
 ```
-<sub>`frag:102b7bb6` · L66–72 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`detOn`](../../MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-abe72652), [`Gf.ext`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b), [`cutGL`](../../../General/LinearAlgebra/IntegralLattices.lean/08-cutGL.md#frag-ed70c3ae), [`star_idem`](../../../Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-a94dbaf5)</sub>
+<sub>`frag:102b7bb6` · L66–72 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`detOn`](../../MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-abe72652), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.ext`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b), [`cutGL`](../../../General/LinearAlgebra/IntegralLattices.lean/08-cutGL.md#frag-ed70c3ae), [`star_idem`](../../../Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-a94dbaf5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,9 @@ content_hash: 9e8cce46f3d8
 
 **Depends on:**
 - [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`groupMeasure`, `floorMeasure`, `quotientMeasureFrom`, `IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f) · `src/New/Spanning/Frames/Levels.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d) · `src/New/Spanning/Frames/Correlations.lean`
@@ -57,6 +60,7 @@ content_hash: 9e8cce46f3d8
 - [`lintegral_depthWeight_le`](../Depth.lean/28-lintegral_depthWeight_le.md#frag-a2fe7368) · `src/New/Spanning/Frames/Depth.lean`
 - [`ae_ascConv_mem_unipotentBelow`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/62-ae_ascConv_mem_unipotentBelow.md#frag-2fc48f04) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`PlaceData.IsPairingKernel.enorm_partialCorrelation_mul_of_mem_unipotentBelow`](15-PlaceData.IsPairingKernel.enorm_partialCorrelation_mul_of_me.md#frag-1682b561)
+- [`IsNear.anti`](../Correlations.lean/10-IsNear.anti-and-1-more.md#frag-a8482c32) · `src/New/Spanning/Frames/Correlations.lean`
 
 **Used by:**
 - [`Gauge.lintegral_weightedSquareIntegral_le`](23-Gauge.lintegral_weightedSquareIntegral_le.md#frag-0cd1e065)
@@ -83,7 +87,7 @@ theorem Gauge.lintegral_weightedSquare_le (Γ : Gauge F) [F.groupMeasure.IsHaarM
       (∏ a ∈ range 𝔰.ϱ, Γ.floorConst a) *
         ∫⁻ g : T.G, ∫⁻ y : T.G, ‖k g y‖ₑ ^ 2 ∂F.quotientMeasureFrom 0 ∂F.quotientMeasureFrom 0 := by
 ```
-<sub>`frag:5848a946` · L655–665 · uses [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d), [`Gauge.positionsOfSize`](../Correlations.lean/08-Gauge.positionsOfSize.md#frag-a700db50), [`weightedSquare`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-eb966b61), [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999), [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357) +2 more</sub>
+<sub>`frag:5848a946` · L655–665 · uses [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d), [`Gauge.positionsOfSize`](../Correlations.lean/08-Gauge.positionsOfSize.md#frag-a700db50) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -138,7 +142,7 @@ TODO(agent): one line saying what this block is.
   refine lintegral_congr_of_ae_imp ae_ascConv_mem_unipotentBelow fun ν hν ↦ ?_
   simp [weightedSquare, hK.enorm_partialCorrelation_mul_of_mem_unipotentBelow hν, Set.indicator]
 ```
-<sub>`frag:11c9d4c3` · L667–701 · uses [`Gauge.positionsOfSize`](../Correlations.lean/08-Gauge.positionsOfSize.md#frag-a700db50), [`measurableSet_positionsOfSize`](../Correlations.lean/20-measurableSet_positionsOfSize.md#frag-d75b962b), [`Gauge.cutSquare`](16-Gauge.closeMass-and-2-more.md#frag-8f4466f7), [`Gauge.measurable_cutSquare`](18-Gauge.measurable_cutSquare.md#frag-ce454156), [`Gauge.exists_factor_cutSquare_le`](21-Gauge.exists_factor_cutSquare_le.md#frag-7e49e9cd), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`weightedSquare`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-eb966b61), [`ascConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8cb413c4) +11 more</sub>
+<sub>`frag:11c9d4c3` · L667–701 · uses [`Gauge.positionsOfSize`](../Correlations.lean/08-Gauge.positionsOfSize.md#frag-a700db50), [`measurableSet_positionsOfSize`](../Correlations.lean/20-measurableSet_positionsOfSize.md#frag-d75b962b), [`Gauge.cutSquare`](16-Gauge.closeMass-and-2-more.md#frag-8f4466f7), [`Gauge.measurable_cutSquare`](18-Gauge.measurable_cutSquare.md#frag-ce454156), [`Gauge.exists_factor_cutSquare_le`](21-Gauge.exists_factor_cutSquare_le.md#frag-7e49e9cd), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

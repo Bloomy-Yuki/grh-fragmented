@@ -40,6 +40,7 @@ content_hash: 01fd6b034be6
 - [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.trivialOn`, `localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`rallisSeries`](../VacuumCoefficients.lean/10-rallisSeries.md#frag-b169a956) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`cosetRep`](../VacuumCoefficients.lean/03-vacuumCoeff-and-1-more.md#frag-84c491a4) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
@@ -72,7 +73,7 @@ lemma rallisSeries_comp_mul_right (M : ℕ) (b : AutChar E) (y : G E s → ℂ)
     Prod.ext (by simp) (commute_supportedOn_trivialOn (cosetRep q).property hx).eq
   simp only [rallisSeries, mul_assoc, h_comm]
 ```
-<sub>`frag:9120aa35` · L191–203 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Gf.trivialOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`rallisSeries`](../VacuumCoefficients.lean/10-rallisSeries.md#frag-b169a956), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`cosetRep`](../VacuumCoefficients.lean/03-vacuumCoeff-and-1-more.md#frag-84c491a4), [`Gf.commute_supportedOn_trivialOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-7c5db795)</sub>
+<sub>`frag:9120aa35` · L191–203 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Gf.trivialOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`rallisSeries`](../VacuumCoefficients.lean/10-rallisSeries.md#frag-b169a956), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`cosetRep`](../VacuumCoefficients.lean/03-vacuumCoeff-and-1-more.md#frag-84c491a4) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

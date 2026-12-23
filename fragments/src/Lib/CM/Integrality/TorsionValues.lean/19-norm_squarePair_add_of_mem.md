@@ -37,6 +37,7 @@ content_hash: bc30b19c2ea8
 
 **Depends on:**
 - [`IsTorsion`, `torsionValue`](05-IsTorsion-and-1-more.md#frag-77d875d3)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`Λ`, `twistedTranslate`, `θ`, `multiplier`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 - [`squarePair`](17-squarePair.md#frag-898cc3d9)
 - [`norm_torsionValue_twistedTranslate`](13-norm_torsionValue_twistedTranslate.md#frag-836031bd)
@@ -65,7 +66,7 @@ modulo `Λ`: twisted translation by a period multiplies `θ` and `σ` by a sign.
 lemma norm_squarePair_add_of_mem {u l : ℂ} (hu : C.IsTorsion u) (hl : l ∈ C.Λ) :
     ‖C.squarePair (p := p) (u + l)‖ = ‖C.squarePair (p := p) u‖ := by
 ```
-<sub>`frag:6f500a18` · L297–300 · uses [`IsTorsion`](05-IsTorsion-and-1-more.md#frag-77d875d3), [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`squarePair`](17-squarePair.md#frag-898cc3d9)</sub>
+<sub>`frag:6f500a18` · L297–300 · uses [`IsTorsion`](05-IsTorsion-and-1-more.md#frag-77d875d3), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`squarePair`](17-squarePair.md#frag-898cc3d9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
     simpa [C.multiplier_eq_neg_sigmaSign hl, neg_eq_iff_eq_neg, or_comm] using h_sigmaSign _
   simp only [squarePair, Prod.norm_mk, norm_pow, h_sign hχ hθ, h_sign (h_sigmaSign l) hσ]
 ```
-<sub>`frag:ca6f1d15` · L302–316 · uses [`twistedTranslate`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c), [`norm_torsionValue_twistedTranslate`](13-norm_torsionValue_twistedTranslate.md#frag-836031bd), [`torsionValue_eq`](09-torsionValue_eq.md#frag-a1b448d4), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`multiplier`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-ae597ede), [`twistedTranslate_theta_of_mem`](../../Sigma/ThetaSections.lean/05-twistedTranslate_theta_of_mem.md#frag-eec136b7), [`sigmaSign`](../../Sigma/Basic.lean/05-sigmaSign.md#frag-2d086d0c) +4 more</sub>
+<sub>`frag:ca6f1d15` · L302–316 · uses [`twistedTranslate`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c), [`norm_torsionValue_twistedTranslate`](13-norm_torsionValue_twistedTranslate.md#frag-836031bd), [`torsionValue_eq`](09-torsionValue_eq.md#frag-a1b448d4), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`multiplier`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-ae597ede), [`twistedTranslate_theta_of_mem`](../../Sigma/ThetaSections.lean/05-twistedTranslate_theta_of_mem.md#frag-eec136b7) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,15 +37,21 @@ content_hash: e22ce2633625
 **Source:** [`src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean` L370–376](../../../../../../src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean#L370-L376) · **File overview:** [SelmerHypotheses.lean](README.md)
 
 **Depends on:**
+- [`AbsGal`](04-AbsGal-and-2-more.md#frag-17e7a719)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
-- [`AbsGal`](04-AbsGal-and-2-more.md#frag-17e7a719)
 - [`IsTwistedLattice`](18-IsTwistedLattice.md#frag-263b0907)
 - [`cyclotomicChar`](../../../../Lib/ClassField/Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-87dbbeb3) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`Selmer.cyclotomicChar_eq_one_of_mem_inertiaAbove`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/37-Selmer.cyclotomicChar_eq_one_of_mem_inertiaAbove.md#frag-ee09620f) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`ribet_columns`](../../FirstOrder/RibetElement.lean/10-ribet_columns.md#frag-417810d7) · `src/New/Congruences/FirstOrder/RibetElement.lean`
 <!-- /frag:links -->
 
 <a id="frag-322bcabe"></a>
@@ -65,7 +71,7 @@ lemma IsTwistedLattice.cyclotomicChar_eq_one {O : CoeffRing ℓ} {u : AbsGal D �
     cyclotomicChar Ω ℓ γ = 1 :=
   cyclotomicChar_eq_one_of_mem_inertiaAbove h.mem_inertiaAbove
 ```
-<sub>`frag:322bcabe` · L370–376 · uses [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`AbsGal`](04-AbsGal-and-2-more.md#frag-17e7a719), [`IsTwistedLattice`](18-IsTwistedLattice.md#frag-263b0907), [`cyclotomicChar`](../../../../Lib/ClassField/Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-87dbbeb3), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`Selmer.cyclotomicChar_eq_one_of_mem_inertiaAbove`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/37-Selmer.cyclotomicChar_eq_one_of_mem_inertiaAbove.md#frag-ee09620f)</sub>
+<sub>`frag:322bcabe` · L370–376 · uses [`AbsGal`](04-AbsGal-and-2-more.md#frag-17e7a719), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

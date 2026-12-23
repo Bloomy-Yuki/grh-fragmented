@@ -44,7 +44,14 @@ content_hash: "258121302597"
 
 **Used by:**
 - [`weylGauge_cartanProduct_le`](14-weylGauge_cartanProduct_le.md#frag-6ef99819)
-- [`M_pow_denominatorExponent_sq_mul_le_exp`](../GluingMaps.lean/40-M_pow_denominatorExponent_sq_mul_le_exp.md#frag-bf902ec7) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`glue`](../GluingMaps.lean/25-glue.md#frag-de4eadb8) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`inner_adjoint_glue`](../GluingMaps.lean/26-inner_adjoint_glue.md#frag-4a9053d3) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`conj_normalizedDescent_glue`](../GluingMaps.lean/29-conj_normalizedDescent_glue.md#frag-dc28e439) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`inner_adjoint_glue_goodLift_eq_sum_integral`](../GluingMaps.lean/32-inner_adjoint_glue_goodLift_eq_sum_integral.md#frag-a3a302dc) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`M_pow_denominatorExponent_sq_mul_le_exp`](../GluingMaps.lean/40-M_pow_denominatorExponent_sq_mul_le_exp.md#frag-0672ea93) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`normSqAt_glue_le`](../GluingMaps.lean/43-normSqAt_glue_le.md#frag-0acd3f44) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`glueFactor`](../GluingMaps.lean/50-glueFactor.md#frag-6a0179f0) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`card_prod_mul_card_tightFrameIndex_mul_sq_le`](../../LiftVolumeHeight.lean/18-card_prod_mul_card_tightFrameIndex_mul_sq_le.md#frag-f22f8516) · `src/New/OneLift/LiftVolumeHeight.lean`
 <!-- /frag:links -->
 
 <a id="frag-17a2e486"></a>

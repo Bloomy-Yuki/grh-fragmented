@@ -59,6 +59,7 @@ content_hash: 9402d113640b
 - [`isOpen_idelesUnitOff`, `ideleAt_locIdele_of_ne`](../Places/Ideles.lean/03-locIdele_apply_self-and-9-more.md#frag-fff56a41) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`exists_nsmul_eq_zero_abelianLift_artinMap_eq_of_apply_principalIdele_eq_one`](03-exists_nsmul_eq_zero_abelianLift_artinMap_eq_of_apply_princi.md#frag-70405f4d)
 - [`locIdele_mem_idelesUnitOff_of_mem_or_v_eq_one`](04-locIdele_mem_idelesUnitOff_of_mem_or_v_eq_one.md#frag-9f8f8c0b)
+- [`IsPlaceOver.smul_root_eq_of_local_pow`](../Global/ExistenceTheorem.lean/11-IsPlaceOver.smul_root_eq_of_local_pow.md#frag-399797f9) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 
 **Used by:**
 - [`New.GaloisRep.exists_isGrunwaldChar`](26-New.GaloisRep.exists_isGrunwaldChar.md#frag-f5de3bfc)
@@ -192,7 +193,7 @@ TODO(agent): one line saying what this block is.
   rw [ideleAt_locIdele_of_ne (h_ne q) x]
   exact one_mem _
 ```
-<sub>`frag:6589ee0b` · L196–276 · uses [`principalIdele`](../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`idelesUnitOff`](../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1), [`exists_superset_sup_idelesUnitOff_eq_top`](../Places/Ideles.lean/15-exists_superset_sup_idelesUnitOff_eq_top.md#frag-ba1a6ca5), [`SUnit.dirichlet_unit_theorem`](../../General/NumberTheory/SUnitsAndClassNumber.lean/06-SUnit.dirichlet_unit_theorem.md#frag-6db5c295), [`index_range_pow_eq`](../Global/ExistenceTheorem.lean/05-index_range_pow_eq.md#frag-6a3b8090), [`cokerKerIndex_eq_pow_finrank`](../GaloisCohomology/TateIndexFormula.lean/07-cokerKerIndex_natCast_ne_zero-and-1-more.md#frag-232a0b08), [`Ω`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cyclotomicCharMod`](../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846) +19 more</sub>
+<sub>`frag:6589ee0b` · L196–276 · uses [`principalIdele`](../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`idelesUnitOff`](../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1), [`exists_superset_sup_idelesUnitOff_eq_top`](../Places/Ideles.lean/15-exists_superset_sup_idelesUnitOff_eq_top.md#frag-ba1a6ca5), [`SUnit.dirichlet_unit_theorem`](../../General/NumberTheory/SUnitsAndClassNumber.lean/06-SUnit.dirichlet_unit_theorem.md#frag-6db5c295), [`index_range_pow_eq`](../Global/ExistenceTheorem.lean/05-index_range_pow_eq.md#frag-6a3b8090), [`cokerKerIndex_eq_pow_finrank`](../GaloisCohomology/TateIndexFormula.lean/07-cokerKerIndex_natCast_ne_zero-and-1-more.md#frag-232a0b08), [`Ω`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cyclotomicCharMod`](../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846) +20 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

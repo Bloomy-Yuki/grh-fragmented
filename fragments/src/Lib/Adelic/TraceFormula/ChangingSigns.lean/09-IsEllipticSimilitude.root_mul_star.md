@@ -43,6 +43,7 @@ content_hash: cb70530fab46
 
 **Used by:**
 - [`exists_coprime_sign_dvd_norm_sub`](13-exists_coprime_sign_dvd_norm_sub.md#frag-3721ebf1)
+- [`exists_aeval_hasSignType_mul_iff`](15-exists_aeval_hasSignType_mul_iff.md#frag-93da2ab3)
 <!-- /frag:links -->
 
 <a id="frag-767372aa"></a>

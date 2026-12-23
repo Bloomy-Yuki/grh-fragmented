@@ -40,6 +40,7 @@ content_hash: 92a34d122d58
 - [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`PadicPlace`](../../../General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
+- [`toPoly`](../../../GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-a32a34a6) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
 - [`taylorVia_translatedX_mem_integralSeriesRing`](18-taylorVia_translatedX_mem_integralSeriesRing.md#frag-282bd354)
@@ -64,7 +65,7 @@ lemma _root_.New.exists_isRoot_cubic_constantCoeff_eq_zero (a : valRingCp p) :
       (⟨1, 0, 1 - .C a * X, -X * X⟩ : Cubic (valRingCp p)⟦X⟧).toPoly.IsRoot y ∧
       constantCoeff y = 0 := by
 ```
-<sub>`frag:88aadd2d` · L301–309 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`PadicPlace`](../../../General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31)</sub>
+<sub>`frag:88aadd2d` · L301–309 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`PadicPlace`](../../../General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`toPoly`](../../../GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-a32a34a6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

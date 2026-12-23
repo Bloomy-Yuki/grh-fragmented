@@ -39,6 +39,7 @@ content_hash: af0b9a49f343
 - [`G`](../Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`, `toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`cayleyMap`](15-cayleyMap.md#frag-84facd93)
+- [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`toRatCoords`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-239b4619) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.adeleMatrix`](../Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`isUnit_J`, `conjTranspose_map_toAdele`](../GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
@@ -80,7 +81,7 @@ lemma eventually_tendsto_cayleyMap (g : G E s) (e : 𝔸 E) {K : Type*} [NormedF
           (𝓝 (V.toRatCoords g)))
         (𝓝 (g.adeleMatrix.map f)) := by
 ```
-<sub>`frag:dc0231d8` · L256–270 · uses [`G`](../Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`cayleyMap`](15-cayleyMap.md#frag-84facd93), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`toRatCoords`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-239b4619), [`G.adeleMatrix`](../Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b)</sub>
+<sub>`frag:dc0231d8` · L256–270 · uses [`G`](../Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`cayleyMap`](15-cayleyMap.md#frag-84facd93), [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`toRatCoords`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-239b4619), [`G.adeleMatrix`](../Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -167,7 +168,7 @@ TODO(agent): one line saying what this block is.
     Matrix.map_mul]
   rfl
 ```
-<sub>`frag:0f2cf096` · L272–338 · uses [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`toRatCoords`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-239b4619), [`isUnit_J`](../GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a), [`_root_.New.cayleyTransform`](06-_root_.New.cayleyTransform.md#frag-dc070176), [`formSkewPart`](12-formSkewPart.md#frag-99376d2a), [`_root_.New.cayleyTransform_eq_inv_mul`](08-_root_.New.cayleyTransform_eq_inv_mul.md#frag-40ee6d12), [`_root_.New.map_nonsing_inv`](10-_root_.New.map_nonsing_inv-and-1-more.md#frag-d02c79dd) +8 more</sub>
+<sub>`frag:0f2cf096` · L272–338 · uses [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`toRatCoords`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-239b4619), [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1), [`isUnit_J`](../GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a), [`_root_.New.cayleyTransform`](06-_root_.New.cayleyTransform.md#frag-dc070176), [`formSkewPart`](12-formSkewPart.md#frag-99376d2a), [`_root_.New.cayleyTransform_eq_inv_mul`](08-_root_.New.cayleyTransform_eq_inv_mul.md#frag-40ee6d12) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

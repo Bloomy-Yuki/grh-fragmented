@@ -39,8 +39,11 @@ content_hash: f87e62ff4131
 **Depends on:**
 - [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`_root_.Set.conjClosure`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/03-_root_.Set.conjClosure.md#frag-15f7ef4c) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`IsAuxiliary`](../AuxiliaryPrimes.lean/04-IsAuxiliary.md#frag-6107d4fa) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
+- [`IsFromU1.eq_one_of_mem_inertiaAbove`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/40-IsFromU1.eq_one_of_mem_inertiaAbove.md#frag-e66beed3) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 
 **Used by:**
 - [`exists_isNewAuxiliaryPrime`](../Mirror.lean/10-exists_isNewAuxiliaryPrime.md#frag-63b1181f) · `src/New/Congruences/Selmer/Mirror.lean`
@@ -64,7 +67,7 @@ lemma IsTiedPrimes.character_tameGenerator_eq_ite (hJ : IsTiedPrimes ℓ S₀ V 
     {v : FinPlace E} (hv : v ∈ J) (w : FinPlace E) (hw : w ∈ J) :
     (x w).1.character (x v).1.tameGenerator = if w = v then Multiplicative.ofAdd 1 else 1 := by
 ```
-<sub>`frag:323cddf2` · L376–382 · uses [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
+<sub>`frag:323cddf2` · L376–382 · uses [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +95,7 @@ TODO(agent): one line saying what this block is.
     exact (hJ.isAuxPrimeDataAt w hw).eq_one_of_mem_inertiaAbove _
       ⟨v, h_notMem, (x v).1.place, (hJ.isAuxPrimeDataAt v hv).isPlaceOver, h_inertia⟩
 ```
-<sub>`frag:2153521d` · L384–391 · uses [`_root_.Set.conjClosure`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/03-_root_.Set.conjClosure.md#frag-15f7ef4c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsAuxiliary`](../AuxiliaryPrimes.lean/04-IsAuxiliary.md#frag-6107d4fa)</sub>
+<sub>`frag:2153521d` · L384–391 · uses [`_root_.Set.conjClosure`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/03-_root_.Set.conjClosure.md#frag-15f7ef4c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsAuxiliary`](../AuxiliaryPrimes.lean/04-IsAuxiliary.md#frag-6107d4fa), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`IsFromU1.eq_one_of_mem_inertiaAbove`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/40-IsFromU1.eq_one_of_mem_inertiaAbove.md#frag-e66beed3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

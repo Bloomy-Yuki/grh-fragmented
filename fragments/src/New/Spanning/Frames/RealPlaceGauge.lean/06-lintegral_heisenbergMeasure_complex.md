@@ -37,6 +37,7 @@ content_hash: 5e30b998ef16
 **Source:** [`src/New/Spanning/Frames/RealPlaceGauge.lean` L159–169](../../../../../../src/New/Spanning/Frames/RealPlaceGauge.lean#L159-L169) · **File overview:** [RealPlaceGauge.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`complexPlace`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/02-complexPlace.md#frag-0b0e72b3) · `src/Lib/DiscreteSeries/Bruhat/ComplexPlace.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -69,7 +70,7 @@ lemma lintegral_heisenbergMeasure_complex (a : Fin 𝔰.ϱ) {f : 𝔰.G₁ → E
   rw [Place.heisenbergMeasure, dite_eq_left a.is_lt, lintegral_map hf (by fun_prop)]
   exact (((MeasurePreserving.id volume).prod h_skew).lintegral_comp (by fun_prop)).symm
 ```
-<sub>`frag:67e87fef` · L159–169 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`complexPlace`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/02-complexPlace.md#frag-0b0e72b3), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`_root_.New.Floors.TraceOne.heisenbergElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b), [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0)</sub>
+<sub>`frag:67e87fef` · L159–169 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`complexPlace`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/02-complexPlace.md#frag-0b0e72b3), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`_root_.New.Floors.TraceOne.heisenbergElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b), [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

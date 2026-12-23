@@ -37,9 +37,12 @@ content_hash: 7dc308b0b250
 
 **Depends on:**
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`boxedPoints`](08-boxedPoints.md#frag-794c8159)
 - [`IsResidueDomain`](../../Unfolding/Setup.lean/14-IsResidueDomain.md#frag-61caf3cc) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`exists_isResidueDomain`](06-exists_isResidueDomain.md#frag-b4d2b43f)
+- [`IsResidueDomain.measurableSet_reducedPoints`](12-IsResidueDomain.measurableSet_reducedPoints.md#frag-a0d58f74)
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`besselLength`](../../Bessel/Basic.lean/02-besselLength.md#frag-39c24e8b) · `src/New/Spanning/Bessel/Basic.lean`
 - [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -67,7 +70,7 @@ lemma measurableSet_boxedPoints [S.IsAdmissible] : MeasurableSet S.boxedPoints :
 
 end New.Filling
 ```
-<sub>`frag:293d9559` · L359–367 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`boxedPoints`](08-boxedPoints.md#frag-794c8159), [`IsResidueDomain`](../../Unfolding/Setup.lean/14-IsResidueDomain.md#frag-61caf3cc), [`exists_isResidueDomain`](06-exists_isResidueDomain.md#frag-b4d2b43f), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselLength`](../../Bessel/Basic.lean/02-besselLength.md#frag-39c24e8b), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
+<sub>`frag:293d9559` · L359–367 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`boxedPoints`](08-boxedPoints.md#frag-794c8159), [`IsResidueDomain`](../../Unfolding/Setup.lean/14-IsResidueDomain.md#frag-61caf3cc), [`exists_isResidueDomain`](06-exists_isResidueDomain.md#frag-b4d2b43f), [`IsResidueDomain.measurableSet_reducedPoints`](12-IsResidueDomain.measurableSet_reducedPoints.md#frag-a0d58f74), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

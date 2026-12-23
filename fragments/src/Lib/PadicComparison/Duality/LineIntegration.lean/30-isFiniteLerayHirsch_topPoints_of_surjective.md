@@ -40,12 +40,15 @@ content_hash: 8d16f94bb1b8
 - [`H`, `restrictAlong`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`elementsProj`, `sectionLift`](../../../Cohomology/TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`ringOf`, `TestOver`, `locConstAlong`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`projLinePow`](../../../Cohomology/ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-03a4d2e8) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`projLinePow`, `testOfPoint`](../../../Cohomology/ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-03a4d2e8) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IdealFamily.zerosCoeff`](../../../Cohomology/TorsionTheories.lean/25-IdealFamily.zerosCoeff.md#frag-4abaee7f) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`IdealFamily`](../../../Cohomology/TorsionTheories.lean/21-IdealFamily-and-1-more.md#frag-75bdbdb9) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`lerayHirsch`](../../../Cohomology/LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-7e081fa4) · `src/Lib/Cohomology/LerayHirsch.lean`
 - [`relFreeAb`, `abCoker`, `abCoker.π`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`topPoints`, `atSection`, `projLinePow.component`](02-projLinePow.component-and-3-more.md#frag-6119e1c7)
 - [`IsFiniteLerayHirsch`](24-IsFiniteLerayHirsch.md#frag-4dd12d51)
+- [`ComparedTheory`](18-ComparedTheory.md#frag-f80e9b25)
 - [`LineStage`](19-LineStage.md#frag-7a6c8cbc)
 - [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`pullbackAlong`](../../../Cohomology/Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
@@ -55,7 +58,7 @@ content_hash: 8d16f94bb1b8
 - [`pullbackAlong_pullbackAlong`, `mapThenComp_comp`, `comp_assoc_of_eq`](../../../Cohomology/Hodge/CupProduct.lean/21-smul_eq_comp-and-6-more.md#frag-657f6f0f) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`NaturalOp`](20-NaturalOp.md#frag-fa3d0d8a)
 - [`TotalH.comp`](../../../Cohomology/Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
-- [`map`](../../../Cohomology/Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`map`, `_root_.CategoryTheory.Abelian.Ext.toTotalH`](../../../Cohomology/Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`naturality`, `map_pullbackAlong`, `comp_id`](../../../Cohomology/Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-cb4a4814) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`map_restrictAlong_restrictAlong`](10-map_restrictAlong_restrictAlong.md#frag-f68d8636)
 - [`extendToZeros_naturality`](06-extendToZeros_naturality.md#frag-c48d12ff)
@@ -66,6 +69,7 @@ content_hash: 8d16f94bb1b8
 - [`isFiniteLerayHirsch_of_integrate_params`](29-isFiniteLerayHirsch_of_integrate_params.md#frag-0b5a60f9)
 - [`mapThenComp`](../../../Cohomology/Hodge/CupProduct.lean/15-mapThenComp.md#frag-e4e0cfdb) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`map_homClass`](../../../Cohomology/Hodge/CupProduct.lean/18-map_of-and-1-more.md#frag-2c6df2ef) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`Theory.onZeros`](../../../Cohomology/TorsionTheories.lean/37-Theory.onZeros.md#frag-0c5cdd15) · `src/Lib/Cohomology/TorsionTheories.lean`
 
 **Used by:**
 - [`isFiniteLerayHirsch_principal_open`](../GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-5823de57) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
@@ -119,7 +123,7 @@ lemma isFiniteLerayHirsch_topPoints_of_surjective {J : Type*} {d : J → ℕ}
     (hN : D.IsFiniteLerayHirsch N) :
     D.IsFiniteLerayHirsch (relFreeAb I.topPoints) := by
 ```
-<sub>`frag:d3d4196c` · L929–944 · uses [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`restrictAlong`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`elementsProj`](../../../Cohomology/TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f), [`ringOf`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`projLinePow`](../../../Cohomology/ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-03a4d2e8), [`IdealFamily.zerosCoeff`](../../../Cohomology/TorsionTheories.lean/25-IdealFamily.zerosCoeff.md#frag-4abaee7f), [`locConstAlong`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-e376fe5f) +4 more</sub>
+<sub>`frag:d3d4196c` · L929–944 · uses [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`restrictAlong`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`elementsProj`](../../../Cohomology/TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f), [`ringOf`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`projLinePow`](../../../Cohomology/ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-03a4d2e8), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`IdealFamily.zerosCoeff`](../../../Cohomology/TorsionTheories.lean/25-IdealFamily.zerosCoeff.md#frag-4abaee7f) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -226,7 +230,7 @@ end New.Variety
 
 end
 ```
-<sub>`frag:e4e6b198` · L946–1032 · uses [`ringOf`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`projLinePow`](../../../Cohomology/ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-03a4d2e8), [`LineStage`](19-LineStage.md#frag-7a6c8cbc), [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`abCoker`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-4927a93c), [`relFreeAb`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`topPoints`](02-projLinePow.component-and-3-more.md#frag-6119e1c7) +29 more</sub>
+<sub>`frag:e4e6b198` · L946–1032 · uses [`ringOf`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`projLinePow`](../../../Cohomology/ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-03a4d2e8), [`LineStage`](19-LineStage.md#frag-7a6c8cbc), [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`abCoker`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-4927a93c), [`relFreeAb`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`topPoints`](02-projLinePow.component-and-3-more.md#frag-6119e1c7) +35 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

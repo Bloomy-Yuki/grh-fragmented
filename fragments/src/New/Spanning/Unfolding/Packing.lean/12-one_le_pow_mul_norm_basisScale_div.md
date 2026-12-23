@@ -38,6 +38,7 @@ content_hash: 49ef9dd2d545
 
 **Depends on:**
 - [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`basisScale`, `realM`](../Setup.lean/04-reduction-and-4-more.md#frag-8deece9e) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`basisScale_besselFrame`](../Setup.lean/09-basisScale_besselFrame-and-5-more.md#frag-d3a2e89d) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -63,7 +64,7 @@ lemma one_le_pow_mul_norm_basisScale_div [S.IsAdmissible]
     1 ≤ S.b ^ (23 * 𝔰.ϱ) *
       ‖S.basisScale v (𝔰.besselFrame b) / S.basisScale v (𝔰.besselFrame a)‖ := by
 ```
-<sub>`frag:a8944f99` · L242–248 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`basisScale`](../Setup.lean/04-reduction-and-4-more.md#frag-8deece9e), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b)</sub>
+<sub>`frag:a8944f99` · L242–248 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`basisScale`](../Setup.lean/04-reduction-and-4-more.md#frag-8deece9e), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
         exact le_mul_of_one_le_right (pow_nonneg (zero_le_one.trans S.one_le_b) _)
           (one_le_pow₀ h_realM)
 ```
-<sub>`frag:d986fee8` · L250–261 · uses [`realM`](../Setup.lean/04-reduction-and-4-more.md#frag-d33f8059), [`basisScale`](../Setup.lean/04-reduction-and-4-more.md#frag-8deece9e), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`basisScale_besselFrame`](../Setup.lean/09-basisScale_besselFrame-and-5-more.md#frag-d3a2e89d)</sub>
+<sub>`frag:d986fee8` · L250–261 · uses [`realM`](../Setup.lean/04-reduction-and-4-more.md#frag-d33f8059), [`basisScale`](../Setup.lean/04-reduction-and-4-more.md#frag-8deece9e), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`basisScale_besselFrame`](../Setup.lean/09-basisScale_besselFrame-and-5-more.md#frag-d3a2e89d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

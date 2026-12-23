@@ -38,6 +38,7 @@ content_hash: 5d46b657361c
 
 **Depends on:**
 - [`BesselSystem`](../Basic.lean/59-BesselSystem.md#frag-8107fc94) · `src/New/Spanning/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`RealPlace.gramDiscReal`, `pairingBoundSq`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b) · `src/New/Spanning/Bessel/Basic.lean`
 - [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -87,7 +88,7 @@ theorem enorm_integral_pairKernel_cut_le (X : ι → BesselSystem 𝔰 b f)
       .ofReal √(∏ v : ι, pairingBoundSq (γ v) (X v).deg (ρ v) (card (X v).Index)) +
         ∫⁻ y : ι → 𝔰.G₁, ‖φ y‖ₑ * ‖pairKernel X .full γ y - pairKernel X .cut γ y‖ₑ := by
 ```
-<sub>`frag:625499ed` · L244–264 · uses [`BesselSystem`](../Basic.lean/59-BesselSystem.md#frag-8107fc94), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`frameBox`](../Basic.lean/04-frameBox.md#frag-2379eef2), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`pairKernel`](07-pairKernel.md#frag-7735a29a), [`pairingBoundSq`](../Basic.lean/52-InCut-and-4-more.md#frag-5f910d2a)</sub>
+<sub>`frag:625499ed` · L244–264 · uses [`BesselSystem`](../Basic.lean/59-BesselSystem.md#frag-8107fc94), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`frameBox`](../Basic.lean/04-frameBox.md#frag-2379eef2), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`pairKernel`](07-pairKernel.md#frag-7735a29a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +132,7 @@ TODO(agent): one line saying what this block is.
 
 end New.BesselSystem
 ```
-<sub>`frag:517b4914` · L266–289 · uses [`adjointIsometry`](08-adjointIsometry.md#frag-33f8daa5), [`FullOrCut`](../Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`pairKernel`](07-pairKernel.md#frag-7735a29a), [`piKernel`](02-piKernel.md#frag-76a6ed11), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`Filling.frameGram_inv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/35-Filling.frameGram_eq_frameImage-and-1-more.md#frag-7faf25f0) +4 more</sub>
+<sub>`frag:517b4914` · L266–289 · uses [`adjointIsometry`](08-adjointIsometry.md#frag-33f8daa5), [`FullOrCut`](../Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`pairKernel`](07-pairKernel.md#frag-7735a29a), [`piKernel`](02-piKernel.md#frag-76a6ed11), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

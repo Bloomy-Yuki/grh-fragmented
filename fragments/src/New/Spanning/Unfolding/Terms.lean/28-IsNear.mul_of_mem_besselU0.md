@@ -36,14 +36,18 @@ content_hash: ac5ddb627f7b
 **Source:** [`src/New/Spanning/Unfolding/Terms.lean` L511–521](../../../../../../src/New/Spanning/Unfolding/Terms.lean#L511-L521) · **File overview:** [Terms.lean](README.md)
 
 **Depends on:**
-- [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`ratMiddle`, `G`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsNear`](04-termDiscNorm-and-1-more.md#frag-c81775c9)
 - [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`mul_mem_boxedPoints_iff`](../../RemainingTerms/Box.lean/10-mul_mem_boxedPoints_iff.md#frag-a3205fdb) · `src/New/Spanning/RemainingTerms/Box.lean`
 - [`ratToInf_mem_besselU0`](21-ratToInf_mem_besselU0.md#frag-68165e7c)
 - [`boxedPoints`](../../RemainingTerms/Box.lean/08-boxedPoints.md#frag-794c8159) · `src/New/Spanning/RemainingTerms/Box.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_isNearRepresentative_of_besselKernel_ne_zero`](../../RemainingTerms/Size.lean/13-exists_isNearRepresentative_of_besselKernel_ne_zero.md#frag-ce8a3cd7) · `src/New/Spanning/RemainingTerms/Size.lean`
+- [`enorm_amplitudeSum_le_of_termDiscNorm_le`](../../RemainingTerms/Size.lean/19-enorm_amplitudeSum_le_of_termDiscNorm_le.md#frag-9e3856cf) · `src/New/Spanning/RemainingTerms/Size.lean`
 <!-- /frag:links -->
 
 <a id="frag-ae09a3b8"></a>
@@ -67,7 +71,7 @@ lemma IsNear.mul_of_mem_besselU0 {u' : (S.ratMiddle E).G} (h_near : S.IsNear γ)
   show (S.ratToInf (u * γ * u'))⁻¹ * (S.ratToInf u * y) ∈ S.boxedPoints
   simpa [mul_assoc, mul_mem_boxedPoints_iff, ratToInf_mem_besselU0, hu'] using hy'
 ```
-<sub>`frag:ae09a3b8` · L511–521 · uses [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`IsNear`](04-termDiscNorm-and-1-more.md#frag-c81775c9), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`mul_mem_boxedPoints_iff`](../../RemainingTerms/Box.lean/10-mul_mem_boxedPoints_iff.md#frag-a3205fdb), [`ratToInf_mem_besselU0`](21-ratToInf_mem_besselU0.md#frag-68165e7c), [`boxedPoints`](../../RemainingTerms/Box.lean/08-boxedPoints.md#frag-794c8159)</sub>
+<sub>`frag:ae09a3b8` · L511–521 · uses [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsNear`](04-termDiscNorm-and-1-more.md#frag-c81775c9), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`mul_mem_boxedPoints_iff`](../../RemainingTerms/Box.lean/10-mul_mem_boxedPoints_iff.md#frag-a3205fdb), [`ratToInf_mem_besselU0`](21-ratToInf_mem_besselU0.md#frag-68165e7c) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

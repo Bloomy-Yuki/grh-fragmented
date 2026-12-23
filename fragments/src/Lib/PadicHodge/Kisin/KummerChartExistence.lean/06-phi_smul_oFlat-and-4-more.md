@@ -44,6 +44,8 @@ content_hash: 44b2b880dec6
 - [`OFlat`, `Ainf`, `WittCFlat`, `CFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`FrobGroup.φ`, `FrobGroup`](05-FrobGroup-and-4-more.md#frag-6b1456cc)
 - [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`OFlat.frobEnd_apply`](../../PeriodRings/Ainf.lean/28-OFlat.frobEnd_apply.md#frag-b5ad9981) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`flatFq`](../Charts.lean/02-flatFq.md#frag-1a51b2f4) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`Ainf.isUnit_iff_isUnit_constantCoeff`](../../PeriodRings/Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-68290c55) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
@@ -83,7 +85,7 @@ lemma phi_smul_oFlat (x : OFlat) : FrobGroup.φ • x = frobEnd x := by
   change ((1 : FrobGroup Γ) • x) ^ p = frobEnd x
   rw [one_smul, frobEnd_apply]
 ```
-<sub>`frag:fedf7063` · L124–128 · uses [`OFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`FrobGroup.φ`](05-FrobGroup-and-4-more.md#frag-6b1456cc), [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f), [`FrobGroup`](05-FrobGroup-and-4-more.md#frag-fe8defe3)</sub>
+<sub>`frag:fedf7063` · L124–128 · uses [`OFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`FrobGroup.φ`](05-FrobGroup-and-4-more.md#frag-6b1456cc), [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f), [`FrobGroup`](05-FrobGroup-and-4-more.md#frag-fe8defe3), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`OFlat.frobEnd_apply`](../../PeriodRings/Ainf.lean/28-OFlat.frobEnd_apply.md#frag-b5ad9981)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +133,7 @@ lemma phi_smul_wittCFlat (x : WittCFlat) : FrobGroup.φ • x = WittVector.frobe
   rw [frobenius_eq_map_frobenius, ← h_coeff]
   rfl
 ```
-<sub>`frag:05ba110e` · L135–140 · uses [`WittCFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`FrobGroup.φ`](05-FrobGroup-and-4-more.md#frag-6b1456cc), [`FrobGroup`](05-FrobGroup-and-4-more.md#frag-fe8defe3), [`CFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-061c2b35), [`OFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`phi_smul_oFlat`](#frag-fedf7063)</sub>
+<sub>`frag:05ba110e` · L135–140 · uses [`WittCFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`FrobGroup.φ`](05-FrobGroup-and-4-more.md#frag-6b1456cc), [`FrobGroup`](05-FrobGroup-and-4-more.md#frag-fe8defe3), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`CFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-061c2b35), [`OFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`phi_smul_oFlat`](#frag-fedf7063), [`OFlat.frobEnd_apply`](../../PeriodRings/Ainf.lean/28-OFlat.frobEnd_apply.md#frag-b5ad9981)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -182,7 +184,7 @@ lemma isUnit_teichmuller_sub {a b : flatFq f} (h_ne : a ≠ b) :
     IsUnit (teichmuller p a - teichmuller p b) := by
   simpa [Ainf.isUnit_iff_isUnit_constantCoeff, map_sub, sub_eq_zero]
 ```
-<sub>`frag:cfdeaa78` · L147–155 · uses [`flatFq`](../Charts.lean/02-flatFq.md#frag-1a51b2f4), [`Ainf.isUnit_iff_isUnit_constantCoeff`](../../PeriodRings/Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-68290c55)</sub>
+<sub>`frag:cfdeaa78` · L147–155 · uses [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`flatFq`](../Charts.lean/02-flatFq.md#frag-1a51b2f4), [`Ainf.isUnit_iff_isUnit_constantCoeff`](../../PeriodRings/Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-68290c55)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

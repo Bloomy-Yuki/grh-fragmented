@@ -38,6 +38,7 @@ content_hash: 3042347c7c4c
 
 **Depends on:**
 - [`HasLargeGap`, `lowestKType`, `dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`maxCompactU`, `haarK`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`U_one_mem_unitaryGroup`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/32-U_one_mem_unitaryGroup.md#frag-0de8ce34) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`measure_ball_le_integral_dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/41-measure_ball_le_integral_dsCoeff.md#frag-2717d661) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
@@ -64,7 +65,7 @@ with different signs `ε` are this far apart) and `|l i| ≤ L`. Then the mean `
 lemma one_le_pow_mul_kTypeNormSq [Nonempty n] (hl : l.HasLargeGap A) (hL : ∀ i : n, |l i| ≤ L) :
     1 ≤ (2000 * (card n + L + 1) ^ 6) ^ (2 * card n ^ 2) * (4 * l.lowestKType.kTypeNormSq) := by
 ```
-<sub>`frag:f8fb8b1f` · L46–51 · uses [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6)</sub>
+<sub>`frag:f8fb8b1f` · L46–51 · uses [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ TODO(agent): one line saying what this block is.
   rw [← ENNReal.one_le_ofReal, ENNReal.ofReal_mul (by positivity)]
   simpa [h_univ, dsCoeff_of_mem_maxCompactU, integral_const_mul] using h_ball
 ```
-<sub>`frag:0d774fe7` · L53–64 · uses [`maxCompactU`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`U_one_mem_unitaryGroup`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/32-U_one_mem_unitaryGroup.md#frag-0de8ce34), [`haarK`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`measure_ball_le_integral_dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/41-measure_ball_le_integral_dsCoeff.md#frag-2717d661), [`New.DiscreteSeries.integrable_of_compactSpace`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-215396b9), [`dsCoeff_of_mem_maxCompactU`](../../../../Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean/10-dsCoeff_of_mem_maxCompactU.md#frag-5937106d)</sub>
+<sub>`frag:0d774fe7` · L53–64 · uses [`maxCompactU`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`U_one_mem_unitaryGroup`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/32-U_one_mem_unitaryGroup.md#frag-0de8ce34), [`haarK`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`measure_ball_le_integral_dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/41-measure_ball_le_integral_dsCoeff.md#frag-2717d661), [`New.DiscreteSeries.integrable_of_compactSpace`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-215396b9), [`dsCoeff_of_mem_maxCompactU`](../../../../Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean/10-dsCoeff_of_mem_maxCompactU.md#frag-5937106d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

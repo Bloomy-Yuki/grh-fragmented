@@ -38,6 +38,7 @@ content_hash: 3de2a0443f0e
 **Depends on:**
 - [`IsHeckeFunction`, `HasFiniteCosets`](../../../Adelic/Hecke/Basic.lean/13-HasFiniteCosets-and-1-more.md#frag-a4b8d268) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`localIntGL`, `basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`basicDoubleCoset_eq`](24-basicDoubleCoset_eq.md#frag-ea1c08ba)
 - [`isHeckeFunction_doubleCoset`](../../../Adelic/Hecke/Basic.lean/15-isHeckeFunction_doubleCoset.md#frag-bd2a1df9) · `src/Lib/Adelic/Hecke/Basic.lean`
@@ -81,7 +82,7 @@ lemma isHeckeFunction_basicDoubleCoset (j : ℕ) :
   · rw [basicDoubleCoset_eq hg]
     exact isHeckeFunction_doubleCoset (isOpen_localIntGL w) g
 ```
-<sub>`frag:0d4dcf45` · L493–504 · uses [`IsHeckeFunction`](../../../Adelic/Hecke/Basic.lean/13-HasFiniteCosets-and-1-more.md#frag-a4b8d268), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`HasFiniteCosets`](../../../Adelic/Hecke/Basic.lean/13-HasFiniteCosets-and-1-more.md#frag-5dd8219a), [`basicDoubleCoset_eq`](24-basicDoubleCoset_eq.md#frag-ea1c08ba), [`isHeckeFunction_doubleCoset`](../../../Adelic/Hecke/Basic.lean/15-isHeckeFunction_doubleCoset.md#frag-bd2a1df9), [`isOpen_localIntGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/02-map_evalAt_cutGL-and-3-more.md#frag-696754f0)</sub>
+<sub>`frag:0d4dcf45` · L493–504 · uses [`IsHeckeFunction`](../../../Adelic/Hecke/Basic.lean/13-HasFiniteCosets-and-1-more.md#frag-a4b8d268), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`HasFiniteCosets`](../../../Adelic/Hecke/Basic.lean/13-HasFiniteCosets-and-1-more.md#frag-5dd8219a), [`basicDoubleCoset_eq`](24-basicDoubleCoset_eq.md#frag-ea1c08ba), [`isHeckeFunction_doubleCoset`](../../../Adelic/Hecke/Basic.lean/15-isHeckeFunction_doubleCoset.md#frag-bd2a1df9) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

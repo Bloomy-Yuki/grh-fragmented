@@ -39,6 +39,10 @@ content_hash: e0a48cf7d082
 **Depends on:**
 - [`BdRPlus`](../../../../Lib/PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`BdR`](../../../../Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
+- [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`mk`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 - [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -71,7 +75,7 @@ lemma exists_extend_form (W : Submodule BdRPlus BdR) {μ : S.Functional} (hμ : 
       S.extensionLattice.ainfLattice ≤ (W.restrictScalars Ainf).comap ν ∧ ν ∘ₗ S.inclKer.wittMap =
         μ := by
 ```
-<sub>`frag:3826fc27` · L470–479 · uses [`BdRPlus`](../../../../Lib/PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`BdR`](../../../../Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`mk`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`inclKer`](12-inclKer-and-9-more.md#frag-80877b05)</sub>
+<sub>`frag:3826fc27` · L470–479 · uses [`BdRPlus`](../../../../Lib/PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`BdR`](../../../../Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`mk`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +110,7 @@ TODO(agent): one line saying what this block is.
   · rintro _ ⟨⟨t, c⟩, rfl⟩
     simpa [ν, hμ'] using add_mem (hW t) (f_mem c)
 ```
-<sub>`frag:0d6e2575` · L481–495 · uses [`exists_linearMap_form_cocycle_eq_coboundary`](19-exists_linearMap_form_cocycle_eq_coboundary.md#frag-e9abfa29), [`KummerChart.PairingSide.trivialLattice`](../CupProductBound.lean/04-KummerChart.PairingSide.trivialLattice-and-2-more.md#frag-0cfba20d), [`mk`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`KummerChart.PairingSide.wittFst`](../CupProductBound.lean/04-KummerChart.PairingSide.trivialLattice-and-2-more.md#frag-1c193bdc), [`KummerChart.PairingSide.projTrivial`](../CupProductBound.lean/04-KummerChart.PairingSide.trivialLattice-and-2-more.md#frag-63a21335)</sub>
+<sub>`frag:0d6e2575` · L481–495 · uses [`exists_linearMap_form_cocycle_eq_coboundary`](19-exists_linearMap_form_cocycle_eq_coboundary.md#frag-e9abfa29), [`KummerChart.PairingSide.trivialLattice`](../CupProductBound.lean/04-KummerChart.PairingSide.trivialLattice-and-2-more.md#frag-0cfba20d), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`mk`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,7 @@ content_hash: e5f1df3b3a29
 - [`inclHFin`, `toLatticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`inclHFin_mem_besselH`](06-inclHFin_mem_besselH.md#frag-1b918c8c)
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_eq_toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/04-exists_eq_toBesselH.md#frag-2b10304c) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -91,7 +92,7 @@ TODO(agent): one line saying what this block is.
     exists_eq_toBesselH h_mem (by simp [← piN_mul_star])
   exact ⟨k, S.toLatticeBasis.eq_symm_apply.1 hk.symm⟩
 ```
-<sub>`frag:6f40b9d1` · L150–157 · uses [`inclHFin_mem_besselH`](06-inclHFin_mem_besselH.md#frag-1b918c8c), [`toLatticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-87570e10), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`exists_eq_toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/04-exists_eq_toBesselH.md#frag-2b10304c)</sub>
+<sub>`frag:6f40b9d1` · L150–157 · uses [`inclHFin_mem_besselH`](06-inclHFin_mem_besselH.md#frag-1b918c8c), [`toLatticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-87570e10), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`exists_eq_toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/04-exists_eq_toBesselH.md#frag-2b10304c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

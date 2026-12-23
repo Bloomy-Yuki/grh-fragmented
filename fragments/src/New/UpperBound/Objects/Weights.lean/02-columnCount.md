@@ -37,6 +37,8 @@ content_hash: 937a34a8375d
 
 **Depends on:**
 - [`Φ`, `k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`aPlaces`, `liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`a`, `t`, `gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
 
@@ -103,7 +105,10 @@ content_hash: 937a34a8375d
 - [`isLiftWeight_columnCount`](../Columns.lean/43-isLiftWeight_columnCount.md#frag-a1ca0c9f) · `src/New/UpperBound/Objects/Columns.lean`
 - [`liftKernel`](../Columns.lean/45-liftKernel.md#frag-b607e60f) · `src/New/UpperBound/Objects/Columns.lean`
 - [`isEquivariant_sourceFn`](../PoincareMap.lean/11-isEquivariant_sourceFn.md#frag-78e187f8) · `src/New/UpperBound/Objects/PoincareMap.lean`
+- [`besselPeriod`](../PoincareMap.lean/12-besselPeriod.md#frag-78fd50b5) · `src/New/UpperBound/Objects/PoincareMap.lean`
+- [`besselPeriod_apply`](../PoincareMap.lean/13-besselPeriod_apply.md#frag-bbe71f59) · `src/New/UpperBound/Objects/PoincareMap.lean`
 - [`poincareAt`](../PoincareMap.lean/14-poincareAt.md#frag-49b3d73b) · `src/New/UpperBound/Objects/PoincareMap.lean`
+- [`inner_poincareAt`, `poincareAt_smul`](../PoincareMap.lean/15-inner_poincareAt-and-1-more.md#frag-b35a2c9c) · `src/New/UpperBound/Objects/PoincareMap.lean`
 - [`integral_mul_poincareAt`](../PoincareMap.lean/16-integral_mul_poincareAt.md#frag-c40d0f27) · `src/New/UpperBound/Objects/PoincareMap.lean`
 - [`columnCount_le`](03-columnCount_le.md#frag-f004e724)
 - [`columnsY`](04-lastEntry-and-3-more.md#frag-e263315d)
@@ -128,6 +133,10 @@ content_hash: 937a34a8375d
 - [`exists_lowerChainUpTo_poincareAt_eq`](../../Seesaw/SeesawIdentity.lean/21-exists_lowerChainUpTo_poincareAt_eq.md#frag-2da4408b) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`seesaw_identity`](../../Seesaw/SeesawIdentity.lean/23-seesaw_identity.md#frag-d548da35) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`inclXFin_mem_chosenLevel`](../../Seesaw/UnfoldingStages.lean/14-inclXFin_mem_chosenLevel.md#frag-22e267ed) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`unfoldStageOn`, `unfoldStage`](../../Seesaw/UnfoldingStages.lean/18-unfoldStageOn-and-1-more.md#frag-5df21ae6) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`unfoldStageOn_zero`, `unfoldStageOn_succ`](../../Seesaw/UnfoldingStages.lean/19-unfoldStageOn_zero-and-1-more.md#frag-8c1b5f62) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`unfoldStageOn_update`](../../Seesaw/UnfoldingStages.lean/20-unfoldStageOn_update.md#frag-809ef2f4) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`unfoldStage_update`, `isEquivariant_unfoldStageOn`, `continuous_unfoldStage`, `fixesLeft_ratBessel_unfoldStage`](../../Seesaw/UnfoldingStages.lean/21-unfoldStage_update-and-3-more.md#frag-29a46dbe) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`integral_unfoldStageOn`](../../Seesaw/UnfoldingStages.lean/22-integral_unfoldStageOn.md#frag-afe49671) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`exists_unfoldStage_eq_algFormCoeff_of_sourceFn`](../../Seesaw/UnfoldingStages.lean/24-exists_unfoldStage_eq_algFormCoeff_of_sourceFn.md#frag-1b60d530) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`exists_unfoldStageOn_even_eq_sourceFn`](../../Seesaw/UnfoldingStages.lean/25-exists_unfoldStageOn_even_eq_sourceFn.md#frag-fc49023d) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
@@ -173,7 +182,7 @@ def columnCount (τ : D.Φ) (h : ℕ) : ℕ :=
     D.liftWeight 1 τ - (D.k + D.t + 1) / 2
   else if D.k < h ∧ D.t + 1 ∣ h - D.k then D.gap - (D.t + 1) else 0
 ```
-<sub>`frag:1fc6d610` · L51–61 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6)</sub>
+<sub>`frag:1fc6d610` · L51–61 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

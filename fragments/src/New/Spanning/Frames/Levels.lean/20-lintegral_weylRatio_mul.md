@@ -38,15 +38,17 @@ content_hash: 40d72f4e1de6
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`PlaceData`](02-PlaceData.md#frag-bd9f0c39)
 - [`weylRatio`](../Lengths.lean/03-weylRatio.md#frag-7fab4a02) · `src/New/Spanning/Frames/Lengths.lean`
 - [`quotientMeasureFrom`, `floorMeasure`](04-floorMeasure-and-9-more.md#frag-00e79447)
-- [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`Place.weylLaw`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/26-Place.weylLaw.md#frag-d806b5d4) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`descConv_add`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/52-descConv_add.md#frag-0d6a7883) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`descConv_floorMeasure_succ`](18-descConv_floorMeasure_succ.md#frag-e0b8691d)
+- [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`floorWeyl`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-42a98a79) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`weylRatio_succ_mul_floorWeyl_inv`](19-weylRatio_succ_mul_floorWeyl_inv.md#frag-b9919f52)
 - [`lintegral_eq_mul_lintegral_map`](../../../../Lib/General/Measure/QuadricDisintegration.lean/05-measurableEmbedding_units_val-and-5-more.md#frag-c49c0883) · `src/Lib/General/Measure/QuadricDisintegration.lean`
@@ -77,7 +79,7 @@ lemma lintegral_weylRatio_mul {Φ : T.G → ℝ≥0∞} {F : PlaceData ι T m} {
       (∏ a ∈ Finset.range j, modulus (p a / q a).val ^ (𝔰.k + 2 * (𝔰.ϱ - a))) *
         ∫⁻ x : T.G, Φ x ∂F.quotientMeasureFrom 0 := by
 ```
-<sub>`frag:13b25d2d` · L595–604 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`weylRatio`](../Lengths.lean/03-weylRatio.md#frag-7fab4a02), [`quotientMeasureFrom`](04-floorMeasure-and-9-more.md#frag-00e79447), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
+<sub>`frag:13b25d2d` · L595–604 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`weylRatio`](../Lengths.lean/03-weylRatio.md#frag-7fab4a02), [`quotientMeasureFrom`](04-floorMeasure-and-9-more.md#frag-00e79447), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -134,7 +136,7 @@ TODO(agent): one line saying what this block is.
     rintro _ ⟨c, rfl⟩
     simp [h_exp, h_shift, mul_pow, ← mul_assoc, pow_succ']
 ```
-<sub>`frag:d51a2549` · L606–642 · uses [`weylRatio`](../Lengths.lean/03-weylRatio.md#frag-7fab4a02), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999), [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357), [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0), [`quotientMeasureFrom`](04-floorMeasure-and-9-more.md#frag-00e79447), [`Place.weylLaw`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/26-Place.weylLaw.md#frag-d806b5d4), [`descConv_add`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/52-descConv_add.md#frag-0d6a7883) +8 more</sub>
+<sub>`frag:d51a2549` · L606–642 · uses [`weylRatio`](../Lengths.lean/03-weylRatio.md#frag-7fab4a02), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999), [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357), [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0), [`quotientMeasureFrom`](04-floorMeasure-and-9-more.md#frag-00e79447) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

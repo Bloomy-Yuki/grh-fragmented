@@ -37,6 +37,8 @@ content_hash: 459f88a28d82
 
 **Depends on:**
 - [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`EdgeTuple`](31-EdgeTuple-and-9-more.md#frag-4bf9962c)
 - [`PeriodTriple`, `gridPeriod`](47-PeriodTriple-and-1-more.md#frag-45afe882)
@@ -73,7 +75,7 @@ end New
 
 end
 ```
-<sub>`frag:8cc42427` · L906–917 · uses [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`EdgeTuple`](31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`PeriodTriple`](47-PeriodTriple-and-1-more.md#frag-45afe882), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e), [`gridPeriod`](47-PeriodTriple-and-1-more.md#frag-9d10aee8)</sub>
+<sub>`frag:8cc42427` · L906–917 · uses [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`EdgeTuple`](31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`PeriodTriple`](47-PeriodTriple-and-1-more.md#frag-45afe882), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

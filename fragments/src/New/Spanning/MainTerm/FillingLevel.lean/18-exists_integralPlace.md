@@ -36,6 +36,9 @@ content_hash: 7df6ac17aec2
 **Source:** [`src/New/Spanning/MainTerm/FillingLevel.lean` L424–483](../../../../../../src/New/Spanning/MainTerm/FillingLevel.lean#L424-L483) · **File overview:** [FillingLevel.lean](README.md)
 
 **Depends on:**
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`charOnPlaces`](../GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
@@ -43,6 +46,7 @@ content_hash: 7df6ac17aec2
 - [`exists_isAddHaarMeasure_skewAdjoint`](13-exists_isAddHaarMeasure_skewAdjoint.md#frag-f2b13e53)
 - [`TraceOne`](../../../../Lib/General/Measure/QuadricDisintegration.lean/02-TraceOne-and-1-more.md#frag-e9f2eb3b) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`forall_charOnPlaces_mul_eq_one_iff`](15-forall_charOnPlaces_mul_eq_one_iff.md#frag-77f26ba8)
+- [`GFin`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-8e207ca9) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`genIndex_eq_inv_prod_norm`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/16-genIndex_eq_inv_prod_norm.md#frag-835d37e7) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 - [`map_smul_eq_inv_distribHaarChar_smul`](../../../../Lib/General/Measure/HaarModulus.lean/13-map_const_smul_eq_inv_distribHaarChar_smul-and-1-more.md#frag-f42e3bc5) · `src/Lib/General/Measure/HaarModulus.lean`
@@ -76,7 +80,7 @@ zero, where `ψ_f = ψf E` is the standard character of the finite adeles and `�
 generator of the different of `E` in the data `S`. -/
 theorem exists_integralPlace : ∃ P : IntegralPlace (LocProd T), P.ψ = S.charOnPlaces T := by
 ```
-<sub>`frag:369655e1` · L424–430 · uses [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`charOnPlaces`](../GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176)</sub>
+<sub>`frag:369655e1` · L424–430 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`charOnPlaces`](../GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -148,7 +152,7 @@ TODO(agent): one line saying what this block is.
       self_dual := h_dual
       modulus_eq_inv_genIndex := fun _ ↦ rfl }, rfl⟩
 ```
-<sub>`frag:069e9d81` · L432–483 · uses [`IsAdelic`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/25-IsAdelic.md#frag-70545a74), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`exists_isAddHaarMeasure_skewAdjoint`](13-exists_isAddHaarMeasure_skewAdjoint.md#frag-f2b13e53), [`TraceOne`](../../../../Lib/General/Measure/QuadricDisintegration.lean/02-TraceOne-and-1-more.md#frag-e9f2eb3b), [`charOnPlaces`](../GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176), [`forall_charOnPlaces_mul_eq_one_iff`](15-forall_charOnPlaces_mul_eq_one_iff.md#frag-77f26ba8), [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`genIndex_eq_inv_prod_norm`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/16-genIndex_eq_inv_prod_norm.md#frag-835d37e7) +9 more</sub>
+<sub>`frag:069e9d81` · L432–483 · uses [`IsAdelic`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/25-IsAdelic.md#frag-70545a74), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`exists_isAddHaarMeasure_skewAdjoint`](13-exists_isAddHaarMeasure_skewAdjoint.md#frag-f2b13e53), [`TraceOne`](../../../../Lib/General/Measure/QuadricDisintegration.lean/02-TraceOne-and-1-more.md#frag-e9f2eb3b), [`charOnPlaces`](../GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

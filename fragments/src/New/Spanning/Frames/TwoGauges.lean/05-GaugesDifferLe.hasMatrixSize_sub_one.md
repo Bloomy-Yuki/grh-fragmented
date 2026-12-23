@@ -38,7 +38,10 @@ content_hash: e75b847a0d6b
 
 **Depends on:**
 - [`GaugesDifferLe`, `HasMatrixSize`, `LengthLeAt`, `AgreesModulo`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-4067baf5) · `src/New/Spanning/Frames/Lengths.lean`
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11) · `src/New/Spanning/Frames/Lengths.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`lengthLeAt_mulVec_iff`, `single_mem_vecsOfSize`](../Lengths.lean/20-HasMatrixSize.mulVec-and-8-more.md#frag-370b91d0) · `src/New/Spanning/Frames/Lengths.lean`
 - [`neg_mem_ofSize`](../Lengths.lean/16-IsHead.star_head-and-4-more.md#frag-c805c173) · `src/New/Spanning/Frames/Lengths.lean`
 - [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -46,7 +49,8 @@ content_hash: e75b847a0d6b
 - [`inverse_star_unit`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/10-inverse_star_unit.md#frag-47c738d1) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`adjoint_apply_mem_ofSize`](../Lengths.lean/24-adjoint_apply_mem_ofSize.md#frag-c299896f) · `src/New/Spanning/Frames/Lengths.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`hasMatrixSize_inv_of_mem_unipotentBelow`](11-hasMatrixSize_inv_of_mem_unipotentBelow.md#frag-e3af8ba4)
 <!-- /frag:links -->
 
 <a id="frag-0c10450c"></a>
@@ -65,7 +69,7 @@ lemma GaugesDifferLe.hasMatrixSize_sub_one (hr_star : star r.val = r)
     (h : S.GaugesDifferLe r g (g * x) 0 i) :
     S.HasMatrixSize (i + 4) (r⁻¹.val • ((x : Matrix 𝔰.BesselIndex 𝔰.BesselIndex A) - 1)) := by
 ```
-<sub>`frag:0c10450c` · L188–193 · uses [`GaugesDifferLe`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-4067baf5), [`HasMatrixSize`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-3c0c0ae6), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
+<sub>`frag:0c10450c` · L188–193 · uses [`GaugesDifferLe`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-4067baf5), [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`HasMatrixSize`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-3c0c0ae6), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +108,7 @@ TODO(agent): one line saying what this block is.
     simp [hN, hr_star, ← inverse_star_unit, h_inv, mul_sub, Matrix.sub_mul]
   exact fun a b ↦ adjoint_apply_mem_ofSize h_adj a b fun n _ k ↦ h_col k n
 ```
-<sub>`frag:9144ea28` · L195–213 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`LengthLeAt`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-20890cf7), [`lengthLeAt_mulVec_iff`](../Lengths.lean/20-HasMatrixSize.mulVec-and-8-more.md#frag-370b91d0), [`single_mem_vecsOfSize`](../Lengths.lean/20-HasMatrixSize.mulVec-and-8-more.md#frag-037115db), [`AgreesModulo`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-8bbf2139), [`neg_mem_ofSize`](../Lengths.lean/16-IsHead.star_head-and-4-more.md#frag-c805c173), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`form_mul_inv_eq`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-79991397) +2 more</sub>
+<sub>`frag:9144ea28` · L195–213 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`LengthLeAt`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-20890cf7), [`lengthLeAt_mulVec_iff`](../Lengths.lean/20-HasMatrixSize.mulVec-and-8-more.md#frag-370b91d0), [`single_mem_vecsOfSize`](../Lengths.lean/20-HasMatrixSize.mulVec-and-8-more.md#frag-037115db) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

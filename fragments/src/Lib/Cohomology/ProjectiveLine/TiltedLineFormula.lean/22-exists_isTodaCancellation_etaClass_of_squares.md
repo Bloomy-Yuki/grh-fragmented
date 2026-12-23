@@ -55,12 +55,14 @@ content_hash: 0d5bd958fd38
 - [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`IsTodaCancellation`](13-IsTodaCancellation.md#frag-4492070f)
 - [`etaClass`](../ChernClass.lean/40-etaClass-and-1-more.md#frag-20ad7154) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`extension`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/10-extension.md#frag-233ae1f8) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
 - [`freeAb.hom_ext`](../../Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`discTwist_comp_evalZero`](../PerfectLine.lean/11-discTwist_comp_evalZero.md#frag-53a7e62a) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
 - [`exists_isTodaCancellation`](16-exists_isTodaCancellation.md#frag-5d117bca)
 - [`oneSub_comp_gluing`](../PerfectLine.lean/12-oneSub_comp_gluing.md#frag-56f97721) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
 - [`shortExact_kummerSeq`](../ChernClass.lean/06-shortExact_kummerSeq.md#frag-480f5962) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`map_id`](../../Etale/Basic.lean/33-map_id-and-2-more.md#frag-d4746a98) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`shortExact_extension`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/11-shortExact_extension.md#frag-19acfe12) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
 
 **Used by:**
 - [`exists_isTodaCancellation_etaClass`](23-exists_isTodaCancellation_etaClass.md#frag-9b147cec)
@@ -99,7 +101,7 @@ private lemma exists_isTodaCancellation_etaClass_of_squares [Algebra A ℂ_[ℓ]
       IsTodaCancellation gluing δ q (etaClass (genericTestOver A)) (tateGen (genericTestOver A))
         j y ω := by
 ```
-<sub>`frag:a8a5a4b1` · L902–924 · uses [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`twoDiscs`](../PerfectLine.lean/05-tiltPointsSum-and-1-more.md#frag-b04fbd1d), [`cocycle`](../ChernClass.lean/36-cocycle.md#frag-3f90edcb), [`genericTestOver`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/17-genericTestOver-and-1-more.md#frag-825a29b7), [`tiltPointsSum`](../PerfectLine.lean/05-tiltPointsSum-and-1-more.md#frag-0263d9a5), [`pointOrTorus`](../PerfectLine.lean/03-monoidAlg-and-4-more.md#frag-f01b0389), [`kummerSeq`](../ChernClass.lean/03-kummerSeq.md#frag-e5164ebb) +13 more</sub>
+<sub>`frag:a8a5a4b1` · L902–924 · uses [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`twoDiscs`](../PerfectLine.lean/05-tiltPointsSum-and-1-more.md#frag-b04fbd1d), [`cocycle`](../ChernClass.lean/36-cocycle.md#frag-3f90edcb), [`genericTestOver`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/17-genericTestOver-and-1-more.md#frag-825a29b7), [`tiltPointsSum`](../PerfectLine.lean/05-tiltPointsSum-and-1-more.md#frag-0263d9a5), [`pointOrTorus`](../PerfectLine.lean/03-monoidAlg-and-4-more.md#frag-f01b0389), [`kummerSeq`](../ChernClass.lean/03-kummerSeq.md#frag-e5164ebb) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -134,7 +136,7 @@ TODO(agent): one line saying what this block is.
   rw [← h_eta, ← h_gen]
   exact h_toda
 ```
-<sub>`frag:00776d78` · L926–940 · uses [`origin`](../PerfectLine.lean/08-origin-and-2-more.md#frag-cc85013d), [`oneSub`](../PerfectLine.lean/08-origin-and-2-more.md#frag-97a1b8fa), [`discTwist`](../PerfectLine.lean/10-pointOrTorusTwist-and-1-more.md#frag-a0d937a4), [`freeAb.hom_ext`](../../Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e), [`discTwist_comp_evalZero`](../PerfectLine.lean/11-discTwist_comp_evalZero.md#frag-53a7e62a), [`exists_isTodaCancellation`](16-exists_isTodaCancellation.md#frag-5d117bca), [`oneSub_comp_gluing`](../PerfectLine.lean/12-oneSub_comp_gluing.md#frag-56f97721), [`cocycle`](../ChernClass.lean/36-cocycle.md#frag-3f90edcb) +5 more</sub>
+<sub>`frag:00776d78` · L926–940 · uses [`origin`](../PerfectLine.lean/08-origin-and-2-more.md#frag-cc85013d), [`oneSub`](../PerfectLine.lean/08-origin-and-2-more.md#frag-97a1b8fa), [`discTwist`](../PerfectLine.lean/10-pointOrTorusTwist-and-1-more.md#frag-a0d937a4), [`freeAb.hom_ext`](../../Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e), [`discTwist_comp_evalZero`](../PerfectLine.lean/11-discTwist_comp_evalZero.md#frag-53a7e62a), [`exists_isTodaCancellation`](16-exists_isTodaCancellation.md#frag-5d117bca), [`oneSub_comp_gluing`](../PerfectLine.lean/12-oneSub_comp_gluing.md#frag-56f97721), [`cocycle`](../ChernClass.lean/36-cocycle.md#frag-3f90edcb) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

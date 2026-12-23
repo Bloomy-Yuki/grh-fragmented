@@ -37,6 +37,7 @@ content_hash: eb8d18c9fb43
 **Source:** [`src/New/UpperBound/ElementaryDivisors/Depth.lean` L651–707](../../../../../../src/New/UpperBound/ElementaryDivisors/Depth.lean#L651-L707) · **File overview:** [Depth.lean](README.md)
 
 **Depends on:**
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`deepForms`](../TwistingData.lean/07-defectConditions-and-1-more.md#frag-9813c45f) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`exponentOf`, `polyOfCoeffs`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0) · `src/Lib/GLn/SchurModule/Basic.lean`
@@ -79,7 +80,7 @@ theorem exists_le_weight_of_mem_deepForms [CharP K T.p] {n r τ : ℕ}
       τ ≤ (exponentOf β).weight fun v : Fin k × ZMod N ↦
           (T.deepIndicator r v / T.P ^ (if 2 * r ≤ v.1 then 2 * r else 1) : ℝ) := by
 ```
-<sub>`frag:cb0ac562` · L651–661 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`deepForms`](../TwistingData.lean/07-defectConditions-and-1-more.md#frag-9813c45f), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0), [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac)</sub>
+<sub>`frag:cb0ac562` · L651–661 · uses [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`deepForms`](../TwistingData.lean/07-defectConditions-and-1-more.md#frag-9813c45f), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0), [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -144,7 +145,7 @@ end Weight
 
 end New.FrobeniusCycle
 ```
-<sub>`frag:4de3cda4` · L663–707 · uses [`finite_residueField`](../TwistingData.lean/10-sqrtPrime_ne_zero-and-1-more.md#frag-73d652da), [`deepOrder`](06-deepOrder.md#frag-88175184), [`entryFormValue`](19-entryFormValue.md#frag-5dccce95), [`exists_eval_entryFormValue_eq_pow_deepOrder`](24-exists_eval_entryFormValue_eq_pow_deepOrder.md#frag-094cdbd3), [`prod_deepOrder_le`](07-prod_deepOrder_le.md#frag-465026aa), [`specializeShallow`](10-specializeShallow.md#frag-d15e0c33), [`polyOfCoeffs`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-9b3d2a8e), [`specializeShallow_polyOfCoeffs_ne_zero`](12-specializeShallow_polyOfCoeffs_ne_zero.md#frag-1b3ef128) +9 more</sub>
+<sub>`frag:4de3cda4` · L663–707 · uses [`finite_residueField`](../TwistingData.lean/10-sqrtPrime_ne_zero-and-1-more.md#frag-73d652da), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`deepOrder`](06-deepOrder.md#frag-88175184), [`entryFormValue`](19-entryFormValue.md#frag-5dccce95), [`exists_eval_entryFormValue_eq_pow_deepOrder`](24-exists_eval_entryFormValue_eq_pow_deepOrder.md#frag-094cdbd3), [`prod_deepOrder_le`](07-prod_deepOrder_le.md#frag-465026aa), [`specializeShallow`](10-specializeShallow.md#frag-d15e0c33), [`polyOfCoeffs`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-9b3d2a8e) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

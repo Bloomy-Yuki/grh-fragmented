@@ -38,6 +38,8 @@ content_hash: f5f6d88be663
 
 **Depends on:**
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Classes`, `BesselCoord`, `G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`classUnipotent₀`, `classUnipotent`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -59,6 +61,7 @@ content_hash: f5f6d88be663
 - [`mem_besselFixer_of_mem_besselU0`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/46-frameMatrix_mul_besselH-and-3-more.md#frag-19517dcb) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`enorm_besselSystem_cut_mul`](08-enorm_besselSystem_cut_mul.md#frag-f9b0ac22)
 - [`mul_mem_boxedPoints_iff`](../Box.lean/10-mul_mem_boxedPoints_iff.md#frag-a3205fdb) · `src/New/Spanning/RemainingTerms/Box.lean`
+- [`Shape.Form.besselU0`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`tsum_schurIntegral_le`](../SchurOrbit.lean/27-tsum_schurIntegral_le.md#frag-38b6b3bb) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
@@ -96,7 +99,7 @@ lemma lintegral_boxCutoff_le_of_average {X : Type*} [MeasurableSpace X] [S.IsAdm
     ∫⁻ y : NumberField.InfinitePlace E → 𝔰.G₁, S.boxCutoff c y * S.besselCutNormSq y * F y ≤
       C * (ENNReal.ofReal S.unipotentCovolume * card S.BesselCoord) := by
 ```
-<sub>`frag:c15ac729` · L264–285 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`boxedPoints`](../Box.lean/08-boxedPoints.md#frag-794c8159), [`boxCutoff`](02-boxCutoff-and-3-more.md#frag-96fe1ece), [`besselCutNormSq`](02-boxCutoff-and-3-more.md#frag-b2a6d58c) +2 more</sub>
+<sub>`frag:c15ac729` · L264–285 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`boxedPoints`](../Box.lean/08-boxedPoints.md#frag-794c8159) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -179,7 +182,7 @@ end New.Filling
 
 end
 ```
-<sub>`frag:b1972480` · L287–349 · uses [`classUnipotent`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`reducedIndicator`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-0c8326b5), [`classCutoff`](../../Unfolding/Setup.lean/26-classCutoff.md#frag-ba711383), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`exists_classCutoff_eq_mul`](../../Unfolding/Setup.lean/27-exists_classCutoff_eq_mul.md#frag-98887ba4), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) +14 more</sub>
+<sub>`frag:b1972480` · L287–349 · uses [`classUnipotent`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`reducedIndicator`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-0c8326b5), [`classCutoff`](../../Unfolding/Setup.lean/26-classCutoff.md#frag-ba711383), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

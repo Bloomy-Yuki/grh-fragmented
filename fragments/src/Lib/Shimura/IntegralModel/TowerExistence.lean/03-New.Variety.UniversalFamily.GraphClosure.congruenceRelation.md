@@ -64,7 +64,8 @@ content_hash: be2b697b163b
 - [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`New.Variety.cancels_moebius_of_factorsThrough_sup`](02-New.Variety.cancels_moebius_of_factorsThrough_sup.md#frag-a1a3b2f1)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.Variety.exists_model`](13-New.Variety.exists_model.md#frag-857ea4e3)
 <!-- /frag:links -->
 
 <a id="frag-59a94b8b"></a>

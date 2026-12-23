@@ -37,6 +37,8 @@ content_hash: 41b1063dd6a9
 
 **Depends on:**
 - [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff)
+- [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`IsPullbackAlong`](12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4)
 
 **Used by:**
@@ -59,7 +61,7 @@ content_hash: 41b1063dd6a9
 /-- Every object has a pull-back along `b`, namely `b ≫ x`. -/
 lemma exists_isPullbackAlong : ∃ x' : ThetaObject X S', IsPullbackAlong b x' x := ⟨b ≫ x, rfl⟩
 ```
-<sub>`frag:dc0b05a4` · L302–303 · uses [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`IsPullbackAlong`](12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4)</sub>
+<sub>`frag:dc0b05a4` · L302–303 · uses [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`IsPullbackAlong`](12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

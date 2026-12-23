@@ -37,8 +37,10 @@ content_hash: 305e9e391006
 
 **Depends on:**
 - [`reduction`, `places`](12-ResidueRing-and-5-more.md#frag-39eeed39)
+- [`Modulus`](11-Modulus.md#frag-3acaf0aa)
 - [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`idem_mem_Ô`](../../../Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-3de53e6b) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`reduction_congr`](22-reduction_congr.md#frag-ae74f5fc)
 - [`liftFn`](13-liftFn.md#frag-62711b29)
 - [`boxIndicator`](../../MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
@@ -70,7 +72,7 @@ lemma reduction_idem_mul :
     𝔪.reduction (⟨idem 𝔪.places, idem_mem_Ô 𝔪.places⟩ * x) = 𝔪.reduction x :=
   𝔪.reduction_congr fun w hw ↦ by simp [hw]
 ```
-<sub>`frag:fdd2e222` · L454–458 · uses [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`places`](12-ResidueRing-and-5-more.md#frag-06262d03), [`idem_mem_Ô`](../../../Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-3de53e6b), [`reduction_congr`](22-reduction_congr.md#frag-ae74f5fc)</sub>
+<sub>`frag:fdd2e222` · L454–458 · uses [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39), [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`places`](12-ResidueRing-and-5-more.md#frag-06262d03), [`idem_mem_Ô`](../../../Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-3de53e6b), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduction_congr`](22-reduction_congr.md#frag-ae74f5fc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ lemma liftFn_one : 𝔪.liftFn 1 = boxIndicator n 𝔪.places := by
   rw [liftFn_apply, boxIndicator_apply]
   split_ifs <;> simp_all [mem_integralBox]
 ```
-<sub>`frag:c5834421` · L461–472 · uses [`liftFn`](13-liftFn.md#frag-62711b29), [`boxIndicator`](../../MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`places`](12-ResidueRing-and-5-more.md#frag-06262d03), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`boxIndicator_apply`](../../MixedModel/SchwartzBruhat.lean/05-boxIndicator_apply-and-2-more.md#frag-8b4d167b), [`mem_integralBox`](../../MixedModel/SchwartzBruhat.lean/05-boxIndicator_apply-and-2-more.md#frag-155480a7)</sub>
+<sub>`frag:c5834421` · L461–472 · uses [`liftFn`](13-liftFn.md#frag-62711b29), [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`boxIndicator`](../../MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`places`](12-ResidueRing-and-5-more.md#frag-06262d03), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`boxIndicator_apply`](../../MixedModel/SchwartzBruhat.lean/05-boxIndicator_apply-and-2-more.md#frag-8b4d167b), [`mem_integralBox`](../../MixedModel/SchwartzBruhat.lean/05-boxIndicator_apply-and-2-more.md#frag-155480a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

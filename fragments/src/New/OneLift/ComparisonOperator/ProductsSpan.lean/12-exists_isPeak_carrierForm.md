@@ -44,10 +44,14 @@ content_hash: b76d35f861cd
 - [`signedSpace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`New.Rows.IsPeak`](../../../../Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean/15-New.Rows.IsPeak.md#frag-71892d1a) · `src/Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean`
+- [`move`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`firstMinimum`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-1192dd31) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`New.Rows.exists_isPeak_of_mem_rapidOfLevel`](../../../../Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean/18-New.Rows.exists_isPeak_of_mem_rapidOfLevel.md#frag-e09dee00) · `src/Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean`
 - [`carrierForm_ne_zero`](../ThreeExchanges.lean/11-carrierForm_ne_zero.md#frag-5a99c197) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd) · `src/New/Reduction/Data/Magnitudes.lean`
+- [`New.Rows.IsPeak.le_firstMinimum`](../../../../Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean/23-New.Rows.IsPeak.le_firstMinimum.md#frag-bf0061fb) · `src/Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean`
 - [`star_sqrtNegDInE`](../../../Derivatives/Field/PrimeDecomposition.lean/08-coe_sqrtNegDInE-and-7-more.md#frag-0a1ea583) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`apply_mul_of_mem_rapidOfLevel`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/07-mem_rapidOfLevel_iff-and-3-more.md#frag-c7c678f0) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
 
 **Used by:**
@@ -77,7 +81,7 @@ lemma exists_isPeak_carrierForm {o : D.CarrierIndex → ℤ} (ho : IsPosFirstOrd
     ∃ g₁ : New.G D.E (1 ⊕ᵥ -1 : D.CarrierIndex → ℤˣ), IsPeak (carrierForm D.E D.m) g₁ ∧
       (√(5 * D.b * √D.b))⁻¹ ≤ ((signedSpace D.E (1 ⊕ᵥ -1)).move g₁).firstMinimum := by
 ```
-<sub>`frag:e9092a02` · L378–390 · uses [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`IsPosFirstOrder`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`carrierForm`](../ExchangeData.lean/04-carrierForm.md#frag-363edba8), [`rapidOfLevel`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-bfc3b732), [`signedSpace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`IsAdelicHol`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-f37f5cd6), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) +3 more</sub>
+<sub>`frag:e9092a02` · L378–390 · uses [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`IsPosFirstOrder`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`carrierForm`](../ExchangeData.lean/04-carrierForm.md#frag-363edba8), [`rapidOfLevel`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-bfc3b732), [`signedSpace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`IsAdelicHol`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-f37f5cd6), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +113,7 @@ TODO(agent): one line saying what this block is.
   -- The level used is `√(-d)`, with `d = P.d` and `K = ℚ(√(-d))`; its norm `√d` is at most `√b`.
   simpa [P.d_prime.pos] using D.le_of_hasLogBound
 ```
-<sub>`frag:45894255` · L392–403 · uses [`New.Rows.exists_isPeak_of_mem_rapidOfLevel`](../../../../Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean/18-New.Rows.exists_isPeak_of_mem_rapidOfLevel.md#frag-e09dee00), [`carrierForm_ne_zero`](../ThreeExchanges.lean/11-carrierForm_ne_zero.md#frag-5a99c197), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`HasHolGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-0608c149), [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd), [`star_sqrtNegDInE`](../../../Derivatives/Field/PrimeDecomposition.lean/08-coe_sqrtNegDInE-and-7-more.md#frag-0a1ea583) +1 more</sub>
+<sub>`frag:45894255` · L392–403 · uses [`New.Rows.exists_isPeak_of_mem_rapidOfLevel`](../../../../Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean/18-New.Rows.exists_isPeak_of_mem_rapidOfLevel.md#frag-e09dee00), [`carrierForm_ne_zero`](../ThreeExchanges.lean/11-carrierForm_ne_zero.md#frag-5a99c197), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`HasHolGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-0608c149), [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd), [`New.Rows.IsPeak.le_firstMinimum`](../../../../Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean/23-New.Rows.IsPeak.le_firstMinimum.md#frag-bf0061fb) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

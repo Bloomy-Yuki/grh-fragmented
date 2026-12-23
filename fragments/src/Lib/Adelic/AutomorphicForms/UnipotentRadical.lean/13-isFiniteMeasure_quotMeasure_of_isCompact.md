@@ -39,7 +39,9 @@ content_hash: d2a10f33a8c8
 **Depends on:**
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`unipotentRadical`](03-unipotentRadical.md#frag-12ffb742)
+- [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`isFiniteMeasure_quotMeasure_of_cocompact`](../../QuotientMeasure/Basic.lean/32-isFiniteMeasure_quotMeasure_of_cocompact.md#frag-14198ccf) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
@@ -67,7 +69,7 @@ theorem isFiniteMeasure_quotMeasure_of_isCompact {K : Set (G E s)} (hK : IsCompa
   obtain ⟨γ, ⟨hγΓ, hγN⟩, hγu⟩ := h_cover u u.property
   exact ⟨⟨γ, hγN⟩, hγΓ, hγu⟩
 ```
-<sub>`frag:9df8754c` · L281–290 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotentRadical`](03-unipotentRadical.md#frag-12ffb742), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`isFiniteMeasure_quotMeasure_of_cocompact`](../../QuotientMeasure/Basic.lean/32-isFiniteMeasure_quotMeasure_of_cocompact.md#frag-14198ccf)</sub>
+<sub>`frag:9df8754c` · L281–290 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotentRadical`](03-unipotentRadical.md#frag-12ffb742), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`isFiniteMeasure_quotMeasure_of_cocompact`](../../QuotientMeasure/Basic.lean/32-isFiniteMeasure_quotMeasure_of_cocompact.md#frag-14198ccf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

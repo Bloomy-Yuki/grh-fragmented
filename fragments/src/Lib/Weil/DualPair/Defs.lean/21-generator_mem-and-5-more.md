@@ -43,6 +43,7 @@ content_hash: dc39addc84a4
 
 **Depends on:**
 - [`generator`](18-generator.md#frag-c5fea6a4)
+- [`Modulus`](11-Modulus.md#frag-3acaf0aa)
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isGenerator_generator`](19-isGenerator_generator-and-3-more.md#frag-fbbb9954)
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -52,12 +53,12 @@ content_hash: dc39addc84a4
 **Used by:**
 - [`liftFn_single`](24-liftFn_single.md#frag-351cacfc)
 - [`Modulus.finIdeleAbs_generator`](../Flip.lean/15-Modulus.finIdeleAbs_generator.md#frag-ef41ed19) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`finHeisenbergOp_generator_smul_pointDatumY`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/34-finHeisenbergOp_generator_smul_pointDatumY.md#frag-36326601) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`reduction_congr`](22-reduction_congr.md#frag-8bd5b3a1)
 - [`Modulus.exists_pairWeil_vacTranslate`](../Flip.lean/16-Modulus.exists_pairWeil_vacTranslate.md#frag-bd2687ab) · `src/Lib/Weil/DualPair/Flip.lean`
 - [`exists_isPrimitive_addChar`](30-exists_isPrimitive_addChar.md#frag-6c4568b7)
 - [`generator_inv_mul_normQ_mul_star_mem`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/05-generator_inv_mul_normQ_mul_star_mem.md#frag-a29d48fb) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`star_idem_smul_mem_translations`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/36-star_idem_smul_mem_translations.md#frag-79d60648) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
-- [`finHeisenbergOp_generator_smul_pointDatumY`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/34-finHeisenbergOp_generator_smul_pointDatumY.md#frag-36326601) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`exists_rho_finVec_vacElem_eq_sum_modDatum`](../../../General/Algebra/LevelModulus.lean/14-exists_rho_finVec_vacElem_eq_sum_modDatum.md#frag-8c6cf82f) · `src/Lib/General/Algebra/LevelModulus.lean`
 - [`_root_.New.DescentPair.genIntAdele`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-0146f2fd) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`genIdele_apply_of_notMem`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/10-genIdele_apply_of_notMem.md#frag-e56b97b9) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
@@ -79,7 +80,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma generator_mem : 𝔪.generator.val ∈ Ô E := 𝔪.isGenerator_generator.mem
 ```
-<sub>`frag:5aa32aea` · L404–404 · uses [`generator`](18-generator.md#frag-c5fea6a4), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`isGenerator_generator`](19-isGenerator_generator-and-3-more.md#frag-fbbb9954)</sub>
+<sub>`frag:5aa32aea` · L404–404 · uses [`generator`](18-generator.md#frag-c5fea6a4), [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`isGenerator_generator`](19-isGenerator_generator-and-3-more.md#frag-fbbb9954)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +102,7 @@ TODO(agent): one line saying what this block is.
 lemma generator_apply_of_notMem {w : FinPlace E} (hw : w ∉ 𝔪.places) : 𝔪.generator.val w = 1 :=
   𝔪.isGenerator_generator.apply_of_notMem w hw
 ```
-<sub>`frag:f2b14bc3` · L407–408 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`places`](12-ResidueRing-and-5-more.md#frag-06262d03), [`generator`](18-generator.md#frag-c5fea6a4), [`isGenerator_generator`](19-isGenerator_generator-and-3-more.md#frag-fbbb9954)</sub>
+<sub>`frag:f2b14bc3` · L407–408 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`places`](12-ResidueRing-and-5-more.md#frag-06262d03), [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`generator`](18-generator.md#frag-c5fea6a4), [`isGenerator_generator`](19-isGenerator_generator-and-3-more.md#frag-fbbb9954)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +125,7 @@ lemma reduction_eq_zero_iff_generator_inv_mul_mem (x : Ô E) :
     𝔪.reduction x = 0 ↔ 𝔪.generator⁻¹.val * x ∈ Ô E :=
   𝔪.isGenerator_generator.reduction_eq_zero_iff x
 ```
-<sub>`frag:c8bf7c14` · L411–413 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39), [`generator`](18-generator.md#frag-c5fea6a4), [`isGenerator_generator`](19-isGenerator_generator-and-3-more.md#frag-fbbb9954)</sub>
+<sub>`frag:c8bf7c14` · L411–413 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39), [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`generator`](18-generator.md#frag-c5fea6a4), [`isGenerator_generator`](19-isGenerator_generator-and-3-more.md#frag-fbbb9954)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -151,7 +152,7 @@ lemma generator_spec :
   ⟨𝔪.generator_mem, fun _ ↦ 𝔪.generator_apply_of_notMem,
     𝔪.reduction_eq_zero_iff_generator_inv_mul_mem⟩
 ```
-<sub>`frag:1636f9bd` · L416–422 · uses [`generator`](18-generator.md#frag-c5fea6a4), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`places`](12-ResidueRing-and-5-more.md#frag-06262d03), [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39), [`generator_mem`](#frag-5aa32aea), [`generator_apply_of_notMem`](#frag-f2b14bc3), [`reduction_eq_zero_iff_generator_inv_mul_mem`](#frag-c8bf7c14)</sub>
+<sub>`frag:1636f9bd` · L416–422 · uses [`generator`](18-generator.md#frag-c5fea6a4), [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`places`](12-ResidueRing-and-5-more.md#frag-06262d03), [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39), [`generator_mem`](#frag-5aa32aea), [`generator_apply_of_notMem`](#frag-f2b14bc3) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -176,7 +177,7 @@ lemma valued_generator (w : IsDedekindDomain.HeightOneSpectrum (𝓞 E)) :
     Valued.v (𝔪.generator.val w) = .exp (-multiplicity w.asIdeal 𝔪.ideal) :=
   𝔪.isGenerator_generator.valued_apply w
 ```
-<sub>`frag:2e7b1f79` · L425–429 · uses [`generator`](18-generator.md#frag-c5fea6a4), [`isGenerator_generator`](19-isGenerator_generator-and-3-more.md#frag-fbbb9954)</sub>
+<sub>`frag:2e7b1f79` · L425–429 · uses [`generator`](18-generator.md#frag-c5fea6a4), [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`isGenerator_generator`](19-isGenerator_generator-and-3-more.md#frag-fbbb9954)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -201,7 +202,7 @@ lemma reduction_eq_zero_iff {z : Ô E} :
     𝔪.reduction z = 0 ↔ z ∈ 𝔪.ideal.map (algebraMap (𝓞 E) (Ô E)) :=
   (exists_reduction_and_idele_generator 𝔪.ne_bot).choose_spec.right.left
 ```
-<sub>`frag:b8a543de` · L432–436 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39), [`exists_reduction_and_idele_generator`](../../../Adelic/Adeles/LocalFactors.lean/05-exists_reduction_and_idele_generator.md#frag-8e407d63)</sub>
+<sub>`frag:b8a543de` · L432–436 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39), [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`exists_reduction_and_idele_generator`](../../../Adelic/Adeles/LocalFactors.lean/05-exists_reduction_and_idele_generator.md#frag-8e407d63)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

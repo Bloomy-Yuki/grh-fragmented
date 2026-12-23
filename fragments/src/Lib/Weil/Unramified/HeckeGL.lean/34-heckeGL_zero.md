@@ -37,9 +37,10 @@ content_hash: 1a8c37beb7a3
 
 **Depends on:**
 - [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`LocField`, `ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localIntGL`, `basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`heckeGL`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`LocField`, `ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`basicCosetRep`](21-basicCosetRep.md#frag-5520d580)
 - [`transposeGL_mem_basicDoubleCoset`](27-transposeGL_mem_basicDoubleCoset.md#frag-7fa13e05)
@@ -70,7 +71,7 @@ identity. -/
 lemma heckeGL_zero {x : W} (hx : x ∈ levelSpace (A := A) π (localIntGL n w)) :
     heckeGL π 0 x = x := by
 ```
-<sub>`frag:24d42bd7` · L647–650 · uses [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`heckeGL`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce)</sub>
+<sub>`frag:24d42bd7` · L647–650 · uses [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`heckeGL`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +103,7 @@ end New
 
 end HeckeGL
 ```
-<sub>`frag:1eec708e` · L652–663 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`basicCosetRep`](21-basicCosetRep.md#frag-5520d580), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`transposeGL_mem_basicDoubleCoset`](27-transposeGL_mem_basicDoubleCoset.md#frag-7fa13e05), [`basicCosetRep_mem_basicDoubleCoset`](22-basicCosetRep_mem_basicDoubleCoset-and-2-more.md#frag-6e78553c), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) +3 more</sub>
+<sub>`frag:1eec708e` · L652–663 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`basicCosetRep`](21-basicCosetRep.md#frag-5520d580), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`transposeGL_mem_basicDoubleCoset`](27-transposeGL_mem_basicDoubleCoset.md#frag-7fa13e05), [`basicCosetRep_mem_basicDoubleCoset`](22-basicCosetRep_mem_basicDoubleCoset-and-2-more.md#frag-6e78553c) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

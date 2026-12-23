@@ -39,8 +39,11 @@ content_hash: 9c4295f0fb5c
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) · `src/New/Spanning/Bessel/Basic.lean`
+- [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`linkForm`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-9a79c88e) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`gram_linkForm_eq_zero_of_le_link`](../BorderedDeterminant.lean/04-gram_linkForm_eq_zero_of_le_link.md#frag-a66ba604) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`_root_.New.mem_link_iff_orthogonal`](../../Unfolding/Link.lean/47-_root_.New.mem_link_iff_orthogonal.md#frag-7f918057) · `src/New/Spanning/Unfolding/Link.lean`
@@ -71,7 +74,7 @@ lemma det_conjTranspose_mul_linkForm_mul_ne_zero {ρ : Type} [Fintype ρ] {i : �
     (hy'_indep : ∀ t : Fin i → E, y' *ᵥ t ∈ link γ' ⊓ link γ → t = 0) :
     (yᴴ * S.linkForm * y').det ≠ 0 := by
 ```
-<sub>`frag:627b158e` · L290–300 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`linkForm`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-9a79c88e)</sub>
+<sub>`frag:627b158e` · L290–300 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`linkForm`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-9a79c88e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +111,7 @@ TODO(agent): one line saying what this block is.
     fromRows_mulVec, h_orth_m, h_orth_y]
   simp
 ```
-<sub>`frag:45dcde41` · L302–318 · uses [`linkForm`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-9a79c88e), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`gram_linkForm_eq_zero_of_le_link`](../BorderedDeterminant.lean/04-gram_linkForm_eq_zero_of_le_link.md#frag-a66ba604), [`_root_.New.mem_link_iff_orthogonal`](../../Unfolding/Link.lean/47-_root_.New.mem_link_iff_orthogonal.md#frag-7f918057), [`star_mulVec_dotProduct`](../../../../Lib/Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d)</sub>
+<sub>`frag:45dcde41` · L302–318 · uses [`linkForm`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-9a79c88e), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`gram_linkForm_eq_zero_of_le_link`](../BorderedDeterminant.lean/04-gram_linkForm_eq_zero_of_le_link.md#frag-a66ba604), [`_root_.New.mem_link_iff_orthogonal`](../../Unfolding/Link.lean/47-_root_.New.mem_link_iff_orthogonal.md#frag-7f918057), [`star_mulVec_dotProduct`](../../../../Lib/Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

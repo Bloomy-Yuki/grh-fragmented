@@ -126,7 +126,7 @@ TODO(agent): one line saying what this block is.
 scheme over the base. -/
 abbrev ThetaFamily.fibrePower (κ : Type) [Finite.{1} κ] : Over Z := ∏ᶜ fun _ : κ ↦ X.total
 ```
-<sub>`frag:42acdaf4` · L610–614</sub>
+<sub>`frag:42acdaf4` · L610–614 · uses [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -150,7 +150,7 @@ morphism of underlying schemes. -/
 abbrev ThetaFamily.proj (i : κ) : (∏ᶜ fun (_ : κ) ↦ X.total).left ⟶ X.total.left :=
   (Pi.π _ i : X.fibrePower κ ⟶ X.total).left
 ```
-<sub>`frag:8b2e5ca3` · L617–620 · uses [`ThetaFamily.fibrePower`](#frag-42acdaf4)</sub>
+<sub>`frag:8b2e5ca3` · L617–620 · uses [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`ThetaFamily.fibrePower`](#frag-42acdaf4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -176,7 +176,7 @@ def ThetaObject.pointOf (y : ThetaObject X T) (Q : κ → (𝟙_ (Over T) ⟶ y.
     T ⟶ (X.fibrePower κ).left :=
   (Pi.lift fun i ↦ y.isGroupBaseChange.pointEquiv (Q i)).left
 ```
-<sub>`frag:02d6c94b` · L623–628 · uses [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`ThetaFamily.fibrePower`](#frag-42acdaf4), [`isGroupBaseChange`](../../ThetaModuli/ThetaFamilyRigidity.lean/04-isGroupBaseChange.md#frag-5a5662c8)</sub>
+<sub>`frag:02d6c94b` · L623–628 · uses [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`ThetaFamily.fibrePower`](#frag-42acdaf4), [`isGroupBaseChange`](../../ThetaModuli/ThetaFamilyRigidity.lean/04-isGroupBaseChange.md#frag-5a5662c8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

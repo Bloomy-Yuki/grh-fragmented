@@ -39,8 +39,10 @@ content_hash: e7a3608773bf
 - [`U`](../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`stdSpace`, `stdEmbFin`](../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`WeylIndex`](../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
+- [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`New.weylRep`](../../GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 - [`padicComponents`](02-padicComponents.md#frag-ee6954db)
+- [`Space.weightRep`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`weightEmbedding`](../../ClassField/Places/ValuationSubrings.lean/36-weightEmbedding.md#frag-477d6024) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`Gf.atPlace`](../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`adeleExtension_algebraMap`](../../ClassField/Places/ValuationSubrings.lean/33-adeleExtension_algebraMap-and-3-more.md#frag-e674b38f) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
@@ -65,7 +67,7 @@ lemma comp_weightRep_eq_weylRep_mulVec (γ : U (stdSpace E n).J) (x : WeylIndex 
     ιℓ ∘ (stdSpace E n).weightRep κ.1 κ.2 γ x =
       weylRep κ.1 κ.2 (padicComponents (stdEmbFin γ)) *ᵥ ιℓ ∘ x := by
 ```
-<sub>`frag:8e9d18ae` · L114–118 · uses [`U`](../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`WeylIndex`](../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`New.weylRep`](../../GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152), [`padicComponents`](02-padicComponents.md#frag-ee6954db), [`stdEmbFin`](../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-81629e7b)</sub>
+<sub>`frag:8e9d18ae` · L114–118 · uses [`U`](../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`WeylIndex`](../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`New.weylRep`](../../GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152), [`padicComponents`](02-padicComponents.md#frag-ee6954db), [`stdEmbFin`](../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-81629e7b), [`Space.weightRep`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

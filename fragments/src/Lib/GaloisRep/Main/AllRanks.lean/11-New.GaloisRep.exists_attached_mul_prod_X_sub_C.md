@@ -62,17 +62,24 @@ content_hash: d2a50de1ce1d
 - [`exists_theta_lift_heckePoly`](../ThetaLift.lean/13-exists_theta_lift_heckePoly.md#frag-2d58d838) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
 - [`SphericalCompat`](../AttachedRepresentations.lean/04-SphericalCompat.md#frag-9374c50a) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 - [`New.GaloisRep.sphericalCompat_of_odd`](../OddRank.lean/15-New.GaloisRep.sphericalCompat_of_odd.md#frag-db43cb9c) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`SphericalCompat.exists_attached`](../AttachedRepresentations.lean/07-SphericalCompat.exists_attached.md#frag-8657f76c) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 - [`New.twistByChar`](../../Pseudocharacter/SemisimpleRepresentations.lean/20-New.twistByChar.md#frag-ce4104f1) · `src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`
+- [`avatar`](../../../PadicHodge/Characters.lean/03-avatar.md#frag-4f2d6ca8) · `src/Lib/PadicHodge/Characters.lean`
 - [`FrobeniusDatum`](../Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`mostFrobenii`](../Defs.lean/08-mostFrobenii.md#frag-14315735) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`eventually_mostFrobenii`](../Defs.lean/10-tendsto_mostFrobeniiAt-and-2-more.md#frag-c25236de) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`_root_.New.AlgHeckeChar.eventually_avatar_frob`](../../../PadicHodge/Characters.lean/48-_root_.New.AlgHeckeChar.eventually_avatar_frob.md#frag-4a4066e9) · `src/Lib/PadicHodge/Characters.lean`
+- [`New.GaloisRep.Attached.twistByChar_of_scaleRoots_eq`](10-New.GaloisRep.Attached.twistByChar_of_scaleRoots_eq.md#frag-2200cac7)
 - [`continuous_avatar`](../../../PadicHodge/Characters.lean/04-continuous_avatar-and-1-more.md#frag-12b8e2eb) · `src/Lib/PadicHodge/Characters.lean`
 - [`IsCompatibleAt`](../AttachedRepresentations.lean/03-IsCompatibleAt.md#frag-74defb55) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
+- [`SphericalCompat.isCompatibleAt`](../AttachedRepresentations.lean/08-SphericalCompat.isCompatibleAt.md#frag-ce4038d2) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 - [`New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/05-New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040.md#frag-97df2669) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
 - [`charUnramifiedAt_toAlgebraic`](../../../ClassField/Avatar/HeckeBaseChange.lean/10-charUnramifiedAt_toAlgebraic.md#frag-d3f6aad4) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
 - [`localConditions_twist`](../../../PadicHodge/Characters.lean/18-localConditions_twist.md#frag-f4c59612) · `src/Lib/PadicHodge/Characters.lean`
+- [`IsCompatibleAt.isGoodAt`, `IsCompatibleAt.hasJumpsAt`](../AttachedRepresentations.lean/05-IsCompatibleAt.isGoodAt-and-1-more.md#frag-8450a243) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 - [`IsHeckeOfType.toAlgebraic`](../../../ClassField/HeckeCharacter/AlgebraicValues.lean/09-IsHeckeOfType.toAlgebraic.md#frag-af5ebf62) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
+- [`IsCompatibleAt.polyKillsAt`](../AttachedRepresentations.lean/06-IsCompatibleAt.polyKillsAt.md#frag-c3983111) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
+- [`AvatarCompatAt.isSphericalAbove_of_unramified`](../../../PadicHodge/Characters.lean/50-AvatarCompatAt.isSphericalAbove_of_unramified.md#frag-9dba32c4) · `src/Lib/PadicHodge/Characters.lean`
 
 **Used by:**
 - [`New.GaloisRep.sphericalCompat_std`](12-New.GaloisRep.sphericalCompat_std.md#frag-bb84a44b)
@@ -203,7 +210,7 @@ TODO(agent): one line saying what this block is.
     rw [← h_scale, Polynomial.comp, eval₂_map, scaleRoots_eval₂_mul]
     exact dvd_mul_left _ _
 ```
-<sub>`frag:83e3c50a` · L406–472 · uses [`AlgHeckeChar`](../../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0), [`toAlgebraic`](../../../ClassField/Avatar/HeckeBaseChange.lean/09-toAlgebraic.md#frag-973a6519), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`heckeCoeff`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7), [`exists_theta_lift_heckePoly`](../ThetaLift.lean/13-exists_theta_lift_heckePoly.md#frag-2d58d838), [`SphericalCompat`](../AttachedRepresentations.lean/04-SphericalCompat.md#frag-9374c50a), [`New.GaloisRep.sphericalCompat_of_odd`](../OddRank.lean/15-New.GaloisRep.sphericalCompat_of_odd.md#frag-db43cb9c), [`IsEigenform`](../Defs.lean/02-Weight-and-5-more.md#frag-7013507b) +16 more</sub>
+<sub>`frag:83e3c50a` · L406–472 · uses [`AlgHeckeChar`](../../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0), [`toAlgebraic`](../../../ClassField/Avatar/HeckeBaseChange.lean/09-toAlgebraic.md#frag-973a6519), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`heckeCoeff`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7), [`exists_theta_lift_heckePoly`](../ThetaLift.lean/13-exists_theta_lift_heckePoly.md#frag-2d58d838), [`SphericalCompat`](../AttachedRepresentations.lean/04-SphericalCompat.md#frag-9374c50a), [`New.GaloisRep.sphericalCompat_of_odd`](../OddRank.lean/15-New.GaloisRep.sphericalCompat_of_odd.md#frag-db43cb9c), [`IsEigenform`](../Defs.lean/02-Weight-and-5-more.md#frag-7013507b) +24 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,6 +36,8 @@ content_hash: e78c48a93685
 **Source:** [`src/New/Determinant/AuxiliaryForms/Turns.lean` L721–733](../../../../../../src/New/Determinant/AuxiliaryForms/Turns.lean#L721-L733) · **File overview:** [Turns.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`edgeChar`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e9f2f923) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`columnEdge`, `rowEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-92bbd00a) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
@@ -45,6 +47,7 @@ content_hash: e78c48a93685
 - [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`liftTamePart`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-01ee6540) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`TameChar.pow`](../../../Reduction/Data/LevelAndTwists.lean/22-TameChar.pow.md#frag-a92f2139) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`Modulus.charOfTamePart`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/18-Modulus.charOfTamePart.md#frag-9ef1e76d) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 
 **Used by:**
 - [`exists_squareLaw_grid_hasAbsUpToNormPower`](28-exists_squareLaw_grid_hasAbsUpToNormPower.md#frag-2502717f)
@@ -73,7 +76,7 @@ lemma edgeChar_columnEdge_mul_rowEdge (z : Bool) (ha : a < D.m) (hb : b < D.m) (
   cases z <;> simp [squarePair, liftTamePart, TameChar.pow, h_one, zpow_add, mul_assoc, mul_comm,
     mul_left_comm]
 ```
-<sub>`frag:d5011777` · L721–733 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`edgeChar`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e9f2f923), [`columnEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-92bbd00a), [`rowEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-5918b066), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`squarePair`](23-squarePair.md#frag-611c0c83), [`charOfTamePart_gridModulus_mul`](24-isRamified_squarePair-and-4-more.md#frag-8ecde0ee), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) +2 more</sub>
+<sub>`frag:d5011777` · L721–733 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`edgeChar`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e9f2f923), [`columnEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-92bbd00a), [`rowEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-5918b066), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`squarePair`](23-squarePair.md#frag-611c0c83) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

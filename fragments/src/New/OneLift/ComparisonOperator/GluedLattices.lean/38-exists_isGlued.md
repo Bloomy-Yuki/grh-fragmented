@@ -37,6 +37,7 @@ content_hash: c400f5a75936
 
 **Depends on:**
 - [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6)
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`DividedLattice`](16-DividedLattice.md#frag-3ebcc43a)
 - [`IsGlued`](26-IsGlued.md#frag-0919a024)
 - [`exists_divisor_assoc_stackOverGenScalar`](35-exists_divisor_assoc_stackOverGenScalar.md#frag-5c5c14f4)
@@ -57,7 +58,9 @@ content_hash: c400f5a75936
 - [`exists_congruenceGroup_inv_eq_one_sub`](29-exists_congruenceGroup_inv_eq_one_sub.md#frag-ea44e615)
 - [`exists_genResidue_mul_stackOverGenScalar_eq_zero`](36-exists_genResidue_mul_stackOverGenScalar_eq_zero.md#frag-f1ca9932)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`glueLattice`](../GluingMaps.lean/14-glueLattice.md#frag-af6a45a4) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`isGlued_glueLattice`](../GluingMaps.lean/16-isGlued_glueLattice-and-1-more.md#frag-feb54f76) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 <!-- /frag:links -->
 
 <a id="frag-9e627cc0"></a>
@@ -82,7 +85,7 @@ lemma exists_isGlued (V : DividedSplitting N m a O z)
     (s : Matrix a N O.chosenModulusSq.ResidueRing) :
     ∃ L : DividedLattice O, V.IsGlued s L := by
 ```
-<sub>`frag:9e627cc0` · L837–848 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`DividedLattice`](16-DividedLattice.md#frag-3ebcc43a), [`IsGlued`](26-IsGlued.md#frag-0919a024)</sub>
+<sub>`frag:9e627cc0` · L837–848 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`DividedLattice`](16-DividedLattice.md#frag-3ebcc43a), [`IsGlued`](26-IsGlued.md#frag-0919a024)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -165,7 +168,7 @@ end New.Rows
 
 end
 ```
-<sub>`frag:864c45e4` · L850–912 · uses [`exists_divisor_assoc_stackOverGenScalar`](35-exists_divisor_assoc_stackOverGenScalar.md#frag-5c5c14f4), [`DividedSplitting.stackOverGenScalar`](20-DividedSplitting.stackOverGenScalar.md#frag-66a06a9c), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`glueMatrix`](30-glueMatrix.md#frag-94945bfb), [`_root_.New.DescentPair.genIntAdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-0146f2fd), [`exists_mul_glueMatrix_eq`](37-exists_mul_glueMatrix_eq.md#frag-8a3601fa), [`DividedLattice`](16-DividedLattice.md#frag-3ebcc43a), [`DividedLattice.reducedInverse`](17-DividedLattice.reducedInverse-and-1-more.md#frag-85d55352) +10 more</sub>
+<sub>`frag:864c45e4` · L850–912 · uses [`exists_divisor_assoc_stackOverGenScalar`](35-exists_divisor_assoc_stackOverGenScalar.md#frag-5c5c14f4), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`DividedSplitting.stackOverGenScalar`](20-DividedSplitting.stackOverGenScalar.md#frag-66a06a9c), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`glueMatrix`](30-glueMatrix.md#frag-94945bfb), [`_root_.New.DescentPair.genIntAdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-0146f2fd), [`exists_mul_glueMatrix_eq`](37-exists_mul_glueMatrix_eq.md#frag-8a3601fa), [`DividedLattice`](16-DividedLattice.md#frag-3ebcc43a) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

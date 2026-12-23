@@ -48,7 +48,8 @@ content_hash: a39b3e8294f8
 - [`New.mul_sum_exponentOf`](30-New.mul_sum_exponentOf.md#frag-dfb80d22)
 - [`New.FrobeniusCycle.sum_deepIndicator_div_le`](32-New.FrobeniusCycle.sum_deepIndicator_div_le.md#frag-bd6e7745)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsLargeDegree.exists_basis_det_dvd`](../ElementaryDivisorTheorem.lean/41-IsLargeDegree.exists_basis_det_dvd.md#frag-c387b5eb) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-cb6472ca"></a>

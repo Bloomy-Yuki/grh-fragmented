@@ -147,7 +147,7 @@ lemma Uniformisation.atGeneric_add_of_mem (l : V) (hl : l ∈ u.lattice) (z : V)
     atGeneric u.expMap (z + l) = atGeneric u.expMap z :=
   atGeneric_add_of_map_eq_zero u.expMap ((u.eq_zero_iff l).mp hl) z
 ```
-<sub>`frag:afdef8b3` · L874–877 · uses [`atGeneric`](06-atGeneric.md#frag-51ef456b), [`atGeneric_add_of_map_eq_zero`](#frag-96a150ed)</sub>
+<sub>`frag:afdef8b3` · L874–877 · uses [`Uniformisation`](09-Uniformisation.md#frag-84139311), [`atGeneric`](06-atGeneric.md#frag-51ef456b), [`atGeneric_add_of_map_eq_zero`](#frag-96a150ed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -169,7 +169,7 @@ TODO(agent): one line saying what this block is.
 lemma Uniformisation.holomorphicAt (z : V) : HolomorphicAt (atGeneric u.expMap) z :=
   (u.immersive z).1
 ```
-<sub>`frag:7a04c30b` · L880–881 · uses [`HolomorphicAt`](08-HasGermAt-and-4-more.md#frag-56783a19), [`atGeneric`](06-atGeneric.md#frag-51ef456b)</sub>
+<sub>`frag:7a04c30b` · L880–881 · uses [`HolomorphicAt`](08-HasGermAt-and-4-more.md#frag-56783a19), [`atGeneric`](06-atGeneric.md#frag-51ef456b), [`Uniformisation`](09-Uniformisation.md#frag-84139311)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

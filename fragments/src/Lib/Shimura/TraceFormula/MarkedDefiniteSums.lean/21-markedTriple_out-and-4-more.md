@@ -42,8 +42,8 @@ content_hash: ce3432bef1c1
 
 **Depends on:**
 - [`MarkedTriple`, `invAutInFrame`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`markedTriple`](20-markedTriple.md#frag-2d9c4665)
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`markedTriple`](20-markedTriple.md#frag-2d9c4665)
 - [`toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 
 **Used by:**
@@ -71,7 +71,7 @@ TODO(agent): one line saying what this block is.
 lemma markedTriple_out (p : MarkedTriple K n) : markedTriple K p.1.out p.2.1 p.2.2 = p :=
   Prod.ext (QuotientGroup.out_eq' p.1) rfl
 ```
-<sub>`frag:b0fdfc16` · L374–376 · uses [`MarkedTriple`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504), [`markedTriple`](20-markedTriple.md#frag-2d9c4665)</sub>
+<sub>`frag:b0fdfc16` · L374–376 · uses [`MarkedTriple`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`markedTriple`](20-markedTriple.md#frag-2d9c4665)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -44,7 +44,8 @@ content_hash: dfd4ad12b5d9
 - [`corestrict_mem`](../SplitPrimeReciprocity.lean/10-corestrict_mem.md#frag-e4ae5e4d) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`New.DiscreteModule.trivialisedCocycles.fst_injective`](18-New.DiscreteModule.trivialisedCocycles.fst_injective.md#frag-70d38646)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central`](22-New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central.md#frag-0682f6ea)
 <!-- /frag:links -->
 
 <a id="frag-94f629bb"></a>

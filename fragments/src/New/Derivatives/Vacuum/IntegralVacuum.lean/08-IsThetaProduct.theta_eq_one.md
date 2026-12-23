@@ -39,6 +39,7 @@ content_hash: 959d1f81b419
 **Depends on:**
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`IsThetaProduct`](07-IsThetaProduct.md#frag-b270e041)
@@ -48,6 +49,7 @@ content_hash: 959d1f81b419
 
 **Used by:**
 - [`IsThetaProduct.exists_smul_vacElem_eq_sum`](11-IsThetaProduct.exists_smul_vacElem_eq_sum.md#frag-de8e50d5)
+- [`exists_isJetConjugate_translates`](31-exists_isJetConjugate_translates.md#frag-c015c68a)
 <!-- /frag:links -->
 
 <a id="frag-803b9e46"></a>
@@ -64,7 +66,7 @@ lemma IsThetaProduct.theta_eq_one [DecidableEq n] {V : Space (P.E s) n ε} {C : 
     {Ω : ℂˣ} {e : ℕ+} {F : 𝒮 V} (hF : IsThetaProduct V C Ω e F) : V.θ F = 1 := by
   simpa [zetaCoordThetaTranslate, zetaCoord] using hF.theta_translate 0
 ```
-<sub>`frag:803b9e46` · L170–173 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`IsThetaProduct`](07-IsThetaProduct.md#frag-b270e041), [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`zetaCoordThetaTranslate`](06-zetaCoordThetaTranslate-and-1-more.md#frag-5c971887), [`zetaCoord`](04-zetaCoord.md#frag-5c81d788)</sub>
+<sub>`frag:803b9e46` · L170–173 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`IsThetaProduct`](07-IsThetaProduct.md#frag-b270e041), [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`zetaCoordThetaTranslate`](06-zetaCoordThetaTranslate-and-1-more.md#frag-5c971887) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

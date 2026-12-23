@@ -38,7 +38,9 @@ content_hash: 13db3591beb2
 **Depends on:**
 - [`Cancels`](09-IsPointwiseSurjective-and-3-more.md#frag-92b71daf)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.Variety.cancels_quotient_of_congruenceRelation`](../../../PadicComparison/CrystallineFrobenius.lean/04-New.Variety.cancels_quotient_of_congruenceRelation.md#frag-78bce03d) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`congruence_relation`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-4c58c314) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
 <!-- /frag:links -->
 
 <a id="frag-980a7d28"></a>

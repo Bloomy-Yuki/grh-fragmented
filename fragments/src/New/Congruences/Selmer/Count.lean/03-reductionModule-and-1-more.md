@@ -40,6 +40,8 @@ content_hash: 214f2acb0b27
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`actionRep`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-133b77e9) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isLocallyConstant_smul`](02-smul_eq_self_of_reduceModPow_eq_one-and-1-more.md#frag-f0b8f7df)
 - [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`cyclotomicCharMod`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
@@ -76,7 +78,7 @@ abbrev reductionModule (ha : a ∣ ℓ ^ M) : DiscreteModule O Gal(Ω/E) :=
   .of (actionRep O (n → QuotSpan a) T.ρ)
     (continuous_prod_of_discrete_right.2 fun b ↦ (T.isLocallyConstant_smul ha b).continuous)
 ```
-<sub>`frag:5685fc0f` · L72–77 · uses [`New.DiscreteModule`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`actionRep`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-133b77e9), [`isLocallyConstant_smul`](02-smul_eq_self_of_reduceModPow_eq_one-and-1-more.md#frag-f0b8f7df)</sub>
+<sub>`frag:5685fc0f` · L72–77 · uses [`New.DiscreteModule`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`actionRep`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-133b77e9), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`isLocallyConstant_smul`](02-smul_eq_self_of_reduceModPow_eq_one-and-1-more.md#frag-f0b8f7df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +103,7 @@ def reductionKer (M N : ℕ) : OpenNormalSubgroup Gal(Ω/E) where
   isOpen' := .inter (T.isLocallyConstant M {1}) isOpen_ker_cyclotomicCharMod.1
   isNormal' := inferInstanceAs (Subgroup.Normal (_ ⊓ _))
 ```
-<sub>`frag:14ac57e7` · L80–84 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194), [`cyclotomicCharMod`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`isOpen_ker_cyclotomicCharMod`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/20-isOpen_ker_cyclotomicCharMod.md#frag-406d6e8a)</sub>
+<sub>`frag:14ac57e7` · L80–84 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`cyclotomicCharMod`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`isOpen_ker_cyclotomicCharMod`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/20-isOpen_ker_cyclotomicCharMod.md#frag-406d6e8a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

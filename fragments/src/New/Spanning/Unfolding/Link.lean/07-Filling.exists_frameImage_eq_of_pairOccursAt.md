@@ -38,6 +38,8 @@ content_hash: efb08a4276c6
 
 **Depends on:**
 - [`Shape.Form.G`, `frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`PairOccursAt`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ab954c27) · `src/New/Spanning/Unfolding/Terms.lean`
 
 **Used by:**
@@ -63,7 +65,7 @@ lemma Filling.exists_frameImage_eq_of_pairOccursAt {γ : T.G} {j : Fin (𝔰.ϱ 
     ∃ x y' : Fin (𝔰.ϱ + 1) → F, (∀ a : Fin (𝔰.ϱ + 1), j.val ≤ a.val → y' a = y a) ∧
       frameImage 1 *ᵥ x = frameImage γ.val.val *ᵥ y' := by
 ```
-<sub>`frag:6f37e82e` · L150–158 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`PairOccursAt`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ab954c27), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d)</sub>
+<sub>`frag:6f37e82e` · L150–158 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PairOccursAt`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ab954c27), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +102,7 @@ TODO(agent): one line saying what this block is.
       · simp [h_above a hlt, hzy a hlt]
     · simp [mulVec_add, mulVec_smul, hxz, hXY]
 ```
-<sub>`frag:c0cc9ee8` · L160–176 · uses [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d)</sub>
+<sub>`frag:c0cc9ee8` · L160–176 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

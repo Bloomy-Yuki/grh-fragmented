@@ -39,6 +39,8 @@ content_hash: 50499e50b862
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`meetNorm`, `MeetsAt`](../Climbing.lean/10-MeetsAt-and-1-more.md#frag-f983a917) · `src/New/Spanning/Unfolding/Climbing.lean`
@@ -73,7 +75,7 @@ lemma prod_levelPrime_le_meetNorm_of_eq [HasPrimitiveRoot5040 E] [S.IsAdmissible
     forall_mem_image.2 fun p _ ↦ meetsAt_of_eq_of_mem_reducedImage ht hs p.1 p.2
   exact (prod_image hφ.injOn).symm.trans_le (prod_le_meetNorm h_meet)
 ```
-<sub>`frag:b37c4a90` · L648–661 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`meetNorm`](../Climbing.lean/10-MeetsAt-and-1-more.md#frag-f983a917), [`MeetsAt`](../Climbing.lean/10-MeetsAt-and-1-more.md#frag-e236684f), [`meetsAt_of_eq_of_mem_reducedImage`](17-meetsAt_of_eq_of_mem_reducedImage.md#frag-c151482d), [`prod_le_meetNorm`](../Climbing.lean/12-prod_le_meetNorm.md#frag-ff46203f)</sub>
+<sub>`frag:b37c4a90` · L648–661 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`meetNorm`](../Climbing.lean/10-MeetsAt-and-1-more.md#frag-f983a917), [`MeetsAt`](../Climbing.lean/10-MeetsAt-and-1-more.md#frag-e236684f) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

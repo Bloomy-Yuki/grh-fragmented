@@ -38,6 +38,8 @@ content_hash: e637d5826727
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`transposedChain`](../PathData.lean/22-transposedChain.md#frag-3664d12a) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`transposedChain_self`, `transposedChain_of_lt`](../PathData.lean/23-transposedChain_of_lt-and-1-more.md#frag-7df6a251) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`pointTransposedLift`](../PathData.lean/21-pointTransposedLift.md#frag-6a81d46d) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
@@ -64,7 +66,7 @@ lemma transposedChain_one_true_eq_transposedChain {b : ℕ} (ϑ : D.MFoldTwist) 
   | of_succ b hb ih => rw [transposedChain_of_lt 1 hb, transposedChain_of_lt ϑ hb, ih,
       show D.pointTransposedLift 1 true b = pointTransposedLift ϑ true b from rfl]
 ```
-<sub>`frag:c6c2f639` · L533–540 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`transposedChain`](../PathData.lean/22-transposedChain.md#frag-3664d12a), [`transposedChain_self`](../PathData.lean/23-transposedChain_of_lt-and-1-more.md#frag-7df6a251), [`transposedChain_of_lt`](../PathData.lean/23-transposedChain_of_lt-and-1-more.md#frag-ebb28dfe), [`pointTransposedLift`](../PathData.lean/21-pointTransposedLift.md#frag-6a81d46d)</sub>
+<sub>`frag:c6c2f639` · L533–540 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`transposedChain`](../PathData.lean/22-transposedChain.md#frag-3664d12a), [`transposedChain_self`](../PathData.lean/23-transposedChain_of_lt-and-1-more.md#frag-7df6a251), [`transposedChain_of_lt`](../PathData.lean/23-transposedChain_of_lt-and-1-more.md#frag-ebb28dfe), [`pointTransposedLift`](../PathData.lean/21-pointTransposedLift.md#frag-6a81d46d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

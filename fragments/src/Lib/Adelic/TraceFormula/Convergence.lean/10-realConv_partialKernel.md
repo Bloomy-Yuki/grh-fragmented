@@ -41,6 +41,7 @@ content_hash: e05d212b4b6f
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsIdempotentKernel`](../../../General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1) · `src/Lib/General/Measure/IdempotentKernel.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`kernelTerm`](03-kernelTerm-and-2-more.md#frag-3491d5b0)
 - [`realConv`](../../AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`partialKernel`](05-partialKernel.md#frag-6fc1a85d)
@@ -73,7 +74,7 @@ lemma realConv_partialKernel {k : GInf E s → ℂ} (φ : TestFunction (Gf E n))
     realConv k (fun g : G E s ↦ V.partialKernel k φ Z g x) =
       fun g : G E s ↦ V.partialKernel k φ Z g x := by
 ```
-<sub>`frag:d779c757` · L160–169 · uses [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsIdempotentKernel`](../../../General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`kernelTerm`](03-kernelTerm-and-2-more.md#frag-3491d5b0), [`realConv`](../../AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde) +1 more</sub>
+<sub>`frag:d779c757` · L160–169 · uses [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsIdempotentKernel`](../../../General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`kernelTerm`](03-kernelTerm-and-2-more.md#frag-3491d5b0) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +109,7 @@ TODO(agent): one line saying what this block is.
   rw [← (hasSum_integral_of_lintegral_tsum_lt_top h_finite (by fun_prop)).tsum_eq]
   exact tsum_congr fun γ ↦ V.integral_mul_kernelTerm φ he (Z.indicator 1) g γ x
 ```
-<sub>`frag:12351260` · L171–185 · uses [`ext`](../../Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`kernelTerm`](03-kernelTerm-and-2-more.md#frag-3491d5b0), [`realConv`](../../AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`partialKernel`](05-partialKernel.md#frag-6fc1a85d), [`New.hasSum_integral_of_lintegral_tsum_lt_top`](../../QuotientMeasure/IwasawaUnfolding.lean/05-New.hasSum_integral_of_lintegral_tsum_lt_top.md#frag-0a2d2992), [`integral_mul_kernelTerm`](09-integral_mul_kernelTerm.md#frag-f35ba79c)</sub>
+<sub>`frag:12351260` · L171–185 · uses [`ext`](../../Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`kernelTerm`](03-kernelTerm-and-2-more.md#frag-3491d5b0), [`realConv`](../../AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`partialKernel`](05-partialKernel.md#frag-6fc1a85d), [`New.hasSum_integral_of_lintegral_tsum_lt_top`](../../QuotientMeasure/IwasawaUnfolding.lean/05-New.hasSum_integral_of_lintegral_tsum_lt_top.md#frag-0a2d2992) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

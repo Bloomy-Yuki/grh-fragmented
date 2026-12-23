@@ -35,7 +35,12 @@ content_hash: c54dd579d7a3
 <!-- frag:links -->
 **Source:** [`src/Lib/Shimura/ThetaNormality/RiemannRelation.lean` L535–543](../../../../../../src/Lib/Shimura/ThetaNormality/RiemannRelation.lean#L535-L543) · **File overview:** [RiemannRelation.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`ThetaTorus`](../../ThetaModuli/PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`LatticeForm.thetaNorm`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-8384c9a7) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 
 **Used by:**
 - [`isSmallForm_iff_forall_eval_map_eq_zero`](15-isSmallForm_iff_forall_eval_map_eq_zero.md#frag-3202544a)
@@ -62,7 +67,7 @@ private def IsSmallForm (c : D.dualTorsion) (j : ℕ)
     (aeval x.thetaCoord (f : MvPolynomial D.dualTorsion v.valuationSubring)) <
     x.automorphyForm.thetaNorm v (x.thetaCoord c) ^ D.paddedNorm ^ j
 ```
-<sub>`frag:fefd4a87` · L535–543</sub>
+<sub>`frag:fefd4a87` · L535–543 · uses [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`ThetaTorus`](../../ThetaModuli/PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`LatticeForm.thetaNorm`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-8384c9a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

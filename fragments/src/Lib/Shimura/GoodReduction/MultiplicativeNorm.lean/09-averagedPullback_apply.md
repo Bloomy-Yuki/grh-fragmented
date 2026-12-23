@@ -38,6 +38,8 @@ content_hash: 7a155d4f3abd
 
 **Depends on:**
 - [`averagedPullback`](08-averagedPullback.md#frag-192414c6)
+- [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`MulKernel`, `normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-6a4caa9c) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 
 **Used by:**
@@ -58,7 +60,7 @@ private lemma averagedPullback_apply {c d : R} [NeZero d] (t : V → ℂ) :
       (∑ z : h.MulKernel d, h.normShift (F d z.out)) (t ∘ F c ∘ (F d).inverse) :=
   rfl
 ```
-<sub>`frag:1ebfbad1` · L166–169 · uses [`averagedPullback`](08-averagedPullback.md#frag-192414c6), [`MulKernel`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-6a4caa9c), [`normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca)</sub>
+<sub>`frag:1ebfbad1` · L166–169 · uses [`averagedPullback`](08-averagedPullback.md#frag-192414c6), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`MulKernel`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-6a4caa9c), [`normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

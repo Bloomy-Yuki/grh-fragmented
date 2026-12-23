@@ -39,7 +39,8 @@ content_hash: b3df293e53b2
 **Depends on:**
 - [`FitsWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4) · `src/New/Congruences/Lifting/SidePoints.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`hasCupExponent_of_isTameType`](23-hasCupExponent_of_isTameType.md#frag-8ce50565)
 <!-- /frag:links -->
 
 <a id="frag-84a13faa"></a>

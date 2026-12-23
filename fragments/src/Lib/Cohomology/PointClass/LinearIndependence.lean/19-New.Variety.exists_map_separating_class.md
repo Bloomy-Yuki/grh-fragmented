@@ -55,9 +55,11 @@ content_hash: 9d710cf16441
 - [`evalForms`](../NoetherNormalization.lean/02-IsHomogeneousSolution-and-1-more.md#frag-8dc771f2) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
 - [`evalForms_map`, `evalForms_smul`](../NoetherNormalization.lean/05-IsHomogeneousSolution.map-and-3-more.md#frag-258e4ff7) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
 - [`mono_of_app_injective`](../../Etale/DenseSubfunctors.lean/02-mono_of_app_injective.md#frag-aabc7bd4) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
+- [`IsCoordsWithUnit.exists_unit_smul_eq`](../NoetherNormalization.lean/24-IsCoordsWithUnit.exists_unit_smul_eq.md#frag-5fb2ed51) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
 - [`mk_eq_mk_iff_exists_unit`](../ProjectiveSpace.lean/05-mk_eq_mk_iff_exists_unit.md#frag-f53fea60) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
 - [`offPoints`, `fieldLocus`, `IsOpenSubfunctor`, `structureMap`, `IsSeparatedFunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-b7bcdc58) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`constMap`](../../Hodge/FixedPointFormula.lean/11-scaledGraph-and-1-more.md#frag-6a983f40) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`EtaleChart.locus`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-06a2a87b) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`IsChartCovered`](../../../General/Geometry/EtaleCharts.lean/21-IsChartCovered.md#frag-2cd4a9e0) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`New.Variety.isChartCovered_graph_projection`](11-New.Variety.isChartCovered_graph_projection.md#frag-853bb936)
 - [`isOpenSubfunctor_offPoints`](../../../General/Geometry/EtaleCharts.lean/17-isOpenSubfunctor_offPoints.md#frag-d2b6b9c7) · `src/Lib/General/Geometry/EtaleCharts.lean`
@@ -66,14 +68,18 @@ content_hash: 9d710cf16441
 - [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`projSpace.span_eq_top_of_isUnit`](../../../General/Geometry/EtaleCharts.lean/07-EtaleChart.mem_locus_iff-and-2-more.md#frag-8e5ddaa6) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`New.Variety.mem_offPoints_of_isHomogeneousSolution`](13-New.Variety.mem_offPoints_of_isHomogeneousSolution.md#frag-5c801ba1)
+- [`EtaleChart.range_pointMap_eq_preimage_locus`](../../../General/Geometry/EtaleCharts.lean/49-EtaleChart.range_pointMap_eq_preimage_locus.md#frag-70ec8248) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`map_map_structureMap`](../../../General/Geometry/EtaleCharts.lean/16-map_map_structureMap.md#frag-f5aad43c) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`IsCoincidenceSet`](../../Hodge/FixedPointFormula.lean/02-ConstIfCoincident-and-1-more.md#frag-5b3313ac) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`exists_isCoincidenceSet`](../../Hodge/FixedPointFormula.lean/03-exists_isCoincidenceSet.md#frag-2b06fc85) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`EtaleChart.lift_unique`](../../../General/Geometry/EtaleCharts.lean/34-EtaleChart.lift_unique.md#frag-a3351909) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`fst_surjective_and_kerIdeal_sq_eq_bot`](../../Etale/Basic.lean/44-fst_surjective_and_kerIdeal_sq_eq_bot.md#frag-94097f2c) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`mk_eq_mk_iff_cross_mul`](../ProjectiveSpace.lean/06-mk_eq_mk_iff_cross_mul.md#frag-edb6f3e2) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
 - [`New.Variety.isSeparatedFunctor_of_injective`](18-New.Variety.isSeparatedFunctor_of_injective.md#frag-8e28b79b)
 - [`genericCoeff`](../../../PadicComparison/HodgeTate/GenericFibre.lean/23-genericCoeff.md#frag-abf4cf87) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`genericOver`](../../../PadicComparison/HodgeTate/GenericFibre.lean/25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_injective`](../ProjectiveSpace.lean/25-New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_inj.md#frag-40323a21) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
+- [`IsCoordsWithUnit.map_unit_smul`](../NoetherNormalization.lean/25-IsCoordsWithUnit.map_unit_smul.md#frag-c4705ee7) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
 - [`New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet`](17-New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet.md#frag-c387d5cc)
 - [`New.Variety.map_pointClass_app_of_injective`](15-New.Variety.map_pointClass_app_of_injective.md#frag-9e1735a2)
 - [`New.Variety.map_pointClass_eq_zero_of_injective`](16-New.Variety.map_pointClass_eq_zero_of_injective.md#frag-f1235f91)
@@ -217,7 +223,7 @@ TODO(agent): one line saying what this block is.
     obtain ⟨h_off, -⟩ := y.prop
     exact (mem_offPoints_iff hK).mp h_off ⟨z, ⟨hz, h_ne⟩, hy⟩
 ```
-<sub>`frag:f5030ddd` · L568–655 · uses [`New.Variety.exists_generic_chart`](03-New.Variety.exists_generic_chart.md#frag-6a5f41a6), [`New.Variety.exists_etale_projection`](08-New.Variety.exists_etale_projection.md#frag-b38a4984), [`IsCoordsWithUnit`](../NoetherNormalization.lean/22-IsCoordsWithUnit.md#frag-3d3c7db6), [`PointsIn.map`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-7068a910), [`New.Variety.projSpace`](../ProjectiveSpace.lean/02-New.Variety.projSpace.md#frag-c2b4a387), [`affinePoint`](../ProjectiveSpace.lean/07-affinePoint.md#frag-692f8d9f), [`algPointsOf`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-2661f6b5), [`mk`](../ProjectiveSpace.lean/04-mk.md#frag-0f6f9461) +36 more</sub>
+<sub>`frag:f5030ddd` · L568–655 · uses [`New.Variety.exists_generic_chart`](03-New.Variety.exists_generic_chart.md#frag-6a5f41a6), [`New.Variety.exists_etale_projection`](08-New.Variety.exists_etale_projection.md#frag-b38a4984), [`IsCoordsWithUnit`](../NoetherNormalization.lean/22-IsCoordsWithUnit.md#frag-3d3c7db6), [`PointsIn.map`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-7068a910), [`New.Variety.projSpace`](../ProjectiveSpace.lean/02-New.Variety.projSpace.md#frag-c2b4a387), [`affinePoint`](../ProjectiveSpace.lean/07-affinePoint.md#frag-692f8d9f), [`algPointsOf`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-2661f6b5), [`mk`](../ProjectiveSpace.lean/04-mk.md#frag-0f6f9461) +42 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

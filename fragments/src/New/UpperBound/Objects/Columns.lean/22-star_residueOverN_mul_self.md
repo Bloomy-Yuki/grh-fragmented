@@ -37,11 +37,13 @@ content_hash: 99456afe3fe1
 **Source:** [`src/New/UpperBound/Objects/Columns.lean` L433–439](../../../../../../src/New/UpperBound/Objects/Columns.lean#L433-L439) · **File overview:** [Columns.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`residueOverN`](../LiftLawsModuloN.lean/03-residueOverN.md#frag-9edd5532) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
 - [`idem_mul_residueOverN`](../LiftLawsModuloN.lean/04-residueOverN_apply-and-1-more.md#frag-15e3ab5b) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
 - [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`idem_mul_star`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/19-idem_mul_star-and-1-more.md#frag-bd63f8c7) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`isConjDisjoint`](10-embedGL_mem_supportedOn-and-2-more.md#frag-5fee434d)
+- [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
 
 **Used by:**
 - [`sum_translate_eq_gluedDatum`](25-sum_translate_eq_gluedDatum.md#frag-3ffc7020)
@@ -65,7 +67,7 @@ lemma star_residueOverN_mul_self (y : P → ZMod N) : star (residueOverN y) * re
 
 end
 ```
-<sub>`frag:de5e1b19` · L433–439 · uses [`residueOverN`](../LiftLawsModuloN.lean/03-residueOverN.md#frag-9edd5532), [`idem_mul_residueOverN`](../LiftLawsModuloN.lean/04-residueOverN_apply-and-1-more.md#frag-15e3ab5b), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`idem_mul_star`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/19-idem_mul_star-and-1-more.md#frag-bd63f8c7), [`isConjDisjoint`](10-embedGL_mem_supportedOn-and-2-more.md#frag-5fee434d)</sub>
+<sub>`frag:de5e1b19` · L433–439 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`residueOverN`](../LiftLawsModuloN.lean/03-residueOverN.md#frag-9edd5532), [`idem_mul_residueOverN`](../LiftLawsModuloN.lean/04-residueOverN_apply-and-1-more.md#frag-15e3ab5b), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`idem_mul_star`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/19-idem_mul_star-and-1-more.md#frag-bd63f8c7), [`isConjDisjoint`](10-embedGL_mem_supportedOn-and-2-more.md#frag-5fee434d), [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: af337038d9b8
 
 **Depends on:**
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c)
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ρ_eq_one_of_mem_sahGroup`](26-_eq_one_of_mem_sahGroup.md#frag-a80305f5)
 - [`commutator_γ_mem`](23-commutator_-_mem-and-2-more.md#frag-2cfcaa58)
 - [`ρ_γ`](21-_-and-2-more.md#frag-1228ad33)
@@ -65,7 +67,7 @@ lemma cocycle_commutator_γ {z : Gal(Ω/E) → n → B}
     simpa [hz, ρ_eq_one_of_mem_sahGroup (T.commutator_γ_mem g), hγ, T.ρ_γ] using congrArg z h_mul
   simp [sub_smul, eq_sub_iff_add_eq, h_val]
 ```
-<sub>`frag:1d4a0619` · L603–611 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ρ_eq_one_of_mem_sahGroup`](26-_eq_one_of_mem_sahGroup.md#frag-a80305f5), [`commutator_γ_mem`](23-commutator_-_mem-and-2-more.md#frag-2cfcaa58), [`ρ_γ`](21-_-and-2-more.md#frag-1228ad33)</sub>
+<sub>`frag:1d4a0619` · L603–611 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ρ_eq_one_of_mem_sahGroup`](26-_eq_one_of_mem_sahGroup.md#frag-a80305f5), [`commutator_γ_mem`](23-commutator_-_mem-and-2-more.md#frag-2cfcaa58), [`ρ_γ`](21-_-and-2-more.md#frag-1228ad33)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,12 +37,16 @@ content_hash: 84b355381bca
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`GridNode`, `NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`Corner`](02-Corner.md#frag-3a539caa)
 - [`IsVerticalEdge`, `edgeChar`, `NodeFamily`, `IsAdmissibleFamily`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-02d26552) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`blockInlGL`](../../Chain/SquareLaw.lean/10-blockInlGL.md#frag-020b8bd2) · `src/New/Determinant/Chain/SquareLaw.lean`
 - [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 
 **Used by:**
+- [`isTurn_diagonalCorner`](../DiagonalTurns.lean/23-isTurn_diagonalCorner.md#frag-aed8d855) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
 - [`low_notMem`, `lowExt_notMem`, `high_notMem`, `highExt_notMem`, `oldTuple_apply_of_mem` …](06-oldColumn_oldTuple-and-9-more.md#frag-4ca37222)
 - [`oldMatrix_oldTuple`, `newMatrix_newTuple`](07-oldMatrix_oldTuple-and-1-more.md#frag-5d2fed2d)
 - [`sum_tuplesOn_oldEdges`](08-sum_tuplesOn_oldEdges.md#frag-3d4b9986)
@@ -59,6 +63,9 @@ content_hash: 84b355381bca
 - [`isSumOfRootsOfUnity_turned`](19-isSumOfRootsOfUnity_turned.md#frag-1b2d2dae)
 - [`exists_isPathDatum`](20-exists_isPathDatum.md#frag-e60dfb8e)
 - [`sum_eq_of_squareLaw`](21-sum_eq_of_squareLaw.md#frag-82346da3)
+- [`isTurn_innerCorner`](33-isTurn_innerCorner.md#frag-3d4a4b1f)
+- [`sum_formMap_eq_of_squareLaw`](35-sum_formMap_eq_of_squareLaw.md#frag-0d50c1c5)
+- [`exists_transfersPeriods_off_diagonal`](36-exists_transfersPeriods_off_diagonal.md#frag-1d587efe)
 <!-- /frag:links -->
 
 <a id="frag-327aac28"></a>
@@ -97,7 +104,7 @@ structure IsTurn (ϑ : D.MFoldTwist) (w : Finset (GridNode × GridNode)) : Prop 
     ∃ g' : NodeFamily ϑ, IsAdmissibleFamily g' ∧ g' c.low = k ∧
       g' c.lowExt = blockInlGL c.lowEquiv k ∧ ∀ q : GridNode, q ≠ c.low → q ≠ c.lowExt → g' q = g q
 ```
-<sub>`frag:327aac28` · L119–144 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`GridNode`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9), [`IsVerticalEdge`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-02d26552), [`edgeChar`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e9f2f923), [`NodeFamily`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e6a71a7f), [`IsAdmissibleFamily`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-02ffff30), [`blockInlGL`](../../Chain/SquareLaw.lean/10-blockInlGL.md#frag-020b8bd2), [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5) +1 more</sub>
+<sub>`frag:327aac28` · L119–144 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GridNode`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9), [`Corner`](02-Corner.md#frag-3a539caa), [`IsVerticalEdge`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-02d26552), [`edgeChar`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e9f2f923), [`NodeFamily`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e6a71a7f) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

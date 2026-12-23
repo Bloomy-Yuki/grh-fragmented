@@ -39,10 +39,13 @@ content_hash: 34eea1be1ec1
 - [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`zeroTerm`](../../MixedModel/ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`twistedPairWeil`](../../DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-68058b4d) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`constTerm`](11-Space.ratParabolic-and-4-more.md#frag-a3054d9a)
 - [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6) · `src/Lib/Weil/Periods/Grading.lean`
@@ -79,7 +82,7 @@ lemma constTerm_mul_of_zeroTerm_eq {n₀ : Type} [Fintype n₀] [DecidableEq n�
       Y.constTerm d (twistedPairWeil α (g, h) f)
         (V'.ratCoordMatrix δ⁻¹ * (w * V.ratCoordMatrix γ)) := by
 ```
-<sub>`frag:a02baad1` · L700–712 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`twistedPairWeil`](../../DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-68058b4d), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) +2 more</sub>
+<sub>`frag:a02baad1` · L700–712 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`zeroTerm`](../../MixedModel/ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +113,7 @@ TODO(agent): one line saying what this block is.
   rw [constTerm_eq_theta_zeroTerm D hD, constTerm_eq_theta_zeroTerm D hD, h_move]
   exact h_zero (homHeisenbergOp w' Ψ)
 ```
-<sub>`frag:8cd3694f` · L714–724 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`twistedPairWeil`](../../DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-68058b4d), [`homHeisenbergOp`](../../DualPair/WeilAction.lean/39-homHeisenbergOp.md#frag-f7046f21), [`pairWeil_homHeisenbergOp`](03-pairWeil_homHeisenbergOp.md#frag-970ddbfa), [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8) +1 more</sub>
+<sub>`frag:8cd3694f` · L714–724 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`twistedPairWeil`](../../DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-68058b4d), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`homHeisenbergOp`](../../DualPair/WeilAction.lean/39-homHeisenbergOp.md#frag-f7046f21) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

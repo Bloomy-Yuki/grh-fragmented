@@ -45,6 +45,7 @@ content_hash: d725a57184bb
 - [`mem_range_secondBlock`](21-mem_range_secondBlock.md#frag-53d0c837)
 - [`G.blockEmb`](../../Construction/ProductsAndTransport.lean/02-G.blockEmb.md#frag-16ea2710) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 - [`blockEmb_eq_secondBlock_mul`, `comap_Gamma_secondBlock`](22-movedFrame_secondBlock_mul-and-6-more.md#frag-959680b2)
+- [`integral_comp_mul_right`](../../../Adelic/AutomorphicForms/RealConvolution.lean/20-integral_comp_mul_right.md#frag-f193cfe9) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 
 **Used by:**
 - [`blockPeriod_eq_of_frameChar_eq`](36-blockPeriod_eq_of_frameChar_eq.md#frag-ee9c5c35)
@@ -110,7 +111,7 @@ TODO(agent): one line saying what this block is.
     ((stdSpace E n₂).integral_comp_mul_right v h_inv (by fun_prop)).1
   simpa only [blockPeriod, h_shift] using h_translate
 ```
-<sub>`frag:6ae292c3` · L616–637 · uses [`firstFrame`](19-firstFrame-and-5-more.md#frag-6064eafe), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`movedFrame`](19-firstFrame-and-5-more.md#frag-c478fa7c), [`G.adeleMatrix_mul`](../../../Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`secondBlock`](19-firstFrame-and-5-more.md#frag-ed8b303e), [`mem_range_secondBlock`](21-mem_range_secondBlock.md#frag-53d0c837), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +4 more</sub>
+<sub>`frag:6ae292c3` · L616–637 · uses [`firstFrame`](19-firstFrame-and-5-more.md#frag-6064eafe), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`movedFrame`](19-firstFrame-and-5-more.md#frag-c478fa7c), [`G.adeleMatrix_mul`](../../../Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`secondBlock`](19-firstFrame-and-5-more.md#frag-ed8b303e), [`mem_range_secondBlock`](21-mem_range_secondBlock.md#frag-53d0c837), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

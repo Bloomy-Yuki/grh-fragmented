@@ -38,6 +38,7 @@ content_hash: 646f46a29278
 
 **Depends on:**
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 
 **Used by:**
@@ -58,7 +59,7 @@ private lemma coe_div_mem_integer_of_mem_dominantTorus {t : Fin N → (LocField 
     (ht : t ∈ dominantTorus) {i j : Fin N} (hij : i ≤ j) : (t i / t j).val ∈ 𝒪[LocField w] := by
   simp [v.mem_integer_iff, ht hij, div_le_one_of_le₀]
 ```
-<sub>`frag:ed88e250` · L130–133 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a)</sub>
+<sub>`frag:ed88e250` · L130–133 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

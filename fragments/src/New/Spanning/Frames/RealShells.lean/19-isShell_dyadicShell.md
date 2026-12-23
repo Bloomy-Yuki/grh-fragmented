@@ -38,7 +38,12 @@ content_hash: 4dca2f9f77fa
 
 **Depends on:**
 - [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4)
+- [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`dyadicShell`](05-dyadicShell.md#frag-205bf484)
+- [`IsHead`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-fcbad233) · `src/New/Spanning/Frames/Lengths.lean`
+- [`Gauge.IsShell`](../Shells.lean/03-Gauge.IsShell.md#frag-9c2f9fa5) · `src/New/Spanning/Frames/Shells.lean`
 - [`mem_ofSize_gauge`](09-isCut_complexData-and-7-more.md#frag-127b3285)
 - [`RealPlaceSizes.gauge`](../RealPlaceGauge.lean/44-RealPlaceSizes.gauge.md#frag-05586070) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -46,6 +51,7 @@ content_hash: 4dca2f9f77fa
 - [`notMem_positionBall_of_mem_dyadicShell`](07-notMem_positionBall_of_mem_dyadicShell.md#frag-0e90570d)
 - [`two_mul_div_pow_le_of_pow_le`](18-two_mul_div_pow_le_of_pow_le.md#frag-8c5ec065)
 - [`hasDeepVector_of_notMem`](15-hasDeepVector_of_notMem.md#frag-e47f890c)
+- [`Gauge.positionsOfSize`](../Correlations.lean/08-Gauge.positionsOfSize.md#frag-a700db50) · `src/New/Spanning/Frames/Correlations.lean`
 
 **Used by:**
 - [`formConst_mul_lintegral_le`](20-formConst_mul_lintegral_le.md#frag-c766e231)
@@ -70,7 +76,7 @@ lemma isShell_dyadicShell [Nonempty I]
     (hp : (hF.gauge hL).IsHead j p) (hq : (hF.gauge hL).IsHead j q) (i : ℕ) :
     (hF.gauge hL).IsShell j p q F (dyadicShell 𝔰 i) (2 ^ i) := by
 ```
-<sub>`frag:bf5417e1` · L454–462 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4), [`dyadicShell`](05-dyadicShell.md#frag-205bf484)</sub>
+<sub>`frag:bf5417e1` · L454–462 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`dyadicShell`](05-dyadicShell.md#frag-205bf484), [`IsHead`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-fcbad233), [`Gauge.IsShell`](../Shells.lean/03-Gauge.IsShell.md#frag-9c2f9fa5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +134,7 @@ TODO(agent): one line saying what this block is.
   have pow_le : L ^ (11 * 𝔰.n) ≤ T := (pow_le_pow_right₀ one_le_L (by lia)).trans h_scale
   simpa only [ofReal_coe_nnreal] using hF.hasDeepVector_of_notMem hj hp hq pow_le h_radius h_far
 ```
-<sub>`frag:db3204ba` · L464–501 · uses [`dyadicShell`](05-dyadicShell.md#frag-205bf484), [`mem_ofSize_gauge`](09-isCut_complexData-and-7-more.md#frag-127b3285), [`RealPlaceSizes.gauge`](../RealPlaceGauge.lean/44-RealPlaceSizes.gauge.md#frag-05586070), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`positionBall`](03-positionBall.md#frag-43c1b119), [`notMem_positionBall_of_mem_dyadicShell`](07-notMem_positionBall_of_mem_dyadicShell.md#frag-0e90570d), [`two_mul_div_pow_le_of_pow_le`](18-two_mul_div_pow_le_of_pow_le.md#frag-8c5ec065), [`hasDeepVector_of_notMem`](15-hasDeepVector_of_notMem.md#frag-e47f890c)</sub>
+<sub>`frag:db3204ba` · L464–501 · uses [`dyadicShell`](05-dyadicShell.md#frag-205bf484), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`mem_ofSize_gauge`](09-isCut_complexData-and-7-more.md#frag-127b3285), [`RealPlaceSizes.gauge`](../RealPlaceGauge.lean/44-RealPlaceSizes.gauge.md#frag-05586070), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`positionBall`](03-positionBall.md#frag-43c1b119), [`notMem_positionBall_of_mem_dyadicShell`](07-notMem_positionBall_of_mem_dyadicShell.md#frag-0e90570d), [`two_mul_div_pow_le_of_pow_le`](18-two_mul_div_pow_le_of_pow_le.md#frag-8c5ec065) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

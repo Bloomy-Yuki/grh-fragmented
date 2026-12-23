@@ -39,7 +39,8 @@ content_hash: 4f0f1cc7334d
 **Depends on:**
 - [`H2`](../ContinuousCocycles.lean/07-H2-and-1-more.md#frag-6a099826) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`funModule`, `const`](../ContinuousCocycles.lean/36-funModule-and-1-more.md#frag-a18df1c0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
-- [`H2`, `resH2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-985a3724) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`H2`, `resH2`, `Hom.mapH2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-985a3724) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`shapiroH2`](06-shapiroZ1-and-2-more.md#frag-162331cf)
 - [`sum`](../ContinuousCocycles.lean/37-sum.md#frag-2b420b8d) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`shapiroH2_injective`](10-shapiroH2_injective.md#frag-7aeb1286)
@@ -66,7 +67,7 @@ in the functions `Γ ⧸ U → M` whose Shapiro image is the restriction of `α`
 lemma mapH2_sum_eq_index_smul (β : New.H2 (M.funModule U).ρ) (α : M.H2) :
     M.resH2 U α = M.shapiroH2 U β → (M.sum U).mapH2 β = U.index • α := by
 ```
-<sub>`frag:747668db` · L229–233 · uses [`H2`](../ContinuousCocycles.lean/07-H2-and-1-more.md#frag-6a099826), [`funModule`](../ContinuousCocycles.lean/36-funModule-and-1-more.md#frag-a18df1c0), [`H2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-985a3724), [`resH2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0), [`shapiroH2`](06-shapiroZ1-and-2-more.md#frag-162331cf), [`sum`](../ContinuousCocycles.lean/37-sum.md#frag-2b420b8d)</sub>
+<sub>`frag:747668db` · L229–233 · uses [`H2`](../ContinuousCocycles.lean/07-H2-and-1-more.md#frag-6a099826), [`funModule`](../ContinuousCocycles.lean/36-funModule-and-1-more.md#frag-a18df1c0), [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`H2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-985a3724), [`resH2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0), [`shapiroH2`](06-shapiroZ1-and-2-more.md#frag-162331cf), [`sum`](../ContinuousCocycles.lean/37-sum.md#frag-2b420b8d), [`Hom.mapH2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-9b8c727c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ TODO(agent): one line saying what this block is.
   show U.index • x.val p = M.sum U fun _ : Γ ⧸ U.toSubgroup ↦ x.val p
   exact index_smul_eq_sum_const U (x.val p)
 ```
-<sub>`frag:8766665b` · L235–244 · uses [`shapiroH2`](06-shapiroZ1-and-2-more.md#frag-162331cf), [`const`](../ContinuousCocycles.lean/36-funModule-and-1-more.md#frag-fe7ee05e), [`shapiroH2_injective`](10-shapiroH2_injective.md#frag-7aeb1286), [`sum`](../ContinuousCocycles.lean/37-sum.md#frag-2b420b8d), [`index_smul_eq_sum_const`](11-index_smul_eq_sum_const.md#frag-97ae4594)</sub>
+<sub>`frag:8766665b` · L235–244 · uses [`shapiroH2`](06-shapiroZ1-and-2-more.md#frag-162331cf), [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`const`](../ContinuousCocycles.lean/36-funModule-and-1-more.md#frag-fe7ee05e), [`shapiroH2_injective`](10-shapiroH2_injective.md#frag-7aeb1286), [`sum`](../ContinuousCocycles.lean/37-sum.md#frag-2b420b8d), [`index_smul_eq_sum_const`](11-index_smul_eq_sum_const.md#frag-97ae4594), [`Hom.mapH2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-9b8c727c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

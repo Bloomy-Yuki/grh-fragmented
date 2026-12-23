@@ -38,6 +38,9 @@ content_hash: a7319195d8bb
 
 **Depends on:**
 - [`siegelParabolic`](60-siegelParabolic.md#frag-1e30b031)
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`conjTranspose_J`](../../../Adelic/Unitary/GramMatrix.lean/06-isHermitian_J-and-1-more.md#frag-51c50bc2) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -62,7 +65,7 @@ given by an element of the parabolic subgroup of `D`. -/
 lemma exists_mem_siegelParabolic_mul_l_eq {b : Matrix p p E} (hb : bᴴ = -b) :
     ∃ u ∈ D.siegelParabolic, u.val.val * D.k = D.k ∧ u.val.val * D.l = D.l + D.k * b := by
 ```
-<sub>`frag:5f2895c2` · L1216–1219 · uses [`siegelParabolic`](60-siegelParabolic.md#frag-1e30b031)</sub>
+<sub>`frag:5f2895c2` · L1216–1219 · uses [`siegelParabolic`](60-siegelParabolic.md#frag-1e30b031), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +93,7 @@ TODO(agent): one line saying what this block is.
   have h_k : u.val.val * D.k = D.k := by rw [hu, D.gram_kk, Matrix.mul_zero, add_zero]
   exact ⟨u, ⟨1, by simpa using h_k⟩, h_k, by rw [hu, D.gram_kl, Matrix.mul_one]⟩
 ```
-<sub>`frag:f6db0e9a` · L1221–1228 · uses [`conjTranspose_J`](../../../Adelic/Unitary/GramMatrix.lean/06-isHermitian_J-and-1-more.md#frag-51c50bc2), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00), [`isUnit_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a), [`gram_kl`](18-gram_kl-and-1-more.md#frag-8b0e636f)</sub>
+<sub>`frag:f6db0e9a` · L1221–1228 · uses [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`conjTranspose_J`](../../../Adelic/Unitary/GramMatrix.lean/06-isHermitian_J-and-1-more.md#frag-51c50bc2), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00), [`isUnit_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a), [`gram_kl`](18-gram_kl-and-1-more.md#frag-8b0e636f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

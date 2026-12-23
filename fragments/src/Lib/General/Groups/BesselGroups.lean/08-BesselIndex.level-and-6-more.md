@@ -44,6 +44,7 @@ content_hash: 6c7044def487
 
 **Depends on:**
 - [`SplitIndex`, `Shape.BesselIndex`, `Shape.z`, `Shape.Form`](07-SplitIndex-and-9-more.md#frag-0a67783e)
+- [`Shape`](02-Shape.md#frag-198d278a)
 
 **Used by:**
 - [`level_besselFrame`, `le_level_inr`, `besselFrame_castSucc`, `besselFrame_top`, `besselFrame_injective` …](../../../Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-b6d1e13e) · `src/Lib/Adelic/Witt/WittTheorem.lean`
@@ -229,6 +230,7 @@ content_hash: 6c7044def487
 - [`mul_sum_norm_sq_frameImage_mulVec_eq`](../../../../New/Spanning/Unfolding/Terms.lean/14-mul_sum_norm_sq_frameImage_mulVec_eq.md#frag-a5ec8cf9) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`exists_frameImage_one_mulVec_eq_of_nonpos`](../../../../New/Spanning/Unfolding/Terms.lean/15-exists_frameImage_one_mulVec_eq_of_nonpos.md#frag-094ea1af) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`norm_sq_middle_part_eq`](../../../../New/Spanning/Unfolding/Terms.lean/16-norm_sq_middle_part_eq.md#frag-ff6e96ab) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`exists_mem_besselU_frameMatrix_eq_one_add_row`](../../../DiscreteSeries/Bessel/Basic.lean/06-exists_mem_besselU_frameMatrix_eq_one_add_row.md#frag-55133e82) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`leFibreMeasure_floorQuadric`](../../../DiscreteSeries/Bruhat/FloorFibre.lean/12-leFibreMeasure_floorQuadric.md#frag-6f6e88ac) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
 - [`HyperbolicBasis`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/25-HyperbolicBasis.md#frag-31ba82be) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`HyperbolicBasis.gram_floorBasis`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/34-HyperbolicBasis.gram_floorBasis.md#frag-44abbf5e) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
@@ -247,7 +249,6 @@ content_hash: 6c7044def487
 - [`submatrix_mul_besselFrame`](../../../Adelic/Witt/WittTheorem.lean/29-submatrix_mul_besselFrame.md#frag-a3234454) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`frameMatrix_mul`](../../../Adelic/Witt/WittTheorem.lean/30-frameMatrix_mul.md#frag-7222b0bb) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`frameGram_inv_mul_mul`](../../../Adelic/Witt/WittTheorem.lean/31-frameGram_inv_mul_mul.md#frag-485aeb63) · `src/Lib/Adelic/Witt/WittTheorem.lean`
-- [`exists_mem_besselU_frameMatrix_eq_one_add_row`](../../../DiscreteSeries/Bessel/Basic.lean/06-exists_mem_besselU_frameMatrix_eq_one_add_row.md#frag-55133e82) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`frameVector`, `realFrameGram`](../../../DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`exists_measurableEquiv_freeEntries_eq_prod`](../../../DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/17-exists_measurableEquiv_freeEntries_eq_prod.md#frag-ae1b1ff5) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
 - [`leFibreMeasure_frameVector`](../../../DiscreteSeries/Bruhat/FloorFibre.lean/14-leFibreMeasure_frameVector.md#frag-9b8796c4) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
@@ -265,8 +266,9 @@ content_hash: 6c7044def487
 - [`topEichlerMatrix`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/16-topEichlerMatrix.md#frag-92845f0b) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`gram_topEichlerMatrix`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/17-gram_topEichlerMatrix.md#frag-f79e527f) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`topEichler`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/18-topEichler.md#frag-365e0f57) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`coe_topEichler`, `topEichler_mem_floorGroup`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/19-coe_topEichler-and-1-more.md#frag-24ebf359) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`orbitPoint_topEichler`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/20-orbitPoint_topEichler.md#frag-cc1308e7) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
-- [`topEichler_single`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/21-topEichler_single-and-1-more.md#frag-9f030e6e) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`topEichler_single`, `measurable_topEichler`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/21-topEichler_single-and-1-more.md#frag-9f030e6e) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`continuousAt_topEichler`](../../../SiegelWeil/OneVector/FinitePlaceDensity.lean/22-continuousAt_topEichler.md#frag-92124f13) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`frameVector_mul_of_mem_besselFixer`](../../../../New/Spanning/Bessel/Basic.lean/06-frameVector_mul_of_mem_besselFixer.md#frag-aee55356) · `src/New/Spanning/Bessel/Basic.lean`
 - [`frameVector_eq_sum`](../../../../New/Spanning/Bessel/Basic.lean/07-frameVector_eq_sum.md#frag-a3c03269) · `src/New/Spanning/Bessel/Basic.lean`
@@ -404,6 +406,7 @@ content_hash: 6c7044def487
 - [`lintegral_formMajorant_ne_top`](../../../../New/Spanning/Frames/RealShells.lean/22-lintegral_formMajorant_ne_top.md#frag-999c6d28) · `src/New/Spanning/Frames/RealShells.lean`
 - [`form_vectorOfLastEntry`](../../../../New/Spanning/Frames/StandardLevel.lean/03-form_vectorOfLastEntry.md#frag-b0119ccd) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`linkMetric_eq_smul_fromBlocks`](../../../../New/Spanning/RemainingTerms/BorderedDeterminant.lean/11-linkMetric_eq_smul_fromBlocks.md#frag-ce666df2) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
+- [`linkVectors_mulVec_perpToPositive`](../../../../New/Spanning/RemainingTerms/LinkVectors.lean/07-linkVectors_mulVec_perpToPositive.md#frag-607b8e8d) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
 - [`linkVectorPairs_mul_linkMetric_mul`](../../../../New/Spanning/RemainingTerms/LinkVectors.lean/26-linkVectorPairs_mul_linkMetric_mul.md#frag-6cd7f54a) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
 - [`lintegral_eq_lintegral_orbit`](../../../../New/Spanning/RemainingTerms/SchurTest.lean/10-lintegral_eq_lintegral_orbit.md#frag-02958000) · `src/New/Spanning/RemainingTerms/SchurTest.lean`
 - [`lintegral_boxCutoff_le_of_average`](../../../../New/Spanning/RemainingTerms/SchurTest.lean/11-lintegral_boxCutoff_le_of_average.md#frag-b1972480) · `src/New/Spanning/RemainingTerms/SchurTest.lean`
@@ -433,6 +436,7 @@ content_hash: 6c7044def487
 - [commands](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/01-imports.md#frag-ef3ddbbc) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`_root_.New.Floors.TraceOne.heisenbergElem`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`bijOn_mulVec_eStar`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/17-bijOn_mulVec_eStar.md#frag-4badb948) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`prod_ofFn_mem_unipotentBelow`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/18-prod_ofFn_mem_unipotentBelow.md#frag-6eecfb2c) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`heisenbergElem_inv`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/21-heisenbergElem_inv.md#frag-d5481022) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`simpleRootSum_conj_heisenbergElem`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/23-simpleRootSum_conj_heisenbergElem.md#frag-d116696d) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`Place.heisenbergMeasure`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
@@ -539,6 +543,7 @@ content_hash: 6c7044def487
 - [`PlaceData.tsum_extendedBesselChar_mul_star_extendedBesselChar`](../../../../New/Spanning/MainTerm/KloostermanSum.lean/06-PlaceData.tsum_extendedBesselChar_mul_star_extendedBesselCha.md#frag-59b751e6) · `src/New/Spanning/MainTerm/KloostermanSum.lean`
 - [`IntegralPlace.IsLargeLatticeData.besselOrbitalIntegral_besselVector_apply`](../../../../New/Spanning/MainTerm/KloostermanSum.lean/07-IntegralPlace.IsLargeLatticeData.besselOrbitalIntegral_besse.md#frag-830c6ffa) · `src/New/Spanning/MainTerm/KloostermanSum.lean`
 - [`New.Filling.isotropicRows_conjTranspose_mul_eq`](../../../../New/Spanning/RemainingTerms/BorderedDeterminant.lean/29-New.Filling.isotropicRows_conjTranspose_mul_eq.md#frag-eed32fdc) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
+- [`HasLevelLifts.discriminant_sq_le`](../../../../New/Spanning/RemainingTerms/Cut.lean/12-HasLevelLifts.discriminant_sq_le.md#frag-0a6f8d2a) · `src/New/Spanning/RemainingTerms/Cut.lean`
 - [`frameImage_conjTranspose_mulVec`](../../../../New/Spanning/RemainingTerms/Gain.lean/19-frameImage_conjTranspose_mulVec.md#frag-89b4d051) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`New.continuous_heisenbergElem_finAdele`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/38-New.continuous_heisenbergElem_finAdele-and-1-more.md#frag-276fa620) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`New.map_heisenbergElem_finAdele`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/39-New.map_heisenbergElem_finAdele.md#frag-b9cc8e2a) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
@@ -674,7 +679,7 @@ TODO(agent): one line saying what this block is.
 /-- The indices of the frame (e₁, …, e_ϱ, z) among the basis indices. -/
 def Shape.besselFrame : Fin (𝔰.ϱ + 1) → 𝔰.BesselIndex := snoc Sum.inl 𝔰.z
 ```
-<sub>`frag:2762073b` · L160–161 · uses [`Shape.BesselIndex`](07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.z`](07-SplitIndex-and-9-more.md#frag-3e2bb783)</sub>
+<sub>`frag:2762073b` · L160–161 · uses [`Shape`](02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.z`](07-SplitIndex-and-9-more.md#frag-3e2bb783)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -697,7 +702,7 @@ TODO(agent): one line saying what this block is.
 point. -/
 def Shape.middleGram (N : R) : 𝔰.Form R := fromBlocks 1 0 0 (of fun _ _ ↦ -N)
 ```
-<sub>`frag:850aba2e` · L164–166 · uses [`Shape.Form`](07-SplitIndex-and-9-more.md#frag-fcb7d799)</sub>
+<sub>`frag:850aba2e` · L164–166 · uses [`Shape.Form`](07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -722,7 +727,7 @@ variable {𝔰} (T : 𝔰.Form R)
 blocks pair the first and last ϱ indices, T is the middle block, all else is zero. -/
 def Shape.Form.splitGram : Matrix 𝔰.BesselIndex 𝔰.BesselIndex R := Floors.hyperbolicGram (Fin 𝔰.ϱ) T
 ```
-<sub>`frag:5e75278c` · L169–173 · uses [`Shape.Form`](07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape.BesselIndex`](07-SplitIndex-and-9-more.md#frag-2357a8df), [`Floors.hyperbolicGram`](#frag-ba0b4a82)</sub>
+<sub>`frag:5e75278c` · L169–173 · uses [`Shape.Form`](07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape.BesselIndex`](07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](02-Shape.md#frag-198d278a), [`Floors.hyperbolicGram`](#frag-ba0b4a82)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

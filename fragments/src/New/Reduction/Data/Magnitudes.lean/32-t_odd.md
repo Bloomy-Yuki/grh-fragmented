@@ -39,6 +39,8 @@ Parity of $t=5r$: it is odd because $r$ is. Some definitions are also opened to 
 **Depends on:**
 - [`t`, `gap`](../AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`liftWeight_eq`](05-cast_a-and-9-more.md#frag-7abb7ccf)
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
 - [`sum_index_mul_defectBound_le`](../../../Congruences/FirstOrder/TraceRelations.lean/27-sum_index_mul_defectBound_le.md#frag-a1cd8e36) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
@@ -103,7 +105,7 @@ Parity of t.
 /-- `t = 5 r` is odd, as `r` is. -/
 lemma t_odd : Odd D.t := by grind
 ```
-<sub>`frag:e4ab4bb3` · L681–682 · uses [`t`](../AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc)</sub>
+<sub>`frag:e4ab4bb3` · L681–682 · uses [`t`](../AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

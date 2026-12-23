@@ -37,6 +37,8 @@ content_hash: 54cbddde9611
 
 **Depends on:**
 - [`Φ`, `f`, `rootDisc`, `E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`unitSphereMass`](07-unitSphereMass-and-1-more.md#frag-99ba4539)
 - [`deltaE`](../../../Derivatives/Field/PrimeDecomposition.lean/22-deltaE.md#frag-d2b0ae4d) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`prod_deltaE_eq_rootDiscr_pow`](../../../Derivatives/Field/PrimeDecomposition.lean/24-prod_deltaE_eq_rootDiscr_pow.md#frag-74301870) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
@@ -62,7 +64,7 @@ lemma log_prod_unitSphereMass (i : ℕ) :
     log (∏ v : D.Φ, D.unitSphereMass (i + 1) v) =
       -(D.f * ((i + 1 / 2) * log D.rootDisc + log i.factorial - (i + 1) * log (2 * π))) := by
 ```
-<sub>`frag:550ede55` · L224–228 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`unitSphereMass`](07-unitSphereMass-and-1-more.md#frag-99ba4539), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`rootDisc`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-04dfbc26)</sub>
+<sub>`frag:550ede55` · L224–228 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`unitSphereMass`](07-unitSphereMass-and-1-more.md#frag-99ba4539), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`rootDisc`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-04dfbc26)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +95,7 @@ TODO(agent): one line saying what this block is.
   push_cast
   ring
 ```
-<sub>`frag:f7cd262d` · L230–240 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`deltaE`](../../../Derivatives/Field/PrimeDecomposition.lean/22-deltaE.md#frag-d2b0ae4d), [`rootDisc`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-04dfbc26), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`prod_deltaE_eq_rootDiscr_pow`](../../../Derivatives/Field/PrimeDecomposition.lean/24-prod_deltaE_eq_rootDiscr_pow.md#frag-74301870), [`rootDiscr_pos`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/05-finrank_eq_two_mul_card_infinitePlace-and-3-more.md#frag-4becf115), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`unitSphereMass`](07-unitSphereMass-and-1-more.md#frag-99ba4539)</sub>
+<sub>`frag:f7cd262d` · L230–240 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`deltaE`](../../../Derivatives/Field/PrimeDecomposition.lean/22-deltaE.md#frag-d2b0ae4d), [`rootDisc`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-04dfbc26), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`prod_deltaE_eq_rootDiscr_pow`](../../../Derivatives/Field/PrimeDecomposition.lean/24-prod_deltaE_eq_rootDiscr_pow.md#frag-74301870), [`rootDiscr_pos`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/05-finrank_eq_two_mul_card_infinitePlace-and-3-more.md#frag-4becf115) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -42,22 +42,26 @@ content_hash: 21a1afd46c09
 **Depends on:**
 - [`IsSaturating`](23-IsSaturating.md#frag-782e735a)
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`glMultiplier`](36-glMultiplier.md#frag-56117ab7)
 - [`chiFin`](34-chiAdelic-and-1-more.md#frag-48de798e)
 - [`chiFin_congr`](35-chiFin_congr.md#frag-b044c023)
 - [`evalAt_apply`](../../../Adelic/Adeles/Basic.lean/09-evalAt_apply.md#frag-97aeba03) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsSaturating.map_evalAt`](24-IsSaturating.inv_mul_mem-and-9-more.md#frag-cb3d2bc2)
+- [`IsSaturating.v_det_saturatingElem`](33-IsSaturating.v_det_saturatingElem-and-1-more.md#frag-1f4d6ec3)
 - [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`New.mem_intGL_iff_det`](../../../General/LinearAlgebra/HermiteForm.lean/10-New.mem_intGL_iff_det.md#frag-0974f838) · `src/Lib/General/LinearAlgebra/HermiteForm.lean`
 - [`mem_intGL_Ô`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/02-map_evalAt_cutGL-and-3-more.md#frag-edc12ff6) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`IsSaturating.exists_isSaturating`](31-IsSaturating.exists_isSaturating.md#frag-d87f4cdf)
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`IsSaturating.mul_of_mem_intGL`](26-IsSaturating.mul_of_mem_intGL-and-1-more.md#frag-c4081a2e)
 - [`denominatorIdele`](27-denominatorIdele.md#frag-f1c5bff4)
 - [`isSaturating_diagGL`](29-isSaturating_diagGL.md#frag-b6ef8b98)
 
 **Used by:**
 - [`SiegelWeil.vacuumCoeff_eq_spaceChar`](../../../SiegelWeil/RallisInner/SharpData.lean/25-SiegelWeil.vacuumCoeff_eq_spaceChar.md#frag-dd32d511) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`IsSaturating.glMultiplier_transpose`, `glMultiplier_transposeGL`](41-glMultiplier_transposeGL-and-1-more.md#frag-c67e7705)
+- [`latticeMeasure_inter_eq_glMultiplier`](50-latticeMeasure_inter_eq_glMultiplier.md#frag-8b94a3c4)
+- [`finMultiplier_eq_one_of_mem`](55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-3e7df9b4)
 - [`glMultiplier_inv`](40-glMultiplier_inv.md#frag-0304390b)
 - [`finMultiplier_mul_mul_of_mem_stdLevel`](../../../SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean/02-finMultiplier_mul_mul_of_mem_stdLevel-and-1-more.md#frag-d0c4e2ae) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
 - [`finProjAction`](../FiniteCocycle.lean/02-finProjAction.md#frag-e6d35339) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
@@ -82,7 +86,7 @@ lemma IsSaturating.glMultiplier_eq (h : IsSaturating (Ô E).matrix b u) :
   refine chiFin_congr fun w ↦ ?_
   simpa [← evalAt_apply, RingHom.map_det] using (h.map_evalAt w).v_det_saturatingElem
 ```
-<sub>`frag:4ef64422` · L768–771 · uses [`IsSaturating`](23-IsSaturating.md#frag-782e735a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`glMultiplier`](36-glMultiplier.md#frag-56117ab7), [`chiFin`](34-chiAdelic-and-1-more.md#frag-48de798e), [`chiFin_congr`](35-chiFin_congr.md#frag-b044c023), [`evalAt_apply`](../../../Adelic/Adeles/Basic.lean/09-evalAt_apply.md#frag-97aeba03), [`IsSaturating.map_evalAt`](24-IsSaturating.inv_mul_mem-and-9-more.md#frag-cb3d2bc2)</sub>
+<sub>`frag:4ef64422` · L768–771 · uses [`IsSaturating`](23-IsSaturating.md#frag-782e735a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`glMultiplier`](36-glMultiplier.md#frag-56117ab7), [`chiFin`](34-chiAdelic-and-1-more.md#frag-48de798e), [`chiFin_congr`](35-chiFin_congr.md#frag-b044c023), [`evalAt_apply`](../../../Adelic/Adeles/Basic.lean/09-evalAt_apply.md#frag-97aeba03), [`IsSaturating.map_evalAt`](24-IsSaturating.inv_mul_mem-and-9-more.md#frag-cb3d2bc2) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +109,7 @@ lemma chiFin_det_eq_one_of_mem (hk : k ∈ intGL ι (Ô E)) : chiFin k.det = 1 :
   refine (chiFin_congr fun w ↦ ?_).trans chiFin.map_one
   simpa [← evalAt_apply, RingHom.map_det] using (mem_intGL_iff_det.1 (mem_intGL_Ô.1 hk w)).2
 ```
-<sub>`frag:31f712ce` · L774–776 · uses [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`chiFin`](34-chiAdelic-and-1-more.md#frag-48de798e), [`chiFin_congr`](35-chiFin_congr.md#frag-b044c023), [`evalAt_apply`](../../../Adelic/Adeles/Basic.lean/09-evalAt_apply.md#frag-97aeba03), [`New.mem_intGL_iff_det`](../../../General/LinearAlgebra/HermiteForm.lean/10-New.mem_intGL_iff_det.md#frag-0974f838), [`mem_intGL_Ô`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/02-map_evalAt_cutGL-and-3-more.md#frag-edc12ff6)</sub>
+<sub>`frag:31f712ce` · L774–776 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`chiFin`](34-chiAdelic-and-1-more.md#frag-48de798e), [`chiFin_congr`](35-chiFin_congr.md#frag-b044c023), [`evalAt_apply`](../../../Adelic/Adeles/Basic.lean/09-evalAt_apply.md#frag-97aeba03), [`New.mem_intGL_iff_det`](../../../General/LinearAlgebra/HermiteForm.lean/10-New.mem_intGL_iff_det.md#frag-0974f838), [`mem_intGL_Ô`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/02-map_evalAt_cutGL-and-3-more.md#frag-edc12ff6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -133,7 +137,7 @@ lemma glMultiplier_mul_of_mem (hk : k ∈ intGL ι (Ô E)) (hk' : k' ∈ intGL �
   rw [(h.mul_of_mem_intGL hk hk').glMultiplier_eq, h.glMultiplier_eq, map_mul, map_mul,
     chiFin_det_eq_one_of_mem (inv_mem hk'), one_mul]
 ```
-<sub>`frag:d90ec73e` · L779–786 · uses [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`glMultiplier`](36-glMultiplier.md#frag-56117ab7), [`IsSaturating.exists_isSaturating`](31-IsSaturating.exists_isSaturating.md#frag-d87f4cdf), [`chiFin_det_eq_one_of_mem`](#frag-31f712ce)</sub>
+<sub>`frag:d90ec73e` · L779–786 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`glMultiplier`](36-glMultiplier.md#frag-56117ab7), [`IsSaturating.exists_isSaturating`](31-IsSaturating.exists_isSaturating.md#frag-d87f4cdf), [`IsSaturating.mul_of_mem_intGL`](26-IsSaturating.mul_of_mem_intGL-and-1-more.md#frag-c4081a2e), [`IsSaturating.glMultiplier_eq`](#frag-4ef64422), [`chiFin_det_eq_one_of_mem`](#frag-31f712ce)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -165,7 +169,7 @@ theorem glMultiplier_mul_diagGL_mul (hk : k ∈ intGL ι (Ô E)) (hk' : k' ∈ i
     Units.ext (by simp)
   rw [glMultiplier_mul_of_mem _ hk hk', (isSaturating_diagGL d).glMultiplier_eq, h_det, map_prod]
 ```
-<sub>`frag:bd4f6cab` · L789–800 · uses [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`glMultiplier`](36-glMultiplier.md#frag-56117ab7), [`chiFin`](34-chiAdelic-and-1-more.md#frag-48de798e), [`denominatorIdele`](27-denominatorIdele.md#frag-f1c5bff4), [`glMultiplier_mul_of_mem`](#frag-d90ec73e), [`isSaturating_diagGL`](29-isSaturating_diagGL.md#frag-b6ef8b98)</sub>
+<sub>`frag:bd4f6cab` · L789–800 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`glMultiplier`](36-glMultiplier.md#frag-56117ab7), [`chiFin`](34-chiAdelic-and-1-more.md#frag-48de798e), [`denominatorIdele`](27-denominatorIdele.md#frag-f1c5bff4), [`glMultiplier_mul_of_mem`](#frag-d90ec73e), [`isSaturating_diagGL`](29-isSaturating_diagGL.md#frag-b6ef8b98) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

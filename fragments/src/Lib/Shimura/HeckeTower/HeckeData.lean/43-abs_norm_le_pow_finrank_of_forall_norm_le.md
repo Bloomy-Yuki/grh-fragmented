@@ -38,6 +38,7 @@ content_hash: 0056ef992088
 
 **Depends on:**
 - [`𝔸f`, `CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`CMBase`](../../Uniformisation/AdelicFrames.lean/02-CMBase.md#frag-92afa7d9) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`abs_norm_eq_prod_norm_sq`](../../../Adelic/Adeles/StrongApproximation.lean/14-f_star-and-1-more.md#frag-a2080643) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`finrank_eq_two_mul_card_infinitePlace`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/05-finrank_eq_two_mul_card_infinitePlace-and-3-more.md#frag-864ffc10) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 
@@ -66,7 +67,7 @@ private lemma abs_norm_le_pow_finrank_of_forall_norm_le {E : Type} [Field.{0} E]
     {t : 𝓞 E} {B : ℝ} (h_le : ∀ v : InfinitePlace E, ‖Φ v (t : E)‖ ≤ B) :
     |(Algebra.norm ℤ t : ℝ)| ≤ B ^ finrank ℚ E := by
 ```
-<sub>`frag:1e13b9aa` · L871–881 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f)</sub>
+<sub>`frag:1e13b9aa` · L871–881 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`CMBase`](../../Uniformisation/AdelicFrames.lean/02-CMBase.md#frag-92afa7d9), [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

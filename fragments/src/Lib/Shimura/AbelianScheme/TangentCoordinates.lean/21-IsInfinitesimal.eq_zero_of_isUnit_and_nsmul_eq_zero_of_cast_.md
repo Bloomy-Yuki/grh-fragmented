@@ -39,12 +39,15 @@ content_hash: ad03fc2ab6b2
 **Depends on:**
 - [`IsInfinitesimal`, `IsSqZeroExt`, `tangentCoords`](03-IsSqZeroExt-and-5-more.md#frag-b5de6580)
 - [`exists_isLieChart`](20-exists_isLieChart.md#frag-4b35e6ed)
+- [`IsLieChart.zero_landsIn`, `IsLieChart.tangentCoords_add`, `IsLieChart.isEtaleChart`](18-IsLieChart.isEtaleChart-and-3-more.md#frag-833dc2c1)
 - [`IsInfinitesimal.smul`](12-IsInfinitesimal.smul-and-1-more.md#frag-25537027)
 - [`tangentCoords_zero`](10-tangentCoords_zero.md#frag-59013744)
 
 **Used by:**
 - [`IsInfinitesimal.eq_zero_of_nsmul_eq_zero`](22-IsInfinitesimal.eq_zero_of_nsmul_eq_zero.md#frag-80323dfb)
 - [`IsInfinitesimal.nsmul_eq_zero`](23-IsInfinitesimal.nsmul_eq_zero.md#frag-18169e92)
+- [`New.Variety.eq_zero_of_nsmul_eq_zero_of_comp_eq_zero`](24-New.Variety.eq_zero_of_nsmul_eq_zero_of_comp_eq_zero.md#frag-72293031)
+- [`HolomorphicAt.isFirstOrderConst_of_nsmul`](../../Uniformisation/HolomorphicFamilies.lean/28-HolomorphicAt.isFirstOrderConst_of_nsmul.md#frag-0d3f2f5b) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 <!-- /frag:links -->
 
 <a id="frag-8622040a"></a>
@@ -106,7 +109,7 @@ TODO(agent): one line saying what this block is.
   · have h_coords_zero : tangentCoords z (m • y) = 0 := by rw [h_dv, hm, zero_smul]
     exact h_lie.isEtaleChart.eq_zero_of_tangentCoords_eq_zero h_in (h_nsmul m) h_coords_zero
 ```
-<sub>`frag:23cc6bf7` · L523–544 · uses [`exists_isLieChart`](20-exists_isLieChart.md#frag-4b35e6ed), [`IsInfinitesimal`](03-IsSqZeroExt-and-5-more.md#frag-b5de6580), [`IsInfinitesimal.smul`](12-IsInfinitesimal.smul-and-1-more.md#frag-25537027), [`tangentCoords`](03-IsSqZeroExt-and-5-more.md#frag-9afe63fa), [`tangentCoords_zero`](10-tangentCoords_zero.md#frag-59013744)</sub>
+<sub>`frag:23cc6bf7` · L523–544 · uses [`exists_isLieChart`](20-exists_isLieChart.md#frag-4b35e6ed), [`IsLieChart.zero_landsIn`](18-IsLieChart.isEtaleChart-and-3-more.md#frag-833dc2c1), [`IsInfinitesimal`](03-IsSqZeroExt-and-5-more.md#frag-b5de6580), [`IsInfinitesimal.smul`](12-IsInfinitesimal.smul-and-1-more.md#frag-25537027), [`tangentCoords`](03-IsSqZeroExt-and-5-more.md#frag-9afe63fa), [`IsLieChart.tangentCoords_add`](18-IsLieChart.isEtaleChart-and-3-more.md#frag-af42f71b), [`tangentCoords_zero`](10-tangentCoords_zero.md#frag-59013744), [`IsLieChart.isEtaleChart`](18-IsLieChart.isEtaleChart-and-3-more.md#frag-7b7b5bb2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

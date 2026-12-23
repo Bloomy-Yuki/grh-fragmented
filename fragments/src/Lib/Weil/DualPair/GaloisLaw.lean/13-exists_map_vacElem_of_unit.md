@@ -39,7 +39,8 @@ content_hash: b287e5d62c17
 **Depends on:**
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Space.ScalesTranslations`](10-Space.ScalesTranslations.md#frag-838df216)
-- [`vacElem`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝒮`, `vacElem`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`_root_.New.stdLattice`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`finHeisenbergOp`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -48,6 +49,7 @@ content_hash: b287e5d62c17
 - [`finHeisenbergOp_vacElem`](../../Construction/VacuumProjections.lean/25-finHeisenbergOp_vacElem.md#frag-eb51987a) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`smul_mem_stdLattice`](../../Construction/FiniteMultiplier.lean/16-_root_.New.latticeMeasure_stdLattice-and-3-more.md#frag-99db5864) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`exists_eq_smul_omega_vacElem`](../../Construction/VacuumProjections.lean/54-exists_eq_smul_omega_vacElem.md#frag-14252277) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`map_omega_of_unit`](14-map_omega_of_unit.md#frag-56a2fa32)
@@ -67,7 +69,7 @@ the vacuum vector `vacElem` to a multiple of itself. -/
 lemma exists_map_vacElem_of_unit {a : (Ô E)ˣ} (hL : V.ScalesTranslations σ a.val.val L) :
     ∃ c : ℂ, L V.vacElem = c • V.vacElem := by
 ```
-<sub>`frag:5d2a156f` · L280–283 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`Space.ScalesTranslations`](10-Space.ScalesTranslations.md#frag-838df216), [`vacElem`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf)</sub>
+<sub>`frag:5d2a156f` · L280–283 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`Space.ScalesTranslations`](10-Space.ScalesTranslations.md#frag-838df216), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`vacElem`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ TODO(agent): one line saying what this block is.
   simpa [Prod.mk_one_one] using exists_eq_smul_omega_vacElem (g := 1)
     (hL.map_mem vacElem_mem_finitePart) (by simpa using h_fix)
 ```
-<sub>`frag:e28700b1` · L285–294 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.stdLattice`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`finHeisenbergOp`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`vacElem`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`map_finHeisenbergOp`](11-map_finHeisenbergOp.md#frag-2a469c20), [`vacElem_mem_finitePart`](../../Construction/VacuumProjections.lean/46-vacElem_mem_finitePart.md#frag-5e037009), [`finHeisenbergOp_vacElem`](../../Construction/VacuumProjections.lean/25-finHeisenbergOp_vacElem.md#frag-eb51987a), [`smul_mem_stdLattice`](../../Construction/FiniteMultiplier.lean/16-_root_.New.latticeMeasure_stdLattice-and-3-more.md#frag-99db5864) +1 more</sub>
+<sub>`frag:e28700b1` · L285–294 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.stdLattice`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`finHeisenbergOp`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`vacElem`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`map_finHeisenbergOp`](11-map_finHeisenbergOp.md#frag-2a469c20), [`vacElem_mem_finitePart`](../../Construction/VacuumProjections.lean/46-vacElem_mem_finitePart.md#frag-5e037009) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

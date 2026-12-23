@@ -38,6 +38,7 @@ content_hash: 6a233e488b31
 
 **Depends on:**
 - [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`, `ϱ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -47,8 +48,12 @@ content_hash: 6a233e488b31
 - [`Space.vecAtPoint_hom`](../../../../Lib/Weil/DualPair/WeilAction.lean/09-Space.vecAtPoint_hom.md#frag-0e12b056) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`dualFrame`](../../../../Lib/Weil/DualPair/MixedModel.lean/02-dualFrame.md#frag-70a121db) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`Space.coordMatrix`](../../../../Lib/Weil/DualPair/ShortIsotropicVectors.lean/02-Space.coordMatrix.md#frag-7f08aaad) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
+- [`homSource_kAdelic`](../../../../Lib/Weil/DualPair/MixedModel.lean/08-homSource_kAdelic-and-4-more.md#frag-6950fa26) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`kronecker_mulVec_eq_matrixToVec`](../../../../Lib/Weil/DualPair/WeilAction.lean/05-kronecker_mulVec_eq_matrixToVec.md#frag-51f9e559) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`map_J`](../../../../Lib/Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-43c04ff2) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
+- [`lCoord`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`kAdelic`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`zeroTerm_rho_kAdelic`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/05-zeroTerm_apply-and-2-more.md#frag-9a5a6ea0) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 
 **Used by:**
 - [`subspaceMean_theta_sub_zeroTerm_eq_zero`](09-subspaceMean_theta_sub_zeroTerm_eq_zero.md#frag-824b81c4)
@@ -73,7 +78,7 @@ lemma theta_sub_zeroTerm_rho_ratMap (D : W'.Splitting W Unit) (z : Matrix n Unit
         (ϱ (W'.hom V) (matrixToVec (V.ratMap W' (z * D.kᴴ * W'.J))) φ) =
       (θ (W'.hom V) - θ (W.hom V) ∘L (D.homSource V).zeroTerm) φ := by
 ```
-<sub>`frag:ce726c12` · L182–189 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`homSource`](../../../../Lib/Weil/DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809), [`ϱ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`matrixToVec`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`ratMap`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef)</sub>
+<sub>`frag:ce726c12` · L182–189 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`homSource`](../../../../Lib/Weil/DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809), [`ϱ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`matrixToVec`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +107,7 @@ TODO(agent): one line saying what this block is.
   simp only [_root_.sub_apply, ContinuousLinearMap.comp_apply, h_theta]
   rw [h_span, zeroTerm_rho_kAdelic]
 ```
-<sub>`frag:3e6835ac` · L191–199 · uses [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`ϱ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`matrixToVec`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`ratMap`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef), [`Space.vecAtPoint_hom`](../../../../Lib/Weil/DualPair/WeilAction.lean/09-Space.vecAtPoint_hom.md#frag-0e12b056), [`homSource`](../../../../Lib/Weil/DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809), [`dualFrame`](../../../../Lib/Weil/DualPair/MixedModel.lean/02-dualFrame.md#frag-70a121db) +3 more</sub>
+<sub>`frag:3e6835ac` · L191–199 · uses [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ϱ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`matrixToVec`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`ratMap`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef), [`Space.vecAtPoint_hom`](../../../../Lib/Weil/DualPair/WeilAction.lean/09-Space.vecAtPoint_hom.md#frag-0e12b056), [`homSource`](../../../../Lib/Weil/DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

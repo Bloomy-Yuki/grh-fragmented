@@ -38,13 +38,14 @@ content_hash: 0eeb242f9660
 
 **Depends on:**
 - [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2) · `src/Lib/Cyclotomic/Stickelberger.lean`
-- [`ClosurePlace`, `Ω`, `DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `DiscreteUnits`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`cyclotomicCharMod`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
 - [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`commutatorLog`](19-commutatorLog.md#frag-f59639f1)
+- [`Nat.ModEq.coprime_of_modEq_one`](../../Voronoi.lean/02-Nat.ModEq.coprime_of_modEq_one.md#frag-47006ec6) · `src/Lib/Cyclotomic/Voronoi.lean`
 - [`principalUnits`, `galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-388c6151) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`nsmul_galUnitsRep_sub_eq_zero_of_isJacobiFamily`](28-nsmul_galUnitsRep_sub_eq_zero_of_isJacobiFamily.md#frag-fc2cb9bc)
 - [`IsFrob.cyclotomicCharMod_eq`](../../../ClassField/Places/DecompositionCyclotomic.lean/12-IsFrob.cyclotomicCharMod_eq.md#frag-9676c5c1) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
@@ -85,7 +86,7 @@ private lemma sum_mul_commutatorLog_eq_of_isJacobiFamily {q : Nat.Primes}
     ∑ u : (ZMod q)ˣ, (L q u).toAdd * commutatorLog (l ^ n) γ (y (x + ofZMod q u)) τ =
       commutatorLog (l ^ n) γ (y ((q : ℕ) • x)) φ := by
 ```
-<sub>`frag:ddfa07b9` · L918–934 · uses [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`cyclotomicCharMod`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b), [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) +1 more</sub>
+<sub>`frag:ddfa07b9` · L918–934 · uses [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`cyclotomicCharMod`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -147,7 +148,7 @@ TODO(agent): one line saying what this block is.
   rw [h_image]
   exact derivative_sub_frob_mem_principalUnits γ hqA hτ hφ h_unit h_cong h_lg_step hφ_Y hτ_Y h_dist
 ```
-<sub>`frag:b1cf1bd9` · L936–977 · uses [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`principalUnits`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-388c6151), [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff), [`nsmul_galUnitsRep_sub_eq_zero_of_isJacobiFamily`](28-nsmul_galUnitsRep_sub_eq_zero_of_isJacobiFamily.md#frag-fc2cb9bc), [`IsFrob.cyclotomicCharMod_eq`](../../../ClassField/Places/DecompositionCyclotomic.lean/12-IsFrob.cyclotomicCharMod_eq.md#frag-9676c5c1) +6 more</sub>
+<sub>`frag:b1cf1bd9` · L936–977 · uses [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Nat.ModEq.coprime_of_modEq_one`](../../Voronoi.lean/02-Nat.ModEq.coprime_of_modEq_one.md#frag-47006ec6), [`principalUnits`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-388c6151), [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,9 +38,11 @@ content_hash: a3225ad7fb13
 **Depends on:**
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`eq_of_forall_pow_dvd_sub`](../../../General/Algebra/AdicCompletion.lean/11-smodEq_span_pow_iff_dvd-and-2-more.md#frag-c7bb7fcd) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`frobEnd_bijective`](../../PeriodRings/Ainf.lean/43-frobEnd_bijective-and-6-more.md#frag-4d5d760e) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Witt.p_dvd_iff`](../../PeriodRings/Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-67fffd72) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
 - [`IsPeriodMatrix.exists_frame`](16-IsPeriodMatrix.exists_frame.md#frag-19e038cb)
@@ -60,7 +62,7 @@ lemma constantCoeff_det_ne_zero {Q : Matrix d d Ainf} {B : Matrix d d c.S} {v : 
     (hQ₀ : Q.det ≠ 0) (hB : Q.map frobEnd = v • (Q * B.map (↑))) :
     π B.det.val ≠ 0 := by
 ```
-<sub>`frag:58eabeba` · L318–321 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f)</sub>
+<sub>`frag:58eabeba` · L318–321 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +91,7 @@ TODO(agent): one line saying what this block is.
     simpa [hB, map_det, pow_succ, Units.smul_def] using
       (mul_dvd_mul ih (p_dvd_iff.mpr hB₀)).mul_left _
 ```
-<sub>`frag:8db5af80` · L323–331 · uses [`eq_of_forall_pow_dvd_sub`](../../../General/Algebra/AdicCompletion.lean/11-smodEq_span_pow_iff_dvd-and-2-more.md#frag-c7bb7fcd), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`frobEnd_bijective`](../../PeriodRings/Ainf.lean/43-frobEnd_bijective-and-6-more.md#frag-4d5d760e)</sub>
+<sub>`frag:8db5af80` · L323–331 · uses [`eq_of_forall_pow_dvd_sub`](../../../General/Algebra/AdicCompletion.lean/11-smodEq_span_pow_iff_dvd-and-2-more.md#frag-c7bb7fcd), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`frobEnd_bijective`](../../PeriodRings/Ainf.lean/43-frobEnd_bijective-and-6-more.md#frag-4d5d760e), [`Witt.p_dvd_iff`](../../PeriodRings/Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-67fffd72)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

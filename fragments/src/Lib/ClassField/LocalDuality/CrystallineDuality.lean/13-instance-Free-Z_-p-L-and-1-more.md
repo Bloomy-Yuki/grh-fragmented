@@ -36,7 +36,10 @@ content_hash: e1e86e8d0be3
 **Source:** [`src/Lib/ClassField/LocalDuality/CrystallineDuality.lean` L239–247](../../../../../../src/Lib/ClassField/LocalDuality/CrystallineDuality.lean#L239-L247) · **File overview:** [CrystallineDuality.lean](README.md)
 
 **Depends on:**
+- [`GalLattice`](02-GalLattice.md#frag-383770f6)
 - [`GalLattice.tensor`](05-GalLattice.tensor.md#frag-abc46bf6)
+- [`Pairing`](06-Pairing.md#frag-dfce91c8)
+- [`GalLattice.tateDual`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-819d5618)
 
 **Used by:**
 - [`Pairing.extensionForm_equivariant`](14-Pairing.extensionForm_equivariant.md#frag-a32b5444)
@@ -57,7 +60,7 @@ variable [Free ℤ_[p] O]
 
 instance : Free ℤ_[p] L := .trans (S := O)
 ```
-<sub>`frag:e6919781` · L239–241</sub>
+<sub>`frag:e6919781` · L239–241 · uses [`GalLattice`](02-GalLattice.md#frag-383770f6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -81,7 +84,7 @@ along the cocycle c of P with Y ⊗ L. -/
 def Pairing.extensionForm : (Y.tensor L).tateDual.Carrier × O →ₗ[O] (Y.tensor L).tateDual.Carrier :=
   (p ^ P.exponent • LinearMap.id).coprod (.toSpanSingleton O (Y.tensor L).tateDual P.integralForm)
 ```
-<sub>`frag:8f9bd4a6` · L244–247 · uses [`GalLattice.tensor`](05-GalLattice.tensor.md#frag-abc46bf6)</sub>
+<sub>`frag:8f9bd4a6` · L244–247 · uses [`GalLattice.tensor`](05-GalLattice.tensor.md#frag-abc46bf6), [`GalLattice`](02-GalLattice.md#frag-383770f6), [`Pairing`](06-Pairing.md#frag-dfce91c8), [`GalLattice.tateDual`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-819d5618)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

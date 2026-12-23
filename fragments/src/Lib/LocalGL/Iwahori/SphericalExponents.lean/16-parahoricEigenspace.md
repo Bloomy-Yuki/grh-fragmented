@@ -37,6 +37,7 @@ content_hash: 964ed53b9b59
 
 **Depends on:**
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`blockParahoric`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
@@ -70,7 +71,7 @@ noncomputable def parahoricEigenspace (f : ℕ → ℕ) (c : GL (Fin N) (LocFiel
       zero_mem' := by simp
       smul_mem' := by simp_all [smul_comm (c _)] }
 ```
-<sub>`frag:85e1964e` · L391–399 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`blockParahoric`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa)</sub>
+<sub>`frag:85e1964e` · L391–399 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`blockParahoric`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,7 @@ content_hash: 6ba1efec9b62
 
 **Depends on:**
 - [`thickeningProj`, `Thickening`](09-Thickening-and-2-more.md#frag-0d098326)
+- [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`uniqueLift`](14-uniqueLift.md#frag-562fb62a)
 - [`genericStructureMap`](04-EmbeddedInQpBar-and-2-more.md#frag-45999b30)
 - [`existsUnique_lift_thickening`](13-existsUnique_lift_thickening.md#frag-7b0a6e74)
@@ -63,7 +64,7 @@ lemma thickeningProj_uniqueLift (z : PadicAlgCl p) :
     c.thickeningProj (c.uniqueLift z) = c.genericStructureMap z :=
   c.existsUnique_lift_thickening.exists.choose_spec z
 ```
-<sub>`frag:7856b331` · L215–217 · uses [`thickeningProj`](09-Thickening-and-2-more.md#frag-0d098326), [`uniqueLift`](14-uniqueLift.md#frag-562fb62a), [`genericStructureMap`](04-EmbeddedInQpBar-and-2-more.md#frag-45999b30), [`existsUnique_lift_thickening`](13-existsUnique_lift_thickening.md#frag-7b0a6e74)</sub>
+<sub>`frag:7856b331` · L215–217 · uses [`thickeningProj`](09-Thickening-and-2-more.md#frag-0d098326), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`uniqueLift`](14-uniqueLift.md#frag-562fb62a), [`genericStructureMap`](04-EmbeddedInQpBar-and-2-more.md#frag-45999b30), [`existsUnique_lift_thickening`](13-existsUnique_lift_thickening.md#frag-7b0a6e74)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +90,7 @@ lemma eq_uniqueLift (ρ : PadicAlgCl p →ₐ[ℤ_[p]] c.Thickening)
       ρ = c.uniqueLift :=
   c.existsUnique_lift_thickening.unique hρ c.thickeningProj_uniqueLift
 ```
-<sub>`frag:bf6f0ae9` · L220–225 · uses [`Thickening`](09-Thickening-and-2-more.md#frag-68078f71), [`thickeningProj`](09-Thickening-and-2-more.md#frag-0d098326), [`genericStructureMap`](04-EmbeddedInQpBar-and-2-more.md#frag-45999b30), [`uniqueLift`](14-uniqueLift.md#frag-562fb62a), [`existsUnique_lift_thickening`](13-existsUnique_lift_thickening.md#frag-7b0a6e74), [`thickeningProj_uniqueLift`](#frag-7856b331)</sub>
+<sub>`frag:bf6f0ae9` · L220–225 · uses [`Thickening`](09-Thickening-and-2-more.md#frag-68078f71), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`thickeningProj`](09-Thickening-and-2-more.md#frag-0d098326), [`genericStructureMap`](04-EmbeddedInQpBar-and-2-more.md#frag-45999b30), [`uniqueLift`](14-uniqueLift.md#frag-562fb62a), [`existsUnique_lift_thickening`](13-existsUnique_lift_thickening.md#frag-7b0a6e74), [`thickeningProj_uniqueLift`](#frag-7856b331)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -101,7 +101,7 @@ TODO(agent): one line saying what this block is.
 lemma IsExceptional.odd_o₀ {p : ℕ} (h : D.IsExceptional p) : Odd (D.o₀ p) := by
   grind [IsExceptional]
 ```
-<sub>`frag:7981040d` · L126–128 · uses [`IsExceptional`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-991a1b05), [`o₀`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-57665719)</sub>
+<sub>`frag:7981040d` · L126–128 · uses [`IsExceptional`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-991a1b05), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`o₀`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-57665719)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +127,7 @@ lemma ceilLogLifts_le_towerExp : D.ceilLogLifts p ≤ D.towerExp := by
   refine clog_le_of_le_pow (hm.trans_le ?_)
   exact (Nat.pow_le_pow_right two_pos (by lia)).trans (Nat.pow_le_pow_left hq.out.two_le D.towerExp)
 ```
-<sub>`frag:34cac474` · L131–136 · uses [`ceilLogLifts`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-ac035ab5)</sub>
+<sub>`frag:34cac474` · L131–136 · uses [`ceilLogLifts`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-ac035ab5), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -154,7 +154,7 @@ lemma ceilLogLifts_le_l₀ : D.ceilLogLifts p ≤ l₀ D.towerExp := by
     _ ≤ 2 ^ l₀ D.towerExp := D.m_pow_le_two_pow_l₀
     _ ≤ p ^ l₀ D.towerExp := Nat.pow_le_pow_left hq.out.two_le _
 ```
-<sub>`frag:ba4a52de` · L139–145 · uses [`ceilLogLifts`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-ac035ab5), [`_root_.New.l₀`](../../../Reduction/Data/FieldsAndPlaces.lean/03-instance-NeZero-P.q0-and-2-more.md#frag-b8bff493), [`m_pow_le_two_pow_l₀`](../../../Reduction/Data/Sizes.lean/06-r_le_two_mul_k-and-2-more.md#frag-f5102932)</sub>
+<sub>`frag:ba4a52de` · L139–145 · uses [`ceilLogLifts`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-ac035ab5), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`_root_.New.l₀`](../../../Reduction/Data/FieldsAndPlaces.lean/03-instance-NeZero-P.q0-and-2-more.md#frag-b8bff493), [`m_pow_le_two_pow_l₀`](../../../Reduction/Data/Sizes.lean/06-r_le_two_mul_k-and-2-more.md#frag-f5102932)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

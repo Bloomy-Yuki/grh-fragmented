@@ -36,6 +36,8 @@ content_hash: c00906f2320e
 **Source:** [`src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean` L111–138](../../../../../../src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean#L111-L138) · **File overview:** [RowsAndColumnsFromLabels.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`nat_lt_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-f31592ac) · `src/New/Reduction/Data/Magnitudes.lean`
 
@@ -61,7 +63,7 @@ level. It does not divide `j * t` times a power of `ℓ`. -/
 lemma not_q₂_dvd_mul_pow_mul {j t : ℕ} (hj : j ∈ Set.Icc 1 D.m)
     (ht : t ∈ Set.Icc 1 (4 * D.r + 2)) (b : ℕ) : ¬P.q₂ D.towerExp ∣ j * (ℓ ^ b * t) := by
 ```
-<sub>`frag:cde3d0a2` · L111–118 · uses [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567)</sub>
+<sub>`frag:cde3d0a2` · L111–118 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +102,7 @@ TODO(agent): one line saying what this block is.
   exact Nat.not_dvd_of_pos_of_lt (mul_pos hj.1 ht.1) h_lt
     ((Nat.coprime_pow_primes D.towerExp b hp_prime out hpℓ).dvd_mul_left.1 h_pow_dvd)
 ```
-<sub>`frag:c5171bb4` · L120–138 · uses [`nat_lt_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-f31592ac), [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567)</sub>
+<sub>`frag:c5171bb4` · L120–138 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`nat_lt_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-f31592ac), [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

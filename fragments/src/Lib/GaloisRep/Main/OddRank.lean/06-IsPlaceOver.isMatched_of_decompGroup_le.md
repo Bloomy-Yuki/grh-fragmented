@@ -41,6 +41,7 @@ content_hash: 179c2695a1bc
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsPlaceOver`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`QZChar.stepKer`](02-QZChar.stepKer.md#frag-7fdfcf97)
+- [`QZChar`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`IsMatched`](../../BaseChange/CommutingHeckeFamilies.lean/05-IsMatched.md#frag-80ae1173) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
 - [`QZChar.stepField`](../../../ClassField/Grunwald.lean/09-QZChar.stepField.md#frag-02e94216) · `src/Lib/ClassField/Grunwald.lean`
 - [`QZChar.ideleChar`](../../../ClassField/Grunwald.lean/06-QZChar.symmetrise-and-1-more.md#frag-0871e535) · `src/Lib/ClassField/Grunwald.lean`
@@ -69,7 +70,7 @@ lemma IsPlaceOver.isMatched_of_decompGroup_le {A : ClosurePlace} {w : FinPlace E
   refine ⟨fun x ↦ ?_, hA.q_eq_and_comap_ne_self_of_decompGroup_le (h_dec.trans inf_le_left)⟩
   simp [(hA.artinAt_trivial_iff_decompGroup_le χ).2 (h_dec.trans inf_le_right)]
 ```
-<sub>`frag:e602a04d` · L115–122 · uses [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsPlaceOver`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QZChar.stepKer`](02-QZChar.stepKer.md#frag-7fdfcf97), [`IsMatched`](../../BaseChange/CommutingHeckeFamilies.lean/05-IsMatched.md#frag-80ae1173), [`QZChar.stepField`](../../../ClassField/Grunwald.lean/09-QZChar.stepField.md#frag-02e94216) +3 more</sub>
+<sub>`frag:e602a04d` · L115–122 · uses [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsPlaceOver`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QZChar.stepKer`](02-QZChar.stepKer.md#frag-7fdfcf97), [`QZChar`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`IsMatched`](../../BaseChange/CommutingHeckeFamilies.lean/05-IsMatched.md#frag-80ae1173) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

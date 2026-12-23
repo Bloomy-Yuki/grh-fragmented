@@ -37,6 +37,7 @@ content_hash: cf8473c86591
 
 **Depends on:**
 - [`FrameMatrix`, `frameCols`, `dualFrameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsBoundedInCell`](03-IsBoundedInCell.md#frag-2bdd94a2)
 - [`_root_.New.Shape.openCell`, `invCorner`](02-invCorner-and-2-more.md#frag-17050a39)
 - [`sectionMatrix`, `sectionFrame`, `sectionCoeff`, `diagLast`](04-diagLast-and-3-more.md#frag-116be9a5)
@@ -68,7 +69,7 @@ lemma norm_sectionMatrix_le_pow {Z W : 𝔰.FrameMatrix} {P : ℝ} (hP : 8 ≤ P
     (hZ : IsBoundedInCell Z P) (hW : W ∈ 𝔰.openCell) (hW_inv : ‖W⁻¹‖ ≤ P) :
     ‖sectionMatrix Z W‖ ≤ P ^ 12 := by
 ```
-<sub>`frag:4e02f875` · L281–287 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`IsBoundedInCell`](03-IsBoundedInCell.md#frag-2bdd94a2), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5)</sub>
+<sub>`frag:4e02f875` · L281–287 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsBoundedInCell`](03-IsBoundedInCell.md#frag-2bdd94a2), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +114,7 @@ TODO(agent): one line saying what this block is.
       ring_nf
       positivity
 ```
-<sub>`frag:249da0c1` · L289–313 · uses [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`norm_inclMatrix_le_one`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-120b7c02), [`dualFrameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-4e11cf38), [`invCorner`](02-invCorner-and-2-more.md#frag-102c0031), [`norm_sqrt_one_sub_invCorner_mul_le`](11-norm_sqrt_one_sub_invCorner_mul_le.md#frag-aee6b64d), [`norm_inv_sqrt_one_sub_invCorner_mul_le`](12-norm_inv_sqrt_one_sub_invCorner_mul_le.md#frag-312005c9), [`sectionFrame`](04-diagLast-and-3-more.md#frag-75e04b70), [`norm_sectionCoeff_le`](10-norm_sectionCoeff_le.md#frag-65704fb9) +4 more</sub>
+<sub>`frag:249da0c1` · L289–313 · uses [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`norm_inclMatrix_le_one`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-120b7c02), [`dualFrameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-4e11cf38), [`invCorner`](02-invCorner-and-2-more.md#frag-102c0031), [`norm_sqrt_one_sub_invCorner_mul_le`](11-norm_sqrt_one_sub_invCorner_mul_le.md#frag-aee6b64d), [`norm_inv_sqrt_one_sub_invCorner_mul_le`](12-norm_inv_sqrt_one_sub_invCorner_mul_le.md#frag-312005c9), [`sectionFrame`](04-diagLast-and-3-more.md#frag-75e04b70) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -53,6 +53,8 @@ content_hash: 6c16ef5d8466
 - [`cyclotomicPlusMod_eq_one`](21-tateTwistPlus_-and-2-more.md#frag-279a3b72)
 - [`toGalPlus_ofGalPlus`](09-toGalPlus_ofGalPlus-and-3-more.md#frag-34186c83)
 - [`tateTwistPlus`](20-tateTwistPlus.md#frag-3fda279a)
+- [`reductions`](../../../../Lib/ClassField/GreenbergWiles/RelationsModL.lean/03-reductions-and-1-more.md#frag-1f6e0647) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
+- [`exists_pow_le_card_reductions`](../../../../Lib/ClassField/GreenbergWiles/RelationsModL.lean/17-exists_pow_le_card_reductions.md#frag-0a7abb6b) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
 - [`continuous_cyclotomicPlus`](15-cyclotomicPlus_apply-and-3-more.md#frag-e747eec7)
 - [`four_dvd_cyclotomicChar_sub_one`](../EvenClasses.lean/06-four_dvd_cyclotomicChar_sub_one.md#frag-7ed51cec) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
 - [`mem_familyPrimes`](25-mem_familyPrimes.md#frag-6eef2487)
@@ -144,7 +146,7 @@ end New.Selmer
 
 end
 ```
-<sub>`frag:5b5752e4` · L914–949 · uses [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cyclotomicPlus`](14-cyclotomicPlus.md#frag-a8140993), [`conjPlus`](05-conjPlus.md#frag-e674c026), [`toGalPlus`](04-toGalPlus.md#frag-eb5ff756), [`ofGalPlus`](08-ofGalPlus.md#frag-87840b15), [`toGalPlus_mem_cyclotomicKerPlus_iff`](17-toGalPlus_mem_cyclotomicKerPlus_iff.md#frag-7c83037c), [`cyclotomicPlusMod_apply`](19-cyclotomicPlusMod_apply-and-2-more.md#frag-f5d7ac69) +12 more</sub>
+<sub>`frag:5b5752e4` · L914–949 · uses [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cyclotomicPlus`](14-cyclotomicPlus.md#frag-a8140993), [`conjPlus`](05-conjPlus.md#frag-e674c026), [`toGalPlus`](04-toGalPlus.md#frag-eb5ff756), [`ofGalPlus`](08-ofGalPlus.md#frag-87840b15), [`toGalPlus_mem_cyclotomicKerPlus_iff`](17-toGalPlus_mem_cyclotomicKerPlus_iff.md#frag-7c83037c), [`cyclotomicPlusMod_apply`](19-cyclotomicPlusMod_apply-and-2-more.md#frag-f5d7ac69) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

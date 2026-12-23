@@ -35,7 +35,8 @@ content_hash: 7995f22bb696
 <!-- frag:links -->
 **Source:** [`src/Lib/PadicHodge/Crystalline/Basic.lean` L549–549](../../../../../../src/Lib/PadicHodge/Crystalline/Basic.lean#L549-L549) · **File overview:** [Basic.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`Bmax.pUnit`](32-Bmax.pUnit.md#frag-0110e56e)
 
 **Used by:**
 - [`exists_tate_twist_unit`](34-exists_tate_twist_unit.md#frag-22ba93d1)
@@ -53,7 +54,7 @@ content_hash: 7995f22bb696
 ```lean4
 lemma Bmax.coe_pUnit : (Bmax.pUnit : Bmax) = p := by simp [Bmax.pUnit]
 ```
-<sub>`frag:4ba7108c` · L549–549</sub>
+<sub>`frag:4ba7108c` · L549–549 · uses [`Bmax.pUnit`](32-Bmax.pUnit.md#frag-0110e56e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

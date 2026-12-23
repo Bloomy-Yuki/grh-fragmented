@@ -37,6 +37,7 @@ content_hash: a66e9ee90b14
 
 **Depends on:**
 - [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806)
+- [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)
 
 **Used by:**
 - [`IsAppellHumbert.eq_exp_of_ne_zero`](41-IsAppellHumbert.eq_exp_of_ne_zero.md#frag-5074819b)
@@ -60,7 +61,7 @@ lemma IsAppellHumbert.add (hB' : IsAppellHumbert B' χ') : IsAppellHumbert (B + 
     simp [hB.semicharacter l hl m hm, hB'.semicharacter l hl m hm, mul_add, exp_add]
     ring
 ```
-<sub>`frag:b9242558` · L328–335 · uses [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806)</sub>
+<sub>`frag:b9242558` · L328–335 · uses [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806), [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -85,7 +86,7 @@ lemma IsAppellHumbert.neg : IsAppellHumbert (-B) χ⁻¹ where
   norm_eq_one l hl := by simp [hB.norm_eq_one l hl]
   semicharacter l hl m hm := by simp [hB.semicharacter l hl m hm, exp_neg, mul_comm]
 ```
-<sub>`frag:f2fa78c7` · L338–342 · uses [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806)</sub>
+<sub>`frag:f2fa78c7` · L338–342 · uses [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806), [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

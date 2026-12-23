@@ -38,9 +38,17 @@ content_hash: 090add2c65e9
 
 **Depends on:**
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Γ`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`cutBessel`](16-cutBessel.md#frag-0d25475c)
-- [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Fits`](02-Fits.md#frag-0d753256)
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Classes`, `BesselCoord`, `G`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`termsOver`, `translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`classCutoff`](../Setup.lean/26-classCutoff.md#frag-ba711383) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -75,7 +83,7 @@ Known result: a step in the convergence of Poincaré series along a Bessel subgr
 theorem exists_tsum_enorm_cutBessel_le :
     ∃ M : NNReal, ∀ g : New.G E ε, ∑' γ : V.Γ, ‖X.cutBessel a (γ * g)‖ₑ ≤ M := by
 ```
-<sub>`frag:f55b0830` · L376–382 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`cutBessel`](16-cutBessel.md#frag-0d25475c)</sub>
+<sub>`frag:f55b0830` · L376–382 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Γ`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`cutBessel`](16-cutBessel.md#frag-0d25475c), [`Fits`](02-Fits.md#frag-0d753256), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +135,7 @@ TODO(agent): one line saying what this block is.
         simpa only [map_mul S.ratToInf, map_inv, mul_assoc] using
           X.enorm_cutBessel_ratEquiv_mul_le a g (γ.val⁻¹ * δ)
 ```
-<sub>`frag:4022ae43` · L384–415 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`classCutoff`](../Setup.lean/26-classCutoff.md#frag-ba711383), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`exists_tsum_classCutoff_mul_prod_enorm_le`](../AmplitudeSums.lean/24-exists_tsum_classCutoff_mul_prod_enorm_le.md#frag-6586d29e), [`classRep`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-44a42a53), [`ratToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732) +9 more</sub>
+<sub>`frag:4022ae43` · L384–415 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`classCutoff`](../Setup.lean/26-classCutoff.md#frag-ba711383) +19 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

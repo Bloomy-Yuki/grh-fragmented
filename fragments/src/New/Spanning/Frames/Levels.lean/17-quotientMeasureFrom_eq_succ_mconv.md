@@ -38,6 +38,9 @@ content_hash: df9c1cb5dc45
 
 **Depends on:**
 - [`quotientMeasureFrom`, `floorMeasure`](04-floorMeasure-and-9-more.md#frag-00e79447)
+- [`PlaceData`](02-PlaceData.md#frag-bd9f0c39)
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 
 **Used by:**
@@ -60,7 +63,7 @@ from floor `l + 1` on, convolved with θ_l = `F.floorMeasure l`. -/
 lemma quotientMeasureFrom_eq_succ_mconv :
     F.quotientMeasureFrom l = F.quotientMeasureFrom (l + 1) ∗ₘ F.floorMeasure l := by
 ```
-<sub>`frag:4e24b863` · L548–551 · uses [`quotientMeasureFrom`](04-floorMeasure-and-9-more.md#frag-00e79447), [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357)</sub>
+<sub>`frag:4e24b863` · L548–551 · uses [`quotientMeasureFrom`](04-floorMeasure-and-9-more.md#frag-00e79447), [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +90,7 @@ TODO(agent): one line saying what this block is.
       Nat.sub_eq_zero_of_le hl,
       Nat.sub_eq_zero_of_le (hl.trans l.le_succ), descConv, descConv]
 ```
-<sub>`frag:6e9430b9` · L553–559 · uses [`quotientMeasureFrom`](04-floorMeasure-and-9-more.md#frag-00e79447), [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999), [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357)</sub>
+<sub>`frag:6e9430b9` · L553–559 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`quotientMeasureFrom`](04-floorMeasure-and-9-more.md#frag-00e79447), [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999), [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357), [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

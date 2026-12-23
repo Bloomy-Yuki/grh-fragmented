@@ -38,12 +38,14 @@ content_hash: a4bb6aea1837
 
 **Depends on:**
 - [`IsStationary`](05-IsStationary.md#frag-08fc5029)
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353) · `src/Lib/General/LinearAlgebra/MatricesNearIdentity.lean`
 - [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`IsStationary.pow_mulVec_col_zero`](16-IsStationary.pow_mulVec_col_zero.md#frag-3e8c075c)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsSteep.exists_stationary_point`](../../../Spanning/Bessel/LargeFunction.lean/17-IsSteep.exists_stationary_point.md#frag-e60e78a0) · `src/New/Spanning/Bessel/LargeFunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-c05f1b97"></a>
@@ -66,7 +68,7 @@ lemma IsStationary.gram_pow_mulVec (hP : IsStationary l k e e' d v i₀) {a b : 
         signMatrix ε *ᵥ intDiagonal l.lowestKType ^ b *ᵥ v.col 0 =
       if a + b = 2 * d then (vᴴ * signMatrix ε * v) (Fin.last d) (Fin.last d) else 0 := by
 ```
-<sub>`frag:c05f1b97` · L435–444 · uses [`IsStationary`](05-IsStationary.md#frag-08fc5029), [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639)</sub>
+<sub>`frag:c05f1b97` · L435–444 · uses [`IsStationary`](05-IsStationary.md#frag-08fc5029), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +107,7 @@ TODO(agent): one line saying what this block is.
   · rw [Fin.eq_last_of_not_lt (i := a') (by omega), Fin.eq_last_of_not_lt (i := b') (by omega)]
   · exact hP.gram_eq_zero a' b' (by grind)
 ```
-<sub>`frag:f84947ed` · L446–464 · uses [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`IsStationary.pow_mulVec_col_zero`](16-IsStationary.pow_mulVec_col_zero.md#frag-3e8c075c)</sub>
+<sub>`frag:f84947ed` · L446–464 · uses [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`IsStationary.pow_mulVec_col_zero`](16-IsStationary.pow_mulVec_col_zero.md#frag-3e8c075c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

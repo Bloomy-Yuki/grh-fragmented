@@ -54,7 +54,6 @@ content_hash: 76992e7caeb7
 - [`AutChar.HasWeight.exists_baseChange_finPart_locIdele`](../SplitTameCharacters.lean/03-AutChar.HasWeight.exists_baseChange_finPart_locIdele.md#frag-eebdda8d) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`AutChar.HasWeight.baseChange_finPart_locIdele`](../SplitTameCharacters.lean/04-AutChar.HasWeight.baseChange_finPart_locIdele.md#frag-f624eb65) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`AutChar.HasWeight.baseChange_finPart_locIdele_eq_one`](../SplitTameCharacters.lean/05-AutChar.HasWeight.baseChange_finPart_locIdele_eq_one.md#frag-3520ca1f) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
-- [`HeckeChar.exists_baseChange_eq`](../SplittingCharacters.lean/03-HeckeChar.exists_baseChange_eq.md#frag-efc023af) · `src/Lib/ClassField/HeckeCharacter/SplittingCharacters.lean`
 - [`HeckeChar.exists_baseChange_iff`](../SplittingCharacters.lean/04-HeckeChar.exists_baseChange_iff.md#frag-cabc9f60) · `src/Lib/ClassField/HeckeCharacter/SplittingCharacters.lean`
 - [`spaceChar_eq_iff`](../SplittingCharacters.lean/06-spaceChar_eq_iff.md#frag-75bfd8ac) · `src/Lib/ClassField/HeckeCharacter/SplittingCharacters.lean`
 - [`spaceChar_rankTwist_eq_ite`](../SplittingCharacters.lean/10-spaceChar_rankTwist_eq_ite.md#frag-49aa0361) · `src/Lib/ClassField/HeckeCharacter/SplittingCharacters.lean`

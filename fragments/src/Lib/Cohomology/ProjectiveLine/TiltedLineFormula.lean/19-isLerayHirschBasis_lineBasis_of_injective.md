@@ -38,6 +38,9 @@ content_hash: 72e556a92e08
 
 **Depends on:**
 - [`addCommGroupH`, `TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-2211ed45) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`Theory`](../../TorsionTheories.lean/22-Theory.md#frag-faff0a9f) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`etaClass`](../ChernClass.lean/40-etaClass-and-1-more.md#frag-20ad7154) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`abTensor`](../../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`freeAb`, `restrictAlong`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -46,7 +49,7 @@ content_hash: 72e556a92e08
 - [`elementsProj`, `sectionLift`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`sliceEquiv`](../../TorsionTheories.lean/18-sliceEquiv.md#frag-a83f1f84) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`TotalH.comp`](../../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
-- [`map`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`map`, `_root_.CategoryTheory.Abelian.Ext.toTotalH`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`IsLerayHirschBasis`, `lerayHirsch`](../../LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-6416372b) · `src/Lib/Cohomology/LerayHirsch.lean`
 - [`pullbackAlong`](../../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`tensorPoint`](../../TorsionTheories.lean/03-tensorPoint.md#frag-7dea7f1f) · `src/Lib/Cohomology/TorsionTheories.lean`
@@ -56,7 +59,6 @@ content_hash: 72e556a92e08
 - [`map_comp`](../../Hodge/CupProduct.lean/19-map_comp.md#frag-8349222d) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`etaAt_swap`](18-etaAt_swap.md#frag-46d03939)
 - [`comp_assoc`](../../Hodge/CupProduct.lean/16-comp_assoc.md#frag-e615fa6d) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
-- [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`map_map`](../../Hodge/CupProduct.lean/14-map_def-and-1-more.md#frag-65e69fa0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`Comparison.bijective_iff_of_comm_sq`](../../../General/Algebra/LongExactSequences.lean/10-Comparison.bijective_iff_of_comm_sq-and-1-more.md#frag-0b085fb7) · `src/Lib/General/Algebra/LongExactSequences.lean`
 - [`mapThenComp`](../../Hodge/CupProduct.lean/15-mapThenComp.md#frag-e4e0cfdb) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
@@ -114,7 +116,7 @@ lemma isLerayHirschBasis_lineBasis_of_injective
       x ∈ (Θ.mulClass (etaClass g).toTotalH).range) :
     IsLerayHirschBasis Θ.lineBasis S := by
 ```
-<sub>`frag:345aef5a` · L700–714 · uses [`etaClass`](../ChernClass.lean/40-etaClass-and-1-more.md#frag-20ad7154), [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`abTensor`](../../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`projLineAlong`](../ChernClass.lean/24-projLinePow-and-3-more.md#frag-32d127c0), [`Theory.onElements`](../../TorsionTheories.lean/34-Theory.onElements.md#frag-e8a6de4e), [`elementsProj`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f), [`sliceEquiv`](../../TorsionTheories.lean/18-sliceEquiv.md#frag-a83f1f84) +4 more</sub>
+<sub>`frag:345aef5a` · L700–714 · uses [`Theory`](../../TorsionTheories.lean/22-Theory.md#frag-faff0a9f), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`etaClass`](../ChernClass.lean/40-etaClass-and-1-more.md#frag-20ad7154), [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`abTensor`](../../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`projLineAlong`](../ChernClass.lean/24-projLinePow-and-3-more.md#frag-32d127c0) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -215,7 +217,7 @@ TODO(agent): one line saying what this block is.
     add_comm (TotalH.map (restrictAlong (elementsProj (projLineAlong g))) p.2)
       (comp (TotalH.map (restrictAlong (elementsProj (projLineAlong g))) p.1) Θ.cupClass.toTotalH)
 ```
-<sub>`frag:f9390980` · L716–796 · uses [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`abTensor`](../../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`projLineAlong`](../ChernClass.lean/24-projLinePow-and-3-more.md#frag-32d127c0), [`pullbackAlong`](../../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1), [`tensorPoint`](../../TorsionTheories.lean/03-tensorPoint.md#frag-7dea7f1f), [`freeAbSectionMap`](../ChernClass.lean/44-freeAbSectionMap.md#frag-13bf9400), [`basePt`](../ChernClass.lean/35-affineChart-and-1-more.md#frag-8096d1eb) +19 more</sub>
+<sub>`frag:f9390980` · L716–796 · uses [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`abTensor`](../../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`projLineAlong`](../ChernClass.lean/24-projLinePow-and-3-more.md#frag-32d127c0), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`Theory`](../../TorsionTheories.lean/22-Theory.md#frag-faff0a9f), [`pullbackAlong`](../../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1) +22 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

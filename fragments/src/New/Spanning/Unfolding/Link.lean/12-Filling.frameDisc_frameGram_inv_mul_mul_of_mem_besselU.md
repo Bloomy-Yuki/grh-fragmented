@@ -38,6 +38,7 @@ content_hash: 2fef6e1c86e7
 
 **Depends on:**
 - [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`, `Shape.Form.frameGram`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameDisc`](../../Bessel/Basic.lean/41-frameDisc.md#frag-195e7e5d) · `src/New/Spanning/Bessel/Basic.lean`
 - [`_root_.New.Filling.leadingMinor_frameGram_besselU_mul`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/37-_root_.New.Filling.leadingMinor_frameGram_besselU_mul.md#frag-e0c8a09c) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -73,7 +74,7 @@ lemma Filling.frameDisc_frameGram_inv_mul_mul_of_mem_besselU {F : Type} [CommRin
     leadingMinor_frameGram_besselU_mul hu hu' ⊤
   simp only [frameDisc, h_det, leadingMinor_frameGram_besselU_mul hu hu']
 ```
-<sub>`frag:d60cdac2` · L255–264 · uses [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`frameDisc`](../../Bessel/Basic.lean/41-frameDisc.md#frag-195e7e5d), [`Shape.Form.frameGram`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385), [`_root_.New.Filling.leadingMinor_frameGram_besselU_mul`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/37-_root_.New.Filling.leadingMinor_frameGram_besselU_mul.md#frag-e0c8a09c)</sub>
+<sub>`frag:d60cdac2` · L255–264 · uses [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`frameDisc`](../../Bessel/Basic.lean/41-frameDisc.md#frag-195e7e5d), [`Shape.Form.frameGram`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385), [`_root_.New.Filling.leadingMinor_frameGram_besselU_mul`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/37-_root_.New.Filling.leadingMinor_frameGram_besselU_mul.md#frag-e0c8a09c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

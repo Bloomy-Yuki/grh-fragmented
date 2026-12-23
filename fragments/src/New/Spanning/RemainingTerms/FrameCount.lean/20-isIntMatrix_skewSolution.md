@@ -39,7 +39,7 @@ content_hash: 98b1a1b4ba09
 - [`IsStarStable`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/24-IsStarStable.md#frag-c9dfa82b) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`skewSolution`](17-skewSolution.md#frag-772224c7)
-- [`IsIntMatrix.mul`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-12b7b623) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
+- [`IsIntMatrix.mul`, `IsIntMatrix.smul`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-12b7b623) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`IsIntMatrix.conjTranspose`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-faf51d96) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
@@ -68,7 +68,7 @@ lemma isIntMatrix_skewSolution {O : Subring R} [IsStarStable O] (hP : IsIntMatri
 
 end Skew
 ```
-<sub>`frag:1497c0ee` · L527–538 · uses [`IsStarStable`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/24-IsStarStable.md#frag-c9dfa82b), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`skewSolution`](17-skewSolution.md#frag-772224c7), [`IsIntMatrix.mul`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-12b7b623), [`IsIntMatrix.conjTranspose`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-faf51d96)</sub>
+<sub>`frag:1497c0ee` · L527–538 · uses [`IsStarStable`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/24-IsStarStable.md#frag-c9dfa82b), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`skewSolution`](17-skewSolution.md#frag-772224c7), [`IsIntMatrix.mul`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-12b7b623), [`IsIntMatrix.conjTranspose`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-faf51d96), [`IsIntMatrix.smul`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-b6098d03)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

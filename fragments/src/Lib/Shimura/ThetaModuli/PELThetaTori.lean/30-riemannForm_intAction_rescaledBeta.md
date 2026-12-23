@@ -37,6 +37,10 @@ content_hash: 896c22f6d910
 **Source:** [`src/Lib/Shimura/ThetaModuli/PELThetaTori.lean` L624–645](../../../../../../src/Lib/Shimura/ThetaModuli/PELThetaTori.lean#L624-L645) · **File overview:** [PELThetaTori.lean](README.md)
 
 **Depends on:**
+- [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e)
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
+- [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba)
 - [`PEL.rescaledBeta`](17-PEL.rescaledBeta.md#frag-b2663af6)
 - [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -64,7 +68,7 @@ lemma riemannForm_intAction_rescaledBeta (u w : V) :
       x.automorphyForm.riemannForm u w - x.automorphyForm.riemannForm u
         (x.intAction D.rescaledBeta w) := by
 ```
-<sub>`frag:157230ff` · L624–628 · uses [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba), [`PEL.rescaledBeta`](17-PEL.rescaledBeta.md#frag-b2663af6)</sub>
+<sub>`frag:157230ff` · L624–628 · uses [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba), [`PEL.rescaledBeta`](17-PEL.rescaledBeta.md#frag-b2663af6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +104,7 @@ TODO(agent): one line saying what this block is.
       ← Pi.smul_def, -smul_eq_mul, ← coe_star_ringOfIntegers, -mul_re, Matrix.mulVec_smul]
   rw [h_adj u w, h_star, map_sub, map_one, _root_.sub_apply, one_apply_eq_self, map_sub]
 ```
-<sub>`frag:cb72a709` · L630–645 · uses [`PEL.rescaledBeta`](17-PEL.rescaledBeta.md#frag-b2663af6), [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`polarisationForm`](12-polarisationForm.md#frag-dc12a978), [`map_star_complex`](../../../Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-4fcc3324), [`coe_star_ringOfIntegers`](../../../Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-6db8cb94)</sub>
+<sub>`frag:cb72a709` · L630–645 · uses [`PEL.rescaledBeta`](17-PEL.rescaledBeta.md#frag-b2663af6), [`PEL`](03-PEL.md#frag-2cefcf8f), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`polarisationForm`](12-polarisationForm.md#frag-dc12a978) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

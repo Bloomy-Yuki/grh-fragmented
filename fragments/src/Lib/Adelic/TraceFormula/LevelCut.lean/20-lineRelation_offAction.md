@@ -132,7 +132,7 @@ TODO(agent): one line saying what this block is.
       commute_minus :=
         commute_offAction_localAction hw ρ hK (lineStabilizer_le_localIntGL w i) a _ }
 ```
-<sub>`frag:6e0cc975` · L354–373 · uses [`FinPlace.q`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace.one_lt_q`](../../Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-ce6d4d8c), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`cutLevel`](02-cutLevel-and-1-more.md#frag-a7d63c3d), [`lineStabilizer`](../LineStabiliser.lean/09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`localRep`](04-offRep-and-1-more.md#frag-f8fb237b), [`mem_levelSpace_cutLevel_iff`](08-mem_levelSpace_cutLevel_iff.md#frag-1c692210), [`lineStabilizer_le_localIntGL`](../LineStabiliser.lean/10-lineStabilizer_le_localIntGL-and-1-more.md#frag-2b1153e4) +10 more</sub>
+<sub>`frag:6e0cc975` · L354–373 · uses [`FinPlace.q`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace.one_lt_q`](../../Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-ce6d4d8c), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`cutLevel`](02-cutLevel-and-1-more.md#frag-a7d63c3d), [`lineStabilizer`](../LineStabiliser.lean/09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`localRep`](04-offRep-and-1-more.md#frag-f8fb237b), [`mem_levelSpace_cutLevel_iff`](08-mem_levelSpace_cutLevel_iff.md#frag-1c692210) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

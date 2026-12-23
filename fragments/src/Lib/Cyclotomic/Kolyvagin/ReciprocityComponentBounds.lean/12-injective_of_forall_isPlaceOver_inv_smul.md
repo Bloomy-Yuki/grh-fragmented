@@ -37,11 +37,12 @@ content_hash: 3c8cca25b589
 **Source:** [`src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean` L253–270](../../../../../../src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean#L253-L270) · **File overview:** [ReciprocityComponentBounds.lean](README.md)
 
 **Depends on:**
-- [`Ω`, `decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`Ω`, `decompGroup`, `ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`cyclotomicCharMod`, `fixedFieldOf`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`cycloGalGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsPlaceOver`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`IsPlaceOver.exists_smul`](../../../ClassField/Places/ValuationSubrings.lean/22-IsPlaceOver.exists_smul.md#frag-0aed0b4f) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 
 **Used by:**
 - [`artin_reciprocity_of_mem_component`](14-artin_reciprocity_of_mem_component.md#frag-f3329d24)
@@ -66,7 +67,7 @@ private lemma injective_of_forall_isPlaceOver_inv_smul {s : (ZMod (N * m))ˣ →
     (hw : ∀ u : (ZMod (N * m))ˣ, IsPlaceOver ((s u)⁻¹ • B) (w u)) :
     Function.Injective w := by
 ```
-<sub>`frag:23d754cc` · L253–261 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cyclotomicCharMod`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`cycloGalGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`fixedFieldOf`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`IsPlaceOver`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2)</sub>
+<sub>`frag:23d754cc` · L253–261 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cyclotomicCharMod`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`cycloGalGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`fixedFieldOf`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`IsPlaceOver`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +95,7 @@ TODO(agent): one line saying what this block is.
     MulAction.mem_stabilizer_iff.2 (by simp [mul_smul, hg])
   simpa [mem_ker.1, mul_inv_eq_one, hs] using dec_B h_dec
 ```
-<sub>`frag:97ffb11b` · L263–270 · uses [`cycloGalGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5)</sub>
+<sub>`frag:97ffb11b` · L263–270 · uses [`cycloGalGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`IsPlaceOver.exists_smul`](../../../ClassField/Places/ValuationSubrings.lean/22-IsPlaceOver.exists_smul.md#frag-0aed0b4f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

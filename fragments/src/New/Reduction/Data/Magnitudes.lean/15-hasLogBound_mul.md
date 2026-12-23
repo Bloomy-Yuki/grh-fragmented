@@ -37,6 +37,8 @@ Products add exponents: bounds of exponents $l$ for $F$ and $l'$ for $G$, of the
 
 **Depends on:**
 - [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`hasLogLower_iff`, `hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-70e84684)
 
 **Used by:**
@@ -69,7 +71,7 @@ instance hasLogBound_mul : HasLogBound D u (F * G) (l + l') := by
     rw [exp_add, abs_mul]
     exact mul_le_mul hF hG (abs_nonneg G) (exp_pos l).le
 ```
-<sub>`frag:22a6e91e` · L292–307 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`hasLogLower_iff`](08-hasLogUpper_iff-and-2-more.md#frag-70e84684), [`hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-2425df5c)</sub>
+<sub>`frag:22a6e91e` · L292–307 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`hasLogLower_iff`](08-hasLogUpper_iff-and-2-more.md#frag-70e84684), [`hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-2425df5c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

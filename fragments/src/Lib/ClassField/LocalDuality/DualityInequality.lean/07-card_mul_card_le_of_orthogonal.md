@@ -38,6 +38,7 @@ content_hash: 58c28e050d1f
 **Depends on:**
 - [`valRingBelow`](../../Places/GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`FiniteKilledFixedInj`](../../../General/Algebra/CartanMap.lean/06-FiniteKilledFixedInj.md#frag-90fb177f) · `src/Lib/General/Algebra/CartanMap.lean`
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`DiscreteModule.cartierDual`](../../GaloisCohomology/KummerCyclicClasses.lean/10-DiscreteModule.cartierDual.md#frag-979fb578) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`pairingAnnihilator`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-676d3b9c) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
@@ -77,7 +78,7 @@ lemma card_mul_card_le_of_orthogonal {d : ℕ} (Q : Subgroup Γ)
     have : Finite M := hM.finite
     card_mul_card_le_of_le_pairingAnnihilator Q hd hM h_pow X W h_orth
 ```
-<sub>`frag:749270a9` · L307–325 · uses [`valRingBelow`](../../Places/GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1), [`FiniteKilledFixedInj`](../../../General/Algebra/CartanMap.lean/06-FiniteKilledFixedInj.md#frag-90fb177f), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`DiscreteModule.cartierDual`](../../GaloisCohomology/KummerCyclicClasses.lean/10-DiscreteModule.cartierDual.md#frag-979fb578), [`pairingAnnihilator`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-676d3b9c), [`DiscreteModule.evalCup`](../../GaloisCohomology/KummerCyclicClasses.lean/12-DiscreteModule.evalCup.md#frag-c1c0f689), [`card_mul_card_le_of_le_pairingAnnihilator`](06-card_mul_card_le_of_le_pairingAnnihilator.md#frag-0b30b09f)</sub>
+<sub>`frag:749270a9` · L307–325 · uses [`valRingBelow`](../../Places/GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1), [`FiniteKilledFixedInj`](../../../General/Algebra/CartanMap.lean/06-FiniteKilledFixedInj.md#frag-90fb177f), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`DiscreteModule.cartierDual`](../../GaloisCohomology/KummerCyclicClasses.lean/10-DiscreteModule.cartierDual.md#frag-979fb578), [`pairingAnnihilator`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-676d3b9c), [`DiscreteModule.evalCup`](../../GaloisCohomology/KummerCyclicClasses.lean/12-DiscreteModule.evalCup.md#frag-c1c0f689), [`card_mul_card_le_of_le_pairingAnnihilator`](06-card_mul_card_le_of_le_pairingAnnihilator.md#frag-0b30b09f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

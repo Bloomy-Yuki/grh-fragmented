@@ -37,12 +37,14 @@ content_hash: c756205546c8
 
 **Depends on:**
 - [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsCuspidalAt`](13-IsCuspidalAt.md#frag-3ce3dde0)
 - [`convIndicator`](06-TestFunction.indicator-and-1-more.md#frag-400fd2fc)
 - [`convIndicator_single_mul`](08-convIndicator_single_mul.md#frag-d3712afa)
 
 **Used by:**
+- [`trace_eq_of_isCuspidalAt`](../CuspidalComparison.lean/04-trace_eq_of_isCuspidalAt.md#frag-46bca3af) · `src/Lib/Adelic/TraceFormula/CuspidalComparison.lean`
 - [`isCuspidalAt_convIndicator_tupleIdem`](../CuspidalType.lean/12-isCuspidalAt_convIndicator_tupleIdem.md#frag-d33742b3) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
 <!-- /frag:links -->
 
@@ -65,7 +67,7 @@ lemma IsCuspidalAt.convIndicator_mul {hw : w.IsSplit} {K : Subgroup (Gf E n)}
     (b : MonoidAlgebra ℂ (Gf E n)) :
     IsCuspidalAt hw (convIndicator hK_open hK_compact (b * a)) := by
 ```
-<sub>`frag:c3dccbc0` · L211–219 · uses [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsCuspidalAt`](13-IsCuspidalAt.md#frag-3ce3dde0), [`convIndicator`](06-TestFunction.indicator-and-1-more.md#frag-400fd2fc)</sub>
+<sub>`frag:c3dccbc0` · L211–219 · uses [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsCuspidalAt`](13-IsCuspidalAt.md#frag-3ce3dde0), [`convIndicator`](06-TestFunction.indicator-and-1-more.md#frag-400fd2fc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

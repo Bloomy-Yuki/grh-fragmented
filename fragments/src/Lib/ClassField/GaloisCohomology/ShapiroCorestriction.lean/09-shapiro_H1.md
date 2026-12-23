@@ -38,6 +38,7 @@ content_hash: a3f98b5b4f91
 **Depends on:**
 - [`Z1`](../ContinuousCocycles.lean/03-Z1.md#frag-57b184f5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`funModule`](../ContinuousCocycles.lean/36-funModule-and-1-more.md#frag-a18df1c0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
 - [`hilbert90_funModule`](../KummerCyclicClasses.lean/21-hilbert90_funModule.md#frag-1702a38a) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
@@ -60,7 +61,7 @@ lemma shapiro_H1 (F : Z1 (M.funModule U).ρ) (m : M.V)
     (h_cob : ∀ u : U.toSubgroup, F.val u ⟦1⟧ = M.ρ u m - m) :
     ∃ n : (M.funModule U).V, ∀ g : Γ, F.val g = ρ (M.funModule U) g n - n := by
 ```
-<sub>`frag:69db1363` · L164–169 · uses [`Z1`](../ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`funModule`](../ContinuousCocycles.lean/36-funModule-and-1-more.md#frag-a18df1c0)</sub>
+<sub>`frag:69db1363` · L164–169 · uses [`Z1`](../ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`funModule`](../ContinuousCocycles.lean/36-funModule-and-1-more.md#frag-a18df1c0), [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
     obtain ⟨k, rfl⟩ := (mk_surjective.comp (mul_left_surjective g)) x
     simp [h_cocycle]
 ```
-<sub>`frag:5f937ad6` · L171–182 · uses [`funModule`](../ContinuousCocycles.lean/36-funModule-and-1-more.md#frag-a18df1c0)</sub>
+<sub>`frag:5f937ad6` · L171–182 · uses [`funModule`](../ContinuousCocycles.lean/36-funModule-and-1-more.md#frag-a18df1c0), [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

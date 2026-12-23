@@ -36,6 +36,7 @@ content_hash: 1d200a7feb0f
 **Source:** [`src/Lib/CM/Sigma/ThetaSections.lean` L704–715](../../../../../../src/Lib/CM/Sigma/ThetaSections.lean#L704-L715) · **File overview:** [ThetaSections.lean](README.md)
 
 **Depends on:**
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`Λ`, `θ`, `translatedX`, `translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 - [`monomialSection`, `monomialDeg`](36-monomialDeg-and-1-more.md#frag-bfa79fac)
 - [`sigma_sq_eq_translatedX_mul_theta_sq`](21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8)
@@ -72,7 +73,7 @@ lemma monomialSection_eq (e : ℕ × ℕ × ℕ) (z : ℂ) (hz : z + C.t ∉ C.�
     C.translatedYThetaCube_eq_translatedY_mul_theta_cube hz]
   ring
 ```
-<sub>`frag:b479b566` · L704–715 · uses [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`monomialSection`](36-monomialDeg-and-1-more.md#frag-bfa79fac), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`monomialDeg`](36-monomialDeg-and-1-more.md#frag-a6c6cec3), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`sigma_sq_eq_translatedX_mul_theta_sq`](21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8), [`translatedYThetaCube_eq_translatedY_mul_theta_cube`](23-translatedYThetaCube_eq_translatedY_mul_theta_cube.md#frag-46ecd1a7)</sub>
+<sub>`frag:b479b566` · L704–715 · uses [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`monomialSection`](36-monomialDeg-and-1-more.md#frag-bfa79fac), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`monomialDeg`](36-monomialDeg-and-1-more.md#frag-a6c6cec3), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`sigma_sq_eq_translatedX_mul_theta_sq`](21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

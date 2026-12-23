@@ -37,12 +37,15 @@ content_hash: 7f359025d820
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`levelPlaces`](../Rows.lean/05-levelPlaces.md#frag-13404849) · `src/New/UpperBound/Objects/Rows.lean`
 - [`lastResidueLevel`](11-lastResidueLevel.md#frag-3da28ce9)
+- [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`principalForms`](../Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a) · `src/New/UpperBound/Objects/Rows.lean`
 - [`spaceY`](../Rows.lean/14-spaceY.md#frag-48fc5aa2) · `src/New/UpperBound/Objects/Rows.lean`
 - [`FormY`](04-instance-j-N-Nonempty-D.Y-j-and-1-more.md#frag-276a9ad9)
@@ -98,7 +101,7 @@ modulo the chosen places above p₀, p₁ and block upper triangular modulo each
 abbrev lastLevel (ϑ : D.TameChar) : Subgroup (Gf D.E (D.Y D.m)) :=
   levelOf (D.levelPlaces ϑ).placeAt (lastResidueLevel ϑ)
 ```
-<sub>`frag:a58208be` · L184–187 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`levelPlaces`](../Rows.lean/05-levelPlaces.md#frag-13404849), [`lastResidueLevel`](11-lastResidueLevel.md#frag-3da28ce9)</sub>
+<sub>`frag:a58208be` · L184–187 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`levelPlaces`](../Rows.lean/05-levelPlaces.md#frag-13404849) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +125,7 @@ principal level at the chosen places on Y₀ to forms on Y_j. -/
 def lowerChainUpTo (ϑ : D.TameChar) (j : ℕ) : D.principalForms (D.spaceY 0) →ₗ[ℂ] D.FormY j :=
   compUpTo (liftY ϑ) j ∘ₗ (D.principalForms (D.spaceY 0)).subtype
 ```
-<sub>`frag:135277fc` · L190–193 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`principalForms`](../Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../Rows.lean/14-spaceY.md#frag-48fc5aa2), [`FormY`](04-instance-j-N-Nonempty-D.Y-j-and-1-more.md#frag-276a9ad9), [`New.compUpTo`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/02-New.compUpTo.md#frag-53fc5ade), [`liftY`](10-liftY.md#frag-c1beda91)</sub>
+<sub>`frag:135277fc` · L190–193 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`principalForms`](../Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../Rows.lean/14-spaceY.md#frag-48fc5aa2), [`FormY`](04-instance-j-N-Nonempty-D.Y-j-and-1-more.md#frag-276a9ad9), [`New.compUpTo`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/02-New.compUpTo.md#frag-53fc5ade), [`liftY`](10-liftY.md#frag-c1beda91)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -148,7 +151,7 @@ def lowerChain (ϑ : D.TameChar) :
     D.principalForms (D.spaceY 0) →ₗ[ℂ] AlgForm (D.Y D.m) D.columnsY (D.lastEntry D.m) :=
   (toAlgForm (D.spaceY D.m) D.isHCParam_paramY).toLinearMap ∘ₗ lowerChainUpTo ϑ D.m
 ```
-<sub>`frag:53848d34` · L196–201 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`principalForms`](../Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../Rows.lean/14-spaceY.md#frag-48fc5aa2), [`AlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`columnsY`](../Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d), [`lastEntry`](../Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d), [`toAlgForm`](../../../../Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/11-toAlgForm.md#frag-54106751) +2 more</sub>
+<sub>`frag:53848d34` · L196–201 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`principalForms`](../Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../Rows.lean/14-spaceY.md#frag-48fc5aa2), [`AlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`columnsY`](../Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

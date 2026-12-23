@@ -38,8 +38,10 @@ content_hash: 2a6324fc8b02
 
 **Depends on:**
 - [`invAutInFrame`, `conjAtSplit`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-dc550b89) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`GU`](../../Uniformisation/AdelicFrames.lean/06-GU.md#frag-bf85dc1f) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`localAut`](22-localAut.md#frag-9d0e056a)
 - [`conj_conjAtSplit`](../../HeckeTower/Model.lean/05-conj_conjAtSplit.md#frag-92f13251) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`invAutInFrame_mul`](21-markedTriple_out-and-4-more.md#frag-79516ffe)
@@ -69,7 +71,7 @@ lemma invAutInFrame_mul_conjAtSplit (h_mem : invAutInFrame y x ∈ GU E n)
   rw [invAutInFrame_mul, mul_assoc, h_comm]
   simp only [map_mul, map_inv, mul_assoc]
 ```
-<sub>`frag:08a5d3a0` · L596–606 · uses [`invAutInFrame`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-dc550b89), [`GU`](../../Uniformisation/AdelicFrames.lean/06-GU.md#frag-bf85dc1f), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`conjAtSplit`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38), [`localAut`](22-localAut.md#frag-9d0e056a), [`conj_conjAtSplit`](../../HeckeTower/Model.lean/05-conj_conjAtSplit.md#frag-92f13251), [`invAutInFrame_mul`](21-markedTriple_out-and-4-more.md#frag-79516ffe)</sub>
+<sub>`frag:08a5d3a0` · L596–606 · uses [`invAutInFrame`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-dc550b89), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`GU`](../../Uniformisation/AdelicFrames.lean/06-GU.md#frag-bf85dc1f), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`conjAtSplit`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38), [`localAut`](22-localAut.md#frag-9d0e056a), [`conj_conjAtSplit`](../../HeckeTower/Model.lean/05-conj_conjAtSplit.md#frag-92f13251) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,6 +36,7 @@ content_hash: 865e7e17f591
 **Source:** [`src/Lib/General/Algebra/LongExactSequences.lean` L545–547](../../../../../../src/Lib/General/Algebra/LongExactSequences.lean#L545-L547) · **File overview:** [LongExactSequences.lean](README.md)
 
 **Depends on:**
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`kerComplex`](27-kerComplex.md#frag-c4b48cbe)
 - [`shortExact_of_app`](../../../Cohomology/Etale/Basic.lean/59-shortExact_of_app.md#frag-881f5032) · `src/Lib/Cohomology/Etale/Basic.lean`
 
@@ -60,7 +61,7 @@ lemma kerComplex_shortExact {α : M ⟶ G} (hα : ∀ c : C, Surjective (α c)) 
     (kerComplex α).ShortExact :=
   (shortExact_of_app (by simp) (by simp [Exact]) hα).2
 ```
-<sub>`frag:dd8df129` · L545–547 · uses [`kerComplex`](27-kerComplex.md#frag-c4b48cbe), [`shortExact_of_app`](../../../Cohomology/Etale/Basic.lean/59-shortExact_of_app.md#frag-881f5032)</sub>
+<sub>`frag:dd8df129` · L545–547 · uses [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`kerComplex`](27-kerComplex.md#frag-c4b48cbe), [`shortExact_of_app`](../../../Cohomology/Etale/Basic.lean/59-shortExact_of_app.md#frag-881f5032)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

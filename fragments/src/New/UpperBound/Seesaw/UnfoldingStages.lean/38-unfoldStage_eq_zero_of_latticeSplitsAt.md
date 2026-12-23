@@ -50,6 +50,8 @@ content_hash: 3644a834d31e
 - [`piNPlaces`](../../Objects/Columns.lean/28-piNPlaces.md#frag-83b44058) · `src/New/UpperBound/Objects/Columns.lean`
 - [`gradingY`](../EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`unfoldStage`](18-unfoldStageOn-and-1-more.md#frag-998f3963)
+- [`besselGroup`](../../../../Lib/Weil/Periods/Grading.lean/09-besselGroup.md#frag-1c1be7eb) · `src/Lib/Weil/Periods/Grading.lean`
+- [`LatticeSplitsAt`](../Sandwich.lean/02-LatticeSplitsAt.md#frag-9a76bd48) · `src/New/UpperBound/Seesaw/Sandwich.lean`
 - [`isScalingAt_scalingGenerator`](../../Size/ShortColumns.lean/25-isScalingAt_scalingGenerator-and-1-more.md#frag-2a6d0e9b) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`isSplitSquarefree_piNIdele`](../../Objects/Rows.lean/11-isSplitSquarefree_piNIdele.md#frag-3be57554) · `src/New/UpperBound/Objects/Rows.lean`
 - [`levelPlaces`](../../Objects/Rows.lean/05-levelPlaces.md#frag-13404849) · `src/New/UpperBound/Objects/Rows.lean`
@@ -60,6 +62,8 @@ content_hash: 3644a834d31e
 - [`notMem_Q_of_mem_piNPlaces`](37-notMem_Q_of_mem_piNPlaces.md#frag-2aa15715)
 - [`unfoldStage_eq_zero_of_scalingGenerator`](35-unfoldStage_eq_zero_of_scalingGenerator.md#frag-f359b658)
 - [`maxCompactAt_le_levelOf`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/17-maxCompactAt_le_levelOf.md#frag-20b7272f) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`LatticeSplitsAt.conj_scalarFin_mem`](../Sandwich.lean/07-LatticeSplitsAt.conj_scalarFin_mem.md#frag-001b290e) · `src/New/UpperBound/Seesaw/Sandwich.lean`
+- [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 
 **Used by:**
 - [`hasLatticeBounds_of_unfoldStage_ne_zero`](39-hasLatticeBounds_of_unfoldStage_ne_zero.md#frag-97021564)
@@ -91,7 +95,7 @@ lemma unfoldStage_eq_zero_of_latticeSplitsAt (ϑ : D.TameChar)
     unfoldStage ϑ t φ ξ y (2 * j + 1) (by omega) (D.gradingY (2 * j + 1 + 1) hj) (γ.val * (a, x)) =
       0 := by
 ```
-<sub>`frag:c1dd4697` · L1125–1140 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`signsY`](../../Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d) +7 more</sub>
+<sub>`frag:c1dd4697` · L1125–1140 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`signsY`](../../Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +128,7 @@ TODO(agent): one line saying what this block is.
   exact unfoldStage_eq_zero_of_scalingGenerator ϑ t φ ξ y hφ j hj w γ a
     (maxCompactAt_le_levelOf w_notMem (hx.conj_scalarFin_mem hw_ne hz_int hz_off))
 ```
-<sub>`frag:c8071916` · L1142–1154 · uses [`isScalingAt_scalingGenerator`](../../Size/ShortColumns.lean/25-isScalingAt_scalingGenerator-and-1-more.md#frag-2a6d0e9b), [`isSplitSquarefree_piNIdele`](../../Objects/Rows.lean/11-isSplitSquarefree_piNIdele.md#frag-3be57554), [`levelPlaces`](../../Objects/Rows.lean/05-levelPlaces.md#frag-13404849), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`range_chosenPlace`](../../Objects/LiftChains.lean/28-range_chosenPlace-and-1-more.md#frag-fed88939), [`not_isChosen_of_N_mem`](../../Size/ShortColumns.lean/19-not_isChosen_of_N_mem.md#frag-e6a25033), [`isSplitLevel_piNPlaces`](../../Objects/Columns.lean/30-isSplitLevel_piNPlaces.md#frag-bd5febb1), [`notMem_Q_of_mem_piNPlaces`](37-notMem_Q_of_mem_piNPlaces.md#frag-2aa15715) +2 more</sub>
+<sub>`frag:c8071916` · L1142–1154 · uses [`isScalingAt_scalingGenerator`](../../Size/ShortColumns.lean/25-isScalingAt_scalingGenerator-and-1-more.md#frag-2a6d0e9b), [`isSplitSquarefree_piNIdele`](../../Objects/Rows.lean/11-isSplitSquarefree_piNIdele.md#frag-3be57554), [`levelPlaces`](../../Objects/Rows.lean/05-levelPlaces.md#frag-13404849), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`range_chosenPlace`](../../Objects/LiftChains.lean/28-range_chosenPlace-and-1-more.md#frag-fed88939), [`not_isChosen_of_N_mem`](../../Size/ShortColumns.lean/19-not_isChosen_of_N_mem.md#frag-e6a25033), [`isSplitLevel_piNPlaces`](../../Objects/Columns.lean/30-isSplitLevel_piNPlaces.md#frag-bd5febb1), [`notMem_Q_of_mem_piNPlaces`](37-notMem_Q_of_mem_piNPlaces.md#frag-2aa15715) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,14 +38,18 @@ content_hash: 83996873a0e1
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.BesselIndex`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d) · `src/New/Spanning/Frames/Correlations.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`partialCorrelation`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-530ae8c5) · `src/New/Spanning/Frames/Correlations.lean`
-- [`Shape.BesselIndex`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
 - [`CongrBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b) · `src/New/Spanning/Frames/Lengths.lean`
 - [`eStar`, `Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`FreeIndex`, `floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c) · `src/New/Spanning/Frames/Levels.lean`
 - [`floorModulus`](../Levels.lean/07-floorModulus-and-2-more.md#frag-5c3d19c5) · `src/New/Spanning/Frames/Levels.lean`
 - [`exists_ne_zero_of_ae`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/54-exists_ne_zero_of_ae.md#frag-b2f77a17) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
@@ -115,7 +119,7 @@ lemma parseval_heisenbergMeasure_le {S : Set T.G} {i : ℕ} {Φ : T.G → ℝ≥
         ∫⁻ σ : T.G, ‖F.partialCorrelation (a + 1 + 1) k (σ * x) (σ * y)‖ₑ ^ 2
           ∂F.floorMeasure (a + 1)) := by
 ```
-<sub>`frag:df4a6237` · L347–376 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d), [`floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9), [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02), [`partialCorrelation`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-530ae8c5), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`CongrBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) +5 more</sub>
+<sub>`frag:df4a6237` · L347–376 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9), [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02), [`partialCorrelation`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-530ae8c5) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -197,7 +201,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Floors.Gauge
 ```
-<sub>`frag:0a897108` · L378–439 · uses [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0), [`floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9), [`exists_ne_zero_of_ae`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/54-exists_ne_zero_of_ae.md#frag-b2f77a17), [`ae_mem_floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/45-ae_mem_floorUnipotent.md#frag-a04fbe5b), [`exists_floorGroup_mul_floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/11-exists_floorGroup_mul_floorUnipotent.md#frag-bf3edb41), [`exists_eq_heisenbergElem_of_mem`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/16-exists_eq_heisenbergElem_of_mem.md#frag-3747e9b1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894) +20 more</sub>
+<sub>`frag:0a897108` · L378–439 · uses [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9), [`exists_ne_zero_of_ae`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/54-exists_ne_zero_of_ae.md#frag-b2f77a17), [`ae_mem_floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/45-ae_mem_floorUnipotent.md#frag-a04fbe5b), [`exists_floorGroup_mul_floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/11-exists_floorGroup_mul_floorUnipotent.md#frag-bf3edb41), [`exists_eq_heisenbergElem_of_mem`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/16-exists_eq_heisenbergElem_of_mem.md#frag-3747e9b1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) +26 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,6 +36,8 @@ content_hash: 77202afa6cbf
 **Source:** [`src/Lib/Shimura/ComplexTheta/DimensionFormula.lean` L380–398](../../../../../../src/Lib/Shimura/ComplexTheta/DimensionFormula.lean#L380-L398) · **File overview:** [DimensionFormula.lean](README.md)
 
 **Depends on:**
+- [`IsPosRiemann`](../AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`pairingMean`](11-pairingMean.md#frag-11fa468b)
 - [`differentiable_pairingMean`](12-differentiable_pairingMean.md#frag-85bae621)
 - [`pairingMean_neg`](13-pairingMean_neg.md#frag-f3093c64)
@@ -60,7 +62,7 @@ private lemma pairingMean_eq_zero_of_eq_zero {n : ℕ}
     {s t : Fin n → B.thetaSpace χ} (h_zero : pairingMean s t 0 = 0) (b : V) :
     pairingMean t s b = 0 := by
 ```
-<sub>`frag:64eca4ca` · L380–385 · uses [`pairingMean`](11-pairingMean.md#frag-11fa468b)</sub>
+<sub>`frag:64eca4ca` · L380–385 · uses [`IsPosRiemann`](../AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`pairingMean`](11-pairingMean.md#frag-11fa468b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

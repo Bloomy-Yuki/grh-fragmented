@@ -40,6 +40,7 @@ content_hash: c509dc709641
 - [`FinPlace`, `𝔸`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`AutChar.HasWeight`](../../HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`AutChar`](../../HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`AutChar.baseChange`](../../HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`baseChange_apply_inf`](../../HeckeCharacter/AlgebraicValues.lean/12-baseChange_apply_inf.md#frag-b8cee57b) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
@@ -73,7 +74,7 @@ lemma baseChange_mul_upsilon_zpow_inv_apply [WeilData E] (k : ℤ) (y : (𝔸 E)
     ((ν.baseChange * (υ ^ k)⁻¹).val y : ℂ) =
       ∏ w : NumberField.InfinitePlace E, ((y : 𝔸 E).1 w / ‖(y : 𝔸 E).1 w‖) ^ (2 * e w - k) := by
 ```
-<sub>`frag:08e12fb0` · L79–92 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`AutChar.HasWeight`](../../HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`AutChar.baseChange`](../../HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820)</sub>
+<sub>`frag:08e12fb0` · L79–92 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`AutChar.HasWeight`](../../HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`AutChar`](../../HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`AutChar.baseChange`](../../HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +110,7 @@ TODO(agent): one line saying what this block is.
         rw [h_base, h_upsilon, ← prod_zpow, prod_div_distrib]
     _ = ∏ w, u w ^ (2 * e w - k) := prod_congr rfl fun w _ ↦ (zpow_sub₀ (hu_ne w) ..).symm
 ```
-<sub>`frag:30d42f3a` · L94–109 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`AutChar.baseChange`](../../HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`baseChange_apply_inf`](../../HeckeCharacter/AlgebraicValues.lean/12-baseChange_apply_inf.md#frag-b8cee57b)</sub>
+<sub>`frag:30d42f3a` · L94–109 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`AutChar.baseChange`](../../HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`baseChange_apply_inf`](../../HeckeCharacter/AlgebraicValues.lean/12-baseChange_apply_inf.md#frag-b8cee57b), [`AutChar.HasWeight`](../../HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`AutChar`](../../HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

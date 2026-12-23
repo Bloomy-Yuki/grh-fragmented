@@ -38,14 +38,15 @@ content_hash: c4ca7e512405
 
 **Depends on:**
 - [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
+- [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`weightedTranslations`, `translations`](../AdmissibleCombinations.lean/06-weightedTranslations-and-1-more.md#frag-88f2c668) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`selfOrConj`](../NeighbourLattice.lean/02-selfOrConj.md#frag-7aa67988) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`stdPairSpace`](02-stdPairSpace.md#frag-ba56e1f0)
 - [`neighbourTranslation`](../NeighbourLattice.lean/09-neighbourAxis-and-4-more.md#frag-22d22ef7) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`arrowTensor`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-165897e0) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`gluedTranslate`](03-gluedTranslate.md#frag-f99cace8)
+- [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Weil.normNegOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`star_mem_weightedTranslations`](../NeighbourLattice.lean/05-star_mem_weightedTranslations.md#frag-3c23c4d8) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`normNegOne_mem`](../NeighbourLattice.lean/16-normNegOne_mem-and-4-more.md#frag-c812e68b) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
@@ -87,7 +88,7 @@ lemma exists_sum_finHeisenbergOp_neighbourTranslation_eq (hπ : IsSplitSquarefre
               ((stdPairSpace E X X' X'').finHeisenbergOp z (stdPairSpace E X X' X'').vacElem) =
             ζ • arrowTensor (gluedTranslate N P (t₁, t₂)) := by
 ```
-<sub>`frag:7849da83` · L287–305 · uses [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`weightedTranslations`](../AdmissibleCombinations.lean/06-weightedTranslations-and-1-more.md#frag-88f2c668), [`selfOrConj`](../NeighbourLattice.lean/02-selfOrConj.md#frag-7aa67988), [`translations`](../AdmissibleCombinations.lean/06-weightedTranslations-and-1-more.md#frag-880bbbaa), [`stdPairSpace`](02-stdPairSpace.md#frag-ba56e1f0), [`neighbourTranslation`](../NeighbourLattice.lean/09-neighbourAxis-and-4-more.md#frag-22d22ef7) +2 more</sub>
+<sub>`frag:7849da83` · L287–305 · uses [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`weightedTranslations`](../AdmissibleCombinations.lean/06-weightedTranslations-and-1-more.md#frag-88f2c668), [`selfOrConj`](../NeighbourLattice.lean/02-selfOrConj.md#frag-7aa67988), [`translations`](../AdmissibleCombinations.lean/06-weightedTranslations-and-1-more.md#frag-880bbbaa), [`stdPairSpace`](02-stdPairSpace.md#frag-ba56e1f0) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

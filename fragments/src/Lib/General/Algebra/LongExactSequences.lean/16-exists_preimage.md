@@ -38,9 +38,11 @@ content_hash: 495ada97e415
 
 **Depends on:**
 - [`LongExactSeq.Hom`](03-LongExactSeq.Hom.md#frag-4e90818a)
+- [`LongExactSeq`](02-LongExactSeq.md#frag-d375fc5c)
 - [`exists_preimage_mod_f`](15-exists_preimage_mod_f.md#frag-f048c284)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`relFreeAb.eq_zero_and_exists_glued_of_iSup`](../../../Cohomology/Etale/RelativeChains.lean/23-relFreeAb.eq_zero_and_exists_glued_of_iSup.md#frag-834dd891) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 <!-- /frag:links -->
 
 <a id="frag-bc10bd5c"></a>
@@ -63,7 +65,7 @@ lemma exists_preimage (h : Hom L L' a b c) (ha : Surjective (a n))
   obtain ⟨w, hw⟩ := ha w'
   exact ⟨z + L.f n w, by simp [h.comm_f, hw, hy], by simp [hz, (L.exact_f_g n).apply_apply_eq_zero]⟩
 ```
-<sub>`frag:bc10bd5c` · L282–291 · uses [`LongExactSeq.Hom`](03-LongExactSeq.Hom.md#frag-4e90818a), [`exists_preimage_mod_f`](15-exists_preimage_mod_f.md#frag-f048c284)</sub>
+<sub>`frag:bc10bd5c` · L282–291 · uses [`LongExactSeq.Hom`](03-LongExactSeq.Hom.md#frag-4e90818a), [`LongExactSeq`](02-LongExactSeq.md#frag-d375fc5c), [`exists_preimage_mod_f`](15-exists_preimage_mod_f.md#frag-f048c284)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

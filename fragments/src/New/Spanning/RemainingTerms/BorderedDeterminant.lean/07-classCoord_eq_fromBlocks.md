@@ -37,6 +37,9 @@ content_hash: 04cb97659cd2
 
 **Depends on:**
 - [`classCoord`, `classCoordX₀`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6a845f93) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`classBasis`](../../Unfolding/BesselLevelStructure.lean/09-classBasis.md#frag-9f8e2876) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`besselLatticeBasis`](../../Bessel/Basic.lean/40-besselLatticeBasis.md#frag-d8ed00e5) · `src/New/Spanning/Bessel/Basic.lean`
@@ -77,7 +80,7 @@ lemma classCoord_eq_fromBlocks :
   simp [classCoordX₀, classCoord, classBasis, toBesselH, besselLatticeBasis, fromBlocks_multiply,
     fromCols_mul_fromBlocks]
 ```
-<sub>`frag:ff874342` · L205–211 · uses [`classCoord`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6a845f93), [`classCoordX₀`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ee659e8a), [`classBasis`](../../Unfolding/BesselLevelStructure.lean/09-classBasis.md#frag-9f8e2876), [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c), [`besselLatticeBasis`](../../Bessel/Basic.lean/40-besselLatticeBasis.md#frag-d8ed00e5)</sub>
+<sub>`frag:ff874342` · L205–211 · uses [`classCoord`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6a845f93), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`classCoordX₀`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ee659e8a), [`classBasis`](../../Unfolding/BesselLevelStructure.lean/09-classBasis.md#frag-9f8e2876), [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c), [`besselLatticeBasis`](../../Bessel/Basic.lean/40-besselLatticeBasis.md#frag-d8ed00e5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 4b2c037fb759
 
 **Depends on:**
 - [`LevelPlaces.ChosenGL`](02-LevelPlaces.ChosenGL.md#frag-51464399)
+- [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`descentResidueLevel`](05-descentResidueLevel.md#frag-f1337d75)
@@ -70,7 +71,7 @@ lemma firstBlockHom_conj_mem_descentResidueLevel (s : S.ChosenGL r)
     (hx : x ∈ descentResidueLevel S u) :
     (firstBlockHom S u s)⁻¹ * x * firstBlockHom S u s ∈ descentResidueLevel S u := by
 ```
-<sub>`frag:1161388d` · L151–157 · uses [`LevelPlaces.ChosenGL`](02-LevelPlaces.ChosenGL.md#frag-51464399), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`descentResidueLevel`](05-descentResidueLevel.md#frag-f1337d75), [`firstBlockHom`](03-firstBlockHom.md#frag-d7a131f9)</sub>
+<sub>`frag:1161388d` · L151–157 · uses [`LevelPlaces.ChosenGL`](02-LevelPlaces.ChosenGL.md#frag-51464399), [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`descentResidueLevel`](05-descentResidueLevel.md#frag-f1337d75), [`firstBlockHom`](03-firstBlockHom.md#frag-d7a131f9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +107,7 @@ TODO(agent): one line saying what this block is.
 
 end
 ```
-<sub>`frag:0f26a8a8` · L159–174 · uses [`mem_descentResidueLevel_iff`](06-mem_descentResidueLevel_iff.md#frag-ecb40e63), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`extendGL`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/06-extendGL.md#frag-3c92c39c), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`extendGL_mul_inclMatrix`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/07-extendGL_mul_inclMatrix-and-5-more.md#frag-86e36982), [`firstBlockHom`](03-firstBlockHom.md#frag-d7a131f9), [`firstBlockHom_conj_apply_inr`](07-firstBlockHom_conj_apply_inr.md#frag-c6c9db2f)</sub>
+<sub>`frag:0f26a8a8` · L159–174 · uses [`mem_descentResidueLevel_iff`](06-mem_descentResidueLevel_iff.md#frag-ecb40e63), [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`extendGL`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/06-extendGL.md#frag-3c92c39c), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`extendGL_mul_inclMatrix`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/07-extendGL_mul_inclMatrix-and-5-more.md#frag-86e36982), [`firstBlockHom`](03-firstBlockHom.md#frag-d7a131f9) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

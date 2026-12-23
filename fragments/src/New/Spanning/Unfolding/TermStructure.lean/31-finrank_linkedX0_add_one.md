@@ -37,6 +37,9 @@ content_hash: d4336b3548f2
 
 **Depends on:**
 - [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`linkedX₀`, `framePerp`](03-frameSum-and-4-more.md#frag-a20f76b9)
 - [`Shape.k`, `Shape.n`, `Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`finrank_linkedX₀_add_finrank_commonIsotropic`](29-finrank_linkedX0_add_finrank_commonIsotropic.md#frag-df005541)
@@ -63,7 +66,7 @@ hyperplane of `X₀`: its rank is `r - 2 n = k - 1`. -/
 theorem finrank_linkedX₀_add_one (h_disc : S.termDisc γ ≠ 0) :
     finrank E (linkedX₀ γ) + 1 = 𝔰.k := by
 ```
-<sub>`frag:8a2cabf3` · L523–527 · uses [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`linkedX₀`](03-frameSum-and-4-more.md#frag-a20f76b9), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
+<sub>`frag:8a2cabf3` · L523–527 · uses [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`linkedX₀`](03-frameSum-and-4-more.md#frag-a20f76b9), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +94,7 @@ TODO(agent): one line saying what this block is.
   have h_n : 𝔰.n = 𝔰.ϱ + 1 := rfl
   lia
 ```
-<sub>`frag:ec44d93f` · L529–536 · uses [`linkedX₀`](03-frameSum-and-4-more.md#frag-a20f76b9), [`framePerp`](03-frameSum-and-4-more.md#frag-724c3302), [`finrank_linkedX₀_add_finrank_commonIsotropic`](29-finrank_linkedX0_add_finrank_commonIsotropic.md#frag-df005541), [`commonIsotropic_eq_bot`](27-CharsAgree.linkedX0_eq_top-and-3-more.md#frag-c1f49082), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`finrank_frameSum_of_termDisc_ne_zero`](30-finrank_frameSum_of_termDisc_ne_zero.md#frag-95ddf7ba), [`finrank_frameSum_add_finrank_framePerp`](28-finrank_frameSum_add_finrank_framePerp.md#frag-30ee9fc1) +1 more</sub>
+<sub>`frag:ec44d93f` · L529–536 · uses [`linkedX₀`](03-frameSum-and-4-more.md#frag-a20f76b9), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`framePerp`](03-frameSum-and-4-more.md#frag-724c3302), [`finrank_linkedX₀_add_finrank_commonIsotropic`](29-finrank_linkedX0_add_finrank_commonIsotropic.md#frag-df005541), [`commonIsotropic_eq_bot`](27-CharsAgree.linkedX0_eq_top-and-3-more.md#frag-c1f49082), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

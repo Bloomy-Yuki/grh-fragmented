@@ -39,6 +39,8 @@ content_hash: 97bb54e75743
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G`, `Classes`, `ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`classCutoff`](../Setup.lean/26-classCutoff.md#frag-ba711383) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -76,7 +78,7 @@ lemma tsum_classCutoff_mul_const_mul_inv_pow_le [HasPrimitiveRoot5040 E]
   simp only [mul_left_comm _ A, ENNReal.tsum_mul_left]
   exact mul_le_mul_right (tsum_classCutoff_mul_inv_pow_le T c s y) _
 ```
-<sub>`frag:dc852705` · L459–472 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`classCutoff`](../Setup.lean/26-classCutoff.md#frag-ba711383), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254) +4 more</sub>
+<sub>`frag:dc852705` · L459–472 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

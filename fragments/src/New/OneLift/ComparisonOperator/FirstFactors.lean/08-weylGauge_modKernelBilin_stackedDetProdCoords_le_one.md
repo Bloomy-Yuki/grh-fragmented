@@ -38,6 +38,8 @@ content_hash: 795488edcc3e
 
 **Depends on:**
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`RowChoice`, `FlatIndex`, `CarrierIndex`, `shortRows`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-1a88803d) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`E`, `Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -50,6 +52,7 @@ content_hash: 795488edcc3e
 - [`modKernelStdSpace`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-ad496f2b) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`firstFactorChar`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-5ad06eda) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`stackedDetProdCoords`](../LineCoordinates.lean/15-stackedDetProdCoords-and-1-more.md#frag-ada1905a) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`modKernelBilin`](../../../../Lib/Weil/DualPair/KernelLaws.lean/05-modKernelBilin.md#frag-4f873c2d) · `src/Lib/Weil/DualPair/KernelLaws.lean`
@@ -63,6 +66,7 @@ content_hash: 795488edcc3e
 - [`modKernelBilin_stackedDetProdCoords_equivariant`](06-modKernelBilin_stackedDetProdCoords_equivariant.md#frag-a1fcebd2)
 - [`weylGauge_embFin`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/04-weylGauge_embFin.md#frag-9e173089) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`weylGauge_le_one_iff`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/06-weylGauge_smul-and-2-more.md#frag-0b468001) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`embFin`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`exists_isIntegralAndSmall_leftSideSeries`](20-exists_isIntegralAndSmall_leftSideSeries.md#frag-95532724)
@@ -103,7 +107,7 @@ lemma weylGauge_modKernelBilin_stackedDetProdCoords_le_one (j : D.LiftIndex) (i 
           (1, U.blockSumOne (1, U.blockSumOne (i.classRep, w))) (1, h)
         Ψ ∘ (H • stackedDetProdCoords j i (D.shortRows i)))) ≤ 1 := by
 ```
-<sub>`frag:3f2b5931` · L317–341 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`RowChoice`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-1a88803d), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`AddedIndex`](../LineCoordinates.lean/13-RowChoice.classRep-and-6-more.md#frag-9f253293), [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) +16 more</sub>
+<sub>`frag:3f2b5931` · L317–341 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`RowChoice`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-1a88803d), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`AddedIndex`](../LineCoordinates.lean/13-RowChoice.classRep-and-6-more.md#frag-9f253293) +19 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -146,7 +150,7 @@ TODO(agent): one line saying what this block is.
     Representation.self_inv_apply, weylGauge_le_one_iff _ hγ']
   exact h_int _ hΓ _ hγ' Y' hY'
 ```
-<sub>`frag:73a78585` · L343–365 · uses [`exists_mul_mem_integralAbove`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/03-exists_mul_mem_integralAbove.md#frag-166ab833), [`RowChoice.classRep`](../LineCoordinates.lean/13-RowChoice.classRep-and-6-more.md#frag-b5eaf94d), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`FlatIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-63cd4156), [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +14 more</sub>
+<sub>`frag:73a78585` · L343–365 · uses [`exists_mul_mem_integralAbove`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/03-exists_mul_mem_integralAbove.md#frag-166ab833), [`RowChoice.classRep`](../LineCoordinates.lean/13-RowChoice.classRep-and-6-more.md#frag-b5eaf94d), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FlatIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-63cd4156), [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

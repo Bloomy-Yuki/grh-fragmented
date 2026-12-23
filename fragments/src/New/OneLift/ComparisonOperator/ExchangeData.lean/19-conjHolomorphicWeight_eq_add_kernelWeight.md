@@ -56,6 +56,7 @@ content_hash: c070fb9a0bec
 - [`_root_.New.staircaseWeight_of_eq_one`, `_root_.New.staircaseWeight_of_eq_neg_one`](15-two_mul_r_le_b-and-4-more.md#frag-3b2c5790)
 - [`SecondFactorIndex`](07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74)
 - [`card_rowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/19-card_rowIndex.md#frag-36f3a5f8) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`FitsParams.lowestKType_eq_staircaseWeight`](../../../UpperBound/Objects/AuxiliaryPair.lean/49-FitsParams.lowestKType_eq_staircaseWeight.md#frag-27cbd4ef) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
 - [`conjHolomorphicWeight_of_eq_one`](20-conjHolomorphicWeight_of_eq_one.md#frag-3371886c)
@@ -144,7 +145,7 @@ TODO(agent): one line saying what this block is.
       card_eq, Pi.zero_apply, Finset.sum_const]
     grind [card_firstFactorIndex j]
 ```
-<sub>`frag:6ab19ace` · L536–569 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`untwistedDescentPair`](09-PadIndex-and-9-more.md#frag-4e1ec647), [`card_rowIndex_sum_fin`](../../../UpperBound/Objects/Rows.lean/31-card_rowIndex_sum_fin.md#frag-07cb53f2), [`t_eq_five_mul_r`](17-kernelWeight_of_eq_one-and-5-more.md#frag-dc14d33b), [`conjHolomorphicWeight`](16-orderW-and-2-more.md#frag-e477db18) +13 more</sub>
+<sub>`frag:6ab19ace` · L536–569 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`untwistedDescentPair`](09-PadIndex-and-9-more.md#frag-4e1ec647), [`card_rowIndex_sum_fin`](../../../UpperBound/Objects/Rows.lean/31-card_rowIndex_sum_fin.md#frag-07cb53f2), [`t_eq_five_mul_r`](17-kernelWeight_of_eq_one-and-5-more.md#frag-dc14d33b), [`conjHolomorphicWeight`](16-orderW-and-2-more.md#frag-e477db18) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

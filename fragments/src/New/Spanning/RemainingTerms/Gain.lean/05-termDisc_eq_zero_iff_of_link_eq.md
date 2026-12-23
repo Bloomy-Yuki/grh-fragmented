@@ -39,6 +39,9 @@ content_hash: 6456995417f7
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) · `src/New/Spanning/Bessel/Basic.lean`
 - [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`linkedX₀`](../../Unfolding/TermStructure.lean/03-frameSum-and-4-more.md#frag-a20f76b9) · `src/New/Spanning/Unfolding/TermStructure.lean`
@@ -66,7 +69,7 @@ only if it vanishes at `γ'`. -/
 lemma termDisc_eq_zero_iff_of_link_eq (h_cell : S.HasCellRank j γ) (h_cell' : S.HasCellRank j' γ')
     (h_link : link γ = link γ') : S.termDisc γ = 0 ↔ S.termDisc γ' = 0 := by
 ```
-<sub>`frag:1eed545f` · L90–94 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214)</sub>
+<sub>`frag:1eed545f` · L90–94 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +98,7 @@ TODO(agent): one line saying what this block is.
   rw [h_cell.lt_iff_termDisc_ne_zero, h_cell'.lt_iff_termDisc_ne_zero] at h_top
   exact not_iff_not.1 h_top
 ```
-<sub>`frag:533e6aee` · L96–104 · uses [`linkedX₀`](../../Unfolding/TermStructure.lean/03-frameSum-and-4-more.md#frag-a20f76b9), [`linkIsometry_eq_iff`](../../Unfolding/Link.lean/45-linkIsometry_eq_iff-and-1-more.md#frag-9f4b2e16), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`HasCellRank.finrank_linkedX₀_add_sub`](../../Unfolding/TermStructure.lean/32-HasCellRank.finrank_linkedX0_add_sub.md#frag-2638bc86)</sub>
+<sub>`frag:533e6aee` · L96–104 · uses [`linkedX₀`](../../Unfolding/TermStructure.lean/03-frameSum-and-4-more.md#frag-a20f76b9), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`linkIsometry_eq_iff`](../../Unfolding/Link.lean/45-linkIsometry_eq_iff-and-1-more.md#frag-9f4b2e16), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`HasCellRank.finrank_linkedX₀_add_sub`](../../Unfolding/TermStructure.lean/32-HasCellRank.finrank_linkedX0_add_sub.md#frag-2638bc86)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 0c3c5fb68131
 
 **Depends on:**
 - [`G₁`, `FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`continuous_unitriangularMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/13-continuous_unitriangularMatrix.md#frag-234f9b78) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`continuous_orthoFrame`](32-continuous_orthoFrame.md#frag-3fdc3c87)
 - [`orthoFrame_ne_zero`](28-orthoFrame_ne_zero.md#frag-0a94234d)
@@ -60,7 +61,7 @@ lemma continuous_gramSchmidtMatrix : Continuous (gramSchmidtMatrix : 𝔰.G₁ �
   have := continuous_orthoFrame (𝔰 := 𝔰) p.val.1
   fun_prop (disch := simp [orthoFrame_ne_zero])
 ```
-<sub>`frag:15c12b08` · L525–528 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`continuous_unitriangularMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/13-continuous_unitriangularMatrix.md#frag-234f9b78), [`continuous_orthoFrame`](32-continuous_orthoFrame.md#frag-3fdc3c87), [`orthoFrame_ne_zero`](28-orthoFrame_ne_zero.md#frag-0a94234d)</sub>
+<sub>`frag:15c12b08` · L525–528 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`continuous_unitriangularMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/13-continuous_unitriangularMatrix.md#frag-234f9b78), [`continuous_orthoFrame`](32-continuous_orthoFrame.md#frag-3fdc3c87), [`orthoFrame_ne_zero`](28-orthoFrame_ne_zero.md#frag-0a94234d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -82,7 +83,7 @@ TODO(agent): one line saying what this block is.
 lemma measurable_gramSchmidtMatrix : Measurable fun y : 𝔰.G₁ ↦ gramSchmidtMatrix y a b :=
   (continuous_gramSchmidtMatrix.matrix_elem a b).measurable
 ```
-<sub>`frag:a7cba8b8` · L531–532 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`gramSchmidtMatrix`](22-orthoFrame-and-1-more.md#frag-9745fe26), [`continuous_gramSchmidtMatrix`](#frag-15c12b08)</sub>
+<sub>`frag:a7cba8b8` · L531–532 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`gramSchmidtMatrix`](22-orthoFrame-and-1-more.md#frag-9745fe26), [`continuous_gramSchmidtMatrix`](#frag-15c12b08)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

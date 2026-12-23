@@ -38,6 +38,8 @@ content_hash: 97d3aa3584e7
 **Depends on:**
 - [`GInf`, `HasLevel`, `G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`signsY`, `paramY`](../Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`X`, `Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
@@ -49,10 +51,15 @@ content_hash: 97d3aa3584e7
 - [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`poincareAt`](14-poincareAt.md#frag-49b3d73b)
 - [`gradingY`](../../Seesaw/EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`besselGroup`](../../../../Lib/Weil/Periods/Grading.lean/09-besselGroup.md#frag-1c1be7eb) · `src/Lib/Weil/Periods/Grading.lean`
+- [`sourceFn`](../../../../Lib/Weil/Periods/Equivariant.lean/23-sourceFn.md#frag-b6e5873a) · `src/Lib/Weil/Periods/Equivariant.lean`
+- [`besselMeasure`](../../../../Lib/Weil/Periods/BesselIntegral.lean/06-besselMeasure-and-3-more.md#frag-039abc3e) · `src/Lib/Weil/Periods/BesselIntegral.lean`
+- [`Form.levelTrace`](06-Form.levelTrace.md#frag-f865d9cd)
 - [`Form.hasLevel_levelTrace`](08-Form.hasLevel_levelTrace.md#frag-a664ff21)
 - [`principalForms`](../Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a) · `src/New/UpperBound/Objects/Rows.lean`
 - [`conjForm`](../../../../Lib/Weil/Lift.lean/26-formLift-and-2-more.md#frag-cb00a0d0) · `src/Lib/Weil/Lift.lean`
 - [`Space.mem_levelSpace_formRep_iff`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/08-Space.formRep_apply-and-2-more.md#frag-663415da) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`Form.integral_levelTrace_mul`](09-Form.integral_levelTrace_mul.md#frag-06c084c3)
 - [`inner_poincareAt`](15-inner_poincareAt-and-1-more.md#frag-b35a2c9c)
 - [`Form.levelTrace_apply`](07-Form.levelTrace_apply.md#frag-fae17c3c)
 - [`isEquivariant_sourceFn`](11-isEquivariant_sourceFn.md#frag-78e187f8)
@@ -86,7 +93,7 @@ theorem integral_mul_poincareAt (g : GInf D.E (D.signsY 0))
           (D.gradingY 0).sourceFn t φ.1 r * z (r.1 * (g, q.out.1))
           ∂(D.gradingY 0).besselMeasure := by
 ```
-<sub>`frag:c40d0f27` · L234–248 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`signsY`](../Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`X`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`columnCount`](../Weights.lean/02-columnCount.md#frag-1fc6d610), [`SourceForm`](../Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +9 more</sub>
+<sub>`frag:c40d0f27` · L234–248 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`signsY`](../Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`X`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`columnCount`](../Weights.lean/02-columnCount.md#frag-1fc6d610) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -139,7 +146,7 @@ end New
 
 end
 ```
-<sub>`frag:8eb59624` · L250–282 · uses [`HasLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`chosenLevel`](../LiftChains.lean/25-chosenLevel.md#frag-8c43dd59), [`Form.hasLevel_levelTrace`](08-Form.hasLevel_levelTrace.md#frag-a664ff21), [`principalForms`](../Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../Rows.lean/14-spaceY.md#frag-48fc5aa2), [`conjForm`](../../../../Lib/Weil/Lift.lean/26-formLift-and-2-more.md#frag-cb00a0d0), [`Space.mem_levelSpace_formRep_iff`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/08-Space.formRep_apply-and-2-more.md#frag-663415da), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +7 more</sub>
+<sub>`frag:8eb59624` · L250–282 · uses [`HasLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`Form.levelTrace`](06-Form.levelTrace.md#frag-f865d9cd), [`chosenLevel`](../LiftChains.lean/25-chosenLevel.md#frag-8c43dd59), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Form.hasLevel_levelTrace`](08-Form.hasLevel_levelTrace.md#frag-a664ff21), [`principalForms`](../Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../Rows.lean/14-spaceY.md#frag-48fc5aa2) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

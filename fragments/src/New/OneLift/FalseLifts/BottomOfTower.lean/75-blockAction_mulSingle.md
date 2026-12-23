@@ -36,6 +36,7 @@ content_hash: cff355527c5e
 **Source:** [`src/New/OneLift/FalseLifts/BottomOfTower.lean` L1432–1442](../../../../../../src/New/OneLift/FalseLifts/BottomOfTower.lean#L1432-L1442) · **File overview:** [BottomOfTower.lean](README.md)
 
 **Depends on:**
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`blockAction`](73-blockAction-and-1-more.md#frag-29d70843)
@@ -67,7 +68,7 @@ lemma blockAction_mulSingle [DecidableEq O.TwistIndex] (j : O.ChosenIndex ⊕ O.
   rw [blockAction, Fintype.prod_eq_single j fun i hi ↦ by simp [Pi.mulSingle_eq_of_ne hi],
     Pi.mulSingle_eq_same]
 ```
-<sub>`frag:d298843e` · L1432–1442 · uses [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`blockAction`](73-blockAction-and-1-more.md#frag-29d70843), [`formAction`](../../../UpperBound/Objects/AuxiliaryPair.lean/18-formAction-and-1-more.md#frag-ce760b0b)</sub>
+<sub>`frag:d298843e` · L1432–1442 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`blockAction`](73-blockAction-and-1-more.md#frag-29d70843), [`formAction`](../../../UpperBound/Objects/AuxiliaryPair.lean/18-formAction-and-1-more.md#frag-ce760b0b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

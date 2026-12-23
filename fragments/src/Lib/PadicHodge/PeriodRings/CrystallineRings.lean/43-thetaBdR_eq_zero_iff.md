@@ -37,10 +37,10 @@ content_hash: ae0ca55744f5
 
 **Depends on:**
 - [`thetaBdR`](40-thetaEquiv-and-1-more.md#frag-67f976d9)
+- [`BdRPlus`, `BPlus`](02-Amax-and-3-more.md#frag-7138838b)
 - [`BdRPlus.exists_xi_pow_dvd_sub`, `BdRPlus.xi_pow_dvd_iff`](41-thetaBdR_algebraMap_BPlus-and-3-more.md#frag-4a9ec9af)
 - [`thetaBPlus`](18-actBmax-and-3-more.md#frag-080ec7f0)
 - [`theta_xi`](../Ainf.lean/45-theta_xi.md#frag-cc567be4) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
-- [`BdRPlus`, `BPlus`](02-Amax-and-3-more.md#frag-7138838b)
 - [`thetaBPlus_eq_zero_iff`](36-thetaBPlus_eq_zero_iff.md#frag-ff7dccfe)
 
 **Used by:**
@@ -65,7 +65,7 @@ TODO(agent): one line saying what this block is.
 @[local simp ←]
 lemma thetaBdR_eq_zero_iff : thetaBdR x = 0 ↔ ↑xi ∣ x := by
 ```
-<sub>`frag:13165d27` · L973–976 · uses [`thetaBdR`](40-thetaEquiv-and-1-more.md#frag-67f976d9)</sub>
+<sub>`frag:13165d27` · L973–976 · uses [`thetaBdR`](40-thetaEquiv-and-1-more.md#frag-67f976d9), [`BdRPlus`](02-Amax-and-3-more.md#frag-7138838b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +96,7 @@ TODO(agent): one line saying what this block is.
     rw [hx, dvd_add_left (dvd_mul_right _ _), h_dvd_y]
   rw [h_theta, h_dvd, thetaBPlus_eq_zero_iff]
 ```
-<sub>`frag:f61f720f` · L978–988 · uses [`BdRPlus.exists_xi_pow_dvd_sub`](41-thetaBdR_algebraMap_BPlus-and-3-more.md#frag-4a9ec9af), [`thetaBdR`](40-thetaEquiv-and-1-more.md#frag-67f976d9), [`thetaBPlus`](18-actBmax-and-3-more.md#frag-080ec7f0), [`theta_xi`](../Ainf.lean/45-theta_xi.md#frag-cc567be4), [`BdRPlus`](02-Amax-and-3-more.md#frag-7138838b), [`BPlus`](02-Amax-and-3-more.md#frag-786feb02), [`BdRPlus.xi_pow_dvd_iff`](41-thetaBdR_algebraMap_BPlus-and-3-more.md#frag-f67961d1), [`thetaBPlus_eq_zero_iff`](36-thetaBPlus_eq_zero_iff.md#frag-ff7dccfe)</sub>
+<sub>`frag:f61f720f` · L978–988 · uses [`BdRPlus.exists_xi_pow_dvd_sub`](41-thetaBdR_algebraMap_BPlus-and-3-more.md#frag-4a9ec9af), [`BdRPlus`](02-Amax-and-3-more.md#frag-7138838b), [`thetaBdR`](40-thetaEquiv-and-1-more.md#frag-67f976d9), [`thetaBPlus`](18-actBmax-and-3-more.md#frag-080ec7f0), [`theta_xi`](../Ainf.lean/45-theta_xi.md#frag-cc567be4), [`BPlus`](02-Amax-and-3-more.md#frag-786feb02), [`BdRPlus.xi_pow_dvd_iff`](41-thetaBdR_algebraMap_BPlus-and-3-more.md#frag-f67961d1), [`thetaBPlus_eq_zero_iff`](36-thetaBPlus_eq_zero_iff.md#frag-ff7dccfe)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

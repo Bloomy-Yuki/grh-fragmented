@@ -38,6 +38,7 @@ content_hash: 411f93061029
 
 **Depends on:**
 - [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 
 **Used by:**
 - [`lintegral_enorm_classGaussSum_le_idealZeta`](04-lintegral_enorm_classGaussSum_le_idealZeta.md#frag-bb9d19a2)
@@ -59,7 +60,7 @@ lemma exists_unit_sub_mem (ν : A) :
     ∃ η : Aˣ, η.val - ν ∈ P.integers ∧ ∀ c : A,
       η.val * c ∈ P.integers ↔ c ∈ P.integers ∧ ν * c ∈ P.integers := by
 ```
-<sub>`frag:0673565b` · L67–72 · uses [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c)</sub>
+<sub>`frag:0673565b` · L67–72 · uses [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
   · -- `η c = (η - ν) c + ν c`
     simpa [sub_mul] using add_mem (mul_mem h_sub hc) hνc
 ```
-<sub>`frag:157e23c3` · L74–98 · uses [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c)</sub>
+<sub>`frag:157e23c3` · L74–98 · uses [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

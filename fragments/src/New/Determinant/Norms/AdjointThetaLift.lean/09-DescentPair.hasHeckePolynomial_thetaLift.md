@@ -63,8 +63,10 @@ content_hash: bf0079c1bed0
 - [`isHCParam_paramV`](../../../UpperBound/Objects/AuxiliaryPair.lean/37-isHCParam_paramV.md#frag-200955cd) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`hasHeckePolynomial_formLift`](../../../../Lib/Weil/Unramified/HeckeTransfer.lean/25-hasHeckePolynomial_formLift.md#frag-dca9387b) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`DescentPair.FitsParams.isArrow_fockDatum`](05-DescentPair.FitsParams.isArrow_fockDatum-and-1-more.md#frag-e8a506f1)
+- [`projOn`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`hasLiftHeckePolynomial_singleLift`](48-hasLiftHeckePolynomial_singleLift.md#frag-baee841c)
 <!-- /frag:links -->
 
 <a id="frag-d40acda6"></a>
@@ -133,7 +135,7 @@ TODO(agent): one line saying what this block is.
       hV_unram hw h_vac
       hfit.isArrow_fockDatum hy)
 ```
-<sub>`frag:3ee7edc6` · L247–265 · uses [`_root_.Set.conjClosure`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/03-_root_.Set.conjClosure.md#frag-15f7ef4c), [`CharUnramifiedAt`](../../../../Lib/ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`charW`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-3aa37406), [`charUnramifiedAt`](../../../../Lib/ClassField/Avatar/HeckeBaseChange.lean/06-charUnramifiedAt.md#frag-7ebb432f), [`charV`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-da5efe5a), [`Rows.places_levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/05-Rows.places_levelModulus.md#frag-f925f74f), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`fockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-79b41f32) +9 more</sub>
+<sub>`frag:3ee7edc6` · L247–265 · uses [`_root_.Set.conjClosure`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/03-_root_.Set.conjClosure.md#frag-15f7ef4c), [`CharUnramifiedAt`](../../../../Lib/ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`charW`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-3aa37406), [`charUnramifiedAt`](../../../../Lib/ClassField/Avatar/HeckeBaseChange.lean/06-charUnramifiedAt.md#frag-7ebb432f), [`charV`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-da5efe5a), [`Rows.places_levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/05-Rows.places_levelModulus.md#frag-f925f74f), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`fockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-79b41f32) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

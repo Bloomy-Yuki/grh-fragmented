@@ -54,6 +54,8 @@ content_hash: c9f5b91c6c30
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`exists_mul_stdClassSum_modKernelStdSpace_eq_one`](06-exists_mul_stdClassSum_modKernelStdSpace_eq_one.md#frag-a0238dc8)
 - [`exists_mul_stdClassSum_eq_integral_modKernel`](../../../Determinant/Exchange/ExplicitMatching.lean/24-exists_mul_stdClassSum_eq_integral_modKernel.md#frag-69db6b27) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`neg`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`exists_stdClassSum_modKernelStdSpace_neg_eq_one`](07-exists_stdClassSum_modKernelStdSpace_neg_eq_one.md#frag-ed2a4d3a)
 - [`hasWeight_upsilonU1_pow`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/06-upsilonU1_hasWeight-and-4-more.md#frag-806fa46b) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`Modulus.normNegOne`](../../../../Lib/Weil/DualPair/KernelLaws.lean/19-Modulus.normNegOne.md#frag-dc206deb) · `src/Lib/Weil/DualPair/KernelLaws.lean`
@@ -181,7 +183,7 @@ TODO(agent): one line saying what this block is.
 
 end Carrier
 ```
-<sub>`frag:71767cbb` · L316–373 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`signedSpace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`exists_mul_stdClassSum_modKernelStdSpace_eq_one`](06-exists_mul_stdClassSum_modKernelStdSpace_eq_one.md#frag-a0238dc8), [`exists_mul_stdClassSum_eq_integral_modKernel`](../../../Determinant/Exchange/ExplicitMatching.lean/24-exists_mul_stdClassSum_eq_integral_modKernel.md#frag-69db6b27), [`exists_stdClassSum_modKernelStdSpace_neg_eq_one`](07-exists_stdClassSum_modKernelStdSpace_neg_eq_one.md#frag-ed2a4d3a), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`hasWeight_upsilonU1_pow`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/06-upsilonU1_hasWeight-and-4-more.md#frag-806fa46b) +25 more</sub>
+<sub>`frag:71767cbb` · L316–373 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`signedSpace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`exists_mul_stdClassSum_modKernelStdSpace_eq_one`](06-exists_mul_stdClassSum_modKernelStdSpace_eq_one.md#frag-a0238dc8), [`exists_mul_stdClassSum_eq_integral_modKernel`](../../../Determinant/Exchange/ExplicitMatching.lean/24-exists_mul_stdClassSum_eq_integral_modKernel.md#frag-69db6b27), [`sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`neg`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e), [`exists_stdClassSum_modKernelStdSpace_neg_eq_one`](07-exists_stdClassSum_modKernelStdSpace_neg_eq_one.md#frag-ed2a4d3a) +27 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

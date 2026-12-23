@@ -37,6 +37,7 @@ content_hash: a223d4133c20
 
 **Depends on:**
 - [`DVR`](../../Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-7c4b175a) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
+- [`CoeffRing`](07-CoeffRing-and-1-more.md#frag-6781965f)
 - [`CoeffRing.dvd_iff_norm_le`](11-CoeffRing.dvd_iff_norm_le.md#frag-4037309d)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -60,7 +61,7 @@ instance : DVR O :=
   -- the maximal ideal of `O` lies over that of `ℤ_[ℓ]`, which is not zero
   { not_a_field' := Ideal.ne_bot_of_liesOver_of_ne_bot (not_a_field ℤ_[ℓ]) _ }
 ```
-<sub>`frag:70b194a0` · L198–205 · uses [`DVR`](../../Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-7c4b175a), [`CoeffRing.dvd_iff_norm_le`](11-CoeffRing.dvd_iff_norm_le.md#frag-4037309d)</sub>
+<sub>`frag:70b194a0` · L198–205 · uses [`DVR`](../../Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-7c4b175a), [`CoeffRing`](07-CoeffRing-and-1-more.md#frag-6781965f), [`CoeffRing.dvd_iff_norm_le`](11-CoeffRing.dvd_iff_norm_le.md#frag-4037309d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

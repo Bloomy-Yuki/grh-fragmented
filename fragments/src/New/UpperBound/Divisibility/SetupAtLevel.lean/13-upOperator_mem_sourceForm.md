@@ -37,6 +37,8 @@ content_hash: 154434b327ed
 
 **Depends on:**
 - [`FormX`, `SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06) · `src/New/UpperBound/Objects/Columns.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`upOperator`](../../Objects/LiftLawsModuloN.lean/15-upOperator.md#frag-1ac6c8aa) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
 - [`formRepAtN`, `diagPointN`, `conjEmbedGL`](05-diagPoint-and-4-more.md#frag-1c800936)
 - [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
@@ -49,6 +51,7 @@ content_hash: 154434b327ed
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`Gf.trivialOn`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.mem_trivialOn`, `Gf.commute_supportedOn_trivialOn`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-9136df59) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`Gf.atPlace`](../../../../Lib/Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levelX`](../../Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8) · `src/New/UpperBound/Objects/Columns.lean`
 - [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610) · `src/New/UpperBound/Objects/Weights.lean`
@@ -76,7 +79,7 @@ fixed by the level subgroup `D.levelX 0`. -/
 lemma upOperator_mem_sourceForm {φ : D.FormX 0} (hφ : φ ∈ D.SourceForm) :
     upOperator (D.formRepAtN 0) φ ∈ D.SourceForm := by
 ```
-<sub>`frag:1b01304b` · L313–317 · uses [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`upOperator`](../../Objects/LiftLawsModuloN.lean/15-upOperator.md#frag-1ac6c8aa), [`formRepAtN`](05-diagPoint-and-4-more.md#frag-1c800936)</sub>
+<sub>`frag:1b01304b` · L313–317 · uses [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`upOperator`](../../Objects/LiftLawsModuloN.lean/15-upOperator.md#frag-1ac6c8aa), [`formRepAtN`](05-diagPoint-and-4-more.md#frag-1c800936)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +127,7 @@ TODO(agent): one line saying what this block is.
   exact mirabolic_fix_upOperator (π := D.formRepAtN 0)
     (fun _ hg ↦ h_fix (D.conjEmbedGL_mem_levelX hg)) ha
 ```
-<sub>`frag:25494853` · L319–346 · uses [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`nonInducedPlaces`](02-nonInducedPlaces.md#frag-dadef0a9), [`_root_.New.atPlaces`](../../../../Lib/SiegelWeil/SingularForms/CentreCoefficients.lean/10-componentsAt-and-1-more.md#frag-9ff66780), [`diagPointN`](05-diagPoint-and-4-more.md#frag-03603058), [`mirabolic`](../../Objects/LiftLawsModuloN.lean/16-mirabolic.md#frag-2e5ddc43), [`atPlaces_conj_mem_mirabolic`](09-atPlaces_conj_mem_mirabolic.md#frag-94712efc), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +15 more</sub>
+<sub>`frag:25494853` · L319–346 · uses [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`nonInducedPlaces`](02-nonInducedPlaces.md#frag-dadef0a9), [`_root_.New.atPlaces`](../../../../Lib/SiegelWeil/SingularForms/CentreCoefficients.lean/10-componentsAt-and-1-more.md#frag-9ff66780), [`diagPointN`](05-diagPoint-and-4-more.md#frag-03603058), [`mirabolic`](../../Objects/LiftLawsModuloN.lean/16-mirabolic.md#frag-2e5ddc43) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

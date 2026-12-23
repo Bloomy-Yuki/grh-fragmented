@@ -38,6 +38,7 @@ content_hash: e091a554b7e4
 
 **Depends on:**
 - [`IsAmpleType`, `LatticeForm.thetaNorm`, `torsionPoints`, `LatticeForm.sizeAt`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-7bd6e9a9) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsPosRiemann`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -59,7 +60,7 @@ translate `New.RealComplexForm.thetaShift B u f` has the same theta norm as `f`.
 lemma IsAmpleType.thetaNorm_thetaShift (G : IsAmpleType B χ) (hu : u ∈ B.dualLattice) :
     B.thetaNorm v (B.thetaShift u f) = B.thetaNorm v f := by
 ```
-<sub>`frag:ac9429e9` · L302–307 · uses [`IsAmpleType`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-7bd6e9a9), [`LatticeForm.thetaNorm`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-8384c9a7)</sub>
+<sub>`frag:ac9429e9` · L302–307 · uses [`IsAmpleType`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-7bd6e9a9), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`LatticeForm.thetaNorm`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-8384c9a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +87,7 @@ TODO(agent): one line saying what this block is.
     _ = ⨆ x, B.sizeAt v f (x + u') := iSup_congr (G.sizeAt_thetaShift u')
     _ = B.thetaNorm v f := (Equiv.addRight _).iSup_comp
 ```
-<sub>`frag:63d3031b` · L309–315 · uses [`IsPosRiemann`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`torsionPoints`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66), [`LatticeForm.sizeAt`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-d7b2e9ec), [`LatticeForm.thetaNorm`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-8384c9a7)</sub>
+<sub>`frag:63d3031b` · L309–315 · uses [`IsPosRiemann`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`torsionPoints`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66), [`LatticeForm.sizeAt`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-d7b2e9ec), [`LatticeForm.thetaNorm`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-8384c9a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

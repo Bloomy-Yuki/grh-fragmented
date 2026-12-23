@@ -38,6 +38,8 @@ content_hash: 63db35bb93d8
 **Depends on:**
 - [`IsCentralProj`](../../../../Lib/General/Groups/CharacterTheory.lean/20-IsCentralProj.md#frag-959ae135) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`goodIdempotentAbove`](11-goodIdempotentAbove.md#frag-1505a918)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`levelRepresentation`](05-goodPoincare-and-1-more.md#frag-3dfcf2b2)
 - [`piTensorElem`](../../../../Lib/General/Groups/CharacterTheory.lean/22-piTensorElem.md#frag-53c74758) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`principalRep`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-3aa06e3c) · `src/New/UpperBound/Objects/Rows.lean`
@@ -74,7 +76,7 @@ theorem bad_types_rare :
   ⟨D.isCentralProj_goodIdempotentAbove, D.levelRepresentation_goodIdempotentAbove_eq,
     D.re_coeff_one_sub_goodIdempotentAbove_le⟩
 ```
-<sub>`frag:bdc2419c` · L262–273 · uses [`IsCentralProj`](../../../../Lib/General/Groups/CharacterTheory.lean/20-IsCentralProj.md#frag-959ae135), [`goodIdempotentAbove`](11-goodIdempotentAbove.md#frag-1505a918), [`levelRepresentation`](05-goodPoincare-and-1-more.md#frag-3dfcf2b2), [`piTensorElem`](../../../../Lib/General/Groups/CharacterTheory.lean/22-piTensorElem.md#frag-53c74758), [`principalRep`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-3aa06e3c), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`e₀`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/25-e0.md#frag-41323edd), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049) +3 more</sub>
+<sub>`frag:bdc2419c` · L262–273 · uses [`IsCentralProj`](../../../../Lib/General/Groups/CharacterTheory.lean/20-IsCentralProj.md#frag-959ae135), [`goodIdempotentAbove`](11-goodIdempotentAbove.md#frag-1505a918), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`levelRepresentation`](05-goodPoincare-and-1-more.md#frag-3dfcf2b2), [`piTensorElem`](../../../../Lib/General/Groups/CharacterTheory.lean/22-piTensorElem.md#frag-53c74758), [`principalRep`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-3aa06e3c), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

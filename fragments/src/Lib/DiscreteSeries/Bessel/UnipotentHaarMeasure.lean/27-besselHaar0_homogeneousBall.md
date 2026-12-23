@@ -38,6 +38,7 @@ content_hash: 954900e111ea
 
 **Depends on:**
 - [`_root_.New.Shape.besselHaar₀`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`homogeneousBall`](24-homogeneousBall.md#frag-82b14026)
 - [`Shape.k`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`UnipotentParams`](../Basic.lean/08-G1-and-9-more.md#frag-7af6305b) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -47,6 +48,7 @@ content_hash: 954900e111ea
 - [`isClosed_homogeneousBall`](25-isClosed_homogeneousBall.md#frag-8d62ed28)
 - [`eichlerVectors`, `eichlerScalars`](22-eichlerVectors-and-1-more.md#frag-98ffa8bd)
 - [`eichlerVectors_unipotentOf`, `eichlerScalars_unipotentOf`](23-continuous_eichlerVectors-and-7-more.md#frag-02a22d71)
+- [`Shape.Form.besselU0`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`besselHaar₀_homogeneousBall_add_le`](32-besselHaar0_homogeneousBall_add_le.md#frag-8faf683e)
@@ -69,7 +71,7 @@ theorem besselHaar₀_homogeneousBall {ρ : ℝ} (hρ : 0 < ρ) :
     𝔰.besselHaar₀ (homogeneousBall ρ) =
       .ofReal (ρ ^ (2 * 𝔰.ϱ * (𝔰.k + 𝔰.ϱ))) * 𝔰.besselHaar₀ (homogeneousBall 1) := by
 ```
-<sub>`frag:d7819b8b` · L798–804 · uses [`_root_.New.Shape.besselHaar₀`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b), [`homogeneousBall`](24-homogeneousBall.md#frag-82b14026), [`Shape.k`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
+<sub>`frag:d7819b8b` · L798–804 · uses [`_root_.New.Shape.besselHaar₀`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`homogeneousBall`](24-homogeneousBall.md#frag-82b14026), [`Shape.k`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +116,7 @@ TODO(agent): one line saying what this block is.
   rw [h_volume, h_volume, ← h_ball, ← abs_of_pos (pow_pos hρ _), ← h_det,
     ← addHaar_image_linearMap, Set.image_preimage_eq _ h_surj]
 ```
-<sub>`frag:35cfa94f` · L806–830 · uses [`UnipotentParams`](../Basic.lean/08-G1-and-9-more.md#frag-7af6305b), [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`unipotentOf`](../Basic.lean/17-unipotentOf.md#frag-43e8e383), [`unipotentOf_mem_besselU0`](../Basic.lean/22-unipotentOf_mem_besselU0.md#frag-c373db73), [`_root_.New.Shape.besselHaar₀`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b), [`homogeneousBall`](24-homogeneousBall.md#frag-82b14026), [`isClosed_homogeneousBall`](25-isClosed_homogeneousBall.md#frag-8d62ed28), [`Shape.k`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) +4 more</sub>
+<sub>`frag:35cfa94f` · L806–830 · uses [`UnipotentParams`](../Basic.lean/08-G1-and-9-more.md#frag-7af6305b), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`unipotentOf`](../Basic.lean/17-unipotentOf.md#frag-43e8e383), [`unipotentOf_mem_besselU0`](../Basic.lean/22-unipotentOf_mem_besselU0.md#frag-c373db73), [`_root_.New.Shape.besselHaar₀`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b), [`homogeneousBall`](24-homogeneousBall.md#frag-82b14026), [`isClosed_homogeneousBall`](25-isClosed_homogeneousBall.md#frag-8d62ed28) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 155b558f078f
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`firstMinimum_pos`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/32-firstMinimum_pos.md#frag-19eb576d) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
@@ -62,7 +63,7 @@ lemma Space.height_sum_le (g : G E s) (h : G E s') :
     (S.sum T).height (G.sum (g, h)) ≤ S.height g * T.height h := by
   simp [height, field, firstMinimum_pos, inf_le_firstMinimum_sum.trans']
 ```
-<sub>`frag:5a84c3d0` · L547–550 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`G.sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5), [`height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`firstMinimum_pos`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/32-firstMinimum_pos.md#frag-19eb576d), [`New.Rows.inf_le_firstMinimum_sum`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/42-New.Rows.inf_le_firstMinimum_sum.md#frag-cd452bc8)</sub>
+<sub>`frag:5a84c3d0` · L547–550 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G.sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5), [`height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`firstMinimum_pos`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/32-firstMinimum_pos.md#frag-19eb576d), [`New.Rows.inf_le_firstMinimum_sum`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/42-New.Rows.inf_le_firstMinimum_sum.md#frag-cd452bc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

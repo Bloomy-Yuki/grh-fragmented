@@ -37,8 +37,10 @@ content_hash: 095a27db1e60
 
 **Depends on:**
 - [`IsBlockRule`](03-IsBlockRule.md#frag-128da08a)
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`centredBlock`, `shiftedEntry`, `doubledBlock`](02-doubledBlock-and-2-more.md#frag-574d17cf)
+- [`IsBlockRule.shiftedEntry_ne_zero`](21-IsBlockRule.shiftedEntry_ne_zero.md#frag-f4b66ac3)
 
 **Used by:**
 - [`isBlockRule_iff_of_character`](23-isBlockRule_iff_of_character.md#frag-250a3b35)
@@ -68,7 +70,7 @@ theorem isBlockRule_iff_of_offsets {e p p' : ℤ} (hle : card n ≤ card n')
           centredBlock e (card n' - card n) ∧
       ∀ (c : n) (r : n'), l c + p' = l' r + p → (s c ≠ t r ↔ l c + p' < 2 * e) := by
 ```
-<sub>`frag:0063beb6` · L413–425 · uses [`IsBlockRule`](03-IsBlockRule.md#frag-128da08a), [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`centredBlock`](02-doubledBlock-and-2-more.md#frag-574d17cf)</sub>
+<sub>`frag:0063beb6` · L413–425 · uses [`IsBlockRule`](03-IsBlockRule.md#frag-128da08a), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`centredBlock`](02-doubledBlock-and-2-more.md#frag-574d17cf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +109,7 @@ TODO(agent): one line saying what this block is.
       fun c r heq hc ↦ Int.units_ne_iff_eq_neg.1 ((hsign c r heq).2 hc)⟩
     simpa [le_antisymm hle hge, doubledBlock] using hentries.symm
 ```
-<sub>`frag:e0ec59f0` · L427–445 · uses [`shiftedEntry`](02-doubledBlock-and-2-more.md#frag-048fbf34), [`centredBlock`](02-doubledBlock-and-2-more.md#frag-574d17cf), [`doubledBlock`](02-doubledBlock-and-2-more.md#frag-082caf5b)</sub>
+<sub>`frag:e0ec59f0` · L427–445 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`shiftedEntry`](02-doubledBlock-and-2-more.md#frag-048fbf34), [`centredBlock`](02-doubledBlock-and-2-more.md#frag-574d17cf), [`IsBlockRule.shiftedEntry_ne_zero`](21-IsBlockRule.shiftedEntry_ne_zero.md#frag-f4b66ac3), [`doubledBlock`](02-doubledBlock-and-2-more.md#frag-082caf5b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

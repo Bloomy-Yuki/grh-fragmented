@@ -38,8 +38,9 @@ content_hash: 8b7f4e1572f5
 
 **Depends on:**
 - [`Space.ScalesTranslations`](10-Space.ScalesTranslations.md#frag-838df216)
-- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`vacElem`, `ω`, `𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝒮`, `vacElem`, `ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`scalarFin`](../FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 - [`IsSchwartzBruhat`](../../MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`schrodingerOp`](../../MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340) · `src/Lib/Weil/MixedModel/NamedData.lean`
@@ -71,7 +72,7 @@ theorem exists_map_schrodingerOp (hL : V.ScalesTranslations σ b L) {R : Set (Fi
         L (V.schrodingerOp R Ψ V.vacElem) = c • V.ω (1, scalarFin n u)
           (V.schrodingerOp R (σ ∘ Ψ) V.vacElem) := by
 ```
-<sub>`frag:fd34323f` · L418–428 · uses [`Space.ScalesTranslations`](10-Space.ScalesTranslations.md#frag-838df216), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`vacElem`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`scalarFin`](../FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b), [`IsSchwartzBruhat`](../../MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d), [`schrodingerOp`](../../MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340)</sub>
+<sub>`frag:fd34323f` · L418–428 · uses [`Space.ScalesTranslations`](10-Space.ScalesTranslations.md#frag-838df216), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`vacElem`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`scalarFin`](../FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +106,7 @@ end New
 
 end
 ```
-<sub>`frag:0c820ed0` · L430–443 · uses [`exists_eq_unitary_mul_unit`](17-exists_eq_unitary_mul_unit-and-1-more.md#frag-1c2db0b8), [`omega_inv_comp`](12-omega_inv_comp.md#frag-b843b05e), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`scalarFin`](../FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b), [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8)</sub>
+<sub>`frag:0c820ed0` · L430–443 · uses [`exists_eq_unitary_mul_unit`](17-exists_eq_unitary_mul_unit-and-1-more.md#frag-1c2db0b8), [`omega_inv_comp`](12-omega_inv_comp.md#frag-b843b05e), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`scalarFin`](../FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b), [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

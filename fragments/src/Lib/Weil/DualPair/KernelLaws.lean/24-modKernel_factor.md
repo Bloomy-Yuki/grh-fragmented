@@ -40,6 +40,8 @@ content_hash: dcb244d6f0c8
 - [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`modKernel`](../Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`modDatum_factor`](23-modDatum_factor.md#frag-0e90ff92)
 
 **Used by:**
@@ -68,7 +70,7 @@ lemma modKernel_factor {𝔪' : Modulus E} (h_le : 𝔪'.ideal ≤ 𝔪.ideal)
       modKernel S T a b 𝔪 Ψ P g h := by
   rw [modKernel, modKernel, modDatum_factor h_le]
 ```
-<sub>`frag:d093b3c1` · L514–522 · uses [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`modKernel`](../Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704), [`modDatum_factor`](23-modDatum_factor.md#frag-0e90ff92)</sub>
+<sub>`frag:d093b3c1` · L514–522 · uses [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`modKernel`](../Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`modDatum_factor`](23-modDatum_factor.md#frag-0e90ff92)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

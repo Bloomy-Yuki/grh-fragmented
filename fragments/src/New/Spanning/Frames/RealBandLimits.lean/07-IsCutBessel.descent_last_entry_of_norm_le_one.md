@@ -38,10 +38,12 @@ content_hash: b5c891f497d5
 
 **Depends on:**
 - [`IsCutBessel`](../RealShells.lean/02-IsCutBessel.md#frag-1f93f1a4) · `src/New/Spanning/Frames/RealShells.lean`
+- [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`normalizedCellIntegral`](02-normalizedCellIntegral.md#frag-97612392)
 - [`unitOrOne`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-2cc38518) · `src/Lib/General/Measure/IntegralOperators.lean`
 - [`formConst`](../RealShells.lean/08-formConst.md#frag-88fe4abc) · `src/New/Spanning/Frames/RealShells.lean`
-- [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`Shape.top`, `Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`exists_gauge_isHead`](../RealShells.lean/10-exists_gauge_isHead.md#frag-145b8a6d) · `src/New/Spanning/Frames/RealShells.lean`
@@ -91,7 +93,7 @@ lemma IsCutBessel.descent_last_entry_of_norm_le_one [Nonempty I] (hF : IsCutBess
     ∫ c : ℂ, Φ c = hF.formConst *
       hF.complexData.floorForm 𝔰.ϱ p q F fun x : 𝔰.G₁ ↦ φ (realFrameGram x 𝔰.top 𝔰.top) := by
 ```
-<sub>`frag:0a1fcfc9` · L186–198 · uses [`IsCutBessel`](../RealShells.lean/02-IsCutBessel.md#frag-1f93f1a4), [`normalizedCellIntegral`](02-normalizedCellIntegral.md#frag-97612392), [`unitOrOne`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-2cc38518), [`formConst`](../RealShells.lean/08-formConst.md#frag-88fe4abc), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb)</sub>
+<sub>`frag:0a1fcfc9` · L186–198 · uses [`IsCutBessel`](../RealShells.lean/02-IsCutBessel.md#frag-1f93f1a4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`normalizedCellIntegral`](02-normalizedCellIntegral.md#frag-97612392), [`unitOrOne`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-2cc38518), [`formConst`](../RealShells.lean/08-formConst.md#frag-88fe4abc), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -174,7 +176,7 @@ TODO(agent): one line saying what this block is.
   congr 2
   exact_mod_cast const_eq
 ```
-<sub>`frag:4892d92f` · L200–262 · uses [`exists_gauge_isHead`](../RealShells.lean/10-exists_gauge_isHead.md#frag-145b8a6d), [`cellDensity`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/08-cellChart-and-2-more.md#frag-0948bd04), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`cellChart`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/08-cellChart-and-2-more.md#frag-d9174f4d), [`partialUnitriangularGroup_inf_floorGroup_last`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/20-partialUnitriangularGroup_inf_floorGroup_last-and-1-more.md#frag-2b8a09e1), [`PlaceData.integrable_and_integral_succ_eq_mul_floorForm`](../Densities.lean/20-PlaceData.integrable_and_integral_succ_eq_mul_floorForm.md#frag-344744ae), [`isCut_complexData`](../RealShells.lean/09-isCut_complexData-and-7-more.md#frag-2a8eae77), [`lintegral_formMajorant_ne_top`](../RealShells.lean/22-lintegral_formMajorant_ne_top.md#frag-999c6d28) +17 more</sub>
+<sub>`frag:4892d92f` · L200–262 · uses [`exists_gauge_isHead`](../RealShells.lean/10-exists_gauge_isHead.md#frag-145b8a6d), [`cellDensity`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/08-cellChart-and-2-more.md#frag-0948bd04), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`cellChart`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/08-cellChart-and-2-more.md#frag-d9174f4d), [`partialUnitriangularGroup_inf_floorGroup_last`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/20-partialUnitriangularGroup_inf_floorGroup_last-and-1-more.md#frag-2b8a09e1), [`PlaceData.integrable_and_integral_succ_eq_mul_floorForm`](../Densities.lean/20-PlaceData.integrable_and_integral_succ_eq_mul_floorForm.md#frag-344744ae), [`isCut_complexData`](../RealShells.lean/09-isCut_complexData-and-7-more.md#frag-2a8eae77), [`lintegral_formMajorant_ne_top`](../RealShells.lean/22-lintegral_formMajorant_ne_top.md#frag-999c6d28) +19 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

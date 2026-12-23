@@ -41,6 +41,8 @@ content_hash: a21f35301b37
 - [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`Exchange.IsTameFor`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/19-Exchange.IsTameFor.md#frag-30469a25) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`IsPairEdge`](../../../../Lib/Weil/Seesaw.lean/07-pairLift-and-2-more.md#frag-91a482f8) · `src/Lib/Weil/Seesaw.lean`
+- [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`AutChar.spaceChar`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
 - [`exists_sum_pairLift_comp_pairTransposedLift_eq_smul`](28-exists_sum_pairLift_comp_pairTransposedLift_eq_smul.md#frag-9f83da65)
@@ -99,7 +101,7 @@ structure IsSquare (t : ℕ) (μ : InfinitePlace E → ℤ) (𝔪 : I → Modulu
 
 end Edges
 ```
-<sub>`frag:174ad5bc` · L719–760 · uses [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2), [`Exchange.IsTameFor`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/19-Exchange.IsTameFor.md#frag-30469a25), [`IsPairEdge`](../../../../Lib/Weil/Seesaw.lean/07-pairLift-and-2-more.md#frag-91a482f8)</sub>
+<sub>`frag:174ad5bc` · L719–760 · uses [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2), [`Exchange.IsTameFor`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/19-Exchange.IsTameFor.md#frag-30469a25), [`IsPairEdge`](../../../../Lib/Weil/Seesaw.lean/07-pairLift-and-2-more.md#frag-91a482f8), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`AutChar.spaceChar`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

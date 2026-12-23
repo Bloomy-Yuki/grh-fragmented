@@ -39,8 +39,8 @@ content_hash: f582a16a9568
 **Depends on:**
 - [`StickelbergerSystem`](13-StickelbergerSystem.md#frag-6c0788f2)
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`IsAuxiliary`](../AuxiliaryPrimes.lean/04-IsAuxiliary.md#frag-6107d4fa) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`Ω`, `ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`IsAuxiliary`](../AuxiliaryPrimes.lean/04-IsAuxiliary.md#frag-6107d4fa) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`IsFromU1`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/08-IsFromU1.md#frag-3661f793) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`IsPlaceOver`, `IsFrob`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
@@ -80,7 +80,7 @@ lemma groupRingEval_element_union (Y : StickelbergerSystem ℓ S₀ g₀)
     groupRingEval ψ (Y.element (Q ∪ I)) = groupRingEval ψ (Y.element Q) *
       ∏ v ∈ I, eulerFactor Y.exponents ((Y.twistChar (φ v) : PadicAlgCl ℓ) * ψ (φ v)) v.q := by
 ```
-<sub>`frag:2b6ecb5e` · L313–329 · uses [`StickelbergerSystem`](13-StickelbergerSystem.md#frag-6c0788f2), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsAuxiliary`](../AuxiliaryPrimes.lean/04-IsAuxiliary.md#frag-6107d4fa), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsFromU1`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/08-IsFromU1.md#frag-3661f793), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) +3 more</sub>
+<sub>`frag:2b6ecb5e` · L313–329 · uses [`StickelbergerSystem`](13-StickelbergerSystem.md#frag-6c0788f2), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsAuxiliary`](../AuxiliaryPrimes.lean/04-IsAuxiliary.md#frag-6107d4fa), [`IsFromU1`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/08-IsFromU1.md#frag-3661f793), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

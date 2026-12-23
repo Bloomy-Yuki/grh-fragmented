@@ -38,12 +38,15 @@ content_hash: a7c0704a9b0d
 **Depends on:**
 - [`arrowTensor`, `flipSum`, `arrowProduct`](02-flipSum-and-4-more.md#frag-165897e0)
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`arrowProduct_vacElem`](09-arrowProduct_vacElem.md#frag-b00c4858)
 - [`finHeisenbergOp_arrowProduct`](08-finHeisenbergOp_arrowProduct.md#frag-7fafbe7d)
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`semichar`](../../Construction/FiniteMultiplier.lean/08-semichar.md#frag-26368a4f) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`matrixToVec`, `vecToMatrix`](../Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`finHeisenbergOp`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
 **Used by:**
 - [`arrowTensor_finEval`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/48-arrowTensor_finEval.md#frag-863badc8) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
@@ -63,7 +66,7 @@ V')) ⊗ 𝒮_f(Hom(V', V'')) to 𝒮(Hom(V', V⁻ ⊕ V'')), is exactly the fin
 V⁻ ⊕ V'' = `flipSum V V''`, with V⁻ the opposite space of V. -/
 lemma range_arrowTensor : arrowTensor.range = (V'.hom (flipSum V V'')).finitePart := by
 ```
-<sub>`frag:a719dc86` · L266–269 · uses [`arrowTensor`](02-flipSum-and-4-more.md#frag-165897e0), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`flipSum`](02-flipSum-and-4-more.md#frag-73eac424)</sub>
+<sub>`frag:a719dc86` · L266–269 · uses [`arrowTensor`](02-flipSum-and-4-more.md#frag-165897e0), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`flipSum`](02-flipSum-and-4-more.md#frag-73eac424), [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +112,7 @@ TODO(agent): one line saying what this block is.
   let z₀ : (ι ⊕ ι'') × ι' → 𝔸f E := matrixToVec (flip y.curry ⊕ᵥ vecToMatrix x')
   exact (smul_mem_iff _ (by simp)).mp (subset_span ⟨z₀, rfl⟩)
 ```
-<sub>`frag:23ead44f` · L271–296 · uses [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`arrowProduct_vacElem`](09-arrowProduct_vacElem.md#frag-b00c4858), [`finHeisenbergOp_arrowProduct`](08-finHeisenbergOp_arrowProduct.md#frag-7fafbe7d), [`arrowTensor`](02-flipSum-and-4-more.md#frag-165897e0), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`arrowProduct`](02-flipSum-and-4-more.md#frag-f41d76aa), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) +2 more</sub>
+<sub>`frag:23ead44f` · L271–296 · uses [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`arrowProduct_vacElem`](09-arrowProduct_vacElem.md#frag-b00c4858), [`finHeisenbergOp_arrowProduct`](08-finHeisenbergOp_arrowProduct.md#frag-7fafbe7d), [`arrowTensor`](02-flipSum-and-4-more.md#frag-165897e0), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`arrowProduct`](02-flipSum-and-4-more.md#frag-f41d76aa), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

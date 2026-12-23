@@ -36,7 +36,7 @@ content_hash: 039f47ecbb84
 **Source:** [`src/Lib/GLn/SchurModule/MinorBasis.lean` L207–215](../../../../../../src/Lib/GLn/SchurModule/MinorBasis.lean#L207-L215) · **File overview:** [MinorBasis.lean](README.md)
 
 **Depends on:**
-- [`minorProduct`, `columnWeight`](10-columnWeight-and-2-more.md#frag-a07b04ee)
+- [`minorProduct`, `ColouredTableau`, `columnWeight`](10-columnWeight-and-2-more.md#frag-a07b04ee)
 - [`nabla`](../Basic.lean/02-borelMul-and-9-more.md#frag-0cf4fad0) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`minor_mem_nabla`](../Basic.lean/26-minor_mem_nabla.md#frag-c0544dea) · `src/Lib/GLn/SchurModule/Basic.lean`
 
@@ -63,7 +63,7 @@ lemma minorProduct_mem_nabla : minorProduct R I ∈ nabla R c (columnWeight τ h
   apply SetLike.prod_mem_graded
   exact fun j _ ↦ minor_mem_nabla fun s ↦ (I j s).prop
 ```
-<sub>`frag:59a3c3ed` · L207–215 · uses [`minorProduct`](10-columnWeight-and-2-more.md#frag-a07b04ee), [`nabla`](../Basic.lean/02-borelMul-and-9-more.md#frag-0cf4fad0), [`columnWeight`](10-columnWeight-and-2-more.md#frag-2f4f2626), [`minor_mem_nabla`](../Basic.lean/26-minor_mem_nabla.md#frag-c0544dea)</sub>
+<sub>`frag:59a3c3ed` · L207–215 · uses [`minorProduct`](10-columnWeight-and-2-more.md#frag-a07b04ee), [`ColouredTableau`](10-columnWeight-and-2-more.md#frag-ab51cf07), [`nabla`](../Basic.lean/02-borelMul-and-9-more.md#frag-0cf4fad0), [`columnWeight`](10-columnWeight-and-2-more.md#frag-2f4f2626), [`minor_mem_nabla`](../Basic.lean/26-minor_mem_nabla.md#frag-c0544dea)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

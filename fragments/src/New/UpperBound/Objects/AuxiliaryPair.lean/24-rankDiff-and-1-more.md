@@ -80,12 +80,14 @@ content_hash: 4a1e4739bbbe
 - [`LValueData.blockMass_eq_blockMeanSquare_div`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/18-LValueData.blockMass_eq_blockMeanSquare_div.md#frag-7a8f20e4) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`HasLiftHeckePolynomial`](25-HasLiftHeckePolynomial.md#frag-b45e4d6c)
 - [`typeProjection_sub_starProjection_mem`](../../../Congruences/FirstOrder/DenominatorBound.lean/19-typeProjection_sub_starProjection_mem.md#frag-456d70e3) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`heckePolyOnForms_liftHeckeRoot_singleLift_eq_zero`](../../../Determinant/Norms/AdjointThetaLift.lean/49-heckePolyOnForms_liftHeckeRoot_singleLift_eq_zero.md#frag-3a85fa2b) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`descentsVanish_hyperbolicSum`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/03-descentsVanish_hyperbolicSum.md#frag-d71752ff) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`integral_conj_pairTheta_mul_algFormCoeff_eq_zero`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/05-integral_conj_pairTheta_mul_algFormCoeff_eq_zero.md#frag-77627366) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`stdClassSum_gramForm_eq_zero`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/06-stdClassSum_gramForm_eq_zero.md#frag-dd710802) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`stdClassSum_gramForm_kernelVector_eq_zero`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/07-stdClassSum_gramForm_kernelVector_eq_zero.md#frag-d76b5a65) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`stdClassSum_period_eq_zero`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/13-stdClassSum_period_eq_zero.md#frag-ffd45bbb) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`DividedSplitting.stdClassSum_inner_productForm_eq_zero`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/15-DividedSplitting.stdClassSum_inner_productForm_eq_zero.md#frag-399b7956) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`range_goodLift_le_range_inf_ker`](../../../OneLift/LiftVolumeHeight.lean/22-range_goodLift_le_range_inf_ker.md#frag-da473c81) · `src/New/OneLift/LiftVolumeHeight.lean`
 - [`falseLiftsAt`](../../../OneLift/TestedForms.lean/17-groupAlgAction-and-4-more.md#frag-f1ad8f10) · `src/New/OneLift/TestedForms.lean`
 - [`mem_sup_ker_sup_range_of_isOrthogonalToFalseLifts`](../../../OneLift/TestedForms.lean/30-mem_sup_ker_sup_range_of_isOrthogonalToFalseLifts.md#frag-c8369d45) · `src/New/OneLift/TestedForms.lean`
 - [`normSqAt_starProjection_le`](../../../OneLift/TestedForms.lean/31-normSqAt_starProjection_le.md#frag-1f8bf037) · `src/New/OneLift/TestedForms.lean`
@@ -126,7 +128,7 @@ TODO(agent): one line saying what this block is.
 norm of w, ϖ_w the chosen uniformiser and r₋ the number of minus signs of W. -/
 def liftHeckeRoot (w : FinPlace E) : ℂ := (O.charW.frobValue r w * w.q ^ (O.rankDiff - 1))⁻¹
 ```
-<sub>`frag:0729d9a6` · L450–452 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`charW`](20-fockPoly-and-6-more.md#frag-3aa37406), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`rankDiff`](#frag-1359b43a)</sub>
+<sub>`frag:0729d9a6` · L450–452 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`charW`](20-fockPoly-and-6-more.md#frag-3aa37406), [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`rankDiff`](#frag-1359b43a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

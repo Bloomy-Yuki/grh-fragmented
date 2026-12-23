@@ -38,12 +38,18 @@ content_hash: 28edfe5a1fd0
 **Depends on:**
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`kCoord`, `iCoord`, `lCoord`](21-kCoord-and-2-more.md#frag-e257ff78)
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`kAdelic`, `lAdelic`, `iAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679)
 - [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`kCoord_mul_kAdelic_mul`, `iCoord_mul_kAdelic_mul`, `lCoord_mul_kAdelic_mul`, `kCoord_mul_lAdelic_mul`, `iCoord_mul_lAdelic_mul` …](26-kCoord_mul_kAdelic_mul-and-9-more.md#frag-b918c92e)
 - [`conjTranspose_lAdelic_mul_stdForm_mul`, `conjTranspose_iAdelic_mul_stdForm_mul`](27-conjTranspose_lAdelic_mul_stdForm_mul-and-1-more.md#frag-7df1a504)
 
 **Used by:**
+- [`eq_one_of_levi_mem_radical`](../../../SiegelWeil/Tower/ConstantTerm.lean/21-eq_one_of_levi_mem_radical.md#frag-1c89a2c3) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`iCoord_levi_iAdelic`](../../../SiegelWeil/Tower/LineTerms.lean/03-iCoord_levi_iAdelic.md#frag-3df528df) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
+- [`lineLevi_inv_mul_kAdelic_mul_levi`](../../../SiegelWeil/Tower/LineTerms.lean/04-lineLevi_inv_mul_kAdelic_mul_levi.md#frag-e42e869b) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
+- [`lineLevi_inv_mul_lAdelic_mul_levi`](../../../SiegelWeil/Tower/LineTerms.lean/05-lineLevi_inv_mul_lAdelic_mul_levi.md#frag-bdd4bf0f) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`homSource_zeroTerm_pairWeil`](../../DualPair/MixedModel.lean/15-homSource_zeroTerm_pairWeil.md#frag-3a1a0d8d) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`radicalElement`](37-radicalElement.md#frag-06870528)
 - [`zeroTerm_omega_of_inclMatrix`](../../Periods/ConstantTerm.lean/08-zeroTerm_omega_of_inclMatrix.md#frag-8362d0f2) · `src/Lib/Weil/Periods/ConstantTerm.lean`
@@ -86,7 +92,7 @@ lemma coord_mul_frame_mul {m : Type*} :
     fun X ↦ ⟨D.conjTranspose_kAdelic_mul_stdForm_mul X, D.conjTranspose_lAdelic_mul_stdForm_mul X,
       D.conjTranspose_iAdelic_mul_stdForm_mul X⟩⟩
 ```
-<sub>`frag:f39f42c9` · L599–625 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2), [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) +12 more</sub>
+<sub>`frag:f39f42c9` · L599–625 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2), [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

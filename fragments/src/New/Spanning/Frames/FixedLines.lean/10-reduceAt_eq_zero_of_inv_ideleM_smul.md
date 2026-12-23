@@ -37,6 +37,8 @@ content_hash: 6797c283a6f7
 **Source:** [`src/New/Spanning/Frames/FixedLines.lean` L228–237](../../../../../../src/New/Spanning/Frames/FixedLines.lean#L228-L237) · **File overview:** [FixedLines.lean](README.md)
 
 **Depends on:**
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ideleM`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8d2c778d) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`𝔸f`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -71,7 +73,7 @@ theorem reduceAt_eq_zero_of_inv_ideleM_smul {i : Fin 2} (w : S.chosenPlaces i) {
   rw [reduceAt_eq_zero, h_factor, map_mul]
   exact (mul_le_of_le_one_right' hr).trans_lt (v_ideleM_lt_one w)
 ```
-<sub>`frag:fa961142` · L228–237 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`ideleM`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8d2c778d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`reduceAt`](../../../../Lib/Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1), [`evalAt_apply`](../../../../Lib/Adelic/Adeles/Basic.lean/09-evalAt_apply.md#frag-97aeba03), [`evalAt`](../../../../Lib/Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reduceAt_eq_zero`](../../../../Lib/Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-b27a3e56) +1 more</sub>
+<sub>`frag:fa961142` · L228–237 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`ideleM`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8d2c778d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`reduceAt`](../../../../Lib/Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1), [`evalAt_apply`](../../../../Lib/Adelic/Adeles/Basic.lean/09-evalAt_apply.md#frag-97aeba03), [`evalAt`](../../../../Lib/Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

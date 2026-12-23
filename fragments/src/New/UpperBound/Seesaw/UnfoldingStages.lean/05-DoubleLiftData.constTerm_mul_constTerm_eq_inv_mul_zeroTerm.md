@@ -38,6 +38,8 @@ content_hash: ed4f6db4a5c0
 
 **Depends on:**
 - [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -55,6 +57,7 @@ content_hash: ed4f6db4a5c0
 - [`Space.formAdjoint_formAdjoint`](../../../../Lib/Weil/Periods/Grading.lean/26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-2c7d9e02) · `src/Lib/Weil/Periods/Grading.lean`
 - [`zeroTerm_apply`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/05-zeroTerm_apply-and-2-more.md#frag-63a78822) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`quotMean_quotMean`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/39-quotMean_quotMean.md#frag-f6d78e0a) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
+- [`isContPeriodic_along_k`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/02-isContPeriodic_along_k.md#frag-d7a18b22) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`quotMean`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`theta_rho`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/50-theta_rho-and-1-more.md#frag-e0459b52) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`homHeisenbergOp_arrowProduct`](../../../../Lib/Weil/DualPair/TwoEdges.lean/06-homHeisenbergOp_arrowProduct.md#frag-636a1184) · `src/Lib/Weil/DualPair/TwoEdges.lean`
@@ -93,7 +96,7 @@ lemma DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm (D : DoubleLift
       D.homZeroPart.splitting.zeroTerm
         (arrowProduct (homHeisenbergOp w f) (homHeisenbergOp w' f')) 0 := by
 ```
-<sub>`frag:40fdbd4a` · L244–260 · uses [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`arrowProduct`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-f41d76aa), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`constTerm`](../../../../Lib/Weil/Periods/ConstantTerm.lean/11-Space.ratParabolic-and-4-more.md#frag-a3054d9a) +3 more</sub>
+<sub>`frag:40fdbd4a` · L244–260 · uses [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`arrowProduct`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-f41d76aa) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -151,7 +154,7 @@ TODO(agent): one line saying what this block is.
     simp +contextual [_root_.funext_iff, φ, Y.formAdjoint_apply Y', matrixToVec, vecToMatrix]
   · simp +contextual [Y.formAdjoint_apply Y', matrixToVec, vecToMatrix, LE.le.not_gt]
 ```
-<sub>`frag:832ba33f` · L262–299 · uses [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`gradeOf`](../../../../Lib/Weil/Periods/Grading.lean/04-gradeOf.md#frag-87d30951), [`matrixToVec`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`Space.formAdjoint`](../../../../Lib/Weil/Periods/Grading.lean/25-Space.formAdjoint.md#frag-27a14e9d), [`vecToMatrix`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`formAdjoint_apply`](../../../../Lib/Weil/Periods/Grading.lean/28-formAdjoint_apply.md#frag-a194fdcf), [`ratVectors`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-87d6e1b8), [`mem_ratVectors`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/16-mem_ratVectors-and-3-more.md#frag-6ec90ff1) +12 more</sub>
+<sub>`frag:832ba33f` · L262–299 · uses [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`gradeOf`](../../../../Lib/Weil/Periods/Grading.lean/04-gradeOf.md#frag-87d30951), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`matrixToVec`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`Space.formAdjoint`](../../../../Lib/Weil/Periods/Grading.lean/25-Space.formAdjoint.md#frag-27a14e9d), [`vecToMatrix`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`formAdjoint_apply`](../../../../Lib/Weil/Periods/Grading.lean/28-formAdjoint_apply.md#frag-a194fdcf) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

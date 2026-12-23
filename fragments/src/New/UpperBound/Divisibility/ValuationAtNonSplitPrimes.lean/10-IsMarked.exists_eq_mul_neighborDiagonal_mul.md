@@ -38,11 +38,13 @@ content_hash: 40e650e48708
 
 **Depends on:**
 - [`IsMarked`](../MarkedPrimes.lean/03-IsMarked.md#frag-2ab13cba) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ceilLogLifts`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-ac035ab5) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`basicDoubleCoset`, `localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`neighborDiagonal`](07-neighborDiagonal.md#frag-d80ca1ac)
 - [`le_card_of_mem_basicDoubleCoset`](../../../../Lib/Weil/Unramified/HeckeGL.lean/25-le_card_of_mem_basicDoubleCoset.md#frag-cdb9ba2c) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`v_algebraMap_eq_valuation`](../../../../Lib/Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-0e3c9ab2) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -76,7 +78,7 @@ lemma IsMarked.exists_eq_mul_neighborDiagonal_mul (hΛ : D.IsMarked Λ) {ι : Ty
       (∀ l : Λ, b l ∈ localIntGL ι l.val) ∧
       g = a * neighborDiagonal p Λ J * b := by
 ```
-<sub>`frag:42e8e46d` · L188–199 · uses [`IsMarked`](../MarkedPrimes.lean/03-IsMarked.md#frag-2ab13cba), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`ceilLogLifts`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-ac035ab5), [`basicDoubleCoset`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`neighborDiagonal`](07-neighborDiagonal.md#frag-d80ca1ac)</sub>
+<sub>`frag:42e8e46d` · L188–199 · uses [`IsMarked`](../MarkedPrimes.lean/03-IsMarked.md#frag-2ab13cba), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`ceilLogLifts`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-ac035ab5), [`basicDoubleCoset`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +117,7 @@ TODO(agent): one line saying what this block is.
   choose a ha b hb h_eq using h_decomp
   exact ⟨J, a, b, fun l hl ↦ (hJ l hl).trans_le (hi _), ha, hb, funext h_eq⟩
 ```
-<sub>`frag:1ef9741a` · L201–219 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`le_card_of_mem_basicDoubleCoset`](../../../../Lib/Weil/Unramified/HeckeGL.lean/25-le_card_of_mem_basicDoubleCoset.md#frag-cdb9ba2c), [`neighborDiagonal`](07-neighborDiagonal.md#frag-d80ca1ac), [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`v_algebraMap_eq_valuation`](../../../../Lib/Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-0e3c9ab2), [`IsMarked.valuation_natCast_eq_exp_neg_one`](../MarkedPrimes.lean/23-IsMarked.natCast_mem_asIdeal-and-2-more.md#frag-b72b5051) +2 more</sub>
+<sub>`frag:1ef9741a` · L201–219 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`le_card_of_mem_basicDoubleCoset`](../../../../Lib/Weil/Unramified/HeckeGL.lean/25-le_card_of_mem_basicDoubleCoset.md#frag-cdb9ba2c), [`neighborDiagonal`](07-neighborDiagonal.md#frag-d80ca1ac), [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 7205e4a36c6a
 
 **Depends on:**
 - [`Λ`, `multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`sigmaSign`](../Basic.lean/05-sigmaSign.md#frag-2d086d0c) · `src/Lib/CM/Sigma/Basic.lean`
 - [`isAppellHumbert_hermitianForm`](../Basic.lean/07-isAppellHumbert_hermitianForm.md#frag-d4800cc0) · `src/Lib/CM/Sigma/Basic.lean`
 - [`riemannForm_def`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/08-riemannForm_def.md#frag-fc5d4edb) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
@@ -64,7 +65,7 @@ sign of 2t + z, that is −1 if t + z/2 lies in Λ and 1 otherwise. -/
 lemma multiplier_eq_neg_sigmaSign (hz : z ∈ C.Λ) :
     C.multiplier z = -sigmaSign C.periodPair (C.t + C.t + z) := by
 ```
-<sub>`frag:dc644d41` · L141–145 · uses [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede), [`sigmaSign`](../Basic.lean/05-sigmaSign.md#frag-2d086d0c)</sub>
+<sub>`frag:dc644d41` · L141–145 · uses [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede), [`sigmaSign`](../Basic.lean/05-sigmaSign.md#frag-2d086d0c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +95,7 @@ TODO(agent): one line saying what this block is.
     ring_nf
   rw [multiplier, h_add, h_sign, h_phase, neg_one_mul, neg_mul, neg_neg]
 ```
-<sub>`frag:783f5d83` · L147–156 · uses [`sigmaSign`](../Basic.lean/05-sigmaSign.md#frag-2d086d0c), [`isAppellHumbert_hermitianForm`](../Basic.lean/07-isAppellHumbert_hermitianForm.md#frag-d4800cc0), [`riemannForm_def`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/08-riemannForm_def.md#frag-fc5d4edb), [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede)</sub>
+<sub>`frag:783f5d83` · L147–156 · uses [`sigmaSign`](../Basic.lean/05-sigmaSign.md#frag-2d086d0c), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`isAppellHumbert_hermitianForm`](../Basic.lean/07-isAppellHumbert_hermitianForm.md#frag-d4800cc0), [`riemannForm_def`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/08-riemannForm_def.md#frag-fc5d4edb), [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,6 +40,8 @@ content_hash: ced659457bcb
 - [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`fockMoment`](../../../Weil/Fock/WeightedNorms.lean/02-fockMoment.md#frag-6dab8915) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`coneIntegrand`](04-coneIntegrand-and-2-more.md#frag-0faa9994)
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`lineTermReal`](../../../Weil/MixedModel/Slices.lean/10-lineTermReal.md#frag-25f5f9b8) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`realWeil`](../../../Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-43bbac1f) · `src/Lib/Weil/Fock/Basic.lean`
 - [`pairHomInf`](../../../Weil/DualPair/WeilAction.lean/17-pairHomInf.md#frag-a1f8e9e6) · `src/Lib/Weil/DualPair/WeilAction.lean`
@@ -75,7 +77,7 @@ lemma fockMoment_coneIntegrand (β : Bool) (z : ℝ) (v : PairFock E s' t') (N :
   congr 1
   exact enorm_eq_iff_norm_eq.2 (by simp)
 ```
-<sub>`frag:6e0d396b` · L165–178 · uses [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`fockMoment`](../../../Weil/Fock/WeightedNorms.lean/02-fockMoment.md#frag-6dab8915), [`coneIntegrand`](04-coneIntegrand-and-2-more.md#frag-0faa9994), [`lineTermReal`](../../../Weil/MixedModel/Slices.lean/10-lineTermReal.md#frag-25f5f9b8), [`realWeil`](../../../Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-43bbac1f), [`pairHomInf`](../../../Weil/DualPair/WeilAction.lean/17-pairHomInf.md#frag-a1f8e9e6), [`GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) +3 more</sub>
+<sub>`frag:6e0d396b` · L165–178 · uses [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`fockMoment`](../../../Weil/Fock/WeightedNorms.lean/02-fockMoment.md#frag-6dab8915), [`coneIntegrand`](04-coneIntegrand-and-2-more.md#frag-0faa9994), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`lineTermReal`](../../../Weil/MixedModel/Slices.lean/10-lineTermReal.md#frag-25f5f9b8), [`realWeil`](../../../Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-43bbac1f) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

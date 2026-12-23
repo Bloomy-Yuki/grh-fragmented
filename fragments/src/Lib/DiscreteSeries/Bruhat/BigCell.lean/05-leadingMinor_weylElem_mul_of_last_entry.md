@@ -37,8 +37,10 @@ content_hash: 61b65f5be7d4
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/BigCell.lean` L90–102](../../../../../../src/Lib/DiscreteSeries/Bruhat/BigCell.lean#L90-L102) · **File overview:** [BigCell.lean](README.md)
 
 **Depends on:**
-- [`Shape.Form.frameGram`, `leadingMinor`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`Shape.top`, `Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form.G`, `Shape.Form.frameGram`, `leadingMinor`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.top`, `Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`weylElem`](../FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`frameGram_weylElem_mul`](03-frameGram_weylElem_mul.md#frag-50faa351)
 
 **Used by:**
@@ -68,7 +70,7 @@ theorem leadingMinor_weylElem_mul_of_last_entry (hσ : σ ∈ floorGroup 𝔰.ϱ
     funext (lastCases (by simp) (by simp))
   simp [h_diag, leadingMinor, submatrix_diagonal _ _ (castLE_injective l.is_le)]
 ```
-<sub>`frag:cd24852e` · L90–102 · uses [`Shape.Form.frameGram`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385), [`Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`leadingMinor`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`frameGram_weylElem_mul`](03-frameGram_weylElem_mul.md#frag-50faa351)</sub>
+<sub>`frag:cd24852e` · L90–102 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.frameGram`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385), [`Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`leadingMinor`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`weylElem`](../FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

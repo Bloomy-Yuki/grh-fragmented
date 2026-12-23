@@ -38,6 +38,7 @@ content_hash: d3b25aa8f90e
 
 **Depends on:**
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_natCast_mem`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/21-exists_natCast_mem-and-3-more.md#frag-9c1ca44f) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
@@ -70,7 +71,7 @@ lemma nonempty_infinitePlace_equiv_finPlace (hp_mod : p ≡ 1 [MOD P.q₁ s * P.
     Nonempty
       (P.Φ s ≃ {w : FinPlace (P.E s) // a ∈ w.asIdeal ∧ (p : 𝓞 (P.E s)) ∈ w.asIdeal}) := by
 ```
-<sub>`frag:22e27af1` · L133–140 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
+<sub>`frag:22e27af1` · L133–140 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +130,7 @@ end SplitPrimes
 
 end New.Parameters
 ```
-<sub>`frag:826c0bb1` · L142–180 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`exists_natCast_mem`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/21-exists_natCast_mem-and-3-more.md#frag-9c1ca44f), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`mem_asIdeal_smul_iff`](../PrimeDecomposition.lean/30-mem_asIdeal_smul_iff.md#frag-9cfd4137), [`mem_star_place`](../../../../Lib/Adelic/Adeles/Basic.lean/31-mem_star_place.md#frag-726c9f20), [`star_mem_iff_notMem`](03-star_mem_iff_notMem.md#frag-329b160d), [`eq_of_smul_eq_or_smul_eq_star`](05-eq_of_smul_eq_or_smul_eq_star.md#frag-f2ddcae5) +1 more</sub>
+<sub>`frag:826c0bb1` · L142–180 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`exists_natCast_mem`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/21-exists_natCast_mem-and-3-more.md#frag-9c1ca44f), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`mem_asIdeal_smul_iff`](../PrimeDecomposition.lean/30-mem_asIdeal_smul_iff.md#frag-9cfd4137), [`mem_star_place`](../../../../Lib/Adelic/Adeles/Basic.lean/31-mem_star_place.md#frag-726c9f20), [`star_mem_iff_notMem`](03-star_mem_iff_notMem.md#frag-329b160d) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,11 +37,13 @@ content_hash: caf946a3c67b
 
 **Depends on:**
 - [`Agrees`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-42b11419) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`ResidueGL`, `G`, `Classes`, `M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`meetNorm`](../../Unfolding/Climbing.lean/10-MeetsAt-and-1-more.md#frag-f983a917) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`termsOver`, `translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`pairDiscriminant`, `linkCorank`, `levelGauge`, `commonPart`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-726e1345) · `src/New/Spanning/RemainingTerms/Data.lean`
-- [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`discriminant`](../Discriminants.lean/18-discriminant.md#frag-9e2f6d2d) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
 - [`commonLink`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`torsionIndex`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-01d87d9a) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
@@ -106,7 +108,7 @@ theorem pairDiscriminant_sq_le (h_agrees : S.Agrees s) (h_meet : x ≤ S.meetNor
       (2 / S.M) ^ (2 * S.linkCorank γ γ' * numInfPlaces E) *
         (S.levelGauge j c c' γ * S.levelGauge j' c c' γ') := by
 ```
-<sub>`frag:016d6693` · L866–884 · uses [`Agrees`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-42b11419), [`meetNorm`](../../Unfolding/Climbing.lean/10-MeetsAt-and-1-more.md#frag-f983a917), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`pairDiscriminant`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-726e1345), [`linkCorank`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-c33559b8), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`levelGauge`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-9ade1d71)</sub>
+<sub>`frag:016d6693` · L866–884 · uses [`Agrees`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-42b11419), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`meetNorm`](../../Unfolding/Climbing.lean/10-MeetsAt-and-1-more.md#frag-f983a917), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -150,7 +152,7 @@ TODO(agent): one line saying what this block is.
       mul_le_mul h_first h_second h_nonneg (h_nonneg.trans h_first)
     _ = _ := by ring
 ```
-<sub>`frag:58fccf30` · L886–909 · uses [`pairDiscriminant`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-726e1345), [`discriminant`](../Discriminants.lean/18-discriminant.md#frag-9e2f6d2d), [`commonLink`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9), [`commonPart`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-33f826c6), [`torsionIndex`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-01d87d9a), [`translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`isLatticeOfRank_and_pairDiscriminant_le`](27-isLatticeOfRank_and_pairDiscriminant_le.md#frag-eba437f8), [`pairDiscriminant_comm`](30-pairLattice_comm-and-1-more.md#frag-e38e4f03) +2 more</sub>
+<sub>`frag:58fccf30` · L886–909 · uses [`pairDiscriminant`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-726e1345), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`discriminant`](../Discriminants.lean/18-discriminant.md#frag-9e2f6d2d), [`commonLink`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9), [`commonPart`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-33f826c6) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

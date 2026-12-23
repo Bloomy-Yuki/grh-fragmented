@@ -39,6 +39,7 @@ content_hash: 142b290876a6
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`adelicSum`](../AdelicRepresentation.lean/04-adelicSum.md#frag-6dd420eb) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`CoordChange`](11-CoordChange.md#frag-1c7d38de)
 
 **Used by:**
 - [`Modulus.flipCoords_map_vacTranslate`](../../DualPair/Flip.lean/17-Modulus.flipCoords_map_vacTranslate.md#frag-9fdeec8c) · `src/Lib/Weil/DualPair/Flip.lean`
@@ -85,7 +86,7 @@ lemma apply_finVec (x : n → 𝔸f E) : D.φ (finVec x) = finVec (D.finEquiv x)
   -- `apply_adelicSum` at a vector with zero real part; `realEquiv` keeps `0`.
   rw [← adelicSum_equiv_zero_fst s x, D.apply_adelicSum, map_zero, adelicSum_equiv_zero_fst]
 ```
-<sub>`frag:c90aa68d` · L370–373 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`adelicSum_equiv_zero_fst`](#frag-5aa9ebba)</sub>
+<sub>`frag:c90aa68d` · L370–373 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`CoordChange`](11-CoordChange.md#frag-1c7d38de), [`finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`adelicSum_equiv_zero_fst`](#frag-5aa9ebba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

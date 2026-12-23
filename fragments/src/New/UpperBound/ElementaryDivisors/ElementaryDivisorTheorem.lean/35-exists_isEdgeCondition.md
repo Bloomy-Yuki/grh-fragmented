@@ -57,6 +57,7 @@ content_hash: fddb245a4ae3
 - [`residue_mem_translatesIn`](../Edges.lean/14-residue_mem_translatesIn.md#frag-edd278c0) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
 - [`mem_translatesIn_of_pow_smul_mem`](32-mem_translatesIn_of_pow_smul_mem.md#frag-2bd7c7a9)
 - [`sqrtPrime_mem_maximalIdeal`](33-sqrtPrime_mem_maximalIdeal.md#frag-2a0b07c3)
+- [`FrobeniusCycle.index_mul_finrank_defectConditions_le`](../DefectCount.lean/34-FrobeniusCycle.index_mul_finrank_defectConditions_le.md#frag-2ecbd4db) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
 
 **Used by:**
 - [`exists_colengthDvd_range_pairingMap_mul_edgeRestriction`](45-exists_colengthDvd_range_pairingMap_mul_edgeRestriction.md#frag-3b06e852)
@@ -146,7 +147,7 @@ TODO(agent): one line saying what this block is.
         (T.mem_translatesIn_of_pow_smul_mem hc (T.sqrtPrime_mem_maximalIdeal hp) h_cond)
       index_mul_finrank_le := h_index }⟩
 ```
-<sub>`frag:49fa359d` · L752–783 · uses [`congruencePrecision`](19-congruencePrecision.md#frag-a7c8cbb0), [`multinomialExponent`](../Edges.lean/25-multinomialExponent-and-1-more.md#frag-7fd837c0), [`two_le_mul_multinomialExponent`](20-two_le_mul_multinomialExponent.md#frag-700b2ad2), [`two_le_rank`](22-congruencePrecision_le_mul_log-and-3-more.md#frag-71d96d4b), [`map`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3), [`charP_residueField`](34-charP_residueField.md#frag-2e6bdd6c), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`defectConditions`](../TwistingData.lean/07-defectConditions-and-1-more.md#frag-df02f376) +12 more</sub>
+<sub>`frag:49fa359d` · L752–783 · uses [`congruencePrecision`](19-congruencePrecision.md#frag-a7c8cbb0), [`multinomialExponent`](../Edges.lean/25-multinomialExponent-and-1-more.md#frag-7fd837c0), [`two_le_mul_multinomialExponent`](20-two_le_mul_multinomialExponent.md#frag-700b2ad2), [`two_le_rank`](22-congruencePrecision_le_mul_log-and-3-more.md#frag-71d96d4b), [`map`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3), [`charP_residueField`](34-charP_residueField.md#frag-2e6bdd6c), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`defectConditions`](../TwistingData.lean/07-defectConditions-and-1-more.md#frag-df02f376) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

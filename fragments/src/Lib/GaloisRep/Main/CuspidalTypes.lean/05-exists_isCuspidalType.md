@@ -37,6 +37,7 @@ content_hash: fb97cf0ef0d1
 
 **Depends on:**
 - [`localCongruence`](../../../Weil/Unramified/HeckeGL.lean/02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsCuspidalType`](../../../Shimura/HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0408b8f5) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`v_uniformizer`](../../../Adelic/Adeles/Basic.lean/07-v_uniformizer.md#frag-918d1e87) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -68,7 +69,7 @@ lemma exists_isCuspidalType (N : ℕ) [NeZero N] :
       IsCuspidalType (localCongruence (Fin N) w 0) θ ∧
       ∀ k : localCongruence (Fin N) w 0, k.val ∈ localCongruence (Fin N) w 1 → θ k = 1 := by
 ```
-<sub>`frag:0a0938e6` · L178–183 · uses [`localCongruence`](../../../Weil/Unramified/HeckeGL.lean/02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf), [`IsCuspidalType`](../../../Shimura/HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0408b8f5)</sub>
+<sub>`frag:0a0938e6` · L178–183 · uses [`localCongruence`](../../../Weil/Unramified/HeckeGL.lean/02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsCuspidalType`](../../../Shimura/HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0408b8f5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +126,7 @@ TODO(agent): one line saying what this block is.
     have hk_entries : ∀ i j : Fin N, v ((mat k - 1) i j) ≤ .exp (-2) := hk.right
     simpa [expUnit_eq_one_iff] using h_small hk_entries
 ```
-<sub>`frag:f02656b7` · L185–221 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`v_uniformizer`](../../../Adelic/Adeles/Basic.lean/07-v_uniformizer.md#frag-918d1e87), [`exists_irreducible_charpoly_residue`](02-exists_irreducible_charpoly_residue.md#frag-ff6fb0e0), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`eq_zero_of_forall_hom_eq_zero`](../../../General/Groups/ProfiniteCharacters.lean/06-exists_extend-and-1-more.md#frag-19128a6d), [`New.v_matrix_mul_le`](../../../General/LinearAlgebra/HermiteForm.lean/09-New.v_matrix_mul_le.md#frag-5f60e1f1), [`localCongruence`](../../../Weil/Unramified/HeckeGL.lean/02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf), [`expUnit`](../../../General/Groups/ProfiniteCharacters.lean/03-expUnit.md#frag-8e957f45) +2 more</sub>
+<sub>`frag:f02656b7` · L185–221 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`v_uniformizer`](../../../Adelic/Adeles/Basic.lean/07-v_uniformizer.md#frag-918d1e87), [`exists_irreducible_charpoly_residue`](02-exists_irreducible_charpoly_residue.md#frag-ff6fb0e0), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`eq_zero_of_forall_hom_eq_zero`](../../../General/Groups/ProfiniteCharacters.lean/06-exists_extend-and-1-more.md#frag-19128a6d), [`New.v_matrix_mul_le`](../../../General/LinearAlgebra/HermiteForm.lean/09-New.v_matrix_mul_le.md#frag-5f60e1f1), [`localCongruence`](../../../Weil/Unramified/HeckeGL.lean/02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

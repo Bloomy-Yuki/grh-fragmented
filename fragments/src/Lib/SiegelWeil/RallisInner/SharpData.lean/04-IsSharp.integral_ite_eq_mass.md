@@ -38,9 +38,12 @@ content_hash: dd1232ee9b8e
 
 **Depends on:**
 - [`IsSharp`](../Doubling.lean/07-IsSharp.md#frag-8d23a03e) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`dataInner`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝒮`, `dataInner`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsSharp.isOpen_level`](02-IsSharp.isOpen_level.md#frag-7cd3570f)
 - [`isOpen_stdLevel`, `isCompact_stdLevel`](../../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7ff2595c) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`measure_inter_eq_inv_relIndex`](../../../Adelic/Hecke/Basic.lean/12-measure_inter_eq_inv_relIndex.md#frag-c2415315) · `src/Lib/Adelic/Hecke/Basic.lean`
@@ -71,7 +74,7 @@ lemma IsSharp.integral_ite_eq_mass (hF : IsSharp b S₀ F J c) :
     ← hF.mass_eq]
   simp [measure_inter_eq_inv_relIndex isCompact_stdLevel hF.isOpen_level, Measure.real, field]
 ```
-<sub>`frag:b908f8f3` · L121–132 · uses [`IsSharp`](../Doubling.lean/07-IsSharp.md#frag-8d23a03e), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`dataInner`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`IsSharp.isOpen_level`](02-IsSharp.isOpen_level.md#frag-7cd3570f), [`isOpen_stdLevel`](../../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7ff2595c), [`measure_inter_eq_inv_relIndex`](../../../Adelic/Hecke/Basic.lean/12-measure_inter_eq_inv_relIndex.md#frag-c2415315), [`isCompact_stdLevel`](../../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-bd9884a0)</sub>
+<sub>`frag:b908f8f3` · L121–132 · uses [`IsSharp`](../Doubling.lean/07-IsSharp.md#frag-8d23a03e), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`dataInner`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

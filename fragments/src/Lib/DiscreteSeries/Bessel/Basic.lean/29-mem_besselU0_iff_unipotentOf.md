@@ -38,6 +38,7 @@ content_hash: 0c00f49d1670
 
 **Depends on:**
 - [`G₁`, `UnipotentParams`, `frameCols`](08-G1-and-9-more.md#frag-ad37fb22)
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`unipotentOf`](17-unipotentOf.md#frag-43e8e383)
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`mem_besselFixer_of_mem_besselU0`](../../Bruhat/FloorGroups.lean/46-frameMatrix_mul_besselH-and-3-more.md#frag-19517dcb) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -68,7 +69,7 @@ exactly of the explicit isometries `unipotentOf q`. -/
 theorem mem_besselU0_iff_unipotentOf {u : 𝔰.G₁} :
     u ∈ besselU0 ↔ ∃ q : 𝔰.UnipotentParams, u = unipotentOf q := by
 ```
-<sub>`frag:2257007a` · L657–660 · uses [`G₁`](08-G1-and-9-more.md#frag-ad37fb22), [`UnipotentParams`](08-G1-and-9-more.md#frag-7af6305b), [`unipotentOf`](17-unipotentOf.md#frag-43e8e383)</sub>
+<sub>`frag:2257007a` · L657–660 · uses [`G₁`](08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`UnipotentParams`](08-G1-and-9-more.md#frag-7af6305b), [`unipotentOf`](17-unipotentOf.md#frag-43e8e383)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
   · rintro ⟨q, rfl⟩
     exact unipotentOf_mem_besselU0 q
 ```
-<sub>`frag:3b6e16cc` · L662–673 · uses [`frameCols`](08-G1-and-9-more.md#frag-93275aaf), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`mem_besselFixer_of_mem_besselU0`](../../Bruhat/FloorGroups.lean/46-frameMatrix_mul_besselH-and-3-more.md#frag-19517dcb), [`exists_embedH_eq_of_fix_frameCols`](27-exists_embedH_eq_of_fix_frameCols.md#frag-80b69d3e), [`embedH`](18-embedH.md#frag-b2b28ba4), [`unipotentOf_mem_besselU0`](22-unipotentOf_mem_besselU0.md#frag-c373db73), [`embedH_eq_one_of_mem_besselU0`](28-embedH_eq_one_of_mem_besselU0.md#frag-0bcfdd3b)</sub>
+<sub>`frag:3b6e16cc` · L662–673 · uses [`frameCols`](08-G1-and-9-more.md#frag-93275aaf), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`mem_besselFixer_of_mem_besselU0`](../../Bruhat/FloorGroups.lean/46-frameMatrix_mul_besselH-and-3-more.md#frag-19517dcb), [`exists_embedH_eq_of_fix_frameCols`](27-exists_embedH_eq_of_fix_frameCols.md#frag-80b69d3e), [`embedH`](18-embedH.md#frag-b2b28ba4), [`unipotentOf_mem_besselU0`](22-unipotentOf_mem_besselU0.md#frag-c373db73), [`embedH_eq_one_of_mem_besselU0`](28-embedH_eq_one_of_mem_besselU0.md#frag-0bcfdd3b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

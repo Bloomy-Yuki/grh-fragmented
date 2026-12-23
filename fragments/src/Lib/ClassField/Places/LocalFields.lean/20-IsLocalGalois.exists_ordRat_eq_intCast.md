@@ -41,15 +41,18 @@ content_hash: a9b772357057
 - [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`unitsRep`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`IsLocalGalois`](../GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsLocalExtension`](15-IsLocalExtension.md#frag-85ff46ec)
 - [`fixedFieldOf`, `IsUniformiser`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`IsLocalGalois.isLocalExtension_fixedFieldOf`](19-IsLocalGalois.of_finite-and-1-more.md#frag-6793c9fb)
-- [`IsLocalGalois`](../GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsRamificationData`](14-IsRamificationData.md#frag-f0ad35f4)
+- [`IsLocalGalois.exists_isUniformiser`, `IsUniformiser.valuation_pow_eq_zpow_iff_mul_ordRat_eq`](12-IsUniformiser.valuation_pow_eq_zpow_iff_mul_ordRat-and-3-more.md#frag-8efc95bc)
 - [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`IsUniformiser.exists_valuationVia_eq_zpow`](10-IsUniformiser.exists_valuationVia_eq_zpow.md#frag-45f15d92)
 
 **Used by:**
 - [`exists_isClassOfInvariant`](../../Local/InvariantMap.lean/05-exists_isClassOfInvariant.md#frag-7144f842) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`exists_ordRat_eq_intCast`](../DecompositionCompletion.lean/33-exists_ordRat_eq_intCast.md#frag-d119158f) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`IsLocalGalois.exists_valuation_pow_inertia_index`](../TameInertia.lean/06-IsLocalGalois.exists_valuation_pow_inertia_index.md#frag-210b8768) · `src/Lib/ClassField/Places/TameInertia.lean`
 <!-- /frag:links -->
 
@@ -120,7 +123,7 @@ TODO(agent): one line saying what this block is.
 
 end LocalExtension
 ```
-<sub>`frag:2cfac979` · L627–658 · uses [`IsLocalExtension`](15-IsLocalExtension.md#frag-85ff46ec), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`IsLocalGalois.isLocalExtension_fixedFieldOf`](19-IsLocalGalois.of_finite-and-1-more.md#frag-6793c9fb), [`IsLocalGalois`](../GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542), [`IsRamificationData`](14-IsRamificationData.md#frag-f0ad35f4), [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`DiscreteUnits`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de) +2 more</sub>
+<sub>`frag:2cfac979` · L627–658 · uses [`IsLocalGalois`](../GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542), [`IsLocalExtension`](15-IsLocalExtension.md#frag-85ff46ec), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`IsLocalGalois.isLocalExtension_fixedFieldOf`](19-IsLocalGalois.of_finite-and-1-more.md#frag-6793c9fb), [`IsRamificationData`](14-IsRamificationData.md#frag-f0ad35f4), [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`DiscreteUnits`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 0bfaf2929019
 **Depends on:**
 - [`G`](../Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Γ`, `ratEmbed`, `toRatCoords`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.adeleMatrix`](../Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`adeleMatrix_ratEmbed`](../../Adeles/StrongApproximation.lean/03-adeleMatrix_ratEmbed.md#frag-52db25eb) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
@@ -75,7 +76,7 @@ embedding `toAdele` of `E` in its adeles. -/
 lemma mem_Gamma_iff_range {g : G E s} :
     g ∈ V.Γ ↔ ∀ i j : n, (V.x * g.adeleMatrix * V.x⁻¹) i j ∈ toAdele.range := by
 ```
-<sub>`frag:8db04251` · L161–166 · uses [`G`](../Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`G.adeleMatrix`](../Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
+<sub>`frag:8db04251` · L161–166 · uses [`G`](../Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1), [`G.adeleMatrix`](../Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +111,7 @@ TODO(agent): one line saying what this block is.
     U.mem_range_map (by simp) (toAdele (E := E)).injective V.isUnit_J rfl hM_map
   exact ⟨γ, V.toRatCoords.symm_apply_eq.2 hγ⟩
 ```
-<sub>`frag:18112665` · L168–182 · uses [`ratEmbed`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`adeleMatrix_ratEmbed`](../../Adeles/StrongApproximation.lean/03-adeleMatrix_ratEmbed.md#frag-52db25eb), [`G.adeleMatrix`](../Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`toRatCoords`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-239b4619), [`mem_range_map`](../../../General/Groups/CongruenceSubgroups.lean/24-mem_range_map.md#frag-ed64a114), [`isUnit_J`](../GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a)</sub>
+<sub>`frag:18112665` · L168–182 · uses [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1), [`ratEmbed`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`adeleMatrix_ratEmbed`](../../Adeles/StrongApproximation.lean/03-adeleMatrix_ratEmbed.md#frag-52db25eb), [`G.adeleMatrix`](../Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`toRatCoords`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-239b4619), [`mem_range_map`](../../../General/Groups/CongruenceSubgroups.lean/24-mem_range_map.md#frag-ed64a114), [`isUnit_J`](../GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

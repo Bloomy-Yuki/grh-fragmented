@@ -38,8 +38,13 @@ content_hash: 6ea6a7eade27
 
 **Depends on:**
 - [`IsMainSummandLike`](../../GaloisRepresentations/SelmerHypotheses.lean/26-IsMainSummandLike.md#frag-ee094026) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`Selmer.IsLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/23-Selmer.IsLatticeIn.md#frag-0bf7ed60) · `src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`
 - [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 - [`normLength`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/19-normLength.md#frag-7c24ea4a) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
 - [`congruenceTerm`](../SelmerData.lean/03-congruenceTerm-and-3-more.md#frag-e715ffcc) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b) · `src/New/UpperBound/Objects/LiftChains.lean`
@@ -47,7 +52,6 @@ content_hash: 6ea6a7eade27
 - [`cyclotomicCharIn`](../../../../Lib/ClassField/Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-0ad049d1) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`cyclotomicInv`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-9ab393c2) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
-- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`t_odd`](../../../Reduction/Data/Magnitudes.lean/32-t_odd.md#frag-e4ab4bb3) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`isUnit_iff_norm_eq_one`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/16-ellVal_natCast-and-2-more.md#frag-fa69d138) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
@@ -88,7 +92,7 @@ lemma IsMainSummandLike.normLength_congruenceTerm_le (hrow : IsMainSummandLike D
     (h_cyc : (cyclotomicChar Ω ℓ g : ℤ_[ℓ]) = D.levelPrime l ^ card n) (hg : u g = α • 1) :
     O.normLength (congruenceTerm ℓ u) ≤ card n * padicValNat ℓ D.chosenGroupOrder := by
 ```
-<sub>`frag:60633dcc` · L160–173 · uses [`IsMainSummandLike`](../../GaloisRepresentations/SelmerHypotheses.lean/26-IsMainSummandLike.md#frag-ee094026), [`Selmer.IsLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/23-Selmer.IsLatticeIn.md#frag-0bf7ed60), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`normLength`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/19-normLength.md#frag-7c24ea4a), [`congruenceTerm`](../SelmerData.lean/03-congruenceTerm-and-3-more.md#frag-e715ffcc), [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b)</sub>
+<sub>`frag:60633dcc` · L160–173 · uses [`IsMainSummandLike`](../../GaloisRepresentations/SelmerHypotheses.lean/26-IsMainSummandLike.md#frag-ee094026), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`Selmer.IsLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/23-Selmer.IsLatticeIn.md#frag-0bf7ed60), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +129,7 @@ TODO(agent): one line saying what this block is.
   grw [h_term, O.normLength_natCast_mul, O.normLength_addVal, h_gap,
     ellVal_levelPrime_pow_sub_one_le D ℓ l hd]
 ```
-<sub>`frag:60a68fe8` · L175–191 · uses [`IsMainSummandLike.nonempty`](03-ne_top_of_normLength_le-and-1-more.md#frag-968a5b9c), [`cyclotomicCharIn`](../../../../Lib/ClassField/Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-0ad049d1), [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0), [`cyclotomicInv`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-9ab393c2), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`t_odd`](../../../Reduction/Data/Magnitudes.lean/32-t_odd.md#frag-e4ab4bb3), [`isUnit_iff_norm_eq_one`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/16-ellVal_natCast-and-2-more.md#frag-fa69d138) +9 more</sub>
+<sub>`frag:60a68fe8` · L175–191 · uses [`IsMainSummandLike.nonempty`](03-ne_top_of_normLength_le-and-1-more.md#frag-968a5b9c), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`cyclotomicCharIn`](../../../../Lib/ClassField/Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-0ad049d1), [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0), [`cyclotomicInv`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-9ab393c2), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`t_odd`](../../../Reduction/Data/Magnitudes.lean/32-t_odd.md#frag-e4ab4bb3) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

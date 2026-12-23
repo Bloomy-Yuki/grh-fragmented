@@ -39,11 +39,16 @@ content_hash: 5192d6ae9bd0
 
 **Depends on:**
 - [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`depthOperator`](29-depthOperator.md#frag-7c0070ff)
 - [`zTauUnit`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-9c13fba2) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`zTauUnit_inv_smul_sub_mem_kisinLocAinf`](../ExponentLattices.lean/37-zTauUnit_inv_smul_sub_mem_kisinLocAinf.md#frag-9d4d394b) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`zTauUnit_inv_smul_sub_mem_withOrders`](../ExponentLattices.lean/51-zTauUnit_inv_smul_sub_mem_withOrders.md#frag-b8a07429) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`coordRetract_mem_withOrders`](../HodgeExpansion.lean/09-coordRetract_mem_withOrders.md#frag-776a19d0) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 
@@ -67,7 +72,7 @@ lemma depthOperator_apply (g : k.galMonoid) (υ : Ainf) (x : S.extensionLattice.
       (υ • ⟨k.zTauUnit⁻¹ • (g • x.1 - x.1), zTauUnit_inv_smul_sub_mem_kisinLocAinf g x.2⟩) :=
   rfl
 ```
-<sub>`frag:e2e7f740` · L665–668 · uses [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`depthOperator`](29-depthOperator.md#frag-7c0070ff), [`zTauUnit`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-9c13fba2), [`zTauUnit_inv_smul_sub_mem_kisinLocAinf`](../ExponentLattices.lean/37-zTauUnit_inv_smul_sub_mem_kisinLocAinf.md#frag-9d4d394b)</sub>
+<sub>`frag:e2e7f740` · L665–668 · uses [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`depthOperator`](29-depthOperator.md#frag-7c0070ff) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +101,7 @@ lemma depthOperator_mem_withOrders (g : k.galMonoid) (υ : Ainf) {x : S.extensio
     zTauUnit_inv_smul_sub_mem_withOrders x.2 hx_deep
   exact coordRetract_mem_withOrders _ (smul_mem _ υ h_quot)
 ```
-<sub>`frag:a2498f9f` · L671–679 · uses [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`depthOperator`](29-depthOperator.md#frag-7c0070ff), [`zTauUnit`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-9c13fba2), [`zTauUnit_inv_smul_sub_mem_withOrders`](../ExponentLattices.lean/51-zTauUnit_inv_smul_sub_mem_withOrders.md#frag-b8a07429), [`coordRetract_mem_withOrders`](../HodgeExpansion.lean/09-coordRetract_mem_withOrders.md#frag-776a19d0)</sub>
+<sub>`frag:a2498f9f` · L671–679 · uses [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

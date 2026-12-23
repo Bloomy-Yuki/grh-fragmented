@@ -43,6 +43,7 @@ content_hash: a2a43e930ccf
 - [`DiscreteUnits.ofBase`, `QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`artinMap`](../../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`principalIdele`, `ideleAt`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac) · `src/Lib/ClassField/Places/Ideles.lean`
+- [`resH2`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`H2`](../../GaloisCohomology/ContinuousCocycles.lean/07-H2-and-1-more.md#frag-6a099826) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) · `src/Lib/ClassField/Places/GaloisDefs.lean`
@@ -86,7 +87,7 @@ lemma artin_reciprocity {ξ : QZChar Γ} {x : Kˣ} (U : OpenSubgroup Γ)
       (cyclicClass (unitsModule Γ).ρ ξ (DiscreteUnits.ofBase Γ Ω (.ofMul x))) = 0) :
     abelianLift ξ (artinMap Γ (principalIdele x)) = 1 := by
 ```
-<sub>`frag:cbbbf924` · L475–483 · uses [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`IsComplexConj`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-e2dbdbf4), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`cyclicClass`](../../GaloisCohomology/ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896), [`DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0), [`artinMap`](../../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21) +1 more</sub>
+<sub>`frag:cbbbf924` · L475–483 · uses [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`IsComplexConj`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-e2dbdbf4), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`cyclicClass`](../../GaloisCohomology/ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896), [`DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0), [`artinMap`](../../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -166,7 +167,7 @@ TODO(agent): one line saying what this block is.
         (abelianLift_artinMap_eq_finprod χ.val (principalIdele y)).symm
     _ = 1 := (mem_G χ.val).mp χ.prop y
 ```
-<sub>`frag:ea25fec6` · L485–544 · uses [`H2`](../../GaloisCohomology/ContinuousCocycles.lean/07-H2-and-1-more.md#frag-6a099826), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`cyclicClass`](../../GaloisCohomology/ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896), [`DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`placeOver`](../../GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289) +20 more</sub>
+<sub>`frag:ea25fec6` · L485–544 · uses [`H2`](../../GaloisCohomology/ContinuousCocycles.lean/07-H2-and-1-more.md#frag-6a099826), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`cyclicClass`](../../GaloisCohomology/ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896), [`DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`placeOver`](../../GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289) +21 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

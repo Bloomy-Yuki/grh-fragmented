@@ -42,6 +42,8 @@ content_hash: 0cb98256604f
 - [`Witt.p_dvd_iff`](../Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-67fffd72) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`constantCoeff_mu_ne_zero`, `theta_eq_zero_iff_xi_dvd`](../Ainf.lean/50-not_p_dvd_tau-and-4-more.md#frag-6d2f389a) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`dvd_of_forall_exists_sub_mem_span_pow`](../Ainf.lean/61-dvd_of_forall_exists_sub_mem_span_pow.md#frag-fc433b1d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Ainf.prime_p`](../Ainf.lean/58-tau_dvd_of_theta_frobEnd-and-1-more.md#frag-bbbbe592) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Ainf.prime_xi`](../Ainf.lean/63-Ainf.prime_xi-and-1-more.md#frag-b7475a11) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`epsTilt`](../Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`cyclotomicCharMod`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`xi_mul_tau`](../Ainf.lean/13-xi_mul_tau.md#frag-3d54dbb4) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -128,7 +130,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Lift
 ```
-<sub>`frag:a629c802` · L83–120 · uses [`Ainf`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`mu`](../Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9), [`Witt.p_dvd_iff`](../Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-67fffd72), [`constantCoeff_mu_ne_zero`](../Ainf.lean/50-not_p_dvd_tau-and-4-more.md#frag-6d2f389a), [`dvd_of_forall_exists_sub_mem_span_pow`](../Ainf.lean/61-dvd_of_forall_exists_sub_mem_span_pow.md#frag-fc433b1d), [`epsTilt`](../Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401), [`cyclotomicCharMod`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`theta_eq_zero_iff_xi_dvd`](../Ainf.lean/50-not_p_dvd_tau-and-4-more.md#frag-b09f81ba) +9 more</sub>
+<sub>`frag:a629c802` · L83–120 · uses [`Ainf`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`mu`](../Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9), [`Witt.p_dvd_iff`](../Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-67fffd72), [`constantCoeff_mu_ne_zero`](../Ainf.lean/50-not_p_dvd_tau-and-4-more.md#frag-6d2f389a), [`dvd_of_forall_exists_sub_mem_span_pow`](../Ainf.lean/61-dvd_of_forall_exists_sub_mem_span_pow.md#frag-fc433b1d), [`Ainf.prime_p`](../Ainf.lean/58-tau_dvd_of_theta_frobEnd-and-1-more.md#frag-bbbbe592), [`Ainf.prime_xi`](../Ainf.lean/63-Ainf.prime_xi-and-1-more.md#frag-b7475a11), [`epsTilt`](../Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

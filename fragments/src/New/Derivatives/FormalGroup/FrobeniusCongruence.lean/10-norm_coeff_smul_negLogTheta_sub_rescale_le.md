@@ -39,6 +39,7 @@ content_hash: d168b7087dd5
 **Depends on:**
 - [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/08-negLogTheta.md#frag-39b5834e) · `src/Lib/CM/Integrality/LogTheta.lean`
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`piPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/02-piPrime.md#frag-68d7abc5) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`constantCoeff_negLogTheta`, `coeff_one_negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/09-constantCoeff_taylorVia_theta-and-5-more.md#frag-77a3ba83) · `src/Lib/CM/Integrality/LogTheta.lean`
 - [`norm_piPrime_mul_coeff_negLogTheta_le_one`](09-norm_piPrime_mul_coeff_negLogTheta_le_one.md#frag-0daf30ef)
@@ -65,7 +66,7 @@ lemma norm_coeff_smul_negLogTheta_sub_rescale_le (hp : chiK d p ≠ 1) {n : ℕ}
     ‖coeff n ((primeNorm d p : ℂ_[p]) • C.negLogTheta -
       rescale (ιₚ (piPrime d p)) C.negLogTheta)‖ ≤ ‖ιₚ (piPrime d p)‖ := by
 ```
-<sub>`frag:18201773` · L215–220 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/08-negLogTheta.md#frag-39b5834e), [`piPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/02-piPrime.md#frag-68d7abc5)</sub>
+<sub>`frag:18201773` · L215–220 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/08-negLogTheta.md#frag-39b5834e), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`piPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/02-piPrime.md#frag-68d7abc5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +103,7 @@ TODO(agent): one line saying what this block is.
       _ = ‖π‖ * (‖π‖ * ‖coeff (k + 2) C.negLogTheta‖) := by ring
       _ ≤ ‖π‖ := mul_le_of_le_one_right (norm_nonneg π) h_bound
 ```
-<sub>`frag:b8281ec2` · L222–238 · uses [`constantCoeff_negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/09-constantCoeff_taylorVia_theta-and-5-more.md#frag-77a3ba83), [`coeff_one_negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/09-constantCoeff_taylorVia_theta-and-5-more.md#frag-9c644ed3), [`piPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/02-piPrime.md#frag-68d7abc5), [`negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/08-negLogTheta.md#frag-39b5834e), [`norm_piPrime_mul_coeff_negLogTheta_le_one`](09-norm_piPrime_mul_coeff_negLogTheta_le_one.md#frag-0daf30ef), [`norm_primeNorm`](03-norm_primeNorm.md#frag-2ad1ef87), [`norm_piPrime_lt_one`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/18-norm_piPrime_lt_one.md#frag-28614247)</sub>
+<sub>`frag:b8281ec2` · L222–238 · uses [`constantCoeff_negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/09-constantCoeff_taylorVia_theta-and-5-more.md#frag-77a3ba83), [`coeff_one_negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/09-constantCoeff_taylorVia_theta-and-5-more.md#frag-9c644ed3), [`piPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/02-piPrime.md#frag-68d7abc5), [`negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/08-negLogTheta.md#frag-39b5834e), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`norm_piPrime_mul_coeff_negLogTheta_le_one`](09-norm_piPrime_mul_coeff_negLogTheta_le_one.md#frag-0daf30ef), [`norm_primeNorm`](03-norm_primeNorm.md#frag-2ad1ef87), [`norm_piPrime_lt_one`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/18-norm_piPrime_lt_one.md#frag-28614247)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

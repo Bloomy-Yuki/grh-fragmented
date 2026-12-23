@@ -40,8 +40,10 @@ content_hash: 44a2cf32dc24
 - [`FinPlace`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G`, `HasLevel`, `stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`_root_.New.Exchange.IsAutFunction`](../../SingularForms/CentreCoefficients.lean/02-_root_.New.Exchange.IsAutFunction.md#frag-2567dd8f) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.supportedOn`, `Gf.trivialOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`levi`](../../../Weil/MixedModel/IsotropicSplitting.lean/33-levi.md#frag-58054cbb) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Exchange.idemAdele`](../../../Adelic/Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
@@ -49,7 +51,6 @@ content_hash: 44a2cf32dc24
 - [`G.ext_adeleMatrix`, `G.continuous_iff`](../../../Adelic/Unitary/WeakApproximation.lean/03-G.ext_adeleMatrix-and-1-more.md#frag-70066ef5) · `src/Lib/Adelic/Unitary/WeakApproximation.lean`
 - [`G.adeleMatrix_mul`](../../../Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.componentOn_mem_supportedOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/12-Gf.atPlace_componentOn-and-2-more.md#frag-7fc2fdfc) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
-- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`New.Exchange.denseRange_rat_matrix_add`](../../../Adelic/Adeles/StrongApproximation.lean/27-New.Exchange.denseRange_rat_matrix_add.md#frag-cad3eda9) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`radicalElement_mem_Gamma`](../../../Weil/MixedModel/IsotropicSplitting.lean/55-radicalElement_mem_Gamma.md#frag-be7fb4b6) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`cutGL`](../../../General/LinearAlgebra/IntegralLattices.lean/08-cutGL.md#frag-ed70c3ae) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
@@ -65,7 +66,8 @@ content_hash: 44a2cf32dc24
 - [`Gf.exists_supportedOn_mul_trivialOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/13-Gf.exists_supportedOn_mul_trivialOn.md#frag-57d1760d) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`closurePart_radicalElement`](../../SingularForms/UnimodularCoefficients.lean/12-closurePart_radicalElement.md#frag-e85c6e48) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`thetaLarge_eq_apply_one_of_even_rank`](../../../../New/Determinant/Exchange/LargeTriple.lean/11-thetaLarge_eq_apply_one_of_even_rank.md#frag-00ff1b1c) · `src/New/Determinant/Exchange/LargeTriple.lean`
 <!-- /frag:links -->
 
 <a id="frag-867ae0ab"></a>
@@ -119,7 +121,7 @@ lemma New.Exchange.IsAutFunction.apply_eq_apply_one {S : Set (FinPlace E)}
       ∃ F : G E s₀ → ℂ, ∀ (t : GL Unit (𝔸 E)) (g : G E s₀), D (H.levi (t, g)) = F g) :
     ∀ g : G E s, D g = D 1 := by
 ```
-<sub>`frag:d9571890` · L155–173 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`_root_.New.Exchange.IsAutFunction`](../../SingularForms/CentreCoefficients.lean/02-_root_.New.Exchange.IsAutFunction.md#frag-2567dd8f), [`HasLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.trivialOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) +2 more</sub>
+<sub>`frag:d9571890` · L155–173 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`_root_.New.Exchange.IsAutFunction`](../../SingularForms/CentreCoefficients.lean/02-_root_.New.Exchange.IsAutFunction.md#frag-2567dd8f), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`HasLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.trivialOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -202,7 +204,7 @@ TODO(agent): one line saying what this block is.
 
 end EqualRankConstant
 ```
-<sub>`frag:0bee8a02` · L175–237 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`Exchange.idemAdele`](../../../Adelic/Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24), [`closurePart`](../../SingularForms/UnimodularCoefficients.lean/04-closureIntegers-and-1-more.md#frag-13f1673d), [`G.ext_adeleMatrix`](../../../Adelic/Unitary/WeakApproximation.lean/03-G.ext_adeleMatrix-and-1-more.md#frag-70066ef5), [`G.adeleMatrix_mul`](../../../Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949), [`Gf.componentOn_mem_supportedOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/12-Gf.atPlace_componentOn-and-2-more.md#frag-7fc2fdfc), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) +21 more</sub>
+<sub>`frag:0bee8a02` · L175–237 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`Exchange.idemAdele`](../../../Adelic/Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24), [`closurePart`](../../SingularForms/UnimodularCoefficients.lean/04-closureIntegers-and-1-more.md#frag-13f1673d), [`G.ext_adeleMatrix`](../../../Adelic/Unitary/WeakApproximation.lean/03-G.ext_adeleMatrix-and-1-more.md#frag-70066ef5), [`G.adeleMatrix_mul`](../../../Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949), [`Gf.componentOn_mem_supportedOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/12-Gf.atPlace_componentOn-and-2-more.md#frag-7fc2fdfc), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) +22 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

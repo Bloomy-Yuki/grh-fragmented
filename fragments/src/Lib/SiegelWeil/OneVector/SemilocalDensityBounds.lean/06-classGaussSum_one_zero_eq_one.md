@@ -39,6 +39,7 @@ content_hash: f5183f75ba65
 **Depends on:**
 - [`IsUnimodular`](../../../General/LinearAlgebra/IntegralLattices.lean/28-IsUnimodular.md#frag-980f5ac6) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`classGaussSum`](../ClassGaussSums.lean/02-classGaussSum.md#frag-a42189d9) · `src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`
 - [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`latticeMultiple`](../ResidueClasses.lean/02-latticeMultiple.md#frag-912412f3) · `src/Lib/SiegelWeil/OneVector/ResidueClasses.lean`
@@ -65,7 +66,7 @@ and `b` be integral, and recall that `classGaussSum J 1 0 α b` is the integral 
 lemma classGaussSum_one_zero_eq_one (hJ : IsUnimodular P.integers J) {α b : A} (hα : α ∈ P.integers)
     (hb : b ∈ P.integers) : classGaussSum J 1 0 α b = 1 := by
 ```
-<sub>`frag:c116ec27` · L185–189 · uses [`IsUnimodular`](../../../General/LinearAlgebra/IntegralLattices.lean/28-IsUnimodular.md#frag-980f5ac6), [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`classGaussSum`](../ClassGaussSums.lean/02-classGaussSum.md#frag-a42189d9)</sub>
+<sub>`frag:c116ec27` · L185–189 · uses [`IsUnimodular`](../../../General/LinearAlgebra/IntegralLattices.lean/28-IsUnimodular.md#frag-980f5ac6), [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`classGaussSum`](../ClassGaussSums.lean/02-classGaussSum.md#frag-a42189d9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
   rw [classGaussSum, setIntegral_congr_fun (isOpen_latticeMultiple 1).measurableSet h_phase]
   simp [Measure.real, volume_latticeMultiple]
 ```
-<sub>`frag:f9a3d503` · L191–200 · uses [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`latticeMultiple`](../ResidueClasses.lean/02-latticeMultiple.md#frag-912412f3), [`intVectors`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90), [`mem_latticeMultiple`](../ResidueClasses.lean/03-mem_latticeMultiple-and-2-more.md#frag-ac7f0fc0), [`classGaussSum`](../ClassGaussSums.lean/02-classGaussSum.md#frag-a42189d9), [`isOpen_latticeMultiple`](../ResidueClasses.lean/05-isCompact_residueClass-and-3-more.md#frag-fd70a505), [`volume_latticeMultiple`](../ResidueClasses.lean/05-isCompact_residueClass-and-3-more.md#frag-a6861810)</sub>
+<sub>`frag:f9a3d503` · L191–200 · uses [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`latticeMultiple`](../ResidueClasses.lean/02-latticeMultiple.md#frag-912412f3), [`intVectors`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90), [`mem_latticeMultiple`](../ResidueClasses.lean/03-mem_latticeMultiple-and-2-more.md#frag-ac7f0fc0), [`classGaussSum`](../ClassGaussSums.lean/02-classGaussSum.md#frag-a42189d9), [`isOpen_latticeMultiple`](../ResidueClasses.lean/05-isCompact_residueClass-and-3-more.md#frag-fd70a505) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

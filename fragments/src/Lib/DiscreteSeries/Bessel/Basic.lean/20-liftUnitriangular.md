@@ -38,6 +38,7 @@ content_hash: b30d2d97fd84
 **Depends on:**
 - [`UpperEntries`, `unitriangularMatrix`](12-actOnCols-and-2-more.md#frag-0864a458)
 - [`Shape.n`, `Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`, `definiteCols`, `zCol`, `isotropicCols`, `dualCols`](08-G1-and-9-more.md#frag-ad37fb22)
 - [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
@@ -84,7 +85,7 @@ def liftUnitriangular (x : UpperEntries 𝔰.n) : 𝔰.G₁ :=
       Matrix.sub_mul]
     module
 ```
-<sub>`frag:72214c26` · L489–509 · uses [`UpperEntries`](12-actOnCols-and-2-more.md#frag-0864a458), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`G₁`](08-G1-and-9-more.md#frag-ad37fb22), [`unitriangularMatrix`](12-actOnCols-and-2-more.md#frag-811bd6f8), [`Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00), [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`definiteCols`](08-G1-and-9-more.md#frag-0816a14b) +8 more</sub>
+<sub>`frag:72214c26` · L489–509 · uses [`UpperEntries`](12-actOnCols-and-2-more.md#frag-0864a458), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](08-G1-and-9-more.md#frag-ad37fb22), [`unitriangularMatrix`](12-actOnCols-and-2-more.md#frag-811bd6f8), [`Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00), [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

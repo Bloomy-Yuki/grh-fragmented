@@ -45,6 +45,23 @@ content_hash: 64ce6ea444f0
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`isCompact_setOf_le_ideleAbs_det`](../../../Adelic/Reduction/FiniteVolume.lean/03-isCompact_setOf_le_ideleAbs_det.md#frag-26e6d5c7) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
+- [`exists_compact_gram_entry`](../../../Adelic/Reduction/FiniteVolume.lean/04-exists_compact_gram_entry.md#frag-5239dee0) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
+- [`exists_isBoundedDualBasis`](../../../Adelic/Reduction/FiniteVolume.lean/10-exists_isBoundedDualBasis.md#frag-1714416e) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
+- [`Core.encard_hermitian_le`](../../../Adelic/Reduction/FiniteVolume.lean/14-Core.encard_hermitian_le.md#frag-43d6da6f) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
+- [`Space.lintegral_ne_top_of_le_encard_profileBases`](../../../Adelic/Reduction/FiniteVolume.lean/23-Space.lintegral_ne_top_of_le_encard_profileBases.md#frag-e6a76e45) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
+- [`Space.exists_encard_le_of_mem_profileBases`](../../../Adelic/Reduction/FiniteVolume.lean/24-Space.exists_encard_le_of_mem_profileBases.md#frag-1240f2e5) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
+- [`hasDerivAt_smear`](../../../DiscreteSeries/FlenstedJensen/RightDerivatives.lean/25-hasDerivAt_smear.md#frag-5f4b229c) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
+- [`lintegral_iSup_fibre_lt_top`](../../Measure/QuadricDisintegration.lean/28-lintegral_iSup_fibre_lt_top.md#frag-47b3a37a) · `src/Lib/General/Measure/QuadricDisintegration.lean`
+- [`instance : DiscreteTopology (classLattice g ⊥ Q)`](../../../Shimura/Uniformisation/AdelicFrames.lean/24-instance-DiscreteTopology-classLattice-g-Q.md#frag-e332e2cb) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`exists_zeroTerm_normalisedTorus_le`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/28-exists_zeroTerm_normalisedTorus_le.md#frag-fdc354bc) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`exists_siegel_set`](../../../SiegelWeil/Formula/WeilRange.lean/04-exists_siegel_set.md#frag-3ad3749d) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`exists_summable_zeroTerm_bound`](../../../SiegelWeil/Formula/WeilRange.lean/08-exists_summable_zeroTerm_bound.md#frag-0e932094) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`integral_thetaIntegral_lineRadical`](../../../SiegelWeil/Tower/ConstantTerm.lean/09-integral_thetaIntegral_lineRadical.md#frag-2c900a0d) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`isCocompact_ratBessel`](../../../Weil/Periods/BesselIntegral.lean/04-isCocompact_ratBessel.md#frag-4634a575) · `src/Lib/Weil/Periods/BesselIntegral.lean`
+- [`exists_isSchwartzVector_exchangeSection`](../../../../New/Determinant/Exchange/RealVectors.lean/17-exists_isSchwartzVector_exchangeSection.md#frag-53ce74ec) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`gauss_sum_sq_le`](../../../SiegelWeil/Mass.lean/17-gauss_sum_sq_le.md#frag-77e0223a) · `src/Lib/SiegelWeil/Mass.lean`
+- [`integrableOn_mul`](../../../Weil/MixedModel/SchwartzBruhat.lean/16-integrableOn_mul.md#frag-5a1b3791) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`continuous_lintegral_of_compact_support`](../../Measure/QuadricDisintegration.lean/06-continuous_lintegral_of_compact_support.md#frag-2dadc203) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`toAlgFormFun_mem_algForm`](../../../Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/07-toAlgFormFun_mem_algForm.md#frag-d67a35d5) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
 - [`realConv_typeKernel`](../../../Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/08-realConv_typeKernel.md#frag-0756237b) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`

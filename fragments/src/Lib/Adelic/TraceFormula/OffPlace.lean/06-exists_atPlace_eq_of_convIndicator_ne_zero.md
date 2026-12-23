@@ -37,10 +37,11 @@ content_hash: 1b87fed413b9
 **Source:** [`src/Lib/Adelic/TraceFormula/OffPlace.lean` L128–161](../../../../../../src/Lib/Adelic/TraceFormula/OffPlace.lean#L128-L161) · **File overview:** [OffPlace.lean](README.md)
 
 **Depends on:**
-- [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`spanOn`](../../../Shimura/HeckeTower/HeckeData.lean/02-spanOn.md#frag-45d16a39) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`convIndicator`](../TestFunction.lean/06-TestFunction.indicator-and-1-more.md#frag-400fd2fc) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -75,7 +76,7 @@ lemma exists_atPlace_eq_of_convIndicator_ne_zero
       (mapDomain (ofSplitPlace hv) u * mapDomain (offPlace hv) b)).1 g ≠ 0) :
     ∃ x ∈ S, ∃ k ∈ J, g.atPlace v = x * k := by
 ```
-<sub>`frag:791dca52` · L128–141 · uses [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`spanOn`](../../../Shimura/HeckeTower/HeckeData.lean/02-spanOn.md#frag-45d16a39), [`convIndicator`](../TestFunction.lean/06-TestFunction.indicator-and-1-more.md#frag-400fd2fc), [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`offPlace`](02-offPlace.md#frag-cf0b7606)</sub>
+<sub>`frag:791dca52` · L128–141 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`spanOn`](../../../Shimura/HeckeTower/HeckeData.lean/02-spanOn.md#frag-45d16a39), [`convIndicator`](../TestFunction.lean/06-TestFunction.indicator-and-1-more.md#frag-400fd2fc), [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +115,7 @@ TODO(agent): one line saying what this block is.
 
 end New
 ```
-<sub>`frag:f82f26c8` · L143–161 · uses [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`offPlace`](02-offPlace.md#frag-cf0b7606), [`convIndicator_single`](../TestFunction.lean/07-convIndicator_single.md#frag-490fd3bc)</sub>
+<sub>`frag:f82f26c8` · L143–161 · uses [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`offPlace`](02-offPlace.md#frag-cf0b7606), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`convIndicator_single`](../TestFunction.lean/07-convIndicator_single.md#frag-490fd3bc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

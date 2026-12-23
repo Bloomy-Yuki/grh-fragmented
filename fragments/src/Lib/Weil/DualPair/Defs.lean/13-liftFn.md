@@ -37,6 +37,7 @@ content_hash: 8219fe5186c1
 
 **Depends on:**
 - [`ResidueRing`, `places`, `reduction`](12-ResidueRing-and-5-more.md#frag-f4a26c32)
+- [`Modulus`](11-Modulus.md#frag-3acaf0aa)
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -73,6 +74,7 @@ content_hash: 8219fe5186c1
 - [`Exchange.exists_continuousLinearMap_eq_integral_kernel_mul_forms`](../../Seesaw.lean/24-Exchange.exists_continuousLinearMap_eq_integral_kernel_mul_f.md#frag-210acf19) · `src/Lib/Weil/Seesaw.lean`
 - [`exists_clm_eq_thetaIntegral_modDatum`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/19-exists_clm_eq_thetaIntegral_modDatum.md#frag-fbb585c9) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
 - [`exists_areMatched_modDatum_eq`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/26-exists_areMatched_modDatum_eq.md#frag-8ebf2085) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`liftFn_datum_point_inv_mul`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/06-liftFn_datum_point_inv_mul.md#frag-ed67dc14) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`dataInner_traceChar`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/05-dataInner_traceChar.md#frag-d5b46484) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 - [`sum_dataInner_traceChar_div_card`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/10-sum_dataInner_traceChar_div_card.md#frag-1c2a0771) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 - [`liftFn_charOfTamePart_det_eq_residueDatum`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/04-liftFn_charOfTamePart_det_eq_residueDatum.md#frag-1d5dd1f9) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
@@ -110,7 +112,7 @@ end Modulus
 
 end
 ```
-<sub>`frag:62711b29` · L268–283 · uses [`ResidueRing`](12-ResidueRing-and-5-more.md#frag-f4a26c32), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`places`](12-ResidueRing-and-5-more.md#frag-06262d03), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b)</sub>
+<sub>`frag:62711b29` · L268–283 · uses [`ResidueRing`](12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`places`](12-ResidueRing-and-5-more.md#frag-06262d03), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

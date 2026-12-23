@@ -38,6 +38,7 @@ content_hash: c4b201eb64bc
 
 **Depends on:**
 - [`proj`, `mulMu`](28-proj-and-1-more.md#frag-c87a9873)
+- [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`thickeningProj_surjective_and_ker_thetaGeneric`](12-thickeningProj_surjective_and_ker_thetaGeneric-and-1-more.md#frag-b01802df)
 - [`genericStructureMap`](04-EmbeddedInQpBar-and-2-more.md#frag-45999b30)
 - [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
@@ -73,7 +74,7 @@ where `μ = [ε] − 1`. The sequence `0 → R[1/p] → W(R♭)[1/p] / (ker θ)�
 lemma exact_mulMu_proj :
     Surjective (proj c) ∧ Function.Injective (mulMu c) ∧ Exact (mulMu c) (proj c) := by
 ```
-<sub>`frag:fb0a2699` · L490–496 · uses [`proj`](28-proj-and-1-more.md#frag-c87a9873), [`mulMu`](28-proj-and-1-more.md#frag-47675fff)</sub>
+<sub>`frag:fb0a2699` · L490–496 · uses [`proj`](28-proj-and-1-more.md#frag-c87a9873), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`mulMu`](28-proj-and-1-more.md#frag-47675fff)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +132,7 @@ TODO(agent): one line saying what this block is.
     rw [← ha]
     exact proj_mulMu c a
 ```
-<sub>`frag:106c1e15` · L498–535 · uses [`thickeningProj_surjective_and_ker_thetaGeneric`](12-thickeningProj_surjective_and_ker_thetaGeneric-and-1-more.md#frag-b01802df), [`genericStructureMap`](04-EmbeddedInQpBar-and-2-more.md#frag-45999b30), [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`GenericRing`](02-GenericRing.md#frag-0114f308), [`mulMu`](28-proj-and-1-more.md#frag-47675fff), [`thetaGeneric`](06-instance-IsScalarTower-OC-C_-p-c.GenericRing-and-1-more.md#frag-3c6229a4), [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) +7 more</sub>
+<sub>`frag:106c1e15` · L498–535 · uses [`thickeningProj_surjective_and_ker_thetaGeneric`](12-thickeningProj_surjective_and_ker_thetaGeneric-and-1-more.md#frag-b01802df), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`genericStructureMap`](04-EmbeddedInQpBar-and-2-more.md#frag-45999b30), [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`GenericRing`](02-GenericRing.md#frag-0114f308), [`mulMu`](28-proj-and-1-more.md#frag-47675fff), [`thetaGeneric`](06-instance-IsScalarTower-OC-C_-p-c.GenericRing-and-1-more.md#frag-3c6229a4) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

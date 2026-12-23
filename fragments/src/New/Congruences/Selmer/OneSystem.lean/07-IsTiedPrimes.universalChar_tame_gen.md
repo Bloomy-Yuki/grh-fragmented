@@ -38,6 +38,9 @@ content_hash: 069ef308d4aa
 
 **Depends on:**
 - [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`universalChar`](03-universalChar.md#frag-c545f587)
 - [`idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`IsTiedPrimes.universalChar_eq_one_add_X`](05-IsTiedPrimes.universalChar_eq_one_add_X.md#frag-431cb70e)
@@ -71,7 +74,7 @@ lemma IsTiedPrimes.universalChar_tame_gen (hJ : IsTiedPrimes ℓ S₀ V W N P₀
 
 end UniversalTwist
 ```
-<sub>`frag:0bcc469d` · L133–146 · uses [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d), [`universalChar`](03-universalChar.md#frag-c545f587), [`idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24), [`IsTiedPrimes.universalChar_eq_one_add_X`](05-IsTiedPrimes.universalChar_eq_one_add_X.md#frag-431cb70e), [`IsTiedPrimes.character_tameGenerator_eq_ite`](../SelmerData.lean/17-IsTiedPrimes.character_tameGenerator_eq_ite.md#frag-323cddf2)</sub>
+<sub>`frag:0bcc469d` · L133–146 · uses [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`universalChar`](03-universalChar.md#frag-c545f587), [`idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24), [`IsTiedPrimes.universalChar_eq_one_add_X`](05-IsTiedPrimes.universalChar_eq_one_add_X.md#frag-431cb70e), [`IsTiedPrimes.character_tameGenerator_eq_ite`](../SelmerData.lean/17-IsTiedPrimes.character_tameGenerator_eq_ite.md#frag-323cddf2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

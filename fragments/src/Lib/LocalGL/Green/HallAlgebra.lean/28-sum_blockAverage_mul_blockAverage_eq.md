@@ -37,9 +37,9 @@ content_hash: aa2b1f2ae1b5
 **Source:** [`src/Lib/LocalGL/Green/HallAlgebra.lean` L663–679](../../../../../../src/Lib/LocalGL/Green/HallAlgebra.lean#L663-L679) · **File overview:** [HallAlgebra.lean](README.md)
 
 **Depends on:**
-- [`StableSubspace`](04-StableSubspace-and-3-more.md#frag-3000f6fc)
+- [`StableSubspace`, `StableSubspace.endOnSub`, `StableSubspace.endOnQuot`](04-StableSubspace-and-3-more.md#frag-3000f6fc)
 - [`blockAverage`](25-blockAverage-and-7-more.md#frag-6b99b793)
-- [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc)
+- [`Hall`, `simClassOf`](02-SimClass-and-2-more.md#frag-875e0b31)
 - [`blockTriangularEnd`](11-blockTriangularEnd-and-2-more.md#frag-bbfa9756)
 - [`Hall.mul_simClassOf`](18-Hall.mul_simClassOf.md#frag-3cbbfef6)
 - [`blockAverage_simClassOf`](26-blockAverage_simClassOf.md#frag-e7e0e014)
@@ -76,7 +76,7 @@ private lemma sum_blockAverage_mul_blockAverage_eq :
   simp [mul_simClassOf, blockAverage_simClassOf, finMean_eq, finsum_eq_sum_of_fintype,
     div_mul_div_comm, ← Nat.cast_mul, sum_mul_sum, ← sum_prod_type']
 ```
-<sub>`frag:03a74632` · L663–679 · uses [`StableSubspace`](04-StableSubspace-and-3-more.md#frag-3000f6fc), [`blockAverage`](25-blockAverage-and-7-more.md#frag-6b99b793), [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc), [`blockTriangularEnd`](11-blockTriangularEnd-and-2-more.md#frag-bbfa9756), [`Hall.mul_simClassOf`](18-Hall.mul_simClassOf.md#frag-3cbbfef6), [`blockAverage_simClassOf`](26-blockAverage_simClassOf.md#frag-e7e0e014), [`finMean_eq`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-dc924eeb)</sub>
+<sub>`frag:03a74632` · L663–679 · uses [`StableSubspace`](04-StableSubspace-and-3-more.md#frag-3000f6fc), [`blockAverage`](25-blockAverage-and-7-more.md#frag-6b99b793), [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31), [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc), [`StableSubspace.endOnSub`](04-StableSubspace-and-3-more.md#frag-f362731e), [`StableSubspace.endOnQuot`](04-StableSubspace-and-3-more.md#frag-238654b1), [`blockTriangularEnd`](11-blockTriangularEnd-and-2-more.md#frag-bbfa9756), [`Hall.mul_simClassOf`](18-Hall.mul_simClassOf.md#frag-3cbbfef6) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

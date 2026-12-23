@@ -42,6 +42,7 @@ content_hash: 16b96ab29801
 - [`galoisGf`, `baseChangeGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-986e42fa) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`twistedNorm`](../Defs.lean/02-twistedNorm.md#frag-36398821) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
+- [`embFin`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`New.IsMatchingRoots.commute_inv`, `New.IsMatchingRoots.semiconjBy_inv`, `New.IsMatchingRoots.commute_map`, `New.IsMatchingRoots.twistedNorm_inv`](20-New.IsMatchingRoots.commute_inv-and-3-more.md#frag-673c3b87)
@@ -91,7 +92,7 @@ private structure New.IsMatchingRoots (σ : Gal(E'/E)) (K : Subgroup (Gf E' n)) 
         ∀ δ' : Gf E' n, twistedNorm (galoisGf σ) (finrank E E') δ' = y⁻¹ * e ν * y → φ δ' ≠ 0 →
           (y⁻¹ * r * y)⁻¹ * δ' ∈ K
 ```
-<sub>`frag:ea6f7a4c` · L636–665 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`galoisGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-986e42fa), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`twistedNorm`](../Defs.lean/02-twistedNorm.md#frag-36398821), [`baseChangeGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-f36b2956)</sub>
+<sub>`frag:ea6f7a4c` · L636–665 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`galoisGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-986e42fa), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`twistedNorm`](../Defs.lean/02-twistedNorm.md#frag-36398821), [`baseChangeGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-f36b2956), [`embFin`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,9 +37,12 @@ content_hash: 7fa032445840
 
 **Depends on:**
 - [`Comparison.IsBijective`](../../../Cohomology/Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`Comparison`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`freeAbMap`](../../../Cohomology/Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
+- [`HasCrysComparison`](../../../PadicComparison/Crystalline/ComparisonMap.lean/10-HasCrysComparison.md#frag-e438270e) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`Comparison.IsBijective.isBijectiveOn_of_compatibleRoots`](../../../PadicComparison/Crystalline/ComparisonMap.lean/23-Comparison.IsBijective.isBijectiveOn_of_compatibleRoots.md#frag-4d89c331) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 <!-- /frag:links -->
 
@@ -57,7 +60,7 @@ content_hash: 7fa032445840
 abbrev Comparison.IsBijectiveOn (P : D ⥤ Type 1) : Prop :=
   c.IsBijective (freeAbMap (Y := ψ ⋙ P) (whiskerRight η P))
 ```
-<sub>`frag:db3aded2` · L1137–1140 · uses [`Comparison.IsBijective`](../../../Cohomology/Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048), [`freeAbMap`](../../../Cohomology/Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b)</sub>
+<sub>`frag:db3aded2` · L1137–1140 · uses [`Comparison.IsBijective`](../../../Cohomology/Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048), [`Comparison`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`freeAbMap`](../../../Cohomology/Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

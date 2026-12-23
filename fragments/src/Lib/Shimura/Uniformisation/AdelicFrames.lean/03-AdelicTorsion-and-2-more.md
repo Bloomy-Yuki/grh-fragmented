@@ -83,8 +83,13 @@ content_hash: 3649923c0e29
 - [`PEL.rTorsion`, `ratLift`](../../ThetaModuli/PELThetaTori.lean/19-PEL.rTorsion-and-1-more.md#frag-ae80091c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`frameTorsionClass_ratLift`](../../ThetaModuli/PELThetaTori.lean/20-frameTorsionClass_ratLift.md#frag-1c20fd81) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`latticeOver`, `torsionLift`](../../ThetaModuli/PELThetaTori.lean/23-latticeOver-and-4-more.md#frag-e472a704) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`mem_latticeOver`, `latticeOver_mono`](../../ThetaModuli/PELThetaTori.lean/24-torsionLift_zero-and-2-more.md#frag-77c51333) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`dualLattice_inf_latticeOver_top`](../../ThetaModuli/PELThetaTori.lean/25-dualLattice_inf_latticeOver_top.md#frag-81a8d4fe) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`intAction_mem_periodLattice`](../../ThetaModuli/PELThetaTori.lean/26-intAction_mem_periodLattice.md#frag-5f1e9a64) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`toAddSubgroup_latticeOver`](../../ThetaModuli/PELThetaTori.lean/28-toAddSubgroup_latticeOver-and-2-more.md#frag-aaf64f95) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`nsmul_mem_latticeOver`](../../ThetaModuli/PELThetaTori.lean/27-nsmul_mem_latticeOver.md#frag-ebb557fb) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`toAddSubgroup_latticeOver`, `relIndex_latticeOver`](../../ThetaModuli/PELThetaTori.lean/28-toAddSubgroup_latticeOver-and-2-more.md#frag-aaf64f95) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`intAction_rescaledBeta_mem_latticeOver`](../../ThetaModuli/PELThetaTori.lean/29-intAction_rescaledBeta_mem_latticeOver.md#frag-2a834d75) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`dualLattice_le_latticeOver_top`](../../ThetaModuli/PELThetaTori.lean/33-dualLattice_le_latticeOver_top.md#frag-bb8241fe) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`thetaCoord_eq_normalizedShift`](../../ThetaModuli/PELThetaTori.lean/48-thetaCoord_eq_normalizedShift.md#frag-93fb9d04) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`FullLevelStructure`](../../ThetaModuli/ThetaFamilyRigidity.lean/19-FullLevelStructure.md#frag-07368d3f) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`FullLevelStructure.exists_isTranslationLift`](../../ThetaModuli/ThetaFamilyRigidity.lean/25-FullLevelStructure.exists_isTranslationLift.md#frag-67ebecbd) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
@@ -95,7 +100,7 @@ content_hash: 3649923c0e29
 - [`torsionClass_induction`, `exists_nsmul_adelicTorsion_eq_zero`, `isOpen_preimage_torsionClass`](12-torsionClass_eq_iff-and-4-more.md#frag-0a67cecc)
 - [`frameTorsionClass`](16-cmEmbedding-and-4-more.md#frag-9628e243)
 - [`classLattice`](17-classLattice.md#frag-8b652a7f)
-- [`toRealVectors_injective`](21-ker_frameTorsionClass_one-and-6-more.md#frag-cb59777e)
+- [`toRealVectors_injective`, `mem_classLattice`](21-ker_frameTorsionClass_one-and-6-more.md#frag-cb59777e)
 - [`realVecAction_mem_frameLattice`](22-realVecAction_mem_frameLattice.md#frag-220f3188)
 - [`New.Variety.exists_matrix_torsionClass_eq`](32-New.Variety.exists_matrix_torsionClass_eq.md#frag-6bbafc07)
 - [`exists_matrix_torsionPoint_eq_expMap`](../ModelExists.lean/07-exists_matrix_torsionPoint_eq_expMap.md#frag-1bd62e3b) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
@@ -226,7 +231,7 @@ for some unit ε of Ẑ. -/
 @[simp]
 abbrev IsScalarFrame (c : ℚ) : Prop := 0 < c ∧ IsFrameFor ((c : E) • 1) x
 ```
-<sub>`frag:f4b3b7c6` · L95–98 · uses [`IsFrameFor`](#frag-a7f08d46)</sub>
+<sub>`frag:f4b3b7c6` · L95–98 · uses [`IsFrameFor`](#frag-a7f08d46), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

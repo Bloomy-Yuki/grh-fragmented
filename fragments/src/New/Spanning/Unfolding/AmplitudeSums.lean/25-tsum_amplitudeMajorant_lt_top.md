@@ -38,8 +38,11 @@ content_hash: 461462f83673
 
 **Depends on:**
 - [`G`, `Classes`, `ResidueGL`, `BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`amplitudeMajorant`](../Setup.lean/28-amplitude-and-2-more.md#frag-c32711a0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76) · `src/New/Spanning/Bessel/Basic.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`le_scaledBesselLengthProd_pow_mul`](23-le_scaledBesselLengthProd_pow_mul.md#frag-9e3ea961)
 - [`pow_mul_prod_enorm_le_majorant`](16-pow_mul_prod_enorm_le_majorant.md#frag-4410fcd8)
@@ -96,7 +99,7 @@ for all classes `d`. The sum of the integrals `∫ β_c(y) β_d(γ⁻¹ y) ‖W(
 theorem tsum_amplitudeMajorant_lt_top (T : Set (S.G E)) (c : S.Classes) (s : S.ResidueGL) :
     ∑' (d : S.Classes) (γ : ↥(T ∩ S.termsOver c s d)), S.amplitudeMajorant side c d γ < ∞ := by
 ```
-<sub>`frag:8d3eea65` · L615–619 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`amplitudeMajorant`](../Setup.lean/28-amplitude-and-2-more.md#frag-c32711a0)</sub>
+<sub>`frag:8d3eea65` · L615–619 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`amplitudeMajorant`](../Setup.lean/28-amplitude-and-2-more.md#frag-c32711a0), [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -135,7 +138,7 @@ TODO(agent): one line saying what this block is.
       tsum_lintegral_classCutoff_mul_majorant_le T c s hw
     _ < ∞ := by finiteness
 ```
-<sub>`frag:2b837d19` · L621–639 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`le_scaledBesselLengthProd_pow_mul`](23-le_scaledBesselLengthProd_pow_mul.md#frag-9e3ea961), [`pow_mul_prod_enorm_le_majorant`](16-pow_mul_prod_enorm_le_majorant.md#frag-4410fcd8), [`scaledBesselLengthProd`](11-scaledBesselLengthProd.md#frag-bebabf3e), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`pow_mul_prod_enorm_le_bound`](17-pow_mul_prod_enorm_le_bound.md#frag-868641c0), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) +8 more</sub>
+<sub>`frag:2b837d19` · L621–639 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`le_scaledBesselLengthProd_pow_mul`](23-le_scaledBesselLengthProd_pow_mul.md#frag-9e3ea961), [`pow_mul_prod_enorm_le_majorant`](16-pow_mul_prod_enorm_le_majorant.md#frag-4410fcd8), [`scaledBesselLengthProd`](11-scaledBesselLengthProd.md#frag-bebabf3e), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

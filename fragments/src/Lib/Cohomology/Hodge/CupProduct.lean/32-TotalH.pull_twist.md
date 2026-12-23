@@ -40,7 +40,7 @@ content_hash: 1353eeb34562
 - [`Comparison`, `Comparison.pull`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`H`, `restrictAlong`, `H.map`, `H.push`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`pullbackAlong`, `homClass`](17-homClass-and-1-more.md#frag-e49404c1)
-- [`map`](13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0)
+- [`map`, `_root_.CategoryTheory.Abelian.Ext.toTotalH`](13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0)
 - [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8)
 - [`pull_whiskerRight`](../../Etale/Basic.lean/40-pull_whiskerRight.md#frag-f2e29263) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`map_def`](14-map_def-and-1-more.md#frag-c0fc2302)
@@ -99,7 +99,7 @@ TODO(agent): one line saying what this block is.
     mapExactFunctor_comp, mapExactFunctor_mk₀, mapExactFunctor_mapExactFunctor] using! congrArg
     toTotalH h_move.symm
 ```
-<sub>`frag:ba9b8437` · L563–569 · uses [`Comparison.pull`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7), [`pull_whiskerRight`](../../Etale/Basic.lean/40-pull_whiskerRight.md#frag-f2e29263), [`map_def`](14-map_def-and-1-more.md#frag-c0fc2302), [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`H.push`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-ff6e04ec), [`mapExactFunctor_mapExactFunctor`](../../Etale/Basic.lean/31-mapExactFunctor_mapExactFunctor.md#frag-ce9a3a00)</sub>
+<sub>`frag:ba9b8437` · L563–569 · uses [`Comparison.pull`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7), [`Comparison`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`pull_whiskerRight`](../../Etale/Basic.lean/40-pull_whiskerRight.md#frag-f2e29263), [`map_def`](14-map_def-and-1-more.md#frag-c0fc2302), [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`H.push`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-ff6e04ec), [`mapExactFunctor_mapExactFunctor`](../../Etale/Basic.lean/31-mapExactFunctor_mapExactFunctor.md#frag-ce9a3a00) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

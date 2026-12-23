@@ -40,10 +40,11 @@ content_hash: 3af4a68a686f
 **Source:** [`src/Lib/Weil/DualPair/HolomorphicData.lean` L241–269](../../../../../../src/Lib/Weil/DualPair/HolomorphicData.lean#L241-L269) · **File overview:** [HolomorphicData.lean](README.md)
 
 **Depends on:**
+- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`rapidOfLevel`](02-traceChar-and-4-more.md#frag-bfc3b732)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`principalLevel`](../../../Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
-- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsRapid`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/09-IsRapid.md#frag-a293c3ff) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 
 **Used by:**
@@ -71,7 +72,7 @@ lemma mem_rapidOfLevel_iff : F ∈ rapidOfLevel V a ↔
     F ∈ V.rapidFunctions ∧ ∀ k ∈ principalLevel n a, ∀ g : G E s, F (g * (1, k)) = F g :=
   and_congr_right' ⟨fun h k hk g ↦ congrFun (h ⟨k, hk⟩) g, fun h k ↦ funext (h k k.prop)⟩
 ```
-<sub>`frag:23b14648` · L241–245 · uses [`rapidOfLevel`](02-traceChar-and-4-more.md#frag-bfc3b732), [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59), [`principalLevel`](../../../Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba)</sub>
+<sub>`frag:23b14648` · L241–245 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`rapidOfLevel`](02-traceChar-and-4-more.md#frag-bfc3b732), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59), [`principalLevel`](../../../Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ lemma apply_mul_of_mem_rapidOfLevel (hF : F ∈ rapidOfLevel V a) :
     ∀ k ∈ principalLevel n a, ∀ g : G E s, F (g * (1, k)) = F g :=
   (mem_rapidOfLevel_iff.mp hF).2
 ```
-<sub>`frag:c7c678f0` · L248–252 · uses [`rapidOfLevel`](02-traceChar-and-4-more.md#frag-bfc3b732), [`principalLevel`](../../../Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`mem_rapidOfLevel_iff`](#frag-23b14648)</sub>
+<sub>`frag:c7c678f0` · L248–252 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`rapidOfLevel`](02-traceChar-and-4-more.md#frag-bfc3b732), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`principalLevel`](../../../Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`mem_rapidOfLevel_iff`](#frag-23b14648)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +122,7 @@ lemma star_mem_rapidOfLevel (hF : F ∈ rapidOfLevel V a) : star F ∈ rapidOfLe
   exact mem_rapidOfLevel_iff.mpr
     ⟨⟨aut.conj, by simpa [IsRapid] using rapid⟩, fun k hk g ↦ by simp [invariant k hk]⟩
 ```
-<sub>`frag:27517034` · L255–259 · uses [`rapidOfLevel`](02-traceChar-and-4-more.md#frag-bfc3b732), [`mem_rapidOfLevel_iff`](#frag-23b14648), [`IsRapid`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/09-IsRapid.md#frag-a293c3ff)</sub>
+<sub>`frag:27517034` · L255–259 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`rapidOfLevel`](02-traceChar-and-4-more.md#frag-bfc3b732), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`mem_rapidOfLevel_iff`](#frag-23b14648), [`IsRapid`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/09-IsRapid.md#frag-a293c3ff)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -149,7 +150,7 @@ lemma mul_sum_mem_rapidOfLevel {ι : Type*} [Fintype ι] {f : ι → G E s → �
     funext fun x ↦ by simp [mul_sum, mul_left_comm]
   simpa only [h_eq] using sum_smul_mem _ c fun i _ ↦ h_mul i
 ```
-<sub>`frag:8d884f59` · L262–269 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`rapidOfLevel`](02-traceChar-and-4-more.md#frag-bfc3b732)</sub>
+<sub>`frag:8d884f59` · L262–269 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`rapidOfLevel`](02-traceChar-and-4-more.md#frag-bfc3b732), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,7 +36,7 @@ content_hash: 0fceb4b5e50a
 **Source:** [`src/Lib/DiscreteSeries/Character/FormalDegree.lean` L321–324](../../../../../../src/Lib/DiscreteSeries/Character/FormalDegree.lean#L321-L324) · **File overview:** [FormalDegree.lean](README.md)
 
 **Depends on:**
-- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`, `compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`paramAddRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
@@ -61,7 +61,7 @@ is `paramAddRho l` plus the vector that counts, at `i`, the entries of `l` above
 def numeratorExponent {ε : n → ℤˣ} (l : HCParam ε) : n → ℤ :=
   paramAddRho l + (-l).compactForm.lowerCount Eq
 ```
-<sub>`frag:39374a81` · L321–324 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`paramAddRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685)</sub>
+<sub>`frag:39374a81` · L321–324 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`paramAddRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-64577e40)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

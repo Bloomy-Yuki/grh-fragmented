@@ -39,6 +39,7 @@ content_hash: 2e1dbd327ceb
 **Depends on:**
 - [`levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`descentResidueLevel`](../../../UpperBound/Objects/AuxiliaryPair.lean/05-descentResidueLevel.md#frag-f1337d75) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`relIndex_levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/27-relIndex_levelOf.md#frag-fd788cd7) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
@@ -78,7 +79,7 @@ lemma LValueData.relIndex_descentResidueLevel :
     X.index_rangeParabolic_incl,
     X.index_stabilizer_inclMatrix_col, card_ResField]
 ```
-<sub>`frag:f3623388` · L343–359 · uses [`levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`descentResidueLevel`](../../../UpperBound/Objects/AuxiliaryPair.lean/05-descentResidueLevel.md#frag-f1337d75), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`relIndex_levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/27-relIndex_levelOf.md#frag-fd788cd7), [`New.Seesaw.index_pi_univ`](../../../../Lib/General/Groups/IndexOfProduct.lean/02-New.Seesaw.index_pi_univ.md#frag-40fa4fb5), [`LValueData.index_rangeParabolic_incl`](10-LValueData.index_rangeParabolic_incl.md#frag-99c9f313), [`LValueData.index_stabilizer_inclMatrix_col`](11-LValueData.index_stabilizer_inclMatrix_col.md#frag-98c95528) +1 more</sub>
+<sub>`frag:f3623388` · L343–359 · uses [`levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e), [`descentResidueLevel`](../../../UpperBound/Objects/AuxiliaryPair.lean/05-descentResidueLevel.md#frag-f1337d75), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`relIndex_levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/27-relIndex_levelOf.md#frag-fd788cd7), [`New.Seesaw.index_pi_univ`](../../../../Lib/General/Groups/IndexOfProduct.lean/02-New.Seesaw.index_pi_univ.md#frag-40fa4fb5), [`LValueData.index_rangeParabolic_incl`](10-LValueData.index_rangeParabolic_incl.md#frag-99c9f313) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

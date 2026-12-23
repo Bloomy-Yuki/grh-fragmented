@@ -39,6 +39,7 @@ content_hash: 681e428bcc9f
 **Depends on:**
 - [`IsUnimodularHaar`](03-IsUnimodularHaar.md#frag-f5d81281)
 - [`_root_.New.Shape.besselHaar₀`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`mem_besselU0_iff_apply`](02-mem_besselU0_iff_apply-and-1-more.md#frag-a95bcd53)
 - [`isFreeEntry₀_iff_level`](08-continuous_unipotentOf-and-3-more.md#frag-c88edecd)
 - [`besselS_le_normalizer_besselU0`](../../Bruhat/FloorMeasures.lean/14-besselS_le_normalizer_besselU0.md#frag-78cad825) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
@@ -64,7 +65,7 @@ instance isUnimodularHaar_besselHaar₀ : IsUnimodularHaar 𝔰.besselHaar₀ :=
   .of_freeEntries mem_besselU0_iff_apply isFreeEntry₀_iff_level besselS_le_normalizer_besselU0
     inf_le_left injective_freeEntries_besselU0 measurePreserving_freeEntries_besselHaar₀
 ```
-<sub>`frag:ce337fbc` · L526–530 · uses [`IsUnimodularHaar`](03-IsUnimodularHaar.md#frag-f5d81281), [`_root_.New.Shape.besselHaar₀`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b), [`mem_besselU0_iff_apply`](02-mem_besselU0_iff_apply-and-1-more.md#frag-a95bcd53), [`isFreeEntry₀_iff_level`](08-continuous_unipotentOf-and-3-more.md#frag-c88edecd), [`besselS_le_normalizer_besselU0`](../../Bruhat/FloorMeasures.lean/14-besselS_le_normalizer_besselU0.md#frag-78cad825), [`injective_freeEntries_besselU0`](12-injective_freeEntries_besselU0.md#frag-e0527302), [`measurePreserving_freeEntries_besselHaar₀`](13-measurePreserving_freeEntries_besselHaar0.md#frag-560412fa)</sub>
+<sub>`frag:ce337fbc` · L526–530 · uses [`IsUnimodularHaar`](03-IsUnimodularHaar.md#frag-f5d81281), [`_root_.New.Shape.besselHaar₀`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`mem_besselU0_iff_apply`](02-mem_besselU0_iff_apply-and-1-more.md#frag-a95bcd53), [`isFreeEntry₀_iff_level`](08-continuous_unipotentOf-and-3-more.md#frag-c88edecd), [`besselS_le_normalizer_besselU0`](../../Bruhat/FloorMeasures.lean/14-besselS_le_normalizer_besselU0.md#frag-78cad825), [`injective_freeEntries_besselU0`](12-injective_freeEntries_besselU0.md#frag-e0527302), [`measurePreserving_freeEntries_besselHaar₀`](13-measurePreserving_freeEntries_besselHaar0.md#frag-560412fa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

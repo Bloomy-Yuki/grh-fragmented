@@ -36,6 +36,8 @@ content_hash: 8f86b100cb53
 **Source:** [`src/New/Determinant/Chain/TriangleLifts.lean` L707–720](../../../../../../src/New/Determinant/Chain/TriangleLifts.lean#L707-L720) · **File overview:** [TriangleLifts.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`EdgePoly`, `IsReversedPair`](29-triangleKernel-and-8-more.md#frag-b152d37c)
 - [`isEdgeFamily_of_paramsCorrespond`](../../../../Lib/Weil/Seesaw.lean/06-isEdgeFamily_of_paramsCorrespond.md#frag-e80d72bc) · `src/Lib/Weil/Seesaw.lean`
 - [`paramsCorrespond_leftPair`](../../../UpperBound/Objects/Parameters.lean/49-paramsCorrespond_leftPair.md#frag-03d72558) · `src/New/UpperBound/Objects/Parameters.lean`
@@ -68,7 +70,7 @@ end TriangleArrows
 
 end
 ```
-<sub>`frag:d1590c52` · L707–720 · uses [`EdgePoly`](29-triangleKernel-and-8-more.md#frag-b152d37c), [`IsReversedPair`](29-triangleKernel-and-8-more.md#frag-87f88d8f), [`isEdgeFamily_of_paramsCorrespond`](../../../../Lib/Weil/Seesaw.lean/06-isEdgeFamily_of_paramsCorrespond.md#frag-e80d72bc), [`paramsCorrespond_leftPair`](../../../UpperBound/Objects/Parameters.lean/49-paramsCorrespond_leftPair.md#frag-03d72558)</sub>
+<sub>`frag:d1590c52` · L707–720 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`EdgePoly`](29-triangleKernel-and-8-more.md#frag-b152d37c), [`IsReversedPair`](29-triangleKernel-and-8-more.md#frag-87f88d8f), [`isEdgeFamily_of_paramsCorrespond`](../../../../Lib/Weil/Seesaw.lean/06-isEdgeFamily_of_paramsCorrespond.md#frag-e80d72bc), [`paramsCorrespond_leftPair`](../../../UpperBound/Objects/Parameters.lean/49-paramsCorrespond_leftPair.md#frag-03d72558)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

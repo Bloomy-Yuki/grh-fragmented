@@ -38,6 +38,8 @@ content_hash: db6a6f1cf1dd
 
 **Depends on:**
 - [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Letter.IsKillingCut`](07-Letter.IsKillingCut.md#frag-35e69e95)
 - [`KummerChart.differentBound`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-2cc6cf63) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 
@@ -61,7 +63,7 @@ lemma Letter.IsKillingCut.shift_eq_zero_or_lt {i : k.Letter} {s β : k.Letter �
   obtain h_zero | ⟨h_lt, ⟨-, -, h_diff⟩⟩ := h_cut
   exacts [.inl h_zero, .inr ⟨h_lt, h_diff⟩]
 ```
-<sub>`frag:d5194edd` · L176–181 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`Letter.IsKillingCut`](07-Letter.IsKillingCut.md#frag-35e69e95), [`KummerChart.differentBound`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-2cc6cf63)</sub>
+<sub>`frag:d5194edd` · L176–181 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Letter.IsKillingCut`](07-Letter.IsKillingCut.md#frag-35e69e95), [`KummerChart.differentBound`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-2cc6cf63)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

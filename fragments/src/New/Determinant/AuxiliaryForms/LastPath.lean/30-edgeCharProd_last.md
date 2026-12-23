@@ -37,6 +37,9 @@ content_hash: c11829555d88
 
 **Depends on:**
 - [`NodeFamily`, `edgeCharProd`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e6a71a7f) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`last`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-30a3e58d) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
 - [`rowEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-5918b066) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`edges_last`](29-edges_last.md#frag-55bb4832)
@@ -63,7 +66,7 @@ lemma edgeCharProd_last (g : NodeFamily ϑ) : edgeCharProd g (TwoGridPath.last D
   rw [edges_last, prod_union (by simp [disjoint_left]), prod_image (h_inj false),
     prod_image (h_inj true), Fintype.prod_bool, mul_comm]
 ```
-<sub>`frag:c9e8a196` · L752–759 · uses [`NodeFamily`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e6a71a7f), [`edgeCharProd`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-bc13f864), [`last`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-30a3e58d), [`rowEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-5918b066), [`edges_last`](29-edges_last.md#frag-55bb4832)</sub>
+<sub>`frag:c9e8a196` · L752–759 · uses [`NodeFamily`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e6a71a7f), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`edgeCharProd`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-bc13f864), [`last`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-30a3e58d), [`rowEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-5918b066), [`edges_last`](29-edges_last.md#frag-55bb4832)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

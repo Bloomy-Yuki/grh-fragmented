@@ -39,6 +39,9 @@ content_hash: f3cf19da03f8
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`subframeIndices`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-76a01a96) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`commonIsotropic`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b) · `src/New/Spanning/Unfolding/Link.lean`
 - [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -77,7 +80,7 @@ theorem HasCellRank.linearIndependent_mkQ_frameImage_one_and_sup_eq [HasPrimitiv
     colSpan ((frameImage 1).submatrix id ((↑) : subframeIndices j → Fin (𝔰.ϱ + 1))) ⊔
       commonIsotropic γ = colSpan (frameImage 1) := by
 ```
-<sub>`frag:cc36e6d5` · L216–228 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`subframeIndices`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-76a01a96), [`commonIsotropic`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78)</sub>
+<sub>`frag:cc36e6d5` · L216–228 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`subframeIndices`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-76a01a96), [`commonIsotropic`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +107,7 @@ TODO(agent): one line saying what this block is.
   exact linearIndependent_mkQ_col_and_colSpan_sup_eq (commonIsotropic_le_colSpan_frameImage_one γ)
     h_zero (hγ.exists_mem_commonIsotropic hγ.flagSpan_one_sup_commonIsotropic)
 ```
-<sub>`frag:cd1cf147` · L230–236 · uses [`subframeIndices`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-76a01a96), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`commonIsotropic`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`HasCellRank.inv`](../BorderedDeterminant.lean/25-HasCellRank.inv.md#frag-12408d4e), [`frameImage_one_mulVec_mem_commonIsotropic_iff`](08-frameImage_one_mulVec_mem_commonIsotropic_iff.md#frag-7db22ee4), [`linearIndependent_mkQ_col_and_colSpan_sup_eq`](03-linearIndependent_mkQ_col_and_colSpan_sup_eq.md#frag-c01eae03), [`commonIsotropic_le_colSpan_frameImage_one`](../../Unfolding/TermStructure.lean/19-commonIsotropic_le_colSpan_frameImage_one-and-3-more.md#frag-7c570b68), [`HasCellRank.exists_mem_commonIsotropic`](07-HasCellRank.exists_mem_commonIsotropic.md#frag-bc7e2588) +1 more</sub>
+<sub>`frag:cd1cf147` · L230–236 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`subframeIndices`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-76a01a96), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`commonIsotropic`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`HasCellRank.inv`](../BorderedDeterminant.lean/25-HasCellRank.inv.md#frag-12408d4e), [`frameImage_one_mulVec_mem_commonIsotropic_iff`](08-frameImage_one_mulVec_mem_commonIsotropic_iff.md#frag-7db22ee4) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

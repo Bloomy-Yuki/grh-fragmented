@@ -36,6 +36,8 @@ content_hash: 57bc402e8819
 **Source:** [`src/New/UpperBound/Objects/RowChain.lean` L73–79](../../../../../../src/New/UpperBound/Objects/RowChain.lean#L73-L79) · **File overview:** [RowChain.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`jointHarmonic`](../../../../Lib/Weil/Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-714f6241) · `src/Lib/Weil/Lift.lean`
@@ -63,7 +65,7 @@ abbrev harmonicY (j : ℕ) : MvPolynomial (NumberField.InfinitePlace D.E × D.Y 
   jointHarmonic (D.gridWeight true j (D.Y j)) (D.gridWeight true j (D.Y (j + 1)))
     (D.paramY j) (D.paramY (j + 1)) (D.signsY j) (D.signsY (j + 1))
 ```
-<sub>`frag:68db77c8` · L73–79 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`jointHarmonic`](../../../../Lib/Weil/Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-714f6241), [`gridWeight`](../Parameters.lean/10-signsY-and-3-more.md#frag-c1d07811), [`paramY`](../Parameters.lean/10-signsY-and-3-more.md#frag-52b6087d), [`signsY`](../Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d)</sub>
+<sub>`frag:68db77c8` · L73–79 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`jointHarmonic`](../../../../Lib/Weil/Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-714f6241), [`gridWeight`](../Parameters.lean/10-signsY-and-3-more.md#frag-c1d07811), [`paramY`](../Parameters.lean/10-signsY-and-3-more.md#frag-52b6087d), [`signsY`](../Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

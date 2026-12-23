@@ -44,6 +44,7 @@ content_hash: cee243126bc9
 **Used by:**
 - [`linearFrob_mul`](../../../PadicHodge/Crystalline/Regularity.lean/16-linearFrob_mul.md#frag-7c713847) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`exists_isKilledBy_tateDual_tensor`](../../LocalDuality/CrystallineDuality.lean/21-exists_isKilledBy_tateDual_tensor.md#frag-112cb1c6) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`GaloisRep.PolyKillsAt.of_mul_frob_pow`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/04-GaloisRep.PolyKillsAt.of_mul_frob_pow.md#frag-475e9fe7) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`PolyKillsAt.isKilledBy_of_roots`](../../../PadicHodge/Characters.lean/07-PolyKillsAt.isKilledBy_of_roots.md#frag-e75fe0e6) · `src/Lib/PadicHodge/Characters.lean`
 - [`linearFrob_pow`](../../../PadicHodge/Crystalline/Regularity.lean/17-linearFrob_pow.md#frag-847409fa) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`isKilledBy`](../../../PadicHodge/Limit/TraceLimit.lean/25-isKilledBy.md#frag-89ffec65) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
@@ -102,7 +103,7 @@ lemma pow (h : IsWeilPair (j s) m) (n : ℕ) : IsWeilPair (j (s ^ n)) (n * m) :=
   rw [IsWeilPair, map_pow, ← inv_pow, mul_comm n m, pow_mul]
   exact IsFrob.pow h n
 ```
-<sub>`frag:c58838d1` · L519–523 · uses [`IsWeilPair`](../../../PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`IsFrob.pow`](../GaloisDefs.lean/10-isFrob_one_one-and-1-more.md#frag-d112f4a4)</sub>
+<sub>`frag:c58838d1` · L519–523 · uses [`IsWeilPair`](../../../PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`Gp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`IsFrob.pow`](../GaloisDefs.lean/10-isFrob_one_one-and-1-more.md#frag-d112f4a4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: 381098c4f634
 
 **Depends on:**
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Classes`, `G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`IsNearPairOverAgreeingBlock`](../Data.lean/03-IsNearPairOverAgreeingBlock-and-2-more.md#frag-21f04b9b) · `src/New/Spanning/RemainingTerms/Data.lean`
 - [`reducedImage`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-09660af1) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -69,7 +71,7 @@ lemma exists_isLabelledPair_of_isNearPairOverAgreeingBlock [S.IsAdmissible] {c c
     {γ γ' : S.G E} (h_pair : S.IsNearPairOverAgreeingBlock c c' (γ, γ')) :
     ∃ t : S.reducedImage besselS, S.IsLabelledPair c c' t γ γ' := by
 ```
-<sub>`frag:6575a371` · L84–93 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`IsNearPairOverAgreeingBlock`](../Data.lean/03-IsNearPairOverAgreeingBlock-and-2-more.md#frag-21f04b9b), [`reducedImage`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`IsLabelledPair`](04-IsLabelledPair.md#frag-456dc4a3)</sub>
+<sub>`frag:6575a371` · L84–93 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`IsNearPairOverAgreeingBlock`](../Data.lean/03-IsNearPairOverAgreeingBlock-and-2-more.md#frag-21f04b9b), [`reducedImage`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`IsLabelledPair`](04-IsLabelledPair.md#frag-456dc4a3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +103,7 @@ TODO(agent): one line saying what this block is.
       le_classLatticeX₀ := (h_le_inf.trans inf_le_left).trans inf_le_left
       isLatticeOfRank := isLatticeOfRank_pairLattice hs h_over h_over' h_level h_level' }⟩
 ```
-<sub>`frag:2689a89f` · L95–106 · uses [`pairLattice`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-b52f5cef), [`termLattice`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-2ec4693d), [`isLatticeOfRank_pairLattice`](../Gain.lean/28-isLatticeOfRank_pairLattice.md#frag-bdfd287b)</sub>
+<sub>`frag:2689a89f` · L95–106 · uses [`pairLattice`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-b52f5cef), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`termLattice`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-2ec4693d), [`isLatticeOfRank_pairLattice`](../Gain.lean/28-isLatticeOfRank_pairLattice.md#frag-bdfd287b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

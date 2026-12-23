@@ -38,7 +38,11 @@ content_hash: 857ad9e1a512
 **Depends on:**
 - [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212)
+- [`TaylorWilesPlaces`](02-TaylorWilesPlaces.md#frag-89eab70b)
 - [`integralEnd`](10-FormEnd-and-1-more.md#frag-88d23ded)
+- [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca)
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`levelRep`](../../Adelic/Unitary/CongruenceLevels.lean/43-levelRep.md#frag-acdca9ee) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`repOff`](07-repOff-and-2-more.md#frag-6c833e84)
 - [`reindexResidueGL`](24-reindexResidueGL.md#frag-2f52d0cc)
@@ -98,7 +102,7 @@ def residueRep : (∀ j : J, GL (Fin (card n)) (ResField (Q.place j))) →* D.in
       ext y : 3
       exact (congrArg Subtype.val (LinearMap.congr_fun (R.map_mul g h) ⟨_, y.2.2⟩) :) }
 ```
-<sub>`frag:04509f30` · L571–592 · uses [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`integralEnd`](10-FormEnd-and-1-more.md#frag-88d23ded), [`levelRep`](../../Adelic/Unitary/CongruenceLevels.lean/43-levelRep.md#frag-acdca9ee), [`repOff`](07-repOff-and-2-more.md#frag-6c833e84), [`reindexResidueGL`](24-reindexResidueGL.md#frag-2f52d0cc), [`liftResidue`](../../Adelic/Unitary/CongruenceLevels.lean/39-liftResidue.md#frag-5c7cc126), [`Gf.ext`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b) +3 more</sub>
+<sub>`frag:04509f30` · L571–592 · uses [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`TaylorWilesPlaces`](02-TaylorWilesPlaces.md#frag-89eab70b), [`integralEnd`](10-FormEnd-and-1-more.md#frag-88d23ded), [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`levelRep`](../../Adelic/Unitary/CongruenceLevels.lean/43-levelRep.md#frag-acdca9ee) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

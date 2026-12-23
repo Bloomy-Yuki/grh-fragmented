@@ -38,6 +38,7 @@ content_hash: 415a10a66a5d
 **Depends on:**
 - [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`IsTorsion`, `torsionValue`](05-IsTorsion-and-1-more.md#frag-77d875d3)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
 - [`norm_squarePair`](26-norm_squarePair.md#frag-8370cfa3)
 - [`squarePair`](17-squarePair.md#frag-898cc3d9)
@@ -69,7 +70,7 @@ lemma max_norm_torsionValue [PrimeSevenModEight d] {u : ℂ} (hu : C.IsTorsion u
     exact pow_left_monotoneOn.map_max (norm_nonneg _) (norm_nonneg _)
   exact (pow_eq_one_iff_of_nonneg (le_max_of_le_left (norm_nonneg _)) two_ne_zero).1 h_sq
 ```
-<sub>`frag:7b234247` · L412–423 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`IsTorsion`](05-IsTorsion-and-1-more.md#frag-77d875d3), [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`norm_squarePair`](26-norm_squarePair.md#frag-8370cfa3), [`squarePair`](17-squarePair.md#frag-898cc3d9)</sub>
+<sub>`frag:7b234247` · L412–423 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`IsTorsion`](05-IsTorsion-and-1-more.md#frag-77d875d3), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`norm_squarePair`](26-norm_squarePair.md#frag-8370cfa3), [`squarePair`](17-squarePair.md#frag-898cc3d9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

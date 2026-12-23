@@ -37,8 +37,9 @@ content_hash: b585c78fe386
 
 **Depends on:**
 - [`WeilData`](../WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`integralBox`](../../MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-657d618a) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`LocField`, `LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`intVectors`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
@@ -50,6 +51,7 @@ content_hash: b585c78fe386
 - [`mulVec_mem_intVectors_iff`](../../../General/LinearAlgebra/IntegralLattices.lean/30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-d1f0f0c3) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
+- [`omega_projOn`](37-omega_projOn.md#frag-c926ac71)
 - [`Space.omega_schrodingerOp_of_mem`](../../DualPair/FiniteAction.lean/12-Space.omega_schrodingerOp_of_mem.md#frag-30700888) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 <!-- /frag:links -->
 
@@ -69,7 +71,7 @@ lemma _root_.New.Gf.mulVec_mem_integralBox (g : Gf E n)
     (hg : ∀ w ∈ S, Gf.atPlace w g ∈ localIntGL n w) {x : n → 𝔸f E} :
     (g : Matrix n n (𝔸f E)) *ᵥ x ∈ integralBox n S ↔ x ∈ integralBox n S := by
 ```
-<sub>`frag:25b1870b` · L232–237 · uses [`WeilData`](../WeilData.lean/03-WeilData.md#frag-4059d551), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`integralBox`](../../MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-657d618a)</sub>
+<sub>`frag:25b1870b` · L232–237 · uses [`WeilData`](../WeilData.lean/03-WeilData.md#frag-4059d551), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`integralBox`](../../MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-657d618a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ TODO(agent): one line saying what this block is.
     h_int, h_mat, mem_LocInt, Function.comp_def] using
     forall₂_congr fun w hw ↦ mulVec_mem_intVectors_iff (hg w hw)
 ```
-<sub>`frag:efed55a8` · L239–248 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`intVectors`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`evalAt_apply`](../../../Adelic/Adeles/Basic.lean/09-evalAt_apply.md#frag-97aeba03), [`mem_integralBox`](../../MixedModel/SchwartzBruhat.lean/05-boxIndicator_apply-and-2-more.md#frag-155480a7) +3 more</sub>
+<sub>`frag:efed55a8` · L239–248 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`intVectors`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`evalAt_apply`](../../../Adelic/Adeles/Basic.lean/09-evalAt_apply.md#frag-97aeba03) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

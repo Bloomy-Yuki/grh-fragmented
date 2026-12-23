@@ -37,6 +37,8 @@ content_hash: 431d44d4795a
 
 **Depends on:**
 - [`Functional`, `Ambient`](09-Letter.stepBack-and-6-more.md#frag-c484559e)
+- [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7)
+- [`Coeffs`](06-Coeffs.md#frag-44653798)
 - [`phiInvToBdR`](../KummerChartDeRham.lean/12-phiInvToBdR-and-1-more.md#frag-3fcd5eac) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`semilinearAct`](11-semilinearAct-and-2-more.md#frag-43964940)
@@ -93,7 +95,7 @@ end KummerChart
 
 end New.Lift
 ```
-<sub>`frag:4ebf202c` · L374–384 · uses [`Functional`](09-Letter.stepBack-and-6-more.md#frag-c484559e), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`phiInvToBdR`](../KummerChartDeRham.lean/12-phiInvToBdR-and-1-more.md#frag-3fcd5eac), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`semilinearAct`](11-semilinearAct-and-2-more.md#frag-43964940), [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc)</sub>
+<sub>`frag:4ebf202c` · L374–384 · uses [`Functional`](09-Letter.stepBack-and-6-more.md#frag-c484559e), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`phiInvToBdR`](../KummerChartDeRham.lean/12-phiInvToBdR-and-1-more.md#frag-3fcd5eac), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`semilinearAct`](11-semilinearAct-and-2-more.md#frag-43964940), [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

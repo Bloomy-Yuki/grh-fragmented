@@ -45,6 +45,8 @@ content_hash: 3b6aa8f9a501
 - [`lCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`dyadicDiag`](../../../Adelic/Reduction/MinkowskiTheorems.lean/08-dyadicDiag-and-1-more.md#frag-9adb6295) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
 - [`twoAtInfinity`](../../../Adelic/Reduction/MinkowskiTheorems.lean/06-twoAtInfinity.md#frag-b3d301d0) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
+- [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub`](10-New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub.md#frag-4f7ad37b)
@@ -97,7 +99,7 @@ lemma New.SiegelWeil.lCoord_mul_levi_dyadicDiag {n₁ : Type} [Fintype n₁] [De
   -- Entry `ι` of the row identity for `P`.
   simpa [dyadicDiag, ← map_inv, lCoord, kAdelic, hk] using! congrFun₂ h_row ι _
 ```
-<sub>`frag:ea42ba1e` · L414–450 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`CompleteSplitting`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`lCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0), [`dyadicDiag`](../../../Adelic/Reduction/MinkowskiTheorems.lean/08-dyadicDiag-and-1-more.md#frag-9adb6295), [`twoAtInfinity`](../../../Adelic/Reduction/MinkowskiTheorems.lean/06-twoAtInfinity.md#frag-b3d301d0) +1 more</sub>
+<sub>`frag:ea42ba1e` · L414–450 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`CompleteSplitting`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`lCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0), [`dyadicDiag`](../../../Adelic/Reduction/MinkowskiTheorems.lean/08-dyadicDiag-and-1-more.md#frag-9adb6295), [`twoAtInfinity`](../../../Adelic/Reduction/MinkowskiTheorems.lean/06-twoAtInfinity.md#frag-b3d301d0) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

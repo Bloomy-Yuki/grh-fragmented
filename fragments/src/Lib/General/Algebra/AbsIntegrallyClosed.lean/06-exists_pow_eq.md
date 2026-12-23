@@ -45,8 +45,10 @@ content_hash: 0b8b54be80f4
 - [`exists_isQuadraticStep`](../../../GaloisRep/Main/QuadraticStep.lean/19-exists_isQuadraticStep.md#frag-16e0a10b) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
 - [`exists_dvd_pow_and_pow_dvd`](../../../PadicComparison/CrystallineFrobenius.lean/10-exists_dvd_pow_and_pow_dvd.md#frag-1f5a5c5a) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`exists_compatible_roots`](../../../PadicComparison/Descent/TestCategory.lean/22-exists_compatible_roots.md#frag-ada60d44) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`OFlat.exists_coeff_root_near`](../../../PadicHodge/PeriodRings/Ainf.lean/14-OFlat.exists_coeff_root_near.md#frag-3079670b) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`untilt_surjective_of_isAbsIntegrallyClosed`](../../../PadicHodge/PeriodRings/AxTheorem.lean/09-untilt_surjective_of_isAbsIntegrallyClosed.md#frag-20ed59f3) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`New.Selmer.exists_isAuxPrimeDataAt`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/10-New.Selmer.exists_isAuxPrimeDataAt.md#frag-32714a6c) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
+- [`New.exists_newDirection_dvd`](../../../../New/Derivatives/Divisibility/NullFrames.lean/17-New.exists_newDirection_dvd.md#frag-bb51d22d) · `src/New/Derivatives/Divisibility/NullFrames.lean`
 <!-- /frag:links -->
 
 <a id="frag-21a745a1"></a>

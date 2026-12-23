@@ -38,7 +38,10 @@ content_hash: de5ebcf6f6e4
 
 **Depends on:**
 - [`New.DiscreteSeries.UnitarySignFrame`](../LargeFunction.lean/02-New.DiscreteSeries.UnitarySignFrame.md#frag-c2fba7de) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HasLargeGap`, `formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HCParam.DsModule`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`toL2`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/23-toL2.md#frag-3ea926e1) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
@@ -67,7 +70,7 @@ lemma HCParam.HasLargeGap.norm_sq_eq_formalDegree_mul_integral (h_gap : l.HasLar
     (x : l.DsModule) :
     ‖x‖ ^ 2 = l.formalDegree * ∫ g : USign ε, ‖(x : USign ε → ℂ) g‖ ^ 2 := by
 ```
-<sub>`frag:7ffe5130` · L146–153 · uses [`New.DiscreteSeries.UnitarySignFrame`](../LargeFunction.lean/02-New.DiscreteSeries.UnitarySignFrame.md#frag-c2fba7de), [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam.DsModule`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f), [`formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717)</sub>
+<sub>`frag:7ffe5130` · L146–153 · uses [`New.DiscreteSeries.UnitarySignFrame`](../LargeFunction.lean/02-New.DiscreteSeries.UnitarySignFrame.md#frag-c2fba7de), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HCParam.DsModule`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f), [`formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +97,7 @@ TODO(agent): one line saying what this block is.
   simpa [Complex.mul_conj', ← Complex.ofReal_pow, integral_complex_ofReal] using
     congrArg Complex.re h_inner
 ```
-<sub>`frag:91378ede` · L155–161 · uses [`toL2`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/23-toL2.md#frag-3ea926e1), [`New.rightRegularL2`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/02-New.rightRegularL2.md#frag-92c9286a), [`formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`inner_toL2_rightRegularL2`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/25-inner_toL2_rightRegularL2-and-1-more.md#frag-070ce3a3)</sub>
+<sub>`frag:91378ede` · L155–161 · uses [`toL2`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/23-toL2.md#frag-3ea926e1), [`New.rightRegularL2`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/02-New.rightRegularL2.md#frag-92c9286a), [`formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`inner_toL2_rightRegularL2`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/25-inner_toL2_rightRegularL2-and-1-more.md#frag-070ce3a3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

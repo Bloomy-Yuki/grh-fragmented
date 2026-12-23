@@ -36,7 +36,7 @@ content_hash: 9b9eef51dd4c
 **Source:** [`src/Lib/LocalGL/Green/CuspidalFunctions.lean` L254–270](../../../../../../src/Lib/LocalGL/Green/CuspidalFunctions.lean#L254-L270) · **File overview:** [CuspidalFunctions.lean](README.md)
 
 **Depends on:**
-- [`greenCuspidal`, `blockAverage`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-63f4668d) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
+- [`greenCuspidal`, `IsCuspidal`, `blockAverage`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-63f4668d) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`simClassOf_out`](../HallAlgebra.lean/03-simClassOf_out.md#frag-854df0bb) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`blockAverage_mul`](../HallAlgebra.lean/29-blockAverage_mul.md#frag-a34ec7bd) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`Hall.mul_simClassOf`](../HallAlgebra.lean/18-Hall.mul_simClassOf.md#frag-3cbbfef6) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
@@ -62,7 +62,7 @@ TODO(agent): one line saying what this block is.
 positive size. -/
 lemma isCuspidal_greenCuspidal : (greenCuspidal k η).IsCuspidal := by
 ```
-<sub>`frag:7b5bf6aa` · L254–256 · uses [`greenCuspidal`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-63f4668d)</sub>
+<sub>`frag:7b5bf6aa` · L254–256 · uses [`greenCuspidal`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-63f4668d), [`IsCuspidal`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-67433c21)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

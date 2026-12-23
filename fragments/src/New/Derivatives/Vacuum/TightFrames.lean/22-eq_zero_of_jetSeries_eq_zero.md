@@ -36,6 +36,8 @@ content_hash: 3a864a666a56
 **Source:** [`src/New/Derivatives/Vacuum/TightFrames.lean` L548–563](../../../../../../src/New/Derivatives/Vacuum/TightFrames.lean#L548-L563) · **File overview:** [TightFrames.lean](README.md)
 
 **Depends on:**
+- [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`Space.jetSeries`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-b39ef381) · `src/Lib/Weil/Construction/ThetaJets.lean`
 - [`eq_zero_of_apply_realVec_eq_zero`](../../../../Lib/Weil/MixedModel/RealTheta.lean/06-eq_zero_of_apply_realVec_eq_zero.md#frag-2bbed9bb) · `src/Lib/Weil/MixedModel/RealTheta.lean`
@@ -65,7 +67,7 @@ the Taylor series at `0` of `z ↦ V.entireTheta f (a • z)`, vanishes, then `f
 lemma eq_zero_of_jetSeries_eq_zero (hf : f ∈ V.finitePart) {a : ℂ} (ha : a ≠ 0)
     (h_jet : V.jetSeries a f = 0) : f = 0 := by
 ```
-<sub>`frag:700d2643` · L548–551 · uses [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`Space.jetSeries`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-b39ef381)</sub>
+<sub>`frag:700d2643` · L548–551 · uses [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`Space.jetSeries`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-b39ef381)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +98,7 @@ TODO(agent): one line saying what this block is.
   -- The point `a⁻¹` of the line is `y`.
   simpa [ha, entireTheta, realVac] using congrFun h_line a⁻¹
 ```
-<sub>`frag:76087723` · L553–563 · uses [`eq_zero_of_apply_realVec_eq_zero`](../../../../Lib/Weil/MixedModel/RealTheta.lean/06-eq_zero_of_apply_realVec_eq_zero.md#frag-2bbed9bb), [`taylorAtZero`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`entireTheta`](../../../../Lib/Weil/MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955), [`taylor_line_eq_subst_jetSeries`](21-taylor_line_eq_subst_jetSeries.md#frag-7b557d08), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`eq_of_taylorAtZero_eq`](../../../../Lib/General/Analysis/MeanValueAndTaylor.lean/07-eq_of_taylorAtZero_eq-and-1-more.md#frag-d7e18e89), [`realVac`](../../../../Lib/Weil/Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554)</sub>
+<sub>`frag:76087723` · L553–563 · uses [`eq_zero_of_apply_realVec_eq_zero`](../../../../Lib/Weil/MixedModel/RealTheta.lean/06-eq_zero_of_apply_realVec_eq_zero.md#frag-2bbed9bb), [`taylorAtZero`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`entireTheta`](../../../../Lib/Weil/MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`taylor_line_eq_subst_jetSeries`](21-taylor_line_eq_subst_jetSeries.md#frag-7b557d08), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`eq_of_taylorAtZero_eq`](../../../../Lib/General/Analysis/MeanValueAndTaylor.lean/07-eq_of_taylorAtZero_eq-and-1-more.md#frag-d7e18e89) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

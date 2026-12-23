@@ -39,6 +39,8 @@ content_hash: 567a8d5bb324
 - [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`_root_.New.Exchange.IsSchwartzVector`](../../../Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`coneIntegrand`](04-coneIntegrand-and-2-more.md#frag-0faa9994)
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`fockMoment`](../../../Weil/Fock/WeightedNorms.lean/02-fockMoment.md#frag-6dab8915) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`exists_integrable_fockMoment_coneIntegrand_le`](09-exists_integrable_fockMoment_coneIntegrand_le.md#frag-6646e16a)
@@ -79,7 +81,7 @@ lemma integrable_coneIntegrand (β : Bool) {z : ℝ} (hz : 0 < z) {v : PairFock 
   exact isSchwartzVector_integral (continuous_coneIntegrand A X μ β hz v).aestronglyMeasurable
     h_moment
 ```
-<sub>`frag:057063b1` · L244–261 · uses [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`_root_.New.Exchange.IsSchwartzVector`](../../../Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`coneIntegrand`](04-coneIntegrand-and-2-more.md#frag-0faa9994), [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`fockMoment`](../../../Weil/Fock/WeightedNorms.lean/02-fockMoment.md#frag-6dab8915), [`exists_integrable_fockMoment_coneIntegrand_le`](09-exists_integrable_fockMoment_coneIntegrand_le.md#frag-6646e16a), [`isSchwartzVector_integral`](../../../Weil/Fock/WeightedNorms.lean/10-isSchwartzVector_integral.md#frag-d51a5964), [`continuous_coneIntegrand`](10-continuous_coneIntegrand.md#frag-cd9dc168)</sub>
+<sub>`frag:057063b1` · L244–261 · uses [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`_root_.New.Exchange.IsSchwartzVector`](../../../Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`coneIntegrand`](04-coneIntegrand-and-2-more.md#frag-0faa9994), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`fockMoment`](../../../Weil/Fock/WeightedNorms.lean/02-fockMoment.md#frag-6dab8915), [`exists_integrable_fockMoment_coneIntegrand_le`](09-exists_integrable_fockMoment_coneIntegrand_le.md#frag-6646e16a) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

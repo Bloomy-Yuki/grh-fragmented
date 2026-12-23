@@ -38,10 +38,13 @@ content_hash: 2cda476be1b3
 
 **Depends on:**
 - [`IsWeakChainDatum`](../../Objects/Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76) · `src/New/UpperBound/Objects/Columns.lean`
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`Translations`, `restrictedChain`, `translateDatum`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66) · `src/New/UpperBound/Objects/Columns.lean`
 - [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05) · `src/New/UpperBound/Objects/Columns.lean`
 - [`integralSourceForms`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-79dcc2fb) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`GaugeLe`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-cb2d7021) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`restrictedChain`, `Translations`, `translateDatum`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-e57b764e) · `src/New/UpperBound/Objects/Columns.lean`
 - [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f) · `src/New/UpperBound/Objects/Columns.lean`
 - [`boxes`](../../../../Lib/Weil/Construction/ThetaJets.lean/04-boxes.md#frag-10bbc520) · `src/Lib/Weil/Construction/ThetaJets.lean`
 - [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610) · `src/New/UpperBound/Objects/Weights.lean`
@@ -50,8 +53,11 @@ content_hash: 2cda476be1b3
 - [`piMBar_ne_zero`](../../../Derivatives/Field/ChosenPlaces.lean/03-piM_mul_star-and-2-more.md#frag-89a389c6) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`IsWeakChainDatum.translateDatum_mem_standardData`](../ChainValuation.lean/07-IsWeakChainDatum.translateDatum_mem_standardData.md#frag-2e69c7cb) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
 - [`IsWeakChainDatum.gaugeLe_restrictedChain_of_mem_raises`](04-IsWeakChainDatum.gaugeLe_restrictedChain_of_mem_raises.md#frag-f60761d2)
+- [`_root_.Nat.Coprime.norm_natCast_eq_one`](../../../../Lib/General/Algebra/AdicCompletion.lean/09-_root_.Nat.Coprime.norm_natCast_eq_one.md#frag-21241522) · `src/Lib/General/Algebra/AdicCompletion.lean`
+- [`New.Kernel.raises`](../../Kernels/ThetaLiftGauge.lean/03-New.Kernel.raises.md#frag-c1093caf) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_colengthDvd_gaugeLe_compositeLift`](14-exists_colengthDvd_gaugeLe_compositeLift.md#frag-a7e06bf3)
 <!-- /frag:links -->
 
 <a id="frag-66bf8c66"></a>
@@ -74,7 +80,7 @@ lemma IsWeakChainDatum.gaugeLe_restrictedChain_one (hΨ : IsWeakChainDatum ϑ Ψ
     (hv : v ∈ D.integralSourceForms) (hN : p ≠ D.N) (hd : p ≠ P.d) :
     GaugeLe 1 1 (restrictedChain ϑ Ψ v) := by
 ```
-<sub>`frag:66bf8c66` · L164–173 · uses [`IsWeakChainDatum`](../../Objects/Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`integralSourceForms`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-79dcc2fb), [`GaugeLe`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-cb2d7021), [`restrictedChain`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-e57b764e)</sub>
+<sub>`frag:66bf8c66` · L164–173 · uses [`IsWeakChainDatum`](../../Objects/Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`integralSourceForms`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-79dcc2fb), [`GaugeLe`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-cb2d7021) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +117,7 @@ TODO(agent): one line saying what this block is.
     hΨ.gaugeLe_restrictedChain_of_mem_raises hQ hN h_raises hv
   simpa using h_chain
 ```
-<sub>`frag:849dd27e` · L175–191 · uses [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`translateDatum`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-a161c661), [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f), [`boxes`](../../../../Lib/Weil/Construction/ThetaJets.lean/04-boxes.md#frag-10bbc520), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`mem_raises_of_standardData`](../../Kernels/ThetaLiftGauge.lean/11-mem_raises_of_standardData.md#frag-206d0c5b), [`piMBar_ne_zero`](../../../Derivatives/Field/ChosenPlaces.lean/03-piM_mul_star-and-2-more.md#frag-89a389c6) +4 more</sub>
+<sub>`frag:849dd27e` · L175–191 · uses [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`translateDatum`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-a161c661), [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`boxes`](../../../../Lib/Weil/Construction/ThetaJets.lean/04-boxes.md#frag-10bbc520), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

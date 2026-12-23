@@ -38,8 +38,12 @@ content_hash: 97fe4278f385
 
 **Depends on:**
 - [`goodForms`, `spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9) · `src/New/UpperBound/Objects/Rows.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`_root_.New.Data.FormTuples`](02-hookNumberMinus-and-5-more.md#frag-38540137)
 - [`twistFactor`](23-twistFactor.md#frag-8b8753ad)
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`glue`](25-glue.md#frag-de4eadb8)
 - [`goodLift`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a) · `src/New/Determinant/Twist/FitTwists.lean`
 - [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
@@ -81,7 +85,7 @@ lemma twistFactor_mul_inner_adjoint_glue (y : D.goodForms (D.spaceW j)) (ζ : Fo
           thetaKernelPairing j (fun c : D.SecondFactorClasses ↦ ζ (i, c)) g
             ∂(D.spaceW j).quotMeasure := by
 ```
-<sub>`frag:a15b9c10` · L1097–1108 · uses [`goodForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`_root_.New.Data.FormTuples`](02-hookNumberMinus-and-5-more.md#frag-38540137), [`twistFactor`](23-twistFactor.md#frag-8b8753ad), [`glue`](25-glue.md#frag-de4eadb8), [`goodLift`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a), [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`glueFactor`](50-glueFactor.md#frag-6a0179f0) +6 more</sub>
+<sub>`frag:a15b9c10` · L1097–1108 · uses [`goodForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`_root_.New.Data.FormTuples`](02-hookNumberMinus-and-5-more.md#frag-38540137), [`twistFactor`](23-twistFactor.md#frag-8b8753ad), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +116,7 @@ TODO(agent): one line saying what this block is.
   linear_combination
     (y : G D.E (D.signsW j) → ℂ) g * thetaKernelPairing j (fun c ↦ ζ (i, c)) g * h_series
 ```
-<sub>`frag:24ba99e7` · L1110–1120 · uses [`inner_adjoint_glue_goodLift_eq_sum_integral`](32-inner_adjoint_glue_goodLift_eq_sum_integral.md#frag-a3a302dc), [`glueFactor`](50-glueFactor.md#frag-6a0179f0), [`firstFactorScale`](17-firstFactorScale.md#frag-be822ea9), [`twistFactor`](23-twistFactor.md#frag-8b8753ad), [`firstFactorPairing`](19-firstFactor-and-1-more.md#frag-b7b67ff2), [`choiceFn`](../ExchangeData.lean/12-choiceFn.md#frag-1e4e8eaa), [`twistFactor_mul_firstFactorPairing`](24-exists_norm_twistFactor_sq_eq-and-4-more.md#frag-763ba3a0), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +3 more</sub>
+<sub>`frag:24ba99e7` · L1110–1120 · uses [`inner_adjoint_glue_goodLift_eq_sum_integral`](32-inner_adjoint_glue_goodLift_eq_sum_integral.md#frag-a3a302dc), [`glueFactor`](50-glueFactor.md#frag-6a0179f0), [`firstFactorScale`](17-firstFactorScale.md#frag-be822ea9), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`twistFactor`](23-twistFactor.md#frag-8b8753ad), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

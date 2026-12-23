@@ -37,9 +37,10 @@ content_hash: c984818b9d2d
 
 **Depends on:**
 - [`projReal`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-b046fec5) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝒮`, `realVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`entireTheta`](05-entireTheta.md#frag-a7516955)
 - [`realVac`](../../Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554) · `src/Lib/Weil/Fock/Basic.lean`
-- [`realVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-6bd055e9) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`norm_apply_le`](../../Construction/AdelicRepresentation.lean/50-theta_rho-and-1-more.md#frag-be5a5ce6) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`New.eventually_differentiableAt_integral`](../../../General/Analysis/HolomorphicIntegrals.lean/18-New.eventually_differentiableAt_integral.md#frag-3ce3777d) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
@@ -66,7 +67,7 @@ coordinate), that gives a real vector in Fock coordinates. -/
 lemma differentiable_entireTheta (hs : s = 1) (h_projReal : V.projReal f = f) :
     Differentiable ℂ (entireTheta f) := by
 ```
-<sub>`frag:c107d37e` · L200–206 · uses [`projReal`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-b046fec5), [`entireTheta`](05-entireTheta.md#frag-a7516955)</sub>
+<sub>`frag:c107d37e` · L200–206 · uses [`projReal`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-b046fec5), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`entireTheta`](05-entireTheta.md#frag-a7516955)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
   exact (eventually_differentiableAt_integral ((integrable_exp_mul_realVac C).mul_const _)
     (fun z ↦ by fun_prop [realVac]) h_dominated).self_of_nhds
 ```
-<sub>`frag:708cbf92` · L208–225 · uses [`realVac`](../../Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554), [`realVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-6bd055e9), [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`norm_apply_le`](../../Construction/AdelicRepresentation.lean/50-theta_rho-and-1-more.md#frag-be5a5ce6), [`New.eventually_differentiableAt_integral`](../../../General/Analysis/HolomorphicIntegrals.lean/18-New.eventually_differentiableAt_integral.md#frag-3ce3777d), [`integrable_exp_mul_realVac`](../../Fock/Basic.lean/12-integrable_exp_mul_realVac.md#frag-dd648f02)</sub>
+<sub>`frag:708cbf92` · L208–225 · uses [`realVac`](../../Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`realVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-6bd055e9), [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`norm_apply_le`](../../Construction/AdelicRepresentation.lean/50-theta_rho-and-1-more.md#frag-be5a5ce6), [`New.eventually_differentiableAt_integral`](../../../General/Analysis/HolomorphicIntegrals.lean/18-New.eventually_differentiableAt_integral.md#frag-3ce3777d), [`integrable_exp_mul_realVac`](../../Fock/Basic.lean/12-integrable_exp_mul_realVac.md#frag-dd648f02)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

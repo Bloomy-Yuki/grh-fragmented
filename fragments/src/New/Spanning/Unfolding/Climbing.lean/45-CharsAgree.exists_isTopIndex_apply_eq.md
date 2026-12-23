@@ -38,6 +38,9 @@ content_hash: f89a76f4b028
 
 **Depends on:**
 - [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsTopIndex`](33-PairOccursInColumnsAt-and-1-more.md#frag-f61f89a3)
 - [`PairOccursAt`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ab954c27) · `src/New/Spanning/Unfolding/Terms.lean`
@@ -77,7 +80,7 @@ lemma CharsAgree.exists_isTopIndex_apply_eq (h_agree : S.CharsAgree γ) {x y : F
     exact h_top.ne_zero_or_ne_zero hx
   exact ⟨x', y', hxy', isTopIndex_of_ne_zero h_above h_not_both, hx', hy'⟩
 ```
-<sub>`frag:6f69a4da` · L886–903 · uses [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`IsTopIndex`](33-PairOccursInColumnsAt-and-1-more.md#frag-f61f89a3), [`PairOccursAt`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ab954c27), [`CharsAgree.pairOccursAt_mono`](41-CharsAgree.pairOccursAt_mono.md#frag-94a037a3), [`IsTopIndex.ne_zero_or_ne_zero`](35-IsTopIndex.ne_zero_or_ne_zero.md#frag-107222bc), [`isTopIndex_of_ne_zero`](36-isTopIndex_of_ne_zero.md#frag-b698425e)</sub>
+<sub>`frag:6f69a4da` · L886–903 · uses [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`IsTopIndex`](33-PairOccursInColumnsAt-and-1-more.md#frag-f61f89a3), [`PairOccursAt`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ab954c27), [`CharsAgree.pairOccursAt_mono`](41-CharsAgree.pairOccursAt_mono.md#frag-94a037a3) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

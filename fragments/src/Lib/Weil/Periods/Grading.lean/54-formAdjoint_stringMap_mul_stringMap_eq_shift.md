@@ -38,7 +38,9 @@ content_hash: f4e10e59e698
 
 **Depends on:**
 - [`Space.formAdjoint`](25-Space.formAdjoint.md#frag-27a14e9d)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stringMap`](23-stringReversal-and-4-more.md#frag-33425e68)
+- [`Grading`](03-Grading.md#frag-8d1e1435)
 - [`shift`](24-shift.md#frag-eafc9104)
 - [`formAdjoint_stringMap`](53-formAdjoint_stringMap.md#frag-5efa5e36)
 
@@ -64,7 +66,7 @@ multiple of the next one. -/
 lemma formAdjoint_stringMap_mul_stringMap_eq_shift :
     V.formAdjoint V' (Y.stringMap Y') * Y.stringMap Y' = Y.shift := by
 ```
-<sub>`frag:9fa1fa4b` · L955–961 · uses [`Space.formAdjoint`](25-Space.formAdjoint.md#frag-27a14e9d), [`stringMap`](23-stringReversal-and-4-more.md#frag-33425e68), [`shift`](24-shift.md#frag-eafc9104)</sub>
+<sub>`frag:9fa1fa4b` · L955–961 · uses [`Space.formAdjoint`](25-Space.formAdjoint.md#frag-27a14e9d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stringMap`](23-stringReversal-and-4-more.md#frag-33425e68), [`Grading`](03-Grading.md#frag-8d1e1435), [`shift`](24-shift.md#frag-eafc9104)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

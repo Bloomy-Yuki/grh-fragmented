@@ -39,11 +39,20 @@ content_hash: 898f9b024f8c
 - [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsLerayHirschBasis`](../../LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-6416372b) · `src/Lib/Cohomology/LerayHirsch.lean`
 - [`lineBasis`](58-cupClass-and-2-more.md#frag-5c531f3b)
+- [`TorsionCoeff`](../../TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 
 **Used by:**
+- [`hasLineFormula_of_lerayHirsch_ne_zero`](../ConstantLineFormula.lean/14-hasLineFormula_of_lerayHirsch_ne_zero.md#frag-58df4113) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`hasLineFormula_locallyConstant`](../ConstantLineFormula.lean/15-hasLineFormula_locallyConstant.md#frag-a96d34a7) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`hasLineFormula_tiltTheory`](../TiltedLineFormula.lean/24-hasLineFormula_tiltTheory.md#frag-9a3c7f40) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`isTestCohomEquiv_baseChangeTransition`](../../SmoothBaseChange.lean/07-isTestCohomEquiv_baseChangeTransition.md#frag-c686dcaa) · `src/Lib/Cohomology/SmoothBaseChange.lean`
 - [commands](../../../PadicComparison/Duality/LineIntegration.lean/12-lineBasis_naturality.md#frag-8af6679d) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`onElements`](../../../PadicComparison/Duality/LineIntegration.lean/14-onElements.md#frag-a0734e6d) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`integrate`](../../../PadicComparison/Duality/LineIntegration.lean/15-integrate.md#frag-92daba1b) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`integrate_naturality`](../../../PadicComparison/Duality/LineIntegration.lean/16-integrate_naturality.md#frag-c761de93) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`integrate_mul_cupClass`](../../../PadicComparison/Duality/LineIntegration.lean/17-integrate_mul_cupClass.md#frag-37a9e255) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`ComparedTheory`](../../../PadicComparison/Duality/LineIntegration.lean/18-ComparedTheory.md#frag-f80e9b25) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
 
 <a id="frag-73841b01"></a>
@@ -59,7 +68,7 @@ content_hash: 898f9b024f8c
 over the cohomology of every `S`. -/
 def HasLineFormula : Prop := ∀ S : AbFunctor C, IsLerayHirschBasis M.lineBasis S
 ```
-<sub>`frag:73841b01` · L1155–1157 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`IsLerayHirschBasis`](../../LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-6416372b), [`lineBasis`](58-cupClass-and-2-more.md#frag-5c531f3b)</sub>
+<sub>`frag:73841b01` · L1155–1157 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`IsLerayHirschBasis`](../../LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-6416372b), [`lineBasis`](58-cupClass-and-2-more.md#frag-5c531f3b), [`TorsionCoeff`](../../TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

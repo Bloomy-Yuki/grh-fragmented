@@ -68,7 +68,8 @@ content_hash: 70d852c446ff
 - [`New.Variety.CutsOutLocus.exists_map_mul_eq_map_near_prime`](23-New.Variety.CutsOutLocus.exists_map_mul_eq_map_near_prime.md#frag-4412d587)
 - [`cech`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-4db63bab) · `src/Lib/Cohomology/Etale/Basic.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.Variety.exists_map_separating_class`](../LinearIndependence.lean/19-New.Variety.exists_map_separating_class.md#frag-f5030ddd) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 <!-- /frag:links -->
 
 <a id="frag-40323a21"></a>

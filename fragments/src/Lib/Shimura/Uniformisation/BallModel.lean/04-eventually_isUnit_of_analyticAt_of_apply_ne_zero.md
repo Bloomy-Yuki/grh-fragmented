@@ -39,6 +39,7 @@ content_hash: 8236b386cdd1
 **Depends on:**
 - [`BallBase`, `BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 
 **Used by:**
 - [`AnalyticFamily.exists_analytic_thetaCoord`](05-AnalyticFamily.exists_analytic_thetaCoord.md#frag-fe1eda83)
@@ -88,7 +89,7 @@ private lemma eventually_isUnit_of_analyticAt_of_apply_ne_zero {c : BallBase D.I
     h_an.curry_left.continuousAt.eventually_ne h_ne
   exact h_near.mono fun b hb ↦ (left_ne_zero_of_smul hb).isUnit
 ```
-<sub>`frag:27f289d8` · L182–194 · uses [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa)</sub>
+<sub>`frag:27f289d8` · L182–194 · uses [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

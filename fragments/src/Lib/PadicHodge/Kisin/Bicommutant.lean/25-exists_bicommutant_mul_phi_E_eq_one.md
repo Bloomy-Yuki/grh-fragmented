@@ -38,6 +38,7 @@ content_hash: d7189d7b5027
 
 **Depends on:**
 - [`bicommutant`](06-bicommutant.md#frag-ffb2d607)
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877)
 - [`φ`](../Charts.lean/32-fragment-and-1-more.md#frag-ad1c3e46) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`E`](../Charts.lean/20-E.md#frag-8b1e2845) · `src/Lib/PadicHodge/Kisin/Charts.lean`
@@ -46,6 +47,7 @@ content_hash: d7189d7b5027
 - [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`associated_p_frobEnd_xi`](../../PeriodRings/CrystallineRings.lean/16-associated_p_frobEnd_xi.md#frag-7539d2a6) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`associated_E_xi`](../Charts.lean/21-associated_E_xi-and-6-more.md#frag-084cc24c) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`BPlus.isUnit_p`](../../PeriodRings/CrystallineRings.lean/06-BPlus.isUnit_p.md#frag-50e6e314) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`mem_bicommutant_of_mul`](15-mem_bicommutant_of_mul.md#frag-f576f161)
 - [`ainfToBPlus_mem_bicommutant`](07-mem_bicommutant_iff-and-1-more.md#frag-72576fdb)
 
@@ -66,7 +68,7 @@ TODO(agent): one line saying what this block is.
 /-- The image of `φ E` in B^+ has an inverse in S_B = `c.bicommutant`. -/
 lemma exists_bicommutant_mul_phi_E_eq_one : ∃ u ∈ c.bicommutant, u * ainfToBPlus (c.φ c.E) = 1 := by
 ```
-<sub>`frag:b3f863e9` · L494–495 · uses [`bicommutant`](06-bicommutant.md#frag-ffb2d607), [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877), [`φ`](../Charts.lean/32-fragment-and-1-more.md#frag-ad1c3e46), [`E`](../Charts.lean/20-E.md#frag-8b1e2845)</sub>
+<sub>`frag:b3f863e9` · L494–495 · uses [`bicommutant`](06-bicommutant.md#frag-ffb2d607), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877), [`φ`](../Charts.lean/32-fragment-and-1-more.md#frag-ad1c3e46), [`E`](../Charts.lean/20-E.md#frag-8b1e2845)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ TODO(agent): one line saying what this block is.
     h_unit.ne_zero ?_, h_unit.val_inv_mul⟩
   simp [one_mem]
 ```
-<sub>`frag:5e58bfd3` · L497–507 · uses [`Amax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`associated_p_frobEnd_xi`](../../PeriodRings/CrystallineRings.lean/16-associated_p_frobEnd_xi.md#frag-7539d2a6), [`associated_E_xi`](../Charts.lean/21-associated_E_xi-and-6-more.md#frag-084cc24c), [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877), [`φ`](../Charts.lean/32-fragment-and-1-more.md#frag-ad1c3e46) +3 more</sub>
+<sub>`frag:5e58bfd3` · L497–507 · uses [`Amax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`associated_p_frobEnd_xi`](../../PeriodRings/CrystallineRings.lean/16-associated_p_frobEnd_xi.md#frag-7539d2a6), [`associated_E_xi`](../Charts.lean/21-associated_E_xi-and-6-more.md#frag-084cc24c), [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

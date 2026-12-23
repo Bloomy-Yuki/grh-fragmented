@@ -40,6 +40,7 @@ $$z_1,\dots,z_n\ \text{has covolume at most}\ n\,h .$$
 
 **Depends on:**
 - [`normSqAt`, `CovolumeLe`](17-conjCoord-and-2-more.md#frag-bb750cc1)
+- [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d)
 - [`norm_det_formGram_le`](../../../../Lib/General/LinearAlgebra/GramDeterminant.lean/07-norm_det_formGram_le.md#frag-19824736) · `src/Lib/General/LinearAlgebra/GramDeterminant.lean`
 
 **Used by:**
@@ -67,7 +68,7 @@ lemma covolumeLe_of_normSqAt_le {n : ℕ} {z : Fin n → V} {h : ℝ}
     L.CovolumeLe z (n * h) :=
   fun σ ↦ norm_det_formGram_le L.posDef_gramMatrix.posSemidef fun i ↦ hz i σ
 ```
-<sub>`frag:1774f7ba` · L345–354 · uses [`normSqAt`](17-conjCoord-and-2-more.md#frag-bb750cc1), [`CovolumeLe`](17-conjCoord-and-2-more.md#frag-fc4364c6), [`norm_det_formGram_le`](../../../../Lib/General/LinearAlgebra/GramDeterminant.lean/07-norm_det_formGram_le.md#frag-19824736)</sub>
+<sub>`frag:1774f7ba` · L345–354 · uses [`normSqAt`](17-conjCoord-and-2-more.md#frag-bb750cc1), [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d), [`CovolumeLe`](17-conjCoord-and-2-more.md#frag-fc4364c6), [`norm_det_formGram_le`](../../../../Lib/General/LinearAlgebra/GramDeterminant.lean/07-norm_det_formGram_le.md#frag-19824736)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

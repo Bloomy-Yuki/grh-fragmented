@@ -42,6 +42,9 @@ content_hash: 4f1dd4bc1447
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`shiftedMean`, `partialMean`](19-partialMean-and-1-more.md#frag-a2253e1e)
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`lineShift_zero`](18-lineShift_add-and-4-more.md#frag-b3ad4ccd)
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`centreCoeff`](../../../Adelic/Witt/IwasawaDecomposition.lean/18-centreCoeff.md#frag-63156215) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
@@ -53,12 +56,16 @@ content_hash: 4f1dd4bc1447
 - [`lineShift`](17-lineShift.md#frag-551b01e5)
 
 **Used by:**
+- [`exists_straightPoint`](../UnimodularCoefficients.lean/35-exists_straightPoint.md#frag-88f1fc1e) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 - [`exists_centreCoeff_ne_zero`](../UnimodularCoefficients.lean/33-exists_centreCoeff_ne_zero.md#frag-b8bcf520) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 - [`lineShift_mul_lineShift_symm`](21-lineShift_mul_lineShift_symm.md#frag-457191d7)
 - [`radicalCentre_comp_fromBlocks`](35-radicalCentre_comp_fromBlocks.md#frag-aaccf354)
+- [`New.Exchange.IsEquivariantLift.exists_linear_partialMean`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/17-New.Exchange.IsEquivariantLift.exists_linear_partialMean.md#frag-a28795bc) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`New.Exchange.IsEquivariantLift.shearInvariant_stdColDatum`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/18-New.Exchange.IsEquivariantLift.shearInvariant_stdColDatum.md#frag-6851c794) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`isContPeriodic_centreCoeff_lineShift`](23-isContPeriodic_centreCoeff_lineShift.md#frag-0566ab52)
 - [`partialMean_radicalCentre_mul`](27-partialMean_radicalCentre_mul.md#frag-d634c47b)
 - [`shiftedMean_rat_add`](30-shiftedMean_rat_add.md#frag-e6f95398)
+- [`AgreesOnClosure.lineShift_mul`](../UnimodularCoefficients.lean/20-AgreesOnClosure.closurePart_self-and-3-more.md#frag-5748ccdd) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-b1e5d3d4"></a>
@@ -74,7 +81,7 @@ lemma shiftedMean_apply_zero (g : G E s) :
     A.shiftedMean B D T f g 0 = A.partialMean B D T f g := by
   rw [shiftedMean, lineShift_zero, one_mul]
 ```
-<sub>`frag:b1e5d3d4` · L415–417 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`shiftedMean`](19-partialMean-and-1-more.md#frag-a2253e1e), [`partialMean`](19-partialMean-and-1-more.md#frag-ae5dc90a), [`lineShift_zero`](18-lineShift_add-and-4-more.md#frag-b3ad4ccd)</sub>
+<sub>`frag:b1e5d3d4` · L415–417 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`shiftedMean`](19-partialMean-and-1-more.md#frag-a2253e1e), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`partialMean`](19-partialMean-and-1-more.md#frag-ae5dc90a), [`lineShift_zero`](18-lineShift_add-and-4-more.md#frag-b3ad4ccd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +109,7 @@ lemma exists_centreCoeff_ne_zero {g : G E s} (h_ne : A.partialMean B D T f g ≠
   by_contra! h_zero
   simp [partialMean, h_zero] at h_ne
 ```
-<sub>`frag:69469b1b` · L420–427 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`partialMean`](19-partialMean-and-1-more.md#frag-ae5dc90a), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`centreCoeff`](../../../Adelic/Witt/IwasawaDecomposition.lean/18-centreCoeff.md#frag-63156215), [`symm`](../../../Weil/MixedModel/IsotropicSplitting.lean/19-symm.md#frag-aab982fe)</sub>
+<sub>`frag:69469b1b` · L420–427 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`partialMean`](19-partialMean-and-1-more.md#frag-ae5dc90a), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`centreCoeff`](../../../Adelic/Witt/IwasawaDecomposition.lean/18-centreCoeff.md#frag-63156215), [`symm`](../../../Weil/MixedModel/IsotropicSplitting.lean/19-symm.md#frag-aab982fe)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +135,7 @@ lemma lCoord_eq_lCoord_mul_iCoord (hD : D.kAdelic = A.iAdelic * B.kAdelic) :
     D.lCoord = B.lCoord * A.iCoord := by
   simp [lCoord, iCoord, hD, Matrix.mul_assoc]
 ```
-<sub>`frag:ad56d9d7` · L430–435 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`lCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0), [`iCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-4e96bff2)</sub>
+<sub>`frag:ad56d9d7` · L430–435 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`lCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0), [`iCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-4e96bff2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -152,7 +159,7 @@ lemma actsOnFrame_lineShift_one (hD : D.kAdelic = A.iAdelic * B.kAdelic)
     (a : Matrix Unit p (𝔸 E)) : D.ActsOnFrame (A.lineShift B a) 1 := by
   simp [lineShift, hD, Matrix.mul_assoc, Matrix.add_mul]
 ```
-<sub>`frag:082d4326` · L438–441 · uses [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ActsOnFrame`](../../../Weil/MixedModel/IsotropicSplitting.lean/30-ActsOnFrame.md#frag-59ad676f), [`lineShift`](17-lineShift.md#frag-551b01e5)</sub>
+<sub>`frag:082d4326` · L438–441 · uses [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ActsOnFrame`](../../../Weil/MixedModel/IsotropicSplitting.lean/30-ActsOnFrame.md#frag-59ad676f), [`lineShift`](17-lineShift.md#frag-551b01e5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

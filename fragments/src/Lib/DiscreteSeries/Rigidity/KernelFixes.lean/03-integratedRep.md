@@ -37,6 +37,7 @@ content_hash: f11dd225a9b2
 
 **Depends on:**
 - [`New.strongIntegral`](../../../General/Analysis/HolomorphicIntegrals.lean/02-New.strongIntegral.md#frag-42e0ccae) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
+- [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
 - [`map_integratedRep`](07-map_integratedRep.md#frag-395f039a)
@@ -74,7 +75,7 @@ content_hash: f11dd225a9b2
 with π(f)x = ∫ f(g)π(g)x dg, when such a bounded operator exists. -/
 noncomputable def integratedRep : X →L[ℂ] X := strongIntegral volume fun g ↦ f g • π g
 ```
-<sub>`frag:492dffd6` · L74–78 · uses [`New.strongIntegral`](../../../General/Analysis/HolomorphicIntegrals.lean/02-New.strongIntegral.md#frag-42e0ccae)</sub>
+<sub>`frag:492dffd6` · L74–78 · uses [`New.strongIntegral`](../../../General/Analysis/HolomorphicIntegrals.lean/02-New.strongIntegral.md#frag-42e0ccae), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

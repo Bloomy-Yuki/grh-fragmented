@@ -39,6 +39,8 @@ content_hash: 4e393bee2dd7
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`secondMoment`](../../RemainingTerms/Size.lean/02-secondMoment.md#frag-7ee428ce) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`ratMiddle`, `ResidueGL`, `M`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -82,7 +84,7 @@ theorem secondMoment_compl_besselS_le [HasPrimitiveRoot5040 E] [hS : S.IsAdmissi
       {s : S.ResidueGL | ∃ t ∈ S.reducedImage besselS, s i = t i} ≤ (S.b ^ 12)⁻¹ *
         S.identitySecondMoment := by
 ```
-<sub>`frag:a505cad1` · L694–706 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`secondMoment`](../../RemainingTerms/Size.lean/02-secondMoment.md#frag-7ee428ce), [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`identitySecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-bad32240)</sub>
+<sub>`frag:a505cad1` · L694–706 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`secondMoment`](../../RemainingTerms/Size.lean/02-secondMoment.md#frag-7ee428ce), [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -153,7 +155,7 @@ end Filling
 
 end New
 ```
-<sub>`frag:fb3cc66f` · L708–758 · uses [`identitySecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-bad32240), [`identitySecondMoment_nonneg`](../Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dff6883d), [`mainSecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55), [`mainSecondMoment_nonneg`](../Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dc83ac6b), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`meetNorm`](../Climbing.lean/10-MeetsAt-and-1-more.md#frag-f983a917), [`prod_levelPrime_le_meetNorm_of_eq`](34-prod_levelPrime_le_meetNorm_of_eq.md#frag-b37c4a90) +12 more</sub>
+<sub>`frag:fb3cc66f` · L708–758 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`identitySecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-bad32240), [`identitySecondMoment_nonneg`](../Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dff6883d), [`mainSecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55), [`mainSecondMoment_nonneg`](../Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dc83ac6b), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

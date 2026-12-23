@@ -38,6 +38,7 @@ content_hash: 0be4ebd081ca
 
 **Depends on:**
 - [`exists_apply_smul_eq_of_comp_algebraMap_eq`](07-exists_apply_smul_eq_of_comp_algebraMap_eq.md#frag-9046f235)
+- [`IsProGalois`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
 - [`index_range_eq_finrank_of_smul_eq_smul`](11-index_range_eq_finrank_of_smul_eq_smul.md#frag-ca2c971e)
@@ -90,7 +91,7 @@ TODO(agent): one line saying what this block is.
       (RingHom.ext h_agree_L)
   exact ⟨g', G.faithful.eq_of_smul_eq_smul fun x ↦ (hφ g' x).trans (hg' x)⟩
 ```
-<sub>`frag:2db26b6a` · L207–216 · uses [`exists_apply_smul_eq_of_comp_algebraMap_eq`](07-exists_apply_smul_eq_of_comp_algebraMap_eq.md#frag-9046f235)</sub>
+<sub>`frag:2db26b6a` · L207–216 · uses [`exists_apply_smul_eq_of_comp_algebraMap_eq`](07-exists_apply_smul_eq_of_comp_algebraMap_eq.md#frag-9046f235), [`IsProGalois`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

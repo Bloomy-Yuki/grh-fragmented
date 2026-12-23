@@ -37,9 +37,11 @@ content_hash: cd6d00095322
 **Source:** [`src/New/Spanning/RemainingTerms/Denominators.lean` L184–196](../../../../../../src/New/Spanning/RemainingTerms/Denominators.lean#L184-L196) · **File overview:** [Denominators.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`commonIsotropic`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b) · `src/New/Spanning/Unfolding/Link.lean`
 - [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`frameImage_mulVec`](../../Unfolding/BesselLevelStructure.lean/20-frameImage_one_mulVec-and-2-more.md#frag-b087d057) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`mem_commonIsotropic_iff`](../../Unfolding/TermStructure.lean/04-framePerpToX0_apply-and-3-more.md#frag-eb91b087) · `src/New/Spanning/Unfolding/TermStructure.lean`
 - [`mem_isotropicSpan_coe`](../../Unfolding/Link.lean/28-mem_isotropicSpan_coe.md#frag-5c21fb10) · `src/New/Spanning/Unfolding/Link.lean`
@@ -71,7 +73,7 @@ lemma frameImage_one_mulVec_mem_commonIsotropic_iff (x : Fin (𝔰.ϱ + 1) → E
   rw [mem_commonIsotropic_iff, mem_commonIsotropic_iff, mem_isotropicSpan_coe,
     mem_isotropicSpan_coe, inv_inv, h_cancel, ← frameImage_mulVec, and_comm]
 ```
-<sub>`frag:7db22ee4` · L184–196 · uses [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`commonIsotropic`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`frameImage_mulVec`](../../Unfolding/BesselLevelStructure.lean/20-frameImage_one_mulVec-and-2-more.md#frag-b087d057), [`mem_commonIsotropic_iff`](../../Unfolding/TermStructure.lean/04-framePerpToX0_apply-and-3-more.md#frag-eb91b087), [`mem_isotropicSpan_coe`](../../Unfolding/Link.lean/28-mem_isotropicSpan_coe.md#frag-5c21fb10)</sub>
+<sub>`frag:7db22ee4` · L184–196 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`commonIsotropic`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`frameImage_mulVec`](../../Unfolding/BesselLevelStructure.lean/20-frameImage_one_mulVec-and-2-more.md#frag-b087d057), [`mem_commonIsotropic_iff`](../../Unfolding/TermStructure.lean/04-framePerpToX0_apply-and-3-more.md#frag-eb91b087), [`mem_isotropicSpan_coe`](../../Unfolding/Link.lean/28-mem_isotropicSpan_coe.md#frag-5c21fb10)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

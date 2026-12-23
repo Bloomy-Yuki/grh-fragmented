@@ -44,7 +44,9 @@ content_hash: 6d206c611db8
 - [`swapVar_eq`, `merge_eq`, `sign_eq_zero`, `poleOrder_eq_zero`, `zeroOrder_eq_zero`](16-crossSign_varX-and-8-more.md#frag-ce0683d8)
 - [`crossSign_eq_zero`](17-crossSign_eq_zero.md#frag-4d71ba05)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`HasBoundedIncrements.subst_swapVar_mem_iteratedGaussFiltration`](35-HasBoundedIncrements.subst_swapVar_mem_iteratedGaussFiltrati.md#frag-b159881b)
+- [`HasBoundedIncrements.add_le_sub_zeroOrder_mul_slope_add_two`](36-HasBoundedIncrements.add_le_sub_zeroOrder_mul_slope_add_two.md#frag-da031c04)
 <!-- /frag:links -->
 
 <a id="frag-6232c6c2"></a>

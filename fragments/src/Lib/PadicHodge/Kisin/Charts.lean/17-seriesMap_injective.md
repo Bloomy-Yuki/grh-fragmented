@@ -36,9 +36,11 @@ content_hash: 12c354c4753b
 **Source:** [`src/Lib/PadicHodge/Kisin/Charts.lean` L325–348](../../../../../../src/Lib/PadicHodge/Kisin/Charts.lean#L325-L348) · **File overview:** [Charts.lean](README.md)
 
 **Depends on:**
+- [`Chart`](05-Chart.md#frag-d6ef49e9)
 - [`not_p_dvd_z`](16-exists_z_dvd_xi_sub_p_mul-and-1-more.md#frag-c44e8eeb)
 - [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a)
 - [`toWittResidue`](../../PeriodRings/Ainf.lean/32-instance-SMulDistribClass-G-Ainf-WittCFlat-and-3-more.md#frag-48a48531) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Ainf.isUnit_iff_isUnit_constantCoeff`](../../PeriodRings/Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-68290c55) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791)
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`wittFq_map_residue_injective`](10-wittFq_map_residue_injective.md#frag-5936b411)
@@ -59,7 +61,7 @@ TODO(agent): one line saying what this block is.
 /-- The map Λ[[X]] → A_inf of a chart is injective. -/
 lemma seriesMap_injective : Function.Injective c.seriesMap := by
 ```
-<sub>`frag:8529fd8c` · L325–326</sub>
+<sub>`frag:8529fd8c` · L325–326 · uses [`Chart`](05-Chart.md#frag-d6ef49e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +102,7 @@ TODO(agent): one line saying what this block is.
   exact constantCoeff_divXPowOrder_eq_zero_iff.mp
     (wittFq_map_residue_injective (red_const.trans (map_zero _).symm))
 ```
-<sub>`frag:e2fb8767` · L328–348 · uses [`not_p_dvd_z`](16-exists_z_dvd_xi_sub_p_mul-and-1-more.md#frag-c44e8eeb), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`toWittResidue`](../../PeriodRings/Ainf.lean/32-instance-SMulDistribClass-G-Ainf-WittCFlat-and-3-more.md#frag-48a48531), [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`wittFq_map_residue_injective`](10-wittFq_map_residue_injective.md#frag-5936b411)</sub>
+<sub>`frag:e2fb8767` · L328–348 · uses [`Chart`](05-Chart.md#frag-d6ef49e9), [`not_p_dvd_z`](16-exists_z_dvd_xi_sub_p_mul-and-1-more.md#frag-c44e8eeb), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`toWittResidue`](../../PeriodRings/Ainf.lean/32-instance-SMulDistribClass-G-Ainf-WittCFlat-and-3-more.md#frag-48a48531), [`Ainf.isUnit_iff_isUnit_constantCoeff`](../../PeriodRings/Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-68290c55), [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`wittFq_map_residue_injective`](10-wittFq_map_residue_injective.md#frag-5936b411)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

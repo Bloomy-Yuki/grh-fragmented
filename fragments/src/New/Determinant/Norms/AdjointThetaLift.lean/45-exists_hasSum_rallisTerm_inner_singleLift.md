@@ -38,6 +38,8 @@ content_hash: 6b13aa2837dc
 
 **Depends on:**
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`principalForms`, `spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a) · `src/New/UpperBound/Objects/Rows.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -48,6 +50,7 @@ content_hash: 6b13aa2837dc
 - [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
 - [`rallisTerm`](33-rallisTerm-and-1-more.md#frag-6adc9f5b)
 - [`Data.singleLift`](10-Data.singleLift.md#frag-24e61d66)
+- [`DescentPair.gramFactor`](27-DescentPair.gramFactor.md#frag-7a66f5f5)
 - [`rallis_inner_product_cosetTerm`](../../../../Lib/SiegelWeil/RallisInner/SharpData.lean/14-rallis_inner_product_cosetTerm.md#frag-c3501498) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -58,14 +61,25 @@ content_hash: 6b13aa2837dc
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`paramV`](../../../UpperBound/Objects/AuxiliaryPair.lean/36-paramV.md#frag-01c13f1b) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`formLift`](../../../../Lib/Weil/Lift.lean/26-formLift-and-2-more.md#frag-f13ab5cd) · `src/Lib/Weil/Lift.lean`
+- [`pairThetaKernel`, `fockDatum`, `charV`, `charW`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-d5863ff0) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`highestVector`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-32a53e4a) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
+- [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`cosetTerm`](../../../../Lib/SiegelWeil/RallisInner/Doubling.lean/06-cosetTerm-and-2-more.md#frag-8c587e05) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`DescentPair.blockMass`](25-DescentPair.blockMass.md#frag-18a3bed1)
+- [`petersson`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`DescentPair.isSharp_blockDatum`](26-DescentPair.isSharp_blockDatum.md#frag-faf92d98)
 - [`nonempty_modulus_places`](../../../UpperBound/Objects/Rows.lean/07-nonempty_modulus_places.md#frag-dbd2e09e) · `src/New/UpperBound/Objects/Rows.lean`
 - [`Space.mem_levelSpace_formRep_iff`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/08-Space.formRep_apply-and-2-more.md#frag-663415da) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`levelGroup`](../../../UpperBound/Objects/AuxiliaryPair.lean/10-levelGroup.md#frag-3a7ec2bd) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`LevelPlaces.LevelForm.inner_eq_petersson`](../../../OneLift/HeckeValues/CharacterLift.lean/02-LevelPlaces.LevelForm.inner_eq_petersson.md#frag-454b80d4) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`isHCParam_paramV`](../../../UpperBound/Objects/AuxiliaryPair.lean/37-isHCParam_paramV.md#frag-200955cd) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`ofAlgForm_singleLift`](43-ofAlgForm_singleLift.md#frag-aa658093)
+- [`DescentPair.stdLevelIndex_mul_blockMass`](28-DescentPair.stdLevelIndex_mul_blockMass.md#frag-3499bba9)
+- [`FitsParams.isEdge`](../../../UpperBound/Objects/AuxiliaryPair.lean/52-FitsParams.isEdge.md#frag-50f5d6ab) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
 - [`exists_hasSum_inner_singleLift`](46-exists_hasSum_inner_singleLift.md#frag-4e97b381)
@@ -95,7 +109,7 @@ theorem exists_hasSum_rallisTerm_inner_singleLift (j : D.LiftIndex) :
           A * (D.descentPair ϑ j).gramFactor * D.rallisTerm ϑ j (D.spaceW j) x y γ)
         (inner ℂ (D.singleLift ϑ j x) (D.singleLift ϑ j y)) := by
 ```
-<sub>`frag:a6dcaeb6` · L1005–1018 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`localLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc) +4 more</sub>
+<sub>`frag:a6dcaeb6` · L1005–1018 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -150,7 +164,7 @@ TODO(agent): one line saying what this block is.
         rw [rallisTerm]; ring
     _ = stdLevelIndex O.levelGroup * dim * (C * O.blockMass * term γ) := by rw [← h_mass]; ring
 ```
-<sub>`frag:a06304be` · L1020–1054 · uses [`rallis_inner_product_cosetTerm`](../../../../Lib/SiegelWeil/RallisInner/SharpData.lean/14-rallis_inner_product_cosetTerm.md#frag-c3501498), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`fitsParams_descentPair`](../../../UpperBound/Objects/Rows.lean/43-fitsParams_descentPair.md#frag-15e2d549), [`two_mul_card_rowIndex_lt`](34-two_mul_card_rowIndex_lt.md#frag-9092ca54) +20 more</sub>
+<sub>`frag:a06304be` · L1020–1054 · uses [`rallis_inner_product_cosetTerm`](../../../../Lib/SiegelWeil/RallisInner/SharpData.lean/14-rallis_inner_product_cosetTerm.md#frag-c3501498), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) +37 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: ea54b6a59c6a
 
 **Depends on:**
 - [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Agrees`](../Setup.lean/33-ideleM-and-4-more.md#frag-42b11419) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`MeetsAt`](10-MeetsAt-and-1-more.md#frag-e236684f)
@@ -48,6 +50,7 @@ content_hash: ea54b6a59c6a
 - [`actionAt`](05-actionAt-and-2-more.md#frag-6a6dd005)
 - [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`exists_isTopIndex`](34-exists_isTopIndex.md#frag-56a91ec8)
+- [`IsTopIndex.ne_zero_or_ne_zero`](35-IsTopIndex.ne_zero_or_ne_zero.md#frag-107222bc)
 - [`PairOccursInColumnsAt.of_le`](37-PairOccursInColumnsAt.of_le.md#frag-07db398b)
 - [`pairOccursInColumnsAt_succ_of_agree`](51-pairOccursInColumnsAt_succ_of_agree.md#frag-361df716)
 
@@ -84,7 +87,7 @@ lemma exists_pairOccursInColumnsAt_top_of_meetsAt {k : S.latticeStabilizer}
     PairOccursInColumnsAt.of_le (pairOccursInColumnsAt_succ_of_agree hk w)
     ⟨x, y, hxy, rfl, rfl, h_top.1⟩ j.le_last⟩
 ```
-<sub>`frag:115524b5` · L1119–1137 · uses [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`Agrees`](../Setup.lean/33-ideleM-and-4-more.md#frag-42b11419), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`MeetsAt`](10-MeetsAt-and-1-more.md#frag-e236684f), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`PairOccursInColumnsAt`](33-PairOccursInColumnsAt-and-1-more.md#frag-413d56a0), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) +5 more</sub>
+<sub>`frag:115524b5` · L1119–1137 · uses [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Agrees`](../Setup.lean/33-ideleM-and-4-more.md#frag-42b11419), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`MeetsAt`](10-MeetsAt-and-1-more.md#frag-e236684f), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

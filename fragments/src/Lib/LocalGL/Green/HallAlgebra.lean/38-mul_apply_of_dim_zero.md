@@ -37,6 +37,7 @@ content_hash: a73527deebc7
 
 **Depends on:**
 - [`SimClass.dim`](04-StableSubspace-and-3-more.md#frag-8c83ee64)
+- [`SimClass`, `Hall`](02-SimClass-and-2-more.md#frag-e4ad9800)
 - [`eq_simClassOf_zero_of_dim_eq_zero`](37-eq_simClassOf_zero_of_dim_eq_zero.md#frag-62a8f5ec)
 - [`rankInner`, `skew`](25-blockAverage-and-7-more.md#frag-ee12d5ec)
 - [`blockAverage_of_dim_eq_zero`](30-blockAverage_of_dim_eq_zero.md#frag-00dea874)
@@ -62,7 +63,7 @@ lemma mul_apply_of_dim_zero (h_dim : o.dim = 0) : (F * H) o = F o * H o := by
     using
     star_inj.2 (rankInner_mul_eq_sum_skew 0 1 F H)
 ```
-<sub>`frag:b473098a` · L1013–1019 · uses [`SimClass.dim`](04-StableSubspace-and-3-more.md#frag-8c83ee64), [`eq_simClassOf_zero_of_dim_eq_zero`](37-eq_simClassOf_zero_of_dim_eq_zero.md#frag-62a8f5ec), [`rankInner`](25-blockAverage-and-7-more.md#frag-ee12d5ec), [`skew`](25-blockAverage-and-7-more.md#frag-31b09979), [`blockAverage_of_dim_eq_zero`](30-blockAverage_of_dim_eq_zero.md#frag-00dea874), [`rankInner_mul_eq_sum_skew`](35-rankInner_mul_eq_sum_skew.md#frag-415733c3)</sub>
+<sub>`frag:b473098a` · L1013–1019 · uses [`SimClass.dim`](04-StableSubspace-and-3-more.md#frag-8c83ee64), [`SimClass`](02-SimClass-and-2-more.md#frag-e4ad9800), [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31), [`eq_simClassOf_zero_of_dim_eq_zero`](37-eq_simClassOf_zero_of_dim_eq_zero.md#frag-62a8f5ec), [`rankInner`](25-blockAverage-and-7-more.md#frag-ee12d5ec), [`skew`](25-blockAverage-and-7-more.md#frag-31b09979), [`blockAverage_of_dim_eq_zero`](30-blockAverage_of_dim_eq_zero.md#frag-00dea874), [`rankInner_mul_eq_sum_skew`](35-rankInner_mul_eq_sum_skew.md#frag-415733c3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,7 +39,8 @@ content_hash: 8d883c5957a2
 - [`IsChar`, `groupAlgElem`](02-finMean-and-5-more.md#frag-630a779a)
 - [`IsChar.apply_inv`](12-IsChar.apply_inv.md#frag-dca5213a)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_isExpansionFamily`](35-exists_isExpansionFamily.md#frag-7ab3156f)
 <!-- /frag:links -->
 
 <a id="frag-21d77dc6"></a>

@@ -47,6 +47,8 @@ content_hash: 3d3cca220e30
 - [`invTransposeGL`](../../../General/LinearAlgebra/IntegralLattices.lean/15-invTransposeGL.md#frag-19edd59d) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`toFinGL`](../../../Shimura/Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`_root_.New.stdSpace_embFin`](../../../Adelic/Adeles/StrongApproximation.lean/05-coe_embFin-and-1-more.md#frag-ae936056) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
+- [`Space.weightRep`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`embFin`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding`](21-New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding.md#frag-bae6de01)
@@ -80,7 +82,7 @@ private lemma New.GaloisRep.exists_apply_mul_eq_of_mem_unitary {E : Type} [Field
     erw [stdSpace_embFin]
     rfl
 ```
-<sub>`frag:24b72f76` · L488–505 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Weight`](../Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`entryConj`](../../../Shimura/HeckeTower/Model.lean/03-entryConj.md#frag-df20acc2), [`invTransposeGL`](../../../General/LinearAlgebra/IntegralLattices.lean/15-invTransposeGL.md#frag-19edd59d) +2 more</sub>
+<sub>`frag:24b72f76` · L488–505 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Weight`](../Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`entryConj`](../../../Shimura/HeckeTower/Model.lean/03-entryConj.md#frag-df20acc2), [`invTransposeGL`](../../../General/LinearAlgebra/IntegralLattices.lean/15-invTransposeGL.md#frag-19edd59d) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

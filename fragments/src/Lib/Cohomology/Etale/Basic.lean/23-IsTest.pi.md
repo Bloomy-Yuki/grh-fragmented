@@ -37,6 +37,7 @@ content_hash: fbc0be80b671
 
 **Depends on:**
 - [`IsTest`](13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-ee27562d)
+- [`exists_eval₂_eq_zero`](../../../General/Algebra/AbsIntegrallyClosed.lean/03-isAlgClosed-and-1-more.md#frag-b7ecac47) · `src/Lib/General/Algebra/AbsIntegrallyClosed.lean`
 
 **Used by:**
 - [`exists_isLocalHom_eq_projHom_comp`](../../ProperBaseChange/PlaceSpace.lean/27-exists_isLocalHom_eq_projHom_comp.md#frag-594e7945) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
@@ -98,7 +99,7 @@ TODO(agent): one line saying what this block is.
     choose e he_idem h_dvd_ab h_dvd_ba using h_idem
     exact ⟨e, funext he_idem, pi_dvd_iff.mpr h_dvd_ab, pi_dvd_iff.mpr h_dvd_ba⟩
 ```
-<sub>`frag:00496979` · L637–655</sub>
+<sub>`frag:00496979` · L637–655 · uses [`exists_eval₂_eq_zero`](../../../General/Algebra/AbsIntegrallyClosed.lean/03-isAlgClosed-and-1-more.md#frag-b7ecac47)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

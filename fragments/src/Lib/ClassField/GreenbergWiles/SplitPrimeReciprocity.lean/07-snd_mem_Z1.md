@@ -37,12 +37,15 @@ content_hash: f849ae82cc72
 **Source:** [`src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean` L135–152](../../../../../../src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean#L135-L152) · **File overview:** [SplitPrimeReciprocity.lean](README.md)
 
 **Depends on:**
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4)
 - [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`mem_trivialisedCocycles`](03-mem_trivialisedCocycles.md#frag-19caef3d)
 
 **Used by:**
 - [`trivialised_mem_selmer`](../SelmerRelations.lean/09-trivialised_mem_selmer.md#frag-93ad1337) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
+- [`IsLargeLevel.SplitPlaces.snd_eq_zero_of_snd_generators_eq_zero`](24-IsLargeLevel.SplitPlaces.snd_eq_zero_of_snd_generators_eq_ze.md#frag-430bd8ae)
+- [`IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_zero`](26-IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_z.md#frag-4fe32d2a)
 <!-- /frag:links -->
 
 <a id="frag-97c1d53a"></a>
@@ -61,7 +64,7 @@ variable {X I V} {k : ℕ}
 lemma snd_mem_Z1 [Nonempty X] {p : (X → V) × (G → V)} (hp : p ∈ V.trivialisedCocycles X I) :
     p.2 ∈ Z1 V.ρ := by
 ```
-<sub>`frag:97c1d53a` · L135–140 · uses [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5)</sub>
+<sub>`frag:97c1d53a` · L135–140 · uses [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +95,7 @@ TODO(agent): one line saying what this block is.
     rw [← h_triv, map_mul, Module.End.mul_apply, h_triv, map_add, h_triv, mul_smul, add_assoc]
   exact add_left_cancel h_two_ways
 ```
-<sub>`frag:4ea6d8ce` · L142–152 · uses [`mem_trivialisedCocycles`](03-mem_trivialisedCocycles.md#frag-19caef3d)</sub>
+<sub>`frag:4ea6d8ce` · L142–152 · uses [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`mem_trivialisedCocycles`](03-mem_trivialisedCocycles.md#frag-19caef3d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: 1e95f3e0c044
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`pointTransposedLift`](../PathData.lean/21-pointTransposedLift.md#frag-6a81d46d) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
@@ -76,7 +78,7 @@ lemma pointTransposedLift_eq_sum {ϑ : D.MFoldTwist} {z : Bool} {b : ℕ} :
   simp only [map_sum, map_smul]
   rfl
 ```
-<sub>`frag:c9bd6b17` · L479–494 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`pointTransposedLift`](../PathData.lean/21-pointTransposedLift.md#frag-6a81d46d), [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`edgePointDatum`](14-edgePointDatum-and-2-more.md#frag-d9bcc2ab), [`transposedMove`](../PathData.lean/24-transposedMove-and-1-more.md#frag-bf61719b), [`modTransposedLift`](../../../../Lib/Weil/Seesaw.lean/02-kernelPair-and-2-more.md#frag-2c74c6d6), [`modDatum_factor`](../../../../Lib/Weil/DualPair/KernelLaws.lean/23-modDatum_factor.md#frag-0e90ff92) +1 more</sub>
+<sub>`frag:c9bd6b17` · L479–494 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`pointTransposedLift`](../PathData.lean/21-pointTransposedLift.md#frag-6a81d46d), [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`edgePointDatum`](14-edgePointDatum-and-2-more.md#frag-d9bcc2ab), [`transposedMove`](../PathData.lean/24-transposedMove-and-1-more.md#frag-bf61719b) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

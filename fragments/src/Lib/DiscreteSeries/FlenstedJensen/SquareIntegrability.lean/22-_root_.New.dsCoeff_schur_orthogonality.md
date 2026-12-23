@@ -37,6 +37,7 @@ content_hash: 0b9d92132a49
 
 **Depends on:**
 - [`HasLargeGap`, `formalDegree`, `dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`integral_mul_dsCoeff_translate`](16-integral_mul_dsCoeff_translate.md#frag-9d429731)
 - [`integrable`, `_root_.New.formalDegree_pos`](21-integrable-and-3-more.md#frag-e3a8315f)
@@ -66,7 +67,7 @@ theorem _root_.New.dsCoeff_schur_orthogonality (hg : l.HasLargeGap A) (x a : USi
     l.formalDegree * ∫ y : USign ε, l.dsCoeff (x * y * a :) * conj (l.dsCoeff y) =
       l.dsCoeff x * l.dsCoeff a := by
 ```
-<sub>`frag:5bcd275b` · L602–607 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`formalDegree`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e)</sub>
+<sub>`frag:5bcd275b` · L602–607 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`formalDegree`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
   simp_rw [mul_comm _ (conj _), ← dsCoeff_inv hg, h_left, h_right]
   linear_combination l.dsCoeff x * l.dsCoeff a * h_norm
 ```
-<sub>`frag:a3166ac3` · L609–622 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`integral_mul_dsCoeff_translate`](16-integral_mul_dsCoeff_translate.md#frag-9d429731), [`integrable`](21-integrable-and-3-more.md#frag-e3a8315f), [`HCParam.dsGenerator`](12-HCParam.DsModule-and-2-more.md#frag-28ebd08e), [`New.integral_conj_weightMinors_lowestKType_mul_dsCoeff`](../PsiKTypes.lean/19-New.integral_conj_weightMinors_lowestKType_mul_dsCoeff.md#frag-3914d25a), [`formalDegree`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`dsCoeff_inv`](../PsiKTypes.lean/07-dsCoeff_inv.md#frag-413c5ba0) +1 more</sub>
+<sub>`frag:a3166ac3` · L609–622 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`integral_mul_dsCoeff_translate`](16-integral_mul_dsCoeff_translate.md#frag-9d429731), [`integrable`](21-integrable-and-3-more.md#frag-e3a8315f), [`HCParam.dsGenerator`](12-HCParam.DsModule-and-2-more.md#frag-28ebd08e), [`New.integral_conj_weightMinors_lowestKType_mul_dsCoeff`](../PsiKTypes.lean/19-New.integral_conj_weightMinors_lowestKType_mul_dsCoeff.md#frag-3914d25a), [`formalDegree`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

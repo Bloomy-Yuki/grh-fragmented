@@ -120,7 +120,7 @@ TODO(agent): one line saying what this block is.
   · simp [inv, D, ← t.eq_symm_apply, DFunLike.ext_iff, h_gen (ψ _), mul_comm]
   · simpa [inv, D] using (h_gen (t (l ∘ₗ .smulRight LinearMap.id x)) 1).symm
 ```
-<sub>`frag:1a654f28` · L459–482</sub>
+<sub>`frag:1a654f28` · L459–482 · uses [`GalLattice`](02-GalLattice.md#frag-383770f6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,6 +41,7 @@ content_hash: f7859b0571f9
 - [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.quotMeasure`](../FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`measurePreserving_orbitMeasure`](../../QuotientMeasure/Basic.lean/12-IsCutoff.integral_orbitMeasure-and-1-more.md#frag-30e5a81b) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
+- [`_root_.MeasureTheory.MeasurePreserving.fubini`](../../../General/Measure/IdempotentKernel.lean/07-_root_.MeasureTheory.MeasurePreserving.fubini.md#frag-8a266f8f) · `src/Lib/General/Measure/IdempotentKernel.lean`
 
 **Used by:**
 - [`integral_quotMeasure_eq_classSum`](12-integral_quotMeasure_eq_classSum.md#frag-5be3235c)
@@ -69,7 +70,7 @@ lemma integral_quotMeasure_integral {V : Space E n 1} {Φ : G E (1 : n → ℤˣ
   obtain ⟨h_prod, h_eq⟩ := (measurePreserving_orbitMeasure (ν := count (α := V.Γ))).fubini hΦ
   exact ⟨h_prod.integral_prod_left, h_eq⟩
 ```
-<sub>`frag:6829da91` · L264–276 · uses [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space.quotMeasure`](../FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`measurePreserving_orbitMeasure`](../../QuotientMeasure/Basic.lean/12-IsCutoff.integral_orbitMeasure-and-1-more.md#frag-30e5a81b)</sub>
+<sub>`frag:6829da91` · L264–276 · uses [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space.quotMeasure`](../FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`measurePreserving_orbitMeasure`](../../QuotientMeasure/Basic.lean/12-IsCutoff.integral_orbitMeasure-and-1-more.md#frag-30e5a81b), [`_root_.MeasureTheory.MeasurePreserving.fubini`](../../../General/Measure/IdempotentKernel.lean/07-_root_.MeasureTheory.MeasurePreserving.fubini.md#frag-8a266f8f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

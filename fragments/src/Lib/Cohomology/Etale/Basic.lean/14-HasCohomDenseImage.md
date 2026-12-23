@@ -37,7 +37,7 @@ content_hash: d344587501ea
 
 **Depends on:**
 - [`IsCohomDense`](05-fibreProd.snd-and-5-more.md#frag-0c89b1fe)
-- [`locConstCoeff`, `mapOnTests`](13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e)
+- [`locConstCoeff`, `mapOnTests`, `PointFunctor`](13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e)
 
 **Used by:**
 - [`IsCohomContinuous.of_hasCohomDenseImage`](../FilteredLimits.lean/30-IsCohomContinuous.of_hasCohomDenseImage.md#frag-e5f74e6d) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
@@ -62,7 +62,7 @@ content_hash: d344587501ea
 coefficient functor of locally constant functions Spec A → Λ. -/
 abbrev HasCohomDenseImage : Prop := IsCohomDense (locConstCoeff Λ) (range (mapOnTests u))
 ```
-<sub>`frag:77c743a1` · L476–478 · uses [`IsCohomDense`](05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`locConstCoeff`](13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`mapOnTests`](13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-57b43318)</sub>
+<sub>`frag:77c743a1` · L476–478 · uses [`IsCohomDense`](05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`locConstCoeff`](13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`mapOnTests`](13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-57b43318), [`PointFunctor`](13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

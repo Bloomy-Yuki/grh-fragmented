@@ -38,12 +38,18 @@ content_hash: a6b164996a28
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`CoordChange`](11-CoordChange.md#frag-1c7d38de)
 - [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`weilMultiplier`](../AdelicRepresentation.lean/06-weilMultiplier-and-3-more.md#frag-60659bd4) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`𝒮`, `ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`map`](15-map.md#frag-0ebb22f8)
-- [`smul_apply`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-dcf5fea7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`ext`, `smul_apply`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-433397df) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`weilRep`](../WeilOperators.lean/12-weilRep.md#frag-8d8dcc3b) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`integrated_apply_eq_integral`](../HeisenbergModel.lean/33-Rep.map_integrated-and-4-more.md#frag-300403b1) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`transport_apply`](../WeilOperators.lean/38-transport_apply.md#frag-44564cb6) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`beta_phi`](12-beta_phi.md#frag-1f097f78)
+- [`map_integral_and_map_vacuum`](../WeilOperators.lean/36-map_integral_and_map_vacuum.md#frag-e98db155) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`vacuumFn_apply`](13-vacuumFn_apply.md#frag-87c8ff6c)
 
 **Used by:**
@@ -67,7 +73,7 @@ lemma map_omega {g : G E s} {g₁ : G E s₁}
     {c : ℂ} (hc : σ (weilMultiplier g₁) = c * weilMultiplier g) (f : 𝒮 V₁) :
     D.map (V₁.ω g₁ f) = c • V.ω g (D.map f) := by
 ```
-<sub>`frag:6ffdb61d` · L412–418 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`weilMultiplier`](../AdelicRepresentation.lean/06-weilMultiplier-and-3-more.md#frag-60659bd4), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`map`](15-map.md#frag-0ebb22f8), [`ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e)</sub>
+<sub>`frag:6ffdb61d` · L412–418 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`CoordChange`](11-CoordChange.md#frag-1c7d38de), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`weilMultiplier`](../AdelicRepresentation.lean/06-weilMultiplier-and-3-more.md#frag-60659bd4), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`map`](15-map.md#frag-0ebb22f8) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +105,7 @@ TODO(agent): one line saying what this block is.
   simp [hc, ← h_phi_mulVec, ← map_sub, beta_phi, mul_assoc, h_val,
     map_integral_and_map_vacuum D.beta_phi D.vacuumFn_apply]
 ```
-<sub>`frag:9070c3be` · L420–431 · uses [`ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`map`](15-map.md#frag-0ebb22f8), [`smul_apply`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-dcf5fea7), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`beta_phi`](12-beta_phi.md#frag-1f097f78), [`vacuumFn_apply`](13-vacuumFn_apply.md#frag-87c8ff6c)</sub>
+<sub>`frag:9070c3be` · L420–431 · uses [`ext`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-433397df), [`ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`CoordChange`](11-CoordChange.md#frag-1c7d38de), [`map`](15-map.md#frag-0ebb22f8), [`weilRep`](../WeilOperators.lean/12-weilRep.md#frag-8d8dcc3b), [`smul_apply`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-dcf5fea7), [`integrated_apply_eq_integral`](../HeisenbergModel.lean/33-Rep.map_integrated-and-4-more.md#frag-300403b1) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

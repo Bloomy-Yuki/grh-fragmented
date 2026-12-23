@@ -37,19 +37,25 @@ content_hash: 20db65e5b448
 
 **Depends on:**
 - [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `Ω`, `decompGroup`, `DiscreteUnits`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ordRat`, `DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
-- [`Ω`, `decompGroup`, `DiscreteUnits`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`exists_uniformiser`](26-exists_uniformiser.md#frag-cf2d4c44)
 - [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`IsUniformiser.valuation_pow_eq_zpow_iff_mul_ordRat_eq`](../LocalFields.lean/12-IsUniformiser.valuation_pow_eq_zpow_iff_mul_ordRat-and-3-more.md#frag-d7da4804) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`isLocalGalois_decompGroup`](25-isLocalGalois_decompGroup-and-2-more.md#frag-37966a40)
 - [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`isEquiv`](../ValuationSubrings.lean/09-isEquiv.md#frag-711a9363) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`ordRat_fixedFieldOf_decompGroup`](27-ordRat_fixedFieldOf_decompGroup.md#frag-0756dbc4)
 
 **Used by:**
+- [`sum_ord_smul_frob_eq_zero`](../../Global/ExistenceTheorem.lean/10-sum_ord_smul_frob_eq_zero.md#frag-37904347) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 - [`IsTameGeneratorFor.kummer_apply_conj`](../../GreenbergWiles/SplitPrimeReciprocity.lean/16-IsTameGeneratorFor.kummer_apply_conj.md#frag-0769eaec) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`ordRat_smul`](32-ordRat_smul.md#frag-cabfa926)
 - [`ramification_in_tower`](34-ramification_in_tower.md#frag-c2b42346)
+- [`cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiFamily`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/33-cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiF.md#frag-cbb4e35b) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`artin_reciprocity_of_mem_component`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/14-artin_reciprocity_of_mem_component.md#frag-f3329d24) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`exists_isPlaceOver_prime`](../../../GaloisRep/Main/SelmerModules.lean/17-exists_isPlaceOver_prime.md#frag-3f14575e) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 <!-- /frag:links -->
 
 <a id="frag-6c99f8f7"></a>
@@ -70,7 +76,7 @@ valuation of x. -/
 lemma ordRat_ofBase (h : IsPlaceOver A v) (x : Kˣ) :
     ordRat K A (ofBase Γ Ω (Additive.ofMul x)) = -(v.valuation K x).log := by
 ```
-<sub>`frag:6c99f8f7` · L722–729 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5), [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e)</sub>
+<sub>`frag:6c99f8f7` · L722–729 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5), [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +113,7 @@ TODO(agent): one line saying what this block is.
       h.isEquiv.eq_iff.mpr h_val
   simpa [a, h.ordRat_fixedFieldOf_decompGroup Γ] using h_ord_eq
 ```
-<sub>`frag:d88f6d90` · L731–747 · uses [`exists_uniformiser`](26-exists_uniformiser.md#frag-cf2d4c44), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5), [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`isLocalGalois_decompGroup`](25-isLocalGalois_decompGroup-and-2-more.md#frag-37966a40), [`DiscreteUnits`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) +3 more</sub>
+<sub>`frag:d88f6d90` · L731–747 · uses [`exists_uniformiser`](26-exists_uniformiser.md#frag-cf2d4c44), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`ClosurePlace`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5), [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

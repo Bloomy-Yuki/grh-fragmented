@@ -38,6 +38,7 @@ content_hash: b147bb521ea7
 **Depends on:**
 - [`IsReflection`, `toFinGL`](09-torsionClass-and-6-more.md#frag-854bf726)
 - [`IsFrameFor`](03-AdelicTorsion-and-2-more.md#frag-a7f08d46)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`map_conjTranspose_mul_mul`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-e0ecec14) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
@@ -91,7 +92,7 @@ lemma IsFrameFor.conj_iff : IsFrameFor (zᴴ * β * z.val) x ↔ IsFrameFor β (
   -- `↓`: the rule must fire before `simp` pushes `map` through `ᴴ`.
   simp [IsFrameFor, ↓map_conjTranspose_mul_mul, mul_assoc]
 ```
-<sub>`frag:137c4ba0` · L205–209 · uses [`IsFrameFor`](03-AdelicTorsion-and-2-more.md#frag-a7f08d46), [`toFinGL`](09-torsionClass-and-6-more.md#frag-dd876cc9), [`map_conjTranspose_mul_mul`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-e0ecec14)</sub>
+<sub>`frag:137c4ba0` · L205–209 · uses [`IsFrameFor`](03-AdelicTorsion-and-2-more.md#frag-a7f08d46), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`toFinGL`](09-torsionClass-and-6-more.md#frag-dd876cc9), [`map_conjTranspose_mul_mul`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-e0ecec14)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

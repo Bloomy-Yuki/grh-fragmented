@@ -39,6 +39,7 @@ content_hash: d3a8f39667b6
 **Depends on:**
 - [`quadInt`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95) · `src/Lib/CM/Sigma/Basic.lean`
 - [`integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`normPairClosure`](../../../General/NumberTheory/PadicLimitsValuation.lean/09-normPairClosure.md#frag-e0fcbcba) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
 - [`isSeriesGenerator_translatedY`](../../FormalGroup/IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 
@@ -68,7 +69,7 @@ lemma mem_integralSeriesRing_of_mem_normPairClosure {F : ℂ_[p] → ℂ_[p] →
   rintro x ⟨a, ha, rfl⟩
   exact h_base a ha
 ```
-<sub>`frag:ad3a3a60` · L319–329 · uses [`quadInt`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`normPairClosure`](../../../General/NumberTheory/PadicLimitsValuation.lean/09-normPairClosure.md#frag-e0fcbcba), [`isSeriesGenerator_translatedY`](../../FormalGroup/IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b)</sub>
+<sub>`frag:ad3a3a60` · L319–329 · uses [`quadInt`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`normPairClosure`](../../../General/NumberTheory/PadicLimitsValuation.lean/09-normPairClosure.md#frag-e0fcbcba), [`isSeriesGenerator_translatedY`](../../FormalGroup/IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

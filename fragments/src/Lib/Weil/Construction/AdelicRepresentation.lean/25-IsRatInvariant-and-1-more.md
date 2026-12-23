@@ -37,10 +37,12 @@ content_hash: bef8564334fd
 
 **Depends on:**
 - [`ratVectors`](21-ratVectors.md#frag-7be325d9)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`heisenbergOp`, `vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
 - [`IsThetaFunctional.isRatInvariant`, `IsThetaFunctional.quotMean_eq_one`](26-IsThetaFunctional.isRatInvariant-and-1-more.md#frag-67ecde00)
@@ -54,6 +56,7 @@ content_hash: bef8564334fd
 - [`exists_theta_boxProd_eq_mul`](../../MixedModel/ThetaInvariance.lean/20-exists_theta_boxProd_eq_mul.md#frag-bcc9e941) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`exists_zeroTerm`](../../MixedModel/ZeroTerm.lean/03-exists_zeroTerm.md#frag-870fa522) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`injective_apply_heisenbergOp`](38-injective_apply_heisenbergOp.md#frag-4bb5b61e)
+- [`exists_isThetaFunctional_signedSpace`](40-exists_isThetaFunctional_signedSpace.md#frag-fd8c7fd9)
 - [`IsThetaFunctional.comp`](41-IsThetaFunctional.comp.md#frag-057dac31)
 - [`isThetaFunctional_rawTheta`](44-isThetaFunctional_rawTheta.md#frag-26cc048f)
 - [`_root_.New.CoordChange.exists_theta_omega_map`](../CanonicalTheta.lean/02-_root_.New.CoordChange.exists_theta_omega_map.md#frag-dcf571a9) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
@@ -76,7 +79,7 @@ Heisenberg operators: ℓ(ρ(γ)v) = ℓ(v) for all v and all γ in `V.ratVector
 def IsRatInvariant : Prop :=
   ∀ᵉ (γ ∈ V.ratVectors) (v : Model (adelicHeisenberg E s)), ℓ (heisenbergOp γ v) = ℓ v
 ```
-<sub>`frag:6e88e250` · L535–541 · uses [`ratVectors`](21-ratVectors.md#frag-7be325d9), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378)</sub>
+<sub>`frag:6e88e250` · L535–541 · uses [`ratVectors`](21-ratVectors.md#frag-7be325d9), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +107,7 @@ def IsThetaFunctional : Prop :=
   quotMean V.ratVectors (fun x : n → 𝔸 E ↦
     θ (heisenbergOp x IsVacuum.vacElem) * conj (θ (heisenbergOp x IsVacuum.vacElem))) = 1
 ```
-<sub>`frag:0e4aa9a1` · L544–551 · uses [`IsRatInvariant`](#frag-6e88e250), [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`ratVectors`](21-ratVectors.md#frag-7be325d9), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696)</sub>
+<sub>`frag:0e4aa9a1` · L544–551 · uses [`IsRatInvariant`](#frag-6e88e250), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`ratVectors`](21-ratVectors.md#frag-7be325d9), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

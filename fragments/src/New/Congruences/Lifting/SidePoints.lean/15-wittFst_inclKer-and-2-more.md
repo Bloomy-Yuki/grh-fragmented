@@ -43,6 +43,9 @@ content_hash: 58b815f8b059
 - [`Letter`, `letterTeich`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`SidePairing`, `inclKer`](12-inclKer-and-9-more.md#frag-53fe6f49)
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`KummerChart.PairingSide.wittFst`, `KummerChart.PairingSide.projTrivial`](../CupProductBound.lean/04-KummerChart.PairingSide.trivialLattice-and-2-more.md#frag-1c193bdc) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`_root_.New.Lift.diagTensor_induction`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/09-induction-and-2-more.md#frag-147cb3e1) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 - [`mulZeta`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-77a43d7f) · `src/Lib/PadicHodge/Kisin/Modules.lean`
@@ -79,7 +82,7 @@ lemma wittFst_inclKer : ∀ y : S.Ambient,
     S.wittFst (S.inclKer.wittMap y) = y ∧ S.projTrivial.wittMap (S.inclKer.wittMap y) = 0 :=
   diagTensor_induction (by simp)
 ```
-<sub>`frag:b6de8f8d` · L337–349 · uses [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`SidePairing`](12-inclKer-and-9-more.md#frag-53fe6f49), [`KummerChart.PairingSide.wittFst`](../CupProductBound.lean/04-KummerChart.PairingSide.trivialLattice-and-2-more.md#frag-1c193bdc), [`inclKer`](12-inclKer-and-9-more.md#frag-80877b05), [`KummerChart.PairingSide.projTrivial`](../CupProductBound.lean/04-KummerChart.PairingSide.trivialLattice-and-2-more.md#frag-63a21335), [`_root_.New.Lift.diagTensor_induction`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/09-induction-and-2-more.md#frag-147cb3e1)</sub>
+<sub>`frag:b6de8f8d` · L337–349 · uses [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`SidePairing`](12-inclKer-and-9-more.md#frag-53fe6f49), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KummerChart.PairingSide.wittFst`](../CupProductBound.lean/04-KummerChart.PairingSide.trivialLattice-and-2-more.md#frag-1c193bdc) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +110,7 @@ lemma wittPairing_wittFst_mulZeta (x : S.extensionLattice.Ambient)
   revert x y
   exact diagTensor_induction fun _ _ ↦ diagTensor_induction (by simp [mulZeta, modPairing])
 ```
-<sub>`frag:e27e0410` · L352–359 · uses [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`KummerChart.PairingSide.wittFst`](../CupProductBound.lean/04-KummerChart.PairingSide.trivialLattice-and-2-more.md#frag-1c193bdc), [`_root_.New.Lift.diagTensor_induction`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/09-induction-and-2-more.md#frag-147cb3e1), [`mulZeta`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-77a43d7f), [`Pairing.modPairing`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/07-Pairing.modPairing-and-1-more.md#frag-9eee32c1)</sub>
+<sub>`frag:e27e0410` · L352–359 · uses [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`SidePairing`](12-inclKer-and-9-more.md#frag-53fe6f49), [`KummerChart.PairingSide.wittFst`](../CupProductBound.lean/04-KummerChart.PairingSide.trivialLattice-and-2-more.md#frag-1c193bdc), [`_root_.New.Lift.diagTensor_induction`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/09-induction-and-2-more.md#frag-147cb3e1) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -135,7 +138,7 @@ lemma isUnit_letterTeich_sub {i j : k.Letter} (h_ne : j ≠ i) :
   rw [← map_sub]
   exact (isUnit_teichmuller_sub (Units.ext.mt h_ne)).map _
 ```
-<sub>`frag:e359db78` · L362–369 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`letterTeich`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-2b634752), [`WittFq`](../../../../Lib/PadicHodge/Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`isUnit_teichmuller_sub`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-cfdeaa78)</sub>
+<sub>`frag:e359db78` · L362–369 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`letterTeich`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-2b634752), [`WittFq`](../../../../Lib/PadicHodge/Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`isUnit_teichmuller_sub`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-cfdeaa78)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

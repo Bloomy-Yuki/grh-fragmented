@@ -38,7 +38,8 @@ content_hash: 702c0776d4f5
 **Depends on:**
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Form`](../Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
-- [`G`, `HasLevel`, `GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`GInf`, `G`, `HasLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`formRep`](../Basic.lean/21-formRep.md#frag-67b3dc7b) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
@@ -82,7 +83,7 @@ theorem Space.formRep_apply (k : Gf E n) (y : V.Form α) (g : G E s) :
     V.formRep α k y g = y (g * (1, k)) :=
   rfl
 ```
-<sub>`frag:938d45eb` · L191–194 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Form`](../Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`formRep`](../Basic.lean/21-formRep.md#frag-67b3dc7b)</sub>
+<sub>`frag:938d45eb` · L191–194 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Form`](../Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`formRep`](../Basic.lean/21-formRep.md#frag-67b3dc7b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +111,7 @@ lemma Space.mem_levelSpace_formRep_iff {J : Subgroup (Gf E n)} {y : V.Form α} :
     Subtype.ext_iff.trans funext_iff
   simp [h_fix]
 ```
-<sub>`frag:663415da` · L197–204 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Form`](../Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`formRep`](../Basic.lean/21-formRep.md#frag-67b3dc7b), [`HasLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba)</sub>
+<sub>`frag:663415da` · L197–204 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Form`](../Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`formRep`](../Basic.lean/21-formRep.md#frag-67b3dc7b), [`HasLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -137,7 +138,7 @@ lemma hasLevel_realConv (K : OpenSubgroup (Gf E n)) (h_level : HasLevel F K) :
   have h_comm (x : GInf E s) : g * (1, k) * (x, 1) = g * (x, 1) * (1, k) := by simp [Prod.ext_iff]
   simp only [realConv, h_comm, h_level k hk]
 ```
-<sub>`frag:5655cb83` · L207–213 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`HasLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a)</sub>
+<sub>`frag:5655cb83` · L207–213 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`HasLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

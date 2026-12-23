@@ -38,6 +38,7 @@ content_hash: db716de78b5d
 **Depends on:**
 - [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`α`](13-fragment.md#frag-ada03329)
 - [`betaKInE`](../PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-1d134102) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`relDifferentGen`](../PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
@@ -64,7 +65,7 @@ lemma alpha_apply (w : FinPlace (P.E s)) :
       algebraMap (P.E s) (𝔸f (P.E s)) (P.relDifferentGen s).val⁻¹ w else 1 :=
   diagonalAtPlaces_apply _ _ w
 ```
-<sub>`frag:d85fdab6` · L281–287 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`α`](13-fragment.md#frag-ada03329), [`betaKInE`](../PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-1d134102), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`relDifferentGen`](../PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282), [`diagonalAtPlaces_apply`](09-diagonalAtPlaces_apply.md#frag-2044a3c1)</sub>
+<sub>`frag:d85fdab6` · L281–287 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`α`](13-fragment.md#frag-ada03329), [`betaKInE`](../PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-1d134102), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`relDifferentGen`](../PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282), [`diagonalAtPlaces_apply`](09-diagonalAtPlaces_apply.md#frag-2044a3c1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

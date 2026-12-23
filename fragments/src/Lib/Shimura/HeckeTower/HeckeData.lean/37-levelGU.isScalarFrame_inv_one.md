@@ -37,8 +37,10 @@ content_hash: aa2b9f65fa34
 **Source:** [`src/Lib/Shimura/HeckeTower/HeckeData.lean` L704–707](../../../../../../src/Lib/Shimura/HeckeTower/HeckeData.lean#L704-L707) · **File overview:** [HeckeData.lean](README.md)
 
 **Depends on:**
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelGU`](23-invHeckeIsogeny-and-2-more.md#frag-51e437ba)
 - [`IsScalarFrame`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-f4b3b7c6) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`IsScalarFrame.eq_one_of_mem_levelGU`](36-IsScalarFrame.eq_one_of_mem_levelGU.md#frag-1577c205)
 
 **Used by:**
 - [`New.GaloisRep.exists_frame_extension`](../../../GaloisRep/Main/SeedRepresentation.lean/04-New.GaloisRep.exists_frame_extension.md#frag-3621e5d3) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
@@ -60,7 +62,7 @@ lemma levelGU.isScalarFrame_inv_one (h : x ∈ levelGU n 𝔑) : IsScalarFrame x
   obtain ⟨⟨c, hc⟩, -⟩ := Subgroup.mem_inf.1 (inv_mem h)
   rwa [hc.eq_one_of_mem_levelGU h] at hc
 ```
-<sub>`frag:e094a165` · L704–707 · uses [`levelGU`](23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`IsScalarFrame`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-f4b3b7c6)</sub>
+<sub>`frag:e094a165` · L704–707 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`levelGU`](23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`IsScalarFrame`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-f4b3b7c6), [`IsScalarFrame.eq_one_of_mem_levelGU`](36-IsScalarFrame.eq_one_of_mem_levelGU.md#frag-1577c205)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

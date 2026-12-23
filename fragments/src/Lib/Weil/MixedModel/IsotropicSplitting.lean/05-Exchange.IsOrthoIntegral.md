@@ -49,7 +49,7 @@ content_hash: 99b44ef2a5a2
 - [`exists_isBaseAdapted_comp_removePlanes`](../AdaptedSplitting.lean/13-exists_isBaseAdapted_comp_removePlanes.md#frag-86e636a3) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`Exchange.isOrthoIntegral_hyperbolicSpace_x`](06-Exchange.isOrthoIntegral_hyperbolicSpace_x.md#frag-815d2b1f)
 - [`Exchange.isOrthoIntegral_hyperbolicSpace_x_inv`](07-Exchange.isOrthoIntegral_hyperbolicSpace_x_inv.md#frag-03441c91)
-- [`Exchange.isOrthoIntegral_hyperbolicSpace`, `of_stdForm`, `one`, `conjTranspose_map_mul_map`](08-Exchange.isOrthoIntegral_hyperbolicSpace-and-4-more.md#frag-99cb3924)
+- [`Exchange.isOrthoIntegral_hyperbolicSpace`, `of_stdForm`, `one`, `conjTranspose_map_mul_map`, `snd_mem_Ô`](08-Exchange.isOrthoIntegral_hyperbolicSpace-and-4-more.md#frag-99cb3924)
 - [`mul`](09-mul.md#frag-49726327)
 - [`block_diag`](10-block_diag.md#frag-7c3c4788)
 - [`of_eq_submatrix_mul_of_injective`](11-of_eq_submatrix_mul_of_injective.md#frag-3ab1ea0a)

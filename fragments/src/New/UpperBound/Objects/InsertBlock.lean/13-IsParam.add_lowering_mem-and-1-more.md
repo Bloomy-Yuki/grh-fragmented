@@ -40,6 +40,7 @@ content_hash: a8e347e12eef
 **Depends on:**
 - [`HCParam`, `toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsParam`](05-IsParam.md#frag-cf21d840)
+- [`CentreSystem`](02-CentreSystem.md#frag-9f0f3b5f)
 - [`lowering`, `entries`](03-block-and-6-more.md#frag-0661507e)
 
 **Used by:**
@@ -63,7 +64,7 @@ lemma IsParam.add_lowering_mem (hl : X.IsParam B σ l) (x : n) :
     l x + X.lowering B ∈ X.entries B := by
   simp [← hl.image_eq]
 ```
-<sub>`frag:a5be741b` · L219–225 · uses [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsParam`](05-IsParam.md#frag-cf21d840), [`lowering`](03-block-and-6-more.md#frag-0661507e), [`entries`](03-block-and-6-more.md#frag-4fdc01e9)</sub>
+<sub>`frag:a5be741b` · L219–225 · uses [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsParam`](05-IsParam.md#frag-cf21d840), [`CentreSystem`](02-CentreSystem.md#frag-9f0f3b5f), [`lowering`](03-block-and-6-more.md#frag-0661507e), [`entries`](03-block-and-6-more.md#frag-4fdc01e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +90,7 @@ lemma IsParam.neg_signs (hl : X.IsParam B σ l) : X.IsParam B (-σ) (toHCParam (
   image_eq := hl.image_eq
   sign_eq x := by rw [Pi.neg_apply, hl.sign_eq, neg_mul]
 ```
-<sub>`frag:b755333e` · L228–233 · uses [`IsParam`](05-IsParam.md#frag-cf21d840), [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d)</sub>
+<sub>`frag:b755333e` · L228–233 · uses [`IsParam`](05-IsParam.md#frag-cf21d840), [`CentreSystem`](02-CentreSystem.md#frag-9f0f3b5f), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -53,7 +53,8 @@ content_hash: 77fccba8afac
 - [`finAdele_pow_apply`](../../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-ef2f1416) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`mem_lattice_iff_idem_smul`](07-mem_lattice_iff_idem_smul.md#frag-9b22572c)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_finite_representatives`](10-exists_finite_representatives.md#frag-c553b94e)
 <!-- /frag:links -->
 
 <a id="frag-240e6ddf"></a>

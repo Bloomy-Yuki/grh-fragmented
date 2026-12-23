@@ -47,6 +47,7 @@ content_hash: fcbd8bc1a6ce
 - [`IsExponent.apply_mulSingle_eq_or_apply_permGL_inv_eq_zero`](../SortedExponents.lean/13-IsExponent.apply_mulSingle_eq_or_apply_permGL_inv_eq_zero.md#frag-112c4824) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`IsExponent.apply_permGL_swap_compactMean_ne_zero`](../SortedExponents.lean/14-IsExponent.apply_permGL_swap_compactMean_ne_zero.md#frag-0d79cfba) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`IsExponent.exists_sorted`](../SortedExponents.lean/15-IsExponent.exists_sorted.md#frag-d8783dd4) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`exists_sorted_isIwahoriEigen_of_diagGL_smul`](../SortedExponents.lean/19-exists_sorted_isIwahoriEigen_of_diagGL_smul.md#frag-1df567ba) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`New.IsExponent.eq_zero_of_eq_zero_on_spherical`](../SphericalExponents.lean/22-New.IsExponent.eq_zero_of_eq_zero_on_spherical.md#frag-924299b0) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
 <!-- /frag:links -->
 

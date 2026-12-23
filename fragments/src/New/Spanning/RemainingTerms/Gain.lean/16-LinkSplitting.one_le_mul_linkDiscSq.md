@@ -38,8 +38,10 @@ content_hash: 0d63813f1742
 
 **Depends on:**
 - [`LinkSplitting`](../Cut.lean/13-LinkSplitting.md#frag-20251d27) · `src/New/Spanning/RemainingTerms/Cut.lean`
+- [`Classes`, `G`, `ResidueGL`, `M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
-- [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`linkDiscSq`](../BorderedDeterminant.lean/05-linkMetric-and-1-more.md#frag-1013b464) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) · `src/New/Spanning/Bessel/Basic.lean`
@@ -77,7 +79,7 @@ lemma LinkSplitting.one_le_mul_linkDiscSq {x' i : ℕ} (D : S.LinkSplitting c c'
     1 ≤ ((2 / S.M : ℝ) ^ (2 * i * numInfPlaces E)) ^ 2 *
       (S.linkDiscSq D.complCols D.complLattice * S.linkDiscSq D'.complCols D'.complLattice) := by
 ```
-<sub>`frag:7f7ec3f2` · L333–344 · uses [`LinkSplitting`](../Cut.lean/13-LinkSplitting.md#frag-20251d27), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`linkDiscSq`](../BorderedDeterminant.lean/05-linkMetric-and-1-more.md#frag-1013b464)</sub>
+<sub>`frag:7f7ec3f2` · L333–344 · uses [`LinkSplitting`](../Cut.lean/13-LinkSplitting.md#frag-20251d27), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +123,7 @@ TODO(agent): one line saying what this block is.
     h_common_common, h_common_compl, h_compl_common] at h_pair
   simpa using h_pair
 ```
-<sub>`frag:2aa4063e` · L346–369 · uses [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`linkForm`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-9a79c88e), [`gram_linkForm_eq_zero_of_le_link`](../BorderedDeterminant.lean/04-gram_linkForm_eq_zero_of_le_link.md#frag-a66ba604), [`one_le_mul_linkDiscSq`](13-one_le_mul_linkDiscSq.md#frag-f7e5ece2), [`det_conjTranspose_mul_linkForm_mul_ne_zero`](14-det_conjTranspose_mul_linkForm_mul_ne_zero.md#frag-627b158e), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) +3 more</sub>
+<sub>`frag:2aa4063e` · L346–369 · uses [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`linkForm`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-9a79c88e), [`gram_linkForm_eq_zero_of_le_link`](../BorderedDeterminant.lean/04-gram_linkForm_eq_zero_of_le_link.md#frag-a66ba604), [`one_le_mul_linkDiscSq`](13-one_le_mul_linkDiscSq.md#frag-f7e5ece2) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,8 @@ content_hash: fc31fb9d6374
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`unitriangular`](../../../General/Groups/BesselGroups.lean/11-unitriangular.md#frag-1d4775f4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`gradeOf`](04-gradeOf.md#frag-87d30951)
+- [`Grading`](03-Grading.md#frag-8d1e1435)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6)
 
@@ -101,7 +103,7 @@ raises grades. -/
 def unipotent : Subgroup (G E ε) :=
   (unitriangular (fun i ↦ -Y.gradeOf i) (𝔸 E)).comap V.ratCoordMatrix.toHomUnits
 ```
-<sub>`frag:2b9ea3db` · L142–145 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unitriangular`](../../../General/Groups/BesselGroups.lean/11-unitriangular.md#frag-1d4775f4), [`gradeOf`](04-gradeOf.md#frag-87d30951), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6)</sub>
+<sub>`frag:2b9ea3db` · L142–145 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unitriangular`](../../../General/Groups/BesselGroups.lean/11-unitriangular.md#frag-1d4775f4), [`gradeOf`](04-gradeOf.md#frag-87d30951), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

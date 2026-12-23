@@ -40,10 +40,14 @@ content_hash: 458feef92808
 - [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realSigns`](../AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`𝒮`, `realVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`boxProd`](06-boxProd.md#frag-fde710aa)
 - [`integrated`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`realBoxProd`](../../Fock/Basic.lean/30-realBoxProd.md#frag-3e8ce089) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realSigns_comp_split`](05-realSigns_comp_split.md#frag-ea56b89b)
+- [`Rep.map_integrated`](../HeisenbergModel.lean/33-Rep.map_integrated-and-4-more.md#frag-1ca3d092) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`Rep.integrated_tmul`](../WeilOperators.lean/29-Rep.integrated_tmul.md#frag-185ce396) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`Rep.left`, `Rep.right`](../WeilOperators.lean/22-Rep.left-and-2-more.md#frag-44cf7cde) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`rho_boxProd`](07-boxProd_val-and-4-more.md#frag-bd11da3c)
 - [`realCoordSum`](../../Fock/Basic.lean/17-realCoordSum.md#frag-a9794400) · `src/Lib/Weil/Fock/Basic.lean`
 
@@ -73,7 +77,7 @@ lemma boxProd_integrated (v₁ : IsVacuum.Model (realHeisenberg (realSigns E s�
     boxProd hs (V₁.integrated v₁ f₁) (V₂.integrated v₂ f₂) =
       V.integrated (realBoxProd (realSigns_comp_split hs) v₁ v₂) (boxProd hs f₁ f₂) := by
 ```
-<sub>`frag:6826db5c` · L199–207 · uses [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`boxProd`](06-boxProd.md#frag-fde710aa), [`integrated`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819), [`realBoxProd`](../../Fock/Basic.lean/30-realBoxProd.md#frag-3e8ce089), [`realSigns_comp_split`](05-realSigns_comp_split.md#frag-ea56b89b)</sub>
+<sub>`frag:6826db5c` · L199–207 · uses [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`boxProd`](06-boxProd.md#frag-fde710aa), [`integrated`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819), [`realBoxProd`](../../Fock/Basic.lean/30-realBoxProd.md#frag-3e8ce089) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +110,7 @@ TODO(agent): one line saying what this block is.
     simp [left, rho_boxProd, realVec, realCoordSum, comp_def, ← Pi.zero_def,
       ← Prod.zero_eq_mk]
 ```
-<sub>`frag:32f293b6` · L209–221 · uses [`boxProd`](06-boxProd.md#frag-fde710aa), [`rho_boxProd`](07-boxProd_val-and-4-more.md#frag-bd11da3c), [`realVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-6bd055e9), [`realCoordSum`](../../Fock/Basic.lean/17-realCoordSum.md#frag-a9794400)</sub>
+<sub>`frag:32f293b6` · L209–221 · uses [`Rep.map_integrated`](../HeisenbergModel.lean/33-Rep.map_integrated-and-4-more.md#frag-1ca3d092), [`boxProd`](06-boxProd.md#frag-fde710aa), [`Rep.integrated_tmul`](../WeilOperators.lean/29-Rep.integrated_tmul.md#frag-185ce396), [`Rep.left`](../WeilOperators.lean/22-Rep.left-and-2-more.md#frag-44cf7cde), [`Rep.right`](../WeilOperators.lean/22-Rep.left-and-2-more.md#frag-26b78b61), [`rho_boxProd`](07-boxProd_val-and-4-more.md#frag-bd11da3c), [`realVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-6bd055e9), [`realCoordSum`](../../Fock/Basic.lean/17-realCoordSum.md#frag-a9794400)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

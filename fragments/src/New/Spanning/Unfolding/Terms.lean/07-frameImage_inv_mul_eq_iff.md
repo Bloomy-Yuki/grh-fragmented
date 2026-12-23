@@ -36,8 +36,9 @@ content_hash: f2c0dd982c2a
 **Source:** [`src/New/Spanning/Unfolding/Terms.lean` L183–191](../../../../../../src/New/Spanning/Unfolding/Terms.lean#L183-L191) · **File overview:** [Terms.lean](README.md)
 
 **Depends on:**
-- [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`frameImage`, `Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameImage_mul`](06-frameImage_mul-and-1-more.md#frag-57f64cad)
 
 **Used by:**
@@ -65,7 +66,7 @@ lemma frameImage_inv_mul_eq_iff :
   rw [← frameImage_mul, ← frameImage_mul, inv_mul_cancel, eq_comm]
   rfl
 ```
-<sub>`frag:7e36d545` · L183–191 · uses [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`frameImage_mul`](06-frameImage_mul-and-1-more.md#frag-57f64cad)</sub>
+<sub>`frag:7e36d545` · L183–191 · uses [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`frameImage_mul`](06-frameImage_mul-and-1-more.md#frag-57f64cad)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

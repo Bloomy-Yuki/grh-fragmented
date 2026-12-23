@@ -41,11 +41,12 @@ content_hash: c15767f5840a
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`IsBorelMatrix`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`New.Rows.sum_filter_lt_add_one`](03-New.Rows.sum_filter_lt_add_one.md#frag-7e9f2008)
-- [`DiscreteSeries.det_eq_prod_diag_of_blockTriangular`](../../../General/LinearAlgebra/MinorProducts.lean/10-weightMinors_one-and-6-more.md#frag-06815329) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
+- [`DiscreteSeries.det_eq_prod_diag_of_blockTriangular`, `IsBorelMatrix.inv`](../../../General/LinearAlgebra/MinorProducts.lean/10-weightMinors_one-and-6-more.md#frag-06815329) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`New.Rows.transvection_gram`](04-New.Rows.transvection_gram.md#frag-c3b7716c)
 - [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`IsHermitianInvolution.isUnit`](../../../General/LinearAlgebra/HermitianMatrices.lean/18-IsHermitianInvolution.isUnit-and-2-more.md#frag-20bfb4dd) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
+- [`IsBorelMatrix.inv_apply_diag`](../../../General/LinearAlgebra/MinorProducts.lean/11-IsBorelMatrix.inv_apply_diag.md#frag-f22bb881) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
 
 **Used by:**
 - [`New.Rows.exists_unitary_mul_triangular`](11-New.Rows.exists_unitary_mul_triangular.md#frag-816cee8a)
@@ -153,7 +154,7 @@ TODO(agent): one line saying what this block is.
   have c_diag : c k k = Real.exp (-L k / 2) := by simp [c, r, (p_pos _).ne']
   rw [c_tri.inv_apply_diag o_inj, c_diag, ← Complex.ofReal_inv, ← Real.exp_neg, neg_div, neg_neg]
 ```
-<sub>`frag:d69e0831` · L110–169 · uses [`New.Rows.sum_filter_lt_add_one`](03-New.Rows.sum_filter_lt_add_one.md#frag-7e9f2008), [`IsBorelMatrix`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e), [`DiscreteSeries.det_eq_prod_diag_of_blockTriangular`](../../../General/LinearAlgebra/MinorProducts.lean/10-weightMinors_one-and-6-more.md#frag-06815329), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`New.Rows.transvection_gram`](04-New.Rows.transvection_gram.md#frag-c3b7716c), [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00), [`IsHermitianInvolution.isUnit`](../../../General/LinearAlgebra/HermitianMatrices.lean/18-IsHermitianInvolution.isUnit-and-2-more.md#frag-20bfb4dd)</sub>
+<sub>`frag:d69e0831` · L110–169 · uses [`New.Rows.sum_filter_lt_add_one`](03-New.Rows.sum_filter_lt_add_one.md#frag-7e9f2008), [`IsBorelMatrix`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e), [`DiscreteSeries.det_eq_prod_diag_of_blockTriangular`](../../../General/LinearAlgebra/MinorProducts.lean/10-weightMinors_one-and-6-more.md#frag-06815329), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`New.Rows.transvection_gram`](04-New.Rows.transvection_gram.md#frag-c3b7716c), [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00), [`IsHermitianInvolution.isUnit`](../../../General/LinearAlgebra/HermitianMatrices.lean/18-IsHermitianInvolution.isUnit-and-2-more.md#frag-20bfb4dd) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,8 @@ content_hash: 429a055e7e72
 **Depends on:**
 - [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsPlaceOver`, `IsFrob`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
@@ -57,6 +59,7 @@ content_hash: 429a055e7e72
 - [`CharUnramifiedAt`](../../../../Lib/ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`charUnramifiedAt_toAlgebraic`](../../../../Lib/ClassField/Avatar/HeckeBaseChange.lean/10-charUnramifiedAt_toAlgebraic.md#frag-d3f6aad4) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
 - [`avatar_localArtin`](../../../../Lib/PadicHodge/Characters.lean/05-avatar_localArtin.md#frag-306c4849) · `src/Lib/PadicHodge/Characters.lean`
+- [`CharUnramifiedAt.apply_locIdele_eq_zpow`](../../../../Lib/ClassField/HeckeL/ContinuationAtOne.lean/02-CharUnramifiedAt.apply_locIdele_eq_zpow.md#frag-26ad8a08) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
 
 **Used by:**
 - [`normalizingAvatar_tameGenerator`](../../FirstOrder/DenominatorBound.lean/15-exists_dvd_prime_pow_succ-and-1-more.md#frag-8e17c0e8) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
@@ -84,7 +87,7 @@ lemma normalizingAvatar_eq_of_isFrob_inv {O : DescentPair D.E r n} {w : FinPlace
     (hs : IsFrob A (w.q ^ d) s⁻¹) :
     normalizingAvatar O s = ιℓ (O.charW.frobValue r w)⁻¹ ^ d := by
 ```
-<sub>`frag:e8a913e2` · L581–589 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`AbsGal`](04-AbsGal-and-2-more.md#frag-17e7a719), [`IsFrob`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) +2 more</sub>
+<sub>`frag:e8a913e2` · L581–589 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`AbsGal`](04-AbsGal-and-2-more.md#frag-17e7a719) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +121,7 @@ TODO(agent): one line saying what this block is.
   rw [avatar_localArtin _ hA (.inl hℓ) h_art, h_unr.apply_locIdele_eq_zpow z, hz]
   simp [θ, ← h_unif]
 ```
-<sub>`frag:37817735` · L591–604 · uses [`exists_localArtin_eq_of_isFrob_pow`](../../../../Lib/ClassField/Local/ArtinMap.lean/23-exists_localArtin_eq_of_isFrob_pow.md#frag-ff63a9f8), [`HasWeight.inv`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/33-HasWeight.inv.md#frag-55017564), [`charW`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-3aa37406), [`locIdele`](../../../../Lib/ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`uniformizer`](../../../../Lib/Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`New.AutChar.frobValue`](../../../../Lib/Weil/Unramified/HeckeTransfer.lean/02-New.AutChar.frobValue.md#frag-a50bdd67), [`AutChar.spaceChar`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9), [`toAlgebraic`](../../../../Lib/ClassField/Avatar/HeckeBaseChange.lean/09-toAlgebraic.md#frag-973a6519) +4 more</sub>
+<sub>`frag:37817735` · L591–604 · uses [`exists_localArtin_eq_of_isFrob_pow`](../../../../Lib/ClassField/Local/ArtinMap.lean/23-exists_localArtin_eq_of_isFrob_pow.md#frag-ff63a9f8), [`HasWeight.inv`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/33-HasWeight.inv.md#frag-55017564), [`charW`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-3aa37406), [`locIdele`](../../../../Lib/ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`uniformizer`](../../../../Lib/Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`New.AutChar.frobValue`](../../../../Lib/Weil/Unramified/HeckeTransfer.lean/02-New.AutChar.frobValue.md#frag-a50bdd67), [`AutChar.spaceChar`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9), [`toAlgebraic`](../../../../Lib/ClassField/Avatar/HeckeBaseChange.lean/09-toAlgebraic.md#frag-973a6519) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

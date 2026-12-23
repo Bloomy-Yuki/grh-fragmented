@@ -38,12 +38,16 @@ content_hash: 978df4311500
 **Depends on:**
 - [`𝔸`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`radicalElement`](37-radicalElement.md#frag-06870528)
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.ext_adeleMatrix`](../../../Adelic/Unitary/WeakApproximation.lean/03-G.ext_adeleMatrix-and-1-more.md#frag-70066ef5) · `src/Lib/Adelic/Unitary/WeakApproximation.lean`
 
 **Used by:**
 - [`radicalCentre`](../../../Adelic/Witt/IwasawaDecomposition.lean/13-radicalCentre.md#frag-93fa8b64) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`borderedCentreCoeff_radicalElement_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/40-borderedCentreCoeff_radicalElement_mul.md#frag-f4b23d02) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`radicalPoint_mul`](../../../SiegelWeil/Tower/ConstantTerm.lean/14-radicalPoint_mul.md#frag-d6d98d67) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`radicalSubgroup`](../../../SiegelWeil/Tower/ConstantTerm.lean/15-radicalSubgroup.md#frag-78d0b786) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`exists_levi_mul_radicalElement_eq`](43-exists_levi_mul_radicalElement_eq.md#frag-4760b8fa)
 - [`exists_isCompact_rat_mul_radicalElement_mem`](56-exists_isCompact_rat_mul_radicalElement_mem.md#frag-2cf7de0e)
 <!-- /frag:links -->
@@ -70,7 +74,7 @@ lemma radicalElement_mul (c' : Matrix n₀ p (𝔸 E)) (b' : Matrix p p (𝔸 E)
   simp [Matrix.mul_assoc, Matrix.mul_add, Matrix.add_mul, Matrix.mul_sub, Matrix.sub_mul]
   match_scalars <;> grind
 ```
-<sub>`frag:d77c6334` · L790–801 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`radicalElement`](37-radicalElement.md#frag-06870528), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`G.ext_adeleMatrix`](../../../Adelic/Unitary/WeakApproximation.lean/03-G.ext_adeleMatrix-and-1-more.md#frag-70066ef5)</sub>
+<sub>`frag:d77c6334` · L790–801 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`radicalElement`](37-radicalElement.md#frag-06870528), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`G.ext_adeleMatrix`](../../../Adelic/Unitary/WeakApproximation.lean/03-G.ext_adeleMatrix-and-1-more.md#frag-70066ef5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

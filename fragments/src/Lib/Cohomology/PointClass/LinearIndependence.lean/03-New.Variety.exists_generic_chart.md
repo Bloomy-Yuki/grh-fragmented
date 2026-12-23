@@ -50,8 +50,12 @@ content_hash: f4400526943e
 - [`CommAlg.toAway`](../../../General/Geometry/EtaleCharts.lean/24-CommAlg.toAway.md#frag-6f35e793) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`CommAlg.exists_toAway_comp_iff`](../../../General/Geometry/EtaleCharts.lean/25-CommAlg.exists_toAway_comp_iff.md#frag-0c11a2c0) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`IsCoordsWithUnit`](../NoetherNormalization.lean/22-IsCoordsWithUnit.md#frag-3d3c7db6) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
+- [`EtaleChart.away`](../../../General/Geometry/EtaleCharts.lean/36-EtaleChart.away.md#frag-a2ddeef5) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`IsCoordsWithUnit.map_unit_smul`](../NoetherNormalization.lean/25-IsCoordsWithUnit.map_unit_smul.md#frag-c4705ee7) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
 - [`evalForms_smul`, `evalForms_map`, `IsHomogeneousSolution.smul`](../NoetherNormalization.lean/05-IsHomogeneousSolution.map-and-3-more.md#frag-aa5a0d16) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
+- [`IsCoordsWithUnit.comp`](../NoetherNormalization.lean/26-IsCoordsWithUnit.comp.md#frag-03fd0ea5) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
 - [`IsNoetherNormalization`](../NoetherNormalization.lean/09-IsNoetherNormalization.md#frag-dfd3a98f) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
+- [`IsCoordsWithUnit.exists_unit_smul_eq`](../NoetherNormalization.lean/24-IsCoordsWithUnit.exists_unit_smul_eq.md#frag-5fb2ed51) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
 
 **Used by:**
 - [`New.Variety.exists_map_separating_class`](19-New.Variety.exists_map_separating_class.md#frag-f5030ddd)
@@ -152,7 +156,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨a.away β, q.ResidueField, inferInstance, inferInstance, κ, w, n, Λ, ζ ∘ w₀, hκ, hw, hw₁,
     hΛw, hw₀.comp ζ, .of_ker _ _ hζ h_cone⟩
 ```
-<sub>`frag:a96c2688` · L96–144 · uses [`IsCoordsWithUnit.exists_chart_coords`](../NoetherNormalization.lean/23-IsCoordsWithUnit.exists_chart_coords.md#frag-051ad335), [`isReduced_of_etale`](../../../General/Geometry/GeometricPoints.lean/10-isReduced_of_algebra_etale-and-1-more.md#frag-8f8dbd73), [`exists_isNoetherNormalization`](../NoetherNormalization.lean/14-exists_isNoetherNormalization.md#frag-32d05132), [`evalForms`](../NoetherNormalization.lean/02-IsHomogeneousSolution-and-1-more.md#frag-8dc771f2), [`CommAlg.toAway`](../../../General/Geometry/EtaleCharts.lean/24-CommAlg.toAway.md#frag-6f35e793), [`CommAlg.exists_toAway_comp_iff`](../../../General/Geometry/EtaleCharts.lean/25-CommAlg.exists_toAway_comp_iff.md#frag-0c11a2c0), [`IsCoordsWithUnit`](../NoetherNormalization.lean/22-IsCoordsWithUnit.md#frag-3d3c7db6), [`evalForms_smul`](../NoetherNormalization.lean/05-IsHomogeneousSolution.map-and-3-more.md#frag-aa5a0d16) +4 more</sub>
+<sub>`frag:a96c2688` · L96–144 · uses [`IsCoordsWithUnit.exists_chart_coords`](../NoetherNormalization.lean/23-IsCoordsWithUnit.exists_chart_coords.md#frag-051ad335), [`isReduced_of_etale`](../../../General/Geometry/GeometricPoints.lean/10-isReduced_of_algebra_etale-and-1-more.md#frag-8f8dbd73), [`exists_isNoetherNormalization`](../NoetherNormalization.lean/14-exists_isNoetherNormalization.md#frag-32d05132), [`evalForms`](../NoetherNormalization.lean/02-IsHomogeneousSolution-and-1-more.md#frag-8dc771f2), [`CommAlg.toAway`](../../../General/Geometry/EtaleCharts.lean/24-CommAlg.toAway.md#frag-6f35e793), [`CommAlg.exists_toAway_comp_iff`](../../../General/Geometry/EtaleCharts.lean/25-CommAlg.exists_toAway_comp_iff.md#frag-0c11a2c0), [`IsCoordsWithUnit`](../NoetherNormalization.lean/22-IsCoordsWithUnit.md#frag-3d3c7db6), [`EtaleChart.away`](../../../General/Geometry/EtaleCharts.lean/36-EtaleChart.away.md#frag-a2ddeef5) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

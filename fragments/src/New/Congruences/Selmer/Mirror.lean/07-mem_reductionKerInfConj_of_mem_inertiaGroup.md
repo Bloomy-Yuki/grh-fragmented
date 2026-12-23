@@ -42,6 +42,7 @@ content_hash: 834f8dca43ad
 - [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaGroup`](../../../../Lib/ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`reductionKerInfConj`](05-reductionKerInfConj.md#frag-0cb21b08)
+- [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`mem_reductionKerInfConj`](06-mem_reductionKerInfConj-and-2-more.md#frag-8a542cba)
 - [`mem_reductionKer_of_mem_inertiaAbove`](../Count.lean/04-mem_reductionKer-and-3-more.md#frag-78404bca) · `src/New/Congruences/Selmer/Count.lean`
 - [`IsPlaceOver.conjPlace_star`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/35-conjPlace_conjPlace-and-2-more.md#frag-c3c4ff3e) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
@@ -70,7 +71,7 @@ lemma mem_reductionKerInfConj_of_mem_inertiaGroup {P : FinPlace E} (hP : P ∉ S
     T.mem_reductionKer_of_mem_inertiaAbove
       ⟨star P, fun h ↦ hP' (T.subset h), _, hB.conjPlace_star, hτ.conjPlace_conjGal⟩⟩
 ```
-<sub>`frag:a0d31d7f` · L128–136 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaGroup`](../../../../Lib/ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`reductionKerInfConj`](05-reductionKerInfConj.md#frag-0cb21b08), [`mem_reductionKerInfConj`](06-mem_reductionKerInfConj-and-2-more.md#frag-8a542cba), [`mem_reductionKer_of_mem_inertiaAbove`](../Count.lean/04-mem_reductionKer-and-3-more.md#frag-78404bca) +1 more</sub>
+<sub>`frag:a0d31d7f` · L128–136 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaGroup`](../../../../Lib/ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`reductionKerInfConj`](05-reductionKerInfConj.md#frag-0cb21b08), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`mem_reductionKerInfConj`](06-mem_reductionKerInfConj-and-2-more.md#frag-8a542cba) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

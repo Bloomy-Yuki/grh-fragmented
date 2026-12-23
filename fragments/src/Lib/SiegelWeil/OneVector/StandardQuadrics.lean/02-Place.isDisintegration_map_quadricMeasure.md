@@ -38,6 +38,7 @@ content_hash: 2976980db42e
 
 **Depends on:**
 - [`planeSumGram`](../../../General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4) · `src/Lib/General/Measure/QuadricDisintegration.lean`
+- [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`IsDisintegration`](../../../General/Measure/QuadricDisintegration.lean/13-IsDisintegration.md#frag-233cecf4) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`quadricMeasure`](../../../General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-145da81f) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -73,7 +74,7 @@ lemma Place.isDisintegration_map_quadricMeasure {T : Matrix ι ι A}
     P.IsDisintegration volume T
       fun b : skewAdjoint A ↦ (P.quadricMeasure S b).map (B *ᵥ ·) := by
 ```
-<sub>`frag:f5e715d0` · L44–55 · uses [`planeSumGram`](../../../General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4), [`IsDisintegration`](../../../General/Measure/QuadricDisintegration.lean/13-IsDisintegration.md#frag-233cecf4), [`quadricMeasure`](../../../General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-145da81f)</sub>
+<sub>`frag:f5e715d0` · L44–55 · uses [`planeSumGram`](../../../General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4), [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028), [`IsDisintegration`](../../../General/Measure/QuadricDisintegration.lean/13-IsDisintegration.md#frag-233cecf4), [`quadricMeasure`](../../../General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-145da81f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +130,7 @@ TODO(agent): one line saying what this block is.
 
 end Place
 ```
-<sub>`frag:c17ca76c` · L57–92 · uses [`planeSumGram`](../../../General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`gram_mul`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-f5d263f1), [`gram_inclMatrix`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/28-gram_inclMatrix.md#frag-ca353f9a), [`measurePreserving_inclMatrix`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/27-measurePreserving_inclMatrix.md#frag-59752bc4), [`isDisintegration_quadricMeasure`](../../../General/Measure/QuadricDisintegration.lean/32-isDisintegration_quadricMeasure.md#frag-f0604219)</sub>
+<sub>`frag:c17ca76c` · L57–92 · uses [`planeSumGram`](../../../General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`gram_mul`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-f5d263f1), [`gram_inclMatrix`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/28-gram_inclMatrix.md#frag-ca353f9a), [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028), [`measurePreserving_inclMatrix`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/27-measurePreserving_inclMatrix.md#frag-59752bc4), [`isDisintegration_quadricMeasure`](../../../General/Measure/QuadricDisintegration.lean/32-isDisintegration_quadricMeasure.md#frag-f0604219)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

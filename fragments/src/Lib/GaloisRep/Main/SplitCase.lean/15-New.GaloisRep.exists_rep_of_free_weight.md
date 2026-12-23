@@ -61,10 +61,12 @@ content_hash: 57dbed4c1363
 - [`mostFrobenii`](../Defs.lean/08-mostFrobenii.md#frag-14315735) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`IsSphericalAbove`](../LocalConditions.lean/05-IsSphericalAbove.md#frag-67d2bbd2) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`jumps`](../Defs.lean/03-jumps.md#frag-8d232b8e) · `src/Lib/GaloisRep/Main/Defs.lean`
+- [`Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`New.GaloisRep.exists_rep_of_cuspidal_type`](../SeedRepresentation.lean/22-New.GaloisRep.exists_rep_of_cuspidal_type.md#frag-a8047fa2) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
 - [`inducesPlacePair_mk`](../../WeightCongruence.lean/12-inducesPlacePair_mk.md#frag-d73ea9a3) · `src/Lib/GaloisRep/WeightCongruence.lean`
+- [`New.HasNoSmallRelations.exists_mem_jumps`](08-New.HasNoSmallRelations.exists_mem_jumps.md#frag-d70e9c72)
 
 **Used by:**
 - [`New.GaloisRep.sphericalCompat_of_split`](17-New.GaloisRep.sphericalCompat_of_split.md#frag-0cfa1b8b)
@@ -108,7 +110,7 @@ private lemma New.GaloisRep.exists_rep_of_free_weight {ℓ : ℕ} {E : Type} {a 
       (∀ᶠ p : FrobeniusDatum E in mostFrobenii E, (r p.frob).val.charpoly = (Q p.place).map ιℓ) ∧
       (u ∉ U ∧ star u ∉ U → IsSphericalAbove r Eq (jumps κ a) u ((Q u).map ιℓ)) := by
 ```
-<sub>`frag:b6b343d6` · L482–509 · uses [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`PadicIso`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`EmbeddedNumberField`](../../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922), [`HasPrimitiveRoot5040`](../../../Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`New.HasQuadSubfield`](../../../Shimura/HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-90479670), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) +20 more</sub>
+<sub>`frag:b6b343d6` · L482–509 · uses [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`PadicIso`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`EmbeddedNumberField`](../../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922), [`HasPrimitiveRoot5040`](../../../Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`New.HasQuadSubfield`](../../../Shimura/HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-90479670), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) +21 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -150,7 +152,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨h_columns, h_det⟩ := μ_eq _ (inducesPlacePair_mk u σ hσ)
   simp [jumps, h_columns, h_det]
 ```
-<sub>`frag:d8be28fe` · L511–532 · uses [`localCongruence`](../../../Weil/Unramified/HeckeGL.lean/02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf), [`rightRegular`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-25912e41), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`New.HasNoSmallRelations`](../../../General/LinearAlgebra/MatrixPolynomials.lean/04-New.IsTraceNondeg-and-1-more.md#frag-9e496fbd), [`jumps`](../Defs.lean/03-jumps.md#frag-8d232b8e), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) +4 more</sub>
+<sub>`frag:d8be28fe` · L511–532 · uses [`localCongruence`](../../../Weil/Unramified/HeckeGL.lean/02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf), [`rightRegular`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-25912e41), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`New.HasNoSmallRelations`](../../../General/LinearAlgebra/MatrixPolynomials.lean/04-New.IsTraceNondeg-and-1-more.md#frag-9e496fbd), [`jumps`](../Defs.lean/03-jumps.md#frag-8d232b8e), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

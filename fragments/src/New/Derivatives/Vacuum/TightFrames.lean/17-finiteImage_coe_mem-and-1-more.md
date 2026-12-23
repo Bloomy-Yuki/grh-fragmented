@@ -39,6 +39,7 @@ content_hash: c65fd8c3a472
 
 **Depends on:**
 - [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`finiteImage`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`finiteImage_id_eq_inv_alpha_mul`](09-coe_trace_eq_sum-and-1-more.md#frag-f2377cf7)
@@ -67,7 +68,7 @@ lemma finiteImage_coe_mem (a : 𝓞 (P.E s)) : finiteImage id (a : P.E s) ∈ Ô
   rw [finiteImage_id_eq_inv_alpha_mul]
   exact mul_mem inv_alpha_mem (algebraMap_mem_Ô.2 a.isIntegral_coe)
 ```
-<sub>`frag:32919ead` · L400–404 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`finiteImage`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`finiteImage_id_eq_inv_alpha_mul`](09-coe_trace_eq_sum-and-1-more.md#frag-f2377cf7), [`inv_alpha_mem`](../../Field/WeilData.lean/16-inv_alpha_mem.md#frag-bb03d6ce), [`algebraMap_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/50-algebraMap_mem_O-and-2-more.md#frag-0246a550)</sub>
+<sub>`frag:32919ead` · L400–404 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`finiteImage`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`finiteImage_id_eq_inv_alpha_mul`](09-coe_trace_eq_sum-and-1-more.md#frag-f2377cf7), [`inv_alpha_mem`](../../Field/WeilData.lean/16-inv_alpha_mem.md#frag-bb03d6ce), [`algebraMap_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/50-algebraMap_mem_O-and-2-more.md#frag-0246a550)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ lemma eq_of_phi_eq_of_isPrimitiveRoot {z : P.E s} (hz : IsPrimitiveRoot z (P.q�
   have h_lift : lift σ = lift τ := (hz.powerBasis P.K).algHom_ext h_phi
   exact Function.LeftInverse.injective mk_Φ (congrArg AlgHom.toRingHom h_lift)
 ```
-<sub>`frag:e86c7d51` · L407–414 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`phi_algebraMap`](../../../Reduction/Data/FieldsAndPlaces.lean/22-phi_algebraMap.md#frag-fc3d6126)</sub>
+<sub>`frag:e86c7d51` · L407–414 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`phi_algebraMap`](../../../Reduction/Data/FieldsAndPlaces.lean/22-phi_algebraMap.md#frag-fc3d6126)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

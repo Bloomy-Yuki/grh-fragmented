@@ -38,6 +38,8 @@ content_hash: 5d6a6ef8e6a5
 
 **Depends on:**
 - [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff)
+- [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`IsPullbackAlong`](12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4)
 - [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`baseHom`](18-baseHom.md#frag-c31b9a5b)
@@ -46,6 +48,8 @@ content_hash: 5d6a6ef8e6a5
 - [`New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup`](../../CongruenceRelation/HeckeNeighbours.lean/35-New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup.md#frag-671612ba) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`exists_isLocalEquation_pow_sectionCount`](../../CongruenceRelation/KernelReduction.lean/22-exists_isLocalEquation_pow_sectionCount.md#frag-c42348c4) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
 - [`eq_of_lift_star_sub`](../../Deformation/TangentBound.lean/17-eq_of_lift_star_sub.md#frag-6fc8fe1c) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`eq_zero_of_forall_snd_logarithm_eq_zero`](../../Deformation/TangentBound.lean/19-eq_zero_of_forall_snd_logarithm_eq_zero.md#frag-6491eabe) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`point_surjective`](../../IntegralModel/BallImmersion.lean/11-point_surjective.md#frag-beb3210e) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 - [`New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/02-New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAl.md#frag-29ffcf85) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 <!-- /frag:links -->
 
@@ -66,7 +70,7 @@ lemma IsPullbackAlong.baseHom_eq_comp [CommRing K] {φ : R →+* K}
     y.baseHom = φ.comp x.baseHom := by
   simp [ThetaObject.baseHom, ← h_pb]
 ```
-<sub>`frag:f3e90fd5` · L338–344 · uses [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`IsPullbackAlong`](12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`baseHom`](18-baseHom.md#frag-c31b9a5b)</sub>
+<sub>`frag:f3e90fd5` · L338–344 · uses [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`IsPullbackAlong`](12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`baseHom`](18-baseHom.md#frag-c31b9a5b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

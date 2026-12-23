@@ -40,6 +40,7 @@ content_hash: a2ede8ae9d59
 - [`IsProjEmbedding`](../ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`pull`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`coordSection`](../../../Shimura/ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-c866a1c5) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`IsLinearSystem`](../ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`exists_isPullback_SpecMap`](../../../Shimura/AbelianScheme/Basic.lean/20-exists_isPullback_SpecMap.md#frag-16991b00) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`LineBundle.exists_landsIn`, `landsIn_iInf`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-9f45fb45) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`LandsIn`, `PointFn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
@@ -49,6 +50,8 @@ content_hash: a2ede8ae9d59
 - [`formSpan`](../../../Shimura/ThetaNormality/NormalGeneration.lean/06-formSpan.md#frag-53e121df) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 - [`pow_transition_apply`](10-pow_transition_apply.md#frag-f655b0fe)
 - [`exists_mul_pow_mem_formSpan_of_isSection`](11-exists_mul_pow_mem_formSpan_of_isSection.md#frag-984ae420)
+- [`H0`](../LineBundles.lean/08-H0.md#frag-1141e97e) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`IsHomogeneousCoords.landsIn_iff_isUnit`](../ProjectiveSpace.lean/11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-ad34876a) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 
 **Used by:**
 - [`New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp_eq`](../../../Shimura/IntegralModel/UniversalFamily.lean/10-New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp.md#frag-b62d6451) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
@@ -76,7 +79,7 @@ lemma eventually_span_coordSection {k F ι : Type} [CommRing k] [IsNoetherianRin
     ∀ᶠ m : ℕ in atTop, ∀ h : ((N.pull p).pow m).IsLinearSystem,
       span k (range (coordSection h)) = ⊤ := by
 ```
-<sub>`frag:d43fd4d8` · L303–314 · uses [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsProjEmbedding`](../ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf), [`pull`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`coordSection`](../../../Shimura/ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-c866a1c5)</sub>
+<sub>`frag:d43fd4d8` · L303–314 · uses [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsProjEmbedding`](../ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf), [`pull`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`coordSection`](../../../Shimura/ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-c866a1c5), [`IsLinearSystem`](../ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -157,7 +160,7 @@ end SerreSaturation
 
 end New.Variety
 ```
-<sub>`frag:07875dc9` · L316–376 · uses [`exists_isPullback_SpecMap`](../../../Shimura/AbelianScheme/Basic.lean/20-exists_isPullback_SpecMap.md#frag-16991b00), [`LineBundle.exists_landsIn`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-9f45fb45), [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`pull`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`IsProjEmbedding.of_isPullback`](../ProjectiveSpace.lean/26-IsProjEmbedding.of_isPullback.md#frag-e50823fd), [`eventually_mem_formSpan_of_mul_pow`](09-eventually_mem_formSpan_of_mul_pow.md#frag-1a80534c), [`PointFn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`eq_zero_of_apply_eq_zero_of_dominant`](12-eq_zero_of_apply_eq_zero_of_dominant.md#frag-df7b35cf) +5 more</sub>
+<sub>`frag:07875dc9` · L316–376 · uses [`exists_isPullback_SpecMap`](../../../Shimura/AbelianScheme/Basic.lean/20-exists_isPullback_SpecMap.md#frag-16991b00), [`LineBundle.exists_landsIn`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-9f45fb45), [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`pull`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`IsProjEmbedding.of_isPullback`](../ProjectiveSpace.lean/26-IsProjEmbedding.of_isPullback.md#frag-e50823fd), [`eventually_mem_formSpan_of_mul_pow`](09-eventually_mem_formSpan_of_mul_pow.md#frag-1a80534c), [`PointFn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`eq_zero_of_apply_eq_zero_of_dominant`](12-eq_zero_of_apply_eq_zero_of_dominant.md#frag-df7b35cf) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

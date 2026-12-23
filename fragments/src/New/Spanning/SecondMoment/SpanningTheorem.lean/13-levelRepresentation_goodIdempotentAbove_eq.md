@@ -38,6 +38,8 @@ content_hash: 435beaff942e
 
 **Depends on:**
 - [`levelRepresentation`](05-goodPoincare-and-1-more.md#frag-3dfcf2b2)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`piTensorElem`](../../../../Lib/General/Groups/CharacterTheory.lean/22-piTensorElem.md#frag-53c74758) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`goodIdempotentAbove`](11-goodIdempotentAbove.md#frag-1505a918)
 - [`principalRep`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-3aa06e3c) · `src/New/UpperBound/Objects/Rows.lean`
@@ -74,7 +76,7 @@ lemma levelRepresentation_goodIdempotentAbove_eq :
     D.levelRepresentation.asAlgebraHom (piTensorElem D.goodIdempotentAbove) =
       (D.principalRep (D.spaceY 0)).asAlgebraHom D.e₀ := by
 ```
-<sub>`frag:c86aba5f` · L214–218 · uses [`levelRepresentation`](05-goodPoincare-and-1-more.md#frag-3dfcf2b2), [`piTensorElem`](../../../../Lib/General/Groups/CharacterTheory.lean/22-piTensorElem.md#frag-53c74758), [`goodIdempotentAbove`](11-goodIdempotentAbove.md#frag-1505a918), [`principalRep`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-3aa06e3c), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`e₀`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/25-e0.md#frag-41323edd)</sub>
+<sub>`frag:c86aba5f` · L214–218 · uses [`levelRepresentation`](05-goodPoincare-and-1-more.md#frag-3dfcf2b2), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`piTensorElem`](../../../../Lib/General/Groups/CharacterTheory.lean/22-piTensorElem.md#frag-53c74758), [`goodIdempotentAbove`](11-goodIdempotentAbove.md#frag-1505a918), [`principalRep`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-3aa06e3c), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`e₀`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/25-e0.md#frag-41323edd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +113,7 @@ TODO(agent): one line saying what this block is.
   rw [h_tensor, h_proj, levelRepresentation_apply]
   rfl -- the definition of `Sigma.uncurry`
 ```
-<sub>`frag:b5b411c1` · L220–236 · uses [`chosenGL`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`piTensorElem`](../../../../Lib/General/Groups/CharacterTheory.lean/22-piTensorElem.md#frag-53c74758), [`goodIdempotentAbove`](11-goodIdempotentAbove.md#frag-1505a918), [`goodTuples`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/10-goodTuples.md#frag-ae96b52a), [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`labelIdem`](../../../../Lib/LocalGL/Green/TauFunctions.lean/09-labelIdem.md#frag-a6a5e337) +6 more</sub>
+<sub>`frag:b5b411c1` · L220–236 · uses [`chosenGL`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`piTensorElem`](../../../../Lib/General/Groups/CharacterTheory.lean/22-piTensorElem.md#frag-53c74758), [`goodIdempotentAbove`](11-goodIdempotentAbove.md#frag-1505a918), [`goodTuples`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/10-goodTuples.md#frag-ae96b52a), [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

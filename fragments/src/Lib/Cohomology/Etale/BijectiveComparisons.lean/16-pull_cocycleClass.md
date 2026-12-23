@@ -37,6 +37,7 @@ content_hash: 274cea1ce20a
 
 **Depends on:**
 - [`Comparison`, `Comparison.pull`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`abCoker`, `abCoker.π`, `relFreeAb`, `relFreeAb.mk`](../Basic.lean/57-abCoker-and-5-more.md#frag-4927a93c) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`boundary`, `witnessed`](02-witnessed-and-2-more.md#frag-7e0ebe40)
 - [`cocycleClass`](12-cocycleClass.md#frag-77271d4d)
@@ -79,7 +80,7 @@ lemma pull_cocycleClass (c : Comparison F F') (u : V' ⟶ c.functor ⋙ V) (v : 
       α.app A (relFreeAb.mk U' x) = relFreeAb.mk U (u.app A x)) :
     c.pull α n (cocycleClass hU y) = cocycleClass hU' y' := by
 ```
-<sub>`frag:5af47f67` · L318–333 · uses [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`abCoker`](../Basic.lean/57-abCoker-and-5-more.md#frag-4927a93c), [`boundary`](02-witnessed-and-2-more.md#frag-7e0ebe40), [`witnessed`](02-witnessed-and-2-more.md#frag-29eb9ac5), [`abCoker.π`](../Basic.lean/57-abCoker-and-5-more.md#frag-6fc9bfaa), [`relFreeAb`](../Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`relFreeAb.mk`](../Basic.lean/57-abCoker-and-5-more.md#frag-782f5bec), [`Comparison.pull`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7) +1 more</sub>
+<sub>`frag:5af47f67` · L318–333 · uses [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`abCoker`](../Basic.lean/57-abCoker-and-5-more.md#frag-4927a93c), [`boundary`](02-witnessed-and-2-more.md#frag-7e0ebe40), [`witnessed`](02-witnessed-and-2-more.md#frag-29eb9ac5), [`abCoker.π`](../Basic.lean/57-abCoker-and-5-more.md#frag-6fc9bfaa), [`relFreeAb`](../Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`relFreeAb.mk`](../Basic.lean/57-abCoker-and-5-more.md#frag-782f5bec) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

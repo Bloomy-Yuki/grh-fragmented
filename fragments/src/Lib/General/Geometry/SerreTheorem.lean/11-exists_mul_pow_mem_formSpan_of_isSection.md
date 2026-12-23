@@ -42,6 +42,7 @@ content_hash: 0aa63bda60e2
 - [`PointFn`, `LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-53689701) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`pow`](../ProjectiveSpace.lean/43-pow.md#frag-336ab386) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`formSpan`](../../../Shimura/ThetaNormality/NormalGeneration.lean/06-formSpan.md#frag-53e121df) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`IsSection`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1788bbf2) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`exists_affine_chart`](../ProjectiveSpace.lean/41-exists_affine_chart.md#frag-0387de89) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`PointFn.ofSection`](../LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`landsIn_iInf`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-64588072) · `src/Lib/General/Geometry/LineBundles.lean`
@@ -49,6 +50,7 @@ content_hash: 0aa63bda60e2
 - [`New.exists_homogenization`](../../Algebra/MultivariatePolynomials.lean/11-New.exists_homogenization.md#frag-c7838cd7) · `src/Lib/General/Algebra/MultivariatePolynomials.lean`
 - [`eval₂_mul_of_isHomogeneous`](../ProjectiveSpace.lean/02-eval2_mul_of_isHomogeneous.md#frag-0b2f40a0) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`map_homogeneousSubmodule_eq_formSpan`](../../../Shimura/ThetaNormality/NormalGeneration.lean/07-map_homogeneousSubmodule_eq_formSpan.md#frag-d3ea8b85) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`exists_ofSection`](../LineBundles.lean/25-exists_ofSection-and-3-more.md#frag-2e0e2fc3) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
 - [`eventually_span_coordSection`](13-eventually_span_coordSection.md#frag-07875dc9)
@@ -78,7 +80,7 @@ lemma exists_mul_pow_mem_formSpan_of_isSection {k ι : Type} [CommRing k] [Finit
     ∃ N : ℕ, t (fun _ ↦ i) B ξ * L.transition i j B ξ ^ N ∈
       formSpan k (fun l : ι ↦ L.transition i l B ξ) (m + N) := by
 ```
-<sub>`frag:984ae420` · L243–256 · uses [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsProjEmbedding`](../ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf), [`PointFn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`pow`](../ProjectiveSpace.lean/43-pow.md#frag-336ab386), [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`formSpan`](../../../Shimura/ThetaNormality/NormalGeneration.lean/06-formSpan.md#frag-53e121df)</sub>
+<sub>`frag:984ae420` · L243–256 · uses [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsProjEmbedding`](../ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf), [`PointFn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`pow`](../ProjectiveSpace.lean/43-pow.md#frag-336ab386), [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`formSpan`](../../../Shimura/ThetaNormality/NormalGeneration.lean/06-formSpan.md#frag-53e121df), [`IsSection`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1788bbf2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +125,7 @@ TODO(agent): one line saying what this block is.
         rw [hQP (aeval y) (by simp [y, transition_self _ _ _ _ hj]), ht_i, pow_add, mul_right_comm]
   exact ⟨P.totalDegree, (map_homogeneousSubmodule_eq_formSpan k x _).le ⟨Q, hQ, hQ_val⟩⟩
 ```
-<sub>`frag:3a139ab0` · L258–282 · uses [`exists_affine_chart`](../ProjectiveSpace.lean/41-exists_affine_chart.md#frag-0387de89), [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`PointFn.ofSection`](../LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458), [`landsIn_iInf`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-64588072), [`pow_transition_apply`](10-pow_transition_apply.md#frag-f655b0fe), [`New.exists_homogenization`](../../Algebra/MultivariatePolynomials.lean/11-New.exists_homogenization.md#frag-c7838cd7), [`eval₂_mul_of_isHomogeneous`](../ProjectiveSpace.lean/02-eval2_mul_of_isHomogeneous.md#frag-0b2f40a0), [`map_homogeneousSubmodule_eq_formSpan`](../../../Shimura/ThetaNormality/NormalGeneration.lean/07-map_homogeneousSubmodule_eq_formSpan.md#frag-d3ea8b85)</sub>
+<sub>`frag:3a139ab0` · L258–282 · uses [`exists_affine_chart`](../ProjectiveSpace.lean/41-exists_affine_chart.md#frag-0387de89), [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`PointFn.ofSection`](../LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458), [`landsIn_iInf`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-64588072), [`pow_transition_apply`](10-pow_transition_apply.md#frag-f655b0fe), [`New.exists_homogenization`](../../Algebra/MultivariatePolynomials.lean/11-New.exists_homogenization.md#frag-c7838cd7), [`eval₂_mul_of_isHomogeneous`](../ProjectiveSpace.lean/02-eval2_mul_of_isHomogeneous.md#frag-0b2f40a0), [`map_homogeneousSubmodule_eq_formSpan`](../../../Shimura/ThetaNormality/NormalGeneration.lean/07-map_homogeneousSubmodule_eq_formSpan.md#frag-d3ea8b85) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

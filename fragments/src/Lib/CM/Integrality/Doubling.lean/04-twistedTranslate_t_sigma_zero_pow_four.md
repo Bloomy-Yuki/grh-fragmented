@@ -38,6 +38,7 @@ content_hash: 11a47d06d87e
 
 **Depends on:**
 - [`twistedTranslate`, `Λ`, `translatedX`, `θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`sigma_sq_eq_translatedX_mul_theta_sq`](../../Sigma/ThetaSections.lean/21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`sigma_add_t`](02-isIsogeny_two-and-2-more.md#frag-425b47a7)
 - [`theta_add_t`](03-theta_add_t.md#frag-7396ac4c)
@@ -62,7 +63,7 @@ of unity: `c₀ ^ 4 = 1`. Here `T_t` is the twisted translation of degree `1` by
 `c₀ = exp(−π |t|² / (2A)) σ(t)`, where `A` is the area of `Λ`. -/
 lemma twistedTranslate_t_sigma_zero_pow_four : C.twistedTranslate 1 C.t C.σ 0 ^ 4 = 1 := by
 ```
-<sub>`frag:8a213039` · L99–102 · uses [`twistedTranslate`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604)</sub>
+<sub>`frag:8a213039` · L99–102 · uses [`twistedTranslate`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +117,7 @@ TODO(agent): one line saying what this block is.
         ring
     _ = 1 * C.θ z ^ 2 := by rw [C.translatedX_mul_translatedX_add_t hz hzt]
 ```
-<sub>`frag:be0b7efe` · L104–137 · uses [`twistedTranslate`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`sigma_sq_eq_translatedX_mul_theta_sq`](../../Sigma/ThetaSections.lean/21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8), [`sigma_add_t`](02-isIsogeny_two-and-2-more.md#frag-425b47a7), [`theta_add_t`](03-theta_add_t.md#frag-7396ac4c), [`theta_eq_zero_iff`](../../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-89dca075) +1 more</sub>
+<sub>`frag:be0b7efe` · L104–137 · uses [`twistedTranslate`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`sigma_sq_eq_translatedX_mul_theta_sq`](../../Sigma/ThetaSections.lean/21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8), [`sigma_add_t`](02-isIsogeny_two-and-2-more.md#frag-425b47a7), [`theta_add_t`](03-theta_add_t.md#frag-7396ac4c) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

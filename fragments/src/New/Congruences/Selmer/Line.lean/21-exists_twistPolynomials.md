@@ -37,20 +37,25 @@ content_hash: 8b51f7b75d5e
 
 **Depends on:**
 - [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 - [`StickelbergerSystem`](../StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
 - [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`IsTorsionLevel`](18-IsTorsionLevel.md#frag-b12a65eb)
 - [`TwistPolynomials`](19-TwistPolynomials.md#frag-de78c382)
-- [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`ellVal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
-- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`exists_isTiedPrimes_card_le_and_length_le`](../Descent.lean/21-exists_isTiedPrimes_card_le_and_length_le.md#frag-f52976eb) · `src/New/Congruences/Selmer/Descent.lean`
 - [`nonempty_twistPolynomials_of_isTiedPrimes`](20-nonempty_twistPolynomials_of_isTiedPrimes.md#frag-1ddfbd5a)
+- [`SelmerDatum.eventually_reduceModPow_idOrConjInv_eq`](17-SelmerDatum.eventually_reduceModPow_idOrConjInv_eq.md#frag-60a3d302)
+- [`eventually_le_ellVal_sub`](../StickelbergerLine.lean/20-eventually_le_ellVal_sub.md#frag-71acafe7) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`tiedSelmer`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-0370a5f0) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`globalTerm`, `placesTerm`](../SelmerData.lean/05-globalTerm-and-4-more.md#frag-20995d29) · `src/New/Congruences/Selmer/SelmerData.lean`
 
 **Used by:**
 - [`exists_anticyclotomic_twist`](../GeneralTheorem.lean/14-exists_anticyclotomic_twist.md#frag-8f9414fb) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
@@ -88,7 +93,7 @@ theorem exists_twistPolynomials (T : ∀ i : ι, SelmerDatum ℓ S₀ g₀ O.val
     ∃ s₀ : ℕ, 1 ≤ s₀ ∧ ∀ r : ℚ≥0, 0 < r → s₀ * r < 1 →
       ∀ᶠ N : ℕ in atTop, Nonempty (TwistPolynomials T Y s₀ r N) := by
 ```
-<sub>`frag:1bfcc579` · L663–684 · uses [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`StickelbergerSystem`](../StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2), [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`IsTorsionLevel`](18-IsTorsionLevel.md#frag-b12a65eb), [`TwistPolynomials`](19-TwistPolynomials.md#frag-de78c382)</sub>
+<sub>`frag:1bfcc579` · L663–684 · uses [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`StickelbergerSystem`](../StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2), [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`IsTorsionLevel`](18-IsTorsionLevel.md#frag-b12a65eb) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -144,7 +149,7 @@ end New.Selmer
 
 end
 ```
-<sub>`frag:ca8cb8c9` · L686–721 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194), [`idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24), [`ellVal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d), [`exists_isTiedPrimes_card_le_and_length_le`](../Descent.lean/21-exists_isTiedPrimes_card_le_and_length_le.md#frag-f52976eb) +1 more</sub>
+<sub>`frag:ca8cb8c9` · L686–721 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194), [`idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24), [`ellVal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,7 +36,7 @@ content_hash: 5e39cb3570d9
 **Source:** [`src/Lib/Cohomology/Etale/FilteredLimits.lean` L427–463](../../../../../../src/Lib/Cohomology/Etale/FilteredLimits.lean#L427-L463) · **File overview:** [FilteredLimits.lean](README.md)
 
 **Depends on:**
-- [`IsTest`, `locConstCoeff`, `locConstSpec`, `mapOnTests`, `testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-ee27562d) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`IsTest`, `locConstCoeff`, `locConstSpec`, `mapOnTests`, `TestRing` …](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-ee27562d) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`ContinuousUpTo`, `IsFilteredColimit`](02-IsFilteredColimit-and-2-more.md#frag-4f6d6d4d)
 - [`reprFunctor`, `H.map`, `freeAb`, `reprMap`, `reprBy`](../Basic.lean/03-H-and-9-more.md#frag-d9fdc1bf) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`onTests`](12-onTests.md#frag-4b462c19)
@@ -117,7 +117,7 @@ end AcyclicTests
 
 end New.Variety
 ```
-<sub>`frag:82a80f09` · L435–463 · uses [`locConstSpec`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-2f1fbf2e), [`H.map`](../Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`mapOnTests`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-57b43318), [`reprMap`](../Basic.lean/03-H-and-9-more.md#frag-2e386cb7), [`locConstClass`](06-locConstClass-and-1-more.md#frag-547fd957), [`map_locConstClass`](07-map_locConstClass.md#frag-19eeb415) +9 more</sub>
+<sub>`frag:82a80f09` · L435–463 · uses [`locConstSpec`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-2f1fbf2e), [`H.map`](../Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`mapOnTests`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-57b43318), [`reprMap`](../Basic.lean/03-H-and-9-more.md#frag-2e386cb7), [`locConstClass`](06-locConstClass-and-1-more.md#frag-547fd957), [`map_locConstClass`](07-map_locConstClass.md#frag-19eeb415) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

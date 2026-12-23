@@ -38,6 +38,7 @@ content_hash: 8806ef3a3e1f
 
 **Depends on:**
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`numberedRoots`](../../../Shimura/HeckeTower/HeckeData.lean/15-numberedRoots.md#frag-485b1741) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`IsEllipticSimilitude`](../ChangingSigns.lean/04-IsEllipticSimilitude.md#frag-0f95bc1d) · `src/Lib/Adelic/TraceFormula/ChangingSigns.lean`
 - [`mem_U`](../../../General/Groups/CongruenceSubgroups.lean/20-mem_U.md#frag-a5e5dfa5) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -69,7 +70,7 @@ lemma isEllipticSimilitude_of_norm_eq_one {γ : U V.J} (hγ : Irreducible (γ : 
   obtain ⟨i, -, rfl⟩ := Multiset.mem_map.1 hr
   simp [mul_conj', h_norm]
 ```
-<sub>`frag:6cb413c1` · L251–262 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`numberedRoots`](../../../Shimura/HeckeTower/HeckeData.lean/15-numberedRoots.md#frag-485b1741), [`IsEllipticSimilitude`](../ChangingSigns.lean/04-IsEllipticSimilitude.md#frag-0f95bc1d), [`mem_U`](../../../General/Groups/CongruenceSubgroups.lean/20-mem_U.md#frag-a5e5dfa5), [`roots_eq_map_numberedRoots`](../ChangingSigns.lean/02-roots_eq_map_numberedRoots.md#frag-04440f0b)</sub>
+<sub>`frag:6cb413c1` · L251–262 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`numberedRoots`](../../../Shimura/HeckeTower/HeckeData.lean/15-numberedRoots.md#frag-485b1741), [`IsEllipticSimilitude`](../ChangingSigns.lean/04-IsEllipticSimilitude.md#frag-0f95bc1d), [`mem_U`](../../../General/Groups/CongruenceSubgroups.lean/20-mem_U.md#frag-a5e5dfa5), [`roots_eq_map_numberedRoots`](../ChangingSigns.lean/02-roots_eq_map_numberedRoots.md#frag-04440f0b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

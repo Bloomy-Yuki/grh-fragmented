@@ -39,6 +39,8 @@ $$|F|\le e^{c}\ \text{ if } l'\le c,\qquad e^{c}\le F\ \text{ if } c\le l.$$
 
 **Depends on:**
 - [`HasLogLower`, `HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-d2c0b94d)
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)
 - [`hasLogLower_iff`, `hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-70e84684)
 
@@ -66,7 +68,7 @@ lemma HasLogBound.of_mem_Icc {F l l' c : ℝ} {u : Bool} (G H : ℝ)
     (h_mem : F ∈ Set.Icc G H) (h_exp : if u then l' ≤ c else c ≤ l) :
     HasLogBound D u F c := by
 ```
-<sub>`frag:8277aec0` · L212–222 · uses [`HasLogLower`](07-HasLogUpper-and-1-more.md#frag-d2c0b94d), [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)</sub>
+<sub>`frag:8277aec0` · L212–222 · uses [`HasLogLower`](07-HasLogUpper-and-1-more.md#frag-d2c0b94d), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +93,7 @@ Proof.
   · have h_abs : |F| = F := abs_of_pos ((exp_pos l).trans_le h_lower)
     exact D.hasLogUpper_iff.2 (h_abs.trans_le (h_upper.trans (exp_le_exp.2 h_exp)))
 ```
-<sub>`frag:f67dcfb9` · L224–231 · uses [`hasLogLower_iff`](08-hasLogUpper_iff-and-2-more.md#frag-70e84684), [`hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-2425df5c)</sub>
+<sub>`frag:f67dcfb9` · L224–231 · uses [`hasLogLower_iff`](08-hasLogUpper_iff-and-2-more.md#frag-70e84684), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-2425df5c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

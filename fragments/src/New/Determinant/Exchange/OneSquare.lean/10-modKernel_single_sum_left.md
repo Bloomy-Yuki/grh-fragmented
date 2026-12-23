@@ -112,7 +112,7 @@ TODO(agent): one line saying what this block is.
   rw [h_single, modKernel_sum_left, h_twist]
   field_simp [Circle.coe_ne_zero]
 ```
-<sub>`frag:bbcb396a` · L250–259 · uses [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`modKernel`](../../../../Lib/Weil/DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704), [`G.det`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`modKernel_twist`](../../../../Lib/Weil/DualPair/KernelLaws.lean/08-pairTheta_twist-and-1-more.md#frag-8e26ae20), [`modKernel_sum_left`](../../../../Lib/Weil/DualPair/KernelLaws.lean/16-modKernel_sum_left.md#frag-8b5c1103)</sub>
+<sub>`frag:bbcb396a` · L250–259 · uses [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`modKernel`](../../../../Lib/Weil/DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`G.det`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`modKernel_twist`](../../../../Lib/Weil/DualPair/KernelLaws.lean/08-pairTheta_twist-and-1-more.md#frag-8e26ae20), [`modKernel_sum_left`](../../../../Lib/Weil/DualPair/KernelLaws.lean/16-modKernel_sum_left.md#frag-8b5c1103)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

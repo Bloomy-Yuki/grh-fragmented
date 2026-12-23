@@ -38,13 +38,17 @@ content_hash: 1e69f25326e1
 
 **Depends on:**
 - [`_root_.New.OscillatorPair`](../../../Weil/Fock/OscillatorPair.lean/21-_root_.New.OscillatorPair.md#frag-277684b2) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`fockSpace`, `fockInner`](../../../Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f) · `src/Lib/Weil/Fock/Basic.lean`
 - [`IsJointHarmonic`](../FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
-- [`fockInner`](../../../Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46) · `src/Lib/Weil/Fock/Basic.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`integratedRep`](../../Rigidity/KernelFixes.lean/03-integratedRep.md#frag-492dffd6) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`dsKernel`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-63aff901) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`re_integratedRep_dsKernel_pos`](../../Rigidity/KernelFixes.lean/14-re_integratedRep_dsKernel_pos.md#frag-d55cf26b) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`integral_fockInner_mul_typeKernel_ne_zero`](../../../Weil/Lift.lean/22-integral_fockInner_mul_typeKernel_ne_zero.md#frag-410a406e) · `src/Lib/Weil/Lift.lean`
 <!-- /frag:links -->
 
 <a id="frag-69806621"></a>
@@ -67,7 +71,7 @@ theorem re_inner_integratedRep_pos (hp : OscillatorPair T π π') [Nonempty R] [
   exact re_integratedRep_dsKernel_pos (hΦ.hasLargeGap le_rfl) hp.unitary_rep hp.derives h_highest
     fun z ↦ hp.inner_pos Φ z h_ne h_harmonic
 ```
-<sub>`frag:69806621` · L699–708 · uses [`_root_.New.OscillatorPair`](../../../Weil/Fock/OscillatorPair.lean/21-_root_.New.OscillatorPair.md#frag-277684b2), [`IsJointHarmonic`](../FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c), [`fockInner`](../../../Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46), [`integratedRep`](../../Rigidity/KernelFixes.lean/03-integratedRep.md#frag-492dffd6), [`dsKernel`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-63aff901), [`re_integratedRep_dsKernel_pos`](../../Rigidity/KernelFixes.lean/14-re_integratedRep_dsKernel_pos.md#frag-d55cf26b)</sub>
+<sub>`frag:69806621` · L699–708 · uses [`_root_.New.OscillatorPair`](../../../Weil/Fock/OscillatorPair.lean/21-_root_.New.OscillatorPair.md#frag-277684b2), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`fockSpace`](../../../Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`IsJointHarmonic`](../FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`fockInner`](../../../Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46), [`integratedRep`](../../Rigidity/KernelFixes.lean/03-integratedRep.md#frag-492dffd6) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

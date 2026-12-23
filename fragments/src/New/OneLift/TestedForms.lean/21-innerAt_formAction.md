@@ -36,6 +36,7 @@ content_hash: 815ba2f4e748
 **Source:** [`src/New/OneLift/TestedForms.lean` L463–488](../../../../../src/New/OneLift/TestedForms.lean#L463-L488) · **File overview:** [TestedForms.lean](README.md)
 
 **Depends on:**
+- [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`LevelForm.innerAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/25-LevelForm.innerAt.md#frag-c09dbd4c) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`formAction`](../../UpperBound/Objects/AuxiliaryPair.lean/18-formAction-and-1-more.md#frag-ce760b0b) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
@@ -45,6 +46,8 @@ content_hash: 815ba2f4e748
 - [`firstBlockHom`](../../UpperBound/Objects/AuxiliaryPair.lean/03-firstBlockHom.md#frag-d7a131f9) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`isOfFinOrder_prod_tamePart_det`](20-isOfFinOrder_prod_tamePart_det.md#frag-d09a50b1)
 - [`DescentPair.exists_invariant_pairing_eq_innerAt`](15-DescentPair.exists_invariant_pairing_eq_innerAt.md#frag-670c1e6c)
+- [`Space.formTranslation`](../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`LevelForm.toSmoothForm`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/24-LevelForm.toSmoothForm.md#frag-38880072) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 
 **Used by:**
 - [`innerAt_groupAlgAction`](24-innerAt_groupAlgAction.md#frag-e7d293a4)
@@ -68,7 +71,7 @@ automorphism σ of ℂ this action preserves the σ-conjugate pairing: ⟨gx, gy
 lemma innerAt_formAction (σ : ℂ ≃+* ℂ) (g : O.ChosenGL r) (x y : O.FormV) :
     innerAt σ (O.formAction g x) (O.formAction g y) = innerAt σ x y := by
 ```
-<sub>`frag:e049d3f3` · L463–470 · uses [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`LevelForm.innerAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/25-LevelForm.innerAt.md#frag-c09dbd4c), [`formAction`](../../UpperBound/Objects/AuxiliaryPair.lean/18-formAction-and-1-more.md#frag-ce760b0b)</sub>
+<sub>`frag:e049d3f3` · L463–470 · uses [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`LevelForm.innerAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/25-LevelForm.innerAt.md#frag-c09dbd4c), [`formAction`](../../UpperBound/Objects/AuxiliaryPair.lean/18-formAction-and-1-more.md#frag-ce760b0b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +108,7 @@ TODO(agent): one line saying what this block is.
         rfl
     _ = innerAt σ x y := by rw [h_unit, one_smul, hB_inv, hB_eq]
 ```
-<sub>`frag:42953a63` · L472–488 · uses [`stdSpace`](../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`columnCount`](../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`detExp`](../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-e88664d9), [`liftResidue`](../../../Lib/Adelic/Unitary/CongruenceLevels.lean/39-liftResidue.md#frag-5c7cc126), [`firstBlockHom`](../../UpperBound/Objects/AuxiliaryPair.lean/03-firstBlockHom.md#frag-d7a131f9), [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`formAction`](../../UpperBound/Objects/AuxiliaryPair.lean/18-formAction-and-1-more.md#frag-ce760b0b), [`isOfFinOrder_prod_tamePart_det`](20-isOfFinOrder_prod_tamePart_det.md#frag-d09a50b1) +2 more</sub>
+<sub>`frag:42953a63` · L472–488 · uses [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`stdSpace`](../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`columnCount`](../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`detExp`](../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-e88664d9), [`liftResidue`](../../../Lib/Adelic/Unitary/CongruenceLevels.lean/39-liftResidue.md#frag-5c7cc126), [`firstBlockHom`](../../UpperBound/Objects/AuxiliaryPair.lean/03-firstBlockHom.md#frag-d7a131f9), [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`formAction`](../../UpperBound/Objects/AuxiliaryPair.lean/18-formAction-and-1-more.md#frag-ce760b0b) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

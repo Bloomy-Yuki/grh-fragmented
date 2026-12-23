@@ -55,6 +55,7 @@ content_hash: 02a3824917e1
 - [`levelGU.isScalarFrame_inv_one`](../../../Shimura/HeckeTower/HeckeData.lean/37-levelGU.isScalarFrame_inv_one.md#frag-e094a165) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`New.GaloisRep.exists_forall_mk_eq_mk_mul_conjAtSplit`](03-New.GaloisRep.exists_forall_mk_eq_mk_mul_conjAtSplit.md#frag-d520ce6c)
 - [`IsSignedFrame.mul`](../../../Shimura/Uniformisation/AdelicFrames.lean/11-IsSignedFrame.mul.md#frag-61f2ff58) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`IsSignedFrameFor.conjTranspose_mul_mul_eq_smul`](../../../Shimura/HeckeTower/HeckeData.lean/39-IsSignedFrameFor.conjTranspose_mul_mul_eq_smul.md#frag-f39acf0f) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 
 **Used by:**
 - [`New.GaloisRep.exists_central_eigenform`](05-New.GaloisRep.exists_central_eigenform.md#frag-7cc0c743)
@@ -165,7 +166,7 @@ TODO(agent): one line saying what this block is.
         exact hx ⟨_, (hc y⁻¹ g⁻¹).trans (by simp [mul_assoc])⟩
       simp [hφ_zero h_none]
 ```
-<sub>`frag:3621e5d3` · L111–164 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsSignedFrameFor`](../../../Shimura/Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-95f54f34), [`invTransposeGL`](../../../General/LinearAlgebra/IntegralLattices.lean/15-invTransposeGL.md#frag-19edd59d), [`isSignedFrameFor_one`](../../../Shimura/HeckeTower/HeckeData.lean/34-isSignedFrameFor_one.md#frag-af573230), [`entryConj`](../../../Shimura/HeckeTower/Model.lean/03-entryConj.md#frag-df20acc2), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`levelGU`](../../../Shimura/HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`toFinGL`](../../../Shimura/Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9) +13 more</sub>
+<sub>`frag:3621e5d3` · L111–164 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsSignedFrameFor`](../../../Shimura/Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-95f54f34), [`invTransposeGL`](../../../General/LinearAlgebra/IntegralLattices.lean/15-invTransposeGL.md#frag-19edd59d), [`isSignedFrameFor_one`](../../../Shimura/HeckeTower/HeckeData.lean/34-isSignedFrameFor_one.md#frag-af573230), [`entryConj`](../../../Shimura/HeckeTower/Model.lean/03-entryConj.md#frag-df20acc2), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`levelGU`](../../../Shimura/HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`toFinGL`](../../../Shimura/Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

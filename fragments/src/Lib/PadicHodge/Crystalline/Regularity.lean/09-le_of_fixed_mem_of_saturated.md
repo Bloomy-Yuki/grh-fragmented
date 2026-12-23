@@ -36,6 +36,7 @@ content_hash: 0b233c3c1e7c
 **Source:** [`src/Lib/PadicHodge/Crystalline/Regularity.lean` L190–218](../../../../../../src/Lib/PadicHodge/Crystalline/Regularity.lean#L190-L218) · **File overview:** [Regularity.lean](README.md)
 
 **Depends on:**
+- [`nearOne`](../Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`New.Period.le_of_echelon`](../../TateSen.lean/07-New.Period.le_of_echelon.md#frag-1c6235a0) · `src/Lib/PadicHodge/TateSen.lean`
 - [`fontaine_regularity`](08-fontaine_regularity.md#frag-f594cbea)
@@ -65,7 +66,7 @@ lemma le_of_fixed_mem_of_saturated {W W' : Submodule Bmax (ι →₀ Bmax)}
     (h_fixed : ∀ w ∈ W, (∀ᶠ g : Γ in F, toGp g • w = w) → w ∈ W') :
     W ≤ W' := by
 ```
-<sub>`frag:0297f288` · L190–199 · uses [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2)</sub>
+<sub>`frag:0297f288` · L190–199 · uses [`nearOne`](../Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +104,7 @@ TODO(agent): one line saying what this block is.
     (mul_eq_zero_iff_left hk).mp ((hv_coord i).symm.trans hi)
   exact ⟨u, ⟨u_mem, h_fixed u u_mem h_fix⟩, ⟨k, hu_k⟩, hu_supp⟩
 ```
-<sub>`frag:1afa23a2` · L201–218 · uses [`New.Period.le_of_echelon`](../../TateSen.lean/07-New.Period.le_of_echelon.md#frag-1c6235a0), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`fontaine_regularity`](08-fontaine_regularity.md#frag-f594cbea)</sub>
+<sub>`frag:1afa23a2` · L201–218 · uses [`New.Period.le_of_echelon`](../../TateSen.lean/07-New.Period.le_of_echelon.md#frag-1c6235a0), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`fontaine_regularity`](08-fontaine_regularity.md#frag-f594cbea), [`nearOne`](../Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

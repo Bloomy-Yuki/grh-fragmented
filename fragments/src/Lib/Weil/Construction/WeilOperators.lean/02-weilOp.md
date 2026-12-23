@@ -37,10 +37,14 @@ content_hash: 5068632f5760
 
 **Depends on:**
 - [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`heisenbergRep`](../HeisenbergModel.lean/18-heisenbergRep.md#frag-d04fe2e9) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`Rep.integrated`](../HeisenbergModel.lean/30-Rep.integrated.md#frag-c69c7eb2) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
+- [`norm_cocycle_eq_one`](../FiniteCocycle.lean/10-norm_cocycle_eq_one.md#frag-5f09872f) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
 - [`weilOp_inv_mul_weilOp_mul_weilOp`](06-weilOp_inv_mul_weilOp_mul_weilOp.md#frag-de41677d)
 - [`weilOp_one`](08-weilOp_one.md#frag-3b7accce)
 - [`weilOp_mul`](09-weilOp_mul.md#frag-3039019b)
@@ -67,7 +71,7 @@ integrated action of `v` on `vac` for the representation `y ↦ ρ (g • y)`
 (`New.Heisenberg.Rep.moveBy`). -/
 def weilOp : Model H →L[ℂ] Model H := B.Δ g • (heisenbergRep.moveBy B g).integrated.flip vacElem
 ```
-<sub>`frag:fe7061a9` · L78–84 · uses [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`heisenbergRep`](../HeisenbergModel.lean/18-heisenbergRep.md#frag-d04fe2e9), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696)</sub>
+<sub>`frag:fe7061a9` · L78–84 · uses [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7), [`heisenbergRep`](../HeisenbergModel.lean/18-heisenbergRep.md#frag-d04fe2e9), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696), [`Rep.integrated`](../HeisenbergModel.lean/30-Rep.integrated.md#frag-c69c7eb2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

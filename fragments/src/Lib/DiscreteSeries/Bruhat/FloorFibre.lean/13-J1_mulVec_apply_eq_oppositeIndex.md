@@ -38,6 +38,7 @@ content_hash: 83d66db48266
 
 **Depends on:**
 - [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorOf`, `oppositeIndex`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`J₁`](../../Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`splitGram_mulVec_apply`](../FloorGroups.lean/26-splitGram_col-and-4-more.md#frag-648b51f8) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -62,7 +63,7 @@ lemma J₁_mulVec_apply_eq_oppositeIndex {i : 𝔰.BesselIndex} (hi : floorOf i 
     (y : 𝔰.BesselIndex → ℂ) : (𝔰.J₁ *ᵥ y) i = y (oppositeIndex i) :=
   splitGram_mulVec_apply i hi
 ```
-<sub>`frag:89c7e50a` · L226–230 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`J₁`](../../Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`oppositeIndex`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-6f2210bf), [`splitGram_mulVec_apply`](../FloorGroups.lean/26-splitGram_col-and-4-more.md#frag-648b51f8)</sub>
+<sub>`frag:89c7e50a` · L226–230 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`J₁`](../../Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`oppositeIndex`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-6f2210bf), [`splitGram_mulVec_apply`](../FloorGroups.lean/26-splitGram_col-and-4-more.md#frag-648b51f8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,7 +39,9 @@ content_hash: 9ed9a20a8912
 
 **Depends on:**
 - [`Space.ScalesTranslations`](10-Space.ScalesTranslations.md#frag-838df216)
-- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_unitary_mul_unit`](07-exists_unitary_mul_unit.md#frag-c86626e0)
@@ -66,7 +68,7 @@ lemma exists_eq_unitary_mul_unit (hL : V.ScalesTranslations σ b L) {R : Set (Fi
     ∃ (u : unitary (𝔸f E)) (a : (Ô E)ˣ), b = u.val * a.val ∧ idem R * a.val = idem R :=
   exists_unitary_mul_unit hR (v_eq_one_of_map_selfDualAddChar hL.map_selfDualAddChar)
 ```
-<sub>`frag:1c2db0b8` · L383–388 · uses [`Space.ScalesTranslations`](10-Space.ScalesTranslations.md#frag-838df216), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`exists_unitary_mul_unit`](07-exists_unitary_mul_unit.md#frag-c86626e0), [`v_eq_one_of_map_selfDualAddChar`](06-v_eq_one_of_map_selfDualAddChar.md#frag-223865b7)</sub>
+<sub>`frag:1c2db0b8` · L383–388 · uses [`Space.ScalesTranslations`](10-Space.ScalesTranslations.md#frag-838df216), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`exists_unitary_mul_unit`](07-exists_unitary_mul_unit.md#frag-c86626e0) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +95,7 @@ lemma isUnit (hL : V.ScalesTranslations σ b L) : IsUnit b := by
   obtain ⟨u, a, rfl, -⟩ := hL.exists_eq_unitary_mul_unit (R := ∅) disjoint_bot_left
   exact isUnit_coe.mul (a.isUnit.map (Ô E).subtype)
 ```
-<sub>`frag:e01bfa29` · L391–397 · uses [`Space.ScalesTranslations`](10-Space.ScalesTranslations.md#frag-838df216), [`exists_eq_unitary_mul_unit`](#frag-1c2db0b8), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214)</sub>
+<sub>`frag:e01bfa29` · L391–397 · uses [`Space.ScalesTranslations`](10-Space.ScalesTranslations.md#frag-838df216), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`exists_eq_unitary_mul_unit`](#frag-1c2db0b8), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

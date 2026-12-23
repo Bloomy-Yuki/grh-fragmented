@@ -52,10 +52,11 @@ content_hash: 18829738909c
 - [`exists_map_dvd_of_mem_map`](../../Etale/Basic.lean/21-exists_map_dvd_of_mem_map.md#frag-62f2b1a4) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`exists_pow_eq`](../../../General/Algebra/AbsIntegrallyClosed.lean/06-exists_pow_eq.md#frag-21a745a1) · `src/Lib/General/Algebra/AbsIntegrallyClosed.lean`
 - [`isTest_of_preValuationRing`](../../Etale/Basic.lean/22-isTest_of_preValuationRing.md#frag-13209773) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`projHom`](../PlaceSpace.lean/06-prodValuationRing-and-3-more.md#frag-041ba761) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
+- [`mem_fractionGraph_projHom`](../PlaceSpace.lean/23-mem_fractionGraph_projHom.md#frag-4567c8ee) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 - [`projHom_mem_killingPlaces`](../PlaceSpace.lean/24-projHom_mem_killingPlaces.md#frag-396bbc64) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 - [`placeGraph_unique`](../PlaceSpace.lean/20-placeGraph_unique.md#frag-de07dc2e) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 - [`baseRingMap_mem_placeGraph`](../PlaceSpace.lean/26-baseRingMap_mem_placeGraph.md#frag-8576050a) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
-- [`mem_fractionGraph_projHom`](../PlaceSpace.lean/23-mem_fractionGraph_projHom.md#frag-4567c8ee) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 - [`isProperOver_placeSpace`](../PlaceSpace.lean/28-isProperOver_placeSpace.md#frag-e9e8ee08) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 - [`exists_eq_projHom_comp_of_le_finiteValueSubring`](../PlaceSpace.lean/31-exists_eq_projHom_comp_of_le_finiteValueSubring.md#frag-d9104f7c) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 - [`baseRingMap_map`](../../Etale/Basic.lean/17-reprBy_map_down-and-1-more.md#frag-352dbd34) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -165,7 +166,7 @@ TODO(agent): one line saying what this block is.
     have h_comp : π ≫ baseRingMap v (T.map φ.down x₀) = π ≫ φ.down := h_val (φ := π ≫ φ.down) rfl
     exact down_injective (hom_ext (ringHom_ext (congrArg Hom.hom h_comp :)))
 ```
-<sub>`frag:69d0c1ad` · L236–288 · uses [`ResiduePlace`](../PlaceSpace.lean/05-ResiduePlace.md#frag-fcf48e6c), [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`absIntegrallyClosedSubrings.extendedIdeal`](../SubringSplitting.lean/04-absIntegrallyClosedSubrings.toRingHom-and-1-more.md#frag-4de3a45d), [`exists_map_dvd_of_mem_map`](../../Etale/Basic.lean/21-exists_map_dvd_of_mem_map.md#frag-62f2b1a4), [`exists_pow_eq`](../../../General/Algebra/AbsIntegrallyClosed.lean/06-exists_pow_eq.md#frag-21a745a1), [`isTest_of_preValuationRing`](../../Etale/Basic.lean/22-isTest_of_preValuationRing.md#frag-13209773), [`placesFiniteOn`](../PlaceSpace.lean/19-placesFiniteOn.md#frag-2e4e7c49), [`projHom_mem_killingPlaces`](../PlaceSpace.lean/24-projHom_mem_killingPlaces.md#frag-396bbc64) +6 more</sub>
+<sub>`frag:69d0c1ad` · L236–288 · uses [`ResiduePlace`](../PlaceSpace.lean/05-ResiduePlace.md#frag-fcf48e6c), [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`absIntegrallyClosedSubrings.extendedIdeal`](../SubringSplitting.lean/04-absIntegrallyClosedSubrings.toRingHom-and-1-more.md#frag-4de3a45d), [`exists_map_dvd_of_mem_map`](../../Etale/Basic.lean/21-exists_map_dvd_of_mem_map.md#frag-62f2b1a4), [`exists_pow_eq`](../../../General/Algebra/AbsIntegrallyClosed.lean/06-exists_pow_eq.md#frag-21a745a1), [`isTest_of_preValuationRing`](../../Etale/Basic.lean/22-isTest_of_preValuationRing.md#frag-13209773), [`placesFiniteOn`](../PlaceSpace.lean/19-placesFiniteOn.md#frag-2e4e7c49), [`projHom`](../PlaceSpace.lean/06-prodValuationRing-and-3-more.md#frag-041ba761) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

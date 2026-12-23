@@ -46,6 +46,9 @@ content_hash: eb5b62214fa1
 - [`columnCount`](../Weights.lean/02-columnCount.md#frag-1fc6d610) · `src/New/UpperBound/Objects/Weights.lean`
 - [`SourceForm`](../Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05) · `src/New/UpperBound/Objects/Columns.lean`
 - [`gradingY`](../../Seesaw/EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`IsEquivariant`](../../../../Lib/Weil/Periods/Equivariant.lean/22-IsEquivariant.md#frag-56c1fe8e) · `src/Lib/Weil/Periods/Equivariant.lean`
+- [`sourceFn`](../../../../Lib/Weil/Periods/Equivariant.lean/23-sourceFn.md#frag-b6e5873a) · `src/Lib/Weil/Periods/Equivariant.lean`
+- [`isEquivariant_sourceFn`](../../../../Lib/Weil/Periods/Equivariant.lean/27-isEquivariant_sourceFn.md#frag-4e340343) · `src/Lib/Weil/Periods/Equivariant.lean`
 
 **Used by:**
 - [`besselPeriod`](12-besselPeriod.md#frag-78fd50b5)
@@ -72,7 +75,7 @@ lemma isEquivariant_sourceFn (φ : D.SourceForm) :
     (D.gradingY 0).IsEquivariant ((D.gradingY 0).sourceFn t φ.1) :=
   (D.gradingY 0).isEquivariant_sourceFn (odd_two_mul_add_one D.ϱ) t φ.1
 ```
-<sub>`frag:78e187f8` · L157–166 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`signsY`](../Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`X`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`columnCount`](../Weights.lean/02-columnCount.md#frag-1fc6d610) +3 more</sub>
+<sub>`frag:78e187f8` · L157–166 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`signsY`](../Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`X`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`columnCount`](../Weights.lean/02-columnCount.md#frag-1fc6d610) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

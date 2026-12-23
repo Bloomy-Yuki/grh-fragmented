@@ -36,7 +36,7 @@ content_hash: 5b32d8355953
 **Source:** [`src/Lib/ClassField/HeckeCharacter/Basic.lean` L357–364](../../../../../../src/Lib/ClassField/HeckeCharacter/Basic.lean#L357-L364) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
-- [`𝔸`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸`, `FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`rationalU1`](09-rationalU1.md#frag-b7ddfb71)
 - [`integralU1`](10-integralU1.md#frag-a74fce16)
 - [`divStar`](04-divStar.md#frag-514bfe12)
@@ -67,7 +67,7 @@ lemma exists_mk_divStar_eq (q : unitary (𝔸 E) ⧸ rationalU1 ⊔ integralU1 S
   obtain ⟨y, hy⟩ := exists_snd_div_divStar_finIdeleIncl_eq_one u
   exact ⟨y, (eq_iff_div_mem.2 (mem_sup_right (mem_integralU1_of_snd_eq_one _ hy))).symm⟩
 ```
-<sub>`frag:3ac2935c` · L357–364 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`rationalU1`](09-rationalU1.md#frag-b7ddfb71), [`integralU1`](10-integralU1.md#frag-a74fce16), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`divStar`](04-divStar.md#frag-514bfe12), [`finIdeleIncl`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-e4197d0a), [`exists_snd_div_divStar_finIdeleIncl_eq_one`](14-exists_snd_div_divStar_finIdeleIncl_eq_one.md#frag-4d4159bc), [`mem_integralU1_of_snd_eq_one`](13-mem_integralU1_of_snd_eq_one.md#frag-533b4f9f)</sub>
+<sub>`frag:3ac2935c` · L357–364 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`rationalU1`](09-rationalU1.md#frag-b7ddfb71), [`integralU1`](10-integralU1.md#frag-a74fce16), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`divStar`](04-divStar.md#frag-514bfe12), [`finIdeleIncl`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-e4197d0a), [`exists_snd_div_divStar_finIdeleIncl_eq_one`](14-exists_snd_div_divStar_finIdeleIncl_eq_one.md#frag-4d4159bc) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

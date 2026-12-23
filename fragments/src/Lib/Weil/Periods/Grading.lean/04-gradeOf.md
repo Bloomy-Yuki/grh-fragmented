@@ -37,6 +37,7 @@ content_hash: 9d71e46d87cc
 
 **Depends on:**
 - [`Grading`](03-Grading.md#frag-8d1e1435)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`isCocompact_ratBessel`](../BesselIntegral.lean/04-isCocompact_ratBessel.md#frag-4634a575) · `src/Lib/Weil/Periods/BesselIntegral.lean`
@@ -149,7 +150,7 @@ i-th string vector. -/
 def gradeOf (i : ι) : ℤ :=
   (Y.indexEquiv.symm i).elim (0 : X → ℤ) fun a : Fin s ↦ s - 1 - 2 * (a : ℕ)
 ```
-<sub>`frag:87d30951` · L118–126 · uses [`Grading`](03-Grading.md#frag-8d1e1435)</sub>
+<sub>`frag:87d30951` · L118–126 · uses [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,11 +40,13 @@ content_hash: eebd84b93e04
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`typeKernel`](../../AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`U`, `USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`, `GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsCutoff`](../../QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-971a1f9e) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`orbitalIntegral`, `orbitalIntegrand`](../OrbitalUnfolding.lean/05-signedClasses-and-3-more.md#frag-846dd930) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`toHCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`dsKernel`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-63aff901) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsCutoff.integral_orbitMeasure`](../../QuotientMeasure/Basic.lean/12-IsCutoff.integral_orbitMeasure-and-1-more.md#frag-ee51d200) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`fixesLeft_orbitalIntegrand`, `measurable_orbitalIntegrand`](../OrbitalUnfolding.lean/09-polyTerm_charpoly-and-3-more.md#frag-28cb46c7) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 
@@ -76,7 +78,7 @@ theorem orbitalIntegral_eq_prod_mul (φ : TestFunction (Gf E n)) {l : InfinitePl
       (∏ w : InfinitePlace E, ∫ h : USign s, (toHCParam s (l w)).dsKernel (h⁻¹ * t w * h)) *
         ∫ v : Gf E n, (β v).toReal • (φ : Gf E n → ℂ) (v⁻¹ * y * v) := by
 ```
-<sub>`frag:d14b2407` · L265–278 · uses [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`typeKernel`](../../AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`IsCutoff`](../../QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-971a1f9e) +3 more</sub>
+<sub>`frag:d14b2407` · L265–278 · uses [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`typeKernel`](../../AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +107,7 @@ TODO(agent): one line saying what this block is.
     Prod.fst_mul, Prod.fst_inv, Prod.snd_mul, Prod.snd_inv, Pi.mul_apply, Pi.inv_apply,
     mul_smul_comm]
 ```
-<sub>`frag:f48f2651` · L280–288 · uses [`orbitalIntegral`](../OrbitalUnfolding.lean/05-signedClasses-and-3-more.md#frag-846dd930), [`IsCutoff.integral_orbitMeasure`](../../QuotientMeasure/Basic.lean/12-IsCutoff.integral_orbitMeasure-and-1-more.md#frag-ee51d200), [`fixesLeft_orbitalIntegrand`](../OrbitalUnfolding.lean/09-polyTerm_charpoly-and-3-more.md#frag-28cb46c7), [`typeKernel`](../../AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`measurable_orbitalIntegrand`](../OrbitalUnfolding.lean/09-polyTerm_charpoly-and-3-more.md#frag-65551141), [`orbitalIntegrand`](../OrbitalUnfolding.lean/05-signedClasses-and-3-more.md#frag-5664bb0a)</sub>
+<sub>`frag:f48f2651` · L280–288 · uses [`orbitalIntegral`](../OrbitalUnfolding.lean/05-signedClasses-and-3-more.md#frag-846dd930), [`IsCutoff.integral_orbitMeasure`](../../QuotientMeasure/Basic.lean/12-IsCutoff.integral_orbitMeasure-and-1-more.md#frag-ee51d200), [`fixesLeft_orbitalIntegrand`](../OrbitalUnfolding.lean/09-polyTerm_charpoly-and-3-more.md#frag-28cb46c7), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`typeKernel`](../../AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`measurable_orbitalIntegrand`](../OrbitalUnfolding.lean/09-polyTerm_charpoly-and-3-more.md#frag-65551141), [`orbitalIntegrand`](../OrbitalUnfolding.lean/05-signedClasses-and-3-more.md#frag-5664bb0a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

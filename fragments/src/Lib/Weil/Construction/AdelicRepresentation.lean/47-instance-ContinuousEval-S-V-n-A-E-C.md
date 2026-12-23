@@ -37,6 +37,7 @@ content_hash: 52bc50bf11a3
 
 **Depends on:**
 - [`𝒮`](12-S-and-9-more.md#frag-e09bc767)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`rawTheta`](42-rawTheta-and-1-more.md#frag-75ebf9b8)
 
@@ -54,7 +55,7 @@ content_hash: 52bc50bf11a3
 ```lean4
 instance : ContinuousEval (𝒮 V) (n → 𝔸 E) ℂ := ⟨V.rawTheta.cont.comp (by fun_prop)⟩
 ```
-<sub>`frag:90e99421` · L1123–1123 · uses [`𝒮`](12-S-and-9-more.md#frag-e09bc767), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`rawTheta`](42-rawTheta-and-1-more.md#frag-75ebf9b8)</sub>
+<sub>`frag:90e99421` · L1123–1123 · uses [`𝒮`](12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`rawTheta`](42-rawTheta-and-1-more.md#frag-75ebf9b8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,7 +37,8 @@ content_hash: b8f4ca91d8d6
 
 **Depends on:**
 - [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
-- [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`AutChar`, `HeckeChar.finPart`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`CharUnramifiedAt`](../../../../Lib/ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`AutChar.baseChange`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
@@ -75,7 +76,7 @@ lemma detCharAt_inclGL [_h : IsSplitLevel P N] (a : AutChar E)
     (h_unr : ∀ w ∈ P, CharUnramifiedAt a.baseChange.finPart w) (i k : ℕ)
     (g : GL n (O (F := LocProd P))) : detCharAt (a.spaceChar i) k (inclGL g) = 1 := by
 ```
-<sub>`frag:90cf4065` · L341–349 · uses [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`CharUnramifiedAt`](../../../../Lib/ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`AutChar.baseChange`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`AutChar.spaceChar`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9), [`inclGL`](../LiftLawsModuloN.lean/09-inclGL-and-2-more.md#frag-2c661932)</sub>
+<sub>`frag:90cf4065` · L341–349 · uses [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`CharUnramifiedAt`](../../../../Lib/ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`AutChar.baseChange`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`AutChar.spaceChar`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9), [`inclGL`](../LiftLawsModuloN.lean/09-inclGL-and-2-more.md#frag-2c661932)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
   ext
   simp [detCharAt, localChar, g.map_det, norm_locField_eq_q_zpow, h_unit, h_space]
 ```
-<sub>`frag:fa91b482` · L351–359 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`isIntegralUnit_iff_v_eq_one`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/15-isIntegralUnit_iff_v_eq_one.md#frag-c197d302), [`isIntegralUnit_iff_isUnit`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/20-isIntegralUnit_iff_isUnit.md#frag-b721b66c), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`AutChar.spaceChar`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9), [`locIdele`](../../../../Lib/ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`WeilData.charUnramifiedAt_upsilon`](../../../../Lib/ClassField/Avatar/HeckeBaseChange.lean/02-WeilData.charUnramifiedAt_upsilon.md#frag-b1cec5a7), [`Gf.ext`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b) +2 more</sub>
+<sub>`frag:fa91b482` · L351–359 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`isIntegralUnit_iff_v_eq_one`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/15-isIntegralUnit_iff_v_eq_one.md#frag-c197d302), [`isIntegralUnit_iff_isUnit`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/20-isIntegralUnit_iff_isUnit.md#frag-b721b66c), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`AutChar.spaceChar`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9), [`locIdele`](../../../../Lib/ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`WeilData.charUnramifiedAt_upsilon`](../../../../Lib/ClassField/Avatar/HeckeBaseChange.lean/02-WeilData.charUnramifiedAt_upsilon.md#frag-b1cec5a7) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

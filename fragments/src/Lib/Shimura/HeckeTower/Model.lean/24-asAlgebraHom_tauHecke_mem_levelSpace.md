@@ -38,8 +38,10 @@ content_hash: 698e2c1e2ea4
 
 **Depends on:**
 - [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelGU`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`tauHecke`](23-tauHecke.md#frag-400edc6f)
+- [`SafePlace`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-93b67080) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`heckeSum_mem_heckeAlgebra`](22-heckeSum_mem_heckeAlgebra.md#frag-0339d988)
 
 **Used by:**
@@ -61,7 +63,7 @@ lemma asAlgebraHom_tauHecke_mem_levelSpace (h : x ∈ levelSpace π (levelGU n �
     π.asAlgebraHom (tauHecke s).val x ∈ levelSpace π (levelGU n 𝔑) :=
   (heckeSum_mem_heckeAlgebra s).right h
 ```
-<sub>`frag:33ea4691` · L581–584 · uses [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`levelGU`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`tauHecke`](23-tauHecke.md#frag-400edc6f), [`heckeSum_mem_heckeAlgebra`](22-heckeSum_mem_heckeAlgebra.md#frag-0339d988)</sub>
+<sub>`frag:33ea4691` · L581–584 · uses [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`levelGU`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`tauHecke`](23-tauHecke.md#frag-400edc6f), [`SafePlace`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-93b67080), [`heckeSum_mem_heckeAlgebra`](22-heckeSum_mem_heckeAlgebra.md#frag-0339d988)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

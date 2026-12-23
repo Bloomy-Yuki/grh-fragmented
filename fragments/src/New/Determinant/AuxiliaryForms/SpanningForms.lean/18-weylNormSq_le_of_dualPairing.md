@@ -38,6 +38,8 @@ content_hash: d5822a51b621
 **Depends on:**
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`columnsY`](../../../UpperBound/Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d) · `src/New/UpperBound/Objects/Weights.lean`
 - [`DualVector`, `dualPairing`](13-DualVector-and-1-more.md#frag-ce061f77)
 - [`gramForm`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
@@ -65,7 +67,7 @@ lemma weylNormSq_le_of_dualPairing (σ : ℂ ≃+* ℂ) {ζ : WeylIndex (D.Y D.m
       ‖σ (v ⬝ᵥ D.dualPairing.map (↑) *ᵥ ζ)‖ ≤ K * √(weylNormSq (σ ∘ v))) :
     weylNormSq (σ ∘ ζ) ≤ K ^ 2 := by
 ```
-<sub>`frag:b8854393` · L510–517 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`columnsY`](../../../UpperBound/Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d), [`DualVector`](13-DualVector-and-1-more.md#frag-ce061f77), [`dualPairing`](13-DualVector-and-1-more.md#frag-daeda20d)</sub>
+<sub>`frag:b8854393` · L510–517 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`columnsY`](../../../UpperBound/Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d), [`DualVector`](13-DualVector-and-1-more.md#frag-ce061f77), [`dualPairing`](13-DualVector-and-1-more.md#frag-daeda20d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ TODO(agent): one line saying what this block is.
   rw [← hw_norm]
   exact (sqrt_le_iff.1 h_root).2
 ```
-<sub>`frag:4a262c74` · L519–535 · uses [`DualVector`](13-DualVector-and-1-more.md#frag-ce061f77), [`dualPairing`](13-DualVector-and-1-more.md#frag-daeda20d), [`gramForm`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`isDualPairing_dualPairing`](14-isDualPairing_dualPairing.md#frag-856d8fb8)</sub>
+<sub>`frag:4a262c74` · L519–535 · uses [`DualVector`](13-DualVector-and-1-more.md#frag-ce061f77), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`dualPairing`](13-DualVector-and-1-more.md#frag-daeda20d), [`gramForm`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`isDualPairing_dualPairing`](14-isDualPairing_dualPairing.md#frag-856d8fb8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

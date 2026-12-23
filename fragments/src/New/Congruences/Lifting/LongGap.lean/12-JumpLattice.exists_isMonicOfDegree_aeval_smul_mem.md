@@ -38,8 +38,13 @@ content_hash: 8e5b16f5f819
 
 **Depends on:**
 - [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`withOrders`](../ExponentLattices.lean/13-withOrders.md#frag-d076e758) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`raisedOrdersAtZero`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-b6ac66cd) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`JumpLattice.frobEUnit_zpow_natCast_smul`](11-JumpLattice.frobEUnit_zpow_natCast_smul.md#frag-3b114dfe)
 - [`frobEUnit_zpow_smul_mem_withOrders`](../ExponentLattices.lean/29-frobEUnit_zpow_smul_mem_withOrders.md#frag-29de14d2) · `src/New/Congruences/Lifting/ExponentLattices.lean`
@@ -70,7 +75,7 @@ lemma JumpLattice.exists_isMonicOfDegree_aeval_smul_mem (hk : k.IsUnramified) {s
       f.IsMonicOfDegree (s + g * ∑ t ∈ range l, p ^ t) ∧
       aeval k.E f • y ∈ L.withOrders i fun (a : ℕ) (u : ℤ) ↦ (if a < l then g else 0) - u := by
 ```
-<sub>`frag:118ccd46` · L300–309 · uses [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895), [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`withOrders`](../ExponentLattices.lean/13-withOrders.md#frag-d076e758), [`raisedOrdersAtZero`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-b6ac66cd)</sub>
+<sub>`frag:118ccd46` · L300–309 · uses [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`withOrders`](../ExponentLattices.lean/13-withOrders.md#frag-d076e758), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +114,7 @@ TODO(agent): one line saying what this block is.
     · rw [map_mul, map_pow, h_eval, mul_smul, ← frobEUnit_zpow_natCast_smul]
       exact frobEUnit_zpow_smul_mem_withOrders l g hfy (by grind)
 ```
-<sub>`frag:8408be68` · L311–329 · uses [`JumpLattice.frobEUnit_zpow_natCast_smul`](11-JumpLattice.frobEUnit_zpow_natCast_smul.md#frag-3b114dfe), [`frobEUnit_zpow_smul_mem_withOrders`](../ExponentLattices.lean/29-frobEUnit_zpow_smul_mem_withOrders.md#frag-29de14d2), [`val_frobE`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/03-val_frobE-and-1-more.md#frag-6eb1f0d7), [`phi_pow_smul_z`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/10-smul_phi_pow_comm-and-3-more.md#frag-79c41281)</sub>
+<sub>`frag:8408be68` · L311–329 · uses [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`JumpLattice.frobEUnit_zpow_natCast_smul`](11-JumpLattice.frobEUnit_zpow_natCast_smul.md#frag-3b114dfe), [`frobEUnit_zpow_smul_mem_withOrders`](../ExponentLattices.lean/29-frobEUnit_zpow_smul_mem_withOrders.md#frag-29de14d2), [`val_frobE`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/03-val_frobE-and-1-more.md#frag-6eb1f0d7), [`phi_pow_smul_z`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/10-smul_phi_pow_comm-and-3-more.md#frag-79c41281)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

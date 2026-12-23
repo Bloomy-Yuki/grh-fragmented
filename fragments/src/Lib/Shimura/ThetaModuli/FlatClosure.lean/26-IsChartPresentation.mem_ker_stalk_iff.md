@@ -49,8 +49,10 @@ content_hash: 02dcf8f06b4a
 - [`PointFn.IsRegularOn`](../../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`landsIn_fromSpec`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-76967835) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`ofSection_map_fromSpec`](../../../General/Geometry/LineBundles.lean/20-ofSection_map_fromSpec.md#frag-9a2d8107) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`pointFn_ext`](../../../General/Geometry/DenseComplexPoints.lean/06-pointFn_ext.md#frag-12fc77cc) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`flat_snd_and_iInf_ker_eq_of_isCutOutAt`](29-flat_snd_and_iInf_ker_eq_of_isCutOutAt.md#frag-eaf84b91)
 <!-- /frag:links -->
 
 <a id="frag-2f10d234"></a>
@@ -148,7 +150,7 @@ TODO(agent): one line saying what this block is.
     rw [h_value w ψ hψ h_in h_ne]
     exact h_pts w.1 ψ (hψ.trans (h_over w)) w.2 h_ne
 ```
-<sub>`frag:53833a6b` · L735–777 · uses [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`pull`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`PointFn.ofSection`](../../../General/Geometry/LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458), [`isSeparatingFamily_stalk`](../../../General/Geometry/GeometricPoints.lean/17-isSeparatingFamily_stalk.md#frag-237c49e9), [`isRegularOn_ofSection`](../../../General/Geometry/LineBundles.lean/17-isRegularOn_ofSection.md#frag-884a65d0), [`PointFn.IsRegularOn`](../../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8), [`landsIn_fromSpec`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-76967835), [`ofSection_map_fromSpec`](../../../General/Geometry/LineBundles.lean/20-ofSection_map_fromSpec.md#frag-9a2d8107)</sub>
+<sub>`frag:53833a6b` · L735–777 · uses [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`pull`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`PointFn.ofSection`](../../../General/Geometry/LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458), [`isSeparatingFamily_stalk`](../../../General/Geometry/GeometricPoints.lean/17-isSeparatingFamily_stalk.md#frag-237c49e9), [`isRegularOn_ofSection`](../../../General/Geometry/LineBundles.lean/17-isRegularOn_ofSection.md#frag-884a65d0), [`PointFn.IsRegularOn`](../../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8), [`landsIn_fromSpec`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-76967835), [`ofSection_map_fromSpec`](../../../General/Geometry/LineBundles.lean/20-ofSection_map_fromSpec.md#frag-9a2d8107) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

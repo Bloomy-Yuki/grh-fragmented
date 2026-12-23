@@ -38,6 +38,7 @@ content_hash: 894476557a3f
 
 **Depends on:**
 - [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`SplitTameChar`](../SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`_root_.New.atPlaces`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/10-componentsAt-and-1-more.md#frag-9ff66780) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -73,7 +74,7 @@ lemma SplitTameChar.exists_atPlaces_eq (g : GL n (LocProd 𝔠.ramifiedPlaces)) 
   -- At `w` the element `ofSplitPlaces c` has the component `c w`.
   exact congrArg (fun A : GL n (LocField w.val) ↦ A i j) (atPlace_ofSplitPlaces 𝔠.star_notMem c w)
 ```
-<sub>`frag:b9349450` · L183–194 · uses [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`_root_.New.atPlaces`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/10-componentsAt-and-1-more.md#frag-9ff66780), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`ofSplitPlaces`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/17-ofSplitPlaces.md#frag-786fa793), [`ofSplitPlaces_mem_supportedOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/19-ofSplitPlaces_mem_supportedOn.md#frag-2c9b4bf7), [`Gf.ext`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b), [`atPlace_ofSplitPlaces`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/18-atPlace_ofSplitPlaces.md#frag-6e39ff25)</sub>
+<sub>`frag:b9349450` · L183–194 · uses [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`SplitTameChar`](../SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`_root_.New.atPlaces`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/10-componentsAt-and-1-more.md#frag-9ff66780), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`ofSplitPlaces`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/17-ofSplitPlaces.md#frag-786fa793), [`ofSplitPlaces_mem_supportedOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/19-ofSplitPlaces_mem_supportedOn.md#frag-2c9b4bf7), [`Gf.ext`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

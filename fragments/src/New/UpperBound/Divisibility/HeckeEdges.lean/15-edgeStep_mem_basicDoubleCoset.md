@@ -37,6 +37,7 @@ content_hash: 7777577f20d7
 **Source:** [`src/New/UpperBound/Divisibility/HeckeEdges.lean` L246–258](../../../../../../src/New/UpperBound/Divisibility/HeckeEdges.lean#L246-L258) · **File overview:** [HeckeEdges.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf`, `localIntGL`, `basicDoubleCoset`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.atPlace`](../../../../Lib/Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`valuationRingAt`, `localGL`](02-valuationRingAt-and-1-more.md#frag-8635c19f)
@@ -73,7 +74,7 @@ lemma edgeStep_mem_basicDoubleCoset (q : n ≃ Fin k) (hp : l.valuation E p = ex
     ← mul_assoc]
   exact DoubleCoset.mem_doubleCoset.2 ⟨_, h_left, 1, one_mem _, (mul_one _).symm⟩
 ```
-<sub>`frag:a8787937` · L246–258 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.atPlace`](../../../../Lib/Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`valuationRingAt`](02-valuationRingAt-and-1-more.md#frag-8635c19f), [`edgeStep`](13-edgeStep.md#frag-f27a749a), [`basicDoubleCoset`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`localGL`](02-valuationRingAt-and-1-more.md#frag-0a431e22), [`latticeGL`](05-latticeGL.md#frag-31436f5f) +3 more</sub>
+<sub>`frag:a8787937` · L246–258 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.atPlace`](../../../../Lib/Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`valuationRingAt`](02-valuationRingAt-and-1-more.md#frag-8635c19f), [`edgeStep`](13-edgeStep.md#frag-f27a749a), [`basicDoubleCoset`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`localGL`](02-valuationRingAt-and-1-more.md#frag-0a431e22) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

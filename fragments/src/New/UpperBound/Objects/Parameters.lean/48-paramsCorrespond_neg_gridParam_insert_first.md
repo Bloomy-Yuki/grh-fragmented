@@ -45,13 +45,16 @@ content_hash: 1a61e53aa392
 - [`GridIndex`](02-GridIndex.md#frag-8e6efd31)
 - [`gridWeight`](10-signsY-and-3-more.md#frag-c1d07811)
 - [`gridParam`, `gridSigns`](06-gridSigns-and-1-more.md#frag-bf5af8b1)
+- [`ParamsCorrespond.neg`](../../../../Lib/Weil/Lift.lean/11-ParamsCorrespond.isMatch-and-3-more.md#frag-4cdac3a9) · `src/Lib/Weil/Lift.lean`
 - [`gridCentres`, `gridBlocks`](30-gridCentres-and-1-more.md#frag-e15cb84e)
 - [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`isParam_gridParam`](42-isParam_gridParam.md#frag-5cd10dcc)
 - [`gridWeight_not`](45-gridWeight_not.md#frag-f182507e)
+- [`IsParam.isBlockRule_insert_of_down`](../InsertBlock.lean/19-IsParam.isBlockRule_insert_of_down.md#frag-e36ff0eb) · `src/New/UpperBound/Objects/InsertBlock.lean`
 - [`gridBlocks_succ_right_eq_insert_first`, `gridBlocks_subset`](31-gridBlocks_succ_left-and-4-more.md#frag-83ed9237)
 - [`isSeparated_gridCentres`](32-isSeparated_gridCentres.md#frag-b1a9d040)
 - [`mul_card_gridIndex_add_pow_three_le`](43-mul_card_gridIndex_add_pow_three_le.md#frag-0ae2c9fd)
+- [`IsParam`](../InsertBlock.lean/05-IsParam.md#frag-cf21d840) · `src/New/UpperBound/Objects/InsertBlock.lean`
 
 **Used by:**
 - [`paramsCorrespond_leftPair`](49-paramsCorrespond_leftPair.md#frag-03d72558)
@@ -120,7 +123,7 @@ TODO(agent): one line saying what this block is.
     (D.gridBlocks_subset τ z D.m.zero_le (by omega)) h_centre (by simp [gridBlocks])
     (D.mul_card_gridIndex_add_pow_three_le D.m.zero_le (by omega) D.m.zero_le (by omega)) rfl
 ```
-<sub>`frag:16657d43` · L1034–1054 · uses [`ParamsCorrespond`](../../../../Lib/Weil/Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-28f6232c), [`gridWeight`](10-signsY-and-3-more.md#frag-c1d07811), [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`gridParam`](06-gridSigns-and-1-more.md#frag-bf5af8b1), [`gridSigns`](06-gridSigns-and-1-more.md#frag-761e250e), [`gridCentres`](30-gridCentres-and-1-more.md#frag-e15cb84e), [`gridBlocks`](30-gridCentres-and-1-more.md#frag-db103718), [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d) +6 more</sub>
+<sub>`frag:16657d43` · L1034–1054 · uses [`ParamsCorrespond`](../../../../Lib/Weil/Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-28f6232c), [`gridWeight`](10-signsY-and-3-more.md#frag-c1d07811), [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`gridParam`](06-gridSigns-and-1-more.md#frag-bf5af8b1), [`gridSigns`](06-gridSigns-and-1-more.md#frag-761e250e), [`ParamsCorrespond.neg`](../../../../Lib/Weil/Lift.lean/11-ParamsCorrespond.isMatch-and-3-more.md#frag-4cdac3a9), [`gridCentres`](30-gridCentres-and-1-more.md#frag-e15cb84e), [`gridBlocks`](30-gridCentres-and-1-more.md#frag-db103718) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

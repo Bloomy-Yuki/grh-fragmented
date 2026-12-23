@@ -40,6 +40,8 @@ content_hash: cd949f1efe6d
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsAdapted`](../IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`, `ω`, `dataInner`, `ϱ`, `vacElem`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`slice`](06-slice.md#frag-90eda251)
 - [`adelicHeisenberg`](../../Construction/WeilData.lean/08-adelicHeisenberg.md#frag-1af19378) · `src/Lib/Weil/Construction/WeilData.lean`
@@ -79,7 +81,7 @@ lemma IsAdapted.slice_omega_eq_integral {g : G E s} {t : GL p (𝔸 E)}
             ‖vacuumFn (t.valᴴ *ᵥ (x + D.lCoord *ᵥ g.adeleMatrix *ᵥ y))‖ ^ 2)) •
           V₀.ϱ (D.iCoord *ᵥ g.adeleMatrix *ᵥ y) V₀.vacElem ∂vacuumMeasure := by
 ```
-<sub>`frag:77d4adb1` · L833–847 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`IsAdapted`](../IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`slice`](06-slice.md#frag-90eda251), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`dataInner`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa) +8 more</sub>
+<sub>`frag:77d4adb1` · L833–847 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`IsAdapted`](../IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`slice`](06-slice.md#frag-90eda251), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +125,7 @@ end New.Space.Splitting
 
 end
 ```
-<sub>`frag:f6408b97` · L849–872 · uses [`IsAdapted.slice_omega_vacElem`](27-IsAdapted.slice_omega_vacElem.md#frag-a2a8d092), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`slice`](06-slice.md#frag-90eda251), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`vacElem`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`adelicHeisenberg`](../../Construction/WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`lCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0) +9 more</sub>
+<sub>`frag:f6408b97` · L849–872 · uses [`IsAdapted.slice_omega_vacElem`](27-IsAdapted.slice_omega_vacElem.md#frag-a2a8d092), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`slice`](06-slice.md#frag-90eda251), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`vacElem`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

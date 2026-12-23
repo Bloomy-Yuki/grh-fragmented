@@ -37,9 +37,14 @@ content_hash: 00a324d4d554
 
 **Depends on:**
 - [`IsEquivariant`](../Equivariant.lean/22-IsEquivariant.md#frag-56c1fe8e) · `src/Lib/Weil/Periods/Equivariant.lean`
-- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb) · `src/Lib/Weil/Periods/Grading.lean`
+- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`unfoldStep`, `constTermAtStringMap`](11-Space.ratParabolic-and-4-more.md#frag-9451c4ee)
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
 - [`stringReversal`, `stringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2) · `src/Lib/Weil/Periods/Grading.lean`
 - [`gradeOf_stringReversal`](../Grading.lean/26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-bed42484) · `src/Lib/Weil/Periods/Grading.lean`
@@ -79,7 +84,7 @@ lemma isEquivariant_unfoldStep (hW : Y.IsEquivariant W) (hc : Y'.genericConst = 
     (h : G E ε') :
     Y'.IsEquivariant fun γ : Y'.besselGroup ↦ Y.unfoldStep Y' α f W (γ * h) := by
 ```
-<sub>`frag:88ee619e` · L941–951 · uses [`IsEquivariant`](../Equivariant.lean/22-IsEquivariant.md#frag-56c1fe8e), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`unfoldStep`](11-Space.ratParabolic-and-4-more.md#frag-9451c4ee)</sub>
+<sub>`frag:88ee619e` · L941–951 · uses [`IsEquivariant`](../Equivariant.lean/22-IsEquivariant.md#frag-56c1fe8e), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unfoldStep`](11-Space.ratParabolic-and-4-more.md#frag-9451c4ee), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +128,7 @@ end New
 
 end
 ```
-<sub>`frag:1ac1f872` · L953–976 · uses [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`gradeOf_stringReversal`](../Grading.lean/26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-bed42484), [`continuous_unfoldStep`](35-continuous_unfoldStep.md#frag-b2c58e41), [`unfoldStep_rat_mul`](36-unfoldStep_rat_mul.md#frag-2faacdcb), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`stringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68) +9 more</sub>
+<sub>`frag:1ac1f872` · L953–976 · uses [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`gradeOf_stringReversal`](../Grading.lean/26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-bed42484), [`continuous_unfoldStep`](35-continuous_unfoldStep.md#frag-b2c58e41), [`unfoldStep_rat_mul`](36-unfoldStep_rat_mul.md#frag-2faacdcb), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

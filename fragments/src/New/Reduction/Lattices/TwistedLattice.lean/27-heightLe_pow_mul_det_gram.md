@@ -43,6 +43,7 @@ Here $\operatorname{Gram}(\xi)$ is the Gram determinant of the images of $(y,z)$
 
 **Depends on:**
 - [`IndexLe`](10-IndexLe.md#frag-7586ec63)
+- [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d)
 - [`PrimePadicIso`](../Heights.lean/02-PrimePadicIso.md#frag-a2b7b351) · `src/New/Reduction/Lattices/Heights.lean`
 - [`conj`](02-conj-and-2-more.md#frag-aed3e2e9)
 - [`HeightLe`](../Heights.lean/03-HeightLe.md#frag-cc0bcb79) · `src/New/Reduction/Lattices/Heights.lean`
@@ -75,7 +76,7 @@ lemma heightLe_pow_mul_det_gram {n n' : ℕ} {y : Fin n → V} {z : Fin n' → V
     HeightLe (2 * δ) fun ι : PrimePadicIso ↦
       ((‖γ ι‖ : ℂ) ^ 2) ^ n' * (gram ℂ (L.lift (θ ι) ∘ Sum.elim y z)).det := by
 ```
-<sub>`frag:80233f8b` · L489–501 · uses [`IndexLe`](10-IndexLe.md#frag-7586ec63), [`PrimePadicIso`](../Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`conj`](02-conj-and-2-more.md#frag-aed3e2e9), [`HeightLe`](../Heights.lean/03-HeightLe.md#frag-cc0bcb79)</sub>
+<sub>`frag:80233f8b` · L489–501 · uses [`IndexLe`](10-IndexLe.md#frag-7586ec63), [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d), [`PrimePadicIso`](../Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`conj`](02-conj-and-2-more.md#frag-aed3e2e9), [`HeightLe`](../Heights.lean/03-HeightLe.md#frag-cc0bcb79)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

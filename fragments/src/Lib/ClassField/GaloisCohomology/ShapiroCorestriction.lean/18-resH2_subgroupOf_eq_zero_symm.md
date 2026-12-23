@@ -38,6 +38,7 @@ content_hash: 98531e355f51
 
 **Depends on:**
 - [`H2`, `restrictTo`, `resH2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-985a3724) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`pairMapH2`](../ContinuousCocycles.lean/08-pairMapH2.md#frag-4b399738) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
@@ -63,7 +64,7 @@ lemma resH2_subgroupOf_eq_zero_symm {U V : Subgroup Γ} {α : M.H2} :
     (M.restrictTo V).resH2 (U.subgroupOf V) (M.resH2 V α) = 0 →
     (M.restrictTo U).resH2 (V.subgroupOf U) (M.resH2 U α) = 0 := by
 ```
-<sub>`frag:616788f5` · L344–349 · uses [`H2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-985a3724), [`restrictTo`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`resH2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0)</sub>
+<sub>`frag:616788f5` · L344–349 · uses [`H2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-985a3724), [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`restrictTo`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`resH2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +95,7 @@ TODO(agent): one line saying what this block is.
     rfl
   rw [h_comp, h_zero, map_zero]
 ```
-<sub>`frag:53ff55e4` · L351–361 · uses [`restrictTo`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`resH2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0), [`pairMapH2`](../ContinuousCocycles.lean/08-pairMapH2.md#frag-4b399738)</sub>
+<sub>`frag:53ff55e4` · L351–361 · uses [`restrictTo`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`resH2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0), [`pairMapH2`](../ContinuousCocycles.lean/08-pairMapH2.md#frag-4b399738)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

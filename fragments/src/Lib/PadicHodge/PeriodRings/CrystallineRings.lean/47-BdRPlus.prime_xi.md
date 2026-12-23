@@ -40,6 +40,7 @@ content_hash: 8d227b6e4aed
 - [`Ainf.prime_xi`](../Ainf.lean/63-Ainf.prime_xi-and-1-more.md#frag-b7475a11) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
+- [`Lift.Chart.IsChartOf.dvd_extendToBPlus`](../../Crystalline/FixedRatios.lean/05-Lift.Chart.IsChartOf.dvd_extendToBPlus.md#frag-263f5faa) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
 - [`New.Period.exists_norm_thetaBdR_mul_le`](../../Limit/TraceLimit.lean/02-New.Period.exists_norm_thetaBdR_mul_le.md#frag-02c41807) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`instance : IsDomain BdRPlus`](48-instance-IsDomain-BdRPlus.md#frag-2c29f4f9)
 - [`instance : IsDiscreteValuationRing BdRPlus`](49-instance-IsDiscreteValuationRing-BdRPlus-and-4-more.md#frag-eda415e3)

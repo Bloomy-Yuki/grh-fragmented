@@ -42,6 +42,7 @@ content_hash: a7cedfff89cd
 - [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`exists_borel_chart`](../../Holomorphic/HighestVectorExtension.lean/06-exists_borel_chart.md#frag-245cf5e9) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
 - [`Matrix.IsAccretive.setOf_mem_nhds`](../../../General/LinearAlgebra/PolarDecomposition.lean/06-Matrix.IsAccretive.setOf_mem_nhds.md#frag-c334d3df) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
+- [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 
 **Used by:**
 - [`openOrbit_mem_nhds`](11-openOrbit_mem_nhds.md#frag-78570165)
@@ -102,7 +103,7 @@ TODO(agent): one line saying what this block is.
   simpa [L, lowerLiePart, lt_def, ← two_mul, signMatrix, mul_right_comm, ← Int.cast_mul]
     using x_accretive.diag_pos
 ```
-<sub>`frag:f6116091` · L275–289 · uses [`lowerLiePart`](../../Holomorphic/HighestVectorExtension.lean/04-lowerMask-and-1-more.md#frag-fca9556d), [`lowerMask`](../../Holomorphic/HighestVectorExtension.lean/04-lowerMask-and-1-more.md#frag-c7fbb2dd), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`exists_borel_chart`](../../Holomorphic/HighestVectorExtension.lean/06-exists_borel_chart.md#frag-245cf5e9), [`Matrix.IsAccretive.setOf_mem_nhds`](../../../General/LinearAlgebra/PolarDecomposition.lean/06-Matrix.IsAccretive.setOf_mem_nhds.md#frag-c334d3df)</sub>
+<sub>`frag:f6116091` · L275–289 · uses [`lowerLiePart`](../../Holomorphic/HighestVectorExtension.lean/04-lowerMask-and-1-more.md#frag-fca9556d), [`lowerMask`](../../Holomorphic/HighestVectorExtension.lean/04-lowerMask-and-1-more.md#frag-c7fbb2dd), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`exists_borel_chart`](../../Holomorphic/HighestVectorExtension.lean/06-exists_borel_chart.md#frag-245cf5e9), [`Matrix.IsAccretive.setOf_mem_nhds`](../../../General/LinearAlgebra/PolarDecomposition.lean/06-Matrix.IsAccretive.setOf_mem_nhds.md#frag-c334d3df), [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

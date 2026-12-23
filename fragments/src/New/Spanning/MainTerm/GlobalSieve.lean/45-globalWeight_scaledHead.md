@@ -36,7 +36,10 @@ content_hash: 32f7be149e02
 **Source:** [`src/New/Spanning/MainTerm/GlobalSieve.lean` L1015–1046](../../../../../../src/New/Spanning/MainTerm/GlobalSieve.lean#L1015-L1046) · **File overview:** [GlobalSieve.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameScaleSq`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`globalWeight`](43-globalWeight.md#frag-045ebe9b)
 - [`scaledHead`, `scaledEntry`](22-GlobalHead-and-6-more.md#frag-de5f7606)
@@ -85,7 +88,7 @@ lemma globalWeight_scaledHead [S.IsAdmissible] {A : Finset Eˣ} {i : ℕ} (p : F
       if ratToPlaces T (headProduct p (j + 1)) ∈ O then
         √(genIndex (ratToPlaces T (headProduct p (j + 1)))) ^ 𝔰.n ^ 6 else 0 := by
 ```
-<sub>`frag:1c9c54a6` · L1015–1033 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`frameScaleSq`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013), [`globalWeight`](43-globalWeight.md#frag-045ebe9b), [`scaledHead`](22-GlobalHead-and-6-more.md#frag-de5f7606), [`headProduct`](38-headProduct.md#frag-9ebe0044), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`ratToPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-a7e71fdb), [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577)</sub>
+<sub>`frag:1c9c54a6` · L1015–1033 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameScaleSq`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013), [`globalWeight`](43-globalWeight.md#frag-045ebe9b), [`scaledHead`](22-GlobalHead-and-6-more.md#frag-de5f7606), [`headProduct`](38-headProduct.md#frag-9ebe0044) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +120,7 @@ TODO(agent): one line saying what this block is.
     h_inf, h_fin]
   rw [Finset.prod_comm, ← prod_mul_distrib]
 ```
-<sub>`frag:268ff2a6` · L1035–1046 · uses [`scaledHead`](22-GlobalHead-and-6-more.md#frag-de5f7606), [`headProduct`](38-headProduct.md#frag-9ebe0044), [`scaledEntry`](22-GlobalHead-and-6-more.md#frag-e4c942c4), [`ratPoint`](07-frequencyDecay-and-1-more.md#frag-1b1ae7b2), [`unitOrOne`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-2cc38518), [`frameScaleSq_pos`](../../Unfolding/Setup.lean/09-basisScale_besselFrame-and-5-more.md#frag-610ef8e4), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`ratToPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-a7e71fdb) +3 more</sub>
+<sub>`frag:268ff2a6` · L1035–1046 · uses [`scaledHead`](22-GlobalHead-and-6-more.md#frag-de5f7606), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`headProduct`](38-headProduct.md#frag-9ebe0044), [`scaledEntry`](22-GlobalHead-and-6-more.md#frag-e4c942c4), [`ratPoint`](07-frequencyDecay-and-1-more.md#frag-1b1ae7b2), [`unitOrOne`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-2cc38518) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

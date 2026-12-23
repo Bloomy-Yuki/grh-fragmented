@@ -37,6 +37,7 @@ content_hash: f2f9ae7c70ca
 
 **Depends on:**
 - [`FrobGroup`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
 - [`Pairing.phi_smul_sub_mem_smallPart`](15-Pairing.phi_smul_sub_mem_smallPart.md#frag-b5e41f07)
@@ -59,7 +60,7 @@ lemma smul_smul_frobGroup_comm {N M : Type} [SMul N M] [SMul (FrobGroup Γ) M]
     [SMulCommClass (FrobGroup Γ) N M] (n : FrobGroup Γ) (a : N) (z : M) : n • a • z = a • n • z :=
   smul_comm n a z
 ```
-<sub>`frag:5f472b3d` · L297–301 · uses [`FrobGroup`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3)</sub>
+<sub>`frag:5f472b3d` · L297–301 · uses [`FrobGroup`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

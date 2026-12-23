@@ -44,6 +44,7 @@ content_hash: d1a25dd7e0f1
 - [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`ordRat`, `residueCard`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`IsLocalGalois.exists_isUniformiser`, `IsLocalGalois.ordRat_eq_zero`](../../Places/LocalFields.lean/12-IsUniformiser.valuation_pow_eq_zpow_iff_mul_ordRat-and-3-more.md#frag-8efc95bc) · `src/Lib/ClassField/Places/LocalFields.lean`
+- [`IsLocalGalois`](../../Places/GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`New.IsLocalGalois.frobenius_spec`](../../Places/LocalFields.lean/04-New.IsLocalGalois.frobenius_spec.md#frag-407601ca) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
@@ -56,7 +57,9 @@ content_hash: d1a25dd7e0f1
 - [`DiscreteUnits.ofBase_bijective`](../../Places/ProfiniteGalois.lean/06-DiscreteUnits.ofBase_bijective.md#frag-5d68df92) · `src/Lib/ClassField/Places/ProfiniteGalois.lean`
 - [`mem_zmultiples_of_resH2_eq_zero`](04-mem_zmultiples_of_resH2_eq_zero.md#frag-deaccc0f)
 - [`isOpen_ker`](../../../General/Groups/ProfiniteCharacters.lean/17-abelianLift_mk-and-2-more.md#frag-01786f32) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
+- [`IsFrob.inv_mul_mem_inertiaGroup`](../../Places/GaloisDefs.lean/12-mem_inertiaGroup_iff-and-1-more.md#frag-30a2327c) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`index_smul_eq_zero_of_resH2`](../../GaloisCohomology/ShapiroCorestriction.lean/14-index_smul_eq_zero_of_resH2.md#frag-f9a58d47) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
+- [`H0`, `resH2`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2734ad78) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
 - [`isClassOfInvariant_classOfInvariant`](06-isClassOfInvariant_classOfInvariant.md#frag-a70f2b84)
@@ -148,7 +151,7 @@ TODO(agent): one line saying what this block is.
   simpa [← χ_eq, mul_zsmul', index_smul_eq_zero_of_resH2 ⟨_, isOpen_ker χ⟩ (h_split π),
     eq_add_of_sub_eq hi, add_zsmul] using hj.symm
 ```
-<sub>`frag:7144f842` · L171–216 · uses [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`IsLocalGalois.exists_isUniformiser`](../../Places/LocalFields.lean/12-IsUniformiser.valuation_pow_eq_zpow_iff_mul_ordRat-and-3-more.md#frag-8efc95bc), [`IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`residueCard`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-6e90084f), [`New.IsLocalGalois.frobenius_spec`](../../Places/LocalFields.lean/04-New.IsLocalGalois.frobenius_spec.md#frag-407601ca), [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) +13 more</sub>
+<sub>`frag:7144f842` · L171–216 · uses [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`IsLocalGalois.exists_isUniformiser`](../../Places/LocalFields.lean/12-IsUniformiser.valuation_pow_eq_zpow_iff_mul_ordRat-and-3-more.md#frag-8efc95bc), [`IsLocalGalois`](../../Places/GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542), [`IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`residueCard`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-6e90084f), [`New.IsLocalGalois.frobenius_spec`](../../Places/LocalFields.lean/04-New.IsLocalGalois.frobenius_spec.md#frag-407601ca), [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

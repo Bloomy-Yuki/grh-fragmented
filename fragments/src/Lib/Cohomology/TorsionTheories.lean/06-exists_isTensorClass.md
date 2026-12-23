@@ -37,10 +37,10 @@ content_hash: c8e260e84ad9
 
 **Depends on:**
 - [`HasFlatValues`](../Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`H`, `freeAb`, `reprBy`, `restrictAlong`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`TensorClassFamily`](04-TensorClassFamily.md#frag-b4641183)
 - [`IsTensorClass`](05-IsTensorClass.md#frag-0cc5a6e2)
-- [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`kerComplex`](../../General/Algebra/LongExactSequences.lean/27-kerComplex.md#frag-c4b48cbe) · `src/Lib/General/Algebra/LongExactSequences.lean`
 - [`contravariant`](../../General/Algebra/LongExactSequences.lean/11-contravariant.md#frag-751c2904) · `src/Lib/General/Algebra/LongExactSequences.lean`
 - [`exists_acyclic_cover`](../../General/Algebra/LongExactSequences.lean/29-exists_acyclic_cover.md#frag-87dae775) · `src/Lib/General/Algebra/LongExactSequences.lean`
@@ -77,7 +77,7 @@ compatible with restriction (`New.Variety.IsTensorClass`). -/
 lemma exists_isTensorClass [HasFlatValues N] [HasFlatValues K] (ξ : H N K 2) :
     ∃ h : TensorClassFamily N K, IsTensorClass ξ h := by
 ```
-<sub>`frag:4308316d` · L135–141 · uses [`HasFlatValues`](../Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1), [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`TensorClassFamily`](04-TensorClassFamily.md#frag-b4641183), [`IsTensorClass`](05-IsTensorClass.md#frag-0cc5a6e2)</sub>
+<sub>`frag:4308316d` · L135–141 · uses [`HasFlatValues`](../Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`TensorClassFamily`](04-TensorClassFamily.md#frag-b4641183), [`IsTensorClass`](05-IsTensorClass.md#frag-0cc5a6e2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

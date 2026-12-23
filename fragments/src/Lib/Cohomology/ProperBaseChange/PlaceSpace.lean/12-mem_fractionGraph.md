@@ -39,9 +39,9 @@ content_hash: bf51c6f81dc6
 **Depends on:**
 - [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04)
 - [`fractionGraph`](10-fractionGraph.md#frag-a4f7a0b3)
+- [`prodValuationRing`, `PlaceField`](06-prodValuationRing-and-3-more.md#frag-1f8121d6)
 - [`numerator`, `denominator`](08-denominator-and-1-more.md#frag-c691d6ed)
 - [`ResiduePlace`](05-ResiduePlace.md#frag-fcf48e6c)
-- [`PlaceField`](06-prodValuationRing-and-3-more.md#frag-049d3479)
 - [`isCoprime_denominator_numerator`](09-isCoprime_denominator_numerator.md#frag-a5759c92)
 
 **Used by:**
@@ -69,7 +69,7 @@ variable {f t s} {ξ : Z P} (z : ValuativeLift s ξ)
 lemma mem_fractionGraph {c : C} :
     (t, c) ∈ fractionGraph f ↔ f (numerator t) = f (denominator t) * c := by
 ```
-<sub>`frag:6002022a` · L185–189 · uses [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04), [`fractionGraph`](10-fractionGraph.md#frag-a4f7a0b3), [`numerator`](08-denominator-and-1-more.md#frag-c691d6ed), [`denominator`](08-denominator-and-1-more.md#frag-a7bc9f5c)</sub>
+<sub>`frag:6002022a` · L185–189 · uses [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04), [`fractionGraph`](10-fractionGraph.md#frag-a4f7a0b3), [`prodValuationRing`](06-prodValuationRing-and-3-more.md#frag-1f8121d6), [`numerator`](08-denominator-and-1-more.md#frag-c691d6ed), [`denominator`](08-denominator-and-1-more.md#frag-a7bc9f5c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +112,7 @@ TODO(agent): one line saying what this block is.
     ext j
     exact mul_comm (algebraMap P j.PlaceField t) (denominator t j)
 ```
-<sub>`frag:ab617447` · L191–213 · uses [`ResiduePlace`](05-ResiduePlace.md#frag-fcf48e6c), [`PlaceField`](06-prodValuationRing-and-3-more.md#frag-049d3479), [`numerator`](08-denominator-and-1-more.md#frag-c691d6ed), [`denominator`](08-denominator-and-1-more.md#frag-a7bc9f5c), [`isCoprime_denominator_numerator`](09-isCoprime_denominator_numerator.md#frag-a5759c92)</sub>
+<sub>`frag:ab617447` · L191–213 · uses [`prodValuationRing`](06-prodValuationRing-and-3-more.md#frag-1f8121d6), [`ResiduePlace`](05-ResiduePlace.md#frag-fcf48e6c), [`PlaceField`](06-prodValuationRing-and-3-more.md#frag-049d3479), [`numerator`](08-denominator-and-1-more.md#frag-c691d6ed), [`denominator`](08-denominator-and-1-more.md#frag-a7bc9f5c), [`isCoprime_denominator_numerator`](09-isCoprime_denominator_numerator.md#frag-a5759c92)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

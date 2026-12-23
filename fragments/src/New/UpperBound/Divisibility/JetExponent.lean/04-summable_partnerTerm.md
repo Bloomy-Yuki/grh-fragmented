@@ -37,6 +37,8 @@ content_hash: b1b0eeb3b1c2
 
 **Depends on:**
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`partnerTerm`](03-partnerTerm.md#frag-ff2dc145)
 - [`hasSum_div_pow_positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/16-hasSum_div_pow_positivePartnerExponents-and-3-more.md#frag-cc40cf1f) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`longRow`, `lowBoxes`, `lowColumns`](02-lowColumns-and-3-more.md#frag-233ba259)
@@ -63,7 +65,7 @@ unless `e ∈ positivePartnerExponents P.d p`), are summable over `e`. -/
 lemma summable_partnerTerm (j : ℕ) (S : Finset D.Φ) (τ : D.Φ) :
     Summable (partnerTerm p j S τ) := by
 ```
-<sub>`frag:bebf8cb8` · L87–93 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`partnerTerm`](03-partnerTerm.md#frag-ff2dc145)</sub>
+<sub>`frag:bebf8cb8` · L87–93 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`partnerTerm`](03-partnerTerm.md#frag-ff2dc145)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +95,7 @@ TODO(agent): one line saying what this block is.
     apply h_abs <;> positivity
   · simp
 ```
-<sub>`frag:c312f6c9` · L95–104 · uses [`hasSum_div_pow_positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/16-hasSum_div_pow_positivePartnerExponents-and-3-more.md#frag-cc40cf1f), [`longRow`](02-lowColumns-and-3-more.md#frag-233ba259), [`lowBoxes`](02-lowColumns-and-3-more.md#frag-542ee1f4), [`lowColumns`](02-lowColumns-and-3-more.md#frag-0d0f4c48), [`partnerTerm`](03-partnerTerm.md#frag-ff2dc145)</sub>
+<sub>`frag:c312f6c9` · L95–104 · uses [`hasSum_div_pow_positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/16-hasSum_div_pow_positivePartnerExponents-and-3-more.md#frag-cc40cf1f), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`longRow`](02-lowColumns-and-3-more.md#frag-233ba259), [`lowBoxes`](02-lowColumns-and-3-more.md#frag-542ee1f4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`lowColumns`](02-lowColumns-and-3-more.md#frag-0d0f4c48), [`partnerTerm`](03-partnerTerm.md#frag-ff2dc145)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: 7fd46be8d15b
 
 **Depends on:**
 - [`Functional`](09-Letter.stepBack-and-6-more.md#frag-c484559e)
+- [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7)
+- [`Coeffs`](06-Coeffs.md#frag-44653798)
 - [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`mk`](../../ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 - [`overZp`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
@@ -53,6 +55,7 @@ content_hash: 7fd46be8d15b
 - [`exists_mem_bicommutant_of_mem_kisinModule`](../FrameTheorem.lean/29-exists_mem_bicommutant_of_mem_kisinModule.md#frag-3e72cb26) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`apply_eq_of_mem_fracSpan`](31-apply_eq_of_mem_fracSpan.md#frag-0e3b017f)
 - [`form_gal_smul`](34-form_gal_smul.md#frag-9e108ddf)
+- [`sum_coeff_smul_conjForm_apply_eq_zero`](../../../../New/Congruences/Lifting/TameCharts.lean/04-sum_coeff_smul_conjForm_apply_eq_zero.md#frag-e9f0994f) · `src/New/Congruences/Lifting/TameCharts.lean`
 <!-- /frag:links -->
 
 <a id="frag-6774cb58"></a>
@@ -70,7 +73,7 @@ noncomputable def basisValues : L.Functional →ₗ[BdR] Fin (Module.finrank ℤ
   LinearMap.pi fun l ↦ LinearMap.applyₗ' BdR
     (DiagTensor.mk 1 (finBasis ℤ_[p] (Rep.of (overZp L.ρ)) l))
 ```
-<sub>`frag:6774cb58` · L592–596 · uses [`Functional`](09-Letter.stepBack-and-6-more.md#frag-c484559e), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`mk`](../../ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d), [`overZp`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500)</sub>
+<sub>`frag:6774cb58` · L592–596 · uses [`Functional`](09-Letter.stepBack-and-6-more.md#frag-c484559e), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`mk`](../../ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d), [`overZp`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

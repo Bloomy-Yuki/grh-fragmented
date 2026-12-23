@@ -39,6 +39,7 @@ content_hash: 76dcae9e6651
 - [`liftIntegralFn`](35-liftIntegralFn.md#frag-bbc314e1)
 - [`IsIntMatrix`](22-intVectors-and-2-more.md#frag-c8700334)
 - [`liftIntegralFn_map_subtype`, `liftIntegralFn_of_not_isIntMatrix`](36-liftIntegralFn_map_subtype-and-2-more.md#frag-2b4a72b2)
+- [`IsIntMatrix.of_intGL_mul_mul`](38-IsIntMatrix.of_intGL_mul_mul.md#frag-574d80e9)
 
 **Used by:**
 - [`pairWeil_modDatum_stdLevel`](../../../Weil/DualPair/KernelLaws.lean/09-pairWeil_modDatum_stdLevel.md#frag-860d28c1) · `src/Lib/Weil/DualPair/KernelLaws.lean`
@@ -90,7 +91,7 @@ TODO(agent): one line saying what this block is.
     rw [liftIntegralFn_of_not_isIntMatrix π _ hM, liftIntegralFn_of_not_isIntMatrix π _]
     exact fun h_int ↦ hM (h_int.of_intGL_mul_mul ⟨a, rfl⟩ ⟨b, rfl⟩)
 ```
-<sub>`frag:02af2418` · L851–858 · uses [`IsIntMatrix`](22-intVectors-and-2-more.md#frag-c8700334), [`liftIntegralFn_map_subtype`](36-liftIntegralFn_map_subtype-and-2-more.md#frag-2b4a72b2), [`liftIntegralFn_of_not_isIntMatrix`](36-liftIntegralFn_map_subtype-and-2-more.md#frag-19465555)</sub>
+<sub>`frag:02af2418` · L851–858 · uses [`IsIntMatrix`](22-intVectors-and-2-more.md#frag-c8700334), [`liftIntegralFn_map_subtype`](36-liftIntegralFn_map_subtype-and-2-more.md#frag-2b4a72b2), [`liftIntegralFn_of_not_isIntMatrix`](36-liftIntegralFn_map_subtype-and-2-more.md#frag-19465555), [`IsIntMatrix.of_intGL_mul_mul`](38-IsIntMatrix.of_intGL_mul_mul.md#frag-574d80e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

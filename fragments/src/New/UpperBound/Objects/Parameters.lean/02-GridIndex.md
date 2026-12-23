@@ -38,6 +38,8 @@ content_hash: a9852d1ba23c
 **Depends on:**
 - [`BlockIndex`](../LabelsAndIndexTypes.lean/12-BlockIndex-and-1-more.md#frag-04eb69f1) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
@@ -158,7 +160,7 @@ protected def GridIndex (j : ℕ) : Type :=
     (Fin (D.t - z.toNat)) j
   deriving Fintype, DecidableEq
 ```
-<sub>`frag:8e6efd31` · L52–58 · uses [`BlockIndex`](../LabelsAndIndexTypes.lean/12-BlockIndex-and-1-more.md#frag-04eb69f1), [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc)</sub>
+<sub>`frag:8e6efd31` · L52–58 · uses [`BlockIndex`](../LabelsAndIndexTypes.lean/12-BlockIndex-and-1-more.md#frag-04eb69f1), [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

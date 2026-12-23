@@ -46,6 +46,7 @@ content_hash: 3658c1cb7c5b
 - [`exists_isPointwiseSurjective_and_isAcyclicAt`](30-exists_isPointwiseSurjective_and_isAcyclicAt.md#frag-be664263)
 - [`bijectiveUpTo_of_cech_pred`](../../../Cohomology/Etale/BijectiveComparisons.lean/40-bijectiveUpTo_of_cech_pred.md#frag-c4aec608) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`isCover_of_points`](27-isCover_of_points.md#frag-2f812614)
+- [`IsPointwiseSurjective.isCover`](../../../Cohomology/Etale/BijectiveComparisons.lean/25-IsPointwiseSurjective.isCover.md#frag-ce44b93e) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`exists_repr_cech`](15-exists_repr_cech.md#frag-e4c72795)
 - [`bijectiveUpTo_congr`](../../../Cohomology/Etale/BijectiveComparisons.lean/48-bijectiveUpTo_congr.md#frag-f89e58c4) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`IsCohomEquiv.of_bijective`](../../../Cohomology/Etale/BijectiveComparisons.lean/26-IsCohomEquiv.of_bijective.md#frag-aabc37ca) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
     exact (bijectiveUpTo_congr (comp_id _) (of_bijective hz)
       (of_bijective fun c ↦ hz (perfectTilt.obj c))).mpr (ih D)
 ```
-<sub>`frag:2c22f0f3` · L965–979 · uses [`allBijective_iff_forall_bijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/08-BijectiveUpTo.injective-and-2-more.md#frag-5c694ca6), [`exists_isPointwiseSurjective_and_isAcyclicAt`](30-exists_isPointwiseSurjective_and_isAcyclicAt.md#frag-be664263), [`bijectiveUpTo_of_cech_pred`](../../../Cohomology/Etale/BijectiveComparisons.lean/40-bijectiveUpTo_of_cech_pred.md#frag-c4aec608), [`isCover_of_points`](27-isCover_of_points.md#frag-2f812614), [`exists_repr_cech`](15-exists_repr_cech.md#frag-e4c72795), [`bijectiveUpTo_congr`](../../../Cohomology/Etale/BijectiveComparisons.lean/48-bijectiveUpTo_congr.md#frag-f89e58c4), [`IsCohomEquiv.of_bijective`](../../../Cohomology/Etale/BijectiveComparisons.lean/26-IsCohomEquiv.of_bijective.md#frag-aabc37ca), [`PadicTest.perfectTilt`](../../../General/Algebra/PerfectAlgebras.lean/03-PerfectAlg-and-3-more.md#frag-6e284209)</sub>
+<sub>`frag:2c22f0f3` · L965–979 · uses [`allBijective_iff_forall_bijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/08-BijectiveUpTo.injective-and-2-more.md#frag-5c694ca6), [`exists_isPointwiseSurjective_and_isAcyclicAt`](30-exists_isPointwiseSurjective_and_isAcyclicAt.md#frag-be664263), [`bijectiveUpTo_of_cech_pred`](../../../Cohomology/Etale/BijectiveComparisons.lean/40-bijectiveUpTo_of_cech_pred.md#frag-c4aec608), [`isCover_of_points`](27-isCover_of_points.md#frag-2f812614), [`IsPointwiseSurjective.isCover`](../../../Cohomology/Etale/BijectiveComparisons.lean/25-IsPointwiseSurjective.isCover.md#frag-ce44b93e), [`exists_repr_cech`](15-exists_repr_cech.md#frag-e4c72795), [`bijectiveUpTo_congr`](../../../Cohomology/Etale/BijectiveComparisons.lean/48-bijectiveUpTo_congr.md#frag-f89e58c4), [`IsCohomEquiv.of_bijective`](../../../Cohomology/Etale/BijectiveComparisons.lean/26-IsCohomEquiv.of_bijective.md#frag-aabc37ca) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

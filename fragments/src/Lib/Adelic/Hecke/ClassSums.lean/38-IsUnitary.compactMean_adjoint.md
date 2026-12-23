@@ -42,6 +42,7 @@ content_hash: 927b5f3741f4
 - [`map_compactMean_of_const`](35-map_compactMean_of_const.md#frag-02f08227)
 
 **Used by:**
+- [`IsIwahoriEigen.exists_hasHeckePolyAt`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/05-IsIwahoriEigen.exists_hasHeckePolyAt.md#frag-c1fb0bae) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`IsIwahoriEigen.exists_isExponent`](../../../LocalGL/Iwahori/SortedExponents.lean/18-IsIwahoriEigen.exists_isExponent.md#frag-4af2ad51) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`New.Patching.chain_lemma`](../../../LocalGL/SphericalChainLemma.lean/17-New.Patching.chain_lemma.md#frag-5604a985) · `src/Lib/LocalGL/SphericalChainLemma.lean`
 <!-- /frag:links -->

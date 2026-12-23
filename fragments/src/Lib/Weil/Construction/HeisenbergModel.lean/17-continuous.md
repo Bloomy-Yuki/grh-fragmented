@@ -36,6 +36,9 @@ content_hash: f84e4624d64c
 **Source:** [`src/Lib/Weil/Construction/HeisenbergModel.lean` L402–421](../../../../../../src/Lib/Weil/Construction/HeisenbergModel.lean#L402-L421) · **File overview:** [HeisenbergModel.lean](README.md)
 
 **Depends on:**
+- [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)
+- [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
+- [`IsVacuum`](04-IsVacuum.md#frag-81357a6a)
 - [`Model.integral_mul_beta_mul_eq`, `Model.integrable`](15-add_apply-and-6-more.md#frag-a7cefe0c)
 - [`IsVacuum.norm_mul_beta_mul_le`](11-IsVacuum.norm_mul_beta_mul_le.md#frag-909a97a8)
 - [`IsVacuum.integrable_mul_kernel`](12-IsVacuum.integrable_mul_kernel.md#frag-ce426cc9)
@@ -65,7 +68,7 @@ integrable v with v(x) = ∫ v(y) β(y,x) e(x−y) dμ(y), is a continuous funct
 @[fun_prop]
 lemma continuous : Continuous v := by
 ```
-<sub>`frag:fca2e6c7` · L402–409</sub>
+<sub>`frag:fca2e6c7` · L402–409 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +99,7 @@ TODO(agent): one line saying what this block is.
     continuous_of_dominated h_meas h_bound v.integrable.norm (.of_forall fun y ↦ by fun_prop)
   exact h_integral.congr h_repr
 ```
-<sub>`frag:6b163969` · L411–421 · uses [`Model.integral_mul_beta_mul_eq`](15-add_apply-and-6-more.md#frag-a7cefe0c), [`IsVacuum.norm_mul_beta_mul_le`](11-IsVacuum.norm_mul_beta_mul_le.md#frag-909a97a8), [`IsVacuum.integrable_mul_kernel`](12-IsVacuum.integrable_mul_kernel.md#frag-ce426cc9), [`Model.integrable`](15-add_apply-and-6-more.md#frag-b3e7e264)</sub>
+<sub>`frag:6b163969` · L411–421 · uses [`IsVacuum`](04-IsVacuum.md#frag-81357a6a), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`Model.integral_mul_beta_mul_eq`](15-add_apply-and-6-more.md#frag-a7cefe0c), [`IsVacuum.norm_mul_beta_mul_le`](11-IsVacuum.norm_mul_beta_mul_le.md#frag-909a97a8), [`IsVacuum.integrable_mul_kernel`](12-IsVacuum.integrable_mul_kernel.md#frag-ce426cc9), [`Model.integrable`](15-add_apply-and-6-more.md#frag-b3e7e264)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

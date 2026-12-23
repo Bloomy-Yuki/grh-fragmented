@@ -37,10 +37,15 @@ content_hash: a38504bac954
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsRamifiedRatio`](13-IsRamifiedRatio.md#frag-3fe065e2)
 - [`lRatioProd_nonneg`](04-CriticalPair.L_inv-and-4-more.md#frag-a6f2611d)
+- [`CriticalPair.lRatioProd_one_pow`](06-CriticalPair.lRatioProd_one_pow.md#frag-6c0c05eb)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`prod_quotientRatio_one`](../NormOfChain.lean/11-isRamifiedRatio_of_mem_sigma-and-3-more.md#frag-d229f51d) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`exists_span_isAuxiliaryForm_eq_top`](../../Twist/LongForms.lean/03-exists_span_isAuxiliaryForm_eq_top.md#frag-d8c5f710) · `src/New/Determinant/Twist/LongForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-f5cbb8e7"></a>
@@ -59,7 +64,7 @@ lemma IsRamifiedRatio.nonneg {G : D.MFoldTwist → ℝ} (h : D.IsRamifiedRatio G
   obtain ⟨p, n, -, h_eq⟩ := h
   simpa [h_eq] using lRatioProd_nonneg p.character p.z (ϑ.pow n)
 ```
-<sub>`frag:f5cbb8e7` · L283–288 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`IsRamifiedRatio`](13-IsRamifiedRatio.md#frag-3fe065e2), [`lRatioProd_nonneg`](04-CriticalPair.L_inv-and-4-more.md#frag-a6f2611d)</sub>
+<sub>`frag:f5cbb8e7` · L283–288 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsRamifiedRatio`](13-IsRamifiedRatio.md#frag-3fe065e2), [`lRatioProd_nonneg`](04-CriticalPair.L_inv-and-4-more.md#frag-a6f2611d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -82,7 +87,7 @@ lemma IsRamifiedRatio.apply_one {G : D.MFoldTwist → ℝ} (h : D.IsRamifiedRati
   obtain ⟨p, n, -, h_eq⟩ := h
   rw [h_eq, p.lRatioProd_one_pow]
 ```
-<sub>`frag:162634b7` · L291–293 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`IsRamifiedRatio`](13-IsRamifiedRatio.md#frag-3fe065e2)</sub>
+<sub>`frag:162634b7` · L291–293 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsRamifiedRatio`](13-IsRamifiedRatio.md#frag-3fe065e2), [`CriticalPair.lRatioProd_one_pow`](06-CriticalPair.lRatioProd_one_pow.md#frag-6c0c05eb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

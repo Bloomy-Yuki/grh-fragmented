@@ -41,6 +41,7 @@ content_hash: eaa1c4b7e4ed
 **Depends on:**
 - [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`doubleDatum`](04-doubleDatum.md#frag-c5322794)
 - [`boxProd`](../../../Weil/Construction/ProductsAndTransport.lean/06-boxProd.md#frag-fde710aa) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 - [`homSigns_sum_source`, `theta_boxProd_source`](../../../Weil/DualPair/FiniteAction.lean/16-homSigns_sum_source-and-2-more.md#frag-3f2b5332) · `src/Lib/Weil/DualPair/FiniteAction.lean`
@@ -73,7 +74,7 @@ lemma doubleDatum_apply (f f' : 𝒮 (S.hom T)) :
     doubleDatum f' f = boxProd homSigns_sum_source f
       (negSourceFactor S T • negSource.map (V := S.neg.hom T) f') := rfl
 ```
-<sub>`frag:85c811aa` · L169–171 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`doubleDatum`](04-doubleDatum.md#frag-c5322794), [`boxProd`](../../../Weil/Construction/ProductsAndTransport.lean/06-boxProd.md#frag-fde710aa), [`homSigns_sum_source`](../../../Weil/DualPair/FiniteAction.lean/16-homSigns_sum_source-and-2-more.md#frag-3f2b5332), [`negSourceFactor`](02-negSourceFactor.md#frag-15801a04), [`negSource`](../../../Weil/DualPair/FiniteAction.lean/20-negSource.md#frag-570f7310), [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e)</sub>
+<sub>`frag:85c811aa` · L169–171 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`doubleDatum`](04-doubleDatum.md#frag-c5322794), [`boxProd`](../../../Weil/Construction/ProductsAndTransport.lean/06-boxProd.md#frag-fde710aa), [`homSigns_sum_source`](../../../Weil/DualPair/FiniteAction.lean/16-homSigns_sum_source-and-2-more.md#frag-3f2b5332), [`negSourceFactor`](02-negSourceFactor.md#frag-15801a04), [`negSource`](../../../Weil/DualPair/FiniteAction.lean/20-negSource.md#frag-570f7310) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +98,7 @@ lemma theta_doubleDatum (f f' : 𝒮 (S.hom T)) :
     θ ((S.sum S.neg).hom T) (doubleDatum f' f) = conj (θ (S.hom T) f') * θ (S.hom T) f := by
   rw [doubleDatum_apply, theta_boxProd_source, theta_negSourceFactor_smul, mul_comm]
 ```
-<sub>`frag:c806b2ff` · L174–177 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`θ`](../../../Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e), [`doubleDatum`](04-doubleDatum.md#frag-c5322794), [`doubleDatum_apply`](#frag-85c811aa), [`theta_boxProd_source`](../../../Weil/DualPair/FiniteAction.lean/16-homSigns_sum_source-and-2-more.md#frag-b8ce9a18) +1 more</sub>
+<sub>`frag:c806b2ff` · L174–177 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`θ`](../../../Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e), [`doubleDatum`](04-doubleDatum.md#frag-c5322794), [`doubleDatum_apply`](#frag-85c811aa) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +125,7 @@ lemma rho_fromCols_boxProd (f : 𝒮 (S.hom T)) (f' : 𝒮 (S.neg.hom T)) (X Y :
         ((S.neg.hom T).ϱ (matrixToVec Y) f') :=
   rho_boxProd ..
 ```
-<sub>`frag:00bb8eac` · L180–186 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`matrixToVec`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`boxProd`](../../../Weil/Construction/ProductsAndTransport.lean/06-boxProd.md#frag-fde710aa), [`homSigns_sum_source`](../../../Weil/DualPair/FiniteAction.lean/16-homSigns_sum_source-and-2-more.md#frag-3f2b5332) +1 more</sub>
+<sub>`frag:00bb8eac` · L180–186 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`matrixToVec`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`boxProd`](../../../Weil/Construction/ProductsAndTransport.lean/06-boxProd.md#frag-fde710aa) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

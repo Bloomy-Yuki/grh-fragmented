@@ -39,8 +39,12 @@ content_hash: 728021bde8f7
 **Depends on:**
 - [`tameChars`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/37-tameChars.md#frag-88587c2e) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`finite_isChosen`](../../../Derivatives/Field/ChosenPlaces.lean/05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-96ac03f4) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`HasEmptyRow`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-5a2bf998) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`integralAlgebraicPart`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-3e7273a6) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`exists_mul_eq_norm_map_le_norm_map_mul`](04-exists_mul_eq_norm_map_le_norm_map_mul.md#frag-c5fdb578)
 - [`New.Data.CriticalPair.norm_map_integralAlgebraicPart_le`](../AlgebraicPartSize.lean/05-New.Data.CriticalPair.norm_map_integralAlgebraicPart_le.md#frag-f8b0b5e7) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 
@@ -74,7 +78,7 @@ lemma exists_root_prod_integralAlgebraicPart {n : Type} [Fintype n] [DecidableEq
             (q₁ χ).integralAlgebraicPart (hq₁ χ).hasLiftRank .one ∧
       ∀ σ : ℂ ≃+* ℂ, ‖σ L‖ ≤ exp (D.x ^ 34) ^ 2 := by
 ```
-<sub>`frag:ed873be5` · L691–706 · uses [`tameChars`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/37-tameChars.md#frag-88587c2e), [`finite_isChosen`](../../../Derivatives/Field/ChosenPlaces.lean/05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-96ac03f4), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d)</sub>
+<sub>`frag:ed873be5` · L691–706 · uses [`tameChars`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/37-tameChars.md#frag-88587c2e), [`finite_isChosen`](../../../Derivatives/Field/ChosenPlaces.lean/05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-96ac03f4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`HasEmptyRow`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-5a2bf998), [`integralAlgebraicPart`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-3e7273a6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +112,7 @@ TODO(agent): one line saying what this block is.
   grw [h_le, map_mul, norm_mul, norm_map_integralAlgebraicPart_le (hq₃ φ),
     norm_map_integralAlgebraicPart_le (hq₁ χ), sq]
 ```
-<sub>`frag:34fc60e4` · L708–721 · uses [`tameChars`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/37-tameChars.md#frag-88587c2e), [`finite_isChosen`](../../../Derivatives/Field/ChosenPlaces.lean/05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-96ac03f4), [`exists_mul_eq_norm_map_le_norm_map_mul`](04-exists_mul_eq_norm_map_le_norm_map_mul.md#frag-c5fdb578), [`New.Data.CriticalPair.norm_map_integralAlgebraicPart_le`](../AlgebraicPartSize.lean/05-New.Data.CriticalPair.norm_map_integralAlgebraicPart_le.md#frag-f8b0b5e7)</sub>
+<sub>`frag:34fc60e4` · L708–721 · uses [`tameChars`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/37-tameChars.md#frag-88587c2e), [`finite_isChosen`](../../../Derivatives/Field/ChosenPlaces.lean/05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-96ac03f4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`exists_mul_eq_norm_map_le_norm_map_mul`](04-exists_mul_eq_norm_map_le_norm_map_mul.md#frag-c5fdb578), [`New.Data.CriticalPair.norm_map_integralAlgebraicPart_le`](../AlgebraicPartSize.lean/05-New.Data.CriticalPair.norm_map_integralAlgebraicPart_le.md#frag-f8b0b5e7), [`integralAlgebraicPart`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-3e7273a6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

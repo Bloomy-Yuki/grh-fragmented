@@ -39,6 +39,7 @@ content_hash: b7edb60dd8ae
 **Depends on:**
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`extendToBPlus`](../Bicommutant.lean/09-extendToBPlus.md#frag-ff22ca14) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
@@ -68,7 +69,7 @@ lemma frobEnd_extendToBPlus_eq_extendToBPlus_frobEnd_of_comm {f f' : Ainf →ₗ
     (h_comm : ∀ a : Ainf, frobEnd (f' a) = f (frobEnd a)) (b : BPlus) :
     frobEnd (c.extendToBPlus f' b) = c.extendToBPlus f (frobEnd b) := by
 ```
-<sub>`frag:14b06817` · L242–247 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`extendToBPlus`](../Bicommutant.lean/09-extendToBPlus.md#frag-ff22ca14)</sub>
+<sub>`frag:14b06817` · L242–247 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`extendToBPlus`](../Bicommutant.lean/09-extendToBPlus.md#frag-ff22ca14)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
   have hG_zero (a : Ainf) : G (ainfToBPlus a) = 0 := by simp [G, h_comm, extendToBPlus_ainfToBPlus]
   exact sub_eq_zero.mp (eq_zero_of_map_ainfToBPlus_eq_zero G hG_int hG_zero)
 ```
-<sub>`frag:afa97da4` · L249–255 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f), [`extendToBPlus`](../Bicommutant.lean/09-extendToBPlus.md#frag-ff22ca14), [`amaxImage`](../../PeriodRings/CrystallineRings.lean/03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3), [`extendToBPlus_mem_amaxImage`](../Bicommutant.lean/10-extendToBPlus_ainfToBPlus-and-2-more.md#frag-780e7015), [`smul_mem_amaxImage`](../Bicommutant.lean/03-map_p_pow_mul-and-1-more.md#frag-6b41b979), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) +2 more</sub>
+<sub>`frag:afa97da4` · L249–255 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f), [`extendToBPlus`](../Bicommutant.lean/09-extendToBPlus.md#frag-ff22ca14), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`amaxImage`](../../PeriodRings/CrystallineRings.lean/03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3), [`extendToBPlus_mem_amaxImage`](../Bicommutant.lean/10-extendToBPlus_ainfToBPlus-and-2-more.md#frag-780e7015), [`smul_mem_amaxImage`](../Bicommutant.lean/03-map_p_pow_mul-and-1-more.md#frag-6b41b979), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,9 +37,14 @@ content_hash: ac6c942f26e4
 **Source:** [`src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean` L397–414](../../../../../../src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean#L397-L414) · **File overview:** [FamilyFromPoints.lean](README.md)
 
 **Depends on:**
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`ThetaTorus`](../PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`torsionLift_mem_latticeOver`](../PELThetaTori.lean/36-sub_mem_periodLattice_iff-and-1-more.md#frag-f8374d3d) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`Variety.exists_isThetaStructure`](22-Variety.exists_isThetaStructure.md#frag-02aee4d4)
 <!-- /frag:links -->
 
 <a id="frag-e4d62e1e"></a>
@@ -61,7 +66,7 @@ lemma ThetaTori.ThetaTorus.sum_bicharacter_sq_eq_zero
       x.bicharacter (torsionLift_mem_latticeOver x.toPeriodMap s) l ^ 2 =
       0 := by
 ```
-<sub>`frag:e4d62e1e` · L397–405 · uses [`torsionLift_mem_latticeOver`](../PELThetaTori.lean/36-sub_mem_periodLattice_iff-and-1-more.md#frag-f8374d3d)</sub>
+<sub>`frag:e4d62e1e` · L397–405 · uses [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`ThetaTorus`](../PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`torsionLift_mem_latticeOver`](../PELThetaTori.lean/36-sub_mem_periodLattice_iff-and-1-more.md#frag-f8374d3d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +94,7 @@ TODO(agent): one line saying what this block is.
   change ∑ l : D.lagrangian.addSubgroupOf D.dualTorsion, ψ l = 0
   exact ψ.sum_eq_zero_iff_ne_zero.mpr h_nontrivial
 ```
-<sub>`frag:296e775f` · L407–414 · uses [`torsionLift_mem_latticeOver`](../PELThetaTori.lean/36-sub_mem_periodLattice_iff-and-1-more.md#frag-f8374d3d)</sub>
+<sub>`frag:296e775f` · L407–414 · uses [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`ThetaTorus`](../PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`torsionLift_mem_latticeOver`](../PELThetaTori.lean/36-sub_mem_periodLattice_iff-and-1-more.md#frag-f8374d3d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

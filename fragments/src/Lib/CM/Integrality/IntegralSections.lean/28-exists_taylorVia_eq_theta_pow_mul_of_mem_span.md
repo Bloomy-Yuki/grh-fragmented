@@ -39,6 +39,7 @@ content_hash: 1a0b67864f3c
 **Depends on:**
 - [`monomialDeg`, `monomialSection`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-a6c6cec3) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 - [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`θ`, `translatedX`, `translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
@@ -71,7 +72,7 @@ lemma exists_taylorVia_eq_theta_pow_mul_of_mem_span {s : Set (ℕ × ℕ × ℕ)
     (hf : f ∈ Submodule.span ((valRingCp p).comap ιₚ) (C.monomialSection '' s)) :
     AnalyticAt ℂ f 0 ∧ ∃ u ∈ C.integralSeriesRing, taylorVia ιₚ f = taylorVia ιₚ C.θ ^ m * u := by
 ```
-<sub>`frag:c5349032` · L540–547 · uses [`monomialDeg`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-a6c6cec3), [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`monomialSection`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac), [`integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
+<sub>`frag:c5349032` · L540–547 · uses [`monomialDeg`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-a6c6cec3), [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`monomialSection`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +114,7 @@ TODO(agent): one line saying what this block is.
     rw [show a • g = fun z : ℂ ↦ (a : ℂ) * g z from rfl, mul_smul_comm, ← h_eq, taylorVia,
       taylorAtZero_mul analyticAt_const hg, taylorAtZero_const, map_mul, map_C, smul_eq_C_mul]
 ```
-<sub>`frag:7a843ec9` · L549–570 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`taylorVia_translatedX_mem_integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/18-taylorVia_translatedX_mem_integralSeriesRing.md#frag-3e94fcb6), [`isSeriesGenerator_translatedY`](../../FormalGroup/IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b), [`taylorAtZero_monomialSection_eq`](../../Sigma/ThetaSections.lean/50-constantCoeff_taylorVia-and-3-more.md#frag-e4e73e69), [`taylorAtZero_add`](../../../General/Analysis/MeanValueAndTaylor.lean/07-eq_of_taylorAtZero_eq-and-1-more.md#frag-33ec8015) +2 more</sub>
+<sub>`frag:7a843ec9` · L549–570 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`taylorVia_translatedX_mem_integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/18-taylorVia_translatedX_mem_integralSeriesRing.md#frag-3e94fcb6), [`isSeriesGenerator_translatedY`](../../FormalGroup/IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b), [`taylorAtZero_monomialSection_eq`](../../Sigma/ThetaSections.lean/50-constantCoeff_taylorVia-and-3-more.md#frag-e4e73e69) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

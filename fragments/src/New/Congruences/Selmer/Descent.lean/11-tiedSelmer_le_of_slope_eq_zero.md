@@ -38,20 +38,24 @@ content_hash: 81c5fb2f64ff
 
 **Depends on:**
 - [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`tiedSelmer`, `classRelations`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-0370a5f0) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`selmerModule`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`QuotSpan`, `obeying`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`tieRelations`](../AuxiliaryPrimes.lean/14-tieRelations.md#frag-925a6e7f) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`mem_selmerModule_iff`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/02-mem_selmerModule_iff.md#frag-76240ec2) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
 - [`mem_selmerModule_of_subset`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/04-mem_selmerModule_of_subset.md#frag-a6b04799) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
-- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`mem_obeying_tieRelations_iff`](../Count.lean/05-mem_obeying_tieRelations_iff.md#frag-0bf8ea89) · `src/New/Congruences/Selmer/Count.lean`
 - [`evalConjPair`](../SelmerData.lean/13-evalConjPair.md#frag-124017aa) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`selmerModule_inf_ker_le`](10-selmerModule_inf_ker_le.md#frag-9e000060)
 - [`unionWithConj`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-74498ee6) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_totalTiedLength_le`](20-exists_totalTiedLength_le.md#frag-8f9f77bb)
 <!-- /frag:links -->
 
 <a id="frag-9dfb089c"></a>
@@ -79,7 +83,7 @@ lemma tiedSelmer_le_of_slope_eq_zero (hp : IsTiedPrimes ℓ S₀ V W N P₀ J x)
     (h_slope : ∀ v ∈ J, (x v).2 i = 0) :
     T.tiedSelmer J J x i a ≤ selmerModule T.ρ T.places T.classRelations (QuotSpan a) := by
 ```
-<sub>`frag:9dfb089c` · L351–365 · uses [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d), [`tiedSelmer`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-0370a5f0), [`selmerModule`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`classRelations`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-4f3d22bd), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202)</sub>
+<sub>`frag:9dfb089c` · L351–365 · uses [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`tiedSelmer`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-0370a5f0), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`selmerModule`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`classRelations`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-4f3d22bd) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +116,7 @@ TODO(agent): one line saying what this block is.
   exact mem_selmerModule_of_subset (T.selmerModule_inf_ker_le hp ha ∅ _ ⟨hc, h_ker⟩)
     Set.subset_union_left (by simp [unionWithConj])
 ```
-<sub>`frag:b11199e7` · L367–379 · uses [`obeying`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-447829c7), [`tieRelations`](../AuxiliaryPrimes.lean/14-tieRelations.md#frag-925a6e7f), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`mem_selmerModule_iff`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/02-mem_selmerModule_iff.md#frag-76240ec2), [`mem_selmerModule_of_subset`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/04-mem_selmerModule_of_subset.md#frag-a6b04799), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24), [`mem_obeying_tieRelations_iff`](../Count.lean/05-mem_obeying_tieRelations_iff.md#frag-0bf8ea89) +3 more</sub>
+<sub>`frag:b11199e7` · L367–379 · uses [`obeying`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-447829c7), [`tieRelations`](../AuxiliaryPrimes.lean/14-tieRelations.md#frag-925a6e7f), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`mem_selmerModule_iff`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/02-mem_selmerModule_iff.md#frag-76240ec2), [`mem_selmerModule_of_subset`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/04-mem_selmerModule_of_subset.md#frag-a6b04799), [`idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

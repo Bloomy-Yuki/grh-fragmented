@@ -38,6 +38,7 @@ content_hash: f1951184af76
 **Depends on:**
 - [`Gf`](10-localIntGL-and-3-more.md#frag-b6203006)
 - [`stdSpace`](35-stdSpace-and-2-more.md#frag-ea7488f9)
+- [`Γf`](32-toRatCoords-and-5-more.md#frag-f3dedb7c)
 
 **Used by:**
 - [`integral_eq_classIntegral_of_isLevel`](../../AutomorphicForms/AutomorphicAsAlgebraic.lean/16-integral_eq_classIntegral_of_isLevel.md#frag-19e712e4) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
@@ -125,7 +126,7 @@ end New
 
 end SpaceDefs
 ```
-<sub>`frag:a65802e8` · L648–656 · uses [`Gf`](10-localIntGL-and-3-more.md#frag-b6203006), [`stdSpace`](35-stdSpace-and-2-more.md#frag-ea7488f9)</sub>
+<sub>`frag:a65802e8` · L648–656 · uses [`Gf`](10-localIntGL-and-3-more.md#frag-b6203006), [`stdSpace`](35-stdSpace-and-2-more.md#frag-ea7488f9), [`Γf`](32-toRatCoords-and-5-more.md#frag-f3dedb7c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,9 +40,14 @@ content_hash: 865c24a358db
 
 **Depends on:**
 - [`lValueData`](03-lValueData.md#frag-67700b82)
+- [`HasLiftRank`, `rowLengthSum`, `denomBound`](02-HasLiftRank-and-3-more.md#frag-ea839c44)
+- [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`vacuumScale`](../../../Derivatives/Vacuum/IntegralVacuum.lean/16-vacuumScale.md#frag-cad44361) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`jetScale`](../../../Derivatives/Vacuum/TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`rowLengthSum`, `denomBound`](02-HasLiftRank-and-3-more.md#frag-78055fc9)
+- [`trivialLift`](../CharacterLift.lean/13-chosenLevel-and-1-more.md#frag-b03d1e40) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b) · `src/New/UpperBound/Objects/LiftChains.lean`
 
@@ -77,6 +82,7 @@ content_hash: 865c24a358db
 - [`ratio_eq_integralAlgebraicPart_div`](../TwistedRatio.lean/11-ratio_eq_integralAlgebraicPart_div.md#frag-7817d44e) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
 - [`CriticalPair.smul_apply_trivialLiftClassSum`](../TwistedValueHeights.lean/08-CriticalPair.smul_apply_trivialLiftClassSum.md#frag-a36dc2d4) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`exists_isTestForm_inner_kernelForm_eq`](../TwistedValueHeights.lean/15-exists_isTestForm_inner_kernelForm_eq.md#frag-36534bbb) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`exists_root_prod_integralAlgebraicPart`](../TwistedValueHeights.lean/18-exists_root_prod_integralAlgebraicPart.md#frag-ed873be5) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 <!-- /frag:links -->
 
 <a id="frag-5fb6ca57"></a>
@@ -99,7 +105,7 @@ def trivialLift : (lValueData H ϑ).descentPair.FormV :=
       (star (D.piMBar : ℂ) * P.jetScale D.towerExp) ^ p.rowLengthSum) •
     (lValueData H ϑ).trivialLift
 ```
-<sub>`frag:5fb6ca57` · L102–111 · uses [`lValueData`](03-lValueData.md#frag-67700b82), [`vacuumScale`](../../../Derivatives/Vacuum/IntegralVacuum.lean/16-vacuumScale.md#frag-cad44361), [`jetScale`](../../../Derivatives/Vacuum/TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75), [`rowLengthSum`](02-HasLiftRank-and-3-more.md#frag-78055fc9)</sub>
+<sub>`frag:5fb6ca57` · L102–111 · uses [`lValueData`](03-lValueData.md#frag-67700b82), [`HasLiftRank`](02-HasLiftRank-and-3-more.md#frag-ea839c44), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`vacuumScale`](../../../Derivatives/Vacuum/IntegralVacuum.lean/16-vacuumScale.md#frag-cad44361), [`jetScale`](../../../Derivatives/Vacuum/TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +129,7 @@ of the lift `φ = trivialLift H ϑ`, divided by a power of the product `N(Q)` of
 places in the set `Q` of `ϑ`. -/
 @[simp] def algPart : ℂ := ‖trivialLift H ϑ‖ ^ 2 / ϑ.normQ ^ (card n - 1)
 ```
-<sub>`frag:ec21ebce` · L114–117 · uses [`trivialLift`](#frag-5fb6ca57), [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137)</sub>
+<sub>`frag:ec21ebce` · L114–117 · uses [`trivialLift`](#frag-5fb6ca57), [`HasLiftRank`](02-HasLiftRank-and-3-more.md#frag-ea839c44), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -150,7 +156,7 @@ end New.Data.CriticalPair
 
 end AlgebraicPartDefs
 ```
-<sub>`frag:3e7273a6` · L120–126 · uses [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b), [`denomBound`](02-HasLiftRank-and-3-more.md#frag-512c9098), [`algPart`](#frag-ec21ebce)</sub>
+<sub>`frag:3e7273a6` · L120–126 · uses [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b), [`denomBound`](02-HasLiftRank-and-3-more.md#frag-512c9098), [`algPart`](#frag-ec21ebce), [`HasLiftRank`](02-HasLiftRank-and-3-more.md#frag-ea839c44), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

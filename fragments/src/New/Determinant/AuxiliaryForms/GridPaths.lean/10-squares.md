@@ -37,6 +37,7 @@ content_hash: 04ef69da2ca5
 
 **Depends on:**
 - [`TwoGridPath`](08-TwoGridPath-and-2-more.md#frag-0d62bc27)
+- [`squares`](03-append-and-3-more.md#frag-ee655c38)
 
 **Used by:**
 - [`mem_squares`](11-mem_squares-and-1-more.md#frag-04cc6c01)
@@ -62,7 +63,7 @@ def squares (Γ : TwoGridPath m) : Finset (ℕ × ℕ) :=
   range Γ.diagonalIndex ×ˢ range Γ.diagonalIndex ∪ (Γ.half false).squares ∪
     (Γ.half true).squares.image Prod.swap
 ```
-<sub>`frag:d7b54218` · L211–216 · uses [`TwoGridPath`](08-TwoGridPath-and-2-more.md#frag-0d62bc27)</sub>
+<sub>`frag:d7b54218` · L211–216 · uses [`TwoGridPath`](08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`squares`](03-append-and-3-more.md#frag-ee655c38)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

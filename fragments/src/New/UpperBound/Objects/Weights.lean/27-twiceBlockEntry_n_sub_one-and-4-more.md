@@ -43,6 +43,8 @@ content_hash: cb3b73ee74d3
 **Depends on:**
 - [`twiceBlockEntry`, `keptColumns`](04-lastEntry-and-3-more.md#frag-5bd39699)
 - [`n`, `t`, `halfGap`, `reducedHalfGap`, `gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`n_pos`, `liftWeight_succ`](06-n_zero-and-7-more.md#frag-25a94e31)
 - [`Φ`, `k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`weightY`](25-weightY.md#frag-f3030c70)
@@ -80,7 +82,7 @@ lemma twiceBlockEntry_n_sub_one (p : ℕ) :
     twiceBlockEntry (D.n D.m - 1) p = twiceBlockEntry (D.n D.m) (p + 1) + 1 := by
   grind [twiceBlockEntry, D.n_pos D.m]
 ```
-<sub>`frag:4dc36537` · L524–528 · uses [`twiceBlockEntry`](04-lastEntry-and-3-more.md#frag-5bd39699), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`n_pos`](06-n_zero-and-7-more.md#frag-25a94e31)</sub>
+<sub>`frag:4dc36537` · L524–528 · uses [`twiceBlockEntry`](04-lastEntry-and-3-more.md#frag-5bd39699), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`n_pos`](06-n_zero-and-7-more.md#frag-25a94e31)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +111,7 @@ lemma weightY_eq_weightX_add (τ : D.Φ) (p : ℕ) :
   rw [weightY, weightX, twiceBlockEntry_n_sub_one]
   omega
 ```
-<sub>`frag:30e892fa` · L531–539 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`weightY`](25-weightY.md#frag-f3030c70), [`weightX`](09-weightX.md#frag-6673a386), [`keptColumns`](04-lastEntry-and-3-more.md#frag-1eb78309), [`sortedParamY`](22-sortedParamY.md#frag-798b2bb7), [`paramX`](07-firstRowExcess-and-1-more.md#frag-32220c03), [`sortedParamY_sub_paramX`](26-sortedParamY_sub_paramX.md#frag-e1486f07), [`twiceBlockEntry_n_sub_one`](#frag-4dc36537)</sub>
+<sub>`frag:30e892fa` · L531–539 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`weightY`](25-weightY.md#frag-f3030c70), [`weightX`](09-weightX.md#frag-6673a386), [`keptColumns`](04-lastEntry-and-3-more.md#frag-1eb78309), [`sortedParamY`](22-sortedParamY.md#frag-798b2bb7), [`paramX`](07-firstRowExcess-and-1-more.md#frag-32220c03) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +138,7 @@ lemma two_mul_weightY (τ : D.Φ) {p : ℕ} :
     ← D.sortedParamY_sub_paramX τ p]
   ring
 ```
-<sub>`frag:408fba74` · L542–548 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`weightY`](25-weightY.md#frag-f3030c70), [`sortedParamY`](22-sortedParamY.md#frag-798b2bb7), [`twiceBlockEntry`](04-lastEntry-and-3-more.md#frag-5bd39699), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`weightY_eq_weightX_add`](#frag-30e892fa), [`two_mul_weightX`](10-two_mul_weightX.md#frag-4018f585), [`twiceBlockEntry_n_sub_one`](#frag-4dc36537) +1 more</sub>
+<sub>`frag:408fba74` · L542–548 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`weightY`](25-weightY.md#frag-f3030c70), [`sortedParamY`](22-sortedParamY.md#frag-798b2bb7), [`twiceBlockEntry`](04-lastEntry-and-3-more.md#frag-5bd39699), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`weightY_eq_weightX_add`](#frag-30e892fa) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -164,7 +166,7 @@ lemma keptColumns_le_columnCount (τ : D.Φ) (u : ℕ) : D.keptColumns u ≤ D.c
   have h_weight : D.liftWeight 1 τ = D.liftWeight 0 τ + 2 * D.halfGap := D.liftWeight_succ 0 τ
   grind [keptColumns, columnCount, reducedHalfGap, Data.gap, D.one_lt_k]
 ```
-<sub>`frag:4327c566` · L551–558 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`keptColumns`](04-lastEntry-and-3-more.md#frag-1eb78309), [`columnCount`](02-columnCount.md#frag-1fc6d610), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25), [`k_add_t_add_one_le_halfGap`](../../../Reduction/Data/Magnitudes.lean/34-k_add_t_add_one_le_halfGap.md#frag-89b74f03), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) +4 more</sub>
+<sub>`frag:4327c566` · L551–558 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`keptColumns`](04-lastEntry-and-3-more.md#frag-1eb78309), [`columnCount`](02-columnCount.md#frag-1fc6d610), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -188,7 +190,7 @@ TODO(agent): one line saying what this block is.
 lemma keptColumns_eq_zero_of_lt_k {u : ℕ} (hu : u < D.k) : D.keptColumns u = 0 :=
   ite_eq_right fun h_block ↦ hu.not_ge h_block.1
 ```
-<sub>`frag:06d08d4c` · L561–564 · uses [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`keptColumns`](04-lastEntry-and-3-more.md#frag-1eb78309)</sub>
+<sub>`frag:06d08d4c` · L561–564 · uses [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`keptColumns`](04-lastEntry-and-3-more.md#frag-1eb78309)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

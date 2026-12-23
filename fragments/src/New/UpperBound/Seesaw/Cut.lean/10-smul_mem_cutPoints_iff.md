@@ -37,18 +37,23 @@ content_hash: 4d990ed4fbd5
 
 **Depends on:**
 - [`ϱ`, `X`, `Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`, `k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`levelX`](../../Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8) · `src/New/UpperBound/Objects/Columns.lean`
 - [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af) · `src/New/UpperBound/Objects/Rows.lean`
+- [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`cutPoints`](06-cutPoints.md#frag-8b21d353)
 - [`gradingY`](../EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`inclXFin`](../../../../Lib/Weil/Periods/Grading.lean/44-besselFin-and-1-more.md#frag-ae386f95) · `src/Lib/Weil/Periods/Grading.lean`
 - [`mk_mem_cutPoints_zero`, `inclXFin_gradingY_mem_besselFin`](09-mk_mem_cutPoints_zero-and-3-more.md#frag-91f5456f)
 - [`inclXFin_mem_chosenLevel`](../UnfoldingStages.lean/14-inclXFin_mem_chosenLevel.md#frag-22e267ed) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`spansLattice_gradingY`](../LevelIdeles.lean/06-spansLattice_gradingY.md#frag-c828a529) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
 - [`isSplitSquarefree_piNIdele`](../../Objects/Rows.lean/11-isSplitSquarefree_piNIdele.md#frag-3be57554) · `src/New/UpperBound/Objects/Rows.lean`
 - [`isStageCut_cutPoints`](07-isStageCut_cutPoints.md#frag-79b232fd)
+- [`Grading.inclXFin_mem_stdLevel`](../GluedLevel.lean/03-Grading.inclXFin_mem_stdLevel.md#frag-ac240efa) · `src/New/UpperBound/Seesaw/GluedLevel.lean`
 
 **Used by:**
 - [`cutSumAt_smul`](15-cutSumAt_smul.md#frag-e580d57a)
@@ -72,7 +77,7 @@ lemma smul_mem_cutPoints_iff {j : ℕ} {hj : j ≤ 2 * D.ϱ + 1} {b : Gf D.E (D.
     (hb : b ∈ D.levelX j) (c : Gf D.E (D.Y j) ⧸ levelY ϑ j) :
     c ∈ cutPoints ϑ j hj ↔ (D.gradingY j hj).inclXFin b • c ∈ cutPoints ϑ j hj := by
 ```
-<sub>`frag:267ef90c` · L193–200 · uses [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`levelX`](../../Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af), [`cutPoints`](06-cutPoints.md#frag-8b21d353) +1 more</sub>
+<sub>`frag:267ef90c` · L193–200 · uses [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`levelX`](../../Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +108,7 @@ TODO(agent): one line saying what this block is.
     exact (isStageCut_cutPoints ϑ k hj).mem_iff_smul_mem ⟨_, inclXFin_gradingY_mem_besselFin hj b⟩
       hb_stdLevel c
 ```
-<sub>`frag:f38007e2` · L202–212 · uses [`mk_mem_cutPoints_zero`](09-mk_mem_cutPoints_zero-and-3-more.md#frag-91f5456f), [`inclXFin_mem_chosenLevel`](../UnfoldingStages.lean/14-inclXFin_mem_chosenLevel.md#frag-22e267ed), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`gradingY`](../EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`spansLattice_gradingY`](../LevelIdeles.lean/06-spansLattice_gradingY.md#frag-c828a529) +3 more</sub>
+<sub>`frag:f38007e2` · L202–212 · uses [`mk_mem_cutPoints_zero`](09-mk_mem_cutPoints_zero-and-3-more.md#frag-91f5456f), [`inclXFin_mem_chosenLevel`](../UnfoldingStages.lean/14-inclXFin_mem_chosenLevel.md#frag-22e267ed), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`gradingY`](../EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 356acac5b870
 **Source:** [`src/Lib/CM/Sigma/ThetaSections.lean` L373–384](../../../../../../src/Lib/CM/Sigma/ThetaSections.lean#L373-L384) · **File overview:** [ThetaSections.lean](README.md)
 
 **Depends on:**
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`Λ`, `translatedX`, `θ`, `translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 - [`isOpen_setOf_add_t_notMem`](19-isOpen_setOf_add_t_notMem.md#frag-c96adb28)
 
@@ -67,7 +68,7 @@ lemma mul_sigma_mul_deriv_sigma_eq_of_mul_sigma_sq_eq {K : ℂ}
     EqOn.deriv hK C.isOpen_setOf_add_t_notMem hz
   simpa (disch := fun_prop) using h_deriv
 ```
-<sub>`frag:3b57b422` · L373–384 · uses [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`isOpen_setOf_add_t_notMem`](19-isOpen_setOf_add_t_notMem.md#frag-c96adb28)</sub>
+<sub>`frag:3b57b422` · L373–384 · uses [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`isOpen_setOf_add_t_notMem`](19-isOpen_setOf_add_t_notMem.md#frag-c96adb28)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: 9d55cb970802
 
 **Depends on:**
 - [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`gradingY`](../EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -47,6 +49,9 @@ content_hash: 9d55cb970802
 - [`spansLattice_gradingY`](../LevelIdeles.lean/06-spansLattice_gradingY.md#frag-c828a529) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
 - [`isSplitSquarefree_piNIdele`](../../Objects/Rows.lean/11-isSplitSquarefree_piNIdele.md#frag-3be57554) · `src/New/UpperBound/Objects/Rows.lean`
 - [`v_gradingY_genericConst_eq_ideleA_mul_star`](../LevelIdeles.lean/05-v_gradingY_genericConst_eq_ideleA_mul_star.md#frag-0b11acc9) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
+- [`latticePlus`, `stringMapFin`, `latticeMinus`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-2486e290) · `src/Lib/Weil/Periods/PointLattice.lean`
+- [`Grading.SpansLattice`](../AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
+- [`map_stringMapFin_latticePlus`](../StandardLines.lean/19-map_stringMapFin_latticePlus.md#frag-abfcc1e0) · `src/New/UpperBound/Seesaw/StandardLines.lean`
 
 **Used by:**
 - [`hasLatticeBounds_of_unfoldStage_ne_zero`](39-hasLatticeBounds_of_unfoldStage_ne_zero.md#frag-97021564)
@@ -76,7 +81,7 @@ lemma map_stringMapFin_latticePlus_gradingY (k : ℕ) (hk : k + 1 ≤ 2 * D.ϱ +
   exact (h_spans k _).map_stringMapFin_latticePlus (h_spans (k + 1) hk)
     D.isSplitSquarefree_piNIdele rfl D.v_gradingY_genericConst_eq_ideleA_mul_star
 ```
-<sub>`frag:ce366277` · L1100–1113 · uses [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`gradingY`](../EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`ideleA`](../../Objects/Rows.lean/10-ideleA-and-1-more.md#frag-a914e09a), [`piNIdele`](../../Objects/Rows.lean/10-ideleA-and-1-more.md#frag-d9f09d02), [`divStar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12), [`m_eq_two_mul_varrho_add_two`](../../Objects/Columns.lean/47-m_eq_two_mul_varrho_add_two.md#frag-52959a74) +3 more</sub>
+<sub>`frag:ce366277` · L1100–1113 · uses [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gradingY`](../EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`ideleA`](../../Objects/Rows.lean/10-ideleA-and-1-more.md#frag-a914e09a), [`piNIdele`](../../Objects/Rows.lean/10-ideleA-and-1-more.md#frag-d9f09d02) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

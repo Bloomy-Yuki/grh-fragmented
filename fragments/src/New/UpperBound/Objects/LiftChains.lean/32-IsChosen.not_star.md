@@ -37,10 +37,15 @@ content_hash: 4722dc1ea7a2
 
 **Depends on:**
 - [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`isChosen_iff`](../../../Derivatives/Field/ChosenPlaces.lean/05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-f09bc185) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`isChosen_star_iff`](26-isChosen_star_iff-and-1-more.md#frag-0d8924e0)
 
 **Used by:**
+- [`IsRepOfType.twist_avatar`](../../../Congruences/GaloisRepresentations/AttachedRepresentations.lean/19-IsRepOfType.twist_avatar.md#frag-cdc0c372) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`stickelbergerChar_tameGenerator_ne_one_and_pow_eq_one`](../../../Congruences/Selmer/LValueSystems.lean/06-stickelbergerChar_tameGenerator_ne_one_and_pow_eq_one.md#frag-1e9de573) · `src/New/Congruences/Selmer/LValueSystems.lean`
 - [`filling`](../../../Spanning/Bessel/FillingData.lean/17-filling.md#frag-4c42e12d) · `src/New/Spanning/Bessel/FillingData.lean`
 - [`chosenIdele`](../Rows.lean/08-chosenIdele.md#frag-f3545908) · `src/New/UpperBound/Objects/Rows.lean`
@@ -61,7 +66,7 @@ lemma IsChosen.not_star (hw : D.IsChosen w) : ¬D.IsChosen (star w) := by
   obtain ⟨i, -, hw_mem⟩ := D.isChosen_iff.1 hw
   exact fun hw_star ↦ (isChosen_star_iff hw_mem).1 hw_star hw
 ```
-<sub>`frag:3c5dedd8` · L616–620 · uses [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`isChosen_iff`](../../../Derivatives/Field/ChosenPlaces.lean/05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-f09bc185), [`isChosen_star_iff`](26-isChosen_star_iff-and-1-more.md#frag-0d8924e0)</sub>
+<sub>`frag:3c5dedd8` · L616–620 · uses [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`isChosen_iff`](../../../Derivatives/Field/ChosenPlaces.lean/05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-f09bc185), [`isChosen_star_iff`](26-isChosen_star_iff-and-1-more.md#frag-0d8924e0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 60ede7b23806
 **Source:** [`src/Lib/General/Algebra/LongExactSequences.lean` L294–309](../../../../../../src/Lib/General/Algebra/LongExactSequences.lean#L294-L309) · **File overview:** [LongExactSequences.lean](README.md)
 
 **Depends on:**
+- [`LongExactSeq`](02-LongExactSeq.md#frag-d375fc5c)
 - [`LongExactSeq.rotateMap`](05-LongExactSeq.rotateMap.md#frag-930bdfef)
 
 **Used by:**
@@ -62,7 +63,7 @@ lemma rotateMap_injective (c : (m : ℕ) → L.C m →+ L'.C m)
   | zero => exact fun (x y : PUnit) _ ↦ Subsingleton.elim x y
   | succ m => exact hc m rfl
 ```
-<sub>`frag:ad551c03` · L294–300 · uses [`LongExactSeq.rotateMap`](05-LongExactSeq.rotateMap.md#frag-930bdfef)</sub>
+<sub>`frag:ad551c03` · L294–300 · uses [`LongExactSeq`](02-LongExactSeq.md#frag-d375fc5c), [`LongExactSeq.rotateMap`](05-LongExactSeq.rotateMap.md#frag-930bdfef)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +90,7 @@ lemma rotateMap_surjective (c : (m : ℕ) → L.C m →+ L'.C m)
   | zero => exact fun (y : PUnit) ↦ ⟨0, Subsingleton.elim (α := PUnit) _ y⟩
   | succ m => exact hc m rfl
 ```
-<sub>`frag:8af91e68` · L303–309 · uses [`LongExactSeq.rotateMap`](05-LongExactSeq.rotateMap.md#frag-930bdfef)</sub>
+<sub>`frag:8af91e68` · L303–309 · uses [`LongExactSeq`](02-LongExactSeq.md#frag-d375fc5c), [`LongExactSeq.rotateMap`](05-LongExactSeq.rotateMap.md#frag-930bdfef)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

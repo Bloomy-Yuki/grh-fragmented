@@ -186,7 +186,7 @@ end New.Seesaw
 
 end
 ```
-<sub>`frag:b823f997` · L172–219 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.blockEmb`](../../../Weil/Construction/ProductsAndTransport.lean/02-G.blockEmb.md#frag-16ea2710), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`conjWeylMatrix`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-30c6d21d), [`continuous_conjWeylMatrix`](../AutomorphicAsAlgebraic.lean/03-continuous_conjWeylMatrix.md#frag-e7bfe324), [`exists_intertwining_mean`](../../../GLn/SchurModule/SchurOrthogonality.lean/12-exists_intertwining_mean.md#frag-85f90d69), [`exists_eq_smul_of_intertwines`](05-exists_eq_smul_of_intertwines.md#frag-ddc23a25) +5 more</sub>
+<sub>`frag:b823f997` · L172–219 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.blockEmb`](../../../Weil/Construction/ProductsAndTransport.lean/02-G.blockEmb.md#frag-16ea2710), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`conjWeylMatrix`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-30c6d21d), [`continuous_conjWeylMatrix`](../AutomorphicAsAlgebraic.lean/03-continuous_conjWeylMatrix.md#frag-e7bfe324), [`exists_intertwining_mean`](../../../GLn/SchurModule/SchurOrthogonality.lean/12-exists_intertwining_mean.md#frag-85f90d69), [`exists_eq_smul_of_intertwines`](05-exists_eq_smul_of_intertwines.md#frag-ddc23a25) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

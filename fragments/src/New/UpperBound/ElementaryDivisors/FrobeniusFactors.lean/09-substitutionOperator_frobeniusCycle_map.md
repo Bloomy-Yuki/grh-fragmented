@@ -38,6 +38,7 @@ content_hash: 2228857bfd95
 
 **Depends on:**
 - [`map`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`substitutionOperator`](02-frobGenericMatrix-and-9-more.md#frag-5371a428)
 
 **Used by:**
@@ -59,7 +60,7 @@ lemma substitutionOperator_frobeniusCycle_map {O' : Type} [CommRing O'] (χ : O 
     (T.map χ).substitutionOperator r ℓ n ψ = T.substitutionOperator r ℓ n ψ :=
   rfl
 ```
-<sub>`frag:c6c72b45` · L262–266 · uses [`map`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3), [`substitutionOperator`](02-frobGenericMatrix-and-9-more.md#frag-5371a428)</sub>
+<sub>`frag:c6c72b45` · L262–266 · uses [`map`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`substitutionOperator`](02-frobGenericMatrix-and-9-more.md#frag-5371a428)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

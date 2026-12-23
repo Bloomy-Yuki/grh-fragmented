@@ -37,6 +37,7 @@ content_hash: 74bb19c09b86
 
 **Depends on:**
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`BallFibre`, `BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 
 **Used by:**
@@ -63,7 +64,7 @@ private def fibreEnd (μ : ℂ) (N : Matrix (Fin (card D.Index - 1)) (Fin (card 
   ((mulLeft ℂ (Φ v₀ a * μ)).prodMap (star (Φ v₀ a) • N).toLin').prodMap
     (piMap fun v : {v // v ≠ v₀} ↦ (Φ v.val a • z.val.map (Φ v.val)).toLin')
 ```
-<sub>`frag:def92294` · L844–851 · uses [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa)</sub>
+<sub>`frag:def92294` · L844–851 · uses [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +92,7 @@ private def ballEnd {ν : ℕ} (μ : ℂ)
     Module.End ℂ (BallBase D.Index × (Fin ν → BallFibre E D.Index)) :=
   (star μ⁻¹ • N).toLin'.prodMap (piMap fun i : Fin ν ↦ fibreEnd μ N z (α i))
 ```
-<sub>`frag:53a81ab9` · L854–861 · uses [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`fibreEnd`](#frag-def92294)</sub>
+<sub>`frag:53a81ab9` · L854–861 · uses [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`fibreEnd`](#frag-def92294)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

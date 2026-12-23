@@ -38,6 +38,7 @@ content_hash: 049a62ce115a
 **Depends on:**
 - [`witnessed`](../../Etale/BijectiveComparisons.lean/02-witnessed-and-2-more.md#frag-29eb9ac5) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`snocRel`](26-snocRel.md#frag-b923355a)
+- [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`affineSpace`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-123aff76) · `src/Lib/General/Geometry/EtaleCharts.lean`
 
@@ -61,7 +62,7 @@ abbrev snocRel.firstPoint {m : ℕ} (t : (witnessed (snocRel k d) m).obj c) :
     (sqZeroExt ⋙ affineSpace k d).obj c :=
   t.val.fst.fst
 ```
-<sub>`frag:0a3ac2cd` · L627–630 · uses [`witnessed`](../../Etale/BijectiveComparisons.lean/02-witnessed-and-2-more.md#frag-29eb9ac5), [`snocRel`](26-snocRel.md#frag-b923355a), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`affineSpace`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-123aff76)</sub>
+<sub>`frag:0a3ac2cd` · L627–630 · uses [`witnessed`](../../Etale/BijectiveComparisons.lean/02-witnessed-and-2-more.md#frag-29eb9ac5), [`snocRel`](26-snocRel.md#frag-b923355a), [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`affineSpace`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-123aff76)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -85,7 +86,7 @@ abbrev snocRel.lastPoint {m : ℕ} (t : (witnessed (snocRel k d) m).obj c) :
     (sqZeroExt ⋙ affineSpace k 1).obj c :=
   t.val.fst.snd
 ```
-<sub>`frag:fb7a576e` · L633–636 · uses [`witnessed`](../../Etale/BijectiveComparisons.lean/02-witnessed-and-2-more.md#frag-29eb9ac5), [`snocRel`](26-snocRel.md#frag-b923355a), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`affineSpace`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-123aff76)</sub>
+<sub>`frag:fb7a576e` · L633–636 · uses [`witnessed`](../../Etale/BijectiveComparisons.lean/02-witnessed-and-2-more.md#frag-29eb9ac5), [`snocRel`](26-snocRel.md#frag-b923355a), [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`affineSpace`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-123aff76)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

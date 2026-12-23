@@ -92,7 +92,7 @@ TODO(agent): one line saying what this block is.
       rw [fockMoment, ← lintegral_const_mul C (by fun_prop)]
       simp only [mul_comm, mul_left_comm]
 ```
-<sub>`frag:b23133a8` · L224–230 · uses [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342), [`fockMoment_smul`](03-integrable_fockVector-and-4-more.md#frag-1233f282), [`fockMoment`](02-fockMoment.md#frag-6dab8915)</sub>
+<sub>`frag:b23133a8` · L224–230 · uses [`fockSpace`](../Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342), [`fockMoment_smul`](03-integrable_fockVector-and-4-more.md#frag-1233f282), [`fockMoment`](02-fockMoment.md#frag-6dab8915)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

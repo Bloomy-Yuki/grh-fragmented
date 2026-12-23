@@ -37,7 +37,7 @@ content_hash: a2606fb98bcc
 
 **Depends on:**
 - [`PointFn.ofSection`](05-PointFn.ofSection.md#frag-5b0b8458)
-- [`PointFn.evalSection`](04-PointFn.IsRegularOn-and-1-more.md#frag-217d0a6d)
+- [`PointFn.evalSection`, `PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-217d0a6d)
 - [`ofSection_eq`](15-ofSection_eq-and-1-more.md#frag-8177e322)
 
 **Used by:**
@@ -82,7 +82,7 @@ lemma isRegularOn_ofSection : (ofSection s).IsRegularOn U := by
     exact (appLE_comp_appLE_assoc (Spec.map φ) t U ⊤ ⊤ ht le_rfl (ΓSpecIso B).hom).symm
   simp [ofSection_eq (ht.comp _), ofSection_eq ht, h_eval]
 ```
-<sub>`frag:884a65d0` · L430–435 · uses [`PointFn.ofSection`](05-PointFn.ofSection.md#frag-5b0b8458), [`PointFn.evalSection`](04-PointFn.IsRegularOn-and-1-more.md#frag-217d0a6d), [`ofSection_eq`](15-ofSection_eq-and-1-more.md#frag-8177e322)</sub>
+<sub>`frag:884a65d0` · L430–435 · uses [`PointFn.ofSection`](05-PointFn.ofSection.md#frag-5b0b8458), [`PointFn.evalSection`](04-PointFn.IsRegularOn-and-1-more.md#frag-217d0a6d), [`ofSection_eq`](15-ofSection_eq-and-1-more.md#frag-8177e322), [`PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

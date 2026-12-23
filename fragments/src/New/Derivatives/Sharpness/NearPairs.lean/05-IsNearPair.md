@@ -37,6 +37,7 @@ content_hash: 29b6f3b550f1
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-3469fc96) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`_root_.New.l₀`](../../../Reduction/Data/FieldsAndPlaces.lean/03-instance-NeZero-P.q0-and-2-more.md#frag-b8bff493) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
@@ -79,7 +80,7 @@ structure IsNearPair (D : Data P) (p : ℕ) (τ : D.Φ) (e : ℕ) : Prop where
   /-- The end is a `b`-place. -/
   end_mem : P.partner D.towerExp p e τ ∈ D.bPlaces
 ```
-<sub>`frag:2dd4716a` · L118–130 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-3469fc96), [`_root_.New.l₀`](../../../Reduction/Data/FieldsAndPlaces.lean/03-instance-NeZero-P.q0-and-2-more.md#frag-b8bff493), [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d)</sub>
+<sub>`frag:2dd4716a` · L118–130 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-3469fc96), [`_root_.New.l₀`](../../../Reduction/Data/FieldsAndPlaces.lean/03-instance-NeZero-P.q0-and-2-more.md#frag-b8bff493), [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

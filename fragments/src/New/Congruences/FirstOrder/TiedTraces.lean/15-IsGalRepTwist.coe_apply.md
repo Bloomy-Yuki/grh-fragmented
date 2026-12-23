@@ -38,9 +38,12 @@ content_hash: f1f9d7a2b55c
 
 **Depends on:**
 - [`Space.IsStd`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0) · `src/Lib/Weil/Construction/ThetaJets.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`IsGalRepTwist`](14-IsGalRepTwist.md#frag-6f73d247)
 - [`Isotypic`](../../../../Lib/GaloisRep/Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`Weight`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
+- [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`EllAdicIntegers`](../../../../Lib/GaloisRep/Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`Isotypic.galRep`](../../../../Lib/GaloisRep/Main/AllRanks.lean/18-Isotypic.heckeEigenvalues-and-2-more.md#frag-abbecd78) · `src/Lib/GaloisRep/Main/AllRanks.lean`
@@ -65,7 +68,7 @@ lemma IsGalRepTwist.coe_apply (hN : IsGalRepTwist N a) (x : Isotypic V κ) (g : 
     (N x g).val = algebraMap EllAdicIntegers (PadicAlgCl ℓ) (a g) • (x.galRep g).val :=
   hN x g
 ```
-<sub>`frag:72a64057` · L320–323 · uses [`Space.IsStd`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsGalRepTwist`](14-IsGalRepTwist.md#frag-6f73d247), [`Isotypic`](../../../../Lib/GaloisRep/Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`EllAdicIntegers`](../../../../Lib/GaloisRep/Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af), [`Isotypic.galRep`](../../../../Lib/GaloisRep/Main/AllRanks.lean/18-Isotypic.heckeEigenvalues-and-2-more.md#frag-abbecd78)</sub>
+<sub>`frag:72a64057` · L320–323 · uses [`Space.IsStd`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsGalRepTwist`](14-IsGalRepTwist.md#frag-6f73d247), [`Isotypic`](../../../../Lib/GaloisRep/Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`Weight`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

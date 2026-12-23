@@ -38,8 +38,10 @@ content_hash: 591826fb48fb
 
 **Depends on:**
 - [`New.Seesaw.IsAdmissibleCombination`](23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f)
+- [`smul`](27-bind_one-and-2-more.md#frag-19f82d7e)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`seesaw_identity`](../SeesawIdentity.lean/23-seesaw_identity.md#frag-883a758a) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-b935bed7"></a>
@@ -99,7 +101,7 @@ end New.Seesaw.IsAdmissibleCombination
 
 end AdmissibleComb
 ```
-<sub>`frag:537626cc` · L704–723 · uses [`New.Seesaw.IsAdmissibleCombination`](23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f)</sub>
+<sub>`frag:537626cc` · L704–723 · uses [`New.Seesaw.IsAdmissibleCombination`](23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f), [`smul`](27-bind_one-and-2-more.md#frag-19f82d7e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

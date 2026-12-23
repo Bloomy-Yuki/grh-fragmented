@@ -37,6 +37,8 @@ content_hash: 05991cd58326
 
 **Depends on:**
 - [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`centredParam`, `relWeight`, `varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-5de7a723) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
@@ -65,7 +67,7 @@ theorem IsMatch.sign_mul_relWeight_nonneg (hm : IsMatch T l l') (r : R) (s : ℤ
     (hr : card C - card R < (s : ℤ) * T.centredParam l r) :
     0 ≤ s * T.relWeight l r := by
 ```
-<sub>`frag:5ebf5db1` · L185–190 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`centredParam`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-5de7a723), [`relWeight`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-d96417e0)</sub>
+<sub>`frag:5ebf5db1` · L185–190 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`centredParam`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-5de7a723), [`relWeight`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-d96417e0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +122,7 @@ TODO(agent): one line saying what this block is.
   have card_S : (#S : ℤ) = v r + 1 := by grind [card_Icc]
   lia
 ```
-<sub>`frag:6d260250` · L192–226 · uses [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`centredParam`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-5de7a723), [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c), [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61), [`pairSign`](../FockDualPair.lean/06-pairSign.md#frag-e875563b), [`IsMatch.sum_cols_le_sum_rows`](06-IsMatch.sum_cols_le_sum_rows.md#frag-915b9a96), [`relWeight`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-d96417e0)</sub>
+<sub>`frag:6d260250` · L192–226 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`centredParam`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-5de7a723), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c), [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61), [`pairSign`](../FockDualPair.lean/06-pairSign.md#frag-e875563b), [`IsMatch.sum_cols_le_sum_rows`](06-IsMatch.sum_cols_le_sum_rows.md#frag-915b9a96) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

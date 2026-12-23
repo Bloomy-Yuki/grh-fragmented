@@ -154,7 +154,7 @@ lemma taylorAtZero_congr {f g : ℂ → ℂ} (hfg : ∀ z : ℂ, z + C.t ∉ C.�
   simp [taylorAtZero, Set.EqOn.iteratedDeriv_of_isOpen (s := {z : ℂ | z + C.t ∉ C.Λ}) hfg
     C.isOpen_setOf_add_t_notMem n (show (0 : ℂ) + C.t ∉ C.Λ by simpa using C.t_notMem)]
 ```
-<sub>`frag:463de27f` · L977–983 · uses [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`taylorAtZero`](../Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`isOpen_setOf_add_t_notMem`](19-isOpen_setOf_add_t_notMem.md#frag-c96adb28)</sub>
+<sub>`frag:463de27f` · L977–983 · uses [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`taylorAtZero`](../Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`isOpen_setOf_add_t_notMem`](19-isOpen_setOf_add_t_notMem.md#frag-c96adb28)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -182,7 +182,7 @@ lemma taylorAtZero_monomialSection_eq (e : ℕ × ℕ × ℕ) :
   simp (disch := fun_prop) only [C.taylorAtZero_congr (C.monomialSection_eq e), taylorAtZero_mul,
     taylorAtZero_pow]
 ```
-<sub>`frag:e4e73e69` · L986–993 · uses [`taylorAtZero`](../Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`monomialSection`](36-monomialDeg-and-1-more.md#frag-bfa79fac), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`monomialDeg`](36-monomialDeg-and-1-more.md#frag-a6c6cec3), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`taylorAtZero_congr`](#frag-463de27f), [`monomialSection_eq`](38-monomialSection_eq.md#frag-b479b566) +2 more</sub>
+<sub>`frag:e4e73e69` · L986–993 · uses [`taylorAtZero`](../Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`monomialSection`](36-monomialDeg-and-1-more.md#frag-bfa79fac), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`monomialDeg`](36-monomialDeg-and-1-more.md#frag-a6c6cec3), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`taylorAtZero_congr`](#frag-463de27f) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

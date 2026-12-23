@@ -38,6 +38,8 @@ content_hash: e63d69181c3a
 **Source:** [`src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean` L355–361](../../../../../../src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean#L355-L361) · **File overview:** [KummerChartDeRham.lean](README.md)
 
 **Depends on:**
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`phiInvToBdR`, `KummerChart.valueField`](12-phiInvToBdR-and-1-more.md#frag-3fcd5eac)
 - [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 
@@ -63,7 +65,7 @@ TODO(agent): one line saying what this block is.
 lemma phiInvToBdR_mem_valueField (s : k.S) : phiInvToBdR a s ∈ valueField a :=
   subset_adjoin _ _ ⟨(1, s), by simp⟩
 ```
-<sub>`frag:840a2620` · L355–356 · uses [`phiInvToBdR`](12-phiInvToBdR-and-1-more.md#frag-3fcd5eac), [`KummerChart.valueField`](12-phiInvToBdR-and-1-more.md#frag-c9092447)</sub>
+<sub>`frag:840a2620` · L355–356 · uses [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`phiInvToBdR`](12-phiInvToBdR-and-1-more.md#frag-3fcd5eac), [`KummerChart.valueField`](12-phiInvToBdR-and-1-more.md#frag-c9092447)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +88,7 @@ lemma algebraMap_bicommutant_mem_valueField (b : k.bicommutant) :
     algebraMap k.bicommutant BdR b ∈ valueField a :=
   subset_adjoin _ _ ⟨(b, 1), by simp⟩
 ```
-<sub>`frag:26a4cea7` · L359–361 · uses [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`KummerChart.valueField`](12-phiInvToBdR-and-1-more.md#frag-c9092447)</sub>
+<sub>`frag:26a4cea7` · L359–361 · uses [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`KummerChart.valueField`](12-phiInvToBdR-and-1-more.md#frag-c9092447)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,8 +36,11 @@ content_hash: 3b0ed583381c
 **Source:** [`src/New/Spanning/Frames/QuadricPlancherel.lean` L175–195](../../../../../../src/New/Spanning/Frames/QuadricPlancherel.lean#L175-L195) · **File overview:** [QuadricPlancherel.lean](README.md)
 
 **Depends on:**
+- [`Shape.n`, `Shape.Form`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d) · `src/New/Spanning/Frames/Correlations.lean`
 - [`floorMeasure`, `IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357) · `src/New/Spanning/Frames/Levels.lean`
 - [`partialCorrelation`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-530ae8c5) · `src/New/Spanning/Frames/Correlations.lean`
@@ -72,7 +75,7 @@ lemma correlation_support (ht : t ∈ floorGroup b)
     ∀ᵐ σ : T.G ∂F.floorMeasure b, F.partialCorrelation (b + 1) k (σ * x) (σ * y) ≠ 0 →
       (t : Matrix 𝔰.BesselIndex 𝔰.BesselIndex A) *ᵥ orbitPoint b σ ∈ Γ.vecsOfSize (j + 6) := by
 ```
-<sub>`frag:0f0bc43a` · L175–183 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d), [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357), [`partialCorrelation`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-530ae8c5), [`orbitPoint`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c)</sub>
+<sub>`frag:0f0bc43a` · L175–183 · uses [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +106,7 @@ TODO(agent): one line saying what this block is.
   rw [h_orbit]
   exact orbitPoint_mem_vecsOfSize (mul_mem hσ (inv_mem ht)) h_size h_near
 ```
-<sub>`frag:e6f82598` · L185–195 · uses [`ae_floorMeasure_mem`](../Levels.lean/15-ae_floorMeasure_mem.md#frag-ceee2fc9), [`unipotentBelow_le_partialUnitriangularGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-c17b8b79), [`conj_mem_unipotentBelow`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/23-conj_mem_unipotentBelow.md#frag-724dd6a5), [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658), [`isNear_mul_iff`](../Correlations.lean/09-isNear_mul_iff.md#frag-6368c843), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`orbitPoint`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c), [`orbitPoint_mem_vecsOfSize`](../Correlations.lean/19-orbitPoint_mem_vecsOfSize.md#frag-3bad672c)</sub>
+<sub>`frag:e6f82598` · L185–195 · uses [`ae_floorMeasure_mem`](../Levels.lean/15-ae_floorMeasure_mem.md#frag-ceee2fc9), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`unipotentBelow_le_partialUnitriangularGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-c17b8b79), [`conj_mem_unipotentBelow`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/23-conj_mem_unipotentBelow.md#frag-724dd6a5), [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

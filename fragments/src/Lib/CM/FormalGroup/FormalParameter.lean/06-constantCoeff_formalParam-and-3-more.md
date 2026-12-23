@@ -43,6 +43,7 @@ content_hash: 1649ffc67e03
 - [`formalParam`](04-formalParam.md#frag-c7b24b54)
 - [`isSeriesGenerator_formalParam`](05-isSeriesGenerator_formalParam.md#frag-25024017)
 - [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 - [`congruencePart`](../IntegralParameter.lean/21-congruencePart.md#frag-b4422d98) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
@@ -120,7 +121,7 @@ lemma mem_integralSeriesRing_iff_exists_subst_formalParam {f : ℂ_[p]⟦X⟧} :
     f ∈ C.integralSeriesRing ↔ ∃ g : (valRingCp p)⟦X⟧, f = subst C.formalParam (seriesToCp g) :=
   C.isSeriesGenerator_formalParam.mem_iff f
 ```
-<sub>`frag:976cd7ff` · L141–147 · uses [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`formalParam`](04-formalParam.md#frag-c7b24b54), [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`isSeriesGenerator_formalParam`](05-isSeriesGenerator_formalParam.md#frag-25024017)</sub>
+<sub>`frag:976cd7ff` · L141–147 · uses [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`formalParam`](04-formalParam.md#frag-c7b24b54), [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`isSeriesGenerator_formalParam`](05-isSeriesGenerator_formalParam.md#frag-25024017)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -146,7 +147,7 @@ lemma congruencePart_subst_formalParam (r : ℕ) (f : ℂ_[p]⟦X⟧) :
       (congruencePart (primeNorm d p - 1) r f).subst C.formalParam :=
   congruencePart_subst C.constantCoeff_formalParam (congruencePart_congruencePart _) r f
 ```
-<sub>`frag:0bba0518` · L150–155 · uses [`congruencePart`](../IntegralParameter.lean/21-congruencePart.md#frag-b4422d98), [`primeNorm`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`formalParam`](04-formalParam.md#frag-c7b24b54), [`congruencePart_subst`](../IntegralParameter.lean/24-congruencePart_subst.md#frag-fcb0d2d2), [`constantCoeff_formalParam`](#frag-8b0ba9e8), [`congruencePart_congruencePart`](../IntegralParameter.lean/22-coeff_congruencePart-and-3-more.md#frag-93f53035)</sub>
+<sub>`frag:0bba0518` · L150–155 · uses [`congruencePart`](../IntegralParameter.lean/21-congruencePart.md#frag-b4422d98), [`primeNorm`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`formalParam`](04-formalParam.md#frag-c7b24b54), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`congruencePart_subst`](../IntegralParameter.lean/24-congruencePart_subst.md#frag-fcb0d2d2), [`constantCoeff_formalParam`](#frag-8b0ba9e8), [`congruencePart_congruencePart`](../IntegralParameter.lean/22-coeff_congruencePart-and-3-more.md#frag-93f53035)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

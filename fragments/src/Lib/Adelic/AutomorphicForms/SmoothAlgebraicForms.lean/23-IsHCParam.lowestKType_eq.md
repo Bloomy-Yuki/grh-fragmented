@@ -37,6 +37,7 @@ content_hash: 574279ab5548
 
 **Depends on:**
 - [`IsHCParam`, `decreasingPosition`, `hcParameter`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
+- [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`diagramWeight`](../../../GLn/SchurModule/Basic.lean/02-borelMul-and-9-more.md#frag-59c1a71c) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`lowestKType`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`paramAddRho`, `twoRho`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
@@ -70,7 +71,7 @@ lemma IsHCParam.lowestKType_eq (h : IsHCParam κ e l) (w : Φ) (i : n) :
     (l w).lowestKType i =
       e w + diagramWeight (rankAt fun _ : Φ ↦ n) κ (w, decreasingPosition (l w) i) := by
 ```
-<sub>`frag:9a73d045` · L520–528 · uses [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`diagramWeight`](../../../GLn/SchurModule/Basic.lean/02-borelMul-and-9-more.md#frag-59c1a71c), [`decreasingPosition`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-c9077270)</sub>
+<sub>`frag:9a73d045` · L520–528 · uses [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`diagramWeight`](../../../GLn/SchurModule/Basic.lean/02-borelMul-and-9-more.md#frag-59c1a71c), [`decreasingPosition`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-c9077270), [`lowestKType`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
 
 end
 ```
-<sub>`frag:f020f4b3` · L530–539 · uses [`lowestKType`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`paramAddRho`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`twoRho`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-a30e80a4), [`card_lt_add_card_gt_add_one`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/12-card_lt_add_card_gt_add_one.md#frag-38791fbd), [`IsHCParam.injective`](18-highestVector_cyclic-and-3-more.md#frag-f23c6d95), [`IsHCParam.eq_hcParameter`](19-IsHCParam.eq_hcParameter.md#frag-5a0d2e84), [`hcParameter`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-077bf9b3), [`decreasingPosition`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-c9077270)</sub>
+<sub>`frag:f020f4b3` · L530–539 · uses [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`lowestKType`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`paramAddRho`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`twoRho`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-a30e80a4), [`card_lt_add_card_gt_add_one`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/12-card_lt_add_card_gt_add_one.md#frag-38791fbd), [`IsHCParam.injective`](18-highestVector_cyclic-and-3-more.md#frag-f23c6d95), [`IsHCParam.eq_hcParameter`](19-IsHCParam.eq_hcParameter.md#frag-5a0d2e84), [`hcParameter`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-077bf9b3) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

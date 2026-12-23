@@ -36,7 +36,7 @@ content_hash: 83c87cd6920d
 **Source:** [`src/New/UpperBound/Seesaw/NeighbourLattice.lean` L915–953](../../../../../../src/New/UpperBound/Seesaw/NeighbourLattice.lean#L915-L953) · **File overview:** [NeighbourLattice.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7)
 - [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
@@ -75,7 +75,7 @@ lemma card_awayLatticeQuotient_dvd {π : (𝔸f E)ˣ} {β : Ô E} {δ : 𝔸f E}
     Fintype.card (AwayLatticeQuotient X' hπ hκ) ∣
       Nat.card (PairIndex X X'' × X' → Ô E ⧸ Ideal.span {β}) := by
 ```
-<sub>`frag:f78c0abb` · L915–927 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027), [`AwayLatticeQuotient`](31-kroneckerOne-and-4-more.md#frag-1afdb33c)</sub>
+<sub>`frag:f78c0abb` · L915–927 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027), [`AwayLatticeQuotient`](31-kroneckerOne-and-4-more.md#frag-1afdb33c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -100,7 +100,7 @@ TODO(agent): one line saying what this block is.
     simpa [badPlaces] using w.asIdeal.mem_of_dvd h_dvd.natCast w.asIdeal.absNorm_mem
   exact Nat.coprime_mul_iff_left.1 (Nat.Coprime.prod_left h_coprime).symm
 ```
-<sub>`frag:b4a0b710` · L413–420 · uses [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`badPlaces`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-1ec77384)</sub>
+<sub>`frag:b4a0b710` · L413–420 · uses [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`badPlaces`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-1ec77384)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

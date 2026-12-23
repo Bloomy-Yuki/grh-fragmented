@@ -37,7 +37,7 @@ content_hash: 3a64931f8bed
 **Source:** [`src/New/OneLift/FalseLifts/BottomOfTower.lean` L533–545](../../../../../../src/New/OneLift/FalseLifts/BottomOfTower.lean#L533-L545) · **File overview:** [BottomOfTower.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`cosetIndicator`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-3cc17f35) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`factorialIdele`](25-factorialIdele.md#frag-3ab6d388)
 - [`factorialBox`](27-factorialBox.md#frag-8df631f1)
@@ -62,7 +62,7 @@ constant way. -/
 lemma isLocallyConstant_cosetIndicator_factorialIdele [Fintype m] (i : ℕ) :
     IsLocallyConstant fun q : m → 𝔸f E ↦ cosetIndicator S (factorialIdele E i) q := by
 ```
-<sub>`frag:b0336f0d` · L533–536 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`cosetIndicator`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-3cc17f35), [`factorialIdele`](25-factorialIdele.md#frag-3ab6d388)</sub>
+<sub>`frag:b0336f0d` · L533–536 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`cosetIndicator`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-3cc17f35), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`factorialIdele`](25-factorialIdele.md#frag-3ab6d388)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +90,7 @@ TODO(agent): one line saying what this block is.
     rw [← sub_add_sub_cancel y q' q, add_mem_cancel_right hq']
   simp only [cosetIndicator_factorialIdele, h_iff]
 ```
-<sub>`frag:12fbcb06` · L538–545 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`factorialBox`](27-factorialBox.md#frag-8df631f1), [`isOpen_factorialBox`](30-isOpen_factorialBox.md#frag-5f83a8c2), [`cosetIndicator_factorialIdele`](31-cosetIndicator_factorialIdele.md#frag-2ab211c0)</sub>
+<sub>`frag:12fbcb06` · L538–545 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`factorialBox`](27-factorialBox.md#frag-8df631f1), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`isOpen_factorialBox`](30-isOpen_factorialBox.md#frag-5f83a8c2), [`cosetIndicator_factorialIdele`](31-cosetIndicator_factorialIdele.md#frag-2ab211c0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

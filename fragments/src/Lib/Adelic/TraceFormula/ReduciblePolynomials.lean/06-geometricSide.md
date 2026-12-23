@@ -37,10 +37,11 @@ content_hash: 1feef7a09748
 
 **Depends on:**
 - [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`GInf`, `G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`polyTerm`, `kernelTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-8be26b9c) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
 - [`Space.quotMeasure`](../../Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`integrable_tsum_polyTerm`](05-measurable_tsum_polyTerm-and-1-more.md#frag-3b6fb6c8)
@@ -85,7 +86,7 @@ def geometricSide (hB : 13 * Fintype.card n ^ 3 ≤ B) (he : IsCuspKernel B k) (
   map_smul' c φ := by
     simp [← integral_const_mul, ← tsum_mul_left, kernelTerm, mul_left_comm _ c]
 ```
-<sub>`frag:145e3151` · L127–142 · uses [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`polyTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-8be26b9c), [`Space.quotMeasure`](../../Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`integrable_tsum_polyTerm`](05-measurable_tsum_polyTerm-and-1-more.md#frag-3b6fb6c8) +2 more</sub>
+<sub>`frag:145e3151` · L127–142 · uses [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`polyTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-8be26b9c) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

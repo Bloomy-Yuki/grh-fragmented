@@ -63,12 +63,14 @@ content_hash: 2faf85b835ad
 - [`uniformClosure`](../../Pseudocharacter/Pseudorepresentations.lean/10-uniformClosure.md#frag-d25e8411) · `src/Lib/GaloisRep/Pseudocharacter/Pseudorepresentations.lean`
 - [`padicModel_mem_uniformClosure`](../../WeightCongruence.lean/20-padicModel_mem_uniformClosure.md#frag-0f447fce) · `src/Lib/GaloisRep/WeightCongruence.lean`
 - [`InducesPlacePair`](../../WeightCongruence.lean/11-InducesPlacePair.md#frag-645291b9) · `src/Lib/GaloisRep/WeightCongruence.lean`
+- [`New.GaloisRep.IsTypeLevel.levelSpace_le_span`](14-New.GaloisRep.IsTypeLevel.levelSpace_le_span.md#frag-097a2a04)
 - [`New.GaloisRep.exists_rep_of_free_weight`](15-New.GaloisRep.exists_rep_of_free_weight.md#frag-b6b343d6)
 - [`padicComponents_ofSplitPlace`](../../WeightCongruence.lean/13-padicComponents_ofSplitPlace.md#frag-40c2368d) · `src/Lib/GaloisRep/WeightCongruence.lean`
 - [`exists_isApproximatingMonoid_of_mem_uniformClosure`](../../Pseudocharacter/Pseudorepresentations.lean/15-exists_isApproximatingMonoid_of_mem_uniformClosure.md#frag-273dc820) · `src/Lib/GaloisRep/Pseudocharacter/Pseudorepresentations.lean`
 - [`New.padicModel_one_ne_zero`](06-New.padicModel_one_ne_zero.md#frag-3dfbc8b8)
 - [`HasHeckePolyAt`](../Defs.lean/02-Weight-and-5-more.md#frag-83ab1a2d) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`New.GaloisRep.exists_attached_of_coeff_mem`](16-New.GaloisRep.exists_attached_of_coeff_mem.md#frag-8c4c30a8)
+- [`New.HasHeckePolyAt.isMonicOfDegree`](../Defs.lean/05-New.HasHeckePolyAt.isMonicOfDegree.md#frag-99170a14) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`mem_rightStabilizer`](../../../Adelic/Hecke/ClassSums.lean/03-mem_rightStabilizer.md#frag-f2bb28c8) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid`](10-New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid.md#frag-ae377ca1)
@@ -222,7 +224,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨R, attached, R_mem⟩ :=
     exists_attached_of_coeff_mem apx hf h_eig y_cont y_frob neg_pair_mem
 ```
-<sub>`frag:0cfa1b8b` · L606–685 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`exists_natCast_mem`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/21-exists_natCast_mem-and-3-more.md#frag-9c1ca44f), [`New.GaloisRep.exists_place_apart`](03-New.GaloisRep.exists_place_apart.md#frag-12f382a4), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`exists_isCuspidalType`](../CuspidalTypes.lean/05-exists_isCuspidalType.md#frag-0a0938e6), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`rightStabilizer`](../../../Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51), [`New.GaloisRep.IsTypeLevel`](12-New.GaloisRep.IsTypeLevel.md#frag-b2e758f5) +17 more</sub>
+<sub>`frag:0cfa1b8b` · L606–685 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`exists_natCast_mem`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/21-exists_natCast_mem-and-3-more.md#frag-9c1ca44f), [`New.GaloisRep.exists_place_apart`](03-New.GaloisRep.exists_place_apart.md#frag-12f382a4), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`exists_isCuspidalType`](../CuspidalTypes.lean/05-exists_isCuspidalType.md#frag-0a0938e6), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`rightStabilizer`](../../../Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51), [`New.GaloisRep.IsTypeLevel`](12-New.GaloisRep.IsTypeLevel.md#frag-b2e758f5) +19 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

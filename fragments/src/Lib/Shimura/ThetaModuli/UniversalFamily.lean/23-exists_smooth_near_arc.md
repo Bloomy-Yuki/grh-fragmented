@@ -38,21 +38,27 @@ content_hash: a09cf7de941f
 
 **Depends on:**
 - [`ThetaFamily`](../ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
-- [`toIntegers`, `complexPoint`](11-ThetaClosure-and-3-more.md#frag-a8d8ad36)
-- [`HasThetaFibres`](16-HasThetaFibres.md#frag-f3ba05bd)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`ThetaClosure`, `toIntegers`, `complexPoint`](11-ThetaClosure-and-3-more.md#frag-79c1f197)
 - [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177)
+- [`HasThetaFibres`](16-HasThetaFibres.md#frag-f3ba05bd)
 - [`IsGenericParameter`](21-IsGenericParameter.md#frag-5854b76d)
 - [`specMap`, `LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsGoodAt`](../PELThetaTori.lean/08-IsGoodAt.md#frag-5b7f7773) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`IsHolomorphicImmersionAt`](../../Uniformisation/HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-5693ca66) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`BallBase`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`AnalyticFamily.isHolomorphicImmersionAt_of_holomorphicAt`](../../IntegralModel/BallImmersion.lean/05-AnalyticFamily.isHolomorphicImmersionAt_of_holomorphicAt.md#frag-a8bfb8ce) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 - [`holomorphicAt_uniformisation`](19-holomorphicAt_uniformisation.md#frag-c9801a45)
 - [`New.Variety.exists_landsIn_smoothOfRelativeDimension`](../../../General/Geometry/SmoothnessCriterion.lean/19-New.Variety.exists_landsIn_smoothOfRelativeDimension.md#frag-3cf2fd92) · `src/Lib/General/Geometry/SmoothnessCriterion.lean`
 - [`_root_.New.Variety.finrank_tangent_le_card_index_sub_one`](../../Deformation/TangentBound.lean/20-_root_.New.Variety.finrank_tangent_le_card_index_sub_one.md#frag-7df7dd50) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`fullStructure`](../../Uniformisation/TorusModel.lean/08-fullStructure.md#frag-e59c72f5) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp_eq`](../../IntegralModel/UniversalFamily.lean/10-New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp.md#frag-c0153338) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`baseHom`](../ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/02-New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAl.md#frag-5022eb86) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`nonempty_universalFamily`](24-nonempty_universalFamily.md#frag-176e0748)
 <!-- /frag:links -->
 
 <a id="frag-0c2b5c0c"></a>
@@ -78,7 +84,7 @@ lemma exists_smooth_near_arc {X : ThetaFamily D C.scheme.left C.toIntegers}
     ∃ U : C.scheme.left.Opens, LandsIn α U ∧
       SmoothOfRelativeDimension (Fintype.card D.Index - 1) (U.ι ≫ C.scheme.hom) := by
 ```
-<sub>`frag:0c2b5c0c` · L499–511 · uses [`ThetaFamily`](../ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`toIntegers`](11-ThetaClosure-and-3-more.md#frag-a8d8ad36), [`HasThetaFibres`](16-HasThetaFibres.md#frag-f3ba05bd), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`IsGenericParameter`](21-IsGenericParameter.md#frag-5854b76d), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`complexPoint`](11-ThetaClosure-and-3-more.md#frag-84c36e5d), [`IsGoodAt`](../PELThetaTori.lean/08-IsGoodAt.md#frag-5b7f7773) +2 more</sub>
+<sub>`frag:0c2b5c0c` · L499–511 · uses [`ThetaFamily`](../ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`ThetaClosure`](11-ThetaClosure-and-3-more.md#frag-79c1f197), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`toIntegers`](11-ThetaClosure-and-3-more.md#frag-a8d8ad36), [`HasThetaFibres`](16-HasThetaFibres.md#frag-f3ba05bd), [`IsGenericParameter`](21-IsGenericParameter.md#frag-5854b76d), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +126,7 @@ TODO(agent): one line saying what this block is.
 
 end ThetaClosure
 ```
-<sub>`frag:1d4e4305` · L513–534 · uses [`IsHolomorphicImmersionAt`](../../Uniformisation/HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-5693ca66), [`BallBase`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`complexPoint`](11-ThetaClosure-and-3-more.md#frag-84c36e5d), [`holomorphicAt_uniformisation`](19-holomorphicAt_uniformisation.md#frag-c9801a45), [`New.Variety.exists_landsIn_smoothOfRelativeDimension`](../../../General/Geometry/SmoothnessCriterion.lean/19-New.Variety.exists_landsIn_smoothOfRelativeDimension.md#frag-3cf2fd92), [`_root_.New.Variety.finrank_tangent_le_card_index_sub_one`](../../Deformation/TangentBound.lean/20-_root_.New.Variety.finrank_tangent_le_card_index_sub_one.md#frag-7df7dd50), [`baseHom`](../ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b) +1 more</sub>
+<sub>`frag:1d4e4305` · L513–534 · uses [`IsHolomorphicImmersionAt`](../../Uniformisation/HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-5693ca66), [`BallBase`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`complexPoint`](11-ThetaClosure-and-3-more.md#frag-84c36e5d), [`ThetaClosure`](11-ThetaClosure-and-3-more.md#frag-79c1f197), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`AnalyticFamily.isHolomorphicImmersionAt_of_holomorphicAt`](../../IntegralModel/BallImmersion.lean/05-AnalyticFamily.isHolomorphicImmersionAt_of_holomorphicAt.md#frag-a8bfb8ce) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

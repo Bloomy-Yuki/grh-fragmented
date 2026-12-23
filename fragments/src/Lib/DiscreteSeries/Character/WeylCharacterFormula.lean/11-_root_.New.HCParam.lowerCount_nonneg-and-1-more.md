@@ -37,6 +37,7 @@ content_hash: 2afa84bb0306
 
 **Depends on:**
 - [`_root_.New.HCParam.lowerCount`](10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869)
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
 - [`lowerCount_dotProduct_lt_of_coeff_ne_zero`](../FormalDegree.lean/04-lowerCount_dotProduct_lt_of_coeff_ne_zero.md#frag-bacdb850) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
@@ -55,7 +56,7 @@ omit [DecidableEq n] in
 lemma _root_.New.HCParam.lowerCount_nonneg (a : n) : 0 ≤ l.lowerCount r a :=
   Nat.cast_nonneg _
 ```
-<sub>`frag:86fc2ad1` · L167–169 · uses [`_root_.New.HCParam.lowerCount`](10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869)</sub>
+<sub>`frag:86fc2ad1` · L167–169 · uses [`_root_.New.HCParam.lowerCount`](10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -78,7 +79,7 @@ omit [DecidableEq n] in
 lemma _root_.New.HCParam.lowerCount_le_card (a : n) : l.lowerCount r a ≤ Fintype.card n :=
   Nat.cast_le.2 (card_le_univ _)
 ```
-<sub>`frag:d62a5833` · L172–174 · uses [`_root_.New.HCParam.lowerCount`](10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869)</sub>
+<sub>`frag:d62a5833` · L172–174 · uses [`_root_.New.HCParam.lowerCount`](10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

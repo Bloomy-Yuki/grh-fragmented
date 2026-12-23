@@ -40,9 +40,12 @@ content_hash: ab52ca2b6079
 **Source:** [`src/New/Determinant/Chain/NormOfChain.lean` L265–295](../../../../../../src/New/Determinant/Chain/NormOfChain.lean#L265-L295) · **File overview:** [NormOfChain.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsRamifiedRatio`](../Moduli.lean/13-IsRamifiedRatio.md#frag-3fe065e2) · `src/New/Determinant/Chain/Moduli.lean`
 - [`quotientRatio`](../Moduli.lean/18-quotientRatio.md#frag-f84d8140) · `src/New/Determinant/Chain/Moduli.lean`
 - [`isRamifiedRatio_quotientRatio`](../Moduli.lean/20-isRamifiedRatio_quotientRatio.md#frag-027812b1) · `src/New/Determinant/Chain/Moduli.lean`
+- [`IsRamifiedRatio.apply_one`](../Moduli.lean/15-IsRamifiedRatio.nonneg-and-1-more.md#frag-162634b7) · `src/New/Determinant/Chain/Moduli.lean`
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
@@ -72,7 +75,7 @@ lemma isRamifiedRatio_of_mem_sigma {ij : Σ _ : ℕ, ℕ}
   obtain ⟨h_lt, h_le⟩ : ij.1 < ij.2 ∧ ij.2 ≤ D.m := mem_Ioc.1 (mem_sigma.1 hij).2
   exact isRamifiedRatio_quotientRatio h_lt h_le
 ```
-<sub>`frag:219d6eab` · L265–274 · uses [`IsRamifiedRatio`](../Moduli.lean/13-IsRamifiedRatio.md#frag-3fe065e2), [`quotientRatio`](../Moduli.lean/18-quotientRatio.md#frag-f84d8140), [`isRamifiedRatio_quotientRatio`](../Moduli.lean/20-isRamifiedRatio_quotientRatio.md#frag-027812b1)</sub>
+<sub>`frag:219d6eab` · L265–274 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsRamifiedRatio`](../Moduli.lean/13-IsRamifiedRatio.md#frag-3fe065e2), [`quotientRatio`](../Moduli.lean/18-quotientRatio.md#frag-f84d8140), [`isRamifiedRatio_quotientRatio`](../Moduli.lean/20-isRamifiedRatio_quotientRatio.md#frag-027812b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +124,7 @@ lemma prod_quotientRatio_one :
   rw [prod_sigma']
   exact prod_eq_one fun x hx ↦ (D.isRamifiedRatio_of_mem_sigma hx).apply_one
 ```
-<sub>`frag:d229f51d` · L282–287 · uses [`quotientRatio`](../Moduli.lean/18-quotientRatio.md#frag-f84d8140), [`isRamifiedRatio_of_mem_sigma`](#frag-219d6eab)</sub>
+<sub>`frag:d229f51d` · L282–287 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`quotientRatio`](../Moduli.lean/18-quotientRatio.md#frag-f84d8140), [`isRamifiedRatio_of_mem_sigma`](#frag-219d6eab), [`IsRamifiedRatio.apply_one`](../Moduli.lean/15-IsRamifiedRatio.nonneg-and-1-more.md#frag-162634b7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -147,7 +150,7 @@ lemma prod_quotientRatio_nonneg (ϑ : D.MFoldTwist) :
   rw [prod_sigma']
   exact prod_nonneg fun x hx ↦ (D.isRamifiedRatio_of_mem_sigma hx).nonneg ϑ
 ```
-<sub>`frag:59cd1e01` · L290–295 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`quotientRatio`](../Moduli.lean/18-quotientRatio.md#frag-f84d8140), [`isRamifiedRatio_of_mem_sigma`](#frag-219d6eab)</sub>
+<sub>`frag:59cd1e01` · L290–295 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`quotientRatio`](../Moduli.lean/18-quotientRatio.md#frag-f84d8140), [`isRamifiedRatio_of_mem_sigma`](#frag-219d6eab)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

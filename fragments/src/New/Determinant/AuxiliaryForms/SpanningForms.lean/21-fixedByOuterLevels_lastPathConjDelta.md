@@ -38,8 +38,15 @@ content_hash: 6b32b1fcc718
 
 **Depends on:**
 - [`gridLevelForms`](../PathData.lean/14-levelIndex-and-1-more.md#frag-d20fb086) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FixedByOuterLevels`](../LastPath.lean/27-lastPathKernel-and-4-more.md#frag-48cc2137) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`lastPathConjDelta`, `lastPathDelta`](19-lastPathDelta-and-1-more.md#frag-540087c8)
+- [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`DualVector`](13-DualVector-and-1-more.md#frag-ce061f77)
 - [`lastPathLevel`](../LastPath.lean/24-lastPathLevel.md#frag-38fec8f9) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`levelY`](../../../UpperBound/Objects/Rows.lean/21-levelY.md#frag-3dee62af) · `src/New/UpperBound/Objects/Rows.lean`
 - [`gridModulus`, `gridLevelGen`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
@@ -54,6 +61,8 @@ content_hash: 6b32b1fcc718
 - [`lastPathToAlgForm_lastPathConjDelta`](20-lastPathToAlgForm_lastPathConjDelta.md#frag-173f4c7c)
 - [`levelSpace_anti`](../../../../Lib/Adelic/Hecke/Basic.lean/14-heckeFun_eq_sum_toFinset-and-2-more.md#frag-0edd7c92) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`lastPathLevel_le_principalLevel`](../LastPath.lean/25-lastPathLevel_le_principalLevel.md#frag-682c1479) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`algFormEquiv`](../../../../Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/14-algFormEquiv.md#frag-24f59101) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
 
 **Used by:**
 - [`exists_lowerChain_integral_and_weylNormSq_le`](26-exists_lowerChain_integral_and_weylNormSq_le.md#frag-0f4792eb)
@@ -77,7 +86,7 @@ part of that modulus that does not depend on `ϑ`. -/
 lemma fixedByOuterLevels_lastPathConjDelta (φ : D.gridLevelForms D.m) :
     FixedByOuterLevels ϑ fun z : Bool ↦ z.rec (lastPathConjDelta ϑ x v) φ.val := by
 ```
-<sub>`frag:ec516b1c` · L560–567 · uses [`gridLevelForms`](../PathData.lean/14-levelIndex-and-1-more.md#frag-d20fb086), [`FixedByOuterLevels`](../LastPath.lean/27-lastPathKernel-and-4-more.md#frag-48cc2137), [`lastPathConjDelta`](19-lastPathDelta-and-1-more.md#frag-540087c8)</sub>
+<sub>`frag:ec516b1c` · L560–567 · uses [`gridLevelForms`](../PathData.lean/14-levelIndex-and-1-more.md#frag-d20fb086), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FixedByOuterLevels`](../LastPath.lean/27-lastPathKernel-and-4-more.md#frag-48cc2137), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`lastPathConjDelta`](19-lastPathDelta-and-1-more.md#frag-540087c8), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +124,7 @@ TODO(agent): one line saying what this block is.
     rw [← h_symm]
     exact levelSpace_anti (lastPathLevel_le_principalLevel ϑ true 0) (e.symm φ).2
 ```
-<sub>`frag:0f4ca6eb` · L569–586 · uses [`lastPathLevel`](../LastPath.lean/24-lastPathLevel.md#frag-38fec8f9), [`levelY`](../../../UpperBound/Objects/Rows.lean/21-levelY.md#frag-3dee62af), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`levelPlaces`](../../../UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849), [`Rows.places_levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/05-Rows.places_levelModulus.md#frag-f925f74f), [`Rows.modulusResidue`](../../../../Lib/Weil/DualPair/KernelDecay.lean/15-Rows.modulusResidue.md#frag-aea2eee4), [`gridSpace`](../PathData.lean/09-gridSpace.md#frag-0b41185d), [`isHCParam_lastPathColumns`](../LastPath.lean/13-isLiftWeight_lastPathColumns-and-2-more.md#frag-e3b15734) +9 more</sub>
+<sub>`frag:0f4ca6eb` · L569–586 · uses [`lastPathLevel`](../LastPath.lean/24-lastPathLevel.md#frag-38fec8f9), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`levelY`](../../../UpperBound/Objects/Rows.lean/21-levelY.md#frag-3dee62af), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`levelPlaces`](../../../UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849), [`Rows.places_levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/05-Rows.places_levelModulus.md#frag-f925f74f) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: bf29b7721caf
 
 **Depends on:**
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`numberedRoots`](../../HeckeTower/HeckeData.lean/15-numberedRoots.md#frag-485b1741) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`localTerm`](../../HeckeTower/HeckeData.lean/29-localTerm.md#frag-d026c7ce) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`ballEnd`](23-fibreEnd-and-1-more.md#frag-53a81ab9)
@@ -74,7 +75,7 @@ private lemma eval_localTerm_eq_mul_det {ν : ℕ} {z : GL D.Index E} {j : D.Ind
     (localTerm α z.val.charpoly j).eval t =
       (localTerm α z.val.charpoly j).eval 0 * LinearMap.det (1 - t • ballEnd μ N z α) := by
 ```
-<sub>`frag:539943af` · L889–901 · uses [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`numberedRoots`](../../HeckeTower/HeckeData.lean/15-numberedRoots.md#frag-485b1741), [`localTerm`](../../HeckeTower/HeckeData.lean/29-localTerm.md#frag-d026c7ce), [`ballEnd`](23-fibreEnd-and-1-more.md#frag-53a81ab9)</sub>
+<sub>`frag:539943af` · L889–901 · uses [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`numberedRoots`](../../HeckeTower/HeckeData.lean/15-numberedRoots.md#frag-485b1741), [`localTerm`](../../HeckeTower/HeckeData.lean/29-localTerm.md#frag-d026c7ce), [`ballEnd`](23-fibreEnd-and-1-more.md#frag-53a81ab9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

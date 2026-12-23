@@ -38,6 +38,8 @@ content_hash: 8b365aa5be9f
 
 **Depends on:**
 - [`Classes`](03-M-and-9-more.md#frag-3f23a102)
+- [`Filling`](02-Filling.md#frag-3ff070d0)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`classUnipotent`](13-translateByClassReps-and-5-more.md#frag-ff2f6d89)
 - [`ratToInf`, `latticeBasis`, `classRep`, `ratToFin`](12-latticeBasis-and-9-more.md#frag-eca86254)
@@ -74,7 +76,7 @@ lemma finite_classUnipotent_inter_compact (c : S.Classes) {m : Type*} [Finite m]
     (C ∩ Set.range fun (u : S.classUnipotent c) (v : InfinitePlace E) ↦
       (S.ratToInf u v).val.val.submatrix f f).Finite := by
 ```
-<sub>`frag:3d5f4a4e` · L636–645 · uses [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`classUnipotent`](13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`ratToInf`](12-latticeBasis-and-9-more.md#frag-eca86254)</sub>
+<sub>`frag:3d5f4a4e` · L636–645 · uses [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`classUnipotent`](13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`ratToInf`](12-latticeBasis-and-9-more.md#frag-eca86254)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +118,7 @@ TODO(agent): one line saying what this block is.
     simp [entry, z, hk_eq, coe_ratToFin, mul_assoc, Prod.ext_iff, funext_iff]
   exact ⟨u.val (f i) (f j), ⟨(z, k.val.val), ⟨hu, k.2⟩, h_entry⟩, by simp⟩
 ```
-<sub>`frag:4cb299ef` · L647–668 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`basisScale`](04-reduction-and-4-more.md#frag-8deece9e), [`latticeBasis`](12-latticeBasis-and-9-more.md#frag-0b46cfef), [`classRep`](12-latticeBasis-and-9-more.md#frag-44a42a53), [`toAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) +7 more</sub>
+<sub>`frag:4cb299ef` · L647–668 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`basisScale`](04-reduction-and-4-more.md#frag-8deece9e), [`Filling`](02-Filling.md#frag-3ff070d0), [`latticeBasis`](12-latticeBasis-and-9-more.md#frag-0b46cfef), [`classRep`](12-latticeBasis-and-9-more.md#frag-44a42a53) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

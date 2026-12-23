@@ -111,7 +111,7 @@ def transposedLiftY (ϑ : D.TameChar) (j : ℕ) : D.ConjFormY (j + 1) →ₗ[ℂ
     (star (typeKernel (D.paramY (j + 1)) (D.signsY (j + 1))))
     (star (typeKernel (D.paramY j) (D.signsY j))) (datumY ϑ j)
 ```
-<sub>`frag:25a3f8ca` · L179–184 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`ConjFormY`](#frag-0ed80545), [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae), [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af), [`formLift`](../../../../Lib/Weil/Lift.lean/26-formLift-and-2-more.md#frag-f13ab5cd), [`thetaKernelY`](../../Objects/Rows.lean/23-LevelReductionsY-and-3-more.md#frag-9f52c575), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`paramY`](../../Objects/Parameters.lean/10-signsY-and-3-more.md#frag-52b6087d) +2 more</sub>
+<sub>`frag:25a3f8ca` · L179–184 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ConjFormY`](#frag-0ed80545), [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae), [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af), [`formLift`](../../../../Lib/Weil/Lift.lean/26-formLift-and-2-more.md#frag-f13ab5cd), [`thetaKernelY`](../../Objects/Rows.lean/23-LevelReductionsY-and-3-more.md#frag-9f52c575) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

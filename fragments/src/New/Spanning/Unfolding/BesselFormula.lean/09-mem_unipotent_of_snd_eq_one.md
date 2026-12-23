@@ -38,6 +38,13 @@ content_hash: 32e5d80cfd83
 
 **Depends on:**
 - [`Fits`](../PoincareSeries.lean/02-Fits.md#frag-0d753256) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`adelicToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-2c007fbb) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`adelicEquiv`](../PoincareSeries.lean/05-ratEquiv-and-1-more.md#frag-2330e45a) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
@@ -45,7 +52,6 @@ content_hash: 32e5d80cfd83
 - [`mem_unipotent_iff_mem_besselU`](../PoincareSeries.lean/42-mem_unipotent_iff_mem_besselU.md#frag-22ad1bc2) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 - [`mem_besselU`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-aff91f5c) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`basisScale`](../Setup.lean/04-reduction-and-4-more.md#frag-8deece9e) · `src/New/Spanning/Unfolding/Setup.lean`
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`adelicToInf_apply`](../Setup.lean/21-adelicToInf_apply-and-2-more.md#frag-240a1b91) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`ratCoordMatrixFin`](../../../../Lib/Weil/Periods/Grading.lean/40-ratCoordMatrixFin.md#frag-48fe2e54) · `src/Lib/Weil/Periods/Grading.lean`
 - [`ratCoordMatrixFin_snd`](../../../../Lib/Weil/Periods/Grading.lean/41-ratCoordMatrix_eq-and-1-more.md#frag-3e1a3dd7) · `src/Lib/Weil/Periods/Grading.lean`
@@ -72,7 +78,7 @@ lemma mem_unipotent_of_snd_eq_one (h : S.Fits V l kw Y η) {g : New.G E ε} (h_f
     (h_inf : ∀ v : InfinitePlace E, S.adelicToInf (h.adelicEquiv g) v ∈ besselU) :
     g ∈ Y.unipotent := by
 ```
-<sub>`frag:35c3dea9` · L131–138 · uses [`Fits`](../PoincareSeries.lean/02-Fits.md#frag-0d753256), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`adelicToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-2c007fbb), [`adelicEquiv`](../PoincareSeries.lean/05-ratEquiv-and-1-more.md#frag-2330e45a), [`unipotent`](../../../../Lib/Weil/Periods/Grading.lean/06-unipotent.md#frag-2b9ea3db)</sub>
+<sub>`frag:35c3dea9` · L131–138 · uses [`Fits`](../PoincareSeries.lean/02-Fits.md#frag-0d753256), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +111,7 @@ TODO(agent): one line saying what this block is.
       (congrFun₂ (V.ratCoordMatrixFin_snd g) a b).symm
     simp [h_matrix, h_fin, Space.ratCoordMatrixFin, one_apply, apply_ite]
 ```
-<sub>`frag:9d278734` · L140–152 · uses [`mem_unipotent_iff_mem_besselU`](../PoincareSeries.lean/42-mem_unipotent_iff_mem_besselU.md#frag-22ad1bc2), [`mem_besselU`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-aff91f5c), [`adelicEquiv`](../PoincareSeries.lean/05-ratEquiv-and-1-more.md#frag-2330e45a), [`basisScale`](../Setup.lean/04-reduction-and-4-more.md#frag-8deece9e), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`adelicToInf_apply`](../Setup.lean/21-adelicToInf_apply-and-2-more.md#frag-240a1b91), [`ratCoordMatrixFin`](../../../../Lib/Weil/Periods/Grading.lean/40-ratCoordMatrixFin.md#frag-48fe2e54), [`ratCoordMatrixFin_snd`](../../../../Lib/Weil/Periods/Grading.lean/41-ratCoordMatrix_eq-and-1-more.md#frag-3e1a3dd7)</sub>
+<sub>`frag:9d278734` · L140–152 · uses [`mem_unipotent_iff_mem_besselU`](../PoincareSeries.lean/42-mem_unipotent_iff_mem_besselU.md#frag-22ad1bc2), [`mem_besselU`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-aff91f5c), [`adelicEquiv`](../PoincareSeries.lean/05-ratEquiv-and-1-more.md#frag-2330e45a), [`basisScale`](../Setup.lean/04-reduction-and-4-more.md#frag-8deece9e), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`adelicToInf_apply`](../Setup.lean/21-adelicToInf_apply-and-2-more.md#frag-240a1b91) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

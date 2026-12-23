@@ -37,6 +37,7 @@ content_hash: 6bd2f1a45446
 **Source:** [`src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean` L142–158](../../../../../../src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean#L142-L158) · **File overview:** [FinitePlaceDensity.lean](README.md)
 
 **Depends on:**
+- [`IntegralPlace`](02-IntegralPlace.md#frag-6b7ab891)
 - [`integers`](03-integers.md#frag-6a44d18c)
 - [`skewPart`](../../../General/Measure/QuadricDisintegration.lean/04-skewPart-and-4-more.md#frag-68df0977) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`map_skewMeasure_mul_unit`](../../../General/Measure/QuadricDisintegration.lean/20-map_skewMeasure_mul_unit.md#frag-53f2a679) · `src/Lib/General/Measure/QuadricDisintegration.lean`
@@ -61,7 +62,7 @@ TODO(agent): one line saying what this block is.
 lemma skewMeasure_setOf_mul_mem (u : Aˣ) (h : star u.val = u) :
     P.skewMeasure {b : skewAdjoint A | u * b.val ∈ integers} = (P.modulus u ^ (2⁻¹ : ℝ))⁻¹ := by
 ```
-<sub>`frag:fe11ebcd` · L142–145 · uses [`integers`](03-integers.md#frag-6a44d18c)</sub>
+<sub>`frag:fe11ebcd` · L142–145 · uses [`IntegralPlace`](02-IntegralPlace.md#frag-6b7ab891), [`integers`](03-integers.md#frag-6a44d18c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ TODO(agent): one line saying what this block is.
   simpa only [preimage, mem_ofPred_eq, SetLike.mem_coe, h_part, Measure.smul_apply,
     skewMeasure_setOf_mem, smul_eq_mul, mul_one] using h_scale
 ```
-<sub>`frag:dcc7af4d` · L147–158 · uses [`skewPart`](../../../General/Measure/QuadricDisintegration.lean/04-skewPart-and-4-more.md#frag-68df0977), [`integers`](03-integers.md#frag-6a44d18c), [`map_skewMeasure_mul_unit`](../../../General/Measure/QuadricDisintegration.lean/20-map_skewMeasure_mul_unit.md#frag-53f2a679)</sub>
+<sub>`frag:dcc7af4d` · L147–158 · uses [`IntegralPlace`](02-IntegralPlace.md#frag-6b7ab891), [`skewPart`](../../../General/Measure/QuadricDisintegration.lean/04-skewPart-and-4-more.md#frag-68df0977), [`integers`](03-integers.md#frag-6a44d18c), [`map_skewMeasure_mul_unit`](../../../General/Measure/QuadricDisintegration.lean/20-map_skewMeasure_mul_unit.md#frag-53f2a679)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

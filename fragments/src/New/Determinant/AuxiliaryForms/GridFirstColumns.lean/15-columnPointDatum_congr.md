@@ -37,6 +37,8 @@ content_hash: 374f02b65565
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`columnEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-92bbd00a) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`columnPointDatum`](14-edgePointDatum-and-2-more.md#frag-d46970d6)
@@ -63,7 +65,7 @@ lemma columnPointDatum_congr {ϑ : D.MFoldTwist} {z : Bool} {b : ℕ} {S S' : Ed
     columnPointDatum z b S = columnPointDatum z b S' :=
   prod_congr rfl fun i hi ↦ by rw [hS i hi]
 ```
-<sub>`frag:8fc81056` · L440–445 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`columnEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-92bbd00a), [`columnPointDatum`](14-edgePointDatum-and-2-more.md#frag-d46970d6)</sub>
+<sub>`frag:8fc81056` · L440–445 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`columnEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-92bbd00a), [`columnPointDatum`](14-edgePointDatum-and-2-more.md#frag-d46970d6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

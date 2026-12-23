@@ -41,6 +41,7 @@ content_hash: ead93ee8c6be
 - [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`PadicTest`](../../../PadicComparison/Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`tilt`](../../../PadicComparison/Descent/TestCategory.lean/17-tilt.md#frag-cedda30f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`isPerfectTorsionFree_tilt`](../../../PadicComparison/Descent/TestCovers.lean/08-isPerfectTorsionFree_tilt.md#frag-817f6dde) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 
 **Used by:**
 - [`exists_perfection_quotient`](10-exists_perfection_quotient.md#frag-54ddd603)
@@ -57,12 +58,12 @@ content_hash: ead93ee8c6be
 - [`exists_repr_cech`](../../../PadicComparison/Descent/AlmostDescent.lean/15-exists_repr_cech.md#frag-e4c72795) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`relFreeAbOfHom`](../../../PadicComparison/Descent/AlmostDescent.lean/16-relFreeAbOfHom.md#frag-a60fdcda) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`one_tmul_eq_zero_of_tensorPush`](../../../PadicComparison/Descent/AlmostDescent.lean/17-one_tmul_eq_zero_of_tensorPush.md#frag-c96534dc) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`perfectAlmostCoeff`](../../../PadicComparison/Descent/AlmostDescent.lean/18-instance-priority-and-2-more.md#frag-3b6121a8) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`instance (priority`, `instance [Algebra V S] : IsScalarTower V S a.obj`, `perfectAlmostCoeff`](../../../PadicComparison/Descent/AlmostDescent.lean/18-instance-priority-and-2-more.md#frag-3e925bad) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`exists_tensorPush_ne_zero_of_isChain`](../../../PadicComparison/Descent/AlmostDescent.lean/19-exists_tensorPush_ne_zero_of_isChain.md#frag-b9816f77) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`exists_maximal_tensorPush_ne_zero`](../../../PadicComparison/Descent/AlmostDescent.lean/20-exists_maximal_tensorPush_ne_zero.md#frag-f3d59549) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`exists_perfect_valuationRing_factor`](../../../PadicComparison/Descent/AlmostDescent.lean/21-exists_perfect_valuationRing_factor.md#frag-3ae5e011) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`tensorPush_quotient_ne_zero`](../../../PadicComparison/Descent/AlmostDescent.lean/22-tensorPush_quotient_ne_zero.md#frag-2c83a7ff) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`faithfullyFlat_descent`](../../../PadicComparison/Descent/AlmostDescent.lean/23-faithfullyFlat_descent.md#frag-fb5922f4) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`tensorPush_quotient_ne_zero`](../../../PadicComparison/Descent/AlmostDescent.lean/22-tensorPush_quotient_ne_zero.md#frag-92ead70e) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`faithfullyFlat_descent`](../../../PadicComparison/Descent/AlmostDescent.lean/23-faithfullyFlat_descent.md#frag-565cf2a5) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`perfectAlgAlong`](../../../PadicComparison/Descent/AlmostDescent.lean/24-perfectAlgAlong.md#frag-77b665fe) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`exists_tensorPush_ne_zero_and_dvd_total`](../../../PadicComparison/Descent/AlmostDescent.lean/25-exists_tensorPush_ne_zero_and_dvd_total.md#frag-2d844634) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`isCover_reprMap_of_forall_subsingleton`](../../../PadicComparison/Descent/AlmostDescent.lean/26-isCover_reprMap_of_forall_subsingleton.md#frag-3e23e50a) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
@@ -196,7 +197,7 @@ TODO(agent): one line saying what this block is.
 def PadicTest.perfectTilt : PadicTest ⥤ PerfectAlg OFlat :=
   ObjectProperty.lift _ tilt fun c ↦ c.isPerfectTorsionFree_tilt.1
 ```
-<sub>`frag:6e284209` · L102–104 · uses [`PadicTest`](../../../PadicComparison/Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`PerfectAlg`](#frag-3be37a01), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`tilt`](../../../PadicComparison/Descent/TestCategory.lean/17-tilt.md#frag-cedda30f)</sub>
+<sub>`frag:6e284209` · L102–104 · uses [`PadicTest`](../../../PadicComparison/Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`PerfectAlg`](#frag-3be37a01), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`tilt`](../../../PadicComparison/Descent/TestCategory.lean/17-tilt.md#frag-cedda30f), [`isPerfectTorsionFree_tilt`](../../../PadicComparison/Descent/TestCovers.lean/08-isPerfectTorsionFree_tilt.md#frag-817f6dde)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

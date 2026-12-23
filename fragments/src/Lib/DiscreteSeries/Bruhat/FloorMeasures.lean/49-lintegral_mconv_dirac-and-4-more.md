@@ -42,6 +42,8 @@ content_hash: 579563ace227
 
 **Depends on:**
 - [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`mconv_comm_of_ae`](51-mconv_comm_of_ae.md#frag-78137b30)
@@ -89,7 +91,7 @@ lemma lintegral_mconv_dirac (f : T.G → ℝ≥0∞) :
     lintegral (μ ∗ₘ dirac s) f = ∫⁻ x : T.G, f (x * s) ∂μ := by
   simpa [↓ mconv_dirac] using lintegral_map_equiv f (.mulRight s)
 ```
-<sub>`frag:c670aabb` · L927–931 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4)</sub>
+<sub>`frag:c670aabb` · L927–931 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +114,7 @@ lemma lintegral_dirac_mconv (f : T.G → ℝ≥0∞) (s : T.G) :
     lintegral (dirac s ∗ₘ μ) f = ∫⁻ x : T.G, f (s * x) ∂μ := by
   simpa [↓ dirac_mconv] using lintegral_map_equiv f (.mulLeft s)
 ```
-<sub>`frag:cedc4bf0` · L934–936 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4)</sub>
+<sub>`frag:cedc4bf0` · L934–936 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -138,7 +140,7 @@ lemma lintegral_eq_of_dirac_mconv_eq {t : T.G} (h : dirac s ∗ₘ μ = μ ∗�
   simpa [↓lintegral_dirac_mconv, ↓lintegral_mconv_dirac, mul_assoc] using
     congrArg (lintegral · fun x : T.G ↦ f (s⁻¹ * x)) h
 ```
-<sub>`frag:c9a91ee1` · L939–944 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`lintegral_dirac_mconv`](#frag-cedc4bf0), [`lintegral_mconv_dirac`](#frag-c670aabb)</sub>
+<sub>`frag:c9a91ee1` · L939–944 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`lintegral_dirac_mconv`](#frag-cedc4bf0), [`lintegral_mconv_dirac`](#frag-c670aabb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -162,7 +164,7 @@ lemma lintegral_mconv_symm (hf : Measurable f) :
     lintegral (μ ∗ₘ ν) f = ∫⁻ y : T.G, ∫⁻ x : T.G, f (x * y) ∂μ ∂ν :=
   (lintegral_mconv hf).trans (lintegral_lintegral_swap (by fun_prop))
 ```
-<sub>`frag:c3a0a570` · L947–950 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4)</sub>
+<sub>`frag:c3a0a570` · L947–950 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -186,7 +188,7 @@ lemma mconv_apply_eq_lintegral {Y : Set T.G} (hY : MeasurableSet Y) :
     (μ ∗ₘ ν) Y = ∫⁻ y : T.G, μ {x : T.G | x * y ∈ Y} ∂ν :=
   (map_apply measurable_mul hY).trans (prod_apply_symm (measurable_mul hY))
 ```
-<sub>`frag:e6ad0dea` · L953–956 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4)</sub>
+<sub>`frag:e6ad0dea` · L953–956 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

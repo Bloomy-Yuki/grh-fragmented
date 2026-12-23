@@ -53,6 +53,7 @@ content_hash: 4ab52bca1660
 - [`norm_omega_le`](../../Construction/AdelicRepresentation.lean/19-norm_omega_le-and-2-more.md#frag-37d6ffb3) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`norm_realMultiplier_le`](../../Fock/Basic.lean/10-norm_realMultiplier_le.md#frag-2224b536) · `src/Lib/Weil/Fock/Basic.lean`
 - [`norm_pairHom_le`](../../Fock/OscillatorPair.lean/14-norm_pairHom_le.md#frag-1345e134) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`exists_norm_le_of_isCompact`](02-exists_norm_le_of_isCompact.md#frag-f8bbd3dd)
 
 **Used by:**
 - [`_root_.New.exists_mem_norm_pairWeil_le_mul_height_pow`](../ThetaIntegrals.lean/04-_root_.New.exists_mem_norm_pairWeil_le_mul_height_pow.md#frag-5dce75e6) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
@@ -123,7 +124,7 @@ TODO(agent): one line saying what this block is.
 
 end New.ThetaKernel
 ```
-<sub>`frag:4866052a` · L269–288 · uses [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`pairThetaKer`](../WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`G.onHom`](../Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551), [`pairChar`](../Defs.lean/10-pairChar-and-2-more.md#frag-47e4c745), [`pairChar_apply`](../WeilAction.lean/11-pairChar_apply-and-2-more.md#frag-ec5d7c6c), [`weilMultiplier`](../../Construction/AdelicRepresentation.lean/06-weilMultiplier-and-3-more.md#frag-60659bd4), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +7 more</sub>
+<sub>`frag:4866052a` · L269–288 · uses [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`pairThetaKer`](../WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`G.onHom`](../Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551), [`pairChar`](../Defs.lean/10-pairChar-and-2-more.md#frag-47e4c745), [`pairChar_apply`](../WeilAction.lean/11-pairChar_apply-and-2-more.md#frag-ec5d7c6c), [`weilMultiplier`](../../Construction/AdelicRepresentation.lean/06-weilMultiplier-and-3-more.md#frag-60659bd4), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

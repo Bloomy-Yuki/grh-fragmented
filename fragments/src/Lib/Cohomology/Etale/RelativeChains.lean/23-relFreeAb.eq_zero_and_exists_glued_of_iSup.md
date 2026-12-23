@@ -50,6 +50,7 @@ content_hash: ae69b0f1c97b
 - [`excision`](19-excision.md#frag-4541c7f7)
 - [`map_comp`](../Basic.lean/33-map_id-and-2-more.md#frag-e1588403) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`homOfLe_comp_homOfLe`](22-homOfLe_comp_homOfLe.md#frag-b2a785e8)
+- [`exists_preimage`](../../../General/Algebra/LongExactSequences.lean/16-exists_preimage.md#frag-bc10bd5c) · `src/Lib/General/Algebra/LongExactSequences.lean`
 - [`contravariant`](../../../General/Algebra/LongExactSequences.lean/11-contravariant.md#frag-751c2904) · `src/Lib/General/Algebra/LongExactSequences.lean`
 
 **Used by:**
@@ -155,7 +156,7 @@ TODO(agent): one line saying what this block is.
       | zero => exact hz
       | succ i => simpa [homOfLe_comp_homOfLe] using (H.map_comp ..).trans (hy i)
 ```
-<sub>`frag:834dd891` · L436–488 · uses [`H.subsingleton_of_id_eq_zero`](../BijectiveComparisons.lean/18-IsClosedClass.iff_of_isIso-and-1-more.md#frag-32150de6), [`relFreeAb.hom_ext`](../Basic.lean/61-relFreeAb.hom_ext.md#frag-547820d6), [`Comparison.pull_hom_contravariant`](../../../General/Algebra/LongExactSequences.lean/22-Comparison.pull_hom_contravariant.md#frag-1259dd5a), [`relFreeAb.shortExact_restrict_of_inf_eq`](21-relFreeAb.shortExact_restrict_of_inf_eq.md#frag-60e0d569), [`relFreeAb.restrict`](20-relFreeAb.restrict.md#frag-2701c177), [`map`](15-map.md#frag-239ea9df), [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`excision`](19-excision.md#frag-4541c7f7) +3 more</sub>
+<sub>`frag:834dd891` · L436–488 · uses [`H.subsingleton_of_id_eq_zero`](../BijectiveComparisons.lean/18-IsClosedClass.iff_of_isIso-and-1-more.md#frag-32150de6), [`relFreeAb.hom_ext`](../Basic.lean/61-relFreeAb.hom_ext.md#frag-547820d6), [`Comparison.pull_hom_contravariant`](../../../General/Algebra/LongExactSequences.lean/22-Comparison.pull_hom_contravariant.md#frag-1259dd5a), [`relFreeAb.shortExact_restrict_of_inf_eq`](21-relFreeAb.shortExact_restrict_of_inf_eq.md#frag-60e0d569), [`relFreeAb.restrict`](20-relFreeAb.restrict.md#frag-2701c177), [`map`](15-map.md#frag-239ea9df), [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`excision`](19-excision.md#frag-4541c7f7) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

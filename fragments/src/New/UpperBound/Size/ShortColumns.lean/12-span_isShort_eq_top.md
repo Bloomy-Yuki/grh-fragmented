@@ -41,7 +41,7 @@ content_hash: f923e1bb7b9f
 - [`classAut`, `levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`boxes`](../../../../Lib/Weil/Construction/ThetaJets.lean/04-boxes.md#frag-10bbc520) · `src/Lib/Weil/Construction/ThetaJets.lean`
-- [`algFormRep`, `weylGauge`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`algFormRep`, `weylGauge`, `Space.weightRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`IsShort`](05-IsShort.md#frag-774220ca)
 - [`freeLevelEquiv`](../../../../Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean/19-freeLevelEquiv.md#frag-88a998f3) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 - [`WeylIndexFamily`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771) · `src/Lib/GLn/SchurModule/Basic.lean`
@@ -183,7 +183,7 @@ TODO(agent): one line saying what this block is.
   rw [← LinearMap.zero_comp (A (.id _)).mulVecLin, LinearMap.cancel_right h_surj] at h_zero
   exact (Quotient.mk_eq_zero _).1 (LinearMap.congr_fun h_zero _)
 ```
-<sub>`frag:7037d9ae` · L404–458 · uses [`freeLevelEquiv`](../../../../Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean/19-freeLevelEquiv.md#frag-88a998f3), [`WeylIndexFamily`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771), [`weightEmbedding`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/36-weightEmbedding.md#frag-477d6024), [`New.weylRep`](../../../../Lib/GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152), [`weylEval`](../../../../Lib/GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-03f1f035), [`weylRep_map`](../../../../Lib/GLn/SchurModule/SchurNorm.lean/09-weylRep_map.md#frag-544f5124), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`weylGauge`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041) +11 more</sub>
+<sub>`frag:7037d9ae` · L404–458 · uses [`freeLevelEquiv`](../../../../Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean/19-freeLevelEquiv.md#frag-88a998f3), [`WeylIndexFamily`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771), [`weightEmbedding`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/36-weightEmbedding.md#frag-477d6024), [`New.weylRep`](../../../../Lib/GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152), [`weylEval`](../../../../Lib/GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-03f1f035), [`weylRep_map`](../../../../Lib/GLn/SchurModule/SchurNorm.lean/09-weylRep_map.md#frag-544f5124), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`weylGauge`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

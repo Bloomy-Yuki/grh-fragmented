@@ -36,6 +36,8 @@ content_hash: 590e5dc92462
 **Source:** [`src/New/Determinant/AuxiliaryForms/Turns.lean` L666–684](../../../../../../src/New/Determinant/AuxiliaryForms/Turns.lean#L666-L684) · **File overview:** [Turns.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`untwistedLiftChar`](../../../Reduction/Data/LevelAndTwists.lean/19-instance-Coe-D.Twist-D.TameChar-and-2-more.md#frag-9380a914) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -81,7 +83,7 @@ noncomputable def squarePair (ha : a < D.m) (hb : b < D.m) : D.CriticalPair wher
     simp only [Pi.add_apply]
     grind [liftWeight_le_two_mul_b]
 ```
-<sub>`frag:611c0c83` · L666–684 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`untwistedLiftChar`](../../../Reduction/Data/LevelAndTwists.lean/19-instance-Coe-D.Twist-D.TameChar-and-2-more.md#frag-9380a914), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`chiMLocal`](../../../Derivatives/Field/ChosenPlaces.lean/09-chiMLocal.md#frag-04eedf07), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`untwistedLiftChar_hasWeight`](../../../Reduction/Data/LevelAndTwists.lean/20-untwistedLiftChar_hasWeight.md#frag-c331f1da), [`liftWeight_le_two_mul_b`](../../../Reduction/Data/LevelAndTwists.lean/07-liftWeight_le_weight_add-and-1-more.md#frag-910b283b)</sub>
+<sub>`frag:611c0c83` · L666–684 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`untwistedLiftChar`](../../../Reduction/Data/LevelAndTwists.lean/19-instance-Coe-D.Twist-D.TameChar-and-2-more.md#frag-9380a914), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`chiMLocal`](../../../Derivatives/Field/ChosenPlaces.lean/09-chiMLocal.md#frag-04eedf07), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`untwistedLiftChar_hasWeight`](../../../Reduction/Data/LevelAndTwists.lean/20-untwistedLiftChar_hasWeight.md#frag-c331f1da) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

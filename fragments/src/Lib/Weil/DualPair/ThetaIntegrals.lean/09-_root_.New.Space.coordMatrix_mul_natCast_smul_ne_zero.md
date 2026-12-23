@@ -43,6 +43,7 @@ content_hash: 1cb02dd04b33
 - [`HasLeftInv`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`vecToMatrix`](../Defs.lean/02-homSigns-and-2-more.md#frag-1761b970) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Space.coordMatrix`](../ShortIsotropicVectors.lean/02-Space.coordMatrix.md#frag-7f08aaad) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`isUnit_natCast_finAdele`](../../../Adelic/Adeles/Basic.lean/50-algebraMap_mem_O-and-2-more.md#frag-a1e2ef81) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Space.coordMatrix_mul_ne_zero`](../ShortIsotropicVectors.lean/04-Space.coordMatrix_mul_ne_zero.md#frag-a6f11571) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
 
@@ -76,7 +77,7 @@ lemma _root_.New.Space.coordMatrix_mul_natCast_smul_ne_zero {q : Type} [Fintype 
   rw [h_smul, Matrix.mul_smul, Matrix.mul_smul, Ne, (isUnit_natCast_finAdele hd).smul_eq_zero]
   simpa using T.coordMatrix_mul_ne_zero hx 1 hy
 ```
-<sub>`frag:ad3af3db` · L220–235 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`HasLeftInv`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`vecToMatrix`](../Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`Space.coordMatrix`](../ShortIsotropicVectors.lean/02-Space.coordMatrix.md#frag-7f08aaad), [`isUnit_natCast_finAdele`](../../../Adelic/Adeles/Basic.lean/50-algebraMap_mem_O-and-2-more.md#frag-a1e2ef81), [`Space.coordMatrix_mul_ne_zero`](../ShortIsotropicVectors.lean/04-Space.coordMatrix_mul_ne_zero.md#frag-a6f11571)</sub>
+<sub>`frag:ad3af3db` · L220–235 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`HasLeftInv`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`vecToMatrix`](../Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`Space.coordMatrix`](../ShortIsotropicVectors.lean/02-Space.coordMatrix.md#frag-7f08aaad), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`isUnit_natCast_finAdele`](../../../Adelic/Adeles/Basic.lean/50-algebraMap_mem_O-and-2-more.md#frag-a1e2ef81) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

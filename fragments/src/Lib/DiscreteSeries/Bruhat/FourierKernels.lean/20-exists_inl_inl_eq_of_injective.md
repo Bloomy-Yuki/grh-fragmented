@@ -36,7 +36,8 @@ content_hash: cc742b27ac45
 <!-- frag:links -->
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean` L325–336](../../../../../../src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean#L325-L336) · **File overview:** [FourierKernels.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 
 **Used by:**
 - [`IsSolvedIn.fourierSqNormLe`](24-IsSolvedIn.fourierSqNormLe.md#frag-b35f0533)
@@ -64,7 +65,7 @@ lemma exists_inl_inl_eq_of_injective {η : Type} (e : (η ⊕ ι) ⊕ B ≃ κ)
   · have h_eq : (inr (inr k) : ι ⊕ (B' ⊕ B)) = inr (inl i) := h_inj hk
     exact absurd (inr_injective h_eq) inr_ne_inl
 ```
-<sub>`frag:31310391` · L325–336</sub>
+<sub>`frag:31310391` · L325–336 · uses [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

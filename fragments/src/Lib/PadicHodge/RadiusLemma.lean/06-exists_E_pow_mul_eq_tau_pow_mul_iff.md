@@ -39,6 +39,7 @@ content_hash: e7ab06d69867
 **Depends on:**
 - [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`bicommutant`](../Kisin/Bicommutant.lean/06-bicommutant.md#frag-ffb2d607) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
+- [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`E`](../Kisin/Charts.lean/20-E.md#frag-8b1e2845) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`tau`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -67,7 +68,7 @@ theorem exists_E_pow_mul_eq_tau_pow_mul_iff {m : ℕ} {a : Ainf} :
     (∃ h : ℕ, ∃ y ∈ c.bicommutant, ainfToBPlus (c.E ^ h * a) = ainfToBPlus (tau ^ m) * y) ↔
       ∃ s : c.S, a = tau ^ m * s := by
 ```
-<sub>`frag:f1ec5820` · L130–136 · uses [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`bicommutant`](../Kisin/Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`E`](../Kisin/Charts.lean/20-E.md#frag-8b1e2845), [`tau`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`S`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1)</sub>
+<sub>`frag:f1ec5820` · L130–136 · uses [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`bicommutant`](../Kisin/Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`E`](../Kisin/Charts.lean/20-E.md#frag-8b1e2845), [`tau`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`S`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ TODO(agent): one line saying what this block is.
   have hb_mem : b ∈ c.S := mem_S_of_E_pow_mul_mem_bicommutant (h := h) (by rwa [h_quotient])
   exact ⟨⟨b, hb_mem⟩, rfl⟩
 ```
-<sub>`frag:e74affa8` · L138–146 · uses [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`ainfToBPlus_mem_bicommutant`](../Kisin/Bicommutant.lean/07-mem_bicommutant_iff-and-1-more.md#frag-72576fdb), [`tau`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`tau_pow_dvd_of_dvd_E_pow_mul`](04-tau_mul_z_pow_dvd_of_dvd_E_pow_mul-and-1-more.md#frag-17fa2034), [`E`](../Kisin/Charts.lean/20-E.md#frag-8b1e2845), [`S`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`mem_S_of_E_pow_mul_mem_bicommutant`](05-mem_S_of_E_pow_mul_mem_bicommutant.md#frag-592072db)</sub>
+<sub>`frag:e74affa8` · L138–146 · uses [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`ainfToBPlus_mem_bicommutant`](../Kisin/Bicommutant.lean/07-mem_bicommutant_iff-and-1-more.md#frag-72576fdb), [`tau`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`tau_pow_dvd_of_dvd_E_pow_mul`](04-tau_mul_z_pow_dvd_of_dvd_E_pow_mul-and-1-more.md#frag-17fa2034), [`E`](../Kisin/Charts.lean/20-E.md#frag-8b1e2845), [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9), [`S`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`mem_S_of_E_pow_mul_mem_bicommutant`](05-mem_S_of_E_pow_mul_mem_bicommutant.md#frag-592072db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

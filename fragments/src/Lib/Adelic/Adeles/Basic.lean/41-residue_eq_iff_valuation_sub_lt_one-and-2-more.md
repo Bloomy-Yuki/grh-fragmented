@@ -152,7 +152,7 @@ TODO(agent): one line saying what this block is.
 lemma isOpen_v_lt (γ : WithZero (Multiplicative ℤ)) : IsOpen {x : LocField w | v x < γ} :=
   isOpen_lt continuous_v (by fun_prop)
 ```
-<sub>`frag:63e5a628` · L625–626 · uses [`LocField`](04-LocField-and-5-more.md#frag-1be7107f), [`continuous_v`](15-v_algebraMap_eq_valuation-and-5-more.md#frag-e85ef9fa)</sub>
+<sub>`frag:63e5a628` · L625–626 · uses [`LocField`](04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d), [`continuous_v`](15-v_algebraMap_eq_valuation-and-5-more.md#frag-e85ef9fa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -49,6 +49,7 @@ content_hash: b6e3e2e7fafd
 
 **Used by:**
 - [`polyKillsAt_scalarRep_cyclotomicCharIn_pow_mul`](../../../ClassField/Avatar/HeckeBaseChange.lean/19-polyKillsAt_scalarRep_cyclotomicCharIn_pow_mul.md#frag-d1ef6d86) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
+- [`GaloisRep.PolyKillsAt.of_mul_frob_pow`](../../LocalGlobal/IwahoriCompatibility.lean/04-GaloisRep.PolyKillsAt.of_mul_frob_pow.md#frag-475e9fe7) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`isWeilPair_zero_iff`](07-isWeilPair_zero_iff.md#frag-fe2fa7a2)
 - [`New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient`](../../../Shimura/Eigenspace.lean/11-New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient.md#frag-a3498b16) · `src/Lib/Shimura/Eigenspace.lean`
 <!-- /frag:links -->
@@ -123,7 +124,7 @@ TODO(agent): one line saying what this block is.
           -Metric.mem_ball,
           -AlgEquiv.smul_def]
 ```
-<sub>`frag:0d8de351` · L189–207 · uses [`Gp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`OverGp`](../../../PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`isLocalGalois_padic`](../../../ClassField/Places/DecompositionCompletion.lean/05-isLocalGalois_padic.md#frag-612e3d0a), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`denseRange_emb_padicAlgCl`](../../../ClassField/Places/DecompositionCompletion.lean/07-denseRange_emb_padicAlgCl.md#frag-14ce50d7), [`comap_apply_lt_one_iff`](../../../ClassField/Places/GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-e09b1d08)</sub>
+<sub>`frag:0d8de351` · L189–207 · uses [`PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Gp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`OverGp`](../../../PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`isLocalGalois_padic`](../../../ClassField/Places/DecompositionCompletion.lean/05-isLocalGalois_padic.md#frag-612e3d0a), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -49,6 +49,7 @@ content_hash: 3a4cf6b969f0
 - [`proIwahori`](../../../LocalGL/Iwahori/ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`iwahoriDoubleCoset`](../../../LocalGL/Iwahori/ParahoricStructure.lean/31-smoothVectors-and-3-more.md#frag-9a95b5bd) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`localNorm`](../../../Adelic/Adeles/IdeleModulus.lean/25-localNorm.md#frag-c6bd3081) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
+- [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`v_locMap_eq_of_surjective`](../../../Adelic/Adeles/Basic.lean/24-v_locMap_eq_of_surjective.md#frag-372fe9f2) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`map_mem_proIwahori_iff_of_isometry`](02-map_mem_proIwahori_iff_of_isometry-and-1-more.md#frag-cf6fe93b)
 - [`isHeckeFunction_doubleCoset`](../../../Adelic/Hecke/Basic.lean/15-isHeckeFunction_doubleCoset.md#frag-bd2a1df9) · `src/Lib/Adelic/Hecke/Basic.lean`
@@ -59,6 +60,7 @@ content_hash: 3a4cf6b969f0
 - [`map_twistedNorm`](../Defs.lean/07-map_twistedNorm.md#frag-3da732c4) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 - [`proIwahori_doubleCoset_match`](12-proIwahori_doubleCoset_match.md#frag-d15c9556)
 - [`locMap_pow_finrank_eq_one`](15-locMap_pow_finrank_eq_one.md#frag-e71b33a6)
+- [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
 - [`mem_range_locMap_of_locMap_eq_self`](16-mem_range_locMap_of_locMap_eq_self.md#frag-9a3c583a)
 - [`isEquiv_comap_locMap`](../../../Adelic/Adeles/Basic.lean/22-v_locMap_le_one_iff-and-1-more.md#frag-26d13f45) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_local_norm_eq`](14-exists_local_norm_eq.md#frag-ccd4c584)
@@ -105,7 +107,7 @@ private lemma isMatchingPairAbove_proIwahori
       ((iwahoriDoubleCoset (localNorm E u ∘ t)).indicator 1 ∘ r)
       ((iwahoriDoubleCoset t).indicator 1 ∘ ρ) := by
 ```
-<sub>`frag:2b476507` · L617–639 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`locIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`FinPlace.comap`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`galoisGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-986e42fa), [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b) +8 more</sub>
+<sub>`frag:2b476507` · L617–639 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`locIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`FinPlace.comap`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`galoisGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-986e42fa) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -185,7 +187,7 @@ TODO(agent): one line saying what this block is.
       simpa using hz_coset _ _ hγ_u ha_u _ (Set.mem_of_indicator_ne_zero hδ_ne)
         (h_norm_u δ hδ_norm)
 ```
-<sub>`frag:bda5e7ef` · L641–700 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`v_locMap_eq_of_surjective`](../../../Adelic/Adeles/Basic.lean/24-v_locMap_eq_of_surjective.md#frag-372fe9f2), [`map_mem_proIwahori_iff_of_isometry`](02-map_mem_proIwahori_iff_of_isometry-and-1-more.md#frag-cf6fe93b), [`isHeckeFunction_doubleCoset`](../../../Adelic/Hecke/Basic.lean/15-isHeckeFunction_doubleCoset.md#frag-bd2a1df9), [`isOpen_proIwahori`](../../../LocalGL/Iwahori/ParahoricStructure.lean/11-isOpen_proIwahori.md#frag-835c013c), [`localNorm`](../../../Adelic/Adeles/IdeleModulus.lean/25-localNorm.md#frag-c6bd3081) +20 more</sub>
+<sub>`frag:bda5e7ef` · L641–700 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`v_locMap_eq_of_surjective`](../../../Adelic/Adeles/Basic.lean/24-v_locMap_eq_of_surjective.md#frag-372fe9f2), [`map_mem_proIwahori_iff_of_isometry`](02-map_mem_proIwahori_iff_of_isometry-and-1-more.md#frag-cf6fe93b), [`isHeckeFunction_doubleCoset`](../../../Adelic/Hecke/Basic.lean/15-isHeckeFunction_doubleCoset.md#frag-bd2a1df9), [`isOpen_proIwahori`](../../../LocalGL/Iwahori/ParahoricStructure.lean/11-isOpen_proIwahori.md#frag-835c013c) +21 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

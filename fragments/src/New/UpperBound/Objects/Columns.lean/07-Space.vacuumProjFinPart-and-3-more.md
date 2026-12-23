@@ -60,6 +60,7 @@ content_hash: 701f963b8699
 - [`vacuumProjFinPart_translateDatum`](../../Divisibility/ChainDatumExpansion.lean/03-vacuumProjFinPart_translateDatum.md#frag-24585745) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
 - [`vacuumProjFinPart_gluedDoubleLiftDatum`](../../Divisibility/ChainDatumExpansion.lean/05-vacuumProjFinPart_gluedDoubleLiftDatum.md#frag-ee78bb1b) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
 - [`IsChainDatum.isInvariant_plainTensor`](../../Divisibility/ChainDatumExpansion.lean/23-IsChainDatum.isInvariant_plainTensor.md#frag-0bc9ea70) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`liftInPairs_gluedDoubleLiftDatum`](../../Divisibility/ValuationAtLevel.lean/14-liftInPairs_gluedDoubleLiftDatum.md#frag-e62560e9) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain`](../../Divisibility/ValuationAtLevel.lean/15-doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain.md#frag-7ddc9e6f) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`doubleLiftGluing_eq_sum_schrodingerOpAt`](26-doubleLiftGluing_eq_sum_schrodingerOpAt.md#frag-4006f9ee)
 - [`norm_detCharAt_diagN_le`](../../Divisibility/ValuationAtLevel.lean/02-norm_detCharAt_diagN_le.md#frag-f18db108) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
@@ -70,7 +71,6 @@ content_hash: 701f963b8699
 - [`lift_schrodingerOpAt_comp`](../../Divisibility/ValuationAtLevel.lean/07-lift_schrodingerOpAt_comp.md#frag-5f527e35) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`schrodingerOpAtN`, `liftAtN`](../../Divisibility/ValuationAtLevel.lean/08-schrodingerOpAtN-and-2-more.md#frag-08be8e27) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`liftAtN_apply`](../../Divisibility/ValuationAtLevel.lean/09-liftAtN_apply.md#frag-af240e34) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`liftInPairs_gluedDoubleLiftDatum`](../../Divisibility/ValuationAtLevel.lean/14-liftInPairs_gluedDoubleLiftDatum.md#frag-550698a3) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`omega_schrodingerOpAtN_directDatum`](../../Divisibility/ValuationAtLevel.lean/16-omega_schrodingerOpAtN_directDatum.md#frag-3c026d10) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`upOperator_mem_integralFormsAt`](../../Divisibility/ColengthAtLevel.lean/10-upOperator_mem_integralFormsAt.md#frag-4ec3d2e8) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
 - [`diagPoint`, `conjEmbedGL`](../../Divisibility/SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-e748f705) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
@@ -122,7 +122,7 @@ completions of `E` at the places of `P`. -/
 def detCharAt (χ : HeckeChar E) (k : ℕ) : GL n (LocProd P) →* ℂˣ :=
   (localChar P χ (-k)).toUnitHom.comp det
 ```
-<sub>`frag:bfef4ee4` · L141–146 · uses [`HeckeChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-0215137d), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`localChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/10-localChar.md#frag-28dd7ba7)</sub>
+<sub>`frag:bfef4ee4` · L141–146 · uses [`HeckeChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-0215137d), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/10-localChar.md#frag-28dd7ba7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -151,7 +151,7 @@ def schrodingerOpAt [_h : IsSplitLevel P N] : (Matrix n' n (LocProd P) → ℂ) 
       v.2⟩)
     (by simp [Pi.add_comp]) (by simp [Pi.smul_comp]) (by simp) (by simp)
 ```
-<sub>`frag:70f0f82e` · L149–157 · uses [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Space.schrodingerOp_mem_finitePart`](../../../../Lib/Weil/MixedModel/NamedData.lean/19-Space.schrodingerOp_mem_finitePart_of_mem-and-1-more.md#frag-a12380b8), [`vecToMatrix`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50)</sub>
+<sub>`frag:70f0f82e` · L149–157 · uses [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Space.schrodingerOp_mem_finitePart`](../../../../Lib/Weil/MixedModel/NamedData.lean/19-Space.schrodingerOp_mem_finitePart_of_mem-and-1-more.md#frag-a12380b8), [`vecToMatrix`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50), [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -177,7 +177,7 @@ components at `P`. -/
 def embedGL : GL n (LocProd P) →* Gf E n :=
   (ofSplitPlaces h.star_notMem).comp (.pi fun w ↦ map (Pi.evalRingHom _ w))
 ```
-<sub>`frag:22483165` · L160–165 · uses [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ofSplitPlaces`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/17-ofSplitPlaces.md#frag-786fa793)</sub>
+<sub>`frag:22483165` · L160–165 · uses [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ofSplitPlaces`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/17-ofSplitPlaces.md#frag-786fa793)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

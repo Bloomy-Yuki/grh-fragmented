@@ -36,7 +36,7 @@ content_hash: c5673a80ddb7
 **Source:** [`src/Lib/Weil/MixedModel/NamedData.lean` L178–213](../../../../../../src/Lib/Weil/MixedModel/NamedData.lean#L178-L213) · **File overview:** [NamedData.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localInner`](../SchwartzBruhat.lean/10-schrodingerCombination-and-1-more.md#frag-e35b52d9) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`boxIndicator`](../SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`glMultiplier`](../../Construction/FiniteMultiplier.lean/36-glMultiplier.md#frag-56117ab7) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
@@ -73,7 +73,7 @@ lemma localInner_boxIndicator_mulVec (g : GL n (𝔸f E)) :
     localInner S (boxIndicator n S) (fun x : n → 𝔸f E ↦ boxIndicator n S (g.val *ᵥ x)) =
       ((‖glMultiplier (cutGL (idem_mul_self S) g)‖ ^ 2)⁻¹ : ℝ) := by
 ```
-<sub>`frag:dd112122` · L178–185 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`localInner`](../SchwartzBruhat.lean/10-schrodingerCombination-and-1-more.md#frag-e35b52d9), [`boxIndicator`](../SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`glMultiplier`](../../Construction/FiniteMultiplier.lean/36-glMultiplier.md#frag-56117ab7), [`cutGL`](../../../General/LinearAlgebra/IntegralLattices.lean/08-cutGL.md#frag-ed70c3ae), [`idem_mul_self`](../../../Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5)</sub>
+<sub>`frag:dd112122` · L178–185 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`localInner`](../SchwartzBruhat.lean/10-schrodingerCombination-and-1-more.md#frag-e35b52d9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`boxIndicator`](../SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`glMultiplier`](../../Construction/FiniteMultiplier.lean/36-glMultiplier.md#frag-56117ab7), [`cutGL`](../../../General/LinearAlgebra/IntegralLattices.lean/08-cutGL.md#frag-ed70c3ae), [`idem_mul_self`](../../../Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +120,7 @@ TODO(agent): one line saying what this block is.
     · exact h_off i w hw
   · simpa [hw] using h_cut i w
 ```
-<sub>`frag:80ef613b` · L187–213 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`cutGL`](../../../General/LinearAlgebra/IntegralLattices.lean/08-cutGL.md#frag-ed70c3ae), [`idem_mul_self`](../../../Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5), [`_root_.New.stdLattice`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`isOpen_stdLattice`](../../Construction/FiniteMultiplier.lean/14-isOpen_stdLattice-and-2-more.md#frag-c497f194), [`glMultiplier`](../../Construction/FiniteMultiplier.lean/36-glMultiplier.md#frag-56117ab7), [`_root_.New.latticeMeasure`](../../Construction/FiniteMultiplier.lean/15-_root_.New.latticeMeasure.md#frag-04b68ee5), [`latticeMeasure_inter_eq_glMultiplier`](../../Construction/FiniteMultiplier.lean/50-latticeMeasure_inter_eq_glMultiplier.md#frag-8b94a3c4) +7 more</sub>
+<sub>`frag:80ef613b` · L187–213 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`cutGL`](../../../General/LinearAlgebra/IntegralLattices.lean/08-cutGL.md#frag-ed70c3ae), [`idem_mul_self`](../../../Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`_root_.New.stdLattice`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`isOpen_stdLattice`](../../Construction/FiniteMultiplier.lean/14-isOpen_stdLattice-and-2-more.md#frag-c497f194), [`glMultiplier`](../../Construction/FiniteMultiplier.lean/36-glMultiplier.md#frag-56117ab7), [`_root_.New.latticeMeasure`](../../Construction/FiniteMultiplier.lean/15-_root_.New.latticeMeasure.md#frag-04b68ee5) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

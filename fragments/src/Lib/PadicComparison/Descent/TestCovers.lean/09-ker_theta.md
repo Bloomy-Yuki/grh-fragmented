@@ -37,6 +37,7 @@ content_hash: 4dd3119081a7
 
 **Depends on:**
 - [`ProdRing`](../TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`PadicTest`](../TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`xi`](../../../PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`TiltRing`](../TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
@@ -69,7 +70,7 @@ W(O^♭) → W(S^♭) induced by the algebra map O^♭ → S^♭, where O^♭ is
 lemma ker_theta :
     ker (fontaineTheta c.ProdRing p) = span {xi.map (algebraMap OFlat (PreTilt c.ProdRing p))} := by
 ```
-<sub>`frag:d125702d` · L145–151 · uses [`ProdRing`](../TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654), [`xi`](../../../PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d)</sub>
+<sub>`frag:d125702d` · L145–151 · uses [`ProdRing`](../TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654), [`PadicTest`](../TestCategory.lean/13-PadicTest.md#frag-23861aed), [`xi`](../../../PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +109,7 @@ TODO(agent): one line saying what this block is.
         -- modulo `p`, `a₀♯` is `θ a = 0`
         simp [← Quotient.eq_zero_iff_dvd, ← mk_fontaineTheta, mem_ker.mp ha]
 ```
-<sub>`frag:c4a79530` · L153–171 · uses [`xi`](../../../PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`TiltRing`](../TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`ProdRing`](../TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654), [`fontaineTheta_map_tiltMap`](../../../PadicHodge/PeriodRings/AxTheorem.lean/06-fontaineTheta_map_tiltMap.md#frag-60780d2b), [`theta_xi`](../../../PadicHodge/PeriodRings/Ainf.lean/45-theta_xi.md#frag-cc567be4), [`Witt.dvd_of_mem_of_constantCoeff_dvd`](../../../PadicHodge/PeriodRings/Ainf.lean/36-Witt.dvd_of_mem_of_constantCoeff_dvd.md#frag-ab6f7e53), [`isLeftRegular_p`](05-isLeftRegular_p.md#frag-af6443d4) +3 more</sub>
+<sub>`frag:c4a79530` · L153–171 · uses [`xi`](../../../PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`TiltRing`](../TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`PadicTest`](../TestCategory.lean/13-PadicTest.md#frag-23861aed), [`ProdRing`](../TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654), [`fontaineTheta_map_tiltMap`](../../../PadicHodge/PeriodRings/AxTheorem.lean/06-fontaineTheta_map_tiltMap.md#frag-60780d2b), [`theta_xi`](../../../PadicHodge/PeriodRings/Ainf.lean/45-theta_xi.md#frag-cc567be4), [`Witt.dvd_of_mem_of_constantCoeff_dvd`](../../../PadicHodge/PeriodRings/Ainf.lean/36-Witt.dvd_of_mem_of_constantCoeff_dvd.md#frag-ab6f7e53) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

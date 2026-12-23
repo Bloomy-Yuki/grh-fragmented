@@ -39,6 +39,7 @@ content_hash: d87108f00d2f
 - [`primeNorm`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`piPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/02-piPrime.md#frag-68d7abc5) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`norm_piPrime_le_norm_natCast`](06-norm_piPrime_le_norm_natCast.md#frag-18f980ee)
+- [`_root_.Nat.Coprime.norm_natCast_eq_one`](../../../../Lib/General/Algebra/AdicCompletion.lean/09-_root_.Nat.Coprime.norm_natCast_eq_one.md#frag-21241522) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
 - [`norm_piPrime_mul_coeff_negLogTheta_le_one`](09-norm_piPrime_mul_coeff_negLogTheta_le_one.md#frag-7dde77bf)
@@ -87,7 +88,7 @@ TODO(agent): one line saying what this block is.
   · rw [(hp.coprime_iff_not_dvd.2 h_dvd).norm_natCast_eq_one, mul_one]
     exact norm_piPrime_le_norm_natCast (k + 1).succ_ne_zero hk
 ```
-<sub>`frag:ace1aefe` · L143–151 · uses [`norm_piPrime_le_norm_natCast`](06-norm_piPrime_le_norm_natCast.md#frag-18f980ee)</sub>
+<sub>`frag:ace1aefe` · L143–151 · uses [`norm_piPrime_le_norm_natCast`](06-norm_piPrime_le_norm_natCast.md#frag-18f980ee), [`_root_.Nat.Coprime.norm_natCast_eq_one`](../../../../Lib/General/Algebra/AdicCompletion.lean/09-_root_.Nat.Coprime.norm_natCast_eq_one.md#frag-21241522)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

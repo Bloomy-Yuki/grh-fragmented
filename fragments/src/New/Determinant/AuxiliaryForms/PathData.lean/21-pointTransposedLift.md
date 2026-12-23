@@ -37,6 +37,8 @@ content_hash: 6bdb19eb6a81
 
 **Depends on:**
 - [`GridForm`, `gridChar`, `gridKernel`](10-gridKernel-and-2-more.md#frag-0677beb8)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`modTransposedLift`](../../../../Lib/Weil/Seesaw.lean/02-kernelPair-and-2-more.md#frag-2c74c6d6) · `src/Lib/Weil/Seesaw.lean`
 - [`gridSpace`](09-gridSpace.md#frag-0b41185d)
 - [`gridHarmonic`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1f1c35a6) · `src/New/UpperBound/Objects/Parameters.lean`
@@ -73,7 +75,7 @@ def pointTransposedLift (z : Bool) (b : ℕ) : D.GridForm z 0 (b + 1) →ₗ[ℂ
       (pointDatum (triangleModulus z ϑ).ResidueRing)
       (D.gridKernel z 0 (b + 1) true) (D.gridKernel z 0 b true)
 ```
-<sub>`frag:6a81d46d` · L340–350 · uses [`GridForm`](10-gridKernel-and-2-more.md#frag-0677beb8), [`modTransposedLift`](../../../../Lib/Weil/Seesaw.lean/02-kernelPair-and-2-more.md#frag-2c74c6d6), [`gridSpace`](09-gridSpace.md#frag-0b41185d), [`gridChar`](10-gridKernel-and-2-more.md#frag-9fddc4d7), [`gridHarmonic`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1f1c35a6), [`pointDatum`](../../Chain/SquareLaw.lean/03-pointDatum-and-2-more.md#frag-da3b0a74), [`triangleModulus`](04-triangleTwist-and-3-more.md#frag-0410643f), [`gridKernel`](10-gridKernel-and-2-more.md#frag-511795e9)</sub>
+<sub>`frag:6a81d46d` · L340–350 · uses [`GridForm`](10-gridKernel-and-2-more.md#frag-0677beb8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`modTransposedLift`](../../../../Lib/Weil/Seesaw.lean/02-kernelPair-and-2-more.md#frag-2c74c6d6), [`gridSpace`](09-gridSpace.md#frag-0b41185d), [`gridChar`](10-gridKernel-and-2-more.md#frag-9fddc4d7), [`gridHarmonic`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1f1c35a6), [`pointDatum`](../../Chain/SquareLaw.lean/03-pointDatum-and-2-more.md#frag-da3b0a74) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,14 +37,20 @@ content_hash: 0a53c13b36f6
 
 **Depends on:**
 - [`AnalyticFamily`](03-AnalyticFamily.md#frag-65703540)
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`BallBase`, `BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`ModuliPoint`](../AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`New.ThetaTori.PeriodMap.isSignedFrameFor`](02-New.ThetaTori.PeriodMap.isSignedFrameFor.md#frag-d01a0af3)
 
 **Used by:**
+- [`ModuliPoint.exists_finite_analyticFamily_isLevelIso`](../../IntegralModel/BallImmersion.lean/06-ModuliPoint.exists_finite_analyticFamily_isLevelIso.md#frag-c702bd2a) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 - [`UniversalFamily.isHolomorphicImmersionAt_datumPoint`](../../IntegralModel/BallImmersion.lean/07-UniversalFamily.isHolomorphicImmersionAt_datumPoint.md#frag-14420723) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 - [`holomorphicAt_point`](../../IntegralModel/BallImmersion.lean/08-holomorphicAt_point.md#frag-48855b44) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
+- [`exists_arc`](../../IntegralModel/BallImmersion.lean/09-exists_arc.md#frag-303facdc) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
+- [`New.Variety.UniversalFamily.GraphClosure.isTangentPoly_localTerm_of_translate`](../../IntegralModel/TowerExistence.lean/04-New.Variety.UniversalFamily.GraphClosure.isTangentPoly_local.md#frag-4082c9dd) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`isDenseFamily_datumPoint`](../../IntegralModel/UniversalFamily.lean/32-isDenseFamily_datumPoint.md#frag-a3154960) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`AnalyticFamily.exists_ballPoint_eq`](22-AnalyticFamily.exists_ballPoint_eq.md#frag-ff32bde9)
 - [`IsBallFamily`](26-IsBallFamily.md#frag-7099d777)
 <!-- /frag:links -->
@@ -67,7 +73,7 @@ def AnalyticFamily.ballPoint {ν : ℕ} (f : AnalyticFamily D) (P : Fin ν → R
   ModuliPoint.mk f.frame (f.reflection p.1) ((f.torus p.1).realEquiv.symm ∘ p.2 + P)
     ⟨(f.torus p.1).formMatrix, (f.torus p.1).isSignedFrameFor⟩ (f.torus p.1).reflection
 ```
-<sub>`frag:6fce54f3` · L754–761 · uses [`AnalyticFamily`](03-AnalyticFamily.md#frag-65703540), [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`ModuliPoint`](../AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff)</sub>
+<sub>`frag:6fce54f3` · L754–761 · uses [`AnalyticFamily`](03-AnalyticFamily.md#frag-65703540), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`ModuliPoint`](../AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`New.ThetaTori.PeriodMap.isSignedFrameFor`](02-New.ThetaTori.PeriodMap.isSignedFrameFor.md#frag-d01a0af3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

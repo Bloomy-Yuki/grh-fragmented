@@ -38,6 +38,7 @@ content_hash: 0c857375a02c
 
 **Depends on:**
 - [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`sumInvPow_four_of_mul_mem_iff`](02-sumInvPow_four_of_mul_mem_iff.md#frag-66d0f3f9)
 - [`mul_t_sub_t_mem`](04-mul_t_sub_t_mem.md#frag-f90f9570)
 - [`six_mul_sumInvPow_t`](03-six_mul_sumInvPow_t.md#frag-7b7c7de7)
@@ -67,7 +68,7 @@ lemma pow_four_eq_one_of_mul_mem_iff {c : ℂ} (hc : c ≠ 0)
   have hD : 6 * D.sumInvPow D.t 4 = 2 := D.six_mul_sumInvPow_t
   linear_combination 3 * h_scale + (hC - c ^ 4 * hD) / 2
 ```
-<sub>`frag:ed3a7214` · L99–109 · uses [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`sumInvPow_four_of_mul_mem_iff`](02-sumInvPow_four_of_mul_mem_iff.md#frag-66d0f3f9), [`mul_t_sub_t_mem`](04-mul_t_sub_t_mem.md#frag-f90f9570), [`six_mul_sumInvPow_t`](03-six_mul_sumInvPow_t.md#frag-7b7c7de7)</sub>
+<sub>`frag:ed3a7214` · L99–109 · uses [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`sumInvPow_four_of_mul_mem_iff`](02-sumInvPow_four_of_mul_mem_iff.md#frag-66d0f3f9), [`mul_t_sub_t_mem`](04-mul_t_sub_t_mem.md#frag-f90f9570), [`six_mul_sumInvPow_t`](03-six_mul_sumInvPow_t.md#frag-7b7c7de7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

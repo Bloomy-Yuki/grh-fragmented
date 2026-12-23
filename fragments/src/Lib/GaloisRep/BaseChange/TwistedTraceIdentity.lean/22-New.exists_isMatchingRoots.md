@@ -42,8 +42,8 @@ content_hash: 35d87f8135ec
 - [`adeleMap_star`](../../../Adelic/Adeles/Basic.lean/82-adeleMap_mem_O-and-4-more.md#frag-68cd9bd4) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`kerCompNorm`](../CommutingHeckeFamilies.lean/04-kerCompNorm.md#frag-63595b73) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
 - [`baseChangeGf`, `galoisGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-f36b2956) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
-- [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`map`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`star_algebraMap_finAdele`](../../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-c32ffb4d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`U.mapEnd`](../Defs.lean/04-IsTameAtLevel-and-2-more.md#frag-68ba8c56) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
@@ -56,10 +56,12 @@ content_hash: 35d87f8135ec
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`New.exists_isRootQuotient_of_isNormRoot`](13-New.exists_isRootQuotient_of_isNormRoot.md#frag-39ecf9b8)
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`New.IsBaseChangeMaps.semiconjBy_twistedNorm`](19-New.IsBaseChangeMaps.semiconjBy_twistedNorm.md#frag-eba78025)
 - [`IsRootQuotient`](../Defs.lean/09-IsRootQuotient-and-1-more.md#frag-019a5fcf) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 - [`map_twistedNorm`](../Defs.lean/07-map_twistedNorm.md#frag-3da732c4) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 - [`IsRootQuotient.twistedNorm_eq_mul`](../GlobalRoot.lean/13-IsRootQuotient.twistedNorm_eq_mul.md#frag-a41f1b92) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
 - [`U.isRootQuotient_conj`](../GlobalRoot.lean/08-U.isRootQuotient_conj.md#frag-9a25676e) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
+- [`embFin`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`New.twisted_trace_identity`](24-New.twisted_trace_identity.md#frag-331c7574)
@@ -89,7 +91,7 @@ private lemma New.exists_isMatchingRoots (hσ : σ ≠ 1) {μ : (𝔸f E)ˣ →*
       ∃ (Good : U (1 : Matrix n n E') → Prop) (A : U (1 : Matrix n n E') → U (1 : Matrix n n E'))
         (B : U (1 : Matrix n n E') → Gf E' n), New.IsMatchingRoots σ K f φ j ω e Good A B := by
 ```
-<sub>`frag:dc8fed19` · L811–824 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257), [`IsMatchingPair`](../Defs.lean/10-IsMatchingPair.md#frag-aa37290e), [`adeleMap_star`](../../../Adelic/Adeles/Basic.lean/82-adeleMap_mem_O-and-4-more.md#frag-68cd9bd4), [`kerCompNorm`](../CommutingHeckeFamilies.lean/04-kerCompNorm.md#frag-63595b73), [`baseChangeGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-f36b2956), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +6 more</sub>
+<sub>`frag:dc8fed19` · L811–824 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257), [`IsMatchingPair`](../Defs.lean/10-IsMatchingPair.md#frag-aa37290e), [`adeleMap_star`](../../../Adelic/Adeles/Basic.lean/82-adeleMap_mem_O-and-4-more.md#frag-68cd9bd4), [`kerCompNorm`](../CommutingHeckeFamilies.lean/04-kerCompNorm.md#frag-63595b73), [`baseChangeGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-f36b2956), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -172,7 +174,7 @@ TODO(agent): one line saying what this block is.
         isRootQuotient_conj (mul_inv_cancel_right (y⁻¹ * e ν) y) hr
     exact hz_match _ hν_C _ _ (charpoly_conj y ν) hr_conj
 ```
-<sub>`frag:64fef051` · L826–888 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`baseChangeGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-f36b2956), [`twistedNorm`](../Defs.lean/02-twistedNorm.md#frag-36398821), [`galoisGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-986e42fa), [`New.smul_charpoly_eq_of_semiconjBy`](16-New.smul_charpoly_eq_of_semiconjBy.md#frag-43528156), [`adeleMap`](../../../Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-9d3b8de9) +7 more</sub>
+<sub>`frag:64fef051` · L826–888 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`baseChangeGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-f36b2956), [`twistedNorm`](../Defs.lean/02-twistedNorm.md#frag-36398821), [`galoisGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-986e42fa), [`New.smul_charpoly_eq_of_semiconjBy`](16-New.smul_charpoly_eq_of_semiconjBy.md#frag-43528156), [`adeleMap`](../../../Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-9d3b8de9) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

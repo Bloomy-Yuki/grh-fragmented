@@ -39,12 +39,15 @@ content_hash: c1ea3b4a52a2
 - [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`blockDiagAlg`, `IsBorelMatrix`, `diagChar`, `IsKDominant`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HCParam.splittingIntegrand`](09-HCParam.splittingIntegrand-and-1-more.md#frag-78c662c1)
+- [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 - [`HCParam.HasGap.neg`](../Defs.lean/16-HCParam.HasGap.mono-and-2-more.md#frag-bb35acd0) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HCParam.HasGap.isKDominant_lowestKType`](08-HCParam.HasGap.isKDominant_lowestKType.md#frag-afac8021)
 - [`paramAddRho`, `weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HCParam.HasGap.paramAddRho_lt_iff`](07-HCParam.HasGap.paramAddRho_lt_iff-and-1-more.md#frag-b9a9322b)
 - [`DiscreteSeries.conjTranspose_mem_blockDiagAlg`, `DiscreteSeries.isBorelMatrix_conjTranspose`](11-DiscreteSeries.conjTranspose_mem_blockDiagAlg-and-1-more.md#frag-ead9bbba)
+- [`IsKDominant.weightMinors_mul_borel`](../../Holomorphic/MaximalCompactMinors.lean/17-IsKDominant.weightMinors_mul_borel.md#frag-db7d904b) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
+- [`IsKDominant.weightMinors_oppBorel_mul`](../../Holomorphic/MaximalCompactMinors.lean/18-IsKDominant.weightMinors_oppBorel_mul.md#frag-f5530bb6) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`IsBorelMatrix.diag_ne_zero`](../../../General/LinearAlgebra/MinorProducts.lean/10-weightMinors_one-and-6-more.md#frag-75db2c06) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
 
 **Used by:**
@@ -75,7 +78,7 @@ theorem splittingIntegrand_mul_borel {h : ℕ} (hl : l.HasGap h) {g p r y b : Ma
     l.splittingIntegrand g p r (y * b) =
       ‖diagChar (-twoRho l fun i j : n ↦ ε i = ε j) b‖ ^ 2 * l.splittingIntegrand g p r y := by
 ```
-<sub>`frag:7ca1a4f7` · L267–280 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`IsBorelMatrix`](../Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e), [`HCParam.splittingIntegrand`](09-HCParam.splittingIntegrand-and-1-more.md#frag-78c662c1), [`diagChar`](../Defs.lean/18-diagChar-and-8-more.md#frag-6892a721)</sub>
+<sub>`frag:7ca1a4f7` · L267–280 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`IsBorelMatrix`](../Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e), [`HCParam.splittingIntegrand`](09-HCParam.splittingIntegrand-and-1-more.md#frag-78c662c1), [`diagChar`](../Defs.lean/18-diagChar-and-8-more.md#frag-6892a721), [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +134,7 @@ TODO(agent): one line saying what this block is.
     ← Complex.mul_conj']
   field_simp [h_ne, (map_ne_zero conj).2 h_ne]
 ```
-<sub>`frag:f72fda2b` · L282–317 · uses [`HCParam.HasGap.neg`](../Defs.lean/16-HCParam.HasGap.mono-and-2-more.md#frag-bb35acd0), [`IsKDominant`](../Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam.HasGap.isKDominant_lowestKType`](08-HCParam.HasGap.isKDominant_lowestKType.md#frag-afac8021), [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`HCParam.HasGap.paramAddRho_lt_iff`](07-HCParam.HasGap.paramAddRho_lt_iff-and-1-more.md#frag-b9a9322b), [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`DiscreteSeries.conjTranspose_mem_blockDiagAlg`](11-DiscreteSeries.conjTranspose_mem_blockDiagAlg-and-1-more.md#frag-ead9bbba) +6 more</sub>
+<sub>`frag:f72fda2b` · L282–317 · uses [`HCParam.HasGap.neg`](../Defs.lean/16-HCParam.HasGap.mono-and-2-more.md#frag-bb35acd0), [`IsKDominant`](../Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam.HasGap.isKDominant_lowestKType`](08-HCParam.HasGap.isKDominant_lowestKType.md#frag-afac8021), [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`HCParam.HasGap.paramAddRho_lt_iff`](07-HCParam.HasGap.paramAddRho_lt_iff-and-1-more.md#frag-b9a9322b), [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`DiscreteSeries.conjTranspose_mem_blockDiagAlg`](11-DiscreteSeries.conjTranspose_mem_blockDiagAlg-and-1-more.md#frag-ead9bbba) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

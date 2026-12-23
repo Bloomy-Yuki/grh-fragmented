@@ -38,7 +38,11 @@ content_hash: 3eff2884df99
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`thetaIntegral`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-888c86ca) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`pairWeil`, `pairTheta`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Space.lift`](../ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`pairThetaKer`](../WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`isAutomorphic_const`](../../../Adelic/AutomorphicForms/Basic.lean/05-isAutomorphic_const.md#frag-8cee2deb) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
@@ -68,7 +72,7 @@ component `p.2` in the group integrated over has no effect. -/
 lemma thetaIntegral_pairWeil (p : G E s × G E s') (g : G E s) :
     thetaIntegral S T α β (pairWeil S T α β p f) g = thetaIntegral S T α β f (g * p.1) := by
 ```
-<sub>`frag:777a1c0f` · L484–487 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`thetaIntegral`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-888c86ca), [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470)</sub>
+<sub>`frag:777a1c0f` · L484–487 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`thetaIntegral`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-888c86ca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +100,7 @@ TODO(agent): one line saying what this block is.
     (pairThetaKer S T α β).swap.lift_equivariant (isAutomorphic_const T 1) f p.2 p.1 g
   simpa [lift, thetaIntegral, pairTheta] using h_lift.symm
 ```
-<sub>`frag:4a26cb4e` · L489–496 · uses [`Space.lift`](../ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b), [`pairThetaKer`](../WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`isAutomorphic_const`](../../../Adelic/AutomorphicForms/Basic.lean/05-isAutomorphic_const.md#frag-8cee2deb), [`thetaIntegral`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-888c86ca), [`pairTheta`](../Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0)</sub>
+<sub>`frag:4a26cb4e` · L489–496 · uses [`Space.lift`](../ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b), [`pairThetaKer`](../WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

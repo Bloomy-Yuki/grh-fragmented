@@ -39,6 +39,7 @@ content_hash: f4c6ea024cba
 **Depends on:**
 - [`IsUnimodular`](../../../General/LinearAlgebra/IntegralLattices.lean/28-IsUnimodular.md#frag-980f5ac6) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`classGaussSum`](02-classGaussSum.md#frag-a42189d9)
 - [`latticeMultiple`](../ResidueClasses.lean/02-latticeMultiple.md#frag-912412f3) · `src/Lib/SiegelWeil/OneVector/ResidueClasses.lean`
 - [`isOpen_latticeMultiple`, `volume_latticeMultiple`](../ResidueClasses.lean/05-isCompact_residueClass-and-3-more.md#frag-fd70a505) · `src/Lib/SiegelWeil/OneVector/ResidueClasses.lean`
@@ -75,7 +76,7 @@ lemma enorm_classGaussSum_sq_le (hJ : IsUnimodular P.integers J)
     ‖classGaussSum J g x₀ α b‖ₑ ^ 2 ≤
       P.modulus g ^ card κ * (P.modulus g * P.modulus w) ^ card κ := by
 ```
-<sub>`frag:43b2eddf` · L133–145 · uses [`IsUnimodular`](../../../General/LinearAlgebra/IntegralLattices.lean/28-IsUnimodular.md#frag-980f5ac6), [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`classGaussSum`](02-classGaussSum.md#frag-a42189d9)</sub>
+<sub>`frag:43b2eddf` · L133–145 · uses [`IsUnimodular`](../../../General/LinearAlgebra/IntegralLattices.lean/28-IsUnimodular.md#frag-980f5ac6), [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`classGaussSum`](02-classGaussSum.md#frag-a42189d9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -142,7 +143,7 @@ TODO(agent): one line saying what this block is.
 
 end Weyl
 ```
-<sub>`frag:29b53466` · L147–193 · uses [`latticeMultiple`](../ResidueClasses.lean/02-latticeMultiple.md#frag-912412f3), [`isOpen_latticeMultiple`](../ResidueClasses.lean/05-isCompact_residueClass-and-3-more.md#frag-fd70a505), [`isCompact_latticeMultiple`](../ResidueClasses.lean/03-mem_latticeMultiple-and-2-more.md#frag-eedf2fce), [`conj_psi_mul_psi_add`](04-conj_psi_mul_psi_add.md#frag-f7a94bb2), [`setIntegral_char`](../../../General/Measure/HaarNormalisation.lean/04-setIntegral_char.md#frag-8771c28d), [`mem_latticeMultiple_mul_of_psi_eq_one`](06-mem_latticeMultiple_mul_of_psi_eq_one.md#frag-f84523e8), [`setIntegral_add_left_eq_self_of_mem`](../../../General/Measure/HaarNormalisation.lean/03-setIntegral_add_left_eq_self_of_mem.md#frag-d802b39e), [`classGaussSum`](02-classGaussSum.md#frag-a42189d9) +1 more</sub>
+<sub>`frag:29b53466` · L147–193 · uses [`latticeMultiple`](../ResidueClasses.lean/02-latticeMultiple.md#frag-912412f3), [`isOpen_latticeMultiple`](../ResidueClasses.lean/05-isCompact_residueClass-and-3-more.md#frag-fd70a505), [`isCompact_latticeMultiple`](../ResidueClasses.lean/03-mem_latticeMultiple-and-2-more.md#frag-eedf2fce), [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`conj_psi_mul_psi_add`](04-conj_psi_mul_psi_add.md#frag-f7a94bb2), [`setIntegral_char`](../../../General/Measure/HaarNormalisation.lean/04-setIntegral_char.md#frag-8771c28d), [`mem_latticeMultiple_mul_of_psi_eq_one`](06-mem_latticeMultiple_mul_of_psi_eq_one.md#frag-f84523e8), [`setIntegral_add_left_eq_self_of_mem`](../../../General/Measure/HaarNormalisation.lean/03-setIntegral_add_left_eq_self_of_mem.md#frag-d802b39e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

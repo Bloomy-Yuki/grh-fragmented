@@ -38,7 +38,10 @@ content_hash: a719d78a151d
 
 **Depends on:**
 - [`FloorPairs`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/31-FloorPairs-and-1-more.md#frag-39c8b824) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.n`, `Shape.Form`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
 - [`HyperbolicBasis.floorBasis`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/32-HyperbolicBasis.floorBasis.md#frag-46a38783) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Shape.Form.splitGram`, `Floors.hyperbolicGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -65,7 +68,7 @@ lemma mem_vecsOfSize_of_floorBasis_mulVec {x : Fin 2 ⊕ FloorPairs b m ⊕ ι �
     (h : F.floorBasis b *ᵥ x ∈ Γ.vecsOfSize j) :
     x ∈ Γ.vecsOfSize (j + 4) := by
 ```
-<sub>`frag:d4b69341` · L53–57 · uses [`FloorPairs`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/31-FloorPairs-and-1-more.md#frag-39c8b824)</sub>
+<sub>`frag:d4b69341` · L53–57 · uses [`FloorPairs`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/31-FloorPairs-and-1-more.md#frag-39c8b824), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +111,7 @@ TODO(agent): one line saying what this block is.
   · simpa [fromBlocks_mulVec] using h_pair (inr (inr (inl i)))
   · simpa [fromBlocks_mulVec] using h_pair (inr (inl i))
 ```
-<sub>`frag:2d521b56` · L59–81 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`FloorPairs`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/31-FloorPairs-and-1-more.md#frag-39c8b824), [`HyperbolicBasis.floorBasis`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/32-HyperbolicBasis.floorBasis.md#frag-46a38783), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`planeSumGram`](../../../../Lib/General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4), [`Floors.hyperbolicGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-ba0b4a82), [`HyperbolicBasis.gram_floorBasis`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/34-HyperbolicBasis.gram_floorBasis.md#frag-44abbf5e)</sub>
+<sub>`frag:2d521b56` · L59–81 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FloorPairs`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/31-FloorPairs-and-1-more.md#frag-39c8b824), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`HyperbolicBasis.floorBasis`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/32-HyperbolicBasis.floorBasis.md#frag-46a38783) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

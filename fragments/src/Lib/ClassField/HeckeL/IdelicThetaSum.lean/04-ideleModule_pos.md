@@ -37,6 +37,7 @@ content_hash: 06a467236f20
 
 **Depends on:**
 - [`ideleModule`](03-principalIdeles-and-2-more.md#frag-3c669801)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ideleAbs_pos`](../../../Adelic/Adeles/IdeleModulus.lean/03-ideleAbs_apply-and-4-more.md#frag-db25e654) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 
 **Used by:**
@@ -80,7 +81,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma ideleModule_pos : 0 < ideleModule a := mul_pos (a.fst.map (norm ℝ)).norm_pos ideleAbs_pos
 ```
-<sub>`frag:be0c880d` · L97–100 · uses [`ideleModule`](03-principalIdeles-and-2-more.md#frag-3c669801), [`ideleAbs_pos`](../../../Adelic/Adeles/IdeleModulus.lean/03-ideleAbs_apply-and-4-more.md#frag-db25e654)</sub>
+<sub>`frag:be0c880d` · L97–100 · uses [`ideleModule`](03-principalIdeles-and-2-more.md#frag-3c669801), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ideleAbs_pos`](../../../Adelic/Adeles/IdeleModulus.lean/03-ideleAbs_apply-and-4-more.md#frag-db25e654)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

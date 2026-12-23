@@ -43,6 +43,8 @@ $$Z(\vartheta)=\det(\Theta_\vartheta^\ast \Theta_\vartheta).$$
 **Depends on:**
 - [`PrimePadicIso`](../Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351) · `src/New/Reduction/Lattices/Heights.lean`
 - [`targetForms`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac) · `src/New/UpperBound/Objects/Rows.lean`
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`targetLattice`](03-targetLattice.md#frag-441a5056)
 - [`MFoldTwist`](../Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`Θ`, `chainDeterminant`](../../Determinant/Chain/NormOfChain.lean/05-fragment-and-1-more.md#frag-0af0119b) · `src/New/Determinant/Chain/NormOfChain.lean`
@@ -77,7 +79,7 @@ lemma mem_integralVectors_targetLattice {ι : PrimePadicIso} {y : D.targetForms}
       ∀ ϑ : D.MFoldTwist, Nat.Coprime ι.prime ϑ.normQ → D.Θ ϑ y ∈ integralForms ι.place :=
   TwistedLattice.mem_integralVectors
 ```
-<sub>`frag:3a96f134` · L91–99 · uses [`PrimePadicIso`](../Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`targetForms`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`targetLattice`](03-targetLattice.md#frag-441a5056), [`MFoldTwist`](../Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`Θ`](../../Determinant/Chain/NormOfChain.lean/05-fragment-and-1-more.md#frag-0af0119b), [`integralForms`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/42-integralForms.md#frag-0f8b24eb), [`place`](../Lattices/TwistedLattice.lean/02-conj-and-2-more.md#frag-82d431e5), [`mem_integralVectors`](../Lattices/TwistedLattice.lean/09-mem_integralVectors.md#frag-65d4f2bd)</sub>
+<sub>`frag:3a96f134` · L91–99 · uses [`PrimePadicIso`](../Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`targetForms`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`targetLattice`](03-targetLattice.md#frag-441a5056), [`MFoldTwist`](../Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`Θ`](../../Determinant/Chain/NormOfChain.lean/05-fragment-and-1-more.md#frag-0af0119b), [`integralForms`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/42-integralForms.md#frag-0f8b24eb) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +106,7 @@ lemma normSqAt_targetLattice (y : D.targetForms) (σ : ℂ ≃+* ℂ) :
     D.targetLattice.normSqAt y σ = (D.Θ 1 y).normSqAt σ :=
   (normSqAt_eq_re_valueCoord (classAut_lastResidueLevel_eq_bot _) σ (D.Θ 1 y)).symm
 ```
-<sub>`frag:528640bb` · L102–111 · uses [`targetForms`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`targetLattice`](03-targetLattice.md#frag-441a5056), [`Θ`](../../Determinant/Chain/NormOfChain.lean/05-fragment-and-1-more.md#frag-0af0119b), [`normSqAt_eq_re_valueCoord`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/49-normSqAt_eq_re_valueCoord.md#frag-ebf7853e), [`classAut_lastResidueLevel_eq_bot`](02-levelOf_lastResidueLevel_le_chosenLevel-and-1-more.md#frag-983f1fe2)</sub>
+<sub>`frag:528640bb` · L102–111 · uses [`targetForms`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`targetLattice`](03-targetLattice.md#frag-441a5056), [`Θ`](../../Determinant/Chain/NormOfChain.lean/05-fragment-and-1-more.md#frag-0af0119b), [`normSqAt_eq_re_valueCoord`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/49-normSqAt_eq_re_valueCoord.md#frag-ebf7853e), [`classAut_lastResidueLevel_eq_bot`](02-levelOf_lastResidueLevel_le_chosenLevel-and-1-more.md#frag-983f1fe2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +131,7 @@ Volumes.
 lemma volume_targetLattice (ϑ : D.MFoldTwist) : D.targetLattice.volume ϑ = D.chainDeterminant ϑ :=
   rfl
 ```
-<sub>`frag:58c6ed3d` · L114–117 · uses [`MFoldTwist`](../Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`targetLattice`](03-targetLattice.md#frag-441a5056), [`chainDeterminant`](../../Determinant/Chain/NormOfChain.lean/05-fragment-and-1-more.md#frag-bd454c9d)</sub>
+<sub>`frag:58c6ed3d` · L114–117 · uses [`MFoldTwist`](../Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`targetLattice`](03-targetLattice.md#frag-441a5056), [`chainDeterminant`](../../Determinant/Chain/NormOfChain.lean/05-fragment-and-1-more.md#frag-bd454c9d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

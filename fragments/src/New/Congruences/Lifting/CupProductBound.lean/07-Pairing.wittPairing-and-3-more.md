@@ -42,13 +42,18 @@ content_hash: d0d102a3f30c
 **Depends on:**
 - [`New.Lift.DiagTensor`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 - [`overZp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf)
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`WittCFlat`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`charRep`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-cec49b61) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`Pairing`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/06-Pairing.md#frag-dfce91c8) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`χ`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`pair`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-fc54f9a4) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 - [`Pairing.modPairing`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/07-Pairing.modPairing-and-1-more.md#frag-9eee32c1) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`smallPart`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/13-smallPart.md#frag-a2ed6434) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 - [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
 - [`Pairing.smul_wittPairing`](11-Pairing.smul_wittPairing.md#frag-763f43d4)
@@ -80,7 +85,7 @@ abbrev Pairing.wittPairing :
       DiagTensor (Rep.of (charRep (ℤ_[p] ⧸ Ideal.span {(p : ℤ_[p]) ^ P.exponent}) χ)) :=
   DiagTensor.pair P.modPairing
 ```
-<sub>`frag:921a711a` · L149–156 · uses [`New.Lift.DiagTensor`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c), [`overZp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`WittCFlat`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`charRep`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-cec49b61), [`χ`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`pair`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-fc54f9a4), [`Pairing.modPairing`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/07-Pairing.modPairing-and-1-more.md#frag-9eee32c1)</sub>
+<sub>`frag:921a711a` · L149–156 · uses [`New.Lift.DiagTensor`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c), [`overZp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`WittCFlat`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`charRep`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-cec49b61), [`Pairing`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/06-Pairing.md#frag-dfce91c8), [`χ`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +111,7 @@ def Pairing.IsSafe (e : ℕ) (w : S.extensionLattice.Ambient) (y : S'.extensionL
     Prop :=
   p ^ e • P.wittPairing (S.wittFst w) (S'.wittFst y) ∈ smallPart P.exponent
 ```
-<sub>`frag:0b641186` · L159–164 · uses [`Pairing.wittPairing`](#frag-921a711a), [`smallPart`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/13-smallPart.md#frag-a2ed6434)</sub>
+<sub>`frag:0b641186` · L159–164 · uses [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`Pairing.wittPairing`](#frag-921a711a), [`Pairing`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/06-Pairing.md#frag-dfce91c8), [`smallPart`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/13-smallPart.md#frag-a2ed6434)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +136,7 @@ def Pairing.IsSafeMoveFst (e : ℕ) (y : S.extensionLattice.Ambient)
     (x' : S'.extensionLattice.Ambient) : Prop :=
   ∀ g : k.galMonoid, P.IsSafe e y (g • x' - x')
 ```
-<sub>`frag:9a75ab57` · L167–171 · uses [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`Pairing.IsSafe`](#frag-0b641186)</sub>
+<sub>`frag:9a75ab57` · L167–171 · uses [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Pairing.IsSafe`](#frag-0b641186), [`Pairing`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/06-Pairing.md#frag-dfce91c8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -156,7 +161,7 @@ def Pairing.IsSafeMoveSnd (e : ℕ) (x : S.extensionLattice.Ambient)
     (y' : S'.extensionLattice.Ambient) : Prop :=
   ∀ g : k.galMonoid, P.IsSafe e (g • x - x) (g • y')
 ```
-<sub>`frag:b60bcf5c` · L174–178 · uses [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`Pairing.IsSafe`](#frag-0b641186)</sub>
+<sub>`frag:b60bcf5c` · L174–178 · uses [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Pairing.IsSafe`](#frag-0b641186), [`Pairing`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/06-Pairing.md#frag-dfce91c8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 26f4da39d9c3
 
 **Depends on:**
 - [`torsionValue`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-142fc74c) · `src/Lib/CM/Integrality/TorsionValues.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
 - [`torsionValue_eq`](../TorsionValues.lean/09-torsionValue_eq.md#frag-a1b448d4) · `src/Lib/CM/Integrality/TorsionValues.lean`
 - [`theta_neg`](../../Sigma/ThetaSections.lean/10-theta_neg.md#frag-a9ab2ba3) · `src/Lib/CM/Sigma/ThetaSections.lean`
@@ -63,7 +64,7 @@ used. The proof follows the pair `w(u) = (ιₚ θ[u] ^ 2, ιₚ σ[u] ^ 2)` of 
 lemma torsionValue_theta_neg (u : ℂ) : C.torsionValue 1 C.θ (-u) = C.torsionValue 1 C.θ u := by
   rw [torsionValue_eq, torsionValue_eq, theta_neg, norm_neg]
 ```
-<sub>`frag:6353fdcf` · L228–235 · uses [`torsionValue`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-142fc74c), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`torsionValue_eq`](../TorsionValues.lean/09-torsionValue_eq.md#frag-a1b448d4), [`theta_neg`](../../Sigma/ThetaSections.lean/10-theta_neg.md#frag-a9ab2ba3)</sub>
+<sub>`frag:6353fdcf` · L228–235 · uses [`torsionValue`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-142fc74c), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`torsionValue_eq`](../TorsionValues.lean/09-torsionValue_eq.md#frag-a1b448d4), [`theta_neg`](../../Sigma/ThetaSections.lean/10-theta_neg.md#frag-a9ab2ba3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

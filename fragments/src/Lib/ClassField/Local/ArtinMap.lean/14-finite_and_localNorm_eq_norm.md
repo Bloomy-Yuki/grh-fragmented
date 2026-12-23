@@ -37,7 +37,8 @@ content_hash: da8c7fe3ef6d
 **Source:** [`src/Lib/ClassField/Local/ArtinMap.lean` L365–410](../../../../../../src/Lib/ClassField/Local/ArtinMap.lean#L365-L410) · **File overview:** [ArtinMap.lean](README.md)
 
 **Depends on:**
-- [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -70,7 +71,7 @@ lemma finite_and_localNorm_eq_norm (k : Type) [Field k] [NumberField k] [Algebra
     Module.Finite (LocField (w.below k)) (LocField w) ∧
     ∀ y : (LocField w)ˣ, localNorm k w y = y.map (Algebra.norm (LocField (w.below k))) := by
 ```
-<sub>`frag:005acda1` · L365–373 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b), [`localNorm`](../../../Adelic/Adeles/IdeleModulus.lean/25-localNorm.md#frag-c6bd3081)</sub>
+<sub>`frag:005acda1` · L365–373 · uses [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b), [`localNorm`](../../../Adelic/Adeles/IdeleModulus.lean/25-localNorm.md#frag-c6bd3081)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

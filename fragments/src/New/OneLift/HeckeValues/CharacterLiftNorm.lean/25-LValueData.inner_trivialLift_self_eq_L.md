@@ -57,6 +57,7 @@ content_hash: 64bfd0461502
 
 **Used by:**
 - [`New.Data.exists_log_norm_inner_trivialLift_eq`](../AlgebraicPartSize.lean/09-New.Data.exists_log_norm_inner_trivialLift_eq.md#frag-517426db) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
+- [`exists_norm_sq_trivialLift_eq_mul_L`](../TwistedRatio.lean/02-exists_norm_sq_trivialLift_eq_mul_L.md#frag-afcac1bd) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
 <!-- /frag:links -->
 
 <a id="frag-8e056643"></a>

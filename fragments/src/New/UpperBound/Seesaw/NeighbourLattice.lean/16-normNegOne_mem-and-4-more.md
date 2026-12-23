@@ -98,7 +98,7 @@ lemma neighbourAxis_mem (i : PairIndex X X'') : neighbourAxis X X'' P i ∈ Ô E
   rcases i with (i | i) | (i | i) <;>
     simp [neighbourAxis, zero_mem, one_mem, star_mem_Ô, mul_mem, idem_mem_Ô]
 ```
-<sub>`frag:5d7a37aa` · L349–351 · uses [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`neighbourAxis`](09-neighbourAxis-and-4-more.md#frag-25c553f2), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`star_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2), [`idem_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-3de53e6b)</sub>
+<sub>`frag:5d7a37aa` · L349–351 · uses [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`neighbourAxis`](09-neighbourAxis-and-4-more.md#frag-25c553f2), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`star_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2), [`idem_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-3de53e6b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +124,7 @@ lemma neighbourMatrix_apply [DecidableEq X] [DecidableEq X''] (i m : PairIndex X
       neighbourScale P π * (neighbourAxis X X'' P i * star (neighbourAxis X X'' P m)) := by
   simp [neighbourMatrix, vecMulVec_apply, one_apply]
 ```
-<sub>`frag:f41a6b0a` · L354–359 · uses [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`neighbourMatrix`](09-neighbourAxis-and-4-more.md#frag-bb89b1db), [`neighbourScale`](09-neighbourAxis-and-4-more.md#frag-6fea3598), [`neighbourAxis`](09-neighbourAxis-and-4-more.md#frag-25c553f2)</sub>
+<sub>`frag:f41a6b0a` · L354–359 · uses [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`neighbourMatrix`](09-neighbourAxis-and-4-more.md#frag-bb89b1db), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`neighbourScale`](09-neighbourAxis-and-4-more.md#frag-6fea3598), [`neighbourAxis`](09-neighbourAxis-and-4-more.md#frag-25c553f2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -150,7 +150,7 @@ lemma neighbourMatrix_apply_of_notMem [DecidableEq X] [DecidableEq X'']
   rw [neighbourMatrix_apply, map_add, map_mul, neighbourScale_apply_of_notMem hw hw_star]
   split_ifs <;> simp
 ```
-<sub>`frag:12133361` · L362–367 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`evalAt`](../../../../Lib/Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`neighbourMatrix`](09-neighbourAxis-and-4-more.md#frag-bb89b1db), [`neighbourMatrix_apply`](#frag-f41a6b0a), [`neighbourScale_apply_of_notMem`](14-neighbourScale_apply_of_notMem.md#frag-b2dda403)</sub>
+<sub>`frag:12133361` · L362–367 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`evalAt`](../../../../Lib/Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`neighbourMatrix`](09-neighbourAxis-and-4-more.md#frag-bb89b1db), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`neighbourMatrix_apply`](#frag-f41a6b0a), [`neighbourScale_apply_of_notMem`](14-neighbourScale_apply_of_notMem.md#frag-b2dda403)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -177,7 +177,7 @@ lemma neighbourCoeff_apply_of_notMem {w : FinPlace E} (hw : w ∉ P) (hw_star : 
     simp only [neighbourCoeff, Sum.elim_inl, Sum.elim_inr, Pi.zero_apply, map_zero, map_mul,
       neighbourScale_apply_of_notMem hw hw_star, zero_mul]
 ```
-<sub>`frag:79f29271` · L370–376 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`evalAt`](../../../../Lib/Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`neighbourCoeff`](09-neighbourAxis-and-4-more.md#frag-91d9d274), [`neighbourScale_apply_of_notMem`](14-neighbourScale_apply_of_notMem.md#frag-b2dda403)</sub>
+<sub>`frag:79f29271` · L370–376 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`evalAt`](../../../../Lib/Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`neighbourCoeff`](09-neighbourAxis-and-4-more.md#frag-91d9d274), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`neighbourScale_apply_of_notMem`](14-neighbourScale_apply_of_notMem.md#frag-b2dda403)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

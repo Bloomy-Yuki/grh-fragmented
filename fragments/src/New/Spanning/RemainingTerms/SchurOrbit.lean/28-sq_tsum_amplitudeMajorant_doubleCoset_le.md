@@ -37,11 +37,13 @@ content_hash: 2d5a0c6309fa
 **Source:** [`src/New/Spanning/RemainingTerms/SchurOrbit.lean` L916–963](../../../../../../src/New/Spanning/RemainingTerms/SchurOrbit.lean#L916-L963) · **File overview:** [SchurOrbit.lean](README.md)
 
 **Depends on:**
+- [`G`, `Classes`, `ResidueGL`, `BesselCoord`, `M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`termsOver`, `classUnipotent₀`, `translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`amplitudeMajorant`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-c32711a0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`unipotentCovolume`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91) · `src/New/Spanning/Unfolding/Setup.lean`
-- [`BesselCoord`, `M`, `G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-55f320d9) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`minorGauge`, `isotropicRowsIndex`, `minorNorm`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-a270164a) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
@@ -87,7 +89,7 @@ theorem sq_tsum_amplitudeMajorant_doubleCoset_le (h_over : γ ∈ S.termsOver c 
           (S.b ^ 13 / S.M ^ 2) ^ (min 𝔰.ϱ j * 𝔰.k * numInfPlaces E)) ^ 2 *
         (S.N ^ numInfPlaces E / S.minorGauge j c c' γ) ^ 𝔰.k) := by
 ```
-<sub>`frag:8057c8db` · L916–931 · uses [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`amplitudeMajorant`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-c32711a0), [`unipotentCovolume`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91), [`BesselCoord`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f) +2 more</sub>
+<sub>`frag:8057c8db` · L916–931 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -138,7 +140,7 @@ TODO(agent): one line saying what this block is.
     ← ofReal_mul (by positivity), h_ratio, mul_pow _ _ 𝔰.k]
   exact ofReal_le_ofReal (le_of_eq (by ring))
 ```
-<sub>`frag:07032774` · L933–963 · uses [`unipotentCovolume`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91), [`unipotentCovolume_pos`](../../Unfolding/Setup.lean/32-unipotentCovolume_pos.md#frag-14ad27aa), [`b_pos`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-9c6ea7b9), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`amplitudeMajorant`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-c32711a0), [`schurIntegral`](../SchurTest.lean/02-boxCutoff-and-3-more.md#frag-5929980e), [`sq_lintegral_le`](../../../../Lib/General/Measure/IdempotentKernel.lean/05-sq_lintegral_le.md#frag-dea49066) +12 more</sub>
+<sub>`frag:07032774` · L933–963 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`unipotentCovolume`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91), [`unipotentCovolume_pos`](../../Unfolding/Setup.lean/32-unipotentCovolume_pos.md#frag-14ad27aa), [`b_pos`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-9c6ea7b9), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

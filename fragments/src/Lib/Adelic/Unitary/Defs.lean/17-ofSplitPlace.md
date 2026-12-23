@@ -37,9 +37,11 @@ content_hash: 6ed2618322e2
 
 **Depends on:**
 - [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf`](10-localIntGL-and-3-more.md#frag-b6203006)
 - [`singleGL`](05-singleGL.md#frag-54bc06f7)
 - [`singleGL_mul_star_singleGL_inv_mem_U`](16-singleGL_mul_star_singleGL_inv_mem_U.md#frag-d7bc0918)
+- [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`GL_ext_evalAt`](08-GL_ext_evalAt-and-4-more.md#frag-977329b9)
 
 **Used by:**
@@ -169,7 +171,7 @@ def ofSplitPlace : GL n (LocField w) →* Gf E n :=
     Subtype.ext <| GL_ext_evalAt fun u ↦ by
       by_cases hu : u = w <;> aesop
 ```
-<sub>`frag:e556a9c1` · L356–362 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`Gf`](10-localIntGL-and-3-more.md#frag-b6203006), [`singleGL`](05-singleGL.md#frag-54bc06f7), [`singleGL_mul_star_singleGL_inv_mem_U`](16-singleGL_mul_star_singleGL_inv_mem_U.md#frag-d7bc0918), [`GL_ext_evalAt`](08-GL_ext_evalAt-and-4-more.md#frag-977329b9)</sub>
+<sub>`frag:e556a9c1` · L356–362 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](10-localIntGL-and-3-more.md#frag-b6203006), [`singleGL`](05-singleGL.md#frag-54bc06f7), [`singleGL_mul_star_singleGL_inv_mem_U`](16-singleGL_mul_star_singleGL_inv_mem_U.md#frag-d7bc0918), [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`GL_ext_evalAt`](08-GL_ext_evalAt-and-4-more.md#frag-977329b9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -43,6 +43,7 @@ content_hash: 7887ae74ff38
 
 **Used by:**
 - [`exists_columnSpace_eq_smul_coordProjector`](../../../Adelic/TraceFormula/CoprimeFactors.lean/18-exists_columnSpace_eq_smul_coordProjector.md#frag-7d519166) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
+- [`exists_eq_one_add_mul_mul_and_map_trace_ne_zero`](../../../GaloisRep/Main/CuspidalTypes.lean/04-exists_eq_one_add_mul_mul_and_map_trace_ne_zero.md#frag-4e3ec99e) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
 - [`exists_invTransposeGL_inv_eq`](17-exists_invTransposeGL_inv_eq.md#frag-c402c217)
 - [`inv_distribHaarChar_GL_eq_genIndex_det`](../../Measure/HaarModulus.lean/20-inv_distribHaarChar_GL_eq_genIndex_det.md#frag-189906e0) · `src/Lib/General/Measure/HaarModulus.lean`
 <!-- /frag:links -->

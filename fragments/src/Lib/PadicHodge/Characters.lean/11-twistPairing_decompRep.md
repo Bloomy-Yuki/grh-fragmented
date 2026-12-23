@@ -36,9 +36,9 @@ content_hash: ea4cf2611c4d
 **Source:** [`src/Lib/PadicHodge/Characters.lean` L311–318](../../../../../src/Lib/PadicHodge/Characters.lean#L311-L318) · **File overview:** [Characters.lean](README.md)
 
 **Depends on:**
-- [`Ω`, `decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`Ω`, `decompGroup`, `ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`_root_.New.GalRep`, `decompRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`twistPairing`](10-twistPairing.md#frag-c40f9eac)
-- [`decompRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 
 **Used by:**
 - [`isAdmissible_twist`](12-isAdmissible_twist.md#frag-0e14cb4e)
@@ -63,7 +63,7 @@ lemma twistPairing_decompRep (h_twist : ∀ g : Gal(Ω/E), (r' g).val = (μ g).v
       (decompRep r A g x) = decompRep r' A g (twistPairing ℓ m u x) := by
   simp [h_twist, twistPairing, mul_comm]
 ```
-<sub>`frag:e2123cb6` · L311–318 · uses [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`twistPairing`](10-twistPairing.md#frag-c40f9eac), [`decompRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318)</sub>
+<sub>`frag:e2123cb6` · L311–318 · uses [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`_root_.New.GalRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`twistPairing`](10-twistPairing.md#frag-c40f9eac), [`decompRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

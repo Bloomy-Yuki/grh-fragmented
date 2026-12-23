@@ -38,6 +38,7 @@ content_hash: fbb3391292e7
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
+- [`DescentPair`](09-DescentPair.md#frag-37e6e5a8)
 - [`tensorPoly`](18-formAction-and-1-more.md#frag-82668468)
 - [`letterPoly`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-753e9af2) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 
@@ -68,7 +69,7 @@ lemma tensorPoly_vecMulVec (a : WeylIndex n O.colsPlus → ℂ) (b : WeylIndex n
   simp [tensorPoly, linearCombination_apply, sum_prod_type, sum_mul_sum, vecMulVec_apply, mul_smul,
     Pi.single_apply]
 ```
-<sub>`frag:9627bd20` · L334–346 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`tensorPoly`](18-formAction-and-1-more.md#frag-82668468), [`letterPoly`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-753e9af2)</sub>
+<sub>`frag:9627bd20` · L334–346 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`tensorPoly`](18-formAction-and-1-more.md#frag-82668468), [`letterPoly`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-753e9af2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

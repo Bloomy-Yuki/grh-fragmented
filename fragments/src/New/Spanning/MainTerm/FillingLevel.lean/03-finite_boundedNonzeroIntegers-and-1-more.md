@@ -39,6 +39,8 @@ content_hash: dbb0fe60c1c3
 
 **Depends on:**
 - [`boundedNonzeroIntegers`](02-IsIntegralOff-and-2-more.md#frag-16b00153)
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
@@ -63,7 +65,7 @@ lemma finite_boundedNonzeroIntegers : S.boundedNonzeroIntegers.Finite := by
   rw [← InfinitePlace.apply, ← mk_Φ (InfinitePlace.mk φ), InfinitePlace.apply]
   exact h_le _
 ```
-<sub>`frag:62a24064` · L71–78 · uses [`boundedNonzeroIntegers`](02-IsIntegralOff-and-2-more.md#frag-16b00153), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
+<sub>`frag:62a24064` · L71–78 · uses [`boundedNonzeroIntegers`](02-IsIntegralOff-and-2-more.md#frag-16b00153), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +90,7 @@ lemma finite_quotient_boundedNonzeroIntegers :
   Finite.preimage (f := Units.val) Units.val_injective.injOn
     (S.finite_boundedNonzeroIntegers.image2 (fun δ δ' : E ↦ δ / δ') S.finite_boundedNonzeroIntegers)
 ```
-<sub>`frag:7b11f718` · L81–85 · uses [`boundedNonzeroIntegers`](02-IsIntegralOff-and-2-more.md#frag-16b00153), [`finite_boundedNonzeroIntegers`](#frag-62a24064)</sub>
+<sub>`frag:7b11f718` · L81–85 · uses [`boundedNonzeroIntegers`](02-IsIntegralOff-and-2-more.md#frag-16b00153), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`finite_boundedNonzeroIntegers`](#frag-62a24064)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

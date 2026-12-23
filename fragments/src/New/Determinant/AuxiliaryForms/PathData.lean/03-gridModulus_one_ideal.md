@@ -37,6 +37,8 @@ content_hash: 8975257c4703
 
 **Depends on:**
 - [`gridModulus`, `gridLevelGen`](02-instNeZeroNatB-and-2-more.md#frag-01d663be)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`untwistedModulus`](../../../OneLift/ComparisonOperator/ExchangeData.lean/05-carrierCoeff-and-1-more.md#frag-2891c94c) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`ideal_untwistedModulus_eq_span`](../../../OneLift/ComparisonOperator/ExchangeData.lean/06-ideal_untwistedModulus_eq_span.md#frag-4cf6815a) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 
@@ -62,7 +64,7 @@ lemma gridModulus_one_ideal : (D.gridModulus 1).ideal = span {D.gridLevelGen} :=
   rw [show (D.gridModulus 1).ideal = (D.untwistedModulus D.natB).ideal by rfl',
     D.ideal_untwistedModulus_eq_span]
 ```
-<sub>`frag:e762e16e` · L75–78 · uses [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`gridLevelGen`](02-instNeZeroNatB-and-2-more.md#frag-84785a20), [`untwistedModulus`](../../../OneLift/ComparisonOperator/ExchangeData.lean/05-carrierCoeff-and-1-more.md#frag-2891c94c), [`ideal_untwistedModulus_eq_span`](../../../OneLift/ComparisonOperator/ExchangeData.lean/06-ideal_untwistedModulus_eq_span.md#frag-4cf6815a)</sub>
+<sub>`frag:e762e16e` · L75–78 · uses [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridLevelGen`](02-instNeZeroNatB-and-2-more.md#frag-84785a20), [`untwistedModulus`](../../../OneLift/ComparisonOperator/ExchangeData.lean/05-carrierCoeff-and-1-more.md#frag-2891c94c), [`ideal_untwistedModulus_eq_span`](../../../OneLift/ComparisonOperator/ExchangeData.lean/06-ideal_untwistedModulus_eq_span.md#frag-4cf6815a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

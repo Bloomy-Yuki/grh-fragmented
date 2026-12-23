@@ -39,11 +39,11 @@ content_hash: 28ad79ed377e
 
 **Depends on:**
 - [`avatar`](03-avatar.md#frag-4f2d6ca8)
+- [`AlgHeckeChar`, `AlgHeckeChar.character`, `AlgHeckeChar.infinityType`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`exists_avatar`](02-exists_avatar.md#frag-73d78f11)
 - [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`artinMap`](../../ClassField/Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`AlgHeckeChar.character`, `AlgHeckeChar.infinityType`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-e3ddaf72) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`adeleExtension`](../../ClassField/Places/ValuationSubrings.lean/32-adeleExtension.md#frag-f7d76440) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 
 **Used by:**
@@ -51,6 +51,7 @@ content_hash: 28ad79ed377e
 - [`New.GaloisRep.sphericalCompat_std`](../../GaloisRep/Main/AllRanks.lean/12-New.GaloisRep.sphericalCompat_std.md#frag-bb84a44b) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`avatarCompatAt_of_type_eq_zero`](49-avatarCompatAt_of_type_eq_zero.md#frag-e93235d4)
 - [`eventually_exists_hasRootChain`](../../../New/Congruences/FirstOrder/HeckeStrings.lean/14-eventually_exists_hasRootChain.md#frag-2e171cf5) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
+- [`IsRepOfType.twist_avatar`](../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/19-IsRepOfType.twist_avatar.md#frag-cdc0c372) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`exists_stickelbergerSystem_β_le_and_norm_eq`](../../../New/Congruences/Selmer/LValueSystems.lean/14-exists_stickelbergerSystem_-_le_and_norm_eq.md#frag-0643387a) · `src/New/Congruences/Selmer/LValueSystems.lean`
 - [`avatar_localArtin`](05-avatar_localArtin.md#frag-29afb8c8)
 - [`invAvatar_eq_of_artinMap_eq`](../../../New/Congruences/Selmer/ClassSums.lean/14-invAvatar_eq_of_artinMap_eq.md#frag-8f14953e) · `src/New/Congruences/Selmer/ClassSums.lean`
@@ -73,7 +74,7 @@ states that `avatar θ` is continuous. -/
 lemma continuous_avatar : Continuous (avatar θ) :=
   (exists_avatar.choose_spec θ).1
 ```
-<sub>`frag:12b8e2eb` · L143–149 · uses [`avatar`](03-avatar.md#frag-4f2d6ca8), [`exists_avatar`](02-exists_avatar.md#frag-73d78f11)</sub>
+<sub>`frag:12b8e2eb` · L143–149 · uses [`avatar`](03-avatar.md#frag-4f2d6ca8), [`AlgHeckeChar`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0), [`exists_avatar`](02-exists_avatar.md#frag-73d78f11)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +103,7 @@ lemma avatar_apply_of_artinMap_eq {x : (𝔸f K)ˣ} {g : Gal(Ω/K)} (hg : artinM
       ∏ σ : K →+* ℂ, adeleExtension (ιℓ.toRingHom.comp σ) x ^ θ.infinityType σ :=
   (exists_avatar.choose_spec θ).2 x g hg
 ```
-<sub>`frag:a54f0345` · L152–160 · uses [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`artinMap`](../../ClassField/Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21), [`avatar`](03-avatar.md#frag-4f2d6ca8), [`AlgHeckeChar.character`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-e3ddaf72), [`adeleExtension`](../../ClassField/Places/ValuationSubrings.lean/32-adeleExtension.md#frag-f7d76440), [`AlgHeckeChar.infinityType`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-7d83ab86), [`exists_avatar`](02-exists_avatar.md#frag-73d78f11)</sub>
+<sub>`frag:a54f0345` · L152–160 · uses [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`artinMap`](../../ClassField/Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21), [`avatar`](03-avatar.md#frag-4f2d6ca8), [`AlgHeckeChar`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0), [`AlgHeckeChar.character`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-e3ddaf72), [`adeleExtension`](../../ClassField/Places/ValuationSubrings.lean/32-adeleExtension.md#frag-f7d76440), [`AlgHeckeChar.infinityType`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-7d83ab86) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

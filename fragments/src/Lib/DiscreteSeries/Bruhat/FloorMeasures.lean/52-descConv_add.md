@@ -37,6 +37,9 @@ content_hash: 6359b7b0a3fd
 
 **Depends on:**
 - [`descConv`](48-descConv-and-3-more.md#frag-8dbe9999)
+- [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`descConv_succ`](53-descConv_succ.md#frag-b884020b)
@@ -64,7 +67,7 @@ lemma descConv_add (i j a : ℕ) :
     rw [show i + 1 + j = i + j + 1 by ring, descConv, ih, mconv_assoc,
       show a + 1 + i = a + (i + 1) by ring]
 ```
-<sub>`frag:0d6a7883` · L979–986 · uses [`descConv`](48-descConv-and-3-more.md#frag-8dbe9999)</sub>
+<sub>`frag:0d6a7883` · L979–986 · uses [`descConv`](48-descConv-and-3-more.md#frag-8dbe9999), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,7 +38,9 @@ content_hash: f642c2f7ccc9
 
 **Depends on:**
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`mirabolic`](16-mirabolic.md#frag-2e5ddc43)
+- [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825)
 - [`upOperator`](15-upOperator.md#frag-1ac6c8aa)
 - [`exists_inclGL_eq_conj_diagNInv`](32-exists_inclGL_eq_conj_diagNInv.md#frag-471b5dbf)
 - [`reductionGL`, `inclGL`](09-inclGL-and-2-more.md#frag-c55ebe90)
@@ -69,7 +71,7 @@ lemma mirabolic_fix_upOperator
     {g : GL (n ⊕ Unit) (LocProd P)} (hg : g ∈ Λ.mirabolic) :
     π.ρ g (upOperator π φ) = upOperator π φ := by
 ```
-<sub>`frag:e7521022` · L566–573 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`mirabolic`](16-mirabolic.md#frag-2e5ddc43), [`upOperator`](15-upOperator.md#frag-1ac6c8aa)</sub>
+<sub>`frag:e7521022` · L566–573 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`mirabolic`](16-mirabolic.md#frag-2e5ddc43), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`upOperator`](15-upOperator.md#frag-1ac6c8aa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +117,7 @@ TODO(agent): one line saying what this block is.
   refine sum_equiv (toPerm (reductionGL k)) (by simp [h_last]) fun y hy ↦ ?_
   rw [h_term y (mem_filter.1 hy).2, toPerm_apply, h_last]
 ```
-<sub>`frag:d2119160` · L575–600 · uses [`exists_inclGL_eq_conj_diagNInv`](32-exists_inclGL_eq_conj_diagNInv.md#frag-471b5dbf), [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90), [`diagNInv`](11-diagNInv-and-2-more.md#frag-c23d2649), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932), [`lastRowColGL`](13-lastRowColGL.md#frag-94b15bfe), [`mirabolic`](16-mirabolic.md#frag-2e5ddc43), [`mem_mirabolic`](17-mem_mirabolic.md#frag-83c859d7), [`lastRowColGL_smul_lastBasisVector`](14-lastRowColGL_col_and_row-and-2-more.md#frag-eba25468) +1 more</sub>
+<sub>`frag:d2119160` · L575–600 · uses [`exists_inclGL_eq_conj_diagNInv`](32-exists_inclGL_eq_conj_diagNInv.md#frag-471b5dbf), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`diagNInv`](11-diagNInv-and-2-more.md#frag-c23d2649), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932), [`lastRowColGL`](13-lastRowColGL.md#frag-94b15bfe) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

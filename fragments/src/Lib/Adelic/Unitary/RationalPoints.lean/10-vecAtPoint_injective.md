@@ -37,6 +37,7 @@ content_hash: b903bd1f41e8
 
 **Depends on:**
 - [`vecAtPoint`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
@@ -58,7 +59,7 @@ lemma vecAtPoint_injective : Function.Injective V.vecAtPoint := fun y z h ↦
   (toAdele (E := E)).injective.comp_left
     (Matrix.mulVec_injective_of_isUnit V.x⁻¹.isUnit (by simpa [vecAtPoint] using h))
 ```
-<sub>`frag:daae7a44` · L212–215 · uses [`vecAtPoint`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
+<sub>`frag:daae7a44` · L212–215 · uses [`vecAtPoint`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

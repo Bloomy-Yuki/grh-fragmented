@@ -39,10 +39,13 @@ content_hash: 50e9fb111492
 - [`Devissage`](../Etale/BijectiveComparisons.lean/19-StepwiseFourLemma-and-1-more.md#frag-8872dffa) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`truncMap`](08-truncMap.md#frag-9a798202)
 - [`degreeTrunc_comp_lerayHirsch`](07-degreeTrunc_comp_precomp-and-1-more.md#frag-2469ee69)
+- [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`lerayHirsch.longExact_hom`](12-lerayHirsch.longExact_hom.md#frag-3138d666)
 - [`isLerayHirschBasis_iff_allBijective_truncMap`](09-isLerayHirschBasis_iff_allBijective_truncMap.md#frag-4671c19a)
-- [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`H.subsingleton_of_id_eq_zero`](../Etale/BijectiveComparisons.lean/18-IsClosedClass.iff_of_isIso-and-1-more.md#frag-32150de6) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`four_lemma`](../../General/Algebra/LongExactSequences.lean/18-four_lemma.md#frag-62500e4e) · `src/Lib/General/Algebra/LongExactSequences.lean`
+- [`five_lemma`](../../General/Algebra/LongExactSequences.lean/19-five_lemma.md#frag-3888e9ce) · `src/Lib/General/Algebra/LongExactSequences.lean`
 
 **Used by:**
 - [`isClosedClass_isLerayHirschBasis`](14-isClosedClass_isLerayHirschBasis.md#frag-0d2bc276)
@@ -65,7 +68,7 @@ the five lemma and the four lemmas hold for them along short exact sequences of 
 lemma lerayHirsch.devissage :
     Devissage fun (S : A ⥤ Ab) (n : ℕ) ↦ truncMap (degreeTrunc_comp_lerayHirsch θ S n) := by
 ```
-<sub>`frag:daaf92e6` · L269–272 · uses [`Devissage`](../Etale/BijectiveComparisons.lean/19-StepwiseFourLemma-and-1-more.md#frag-8872dffa), [`truncMap`](08-truncMap.md#frag-9a798202), [`degreeTrunc_comp_lerayHirsch`](07-degreeTrunc_comp_precomp-and-1-more.md#frag-2469ee69)</sub>
+<sub>`frag:daaf92e6` · L269–272 · uses [`Devissage`](../Etale/BijectiveComparisons.lean/19-StepwiseFourLemma-and-1-more.md#frag-8872dffa), [`truncMap`](08-truncMap.md#frag-9a798202), [`degreeTrunc_comp_lerayHirsch`](07-degreeTrunc_comp_precomp-and-1-more.md#frag-2469ee69), [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +101,7 @@ TODO(agent): one line saying what this block is.
   -- a map between groups with one element is bijective
   aesop
 ```
-<sub>`frag:d8ab8388` · L274–286 · uses [`lerayHirsch.longExact_hom`](12-lerayHirsch.longExact_hom.md#frag-3138d666), [`isLerayHirschBasis_iff_allBijective_truncMap`](09-isLerayHirschBasis_iff_allBijective_truncMap.md#frag-4671c19a), [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`H.subsingleton_of_id_eq_zero`](../Etale/BijectiveComparisons.lean/18-IsClosedClass.iff_of_isIso-and-1-more.md#frag-32150de6)</sub>
+<sub>`frag:d8ab8388` · L274–286 · uses [`lerayHirsch.longExact_hom`](12-lerayHirsch.longExact_hom.md#frag-3138d666), [`isLerayHirschBasis_iff_allBijective_truncMap`](09-isLerayHirschBasis_iff_allBijective_truncMap.md#frag-4671c19a), [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`H.subsingleton_of_id_eq_zero`](../Etale/BijectiveComparisons.lean/18-IsClosedClass.iff_of_isIso-and-1-more.md#frag-32150de6), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`four_lemma`](../../General/Algebra/LongExactSequences.lean/18-four_lemma.md#frag-62500e4e), [`five_lemma`](../../General/Algebra/LongExactSequences.lean/19-five_lemma.md#frag-3888e9ce)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

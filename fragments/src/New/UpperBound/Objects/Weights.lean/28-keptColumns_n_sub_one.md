@@ -37,6 +37,8 @@ content_hash: 8da76bec5303
 
 **Depends on:**
 - [`keptColumns`](04-lastEntry-and-3-more.md#frag-1eb78309)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`n`, `t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`ten_thousand_le_m`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-b29474d1) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`t_odd`](../../../Reduction/Data/Magnitudes.lean/32-t_odd.md#frag-e4ab4bb3) · `src/New/Reduction/Data/Magnitudes.lean`
@@ -62,7 +64,7 @@ of the weight on `X_m` keeps its height under branching to `Y_m`. Hence the weig
 `μ(Y_m)` have the same last entry. -/
 lemma keptColumns_n_sub_one : D.keptColumns (D.n D.m - 1) = 0 := by
 ```
-<sub>`frag:0443bc21` · L567–570 · uses [`keptColumns`](04-lastEntry-and-3-more.md#frag-1eb78309), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610)</sub>
+<sub>`frag:0443bc21` · L567–570 · uses [`keptColumns`](04-lastEntry-and-3-more.md#frag-1eb78309), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +92,7 @@ TODO(agent): one line saying what this block is.
     omega
   exact ite_eq_right fun h_block ↦ D.not_dvd_sub_k l h_between h_block.2
 ```
-<sub>`frag:7b52625e` · L572–579 · uses [`ten_thousand_le_m`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-b29474d1), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`t_odd`](../../../Reduction/Data/Magnitudes.lean/32-t_odd.md#frag-e4ab4bb3), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`n_succ`](06-n_zero-and-7-more.md#frag-c9a5f5e6), [`not_dvd_sub_k`](15-columnCount_eq_zero_of_lt_k-and-3-more.md#frag-118178bc)</sub>
+<sub>`frag:7b52625e` · L572–579 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ten_thousand_le_m`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-b29474d1), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`t_odd`](../../../Reduction/Data/Magnitudes.lean/32-t_odd.md#frag-e4ab4bb3), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`n_succ`](06-n_zero-and-7-more.md#frag-c9a5f5e6), [`not_dvd_sub_k`](15-columnCount_eq_zero_of_lt_k-and-3-more.md#frag-118178bc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

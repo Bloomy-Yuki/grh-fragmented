@@ -39,7 +39,8 @@ content_hash: 1db404bf3554
 **Depends on:**
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Space.ScalesTranslations`](10-Space.ScalesTranslations.md#frag-838df216)
-- [`ω`, `ϱ`, `finVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝒮`, `ω`, `ϱ`, `finVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`scalarFin`](../FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 - [`omega_mem_finitePart`](../../Construction/VacuumProjections.lean/53-omega_mem_finitePart.md#frag-657b8325) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`scalarFin_mulVec`](08-scalarFin_mulVec.md#frag-b2c184fa)
@@ -69,7 +70,7 @@ in `Gf E n`. -/
 lemma omega_inv_comp {u : unitary (𝔸f E)} {a : 𝔸f E} (hL : V.ScalesTranslations σ (u * a) L) :
     V.ScalesTranslations σ a ((V.ω (1, (scalarFin n u)⁻¹)).toLinearMap ∘ₛₗ L) where
 ```
-<sub>`frag:b843b05e` · L259–266 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Space.ScalesTranslations`](10-Space.ScalesTranslations.md#frag-838df216), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`scalarFin`](../FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b)</sub>
+<sub>`frag:b843b05e` · L259–266 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Space.ScalesTranslations`](10-Space.ScalesTranslations.md#frag-838df216), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`scalarFin`](../FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
     rw [hL.map_rho hf, omega_rho, mulVec_finVec, ← h_scalar]
     rfl
 ```
-<sub>`frag:768b63b1` · L268–277 · uses [`omega_mem_finitePart`](../../Construction/VacuumProjections.lean/53-omega_mem_finitePart.md#frag-657b8325), [`scalarFin`](../FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b), [`scalarFin_mulVec`](08-scalarFin_mulVec.md#frag-b2c184fa), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`omega_rho`](../../Construction/AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-7f558400), [`_root_.New.mulVec_finVec`](../../Construction/VacuumProjections.lean/08-exists_rho_integrated_eq-and-4-more.md#frag-6716b653)</sub>
+<sub>`frag:768b63b1` · L268–277 · uses [`omega_mem_finitePart`](../../Construction/VacuumProjections.lean/53-omega_mem_finitePart.md#frag-657b8325), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`scalarFin`](../FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b), [`scalarFin_mulVec`](08-scalarFin_mulVec.md#frag-b2c184fa), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

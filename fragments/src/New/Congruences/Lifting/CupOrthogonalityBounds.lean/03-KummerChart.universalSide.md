@@ -36,8 +36,12 @@ content_hash: 107fc62335d3
 **Source:** [`src/New/Congruences/Lifting/CupOrthogonalityBounds.lean` L90–107](../../../../../../src/New/Congruences/Lifting/CupOrthogonalityBounds.lean#L90-L107) · **File overview:** [CupOrthogonalityBounds.lean](README.md)
 
 **Depends on:**
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`LetterRoot`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-9920853a) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`crysCocycles`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`crysCocycles.fg`](../../../../Lib/PadicHodge/BlochKato.lean/30-crysCocycles.fg.md#frag-e08ea1f8) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`InClass.isPotentiallyCrystalline`, `InClass.isAdmissible`, `InClass.mem_of_jump_ne_zero`, `InClass.isKilledBy_of_isWeilPair`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/04-InClass.isAdmissible-and-3-more.md#frag-cec5b7a4) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
@@ -77,7 +81,7 @@ noncomputable abbrev KummerChart.universalSide {F : Filter Γ}
     cocycleMap := LinearMap.id
     zero_mem := by simp [letterJumps] }
 ```
-<sub>`frag:47d7fc50` · L90–107 · uses [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`crysCocycles`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`crysCocycles.fg`](../../../../Lib/PadicHodge/BlochKato.lean/30-crysCocycles.fg.md#frag-e08ea1f8), [`InClass.isPotentiallyCrystalline`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/04-InClass.isAdmissible-and-3-more.md#frag-cec5b7a4), [`KummerChart.letterJumps`](02-IsTameType-and-1-more.md#frag-1bb8c9a4), [`InClass.isAdmissible`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/04-InClass.isAdmissible-and-3-more.md#frag-190fce1b), [`InClass.mem_of_jump_ne_zero`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/04-InClass.isAdmissible-and-3-more.md#frag-cc2dad59) +1 more</sub>
+<sub>`frag:47d7fc50` · L90–107 · uses [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f), [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`LetterRoot`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-9920853a), [`crysCocycles`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`crysCocycles.fg`](../../../../Lib/PadicHodge/BlochKato.lean/30-crysCocycles.fg.md#frag-e08ea1f8) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

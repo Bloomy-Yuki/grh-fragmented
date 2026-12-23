@@ -37,10 +37,13 @@ content_hash: 93eb2c002f36
 **Source:** [`src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean` L215–217](../../../../../../src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean#L215-L217) · **File overview:** [DividedPowerEnvelope.lean](README.md)
 
 **Depends on:**
+- [`CrysTest`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-4223b912) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`pdIdeal`](../../Descent/TestCategory.lean/02-pdIdeal.md#frag-84ed1747) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 
 **Used by:**
 - [`bijective_comp_toPdReduction_app`](../ComparisonMap.lean/11-bijective_comp_toPdReduction_app.md#frag-d6d5ae48) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`hasCrysComparison_of_witt`](../ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`sum_linearFrob_apply_eq_zero`](../../CrystallineFrobenius.lean/17-sum_linearFrob_apply_eq_zero.md#frag-c3fbc3cf) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 <!-- /frag:links -->
 
 <a id="frag-7188bb71"></a>
@@ -56,7 +59,7 @@ content_hash: 93eb2c002f36
 lemma CrysTest.p_eq_zero_mod_pdIdeal : (p : E ⧸ pdIdeal E) = 0 :=
   eq_zero_iff_mem.mpr E.property.p_mem_pdIdeal
 ```
-<sub>`frag:7188bb71` · L215–217 · uses [`pdIdeal`](../../Descent/TestCategory.lean/02-pdIdeal.md#frag-84ed1747)</sub>
+<sub>`frag:7188bb71` · L215–217 · uses [`CrysTest`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-4223b912), [`pdIdeal`](../../Descent/TestCategory.lean/02-pdIdeal.md#frag-84ed1747)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

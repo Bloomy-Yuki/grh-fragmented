@@ -37,6 +37,7 @@ content_hash: dfafb25bda0e
 
 **Depends on:**
 - [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stringMapFin`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-8db290fc) · `src/Lib/Weil/Periods/PointLattice.lean`
 - [`𝔸f`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70)
@@ -68,7 +69,7 @@ lemma stringMapFin_stringPower {Y' : Grading V' N X' (s - 1)}
   -- Take the finite component.
   simpa [stringMapFin, mulVec, dotProduct, Prod.snd_sum, toAdele] using congrArg Prod.snd h_adele
 ```
-<sub>`frag:47deb819` · L302–312 · uses [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`stringMapFin`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-8db290fc), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70), [`stringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`stringMap_mulVec_stringPower`](12-stringMap_mulVec_stringPower.md#frag-98bf5519)</sub>
+<sub>`frag:47deb819` · L302–312 · uses [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stringMapFin`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-8db290fc), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70), [`stringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`stringMap_mulVec_stringPower`](12-stringMap_mulVec_stringPower.md#frag-98bf5519)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

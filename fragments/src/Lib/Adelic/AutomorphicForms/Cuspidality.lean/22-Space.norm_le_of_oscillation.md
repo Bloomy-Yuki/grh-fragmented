@@ -37,17 +37,20 @@ content_hash: 6074b3fec898
 
 **Depends on:**
 - [`IsCuspKernel`](../RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`GInf`, `G`, `HasLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`G`, `HasLevel`, `GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`dilationGroup`](../../Reduction/FirstMinimumShortBases.lean/07-dilationGroup.md#frag-e3afd580) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`RadicalCovered`](04-adelicCoords-and-2-more.md#frag-dd22f172)
 - [`IsLevel.isCompact`](../../Unitary/Defs.lean/28-IsLevel.isCompact.md#frag-ccb40c00) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`adelicCoords_gram_eq_zero`, `adelicCoords_evalInf_ne_zero`, `ratEmbed_move`](06-adelicCoords_gram-and-5-more.md#frag-7c90ad01)
 - [`mem_dilationGroup_of_ratEmbed_mem_radical`](07-mem_dilationGroup_of_ratEmbed_mem_radical.md#frag-170bf43b)
+- [`norm_le_of_dist_le`](../UnipotentRadical.lean/15-norm_le_of_dist_le.md#frag-95c20994) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
 
 **Used by:**
 - [`exists_norm_le_of_radicalCovered`](31-exists_norm_le_of_radicalCovered.md#frag-3e2603ab)
@@ -77,7 +80,7 @@ theorem Space.norm_le_of_oscillation [Nonempty n] (he : IsCuspKernel B e) {X : M
     (hD : ∀ z : GInf E s, dist z 1 ≤ δ → ‖F (g * (z * y, 1)) - F (g * (y, 1))‖ ≤ D) :
     ‖F (g * (y, 1))‖ ≤ D := by
 ```
-<sub>`frag:a24bdc2e` · L602–615 · uses [`IsCuspKernel`](../RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`HasLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) +3 more</sub>
+<sub>`frag:a24bdc2e` · L602–615 · uses [`IsCuspKernel`](../RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +114,7 @@ TODO(agent): one line saying what this block is.
     rw [h_split, h_level k hk, dist_eq_norm]
     exact hD z hz
 ```
-<sub>`frag:e81ea1b3` · L617–630 · uses [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsLevel.isCompact`](../../Unitary/Defs.lean/28-IsLevel.isCompact.md#frag-ccb40c00), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`adelicCoords_gram_eq_zero`](06-adelicCoords_gram-and-5-more.md#frag-7c90ad01), [`adelicCoords_evalInf_ne_zero`](06-adelicCoords_gram-and-5-more.md#frag-4c869f00), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`ratEmbed_move`](06-adelicCoords_gram-and-5-more.md#frag-0e4d72e0) +1 more</sub>
+<sub>`frag:e81ea1b3` · L617–630 · uses [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsLevel.isCompact`](../../Unitary/Defs.lean/28-IsLevel.isCompact.md#frag-ccb40c00), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`adelicCoords_gram_eq_zero`](06-adelicCoords_gram-and-5-more.md#frag-7c90ad01), [`adelicCoords_evalInf_ne_zero`](06-adelicCoords_gram-and-5-more.md#frag-4c869f00), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

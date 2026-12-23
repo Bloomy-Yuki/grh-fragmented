@@ -37,10 +37,11 @@ content_hash: 0395694f8192
 
 **Depends on:**
 - [`IsUnitary`](../../Adelic/Hecke/ClassSums.lean/29-IsUnitary.md#frag-ed12ff7c) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`LocField`, `FinPlace.q`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelSpace`, `heckeFun`](../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`localIntGL`, `basicDoubleCoset`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`heckePoly`](../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-637e9040) · `src/Lib/GaloisRep/Main/Defs.lean`
-- [`FinPlace.q`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`heckeGL`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`FinPlace.q_bounds`, `FinPlace.one_lt_q`](../../Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-44827621) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`uniformizer`](../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -48,6 +49,7 @@ content_hash: 0395694f8192
 - [`heckeGL_dual`](../../Weil/Unramified/HeckeGL.lean/33-heckeGL_dual.md#frag-cf820f37) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`v_uniformizer`](../../Adelic/Adeles/Basic.lean/07-v_uniformizer.md#frag-918d1e87) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`New.Patching.le_norm_sq_of_isRoot_of_not_isRoot_mul`](18-New.Patching.le_norm_sq_of_isRoot_of_not_isRoot_mul.md#frag-8dff121a)
+- [`IsHeckeFunction.heckeFun_adjoint`](../../General/LinearAlgebra/IntegralLattices.lean/18-IsHeckeFunction.heckeFun_adjoint.md#frag-c670586d) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
 - [`isRoot_hecke_chain`](../../../New/Congruences/FirstOrder/HeckeStrings.lean/12-isRoot_hecke_chain.md#frag-6cd131bf) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
@@ -74,7 +76,7 @@ lemma New.Patching.isRoot_chain_of_norm (hB : IsUnitary ρ.ρ B)
     (h_norm : ‖c‖ ^ 2 * w.q ^ k = w.q ^ N) {i : ℕ} (hi : i < k) :
     P.IsRoot (c * w.q ^ i) := by
 ```
-<sub>`frag:de426e44` · L562–572 · uses [`IsUnitary`](../../Adelic/Hecke/ClassSums.lean/29-IsUnitary.md#frag-ed12ff7c), [`levelSpace`](../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`localIntGL`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`heckePoly`](../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-637e9040), [`FinPlace.q`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`heckeGL`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce)</sub>
+<sub>`frag:de426e44` · L562–572 · uses [`IsUnitary`](../../Adelic/Hecke/ClassSums.lean/29-IsUnitary.md#frag-ed12ff7c), [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`levelSpace`](../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`localIntGL`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`heckePoly`](../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-637e9040), [`FinPlace.q`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`heckeGL`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -166,7 +168,7 @@ TODO(agent): one line saying what this block is.
     lia
   lia
 ```
-<sub>`frag:1f234edf` · L574–645 · uses [`FinPlace.q`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace.q_bounds`](../../Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-44827621), [`uniformizer`](../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`heckeGL`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce), [`heckeFun`](../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-47388c06), [`localIntGL`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`basicDoubleCoset`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`isHeckeFunction_basicDoubleCoset`](../../Weil/Unramified/HeckeGL.lean/28-isHeckeFunction_basicDoubleCoset.md#frag-0d4dcf45) +5 more</sub>
+<sub>`frag:1f234edf` · L574–645 · uses [`FinPlace.q`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace.q_bounds`](../../Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-44827621), [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`uniformizer`](../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`heckeGL`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce), [`heckeFun`](../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-47388c06), [`localIntGL`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

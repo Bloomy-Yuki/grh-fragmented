@@ -38,9 +38,14 @@ content_hash: 11f41bae661d
 **Depends on:**
 - [`AbsGal`](../SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`Selmer.IsLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/23-Selmer.IsLatticeIn.md#frag-0bf7ed60) · `src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 
 **Used by:**
 - [`IsLatticeIn.det_one_sub`](../../FirstOrder/RibetElement.lean/08-IsLatticeIn.det_one_sub.md#frag-33364494) · `src/New/Congruences/FirstOrder/RibetElement.lean`
+- [`IsTraceIdeal.of_isLatticeIn`](../../FirstOrder/TraceRelations.lean/14-IsTraceIdeal.of_isLatticeIn.md#frag-89a9ae40) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`exists_tame_relations`](../../FirstOrder/TraceRelations.lean/30-exists_tame_relations.md#frag-7c3d1274) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`IsLatticeIn.eq_one`](11-IsLatticeIn.continuous-and-1-more.md#frag-b90ece02)
 - [`IsLatticeIn.trace_eq`](12-IsLatticeIn.trace_eq.md#frag-36eb900e)
 - [`IsLatticeIn.normLength_addVal_det_sub_one`](../../Selmer/MainSummands.lean/10-IsLatticeIn.normLength_addVal_det_sub_one.md#frag-cf911d31) · `src/New/Congruences/Selmer/MainSummands.lean`
@@ -71,7 +76,7 @@ lemma IsLatticeIn.exists_algHom (h : IsLatticeIn R u) :
       -- (b) `F` keeps determinants and traces
       ∀ A : Matrix n n O, (F A).det = A.det.val ∧ (F A).trace = A.trace.val := by
 ```
-<sub>`frag:d526f53e` · L276–289 · uses [`AbsGal`](../SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`Selmer.IsLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/23-Selmer.IsLatticeIn.md#frag-0bf7ed60)</sub>
+<sub>`frag:d526f53e` · L276–289 · uses [`AbsGal`](../SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`Selmer.IsLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/23-Selmer.IsLatticeIn.md#frag-0bf7ed60), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +105,7 @@ TODO(agent): one line saying what this block is.
   rw [det_units_conj, trace_units_conj]
   simp [trace, det_apply]
 ```
-<sub>`frag:7d83357b` · L291–299</sub>
+<sub>`frag:7d83357b` · L291–299 · uses [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

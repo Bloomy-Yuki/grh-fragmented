@@ -36,6 +36,7 @@ content_hash: d0de3b02852d
 **Source:** [`src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean` L221–226](../../../../../../src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean#L221-L226) · **File overview:** [SemisimpleRepresentations.lean](README.md)
 
 **Depends on:**
+- [`PiMatrix`](02-PiMatrix.md#frag-584dfbd8)
 - [`piMatrixUnit`](04-piMatrixUnit.md#frag-4753d62f)
 
 **Used by:**
@@ -60,7 +61,7 @@ this is the matrix Σ_i Σ_a f(E^i_{a0}) U_i f'(E^i_{0a}). -/
 def intertwiner (U : Fin m → Matrix N n k) : Matrix N n k :=
   ∑ i : Fin m, ∑ a : Fin (d i), f (piMatrixUnit i a) * U i * f' (piMatrixUnit i 0 a)
 ```
-<sub>`frag:80ec14f5` · L221–226 · uses [`piMatrixUnit`](04-piMatrixUnit.md#frag-4753d62f)</sub>
+<sub>`frag:80ec14f5` · L221–226 · uses [`PiMatrix`](02-PiMatrix.md#frag-584dfbd8), [`piMatrixUnit`](04-piMatrixUnit.md#frag-4753d62f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

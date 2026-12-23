@@ -39,7 +39,9 @@ content_hash: 26e67ed81764
 **Depends on:**
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
-- [`frameProducts`, `M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`, `frameProducts`, `M`, `Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`framePartX₀`](10-framePartX0.md#frag-ddd059eb)
 - [`classLatticeX₀`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-ce0f2dc2) · `src/New/Spanning/RemainingTerms/Data.lean`
@@ -54,6 +56,7 @@ content_hash: 26e67ed81764
 - [`isIntMatrix_mul_finAdeleMatrix_inv_smul`](05-isIntMatrix_mul_finAdeleMatrix_inv_smul.md#frag-7dc7dc01)
 - [`isIntMatrix_paddedLeading`](../FrameCount.lean/22-isStarStable_comap_O-and-2-more.md#frag-baae2fe8) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
 - [`finAdeleMatrix_smul`](../SiegelLemma.lean/03-finAdeleMatrix_conjTranspose-and-3-more.md#frag-7ec249b1) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
+- [`IsIntMatrix.smul`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-b6098d03) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`col_eq_zero_of_norm_lt_one`](../FrameCount.lean/03-col_eq_zero_of_norm_lt_one.md#frag-28ada89f) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
 - [`HasCellRank.sum_norm_sq_sub_mul_inv_lt_one`](24-HasCellRank.sum_norm_sq_sub_mul_inv_lt_one.md#frag-c611b733)
@@ -90,7 +93,7 @@ lemma HasCellRank.exists_framePartX₀_sub_eq {d : (𝔸f E)ˣ} (hγ : S.HasCell
     ∃ η : Matrix 𝔰.κ (Fin 𝔰.ϱ) E, IsIntMatrix (Ô E) (S.classCoordX₀ c * finAdeleMatrix η) ∧
       framePartX₀ γ' - framePartX₀ γ = (S.M : E) • (η * isotropicRows (S.frameProducts γ)) := by
 ```
-<sub>`frag:54532780` · L594–610 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`framePartX₀`](10-framePartX0.md#frag-ddd059eb), [`classLatticeX₀`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-ce0f2dc2), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) +4 more</sub>
+<sub>`frag:54532780` · L594–610 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -138,7 +141,7 @@ TODO(agent): one line saying what this block is.
     _ = (S.M : E) • (η'.submatrix id Fin.castSucc * isotropicRows (S.frameProducts γ)) := by
       rw [h_inv, Matrix.smul_mul, mul_paddedLeading_eq_submatrix_mul_isotropicRows h_zero]
 ```
-<sub>`frag:29634c25` · L612–639 · uses [`paddedLeading`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`framePartX₀`](10-framePartX0.md#frag-ddd059eb), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`two_le_M`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-045c5c1a), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`det_paddedLeading`](../BorderedDeterminant.lean/20-det_paddedLeading.md#frag-2beb7c5c), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) +12 more</sub>
+<sub>`frag:29634c25` · L612–639 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`paddedLeading`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`framePartX₀`](10-framePartX0.md#frag-ddd059eb), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`two_le_M`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-045c5c1a) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

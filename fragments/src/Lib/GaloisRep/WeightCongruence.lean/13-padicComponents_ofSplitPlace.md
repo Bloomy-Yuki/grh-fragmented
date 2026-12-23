@@ -36,14 +36,16 @@ content_hash: 032bb8ac608b
 **Source:** [`src/Lib/GaloisRep/WeightCongruence.lean` L470–489](../../../../../src/Lib/GaloisRep/WeightCongruence.lean#L470-L489) · **File overview:** [WeightCongruence.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`InducesPlacePair`](11-InducesPlacePair.md#frag-645291b9)
 - [`padicComponents`](02-padicComponents.md#frag-ee6954db)
 - [`ofSplitPlace`](../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`placeOfEmb`](../../ClassField/Places/ValuationSubrings.lean/24-placeOfEmb.md#frag-0567ebc1) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`weightEmbedding`](../../ClassField/Places/ValuationSubrings.lean/36-weightEmbedding.md#frag-477d6024) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`natCast_mem_placeOfEmb`](../../ClassField/Places/ValuationSubrings.lean/27-natCast_mem_placeOfEmb.md#frag-91c842f6) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`atPlace_ofSplitPlace_of_ne`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-1a4dce28) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`Gf.atPlace`](../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`New.GaloisRep.sphericalCompat_of_split`](../Main/SplitCase.lean/17-New.GaloisRep.sphericalCompat_of_split.md#frag-0cfa1b8b) · `src/Lib/GaloisRep/Main/SplitCase.lean`
@@ -65,7 +67,7 @@ lemma padicComponents_ofSplitPlace {τ : InfinitePlace E}
     (h_not_induces : ↑l ∈ w.asIdeal → ¬InducesPlacePair w τ) :
     padicComponents (ofSplitPlace hw g) τ = 1 := by
 ```
-<sub>`frag:40c2368d` · L470–474 · uses [`InducesPlacePair`](11-InducesPlacePair.md#frag-645291b9), [`padicComponents`](02-padicComponents.md#frag-ee6954db), [`ofSplitPlace`](../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1)</sub>
+<sub>`frag:40c2368d` · L470–474 · uses [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`InducesPlacePair`](11-InducesPlacePair.md#frag-645291b9), [`padicComponents`](02-padicComponents.md#frag-ee6954db), [`ofSplitPlace`](../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ TODO(agent): one line saying what this block is.
   -- `erw` is needed, as the component is the one at `u` only after unfolding `padicComponents`
   erw [padicComponents_toFun, h_one, map_one]
 ```
-<sub>`frag:751673e3` · L476–489 · uses [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`placeOfEmb`](../../ClassField/Places/ValuationSubrings.lean/24-placeOfEmb.md#frag-0567ebc1), [`weightEmbedding`](../../ClassField/Places/ValuationSubrings.lean/36-weightEmbedding.md#frag-477d6024), [`natCast_mem_placeOfEmb`](../../ClassField/Places/ValuationSubrings.lean/27-natCast_mem_placeOfEmb.md#frag-91c842f6), [`ofSplitPlace`](../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`atPlace_ofSplitPlace_of_ne`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-1a4dce28)</sub>
+<sub>`frag:751673e3` · L476–489 · uses [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`placeOfEmb`](../../ClassField/Places/ValuationSubrings.lean/24-placeOfEmb.md#frag-0567ebc1), [`weightEmbedding`](../../ClassField/Places/ValuationSubrings.lean/36-weightEmbedding.md#frag-477d6024), [`natCast_mem_placeOfEmb`](../../ClassField/Places/ValuationSubrings.lean/27-natCast_mem_placeOfEmb.md#frag-91c842f6), [`ofSplitPlace`](../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`atPlace_ofSplitPlace_of_ne`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-1a4dce28), [`Gf.atPlace`](../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

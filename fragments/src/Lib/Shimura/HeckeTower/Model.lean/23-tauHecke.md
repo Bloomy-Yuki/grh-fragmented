@@ -38,6 +38,7 @@ content_hash: d72f01a84f14
 **Depends on:**
 - [`heckeAlgebra`](../HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`heckeSum`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-fdce7bbd) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`SafePlace`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-93b67080) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`heckeSum_mem_heckeAlgebra`](22-heckeSum_mem_heckeAlgebra.md#frag-0339d988)
 
 **Used by:**
@@ -66,7 +67,7 @@ member of the Hecke algebra of level K(𝔑) over k. The pair is one argument so
 these elements are lists. -/
 def tauHecke : heckeAlgebra n k 𝔑 := ⟨heckeSum n k s.1 s.2, heckeSum_mem_heckeAlgebra s⟩
 ```
-<sub>`frag:400edc6f` · L575–578 · uses [`heckeAlgebra`](../HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9), [`heckeSum`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-fdce7bbd), [`heckeSum_mem_heckeAlgebra`](22-heckeSum_mem_heckeAlgebra.md#frag-0339d988)</sub>
+<sub>`frag:400edc6f` · L575–578 · uses [`heckeAlgebra`](../HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9), [`heckeSum`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-fdce7bbd), [`SafePlace`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-93b67080), [`heckeSum_mem_heckeAlgebra`](22-heckeSum_mem_heckeAlgebra.md#frag-0339d988)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

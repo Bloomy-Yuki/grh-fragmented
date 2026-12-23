@@ -37,7 +37,9 @@ content_hash: f1142b2676ae
 **Source:** [`src/Lib/ClassField/HeckeCharacter/TameModulus.lean` L197–206](../../../../../../src/Lib/ClassField/HeckeCharacter/TameModulus.lean#L197-L206) · **File overview:** [TameModulus.lean](README.md)
 
 **Depends on:**
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`SplitTameChar`](../SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`detFin`](../../../Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`semilocalChar`](../SplitTameCharacters.lean/16-semilocalChar.md#frag-78573179) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`_root_.New.atPlaces`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/10-componentsAt-and-1-more.md#frag-9ff66780) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
@@ -71,7 +73,7 @@ lemma SplitTameChar.character_detFin_eq_of_mem_stdLevel (hk : k ∈ stdLevel E n
 
 end New.Exchange
 ```
-<sub>`frag:62065994` · L197–206 · uses [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`detFin`](../../../Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca), [`semilocalChar`](../SplitTameCharacters.lean/16-semilocalChar.md#frag-78573179), [`_root_.New.atPlaces`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/10-componentsAt-and-1-more.md#frag-9ff66780), [`character_apply_of_integral`](../SplitTameCharacters.lean/18-character_apply_of_integral.md#frag-209962b6), [`IsIntMatrix.det_mem`](../../../General/Measure/HaarModulus.lean/21-IsIntMatrix.det_mem-and-1-more.md#frag-d1363115), [`mem_stdLevel`](../../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7afe4c25)</sub>
+<sub>`frag:62065994` · L197–206 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`SplitTameChar`](../SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`detFin`](../../../Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca), [`semilocalChar`](../SplitTameCharacters.lean/16-semilocalChar.md#frag-78573179), [`_root_.New.atPlaces`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/10-componentsAt-and-1-more.md#frag-9ff66780), [`character_apply_of_integral`](../SplitTameCharacters.lean/18-character_apply_of_integral.md#frag-209962b6), [`IsIntMatrix.det_mem`](../../../General/Measure/HaarModulus.lean/21-IsIntMatrix.det_mem-and-1-more.md#frag-d1363115) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

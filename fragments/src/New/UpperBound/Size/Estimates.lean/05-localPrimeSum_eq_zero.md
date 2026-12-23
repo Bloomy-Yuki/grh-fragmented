@@ -37,6 +37,8 @@ content_hash: fea0690c25ed
 
 **Depends on:**
 - [`x₁`, `Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`localPrimeSum`](../ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-1746dfae) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`mem_positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/11-mem_partnerExponents-and-1-more.md#frag-3e37d15b) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
@@ -64,7 +66,7 @@ lemma localPrimeSum_eq_zero {p : ℕ} (hp : D.x₁ ≤ p) {y : ℝ} (hy : y ≤ 
     D.posPart_div_sub_weight_eq_zero hy
       (hp.trans (le_self_pow₀ (le_trans D.le_of_hasLogBound hp) he.ne'))]
 ```
-<sub>`frag:0c247aee` · L89–95 · uses [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`localPrimeSum`](../ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-1746dfae), [`mem_positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/11-mem_partnerExponents-and-1-more.md#frag-3e37d15b), [`posPart_div_sub_weight_eq_zero`](04-posPart_div_sub_weight_eq_zero.md#frag-c60be8e2), [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd)</sub>
+<sub>`frag:0c247aee` · L89–95 · uses [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`localPrimeSum`](../ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-1746dfae), [`mem_positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/11-mem_partnerExponents-and-1-more.md#frag-3e37d15b), [`posPart_div_sub_weight_eq_zero`](04-posPart_div_sub_weight_eq_zero.md#frag-c60be8e2) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

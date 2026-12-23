@@ -38,6 +38,7 @@ content_hash: 9576e2013ae1
 **Depends on:**
 - [`pull`](48-pull.md#frag-5bdba080)
 - [`LineBundle.picClass`](42-LineBundle.picClass.md#frag-2d22769b)
+- [`LineBundle`](06-LineBundle.md#frag-b1f0541f)
 - [`pull`](07-PointFn.pull-and-8-more.md#frag-adda6357)
 - [`Pic`](41-Pic.md#frag-1d6203b7)
 
@@ -65,7 +66,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma pull_picClass : pull p K.picClass = (K.pull p).picClass := rfl
 ```
-<sub>`frag:d1b9ba9d` · L1085–1086 · uses [`pull`](48-pull.md#frag-5bdba080), [`LineBundle.picClass`](42-LineBundle.picClass.md#frag-2d22769b), [`pull`](07-PointFn.pull-and-8-more.md#frag-adda6357)</sub>
+<sub>`frag:d1b9ba9d` · L1085–1086 · uses [`pull`](48-pull.md#frag-5bdba080), [`LineBundle.picClass`](42-LineBundle.picClass.md#frag-2d22769b), [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`pull`](07-PointFn.pull-and-8-more.md#frag-adda6357)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

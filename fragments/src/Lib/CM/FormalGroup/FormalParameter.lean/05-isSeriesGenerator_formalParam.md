@@ -46,6 +46,7 @@ content_hash: da93b56a8e83
 - [`coprime_primeNorm_sub_one`](../PrimeNotation.lean/03-exists_primeNorm_eq_pow-and-2-more.md#frag-3f970525) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`rescale_translatedY_mem_of_pow_eq_one`](02-mem_normPairClosure_of_pow_eq_one-and-3-more.md#frag-c1978517)
 - [`coeff_congruencePart`](../IntegralParameter.lean/22-coeff_congruencePart-and-3-more.md#frag-c56ecf65) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
+- [`_root_.Nat.Coprime.norm_natCast_eq_one`](../../../General/Algebra/AdicCompletion.lean/09-_root_.Nat.Coprime.norm_natCast_eq_one.md#frag-21241522) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
 - [`constantCoeff_formalParam`, `coeff_one_formalParam`, `mem_integralSeriesRing_iff_exists_subst_formalParam`](06-constantCoeff_formalParam-and-3-more.md#frag-8b0ba9e8)
@@ -103,7 +104,7 @@ TODO(agent): one line saying what this block is.
   · simp [formalParam, ← coeff_zero_eq_constantCoeff_apply, coeff_congruencePart]
   · simp [formalParam, coeff_congruencePart, hy.coeff_one, Nat.ModEq.refl]
 ```
-<sub>`frag:79a5a0b2` · L119–130 · uses [`isSeriesGenerator_translatedY`](../IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b), [`primeNorm`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`formalParam`](04-formalParam.md#frag-c7b24b54), [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`congruencePart_eq_sum`](../IntegralParameter.lean/23-congruencePart_eq_sum.md#frag-e903dba3), [`coprime_primeNorm_sub_one`](../PrimeNotation.lean/03-exists_primeNorm_eq_pow-and-2-more.md#frag-3f970525), [`rescale_translatedY_mem_of_pow_eq_one`](02-mem_normPairClosure_of_pow_eq_one-and-3-more.md#frag-c1978517), [`coeff_congruencePart`](../IntegralParameter.lean/22-coeff_congruencePart-and-3-more.md#frag-c56ecf65)</sub>
+<sub>`frag:79a5a0b2` · L119–130 · uses [`isSeriesGenerator_translatedY`](../IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b), [`primeNorm`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`formalParam`](04-formalParam.md#frag-c7b24b54), [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`congruencePart_eq_sum`](../IntegralParameter.lean/23-congruencePart_eq_sum.md#frag-e903dba3), [`coprime_primeNorm_sub_one`](../PrimeNotation.lean/03-exists_primeNorm_eq_pow-and-2-more.md#frag-3f970525), [`rescale_translatedY_mem_of_pow_eq_one`](02-mem_normPairClosure_of_pow_eq_one-and-3-more.md#frag-c1978517), [`coeff_congruencePart`](../IntegralParameter.lean/22-coeff_congruencePart-and-3-more.md#frag-c56ecf65) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

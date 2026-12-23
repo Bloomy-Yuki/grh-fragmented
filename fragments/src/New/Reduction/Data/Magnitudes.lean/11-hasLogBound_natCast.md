@@ -40,6 +40,8 @@ $$1\le A\le e^{A}.$$
 
 **Depends on:**
 - [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`hasLogLower_iff`, `hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-70e84684)
 - [`n`](../AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
 
@@ -67,7 +69,7 @@ instance (priority := low) hasLogBound_natCast [NeZero A] :
     rw [abs_of_nonneg A.cast_nonneg, ite_eq_left rfl]
     linarith
 ```
-<sub>`frag:2aac21a7` · L243–252 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`hasLogLower_iff`](08-hasLogUpper_iff-and-2-more.md#frag-70e84684), [`n`](../AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-2425df5c)</sub>
+<sub>`frag:2aac21a7` · L243–252 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`hasLogLower_iff`](08-hasLogUpper_iff-and-2-more.md#frag-70e84684), [`n`](../AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-2425df5c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

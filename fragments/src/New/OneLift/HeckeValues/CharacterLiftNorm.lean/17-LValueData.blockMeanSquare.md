@@ -35,7 +35,8 @@ content_hash: 0b14d3a646ba
 <!-- frag:links -->
 **Source:** [`src/New/OneLift/HeckeValues/CharacterLiftNorm.lean` L362–368](../../../../../../src/New/OneLift/HeckeValues/CharacterLiftNorm.lean#L362-L368) · **File overview:** [CharacterLiftNorm.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 
 **Used by:**
 - [`LValueData.blockMass_eq_blockMeanSquare_div`](18-LValueData.blockMass_eq_blockMeanSquare_div.md#frag-e197cd46)
@@ -61,7 +62,7 @@ def LValueData.blockMeanSquare : ℂ :=
   (∏ i : X.ChosenIndex, (((X.chosenPlace i).q : ℂ) ^ Fintype.card n)⁻¹) *
     ∏ i : X.TwistIndex, (((X.twistPlace i).q : ℂ) - 1) / (X.twistPlace i).q
 ```
-<sub>`frag:4d319a59` · L362–368</sub>
+<sub>`frag:4d319a59` · L362–368 · uses [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

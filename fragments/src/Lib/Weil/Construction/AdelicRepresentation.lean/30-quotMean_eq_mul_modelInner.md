@@ -38,17 +38,23 @@ content_hash: 1a1aee1c4927
 
 **Depends on:**
 - [`IsRatInvariant`](25-IsRatInvariant-and-1-more.md#frag-6e88e250)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`ratVectors`](21-ratVectors.md#frag-7be325d9)
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
-- [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`heisenbergOp`, `vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`integral_form_eq_mul_modelInner`](../HeisenbergModel.lean/37-integral_form_eq_mul_modelInner.md#frag-c2f72a24) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`isContPeriodic`](29-isContPeriodic.md#frag-3cd4242a)
 - [`Rep`](../HeisenbergModel.lean/03-Rep.md#frag-1119c5ba) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
-- [`quotMean_translate`](../../../Adelic/QuotientMeasure/Basic.lean/38-IsContPeriodic.integrable_out-and-1-more.md#frag-2e41a049) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
+- [`quotMean_translate`, `IsContPeriodic.integrable_out`](../../../Adelic/QuotientMeasure/Basic.lean/38-IsContPeriodic.integrable_out-and-1-more.md#frag-2e41a049) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
 - [`hasSum_modelInner`](31-hasSum_modelInner.md#frag-c3d34f91)
+- [`IsThetaFunctional.comp`](41-IsThetaFunctional.comp.md#frag-13ee3211)
+- [`dataInner_eq_quotMean`](49-dataInner_eq_quotMean.md#frag-a8420375)
 <!-- /frag:links -->
 
 <a id="frag-9e7d3c45"></a>
@@ -70,7 +76,7 @@ lemma quotMean_eq_mul_modelInner (hℓ' : V.IsRatInvariant ℓ') (hℓ : V.IsRat
     quotMean V.ratVectors (fun x : n → 𝔸 E ↦ ℓ (heisenbergOp x f) * conj (ℓ' (heisenbergOp x f'))) =
       c * modelInner f' f := by
 ```
-<sub>`frag:9e7d3c45` · L660–668 · uses [`IsRatInvariant`](25-IsRatInvariant-and-1-more.md#frag-6e88e250), [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`ratVectors`](21-ratVectors.md#frag-7be325d9), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378)</sub>
+<sub>`frag:9e7d3c45` · L660–668 · uses [`IsRatInvariant`](25-IsRatInvariant-and-1-more.md#frag-6e88e250), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`ratVectors`](21-ratVectors.md#frag-7be325d9), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +106,7 @@ TODO(agent): one line saying what this block is.
   -- invariant.
   simpa [quotMean, mul_mul_mul_comm, Rep.mul] using quotMean_translate (hℓ'.isContPeriodic hℓ v w) x
 ```
-<sub>`frag:1cf63a4e` · L670–679 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ratVectors`](21-ratVectors.md#frag-7be325d9), [`isContPeriodic`](29-isContPeriodic.md#frag-3cd4242a), [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`Rep`](../HeisenbergModel.lean/03-Rep.md#frag-1119c5ba), [`quotMean_translate`](../../../Adelic/QuotientMeasure/Basic.lean/38-IsContPeriodic.integrable_out-and-1-more.md#frag-2e41a049)</sub>
+<sub>`frag:1cf63a4e` · L670–679 · uses [`integral_form_eq_mul_modelInner`](../HeisenbergModel.lean/37-integral_form_eq_mul_modelInner.md#frag-c2f72a24), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ratVectors`](21-ratVectors.md#frag-7be325d9), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae), [`isContPeriodic`](29-isContPeriodic.md#frag-3cd4242a) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

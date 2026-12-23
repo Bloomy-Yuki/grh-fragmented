@@ -102,7 +102,7 @@ TODO(agent): one line saying what this block is.
   erw [residue_eq_iff_valuation_sub_lt_one] at hx ⊢
   simpa using! ((isEquiv_comap_locMap ι he).lt_one_iff_lt_one (x := (x : E) - _)).2 hx
 ```
-<sub>`frag:361669e0` · L140–150 · uses [`algebraMap_ResField_surjective`](../../../Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-0f31ffd0), [`reduceGL`](../../../Adelic/Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`map_locMap_mem_intGL_iff`](../CommutingHeckeFamilies.lean/10-map_locMap_mem_intGL_iff.md#frag-cef8d5b7), [`residue_eq_iff_valuation_sub_lt_one`](../../../Adelic/Adeles/Basic.lean/41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-df301f81), [`isEquiv_comap_locMap`](../../../Adelic/Adeles/Basic.lean/22-v_locMap_le_one_iff-and-1-more.md#frag-26d13f45)</sub>
+<sub>`frag:361669e0` · L140–150 · uses [`algebraMap_ResField_surjective`](../../../Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-0f31ffd0), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reduceGL`](../../../Adelic/Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`map_locMap_mem_intGL_iff`](../CommutingHeckeFamilies.lean/10-map_locMap_mem_intGL_iff.md#frag-cef8d5b7), [`residue_eq_iff_valuation_sub_lt_one`](../../../Adelic/Adeles/Basic.lean/41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-df301f81), [`isEquiv_comap_locMap`](../../../Adelic/Adeles/Basic.lean/22-v_locMap_le_one_iff-and-1-more.md#frag-26d13f45)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

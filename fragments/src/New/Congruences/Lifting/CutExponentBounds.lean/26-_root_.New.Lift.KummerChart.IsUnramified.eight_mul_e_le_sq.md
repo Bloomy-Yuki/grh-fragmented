@@ -38,8 +38,11 @@ content_hash: fba9ee25c378
 
 **Depends on:**
 - [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
+- [`SidePairing.isScaledCupCoboundary_sparse_thick`](30-SidePairing.isScaledCupCoboundary_sparse_thick.md#frag-85e0a805)
 - [`_root_.New.Lift.KummerChart.cutSizes_of_isUnramified`](31-_root_.New.Lift.KummerChart.cutSizes_of_isUnramified.md#frag-fc167b92)
 <!-- /frag:links -->
 
@@ -58,7 +61,7 @@ lemma _root_.New.Lift.KummerChart.IsUnramified.eight_mul_e_le_sq (hk : k.IsUnram
   calc 8 * k.e ≤ 3 ^ 2 := by simp [hk.right.1]
     _ ≤ p ^ 2 := pow_le_pow_left' hp 2
 ```
-<sub>`frag:20a1712c` · L731–735 · uses [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895)</sub>
+<sub>`frag:20a1712c` · L731–735 · uses [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

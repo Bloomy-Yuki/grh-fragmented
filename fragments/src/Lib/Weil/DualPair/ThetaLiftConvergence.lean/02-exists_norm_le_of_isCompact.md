@@ -38,9 +38,13 @@ content_hash: 5dc806322254
 
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
+- [`exists_zeroTerm_normalisedTorus_le`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/28-exists_zeroTerm_normalisedTorus_le.md#frag-fdc354bc) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`eventually_exists_norm_omega_le_mul_height_pow`](05-eventually_exists_norm_omega_le_mul_height_pow.md#frag-97d32c6a)
+- [`_root_.New.exists_norm_pairWeil_mul_real_le`](07-_root_.New.exists_norm_pairWeil_mul_real_le.md#frag-4866052a)
 <!-- /frag:links -->
 
 <a id="frag-f8bbd3dd"></a>
@@ -62,7 +66,7 @@ lemma exists_norm_le_of_isCompact {K : Set (G E s × G E t)} (hK : IsCompact K) 
       hK.exists_bound_of_continuousOn (f := fun k ↦ Θ.ω k φ) (by fun_prop)
   simpa only [Subtype.forall] using banach_steinhaus orbit_bdd
 ```
-<sub>`frag:f8bbd3dd` · L64–72 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba)</sub>
+<sub>`frag:f8bbd3dd` · L64–72 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

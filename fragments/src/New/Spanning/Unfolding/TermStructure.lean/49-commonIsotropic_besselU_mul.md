@@ -37,6 +37,8 @@ content_hash: a0a5c9fbcf65
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b) · `src/New/Spanning/Unfolding/Link.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`mem_commonIsotropic_iff`](04-framePerpToX0_apply-and-3-more.md#frag-eb91b087)
@@ -62,7 +64,7 @@ theorem commonIsotropic_besselU_mul {u u' : S.G E} (hu : u ∈ besselU) (hu' : u
     commonIsotropic (u * γ * u') =
       (commonIsotropic γ).map (u : Matrix 𝔰.BesselIndex 𝔰.BesselIndex E).mulVecLin := by
 ```
-<sub>`frag:36e20309` · L837–841 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
+<sub>`frag:36e20309` · L837–841 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +95,7 @@ TODO(agent): one line saying what this block is.
   rintro ⟨t, ht, rfl⟩
   simpa [mat] using ht
 ```
-<sub>`frag:1f6171b0` · L843–853 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`mem_commonIsotropic_iff`](04-framePerpToX0_apply-and-3-more.md#frag-eb91b087), [`mem_isotropicSpan_coe`](../Link.lean/28-mem_isotropicSpan_coe.md#frag-5c21fb10), [`mulVec_mem_isotropicSpan_one_iff`](48-mulVec_mem_isotropicSpan_one-and-1-more.md#frag-fa523853)</sub>
+<sub>`frag:1f6171b0` · L843–853 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`mem_commonIsotropic_iff`](04-framePerpToX0_apply-and-3-more.md#frag-eb91b087), [`mem_isotropicSpan_coe`](../Link.lean/28-mem_isotropicSpan_coe.md#frag-5c21fb10), [`mulVec_mem_isotropicSpan_one_iff`](48-mulVec_mem_isotropicSpan_one-and-1-more.md#frag-fa523853)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

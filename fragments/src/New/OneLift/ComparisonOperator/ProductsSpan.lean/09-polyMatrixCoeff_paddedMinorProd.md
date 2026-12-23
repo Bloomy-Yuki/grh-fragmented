@@ -37,10 +37,13 @@ content_hash: 4eab02d3691b
 
 **Depends on:**
 - [`Φ`, `E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`polyMatrixCoeff`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-9abab766) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
 - [`padSigns`, `DetIndex`, `paddedMinorProd`, `untwistedDescentPair`, `FirstFactorIndex` …](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-c6adba04) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`holMinorsPi`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-686776f2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`holomorphicWeight`, `antiholomorphicWeight`](08-holomorphicWeight-and-1-more.md#frag-1eb99706)
 - [`negIndex_posRowIndex_injective_and_padSigns`](02-negIndex_posRowIndex_injective_and_padSigns.md#frag-20de9d45)
@@ -89,7 +92,7 @@ lemma polyMatrixCoeff_paddedMinorProd (γ : D.Φ → ℤ) (h : GInf D.E (1 ⊕�
       1 1 * holMinorsPi (1 ⊕ᵥ -1) (holomorphicWeight j) h *
         starRingEnd ℂ (holMinorsPi (1 ⊕ᵥ -1) (antiholomorphicWeight j) h) := by
 ```
-<sub>`frag:7f57ffbd` · L289–306 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`polyMatrixCoeff`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-9abab766), [`padSigns`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-c6adba04), [`DetIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-f309a0a9), [`paddedMinorProd`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-ad44bb76) +3 more</sub>
+<sub>`frag:7f57ffbd` · L289–306 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`polyMatrixCoeff`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-9abab766), [`padSigns`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-c6adba04) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -141,7 +144,7 @@ TODO(agent): one line saying what this block is.
     polyMatrixCoeff_eq_holMinorsPi_mul_conj (1 ⊕ᵥ -1) (padSigns j) (paddedMinorProd j)
       (paddedMinorProd_mem_supported j) γ _ h_scale h, h_neg]
 ```
-<sub>`frag:48d94ccc` · L308–339 · uses [`negIndex_posRowIndex_injective_and_padSigns`](02-negIndex_posRowIndex_injective_and_padSigns.md#frag-20de9d45), [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2), [`padSigns`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-c6adba04), [`negCount_signsW`](../../../UpperBound/Objects/Rows.lean/34-negCount_signsW.md#frag-edd72aa3), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`posRank`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-1ff8cdda), [`untwistedDescentPair`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-4e1ec647), [`DetIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-f309a0a9) +17 more</sub>
+<sub>`frag:48d94ccc` · L308–339 · uses [`negIndex_posRowIndex_injective_and_padSigns`](02-negIndex_posRowIndex_injective_and_padSigns.md#frag-20de9d45), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2), [`padSigns`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-c6adba04), [`negCount_signsW`](../../../UpperBound/Objects/Rows.lean/34-negCount_signsW.md#frag-edd72aa3), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) +20 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

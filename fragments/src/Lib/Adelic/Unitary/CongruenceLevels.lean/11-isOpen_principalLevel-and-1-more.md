@@ -38,6 +38,7 @@ content_hash: 2ba4bb3e311c
 **Depends on:**
 - [`principalLevel`](08-principalLevel.md#frag-82b56260)
 - [`Variety.isOpen_congruenceGL_span`](10-Variety.isOpen_congruenceGL_span.md#frag-460d895a)
+- [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2) · `src/Lib/General/Topology.lean`
 - [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
@@ -70,7 +71,7 @@ lemma isOpen_principalLevel (ha_ne : a ≠ 0) : (principalLevel n a).IsOpen := b
   rw [principalLevel, copy_eq]
   exact (Variety.isOpen_congruenceGL_span ha_ne).preimage_val
 ```
-<sub>`frag:72710739` · L201–203 · uses [`principalLevel`](08-principalLevel.md#frag-82b56260), [`Variety.isOpen_congruenceGL_span`](10-Variety.isOpen_congruenceGL_span.md#frag-460d895a)</sub>
+<sub>`frag:72710739` · L201–203 · uses [`principalLevel`](08-principalLevel.md#frag-82b56260), [`Variety.isOpen_congruenceGL_span`](10-Variety.isOpen_congruenceGL_span.md#frag-460d895a), [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

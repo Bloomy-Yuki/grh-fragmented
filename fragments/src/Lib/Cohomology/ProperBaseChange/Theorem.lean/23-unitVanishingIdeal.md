@@ -37,7 +37,7 @@ content_hash: aa543f88bca8
 
 **Depends on:**
 - [`TestRing`, `testIncl`, `locConstCoeff`, `TestCohomology.map`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d99cc31f) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`H`, `freeAb`, `reprMap`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`H`, `freeAb`, `reprBy`, `reprMap`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`baseChangeOf`, `unitPoints`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-7cf0e7fb) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`fibreProd.snd`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`map_unitPoints_ι_add_eq_zero`](22-map_unitPoints_-_add_eq_zero.md#frag-c21a94f4)
@@ -68,7 +68,7 @@ private def unitVanishingIdeal (T : TestRing) (a : R ⟶ of T.obj)
   zero_mem' := hasPartitions_locConstCoeff.eq_zero_of_zero_ring (by simp [unitPoints]) ..
   smul_mem' _ _ hb := map_unitPoints_ι_eq_zero_of_forall_dvd (by simp) hb
 ```
-<sub>`frag:effd8e6d` · L933–942 · uses [`TestRing`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d99cc31f), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`testIncl`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`baseChangeOf`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-7cf0e7fb), [`locConstCoeff`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`TestCohomology.map`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-090b4823), [`unitPoints`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-53f53c1c) +5 more</sub>
+<sub>`frag:effd8e6d` · L933–942 · uses [`TestRing`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d99cc31f), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`testIncl`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`baseChangeOf`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-7cf0e7fb), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`locConstCoeff`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`TestCohomology.map`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-090b4823) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

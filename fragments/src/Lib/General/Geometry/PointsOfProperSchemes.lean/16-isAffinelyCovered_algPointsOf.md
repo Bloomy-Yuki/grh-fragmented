@@ -42,7 +42,7 @@ content_hash: b0fa092a1226
 - [`IsAffinelyCovered`](../EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-8faa7b79) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`specMap`](../LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`New.Variety.exists_locallyOfFiniteType_forall_factors`](07-New.Variety.exists_locallyOfFiniteType_forall_factors.md#frag-f41e9382)
-- [`PointsIn`](../../../Cohomology/Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`PointsIn`, `PointsIn.map`](../../../Cohomology/Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`isSeparatedFunctor_algPointsOf`](12-isSeparatedFunctor_algPointsOf.md#frag-332aaadf)
 - [`left_comp_hom`, `exists_hom_specMap_eq`, `PointsIn.eq_of_left_eq`](11-left_comp_hom-and-3-more.md#frag-7a8042ae)
 
@@ -116,7 +116,7 @@ end New.Variety
 
 end ProperAtlas
 ```
-<sub>`frag:84d80a35` · L485–512 · uses [`specMap`](../LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`New.Variety.exists_locallyOfFiniteType_forall_factors`](07-New.Variety.exists_locallyOfFiniteType_forall_factors.md#frag-f41e9382), [`PointsIn`](../../../Cohomology/Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c), [`isSeparatedFunctor_algPointsOf`](12-isSeparatedFunctor_algPointsOf.md#frag-332aaadf), [`left_comp_hom`](11-left_comp_hom-and-3-more.md#frag-7a8042ae), [`exists_hom_specMap_eq`](11-left_comp_hom-and-3-more.md#frag-8364ce7b), [`PointsIn.eq_of_left_eq`](11-left_comp_hom-and-3-more.md#frag-3ae83761)</sub>
+<sub>`frag:84d80a35` · L485–512 · uses [`specMap`](../LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`New.Variety.exists_locallyOfFiniteType_forall_factors`](07-New.Variety.exists_locallyOfFiniteType_forall_factors.md#frag-f41e9382), [`PointsIn`](../../../Cohomology/Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c), [`isSeparatedFunctor_algPointsOf`](12-isSeparatedFunctor_algPointsOf.md#frag-332aaadf), [`left_comp_hom`](11-left_comp_hom-and-3-more.md#frag-7a8042ae), [`exists_hom_specMap_eq`](11-left_comp_hom-and-3-more.md#frag-8364ce7b), [`PointsIn.eq_of_left_eq`](11-left_comp_hom-and-3-more.md#frag-3ae83761), [`PointsIn.map`](../../../Cohomology/Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-7068a910)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

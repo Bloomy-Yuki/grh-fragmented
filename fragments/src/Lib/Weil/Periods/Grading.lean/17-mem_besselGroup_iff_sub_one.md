@@ -38,6 +38,8 @@ content_hash: 7ddf9a57a5fa
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`besselGroup`](09-besselGroup.md#frag-1c1be7eb)
+- [`Grading`](03-Grading.md#frag-8d1e1435)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`gradeOf`](04-gradeOf.md#frag-87d30951)
 - [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6)
 - [`mem_besselGroup`](10-mem_besselGroup.md#frag-4a48c2a6)
@@ -67,7 +69,7 @@ have weight `0`, so the first condition selects the string vectors of weight `�
         Y.gradeOf i ≤ Y.gradeOf k → (V.ratCoordMatrix g - 1) i k = 0 := by
   simp [Y.mem_besselGroup, reindex_equiv Y.indexEquiv, sub_eq_zero]
 ```
-<sub>`frag:9ef11650` · L291–298 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`gradeOf`](04-gradeOf.md#frag-87d30951), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`mem_besselGroup`](10-mem_besselGroup.md#frag-4a48c2a6), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2)</sub>
+<sub>`frag:9ef11650` · L291–298 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`gradeOf`](04-gradeOf.md#frag-87d30951), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`mem_besselGroup`](10-mem_besselGroup.md#frag-4a48c2a6), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

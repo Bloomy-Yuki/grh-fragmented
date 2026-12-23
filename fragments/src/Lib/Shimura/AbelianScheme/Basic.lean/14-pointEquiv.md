@@ -47,6 +47,8 @@ content_hash: 070fc3ff18bd
 - [`exists_param_pow_card_eq_zero`](../../CongruenceRelation/KernelReduction.lean/26-exists_param_pow_card_eq_zero.md#frag-b14b77e4) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
 - [`eq_zero_of_forall_snd_logarithm_eq_zero`](../../Deformation/TangentBound.lean/19-eq_zero_of_forall_snd_logarithm_eq_zero.md#frag-6491eabe) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`isDenseFamily_datumPoint`](../../IntegralModel/UniversalFamily.lean/32-isDenseFamily_datumPoint.md#frag-a3154960) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`Variety.fibrePointMap`](../../ThetaModuli/FamilyFromPoints.lean/24-Variety.fibrePointMap.md#frag-d796413d) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`isGroupBaseChange`](../../ThetaModuli/ThetaFamilyRigidity.lean/14-isGroupBaseChange.md#frag-1b2a6899) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`Uniformisation.hasSignature_iff`](../../Uniformisation/HolomorphicFamilies.lean/29-Uniformisation.hasSignature_iff.md#frag-84412e20) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 <!-- /frag:links -->
 

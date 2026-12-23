@@ -38,6 +38,7 @@ content_hash: e791abc1b4b0
 **Depends on:**
 - [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Model.legPullback`](26-Model.legPullback.md#frag-3fe98c54)
+- [`New.Variety.Model`](02-New.Variety.Model.md#frag-fbf5c99a)
 - [`SafePlace`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-93b67080) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -86,7 +87,7 @@ lemma Model.exists_isHeckeAction
       (n → ResField (w.val : FinPlace E))), invHeckeIsogeny w.val U ∈ T.legIndices (I w)) :
     ∃ t : SafePlace 𝔑 × ℕ → Module.End k (F.obj (Opposite.op T.base)), T.IsHeckeAction F I t := by
 ```
-<sub>`frag:5235db44` · L733–753 · uses [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`Model.legPullback`](26-Model.legPullback.md#frag-3fe98c54), [`SafePlace`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-93b67080), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`invHeckeIsogeny`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-537e568d), [`Model.IsHeckeAction`](27-Model.IsHeckeAction.md#frag-f365ee14)</sub>
+<sub>`frag:5235db44` · L733–753 · uses [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`Model.legPullback`](26-Model.legPullback.md#frag-3fe98c54), [`New.Variety.Model`](02-New.Variety.Model.md#frag-fbf5c99a), [`SafePlace`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-93b67080), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`invHeckeIsogeny`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-537e568d), [`Model.IsHeckeAction`](27-Model.IsHeckeAction.md#frag-f365ee14)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -143,7 +144,7 @@ end New.Variety
 
 end LocalHecke
 ```
-<sub>`frag:8b22be5f` · L755–791 · uses [`SafePlace`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-93b67080), [`Model.legPullback`](26-Model.legPullback.md#frag-3fe98c54), [`Model.cosetSum`](../HeckeData.lean/06-Model.cosetSum.md#frag-c8669425), [`heckeSum`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-fdce7bbd), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`levelGU`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`asAlgebraHom_tauHecke_mem_levelSpace`](24-asAlgebraHom_tauHecke_mem_levelSpace.md#frag-33ea4691), [`single_one_mem_levelSpace`](../HeckeData.lean/07-single_one_mem_levelSpace.md#frag-5f9a54e6) +5 more</sub>
+<sub>`frag:8b22be5f` · L755–791 · uses [`SafePlace`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-93b67080), [`New.Variety.Model`](02-New.Variety.Model.md#frag-fbf5c99a), [`Model.legPullback`](26-Model.legPullback.md#frag-3fe98c54), [`Model.cosetSum`](../HeckeData.lean/06-Model.cosetSum.md#frag-c8669425), [`heckeSum`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-fdce7bbd), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`levelGU`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`asAlgebraHom_tauHecke_mem_levelSpace`](24-asAlgebraHom_tauHecke_mem_levelSpace.md#frag-33ea4691) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

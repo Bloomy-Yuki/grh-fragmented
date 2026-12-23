@@ -37,14 +37,23 @@ content_hash: dbdd6119a961
 
 **Depends on:**
 - [`Shape.Form`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.besselU`, `Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
+- [`unipotentBelow_eq_besselU`, `unipotentBelow_le_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-b5e9cea4) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
+- [`unipotentBelow_induction`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/15-unipotentBelow_induction.md#frag-43d4fc75) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`eq_one_of_mem_floorGroup_inf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/21-eq_one_of_mem_floorGroup_inf.md#frag-821bf1da) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
+- [`_root_.New.Floors.TraceOne.heisenbergElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`exists_eq_heisenbergElem_of_mem`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/16-exists_eq_heisenbergElem_of_mem.md#frag-3747e9b1) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`skewPart`](../../../../Lib/General/Measure/QuadricDisintegration.lean/04-skewPart-and-4-more.md#frag-68df0977) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`denseRange_algebraMap_finAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/61-denseRange_algebraMap_finAdele.md#frag-d8bbcf1c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`New.denseRange_skewPart_algebraMap`, `New.continuous_heisenbergElem_finAdele`](38-New.continuous_heisenbergElem_finAdele-and-1-more.md#frag-3c3afb6e)
+- [`heisenbergElem_mem_floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/04-heisenbergElem_mem_floorUnipotent.md#frag-5dc6d5af) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`New.map_heisenbergElem_finAdele`](39-New.map_heisenbergElem_finAdele.md#frag-b9cc8e2a)
 
 **Used by:**
@@ -68,7 +77,7 @@ lemma New.besselU_dense {T : 𝔰.Form E} [IsHermitianUnit T] {T' : 𝔰.Form (�
     (hT : T.splitGram.map (↑) = T'.splitGram) :
     T'.besselU ≤ (T.besselU.map (U.map (algebraMap E (𝔸f E)) (h := hT))).topologicalClosure := by
 ```
-<sub>`frag:fc9bc012` · L769–775 · uses [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5), [`map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214)</sub>
+<sub>`frag:fc9bc012` · L769–775 · uses [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5), [`map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +124,7 @@ TODO(agent): one line saying what this block is.
 
 end Density
 ```
-<sub>`frag:c7ebc1bb` · L777–803 · uses [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5), [`map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`skewPart`](../../../../Lib/General/Measure/QuadricDisintegration.lean/04-skewPart-and-4-more.md#frag-68df0977) +4 more</sub>
+<sub>`frag:c7ebc1bb` · L777–803 · uses [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5), [`map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9), [`unipotentBelow_eq_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-b5e9cea4) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

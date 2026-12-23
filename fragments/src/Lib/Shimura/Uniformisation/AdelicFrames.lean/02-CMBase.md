@@ -67,6 +67,11 @@ content_hash: 1ecd2743de31
 - [`roots_map_eq_map_numberedRoots`](../../HeckeTower/HeckeData.lean/16-roots_map_eq_map_numberedRoots.md#frag-e196c268) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`IsSafe.isSplitPrimeToDisc_below`](../../HeckeTower/HeckeData.lean/21-IsSafe.isSplitPrimeToDisc_below-and-1-more.md#frag-fa2b2ae2) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`isSignedFrameFor_one`](../../HeckeTower/HeckeData.lean/34-isSignedFrameFor_one.md#frag-af573230) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`exists_eq_trace_sub_one_mem_of_mem_congruenceGL`](../../HeckeTower/HeckeData.lean/41-exists_eq_trace_sub_one_mem_of_mem_congruenceGL.md#frag-920bbb1a) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`abs_norm_le_pow_finrank_of_forall_norm_le`](../../HeckeTower/HeckeData.lean/43-abs_norm_le_pow_finrank_of_forall_norm_le.md#frag-1e13b9aa) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`trace_eq_card_of_mem_congruenceGL`](../../HeckeTower/HeckeData.lean/44-trace_eq_card_of_mem_congruenceGL.md#frag-225cd9ec) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`eq_one_of_conjTranspose_mul_mul_eq_of_trace_eq`](../../HeckeTower/HeckeData.lean/45-eq_one_of_conjTranspose_mul_mul_eq_of_trace_eq.md#frag-97a67ca6) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`eq_one_of_reduceAt_eq_one`](../../HeckeTower/HeckeData.lean/51-eq_one_of_reduceAt_eq_one.md#frag-2e357541) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`New.Variety.Model`](../../HeckeTower/Model.lean/02-New.Variety.Model.md#frag-fbf5c99a) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`Model.legPullback`](../../HeckeTower/Model.lean/26-Model.legPullback.md#frag-3fe98c54) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`ThetaObject.isIsogeny_smul_id`](../../HeckeTower/Model.lean/31-ThetaObject.isIsogeny_smul_id.md#frag-3759ef55) · `src/Lib/Shimura/HeckeTower/Model.lean`
@@ -136,6 +141,7 @@ content_hash: 1ecd2743de31
 - [`AnalyticFamily`](../BallModel.lean/03-AnalyticFamily.md#frag-65703540) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [`ballPeriod`](../BallModel.lean/06-ballPeriod.md#frag-588d4eb2) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [`exists_eq_formReflection`](../BallModel.lean/08-exists_eq_formReflection.md#frag-d47b7599) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`exists_isBallFamily`](../BallModel.lean/27-exists_isBallFamily.md#frag-e255d1c4) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [commands](../ModelExists.lean/01-imports.md#frag-68cdc885) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
 - [commands](../TorusModel.lean/01-imports.md#frag-2c2eeff1) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`π`](../TorusModel.lean/05-fragment.md#frag-052511df) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`

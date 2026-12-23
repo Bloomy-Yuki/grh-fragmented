@@ -38,19 +38,22 @@ content_hash: 82d277330fc1
 
 **Depends on:**
 - [`Shape.MiddleIndex`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IndexNotBelow`](../OrthogonalLifts.lean/02-IndexNotBelow-and-2-more.md#frag-7503c273) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
 - [`IsOrthogonalLift`](../OrthogonalLifts.lean/03-IsOrthogonalLift.md#frag-096cec27) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
+- [`G`, `frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isotropicRows`, `paddedLeading`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
-- [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`IsOrthogonalLift.apply_inl`](../OrthogonalLifts.lean/06-IsOrthogonalLift.apply_inl.md#frag-87455be3) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
 - [`finAdeleMatrix_conjTranspose`](../SiegelLemma.lean/03-finAdeleMatrix_conjTranspose-and-3-more.md#frag-dd4ca03f) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 - [`IsOrthogonalLift.conjTranspose_isotropicRows_mul_eq_zero`](../OrthogonalLifts.lean/09-IsOrthogonalLift.conjTranspose_isotropicRows_mul_eq_zero.md#frag-b470dda5) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
 - [`HasCellRank.paddedLeading_mul_inv`](../BorderedDeterminant.lean/26-HasCellRank.paddedLeading_mul_inv.md#frag-a04d25e0) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`hasLevelLifts_of_col_mem`](24-hasLevelLifts_of_col_mem.md#frag-0d0e6704)
 <!-- /frag:links -->
 
 <a id="frag-053d5591"></a>
@@ -75,7 +78,7 @@ lemma IsOrthogonalLift.eq_mul_of_isotropicRows_mul_eq_zero {σ : Type}
     (hω : (isotropicRows (finAdeleMatrix (S.frameProducts γ)))ᴴ * ω = 0) :
     ω = finAdeleMatrix u.toCols₁.toRows₁ * ω.submatrix (fun a : IndexNotBelow j ↦ a.1) id := by
 ```
-<sub>`frag:053d5591` · L671–682 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IndexNotBelow`](../OrthogonalLifts.lean/02-IndexNotBelow-and-2-more.md#frag-7503c273), [`IsOrthogonalLift`](../OrthogonalLifts.lean/03-IsOrthogonalLift.md#frag-096cec27), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6), [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad) +1 more</sub>
+<sub>`frag:053d5591` · L671–682 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IndexNotBelow`](../OrthogonalLifts.lean/02-IndexNotBelow-and-2-more.md#frag-7503c273), [`IsOrthogonalLift`](../OrthogonalLifts.lean/03-IsOrthogonalLift.md#frag-096cec27), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -133,7 +136,7 @@ TODO(agent): one line saying what this block is.
   rw [← sub_eq_zero, ← hd, ← Matrix.one_mul d, ← h_left, Matrix.mul_assoc, h_padded,
     Matrix.mul_zero]
 ```
-<sub>`frag:ab178763` · L684–721 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad), [`IndexNotBelow`](../OrthogonalLifts.lean/02-IndexNotBelow-and-2-more.md#frag-7503c273), [`IsOrthogonalLift.apply_inl`](../OrthogonalLifts.lean/06-IsOrthogonalLift.apply_inl.md#frag-87455be3), [`isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`finAdeleMatrix_conjTranspose`](../SiegelLemma.lean/03-finAdeleMatrix_conjTranspose-and-3-more.md#frag-dd4ca03f), [`IsOrthogonalLift.conjTranspose_isotropicRows_mul_eq_zero`](../OrthogonalLifts.lean/09-IsOrthogonalLift.conjTranspose_isotropicRows_mul_eq_zero.md#frag-b470dda5) +2 more</sub>
+<sub>`frag:ab178763` · L684–721 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad), [`IndexNotBelow`](../OrthogonalLifts.lean/02-IndexNotBelow-and-2-more.md#frag-7503c273), [`IsOrthogonalLift.apply_inl`](../OrthogonalLifts.lean/06-IsOrthogonalLift.apply_inl.md#frag-87455be3), [`isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

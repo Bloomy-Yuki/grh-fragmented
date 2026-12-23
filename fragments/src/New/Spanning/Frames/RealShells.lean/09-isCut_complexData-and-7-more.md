@@ -45,15 +45,18 @@ content_hash: e2593cb39f15
 
 **Depends on:**
 - [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4)
+- [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`IsBesselFunction`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/31-IsBesselFunction.md#frag-99a04f6a) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`besselLength`](../../Bessel/Basic.lean/02-besselLength.md#frag-39c24e8b) · `src/New/Spanning/Bessel/Basic.lean`
 - [`RealPlace.exists_norm_le_of_besselLength_le`](../../Bessel/Basic.lean/11-RealPlace.exists_norm_le_of_besselLength_le.md#frag-5a3e396e) · `src/New/Spanning/Bessel/Basic.lean`
 - [`IsHead`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-fcbad233) · `src/New/Spanning/Frames/Lengths.lean`
-- [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`besselOrbitalIntegral`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-89bb452c) · `src/New/Spanning/Bessel/Basic.lean`
 - [`Shape.n`, `Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Gauge.leadingMinor_mem_ofSize_of_besselOrbitalIntegral_ne_zero`](../Densities.lean/12-Gauge.leadingMinor_mem_ofSize_of_besselOrbitalIntegral_ne_ze.md#frag-c6060648) · `src/New/Spanning/Frames/Densities.lean`
 - [`volumeExponent`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b78ea115) · `src/New/Spanning/Frames/Levels.lean`
 - [`blockRank`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-f156b292) · `src/New/Spanning/Frames/Levels.lean`
 - [`headWeight`](../../MainTerm/SieveSystem.lean/02-dampedPower-and-1-more.md#frag-c3e4e534) · `src/New/Spanning/MainTerm/SieveSystem.lean`
@@ -99,7 +102,7 @@ lemma isCut_complexData (hF : IsCutBessel F rep ρ s b F₀ f) : hF.complexData.
   have h_size : besselLength x ≤ ρ := hF.rho_eq.ge.trans' (hF.inCut_of_ne_zero x hx)
   exact RealPlace.exists_norm_le_of_besselLength_le h_size
 ```
-<sub>`frag:2a8eae77` · L137–146 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4), [`IsBesselFunction`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/31-IsBesselFunction.md#frag-99a04f6a), [`besselLength`](../../Bessel/Basic.lean/02-besselLength.md#frag-39c24e8b), [`RealPlace.exists_norm_le_of_besselLength_le`](../../Bessel/Basic.lean/11-RealPlace.exists_norm_le_of_besselLength_le.md#frag-5a3e396e)</sub>
+<sub>`frag:2a8eae77` · L137–146 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`IsBesselFunction`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/31-IsBesselFunction.md#frag-99a04f6a), [`besselLength`](../../Bessel/Basic.lean/02-besselLength.md#frag-39c24e8b), [`RealPlace.exists_norm_le_of_besselLength_le`](../../Bessel/Basic.lean/11-RealPlace.exists_norm_le_of_besselLength_le.md#frag-5a3e396e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +126,7 @@ lemma mem_ofSize_gauge (hF : IsCutBessel F rep ρ s b F₀ f) (hL : ρ ≤ L) {i
     z ∈ (hF.gauge hL).ofSize i ↔ ‖z‖ ≤ L ^ i :=
   Iff.rfl
 ```
-<sub>`frag:127b3285` · L149–152 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4)</sub>
+<sub>`frag:127b3285` · L149–152 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -148,7 +151,7 @@ lemma isHead_gauge_iff (hF : IsCutBessel F rep ρ s b F₀ f) (hL : ρ ≤ L) :
     (hF.gauge hL).IsHead j p ↔ ∀ l ≤ j, ‖(∏ a ∈ range l, p a).val‖⁻¹ ≤ L := by
   simp only [IsHead, hF.mem_ofSize_gauge, Units.val_inv_eq_inv_val, norm_inv, pow_one]
 ```
-<sub>`frag:b60a5b0a` · L155–159 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4), [`IsHead`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-fcbad233), [`mem_ofSize_gauge`](#frag-127b3285)</sub>
+<sub>`frag:b60a5b0a` · L155–159 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`IsHead`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-fcbad233), [`mem_ofSize_gauge`](#frag-127b3285)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -178,7 +181,7 @@ theorem norm_leadingMinor_le_of_besselOrbitalIntegral_ne_zero (hF : IsCutBessel 
     (hF.gauge le_rfl).leadingMinor_mem_ofSize_of_besselOrbitalIntegral_ne_zero
       hF.isCut_complexData hγ j
 ```
-<sub>`frag:1ea6f750` · L162–171 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselOrbitalIntegral`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-89bb452c), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`mem_ofSize_gauge`](#frag-127b3285), [`isCut_complexData`](#frag-2a8eae77)</sub>
+<sub>`frag:1ea6f750` · L162–171 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`besselOrbitalIntegral`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-89bb452c), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -205,7 +208,7 @@ lemma mul_pow_four_le_s (hF : IsCutBessel F rep ρ s b F₀ f) : 10 ^ 10 * 𝔰.
   simp only [hF.k_eq, Shape.n, hN] at hK ⊢
   lia
 ```
-<sub>`frag:a8d6d550` · L174–180 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
+<sub>`frag:a8d6d550` · L174–180 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -231,7 +234,7 @@ lemma volumeExponent_eq (hF : IsCutBessel F rep ρ s b F₀ f) :
 
 end
 ```
-<sub>`frag:56dfaf93` · L183–188 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4), [`volumeExponent`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b78ea115), [`blockRank`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-f156b292)</sub>
+<sub>`frag:56dfaf93` · L183–188 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`volumeExponent`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b78ea115), [`blockRank`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-f156b292)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

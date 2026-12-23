@@ -37,7 +37,7 @@ content_hash: e136fa7de44b
 
 **Depends on:**
 - [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`singleAdele`](../../Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
@@ -69,7 +69,7 @@ def singleGL : GL n (LocField w) →* GL n (𝔸f E) :=
       map_one' := by simp
       map_mul' := by noncomm_ring [← Matrix.map_mul, ← Matrix.map_add _ (map_add _), implies_true] }
 ```
-<sub>`frag:54bc06f7` · L82–88 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`singleAdele`](../../Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab)</sub>
+<sub>`frag:54bc06f7` · L82–88 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`singleAdele`](../../Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

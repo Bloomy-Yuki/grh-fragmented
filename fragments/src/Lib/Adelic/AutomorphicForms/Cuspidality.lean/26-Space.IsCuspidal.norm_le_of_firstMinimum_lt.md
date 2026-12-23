@@ -38,15 +38,21 @@ content_hash: cedb32ab1aac
 
 **Depends on:**
 - [`Space.IsCuspidal`](23-Space.IsCuspidal.md#frag-98431921)
-- [`HasLevel`, `G`, `GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G`, `HasLevel`, `GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`principalLevel`](../../Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`cuspConst`](02-cuspConst.md#frag-22242793)
+- [`firstMinimum`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-1192dd31) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`principalLevel_le_stdLevel`, `isOpen_principalLevel`](../../Unitary/CongruenceLevels.lean/11-isOpen_principalLevel-and-1-more.md#frag-a01ab73d) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
+- [`IsLevel.isCompact`](../../Unitary/Defs.lean/28-IsLevel.isCompact.md#frag-ccb40c00) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.fixesLeft_move`](24-Space.fixesLeft_move.md#frag-7d79a532)
+- [`Space.exists_cuspFrame`](21-Space.exists_cuspFrame.md#frag-c7acf2e5)
+- [`norm_le_of_integral_eq_zero`](../UnipotentRadical.lean/14-norm_le_of_integral_eq_zero.md#frag-eb882b5c) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`Space.IsForm.norm_le_of_firstMinimum_lt`](27-Space.IsForm.norm_le_of_firstMinimum_lt.md#frag-e981458b)
 <!-- /frag:links -->
 
 <a id="frag-e948b796"></a>
@@ -70,7 +76,7 @@ theorem Space.IsCuspidal.norm_le_of_firstMinimum_lt (hF : V.IsCuspidal F) {N : �
     (h_short : (V.move g).firstMinimum < (δ / (M * cuspConst E n N ^ 2)) ^ Fintype.card n)
     (hC : ∀ x : GInf E s, dist x 1 ≤ δ → ‖F (g * (x, 1)) - F g‖ ≤ C) : ‖F g‖ ≤ C := by
 ```
-<sub>`frag:e948b796` · L678–688 · uses [`Space.IsCuspidal`](23-Space.IsCuspidal.md#frag-98431921), [`HasLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`principalLevel`](../../Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`cuspConst`](02-cuspConst.md#frag-22242793), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a)</sub>
+<sub>`frag:e948b796` · L678–688 · uses [`Space.IsCuspidal`](23-Space.IsCuspidal.md#frag-98431921), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`HasLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`principalLevel`](../../Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`cuspConst`](02-cuspConst.md#frag-22242793), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +108,7 @@ TODO(agent): one line saying what this block is.
   rw [h_split, h_level k hk, dist_eq_norm]
   exact hC z hz
 ```
-<sub>`frag:4643176d` · L690–701 · uses [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`principalLevel`](../../Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`principalLevel_le_stdLevel`](../../Unitary/CongruenceLevels.lean/11-isOpen_principalLevel-and-1-more.md#frag-a01ab73d), [`isOpen_principalLevel`](../../Unitary/CongruenceLevels.lean/11-isOpen_principalLevel-and-1-more.md#frag-72710739), [`Space.fixesLeft_move`](24-Space.fixesLeft_move.md#frag-7d79a532)</sub>
+<sub>`frag:4643176d` · L690–701 · uses [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`principalLevel`](../../Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`principalLevel_le_stdLevel`](../../Unitary/CongruenceLevels.lean/11-isOpen_principalLevel-and-1-more.md#frag-a01ab73d), [`isOpen_principalLevel`](../../Unitary/CongruenceLevels.lean/11-isOpen_principalLevel-and-1-more.md#frag-72710739), [`IsLevel.isCompact`](../../Unitary/Defs.lean/28-IsLevel.isCompact.md#frag-ccb40c00), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

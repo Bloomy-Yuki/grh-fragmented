@@ -54,6 +54,7 @@ content_hash: a6589336819d
 - [`IsFrob`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`placeOver`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`FinPlace.isPlaceOver_placeOver`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/11-FinPlace.isPlaceOver_placeOver.md#frag-a058cfc1) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
+- [`IsFrob.cyclotomicChar_eq`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/15-IsFrob.cyclotomicChar_eq.md#frag-1073615c) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`levelPrime_pow_sub_one_dvd_chosenGroupOrder`](../../GaloisRepresentations/AttachedRepresentations.lean/06-levelPrime_pow_sub_one_dvd_chosenGroupOrder.md#frag-5dd8e495) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c) · `src/New/Reduction/Data/Magnitudes.lean`
 
@@ -117,7 +118,7 @@ TODO(agent): one line saying what this block is.
       have h_ne : (D.chosenGroupOrder : ℤ_[ℓ]) ≠ 0 := NeZero.out
       simpa [PadicInt.valuation] using (unitCoeff_spec h_ne).dvd
 ```
-<sub>`frag:580e67f5` · L107–124 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`placesAboveM`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-e8697966), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`exists_chosen_notMem_placesDividing`](../../GaloisRepresentations/AttachedRepresentations.lean/09-exists_chosen_notMem_placesDividing.md#frag-1f305bf1), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719) +8 more</sub>
+<sub>`frag:580e67f5` · L107–124 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`placesAboveM`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-e8697966), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`exists_chosen_notMem_placesDividing`](../../GaloisRepresentations/AttachedRepresentations.lean/09-exists_chosen_notMem_placesDividing.md#frag-1f305bf1), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

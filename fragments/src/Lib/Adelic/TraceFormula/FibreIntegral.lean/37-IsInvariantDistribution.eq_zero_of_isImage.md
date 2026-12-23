@@ -47,7 +47,8 @@ content_hash: 4dbe29ea7901
 - [`IsSlice.isImage_zero`](28-IsSlice.isImage_zero.md#frag-2370dbc0)
 - [`TestFunction.map_eq_zero_of_integral_eq_zero`](20-TestFunction.map_eq_zero_of_integral_eq_zero.md#frag-cfcdc8d3)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`eq_zero_of_coprime_factors`](../CoprimeFactors.lean/48-eq_zero_of_coprime_factors.md#frag-2726a9b5) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
 <!-- /frag:links -->
 
 <a id="frag-9cc100ed"></a>

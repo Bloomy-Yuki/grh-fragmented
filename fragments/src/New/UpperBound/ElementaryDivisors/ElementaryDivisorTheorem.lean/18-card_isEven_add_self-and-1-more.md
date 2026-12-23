@@ -35,7 +35,8 @@ content_hash: 40875cfe11f8
 <!-- frag:links -->
 **Source:** [`src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean` L424–434](../../../../../../src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean#L424-L434) · **File overview:** [ElementaryDivisorTheorem.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
 - [`IsMarked.isOntoUpToColength_scaledHeckeOperator`](../../Divisibility/MarkOperator.lean/13-IsMarked.isOntoUpToColength_scaledHeckeOperator.md#frag-bf4ca9f4) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
@@ -61,7 +62,7 @@ lemma card_isEven_add_self : #{s : ZMod N | T.isEven s} + #{s : ZMod N | T.isEve
     card_equiv (.addRight 1) (by simp [T.isEven_succ])
   simpa only [h_shift, ZMod.card] using card_add_card_compl {s | T.isEven s}
 ```
-<sub>`frag:86d564e5` · L424–428</sub>
+<sub>`frag:86d564e5` · L424–428 · uses [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -85,7 +86,7 @@ include T in
 lemma two_le_card_letters : 2 ≤ N :=
   Nat.le_of_dvd (NeZero.pos N) (even_iff_two_dvd.1 ⟨_, T.card_isEven_add_self.symm⟩)
 ```
-<sub>`frag:508c7f5f` · L431–434 · uses [`card_isEven_add_self`](#frag-86d564e5)</sub>
+<sub>`frag:508c7f5f` · L431–434 · uses [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`card_isEven_add_self`](#frag-86d564e5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

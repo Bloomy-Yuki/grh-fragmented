@@ -40,10 +40,14 @@ content_hash: f56fbf3b9ede
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`shiftedMean`](19-partialMean-and-1-more.md#frag-a2253e1e)
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`lineShift`](17-lineShift.md#frag-551b01e5)
 - [`lineShift_add`](18-lineShift_add-and-4-more.md#frag-e5862fb6)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`shiftedMean_add_of_isIntMatrix`](../UnimodularCoefficients.lean/37-shiftedMean_add_of_isIntMatrix.md#frag-0d51e570) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-3472c09a"></a>
@@ -60,7 +64,7 @@ lemma shiftedMean_lineShift_mul (a x : Matrix Unit p (𝔸 E)) (g : G E s) :
     A.shiftedMean B D T f (A.lineShift B a * g) x = A.shiftedMean B D T f g (x + a) := by
   rw [shiftedMean, shiftedMean, lineShift_add, mul_assoc]
 ```
-<sub>`frag:3472c09a` · L532–535 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`shiftedMean`](19-partialMean-and-1-more.md#frag-a2253e1e), [`lineShift`](17-lineShift.md#frag-551b01e5), [`lineShift_add`](18-lineShift_add-and-4-more.md#frag-e5862fb6)</sub>
+<sub>`frag:3472c09a` · L532–535 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`shiftedMean`](19-partialMean-and-1-more.md#frag-a2253e1e), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`lineShift`](17-lineShift.md#frag-551b01e5), [`lineShift_add`](18-lineShift_add-and-4-more.md#frag-e5862fb6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

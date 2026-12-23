@@ -39,6 +39,7 @@ content_hash: 786d31806d94
 - [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`truncMap`](08-truncMap.md#frag-9a798202)
 - [`degreeTrunc_comp_lerayHirsch`](07-degreeTrunc_comp_precomp-and-1-more.md#frag-2469ee69)
+- [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`truncMap.longExact`](11-truncMap.longExact.md#frag-cc3951d2)
 - [`lerayHirsch_mapRange_comp`](05-lerayHirsch_mapRange_comp.md#frag-5aa57e88)
 - [`map_homClass`](../Hodge/CupProduct.lean/18-map_of-and-1-more.md#frag-2c6df2ef) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
@@ -66,7 +67,7 @@ lemma lerayHirsch.longExact_hom :
     have t {S : AbFunctor A} (n : ℕ) := truncMap (degreeTrunc_comp_lerayHirsch θ S n)
     (truncMap.longExact h).Hom (truncMap.longExact (h.map_of_exact Φ)) t t t := by
 ```
-<sub>`frag:3138d666` · L249–255 · uses [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`truncMap`](08-truncMap.md#frag-9a798202), [`degreeTrunc_comp_lerayHirsch`](07-degreeTrunc_comp_precomp-and-1-more.md#frag-2469ee69), [`truncMap.longExact`](11-truncMap.longExact.md#frag-cc3951d2)</sub>
+<sub>`frag:3138d666` · L249–255 · uses [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`truncMap`](08-truncMap.md#frag-9a798202), [`degreeTrunc_comp_lerayHirsch`](07-degreeTrunc_comp_precomp-and-1-more.md#frag-2469ee69), [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`truncMap.longExact`](11-truncMap.longExact.md#frag-cc3951d2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ TODO(agent): one line saying what this block is.
   · -- `Φ` carries the extension class of `X` to that of `X.map Φ`
     aesop (add simp Abelian.Ext.mapExactFunctor_extClass)
 ```
-<sub>`frag:7b98b042` · L257–266 · uses [`lerayHirsch_mapRange_comp`](05-lerayHirsch_mapRange_comp.md#frag-5aa57e88), [`map_homClass`](../Hodge/CupProduct.lean/18-map_of-and-1-more.md#frag-2c6df2ef), [`H.add`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-96489a94)</sub>
+<sub>`frag:7b98b042` · L257–266 · uses [`lerayHirsch_mapRange_comp`](05-lerayHirsch_mapRange_comp.md#frag-5aa57e88), [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`map_homClass`](../Hodge/CupProduct.lean/18-map_of-and-1-more.md#frag-2c6df2ef), [`H.add`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-96489a94)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

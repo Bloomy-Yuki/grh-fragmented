@@ -37,7 +37,7 @@ content_hash: 6d4ebc692023
 **Source:** [`src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean` L756–766](../../../../../../src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean#L756-L766) · **File overview:** [CasimirEigenfunction.lean](README.md)
 
 **Depends on:**
-- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`, `compactForm`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`casimirValue`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-e1e4b856) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`paramAddRho`, `twoRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
@@ -70,7 +70,7 @@ theorem casimirValue_eq_casimirKValue_paramAddRho [DecidableEq n] {l : HCParam (
   simp only [twoRho, Pi.top_apply, Prop.top_eq_true, true_and]
   grind
 ```
-<sub>`frag:61678608` · L756–766 · uses [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`casimirValue`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-e1e4b856), [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`HCParam.casimirKValue`](../../Rigidity/RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-c6e7b754), [`twoRho_neg`](../Defs.lean/11-abs_twoRho_le-and-1-more.md#frag-df538362), [`two_mul_paramAddRho`](../Defs.lean/13-two_mul_paramAddRho.md#frag-13548a7e), [`twoRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-a30e80a4)</sub>
+<sub>`frag:61678608` · L756–766 · uses [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`casimirValue`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-e1e4b856), [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`HCParam.casimirKValue`](../../Rigidity/RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-c6e7b754), [`twoRho_neg`](../Defs.lean/11-abs_twoRho_le-and-1-more.md#frag-df538362), [`two_mul_paramAddRho`](../Defs.lean/13-two_mul_paramAddRho.md#frag-13548a7e), [`twoRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-a30e80a4) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

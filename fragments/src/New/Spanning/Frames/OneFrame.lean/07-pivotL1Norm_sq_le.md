@@ -38,6 +38,9 @@ content_hash: 1a1e7fe9739e
 
 **Depends on:**
 - [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d) · `src/New/Spanning/Frames/Correlations.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FloorMassLe`, `partialCorrelation`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-a0d142b8) · `src/New/Spanning/Frames/Correlations.lean`
 - [`pivotL1Norm`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-9e393cf4) · `src/New/Spanning/Frames/Correlations.lean`
@@ -71,7 +74,7 @@ lemma pivotL1Norm_sq_le (hk : F.IsPairingKernel j k d) {u v : T.G → ENNReal}
     (hu : Measurable u := by fun_prop) (hv : Measurable v := by fun_prop) :
     F.pivotL1Norm l k g y ^ 2 ≤ K * ∫⁻ σ : T.G, v σ ∂F.floorMeasure l := by
 ```
-<sub>`frag:64f7c335` · L180–190 · uses [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`FloorMassLe`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-a0d142b8), [`partialCorrelation`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-530ae8c5), [`pivotL1Norm`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-9e393cf4), [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357)</sub>
+<sub>`frag:64f7c335` · L180–190 · uses [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`FloorMassLe`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-a0d142b8), [`partialCorrelation`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-530ae8c5), [`pivotL1Norm`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-9e393cf4) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +115,7 @@ TODO(agent): one line saying what this block is.
       sq_lintegral_le (by fun_prop) (by fun_prop) h_sq
     _ ≤ K * ∫⁻ σ, v σ ∂F.floorMeasure l := by grw [h_mass g, setLIntegral_le_lintegral]
 ```
-<sub>`frag:aea8bc1e` · L192–212 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`_root_.New.Shape.Form.floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-bfb03d0f), [`partialCorrelation`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-530ae8c5), [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658), [`pivotL1Norm`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-9e393cf4), [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357), [`lintegral_floorMeasure_congr`](../Levels.lean/16-lintegral_floorMeasure_congr-and-1-more.md#frag-47e9f3df), [`sq_lintegral_le`](../../../../Lib/General/Measure/IdempotentKernel.lean/05-sq_lintegral_le.md#frag-dea49066)</sub>
+<sub>`frag:aea8bc1e` · L192–212 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`_root_.New.Shape.Form.floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-bfb03d0f), [`partialCorrelation`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-530ae8c5), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658), [`pivotL1Norm`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-9e393cf4) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

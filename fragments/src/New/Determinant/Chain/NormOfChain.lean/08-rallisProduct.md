@@ -37,6 +37,8 @@ content_hash: 8ae17c3706b0
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`targetForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac) · `src/New/UpperBound/Objects/Rows.lean`
 - [`rallisOnGood`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/10-rallisOnGood.md#frag-4fdfb8c9) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
 - [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2) · `src/New/UpperBound/Objects/Rows.lean`
@@ -63,7 +65,7 @@ the twists `ϑ ^ j` and the indices `j`. The `j`-th one is the series of Rallis'
 def rallisProduct (ϑ : D.MFoldTwist) : End ℂ D.targetForms :=
   ((List.range D.m).map fun i : ℕ ↦ D.rallisOnGood (D.spaceY 0) (ϑ.pow (i + 1)) (i + 1)).prod
 ```
-<sub>`frag:e0741b6d` · L151–155 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`targetForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`rallisOnGood`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/10-rallisOnGood.md#frag-4fdfb8c9), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2)</sub>
+<sub>`frag:e0741b6d` · L151–155 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`targetForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`rallisOnGood`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/10-rallisOnGood.md#frag-4fdfb8c9), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: 4b0bfcecf60e
 **Depends on:**
 - [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsLocalSymbol`](41-IsLocalSymbol.md#frag-69558345)
+- [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`CutsOutLocus`](03-CutsOutLocus.md#frag-9e1c4c89)
 - [`pointMap_comp`](../../Etale/BijectiveComparisons.lean/32-H.push_bijective_of_isIso-and-1-more.md#frag-4df56409) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -60,7 +62,7 @@ lemma IsLocalSymbol.map {y : X.obj R} {P : (K : CommAlg k) → X.obj K → Prop}
     (h_symbol : IsLocalSymbol ξ y P g m) (φ : R ⟶ R') :
     IsLocalSymbol ξ (X.map φ y) P (φ ∘ g) m := by
 ```
-<sub>`frag:842140e5` · L985–988 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsLocalSymbol`](41-IsLocalSymbol.md#frag-69558345)</sub>
+<sub>`frag:842140e5` · L985–988 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsLocalSymbol`](41-IsLocalSymbol.md#frag-69558345), [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +89,7 @@ TODO(agent): one line saying what this block is.
   rw! (transparency := .all) [← pointMap_comp _ (pointMap y)]
   exact ⟨_, by simpa using! congr($(h_eq).map (relFreeAb.map _ le_rfl))⟩
 ```
-<sub>`frag:486feffa` · L990–996 · uses [`CutsOutLocus`](03-CutsOutLocus.md#frag-9e1c4c89), [`pointMap_comp`](../../Etale/BijectiveComparisons.lean/32-H.push_bijective_of_isIso-and-1-more.md#frag-4df56409), [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`map`](../../Etale/RelativeChains.lean/15-map.md#frag-239ea9df)</sub>
+<sub>`frag:486feffa` · L990–996 · uses [`CutsOutLocus`](03-CutsOutLocus.md#frag-9e1c4c89), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`pointMap_comp`](../../Etale/BijectiveComparisons.lean/32-H.push_bijective_of_isIso-and-1-more.md#frag-4df56409), [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`map`](../../Etale/RelativeChains.lean/15-map.md#frag-239ea9df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

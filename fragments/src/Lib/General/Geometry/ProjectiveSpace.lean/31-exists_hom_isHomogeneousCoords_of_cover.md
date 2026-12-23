@@ -42,12 +42,16 @@ content_hash: 74dfc1c6fcdd
 - [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`ProjSpace`](04-ProjSpace-and-3-more.md#frag-36c33089)
 - [`ProjSpace.hyperplaneBundle`](07-ProjSpace.hyperplaneBundle.md#frag-787d2054)
+- [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0)
+- [`IsProjEmbedding`](24-IsProjEmbedding.md#frag-c0e04fbf)
 - [`_root_.New.isProjEmbedding_projSpace`](30-_root_.New.isProjEmbedding_projSpace.md#frag-0ccbd42c)
 - [`_root_.New.ProjSpace.exists_isHomogeneousCoords`](23-_root_.New.ProjSpace.exists_isHomogeneousCoords.md#frag-30c3ec58)
+- [`IsProjEmbedding.eq_of_isHomogeneousCoords`](25-IsProjEmbedding.eq_of_isHomogeneousCoords.md#frag-4df5691c)
 - [`isUnit_transition`](../LineBundles.lean/28-transition_mul_transition-and-3-more.md#frag-b3793af1) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`exists_hom_of_cover`](../LineBundles.lean/12-exists_hom_of_cover.md#frag-f83fbaae) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`LineBundle.isOpenCover`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-28332b1b) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`pull_iff`](19-pull_iff-and-1-more.md#frag-90a011fe)
+- [`IsHomogeneousCoords.landsIn_iff_isUnit`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-ad34876a)
 
 **Used by:**
 - [`exists_picClass_eq_pull_hyperplane`](34-exists_picClass_eq_pull_hyperplane.md#frag-ca0c4be4)
@@ -78,7 +82,7 @@ lemma exists_hom_isHomogeneousCoords_of_cover [Finite κ] {s : κ → ι → Poi
     ∃ f : X ⟶ ProjSpace κ, ∀ (a : ι × κ) (A : CommRingCat) (t : Spec A ⟶ X), LandsIn t (C.opens a) →
       (hyperplaneBundle κ).IsHomogeneousCoords (t ≫ f) fun k : κ ↦ s k a.1 A t := by
 ```
-<sub>`frag:893a7b13` · L511–525 · uses [`PointFn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`IsSection`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`ProjSpace`](04-ProjSpace-and-3-more.md#frag-36c33089), [`ProjSpace.hyperplaneBundle`](07-ProjSpace.hyperplaneBundle.md#frag-787d2054)</sub>
+<sub>`frag:893a7b13` · L511–525 · uses [`PointFn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`IsSection`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`ProjSpace`](04-ProjSpace-and-3-more.md#frag-36c33089), [`ProjSpace.hyperplaneBundle`](07-ProjSpace.hyperplaneBundle.md#frag-787d2054), [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +124,7 @@ TODO(agent): one line saying what this block is.
   refine ⟨f ≫ fst, fun a A t ht ↦ ?_⟩
   simpa only [← Category.assoc, hf a A t ht] using IsHomogeneousCoords.pull_iff.1 (hF a A t ht)
 ```
-<sub>`frag:19e1e127` · L527–548 · uses [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`ProjSpace`](04-ProjSpace-and-3-more.md#frag-36c33089), [`ProjSpace.hyperplaneBundle`](07-ProjSpace.hyperplaneBundle.md#frag-787d2054), [`_root_.New.isProjEmbedding_projSpace`](30-_root_.New.isProjEmbedding_projSpace.md#frag-0ccbd42c), [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`_root_.New.ProjSpace.exists_isHomogeneousCoords`](23-_root_.New.ProjSpace.exists_isHomogeneousCoords.md#frag-30c3ec58), [`isUnit_transition`](../LineBundles.lean/28-transition_mul_transition-and-3-more.md#frag-b3793af1), [`exists_hom_of_cover`](../LineBundles.lean/12-exists_hom_of_cover.md#frag-f83fbaae) +2 more</sub>
+<sub>`frag:19e1e127` · L527–548 · uses [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`ProjSpace`](04-ProjSpace-and-3-more.md#frag-36c33089), [`ProjSpace.hyperplaneBundle`](07-ProjSpace.hyperplaneBundle.md#frag-787d2054), [`IsProjEmbedding`](24-IsProjEmbedding.md#frag-c0e04fbf), [`_root_.New.isProjEmbedding_projSpace`](30-_root_.New.isProjEmbedding_projSpace.md#frag-0ccbd42c), [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0), [`_root_.New.ProjSpace.exists_isHomogeneousCoords`](23-_root_.New.ProjSpace.exists_isHomogeneousCoords.md#frag-30c3ec58) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

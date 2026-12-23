@@ -36,6 +36,7 @@ content_hash: 008d9472f9f5
 **Source:** [`src/Lib/Shimura/Uniformisation/AdelicFrames.lean` L285–292](../../../../../../src/Lib/Shimura/Uniformisation/AdelicFrames.lean#L285-L292) · **File overview:** [AdelicFrames.lean](README.md)
 
 **Depends on:**
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`torsionClass`](09-torsionClass-and-6-more.md#frag-92b20bca)
 - [`torsionClass_eq_zero`](12-torsionClass_eq_iff-and-4-more.md#frag-0930050b)
@@ -64,7 +65,7 @@ lemma torsionClass_mulVec_eq_zero (h_mem : ∀ i j : n, h i j ∈ Ô E) (hx : to
 
 end New
 ```
-<sub>`frag:2e3e3c89` · L285–292 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`torsionClass`](09-torsionClass-and-6-more.md#frag-92b20bca), [`torsionClass_eq_zero`](12-torsionClass_eq_iff-and-4-more.md#frag-0930050b)</sub>
+<sub>`frag:2e3e3c89` · L285–292 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`torsionClass`](09-torsionClass-and-6-more.md#frag-92b20bca), [`torsionClass_eq_zero`](12-torsionClass_eq_iff-and-4-more.md#frag-0930050b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

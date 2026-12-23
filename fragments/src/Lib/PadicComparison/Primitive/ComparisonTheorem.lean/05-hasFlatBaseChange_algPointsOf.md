@@ -44,6 +44,7 @@ content_hash: fd41f2c1a188
 - [`algPointsOf`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-2661f6b5) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`isAffinelyCovered_algPointsOf`](../../../General/Geometry/PointsOfProperSchemes.lean/16-isAffinelyCovered_algPointsOf.md#frag-b184587c) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
+- [`IsAffinelyCovered.hasFlatBaseChange`](../../Descent/TestCovers.lean/26-IsAffinelyCovered.hasFlatBaseChange.md#frag-1b49dc2a) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 
 **Used by:**
 - [`hasFlatBaseChange_geomPoints`](06-hasFlatBaseChange_geomPoints.md#frag-b615482c)
@@ -67,7 +68,7 @@ lemma hasFlatBaseChange_algPointsOf [InvertsPrime Ω p] (Y : Over (Spec R)) [IsP
       (freeAb (ObjectProperty.ι _ ⋙ algPointsOf Ω R Y) : AbFunctor (TestOver Ω)) :=
   (isAffinelyCovered_algPointsOf (·.2.2) Y).hasFlatBaseChange
 ```
-<sub>`frag:7667b4f6` · L186–192 · uses [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`InvertsPrime`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d), [`HasFlatBaseChange`](../../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-d72eab46), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`algPointsOf`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-2661f6b5), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`isAffinelyCovered_algPointsOf`](../../../General/Geometry/PointsOfProperSchemes.lean/16-isAffinelyCovered_algPointsOf.md#frag-b184587c)</sub>
+<sub>`frag:7667b4f6` · L186–192 · uses [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`InvertsPrime`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d), [`HasFlatBaseChange`](../../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-d72eab46), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`algPointsOf`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-2661f6b5), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`isAffinelyCovered_algPointsOf`](../../../General/Geometry/PointsOfProperSchemes.lean/16-isAffinelyCovered_algPointsOf.md#frag-b184587c) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

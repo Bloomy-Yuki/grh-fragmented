@@ -40,6 +40,7 @@ content_hash: 87dda9d9cb17
 - [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`QuadField.scaledIdeal`](../GoodReduction.lean/03-QuadField.scaledIdeal.md#frag-333f8d6b) · `src/Lib/CM/GoodReduction.lean`
+- [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20) · `src/Lib/CM/GoodReduction.lean`
 - [`valRingCp`](../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`norm_ringOfIntegers_le`](../../ClassField/Places/ValuationSubrings.lean/23-norm_le_one_of_isIntegral-and-1-more.md#frag-37e9d4da) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`norm_le_one_of_mapsTo_lattice`](../Integrality/IsogenyIntegrality.lean/06-norm_le_one_of_mapsTo_lattice.md#frag-604d5cb5) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
@@ -71,7 +72,7 @@ lemma CMLattice.norm_prod_le_one {p : ℕ} [Fact p.Prime] [PadicPlace p]
     (h_one : 1 ∈ (∏ c : ClassGroup (𝓞 (QuadField d)), f c).2.val) :
     ‖ιₚ (∏ c : ClassGroup (𝓞 (QuadField d)), f c).1‖ ≤ 1 := by
 ```
-<sub>`frag:21df7c7a` · L471–482 · uses [`PadicPlace`](../../General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField.scaledIdeal`](../GoodReduction.lean/03-QuadField.scaledIdeal.md#frag-333f8d6b)</sub>
+<sub>`frag:21df7c7a` · L471–482 · uses [`PadicPlace`](../../General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField.scaledIdeal`](../GoodReduction.lean/03-QuadField.scaledIdeal.md#frag-333f8d6b), [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

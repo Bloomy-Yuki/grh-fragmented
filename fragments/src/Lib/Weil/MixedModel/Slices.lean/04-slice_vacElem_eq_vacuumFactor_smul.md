@@ -38,6 +38,8 @@ content_hash: e627ec76c633
 
 **Depends on:**
 - [`IsAdapted`](../IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`slice`](../ZeroTerm.lean/06-slice.md#frag-90eda251) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`vacElem`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -66,7 +68,7 @@ lemma slice_vacElem_eq_vacuumFactor_smul (hD : D.IsAdapted 1 t) (x : p → 𝔸 
       ((vacuumFactor hD : ℂ) * (‖vacuumFn (t.valᴴ *ᵥ x)‖ : ℂ) ^ 2) • V₀.vacElem := by
   simpa [vacuumFactor] using hD.slice_omega_vacElem.choose_spec.2 x
 ```
-<sub>`frag:45e2c787` · L87–94 · uses [`IsAdapted`](../IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`slice`](../ZeroTerm.lean/06-slice.md#frag-90eda251), [`vacElem`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`vacuumFn`](../../Construction/WeilData.lean/06-vacuumFn.md#frag-8520e30c)</sub>
+<sub>`frag:45e2c787` · L87–94 · uses [`IsAdapted`](../IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`slice`](../ZeroTerm.lean/06-slice.md#frag-90eda251), [`vacElem`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`vacuumFn`](../../Construction/WeilData.lean/06-vacuumFn.md#frag-8520e30c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,6 +40,8 @@ content_hash: 189fb2379931
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`ratToAdelic`, `ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-a26e01dd) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`toAdele`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -53,6 +55,7 @@ content_hash: 189fb2379931
 - [`besselOrbitalIntegral_ratToInf_besselU_mul`](../../MainTerm/GlobalToLocal.lean/29-besselOrbitalIntegral_ratToInf_besselU_mul.md#frag-4f361d96) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 - [`besselFn_ratToInf_mul`](17-besselFn_ratToInf_mul.md#frag-2c051474)
 - [`exists_unitary_besselFn_mul`](../SquareExpansion.lean/28-exists_unitary_besselFn_mul.md#frag-8f1b1fc4) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
+- [`exists_classUnipotent_mul_mem_boxedPoints`](../Packing.lean/17-exists_classUnipotent_mul_mem_boxedPoints.md#frag-756a07ba) · `src/New/Spanning/Unfolding/Packing.lean`
 <!-- /frag:links -->
 
 <a id="frag-350d2080"></a>
@@ -71,7 +74,7 @@ lemma simpleRootSum_ratToAdelic (u : S.G E) :
     simpleRootSum (S.ratToAdelic u) = ↑(simpleRootSum u) :=
   (map_sum (toAdele (E := E)) _ _).symm
 ```
-<sub>`frag:350d2080` · L241–246 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02), [`ratToAdelic`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-a26e01dd), [`toAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
+<sub>`frag:350d2080` · L241–246 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02), [`ratToAdelic`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-a26e01dd), [`toAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +96,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma norm_selfDualChar {x : 𝔸f E} : ‖S.selfDualChar x‖ = 1 := norm_coe _
 ```
-<sub>`frag:9d1c3d60` · L249–250 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`selfDualChar`](../Setup.lean/06-selfDualChar.md#frag-407075bb)</sub>
+<sub>`frag:9d1c3d60` · L249–250 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`selfDualChar`](../Setup.lean/06-selfDualChar.md#frag-407075bb), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +124,7 @@ lemma _root_.Membership.mem.ratToInf_mem_agreeWithOneOn {γ : S.G E}
     S.ratToInf γ v ∈ (agreeWithOneOn r ℂ hr).subgroupOf 𝔰.G₁ := by
   aesop (add simp [Subgroup.mem_subgroupOf, Matrix.one_apply])
 ```
-<sub>`frag:a70af143` · L253–260 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`agreeWithOneOn`](../../../../Lib/General/Groups/BesselGroups.lean/10-agreeWithOneOn.md#frag-595602a9), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22)</sub>
+<sub>`frag:a70af143` · L253–260 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`agreeWithOneOn`](../../../../Lib/General/Groups/BesselGroups.lean/10-agreeWithOneOn.md#frag-595602a9), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

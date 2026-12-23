@@ -38,6 +38,8 @@ content_hash: b7b2aa340d27
 
 **Depends on:**
 - [`IsCoordsWithUnit`](22-IsCoordsWithUnit.md#frag-3d3c7db6)
+- [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`PointsIn`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`algPointsOf`, `CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-2661f6b5) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsOpenSubfunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-58e5d8aa) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`IsHomogeneousSolution`](02-IsHomogeneousSolution-and-1-more.md#frag-e4ac928a)
@@ -46,6 +48,7 @@ content_hash: b7b2aa340d27
 
 **Used by:**
 - [`New.Variety.exists_fibre_mem_of_isOpenSubfunctor`](../LinearIndependence.lean/05-New.Variety.exists_fibre_mem_of_isOpenSubfunctor.md#frag-37fccbfc) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.EtaleChart.apply_mem_of_coords_mem`](../LinearIndependence.lean/06-New.Variety.EtaleChart.apply_mem_of_coords_mem.md#frag-7bba6259) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 <!-- /frag:links -->
 
 <a id="frag-a8018db3"></a>
@@ -69,7 +72,7 @@ lemma IsCoordsWithUnit.exists_mem_open_of_isUnit (hξ : IsCoordsWithUnit L ξ g)
         IsUnit (aeval w b) →
         ∃ z ∈ V C, IsCoordsWithUnit L z w := by
 ```
-<sub>`frag:a8018db3` · L839–849 · uses [`IsCoordsWithUnit`](22-IsCoordsWithUnit.md#frag-3d3c7db6), [`algPointsOf`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-2661f6b5), [`IsOpenSubfunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-58e5d8aa), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsHomogeneousSolution`](02-IsHomogeneousSolution-and-1-more.md#frag-e4ac928a)</sub>
+<sub>`frag:a8018db3` · L839–849 · uses [`IsCoordsWithUnit`](22-IsCoordsWithUnit.md#frag-3d3c7db6), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`PointsIn`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c), [`algPointsOf`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-2661f6b5), [`IsOpenSubfunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-58e5d8aa), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsHomogeneousSolution`](02-IsHomogeneousSolution-and-1-more.md#frag-e4ac928a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +110,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Variety
 ```
-<sub>`frag:a1a434af` · L851–868 · uses [`IsCoordsWithUnit.exists_universal_chart`](29-IsCoordsWithUnit.exists_universal_chart.md#frag-6b0849c2), [`IsOpenSubfunctor.exists_basicOpen`](../../../General/Geometry/EtaleCharts.lean/10-IsOpenSubfunctor.exists_basicOpen.md#frag-061accf4)</sub>
+<sub>`frag:a1a434af` · L851–868 · uses [`IsCoordsWithUnit.exists_universal_chart`](29-IsCoordsWithUnit.exists_universal_chart.md#frag-6b0849c2), [`PointsIn`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c), [`IsOpenSubfunctor.exists_basicOpen`](../../../General/Geometry/EtaleCharts.lean/10-IsOpenSubfunctor.exists_basicOpen.md#frag-061accf4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

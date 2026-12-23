@@ -38,6 +38,8 @@ content_hash: 31583f6f0c4d
 
 **Depends on:**
 - [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IntegralPlace.IsLargeLatticeData`](../StandardLevel.lean/08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`PlaceData.IntermediateGroup`](../BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -46,6 +48,7 @@ content_hash: 31583f6f0c4d
 - [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
 - [`gauge`](../StandardLevel.lean/27-gauge.md#frag-ab3f11ea) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`finHeadWeight`](../../Unfolding/BesselLevelStructure.lean/18-finHeadWeight.md#frag-2f042f1c) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`prod_mem_of_formMajorant_ne_zero`](08-prod_mem_of_formMajorant_ne_zero.md#frag-8a118e98)
 - [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577) · `src/Lib/General/Measure/HaarModulus.lean`
@@ -90,7 +93,7 @@ theorem exists_gauge_of_formMajorant_ne_zero {F : PlaceData ι T (m + 1)} [h : I
           (2 / P.modulus F.levelUnit) ^ K * ENNReal.ofReal
             (finHeadWeight K j p * finHeadWeight K j q) := by
 ```
-<sub>`frag:00e5d48e` · L348–369 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`IntegralPlace.IsLargeLatticeData`](../StandardLevel.lean/08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7), [`PlaceData.IntermediateGroup`](../BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`PlaceData.formMajorant`](../Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-7e10b1a0), [`PlaceData.IntermediateGroup.besselVector`](../BesselVector.lean/13-PlaceData.IntermediateGroup.massRatio-and-1-more.md#frag-d26ebb79), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) +2 more</sub>
+<sub>`frag:00e5d48e` · L348–369 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IntegralPlace.IsLargeLatticeData`](../StandardLevel.lean/08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7), [`PlaceData.IntermediateGroup`](../BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`PlaceData.formMajorant`](../Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-7e10b1a0), [`PlaceData.IntermediateGroup.besselVector`](../BesselVector.lean/13-PlaceData.IntermediateGroup.massRatio-and-1-more.md#frag-d26ebb79) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -166,7 +169,7 @@ TODO(agent): one line saying what this block is.
   rw [hβ_weight, hγ_weight]
   exact two_div_modulus_pow_le_mul_sqrt_genIndex_pow hg hβ hγ h_modulus hE
 ```
-<sub>`frag:fe5c2edd` · L371–426 · uses [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`PlaceData.formMajorant`](../Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-7e10b1a0), [`PlaceData.IntermediateGroup.besselVector`](../BesselVector.lean/13-PlaceData.IntermediateGroup.massRatio-and-1-more.md#frag-d26ebb79), [`prod_mem_of_formMajorant_ne_zero`](08-prod_mem_of_formMajorant_ne_zero.md#frag-8a118e98), [`finHeadWeight`](../../Unfolding/BesselLevelStructure.lean/18-finHeadWeight.md#frag-2f042f1c), [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`exists_unit_multiple_of_prod_mem`](09-exists_unit_multiple_of_prod_mem.md#frag-53f56f7d) +4 more</sub>
+<sub>`frag:fe5c2edd` · L371–426 · uses [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData.formMajorant`](../Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-7e10b1a0), [`PlaceData.IntermediateGroup.besselVector`](../BesselVector.lean/13-PlaceData.IntermediateGroup.massRatio-and-1-more.md#frag-d26ebb79), [`prod_mem_of_formMajorant_ne_zero`](08-prod_mem_of_formMajorant_ne_zero.md#frag-8a118e98), [`finHeadWeight`](../../Unfolding/BesselLevelStructure.lean/18-finHeadWeight.md#frag-2f042f1c) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

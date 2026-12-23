@@ -38,11 +38,15 @@ content_hash: 288d00b13989
 
 **Depends on:**
 - [`IsCutBessel`](../RealShells.lean/02-IsCutBessel.md#frag-1f93f1a4) · `src/New/Spanning/Frames/RealShells.lean`
+- [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`formConst`](../RealShells.lean/08-formConst.md#frag-88fe4abc) · `src/New/Spanning/Frames/RealShells.lean`
 - [`Shape.scaledVolumeRatio`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8) · `src/New/Spanning/Bessel/Basic.lean`
 - [`Shape.n`, `Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`dampedPower`, `headWeight`](../../MainTerm/SieveSystem.lean/02-dampedPower-and-1-more.md#frag-138fd9dc) · `src/New/Spanning/MainTerm/SieveSystem.lean`
 - [`norm_floorForm_le`](../RealShells.lean/25-norm_floorForm_le.md#frag-0fd883e5) · `src/New/Spanning/Frames/RealShells.lean`
+- [`Gauge.formIntegrandL1Norm_sq_le_of_heads`](../Gains.lean/22-Gauge.formIntegrandL1Norm_sq_le_of_heads.md#frag-8c8c4290) · `src/New/Spanning/Frames/Gains.lean`
 - [`isCut_complexData`](../RealShells.lean/09-isCut_complexData-and-7-more.md#frag-2a8eae77) · `src/New/Spanning/Frames/RealShells.lean`
 
 **Used by:**
@@ -72,7 +76,7 @@ theorem IsCutBessel.norm_floorForm_heads_le (hF : IsCutBessel F rep ρ s b W f) 
   hF.norm_floorForm_le hi ν (by simp) fun Γ hp ↦
     Γ.formIntegrandL1Norm_sq_le_of_heads hF.isCut_complexData hi hp trivial rfl (by simp [hν])
 ```
-<sub>`frag:d6106d16` · L698–710 · uses [`IsCutBessel`](../RealShells.lean/02-IsCutBessel.md#frag-1f93f1a4), [`formConst`](../RealShells.lean/08-formConst.md#frag-88fe4abc), [`Shape.scaledVolumeRatio`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`dampedPower`](../../MainTerm/SieveSystem.lean/02-dampedPower-and-1-more.md#frag-138fd9dc), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`headWeight`](../../MainTerm/SieveSystem.lean/02-dampedPower-and-1-more.md#frag-c3e4e534), [`norm_floorForm_le`](../RealShells.lean/25-norm_floorForm_le.md#frag-0fd883e5) +1 more</sub>
+<sub>`frag:d6106d16` · L698–710 · uses [`IsCutBessel`](../RealShells.lean/02-IsCutBessel.md#frag-1f93f1a4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`formConst`](../RealShells.lean/08-formConst.md#frag-88fe4abc), [`Shape.scaledVolumeRatio`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`dampedPower`](../../MainTerm/SieveSystem.lean/02-dampedPower-and-1-more.md#frag-138fd9dc) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

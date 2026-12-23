@@ -52,7 +52,11 @@ content_hash: 1e28bbdaa58f
 **Used by:**
 - [`length_tiedSelmer_le_of_isUnit`](../Descent.lean/15-length_tiedSelmer_le_of_isUnit.md#frag-4ebcc89b) · `src/New/Congruences/Selmer/Descent.lean`
 - [`length_tiedSelmer_pow_le`](../Descent.lean/16-length_tiedSelmer_pow_le.md#frag-321ab7fb) · `src/New/Congruences/Selmer/Descent.lean`
+- [`exists_isTiedPrimes_length_tiedSelmer_le`](../Descent.lean/19-exists_isTiedPrimes_length_tiedSelmer_le.md#frag-64b1c3cc) · `src/New/Congruences/Selmer/Descent.lean`
+- [`exists_isTiedPrimes_card_le_and_length_le`](../Descent.lean/21-exists_isTiedPrimes_card_le_and_length_le.md#frag-f52976eb) · `src/New/Congruences/Selmer/Descent.lean`
 - [`length_tiedSelmer_erase_le`](../Line.lean/12-length_tiedSelmer_erase_le.md#frag-df4aab8d) · `src/New/Congruences/Selmer/Line.lean`
+- [`nonempty_twistPolynomials_of_isTiedPrimes`](../Line.lean/20-nonempty_twistPolynomials_of_isTiedPrimes.md#frag-1ddfbd5a) · `src/New/Congruences/Selmer/Line.lean`
+- [`exists_twistPolynomials`](../Line.lean/21-exists_twistPolynomials.md#frag-ca8cb8c9) · `src/New/Congruences/Selmer/Line.lean`
 - [`IsMainSummandLike.eventually_exists_selmerDatum`](../MainSummands.lean/15-IsMainSummandLike.eventually_exists_selmerDatum.md#frag-c81b418e) · `src/New/Congruences/Selmer/MainSummands.lean`
 - [`length_dualSelmer_le`](../Mirror.lean/25-length_dualSelmer_le.md#frag-450180ad) · `src/New/Congruences/Selmer/Mirror.lean`
 - [`sum_length_localCocycles_placeOver_le`](../Count.lean/18-sum_length_localCocycles_placeOver_le.md#frag-a1601776) · `src/New/Congruences/Selmer/Count.lean`
@@ -109,7 +113,7 @@ TODO(agent): one line saying what this block is.
 /-- The sum of the local terms of the datum `T` at the places of `T.places` prime to `ℓ`. -/
 abbrev placesTerm : ℕ∞ := placeTerms ℓ T.ρ T.places
 ```
-<sub>`frag:a52a21a1` · L177–178 · uses [`placeTerms`](03-congruenceTerm-and-3-more.md#frag-0aa1e56b)</sub>
+<sub>`frag:a52a21a1` · L177–178 · uses [`placeTerms`](03-congruenceTerm-and-3-more.md#frag-0aa1e56b), [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +135,7 @@ TODO(agent): one line saying what this block is.
 /-- The sum of the valuations of `det(T.ρ g - 1)` over `g = g₀` and `g = g₀^{-c}`. -/
 abbrev firstPrimeTerm : ℕ∞ := firstPrimeTerms ℓ T.ρ g₀
 ```
-<sub>`frag:b8782183` · L181–182 · uses [`firstPrimeTerms`](03-congruenceTerm-and-3-more.md#frag-1a03d795)</sub>
+<sub>`frag:b8782183` · L181–182 · uses [`firstPrimeTerms`](03-congruenceTerm-and-3-more.md#frag-1a03d795), [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -153,7 +157,7 @@ TODO(agent): one line saying what this block is.
 /-- The sum of all local terms of the datum `T`: those at places and those from `g₀`. -/
 abbrev localTerms : ℕ∞ := T.placesTerm + T.firstPrimeTerm
 ```
-<sub>`frag:c0f9c526` · L185–186 · uses [`placesTerm`](#frag-a52a21a1), [`firstPrimeTerm`](#frag-b8782183)</sub>
+<sub>`frag:c0f9c526` · L185–186 · uses [`placesTerm`](#frag-a52a21a1), [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`firstPrimeTerm`](#frag-b8782183)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -175,7 +179,7 @@ TODO(agent): one line saying what this block is.
 /-- The number `β_T`: the global term of the datum `T` plus all its local terms. -/
 def β : ℕ∞ := T.globalTerm + T.localTerms
 ```
-<sub>`frag:315d0bef` · L189–190 · uses [`globalTerm`](#frag-20995d29), [`localTerms`](#frag-c0f9c526)</sub>
+<sub>`frag:315d0bef` · L189–190 · uses [`globalTerm`](#frag-20995d29), [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`localTerms`](#frag-c0f9c526)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

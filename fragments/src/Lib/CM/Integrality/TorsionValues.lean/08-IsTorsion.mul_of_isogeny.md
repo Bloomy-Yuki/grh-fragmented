@@ -39,7 +39,8 @@ content_hash: 737de269d600
 - [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`IsTorsion`](05-IsTorsion-and-1-more.md#frag-77d875d3)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`HasIntegralValues.comp_isogeny`](15-HasIntegralValues.mul-and-2-more.md#frag-988f6e41)
 <!-- /frag:links -->
 
 <a id="frag-338ab4c9"></a>

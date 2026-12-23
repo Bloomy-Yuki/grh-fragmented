@@ -43,6 +43,8 @@ content_hash: f2b83d92a030
 
 **Depends on:**
 - [`Classes`, `G`, `ResidueGL`, `latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`classBasis`](09-classBasis.md#frag-9f8e2876)
 - [`latticeBasis`, `classRep`, `inclHFin`, `toLatticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-0b46cfef) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`translateByClassReps`, `termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -67,6 +69,10 @@ content_hash: f2b83d92a030
 - [`frameImage_translateByClassReps`](../Terms.lean/26-frameImage_translateByClassReps.md#frag-b9d468df) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`exists_rat_approx_unipotentChar_eq`](47-exists_rat_approx_unipotentChar_eq.md#frag-0a3257f9)
 - [`exists_besselS_mem_termsOver`](49-exists_besselS_mem_termsOver.md#frag-f9a44890)
+- [`IsFillingData.exists_injective_mem_besselU_and_isIntegralOff`](../../MainTerm/GlobalToLocal.lean/27-IsFillingData.exists_injective_mem_besselU_and_isIntegralOff.md#frag-01ed0471) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`eq_and_mem_classUnipotent_of_besselS`](46-eq_and_mem_classUnipotent_of_besselS.md#frag-8116b4fe)
+- [`mem_reducedImage_besselU_iff_exists_termsOver`](48-mem_reducedImage_besselU_iff_exists_termsOver.md#frag-022e8d1c)
+- [`mem_besselU_of_reduction_eq_one`](../Moments.lean/27-mem_besselU_of_reduction_eq_one.md#frag-8787b5d4) · `src/New/Spanning/Unfolding/Moments.lean`
 - [`IsNearTermAt.eq_of_frameImage_eq`](../../RemainingTerms/FrameCount.lean/04-IsNearTermAt.eq_of_frameImage_eq.md#frag-6f460c53) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
 - [`mul_mem_termsOver_of_mem_classUnipotent₀`](../../RemainingTerms/FramesOverLattice.lean/04-one_add_two_mul_pow_le_pow-and-2-more.md#frag-96c0802f) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
 - [`map_commonPart_le`](../../RemainingTerms/Gain.lean/24-map_commonPart_le.md#frag-5f371e8d) · `src/New/Spanning/RemainingTerms/Gain.lean`
@@ -93,7 +99,7 @@ lemma classBasis_eq_latticeBasis_mul_classRep (c : S.Classes) :
     classBasis c = S.latticeBasis * (S.classRep c).val := by
   simp [classBasis, classRep, inclHFin, toLatticeBasis, mul_assoc]
 ```
-<sub>`frag:57c3f0b3` · L177–179 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`classBasis`](09-classBasis.md#frag-9f8e2876), [`latticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-0b46cfef), [`classRep`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-44a42a53), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`toLatticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-87570e10)</sub>
+<sub>`frag:57c3f0b3` · L177–179 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`classBasis`](09-classBasis.md#frag-9f8e2876), [`latticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-0b46cfef), [`classRep`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-44a42a53), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`toLatticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-87570e10)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +125,7 @@ lemma coe_translateByClassReps (c c' : S.Classes) (γ : S.G E) :
   simp only [classBasis_eq_latticeBasis_mul_classRep, translateByClassReps, Subgroup.coe_mul,
     InvMemClass.coe_inv, coe_ratToFin, _root_.mul_inv_rev, mul_assoc]
 ```
-<sub>`frag:ba8c9e30` · L182–187 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`classBasis`](09-classBasis.md#frag-9f8e2876), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`classBasis_eq_latticeBasis_mul_classRep`](#frag-57c3f0b3), [`coe_ratToFin`](../Setup.lean/21-adelicToInf_apply-and-2-more.md#frag-29529950)</sub>
+<sub>`frag:ba8c9e30` · L182–187 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`classBasis`](09-classBasis.md#frag-9f8e2876), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`classBasis_eq_latticeBasis_mul_classRep`](#frag-57c3f0b3) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -143,7 +149,7 @@ TODO(agent): one line saying what this block is.
 lemma classRep_mem_besselS (c : S.Classes) : S.classRep c ∈ besselS :=
   mem_partialUnitriangularGroup_of_mem_floorGroup (inclHFin_mem_besselH c.out)
 ```
-<sub>`frag:fcf5d919` · L190–193 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`classRep`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-44a42a53), [`_root_.New.mem_partialUnitriangularGroup_of_mem_floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/20-partialUnitriangularGroup_inf_floorGroup_last-and-1-more.md#frag-0e36f5a0), [`inclHFin_mem_besselH`](06-inclHFin_mem_besselH.md#frag-1b918c8c)</sub>
+<sub>`frag:fcf5d919` · L190–193 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`classRep`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-44a42a53), [`_root_.New.mem_partialUnitriangularGroup_of_mem_floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/20-partialUnitriangularGroup_inf_floorGroup_last-and-1-more.md#frag-0e36f5a0), [`inclHFin_mem_besselH`](06-inclHFin_mem_besselH.md#frag-1b918c8c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -170,7 +176,7 @@ lemma _root_.Membership.mem.translateByClassReps_mem_besselU {γ : S.G E} (c : S
   (besselS_le_normalizer_besselU (inv_mem (classRep_mem_besselS c)) _).1
     (ratToFin_mem_besselU_iff.2 hγ)
 ```
-<sub>`frag:eb401de5` · L196–202 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`besselS_le_normalizer_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/48-besselS_le_normalizer_besselU.md#frag-b2d0df2d), [`classRep_mem_besselS`](#frag-fcf5d919), [`ratToFin_mem_besselU_iff`](05-ratToFin_mem_besselU_iff.md#frag-b8d9b9d0)</sub>
+<sub>`frag:eb401de5` · L196–202 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`besselS_le_normalizer_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/48-besselS_le_normalizer_besselU.md#frag-b2d0df2d), [`classRep_mem_besselS`](#frag-fcf5d919), [`ratToFin_mem_besselU_iff`](05-ratToFin_mem_besselU_iff.md#frag-b8d9b9d0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -198,7 +204,7 @@ lemma termsOver.mul {c : S.Classes} {s : S.ResidueGL} {c' : S.Classes} {t : S.Re
   obtain ⟨(k' : S.latticeStabilizer), rfl, hk'⟩ := hδ
   exact ⟨k * k', map_mul .., by simp [hk, hk', translateByClassReps, mul_assoc]⟩
 ```
-<sub>`frag:7dc00672` · L205–212 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f)</sub>
+<sub>`frag:7dc00672` · L205–212 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -223,7 +229,7 @@ lemma termsOver.inv {c : S.Classes} {s : S.ResidueGL} {c' : S.Classes} {γ : S.G
   obtain ⟨(k : S.latticeStabilizer), rfl, hk⟩ := hγ
   exact ⟨k⁻¹, map_inv .., by simp [hk, translateByClassReps, mul_assoc]⟩
 ```
-<sub>`frag:501d279b` · L215–219 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f)</sub>
+<sub>`frag:501d279b` · L215–219 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

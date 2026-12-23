@@ -39,9 +39,12 @@ content_hash: ca518d8a4fc3
 
 **Depends on:**
 - [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
-- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`AutChar.spaceChar`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`AutChar`](../../HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`baseChange_mul_upsilon_zpow_inv_apply`](04-baseChange_mul_upsilon_zpow_inv_apply.md#frag-08e12fb0)
+- [`AutChar.HasWeight`](../../HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`AutChar.L`](03-AutChar.L.md#frag-5e407691)
 - [`isHeckeOfType`](../../HeckeCharacter/AlgebraicValues.lean/13-isHeckeOfType.md#frag-f180ce4e) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
 
@@ -69,7 +72,7 @@ theorem spaceChar_apply_of_snd_eq_one [WeilData E] (r : ℕ) (y : (𝔸 E)ˣ) (h
   rw [AutChar.spaceChar, inv_pow, ← zpow_natCast]
   exact h.baseChange_mul_upsilon_zpow_inv_apply r y hy_fin
 ```
-<sub>`frag:712a5e6d` · L112–122 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`AutChar.spaceChar`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9), [`baseChange_mul_upsilon_zpow_inv_apply`](04-baseChange_mul_upsilon_zpow_inv_apply.md#frag-08e12fb0)</sub>
+<sub>`frag:712a5e6d` · L112–122 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`AutChar.spaceChar`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9), [`AutChar`](../../HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`baseChange_mul_upsilon_zpow_inv_apply`](04-baseChange_mul_upsilon_zpow_inv_apply.md#frag-08e12fb0), [`AutChar.HasWeight`](../../HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +99,7 @@ lemma L_ne_zero (hS : S.Finite) (he : e ≠ 0) {s : ℝ} (hs : 1 ≤ s) : ν.L S
   exact h.isHeckeOfType.eulerProd_ne_zero hS.conjClosure
     ((h.isHeckeOfType.pow 2).ne_one (by positivity)) hs
 ```
-<sub>`frag:e940420d` · L125–131 · uses [`AutChar.L`](03-AutChar.L.md#frag-5e407691), [`isHeckeOfType`](../../HeckeCharacter/AlgebraicValues.lean/13-isHeckeOfType.md#frag-f180ce4e)</sub>
+<sub>`frag:e940420d` · L125–131 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`AutChar.L`](03-AutChar.L.md#frag-5e407691), [`AutChar`](../../HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`isHeckeOfType`](../../HeckeCharacter/AlgebraicValues.lean/13-isHeckeOfType.md#frag-f180ce4e), [`AutChar.HasWeight`](../../HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

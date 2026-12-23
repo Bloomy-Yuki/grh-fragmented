@@ -38,6 +38,7 @@ content_hash: f805b033c50f
 
 **Depends on:**
 - [`translatedX`, `θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b)
 - [`torsionValue`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-142fc74c) · `src/Lib/CM/Integrality/TorsionValues.lean`
 - [`norm_torsionValue_theta_halvingPoint`](18-norm_torsionValue_theta_halvingPoint.md#frag-93072f38)
@@ -66,7 +67,7 @@ TODO(agent): one line saying what this block is.
 lemma norm_deriv_translatedX_halvingPoint (i : ℕ) :
     ‖ιₚ (deriv C.translatedX (C.halvingPoint (i + 1)))‖ = 1 := by
 ```
-<sub>`frag:32646209` · L402–405 · uses [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b)</sub>
+<sub>`frag:32646209` · L402–405 · uses [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
     rw [C.sigma_two_mul_eq (C.add_t_notMem_of_norm_eq_one hθ), mul_comm]
   simpa [h_double, hθ] using C.norm_torsionValue_sigma_halvingPoint i
 ```
-<sub>`frag:af5f2e52` · L407–415 · uses [`torsionValue`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-142fc74c), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b), [`norm_torsionValue_theta_halvingPoint`](18-norm_torsionValue_theta_halvingPoint.md#frag-93072f38), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`two_mul_halvingPoint_succ`](16-two_pow_mul_halvingPoint-and-5-more.md#frag-56139362), [`torsionValue_two_mul`](../TorsionValues.lean/20-torsionValue_two_mul-and-1-more.md#frag-5dec7f6b), [`torsionValue_eq_mul_theta_pow`](../TorsionValues.lean/10-torsionValue_mul-and-3-more.md#frag-5cb26632) +3 more</sub>
+<sub>`frag:af5f2e52` · L407–415 · uses [`torsionValue`](../TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-142fc74c), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b), [`norm_torsionValue_theta_halvingPoint`](18-norm_torsionValue_theta_halvingPoint.md#frag-93072f38), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`two_mul_halvingPoint_succ`](16-two_pow_mul_halvingPoint-and-5-more.md#frag-56139362), [`torsionValue_two_mul`](../TorsionValues.lean/20-torsionValue_two_mul-and-1-more.md#frag-5dec7f6b) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

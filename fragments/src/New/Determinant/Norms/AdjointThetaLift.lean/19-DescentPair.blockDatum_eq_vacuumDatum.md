@@ -39,6 +39,7 @@ content_hash: a79a2d97763b
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`blockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-664f59f6) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`vacuumDatum`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-f51f19f1) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`DescentPair.blockFn`](18-DescentPair.blockFn.md#frag-5d49958b)
@@ -69,7 +70,7 @@ lemma DescentPair.blockDatum_eq_vacuumDatum [WeilData E] :
   unfold blockDatum vacuumDatum blockFn
   simp only [liftFn_eq_residueDatum places_levelModulus O.residueBlockDatum, places_levelModulus]
 ```
-<sub>`frag:7a56bb39` · L477–484 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`blockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-664f59f6), [`vacuumDatum`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-f51f19f1), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`DescentPair.blockFn`](18-DescentPair.blockFn.md#frag-5d49958b), [`Rows.liftFn_eq_residueDatum`](../../../../Lib/General/Algebra/LevelModulus.lean/10-Rows.liftFn_eq_residueDatum.md#frag-9dc7eb0f), [`Rows.places_levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/05-Rows.places_levelModulus.md#frag-f925f74f), [`residueBlockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/11-residueBlockDatum.md#frag-6adfb468)</sub>
+<sub>`frag:7a56bb39` · L477–484 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`blockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-664f59f6), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`vacuumDatum`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-f51f19f1), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`DescentPair.blockFn`](18-DescentPair.blockFn.md#frag-5d49958b), [`Rows.liftFn_eq_residueDatum`](../../../../Lib/General/Algebra/LevelModulus.lean/10-Rows.liftFn_eq_residueDatum.md#frag-9dc7eb0f), [`Rows.places_levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/05-Rows.places_levelModulus.md#frag-f925f74f) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

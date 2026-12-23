@@ -46,12 +46,16 @@ content_hash: 3fc09f65d692
 - [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`Hom`, `IsShortExact`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-67267190) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`FiniteKilledFixedInj`](../../../General/Algebra/CartanMap.lean/06-FiniteKilledFixedInj.md#frag-90fb177f) · `src/Lib/General/Algebra/CartanMap.lean`
+- [`map`](../SplitPrimeReciprocity.lean/05-map.md#frag-da5a2bc6) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`PlaceAboveLevel`](../SelmerLevels.lean/04-PlaceAboveLevel-and-1-more.md#frag-8a9a96dd) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`trivialisedCocycles`](../SplitPrimeReciprocity.lean/02-trivialisedCocycles.md#frag-8f9c06e4) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective`](../../../General/Algebra/CartanMap.lean/31-IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective.md#frag-e302d54f) · `src/Lib/General/Algebra/CartanMap.lean`
+- [`IsShortExact.card_eq_card_mul_card`](../../GaloisCohomology/ContinuousCocycles.lean/40-IsShortExact.card_eq_card_mul_card.md#frag-51df26b0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`card_eq_of_isShortExact`](../SplitPrimeReciprocity.lean/06-card_eq_of_isShortExact.md#frag-13b0ba7e) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`New.IsLargeLevel.SplitPlaces.card_trivialisedCocycles_eq_of_isHigmanProjective`](14-New.IsLargeLevel.SplitPlaces.card_trivialisedCocycles_eq_of_.md#frag-f30321f3)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central`](22-New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central.md#frag-0682f6ea)
 <!-- /frag:links -->
 
 <a id="frag-5b64d78d"></a>
@@ -84,7 +88,7 @@ private lemma New.IsLargeLevel.SplitPlaces.card_trivialised_eq_of_map_range_eq_t
     (W : DiscreteModule R Gal(Ω/K)) (hW : W.FiniteKilledFixedInj l U z 1) :
     Nat.card (W.trivialisedCocycles (PlaceAboveLevel N) I) = Nat.card W ^ (Fintype.card ι + 1) := by
 ```
-<sub>`frag:5b64d78d` · L585–604 · uses [`EmbeddedNumberField`](../../Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) +5 more</sub>
+<sub>`frag:5b64d78d` · L585–604 · uses [`EmbeddedNumberField`](../../Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +122,7 @@ TODO(agent): one line saying what this block is.
         (fun x hx hφ g ↦ hfix x hx hφ g (hx.2 g)) hz]
   exact cast_injective (eq_of_div_eq_one hone)
 ```
-<sub>`frag:34038359` · L606–619 · uses [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FiniteKilledFixedInj`](../../../General/Algebra/CartanMap.lean/06-FiniteKilledFixedInj.md#frag-90fb177f), [`trivialisedCocycles`](../SplitPrimeReciprocity.lean/02-trivialisedCocycles.md#frag-8f9c06e4), [`PlaceAboveLevel`](../SelmerLevels.lean/04-PlaceAboveLevel-and-1-more.md#frag-8a9a96dd), [`IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective`](../../../General/Algebra/CartanMap.lean/31-IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective.md#frag-e302d54f), [`New.IsLargeLevel.SplitPlaces.card_trivialisedCocycles_eq_of_isHigmanProjective`](14-New.IsLargeLevel.SplitPlaces.card_trivialisedCocycles_eq_of_.md#frag-f30321f3)</sub>
+<sub>`frag:34038359` · L606–619 · uses [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FiniteKilledFixedInj`](../../../General/Algebra/CartanMap.lean/06-FiniteKilledFixedInj.md#frag-90fb177f), [`trivialisedCocycles`](../SplitPrimeReciprocity.lean/02-trivialisedCocycles.md#frag-8f9c06e4), [`PlaceAboveLevel`](../SelmerLevels.lean/04-PlaceAboveLevel-and-1-more.md#frag-8a9a96dd), [`IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective`](../../../General/Algebra/CartanMap.lean/31-IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective.md#frag-e302d54f), [`IsShortExact.card_eq_card_mul_card`](../../GaloisCohomology/ContinuousCocycles.lean/40-IsShortExact.card_eq_card_mul_card.md#frag-51df26b0), [`card_eq_of_isShortExact`](../SplitPrimeReciprocity.lean/06-card_eq_of_isShortExact.md#frag-13b0ba7e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

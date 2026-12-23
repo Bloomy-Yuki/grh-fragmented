@@ -41,10 +41,12 @@ content_hash: 3dc61fe99cd9
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb) · `src/Lib/Weil/Periods/Grading.lean`
 - [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
 - [`degreeZeroPart`](02-degreeZeroPart.md#frag-f8d87e21)
 - [`map_gradedGram_apply_eq_zero`](09-map_gradedGram_apply_eq_zero.md#frag-9519aaef)
 - [`J_inv_eq_gradedGram`](../Grading.lean/27-J_inv_eq_gradedGram.md#frag-61ed3d8d) · `src/Lib/Weil/Periods/Grading.lean`
@@ -86,7 +88,7 @@ lemma exists_gram_mul_eq_gram_degreeZeroPart [Fintype X]
         (degreeZeroPart Y.gradeOf Y.gradeOf b.val)ᴴ * V.J.map (algebraMap E (𝔸f E)) *
           degreeZeroPart Y.gradeOf Y.gradeOf b.val := by
 ```
-<sub>`frag:1df1b38d` · L252–266 · uses [`HasPrimitiveRoot5040`](../../../Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951) +1 more</sub>
+<sub>`frag:1df1b38d` · L252–266 · uses [`HasPrimitiveRoot5040`](../../../Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +138,7 @@ TODO(agent): one line saying what this block is.
   rw [gram_mul, ← h_gram, hn, h_gram, degreeZeroPart_mul hbJ_deg hb_deg,
     degreeZeroPart_mul hb_deg.conjTranspose hJ_deg, degreeZeroPart_conjTranspose, hJ_part]
 ```
-<sub>`frag:204c4863` · L268–297 · uses [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`map_gradedGram_apply_eq_zero`](09-map_gradedGram_apply_eq_zero.md#frag-9519aaef), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`J_inv_eq_gradedGram`](../Grading.lean/27-J_inv_eq_gradedGram.md#frag-61ed3d8d), [`degreeZeroPart`](02-degreeZeroPart.md#frag-f8d87e21), [`degreeZeroPart_apply`](03-degreeZeroPart_apply-and-3-more.md#frag-1bde37e7), [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e) +8 more</sub>
+<sub>`frag:204c4863` · L268–297 · uses [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`map_gradedGram_apply_eq_zero`](09-map_gradedGram_apply_eq_zero.md#frag-9519aaef), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`J_inv_eq_gradedGram`](../Grading.lean/27-J_inv_eq_gradedGram.md#frag-61ed3d8d), [`degreeZeroPart`](02-degreeZeroPart.md#frag-f8d87e21) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,11 +36,13 @@ content_hash: 226a1b49f180
 **Source:** [`src/New/Determinant/Norms/AdjointThetaLift.lean` L631–636](../../../../../../src/New/Determinant/Norms/AdjointThetaLift.lean#L631-L636) · **File overview:** [AdjointThetaLift.lean](README.md)
 
 **Depends on:**
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
 - [`DescentPair.isSharp_blockDatum`](26-DescentPair.isSharp_blockDatum.md#frag-faf92d98)
 - [`DescentPair.stdLevelIndex_mul_blockMass`](28-DescentPair.stdLevelIndex_mul_blockMass.md#frag-3499bba9)
+- [`exists_hasSum_rallisTerm_inner_singleLift`](45-exists_hasSum_rallisTerm_inner_singleLift.md#frag-a06304be)
 - [`LValueData.blockMass_eq_blockMeanSquare_div`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/18-LValueData.blockMass_eq_blockMeanSquare_div.md#frag-7a8f20e4) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 <!-- /frag:links -->
 
@@ -60,7 +62,7 @@ def DescentPair.blockMass : ℂ :=
   Nat.card (O.TwistGL r) * (∏ i : O.TwistIndex, (O.twistPlace i).q) ^ (O.rankDiff * card r) /
     card (n × r → (O.levelModulus 1).ResidueRing) / Nat.card (O.ChosenGL r)
 ```
-<sub>`frag:18a3bed1` · L631–636 · uses [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a)</sub>
+<sub>`frag:18a3bed1` · L631–636 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

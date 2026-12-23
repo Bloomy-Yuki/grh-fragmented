@@ -39,6 +39,7 @@ content_hash: 310b4fc4bea6
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.trivialOn`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`universalLevelAlgebra`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/08-universalLevelAlgebra.md#frag-d5989ffc) · `src/Lib/Adelic/TraceFormula/LevelAlgebra.lean`
 - [`mem_universalLevelAlgebra`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/09-mem_universalLevelAlgebra.md#frag-cc750e69) · `src/Lib/Adelic/TraceFormula/LevelAlgebra.lean`
 - [`mem_levelAlgebra`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/05-mem_levelAlgebra.md#frag-bbe5dd1c) · `src/Lib/Adelic/TraceFormula/LevelAlgebra.lean`
@@ -73,7 +74,7 @@ lemma mapDomain_mem_universalLevelAlgebra {J : Subgroup (Gf E n)} (hJ_le : J ≤
     (ha : a ∈ universalLevelAlgebra ((stdLevel E n).subgroupOf (trivialOn n S))) :
     mapDomain (trivialOn n S).subtype a ∈ universalLevelAlgebra J := by
 ```
-<sub>`frag:e2606d17` · L70–79 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.trivialOn`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`universalLevelAlgebra`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/08-universalLevelAlgebra.md#frag-d5989ffc)</sub>
+<sub>`frag:e2606d17` · L70–79 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.trivialOn`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`universalLevelAlgebra`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/08-universalLevelAlgebra.md#frag-d5989ffc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +114,7 @@ TODO(agent): one line saying what this block is.
 
 end General
 ```
-<sub>`frag:4c3df712` · L81–100 · uses [`mem_universalLevelAlgebra`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/09-mem_universalLevelAlgebra.md#frag-cc750e69), [`mem_levelAlgebra`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/05-mem_levelAlgebra.md#frag-bbe5dd1c), [`mem_levelSpace_iff_forall_apply_eq`](02-mem_levelSpace_iff_forall_apply_eq.md#frag-d644c454), [`Gf.trivialOn`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`Gf.exists_supportedOn_mul_trivialOn`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/13-Gf.exists_supportedOn_mul_trivialOn.md#frag-57d1760d), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`asAlgebraHom_mapDomain`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/02-asAlgebraHom_mapDomain.md#frag-35c04be5) +2 more</sub>
+<sub>`frag:4c3df712` · L81–100 · uses [`mem_universalLevelAlgebra`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/09-mem_universalLevelAlgebra.md#frag-cc750e69), [`mem_levelAlgebra`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/05-mem_levelAlgebra.md#frag-bbe5dd1c), [`mem_levelSpace_iff_forall_apply_eq`](02-mem_levelSpace_iff_forall_apply_eq.md#frag-d644c454), [`Gf.trivialOn`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.exists_supportedOn_mul_trivialOn`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/13-Gf.exists_supportedOn_mul_trivialOn.md#frag-57d1760d), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

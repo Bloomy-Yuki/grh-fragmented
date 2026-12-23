@@ -37,12 +37,16 @@ content_hash: 05d42b22ab91
 **Source:** [`src/New/Congruences/Lifting/HodgeExpansion.lean` L138–195](../../../../../../src/New/Congruences/Lifting/HodgeExpansion.lean#L138-L195) · **File overview:** [HodgeExpansion.lean](README.md)
 
 **Depends on:**
+- [`Ambient`, `Functional`, `forms`, `ainfLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`fracSpan`, `formsOfType`](../../../../Lib/PadicHodge/Kisin/Modules.lean/14-formsOfType-and-3-more.md#frag-e6eeb749) · `src/Lib/PadicHodge/Kisin/Modules.lean`
-- [`Functional`, `forms`, `ainfLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-c484559e) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`BdR`](../../../../Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`ShiftsHodgeFil`, `RespectsGaloisAction`](05-shiftedOrders-and-2-more.md#frag-e08f8d01)
 - [`hodgeFil`, `tUnit`](../../../../Lib/PadicHodge/TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e) · `src/Lib/PadicHodge/TateSen.lean`
-- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`repMatrix`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/42-repMatrix-and-1-more.md#frag-ac28520f) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`hodgeMatrix`](../../../../Lib/PadicHodge/Crystalline/HodgeTateJumps.lean/02-hodgeMatrix-and-1-more.md#frag-7b630657) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [`BdRPlus`](../../../../Lib/PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
@@ -82,7 +86,7 @@ lemma apply_mem_hodgeFil_of_forall_formsOfType (hx : x ∈ L.fracSpan)
       ShiftsHodgeFil D κ → RespectsGaloisAction D → D μ * ν x ∈ hodgeFil n) :
     μ x ∈ hodgeFil n := by
 ```
-<sub>`frag:dad5add4` · L138–147 · uses [`fracSpan`](../../../../Lib/PadicHodge/Kisin/Modules.lean/14-formsOfType-and-3-more.md#frag-e6eeb749), [`formsOfType`](../../../../Lib/PadicHodge/Kisin/Modules.lean/14-formsOfType-and-3-more.md#frag-dd0c720e), [`Functional`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-c484559e), [`BdR`](../../../../Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`ShiftsHodgeFil`](05-shiftedOrders-and-2-more.md#frag-e08f8d01), [`RespectsGaloisAction`](05-shiftedOrders-and-2-more.md#frag-9d93452d), [`hodgeFil`](../../../../Lib/PadicHodge/TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e)</sub>
+<sub>`frag:dad5add4` · L138–147 · uses [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`fracSpan`](../../../../Lib/PadicHodge/Kisin/Modules.lean/14-formsOfType-and-3-more.md#frag-e6eeb749), [`formsOfType`](../../../../Lib/PadicHodge/Kisin/Modules.lean/14-formsOfType-and-3-more.md#frag-dd0c720e), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -149,7 +153,7 @@ TODO(agent): one line saying what this block is.
   rw [h_expand]
   exact sum_mem fun m _ ↦ h_terms (κ m) (ν m) (hν_type m) (D m) (hD_fil m) (hD_inv m)
 ```
-<sub>`frag:ce9ee5c5` · L149–195 · uses [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`repMatrix`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/42-repMatrix-and-1-more.md#frag-ac28520f), [`BdR`](../../../../Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`hodgeMatrix`](../../../../Lib/PadicHodge/Crystalline/HodgeTateJumps.lean/02-hodgeMatrix-and-1-more.md#frag-7b630657), [`BdRPlus`](../../../../Lib/PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`tUnit`](../../../../Lib/PadicHodge/TateSen.lean/11-tUnit-and-1-more.md#frag-6c9d2943), [`Functional`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-c484559e), [`mk`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d) +15 more</sub>
+<sub>`frag:ce9ee5c5` · L149–195 · uses [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`repMatrix`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/42-repMatrix-and-1-more.md#frag-ac28520f), [`BdR`](../../../../Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`hodgeMatrix`](../../../../Lib/PadicHodge/Crystalline/HodgeTateJumps.lean/02-hodgeMatrix-and-1-more.md#frag-7b630657), [`BdRPlus`](../../../../Lib/PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`tUnit`](../../../../Lib/PadicHodge/TateSen.lean/11-tUnit-and-1-more.md#frag-6c9d2943) +20 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

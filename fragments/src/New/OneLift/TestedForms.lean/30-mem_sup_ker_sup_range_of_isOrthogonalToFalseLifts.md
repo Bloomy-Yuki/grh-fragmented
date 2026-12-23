@@ -38,6 +38,7 @@ content_hash: 47f75a123f69
 
 **Depends on:**
 - [`FinPlace`](../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`IsCentralProj`](../../../Lib/General/Groups/CharacterTheory.lean/20-IsCentralProj.md#frag-959ae135) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`IsOrthogonalToFalseLifts`, `groupAlgAction`, `falseLiftsAt`](17-groupAlgAction-and-4-more.md#frag-943e8f51)
@@ -73,7 +74,7 @@ lemma mem_sup_ker_sup_range_of_isOrthogonalToFalseLifts {w : FinPlace E} (hw : s
     y ∈ Z ⊔
       ((O.groupAlgAction e₀).ker ⊔ (O.heckePolyOnForms hw hw_off (O.liftHeckeRoot w)).range) := by
 ```
-<sub>`frag:c8369d45` · L602–614 · uses [`FinPlace`](../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`IsCentralProj`](../../../Lib/General/Groups/CharacterTheory.lean/20-IsCentralProj.md#frag-959ae135), [`IsOrthogonalToFalseLifts`](17-groupAlgAction-and-4-more.md#frag-943e8f51), [`groupAlgAction`](17-groupAlgAction-and-4-more.md#frag-9ba2df26), [`heckePolyOnForms`](../../UpperBound/Objects/AuxiliaryPair.lean/22-heckePolyOnForms.md#frag-ab5ce5ac), [`liftHeckeRoot`](../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-0729d9a6)</sub>
+<sub>`frag:c8369d45` · L602–614 · uses [`FinPlace`](../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`IsCentralProj`](../../../Lib/General/Groups/CharacterTheory.lean/20-IsCentralProj.md#frag-959ae135), [`IsOrthogonalToFalseLifts`](17-groupAlgAction-and-4-more.md#frag-943e8f51), [`groupAlgAction`](17-groupAlgAction-and-4-more.md#frag-9ba2df26), [`heckePolyOnForms`](../../UpperBound/Objects/AuxiliaryPair.lean/22-heckePolyOnForms.md#frag-ab5ce5ac), [`liftHeckeRoot`](../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-0729d9a6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +106,7 @@ TODO(agent): one line saying what this block is.
   rw [← orthogonal_orthogonal (Z ⊔ _)]
   exact orthogonal_le h_le (hy w hw hw_off)
 ```
-<sub>`frag:40dc8450` · L616–627 · uses [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`heckePolyOnForms`](../../UpperBound/Objects/AuxiliaryPair.lean/22-heckePolyOnForms.md#frag-ab5ce5ac), [`liftHeckeRoot`](../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-0729d9a6), [`groupAlgAction`](17-groupAlgAction-and-4-more.md#frag-9ba2df26), [`innerAt_groupAlgAction`](24-innerAt_groupAlgAction.md#frag-e7d293a4), [`falseLiftsAt`](17-groupAlgAction-and-4-more.md#frag-f1ad8f10), [`orthogonal_range_heckePolyOnForms_le_ker`](27-orthogonal_range_heckePolyOnForms_le_ker.md#frag-6c053676)</sub>
+<sub>`frag:40dc8450` · L616–627 · uses [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`heckePolyOnForms`](../../UpperBound/Objects/AuxiliaryPair.lean/22-heckePolyOnForms.md#frag-ab5ce5ac), [`liftHeckeRoot`](../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-0729d9a6), [`groupAlgAction`](17-groupAlgAction-and-4-more.md#frag-9ba2df26), [`innerAt_groupAlgAction`](24-innerAt_groupAlgAction.md#frag-e7d293a4), [`falseLiftsAt`](17-groupAlgAction-and-4-more.md#frag-f1ad8f10), [`orthogonal_range_heckePolyOnForms_le_ker`](27-orthogonal_range_heckePolyOnForms_le_ker.md#frag-6c053676)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,8 +37,12 @@ content_hash: 8d60d4e39876
 
 **Depends on:**
 - [`twistedChiMPow`](07-instance-NeZero-D.m-and-8-more.md#frag-69bceada)
-- [`liftTamePart`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-01ee6540) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`LiftIndex`, `liftTamePart`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`chiM_hasWeight`](../../../Derivatives/Field/ChosenPlaces.lean/16-chiZero_hasWeight-and-1-more.md#frag-7d4830a3) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`AutChar.HasWeight`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 
 **Used by:**
 - [`isTameFor_twistedChiMPow`](33-isTameFor_twistedChiMPow.md#frag-13fcf867)
@@ -61,7 +65,7 @@ part of `D.chiM`. -/
 lemma twistedChiMPow_hasWeight : (twistedChiMPow ϑ j).HasWeight 0 (D.liftTamePart ϑ j) := by
   simpa [twistedChiMPow, liftTamePart] using (D.chiM_hasWeight.zpow j).mul ϑ.hasWeight
 ```
-<sub>`frag:e4939fea` · L228–232 · uses [`twistedChiMPow`](07-instance-NeZero-D.m-and-8-more.md#frag-69bceada), [`liftTamePart`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-01ee6540), [`chiM_hasWeight`](../../../Derivatives/Field/ChosenPlaces.lean/16-chiZero_hasWeight-and-1-more.md#frag-7d4830a3)</sub>
+<sub>`frag:e4939fea` · L228–232 · uses [`twistedChiMPow`](07-instance-NeZero-D.m-and-8-more.md#frag-69bceada), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`liftTamePart`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-01ee6540), [`chiM_hasWeight`](../../../Derivatives/Field/ChosenPlaces.lean/16-chiZero_hasWeight-and-1-more.md#frag-7d4830a3), [`AutChar.HasWeight`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

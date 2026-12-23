@@ -36,8 +36,12 @@ content_hash: 3b9a36dfe8e0
 **Source:** [`src/New/Spanning/MainTerm/GlobalSieve.lean` L621–632](../../../../../../src/New/Spanning/MainTerm/GlobalSieve.lean#L621-L632) · **File overview:** [GlobalSieve.lean](README.md)
 
 **Depends on:**
-- [`scaledHead`, `IsGlobalSieveSystem`](22-GlobalHead-and-6-more.md#frag-de5f7606)
+- [`scaledHead`, `IsGlobalSieveSystem`, `GlobalHead`](22-GlobalHead-and-6-more.md#frag-de5f7606)
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`padTuple`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-ed7f21dc) · `src/Lib/General/Measure/IntegralOperators.lean`
+- [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`entryDensity`](24-entryDensity-and-1-more.md#frag-cad1f332)
 
 **Used by:**
@@ -62,7 +66,7 @@ lemma scaledHead_snoc {i : ℕ} (p : Fin i → A) (t : A) :
     S.scaledHead T (Fin.snoc p t : Fin (i + 1) → A) 1 = S.scaledHead T p t :=
   funext fun a ↦ by grind [scaledHead, padTuple, Fin.snoc, Fin.castLT]
 ```
-<sub>`frag:9d8b5388` · L621–625 · uses [`scaledHead`](22-GlobalHead-and-6-more.md#frag-de5f7606), [`padTuple`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-ed7f21dc)</sub>
+<sub>`frag:9d8b5388` · L621–625 · uses [`scaledHead`](22-GlobalHead-and-6-more.md#frag-de5f7606), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`padTuple`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-ed7f21dc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +91,7 @@ lemma entryDensity_nonneg (K : S.IsGlobalSieveSystem T n J massBound Λ β) {i :
     0 ≤ S.entryDensity T A J i :=
   fun _ ↦ K.sum_nonneg hi _ fun _ ↦ Function.update_self ..
 ```
-<sub>`frag:d70805ad` · L628–632 · uses [`IsGlobalSieveSystem`](22-GlobalHead-and-6-more.md#frag-fa6966ff), [`entryDensity`](24-entryDensity-and-1-more.md#frag-cad1f332)</sub>
+<sub>`frag:d70805ad` · L628–632 · uses [`IsGlobalSieveSystem`](22-GlobalHead-and-6-more.md#frag-fa6966ff), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`GlobalHead`](22-GlobalHead-and-6-more.md#frag-ca9f1c34), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`entryDensity`](24-entryDensity-and-1-more.md#frag-cad1f332)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

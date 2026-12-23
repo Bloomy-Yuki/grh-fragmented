@@ -40,7 +40,9 @@ content_hash: 9763321fceb0
 **Source:** [`src/New/Spanning/RemainingTerms/SchurOrbit.lean` L205–234](../../../../../../src/New/Spanning/RemainingTerms/SchurOrbit.lean#L205-L234) · **File overview:** [SchurOrbit.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`M`, `G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`basisScale`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-8deece9e) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`unipotentOf`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/17-unipotentOf.md#frag-43e8e383) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -81,7 +83,7 @@ variable (S j)
 /-- The first `min ϱ j` indices of the isotropic vectors of the frame. -/
 abbrev initialIsotropicIndex : Fin (min 𝔰.ϱ j) ↪ Fin 𝔰.ϱ := castLEEmb (min_le_left 𝔰.ϱ j)
 ```
-<sub>`frag:caaf5629` · L205–208</sub>
+<sub>`frag:caaf5629` · L205–208 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +108,7 @@ noncomputable def shiftScaling (v : InfinitePlace E) :
     Matrix (Fin (min 𝔰.ϱ j)) (Fin (min 𝔰.ϱ j)) ℂ :=
   diagonal fun l ↦ S.M / S.basisScale v (.inl (initialIsotropicIndex j l))
 ```
-<sub>`frag:c748c2ef` · L211–215 · uses [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`basisScale`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-8deece9e), [`initialIsotropicIndex`](#frag-caaf5629)</sub>
+<sub>`frag:c748c2ef` · L211–215 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`basisScale`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-8deece9e), [`initialIsotropicIndex`](#frag-caaf5629)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -133,7 +135,7 @@ noncomputable def eichlerShift (x : InfinitePlace E → Fin (min 𝔰.ϱ j) → 
     (v : InfinitePlace E) : 𝔰.G₁ :=
   unipotentOf (inclMatrix ℂ (initialIsotropicIndex j) * ((S.shiftScaling j v)ᴴ * of (x v)), 0)
 ```
-<sub>`frag:eeedb049` · L218–224 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`unipotentOf`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/17-unipotentOf.md#frag-43e8e383), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`initialIsotropicIndex`](#frag-caaf5629), [`shiftScaling`](#frag-c748c2ef)</sub>
+<sub>`frag:eeedb049` · L218–224 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`unipotentOf`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/17-unipotentOf.md#frag-43e8e383), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`initialIsotropicIndex`](#frag-caaf5629), [`shiftScaling`](#frag-c748c2ef), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -161,7 +163,7 @@ noncomputable def kernelBound (γ : S.G E) (v : InfinitePlace E) : ℝ :=
       ‖(subframeBlock (min_le_left 𝔰.ϱ j) (realFrameGram (S.ratToInf γ v))).det‖ ^
         (𝔰.k + min 𝔰.ϱ j))
 ```
-<sub>`frag:07424f15` · L227–234 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`shiftScaling`](#frag-c748c2ef), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`frameBoxRadius`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-31b8cd92), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`RealPlace.subframeBlock`](../OneRealPlace.lean/21-RealPlace.subframeCols-and-1-more.md#frag-dfa8dba3), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254)</sub>
+<sub>`frag:07424f15` · L227–234 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`shiftScaling`](#frag-c748c2ef), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`frameBoxRadius`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-31b8cd92), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`RealPlace.subframeBlock`](../OneRealPlace.lean/21-RealPlace.subframeCols-and-1-more.md#frag-dfa8dba3) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

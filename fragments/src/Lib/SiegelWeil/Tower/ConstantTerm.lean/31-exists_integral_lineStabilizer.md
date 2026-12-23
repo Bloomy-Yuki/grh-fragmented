@@ -40,12 +40,15 @@ content_hash: 3fc640f06130
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`lineStabilizer`](23-splittingLine-and-1-more.md#frag-0be22865)
 - [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`lineLevi`](../LineTerms.lean/02-lineRadical-and-2-more.md#frag-d9c6f79f) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`principalAdeleUnits`](../PrincipalIdeles.lean/02-principalAdeleUnits.md#frag-fae45d7a) · `src/Lib/SiegelWeil/Tower/PrincipalIdeles.lean`
 - [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
+- [`Subgroup.FixesLeft`](../../../Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-94190c4e) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`radicalSubgroup`](15-radicalSubgroup.md#frag-78d0b786)
 - [`exists_eq_radicalElement_mul_lineLevi_mul`](27-exists_eq_radicalElement_mul_lineLevi_mul.md#frag-f003674c)
@@ -92,7 +95,7 @@ lemma exists_integral_lineStabilizer :
         Integrable F ((lineStabilizer X).quotMeasure volume) ∧
         ∫ h : G E t', F h ∂(lineStabilizer X).quotMeasure volume = c * integral ν Θ := by
 ```
-<sub>`frag:83b2614f` · L568–585 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`lineStabilizer`](23-splittingLine-and-1-more.md#frag-0be22865), [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`lineLevi`](../LineTerms.lean/02-lineRadical-and-2-more.md#frag-d9c6f79f), [`principalAdeleUnits`](../PrincipalIdeles.lean/02-principalAdeleUnits.md#frag-fae45d7a) +1 more</sub>
+<sub>`frag:83b2614f` · L568–585 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`lineStabilizer`](23-splittingLine-and-1-more.md#frag-0be22865), [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -137,7 +140,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨x, y, rfl⟩ := (mem_radicalSubgroup_iff X n).1 hn
   exact h_rad x y h
 ```
-<sub>`frag:c94ff944` · L587–611 · uses [`principalAdeleUnits`](../PrincipalIdeles.lean/02-principalAdeleUnits.md#frag-fae45d7a), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`radicalSubgroup`](15-radicalSubgroup.md#frag-78d0b786), [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`lineLevi`](../LineTerms.lean/02-lineRadical-and-2-more.md#frag-d9c6f79f), [`exists_eq_radicalElement_mul_lineLevi_mul`](27-exists_eq_radicalElement_mul_lineLevi_mul.md#frag-f003674c) +14 more</sub>
+<sub>`frag:c94ff944` · L587–611 · uses [`principalAdeleUnits`](../PrincipalIdeles.lean/02-principalAdeleUnits.md#frag-fae45d7a), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`radicalSubgroup`](15-radicalSubgroup.md#frag-78d0b786), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

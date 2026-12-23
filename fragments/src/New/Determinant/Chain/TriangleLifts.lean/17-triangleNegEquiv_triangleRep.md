@@ -38,6 +38,8 @@ content_hash: bab9956f827b
 **Depends on:**
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`TriangleForm`, `triangleNegEquiv`, `triangleRep`](12-TriangleForm-and-3-more.md#frag-c69b9dc3)
 - [`triangleNegEquiv_succ_apply`](13-triangleNegEquiv_succ_apply.md#frag-a22a81b7)
@@ -73,7 +75,7 @@ theorem triangleNegEquiv_triangleRep (k : Gf D.E (D.GridIndex z 0 0)) (y : D.Tri
     exact formNegEquiv_formRep (D.gridSpace i z 0 0) (D.gridParam z i 0 0) k
       (D.triangleNegEquiv z i y)
 ```
-<sub>`frag:a970ef0e` · L301–312 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`TriangleForm`](12-TriangleForm-and-3-more.md#frag-c69b9dc3), [`triangleNegEquiv`](12-TriangleForm-and-3-more.md#frag-2fac730e), [`triangleRep`](12-TriangleForm-and-3-more.md#frag-adb437a7), [`triangleNegEquiv_succ_apply`](13-triangleNegEquiv_succ_apply.md#frag-a22a81b7), [`formNegEquiv_formRep`](04-formNegEquiv_apply_neg-and-1-more.md#frag-be01f2c9) +2 more</sub>
+<sub>`frag:a970ef0e` · L301–312 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`TriangleForm`](12-TriangleForm-and-3-more.md#frag-c69b9dc3), [`triangleNegEquiv`](12-TriangleForm-and-3-more.md#frag-2fac730e), [`triangleRep`](12-TriangleForm-and-3-more.md#frag-adb437a7) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

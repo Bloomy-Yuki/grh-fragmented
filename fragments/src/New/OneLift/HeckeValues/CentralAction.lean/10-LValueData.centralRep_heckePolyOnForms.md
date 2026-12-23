@@ -39,8 +39,11 @@ content_hash: cada4c47b10d
 **Depends on:**
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`LValueData.centralRep`](02-LValueData.centralRep-and-1-more.md#frag-8edf714b)
 - [`heckePolyOp`](../../../../Lib/Weil/Unramified/SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-28dd49d4) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
@@ -94,7 +97,7 @@ lemma LValueData.centralRep_heckePolyOnForms (z : Gf D.E Unit) {w : FinPlace D.E
     Y.centralRep z (Y.descentPair.heckePolyOnForms hw hS X y) =
       Y.descentPair.heckePolyOnForms hw hS X (Y.centralRep z y) := by
 ```
-<sub>`frag:084331b8` · L161–170 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`LValueData.centralRep`](02-LValueData.centralRep-and-1-more.md#frag-8edf714b)</sub>
+<sub>`frag:084331b8` · L161–170 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e), [`LValueData.centralRep`](02-LValueData.centralRep-and-1-more.md#frag-8edf714b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +124,7 @@ TODO(agent): one line saying what this block is.
   refine map_heckePolyOp (σ := RingHom.id ℂ) _ X fun g _ ↦ ?_
   exact Y.algFormRep_scalarFin_apply_comm _ g y.val
 ```
-<sub>`frag:7d7d5205` · L172–178 · uses [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`heckePolyOp`](../../../../Lib/Weil/Unramified/SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-28dd49d4), [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`LValueData.coe_centralRep_apply`](03-LValueData.coe_centralRep_apply-and-1-more.md#frag-afec9155), [`map_heckePolyOp`](../../../../Lib/Weil/Unramified/SplitHecke.lean/21-HasHeckePolynomial.smul-and-2-more.md#frag-f190443e), [`LValueData.algFormRep_scalarFin_apply_comm`](08-LValueData.algFormRep_scalarFin_apply_comm.md#frag-bd3dceda)</sub>
+<sub>`frag:7d7d5205` · L172–178 · uses [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`heckePolyOp`](../../../../Lib/Weil/Unramified/SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-28dd49d4), [`algFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`LValueData.coe_centralRep_apply`](03-LValueData.coe_centralRep_apply-and-1-more.md#frag-afec9155) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

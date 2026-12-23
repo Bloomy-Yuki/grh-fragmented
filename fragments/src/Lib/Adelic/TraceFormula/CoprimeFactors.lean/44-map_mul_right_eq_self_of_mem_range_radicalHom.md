@@ -38,6 +38,7 @@ content_hash: e03d474209ee
 
 **Depends on:**
 - [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`radicalHom`](../../../General/LinearAlgebra/IdempotentRadical.lean/04-radicalHom.md#frag-c2332a7e) · `src/Lib/General/LinearAlgebra/IdempotentRadical.lean`
 - [`isConj_mul_self_of_mem_range_radicalHom`](16-isConj_mul_self_of_mem_range_radicalHom.md#frag-88001ab1)
 
@@ -62,7 +63,7 @@ lemma map_mul_right_eq_self_of_mem_range_radicalHom (μ : Measure (GL n (LocFiel
     {ε : Matrix n n (LocField w)} (hε : IsIdempotentElem ε) {m : GL n (LocField w)}
     (hm : m ∈ (radicalHom hε).range) : μ.map (· * m) = μ := by
 ```
-<sub>`frag:c99eabec` · L715–721 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`radicalHom`](../../../General/LinearAlgebra/IdempotentRadical.lean/04-radicalHom.md#frag-c2332a7e)</sub>
+<sub>`frag:c99eabec` · L715–721 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`radicalHom`](../../../General/LinearAlgebra/IdempotentRadical.lean/04-radicalHom.md#frag-c2332a7e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

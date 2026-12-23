@@ -38,7 +38,11 @@ content_hash: 90cb3a970532
 
 **Depends on:**
 - [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`SidePairing`, `pointsOver`, `standardDepth`, `plainDepth`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-53fe6f49) · `src/New/Congruences/Lifting/SidePoints.lean`
+- [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`FitsWindows`, `raisedOrdersAtZero`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`CutSizes`](08-CutSizes.md#frag-cd5c4787)
 - [`Letter.IsKillingCut`](07-Letter.IsKillingCut.md#frag-35e69e95)
@@ -48,7 +52,6 @@ content_hash: 90cb3a970532
 - [`Letter.IsLongGap`](04-Letter.IsLongGap.md#frag-fbf92358)
 - [`killsCokernel_of_isKillingCut`](14-killsCokernel_of_isKillingCut.md#frag-84f39a70)
 - [`SidePairing.jumps_le_of_fitsWindows`](23-SidePairing.jumps_le_of_fitsWindows.md#frag-50772409)
-- [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`cutOrders`](10-cutOrders-and-2-more.md#frag-58a21345)
 - [`pointsOver_cutOrders_nonempty`](16-pointsOver_cutOrders_nonempty.md#frag-459a5b33)
@@ -95,7 +98,7 @@ lemma SidePairing.isScaledCupCoboundary_of_cut_windows {cut : k.Letter → Prop}
     (he : 51 * κ ≤ e) (c : S.paramLattice) (c' : S'.paramLattice) :
     h.IsScaledCupCoboundary e c c' := by
 ```
-<sub>`frag:cc5fc41b` · L630–651 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`SidePairing`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-53fe6f49), [`FitsWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4), [`CutSizes`](08-CutSizes.md#frag-cd5c4787), [`Letter.IsKillingCut`](07-Letter.IsKillingCut.md#frag-35e69e95), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705), [`Letter.IsNearestCut`](02-Letter.IsNearestCut.md#frag-06a83655), [`Letter.HasSignBefore`](03-Letter.HasSignBefore.md#frag-4090b213) +1 more</sub>
+<sub>`frag:cc5fc41b` · L630–651 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`SidePairing`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-53fe6f49), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`FitsWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4), [`CutSizes`](08-CutSizes.md#frag-cd5c4787) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -160,7 +163,7 @@ TODO(agent): one line saying what this block is.
     exact h.exists_stop_of_isLongGap hη hW hU hU' h_sizes (h_shift i) (hl_le i)
       (h_killing _ h_before) h_kill_before h_long (hx i hi) (hx' i hi) hx_before hx'_before
 ```
-<sub>`frag:ccc32f2a` · L653–697 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`Letter.IsNearestCut`](02-Letter.IsNearestCut.md#frag-06a83655), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705), [`killsCokernel_of_isKillingCut`](14-killsCokernel_of_isKillingCut.md#frag-84f39a70), [`SidePairing.jumps_le_of_fitsWindows`](23-SidePairing.jumps_le_of_fitsWindows.md#frag-50772409), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`FitsWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d) +11 more</sub>
+<sub>`frag:ccc32f2a` · L653–697 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Letter.IsNearestCut`](02-Letter.IsNearestCut.md#frag-06a83655), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705), [`killsCokernel_of_isKillingCut`](14-killsCokernel_of_isKillingCut.md#frag-84f39a70), [`SidePairing.jumps_le_of_fitsWindows`](23-SidePairing.jumps_le_of_fitsWindows.md#frag-50772409), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

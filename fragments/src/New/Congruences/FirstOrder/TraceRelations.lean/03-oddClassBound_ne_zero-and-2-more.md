@@ -40,6 +40,8 @@ content_hash: 9fb42eabfbe2
 
 **Depends on:**
 - [`oddClassBound`](02-oddClassBound.md#frag-86146542)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.exists_length_shaOdd_le`](../../../../Lib/Cyclotomic/OddSha.lean/19-New.exists_length_shaOdd_le.md#frag-3ba7c0ba) · `src/Lib/Cyclotomic/OddSha.lean`
 - [`cyclotomicConductor`, `E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-9cd7d4c0) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -67,7 +69,7 @@ TODO(agent): one line saying what this block is.
 lemma oddClassBound_ne_zero : oddClassBound D ≠ 0 :=
   (exists_length_shaOdd_le D.cyclotomicConductor D.t D.E D.algebraMap_mem_cycloField).choose_spec.1
 ```
-<sub>`frag:a25a11ca` · L81–82 · uses [`oddClassBound`](02-oddClassBound.md#frag-86146542), [`New.exists_length_shaOdd_le`](../../../../Lib/Cyclotomic/OddSha.lean/19-New.exists_length_shaOdd_le.md#frag-3ba7c0ba), [`cyclotomicConductor`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-9cd7d4c0), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`_root_.New.Data.algebraMap_mem_cycloField`](../../GaloisRepresentations/SelmerHypotheses.lean/03-_root_.New.Data.algebraMap_mem_cycloField.md#frag-4a3fd7e5)</sub>
+<sub>`frag:a25a11ca` · L81–82 · uses [`oddClassBound`](02-oddClassBound.md#frag-86146542), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.exists_length_shaOdd_le`](../../../../Lib/Cyclotomic/OddSha.lean/19-New.exists_length_shaOdd_le.md#frag-3ba7c0ba), [`cyclotomicConductor`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-9cd7d4c0), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`_root_.New.Data.algebraMap_mem_cycloField`](../../GaloisRepresentations/SelmerHypotheses.lean/03-_root_.New.Data.algebraMap_mem_cycloField.md#frag-4a3fd7e5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ lemma oddClassBound_le : oddClassBound D ≤
     (exists_length_shaOdd_le D.cyclotomicConductor D.t D.E D.algebraMap_mem_cycloField).choose_spec
   exact h_size
 ```
-<sub>`frag:e337924b` · L85–91 · uses [`oddClassBound`](02-oddClassBound.md#frag-86146542), [`cyclotomicConductor`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-9cd7d4c0), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.exists_length_shaOdd_le`](../../../../Lib/Cyclotomic/OddSha.lean/19-New.exists_length_shaOdd_le.md#frag-3ba7c0ba), [`_root_.New.Data.algebraMap_mem_cycloField`](../../GaloisRepresentations/SelmerHypotheses.lean/03-_root_.New.Data.algebraMap_mem_cycloField.md#frag-4a3fd7e5)</sub>
+<sub>`frag:e337924b` · L85–91 · uses [`oddClassBound`](02-oddClassBound.md#frag-86146542), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`cyclotomicConductor`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-9cd7d4c0), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.exists_length_shaOdd_le`](../../../../Lib/Cyclotomic/OddSha.lean/19-New.exists_length_shaOdd_le.md#frag-3ba7c0ba), [`_root_.New.Data.algebraMap_mem_cycloField`](../../GaloisRepresentations/SelmerHypotheses.lean/03-_root_.New.Data.algebraMap_mem_cycloField.md#frag-4a3fd7e5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +123,7 @@ lemma eventually_length_shaOdd_le [ThePrime ℓ] : ∀ᶠ O : CoeffRing ℓ in a
     (exists_length_shaOdd_le D.cyclotomicConductor D.t D.E D.algebraMap_mem_cycloField).choose_spec
   exact (eventually_exists_isPrimitiveRoot _).mono fun O hO ↦ h_odd ℓ O ⟨hO, inferInstance⟩
 ```
-<sub>`frag:ca5ad9d0` · L94–100 · uses [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`shaOdd`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/12-shaOdd.md#frag-32464a5f), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`oddClassBound`](02-oddClassBound.md#frag-86146542), [`New.exists_length_shaOdd_le`](../../../../Lib/Cyclotomic/OddSha.lean/19-New.exists_length_shaOdd_le.md#frag-3ba7c0ba), [`cyclotomicConductor`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-9cd7d4c0) +2 more</sub>
+<sub>`frag:ca5ad9d0` · L94–100 · uses [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`shaOdd`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/12-shaOdd.md#frag-32464a5f), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`oddClassBound`](02-oddClassBound.md#frag-86146542) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

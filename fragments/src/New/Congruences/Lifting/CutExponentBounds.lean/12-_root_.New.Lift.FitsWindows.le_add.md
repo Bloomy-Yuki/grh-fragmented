@@ -39,6 +39,9 @@ content_hash: 167626f4eace
 - [`FitsWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4) · `src/New/Congruences/Lifting/SidePoints.lean`
 
 **Used by:**
+- [`KummerChart.crysCocycles_le_cupOrthogonal_of_no_small_neg_jump`](../CupOrthogonalityBounds.lean/13-KummerChart.crysCocycles_le_cupOrthogonal_of_no_small_neg_ju.md#frag-a5f7d1d6) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
+- [`pointsOver_cutOrders_nonempty`](16-pointsOver_cutOrders_nonempty.md#frag-b6a162ea)
+- [`pointsOver_longGapDepth_nonempty`](18-pointsOver_longGapDepth_nonempty.md#frag-8d7d5948)
 - [`SidePairing.jumps_le_of_fitsWindows`](23-SidePairing.jumps_le_of_fitsWindows.md#frag-91cea1f1)
 <!-- /frag:links -->
 

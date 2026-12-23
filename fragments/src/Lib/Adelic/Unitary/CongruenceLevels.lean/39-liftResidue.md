@@ -40,6 +40,7 @@ content_hash: 4b05a36b9b86
 - [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`exists_reduceFamily_eq`](26-exists_reduceFamily_eq.md#frag-af551788)
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
 - [`convIndicator_mapDomain_liftResidue`](../../TraceFormula/CuspidalType.lean/09-convIndicator_mapDomain_liftResidue.md#frag-2dfd0f36) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
@@ -89,7 +90,7 @@ of K₀ supported at the w_i and their conjugates whose reductions modulo the w_
 @[local grind]
 noncomputable def liftResidue : stdLevel E n := (exists_reduceFamily_eq s).choose
 ```
-<sub>`frag:5c7cc126` · L559–564 · uses [`IsConjApart`](18-IsConjApart-and-2-more.md#frag-1779e506), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`exists_reduceFamily_eq`](26-exists_reduceFamily_eq.md#frag-af551788)</sub>
+<sub>`frag:5c7cc126` · L559–564 · uses [`IsConjApart`](18-IsConjApart-and-2-more.md#frag-1779e506), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`exists_reduceFamily_eq`](26-exists_reduceFamily_eq.md#frag-af551788), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

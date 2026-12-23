@@ -36,6 +36,8 @@ content_hash: 48e2f6747ce8
 **Source:** [`src/New/UpperBound/Divisibility/JetExponent.lean` L430–442](../../../../../../src/New/UpperBound/Divisibility/JetExponent.lean#L430-L442) · **File overview:** [JetExponent.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`, `x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`gammaPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/08-gammaPrime.md#frag-6d364285) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`lowColumns`](02-lowColumns-and-3-more.md#frag-0d0f4c48)
@@ -63,7 +65,7 @@ TODO(agent): one line saying what this block is.
 lemma gammaPrime_mul_lowColumns_le (hj : j < D.m) (τ : D.Φ) :
     gammaPrime P.d p * D.lowColumns j τ ≤ D.a / p / D.m := by
 ```
-<sub>`frag:44e1f510` · L430–434 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`gammaPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/08-gammaPrime.md#frag-6d364285), [`lowColumns`](02-lowColumns-and-3-more.md#frag-0d0f4c48), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a)</sub>
+<sub>`frag:44e1f510` · L430–434 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`gammaPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/08-gammaPrime.md#frag-6d364285), [`lowColumns`](02-lowColumns-and-3-more.md#frag-0d0f4c48), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +92,7 @@ TODO(agent): one line saying what this block is.
         rw [div_mul_eq_mul_div, div_right_comm]
         exact div_le_div_of_nonneg_right D.le_of_hasLogBound p.cast_nonneg
 ```
-<sub>`frag:d8ee4026` · L436–442 · uses [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`gammaPrime_le_one_div`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/09-gammaPrime_of_split-and-5-more.md#frag-9b5bd892), [`lowColumns_le`](10-lowColumns_le.md#frag-faa14fd4), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd)</sub>
+<sub>`frag:d8ee4026` · L436–442 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`gammaPrime_le_one_div`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/09-gammaPrime_of_split-and-5-more.md#frag-9b5bd892), [`lowColumns_le`](10-lowColumns_le.md#frag-faa14fd4), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

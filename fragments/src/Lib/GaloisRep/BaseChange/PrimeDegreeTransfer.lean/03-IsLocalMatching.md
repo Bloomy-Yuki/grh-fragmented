@@ -46,6 +46,7 @@ content_hash: cce07d8897ce
 - [`CocyclesSplit`](../Defs.lean/11-CocyclesSplit.md#frag-996ef8e3) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 - [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsMatchingPairAbove`](../CommutingHeckeFamilies.lean/08-IsMatchingPairAbove.md#frag-179b61d5) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
+- [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2) · `src/Lib/General/Topology.lean`
 
 **Used by:**
 - [`isLocalMatching_proIwahori`](../IwahoriEigenforms.lean/21-isLocalMatching_proIwahori.md#frag-02f0278d) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
@@ -90,7 +91,7 @@ def IsLocalMatching (μ : (𝔸f E)ˣ →* ℂˣ) (Z : Set (FinPlace E)) {G G' J
       CocyclesSplit (finrank E E') (idem (placesAbove E' Z)) K (galoisGf σ) ∧
       P ⊆ {j : J | IsMatchingPairAbove σ μ Z K (F j ∘ r) (F' j ∘ r')}
 ```
-<sub>`frag:d92ba5f9` · L72–97 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsHeckeFunction`](../../../Adelic/Hecke/Basic.lean/13-HasFiniteCosets-and-1-more.md#frag-a4b8d268), [`IsLocalRetraction`](../CommutingHeckeFamilies.lean/16-IsLocalRetraction-and-1-more.md#frag-4448a006), [`placesAbove`](../CommutingHeckeFamilies.lean/06-placesAbove.md#frag-8addae60), [`galoisGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-986e42fa), [`baseChangeGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-f36b2956) +4 more</sub>
+<sub>`frag:d92ba5f9` · L72–97 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsHeckeFunction`](../../../Adelic/Hecke/Basic.lean/13-HasFiniteCosets-and-1-more.md#frag-a4b8d268), [`IsLocalRetraction`](../CommutingHeckeFamilies.lean/16-IsLocalRetraction-and-1-more.md#frag-4448a006), [`placesAbove`](../CommutingHeckeFamilies.lean/06-placesAbove.md#frag-8addae60), [`galoisGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-986e42fa), [`baseChangeGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-f36b2956) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

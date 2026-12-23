@@ -39,10 +39,12 @@ content_hash: 5df6ff34abb2
 - [`IsIwahoriEigen`](../../../LocalGL/Iwahori/ParahoricStructure.lean/13-IsIwahoriEigen.md#frag-34fe0f44) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`Patching.localFormRep`](../LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`torusChar`](../../../LocalGL/Iwahori/ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`LocField`, `FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`EmbeddedNumberField`](../../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`LocField`, `FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsIwahoriEigen.char_pow_q_sub_one_eq_one`](03-IsIwahoriEigen.char_pow_q_sub_one_eq_one.md#frag-99e8cb15)
 - [`FinPlace.q_sub_one_pos`](../../../Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-cf0eeaf9) · `src/Lib/Adelic/Adeles/Basic.lean`
 
@@ -68,7 +70,7 @@ lemma IsIwahoriEigen.antitone_norm
     {x : (LocField w)ˣ} {k : ℕ} (hx_val : v x.val = WithZero.exp (-k : ℤ)) :
     Antitone fun i : Fin (card n) ↦ ‖(ξ i x).val‖ := by
 ```
-<sub>`frag:93d6b167` · L215–222 · uses [`IsIwahoriEigen`](../../../LocalGL/Iwahori/ParahoricStructure.lean/13-IsIwahoriEigen.md#frag-34fe0f44), [`Patching.localFormRep`](../LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`torusChar`](../../../LocalGL/Iwahori/ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b), [`EmbeddedNumberField`](../../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f)</sub>
+<sub>`frag:93d6b167` · L215–222 · uses [`IsIwahoriEigen`](../../../LocalGL/Iwahori/ParahoricStructure.lean/13-IsIwahoriEigen.md#frag-34fe0f44), [`Patching.localFormRep`](../LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`torusChar`](../../../LocalGL/Iwahori/ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`EmbeddedNumberField`](../../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +100,7 @@ TODO(agent): one line saying what this block is.
   refine le_of_pow_le_pow_left₀ w.q_sub_one_pos.ne' (norm_nonneg _) ?_
   simpa [← norm_pow, pow_eq] using pow_le_pow_left₀ (norm_nonneg _) (hξ_antitone hij) _
 ```
-<sub>`frag:cbe5ab1e` · L224–233 · uses [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`IsIwahoriEigen.char_pow_q_sub_one_eq_one`](03-IsIwahoriEigen.char_pow_q_sub_one_eq_one.md#frag-99e8cb15), [`FinPlace.q_sub_one_pos`](../../../Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-cf0eeaf9)</sub>
+<sub>`frag:cbe5ab1e` · L224–233 · uses [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`IsIwahoriEigen.char_pow_q_sub_one_eq_one`](03-IsIwahoriEigen.char_pow_q_sub_one_eq_one.md#frag-99e8cb15), [`FinPlace.q_sub_one_pos`](../../../Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-cf0eeaf9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

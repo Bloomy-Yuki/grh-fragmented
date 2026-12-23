@@ -37,6 +37,8 @@ content_hash: 315ece4bed14
 
 **Depends on:**
 - [`decayConst`](35-decayConst.md#frag-fb3964dc)
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.scaledVolumeRatio`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8) · `src/New/Spanning/Bessel/Basic.lean`
 
 **Used by:**
@@ -57,7 +59,7 @@ lemma decayConst_nonneg : 0 ≤ S.decayConst := by
   unfold decayConst
   positivity
 ```
-<sub>`frag:38f49c79` · L870–873 · uses [`decayConst`](35-decayConst.md#frag-fb3964dc), [`Shape.scaledVolumeRatio`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8)</sub>
+<sub>`frag:38f49c79` · L870–873 · uses [`decayConst`](35-decayConst.md#frag-fb3964dc), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.scaledVolumeRatio`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

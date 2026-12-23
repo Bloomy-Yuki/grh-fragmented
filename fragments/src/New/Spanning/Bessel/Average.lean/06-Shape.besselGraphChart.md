@@ -37,10 +37,12 @@ content_hash: 4c62d0787394
 
 **Depends on:**
 - [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Shape.besselGraph`](03-Shape.besselGraph.md#frag-60b751c4)
 - [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`Shape.mem_besselGraph`](04-Shape.mem_besselGraph-and-1-more.md#frag-7de23412)
+- [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`Shape.besselGraphMeasure`, `instance : 𝔰.besselGraphMeasure.IsOpenPosMeasure`, `Shape.besselGraphMeasure_finiteOnCompacts`](07-Shape.besselGraphMeasure-and-2-more.md#frag-dd773935)
@@ -69,7 +71,7 @@ def Shape.besselGraphChart :
   left_inv q := by simp
   right_inv s := by simp
 ```
-<sub>`frag:d2ebbc08` · L74–81 · uses [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape.besselGraph`](03-Shape.besselGraph.md#frag-60b751c4), [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`Shape.mem_besselGraph`](04-Shape.mem_besselGraph-and-1-more.md#frag-7de23412)</sub>
+<sub>`frag:d2ebbc08` · L74–81 · uses [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape.besselGraph`](03-Shape.besselGraph.md#frag-60b751c4), [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`Shape.mem_besselGraph`](04-Shape.mem_besselGraph-and-1-more.md#frag-7de23412), [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 0e65262e7da8
 
 **Depends on:**
 - [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877)
 - [`E`](../Charts.lean/20-E.md#frag-8b1e2845) · `src/Lib/PadicHodge/Kisin/Charts.lean`
@@ -61,7 +62,7 @@ S_B = `c.bicommutant` (`adjoinEDivP_le_bicommutant`). -/
 def adjoinEDivP : Subalgebra c.S BPlus :=
   Algebra.adjoin c.S {x : BPlus | (p : BPlus) * x = ainfToBPlus c.E}
 ```
-<sub>`frag:eca1b8da` · L338–341 · uses [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877), [`E`](../Charts.lean/20-E.md#frag-8b1e2845)</sub>
+<sub>`frag:eca1b8da` · L338–341 · uses [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877), [`E`](../Charts.lean/20-E.md#frag-8b1e2845)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

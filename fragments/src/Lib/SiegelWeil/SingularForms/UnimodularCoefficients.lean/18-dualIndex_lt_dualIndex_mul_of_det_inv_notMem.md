@@ -37,13 +37,14 @@ content_hash: 54a50b24b9c9
 **Source:** [`src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean` L315–347](../../../../../../src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean#L315-L347) · **File overview:** [UnimodularCoefficients.lean](README.md)
 
 **Depends on:**
-- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsIntMatrix`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`closureIntegers`](04-closureIntegers-and-1-more.md#frag-27409e89)
 - [`dualIndex`](17-dualIndex.md#frag-d4567885)
 - [`denomIndex_lt_of_mul_mem_of_mul_notMem`](16-denomIndex_lt_of_mul_mem_of_mul_notMem.md#frag-9dc8916a)
 - [`mem_closureIntegers_iff`, `snd_idemAdele_conjClosure_mul_mul`](05-mem_closureIntegers_iff-and-3-more.md#frag-7ecee18b)
 - [`IsIntMatrix.conjTranspose`](../../../General/LinearAlgebra/IntegralLattices.lean/30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-faf51d96) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
+- [`IsIntMatrix.det_mem`](../../../General/Measure/HaarModulus.lean/21-IsIntMatrix.det_mem-and-1-more.md#frag-d1363115) · `src/Lib/General/Measure/HaarModulus.lean`
 
 **Used by:**
 - [`dualIndex_lt_of_actsOnFrame`](29-dualIndex_lt_of_actsOnFrame.md#frag-cf1ba391)
@@ -68,7 +69,7 @@ lemma dualIndex_lt_dualIndex_mul_of_det_inv_notMem {T : Matrix p p E} {γ r : Ma
     (hr_inv : Ring.inverse r.det ∉ closureIntegers S) :
     dualIndex S T γ < dualIndex S T (γ * r) := by
 ```
-<sub>`frag:e03978fd` · L315–323 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`IsIntMatrix`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`closureIntegers`](04-closureIntegers-and-1-more.md#frag-27409e89), [`dualIndex`](17-dualIndex.md#frag-d4567885)</sub>
+<sub>`frag:e03978fd` · L315–323 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`IsIntMatrix`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`closureIntegers`](04-closureIntegers-and-1-more.md#frag-27409e89), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`dualIndex`](17-dualIndex.md#frag-d4567885)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +112,7 @@ TODO(agent): one line saying what this block is.
       ← mem_closureIntegers_iff]
   exacts [hr.conjTranspose.det_mem, hr_inv]
 ```
-<sub>`frag:05b756d7` · L325–347 · uses [`dualIndex`](17-dualIndex.md#frag-d4567885), [`denomIndex_lt_of_mul_mem_of_mul_notMem`](16-denomIndex_lt_of_mul_mem_of_mul_notMem.md#frag-9dc8916a), [`mem_closureIntegers_iff`](05-mem_closureIntegers_iff-and-3-more.md#frag-7ecee18b), [`IsIntMatrix.conjTranspose`](../../../General/LinearAlgebra/IntegralLattices.lean/30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-faf51d96), [`snd_idemAdele_conjClosure_mul_mul`](05-mem_closureIntegers_iff-and-3-more.md#frag-49ce16cb)</sub>
+<sub>`frag:05b756d7` · L325–347 · uses [`dualIndex`](17-dualIndex.md#frag-d4567885), [`denomIndex_lt_of_mul_mem_of_mul_notMem`](16-denomIndex_lt_of_mul_mem_of_mul_notMem.md#frag-9dc8916a), [`mem_closureIntegers_iff`](05-mem_closureIntegers_iff-and-3-more.md#frag-7ecee18b), [`IsIntMatrix.conjTranspose`](../../../General/LinearAlgebra/IntegralLattices.lean/30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-faf51d96), [`snd_idemAdele_conjClosure_mul_mul`](05-mem_closureIntegers_iff-and-3-more.md#frag-49ce16cb), [`IsIntMatrix.det_mem`](../../../General/Measure/HaarModulus.lean/21-IsIntMatrix.det_mem-and-1-more.md#frag-d1363115)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

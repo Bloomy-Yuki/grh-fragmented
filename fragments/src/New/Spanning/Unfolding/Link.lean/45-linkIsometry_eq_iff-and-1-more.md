@@ -39,6 +39,8 @@ content_hash: 1d0787c35968
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`linkIsometry`](37-linkIsometry.md#frag-b2e98c85)
 - [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) · `src/New/Spanning/Bessel/Basic.lean`
 - [`mem_link_iff_linkIsometry`](44-mem_link_iff_linkIsometry.md#frag-3a144ae2)
@@ -66,7 +68,7 @@ theorem linkIsometry_eq_iff {γ γ' : S.G E} :
   · obtain ⟨p, hp, rfl⟩ := exists_mem_link_linkSource_eq γ a
     rw [linkIsometry_linkSource hp, linkIsometry_linkSource (h.le hp)]
 ```
-<sub>`frag:9f4b2e16` · L823–829 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`linkIsometry`](37-linkIsometry.md#frag-b2e98c85), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`mem_link_iff_linkIsometry`](44-mem_link_iff_linkIsometry.md#frag-3a144ae2), [`exists_mem_link_linkSource_eq`](38-linkIsometry_linkSource-and-1-more.md#frag-b9f9e254), [`linkIsometry_linkSource`](38-linkIsometry_linkSource-and-1-more.md#frag-0c266c8a)</sub>
+<sub>`frag:9f4b2e16` · L823–829 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`linkIsometry`](37-linkIsometry.md#frag-b2e98c85), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`mem_link_iff_linkIsometry`](44-mem_link_iff_linkIsometry.md#frag-3a144ae2), [`exists_mem_link_linkSource_eq`](38-linkIsometry_linkSource-and-1-more.md#frag-b9f9e254), [`linkIsometry_linkSource`](38-linkIsometry_linkSource-and-1-more.md#frag-0c266c8a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +94,7 @@ theorem linkIsometry_inv_mul_mul_of_mem_besselU {γ u u' : S.G E} (hu : u ∈ be
     linkIsometry (u⁻¹ * γ * u') = linkIsometry γ :=
   linkIsometry_eq_iff.2 (link_inv_mul_mul_of_mem_besselU hu hu')
 ```
-<sub>`frag:c9f694d3` · L832–837 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`linkIsometry`](37-linkIsometry.md#frag-b2e98c85), [`linkIsometry_eq_iff`](#frag-9f4b2e16), [`Filling.link_inv_mul_mul_of_mem_besselU`](11-Filling.link_inv_mul_mul_of_mem_besselU.md#frag-b6e0fbb2)</sub>
+<sub>`frag:c9f694d3` · L832–837 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`linkIsometry`](37-linkIsometry.md#frag-b2e98c85), [`linkIsometry_eq_iff`](#frag-9f4b2e16), [`Filling.link_inv_mul_mul_of_mem_besselU`](11-Filling.link_inv_mul_mul_of_mem_besselU.md#frag-b6e0fbb2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

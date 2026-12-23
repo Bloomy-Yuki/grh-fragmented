@@ -122,7 +122,7 @@ TODO(agent): one line saying what this block is.
 lemma fockMoment_zero : fockMoment 0 v = ‖v‖ₑ := by
   simp [fockMoment, enorm_eq_lintegral_enorm]
 ```
-<sub>`frag:9572b37a` · L80–82 · uses [`fockMoment`](02-fockMoment.md#frag-6dab8915), [`enorm_eq_lintegral_enorm`](#frag-ae5bed95)</sub>
+<sub>`frag:9572b37a` · L80–82 · uses [`fockMoment`](02-fockMoment.md#frag-6dab8915), [`fockSpace`](../Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`enorm_eq_lintegral_enorm`](#frag-ae5bed95)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -144,7 +144,7 @@ TODO(agent): one line saying what this block is.
 lemma fockMoment_smul : fockMoment N (c • v) = ‖c‖ₑ * fockMoment N v := by
   simp [fockMoment, mul_comm, ← lintegral_const_mul', ← mul_assoc]
 ```
-<sub>`frag:1233f282` · L85–86 · uses [`fockMoment`](02-fockMoment.md#frag-6dab8915)</sub>
+<sub>`frag:1233f282` · L85–86 · uses [`fockMoment`](02-fockMoment.md#frag-6dab8915), [`fockSpace`](../Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -168,7 +168,7 @@ lemma fockMoment_eq :
       ∫⁻ y : ι → ℂ, ENNReal.ofReal ((1 + ‖y‖) ^ N * ‖v y‖) ∂normalizedVolume ι := by
   simp (disch := bound) [fockMoment, ENNReal.ofReal_add]
 ```
-<sub>`frag:e2be7ea8` · L89–92 · uses [`fockMoment`](02-fockMoment.md#frag-6dab8915), [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342)</sub>
+<sub>`frag:e2be7ea8` · L89–92 · uses [`fockMoment`](02-fockMoment.md#frag-6dab8915), [`fockSpace`](../Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

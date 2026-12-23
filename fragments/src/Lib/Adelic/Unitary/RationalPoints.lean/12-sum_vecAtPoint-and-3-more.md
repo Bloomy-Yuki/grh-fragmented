@@ -41,6 +41,7 @@ content_hash: 5d67cde46377
 
 **Depends on:**
 - [`sum`, `reindex`](../ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`vecAtPoint`, `Γ`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`blockGL`](../ComponentsAndBlockSums.lean/21-blockGL.md#frag-51bb7796) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`G`](../Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -76,7 +77,7 @@ lemma sum_vecAtPoint (y : n → E) (z : m → E) :
     (V.sum W).vecAtPoint (y ⊕ᵥ z) = V.vecAtPoint y ⊕ᵥ W.vecAtPoint z := by
   simp [vecAtPoint, sum, blockGL, Function.comp_def, fromBlocks_mulVec]
 ```
-<sub>`frag:036c1389` · L232–236 · uses [`sum`](../ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`vecAtPoint`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`blockGL`](../ComponentsAndBlockSums.lean/21-blockGL.md#frag-51bb7796)</sub>
+<sub>`frag:036c1389` · L232–236 · uses [`sum`](../ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1), [`vecAtPoint`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`blockGL`](../ComponentsAndBlockSums.lean/21-blockGL.md#frag-51bb7796)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +101,7 @@ component is a rational point of its space. -/
 lemma sum_mem_Gamma {g : G E s × G E t} : G.sum g ∈ (V.sum W).Γ ↔ g.1 ∈ V.Γ ∧ g.2 ∈ W.Γ := by
   simp [sum, blockGL, fromBlocks_multiply]
 ```
-<sub>`frag:5b100c42` · L239–242 · uses [`G`](../Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.sum`](../ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5), [`sum`](../ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`Γ`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`blockGL`](../ComponentsAndBlockSums.lean/21-blockGL.md#frag-51bb7796)</sub>
+<sub>`frag:5b100c42` · L239–242 · uses [`G`](../Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.sum`](../ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5), [`sum`](../ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1), [`Γ`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`blockGL`](../ComponentsAndBlockSums.lean/21-blockGL.md#frag-51bb7796)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -130,7 +131,7 @@ lemma signedSpace_eq_reindex [HasPrimitiveRoot5040 E] {e : n ≃ m} {h : s ∘ e
   ext : 2
   simp [signedSpace, reindex, hV]
 ```
-<sub>`frag:e122dccc` · L245–254 · uses [`HasPrimitiveRoot5040`](../../Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`signedSpace`](../ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`reindex`](../ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-943d7592), [`ext`](06-G.continuous_reindex-and-2-more.md#frag-2cba938b)</sub>
+<sub>`frag:e122dccc` · L245–254 · uses [`HasPrimitiveRoot5040`](../../Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1), [`signedSpace`](../ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`reindex`](../ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-943d7592), [`ext`](06-G.continuous_reindex-and-2-more.md#frag-2cba938b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -158,7 +159,7 @@ end Space
 
 end New
 ```
-<sub>`frag:158e10d6` · L257–264 · uses [`G`](../Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`move`](../ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`Γ`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`G.adeleMatrix`](../Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b)</sub>
+<sub>`frag:158e10d6` · L257–264 · uses [`G`](../Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`move`](../ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1), [`Γ`](../Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`G.adeleMatrix`](../Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

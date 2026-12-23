@@ -40,6 +40,7 @@ content_hash: 064029d934e8
 - [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsClean`](06-cosetTerm-and-2-more.md#frag-a1e092f3)
 - [`Lagrangian`](../../Formula/LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-b1d7922b) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
@@ -76,7 +77,7 @@ lemma exists_graph_eq_of_zeroTerm_ne_zero {a b : AutChar E} {f : 𝒮 (S.hom T)}
     (h_ne : L.zeroTerm T (doubleDatum f' (pairWeil S T a b (g, 1) f)) ≠ 0) :
     ∃ δ : U S.J, (graphSplitting S δ⁻¹).lagrangian = L := by
 ```
-<sub>`frag:596fdd9b` · L337–343 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsClean`](06-cosetTerm-and-2-more.md#frag-a1e092f3), [`Lagrangian`](../../Formula/LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-b1d7922b), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e) +5 more</sub>
+<sub>`frag:596fdd9b` · L337–343 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsClean`](06-cosetTerm-and-2-more.md#frag-a1e092f3), [`Lagrangian`](../../Formula/LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-b1d7922b), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +123,7 @@ TODO(agent): one line saying what this block is.
   rintro _ ⟨y, rfl⟩
   exact ⟨-B *ᵥ y, by simp [hk, hB]⟩
 ```
-<sub>`frag:7b262a4e` · L345–370 · uses [`Lagrangian.completeSplitting`](../../Formula/LagrangianZeroTerms.lean/09-Lagrangian.completeSplitting-and-2-more.md#frag-e9280fbc), [`mul_eq_zero_of_zeroTerm_ne_zero`](14-mul_eq_zero_of_zeroTerm_ne_zero.md#frag-4a42d7a6), [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00), [`Lagrangian.eq_of_le`](../../Formula/LagrangianZeroTerms.lean/07-Lagrangian.eq_of_le.md#frag-03777f4e)</sub>
+<sub>`frag:7b262a4e` · L345–370 · uses [`Lagrangian.completeSplitting`](../../Formula/LagrangianZeroTerms.lean/09-Lagrangian.completeSplitting-and-2-more.md#frag-e9280fbc), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`mul_eq_zero_of_zeroTerm_ne_zero`](14-mul_eq_zero_of_zeroTerm_ne_zero.md#frag-4a42d7a6), [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00), [`Lagrangian.eq_of_le`](../../Formula/LagrangianZeroTerms.lean/07-Lagrangian.eq_of_le.md#frag-03777f4e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

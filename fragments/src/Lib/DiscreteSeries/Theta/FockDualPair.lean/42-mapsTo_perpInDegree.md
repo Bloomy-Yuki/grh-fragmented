@@ -37,6 +37,7 @@ content_hash: a9ac880729fc
 
 **Depends on:**
 - [`oscRows`](18-oscRows.md#frag-c3940438)
+- [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7)
 - [`perpInDegree`](38-perpInDegree.md#frag-71ff5bb5)
 - [`polyDegreeLE`](35-polyDegreeLE-and-1-more.md#frag-b34b9ab4)
 - [`glOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-0c813813) · `src/Lib/Weil/Fock/Basic.lean`
@@ -65,7 +66,7 @@ theorem mapsTo_perpInDegree {a : R} {N G : Submodule ℂ (MvPolynomial ι ℂ)} 
     (hab : ε a = ε b) (hN : N ≤ G.comap (T.oscRows.E b a)) :
     Set.MapsTo (T.oscRows.E a b) (perpInDegree j G) (perpInDegree j N) := by
 ```
-<sub>`frag:f423826b` · L756–761 · uses [`oscRows`](18-oscRows.md#frag-c3940438), [`perpInDegree`](38-perpInDegree.md#frag-71ff5bb5)</sub>
+<sub>`frag:f423826b` · L756–761 · uses [`oscRows`](18-oscRows.md#frag-c3940438), [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7), [`perpInDegree`](38-perpInDegree.md#frag-71ff5bb5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +110,7 @@ end New
 
 end
 ```
-<sub>`frag:502b963b` · L763–786 · uses [`polyDegreeLE`](35-polyDegreeLE-and-1-more.md#frag-b34b9ab4), [`oscRows`](18-oscRows.md#frag-c3940438), [`glOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-0c813813), [`indexSign`](10-varSign-and-4-more.md#frag-f46f7a7c), [`glOp_mem_polyDegreeLE`](37-glOp_mem_polyDegreeLE.md#frag-48d858f4), [`pairSign`](06-pairSign.md#frag-e875563b), [`oscRows_E_eq_polarisation_sub`](31-oscRows_E_eq_polarisation_sub.md#frag-90924b3a)</sub>
+<sub>`frag:502b963b` · L763–786 · uses [`polyDegreeLE`](35-polyDegreeLE-and-1-more.md#frag-b34b9ab4), [`oscRows`](18-oscRows.md#frag-c3940438), [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7), [`glOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-0c813813), [`indexSign`](10-varSign-and-4-more.md#frag-f46f7a7c), [`glOp_mem_polyDegreeLE`](37-glOp_mem_polyDegreeLE.md#frag-48d858f4), [`pairSign`](06-pairSign.md#frag-e875563b), [`oscRows_E_eq_polarisation_sub`](31-oscRows_E_eq_polarisation_sub.md#frag-90924b3a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

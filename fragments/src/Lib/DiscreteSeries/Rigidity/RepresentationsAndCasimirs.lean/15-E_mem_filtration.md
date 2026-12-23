@@ -37,6 +37,7 @@ content_hash: 3587bba9f9a2
 
 **Depends on:**
 - [`filtration`](09-filtration.md#frag-83b33b63)
+- [`GlModule`](02-GlModule.md#frag-00f53042)
 - [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)
 - [`E_mem_filtration_succ`](14-filtration_mono-and-2-more.md#frag-de27cf2f)
 - [`E_apply_E_apply`](10-map_single_mul_single-and-3-more.md#frag-448040fb)
@@ -64,7 +65,7 @@ TODO(agent): one line saying what this block is.
 theorem E_mem_filtration (hy : y ∈ ρ.filtration ε x s) (h_sign : ε a = ε b) :
     ρ.E a b y ∈ ρ.filtration ε x s := by
 ```
-<sub>`frag:8accc8f2` · L315–317 · uses [`filtration`](09-filtration.md#frag-83b33b63), [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)</sub>
+<sub>`frag:8accc8f2` · L315–317 · uses [`filtration`](09-filtration.md#frag-83b33b63), [`GlModule`](02-GlModule.md#frag-00f53042), [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ TODO(agent): one line saying what this block is.
     rw [mem_comap, E_apply_E_apply]
     refine add_mem (E_mem_filtration_succ (ih hv)) (sub_mem ?_ ?_) <;> split_ifs <;> simp [hv]
 ```
-<sub>`frag:9012c254` · L319–330 · uses [`filtration`](09-filtration.md#frag-83b33b63), [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`E_mem_filtration_succ`](14-filtration_mono-and-2-more.md#frag-de27cf2f), [`E_apply_E_apply`](10-map_single_mul_single-and-3-more.md#frag-448040fb)</sub>
+<sub>`frag:9012c254` · L319–330 · uses [`filtration`](09-filtration.md#frag-83b33b63), [`GlModule`](02-GlModule.md#frag-00f53042), [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`E_mem_filtration_succ`](14-filtration_mono-and-2-more.md#frag-de27cf2f), [`E_apply_E_apply`](10-map_single_mul_single-and-3-more.md#frag-448040fb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

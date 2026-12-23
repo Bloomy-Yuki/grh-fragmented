@@ -38,6 +38,7 @@ content_hash: a0d29596bb98
 **Depends on:**
 - [`ProjSpace`, `ProjSpace.coordSection`](04-ProjSpace-and-3-more.md#frag-36c33089)
 - [`ProjSpace.hyperplaneBundle`](07-ProjSpace.hyperplaneBundle.md#frag-787d2054)
+- [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0)
 - [`_root_.New.ProjSpace.exists_hom_mul_coordSection_eq`](22-_root_.New.ProjSpace.exists_hom_mul_coordSection_eq.md#frag-9bc604b6)
 - [`ProjSpace.isAffineOpen_chart`](08-ProjSpace.isAffineOpen_chart.md#frag-bfbc1543)
 - [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
@@ -70,7 +71,7 @@ lemma _root_.New.ProjSpace.exists_isHomogeneousCoords (b : Spec A ⟶ S) (hi : I
     ∃ s : Spec A ⟶ ProjSpace ι ⨯ S, s ≫ snd = b ∧
       ((hyperplaneBundle ι).pull fst).IsHomogeneousCoords s v := by
 ```
-<sub>`frag:30c3ec58` · L383–387 · uses [`ProjSpace`](04-ProjSpace-and-3-more.md#frag-36c33089), [`ProjSpace.hyperplaneBundle`](07-ProjSpace.hyperplaneBundle.md#frag-787d2054)</sub>
+<sub>`frag:30c3ec58` · L383–387 · uses [`ProjSpace`](04-ProjSpace-and-3-more.md#frag-36c33089), [`ProjSpace.hyperplaneBundle`](07-ProjSpace.hyperplaneBundle.md#frag-787d2054), [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

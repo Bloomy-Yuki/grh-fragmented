@@ -38,13 +38,22 @@ content_hash: a6125fc8e443
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`PrimePadicIso`](../../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351) · `src/New/Reduction/Lattices/Heights.lean`
 - [`HasSmallRatios`](../../Twist/FitTwists.lean/11-HasSmallRatios.md#frag-877357c2) · `src/New/Determinant/Twist/FitTwists.lean`
 - [`IsRamifiedRatio`](13-IsRamifiedRatio.md#frag-3fe065e2)
 - [`HeightLe`](../../../Reduction/Lattices/Heights.lean/03-HeightLe.md#frag-cc0bcb79) · `src/New/Reduction/Lattices/Heights.lean`
 - [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`CriticalPair.lowerPoint`](../../../OneLift/HeckeValues/TwistedRatio.lean/18-CriticalPair.lowerPoint.md#frag-30c349aa) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
+- [`mono`](../../../Reduction/Lattices/Heights.lean/05-mono.md#frag-4b59e43a) · `src/New/Reduction/Lattices/Heights.lean`
+- [`CriticalPair.ofReal_lRatioProd`](04-CriticalPair.L_inv-and-4-more.md#frag-d3219afa)
 - [`prod`](../../../Reduction/Lattices/Heights.lean/10-prod-and-1-more.md#frag-d1a6774e) · `src/New/Reduction/Lattices/Heights.lean`
+- [`rpow_mul`](../../../Reduction/Lattices/Heights.lean/06-rpow_mul.md#frag-505c3c03) · `src/New/Reduction/Lattices/Heights.lean`
+- [`CriticalPair.ratio`](../../Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-ed86623c) · `src/New/Determinant/Twist/FitTwists.lean`
+- [`MFoldTwist.powTwist`](../../../Reduction/Data/LevelAndTwists.lean/24-MFoldTwist.powTwist.md#frag-5b981a53) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
 - [`HasSmallRatios.heightLe_inv_rpow_mul_prod_quotientRatio`](../NormOfChain.lean/17-HasSmallRatios.heightLe_inv_rpow_mul_prod_quotientRatio.md#frag-da77fb10) · `src/New/Determinant/Chain/NormOfChain.lean`
@@ -71,7 +80,7 @@ theorem HasSmallRatios.heightLe_inv_rpow_mul_prod {A : Type} {s : Finset A}
     HeightLe (#s * (D.t * D.x₁)) fun ι : PrimePadicIso ↦
       ((((θ ι).normQ : ℝ) ^ (e / 2 : ℝ) * ∏ a ∈ s, F a (θ ι) : ℝ) : ℂ)⁻¹ := by
 ```
-<sub>`frag:3c93e4a5` · L249–258 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`PrimePadicIso`](../../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`HasSmallRatios`](../../Twist/FitTwists.lean/11-HasSmallRatios.md#frag-877357c2), [`IsRamifiedRatio`](13-IsRamifiedRatio.md#frag-3fe065e2), [`HeightLe`](../../../Reduction/Lattices/Heights.lean/03-HeightLe.md#frag-cc0bcb79), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657)</sub>
+<sub>`frag:3c93e4a5` · L249–258 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`PrimePadicIso`](../../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`HasSmallRatios`](../../Twist/FitTwists.lean/11-HasSmallRatios.md#frag-877357c2), [`IsRamifiedRatio`](13-IsRamifiedRatio.md#frag-3fe065e2), [`HeightLe`](../../../Reduction/Lattices/Heights.lean/03-HeightLe.md#frag-cc0bcb79), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +121,7 @@ TODO(agent): one line saying what this block is.
     prod_inv_distrib, ← mul_inv, Complex.ofReal_mul, Complex.ofReal_prod]
   norm_cast
 ```
-<sub>`frag:87b1103f` · L260–280 · uses [`HeightLe`](../../../Reduction/Lattices/Heights.lean/03-HeightLe.md#frag-cc0bcb79), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`PrimePadicIso`](../../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`prod`](../../../Reduction/Lattices/Heights.lean/10-prod-and-1-more.md#frag-d1a6774e)</sub>
+<sub>`frag:87b1103f` · L260–280 · uses [`HeightLe`](../../../Reduction/Lattices/Heights.lean/03-HeightLe.md#frag-cc0bcb79), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`PrimePadicIso`](../../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`CriticalPair.lowerPoint`](../../../OneLift/HeckeValues/TwistedRatio.lean/18-CriticalPair.lowerPoint.md#frag-30c349aa), [`mono`](../../../Reduction/Lattices/Heights.lean/05-mono.md#frag-4b59e43a) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

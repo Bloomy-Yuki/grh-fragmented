@@ -37,9 +37,11 @@ content_hash: 75169b280071
 **Source:** [`src/Lib/ClassField/Local/ArtinMap.lean` L466–550](../../../../../../src/Lib/ClassField/Local/ArtinMap.lean#L466-L550) · **File overview:** [ArtinMap.lean](README.md)
 
 **Depends on:**
+- [`IsPlaceOver`, `unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `Ω`, `decompGroup`, `IsProGalois`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`Ω`, `decompGroup`, `IsProGalois`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsCompletionEmb`](../../Places/DecompositionCompletion.lean/15-IsCompletionEmb.md#frag-dfd3a11b) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`localNorm`](../../../Adelic/Adeles/IdeleModulus.lean/25-localNorm.md#frag-c6bd3081) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`IsLocalArtin`](../../GaloisCohomology/ContinuousCocycles.lean/23-IsLocalArtin.md#frag-d2810938) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
@@ -60,8 +62,8 @@ content_hash: 75169b280071
 - [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`v_uniformizer`](../../../Adelic/Adeles/Basic.lean/07-v_uniformizer.md#frag-918d1e87) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`pairMapH2`](../../GaloisCohomology/ContinuousCocycles.lean/08-pairMapH2.md#frag-4b399738) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
-- [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`ext`](../../GaloisCohomology/KummerCyclicClasses.lean/02-ext.md#frag-330b9a07) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
+- [`IsUniformiser.ordRat_eq_one`](../../Places/LocalFields.lean/12-IsUniformiser.valuation_pow_eq_zpow_iff_mul_ordRat-and-3-more.md#frag-e6181736) · `src/Lib/ClassField/Places/LocalFields.lean`
 
 **Used by:**
 - [`isNormCompatible`](18-isNormCompatible.md#frag-d7d9c9db)
@@ -102,7 +104,7 @@ lemma localArtin_localNorm_eq_of_isCompletionEmb {p : ℕ} [Fact p.Prime]
       ((φ g : decompGroup Γ' (A.comap j)) :
         TopologicalAbelianization (decompGroup Γ' (A.comap j))) := by
 ```
-<sub>`frag:5ce5c6dc` · L466–490 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsCompletionEmb`](../../Places/DecompositionCompletion.lean/15-IsCompletionEmb.md#frag-dfd3a11b), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`localNorm`](../../../Adelic/Adeles/IdeleModulus.lean/25-localNorm.md#frag-c6bd3081), [`IsLocalArtin`](../../GaloisCohomology/ContinuousCocycles.lean/23-IsLocalArtin.md#frag-d2810938), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153) +1 more</sub>
+<sub>`frag:5ce5c6dc` · L466–490 · uses [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsCompletionEmb`](../../Places/DecompositionCompletion.lean/15-IsCompletionEmb.md#frag-dfd3a11b), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -181,7 +183,7 @@ TODO(agent): one line saying what this block is.
   -- `comap Φ χ` at `g` is `χ` at `φ g`, by definition
   rfl
 ```
-<sub>`frag:b1f43c6f` · L492–550 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Cohomology.classOfInvariant`](../../GaloisCohomology/ContinuousCocycles.lean/21-Cohomology.classOfInvariant.md#frag-d13affe3), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`IsProGalois`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1), [`isOpenEmbedding_galois_restrict`](../../Places/ProfiniteGalois.lean/13-isOpenEmbedding_galois_restrict.md#frag-d31c70dd), [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2) +18 more</sub>
+<sub>`frag:b1f43c6f` · L492–550 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Cohomology.classOfInvariant`](../../GaloisCohomology/ContinuousCocycles.lean/21-Cohomology.classOfInvariant.md#frag-d13affe3), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`IsProGalois`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1) +21 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

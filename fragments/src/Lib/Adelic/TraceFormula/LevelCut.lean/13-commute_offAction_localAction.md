@@ -37,9 +37,12 @@ content_hash: 5d7a5da28ba9
 
 **Depends on:**
 - [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e) · `src/Lib/Weil/Unramified/SplitHecke.lean`
-- [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Gf`, `localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelAlgebra`](../LevelAlgebra.lean/04-levelAlgebra.md#frag-7c471df5) · `src/Lib/Adelic/TraceFormula/LevelAlgebra.lean`
 - [`offRep`, `localRep`](04-offRep-and-1-more.md#frag-dabfe93c)
+- [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`offAction`](10-offAction.md#frag-9de24d9e)
 - [`localAction`](11-localAction.md#frag-cc5664c1)
 - [`commute_asAlgebraHom`](../LevelAlgebra.lean/03-commute_asAlgebraHom.md#frag-fff725fa) · `src/Lib/Adelic/TraceFormula/LevelAlgebra.lean`
@@ -70,7 +73,7 @@ lemma commute_offAction_localAction (hK : maxCompactAt n w ≤ K) (hJ : J ≤ lo
   ext y
   simpa [coe_offAction_apply, coe_localAction_apply] using LinearMap.congr_fun h_comm.eq y
 ```
-<sub>`frag:8b4e6116` · L208–216 · uses [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`levelAlgebra`](../LevelAlgebra.lean/04-levelAlgebra.md#frag-7c471df5), [`offRep`](04-offRep-and-1-more.md#frag-dabfe93c), [`localRep`](04-offRep-and-1-more.md#frag-f8fb237b), [`offAction`](10-offAction.md#frag-9de24d9e), [`localAction`](11-localAction.md#frag-cc5664c1), [`commute_asAlgebraHom`](../LevelAlgebra.lean/03-commute_asAlgebraHom.md#frag-fff725fa) +3 more</sub>
+<sub>`frag:8b4e6116` · L208–216 · uses [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`levelAlgebra`](../LevelAlgebra.lean/04-levelAlgebra.md#frag-7c471df5), [`offRep`](04-offRep-and-1-more.md#frag-dabfe93c), [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

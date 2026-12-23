@@ -37,6 +37,7 @@ content_hash: 12fd084e2681
 
 **Depends on:**
 - [`LocField`, `FinPlace.q`, `LocInt`](../Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`genIndex`](../../../General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`eq_norm_inv_of_uniformizer`](09-eq_norm_inv_of_uniformizer.md#frag-9fdc58b8)
 - [`genIndex_eq_card`](../../../General/Measure/HaarModulus.lean/16-genIndex_eq_card.md#frag-948204c9) · `src/Lib/General/Measure/HaarModulus.lean`
@@ -62,7 +63,7 @@ TODO(agent): one line saying what this block is.
 scales Haar measure on `E_w`, is the inverse of its absolute value. -/
 lemma genIndex_eq_inv_norm (a : (LocField w)ˣ) : genIndex a.val = ‖a.val‖⁻¹ := by
 ```
-<sub>`frag:7444d2d4` · L315–317 · uses [`LocField`](../Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`genIndex`](../../../General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577)</sub>
+<sub>`frag:7444d2d4` · L315–317 · uses [`LocField`](../Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`genIndex`](../../../General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +95,7 @@ TODO(agent): one line saying what this block is.
     _ = Nat.card (LocInt w ⧸ IsLocalRing.maximalIdeal (LocInt w)) := by rw [h_max]
     _ = w.q := Nat.cast_inj.2 (card_ResField w)
 ```
-<sub>`frag:b5a18844` · L319–330 · uses [`eq_norm_inv_of_uniformizer`](09-eq_norm_inv_of_uniformizer.md#frag-9fdc58b8), [`genIndex`](../../../General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`FinPlace.q`](../Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`LocInt`](../Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`genIndex_eq_card`](../../../General/Measure/HaarModulus.lean/16-genIndex_eq_card.md#frag-948204c9), [`isCompact_LocInt`](../Basic.lean/45-isCompact_LocInt.md#frag-125dd5af), [`card_ResField`](../Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793)</sub>
+<sub>`frag:b5a18844` · L319–330 · uses [`eq_norm_inv_of_uniformizer`](09-eq_norm_inv_of_uniformizer.md#frag-9fdc58b8), [`genIndex`](../../../General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`FinPlace.q`](../Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocInt`](../Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`genIndex_eq_card`](../../../General/Measure/HaarModulus.lean/16-genIndex_eq_card.md#frag-948204c9), [`isCompact_LocInt`](../Basic.lean/45-isCompact_LocInt.md#frag-125dd5af), [`card_ResField`](../Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

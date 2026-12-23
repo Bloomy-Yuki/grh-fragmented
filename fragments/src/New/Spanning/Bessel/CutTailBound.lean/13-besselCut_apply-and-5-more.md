@@ -43,6 +43,7 @@ content_hash: fb4b548d4baf
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`besselCut`](12-besselCut.md#frag-1e2a0d7e)
 - [`besselCutoff`](10-besselCutoff.md#frag-f7671a46)
 - [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -50,6 +51,7 @@ content_hash: fb4b548d4baf
 - [`besselCutoff_mem_Icc`, `besselCutoff_eq_zero`, `besselCutoff_eq_one`](11-besselCutoff_mem_Icc-and-2-more.md#frag-73561c96)
 - [`InCut`](../Basic.lean/52-InCut-and-4-more.md#frag-60ce504a) · `src/New/Spanning/Bessel/Basic.lean`
 - [`IsBesselFunction`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/31-IsBesselFunction.md#frag-99a04f6a) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`IsBesselFunction.smul_of_invariant`](08-IsBesselFunction.smul_of_invariant.md#frag-9cb16652)
 - [`besselLength_besselS_mul`](../Basic.lean/12-besselLength_besselS_mul.md#frag-9759d125) · `src/New/Spanning/Bessel/Basic.lean`
 
@@ -79,7 +81,7 @@ omit [DecidableEq I]
 lemma besselCut_apply (y : 𝔰.G₁) :
     besselCut b F y = besselCutoff (b ^ (6 * 𝔰.n + 2)) (besselLength y) • F y := rfl
 ```
-<sub>`frag:4fe5fb17` · L256–265 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselCut`](12-besselCut.md#frag-1e2a0d7e), [`besselCutoff`](10-besselCutoff.md#frag-f7671a46), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`besselLength`](../Basic.lean/02-besselLength.md#frag-39c24e8b)</sub>
+<sub>`frag:4fe5fb17` · L256–265 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`besselCut`](12-besselCut.md#frag-1e2a0d7e), [`besselCutoff`](10-besselCutoff.md#frag-f7671a46), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`besselLength`](../Basic.lean/02-besselLength.md#frag-39c24e8b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +107,7 @@ lemma enorm_besselCut_le (y : 𝔰.G₁) : ‖besselCut b F y‖ₑ ≤ ‖F y�
   rw [besselCut_apply, enorm_le_iff_norm_le, norm_smul, Real.norm_of_nonneg h_nonneg]
   exact mul_le_of_le_one_left (norm_nonneg _) h_le
 ```
-<sub>`frag:b81df9bb` · L268–273 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselCut`](12-besselCut.md#frag-1e2a0d7e), [`besselCutoff_mem_Icc`](11-besselCutoff_mem_Icc-and-2-more.md#frag-73561c96), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`besselLength`](../Basic.lean/02-besselLength.md#frag-39c24e8b), [`besselCut_apply`](#frag-4fe5fb17)</sub>
+<sub>`frag:b81df9bb` · L268–273 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`besselCut`](12-besselCut.md#frag-1e2a0d7e), [`besselCutoff_mem_Icc`](11-besselCutoff_mem_Icc-and-2-more.md#frag-73561c96), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`besselLength`](../Basic.lean/02-besselLength.md#frag-39c24e8b), [`besselCut_apply`](#frag-4fe5fb17)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -132,7 +134,7 @@ lemma enorm_besselCut_sub_le (y : 𝔰.G₁) : ‖besselCut b F y - F y‖ₑ �
   rw [besselCut_apply, ← sub_smul, enorm_le_iff_norm_le, norm_smul]
   exact mul_le_of_le_one_left (norm_nonneg _) (abs_le.2 ⟨by linarith, by linarith⟩)
 ```
-<sub>`frag:79129814` · L276–282 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselCut`](12-besselCut.md#frag-1e2a0d7e), [`besselCutoff_mem_Icc`](11-besselCutoff_mem_Icc-and-2-more.md#frag-73561c96), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`besselLength`](../Basic.lean/02-besselLength.md#frag-39c24e8b), [`besselCut_apply`](#frag-4fe5fb17)</sub>
+<sub>`frag:79129814` · L276–282 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`besselCut`](12-besselCut.md#frag-1e2a0d7e), [`besselCutoff_mem_Icc`](11-besselCutoff_mem_Icc-and-2-more.md#frag-73561c96), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`besselLength`](../Basic.lean/02-besselLength.md#frag-39c24e8b), [`besselCut_apply`](#frag-4fe5fb17)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -157,7 +159,7 @@ lemma inCut_of_besselCut_ne_zero (hb : 0 < b) {y : 𝔰.G₁} (hy : besselCut b 
   contrapose! hy with h_large
   rw [besselCut_apply, besselCutoff_eq_zero (by positivity) h_large.le, zero_smul]
 ```
-<sub>`frag:b1453a21` · L285–289 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselCut`](12-besselCut.md#frag-1e2a0d7e), [`InCut`](../Basic.lean/52-InCut-and-4-more.md#frag-60ce504a), [`besselCut_apply`](#frag-4fe5fb17), [`besselCutoff_eq_zero`](11-besselCutoff_mem_Icc-and-2-more.md#frag-04511876)</sub>
+<sub>`frag:b1453a21` · L285–289 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`besselCut`](12-besselCut.md#frag-1e2a0d7e), [`InCut`](../Basic.lean/52-InCut-and-4-more.md#frag-60ce504a), [`besselCut_apply`](#frag-4fe5fb17), [`besselCutoff_eq_zero`](11-besselCutoff_mem_Icc-and-2-more.md#frag-04511876)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -184,7 +186,7 @@ lemma lt_besselLength_of_besselCut_ne (hb : 0 < b) {y : 𝔰.G₁} (hy : besselC
 
 end
 ```
-<sub>`frag:789bd275` · L292–298 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselCut`](12-besselCut.md#frag-1e2a0d7e), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`besselLength`](../Basic.lean/02-besselLength.md#frag-39c24e8b), [`besselCut_apply`](#frag-4fe5fb17), [`besselCutoff_eq_one`](11-besselCutoff_mem_Icc-and-2-more.md#frag-e4011a9c)</sub>
+<sub>`frag:789bd275` · L292–298 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`besselCut`](12-besselCut.md#frag-1e2a0d7e), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`besselLength`](../Basic.lean/02-besselLength.md#frag-39c24e8b), [`besselCut_apply`](#frag-4fe5fb17), [`besselCutoff_eq_one`](11-besselCutoff_mem_Icc-and-2-more.md#frag-e4011a9c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -210,7 +212,7 @@ lemma IsBesselFunction.besselCut (hF : IsBesselFunction rep F) :
   exact hF.smul_of_invariant F.continuous (by fun_prop [besselCutoff]) (K := 1)
     (fun y ↦ by simp [besselCutoff, abs_le]) fun s hs y ↦ by rw [besselLength_besselS_mul hs]
 ```
-<sub>`frag:d294b5da` · L301–306 · uses [`IsBesselFunction`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/31-IsBesselFunction.md#frag-99a04f6a), [`besselCut`](12-besselCut.md#frag-1e2a0d7e), [`IsBesselFunction.smul_of_invariant`](08-IsBesselFunction.smul_of_invariant.md#frag-9cb16652), [`besselCutoff`](10-besselCutoff.md#frag-f7671a46), [`besselLength_besselS_mul`](../Basic.lean/12-besselLength_besselS_mul.md#frag-9759d125)</sub>
+<sub>`frag:d294b5da` · L301–306 · uses [`IsBesselFunction`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/31-IsBesselFunction.md#frag-99a04f6a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselCut`](12-besselCut.md#frag-1e2a0d7e), [`IsBesselFunction.smul_of_invariant`](08-IsBesselFunction.smul_of_invariant.md#frag-9cb16652), [`besselCutoff`](10-besselCutoff.md#frag-f7671a46), [`besselLength_besselS_mul`](../Basic.lean/12-besselLength_besselS_mul.md#frag-9759d125)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

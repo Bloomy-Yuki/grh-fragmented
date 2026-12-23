@@ -37,6 +37,7 @@ content_hash: a2dedbc97993
 
 **Depends on:**
 - [`Shape.BesselIndex`, `Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`J₁`, `frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`J₁_eq`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-756fe51b) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -64,7 +65,7 @@ lemma RealPlace.J₁_mulVec_eq_self {w : 𝔰.BesselIndex → ℂ}
     simp_all [inclMatrix, dotProduct, mulVec, Matrix.mul_apply,
       funext_iff, forall_fin_succ', add_neg_eq_zero, J₁_eq, Matrix.one_apply]
 ```
-<sub>`frag:316038a6` · L60–67 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`J₁_eq`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-756fe51b)</sub>
+<sub>`frag:316038a6` · L60–67 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`J₁_eq`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-756fe51b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

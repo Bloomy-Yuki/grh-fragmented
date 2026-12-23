@@ -40,6 +40,9 @@ content_hash: 5bfc17be0d2f
 - [`Lift.AdicBasis`](../../../General/Algebra/AdicCompletion.lean/34-Lift.AdicBasis.md#frag-02bfae41) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`maxIdeal`, `S`, `z`](11-FixesLambda-and-4-more.md#frag-150cb204)
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Witt.mem_span_pair_iff`](../../PeriodRings/Ainf.lean/35-Witt.artin_schreier_witt-and-2-more.md#frag-bd2d24b7) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Ainf.isUnit_iff_isUnit_constantCoeff`](../../PeriodRings/Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-68290c55) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Ainf.prime_p`](../../PeriodRings/Ainf.lean/58-tau_dvd_of_theta_frobEnd-and-1-more.md#frag-bbbbe592) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`not_p_dvd_z`](16-exists_z_dvd_xi_sub_p_mul-and-1-more.md#frag-c44e8eeb)
 - [`Lift.exists_adicBasis`](../../../General/Algebra/AdicCompletion.lean/35-Lift.exists_adicBasis.md#frag-65672f7a) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
@@ -109,7 +112,7 @@ TODO(agent): one line saying what this block is.
     simp [hi, c.S.smul_def]
   rw [← h_comb, d.dual i (Finsupp.single i s), Finsupp.single_eq_same]
 ```
-<sub>`frag:2d5cc960` · L484–507 · uses [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`maxIdeal`](11-FixesLambda-and-4-more.md#frag-150cb204), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`not_p_dvd_z`](16-exists_z_dvd_xi_sub_p_mul-and-1-more.md#frag-c44e8eeb), [`Lift.AdicBasis`](../../../General/Algebra/AdicCompletion.lean/34-Lift.AdicBasis.md#frag-02bfae41), [`Lift.exists_adicBasis`](../../../General/Algebra/AdicCompletion.lean/35-Lift.exists_adicBasis.md#frag-65672f7a)</sub>
+<sub>`frag:2d5cc960` · L484–507 · uses [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`maxIdeal`](11-FixesLambda-and-4-more.md#frag-150cb204), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Witt.mem_span_pair_iff`](../../PeriodRings/Ainf.lean/35-Witt.artin_schreier_witt-and-2-more.md#frag-bd2d24b7), [`Ainf.isUnit_iff_isUnit_constantCoeff`](../../PeriodRings/Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-68290c55), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`Ainf.prime_p`](../../PeriodRings/Ainf.lean/58-tau_dvd_of_theta_frobEnd-and-1-more.md#frag-bbbbe592), [`not_p_dvd_z`](16-exists_z_dvd_xi_sub_p_mul-and-1-more.md#frag-c44e8eeb) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

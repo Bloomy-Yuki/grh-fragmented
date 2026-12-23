@@ -37,7 +37,8 @@ content_hash: 8d2aa9f2b8d9
 **Source:** [`src/New/Derivatives/Field/PrimeDecomposition.lean` L630–660](../../../../../../src/New/Derivatives/Field/PrimeDecomposition.lean#L630-L660) · **File overview:** [PrimeDecomposition.lean](README.md)
 
 **Depends on:**
-- [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsIdOrConjWithSign`, `frobElem`](31-frobElem-and-1-more.md#frag-20dea63b)
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`galOfPlaceInt`](27-galOfPlaceInt.md#frag-bb392815)
@@ -77,7 +78,7 @@ lemma map_galOfPlaceInt_eq_pow_iff_eq_frobElem_pow [IsDomain R] (φ : 𝓞 (P.E 
     (∀ x : 𝓞 (P.E s), φ (galOfPlaceInt v x) = φ (c x) ^ p ^ n) ↔
       (v, e) = P.frobElem s p ^ n := by
 ```
-<sub>`frag:14a1dceb` · L630–638 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`IsIdOrConjWithSign`](31-frobElem-and-1-more.md#frag-20dea63b), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`galOfPlaceInt`](27-galOfPlaceInt.md#frag-bb392815), [`frobElem`](31-frobElem-and-1-more.md#frag-939df9b3)</sub>
+<sub>`frag:14a1dceb` · L630–638 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsIdOrConjWithSign`](31-frobElem-and-1-more.md#frag-20dea63b), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`galOfPlaceInt`](27-galOfPlaceInt.md#frag-bb392815), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`frobElem`](31-frobElem-and-1-more.md#frag-939df9b3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +119,7 @@ TODO(agent): one line saying what this block is.
     map_galOfPlaceInt_zetaInt_inj φ hp_not_dvd_q₁, sign_iff, frobElem_pow, Prod.mk.injEq]
   exact and_congr_left fun he : e = chiK P.d p ^ n ↦ by rw [he]
 ```
-<sub>`frag:7907a5e8` · L640–660 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`sqrtNegDInE`](07-betaKInE-and-1-more.md#frag-ad30895e), [`map_sqrtNegDInt_sq`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/26-map_sqrtNegDInt_sq.md#frag-f53ea8a1), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`ne_two_of_not_dvd_q₁`](34-ne_two_of_not_dvd_q1-and-1-more.md#frag-1541d106), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`chiK_pow_eq_one_or_neg_one`](36-chiK_pow_eq_one_or_neg_one.md#frag-9c63a925) +6 more</sub>
+<sub>`frag:7907a5e8` · L640–660 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`sqrtNegDInE`](07-betaKInE-and-1-more.md#frag-ad30895e), [`map_sqrtNegDInt_sq`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/26-map_sqrtNegDInt_sq.md#frag-f53ea8a1), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`ne_two_of_not_dvd_q₁`](34-ne_two_of_not_dvd_q1-and-1-more.md#frag-1541d106), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,7 +37,9 @@ content_hash: 03e46e1a4a32
 
 **Depends on:**
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`gluedDatum`, `lastColDatum`, `charDatum`](20-lastRowDatum-and-5-more.md#frag-2721ca00)
+- [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825)
 
 **Used by:**
 - [`doubleLiftGluing_eq_sum_schrodingerOpAt`](../Columns.lean/26-doubleLiftGluing_eq_sum_schrodingerOpAt.md#frag-be15aa99) · `src/New/UpperBound/Objects/Columns.lean`
@@ -62,7 +64,7 @@ lemma gluedDatum_eq_sum (T : Matrix n' (n ⊕ Unit) (LocProd P))
   simp only [gluedDatum, lastColDatum, liftFn_apply]
   split_ifs <;> simp
 ```
-<sub>`frag:2af725b7` · L319–327 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`gluedDatum`](20-lastRowDatum-and-5-more.md#frag-2721ca00), [`lastColDatum`](20-lastRowDatum-and-5-more.md#frag-3501817f), [`charDatum`](20-lastRowDatum-and-5-more.md#frag-0ec29bda)</sub>
+<sub>`frag:2af725b7` · L319–327 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`gluedDatum`](20-lastRowDatum-and-5-more.md#frag-2721ca00), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`lastColDatum`](20-lastRowDatum-and-5-more.md#frag-3501817f), [`charDatum`](20-lastRowDatum-and-5-more.md#frag-0ec29bda)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

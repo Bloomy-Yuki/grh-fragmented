@@ -51,13 +51,15 @@ content_hash: 348d3e723cd0
 - [`genericOver`](../../../PadicComparison/HodgeTate/GenericFibre.lean/25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`Gm.ofCoord`](03-Gm.ofCoord.md#frag-04ff04da)
 - [`thickeningOver.shortExact_oneSubMu`](05-thickeningOver.shortExact_oneSubMu.md#frag-5826f1b9)
+- [`_root_.CategoryTheory.Abelian.Ext.toTotalH`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-24bbc14a) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`pairAlg`](../../../PadicComparison/HodgeTate/Map.lean/08-pairAlg.md#frag-a1174d6e) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`Comparison.pull`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`_root_.CategoryTheory.Abelian.Ext.toTotalH`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-24bbc14a) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`homClass`, `pullbackAlong`](../../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-a1bcd739) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`contractionCocycle`](../../../PadicComparison/HodgeTate/Map.lean/10-contractionCocycle.md#frag-fb36739c) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`Cocycle`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/09-Cocycle.md#frag-b2d5131a) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
+- [`cohomClass`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/12-cohomClass.md#frag-0b3a12a8) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
+- [`cohomClass_naturality`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/14-cohomClass_naturality.md#frag-7ebb5941) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
 - [`comp_assoc_of_eq`](../../Hodge/CupProduct.lean/21-smul_eq_comp-and-6-more.md#frag-0bf2fdad) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`comp_id`, `pullbackAlong_of`](../../Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-047304dc) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`cohomClass_comp_eq_extClass`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/13-cohomClass_comp_eq_extClass.md#frag-66da64d0) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
@@ -104,7 +106,7 @@ private lemma pull_mk₀_comp_contractionPow_one_eq_pull_extClass_oneSubMu
         (H.map genericCoeff (genericOver.whiskerLeft Gm.ofCoord) 1
           shortExact_oneSubMu.2.extClass)).toTotalH := by
 ```
-<sub>`frag:a84404ae` · L131–152 · uses [`HodgeTest.sqZeroExt`](../../Hodge/Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`unimodular`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d23aed11), [`hodgeCoeff`](../../Hodge/Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`TotalH.comp`](../../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`Comparison.restrict`](../../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`toHodgeTest`](../../../PadicComparison/HodgeTate/Map.lean/04-testMap-and-6-more.md#frag-551ddaa1) +9 more</sub>
+<sub>`frag:a84404ae` · L131–152 · uses [`HodgeTest.sqZeroExt`](../../Hodge/Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`unimodular`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d23aed11), [`hodgeCoeff`](../../Hodge/Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`TotalH.comp`](../../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`Comparison.restrict`](../../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`toHodgeTest`](../../../PadicComparison/HodgeTate/Map.lean/04-testMap-and-6-more.md#frag-551ddaa1) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -176,7 +178,7 @@ TODO(agent): one line saying what this block is.
     simp [contraction]
     rfl
 ```
-<sub>`frag:a5e7d597` · L154–205 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`unimodular`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d23aed11), [`pairAlg`](../../../PadicComparison/HodgeTate/Map.lean/08-pairAlg.md#frag-a1174d6e), [`toHodgeTest`](../../../PadicComparison/HodgeTate/Map.lean/04-testMap-and-6-more.md#frag-551ddaa1), [`hodgeCoeff`](../../Hodge/Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`toSqZero`](../../../PadicComparison/HodgeTate/Map.lean/09-toSqZero-and-4-more.md#frag-55a14bf8), [`Comparison.pull`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7) +25 more</sub>
+<sub>`frag:a5e7d597` · L154–205 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`unimodular`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d23aed11), [`pairAlg`](../../../PadicComparison/HodgeTate/Map.lean/08-pairAlg.md#frag-a1174d6e), [`toHodgeTest`](../../../PadicComparison/HodgeTate/Map.lean/04-testMap-and-6-more.md#frag-551ddaa1), [`hodgeCoeff`](../../Hodge/Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`toSqZero`](../../../PadicComparison/HodgeTate/Map.lean/09-toSqZero-and-4-more.md#frag-55a14bf8), [`Comparison.pull`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7) +27 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

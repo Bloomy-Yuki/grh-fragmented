@@ -38,6 +38,9 @@ content_hash: 730e8ee0d0ae
 
 **Depends on:**
 - [`HasLiftRank`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-ea839c44) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`CriticalPair.ratio`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-ed86623c) · `src/New/Determinant/Twist/FitTwists.lean`
 - [`integralAlgebraicPart`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-3e7273a6) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
@@ -67,7 +70,7 @@ lemma ratio_eq_integralAlgebraicPart_div (H : p.HasLiftRank n) (ϑ : D.TameChar)
   rw [ratio_eq_algPart_div H, integralAlgebraicPart, integralAlgebraicPart,
     mul_div_mul_left _ _ p.cast_chosenGroupOrder_mul_denomBound_sq_ne_zero]
 ```
-<sub>`frag:7817d44e` · L271–277 · uses [`HasLiftRank`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-ea839c44), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`CriticalPair.ratio`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-ed86623c), [`integralAlgebraicPart`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-3e7273a6), [`TameChar.one`](../../../Reduction/Data/LevelAndTwists.lean/19-instance-Coe-D.Twist-D.TameChar-and-2-more.md#frag-ba4e0e8a), [`ratio_eq_algPart_div`](08-ratio_eq_algPart_div.md#frag-213f4edc), [`cast_chosenGroupOrder_mul_denomBound_sq_ne_zero`](03-cast_chosenGroupOrder_mul_denomBound_sq_ne_zero-and-5-more.md#frag-28d405a1)</sub>
+<sub>`frag:7817d44e` · L271–277 · uses [`HasLiftRank`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-ea839c44), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`CriticalPair.ratio`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-ed86623c), [`integralAlgebraicPart`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-3e7273a6), [`TameChar.one`](../../../Reduction/Data/LevelAndTwists.lean/19-instance-Coe-D.Twist-D.TameChar-and-2-more.md#frag-ba4e0e8a) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,10 +40,14 @@ content_hash: 6caa2a521237
 
 **Depends on:**
 - [`Ambient`, `ainfLattice`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`kisinModule`](../Modules.lean/13-kisinModule-and-9-more.md#frag-ae7954d1) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`saturateBy`](../Modules.lean/02-instance-SMulCommClass-Z_-p-Ainf-WittCFlat-and-1-more.md#frag-7f333783) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`exists_span_eq_kisinModule_linearIndependent`](35-kisinAinf_eq_span_kisinModule-and-5-more.md#frag-ad352aa6)
 
 **Used by:**
@@ -64,7 +68,7 @@ private lemma mem_kisinAinf_of_mem_kisinModule {x : L.Ambient} (hx : x ∈ L.kis
     x ∈ L.kisinAinf :=
   hx.left
 ```
-<sub>`frag:fbebc4a2` · L891–893 · uses [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`kisinModule`](../Modules.lean/13-kisinModule-and-9-more.md#frag-ae7954d1), [`kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45)</sub>
+<sub>`frag:fbebc4a2` · L891–893 · uses [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`kisinModule`](../Modules.lean/13-kisinModule-and-9-more.md#frag-ae7954d1), [`kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +92,7 @@ private lemma mem_saturateBy_of_mem_kisinAinf {x : L.Ambient} (hx : x ∈ L.kisi
     x ∈ saturateBy (Submonoid.powers tau) L.ainfLattice :=
   hx.left
 ```
-<sub>`frag:bf0abec8` · L896–899 · uses [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45), [`saturateBy`](../Modules.lean/02-instance-SMulCommClass-Z_-p-Ainf-WittCFlat-and-1-more.md#frag-7f333783), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`ainfLattice`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-ebcc57bb)</sub>
+<sub>`frag:bf0abec8` · L896–899 · uses [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45), [`saturateBy`](../Modules.lean/02-instance-SMulCommClass-Z_-p-Ainf-WittCFlat-and-1-more.md#frag-7f333783), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`ainfLattice`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-ebcc57bb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +120,7 @@ lemma free_kisinModule : Module.Free k.S L.kisinModule := by
   rw [← h_span_S]
   exact .of_basis (Basis.span (h_indep.restrict_scalars' k.S))
 ```
-<sub>`frag:60857d87` · L902–909 · uses [`kisinModule`](../Modules.lean/13-kisinModule-and-9-more.md#frag-ae7954d1), [`exists_span_eq_kisinModule_linearIndependent`](35-kisinAinf_eq_span_kisinModule-and-5-more.md#frag-ad352aa6)</sub>
+<sub>`frag:60857d87` · L902–909 · uses [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`kisinModule`](../Modules.lean/13-kisinModule-and-9-more.md#frag-ae7954d1), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`exists_span_eq_kisinModule_linearIndependent`](35-kisinAinf_eq_span_kisinModule-and-5-more.md#frag-ad352aa6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,8 +37,9 @@ content_hash: 94e0ca346fbc
 
 **Depends on:**
 - [`IsIsomorphic`, `mul`, `inv`](07-PointFn.pull-and-8-more.md#frag-fa2a2844)
-- [`IsIsomorphic.refl`](33-IsIsomorphic.refl.md#frag-2bc2c9c4)
 - [`LineBundle`](06-LineBundle.md#frag-b1f0541f)
+- [`IsIsomorphic.refl`](33-IsIsomorphic.refl.md#frag-2bc2c9c4)
+- [`IsIsomorphic.exists_isFrame`](34-IsIsomorphic.exists_isFrame-and-2-more.md#frag-7771642d)
 - [`IsIsomorphic.mul`](38-IsIsomorphic.mul.md#frag-6098fb93)
 
 **Used by:**
@@ -63,7 +64,7 @@ protected lemma LineBundle.IsIsomorphic.symm (h_iso : L.IsIsomorphic M) : M.IsIs
   have h_mul : (M.mul L.inv).IsIsomorphic (M.mul M.inv) := (IsIsomorphic.refl M).mul ⟨_, hv.inv⟩
   exact h_mul.exists_isFrame (IsIsomorphic.refl M)
 ```
-<sub>`frag:5f7ca279` · L953–960 · uses [`IsIsomorphic`](07-PointFn.pull-and-8-more.md#frag-fa2a2844), [`mul`](07-PointFn.pull-and-8-more.md#frag-1e13489c), [`inv`](07-PointFn.pull-and-8-more.md#frag-2a11b451), [`IsIsomorphic.refl`](33-IsIsomorphic.refl.md#frag-2bc2c9c4)</sub>
+<sub>`frag:5f7ca279` · L953–960 · uses [`IsIsomorphic`](07-PointFn.pull-and-8-more.md#frag-fa2a2844), [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`mul`](07-PointFn.pull-and-8-more.md#frag-1e13489c), [`inv`](07-PointFn.pull-and-8-more.md#frag-2a11b451), [`IsIsomorphic.refl`](33-IsIsomorphic.refl.md#frag-2bc2c9c4), [`IsIsomorphic.exists_isFrame`](34-IsIsomorphic.exists_isFrame-and-2-more.md#frag-7771642d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +89,7 @@ protected lemma LineBundle.IsIsomorphic.trans {μ : Type} {N : LineBundle X μ}
     (hLM : L.IsIsomorphic M) (hMN : M.IsIsomorphic N) : L.IsIsomorphic N :=
   (hLM.mul (IsIsomorphic.refl N.inv)).exists_isFrame hMN
 ```
-<sub>`frag:14919f2c` · L963–967 · uses [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`IsIsomorphic`](07-PointFn.pull-and-8-more.md#frag-fa2a2844), [`IsIsomorphic.mul`](38-IsIsomorphic.mul.md#frag-6098fb93), [`IsIsomorphic.refl`](33-IsIsomorphic.refl.md#frag-2bc2c9c4), [`inv`](07-PointFn.pull-and-8-more.md#frag-2a11b451)</sub>
+<sub>`frag:14919f2c` · L963–967 · uses [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`IsIsomorphic`](07-PointFn.pull-and-8-more.md#frag-fa2a2844), [`IsIsomorphic.mul`](38-IsIsomorphic.mul.md#frag-6098fb93), [`IsIsomorphic.refl`](33-IsIsomorphic.refl.md#frag-2bc2c9c4), [`inv`](07-PointFn.pull-and-8-more.md#frag-2a11b451), [`IsIsomorphic.exists_isFrame`](34-IsIsomorphic.exists_isFrame-and-2-more.md#frag-7771642d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

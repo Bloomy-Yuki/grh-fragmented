@@ -38,6 +38,7 @@ content_hash: 6ae02bfd1378
 **Depends on:**
 - [`PrimeSevenModEight`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/28-multiSeriesRing.md#frag-4926773d) · `src/Lib/CM/Integrality/LogTheta.lean`
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`mem_multiSeriesRing_iff`, `smul_mem_multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/29-mem_multiSeriesRing_iff-and-2-more.md#frag-a1949c45) · `src/Lib/CM/Integrality/LogTheta.lean`
 - [`New.pderiv_subst`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/08-New.pderiv_subst.md#frag-f04b297a) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 - [`hasSubst_translatedY_subst`](../../../../Lib/CM/Integrality/LogTheta.lean/27-constantCoeff_translatedY_subst_linearSeries-and-1-more.md#frag-701178df) · `src/Lib/CM/Integrality/LogTheta.lean`
@@ -69,7 +70,7 @@ lemma pderiv_mem_multiSeriesRing [PrimeSevenModEight d]
     (hμ : ∀ (i : I) (x : X), ‖μ i x‖ ≤ 1) (hH : H ∈ C.multiSeriesRing μ) (x : X) :
     pderiv x H ∈ C.multiSeriesRing μ := by
 ```
-<sub>`frag:8e13b335` · L253–260 · uses [`PrimeSevenModEight`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/28-multiSeriesRing.md#frag-4926773d)</sub>
+<sub>`frag:8e13b335` · L253–260 · uses [`PrimeSevenModEight`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/28-multiSeriesRing.md#frag-4926773d), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +106,7 @@ end New
 
 end ThetaRing
 ```
-<sub>`frag:ada8b40e` · L262–277 · uses [`mem_multiSeriesRing_iff`](../../../../Lib/CM/Integrality/LogTheta.lean/29-mem_multiSeriesRing_iff-and-2-more.md#frag-a1949c45), [`New.pderiv_subst`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/08-New.pderiv_subst.md#frag-f04b297a), [`hasSubst_translatedY_subst`](../../../../Lib/CM/Integrality/LogTheta.lean/27-constantCoeff_translatedY_subst_linearSeries-and-1-more.md#frag-701178df), [`map_pderiv`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/05-map_pderiv-and-1-more.md#frag-803d1330), [`pderiv_subst_linearSeries`](../../../../Lib/CM/Integrality/LogTheta.lean/22-mvPowerSeries_constantCoeff_eq-and-3-more.md#frag-3581a6c2), [`smul_mem_multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/29-mem_multiSeriesRing_iff-and-2-more.md#frag-a2e12fe8), [`subst_mem_multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/36-subst_mem_multiSeriesRing.md#frag-7609e2c1), [`derivative_mem_integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/19-derivative_mem_integralSeriesRing.md#frag-d85575ea) +1 more</sub>
+<sub>`frag:ada8b40e` · L262–277 · uses [`mem_multiSeriesRing_iff`](../../../../Lib/CM/Integrality/LogTheta.lean/29-mem_multiSeriesRing_iff-and-2-more.md#frag-a1949c45), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`New.pderiv_subst`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/08-New.pderiv_subst.md#frag-f04b297a), [`hasSubst_translatedY_subst`](../../../../Lib/CM/Integrality/LogTheta.lean/27-constantCoeff_translatedY_subst_linearSeries-and-1-more.md#frag-701178df), [`map_pderiv`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/05-map_pderiv-and-1-more.md#frag-803d1330), [`pderiv_subst_linearSeries`](../../../../Lib/CM/Integrality/LogTheta.lean/22-mvPowerSeries_constantCoeff_eq-and-3-more.md#frag-3581a6c2), [`smul_mem_multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/29-mem_multiSeriesRing_iff-and-2-more.md#frag-a2e12fe8), [`subst_mem_multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/36-subst_mem_multiSeriesRing.md#frag-7609e2c1) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

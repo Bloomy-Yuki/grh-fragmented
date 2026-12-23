@@ -38,10 +38,14 @@ content_hash: 2e3062d13e09
 **Depends on:**
 - [`New.Lift.DiagTensor`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 - [`overZp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf)
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`FrobGroup`, `FrobGroup.snd`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Pairing.wittPairing`](07-Pairing.wittPairing-and-3-more.md#frag-921a711a)
+- [`Pairing`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/06-Pairing.md#frag-dfce91c8) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`baseChangePairing_map`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/25-baseChangePairing_map.md#frag-812e9dbf) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Pairing.modPairing_rho`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/15-Pairing.modPairing_rho.md#frag-ae988028) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`FrobGroup.snd`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-354fa0c4) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 
 **Used by:**
 - [`Pairing.phi_smul_sub_mem_smallPart`](15-Pairing.phi_smul_sub_mem_smallPart.md#frag-b5e41f07)
@@ -64,7 +68,7 @@ lemma Pairing.smul_wittPairing (x : DiagTensor (Rep.of (overZp S.ρ)))
     n • P.wittPairing x y = P.wittPairing (n • x) (n • y) :=
   (baseChangePairing_map _ (P.modPairing_rho (FrobGroup.snd n)) x y).symm
 ```
-<sub>`frag:763f43d4` · L219–223 · uses [`New.Lift.DiagTensor`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c), [`overZp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`Pairing.wittPairing`](07-Pairing.wittPairing-and-3-more.md#frag-921a711a), [`baseChangePairing_map`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/25-baseChangePairing_map.md#frag-812e9dbf), [`Pairing.modPairing_rho`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/15-Pairing.modPairing_rho.md#frag-ae988028), [`FrobGroup.snd`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-354fa0c4)</sub>
+<sub>`frag:763f43d4` · L219–223 · uses [`New.Lift.DiagTensor`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c), [`overZp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`FrobGroup`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Pairing.wittPairing`](07-Pairing.wittPairing-and-3-more.md#frag-921a711a), [`Pairing`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/06-Pairing.md#frag-dfce91c8) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

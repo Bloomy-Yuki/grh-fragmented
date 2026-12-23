@@ -36,6 +36,7 @@ content_hash: d8130dc3540f
 **Source:** [`src/New/Congruences/LocalLoss/LocalLattices.lean` L51–88](../../../../../../src/New/Congruences/LocalLoss/LocalLattices.lean#L51-L88) · **File overview:** [LocalLattices.lean](README.md)
 
 **Depends on:**
+- [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 - [`IsTameType`](../../Lifting/CupOrthogonalityBounds.lean/02-IsTameType-and-1-more.md#frag-6a860a11) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
 - [`flatFq`](../../../../Lib/PadicHodge/Kisin/Charts.lean/02-flatFq.md#frag-1a51b2f4) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`wittToQpBar`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/02-wittToQpBar.md#frag-bbc795f1) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
@@ -67,7 +68,7 @@ lemma isTameType_of_roots {N r : ℕ} {K : O[X] → Prop} {M : Multiset (PadicAl
     (hK : ∀ Q : O[X], (∀ y ∈ M, Q.aeval y = 0) → K Q) :
     Lift.IsTameType ℓ r (N * r) K := by
 ```
-<sub>`frag:76eeccdd` · L51–59 · uses [`IsTameType`](../../Lifting/CupOrthogonalityBounds.lean/02-IsTameType-and-1-more.md#frag-6a860a11)</sub>
+<sub>`frag:76eeccdd` · L51–59 · uses [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`IsTameType`](../../Lifting/CupOrthogonalityBounds.lean/02-IsTameType-and-1-more.md#frag-6a860a11)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

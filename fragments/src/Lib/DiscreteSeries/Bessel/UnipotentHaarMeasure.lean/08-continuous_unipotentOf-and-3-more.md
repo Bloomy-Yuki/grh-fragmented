@@ -41,6 +41,7 @@ content_hash: bddf9425cdc0
 
 **Depends on:**
 - [`unipotentOf`](../Basic.lean/17-unipotentOf.md#frag-43e8e383) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`continuous_U_iff_matrix`](../../Haar/CayleyChart.lean/03-exists_U_coe_eq-and-2-more.md#frag-e657e253) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
 - [`liftUnitriangular`](../Basic.lean/20-liftUnitriangular.md#frag-72214c26) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -70,7 +71,7 @@ lemma continuous_unipotentOf : Continuous (unipotentOf (𝔰 := 𝔰)) := by
   simp only [continuous_U_iff_matrix, unipotentOf]
   fun_prop
 ```
-<sub>`frag:a509d5cf` · L323–327 · uses [`unipotentOf`](../Basic.lean/17-unipotentOf.md#frag-43e8e383), [`continuous_U_iff_matrix`](../../Haar/CayleyChart.lean/03-exists_U_coe_eq-and-2-more.md#frag-e657e253)</sub>
+<sub>`frag:a509d5cf` · L323–327 · uses [`unipotentOf`](../Basic.lean/17-unipotentOf.md#frag-43e8e383), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`continuous_U_iff_matrix`](../../Haar/CayleyChart.lean/03-exists_U_coe_eq-and-2-more.md#frag-e657e253)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +98,7 @@ theorem continuous_liftUnitriangular : Continuous (liftUnitriangular (𝔰 := �
   simp only [continuous_U_iff_matrix, liftUnitriangular]
   fun_prop
 ```
-<sub>`frag:231e6325` · L330–336 · uses [`liftUnitriangular`](../Basic.lean/20-liftUnitriangular.md#frag-72214c26), [`continuous_U_iff_matrix`](../../Haar/CayleyChart.lean/03-exists_U_coe_eq-and-2-more.md#frag-e657e253)</sub>
+<sub>`frag:231e6325` · L330–336 · uses [`liftUnitriangular`](../Basic.lean/20-liftUnitriangular.md#frag-72214c26), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`continuous_U_iff_matrix`](../../Haar/CayleyChart.lean/03-exists_U_coe_eq-and-2-more.md#frag-e657e253)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +123,7 @@ lemma isFreeEntry_iff_level (a : Fin 𝔰.ϱ) (i : 𝔰.BesselIndex) :
   -- By cases on the column: e_b, x_k, z or e*_b, the condition is an inequality of levels.
   obtain b | (k | _) | b := i <;> simp [IsFreeEntry, level] <;> lia
 ```
-<sub>`frag:762f48eb` · L339–343 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsFreeEntry`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd)</sub>
+<sub>`frag:762f48eb` · L339–343 · uses [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsFreeEntry`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -150,7 +151,7 @@ lemma isFreeEntry₀_iff_level (a : Fin 𝔰.ϱ) (i : 𝔰.BesselIndex) :
   -- By cases on the column: e_b, x_k, z or e*_b, the condition is an inequality of levels.
   obtain b | (k | _) | b := i <;> simp [level, exists_fin_succ'] <;> lia
 ```
-<sub>`frag:c88edecd` · L346–353 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-d4bc1ae8), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b)</sub>
+<sub>`frag:c88edecd` · L346–353 · uses [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-d4bc1ae8), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: bc191c1a133a
 
 **Depends on:**
 - [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`jet`](../../../GLn/SchurModule/Basic.lean/02-borelMul-and-9-more.md#frag-96a560b4) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`Space.jetSeries`](02-Space.IsStd-and-3-more.md#frag-b39ef381)
 - [`θ`](../AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -73,7 +74,7 @@ lemma Space.jet_jetSeries_eq_theta (f : 𝒮 V) (P : MvPolynomial (InfinitePlace
         (V.integrated (polyVector (realSigns E s) (aeval (fun i : InfinitePlace E × n ↦ a • X i) P))
           f) := by
 ```
-<sub>`frag:2f28d327` · L102–111 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`jet`](../../../GLn/SchurModule/Basic.lean/02-borelMul-and-9-more.md#frag-96a560b4), [`Space.jetSeries`](02-Space.IsStd-and-3-more.md#frag-b39ef381), [`θ`](../AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`integrated`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819), [`polyVector`](../../Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`realSigns`](../AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33)</sub>
+<sub>`frag:2f28d327` · L102–111 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`jet`](../../../GLn/SchurModule/Basic.lean/02-borelMul-and-9-more.md#frag-96a560b4), [`Space.jetSeries`](02-Space.IsStd-and-3-more.md#frag-b39ef381), [`θ`](../AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`integrated`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819), [`polyVector`](../../Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`realSigns`](../AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

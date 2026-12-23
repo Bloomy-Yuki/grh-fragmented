@@ -39,6 +39,7 @@ content_hash: d41ab7f050d6
 **Depends on:**
 - [`taylorVia`, `linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`translatedY`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/28-multiSeriesRing.md#frag-4926773d) · `src/Lib/CM/Integrality/LogTheta.lean`
 - [`translatedY_add_mem_multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/38-translatedY_add_mem_multiSeriesRing.md#frag-84a4e693) · `src/Lib/CM/Integrality/LogTheta.lean`
 - [`exists_norm_coeff_le_norm_coeff_prod_pow`](14-exists_norm_coeff_le_norm_coeff_prod_pow.md#frag-b8f609ca)
@@ -65,7 +66,7 @@ lemma exists_norm_coeff_subst_add_le (j m n : ℕ) : ∃ a b : ℕ,
       ((taylorVia ιₚ C.translatedY ^ j).subst (linearSeries ![(1 : ℂ_[p]), 1]))‖ ≤
       ‖coeff m (taylorVia ιₚ C.translatedY ^ a) * coeff n (taylorVia ιₚ C.translatedY ^ b)‖ := by
 ```
-<sub>`frag:d63fa421` · L259–265 · uses [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b)</sub>
+<sub>`frag:d63fa421` · L259–265 · uses [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
   refine ⟨e 0, e 1, (he _ h_mem).trans_eq ?_⟩
   simp [Fin.prod_univ_two, ← subst_pow, coeff_subst_mul_subst]
 ```
-<sub>`frag:842f971b` · L267–278 · uses [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/28-multiSeriesRing.md#frag-4926773d), [`translatedY_add_mem_multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/38-translatedY_add_mem_multiSeriesRing.md#frag-84a4e693), [`exists_norm_coeff_le_norm_coeff_prod_pow`](14-exists_norm_coeff_le_norm_coeff_prod_pow.md#frag-b8f609ca), [`coeff_subst_mul_subst`](06-coeff_subst_mul_subst.md#frag-6ec837c1)</sub>
+<sub>`frag:842f971b` · L267–278 · uses [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/28-multiSeriesRing.md#frag-4926773d), [`translatedY_add_mem_multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/38-translatedY_add_mem_multiSeriesRing.md#frag-84a4e693), [`exists_norm_coeff_le_norm_coeff_prod_pow`](14-exists_norm_coeff_le_norm_coeff_prod_pow.md#frag-b8f609ca), [`coeff_subst_mul_subst`](06-coeff_subst_mul_subst.md#frag-6ec837c1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

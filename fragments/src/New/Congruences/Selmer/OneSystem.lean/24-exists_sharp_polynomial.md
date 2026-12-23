@@ -36,8 +36,9 @@ content_hash: ff35e33e17f8
 **Source:** [`src/New/Congruences/Selmer/OneSystem.lean` L489–509](../../../../../../src/New/Congruences/Selmer/OneSystem.lean#L489-L509) · **File overview:** [OneSystem.lean](README.md)
 
 **Depends on:**
-- [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`DVR`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-7c4b175a) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`selmerAtPoint`](21-selmerAtPoint.md#frag-c29df41b)
 - [`exists_isLeast_length_selmerAtPoint`](23-exists_isLeast_length_selmerAtPoint.md#frag-18e631fb)
@@ -77,7 +78,7 @@ end New.Selmer
 
 end
 ```
-<sub>`frag:a91c1a78` · L489–509 · uses [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DVR`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-7c4b175a), [`selmerAtPoint`](21-selmerAtPoint.md#frag-c29df41b), [`exists_isLeast_length_selmerAtPoint`](23-exists_isLeast_length_selmerAtPoint.md#frag-18e631fb)</sub>
+<sub>`frag:a91c1a78` · L489–509 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`DVR`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-7c4b175a), [`selmerAtPoint`](21-selmerAtPoint.md#frag-c29df41b), [`exists_isLeast_length_selmerAtPoint`](23-exists_isLeast_length_selmerAtPoint.md#frag-18e631fb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,9 @@ content_hash: 8006cb76e02a
 **Depends on:**
 - [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Classes`, `G`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`classCoord`](02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6a845f93)
 - [`finAdeleMatrix`](../../RemainingTerms/SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 - [`coe_translateByClassReps`](../BesselLevelStructure.lean/10-classBasis_eq_latticeBasis_mul_classRep-and-5-more.md#frag-ba8c9e30) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
@@ -79,7 +82,7 @@ lemma frameImage_translateByClassReps :
   exact frameImage_mul_of_mem_agreeWithOneOn (by simp [classBasis, toBesselH, besselLatticeBasis,
     Matrix.mul_apply, Matrix.one_apply]) _
 ```
-<sub>`frag:b9d468df` · L483–491 · uses [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`classCoord`](02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6a845f93), [`finAdeleMatrix`](../../RemainingTerms/SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad), [`coe_translateByClassReps`](../BesselLevelStructure.lean/10-classBasis_eq_latticeBasis_mul_classRep-and-5-more.md#frag-ba8c9e30), [`frameImage_mul_of_mem_agreeWithOneOn`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/45-frameImage_mul_of_mem_agreeWithOneOn.md#frag-e2e769ee), [`classBasis`](../BesselLevelStructure.lean/09-classBasis.md#frag-9f8e2876), [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c) +1 more</sub>
+<sub>`frag:b9d468df` · L483–491 · uses [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`classCoord`](02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6a845f93), [`finAdeleMatrix`](../../RemainingTerms/SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

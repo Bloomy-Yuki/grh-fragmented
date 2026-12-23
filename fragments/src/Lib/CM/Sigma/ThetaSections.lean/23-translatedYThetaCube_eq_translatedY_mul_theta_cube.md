@@ -37,6 +37,7 @@ content_hash: 9e2a73e51e2c
 **Source:** [`src/Lib/CM/Sigma/ThetaSections.lean` L418–431](../../../../../../src/Lib/CM/Sigma/ThetaSections.lean#L418-L431) · **File overview:** [ThetaSections.lean](README.md)
 
 **Depends on:**
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`Λ`, `translatedYThetaCube`, `translatedY`, `θ`, `translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 - [`sigma_sq_eq_translatedX_mul_theta_sq`](21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8)
 - [`mul_sigma_mul_deriv_sigma_eq_of_mul_sigma_sq_eq`](20-mul_sigma_mul_deriv_sigma_eq_of_mul_sigma_sq_eq.md#frag-3b57b422)
@@ -65,7 +66,7 @@ y(z) = ½(℘′(z + t) − a₁(℘(z + t) − ℘(t))) is `translatedY`. -/
 lemma translatedYThetaCube_eq_translatedY_mul_theta_cube {z : ℂ} (hz : z + C.t ∉ C.Λ) :
     C.translatedYThetaCube z = C.translatedY z * C.θ z ^ 3 := by
 ```
-<sub>`frag:46ecd1a7` · L418–423 · uses [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`translatedYThetaCube`](../Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3), [`translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
+<sub>`frag:46ecd1a7` · L418–423 · uses [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`translatedYThetaCube`](../Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3), [`translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
   linear_combination h_def - (deriv C.θ z + C.a₁ / 2 * C.θ z) * h_sq z hz +
     C.θ z / 2 * C.mul_sigma_mul_deriv_sigma_eq_of_mul_sigma_sq_eq h_sq hz
 ```
-<sub>`frag:3ddc8355` · L425–431 · uses [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`sigma_sq_eq_translatedX_mul_theta_sq`](21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8), [`translatedYThetaCube`](../Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3), [`mul_sigma_mul_deriv_sigma_eq_of_mul_sigma_sq_eq`](20-mul_sigma_mul_deriv_sigma_eq_of_mul_sigma_sq_eq.md#frag-3b57b422)</sub>
+<sub>`frag:3ddc8355` · L425–431 · uses [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`sigma_sq_eq_translatedX_mul_theta_sq`](21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8), [`translatedYThetaCube`](../Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3), [`mul_sigma_mul_deriv_sigma_eq_of_mul_sigma_sq_eq`](20-mul_sigma_mul_deriv_sigma_eq_of_mul_sigma_sq_eq.md#frag-3b57b422)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

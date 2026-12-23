@@ -38,8 +38,13 @@ content_hash: dd756eabad19
 
 **Depends on:**
 - [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`SidePairing`, `kerWithOrders`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-53fe6f49) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`Letter.stepBack`, `stdOrders`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Letter.stepBack`, `stdOrders`, `Ambient`, `ainfLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`shiftedOrders`](../HodgeExpansion.lean/05-shiftedOrders-and-2-more.md#frag-f0909268) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`zTauUnit`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-9c13fba2) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`exists_inclKer_eq_of_kerWithOrders`](../SidePoints.lean/27-exists_inclKer_eq_of_kerWithOrders.md#frag-fc52609d) · `src/New/Congruences/Lifting/SidePoints.lean`
@@ -59,6 +64,8 @@ content_hash: dd756eabad19
 - [`z_smul_map_mem_smallPart`](04-z_smul_map_mem_smallPart.md#frag-028f4ab5)
 - [`Pairing.IsSafe`](../CupProductBound.lean/07-Pairing.wittPairing-and-3-more.md#frag-0b641186) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`zTauUnit_smul`](../../../../Lib/PadicHodge/Kisin/Modules.lean/28-zTauUnit_smul-and-1-more.md#frag-4e7f38c7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`withOrders`](../ExponentLattices.lean/13-withOrders.md#frag-d076e758) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`JumpLattice.tau_pow_smul_mem_ainfLattice_of_eq_chi_pow_smul`](../CupProductBound.lean/19-JumpLattice.tau_pow_smul_mem_ainfLattice_of_eq_chi_pow_smul.md#frag-3373ae81) · `src/New/Congruences/Lifting/CupProductBound.lean`
 
 **Used by:**
 - [`SidePairing.isSafeMoveFst_of_orders`](06-SidePairing.isSafeMoveFst_of_orders.md#frag-be2cd371)
@@ -93,7 +100,7 @@ lemma SidePairing.isSafe_of_orders {l κ : ℕ} {wOrders yOrders νOrders νDept
       0 < shiftedOrders l 0 νOrders a (-u - u' - 1) + wOrders a u + yOrders a u') :
     P.IsSafe κ (k.zTauUnit • w) y ∧ P.IsSafe κ w (k.zTauUnit • y) := by
 ```
-<sub>`frag:0e8756c4` · L122–139 · uses [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`SidePairing`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-53fe6f49), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705), [`kerWithOrders`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-daa155b8), [`shiftedOrders`](../HodgeExpansion.lean/05-shiftedOrders-and-2-more.md#frag-f0909268), [`zTauUnit`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-9c13fba2)</sub>
+<sub>`frag:0e8756c4` · L122–139 · uses [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`SidePairing`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-53fe6f49), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -151,7 +158,7 @@ TODO(agent): one line saying what this block is.
   -- both claims say that `z τ p ^ κ` times the pairing of `w` and `y` is small
   simpa [IsSafe, zTauUnit_smul, smul_comm _ k.zTau, -nsmul_eq_mul] using h_small
 ```
-<sub>`frag:b2946a2f` · L141–178 · uses [`exists_inclKer_eq_of_kerWithOrders`](../SidePoints.lean/27-exists_inclKer_eq_of_kerWithOrders.md#frag-fc52609d), [`phi_pow_smul_mem_pointsOver`](../SidePoints.lean/37-phi_pow_smul_mem_pointsOver.md#frag-ef7d0481), [`KummerChart.PairingSide.tensorLattice`](../CupProductBound.lean/05-KummerChart.PairingSide.tensorLattice.md#frag-d911996a), [`wittPairing`](../HodgeExpansion.lean/02-wittPairing-and-1-more.md#frag-35113145), [`shiftedOrders`](../HodgeExpansion.lean/05-shiftedOrders-and-2-more.md#frag-f0909268), [`wittPairing_mem_withOrders`](../HodgeExpansion.lean/24-wittPairing_mem_withOrders.md#frag-d72d1bd4), [`antitone_shiftedOrders`](03-antitone_shiftedOrders-and-1-more.md#frag-3a05494b), [`tateLattice`](../SidePoints.lean/09-tateLattice.md#frag-8b75fb5f) +11 more</sub>
+<sub>`frag:b2946a2f` · L141–178 · uses [`exists_inclKer_eq_of_kerWithOrders`](../SidePoints.lean/27-exists_inclKer_eq_of_kerWithOrders.md#frag-fc52609d), [`phi_pow_smul_mem_pointsOver`](../SidePoints.lean/37-phi_pow_smul_mem_pointsOver.md#frag-ef7d0481), [`KummerChart.PairingSide.tensorLattice`](../CupProductBound.lean/05-KummerChart.PairingSide.tensorLattice.md#frag-d911996a), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`wittPairing`](../HodgeExpansion.lean/02-wittPairing-and-1-more.md#frag-35113145) +20 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,7 +37,9 @@ content_hash: 5951aeb13700
 **Source:** [`src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean` L461–472](../../../../../../src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean#L461-L472) · **File overview:** [AppellHumbertData.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)
 - [`IsAppellHumbert.thetaShift_thetaShift`](17-IsAppellHumbert.thetaShift_thetaShift.md#frag-e11b753c)
+- [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806)
 - [`thetaShift_of_mem`](26-thetaShift_of_mem.md#frag-5ea013f8)
 
 **Used by:**
@@ -70,7 +72,7 @@ lemma IsAppellHumbert.thetaShift_add_eq_smul_of_mem (hf : f ∈ B.thetaSpace χ)
   rw [thetaShift_of_mem hf hl, map_smul] at h_comp
   rw [mul_smul, h_comp, smul_smul, exp_neg, inv_mul_cancel₀ (exp_ne_zero _), one_smul]
 ```
-<sub>`frag:70b8a521` · L461–472 · uses [`IsAppellHumbert.thetaShift_thetaShift`](17-IsAppellHumbert.thetaShift_thetaShift.md#frag-e11b753c), [`thetaShift_of_mem`](26-thetaShift_of_mem.md#frag-5ea013f8)</sub>
+<sub>`frag:70b8a521` · L461–472 · uses [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert.thetaShift_thetaShift`](17-IsAppellHumbert.thetaShift_thetaShift.md#frag-e11b753c), [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806), [`thetaShift_of_mem`](26-thetaShift_of_mem.md#frag-5ea013f8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

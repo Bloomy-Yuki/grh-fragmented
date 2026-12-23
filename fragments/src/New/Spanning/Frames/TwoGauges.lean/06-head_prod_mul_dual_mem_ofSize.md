@@ -38,9 +38,10 @@ content_hash: 1bfae483c6fe
 
 **Depends on:**
 - [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11) · `src/New/Spanning/Frames/Lengths.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HasMatrixSize`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-3c0c0ae6) · `src/New/Spanning/Frames/Lengths.lean`
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`eStar`, `BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`mem_partialUnitriangularGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-60ef0879) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -77,7 +78,7 @@ lemma head_prod_mul_dual_mem_ofSize {S : Size T} {K : Set T.G} {j : ℕ} {p : �
     (∏ b ∈ Finset.range (a + 1), p b).val *
       (s : Matrix 𝔰.BesselIndex 𝔰.BesselIndex A) i (eStar a) ∈ S.ofSize (8 * 𝔰.ϱ) := by
 ```
-<sub>`frag:b4662e31` · L216–227 · uses [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`HasMatrixSize`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-3c0c0ae6), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326)</sub>
+<sub>`frag:b4662e31` · L216–227 · uses [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`HasMatrixSize`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-3c0c0ae6), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -156,7 +157,7 @@ TODO(agent): one line saying what this block is.
   rw [← det_Z]
   exact mem_ofSize_mono (det_mem_ofSize Z a.is_lt Z_size)
 ```
-<sub>`frag:f8ccea07` · L229–287 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221), [`HasMatrixSize`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-3c0c0ae6), [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`mem_partialUnitriangularGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-60ef0879), [`det_eq_one_of_unitriangular`](../../../../Lib/General/Groups/BesselGroups.lean/14-det_eq_one_of_unitriangular.md#frag-223aa65f), [`le_level_eStar`](../Lengths.lean/08-le_level_eStar-and-9-more.md#frag-134ac3eb) +4 more</sub>
+<sub>`frag:f8ccea07` · L229–287 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221), [`HasMatrixSize`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-3c0c0ae6), [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`mem_partialUnitriangularGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-60ef0879), [`det_eq_one_of_unitriangular`](../../../../Lib/General/Groups/BesselGroups.lean/14-det_eq_one_of_unitriangular.md#frag-223aa65f) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

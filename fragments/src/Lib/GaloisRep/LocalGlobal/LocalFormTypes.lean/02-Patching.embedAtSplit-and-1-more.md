@@ -42,6 +42,7 @@ content_hash: f952d1dc3c40
 - [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`reindexGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-4107d7fd) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`cocyclesSplit_comap_proIwahori`](../../BaseChange/IwahoriEigenforms.lean/18-cocyclesSplit_comap_proIwahori.md#frag-12b36722) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
@@ -122,7 +123,7 @@ noncomputable abbrev Patching.localFormRep :
 
 end LocalRep
 ```
-<sub>`frag:27047a28` · L64–71 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098), [`Patching.embedAtSplit`](#frag-7f4e6ebd)</sub>
+<sub>`frag:27047a28` · L64–71 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Patching.embedAtSplit`](#frag-7f4e6ebd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

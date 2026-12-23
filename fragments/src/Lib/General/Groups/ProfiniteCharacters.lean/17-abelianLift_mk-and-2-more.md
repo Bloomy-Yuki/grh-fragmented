@@ -40,6 +40,7 @@ content_hash: acb5132f430e
 - [`QZChar.abelianLift`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`continuous_val`](15-continuous_val.md#frag-1e3daee8)
 - [`QZChar.ker`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`Subgroup.IsOpen`](../../Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2) · `src/Lib/General/Topology.lean`
 
 **Used by:**
 - [`artinMap_map_adeleNorm`](../../../ClassField/Global/ArtinMap.lean/13-artinMap_map_adeleNorm.md#frag-7b8793e4) · `src/Lib/ClassField/Global/ArtinMap.lean`
@@ -130,7 +131,7 @@ omit [IsTopologicalGroup G] in
 /-- The kernel of a character `χ : G → ℚ/ℤ` is open. -/
 lemma isOpen_ker (χ : QZChar G) : (ker χ).IsOpen := out
 ```
-<sub>`frag:01786f32` · L252–254 · uses [`QZChar`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`QZChar.ker`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0)</sub>
+<sub>`frag:01786f32` · L252–254 · uses [`QZChar`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`QZChar.ker`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0), [`Subgroup.IsOpen`](../../Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

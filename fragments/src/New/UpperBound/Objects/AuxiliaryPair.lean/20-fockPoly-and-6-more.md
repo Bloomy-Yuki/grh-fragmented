@@ -45,6 +45,7 @@ content_hash: c7b7df5658a0
 **Depends on:**
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`mixedWeight`](../../../../Lib/GLn/Dual.lean/19-mixedWeight-and-1-more.md#frag-35dbd596) · `src/Lib/GLn/Dual.lean`
+- [`DescentPair`](09-DescentPair.md#frag-37e6e5a8)
 - [`tensorPoly`](18-formAction-and-1-more.md#frag-82668468)
 - [`mixedCartan`](../../../../Lib/GLn/Dual.lean/22-mixedCartan.md#frag-6c8b535f) · `src/Lib/GLn/Dual.lean`
 - [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
@@ -58,6 +59,7 @@ content_hash: c7b7df5658a0
 - [`vacuumDatum`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-f51f19f1) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`residueBlockDatum`](11-residueBlockDatum.md#frag-6adfb468)
 - [`Rows.levelResidueAt`](../../../../Lib/General/Algebra/LevelModulus.lean/06-Rows.levelResidueAt.md#frag-d2918acb) · `src/Lib/General/Algebra/LevelModulus.lean`
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`integrated`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -66,7 +68,9 @@ content_hash: c7b7df5658a0
 **Used by:**
 - [`fockPoly_cartanProduct`](../../../OneLift/ComparisonOperator/GluedForms.lean/04-fockPoly_cartanProduct.md#frag-f65a0b9c) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`normalizedDescent_classForm_mul`](../../../OneLift/ComparisonOperator/GluedForms.lean/07-normalizedDescent_classForm_mul.md#frag-81c621e5) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`isAdelicHol_star_goodForms`](../../../OneLift/ComparisonOperator/ProductsSpan.lean/22-isAdelicHol_star_goodForms.md#frag-91884ed5) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`toPoly_eq_rename_fockPoly`](../../../OneLift/HeckeValues/CharacterLift.lean/16-toPoly_eq_rename_fockPoly.md#frag-85448d94) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`LValueData.inner_thetaLift_constForm_self`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/22-LValueData.inner_thetaLift_constForm_self.md#frag-a838e3ce) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`normalizedDescent_classForm`](../../../OneLift/TestedForms.lean/07-normalizedDescent_classForm.md#frag-1a651a32) · `src/New/OneLift/TestedForms.lean`
 - [`normalizedDescent_pointForm`](../../../OneLift/TestedForms.lean/14-normalizedDescent_pointForm.md#frag-f87a9ad1) · `src/New/OneLift/TestedForms.lean`
 - [`realPairWeil_fockPoly`](44-realPairWeil_fockPoly.md#frag-5f0f3d66)
@@ -90,6 +94,8 @@ content_hash: c7b7df5658a0
 - [`DescentPair.isForm_normalizedDescent`](../../../Determinant/Norms/AdjointThetaLift.lean/13-DescentPair.isForm_normalizedDescent.md#frag-2750cd5d) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`DescentPair.ofAlgForm_vectorKernelForm`](../../../Determinant/Norms/AdjointThetaLift.lean/15-DescentPair.ofAlgForm_vectorKernelForm.md#frag-9e36b1d6) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`DescentPair.thetaLift_eq_integral`](../../../Determinant/Norms/AdjointThetaLift.lean/16-DescentPair.thetaLift_eq_integral.md#frag-6402cd93) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`singleLift_injective`](../../../Determinant/Norms/AdjointThetaLift.lean/44-singleLift_injective.md#frag-640b8939) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`exists_hasSum_rallisTerm_inner_singleLift`](../../../Determinant/Norms/AdjointThetaLift.lean/45-exists_hasSum_rallisTerm_inner_singleLift.md#frag-a06304be) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`conjKernel_apply`, `normalizedDescent_apply`](../../../Determinant/Norms/VectorKernel.lean/02-conjKernel_apply-and-1-more.md#frag-e92efdae) · `src/New/Determinant/Norms/VectorKernel.lean`
 - [`gramForm_vectorKernel`](../../../Determinant/Norms/VectorKernel.lean/04-gramForm_vectorKernel.md#frag-f3e29d53) · `src/New/Determinant/Norms/VectorKernel.lean`
 - [`normalizedDescent_productForm`](../../../OneLift/ComparisonOperator/GluedForms.lean/09-normalizedDescent_productForm.md#frag-2bf6a369) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
@@ -97,6 +103,10 @@ content_hash: c7b7df5658a0
 - [`kernelVector`](../../../OneLift/ComparisonOperator/GluedLattices.lean/14-kernelVector-and-1-more.md#frag-ecedec0a) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`kernelClassSum`](../../../OneLift/ComparisonOperator/GluedLattices.lean/15-kernelClassSum.md#frag-211fbfc6) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`DividedLattice.weilScalar`](../../../OneLift/ComparisonOperator/GluedLattices.lean/17-DividedLattice.reducedInverse-and-1-more.md#frag-371fea57) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`conj_normalizedDescent_glue`](../../../OneLift/ComparisonOperator/GluingMaps.lean/29-conj_normalizedDescent_glue.md#frag-dd13aa6a) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`stdClassSum_gramForm_eq_zero_of_mem_falseLiftsAt`](../../../OneLift/ComparisonOperator/GluingMaps.lean/47-stdClassSum_gramForm_eq_zero_of_mem_falseLiftsAt.md#frag-6316c1a6) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`thetaKernelPairing`](../../../OneLift/ComparisonOperator/ProductsSpan.lean/21-thetaKernelPairing.md#frag-ad8d8e85) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`stdClassSum_thirdExchangeKernel_productDatum`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/28-stdClassSum_thirdExchangeKernel_productDatum.md#frag-f30d0080) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`descentPairing`](../../../OneLift/FalseLifts/BottomOfTower.lean/62-descentPairing.md#frag-7017777c) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`descentPairing_apply`](../../../OneLift/FalseLifts/BottomOfTower.lean/63-descentPairing_apply.md#frag-dc7d470a) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`BlockDescentVanishes`](../../../OneLift/FalseLifts/BottomOfTower.lean/64-BlockDescentVanishes.md#frag-b6b60536) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
@@ -122,13 +132,21 @@ content_hash: c7b7df5658a0
 - [`normalizedDescent_eq_smul_star_lift_swap`](55-normalizedDescent_eq_smul_star_lift_swap.md#frag-8c8b5b15)
 - [`DescentPair.isSharpFn_blockFn`](../../../Determinant/Norms/AdjointThetaLift.lean/24-DescentPair.isSharpFn_blockFn.md#frag-8a64be8f) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`DescentPair.isSharp_blockDatum`](../../../Determinant/Norms/AdjointThetaLift.lean/26-DescentPair.isSharp_blockDatum.md#frag-faf92d98) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`rallisTerm`, `liftSeries`](../../../Determinant/Norms/AdjointThetaLift.lean/33-rallisTerm-and-1-more.md#frag-6adc9f5b) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`hasSum_cosetTerm_of_eq_liftSeries`](../../../Determinant/Norms/AdjointThetaLift.lean/36-hasSum_cosetTerm_of_eq_liftSeries.md#frag-98bd3940) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`exists_end_eq_liftSeries`](../../../Determinant/Norms/AdjointThetaLift.lean/37-exists_end_eq_liftSeries.md#frag-67dbebd3) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`hasSum_inner_rallisOperator`](../../../Determinant/Norms/AdjointThetaLift.lean/39-coe_rallisOperator_apply-and-2-more.md#frag-43aeedcb) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`exists_hasSum_inner_singleLift`](../../../Determinant/Norms/AdjointThetaLift.lean/46-exists_hasSum_inner_singleLift.md#frag-d50187c2) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`firstFactorChar_mul_upsilonU1_zpow`](../../../OneLift/ComparisonOperator/GluingMaps.lean/27-firstFactorChar_mul_upsilonU1_zpow.md#frag-a3391680) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`exists_isTestForm_le_norm_inner_trivialLift`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/19-exists_isTestForm_le_norm_inner_trivialLift.md#frag-9a33f5e7) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`exists_rallisTerm_eq_inner`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/04-exists_rallisTerm_eq_inner.md#frag-41ffa82d) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
 - [`DescentPair.charV_detFin_eq_prod`](31-DescentPair.charV_detFin_eq_prod.md#frag-aa281955)
 - [`DescentPair.normalizedDescent_mul_eq_normalizedDescent_formAction`](../../../Determinant/Norms/AdjointThetaLift.lean/04-DescentPair.normalizedDescent_mul_eq_normalizedDescent_formA.md#frag-ec473cd1) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`DescentPair.thetaLift`](../../../Determinant/Norms/AdjointThetaLift.lean/06-DescentPair.thetaLift.md#frag-f3106f31) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`DescentPair.ofAlgForm_thetaLift`, `DescentPair.coe_thetaLift`](../../../Determinant/Norms/AdjointThetaLift.lean/07-DescentPair.ofAlgForm_thetaLift-and-1-more.md#frag-eb54f0d2) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`DescentPair.thetaLift_formRep`](../../../Determinant/Norms/AdjointThetaLift.lean/08-DescentPair.thetaLift_formRep.md#frag-fc71a5ed) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`DescentPair.inner_thetaLift`](../../../Determinant/Norms/AdjointThetaLift.lean/12-DescentPair.inner_thetaLift.md#frag-3b03af88) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`ofAlgForm_singleLift`](../../../Determinant/Norms/AdjointThetaLift.lean/43-ofAlgForm_singleLift.md#frag-aa658093) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`DescentPair.blockDatum_eq_sum_modDatum`](33-DescentPair.blockDatum_eq_sum_modDatum.md#frag-d7f51c12)
 - [`conjKernel_equivariant`](54-conjKernel_equivariant.md#frag-3c090cb1)
 - [`DescentPair.blockDatum_eq_vacuumDatum`](../../../Determinant/Norms/AdjointThetaLift.lean/19-DescentPair.blockDatum_eq_vacuumDatum.md#frag-7a56bb39) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
@@ -136,7 +154,6 @@ content_hash: c7b7df5658a0
 - [`vectorKernel`](../../../Determinant/Norms/VectorKernel.lean/03-vectorKernel.md#frag-a993023f) · `src/New/Determinant/Norms/VectorKernel.lean`
 - [`gramForm_vectorKernel_left`](../../../Determinant/Norms/VectorKernel.lean/05-gramForm_vectorKernel_left.md#frag-bb94226d) · `src/New/Determinant/Norms/VectorKernel.lean`
 - [`vectorKernel_equivariant`](../../../Determinant/Norms/VectorKernel.lean/06-vectorKernel_equivariant.md#frag-143fcf07) · `src/New/Determinant/Norms/VectorKernel.lean`
-- [`isAdelicHol_star_goodForms`](../../../OneLift/ComparisonOperator/ProductsSpan.lean/22-isAdelicHol_star_goodForms.md#frag-91884ed5) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`normalizedDescent`](21-normalizedDescent.md#frag-a4acd2ba)
 <!-- /frag:links -->
 
@@ -157,7 +174,7 @@ def fockPoly : (WeylIndex n (mixedWeight n O.colsPlus O.colsMinus) → ℂ) →�
     MvPolynomial (InfinitePlace E × n × r) ℂ :=
   O.tensorPoly ∘ₗ ((mixedCartan n O.colsPlus O.colsMinus).matrix.map (↑)).mulVecLin
 ```
-<sub>`frag:304f8f37` · L349–355 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`mixedWeight`](../../../../Lib/GLn/Dual.lean/19-mixedWeight-and-1-more.md#frag-35dbd596), [`tensorPoly`](18-formAction-and-1-more.md#frag-82668468), [`mixedCartan`](../../../../Lib/GLn/Dual.lean/22-mixedCartan.md#frag-6c8b535f)</sub>
+<sub>`frag:304f8f37` · L349–355 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`mixedWeight`](../../../../Lib/GLn/Dual.lean/19-mixedWeight-and-1-more.md#frag-35dbd596), [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`tensorPoly`](18-formAction-and-1-more.md#frag-82668468), [`mixedCartan`](../../../../Lib/GLn/Dual.lean/22-mixedCartan.md#frag-6c8b535f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -181,7 +198,7 @@ vectors of W with sign −1. It belongs to the standard splitting character υ^{
 the character of the Weil data. -/
 abbrev charW : AutChar E := upsilonU1 ^ Exchange.negCount O.signs
 ```
-<sub>`frag:3aa37406` · L358–361 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2)</sub>
+<sub>`frag:3aa37406` · L358–361 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2), [`DescentPair`](09-DescentPair.md#frag-37e6e5a8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -205,7 +222,7 @@ pair, υ that of the Weil data and n the rank of V. For even n it belongs to the
 of V that is the base change of μ (`New.Exchange.spaceChar_rankTwist`). -/
 abbrev charV : AutChar E := rankTwist O.u1Char n
 ```
-<sub>`frag:da5efe5a` · L364–367 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`rankTwist`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2)</sub>
+<sub>`frag:da5efe5a` · L364–367 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`rankTwist`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`DescentPair`](09-DescentPair.md#frag-37e6e5a8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -229,7 +246,7 @@ TODO(agent): one line saying what this block is.
 abbrev pairThetaKernel : ThetaKernel (𝒮 (O.W.hom (stdSpace E n))) O.W (stdSpace E n) :=
   pairThetaKer O.W (stdSpace E n) O.charW O.charV
 ```
-<sub>`frag:d5863ff0` · L370–373 · uses [`ThetaKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`pairThetaKer`](../../../../Lib/Weil/DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`charW`](#frag-3aa37406), [`charV`](#frag-da5efe5a)</sub>
+<sub>`frag:d5863ff0` · L370–373 · uses [`ThetaKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`pairThetaKer`](../../../../Lib/Weil/DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`charW`](#frag-3aa37406), [`charV`](#frag-da5efe5a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -256,7 +273,7 @@ def blockDatum : (O.W.hom (stdSpace E n)).finitePart :=
   delta% vacuumDatum O.W (stdSpace E n) (O.levelModulus 2) fun X ↦
     O.residueBlockDatum fun i ↦ X.map (levelResidueAt i)
 ```
-<sub>`frag:664f59f6` · L376–382 · uses [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`vacuumDatum`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-f51f19f1), [`residueBlockDatum`](11-residueBlockDatum.md#frag-6adfb468), [`Rows.levelResidueAt`](../../../../Lib/General/Algebra/LevelModulus.lean/06-Rows.levelResidueAt.md#frag-d2918acb)</sub>
+<sub>`frag:664f59f6` · L376–382 · uses [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`vacuumDatum`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-f51f19f1), [`residueBlockDatum`](11-residueBlockDatum.md#frag-6adfb468), [`Rows.levelResidueAt`](../../../../Lib/General/Algebra/LevelModulus.lean/06-Rows.levelResidueAt.md#frag-d2918acb), [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -282,7 +299,7 @@ abbrev fockDatum (ξ : WeylIndex n (mixedWeight n O.colsPlus O.colsMinus) → �
     𝒮 (O.W.hom (stdSpace E n)) :=
   integrated (O.W.hom (stdSpace E n)) (O.fockPoly ξ) O.blockDatum.val
 ```
-<sub>`frag:79b41f32` · L385–390 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`mixedWeight`](../../../../Lib/GLn/Dual.lean/19-mixedWeight-and-1-more.md#frag-35dbd596), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`integrated`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819), [`fockPoly`](#frag-304f8f37), [`blockDatum`](#frag-664f59f6)</sub>
+<sub>`frag:79b41f32` · L385–390 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`mixedWeight`](../../../../Lib/GLn/Dual.lean/19-mixedWeight-and-1-more.md#frag-35dbd596), [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`integrated`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819), [`fockPoly`](#frag-304f8f37), [`blockDatum`](#frag-664f59f6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -310,7 +327,7 @@ def conjKernel (g : G E O.signs) (h : Gf E n) :
     (fun ξ ↦ conj (pairTheta O.W (stdSpace E n) O.charW O.charV (O.fockDatum (star ξ)) (g, 1, h)))
     ⟨fun ξ η ↦ by simp [pairTheta], fun c ξ ↦ by simp [pairTheta]⟩
 ```
-<sub>`frag:ebf2556c` · L393–400 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`mixedWeight`](../../../../Lib/GLn/Dual.lean/19-mixedWeight-and-1-more.md#frag-35dbd596), [`pairTheta`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`charW`](#frag-3aa37406), [`charV`](#frag-da5efe5a) +1 more</sub>
+<sub>`frag:ebf2556c` · L393–400 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`mixedWeight`](../../../../Lib/GLn/Dual.lean/19-mixedWeight-and-1-more.md#frag-35dbd596), [`pairTheta`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`charW`](#frag-3aa37406) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -53,6 +53,7 @@ content_hash: a4081a149ceb
 - [`exists_isUnitaryCasimirGe_generatedModule`](../KernelFixes.lean/16-exists_isUnitaryCasimirGe_generatedModule.md#frag-4cc9eea1) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`casimirK_one_adTwist`](13-casimirK_one_adTwist.md#frag-c5db130b)
 - [`generatedModule`](17-generatedModule.md#frag-51b47024)
+- [`exists_derivative_kernels`](../../../../New/Spanning/Bessel/SchurBound.lean/07-exists_derivative_kernels.md#frag-35bcd227) · `src/New/Spanning/Bessel/SchurBound.lean`
 - [`New.IsDetectingFamily.mul_E`](../HighestVectorsAndFiltration.lean/20-New.IsDetectingFamily.mul_E.md#frag-afb70bc4) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 - [`HCParam.IsKHighest.isKDominant_of_isUnitaryRep`](../KernelFixes.lean/12-HCParam.IsKHighest.isKDominant_of_isUnitaryRep.md#frag-8b296c40) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`GlModule.E_self_E_apply_eq_smul`](../HighestVectorsAndFiltration.lean/03-GlModule.E_self_E_apply_eq_smul.md#frag-e1761399) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
@@ -110,7 +111,7 @@ TODO(agent): one line saying what this block is.
 theorem apply_eq_sum (X : Matrix n n ℂ) : ρ X = ∑ a : n, ∑ b : n, X a b • ρ.E a b := by
   simp [← map_smul, ← map_sum, ← matrix_eq_sum_single]
 ```
-<sub>`frag:df21f9c9` · L230–231 · uses [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)</sub>
+<sub>`frag:df21f9c9` · L230–231 · uses [`GlModule`](02-GlModule.md#frag-00f53042), [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -134,7 +135,7 @@ theorem apply_apply_eq_swap_add_bracket (X Y : Matrix n n ℂ) :
     ρ X (ρ Y x) = ρ Y (ρ X x) + ρ (X * Y - Y * X) x := by
   simp [map_bracket]
 ```
-<sub>`frag:cc126582` · L234–237</sub>
+<sub>`frag:cc126582` · L234–237 · uses [`GlModule`](02-GlModule.md#frag-00f53042)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -160,7 +161,7 @@ theorem E_apply_E_apply (a b c d : n) (v : M) :
       ((if b = c then ρ.E a d else 0) v - (if d = a then ρ.E c b else 0) v) := by
   simp [ρ.apply_apply_eq_swap_add_bracket (single a b _), map_single_mul_single]
 ```
-<sub>`frag:448040fb` · L240–245 · uses [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`apply_apply_eq_swap_add_bracket`](#frag-cc126582), [`map_single_mul_single`](#frag-e51eab82)</sub>
+<sub>`frag:448040fb` · L240–245 · uses [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`GlModule`](02-GlModule.md#frag-00f53042), [`apply_apply_eq_swap_add_bracket`](#frag-cc126582), [`map_single_mul_single`](#frag-e51eab82)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

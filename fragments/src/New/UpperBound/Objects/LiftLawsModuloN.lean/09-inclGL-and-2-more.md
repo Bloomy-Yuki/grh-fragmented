@@ -39,6 +39,7 @@ content_hash: 92af47790335
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`reduction`](05-diagN-and-2-more.md#frag-b567c921)
+- [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825)
 - [`GL_map_surjective`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/03-GL_map_surjective.md#frag-12a50699) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`reduction_surjective`](08-reduction_surjective.md#frag-8940ba93)
 
@@ -110,7 +111,7 @@ TODO(agent): one line saying what this block is.
 /-- Reduction modulo `N` of integral invertible matrices. -/
 abbrev reductionGL : GL n (O (F := LocProd P)) →* GL n (P → ZMod N) := map Λ.reduction
 ```
-<sub>`frag:c55ebe90` · L146–147 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`reduction`](05-diagN-and-2-more.md#frag-b567c921)</sub>
+<sub>`frag:c55ebe90` · L146–147 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reduction`](05-diagN-and-2-more.md#frag-b567c921), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -133,7 +134,7 @@ TODO(agent): one line saying what this block is.
 abbrev liftGL : GL n (P → ZMod N) → GL n (O (F := LocProd P)) :=
   surjInv (GL_map_surjective Λ.reduction reduction_surjective)
 ```
-<sub>`frag:5249a91e` · L150–152 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`GL_map_surjective`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/03-GL_map_surjective.md#frag-12a50699), [`reduction`](05-diagN-and-2-more.md#frag-b567c921), [`reduction_surjective`](08-reduction_surjective.md#frag-8940ba93)</sub>
+<sub>`frag:5249a91e` · L150–152 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`GL_map_surjective`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/03-GL_map_surjective.md#frag-12a50699), [`reduction`](05-diagN-and-2-more.md#frag-b567c921), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`reduction_surjective`](08-reduction_surjective.md#frag-8940ba93)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

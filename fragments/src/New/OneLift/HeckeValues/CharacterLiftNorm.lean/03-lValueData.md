@@ -41,6 +41,8 @@ content_hash: 2290a60ad8ff
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`levelPlaces`](../../../UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849) · `src/New/UpperBound/Objects/Rows.lean`
 - [`range_chosenPlace`](../../../UpperBound/Objects/LiftChains.lean/28-range_chosenPlace-and-1-more.md#frag-fed88939) · `src/New/UpperBound/Objects/LiftChains.lean`
 
@@ -105,7 +107,7 @@ abbrev lValueData : LValueData D.E n where
   one_lt_card := by lia
   unramified := by simp_all [levelPlaces, ϑ.tamePart_eq_one, tamePart_eq_one, range_chosenPlace]
 ```
-<sub>`frag:67700b82` · L86–99 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`HasLiftRank`](02-HasLiftRank-and-3-more.md#frag-ea839c44), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`levelPlaces`](../../../UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849), [`range_chosenPlace`](../../../UpperBound/Objects/LiftChains.lean/28-range_chosenPlace-and-1-more.md#frag-fed88939)</sub>
+<sub>`frag:67700b82` · L86–99 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`HasLiftRank`](02-HasLiftRank-and-3-more.md#frag-ea839c44), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`levelPlaces`](../../../UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

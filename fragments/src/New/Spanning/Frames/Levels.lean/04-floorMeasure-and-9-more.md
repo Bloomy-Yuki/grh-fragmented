@@ -56,12 +56,13 @@ content_hash: c07e46087bb4
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.n`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Place.weylLaw`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/26-Place.weylLaw.md#frag-d806b5d4) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
-- [`Shape.n`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`PlaceData`](02-PlaceData.md#frag-bd9f0c39)
 - [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`_root_.New.Shape.Form.partialUnitriangularGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/12-_root_.New.Shape.Form.partialUnitriangularGroup.md#frag-d0c7de2c) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
-- [`PlaceData`](02-PlaceData.md#frag-bd9f0c39)
 
 **Used by:**
 - [`FloorMassLe`, `partialCorrelation`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-a0d142b8) · `src/New/Spanning/Frames/Correlations.lean`
@@ -183,6 +184,7 @@ content_hash: c07e46087bb4
 - [`IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntryDensity`](../../MainTerm/SiegelTopBound.lean/24-IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntr.md#frag-34ad38cc) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 - [`integral_extendedBesselChar_conj_eq`](../../Unfolding/Moments.lean/32-integral_extendedBesselChar_conj_eq.md#frag-08f717d8) · `src/New/Spanning/Unfolding/Moments.lean`
 - [`sum_sq_norm_integral_extendedBesselChar_conjugate_le`](../../Unfolding/Moments.lean/33-sum_sq_norm_integral_extendedBesselChar_conjugate_le.md#frag-00326c9f) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`sum_norm_reducedCharMean_sq_le`](../../Unfolding/Moments.lean/35-sum_norm_reducedCharMean_sq_le.md#frag-5b71d86c) · `src/New/Spanning/Unfolding/Moments.lean`
 - [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d) · `src/New/Spanning/Frames/Correlations.lean`
 - [`integrable_quotientMeasureFrom`](../Correlations.lean/22-integrable_quotientMeasureFrom.md#frag-9415337f) · `src/New/Spanning/Frames/Correlations.lean`
 - [`Gauge.isPairingKernel_frameCorrelation`](../Densities.lean/16-Gauge.isPairingKernel_frameCorrelation.md#frag-f08aa4dc) · `src/New/Spanning/Frames/Densities.lean`
@@ -265,7 +267,7 @@ def floorMeasure (l : ℕ) : Measure T.G :=
   else if l = 𝔰.n then F.measureH
   else dirac 1
 ```
-<sub>`frag:80754357` · L156–163 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Place.weylLaw`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/26-Place.weylLaw.md#frag-d806b5d4), [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
+<sub>`frag:80754357` · L156–163 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Place.weylLaw`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/26-Place.weylLaw.md#frag-d806b5d4), [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0), [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -289,7 +291,7 @@ instance : SFinite (F.floorMeasure l) := by
   fun_cases floorMeasure
   all_goals infer_instance
 ```
-<sub>`frag:24ac1f29` · L166–169 · uses [`floorMeasure`](#frag-80754357)</sub>
+<sub>`frag:24ac1f29` · L166–169 · uses [`floorMeasure`](#frag-80754357), [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -314,7 +316,7 @@ For l + i = ϱ + 2 it is invariant under right translation by G^(l)
 abbrev partialGroupMeasure : ℕ → ℕ → Measure T.G :=
   descConv fun a : ℕ ↦ heisenbergMeasure a ∗ₘ F.floorMeasure a
 ```
-<sub>`frag:cf4bff32` · L172–176 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999), [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0), [`floorMeasure`](#frag-80754357)</sub>
+<sub>`frag:cf4bff32` · L172–176 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999), [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0), [`floorMeasure`](#frag-80754357), [`PlaceData`](02-PlaceData.md#frag-bd9f0c39)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -337,7 +339,7 @@ TODO(agent): one line saying what this block is.
 floors, where η_a = `heisenbergMeasure a` and θ_a = `F.floorMeasure a`. -/
 abbrev groupMeasure : Measure T.G := F.partialGroupMeasure 0 (𝔰.ϱ + 2)
 ```
-<sub>`frag:fff6d33f` · L179–181 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`partialGroupMeasure`](#frag-cf4bff32)</sub>
+<sub>`frag:fff6d33f` · L179–181 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`partialGroupMeasure`](#frag-cf4bff32), [`PlaceData`](02-PlaceData.md#frag-bd9f0c39)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -361,7 +363,7 @@ functions on G^(l) that are left invariant under U ∩ G^(l). -/
 @[simp]
 abbrev quotientMeasureFrom (l : ℕ) : Measure T.G := descConv F.floorMeasure l (𝔰.ϱ + 2 - l)
 ```
-<sub>`frag:00e79447` · L184–187 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999), [`floorMeasure`](#frag-80754357)</sub>
+<sub>`frag:00e79447` · L184–187 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999), [`floorMeasure`](#frag-80754357), [`PlaceData`](02-PlaceData.md#frag-bd9f0c39)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -384,7 +386,7 @@ TODO(agent): one line saying what this block is.
 `partialUnitriangularGroup j`. -/
 def IsNear (j : ℕ) (g : T.G) : Prop := ∃ ξ ∈ T.partialUnitriangularGroup j, ξ * g ∈ F.boxSet
 ```
-<sub>`frag:51541658` · L190–192 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`_root_.New.Shape.Form.partialUnitriangularGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/12-_root_.New.Shape.Form.partialUnitriangularGroup.md#frag-d0c7de2c)</sub>
+<sub>`frag:51541658` · L190–192 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`_root_.New.Shape.Form.partialUnitriangularGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/12-_root_.New.Shape.Form.partialUnitriangularGroup.md#frag-d0c7de2c), [`PlaceData`](02-PlaceData.md#frag-bd9f0c39)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -407,7 +409,7 @@ TODO(agent): one line saying what this block is.
 solved. -/
 abbrev blockRank (_ : PlaceData ι T m) : ℕ := 2 * m + 2
 ```
-<sub>`frag:f156b292` · L195–197 · uses [`PlaceData`](02-PlaceData.md#frag-bd9f0c39)</sub>
+<sub>`frag:f156b292` · L195–197 · uses [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -430,7 +432,7 @@ TODO(agent): one line saying what this block is.
 vectors span the space X'. -/
 abbrev FreeIndex : Type := Fin (card ι - 2 * F.blockRank)
 ```
-<sub>`frag:d143947c` · L200–202 · uses [`blockRank`](#frag-f156b292)</sub>
+<sub>`frag:d143947c` · L200–202 · uses [`blockRank`](#frag-f156b292), [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -454,7 +456,7 @@ orthonormal basis vectors in a fixed numbering of ι. -/
 def freeIndex (i : F.FreeIndex) : ι :=
   (equivFin ι).symm (i.castLE (Nat.sub_le (card ι) (2 * F.blockRank)))
 ```
-<sub>`frag:a92174d5` · L205–208 · uses [`FreeIndex`](#frag-d143947c), [`blockRank`](#frag-f156b292)</sub>
+<sub>`frag:a92174d5` · L205–208 · uses [`FreeIndex`](#frag-d143947c), [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`blockRank`](#frag-f156b292)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -478,7 +480,7 @@ y, we write y_X for the vector of the products of these columns with y. -/
 abbrev orthonormalPart : Matrix 𝔰.BesselIndex F.FreeIndex A :=
   fromRows 0 ((F.basisMatrix.toCols₂.toCols₂.toCols₁.submatrix id F.freeIndex).fromRows 0)
 ```
-<sub>`frag:52a5555e` · L211–214 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`FreeIndex`](#frag-d143947c), [`freeIndex`](#frag-a92174d5)</sub>
+<sub>`frag:52a5555e` · L211–214 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FreeIndex`](#frag-d143947c), [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`freeIndex`](#frag-a92174d5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

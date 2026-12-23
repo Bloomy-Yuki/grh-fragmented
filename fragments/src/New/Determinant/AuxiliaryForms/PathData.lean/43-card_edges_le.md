@@ -39,7 +39,8 @@ content_hash: 1b9602c89d4b
 - [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
 - [`edges`](39-columnEdge-and-3-more.md#frag-81ae9134)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`card_tuplesOn_edges_le`](45-card_tuplesOn_edges_le.md#frag-a46e3c3c)
 <!-- /frag:links -->
 
 <a id="frag-39ad020f"></a>

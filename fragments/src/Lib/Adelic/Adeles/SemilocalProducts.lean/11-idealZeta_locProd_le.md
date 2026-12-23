@@ -38,6 +38,7 @@ content_hash: 6476b8509c89
 **Depends on:**
 - [`idealZeta`](../../../SiegelWeil/Mass.lean/09-idealZeta.md#frag-286c357b) · `src/Lib/SiegelWeil/Mass.lean`
 - [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`evalPlaces`](03-evalPlaces.md#frag-a4aeee50)
 - [`mem_Ô_iff`, `locProd_O_eq_map_evalPlaces`](09-mem_integralOff-and-7-more.md#frag-fce3fe28)
@@ -63,7 +64,7 @@ of the completions `E_w` over the places `w` in `S`. The ideal zeta sum `∑ [R 
 of `LocProd S` as for the integral finite adeles `R = Ô E`. -/
 lemma idealZeta_locProd_le (μ : ℕ) : idealZeta (O : Subring (LocProd S)) μ ≤ idealZeta (Ô E) μ := by
 ```
-<sub>`frag:01ced662` · L255–261 · uses [`idealZeta`](../../../SiegelWeil/Mass.lean/09-idealZeta.md#frag-286c357b), [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`Ô`](../Basic.lean/12-O.md#frag-dfbdf214)</sub>
+<sub>`frag:01ced662` · L255–261 · uses [`idealZeta`](../../../SiegelWeil/Mass.lean/09-idealZeta.md#frag-286c357b), [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ô`](../Basic.lean/12-O.md#frag-dfbdf214)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
       (Subtype.map_injective _ (Ideal.comap_injective_of_surjective f hf))
       fun I ↦ (I.val.cardQuot : ℝ≥0∞)⁻¹ ^ μ
 ```
-<sub>`frag:86ecf4be` · L263–278 · uses [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`Ô`](../Basic.lean/12-O.md#frag-dfbdf214), [`evalPlaces`](03-evalPlaces.md#frag-a4aeee50), [`mem_Ô_iff`](09-mem_integralOff-and-7-more.md#frag-fce3fe28), [`locProd_O_eq_map_evalPlaces`](09-mem_integralOff-and-7-more.md#frag-1d9683ba), [`idealZeta`](../../../SiegelWeil/Mass.lean/09-idealZeta.md#frag-286c357b)</sub>
+<sub>`frag:86ecf4be` · L263–278 · uses [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ô`](../Basic.lean/12-O.md#frag-dfbdf214), [`evalPlaces`](03-evalPlaces.md#frag-a4aeee50), [`mem_Ô_iff`](09-mem_integralOff-and-7-more.md#frag-fce3fe28), [`locProd_O_eq_map_evalPlaces`](09-mem_integralOff-and-7-more.md#frag-1d9683ba), [`idealZeta`](../../../SiegelWeil/Mass.lean/09-idealZeta.md#frag-286c357b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

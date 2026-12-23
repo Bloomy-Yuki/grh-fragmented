@@ -36,7 +36,11 @@ content_hash: f2bfa08c2805
 **Source:** [`src/New/Spanning/Unfolding/TermStructure.lean` L140–154](../../../../../../src/New/Spanning/Unfolding/TermStructure.lean#L140-L154) · **File overview:** [TermStructure.lean](README.md)
 
 **Depends on:**
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`framePerp`, `frameSum`](03-frameSum-and-4-more.md#frag-724c3302)
+- [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`framePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-37062abc) · `src/New/Spanning/Bessel/Basic.lean`
 - [`colSpan_framePair`](06-mem_linkedX0-and-1-more.md#frag-26eefb5f)
@@ -60,7 +64,7 @@ each vector of `frameSum γ = A⁺ + γ A⁺` vanishes. Here `A⁺ = ⟨e_1, …
 lemma mem_framePerp_iff_orthogonal :
     y ∈ framePerp γ ↔ ∀ w ∈ frameSum γ, star w ⬝ᵥ S.ratGram *ᵥ y = 0 := by
 ```
-<sub>`frag:fa7b7255` · L140–143 · uses [`framePerp`](03-frameSum-and-4-more.md#frag-724c3302), [`frameSum`](03-frameSum-and-4-more.md#frag-01d07990), [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7)</sub>
+<sub>`frag:fa7b7255` · L140–143 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`framePerp`](03-frameSum-and-4-more.md#frag-724c3302), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`frameSum`](03-frameSum-and-4-more.md#frag-01d07990), [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +94,7 @@ TODO(agent): one line saying what this block is.
   · rw [dotProduct_comm, ← star_star c, ← h_form]
     exact hy _ ⟨star c, rfl⟩
 ```
-<sub>`frag:08e608cb` · L145–154 · uses [`framePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-37062abc), [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`colSpan_framePair`](06-mem_linkedX0-and-1-more.md#frag-26eefb5f), [`framePerp`](03-frameSum-and-4-more.md#frag-724c3302)</sub>
+<sub>`frag:08e608cb` · L145–154 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`framePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-37062abc), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`colSpan_framePair`](06-mem_linkedX0-and-1-more.md#frag-26eefb5f), [`framePerp`](03-frameSum-and-4-more.md#frag-724c3302)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

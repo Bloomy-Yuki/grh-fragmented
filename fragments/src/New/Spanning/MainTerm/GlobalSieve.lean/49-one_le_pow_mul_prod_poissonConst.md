@@ -38,6 +38,8 @@ content_hash: 9417dc7ac6f1
 
 **Depends on:**
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`poissonConst`](22-GlobalHead-and-6-more.md#frag-b018be9f)
 - [`rootDiscr_pos`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/05-finrank_eq_two_mul_card_infinitePlace-and-3-more.md#frag-4becf115) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
@@ -64,7 +66,7 @@ TODO(agent): one line saying what this block is.
 lemma one_le_pow_mul_prod_poissonConst [S.IsAdmissible] {i : ℕ} (hi : i ≤ 𝔰.ϱ) :
     1 ≤ S.b ^ (100 * 𝔰.n ^ 2 * numInfPlaces E) * ∏ a ∈ range i, S.poissonConst a := by
 ```
-<sub>`frag:4f748e22` · L1161–1164 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`poissonConst`](22-GlobalHead-and-6-more.md#frag-b018be9f)</sub>
+<sub>`frag:4f748e22` · L1161–1164 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`poissonConst`](22-GlobalHead-and-6-more.md#frag-b018be9f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +103,7 @@ TODO(agent): one line saying what this block is.
       grw [volÔ_eq, scale_le, half_le_self (by bound), S.rootDiscr_le_b]
       exacts [(S.frameScaleSq_pos _ _).le, prod_pos fun v _ ↦ pow_pos (S.frameScaleSq_pos v _) 2]
 ```
-<sub>`frag:57ef0d0e` · L1166–1182 · uses [`rootDiscr_pos`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/05-finrank_eq_two_mul_card_infinitePlace-and-3-more.md#frag-4becf115), [`frameScaleSq`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013), [`frameScaleSq_le_realM_pow`](33-frameScaleSq_le_realM_pow.md#frag-23be1c98), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`poissonConst`](22-GlobalHead-and-6-more.md#frag-b018be9f), [`volÔ_eq`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/12-volO-_eq.md#frag-77de2153), [`frameScaleSq_pos`](../../Unfolding/Setup.lean/09-basisScale_besselFrame-and-5-more.md#frag-610ef8e4)</sub>
+<sub>`frag:57ef0d0e` · L1166–1182 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`rootDiscr_pos`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/05-finrank_eq_two_mul_card_infinitePlace-and-3-more.md#frag-4becf115), [`frameScaleSq`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013), [`frameScaleSq_le_realM_pow`](33-frameScaleSq_le_realM_pow.md#frag-23be1c98), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`poissonConst`](22-GlobalHead-and-6-more.md#frag-b018be9f), [`volÔ_eq`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/12-volO-_eq.md#frag-77de2153) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

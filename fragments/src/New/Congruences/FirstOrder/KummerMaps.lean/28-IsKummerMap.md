@@ -43,6 +43,7 @@ content_hash: 3f59d054b7d9
 - [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9)
 - [`toGalPlus`](04-toGalPlus.md#frag-eb5ff756)
 - [`ofZMod`](../../../../Lib/General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
+- [`relations`](../../../../Lib/ClassField/GreenbergWiles/Relations.lean/06-relations.md#frag-68488549) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
 
 **Used by:**
 - [`IsKummerMap.hasKummerType`](32-IsKummerMap.hasKummerType.md#frag-7d509434)
@@ -83,7 +84,7 @@ def IsKummerMap [Finite I] {x : I → FrobeniusDatum E} (hx : ∀ i : I, IsNuSpl
 
 end Kummer
 ```
-<sub>`frag:00df526d` · L456–473 · uses [`FrobeniusDatum`](../../../../Lib/GaloisRep/Main/Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6), [`IsNuSplitPlace`](02-IsNuSplitPlace-and-1-more.md#frag-a6e2d849), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9), [`toGalPlus`](04-toGalPlus.md#frag-eb5ff756), [`ofZMod`](../../../../Lib/General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b)</sub>
+<sub>`frag:00df526d` · L456–473 · uses [`FrobeniusDatum`](../../../../Lib/GaloisRep/Main/Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6), [`IsNuSplitPlace`](02-IsNuSplitPlace-and-1-more.md#frag-a6e2d849), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9), [`toGalPlus`](04-toGalPlus.md#frag-eb5ff756), [`ofZMod`](../../../../Lib/General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b), [`relations`](../../../../Lib/ClassField/GreenbergWiles/Relations.lean/06-relations.md#frag-68488549)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

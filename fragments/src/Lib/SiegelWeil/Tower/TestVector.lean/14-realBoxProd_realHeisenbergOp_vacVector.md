@@ -40,9 +40,11 @@ content_hash: 4b9e6564ecee
 - [`realBoxProd`](../../../Weil/Fock/Basic.lean/30-realBoxProd.md#frag-3e8ce089) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realHeisenbergOp`, `vacVector`](../../../Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-3aeb96c5) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realCoordSum`](../../../Weil/Fock/Basic.lean/17-realCoordSum.md#frag-a9794400) · `src/Lib/Weil/Fock/Basic.lean`
+- [`heisenbergOp`](../../../Weil/Construction/HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`vacElem`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`OrthogonalSum.tmul_vacElem`](../../../Weil/Construction/WeilOperators.lean/30-OrthogonalSum.tmul_vacElem.md#frag-a6e87acd) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`OrthogonalSum.heisenbergOp_tmul`](../../../Weil/Construction/WeilOperators.lean/31-OrthogonalSum.heisenbergOp_tmul-and-1-more.md#frag-a206826a) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`OrthogonalSum.tmul`](../../../Weil/Construction/WeilOperators.lean/22-Rep.left-and-2-more.md#frag-e3e39053) · `src/Lib/Weil/Construction/WeilOperators.lean`
 
 **Used by:**
 - [`slice_polyVector_apply`](15-slice_polyVector_apply.md#frag-b77cfe1f)
@@ -69,7 +71,7 @@ lemma realBoxProd_realHeisenbergOp_vacVector {ι ι₁ ι₂ : Type} [Fintype ι
     heisenbergOp ((realCoordSum he).equiv (y, 0)) vacElem
   simp [← OrthogonalSum.tmul_vacElem (realCoordSum he), OrthogonalSum.heisenbergOp_tmul]
 ```
-<sub>`frag:1fd80c29` · L221–231 · uses [`realBoxProd`](../../../Weil/Fock/Basic.lean/30-realBoxProd.md#frag-3e8ce089), [`realHeisenbergOp`](../../../Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-3aeb96c5), [`vacVector`](../../../Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e), [`realCoordSum`](../../../Weil/Fock/Basic.lean/17-realCoordSum.md#frag-a9794400), [`vacElem`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`OrthogonalSum.tmul_vacElem`](../../../Weil/Construction/WeilOperators.lean/30-OrthogonalSum.tmul_vacElem.md#frag-a6e87acd), [`OrthogonalSum.heisenbergOp_tmul`](../../../Weil/Construction/WeilOperators.lean/31-OrthogonalSum.heisenbergOp_tmul-and-1-more.md#frag-a206826a)</sub>
+<sub>`frag:1fd80c29` · L221–231 · uses [`realBoxProd`](../../../Weil/Fock/Basic.lean/30-realBoxProd.md#frag-3e8ce089), [`realHeisenbergOp`](../../../Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-3aeb96c5), [`vacVector`](../../../Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e), [`realCoordSum`](../../../Weil/Fock/Basic.lean/17-realCoordSum.md#frag-a9794400), [`heisenbergOp`](../../../Weil/Construction/HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae), [`vacElem`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`OrthogonalSum.tmul_vacElem`](../../../Weil/Construction/WeilOperators.lean/30-OrthogonalSum.tmul_vacElem.md#frag-a6e87acd), [`OrthogonalSum.heisenbergOp_tmul`](../../../Weil/Construction/WeilOperators.lean/31-OrthogonalSum.heisenbergOp_tmul-and-1-more.md#frag-a206826a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

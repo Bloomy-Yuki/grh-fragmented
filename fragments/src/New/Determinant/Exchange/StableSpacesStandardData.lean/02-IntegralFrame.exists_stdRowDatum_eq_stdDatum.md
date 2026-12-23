@@ -45,9 +45,12 @@ content_hash: cc335f57c1f0
 - [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`isPrimitiveMatrix_iff_int_and_unit_det`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/03-isPrimitiveMatrix_iff_int_and_unit_det.md#frag-6e92a773) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 - [`norm_eq_one`](../../../../Lib/Weil/TameGaussSum.lean/03-norm_eq_one.md#frag-7d130ace) · `src/Lib/Weil/TameGaussSum.lean`
+- [`TameLocalChar`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/19-TameLocalChar.md#frag-1c59e55b) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`invOnUnits_eq_mul_of_unit`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/06-invOnUnits_eq_mul_of_unit.md#frag-d6a912a2) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`hasIntegrableTerms_and_centreCoeff_thetaLarge_eq_zero`](../LargeTriple.lean/33-hasIntegrableTerms_and_centreCoeff_thetaLarge_eq_zero.md#frag-9ae24c7e) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`exists_centreCoeff_eq_mul_of_isPeriodIdentity`](../LargeTriple.lean/35-exists_centreCoeff_eq_mul_of_isPeriodIdentity.md#frag-dfba0cd9) · `src/New/Determinant/Exchange/LargeTriple.lean`
 <!-- /frag:links -->
 
 <a id="frag-fd15ed95"></a>
@@ -106,7 +109,7 @@ TODO(agent): one line saying what this block is.
     rw [invOnUnits_eq_mul_of_unit h_unit]
     simp [P, hL'K, hL'I, hL'L, ↓fromRows_mul_fromCols, ← det_mul, ← submatrix_mul]
 ```
-<sub>`frag:9efa8800` · L65–82 · uses [`IntegralFrame.blockRelations`](../../../../Lib/Weil/TameGaussSum.lean/10-IntegralFrame.blockRelations.md#frag-e9977ffe), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`IsIntegralUnit`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-9d5f0150), [`isPrimitiveMatrix_iff_int_and_unit_det`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/03-isPrimitiveMatrix_iff_int_and_unit_det.md#frag-6e92a773), [`norm_eq_one`](../../../../Lib/Weil/TameGaussSum.lean/03-norm_eq_one.md#frag-7d130ace), [`invOnUnits_eq_mul_of_unit`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/06-invOnUnits_eq_mul_of_unit.md#frag-d6a912a2)</sub>
+<sub>`frag:9efa8800` · L65–82 · uses [`IntegralFrame.blockRelations`](../../../../Lib/Weil/TameGaussSum.lean/10-IntegralFrame.blockRelations.md#frag-e9977ffe), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`IsIntegralUnit`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-9d5f0150), [`isPrimitiveMatrix_iff_int_and_unit_det`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/03-isPrimitiveMatrix_iff_int_and_unit_det.md#frag-6e92a773), [`norm_eq_one`](../../../../Lib/Weil/TameGaussSum.lean/03-norm_eq_one.md#frag-7d130ace), [`TameLocalChar`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/19-TameLocalChar.md#frag-1c59e55b), [`invOnUnits_eq_mul_of_unit`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/06-invOnUnits_eq_mul_of_unit.md#frag-d6a912a2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

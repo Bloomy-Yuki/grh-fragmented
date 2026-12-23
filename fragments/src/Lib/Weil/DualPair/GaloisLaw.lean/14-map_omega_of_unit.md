@@ -39,9 +39,10 @@ content_hash: d14f7e60c1ef
 **Depends on:**
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Space.ScalesTranslations`](10-Space.ScalesTranslations.md#frag-838df216)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝒮`, `ω`, `vacElem`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
-- [`ω`, `vacElem`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`multiplierRatio`](02-multiplierRatio.md#frag-33c0e639)
 - [`exists_map_vacElem_of_unit`](13-exists_map_vacElem_of_unit.md#frag-5d2a156f)
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -75,7 +76,7 @@ lemma map_omega_of_unit {a : (Ô E)ˣ} (hL : V.ScalesTranslations σ a.val.val L
     (hf : f ∈ V.finitePart) :
     L (V.ω (1, g) f) = multiplierRatio σ g • V.ω (1, g) (L f) := by
 ```
-<sub>`frag:19b564a6` · L297–302 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`Space.ScalesTranslations`](10-Space.ScalesTranslations.md#frag-838df216), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`multiplierRatio`](02-multiplierRatio.md#frag-33c0e639)</sub>
+<sub>`frag:19b564a6` · L297–302 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`Space.ScalesTranslations`](10-Space.ScalesTranslations.md#frag-838df216), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`multiplierRatio`](02-multiplierRatio.md#frag-33c0e639)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +124,7 @@ TODO(agent): one line saying what this block is.
   | add x y _ _ hx hy => simp [hx, hy]
   | smul r x _ hx => simp [hx, smul_comm (σ r)]
 ```
-<sub>`frag:56a2fa32` · L304–331 · uses [`exists_map_vacElem_of_unit`](13-exists_map_vacElem_of_unit.md#frag-5d2a156f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.stdLattice`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`isCompact_stdLattice`](../../Construction/FiniteMultiplier.lean/14-isOpen_stdLattice-and-2-more.md#frag-12081fa0), [`isOpen_stdLattice`](../../Construction/FiniteMultiplier.lean/14-isOpen_stdLattice-and-2-more.md#frag-c497f194), [`finHeisenbergOp`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`vacElem`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`map_finHeisenbergOp`](11-map_finHeisenbergOp.md#frag-2a469c20) +8 more</sub>
+<sub>`frag:56a2fa32` · L304–331 · uses [`exists_map_vacElem_of_unit`](13-exists_map_vacElem_of_unit.md#frag-5d2a156f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.stdLattice`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`isCompact_stdLattice`](../../Construction/FiniteMultiplier.lean/14-isOpen_stdLattice-and-2-more.md#frag-12081fa0), [`isOpen_stdLattice`](../../Construction/FiniteMultiplier.lean/14-isOpen_stdLattice-and-2-more.md#frag-c497f194), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`finHeisenbergOp`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

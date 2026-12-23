@@ -38,16 +38,21 @@ content_hash: 8cb7370d05eb
 **Source:** [`src/Lib/Shimura/ComplexTheta/DimensionFormula.lean` L592–611](../../../../../../src/Lib/Shimura/ComplexTheta/DimensionFormula.lean#L592-L611) · **File overview:** [DimensionFormula.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert.finite_thetaSpace`](16-IsAppellHumbert.finite_thetaSpace.md#frag-42f59861)
+- [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert.relIndex_dualLattice_eq_finrank_end`](19-IsAppellHumbert.relIndex_dualLattice_eq_finrank_end.md#frag-db815e23)
 - [`IsAppellHumbert.thetaShiftEnd`](../AppellHumbertData.lean/30-IsAppellHumbert.thetaShiftEnd.md#frag-3c1ebfce) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert.span_range_thetaShiftEnd_eq_top`](20-IsAppellHumbert.span_range_thetaShiftEnd_eq_top.md#frag-64a27a13)
 - [`IsAppellHumbert.finrank_thetaSpace_pos`](17-IsAppellHumbert.finrank_thetaSpace_pos.md#frag-1b57f222)
 
 **Used by:**
+- [`IsAppellHumbert.finrank_thetaSpace_nsmul`](../../../CM/Sigma/Basic.lean/12-IsAppellHumbert.finrank_thetaSpace_nsmul.md#frag-99768220) · `src/Lib/CM/Sigma/Basic.lean`
 - [`IsAppellHumbert.exists_nsmul_mem_of_mem_dualLattice`](24-IsAppellHumbert.exists_nsmul_mem_of_mem_dualLattice.md#frag-29c4cb84)
 - [`IsAppellHumbert.sum_shift_mul_shift`](../../ThetaNormality/NormalGeneration.lean/03-IsAppellHumbert.sum_shift_mul_shift.md#frag-34ac0a56) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 - [`IsAppellHumbert.exists_proportional_orbit_lattice`](../../ThetaNormality/NormalGeneration.lean/05-IsAppellHumbert.exists_proportional_orbit_lattice.md#frag-5a74caf0) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`isCutOutAt_reduction`](../../ThetaNormality/RiemannRelation.lean/17-isCutOutAt_reduction.md#frag-7b5c1387) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
+- [`finrank_thetaSpace_realLattice`](../../../Weil/Construction/ThetaDictionary.lean/40-finrank_thetaSpace_realLattice.md#frag-8d6c1eba) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
 <!-- /frag:links -->
 
 <a id="frag-0d7471ab"></a>
@@ -68,7 +73,7 @@ lemma IsAppellHumbert.finrank_thetaSpace_sq :
   have := hB.finite_thetaSpace
   simp [hB.relIndex_dualLattice_eq_finrank_end, sq, finrank_linearMap]
 ```
-<sub>`frag:0d7471ab` · L592–599 · uses [`IsAppellHumbert.finite_thetaSpace`](16-IsAppellHumbert.finite_thetaSpace.md#frag-42f59861), [`IsAppellHumbert.relIndex_dualLattice_eq_finrank_end`](19-IsAppellHumbert.relIndex_dualLattice_eq_finrank_end.md#frag-db815e23)</sub>
+<sub>`frag:0d7471ab` · L592–599 · uses [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert.finite_thetaSpace`](16-IsAppellHumbert.finite_thetaSpace.md#frag-42f59861), [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`IsAppellHumbert.relIndex_dualLattice_eq_finrank_end`](19-IsAppellHumbert.relIndex_dualLattice_eq_finrank_end.md#frag-db815e23)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +103,7 @@ lemma IsAppellHumbert.finrank_sq_eq_relIndex :
     0 < finrank ℂ (B.thetaSpace χ) :=
   ⟨hB.span_range_thetaShiftEnd_eq_top, hB.finrank_thetaSpace_sq, hB.finrank_thetaSpace_pos⟩
 ```
-<sub>`frag:950a0165` · L602–611 · uses [`IsAppellHumbert.thetaShiftEnd`](../AppellHumbertData.lean/30-IsAppellHumbert.thetaShiftEnd.md#frag-3c1ebfce), [`IsAppellHumbert.span_range_thetaShiftEnd_eq_top`](20-IsAppellHumbert.span_range_thetaShiftEnd_eq_top.md#frag-64a27a13), [`IsAppellHumbert.finrank_thetaSpace_sq`](#frag-0d7471ab), [`IsAppellHumbert.finrank_thetaSpace_pos`](17-IsAppellHumbert.finrank_thetaSpace_pos.md#frag-1b57f222)</sub>
+<sub>`frag:950a0165` · L602–611 · uses [`IsAppellHumbert.thetaShiftEnd`](../AppellHumbertData.lean/30-IsAppellHumbert.thetaShiftEnd.md#frag-3c1ebfce), [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert.span_range_thetaShiftEnd_eq_top`](20-IsAppellHumbert.span_range_thetaShiftEnd_eq_top.md#frag-64a27a13), [`IsAppellHumbert.finrank_thetaSpace_sq`](#frag-0d7471ab), [`IsAppellHumbert.finrank_thetaSpace_pos`](17-IsAppellHumbert.finrank_thetaSpace_pos.md#frag-1b57f222)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

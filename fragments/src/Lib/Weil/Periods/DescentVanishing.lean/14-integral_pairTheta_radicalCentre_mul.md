@@ -38,12 +38,18 @@ content_hash: 891517fa6219
 
 **Depends on:**
 - [`HasIntegrableTerms`, `thetaTerm`](../../DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-1a76f42d) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
-- [`𝔸`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝔸`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`pairTheta`](../../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`radicalCentre`](../../../Adelic/Witt/IwasawaDecomposition.lean/13-radicalCentre.md#frag-93fa8b64) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`stdAddChar`](../../../Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
+- [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`hasSum_thetaTerm`](11-radicalCentre_apply-and-1-more.md#frag-0d53f3e4)
 - [`thetaTerm_radicalCentre_mul`](12-thetaTerm_radicalCentre_mul.md#frag-ec4e26a3)
 - [`New.hasSum_integral_of_lintegral_tsum_lt_top`](../../../Adelic/QuotientMeasure/IwasawaUnfolding.lean/05-New.hasSum_integral_of_lintegral_tsum_lt_top.md#frag-0a2d2992) · `src/Lib/Adelic/QuotientMeasure/IwasawaUnfolding.lean`
@@ -71,7 +77,7 @@ lemma integral_pairTheta_radicalCentre_mul (h_int : D.HasIntegrableTerms V a b f
       ∑' x : Matrix m p E, stdAddChar E ((-H.j • (xᴴ * V.J * x)).map toAdele * z).trace *
         ∫ h : G E t, D.thetaTerm V a b f g x h * y h ∂V.quotMeasure := by
 ```
-<sub>`frag:ddf8c388` · L256–264 · uses [`HasIntegrableTerms`](../../DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-1a76f42d), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`pairTheta`](../../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0), [`radicalCentre`](../../../Adelic/Witt/IwasawaDecomposition.lean/13-radicalCentre.md#frag-93fa8b64), [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`stdAddChar`](../../../Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) +1 more</sub>
+<sub>`frag:ddf8c388` · L256–264 · uses [`HasIntegrableTerms`](../../DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-1a76f42d), [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +110,7 @@ TODO(agent): one line saying what this block is.
       fun x ↦ .const_mul (by fun_prop [thetaTerm]) (χ x)).tsum_eq
   simp_rw [h_expand, ← h_swap, integral_const_mul, χ]
 ```
-<sub>`frag:5d1759a0` · L266–278 · uses [`stdAddChar`](../../../Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`pairTheta`](../../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0), [`radicalCentre`](../../../Adelic/Witt/IwasawaDecomposition.lean/13-radicalCentre.md#frag-93fa8b64), [`thetaTerm`](../../DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-cc943f5b), [`hasSum_thetaTerm`](11-radicalCentre_apply-and-1-more.md#frag-0d53f3e4), [`thetaTerm_radicalCentre_mul`](12-thetaTerm_radicalCentre_mul.md#frag-ec4e26a3) +2 more</sub>
+<sub>`frag:5d1759a0` · L266–278 · uses [`stdAddChar`](../../../Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801), [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`pairTheta`](../../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

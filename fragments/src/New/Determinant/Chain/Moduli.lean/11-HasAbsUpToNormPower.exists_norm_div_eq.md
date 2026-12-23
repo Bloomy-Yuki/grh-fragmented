@@ -38,11 +38,14 @@ content_hash: 38fda45ddf7c
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`HasAbsUpToNormPower`](07-HasAbsUpToNormPower.md#frag-e4c02c0c)
 - [`toAutChar_one_and_toTwist_one_and_Q_one`](../../Twist/FitTwists.lean/02-Twist.toAutChar_one-and-3-more.md#frag-c31547c7) · `src/New/Determinant/Twist/FitTwists.lean`
 
 **Used by:**
 - [`HasAbsUpToNormPower.exists_norm_div_eq_mul_prod_quotientRatio`](../NormOfChain.lean/12-HasAbsUpToNormPower.exists_norm_div_eq_mul_prod_quotientRati.md#frag-555059d1) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`exists_span_isAuxiliaryForm_eq_top`](../../Twist/LongForms.lean/03-exists_span_isAuxiliaryForm_eq_top.md#frag-d8c5f710) · `src/New/Determinant/Twist/LongForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-ebe75b66"></a>
@@ -64,7 +67,7 @@ lemma HasAbsUpToNormPower.exists_norm_div_eq {c : D.MFoldTwist → ℂ} {f : D.M
     (hc : c 1 ≠ 0) :
     ∃ e : ℤ, ∀ ϑ : D.MFoldTwist, ‖c ϑ / c 1‖ = (ϑ.normQ : ℝ) ^ (e / 2 : ℝ) * f ϑ := by
 ```
-<sub>`frag:ebe75b66` · L199–207 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`HasAbsUpToNormPower`](07-HasAbsUpToNormPower.md#frag-e4c02c0c)</sub>
+<sub>`frag:ebe75b66` · L199–207 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`HasAbsUpToNormPower`](07-HasAbsUpToNormPower.md#frag-e4c02c0c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

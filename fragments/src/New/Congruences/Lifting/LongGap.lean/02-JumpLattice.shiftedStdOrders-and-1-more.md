@@ -40,6 +40,10 @@ content_hash: 2a932576f6cf
 **Depends on:**
 - [`stdOrders`, `Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-4e016f40) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`stdOrdersPart`](../ExponentLattices.lean/14-stdOrdersPart.md#frag-6e9a6afa) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`invariantsMod`](../ExponentLattices.lean/52-instance-Module-Z_-p-L.kisinLoc-and-2-more.md#frag-c6991373) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`withOrders`](../ExponentLattices.lean/13-withOrders.md#frag-d076e758) · `src/New/Congruences/Lifting/ExponentLattices.lean`
@@ -99,7 +103,7 @@ noncomputable def JumpLattice.constantsModE (l : ℕ) (A : ℕ) (i : k.Letter) :
   (L.stdOrdersPart l i).restrictScalars ℤ_[p] ⊓
     invariantsMod (withOrders i (shiftedStdOrders l fun _ : ℤ ↦ A))
 ```
-<sub>`frag:1b31f388` · L68–77 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`stdOrdersPart`](../ExponentLattices.lean/14-stdOrdersPart.md#frag-6e9a6afa), [`invariantsMod`](../ExponentLattices.lean/52-instance-Module-Z_-p-L.kisinLoc-and-2-more.md#frag-c6991373), [`withOrders`](../ExponentLattices.lean/13-withOrders.md#frag-d076e758)</sub>
+<sub>`frag:1b31f388` · L68–77 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`stdOrdersPart`](../ExponentLattices.lean/14-stdOrdersPart.md#frag-6e9a6afa), [`invariantsMod`](../ExponentLattices.lean/52-instance-Module-Z_-p-L.kisinLoc-and-2-more.md#frag-c6991373) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

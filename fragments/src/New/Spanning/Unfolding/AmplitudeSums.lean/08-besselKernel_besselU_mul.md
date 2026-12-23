@@ -37,8 +37,11 @@ content_hash: 95ed5fc867ae
 
 **Depends on:**
 - [`ratMiddle`, `G`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`besselKernel`](../Setup.lean/17-besselFn-and-3-more.md#frag-3b23b64f) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76) · `src/New/Spanning/Bessel/Basic.lean`
 - [`ratToInf`, `ratToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`unipotentChar`](../Setup.lean/33-ideleM-and-4-more.md#frag-7a11114f) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`besselFn_ratToInf_mul`](../BesselLevelStructure.lean/17-besselFn_ratToInf_mul.md#frag-2c051474) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
@@ -69,7 +72,7 @@ lemma besselKernel_besselU_mul {u u' : (S.ratMiddle E).G} (hu : u ∈ besselU) (
       ((S.unipotentChar (S.ratToFin u))⁻¹ * S.unipotentChar (S.ratToFin u')) •
         S.besselKernel side γ y := by
 ```
-<sub>`frag:2ee3361a` · L138–147 · uses [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselKernel`](../Setup.lean/17-besselFn-and-3-more.md#frag-3b23b64f), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`unipotentChar`](../Setup.lean/33-ideleM-and-4-more.md#frag-7a11114f), [`ratToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732)</sub>
+<sub>`frag:2ee3361a` · L138–147 · uses [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselKernel`](../Setup.lean/17-besselFn-and-3-more.md#frag-3b23b64f), [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +104,7 @@ TODO(agent): one line saying what this block is.
   simp [h_conj]
   ring
 ```
-<sub>`frag:b69c4a77` · L149–160 · uses [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`unipotentChar`](../Setup.lean/33-ideleM-and-4-more.md#frag-7a11114f), [`ratToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732), [`besselKernel`](../Setup.lean/17-besselFn-and-3-more.md#frag-3b23b64f), [`besselFn_ratToInf_mul`](../BesselLevelStructure.lean/17-besselFn_ratToInf_mul.md#frag-2c051474)</sub>
+<sub>`frag:b69c4a77` · L149–160 · uses [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`unipotentChar`](../Setup.lean/33-ideleM-and-4-more.md#frag-7a11114f), [`ratToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732), [`besselKernel`](../Setup.lean/17-besselFn-and-3-more.md#frag-3b23b64f), [`besselFn_ratToInf_mul`](../BesselLevelStructure.lean/17-besselFn_ratToInf_mul.md#frag-2c051474)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

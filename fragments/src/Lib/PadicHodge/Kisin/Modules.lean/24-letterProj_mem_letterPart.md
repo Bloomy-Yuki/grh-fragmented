@@ -38,13 +38,18 @@ content_hash: ff7ccf4c7897
 
 **Depends on:**
 - [`letterProj`, `letterPart`, `letterOp`](13-kisinModule-and-9-more.md#frag-8951ef17)
+- [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7)
+- [`Coeffs`](06-Coeffs.md#frag-44653798)
 - [`Letter`](05-Letter-and-5-more.md#frag-4adbc929)
 - [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4)
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`induction`](../../ArtinSchreierSequence.lean/09-induction-and-2-more.md#frag-9f332f02) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 
 **Used by:**
 - [`exists_span_formsOfType_mod_pred`](42-exists_span_formsOfType_mod_pred.md#frag-aa73e5ea)
 - [`letterProj_mem_withOrders`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/18-letterProj_mem_withOrders.md#frag-7ece034e) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`aeval_tameMultiplier_pow_mul_mem_liftIdeal`](../../../../New/Congruences/Lifting/TameCharts.lean/08-aeval_tameMultiplier_pow_mul_mem_liftIdeal.md#frag-493b576a) · `src/New/Congruences/Lifting/TameCharts.lean`
 <!-- /frag:links -->
 
 <a id="frag-0748b9b6"></a>
@@ -59,7 +64,7 @@ TODO(agent): one line saying what this block is.
 /-- The projector to the letter i takes values in the part at the letter i. -/
 lemma letterProj_mem_letterPart : L.letterProj i x ∈ letterPart i := by
 ```
-<sub>`frag:0748b9b6` · L518–519 · uses [`letterProj`](13-kisinModule-and-9-more.md#frag-8951ef17), [`letterPart`](13-kisinModule-and-9-more.md#frag-9dd967ff)</sub>
+<sub>`frag:0748b9b6` · L518–519 · uses [`letterProj`](13-kisinModule-and-9-more.md#frag-8951ef17), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`Letter`](05-Letter-and-5-more.md#frag-4adbc929), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`letterPart`](13-kisinModule-and-9-more.md#frag-9dd967ff)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +94,7 @@ TODO(agent): one line saying what this block is.
   change ((L.letterOp i - 1) * L.letterProj i) x = 0
   simp [letterProj, mul_geom_sum, h_order]
 ```
-<sub>`frag:aafaf8e9` · L521–530 · uses [`Letter`](05-Letter-and-5-more.md#frag-4adbc929), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`letterOp`](13-kisinModule-and-9-more.md#frag-c409250f), [`induction`](../../ArtinSchreierSequence.lean/09-induction-and-2-more.md#frag-9f332f02), [`letterProj`](13-kisinModule-and-9-more.md#frag-8951ef17)</sub>
+<sub>`frag:aafaf8e9` · L521–530 · uses [`Coeffs`](06-Coeffs.md#frag-44653798), [`Letter`](05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`letterOp`](13-kisinModule-and-9-more.md#frag-c409250f), [`induction`](../../ArtinSchreierSequence.lean/09-induction-and-2-more.md#frag-9f332f02) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

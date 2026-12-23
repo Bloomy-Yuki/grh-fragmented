@@ -38,12 +38,17 @@ content_hash: 70fa2ec9a1b7
 
 **Depends on:**
 - [`IsEquivariant`](../Equivariant.lean/22-IsEquivariant.md#frag-56c1fe8e) · `src/Lib/Weil/Periods/Equivariant.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb) · `src/Lib/Weil/Periods/Grading.lean`
 - [`stringReversal`, `nonnegMaps`, `stringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2) · `src/Lib/Weil/Periods/Grading.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`Survives`](../BesselIntegral.lean/13-Survives.md#frag-a31ae112) · `src/Lib/Weil/Periods/BesselIntegral.lean`
-- [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb) · `src/Lib/Weil/Periods/Grading.lean`
 - [`classTerm`](08-classTerm.md#frag-8941f033)
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db) · `src/Lib/Weil/Periods/Grading.lean`
 - [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb) · `src/Lib/Weil/Periods/Grading.lean`
 - [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
@@ -75,7 +80,7 @@ lemma exists_classTerm_mul_eq_of_not_survives (hW : Y.IsEquivariant W)
     ∃ (u : Y.besselGroup) (c : ℂ), ‖c‖ = 1 ∧ c ≠ 1 ∧
       ∀ r : Y.besselGroup, classTerm α Φ W w h (u * r) = c • classTerm α Φ W w h r := by
 ```
-<sub>`frag:92b8bc2f` · L242–249 · uses [`IsEquivariant`](../Equivariant.lean/22-IsEquivariant.md#frag-56c1fe8e), [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200), [`Survives`](../BesselIntegral.lean/13-Survives.md#frag-a31ae112), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`classTerm`](08-classTerm.md#frag-8941f033)</sub>
+<sub>`frag:92b8bc2f` · L242–249 · uses [`IsEquivariant`](../Equivariant.lean/22-IsEquivariant.md#frag-56c1fe8e), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +110,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨u', _, by simp [Heisenberg.norm_eq_one], div_ne_one_of_ne phase_ne,
     fun r ↦ hW.unipotent_mul_constTerm hd (u := u') u_deg wu_deg r h⟩
 ```
-<sub>`frag:e0d6d081` · L251–260 · uses [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`homBicharacter`](../../DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-791c3c51), [`stringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`unipotent_le_besselGroup`](../Grading.lean/19-unipotent_le_besselGroup.md#frag-4bb91a09) +2 more</sub>
+<sub>`frag:e0d6d081` · L251–260 · uses [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`homBicharacter`](../../DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-791c3c51), [`stringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

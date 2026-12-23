@@ -38,6 +38,7 @@ content_hash: 9403e768c563
 
 **Depends on:**
 - [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6)
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`DividedLattice`](16-DividedLattice.md#frag-3ebcc43a)
 - [`IsGlued`](26-IsGlued.md#frag-0919a024)
 - [`DividedLattice.reducedInverse`](17-DividedLattice.reducedInverse-and-1-more.md#frag-85d55352)
@@ -80,7 +81,7 @@ lemma IsGlued.indicator_eq_sum {V : DividedSplitting N m a O z}
   · -- No `Y` contributes to the sum.
     rw [sum_eq_zero fun Y _ ↦ ite_eq_right (mt (hL.mul_eq_of_isBlockNormalised x Y) hx)]
 ```
-<sub>`frag:9cd11dab` · L561–580 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`DividedLattice`](16-DividedLattice.md#frag-3ebcc43a), [`IsGlued`](26-IsGlued.md#frag-0919a024), [`DividedLattice.reducedInverse`](17-DividedLattice.reducedInverse-and-1-more.md#frag-85d55352), [`genResidue`](12-genResidue.md#frag-e006f3f8), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`congruenceGroup`](22-congruenceGroup.md#frag-a74a697f), [`IsBlockNormalised`](25-IsBlockNormalised.md#frag-c1a855ec)</sub>
+<sub>`frag:9cd11dab` · L561–580 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`DividedLattice`](16-DividedLattice.md#frag-3ebcc43a), [`IsGlued`](26-IsGlued.md#frag-0919a024), [`DividedLattice.reducedInverse`](17-DividedLattice.reducedInverse-and-1-more.md#frag-85d55352), [`genResidue`](12-genResidue.md#frag-e006f3f8), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`congruenceGroup`](22-congruenceGroup.md#frag-a74a697f) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

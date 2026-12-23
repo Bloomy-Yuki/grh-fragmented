@@ -37,10 +37,11 @@ content_hash: 6c4113050874
 
 **Depends on:**
 - [`IsUnitary`](../../Adelic/Hecke/ClassSums.lean/29-IsUnitary.md#frag-ed12ff7c) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`LocField`, `FinPlace.q`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelSpace`, `heckeCoset`](../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`localIntGL`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`heckePoly`](../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-637e9040) · `src/Lib/GaloisRep/Main/Defs.lean`
-- [`FinPlace.q`, `LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`heckeGL`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`New.Patching.HasRootChain`](02-New.Patching.HasRootChain.md#frag-ab7bdb66)
 - [`proIwahori`](../Iwahori/ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
@@ -100,7 +101,7 @@ lemma New.Patching.chain_lemma (hB : IsUnitary ρ.ρ B)
           (aeval (heckeCoset ρ.ρ proIwahori (diagGL (mulSingle 0 ϖ)))
             (((X - C (w.q ^ k : ℂ)) * R).comp (C d * X)) y) = 0 := by
 ```
-<sub>`frag:3e22e71b` · L464–485 · uses [`IsUnitary`](../../Adelic/Hecke/ClassSums.lean/29-IsUnitary.md#frag-ed12ff7c), [`levelSpace`](../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`localIntGL`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`heckePoly`](../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-637e9040), [`FinPlace.q`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`heckeGL`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce), [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`New.Patching.HasRootChain`](02-New.Patching.HasRootChain.md#frag-ab7bdb66) +3 more</sub>
+<sub>`frag:3e22e71b` · L464–485 · uses [`IsUnitary`](../../Adelic/Hecke/ClassSums.lean/29-IsUnitary.md#frag-ed12ff7c), [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`levelSpace`](../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`localIntGL`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`heckePoly`](../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-637e9040), [`FinPlace.q`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`heckeGL`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -181,7 +182,7 @@ TODO(agent): one line saying what this block is.
   rw [factor, ← adjoint_aeval_map_starRingEnd _ hecke_adj _ x y hy]
   simp [killed]
 ```
-<sub>`frag:5604a985` · L487–547 · uses [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace.q`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`compactMean`](../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274), [`proIwahori`](../Iwahori/ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`diagGL`](../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`partialHecke`](../Iwahori/HeckeDegrees.lean/11-partialCosets-and-1-more.md#frag-1b183e3b), [`compactMean_eq_self`](../../Adelic/Hecke/ClassSums.lean/37-compactMean_mem_levelSpace-and-1-more.md#frag-3c0d57f8), [`levelSpace_anti`](../../Adelic/Hecke/Basic.lean/14-heckeFun_eq_sum_toFinset-and-2-more.md#frag-0edd7c92) +15 more</sub>
+<sub>`frag:5604a985` · L487–547 · uses [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.q`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`compactMean`](../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274), [`proIwahori`](../Iwahori/ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`diagGL`](../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`partialHecke`](../Iwahori/HeckeDegrees.lean/11-partialCosets-and-1-more.md#frag-1b183e3b), [`compactMean_eq_self`](../../Adelic/Hecke/ClassSums.lean/37-compactMean_mem_levelSpace-and-1-more.md#frag-3c0d57f8) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

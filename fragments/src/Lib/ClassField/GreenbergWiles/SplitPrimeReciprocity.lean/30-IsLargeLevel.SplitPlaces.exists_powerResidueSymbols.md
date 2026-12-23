@@ -38,7 +38,9 @@ content_hash: 45a06ae95cf9
 
 **Depends on:**
 - [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`TrivialOn`](../../../General/Algebra/CartanMap.lean/02-IsHigmanProjective-and-1-more.md#frag-ba542116) · `src/Lib/General/Algebra/CartanMap.lean`
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`IsLargeLevel.SplitPlaces.PowerResidueSymbols`](29-IsLargeLevel.SplitPlaces.PowerResidueSymbols.md#frag-be897f70)
 - [`Ω`, `DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
@@ -52,6 +54,7 @@ content_hash: 45a06ae95cf9
 - [`IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_zero`](26-IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_z.md#frag-200383e8)
 - [`IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_sum_symbol_mul_eq_zero`](28-IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_s.md#frag-bde9d5fc)
 - [`finite_natCast_mem`](../../../Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-6cf6bcdc) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`H0`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2734ad78) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
 - [`IsLargeLevel.SplitPlaces.power_residue_reciprocity`](31-IsLargeLevel.SplitPlaces.power_residue_reciprocity.md#frag-e5a5cfce)
@@ -79,7 +82,7 @@ theorem IsLargeLevel.SplitPlaces.exists_powerResidueSymbols (γ : ι → G)
     [Fintype ι] (h_triv : V.TrivialOn U.toOpenSubgroup.toSubgroup) :
     ∃ b : IsLargeLevel.fixedSUnits N U →+ ι → ZMod m, s.PowerResidueSymbols (V := V) γ b := by
 ```
-<sub>`frag:1cd6e534` · L912–923 · uses [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e), [`TrivialOn`](../../../General/Algebra/CartanMap.lean/02-IsHigmanProjective-and-1-more.md#frag-ba542116), [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44), [`IsLargeLevel.SplitPlaces.PowerResidueSymbols`](29-IsLargeLevel.SplitPlaces.PowerResidueSymbols.md#frag-be897f70)</sub>
+<sub>`frag:1cd6e534` · L912–923 · uses [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e), [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`TrivialOn`](../../../General/Algebra/CartanMap.lean/02-IsHigmanProjective-and-1-more.md#frag-ba542116), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44), [`IsLargeLevel.SplitPlaces.PowerResidueSymbols`](29-IsLargeLevel.SplitPlaces.PowerResidueSymbols.md#frag-be897f70)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +129,7 @@ TODO(agent): one line saying what this block is.
     (fun α hα ↦ h_idele (finite_natCast_mem _) (s.principal_sup_idelesUnitOff F le_rfl)
       (fun u ↦ u.asIdeal.mem_of_dvd s.dvd_level.natCast) α hα) hb
 ```
-<sub>`frag:f618436f` · L925–951 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`liftToFixedField`](18-IsKummerMap-and-1-more.md#frag-b25b002d), [`exists_kummer_chars`](../../Global/ExistenceTheorem.lean/26-exists_kummer_chars.md#frag-f2b9f1a5), [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) +6 more</sub>
+<sub>`frag:f618436f` · L925–951 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`liftToFixedField`](18-IsKummerMap-and-1-more.md#frag-b25b002d), [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`exists_kummer_chars`](../../Global/ExistenceTheorem.lean/26-exists_kummer_chars.md#frag-f2b9f1a5), [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

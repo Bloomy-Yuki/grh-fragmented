@@ -42,10 +42,15 @@ content_hash: e78a650b8034
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ReadsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/09-ReadsAt.md#frag-51a62771) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`schwartzBruhat`](../../../Adelic/Adeles/LocalFactors.lean/12-schwartzBruhat.md#frag-5b2db5bb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`localDatum`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-45a8b9cc) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
+- [`fockSpace`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f) · `src/Lib/Weil/Fock/Basic.lean`
+- [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`detFin`](../Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`pairWeil_schrodingerOp_of_mem`](../FiniteAction.lean/13-pairWeil_schrodingerOp_of_mem.md#frag-eb8a9c22) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 - [`ReadsAt.isSchwartzBruhat`](13-ReadsAt.isSchwartzBruhat.md#frag-b981d5fc)
@@ -83,7 +88,7 @@ lemma ReadsAt.pairWeil_localDatum_of_mem_stdLevel (r : ReadsAt A π) (hφ : φ �
   simp [pairWeil_schrodingerOp_of_mem r.disjoint_star (hΨ := r.isSchwartzBruhat hφ),
     pairWeil_eq_smul_of_projOn_eq ⊤, hg, hh]
 ```
-<sub>`frag:c68a17a9` · L463–481 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ReadsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/09-ReadsAt.md#frag-51a62771), [`schwartzBruhat`](../../../Adelic/Adeles/LocalFactors.lean/12-schwartzBruhat.md#frag-5b2db5bb), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) +5 more</sub>
+<sub>`frag:c68a17a9` · L463–481 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ReadsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/09-ReadsAt.md#frag-51a62771), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`schwartzBruhat`](../../../Adelic/Adeles/LocalFactors.lean/12-schwartzBruhat.md#frag-5b2db5bb) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

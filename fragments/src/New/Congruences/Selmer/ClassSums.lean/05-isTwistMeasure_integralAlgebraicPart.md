@@ -38,6 +38,8 @@ content_hash: 22d78ea15e7f
 
 **Depends on:**
 - [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`HasLiftRank`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-ea839c44) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`IsTwistMeasure`](02-IsTwistMeasure.md#frag-4324d53a)
 - [`integralAlgebraicPart`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-3e7273a6) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
@@ -75,7 +77,7 @@ theorem isTwistMeasure_integralAlgebraicPart {p : D.CriticalPair} {n : Type} [Fi
   simp [ratio_eq_integralAlgebraicPart_div H ϑ,
     mul_div_cancel₀ _ (integralAlgebraicPart_ne_zero H TameChar.one)]
 ```
-<sub>`frag:d09e63fc` · L142–155 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`HasLiftRank`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-ea839c44), [`IsTwistMeasure`](02-IsTwistMeasure.md#frag-4324d53a), [`integralAlgebraicPart`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-3e7273a6), [`integralAlgebraicPart_ne_zero`](../../../OneLift/HeckeValues/TwistedRatio.lean/09-integralAlgebraicPart_ne_zero.md#frag-a87dca1c), [`TameChar.one`](../../../Reduction/Data/LevelAndTwists.lean/19-instance-Coe-D.Twist-D.TameChar-and-2-more.md#frag-ba4e0e8a), [`isIntegralMeasure_integralAlgebraicPart`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/16-isIntegralMeasure_integralAlgebraicPart.md#frag-af4ff881), [`integralAlgebraicPart_insert`](04-integralAlgebraicPart_insert.md#frag-d53ab6a7) +1 more</sub>
+<sub>`frag:d09e63fc` · L142–155 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`HasLiftRank`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-ea839c44), [`IsTwistMeasure`](02-IsTwistMeasure.md#frag-4324d53a), [`integralAlgebraicPart`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-3e7273a6), [`integralAlgebraicPart_ne_zero`](../../../OneLift/HeckeValues/TwistedRatio.lean/09-integralAlgebraicPart_ne_zero.md#frag-a87dca1c), [`TameChar.one`](../../../Reduction/Data/LevelAndTwists.lean/19-instance-Coe-D.Twist-D.TameChar-and-2-more.md#frag-ba4e0e8a) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

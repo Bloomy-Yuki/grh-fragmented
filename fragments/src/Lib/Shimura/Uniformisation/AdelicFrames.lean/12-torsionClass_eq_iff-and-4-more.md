@@ -125,7 +125,7 @@ TODO(agent): one line saying what this block is.
 lemma torsionClass_eq_zero : torsionClass x = 0 ↔ ∀ i : n, x i ∈ Ô E :=
   torsionClass_eq_iff.trans (by simp)
 ```
-<sub>`frag:0930050b` · L259–261 · uses [`torsionClass`](09-torsionClass-and-6-more.md#frag-92b20bca), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`torsionClass_eq_iff`](#frag-c6ecbc7d)</sub>
+<sub>`frag:0930050b` · L259–261 · uses [`torsionClass`](09-torsionClass-and-6-more.md#frag-92b20bca), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`torsionClass_eq_iff`](#frag-c6ecbc7d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

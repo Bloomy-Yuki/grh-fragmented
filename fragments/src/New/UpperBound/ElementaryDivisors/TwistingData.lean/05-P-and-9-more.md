@@ -260,7 +260,7 @@ TODO(agent): one line saying what this block is.
 /-- The number `q = P ^ N` of elements of the residue field of `W`. -/
 abbrev q : ℕ := T.P ^ N
 ```
-<sub>`frag:0a548f0c` · L120–121 · uses [`P`](#frag-5dc3fdac)</sub>
+<sub>`frag:0a548f0c` · L120–121 · uses [`P`](#frag-5dc3fdac), [`FrobeniusCycle`](04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -315,7 +315,7 @@ def letterMatrix : GL (Fin k) W →* Matrix (Fin k) (Fin k) R where
   map_one' := by simp
   map_mul' g h := by cases T.isEven s <;> simp [Matrix.map_mul]
 ```
-<sub>`frag:cbd262de` · L134–140</sub>
+<sub>`frag:cbd262de` · L134–140 · uses [`FrobeniusCycle`](04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -342,7 +342,7 @@ def polyAction :
   map_one' := by simp [← Pi.one_def, AlgHom.ext_iff]
   map_mul' := by simp [AlgHom.ext_iff, linSubst_mul]
 ```
-<sub>`frag:40623704` · L143–149 · uses [`linSubst`](../../../../Lib/GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-a4ccc598), [`letterMatrix`](#frag-cbd262de), [`linSubst_mul`](../../../../Lib/GLn/SchurModule/Basic.lean/20-linSubst_eq_bind1-and-6-more.md#frag-0607a914)</sub>
+<sub>`frag:40623704` · L143–149 · uses [`linSubst`](../../../../Lib/GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-a4ccc598), [`letterMatrix`](#frag-cbd262de), [`FrobeniusCycle`](04-FrobeniusCycle.md#frag-8206d67e), [`linSubst_mul`](../../../../Lib/GLn/SchurModule/Basic.lean/20-linSubst_eq_bind1-and-6-more.md#frag-0607a914)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -369,7 +369,7 @@ def letterRep : GL (Fin k) W →* Matrix (Exponents N k n) (Exponents N k n) R :
      map_one' := by simp
      map_mul' := by simp [kroneckerPi_mul] } : GL (Fin k) W →* _)
 ```
-<sub>`frag:5b8fb2bb` · L152–158 · uses [`Exponents`](02-Exponents-and-2-more.md#frag-67db6330), [`kroneckerPi`](../../../../Lib/General/Groups/BesselGroups.lean/03-kroneckerPi.md#frag-73849197), [`symPowMatrix`](../../../../Lib/GLn/SchurModule/Basic.lean/21-symPowMatrix.md#frag-e7a9082a), [`letterMatrix`](#frag-cbd262de), [`kroneckerPi_mul`](../../../../Lib/General/Groups/BesselGroups.lean/04-kroneckerPi_mul-and-2-more.md#frag-60c5dccd)</sub>
+<sub>`frag:5b8fb2bb` · L152–158 · uses [`Exponents`](02-Exponents-and-2-more.md#frag-67db6330), [`kroneckerPi`](../../../../Lib/General/Groups/BesselGroups.lean/03-kroneckerPi.md#frag-73849197), [`symPowMatrix`](../../../../Lib/GLn/SchurModule/Basic.lean/21-symPowMatrix.md#frag-e7a9082a), [`letterMatrix`](#frag-cbd262de), [`FrobeniusCycle`](04-FrobeniusCycle.md#frag-8206d67e), [`kroneckerPi_mul`](../../../../Lib/General/Groups/BesselGroups.lean/04-kroneckerPi_mul-and-2-more.md#frag-60c5dccd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -394,7 +394,7 @@ TODO(agent): one line saying what this block is.
 is even and `r ≤ b`, or `s` is odd and `b < r`, and `0` otherwise. -/
 def deepIndicator : ℕ := if T.isEven x.2 ↔ r ≤ (x.1 : ℕ) then 1 else 0
 ```
-<sub>`frag:abaa5dc3` · L161–165</sub>
+<sub>`frag:abaa5dc3` · L161–165 · uses [`FrobeniusCycle`](04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -417,7 +417,7 @@ TODO(agent): one line saying what this block is.
 of the monomial x^β in the variables that are deep for r (`New.FrobeniusCycle.deepIndicator`). -/
 def depth (k n r : ℕ) (β : Exponents N k n) : ℕ := (exponentOf β).weight (T.deepIndicator r)
 ```
-<sub>`frag:c61c75f9` · L168–170 · uses [`Exponents`](02-Exponents-and-2-more.md#frag-67db6330), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0), [`deepIndicator`](#frag-abaa5dc3)</sub>
+<sub>`frag:c61c75f9` · L168–170 · uses [`Exponents`](02-Exponents-and-2-more.md#frag-67db6330), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0), [`deepIndicator`](#frag-abaa5dc3), [`FrobeniusCycle`](04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -440,7 +440,7 @@ TODO(agent): one line saying what this block is.
 @[simps]
 def rootVar : Fin k × ZMod N := (if T.isEven s then a' else a, s)
 ```
-<sub>`frag:16b1d41b` · L173–175</sub>
+<sub>`frag:16b1d41b` · L173–175 · uses [`FrobeniusCycle`](04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

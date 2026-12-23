@@ -39,8 +39,10 @@ content_hash: 56e235f39dfd
 **Depends on:**
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f) · `src/New/Spanning/Unfolding/Setup.lean`
-- [`IsGlobalSieveSystem`, `BoundsDecay`, `GlobalHead`, `poissonConst`, `scaledHead`](22-GlobalHead-and-6-more.md#frag-fa6966ff)
+- [`IsGlobalSieveSystem`, `GlobalHead`, `BoundsDecay`, `poissonConst`, `scaledHead`](22-GlobalHead-and-6-more.md#frag-fa6966ff)
+- [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`densitySum`](24-entryDensity-and-1-more.md#frag-0adf1eb6)
 - [`poissonConst_nonneg`](23-poissonConst_nonneg.md#frag-af49aae7)
 - [`densitySum_succ_le`](28-densitySum_succ_le.md#frag-ea6b7529)
@@ -76,7 +78,7 @@ lemma densitySum_succ_le_mul_densitySum_add [S.IsAdmissible]
     S.re_sum_sum_le_densitySum_add T (fun t ht ↦ (hA t ht).2) hM_inv K hβ hε hΛ hi, two_mul,
       add_left_comm]
 ```
-<sub>`frag:5c4c6330` · L785–800 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`IsGlobalSieveSystem`](22-GlobalHead-and-6-more.md#frag-fa6966ff), [`BoundsDecay`](22-GlobalHead-and-6-more.md#frag-b929e84f), [`GlobalHead`](22-GlobalHead-and-6-more.md#frag-ca9f1c34), [`densitySum`](24-entryDensity-and-1-more.md#frag-0adf1eb6), [`poissonConst`](22-GlobalHead-and-6-more.md#frag-b018be9f) +4 more</sub>
+<sub>`frag:5c4c6330` · L785–800 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`IsGlobalSieveSystem`](22-GlobalHead-and-6-more.md#frag-fa6966ff), [`GlobalHead`](22-GlobalHead-and-6-more.md#frag-ca9f1c34), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`BoundsDecay`](22-GlobalHead-and-6-more.md#frag-b929e84f) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

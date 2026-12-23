@@ -45,6 +45,7 @@ content_hash: 99f3b028a9ed
 - [`cyclotomicCharMod`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`cyclotomicCharMod_eq_one_of_mem_inertiaGroup`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-592c6727) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`inertia_fixes_root_of_unit`](../../../../Lib/ClassField/Places/TameInertia.lean/03-inertia_fixes_root_of_unit.md#frag-2d396de0) · `src/Lib/ClassField/Places/TameInertia.lean`
+- [`valuationVia_eq_one_iff`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-7fa3b1a4) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 
 **Used by:**
 - [`New.Selmer.exists_isAuxPrimeDataAt`](10-New.Selmer.exists_isAuxPrimeDataAt.md#frag-32714a6c)
@@ -105,7 +106,7 @@ TODO(agent): one line saying what this block is.
       (hA_conj.valuationVia_eq_one_iff.2 hu_unit) (by simp)
   exact U.normalCore_le (U.normalCore.normalClosure_le_normal h_ine hz_mem)
 ```
-<sub>`frag:fa7139f0` · L310–323 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cyclotomicCharMod`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`cyclotomicCharMod_eq_one_of_mem_inertiaGroup`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-592c6727), [`inertia_fixes_root_of_unit`](../../../../Lib/ClassField/Places/TameInertia.lean/03-inertia_fixes_root_of_unit.md#frag-2d396de0)</sub>
+<sub>`frag:fa7139f0` · L310–323 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cyclotomicCharMod`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`cyclotomicCharMod_eq_one_of_mem_inertiaGroup`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-592c6727), [`inertia_fixes_root_of_unit`](../../../../Lib/ClassField/Places/TameInertia.lean/03-inertia_fixes_root_of_unit.md#frag-2d396de0), [`valuationVia_eq_one_iff`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-7fa3b1a4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

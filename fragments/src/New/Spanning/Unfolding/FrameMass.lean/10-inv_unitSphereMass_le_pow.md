@@ -36,6 +36,8 @@ content_hash: 68a920c92c89
 **Source:** [`src/New/Spanning/Unfolding/FrameMass.lean` L161–182](../../../../../../src/New/Spanning/Unfolding/FrameMass.lean#L161-L182) · **File overview:** [FrameMass.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`, `x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`unitSphereMass`](07-unitSphereMass-and-1-more.md#frag-99ba4539)
 - [`deltaE`](../../../Derivatives/Field/PrimeDecomposition.lean/22-deltaE.md#frag-d2b0ae4d) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
@@ -60,7 +62,7 @@ gives `|ϖ|_v ^ (1 / 2)`, with `ϖ` the generator of the different. -/
 lemma inv_unitSphereMass_le_pow {l : ℕ} (hl_le : l ≤ D.r) (v : D.Φ) :
     (D.unitSphereMass l v)⁻¹ ≤ D.x ^ (18 * l) := by
 ```
-<sub>`frag:10180f65` · L161–165 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`unitSphereMass`](07-unitSphereMass-and-1-more.md#frag-99ba4539), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d)</sub>
+<sub>`frag:10180f65` · L161–165 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`unitSphereMass`](07-unitSphereMass-and-1-more.md#frag-99ba4539), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +98,7 @@ TODO(agent): one line saying what this block is.
     _ ≤ (D.x ^ 18) ^ l := by gcongr
     _ = D.x ^ (18 * l) := (pow_mul D.x 18 l).symm
 ```
-<sub>`frag:7694ba64` · L167–182 · uses [`deltaE`](../../../Derivatives/Field/PrimeDecomposition.lean/22-deltaE.md#frag-d2b0ae4d), [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`unitSphereMass`](07-unitSphereMass-and-1-more.md#frag-99ba4539)</sub>
+<sub>`frag:7694ba64` · L167–182 · uses [`deltaE`](../../../Derivatives/Field/PrimeDecomposition.lean/22-deltaE.md#frag-d2b0ae4d), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`unitSphereMass`](07-unitSphereMass-and-1-more.md#frag-99ba4539)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,8 +37,8 @@ content_hash: "937e43796111"
 
 **Depends on:**
 - [`kummerSeq`](03-kummerSeq.md#frag-e5164ebb)
+- [`TestOver`, `ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`kerComplex_shortExact`](../../../General/Algebra/LongExactSequences.lean/28-kerComplex_shortExact.md#frag-dd8df129) · `src/Lib/General/Algebra/LongExactSequences.lean`
-- [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`Gm`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/07-Gm.md#frag-62dcfe94) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
 - [`exists_compatible_roots`](../../../PadicComparison/Descent/TestCategory.lean/22-exists_compatible_roots.md#frag-46ea312f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 
@@ -60,7 +60,7 @@ TODO(agent): one line saying what this block is.
 last map evaluation at 1, is short exact. -/
 lemma shortExact_kummerSeq : (kummerSeq g).ShortExact := by
 ```
-<sub>`frag:480f5962` · L106–108 · uses [`kummerSeq`](03-kummerSeq.md#frag-e5164ebb)</sub>
+<sub>`frag:480f5962` · L106–108 · uses [`kummerSeq`](03-kummerSeq.md#frag-e5164ebb), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +87,7 @@ TODO(agent): one line saying what this block is.
   let up : Additive ((ringOf g).obj c)ˣ →+ (ringOf g ⋙ Gm).obj c := .mk' ULift.up fun _ _ ↦ rfl
   exact ⟨up.comp χ, congrArg ULift.up hχ⟩
 ```
-<sub>`frag:b4c54736` · L110–116 · uses [`kerComplex_shortExact`](../../../General/Algebra/LongExactSequences.lean/28-kerComplex_shortExact.md#frag-dd8df129), [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`Gm`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/07-Gm.md#frag-62dcfe94), [`exists_compatible_roots`](../../../PadicComparison/Descent/TestCategory.lean/22-exists_compatible_roots.md#frag-46ea312f)</sub>
+<sub>`frag:b4c54736` · L110–116 · uses [`kerComplex_shortExact`](../../../General/Algebra/LongExactSequences.lean/28-kerComplex_shortExact.md#frag-dd8df129), [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`Gm`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/07-Gm.md#frag-62dcfe94), [`exists_compatible_roots`](../../../PadicComparison/Descent/TestCategory.lean/22-exists_compatible_roots.md#frag-46ea312f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

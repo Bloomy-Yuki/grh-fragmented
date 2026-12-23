@@ -38,6 +38,8 @@ content_hash: 28fdbe5a3518
 **Depends on:**
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.ratParabolic`](../ConstantTerm.lean/11-Space.ratParabolic-and-4-more.md#frag-8fe972f7) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200) · `src/Lib/Weil/Periods/Grading.lean`
 - [`ratSubst`](03-ratSubst.md#frag-d14607c5)
@@ -74,7 +76,7 @@ lemma nonnegMaps_le_comap_ratSubst (p : Y.ratBessel × V'.ratParabolic d) :
     Y.hasDegreeGe_zero_of_mem_besselGroup γ_bessel
   exact h_left.mul (HasDegreeGe.mul hw h_right le_rfl) le_rfl
 ```
-<sub>`frag:a1cb82f4` · L100–112 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114), [`Space.ratParabolic`](../ConstantTerm.lean/11-Space.ratParabolic-and-4-more.md#frag-8fe972f7), [`nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200), [`ratSubst`](03-ratSubst.md#frag-d14607c5), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951) +2 more</sub>
+<sub>`frag:a1cb82f4` · L100–112 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.ratParabolic`](../ConstantTerm.lean/11-Space.ratParabolic-and-4-more.md#frag-8fe972f7), [`nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200), [`ratSubst`](03-ratSubst.md#frag-d14607c5), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

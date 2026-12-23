@@ -37,6 +37,8 @@ content_hash: 15dbbbc20bb5
 
 **Depends on:**
 - [`MFoldTwist`](../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`TameChar`](../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
@@ -58,7 +60,7 @@ lemma mFoldTwist_one_pow (j : ℕ) : (1 : D.MFoldTwist).pow j = (TameChar.one : 
   rw [TameChar.pow]
   congr 1 <;> exact one_pow j
 ```
-<sub>`frag:b4bc3068` · L761–765 · uses [`MFoldTwist`](../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`TameChar`](../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8)</sub>
+<sub>`frag:b4bc3068` · L761–765 · uses [`MFoldTwist`](../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`TameChar`](../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

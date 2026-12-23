@@ -38,6 +38,7 @@ content_hash: 022e0c84a9f2
 
 **Depends on:**
 - [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d)
 - [`RealPlaceSizes.haarRatio`](14-RealPlaceSizes.haarRatio.md#frag-fca3c605)
 - [`exists_eq_smul_haar`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/33-exists_eq_smul_haar.md#frag-b86095a5) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
@@ -63,7 +64,7 @@ lemma RealPlaceSizes.groupMeasure_eq_haarRatio_smul (hF : RealPlaceSizes 𝔰 ρ
     hF.complexData.groupMeasure = hF.haarRatio • volume :=
   (exists_eq_smul_haar volume hF.complexData.isMulRightInvariant_groupMeasure).choose_spec
 ```
-<sub>`frag:7e34a64f` · L522–526 · uses [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b), [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d), [`RealPlaceSizes.haarRatio`](14-RealPlaceSizes.haarRatio.md#frag-fca3c605), [`exists_eq_smul_haar`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/33-exists_eq_smul_haar.md#frag-b86095a5)</sub>
+<sub>`frag:7e34a64f` · L522–526 · uses [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d), [`RealPlaceSizes.haarRatio`](14-RealPlaceSizes.haarRatio.md#frag-fca3c605), [`exists_eq_smul_haar`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/33-exists_eq_smul_haar.md#frag-b86095a5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

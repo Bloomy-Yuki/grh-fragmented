@@ -38,6 +38,8 @@ content_hash: cb23081fe7b5
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`, `k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
@@ -78,7 +80,7 @@ lemma twistedPairWeil_datumY_of_mem_levelY (ϑ : D.TameChar) {j : ℕ} {u : Gf D
     twistedPairWeil (rankTwist (D.chainChar ϑ (j + 1))) ((1, u), 1) (datumY ϑ j) =
       datumY ϑ j := by
 ```
-<sub>`frag:98e40f56` · L237–246 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af), [`twistedPairWeil`](../../../../Lib/Weil/DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-68058b4d), [`rankTwist`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`chainChar`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-0ce4a4e6) +1 more</sub>
+<sub>`frag:98e40f56` · L237–246 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af), [`twistedPairWeil`](../../../../Lib/Weil/DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-68058b4d) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +112,7 @@ TODO(agent): one line saying what this block is.
       pairWeil_integrated_fin (k := u) (k' := 1) ..
     _ = datumY ϑ j := by rw [h_fin]
 ```
-<sub>`frag:75468f77` · L248–259 · uses [`twistedPairWeil`](../../../../Lib/Weil/DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-68058b4d), [`rankTwist`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`chainChar`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-0ce4a4e6), [`pointDatumY`](../../Objects/Rows.lean/23-LevelReductionsY-and-3-more.md#frag-cb14cb15), [`thetaKernelY_omega_pointDatumY_eq_smul`](../../Objects/Rows.lean/24-thetaKernelY_omega_pointDatumY_eq_smul.md#frag-36019bf1), [`mem_levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-0f091f93), [`spaceY`](../../Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`polyVector`](../../../../Lib/Weil/Fock/Basic.lean/26-polyVector.md#frag-5dc10160) +4 more</sub>
+<sub>`frag:75468f77` · L248–259 · uses [`twistedPairWeil`](../../../../Lib/Weil/DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-68058b4d), [`rankTwist`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`chainChar`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-0ce4a4e6), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`pointDatumY`](../../Objects/Rows.lean/23-LevelReductionsY-and-3-more.md#frag-cb14cb15), [`thetaKernelY_omega_pointDatumY_eq_smul`](../../Objects/Rows.lean/24-thetaKernelY_omega_pointDatumY_eq_smul.md#frag-36019bf1), [`mem_levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-0f091f93) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

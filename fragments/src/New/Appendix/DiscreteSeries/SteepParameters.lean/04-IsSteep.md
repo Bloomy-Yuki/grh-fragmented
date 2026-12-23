@@ -37,6 +37,7 @@ content_hash: 0c6f21226c4c
 
 **Depends on:**
 - [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
 - [`IsStationary.isLaplaceDatum`](../PositionGroup.lean/16-IsStationary.isLaplaceDatum.md#frag-8f69d4ff) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
@@ -82,7 +83,7 @@ structure IsSteep : Prop where
   /-- On the other `M` indices the weight lies between `-3 B` and `-B`. -/
   weight_mem (i : Fin M) : (l.lowestKType (e (Sum.inr i)) : ℝ) ∈ Set.Icc (-3 * B) (-B)
 ```
-<sub>`frag:3e37e1ae` · L76–90 · uses [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6)</sub>
+<sub>`frag:3e37e1ae` · L76–90 · uses [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

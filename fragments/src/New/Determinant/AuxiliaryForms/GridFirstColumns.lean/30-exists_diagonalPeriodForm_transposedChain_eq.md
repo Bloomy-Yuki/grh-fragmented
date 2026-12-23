@@ -56,6 +56,7 @@ content_hash: 8478e26eed31
 - [`sum_firstPathDatum_mul`](28-sum_firstPathDatum_mul.md#frag-46ed0cd7)
 - [`card_levelCosets_eq`](29-card_levelCosets_eq.md#frag-d6f095c0)
 - [`pairing_transposedChain_eq_sum`](21-pairing_transposedChain_eq_sum.md#frag-d6a63806)
+- [`formMap`](../PathData.lean/39-columnEdge-and-3-more.md#frag-f9ca464d) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 
 **Used by:**
 - [`exists_isPathDatum_diagonalPeriodForm_eq`](31-exists_isPathDatum_diagonalPeriodForm_eq.md#frag-4acde41c)
@@ -115,7 +116,7 @@ TODO(agent): one line saying what this block is.
   rw [h_period, card_levelCosets_eq, pairing_transposedChain_eq_sum]
   simp only [hκ, prod_mul_distrib, mul_assoc]
 ```
-<sub>`frag:6490664b` · L831–842 · uses [`exists_triangleGLCard_eq_mul_levelIndex`](05-exists_triangleGLCard_eq_mul_levelIndex.md#frag-9ceed219), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`triangleGLCard`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c67e9156), [`levelIndex`](../PathData.lean/14-levelIndex-and-1-more.md#frag-436c4a37), [`gridPeriod`](../PathData.lean/47-PeriodTriple-and-1-more.md#frag-9d10aee8), [`firstPathDatum`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-7729e0cc), [`LevelCosets`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-de050567), [`tuplesOn`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-7e697bf2) +7 more</sub>
+<sub>`frag:6490664b` · L831–842 · uses [`exists_triangleGLCard_eq_mul_levelIndex`](05-exists_triangleGLCard_eq_mul_levelIndex.md#frag-9ceed219), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`triangleGLCard`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c67e9156), [`levelIndex`](../PathData.lean/14-levelIndex-and-1-more.md#frag-436c4a37), [`gridPeriod`](../PathData.lean/47-PeriodTriple-and-1-more.md#frag-9d10aee8), [`firstPathDatum`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-7729e0cc), [`LevelCosets`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-de050567), [`tuplesOn`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-7e697bf2) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

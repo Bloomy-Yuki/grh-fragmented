@@ -37,7 +37,7 @@ content_hash: 030bc98e73bd
 **Source:** [`src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean` L167–184](../../../../../../src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean#L167-L184) · **File overview:** [ReciprocityComponentBounds.lean](README.md)
 
 **Depends on:**
-- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`_root_.New.cyclotomicPowDirichlet`](../../../GaloisRep/Main/SelmerModules.lean/14-_root_.New.cyclotomicPowDirichlet.md#frag-de9d3573) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`exists_inertia_cyclotomicChar_eq`](../DerivativeCocycles.lean/06-exists_inertia_cyclotomicChar_eq.md#frag-fb0f3f73) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
@@ -65,7 +65,7 @@ lemma exists_inertia_cyclotomicPowDirichlet_eq {a : ℕ} (ha : l.Coprime a) (ha_
     (hB : B.valuation (l : Ω) < 1) (e : ℕ) :
     ∃ i ∈ inertiaGroup Gal(Ω/ℚ) B, (cyclotomicPowDirichlet l e ψ i).val = a ^ e := by
 ```
-<sub>`frag:8ef7eb22` · L167–171 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`_root_.New.cyclotomicPowDirichlet`](../../../GaloisRep/Main/SelmerModules.lean/14-_root_.New.cyclotomicPowDirichlet.md#frag-de9d3573)</sub>
+<sub>`frag:8ef7eb22` · L167–171 · uses [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`_root_.New.cyclotomicPowDirichlet`](../../../GaloisRep/Main/SelmerModules.lean/14-_root_.New.cyclotomicPowDirichlet.md#frag-de9d3573)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +97,7 @@ TODO(agent): one line saying what this block is.
     mem_cycloGalGroup_of_mem_inertiaGroup hi hB_compl (N.ordProj_mul_ordCompl_eq_self l) fix_l_part
   exact ⟨i, hi, by simp [cyclotomicPowDirichlet, cyc_i, mem_ker.1 fix_N]⟩
 ```
-<sub>`frag:a8ccd2c2` · L173–184 · uses [`exists_inertia_cyclotomicChar_eq`](../DerivativeCocycles.lean/06-exists_inertia_cyclotomicChar_eq.md#frag-fb0f3f73), [`cycloGalGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298), [`cyclotomicCharMod_prime_pow_eq`](../../../ClassField/Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-4f30a070), [`mem_cycloGalGroup_of_mem_inertiaGroup`](../DerivativeCocycles.lean/05-mem_cycloGalGroup_of_mem_inertiaGroup.md#frag-043fc7e3), [`_root_.New.cyclotomicPowDirichlet`](../../../GaloisRep/Main/SelmerModules.lean/14-_root_.New.cyclotomicPowDirichlet.md#frag-de9d3573)</sub>
+<sub>`frag:a8ccd2c2` · L173–184 · uses [`exists_inertia_cyclotomicChar_eq`](../DerivativeCocycles.lean/06-exists_inertia_cyclotomicChar_eq.md#frag-fb0f3f73), [`cycloGalGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298), [`cyclotomicCharMod_prime_pow_eq`](../../../ClassField/Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-4f30a070), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`mem_cycloGalGroup_of_mem_inertiaGroup`](../DerivativeCocycles.lean/05-mem_cycloGalGroup_of_mem_inertiaGroup.md#frag-043fc7e3), [`_root_.New.cyclotomicPowDirichlet`](../../../GaloisRep/Main/SelmerModules.lean/14-_root_.New.cyclotomicPowDirichlet.md#frag-de9d3573)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

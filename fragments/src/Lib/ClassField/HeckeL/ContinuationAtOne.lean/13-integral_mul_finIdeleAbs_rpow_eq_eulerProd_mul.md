@@ -38,7 +38,7 @@ content_hash: 4ac41b5bf3ce
 
 **Depends on:**
 - [`IsHeckeOfType`, `eulerProd`, `heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
-- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_monoidHom_asIdeal_eq_heckeCoeff`](12-exists_monoidHom_asIdeal_eq_heckeCoeff.md#frag-ae287399)
 - [`exists_idele_divisor_hom`](../../Places/Ideles.lean/11-exists_idele_divisor_hom.md#frag-80c13887) · `src/Lib/ClassField/Places/Ideles.lean`
@@ -92,7 +92,7 @@ lemma integral_mul_finIdeleAbs_rpow_eq_eulerProd_mul (hψ : IsHeckeOfType ψ n)
         ∫ x : (𝔸f K)ˣ, f x * ψ x * (finIdeleAbs x ^ s : ℝ) ∂μ =
           eulerProd (heckeCoeff ψ S) s * μ.real ((idelesUnitOff ∅ : Subgroup (𝔸f K)ˣ) ∩ V) := by
 ```
-<sub>`frag:efe8f669` · L295–316 · uses [`IsHeckeOfType`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`eulerProd`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7)</sub>
+<sub>`frag:efe8f669` · L295–316 · uses [`IsHeckeOfType`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`eulerProd`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

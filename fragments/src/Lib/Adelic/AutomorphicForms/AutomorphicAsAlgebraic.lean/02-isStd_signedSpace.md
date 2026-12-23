@@ -38,6 +38,7 @@ content_hash: e00f835a9bbd
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`signedSpace`](../../Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`Space.IsStd`](../../../Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0) · `src/Lib/Weil/Construction/ThetaJets.lean`
 
 **Used by:**
 - [`isStd_gridSpace_last`](../../../../New/Determinant/AuxiliaryForms/LastPath.lean/20-isStd_gridSpace_last.md#frag-8ff72a6d) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
@@ -58,7 +59,7 @@ lemma isStd_signedSpace [HasPrimitiveRoot5040 E] (hs : s = 1) : (signedSpace E s
   signs_eq_one := hs
   point_eq_one := by aesop
 ```
-<sub>`frag:1c02835a` · L63–65 · uses [`HasPrimitiveRoot5040`](../../Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`signedSpace`](../../Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb)</sub>
+<sub>`frag:1c02835a` · L63–65 · uses [`HasPrimitiveRoot5040`](../../Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`signedSpace`](../../Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`Space.IsStd`](../../../Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

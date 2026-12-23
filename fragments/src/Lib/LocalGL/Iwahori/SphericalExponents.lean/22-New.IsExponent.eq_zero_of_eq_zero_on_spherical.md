@@ -55,7 +55,8 @@ content_hash: edbe99804cda
 - [`apply_compactMean`](../../../Adelic/Hecke/ClassSums.lean/34-map_compactMean-and-2-more.md#frag-c57b9fee) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`map_compactMean_of_const`](../../../Adelic/Hecke/ClassSums.lean/35-map_compactMean_of_const.md#frag-02f08227) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsIwahoriEigen.exists_hasHeckePolyAt`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/05-IsIwahoriEigen.exists_hasHeckePolyAt.md#frag-c1fb0bae) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 <!-- /frag:links -->
 
 <a id="frag-8231ae80"></a>

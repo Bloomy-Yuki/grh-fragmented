@@ -38,8 +38,10 @@ content_hash: eabdfbfd878b
 
 **Depends on:**
 - [`IsFrameSet`](06-IsFrameSet.md#frag-586e3c63)
+- [`Classes`, `G`, `frameProducts`, `M`, `ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
-- [`frameProducts`, `Classes`, `G`, `M`, `ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`Shape.k`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`classUnipotent₀`, `termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -61,8 +63,13 @@ content_hash: eabdfbfd878b
 - [`encard_le_of_colouring`](03-encard_le_of_colouring.md#frag-cb69619d)
 - [`classLatticeX₀`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-ce0f2dc2) · `src/New/Spanning/RemainingTerms/Data.lean`
 - [`saturatedLattice_le`](../Discriminants.lean/37-saturatedLattice_le-and-2-more.md#frag-82af6b32) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`IsIntMatrix.det_mem`](../../../../Lib/General/Measure/HaarModulus.lean/21-IsIntMatrix.det_mem-and-1-more.md#frag-d1363115) · `src/Lib/General/Measure/HaarModulus.lean`
+- [`HasCellRank.mul_of_mem_classUnipotent₀`](05-HasCellRank.mul_of_mem_classUnipotent0.md#frag-ca6fb21a)
+- [`HasCellRank.exists_framePartX₀_mul_eq_of_sub_mem`](../FrameParts.lean/26-HasCellRank.exists_framePartX0_mul_eq_of_sub_mem.md#frag-d18efc4c) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
+- [`IsFrameSet.encard_le_of_framePartX₀_eq`](14-IsFrameSet.encard_le_of_framePartX0_eq.md#frag-2d51bfca)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsFrameSet.encard_le_of_le_termLattice`](16-IsFrameSet.encard_le_of_le_termLattice.md#frag-1a36d844)
 <!-- /frag:links -->
 
 <a id="frag-4a0c0b94"></a>
@@ -93,7 +100,7 @@ lemma IsFrameSet.encard_le_of_conjTranspose_mul_eq (hB : S.IsFrameSet c B)
       (ENNReal.ofReal (S.b ^ (366 * 𝔰.n ^ 4 * numInfPlaces E)) *
         ENNReal.ofReal ((genIndex d'.val ^ 𝔰.n) ^ 𝔰.ϱ)) := by
 ```
-<sub>`frag:4a0c0b94` · L378–395 · uses [`IsFrameSet`](06-IsFrameSet.md#frag-586e3c63), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee) +6 more</sub>
+<sub>`frag:4a0c0b94` · L378–395 · uses [`IsFrameSet`](06-IsFrameSet.md#frag-586e3c63), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -169,7 +176,7 @@ TODO(agent): one line saying what this block is.
   exact (hB.mono hD).encard_le_of_framePartX₀_eq (fun p hp ↦ h_cellRank p (hD hp))
     (fun p hp ↦ hZ p (hD hp)) hu' (fun p hp q hq ↦ (h_eq p hp).trans (h_eq q hq).symm) hd'
 ```
-<sub>`frag:fe722f7a` · L397–452 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`framePartX₀`](../FrameParts.lean/10-framePartX0.md#frag-ddd059eb), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`complementLattice`](../FrameParts.lean/22-complementLattice.md#frag-4557c5aa), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`frameProducts_mul_of_mem_besselU0`](../FrameCount.lean/14-frameProducts_mul_of_mem_besselU0.md#frag-ac854f20) +21 more</sub>
+<sub>`frag:fe722f7a` · L397–452 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`framePartX₀`](../FrameParts.lean/10-framePartX0.md#frag-ddd059eb), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`complementLattice`](../FrameParts.lean/22-complementLattice.md#frag-4557c5aa), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) +27 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

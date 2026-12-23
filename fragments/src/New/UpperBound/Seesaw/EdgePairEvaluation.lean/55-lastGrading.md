@@ -36,6 +36,8 @@ content_hash: a2c539cb9dec
 **Source:** [`src/New/UpperBound/Seesaw/EdgePairEvaluation.lean` L1235–1242](../../../../../../src/New/UpperBound/Seesaw/EdgePairEvaluation.lean#L1235-L1242) · **File overview:** [EdgePairEvaluation.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
 - [`spaceY`](../../Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2) · `src/New/UpperBound/Objects/Rows.lean`
 - [`InitIndex`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-1941a717) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
@@ -68,7 +70,7 @@ def lastGrading {M : ℕ} (e : D.m = M) : Grading (D.spaceY M) D.N (D.InitIndex 
         N_ne_zero_and_star_eq := by simp [ne]
         genericConst := ⟨1, by simp⟩ }
 ```
-<sub>`frag:14175a38` · L1235–1242 · uses [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`spaceY`](../../Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`InitIndex`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-1941a717), [`lastIndexEquiv`](../../Objects/Columns.lean/34-isLevel_levelX-and-1-more.md#frag-e5ea14d9), [`isStd_spaceY_last`](../../Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c1ad65fa), [`gradedGram`](../../../../Lib/Weil/Periods/Grading.lean/02-gradedBlocks-and-2-more.md#frag-8797489a)</sub>
+<sub>`frag:14175a38` · L1235–1242 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`spaceY`](../../Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`InitIndex`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-1941a717), [`lastIndexEquiv`](../../Objects/Columns.lean/34-isLevel_levelX-and-1-more.md#frag-e5ea14d9), [`isStd_spaceY_last`](../../Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c1ad65fa), [`gradedGram`](../../../../Lib/Weil/Periods/Grading.lean/02-gradedBlocks-and-2-more.md#frag-8797489a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

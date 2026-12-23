@@ -45,7 +45,9 @@ content_hash: db0af30d0d46
 - [`Amax.exists_p_pow_dvd_sub_aeval`](12-Amax.exists_p_pow_dvd_sub_aeval.md#frag-f9f5a8cc)
 
 **Used by:**
+- [`exists_pow_mul_extendedCoord_eq_add`](../../Kisin/Bicommutant.lean/26-exists_pow_mul_extendedCoord_eq_add.md#frag-d2d4fa76) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`BPlus.exists_Ainf_approx`](33-BPlus.exists_Ainf_approx.md#frag-24a62f0c)
+- [`New.Period.exists_Ainf_eq_of_contraction`](53-New.Period.exists_Ainf_eq_of_contraction.md#frag-8b9a52b8)
 <!-- /frag:links -->
 
 <a id="frag-ff78d30b"></a>

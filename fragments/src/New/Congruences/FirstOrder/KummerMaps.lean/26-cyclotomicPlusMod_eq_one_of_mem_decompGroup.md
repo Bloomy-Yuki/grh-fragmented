@@ -53,6 +53,7 @@ content_hash: 466b849ce340
 - [`inertiaGroup`](../../../../Lib/ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`cyclotomicPlusMod_eq_one`](21-tateTwistPlus_-and-2-more.md#frag-279a3b72)
 - [`cyclotomicPlus_eq_one_of_mem_inertiaAbove`](15-cyclotomicPlus_apply-and-3-more.md#frag-063187a5)
+- [`decompGroup_le`](../../../../Lib/ClassField/Places/DecompositionCompletion.lean/37-decompGroup_le.md#frag-1849d7ea) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 
 **Used by:**
 - [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9)
@@ -109,7 +110,7 @@ TODO(agent): one line saying what this block is.
       (cyclotomicPlus_eq_one_of_mem_inertiaAbove ⟨u, hℓ, _, h_place, ha⟩)
   exact h_place.decompGroup_le hi (isOpen_ker_cyclotomicPlusMod ν) h_inertia h_frob hg
 ```
-<sub>`frag:ba418c2e` · L408–418 · uses [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`familyPlace`](22-familyPlace.md#frag-0d2ab79a), [`isPlaceOver_familyPlace`](23-exists_familyPlace_eq-and-2-more.md#frag-4a360c97), [`IsFrob`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`toGalPlus`](04-toGalPlus.md#frag-eb5ff756), [`exists_isFrob_familyPlace`](23-exists_familyPlace_eq-and-2-more.md#frag-e31c3ac4), [`cyclotomicCharMod`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846) +8 more</sub>
+<sub>`frag:ba418c2e` · L408–418 · uses [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`familyPlace`](22-familyPlace.md#frag-0d2ab79a), [`isPlaceOver_familyPlace`](23-exists_familyPlace_eq-and-2-more.md#frag-4a360c97), [`IsFrob`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`toGalPlus`](04-toGalPlus.md#frag-eb5ff756), [`exists_isFrob_familyPlace`](23-exists_familyPlace_eq-and-2-more.md#frag-e31c3ac4), [`cyclotomicCharMod`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

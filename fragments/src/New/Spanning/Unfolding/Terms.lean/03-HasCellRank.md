@@ -36,7 +36,9 @@ content_hash: 4032204dd4d4
 **Source:** [`src/New/Spanning/Unfolding/Terms.lean` L123–133](../../../../../../src/New/Spanning/Unfolding/Terms.lean#L123-L133) · **File overview:** [Terms.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G`, `frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`NormOnePairOccursFrom`](02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304)
 - [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -161,7 +163,7 @@ structure HasCellRank (j : Fin (𝔰.ϱ + 1 + 1)) (γ : S.G E) : Prop where
   /-- The cell rank is the top one, ϱ+1, exactly when `S.termDisc γ` is nonzero. -/
   lt_iff_termDisc_ne_zero : 𝔰.ϱ < j.val ↔ S.termDisc γ ≠ 0
 ```
-<sub>`frag:b1216ab4` · L123–133 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`NormOnePairOccursFrom`](02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214)</sub>
+<sub>`frag:b1216ab4` · L123–133 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`NormOnePairOccursFrom`](02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

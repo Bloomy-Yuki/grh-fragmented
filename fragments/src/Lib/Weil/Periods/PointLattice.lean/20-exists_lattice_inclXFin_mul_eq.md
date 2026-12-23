@@ -39,6 +39,8 @@ content_hash: 3ed3487bf1d7
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`latticeMinus`](12-gradeProj-and-7-more.md#frag-99b3d72f)
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43)
 - [`inclXFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-ae386f95) · `src/Lib/Weil/Periods/Grading.lean`
@@ -77,7 +79,7 @@ lemma exists_lattice_inclXFin_mul_eq [HasPrimitiveRoot5040 E]
     (h_minus : Y.latticeMinus x = Y.latticeMinus x') :
     ∃ a : Gf E X, V.lattice (Y.inclXFin a * x) = V.lattice x' := by
 ```
-<sub>`frag:61399002` · L478–484 · uses [`HasPrimitiveRoot5040`](../../../Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`latticeMinus`](12-gradeProj-and-7-more.md#frag-99b3d72f), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43), [`inclXFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-ae386f95)</sub>
+<sub>`frag:61399002` · L478–484 · uses [`HasPrimitiveRoot5040`](../../../Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`latticeMinus`](12-gradeProj-and-7-more.md#frag-99b3d72f), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43), [`inclXFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-ae386f95)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -133,7 +135,7 @@ end New
 
 end
 ```
-<sub>`frag:75d2e22f` · L486–521 · uses [`exists_isPrimitiveMatrix_basis`](16-exists_isPrimitiveMatrix_basis.md#frag-bbacd761), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`latticeMinus`](12-gradeProj-and-7-more.md#frag-99b3d72f), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`mem_latticeMinus`](13-stringProj_apply_inl-and-9-more.md#frag-acce06fa), [`mem_lattice`](05-mem_lattice-and-6-more.md#frag-8250234a) +10 more</sub>
+<sub>`frag:75d2e22f` · L486–521 · uses [`exists_isPrimitiveMatrix_basis`](16-exists_isPrimitiveMatrix_basis.md#frag-bbacd761), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`latticeMinus`](12-gradeProj-and-7-more.md#frag-99b3d72f), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

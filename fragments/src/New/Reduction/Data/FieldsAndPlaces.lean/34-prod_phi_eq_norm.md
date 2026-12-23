@@ -39,6 +39,7 @@ $$\prod_{v}\Phi_v(y)=N_{E/K}(y)\qquad(y\in E).$$
 
 **Depends on:**
 - [`E`, `Φ`](15-E-and-3-more.md#frag-0b2fd2c5)
+- [`New.Parameters`](02-New.Parameters.md#frag-672c2ade)
 - [`K`](13-K-and-1-more.md#frag-ae0a4037)
 - [`galOfPlace`](21-galOfPlace-and-5-more.md#frag-80f7bc01)
 - [`phi_mul`](26-isPrimitiveRoot_zeta-and-5-more.md#frag-7ae41fde)
@@ -65,7 +66,7 @@ over all `v` of the images `Φ v y` is the norm of `y` from `E` to `K`, seen in 
 lemma prod_phi_eq_norm {y : P.E s} :
     ∏ v : NumberField.InfinitePlace (P.E s), Φ v y = Algebra.norm P.K y := by
 ```
-<sub>`frag:59bf9181` · L576–580 · uses [`E`](15-E-and-3-more.md#frag-0b2fd2c5), [`Φ`](15-E-and-3-more.md#frag-b6fd2bec), [`K`](13-K-and-1-more.md#frag-ae0a4037)</sub>
+<sub>`frag:59bf9181` · L576–580 · uses [`E`](15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`Φ`](15-E-and-3-more.md#frag-b6fd2bec), [`K`](13-K-and-1-more.md#frag-ae0a4037)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ end New.Parameters
 
 end
 ```
-<sub>`frag:2c8b31e2` · L582–592 · uses [`Φ`](15-E-and-3-more.md#frag-b6fd2bec), [`galOfPlace`](21-galOfPlace-and-5-more.md#frag-80f7bc01), [`phi_mul`](26-isPrimitiveRoot_zeta-and-5-more.md#frag-7ae41fde), [`K`](13-K-and-1-more.md#frag-ae0a4037), [`E`](15-E-and-3-more.md#frag-0b2fd2c5), [`phi_algebraMap`](22-phi_algebraMap.md#frag-fc3d6126)</sub>
+<sub>`frag:2c8b31e2` · L582–592 · uses [`Φ`](15-E-and-3-more.md#frag-b6fd2bec), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`galOfPlace`](21-galOfPlace-and-5-more.md#frag-80f7bc01), [`phi_mul`](26-isPrimitiveRoot_zeta-and-5-more.md#frag-7ae41fde), [`K`](13-K-and-1-more.md#frag-ae0a4037), [`E`](15-E-and-3-more.md#frag-0b2fd2c5), [`phi_algebraMap`](22-phi_algebraMap.md#frag-fc3d6126)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

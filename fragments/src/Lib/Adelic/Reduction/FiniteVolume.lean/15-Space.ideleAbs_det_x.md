@@ -37,11 +37,13 @@ content_hash: 095a5aa6d0fa
 
 **Depends on:**
 - [`ideleAbs`](../../Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`, `toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isUnit_J`](../../Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
 
 **Used by:**
 - [`Space.exists_basis_prod_norm_le`](../../AutomorphicForms/Cuspidality.lean/10-Space.exists_basis_prod_norm_le.md#frag-33d8aa47) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
+- [`Space.lintegral_encard_ne_top`](25-Space.lintegral_encard_ne_top.md#frag-83e4e697)
 <!-- /frag:links -->
 
 <a id="frag-b0275a0f"></a>
@@ -61,7 +63,7 @@ lemma Space.ideleAbs_det_x : ideleAbs V.x.det = 1 := by
   -- The rational `det J` has module `1` by the product formula, so `|det x| ^ 4 = 1`.
   simpa [J, field, pow_eq_one_iff_of_nonneg] using congrArg (fun g ↦ ideleAbs g.det) h_sq
 ```
-<sub>`frag:b0275a0f` · L469–475 · uses [`ideleAbs`](../../Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`isUnit_J`](../../Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a)</sub>
+<sub>`frag:b0275a0f` · L469–475 · uses [`ideleAbs`](../../Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`isUnit_J`](../../Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-6eebc71a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,8 +38,13 @@ content_hash: bcd1134028b2
 
 **Depends on:**
 - [`IsLiftSetting`](../SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ClosurePlace`, `Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaGroup`](../../../../Lib/ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
@@ -50,6 +55,7 @@ content_hash: bcd1134028b2
 - [`isChosen_star_iff`](../../../UpperBound/Objects/LiftChains.lean/26-isChosen_star_iff-and-1-more.md#frag-0d8924e0) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`conjGal_mem_inertiaGroup_iff`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/36-conjGal_mem_inertiaGroup_iff.md#frag-10145c31) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`IsInertiaSpectrum.of_conjPlace`](06-IsInertiaSpectrum.of_conjPlace.md#frag-952c0ec4)
 - [`range_chosenPlace`](../../../UpperBound/Objects/LiftChains.lean/28-range_chosenPlace-and-1-more.md#frag-fed88939) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`exists_isInertiaSpectrum_chosenPlace`](07-exists_isInertiaSpectrum_chosenPlace.md#frag-1af16213)
 
@@ -85,7 +91,7 @@ lemma exists_inertiaGroup_isInertiaSpectrum (m : Type) [Fintype m] [DecidableEq 
       ∀ s ∈ inertiaGroup Gal(Ω/D.E) A, ∃ μ : Multiset (PadicAlgCl ℓ),
         IsInertiaSpectrum O c m l A t s μ ∧ (t = 0 → s = γ.val → 1 ∉ μ) := by
 ```
-<sub>`frag:c7882382` · L258–273 · uses [`IsLiftSetting`](../SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`inertiaGroup`](../../../../Lib/ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13) +2 more</sub>
+<sub>`frag:c7882382` · L258–273 · uses [`IsLiftSetting`](../SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +123,7 @@ TODO(agent): one line saying what this block is.
     exact D.range_chosenPlace.ge h_chosen
   exact ⟨hA.tameGenerator, fun _ ↦ rfl, fun _ ↦ exists_isInertiaSpectrum_chosenPlace m hc hv hA t⟩
 ```
-<sub>`frag:aad84368` · L275–286 · uses [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`IsPlaceOver.conjPlace_star`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/35-conjPlace_conjPlace-and-2-more.md#frag-c3c4ff3e), [`isChosen_star_iff`](../../../UpperBound/Objects/LiftChains.lean/26-isChosen_star_iff-and-1-more.md#frag-0d8924e0), [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0), [`conjGal_mem_inertiaGroup_iff`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/36-conjGal_mem_inertiaGroup_iff.md#frag-10145c31), [`range_chosenPlace`](../../../UpperBound/Objects/LiftChains.lean/28-range_chosenPlace-and-1-more.md#frag-fed88939), [`tameGenerator`](../../../../Lib/ClassField/Local/ArtinMap.lean/33-tameGenerator.md#frag-349ce553), [`exists_isInertiaSpectrum_chosenPlace`](07-exists_isInertiaSpectrum_chosenPlace.md#frag-1af16213)</sub>
+<sub>`frag:aad84368` · L275–286 · uses [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`IsPlaceOver.conjPlace_star`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/35-conjPlace_conjPlace-and-2-more.md#frag-c3c4ff3e), [`isChosen_star_iff`](../../../UpperBound/Objects/LiftChains.lean/26-isChosen_star_iff-and-1-more.md#frag-0d8924e0), [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0), [`conjGal_mem_inertiaGroup_iff`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/36-conjGal_mem_inertiaGroup_iff.md#frag-10145c31), [`IsInertiaSpectrum.of_conjPlace`](06-IsInertiaSpectrum.of_conjPlace.md#frag-952c0ec4), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,9 +39,9 @@ content_hash: 4cd843d847c8
 - [`IsProGalois`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`unitsModule`](06-unitsModule-and-3-more.md#frag-ad41d816)
 - [`DiscreteUnits.ofBase`](../ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`corestrictH0`](../ShapiroCorestriction.lean/06-shapiroZ1-and-2-more.md#frag-18b4fc0f) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
 - [`eq_fixingSubgroup_of_isProGalois`](../../Places/ProfiniteGalois.lean/14-fixedFieldOf_fixingSubgroup-and-3-more.md#frag-b8b26fa6) · `src/Lib/ClassField/Places/ProfiniteGalois.lean`
 - [`ext`](02-ext.md#frag-330b9a07)
-- [`corestrictH0`](../ShapiroCorestriction.lean/06-shapiroZ1-and-2-more.md#frag-18b4fc0f) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
 - [`sum`](../ContinuousCocycles.lean/37-sum.md#frag-2b420b8d) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
@@ -67,7 +67,7 @@ lemma corestrictH0_ofBase_eq_norm (U : OpenSubgroup Γ) [IsProGalois U.toSubgrou
     (unitsModule Γ).corestrictH0 U (DiscreteUnits.ofBase U.toSubgroup Ω (Additive.ofMul y)) =
       DiscreteUnits.ofBase Γ Ω (Additive.ofMul (y.map (Algebra.norm K))) := by
 ```
-<sub>`frag:381535dc` · L745–752 · uses [`IsProGalois`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1), [`unitsModule`](06-unitsModule-and-3-more.md#frag-ad41d816), [`DiscreteUnits.ofBase`](../ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5)</sub>
+<sub>`frag:381535dc` · L745–752 · uses [`IsProGalois`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1), [`unitsModule`](06-unitsModule-and-3-more.md#frag-ad41d816), [`DiscreteUnits.ofBase`](../ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5), [`corestrictH0`](../ShapiroCorestriction.lean/06-shapiroZ1-and-2-more.md#frag-18b4fc0f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

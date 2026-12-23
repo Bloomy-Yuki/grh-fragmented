@@ -38,7 +38,10 @@ content_hash: 45683e18bf84
 **Depends on:**
 - [`IsTightFrame`](03-finiteImage-and-1-more.md#frag-263c68c7)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_isThetaProduct`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/09-exists_isThetaProduct.md#frag-4a38a739) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`Parameters.isResolution_resolutionVectors_zeta_pow`](../../../../New/Derivatives/Vacuum/StandardDataProducts.lean/05-Parameters.isResolution_resolutionVectors_zeta_pow.md#frag-18ebdc57) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`exists_coprime_isTightFrame_sq`](../../../../New/Derivatives/Vacuum/StandardDataProducts.lean/12-exists_coprime_isTightFrame_sq.md#frag-f58484d0) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
 <!-- /frag:links -->
 
 <a id="frag-c292b3f3"></a>

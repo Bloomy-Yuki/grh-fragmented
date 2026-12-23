@@ -37,6 +37,7 @@ content_hash: c9051d922242
 
 **Depends on:**
 - [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`genIndex`](../../../General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`LocField`, `LocInt`](../Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`genIndex_eq_inv_distribHaarChar`](../../../General/Measure/HaarModulus.lean/15-genIndex_eq_inv_distribHaarChar-and-2-more.md#frag-225fdb18) · `src/Lib/General/Measure/HaarModulus.lean`
@@ -66,7 +67,7 @@ of the factor by which `x` scales Haar measure) is the inverse of the product of
 `x`. Both sides are `0` if a component of `x` is zero. -/
 lemma genIndex_eq_inv_prod_norm (x : LocProd S) : genIndex x = (∏ w : S, ‖x w‖)⁻¹ := by
 ```
-<sub>`frag:835d37e7` · L359–364 · uses [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`genIndex`](../../../General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577)</sub>
+<sub>`frag:835d37e7` · L359–364 · uses [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`genIndex`](../../../General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +104,7 @@ TODO(agent): one line saying what this block is.
     rw [genIndex.map_nonunit hx,
       prod_eq_zero (f := fun w : S ↦ ‖x w‖) (mem_univ w) (norm_eq_zero.2 hw), _root_.inv_zero]
 ```
-<sub>`frag:c582e38c` · L366–382 · uses [`LocField`](../Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`LocInt`](../Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`genIndex`](../../../General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`genIndex_eq_inv_distribHaarChar`](../../../General/Measure/HaarModulus.lean/15-genIndex_eq_inv_distribHaarChar-and-2-more.md#frag-225fdb18), [`genIndex_eq_inv_norm`](../IdeleModulus.lean/15-genIndex_eq_inv_norm.md#frag-7444d2d4)</sub>
+<sub>`frag:c582e38c` · L366–382 · uses [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`LocInt`](../Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`genIndex`](../../../General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`genIndex_eq_inv_distribHaarChar`](../../../General/Measure/HaarModulus.lean/15-genIndex_eq_inv_distribHaarChar-and-2-more.md#frag-225fdb18), [`genIndex_eq_inv_norm`](../IdeleModulus.lean/15-genIndex_eq_inv_norm.md#frag-7444d2d4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

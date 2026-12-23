@@ -61,6 +61,8 @@ content_hash: 5c902c8705d3
 - [`Seesaw.div_mem_integralAway`](19-Seesaw.div_mem_integralAway.md#frag-9bacb1fb)
 - [`card_residueRing_pi_dvd`](35-card_residueRing_pi_dvd.md#frag-bfb91094)
 - [`schrodingerOp_single_eq_mean_translate_projOn`](../../../../Lib/Weil/DualPair/Defs.lean/35-schrodingerOp_single_eq_mean_translate_projOn.md#frag-d0fe9d77) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`of_eq_isOfFinOrder_smul`](29-of_eq_isOfFinOrder_smul.md#frag-c413a6db)
+- [`bind`](26-bind.md#frag-f6a8ac64)
 
 **Used by:**
 - [`schrodingerOpAt_directDatum_mem_raises`](../../Divisibility/ValuationAtLevel.lean/05-schrodingerOpAt_directDatum_mem_raises.md#frag-ceb83925) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
@@ -151,7 +153,7 @@ TODO(agent): one line saying what this block is.
     simpa only [h_sum] using .of_sum (by simpa using fun a ↦ hΨ_int a) hΨ_size
   exact h_comb.bind _ 1 (fun a _ ↦ h_point a) (by simp) (by simp)
 ```
-<sub>`frag:552cf96c` · L911–943 · uses [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduction`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-39eeed39), [`reduction_surjective`](../../../../Lib/Weil/DualPair/Defs.lean/19-isGenerator_generator-and-3-more.md#frag-0fd6a855), [`primAddChar`](../../../../Lib/Weil/DualPair/Defs.lean/31-primAddChar.md#frag-48ae9dcc), [`primAddChar_reduction`](../../../../Lib/Weil/DualPair/Defs.lean/32-primAddChar_reduction-and-1-more.md#frag-0e82a532), [`selfDualAddChar_apply`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/04-selfDualAddChar_apply-and-3-more.md#frag-d2c492e4), [`isOfFinOrder_ψf`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/10-isOfFinOrder_-f-and-4-more.md#frag-fe71570c) +15 more</sub>
+<sub>`frag:552cf96c` · L911–943 · uses [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduction`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-39eeed39), [`reduction_surjective`](../../../../Lib/Weil/DualPair/Defs.lean/19-isGenerator_generator-and-3-more.md#frag-0fd6a855), [`primAddChar`](../../../../Lib/Weil/DualPair/Defs.lean/31-primAddChar.md#frag-48ae9dcc), [`primAddChar_reduction`](../../../../Lib/Weil/DualPair/Defs.lean/32-primAddChar_reduction-and-1-more.md#frag-0e82a532), [`selfDualAddChar_apply`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/04-selfDualAddChar_apply-and-3-more.md#frag-d2c492e4), [`isOfFinOrder_ψf`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/10-isOfFinOrder_-f-and-4-more.md#frag-fe71570c) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

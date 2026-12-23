@@ -37,6 +37,9 @@ content_hash: 4c07efcccf9d
 
 **Depends on:**
 - [`IsAdapted`](../IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsAdapted.slice_omega_vacElem`](../ZeroTerm.lean/27-IsAdapted.slice_omega_vacElem.md#frag-a2a8d092) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 
 **Used by:**
@@ -68,7 +71,7 @@ content_hash: 4c07efcccf9d
 noncomputable def vacuumFactor (h : D.IsAdapted 1 t) : ℂˣ :=
   Units.mk0 h.slice_omega_vacElem.choose h.slice_omega_vacElem.choose_spec.1
 ```
-<sub>`frag:001ed26b` · L80–84 · uses [`IsAdapted`](../IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`IsAdapted.slice_omega_vacElem`](../ZeroTerm.lean/27-IsAdapted.slice_omega_vacElem.md#frag-a2a8d092)</sub>
+<sub>`frag:001ed26b` · L80–84 · uses [`IsAdapted`](../IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`IsAdapted.slice_omega_vacElem`](../ZeroTerm.lean/27-IsAdapted.slice_omega_vacElem.md#frag-a2a8d092)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

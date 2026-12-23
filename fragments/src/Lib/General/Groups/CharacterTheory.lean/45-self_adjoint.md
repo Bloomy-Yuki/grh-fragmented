@@ -39,6 +39,7 @@ content_hash: 90d138c31286
 - [`IsCentralProj`](20-IsCentralProj.md#frag-959ae135)
 - [`map`](25-piTensorElem_mul_eq_zero-and-2-more.md#frag-18c0ef1b)
 - [`asAlgebraHom_eq_sum`](19-IsClassFunction.commute-and-1-more.md#frag-498893a3)
+- [`New.IsCentralProj.isChar_card_mul_coeff`](42-New.IsCentralProj.isChar_card_mul_coeff.md#frag-b8c2e176)
 
 **Used by:**
 - [`sum_norm_sq_conv_le`](46-sum_norm_sq_conv_le.md#frag-0222c152)
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
   simp only [asAlgebraHom_eq_sum, LinearMap.sum_apply, map_sum]
   exact Fintype.sum_equiv (.inv G) _ _ h_term
 ```
-<sub>`frag:d98855dc` · L894–902 · uses [`map`](25-piTensorElem_mul_eq_zero-and-2-more.md#frag-18c0ef1b), [`asAlgebraHom_eq_sum`](19-IsClassFunction.commute-and-1-more.md#frag-498893a3)</sub>
+<sub>`frag:d98855dc` · L894–902 · uses [`map`](25-piTensorElem_mul_eq_zero-and-2-more.md#frag-18c0ef1b), [`asAlgebraHom_eq_sum`](19-IsClassFunction.commute-and-1-more.md#frag-498893a3), [`New.IsCentralProj.isChar_card_mul_coeff`](42-New.IsCentralProj.isChar_card_mul_coeff.md#frag-b8c2e176)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

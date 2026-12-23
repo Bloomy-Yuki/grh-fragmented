@@ -102,7 +102,7 @@ TODO(agent): one line saying what this block is.
   · rw [ite_eq_right j.succ_ne_zero, sub_zero, Derivation.map_smul, smul_eq_C_mul]
     exact (dvd_pderiv_pow_pow _ j.succ_ne_zero y).mul_left _
 ```
-<sub>`frag:6e15c44d` · L396–411 · uses [`coupling`](02-coupling-and-2-more.md#frag-cee72af1), [`couplingSum`](02-coupling-and-2-more.md#frag-945554ee), [`hasSum_couplingSum`](05-hasSum_couplingSum-and-1-more.md#frag-b3dc2d28), [`continuous_pderiv`](../../../../Lib/General/Algebra/SeriesCongruences.lean/19-continuous_pderiv-and-1-more.md#frag-44e81a87), [`partnerPowerSum`](16-partnerPowerSum.md#frag-09cb40ee), [`summable_smul_partnerPowerSum`](22-summable_smul_partnerPowerSum.md#frag-fe999204), [`C_dvd_of_hasSum`](../../../../Lib/General/Algebra/SeriesCongruences.lean/23-C_dvd_of_hasSum.md#frag-d28b3d21), [`dvd_pderiv_coupling_sub`](18-dvd_pderiv_coupling_sub.md#frag-2b01b445) +1 more</sub>
+<sub>`frag:6e15c44d` · L396–411 · uses [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`coupling`](02-coupling-and-2-more.md#frag-cee72af1), [`couplingSum`](02-coupling-and-2-more.md#frag-945554ee), [`hasSum_couplingSum`](05-hasSum_couplingSum-and-1-more.md#frag-b3dc2d28), [`continuous_pderiv`](../../../../Lib/General/Algebra/SeriesCongruences.lean/19-continuous_pderiv-and-1-more.md#frag-44e81a87), [`partnerPowerSum`](16-partnerPowerSum.md#frag-09cb40ee), [`summable_smul_partnerPowerSum`](22-summable_smul_partnerPowerSum.md#frag-fe999204), [`C_dvd_of_hasSum`](../../../../Lib/General/Algebra/SeriesCongruences.lean/23-C_dvd_of_hasSum.md#frag-d28b3d21) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

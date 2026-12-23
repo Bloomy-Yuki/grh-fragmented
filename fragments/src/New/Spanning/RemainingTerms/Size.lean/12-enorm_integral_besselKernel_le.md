@@ -40,6 +40,8 @@ content_hash: ef7fee496608
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsNear`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-c81775c9) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -102,7 +104,7 @@ theorem enorm_integral_besselKernel_le [HasPrimitiveRoot5040 E] {γ : S.G E} (h_
       ∫⁻ y : NumberField.InfinitePlace E → 𝔰.G₁,
         ω y * ‖S.besselKernel .full γ y - S.besselKernel .cut γ y‖ₑ := by
 ```
-<sub>`frag:78941199` · L326–355 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`IsNear`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-c81775c9), [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`InCut`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-60ce504a), [`frameBox`](../../Bessel/Basic.lean/04-frameBox.md#frag-2379eef2) +4 more</sub>
+<sub>`frag:78941199` · L326–355 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsNear`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-c81775c9), [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -163,7 +165,7 @@ TODO(agent): one line saying what this block is.
   gcongr with z
   exact φ_enorm_le z
 ```
-<sub>`frag:ce47f42b` · L357–397 · uses [`boxedPoints`](../Box.lean/08-boxedPoints.md#frag-794c8159), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselKernel`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-3b23b64f), [`pairKernel`](../../Bessel/OpenCellPairing.lean/07-pairKernel.md#frag-7735a29a), [`besselFn`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-74a11c68), [`RealPlace.gramDiscReal`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b) +9 more</sub>
+<sub>`frag:ce47f42b` · L357–397 · uses [`boxedPoints`](../Box.lean/08-boxedPoints.md#frag-794c8159), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselKernel`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-3b23b64f), [`pairKernel`](../../Bessel/OpenCellPairing.lean/07-pairKernel.md#frag-7735a29a) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

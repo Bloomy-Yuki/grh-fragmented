@@ -38,6 +38,9 @@ content_hash: 5f443f671001
 
 **Depends on:**
 - [`weilRep`](12-weilRep.md#frag-8d8dcc3b)
+- [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`weilRep_apply_eq_integral`](14-weilRep_heisenbergOp-and-2-more.md#frag-9d195e48)
 - [`Model.integral_mul_beta_mul_eq`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-a7cefe0c) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
@@ -62,7 +65,7 @@ substitution up to its multiplier: for every model vector `v`, `(ω g v) x = Δ 
 lemma weilRep_apply_of_vacuum_smul (hg : ∀ y : W, e (g • y) = e y) (x : W) :
     weilRep A g v x = A.Δ g * v (g⁻¹ • x) := by
 ```
-<sub>`frag:c5e6c5b9` · L306–311 · uses [`weilRep`](12-weilRep.md#frag-8d8dcc3b)</sub>
+<sub>`frag:c5e6c5b9` · L306–311 · uses [`weilRep`](12-weilRep.md#frag-8d8dcc3b), [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +95,7 @@ TODO(agent): one line saying what this block is.
     _ = A.Δ g * ∫ y : W, v y * (H.β y (g⁻¹ • x) * e (g⁻¹ • x - y)) ∂μ := by simp_rw [h_kernel]
     _ = A.Δ g * v (g⁻¹ • x) := by rw [v.integral_mul_beta_mul_eq (g⁻¹ • x)]
 ```
-<sub>`frag:d1b34a6b` · L313–322 · uses [`weilRep`](12-weilRep.md#frag-8d8dcc3b), [`weilRep_apply_eq_integral`](14-weilRep_heisenbergOp-and-2-more.md#frag-9d195e48), [`Model.integral_mul_beta_mul_eq`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-a7cefe0c)</sub>
+<sub>`frag:d1b34a6b` · L313–322 · uses [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7), [`weilRep`](12-weilRep.md#frag-8d8dcc3b), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`weilRep_apply_eq_integral`](14-weilRep_heisenbergOp-and-2-more.md#frag-9d195e48), [`Model.integral_mul_beta_mul_eq`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-a7cefe0c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -95,7 +95,7 @@ lemma scaledDisc_t : C.scaledDisc C.t = C.a₁ ^ 4 - 64 := by
   rw [scaledDisc, deriv_derivWeierstrassP _ C.t_notMem, C.g₂_eq]
   linear_combination -(C.a₁ ^ 2 + 12 * ℘[C.periodPair] C.t) * C.a₁_sq
 ```
-<sub>`frag:49f4670a` · L594–598 · uses [`scaledDisc`](16-IsOrderTwo-and-1-more.md#frag-79c838a2), [`New.deriv_derivWeierstrassP`](../Sigma/Basic.lean/37-New.deriv_derivWeierstrassP.md#frag-e141854a)</sub>
+<sub>`frag:49f4670a` · L594–598 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`scaledDisc`](16-IsOrderTwo-and-1-more.md#frag-79c838a2), [`New.deriv_derivWeierstrassP`](../Sigma/Basic.lean/37-New.deriv_derivWeierstrassP.md#frag-e141854a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

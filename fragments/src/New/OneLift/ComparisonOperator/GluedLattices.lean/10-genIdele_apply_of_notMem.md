@@ -37,6 +37,7 @@ content_hash: bc1343817a0f
 
 **Depends on:**
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`_root_.New.DescentPair.genIdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-d2d25b2f)
 - [`generator_spec`](../../../../Lib/Weil/DualPair/Defs.lean/21-generator_mem-and-5-more.md#frag-1636f9bd) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`places_levelModulus_false`](04-levelModulus_ideal_le-and-1-more.md#frag-6429a825)
@@ -62,7 +63,7 @@ lemma genIdele_apply_of_notMem {w : FinPlace E} (hw : w ∉ range O.chosenPlace)
   obtain ⟨-, h_one, -⟩ := generator_spec (O.levelModulus 1 false)
   exact h_one w (by rwa [places_levelModulus_false])
 ```
-<sub>`frag:e56b97b9` · L165–170 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`_root_.New.DescentPair.genIdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-d2d25b2f), [`generator_spec`](../../../../Lib/Weil/DualPair/Defs.lean/21-generator_mem-and-5-more.md#frag-1636f9bd), [`places_levelModulus_false`](04-levelModulus_ideal_le-and-1-more.md#frag-6429a825)</sub>
+<sub>`frag:e56b97b9` · L165–170 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`_root_.New.DescentPair.genIdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-d2d25b2f), [`generator_spec`](../../../../Lib/Weil/DualPair/Defs.lean/21-generator_mem-and-5-more.md#frag-1636f9bd), [`places_levelModulus_false`](04-levelModulus_ideal_le-and-1-more.md#frag-6429a825)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

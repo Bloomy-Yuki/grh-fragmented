@@ -35,7 +35,9 @@ content_hash: 40b371f45c6f
 <!-- frag:links -->
 **Source:** [`src/Lib/General/Geometry/EtaleCharts.lean` L530–539](../../../../../../src/Lib/General/Geometry/EtaleCharts.lean#L530-L539) · **File overview:** [EtaleCharts.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`EtaleChart`](05-EtaleChart.md#frag-02e7344c)
 
 **Used by:**
 - [`hodge_vanishing_along_diagonal`](../../../Cohomology/Hodge/DepthVanishing.lean/12-hodge_vanishing_along_diagonal.md#frag-e1b2101c) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
@@ -63,7 +65,7 @@ TODO(agent): one line saying what this block is.
 /-- The ring homomorphism k[X_i] → R sending X_i to x_i. -/
 abbrev polyEval : MvPolynomial (Fin d) k →+* R := (aeval (R := k) x).toRingHom
 ```
-<sub>`frag:9b5e37db` · L530–533</sub>
+<sub>`frag:9b5e37db` · L530–533 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +89,7 @@ to the i-th coordinate of a. -/
 abbrev EtaleChart.polyAlgebra : Algebra (MvPolynomial (Fin d) k) a.coordRing :=
   (polyEval a.coordinate).toAlgebra
 ```
-<sub>`frag:27e2b524` · L536–539 · uses [`polyEval`](#frag-9b5e37db)</sub>
+<sub>`frag:27e2b524` · L536–539 · uses [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`polyEval`](#frag-9b5e37db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

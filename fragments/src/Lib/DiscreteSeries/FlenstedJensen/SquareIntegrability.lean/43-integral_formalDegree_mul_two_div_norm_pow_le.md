@@ -38,6 +38,7 @@ content_hash: 27465aa61429
 
 **Depends on:**
 - [`HasLargeGap`, `formalDegree`, `dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`_root_.New.formalDegree_pos`, `memLp`](21-integrable-and-3-more.md#frag-c23a0ed5)
 - [`measure_ball_le_integral_dsCoeff`](41-measure_ball_le_integral_dsCoeff.md#frag-2717d661)
@@ -69,7 +70,7 @@ theorem integral_formalDegree_mul_two_div_norm_pow_le [hg : l.HasLargeGap B]
     ∫ g : USign ε, l.formalDegree * (2 / ‖(g : Matrix n n ℂ)‖) ^ c ≤
       8 * (2000 * (card n + L + 1) ^ 6) ^ (2 * card n ^ 2) * 2 ^ c := by
 ```
-<sub>`frag:0eaa7a8f` · L983–992 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`formalDegree`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e)</sub>
+<sub>`frag:0eaa7a8f` · L983–992 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`formalDegree`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +113,7 @@ TODO(agent): one line saying what this block is.
         grw [h_layers, ENNReal.toReal_ofReal (by positivity)]
     _ = 8 * K ^ (2 * card n ^ 2) * 2 ^ c := by field
 ```
-<sub>`frag:f048e098` · L994–1016 · uses [`formalDegree`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`_root_.New.formalDegree_pos`](21-integrable-and-3-more.md#frag-c23a0ed5), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`measure_ball_le_integral_dsCoeff`](41-measure_ball_le_integral_dsCoeff.md#frag-2717d661), [`memLp`](21-integrable-and-3-more.md#frag-b6e6cbf7), [`HCParam.dsGenerator`](12-HCParam.DsModule-and-2-more.md#frag-28ebd08e), [`New.integral_rpow_neg_le_of_measure_sublevel_le`](../../../General/Measure/IntegralOperators.lean/07-New.integral_rpow_neg_le_of_measure_sublevel_le.md#frag-03c394d6) +1 more</sub>
+<sub>`frag:f048e098` · L994–1016 · uses [`formalDegree`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`_root_.New.formalDegree_pos`](21-integrable-and-3-more.md#frag-c23a0ed5), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`measure_ball_le_integral_dsCoeff`](41-measure_ball_le_integral_dsCoeff.md#frag-2717d661), [`memLp`](21-integrable-and-3-more.md#frag-b6e6cbf7), [`HCParam.dsGenerator`](12-HCParam.DsModule-and-2-more.md#frag-28ebd08e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

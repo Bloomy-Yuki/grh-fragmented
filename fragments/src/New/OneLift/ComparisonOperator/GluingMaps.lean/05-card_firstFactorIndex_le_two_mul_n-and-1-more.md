@@ -39,6 +39,9 @@ content_hash: e6da83c9d536
 
 **Depends on:**
 - [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`n`, `t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`card_firstFactorIndex`, `six_mul_r_le_n`, `hundred_mul_m_add_nine_lt_k`, `t_eq_five_mul_r`](../ExchangeData.lean/17-kernelWeight_of_eq_one-and-5-more.md#frag-bb4c2a90) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`r_add_one`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-7f5f3d10) · `src/New/Reduction/Data/Magnitudes.lean`
@@ -66,7 +69,7 @@ lemma card_firstFactorIndex_le_two_mul_n : card (FirstFactorIndex j) ≤ 2 * D.n
   rw [card_firstFactorIndex]
   linarith [D.six_mul_r_le_n, D.r_add_one, D.hundred_mul_m_add_nine_lt_k]
 ```
-<sub>`frag:babadbf2` · L102–105 · uses [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`card_firstFactorIndex`](../ExchangeData.lean/17-kernelWeight_of_eq_one-and-5-more.md#frag-bb4c2a90), [`six_mul_r_le_n`](../ExchangeData.lean/17-kernelWeight_of_eq_one-and-5-more.md#frag-2cc3f03c), [`r_add_one`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-7f5f3d10), [`hundred_mul_m_add_nine_lt_k`](../ExchangeData.lean/17-kernelWeight_of_eq_one-and-5-more.md#frag-7a5a8bc4)</sub>
+<sub>`frag:babadbf2` · L102–105 · uses [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`card_firstFactorIndex`](../ExchangeData.lean/17-kernelWeight_of_eq_one-and-5-more.md#frag-bb4c2a90), [`six_mul_r_le_n`](../ExchangeData.lean/17-kernelWeight_of_eq_one-and-5-more.md#frag-2cc3f03c), [`r_add_one`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-7f5f3d10) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +94,7 @@ lemma card_rowIndex_sum_fin_le_two_mul_n : card (D.RowIndex ⊕ Fin D.t) ≤ 2 *
   rw [D.card_rowIndex_sum_fin]
   linarith [D.six_mul_r_le_n, D.t_eq_five_mul_r]
 ```
-<sub>`frag:1836db74` · L108–112 · uses [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`card_rowIndex_sum_fin`](../../../UpperBound/Objects/Rows.lean/31-card_rowIndex_sum_fin.md#frag-07cb53f2), [`six_mul_r_le_n`](../ExchangeData.lean/17-kernelWeight_of_eq_one-and-5-more.md#frag-2cc3f03c), [`t_eq_five_mul_r`](../ExchangeData.lean/17-kernelWeight_of_eq_one-and-5-more.md#frag-dc14d33b)</sub>
+<sub>`frag:1836db74` · L108–112 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`card_rowIndex_sum_fin`](../../../UpperBound/Objects/Rows.lean/31-card_rowIndex_sum_fin.md#frag-07cb53f2), [`six_mul_r_le_n`](../ExchangeData.lean/17-kernelWeight_of_eq_one-and-5-more.md#frag-2cc3f03c), [`t_eq_five_mul_r`](../ExchangeData.lean/17-kernelWeight_of_eq_one-and-5-more.md#frag-dc14d33b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

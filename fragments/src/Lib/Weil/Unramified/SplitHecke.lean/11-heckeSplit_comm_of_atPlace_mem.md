@@ -37,6 +37,7 @@ content_hash: 26612f480b51
 
 **Depends on:**
 - [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`sphericalAt`](04-sphericalAt.md#frag-c4595a11)
 - [`Gf`, `localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -49,6 +50,7 @@ content_hash: 26612f480b51
 - [`heckeSplit_eq_heckeFun`](03-heckeSplit_eq_heckeFun.md#frag-135c8886)
 - [`isHeckeFunction_basicDoubleCoset`](../HeckeGL.lean/28-isHeckeFunction_basicDoubleCoset.md#frag-0d4dcf45) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`heckeSplit_comm_of_trivialOn`](08-heckeSplit_comm_of_trivialOn.md#frag-c60d76a0)
+- [`IsHeckeFunction.heckeFun_mem`](../../../Adelic/Hecke/Basic.lean/23-IsHeckeFunction.heckeFun_mem.md#frag-76d28c55) · `src/Lib/Adelic/Hecke/Basic.lean`
 
 **Used by:**
 - [`isHeckeStableAt_biInvariantPairs`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/15-isHeckeStableAt_biInvariantPairs.md#frag-02ab2200) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
@@ -71,7 +73,7 @@ lemma heckeSplit_comm_of_atPlace_mem (hw : w.IsSplit) (j : ℕ) (hv : v ∈ sphe
     {g : Gf E n} (hg : g.atPlace w ∈ localIntGL n w) :
     heckeSplit π hw j (π g v) = π g (heckeSplit π hw j v) := by
 ```
-<sub>`frag:09741d43` · L199–202 · uses [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`sphericalAt`](04-sphericalAt.md#frag-c4595a11), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`heckeSplit`](02-maxCompactAt-and-1-more.md#frag-bf7b5008)</sub>
+<sub>`frag:09741d43` · L199–202 · uses [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`sphericalAt`](04-sphericalAt.md#frag-c4595a11), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`heckeSplit`](02-maxCompactAt-and-1-more.md#frag-bf7b5008)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +110,7 @@ TODO(agent): one line saying what this block is.
     _ = π (g / k) (heckeSplit π hw j v) := (heckeSplit_comm_of_trivialOn hw j h_off).symm
     _ = π g (heckeSplit π hw j v) := by rw [h_g, h_fix_T]
 ```
-<sub>`frag:c06d6b67` · L204–220 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`mem_sphericalAt_iff`](07-mem_sphericalAt_iff-and-1-more.md#frag-c2fb98c6), [`Gf.trivialOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`mem_levelSpace`](../../../Adelic/Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-e1002804) +4 more</sub>
+<sub>`frag:c06d6b67` · L204–220 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`mem_sphericalAt_iff`](07-mem_sphericalAt_iff-and-1-more.md#frag-c2fb98c6), [`Gf.trivialOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

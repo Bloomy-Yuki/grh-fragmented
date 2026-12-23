@@ -38,7 +38,12 @@ content_hash: fe5b9417e8d5
 
 **Depends on:**
 - [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`typeProjection`](34-typeProjection-and-1-more.md#frag-185ebdd7)
+- [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isCentralProj_tupleIdem`](../../../../Lib/LocalGL/Green/LabelCharacters.lean/19-isCentralProj_tupleIdem-and-2-more.md#frag-5e326609) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 
 **Used by:**
@@ -67,7 +72,7 @@ lemma IsLiftSetting.typeProjection_eq_self_of_mem_range [DecidableEq n] {y : O.F
 
 end Labels
 ```
-<sub>`frag:4157861b` · L749–755 · uses [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`typeProjection`](34-typeProjection-and-1-more.md#frag-185ebdd7), [`isCentralProj_tupleIdem`](../../../../Lib/LocalGL/Green/LabelCharacters.lean/19-isCentralProj_tupleIdem-and-2-more.md#frag-5e326609)</sub>
+<sub>`frag:4157861b` · L749–755 · uses [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`typeProjection`](34-typeProjection-and-1-more.md#frag-185ebdd7), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`isCentralProj_tupleIdem`](../../../../Lib/LocalGL/Green/LabelCharacters.lean/19-isCentralProj_tupleIdem-and-2-more.md#frag-5e326609)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

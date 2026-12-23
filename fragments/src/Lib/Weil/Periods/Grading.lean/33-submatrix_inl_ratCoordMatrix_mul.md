@@ -39,6 +39,8 @@ content_hash: 628e063cffdc
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`besselGroup`](09-besselGroup.md#frag-1c1be7eb)
+- [`Grading`](03-Grading.md#frag-8d1e1435)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6)
 - [`gradeOf`](04-gradeOf.md#frag-87d30951)
 - [`mem_besselGroup_iff`](29-mem_besselGroup_iff.md#frag-9763ce49)
@@ -66,7 +68,7 @@ lemma submatrix_inl_ratCoordMatrix_mul {g h : G E ε} (hg : g ∈ Y.besselGroup)
       (V.ratCoordMatrix g).submatrix (Y.indexEquiv ∘ Sum.inl) (Y.indexEquiv ∘ Sum.inl) *
         (V.ratCoordMatrix h).submatrix (Y.indexEquiv ∘ Sum.inl) (Y.indexEquiv ∘ Sum.inl) := by
 ```
-<sub>`frag:eed31321` · L585–591 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6)</sub>
+<sub>`frag:eed31321` · L585–591 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ TODO(agent): one line saying what this block is.
         Matrix.one_apply_ne (by simp), mul_zero]
   exact Matrix.ext fun x y ↦ by simp [Matrix.mul_apply, reindex_equiv Y.indexEquiv, h_string]
 ```
-<sub>`frag:3b01da19` · L593–603 · uses [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`gradeOf`](04-gradeOf.md#frag-87d30951), [`mem_besselGroup_iff`](29-mem_besselGroup_iff.md#frag-9763ce49), [`gradeOf_inl`](05-gradeOf_inl-and-1-more.md#frag-008f11f6), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2)</sub>
+<sub>`frag:3b01da19` · L593–603 · uses [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Grading`](03-Grading.md#frag-8d1e1435), [`gradeOf`](04-gradeOf.md#frag-87d30951), [`mem_besselGroup_iff`](29-mem_besselGroup_iff.md#frag-9763ce49), [`gradeOf_inl`](05-gradeOf_inl-and-1-more.md#frag-008f11f6), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,8 +38,8 @@ content_hash: e1639e23975d
 
 **Depends on:**
 - [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2) · `src/Lib/Cyclotomic/Stickelberger.lean`
+- [`ClosurePlace`, `DiscreteUnits`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
-- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`cyclotomicCharMod`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 
@@ -79,7 +79,7 @@ private lemma nsmul_galUnitsRep_sub_eq_zero_of_isJacobiFamily
   rw [smul_sub, ← map_nsmul, sub_eq_zero]
   exact hJ.galUnitsRep_apply hx σ a ha
 ```
-<sub>`frag:fc2cb9bc` · L661–679 · uses [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cyclotomicCharMod`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff)</sub>
+<sub>`frag:fc2cb9bc` · L661–679 · uses [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cyclotomicCharMod`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

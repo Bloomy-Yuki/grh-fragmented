@@ -39,6 +39,7 @@ content_hash: 53ce15135901
 **Depends on:**
 - [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`monomialSection`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac) · `src/Lib/CM/Sigma/ThetaSections.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`spanningExponents`](../../Sigma/ThetaSections.lean/45-spanningExponents.md#frag-7d3e384c) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`Λ`, `θ`, `translatedY`, `translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 - [`mk_mem_spanningExponents`](../../Sigma/ThetaSections.lean/46-mk_mem_spanningExponents.md#frag-7d1644ab) · `src/Lib/CM/Sigma/ThetaSections.lean`
@@ -74,7 +75,7 @@ lemma exists_mem_span_monomialSection_eq_theta_pow_mul_eval {P : Polynomial ℂ}
         ⟨he, monomialDeg_sub_sub (h_deg i (Polynomial.mem_support_iff.1 hi))⟩)))
   · simp only [C.theta_pow_mul_eval_eq_sum h_deg hz, Finset.sum_apply, Pi.smul_apply, smul_eq_mul]
 ```
-<sub>`frag:8a8930c2` · L199–213 · uses [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`monomialSection`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac), [`spanningExponents`](../../Sigma/ThetaSections.lean/45-spanningExponents.md#frag-7d3e384c), [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`mk_mem_spanningExponents`](../../Sigma/ThetaSections.lean/46-mk_mem_spanningExponents.md#frag-7d1644ab) +2 more</sub>
+<sub>`frag:8a8930c2` · L199–213 · uses [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`monomialSection`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`spanningExponents`](../../Sigma/ThetaSections.lean/45-spanningExponents.md#frag-7d3e384c), [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

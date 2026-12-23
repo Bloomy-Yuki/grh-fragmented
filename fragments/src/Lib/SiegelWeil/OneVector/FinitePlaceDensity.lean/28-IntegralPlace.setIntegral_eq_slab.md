@@ -37,6 +37,7 @@ content_hash: 15cca6ba8399
 **Source:** [`src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean` L534–589](../../../../../../src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean#L534-L589) · **File overview:** [FinitePlaceDensity.lean](README.md)
 
 **Depends on:**
+- [`IntegralPlace`](02-IntegralPlace.md#frag-6b7ab891)
 - [`integers`](03-integers.md#frag-6a44d18c)
 - [`skewMeasure_setOf_mul_mem`](07-skewMeasure_setOf_mul_mem.md#frag-fe11ebcd)
 - [`star_dotProduct_mulVec_comm`](../../../Adelic/Witt/WittTheorem.lean/03-star_dotProduct_mulVec_comm.md#frag-b2039605) · `src/Lib/Adelic/Witt/WittTheorem.lean`
@@ -71,7 +72,7 @@ lemma IntegralPlace.setIntegral_eq_slab (hJ : Jᴴ = J) (hψ : ∀ x : A, P.ψ (
         ∫⁻ x : κ → A in {x : κ → A | u⁻¹.1 * (P.skewUnit * (star x ⬝ᵥ J *ᵥ x - α)) ∈ O},
           f x).toReal := by
 ```
-<sub>`frag:a6ca2d03` · L534–547</sub>
+<sub>`frag:a6ca2d03` · L534–547 · uses [`IntegralPlace`](02-IntegralPlace.md#frag-6b7ab891)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -132,7 +133,7 @@ TODO(agent): one line saying what this block is.
       rw [toReal_mul, lintegral_coe_eq_integral _ f_int.restrict,
         toReal_ofReal (integral_nonneg fun x ↦ (f x).coe_nonneg), Measure.real]
 ```
-<sub>`frag:668055a8` · L549–589 · uses [`integers`](03-integers.md#frag-6a44d18c), [`skewMeasure_setOf_mul_mem`](07-skewMeasure_setOf_mul_mem.md#frag-fe11ebcd), [`star_dotProduct_mulVec_comm`](../../../Adelic/Witt/WittTheorem.lean/03-star_dotProduct_mulVec_comm.md#frag-b2039605), [`setIntegral_char`](../../../General/Measure/HaarNormalisation.lean/04-setIntegral_char.md#frag-8771c28d), [`IntegralPlace.psi_skew_eq_one_iff`](27-IntegralPlace.psi_skew_eq_one_iff.md#frag-2b8ff25d)</sub>
+<sub>`frag:668055a8` · L549–589 · uses [`integers`](03-integers.md#frag-6a44d18c), [`IntegralPlace`](02-IntegralPlace.md#frag-6b7ab891), [`skewMeasure_setOf_mul_mem`](07-skewMeasure_setOf_mul_mem.md#frag-fe11ebcd), [`star_dotProduct_mulVec_comm`](../../../Adelic/Witt/WittTheorem.lean/03-star_dotProduct_mulVec_comm.md#frag-b2039605), [`setIntegral_char`](../../../General/Measure/HaarNormalisation.lean/04-setIntegral_char.md#frag-8771c28d), [`IntegralPlace.psi_skew_eq_one_iff`](27-IntegralPlace.psi_skew_eq_one_iff.md#frag-2b8ff25d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

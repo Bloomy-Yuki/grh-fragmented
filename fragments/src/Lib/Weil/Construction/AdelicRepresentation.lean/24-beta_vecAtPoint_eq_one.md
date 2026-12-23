@@ -38,6 +38,7 @@ content_hash: 0a035e5bf2d8
 **Depends on:**
 - [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdForm_vecAtPoint`](../../../Adelic/Unitary/RationalPoints.lean/09-stdForm_vecAtPoint.md#frag-1857e15a) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 
 **Used by:**
@@ -62,7 +63,7 @@ lemma beta_vecAtPoint_eq_one (x y : n → E) :
     (adelicHeisenberg E s).β (V.vecAtPoint x) (V.vecAtPoint y) = 1 := by
   simp [adelicHeisenberg, stdForm_vecAtPoint, ← map_mul]
 ```
-<sub>`frag:18164e5e` · L528–532 · uses [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`stdForm_vecAtPoint`](../../../Adelic/Unitary/RationalPoints.lean/09-stdForm_vecAtPoint.md#frag-1857e15a)</sub>
+<sub>`frag:18164e5e` · L528–532 · uses [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdForm_vecAtPoint`](../../../Adelic/Unitary/RationalPoints.lean/09-stdForm_vecAtPoint.md#frag-1857e15a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

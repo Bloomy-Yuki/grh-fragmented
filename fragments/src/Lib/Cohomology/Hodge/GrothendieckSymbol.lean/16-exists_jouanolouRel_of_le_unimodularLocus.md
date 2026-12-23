@@ -37,8 +37,9 @@ content_hash: 2a5a1ccf8e87
 **Source:** [`src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean` L326–329](../../../../../../src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean#L326-L329) · **File overview:** [GrothendieckSymbol.lean](README.md)
 
 **Depends on:**
-- [`unimodularLocus`](13-volumeForm-and-3-more.md#frag-f459ab78)
+- [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`unimodularLocus`](13-volumeForm-and-3-more.md#frag-f459ab78)
 - [`jouanolouRel`](06-jouanolouRel.md#frag-a2ada371)
 - [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`exists_jouanolouRel_of_unimodular`](07-exists_jouanolouRel_of_unimodular.md#frag-2ed3895d)
@@ -62,7 +63,7 @@ lemma exists_jouanolouRel_of_le_unimodularLocus (hf : U ≤ unimodularLocus f) (
     ∀ σ ∈ U.obj C, ∃ l, (σ, l) ∈ (jouanolouRel (pointMap ⟨f⟩)).obj C :=
   fun _ hσ ↦ exists_jouanolouRel_of_unimodular C _ (hf C hσ)
 ```
-<sub>`frag:cf29c600` · L326–329 · uses [`unimodularLocus`](13-volumeForm-and-3-more.md#frag-f459ab78), [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`jouanolouRel`](06-jouanolouRel.md#frag-a2ada371), [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`exists_jouanolouRel_of_unimodular`](07-exists_jouanolouRel_of_unimodular.md#frag-2ed3895d)</sub>
+<sub>`frag:cf29c600` · L326–329 · uses [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`unimodularLocus`](13-volumeForm-and-3-more.md#frag-f459ab78), [`jouanolouRel`](06-jouanolouRel.md#frag-a2ada371), [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`exists_jouanolouRel_of_unimodular`](07-exists_jouanolouRel_of_unimodular.md#frag-2ed3895d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

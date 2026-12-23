@@ -38,6 +38,7 @@ content_hash: 5ac883bf7425
 
 **Depends on:**
 - [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Λ`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 - [`finiteImage`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
@@ -67,7 +68,7 @@ lemma mul_sum_mul_conj_mem_lattice {C : CMLattice P.d} {a : ℂ} {x y : P.E s} (
   rw [mul_comm]
   exact C.mul_mem_of_quadInt (sum_mul_conj_mem_quadInt hy hx) ha
 ```
-<sub>`frag:b228110b` · L739–746 · uses [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`Λ`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`finiteImage`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`sum_mul_conj_mem_quadInt`](11-sum_mul_conj_mem_quadInt.md#frag-a7fcb061)</sub>
+<sub>`frag:b228110b` · L739–746 · uses [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`Λ`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`finiteImage`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`sum_mul_conj_mem_quadInt`](11-sum_mul_conj_mem_quadInt.md#frag-a7fcb061)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

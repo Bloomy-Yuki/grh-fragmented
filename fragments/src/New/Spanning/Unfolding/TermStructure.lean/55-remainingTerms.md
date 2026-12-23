@@ -36,6 +36,8 @@ content_hash: 9bbbb6768016
 **Source:** [`src/New/Spanning/Unfolding/TermStructure.lean` L925–930](../../../../../../src/New/Spanning/Unfolding/TermStructure.lean#L925-L930) · **File overview:** [TermStructure.lean](README.md)
 
 **Depends on:**
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951) · `src/New/Spanning/Unfolding/Terms.lean`
@@ -71,7 +73,7 @@ def remainingTerms : Set (S.G E) :=
   {γ : S.G E | S.termDisc γ ≠ 0 ∨
     S.CharsAgree γ ∧ S.termDisc γ = 0 ∧ isotropicSpan 1 ≠ isotropicSpan γ.val.val}
 ```
-<sub>`frag:ae04468b` · L925–930 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`isotropicSpan`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ec4cff1e)</sub>
+<sub>`frag:ae04468b` · L925–930 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`isotropicSpan`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ec4cff1e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

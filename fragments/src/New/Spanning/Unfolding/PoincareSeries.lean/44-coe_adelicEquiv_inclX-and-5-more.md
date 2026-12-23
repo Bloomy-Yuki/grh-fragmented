@@ -43,10 +43,16 @@ content_hash: 4b3494b38a62
 
 **Depends on:**
 - [`Fits`](02-Fits.md#frag-0d753256)
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`, `stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`adelicEquiv`](05-ratEquiv-and-1-more.md#frag-2330e45a)
 - [`inclX`](../../../../Lib/Weil/Periods/Grading.lean/07-inclX.md#frag-f731f0c0) · `src/Lib/Weil/Periods/Grading.lean`
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G.toUnitary`](../../../../Lib/Adelic/Unitary/Defs.lean/23-G.toUnitary.md#frag-121eb792) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`New.Shape.submatrix_fromBlocks_besselIndexEquiv`](39-New.Shape.submatrix_fromBlocks_besselIndexEquiv.md#frag-1ebcc3fc)
@@ -56,7 +62,6 @@ content_hash: 4b3494b38a62
 - [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`finiteEquiv`](10-finiteEquiv.md#frag-16ea3d9f)
 - [`finiteEquiv_eq_conj_adelicToFin`](11-finiteEquiv_eq_conj_adelicToFin.md#frag-5b5d707d)
-- [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`inclXFin`](../../../../Lib/Weil/Periods/Grading.lean/44-besselFin-and-1-more.md#frag-ae386f95) · `src/Lib/Weil/Periods/Grading.lean`
 - [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`finiteEquiv_mem_latticeStabilizer_iff`](13-finiteEquiv_mem_latticeStabilizer_iff.md#frag-161fb258)
@@ -89,7 +94,7 @@ lemma coe_adelicEquiv_inclX (X : S.Fits V l kw Y η) (a : New.G E (1 : 𝔰.κ �
   rw [← Shape.submatrix_fromBlocks_besselIndexEquiv, ← X.index_eq]
   simp [adelicEquiv, inclX, U.reindex, U.sum]
 ```
-<sub>`frag:d0f9daad` · L944–950 · uses [`Fits`](02-Fits.md#frag-0d753256), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`adelicEquiv`](05-ratEquiv-and-1-more.md#frag-2330e45a), [`inclX`](../../../../Lib/Weil/Periods/Grading.lean/07-inclX.md#frag-f731f0c0), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G.toUnitary`](../../../../Lib/Adelic/Unitary/Defs.lean/23-G.toUnitary.md#frag-121eb792), [`New.Shape.submatrix_fromBlocks_besselIndexEquiv`](39-New.Shape.submatrix_fromBlocks_besselIndexEquiv.md#frag-1ebcc3fc) +2 more</sub>
+<sub>`frag:d0f9daad` · L944–950 · uses [`Fits`](02-Fits.md#frag-0d753256), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +121,7 @@ lemma adelicToFin_adelicEquiv_inclX (X : S.Fits V l kw Y η) (a : New.G E (1 : �
   simp [adelicToFin, U.map, inclHFin, toBesselH, Units.ext_iff, coe_adelicEquiv_inclX,
     fromBlocks_map, h_snd]
 ```
-<sub>`frag:cf02b682` · L953–959 · uses [`Fits`](02-Fits.md#frag-0d753256), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`adelicToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-17f7710c), [`adelicEquiv`](05-ratEquiv-and-1-more.md#frag-2330e45a), [`inclX`](../../../../Lib/Weil/Periods/Grading.lean/07-inclX.md#frag-f731f0c0), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`G.toUnitary`](../../../../Lib/Adelic/Unitary/Defs.lean/23-G.toUnitary.md#frag-121eb792), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) +3 more</sub>
+<sub>`frag:cf02b682` · L953–959 · uses [`Fits`](02-Fits.md#frag-0d753256), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -143,7 +148,7 @@ lemma finiteEquiv_inclX (X : S.Fits V l kw Y η) (a : New.G E (1 : 𝔰.κ → �
   rw [finiteEquiv_eq_conj_adelicToFin, adelicToFin_adelicEquiv_inclX,
     ((X.central _).map _).inv_mul_cancel]
 ```
-<sub>`frag:f929346b` · L962–968 · uses [`Fits`](02-Fits.md#frag-0d753256), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`finiteEquiv`](10-finiteEquiv.md#frag-16ea3d9f), [`inclX`](../../../../Lib/Weil/Periods/Grading.lean/07-inclX.md#frag-f731f0c0), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`finiteEquiv_eq_conj_adelicToFin`](11-finiteEquiv_eq_conj_adelicToFin.md#frag-5b5d707d), [`adelicToFin_adelicEquiv_inclX`](#frag-cf02b682)</sub>
+<sub>`frag:f929346b` · L962–968 · uses [`Fits`](02-Fits.md#frag-0d753256), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -169,7 +174,7 @@ lemma finiteEquiv_inclXFin (X : S.Fits V l kw Y η) (a : Gf E 𝔰.κ) :
   -- `Y.inclXFin a` is by definition the finite component of `Y.inclX (1, a)`.
   X.finiteEquiv_inclX (1, a)
 ```
-<sub>`frag:dc850eba` · L971–976 · uses [`Fits`](02-Fits.md#frag-0d753256), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`finiteEquiv`](10-finiteEquiv.md#frag-16ea3d9f), [`inclXFin`](../../../../Lib/Weil/Periods/Grading.lean/44-besselFin-and-1-more.md#frag-ae386f95), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`finiteEquiv_inclX`](#frag-f929346b)</sub>
+<sub>`frag:dc850eba` · L971–976 · uses [`Fits`](02-Fits.md#frag-0d753256), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -195,7 +200,7 @@ lemma inclXFin_mem_stdLevel_iff (X : S.Fits V l kw Y η) (a : Gf E 𝔰.κ) :
     Y.inclXFin a ∈ stdLevel E 𝔰.BesselIndex ↔ S.inclHFin a ∈ S.latticeStabilizer := by
   rw [← X.finiteEquiv_mem_latticeStabilizer_iff, finiteEquiv_inclXFin]
 ```
-<sub>`frag:dff42f99` · L979–984 · uses [`Fits`](02-Fits.md#frag-0d753256), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`inclXFin`](../../../../Lib/Weil/Periods/Grading.lean/44-besselFin-and-1-more.md#frag-ae386f95), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`finiteEquiv_mem_latticeStabilizer_iff`](13-finiteEquiv_mem_latticeStabilizer_iff.md#frag-161fb258) +1 more</sub>
+<sub>`frag:dff42f99` · L979–984 · uses [`Fits`](02-Fits.md#frag-0d753256), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -220,7 +225,7 @@ lemma inclXFin_mem_stdPrincipalLevel_iff (X : S.Fits V l kw Y η) (a : Gf E 𝔰
     Y.inclXFin a ∈ S.stdPrincipalLevel ↔ S.inclHFin a ∈ S.principalLevel := by
   rw [X.mem_stdPrincipalLevel_iff, finiteEquiv_inclXFin]
 ```
-<sub>`frag:d98ad18a` · L987–991 · uses [`Fits`](02-Fits.md#frag-0d753256), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`inclXFin`](../../../../Lib/Weil/Periods/Grading.lean/44-besselFin-and-1-more.md#frag-ae386f95), [`stdPrincipalLevel`](03-stdPrincipalLevel.md#frag-ee28c16d), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b), [`mem_stdPrincipalLevel_iff`](15-mem_stdPrincipalLevel_iff.md#frag-9902847c), [`finiteEquiv_inclXFin`](#frag-dc850eba)</sub>
+<sub>`frag:d98ad18a` · L987–991 · uses [`Fits`](02-Fits.md#frag-0d753256), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

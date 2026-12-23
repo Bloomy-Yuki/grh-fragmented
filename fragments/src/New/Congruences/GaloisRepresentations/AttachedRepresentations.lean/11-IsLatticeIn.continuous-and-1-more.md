@@ -38,6 +38,9 @@ content_hash: 794e1eea7269
 **Depends on:**
 - [`Selmer.IsLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/23-Selmer.IsLatticeIn.md#frag-0bf7ed60) · `src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`
 - [`AbsGal`](../SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 - [`IsLatticeIn.exists_algHom`](10-IsLatticeIn.exists_algHom.md#frag-d526f53e)
 
 **Used by:**
@@ -59,7 +62,7 @@ lemma IsLatticeIn.continuous (h : IsLatticeIn R u) (hR : Continuous R) : Continu
   obtain ⟨Q, hQ⟩ := h
   exact IsInducing.subtypeVal.matrix_map.continuous_iff.2 (.congr (by fun_prop) hQ)
 ```
-<sub>`frag:f59b08f3` · L302–306 · uses [`Selmer.IsLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/23-Selmer.IsLatticeIn.md#frag-0bf7ed60)</sub>
+<sub>`frag:f59b08f3` · L302–306 · uses [`Selmer.IsLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/23-Selmer.IsLatticeIn.md#frag-0bf7ed60), [`AbsGal`](../SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -83,7 +86,7 @@ lemma IsLatticeIn.eq_one (h : IsLatticeIn R u) {g : AbsGal D} (hg : R g = 1) : u
   obtain ⟨F, hF_inj, hF_u, -⟩ := h.exists_algHom
   exact hF_inj (by simp [hF_u, hg])
 ```
-<sub>`frag:b90ece02` · L309–312 · uses [`Selmer.IsLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/23-Selmer.IsLatticeIn.md#frag-0bf7ed60), [`AbsGal`](../SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`IsLatticeIn.exists_algHom`](10-IsLatticeIn.exists_algHom.md#frag-d526f53e)</sub>
+<sub>`frag:b90ece02` · L309–312 · uses [`Selmer.IsLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/23-Selmer.IsLatticeIn.md#frag-0bf7ed60), [`AbsGal`](../SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`IsLatticeIn.exists_algHom`](10-IsLatticeIn.exists_algHom.md#frag-d526f53e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

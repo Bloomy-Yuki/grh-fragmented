@@ -38,11 +38,13 @@ content_hash: 32a24cc2d7ba
 
 **Depends on:**
 - [`integralSeriesRing`](15-integralSeriesRing.md#frag-4febd673)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`mem_integralSeriesRing`, `isSeriesGenerator_translatedY`](16-mem_integralSeriesRing-and-1-more.md#frag-1913b07a)
 - [`derivative_seriesToCp`](02-seriesToCp_eq_map-and-3-more.md#frag-2cdeabaa)
 - [`derivative_taylorVia_translatedY`](../../Sigma/ThetaSections.lean/53-derivative_taylorVia_translatedY.md#frag-2e05e3d4) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`taylorVia_translatedX_mem_integralSeriesRing`](18-taylorVia_translatedX_mem_integralSeriesRing.md#frag-3e94fcb6)
 - [`norm_a₁_le_one`](../../Integrality/TorsionValues.lean/04-norm_a1_le_one.md#frag-0f32a041) · `src/Lib/CM/Integrality/TorsionValues.lean`
+- [`generator_mem`](09-generator_mem.md#frag-82e982a5)
 
 **Used by:**
 - [`norm_coeff_pow_taylorVia_translatedX_recursion_lt_one`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/16-norm_coeff_pow_taylorVia_translatedX_recursion_lt_one.md#frag-9e332e48) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
@@ -68,7 +70,7 @@ stable under the derivative `d/dz`. -/
 lemma derivative_mem_integralSeriesRing {f : ℂ_[p]⟦X⟧} (hf : f ∈ C.integralSeriesRing) :
     d⁄dX f ∈ C.integralSeriesRing := by
 ```
-<sub>`frag:d85575ea` · L363–370 · uses [`integralSeriesRing`](15-integralSeriesRing.md#frag-4febd673)</sub>
+<sub>`frag:d85575ea` · L363–370 · uses [`integralSeriesRing`](15-integralSeriesRing.md#frag-4febd673), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +105,7 @@ end New
 
 end IntegralParameter
 ```
-<sub>`frag:96c265b5` · L372–386 · uses [`mem_integralSeriesRing`](16-mem_integralSeriesRing-and-1-more.md#frag-1913b07a), [`isSeriesGenerator_translatedY`](16-mem_integralSeriesRing-and-1-more.md#frag-c189330b), [`derivative_seriesToCp`](02-seriesToCp_eq_map-and-3-more.md#frag-2cdeabaa), [`derivative_taylorVia_translatedY`](../../Sigma/ThetaSections.lean/53-derivative_taylorVia_translatedY.md#frag-2e05e3d4), [`taylorVia_translatedX_mem_integralSeriesRing`](18-taylorVia_translatedX_mem_integralSeriesRing.md#frag-3e94fcb6), [`norm_a₁_le_one`](../../Integrality/TorsionValues.lean/04-norm_a1_le_one.md#frag-0f32a041)</sub>
+<sub>`frag:96c265b5` · L372–386 · uses [`mem_integralSeriesRing`](16-mem_integralSeriesRing-and-1-more.md#frag-1913b07a), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`isSeriesGenerator_translatedY`](16-mem_integralSeriesRing-and-1-more.md#frag-c189330b), [`derivative_seriesToCp`](02-seriesToCp_eq_map-and-3-more.md#frag-2cdeabaa), [`derivative_taylorVia_translatedY`](../../Sigma/ThetaSections.lean/53-derivative_taylorVia_translatedY.md#frag-2e05e3d4), [`taylorVia_translatedX_mem_integralSeriesRing`](18-taylorVia_translatedX_mem_integralSeriesRing.md#frag-3e94fcb6), [`norm_a₁_le_one`](../../Integrality/TorsionValues.lean/04-norm_a1_le_one.md#frag-0f32a041), [`generator_mem`](09-generator_mem.md#frag-82e982a5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

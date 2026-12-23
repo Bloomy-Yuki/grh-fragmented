@@ -37,13 +37,16 @@ content_hash: adfcf6488664
 **Source:** [`src/Lib/Shimura/IntegralModel/UniversalFamily.lean` L1075–1094](../../../../../../src/Lib/Shimura/IntegralModel/UniversalFamily.lean#L1075-L1094) · **File overview:** [UniversalFamily.lean](README.md)
 
 **Depends on:**
+- [`Variety.UniversalFamily`](11-Variety.UniversalFamily.md#frag-c3a3f954)
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`NonzeroTorsion`](../../HeckeTower/Model.lean/35-NonzeroTorsion-and-1-more.md#frag-6683433c) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Variety.UniversalFamily.datumPoint`](16-Variety.UniversalFamily.datumPoint.md#frag-937b6d04)
 - [`ModuliPoint.act`](../../Uniformisation/AdelicFrames.lean/19-ModuliPoint.act.md#frag-f325f9e7) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
-- [`isPointOf_datumPoint`](26-isPointOf_datumPoint-and-2-more.md#frag-f7d39410)
+- [`isPointOf_datumPoint`, `IsPointOf.eq_datumPoint`](26-isPointOf_datumPoint-and-2-more.md#frag-f7d39410)
+- [`π`](../../Uniformisation/TorusModel.lean/05-fragment.md#frag-052511df) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 
 **Used by:**
 - [`smooth_and_isDenseFamily_and_exists_comp_eq_act`](34-smooth_and_isDenseFamily_and_exists_comp_eq_act.md#frag-eafb11f8)
@@ -68,7 +71,7 @@ lemma exists_comp_datumPoint_act (ν : ℕ) :
       ∀ (g : GUPlus E D.Index) (α : Fin ν → 𝓞 E) (a : ModuliPoint E D.Index ν),
         U.datumPoint 1 (ModuliPoint.act a g) ≫ m α = U.datumPoint 1 (a.act g α) := by
 ```
-<sub>`frag:0e54f6ac` · L1075–1083 · uses [`NonzeroTorsion`](../../HeckeTower/Model.lean/35-NonzeroTorsion-and-1-more.md#frag-6683433c), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`Variety.UniversalFamily.datumPoint`](16-Variety.UniversalFamily.datumPoint.md#frag-937b6d04), [`ModuliPoint.act`](../../Uniformisation/AdelicFrames.lean/19-ModuliPoint.act.md#frag-f325f9e7)</sub>
+<sub>`frag:0e54f6ac` · L1075–1083 · uses [`Variety.UniversalFamily`](11-Variety.UniversalFamily.md#frag-c3a3f954), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`NonzeroTorsion`](../../HeckeTower/Model.lean/35-NonzeroTorsion-and-1-more.md#frag-6683433c), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`Variety.UniversalFamily.datumPoint`](16-Variety.UniversalFamily.datumPoint.md#frag-937b6d04), [`ModuliPoint.act`](../../Uniformisation/AdelicFrames.lean/19-ModuliPoint.act.md#frag-f325f9e7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +101,7 @@ TODO(agent): one line saying what this block is.
   refine congrArg Hom.left (Pi.hom_ext (_ ≫ _) _ ?_)
   rintro (s | i) <;> simp [π, model.equivariant, act]
 ```
-<sub>`frag:9ddae274` · L1085–1094 · uses [`isPointOf_datumPoint`](26-isPointOf_datumPoint-and-2-more.md#frag-f7d39410), [`ModuliPoint.act`](../../Uniformisation/AdelicFrames.lean/19-ModuliPoint.act.md#frag-f325f9e7)</sub>
+<sub>`frag:9ddae274` · L1085–1094 · uses [`isPointOf_datumPoint`](26-isPointOf_datumPoint-and-2-more.md#frag-f7d39410), [`Variety.UniversalFamily`](11-Variety.UniversalFamily.md#frag-c3a3f954), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`ModuliPoint.act`](../../Uniformisation/AdelicFrames.lean/19-ModuliPoint.act.md#frag-f325f9e7), [`IsPointOf.eq_datumPoint`](26-isPointOf_datumPoint-and-2-more.md#frag-33dfadf1), [`π`](../../Uniformisation/TorusModel.lean/05-fragment.md#frag-052511df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

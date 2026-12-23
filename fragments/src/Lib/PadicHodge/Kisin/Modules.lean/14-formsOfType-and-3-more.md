@@ -43,11 +43,15 @@ content_hash: d400b74a7a45
 - [`Functional`, `forms`, `Ambient`, `ainfLattice`](09-Letter.stepBack-and-6-more.md#frag-c484559e)
 - [`overZp`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`letterProj`](13-kisinModule-and-9-more.md#frag-8951ef17)
+- [`Letter`, `letterTeich`](05-Letter-and-5-more.md#frag-4adbc929)
 - [`mk`](../../ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 - [`hodgeFil`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e) · `src/Lib/PadicHodge/TateSen.lean`
 - [`theta`, `Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
-- [`letterTeich`](05-Letter-and-5-more.md#frag-2b634752)
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`jump`](../../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7)
+- [`Coeffs`](06-Coeffs.md#frag-44653798)
 - [`saturateBy`](02-instance-SMulCommClass-Z_-p-Ainf-WittCFlat-and-1-more.md#frag-7f333783)
 
 **Used by:**
@@ -64,6 +68,7 @@ content_hash: d400b74a7a45
 - [`apply_smul_wittPairing_mem_hodgeFil`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/21-apply_smul_wittPairing_mem_hodgeFil.md#frag-87b3d39d) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`wittPairing_mem_withOrders`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/24-wittPairing_mem_withOrders.md#frag-9417896f) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`exists_sub_sum_smul_mem_withOrders_raiseOrder`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/27-exists_sub_sum_smul_mem_withOrders_raiseOrder.md#frag-f8fbc67f) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`KummerChart.sum_jumpMultiplicity_le`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/11-KummerChart.sum_jumpMultiplicity_le.md#frag-50c506bb) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
 - [`exists_sum_smul_mem_locKisinPart_sup`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/30-exists_sum_smul_mem_locKisinPart_sup.md#frag-135e7a6d) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`kisinAinf_le_fracSpan`](../FrameTheorem.lean/04-kisinAinf_le_fracSpan.md#frag-55137856) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`sum_map_smul_eq_zero_of_sum_smul_eq_zero`](../FrameTheorem.lean/21-sum_map_smul_eq_zero_of_sum_smul_eq_zero.md#frag-18287325) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
@@ -118,7 +123,7 @@ projection of 1 ⊗ L to the letter i into t^{−u}B_dR^+. -/
 def formsOfType : Set L.Functional :=
   {μ ∈ L.forms | ∀ t : Rep.of (overZp L.ρ), μ (L.letterProj i (DiagTensor.mk 1 t)) ∈ hodgeFil (-u)}
 ```
-<sub>`frag:dd0c720e` · L349–352 · uses [`Functional`](09-Letter.stepBack-and-6-more.md#frag-c484559e), [`forms`](09-Letter.stepBack-and-6-more.md#frag-dfd51aea), [`overZp`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`letterProj`](13-kisinModule-and-9-more.md#frag-8951ef17), [`mk`](../../ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d), [`hodgeFil`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e)</sub>
+<sub>`frag:dd0c720e` · L349–352 · uses [`Functional`](09-Letter.stepBack-and-6-more.md#frag-c484559e), [`forms`](09-Letter.stepBack-and-6-more.md#frag-dfd51aea), [`overZp`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`letterProj`](13-kisinModule-and-9-more.md#frag-8951ef17), [`Letter`](05-Letter-and-5-more.md#frag-4adbc929), [`mk`](../../ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d), [`hodgeFil`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -143,7 +148,7 @@ the letter i, that is, with γ(ζ) = θ(ω(i)). -/
 abbrev jumpMultiplicity : ℕ :=
   ∑ γ : O.O →ₐ[ℤ_[p]] ℂ_[p] with γ O.ζ = ↑(theta (k.letterTeich i)), jump L.ρ γ u
 ```
-<sub>`frag:7c4f5f71` · L355–359 · uses [`theta`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`letterTeich`](05-Letter-and-5-more.md#frag-2b634752), [`jump`](../../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9)</sub>
+<sub>`frag:7c4f5f71` · L355–359 · uses [`theta`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`letterTeich`](05-Letter-and-5-more.md#frag-2b634752), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Letter`](05-Letter-and-5-more.md#frag-4adbc929), [`jump`](../../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -166,7 +171,7 @@ TODO(agent): one line saying what this block is.
 the elements 1 ⊗ y, y in L. -/
 abbrev fracSpan : Submodule Ainf L.Ambient := saturateBy (nonZeroDivisors Ainf) L.ainfLattice
 ```
-<sub>`frag:e6eeb749` · L362–364 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`saturateBy`](02-instance-SMulCommClass-Z_-p-Ainf-WittCFlat-and-1-more.md#frag-7f333783), [`ainfLattice`](09-Letter.stepBack-and-6-more.md#frag-ebcc57bb)</sub>
+<sub>`frag:e6eeb749` · L362–364 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`saturateBy`](02-instance-SMulCommClass-Z_-p-Ainf-WittCFlat-and-1-more.md#frag-7f333783), [`ainfLattice`](09-Letter.stepBack-and-6-more.md#frag-ebcc57bb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -191,7 +196,7 @@ def jumpBound : ℕ :=
   sInf {a : ℕ | ∀ u : ℤ,
     jump ((overZp L.ρ).comp k.subgroup.subtype) (ofId ℤ_[p] ℂ_[p]) u ≠ 0 → -a ≤ u ∧ u ≤ a}
 ```
-<sub>`frag:efddd55a` · L367–371 · uses [`jump`](../../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`overZp`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500)</sub>
+<sub>`frag:efddd55a` · L367–371 · uses [`jump`](../../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`overZp`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

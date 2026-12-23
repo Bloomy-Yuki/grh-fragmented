@@ -36,8 +36,11 @@ content_hash: 364015a8d1fd
 **Source:** [`src/Lib/Weil/Construction/VacuumProjections.lean` L889–901](../../../../../../src/Lib/Weil/Construction/VacuumProjections.lean#L889-L901) · **File overview:** [VacuumProjections.lean](README.md)
 
 **Depends on:**
+- [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finitePart`](45-finitePart.md#frag-ed11d073)
 - [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`finHeisenbergOp_finHeisenbergOp`](03-finHeisenbergOp_finHeisenbergOp.md#frag-1ec5f5fb)
 
 **Used by:**
@@ -62,7 +65,7 @@ TODO(agent): one line saying what this block is.
 lemma finHeisenbergOp_mem_finitePart (hf : f ∈ V.finitePart) :
     V.finHeisenbergOp x f ∈ V.finitePart := by
 ```
-<sub>`frag:2d0b6a93` · L889–891 · uses [`finitePart`](45-finitePart.md#frag-ed11d073), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8)</sub>
+<sub>`frag:2d0b6a93` · L889–891 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`finitePart`](45-finitePart.md#frag-ed11d073), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +94,7 @@ TODO(agent): one line saying what this block is.
   | add f₁ f₂ _ _ h₁ h₂ => simpa using add_mem h₁ h₂
   | smul c f₁ _ h₁ => simpa using smul_mem _ c h₁
 ```
-<sub>`frag:3d93bb4d` · L893–901 · uses [`finHeisenbergOp_finHeisenbergOp`](03-finHeisenbergOp_finHeisenbergOp.md#frag-1ec5f5fb)</sub>
+<sub>`frag:3d93bb4d` · L893–901 · uses [`finHeisenbergOp_finHeisenbergOp`](03-finHeisenbergOp_finHeisenbergOp.md#frag-1ec5f5fb), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

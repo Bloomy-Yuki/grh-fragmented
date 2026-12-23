@@ -113,6 +113,14 @@ content_hash: e4505ba6a067
 - [`exists_zeroTerm_rho_integrated_eq`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/07-exists_zeroTerm_rho_integrated_eq.md#frag-2ad776c7) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`twistedPairWeil_movedDatum`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/16-twistedPairWeil_movedDatum.md#frag-e4b345f8) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`constTermAtStringMap_movedDatum`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/17-constTermAtStringMap_movedDatum.md#frag-5a04f39f) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`rightDeriv_comp_clm`](../../../DiscreteSeries/FlenstedJensen/RightDerivatives.lean/19-rightDeriv_comp_clm.md#frag-41e65725) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
+- [`IsDerivedAction.form_E_eq_sign_mul`](../../../DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean/27-IsDerivedAction.form_E_eq_sign_mul.md#frag-7dd94130) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
+- [`isDerivedAction_integratedRep`](../../../DiscreteSeries/Theta/LocalCorrespondence.lean/22-isDerivedAction_integratedRep.md#frag-a10ea7ca) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`integratedRep_oscRows_eq_zero`](../../../DiscreteSeries/Theta/LocalCorrespondence.lean/25-integratedRep_oscRows_eq_zero.md#frag-8fe348ac) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`exists_hasDerivAt_realHeisenbergOp`](../../../Weil/Fock/Basic.lean/25-exists_hasDerivAt_realHeisenbergOp.md#frag-4bdecd60) · `src/Lib/Weil/Fock/Basic.lean`
+- [`fockMatrixCoeff_heisenbergDeriv_single`](../../../Weil/Fock/PolynomialVectors.lean/05-fockMatrixCoeff_heisenbergDeriv_single.md#frag-332afe6b) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
+- [`New.Fock.hasDerivAt_realHeisenbergOp_realHeisenbergOp`](../../../Weil/Fock/WeightedNorms.lean/21-New.Fock.hasDerivAt_realHeisenbergOp_realHeisenbergOp.md#frag-e216552c) · `src/Lib/Weil/Fock/WeightedNorms.lean`
+- [`New.Fock.exists_norm_realHeisenbergOp_polyVector_le`](../../../Weil/Fock/WeightedNorms.lean/22-New.Fock.exists_norm_realHeisenbergOp_polyVector_le.md#frag-66c8f38b) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`New.strongIntegral_apply`](05-New.strongIntegral_apply-and-1-more.md#frag-2e294b7b)
 <!-- /frag:links -->
 

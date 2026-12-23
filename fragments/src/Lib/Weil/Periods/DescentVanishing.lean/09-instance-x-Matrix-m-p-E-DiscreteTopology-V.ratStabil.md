@@ -37,6 +37,7 @@ content_hash: 46349c109188
 
 **Depends on:**
 - [`_root_.New.Space.ratStabilizer`](07-_root_.New.Space.ratStabilizer.md#frag-6a25fedd)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
 
@@ -57,7 +58,7 @@ instance (x : Matrix m p E) : DiscreteTopology (V.ratStabilizer x) :=
 
 end Stabilizer
 ```
-<sub>`frag:452765df` · L176–179 · uses [`_root_.New.Space.ratStabilizer`](07-_root_.New.Space.ratStabilizer.md#frag-6a25fedd), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a)</sub>
+<sub>`frag:452765df` · L176–179 · uses [`_root_.New.Space.ratStabilizer`](07-_root_.New.Space.ratStabilizer.md#frag-6a25fedd), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -42,6 +42,7 @@ content_hash: 51d690691657
 - [`IsCuspKernel`](../../Adelic/AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`typeKernel`](../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`isCuspKernel_typeKernel`](../../Adelic/AutomorphicForms/RealConvolution.lean/07-isCuspKernel_typeKernel.md#frag-c081ccb4) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`IsMatch.hasLargeGap`](../../DiscreteSeries/Theta/FockJointHarmonics.lean/04-IsMatch.hasLargeGap.md#frag-85dfbaa6) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
 
 **Used by:**
 - [`lift_piTensor_integratedRep`](20-lift_piTensor_integratedRep.md#frag-493f6067)
@@ -69,7 +70,7 @@ theorem isCuspKernel_typeKernel_neg_of_isJointHarmonic {T : InfinitePlace E → 
 
 end
 ```
-<sub>`frag:a2478a77` · L499–507 · uses [`FockDualPair`](../../DiscreteSeries/Theta/FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`IsJointHarmonic`](../../DiscreteSeries/Theta/FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c), [`IsCuspKernel`](../../Adelic/AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`typeKernel`](../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`isCuspKernel_typeKernel`](../../Adelic/AutomorphicForms/RealConvolution.lean/07-isCuspKernel_typeKernel.md#frag-c081ccb4)</sub>
+<sub>`frag:a2478a77` · L499–507 · uses [`FockDualPair`](../../DiscreteSeries/Theta/FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`IsJointHarmonic`](../../DiscreteSeries/Theta/FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c), [`IsCuspKernel`](../../Adelic/AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`typeKernel`](../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`isCuspKernel_typeKernel`](../../Adelic/AutomorphicForms/RealConvolution.lean/07-isCuspKernel_typeKernel.md#frag-c081ccb4), [`IsMatch.hasLargeGap`](../../DiscreteSeries/Theta/FockJointHarmonics.lean/04-IsMatch.hasLargeGap.md#frag-85dfbaa6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

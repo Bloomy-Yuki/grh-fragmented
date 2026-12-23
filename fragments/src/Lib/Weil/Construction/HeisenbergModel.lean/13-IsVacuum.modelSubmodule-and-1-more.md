@@ -36,44 +36,98 @@ content_hash: 79d8db31003c
 **Source:** [`src/Lib/Weil/Construction/HeisenbergModel.lean` L310–323](../../../../../../src/Lib/Weil/Construction/HeisenbergModel.lean#L310-L323) · **File overview:** [HeisenbergModel.lean](README.md)
 
 **Depends on:**
+- [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
 - [`IsVacuum.integrable_mul_kernel`](12-IsVacuum.integrable_mul_kernel.md#frag-ce426cc9)
+- [`IsVacuum`](04-IsVacuum.md#frag-81357a6a)
 
 **Used by:**
+- [`exists_hasDerivAt_realHeisenbergOp`](../../Fock/Basic.lean/25-exists_hasDerivAt_realHeisenbergOp.md#frag-68a2149c) · `src/Lib/Weil/Fock/Basic.lean`
+- [`polyVector`](../../Fock/Basic.lean/26-polyVector.md#frag-5dc10160) · `src/Lib/Weil/Fock/Basic.lean`
 - [`piTensor`](../../Fock/Basic.lean/33-piTensor.md#frag-8746ce8b) · `src/Lib/Weil/Fock/Basic.lean`
 - [`ReadsAt.star`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/11-ReadsAt.star.md#frag-6e013a20) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
+- [`localDatum`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-45a8b9cc) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`IsSharp`](../../../SiegelWeil/RallisInner/Doubling.lean/07-IsSharp.md#frag-8d23a03e) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`dataInner_vacElem_vacElem`](../AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-584f420e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`ratVectors`](../AdelicRepresentation.lean/21-ratVectors.md#frag-7be325d9) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`IsRatInvariant`, `IsThetaFunctional`](../AdelicRepresentation.lean/25-IsRatInvariant-and-1-more.md#frag-6e88e250) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`IsThetaFunctional.isRatInvariant`, `IsThetaFunctional.quotMean_eq_one`](../AdelicRepresentation.lean/26-IsThetaFunctional.isRatInvariant-and-1-more.md#frag-67ecde00) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`summable_modelInner`](../AdelicRepresentation.lean/28-summable_modelInner.md#frag-28ef4e3e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`isContPeriodic`](../AdelicRepresentation.lean/29-isContPeriodic.md#frag-3cd4242a) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`quotMean_eq_mul_modelInner`](../AdelicRepresentation.lean/30-quotMean_eq_mul_modelInner.md#frag-9e7d3c45) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`hasSum_modelInner`](../AdelicRepresentation.lean/31-hasSum_modelInner.md#frag-c7141ac4) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`tendsto_sum_modelInner_heisenbergOp`](../AdelicRepresentation.lean/32-tendsto_sum_modelInner_heisenbergOp.md#frag-648317e1) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`ratSum`](../AdelicRepresentation.lean/33-ratSum.md#frag-f806a92a) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`ratSum_apply`, `isRatInvariant_ratSum`](../AdelicRepresentation.lean/34-ratSum_apply-and-1-more.md#frag-168e8b5e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`exists_isThetaFunctional`](../AdelicRepresentation.lean/35-exists_isThetaFunctional.md#frag-15c689c1) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`exists_eq_apply_smul`](../AdelicRepresentation.lean/36-exists_eq_apply_smul.md#frag-7a251d17) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`eq_smul`](../AdelicRepresentation.lean/37-eq_smul.md#frag-3a9ce04e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`injective_apply_heisenbergOp`](../AdelicRepresentation.lean/38-injective_apply_heisenbergOp.md#frag-4bb5b61e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`exists_isThetaFunctional_signedSpace`](../AdelicRepresentation.lean/40-exists_isThetaFunctional_signedSpace.md#frag-fd8c7fd9) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`IsThetaFunctional.comp`](../AdelicRepresentation.lean/41-IsThetaFunctional.comp.md#frag-057dac31) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`integrated`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`_root_.New.CoordChange.exists_theta_omega_map`](../CanonicalTheta.lean/02-_root_.New.CoordChange.exists_theta_omega_map.md#frag-dcf571a9) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
+- [`norm_cocycle_eq_one`](../FiniteCocycle.lean/10-norm_cocycle_eq_one.md#frag-5f09872f) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
 - [commands, `instance : CoeFun he.Model fun _ ↦ W → ℂ`, `IsVacuum.toL1`, `instance : NormedAddCommGroup he.Model`, `instance : NormedSpace ℂ he.Model`](14-instance-CoeFun-he.Model-fun-_-W-C-and-3-more.md#frag-6bf1377c)
-- [`add_apply`, `zero_apply`, `ext`](15-add_apply-and-6-more.md#frag-6ef75468)
+- [`add_apply`, `smul_apply`, `zero_apply`, `ext`, `norm_eq_integral_norm` …](15-add_apply-and-6-more.md#frag-6ef75468)
+- [`norm_apply_le`](16-norm_apply_le.md#frag-99efa966)
+- [`continuous`](17-continuous.md#frag-fca2e6c7)
 - [`heisenbergRep`](18-heisenbergRep.md#frag-d04fe2e9)
 - [`heisenbergOp`, `vacElem`, `valueAt`](19-heisenbergOp-and-2-more.md#frag-34239bae)
 - [`kernelIntegral`](20-kernelIntegral.md#frag-02823fd7)
 - [`modelInner`](21-modelInner.md#frag-90af4dad)
+- [`valueAt_apply`, `heisenbergOp_apply`](22-valueAt_apply-and-2-more.md#frag-f6f7f656)
+- [`integrable_norm_sq`](23-integrable_norm_sq.md#frag-1309e090)
+- [`modelInner_apply`, `conj_modelInner`](24-modelInner_apply-and-1-more.md#frag-4737a955)
+- [`modelInner_heisenbergOp`](25-modelInner_heisenbergOp.md#frag-7c5541f8)
+- [`modelInner_heisenbergOp_vacElem`](26-modelInner_heisenbergOp_vacElem.md#frag-6814432f)
+- [`modelInner_self`](27-modelInner_self.md#frag-4f82929c)
 - [`eq_zero_of_modelInner_self`](28-eq_zero_of_modelInner_self.md#frag-d78efad7)
 - [`instance : CompleteSpace he.Model`](29-instance-CompleteSpace-he.Model.md#frag-b2ca788d)
 - [`Rep.integrated`](30-Rep.integrated.md#frag-c69c7eb2)
-- [`integrated_apply_eq_integral`, `map_eq_integral`, `hom_ext`](33-Rep.map_integrated-and-4-more.md#frag-300403b1)
-- [`integrated_eq_smul`](34-integrated_eq_smul.md#frag-af608f49)
+- [`Rep.integrated_apply`, `Rep.map_integrated_eq_integral`](31-Rep.integrated_apply-and-1-more.md#frag-251b1cc0)
+- [`Rep.integrated_heisenbergOp`](32-Rep.integrated_heisenbergOp.md#frag-5fa7bbb8)
+- [`Rep.map_integrated`, `integrated_apply_eq_integral`, `integrated_vacElem`, `map_eq_integral`, `hom_ext`](33-Rep.map_integrated-and-4-more.md#frag-1ca3d092)
+- [`integrated_eq_smul`](34-integrated_eq_smul.md#frag-0033baa3)
 - [`eq_smul_one_of_commute`](35-eq_smul_one_of_commute.md#frag-8ed90631)
 - [`exists_lift`](36-exists_lift.md#frag-003361c1)
 - [`integral_form_eq_mul_modelInner`](37-integral_form_eq_mul_modelInner.md#frag-c2f72a24)
 - [`form_eq_mul_modelInner`](38-form_eq_mul_modelInner.md#frag-cfe002c6)
 - [`boxProd_integrated`](../ProductsAndTransport.lean/08-boxProd_integrated.md#frag-6826db5c) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
+- [`realMap`](../ProductsAndTransport.lean/19-realMap.md#frag-0f13ae9f) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
+- [`map_integrated`](../ProductsAndTransport.lean/20-map_integrated.md#frag-1f3e1cd2) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
+- [commands](../VacuumProjections.lean/01-imports.md#frag-e1488801) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`rho_integrated`](../VacuumProjections.lean/05-rho_integrated.md#frag-c8cee2e8) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`integrated_realHeisenbergOp`](../VacuumProjections.lean/06-integrated_realHeisenbergOp.md#frag-8ee6f6b6) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`rho_integrated_realCoord`](../VacuumProjections.lean/07-rho_integrated_realCoord.md#frag-619f28c7) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`exists_rho_integrated_eq`](../VacuumProjections.lean/08-exists_rho_integrated_eq-and-4-more.md#frag-a8659b0c) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`projOn_integrated`](../VacuumProjections.lean/13-projOn_integrated.md#frag-5f249ab3) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`integrated_integrated`](../VacuumProjections.lean/14-integrated_integrated.md#frag-d8bb782d) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`omega_integrated`](../VacuumProjections.lean/15-omega_integrated.md#frag-b43bb4d1) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`integrated_finHeisenbergOp`](../VacuumProjections.lean/17-integrated_finHeisenbergOp.md#frag-ed3b699d) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`val_eq_dataInner_rho_vacElem`](../VacuumProjections.lean/23-val_eq_dataInner_rho_vacElem.md#frag-8d6ba151) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`exists_rho_vacElem_eq_integrated`](../VacuumProjections.lean/29-exists_rho_vacElem_eq_integrated.md#frag-e2ec28b9) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [commands](../WeilOperators.lean/01-imports.md#frag-48cb9318) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`weilOp`](../WeilOperators.lean/02-weilOp.md#frag-fe7061a9) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`integrated_moveBy_integrated`](../WeilOperators.lean/03-integrated_moveBy_integrated.md#frag-32b458fe) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`map_integrated_moveBy`](../WeilOperators.lean/04-map_integrated_moveBy-and-1-more.md#frag-e55e0fe8) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`map_integrated_moveBy`, `modelInner_vacElem`](../WeilOperators.lean/04-map_integrated_moveBy-and-1-more.md#frag-e55e0fe8) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`integrated_moveBy_vacElem_eq_smul`](../WeilOperators.lean/05-integrated_moveBy_vacElem_eq_smul.md#frag-1f393aa1) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`weilOp_inv_mul_weilOp_mul_weilOp`](../WeilOperators.lean/06-weilOp_inv_mul_weilOp_mul_weilOp.md#frag-622e0045) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`norm_integrated_flip_le`](../WeilOperators.lean/07-norm_integrated_flip_le.md#frag-8a287026) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`modelInner_weilOp`](../WeilOperators.lean/10-modelInner_weilOp.md#frag-489e6904) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`modelInner_weilOp`](../WeilOperators.lean/10-modelInner_weilOp.md#frag-8a410531) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`weilRep`](../WeilOperators.lean/12-weilRep.md#frag-8d8dcc3b) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`modelInner_weilRep`](../WeilOperators.lean/13-modelInner_weilRep.md#frag-c1a32771) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`weilRep_heisenbergOp`, `weilRep_eq_integral`, `weilRep_apply_eq_integral`](../WeilOperators.lean/14-weilRep_heisenbergOp-and-2-more.md#frag-9089e016) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`weilRep_apply_of_vacuum_smul`](../WeilOperators.lean/15-weilRep_apply_of_vacuum_smul.md#frag-c5e6c5b9) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`continuous_weilRep`](../WeilOperators.lean/18-continuous_weilRep.md#frag-f27b0ff6) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`IsVacuum.wiener_bound`](../WeilOperators.lean/21-IsVacuum.wiener_bound.md#frag-239e8d4d) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`OrthogonalSum.tmul`](../WeilOperators.lean/22-Rep.left-and-2-more.md#frag-e3e39053) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`OrthogonalSum.tmul_apply`](../WeilOperators.lean/25-OrthogonalSum.tmul_apply.md#frag-3ce41453) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`OrthogonalSum.modelInner_tmul`](../WeilOperators.lean/26-OrthogonalSum.modelInner_tmul.md#frag-c017a811) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`OrthogonalSum.norm_tmul`](../WeilOperators.lean/27-OrthogonalSum.norm_tmul.md#frag-6990ae07) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`OrthogonalSum.weilRep_tmul`](../WeilOperators.lean/28-OrthogonalSum.weilRep_tmul.md#frag-73d0f347) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`Rep.integrated_tmul`](../WeilOperators.lean/29-Rep.integrated_tmul.md#frag-185ce396) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`OrthogonalSum.heisenbergOp_tmul`](../WeilOperators.lean/31-OrthogonalSum.heisenbergOp_tmul-and-1-more.md#frag-a206826a) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`OrthogonalSum.exists_restriction`](../WeilOperators.lean/32-OrthogonalSum.exists_restriction.md#frag-cd9b3ff9) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`transport`](../WeilOperators.lean/37-transport.md#frag-fa5b0fec) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`transport_apply`](../WeilOperators.lean/38-transport_apply.md#frag-44564cb6) · `src/Lib/Weil/Construction/WeilOperators.lean`
@@ -89,10 +143,17 @@ content_hash: 79d8db31003c
 - [`pairWeil_integrated_fin`](../../DualPair/WeilAction.lean/33-pairWeil_integrated_fin.md#frag-a3c9e4ea) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`pairWeil_integrated_right`](../../DualPair/WeilAction.lean/34-pairWeil_integrated_right.md#frag-6435aa08) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`pairWeil_integrated_all`](../../DualPair/WeilAction.lean/35-pairWeil_integrated_all.md#frag-e3b8d735) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`fockSpace`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f) · `src/Lib/Weil/Fock/Basic.lean`
 - [`integrated_schrodingerOp`](../../MixedModel/NamedData.lean/04-integrated_schrodingerOp.md#frag-9b41af4f) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [commands](../../MixedModel/RealTheta.lean/01-imports.md#frag-7cdde986) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`map_integrated_eq_integral_realVec`](../../MixedModel/RealTheta.lean/02-map_integrated_eq_integral_realVec.md#frag-95aa5c85) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`dataInner_integrated`](../../MixedModel/RealTheta.lean/03-dataInner_integrated.md#frag-b54fe6cf) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`eq_zero_of_integrated_eq_zero`, `theta_integrated`](../../MixedModel/RealTheta.lean/04-eq_zero_of_integrated_eq_zero-and-2-more.md#frag-1130de61) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`IsAdapted.exists_apply_zero_omega_integrated_eq`](../../MixedModel/RealTheta.lean/18-IsAdapted.exists_apply_zero_omega_integrated_eq.md#frag-3153ab01) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`IsAdapted.exists_map_vacVector_apply_zero_omega_eq`](../../MixedModel/RealTheta.lean/19-IsAdapted.exists_map_vacVector_apply_zero_omega_eq.md#frag-b15427c7) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`pairWeil_modDatum_single`](../../Seesaw.lean/03-pairWeil_modDatum_single.md#frag-79baf6de) · `src/Lib/Weil/Seesaw.lean`
 - [`pairWeil_gridChar_modDatum_eq_self`](../../../../New/Determinant/AuxiliaryForms/FirstPath.lean/03-pairWeil_gridChar_modDatum_eq_self.md#frag-1c4d337e) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`thetaSmall`](../../../../New/Determinant/Exchange/EquivariantDifference.lean/02-thetaSmall.md#frag-ceb43363) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
 - [`thetaOnRealData`](../../../../New/Determinant/Exchange/LargeTriple.lean/02-thetaOnRealData.md#frag-c0a1f76b) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`equalRankThetaRatio`](../../../../New/Determinant/Exchange/LargeTriple.lean/12-equalRankThetaRatio.md#frag-28677d5d) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`sum_heckePolyCoeff_smul_modDatum_eq_modDatum`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/09-sum_heckePolyCoeff_smul_modDatum_eq_modDatum.md#frag-0a0bed2c) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
@@ -124,7 +185,7 @@ def IsVacuum.modelSubmodule : Submodule ℂ (W → ℂ) where
   zero_mem' := by simp
   smul_mem' := by simp_all [mul_assoc, Integrable.smul, integral_const_mul]
 ```
-<sub>`frag:49423749` · L310–318 · uses [`IsVacuum.integrable_mul_kernel`](12-IsVacuum.integrable_mul_kernel.md#frag-ce426cc9)</sub>
+<sub>`frag:49423749` · L310–318 · uses [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`IsVacuum.integrable_mul_kernel`](12-IsVacuum.integrable_mul_kernel.md#frag-ce426cc9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -147,7 +208,7 @@ TODO(agent): one line saying what this block is.
 L¹ norm. -/
 def IsVacuum.Model : Type _ := ↥he.modelSubmodule
 ```
-<sub>`frag:72429cb3` · L321–323 · uses [`IsVacuum.modelSubmodule`](#frag-49423749)</sub>
+<sub>`frag:72429cb3` · L321–323 · uses [`IsVacuum.modelSubmodule`](#frag-49423749), [`IsVacuum`](04-IsVacuum.md#frag-81357a6a), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

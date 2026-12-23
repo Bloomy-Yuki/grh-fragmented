@@ -38,6 +38,7 @@ content_hash: ea2c00eb0cc6
 **Depends on:**
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`𝒮`, `realVec`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -85,7 +86,7 @@ lemma Parameters.map_jet_eq_integral {V : Space (P.E s) (n' × n) (homSigns 1 1)
         eval (t • star y) (rename (Prod.map (placePerm s σ) id) (Q.map (σ : ℂ →+* ℂ))) *
           realVac y * F' (realVec y) ∂normalizedVolume (P.Φ s × n' × n) := by
 ```
-<sub>`frag:5ed4454f` · L612–625 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`IsJetConjugate`](../../../../Lib/Weil/Construction/ThetaJets.lean/06-IsJetConjugate.md#frag-a2820de0), [`placePerm`](../../../Derivatives/Field/PrimeDecomposition.lean/02-placePerm.md#frag-54f9af83), [`jetScale`](../../../Derivatives/Vacuum/TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75) +6 more</sub>
+<sub>`frag:5ed4454f` · L612–625 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`IsJetConjugate`](../../../../Lib/Weil/Construction/ThetaJets.lean/06-IsJetConjugate.md#frag-a2820de0), [`placePerm`](../../../Derivatives/Field/PrimeDecomposition.lean/02-placePerm.md#frag-54f9af83) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +121,7 @@ TODO(agent): one line saying what this block is.
   rw [polyVector_apply, Q'.as_sum]
   simp [monomial_eq, ← C_mul', holomorphicCoord_eq, realSigns, pairSign]
 ```
-<sub>`frag:d0c55b1f` · L627–641 · uses [`placePerm`](../../../Derivatives/Field/PrimeDecomposition.lean/02-placePerm.md#frag-54f9af83), [`jet`](../../../../Lib/GLn/SchurModule/Basic.lean/02-borelMul-and-9-more.md#frag-96a560b4), [`Space.jetSeries`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-b39ef381), [`jetScale`](../../../Derivatives/Vacuum/TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75), [`map_jet`](../../../../Lib/GLn/SchurModule/Basic.lean/28-rowSubst_rowSubst-and-4-more.md#frag-00dd833b), [`New.jet_rename`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/17-New.jet_rename.md#frag-91d5fa6d), [`Space.jet_jetSeries_eq_theta`](../../../../Lib/Weil/Construction/ThetaJets.lean/03-Space.jet_jetSeries_eq_theta.md#frag-2f28d327), [`theta_integrated`](../../../../Lib/Weil/MixedModel/RealTheta.lean/04-eq_zero_of_integrated_eq_zero-and-2-more.md#frag-b6297aa6) +4 more</sub>
+<sub>`frag:d0c55b1f` · L627–641 · uses [`placePerm`](../../../Derivatives/Field/PrimeDecomposition.lean/02-placePerm.md#frag-54f9af83), [`jet`](../../../../Lib/GLn/SchurModule/Basic.lean/02-borelMul-and-9-more.md#frag-96a560b4), [`Space.jetSeries`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-b39ef381), [`jetScale`](../../../Derivatives/Vacuum/TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`map_jet`](../../../../Lib/GLn/SchurModule/Basic.lean/28-rowSubst_rowSubst-and-4-more.md#frag-00dd833b), [`New.jet_rename`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/17-New.jet_rename.md#frag-91d5fa6d), [`Space.jet_jetSeries_eq_theta`](../../../../Lib/Weil/Construction/ThetaJets.lean/03-Space.jet_jetSeries_eq_theta.md#frag-2f28d327) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

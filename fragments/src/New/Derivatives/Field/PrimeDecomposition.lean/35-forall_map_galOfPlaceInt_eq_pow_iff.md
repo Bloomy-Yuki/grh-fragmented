@@ -38,7 +38,8 @@ content_hash: 8e97377d3e75
 
 **Depends on:**
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
-- [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsIdOrConjWithSign`](31-frobElem-and-1-more.md#frag-20dea63b)
 - [`galOfPlaceInt`](27-galOfPlaceInt.md#frag-bb392815)
 - [`zetaInt`](05-zetaInt.md#frag-fa46a62f)
@@ -81,7 +82,7 @@ lemma forall_map_galOfPlaceInt_eq_pow_iff (hp_not_dvd : ¬p ∣ P.q₁ s) (φ : 
           φ (galOfPlaceInt (P.placeOfInt s (e * p ^ n)) (P.zetaInt s)) ∧
         chiK P.d p ^ n * e * φ (P.sqrtNegDInE s) = φ (P.sqrtNegDInE s) := by
 ```
-<sub>`frag:65e6ae71` · L556–568 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`IsIdOrConjWithSign`](31-frobElem-and-1-more.md#frag-20dea63b), [`galOfPlaceInt`](27-galOfPlaceInt.md#frag-bb392815), [`zetaInt`](05-zetaInt.md#frag-fa46a62f), [`placeOfInt`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-df31554b), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`sqrtNegDInE`](07-betaKInE-and-1-more.md#frag-ad30895e)</sub>
+<sub>`frag:65e6ae71` · L556–568 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`IsIdOrConjWithSign`](31-frobElem-and-1-more.md#frag-20dea63b), [`galOfPlaceInt`](27-galOfPlaceInt.md#frag-bb392815), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`zetaInt`](05-zetaInt.md#frag-fa46a62f), [`placeOfInt`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-df31554b) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +128,7 @@ TODO(agent): one line saying what this block is.
   rw [on_generators, ← map_pow, at_zeta, at_beta, gal_beta, c_sqrt, map_mul, map_intCast, mul_assoc,
     eq_comm (a := φ (P.sqrtNegDInE s))]
 ```
-<sub>`frag:ed69e898` · L570–595 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`galOfPlaceInt`](27-galOfPlaceInt.md#frag-bb392815), [`zetaInt`](05-zetaInt.md#frag-fa46a62f), [`betaKInE`](07-betaKInE-and-1-more.md#frag-1d134102), [`ringHom_ext_zetaInt_betaKInE`](33-ringHom_ext_zetaInt_betaKInE.md#frag-3def1e7c), [`placeOfInt`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-df31554b), [`isCoprime_q₀_of_not_dvd`](34-ne_two_of_not_dvd_q1-and-1-more.md#frag-62d6402d), [`galOfPlace_placeOfInt_zeta`](../../../Reduction/Data/FieldsAndPlaces.lean/29-galOfPlace_placeOfInt_zeta.md#frag-6208ce2c) +5 more</sub>
+<sub>`frag:ed69e898` · L570–595 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`galOfPlaceInt`](27-galOfPlaceInt.md#frag-bb392815), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`zetaInt`](05-zetaInt.md#frag-fa46a62f), [`betaKInE`](07-betaKInE-and-1-more.md#frag-1d134102), [`ringHom_ext_zetaInt_betaKInE`](33-ringHom_ext_zetaInt_betaKInE.md#frag-3def1e7c), [`placeOfInt`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-df31554b) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

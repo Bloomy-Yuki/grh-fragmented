@@ -37,6 +37,7 @@ content_hash: 54ac49a3406d
 
 **Depends on:**
 - [`IsCover`](../BijectiveComparisons.lean/24-IsCover.md#frag-8453b005) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`ContinuousUpTo`, `cohomologyFunctor`](02-IsFilteredColimit-and-2-more.md#frag-4f6d6d4d)
 - [`cechFunctor`, `toArrowFunctor`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-60123020) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`exact_of_app`](../Basic.lean/58-exact_of_app.md#frag-62481dd8) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -75,7 +76,7 @@ lemma ContinuousUpTo.of_cech {A : Jᵒᵖ ⥤ Arrow (C ⥤ Type 1)} (a : Cone A)
     (h_cech : ∀ m : ℕ, ContinuousUpTo F ((cechFunctor m).mapCone a) (r - 1)) :
     ContinuousUpTo F (rightFunc.mapCone a) r := by
 ```
-<sub>`frag:28cb0b13` · L132–143 · uses [`IsCover`](../BijectiveComparisons.lean/24-IsCover.md#frag-8453b005), [`ContinuousUpTo`](02-IsFilteredColimit-and-2-more.md#frag-4f6d6d4d), [`cechFunctor`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-60123020)</sub>
+<sub>`frag:28cb0b13` · L132–143 · uses [`IsCover`](../BijectiveComparisons.lean/24-IsCover.md#frag-8453b005), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`ContinuousUpTo`](02-IsFilteredColimit-and-2-more.md#frag-4f6d6d4d), [`cechFunctor`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-60123020)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -177,7 +178,7 @@ TODO(agent): one line saying what this block is.
 
 end FilteredColimits
 ```
-<sub>`frag:71b258cb` · L145–226 · uses [`toArrowFunctor`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-d1e25dba), [`cohomologyFunctor`](02-IsFilteredColimit-and-2-more.md#frag-971c27dd), [`exact_of_app`](../Basic.lean/58-exact_of_app.md#frag-62481dd8), [`exact_of_shortComplex_exact`](../../../General/Algebra/LongExactSequences.lean/10-Comparison.bijective_iff_of_comm_sq-and-1-more.md#frag-ee26d204), [`BijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/07-BijectiveUpTo.md#frag-ca460487), [`LongExactSeq`](../../../General/Algebra/LongExactSequences.lean/02-LongExactSeq.md#frag-d375fc5c), [`contravariant`](../../../General/Algebra/LongExactSequences.lean/11-contravariant.md#frag-751c2904), [`Comparison.pull_hom_contravariant`](../../../General/Algebra/LongExactSequences.lean/22-Comparison.pull_hom_contravariant.md#frag-1259dd5a) +4 more</sub>
+<sub>`frag:71b258cb` · L145–226 · uses [`toArrowFunctor`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-d1e25dba), [`cohomologyFunctor`](02-IsFilteredColimit-and-2-more.md#frag-971c27dd), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`exact_of_app`](../Basic.lean/58-exact_of_app.md#frag-62481dd8), [`exact_of_shortComplex_exact`](../../../General/Algebra/LongExactSequences.lean/10-Comparison.bijective_iff_of_comm_sq-and-1-more.md#frag-ee26d204), [`BijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/07-BijectiveUpTo.md#frag-ca460487), [`LongExactSeq`](../../../General/Algebra/LongExactSequences.lean/02-LongExactSeq.md#frag-d375fc5c), [`contravariant`](../../../General/Algebra/LongExactSequences.lean/11-contravariant.md#frag-751c2904) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

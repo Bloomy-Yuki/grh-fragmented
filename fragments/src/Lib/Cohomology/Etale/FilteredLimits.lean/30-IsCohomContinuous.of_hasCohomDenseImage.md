@@ -38,6 +38,7 @@ content_hash: 94fcd23799bf
 
 **Depends on:**
 - [`reprBy`, `reprMap`, `reprFunctor`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`PointFunctor`, `mapOnTests`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsRelAffine`](19-IsRelAffine.md#frag-255da5da)
 - [`HasCohomDenseImage`](../Basic.lean/14-HasCohomDenseImage.md#frag-77c743a1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCohomContinuous`, `pullbackOver`](23-pullbackOver-and-2-more.md#frag-1f9a7111)
@@ -47,7 +48,6 @@ content_hash: 94fcd23799bf
 - [`exists_natTrans_isTest_and_factors`](18-exists_natTrans_isTest_and_factors.md#frag-f9afc63c)
 - [`fibreProd.snd`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsRelAffine.baseChange`](20-IsRelAffine.baseChange-and-2-more.md#frag-0cc89cba)
-- [`mapOnTests`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-57b43318) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`toArrowFunctor`, `cechFunctor`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-d1e25dba) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`onTests`](12-onTests.md#frag-4b462c19)
 - [`continuousUpTo_locConstCoeff`](13-continuousUpTo_locConstCoeff.md#frag-6bb10f51)
@@ -77,7 +77,7 @@ lemma IsCohomContinuous.of_hasCohomDenseImage {T : CommRingCat} {q : reprBy T �
     (hq : HasCohomDenseImage Λ q) :
     IsCohomContinuous Λ Y := by
 ```
-<sub>`frag:e5f74e6d` · L898–906 · uses [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`IsRelAffine`](19-IsRelAffine.md#frag-255da5da), [`HasCohomDenseImage`](../Basic.lean/14-HasCohomDenseImage.md#frag-77c743a1), [`IsCohomContinuous`](23-pullbackOver-and-2-more.md#frag-1f9a7111)</sub>
+<sub>`frag:e5f74e6d` · L898–906 · uses [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`IsRelAffine`](19-IsRelAffine.md#frag-255da5da), [`HasCohomDenseImage`](../Basic.lean/14-HasCohomDenseImage.md#frag-77c743a1), [`IsCohomContinuous`](23-pullbackOver-and-2-more.md#frag-1f9a7111)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -188,7 +188,7 @@ end ContinuityAtlas
 
 end
 ```
-<sub>`frag:2ad1a2a8` · L908–998 · uses [`ContinuousUpTo`](02-IsFilteredColimit-and-2-more.md#frag-4f6d6d4d), [`BijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/07-BijectiveUpTo.md#frag-ca460487), [`pullbackOver`](23-pullbackOver-and-2-more.md#frag-3fcfcd86), [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`isPullback_fibreProd`](../BijectiveComparisons.lean/28-isPullback_fibreProd.md#frag-efdf03e0), [`exists_natTrans_isTest_and_factors`](18-exists_natTrans_isTest_and_factors.md#frag-f9afc63c), [`fibreProd.snd`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4), [`IsRelAffine`](19-IsRelAffine.md#frag-255da5da) +13 more</sub>
+<sub>`frag:2ad1a2a8` · L908–998 · uses [`ContinuousUpTo`](02-IsFilteredColimit-and-2-more.md#frag-4f6d6d4d), [`BijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/07-BijectiveUpTo.md#frag-ca460487), [`pullbackOver`](23-pullbackOver-and-2-more.md#frag-3fcfcd86), [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`isPullback_fibreProd`](../BijectiveComparisons.lean/28-isPullback_fibreProd.md#frag-efdf03e0), [`exists_natTrans_isTest_and_factors`](18-exists_natTrans_isTest_and_factors.md#frag-f9afc63c), [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`fibreProd.snd`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

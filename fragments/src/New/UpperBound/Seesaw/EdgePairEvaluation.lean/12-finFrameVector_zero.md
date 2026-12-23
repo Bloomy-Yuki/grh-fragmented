@@ -38,9 +38,11 @@ content_hash: 703558ed9d12
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`finFrameVector`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/11-finFrameVector-and-1-more.md#frag-e76b5816) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`_root_.New.Space.Splitting.iFin`, `_root_.New.Space.Splitting.isotropicBasisFin`](10-_root_.New.Space.Splitting.iFin-and-1-more.md#frag-db0e3ae5)
+- [`frameAt`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/50-frameAt.md#frag-769a164e) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
 - [`exists_eq_iFin_add_isotropicBasisFin_of_mulVec_eq_zero`](14-exists_eq_iFin_add_isotropicBasisFin_of_mulVec_eq_zero.md#frag-6626586d)
@@ -68,7 +70,7 @@ lemma finFrameVector_zero (D : V.Splitting V₀ p) (w : n₀ → 𝔸f E) (b : p
     D.finFrameVector 1 1 0 w b = D.iFin *ᵥ w + D.isotropicBasisFin *ᵥ b := by
   simp [finFrameVector, frameAt, fromCols_map, iFin, isotropicBasisFin, add_comm]
 ```
-<sub>`frag:9bec8ab8` · L294–302 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finFrameVector`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/11-finFrameVector-and-1-more.md#frag-e76b5816), [`_root_.New.Space.Splitting.iFin`](10-_root_.New.Space.Splitting.iFin-and-1-more.md#frag-db0e3ae5), [`_root_.New.Space.Splitting.isotropicBasisFin`](10-_root_.New.Space.Splitting.iFin-and-1-more.md#frag-d8c0dde1)</sub>
+<sub>`frag:9bec8ab8` · L294–302 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finFrameVector`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/11-finFrameVector-and-1-more.md#frag-e76b5816), [`_root_.New.Space.Splitting.iFin`](10-_root_.New.Space.Splitting.iFin-and-1-more.md#frag-db0e3ae5), [`_root_.New.Space.Splitting.isotropicBasisFin`](10-_root_.New.Space.Splitting.iFin-and-1-more.md#frag-d8c0dde1), [`frameAt`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/50-frameAt.md#frag-769a164e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

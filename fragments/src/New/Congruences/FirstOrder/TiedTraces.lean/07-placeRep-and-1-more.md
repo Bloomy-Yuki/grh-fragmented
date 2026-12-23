@@ -117,7 +117,7 @@ noncomputable def lineRep (j : J) :
     residueLineStabilizer (ResField (Q.place j)) (card n) →* D.integralEnd Q.place :=
   (D.placeRep Q j).comp (residueLineStabilizer (ResField (Q.place j)) (card n)).subtype
 ```
-<sub>`frag:c221e429` · L171–175 · uses [`residueLineStabilizer`](../OnePrime.lean/19-residueLineStabilizer.md#frag-e2df1542), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`integralEnd`](../../../../Lib/GaloisRep/TaylorWiles.lean/10-FormEnd-and-1-more.md#frag-88d23ded), [`placeRep`](#frag-770d34e6)</sub>
+<sub>`frag:c221e429` · L171–175 · uses [`BaseLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`residueLineStabilizer`](../OnePrime.lean/19-residueLineStabilizer.md#frag-e2df1542), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`TaylorWilesPlaces`](../../../../Lib/GaloisRep/TaylorWiles.lean/02-TaylorWilesPlaces.md#frag-89eab70b), [`integralEnd`](../../../../Lib/GaloisRep/TaylorWiles.lean/10-FormEnd-and-1-more.md#frag-88d23ded) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

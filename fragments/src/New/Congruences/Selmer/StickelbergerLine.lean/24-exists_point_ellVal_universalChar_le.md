@@ -38,7 +38,11 @@ content_hash: 9baa4605bd8c
 
 **Depends on:**
 - [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`β`](../StickelbergerSystems.lean/14-fragment.md#frag-eaaa1ef1) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
+- [`StickelbergerSystem`](../StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
 - [`ellVal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`groupRingEval`](../StickelbergerSystems.lean/09-groupRingEval.md#frag-677fc6da) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
@@ -53,7 +57,8 @@ content_hash: 9baa4605bd8c
 - [`ellVal_zero`](../../../../Lib/General/NumberTheory/GaussValuation.lean/02-norm_coe_le_one-and-3-more.md#frag-b62f30a1) · `src/Lib/General/NumberTheory/GaussValuation.lean`
 - [`eval_single_groupRingEval_universalChar`](15-eval_single_groupRingEval_universalChar.md#frag-e6b72161)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`nonempty_twistPolynomials_of_isTiedPrimes`](../Line.lean/20-nonempty_twistPolynomials_of_isTiedPrimes.md#frag-e9c36238) · `src/New/Congruences/Selmer/Line.lean`
 <!-- /frag:links -->
 
 <a id="frag-d31a85eb"></a>
@@ -81,7 +86,7 @@ theorem exists_point_ellVal_universalChar_le (h_tied : IsTiedPrimes ℓ S₀ U W
           (groupRingEval (universalChar fun j : J ↦ (x j).1.character) (Y.element J))).val ≤
         Y.β + s₀ * (ρ : ℝ≥0) := by
 ```
-<sub>`frag:d31a85eb` · L518–532 · uses [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d), [`β`](../StickelbergerSystems.lean/14-fragment.md#frag-eaaa1ef1), [`ellVal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476), [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`groupRingEval`](../StickelbergerSystems.lean/09-groupRingEval.md#frag-677fc6da)</sub>
+<sub>`frag:d31a85eb` · L518–532 · uses [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`β`](../StickelbergerSystems.lean/14-fragment.md#frag-eaaa1ef1), [`StickelbergerSystem`](../StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2), [`ellVal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476), [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -149,7 +154,7 @@ end New.Selmer
 
 end
 ```
-<sub>`frag:786459e0` · L534–581 · uses [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`groupRingEval`](../StickelbergerSystems.lean/09-groupRingEval.md#frag-677fc6da), [`lineChar`](14-lineChar.md#frag-0b105dc2), [`gaussVal`](../../../../Lib/General/NumberTheory/GaussValuation.lean/10-gaussVal.md#frag-a360235a), [`exists_congruence_lineChar_element`](22-exists_congruence_lineChar_element.md#frag-9c923752), [`β`](../StickelbergerSystems.lean/14-fragment.md#frag-eaaa1ef1), [`gaussVal_le_eval_zero`](../../../../Lib/General/NumberTheory/GaussValuation.lean/11-gaussVal_le_coeff-and-5-more.md#frag-48430cf9), [`coe_eval_zero_groupRingEval_lineChar`](18-coe_eval_zero_groupRingEval_lineChar.md#frag-c3f1fd4d) +6 more</sub>
+<sub>`frag:786459e0` · L534–581 · uses [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`groupRingEval`](../StickelbergerSystems.lean/09-groupRingEval.md#frag-677fc6da), [`lineChar`](14-lineChar.md#frag-0b105dc2), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`StickelbergerSystem`](../StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`gaussVal`](../../../../Lib/General/NumberTheory/GaussValuation.lean/10-gaussVal.md#frag-a360235a) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

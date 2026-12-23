@@ -42,6 +42,7 @@ content_hash: f1b99ee79bc5
 - [`ne_zero_of_tame_root`](04-ne_zero_of_tame_root-and-1-more.md#frag-aede1045)
 - [`IsLocalGalois.stabilizer_le_ker_of_pow_eq`](09-IsLocalGalois.stabilizer_le_ker_of_pow_eq.md#frag-76bb7818)
 - [`IsLocalGalois.exists_inertia_smul_eq_of_pow_eq`](08-IsLocalGalois.exists_inertia_smul_eq_of_pow_eq.md#frag-41a12986)
+- [`IsLocalGalois`](../GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertia_pow_smul_div`](05-inertia_pow_smul_div.md#frag-40cfdbff)
 
 **Used by:**
@@ -117,7 +118,7 @@ TODO(agent): one line saying what this block is.
     simpa [mul_smul, inv_smul_eq_iff] using ((div_left_inj' y₁_ne).mp h_ratio).symm
   rw [MonoidHom.mem_ker, same, map_pow, hP]
 ```
-<sub>`frag:d024593d` · L279–306 · uses [`ne_zero_of_tame_root`](04-ne_zero_of_tame_root-and-1-more.md#frag-aede1045), [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`IsLocalGalois.stabilizer_le_ker_of_pow_eq`](09-IsLocalGalois.stabilizer_le_ker_of_pow_eq.md#frag-76bb7818), [`IsLocalGalois.exists_inertia_smul_eq_of_pow_eq`](08-IsLocalGalois.exists_inertia_smul_eq_of_pow_eq.md#frag-41a12986), [`inertia_pow_smul_div`](05-inertia_pow_smul_div.md#frag-40cfdbff)</sub>
+<sub>`frag:d024593d` · L279–306 · uses [`ne_zero_of_tame_root`](04-ne_zero_of_tame_root-and-1-more.md#frag-aede1045), [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`IsLocalGalois.stabilizer_le_ker_of_pow_eq`](09-IsLocalGalois.stabilizer_le_ker_of_pow_eq.md#frag-76bb7818), [`IsLocalGalois.exists_inertia_smul_eq_of_pow_eq`](08-IsLocalGalois.exists_inertia_smul_eq_of_pow_eq.md#frag-41a12986), [`IsLocalGalois`](../GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542), [`inertia_pow_smul_div`](05-inertia_pow_smul_div.md#frag-40cfdbff)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

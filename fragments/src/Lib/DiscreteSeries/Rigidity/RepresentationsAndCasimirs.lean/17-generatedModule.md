@@ -43,6 +43,7 @@ content_hash: f221890911aa
 - [`E_mem_filtration`](15-E_mem_filtration.md#frag-8accc8f2)
 
 **Used by:**
+- [`HCParam.dsAction`](../../FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-741b23f9) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`exists_isUnitaryCasimirGe_generatedModule`](../KernelFixes.lean/16-exists_isUnitaryCasimirGe_generatedModule.md#frag-15873fda) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`coeff_eq_dsCoeff_of_isKHighest`](../KernelFixes.lean/17-coeff_eq_dsCoeff_of_isKHighest.md#frag-4c2202a6) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`casimirK_generatedModule`](18-casimirK_generatedModule.md#frag-429e2df5)

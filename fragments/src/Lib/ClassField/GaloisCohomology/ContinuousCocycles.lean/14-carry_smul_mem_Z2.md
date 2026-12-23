@@ -60,7 +60,7 @@ TODO(agent): one line saying what this block is.
 lemma carry_smul_mem_Z2 (χ : QZChar G) (w : ρ.invariants) :
     (fun p : G × G ↦ ((χ : G → QZ) p.fst).carry ((χ : G → QZ) p.snd) • (w : M)) ∈ Z2 ρ := by
 ```
-<sub>`frag:f17a7dba` · L250–253 · uses [`QZChar`](12-QZChar.md#frag-d0b0f789), [`QZ`](09-actionRep-and-7-more.md#frag-f5747a83), [`Z2`](05-Z2.md#frag-78bd4e59)</sub>
+<sub>`frag:f17a7dba` · L250–253 · uses [`QZChar`](12-QZChar.md#frag-d0b0f789), [`QZ`](09-actionRep-and-7-more.md#frag-f5747a83), [`Z2`](05-Z2.md#frag-78bd4e59), [`QZ.carry`](09-actionRep-and-7-more.md#frag-2036b46e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

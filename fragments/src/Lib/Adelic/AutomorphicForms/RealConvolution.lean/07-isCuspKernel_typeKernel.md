@@ -39,14 +39,16 @@ content_hash: 2fbc988231fe
 - [`toHCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsCuspKernel`](04-IsCuspKernel.md#frag-cf8af27a)
 - [`typeKernel`](../Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`HasLargeGap`, `dsKernel`, `formalDegree`, `dsCoeff`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Bumps`](../../../DiscreteSeries/FlenstedJensen/RightDerivatives.lean/20-Bumps-and-1-more.md#frag-81203c6f) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
 - [`bumpProduct`](02-bumpProduct.md#frag-d3d0835a)
 - [`U.one_le_norm`](../../../General/LinearAlgebra/HermitianMatrices.lean/20-U.one_le_norm.md#frag-68018655) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 - [`DiscreteSeries.norm_dsCoeff_le_pow`](../../../DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/11-DiscreteSeries.norm_dsCoeff_le_pow.md#frag-5af1def7) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`dsKernel`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-63aff901) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`isIdempotentKernel_typeKernel`](06-isIdempotentKernel_typeKernel.md#frag-08776359)
+- [`integrable_dsKernel_mul_norm_pow`](../../../DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/21-integrable-and-3-more.md#frag-737d53e0) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`HCParam.HasLargeGap.exists_bump_conv_dsKernel`](../../../DiscreteSeries/Rigidity/KernelFixes.lean/09-HCParam.HasLargeGap.exists_bump_conv_dsKernel.md#frag-68702678) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 
 **Used by:**
 - [`trace_eq_of_isCuspidalAt`](../../TraceFormula/CuspidalComparison.lean/04-trace_eq_of_isCuspidalAt.md#frag-46bca3af) · `src/Lib/Adelic/TraceFormula/CuspidalComparison.lean`
@@ -101,7 +103,7 @@ theorem isCuspKernel_typeKernel [Nonempty n] {l : NumberField.InfinitePlace E �
     (h : ∀ w : NumberField.InfinitePlace E, (toHCParam s (l w)).HasLargeGap B) :
     IsCuspKernel B (typeKernel (E := E) l s) := by
 ```
-<sub>`frag:c081ccb4` · L145–153 · uses [`toHCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`IsCuspKernel`](04-IsCuspKernel.md#frag-cf8af27a), [`typeKernel`](../Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4)</sub>
+<sub>`frag:c081ccb4` · L145–153 · uses [`toHCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`IsCuspKernel`](04-IsCuspKernel.md#frag-cf8af27a), [`typeKernel`](../Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`HasLargeGap`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -155,7 +157,7 @@ TODO(agent): one line saying what this block is.
   rw [h_prod, norm_prod, ← prod_pow, ← prod_mul_distrib]
   exact prod_le_prod₀ (fun _ _ ↦ by positivity) fun w _ ↦ h_place w (g w)
 ```
-<sub>`frag:91761c33` · L155–188 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`toHCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`typeKernel`](../Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`Bumps`](../../../DiscreteSeries/FlenstedJensen/RightDerivatives.lean/20-Bumps-and-1-more.md#frag-81203c6f), [`bumpProduct`](02-bumpProduct.md#frag-d3d0835a), [`U.one_le_norm`](../../../General/LinearAlgebra/HermitianMatrices.lean/20-U.one_le_norm.md#frag-68018655), [`DiscreteSeries.norm_dsCoeff_le_pow`](../../../DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/11-DiscreteSeries.norm_dsCoeff_le_pow.md#frag-5af1def7) +2 more</sub>
+<sub>`frag:91761c33` · L155–188 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`toHCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`typeKernel`](../Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`Bumps`](../../../DiscreteSeries/FlenstedJensen/RightDerivatives.lean/20-Bumps-and-1-more.md#frag-81203c6f), [`bumpProduct`](02-bumpProduct.md#frag-d3d0835a), [`U.one_le_norm`](../../../General/LinearAlgebra/HermitianMatrices.lean/20-U.one_le_norm.md#frag-68018655), [`DiscreteSeries.norm_dsCoeff_le_pow`](../../../DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/11-DiscreteSeries.norm_dsCoeff_le_pow.md#frag-5af1def7) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

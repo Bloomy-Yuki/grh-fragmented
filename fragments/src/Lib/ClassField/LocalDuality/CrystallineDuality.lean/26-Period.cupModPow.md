@@ -36,6 +36,7 @@ content_hash: f682d072c147
 **Source:** [`src/Lib/ClassField/LocalDuality/CrystallineDuality.lean` L594–599](../../../../../../src/Lib/ClassField/LocalDuality/CrystallineDuality.lean#L594-L599) · **File overview:** [CrystallineDuality.lean](README.md)
 
 **Depends on:**
+- [`GalLattice`](02-GalLattice.md#frag-383770f6)
 - [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`zmodPowToUnits`](../../../PadicHodge/BlochKato.lean/13-zmodPowToUnits.md#frag-be6d2435) · `src/Lib/PadicHodge/BlochKato.lean`
 
@@ -59,7 +60,7 @@ noncomputable def Period.cupModPow (b : L' ≃ₗ[ℤ_[ℓ]] Dual ℤ_[ℓ] L) (
   zmodPowToUnits m
     (Ideal.Quotient.mk (Ideal.span {(ℓ : ℤ_[ℓ]) ^ m}) (b (L'.ρ x.fst (c x.snd)) (a x.fst)))
 ```
-<sub>`frag:cfebddf0` · L594–599 · uses [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`zmodPowToUnits`](../../../PadicHodge/BlochKato.lean/13-zmodPowToUnits.md#frag-be6d2435)</sub>
+<sub>`frag:cfebddf0` · L594–599 · uses [`GalLattice`](02-GalLattice.md#frag-383770f6), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`zmodPowToUnits`](../../../PadicHodge/BlochKato.lean/13-zmodPowToUnits.md#frag-be6d2435)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

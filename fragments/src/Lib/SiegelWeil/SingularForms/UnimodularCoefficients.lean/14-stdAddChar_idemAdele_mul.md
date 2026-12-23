@@ -36,7 +36,7 @@ content_hash: 3732a999b5f6
 **Source:** [`src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean` L244–252](../../../../../../src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean#L244-L252) · **File overview:** [UnimodularCoefficients.lean](README.md)
 
 **Depends on:**
-- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stdAddChar`](../../../Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`Exchange.idemAdele`](../../../Adelic/Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`invDifferentIdele`](08-invDifferentIdele.md#frag-fa6af458)
@@ -68,7 +68,7 @@ lemma stdAddChar_idemAdele_mul (x : 𝔸 E) :
   rw [selfDualAddChar_apply, ← snd_invDifferentIdele, ← snd_mul, mul_left_comm]
   simp [stdAddChar]
 ```
-<sub>`frag:48c6d6d7` · L244–252 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`stdAddChar`](../../../Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801), [`Exchange.idemAdele`](../../../Adelic/Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24), [`invDifferentIdele`](08-invDifferentIdele.md#frag-fa6af458), [`selfDualAddChar`](../../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12), [`selfDualAddChar_apply`](../../../Weil/Construction/FiniteMultiplier.lean/04-selfDualAddChar_apply-and-3-more.md#frag-d2c492e4), [`snd_invDifferentIdele`](09-snd_invDifferentIdele.md#frag-2f167812)</sub>
+<sub>`frag:48c6d6d7` · L244–252 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`stdAddChar`](../../../Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801), [`Exchange.idemAdele`](../../../Adelic/Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`invDifferentIdele`](08-invDifferentIdele.md#frag-fa6af458), [`selfDualAddChar`](../../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12), [`selfDualAddChar_apply`](../../../Weil/Construction/FiniteMultiplier.lean/04-selfDualAddChar_apply-and-3-more.md#frag-d2c492e4), [`snd_invDifferentIdele`](09-snd_invDifferentIdele.md#frag-2f167812)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

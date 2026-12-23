@@ -38,6 +38,7 @@ content_hash: 0a3e04bea21a
 
 **Depends on:**
 - [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`IntegralPlace.inv_modulus_eq_sqrt_genIndex_sq`](../BesselVector.lean/18-IntegralPlace.inv_modulus_eq_sqrt_genIndex_sq.md#frag-fc1e1f94) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`two_le_two_div_modulus`](../StandardLevel.lean/19-closePairs_eq-and-2-more.md#frag-4d52435f) · `src/New/Spanning/Frames/StandardLevel.lean`
@@ -66,7 +67,7 @@ theorem two_div_modulus_pow_le_mul_sqrt_genIndex_pow {α g β γ : Aˣ} (hg : g.
     (2 / P.modulus α) ^ E ≤
       (2 / P.modulus g) ^ K * ENNReal.ofReal (√(genIndex β.val) ^ K * √(genIndex γ.val) ^ K) := by
 ```
-<sub>`frag:8c5a18ba` · L316–324 · uses [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577)</sub>
+<sub>`frag:8c5a18ba` · L316–324 · uses [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +107,7 @@ TODO(agent): one line saying what this block is.
         (pow_le_pow_right₀ (one_le_mul hb_base hc_base) hE)
     _ = _ := by simp [b, c, mul_pow]
 ```
-<sub>`frag:15828770` · L326–345 · uses [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`IntegralPlace.inv_modulus_eq_sqrt_genIndex_sq`](../BesselVector.lean/18-IntegralPlace.inv_modulus_eq_sqrt_genIndex_sq.md#frag-fc1e1f94), [`two_le_two_div_modulus`](../StandardLevel.lean/19-closePairs_eq-and-2-more.md#frag-4d52435f), [`one_le_genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/22-one_le_genIndex.md#frag-e581f745)</sub>
+<sub>`frag:15828770` · L326–345 · uses [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`IntegralPlace.inv_modulus_eq_sqrt_genIndex_sq`](../BesselVector.lean/18-IntegralPlace.inv_modulus_eq_sqrt_genIndex_sq.md#frag-fc1e1f94), [`two_le_two_div_modulus`](../StandardLevel.lean/19-closePairs_eq-and-2-more.md#frag-4d52435f), [`one_le_genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/22-one_le_genIndex.md#frag-e581f745)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

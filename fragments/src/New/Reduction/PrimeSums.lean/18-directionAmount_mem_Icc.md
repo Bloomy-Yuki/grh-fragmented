@@ -41,6 +41,8 @@ with $\Phi_a$ the places $\equiv1\pmod{q_0}$ and $b$ the largest weight.
 
 **Depends on:**
 - [`directionAmount`, `aPlaces`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-1204b435) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`b`, `f`, `Φ`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`HasLogBound.pos`](../Data/Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`card_aPlaces`](05-card_aPlaces-and-1-more.md#frag-886b5771)
@@ -65,7 +67,7 @@ places with weights `κ`, lies between `b #Φ_a` and `25 f b log b`. -/
 lemma directionAmount_mem_Icc :
     D.directionAmount ∈ Set.Icc (D.b * #D.aPlaces) (25 * D.f * D.b * D.logB) := by
 ```
-<sub>`frag:a983d949` · L293–296 · uses [`directionAmount`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-1204b435), [`b`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`aPlaces`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`f`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568)</sub>
+<sub>`frag:a983d949` · L293–296 · uses [`directionAmount`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-1204b435), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`b`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`aPlaces`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`f`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ Proof from the termwise bounds.
           exact D.weight_le_b τ
       _ = 25 * D.f * D.b * D.logB := by simp [mul_assoc, mul_left_comm]
 ```
-<sub>`frag:34c13525` · L298–312 · uses [`HasLogBound.pos`](../Data/Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f), [`b`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`aPlaces`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`card_aPlaces`](05-card_aPlaces-and-1-more.md#frag-886b5771), [`Φ`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`directionAmount`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-1204b435), [`jetSize_sub_primeSum_mem_Icc`](17-jetSize_sub_primeSum_mem_Icc.md#frag-a399010e), [`weight_le_b`](../Data/LevelAndTwists.lean/04-weight_le_b-and-2-more.md#frag-0fc68d34) +1 more</sub>
+<sub>`frag:34c13525` · L298–312 · uses [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`HasLogBound.pos`](../Data/Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f), [`b`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`aPlaces`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`card_aPlaces`](05-card_aPlaces-and-1-more.md#frag-886b5771), [`Φ`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`directionAmount`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-1204b435) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

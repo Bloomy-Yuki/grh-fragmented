@@ -48,6 +48,7 @@ content_hash: e4357fd4bf7d
 - [`self_mem_filtration`](../../Rigidity/RepresentationsAndCasimirs.lean/14-filtration_mono-and-2-more.md#frag-d04c2c3e) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`norm_apply_le_norm`](34-norm_apply_le_norm.md#frag-0c9a30b4)
 - [`norm_dsGenerator`](33-norm_dsGenerator.md#frag-7a7fd1f7)
+- [`HCParam.IsKHighest.norm_apply_le_of_mem_filtration`](../../Rigidity/HighestVectorsAndFiltration.lean/15-HCParam.IsKHighest.norm_apply_le_of_mem_filtration.md#frag-b25a09e7) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 
 **Used by:**
 - [`norm_dsCoeff_sub_le`](39-norm_dsCoeff_sub_le.md#frag-90f79e7e)
@@ -113,7 +114,7 @@ TODO(agent): one line saying what this block is.
   refine (hg.norm_apply_le_norm (l.dsAction X l.dsGenerator) y).trans (action_le.trans_eq ?_)
   simp [hg.norm_dsGenerator, add_comm]
 ```
-<sub>`frag:731cdf88` · L837–844 · uses [`HCParam.dsAction`](12-HCParam.DsModule-and-2-more.md#frag-741b23f9), [`HCParam.dsGenerator`](12-HCParam.DsModule-and-2-more.md#frag-28ebd08e), [`isKHighest_dsGenerator`](14-isKHighest_dsGenerator.md#frag-79e92a3f), [`isUnitaryCasimirGe`](35-isUnitaryCasimirGe.md#frag-7d91e327), [`abs_lowestKType_le`](../Defs.lean/15-abs_lowestKType_le.md#frag-4e6330c3), [`self_mem_filtration`](../../Rigidity/RepresentationsAndCasimirs.lean/14-filtration_mono-and-2-more.md#frag-d04c2c3e), [`norm_apply_le_norm`](34-norm_apply_le_norm.md#frag-0c9a30b4), [`norm_dsGenerator`](33-norm_dsGenerator.md#frag-7a7fd1f7)</sub>
+<sub>`frag:731cdf88` · L837–844 · uses [`HCParam.dsAction`](12-HCParam.DsModule-and-2-more.md#frag-741b23f9), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HCParam.dsGenerator`](12-HCParam.DsModule-and-2-more.md#frag-28ebd08e), [`isKHighest_dsGenerator`](14-isKHighest_dsGenerator.md#frag-79e92a3f), [`isUnitaryCasimirGe`](35-isUnitaryCasimirGe.md#frag-7d91e327), [`abs_lowestKType_le`](../Defs.lean/15-abs_lowestKType_le.md#frag-4e6330c3), [`self_mem_filtration`](../../Rigidity/RepresentationsAndCasimirs.lean/14-filtration_mono-and-2-more.md#frag-d04c2c3e), [`norm_apply_le_norm`](34-norm_apply_le_norm.md#frag-0c9a30b4) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

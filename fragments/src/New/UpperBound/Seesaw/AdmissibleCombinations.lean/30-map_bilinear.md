@@ -38,10 +38,12 @@ content_hash: 8cf760b2be27
 
 **Depends on:**
 - [`New.Seesaw.IsAdmissibleCombination`](23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f)
-- [`map`](27-bind_one-and-2-more.md#frag-ca400802)
+- [`map`, `bind_one`](27-bind_one-and-2-more.md#frag-ca400802)
+- [`bind`](26-bind.md#frag-f6a8ac64)
 - [`single`](25-smul_single-and-1-more.md#frag-696b0a2d)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`isAdmissibleCombination_arrowProduct_translatedPointDatumY`](../GoodDatum.lean/17-isAdmissibleCombination_arrowProduct_translatedPointDatumY.md#frag-13915ddb) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 <!-- /frag:links -->
 
 <a id="frag-38510205"></a>
@@ -71,7 +73,7 @@ lemma map_bilinear {v' : α' → Z'} {d' : ℕ} {B' : ℝ} {z' : Z'}
   refine h_left.bind d' B' (fun x hx ↦ ?_) dvd_rfl fun _ ↦ le_rfl
   exact (hz'.map (b (v x))).bind_one fun y hy ↦ single (x, y) ⟨hx, hy⟩
 ```
-<sub>`frag:38510205` · L665–681 · uses [`New.Seesaw.IsAdmissibleCombination`](23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f), [`map`](27-bind_one-and-2-more.md#frag-ca400802), [`single`](25-smul_single-and-1-more.md#frag-696b0a2d)</sub>
+<sub>`frag:38510205` · L665–681 · uses [`New.Seesaw.IsAdmissibleCombination`](23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f), [`map`](27-bind_one-and-2-more.md#frag-ca400802), [`bind`](26-bind.md#frag-f6a8ac64), [`single`](25-smul_single-and-1-more.md#frag-696b0a2d), [`bind_one`](27-bind_one-and-2-more.md#frag-25f02b7a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: bb327884b63b
 
 **Depends on:**
 - [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
 - [`specializeShallow_polyOfCoeffs_mem_vanishingIdeal_pow`](26-specializeShallow_polyOfCoeffs_mem_vanishingIdeal_pow.md#frag-f12e4688)
@@ -57,7 +58,7 @@ theorem deepIndicator_eq_zero_or_eq_one (r : ℕ) (v : Fin k × ZMod N) :
     T.deepIndicator r v = 0 ∨ T.deepIndicator r v = 1 :=
   (ite_eq_or_eq _ 1 0).symm
 ```
-<sub>`frag:69cd4d89` · L58–60 · uses [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3)</sub>
+<sub>`frag:69cd4d89` · L58–60 · uses [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -46,6 +46,8 @@ Here $\mathcal{P}$ is the Poincaré map, $e_0$ the projection to the good part, 
 
 **Depends on:**
 - [`seesaw_identity`](../../UpperBound/Seesaw/SeesawIdentity.lean/23-seesaw_identity.md#frag-d548da35) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`besselForm`, `besselPoint`](../../Spanning/Unfolding/SeriesPeriod.lean/29-besselPoint-and-2-more.md#frag-11ea7d35) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`ramifiedSourceForms`](../../UpperBound/Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`SourceForm`](../../UpperBound/Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05) · `src/New/UpperBound/Objects/Columns.lean`
@@ -81,7 +83,7 @@ The seesaw constant $c_{ss}$.
 the linear form `D.besselForm` and the archimedean point `D.besselPoint`. -/
 def seesawConst : ℂˣ := (D.seesaw_identity D.besselForm D.besselPoint).choose
 ```
-<sub>`frag:14ecd268` · L186–188 · uses [`seesaw_identity`](../../UpperBound/Seesaw/SeesawIdentity.lean/23-seesaw_identity.md#frag-d548da35), [`besselForm`](../../Spanning/Unfolding/SeriesPeriod.lean/29-besselPoint-and-2-more.md#frag-11ea7d35), [`besselPoint`](../../Spanning/Unfolding/SeriesPeriod.lean/29-besselPoint-and-2-more.md#frag-665c3aca)</sub>
+<sub>`frag:14ecd268` · L186–188 · uses [`seesaw_identity`](../../UpperBound/Seesaw/SeesawIdentity.lean/23-seesaw_identity.md#frag-d548da35), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`besselForm`](../../Spanning/Unfolding/SeriesPeriod.lean/29-besselPoint-and-2-more.md#frag-11ea7d35), [`besselPoint`](../../Spanning/Unfolding/SeriesPeriod.lean/29-besselPoint-and-2-more.md#frag-665c3aca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +126,7 @@ part. -/
 abbrev projectedPoincare (s : D.chosenGL) : D.ramifiedSourceForms →ₗ[ℂ] D.targetForms :=
   D.goodPoincare s ∘ₗ D.scaledInclusion
 ```
-<sub>`frag:87ddc623` · L197–201 · uses [`chosenGL`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`ramifiedSourceForms`](../../UpperBound/Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7), [`targetForms`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`goodPoincare`](../../Spanning/SecondMoment/SpanningTheorem.lean/05-goodPoincare-and-1-more.md#frag-e2ddc9f9), [`scaledInclusion`](#frag-6a2f96e1)</sub>
+<sub>`frag:87ddc623` · L197–201 · uses [`chosenGL`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ramifiedSourceForms`](../../UpperBound/Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7), [`targetForms`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`goodPoincare`](../../Spanning/SecondMoment/SpanningTheorem.lean/05-goodPoincare-and-1-more.md#frag-e2ddc9f9), [`scaledInclusion`](#frag-6a2f96e1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

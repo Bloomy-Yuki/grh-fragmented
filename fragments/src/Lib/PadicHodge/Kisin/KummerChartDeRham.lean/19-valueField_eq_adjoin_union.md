@@ -39,6 +39,8 @@ content_hash: a5e71d49d034
 **Depends on:**
 - [`KummerChart.valueField`, `phiInvToBdR`](12-phiInvToBdR-and-1-more.md#frag-c9092447)
 - [`localFieldOf`](../../Crystalline/Basic.lean/19-localFieldOf.md#frag-662c297b) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`algebraMap_bicommutant_mem_valueField`, `phiInvToBdR_mem_valueField`](18-phiInvToBdR_mem_valueField-and-1-more.md#frag-26a4cea7)
 
@@ -66,7 +68,7 @@ lemma valueField_eq_adjoin_union :
       (Set.forall_mem_range.mpr algebraMap_bicommutant_mem_valueField)
       (Set.forall_mem_range.mpr phiInvToBdR_mem_valueField))
 ```
-<sub>`frag:3ff1f3f3` · L364–373 · uses [`KummerChart.valueField`](12-phiInvToBdR-and-1-more.md#frag-c9092447), [`localFieldOf`](../../Crystalline/Basic.lean/19-localFieldOf.md#frag-662c297b), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`phiInvToBdR`](12-phiInvToBdR-and-1-more.md#frag-3fcd5eac), [`algebraMap_bicommutant_mem_valueField`](18-phiInvToBdR_mem_valueField-and-1-more.md#frag-26a4cea7), [`phiInvToBdR_mem_valueField`](18-phiInvToBdR_mem_valueField-and-1-more.md#frag-840a2620)</sub>
+<sub>`frag:3ff1f3f3` · L364–373 · uses [`KummerChart.valueField`](12-phiInvToBdR-and-1-more.md#frag-c9092447), [`localFieldOf`](../../Crystalline/Basic.lean/19-localFieldOf.md#frag-662c297b), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`phiInvToBdR`](12-phiInvToBdR-and-1-more.md#frag-3fcd5eac), [`algebraMap_bicommutant_mem_valueField`](18-phiInvToBdR_mem_valueField-and-1-more.md#frag-26a4cea7), [`phiInvToBdR_mem_valueField`](18-phiInvToBdR_mem_valueField-and-1-more.md#frag-840a2620)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

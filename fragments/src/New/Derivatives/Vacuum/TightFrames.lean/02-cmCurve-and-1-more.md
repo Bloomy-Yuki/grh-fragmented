@@ -37,6 +37,7 @@ content_hash: 7061d7e108c0
 
 **Depends on:**
 - [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal`](../../../../Lib/CM/GoodReduction.lean/10-QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal.md#frag-96b1e3bd) · `src/Lib/CM/GoodReduction.lean`
 
 **Used by:**
@@ -88,7 +89,7 @@ See `latticeModule_cmCurve`. -/
 def cmCurve : CMLattice P.d :=
   (QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal (d := P.d) 1).choose
 ```
-<sub>`frag:fb041714` · L84–87 · uses [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal`](../../../../Lib/CM/GoodReduction.lean/10-QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal.md#frag-96b1e3bd)</sub>
+<sub>`frag:fb041714` · L84–87 · uses [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal`](../../../../Lib/CM/GoodReduction.lean/10-QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal.md#frag-96b1e3bd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +113,7 @@ is `Ω₀ 𝓞_K`. See `latticeModule_cmCurve`. -/
 def cmPeriod : ℂˣ :=
   (QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal (d := P.d) 1).choose_spec.choose
 ```
-<sub>`frag:592a470f` · L90–93 · uses [`QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal`](../../../../Lib/CM/GoodReduction.lean/10-QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal.md#frag-96b1e3bd)</sub>
+<sub>`frag:592a470f` · L90–93 · uses [`QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal`](../../../../Lib/CM/GoodReduction.lean/10-QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal.md#frag-96b1e3bd), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

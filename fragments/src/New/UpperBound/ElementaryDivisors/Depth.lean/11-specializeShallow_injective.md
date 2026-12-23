@@ -38,6 +38,7 @@ content_hash: e6781a025f04
 
 **Depends on:**
 - [`specializeShallow`](10-specializeShallow.md#frag-d15e0c33)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
 - [`specializeShallow_polyOfCoeffs_ne_zero`](12-specializeShallow_polyOfCoeffs_ne_zero.md#frag-1b3ef128)
@@ -64,7 +65,7 @@ theorem specializeShallow_injective {L : Type} [CommRing L] (r : ℕ)
   rw [h_factor, RingHom.coe_comp] at hx
   exact hx.of_comp
 ```
-<sub>`frag:1d7811e3` · L180–190 · uses [`specializeShallow`](10-specializeShallow.md#frag-d15e0c33)</sub>
+<sub>`frag:1d7811e3` · L180–190 · uses [`specializeShallow`](10-specializeShallow.md#frag-d15e0c33), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

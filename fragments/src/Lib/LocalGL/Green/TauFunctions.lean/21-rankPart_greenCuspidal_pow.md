@@ -37,6 +37,7 @@ content_hash: 7aac23a0f47b
 
 **Depends on:**
 - [`thetaChar`](04-thetaChar-and-1-more.md#frag-b9f4b48f)
+- [`Hall.rankPart`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`root_pow_card_pow_pred_eq_one`](20-root_pow_card_pow_pred_eq_one.md#frag-99d5893f)
 - [`Hall.ext`, `dim_simClassOf`](../HallAlgebra.lean/08-simClassOf_eq_of_equiv-and-5-more.md#frag-99ea6f00) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
@@ -67,7 +68,7 @@ lemma rankPart_greenCuspidal_pow (hP : Irreducible P) (hP_coeff : P.coeff 0 ≠ 
     (greenCuspidal k (thetaChar T (Nat.card k ^ d) (x ^ a))).rankPart d =
       (greenCuspidal k fun z : K ↦ thetaChar T (Nat.card k ^ d) x (z ^ a)).rankPart d := by
 ```
-<sub>`frag:1e5f3abe` · L439–446 · uses [`thetaChar`](04-thetaChar-and-1-more.md#frag-b9f4b48f)</sub>
+<sub>`frag:1e5f3abe` · L439–446 · uses [`thetaChar`](04-thetaChar-and-1-more.md#frag-b9f4b48f), [`Hall.rankPart`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

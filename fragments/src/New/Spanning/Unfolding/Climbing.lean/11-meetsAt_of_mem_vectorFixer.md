@@ -36,6 +36,8 @@ content_hash: cc778eac93d4
 **Source:** [`src/New/Spanning/Unfolding/Climbing.lean` L238–242](../../../../../../src/New/Spanning/Unfolding/Climbing.lean#L238-L242) · **File overview:** [Climbing.lean](README.md)
 
 **Depends on:**
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FrameVector`, `vectorFixer`](05-actionAt-and-2-more.md#frag-a9c44441)
 - [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`MeetsAt`](10-MeetsAt-and-1-more.md#frag-e236684f)
@@ -61,7 +63,7 @@ lemma meetsAt_of_mem_vectorFixer {i : Fin 2} {w : S.chosenPlaces i} {d : S.Frame
   rw [mem_vectorFixer, mulVec_frameImage_one_mulVec] at hs
   exact ⟨d.2.val, d.2.val, d.2.property, hs.symm⟩
 ```
-<sub>`frag:f7ffc68c` · L238–242 · uses [`FrameVector`](05-actionAt-and-2-more.md#frag-a9c44441), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`vectorFixer`](05-actionAt-and-2-more.md#frag-d7a5d1a5), [`MeetsAt`](10-MeetsAt-and-1-more.md#frag-e236684f), [`mem_vectorFixer`](06-mem_vectorFixer-and-1-more.md#frag-6693f9c3), [`mulVec_frameImage_one_mulVec`](08-mulVec_frameImage_one_mulVec.md#frag-06907188)</sub>
+<sub>`frag:f7ffc68c` · L238–242 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FrameVector`](05-actionAt-and-2-more.md#frag-a9c44441), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`vectorFixer`](05-actionAt-and-2-more.md#frag-d7a5d1a5), [`MeetsAt`](10-MeetsAt-and-1-more.md#frag-e236684f), [`mem_vectorFixer`](06-mem_vectorFixer-and-1-more.md#frag-6693f9c3), [`mulVec_frameImage_one_mulVec`](08-mulVec_frameImage_one_mulVec.md#frag-06907188)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

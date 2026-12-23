@@ -37,6 +37,8 @@ content_hash: cf8b4cea12a2
 
 **Depends on:**
 - [`besselDegree`](17-besselFn-and-3-more.md#frag-d3272cd0)
+- [`Filling`](02-Filling.md#frag-3ff070d0)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`sieve_constant_le`](../../MainTerm/EnergyEstimate.lean/10-sieve_constant_le.md#frag-90dafd23) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
@@ -57,7 +59,7 @@ content_hash: cf8b4cea12a2
 /-- The product `besselDegree` of the degrees of the local Bessel systems is positive. -/
 lemma besselDegree_pos : 0 < S.besselDegree := prod_pos fun v _ ↦ (S.besselSystem v).deg_pos
 ```
-<sub>`frag:4efb5c94` · L534–535 · uses [`besselDegree`](17-besselFn-and-3-more.md#frag-d3272cd0)</sub>
+<sub>`frag:4efb5c94` · L534–535 · uses [`besselDegree`](17-besselFn-and-3-more.md#frag-d3272cd0), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

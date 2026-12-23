@@ -37,8 +37,11 @@ content_hash: eb9b5550b520
 
 **Depends on:**
 - [`GlModule.casimir`](06-IsDerivedAction-and-5-more.md#frag-5cb3b0f0)
+- [`GlModule`](02-GlModule.md#frag-00f53042)
 
 **Used by:**
+- [`apply_casimirK_rightDeriv_of_lowest_weight`](../../FlenstedJensen/CasimirEigenfunction.lean/35-apply_casimirK_rightDeriv_of_lowest_weight.md#frag-8dd97ebe) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`casimir_dsCoeffSmooth`](../../FlenstedJensen/CasimirEigenfunction.lean/36-casimir_dsCoeffSmooth.md#frag-e49a3e5d) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`IsKInvariantForm.sum_inner_casimirK`](../HighestVectorsAndFiltration.lean/11-IsKInvariantForm.sum_inner_casimirK.md#frag-d1db1806) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 - [`HCParam.IsKHighest.casimirK_bound_of_highest`](../HighestVectorsAndFiltration.lean/12-HCParam.IsKHighest.casimirK_bound_of_highest.md#frag-ee6f5209) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 - [`HCParam.IsKHighest.norm_apply_le_mul_norm`](../HighestVectorsAndFiltration.lean/14-HCParam.IsKHighest.norm_apply_le_mul_norm.md#frag-a7bda0bb) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
@@ -78,7 +81,7 @@ end New
 
 end RepresentationDefs
 ```
-<sub>`frag:f7fc4d91` · L147–154 · uses [`GlModule.casimir`](06-IsDerivedAction-and-5-more.md#frag-5cb3b0f0)</sub>
+<sub>`frag:f7fc4d91` · L147–154 · uses [`GlModule.casimir`](06-IsDerivedAction-and-5-more.md#frag-5cb3b0f0), [`GlModule`](02-GlModule.md#frag-00f53042)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,9 +40,11 @@ content_hash: b10a37eabff9
 - [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsIntMatrix`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`stdLevel`, `G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`localDatum`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-45a8b9cc) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
@@ -89,7 +91,7 @@ theorem pairWeil_stdRowDatum_eq_self [Fintype b] [DecidableEq b]
     (hf : localDatum W V v (stdRowDatum σ 𝔠.semilocalChar z) 𝔠.readsAt = f) :
     pairWeil W V (rankTwist 𝔠.character⁻¹ n) c (1, (k : G E t)) f = f := by
 ```
-<sub>`frag:da09d222` · L91–101 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`IsIntMatrix`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) +7 more</sub>
+<sub>`frag:da09d222` · L91–101 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -130,7 +132,7 @@ TODO(agent): one line saying what this block is.
   congr with x
   simpa [atPlaces, Gf.subtype_eq_val, Gf.coe_inv, ← map_inv] using h_translate x
 ```
-<sub>`frag:f1504ca8` · L103–123 · uses [`mem_intGL`](../../../General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4), [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`semilocalChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/16-semilocalChar.md#frag-78573179), [`_root_.New.atPlaces`](../../SingularForms/CentreCoefficients.lean/10-componentsAt-and-1-more.md#frag-9ff66780), [`stdRowDatum`](../LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-8eeb2721), [`areMatched_stdRowDatum_stdColDatum`](../LineGaussSums.lean/09-areMatched_stdRowDatum_stdColDatum.md#frag-cec3f3ac), [`evalPlaces_mem_O`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/14-evalPlaces_mem_O-and-2-more.md#frag-1ce80dbe), [`rankTwist`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2) +9 more</sub>
+<sub>`frag:f1504ca8` · L103–123 · uses [`mem_intGL`](../../../General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4), [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`semilocalChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/16-semilocalChar.md#frag-78573179), [`_root_.New.atPlaces`](../../SingularForms/CentreCoefficients.lean/10-componentsAt-and-1-more.md#frag-9ff66780), [`stdRowDatum`](../LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-8eeb2721), [`areMatched_stdRowDatum_stdColDatum`](../LineGaussSums.lean/09-areMatched_stdRowDatum_stdColDatum.md#frag-cec3f3ac), [`evalPlaces_mem_O`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/14-evalPlaces_mem_O-and-2-more.md#frag-1ce80dbe) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

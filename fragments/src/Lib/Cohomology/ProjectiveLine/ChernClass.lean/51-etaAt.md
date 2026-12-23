@@ -36,7 +36,7 @@ content_hash: e154d1ede1b6
 **Source:** [`src/Lib/Cohomology/ProjectiveLine/ChernClass.lean` L987–1005](../../../../../../src/Lib/Cohomology/ProjectiveLine/ChernClass.lean#L987-L1005) · **File overview:** [ChernClass.lean](README.md)
 
 **Depends on:**
-- [`InvertsPrime`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`InvertsPrime`, `TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`TorsionCoeff`](../../TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`freeAb`, `H`, `H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -85,7 +85,7 @@ def etaAt : (freeAb (onePointFunctor C) ⟶ freeAb (projLineAlong g)) →+ H M.f
         apply TensorProduct.tmul_add
       simp [H.map, h_add, Ext.mk₀_add]
 ```
-<sub>`frag:a6a3628d` · L987–1005 · uses [`InvertsPrime`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d), [`TorsionCoeff`](../../TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4), [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`onePointFunctor`](../../TorsionTheories.lean/02-onePointFunctor.md#frag-7a2e18ec), [`projLineAlong`](24-projLinePow-and-3-more.md#frag-32d127c0), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac) +3 more</sub>
+<sub>`frag:a6a3628d` · L987–1005 · uses [`InvertsPrime`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d), [`TorsionCoeff`](../../TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4), [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`onePointFunctor`](../../TorsionTheories.lean/02-onePointFunctor.md#frag-7a2e18ec), [`projLineAlong`](24-projLinePow-and-3-more.md#frag-32d127c0), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

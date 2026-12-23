@@ -41,6 +41,7 @@ content_hash: 221c80e918ca
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`IsBorelMatrix`](../Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`diagTorus`](../Defs.lean/19-diagTorus.md#frag-ffc9e409) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`IsBorelMatrix.diag_ne_zero`, `IsBorelMatrix.mul`](../../../General/LinearAlgebra/MinorProducts.lean/10-weightMinors_one-and-6-more.md#frag-75db2c06) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
 
 **Used by:**
 - [`lintegral_openOrbit_le`](15-lintegral_openOrbit_le.md#frag-635e19c3)
@@ -88,7 +89,7 @@ TODO(agent): one line saying what this block is.
   refine ⟨g * t⁻¹, t * b, ht.mul hb, fun i ↦ ?_, by simp [mul_assoc]⟩
   simp [t, diagTorus, hb.diag_ne_zero ho]
 ```
-<sub>`frag:be7f7f57` · L256–262 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`diagTorus`](../Defs.lean/19-diagTorus.md#frag-ffc9e409), [`IsBorelMatrix`](../Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e)</sub>
+<sub>`frag:be7f7f57` · L256–262 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`diagTorus`](../Defs.lean/19-diagTorus.md#frag-ffc9e409), [`IsBorelMatrix.diag_ne_zero`](../../../General/LinearAlgebra/MinorProducts.lean/10-weightMinors_one-and-6-more.md#frag-75db2c06), [`IsBorelMatrix`](../Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e), [`IsBorelMatrix.mul`](../../../General/LinearAlgebra/MinorProducts.lean/10-weightMinors_one-and-6-more.md#frag-31c19660)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

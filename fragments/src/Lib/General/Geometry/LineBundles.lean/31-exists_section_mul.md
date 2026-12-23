@@ -38,7 +38,9 @@ content_hash: 851ce1786659
 **Depends on:**
 - [`PointFn`, `LandsIn`](02-specMap-and-2-more.md#frag-53689701)
 - [`mul`, `inv`, `IsSection`, `IsFrame`](07-PointFn.pull-and-8-more.md#frag-1e13489c)
+- [`LineBundle`](06-LineBundle.md#frag-b1f0541f)
 - [`exists_isSection_eq_mul`](29-exists_isSection_eq_mul.md#frag-2fe318ce)
+- [`IsSection.isFrame_of_eq_mul`](30-IsSection.isFrame_of_eq_mul.md#frag-da23f30c)
 
 **Used by:**
 - [`exists_isPullbackVia`](../../../Shimura/ThetaGroup.lean/08-exists_isPullbackVia.md#frag-46a50127) · `src/Lib/Shimura/ThetaGroup.lean`
@@ -73,7 +75,7 @@ lemma exists_section_mul (π : Y ⟶ X) [Flat π] [Surjective π] [QuasiCompact 
   exact ⟨r, ⟨r_sec, r_zero⟩, r_eq,
     fun u_frame s_frame ↦ r_sec.isFrame_of_eq_mul π u_frame s_frame r_eq⟩
 ```
-<sub>`frag:ff139ff7` · L782–799 · uses [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`mul`](07-PointFn.pull-and-8-more.md#frag-1e13489c), [`inv`](07-PointFn.pull-and-8-more.md#frag-2a11b451), [`IsSection`](07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca), [`IsFrame`](07-PointFn.pull-and-8-more.md#frag-9d63ea3f), [`exists_isSection_eq_mul`](29-exists_isSection_eq_mul.md#frag-2fe318ce)</sub>
+<sub>`frag:ff139ff7` · L782–799 · uses [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`mul`](07-PointFn.pull-and-8-more.md#frag-1e13489c), [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`inv`](07-PointFn.pull-and-8-more.md#frag-2a11b451), [`IsSection`](07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca), [`IsFrame`](07-PointFn.pull-and-8-more.md#frag-9d63ea3f), [`exists_isSection_eq_mul`](29-exists_isSection_eq_mul.md#frag-2fe318ce) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

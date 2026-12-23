@@ -40,6 +40,7 @@ content_hash: f60a38e30e9d
 - [`Lift`](../CosetDescent.lean/02-galActionGL-and-5-more.md#frag-c51b8421) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`labelChar`](../../Green/TauFunctions.lean/07-labelChar.md#frag-98ba994b) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`IsLabel.induction_irreducible_mul`](../../Green/TauFunctions.lean/27-IsLabel.induction_irreducible_mul.md#frag-17c05de3) · `src/Lib/LocalGL/Green/TauFunctions.lean`
+- [`Lift.mul`](../CosetDescent.lean/17-Lift.mul.md#frag-d0d7f481) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`lift_detChar`](13-lift_detChar.md#frag-04be1699)
 - [`labelChar_X_sub_C`](../../Green/LabelCharacters.lean/03-labelChar_X_sub_C.md#frag-e556bfa0) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`Lift.rankPart_of_hasCommonLift`](../CosetDescent.lean/12-Lift.rankPart_of_hasCommonLift.md#frag-14343773) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
@@ -117,7 +118,7 @@ TODO(agent): one line saying what this block is.
 
 end New
 ```
-<sub>`frag:f7f78bc5` · L756–781 · uses [`IsLabel.induction_irreducible_mul`](../../Green/TauFunctions.lean/27-IsLabel.induction_irreducible_mul.md#frag-17c05de3), [`Lift`](../CosetDescent.lean/02-galActionGL-and-5-more.md#frag-c51b8421), [`labelChar`](../../Green/TauFunctions.lean/07-labelChar.md#frag-98ba994b), [`detChar`](../../Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-68dd0f25), [`lift_detChar`](13-lift_detChar.md#frag-04be1699), [`labelChar_X_sub_C`](../../Green/LabelCharacters.lean/03-labelChar_X_sub_C.md#frag-e556bfa0), [`Lift.rankPart_of_hasCommonLift`](../CosetDescent.lean/12-Lift.rankPart_of_hasCommonLift.md#frag-14343773), [`IsLabel`](../../Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3) +7 more</sub>
+<sub>`frag:f7f78bc5` · L756–781 · uses [`IsLabel.induction_irreducible_mul`](../../Green/TauFunctions.lean/27-IsLabel.induction_irreducible_mul.md#frag-17c05de3), [`Lift`](../CosetDescent.lean/02-galActionGL-and-5-more.md#frag-c51b8421), [`labelChar`](../../Green/TauFunctions.lean/07-labelChar.md#frag-98ba994b), [`Lift.mul`](../CosetDescent.lean/17-Lift.mul.md#frag-d0d7f481), [`detChar`](../../Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-68dd0f25), [`lift_detChar`](13-lift_detChar.md#frag-04be1699), [`labelChar_X_sub_C`](../../Green/LabelCharacters.lean/03-labelChar_X_sub_C.md#frag-e556bfa0), [`Lift.rankPart_of_hasCommonLift`](../CosetDescent.lean/12-Lift.rankPart_of_hasCommonLift.md#frag-14343773) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

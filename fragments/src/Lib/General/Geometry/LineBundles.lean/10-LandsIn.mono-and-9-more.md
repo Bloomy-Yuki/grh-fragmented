@@ -64,6 +64,8 @@ content_hash: 547365c9c1d2
 - [`ofSection_appLE`](16-ofSection_appLE.md#frag-2119961b)
 - [`exists_landsIn_opens_iff_isUnit`](../ProjectiveSpace.lean/32-exists_landsIn_opens_iff_isUnit.md#frag-2df2a6fa) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`picClass_eq_of_isHomogeneousCoords`](../ProjectiveSpace.lean/33-picClass_eq_of_isHomogeneousCoords.md#frag-c84ac523) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`of_affine`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/14-of_affine.md#frag-09ce8802) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`exists_holomorphic_chart`](../../../Shimura/Uniformisation/LieExponential.lean/19-exists_holomorphic_chart.md#frag-caa4bc15) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
 - [`pointFn_ext`](../DenseComplexPoints.lean/06-pointFn_ext.md#frag-f998445a) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
 - [`exists_countable_residue_point`](../GaloisCovers.lean/07-exists_countable_residue_point.md#frag-cbb6e315) · `src/Lib/General/Geometry/GaloisCovers.lean`
 - [`exists_mem_eventually_specializes`](../GaloisCovers.lean/09-exists_mem_eventually_specializes.md#frag-b644b0a8) · `src/Lib/General/Geometry/GaloisCovers.lean`
@@ -79,16 +81,18 @@ content_hash: 547365c9c1d2
 - [`Variety.exists_isRegularOn_bicharacter`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/16-Variety.exists_isRegularOn_bicharacter.md#frag-6c1f31a3) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`isDenseFamily_of_isChartPresentation`](../../../Shimura/ThetaModuli/FlatClosure.lean/24-isDenseFamily_of_isChartPresentation.md#frag-cc496566) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
 - [`exists_hasThetaFibres`](../../../Shimura/ThetaModuli/UniversalFamily.lean/17-exists_hasThetaFibres.md#frag-a78ee850) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
-- [`of_affine`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/14-of_affine.md#frag-09ce8802) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`HolomorphicAt.exists_isJet`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/24-HolomorphicAt.exists_isJet.md#frag-6efe0559) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
-- [`exists_holomorphic_chart`](../../../Shimura/Uniformisation/LieExponential.lean/19-exists_holomorphic_chart.md#frag-caa4bc15) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
 - [`LineBundle.IsProjEmbedding.compactSpace_complexPoint`](../../../Shimura/Uniformisation/LieExponential.lean/20-LineBundle.IsProjEmbedding.compactSpace_complexPoint.md#frag-17aec946) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
 - [`ext_of_dominant_of_isOpenCover`](26-ext_of_dominant_of_isOpenCover.md#frag-f9767386)
 - [`hom_ext_of_cover`, `hom_ext_of_isOpenCover`, `hom_ext_of_points`](11-isOpenCover_preimage-and-4-more.md#frag-89a773a0)
 - [`ext_of_dominant`](27-ext_of_dominant.md#frag-c4af13d8)
+- [`exists_isSection_eq_mul`](29-exists_isSection_eq_mul.md#frag-19bbe833)
+- [`IsSection.isFrame_of_eq_mul`](30-IsSection.isFrame_of_eq_mul.md#frag-a81832ba)
 - [`IsFrame.exists_eq_mul`](39-IsFrame.exists_eq_mul.md#frag-174630ec)
 - [`IsLinearSystem.ext_of_transition_eq_mul`](../ProjectiveSpace.lean/14-IsLinearSystem.ext_of_transition_eq_mul.md#frag-add2ddeb) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`exists_hom_isHomogeneousCoords_of_cover`](../ProjectiveSpace.lean/31-exists_hom_isHomogeneousCoords_of_cover.md#frag-19e1e127) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`exists_picClass_eq_pull_hyperplane`](../ProjectiveSpace.lean/34-exists_picClass_eq_pull_hyperplane.md#frag-ca0c4be4) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`ext`](../ProjectiveSpace.lean/38-ext-and-1-more.md#frag-ee7eec6e) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`IsCoordsWithUnit.exists_chart_coords`](../../../Cohomology/PointClass/NoetherNormalization.lean/23-IsCoordsWithUnit.exists_chart_coords.md#frag-5a2f17be) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
 - [`IsCoordsWithUnit.exists_descend_of_injective`](../../../Cohomology/PointClass/NoetherNormalization.lean/28-IsCoordsWithUnit.exists_descend_of_injective.md#frag-0b7a2a28) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
 - [`exists_map_of_coords`](../DenseComplexPoints.lean/08-exists_map_of_coords.md#frag-30d8cc65) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
@@ -96,11 +100,15 @@ content_hash: 547365c9c1d2
 - [`exists_ne_zero`](../ProjectiveSpace.lean/21-mul-and-2-more.md#frag-1578e616) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`eventually_span_coordSection`](../SerreTheorem.lean/13-eventually_span_coordSection.md#frag-07875dc9) · `src/Lib/General/Geometry/SerreTheorem.lean`
 - [`exists_sections_of_translation_stable`](../../../Shimura/ArcExtension.lean/14-exists_sections_of_translation_stable.md#frag-23459141) · `src/Lib/Shimura/ArcExtension.lean`
+- [`exists_section_of_hasThetaCoords`](../../../Shimura/ArcExtension.lean/20-exists_section_of_hasThetaCoords.md#frag-9b02c241) · `src/Lib/Shimura/ArcExtension.lean`
 - [`ThetaTori.ThetaTorus.map_eq_zero_of_mem_periodLattice`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/12-ThetaTori.ThetaTorus.map_eq_zero_of_mem_periodLattice.md#frag-7941894f) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`flat_snd_and_iInf_ker_eq_of_isCutOutAt`](../../../Shimura/ThetaModuli/FlatClosure.lean/29-flat_snd_and_iInf_ker_eq_of_isCutOutAt.md#frag-eaf84b91) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
 - [`exists_isFlatClosure`](../../../Shimura/ThetaModuli/FlatClosure.lean/31-exists_isFlatClosure.md#frag-5318b35a) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
+- [`exists_isCutOutAt_and_hasPeakCharts`](../../../Shimura/ThetaModuli/UniversalFamily.lean/06-exists_isCutOutAt_and_hasPeakCharts.md#frag-2df241e5) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 - [`New.Uniformisation.isPosRiemann_of_hasThetaCoords`](../../../Shimura/Uniformisation/AppellHumbert.lean/10-New.Uniformisation.isPosRiemann_of_hasThetaCoords.md#frag-66adc946) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
 - [`New.Uniformisation.appell_humbert`](../../../Shimura/Uniformisation/AppellHumbert.lean/12-New.Uniformisation.appell_humbert.md#frag-0d50acca) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
 - [`exists_isHomogeneousCoords`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/13-exists_isHomogeneousCoords.md#frag-35f98e7f) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`exists_theta_of_isSection`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/38-exists_theta_of_isSection.md#frag-324a600a) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`riemannForm_eq_of_isFrame`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/39-riemannForm_eq_of_isFrame.md#frag-19274de2) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`ofSection_map_fromSpec`](20-ofSection_map_fromSpec.md#frag-9a2d8107)
 - [`_root_.New.ProjSpace.exists_isHomogeneousCoords`](../ProjectiveSpace.lean/23-_root_.New.ProjSpace.exists_isHomogeneousCoords.md#frag-87b9ad65) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
@@ -119,7 +127,6 @@ content_hash: 547365c9c1d2
 - [`IsLinearSystem.pi`](../ProjectiveSpace.lean/45-IsLinearSystem.pi.md#frag-ccc17457) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`isProjEmbedding_pi`](../ProjectiveSpace.lean/47-isProjEmbedding_pi.md#frag-e54a6297) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`exists_mul_pow_mem_formSpan_of_isSection`](../SerreTheorem.lean/11-exists_mul_pow_mem_formSpan_of_isSection.md#frag-3a139ab0) · `src/Lib/General/Geometry/SerreTheorem.lean`
-- [`exists_section_of_hasThetaCoords`](../../../Shimura/ArcExtension.lean/20-exists_section_of_hasThetaCoords.md#frag-9b02c241) · `src/Lib/Shimura/ArcExtension.lean`
 - [`LineBundle.IsHomogeneousCoords.pi`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/04-LineBundle.IsHomogeneousCoords.pi.md#frag-25d2bc70) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`of_jointly_mono`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/16-of_jointly_mono.md#frag-2cf8c154) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`pow`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/35-pow.md#frag-7cf1f2e2) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`

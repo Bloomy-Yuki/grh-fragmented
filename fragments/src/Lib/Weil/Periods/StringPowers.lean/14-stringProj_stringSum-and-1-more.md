@@ -38,6 +38,8 @@ content_hash: 3f187d9f1671
 **Depends on:**
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stringProj`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-25531d22) · `src/Lib/Weil/Periods/PointLattice.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stringSum`](13-stringSum.md#frag-deefe9ac)
 - [`stringProj_eq_self_iff`](../PointLattice.lean/13-stringProj_apply_inl-and-9-more.md#frag-0e38f7e3) · `src/Lib/Weil/Periods/PointLattice.lean`
 - [`stringPower`, `powerCoeff`](02-powerCoeff-and-1-more.md#frag-a521aa70)
@@ -64,7 +66,7 @@ lemma stringProj_stringSum [Fintype X] (t : ℕ → 𝔸f E) :
     Y.stringProj (Y.stringSum t) = Y.stringSum t :=
   stringProj_eq_self_iff.2 (by simp [stringSum, stringPower])
 ```
-<sub>`frag:40463ab6` · L274–278 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringProj`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-25531d22), [`stringSum`](13-stringSum.md#frag-deefe9ac), [`stringProj_eq_self_iff`](../PointLattice.lean/13-stringProj_apply_inl-and-9-more.md#frag-0e38f7e3), [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70)</sub>
+<sub>`frag:40463ab6` · L274–278 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringProj`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-25531d22), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stringSum`](13-stringSum.md#frag-deefe9ac), [`stringProj_eq_self_iff`](../PointLattice.lean/13-stringProj_apply_inl-and-9-more.md#frag-0e38f7e3), [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +90,7 @@ lemma stringSum_apply_inr (t : ℕ → 𝔸f E) (b : Fin s) :
     Y.stringSum t (Y.indexEquiv (.inr b)) = algebraMap E (𝔸f E) (Y.powerCoeff b) * t b := by
   simp [stringSum, stringPower, apply_ite (algebraMap E (𝔸f E)), mul_comm]
 ```
-<sub>`frag:f11030ff` · L281–284 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringSum`](13-stringSum.md#frag-deefe9ac), [`powerCoeff`](02-powerCoeff-and-1-more.md#frag-8c62c8c0), [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70)</sub>
+<sub>`frag:f11030ff` · L281–284 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringSum`](13-stringSum.md#frag-deefe9ac), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`powerCoeff`](02-powerCoeff-and-1-more.md#frag-8c62c8c0), [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

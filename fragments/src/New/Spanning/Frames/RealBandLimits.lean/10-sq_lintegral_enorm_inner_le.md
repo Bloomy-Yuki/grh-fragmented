@@ -37,13 +37,16 @@ content_hash: 28e866e8b8d5
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsBesselFunction`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/31-IsBesselFunction.md#frag-99a04f6a) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`enorm_besselS_mul`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/31-enorm_besselS_mul.md#frag-aced7685) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
 - [`_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-6b2d27f5) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`New.identDistrib_orbitMeasure_mul_right`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/27-New.identDistrib_orbitMeasure_mul_right.md#frag-adf9c6bc) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`sq_lintegral_le`](../../../../Lib/General/Measure/IdempotentKernel.lean/05-sq_lintegral_le.md#frag-dea49066) · `src/Lib/General/Measure/IdempotentKernel.lean`
+- [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`IsCutBessel.enorm_quotientPairing_sub_le`](12-IsCutBessel.enorm_quotientPairing_sub_le.md#frag-e60116bc)
@@ -67,7 +70,7 @@ lemma sq_lintegral_enorm_inner_le {A B : 𝔰.G₁ → EuclideanSpace ℂ I} (hA
     (∫⁻ y, ‖⟪A y, B (y * x)⟫_ℂ‖ₑ ∂besselQuotMeasure) ^ 2 ≤
       (∫⁻ y, ‖A y‖ₑ ^ 2 ∂besselQuotMeasure) * ∫⁻ y, ‖B y‖ₑ ^ 2 ∂besselQuotMeasure := by
 ```
-<sub>`frag:8b6be3f2` · L287–294 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`IsBesselFunction`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/31-IsBesselFunction.md#frag-99a04f6a), [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005)</sub>
+<sub>`frag:8b6be3f2` · L287–294 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsBesselFunction`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/31-IsBesselFunction.md#frag-99a04f6a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +102,7 @@ TODO(agent): one line saying what this block is.
   rw [← mul_pow]
   exact pow_le_pow_left' (coe_mono (nnnorm_inner_le_nnnorm ..)) 2
 ```
-<sub>`frag:fad2526b` · L296–307 · uses [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`enorm_besselS_mul`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/31-enorm_besselS_mul.md#frag-aced7685), [`_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-6b2d27f5), [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005), [`New.identDistrib_orbitMeasure_mul_right`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/27-New.identDistrib_orbitMeasure_mul_right.md#frag-adf9c6bc), [`sq_lintegral_le`](../../../../Lib/General/Measure/IdempotentKernel.lean/05-sq_lintegral_le.md#frag-dea49066)</sub>
+<sub>`frag:fad2526b` · L296–307 · uses [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`enorm_besselS_mul`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/31-enorm_besselS_mul.md#frag-aced7685), [`_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-6b2d27f5), [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005), [`New.identDistrib_orbitMeasure_mul_right`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/27-New.identDistrib_orbitMeasure_mul_right.md#frag-adf9c6bc), [`sq_lintegral_le`](../../../../Lib/General/Measure/IdempotentKernel.lean/05-sq_lintegral_le.md#frag-dea49066) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

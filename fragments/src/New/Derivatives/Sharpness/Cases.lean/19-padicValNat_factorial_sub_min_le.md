@@ -38,6 +38,7 @@ content_hash: b0d576336184
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`, `k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`IsNearWeights`](15-IsNearWeights.md#frag-64903fa4)
 - [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
@@ -74,7 +75,7 @@ lemma padicValNat_factorial_sub_min_le (D : Data P) {p : ℕ} [Fact p.Prime] {l 
         (min ((l (τ, ()) - D.lossFactorCount) / p) (l (P.partner D.towerExp p 1 τ, ())) : ℕ) ≤
       D.localPrimeSum p (D.weight τ) τ + 2 * padicValNat p (D.lossProduct (l (τ, ()))) := by
 ```
-<sub>`frag:bf9e7965` · L373–382 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsNearWeights`](15-IsNearWeights.md#frag-64903fa4), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`lossFactorCount`](../NearPairs.lean/11-lossFactorCount-and-1-more.md#frag-32ebcbde), [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d), [`localPrimeSum`](../../../UpperBound/Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-1746dfae) +1 more</sub>
+<sub>`frag:bf9e7965` · L373–382 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsNearWeights`](15-IsNearWeights.md#frag-64903fa4), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`lossFactorCount`](../NearPairs.lean/11-lossFactorCount-and-1-more.md#frag-32ebcbde), [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +115,7 @@ TODO(agent): one line saying what this block is.
   rw [← cast_le (α := ℝ), cast_add, cast_mul, cast_ofNat] at h_val
   linarith [D.posPart_le_localPrimeSum h_inert τ]
 ```
-<sub>`frag:61502478` · L384–403 · uses [`lossFactorCount`](../NearPairs.lean/11-lossFactorCount-and-1-more.md#frag-32ebcbde), [`lossProduct`](../NearPairs.lean/11-lossFactorCount-and-1-more.md#frag-f6ab38e8), [`padicValNat_mono_of_dvd`](../NearPairs.lean/10-padicValNat_mono_of_dvd-and-2-more.md#frag-d1df59ad), [`div_le_lossFactorCount`](17-div_le_lossFactorCount.md#frag-e793ca6a), [`padicValNat_factorial_lossFactorCount_le`](../NearPairs.lean/12-lossProduct_ne_zero-and-3-more.md#frag-7e7f73a5), [`padicValNat_factorial_le_add_lossProduct`](../NearPairs.lean/12-lossProduct_ne_zero-and-3-more.md#frag-c35cd019), [`padicValNat_factorial_eq_div_add`](../NearPairs.lean/10-padicValNat_mono_of_dvd-and-2-more.md#frag-63ddc7aa), [`α`](../../Field/WeilData.lean/13-fragment.md#frag-ada03329) +3 more</sub>
+<sub>`frag:61502478` · L384–403 · uses [`lossFactorCount`](../NearPairs.lean/11-lossFactorCount-and-1-more.md#frag-32ebcbde), [`lossProduct`](../NearPairs.lean/11-lossFactorCount-and-1-more.md#frag-f6ab38e8), [`padicValNat_mono_of_dvd`](../NearPairs.lean/10-padicValNat_mono_of_dvd-and-2-more.md#frag-d1df59ad), [`div_le_lossFactorCount`](17-div_le_lossFactorCount.md#frag-e793ca6a), [`padicValNat_factorial_lossFactorCount_le`](../NearPairs.lean/12-lossProduct_ne_zero-and-3-more.md#frag-7e7f73a5), [`padicValNat_factorial_le_add_lossProduct`](../NearPairs.lean/12-lossProduct_ne_zero-and-3-more.md#frag-c35cd019), [`padicValNat_factorial_eq_div_add`](../NearPairs.lean/10-padicValNat_mono_of_dvd-and-2-more.md#frag-63ddc7aa), [`α`](../../Field/WeilData.lean/13-fragment.md#frag-ada03329) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

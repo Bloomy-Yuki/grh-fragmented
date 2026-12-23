@@ -42,6 +42,7 @@ content_hash: e7290693cf6e
 - [`IsIntMatrix`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`isValuationPair_Ô`](../../../Adelic/Adeles/IdeleModulus.lean/10-isValuationPair_O.md#frag-22134edc) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`single_mem_intVectors`](../../../General/LinearAlgebra/IntegralLattices.lean/40-single_mem_intVectors-and-1-more.md#frag-3491ffb1) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
+- [`IsIntMatrix.mul`](../../../General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-12b7b623) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
 - [`exists_lattice_inclXFin_mul_eq`](20-exists_lattice_inclXFin_mul_eq.md#frag-75d2e22f)
@@ -96,7 +97,7 @@ TODO(agent): one line saying what this block is.
   calc b.val * L * P = b.val * (L * (P * b.val)) * b⁻¹.val := by simp [Matrix.mul_assoc]
     _ = 1 := by rw [hLb, Matrix.mul_one, Units.mul_inv]
 ```
-<sub>`frag:97df5f69` · L65–76 · uses [`IsIntMatrix`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`isValuationPair_Ô`](../../../Adelic/Adeles/IdeleModulus.lean/10-isValuationPair_O.md#frag-22134edc), [`single_mem_intVectors`](../../../General/LinearAlgebra/IntegralLattices.lean/40-single_mem_intVectors-and-1-more.md#frag-3491ffb1)</sub>
+<sub>`frag:97df5f69` · L65–76 · uses [`IsIntMatrix`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`isValuationPair_Ô`](../../../Adelic/Adeles/IdeleModulus.lean/10-isValuationPair_O.md#frag-22134edc), [`single_mem_intVectors`](../../../General/LinearAlgebra/IntegralLattices.lean/40-single_mem_intVectors-and-1-more.md#frag-3491ffb1), [`IsIntMatrix.mul`](../../../General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-12b7b623)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

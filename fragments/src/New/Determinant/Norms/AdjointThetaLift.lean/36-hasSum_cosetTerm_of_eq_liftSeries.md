@@ -38,13 +38,17 @@ content_hash: 1150e12f5f15
 
 **Depends on:**
 - [`RowIndex`, `Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a) · `src/New/UpperBound/Objects/Rows.lean`
 - [`liftSeries`](33-rallisTerm-and-1-more.md#frag-6811fcb6)
+- [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`cosetTerm`](../../../../Lib/SiegelWeil/RallisInner/Doubling.lean/06-cosetTerm-and-2-more.md#frag-8c587e05) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
 - [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543) · `src/New/UpperBound/Objects/Rows.lean`
+- [`charV`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-da5efe5a) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`petersson`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`hasSum_petersson_rallisSeries`](../../../../Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean/11-hasSum_petersson_rallisSeries.md#frag-a11b8e57) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
 - [`two_mul_card_rowIndex_lt`](34-two_mul_card_rowIndex_lt.md#frag-9092ca54)
@@ -79,7 +83,7 @@ lemma hasSum_cosetTerm_of_eq_liftSeries {s : D.RowIndex → ℤˣ} {j : ℕ}
       (D.twistModulus ϑ 1).places.conjClosureᶜ x.val y.val)
       (inner ℂ x z) := by
 ```
-<sub>`frag:98bd3940` · L817–831 · uses [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`liftSeries`](33-rallisTerm-and-1-more.md#frag-6811fcb6), [`cosetTerm`](../../../../Lib/SiegelWeil/RallisInner/Doubling.lean/06-cosetTerm-and-2-more.md#frag-8c587e05), [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) +1 more</sub>
+<sub>`frag:98bd3940` · L817–831 · uses [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`liftSeries`](33-rallisTerm-and-1-more.md#frag-6811fcb6), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +112,7 @@ TODO(agent): one line saying what this block is.
   simp only [mul_one] at h_series
   rwa [h_inner]
 ```
-<sub>`frag:96e3f9e8` · L833–841 · uses [`petersson`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0), [`liftSeries`](33-rallisTerm-and-1-more.md#frag-6811fcb6), [`hasSum_petersson_rallisSeries`](../../../../Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean/11-hasSum_petersson_rallisSeries.md#frag-a11b8e57), [`two_mul_card_rowIndex_lt`](34-two_mul_card_rowIndex_lt.md#frag-9092ca54), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543)</sub>
+<sub>`frag:96e3f9e8` · L833–841 · uses [`petersson`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0), [`liftSeries`](33-rallisTerm-and-1-more.md#frag-6811fcb6), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`hasSum_petersson_rallisSeries`](../../../../Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean/11-hasSum_petersson_rallisSeries.md#frag-a11b8e57), [`two_mul_card_rowIndex_lt`](34-two_mul_card_rowIndex_lt.md#frag-9092ca54), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

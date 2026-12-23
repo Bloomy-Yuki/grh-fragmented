@@ -39,6 +39,8 @@ content_hash: be775ca7616e
 **Depends on:**
 - [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`isAppellHumbert`](08-map_divLattice_mem-and-3-more.md#frag-4430c89f)
+- [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0)
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 - [`isCocompact_of_isFullRankLattice`](../TorsionSizes.lean/11-isCocompact_of_isFullRankLattice.md#frag-6dc7c716) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 - [`action_injective`](05-action_injective.md#frag-28e556ce)
@@ -50,6 +52,7 @@ content_hash: be775ca7616e
 - [`isContPeriodic_poincareSeries`](20-isContPeriodic_poincareSeries.md#frag-d0917a6e)
 - [`sum_conj_pow_four_eq_sum_pow_four`](17-sum_conj_pow_four_eq_sum_pow_four.md#frag-04423894)
 - [`exp_mul_sub_eq_of_sub_mem`](21-exp_mul_sub_eq_of_sub_mem.md#frag-461f322d)
+- [`intGL.toMatrix`](../../../General/Groups/CongruenceSubgroups.lean/13-intGL.toMatrix.md#frag-7eb650cc) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
 - [`exists_theta_identity`](../MultiplicativeNorm.lean/16-exists_theta_identity.md#frag-4f7675a6) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
@@ -76,7 +79,7 @@ lemma isSelfAdjoint_quotMean_pow (c : R) {κ : R} [NeZero κ] (hκ : κ = c - st
           (fun x : V ↦ h.isAppellHumbert.poincareSeries (F (star c) x) (F c x)) *
         conj (F (star c)).det) ^ 4) := by
 ```
-<sub>`frag:93ea1014` · L434–444 · uses [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`isAppellHumbert`](08-map_divLattice_mem-and-3-more.md#frag-4430c89f)</sub>
+<sub>`frag:93ea1014` · L434–444 · uses [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`isAppellHumbert`](08-map_divLattice_mem-and-3-more.md#frag-4430c89f), [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -169,7 +172,7 @@ end New.ThetaTori.IsHermitianAction
 
 end
 ```
-<sub>`frag:7dd9efb0` · L446–518 · uses [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342), [`isCocompact_of_isFullRankLattice`](../TorsionSizes.lean/11-isCocompact_of_isFullRankLattice.md#frag-6dc7c716), [`action_injective`](05-action_injective.md#frag-28e556ce), [`Matrix.IsAccretive.det_ne_zero`](../../../General/Analysis/GaussianIntegral.lean/06-Matrix.PosDef.isAccretive-and-1-more.md#frag-5a4e70c2), [`integral_gauss`](../../../General/Analysis/GaussianIntegral.lean/13-integral_gauss.md#frag-cc67c45e), [`MulKernel`](07-multiplier-and-3-more.md#frag-6a4caa9c), [`isAppellHumbert`](08-map_divLattice_mem-and-3-more.md#frag-4430c89f), [`hasSum_poincareSeries_mulKernel`](22-hasSum_poincareSeries_mulKernel.md#frag-095cad26) +4 more</sub>
+<sub>`frag:7dd9efb0` · L446–518 · uses [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342), [`isCocompact_of_isFullRankLattice`](../TorsionSizes.lean/11-isCocompact_of_isFullRankLattice.md#frag-6dc7c716), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0), [`action_injective`](05-action_injective.md#frag-28e556ce), [`Matrix.IsAccretive.det_ne_zero`](../../../General/Analysis/GaussianIntegral.lean/06-Matrix.PosDef.isAccretive-and-1-more.md#frag-5a4e70c2), [`integral_gauss`](../../../General/Analysis/GaussianIntegral.lean/13-integral_gauss.md#frag-cc67c45e), [`MulKernel`](07-multiplier-and-3-more.md#frag-6a4caa9c) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

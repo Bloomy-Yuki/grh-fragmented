@@ -37,7 +37,9 @@ content_hash: 39b4d7d50015
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean` L215–233](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean#L215-L233) · **File overview:** [FloorMeasures.lean](README.md)
 
 **Depends on:**
-- [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.BesselIndex`, `Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`eStar`, `Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`_root_.New.Floors.TraceOne.heisenbergElem`](02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b)
@@ -47,6 +49,7 @@ content_hash: 39b4d7d50015
 - [`exists_heisenbergElem_mulVec_eq`](07-exists_heisenbergElem_mulVec_eq.md#frag-c903d8de)
 
 **Used by:**
+- [`exists_eq_mul_floorWeyl_mul_of_mem_intGL`](../BigCell.lean/10-exists_eq_mul_floorWeyl_mul_of_mem_intGL.md#frag-b3507e3c) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 - [`exists_heisenbergElem_mem_floorGroup`](10-exists_heisenbergElem_mem_floorGroup.md#frag-10a505c8)
 <!-- /frag:links -->
 
@@ -66,7 +69,7 @@ lemma exists_col_eq_heisenbergElem (i : 𝔰.BesselIndex) (c : A) (h : g ∈ flo
     ∃ p : ({ i // a + 1 ≤ floorOf i } → A) × skewAdjoint A,
       g *ᵥ Pi.single i c = (heisenbergElem (T := T) a p).val.val *ᵥ Pi.single (eStar a) 1 := by
 ```
-<sub>`frag:2615d1cd` · L215–220 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`_root_.New.Floors.TraceOne.heisenbergElem`](02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b)</sub>
+<sub>`frag:2615d1cd` · L215–220 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`_root_.New.Floors.TraceOne.heisenbergElem`](02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +101,7 @@ TODO(agent): one line saying what this block is.
     exact (form_mulVec_mulVec g _ _).trans h_zero
   exact exists_heisenbergElem_mulVec_eq lower top isotropic
 ```
-<sub>`frag:48e1be49` · L222–233 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`apply_eq_one_apply_of_mem_floorGroup`](../FloorGroups.lean/15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-4898efa9), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`oppositeIndex_involutive_and_floorOf_level`](../FloorGroups.lean/06-oppositeIndex_involutive_and_floorOf_level.md#frag-cd482b44), [`form_mulVec_mulVec`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-0b32633e), [`exists_heisenbergElem_mulVec_eq`](07-exists_heisenbergElem_mulVec_eq.md#frag-c903d8de)</sub>
+<sub>`frag:48e1be49` · L222–233 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`apply_eq_one_apply_of_mem_floorGroup`](../FloorGroups.lean/15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-4898efa9), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

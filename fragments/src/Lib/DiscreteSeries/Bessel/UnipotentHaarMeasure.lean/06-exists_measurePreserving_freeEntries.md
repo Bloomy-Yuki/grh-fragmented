@@ -38,6 +38,7 @@ content_hash: 5cb0ec6dc5b2
 
 **Depends on:**
 - [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`det_eq_one_of_unitriangular`](../../../General/Groups/BesselGroups.lean/14-det_eq_one_of_unitriangular.md#frag-223aa65f) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -78,7 +79,7 @@ theorem exists_measurePreserving_freeEntries {S : Subgroup 𝔰.G₁}
     ∃ T : (Subtype p → ℂ) × (Fin 𝔰.ϱ → ℝ) → (Subtype p → ℂ) × (Fin 𝔰.ϱ → ℝ),
       MeasurePreserving T ∧ ∀ u ∈ S, freeEntries p (u * g) = T (freeEntries p u) := by
 ```
-<sub>`frag:88e8f5c3` · L206–222 · uses [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36)</sub>
+<sub>`frag:88e8f5c3` · L206–222 · uses [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -147,7 +148,7 @@ TODO(agent): one line saying what this block is.
   congr 1
   noncomm_ring
 ```
-<sub>`frag:12ffffff` · L224–272 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`det_eq_one_of_unitriangular`](../../../General/Groups/BesselGroups.lean/14-det_eq_one_of_unitriangular.md#frag-223aa65f), [`mem_besselU`](../../../General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-aff91f5c), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`map_mulVec_addHaar_eq_smul`](../../../General/Analysis/GaussianIntegral.lean/08-map_mulVec_addHaar_eq_smul.md#frag-e6e17073), [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36)</sub>
+<sub>`frag:12ffffff` · L224–272 · uses [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`det_eq_one_of_unitriangular`](../../../General/Groups/BesselGroups.lean/14-det_eq_one_of_unitriangular.md#frag-223aa65f), [`mem_besselU`](../../../General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-aff91f5c), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`map_mulVec_addHaar_eq_smul`](../../../General/Analysis/GaussianIntegral.lean/08-map_mulVec_addHaar_eq_smul.md#frag-e6e17073), [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

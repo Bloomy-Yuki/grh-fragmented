@@ -37,6 +37,8 @@ content_hash: 53448e767cba
 
 **Depends on:**
 - [`weilOp`](02-weilOp.md#frag-fe7061a9)
+- [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`weilOp_one`](08-weilOp_one.md#frag-3b7accce)
 - [`weilOp_inv_mul_weilOp_mul_weilOp`](06-weilOp_inv_mul_weilOp_mul_weilOp.md#frag-de41677d)
 
@@ -59,7 +61,7 @@ c(g, 1) = 1 for all g, then ω(g)ω(h) = c(g, h)·ω(gh). -/
 lemma weilOp_mul (hc_one : ∀ g : G, c g 1 = 1) (h : G) :
     weilOp B g * weilOp B h = c g h • weilOp B (g * h) := by
 ```
-<sub>`frag:3039019b` · L209–212 · uses [`weilOp`](02-weilOp.md#frag-fe7061a9)</sub>
+<sub>`frag:3039019b` · L209–212 · uses [`weilOp`](02-weilOp.md#frag-fe7061a9), [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +88,7 @@ TODO(agent): one line saying what this block is.
   rw [← mul_smul_one, ← weilOp_inv_mul_weilOp_mul_weilOp B g h, ← mul_assoc, ← mul_assoc, h_inv,
     one_mul]
 ```
-<sub>`frag:31d170f5` · L214–220 · uses [`weilOp`](02-weilOp.md#frag-fe7061a9), [`weilOp_one`](08-weilOp_one.md#frag-3b7accce), [`weilOp_inv_mul_weilOp_mul_weilOp`](06-weilOp_inv_mul_weilOp_mul_weilOp.md#frag-de41677d)</sub>
+<sub>`frag:31d170f5` · L214–220 · uses [`weilOp`](02-weilOp.md#frag-fe7061a9), [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`weilOp_one`](08-weilOp_one.md#frag-3b7accce), [`weilOp_inv_mul_weilOp_mul_weilOp`](06-weilOp_inv_mul_weilOp_mul_weilOp.md#frag-de41677d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

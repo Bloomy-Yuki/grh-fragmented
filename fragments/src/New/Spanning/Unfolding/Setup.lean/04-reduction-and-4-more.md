@@ -42,6 +42,8 @@ content_hash: 23260b394c6f
 
 **Depends on:**
 - [`latticeStabilizer`, `ResidueGL`, `GFin`, `M`](03-M-and-9-more.md#frag-ddb6d550)
+- [`Filling`](02-Filling.md#frag-3ff070d0)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`reduceAt`](../../../../Lib/Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`intGL.map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/15-intGL.map.md#frag-4d385437) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -248,7 +250,7 @@ protected def reduction : S.latticeStabilizer →* S.ResidueGL :=
   MonoidHom.pi fun _ ↦ MonoidHom.pi
     (reduceAt · |> intGL.map |>.comp (S.GFin.subtype.subgroupComap (intGL 𝔰.BesselIndex (Ô E))))
 ```
-<sub>`frag:d90bdd1c` · L219–223 · uses [`latticeStabilizer`](03-M-and-9-more.md#frag-ddb6d550), [`ResidueGL`](03-M-and-9-more.md#frag-23a67383), [`reduceAt`](../../../../Lib/Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1), [`intGL.map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/15-intGL.map.md#frag-4d385437), [`GFin`](03-M-and-9-more.md#frag-8e207ca9), [`intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214)</sub>
+<sub>`frag:d90bdd1c` · L219–223 · uses [`latticeStabilizer`](03-M-and-9-more.md#frag-ddb6d550), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResidueGL`](03-M-and-9-more.md#frag-23a67383), [`reduceAt`](../../../../Lib/Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1), [`intGL.map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/15-intGL.map.md#frag-4d385437), [`GFin`](03-M-and-9-more.md#frag-8e207ca9), [`intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -271,7 +273,7 @@ TODO(agent): one line saying what this block is.
 subgroup of the finite adelic unitary group. -/
 def principalLevel : Subgroup S.GFin := S.reduction.ker.map S.latticeStabilizer.subtype
 ```
-<sub>`frag:4cb72b7b` · L226–228 · uses [`GFin`](03-M-and-9-more.md#frag-8e207ca9), [`reduction`](#frag-d90bdd1c), [`latticeStabilizer`](03-M-and-9-more.md#frag-ddb6d550)</sub>
+<sub>`frag:4cb72b7b` · L226–228 · uses [`GFin`](03-M-and-9-more.md#frag-8e207ca9), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`reduction`](#frag-d90bdd1c), [`latticeStabilizer`](03-M-and-9-more.md#frag-ddb6d550)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -295,7 +297,7 @@ TODO(agent): one line saying what this block is.
 def reducedImage (A : Subgroup S.GFin) : Subgroup S.ResidueGL :=
   (A.subgroupOf S.latticeStabilizer).map S.reduction
 ```
-<sub>`frag:09660af1` · L231–234 · uses [`GFin`](03-M-and-9-more.md#frag-8e207ca9), [`ResidueGL`](03-M-and-9-more.md#frag-23a67383), [`latticeStabilizer`](03-M-and-9-more.md#frag-ddb6d550), [`reduction`](#frag-d90bdd1c)</sub>
+<sub>`frag:09660af1` · L231–234 · uses [`GFin`](03-M-and-9-more.md#frag-8e207ca9), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResidueGL`](03-M-and-9-more.md#frag-23a67383), [`latticeStabilizer`](03-M-and-9-more.md#frag-ddb6d550), [`reduction`](#frag-d90bdd1c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -321,7 +323,7 @@ v(ϖ) is the image of ϖ = `deltaE` under the chosen embedding `Φ v`. By `coe_r
 real. -/
 def realM (v : InfinitePlace E) : ℝ := (S.M * Φ v S.deltaE.val / (2 * π * Complex.I)).re
 ```
-<sub>`frag:d33f8059` · L237–242 · uses [`M`](03-M-and-9-more.md#frag-0472cb5f)</sub>
+<sub>`frag:d33f8059` · L237–242 · uses [`M`](03-M-and-9-more.md#frag-0472cb5f), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -347,7 +349,7 @@ def basisScale (v : InfinitePlace E) : 𝔰.BesselIndex → ℂ :=
   (fun a : Fin 𝔰.ϱ ↦ (s a : ℂ)) ⊕ᵥ
     ((1 ⊕ᵥ fun _ : Unit ↦ (s 𝔰.ϱ : ℂ)) ⊕ᵥ (fun a : Fin 𝔰.ϱ ↦ (s a : ℂ))⁻¹)
 ```
-<sub>`frag:8deece9e` · L245–250 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`realM`](#frag-d33f8059)</sub>
+<sub>`frag:8deece9e` · L245–250 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`realM`](#frag-d33f8059), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

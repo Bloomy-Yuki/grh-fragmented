@@ -44,6 +44,7 @@ content_hash: 2688d8032688
 - [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`DiscreteUnits.ofBase`](../ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`corestrictH0`](../ShapiroCorestriction.lean/06-shapiroZ1-and-2-more.md#frag-18b4fc0f) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
+- [`resH2`, `H0`, `restrictTo`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`QZChar.exists_eq_cyclicClass_of_resH2_eq_zero`](22-QZChar.exists_eq_cyclicClass_of_resH2_eq_zero.md#frag-642b77c3)
 - [`QZChar.exists_corestrictH0_eq_of_cyclicClass_eq_zero`](23-QZChar.exists_corestrictH0_eq_of_cyclicClass_eq_zero.md#frag-87c3be3a)
 - [`resH2_cyclicClass_eq_zero`](../ShapiroCorestriction.lean/16-resH2_cyclicClass_eq_zero.md#frag-c3b05eb1) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
@@ -85,7 +86,7 @@ lemma QZChar.cyclicClass_spec (χ : ↥(QZChar Γ)) :
       cyclicClass (unitsModule Γ).ρ χ w = 0 ↔
         ∃ y : ↥((unitsModule Γ).restrictTo U).H0, corestrictH0 U y = w.val := by
 ```
-<sub>`frag:c89ec2f3` · L714–727 · uses [`QZChar`](../ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`QZChar.ker`](../ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0), [`isOpen_ker`](../../../General/Groups/ProfiniteCharacters.lean/17-abelianLift_mk-and-2-more.md#frag-01786f32), [`unitsModule`](06-unitsModule-and-3-more.md#frag-ad41d816), [`cyclicClass`](../ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`DiscreteUnits.ofBase`](../ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5), [`corestrictH0`](../ShapiroCorestriction.lean/06-shapiroZ1-and-2-more.md#frag-18b4fc0f)</sub>
+<sub>`frag:c89ec2f3` · L714–727 · uses [`QZChar`](../ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`QZChar.ker`](../ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0), [`isOpen_ker`](../../../General/Groups/ProfiniteCharacters.lean/17-abelianLift_mk-and-2-more.md#frag-01786f32), [`unitsModule`](06-unitsModule-and-3-more.md#frag-ad41d816), [`cyclicClass`](../ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`DiscreteUnits.ofBase`](../ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5), [`corestrictH0`](../ShapiroCorestriction.lean/06-shapiroZ1-and-2-more.md#frag-18b4fc0f) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

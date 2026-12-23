@@ -41,11 +41,19 @@ content_hash: cc10b4866f48
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ThetaTorus`](../PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`Variety.ThetaNull.IsNonvanishingIndex`](07-Variety.ThetaNull.IsNonvanishingIndex-and-1-more.md#frag-878c88c3)
 - [`PointFn`, `LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`PointFn.IsRegularOn`](../../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`torsionLift_mem_latticeOver`](../PELThetaTori.lean/36-sub_mem_periodLattice_iff-and-1-more.md#frag-f8374d3d) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`IsLinearSystem`](../../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`thetaCoord`](../PELThetaTori.lean/44-thetaCoord.md#frag-668b7754) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`torsionLift`](../PELThetaTori.lean/23-latticeOver-and-4-more.md#frag-c34e8c85) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`bicharacter`](../PELThetaTori.lean/38-bicharacter.md#frag-a492f247) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`dualTorsion_le_levelTorsion`](../PELThetaTori.lean/06-dualTorsion_le_levelTorsion.md#frag-3f257321) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`landsIn_iInf`, `landsIn_iff_mem`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-64588072) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`ThetaTori.ThetaTorus.thetaCoord_add_torsionLift`](09-ThetaTori.ThetaTorus.thetaCoord_add_torsionLift.md#frag-4e586d18)
 
 **Used by:**
 - [`Variety.exists_isThetaStructure`](22-Variety.exists_isThetaStructure.md#frag-02aee4d4)
@@ -86,7 +94,7 @@ lemma Variety.exists_isRegularOn_bicharacter
         r l m (CommRingCat.of ℂ) (η i) =
           (x i).bicharacter (torsionLift_mem_latticeOver (x i).toPeriodMap l) m := by
 ```
-<sub>`frag:6c17dac3` · L547–571 · uses [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ThetaTorus`](../PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`Variety.ThetaNull.IsNonvanishingIndex`](07-Variety.ThetaNull.IsNonvanishingIndex-and-1-more.md#frag-878c88c3), [`PointFn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) +1 more</sub>
+<sub>`frag:6c17dac3` · L547–571 · uses [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ThetaTorus`](../PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`Variety.ThetaNull.IsNonvanishingIndex`](07-Variety.ThetaNull.IsNonvanishingIndex-and-1-more.md#frag-878c88c3), [`PointFn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -141,7 +149,7 @@ TODO(agent): one line saying what this block is.
   choose r hr hr_val using h_cocycle
   exact ⟨W, r, hW, hr, hr_val⟩
 ```
-<sub>`frag:6c1f31a3` · L573–607 · uses [`dualTorsion_le_levelTorsion`](../PELThetaTori.lean/06-dualTorsion_le_levelTorsion.md#frag-3f257321), [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`landsIn_iInf`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-64588072), [`landsIn_iff_mem`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-deb58cd8), [`PointFn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`PointFn.IsRegularOn`](../../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f)</sub>
+<sub>`frag:6c1f31a3` · L573–607 · uses [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`dualTorsion_le_levelTorsion`](../PELThetaTori.lean/06-dualTorsion_le_levelTorsion.md#frag-3f257321), [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`landsIn_iInf`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-64588072), [`landsIn_iff_mem`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-deb58cd8), [`PointFn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

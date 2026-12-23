@@ -37,6 +37,7 @@ content_hash: e0076f44a4d4
 
 **Depends on:**
 - [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`detFin`](../../../Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -68,7 +69,7 @@ lemma apply_det_eq_one (h : μ.HasWeight e 1) {k : Gf E n} (hk : k ∈ stdLevel 
   -- `∏ᶠ w, 1 (reduceAt w (det k))` is left.
   simp [h.apply_eq, det_mem (mem_stdLevel.mp hk), ↓finprod_tame_eq_prod_reduceU1 (S := ∅)]
 ```
-<sub>`frag:54219d3a` · L85–93 · uses [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`detFin`](../../../Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca), [`IsIntMatrix.det_mem`](../../../General/Measure/HaarModulus.lean/21-IsIntMatrix.det_mem-and-1-more.md#frag-d1363115), [`mem_stdLevel`](../../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7afe4c25), [`finprod_tame_eq_prod_reduceU1`](../Basic.lean/28-finprod_tame_eq_prod_reduceU1.md#frag-8b1a1a93)</sub>
+<sub>`frag:54219d3a` · L85–93 · uses [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`detFin`](../../../Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca), [`IsIntMatrix.det_mem`](../../../General/Measure/HaarModulus.lean/21-IsIntMatrix.det_mem-and-1-more.md#frag-d1363115), [`mem_stdLevel`](../../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7afe4c25), [`finprod_tame_eq_prod_reduceU1`](../Basic.lean/28-finprod_tame_eq_prod_reduceU1.md#frag-8b1a1a93)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

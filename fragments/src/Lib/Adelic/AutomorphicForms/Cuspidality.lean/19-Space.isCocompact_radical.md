@@ -39,6 +39,7 @@ content_hash: b49e05201279
 - [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`radical`, `adelicCoords`](04-adelicCoords-and-2-more.md#frag-25247116)
+- [`Subgroup.IsCocompact`](../../QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-b130f41b) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`exists_orthogonal_one_sub`](18-exists_orthogonal_one_sub.md#frag-c32c7612)
 - [`𝔸`, `toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stdForm`, `G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -52,7 +53,8 @@ content_hash: b49e05201279
 - [`G.adeleMatrix_ofMatrix`](../../Unitary/GramMatrix.lean/09-G.adeleMatrix_ofMatrix.md#frag-4d11aa9a) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
 - [`Space.exists_mem_Gamma_adeleMatrix_mul_eq_radicalElem`](17-Space.exists_mem_Gamma_adeleMatrix_mul_eq_radicalElem.md#frag-89679618)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`Space.IsForm.isCuspidal`](25-Space.IsForm.isCuspidal.md#frag-08978fb0)
 <!-- /frag:links -->
 
 <a id="frag-41114191"></a>
@@ -71,7 +73,7 @@ A case of the compactness of `N(F) \ N(𝔸)` for a unipotent group `N` over a n
 theorem Space.isCocompact_radical (W : Space E n s) {X : Matrix n n E} (hX : Xᴴ * (W.J * X) = 0) :
     (W.Γ.subgroupOf (W.radical X)).IsCocompact := by
 ```
-<sub>`frag:41114191` · L487–492 · uses [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`radical`](04-adelicCoords-and-2-more.md#frag-25247116)</sub>
+<sub>`frag:41114191` · L487–492 · uses [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`radical`](04-adelicCoords-and-2-more.md#frag-25247116), [`Subgroup.IsCocompact`](../../QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-b130f41b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

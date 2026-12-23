@@ -43,6 +43,8 @@ content_hash: 7df668249436
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levi`](33-levi.md#frag-58054cbb)
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`lAdelic`, `iAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0)
 - [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ActsOnFrame`](30-ActsOnFrame.md#frag-59ad676f)
@@ -51,6 +53,11 @@ content_hash: 7df668249436
 - [`weilMultiplier_conj_levi`](../ThetaInvariance.lean/09-weilMultiplier_conj_levi.md#frag-2781fa84) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`levi_mulVec_lAdelic_mulVec_conjTranspose_mulVec`](../ThetaInvariance.lean/11-levi_mulVec_lAdelic_mulVec_conjTranspose_mulVec.md#frag-916f43f6) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`zeroTerm_omega_levi`](../ThetaInvariance.lean/12-zeroTerm_omega_levi.md#frag-892892df) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`exists_isIntMatrix_iFin_mul_add_isotropicBasisFin_mul`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/24-exists_isIntMatrix_iFin_mul_add_isotropicBasisFin_mul.md#frag-39aac8e4) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`exists_compact_parabolic_normal_form`](../../../SiegelWeil/Formula/WeilRange.lean/03-exists_compact_parabolic_normal_form.md#frag-09f018d6) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`exists_siegel_set`](../../../SiegelWeil/Formula/WeilRange.lean/04-exists_siegel_set.md#frag-3ad3749d) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`exists_summable_zeroTerm_bound`](../../../SiegelWeil/Formula/WeilRange.lean/08-exists_summable_zeroTerm_bound.md#frag-0e932094) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm`](../../../SiegelWeil/Formula/WeilRange.lean/12-New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm.md#frag-e96b43e4) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`lineLevi_mem_lineStabilizer`](../../../SiegelWeil/Tower/ConstantTerm.lean/28-lineLevi_mem_lineStabilizer.md#frag-8e73774f) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`lineTerm_pairWeil_levi`](../../../SiegelWeil/Tower/LineTerms.lean/06-lineTerm_pairWeil_levi.md#frag-ec3e4acd) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`New.Space.Splitting.centreCoeff_eq_zero_of_orthonormal`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/15-New.Space.Splitting.centreCoeff_eq_zero_of_orthonormal.md#frag-5e4e3258) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
@@ -74,7 +81,7 @@ lemma levi_mul_lAdelic (a : GL p (𝔸 E)) (g : G E s₀) :
     (D.levi (a, g)).adeleMatrix * D.lAdelic = D.lAdelic * a⁻¹.valᴴ := by
   simp [Matrix.mul_assoc, Matrix.add_mul]
 ```
-<sub>`frag:528a6540` · L701–708 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`levi`](33-levi.md#frag-58054cbb), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0)</sub>
+<sub>`frag:528a6540` · L701–708 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`levi`](33-levi.md#frag-58054cbb), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +105,7 @@ lemma levi_mul_iAdelic (a : GL p (𝔸 E)) (g : G E s₀) :
     (D.levi (a, g)).adeleMatrix * D.iAdelic = D.iAdelic * g.adeleMatrix := by
   simp [Matrix.mul_assoc, Matrix.add_mul]
 ```
-<sub>`frag:9ca61a97` · L711–714 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`levi`](33-levi.md#frag-58054cbb), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b)</sub>
+<sub>`frag:9ca61a97` · L711–714 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`levi`](33-levi.md#frag-58054cbb), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +130,7 @@ lemma actsOnFrame_levi (a : GL p (𝔸 E)) (g : G E s₀) : D.ActsOnFrame (D.lev
 
 end
 ```
-<sub>`frag:f455f09f` · L717–721 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ActsOnFrame`](30-ActsOnFrame.md#frag-59ad676f), [`levi`](33-levi.md#frag-58054cbb)</sub>
+<sub>`frag:f455f09f` · L717–721 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ActsOnFrame`](30-ActsOnFrame.md#frag-59ad676f), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`levi`](33-levi.md#frag-58054cbb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

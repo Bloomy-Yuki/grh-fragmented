@@ -37,6 +37,7 @@ content_hash: 36b8d08aeb43
 
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
 - [`descentPairing_translate`](66-descentPairing_translate.md#frag-ec352c43)
@@ -58,7 +59,7 @@ omit [WeilData E] [DecidableEq n] in
 lemma isConjDisjoint_places : O.places.IsConjDisjoint := by
   grind [O.apart.star_ne]
 ```
-<sub>`frag:e6dc4162` · L1192–1195 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551)</sub>
+<sub>`frag:e6dc4162` · L1192–1195 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

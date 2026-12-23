@@ -52,6 +52,7 @@ content_hash: 075b2d56c82e
 - [`Variety.UniversalFamily.datumPoint`](../../IntegralModel/UniversalFamily.lean/16-Variety.UniversalFamily.datumPoint.md#frag-937b6d04) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`ThetaFamily.IsPointOf.of_generic`](../../IntegralModel/UniversalFamily.lean/18-ThetaFamily.IsPointOf.of_generic.md#frag-c2895b82) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`ThetaFamily.IsPointOf.eq_iff`](../../IntegralModel/UniversalFamily.lean/24-ThetaFamily.IsPointOf.eq_iff.md#frag-4709a66c) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`IsPointOf.eq_datumPoint`](../../IntegralModel/UniversalFamily.lean/26-isPointOf_datumPoint-and-2-more.md#frag-33dfadf1) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`smoothOfRelativeDimension_fibrePower_one`](../../IntegralModel/UniversalFamily.lean/30-smoothOfRelativeDimension_fibrePower_one.md#frag-8ce9d8e8) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`smoothOfRelativeDimension_fibrePower`](../../IntegralModel/UniversalFamily.lean/31-smoothOfRelativeDimension_fibrePower.md#frag-79bb962e) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`isDenseFamily_datumPoint`](../../IntegralModel/UniversalFamily.lean/32-isDenseFamily_datumPoint.md#frag-a3154960) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`

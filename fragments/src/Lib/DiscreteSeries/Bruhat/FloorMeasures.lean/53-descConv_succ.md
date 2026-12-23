@@ -37,6 +37,9 @@ content_hash: "828820355543"
 
 **Depends on:**
 - [`descConv`](48-descConv-and-3-more.md#frag-8dbe9999)
+- [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`descConv_add`](52-descConv_add.md#frag-0d6a7883)
 
 **Used by:**
@@ -61,7 +64,7 @@ content_hash: "828820355543"
 lemma descConv_succ (i : ℕ) : descConv σ 0 (i + 1) = σ i ∗ₘ descConv σ 0 i := by
   simp [↓descConv_add, descConv]
 ```
-<sub>`frag:b884020b` · L989–991 · uses [`descConv`](48-descConv-and-3-more.md#frag-8dbe9999), [`descConv_add`](52-descConv_add.md#frag-0d6a7883)</sub>
+<sub>`frag:b884020b` · L989–991 · uses [`descConv`](48-descConv-and-3-more.md#frag-8dbe9999), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`descConv_add`](52-descConv_add.md#frag-0d6a7883)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,13 +37,17 @@ content_hash: c09bf1007bd3
 
 **Depends on:**
 - [`Space.IsStd`](../../../Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0) · `src/Lib/Weil/Construction/ThetaJets.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`AlgForm`, `ofAlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`typeKernel`](../Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`IsAutomorphic.mem_rapidFunctions`](../Basic.lean/33-IsAutomorphic.mem_rapidFunctions.md#frag-51cd2b97) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`realConv_typeKernel`](08-realConv_typeKernel.md#frag-80b3e4ee)
 - [`toAlgFormFun_ofAlgForm`](09-toAlgFormFun_ofAlgForm.md#frag-9483c73d)
+- [`IsAutomorphic`](../Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`isAutomorphic_algFormCoeff`](05-isAutomorphic_algFormCoeff.md#frag-b4d46207)
 
 **Used by:**
 - [`toAlgForm`](11-toAlgForm.md#frag-54106751)
@@ -79,7 +83,7 @@ lemma isForm_ofAlgForm [hV : V.IsStd] (h : IsHCParam (n := n) κ e l) (ψ : AlgF
   refine ⟨h_aut, (h_aut.mem_rapidFunctions fun _ _ ↦ rfl).2.bounded, fun _ ↦ funext fun g ↦ ?_⟩
   rw [realConv_typeKernel h h_aut.continuous, toAlgFormFun_ofAlgForm h, algFormCoeff_apply]
 ```
-<sub>`frag:3d79af55` · L204–217 · uses [`Space.IsStd`](../../../Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`AlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`typeKernel`](../Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`ofAlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-6070cfb7), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`realConv_typeKernel`](08-realConv_typeKernel.md#frag-80b3e4ee) +1 more</sub>
+<sub>`frag:3d79af55` · L204–217 · uses [`Space.IsStd`](../../../Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`AlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`typeKernel`](../Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`ofAlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-6070cfb7), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

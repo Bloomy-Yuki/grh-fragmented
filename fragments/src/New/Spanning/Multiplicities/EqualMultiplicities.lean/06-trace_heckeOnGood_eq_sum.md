@@ -36,16 +36,20 @@ content_hash: 7a12e564fa6f
 **Source:** [`src/New/Spanning/Multiplicities/EqualMultiplicities.lean` L216–236](../../../../../../src/New/Spanning/Multiplicities/EqualMultiplicities.lean#L216-L236) · **File overview:** [EqualMultiplicities.lean](README.md)
 
 **Depends on:**
-- [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`Φ`, `E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`heckeAlgebra`](../HeckeEigensystems.lean/14-heckeAlgebra.md#frag-cc34bd5b) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
 - [`goodForms`, `principalForms`, `principalRep`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9) · `src/New/UpperBound/Objects/Rows.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`heckeOnGood`](../HeckeEigensystems.lean/31-heckeOnGood.md#frag-3eb6a37d) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
 - [`goodTupleFamilies`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/23-goodTupleFamilies.md#frag-22faa0b4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`tupleIdem`](../../../../Lib/LocalGL/Green/LabelCharacters.lean/18-tupleIdem.md#frag-7bc4aa60) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
-- [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`HasGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`e₀`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/25-e0.md#frag-41323edd) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`isCentralProj_e₀`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/26-isCentralProj_e0.md#frag-d335cf28) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`Gf.ext`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -75,7 +79,7 @@ lemma trace_heckeOnGood_eq_sum [hs : ∀ v : D.Φ, (toHCParam s (D.paramW v)).Ha
       trace ℂ (D.principalForms V)
         (T.val V * (D.principalRep V).asAlgebraHom (tupleIdem D.RowIndex c)) := by
 ```
-<sub>`frag:47de7889` · L216–225 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`heckeAlgebra`](../HeckeEigensystems.lean/14-heckeAlgebra.md#frag-cc34bd5b), [`goodForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9), [`heckeOnGood`](../HeckeEigensystems.lean/31-heckeOnGood.md#frag-3eb6a37d), [`goodTupleFamilies`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/23-goodTupleFamilies.md#frag-22faa0b4) +4 more</sub>
+<sub>`frag:47de7889` · L216–225 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`heckeAlgebra`](../HeckeEigensystems.lean/14-heckeAlgebra.md#frag-cc34bd5b) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +109,7 @@ TODO(agent): one line saying what this block is.
   rw [h_restrict, trace_restrict_eq_of_forall_mem _ _ h_maps]
   simp [he, e₀, Finset.mul_sum]
 ```
-<sub>`frag:654fb4cb` · L227–236 · uses [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`principalRep`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-3aa06e3c), [`e₀`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/25-e0.md#frag-41323edd), [`isCentralProj_e₀`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/26-isCentralProj_e0.md#frag-d335cf28), [`goodForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9), [`heckeOnGood`](../HeckeEigensystems.lean/31-heckeOnGood.md#frag-3eb6a37d), [`Gf.ext`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b), [`coe_heckeOnGood_apply`](../HeckeEigensystems.lean/32-coe_heckeOnGood_apply-and-3-more.md#frag-ccb6c89a)</sub>
+<sub>`frag:654fb4cb` · L227–236 · uses [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`principalRep`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-3aa06e3c), [`e₀`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/25-e0.md#frag-41323edd) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

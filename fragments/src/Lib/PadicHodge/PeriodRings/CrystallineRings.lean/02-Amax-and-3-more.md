@@ -215,14 +215,16 @@ content_hash: c56b4b168260
 - [`IsPeriodMatrix.exists_frame`](../../Kisin/PeriodMatrixFrame.lean/16-IsPeriodMatrix.exists_frame.md#frag-fd1c1674) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
 - [`BPlus.iterate_frobEnd_algebraMap`](34-BPlus.iterate_frobEnd_algebraMap.md#frag-1be278f7)
 - [`BPlus.dvd_of_thetaBPlus_frobEnd_eq_zero`](35-BPlus.dvd_of_thetaBPlus_frobEnd_eq_zero.md#frag-976a8e9a)
+- [`thetaBPlus_eq_zero_iff`](36-thetaBPlus_eq_zero_iff.md#frag-ff7dccfe)
 - [`instance : FaithfulSMul Ainf BPlus`](38-instance-FaithfulSMul-Ainf-BPlus.md#frag-45b2e23b)
 - [`BPlus.mu_ne_zero`](39-BPlus.mu_ne_zero.md#frag-2be4b967)
 - [`thetaBdR`](40-thetaEquiv-and-1-more.md#frag-67f976d9)
-- [`BdRPlus.xi_pow_dvd_iff`, `BdRPlus.exists_xi_pow_dvd_sub`](41-thetaBdR_algebraMap_BPlus-and-3-more.md#frag-f67961d1)
+- [`thetaBdR_algebraMap_BPlus`, `BdRPlus.xi_pow_dvd_iff`, `BdRPlus.exists_xi_pow_dvd_sub`](41-thetaBdR_algebraMap_BPlus-and-3-more.md#frag-eeee0c62)
 - [`BdRPlus.exists_Ainf_approx`](42-BdRPlus.exists_Ainf_approx.md#frag-8ec87c85)
 - [`thetaBdR_eq_zero_iff`](43-thetaBdR_eq_zero_iff.md#frag-f61f720f)
 - [`BdRPlus.isUnit_iff`](44-BdRPlus.isUnit_iff.md#frag-0b7f0b7e)
 - [`instance [FaithfulSMul R BPlus] : FaithfulSMul R BdRPlus`](46-instance-FaithfulSMul-R-BPlus-FaithfulSMul-R-BdRPlus.md#frag-5353e8e9)
+- [`instance : IsDomain BdRPlus`](48-instance-IsDomain-BdRPlus.md#frag-2c29f4f9)
 - [`injective_BPlus_Bmax`](50-injective_BPlus_Bmax.md#frag-1eee1f09)
 - [`New.Period.xi_pow_dvd_of_algebraMap_BPlus_dvd`](52-New.Period.xi_pow_dvd_of_algebraMap_BPlus_dvd.md#frag-2ba3b563)
 - [`instance : SMulCommClass FrobGal ℚ_[p] Bmax`](../DeRhamPeriods.lean/12-instance-SMulCommClass-FrobGal-Q_-p-Bmax.md#frag-e9411007) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
@@ -332,7 +334,6 @@ content_hash: c56b4b168260
 - [`New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame`](../../Limit/TraceLimit.lean/04-New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame.md#frag-ba7aff12) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`BdRPlus.exists_associated_xi_pow`](45-BdRPlus.exists_associated_xi_pow.md#frag-c774e14a)
 - [`BdRPlus.prime_xi`](47-BdRPlus.prime_xi.md#frag-1784b7b5)
-- [`instance : IsDomain BdRPlus`](48-instance-IsDomain-BdRPlus.md#frag-2c29f4f9)
 - [`actBdRPlus`](../DeRhamPeriods.lean/13-actBdRPlus.md#frag-f7113195) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`instance : Algebra (PadicAlgCl p) BdRPlus`, `instance : IsScalarTower ℤ_[p] (PadicAlgCl p) BdRPlus`](../DeRhamPeriods.lean/16-instance-Algebra-PadicAlgCl-p-BdRPlus-and-1-more.md#frag-28273670) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`thetaBdR_smul`](../DeRhamPeriods.lean/19-thetaBdR_smul.md#frag-f0525889) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
@@ -341,6 +342,7 @@ content_hash: c56b4b168260
 - [`hodgeFil`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e) · `src/Lib/PadicHodge/TateSen.lean`
 - [`mem_hodgeFil`, `algebraMap_mem_hodgeFil_zero`](../../TateSen.lean/12-mem_hodgeFil-and-3-more.md#frag-b5657278) · `src/Lib/PadicHodge/TateSen.lean`
 - [`algebraMap_mem_hodgeFil_iff_xi_pow_dvd`](../../TateSen.lean/13-algebraMap_mem_hodgeFil_iff_xi_pow_dvd.md#frag-e2a787a6) · `src/Lib/PadicHodge/TateSen.lean`
+- [`algebraMap_mem_hodgeFil_one_iff`](../../TateSen.lean/14-algebraMap_mem_hodgeFil_one_iff.md#frag-f06dcebe) · `src/Lib/PadicHodge/TateSen.lean`
 - [`BdR.exists_sub_mem_of_smul_sub_mem`](../../TateSen.lean/17-BdR.exists_sub_mem_of_smul_sub_mem.md#frag-9bbfc3fa) · `src/Lib/PadicHodge/TateSen.lean`
 - [`valueAt_mem_of_hodgeFil_le`](../../../../New/Congruences/Lifting/ExponentLattices.lean/50-valueAt_mem_of_hodgeFil_le.md#frag-dc305040) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`apply_mem_hodgeFil_of_forall_formsOfType`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/06-apply_mem_hodgeFil_of_forall_formsOfType.md#frag-ce9ee5c5) · `src/New/Congruences/Lifting/HodgeExpansion.lean`

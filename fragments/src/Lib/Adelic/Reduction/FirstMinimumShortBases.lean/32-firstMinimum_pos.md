@@ -37,14 +37,18 @@ content_hash: 2243be36b9d1
 
 **Depends on:**
 - [`firstMinimum`, `archCoords`, `latticeBall`](08-archCoords-and-4-more.md#frag-1192dd31)
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finite_latticeBall`](30-finite_latticeBall.md#frag-696824f2)
 - [`norm_archCoords_pos`](31-norm_archCoords_pos.md#frag-bd9098d5)
 - [`le_firstMinimum_iff`](16-le_firstMinimum_iff.md#frag-e12e248b)
 
 **Used by:**
+- [`one_le_height`](../../AutomorphicForms/Basic.lean/22-one_le_height-and-1-more.md#frag-cdcb1989) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`exists_cuspFrame_of_height`](../../AutomorphicForms/Cuspidality.lean/32-exists_cuspFrame_of_height.md#frag-42634a26) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`exists_norm_sub_archCoords_le`](36-exists_norm_sub_archCoords_le.md#frag-f510d3f6)
 - [`exists_short_basis`](40-exists_short_basis.md#frag-7bfdf037)
 - [`Space.height_sum_le`](../../../Weil/DualPair/KernelDecay.lean/18-Space.height_sum_le.md#frag-5a84c3d0) · `src/Lib/Weil/DualPair/KernelDecay.lean`
+- [`Space.exists_short_isotropic`](../../../Weil/DualPair/ShortIsotropicVectors.lean/05-Space.exists_short_isotropic.md#frag-c44d4e1e) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
 - [`_root_.New.Space.exists_height_mul_inv_le_max`](../../../Weil/DualPair/ThetaLiftConvergence.lean/03-_root_.New.Space.exists_height_mul_inv_le_max.md#frag-62739609) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`inv_pow_le_firstMinimum_mul`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/17-inv_pow_le_firstMinimum_mul.md#frag-3ca666bc) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`firstMinimum_mul_le_hom`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/04-firstMinimum_mul_le_hom.md#frag-73d20e81) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
@@ -63,7 +67,7 @@ TODO(agent): one line saying what this block is.
 /-- The first minimum of `V`, cut off at `1`, is positive. -/
 lemma firstMinimum_pos : 0 < V.firstMinimum := by
 ```
-<sub>`frag:19eb576d` · L685–686 · uses [`firstMinimum`](08-archCoords-and-4-more.md#frag-1192dd31)</sub>
+<sub>`frag:19eb576d` · L685–686 · uses [`firstMinimum`](08-archCoords-and-4-more.md#frag-1192dd31), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +104,7 @@ end New.Space
 
 end FirstMinimum
 ```
-<sub>`frag:f5322aee` · L688–704 · uses [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d), [`latticeBall`](08-archCoords-and-4-more.md#frag-0719ed8a), [`finite_latticeBall`](30-finite_latticeBall.md#frag-696824f2), [`norm_archCoords_pos`](31-norm_archCoords_pos.md#frag-bd9098d5), [`le_firstMinimum_iff`](16-le_firstMinimum_iff.md#frag-e12e248b)</sub>
+<sub>`frag:f5322aee` · L688–704 · uses [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`latticeBall`](08-archCoords-and-4-more.md#frag-0719ed8a), [`finite_latticeBall`](30-finite_latticeBall.md#frag-696824f2), [`norm_archCoords_pos`](31-norm_archCoords_pos.md#frag-bd9098d5), [`le_firstMinimum_iff`](16-le_firstMinimum_iff.md#frag-e12e248b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

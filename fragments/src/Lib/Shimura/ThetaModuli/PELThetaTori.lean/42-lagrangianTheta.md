@@ -37,6 +37,10 @@ content_hash: 924035f2d4cf
 
 **Depends on:**
 - [`exists_generator_thetaSpace`](41-exists_generator_thetaSpace.md#frag-29b67f37)
+- [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e)
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
+- [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
 - [`lagrangianTheta_mem_thetaSpace_lagrangian`, `lagrangianTheta_ne_zero`, `exists_smul_lagrangianTheta_eq`](43-lagrangianTheta_mem_thetaSpace_lagrangian-and-2-more.md#frag-f1810b7a)
@@ -46,6 +50,7 @@ content_hash: 924035f2d4cf
 - [`thetaCoord_eq_normalizedShift`](48-thetaCoord_eq_normalizedShift.md#frag-93fb9d04)
 - [`thetaShift_thetaCoord`](50-thetaShift_thetaCoord.md#frag-47dab24c)
 - [`exists_thetaCoord_sign_smul`](51-exists_thetaCoord_sign_smul.md#frag-b85d695b)
+- [`AnalyticFamily.exists_analytic_thetaCoord`](../../Uniformisation/BallModel.lean/05-AnalyticFamily.exists_analytic_thetaCoord.md#frag-fe1eda83) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-9ef8e3a9"></a>
@@ -62,7 +67,7 @@ subgroup. -/
 def lagrangianTheta : V → ℂ :=
   x.exists_generator_thetaSpace.choose
 ```
-<sub>`frag:9ef8e3a9` · L853–856 · uses [`exists_generator_thetaSpace`](41-exists_generator_thetaSpace.md#frag-29b67f37)</sub>
+<sub>`frag:9ef8e3a9` · L853–856 · uses [`exists_generator_thetaSpace`](41-exists_generator_thetaSpace.md#frag-29b67f37), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

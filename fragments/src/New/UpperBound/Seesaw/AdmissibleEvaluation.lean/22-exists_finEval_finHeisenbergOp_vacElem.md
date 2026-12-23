@@ -38,12 +38,16 @@ content_hash: c4c884d064e3
 
 **Depends on:**
 - [`IsSplitLevel`](../../Objects/LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
+- [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`IsScalingAtM`](../NeighbourLattice.lean/08-IsScalingAtM.md#frag-6fee5027) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`latticeLift`](12-latticeLift.md#frag-5fa26a67)
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`vanishingAbove`](../NeighbourLattice.lean/29-scalingUnitary-and-1-more.md#frag-4a6be6bd) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`finEval`](../EdgePairEvaluation.lean/47-finEval.md#frag-2ebf26c9) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -100,7 +104,7 @@ lemma exists_finEval_finHeisenbergOp_vacElem (hP : IsSplitLevel P N)
           ((stdPairSpace E X (X' ⊕ Unit) X'').finHeisenbergOp (D.splitting.iFinᴴ *ᵥ y)
             (zeroTermFin D.splitting (vacElem (V'.hom (flipSum V V''))))) := by
 ```
-<sub>`frag:4f045daa` · L539–561 · uses [`IsSplitLevel`](../../Objects/LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`IsScalingAtM`](../NeighbourLattice.lean/08-IsScalingAtM.md#frag-6fee5027), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`latticeLift`](12-latticeLift.md#frag-5fa26a67), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`vanishingAbove`](../NeighbourLattice.lean/29-scalingUnitary-and-1-more.md#frag-4a6be6bd) +9 more</sub>
+<sub>`frag:4f045daa` · L539–561 · uses [`IsSplitLevel`](../../Objects/LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsScalingAtM`](../NeighbourLattice.lean/08-IsScalingAtM.md#frag-6fee5027), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -142,7 +146,7 @@ TODO(agent): one line saying what this block is.
     (zeroTermFin D.splitting (W.finHeisenbergOp τ (W.finHeisenbergOp y W.vacElem))) = _
   rw [finHeisenbergOp_finHeisenbergOp, map_smul, h_zeroTerm, map_smul, map_smul, mul_smul]
 ```
-<sub>`frag:f13c4dd3` · L563–584 · uses [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stackedStringMapFin`](../EdgePairEvaluation.lean/40-stackedStringMap-and-1-more.md#frag-26087194), [`selfDualAddChar`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12), [`traceOneAdele`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-6b0c5390), [`latticeUnitary`](../NeighbourLattice.lean/31-kroneckerOne-and-4-more.md#frag-f77fdad4), [`latticeLift`](12-latticeLift.md#frag-5fa26a67) +10 more</sub>
+<sub>`frag:f13c4dd3` · L563–584 · uses [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stackedStringMapFin`](../EdgePairEvaluation.lean/40-stackedStringMap-and-1-more.md#frag-26087194), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`selfDualAddChar`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12), [`traceOneAdele`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-6b0c5390) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

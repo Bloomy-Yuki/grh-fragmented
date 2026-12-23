@@ -37,6 +37,9 @@ content_hash: f397577a58d6
 
 **Depends on:**
 - [`IsThetaFunctional`, `IsRatInvariant`](25-IsRatInvariant-and-1-more.md#frag-0e4aa9a1)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`exists_eq_apply_smul`](36-exists_eq_apply_smul.md#frag-7a251d17)
 
 **Used by:**
@@ -59,7 +62,7 @@ lemma eq_smul (hθ : V.IsThetaFunctional θ) (hℓ : V.IsRatInvariant ℓ) : ∃
   obtain ⟨u, hu⟩ := hθ.exists_eq_apply_smul
   exact ⟨ℓ u, hu ℓ hℓ⟩
 ```
-<sub>`frag:3a9ce04e` · L836–841 · uses [`IsThetaFunctional`](25-IsRatInvariant-and-1-more.md#frag-0e4aa9a1), [`IsRatInvariant`](25-IsRatInvariant-and-1-more.md#frag-6e88e250), [`exists_eq_apply_smul`](36-exists_eq_apply_smul.md#frag-7a251d17)</sub>
+<sub>`frag:3a9ce04e` · L836–841 · uses [`IsThetaFunctional`](25-IsRatInvariant-and-1-more.md#frag-0e4aa9a1), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`IsRatInvariant`](25-IsRatInvariant-and-1-more.md#frag-6e88e250), [`exists_eq_apply_smul`](36-exists_eq_apply_smul.md#frag-7a251d17)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

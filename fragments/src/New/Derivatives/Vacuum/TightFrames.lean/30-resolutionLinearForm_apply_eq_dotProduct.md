@@ -38,6 +38,7 @@ content_hash: 2f3cec4e1b37
 
 **Depends on:**
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`resolutionLinearForm`, `resolutionFormCoeff`](29-resolutionShift-and-2-more.md#frag-c9db5edd)
 
 **Used by:**
@@ -58,7 +59,7 @@ lemma resolutionLinearForm_apply_eq_dotProduct (a : ℂ) (w : I → P.E s) (i : 
       resolutionLinearForm a w i z = resolutionFormCoeff a w i ⬝ᵥ z := by
   simp [resolutionLinearForm, resolutionFormCoeff, dotProduct, sum_prod_type]
 ```
-<sub>`frag:510a3655` · L717–720 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`resolutionLinearForm`](29-resolutionShift-and-2-more.md#frag-c9db5edd), [`resolutionFormCoeff`](29-resolutionShift-and-2-more.md#frag-d4d2c07e)</sub>
+<sub>`frag:510a3655` · L717–720 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`resolutionLinearForm`](29-resolutionShift-and-2-more.md#frag-c9db5edd), [`resolutionFormCoeff`](29-resolutionShift-and-2-more.md#frag-d4d2c07e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

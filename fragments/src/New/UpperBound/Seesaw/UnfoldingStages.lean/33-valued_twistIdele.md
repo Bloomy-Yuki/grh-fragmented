@@ -38,12 +38,16 @@ content_hash: 829b8260bab6
 **Depends on:**
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`twistIdele`](32-twistIdele.md#frag-6fb128af)
+- [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`twistModulus`](../../Objects/Rows.lean/06-twistModulus.md#frag-ec760543) · `src/New/UpperBound/Objects/Rows.lean`
 - [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`New.Rows.span_piM`](../../../OneLift/ComparisonOperator/ExchangeData.lean/02-New.Rows.span_piM.md#frag-af848270) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`chosenIdele`](../../Objects/Rows.lean/08-chosenIdele.md#frag-f3545908) · `src/New/UpperBound/Objects/Rows.lean`
+- [`generator`](../../../../Lib/Weil/DualPair/Defs.lean/18-generator.md#frag-c5fea6a4) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`valued_chosenIdele`](../../Objects/Rows.lean/09-valued_chosenIdele-and-1-more.md#frag-a8dee445) · `src/New/UpperBound/Objects/Rows.lean`
 - [`valued_generator`](../../../../Lib/Weil/DualPair/Defs.lean/21-generator_mem-and-5-more.md#frag-2e7b1f79) · `src/Lib/Weil/DualPair/Defs.lean`
 
@@ -67,7 +71,7 @@ other places it is a unit. -/
 lemma valued_twistIdele (w : FinPlace D.E) :
     Valued.v ((twistIdele ϑ).val w) = if w ∈ ϑ.Q then WithZero.exp (-1) else 1 := by
 ```
-<sub>`frag:37f5c0d4` · L999–1003 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`twistIdele`](32-twistIdele.md#frag-6fb128af)</sub>
+<sub>`frag:37f5c0d4` · L999–1003 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`twistIdele`](32-twistIdele.md#frag-6fb128af), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +113,7 @@ TODO(agent): one line saying what this block is.
     mul_comm, mul_right_inj' WithZero.exp_ne_zero] at h_val
   split_ifs at h_val ⊢ with hw <;> simp [h_val]
 ```
-<sub>`frag:bca9ca75` · L1005–1026 · uses [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`twistModulus`](../../Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22), [`New.Rows.span_piM`](../../../OneLift/ComparisonOperator/ExchangeData.lean/02-New.Rows.span_piM.md#frag-af848270), [`twistIdele`](32-twistIdele.md#frag-6fb128af), [`chosenIdele`](../../Objects/Rows.lean/08-chosenIdele.md#frag-f3545908), [`valued_chosenIdele`](../../Objects/Rows.lean/09-valued_chosenIdele-and-1-more.md#frag-a8dee445) +1 more</sub>
+<sub>`frag:bca9ca75` · L1005–1026 · uses [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`twistModulus`](../../Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22), [`New.Rows.span_piM`](../../../OneLift/ComparisonOperator/ExchangeData.lean/02-New.Rows.span_piM.md#frag-af848270) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

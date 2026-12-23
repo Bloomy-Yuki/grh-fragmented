@@ -36,7 +36,8 @@ content_hash: 4a9f1c91d113
 **Source:** [`src/Lib/Cohomology/Etale/BijectiveComparisons.lean` L1013–1031](../../../../../../src/Lib/Cohomology/Etale/BijectiveComparisons.lean#L1013-L1031) · **File overview:** [BijectiveComparisons.lean](README.md)
 
 **Depends on:**
-- [`IsCohomEquiv`, `Comparison.pull`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`Comparison`, `IsCohomEquiv`, `Comparison.pull`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048)
 - [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -46,7 +47,10 @@ content_hash: 4a9f1c91d113
 
 **Used by:**
 - [`IsRelAffine.hasCohomDenseImage_of_lifts`](../ProperFunctors.lean/18-IsRelAffine.hasCohomDenseImage_of_lifts.md#frag-1947bfe0) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`DepthVanishing.subsingleton_of_isWeaklyRegular`](../../Hodge/DepthVanishing.lean/09-DepthVanishing.subsingleton_of_isWeaklyRegular.md#frag-7e2731cf) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
 - [`hasCrysComparison_of_witt`](../../../PadicComparison/Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`span_range_crysComparison_pull_eq_top`](../../../PadicComparison/Crystalline/ComparisonMap.lean/35-span_range_crysComparison_pull_eq_top.md#frag-28192f31) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`IsChartCovered.pairRestrictBijective`](../../../PadicComparison/HodgeTate/Map.lean/37-IsChartCovered.pairRestrictBijective.md#frag-5ec6442a) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 
 <a id="frag-6f68a472"></a>
@@ -78,7 +82,7 @@ end New.Variety
 
 end
 ```
-<sub>`frag:6f68a472` · L1013–1031 · uses [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048), [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`BijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/07-BijectiveUpTo.md#frag-ca460487), [`Comparison.pull`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7), [`allBijective_iff_forall_bijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/08-BijectiveUpTo.injective-and-2-more.md#frag-5c694ca6), [`bijectiveUpTo_congr`](48-bijectiveUpTo_congr.md#frag-f89e58c4)</sub>
+<sub>`frag:6f68a472` · L1013–1031 · uses [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048), [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`BijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/07-BijectiveUpTo.md#frag-ca460487), [`Comparison.pull`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

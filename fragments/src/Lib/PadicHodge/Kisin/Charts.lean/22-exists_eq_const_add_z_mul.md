@@ -37,6 +37,7 @@ content_hash: 46254294d1fd
 
 **Depends on:**
 - [`S`, `z`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1)
+- [`Chart`](05-Chart.md#frag-d6ef49e9)
 - [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791)
 - [`seriesEquiv`](18-seriesEquiv.md#frag-321fea95)
 - [`seriesEquiv_X`](21-associated_E_xi-and-6-more.md#frag-809975c6)
@@ -66,7 +67,7 @@ lemma exists_eq_const_add_z_mul (s : c.S) :
   conv_lhs => rw [F.eq_X_mul_shift_add_const]
   rw [map_add, map_mul, seriesEquiv_X, C_eq_algebraMap, AlgEquiv.commutes, add_comm]
 ```
-<sub>`frag:5fb34f62` · L391–399 · uses [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`seriesEquiv`](18-seriesEquiv.md#frag-321fea95), [`seriesEquiv_X`](21-associated_E_xi-and-6-more.md#frag-809975c6)</sub>
+<sub>`frag:5fb34f62` · L391–399 · uses [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](05-Chart.md#frag-d6ef49e9), [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`seriesEquiv`](18-seriesEquiv.md#frag-321fea95), [`seriesEquiv_X`](21-associated_E_xi-and-6-more.md#frag-809975c6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

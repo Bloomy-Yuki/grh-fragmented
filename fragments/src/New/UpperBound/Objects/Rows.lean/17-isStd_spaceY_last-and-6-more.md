@@ -44,7 +44,10 @@ content_hash: 53bfdf7b6edd
 
 **Depends on:**
 - [`spaceY`](14-spaceY.md#frag-48fc5aa2)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`isStd_spaceY_of_le`](15-isStd_spaceY_of_le-and-1-more.md#frag-2fbf9966)
+- [`Space.IsStd`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0) · `src/Lib/Weil/Construction/ThetaJets.lean`
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
@@ -241,7 +244,7 @@ TODO(agent): one line saying what this block is.
 /-- The last space Y_m is standard: all its signs are +1 and its point is 1. -/
 instance isStd_spaceY_last : (D.spaceY D.m).IsStd := D.isStd_spaceY_of_le D.m le_rfl
 ```
-<sub>`frag:c1ad65fa` · L295–296 · uses [`spaceY`](14-spaceY.md#frag-48fc5aa2), [`isStd_spaceY_of_le`](15-isStd_spaceY_of_le-and-1-more.md#frag-2fbf9966)</sub>
+<sub>`frag:c1ad65fa` · L295–296 · uses [`spaceY`](14-spaceY.md#frag-48fc5aa2), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`isStd_spaceY_of_le`](15-isStd_spaceY_of_le-and-1-more.md#frag-2fbf9966), [`Space.IsStd`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -264,7 +267,7 @@ TODO(agent): one line saying what this block is.
 signs `D.signsW j`. -/
 abbrev spaceW : Space D.E D.RowIndex (D.signsW j) := signedSpace D.E (D.signsW j)
 ```
-<sub>`frag:0f1f847b` · L299–301 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`signsW`](../LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`signedSpace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb)</sub>
+<sub>`frag:0f1f847b` · L299–301 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`signsW`](../LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`signedSpace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -292,7 +295,7 @@ abbrev principalForms : Submodule ℂ (V.Form (typeKernel D.paramW s)) :=
   levelSpace (V.formRep (typeKernel D.paramW s)) (levelOf D.chosenPlace ⊥)
     (MonoidHom.comp 1 (levelOf.reduction D.chosenPlace ⊥))
 ```
-<sub>`frag:a45fb56a` · L304–311 · uses [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`paramW`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564), [`levelSpace`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b), [`levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`chosenPlace`](../LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-d3217e5a), [`levelOf.reduction`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/20-levelOf.reduction.md#frag-8de71884)</sub>
+<sub>`frag:a45fb56a` · L304–311 · uses [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`paramW`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -316,7 +319,7 @@ principal level: an element acts through an integral lift with the given reducti
 def principalRep : Representation ℂ D.chosenGL (D.principalForms V) :=
   levelRep (V.formRep (typeKernel D.paramW s)) 1 (MonoidHom.id D.chosenGL) (by simp)
 ```
-<sub>`frag:3aa06e3c` · L314–317 · uses [`chosenGL`](../LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`principalForms`](#frag-a45fb56a), [`levelRep`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/43-levelRep.md#frag-acdca9ee), [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`paramW`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564)</sub>
+<sub>`frag:3aa06e3c` · L314–317 · uses [`chosenGL`](../LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`principalForms`](#frag-a45fb56a), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`levelRep`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/43-levelRep.md#frag-acdca9ee) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -340,7 +343,7 @@ level at the chosen places above p₀, p₁. -/
 def goodForms : Submodule ℂ (D.principalForms V) :=
   ((D.principalRep V).asAlgebraHom D.e₀).range
 ```
-<sub>`frag:443f50c9` · L320–323 · uses [`principalForms`](#frag-a45fb56a), [`principalRep`](#frag-3aa06e3c), [`e₀`](../LabelsAndIndexTypes.lean/25-e0.md#frag-41323edd)</sub>
+<sub>`frag:443f50c9` · L320–323 · uses [`principalForms`](#frag-a45fb56a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`principalRep`](#frag-3aa06e3c), [`e₀`](../LabelsAndIndexTypes.lean/25-e0.md#frag-41323edd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -362,7 +365,7 @@ TODO(agent): one line saying what this block is.
 /-- The target forms: the good forms (`New.Data.goodForms`) on the space Y₀. -/
 abbrev targetForms : Submodule ℂ (D.principalForms (D.spaceY 0)) := D.goodForms (D.spaceY 0)
 ```
-<sub>`frag:0e691aac` · L326–327 · uses [`principalForms`](#frag-a45fb56a), [`spaceY`](14-spaceY.md#frag-48fc5aa2), [`goodForms`](#frag-443f50c9)</sub>
+<sub>`frag:0e691aac` · L326–327 · uses [`principalForms`](#frag-a45fb56a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`spaceY`](14-spaceY.md#frag-48fc5aa2), [`goodForms`](#frag-443f50c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -385,7 +388,7 @@ TODO(agent): one line saying what this block is.
 Y₀. -/
 abbrev targetDim : ℕ := Module.finrank ℂ D.targetForms
 ```
-<sub>`frag:c55362ea` · L330–332 · uses [`targetForms`](#frag-0e691aac)</sub>
+<sub>`frag:c55362ea` · L330–332 · uses [`targetForms`](#frag-0e691aac), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

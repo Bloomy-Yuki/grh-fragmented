@@ -96,7 +96,7 @@ TODO(agent): one line saying what this block is.
   unfold Place.normFiberMeasure
   exact Classical.epsilon_spec h_exists
 ```
-<sub>`frag:9d5dbdd7` · L250–256 · uses [`planeSumGram`](../../../../Lib/General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4), [`IntegralPlace.exists_hyperbolic_basis`](../../../../Lib/SiegelWeil/OneVector/StandardQuadrics.lean/04-IntegralPlace.exists_hyperbolic_basis.md#frag-27549d9b), [`IntegralPlace.isDisintegration_of_hyperbolic_basis`](../../../../Lib/SiegelWeil/OneVector/StandardQuadrics.lean/05-IntegralPlace.isDisintegration_of_hyperbolic_basis.md#frag-6208ca8e), [`Place.normFiberMeasure`](03-Place.normFiberMeasure-and-1-more.md#frag-8597169b)</sub>
+<sub>`frag:9d5dbdd7` · L250–256 · uses [`planeSumGram`](../../../../Lib/General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4), [`IntegralPlace.exists_hyperbolic_basis`](../../../../Lib/SiegelWeil/OneVector/StandardQuadrics.lean/04-IntegralPlace.exists_hyperbolic_basis.md#frag-27549d9b), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`IntegralPlace.isDisintegration_of_hyperbolic_basis`](../../../../Lib/SiegelWeil/OneVector/StandardQuadrics.lean/05-IntegralPlace.isDisintegration_of_hyperbolic_basis.md#frag-6208ca8e), [`Place.normFiberMeasure`](03-Place.normFiberMeasure-and-1-more.md#frag-8597169b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

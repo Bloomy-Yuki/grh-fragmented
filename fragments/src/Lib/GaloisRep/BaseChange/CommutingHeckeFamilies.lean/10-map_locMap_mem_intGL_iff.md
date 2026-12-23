@@ -37,6 +37,7 @@ content_hash: 75f32b513073
 
 **Depends on:**
 - [`FinPlace.comap`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`mem_intGL`](../../../General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -68,7 +69,7 @@ lemma map_locMap_mem_intGL_iff {f : E →+* E'} (h : u.comap f = w)
     .map (locMap f h) g ∈ intGL n v.integer ↔ g ∈ intGL n v.integer := by
   simp [mem_intGL, ← map_inv, v.mem_integer_iff]
 ```
-<sub>`frag:cef8d5b7` · L185–192 · uses [`FinPlace.comap`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4), [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`mem_intGL`](../../../General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4)</sub>
+<sub>`frag:cef8d5b7` · L185–192 · uses [`FinPlace.comap`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`mem_intGL`](../../../General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,7 +36,7 @@ content_hash: dc37e2bb1e56
 **Source:** [`src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean` L105–111](../../../../../../src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean#L105-L111) · **File overview:** [AlbertBrauerHasseNoether.lean](README.md)
 
 **Depends on:**
-- [`IsComplexConj`, `Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-e2dbdbf4) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`IsProGalois`, `Ω`, `IsComplexConj`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
 - [`abelianLift_artinMap_principalIdele_eq_one_iff`](../ArtinReciprocity.lean/16-abelianLift_artinMap_principalIdele_eq_one_iff.md#frag-12b0cb7c) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
@@ -61,7 +61,7 @@ lemma IsComplexConj.mul_self (hc : IsComplexConj c) : c * c = 1 := by
   refine G.faithful.eq_of_smul_eq_smul fun x : Ω ↦ j.injective ?_
   simp [mul_smul, hj]
 ```
-<sub>`frag:15f262d5` · L105–111 · uses [`IsComplexConj`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-e2dbdbf4), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e)</sub>
+<sub>`frag:15f262d5` · L105–111 · uses [`IsProGalois`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsComplexConj`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-e2dbdbf4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

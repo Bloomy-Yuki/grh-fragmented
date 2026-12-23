@@ -38,6 +38,8 @@ content_hash: aeb4387a10ee
 
 **Depends on:**
 - [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`HasEmptyRow`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-5a2bf998) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -53,6 +55,8 @@ content_hash: aeb4387a10ee
 - [`Rows.levelResidueAt`](../../../../Lib/General/Algebra/LevelModulus.lean/06-Rows.levelResidueAt.md#frag-d2918acb) · `src/Lib/General/Algebra/LevelModulus.lean`
 - [`kernelForm_of_rowLength_eq_zero`](../CharacterLift.lean/19-kernelForm_of_rowLength_eq_zero.md#frag-32c56ca8) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`modKernel_factor`](../../../../Lib/Weil/DualPair/KernelLaws.lean/24-modKernel_factor.md#frag-d093b3c1) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`LevelPlaces.levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/03-LevelPlaces.levelModulus.md#frag-5af2a258) · `src/Lib/General/Algebra/LevelModulus.lean`
+- [`kernelForm`](../CharacterLift.lean/12-kernelForm.md#frag-ade70b39) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 
 **Used by:**
 - [`inner_pointForm_kernelForm`](13-inner_pointForm_kernelForm.md#frag-d80bddda)
@@ -88,7 +92,7 @@ lemma CriticalPair.kernelForm_eq_modKernelStdSpace_of_hasEmptyRow {q : D.Critica
   have h_deg : (lValueData hq.hasLiftRank ϑ).rowLength = 0 := funext fun τ ↦ by simp [hq.1 τ]
   rw [kernelForm_of_rowLength_eq_zero _ _ _ h_deg, ← modKernel_factor h_le]
 ```
-<sub>`frag:38832d54` · L297–316 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`HasEmptyRow`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-5a2bf998), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82), [`CriticalPair.HasEmptyRow.hasLiftRank`](../AlgebraicPartSize.lean/12-CriticalPair.HasEmptyRow.hasLiftRank.md#frag-6ea67573), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +8 more</sub>
+<sub>`frag:38832d54` · L297–316 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`HasEmptyRow`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-5a2bf998), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

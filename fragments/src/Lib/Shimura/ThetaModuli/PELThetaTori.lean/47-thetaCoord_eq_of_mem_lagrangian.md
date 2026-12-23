@@ -37,7 +37,11 @@ content_hash: 2d6752ca1619
 **Source:** [`src/Lib/Shimura/ThetaModuli/PELThetaTori.lean` L916–928](../../../../../../src/Lib/Shimura/ThetaModuli/PELThetaTori.lean#L916-L928) · **File overview:** [PELThetaTori.lean](README.md)
 
 **Depends on:**
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
 - [`thetaCoord`](44-thetaCoord.md#frag-668b7754)
+- [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e)
+- [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`latticeOver`, `torsionLift`](23-latticeOver-and-4-more.md#frag-e472a704)
 - [`ThetaTori.normalizedShift`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba)
@@ -46,7 +50,8 @@ content_hash: 2d6752ca1619
 - [`ThetaTori.mem_thetaSpace_iff_normalizedShift`](../../ComplexTheta/DimensionFormula.lean/29-ThetaTori.mem_thetaSpace_iff_normalizedShift.md#frag-42d5647c) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`lagrangianTheta_mem_thetaSpace_lagrangian`](43-lagrangianTheta_mem_thetaSpace_lagrangian-and-2-more.md#frag-f1810b7a)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`Variety.exists_isThetaStructure`](../FamilyFromPoints.lean/22-Variety.exists_isThetaStructure.md#frag-02aee4d4) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-f17ff4e0"></a>
@@ -72,7 +77,7 @@ end PeriodMap
 
 end ThetaTori
 ```
-<sub>`frag:f17ff4e0` · L916–928 · uses [`thetaCoord`](44-thetaCoord.md#frag-668b7754), [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`ThetaTori.normalizedShift`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6), [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba), [`PEL.rescaledBeta`](17-PEL.rescaledBeta.md#frag-b2663af6), [`lagrangianTheta`](42-lagrangianTheta.md#frag-9ef8e3a9), [`ThetaTori.mem_thetaSpace_iff_normalizedShift`](../../ComplexTheta/DimensionFormula.lean/29-ThetaTori.mem_thetaSpace_iff_normalizedShift.md#frag-42d5647c), [`lagrangianTheta_mem_thetaSpace_lagrangian`](43-lagrangianTheta_mem_thetaSpace_lagrangian-and-2-more.md#frag-f1810b7a) +1 more</sub>
+<sub>`frag:f17ff4e0` · L916–928 · uses [`PEL`](03-PEL.md#frag-2cefcf8f), [`thetaCoord`](44-thetaCoord.md#frag-668b7754), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`ThetaTori.normalizedShift`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6), [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

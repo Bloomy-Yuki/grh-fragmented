@@ -38,9 +38,10 @@ content_hash: 6c85740d376c
 
 **Depends on:**
 - [`New.Orbital.IsWeylFamily`](15-New.Orbital.IsWeylFamily.md#frag-208895e4)
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
-- [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`alternant_coeff_of_isKDominant`](../WeylCharacterFormula.lean/24-alternant_coeff_of_isKDominant.md#frag-3e874a48) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
@@ -70,7 +71,7 @@ lemma linearCombination_apply_conj (hXY : IsWeylFamily l X Y) (hl : l.Injective)
     (y : maxCompactU ε) (x : n → Circle) :
     Finsupp.linearCombination ℂ X p.coeff (y * diagTorusK x * y⁻¹) = torusEval x q := by
 ```
-<sub>`frag:fe59c873` · L544–551 · uses [`New.Orbital.IsWeylFamily`](15-New.Orbital.IsWeylFamily.md#frag-208895e4), [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189), [`_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758)</sub>
+<sub>`frag:fe59c873` · L544–551 · uses [`New.Orbital.IsWeylFamily`](15-New.Orbital.IsWeylFamily.md#frag-208895e4), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189), [`_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
     eq_of_torusEval_eq fun x ↦ (hXY.torusEval_rootProd_mul p x).trans (hpq x)
   simp [Finsupp.linearCombination_apply, hXY.apply_conj, ← q_eq, Finsupp.sum]
 ```
-<sub>`frag:c575f1a0` · L553–559 · uses [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155), [`alternant_coeff_of_isKDominant`](../WeylCharacterFormula.lean/24-alternant_coeff_of_isKDominant.md#frag-3e874a48), [`eq_of_torusEval_eq`](../WeylCharacterFormula.lean/16-eq_of_torusEval_eq.md#frag-32dce8ad), [`torusEval_rootProd_mul`](16-torusEval_rootProd_mul.md#frag-1b0e4285)</sub>
+<sub>`frag:c575f1a0` · L553–559 · uses [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155), [`alternant_coeff_of_isKDominant`](../WeylCharacterFormula.lean/24-alternant_coeff_of_isKDominant.md#frag-3e874a48), [`eq_of_torusEval_eq`](../WeylCharacterFormula.lean/16-eq_of_torusEval_eq.md#frag-32dce8ad), [`torusEval_rootProd_mul`](16-torusEval_rootProd_mul.md#frag-1b0e4285)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,13 +37,17 @@ content_hash: f5748ead7ddc
 
 **Depends on:**
 - [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorOf`, `oppositeIndex`](02-floorOf-and-1-more.md#frag-ca51c894)
 - [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`oppositeIndex_involutive_and_floorOf_level`](06-oppositeIndex_involutive_and_floorOf_level.md#frag-cd482b44)
 - [`splitGram_eq_ite_oppositeIndex`](07-splitGram_eq_ite_oppositeIndex.md#frag-3f3f3394)
 
 **Used by:**
+- [`coe_weylElem_mul`](../BigCell.lean/02-coe_weylElem_mul.md#frag-54a59eb3) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
+- [`weylElem_congr`](../BigCell.lean/06-weylElem_congr-and-1-more.md#frag-a133f413) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
+- [`exists_eq_mul_floorWeyl_mul_of_mem_intGL`](../BigCell.lean/10-exists_eq_mul_floorWeyl_mul_of_mem_intGL.md#frag-b3507e3c) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 - [`weylElem`, `floorWeyl`](09-weylElem-and-1-more.md#frag-f246c221)
 - [`weylElem_succ`](33-weylElem_succ.md#frag-cf00713d)
 - [`weylElem_update`, `frameGram_floorWeyl`](34-weylElem_update-and-7-more.md#frag-d7338a86)
@@ -59,6 +63,9 @@ content_hash: f5748ead7ddc
 - [`volume_intUnits_le_weylLaw_boxSet`](../../../../New/Spanning/Frames/StandardLevel.lean/35-volume_intUnits_le_weylLaw_boxSet.md#frag-5df0f1c2) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`head_prod_mul_dual_mem_ofSize`](../../../../New/Spanning/Frames/TwoGauges.lean/06-head_prod_mul_dual_mem_ofSize.md#frag-f8ccea07) · `src/New/Spanning/Frames/TwoGauges.lean`
 - [`hasMatrixSize_weylElem_inv`](../../../../New/Spanning/Frames/TwoGauges.lean/10-hasMatrixSize_weylElem_inv.md#frag-376dfe0d) · `src/New/Spanning/Frames/TwoGauges.lean`
+- [`ratToInf_weylElem`](../../../../New/Spanning/MainTerm/FillingLevel.lean/08-ratToInf_weylElem.md#frag-98cfea5b) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`translateByClassReps_weylElem_mul`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/05-translateByClassReps_weylElem_mul.md#frag-1d860d60) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`toPlaces_translateByClassReps_weylElem_mul`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/18-toPlaces_translateByClassReps_weylElem_mul.md#frag-756f59d0) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 <!-- /frag:links -->
 
 <a id="frag-80ae30c5"></a>
@@ -99,7 +106,7 @@ def weylOn (P : ℕ → Prop) (p : ℕ → A) : T.G :=
       grind [splitGram_eq_ite_oppositeIndex, oppositeIndex_involutive_and_floorOf_level,
         inverse_mul_cancel] }
 ```
-<sub>`frag:80ae30c5` · L144–171 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`oppositeIndex`](02-floorOf-and-1-more.md#frag-6f2210bf), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`oppositeIndex_involutive_and_floorOf_level`](06-oppositeIndex_involutive_and_floorOf_level.md#frag-cd482b44), [`splitGram_eq_ite_oppositeIndex`](07-splitGram_eq_ite_oppositeIndex.md#frag-3f3f3394)</sub>
+<sub>`frag:80ae30c5` · L144–171 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`oppositeIndex`](02-floorOf-and-1-more.md#frag-6f2210bf), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`oppositeIndex_involutive_and_floorOf_level`](06-oppositeIndex_involutive_and_floorOf_level.md#frag-cd482b44) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

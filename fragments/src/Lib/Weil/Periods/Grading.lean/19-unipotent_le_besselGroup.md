@@ -37,6 +37,8 @@ content_hash: 32f368767a6c
 
 **Depends on:**
 - [`unipotent`](06-unipotent.md#frag-2b9ea3db)
+- [`Grading`](03-Grading.md#frag-8d1e1435)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`besselGroup`](09-besselGroup.md#frag-1c1be7eb)
 - [`mem_besselGroup_iff_sub_one`](17-mem_besselGroup_iff_sub_one.md#frag-9ef11650)
 - [`mem_unipotent`](15-mem_unipotent.md#frag-3a78f48a)
@@ -76,7 +78,7 @@ strictly raises grades. -/
 lemma unipotent_le_besselGroup : Y.unipotent ≤ Y.besselGroup := fun _ hg ↦
   Y.mem_besselGroup_iff_sub_one.2 fun i k _ h_le ↦ Y.mem_unipotent.1 hg i k (by lia)
 ```
-<sub>`frag:4bb91a09` · L309–315 · uses [`unipotent`](06-unipotent.md#frag-2b9ea3db), [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`mem_besselGroup_iff_sub_one`](17-mem_besselGroup_iff_sub_one.md#frag-9ef11650), [`mem_unipotent`](15-mem_unipotent.md#frag-3a78f48a)</sub>
+<sub>`frag:4bb91a09` · L309–315 · uses [`unipotent`](06-unipotent.md#frag-2b9ea3db), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`mem_besselGroup_iff_sub_one`](17-mem_besselGroup_iff_sub_one.md#frag-9ef11650), [`mem_unipotent`](15-mem_unipotent.md#frag-3a78f48a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: 2434d0094639
 **Depends on:**
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`G.reindex`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/31-G.reindex.md#frag-a3fee131) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`subdiagEquiv`](02-subdiagEquiv.md#frag-dffe154f)
@@ -66,7 +68,7 @@ lemma reindex_subdiagMap (g : New.G D.E (D.gridSigns true 0 j (j + 1))) :
     G.reindex (D.subdiagEquiv j).symm (D.gridSigns_subdiagEquiv j) (D.subdiagMap j g) = g :=
   (G.reindex (D.subdiagEquiv j).symm (D.gridSigns_subdiagEquiv j)).apply_symm_apply g
 ```
-<sub>`frag:d65d8c52` · L75–78 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e), [`G.reindex`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/31-G.reindex.md#frag-a3fee131), [`subdiagEquiv`](02-subdiagEquiv.md#frag-dffe154f), [`gridSigns_subdiagEquiv`](03-gridSigns_subdiagEquiv-and-1-more.md#frag-08e2aa11), [`subdiagMap`](04-subdiagMap.md#frag-3a3ef8b6)</sub>
+<sub>`frag:d65d8c52` · L75–78 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e), [`G.reindex`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/31-G.reindex.md#frag-a3fee131), [`subdiagEquiv`](02-subdiagEquiv.md#frag-dffe154f), [`gridSigns_subdiagEquiv`](03-gridSigns_subdiagEquiv-and-1-more.md#frag-08e2aa11) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +94,7 @@ lemma height_subdiagMap (g : New.G D.E (D.gridSigns true 0 j (j + 1))) :
   rw [D.gridSpace_subdiagEquiv j, ← Space.height_reindex _ (D.gridSigns_subdiagEquiv j),
     reindex_subdiagMap]
 ```
-<sub>`frag:845528f4` · L81–86 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e), [`gridSpace`](../PathData.lean/09-gridSpace.md#frag-0b41185d), [`subdiagMap`](04-subdiagMap.md#frag-3a3ef8b6), [`gridSpace_subdiagEquiv`](03-gridSigns_subdiagEquiv-and-1-more.md#frag-935573c7), [`Space.height_reindex`](../../../../Lib/Weil/Seesaw.lean/19-Space.height_reindex.md#frag-ab0c1b31), [`gridSigns_subdiagEquiv`](03-gridSigns_subdiagEquiv-and-1-more.md#frag-08e2aa11) +1 more</sub>
+<sub>`frag:845528f4` · L81–86 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e), [`gridSpace`](../PathData.lean/09-gridSpace.md#frag-0b41185d), [`subdiagMap`](04-subdiagMap.md#frag-3a3ef8b6), [`gridSpace_subdiagEquiv`](03-gridSigns_subdiagEquiv-and-1-more.md#frag-935573c7) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

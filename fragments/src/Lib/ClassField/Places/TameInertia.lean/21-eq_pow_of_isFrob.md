@@ -37,13 +37,17 @@ content_hash: e153dadbab1c
 
 **Depends on:**
 - [`IsWeilPair`](../../../PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`Gp`, `intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`IsFrob`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
+- [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`valuation_natCast_eq_one`](16-isUniformiser_ell-and-2-more.md#frag-40ffa486)
 - [`IsFrob.cyclotomicChar_eq`](../DecompositionCyclotomic.lean/15-IsFrob.cyclotomicChar_eq.md#frag-1073615c) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 
 **Used by:**
+- [`polyKillsAt_scalarRep_cyclotomicCharIn_pow_mul`](../../Avatar/HeckeBaseChange.lean/19-polyKillsAt_scalarRep_cyclotomicCharIn_pow_mul.md#frag-d1ef6d86) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
+- [`isGoodAt_iff`](../../../PadicHodge/Characters.lean/09-isGoodAt_iff.md#frag-0bd3a82f) · `src/Lib/PadicHodge/Characters.lean`
 - [`New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient`](../../../Shimura/Eigenspace.lean/11-New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient.md#frag-a3498b16) · `src/Lib/Shimura/Eigenspace.lean`
+- [`isFiniteTypeAt_and_hasJumpsAt_of_conjPlace`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/17-isFiniteTypeAt_and_hasJumpsAt_of_conjPlace.md#frag-4c6134ec) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 <!-- /frag:links -->
 
 <a id="frag-0a4052d6"></a>
@@ -60,7 +64,7 @@ TODO(agent): one line saying what this block is.
 lemma eq_pow_of_isFrob (h : IsWeilPair (j s) m) {q : ℕ} (hq : IsFrob (intQpBar p) q (j s)⁻¹) :
     q = p ^ m := by
 ```
-<sub>`frag:0a4052d6` · L526–529 · uses [`IsWeilPair`](../../../PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`IsFrob`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153)</sub>
+<sub>`frag:0a4052d6` · L526–529 · uses [`IsWeilPair`](../../../PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`Gp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`IsFrob`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +94,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Period.IsWeilPair
 ```
-<sub>`frag:a0dfe43d` · L531–540 · uses [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`valuation_natCast_eq_one`](16-isUniformiser_ell-and-2-more.md#frag-40ffa486), [`IsFrob.cyclotomicChar_eq`](../DecompositionCyclotomic.lean/15-IsFrob.cyclotomicChar_eq.md#frag-1073615c)</sub>
+<sub>`frag:a0dfe43d` · L531–540 · uses [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`valuation_natCast_eq_one`](16-isUniformiser_ell-and-2-more.md#frag-40ffa486), [`IsFrob.cyclotomicChar_eq`](../DecompositionCyclotomic.lean/15-IsFrob.cyclotomicChar_eq.md#frag-1073615c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -44,8 +44,10 @@ content_hash: 1aa59a3a07db
 - [`homSigns`, `vecToMatrix`, `matrixToVec`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`𝒮`, `finCoord`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`constTermAtStringMap`, `constTerm`](../../../../Lib/Weil/Periods/ConstantTerm.lean/11-Space.ratParabolic-and-4-more.md#frag-ea15db20) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
 - [`𝔸f`, `𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`_root_.New.stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -53,9 +55,9 @@ content_hash: 1aa59a3a07db
 - [`HasDegreeGe`](../../../../Lib/Weil/Periods/Grading.lean/12-HasDegreeGe.md#frag-bb3515fb) · `src/Lib/Weil/Periods/Grading.lean`
 - [`gradeOf`](../../../../Lib/Weil/Periods/Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
 - [`stringMap`, `mapDegree`](../../../../Lib/Weil/Periods/Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68) · `src/Lib/Weil/Periods/Grading.lean`
-- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`zeroTerm`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`homHeisenbergOp`](../../../../Lib/Weil/DualPair/WeilAction.lean/39-homHeisenbergOp.md#frag-f7046f21) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`exists_splitting_constTerm`](../../../../Lib/Weil/Periods/ConstantTerm.lean/17-exists_splitting_constTerm.md#frag-45c06217) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`gradeOf_stringReversal`](../../../../Lib/Weil/Periods/Grading.lean/26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-bed42484) · `src/Lib/Weil/Periods/Grading.lean`
@@ -69,6 +71,7 @@ content_hash: 1aa59a3a07db
 - [`exists_sub_orthogonal_of_zeroTermFin_ne_zero`](../EdgePairEvaluation.lean/09-exists_sub_orthogonal_of_zeroTermFin_ne_zero.md#frag-3627561a) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`xFin`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`xFin_mulVec_finCoord_homAtPoint_sub`](08-xFin_mulVec_finCoord_homAtPoint_sub.md#frag-64729c1f)
+- [`Space.Splitting.conjTranspose_isotropicBasisFin`](02-Space.Splitting.conjTranspose_isotropicBasisFin.md#frag-b5f519bf)
 - [`mem_lattice`](../../../../Lib/Weil/Periods/PointLattice.lean/05-mem_lattice-and-6-more.md#frag-8250234a) · `src/Lib/Weil/Periods/PointLattice.lean`
 - [`IsIntMatrix.mulVec`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-5ef09b4f) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
@@ -102,7 +105,7 @@ lemma exists_mapsTo_lattice_hasDegreeGe_sub_smul_stringMap [Fintype X']
       HasDegreeGe Y'.gradeOf Y.gradeOf 0
         (W - (star b / α).val • (Y.stringMap Y').map Prod.snd) := by
 ```
-<sub>`frag:40ecbde7` · L240–255 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`IsVacuum.Model`](../../../../Lib/Weil/Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`realHeisenberg`](../../../../Lib/Weil/Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +8 more</sub>
+<sub>`frag:40ecbde7` · L240–255 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`IsVacuum.Model`](../../../../Lib/Weil/Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`realHeisenberg`](../../../../Lib/Weil/Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -172,7 +175,7 @@ TODO(agent): one line saying what this block is.
         simp [div_eq_mul_inv, mul_assoc]
       _ = 0 := by simp [h_entry, ← mul_assoc, ← star_mul]
 ```
-<sub>`frag:47e5dfc5` · L257–306 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`mapDegree`](../../../../Lib/Weil/Periods/Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6), [`gradeOf`](../../../../Lib/Weil/Periods/Grading.lean/04-gradeOf.md#frag-87d30951), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`constTerm`](../../../../Lib/Weil/Periods/ConstantTerm.lean/11-Space.ratParabolic-and-4-more.md#frag-a3054d9a) +22 more</sub>
+<sub>`frag:47e5dfc5` · L257–306 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`mapDegree`](../../../../Lib/Weil/Periods/Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`gradeOf`](../../../../Lib/Weil/Periods/Grading.lean/04-gradeOf.md#frag-87d30951), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) +26 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

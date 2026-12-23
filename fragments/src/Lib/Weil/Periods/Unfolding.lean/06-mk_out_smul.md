@@ -37,6 +37,8 @@ content_hash: ad3fc90c0e9c
 
 **Depends on:**
 - [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.ratParabolic`](../ConstantTerm.lean/11-Space.ratParabolic-and-4-more.md#frag-8fe972f7) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200) · `src/Lib/Weil/Periods/Grading.lean`
@@ -62,7 +64,7 @@ lemma mk_out_smul (p : Y.ratBessel × V'.ratParabolic d) (w : ratMatrices E ι' 
     ((p • w).out : ratMatrices E ι' ι ⧸ Y.nonnegMaps d) = ratSubst p w.out :=
   (p • w).out_eq'.trans (congrArg _ w.out_eq'.symm)
 ```
-<sub>`frag:a2b54999` · L123–127 · uses [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114), [`Space.ratParabolic`](../ConstantTerm.lean/11-Space.ratParabolic-and-4-more.md#frag-8fe972f7), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200), [`ratSubst`](03-ratSubst.md#frag-d14607c5)</sub>
+<sub>`frag:a2b54999` · L123–127 · uses [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.ratParabolic`](../ConstantTerm.lean/11-Space.ratParabolic-and-4-more.md#frag-8fe972f7), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200), [`ratSubst`](03-ratSubst.md#frag-d14607c5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

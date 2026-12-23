@@ -52,6 +52,8 @@ content_hash: 7bb35f7202f3
 - [`E`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`goodForms`, `spaceW`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9) · `src/New/UpperBound/Objects/Rows.lean`
 - [`eigenPart`](../../Spanning/Multiplicities/HeckeEigensystems.lean/21-eigenPart.md#frag-672d1110) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
+- [`groupAlgAction`](../../OneLift/TestedForms.lean/17-groupAlgAction-and-4-more.md#frag-9ba2df26) · `src/New/OneLift/TestedForms.lean`
+- [`HasLiftHeckePolynomial`](../../UpperBound/Objects/AuxiliaryPair.lean/25-HasLiftHeckePolynomial.md#frag-b45e4d6c) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`range_goodLift_le`](../../Determinant/Chain/NormOfChain.lean/20-range_goodLift_le.md#frag-d3304ab1) · `src/New/Determinant/Chain/NormOfChain.lean`
 - [`nat_le_of_hasLogBound`](../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`goodForms_inf_eigenPart_eq_bot_of_eq_bot`](../../Spanning/Multiplicities/EqualMultiplicities.lean/15-goodForms_inf_eigenPart_eq_bot_of_eq_bot.md#frag-23e878b7) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
@@ -98,7 +100,7 @@ theorem New.Selmer.range_goodLift_le_span_hasLiftHeckePolynomial {P : Parameters
         (D.descentPair ϑ j).HasLiftHeckePolynomial y fun (w : FinPlace D.E) (i : ℕ) ↦
           q (w, i)} := by
 ```
-<sub>`frag:2b8a4167` · L343–366 · uses [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`goodLift`](../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a), [`descentPair`](../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`ResField`](../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`X`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) +8 more</sub>
+<sub>`frag:2b8a4167` · L343–366 · uses [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`goodLift`](../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a), [`descentPair`](../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`ResField`](../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`X`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -134,7 +136,7 @@ TODO(agent): one line saying what this block is.
     D.range_tupleIdem_le hc⟩,
     q, hq, h_lifts⟩
 ```
-<sub>`frag:0d2d248d` · L368–383 · uses [`range_goodLift_le`](../../Determinant/Chain/NormOfChain.lean/20-range_goodLift_le.md#frag-d3304ab1), [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`nat_le_of_hasLogBound`](../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c), [`goodForms`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9), [`spaceW`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`eigenPart`](../../Spanning/Multiplicities/HeckeEigensystems.lean/21-eigenPart.md#frag-672d1110), [`goodForms_inf_eigenPart_eq_bot_of_eq_bot`](../../Spanning/Multiplicities/EqualMultiplicities.lean/15-goodForms_inf_eigenPart_eq_bot_of_eq_bot.md#frag-23e878b7), [`Data.singleLift`](../../Determinant/Norms/AdjointThetaLift.lean/10-Data.singleLift.md#frag-24e61d66) +5 more</sub>
+<sub>`frag:0d2d248d` · L368–383 · uses [`range_goodLift_le`](../../Determinant/Chain/NormOfChain.lean/20-range_goodLift_le.md#frag-d3304ab1), [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`nat_le_of_hasLogBound`](../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c), [`goodForms`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9), [`spaceW`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`eigenPart`](../../Spanning/Multiplicities/HeckeEigensystems.lean/21-eigenPart.md#frag-672d1110), [`goodForms_inf_eigenPart_eq_bot_of_eq_bot`](../../Spanning/Multiplicities/EqualMultiplicities.lean/15-goodForms_inf_eigenPart_eq_bot_of_eq_bot.md#frag-23e878b7), [`Data.singleLift`](../../Determinant/Norms/AdjointThetaLift.lean/10-Data.singleLift.md#frag-24e61d66) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

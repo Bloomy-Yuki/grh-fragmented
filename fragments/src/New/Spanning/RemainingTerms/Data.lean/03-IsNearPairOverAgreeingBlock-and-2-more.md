@@ -39,7 +39,9 @@ content_hash: 25d3e67d801d
 **Source:** [`src/New/Spanning/RemainingTerms/Data.lean` L103–119](../../../../../../src/New/Spanning/RemainingTerms/Data.lean#L103-L119) · **File overview:** [Data.lean](README.md)
 
 **Depends on:**
-- [`G`, `ResidueGL`, `Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`G`, `Classes`, `ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsNearRepresentativeAtCellRank`, `cellRank`](02-classLatticeX0-and-9-more.md#frag-36306a64)
 - [`Agrees`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-42b11419) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -83,7 +85,7 @@ def IsNearPairOverAgreeingBlock (q : S.G E × S.G E) : Prop :=
   S.IsNearRepresentativeAtCellRank c c' q.1 ∧ S.IsNearRepresentativeAtCellRank c c' q.2 ∧
     ∃ s : S.ResidueGL, S.Agrees s ∧ q.1 ∈ S.termsOver c s c' ∧ q.2 ∈ S.termsOver c s c'
 ```
-<sub>`frag:21f04b9b` · L103–107 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`IsNearRepresentativeAtCellRank`](02-classLatticeX0-and-9-more.md#frag-36306a64), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Agrees`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-42b11419), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56)</sub>
+<sub>`frag:21f04b9b` · L103–107 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsNearRepresentativeAtCellRank`](02-classLatticeX0-and-9-more.md#frag-36306a64), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Agrees`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-42b11419), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +108,7 @@ TODO(agent): one line saying what this block is.
 def termSize : ℝ :=
   S.orbitBound (S.cellRank γ) (S.maxGauge (S.cellRank γ) c c' γ)
 ```
-<sub>`frag:cd93737b` · L110–112 · uses [`orbitBound`](../OrbitSize.lean/02-cellRankSecondMoment-and-1-more.md#frag-a0d36886), [`cellRank`](02-classLatticeX0-and-9-more.md#frag-cb40dac6), [`maxGauge`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-940a37e2)</sub>
+<sub>`frag:cd93737b` · L110–112 · uses [`orbitBound`](../OrbitSize.lean/02-cellRankSecondMoment-and-1-more.md#frag-a0d36886), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`cellRank`](02-classLatticeX0-and-9-more.md#frag-cb40dac6), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`maxGauge`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-940a37e2), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +133,7 @@ def nearRepresentativesOver (T : Set (S.G E)) (c : S.Classes) (s : S.ResidueGL) 
     Set (S.G E) :=
   {γ : S.G E | γ ∈ T ∩ S.termsOver c s c' ∧ S.Agrees s ∧ S.IsNearRepresentativeAtCellRank c c' γ}
 ```
-<sub>`frag:c62ae643` · L115–119 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`Agrees`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-42b11419), [`IsNearRepresentativeAtCellRank`](02-classLatticeX0-and-9-more.md#frag-36306a64)</sub>
+<sub>`frag:c62ae643` · L115–119 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`Agrees`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-42b11419), [`IsNearRepresentativeAtCellRank`](02-classLatticeX0-and-9-more.md#frag-36306a64)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

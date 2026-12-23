@@ -37,6 +37,7 @@ content_hash: 0461cd271d80
 **Source:** [`src/Lib/Cohomology/PointClass/ProjectiveSpace.lean` L155–177](../../../../../../src/Lib/Cohomology/PointClass/ProjectiveSpace.lean#L155-L177) · **File overview:** [ProjectiveSpace.lean](README.md)
 
 **Depends on:**
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`exists_isUnit_of_span_eq_top`](03-exists_isUnit_of_span_eq_top.md#frag-99d619cb)
 
 **Used by:**
@@ -63,7 +64,7 @@ private lemma exists_isUnit_coord_of_mul_eq_zero [CharZero k] [IsLocalRing A] {u
     (h_mul_eq_zero : ∀ i : Fin (d + 1), (u 1 - i * u 0) * v i = 0) :
     ∃ j : Fin (d + 1), IsUnit (v j) ∧ IsUnit (u 0) ∧ j * u 0 = u 1 ∧ ∀ i ≠ j, v i = 0 := by
 ```
-<sub>`frag:08e6ebb5` · L155–163</sub>
+<sub>`frag:08e6ebb5` · L155–163 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ TODO(agent): one line saying what this block is.
   have h_cast : (i : k) = j := smul_left_injective k hi (hu0.mul_left_cancel h_mul)
   exact Fin.ext (Nat.cast_injective h_cast)
 ```
-<sub>`frag:bdd9bf1d` · L165–177 · uses [`exists_isUnit_of_span_eq_top`](03-exists_isUnit_of_span_eq_top.md#frag-99d619cb)</sub>
+<sub>`frag:bdd9bf1d` · L165–177 · uses [`exists_isUnit_of_span_eq_top`](03-exists_isUnit_of_span_eq_top.md#frag-99d619cb), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: 1f88f9aebe35
 **Source:** [`src/Lib/Shimura/IntegralModel/UniversalFamily.lean` L1097–1119](../../../../../../src/Lib/Shimura/IntegralModel/UniversalFamily.lean#L1097-L1119) · **File overview:** [UniversalFamily.lean](README.md)
 
 **Depends on:**
+- [`Variety.UniversalFamily`](11-Variety.UniversalFamily.md#frag-c3a3f954)
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`ThetaFamily.fibrePower`](12-instance-S-Scheme-F-Discrete-Over-S-HasLimit-F-and-3-more.md#frag-42acdaf4)
 - [`NonzeroTorsion`](../../HeckeTower/Model.lean/35-NonzeroTorsion-and-1-more.md#frag-6683433c) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
@@ -88,7 +90,7 @@ end New
 
 end
 ```
-<sub>`frag:eafb11f8` · L1097–1119 · uses [`ThetaFamily.fibrePower`](12-instance-S-Scheme-F-Discrete-Over-S-HasLimit-F-and-3-more.md#frag-42acdaf4), [`NonzeroTorsion`](../../HeckeTower/Model.lean/35-NonzeroTorsion-and-1-more.md#frag-6683433c), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744), [`Variety.UniversalFamily.datumPoint`](16-Variety.UniversalFamily.datumPoint.md#frag-937b6d04), [`abelianDim`](../../Uniformisation/AdelicFrames.lean/05-abelianDim.md#frag-30740bc4), [`New.IsDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-031506d2) +5 more</sub>
+<sub>`frag:eafb11f8` · L1097–1119 · uses [`Variety.UniversalFamily`](11-Variety.UniversalFamily.md#frag-c3a3f954), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`ThetaFamily.fibrePower`](12-instance-S-Scheme-F-Discrete-Over-S-HasLimit-F-and-3-more.md#frag-42acdaf4), [`NonzeroTorsion`](../../HeckeTower/Model.lean/35-NonzeroTorsion-and-1-more.md#frag-6683433c), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744), [`Variety.UniversalFamily.datumPoint`](16-Variety.UniversalFamily.datumPoint.md#frag-937b6d04) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

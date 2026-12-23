@@ -38,6 +38,9 @@ content_hash: 0906476618a8
 
 **Depends on:**
 - [`_root_.New.Floors.TraceOne.heisenbergElem`](02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b)
+- [`Shape.Form`, `Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`floorUnipotent`](../FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`mem_floorGroup`](../FloorGroups.lean/13-mem_floorGroup.md#frag-065e3ac3) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`eichlerMap`](../../../Adelic/Witt/WittTheorem.lean/32-eichlerMap.md#frag-49db2034) · `src/Lib/Adelic/Witt/WittTheorem.lean`
@@ -46,6 +49,8 @@ content_hash: 0906476618a8
 - [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
+- [`exists_mem_besselU_frameMatrix_eq_one_add_row`](../../Bessel/Basic.lean/06-exists_mem_besselU_frameMatrix_eq_one_add_row.md#frag-55133e82) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`exists_eq_mul_floorWeyl_mul_of_mem_intGL`](../BigCell.lean/10-exists_eq_mul_floorWeyl_mul_of_mem_intGL.md#frag-b3507e3c) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 - [`exists_heisenbergElem_mem_floorGroup`](10-exists_heisenbergElem_mem_floorGroup.md#frag-10a505c8)
 - [`exists_floorGroup_mul_floorUnipotent`](11-exists_floorGroup_mul_floorUnipotent.md#frag-bf3edb41)
 - [`exists_eq_heisenbergElem_of_mem`](16-exists_eq_heisenbergElem_of_mem.md#frag-94b6b905)
@@ -55,6 +60,7 @@ content_hash: 0906476618a8
 - [`lintegral_heisenbergMeasure_inv_depth_le`](../../../../New/Spanning/Frames/Depth.lean/26-lintegral_heisenbergMeasure_inv_depth_le.md#frag-a3bd82cc) · `src/New/Spanning/Frames/Depth.lean`
 - [`partialCorrelation_heisenbergElem_eq_integral`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/08-partialCorrelation_heisenbergElem_eq_integral.md#frag-092bb3b4) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 - [`parseval_heisenbergMeasure_le`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/11-parseval_heisenbergMeasure_le.md#frag-0a897108) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
+- [`New.besselU_dense`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/40-New.besselU_dense.md#frag-c7ebc1bb) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 <!-- /frag:links -->
 
 <a id="frag-5dc6d5af"></a>
@@ -73,7 +79,7 @@ transformation e*_a ↦ e*_a + v + (β − τh(v,v))e_a, and G_a is the group of
 basis vector of floor below a. -/
 lemma heisenbergElem_mem_floorUnipotent : heisenbergElem (T := T) a p ∈ floorUnipotent a := by
 ```
-<sub>`frag:5dc6d5af` · L113–118 · uses [`_root_.New.Floors.TraceOne.heisenbergElem`](02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b), [`floorUnipotent`](../FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9)</sub>
+<sub>`frag:5dc6d5af` · L113–118 · uses [`_root_.New.Floors.TraceOne.heisenbergElem`](02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`floorUnipotent`](../FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

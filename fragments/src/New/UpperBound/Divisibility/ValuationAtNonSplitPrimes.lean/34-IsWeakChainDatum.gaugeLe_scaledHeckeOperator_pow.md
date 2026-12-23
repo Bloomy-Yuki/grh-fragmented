@@ -38,6 +38,10 @@ content_hash: 57a27eb3b90d
 
 **Depends on:**
 - [`IsWeakChainDatum`](../../Objects/Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76) · `src/New/UpperBound/Objects/Columns.lean`
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`Translations`, `restrictedChain`, `translateDatum`, `chainCombination`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66) · `src/New/UpperBound/Objects/Columns.lean`
 - [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -47,7 +51,6 @@ content_hash: 57a27eb3b90d
 - [`GaugeLe`, `embValRing`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-cb2d7021) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`transferExponent`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-d18d58d7) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`liftLoss`](02-liftLoss.md#frag-141da442)
-- [`restrictedChain`, `translateDatum`, `Translations`, `chainCombination`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-e57b764e) · `src/New/UpperBound/Objects/Columns.lean`
 - [`IsMarked.scaledHeckeOperator`](../MarkedPrimes.lean/25-IsMarked.scaledHeckeOperator.md#frag-496f09f3) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d) · `src/New/UpperBound/Objects/Columns.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -62,6 +65,8 @@ content_hash: 57a27eb3b90d
 - [`GaugeLe.restrictToY`](../ChainValuation.lean/12-GaugeLe.restrictToY.md#frag-0a67f5ec) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
 - [`IsWeakChainDatum.gaugeLe_chain`](../ChainValuation.lean/09-IsWeakChainDatum.gaugeLe_chain.md#frag-40f9ab93) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
 - [`isLevel_levelX`](../../Objects/Columns.lean/34-isLevel_levelX-and-1-more.md#frag-2412cb7a) · `src/New/UpperBound/Objects/Columns.lean`
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`New.Kernel.raises`](../../Kernels/ThetaLiftGauge.lean/03-New.Kernel.raises.md#frag-c1093caf) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 
 **Used by:**
 - [`IsWeakChainDatum.gaugeLe_restrictedChain_of_isFullMark`](../LocalDivisibility.lean/08-IsWeakChainDatum.gaugeLe_restrictedChain_of_isFullMark.md#frag-9cfc2fbe) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
@@ -92,7 +97,7 @@ theorem IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow (H : IsWeakChainDatum �
     GaugeLe 1 (p ^ ∑ j ∈ range D.m, (#Λ * D.transferExponent p + liftLoss Λ j))
       (restrictedChain ϑ Ψ (((Λ.attach.toList.map hΛ.scaledHeckeOperator).prod ^ D.m) v)) := by
 ```
-<sub>`frag:760155fd` · L1031–1045 · uses [`IsWeakChainDatum`](../../Objects/Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsMarked`](../MarkedPrimes.lean/03-IsMarked.md#frag-2ab13cba), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`integralSourceForms`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-79dcc2fb), [`GaugeLe`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-cb2d7021) +4 more</sub>
+<sub>`frag:760155fd` · L1031–1045 · uses [`IsWeakChainDatum`](../../Objects/Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -152,7 +157,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Data
 ```
-<sub>`frag:c9edef1e` · L1047–1086 · uses [`embValRing`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`IsMarked.scaledHeckeOperator`](../MarkedPrimes.lean/25-IsMarked.scaledHeckeOperator.md#frag-496f09f3), [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) +16 more</sub>
+<sub>`frag:c9edef1e` · L1047–1086 · uses [`embValRing`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsMarked.scaledHeckeOperator`](../MarkedPrimes.lean/25-IsMarked.scaledHeckeOperator.md#frag-496f09f3), [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +21 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

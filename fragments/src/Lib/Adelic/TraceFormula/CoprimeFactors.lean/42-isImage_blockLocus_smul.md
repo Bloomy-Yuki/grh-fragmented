@@ -37,6 +37,7 @@ content_hash: 189d94ec60fc
 
 **Depends on:**
 - [`LocField`, `LocInt`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`blockDiagonalGroup`](02-blockDiagonalGroup.md#frag-126e28ca)
 - [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`Gf`, `localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -44,6 +45,7 @@ content_hash: 189d94ec60fc
 - [`iwasawaSet`](07-iwasawaSet.md#frag-56eff167)
 - [`isIdempotentElem_coordProjector`](../TestFunction.lean/11-isIdempotentElem_coordProjector.md#frag-f2a443e9) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsImage`](../FibreIntegral.lean/23-fibreIntegral-and-1-more.md#frag-e4e8452a) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
 - [`atSplitContinuous`](29-atSplitContinuous.md#frag-7dea351b)
 - [`blockLocus`](34-blockLocus.md#frag-727b2b11)
@@ -77,7 +79,7 @@ lemma isImage_blockLocus_smul {T : Finset n} {P p : (LocField w)[X]}
     IsImage (atSplitContinuous hw) ν (blockLocus n P p (coordProjector T)) Ψ
       ((ν.real ((localIntGL n w).subgroupOf (blockDiagonalGroup (coordProjector T))) : ℂ) • φ) := by
 ```
-<sub>`frag:027a6a69` · L678–689 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`blockDiagonalGroup`](02-blockDiagonalGroup.md#frag-126e28ca), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`iwasawaSet`](07-iwasawaSet.md#frag-56eff167), [`isIdempotentElem_coordProjector`](../TestFunction.lean/11-isIdempotentElem_coordProjector.md#frag-f2a443e9), [`LocInt`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8) +5 more</sub>
+<sub>`frag:027a6a69` · L678–689 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`blockDiagonalGroup`](02-blockDiagonalGroup.md#frag-126e28ca), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`iwasawaSet`](07-iwasawaSet.md#frag-56eff167), [`isIdempotentElem_coordProjector`](../TestFunction.lean/11-isIdempotentElem_coordProjector.md#frag-f2a443e9) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +110,7 @@ TODO(agent): one line saying what this block is.
   simp only [atSplitContinuous_apply, hΨ _ h_mem.2]
   simp [Set.indicator_apply, mul_assoc]
 ```
-<sub>`frag:a7331e64` · L691–701 · uses [`integral_indicator_iwasawaSet_mul`](41-integral_indicator_iwasawaSet_mul.md#frag-c09432ff), [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`blockLocus`](34-blockLocus.md#frag-727b2b11), [`conj_mem_blockLocus_iff`](36-conj_mem_blockLocus_iff.md#frag-43acfb9a), [`atSplitContinuous_apply`](30-atSplitContinuous_apply.md#frag-5066b233)</sub>
+<sub>`frag:a7331e64` · L691–701 · uses [`integral_indicator_iwasawaSet_mul`](41-integral_indicator_iwasawaSet_mul.md#frag-c09432ff), [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`blockLocus`](34-blockLocus.md#frag-727b2b11), [`conj_mem_blockLocus_iff`](36-conj_mem_blockLocus_iff.md#frag-43acfb9a), [`atSplitContinuous_apply`](30-atSplitContinuous_apply.md#frag-5066b233)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

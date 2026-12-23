@@ -39,6 +39,8 @@ content_hash: b309d52aa4e8
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`selfDualChar`](../Setup.lean/06-selfDualChar.md#frag-407075bb) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`forall_selfDualChar_mul_eq_one_iff`](32-forall_selfDualChar_mul_eq_one_iff.md#frag-2bdcdac0)
 
 **Used by:**
@@ -58,7 +60,7 @@ content_hash: b309d52aa4e8
 lemma selfDualChar_eq_one_of_mem (x : 𝔸f E) (hx : x ∈ Ô E) : S.selfDualChar x = 1 := by
   simpa using (S.forall_selfDualChar_mul_eq_one_iff x).2 hx 1
 ```
-<sub>`frag:7f648615` · L652–653 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`selfDualChar`](../Setup.lean/06-selfDualChar.md#frag-407075bb), [`forall_selfDualChar_mul_eq_one_iff`](32-forall_selfDualChar_mul_eq_one_iff.md#frag-2bdcdac0)</sub>
+<sub>`frag:7f648615` · L652–653 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`selfDualChar`](../Setup.lean/06-selfDualChar.md#frag-407075bb), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`forall_selfDualChar_mul_eq_one_iff`](32-forall_selfDualChar_mul_eq_one_iff.md#frag-2bdcdac0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

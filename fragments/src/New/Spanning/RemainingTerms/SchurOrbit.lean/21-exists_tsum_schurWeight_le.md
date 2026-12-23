@@ -36,7 +36,9 @@ content_hash: 1ed97e0b8939
 **Source:** [`src/New/Spanning/RemainingTerms/SchurOrbit.lean` L611–669](../../../../../../src/New/Spanning/RemainingTerms/SchurOrbit.lean#L611-L669) · **File overview:** [SchurOrbit.lean](README.md)
 
 **Depends on:**
-- [`G`, `frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`G`, `Classes`, `ResidueGL`, `frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`classUnipotent₀`, `termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`IsLatticeTranslate`](11-IsLatticeTranslate.md#frag-66dcee70)
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -62,6 +64,7 @@ content_hash: 1ed97e0b8939
 - [`mem_columnLattice`](../ColumnLattice.lean/07-mem_columnLattice.md#frag-dbd91f4d) · `src/New/Spanning/RemainingTerms/ColumnLattice.lean`
 - [`conjColumnsAtInfinity_injective`](../ColumnLattice.lean/03-conjColumnsAtInfinity_apply-and-1-more.md#frag-e368aebb) · `src/New/Spanning/RemainingTerms/ColumnLattice.lean`
 - [`tsum_schurWeight_fibre_le`](19-tsum_schurWeight_fibre_le.md#frag-9580c1ea)
+- [`NormOnePairOccursFrom.besselU_mul`](../../Unfolding/Link.lean/09-NormOnePairOccursFrom.besselU_mul.md#frag-e2e47c48) · `src/New/Spanning/Unfolding/Link.lean`
 
 **Used by:**
 - [`tsum_schurIntegral_le`](27-tsum_schurIntegral_le.md#frag-38b6b3bb)
@@ -98,7 +101,7 @@ lemma exists_tsum_schurWeight_le {B : Set (S.G E)}
         ∑' p : B, S.schurWeight c' p (min 𝔰.ϱ j) (u * S.eichlerShift j x * y) ≤
           .ofReal S.tailScale * ∑' w : S.columnLattice (Fin (min 𝔰.ϱ j)) c, φ (w +ᵥ x) := by
 ```
-<sub>`frag:e2c6aa3c` · L611–631 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`IsLatticeTranslate`](11-IsLatticeTranslate.md#frag-66dcee70), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`boxedPoints`](../Box.lean/08-boxedPoints.md#frag-794c8159), [`kernelBound`](10-initialIsotropicIndex-and-3-more.md#frag-07424f15) +4 more</sub>
+<sub>`frag:e2c6aa3c` · L611–631 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`IsLatticeTranslate`](11-IsLatticeTranslate.md#frag-66dcee70), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -155,7 +158,7 @@ TODO(agent): one line saying what this block is.
   subst hq
   exact Finset.prod_le_prod fun v _ ↦ h_ratio hp v
 ```
-<sub>`frag:21977a22` · L633–669 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`frameProducts_eq_of_mem_doubleCoset`](03-frameProducts_eq_of_mem_doubleCoset.md#frag-13bb2860), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`NormOnePairOccursFrom`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`HasCellRank.of_mem_doubleCoset`](02-HasCellRank.of_mem_doubleCoset.md#frag-042f6cc6), [`HasCellRank.exists_majorant_lintegral_le_kernelBound`](20-HasCellRank.exists_majorant_lintegral_le_kernelBound.md#frag-d852ef60) +14 more</sub>
+<sub>`frag:21977a22` · L633–669 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`frameProducts_eq_of_mem_doubleCoset`](03-frameProducts_eq_of_mem_doubleCoset.md#frag-13bb2860), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`NormOnePairOccursFrom`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

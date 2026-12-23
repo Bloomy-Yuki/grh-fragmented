@@ -41,6 +41,8 @@ content_hash: 343aebc3df24
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`submoduleIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-0cc942e2) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`ideleM`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8d2c778d) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`ideleM_mem`](../../Unfolding/BesselLevelStructure.lean/31-ideleM_val-and-1-more.md#frag-d915d709) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 
 **Used by:**
@@ -69,7 +71,7 @@ lemma submoduleIndex_ideleM_smul_eq {L L' : Submodule (Ô E) (n → 𝔸f E)}
     (h_index : submoduleIndex L' L ≠ 0) (h_le : L' ≤ L) :
     submoduleIndex (S.ideleM • L) L = submoduleIndex (S.ideleM • L') L' := by
 ```
-<sub>`frag:a3632cca` · L577–588 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`submoduleIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-0cc942e2), [`ideleM`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8d2c778d)</sub>
+<sub>`frag:a3632cca` · L577–588 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`submoduleIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-0cc942e2), [`ideleM`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8d2c778d), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +106,7 @@ TODO(agent): one line saying what this block is.
     _ = submoduleIndex (S.ideleM • L') L' * submoduleIndex L' L :=
       (AddSubgroup.relIndex_mul_relIndex _ _ _ (h_smul_le L') h_le).symm
 ```
-<sub>`frag:7c5f7a19` · L590–604 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ideleM`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8d2c778d), [`ideleM_mem`](../../Unfolding/BesselLevelStructure.lean/31-ideleM_val-and-1-more.md#frag-d915d709), [`submoduleIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-0cc942e2)</sub>
+<sub>`frag:7c5f7a19` · L590–604 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ideleM`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8d2c778d), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ideleM_mem`](../../Unfolding/BesselLevelStructure.lean/31-ideleM_val-and-1-more.md#frag-d915d709), [`submoduleIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-0cc942e2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

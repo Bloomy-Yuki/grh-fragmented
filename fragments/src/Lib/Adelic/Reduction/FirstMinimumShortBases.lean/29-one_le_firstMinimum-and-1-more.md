@@ -37,6 +37,7 @@ content_hash: 2d870742b3ba
 
 **Depends on:**
 - [`firstMinimum`](08-archCoords-and-4-more.md#frag-1192dd31)
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`le_firstMinimum_iff`](16-le_firstMinimum_iff.md#frag-e12e248b)
 - [`form_eq_zero_of_norm_mul_lt_one`](27-form_eq_zero_of_norm_mul_lt_one.md#frag-4ac16234)
 - [`eq_zero_of_isotropic_of_definite`](28-eq_zero_of_isotropic_of_definite.md#frag-6e44d03a)
@@ -74,7 +75,7 @@ lemma one_le_firstMinimum (h_definite : ∀ i j : n, s i = s j) : 1 ≤ V.firstM
     ((mul_le_of_le_one_right (norm_nonneg _) h_short.le).trans_lt h_short)
   exact hy_ne (eq_zero_of_isotropic_of_definite h_definite y h_iso)
 ```
-<sub>`frag:b0c68cf0` · L640–649 · uses [`firstMinimum`](08-archCoords-and-4-more.md#frag-1192dd31), [`le_firstMinimum_iff`](16-le_firstMinimum_iff.md#frag-e12e248b), [`form_eq_zero_of_norm_mul_lt_one`](27-form_eq_zero_of_norm_mul_lt_one.md#frag-4ac16234), [`eq_zero_of_isotropic_of_definite`](28-eq_zero_of_isotropic_of_definite.md#frag-6e44d03a)</sub>
+<sub>`frag:b0c68cf0` · L640–649 · uses [`firstMinimum`](08-archCoords-and-4-more.md#frag-1192dd31), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`le_firstMinimum_iff`](16-le_firstMinimum_iff.md#frag-e12e248b), [`form_eq_zero_of_norm_mul_lt_one`](27-form_eq_zero_of_norm_mul_lt_one.md#frag-4ac16234), [`eq_zero_of_isotropic_of_definite`](28-eq_zero_of_isotropic_of_definite.md#frag-6e44d03a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +104,7 @@ lemma firstMinimum_move_eq_one (h_definite : ∀ i j : n, s i = s j) (g : G E s)
     (V.move g).firstMinimum = 1 :=
   le_antisymm firstMinimum_le_one (one_le_firstMinimum h_definite)
 ```
-<sub>`frag:50666ecc` · L652–660 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`firstMinimum_le_one`](17-firstMinimum_le-and-1-more.md#frag-293ad75e), [`one_le_firstMinimum`](#frag-b0c68cf0)</sub>
+<sub>`frag:50666ecc` · L652–660 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`firstMinimum_le_one`](17-firstMinimum_le-and-1-more.md#frag-293ad75e), [`one_le_firstMinimum`](#frag-b0c68cf0), [`firstMinimum`](08-archCoords-and-4-more.md#frag-1192dd31)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

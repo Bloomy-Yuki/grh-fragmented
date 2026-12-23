@@ -37,11 +37,15 @@ content_hash: b5819c2cb45f
 
 **Depends on:**
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`lAdelic`, `kAdelic`, `iAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0)
 - [`conjTranspose_kCoord`, `conjTranspose_lCoord`, `conjTranspose_iCoord`](24-conjTranspose_kCoord-and-2-more.md#frag-58c823d2)
 
 **Used by:**
+- [`lineLevi_inv_mul_kAdelic_mul_levi`](../../../SiegelWeil/Tower/LineTerms.lean/04-lineLevi_inv_mul_kAdelic_mul_levi.md#frag-e42e869b) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
+- [`lineLevi_inv_mul_lAdelic_mul_levi`](../../../SiegelWeil/Tower/LineTerms.lean/05-lineLevi_inv_mul_lAdelic_mul_levi.md#frag-bdd4bf0f) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`beta_eq_coords`](../RealTheta.lean/14-beta_eq_coords.md#frag-6b774123) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 <!-- /frag:links -->
 
@@ -64,7 +68,7 @@ lemma conjTranspose_coord :
     D.iCoordᴴ = stdForm E s * D.iAdelic * stdForm E s₀ :=
   ⟨D.conjTranspose_kCoord, D.conjTranspose_lCoord, D.conjTranspose_iCoord⟩
 ```
-<sub>`frag:8755c397` · L525–533 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`conjTranspose_kCoord`](24-conjTranspose_kCoord-and-2-more.md#frag-58c823d2), [`conjTranspose_lCoord`](24-conjTranspose_kCoord-and-2-more.md#frag-c5873e74), [`conjTranspose_iCoord`](24-conjTranspose_kCoord-and-2-more.md#frag-7cf303ef)</sub>
+<sub>`frag:8755c397` · L525–533 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`conjTranspose_kCoord`](24-conjTranspose_kCoord-and-2-more.md#frag-58c823d2) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

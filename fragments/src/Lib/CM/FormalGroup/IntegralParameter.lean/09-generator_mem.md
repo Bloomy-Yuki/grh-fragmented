@@ -39,7 +39,10 @@ content_hash: f1915b3bed8e
 - [`IsSeriesGenerator`](03-IsSeriesGenerator.md#frag-a872063f)
 - [`seriesToCp_eq_map`](02-seriesToCp_eq_map-and-3-more.md#frag-5f3c9b5d)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`isUnit_coeff_primeNorm_of_rescale_formalParam_eq`](../FormalParameter.lean/07-isUnit_coeff_primeNorm_of_rescale_formalParam_eq.md#frag-af86985f) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
+- [`exists_rescale_piPrime_formalParam_eq`](../FormalParameter.lean/08-exists_rescale_piPrime_formalParam_eq.md#frag-0d2b0089) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
+- [`derivative_mem_integralSeriesRing`](19-derivative_mem_integralSeriesRing.md#frag-96c265b5)
 <!-- /frag:links -->
 
 <a id="frag-82e982a5"></a>

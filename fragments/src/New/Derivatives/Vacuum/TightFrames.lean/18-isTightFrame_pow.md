@@ -37,6 +37,7 @@ content_hash: d51bce29e30f
 
 **Depends on:**
 - [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
 - [`finiteImage_coe_mem`, `eq_of_phi_eq_of_isPrimitiveRoot`](17-finiteImage_coe_mem-and-1-more.md#frag-32919ead)
@@ -64,7 +65,7 @@ frame of length `q₁` with all multiplicities `1`. -/
 lemma isTightFrame_pow {z : P.E s} (hz : IsPrimitiveRoot z (P.q₁ s)) :
     IsTightFrame (fun i : Fin (P.q₁ s) ↦ z ^ i.val) 1 (P.q₁ s) := by
 ```
-<sub>`frag:e649eddc` · L417–421 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7)</sub>
+<sub>`frag:e649eddc` · L417–421 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ TODO(agent): one line saying what this block is.
     rw [geom_sum_eq h_ne_one]
     simp [mul_pow, (h_prim σ).pow_eq_one, (h_prim τ).pow_eq_one]
 ```
-<sub>`frag:e28ce9a3` · L423–434 · uses [`finiteImage_coe_mem`](17-finiteImage_coe_mem-and-1-more.md#frag-32919ead), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`eq_of_phi_eq_of_isPrimitiveRoot`](17-finiteImage_coe_mem-and-1-more.md#frag-e86c7d51)</sub>
+<sub>`frag:e28ce9a3` · L423–434 · uses [`finiteImage_coe_mem`](17-finiteImage_coe_mem-and-1-more.md#frag-32919ead), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`eq_of_phi_eq_of_isPrimitiveRoot`](17-finiteImage_coe_mem-and-1-more.md#frag-e86c7d51)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

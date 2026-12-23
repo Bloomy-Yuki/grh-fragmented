@@ -37,6 +37,8 @@ content_hash: d769ee3b1b78
 
 **Depends on:**
 - [`liftResidue`](39-liftResidue.md#frag-5c7cc126)
+- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf.supportedOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`exists_reduceFamily_eq`](26-exists_reduceFamily_eq.md#frag-af551788)
 - [`stdLevel.reduceFamily`](18-IsConjApart-and-2-more.md#frag-8e17e3c1)
@@ -70,7 +72,7 @@ TODO(agent): one line saying what this block is.
 lemma liftResidue_mem_supportedOn : (liftResidue s).val ∈ Gf.supportedOn n (Set.range w) :=
   (exists_reduceFamily_eq s).choose_spec.1
 ```
-<sub>`frag:4e4a2114` · L567–568 · uses [`liftResidue`](39-liftResidue.md#frag-5c7cc126), [`Gf.supportedOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`exists_reduceFamily_eq`](26-exists_reduceFamily_eq.md#frag-af551788)</sub>
+<sub>`frag:4e4a2114` · L567–568 · uses [`liftResidue`](39-liftResidue.md#frag-5c7cc126), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.supportedOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`exists_reduceFamily_eq`](26-exists_reduceFamily_eq.md#frag-af551788)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +95,7 @@ TODO(agent): one line saying what this block is.
 lemma reduceFamily_liftResidue : stdLevel.reduceFamily w (liftResidue s) = s :=
   (exists_reduceFamily_eq s).choose_spec.2
 ```
-<sub>`frag:07e7ac40` · L571–573 · uses [`stdLevel.reduceFamily`](18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`liftResidue`](39-liftResidue.md#frag-5c7cc126), [`exists_reduceFamily_eq`](26-exists_reduceFamily_eq.md#frag-af551788)</sub>
+<sub>`frag:07e7ac40` · L571–573 · uses [`stdLevel.reduceFamily`](18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`liftResidue`](39-liftResidue.md#frag-5c7cc126), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`exists_reduceFamily_eq`](26-exists_reduceFamily_eq.md#frag-af551788)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

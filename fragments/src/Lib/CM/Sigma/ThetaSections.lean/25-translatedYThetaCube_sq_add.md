@@ -38,6 +38,7 @@ content_hash: 0e28b6ebc2e7
 
 **Depends on:**
 - [`translatedYThetaCube`, `θ`](../Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`sigma_sq_eq_translatedX_mul_theta_sq`](21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8)
 - [`translatedYThetaCube_eq_translatedY_mul_theta_cube`](23-translatedYThetaCube_eq_translatedY_mul_theta_cube.md#frag-46ecd1a7)
 - [`weierstrass_equation`](15-weierstrass_equation.md#frag-8139a0b5)
@@ -63,7 +64,7 @@ lemma translatedYThetaCube_sq_add (z : ℂ) :
     C.translatedYThetaCube z ^ 2 + C.a₁ * C.σ z ^ 2 * C.θ z * C.translatedYThetaCube z =
       C.σ z ^ 6 + C.σ z ^ 2 * C.θ z ^ 4 := by
 ```
-<sub>`frag:dcc7f947` · L444–448 · uses [`translatedYThetaCube`](../Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
+<sub>`frag:dcc7f947` · L444–448 · uses [`translatedYThetaCube`](../Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +91,7 @@ TODO(agent): one line saying what this block is.
     C.translatedYThetaCube_eq_translatedY_mul_theta_cube hz]
   linear_combination C.θ z ^ 6 * C.weierstrass_equation hz
 ```
-<sub>`frag:4901fe61` · L450–456 · uses [`translatedYThetaCube`](../Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3), [`sigma_sq_eq_translatedX_mul_theta_sq`](21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8), [`translatedYThetaCube_eq_translatedY_mul_theta_cube`](23-translatedYThetaCube_eq_translatedY_mul_theta_cube.md#frag-46ecd1a7), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`weierstrass_equation`](15-weierstrass_equation.md#frag-8139a0b5)</sub>
+<sub>`frag:4901fe61` · L450–456 · uses [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`translatedYThetaCube`](../Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3), [`sigma_sq_eq_translatedX_mul_theta_sq`](21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8), [`translatedYThetaCube_eq_translatedY_mul_theta_cube`](23-translatedYThetaCube_eq_translatedY_mul_theta_cube.md#frag-46ecd1a7), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`weierstrass_equation`](15-weierstrass_equation.md#frag-8139a0b5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

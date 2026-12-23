@@ -37,6 +37,7 @@ content_hash: 313fb6fca4d2
 **Source:** [`src/New/UpperBound/Divisibility/HeckeEdges.lean` L164–198](../../../../../../src/New/UpperBound/Divisibility/HeckeEdges.lean#L164-L198) · **File overview:** [HeckeEdges.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`valuationRingAt`, `localGL`](02-valuationRingAt-and-1-more.md#frag-8635c19f)
 - [`blockScaling`](07-blockScaling.md#frag-6481b863)
 - [`latticeGL`](05-latticeGL.md#frag-31436f5f)
@@ -73,7 +74,7 @@ lemma conj_blockScaling_mem_localIntGL_iff (q : n ≃ Fin k) (hp : l.valuation E
     localGL l ((blockScaling E q p r)⁻¹ * latticeGL q l β * blockScaling E q p r) ∈ localIntGL n l ↔
       β ∈ parahoric (valuationRingAt l) (twoBlock k r) := by
 ```
-<sub>`frag:034a5861` · L164–171 · uses [`valuationRingAt`](02-valuationRingAt-and-1-more.md#frag-8635c19f), [`localGL`](02-valuationRingAt-and-1-more.md#frag-0a431e22), [`blockScaling`](07-blockScaling.md#frag-6481b863), [`latticeGL`](05-latticeGL.md#frag-31436f5f), [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`parahoric`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-c22cb543), [`twoBlock`](../../ElementaryDivisors/TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3)</sub>
+<sub>`frag:034a5861` · L164–171 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`valuationRingAt`](02-valuationRingAt-and-1-more.md#frag-8635c19f), [`localGL`](02-valuationRingAt-and-1-more.md#frag-0a431e22), [`blockScaling`](07-blockScaling.md#frag-6481b863), [`latticeGL`](05-latticeGL.md#frag-31436f5f), [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`parahoric`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-c22cb543), [`twoBlock`](../../ElementaryDivisors/TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +120,7 @@ TODO(agent): one line saying what this block is.
   have h_inv : (d⁻¹ * latticeGL q l β * d)⁻¹ = d⁻¹ * latticeGL q l β⁻¹ * d := by simp [mul_assoc]
   rw [localGL_mem_localIntGL_iff, mem_intGL, h_inv, h_entries, h_entries, inv_mem_iff, and_self]
 ```
-<sub>`frag:ad381a21` · L173–198 · uses [`blockScaling`](07-blockScaling.md#frag-6481b863), [`valuationRingAt`](02-valuationRingAt-and-1-more.md#frag-8635c19f), [`latticeGL`](05-latticeGL.md#frag-31436f5f), [`parahoric`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-c22cb543), [`twoBlock`](../../ElementaryDivisors/TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3), [`mem_parahoric_twoBlock_iff`](10-mem_parahoric_twoBlock_iff.md#frag-4fcbc914), [`coe_blockScaling`](08-coe_blockScaling-and-1-more.md#frag-37172b5f), [`coe_blockScaling_inv`](08-coe_blockScaling-and-1-more.md#frag-44deb15b) +3 more</sub>
+<sub>`frag:ad381a21` · L173–198 · uses [`blockScaling`](07-blockScaling.md#frag-6481b863), [`valuationRingAt`](02-valuationRingAt-and-1-more.md#frag-8635c19f), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`latticeGL`](05-latticeGL.md#frag-31436f5f), [`parahoric`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-c22cb543), [`twoBlock`](../../ElementaryDivisors/TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3), [`mem_parahoric_twoBlock_iff`](10-mem_parahoric_twoBlock_iff.md#frag-4fcbc914), [`coe_blockScaling`](08-coe_blockScaling-and-1-more.md#frag-37172b5f) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

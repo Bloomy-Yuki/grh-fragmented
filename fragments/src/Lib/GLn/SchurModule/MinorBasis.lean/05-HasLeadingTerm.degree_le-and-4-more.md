@@ -45,7 +45,11 @@ content_hash: 468bff7b384e
 - [`columnOrder`](02-columnOrder.md#frag-6cf4e744)
 
 **Used by:**
+- [`HasLeadingTerm.sum`](06-HasLeadingTerm.sum.md#frag-f397a0b0)
+- [`HasLeadingTerm.rowExpansion_combination`](22-HasLeadingTerm.rowExpansion_combination.md#frag-983fb998)
+- [`nabla_le_span_of_hasLeadingTerm`](24-nabla_le_span_of_hasLeadingTerm.md#frag-48d56741)
 - [`HasLeadingTerm.leadingCoeff_mem_nabla`](20-HasLeadingTerm.leadingCoeff_mem_nabla.md#frag-324e3d3b)
+- [`linearIndependent_of_hasLeadingTerm`](23-linearIndependent_of_hasLeadingTerm.md#frag-d97322d1)
 - [`HasLeadingTerm.finsuppProd_pow`](07-HasLeadingTerm.finsuppProd_pow.md#frag-b7fcc9d6)
 <!-- /frag:links -->
 

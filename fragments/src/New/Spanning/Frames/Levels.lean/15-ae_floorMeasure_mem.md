@@ -37,7 +37,10 @@ content_hash: 389ff500208d
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357)
+- [`PlaceData`](02-PlaceData.md#frag-bd9f0c39)
 - [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`ae_mem_floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/45-ae_mem_floorUnipotent.md#frag-a04fbe5b) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`Place.weylLaw`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/26-Place.weylLaw.md#frag-d806b5d4) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
@@ -80,7 +83,7 @@ TODO(agent): one line saying what this block is.
 G^(l) = `floorGroup l`: almost every `x` lies in `floorGroup l`. -/
 lemma ae_floorMeasure_mem : ∀ᵐ x : T.G ∂F.floorMeasure l, x ∈ floorGroup l := by
 ```
-<sub>`frag:ceee2fc9` · L515–517 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357)</sub>
+<sub>`frag:ceee2fc9` · L515–517 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357), [`PlaceData`](02-PlaceData.md#frag-bd9f0c39)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +115,7 @@ TODO(agent): one line saying what this block is.
   case case3 h_floor => simp [ae_measureH_mem_besselH, h_floor]
   case case4 => simp
 ```
-<sub>`frag:f663dbf5` · L519–530 · uses [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0), [`ae_mem_floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/45-ae_mem_floorUnipotent.md#frag-a04fbe5b), [`Place.weylLaw`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/26-Place.weylLaw.md#frag-d806b5d4), [`measurable_floorWeyl`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/42-measurable_floorWeyl.md#frag-8e643f6f), [`measurableSet_floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/38-measurableSet_floorGroup-and-2-more.md#frag-464b56f5), [`ae_mem_mconv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/50-ae_mem_mconv.md#frag-9d53a671) +2 more</sub>
+<sub>`frag:f663dbf5` · L519–530 · uses [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0), [`ae_mem_floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/45-ae_mem_floorUnipotent.md#frag-a04fbe5b), [`Place.weylLaw`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/26-Place.weylLaw.md#frag-d806b5d4), [`measurable_floorWeyl`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/42-measurable_floorWeyl.md#frag-8e643f6f) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -42,12 +42,13 @@ content_hash: 39c490bb163d
 - [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`valRingBelow`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`IsLocalGalois`](../GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`isAddTorsion`](../../../General/Groups/ProfiniteCharacters.lean/02-Continuous.of_isOpen_ker-and-4-more.md#frag-aa5f0c75) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
 - [`valuation_residueCard_lt_one`](13-valuation_residueCard_lt_one.md#frag-472a1eb7)
 - [`cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`IsFrob.pow`](../GaloisDefs.lean/10-isFrob_one_one-and-1-more.md#frag-d112f4a4) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`exists_extend`](../../../General/Groups/ProfiniteCharacters.lean/06-exists_extend-and-1-more.md#frag-50a7e4cb) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
-- [`cyclotomicCharMod_eq_one_of_mem_inertiaGroup`](../DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-592c6727) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
+- [`cyclotomicCharMod_eq_one_of_mem_inertiaGroup`, `IsFrob.mem_ker_cyclotomicCharMod_iff`](../DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-592c6727) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`New.IsLocalGalois.denseRange_frob_pow_mul_inertia`](05-New.IsLocalGalois.exists_isFrob-and-2-more.md#frag-77024c6a)
 
 **Used by:**
@@ -135,7 +136,7 @@ end UnramifiedCharacters
 
 end New
 ```
-<sub>`frag:b6e2e02a` · L695–738 · uses [`valRingBelow`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1), [`residueCard`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-6e90084f), [`isAddTorsion`](../../../General/Groups/ProfiniteCharacters.lean/02-Continuous.of_isOpen_ker-and-4-more.md#frag-aa5f0c75), [`valuation_residueCard_lt_one`](13-valuation_residueCard_lt_one.md#frag-472a1eb7), [`cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`IsFrob.pow`](../GaloisDefs.lean/10-isFrob_one_one-and-1-more.md#frag-d112f4a4), [`QZ`](../../GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`exists_extend`](../../../General/Groups/ProfiniteCharacters.lean/06-exists_extend-and-1-more.md#frag-50a7e4cb) +4 more</sub>
+<sub>`frag:b6e2e02a` · L695–738 · uses [`valRingBelow`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1), [`IsLocalGalois`](../GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542), [`residueCard`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-6e90084f), [`isAddTorsion`](../../../General/Groups/ProfiniteCharacters.lean/02-Continuous.of_isOpen_ker-and-4-more.md#frag-aa5f0c75), [`valuation_residueCard_lt_one`](13-valuation_residueCard_lt_one.md#frag-472a1eb7), [`cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`IsFrob.pow`](../GaloisDefs.lean/10-isFrob_one_one-and-1-more.md#frag-d112f4a4), [`QZ`](../../GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

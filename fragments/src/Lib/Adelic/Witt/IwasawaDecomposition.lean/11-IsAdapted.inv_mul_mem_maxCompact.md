@@ -51,6 +51,7 @@ content_hash: 0b1221510684
 - [`star_mem_Ô`](../../Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`evalInf`](../../Unitary/Defs.lean/03-evalInf.md#frag-1c345c59) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`New.mem_maxCompact_iff_isOrthoIntegral_adeleMatrix`](04-New.mem_maxCompact_iff_isOrthoIntegral_adeleMatrix.md#frag-dd0d52dc)
+- [`G.adeleMatrix`](../../Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -116,7 +117,7 @@ the finite places. Then `g⁻¹ * g'` lies in the maximal compact subgroup K_∞
 lemma IsAdapted.inv_mul_mem_maxCompact {g g' : G E s} {t : GL p (𝔸 E)} (hg : H.IsAdapted g t)
     (hg' : H.IsAdapted g' t) : g⁻¹ * g' ∈ maxCompact E s := by
 ```
-<sub>`frag:cb6c8185` · L338–345 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`IsAdapted`](../../../Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`New.maxCompact`](02-New.maxCompact.md#frag-11addb37)</sub>
+<sub>`frag:cb6c8185` · L338–345 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`IsAdapted`](../../../Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`New.maxCompact`](02-New.maxCompact.md#frag-11addb37)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -164,7 +165,7 @@ TODO(agent): one line saying what this block is.
   rw [mem_maxCompact_iff_isOrthoIntegral_adeleMatrix, h_mat]
   exact IsOrthoIntegral.mul hg h_L
 ```
-<sub>`frag:8ed051be` · L347–374 · uses [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`frameAt`](../../../Weil/MixedModel/IsotropicSplitting.lean/50-frameAt.md#frag-769a164e), [`stdForm`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`gram_frameAt`](../../../Weil/MixedModel/IsotropicSplitting.lean/51-gram_frameAt.md#frag-f65e4734), [`stdForm_mul_self`](../../Unitary/GramMatrix.lean/02-stdForm_mul_self-and-2-more.md#frag-3c0bd495), [`G.adeleMatrix_mul`](../../Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949), [`star_mem_Ô`](../../Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2), [`evalInf`](../../Unitary/Defs.lean/03-evalInf.md#frag-1c345c59) +1 more</sub>
+<sub>`frag:8ed051be` · L347–374 · uses [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`frameAt`](../../../Weil/MixedModel/IsotropicSplitting.lean/50-frameAt.md#frag-769a164e), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdForm`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`gram_frameAt`](../../../Weil/MixedModel/IsotropicSplitting.lean/51-gram_frameAt.md#frag-f65e4734), [`stdForm_mul_self`](../../Unitary/GramMatrix.lean/02-stdForm_mul_self-and-2-more.md#frag-3c0bd495), [`G.adeleMatrix_mul`](../../Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

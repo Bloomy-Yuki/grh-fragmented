@@ -38,6 +38,8 @@ content_hash: 0c5006a7b95b
 **Depends on:**
 - [`IsDualPairing`](../../../../Lib/GLn/Dual.lean/39-IsDualPairing.md#frag-0b349f83) · `src/Lib/GLn/Dual.lean`
 - [`columnsY`, `lastEntry`](../../../UpperBound/Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d) · `src/New/UpperBound/Objects/Weights.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`lastPathColumns`, `lastPathDetExp`](../LastPath.lean/12-lastPathColumns-and-1-more.md#frag-95648e61) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`paramY`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-52b6087d) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`dualPairing`](13-DualVector-and-1-more.md#frag-daeda20d)
@@ -68,7 +70,7 @@ lemma isDualPairing_dualPairing : IsDualPairing D.columnsY (D.lastPathColumns fa
   (exists_isDualPairing_of_isHCParam D.isHCParam_paramY
     (D.isHCParam_lastPathColumns false zero_le)).choose_spec
 ```
-<sub>`frag:856d8fb8` · L464–470 · uses [`IsDualPairing`](../../../../Lib/GLn/Dual.lean/39-IsDualPairing.md#frag-0b349f83), [`columnsY`](../../../UpperBound/Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d), [`lastPathColumns`](../LastPath.lean/12-lastPathColumns-and-1-more.md#frag-95648e61), [`lastEntry`](../../../UpperBound/Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d), [`lastPathDetExp`](../LastPath.lean/12-lastPathColumns-and-1-more.md#frag-890fe484), [`paramY`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-52b6087d), [`dualPairing`](13-DualVector-and-1-more.md#frag-daeda20d), [`exists_isDualPairing_of_isHCParam`](../../../../Lib/GLn/Dual.lean/41-exists_isDualPairing_of_isHCParam.md#frag-c73ab962) +2 more</sub>
+<sub>`frag:856d8fb8` · L464–470 · uses [`IsDualPairing`](../../../../Lib/GLn/Dual.lean/39-IsDualPairing.md#frag-0b349f83), [`columnsY`](../../../UpperBound/Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`lastPathColumns`](../LastPath.lean/12-lastPathColumns-and-1-more.md#frag-95648e61), [`lastEntry`](../../../UpperBound/Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d), [`lastPathDetExp`](../LastPath.lean/12-lastPathColumns-and-1-more.md#frag-890fe484), [`paramY`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-52b6087d) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

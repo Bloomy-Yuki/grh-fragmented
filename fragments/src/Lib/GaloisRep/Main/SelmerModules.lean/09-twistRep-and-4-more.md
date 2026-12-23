@@ -111,7 +111,8 @@ content_hash: 4ec730adbe99
 - [`selmerAtPoint_zero`](../../../../New/Congruences/Selmer/Untied.lean/13-selmerAtPoint_zero.md#frag-68d8e465) · `src/New/Congruences/Selmer/Untied.lean`
 - [`selmerOnLine_zero`](../../../../New/Congruences/Selmer/Untied.lean/14-selmerOnLine_zero.md#frag-17b718d5) · `src/New/Congruences/Selmer/Untied.lean`
 - [`IsTiedPrimes.relLength_tieRelations_le_sum_addVal_det`](../../../../New/Congruences/Selmer/Untied.lean/23-IsTiedPrimes.relLength_tieRelations_le_sum_addVal_det.md#frag-9d78c492) · `src/New/Congruences/Selmer/Untied.lean`
-- [`New.exists_character_components`](../../../Cyclotomic/OddSha.lean/13-New.exists_character_components.md#frag-d1b0553c) · `src/Lib/Cyclotomic/OddSha.lean`
+- [`tateTwist_smul_eq_self_of_nsmul_eq_zero`](../../../Cyclotomic/OddSha.lean/06-tateTwist_smul_eq_self_of_nsmul_eq_zero.md#frag-1a5e85dd) · `src/Lib/Cyclotomic/OddSha.lean`
+- [`New.exists_character_components`, commands](../../../Cyclotomic/OddSha.lean/13-New.exists_character_components.md#frag-d1b0553c) · `src/Lib/Cyclotomic/OddSha.lean`
 - [`tateTwist_apply`](10-tateTwist_apply.md#frag-d761814a)
 - [`exists_eventually_hasRootChain_mostFrobeniiAt`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/10-exists_eventually_hasRootChain_mostFrobeniiAt.md#frag-cba65b95) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`exists_taylorWilesPlaces_hasRootChain`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/11-exists_taylorWilesPlaces_hasRootChain.md#frag-f4f3e71b) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`

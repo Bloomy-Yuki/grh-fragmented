@@ -38,7 +38,12 @@ content_hash: "73727e499309"
 
 **Depends on:**
 - [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`wittPairing`](../HodgeExpansion.lean/02-wittPairing-and-1-more.md#frag-35113145) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`SidePairing`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-53fe6f49) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`map`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-2ae263bf) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 - [`tateLattice`](../SidePoints.lean/09-tateLattice.md#frag-8b75fb5f) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`KummerChart.PairingSide.tensorLattice`](../CupProductBound.lean/05-KummerChart.PairingSide.tensorLattice.md#frag-d911996a) · `src/New/Congruences/Lifting/CupProductBound.lean`
@@ -75,7 +80,7 @@ lemma wittPairing_constantAt_and_extensionForm (i : k.Letter) :
         P.wittPairing (B (P.tateDualSide.projTrivial.wittMap n) w) y :=
   ⟨wittPairing_constantAt_one i, map_wittPairing_extensionForm⟩
 ```
-<sub>`frag:dbeedbdc` · L73–88 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`wittPairing`](../HodgeExpansion.lean/02-wittPairing-and-1-more.md#frag-35113145), [`map`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-2ae263bf), [`tateLattice`](../SidePoints.lean/09-tateLattice.md#frag-8b75fb5f), [`KummerChart.PairingSide.tensorLattice`](../CupProductBound.lean/05-KummerChart.PairingSide.tensorLattice.md#frag-d911996a), [`wittPairing_constantAt_one`](../SidePoints.lean/38-wittPairing_constantAt_one.md#frag-b59fab46), [`map_wittPairing_extensionForm`](../SidePoints.lean/39-map_wittPairing_extensionForm.md#frag-ddbf7a3c)</sub>
+<sub>`frag:dbeedbdc` · L73–88 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`wittPairing`](../HodgeExpansion.lean/02-wittPairing-and-1-more.md#frag-35113145), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`SidePairing`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-53fe6f49), [`map`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-2ae263bf) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

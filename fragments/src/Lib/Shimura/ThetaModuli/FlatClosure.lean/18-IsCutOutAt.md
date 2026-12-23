@@ -41,12 +41,14 @@ content_hash: f00ddace9623
 - [`IsCutOut`](05-IsCutOut.md#frag-9e81f47f)
 
 **Used by:**
+- [`ThetaTori.ThetaTorus.isCutOutAt_range_thetaCoord`](../FamilyFromPoints.lean/08-ThetaTori.ThetaTorus.isCutOutAt_range_thetaCoord.md#frag-42024f78) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`Variety.exists_thetaFamily_of_points`](../FamilyFromPoints.lean/28-Variety.exists_thetaFamily_of_points.md#frag-29d0bdf5) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`isCutOut_of_isCutOutAt`](19-isCutOut_of_isCutOutAt.md#frag-7b68069b)
 - [`flat_snd_and_iInf_ker_eq_of_isCutOutAt`](29-flat_snd_and_iInf_ker_eq_of_isCutOutAt.md#frag-b9d76ae2)
 - [`exists_isFlatClosure`](31-exists_isFlatClosure.md#frag-e8f2e5ab)
 - [`exists_isCutOutAt_and_hasPeakCharts`](../UniversalFamily.lean/06-exists_isCutOutAt_and_hasPeakCharts.md#frag-6123756c) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 - [`exists_hasThetaFibres`](../UniversalFamily.lean/17-exists_hasThetaFibres.md#frag-a78ee850) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`isCutOutAt_reduction`](../../ThetaNormality/RiemannRelation.lean/17-isCutOutAt_reduction.md#frag-9be58f45) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 <!-- /frag:links -->
 
 <a id="frag-2f67d902"></a>

@@ -37,13 +37,16 @@ content_hash: 52548def9c5f
 
 **Depends on:**
 - [`IsPlaceOver`, `unitsRep`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`DiscreteUnits`, `Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `DiscreteUnits`, `Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`ordRat_fixedFieldOf_decompGroup`](27-ordRat_fixedFieldOf_decompGroup.md#frag-0756dbc4)
 - [`isLocalGalois_decompGroup`](25-isLocalGalois_decompGroup-and-2-more.md#frag-37966a40)
+- [`IsLocalGalois.exists_ordRat_eq_intCast`](../LocalFields.lean/20-IsLocalGalois.exists_ordRat_eq_intCast.md#frag-12c3bbd2) · `src/Lib/ClassField/Places/LocalFields.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`sum_ord_smul_frob_eq_zero`](../../Global/ExistenceTheorem.lean/10-sum_ord_smul_frob_eq_zero.md#frag-37904347) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-d119158f"></a>
@@ -63,7 +66,7 @@ lemma exists_ordRat_eq_intCast (h : IsPlaceOver A v) {x : DiscreteUnits Ω}
   -- Inertia of `A` inside the decomposition group is inertia of `A` in `Γ`.
   exact (h.isLocalGalois_decompGroup Γ).exists_ordRat_eq_intCast fun g hg ↦ hx g hg
 ```
-<sub>`frag:d119158f` · L777–783 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`DiscreteUnits`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`unitsRep`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`ordRat_fixedFieldOf_decompGroup`](27-ordRat_fixedFieldOf_decompGroup.md#frag-0756dbc4), [`isLocalGalois_decompGroup`](25-isLocalGalois_decompGroup-and-2-more.md#frag-37966a40)</sub>
+<sub>`frag:d119158f` · L777–783 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`DiscreteUnits`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`unitsRep`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -100,7 +100,7 @@ content_hash: 4d92ce1f47b6
 - [`length_selmerCocycles_le_crystallineSelmerLength`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/22-length_selmerCocycles_le_crystallineSelmerLength.md#frag-1cf9291e) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`IsMainSummandLike`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/26-IsMainSummandLike.md#frag-ee094026) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`localChart`](../../../../New/Congruences/LocalLoss/Basic.lean/17-localChart.md#frag-59340148) · `src/New/Congruences/LocalLoss/Basic.lean`
-- [`crysRelations`](../../../../New/Congruences/LocalLoss/Basic.lean/18-coefficientEmbedding-and-3-more.md#frag-77b46379) · `src/New/Congruences/LocalLoss/Basic.lean`
+- [`crysCocyclesAt`, `crysRelations`](../../../../New/Congruences/LocalLoss/Basic.lean/18-coefficientEmbedding-and-3-more.md#frag-7d9b401b) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`obeying_crysRelations`](../../../../New/Congruences/LocalLoss/Basic.lean/19-obeying_crysRelations.md#frag-1a7655e2) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`eq_of_complexEmbeddingOf_localChart_eq`](../../../../New/Congruences/LocalLoss/Basic.lean/23-eq_of_complexEmbeddingOf_localChart_eq.md#frag-f7f9d61d) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`sum_complexEmbeddingOf_le`](../../../../New/Congruences/LocalLoss/Basic.lean/24-sum_complexEmbeddingOf_le.md#frag-98b22be7) · `src/New/Congruences/LocalLoss/Basic.lean`

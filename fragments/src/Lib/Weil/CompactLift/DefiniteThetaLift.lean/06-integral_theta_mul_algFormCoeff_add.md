@@ -48,6 +48,8 @@ content_hash: 883908db4567
 - [`pairWeil`](../../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`isAutomorphic_algFormCoeff`](../../../Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/05-isAutomorphic_algFormCoeff.md#frag-b4d46207) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
 - [`pairThetaKer`](../../DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`integrable_theta_mul`](../../DualPair/ThetaLiftConvergence.lean/19-integrable_theta_mul.md#frag-6a6f9e48) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 
 **Used by:**
 - [`isThetaLift_thetaKernel`](07-isThetaLift_thetaKernel.md#frag-614e688c)
@@ -92,7 +94,7 @@ lemma integral_theta_mul_algFormCoeff_add [DecidableEq n'] [DecidableEq n] (a b 
     ((pairThetaKer _ _ a b).integrable_theta_mul (h_rapid t) v h)]
   simp [algFormCoeff, mul_add]
 ```
-<sub>`frag:a3b91b87` · L253–281 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`AlgForm`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) +5 more</sub>
+<sub>`frag:a3b91b87` · L253–281 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`AlgForm`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

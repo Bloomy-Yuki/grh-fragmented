@@ -38,7 +38,11 @@ content_hash: b11949e6db6f
 
 **Depends on:**
 - [`IsOffLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/08-IsOffLevel.md#frag-5302fd23) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`BaseLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/04-BaseLevel.md#frag-3be4c7ca) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`TaylorWilesPlaces`](../../../../Lib/GaloisRep/TaylorWiles.lean/02-TaylorWilesPlaces.md#frag-89eab70b) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`Space.IsStd`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0) · `src/Lib/Weil/Construction/ThetaJets.lean`
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`formsOfLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/07-repOff-and-2-more.md#frag-a63a3713) · `src/Lib/GaloisRep/TaylorWiles.lean`
@@ -82,7 +86,7 @@ lemma mem_levelSpace_proIwahori (hQ : ∀ j : J, D.IsOffLevel ![] (Q.place j)) [
       (D.lineRep Q j k).1 y = y) :
     y.1 ∈ levelSpace (localFormRep V κ (Q.apart.star_ne j j)).ρ proIwahori := by
 ```
-<sub>`frag:69b98946` · L209–220 · uses [`IsOffLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/08-IsOffLevel.md#frag-5302fd23), [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`Space.IsStd`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`formsOfLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/07-repOff-and-2-more.md#frag-a63a3713), [`residueLineStabilizer`](../OnePrime.lean/19-residueLineStabilizer.md#frag-e2df1542), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`firstEntry`](../OnePrime.lean/21-firstEntry.md#frag-237e64bc) +4 more</sub>
+<sub>`frag:69b98946` · L209–220 · uses [`IsOffLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/08-IsOffLevel.md#frag-5302fd23), [`BaseLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`TaylorWilesPlaces`](../../../../Lib/GaloisRep/TaylorWiles.lean/02-TaylorWilesPlaces.md#frag-89eab70b), [`Space.IsStd`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +114,7 @@ TODO(agent): one line saying what this block is.
       (congrArg Subtype.val (hy _ (entry_one _) det_one))
   simpa using fixed
 ```
-<sub>`frag:9ae63d76` · L222–229 · uses [`blockParahoric`](../../../../Lib/LocalGL/Iwahori/ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa), [`proIwahori_le_blockParahoric`](../../../../Lib/LocalGL/Iwahori/QuadraticRelation.lean/07-proIwahori_le_blockParahoric.md#frag-5203584b), [`det_firstEntry_reduceGL_eq_one_of_mem_proIwahori`](../OnePrime.lean/31-det_firstEntry_reduceGL_eq_one_of_mem_proIwahori.md#frag-7aad5461), [`Patching.localFormRep`](../../../../Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28), [`localFormRep_apply_eq_lineRep`](09-localFormRep_apply_eq_lineRep.md#frag-2d4650b1)</sub>
+<sub>`frag:9ae63d76` · L222–229 · uses [`blockParahoric`](../../../../Lib/LocalGL/Iwahori/ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa), [`proIwahori_le_blockParahoric`](../../../../Lib/LocalGL/Iwahori/QuadraticRelation.lean/07-proIwahori_le_blockParahoric.md#frag-5203584b), [`det_firstEntry_reduceGL_eq_one_of_mem_proIwahori`](../OnePrime.lean/31-det_firstEntry_reduceGL_eq_one_of_mem_proIwahori.md#frag-7aad5461), [`Patching.localFormRep`](../../../../Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`TaylorWilesPlaces`](../../../../Lib/GaloisRep/TaylorWiles.lean/02-TaylorWilesPlaces.md#frag-89eab70b), [`localFormRep_apply_eq_lineRep`](09-localFormRep_apply_eq_lineRep.md#frag-2d4650b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

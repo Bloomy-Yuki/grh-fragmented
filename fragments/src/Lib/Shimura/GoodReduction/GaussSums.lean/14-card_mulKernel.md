@@ -37,6 +37,8 @@ content_hash: d418d70c0641
 **Source:** [`src/Lib/Shimura/GoodReduction/GaussSums.lean` L229–238](../../../../../../src/Lib/Shimura/GoodReduction/GaussSums.lean#L229-L238) · **File overview:** [GaussSums.lean](README.md)
 
 **Depends on:**
+- [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0)
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`MulKernel`](07-multiplier-and-3-more.md#frag-6a4caa9c)
 - [`relIndex_comap_eq_det_mul_conj_det`](../../Uniformisation/HolomorphicFamilies.lean/31-relIndex_comap_eq_det_mul_conj_det.md#frag-06edaa78) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`action_injective`](05-action_injective.md#frag-28e556ce)
@@ -66,7 +68,7 @@ include h
 lemma card_mulKernel : Nat.card (h.MulKernel a) = (F a).det * conj (F a).det :=
   relIndex_comap_eq_det_mul_conj_det (h.map_mem a) (action_injective a)
 ```
-<sub>`frag:3f9aa9af` · L229–238 · uses [`MulKernel`](07-multiplier-and-3-more.md#frag-6a4caa9c), [`relIndex_comap_eq_det_mul_conj_det`](../../Uniformisation/HolomorphicFamilies.lean/31-relIndex_comap_eq_det_mul_conj_det.md#frag-06edaa78), [`action_injective`](05-action_injective.md#frag-28e556ce)</sub>
+<sub>`frag:3f9aa9af` · L229–238 · uses [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`MulKernel`](07-multiplier-and-3-more.md#frag-6a4caa9c), [`relIndex_comap_eq_det_mul_conj_det`](../../Uniformisation/HolomorphicFamilies.lean/31-relIndex_comap_eq_det_mul_conj_det.md#frag-06edaa78), [`action_injective`](05-action_injective.md#frag-28e556ce)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

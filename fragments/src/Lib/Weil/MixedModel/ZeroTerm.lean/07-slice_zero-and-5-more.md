@@ -43,27 +43,39 @@ content_hash: 7ea29c655b6b
 
 **Depends on:**
 - [`slice`](06-slice.md#frag-90eda251)
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`zeroTerm`](04-zeroTerm.md#frag-340f2b24)
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`IsMixedLaw`](../IsotropicSplitting.lean/48-IsMixedLaw.md#frag-52d6c4cf) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`isMixedLaw_comp_rho`](../RealTheta.lean/15-isMixedLaw_comp_rho.md#frag-b5d0051e) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`zeroTerm_rho_kAdelic`, `zeroTerm_rho_iAdelic`](05-zeroTerm_apply-and-2-more.md#frag-9a5a6ea0)
 - [`CMType`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`ratVectors`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-87d6e1b8) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`comp`](../IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`kAdelic`, `iAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
+- [`norm_zeroTerm_vacElem_pos`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/26-norm_zeroTerm_vacElem_pos.md#frag-760df7b8) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`New.SiegelWeil.exists_zeroTerm_omega_schrodingerOp_eq_smul`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/35-New.SiegelWeil.exists_zeroTerm_omega_schrodingerOp_eq_smul.md#frag-284cd305) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`eq_of_integrated_zeroTerm_eq`](../Slices.lean/05-eq_of_integrated_zeroTerm_eq.md#frag-4c884f40) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`homSlice_integrated_of_real`](../TargetZeroTerm.lean/06-homSlice_integrated_of_real.md#frag-0395eb8a) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
+- [`lineTermReal_true_eq_realTargetZeroTerm`](../TargetZeroTerm.lean/07-lineTermReal_true_eq_realTargetZeroTerm.md#frag-dc339633) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
 - [`exists_zeroTerm_omega_eq_smul`](../ThetaInvariance.lean/07-exists_zeroTerm_omega_eq_smul.md#frag-901eee99) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`slice_omega_radicalElement_zero`](../ThetaInvariance.lean/15-slice_omega_radicalElement_zero.md#frag-02f95a8c) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`exists_tsum_slice_le`](22-exists_tsum_slice_le.md#frag-e9c5bef2)
 - [`IsAdapted.slice_omega_vacElem`](27-IsAdapted.slice_omega_vacElem.md#frag-3ae4510f)
-- [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3) · `src/Lib/Weil/MixedModel/Slices.lean`
-- [`IsAdapted.slice_omega_eq_integral`](28-IsAdapted.slice_omega_eq_integral.md#frag-f6408b97)
+- [`projOn_homSlice_zero`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/04-projOn_homSlice_zero.md#frag-d0c9c583) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
+- [`exists_zeroTermFin_ne_zero`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/04-exists_zeroTermFin_ne_zero.md#frag-ebeb818e) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`zeroTermFin_mem_finitePart`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/06-zeroTermFin_mem_finitePart.md#frag-53970cbd) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`exists_zeroTerm_rho_integrated_eq`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/07-exists_zeroTerm_rho_integrated_eq.md#frag-2ad776c7) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`zeroTermFin_finHeisenbergOp_finFrameVector`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/08-zeroTermFin_finHeisenbergOp_finFrameVector.md#frag-4a883dd5) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`homSlice_rho`](../../DualPair/MixedModel.lean/12-homSlice_rho.md#frag-f862fb5b) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`zeroTerm_integrated`](../Slices.lean/07-zeroTerm_integrated.md#frag-b6afc2a0) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`slice_localDatum`](../Slices.lean/19-slice_localDatum.md#frag-90da110a) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`IsAdapted.slice_omega_eq_integral`](28-IsAdapted.slice_omega_eq_integral.md#frag-f6408b97)
 - [`planeSplitting_iAdelic_mul_planeModel_lAdelic`](../../../SiegelWeil/Tower/LineTerms.lean/10-planeSplitting_iAdelic_mul_planeModel_lAdelic.md#frag-7089b88b) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`lineTerm_eq_slice`](../../../SiegelWeil/Tower/LineTerms.lean/14-lineTerm_eq_slice.md#frag-72b16fc7) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`thetaTerm_ratEmbed_mul`](../../DualPair/ThetaIntegrals.lean/03-thetaTerm_ratEmbed_mul.md#frag-64e31e41) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
@@ -78,6 +90,11 @@ content_hash: 7ea29c655b6b
 - [`radicalCentre_comp_fromBlocks`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/35-radicalCentre_comp_fromBlocks.md#frag-aaccf354) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`ShearInvariant.partialMean_radicalCentre_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/38-ShearInvariant.partialMean_radicalCentre_mul.md#frag-a7f5ad0a) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`borderedCentreCoeff_radicalElement_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/40-borderedCentreCoeff_radicalElement_mul.md#frag-f4b23d02) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`isIntMatrix_siegelBracket`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/25-isIntMatrix_siegelBracket.md#frag-f87f4a86) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`exists_eq_radicalElement_mul_actsOnFrame`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/28-exists_eq_radicalElement_mul_actsOnFrame.md#frag-684c4144) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`actsOnFrame`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/32-actsOnFrame-and-1-more.md#frag-65b6de1c) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`New.Exchange.IsEquivariantLift.exists_linear_partialMean`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/17-New.Exchange.IsEquivariantLift.exists_linear_partialMean.md#frag-a28795bc) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/19-New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched.md#frag-dc068af8) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 <!-- /frag:links -->
 
 <a id="frag-5674b44c"></a>
@@ -93,7 +110,7 @@ lemma slice_zero : D.slice 0 = D.zeroTerm := by
   ext
   simp [slice]
 ```
-<sub>`frag:5674b44c` · L175–177 · uses [`slice`](06-slice.md#frag-90eda251), [`zeroTerm`](04-zeroTerm.md#frag-340f2b24), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b)</sub>
+<sub>`frag:5674b44c` · L175–177 · uses [`slice`](06-slice.md#frag-90eda251), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`zeroTerm`](04-zeroTerm.md#frag-340f2b24), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +140,7 @@ lemma isMixedLaw_slice : D.IsMixedLaw D.slice :=
 
 end New.Space.Splitting
 ```
-<sub>`frag:5ade4038` · L180–189 · uses [`IsMixedLaw`](../IsotropicSplitting.lean/48-IsMixedLaw.md#frag-52d6c4cf), [`slice`](06-slice.md#frag-90eda251), [`isMixedLaw_comp_rho`](../RealTheta.lean/15-isMixedLaw_comp_rho.md#frag-b5d0051e), [`zeroTerm_rho_kAdelic`](05-zeroTerm_apply-and-2-more.md#frag-9a5a6ea0), [`zeroTerm_rho_iAdelic`](05-zeroTerm_apply-and-2-more.md#frag-d93885cc)</sub>
+<sub>`frag:5ade4038` · L180–189 · uses [`IsMixedLaw`](../IsotropicSplitting.lean/48-IsMixedLaw.md#frag-52d6c4cf), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`slice`](06-slice.md#frag-90eda251), [`isMixedLaw_comp_rho`](../RealTheta.lean/15-isMixedLaw_comp_rho.md#frag-b5d0051e), [`zeroTerm_rho_kAdelic`](05-zeroTerm_apply-and-2-more.md#frag-9a5a6ea0), [`zeroTerm_rho_iAdelic`](05-zeroTerm_apply-and-2-more.md#frag-d93885cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -185,7 +202,7 @@ lemma ratMap_mul_ratMap (i : Matrix n n₀ E) (k : Matrix n₀ n₁ E) :
     V.ratMap V₀ i * V₀.ratMap V₁ k = V.ratMap V₁ (i * k) := by
   simp [ratMap, Matrix.mul_assoc]
 ```
-<sub>`frag:73aef717` · L211–215 · uses [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef)</sub>
+<sub>`frag:73aef717` · L211–215 · uses [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -238,7 +255,7 @@ the image under its embedding ι of the frame k of the second. -/
 lemma comp_kAdelic : (D.comp D').kAdelic = D.kAdelic.fromCols (D.iAdelic * D'.kAdelic) := by
   simp [kAdelic, comp, fromCols_map, iAdelic, ratMap, Matrix.mul_assoc]
 ```
-<sub>`frag:4d59cc26` · L227–232 · uses [`comp`](../IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5), [`kAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`iAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef)</sub>
+<sub>`frag:4d59cc26` · L227–232 · uses [`comp`](../IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`kAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`iAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: 0417b110afe8
 **Depends on:**
 - [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`ThetaTori.LatticeForm`](../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`thetaEval`](07-thetaEval.md#frag-357482b5)
 - [`_root_.New.LineBundle.H0.val_eq_transition_mul`](02-_root_.New.LineBundle.H0.isSection_val-and-4-more.md#frag-486ad11d)
@@ -67,7 +69,7 @@ lemma thetaEval_eq_iff (h : HasThetaCoords Λ (atGeneric s) L B χ θ) (r : L.H0
     thetaEval h r = g ↔ ∀ (i : κ) (z : V),
       θ z i ≠ 0 → r.val i (CommRingCat.of ℂ) (atGeneric s z) = g z / θ z i := by
 ```
-<sub>`frag:904bd150` · L170–174 · uses [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582), [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`thetaEval`](07-thetaEval.md#frag-357482b5)</sub>
+<sub>`frag:904bd150` · L170–174 · uses [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582), [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`ThetaTori.LatticeForm`](../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`thetaEval`](07-thetaEval.md#frag-357482b5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 6fc39fdb547d
 
 **Depends on:**
 - [`nearOne`](08-fragment-and-1-more.md#frag-eb0b93f2)
+- [`OverGp`](02-OverGp.md#frag-ff0646e8)
 - [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 
 **Used by:**
@@ -76,7 +77,7 @@ end NearOne
 
 end New.Period
 ```
-<sub>`frag:dd4636ca` · L361–372 · uses [`nearOne`](08-fragment-and-1-more.md#frag-eb0b93f2), [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a)</sub>
+<sub>`frag:dd4636ca` · L361–372 · uses [`nearOne`](08-fragment-and-1-more.md#frag-eb0b93f2), [`OverGp`](02-OverGp.md#frag-ff0646e8), [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

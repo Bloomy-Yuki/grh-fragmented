@@ -36,7 +36,9 @@ content_hash: 4096ba4c351a
 **Source:** [`src/Lib/Weil/Periods/Grading.lean` L484–490](../../../../../../src/Lib/Weil/Periods/Grading.lean#L484-L490) · **File overview:** [Grading.lean](README.md)
 
 **Depends on:**
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`gradedGram`](02-gradedBlocks-and-2-more.md#frag-8797489a)
+- [`Grading`](03-Grading.md#frag-8d1e1435)
 - [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
@@ -64,7 +66,7 @@ lemma J_inv_eq_gradedGram : V.J⁻¹ = gradedGram Y.indexEquiv N⁻¹ := by
   simp [gradedGram, ← ext_iff, Matrix.mul_apply, reindex_equiv Y.indexEquiv, Matrix.one_apply]
   grind [Y.N_ne_zero_and_star_eq]
 ```
-<sub>`frag:61ed3d8d` · L484–490 · uses [`gradedGram`](02-gradedBlocks-and-2-more.md#frag-8797489a), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2)</sub>
+<sub>`frag:61ed3d8d` · L484–490 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`gradedGram`](02-gradedBlocks-and-2-more.md#frag-8797489a), [`Grading`](03-Grading.md#frag-8d1e1435), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

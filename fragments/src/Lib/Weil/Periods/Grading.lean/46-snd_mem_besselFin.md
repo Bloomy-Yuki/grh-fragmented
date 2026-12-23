@@ -38,6 +38,8 @@ content_hash: 83347d4c2a70
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`besselGroup`](09-besselGroup.md#frag-1c1be7eb)
+- [`Grading`](03-Grading.md#frag-8d1e1435)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`besselFin`](44-besselFin-and-1-more.md#frag-c4d1fa20)
 - [`mem_besselGroup`](10-mem_besselGroup.md#frag-4a48c2a6)
 - [`ratCoordMatrix_inr`](42-ratCoordMatrix_inr.md#frag-f97ddbeb)
@@ -49,6 +51,7 @@ content_hash: 83347d4c2a70
 - [`besselProdEquiv`](../RealAndFinitePoints.lean/04-besselProdEquiv.md#frag-5925ac1d) · `src/Lib/Weil/Periods/RealAndFinitePoints.lean`
 - [`classPoint_mem_besselFin`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/10-classPoint_eq_inclXFin-and-3-more.md#frag-f18992cb) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`exists_ratEquiv_mul_classPoint`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/13-exists_ratEquiv_mul_classPoint.md#frag-b5467da8) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`inclXFin_gradingY_mem_besselFin`](../../../../New/UpperBound/Seesaw/Cut.lean/09-mk_mem_cutPoints_zero-and-3-more.md#frag-c9694ae6) · `src/New/UpperBound/Seesaw/Cut.lean`
 - [`lintegral_besselGroup_cutoff_mul`](../../../../New/UpperBound/Seesaw/IntegralAsCosetSum.lean/11-lintegral_besselGroup_cutoff_mul.md#frag-6c8d278e) · `src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean`
 - [`hasLatticeBounds_of_unfoldStage_ne_zero`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/39-hasLatticeBounds_of_unfoldStage_ne_zero.md#frag-97021564) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
@@ -70,7 +73,7 @@ lemma snd_mem_besselFin {g : G E ε} (hg : g ∈ Y.besselGroup) : g.2 ∈ Y.bess
     Y.mem_besselGroup.1 hg i k h_string h_nonneg hik]
   obtain rfl | h_eq := eq_or_ne i k <;> simp [*]
 ```
-<sub>`frag:3018744a` · L779–785 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`besselFin`](44-besselFin-and-1-more.md#frag-c4d1fa20), [`mem_besselGroup`](10-mem_besselGroup.md#frag-4a48c2a6), [`ratCoordMatrix_inr`](42-ratCoordMatrix_inr.md#frag-f97ddbeb), [`ratCoordMatrixFin_snd`](41-ratCoordMatrix_eq-and-1-more.md#frag-3e1a3dd7)</sub>
+<sub>`frag:3018744a` · L779–785 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`besselFin`](44-besselFin-and-1-more.md#frag-c4d1fa20), [`mem_besselGroup`](10-mem_besselGroup.md#frag-4a48c2a6), [`ratCoordMatrix_inr`](42-ratCoordMatrix_inr.md#frag-f97ddbeb), [`ratCoordMatrixFin_snd`](41-ratCoordMatrix_eq-and-1-more.md#frag-3e1a3dd7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

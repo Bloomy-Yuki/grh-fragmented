@@ -40,10 +40,14 @@ content_hash: 5b08226e6e16
 
 **Depends on:**
 - [`torsionLift`, `periodPoint`, `latticeOver`](23-latticeOver-and-4-more.md#frag-c34e8c85)
+- [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e)
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
+- [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ratLift`](19-PEL.rTorsion-and-1-more.md#frag-df734ee5)
+- [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`frameTorsionClass`, `toRealVectors`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`RealVectors`](../../Uniformisation/AdelicFrames.lean/14-RealVectors.md#frag-be57213a) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
-- [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
 - [`toRealVectors_injective`](../../Uniformisation/AdelicFrames.lean/21-ker_frameTorsionClass_one-and-6-more.md#frag-cb59777e) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 
 **Used by:**
@@ -90,7 +94,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma torsionLift_zero : x.torsionLift 0 = 0 := by simp [ratLift, torsionLift]
 ```
-<sub>`frag:78141a00` · L482–483 · uses [`torsionLift`](23-latticeOver-and-4-more.md#frag-c34e8c85), [`ratLift`](19-PEL.rTorsion-and-1-more.md#frag-df734ee5)</sub>
+<sub>`frag:78141a00` · L482–483 · uses [`torsionLift`](23-latticeOver-and-4-more.md#frag-c34e8c85), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ratLift`](19-PEL.rTorsion-and-1-more.md#frag-df734ee5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +120,7 @@ lemma mem_latticeOver : x.periodPoint y ∈ x.latticeOver S ↔ frameTorsionClas
   mem_map_iff_mem (f := (x.realEquiv : RealVectors E D.Index →+ V).comp toRealVectors)
     (by simp [toRealVectors_injective])
 ```
-<sub>`frag:77c51333` · L486–491 · uses [`periodPoint`](23-latticeOver-and-4-more.md#frag-9902e891), [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`frameTorsionClass`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243), [`RealVectors`](../../Uniformisation/AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`toRealVectors`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-561fa202), [`toRealVectors_injective`](../../Uniformisation/AdelicFrames.lean/21-ker_frameTorsionClass_one-and-6-more.md#frag-cb59777e)</sub>
+<sub>`frag:77c51333` · L486–491 · uses [`periodPoint`](23-latticeOver-and-4-more.md#frag-9902e891), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](03-PEL.md#frag-2cefcf8f), [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1), [`frameTorsionClass`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`RealVectors`](../../Uniformisation/AdelicFrames.lean/14-RealVectors.md#frag-be57213a) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -139,7 +143,7 @@ TODO(agent): one line saying what this block is.
 lemma latticeOver_mono (h_le : S ≤ S') : x.latticeOver S ≤ x.latticeOver S' :=
   AddSubgroup.toIntSubmodule.monotone (AddSubgroup.map_mono (AddSubgroup.comap_mono h_le))
 ```
-<sub>`frag:5a956c3e` · L494–496 · uses [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704)</sub>
+<sub>`frag:5a956c3e` · L494–496 · uses [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](03-PEL.md#frag-2cefcf8f), [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

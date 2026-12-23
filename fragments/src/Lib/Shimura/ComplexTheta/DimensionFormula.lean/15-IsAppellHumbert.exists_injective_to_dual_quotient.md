@@ -37,6 +37,7 @@ content_hash: 083d1b1e6fbe
 **Source:** [`src/Lib/Shimura/ComplexTheta/DimensionFormula.lean` L401–476](../../../../../../src/Lib/Shimura/ComplexTheta/DimensionFormula.lean#L401-L476) · **File overview:** [DimensionFormula.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`pairingMean`](11-pairingMean.md#frag-11fa468b)
 - [`IsAppellHumbert.thetaShiftEnd`](../AppellHumbertData.lean/30-IsAppellHumbert.thetaShiftEnd.md#frag-3c1ebfce) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`pairingIntegrand`](09-pairingIntegrand.md#frag-c59003b5)
@@ -44,12 +45,15 @@ content_hash: 083d1b1e6fbe
 - [`isContPeriodic_pairingIntegrand`](10-isContPeriodic_pairingIntegrand.md#frag-769f0a7e)
 - [`pairingMean_eq_zero_of_eq_zero`](14-pairingMean_eq_zero_of_eq_zero.md#frag-64eca4ca)
 - [`IsAppellHumbert.thetaShift_add_eq_smul_of_mem`](../AppellHumbertData.lean/27-IsAppellHumbert.thetaShift_add_eq_smul_of_mem.md#frag-70b8a521) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert.thetaShift_comm`](../AppellHumbertData.lean/21-IsAppellHumbert.thetaShift_comm.md#frag-d4564194) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`thetaShift_apply_apply`](../AppellHumbertData.lean/12-differentiable_thetaShift-and-4-more.md#frag-dba9816a) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`linearPartForm`](07-linearPartForm.md#frag-125baab2)
 - [`IsAppellHumbert.ne_zero`](../AppellHumbertData.lean/22-IsAppellHumbert.ne_zero.md#frag-6f4495ae) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`quotMean_const_mul`](../../../Adelic/QuotientMeasure/Basic.lean/35-norm_quotMean_le-and-2-more.md#frag-a21fecda) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`IsPosRiemann.isDualFamily`](../AppellHumbertData.lean/38-IsPosRiemann.isDualFamily.md#frag-3dc85d88) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`IsPosRiemann`](../AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`IsContPeriodic.integrable_out`](../../../Adelic/QuotientMeasure/Basic.lean/38-IsContPeriodic.integrable_out-and-1-more.md#frag-bda0be9d) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
 - [`IsAppellHumbert.finite_thetaSpace`](16-IsAppellHumbert.finite_thetaSpace.md#frag-b38c6732)
@@ -75,7 +79,7 @@ lemma IsAppellHumbert.exists_injective_to_dual_quotient {n : ℕ} {s : Fin n →
         (B.dualLattice ⧸ (L.submoduleOf B.dualLattice).toAddSubgroup → ℂ),
       Function.Injective ψ := by
 ```
-<sub>`frag:2a69631a` · L401–409</sub>
+<sub>`frag:2a69631a` · L401–409 · uses [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -161,7 +165,7 @@ TODO(agent): one line saying what this block is.
         (fun a _ ↦ coef_zero _ a) y
   simpa using Fintype.linearIndependent_iff.mp hs _ relation i
 ```
-<sub>`frag:041e1f4d` · L411–476 · uses [`pairingMean`](11-pairingMean.md#frag-11fa468b), [`IsAppellHumbert.thetaShiftEnd`](../AppellHumbertData.lean/30-IsAppellHumbert.thetaShiftEnd.md#frag-3c1ebfce), [`pairingIntegrand`](09-pairingIntegrand.md#frag-c59003b5), [`IsContPeriodic`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-3d297cda), [`isContPeriodic_pairingIntegrand`](10-isContPeriodic_pairingIntegrand.md#frag-769f0a7e), [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`pairingMean_eq_zero_of_eq_zero`](14-pairingMean_eq_zero_of_eq_zero.md#frag-64eca4ca), [`IsAppellHumbert.thetaShift_add_eq_smul_of_mem`](../AppellHumbertData.lean/27-IsAppellHumbert.thetaShift_add_eq_smul_of_mem.md#frag-70b8a521) +6 more</sub>
+<sub>`frag:041e1f4d` · L411–476 · uses [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`pairingMean`](11-pairingMean.md#frag-11fa468b), [`IsAppellHumbert.thetaShiftEnd`](../AppellHumbertData.lean/30-IsAppellHumbert.thetaShiftEnd.md#frag-3c1ebfce), [`pairingIntegrand`](09-pairingIntegrand.md#frag-c59003b5), [`IsContPeriodic`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-3d297cda), [`isContPeriodic_pairingIntegrand`](10-isContPeriodic_pairingIntegrand.md#frag-769f0a7e), [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`pairingMean_eq_zero_of_eq_zero`](14-pairingMean_eq_zero_of_eq_zero.md#frag-64eca4ca) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

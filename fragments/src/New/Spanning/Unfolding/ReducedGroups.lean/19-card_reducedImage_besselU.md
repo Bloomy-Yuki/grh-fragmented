@@ -37,6 +37,8 @@ content_hash: f353938f347c
 
 **Depends on:**
 - [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`unipotentOrder`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-89818237) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.k`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`unitriangular`](../../../../Lib/General/Groups/BesselGroups.lean/11-unitriangular.md#frag-1d4775f4) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -68,7 +70,7 @@ level primes, `f` the number of infinite places of `E`, `k` the dimension of `X�
 of hyperbolic planes. -/
 theorem card_reducedImage_besselU : Nat.card (S.reducedImage besselU) = S.unipotentOrder := by
 ```
-<sub>`frag:33c91e0f` · L369–373 · uses [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`unipotentOrder`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-89818237)</sub>
+<sub>`frag:33c91e0f` · L369–373 · uses [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`unipotentOrder`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-89818237)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ TODO(agent): one line saying what this block is.
         simp [S.card_chosenPlaces, mul_pow, ← pow_mul, mul_comm d]
     _ = S.unipotentOrder := rfl
 ```
-<sub>`frag:946f51ca` · L375–388 · uses [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`unitriangular`](../../../../Lib/General/Groups/BesselGroups.lean/11-unitriangular.md#frag-1d4775f4), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`mem_reducedImage_besselU`](17-mem_reducedImage_besselU.md#frag-75744328) +4 more</sub>
+<sub>`frag:946f51ca` · L375–388 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`unitriangular`](../../../../Lib/General/Groups/BesselGroups.lean/11-unitriangular.md#frag-1d4775f4), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

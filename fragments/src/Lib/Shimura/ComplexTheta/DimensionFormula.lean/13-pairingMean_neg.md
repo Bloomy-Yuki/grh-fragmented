@@ -36,7 +36,10 @@ content_hash: 5ef186c38d59
 **Source:** [`src/Lib/Shimura/ComplexTheta/DimensionFormula.lean` L346–377](../../../../../../src/Lib/Shimura/ComplexTheta/DimensionFormula.lean#L346-L377) · **File overview:** [DimensionFormula.lean](README.md)
 
 **Depends on:**
+- [`IsPosRiemann`](../AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`pairingMean`](11-pairingMean.md#frag-11fa468b)
+- [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`pairingIntegrand`](09-pairingIntegrand.md#frag-c59003b5)
 - [`linearPartForm`](07-linearPartForm.md#frag-125baab2)
 - [`thetaShift_apply_apply`](../AppellHumbertData.lean/12-differentiable_thetaShift-and-4-more.md#frag-dba9816a) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
@@ -63,7 +66,7 @@ omit hp in
 private lemma pairingMean_neg {n : ℕ} (s t : Fin n → B.thetaSpace χ) (b : V) :
     pairingMean t s (-b) = conj (pairingMean s t b) := by
 ```
-<sub>`frag:f3093c64` · L346–350 · uses [`pairingMean`](11-pairingMean.md#frag-11fa468b)</sub>
+<sub>`frag:f3093c64` · L346–350 · uses [`IsPosRiemann`](../AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`pairingMean`](11-pairingMean.md#frag-11fa468b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +112,7 @@ TODO(agent): one line saying what this block is.
         simp only [h_integrand]
     _ = conj (pairingMean s t b) := by simp [pairingMean, quotMean, ← integral_conj]
 ```
-<sub>`frag:7174c8d3` · L352–377 · uses [`pairingIntegrand`](09-pairingIntegrand.md#frag-c59003b5), [`linearPartForm`](07-linearPartForm.md#frag-125baab2), [`thetaShift_apply_apply`](../AppellHumbertData.lean/12-differentiable_thetaShift-and-4-more.md#frag-dba9816a), [`pairingMean`](11-pairingMean.md#frag-11fa468b), [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`quotMean_translate`](../../../Adelic/QuotientMeasure/Basic.lean/38-IsContPeriodic.integrable_out-and-1-more.md#frag-2e41a049), [`isContPeriodic_pairingIntegrand`](10-isContPeriodic_pairingIntegrand.md#frag-769f0a7e)</sub>
+<sub>`frag:7174c8d3` · L352–377 · uses [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`pairingIntegrand`](09-pairingIntegrand.md#frag-c59003b5), [`linearPartForm`](07-linearPartForm.md#frag-125baab2), [`thetaShift_apply_apply`](../AppellHumbertData.lean/12-differentiable_thetaShift-and-4-more.md#frag-dba9816a), [`pairingMean`](11-pairingMean.md#frag-11fa468b), [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`quotMean_translate`](../../../Adelic/QuotientMeasure/Basic.lean/38-IsContPeriodic.integrable_out-and-1-more.md#frag-2e41a049) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

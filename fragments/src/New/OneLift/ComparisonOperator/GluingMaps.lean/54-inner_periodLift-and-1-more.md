@@ -39,6 +39,9 @@ content_hash: 92fbe7903d21
 
 **Depends on:**
 - [`goodForms`, `spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9) · `src/New/UpperBound/Objects/Rows.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`_root_.New.Data.FormTuples`](02-hookNumberMinus-and-5-more.md#frag-38540137)
 - [`periodLift`](53-periodLift.md#frag-d5a86e76)
 - [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
@@ -51,6 +54,7 @@ content_hash: 92fbe7903d21
 - [`SecondFactorClasses`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-ac4debb0) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`twistFactor_mul_inner_adjoint_glue`](52-twistFactor_mul_inner_adjoint_glue.md#frag-a15b9c10)
 - [`twistFactor`](23-twistFactor.md#frag-8b8753ad)
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`glue`](25-glue.md#frag-de4eadb8)
 - [`goodLift`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a) · `src/New/Determinant/Twist/FitTwists.lean`
 
@@ -79,7 +83,7 @@ lemma inner_periodLift (y : D.goodForms (D.spaceW j)) (ζ : FormTuples j) :
           ∂(D.spaceW j).quotMeasure := by
   simpa [periodLift] using twistFactor_mul_inner_adjoint_glue j 1 y ζ
 ```
-<sub>`frag:666aac7f` · L1130–1137 · uses [`goodForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`_root_.New.Data.FormTuples`](02-hookNumberMinus-and-5-more.md#frag-38540137), [`periodLift`](53-periodLift.md#frag-d5a86e76), [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`glueFactor`](50-glueFactor.md#frag-6a0179f0), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +5 more</sub>
+<sub>`frag:666aac7f` · L1130–1137 · uses [`goodForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`_root_.New.Data.FormTuples`](02-hookNumberMinus-and-5-more.md#frag-38540137), [`periodLift`](53-periodLift.md#frag-d5a86e76), [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +110,7 @@ theorem twistFactor_smul_adjoint_glue_comp :
   refine ext fun y ↦ ext_inner_left ℂ fun ζ ↦ ?_
   simpa [inner_periodLift, inner_smul_right] using twistFactor_mul_inner_adjoint_glue j ϑ y ζ
 ```
-<sub>`frag:a4377a90` · L1140–1146 · uses [`twistFactor`](23-twistFactor.md#frag-8b8753ad), [`glue`](25-glue.md#frag-de4eadb8), [`goodLift`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a), [`periodLift`](53-periodLift.md#frag-d5a86e76), [`inner_periodLift`](#frag-666aac7f), [`twistFactor_mul_inner_adjoint_glue`](52-twistFactor_mul_inner_adjoint_glue.md#frag-a15b9c10)</sub>
+<sub>`frag:a4377a90` · L1140–1146 · uses [`twistFactor`](23-twistFactor.md#frag-8b8753ad), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`glue`](25-glue.md#frag-de4eadb8), [`goodLift`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a), [`periodLift`](53-periodLift.md#frag-d5a86e76) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

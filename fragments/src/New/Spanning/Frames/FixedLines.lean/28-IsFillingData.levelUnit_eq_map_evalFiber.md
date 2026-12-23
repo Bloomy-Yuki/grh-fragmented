@@ -43,6 +43,9 @@ content_hash: dee5aec7961d
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`placeFiber`, `evalFiber`](17-placeFiber-and-1-more.md#frag-3635648f)
 - [`IsFillingData`](../../MainTerm/FillingLevel.lean/05-IsFillingData.md#frag-5a8c8e4c) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
 - [`IsFillingData.exists_massIntegral_pi_eq`](29-IsFillingData.exists_massIntegral_pi_eq.md#frag-a9a2fce8)
@@ -71,7 +74,7 @@ lemma IsFillingData.levelUnit_eq_map_evalFiber (h : S.IsFillingData T F)
   rw [h.levelUnit_eq, (h' i).levelUnit_eq]
   rfl
 ```
-<sub>`frag:af82bd79` · L725–736 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`placeFiber`](17-placeFiber-and-1-more.md#frag-3635648f), [`IsFillingData`](../../MainTerm/FillingLevel.lean/05-IsFillingData.md#frag-5a8c8e4c), [`evalFiber`](17-placeFiber-and-1-more.md#frag-855bd2e7)</sub>
+<sub>`frag:af82bd79` · L725–736 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`placeFiber`](17-placeFiber-and-1-more.md#frag-3635648f), [`IsFillingData`](../../MainTerm/FillingLevel.lean/05-IsFillingData.md#frag-5a8c8e4c), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

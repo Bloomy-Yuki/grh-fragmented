@@ -42,7 +42,9 @@ content_hash: 8e9342a24600
 - [`existsUnique_tangentCoords_eq`](14-existsUnique_tangentCoords_eq.md#frag-058a69c8)
 - [`tangentCoords_zero`](10-tangentCoords_zero.md#frag-59013744)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_isTangentLog`](../../ThetaModuli/ThetaFamilyRigidity.lean/23-exists_isTangentLog.md#frag-cab1a2f0) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`Uniformisation.hasSignature_iff`](../../Uniformisation/HolomorphicFamilies.lean/29-Uniformisation.hasSignature_iff.md#frag-84412e20) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 <!-- /frag:links -->
 
 <a id="frag-10f87e26"></a>

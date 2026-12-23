@@ -38,6 +38,7 @@ content_hash: 63b32b09877f
 **Depends on:**
 - [`CompleteSplitting`](../../Formula/LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-fc89c7d8) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`𝔸`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -48,11 +49,15 @@ content_hash: 63b32b09877f
 - [`dualFrame`](../../../Weil/DualPair/MixedModel.lean/02-dualFrame.md#frag-70a121db) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`Space.coordMatrix`](../../../Weil/DualPair/ShortIsotropicVectors.lean/02-Space.coordMatrix.md#frag-7f08aaad) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
 - [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`lCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`stdForm_sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/28-stdForm_sum.md#frag-a47511b4) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`conjTranspose_map_toAdele`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-a7022917) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
+- [`homSource_kAdelic`](../../../Weil/DualPair/MixedModel.lean/08-homSource_kAdelic-and-4-more.md#frag-6950fa26) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`kronecker_mulVec_eq_matrixToVec`](../../../Weil/DualPair/WeilAction.lean/05-kronecker_mulVec_eq_matrixToVec.md#frag-51f9e559) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`rho_fromCols_zero_doubleDatum`](10-rho_fromCols_zero_doubleDatum.md#frag-f7d5ae5a)
 - [`zeroTerm_lagrangian_eq_theta`](../../Formula/LagrangianZeroTerms.lean/12-zeroTerm_lagrangian_eq_theta.md#frag-1e63eca7) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`zeroTerm_rho_kAdelic`](../../../Weil/MixedModel/ZeroTerm.lean/05-zeroTerm_apply-and-2-more.md#frag-9a5a6ea0) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 
 **Used by:**
 - [`mul_eq_zero_of_zeroTerm_ne_zero`](14-mul_eq_zero_of_zeroTerm_ne_zero.md#frag-2eebbc38)
@@ -79,7 +84,7 @@ lemma zeroTerm_doubleDatum_rho {p : Type} [Fintype p] [DecidableEq p]
         (matrixToVec (T.dualFrame⁻¹.val * Z * ((S.coordMatrix 1 (K * c))ᴴ * stdForm E s))) f)) =
       D.lagrangian.zeroTerm T (doubleDatum f' f) := by
 ```
-<sub>`frag:0df48984` · L253–263 · uses [`CompleteSplitting`](../../Formula/LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`CompleteSplitting.lagrangian`](../../Formula/LagrangianZeroTerms.lean/06-mixedValue-and-1-more.md#frag-91d88c16), [`doubleDatum`](04-doubleDatum.md#frag-c5322794) +4 more</sub>
+<sub>`frag:0df48984` · L253–263 · uses [`CompleteSplitting`](../../Formula/LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`CompleteSplitting.lagrangian`](../../Formula/LagrangianZeroTerms.lean/06-mixedValue-and-1-more.md#frag-91d88c16) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +118,7 @@ TODO(agent): one line saying what this block is.
   rw [← rho_fromCols_zero_doubleDatum, ← h_along, zeroTerm_lagrangian_eq_theta,
     zeroTerm_lagrangian_eq_theta, zeroTerm_rho_kAdelic]
 ```
-<sub>`frag:20c485ea` · L265–278 · uses [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`Space.coordMatrix`](../../../Weil/DualPair/ShortIsotropicVectors.lean/02-Space.coordMatrix.md#frag-7f08aaad), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`stdForm_sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/28-stdForm_sum.md#frag-a47511b4), [`conjTranspose_map_toAdele`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-a7022917), [`matrixToVec`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`dualFrame`](../../../Weil/DualPair/MixedModel.lean/02-dualFrame.md#frag-70a121db) +3 more</sub>
+<sub>`frag:20c485ea` · L265–278 · uses [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`Space.coordMatrix`](../../../Weil/DualPair/ShortIsotropicVectors.lean/02-Space.coordMatrix.md#frag-7f08aaad), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`lCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0), [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`stdForm_sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/28-stdForm_sum.md#frag-a47511b4) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

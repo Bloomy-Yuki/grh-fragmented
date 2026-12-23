@@ -39,6 +39,7 @@ content_hash: aec06203ec92
 - [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`FixesLambda`, `z`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-680346fe) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`bicommutant`](06-bicommutant.md#frag-ffb2d607)
 - [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877)
 - [`WittFq`](../Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791) · `src/Lib/PadicHodge/Kisin/Charts.lean`
@@ -69,7 +70,7 @@ then `z` divides `g • y - y` in B^+. -/
 lemma z_dvd_sub {y : BPlus} {g : Gp p} (hg : FixesLambda c.f g) (hy : y ∈ c.bicommutant) :
     ainfToBPlus c.z ∣ g • y - y := by
 ```
-<sub>`frag:fc43bda4` · L566–571 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`FixesLambda`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-680346fe), [`bicommutant`](06-bicommutant.md#frag-ffb2d607), [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877), [`z`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a)</sub>
+<sub>`frag:fc43bda4` · L566–571 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`FixesLambda`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-680346fe), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`bicommutant`](06-bicommutant.md#frag-ffb2d607), [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877), [`z`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +103,7 @@ TODO(agent): one line saying what this block is.
     simp [hg, hu, mul_assoc, ← mul_sub, -isUnit_map_iff]
   simpa [← mul_sub, IsUnit.pow, -isUnit_map_iff] using h_dvd
 ```
-<sub>`frag:0f60d0d9` · L573–585 · uses [`WittFq`](../Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`bicommutant`](06-bicommutant.md#frag-ffb2d607), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`z`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`eventually_exists_pow_mul_eq_add_z_mul`](27-eventually_exists_pow_mul_eq_add_z_mul.md#frag-3c216931), [`z_eq_teichmuller`](../Charts.lean/14-z_eq_teichmuller.md#frag-00bf65c7) +4 more</sub>
+<sub>`frag:0f60d0d9` · L573–585 · uses [`WittFq`](../Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`bicommutant`](06-bicommutant.md#frag-ffb2d607), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`z`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`eventually_exists_pow_mul_eq_add_z_mul`](27-eventually_exists_pow_mul_eq_add_z_mul.md#frag-3c216931) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

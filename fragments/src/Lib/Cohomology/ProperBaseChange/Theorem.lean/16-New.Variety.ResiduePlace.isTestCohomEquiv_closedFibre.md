@@ -46,6 +46,7 @@ content_hash: 66d5f1c07f03
 - [`IsProperOver`](../PlaceSpace.lean/02-IsProperOver.md#frag-db11591f) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 - [`isProperOver_placeSpace`](../PlaceSpace.lean/28-isProperOver_placeSpace.md#frag-e9e8ee08) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 - [`IsTestCohomEquiv.of_connected`](../../Etale/ProperFunctors.lean/17-IsTestCohomEquiv.of_connected.md#frag-e189730a) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`isCohomContinuous`](../../Etale/ProperFunctors.lean/26-isCohomContinuous.md#frag-ece3a949) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`isRelAffine_zeroPoints`](../../Etale/FilteredLimits.lean/22-isRelAffine_zeroPoints-and-2-more.md#frag-93e3a41c) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`New.Variety.ResiduePlace.isZeroLocusFamily_killingPlaces`](15-New.Variety.ResiduePlace.isZeroLocusFamily_killingPlaces.md#frag-3af18974)
 - [`killingPlaces`](../PlaceSpace.lean/18-killingPlaces-and-1-more.md#frag-52a01d1e) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
@@ -129,7 +130,7 @@ TODO(agent): one line saying what this block is.
       simpa using J.add_mem (hqJ h_compl) (J.mul_mem_left y htJ)
     exact isTestCohomEquiv_closedFibre_killingPlaces z hℓ q
 ```
-<sub>`frag:726f0be1` · L616–645 · uses [`IsProperOver`](../PlaceSpace.lean/02-IsProperOver.md#frag-db11591f), [`placeSpaceMap`](../PlaceSpace.lean/14-placeSpaceMap.md#frag-573fb4cd), [`isProperOver_placeSpace`](../PlaceSpace.lean/28-isProperOver_placeSpace.md#frag-e9e8ee08), [`IsTestCohomEquiv.of_connected`](../../Etale/ProperFunctors.lean/17-IsTestCohomEquiv.of_connected.md#frag-e189730a), [`isRelAffine_zeroPoints`](../../Etale/FilteredLimits.lean/22-isRelAffine_zeroPoints-and-2-more.md#frag-93e3a41c), [`New.Variety.ResiduePlace.isZeroLocusFamily_killingPlaces`](15-New.Variety.ResiduePlace.isZeroLocusFamily_killingPlaces.md#frag-3af18974), [`killingPlaces`](../PlaceSpace.lean/18-killingPlaces-and-1-more.md#frag-52a01d1e), [`isRelAffine_killingPlaces`](../PlaceSpace.lean/21-isRelAffine_killingPlaces.md#frag-32d800f6) +3 more</sub>
+<sub>`frag:726f0be1` · L616–645 · uses [`IsProperOver`](../PlaceSpace.lean/02-IsProperOver.md#frag-db11591f), [`placeSpaceMap`](../PlaceSpace.lean/14-placeSpaceMap.md#frag-573fb4cd), [`isProperOver_placeSpace`](../PlaceSpace.lean/28-isProperOver_placeSpace.md#frag-e9e8ee08), [`IsTestCohomEquiv.of_connected`](../../Etale/ProperFunctors.lean/17-IsTestCohomEquiv.of_connected.md#frag-e189730a), [`isCohomContinuous`](../../Etale/ProperFunctors.lean/26-isCohomContinuous.md#frag-ece3a949), [`isRelAffine_zeroPoints`](../../Etale/FilteredLimits.lean/22-isRelAffine_zeroPoints-and-2-more.md#frag-93e3a41c), [`New.Variety.ResiduePlace.isZeroLocusFamily_killingPlaces`](15-New.Variety.ResiduePlace.isZeroLocusFamily_killingPlaces.md#frag-3af18974), [`killingPlaces`](../PlaceSpace.lean/18-killingPlaces-and-1-more.md#frag-52a01d1e) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

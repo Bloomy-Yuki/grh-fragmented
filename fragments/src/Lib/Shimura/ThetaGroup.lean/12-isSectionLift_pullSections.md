@@ -37,13 +37,14 @@ content_hash: 30b8b0ae27d3
 
 **Depends on:**
 - [`IsSectionLift`](03-IsSectionLift-and-2-more.md#frag-8dead5ab)
+- [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`pullSections`](07-pullSections.md#frag-adb85bcd)
 - [`pull`, `IsFrame`, `IsSection`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357) · `src/Lib/General/Geometry/LineBundles.lean`
-- [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`isUnit_transition`](../../General/Geometry/LineBundles.lean/28-transition_mul_transition-and-3-more.md#frag-b3793af1) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`PointFn.IsRegularOn`](../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
+- [`apply_mem_of_forall_apply_sectionLift_mem`](../IntegralModel/UniversalFamily.lean/08-apply_mem_of_forall_apply_sectionLift_mem.md#frag-5e793292) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPullbackAlong`](../IntegralModel/UniversalFamily.lean/09-New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPul.md#frag-3851083f) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`IsTranslationLift.pow`](18-IsTranslationLift.pow.md#frag-bc3fb7cf)
 - [`FullLevelStructure.exists_pullback`](../ThetaModuli/ThetaFamilyRigidity.lean/26-FullLevelStructure.exists_pullback.md#frag-92c3fcda) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
@@ -62,7 +63,7 @@ TODO(agent): one line saying what this block is.
 to sections of `M = f^* L`. -/
 lemma isSectionLift_pullSections : IsSectionLift M L f (pullSections φ hf e) := by
 ```
-<sub>`frag:81e7e5b2` · L238–240 · uses [`IsSectionLift`](03-IsSectionLift-and-2-more.md#frag-8dead5ab), [`pullSections`](07-pullSections.md#frag-adb85bcd)</sub>
+<sub>`frag:81e7e5b2` · L238–240 · uses [`IsSectionLift`](03-IsSectionLift-and-2-more.md#frag-8dead5ab), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`pullSections`](07-pullSections.md#frag-adb85bcd), [`pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +91,7 @@ TODO(agent): one line saying what this block is.
   · obtain ⟨⟨-, hs_cocycle⟩, -⟩ := s.prop
     exact hs_cocycle i a B (t ≫ f)
 ```
-<sub>`frag:161d587d` · L242–249 · uses [`pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`isUnit_transition`](../../General/Geometry/LineBundles.lean/28-transition_mul_transition-and-3-more.md#frag-b3793af1), [`IsFrame`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-9d63ea3f), [`IsSection`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`PointFn.IsRegularOn`](../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8)</sub>
+<sub>`frag:161d587d` · L242–249 · uses [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`isUnit_transition`](../../General/Geometry/LineBundles.lean/28-transition_mul_transition-and-3-more.md#frag-b3793af1), [`IsFrame`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-9d63ea3f), [`IsSection`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`PointFn.IsRegularOn`](../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -48,6 +48,7 @@ content_hash: d4fbdf4d5444
 - [`toHCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`geometricSide`](../ReduciblePolynomials.lean/06-geometricSide.md#frag-145e3151) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
 - [`diagTorusK`](../../../DiscreteSeries/Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
+- [`HasLargeGap`, `lowestKType`, `dsKernel`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`exists_tsum_signedClasses_eq`](14-exists_tsum_signedClasses_eq.md#frag-a8f749fa)
 - [`FrameClass`, `frameClass`](../OrbitalUnfolding.lean/03-FrameClass-and-1-more.md#frag-842f5688) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`classIntegral`, `signedClasses`](../OrbitalUnfolding.lean/05-signedClasses-and-3-more.md#frag-1b1ac133) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
@@ -91,7 +92,7 @@ theorem exists_geometricSide_singleton_eq [Nonempty n] (hB : 13 * card n ^ 3 ≤
         c * ∏ w : InfinitePlace E,
           star ((toHCParam 1 (l w)).lowestKType.kTypeChar (diagTorusK (z w))) := by
 ```
-<sub>`frag:59e1ecd3` · L639–654 · uses [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`HasPrimitiveRoot5040`](../../Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`numberedRoots`](../../../Shimura/HeckeTower/HeckeData.lean/15-numberedRoots.md#frag-485b1741), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`typeKernel`](../../AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) +3 more</sub>
+<sub>`frag:59e1ecd3` · L639–654 · uses [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`HasPrimitiveRoot5040`](../../Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`numberedRoots`](../../../Shimura/HeckeTower/HeckeData.lean/15-numberedRoots.md#frag-485b1741), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`typeKernel`](../../AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -147,7 +148,7 @@ TODO(agent): one line saying what this block is.
 
 end Space
 ```
-<sub>`frag:49b5034f` · L656–691 · uses [`exists_tsum_signedClasses_eq`](14-exists_tsum_signedClasses_eq.md#frag-a8f749fa), [`FrameClass`](../OrbitalUnfolding.lean/03-FrameClass-and-1-more.md#frag-842f5688), [`classIntegral`](../OrbitalUnfolding.lean/05-signedClasses-and-3-more.md#frag-1b1ac133), [`typeKernel`](../../AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`signedClasses`](../OrbitalUnfolding.lean/05-signedClasses-and-3-more.md#frag-fb9f791c), [`geometricSide`](../ReduciblePolynomials.lean/06-geometricSide.md#frag-145e3151), [`hasSum_classIntegral`](../OrbitalUnfolding.lean/16-hasSum_classIntegral.md#frag-976088db), [`exists_frameClass_eq_of_classIntegral_ne_zero`](../OrbitalUnfolding.lean/10-exists_frameClass_eq_of_classIntegral_ne_zero.md#frag-6ee4e207) +10 more</sub>
+<sub>`frag:49b5034f` · L656–691 · uses [`exists_tsum_signedClasses_eq`](14-exists_tsum_signedClasses_eq.md#frag-a8f749fa), [`FrameClass`](../OrbitalUnfolding.lean/03-FrameClass-and-1-more.md#frag-842f5688), [`classIntegral`](../OrbitalUnfolding.lean/05-signedClasses-and-3-more.md#frag-1b1ac133), [`typeKernel`](../../AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`signedClasses`](../OrbitalUnfolding.lean/05-signedClasses-and-3-more.md#frag-fb9f791c), [`geometricSide`](../ReduciblePolynomials.lean/06-geometricSide.md#frag-145e3151), [`hasSum_classIntegral`](../OrbitalUnfolding.lean/16-hasSum_classIntegral.md#frag-976088db), [`exists_frameClass_eq_of_classIntegral_ne_zero`](../OrbitalUnfolding.lean/10-exists_frameClass_eq_of_classIntegral_ne_zero.md#frag-6ee4e207) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

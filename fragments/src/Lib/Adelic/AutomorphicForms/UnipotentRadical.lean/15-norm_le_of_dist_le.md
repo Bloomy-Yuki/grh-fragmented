@@ -37,16 +37,20 @@ content_hash: 89e7b9b813df
 
 **Depends on:**
 - [`IsCuspKernel`](../RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
-- [`stdForm`, `G`, `GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`GInf`, `stdForm`, `G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`evalInf`](../../Unitary/Defs.lean/03-evalInf.md#frag-1c345c59) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`unipotentRadical`](03-unipotentRadical.md#frag-12ffb742)
 - [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`norm_le_of_integral_eq_zero`](14-norm_le_of_integral_eq_zero.md#frag-eb882b5c)
 - [`integral_unipotentRadical_eq_zero`](12-integral_unipotentRadical_eq_zero.md#frag-7164d0ed)
 - [`isFiniteMeasure_quotMeasure_of_isCompact`](13-isFiniteMeasure_quotMeasure_of_isCompact.md#frag-9df8754c)
+- [`Subgroup.FixesLeft`](../../QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-94190c4e) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`Space.norm_le_of_oscillation`](../Cuspidality.lean/22-Space.norm_le_of_oscillation.md#frag-e81ea1b3) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 <!-- /frag:links -->
 
 <a id="frag-95c20994"></a>
@@ -81,7 +85,7 @@ end New
 
 end Cuspidal
 ```
-<sub>`frag:95c20994` · L317–338 · uses [`IsCuspKernel`](../RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`stdForm`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`evalInf`](../../Unitary/Defs.lean/03-evalInf.md#frag-1c345c59), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotentRadical`](03-unipotentRadical.md#frag-12ffb742), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) +3 more</sub>
+<sub>`frag:95c20994` · L317–338 · uses [`IsCuspKernel`](../RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`stdForm`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`evalInf`](../../Unitary/Defs.lean/03-evalInf.md#frag-1c345c59), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotentRadical`](03-unipotentRadical.md#frag-12ffb742), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

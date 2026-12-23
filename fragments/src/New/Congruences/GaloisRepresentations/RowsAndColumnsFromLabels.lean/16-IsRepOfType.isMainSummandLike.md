@@ -37,8 +37,13 @@ content_hash: c6c74ad77245
 
 **Depends on:**
 - [`IsLiftSetting`](../SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`_root_.New.GalRep`, `IsFiniteTypeAt`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`ResField`, `FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`_root_.New.GalRep`, `IsFiniteTypeAt`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`IsRepOfType`](../SelmerHypotheses.lean/36-IsRepOfType.md#frag-5ba53108) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`scaledTypePoly`](../SelmerHypotheses.lean/32-normalisedRep-and-1-more.md#frag-52c2c0eb) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`IsMainSummandWeights`](../../LocalLoss/Basic.lean/03-IsMainSummandWeights.md#frag-f77024af) · `src/New/Congruences/LocalLoss/Basic.lean`
@@ -48,9 +53,11 @@ content_hash: c6c74ad77245
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace.isPlaceOver_placeOver`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/11-FinPlace.isPlaceOver_placeOver.md#frag-a058cfc1) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`charP_quotient`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/21-exists_natCast_mem-and-3-more.md#frag-148ab7bf) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`placesAboveM`, `AbsGal`](../SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-e8697966) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`valuation_natCast_eq_one_iff`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-9857e52f) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`IsRepOfType.exists_inertia_isRoot_charpoly`](14-IsRepOfType.exists_inertia_isRoot_charpoly.md#frag-d0483de0)
 - [`norm_pow_sub_pow_eq_one`](02-norm_pow_sub_pow_eq_one.md#frag-e2d6ff8d)
 - [`IsRepOfType.exists_map_pow_eq_one_and_ellVal_det_le`](09-IsRepOfType.exists_map_pow_eq_one_and_ellVal_det_le.md#frag-383671e4)
@@ -58,7 +65,8 @@ content_hash: c6c74ad77245
 - [`not_q₂_dvd_mul_pow_mul`](04-not_q2_dvd_mul_pow_mul.md#frag-cde3d0a2)
 - [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb) · `src/Lib/ClassField/Local/ArtinMap.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsRepOfType.isMainSummandLike_twistByChar`](../RowsFromEigensystems.lean/10-IsRepOfType.isMainSummandLike_twistByChar.md#frag-79d5cfd7) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 <!-- /frag:links -->
 
 <a id="frag-14d230c6"></a>
@@ -88,7 +96,7 @@ lemma IsRepOfType.isMainSummandLike (hc : IsLiftSetting O c ϑ) {R : GalRep ℓ 
     {J : (D.E →+* ℂ) → Multiset ℤ} (hR : IsRepOfType (m := r) O k J (Selmer.scaledTypePoly O c) ∅ R)
     (hJ : IsMainSummandWeights D (card r) k J) : IsMainSummandLike D k J R := by
 ```
-<sub>`frag:14d230c6` · L561–577 · uses [`IsLiftSetting`](../SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsRepOfType`](../SelmerHypotheses.lean/36-IsRepOfType.md#frag-5ba53108), [`scaledTypePoly`](../SelmerHypotheses.lean/32-normalisedRep-and-1-more.md#frag-52c2c0eb), [`IsMainSummandWeights`](../../LocalLoss/Basic.lean/03-IsMainSummandWeights.md#frag-f77024af), [`IsMainSummandLike`](../SelmerHypotheses.lean/26-IsMainSummandLike.md#frag-ee094026)</sub>
+<sub>`frag:14d230c6` · L561–577 · uses [`IsLiftSetting`](../SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -166,7 +174,7 @@ TODO(agent): one line saying what this block is.
       exists_scalar_cyclotomicChar := h_large.mono fun 𝒪 h𝒪 u hu ↦ (h𝒪 u hu).2
       exists_scalar_inertia := ⟨↑(s ^ e), h_inertia, τ y, h_scalar, h_unit⟩ }
 ```
-<sub>`frag:8e808c51` · L579–636 · uses [`chiMLocal`](../../../Derivatives/Field/ChosenPlaces.lean/09-chiMLocal.md#frag-04eedf07), [`IsLiftSetting.exists_isCommonRootPower`](13-IsLiftSetting.exists_isCommonRootPower.md#frag-ff5a8c4a), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`charP_quotient`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/21-exists_natCast_mem-and-3-more.md#frag-148ab7bf) +9 more</sub>
+<sub>`frag:8e808c51` · L579–636 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`chiMLocal`](../../../Derivatives/Field/ChosenPlaces.lean/09-chiMLocal.md#frag-04eedf07), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`IsLiftSetting.exists_isCommonRootPower`](13-IsLiftSetting.exists_isCommonRootPower.md#frag-ff5a8c4a), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

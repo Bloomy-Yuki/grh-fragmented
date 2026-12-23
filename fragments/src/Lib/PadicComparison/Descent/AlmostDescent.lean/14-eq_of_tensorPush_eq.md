@@ -37,12 +37,14 @@ content_hash: ba29db9ca969
 
 **Depends on:**
 - [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`tensorWith`](../TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`tensorPush`](10-tensorPush.md#frag-848bdd72)
 - [`shortExact_of_app`](../../../Cohomology/Etale/Basic.lean/59-shortExact_of_app.md#frag-881f5032) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`tensorCoeffMap`](12-tensorCoeffMap.md#frag-be87eaa3)
 - [`covariant`](../../../General/Algebra/LongExactSequences.lean/12-covariant.md#frag-6ba23d84) · `src/Lib/General/Algebra/LongExactSequences.lean`
+- [`LongExactSeq.f_injective_of_g_surjective`](../../../General/Algebra/LongExactSequences.lean/20-LongExactSeq.f_injective_of_g_surjective.md#frag-40c5d14a) · `src/Lib/General/Algebra/LongExactSequences.lean`
 
 **Used by:**
 - [`DepthVanishing.subsingleton_of_isWeaklyRegular`](../../../Cohomology/Hodge/DepthVanishing.lean/09-DepthVanishing.subsingleton_of_isWeaklyRegular.md#frag-b90ea75e) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
@@ -66,7 +68,7 @@ lemma eq_of_tensorPush_eq {y : H K (moduleCoeff (Φ ⋙ tensorWith S M)) n} (h_e
     (h_vanish : ∀ m < n, Subsingleton (H K (moduleCoeff (Φ ⋙ tensorWith S M'')) m)) :
     tensorPush f z = tensorPush f y → z = y := by
 ```
-<sub>`frag:b0e8daee` · L339–345 · uses [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`tensorWith`](../TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`tensorPush`](10-tensorPush.md#frag-848bdd72)</sub>
+<sub>`frag:b0e8daee` · L339–345 · uses [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`tensorWith`](../TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`tensorPush`](10-tensorPush.md#frag-848bdd72)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ TODO(agent): one line saying what this block is.
       (h_short.map_of_exact ((whiskeringRight C _ _).obj AddCommGrpCat.uliftFunctor))
       K).f_injective_of_g_surjective (fun m hm x ↦ ⟨0, (h_vanish m hm).elim _ x⟩) h_eq
 ```
-<sub>`frag:c6fd2fa8` · L347–357 · uses [`shortExact_of_app`](../../../Cohomology/Etale/Basic.lean/59-shortExact_of_app.md#frag-881f5032), [`tensorCoeffMap`](12-tensorCoeffMap.md#frag-be87eaa3), [`covariant`](../../../General/Algebra/LongExactSequences.lean/12-covariant.md#frag-6ba23d84)</sub>
+<sub>`frag:c6fd2fa8` · L347–357 · uses [`shortExact_of_app`](../../../Cohomology/Etale/Basic.lean/59-shortExact_of_app.md#frag-881f5032), [`tensorCoeffMap`](12-tensorCoeffMap.md#frag-be87eaa3), [`covariant`](../../../General/Algebra/LongExactSequences.lean/12-covariant.md#frag-6ba23d84), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`LongExactSeq.f_injective_of_g_surjective`](../../../General/Algebra/LongExactSequences.lean/20-LongExactSeq.f_injective_of_g_surjective.md#frag-40c5d14a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,9 @@ content_hash: 843530ad641e
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isotropicRowsIndex`](21-frameMiddle-and-9-more.md#frag-efc9ea9a)
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`GFin`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-8e207ca9) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`col_mem_colLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/40-single_mem_intVectors-and-1-more.md#frag-58aa7cb7) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`IndexBelow`](19-IndexBelow-and-2-more.md#frag-be1bff7b)
 
@@ -65,7 +68,7 @@ lemma isotropicRowsIndex_top : S.isotropicRowsIndex ⊤ k = 1 :=
 
 end
 ```
-<sub>`frag:40a5d406` · L512–519 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`isotropicRowsIndex`](21-frameMiddle-and-9-more.md#frag-efc9ea9a), [`col_mem_colLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/40-single_mem_intVectors-and-1-more.md#frag-58aa7cb7), [`IndexBelow`](19-IndexBelow-and-2-more.md#frag-be1bff7b)</sub>
+<sub>`frag:40a5d406` · L512–519 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`isotropicRowsIndex`](21-frameMiddle-and-9-more.md#frag-efc9ea9a), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`GFin`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`col_mem_colLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/40-single_mem_intVectors-and-1-more.md#frag-58aa7cb7), [`IndexBelow`](19-IndexBelow-and-2-more.md#frag-be1bff7b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

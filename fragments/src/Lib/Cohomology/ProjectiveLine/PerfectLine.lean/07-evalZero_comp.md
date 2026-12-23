@@ -36,6 +36,8 @@ content_hash: c50c9974f4c4
 **Source:** [`src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean` L130–131](../../../../../../src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean#L130-L131) · **File overview:** [PerfectLine.lean](README.md)
 
 **Depends on:**
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`evalZero`](03-monoidAlg-and-4-more.md#frag-ebdc1ecd)
 
 **Used by:**
@@ -54,7 +56,7 @@ content_hash: c50c9974f4c4
 @[simp]
 lemma evalZero_comp (g : b ⟶ b') : evalZero b ≫ g = evalZero b' := by aesop
 ```
-<sub>`frag:229f7f22` · L130–131 · uses [`evalZero`](03-monoidAlg-and-4-more.md#frag-ebdc1ecd)</sub>
+<sub>`frag:229f7f22` · L130–131 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`evalZero`](03-monoidAlg-and-4-more.md#frag-ebdc1ecd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

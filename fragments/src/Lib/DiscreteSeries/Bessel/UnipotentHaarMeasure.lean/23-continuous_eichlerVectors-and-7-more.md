@@ -45,6 +45,7 @@ content_hash: 2cb289b284e7
 
 **Depends on:**
 - [`eichlerVectors`, `eichlerScalars`](22-eichlerVectors-and-1-more.md#frag-98ffa8bd)
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`, `UnipotentParams`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`eichlerMatrix`](19-instance-IsUnimodularHaar-s.besselHaar-and-1-more.md#frag-46c168dd)
 - [`inclMatrix_gram_mul_eq_self`, `inclMatrix_gram_mul_eq_zero`, `inclMatrix_gram_eq_one`, `inclMatrix_gram_eq_zero`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-ff5f693d) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -73,7 +74,7 @@ TODO(agent): one line saying what this block is.
 lemma continuous_eichlerVectors : Continuous (eichlerVectors (𝔰 := 𝔰)) := by
   fun_prop [eichlerVectors]
 ```
-<sub>`frag:cb996f97` · L715–717 · uses [`eichlerVectors`](22-eichlerVectors-and-1-more.md#frag-98ffa8bd)</sub>
+<sub>`frag:cb996f97` · L715–717 · uses [`eichlerVectors`](22-eichlerVectors-and-1-more.md#frag-98ffa8bd), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ TODO(agent): one line saying what this block is.
 lemma continuous_eichlerScalars : Continuous (eichlerScalars (𝔰 := 𝔰)) := by
   fun_prop [eichlerScalars]
 ```
-<sub>`frag:3479f9e3` · L720–722 · uses [`eichlerScalars`](22-eichlerVectors-and-1-more.md#frag-262e8161)</sub>
+<sub>`frag:3479f9e3` · L720–722 · uses [`eichlerScalars`](22-eichlerVectors-and-1-more.md#frag-262e8161), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +125,7 @@ lemma eichlerVectors_eq_of_coe_eq (hu : u.val.val = eichlerMatrix ω μ) : eichl
     Matrix.sub_mul, inclMatrix_gram_mul_eq_self, inclMatrix_gram_mul_eq_zero,
     inclMatrix_gram_eq_one, inclMatrix_gram_eq_zero]
 ```
-<sub>`frag:4f13d8d1` · L725–732 · uses [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`eichlerMatrix`](19-instance-IsUnimodularHaar-s.besselHaar-and-1-more.md#frag-46c168dd), [`eichlerVectors`](22-eichlerVectors-and-1-more.md#frag-98ffa8bd), [`inclMatrix_gram_mul_eq_self`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-ff5f693d), [`inclMatrix_gram_mul_eq_zero`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-5d188b4a), [`inclMatrix_gram_eq_one`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-64cef6d8), [`inclMatrix_gram_eq_zero`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-978f506c)</sub>
+<sub>`frag:4f13d8d1` · L725–732 · uses [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`eichlerMatrix`](19-instance-IsUnimodularHaar-s.besselHaar-and-1-more.md#frag-46c168dd), [`eichlerVectors`](22-eichlerVectors-and-1-more.md#frag-98ffa8bd), [`inclMatrix_gram_mul_eq_self`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-ff5f693d), [`inclMatrix_gram_mul_eq_zero`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-5d188b4a), [`inclMatrix_gram_eq_one`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-64cef6d8), [`inclMatrix_gram_eq_zero`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-978f506c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -150,7 +151,7 @@ lemma eichlerScalars_eq_of_coe_eq (hu : u.val.val = eichlerMatrix ω μ) : eichl
 
 end
 ```
-<sub>`frag:4512acfb` · L735–740 · uses [`eichlerMatrix`](19-instance-IsUnimodularHaar-s.besselHaar-and-1-more.md#frag-46c168dd), [`eichlerScalars`](22-eichlerVectors-and-1-more.md#frag-262e8161), [`inclMatrix_gram_mul_eq_self`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-ff5f693d), [`inclMatrix_gram_mul_eq_zero`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-5d188b4a), [`inclMatrix_gram_eq_one`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-64cef6d8), [`inclMatrix_gram_eq_zero`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-978f506c)</sub>
+<sub>`frag:4512acfb` · L735–740 · uses [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`eichlerMatrix`](19-instance-IsUnimodularHaar-s.besselHaar-and-1-more.md#frag-46c168dd), [`eichlerScalars`](22-eichlerVectors-and-1-more.md#frag-262e8161), [`inclMatrix_gram_mul_eq_self`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-ff5f693d), [`inclMatrix_gram_mul_eq_zero`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-5d188b4a), [`inclMatrix_gram_eq_one`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-64cef6d8), [`inclMatrix_gram_eq_zero`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-978f506c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -172,7 +173,7 @@ TODO(agent): one line saying what this block is.
 lemma eichlerVectors_unipotentOf (q : 𝔰.UnipotentParams) : eichlerVectors (unipotentOf q) = q.1ᴴ :=
   eichlerVectors_eq_of_coe_eq (coe_unipotentOf_eq_eichlerMatrix q)
 ```
-<sub>`frag:02a22d71` · L743–744 · uses [`UnipotentParams`](../Basic.lean/08-G1-and-9-more.md#frag-7af6305b), [`eichlerVectors`](22-eichlerVectors-and-1-more.md#frag-98ffa8bd), [`unipotentOf`](../Basic.lean/17-unipotentOf.md#frag-43e8e383), [`eichlerVectors_eq_of_coe_eq`](#frag-4f13d8d1), [`coe_unipotentOf_eq_eichlerMatrix`](21-coe_unipotentOf_eq_eichlerMatrix.md#frag-7cce12a6)</sub>
+<sub>`frag:02a22d71` · L743–744 · uses [`UnipotentParams`](../Basic.lean/08-G1-and-9-more.md#frag-7af6305b), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`eichlerVectors`](22-eichlerVectors-and-1-more.md#frag-98ffa8bd), [`unipotentOf`](../Basic.lean/17-unipotentOf.md#frag-43e8e383), [`eichlerVectors_eq_of_coe_eq`](#frag-4f13d8d1), [`coe_unipotentOf_eq_eichlerMatrix`](21-coe_unipotentOf_eq_eichlerMatrix.md#frag-7cce12a6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -195,7 +196,7 @@ lemma eichlerScalars_unipotentOf (q : 𝔰.UnipotentParams) :
     eichlerScalars (unipotentOf q) = (2⁻¹ : ℂ) • (q.1 * q.1ᴴ) - skewOfReal q.2 :=
   eichlerScalars_eq_of_coe_eq (coe_unipotentOf_eq_eichlerMatrix q)
 ```
-<sub>`frag:8cff47be` · L747–749 · uses [`UnipotentParams`](../Basic.lean/08-G1-and-9-more.md#frag-7af6305b), [`eichlerScalars`](22-eichlerVectors-and-1-more.md#frag-262e8161), [`unipotentOf`](../Basic.lean/17-unipotentOf.md#frag-43e8e383), [`skewOfReal`](../../../General/LinearAlgebra/HermitianMatrices.lean/16-skewOfReal.md#frag-01255770), [`eichlerScalars_eq_of_coe_eq`](#frag-4512acfb), [`coe_unipotentOf_eq_eichlerMatrix`](21-coe_unipotentOf_eq_eichlerMatrix.md#frag-7cce12a6)</sub>
+<sub>`frag:8cff47be` · L747–749 · uses [`UnipotentParams`](../Basic.lean/08-G1-and-9-more.md#frag-7af6305b), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`eichlerScalars`](22-eichlerVectors-and-1-more.md#frag-262e8161), [`unipotentOf`](../Basic.lean/17-unipotentOf.md#frag-43e8e383), [`skewOfReal`](../../../General/LinearAlgebra/HermitianMatrices.lean/16-skewOfReal.md#frag-01255770), [`eichlerScalars_eq_of_coe_eq`](#frag-4512acfb), [`coe_unipotentOf_eq_eichlerMatrix`](21-coe_unipotentOf_eq_eichlerMatrix.md#frag-7cce12a6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -220,7 +221,7 @@ lemma coe_eq_eichlerMatrix_of_mem_besselU0 {u : 𝔰.G₁} (hu : u ∈ besselU0)
   obtain ⟨q, rfl⟩ := mem_besselU0_iff_unipotentOf.1 hu
   rw [eichlerVectors_unipotentOf, eichlerScalars_unipotentOf, coe_unipotentOf_eq_eichlerMatrix]
 ```
-<sub>`frag:8d2f6c60` · L752–756 · uses [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`eichlerMatrix`](19-instance-IsUnimodularHaar-s.besselHaar-and-1-more.md#frag-46c168dd), [`eichlerVectors`](22-eichlerVectors-and-1-more.md#frag-98ffa8bd), [`eichlerScalars`](22-eichlerVectors-and-1-more.md#frag-262e8161), [`mem_besselU0_iff_unipotentOf`](../Basic.lean/29-mem_besselU0_iff_unipotentOf.md#frag-2257007a), [`eichlerVectors_unipotentOf`](#frag-02a22d71), [`eichlerScalars_unipotentOf`](#frag-8cff47be), [`coe_unipotentOf_eq_eichlerMatrix`](21-coe_unipotentOf_eq_eichlerMatrix.md#frag-7cce12a6)</sub>
+<sub>`frag:8d2f6c60` · L752–756 · uses [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`eichlerMatrix`](19-instance-IsUnimodularHaar-s.besselHaar-and-1-more.md#frag-46c168dd), [`eichlerVectors`](22-eichlerVectors-and-1-more.md#frag-98ffa8bd), [`eichlerScalars`](22-eichlerVectors-and-1-more.md#frag-262e8161), [`mem_besselU0_iff_unipotentOf`](../Basic.lean/29-mem_besselU0_iff_unipotentOf.md#frag-2257007a), [`eichlerVectors_unipotentOf`](#frag-02a22d71), [`eichlerScalars_unipotentOf`](#frag-8cff47be) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -246,7 +247,7 @@ lemma coe_mul_eq_eichlerMatrix {u v : 𝔰.G₁} (hu : u ∈ besselU0) (hv : v �
   rw [← eichlerMatrix_mul, ← coe_eq_eichlerMatrix_of_mem_besselU0 hu,
     ← coe_eq_eichlerMatrix_of_mem_besselU0 hv, Subgroup.coe_mul, Units.val_mul]
 ```
-<sub>`frag:3fefd8b0` · L759–764 · uses [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`eichlerMatrix`](19-instance-IsUnimodularHaar-s.besselHaar-and-1-more.md#frag-46c168dd), [`eichlerVectors`](22-eichlerVectors-and-1-more.md#frag-98ffa8bd), [`eichlerScalars`](22-eichlerVectors-and-1-more.md#frag-262e8161), [`eichlerMatrix_mul`](20-eichlerMatrix_mul.md#frag-66d467fe), [`coe_eq_eichlerMatrix_of_mem_besselU0`](#frag-8d2f6c60)</sub>
+<sub>`frag:3fefd8b0` · L759–764 · uses [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`eichlerMatrix`](19-instance-IsUnimodularHaar-s.besselHaar-and-1-more.md#frag-46c168dd), [`eichlerVectors`](22-eichlerVectors-and-1-more.md#frag-98ffa8bd), [`eichlerScalars`](22-eichlerVectors-and-1-more.md#frag-262e8161), [`eichlerMatrix_mul`](20-eichlerMatrix_mul.md#frag-66d467fe), [`coe_eq_eichlerMatrix_of_mem_besselU0`](#frag-8d2f6c60)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

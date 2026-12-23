@@ -37,6 +37,8 @@ content_hash: f9b101bf2df6
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`seesawDatum`](19-seesawDatum.md#frag-b11c02f5)
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -55,6 +57,7 @@ content_hash: f9b101bf2df6
 - [`translatedPointDatumY`](../EdgePairEvaluation.lean/57-residueMatrixCount-and-1-more.md#frag-59f848db) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`doubleLiftEvalY`](../EdgePairEvaluation.lean/56-doubleLiftEvalY.md#frag-a51e6227) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`finEval_arrowProduct_equivariant`](../EdgePairEvaluation.lean/51-finEval_arrowProduct_equivariant.md#frag-eb019713) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`inclXFin`](../../../../Lib/Weil/Periods/Grading.lean/44-besselFin-and-1-more.md#frag-ae386f95) · `src/Lib/Weil/Periods/Grading.lean`
 
 **Used by:**
 - [`seesaw_identity`](23-seesaw_identity.md#frag-883a758a)
@@ -74,7 +77,7 @@ TODO(agent): one line saying what this block is.
 by every tuple `b` with `b j` in the level `D.levelX j` of `X_j` and `b m = 1`. -/
 lemma isInvariant_seesawDatum (ϑ : D.TameChar) : (seesawDatum ϑ).IsInvariant ϑ := by
 ```
-<sub>`frag:ddda22a3` · L534–537 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`seesawDatum`](19-seesawDatum.md#frag-b11c02f5)</sub>
+<sub>`frag:ddda22a3` · L534–537 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`seesawDatum`](19-seesawDatum.md#frag-b11c02f5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +121,7 @@ TODO(agent): one line saying what this block is.
     simp (disch := lia) only [doubleLiftEvalY, dite_eq_left, dite_eq_right, h_lower, h_top, hb_top]
     exact DoubleLiftData.finEval_arrowProduct_equivariant _ _ _ (map_one _) _ _
 ```
-<sub>`frag:be19b1b9` · L539–562 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`gradingY`](../EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e), [`seesawDatum`](19-seesawDatum.md#frag-b11c02f5), [`map_cutSum`](../Cut.lean/14-map_cutSum.md#frag-409559c4), [`cutSum_comp_smul`](../Cut.lean/16-cutSum_comp_smul.md#frag-c7f14ce2) +11 more</sub>
+<sub>`frag:be19b1b9` · L539–562 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`gradingY`](../EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e), [`seesawDatum`](19-seesawDatum.md#frag-b11c02f5) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,7 +38,7 @@ content_hash: 6bf61a72b740
 **Depends on:**
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb) · `src/Lib/General/Measure/IdempotentKernel.lean`
-- [`HasLevel`, `G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G`, `HasLevel`, `GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`eventually_norm_realConv_sub_le`](11-eventually_norm_realConv_sub_le.md#frag-7c270c26)
 
@@ -61,7 +61,7 @@ integrable on G_∞, then R(α)F is continuous. -/
 theorem continuous_realConv (K : OpenSubgroup (Gf E n)) (hF : IsBoundedMeasurable F)
     (h_level : HasLevel F K) (hα : Integrable α) : Continuous (realConv α F) := by
 ```
-<sub>`frag:9529d392` · L365–368 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb), [`HasLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde)</sub>
+<sub>`frag:9529d392` · L365–368 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`HasLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +91,7 @@ TODO(agent): one line saying what this block is.
   rw [ContinuousAt, ← tendsto_sub_nhds_zero_iff, ← map_mul_left_nhds_one g]
   exact Filter.tendsto_map' (h_small.tendsto_zero_of_tendsto tendsto_const_nhds)
 ```
-<sub>`frag:ea6af365` · L370–379 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`eventually_norm_realConv_sub_le`](11-eventually_norm_realConv_sub_le.md#frag-7c270c26)</sub>
+<sub>`frag:ea6af365` · L370–379 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`eventually_norm_realConv_sub_le`](11-eventually_norm_realConv_sub_le.md#frag-7c270c26)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

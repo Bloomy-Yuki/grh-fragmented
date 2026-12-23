@@ -38,6 +38,7 @@ content_hash: df78473d24b3
 
 **Depends on:**
 - [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`LValueData.blockMeanSquare`](17-LValueData.blockMeanSquare.md#frag-4d319a59)
 - [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`chosenLevel`](../CharacterLift.lean/13-chosenLevel-and-1-more.md#frag-da6b2bc1) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
@@ -73,7 +74,7 @@ over the chosen places and `(q - 1) / q` over the twist places (`q` the norm of 
 lemma LValueData.blockMass_eq_blockMeanSquare_div :
     X.descentPair.blockMass = X.blockMeanSquare / stdLevelIndex X.chosenLevel := by
 ```
-<sub>`frag:e197cd46` · L371–380 · uses [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`LValueData.blockMeanSquare`](17-LValueData.blockMeanSquare.md#frag-4d319a59), [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae), [`chosenLevel`](../CharacterLift.lean/13-chosenLevel-and-1-more.md#frag-da6b2bc1)</sub>
+<sub>`frag:e197cd46` · L371–380 · uses [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e), [`LValueData.blockMeanSquare`](17-LValueData.blockMeanSquare.md#frag-4d319a59), [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae), [`chosenLevel`](../CharacterLift.lean/13-chosenLevel-and-1-more.md#frag-da6b2bc1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +110,7 @@ TODO(agent): one line saying what this block is.
           prod_inv_distrib]
         ring
 ```
-<sub>`frag:7a8f20e4` · L382–397 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`DescentPair.blockMass`](../../../Determinant/Norms/AdjointThetaLift.lean/25-DescentPair.blockMass.md#frag-18a3bed1), [`natCard_GL_unit_resField`](14-natCard_GL_unit_resField.md#frag-f0e02445), [`card_ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793), [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a), [`LValueData.blockMeanSquare`](17-LValueData.blockMeanSquare.md#frag-4d319a59) +3 more</sub>
+<sub>`frag:7a8f20e4` · L382–397 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e), [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`DescentPair.blockMass`](../../../Determinant/Norms/AdjointThetaLift.lean/25-DescentPair.blockMass.md#frag-18a3bed1), [`natCard_GL_unit_resField`](14-natCard_GL_unit_resField.md#frag-f0e02445), [`card_ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793), [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

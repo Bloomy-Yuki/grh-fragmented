@@ -37,6 +37,8 @@ content_hash: 7a4c00e88d86
 
 **Depends on:**
 - [`IsSmoothRep`](../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`New.Patching.adjoint_aeval_map_starRingEnd`](03-New.Patching.adjoint_aeval_map_starRingEnd.md#frag-742bffdc)
 
 **Used by:**
@@ -61,7 +63,7 @@ lemma New.Patching.aeval_conj_eq_zero {U U' : End ℂ ρ} {T : ℕ → ρ} {R : 
     (rec_U' : ∀ i < n, U' (T i.succ) = b i • (c i • U' (T 0) - T i)) :
     aeval U' (R.map (starRingEnd ℂ)) (T 0) = 0 := by
 ```
-<sub>`frag:e732eecf` · L253–260 · uses [`IsSmoothRep`](../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64)</sub>
+<sub>`frag:e732eecf` · L253–260 · uses [`IsSmoothRep`](../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -105,7 +105,7 @@ TODO(agent): one line saying what this block is.
   simpa [mul_pow, norm_sq_eq, Fintype.sum_prod_type, ← mul_sum, archCoords] using
     sum_le_sum fun w (_ : w ∈ univ) ↦ h_place w
 ```
-<sub>`frag:5fa3e9f7` · L479–497 · uses [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d)</sub>
+<sub>`frag:5fa3e9f7` · L479–497 · uses [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

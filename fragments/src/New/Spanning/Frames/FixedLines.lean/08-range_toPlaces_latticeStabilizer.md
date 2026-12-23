@@ -39,6 +39,7 @@ content_hash: 7926ec0ee1e6
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
@@ -75,7 +76,7 @@ theorem range_toPlaces_latticeStabilizer [WeilData E] {S : Filling E 𝔰} {T : 
     ((S.toPlaces T).comp S.latticeStabilizer.subtype).range =
       unitaryLevel P.integers 1 (S.latticeMiddle (LocProd T)).splitGram := by
 ```
-<sub>`frag:5f4deaa1` · L190–200 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`toPlaces`](../../MainTerm/FillingLevel.lean/04-entrySet-and-1-more.md#frag-660b8e06), [`latticeStabilizer`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`unitaryLevel`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f) +2 more</sub>
+<sub>`frag:5f4deaa1` · L190–200 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`toPlaces`](../../MainTerm/FillingLevel.lean/04-entrySet-and-1-more.md#frag-660b8e06), [`latticeStabilizer`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-ddb6d550) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +107,7 @@ TODO(agent): one line saying what this block is.
     have hx_int : x ∈ S.latticeStabilizer := S.mem_latticeStabilizer_iff.2 ⟨hx_off, hy⟩
     exact ⟨⟨x, hx_int⟩, rfl⟩
 ```
-<sub>`frag:5aca3187` · L202–212 · uses [`IsIntegralOff`](../../MainTerm/FillingLevel.lean/02-IsIntegralOff-and-2-more.md#frag-5c54a2bd), [`toPlaces`](../../MainTerm/FillingLevel.lean/04-entrySet-and-1-more.md#frag-660b8e06), [`unitaryLevel`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`mem_latticeStabilizer_iff`](../../MainTerm/FillingLevel.lean/12-mem_latticeStabilizer_iff.md#frag-90e178e0), [`exists_isIntegralOff_toPlaces_eq`](../../MainTerm/FillingLevel.lean/10-exists_isIntegralOff_toPlaces_eq.md#frag-49862f3f), [`latticeStabilizer`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-ddb6d550)</sub>
+<sub>`frag:5aca3187` · L202–212 · uses [`IsIntegralOff`](../../MainTerm/FillingLevel.lean/02-IsIntegralOff-and-2-more.md#frag-5c54a2bd), [`toPlaces`](../../MainTerm/FillingLevel.lean/04-entrySet-and-1-more.md#frag-660b8e06), [`unitaryLevel`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`mem_latticeStabilizer_iff`](../../MainTerm/FillingLevel.lean/12-mem_latticeStabilizer_iff.md#frag-90e178e0), [`exists_isIntegralOff_toPlaces_eq`](../../MainTerm/FillingLevel.lean/10-exists_isIntegralOff_toPlaces_eq.md#frag-49862f3f) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

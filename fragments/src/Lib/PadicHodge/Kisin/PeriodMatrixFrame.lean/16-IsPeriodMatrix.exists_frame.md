@@ -39,6 +39,7 @@ content_hash: a52dba5af1ca
 **Depends on:**
 - [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`IsPeriodMatrix`](../PeriodMatrixBasis.lean/10-IsPeriodMatrix.md#frag-ec41f219) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`Ainf`, `FrobGal`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`S`, `FixesThetaZ`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -60,7 +61,8 @@ content_hash: a52dba5af1ca
 - [`IsPeriodMatrix.exists_mul_smul_eq_of_fixesThetaZ`](12-IsPeriodMatrix.exists_mul_smul_eq_of_fixesThetaZ.md#frag-85c801dc)
 - [`mulVec_injective`](../PeriodMatrixBasis.lean/18-mulVec_injective-and-1-more.md#frag-72e683e4) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.Lift.uniform_period_bound`](../../Limit/CrystallineLimit.lean/06-New.Lift.uniform_period_bound.md#frag-27ff3246) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 <!-- /frag:links -->
 
 <a id="frag-fd1c1674"></a>
@@ -93,7 +95,7 @@ lemma IsPeriodMatrix.exists_frame {U : Matrix d d BPlus} {h : ℕ} {v : Ainfˣ}
       ∀ g : Gp p, c.FixesThetaZ g → ∃ G : Matrix d d Ainf,
         g • Z = Z * Matrix.map G ainfToBPlus := by
 ```
-<sub>`frag:fd1c1674` · L471–490 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`IsPeriodMatrix`](../PeriodMatrixBasis.lean/10-IsPeriodMatrix.md#frag-ec41f219), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) +3 more</sub>
+<sub>`frag:fd1c1674` · L471–490 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`IsPeriodMatrix`](../PeriodMatrixBasis.lean/10-IsPeriodMatrix.md#frag-ec41f219), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`E`](../Charts.lean/20-E.md#frag-8b1e2845) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -160,7 +162,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Lift.Chart
 ```
-<sub>`frag:19e038cb` · L492–538 · uses [`exists_basis`](../PeriodMatrixBasis.lean/26-exists_basis.md#frag-4186f29b), [`exists_bicommutant_mul_phi_E_eq_one`](../Bicommutant.lean/25-exists_bicommutant_mul_phi_E_eq_one.md#frag-b3f863e9), [`exists_bicommutant_mul_p_eq_one`](../Bicommutant.lean/16-exists_bicommutant_mul_p_eq_one.md#frag-8e7fb336), [`exists_mul_map_eq_frobenius_smul`](11-exists_mul_map_eq_frobenius_smul.md#frag-af578113), [`FrobGal`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-0bcca950), [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f), [`constantCoeff_det_ne_zero`](10-constantCoeff_det_ne_zero.md#frag-58eabeba), [`not_dvd_det_of_frobenius`](07-not_dvd_det_of_frobenius.md#frag-37e5919c) +11 more</sub>
+<sub>`frag:19e038cb` · L492–538 · uses [`exists_basis`](../PeriodMatrixBasis.lean/26-exists_basis.md#frag-4186f29b), [`exists_bicommutant_mul_phi_E_eq_one`](../Bicommutant.lean/25-exists_bicommutant_mul_phi_E_eq_one.md#frag-b3f863e9), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`exists_bicommutant_mul_p_eq_one`](../Bicommutant.lean/16-exists_bicommutant_mul_p_eq_one.md#frag-8e7fb336), [`exists_mul_map_eq_frobenius_smul`](11-exists_mul_map_eq_frobenius_smul.md#frag-af578113), [`FrobGal`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-0bcca950), [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f), [`constantCoeff_det_ne_zero`](10-constantCoeff_det_ne_zero.md#frag-58eabeba) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

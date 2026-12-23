@@ -37,6 +37,7 @@ content_hash: fc0a669f2784
 
 **Depends on:**
 - [`RealComplexForm.riemannForm`](07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21)
+- [`RealComplexForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a)
 
 **Used by:**
 - [`multiplier_eq_neg_sigmaSign`](../../../CM/Sigma/ThetaSections.lean/07-multiplier_eq_neg_sigmaSign.md#frag-783f5d83) · `src/Lib/CM/Sigma/ThetaSections.lean`
@@ -67,7 +68,7 @@ content_hash: fc0a669f2784
 ```lean4
 lemma riemannForm_def : B.riemannForm u v = (B u v - B v u).im / (2 * π) := rfl
 ```
-<sub>`frag:fc5d4edb` · L137–137 · uses [`RealComplexForm.riemannForm`](07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21)</sub>
+<sub>`frag:fc5d4edb` · L137–137 · uses [`RealComplexForm.riemannForm`](07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21), [`RealComplexForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

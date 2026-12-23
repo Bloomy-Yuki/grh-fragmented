@@ -39,9 +39,10 @@ content_hash: 1213300a7bba
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
-- [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`GInf`, `G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`formRep`](../../AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Form`](../../AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`measureReal_pos_of_isLevel`](../../Reduction/DefiniteClassSums.lean/08-measureReal_eq_inv_stdLevelIndex-and-1-more.md#frag-5e365ed5) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
@@ -76,7 +77,7 @@ lemma inner_kernel_form {K : Subgroup (Gf E n)} [hK : IsLevel K] (he : IsCuspKer
     (v : levelSpace (V.formRep e) K) :
     ⟪F, v⟫_ℂ = volume.real (K : Set (Gf E n)) * (v : V.Form e).1 g := by
 ```
-<sub>`frag:a0f53409` · L258–268 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`formRep`](../../AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b), [`Form`](../../AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc)</sub>
+<sub>`frag:a0f53409` · L258–268 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`formRep`](../../AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +123,7 @@ TODO(agent): one line saying what this block is.
     _ = volume.real (K : Set (Gf E n)) * v.1.1 g := by
         rw [v.1.2.realConv_eq he.integrable, hχ, mul_comm]
 ```
-<sub>`frag:fc3fce12` · L270–295 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`measureReal_pos_of_isLevel`](../../Reduction/DefiniteClassSums.lean/08-measureReal_eq_inv_stdLevelIndex-and-1-more.md#frag-5e365ed5), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`integral_quotMeasure_tsum`](../../QuotientMeasure/Basic.lean/25-integral_quotMeasure_tsum.md#frag-d2cef9b5), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`inner_eq_petersson`](../../AutomorphicForms/RealConvolution.lean/21-inner_eq_petersson.md#frag-f8b839b2), [`petersson`](../../AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0), [`Space.mem_levelSpace_formRep_iff`](../../AutomorphicForms/RealConvolution.lean/08-Space.formRep_apply-and-2-more.md#frag-663415da) +1 more</sub>
+<sub>`frag:fc3fce12` · L270–295 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`measureReal_pos_of_isLevel`](../../Reduction/DefiniteClassSums.lean/08-measureReal_eq_inv_stdLevelIndex-and-1-more.md#frag-5e365ed5), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`integral_quotMeasure_tsum`](../../QuotientMeasure/Basic.lean/25-integral_quotMeasure_tsum.md#frag-d2cef9b5), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`inner_eq_petersson`](../../AutomorphicForms/RealConvolution.lean/21-inner_eq_petersson.md#frag-f8b839b2) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

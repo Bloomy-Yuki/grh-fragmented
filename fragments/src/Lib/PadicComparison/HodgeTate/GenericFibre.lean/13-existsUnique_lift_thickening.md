@@ -38,6 +38,7 @@ content_hash: 94a91cdaa783
 
 **Depends on:**
 - [`Thickening`, `thickeningProj`](09-Thickening-and-2-more.md#frag-68078f71)
+- [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`genericStructureMap`](04-EmbeddedInQpBar-and-2-more.md#frag-45999b30)
 - [`GenericRing`](02-GenericRing.md#frag-0114f308)
 - [`ker_thickeningProj_sq`, `thickeningProj_surjective_and_ker_thetaGeneric`](12-thickeningProj_surjective_and_ker_thetaGeneric-and-1-more.md#frag-2d45f10d)
@@ -65,7 +66,7 @@ lemma existsUnique_lift_thickening :
     ∃! ρ : PadicAlgCl p →ₐ[ℤ_[p]] c.Thickening,
       ∀ z : PadicAlgCl p, c.thickeningProj (ρ z) = c.genericStructureMap z := by
 ```
-<sub>`frag:7b0a6e74` · L180–184 · uses [`Thickening`](09-Thickening-and-2-more.md#frag-68078f71), [`thickeningProj`](09-Thickening-and-2-more.md#frag-0d098326), [`genericStructureMap`](04-EmbeddedInQpBar-and-2-more.md#frag-45999b30)</sub>
+<sub>`frag:7b0a6e74` · L180–184 · uses [`Thickening`](09-Thickening-and-2-more.md#frag-68078f71), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`thickeningProj`](09-Thickening-and-2-more.md#frag-0d098326), [`genericStructureMap`](04-EmbeddedInQpBar-and-2-more.md#frag-45999b30)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +107,7 @@ TODO(agent): one line saying what this block is.
     ⟨liftOfSurjective s π h_surj h_nil, liftOfSurjective_apply s π h_surj h_nil⟩
     fun ρ ρ' hρ hρ' ↦ ext' c.thickeningProj h_nil ρ ρ' fun z ↦ by rw [hρ, hρ']
 ```
-<sub>`frag:391a86e9` · L186–206 · uses [`GenericRing`](02-GenericRing.md#frag-0114f308), [`thickeningProj`](09-Thickening-and-2-more.md#frag-0d098326), [`ker_thickeningProj_sq`](12-thickeningProj_surjective_and_ker_thetaGeneric-and-1-more.md#frag-2d45f10d), [`genericStructureMap`](04-EmbeddedInQpBar-and-2-more.md#frag-45999b30), [`Thickening`](09-Thickening-and-2-more.md#frag-68078f71), [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`thetaGeneric_algebraMap_ainf`](07-thetaGeneric_algebraMap_ainf.md#frag-28e3999e), [`OC.toPadicIntAlgHom`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/07-OC.toPadicIntAlgHom.md#frag-d8a7e435) +1 more</sub>
+<sub>`frag:391a86e9` · L186–206 · uses [`GenericRing`](02-GenericRing.md#frag-0114f308), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`thickeningProj`](09-Thickening-and-2-more.md#frag-0d098326), [`ker_thickeningProj_sq`](12-thickeningProj_surjective_and_ker_thetaGeneric-and-1-more.md#frag-2d45f10d), [`genericStructureMap`](04-EmbeddedInQpBar-and-2-more.md#frag-45999b30), [`Thickening`](09-Thickening-and-2-more.md#frag-68078f71), [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`thetaGeneric_algebraMap_ainf`](07-thetaGeneric_algebraMap_ainf.md#frag-28e3999e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

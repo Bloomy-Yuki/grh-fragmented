@@ -37,13 +37,14 @@ content_hash: c6e176604ec4
 
 **Depends on:**
 - [`QZChar.stepField`](09-QZChar.stepField.md#frag-02e94216)
+- [`QZChar`](../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`Ω`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`New.isCMField_of_forall_exists_conj`](../../General/NumberTheory/CMFields.lean/02-New.isCMField_of_forall_exists_conj.md#frag-050df314) · `src/Lib/General/NumberTheory/CMFields.lean`
 - [`cmConj`](../../GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-0c053a8a) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`conjGal`](../../GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`QZChar.ker`, `QZChar.toHom`](../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`QZChar.symmetrise`](06-QZChar.symmetrise-and-1-more.md#frag-7c0d0ada)
 - [`conjGal_conjGal`](../Global/CMSplittingCharacters.lean/32-idOrConjInv_true-and-5-more.md#frag-d445d8c1) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
-- [`Ω`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`cmConj_cmConj`](../../GaloisRep/Main/SelmerModules.lean/05-cmConj_cmConj.md#frag-fd0e4eb5) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`map_star_complex`](../../Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-4fcc3324) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_apply_smul_eq_of_comp_algebraMap_eq`](../Places/ProfiniteGalois.lean/07-exists_apply_smul_eq_of_comp_algebraMap_eq.md#frag-9046f235) · `src/Lib/ClassField/Places/ProfiniteGalois.lean`
@@ -96,7 +97,7 @@ instance : IsCMField (stepField χ) := by
 
 end
 ```
-<sub>`frag:c3d47276` · L335–369 · uses [`QZChar.stepField`](09-QZChar.stepField.md#frag-02e94216), [`New.isCMField_of_forall_exists_conj`](../../General/NumberTheory/CMFields.lean/02-New.isCMField_of_forall_exists_conj.md#frag-050df314), [`cmConj`](../../GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-0c053a8a), [`conjGal`](../../GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0), [`QZChar.ker`](../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0), [`QZChar.symmetrise`](06-QZChar.symmetrise-and-1-more.md#frag-7c0d0ada), [`conjGal_conjGal`](../Global/CMSplittingCharacters.lean/32-idOrConjInv_true-and-5-more.md#frag-d445d8c1), [`Ω`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) +4 more</sub>
+<sub>`frag:c3d47276` · L335–369 · uses [`QZChar.stepField`](09-QZChar.stepField.md#frag-02e94216), [`QZChar`](../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`Ω`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`New.isCMField_of_forall_exists_conj`](../../General/NumberTheory/CMFields.lean/02-New.isCMField_of_forall_exists_conj.md#frag-050df314), [`cmConj`](../../GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-0c053a8a), [`conjGal`](../../GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0), [`QZChar.ker`](../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0), [`QZChar.symmetrise`](06-QZChar.symmetrise-and-1-more.md#frag-7c0d0ada) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

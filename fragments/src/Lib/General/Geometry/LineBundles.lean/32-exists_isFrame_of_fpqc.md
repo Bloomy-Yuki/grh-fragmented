@@ -38,10 +38,11 @@ content_hash: 8710a940cd69
 **Depends on:**
 - [`PointFn`, `LandsIn`](02-specMap-and-2-more.md#frag-53689701)
 - [`pull`, `IsFrame`, `mul`, `inv`, `IsSection`](07-PointFn.pull-and-8-more.md#frag-adda6357)
-- [`PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8)
 - [`LineBundle`](06-LineBundle.md#frag-b1f0541f)
+- [`PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8)
 - [`exists_isSection_eq_mul`](29-exists_isSection_eq_mul.md#frag-2fe318ce)
 - [`landsIn_inf`](03-landsIn_inf-and-3-more.md#frag-14785b2c)
+- [`IsSection.isFrame_of_eq_mul`](30-IsSection.isFrame_of_eq_mul.md#frag-da23f30c)
 
 **Used by:**
 - [`New.Variety.eq_pull_zero_section`](../../../Shimura/AbelianScheme/Pairings.lean/15-New.Variety.eq_pull_zero_section.md#frag-f85fcc18) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
@@ -65,7 +66,7 @@ lemma exists_isFrame_of_fpqc (π : Y ⟶ X) [Flat π] [Surjective π] [QuasiComp
       LandsIn (t ≫ π) (L.opens i) → u i B t = u i B t') :
     ∃ s : ι → PointFn X, L.IsFrame s := by
 ```
-<sub>`frag:eb130b89` · L802–809 · uses [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`pull`](07-PointFn.pull-and-8-more.md#frag-adda6357), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca), [`IsFrame`](07-PointFn.pull-and-8-more.md#frag-9d63ea3f)</sub>
+<sub>`frag:eb130b89` · L802–809 · uses [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`pull`](07-PointFn.pull-and-8-more.md#frag-adda6357), [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca), [`IsFrame`](07-PointFn.pull-and-8-more.md#frag-9d63ea3f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ TODO(agent): one line saying what this block is.
     fun a B t t' h_image ha ↦ h_fibre a.1 B t t' h_image (landsIn_inf.1 ha).1
   exact ⟨s, s_sec.isFrame_of_eq_mul π u_frame one_frame s_eq⟩
 ```
-<sub>`frag:6882c0c6` · L811–818 · uses [`mul`](07-PointFn.pull-and-8-more.md#frag-1e13489c), [`inv`](07-PointFn.pull-and-8-more.md#frag-2a11b451), [`IsFrame`](07-PointFn.pull-and-8-more.md#frag-9d63ea3f), [`IsSection`](07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8), [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`exists_isSection_eq_mul`](29-exists_isSection_eq_mul.md#frag-2fe318ce), [`landsIn_inf`](03-landsIn_inf-and-3-more.md#frag-14785b2c)</sub>
+<sub>`frag:6882c0c6` · L811–818 · uses [`mul`](07-PointFn.pull-and-8-more.md#frag-1e13489c), [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`inv`](07-PointFn.pull-and-8-more.md#frag-2a11b451), [`IsFrame`](07-PointFn.pull-and-8-more.md#frag-9d63ea3f), [`IsSection`](07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8), [`exists_isSection_eq_mul`](29-exists_isSection_eq_mul.md#frag-2fe318ce), [`landsIn_inf`](03-landsIn_inf-and-3-more.md#frag-14785b2c) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

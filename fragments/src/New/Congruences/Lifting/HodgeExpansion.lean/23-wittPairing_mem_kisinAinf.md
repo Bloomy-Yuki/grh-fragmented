@@ -38,6 +38,8 @@ content_hash: f2f5846ec484
 
 **Depends on:**
 - [`Ambient`, `ainfLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`IsEquivariantPairing`, `wittPairing`](02-wittPairing-and-1-more.md#frag-51a450a2)
 - [`kisinAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`fracSpan`](../../../../Lib/PadicHodge/Kisin/Modules.lean/14-formsOfType-and-3-more.md#frag-e6eeb749) · `src/Lib/PadicHodge/Kisin/Modules.lean`
@@ -72,7 +74,7 @@ lemma wittPairing_mem_kisinAinf {x : L.Ambient}
     (hb : IsEquivariantPairing b) (hy : y ∈ A.kisinAinf) (hx : x ∈ L.kisinAinf) :
     wittPairing b y x ∈ C.kisinAinf := by
 ```
-<sub>`frag:5a92c3cf` · L552–557 · uses [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`IsEquivariantPairing`](02-wittPairing-and-1-more.md#frag-51a450a2), [`kisinAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45), [`wittPairing`](02-wittPairing-and-1-more.md#frag-35113145)</sub>
+<sub>`frag:5a92c3cf` · L552–557 · uses [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`IsEquivariantPairing`](02-wittPairing-and-1-more.md#frag-51a450a2), [`kisinAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45), [`wittPairing`](02-wittPairing-and-1-more.md#frag-35113145)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +105,7 @@ TODO(agent): one line saying what this block is.
     (Classical.arbitrary Letter) 0 fun κ ν hν σ hσ _ ↦ ?_
   simpa using mul_mem_hodgeFil (hy_int n σ hσ) (hx_int n ν hν.1)
 ```
-<sub>`frag:b7e411a6` · L559–569 · uses [`fracSpan`](../../../../Lib/PadicHodge/Kisin/Modules.lean/14-formsOfType-and-3-more.md#frag-e6eeb749), [`kisinAinf_le_fracSpan`](../../../../Lib/PadicHodge/Kisin/FrameTheorem.lean/04-kisinAinf_le_fracSpan.md#frag-55137856), [`wittPairing`](02-wittPairing-and-1-more.md#frag-35113145), [`saturateBy`](../../../../Lib/PadicHodge/Kisin/Modules.lean/02-instance-SMulCommClass-Z_-p-Ainf-WittCFlat-and-1-more.md#frag-7f333783), [`tau`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`ainfLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-ebcc57bb), [`wittPairing_mem_saturateBy`](04-wittPairing_mem_saturateBy.md#frag-5e0efcb8), [`wittPairing_mem_ainfLattice`](22-wittPairing_mem_ainfLattice.md#frag-a06d4dee) +5 more</sub>
+<sub>`frag:b7e411a6` · L559–569 · uses [`fracSpan`](../../../../Lib/PadicHodge/Kisin/Modules.lean/14-formsOfType-and-3-more.md#frag-e6eeb749), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`kisinAinf_le_fracSpan`](../../../../Lib/PadicHodge/Kisin/FrameTheorem.lean/04-kisinAinf_le_fracSpan.md#frag-55137856), [`wittPairing`](02-wittPairing-and-1-more.md#frag-35113145), [`saturateBy`](../../../../Lib/PadicHodge/Kisin/Modules.lean/02-instance-SMulCommClass-Z_-p-Ainf-WittCFlat-and-1-more.md#frag-7f333783), [`tau`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`ainfLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-ebcc57bb) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

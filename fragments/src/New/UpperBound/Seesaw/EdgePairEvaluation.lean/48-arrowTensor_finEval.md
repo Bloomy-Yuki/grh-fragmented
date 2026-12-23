@@ -38,6 +38,8 @@ content_hash: 8eba92ad1b55
 
 **Depends on:**
 - [`DoubleLiftData`](43-DoubleLiftData.md#frag-f20b85be)
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`arrowTensor`, `arrowProduct`, `flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-165897e0) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`finEval`](47-finEval.md#frag-2ebf26c9)
@@ -48,6 +50,8 @@ content_hash: 8eba92ad1b55
 - [`range_arrowTensor`](../../../../Lib/Weil/DualPair/TwoEdges.lean/14-range_arrowTensor.md#frag-a719dc86) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`zeroTermFin_mem_finitePart`](06-zeroTermFin_mem_finitePart.md#frag-58436383)
 - [`finHeisenbergOp_mem_finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/47-finHeisenbergOp_mem_finitePart.md#frag-2d0b6a93) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
 **Used by:**
 - [`finEval_arrowProduct_equivariant`](51-finEval_arrowProduct_equivariant.md#frag-ecccfaf8)
@@ -77,7 +81,7 @@ lemma arrowTensor_finEval (D : DoubleLiftData X'' q Y Y' Y'') (Φ : (V.hom V').f
     zeroTermFin_mem_finitePart D.splitting <|
       finHeisenbergOp_mem_finitePart _ (range_arrowTensor.le ⟨Φ ⊗ₜ Ψ, rfl⟩)
 ```
-<sub>`frag:863badc8` · L929–941 · uses [`DoubleLiftData`](43-DoubleLiftData.md#frag-f20b85be), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`arrowTensor`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-165897e0), [`finEval`](47-finEval.md#frag-2ebf26c9), [`arrowProduct`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-f41d76aa), [`zeroTermFin`](02-zeroTermFin.md#frag-013618af), [`splitting`](46-homZeroPart-and-1-more.md#frag-8bbb78f5), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424) +5 more</sub>
+<sub>`frag:863badc8` · L929–941 · uses [`DoubleLiftData`](43-DoubleLiftData.md#frag-f20b85be), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`arrowTensor`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-165897e0), [`finEval`](47-finEval.md#frag-2ebf26c9), [`arrowProduct`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-f41d76aa), [`zeroTermFin`](02-zeroTermFin.md#frag-013618af) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

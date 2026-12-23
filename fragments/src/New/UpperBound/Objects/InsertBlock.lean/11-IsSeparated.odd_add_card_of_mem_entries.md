@@ -38,6 +38,7 @@ content_hash: 6732e919895d
 
 **Depends on:**
 - [`IsSeparated`](04-IsSeparated.md#frag-367a3af9)
+- [`CentreSystem`](02-CentreSystem.md#frag-9f0f3b5f)
 - [`entries`, `block`](03-block-and-6-more.md#frag-4fdc01e9)
 - [`mem_centredBlock`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/04-mem_doubledBlock-and-3-more.md#frag-b5595775) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
 
@@ -60,7 +61,7 @@ in B) has the parity opposite to that of the length of the stem. -/
 lemma IsSeparated.odd_add_card_of_mem_entries (hX : X.IsSeparated h) (hB : B ⊆ X.centres)
     (hy : y ∈ X.entries B) : Odd (y + #X.stem) := by
 ```
-<sub>`frag:0abef1d2` · L189–193 · uses [`IsSeparated`](04-IsSeparated.md#frag-367a3af9), [`entries`](03-block-and-6-more.md#frag-4fdc01e9)</sub>
+<sub>`frag:0abef1d2` · L189–193 · uses [`IsSeparated`](04-IsSeparated.md#frag-367a3af9), [`CentreSystem`](02-CentreSystem.md#frag-9f0f3b5f), [`entries`](03-block-and-6-more.md#frag-4fdc01e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +88,7 @@ TODO(agent): one line saying what this block is.
     have h_length : X.length c % 2 = #X.stem % 2 := hX.length_mod_two c (hB hcB)
     grind
 ```
-<sub>`frag:bc4bd99b` · L195–201 · uses [`block`](03-block-and-6-more.md#frag-cb428f69), [`mem_centredBlock`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/04-mem_doubledBlock-and-3-more.md#frag-b5595775)</sub>
+<sub>`frag:bc4bd99b` · L195–201 · uses [`CentreSystem`](02-CentreSystem.md#frag-9f0f3b5f), [`block`](03-block-and-6-more.md#frag-cb428f69), [`mem_centredBlock`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/04-mem_doubledBlock-and-3-more.md#frag-b5595775)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

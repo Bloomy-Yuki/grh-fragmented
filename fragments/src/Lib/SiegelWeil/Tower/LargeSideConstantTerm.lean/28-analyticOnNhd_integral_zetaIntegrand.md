@@ -38,6 +38,7 @@ content_hash: "1e4950451685"
 
 **Depends on:**
 - [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -79,7 +80,7 @@ theorem analyticOnNhd_integral_zetaIntegrand (A : W'.Splitting W Unit) (X : V'.S
       AnalyticOnNhd ℝ (fun x : ℝ ↦ ∫ p : ((𝔸 E)ˣ × G E t) × maxCompact E t',
         zetaIntegrand ν A X f g u x p ∂zetaMeasure V t') univ := by
 ```
-<sub>`frag:119c5bcb` · L691–705 · uses [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`zetaIntegrand`](12-zetaIntegrand.md#frag-4575a5ad), [`zetaMeasure`](17-coneKernel-and-1-more.md#frag-fd6c3d50) +1 more</sub>
+<sub>`frag:119c5bcb` · L691–705 · uses [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`zetaIntegrand`](12-zetaIntegrand.md#frag-4575a5ad) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +117,7 @@ TODO(agent): one line saying what this block is.
     exact ⟨h_integrable x (Ioo_subset_Icc_self h_mem), h_analytic x h_mem⟩
   exact ⟨fun x ↦ (h_strip x).1, fun x _ ↦ (h_strip x).2⟩
 ```
-<sub>`frag:3eba35ff` · L707–723 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`zetaIntegrand`](12-zetaIntegrand.md#frag-4575a5ad), [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`zetaMeasure`](17-coneKernel-and-1-more.md#frag-fd6c3d50), [`New.analyticOnNhd_integral_mul_rpow`](../../../General/Analysis/HolomorphicIntegrals.lean/19-New.analyticOnNhd_integral_mul_rpow.md#frag-1ba8c0d7), [`ideleAbs_pos`](../../../Adelic/Adeles/IdeleModulus.lean/03-ideleAbs_apply-and-4-more.md#frag-db25e654)</sub>
+<sub>`frag:3eba35ff` · L707–723 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`zetaIntegrand`](12-zetaIntegrand.md#frag-4575a5ad), [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`zetaMeasure`](17-coneKernel-and-1-more.md#frag-fd6c3d50), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`New.analyticOnNhd_integral_mul_rpow`](../../../General/Analysis/HolomorphicIntegrals.lean/19-New.analyticOnNhd_integral_mul_rpow.md#frag-1ba8c0d7) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

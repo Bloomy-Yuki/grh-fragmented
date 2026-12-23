@@ -44,6 +44,7 @@ content_hash: 4ddb127f225d
 - [`HasNormalForm`, `couplingSum`](../../Divisibility/NormalForm.lean/02-coupling-and-2-more.md#frag-2652d1bf) · `src/New/Derivatives/Divisibility/NormalForm.lean`
 - [`partnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-38662d6a) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`CMLattice.thetaProd`](../../FormalGroup/Resolution.lean/09-CMLattice.thetaProd.md#frag-ed2c8c31) · `src/New/Derivatives/FormalGroup/Resolution.lean`
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`IsCouplingFamily`](02-IsCouplingFamily.md#frag-923ae102)
 - [`LeastValLE`](../LeastValuation.lean/17-LeastValLE.md#frag-6c124201) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
 - [`powerDegree`, `partnerDegree`](03-powerDegree-and-1-more.md#frag-7f84ca23)
@@ -105,7 +106,7 @@ lemma leastValLE_partnerDegree_of_isCouplingFamily [PadicPlace p] {J Φ : Type}
         varpiValuation d p * (powerDegree p Φ₀ e j + partnerDegree pr Φ₀ e j).degree -
         ∑ x : Φ × Unit, (padicValNat p (partnerDegree pr Φ₀ e j x)! : ℝ)) := by
 ```
-<sub>`frag:5a1f2457` · L533–558 · uses [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`varpiValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a), [`HasNormalForm`](../../Divisibility/NormalForm.lean/02-coupling-and-2-more.md#frag-2652d1bf), [`partnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-38662d6a), [`CMLattice.thetaProd`](../../FormalGroup/Resolution.lean/09-CMLattice.thetaProd.md#frag-ed2c8c31), [`IsCouplingFamily`](02-IsCouplingFamily.md#frag-923ae102) +3 more</sub>
+<sub>`frag:5a1f2457` · L533–558 · uses [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`varpiValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a), [`HasNormalForm`](../../Divisibility/NormalForm.lean/02-coupling-and-2-more.md#frag-2652d1bf), [`partnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-38662d6a), [`CMLattice.thetaProd`](../../FormalGroup/Resolution.lean/09-CMLattice.thetaProd.md#frag-ed2c8c31), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -173,7 +174,7 @@ TODO(agent): one line saying what this block is.
   simpa only [mapDomain_fst_pairExponent] using
     leastValLE_of_copySubst (norm_couplingSubst_le_one hδ_le) (fun _ ↦ one_mem _) h_le
 ```
-<sub>`frag:74475a75` · L560–607 · uses [`powerDegree`](03-powerDegree-and-1-more.md#frag-7f84ca23), [`partnerDegree`](03-powerDegree-and-1-more.md#frag-0593675f), [`varpiValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a), [`partnerExponents_of_inert`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/13-chiK_ne_one_of_mem_partnerExponents-and-3-more.md#frag-85cdb5e8), [`CMLattice.thetaProd`](../../FormalGroup/Resolution.lean/09-CMLattice.thetaProd.md#frag-ed2c8c31), [`New.seriesToCp`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`expSubst`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23), [`couplingSum`](../../Divisibility/NormalForm.lean/02-coupling-and-2-more.md#frag-945554ee) +15 more</sub>
+<sub>`frag:74475a75` · L560–607 · uses [`powerDegree`](03-powerDegree-and-1-more.md#frag-7f84ca23), [`partnerDegree`](03-powerDegree-and-1-more.md#frag-0593675f), [`varpiValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a), [`partnerExponents_of_inert`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/13-chiK_ne_one_of_mem_partnerExponents-and-3-more.md#frag-85cdb5e8), [`CMLattice.thetaProd`](../../FormalGroup/Resolution.lean/09-CMLattice.thetaProd.md#frag-ed2c8c31), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`New.seriesToCp`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`expSubst`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

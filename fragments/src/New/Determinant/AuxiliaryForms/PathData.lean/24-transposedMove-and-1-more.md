@@ -37,7 +37,10 @@ content_hash: bf2584c00f7e
 
 **Depends on:**
 - [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be)
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`GridForm`, `gridChar`, `gridKernel`](10-gridKernel-and-2-more.md#frag-0677beb8)
 - [`modTransposedLift`, `modLift`](../../../../Lib/Weil/Seesaw.lean/02-kernelPair-and-2-more.md#frag-2c74c6d6) · `src/Lib/Weil/Seesaw.lean`
 - [`gridSpace`](09-gridSpace.md#frag-0b41185d)
@@ -77,7 +80,7 @@ def transposedMove
     (D.gridHarmonic 0 false (!z) b z a b a (b + 1))
     (Pi.single y 1) (D.gridKernel z a (b + 1) true) (D.gridKernel z a b true)
 ```
-<sub>`frag:bf61719b` · L375–386 · uses [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`GridForm`](10-gridKernel-and-2-more.md#frag-0677beb8), [`modTransposedLift`](../../../../Lib/Weil/Seesaw.lean/02-kernelPair-and-2-more.md#frag-2c74c6d6), [`gridSpace`](09-gridSpace.md#frag-0b41185d), [`gridChar`](10-gridKernel-and-2-more.md#frag-9fddc4d7), [`gridHarmonic`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1f1c35a6), [`gridKernel`](10-gridKernel-and-2-more.md#frag-511795e9)</sub>
+<sub>`frag:bf61719b` · L375–386 · uses [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`GridForm`](10-gridKernel-and-2-more.md#frag-0677beb8), [`modTransposedLift`](../../../../Lib/Weil/Seesaw.lean/02-kernelPair-and-2-more.md#frag-2c74c6d6), [`gridSpace`](09-gridSpace.md#frag-0b41185d) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +110,7 @@ def liftMove
     (D.gridHarmonic 0 true z a z a b (a + 1) b)
     (Pi.single y 1) (D.gridKernel z a b true) (D.gridKernel z (a + 1) b true)
 ```
-<sub>`frag:8d066140` · L389–398 · uses [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`GridForm`](10-gridKernel-and-2-more.md#frag-0677beb8), [`modLift`](../../../../Lib/Weil/Seesaw.lean/02-kernelPair-and-2-more.md#frag-8546e98e), [`gridSpace`](09-gridSpace.md#frag-0b41185d), [`gridChar`](10-gridKernel-and-2-more.md#frag-9fddc4d7), [`gridHarmonic`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1f1c35a6), [`gridKernel`](10-gridKernel-and-2-more.md#frag-511795e9)</sub>
+<sub>`frag:8d066140` · L389–398 · uses [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`GridForm`](10-gridKernel-and-2-more.md#frag-0677beb8), [`modLift`](../../../../Lib/Weil/Seesaw.lean/02-kernelPair-and-2-more.md#frag-8546e98e), [`gridSpace`](09-gridSpace.md#frag-0b41185d) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

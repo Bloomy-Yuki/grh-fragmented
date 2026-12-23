@@ -37,7 +37,9 @@ content_hash: 460e713edf77
 
 **Depends on:**
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
@@ -59,7 +61,7 @@ group of the whole space preserves the lattice. -/
 abbrev latticeStabilizerH : Subgroup (stdLevel E 𝔰.κ) :=
   (S.latticeStabilizer.comap S.inclHFin).subgroupOf (stdLevel E 𝔰.κ)
 ```
-<sub>`frag:921ed83b` · L490–493 · uses [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6)</sub>
+<sub>`frag:921ed83b` · L490–493 · uses [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

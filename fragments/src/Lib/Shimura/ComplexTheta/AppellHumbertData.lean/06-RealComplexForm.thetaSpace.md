@@ -39,8 +39,28 @@ content_hash: 0a2e67b03628
 - [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)
 
 **Used by:**
+- [`IsAppellHumbert.finrank_thetaSpace_nsmul`](../../../CM/Sigma/Basic.lean/12-IsAppellHumbert.finrank_thetaSpace_nsmul.md#frag-6a0167b2) · `src/Lib/CM/Sigma/Basic.lean`
+- [`weierstrassPMulSq_mem_thetaSpace`](../../../CM/Sigma/Basic.lean/17-weierstrassPMulSq_mem_thetaSpace.md#frag-9c5aa747) · `src/Lib/CM/Sigma/Basic.lean`
+- [`IsAppellHumbert.thetaSpace_two_eq_span_pair`](../../../CM/Sigma/Basic.lean/19-IsAppellHumbert.thetaSpace_two_eq_span_pair.md#frag-e8836747) · `src/Lib/CM/Sigma/Basic.lean`
+- [`IsAppellHumbert.weierstrassPMulSq_ne_zero`](../../../CM/Sigma/Basic.lean/20-IsAppellHumbert.weierstrassPMulSq_ne_zero.md#frag-4742c48b) · `src/Lib/CM/Sigma/Basic.lean`
+- [`IsAppellHumbert.thetaSpace_two_eq_span`](../../../CM/Sigma/Basic.lean/23-IsAppellHumbert.thetaSpace_two_eq_span.md#frag-a04d92c8) · `src/Lib/CM/Sigma/Basic.lean`
+- [`thetaSpace_two_eq_span_sigma`](../../../CM/Sigma/Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-14834b45) · `src/Lib/CM/Sigma/Basic.lean`
+- [`sigma_add_mul_sigma_sub_mem_thetaSpace`](../../../CM/Sigma/Basic.lean/31-sigma_add_mul_sigma_sub_mem_thetaSpace.md#frag-8bc8a05d) · `src/Lib/CM/Sigma/Basic.lean`
+- [`PeriodPair.exists_weierstrassP_eq_of_cubic`](../../../CM/Sigma/Basic.lean/33-PeriodPair.exists_weierstrassP_eq_of_cubic.md#frag-a1c83074) · `src/Lib/CM/Sigma/Basic.lean`
+- [`sections`](../../../CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840) · `src/Lib/CM/Sigma/Basic.lean`
+- [`exists_mul_sigma_sq_eq_translatedX_mul_theta_sq`](../../../CM/Sigma/ThetaSections.lean/18-exists_mul_sigma_sq_eq_translatedX_mul_theta_sq.md#frag-da383108) · `src/Lib/CM/Sigma/ThetaSections.lean`
+- [`thetaSpace.mul`](31-thetaSpace.mul.md#frag-17abc6f4)
+- [`thetaSpace.pow`](32-thetaSpace.pow.md#frag-94332a8a)
+- [`IsAppellHumbert.eq_exp_of_ne_zero`](41-IsAppellHumbert.eq_exp_of_ne_zero.md#frag-5074819b)
+- [`New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zero`](../DimensionFormula.lean/26-New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zer.md#frag-b24b7613) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`eventually_hasShiftBound`](../../GoodReduction/MultiplicativeNorm.lean/23-eventually_hasShiftBound.md#frag-62b0adbe) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`bddAbove_of_mem_sizes`](../../GoodReduction/TorsionSizes.lean/15-bddAbove_of_mem_sizes.md#frag-62dae216) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`LatticeForm.HasShiftBound.of_isPosRiemann_sub`](../../GoodReduction/TorsionSizes.lean/19-LatticeForm.HasShiftBound.of_isPosRiemann_sub.md#frag-1798a74f) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`normBall_pow`](../../ThetaNormality/NormalGeneration.lean/17-normBall_pow.md#frag-a54f86c3) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`riemann_relation`](../../ThetaNormality/RiemannRelation.lean/08-riemann_relation.md#frag-36896159) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 - [`New.exists_linear_logDeriv_of_periodic`](../../Uniformisation/AppellHumbert.lean/07-New.exists_linear_logDeriv_of_periodic.md#frag-67d03fb4) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
 - [`New.Uniformisation.appell_humbert`](../../Uniformisation/AppellHumbert.lean/12-New.Uniformisation.appell_humbert.md#frag-0d50acca) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
+- [`exists_theta_of_isSection`](../../Uniformisation/HolomorphicFamilies.lean/38-exists_theta_of_isSection.md#frag-c6dd293a) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`mem_thetaSpace_iff_isThetaFunction`](../../../Weil/Construction/ThetaDictionary.lean/37-mem_thetaSpace_iff_isThetaFunction.md#frag-40c0a0c8) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
 - [`finrank_thetaSpace_realLattice`](../../../Weil/Construction/ThetaDictionary.lean/40-finrank_thetaSpace_realLattice.md#frag-5702ea1b) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
 <!-- /frag:links -->

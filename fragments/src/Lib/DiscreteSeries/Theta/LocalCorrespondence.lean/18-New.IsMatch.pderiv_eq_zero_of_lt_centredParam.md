@@ -38,6 +38,8 @@ content_hash: 581cdf1c7d52
 
 **Depends on:**
 - [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
@@ -72,7 +74,7 @@ theorem New.IsMatch.pderiv_eq_zero_of_lt_centredParam [DecidableEq C] [Decidable
     (h_weight r)
     (hm.sign_mul_relWeight_nonneg r s hr)).2 c hc
 ```
-<sub>`frag:e569a0c7` · L543–555 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`centredParam`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-5de7a723), [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c), [`DiscreteSeries.polarisation_eq_of_isCompactPrimitive`](../FockJointHarmonics.lean/13-DiscreteSeries.polarisation_eq_of_isCompactPrimitive.md#frag-4d66f8b8) +1 more</sub>
+<sub>`frag:e569a0c7` · L543–555 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`centredParam`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-5de7a723) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

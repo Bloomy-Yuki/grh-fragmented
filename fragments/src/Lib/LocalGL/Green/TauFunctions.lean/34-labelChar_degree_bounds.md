@@ -38,7 +38,8 @@ content_hash: 2ccbe62143cb
 **Depends on:**
 - [`IsLabel`](08-IsLabel-and-2-more.md#frag-a1e622f3)
 - [`labelChar`](07-labelChar.md#frag-98ba994b)
-- [`rankInner`, `moebius`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-ee12d5ec) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
+- [`Hall.evalGL`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
+- [`rankInner`, `moebius`, `mulMoebius`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-ee12d5ec) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`identityIndicator`, `powerBasisOne`](30-powerBasisOne-and-1-more.md#frag-dd9c309f)
 - [`exists_le_rankInner_labelChar_mul_eq`](33-exists_le_rankInner_labelChar_mul_eq.md#frag-f7b9ec20)
 - [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
@@ -46,7 +47,6 @@ content_hash: 2ccbe62143cb
 - [`rankInner_eq_classInner_simClassOf`](../HallAlgebra.lean/33-rankInner_eq_classInner_simClassOf.md#frag-7617a2d2) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`classInner`, `finMean`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-87677f1e) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`simClassOf_out_eq_one_iff`](../HallAlgebra.lean/32-simClassOf_out_eq_one_iff.md#frag-91aca949) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
-- [`Hall.evalGL`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`_root_.sub_mul_pow_mul_prod_le_mul_prod`](29-_root_.sub_mul_pow_mul_prod_le_mul_prod.md#frag-b49a9ac8)
 - [`card_GL_eq_prod`](../CuspidalFunctions.lean/14-card_GL_eq_prod.md#frag-7e72c06b) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
 
@@ -78,7 +78,7 @@ lemma labelChar_degree_bounds [DecidableEq n] (hc : IsLabel (Fintype.card n) c) 
     ((1 - Fintype.card n / Nat.card k) / Nat.card k ^ Fintype.card n : ℝ) ≤
       d / Nat.card (GL n k) * star d := by
 ```
-<sub>`frag:efa21687` · L804–816 · uses [`IsLabel`](08-IsLabel-and-2-more.md#frag-a1e622f3), [`labelChar`](07-labelChar.md#frag-98ba994b)</sub>
+<sub>`frag:efa21687` · L804–816 · uses [`IsLabel`](08-IsLabel-and-2-more.md#frag-a1e622f3), [`labelChar`](07-labelChar.md#frag-98ba994b), [`Hall.evalGL`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -145,7 +145,7 @@ end New
 
 end
 ```
-<sub>`frag:8afa4495` · L818–864 · uses [`rankInner`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-ee12d5ec), [`labelChar`](07-labelChar.md#frag-98ba994b), [`identityIndicator`](30-powerBasisOne-and-1-more.md#frag-dd9c309f), [`exists_le_rankInner_labelChar_mul_eq`](33-exists_le_rankInner_labelChar_mul_eq.md#frag-f7b9ec20), [`moebius`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-132a8c8b), [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc), [`powerBasisOne`](30-powerBasisOne-and-1-more.md#frag-5afd099d), [`moebius_simClassOf_lsmul`](../CuspidalFunctions.lean/17-moebius_simClassOf_lsmul-and-1-more.md#frag-11543deb) +7 more</sub>
+<sub>`frag:8afa4495` · L818–864 · uses [`rankInner`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-ee12d5ec), [`labelChar`](07-labelChar.md#frag-98ba994b), [`identityIndicator`](30-powerBasisOne-and-1-more.md#frag-dd9c309f), [`exists_le_rankInner_labelChar_mul_eq`](33-exists_le_rankInner_labelChar_mul_eq.md#frag-f7b9ec20), [`moebius`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-132a8c8b), [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc), [`powerBasisOne`](30-powerBasisOne-and-1-more.md#frag-5afd099d), [`moebius_simClassOf_lsmul`](../CuspidalFunctions.lean/17-moebius_simClassOf_lsmul-and-1-more.md#frag-11543deb) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

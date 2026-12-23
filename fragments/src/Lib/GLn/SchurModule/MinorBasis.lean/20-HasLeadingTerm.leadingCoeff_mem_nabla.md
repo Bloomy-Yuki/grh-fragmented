@@ -37,11 +37,11 @@ content_hash: ba689dddd43c
 **Source:** [`src/Lib/GLn/SchurModule/MinorBasis.lean` L561–642](../../../../../../src/Lib/GLn/SchurModule/MinorBasis.lean#L561-L642) · **File overview:** [MinorBasis.lean](README.md)
 
 **Depends on:**
-- [`nabla`, `MatrixPoly`, `borelMul`](../Basic.lean/02-borelMul-and-9-more.md#frag-0cf4fad0) · `src/Lib/GLn/SchurModule/Basic.lean`
+- [`MatrixPoly`, `nabla`, `borelMul`](../Basic.lean/02-borelMul-and-9-more.md#frag-bf23200b) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`columnOrder`](02-columnOrder.md#frag-6cf4e744)
 - [`rowExpansion`](08-rowExpansion-and-1-more.md#frag-573f58b8)
 - [`HasLeadingTerm`](04-HasLeadingTerm.md#frag-a24f42cf)
-- [`HasLeadingTerm.of_monomial`, `HasLeadingTerm.mul`](05-HasLeadingTerm.degree_le-and-4-more.md#frag-895c72a0)
+- [`HasLeadingTerm.of_monomial`, `HasLeadingTerm.mul`, `HasLeadingTerm.coeff_eq`](05-HasLeadingTerm.degree_le-and-4-more.md#frag-895c72a0)
 - [`columnOrder_lt_of_eq_above`](03-columnOrder_lt_of_eq_above.md#frag-34dc2a69)
 - [`HasLeadingTerm.sum`](06-HasLeadingTerm.sum.md#frag-5936046e)
 - [`HasLeadingTerm.finsuppProd_pow`](07-HasLeadingTerm.finsuppProd_pow.md#frag-b7fcc9d6)
@@ -70,7 +70,7 @@ lemma HasLeadingTerm.leadingCoeff_mem_nabla
       ((columnOrder.degree (rowExpansion x f)).mapDomain (fun i : ℕ ↦ (c x, i)) + l)) :
     columnOrder.leadingCoeff (rowExpansion x f) ∈ nabla R (c ∘ (↑)) l := by
 ```
-<sub>`frag:e01acc1d` · L561–569 · uses [`nabla`](../Basic.lean/02-borelMul-and-9-more.md#frag-0cf4fad0), [`columnOrder`](02-columnOrder.md#frag-6cf4e744), [`rowExpansion`](08-rowExpansion-and-1-more.md#frag-573f58b8)</sub>
+<sub>`frag:e01acc1d` · L561–569 · uses [`MatrixPoly`](../Basic.lean/02-borelMul-and-9-more.md#frag-bf23200b), [`nabla`](../Basic.lean/02-borelMul-and-9-more.md#frag-0cf4fad0), [`columnOrder`](02-columnOrder.md#frag-6cf4e744), [`rowExpansion`](08-rowExpansion-and-1-more.md#frag-573f58b8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -162,7 +162,7 @@ end New.GL
 
 end Interlacing
 ```
-<sub>`frag:324e3d3b` · L571–642 · uses [`columnOrder`](02-columnOrder.md#frag-6cf4e744), [`rowExpansion`](08-rowExpansion-and-1-more.md#frag-573f58b8), [`MatrixPoly`](../Basic.lean/02-borelMul-and-9-more.md#frag-bf23200b), [`borelMul`](../Basic.lean/02-borelMul-and-9-more.md#frag-b1b0bd16), [`HasLeadingTerm`](04-HasLeadingTerm.md#frag-a24f42cf), [`HasLeadingTerm.of_monomial`](05-HasLeadingTerm.degree_le-and-4-more.md#frag-895c72a0), [`columnOrder_lt_of_eq_above`](03-columnOrder_lt_of_eq_above.md#frag-34dc2a69), [`HasLeadingTerm.sum`](06-HasLeadingTerm.sum.md#frag-5936046e) +3 more</sub>
+<sub>`frag:324e3d3b` · L571–642 · uses [`columnOrder`](02-columnOrder.md#frag-6cf4e744), [`rowExpansion`](08-rowExpansion-and-1-more.md#frag-573f58b8), [`MatrixPoly`](../Basic.lean/02-borelMul-and-9-more.md#frag-bf23200b), [`borelMul`](../Basic.lean/02-borelMul-and-9-more.md#frag-b1b0bd16), [`HasLeadingTerm`](04-HasLeadingTerm.md#frag-a24f42cf), [`HasLeadingTerm.of_monomial`](05-HasLeadingTerm.degree_le-and-4-more.md#frag-895c72a0), [`columnOrder_lt_of_eq_above`](03-columnOrder_lt_of_eq_above.md#frag-34dc2a69), [`HasLeadingTerm.sum`](06-HasLeadingTerm.sum.md#frag-5936046e) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

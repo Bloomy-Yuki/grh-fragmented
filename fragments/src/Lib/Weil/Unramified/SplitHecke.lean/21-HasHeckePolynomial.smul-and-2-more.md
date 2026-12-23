@@ -37,11 +37,12 @@ content_hash: 71cd7d24588f
 
 **Depends on:**
 - [`HasHeckePolynomial`, `heckePolyOp`, `heckePolyEval`](19-heckePolyEval-and-2-more.md#frag-3faf007e)
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`map_heckeSplit`](07-mem_sphericalAt_iff-and-1-more.md#frag-4ec0cc5a)
 - [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`sphericalAt`](04-sphericalAt.md#frag-c4595a11)
-- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`FinPlace.IsSplit.star`](05-FinPlace.IsSplit.star-and-1-more.md#frag-5ed99afc)
 - [`heckeSplit_adjoint`](12-heckeSplit_adjoint.md#frag-d03c7425)
 
@@ -73,7 +74,7 @@ theorem HasHeckePolynomial.smul {a : ℂ} (h : HasHeckePolynomial π hw p y) :
   refine ⟨Submodule.smul_mem _ a hy, fun T ↦ ?_⟩
   rw [map_smul, h_eigen T, smul_comm]
 ```
-<sub>`frag:40617f2a` · L452–458 · uses [`HasHeckePolynomial`](19-heckePolyEval-and-2-more.md#frag-3faf007e)</sub>
+<sub>`frag:40617f2a` · L452–458 · uses [`HasHeckePolynomial`](19-heckePolyEval-and-2-more.md#frag-3faf007e), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +101,7 @@ theorem map_heckePolyOp (T : ℂ)
   -- termwise: `L` commutes with each `T_{w,i}` (`map_heckeSplit`)
   simp [heckePolyOp, heckePolyEval, fun i : ℕ ↦ map_heckeSplit hw i L hL]
 ```
-<sub>`frag:f190443e` · L461–467 · uses [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`heckePolyOp`](19-heckePolyEval-and-2-more.md#frag-28dd49d4), [`heckePolyEval`](19-heckePolyEval-and-2-more.md#frag-08554c08), [`map_heckeSplit`](07-mem_sphericalAt_iff-and-1-more.md#frag-4ec0cc5a)</sub>
+<sub>`frag:f190443e` · L461–467 · uses [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`heckePolyOp`](19-heckePolyEval-and-2-more.md#frag-28dd49d4), [`heckePolyEval`](19-heckePolyEval-and-2-more.md#frag-08554c08), [`map_heckeSplit`](07-mem_sphericalAt_iff-and-1-more.md#frag-4ec0cc5a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +130,7 @@ theorem heckePolyOp_adjoint (hw : w.IsSplit) {Z : Type*} [AddCommGroup Z] [Modul
   -- termwise: the adjoint of `T_{w,i}` is `T_{w̄,i}` (`heckeSplit_adjoint`)
   simp [heckePolyOp, heckePolyEval, ← heckeSplit_adjoint hw _ B hy hz hB]
 ```
-<sub>`frag:1463e42c` · L470–478 · uses [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`sphericalAt`](04-sphericalAt.md#frag-c4595a11), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`heckePolyOp`](19-heckePolyEval-and-2-more.md#frag-28dd49d4), [`FinPlace.IsSplit.star`](05-FinPlace.IsSplit.star-and-1-more.md#frag-5ed99afc), [`heckePolyEval`](19-heckePolyEval-and-2-more.md#frag-08554c08), [`heckeSplit_adjoint`](12-heckeSplit_adjoint.md#frag-d03c7425)</sub>
+<sub>`frag:1463e42c` · L470–478 · uses [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`sphericalAt`](04-sphericalAt.md#frag-c4595a11), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`heckePolyOp`](19-heckePolyEval-and-2-more.md#frag-28dd49d4), [`FinPlace.IsSplit.star`](05-FinPlace.IsSplit.star-and-1-more.md#frag-5ed99afc), [`heckePolyEval`](19-heckePolyEval-and-2-more.md#frag-08554c08), [`heckeSplit_adjoint`](12-heckeSplit_adjoint.md#frag-d03c7425)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

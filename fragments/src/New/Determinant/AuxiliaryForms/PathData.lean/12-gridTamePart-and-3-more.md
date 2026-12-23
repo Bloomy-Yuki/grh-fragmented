@@ -38,6 +38,8 @@ content_hash: d8b2365ea6d6
 **Depends on:**
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`liftTamePart`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-01ee6540) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
@@ -76,8 +78,10 @@ content_hash: d8b2365ea6d6
 - [`sum_firstPathDatum_mul`](../GridFirstColumns.lean/28-sum_firstPathDatum_mul.md#frag-627391aa) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`nodeLevel`](13-nodeLevel.md#frag-6f8103f8)
 - [`IsPathDatum`](32-IsPathDatum.md#frag-82b3fd71)
-- [`edgeCharProd_mul`, `isOfFinOrder_edgeCharProd`, `mem_tuplesOn`](33-IsPathDatum.mono-and-6-more.md#frag-40f60d0b)
+- [`IsPathDatum.mono`, `edgeCharProd_mul`, `isOfFinOrder_edgeCharProd`, `mem_tuplesOn`](33-IsPathDatum.mono-and-6-more.md#frag-39ceb87d)
 - [`sum_tuplesOn_insert`](34-sum_tuplesOn_insert.md#frag-ab8b59d1)
+- [`sum_tuplesOn_tupleAction`](35-sum_tuplesOn_tupleAction.md#frag-45638906)
+- [`IsPathDatum.sum_tupleAction`](36-IsPathDatum.sum_tupleAction.md#frag-0b759eb9)
 - [`card_matrix_le_edgeMatrixCountBound`](37-card_matrix_le_edgeMatrixCountBound.md#frag-25e6c0b8)
 - [`card_tuplesOn_le`](38-card_tuplesOn_le.md#frag-87241a66)
 - [`columnEdge`, `rowEdge`, `edges`](39-columnEdge-and-3-more.md#frag-92bbd00a)
@@ -87,8 +91,22 @@ content_hash: d8b2365ea6d6
 - [`Corner`](../Turns.lean/02-Corner.md#frag-3a539caa) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`oldEdges`, `newEdges`](../Turns.lean/03-oldEdges-and-2-more.md#frag-e05b220a) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`IsTurn`](../Turns.lean/04-IsTurn.md#frag-327aac28) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`oldColumn_oldTuple`, `oldTuple_apply_of_mem`, `newTuple_apply_of_mem`](../Turns.lean/06-oldColumn_oldTuple-and-9-more.md#frag-14ba63d1) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`oldColumn_oldTuple`, `low_notMem`, `lowExt_notMem`, `high_notMem`, `highExt_notMem` …](../Turns.lean/06-oldColumn_oldTuple-and-9-more.md#frag-14ba63d1) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`oldMatrix_oldTuple`, `newMatrix_newTuple`](../Turns.lean/07-oldMatrix_oldTuple-and-1-more.md#frag-5d2fed2d) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`sum_tuplesOn_oldEdges`](../Turns.lean/08-sum_tuplesOn_oldEdges.md#frag-3d4b9986) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`sum_tuplesOn_newEdges`](../Turns.lean/09-sum_tuplesOn_newEdges.md#frag-1dac81a2) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`columnFourier_congr`](../Turns.lean/10-columnFourier_congr.md#frag-3e79bd23) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`columnFourier_tupleAction`](../Turns.lean/11-columnFourier_tupleAction.md#frag-83af1242) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`hasLeftInv_of_columnFourier_ne_zero`](../Turns.lean/12-hasLeftInv_of_columnFourier_ne_zero.md#frag-b9e601bf) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`newRow_tupleAction`](../Turns.lean/13-newRow_tupleAction.md#frag-90d1902d) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`newMatrix_tupleAction`](../Turns.lean/14-newMatrix_tupleAction.md#frag-6b68685d) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`areMatched_columnFourier`](../Turns.lean/15-areMatched_columnFourier.md#frag-b19774b0) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`turned_tupleAction`](../Turns.lean/16-turned_tupleAction.md#frag-d131b50b) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`exists_turned_eq`](../Turns.lean/17-exists_turned_eq.md#frag-40b60d23) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`hasLeftInv_of_turned_ne_zero`](../Turns.lean/18-hasLeftInv_of_turned_ne_zero.md#frag-7083ec85) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`isSumOfRootsOfUnity_turned`](../Turns.lean/19-isSumOfRootsOfUnity_turned.md#frag-1b2d2dae) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`exists_isPathDatum`](../Turns.lean/20-exists_isPathDatum.md#frag-1c194b70) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`sum_eq_of_squareLaw`](../Turns.lean/21-sum_eq_of_squareLaw.md#frag-82346da3) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`isTurn_innerCorner`](../Turns.lean/33-isTurn_innerCorner.md#frag-3d4a4b1f) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`sum_formMap_eq_of_squareLaw`](../Turns.lean/35-sum_formMap_eq_of_squareLaw.md#frag-0d50c1c5) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`exists_transfersPeriods_off_diagonal`](../Turns.lean/36-exists_transfersPeriods_off_diagonal.md#frag-1d587efe) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
@@ -102,16 +120,6 @@ content_hash: d8b2365ea6d6
 - [`card_levelCosets_le`](../GridFirstColumns.lean/26-card_levelCosets_le.md#frag-f340f6aa) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`levelIndex_eq_card_GL_untwisted`](26-levelIndex_eq_card_GL_untwisted.md#frag-6c68d196)
 - [`oldMatrix`, `newMatrix`, `oldTuple`, `newTuple`, `columnFourier` …](../Turns.lean/05-oldMatrix-and-9-more.md#frag-b91dbe54) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`sum_tuplesOn_oldEdges`](../Turns.lean/08-sum_tuplesOn_oldEdges.md#frag-3d4b9986) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`sum_tuplesOn_newEdges`](../Turns.lean/09-sum_tuplesOn_newEdges.md#frag-1dac81a2) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`columnFourier_tupleAction`](../Turns.lean/11-columnFourier_tupleAction.md#frag-83af1242) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`hasLeftInv_of_columnFourier_ne_zero`](../Turns.lean/12-hasLeftInv_of_columnFourier_ne_zero.md#frag-b9e601bf) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`areMatched_columnFourier`](../Turns.lean/15-areMatched_columnFourier.md#frag-b19774b0) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`turned_tupleAction`](../Turns.lean/16-turned_tupleAction.md#frag-d131b50b) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`exists_turned_eq`](../Turns.lean/17-exists_turned_eq.md#frag-40b60d23) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`hasLeftInv_of_turned_ne_zero`](../Turns.lean/18-hasLeftInv_of_turned_ne_zero.md#frag-7083ec85) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`isSumOfRootsOfUnity_turned`](../Turns.lean/19-isSumOfRootsOfUnity_turned.md#frag-1b2d2dae) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`sum_eq_of_squareLaw`](../Turns.lean/21-sum_eq_of_squareLaw.md#frag-82346da3) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 <!-- /frag:links -->
 
 <a id="frag-61759184"></a>
@@ -128,7 +136,7 @@ the trivial twist otherwise. -/
 abbrev gridTamePart : ∀ w : New.FinPlace D.E, MulChar (ResField w) ℂ :=
   D.liftTamePart (bif c then ϑ.pow (l + 1) else .one) (l + 1)
 ```
-<sub>`frag:61759184` · L211–214 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`liftTamePart`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-01ee6540)</sub>
+<sub>`frag:61759184` · L211–214 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`liftTamePart`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-01ee6540), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -151,7 +159,7 @@ TODO(agent): one line saying what this block is.
 abbrev triangleGLCard (z : Bool) (ϑ : D.MFoldTwist) (n : ℕ) : ℕ :=
   card (GL (D.GridIndex z 0 n) (D.triangleModulus z ϑ).ResidueRing)
 ```
-<sub>`frag:c67e9156` · L217–219 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`triangleModulus`](04-triangleTwist-and-3-more.md#frag-0410643f)</sub>
+<sub>`frag:c67e9156` · L217–219 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`triangleModulus`](04-triangleTwist-and-3-more.md#frag-0410643f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -196,7 +204,7 @@ TODO(agent): one line saying what this block is.
 /-- The index set of a node. -/
 abbrev NodeIndex (p : GridNode) : Type := D.GridIndex p.1 p.2.1 p.2.2
 ```
-<sub>`frag:adb17fd5` · L227–228 · uses [`GridNode`](#frag-c1b70db9), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31)</sub>
+<sub>`frag:adb17fd5` · L227–228 · uses [`GridNode`](#frag-c1b70db9), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

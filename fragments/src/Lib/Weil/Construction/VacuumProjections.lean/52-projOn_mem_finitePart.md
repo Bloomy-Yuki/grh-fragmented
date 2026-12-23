@@ -37,6 +37,8 @@ content_hash: 35f3c6556737
 
 **Depends on:**
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finitePart`](45-finitePart.md#frag-ed11d073)
 - [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`projOn_finHeisenbergOp`](28-projOn_finHeisenbergOp.md#frag-b5a71178)
@@ -60,7 +62,7 @@ TODO(agent): one line saying what this block is.
 lemma projOn_mem_finitePart {S : Set (FinPlace E)} (hf : f ∈ V.finitePart) :
     V.projOn S f ∈ V.finitePart := by
 ```
-<sub>`frag:c0c5fd04` · L984–986 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`finitePart`](45-finitePart.md#frag-ed11d073), [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600)</sub>
+<sub>`frag:c0c5fd04` · L984–986 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`finitePart`](45-finitePart.md#frag-ed11d073), [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +91,7 @@ TODO(agent): one line saying what this block is.
   | add f₁ f₂ _ _ h₁ h₂ => simpa using add_mem h₁ h₂
   | smul c f₁ _ h₁ => simpa using smul_mem _ c h₁
 ```
-<sub>`frag:38429d98` · L988–996 · uses [`projOn_finHeisenbergOp`](28-projOn_finHeisenbergOp.md#frag-b5a71178), [`projOn_vacElem`](26-projOn_vacElem-and-2-more.md#frag-a602871a)</sub>
+<sub>`frag:38429d98` · L988–996 · uses [`projOn_finHeisenbergOp`](28-projOn_finHeisenbergOp.md#frag-b5a71178), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`projOn_vacElem`](26-projOn_vacElem-and-2-more.md#frag-a602871a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

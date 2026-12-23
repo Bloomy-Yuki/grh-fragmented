@@ -38,6 +38,7 @@ content_hash: e09e0098a1e0
 **Depends on:**
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsSchwartzBruhat`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`translatedBlockFn`](46-translatedBlockFn.md#frag-3cf9fc98)
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G.onHom`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -45,6 +46,7 @@ content_hash: e09e0098a1e0
 - [`residueBlockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/11-residueBlockDatum.md#frag-6adfb468) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`onHom_snd_inv_mulVec`](../../../../Lib/Weil/DualPair/FiniteAction.lean/02-Exchange.detOn_preimage_star-and-4-more.md#frag-1fe711ab) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 - [`isSchwartzBruhat_residueDatum_residueBlockDatum`](47-isSchwartzBruhat_residueDatum_residueBlockDatum.md#frag-709b1a26)
+- [`comp_mulVec`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/14-comp_add-and-1-more.md#frag-ef4a6634) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -66,7 +68,7 @@ instance (A : Gf E r) : IsSchwartzBruhat O.places (O.translatedBlockFn A) := by
     simp [T, translatedBlockFn, onHom_snd_inv_mulVec]
   simpa only [h_eq] using (isSchwartzBruhat_residueDatum_residueBlockDatum (O := O)).comp_mulVec T
 ```
-<sub>`frag:842bdd67` · L783–789 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsSchwartzBruhat`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d), [`translatedBlockFn`](46-translatedBlockFn.md#frag-3cf9fc98), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`G.onHom`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551), [`residueDatum`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/05-residueDatum.md#frag-a1b1eade), [`residueBlockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/11-residueBlockDatum.md#frag-6adfb468), [`onHom_snd_inv_mulVec`](../../../../Lib/Weil/DualPair/FiniteAction.lean/02-Exchange.detOn_preimage_star-and-4-more.md#frag-1fe711ab) +1 more</sub>
+<sub>`frag:842bdd67` · L783–789 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsSchwartzBruhat`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`translatedBlockFn`](46-translatedBlockFn.md#frag-3cf9fc98), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`G.onHom`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551), [`residueDatum`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/05-residueDatum.md#frag-a1b1eade), [`residueBlockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/11-residueBlockDatum.md#frag-6adfb468) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

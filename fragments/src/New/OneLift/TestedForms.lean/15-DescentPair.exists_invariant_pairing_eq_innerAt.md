@@ -44,6 +44,7 @@ content_hash: afc09c7f1c70
 - [`columnCount`, `detExp`](../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`Gf`](../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space.formTranslation`](../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`WeylIndex`](../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`weylGramOver`](../../../Lib/GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-d5fe0dc8) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`U`](../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -53,6 +54,7 @@ content_hash: afc09c7f1c70
 - [`smoothPairing`](../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/09-smoothPairing.md#frag-717bbf6f) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`smoothPairing_formTranslation`](../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/11-smoothPairing_formTranslation.md#frag-d23e4553) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`LevelForm.innerAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/25-LevelForm.innerAt.md#frag-c09dbd4c) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`Space.weightRep`](../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 
 **Used by:**
 - [`LevelPlaces.LevelForm.innerAt_heckePolyOnForms`](16-LevelPlaces.LevelForm.innerAt_heckePolyOnForms.md#frag-ca4600b7)
@@ -86,7 +88,7 @@ lemma DescentPair.exists_invariant_pairing_eq_innerAt {E r n : Type} [Field E] [
         B ((stdSpace E n).formTranslation (O.columnCount, O.detExp) g x)
           ((stdSpace E n).formTranslation (O.columnCount, O.detExp) g y) = B x y := by
 ```
-<sub>`frag:670c1e6c` · L319–335 · uses [`CMType`](../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`stdSpace`](../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`columnCount`](../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`detExp`](../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-e88664d9), [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`Gf`](../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006)</sub>
+<sub>`frag:670c1e6c` · L319–335 · uses [`CMType`](../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`stdSpace`](../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`columnCount`](../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`detExp`](../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-e88664d9), [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`Gf`](../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +126,7 @@ TODO(agent): one line saying what this block is.
   unfold LevelPlaces.LevelForm.innerAt
   rfl
 ```
-<sub>`frag:bc49eff5` · L337–354 · uses [`WeylIndex`](../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`columnCount`](../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`weylGramOver`](../../../Lib/GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-d5fe0dc8), [`U`](../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`detExp`](../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-e88664d9), [`gramForm_apply`](../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/03-gramForm_apply.md#frag-398246f7), [`gramForm_map_weightRep`](../../../Lib/GLn/SchurModule/SchurNorm.lean/15-gramForm_map_weightRep.md#frag-9ffefb21) +4 more</sub>
+<sub>`frag:bc49eff5` · L337–354 · uses [`WeylIndex`](../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`columnCount`](../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`weylGramOver`](../../../Lib/GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-d5fe0dc8), [`U`](../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`detExp`](../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-e88664d9), [`gramForm_apply`](../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/03-gramForm_apply.md#frag-398246f7), [`gramForm_map_weightRep`](../../../Lib/GLn/SchurModule/SchurNorm.lean/15-gramForm_map_weightRep.md#frag-9ffefb21) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

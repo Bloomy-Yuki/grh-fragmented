@@ -39,7 +39,8 @@ content_hash: fe866a264dd5
 **Depends on:**
 - [`GridPath`](02-GridPath.md#frag-ed0c5eca)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_turn`](19-exists_turn.md#frag-00f73237)
 <!-- /frag:links -->
 
 <a id="frag-e4aa9c96"></a>

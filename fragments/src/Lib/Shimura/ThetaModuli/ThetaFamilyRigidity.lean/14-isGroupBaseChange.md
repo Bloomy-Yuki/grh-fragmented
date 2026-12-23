@@ -38,10 +38,13 @@ content_hash: 0732043a5d78
 
 **Depends on:**
 - [`IsGroupBaseChange`](../../AbelianScheme/Basic.lean/05-IsGroupBaseChange.md#frag-84896f30) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
-- [`schemeMap`](12-IsPullbackAlong-and-1-more.md#frag-ac16edf1)
-- [`toFamily`, `groupScheme`](03-ThetaObject-and-2-more.md#frag-285c99f5)
+- [`schemeMap`, `IsPullbackAlong`](12-IsPullbackAlong-and-1-more.md#frag-ac16edf1)
+- [`ThetaObject`, `toFamily`, `groupScheme`](03-ThetaObject-and-2-more.md#frag-86d716ff)
+- [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`comp_toFamily`](13-comp_toFamily.md#frag-0bcbec01)
 - [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8)
+- [`pointEquiv`](../../AbelianScheme/Basic.lean/14-pointEquiv.md#frag-105a78d4) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 
 **Used by:**
 - [`IsTwistedReduction`](../../CongruenceRelation/HeckeNeighbours.lean/23-IsTwistedReduction.md#frag-c06fcb71) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
@@ -79,7 +82,7 @@ TODO(agent): one line saying what this block is.
 change along b that respects the group law and the `𝓞 E`-action. -/
 lemma isGroupBaseChange : IsGroupBaseChange b h.schemeMap := by
 ```
-<sub>`frag:8fc2550a` · L261–263 · uses [`IsGroupBaseChange`](../../AbelianScheme/Basic.lean/05-IsGroupBaseChange.md#frag-84896f30), [`schemeMap`](12-IsPullbackAlong-and-1-more.md#frag-ac16edf1)</sub>
+<sub>`frag:8fc2550a` · L261–263 · uses [`IsGroupBaseChange`](../../AbelianScheme/Basic.lean/05-IsGroupBaseChange.md#frag-84896f30), [`schemeMap`](12-IsPullbackAlong-and-1-more.md#frag-ac16edf1), [`IsPullbackAlong`](12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +116,7 @@ TODO(agent): one line saying what this block is.
     (hx'_baseChange.pointEquiv ≪≫ₗ (x.isGroupBaseChange.pointEquiv (T := map b T)).symm).isLinear
   exact x.isGroupBaseChange.pointEquiv.eq_symm_apply.mpr (ext (_ ≫= h.comp_toFamily))
 ```
-<sub>`frag:1b2a6899` · L265–278 · uses [`schemeMap`](12-IsPullbackAlong-and-1-more.md#frag-ac16edf1), [`toFamily`](03-ThetaObject-and-2-more.md#frag-285c99f5), [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`comp_toFamily`](13-comp_toFamily.md#frag-0bcbec01), [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8), [`IsGroupBaseChange`](../../AbelianScheme/Basic.lean/05-IsGroupBaseChange.md#frag-84896f30)</sub>
+<sub>`frag:1b2a6899` · L265–278 · uses [`schemeMap`](12-IsPullbackAlong-and-1-more.md#frag-ac16edf1), [`IsPullbackAlong`](12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`toFamily`](03-ThetaObject-and-2-more.md#frag-285c99f5), [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`comp_toFamily`](13-comp_toFamily.md#frag-0bcbec01) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

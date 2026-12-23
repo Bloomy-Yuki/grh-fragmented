@@ -37,6 +37,7 @@ content_hash: c5a508fe0610
 
 **Depends on:**
 - [`S`, `z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`Amax`, `BPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`natCongruentSet`](12-natCongruentSet.md#frag-40d3fe50)
@@ -71,7 +72,7 @@ lemma pow_smul_mem_span_of_unit {N : ℕ} (hN : 0 < N) {ev₀ : c.S⟦X⟧ →�
     (h_le : c.e * A ≤ N * δ) (x : d → c.S) :
     p ^ (4 * δ) • x ∈ Submodule.span c.S (natCongruentSet c (V.val.map ev) A) := by
 ```
-<sub>`frag:63d4217c` · L255–262 · uses [`S`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Amax`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`BPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`natCongruentSet`](12-natCongruentSet.md#frag-40d3fe50)</sub>
+<sub>`frag:63d4217c` · L255–262 · uses [`S`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9), [`Amax`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`BPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`natCongruentSet`](12-natCongruentSet.md#frag-40d3fe50)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -138,7 +139,7 @@ TODO(agent): one line saying what this block is.
   rw [h_smul_eq_add]
   exact add_mem (mem_of_scalar _ 0 hMM' x) (mem_of_scalar M _ hM _)
 ```
-<sub>`frag:39efb3bc` · L264–310 · uses [`S`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`E`](../Kisin/Charts.lean/20-E.md#frag-8b1e2845), [`exists_z_pow_eq`](09-exists_z_pow_eq.md#frag-d2b748a4), [`exists_p_pow_mul_ev_eq_add_z_pow_mul`](10-exists_p_pow_mul_ev_eq_add_z_pow_mul.md#frag-0b3d7b11), [`exists_pow_mul_extendedCoord_eq_add`](../Kisin/Bicommutant.lean/26-exists_pow_mul_extendedCoord_eq_add.md#frag-f13c0921), [`exists_E_dvd_xi_sub_p_mul`](02-exists_E_dvd_xi_sub_p_mul-and-3-more.md#frag-1707de22), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a) +5 more</sub>
+<sub>`frag:39efb3bc` · L264–310 · uses [`S`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`E`](../Kisin/Charts.lean/20-E.md#frag-8b1e2845), [`exists_z_pow_eq`](09-exists_z_pow_eq.md#frag-d2b748a4), [`exists_p_pow_mul_ev_eq_add_z_pow_mul`](10-exists_p_pow_mul_ev_eq_add_z_pow_mul.md#frag-0b3d7b11), [`exists_pow_mul_extendedCoord_eq_add`](../Kisin/Bicommutant.lean/26-exists_pow_mul_extendedCoord_eq_add.md#frag-f13c0921), [`exists_E_dvd_xi_sub_p_mul`](02-exists_E_dvd_xi_sub_p_mul-and-3-more.md#frag-1707de22) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

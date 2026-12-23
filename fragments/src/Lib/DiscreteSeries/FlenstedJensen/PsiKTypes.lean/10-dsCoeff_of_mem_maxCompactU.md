@@ -37,6 +37,7 @@ content_hash: f6e7d24f25fc
 
 **Depends on:**
 - [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`maxCompactU`, `weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
@@ -68,7 +69,7 @@ theorem dsCoeff_of_mem_maxCompactU (hg : l.HasGap h) {k : U (signMatrix ε)}
 
 end New
 ```
-<sub>`frag:5937106d` · L190–196 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`dsCoeff_of_mem_blockDiagAlg`](09-dsCoeff_of_mem_blockDiagAlg.md#frag-fd25fe2b) +1 more</sub>
+<sub>`frag:5937106d` · L190–196 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

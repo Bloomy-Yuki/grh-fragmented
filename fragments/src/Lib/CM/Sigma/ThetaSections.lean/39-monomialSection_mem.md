@@ -37,6 +37,7 @@ content_hash: 807f085cda81
 
 **Depends on:**
 - [`monomialSection`, `monomialDeg`](36-monomialDeg-and-1-more.md#frag-bfa79fac)
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`sections`, `Λ`, `translatedX`, `translatedY`, `θ` …](../Basic.lean/40-fragment-and-7-more.md#frag-e0298840) · `src/Lib/CM/Sigma/Basic.lean`
 - [`mem_sections_iff`](34-mem_sections_iff.md#frag-e0a7df2e)
 - [`differentiable_monomialSection`](37-differentiable_monomialSection.md#frag-530a9af0)
@@ -68,7 +69,7 @@ degree `monomialDeg e` = a + 2b + 3c. That is, it is a theta function for the la
 hermitian form (a + 2b + 3c)H and multiplier χ^(a+2b+3c). -/
 lemma monomialSection_mem (e : ℕ × ℕ × ℕ) : C.monomialSection e ∈ C.sections (monomialDeg e) := by
 ```
-<sub>`frag:80287632` · L718–721 · uses [`monomialSection`](36-monomialDeg-and-1-more.md#frag-bfa79fac), [`sections`](../Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`monomialDeg`](36-monomialDeg-and-1-more.md#frag-a6c6cec3)</sub>
+<sub>`frag:80287632` · L718–721 · uses [`monomialSection`](36-monomialDeg-and-1-more.md#frag-bfa79fac), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`sections`](../Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`monomialDeg`](36-monomialDeg-and-1-more.md#frag-a6c6cec3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +104,7 @@ TODO(agent): one line saying what this block is.
   rw [C.monomialSection_eq e _ hzl, C.monomialSection_eq e z hz, hx_periodic, hy_periodic, hθ,
     mul_pow, mul_assoc]
 ```
-<sub>`frag:eaab4a96` · L723–737 · uses [`mem_sections_iff`](34-mem_sections_iff.md#frag-e0a7df2e), [`differentiable_monomialSection`](37-differentiable_monomialSection.md#frag-530a9af0), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`translatedX_add_of_mem`](12-g3_eq-and-4-more.md#frag-971db394), [`translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede) +2 more</sub>
+<sub>`frag:eaab4a96` · L723–737 · uses [`mem_sections_iff`](34-mem_sections_iff.md#frag-e0a7df2e), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`differentiable_monomialSection`](37-differentiable_monomialSection.md#frag-530a9af0), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`translatedX_add_of_mem`](12-g3_eq-and-4-more.md#frag-971db394), [`translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

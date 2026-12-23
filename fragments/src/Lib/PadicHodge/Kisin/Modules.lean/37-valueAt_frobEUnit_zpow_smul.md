@@ -37,9 +37,13 @@ content_hash: ff2bcbdf44ca
 **Source:** [`src/Lib/PadicHodge/Kisin/Modules.lean` L667–681](../../../../../../src/Lib/PadicHodge/Kisin/Modules.lean#L667-L681) · **File overview:** [Modules.lean](README.md)
 
 **Depends on:**
-- [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4)
+- [`Ambient`, `Functional`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4)
+- [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7)
+- [`Coeffs`](06-Coeffs.md#frag-44653798)
 - [`valueAt`](15-valueAt.md#frag-4ebf202c)
 - [`frobEUnit`](../KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-c6fd02d0) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`phiInvToBdR`](../KummerChartDeRham.lean/12-phiInvToBdR-and-1-more.md#frag-3fcd5eac) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`frobEUnit_pow_smul`](26-gal_smul_mem_letterPart-and-3-more.md#frag-47694ba1)
 
@@ -63,7 +67,7 @@ lemma valueAt_frobEUnit_zpow_smul :
     ∀ x : L.Ambient,
       valueAt a μ (k.frobEUnit b ^ n • x) = phiInvToBdR a (k.frobE b) ^ n * valueAt a μ x := by
 ```
-<sub>`frag:85e013ab` · L667–672 · uses [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`valueAt`](15-valueAt.md#frag-4ebf202c), [`frobEUnit`](../KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-c6fd02d0), [`phiInvToBdR`](../KummerChartDeRham.lean/12-phiInvToBdR-and-1-more.md#frag-3fcd5eac)</sub>
+<sub>`frag:85e013ab` · L667–672 · uses [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`valueAt`](15-valueAt.md#frag-4ebf202c), [`Functional`](09-Letter.stepBack-and-6-more.md#frag-c484559e), [`frobEUnit`](../KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-c6fd02d0), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +95,7 @@ TODO(agent): one line saying what this block is.
     -- `↓`: `smul_smul` must join the unit and its inverse before `frobEUnit_pow_smul` applies.
     simp [↓smul_smul, frobEUnit_pow_smul]
 ```
-<sub>`frag:9fde7536` · L674–681 · uses [`frobEUnit`](../KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-c6fd02d0), [`frobEUnit_pow_smul`](26-gal_smul_mem_letterPart-and-3-more.md#frag-47694ba1)</sub>
+<sub>`frag:9fde7536` · L674–681 · uses [`frobEUnit`](../KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-c6fd02d0), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`frobEUnit_pow_smul`](26-gal_smul_mem_letterPart-and-3-more.md#frag-47694ba1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

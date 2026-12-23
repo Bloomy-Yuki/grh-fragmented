@@ -38,6 +38,7 @@ content_hash: 3e2f29520252
 
 **Depends on:**
 - [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6)
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`DividedLattice`](16-DividedLattice.md#frag-3ebcc43a)
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`DividedLattice.reducedInverse`](17-DividedLattice.reducedInverse-and-1-more.md#frag-85d55352)
@@ -91,7 +92,7 @@ lemma isBlockNormalised_mul_iff (V : DividedSplitting N m a O z)
   rw [h_top, V.isBlockNormalised_iff s h_rows, ← V.reducedInverse_mul_eq_iff hε' hL,
     ← Matrix.mul_assoc, V.mul_congruenceGroup_eq_smul_iff]
 ```
-<sub>`frag:49658c63` · L726–751 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`DividedLattice`](16-DividedLattice.md#frag-3ebcc43a), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`DividedLattice.reducedInverse`](17-DividedLattice.reducedInverse-and-1-more.md#frag-85d55352), [`glueMatrix`](30-glueMatrix.md#frag-94945bfb), [`DividedSplitting.stackOverGenScalar`](20-DividedSplitting.stackOverGenScalar.md#frag-66a06a9c), [`congruenceGroup`](22-congruenceGroup.md#frag-a74a697f), [`IsBlockNormalised`](25-IsBlockNormalised.md#frag-c1a855ec) +5 more</sub>
+<sub>`frag:49658c63` · L726–751 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`DividedLattice`](16-DividedLattice.md#frag-3ebcc43a), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`DividedLattice.reducedInverse`](17-DividedLattice.reducedInverse-and-1-more.md#frag-85d55352), [`glueMatrix`](30-glueMatrix.md#frag-94945bfb), [`DividedSplitting.stackOverGenScalar`](20-DividedSplitting.stackOverGenScalar.md#frag-66a06a9c), [`congruenceGroup`](22-congruenceGroup.md#frag-a74a697f) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,8 @@ content_hash: f596fd99bae2
 - [`QuadField`, `PrimeSevenModEight`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`quadGen`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb) · `src/Lib/CM/Sigma/Basic.lean`
+- [`IsInClass`](35-IsInClass.md#frag-76672bc9)
+- [`scaledDisc`](16-IsOrderTwo-and-1-more.md#frag-79c838a2)
 - [`exists_class_scaledDisc_mul`](38-exists_class_scaledDisc_mul.md#frag-74073851)
 - [`norm_le_one_of_cycle`](28-norm_le_one_of_cycle.md#frag-00ea2bec)
 - [`norm_sub_le_one`](26-norm_sub_le_one.md#frag-ab10e0a1)
@@ -74,7 +76,7 @@ lemma norm_scaledDisc_le_one {p : ℕ} [Fact p.Prime] {d : ℕ} [PrimeSevenModEi
       ‖ι ((D 𝒞).scaledDisc (b * (D 𝒞).t))‖ ≤ 1) ∧
     ‖ι ((D 𝒞).scaledDisc (D 𝒞).t)‖ ≤ 1 := by
 ```
-<sub>`frag:00b21281` · L780–795 · uses [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`PrimeSevenModEight`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`quadGen`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb)</sub>
+<sub>`frag:00b21281` · L780–795 · uses [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`PrimeSevenModEight`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`quadGen`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`IsInClass`](35-IsInClass.md#frag-76672bc9), [`scaledDisc`](16-IsOrderTwo-and-1-more.md#frag-79c838a2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +120,7 @@ TODO(agent): one line saying what this block is.
   exact norm_sub_le_one (norm_sub_le_one h48 (h_int _ hω))
     (h_int _ (one_sub_eq_quadGen_or_conj hω))
 ```
-<sub>`frag:bd6f335a` · L797–820 · uses [`quadGen`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`exists_class_scaledDisc_mul`](38-exists_class_scaledDisc_mul.md#frag-74073851), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`norm_le_one_of_cycle`](28-norm_le_one_of_cycle.md#frag-00ea2bec), [`norm_sub_le_one`](26-norm_sub_le_one.md#frag-ab10e0a1), [`one_sub_eq_quadGen_or_conj`](29-isOrderTwo_t-and-3-more.md#frag-9918c6cb)</sub>
+<sub>`frag:bd6f335a` · L797–820 · uses [`quadGen`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`exists_class_scaledDisc_mul`](38-exists_class_scaledDisc_mul.md#frag-74073851), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`norm_le_one_of_cycle`](28-norm_le_one_of_cycle.md#frag-00ea2bec), [`norm_sub_le_one`](26-norm_sub_le_one.md#frag-ab10e0a1), [`one_sub_eq_quadGen_or_conj`](29-isOrderTwo_t-and-3-more.md#frag-9918c6cb), [`scaledDisc`](16-IsOrderTwo-and-1-more.md#frag-79c838a2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

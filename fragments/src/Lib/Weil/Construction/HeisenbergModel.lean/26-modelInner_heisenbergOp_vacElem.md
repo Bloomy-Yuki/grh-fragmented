@@ -39,16 +39,22 @@ content_hash: 2e4d2f5d2682
 **Depends on:**
 - [`modelInner`](21-modelInner.md#frag-90af4dad)
 - [`heisenbergOp`, `vacElem`](19-heisenbergOp-and-2-more.md#frag-34239bae)
+- [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)
+- [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
 - [`conj_beta`](06-beta_ne_zero-and-7-more.md#frag-45c6a8f9)
+- [`IsVacuum`](04-IsVacuum.md#frag-81357a6a)
 - [`modelInner_apply`](24-modelInner_apply-and-1-more.md#frag-4737a955)
 - [`heisenbergOp_apply`, `vacElem_apply`](22-valueAt_apply-and-2-more.md#frag-1d8c8658)
 - [`Model.integral_mul_beta_mul_eq`](15-add_apply-and-6-more.md#frag-a7cefe0c)
 
 **Used by:**
 - [`map_eq_integral_dataInner`, `dataInner_vacElem_rho_vacElem`](../AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-d58ca480) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`summable_modelInner`](../AdelicRepresentation.lean/28-summable_modelInner.md#frag-06655fee) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`val_eq_dataInner_rho_vacElem`](../VacuumProjections.lean/23-val_eq_dataInner_rho_vacElem.md#frag-8d6ba151) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`modelInner_vacElem`](../WeilOperators.lean/04-map_integrated_moveBy-and-1-more.md#frag-8c6f3329) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`modelInner_weilOp`](../WeilOperators.lean/10-modelInner_weilOp.md#frag-489e6904) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`smul_one_sub_partialKernelOp_apply`](../../Fock/WeightedNorms.lean/15-smul_one_sub_partialKernelOp_apply.md#frag-cf57c1d6) · `src/Lib/Weil/Fock/WeightedNorms.lean`
+- [`New.Fock.norm_fockInner_realHeisenbergOp_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/03-New.Fock.norm_fockInner_realHeisenbergOp_le.md#frag-f73a6a1a) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 <!-- /frag:links -->
 
 <a id="frag-6814432f"></a>
@@ -71,7 +77,7 @@ lemma modelInner_heisenbergOp_vacElem : modelInner (heisenbergOp x vacElem) v = 
   simp only [modelInner_apply, heisenbergOp_apply, vacElem_apply, h_point]
   exact v.integral_mul_beta_mul_eq x
 ```
-<sub>`frag:6814432f` · L554–563 · uses [`modelInner`](21-modelInner.md#frag-90af4dad), [`heisenbergOp`](19-heisenbergOp-and-2-more.md#frag-34239bae), [`vacElem`](19-heisenbergOp-and-2-more.md#frag-f1961696), [`conj_beta`](06-beta_ne_zero-and-7-more.md#frag-45c6a8f9), [`modelInner_apply`](24-modelInner_apply-and-1-more.md#frag-4737a955), [`heisenbergOp_apply`](22-valueAt_apply-and-2-more.md#frag-1d8c8658), [`vacElem_apply`](22-valueAt_apply-and-2-more.md#frag-54358e97), [`Model.integral_mul_beta_mul_eq`](15-add_apply-and-6-more.md#frag-a7cefe0c)</sub>
+<sub>`frag:6814432f` · L554–563 · uses [`modelInner`](21-modelInner.md#frag-90af4dad), [`heisenbergOp`](19-heisenbergOp-and-2-more.md#frag-34239bae), [`vacElem`](19-heisenbergOp-and-2-more.md#frag-f1961696), [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`conj_beta`](06-beta_ne_zero-and-7-more.md#frag-45c6a8f9), [`IsVacuum`](04-IsVacuum.md#frag-81357a6a), [`modelInner_apply`](24-modelInner_apply-and-1-more.md#frag-4737a955) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

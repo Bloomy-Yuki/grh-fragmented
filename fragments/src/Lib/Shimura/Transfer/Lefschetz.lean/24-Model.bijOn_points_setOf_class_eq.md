@@ -41,6 +41,7 @@ content_hash: 3a06fa9c1f72
 - [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`heckeAlgebra`](../../HeckeTower/HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
+- [`New.Variety.Model`](../../HeckeTower/Model.lean/02-New.Variety.Model.md#frag-fbf5c99a) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`heckeCosetFn`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-da297562) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`PointsIn`](../../../Cohomology/Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -54,6 +55,7 @@ content_hash: 3a06fa9c1f72
 - [`Model.point_mem_range_of_class_eq`](19-Model.point_mem_range_of_class_eq.md#frag-b7a31466)
 - [`eq_of_isFixedPair_of_class_eq`](21-eq_of_isFixedPair_of_class_eq.md#frag-d94b9a0b)
 - [`Model.exists_isFixedPair_of_point_eq`](20-Model.exists_isFixedPair_of_point_eq.md#frag-c521fab5)
+- [`IsFixedPair.ratConj_reflection_eq`](22-IsFixedPair.ratConj_reflection_eq.md#frag-524a0bd5)
 
 **Used by:**
 - [`Model.isNullHecke_of_isNullFamily`](25-Model.isNullHecke_of_isNullFamily.md#frag-7e224adb)
@@ -93,7 +95,7 @@ private lemma Model.bijOn_points_setOf_class_eq (h_neat : IsNeat n 𝔑)
       (Set.range fun u : (∀ j : Fin ν, SolutionQuotient p.frame t.fst (α j)) × X.deckGroup i ↦
         X.point i {p with markedPoint j := (u.fst j).out} ≫ (X.deck i u.snd).asHom) := by
 ```
-<sub>`frag:e17a16f8` · L447–470 · uses [`IsNeat`](../../HeckeTower/HeckeData.lean/47-IsNeat.md#frag-9a660044), [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`heckeAlgebra`](../../HeckeTower/HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744), [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`heckeCosetFn`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-da297562), [`PointsIn`](../../../Cohomology/Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c), [`invAutInFrame`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-dc550b89) +7 more</sub>
+<sub>`frag:e17a16f8` · L447–470 · uses [`IsNeat`](../../HeckeTower/HeckeData.lean/47-IsNeat.md#frag-9a660044), [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`heckeAlgebra`](../../HeckeTower/HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744), [`New.Variety.Model`](../../HeckeTower/Model.lean/02-New.Variety.Model.md#frag-fbf5c99a), [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`heckeCosetFn`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-da297562), [`PointsIn`](../../../Cohomology/Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -135,7 +137,7 @@ TODO(agent): one line saying what this block is.
     refine ⟨⟨c, ⟨y⟩⟩, ⟨h_mem, ?_⟩, rfl⟩
     rwa [← r_unique _ h_mem _ ⟨h_fixed, rfl⟩]
 ```
-<sub>`frag:a62c8fed` · L472–493 · uses [`Model.point_mem_range_of_class_eq`](19-Model.point_mem_range_of_class_eq.md#frag-b7a31466), [`eq_of_isFixedPair_of_class_eq`](21-eq_of_isFixedPair_of_class_eq.md#frag-d94b9a0b), [`Model.exists_isFixedPair_of_point_eq`](20-Model.exists_isFixedPair_of_point_eq.md#frag-c521fab5), [`heckeCosetFn`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-da297562)</sub>
+<sub>`frag:a62c8fed` · L472–493 · uses [`Model.point_mem_range_of_class_eq`](19-Model.point_mem_range_of_class_eq.md#frag-b7a31466), [`New.Variety.Model`](../../HeckeTower/Model.lean/02-New.Variety.Model.md#frag-fbf5c99a), [`eq_of_isFixedPair_of_class_eq`](21-eq_of_isFixedPair_of_class_eq.md#frag-d94b9a0b), [`Model.exists_isFixedPair_of_point_eq`](20-Model.exists_isFixedPair_of_point_eq.md#frag-c521fab5), [`heckeCosetFn`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-da297562), [`IsFixedPair.ratConj_reflection_eq`](22-IsFixedPair.ratConj_reflection_eq.md#frag-524a0bd5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

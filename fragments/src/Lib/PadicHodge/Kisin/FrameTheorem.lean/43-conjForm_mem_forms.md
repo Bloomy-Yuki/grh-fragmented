@@ -38,11 +38,16 @@ content_hash: f8467c0bbbdf
 
 **Depends on:**
 - [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
-- [`forms`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-dfd51aea) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`Functional`, `forms`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-c484559e) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`conjForm`](../Modules.lean/33-conjForm.md#frag-98acc4de) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 
 **Used by:**
 - [`smul_mem_kisinAinf`](44-smul_mem_kisinAinf.md#frag-da95811f)
+- [`conjForm_mem_crysForms`](../../../../New/Congruences/Lifting/TameCharts.lean/03-conjForm_mem_crysForms.md#frag-40e9474e) · `src/New/Congruences/Lifting/TameCharts.lean`
+- [`sum_coeff_smul_conjForm_apply_eq_zero`](../../../../New/Congruences/Lifting/TameCharts.lean/04-sum_coeff_smul_conjForm_apply_eq_zero.md#frag-e9f0994f) · `src/New/Congruences/Lifting/TameCharts.lean`
 <!-- /frag:links -->
 
 <a id="frag-e56ccf65"></a>
@@ -62,7 +67,7 @@ lemma conjForm_mem_forms {g : GroupOverGp.G} (hg : ∀ γ ∈ k.subgroup, g * γ
   intro t γ
   simpa [mul_smul, inv_smul_eq_iff] using hμ (L.ρ g t) ⟨g * γ * g⁻¹, hg γ γ.prop⟩
 ```
-<sub>`frag:e56ccf65` · L1116–1122 · uses [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`forms`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-dfd51aea), [`conjForm`](../Modules.lean/33-conjForm.md#frag-98acc4de)</sub>
+<sub>`frag:e56ccf65` · L1116–1122 · uses [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`Functional`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-c484559e), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`forms`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-dfd51aea), [`conjForm`](../Modules.lean/33-conjForm.md#frag-98acc4de)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -55,11 +55,15 @@ content_hash: 72d542f5bb58
 - [`integersToPdQuotient_untilt`](04-integersToPdQuotient_untilt.md#frag-8b4516bb)
 - [`exists_crysPeriodAlgebra`](05-exists_crysPeriodAlgebra.md#frag-447f7ae0)
 - [`crysThickening`](06-crysThickening.md#frag-4d52c2d1)
+- [`hasCrysComparison_of_witt`](12-hasCrysComparison_of_witt.md#frag-44898fd2)
+- [`exists_isCompletionBijective_witt_tensor`](13-exists_isCompletionBijective_witt_tensor.md#frag-c6bce314)
 - [`CrysPeriodAlgebra.p_mul_teichmuller_sub_one_dvd`](15-CrysPeriodAlgebra.p_mul_teichmuller_sub_one_dvd.md#frag-7382acb4)
 - [`lineEnvelope.point`](18-lineEnvelope.point.md#frag-7f146d80)
 - [`bijective_pointMap_lineEnvelope_point`](19-bijective_pointMap_lineEnvelope_point.md#frag-402cbdbf)
 - [`hasCrysComparison_chart`](25-hasCrysComparison_chart.md#frag-ced34bf8)
 - [`crysComparison`](30-crysComparison.md#frag-bd159d8b)
+- [`bijective_pullₗ_toCrysBaseChange`](34-bijective_pulll_toCrysBaseChange.md#frag-a86d6d70)
+- [`span_range_crysComparison_pull_eq_top`](35-span_range_crysComparison_pull_eq_top.md#frag-28192f31)
 - [`exists_period_twist`](../../CrystallineFrobenius.lean/09-exists_period_twist.md#frag-dc17dd81) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`periodCoeff`](../../CrystallineFrobenius.lean/12-teichReduction-and-2-more.md#frag-36da600e) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`frobPowHom`](../../CrystallineFrobenius.lean/13-frobPowHom.md#frag-0ff74cc5) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`

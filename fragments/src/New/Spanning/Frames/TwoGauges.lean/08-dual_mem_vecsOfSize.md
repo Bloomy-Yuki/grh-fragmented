@@ -37,8 +37,10 @@ content_hash: cab5c6d32b31
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HasMatrixSize`, `IsHead`, `vecsOfSize`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-3c0c0ae6) · `src/New/Spanning/Frames/Lengths.lean`
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11) · `src/New/Spanning/Frames/Lengths.lean`
 - [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`head_prod_mul_dual_mem_ofSize`](06-head_prod_mul_dual_mem_ofSize.md#frag-b4662e31)
@@ -69,7 +71,7 @@ lemma dual_mem_vecsOfSize {K : Set T.G}
     (s : Matrix 𝔰.BesselIndex 𝔰.BesselIndex A) *ᵥ Pi.single (eStar a) 1 ∈
       S.vecsOfSize (8 * 𝔰.ϱ + 1) := by
 ```
-<sub>`frag:122786a9` · L307–317 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`HasMatrixSize`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-3c0c0ae6), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221), [`IsHead`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-fcbad233), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`vecsOfSize`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-363f80a1)</sub>
+<sub>`frag:122786a9` · L307–317 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HasMatrixSize`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-3c0c0ae6), [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221), [`IsHead`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-fcbad233) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ TODO(agent): one line saying what this block is.
   rw [h_entry, add_comm (8 * 𝔰.ϱ)]
   exact S.mul_mem_ofSize hP_inv h_cramer
 ```
-<sub>`frag:0d19532a` · L319–328 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`head_prod_mul_dual_mem_ofSize`](06-head_prod_mul_dual_mem_ofSize.md#frag-b4662e31)</sub>
+<sub>`frag:0d19532a` · L319–328 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`head_prod_mul_dual_mem_ofSize`](06-head_prod_mul_dual_mem_ofSize.md#frag-b4662e31)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

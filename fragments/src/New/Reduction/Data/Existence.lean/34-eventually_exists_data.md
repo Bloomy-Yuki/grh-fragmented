@@ -46,6 +46,7 @@ The later estimates can therefore let $x\to\infty$.
 - [`Parameters.exists_eventually_isLargeScale`](28-Parameters.exists_eventually_isLargeScale.md#frag-f23ea169)
 - [`New.exists_prime_modEq_one_log_mem`](../../../../Lib/Analytic/Primes.lean/15-New.exists_prime_modEq_one_log_mem.md#frag-188d467c) · `src/Lib/Analytic/Primes.lean`
 - [`eventually_exists_data_of_isAdmissibleData`](32-eventually_exists_data_of_isAdmissibleData.md#frag-330d1568)
+- [`Parameters.IsLargeScale.exists_isAdmissibleData`](33-Parameters.IsLargeScale.exists_isAdmissibleData.md#frag-2c6a400c)
 - [`rpow_div_six_pow_six`](24-ite_mul_div_mem_Icc-and-2-more.md#frag-939a0a96)
 
 **Used by:**
@@ -123,7 +124,7 @@ Proof: combine large scales, primes in progressions and the previous lemma.
 
 end New
 ```
-<sub>`frag:3e90b2cc` · L969–987 · uses [`Parameters.exists_eventually_isLargeScale`](28-Parameters.exists_eventually_isLargeScale.md#frag-f23ea169), [`New.exists_prime_modEq_one_log_mem`](../../../../Lib/Analytic/Primes.lean/15-New.exists_prime_modEq_one_log_mem.md#frag-188d467c), [`eventually_exists_data_of_isAdmissibleData`](32-eventually_exists_data_of_isAdmissibleData.md#frag-330d1568), [`q₁`](../AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97), [`rpow_div_six_pow_six`](24-ite_mul_div_mem_Icc-and-2-more.md#frag-939a0a96)</sub>
+<sub>`frag:3e90b2cc` · L969–987 · uses [`Parameters.exists_eventually_isLargeScale`](28-Parameters.exists_eventually_isLargeScale.md#frag-f23ea169), [`New.exists_prime_modEq_one_log_mem`](../../../../Lib/Analytic/Primes.lean/15-New.exists_prime_modEq_one_log_mem.md#frag-188d467c), [`eventually_exists_data_of_isAdmissibleData`](32-eventually_exists_data_of_isAdmissibleData.md#frag-330d1568), [`Parameters.IsLargeScale.exists_isAdmissibleData`](33-Parameters.IsLargeScale.exists_isAdmissibleData.md#frag-2c6a400c), [`q₁`](../AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97), [`rpow_div_six_pow_six`](24-ite_mul_div_mem_Icc-and-2-more.md#frag-939a0a96)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,19 +38,23 @@ content_hash: 98a0540f12f7
 
 **Depends on:**
 - [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`_root_.New.stdLattice`, `selfDualAddChar`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`spaceY`](../../Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2) · `src/New/UpperBound/Objects/Rows.lean`
 - [`twistModulus`](../../Objects/Rows.lean/06-twistModulus.md#frag-ec760543) · `src/New/UpperBound/Objects/Rows.lean`
+- [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`pointDatumY`](../../Objects/Rows.lean/23-LevelReductionsY-and-3-more.md#frag-cb14cb15) · `src/New/UpperBound/Objects/Rows.lean`
 - [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`New.Seesaw.IsAdmissibleCombination`](../AdmissibleCombinations.lean/23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`translations`](../AdmissibleCombinations.lean/06-weightedTranslations-and-1-more.md#frag-880bbbaa) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
+- [`generator`](../../../../Lib/Weil/DualPair/Defs.lean/18-generator.md#frag-c5fea6a4) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`isAdmissibleCombination_schrodingerOp_of_reduction`](../AdmissibleCombinations.lean/37-isAdmissibleCombination_schrodingerOp_of_reduction.md#frag-1a8f234f) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`projOn_vacElem`](../../../../Lib/Weil/Construction/VacuumProjections.lean/26-projOn_vacElem-and-2-more.md#frag-a602871a) · `src/Lib/Weil/Construction/VacuumProjections.lean`
-- [`reduction_eq_zero_iff_generator_inv_mul_mem`](../../../../Lib/Weil/DualPair/Defs.lean/21-generator_mem-and-5-more.md#frag-c8bf7c14) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`generator_mem`, `reduction_eq_zero_iff_generator_inv_mul_mem`](../../../../Lib/Weil/DualPair/Defs.lean/21-generator_mem-and-5-more.md#frag-5aa32aea) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`mem_stdLattice_iff_selfDualAddChar`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/20-mem_stdLattice_iff_selfDualAddChar.md#frag-fabaefb5) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`finHeisenbergOp_comm`](../../../../Lib/Weil/Construction/VacuumProjections.lean/18-finHeisenbergOp_comm.md#frag-20ec69ae) · `src/Lib/Weil/Construction/VacuumProjections.lean`
@@ -79,7 +83,7 @@ lemma finHeisenbergOp_generator_smul_pointDatumY (k : ℕ) {x : D.Y (k + 1) × D
     finHeisenbergOp ((D.spaceY k).hom (D.spaceY (k + 1))) ((D.twistModulus ϑ 1).generator.val • x)
       (pointDatumY ϑ k).val = (pointDatumY ϑ k).val := by
 ```
-<sub>`frag:2c8f62f7` · L1029–1036 · uses [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`_root_.New.stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`spaceY`](../../Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`twistModulus`](../../Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`pointDatumY`](../../Objects/Rows.lean/23-LevelReductionsY-and-3-more.md#frag-cb14cb15)</sub>
+<sub>`frag:2c8f62f7` · L1029–1036 · uses [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`_root_.New.stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`spaceY`](../../Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +126,7 @@ TODO(agent): one line saying what this block is.
 
 end Stages
 ```
-<sub>`frag:36326601` · L1038–1060 · uses [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`twistModulus`](../../Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`New.Seesaw.IsAdmissibleCombination`](../AdmissibleCombinations.lean/23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`spaceY`](../../Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2) +12 more</sub>
+<sub>`frag:36326601` · L1038–1060 · uses [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`twistModulus`](../../Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Seesaw.IsAdmissibleCombination`](../AdmissibleCombinations.lean/23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

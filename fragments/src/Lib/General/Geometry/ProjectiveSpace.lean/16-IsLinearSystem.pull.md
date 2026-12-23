@@ -37,6 +37,7 @@ content_hash: 2bb8dc1699f4
 
 **Depends on:**
 - [`IsLinearSystem`](12-IsLinearSystem.md#frag-2dbe73af)
+- [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`pull`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
@@ -59,7 +60,7 @@ lemma IsLinearSystem.pull (p : Y ⟶ X) (hL : L.IsLinearSystem) : (L.pull p).IsL
   transition_eq_zero j t ht := hL.transition_eq_zero j (t := t ≫ p) ht
   isHomogeneousCoords_transition {_A _i t} ht := hL.isHomogeneousCoords_transition (t := t ≫ p) ht
 ```
-<sub>`frag:a38d80e7` · L277–281 · uses [`IsLinearSystem`](12-IsLinearSystem.md#frag-2dbe73af), [`pull`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357)</sub>
+<sub>`frag:a38d80e7` · L277–281 · uses [`IsLinearSystem`](12-IsLinearSystem.md#frag-2dbe73af), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`pull`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

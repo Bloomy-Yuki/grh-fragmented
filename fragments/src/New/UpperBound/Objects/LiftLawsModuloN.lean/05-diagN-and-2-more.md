@@ -37,6 +37,7 @@ content_hash: 3a087ad323aa
 
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825)
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`diagGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -95,7 +96,7 @@ def diagN [_Λ : IsSplitLevel P N] : GL (n ⊕ Unit) (LocProd P) :=
   diagGL fun i : n ⊕ Unit ↦ if i.isLeft then 1 else
     MulEquiv.piUnits.symm fun w : P ↦ if ↑w ∈ S then .mk0 N NeZero.out else 1
 ```
-<sub>`frag:de206628` · L83–92 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`diagGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88)</sub>
+<sub>`frag:de206628` · L83–92 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`diagGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +123,7 @@ def residueEquiv (w : P) : ResField w.1 ≃+* ZMod N :=
   letI : Fintype (ResField w.1) := Fintype.ofFinite (ResField w.1)
   (ZMod.ringEquivOfPrime (ResField w.1) Fact.out (by simp [← card_ResField, ← Λ.q_eq w])).symm
 ```
-<sub>`frag:a2873620` · L95–101 · uses [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`card_ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793)</sub>
+<sub>`frag:a2873620` · L95–101 · uses [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`card_ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -145,7 +146,7 @@ TODO(agent): one line saying what this block is.
 def reduction : O (F := LocProd P) →+* (P → ZMod N) :=
   RingHom.pi fun w : P ↦ (Λ.residueEquiv w).toRingHom.comp (residueAt w)
 ```
-<sub>`frag:b567c921` · L104–106 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`residueEquiv`](#frag-a2873620), [`residueAt`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-057a3447)</sub>
+<sub>`frag:b567c921` · L104–106 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`residueEquiv`](#frag-a2873620), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`residueAt`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-057a3447)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

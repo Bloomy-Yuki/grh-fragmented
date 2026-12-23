@@ -37,9 +37,11 @@ content_hash: 4fc61c7bd6a7
 
 **Depends on:**
 - [`finite_quotient_boundedNonzeroIntegers`](03-finite_boundedNonzeroIntegers-and-1-more.md#frag-7b11f718)
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba) · `src/New/Spanning/Unfolding/Setup.lean`
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
@@ -98,7 +100,7 @@ TODO(agent): one line saying what this block is.
 /-- The finite set 𝒯 of entries: the quotients of two elements of `boundedNonzeroIntegers`. -/
 noncomputable def entrySet : Finset Eˣ := S.finite_quotient_boundedNonzeroIntegers.toFinset
 ```
-<sub>`frag:77cc44fe` · L88–89 · uses [`finite_quotient_boundedNonzeroIntegers`](03-finite_boundedNonzeroIntegers-and-1-more.md#frag-7b11f718)</sub>
+<sub>`frag:77cc44fe` · L88–89 · uses [`finite_quotient_boundedNonzeroIntegers`](03-finite_boundedNonzeroIntegers-and-1-more.md#frag-7b11f718), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +126,7 @@ noncomputable def toPlaces :
   U.map (evalPlaces T) (fun x ↦ (star_evalPlaces T x).symm)
     (S.map_splitGram_latticeMiddle (evalPlaces T))
 ```
-<sub>`frag:660b8e06` · L92–97 · uses [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214), [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50), [`star_evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/21-star_evalPlaces.md#frag-e201a2fa), [`map_splitGram_latticeMiddle`](../../Unfolding/BesselLevelStructure.lean/02-map_splitGram_latticeMiddle-and-2-more.md#frag-60168097)</sub>
+<sub>`frag:660b8e06` · L92–97 · uses [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

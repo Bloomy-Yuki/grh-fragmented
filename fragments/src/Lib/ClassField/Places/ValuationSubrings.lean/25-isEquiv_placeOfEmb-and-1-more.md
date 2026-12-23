@@ -38,6 +38,7 @@ content_hash: 867a03cf65a5
 **Depends on:**
 - [`placeOfEmb`](24-placeOfEmb.md#frag-0567ebc1)
 - [`of_le_centrePrime`](08-of_le_centrePrime-and-2-more.md#frag-90e2ce08)
+- [`isEquiv`](09-isEquiv.md#frag-711a9363)
 
 **Used by:**
 - [`exists_placeOfEmb_extension`](29-exists_placeOfEmb_extension.md#frag-d3e891b5)
@@ -68,7 +69,7 @@ omit [CharZero F] in
 lemma isEquiv_placeOfEmb : (valuation.comap σ).IsEquiv ((placeOfEmb σ).valuation E) :=
   (isEquiv_valuation_valuationSubring _).trans (IsPlaceOver.of_le_centrePrime le_rfl).isEquiv
 ```
-<sub>`frag:98b83728` · L461–465 · uses [`placeOfEmb`](24-placeOfEmb.md#frag-0567ebc1), [`of_le_centrePrime`](08-of_le_centrePrime-and-2-more.md#frag-90e2ce08)</sub>
+<sub>`frag:98b83728` · L461–465 · uses [`placeOfEmb`](24-placeOfEmb.md#frag-0567ebc1), [`of_le_centrePrime`](08-of_le_centrePrime-and-2-more.md#frag-90e2ce08), [`isEquiv`](09-isEquiv.md#frag-711a9363)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

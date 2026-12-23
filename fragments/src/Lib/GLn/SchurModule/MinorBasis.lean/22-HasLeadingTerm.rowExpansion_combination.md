@@ -41,6 +41,7 @@ content_hash: bd781030f3d6
 - [`HasLeadingTerm`](04-HasLeadingTerm.md#frag-a24f42cf)
 - [`rowExpansion`](08-rowExpansion-and-1-more.md#frag-573f58b8)
 - [`columnOrder`](02-columnOrder.md#frag-6cf4e744)
+- [`HasLeadingTerm.degree_le`](05-HasLeadingTerm.degree_le-and-4-more.md#frag-1ff119d5)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
     simp +contextual [Finsupp.sum, degree_le_iff, not_imp_comm, h_above]
   · simp [Finsupp.sum, fun i ↦ (h_lead i).coeff_eq]
 ```
-<sub>`frag:983fb998` · L695–701 · uses [`columnOrder`](02-columnOrder.md#frag-6cf4e744), [`rowExpansion`](08-rowExpansion-and-1-more.md#frag-573f58b8)</sub>
+<sub>`frag:983fb998` · L695–701 · uses [`columnOrder`](02-columnOrder.md#frag-6cf4e744), [`rowExpansion`](08-rowExpansion-and-1-more.md#frag-573f58b8), [`HasLeadingTerm.degree_le`](05-HasLeadingTerm.degree_le-and-4-more.md#frag-1ff119d5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 213c4c0b3dd0
 
 **Depends on:**
 - [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b) · `src/New/Spanning/Bessel/Basic.lean`
 - [`oneSubNormSqInvCorner`, `invCorner`](02-invCorner-and-2-more.md#frag-1de74ea5)
 - [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -72,7 +73,7 @@ lemma gramDiscReal_eq_norm_det_sq_mul {Z : 𝔰.FrameMatrix} (hdet : det Z ≠ 0
   simp [gramDiscReal, frameDisc, oneSubNormSqInvCorner, h_minor, h_corner, mul_conj', ← ofReal_pow,
     field]
 ```
-<sub>`frag:8a561999` · L133–142 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b), [`oneSubNormSqInvCorner`](02-invCorner-and-2-more.md#frag-1de74ea5), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`invCorner`](02-invCorner-and-2-more.md#frag-102c0031), [`frameDisc`](../Basic.lean/41-frameDisc.md#frag-195e7e5d)</sub>
+<sub>`frag:8a561999` · L133–142 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b), [`oneSubNormSqInvCorner`](02-invCorner-and-2-more.md#frag-1de74ea5), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`invCorner`](02-invCorner-and-2-more.md#frag-102c0031), [`frameDisc`](../Basic.lean/41-frameDisc.md#frag-195e7e5d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

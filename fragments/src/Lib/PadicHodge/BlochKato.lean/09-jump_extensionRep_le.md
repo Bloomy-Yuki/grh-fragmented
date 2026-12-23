@@ -38,6 +38,7 @@ content_hash: 3009caa33e72
 **Depends on:**
 - [`jump`](../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`extensionRep`](07-extensionRep.md#frag-41c6e83d)
+- [`crysCocycles`](../Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`hodgeTateMaps`](../Crystalline/Basic.lean/11-hodgeTateMaps.md#frag-2b075868) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`hodgeTateMaps.pull`](../Crystalline/HodgeTateJumps.lean/15-hodgeTateMaps.pull.md#frag-b7f6705a) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [`nearOne`](../Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
@@ -68,7 +69,7 @@ This is one inequality of the additivity of Hodge–Tate weights in exact sequen
 lemma jump_extensionRep_le [Module.Finite R T] {γ : R →ₐ[ℤ_[p]] ℂ_[p]} {u : ℤ} (hu : u ≠ 0) :
     jump (extensionRep a) γ u ≤ jump ρ γ u := by
 ```
-<sub>`frag:083c2daf` · L295–302 · uses [`jump`](../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`extensionRep`](07-extensionRep.md#frag-41c6e83d)</sub>
+<sub>`frag:083c2daf` · L295–302 · uses [`jump`](../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`extensionRep`](07-extensionRep.md#frag-41c6e83d), [`crysCocycles`](../Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +107,7 @@ TODO(agent): one line saying what this block is.
   exact tate_eq_zero_of_cyclotomicGp_twist (neg_ne_zero.2 hu)
     (nhds_one_le_map_nearOne Γ (h_twist.mono fun g hg ↦ by simpa using hg))
 ```
-<sub>`frag:d9583bc6` · L304–321 · uses [`hodgeTateMaps`](../Crystalline/Basic.lean/11-hodgeTateMaps.md#frag-2b075868), [`extensionRep`](07-extensionRep.md#frag-41c6e83d), [`hodgeTateMaps.pull`](../Crystalline/HodgeTateJumps.lean/15-hodgeTateMaps.pull.md#frag-b7f6705a), [`nearOne`](../Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`cyclotomicGp`](../PeriodRings/AxTheorem.lean/20-cyclotomicGp-and-1-more.md#frag-80758b15), [`New.Period.tate_eq_zero_of_cyclotomicGp_twist`](../TateSen.lean/06-New.Period.tate_eq_zero_of_cyclotomicGp_twist.md#frag-22ad30b0), [`nhds_one_le_map_nearOne`](../Crystalline/Basic.lean/22-nhds_one_le_map_nearOne.md#frag-dd4636ca)</sub>
+<sub>`frag:d9583bc6` · L304–321 · uses [`hodgeTateMaps`](../Crystalline/Basic.lean/11-hodgeTateMaps.md#frag-2b075868), [`extensionRep`](07-extensionRep.md#frag-41c6e83d), [`crysCocycles`](../Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`hodgeTateMaps.pull`](../Crystalline/HodgeTateJumps.lean/15-hodgeTateMaps.pull.md#frag-b7f6705a), [`nearOne`](../Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`cyclotomicGp`](../PeriodRings/AxTheorem.lean/20-cyclotomicGp-and-1-more.md#frag-80758b15), [`New.Period.tate_eq_zero_of_cyclotomicGp_twist`](../TateSen.lean/06-New.Period.tate_eq_zero_of_cyclotomicGp_twist.md#frag-22ad30b0), [`nhds_one_le_map_nearOne`](../Crystalline/Basic.lean/22-nhds_one_le_map_nearOne.md#frag-dd4636ca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

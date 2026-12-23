@@ -37,8 +37,9 @@ content_hash: 4ed2a8884953
 
 **Depends on:**
 - [`LineBundle`](06-LineBundle.md#frag-b1f0541f)
-- [`IsIsomorphic`, `mul`, `inv`](07-PointFn.pull-and-8-more.md#frag-fa2a2844)
+- [`IsIsomorphic`, `mul`, `inv`, `IsFrame`](07-PointFn.pull-and-8-more.md#frag-fa2a2844)
 - [`PointFn`](02-specMap-and-2-more.md#frag-53689701)
+- [`IsFrame.comp_of_le`](37-IsFrame.comp_of_le.md#frag-9a5ba1df)
 
 **Used by:**
 - [`LineBundle.IsIsomorphic.trans`](40-LineBundle.IsIsomorphic.symm-and-1-more.md#frag-14919f2c)
@@ -87,7 +88,7 @@ TODO(agent): one line saying what this block is.
   · rintro ⟨⟨a, b⟩, c, d⟩ ⟨⟨a', b'⟩, c', d'⟩ A t - -
     simp [mul_mul_mul_comm]
 ```
-<sub>`frag:1743fa41` · L915–922 · uses [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`mul`](07-PointFn.pull-and-8-more.md#frag-1e13489c), [`inv`](07-PointFn.pull-and-8-more.md#frag-2a11b451)</sub>
+<sub>`frag:1743fa41` · L915–922 · uses [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`mul`](07-PointFn.pull-and-8-more.md#frag-1e13489c), [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`inv`](07-PointFn.pull-and-8-more.md#frag-2a11b451), [`IsFrame`](07-PointFn.pull-and-8-more.md#frag-9d63ea3f), [`IsFrame.comp_of_le`](37-IsFrame.comp_of_le.md#frag-9a5ba1df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

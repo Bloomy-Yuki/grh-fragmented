@@ -39,6 +39,7 @@ content_hash: 73fa27d6ebbf
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`hasPrimeDensity_const`](20-hasPrimeDensity_const.md#frag-54fe3e4f)
+- [`HasPrimeDensity.re_le_re`](19-HasPrimeDensity.re_le_re.md#frag-8c91f493)
 
 **Used by:**
 - [`exists_auxiliary_place`](../../../Adelic/TraceFormula/CuspidalComparison.lean/03-exists_auxiliary_place.md#frag-51256b59) · `src/Lib/Adelic/TraceFormula/CuspidalComparison.lean`
@@ -66,7 +67,7 @@ lemma frequently_prime_q : ∃ᶠ w : FinPlace K in cofinite, w.q.Prime := by
     ((not_frequently.mp h_few).mono fun _ h_not h_prime ↦ (h_not h_prime).elim)
   norm_num at h_le
 ```
-<sub>`frag:cd1dbbf0` · L603–611 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`hasPrimeDensity_const`](20-hasPrimeDensity_const.md#frag-54fe3e4f)</sub>
+<sub>`frag:cd1dbbf0` · L603–611 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`hasPrimeDensity_const`](20-hasPrimeDensity_const.md#frag-54fe3e4f), [`HasPrimeDensity.re_le_re`](19-HasPrimeDensity.re_le_re.md#frag-8c91f493)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -100,7 +100,7 @@ lemma IsUnramifiedOn.mono (hb : IsUnramifiedOn b n A) {A' : Set (FinPlace E)} (h
     IsUnramifiedOn b n A' :=
   fun k hk ↦ hb k (inf_le_inf_left (stdLevel E n) (supportedOn_mono h_sub) hk)
 ```
-<sub>`frag:8f3ff6c8` · L555–558 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsUnramifiedOn`](../VacuumCoefficients.lean/05-IsUnramifiedOn.md#frag-27374788), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.supportedOn_mono`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-2c9104f5)</sub>
+<sub>`frag:8f3ff6c8` · L555–558 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsUnramifiedOn`](../VacuumCoefficients.lean/05-IsUnramifiedOn.md#frag-27374788), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.supportedOn_mono`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-2c9104f5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +127,7 @@ lemma vacuumCoeff_cosetRep_mk (hb : IsUnramifiedOn b n A) (M : ℕ) {u : Gf E n}
   simpa only [one_mul, mul_inv_cancel_left] using
     vacuumCoeff_mul_mul_of_mem hb M (one_mem _) (inv_mul_cosetRep_mem hu) u
 ```
-<sub>`frag:fd2e7ac5` · L561–567 · uses [`IsUnramifiedOn`](../VacuumCoefficients.lean/05-IsUnramifiedOn.md#frag-27374788), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`vacuumCoeff`](../VacuumCoefficients.lean/03-vacuumCoeff-and-1-more.md#frag-063b1d90), [`cosetRep`](../VacuumCoefficients.lean/03-vacuumCoeff-and-1-more.md#frag-84c491a4), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`vacuumCoeff_mul_mul_of_mem`](../VacuumCoefficients.lean/07-vacuumCoeff_mul_mul_of_mem.md#frag-e8b4f503), [`inv_mul_cosetRep_mem`](../VacuumCoefficients.lean/12-inv_mul_cosetRep_mem.md#frag-56e146da)</sub>
+<sub>`frag:fd2e7ac5` · L561–567 · uses [`IsUnramifiedOn`](../VacuumCoefficients.lean/05-IsUnramifiedOn.md#frag-27374788), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`vacuumCoeff`](../VacuumCoefficients.lean/03-vacuumCoeff-and-1-more.md#frag-063b1d90), [`cosetRep`](../VacuumCoefficients.lean/03-vacuumCoeff-and-1-more.md#frag-84c491a4), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

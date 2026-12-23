@@ -39,6 +39,7 @@ content_hash: 8ee9607dbe98
 **Depends on:**
 - [`IsLocalGalois`](../../Places/GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
+- [`resH2`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`IsLocalExtension`](../../Places/LocalFields.lean/15-IsLocalExtension.md#frag-85ff46ec) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`fixedFieldOf`, `QZChar.ker`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`IsLocalGalois.of_finite`](../../Places/LocalFields.lean/19-IsLocalGalois.of_finite-and-1-more.md#frag-0fde9505) · `src/Lib/ClassField/Places/LocalFields.lean`
@@ -87,7 +88,7 @@ lemma mem_zmultiples_of_index_prime [V.Normal] {β x : (unitsModule Γ).H2} (h_p
     (hβ : (unitsModule Γ).resH2 V β = 0) (hβ_ne : β ≠ 0) (hx : (unitsModule Γ).resH2 V x = 0) :
     x ∈ AddSubgroup.zmultiples β := by
 ```
-<sub>`frag:e9ea0b30` · L47–63 · uses [`IsLocalGalois`](../../Places/GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816)</sub>
+<sub>`frag:e9ea0b30` · L47–63 · uses [`IsLocalGalois`](../../Places/GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`resH2`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -155,7 +156,7 @@ TODO(agent): one line saying what this block is.
   refine AddSubgroup.mem_zmultiples_iff.mpr ⟨m, Multiplicative.ofAdd.injective ?_⟩
   rw [ofAdd_zsmul, ← f_mk, ← f_mk, ← map_zpow, hm]
 ```
-<sub>`frag:c157bd40` · L65–112 · uses [`IsLocalExtension`](../../Places/LocalFields.lean/15-IsLocalExtension.md#frag-85ff46ec), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`IsLocalGalois.of_finite`](../../Places/LocalFields.lean/19-IsLocalGalois.of_finite-and-1-more.md#frag-0fde9505), [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`QZChar.ker`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0), [`New.QZChar.exists_ker_eq_of_isCyclic`](../../GaloisCohomology/ShapiroCorestriction.lean/04-New.QZChar.exists_ker_eq_of_isCyclic.md#frag-7fb321ef), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`cyclicClass`](../../GaloisCohomology/ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896) +10 more</sub>
+<sub>`frag:c157bd40` · L65–112 · uses [`IsLocalExtension`](../../Places/LocalFields.lean/15-IsLocalExtension.md#frag-85ff46ec), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`IsLocalGalois.of_finite`](../../Places/LocalFields.lean/19-IsLocalGalois.of_finite-and-1-more.md#frag-0fde9505), [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`QZChar.ker`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0), [`New.QZChar.exists_ker_eq_of_isCyclic`](../../GaloisCohomology/ShapiroCorestriction.lean/04-New.QZChar.exists_ker_eq_of_isCyclic.md#frag-7fb321ef), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`cyclicClass`](../../GaloisCohomology/ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: 8caa44415f66
 
 **Depends on:**
 - [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1)
+- [`Chart`](05-Chart.md#frag-d6ef49e9)
+- [`OC.toPadicIntAlgHom`](../../PeriodRings/CrystallineRings.lean/07-OC.toPadicIntAlgHom.md#frag-d8a7e435) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`thetaPhiInv`](40-thetaPhiInv.md#frag-e3a6c901)
 
 **Used by:**
@@ -58,7 +60,7 @@ content_hash: 8caa44415f66
 the ring S of the chart. -/
 abbrev thetaPhiInvS : c.S →ₐ[ℤ_[p]] ℂ_[p] := toPadicIntAlgHom ((thetaPhiInv n).comp c.S.val)
 ```
-<sub>`frag:69f5dc1a` · L798–800 · uses [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`thetaPhiInv`](40-thetaPhiInv.md#frag-e3a6c901)</sub>
+<sub>`frag:69f5dc1a` · L798–800 · uses [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](05-Chart.md#frag-d6ef49e9), [`OC.toPadicIntAlgHom`](../../PeriodRings/CrystallineRings.lean/07-OC.toPadicIntAlgHom.md#frag-d8a7e435), [`thetaPhiInv`](40-thetaPhiInv.md#frag-e3a6c901)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

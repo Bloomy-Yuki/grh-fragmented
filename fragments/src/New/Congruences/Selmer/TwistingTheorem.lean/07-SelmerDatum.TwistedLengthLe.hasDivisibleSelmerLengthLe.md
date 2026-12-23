@@ -59,6 +59,7 @@ content_hash: cdfd215e7412
 - [`decompGroup`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`placeOver`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`IsFromU1.eq_one_of_mem_decompGroup`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/39-IsFromU1.eq_one_of_mem_decompGroup.md#frag-4e97d682) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`FinPlace.isPlaceOver_placeOver`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/11-FinPlace.isPlaceOver_placeOver.md#frag-a058cfc1) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`_root_.Set.conjClosure`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/03-_root_.Set.conjClosure.md#frag-15f7ef4c) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`mapRel`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-fecab369) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`classRelations`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-4f3d22bd) · `src/New/Congruences/Selmer/SelmerData.lean`
@@ -70,7 +71,8 @@ content_hash: cdfd215e7412
 - [`divisibleSelmerLength_le_divisibleLength`](05-divisibleSelmerLength_le_divisibleLength.md#frag-eb40d067)
 - [`normLength_mono`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/22-normLength_natCast_of_irreducible-and-3-more.md#frag-d6a9ed4d) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_mFoldTwist_hasDivisibleSelmerLengthLe`](12-exists_mFoldTwist_hasDivisibleSelmerLengthLe.md#frag-2b94ecbc)
 <!-- /frag:links -->
 
 <a id="frag-05bd067e"></a>
@@ -156,7 +158,7 @@ TODO(agent): one line saying what this block is.
     divisibleSelmerLength_le_divisibleLength T rfl h_places h_rel
   exact ⟨u, ψ', e T.ζ, h_twisted, (normLength_mono h_length).trans h_le⟩
 ```
-<sub>`frag:951cbcb4` · L217–249 · uses [`SelmerDatum.apply_γ_eq_one`](06-SelmerDatum.apply_-_eq_one.md#frag-fe7bff5b), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`decompGroup`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`placeOver`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289), [`IsFromU1.eq_one_of_mem_decompGroup`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/39-IsFromU1.eq_one_of_mem_decompGroup.md#frag-4e97d682), [`placesAboveM`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-e8697966) +14 more</sub>
+<sub>`frag:951cbcb4` · L217–249 · uses [`SelmerDatum.apply_γ_eq_one`](06-SelmerDatum.apply_-_eq_one.md#frag-fe7bff5b), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`decompGroup`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`placeOver`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289), [`IsFromU1.eq_one_of_mem_decompGroup`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/39-IsFromU1.eq_one_of_mem_decompGroup.md#frag-4e97d682), [`FinPlace.isPlaceOver_placeOver`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/11-FinPlace.isPlaceOver_placeOver.md#frag-a058cfc1) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

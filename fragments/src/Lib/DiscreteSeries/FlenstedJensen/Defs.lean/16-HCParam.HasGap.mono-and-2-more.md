@@ -37,7 +37,7 @@ content_hash: 59068be330ef
 
 **Depends on:**
 - [`HasGap`](06-HasGap.md#frag-7c793ca7)
-- [`compactForm`](05-HCParam-and-3-more.md#frag-64577e40)
+- [`HCParam`, `compactForm`](05-HCParam-and-3-more.md#frag-52a433a9)
 
 **Used by:**
 - [`norm_det_blockDiagPart_pow_le`](../SquareIntegrability.lean/09-norm_det_blockDiagPart_pow_le.md#frag-6f38fb8b) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
@@ -71,7 +71,7 @@ TODO(agent): one line saying what this block is.
 theorem HCParam.HasGap.mono (hg : l.HasGap h) (h_le : h' ≤ h) : l.HasGap h' :=
   { hg with gap i j h_ne := by linarith [hg.gap i j h_ne] }
 ```
-<sub>`frag:3f7a74dd` · L383–384 · uses [`HasGap`](06-HasGap.md#frag-7c793ca7)</sub>
+<sub>`frag:3f7a74dd` · L383–384 · uses [`HasGap`](06-HasGap.md#frag-7c793ca7), [`HCParam`](05-HCParam-and-3-more.md#frag-52a433a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +97,7 @@ well. -/
 theorem HCParam.HasGap.signs_one (hg : l.HasGap h) : l.compactForm.HasGap h :=
   { hg with gap := by simp }
 ```
-<sub>`frag:dedb45f7` · L387–392 · uses [`HasGap`](06-HasGap.md#frag-7c793ca7), [`compactForm`](05-HCParam-and-3-more.md#frag-64577e40)</sub>
+<sub>`frag:dedb45f7` · L387–392 · uses [`HasGap`](06-HasGap.md#frag-7c793ca7), [`HCParam`](05-HCParam-and-3-more.md#frag-52a433a9), [`compactForm`](05-HCParam-and-3-more.md#frag-64577e40)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +121,7 @@ theorem HCParam.HasGap.neg (hg : l.HasGap h) : (-l).HasGap h where
   parity i := by grind [hg.parity i, Pi.neg_apply]
   gap i j h_ne := by simpa [abs_sub_comm, neg_add_eq_sub] using hg.gap i j h_ne
 ```
-<sub>`frag:bb35acd0` · L395–398 · uses [`HasGap`](06-HasGap.md#frag-7c793ca7)</sub>
+<sub>`frag:bb35acd0` · L395–398 · uses [`HasGap`](06-HasGap.md#frag-7c793ca7), [`HCParam`](05-HCParam-and-3-more.md#frag-52a433a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

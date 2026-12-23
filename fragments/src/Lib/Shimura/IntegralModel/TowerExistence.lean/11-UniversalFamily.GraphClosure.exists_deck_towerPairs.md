@@ -39,9 +39,11 @@ content_hash: 2a611b2c6128
 **Depends on:**
 - [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`GraphClosure`](../UniversalFamily.lean/25-GraphClosure.md#frag-a566bbc4) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`Variety.UniversalFamily`](../UniversalFamily.lean/11-Variety.UniversalFamily.md#frag-c3a3f954) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`towerPairs`](09-towerPairs.md#frag-fc7fd4db)
 - [`TowerQuot`](08-TowerQuot.md#frag-73a3858a)
 - [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
@@ -49,7 +51,8 @@ content_hash: 2a611b2c6128
 - [`mem_GUPlus_of_mem_levelGU`](../../HeckeTower/HeckeData.lean/32-mem_GU_of_gram_eq-and-2-more.md#frag-cb8d1e7a) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`UniversalFamily.GraphClosure.point_comp_proj_towerPairs`](10-UniversalFamily.GraphClosure.point_comp_proj_towerPairs.md#frag-65c73f67)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.Variety.exists_model`](13-New.Variety.exists_model.md#frag-857ea4e3)
 <!-- /frag:links -->
 
 <a id="frag-a44e5f23"></a>
@@ -78,7 +81,7 @@ private lemma UniversalFamily.GraphClosure.exists_deck_towerPairs
     rw [← j.1.out_eq]
     exact (C.point_comp_proj_towerPairs hM _ _).trans (by simp [towerPairs, act, mul_assoc])
 ```
-<sub>`frag:a44e5f23` · L349–364 · uses [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`GraphClosure`](../UniversalFamily.lean/25-GraphClosure.md#frag-a566bbc4), [`towerPairs`](09-towerPairs.md#frag-fc7fd4db), [`TowerQuot`](08-TowerQuot.md#frag-73a3858a), [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff) +3 more</sub>
+<sub>`frag:a44e5f23` · L349–364 · uses [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`GraphClosure`](../UniversalFamily.lean/25-GraphClosure.md#frag-a566bbc4), [`Variety.UniversalFamily`](../UniversalFamily.lean/11-Variety.UniversalFamily.md#frag-c3a3f954), [`towerPairs`](09-towerPairs.md#frag-fc7fd4db) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,6 +40,7 @@ content_hash: a61dd53f8822
 
 **Depends on:**
 - [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39)
 - [`sectionMatrix`, `diagLast`](04-diagLast-and-3-more.md#frag-116be9a5)
 - [`differentiableAt_sectionMatrix_uncurry`](08-differentiableAt_sectionMatrix_uncurry.md#frag-b40d0434)
@@ -72,7 +73,7 @@ lemma differentiableAt_sectionMatrix {Z : 𝔰.FrameMatrix} (hZ : Z ∈ 𝔰.ope
     (conjTranspose_mem_openCell_iff.2 hZ)).restrictScalars ℝ).comp Z
     (f := fun Y : 𝔰.FrameMatrix ↦ (Y, star Y)) (by fun_prop)
 ```
-<sub>`frag:2ee6790d` · L218–225 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5), [`differentiableAt_sectionMatrix_uncurry`](08-differentiableAt_sectionMatrix_uncurry.md#frag-b40d0434), [`conjTranspose_mem_openCell_iff`](05-mem_openCell-and-2-more.md#frag-199d225e)</sub>
+<sub>`frag:2ee6790d` · L218–225 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5), [`differentiableAt_sectionMatrix_uncurry`](08-differentiableAt_sectionMatrix_uncurry.md#frag-b40d0434), [`conjTranspose_mem_openCell_iff`](05-mem_openCell-and-2-more.md#frag-199d225e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +119,7 @@ TODO(agent): one line saying what this block is.
 lemma norm_diagLast_le (s : ℂ) : ‖diagLast (𝔰 := 𝔰) s‖ ≤ 1 + ‖s‖ := by
   simp [pi_norm_le_iff_of_nonempty, diagLast, forall_fin_succ']
 ```
-<sub>`frag:0a226f53` · L234–235 · uses [`diagLast`](04-diagLast-and-3-more.md#frag-488d1ab5)</sub>
+<sub>`frag:0a226f53` · L234–235 · uses [`diagLast`](04-diagLast-and-3-more.md#frag-488d1ab5), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

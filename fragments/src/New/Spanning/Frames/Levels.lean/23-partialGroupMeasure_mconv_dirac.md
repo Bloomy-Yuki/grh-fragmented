@@ -38,6 +38,8 @@ content_hash: f0549a67f26b
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`PlaceData`](02-PlaceData.md#frag-bd9f0c39)
 - [`partialGroupMeasure`, `floorMeasure`](04-floorMeasure-and-9-more.md#frag-cf4bff32)
 - [`floorGroup_eq_bot`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-1ec6d830) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -73,7 +75,7 @@ lemma partialGroupMeasure_mconv_dirac {s : T.G} {F : PlaceData ι T m} (h : l + 
     (hs : s ∈ floorGroup l) :
     F.partialGroupMeasure l i ∗ₘ dirac s = F.partialGroupMeasure l i := by
 ```
-<sub>`frag:b369abe6` · L704–709 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`partialGroupMeasure`](04-floorMeasure-and-9-more.md#frag-cf4bff32)</sub>
+<sub>`frag:b369abe6` · L704–709 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`partialGroupMeasure`](04-floorMeasure-and-9-more.md#frag-cf4bff32)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -135,7 +137,7 @@ TODO(agent): one line saying what this block is.
       _ = ∫⁻ x : T.G, f x ∂F.partialGroupMeasure l (i + 1) := by
         rw [h_split, lintegral_mconv_symm hf]
 ```
-<sub>`frag:f27829a1` · L711–752 · uses [`floorGroup_eq_bot`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-1ec6d830), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`partialGroupMeasure`](04-floorMeasure-and-9-more.md#frag-cf4bff32), [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0), [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357), [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999), [`floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9), [`exists_floorGroup_mul_floorUnipotent`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/11-exists_floorGroup_mul_floorUnipotent.md#frag-bf3edb41) +6 more</sub>
+<sub>`frag:f27829a1` · L711–752 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorGroup_eq_bot`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-1ec6d830), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`partialGroupMeasure`](04-floorMeasure-and-9-more.md#frag-cf4bff32), [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0), [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357), [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

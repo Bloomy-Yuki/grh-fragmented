@@ -37,9 +37,11 @@ content_hash: e5355de8bb49
 **Source:** [`src/Lib/Adelic/TraceFormula/LineStabiliser.lean` L430–440](../../../../../../src/Lib/Adelic/TraceFormula/LineStabiliser.lean#L430-L440) · **File overview:** [LineStabiliser.lean](README.md)
 
 **Depends on:**
-- [`raiseCosetRep`](17-raiseCosetRep-and-1-more.md#frag-de0fe070)
-- [`lineElement`, `lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5)
 - [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`raiseCosetRep`](17-raiseCosetRep-and-1-more.md#frag-de0fe070)
+- [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`lineElement`, `lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5)
 - [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`liftMatrix`](15-liftMatrix.md#frag-6d963114)
 - [`conj_lineElement_mem_lineStabilizer_iff`](14-conj_lineElement_mem_lineStabilizer_iff.md#frag-b6c3efc4)
@@ -71,7 +73,7 @@ lemma raiseCosetRep_inv_mul_mem_lineStabilizer_iff (hξ : ξ i = 1) :
   rw [h_conj, conj_lineElement_mem_lineStabilizer_iff, mul_inv_mem_hyperplaneStabilizer,
     reduceGL_liftMatrix_updateRow hξ, show (updateRow 1 i ξ).row i = ξ from updateRow_self]
 ```
-<sub>`frag:b4077443` · L430–440 · uses [`raiseCosetRep`](17-raiseCosetRep-and-1-more.md#frag-de0fe070), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`liftMatrix`](15-liftMatrix.md#frag-6d963114), [`conj_lineElement_mem_lineStabilizer_iff`](14-conj_lineElement_mem_lineStabilizer_iff.md#frag-b6c3efc4), [`mul_inv_mem_hyperplaneStabilizer`](13-mem_lineStabilizer-and-6-more.md#frag-2d6b7d1e) +1 more</sub>
+<sub>`frag:b4077443` · L430–440 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`raiseCosetRep`](17-raiseCosetRep-and-1-more.md#frag-de0fe070), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`liftMatrix`](15-liftMatrix.md#frag-6d963114) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

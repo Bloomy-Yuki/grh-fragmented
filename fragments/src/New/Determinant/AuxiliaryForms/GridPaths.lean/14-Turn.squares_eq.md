@@ -37,13 +37,16 @@ content_hash: 798233b9cef7
 
 **Depends on:**
 - [`Turn`](09-Turn.md#frag-3deba320)
+- [`TwoGridPath`](08-TwoGridPath-and-2-more.md#frag-0d62bc27)
 - [`squares`](10-squares.md#frag-d7b54218)
+- [`le_and_le`](04-column_self-and-2-more.md#frag-9c0d42f5)
 - [`notMem_squares_down_right_append`, `bounds_of_mem_squares`, `squares_right_down_append`](06-squares_append-and-4-more.md#frag-f04253ee)
 - [`mem_squares`](11-mem_squares-and-1-more.md#frag-04cc6c01)
 - [`squares`](03-append-and-3-more.md#frag-ee655c38)
 
 **Used by:**
 - [`Turn.mem_product`](15-Turn.mem_product.md#frag-14918974)
+- [`turn_induction`](20-turn_induction.md#frag-9da3c9a9)
 <!-- /frag:links -->
 
 <a id="frag-6d74b5d5"></a>
@@ -60,7 +63,7 @@ TODO(agent): one line saying what this block is.
 lemma Turn.squares_eq (h_turn : Γ.Turn s Γ') :
     s ∉ Γ.squares ∧ Γ'.squares = insert s Γ.squares := by
 ```
-<sub>`frag:6d74b5d5` · L262–265 · uses [`Turn`](09-Turn.md#frag-3deba320), [`squares`](10-squares.md#frag-d7b54218)</sub>
+<sub>`frag:6d74b5d5` · L262–265 · uses [`Turn`](09-Turn.md#frag-3deba320), [`TwoGridPath`](08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`squares`](10-squares.md#frag-d7b54218)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +105,7 @@ TODO(agent): one line saying what this block is.
     simp only [squares, GridPath.squares, h_block, image_union, insert_union]
     ac_rfl
 ```
-<sub>`frag:1a44aa1d` · L267–288 · uses [`notMem_squares_down_right_append`](06-squares_append-and-4-more.md#frag-f04253ee), [`bounds_of_mem_squares`](06-squares_append-and-4-more.md#frag-04b54ce7), [`squares_right_down_append`](06-squares_append-and-4-more.md#frag-f0420c49), [`mem_squares`](11-mem_squares-and-1-more.md#frag-04cc6c01), [`squares`](10-squares.md#frag-d7b54218), [`squares`](03-append-and-3-more.md#frag-ee655c38)</sub>
+<sub>`frag:1a44aa1d` · L267–288 · uses [`TwoGridPath`](08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`le_and_le`](04-column_self-and-2-more.md#frag-9c0d42f5), [`notMem_squares_down_right_append`](06-squares_append-and-4-more.md#frag-f04253ee), [`bounds_of_mem_squares`](06-squares_append-and-4-more.md#frag-04b54ce7), [`squares_right_down_append`](06-squares_append-and-4-more.md#frag-f0420c49), [`mem_squares`](11-mem_squares-and-1-more.md#frag-04cc6c01), [`squares`](10-squares.md#frag-d7b54218), [`squares`](03-append-and-3-more.md#frag-ee655c38)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

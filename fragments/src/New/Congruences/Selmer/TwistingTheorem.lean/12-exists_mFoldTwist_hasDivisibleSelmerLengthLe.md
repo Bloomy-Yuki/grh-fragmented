@@ -73,8 +73,15 @@ content_hash: 06f2a8710696
 - [`exists_tameChar_invAvatar_eq`](../ClassSums.lean/15-exists_tameChar_invAvatar_eq.md#frag-cb50a505) · `src/New/Congruences/Selmer/ClassSums.lean`
 - [`invAvatar_pow`](09-invAvatar_pow.md#frag-602d95e8)
 - [`tamePart_ne_one_of_invAvatar_ne_one`](10-tamePart_ne_one_of_invAvatar_ne_one.md#frag-e6d13719)
+- [`IsSmallTwist.mono`](../GeneralTheorem.lean/03-IsSmallTwist.mono.md#frag-881f6afb) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
 - [`CoeffRing.toIntQpBar`](../../../../Lib/General/NumberTheory/CoefficientInclusion.lean/02-CoeffRing.toIntQpBar.md#frag-a5948727) · `src/Lib/General/NumberTheory/CoefficientInclusion.lean`
+- [`SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe`](07-SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe.md#frag-05bd067e)
 - [`four_mul_ellVal_levelPrime_sub_one_add_le_twistError`](08-four_mul_ellVal_levelPrime_sub_one_add_le_twistError.md#frag-a7f4f39e)
+- [`localRelations`](../SelmerData.lean/07-localRelations.md#frag-38b65c5b) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`CriticalPair.ratio`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-ed86623c) · `src/New/Determinant/Twist/FitTwists.lean`
+- [`_root_.New.Data.TameChar.invAvatar`](../../GaloisRepresentations/SelmerHypotheses.lean/09-_root_.New.Data.TameChar.invAvatar.md#frag-c9f30245) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`IsSmallTwist.isAuxTwist`](04-IsSmallTwist.isAuxTwist.md#frag-ff6e1a47)
+- [`TwistedLengthLe`](../Line.lean/04-twistedSelmer-and-3-more.md#frag-b0dd02cc) · `src/New/Congruences/Selmer/Line.lean`
 
 **Used by:**
 - [`New.Selmer.exists_mFoldTwist_selmerLengthLe_inv_ratio_le`](../../FitTwistsExist.lean/16-New.Selmer.exists_mFoldTwist_selmerLengthLe_inv_ratio_le.md#frag-4fa667e9) · `src/New/Congruences/FitTwistsExist.lean`
@@ -216,7 +223,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Selmer
 ```
-<sub>`frag:2b94ecbc` · L405–472 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`placesAboveM`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-e8697966), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`exists_chosen_notMem_placesDividing`](../../GaloisRepresentations/AttachedRepresentations.lean/09-exists_chosen_notMem_placesDividing.md#frag-1f305bf1), [`badPlaces`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-1ec77384), [`placesDividing_union_subset_badPlaces`](../../GaloisRepresentations/SelmerHypotheses.lean/05-placesDividing_union_subset_badPlaces.md#frag-daa93b18), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719) +24 more</sub>
+<sub>`frag:2b94ecbc` · L405–472 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`placesAboveM`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-e8697966), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`exists_chosen_notMem_placesDividing`](../../GaloisRepresentations/AttachedRepresentations.lean/09-exists_chosen_notMem_placesDividing.md#frag-1f305bf1), [`badPlaces`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-1ec77384), [`placesDividing_union_subset_badPlaces`](../../GaloisRepresentations/SelmerHypotheses.lean/05-placesDividing_union_subset_badPlaces.md#frag-daa93b18), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719) +31 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

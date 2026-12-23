@@ -42,11 +42,18 @@ content_hash: 6b0e5e9d4018
 - [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`IsNewAuxiliaryPrime`](../SelmerData.lean/16-IsNewAuxiliaryPrime.md#frag-37d67d01) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`totalTiedLength`](17-totalTiedLength.md#frag-de188237)
+- [`tiedSelmer`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-0370a5f0) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`frobInTameImage`](../Mirror.lean/13-frobInTameImage.md#frag-27ae1871) · `src/New/Congruences/Selmer/Mirror.lean`
 - [`exists_unit_residue_notMem`](06-exists_unit_residue_notMem.md#frag-9b4178ff)
 - [`length_mono`, `relLength_eq_zero`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/10-relLength_mono-and-3-more.md#frag-3353432f) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`relLength_add_length_inf`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/05-relLength_add_length_inf.md#frag-8a88c62d) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`sum_lt_sum_of_ne_top`](07-sum_lt_sum_of_ne_top.md#frag-e8389ec9)
+- [`exists_length_tiedSelmer_insert_le`](14-exists_length_tiedSelmer_insert_le.md#frag-9abf57c3)
+- [`tiedSelmer_update_le`](13-tiedSelmer_update_le.md#frag-2111e0ba)
+- [`tiedSelmer_insert_inf_ker_le`](12-tiedSelmer_insert_inf_ker_le.md#frag-3d5b01ae)
+- [`finite_tiedSelmer`](09-finite_tiedSelmer.md#frag-6f686a4f)
 
 **Used by:**
 - [`exists_isTiedPrimes_length_tiedSelmer_le`](19-exists_isTiedPrimes_length_tiedSelmer_le.md#frag-4b898c8e)
@@ -85,7 +92,7 @@ lemma exists_slope_totalTiedLength_lt [Fintype ι] [DecidableEq ι] {ϖ : O} {e 
     ∃ s : Oˣ, totalTiedLength T ϖ e (insert P J) (update x P (l, Pi.single i ↑s)) <
       totalTiedLength T ϖ e J x := by
 ```
-<sub>`frag:2af16512` · L542–564 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d), [`IsNewAuxiliaryPrime`](../SelmerData.lean/16-IsNewAuxiliaryPrime.md#frag-37d67d01), [`totalTiedLength`](17-totalTiedLength.md#frag-de188237)</sub>
+<sub>`frag:2af16512` · L542–564 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d), [`IsNewAuxiliaryPrime`](../SelmerData.lean/16-IsNewAuxiliaryPrime.md#frag-37d67d01), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`totalTiedLength`](17-totalTiedLength.md#frag-de188237), [`tiedSelmer`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-0370a5f0) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -142,7 +149,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨u⁻¹, sum_lt_sum_of_ne_top (fun (j, m) h_mem ↦ h_le j m (mem_product.1 h_mem).2)
     (fun (j, m) h_mem ↦ h_fin j m (mem_product.1 h_mem).2) (mk_mem_product (mem_univ i) hk) h_lt⟩
 ```
-<sub>`frag:c53bae90` · L566–602 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`exists_unit_residue_notMem`](06-exists_unit_residue_notMem.md#frag-9b4178ff), [`length_mono`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/10-relLength_mono-and-3-more.md#frag-3353432f), [`relLength_add_length_inf`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/05-relLength_add_length_inf.md#frag-8a88c62d), [`relLength_eq_zero`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/10-relLength_mono-and-3-more.md#frag-151210e5), [`sum_lt_sum_of_ne_top`](07-sum_lt_sum_of_ne_top.md#frag-e8389ec9)</sub>
+<sub>`frag:c53bae90` · L566–602 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`exists_unit_residue_notMem`](06-exists_unit_residue_notMem.md#frag-9b4178ff), [`length_mono`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/10-relLength_mono-and-3-more.md#frag-3353432f), [`relLength_add_length_inf`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/05-relLength_add_length_inf.md#frag-8a88c62d), [`relLength_eq_zero`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/10-relLength_mono-and-3-more.md#frag-151210e5) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

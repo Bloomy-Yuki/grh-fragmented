@@ -43,6 +43,8 @@ content_hash: 17d52766b64d
 
 **Depends on:**
 - [`Φ`, `f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`heightOneColumns`, `eraseHeightOne`, `lowColumnCount`, `lowBoxCount`](../../../Derivatives/Divisibility/Count.lean/20-heightOneColumns-and-3-more.md#frag-d82b89e7) · `src/New/Derivatives/Divisibility/Count.lean`
 - [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610) · `src/New/UpperBound/Objects/Weights.lean`
 - [`n`, `a`, `placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -66,6 +68,7 @@ content_hash: 17d52766b64d
 - [`IsMarked.card_mul_transferExponent_add_sum_lowColumns_le`](../MarkedPrimes.lean/27-IsMarked.card_mul_transferExponent_add_sum_lowColumns_le.md#frag-9cdf5724) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`exists_isFullMark`](../MarkedPrimes.lean/13-exists_isFullMark.md#frag-51598e38) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`mul_collisionSum_le_loss`](07-mul_collisionSum_le_loss.md#frag-da5a983b)
+- [`IsFullMark.collisionSum_placesInducing_eq_zero`](../MarkedPrimes.lean/26-IsFullMark.collisionSum_placesInducing_eq_zero.md#frag-a70b3899) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-e9147817"></a>
@@ -84,7 +87,7 @@ lemma heightOneColumns_eraseHeightOne (j : ℕ) (S : Finset D.Φ) (τ : D.Φ) :
   have h_one : 1 < D.n (j + 1) := by grind [n]
   by_cases τ ∈ S <;> simp [heightOneColumns, eraseHeightOne, longRow, columnCount, *]
 ```
-<sub>`frag:e9147817` · L107–112 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`heightOneColumns`](../../../Derivatives/Divisibility/Count.lean/20-heightOneColumns-and-3-more.md#frag-d82b89e7), [`eraseHeightOne`](../../../Derivatives/Divisibility/Count.lean/20-heightOneColumns-and-3-more.md#frag-9fe25b3c), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`longRow`](02-lowColumns-and-3-more.md#frag-233ba259)</sub>
+<sub>`frag:e9147817` · L107–112 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`heightOneColumns`](../../../Derivatives/Divisibility/Count.lean/20-heightOneColumns-and-3-more.md#frag-d82b89e7), [`eraseHeightOne`](../../../Derivatives/Divisibility/Count.lean/20-heightOneColumns-and-3-more.md#frag-9fe25b3c), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`longRow`](02-lowColumns-and-3-more.md#frag-233ba259)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +112,7 @@ lemma lowColumnCount_eraseHeightOne (j : ℕ) (S : Finset D.Φ) (τ : D.Φ) :
     lowColumnCount (eraseHeightOne D.columnCount S) (D.n (j + 1)) τ = D.lowColumns j τ :=
   sum_congr rfl fun h _ ↦ by simp +contextual [eraseHeightOne]
 ```
-<sub>`frag:273c6fce` · L115–119 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`lowColumnCount`](../../../Derivatives/Divisibility/Count.lean/20-heightOneColumns-and-3-more.md#frag-30782879), [`eraseHeightOne`](../../../Derivatives/Divisibility/Count.lean/20-heightOneColumns-and-3-more.md#frag-9fe25b3c), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`lowColumns`](02-lowColumns-and-3-more.md#frag-0d0f4c48)</sub>
+<sub>`frag:273c6fce` · L115–119 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`lowColumnCount`](../../../Derivatives/Divisibility/Count.lean/20-heightOneColumns-and-3-more.md#frag-30782879), [`eraseHeightOne`](../../../Derivatives/Divisibility/Count.lean/20-heightOneColumns-and-3-more.md#frag-9fe25b3c), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`lowColumns`](02-lowColumns-and-3-more.md#frag-0d0f4c48)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -134,7 +137,7 @@ lemma lowBoxCount_eraseHeightOne (j : ℕ) (S : Finset D.Φ) (τ : D.Φ) :
     lowBoxCount (eraseHeightOne D.columnCount S) (D.n (j + 1)) τ = D.lowBoxes j τ :=
   sum_congr rfl fun h _ ↦ by simp +contextual [eraseHeightOne]
 ```
-<sub>`frag:b636cc33` · L122–126 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`lowBoxCount`](../../../Derivatives/Divisibility/Count.lean/20-heightOneColumns-and-3-more.md#frag-5bdc13c7), [`eraseHeightOne`](../../../Derivatives/Divisibility/Count.lean/20-heightOneColumns-and-3-more.md#frag-9fe25b3c), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`lowBoxes`](02-lowColumns-and-3-more.md#frag-542ee1f4)</sub>
+<sub>`frag:b636cc33` · L122–126 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`lowBoxCount`](../../../Derivatives/Divisibility/Count.lean/20-heightOneColumns-and-3-more.md#frag-5bdc13c7), [`eraseHeightOne`](../../../Derivatives/Divisibility/Count.lean/20-heightOneColumns-and-3-more.md#frag-9fe25b3c), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`lowBoxes`](02-lowColumns-and-3-more.md#frag-542ee1f4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -160,7 +163,7 @@ lemma le_loss (p : ℕ) : D.f * D.logB ^ 2 * (D.a / p) ≤ D.loss p := by
   unfold loss
   bound [D.ten_thousand_le_m]
 ```
-<sub>`frag:4abc11ce` · L129–134 · uses [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`loss`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-b7a5e2ce), [`ten_thousand_le_m`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-b29474d1)</sub>
+<sub>`frag:4abc11ce` · L129–134 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`loss`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-b7a5e2ce), [`ten_thousand_le_m`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-b29474d1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -186,7 +189,7 @@ lemma placeOfInt_mul_mem_aPlaces_iff {p e : ℕ} (he : Odd e) (τ : D.Φ) (hτ :
     D.placeOfInt (-p ^ e) * τ ∈ D.aPlaces ↔ D.o₀ p ∣ e := by
   simp_all [← he.neg_pow, ← Parameters.placeOfInt_pow, o₀, aPlaces, orderOf_dvd_iff_pow_eq_one]
 ```
-<sub>`frag:9cdd5e2a` · L137–142 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`o₀`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-57665719), [`placeOfInt_pow`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-69301a94)</sub>
+<sub>`frag:9cdd5e2a` · L137–142 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`o₀`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-57665719), [`placeOfInt_pow`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-69301a94)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -213,7 +216,7 @@ lemma IsCollision.ne_and_odd_and_dvd {p : ℕ} {S : Finset D.Φ} {τ : D.Φ} {e 
   grind [IsCollision, mem_positivePartnerExponents, mem_partnerExponents, aPlaces,
     ne_d_of_placeClass_eq, placeOfInt_mul_mem_aPlaces_iff]
 ```
-<sub>`frag:3b054de1` · L145–151 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsCollision`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-99307107), [`o₀`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-57665719), [`mem_positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/11-mem_partnerExponents-and-1-more.md#frag-3e37d15b), [`mem_partnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/11-mem_partnerExponents-and-1-more.md#frag-371059fa), [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`ne_d_of_placeClass_eq`](../../../Derivatives/Sharpness/NearPairs.lean/02-ne_d_of_placeClass_eq.md#frag-b7444f9d), [`placeOfInt_mul_mem_aPlaces_iff`](#frag-9cdd5e2a)</sub>
+<sub>`frag:3b054de1` · L145–151 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsCollision`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-99307107), [`o₀`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-57665719), [`mem_positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/11-mem_partnerExponents-and-1-more.md#frag-3e37d15b), [`mem_partnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/11-mem_partnerExponents-and-1-more.md#frag-371059fa), [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

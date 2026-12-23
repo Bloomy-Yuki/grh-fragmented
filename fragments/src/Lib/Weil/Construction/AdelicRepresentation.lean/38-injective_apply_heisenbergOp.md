@@ -38,8 +38,12 @@ content_hash: 862322943bc4
 
 **Depends on:**
 - [`IsThetaFunctional`](25-IsRatInvariant-and-1-more.md#frag-0e4aa9a1)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`eq_zero_of_modelInner_self`](../HeisenbergModel.lean/28-eq_zero_of_modelInner_self.md#frag-d78efad7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`quotMean_const`](../../../Adelic/QuotientMeasure/Basic.lean/35-norm_quotMean_le-and-2-more.md#frag-60d51ae2) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`IsThetaFunctional.isRatInvariant`, `IsThetaFunctional.quotMean_eq_one`](26-IsThetaFunctional.isRatInvariant-and-1-more.md#frag-67ecde00)
 
@@ -60,7 +64,7 @@ TODO(agent): one line saying what this block is.
 lemma injective_apply_heisenbergOp (hθ : V.IsThetaFunctional θ) :
     Injective fun (f : Model (adelicHeisenberg E s)) (x : n → 𝔸 E) ↦ θ (heisenbergOp x f) := by
 ```
-<sub>`frag:4bb5b61e` · L844–847 · uses [`IsThetaFunctional`](25-IsRatInvariant-and-1-more.md#frag-0e4aa9a1), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67)</sub>
+<sub>`frag:4bb5b61e` · L844–847 · uses [`IsThetaFunctional`](25-IsRatInvariant-and-1-more.md#frag-0e4aa9a1), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +95,7 @@ end IsThetaFunctional
 
 end New.Space
 ```
-<sub>`frag:0a400d5b` · L849–859 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`quotMean_const`](../../../Adelic/QuotientMeasure/Basic.lean/35-norm_quotMean_le-and-2-more.md#frag-60d51ae2), [`IsThetaFunctional.isRatInvariant`](26-IsThetaFunctional.isRatInvariant-and-1-more.md#frag-67ecde00), [`IsThetaFunctional.quotMean_eq_one`](26-IsThetaFunctional.isRatInvariant-and-1-more.md#frag-2502b5b8)</sub>
+<sub>`frag:0a400d5b` · L849–859 · uses [`eq_zero_of_modelInner_self`](../HeisenbergModel.lean/28-eq_zero_of_modelInner_self.md#frag-d78efad7), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae), [`quotMean_const`](../../../Adelic/QuotientMeasure/Basic.lean/35-norm_quotMean_le-and-2-more.md#frag-60d51ae2), [`IsThetaFunctional.isRatInvariant`](26-IsThetaFunctional.isRatInvariant-and-1-more.md#frag-67ecde00), [`IsThetaFunctional.quotMean_eq_one`](26-IsThetaFunctional.isRatInvariant-and-1-more.md#frag-2502b5b8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

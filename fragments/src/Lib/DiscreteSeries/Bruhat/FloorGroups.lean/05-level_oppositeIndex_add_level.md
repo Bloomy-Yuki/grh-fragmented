@@ -38,6 +38,7 @@ content_hash: 5dd4834eece5
 
 **Depends on:**
 - [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`oppositeIndex`](02-floorOf-and-1-more.md#frag-6f2210bf)
 
@@ -64,7 +65,7 @@ lemma level_oppositeIndex_add_level (i : 𝔰.BesselIndex) :
   · change a + (2 * 𝔰.ϱ - a) = 2 * 𝔰.ϱ
     lia
 ```
-<sub>`frag:cb61269b` · L113–121 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`oppositeIndex`](02-floorOf-and-1-more.md#frag-6f2210bf)</sub>
+<sub>`frag:cb61269b` · L113–121 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`oppositeIndex`](02-floorOf-and-1-more.md#frag-6f2210bf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

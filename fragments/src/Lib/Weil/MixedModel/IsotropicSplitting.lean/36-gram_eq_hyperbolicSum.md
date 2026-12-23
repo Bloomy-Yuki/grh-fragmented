@@ -37,6 +37,8 @@ content_hash: 659e437d48c9
 **Source:** [`src/Lib/Weil/MixedModel/IsotropicSplitting.lean` L737–743](../../../../../../src/Lib/Weil/MixedModel/IsotropicSplitting.lean#L737-L743) · **File overview:** [IsotropicSplitting.lean](README.md)
 
 **Depends on:**
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Exchange.hyperbolicSum`](15-Exchange.hyperbolicSum.md#frag-0d56ca49)
 
 **Used by:**
@@ -64,7 +66,7 @@ lemma gram_eq_hyperbolicSum :
   -- Block by block, this is one of the relations `gram_ll`, `gram_lk`, ... of the splitting.
   aesop (add simp [conjTranspose_fromCols_eq_fromRows_conjTranspose, Matrix.mul_assoc])
 ```
-<sub>`frag:c78683ab` · L737–743 · uses [`Exchange.hyperbolicSum`](15-Exchange.hyperbolicSum.md#frag-0d56ca49)</sub>
+<sub>`frag:c78683ab` · L737–743 · uses [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Exchange.hyperbolicSum`](15-Exchange.hyperbolicSum.md#frag-0d56ca49)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

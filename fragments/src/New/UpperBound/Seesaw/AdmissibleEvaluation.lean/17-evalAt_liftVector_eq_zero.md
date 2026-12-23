@@ -38,7 +38,10 @@ content_hash: 8d56ad2d7201
 
 **Depends on:**
 - [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`evalAt`](../../../../Lib/Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`liftVector`](10-liftVector-and-4-more.md#frag-4cc88ede)
 - [`neighbourCoeff`, `neighbourMatrix`](../NeighbourLattice.lean/09-neighbourAxis-and-4-more.md#frag-91d9d274) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
@@ -74,7 +77,7 @@ lemma evalAt_liftVector_eq_zero {j : PairIndex X X''} {w : FinPlace E} (hw_star 
     evalAt (star w) (D.liftVector u κ (neighbourCoeff X X'' P π j)
       ((neighbourMatrix X X'' P π).col j) l) = 0 := by
 ```
-<sub>`frag:e458e0ee` · L387–402 · uses [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`evalAt`](../../../../Lib/Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`liftVector`](10-liftVector-and-4-more.md#frag-4cc88ede), [`neighbourCoeff`](../NeighbourLattice.lean/09-neighbourAxis-and-4-more.md#frag-91d9d274), [`neighbourMatrix`](../NeighbourLattice.lean/09-neighbourAxis-and-4-more.md#frag-bb89b1db)</sub>
+<sub>`frag:e458e0ee` · L387–402 · uses [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`evalAt`](../../../../Lib/Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`liftVector`](10-liftVector-and-4-more.md#frag-4cc88ede), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

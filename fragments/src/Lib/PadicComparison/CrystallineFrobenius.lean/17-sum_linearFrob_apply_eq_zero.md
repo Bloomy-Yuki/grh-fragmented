@@ -67,6 +67,7 @@ content_hash: b3f8aa8c2087
 - [`linearFrob`](../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-070596fe) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`AbFunctor`](../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`preimage`](../../Cohomology/Etale/DenseSubfunctors.lean/06-preimage-and-1-more.md#frag-5850a04f) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
+- [`isCohomEquiv`](../../Cohomology/Etale/DenseSubfunctors.lean/05-isCohomEquiv.md#frag-5c54ce0d) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`linearFrob_apply`](../../PadicHodge/Crystalline/Regularity.lean/14-linearFrob_apply.md#frag-71c9419c) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`IsCrystalline.isPotentiallyCrystalline`](../../PadicHodge/Crystalline/Basic.lean/39-IsCrystalline.isPotentiallyCrystalline-and-2-more.md#frag-5364e2ed) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`H.map_map`](../../Cohomology/Etale/DenseSubfunctors.lean/25-H.map_map.md#frag-cf88c2ae) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
@@ -76,6 +77,7 @@ content_hash: b3f8aa8c2087
 - [`H.sum_map_eq_zero_of_relationLocus`](../../Cohomology/Etale/DenseSubfunctors.lean/15-H.sum_map_eq_zero_of_relationLocus.md#frag-991e7fec) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`testToPdReduction`](../Crystalline/ComparisonMap.lean/08-testToPdReduction.md#frag-1ea87536) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`crysThickening`](../Crystalline/ComparisonMap.lean/06-crysThickening.md#frag-4d52c2d1) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`CrysTest.p_eq_zero_mod_pdIdeal`](../Crystalline/DividedPowerEnvelope.lean/10-CrysTest.p_eq_zero_mod_pdIdeal.md#frag-7188bb71) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
 
 **Used by:**
 - [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md#frag-c0fb78ce)
@@ -202,7 +204,7 @@ TODO(agent): one line saying what this block is.
   -- The point `v i` of the image of `w` in `B` is `Frob ^ a i (u i w)`, read through `π`.
   exact (_ ≫= Category.assoc ..).trans (Spec.map_comp_assoc ..).symm
 ```
-<sub>`frag:c3fbc3cf` · L688–733 · uses [`AbFunctor`](../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`PadicTest`](../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`periodCoeff`](12-teichReduction-and-2-more.md#frag-36da600e), [`algFunctor`](../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f2fa9ef6), [`restrictAlg`](../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc), [`OC`](../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`testPoints`](../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-418e3198), [`IsCohomDense`](../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe) +27 more</sub>
+<sub>`frag:c3fbc3cf` · L688–733 · uses [`AbFunctor`](../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`PadicTest`](../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`periodCoeff`](12-teichReduction-and-2-more.md#frag-36da600e), [`algFunctor`](../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f2fa9ef6), [`restrictAlg`](../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc), [`OC`](../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`testPoints`](../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-418e3198), [`IsCohomDense`](../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe) +29 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

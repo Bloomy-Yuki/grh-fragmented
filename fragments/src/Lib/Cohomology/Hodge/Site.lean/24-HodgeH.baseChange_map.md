@@ -36,9 +36,10 @@ content_hash: f6036a56d804
 **Source:** [`src/Lib/Cohomology/Hodge/Site.lean` L353–358](../../../../../../src/Lib/Cohomology/Hodge/Site.lean#L353-L358) · **File overview:** [Site.lean](README.md)
 
 **Depends on:**
+- [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`CommAlg`, `restrictAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HodgeH`, `HodgeH.map`](19-HodgeH-and-1-more.md#frag-666c807b)
 - [`HodgeH.baseChange`](23-HodgeTest.baseComparison-and-1-more.md#frag-7cd056bd)
-- [`restrictAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`map_pull_eq_pull_map`](../../Etale/Basic.lean/41-map_pull_eq_pull_map.md#frag-9fdbbfc1) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
@@ -63,7 +64,7 @@ lemma HodgeH.baseChange_map (α : N' ⟶ N) (x : HodgeH N q) :
   -- whiskerings that `map_pull_eq_pull_map` needs commutes, its other sides being identities.
   (map_pull_eq_pull_map (by aesop) q x).symm
 ```
-<sub>`frag:82ae20dd` · L353–358 · uses [`HodgeH`](19-HodgeH-and-1-more.md#frag-666c807b), [`HodgeH.baseChange`](23-HodgeTest.baseComparison-and-1-more.md#frag-7cd056bd), [`HodgeH.map`](19-HodgeH-and-1-more.md#frag-38512370), [`restrictAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc), [`map_pull_eq_pull_map`](../../Etale/Basic.lean/41-map_pull_eq_pull_map.md#frag-9fdbbfc1)</sub>
+<sub>`frag:82ae20dd` · L353–358 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HodgeH`](19-HodgeH-and-1-more.md#frag-666c807b), [`HodgeH.baseChange`](23-HodgeTest.baseComparison-and-1-more.md#frag-7cd056bd), [`HodgeH.map`](19-HodgeH-and-1-more.md#frag-38512370), [`restrictAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc), [`map_pull_eq_pull_map`](../../Etale/Basic.lean/41-map_pull_eq_pull_map.md#frag-9fdbbfc1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

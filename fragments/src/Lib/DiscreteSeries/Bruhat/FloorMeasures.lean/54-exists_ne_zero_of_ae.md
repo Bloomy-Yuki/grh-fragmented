@@ -38,6 +38,8 @@ content_hash: 690c2e94b05b
 **Depends on:**
 - [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`lintegral_depthWeight_succ_le`](../../../../New/Spanning/Frames/Depth.lean/27-lintegral_depthWeight_succ_le.md#frag-8ec0259a) · `src/New/Spanning/Frames/Depth.lean`
@@ -67,7 +69,7 @@ lemma exists_ne_zero_of_ae {p : T.G → Prop} (h : ∀ᵐ x : T.G ∂μ, p x) (h
   by_contra! h_zero
   exact hf (lintegral_eq_zero_of_ae_eq_zero (h.mono h_zero))
 ```
-<sub>`frag:b2f77a17` · L994–1000 · uses [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4)</sub>
+<sub>`frag:b2f77a17` · L994–1000 · uses [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

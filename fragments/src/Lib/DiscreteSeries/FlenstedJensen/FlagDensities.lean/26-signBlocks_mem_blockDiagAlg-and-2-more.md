@@ -36,7 +36,7 @@ content_hash: b9f04b261567
 **Source:** [`src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean` L655–673](../../../../../../src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean#L655-L673) · **File overview:** [FlagDensities.lean](README.md)
 
 **Depends on:**
-- [`signBlocks`](23-PosIndex-and-2-more.md#frag-053d2871)
+- [`signBlocks`, `PosIndex`, `NegIndex`](23-PosIndex-and-2-more.md#frag-053d2871)
 - [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`mem_blockDiagAlg`](../../Holomorphic/MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-af570852) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`signBlocks_apply`](25-signBlocks_apply.md#frag-c7cd74ed)
@@ -65,7 +65,7 @@ theorem signBlocks_mem_blockDiagAlg : signBlocks ε a b ∈ blockDiagAlg ε :=
   mem_blockDiagAlg.2 fun i j h_ne ↦ by
     grind [signBlocks_apply, Int.units_eq_one_or (ε i), Int.units_eq_one_or (ε j)]
 ```
-<sub>`frag:9633902d` · L655–659 · uses [`signBlocks`](23-PosIndex-and-2-more.md#frag-053d2871), [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`mem_blockDiagAlg`](../../Holomorphic/MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-af570852), [`signBlocks_apply`](25-signBlocks_apply.md#frag-c7cd74ed)</sub>
+<sub>`frag:9633902d` · L655–659 · uses [`signBlocks`](23-PosIndex-and-2-more.md#frag-053d2871), [`PosIndex`](23-PosIndex-and-2-more.md#frag-aeb42a37), [`NegIndex`](23-PosIndex-and-2-more.md#frag-f3fa80ef), [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`mem_blockDiagAlg`](../../Holomorphic/MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-af570852), [`signBlocks_apply`](25-signBlocks_apply.md#frag-c7cd74ed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +89,7 @@ theorem signBlocks_eq_one_iff : signBlocks ε a b = 1 ↔ a = 1 ∧ b = 1 := by
   rw [← signBlocks_one (ε := ε), signBlocks, signBlocks, Equiv.apply_eq_iff_eq, fromBlocks_inj]
   simp
 ```
-<sub>`frag:fc2ae033` · L662–665 · uses [`signBlocks`](23-PosIndex-and-2-more.md#frag-053d2871), [`signBlocks_one`](24-signBlocks_mul-and-3-more.md#frag-f12879ac)</sub>
+<sub>`frag:fc2ae033` · L662–665 · uses [`signBlocks`](23-PosIndex-and-2-more.md#frag-053d2871), [`PosIndex`](23-PosIndex-and-2-more.md#frag-aeb42a37), [`NegIndex`](23-PosIndex-and-2-more.md#frag-f3fa80ef), [`signBlocks_one`](24-signBlocks_mul-and-3-more.md#frag-f12879ac)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +115,7 @@ theorem signBlocks_preserves_form (ha : aᴴ * a = 1) (hb : bᴴ * b = 1) :
     ← mul_assoc,
     conjTranspose_signBlocks, signBlocks_mul, ha, hb, signBlocks_one, one_mul]
 ```
-<sub>`frag:30174365` · L668–673 · uses [`signBlocks`](23-PosIndex-and-2-more.md#frag-053d2871), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`DiscreteSeries.mem_blockDiagAlg_iff_commute`](../../Holomorphic/MaximalCompactMinors.lean/02-DiscreteSeries.mem_blockDiagAlg_iff_commute-and-1-more.md#frag-e1cc2d26), [`signBlocks_mem_blockDiagAlg`](#frag-9633902d), [`conjTranspose_signBlocks`](24-signBlocks_mul-and-3-more.md#frag-c21b5e99), [`signBlocks_mul`](24-signBlocks_mul-and-3-more.md#frag-83393118), [`signBlocks_one`](24-signBlocks_mul-and-3-more.md#frag-f12879ac)</sub>
+<sub>`frag:30174365` · L668–673 · uses [`PosIndex`](23-PosIndex-and-2-more.md#frag-aeb42a37), [`NegIndex`](23-PosIndex-and-2-more.md#frag-f3fa80ef), [`signBlocks`](23-PosIndex-and-2-more.md#frag-053d2871), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`DiscreteSeries.mem_blockDiagAlg_iff_commute`](../../Holomorphic/MaximalCompactMinors.lean/02-DiscreteSeries.mem_blockDiagAlg_iff_commute-and-1-more.md#frag-e1cc2d26), [`signBlocks_mem_blockDiagAlg`](#frag-9633902d), [`conjTranspose_signBlocks`](24-signBlocks_mul-and-3-more.md#frag-c21b5e99), [`signBlocks_mul`](24-signBlocks_mul-and-3-more.md#frag-83393118) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: a55e65e1b503
 **Depends on:**
 - [`PrimePadicIso`](../../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351) · `src/New/Reduction/Lattices/Heights.lean`
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsRegularFamily`](../../../Determinant/Twist/FitTwists.lean/12-IsRegularFamily.md#frag-0696a4d4) · `src/New/Determinant/Twist/FitTwists.lean`
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`HeightLe`](../../../Reduction/Lattices/Heights.lean/03-HeightLe.md#frag-cc0bcb79) · `src/New/Reduction/Lattices/Heights.lean`
@@ -45,10 +47,15 @@ content_hash: a55e65e1b503
 - [`denominatorBudget`](../../../Determinant/Twist/FitTwists.lean/06-denominatorBudget.md#frag-ff45326d) · `src/New/Determinant/Twist/FitTwists.lean`
 - [`directionAmount`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-1204b435) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`heckeValueProd`](../../ComparisonOperator/ThreeExchanges.lean/05-heckeValueProd.md#frag-e3832ce5) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`MFoldTwist.powTwist`](../../../Reduction/Data/LevelAndTwists.lean/24-MFoldTwist.powTwist.md#frag-5b981a53) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`exists_heckeValueProd_eq_mul_prod_ratio`](24-exists_heckeValueProd_eq_mul_prod_ratio.md#frag-6b1cc860)
 - [`prod`](../../../Reduction/Lattices/Heights.lean/10-prod-and-1-more.md#frag-d1a6774e) · `src/New/Reduction/Lattices/Heights.lean`
 - [`heightLe_inv_ratio`](20-heightLe_inv_ratio.md#frag-de890c6e)
 - [`IsRegularFamily.heightLe_of_eq_zpow_mul`](../TwistedRatio.lean/17-IsRegularFamily.heightLe_of_eq_zpow_mul.md#frag-053c9f5a) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
+- [`mul`](../../../Reduction/Lattices/Heights.lean/09-mul.md#frag-2c8d6238) · `src/New/Reduction/Lattices/Heights.lean`
+- [`CriticalPair.IsMainPair`](../../../Determinant/Twist/FitTwists.lean/04-CriticalPair.IsMainPair.md#frag-fbcc8af4) · `src/New/Determinant/Twist/FitTwists.lean`
+- [`CriticalPair.IsRamified`, `CriticalPair.ratio`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-5b128f09) · `src/New/Determinant/Twist/FitTwists.lean`
+- [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
 - [`heightLe_liftDeterminant_ratio`](../../LiftVolumeHeight.lean/29-heightLe_liftDeterminant_ratio.md#frag-938cb516) · `src/New/OneLift/LiftVolumeHeight.lean`
@@ -77,7 +84,7 @@ theorem heightLe_inv_heckeValueProd_div {θ : PrimePadicIso → D.MFoldTwist}
     HeightLe (10 * D.m * D.x₁ + D.k * (6 * D.denominatorBudget - D.directionAmount))
       fun ι : PrimePadicIso ↦ (heckeValueProd j ((θ ι).powTwist j) / heckeValueProd j 1)⁻¹ := by
 ```
-<sub>`frag:6b144ee3` · L1103–1115 · uses [`PrimePadicIso`](../../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`IsRegularFamily`](../../../Determinant/Twist/FitTwists.lean/12-IsRegularFamily.md#frag-0696a4d4), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`HeightLe`](../../../Reduction/Lattices/Heights.lean/03-HeightLe.md#frag-cc0bcb79), [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`denominatorBudget`](../../../Determinant/Twist/FitTwists.lean/06-denominatorBudget.md#frag-ff45326d) +2 more</sub>
+<sub>`frag:6b144ee3` · L1103–1115 · uses [`PrimePadicIso`](../../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsRegularFamily`](../../../Determinant/Twist/FitTwists.lean/12-IsRegularFamily.md#frag-0696a4d4), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`HeightLe`](../../../Reduction/Lattices/Heights.lean/03-HeightLe.md#frag-cc0bcb79), [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +126,7 @@ end New.Data
 
 end
 ```
-<sub>`frag:a5da97d2` · L1117–1138 · uses [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`exists_heckeValueProd_eq_mul_prod_ratio`](24-exists_heckeValueProd_eq_mul_prod_ratio.md#frag-6b1cc860), [`HeightLe`](../../../Reduction/Lattices/Heights.lean/03-HeightLe.md#frag-cc0bcb79), [`denominatorBudget`](../../../Determinant/Twist/FitTwists.lean/06-denominatorBudget.md#frag-ff45326d), [`directionAmount`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-1204b435), [`prod`](../../../Reduction/Lattices/Heights.lean/10-prod-and-1-more.md#frag-d1a6774e), [`heightLe_inv_ratio`](20-heightLe_inv_ratio.md#frag-de890c6e), [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657) +2 more</sub>
+<sub>`frag:a5da97d2` · L1117–1138 · uses [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`exists_heckeValueProd_eq_mul_prod_ratio`](24-exists_heckeValueProd_eq_mul_prod_ratio.md#frag-6b1cc860), [`HeightLe`](../../../Reduction/Lattices/Heights.lean/03-HeightLe.md#frag-cc0bcb79), [`denominatorBudget`](../../../Determinant/Twist/FitTwists.lean/06-denominatorBudget.md#frag-ff45326d), [`directionAmount`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-1204b435), [`prod`](../../../Reduction/Lattices/Heights.lean/10-prod-and-1-more.md#frag-d1a6774e) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

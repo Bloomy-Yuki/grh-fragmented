@@ -38,6 +38,7 @@ content_hash: 78964b9306b0
 
 **Depends on:**
 - [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsBoundedInCell`](03-IsBoundedInCell.md#frag-2bdd94a2)
 - [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5)
 - [`norm_sectionMatrix_le_and_norm_fderiv_le`](16-norm_sectionMatrix_le_and_norm_fderiv_le.md#frag-4de71411)
@@ -64,7 +65,7 @@ theorem IsBoundedInCell.norm_sectionMatrix_le {Z : 𝔰.FrameMatrix} {T : ℝ}
     ‖sectionMatrix Z Zᴴ‖ ≤ T ^ 18 ∧
       ‖fderiv ℝ (fun Y : 𝔰.FrameMatrix ↦ sectionMatrix Y Yᴴ) Z‖ ≤ T ^ 25 := by
 ```
-<sub>`frag:24b2e6e0` · L496–502 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`IsBoundedInCell`](03-IsBoundedInCell.md#frag-2bdd94a2), [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5)</sub>
+<sub>`frag:24b2e6e0` · L496–502 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsBoundedInCell`](03-IsBoundedInCell.md#frag-2bdd94a2), [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

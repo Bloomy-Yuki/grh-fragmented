@@ -37,6 +37,8 @@ content_hash: 0e992406d509
 
 **Depends on:**
 - [`G`, `Classes`, `latticeStabilizer`, `GFin`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -69,7 +71,7 @@ lemma apply_besselFrame_zero_mem_Ô {γ : S.G E} {c c' : S.Classes} {k : S.latti
     (hk : (k : S.GFin) = S.translateByClassReps c c' γ) :
     ((γ : GL 𝔰.BesselIndex E).val (𝔰.besselFrame 0) (𝔰.besselFrame 0) : 𝔸f E) ∈ Ô E := by
 ```
-<sub>`frag:2c6b037a` · L178–183 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +1 more</sub>
+<sub>`frag:2c6b037a` · L178–183 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +102,7 @@ TODO(agent): one line saying what this block is.
   rw [← h_entry]
   exact k.property.isIntMatrix _ _
 ```
-<sub>`frag:7578de06` · L185–195 · uses [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`besselFrame_castSucc`](../../../../Lib/Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-67785ccb), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`classCoord`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6a845f93), [`finAdeleMatrix`](../../RemainingTerms/SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad) +2 more</sub>
+<sub>`frag:7578de06` · L185–195 · uses [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`besselFrame_castSucc`](../../../../Lib/Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-67785ccb), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 987b5aacf7ad
 **Depends on:**
 - [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`inclPositive`](03-frameSum-and-4-more.md#frag-8931009c)
 
 **Used by:**
@@ -64,7 +65,7 @@ lemma mem_range_inclPositive {a : 𝔰.MiddleIndex → E} :
   · ext (i | i)
     exacts [rfl, ha.symm]
 ```
-<sub>`frag:27f9e391` · L116–124 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`inclPositive`](03-frameSum-and-4-more.md#frag-8931009c)</sub>
+<sub>`frag:27f9e391` · L116–124 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`inclPositive`](03-frameSum-and-4-more.md#frag-8931009c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

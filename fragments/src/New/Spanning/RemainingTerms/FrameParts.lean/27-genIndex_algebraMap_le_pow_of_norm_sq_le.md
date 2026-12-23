@@ -39,6 +39,8 @@ content_hash: 952aee2c52c0
 **Depends on:**
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`New.genIndex_algebraMap`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/20-New.genIndex_algebraMap-and-1-more.md#frag-540c0652) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
@@ -71,7 +73,7 @@ lemma genIndex_algebraMap_le_pow_of_norm_sq_le {x : E} {e : ℕ}
   grw [genIndex_algebraMap, abs_norm_eq_prod_norm_sq, pow_mul, h_place]
   simp
 ```
-<sub>`frag:d490be6f` · L668–679 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`New.genIndex_algebraMap`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/20-New.genIndex_algebraMap-and-1-more.md#frag-540c0652), [`abs_norm_eq_prod_norm_sq`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/14-f_star-and-1-more.md#frag-a2080643)</sub>
+<sub>`frag:d490be6f` · L668–679 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`New.genIndex_algebraMap`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/20-New.genIndex_algebraMap-and-1-more.md#frag-540c0652), [`abs_norm_eq_prod_norm_sq`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/14-f_star-and-1-more.md#frag-a2080643)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

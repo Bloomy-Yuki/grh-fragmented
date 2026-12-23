@@ -55,22 +55,38 @@ content_hash: 3c9a173a1f56
 - [`Lift.rankPart_mulMoebius_mul_constOne`](../../Shintani/CosetDescent.lean/19-Lift.rankPart_mulMoebius_mul_constOne.md#frag-5ab530a6) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`rankInner_neg_one_pow_smul_mulMoebius_labelChar`](../../Shintani/LiftingGreenCharacters.lean/15-rankInner_neg_one_pow_smul_mulMoebius_labelChar.md#frag-2b4b23b3) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`lift_labelChar_of_not_isRoot_one`](../../Shintani/LiftingGreenCharacters.lean/19-lift_labelChar_of_not_isRoot_one.md#frag-6a78e718) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
-- [`classInner_evalGL_prod`](44-classInner_evalGL_prod.md#frag-446b8249)
-- [`rankPart_labelChar`](../LabelCharacters.lean/07-rankPart_labelChar.md#frag-22aeef67) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`New.Lift.mul_prod_rankPart_detChar`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/13-New.Lift.mul_prod_rankPart_detChar.md#frag-db2fc08e) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
+- [`New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/14-New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one.md#frag-f82f84b6) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
+- [`HasProductLabel`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/10-HasProductLabel.md#frag-7e8606a0) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
+- [`HasParahoricType.hasProductLabel`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/13-HasParahoricType.hasProductLabel.md#frag-f724eb0f) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
+- [`classInner_evalGL_prod`](44-classInner_evalGL_prod.md#frag-8913fbf0)
+- [`labelChar_X_sub_C`](../LabelCharacters.lean/03-labelChar_X_sub_C.md#frag-e556bfa0) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`rankPart_labelChar`](../LabelCharacters.lean/07-rankPart_labelChar.md#frag-a47a12d6) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`skew_detChar_labelChar_eq_zero`](../LabelCharacters.lean/14-skew_detChar_labelChar_eq_zero.md#frag-dfa06dbe) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`hyperplaneSum_mul_labelIdem`](../LabelCharacters.lean/17-hyperplaneSum_mul_labelIdem.md#frag-3491f50f) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`greenTau`](../TauFunctions.lean/06-greenTau.md#frag-28e517fb) · `src/Lib/LocalGL/Green/TauFunctions.lean`
+- [`rankPart_greenCuspidal_pow`](../TauFunctions.lean/21-rankPart_greenCuspidal_pow.md#frag-1e5f3abe) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`rankInner_greenTau`](../TauFunctions.lean/26-rankInner_greenTau.md#frag-a73b3447) · `src/Lib/LocalGL/Green/TauFunctions.lean`
+- [`New.exists_reindexGL_apply_eq_smul_of_finsum_ne_zero`](../../Iwahori/SortedExponents.lean/22-New.exists_reindexGL_apply_eq_smul_of_finsum_ne_zero.md#frag-a8181127) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`New.exists_sorted_of_detChar`](../../Iwahori/SortedExponents.lean/29-New.exists_sorted_of_detChar.md#frag-a276d939) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`Lift.rankPart_of_hasCommonLift`](../../Shintani/CosetDescent.lean/12-Lift.rankPart_of_hasCommonLift.md#frag-14343773) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
+- [`DescendsTo.induceClassFn_parabolic`](../../Shintani/CosetDescent.lean/15-DescendsTo.induceClassFn_parabolic.md#frag-4360b538) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`sum_evalGL_prod_rankPart`](../../Shintani/CosetDescent.lean/16-sum_evalGL_prod_rankPart.md#frag-f460a04d) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
+- [`sum_evalGL_prod_eq_zero_iff`](../../Shintani/LiftingGreenCharacters.lean/02-sum_evalGL_prod_eq_zero_iff.md#frag-5fb9cb9f) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`rankInner_greenCuspidal_mulMoebius_brauerLift`](../../Shintani/LiftingGreenCharacters.lean/14-rankInner_greenCuspidal_mulMoebius_brauerLift.md#frag-51327f05) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`shintani_lift_labelChar`](../../Shintani/LiftingGreenCharacters.lean/20-shintani_lift_labelChar.md#frag-f7f78bc5) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`coeff_labelIdem_X_sub_one`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/08-coeff_labelIdem_X_sub_one.md#frag-aabbd3f0) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
-- [`finMean_labelChar_radicalHom`](../../../Adelic/TraceFormula/CuspidalType.lean/06-finMean_labelChar_radicalHom.md#frag-17ea4ef7) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
+- [`finMean_labelChar_radicalHom`](../../../Adelic/TraceFormula/CuspidalType.lean/06-finMean_labelChar_radicalHom.md#frag-3b0ae107) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
+- [`sum_coeff_labelIdem_radicalHom`](../../../Adelic/TraceFormula/CuspidalType.lean/07-sum_coeff_labelIdem_radicalHom.md#frag-e768ace1) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
 - [`isLocalMatching_shintani`](../../../GaloisRep/BaseChange/ShintaniLift.lean/08-isLocalMatching_shintani.md#frag-e036896f) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
 - [`exists_baseChange_hasLabel`](../../../GaloisRep/BaseChange/ShintaniLift.lean/09-exists_baseChange_hasLabel.md#frag-c79b322c) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
 - [`classInner_evalGL`](34-classInner_evalGL.md#frag-29a43d31)
 - [`exists_eq_evalGL`](43-exists_eq_evalGL.md#frag-6aa1a909)
-- [`IsLabel.isChar_labelChar`](../LabelCharacters.lean/12-IsLabel.isChar_labelChar.md#frag-a5994938) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
-- [`hyperplaneSum_mul_labelIdem`](../LabelCharacters.lean/17-hyperplaneSum_mul_labelIdem.md#frag-3491f50f) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
-- [`labelChar_degree_bounds`](../TauFunctions.lean/34-labelChar_degree_bounds.md#frag-8afa4495) · `src/Lib/LocalGL/Green/TauFunctions.lean`
+- [`IsLabel.isIrreducibleChar_labelChar`](../LabelCharacters.lean/11-IsLabel.isIrreducibleChar_labelChar.md#frag-615359e8) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`IsLabel.isChar_labelChar`](../LabelCharacters.lean/12-IsLabel.isChar_labelChar.md#frag-19308b2c) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`labelIdem_orthogonal`](../LabelCharacters.lean/15-labelIdem_orthogonal.md#frag-3826d885) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`labelIdem`](../TauFunctions.lean/09-labelIdem.md#frag-a6a5e337) · `src/Lib/LocalGL/Green/TauFunctions.lean`
+- [`labelChar_degree_bounds`](../TauFunctions.lean/34-labelChar_degree_bounds.md#frag-efa21687) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`DescendsTo`](../../Shintani/CosetDescent.lean/02-galActionGL-and-5-more.md#frag-74c0cf67) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`descendsTo_comp_reindexGL`](../../Shintani/CosetDescent.lean/04-descendsTo_comp_reindexGL.md#frag-9ed3fb9d) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`isClassFunction_evalGL`, `evalGL_sub`, `evalGL_mulMoebius`, `DescendsTo.of_evalGL_eq`](../../Shintani/CosetDescent.lean/05-Lift.hasCommonLift-and-4-more.md#frag-daf992b5) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
@@ -84,6 +100,10 @@ content_hash: 3c9a173a1f56
 - [`evalGL_detChar`](../../Shintani/LiftingGreenCharacters.lean/03-evalGL_detChar.md#frag-25ec91c6) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`lift_brauerLift_pow_of_forall_eq_one`](../../Shintani/LiftingGreenCharacters.lean/09-lift_brauerLift_pow_of_forall_eq_one.md#frag-8d92af93) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 - [`evalGL_map_eq_of_lift`](../../Shintani/LiftingGreenCharacters.lean/11-evalGL_map_eq_of_lift.md#frag-1965becb) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`evalGL_labelChar_map`](../../Shintani/LiftingGreenCharacters.lean/12-evalGL_labelChar_map.md#frag-9d195f75) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`lift_detChar`](../../Shintani/LiftingGreenCharacters.lean/13-lift_detChar.md#frag-2c1e6120) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`labelChar_map_evalGL_galActionGL`](../../Shintani/LiftingGreenCharacters.lean/16-labelChar_map_evalGL_galActionGL.md#frag-73aa0608) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
+- [`trivialLift_mem_range_typeProjection`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/05-trivialLift_mem_range_typeProjection.md#frag-21991730) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-40e05e59) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 <!-- /frag:links -->
 
@@ -224,7 +244,7 @@ def Hall.evalGL {n : Type*} [Fintype n] [DecidableEq n] (g : GL n k) :
 
 end HallDefs
 ```
-<sub>`frag:ecb95dc1` · L154–159 · uses [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc)</sub>
+<sub>`frag:ecb95dc1` · L154–159 · uses [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31), [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

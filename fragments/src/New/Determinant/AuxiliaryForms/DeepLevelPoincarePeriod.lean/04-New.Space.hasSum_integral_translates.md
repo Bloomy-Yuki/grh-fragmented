@@ -42,6 +42,7 @@ content_hash: 97b1338c3216
 - [`Γ`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.quotMeasure`](../../../../Lib/Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`measurePreserving_orbitMeasure`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/12-IsCutoff.integral_orbitMeasure-and-1-more.md#frag-30e5a81b) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
+- [`_root_.MeasureTheory.MeasurePreserving.fubini`](../../../../Lib/General/Measure/IdempotentKernel.lean/07-_root_.MeasureTheory.MeasurePreserving.fubini.md#frag-8a266f8f) · `src/Lib/General/Measure/IdempotentKernel.lean`
 
 **Used by:**
 - [`New.Space.hasSum_integral_of_summable_integral_norm`](17-New.Space.hasSum_integral_of_summable_integral_norm.md#frag-5e03a6bc)
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨by simpa using h_int.prod_right_ae,
     by simpa [← h_eq] using! hasSum_integral_measure h_int.integral_prod_left⟩
 ```
-<sub>`frag:e01ecae7` · L184–190 · uses [`Γ`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.quotMeasure`](../../../../Lib/Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`measurePreserving_orbitMeasure`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/12-IsCutoff.integral_orbitMeasure-and-1-more.md#frag-30e5a81b)</sub>
+<sub>`frag:e01ecae7` · L184–190 · uses [`Γ`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.quotMeasure`](../../../../Lib/Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`measurePreserving_orbitMeasure`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/12-IsCutoff.integral_orbitMeasure-and-1-more.md#frag-30e5a81b), [`_root_.MeasureTheory.MeasurePreserving.fubini`](../../../../Lib/General/Measure/IdempotentKernel.lean/07-_root_.MeasureTheory.MeasurePreserving.fubini.md#frag-8a266f8f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

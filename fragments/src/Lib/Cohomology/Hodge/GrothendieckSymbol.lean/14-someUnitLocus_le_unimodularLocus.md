@@ -37,6 +37,7 @@ content_hash: c2682adc7cd3
 **Source:** [`src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean` L295–310](../../../../../../src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean#L295-L310) · **File overview:** [GrothendieckSymbol.lean](README.md)
 
 **Depends on:**
+- [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`someUnitLocus`](../DepthVanishing.lean/03-someUnitLocus.md#frag-0d9b520e) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
 - [`unimodularLocus`](13-volumeForm-and-3-more.md#frag-f459ab78)
 - [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f) · `src/Lib/Cohomology/Hodge/Site.lean`
@@ -60,7 +61,7 @@ lemma someUnitLocus_le_unimodularLocus {v : Fin d → c.baseAlg}
     {M : Matrix (Fin d) (Fin d) c.baseAlg} (hM : v = M *ᵥ fst ∘ g) :
     someUnitLocus v ≤ unimodularLocus g := by
 ```
-<sub>`frag:b33cc5c6` · L295–299 · uses [`someUnitLocus`](../DepthVanishing.lean/03-someUnitLocus.md#frag-0d9b520e), [`unimodularLocus`](13-volumeForm-and-3-more.md#frag-f459ab78)</sub>
+<sub>`frag:b33cc5c6` · L295–299 · uses [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`someUnitLocus`](../DepthVanishing.lean/03-someUnitLocus.md#frag-0d9b520e), [`unimodularLocus`](13-volumeForm-and-3-more.md#frag-f459ab78)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

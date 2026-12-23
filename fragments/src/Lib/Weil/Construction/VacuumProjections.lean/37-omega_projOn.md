@@ -37,17 +37,20 @@ content_hash: f87707cc558f
 
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localIntGL`, `Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`, `ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`projOn`, `finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Gf.componentOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/11-Gf.componentOn.md#frag-f99d22c0) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
-- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.atPlace_componentOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/12-Gf.atPlace_componentOn-and-2-more.md#frag-c088d0e9) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`Gf.atPlace_star_mem_iff`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-1c23dace) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`mem_integralBox`](../../MixedModel/SchwartzBruhat.lean/05-boxIndicator_apply-and-2-more.md#frag-155480a7) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`mem_stdLattice`](../FiniteMultiplier.lean/14-isOpen_stdLattice-and-2-more.md#frag-9a8bb12b) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
+- [`_root_.New.Gf.mulVec_mem_integralBox`](09-_root_.New.Gf.mulVec_mem_integralBox.md#frag-25b1870b)
 - [`_root_.New.latticeMeasure`](../FiniteMultiplier.lean/15-_root_.New.latticeMeasure.md#frag-04b68ee5) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`_root_.New.finAction`](../FiniteCocycle.lean/15-_root_.New.finAction.md#frag-b0d5146c) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
 - [`idem_mul_self`](../../../Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -78,7 +81,7 @@ lies in GL_n(O_w) = `New.localIntGL`. Then the Weil operator ω(g) commutes with
 lemma omega_projOn {g : G E s} (hg : ∀ w ∈ S, g.snd.atPlace w ∈ localIntGL n w) (f : 𝒮 V) :
     V.ω g (V.projOn S f) = V.projOn S (V.ω g f) := by
 ```
-<sub>`frag:de752449` · L648–653 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600)</sub>
+<sub>`frag:de752449` · L648–653 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +129,7 @@ TODO(agent): one line saying what this block is.
           (stdLattice E n), h_lattice]
     _ = V.projOn S (V.ω g f) := (V.projOn_eq_integral (V.ω g f)).symm
 ```
-<sub>`frag:c926ac71` · L655–682 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.componentOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/11-Gf.componentOn.md#frag-f99d22c0), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +13 more</sub>
+<sub>`frag:c926ac71` · L655–682 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.componentOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/11-Gf.componentOn.md#frag-f99d22c0), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

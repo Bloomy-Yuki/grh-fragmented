@@ -40,11 +40,15 @@ content_hash: d1ea90dad4d5
 
 **Depends on:**
 - [`IsIsomorphic`, `IsFrame`, `IsSection`, `pull`](07-PointFn.pull-and-8-more.md#frag-fa2a2844)
+- [`LineBundle`](06-LineBundle.md#frag-b1f0541f)
 - [`PointFn`](02-specMap-and-2-more.md#frag-53689701)
 - [`exists_isSection_eq_mul`](29-exists_isSection_eq_mul.md#frag-2fe318ce)
+- [`IsSection.isFrame_of_eq_mul`](30-IsSection.isFrame_of_eq_mul.md#frag-da23f30c)
 - [`PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`LineBundle.IsIsomorphic.symm`, `LineBundle.IsIsomorphic.trans`](40-LineBundle.IsIsomorphic.symm-and-1-more.md#frag-5f7ca279)
+- [`LineBundle.exists_isFrame_of_picClass_eq_zero`](47-LineBundle.picClass_mul-and-3-more.md#frag-26029812)
 <!-- /frag:links -->
 
 <a id="frag-7771642d"></a>
@@ -64,7 +68,7 @@ lemma IsIsomorphic.exists_isFrame (h_iso : L.IsIsomorphic M)
   obtain ⟨r, r_sec, -, r_eq⟩ := exists_isSection_eq_mul (𝟙 X) hu.1 hs.1 (h_fibre := by simp)
   exact ⟨r, r_sec.isFrame_of_eq_mul (𝟙 X) hu hs r_eq⟩
 ```
-<sub>`frag:7771642d` · L837–843 · uses [`IsIsomorphic`](07-PointFn.pull-and-8-more.md#frag-fa2a2844), [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`IsFrame`](07-PointFn.pull-and-8-more.md#frag-9d63ea3f), [`exists_isSection_eq_mul`](29-exists_isSection_eq_mul.md#frag-2fe318ce)</sub>
+<sub>`frag:7771642d` · L837–843 · uses [`IsIsomorphic`](07-PointFn.pull-and-8-more.md#frag-fa2a2844), [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`IsFrame`](07-PointFn.pull-and-8-more.md#frag-9d63ea3f), [`exists_isSection_eq_mul`](29-exists_isSection_eq_mul.md#frag-2fe318ce), [`IsSection.isFrame_of_eq_mul`](30-IsSection.isFrame_of_eq_mul.md#frag-da23f30c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +92,7 @@ lemma IsSection.pull (hs : L.IsSection s) (p : Y ⟶ X) :
     (L.pull p).IsSection fun i : ι ↦ (s i).pull p := by
   aesop (add simp [IsSection, IsRegularOn])
 ```
-<sub>`frag:1cdd1560` · L846–849 · uses [`IsSection`](07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`pull`](07-PointFn.pull-and-8-more.md#frag-adda6357), [`PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8)</sub>
+<sub>`frag:1cdd1560` · L846–849 · uses [`IsSection`](07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`pull`](07-PointFn.pull-and-8-more.md#frag-adda6357), [`PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +116,7 @@ lemma IsFrame.pull (hu : L.IsFrame u) (p : Y ⟶ X) :
     (L.pull p).IsFrame fun i : ι ↦ (u i).pull p := by
   aesop (add simp [IsFrame, IsSection, IsRegularOn])
 ```
-<sub>`frag:3ae548aa` · L852–855 · uses [`IsFrame`](07-PointFn.pull-and-8-more.md#frag-9d63ea3f), [`pull`](07-PointFn.pull-and-8-more.md#frag-adda6357), [`IsSection`](07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8)</sub>
+<sub>`frag:3ae548aa` · L852–855 · uses [`IsFrame`](07-PointFn.pull-and-8-more.md#frag-9d63ea3f), [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`pull`](07-PointFn.pull-and-8-more.md#frag-adda6357), [`IsSection`](07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

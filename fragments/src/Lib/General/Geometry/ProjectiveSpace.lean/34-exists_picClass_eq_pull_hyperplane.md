@@ -39,20 +39,24 @@ content_hash: 124f5263c3cf
 **Depends on:**
 - [`PointFn`, `LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-53689701) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsSection`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1788bbf2) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`ProjSpace`](04-ProjSpace-and-3-more.md#frag-36c33089)
 - [`LineBundle.picClass`](../LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`ProjSpace.hyperplaneBundle`](07-ProjSpace.hyperplaneBundle.md#frag-787d2054)
+- [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0)
 - [`exists_landsIn_opens_iff_isUnit`](32-exists_landsIn_opens_iff_isUnit.md#frag-543ecc25)
 - [`exists_hom_isHomogeneousCoords_of_cover`](31-exists_hom_isHomogeneousCoords_of_cover.md#frag-893a7b13)
-- [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`le_of_cover`](../LineBundles.lean/13-le_of_cover.md#frag-17513cf8) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`LineBundle.isOpenCover`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-28332b1b) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`landsIn_inf`](../LineBundles.lean/03-landsIn_inf-and-3-more.md#frag-14785b2c) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`isUnit_transition`](../LineBundles.lean/28-transition_mul_transition-and-3-more.md#frag-b3793af1) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`picClass_eq_of_isHomogeneousCoords`](33-picClass_eq_of_isHomogeneousCoords.md#frag-c91d6e3c)
+- [`IsHomogeneousCoords.landsIn_iff_isUnit`, `IsHomogeneousCoords.transition_eq_mul_inverse`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-ad34876a)
 
 **Used by:**
 - [`IsLinearSystem.exists_hom_projSpace`](35-IsLinearSystem.exists_hom_projSpace.md#frag-5fbd362b)
 - [`exists_section_of_hasThetaCoords`](../../../Shimura/ArcExtension.lean/20-exists_section_of_hasThetaCoords.md#frag-bdd0de91) · `src/Lib/Shimura/ArcExtension.lean`
+- [`New.Variety.ThetaNull.exists_isLinearSystem`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/03-New.Variety.ThetaNull.exists_isLinearSystem.md#frag-da099ebd) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-8940d89a"></a>
@@ -79,7 +83,7 @@ lemma exists_picClass_eq_pull_hyperplane (p : Y ⟶ X) [Finite κ] [hp : Surject
       ∀ (i : ι) (A : CommRingCat) (t : Spec A ⟶ X), LandsIn t (L.opens i) →
         ((hyperplaneBundle κ).pull f).IsHomogeneousCoords t fun j : κ ↦ s j i A t := by
 ```
-<sub>`frag:8940d89a` · L605–618 · uses [`PointFn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`IsSection`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`ProjSpace`](04-ProjSpace-and-3-more.md#frag-36c33089), [`LineBundle.picClass`](../LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b), [`ProjSpace.hyperplaneBundle`](07-ProjSpace.hyperplaneBundle.md#frag-787d2054)</sub>
+<sub>`frag:8940d89a` · L605–618 · uses [`PointFn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`IsSection`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`ProjSpace`](04-ProjSpace-and-3-more.md#frag-36c33089), [`LineBundle.picClass`](../LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b), [`ProjSpace.hyperplaneBundle`](07-ProjSpace.hyperplaneBundle.md#frag-787d2054), [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +126,7 @@ TODO(agent): one line saying what this block is.
     exact (hC.1 ((landsIn_inf.2 ⟨ht, hj⟩).mono (h_le i j))).2
   exact ⟨f, picClass_eq_of_isHomogeneousCoords hs h_coords, h_coords⟩
 ```
-<sub>`frag:ca0c4be4` · L620–642 · uses [`exists_landsIn_opens_iff_isUnit`](32-exists_landsIn_opens_iff_isUnit.md#frag-543ecc25), [`exists_hom_isHomogeneousCoords_of_cover`](31-exists_hom_isHomogeneousCoords_of_cover.md#frag-893a7b13), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`ProjSpace.hyperplaneBundle`](07-ProjSpace.hyperplaneBundle.md#frag-787d2054), [`le_of_cover`](../LineBundles.lean/13-le_of_cover.md#frag-17513cf8), [`landsIn_inf`](../LineBundles.lean/03-landsIn_inf-and-3-more.md#frag-14785b2c), [`IsSection`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`isUnit_transition`](../LineBundles.lean/28-transition_mul_transition-and-3-more.md#frag-b3793af1) +2 more</sub>
+<sub>`frag:ca0c4be4` · L620–642 · uses [`exists_landsIn_opens_iff_isUnit`](32-exists_landsIn_opens_iff_isUnit.md#frag-543ecc25), [`exists_hom_isHomogeneousCoords_of_cover`](31-exists_hom_isHomogeneousCoords_of_cover.md#frag-893a7b13), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`ProjSpace.hyperplaneBundle`](07-ProjSpace.hyperplaneBundle.md#frag-787d2054), [`le_of_cover`](../LineBundles.lean/13-le_of_cover.md#frag-17513cf8), [`LineBundle.isOpenCover`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-28332b1b), [`landsIn_inf`](../LineBundles.lean/03-landsIn_inf-and-3-more.md#frag-14785b2c), [`IsSection`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1788bbf2) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

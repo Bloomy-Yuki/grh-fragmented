@@ -38,14 +38,16 @@ content_hash: 48f056312e08
 **Depends on:**
 - [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorUnipotent`](../FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`Place.heisenbergMeasure`](37-Place.heisenbergMeasure.md#frag-20d476f0)
 - [`eq_one_of_mem_floorGroup_inf`](../FloorGroups.lean/21-eq_one_of_mem_floorGroup_inf.md#frag-821bf1da) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`exists_eq_heisenbergElem_of_mem`](16-exists_eq_heisenbergElem_of_mem.md#frag-3747e9b1)
-- [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`_root_.New.Floors.TraceOne.heisenbergElem`](02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b)
+- [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`heisenbergElem_mul`](06-heisenbergElem_mul.md#frag-75e2e437)
 
 **Used by:**
@@ -72,7 +74,7 @@ lemma heisenbergMeasure_mconv_dirac [H : IsHermitianUnit T.splitGram] (h : s ∈
     heisenbergMeasure l ∗ₘ dirac s = heisenbergMeasure l ∧
     dirac s ∗ₘ heisenbergMeasure l = heisenbergMeasure l := by
 ```
-<sub>`frag:1b32bc76` · L853–860 · uses [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`floorUnipotent`](../FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9), [`Place.heisenbergMeasure`](37-Place.heisenbergMeasure.md#frag-20d476f0)</sub>
+<sub>`frag:1b32bc76` · L853–860 · uses [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`floorUnipotent`](../FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9), [`Place.heisenbergMeasure`](37-Place.heisenbergMeasure.md#frag-20d476f0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +116,7 @@ TODO(agent): one line saying what this block is.
       simp (disch := fun_prop) [heisenbergElem_mul, add_assoc, add_comm t, add_comm v, skew_inv,
         vec_inv, ↓ mconv_dirac, ↓ lintegral_map, ↓ lintegral_prod, ↓ dirac_mconv]
 ```
-<sub>`frag:380e250f` · L862–883 · uses [`Place.heisenbergMeasure`](37-Place.heisenbergMeasure.md#frag-20d476f0), [`eq_one_of_mem_floorGroup_inf`](../FloorGroups.lean/21-eq_one_of_mem_floorGroup_inf.md#frag-821bf1da), [`exists_eq_heisenbergElem_of_mem`](16-exists_eq_heisenbergElem_of_mem.md#frag-3747e9b1), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`_root_.New.Floors.TraceOne.heisenbergElem`](02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b), [`heisenbergElem_mul`](06-heisenbergElem_mul.md#frag-75e2e437)</sub>
+<sub>`frag:380e250f` · L862–883 · uses [`Place.heisenbergMeasure`](37-Place.heisenbergMeasure.md#frag-20d476f0), [`eq_one_of_mem_floorGroup_inf`](../FloorGroups.lean/21-eq_one_of_mem_floorGroup_inf.md#frag-821bf1da), [`exists_eq_heisenbergElem_of_mem`](16-exists_eq_heisenbergElem_of_mem.md#frag-3747e9b1), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

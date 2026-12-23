@@ -39,9 +39,12 @@ content_hash: 2b84722c4a1f
 
 **Used by:**
 - [`exists_valuativeLift_hasCohomDenseImage`](../../Etale/ProperFunctors.lean/25-exists_valuativeLift_hasCohomDenseImage.md#frag-86aa2e96) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`prodValuationRing`, `projHom`, `toFieldProd`](06-prodValuationRing-and-3-more.md#frag-1f8121d6)
+- [`prodValuationRing`, `projHom`, `PlaceField`, `toFieldProd`](06-prodValuationRing-and-3-more.md#frag-1f8121d6)
+- [`ne_zero_of_notMem_valuationSubring`](07-ne_zero_of_notMem_valuationSubring.md#frag-bd37b031)
+- [`denominator`, `numerator`](08-denominator-and-1-more.md#frag-a7bc9f5c)
 - [`fractionGraph`](10-fractionGraph.md#frag-a4f7a0b3)
 - [`mem_fractionGraph`](12-mem_fractionGraph.md#frag-ab617447)
+- [`mem_fractionGraph_projHom`](23-mem_fractionGraph_projHom.md#frag-4567c8ee)
 - [`projHom_mem_killingPlaces`](24-projHom_mem_killingPlaces.md#frag-396bbc64)
 - [`exists_isLocalHom_eq_projHom_comp`](27-exists_isLocalHom_eq_projHom_comp.md#frag-c79ca62f)
 - [`New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem`](../Theorem.lean/08-New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem.md#frag-69d0c1ad) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`

@@ -40,6 +40,7 @@ content_hash: 5f1b4a96e12b
 - [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`ProjSpace.hyperplaneBundle`](07-ProjSpace.hyperplaneBundle.md#frag-787d2054)
 - [`landsIn_basicOpen`](../LineBundles.lean/22-landsIn_basicOpen.md#frag-c9d00754) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`isUnit_transition`](../LineBundles.lean/28-transition_mul_transition-and-3-more.md#frag-b3793af1) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
 - [`_root_.New.ProjSpace.isLinearSystem_hyperplaneBundle`](13-_root_.New.ProjSpace.isLinearSystem_hyperplaneBundle.md#frag-6fb2ddb8)
@@ -91,7 +92,7 @@ TODO(agent): one line saying what this block is.
   rw [← pow_one (MvPolynomial.X j)]
   exact fun h_num ↦ h_prime ((ProjectiveSpectrum.Proj.mk_mem_toSpec_base_apply _ y _).2 h_num)
 ```
-<sub>`frag:05197615` · L169–178 · uses [`ProjSpace.hyperplaneBundle`](07-ProjSpace.hyperplaneBundle.md#frag-787d2054), [`ProjSpace.coordSection`](04-ProjSpace-and-3-more.md#frag-8c7e0dce), [`landsIn_basicOpen`](../LineBundles.lean/22-landsIn_basicOpen.md#frag-c9d00754)</sub>
+<sub>`frag:05197615` · L169–178 · uses [`ProjSpace.hyperplaneBundle`](07-ProjSpace.hyperplaneBundle.md#frag-787d2054), [`ProjSpace.coordSection`](04-ProjSpace-and-3-more.md#frag-8c7e0dce), [`landsIn_basicOpen`](../LineBundles.lean/22-landsIn_basicOpen.md#frag-c9d00754), [`isUnit_transition`](../LineBundles.lean/28-transition_mul_transition-and-3-more.md#frag-b3793af1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

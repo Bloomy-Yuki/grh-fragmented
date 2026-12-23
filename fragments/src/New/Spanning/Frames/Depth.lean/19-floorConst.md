@@ -37,8 +37,12 @@ content_hash: 6b4e1afcbd74
 
 **Depends on:**
 - [`floorModulus`](../Levels.lean/07-floorModulus-and-2-more.md#frag-5c3d19c5) · `src/New/Spanning/Frames/Levels.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`FreeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c) · `src/New/Spanning/Frames/Levels.lean`
-- [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
 
 **Used by:**
 - [`lintegral_depthWeight_le`](28-lintegral_depthWeight_le.md#frag-a2fe7368)
@@ -64,7 +68,7 @@ content_hash: 6b4e1afcbd74
 noncomputable abbrev floorConst (l : ℕ) : ℝ≥0∞ :=
   F.floorModulus l * P.kernelBound ^ Fintype.card F.FreeIndex * Γ.loss ^ (4900 * 𝔰.n)
 ```
-<sub>`frag:3c7b9271` · L523–526 · uses [`floorModulus`](../Levels.lean/07-floorModulus-and-2-more.md#frag-5c3d19c5), [`FreeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
+<sub>`frag:3c7b9271` · L523–526 · uses [`floorModulus`](../Levels.lean/07-floorModulus-and-2-more.md#frag-5c3d19c5), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028), [`FreeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c), [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

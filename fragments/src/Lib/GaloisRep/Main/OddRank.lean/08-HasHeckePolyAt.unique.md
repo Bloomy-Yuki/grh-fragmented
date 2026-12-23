@@ -36,6 +36,7 @@ content_hash: 1b6b49671dd9
 **Source:** [`src/Lib/GaloisRep/Main/OddRank.lean` L140–147](../../../../../../src/Lib/GaloisRep/Main/OddRank.lean#L140-L147) · **File overview:** [OddRank.lean](README.md)
 
 **Depends on:**
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HasHeckePolyAt`](../Defs.lean/02-Weight-and-5-more.md#frag-83ab1a2d) · `src/Lib/GaloisRep/Main/Defs.lean`
@@ -61,7 +62,7 @@ lemma HasHeckePolyAt.unique (hf : f ≠ 0) {w : FinPlace E} {hw hw' : w.IsSplit}
   have h_eq : t = t' := funext fun j ↦ smul_left_injective ℂ hf ((ht j).symm.trans (ht' j))
   rw [h_eq]
 ```
-<sub>`frag:9567d0de` · L140–147 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`HasHeckePolyAt`](../Defs.lean/02-Weight-and-5-more.md#frag-83ab1a2d)</sub>
+<sub>`frag:9567d0de` · L140–147 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`HasHeckePolyAt`](../Defs.lean/02-Weight-and-5-more.md#frag-83ab1a2d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

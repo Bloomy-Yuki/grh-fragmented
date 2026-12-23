@@ -131,7 +131,7 @@ noncomputable def entryCoeff {r m : ℕ} (hm : 2 * r + m = k) (v : Fin k × ZMod
   (if T.rootVar (entryRow hm t) (entryCol hm t) v.2 = v then
     X (T.rootVar (entryCol hm t) (entryRow hm t) v.2) else 0) * if T.isEven v.2 then 1 else -1
 ```
-<sub>`frag:e061e0c8` · L283–293 · uses [`rootVar`](../TwistingData.lean/05-P-and-9-more.md#frag-16b1d41b), [`entryRow`](#frag-f2467f3c), [`entryCol`](#frag-cb27c1e6)</sub>
+<sub>`frag:e061e0c8` · L283–293 · uses [`rootVar`](../TwistingData.lean/05-P-and-9-more.md#frag-16b1d41b), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`entryRow`](#frag-f2467f3c), [`entryCol`](#frag-cb27c1e6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -162,7 +162,7 @@ noncomputable def lowPowerForms {r m : ℕ} (hm : 2 * r + m = k) {L : Type} [Fie
   .span L {u : Fin r × Fin (m + 1) → L | ∃ (v : Fin k × ZMod N) (j : ℕ),
     v.2 + j = i ∧ T.P ^ j < T.deepOrder r v ∧ (x ∘ T.entryCoeff hm v) ^ T.P ^ j = u}
 ```
-<sub>`frag:4fcd0fac` · L296–306 · uses [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`deepOrder`](06-deepOrder.md#frag-88175184), [`entryCoeff`](#frag-e061e0c8)</sub>
+<sub>`frag:4fcd0fac` · L296–306 · uses [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`deepOrder`](06-deepOrder.md#frag-88175184), [`entryCoeff`](#frag-e061e0c8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

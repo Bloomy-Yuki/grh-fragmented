@@ -35,7 +35,8 @@ content_hash: 227f18236a08
 <!-- frag:links -->
 **Source:** [`src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean` L58–68](../../../../../../src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean#L58-L68) · **File overview:** [SplitPrimeReciprocity.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
 - [`exists_mem_trivialisedCocycles_of_mem_ker`](../CocycleCounts.lean/09-exists_mem_trivialisedCocycles_of_mem_ker.md#frag-09a256f1) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
@@ -91,7 +92,7 @@ def trivialisedCocycles : AddSubgroup ((X → V) × (G → V)) :=
     simp [hp_triv, hq_triv]
     abel
 ```
-<sub>`frag:8f9c06e4` · L58–68</sub>
+<sub>`frag:8f9c06e4` · L58–68 · uses [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

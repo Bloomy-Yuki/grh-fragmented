@@ -37,7 +37,7 @@ content_hash: ff4fcda90143
 
 **Depends on:**
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`schrodingerAct`](08-schrodingerAct.md#frag-9dc428d1)
 - [`boxIndicator`, `integralBox`](02-integralBox-and-1-more.md#frag-90153bda)
 - [`_root_.New.latticeMeasure`](../../Construction/FiniteMultiplier.lean/15-_root_.New.latticeMeasure.md#frag-04b68ee5) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
@@ -69,7 +69,7 @@ TODO(agent): one line saying what this block is.
 abbrev schrodingerCombination [WeilData E] : ((n → 𝔸f E) →₀ ℂ) →ₗ[ℂ] (n → 𝔸f E) → ℂ :=
   Finsupp.lift ((n → 𝔸f E) → ℂ) ℂ (n → 𝔸f E) (schrodingerAct S · (boxIndicator n S))
 ```
-<sub>`frag:40efe9e7` · L164–167 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`schrodingerAct`](08-schrodingerAct.md#frag-9dc428d1), [`boxIndicator`](02-integralBox-and-1-more.md#frag-90153bda)</sub>
+<sub>`frag:40efe9e7` · L164–167 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`schrodingerAct`](08-schrodingerAct.md#frag-9dc428d1), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`boxIndicator`](02-integralBox-and-1-more.md#frag-90153bda)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

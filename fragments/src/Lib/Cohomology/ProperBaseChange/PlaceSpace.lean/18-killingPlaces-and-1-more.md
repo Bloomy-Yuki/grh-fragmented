@@ -39,6 +39,8 @@ content_hash: ddbf56bb5b3d
 
 **Depends on:**
 - [`placeSpace`](13-placeSpace.md#frag-fabe6882)
+- [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04)
+- [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`placeGraph`](16-placeGraph.md#frag-718cb161)
 - [`placeGraph_map`](17-placeGraph_map.md#frag-e290dc8c)
 
@@ -74,7 +76,7 @@ def killingPlaces (I : Ideal P) : Subfunctor (placeSpace z) where
   obj _ := {x | ∀ t ∈ I, (t, 0) ∈ placeGraph x}
   map k x hx t ht := by simpa using placeGraph_map (k := k) (hx t ht)
 ```
-<sub>`frag:52a01d1e` · L284–290 · uses [`placeSpace`](13-placeSpace.md#frag-fabe6882), [`placeGraph`](16-placeGraph.md#frag-718cb161), [`placeGraph_map`](17-placeGraph_map.md#frag-e290dc8c)</sub>
+<sub>`frag:52a01d1e` · L284–290 · uses [`placeSpace`](13-placeSpace.md#frag-fabe6882), [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`placeGraph`](16-placeGraph.md#frag-718cb161), [`placeGraph_map`](17-placeGraph_map.md#frag-e290dc8c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ images of the t ∈ P finite at y, that is, of those `t` with a value at `y`: so
 def finiteValueSubring (y : killingPlaces z q C) : Subring q.ResidueField :=
   (((algebraMap P q.ResidueField).comp (fst P C)).domRestrict (placeGraph y.val)).range
 ```
-<sub>`frag:c989277f` · L293–297 · uses [`killingPlaces`](#frag-52a01d1e), [`placeGraph`](16-placeGraph.md#frag-718cb161)</sub>
+<sub>`frag:c989277f` · L293–297 · uses [`killingPlaces`](#frag-52a01d1e), [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`placeGraph`](16-placeGraph.md#frag-718cb161)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

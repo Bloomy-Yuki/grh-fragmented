@@ -40,7 +40,10 @@ content_hash: 62b3c8b28365
 **Source:** [`src/New/Spanning/Unfolding/TermStructure.lean` L752–787](../../../../../../src/New/Spanning/Unfolding/TermStructure.lean#L752-L787) · **File overview:** [TermStructure.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HasCellRank`](../Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`flagSpan`](33-flagSpan.md#frag-e41917e1)
 - [`commonIsotropic`, `isotropicSpan`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b) · `src/New/Spanning/Unfolding/Link.lean`
@@ -75,7 +78,7 @@ theorem HasCellRank.flagSpan_one_sup_commonIsotropic {j : Fin (𝔰.ϱ + 2)}
   h_rank.normOnePairOccursFrom.flagSpan_one_sup_commonIsotropic
     (h_rank.le_of_termDisc_eq_zero h_disc)
 ```
-<sub>`frag:8f81871d` · L752–758 · uses [`HasCellRank`](../Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`flagSpan`](33-flagSpan.md#frag-e41917e1), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`isotropicSpan`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ec4cff1e), [`HasCellRank.le_of_termDisc_eq_zero`](25-HasCellRank.le_of_termDisc_eq_zero.md#frag-f64b96dd)</sub>
+<sub>`frag:8f81871d` · L752–758 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HasCellRank`](../Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`flagSpan`](33-flagSpan.md#frag-e41917e1), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`isotropicSpan`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ec4cff1e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +105,7 @@ theorem HasCellRank.flagSpan_coe_sup_commonIsotropic {j : Fin (𝔰.ϱ + 2)}
   h_rank.normOnePairOccursFrom.flagSpan_coe_sup_commonIsotropic
     (h_rank.le_of_termDisc_eq_zero h_disc)
 ```
-<sub>`frag:d1a71f95` · L761–767 · uses [`HasCellRank`](../Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`flagSpan`](33-flagSpan.md#frag-e41917e1), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`isotropicSpan`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ec4cff1e), [`HasCellRank.le_of_termDisc_eq_zero`](25-HasCellRank.le_of_termDisc_eq_zero.md#frag-f64b96dd)</sub>
+<sub>`frag:d1a71f95` · L761–767 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HasCellRank`](../Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`flagSpan`](33-flagSpan.md#frag-e41917e1), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`isotropicSpan`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ec4cff1e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -130,7 +133,7 @@ theorem CharsAgree.disjoint_flagSpan_one_commonIsotropic {j : Fin (𝔰.ϱ + 2)}
   (h_agree.disjoint_flagSpan_one (h_rank.isLeast_normOnePairOccursFrom h_disc)).mono_right
     (commonIsotropic_le_colSpan_frameImage_coe γ)
 ```
-<sub>`frag:b338ba97` · L770–777 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`HasCellRank`](../Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`flagSpan`](33-flagSpan.md#frag-e41917e1), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`CharsAgree.disjoint_flagSpan_one`](43-CharsAgree.disjoint_flagSpan_one.md#frag-50a882f3), [`HasCellRank.isLeast_normOnePairOccursFrom`](42-HasCellRank.isLeast_normOnePairOccursFrom.md#frag-90bdb460) +1 more</sub>
+<sub>`frag:b338ba97` · L770–777 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`HasCellRank`](../Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`flagSpan`](33-flagSpan.md#frag-e41917e1) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -158,7 +161,7 @@ theorem CharsAgree.disjoint_flagSpan_coe_commonIsotropic {j : Fin (𝔰.ϱ + 2)}
   (h_agree.disjoint_flagSpan_coe (h_rank.isLeast_normOnePairOccursFrom h_disc)).mono_right
     (commonIsotropic_le_colSpan_frameImage_one γ)
 ```
-<sub>`frag:f11b0fc4` · L780–787 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`HasCellRank`](../Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`flagSpan`](33-flagSpan.md#frag-e41917e1), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`CharsAgree.disjoint_flagSpan_coe`](44-CharsAgree.disjoint_flagSpan_coe.md#frag-247c8301), [`HasCellRank.isLeast_normOnePairOccursFrom`](42-HasCellRank.isLeast_normOnePairOccursFrom.md#frag-90bdb460) +1 more</sub>
+<sub>`frag:f11b0fc4` · L780–787 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`HasCellRank`](../Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`flagSpan`](33-flagSpan.md#frag-e41917e1) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

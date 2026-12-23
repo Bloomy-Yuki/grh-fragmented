@@ -38,10 +38,13 @@ content_hash: 08b3bc96c094
 
 **Depends on:**
 - [`pivotL1Norm`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-9e393cf4) · `src/New/Spanning/Frames/Correlations.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`partialCorrelation`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-530ae8c5) · `src/New/Spanning/Frames/Correlations.lean`
 - [`exists_ne_zero_of_ae`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/54-exists_ne_zero_of_ae.md#frag-b2f77a17) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`ae_floorMeasure_mem`](../Levels.lean/15-ae_floorMeasure_mem.md#frag-ceee2fc9) · `src/New/Spanning/Frames/Levels.lean`
-- [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorGroup_anti`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-de3f7a22) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`ae_descConv_mem`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/58-ae_descConv_mem.md#frag-a7b340f5) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 
@@ -68,7 +71,7 @@ k(xg, xy) ≠ 0 for some x in G^(l) = `floorGroup l`. -/
 lemma exists_ne_zero_of_pivotL1Norm_ne_zero (h : F.pivotL1Norm l k g y ≠ 0) :
     ∃ x ∈ floorGroup l, k (x * g) (x * y) ≠ 0 := by
 ```
-<sub>`frag:e4184782` · L47–52 · uses [`pivotL1Norm`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-9e393cf4)</sub>
+<sub>`frag:e4184782` · L47–52 · uses [`pivotL1Norm`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-9e393cf4), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +102,7 @@ TODO(agent): one line saying what this block is.
   exact enorm_ne_zero.1 h_ne
     (integral_eq_zero_of_ae ((ae_descConv_mem ae_floorMeasure_mem).mono h_integrand))
 ```
-<sub>`frag:abc62a9a` · L54–64 · uses [`partialCorrelation`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-530ae8c5), [`exists_ne_zero_of_ae`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/54-exists_ne_zero_of_ae.md#frag-b2f77a17), [`ae_floorMeasure_mem`](../Levels.lean/15-ae_floorMeasure_mem.md#frag-ceee2fc9), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`floorGroup_anti`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-de3f7a22), [`ae_descConv_mem`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/58-ae_descConv_mem.md#frag-a7b340f5)</sub>
+<sub>`frag:abc62a9a` · L54–64 · uses [`partialCorrelation`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-530ae8c5), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`exists_ne_zero_of_ae`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/54-exists_ne_zero_of_ae.md#frag-b2f77a17), [`ae_floorMeasure_mem`](../Levels.lean/15-ae_floorMeasure_mem.md#frag-ceee2fc9), [`floorGroup_anti`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-de3f7a22) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

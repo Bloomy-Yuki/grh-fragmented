@@ -39,6 +39,7 @@ content_hash: 49d558e31818
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`GU`](../../Uniformisation/AdelicFrames.lean/06-GU.md#frag-bf85dc1f) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`dualComponent`, `conjAtSplit`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-c9539488) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`SplitFinPlace`](../HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`conj_conjAtSplit`](05-conj_conjAtSplit.md#frag-92f13251)
 
@@ -66,7 +67,7 @@ lemma commute_conjAtSplit {g : GL n (𝔸f E)} (hg : g ∈ GU E n ⊓ (dualCompo
     simp [conj_conjAtSplit hg_GU, h_one]
   exact eq_mul_of_mul_inv_eq h_conj
 ```
-<sub>`frag:2cd122ec` · L244–252 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`GU`](../../Uniformisation/AdelicFrames.lean/06-GU.md#frag-bf85dc1f), [`dualComponent`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-c9539488), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`conjAtSplit`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38), [`conj_conjAtSplit`](05-conj_conjAtSplit.md#frag-92f13251)</sub>
+<sub>`frag:2cd122ec` · L244–252 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`GU`](../../Uniformisation/AdelicFrames.lean/06-GU.md#frag-bf85dc1f), [`dualComponent`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-c9539488), [`SplitFinPlace`](../HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`conjAtSplit`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38), [`conj_conjAtSplit`](05-conj_conjAtSplit.md#frag-92f13251)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

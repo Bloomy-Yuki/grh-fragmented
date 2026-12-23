@@ -38,6 +38,7 @@ content_hash: 7fa7c94d3075
 
 **Depends on:**
 - [`blockDatum`, `pairThetaKernel`](20-fockPoly-and-6-more.md#frag-664f59f6)
+- [`DescentPair`](09-DescentPair.md#frag-37e6e5a8)
 - [`modDatum`](../../../../Lib/Weil/DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-431e8323) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`DescentPair.identityBlockIndicator`](30-DescentPair.identityBlockIndicator.md#frag-3b43d5d9)
@@ -76,7 +77,7 @@ lemma DescentPair.blockDatum_eq_sum_modDatum :
         (modDatum O.W (stdSpace E n') (O.levelModulus 1) O.identityBlockIndicator
           Fock.vacVector) := by
 ```
-<sub>`frag:d7f51c12` · L594–604 · uses [`blockDatum`](20-fockPoly-and-6-more.md#frag-664f59f6), [`pairThetaKernel`](20-fockPoly-and-6-more.md#frag-d5863ff0), [`modDatum`](../../../../Lib/Weil/DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-431e8323), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`DescentPair.identityBlockIndicator`](30-DescentPair.identityBlockIndicator.md#frag-3b43d5d9), [`vacVector`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e)</sub>
+<sub>`frag:d7f51c12` · L594–604 · uses [`blockDatum`](20-fockPoly-and-6-more.md#frag-664f59f6), [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`pairThetaKernel`](20-fockPoly-and-6-more.md#frag-d5863ff0), [`modDatum`](../../../../Lib/Weil/DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-431e8323), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`DescentPair.identityBlockIndicator`](30-DescentPair.identityBlockIndicator.md#frag-3b43d5d9), [`vacVector`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +118,7 @@ TODO(agent): one line saying what this block is.
       inv_apply_eq_inv',
     -Sum.elim_inl, -Sum.elim_inr]
 ```
-<sub>`frag:5d2abd74` · L606–626 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`blockDatum`](20-fockPoly-and-6-more.md#frag-664f59f6), [`Rows.liftFn_eq_residueDatum`](../../../../Lib/General/Algebra/LevelModulus.lean/10-Rows.liftFn_eq_residueDatum.md#frag-9dc7eb0f), [`Rows.places_levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/05-Rows.places_levelModulus.md#frag-f925f74f), [`pairWeil_modDatum_stdLevel`](../../../../Lib/Weil/DualPair/KernelLaws.lean/09-pairWeil_modDatum_stdLevel.md#frag-d7a990b2), [`modDatum_vacVector`](../../../../Lib/General/Algebra/LevelModulus.lean/13-modDatum_vacVector.md#frag-b781acc6), [`DescentPair.residueBlockDatum_eq_sum`](32-DescentPair.residueBlockDatum_eq_sum.md#frag-1783ae07) +4 more</sub>
+<sub>`frag:5d2abd74` · L606–626 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`blockDatum`](20-fockPoly-and-6-more.md#frag-664f59f6), [`Rows.liftFn_eq_residueDatum`](../../../../Lib/General/Algebra/LevelModulus.lean/10-Rows.liftFn_eq_residueDatum.md#frag-9dc7eb0f), [`Rows.places_levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/05-Rows.places_levelModulus.md#frag-f925f74f), [`pairWeil_modDatum_stdLevel`](../../../../Lib/Weil/DualPair/KernelLaws.lean/09-pairWeil_modDatum_stdLevel.md#frag-d7a990b2), [`modDatum_vacVector`](../../../../Lib/General/Algebra/LevelModulus.lean/13-modDatum_vacVector.md#frag-b781acc6), [`DescentPair.residueBlockDatum_eq_sum`](32-DescentPair.residueBlockDatum_eq_sum.md#frag-1783ae07) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

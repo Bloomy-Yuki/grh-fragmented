@@ -54,6 +54,7 @@ content_hash: 892b8e5ec538
 - [`IsThetaFunction.ratShift`](07-relIndex_map_nsmul_toAddSubgroup-and-3-more.md#frag-3648865f)
 - [`IsThetaFunction.sum_ratShift_sum_signedShift`](18-IsThetaFunction.sum_ratShift_sum_signedShift.md#frag-92e5e2db)
 - [`card_representatives_idealLattice`](17-card_representatives_idealLattice.md#frag-e12a3ace)
+- [`IsThetaFunction.sum_signedShift`](08-IsThetaFunction.sum_signedShift.md#frag-0d7f2a27)
 
 **Used by:**
 - [`Space.fourier_inversion`](20-Space.fourier_inversion.md#frag-4e634e15)
@@ -118,7 +119,7 @@ TODO(agent): one line saying what this block is.
     _ = (N : ℂ) ^ Fintype.card (InfinitePlace E × n) • F := by
         rw [(card_representatives_idealLattice hy hγ hδ hN_ne hN).1, Nat.cast_pow]
 ```
-<sub>`frag:6918a529` · L393–405 · uses [`ne_zero_of_mul_star_eq`](09-ne_zero_of_mul_star_eq-and-2-more.md#frag-33e009cd), [`entireTheta`](../../MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`signedShift`](../ThetaDictionary.lean/18-signedShift.md#frag-076a498f), [`ratShift`](../ThetaDictionary.lean/10-ratShift-and-2-more.md#frag-be75cef0), [`idealLattice`](../ThetaDictionary.lean/08-idealLattice.md#frag-0d187586), [`ratPhase`](../ThetaDictionary.lean/10-ratShift-and-2-more.md#frag-b1787524), [`mem_star_smul_idealLattice_iff`](../ThetaDictionary.lean/17-mem_star_smul_idealLattice_iff.md#frag-0b49bdf8) +4 more</sub>
+<sub>`frag:6918a529` · L393–405 · uses [`ne_zero_of_mul_star_eq`](09-ne_zero_of_mul_star_eq-and-2-more.md#frag-33e009cd), [`entireTheta`](../../MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`signedShift`](../ThetaDictionary.lean/18-signedShift.md#frag-076a498f), [`ratShift`](../ThetaDictionary.lean/10-ratShift-and-2-more.md#frag-be75cef0), [`idealLattice`](../ThetaDictionary.lean/08-idealLattice.md#frag-0d187586), [`ratPhase`](../ThetaDictionary.lean/10-ratShift-and-2-more.md#frag-b1787524), [`mem_star_smul_idealLattice_iff`](../ThetaDictionary.lean/17-mem_star_smul_idealLattice_iff.md#frag-0b49bdf8) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

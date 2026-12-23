@@ -36,9 +36,12 @@ content_hash: ca79ef849916
 **Source:** [`src/New/Spanning/Unfolding/CutoffIntegral.lean` L61–70](../../../../../../src/New/Spanning/Unfolding/CutoffIntegral.lean#L61-L70) · **File overview:** [CutoffIntegral.lean](README.md)
 
 **Depends on:**
-- [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`BesselCoord`, `G`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`besselFn`, `besselKernel`](../Setup.lean/17-besselFn-and-3-more.md#frag-74a11c68) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76) · `src/New/Spanning/Bessel/Basic.lean`
 
 **Used by:**
 - [`integral_besselKernel_eq_zero_of_not_charsAgree`](../Climbing.lean/31-integral_besselKernel_eq_zero_of_not_charsAgree.md#frag-3f378164) · `src/New/Spanning/Unfolding/Climbing.lean`
@@ -59,7 +62,7 @@ lemma continuous_besselFn (i : S.BesselCoord) :
     Continuous fun y : InfinitePlace E → 𝔰.G₁ ↦ S.besselFn side y i := by
   fun_prop [besselFn]
 ```
-<sub>`frag:45568b1f` · L61–65 · uses [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselFn`](../Setup.lean/17-besselFn-and-3-more.md#frag-74a11c68)</sub>
+<sub>`frag:45568b1f` · L61–65 · uses [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselFn`](../Setup.lean/17-besselFn-and-3-more.md#frag-74a11c68), [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -82,7 +85,7 @@ TODO(agent): one line saying what this block is.
 @[fun_prop]
 lemma continuous_besselKernel : Continuous (S.besselKernel side γ) := by fun_prop [besselKernel]
 ```
-<sub>`frag:cd3f3dc9` · L68–70 · uses [`besselKernel`](../Setup.lean/17-besselFn-and-3-more.md#frag-3b23b64f)</sub>
+<sub>`frag:cd3f3dc9` · L68–70 · uses [`besselKernel`](../Setup.lean/17-besselFn-and-3-more.md#frag-3b23b64f), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 0a404ac4cb32
 
 **Depends on:**
 - [`G₁`, `dualCols`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`continuous_eichlerVectors`, `eichlerVectors_eq_of_coe_eq`, `eichlerVectors_unipotentOf`, `coe_eq_eichlerMatrix_of_mem_besselU0`, `coe_mul_eq_eichlerMatrix` …](23-continuous_eichlerVectors-and-7-more.md#frag-cb996f97)
@@ -61,7 +62,7 @@ u e* = e* − x ω − e μ; its columns are vectors of the span X₀ of the x_i
 def eichlerVectors (u : 𝔰.G₁) : Matrix 𝔰.κ (Fin 𝔰.ϱ) ℂ :=
   -(𝔰.definiteColsᴴ * u.val.val * 𝔰.dualCols)
 ```
-<sub>`frag:98ffa8bd` · L703–706 · uses [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`dualCols`](../Basic.lean/08-G1-and-9-more.md#frag-ada6e5f7)</sub>
+<sub>`frag:98ffa8bd` · L703–706 · uses [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`dualCols`](../Basic.lean/08-G1-and-9-more.md#frag-ada6e5f7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -85,7 +86,7 @@ u e* = e* − x ω − e μ. -/
 def eichlerScalars (u : 𝔰.G₁) : Matrix (Fin 𝔰.ϱ) (Fin 𝔰.ϱ) ℂ :=
   -(𝔰.isotropicColsᴴ * u.val.val * 𝔰.dualCols)
 ```
-<sub>`frag:262e8161` · L709–712 · uses [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`dualCols`](../Basic.lean/08-G1-and-9-more.md#frag-ada6e5f7)</sub>
+<sub>`frag:262e8161` · L709–712 · uses [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`dualCols`](../Basic.lean/08-G1-and-9-more.md#frag-ada6e5f7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

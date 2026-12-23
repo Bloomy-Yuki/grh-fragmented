@@ -38,13 +38,15 @@ content_hash: ef5d80cf6496
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`HasAbsUpToNormPower`](../Moduli.lean/07-HasAbsUpToNormPower.md#frag-e4c02c0c) · `src/New/Determinant/Chain/Moduli.lean`
 - [`quotientRatio`](../Moduli.lean/18-quotientRatio.md#frag-f84d8140) · `src/New/Determinant/Chain/Moduli.lean`
 - [`HasAbsUpToNormPower.exists_norm_div_eq`](../Moduli.lean/11-HasAbsUpToNormPower.exists_norm_div_eq.md#frag-ebe75b66) · `src/New/Determinant/Chain/Moduli.lean`
 - [`prod_quotientRatio_one`, `prod_quotientRatio_nonneg`](11-isRamifiedRatio_of_mem_sigma-and-3-more.md#frag-d229f51d)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_adjoint_chain_comp_eq_smul_rallisProduct`](13-exists_adjoint_chain_comp_eq_smul_rallisProduct.md#frag-5afb3ed9)
 <!-- /frag:links -->
 
 <a id="frag-555059d1"></a>
@@ -70,7 +72,7 @@ lemma HasAbsUpToNormPower.exists_norm_div_eq_mul_prod_quotientRatio {D : Data P}
   simpa only [Finset.prod_apply] using h_modulus.exists_norm_div_eq
     (by simp [prod_quotientRatio_one]) (by simp [prod_quotientRatio_nonneg]) hc
 ```
-<sub>`frag:555059d1` · L298–310 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`HasAbsUpToNormPower`](../Moduli.lean/07-HasAbsUpToNormPower.md#frag-e4c02c0c), [`quotientRatio`](../Moduli.lean/18-quotientRatio.md#frag-f84d8140), [`HasAbsUpToNormPower.exists_norm_div_eq`](../Moduli.lean/11-HasAbsUpToNormPower.exists_norm_div_eq.md#frag-ebe75b66), [`prod_quotientRatio_one`](11-isRamifiedRatio_of_mem_sigma-and-3-more.md#frag-d229f51d), [`prod_quotientRatio_nonneg`](11-isRamifiedRatio_of_mem_sigma-and-3-more.md#frag-59cd1e01)</sub>
+<sub>`frag:555059d1` · L298–310 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`HasAbsUpToNormPower`](../Moduli.lean/07-HasAbsUpToNormPower.md#frag-e4c02c0c), [`quotientRatio`](../Moduli.lean/18-quotientRatio.md#frag-f84d8140), [`HasAbsUpToNormPower.exists_norm_div_eq`](../Moduli.lean/11-HasAbsUpToNormPower.exists_norm_div_eq.md#frag-ebe75b66), [`prod_quotientRatio_one`](11-isRamifiedRatio_of_mem_sigma-and-3-more.md#frag-d229f51d), [`prod_quotientRatio_nonneg`](11-isRamifiedRatio_of_mem_sigma-and-3-more.md#frag-59cd1e01)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

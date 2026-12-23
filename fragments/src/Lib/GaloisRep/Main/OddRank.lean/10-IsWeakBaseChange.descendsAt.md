@@ -38,22 +38,29 @@ content_hash: e15242943719
 **Depends on:**
 - [`IsWeakBaseChange`](../../BaseChange/PrimeDegreeTransfer.lean/02-IsWeakBaseChange.md#frag-e273af60) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`QZChar.ideleChar`](../../../ClassField/Grunwald.lean/06-QZChar.symmetrise-and-1-more.md#frag-0871e535) · `src/Lib/ClassField/Grunwald.lean`
-- [`Attached`](../AttachedRepresentations.lean/02-Attached.md#frag-75db6800) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
-- [`IsEigenform`](../Defs.lean/02-Weight-and-5-more.md#frag-7013507b) · `src/Lib/GaloisRep/Main/Defs.lean`
-- [`_root_.New.GalRep`](../LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
-- [`ClosurePlace`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`GaloisRep.DescendsAt`](05-GaloisRep.DescendsAt.md#frag-c48bbef0)
+- [`QZChar`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`Ω`, `ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`QZChar.stepField`](../../../ClassField/Grunwald.lean/09-QZChar.stepField.md#frag-02e94216) · `src/Lib/ClassField/Grunwald.lean`
+- [`Attached`](../AttachedRepresentations.lean/02-Attached.md#frag-75db6800) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
+- [`_root_.New.GalRep`](../LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`IsEigenform`](../Defs.lean/02-Weight-and-5-more.md#frag-7013507b) · `src/Lib/GaloisRep/Main/Defs.lean`
+- [`GaloisRep.DescendsAt`](05-GaloisRep.DescendsAt.md#frag-c48bbef0)
 - [`isOpenEmbedding_galois_restrict`](../../../ClassField/Places/ProfiniteGalois.lean/13-isOpenEmbedding_galois_restrict.md#frag-d31c70dd) · `src/Lib/ClassField/Places/ProfiniteGalois.lean`
 - [`QZChar.stepKerInclusion`](04-QZChar.stepKerInclusion.md#frag-63f226a6)
 - [`QZChar.stepKer`](02-QZChar.stepKer.md#frag-7fdfcf97)
 - [`IsWeakBaseChange.attached_comp_stepKerInclusion`](09-IsWeakBaseChange.attached_comp_stepKerInclusion.md#frag-f9f04315)
+- [`GaloisRep.Attached.trace_eq`](../AttachedRepresentations.lean/14-GaloisRep.Attached.trace_eq.md#frag-bdd2894a) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 - [`QZChar.isOpen_stepKer`](03-QZChar.isOpen_stepKer-and-1-more.md#frag-7bf0412b)
 - [`New.GaloisRep.local_clauses_of_retract`](../LocalConditions.lean/24-New.GaloisRep.local_clauses_of_retract.md#frag-847cc4aa) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`jumps`](../Defs.lean/03-jumps.md#frag-8d232b8e) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`CMTypeOver`](../../BaseChange/CommutingHeckeFamilies.lean/03-CMTypeOver.md#frag-3c216c64) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
+- [`IsTraceNondeg.hasSemiprimeSpan`](../../Pseudocharacter/SemisimpleRepresentations.lean/16-IsTraceNondeg.hasSemiprimeSpan.md#frag-fbba72ab) · `src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`
 
 **Used by:**
+- [`GaloisRep.Attached.local_global_of_eigencharacter_of_pos`](../../LocalGlobal/IwahoriCompatibility.lean/13-GaloisRep.Attached.local_global_of_eigencharacter_of_pos.md#frag-145e1124) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one`](../../LocalGlobal/LabelCompatibility.lean/14-New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one.md#frag-f82f84b6) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 - [`IsWeakBaseChange.isCompatibleAt_of_attached`](11-IsWeakBaseChange.isCompatibleAt_of_attached.md#frag-c326a983)
 <!-- /frag:links -->
 
@@ -77,7 +84,7 @@ lemma IsWeakBaseChange.descendsAt (hs : IsWeakBaseChange (ideleChar χ) S f f')
     (hr : Attached P r) (A : ClosurePlace) :
     DescendsAt χ r' r A := by
 ```
-<sub>`frag:3c4acab1` · L206–215 · uses [`IsWeakBaseChange`](../../BaseChange/PrimeDegreeTransfer.lean/02-IsWeakBaseChange.md#frag-e273af60), [`QZChar.ideleChar`](../../../ClassField/Grunwald.lean/06-QZChar.symmetrise-and-1-more.md#frag-0871e535), [`Attached`](../AttachedRepresentations.lean/02-Attached.md#frag-75db6800), [`IsEigenform`](../Defs.lean/02-Weight-and-5-more.md#frag-7013507b), [`_root_.New.GalRep`](../LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`GaloisRep.DescendsAt`](05-GaloisRep.DescendsAt.md#frag-c48bbef0)</sub>
+<sub>`frag:3c4acab1` · L206–215 · uses [`IsWeakBaseChange`](../../BaseChange/PrimeDegreeTransfer.lean/02-IsWeakBaseChange.md#frag-e273af60), [`QZChar.ideleChar`](../../../ClassField/Grunwald.lean/06-QZChar.symmetrise-and-1-more.md#frag-0871e535), [`QZChar`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`QZChar.stepField`](../../../ClassField/Grunwald.lean/09-QZChar.stepField.md#frag-02e94216), [`Attached`](../AttachedRepresentations.lean/02-Attached.md#frag-75db6800) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +135,7 @@ TODO(agent): one line saying what this block is.
     rfl
   rwa [h_baseChange] at hm
 ```
-<sub>`frag:768a6322` · L217–247 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QZChar.stepField`](../../../ClassField/Grunwald.lean/09-QZChar.stepField.md#frag-02e94216), [`isOpenEmbedding_galois_restrict`](../../../ClassField/Places/ProfiniteGalois.lean/13-isOpenEmbedding_galois_restrict.md#frag-d31c70dd), [`Attached`](../AttachedRepresentations.lean/02-Attached.md#frag-75db6800), [`QZChar.stepKerInclusion`](04-QZChar.stepKerInclusion.md#frag-63f226a6), [`QZChar.stepKer`](02-QZChar.stepKer.md#frag-7fdfcf97), [`IsWeakBaseChange.attached_comp_stepKerInclusion`](09-IsWeakBaseChange.attached_comp_stepKerInclusion.md#frag-f9f04315), [`QZChar.isOpen_stepKer`](03-QZChar.isOpen_stepKer-and-1-more.md#frag-7bf0412b) +3 more</sub>
+<sub>`frag:768a6322` · L217–247 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QZChar.stepField`](../../../ClassField/Grunwald.lean/09-QZChar.stepField.md#frag-02e94216), [`QZChar`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`isOpenEmbedding_galois_restrict`](../../../ClassField/Places/ProfiniteGalois.lean/13-isOpenEmbedding_galois_restrict.md#frag-d31c70dd), [`Attached`](../AttachedRepresentations.lean/02-Attached.md#frag-75db6800), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`_root_.New.GalRep`](../LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`QZChar.stepKerInclusion`](04-QZChar.stepKerInclusion.md#frag-63f226a6) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

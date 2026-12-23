@@ -38,6 +38,7 @@ content_hash: 64f6478f82ff
 **Depends on:**
 - [`thickeningOver`](26-thickeningOver.md#frag-efd750b9)
 - [`genericOver`](25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6)
+- [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`CommAlg.homOfRingHom`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-28d0a24e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`thickeningProj`](09-Thickening-and-2-more.md#frag-0d098326)
 - [`thickeningProj_uniqueLift`](15-thickeningProj_uniqueLift-and-1-more.md#frag-7856b331)
@@ -91,7 +92,7 @@ def proj : thickeningOver (k := k) ⟶ genericOver where
     ext x
     exact thickeningProj_mapThickening f x
 ```
-<sub>`frag:c87a9873` · L404–415 · uses [`thickeningOver`](26-thickeningOver.md#frag-efd750b9), [`genericOver`](25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6), [`CommAlg.homOfRingHom`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-28d0a24e), [`thickeningProj`](09-Thickening-and-2-more.md#frag-0d098326), [`thickeningProj_uniqueLift`](15-thickeningProj_uniqueLift-and-1-more.md#frag-7856b331), [`thickeningProj_mapThickening`](19-thickeningProj_mapThickening.md#frag-67ba5cb5)</sub>
+<sub>`frag:c87a9873` · L404–415 · uses [`thickeningOver`](26-thickeningOver.md#frag-efd750b9), [`genericOver`](25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`CommAlg.homOfRingHom`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-28d0a24e), [`thickeningProj`](09-Thickening-and-2-more.md#frag-0d098326), [`thickeningProj_uniqueLift`](15-thickeningProj_uniqueLift-and-1-more.md#frag-7856b331), [`thickeningProj_mapThickening`](19-thickeningProj_mapThickening.md#frag-67ba5cb5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +120,7 @@ def mulMu : genericOver c →+ thickeningOver c :=
       -- `μ` and `b` both lie in the kernel of `thickeningProj`, whose square is zero.
       exact (sq _).ge.trans_eq c.ker_thickeningProj_sq (mul_mem_mul c.thetaGeneric_mu hb)⟩
 ```
-<sub>`frag:47675fff` · L418–425 · uses [`genericOver`](25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6), [`thickeningOver`](26-thickeningOver.md#frag-efd750b9), [`thickeningProj`](09-Thickening-and-2-more.md#frag-0d098326), [`thickeningProj_surjective_and_ker_thetaGeneric`](12-thickeningProj_surjective_and_ker_thetaGeneric-and-1-more.md#frag-b01802df), [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`mu`](../../../PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9), [`ker_thickeningProj_sq`](12-thickeningProj_surjective_and_ker_thetaGeneric-and-1-more.md#frag-2d45f10d), [`thetaGeneric_mu`](08-thetaGeneric_mu.md#frag-c3b3791f)</sub>
+<sub>`frag:47675fff` · L418–425 · uses [`genericOver`](25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`thickeningOver`](26-thickeningOver.md#frag-efd750b9), [`thickeningProj`](09-Thickening-and-2-more.md#frag-0d098326), [`thickeningProj_surjective_and_ker_thetaGeneric`](12-thickeningProj_surjective_and_ker_thetaGeneric-and-1-more.md#frag-b01802df), [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`mu`](../../../PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9), [`ker_thickeningProj_sq`](12-thickeningProj_surjective_and_ker_thetaGeneric-and-1-more.md#frag-2d45f10d) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

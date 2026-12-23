@@ -37,9 +37,9 @@ content_hash: 76d43b7a44c3
 **Source:** [`src/Lib/Cohomology/Etale/ProperFunctors.lean` L381–404](../../../../../../src/Lib/Cohomology/Etale/ProperFunctors.lean#L381-L404) · **File overview:** [ProperFunctors.lean](README.md)
 
 **Depends on:**
+- [`PointFunctor`, `locConstCoeff`, `testIncl`, `TestCohomology.map`, `mapOnTests`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsZeroLocusFamily`](11-IsZeroLocusFamily.md#frag-96df41e5)
 - [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`locConstCoeff`, `testIncl`, `PointFunctor`, `TestCohomology.map`, `mapOnTests`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`antitone_preimage`, `mem_sup_iff`](12-mem_bot-and-3-more.md#frag-64d32e28)
 - [`TestCohomology.mayer_vietoris_bijective`](06-TestCohomology.mayer_vietoris_bijective.md#frag-083826eb)
 - [`of_preimage_le`](../DenseSubfunctors.lean/08-mono-and-1-more.md#frag-f106eeb4) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
@@ -72,7 +72,7 @@ private lemma bijective_prod_map_sup_span_of_isCohomDense {U : Ideal R → Subfu
         (TestCohomology.map Λ
           (homOfLe (hU.antitone_preimage p (le_sup_left : a ≤ a ⊔ span {1 - e}))) n)) := by
 ```
-<sub>`frag:dc50a7de` · L381–393 · uses [`IsZeroLocusFamily`](11-IsZeroLocusFamily.md#frag-96df41e5), [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`TestCohomology.map`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-090b4823), [`antitone_preimage`](12-mem_bot-and-3-more.md#frag-64d32e28)</sub>
+<sub>`frag:dc50a7de` · L381–393 · uses [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`IsZeroLocusFamily`](11-IsZeroLocusFamily.md#frag-96df41e5), [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`TestCohomology.map`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-090b4823), [`antitone_preimage`](12-mem_bot-and-3-more.md#frag-64d32e28)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

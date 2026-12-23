@@ -38,10 +38,14 @@ content_hash: ee665ef32a45
 
 **Depends on:**
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`heckeValueProd`](../../ComparisonOperator/ThreeExchanges.lean/05-heckeValueProd.md#frag-e3832ce5) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`CriticalPair.IsMainPair`](../../../Determinant/Twist/FitTwists.lean/04-CriticalPair.IsMainPair.md#frag-fbcc8af4) · `src/New/Determinant/Twist/FitTwists.lean`
+- [`CriticalPair.IsRamified`, `CriticalPair.ratio`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-5b128f09) · `src/New/Determinant/Twist/FitTwists.lean`
 - [`signPoint`, `mainPairPoint`](../../ComparisonOperator/ThreeExchanges.lean/02-signPoint-and-1-more.md#frag-f71f1af4) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`exchangePair`](../../ComparisonOperator/ThreeExchanges.lean/04-exchangePair.md#frag-0a7d3e1b) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`isMainPair_lowerPoint_exchangePair_none`](21-isMainPair_lowerPoint_exchangePair_none.md#frag-76e478f3)
@@ -49,6 +53,7 @@ content_hash: ee665ef32a45
 - [`k_even`](../../../Reduction/Data/Magnitudes.lean/31-hundred_mul_m_le_k-and-3-more.md#frag-c4b74349) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`m_even`](../../../Reduction/Data/Magnitudes.lean/06-dvd_levelPrime_sub_one-and-2-more.md#frag-1bdd1401) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`heckeValueProd_eq_mul_prod_ratio_sq`](23-heckeValueProd_eq_mul_prod_ratio_sq.md#frag-a8cd68c4)
+- [`CriticalPair.lowerPoint`](../TwistedRatio.lean/18-CriticalPair.lowerPoint.md#frag-30c349aa) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
 
 **Used by:**
 - [`heightLe_inv_heckeValueProd_div`](25-heightLe_inv_heckeValueProd_div.md#frag-a5da97d2)
@@ -80,7 +85,7 @@ lemma exists_heckeValueProd_eq_mul_prod_ratio (j : D.LiftIndex) :
       ∀ ϑ : D.Twist, heckeValueProd j ϑ = ϑ.normQ ^ e *
         ((∏ a ∈ A, (p a).ratio ϑ) * ∏ b ∈ B, (q b).ratio ϑ (s b)) ^ 2 * heckeValueProd j 1 := by
 ```
-<sub>`frag:6b1cc860` · L1062–1077 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`heckeValueProd`](../../ComparisonOperator/ThreeExchanges.lean/05-heckeValueProd.md#frag-e3832ce5)</sub>
+<sub>`frag:6b1cc860` · L1062–1077 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`heckeValueProd`](../../ComparisonOperator/ThreeExchanges.lean/05-heckeValueProd.md#frag-e3832ce5), [`CriticalPair.IsMainPair`](../../../Determinant/Twist/FitTwists.lean/04-CriticalPair.IsMainPair.md#frag-fbcc8af4) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +127,7 @@ TODO(agent): one line saying what this block is.
       Option.getD, ← prod_Ioc_consecutive _ zero_le le_self_add]
     ring
 ```
-<sub>`frag:16a787c3` · L1079–1100 · uses [`signPoint`](../../ComparisonOperator/ThreeExchanges.lean/02-signPoint-and-1-more.md#frag-f71f1af4), [`exchangePair`](../../ComparisonOperator/ThreeExchanges.lean/04-exchangePair.md#frag-0a7d3e1b), [`mainPairPoint`](../../ComparisonOperator/ThreeExchanges.lean/02-signPoint-and-1-more.md#frag-55f1c652), [`isMainPair_lowerPoint_exchangePair_none`](21-isMainPair_lowerPoint_exchangePair_none.md#frag-76e478f3), [`isRamified_lowerPoint_exchangePair`](22-isRamified_lowerPoint_exchangePair.md#frag-9a6e7cf1), [`k_even`](../../../Reduction/Data/Magnitudes.lean/31-hundred_mul_m_le_k-and-3-more.md#frag-c4b74349), [`m_even`](../../../Reduction/Data/Magnitudes.lean/06-dvd_levelPrime_sub_one-and-2-more.md#frag-1bdd1401), [`heckeValueProd_eq_mul_prod_ratio_sq`](23-heckeValueProd_eq_mul_prod_ratio_sq.md#frag-a8cd68c4)</sub>
+<sub>`frag:16a787c3` · L1079–1100 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`signPoint`](../../ComparisonOperator/ThreeExchanges.lean/02-signPoint-and-1-more.md#frag-f71f1af4), [`exchangePair`](../../ComparisonOperator/ThreeExchanges.lean/04-exchangePair.md#frag-0a7d3e1b), [`mainPairPoint`](../../ComparisonOperator/ThreeExchanges.lean/02-signPoint-and-1-more.md#frag-55f1c652), [`isMainPair_lowerPoint_exchangePair_none`](21-isMainPair_lowerPoint_exchangePair_none.md#frag-76e478f3), [`isRamified_lowerPoint_exchangePair`](22-isRamified_lowerPoint_exchangePair.md#frag-9a6e7cf1), [`k_even`](../../../Reduction/Data/Magnitudes.lean/31-hundred_mul_m_le_k-and-3-more.md#frag-c4b74349) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

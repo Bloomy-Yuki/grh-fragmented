@@ -46,7 +46,9 @@ content_hash: b86e6cfa2e11
 
 **Used by:**
 - [`weightMinors_conjTranspose_mul_mul_borel`](../../Character/OpenOrbitIntegral.lean/13-weightMinors_conjTranspose_mul_mul_borel.md#frag-def8a674) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
+- [`splittingIntegrand_mul_borel`](../../FlenstedJensen/CasimirEigenfunction.lean/12-splittingIntegrand_mul_borel.md#frag-f72fda2b) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`New.integral_circle_weightMinors_div`](../../FlenstedJensen/PsiKTypes.lean/14-New.integral_circle_weightMinors_div.md#frag-66cedfdd) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`isHolOfWeight_weightMinors`](../HighestVectorExtension.lean/14-isHolOfWeight_weightMinors.md#frag-11a30207) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
 - [`eventually_exists_isCircleFactorization`](../HighestVectorExtension.lean/27-eventually_exists_isCircleFactorization.md#frag-08100cdb) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
 - [`IsKDominant.weightMinors_oppBorel_mul`](18-IsKDominant.weightMinors_oppBorel_mul.md#frag-63eddbb3)
 - [`IsKDominant.weightMinors_mul_mul_of_isBorelMatrix`](../ModelFunction.lean/17-IsKDominant.weightMinors_mul_mul_of_isBorelMatrix.md#frag-d4ec49a5) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`

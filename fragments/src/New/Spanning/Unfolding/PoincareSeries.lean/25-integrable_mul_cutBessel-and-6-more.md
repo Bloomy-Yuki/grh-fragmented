@@ -44,8 +44,17 @@ content_hash: c45bcd15d196
 
 **Depends on:**
 - [`GInf`, `G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsForm`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`cutBessel`](16-cutBessel.md#frag-0d25475c)
+- [`Fits`](02-Fits.md#frag-0d753256)
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Classes`, `BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`IsForm.isBoundedMeasurable`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/11-IsForm.isBoundedMeasurable-and-1-more.md#frag-82d79ee3) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`integrable_cutBessel`](23-integrable_cutBessel.md#frag-ecad7fce)
 - [`Γ`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -55,7 +64,6 @@ content_hash: c45bcd15d196
 - [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`poincareSeries`](19-poincareSeries.md#frag-f7338c9d)
-- [`Classes`, `BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
 - [`integral_mul_poincareSeries_eq_sum_classes`](34-integral_mul_poincareSeries_eq_sum_classes.md#frag-f1799a64)
@@ -77,7 +85,7 @@ theorem integrable_mul_cutBessel {e : GInf E ε → ℂ} {y : New.G E ε → ℂ
   simpa only [mul_comm, id] using
     hy.isBoundedMeasurable.integrable_mul_comp (X.integrable_cutBessel a) id
 ```
-<sub>`frag:2c65e793` · L444–449 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsForm`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`cutBessel`](16-cutBessel.md#frag-0d25475c), [`IsForm.isBoundedMeasurable`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/11-IsForm.isBoundedMeasurable-and-1-more.md#frag-82d79ee3), [`integrable_cutBessel`](23-integrable_cutBessel.md#frag-ecad7fce)</sub>
+<sub>`frag:2c65e793` · L444–449 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsForm`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`cutBessel`](16-cutBessel.md#frag-0d25475c), [`Fits`](02-Fits.md#frag-0d753256) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +112,7 @@ theorem integrable_mul_tsum_cutBessel {e : GInf E ε → ℂ} {y : New.G E ε �
   simpa only [mul_tsum_cutBessel a _ hy_inv] using
     integrable_quotMeasure_tsum V.Γ (integrable_mul_cutBessel a hy)
 ```
-<sub>`frag:a443ef45` · L452–458 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsForm`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`Γ`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`cutBessel`](16-cutBessel.md#frag-0d25475c), [`mul_tsum_cutBessel`](24-mul_tsum_cutBessel.md#frag-bcf16f33), [`integrable_quotMeasure_tsum`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/23-integrable_quotMeasure_tsum.md#frag-7ad5ba6f), [`integrable_mul_cutBessel`](#frag-2c65e793)</sub>
+<sub>`frag:a443ef45` · L452–458 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsForm`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Γ`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`cutBessel`](16-cutBessel.md#frag-0d25475c) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -133,7 +141,7 @@ theorem integral_mul_tsum_cutBessel {e : GInf E ε → ℂ} {y : New.G E ε → 
   simpa only [mul_tsum_cutBessel a _ hy_inv] using
     integral_quotMeasure_tsum_eq V.Γ (integrable_mul_cutBessel a hy)
 ```
-<sub>`frag:5d20792d` · L461–469 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsForm`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`Γ`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`cutBessel`](16-cutBessel.md#frag-0d25475c), [`mul_tsum_cutBessel`](24-mul_tsum_cutBessel.md#frag-bcf16f33), [`integral_quotMeasure_tsum_eq`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/24-integral_quotMeasure_tsum_eq.md#frag-6b346ee6), [`integrable_mul_cutBessel`](#frag-2c65e793)</sub>
+<sub>`frag:5d20792d` · L461–469 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsForm`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Γ`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`cutBessel`](16-cutBessel.md#frag-0d25475c) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -159,7 +167,7 @@ private theorem mul_poincareSeries_eq_sum (y : New.G E ε → ℂ) :
       ∑ a : S.Classes × S.BesselCoord, φ a * (y g * ∑' γ : V.Γ, X.cutBessel a (γ * g)) := by
   simp only [poincareSeries, Finset.mul_sum, mul_left_comm]
 ```
-<sub>`frag:bcda9e1f` · L472–477 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`poincareSeries`](19-poincareSeries.md#frag-f7338c9d), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`Γ`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`cutBessel`](16-cutBessel.md#frag-0d25475c)</sub>
+<sub>`frag:bcda9e1f` · L472–477 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`poincareSeries`](19-poincareSeries.md#frag-f7338c9d), [`Fits`](02-Fits.md#frag-0d753256) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -185,7 +193,7 @@ theorem integrable_mul_poincareSeries {e : GInf E ε → ℂ} {y : New.G E ε �
   simp only [mul_poincareSeries_eq_sum]
   exact integrable_finsetSum _ fun a _ ↦ (integrable_mul_tsum_cutBessel a hy).const_mul (φ a)
 ```
-<sub>`frag:297b6bd6` · L480–485 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsForm`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`poincareSeries`](19-poincareSeries.md#frag-f7338c9d), [`Γ`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`mul_poincareSeries_eq_sum`](#frag-bcda9e1f), [`integrable_mul_tsum_cutBessel`](#frag-a443ef45)</sub>
+<sub>`frag:297b6bd6` · L480–485 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsForm`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`poincareSeries`](19-poincareSeries.md#frag-f7338c9d), [`Fits`](02-Fits.md#frag-0d753256) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -214,7 +222,7 @@ theorem integral_mul_poincareSeries {e : GInf E ε → ℂ} {y : New.G E ε → 
   rw [integral_finsetSum _ fun a _ ↦ (integrable_mul_tsum_cutBessel a hy).const_mul (φ a)]
   simp only [integral_const_mul, integral_mul_tsum_cutBessel _ hy]
 ```
-<sub>`frag:c8bd5db0` · L488–496 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsForm`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`poincareSeries`](19-poincareSeries.md#frag-f7338c9d), [`Γ`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`cutBessel`](16-cutBessel.md#frag-0d25475c) +3 more</sub>
+<sub>`frag:c8bd5db0` · L488–496 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsForm`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`poincareSeries`](19-poincareSeries.md#frag-f7338c9d), [`Fits`](02-Fits.md#frag-0d753256) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -245,7 +253,7 @@ theorem integrable_and_integral_mul_poincareSeries {e : GInf E ε → ℂ} {y : 
       ∑ a : S.Classes × S.BesselCoord, φ a * ∫ g : New.G E ε, y g * X.cutBessel a g :=
   ⟨integrable_mul_poincareSeries φ hy, integral_mul_poincareSeries φ hy⟩
 ```
-<sub>`frag:0013b38c` · L499–509 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsForm`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`poincareSeries`](19-poincareSeries.md#frag-f7338c9d), [`Γ`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`cutBessel`](16-cutBessel.md#frag-0d25475c) +2 more</sub>
+<sub>`frag:0013b38c` · L499–509 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsForm`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`poincareSeries`](19-poincareSeries.md#frag-f7338c9d), [`Fits`](02-Fits.md#frag-0d753256) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

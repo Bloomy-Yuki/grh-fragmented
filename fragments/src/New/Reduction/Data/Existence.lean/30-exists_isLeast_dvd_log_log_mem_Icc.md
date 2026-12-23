@@ -40,6 +40,7 @@ $$\log b\in[W^6,W^6+1].$$
 
 **Depends on:**
 - [`Parameters.IsLargeScale`](27-Parameters.IsLargeScale.md#frag-07088e63)
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`q₁`](../FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`q₁_mul_d_le`, `one_le`](29-one_le-and-5-more.md#frag-0d8b3143)
 - [`exists_isLeast_dvd_log_log_mem_Icc`](21-exists_isLeast_dvd_log_log_mem_Icc.md#frag-b7a3ee00)
@@ -76,7 +77,7 @@ lemma exists_isLeast_dvd_log_log_mem_Icc (h_scale : P.IsLargeScale n y W) (hs : 
 
 end Parameters.IsLargeScale
 ```
-<sub>`frag:e592cbca` · L766–782 · uses [`Parameters.IsLargeScale`](27-Parameters.IsLargeScale.md#frag-07088e63), [`q₁`](../FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`q₁_mul_d_le`](29-one_le-and-5-more.md#frag-0d8b3143), [`exists_isLeast_dvd_log_log_mem_Icc`](21-exists_isLeast_dvd_log_log_mem_Icc.md#frag-b7a3ee00), [`one_le`](29-one_le-and-5-more.md#frag-fbda21f4)</sub>
+<sub>`frag:e592cbca` · L766–782 · uses [`Parameters.IsLargeScale`](27-Parameters.IsLargeScale.md#frag-07088e63), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`q₁_mul_d_le`](29-one_le-and-5-more.md#frag-0d8b3143), [`exists_isLeast_dvd_log_log_mem_Icc`](21-exists_isLeast_dvd_log_log_mem_Icc.md#frag-b7a3ee00), [`one_le`](29-one_le-and-5-more.md#frag-fbda21f4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

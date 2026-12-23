@@ -40,6 +40,7 @@ content_hash: bee5c5813639
 - [`IsAppellHumbert`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zero`](../../../Shimura/ComplexTheta/DimensionFormula.lean/26-New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zer.md#frag-b24b7613) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`IsAppellHumbert.thetaSpace_two_eq_span_pair`](19-IsAppellHumbert.thetaSpace_two_eq_span_pair.md#frag-e8836747)
+- [`RealComplexForm.thetaSpace`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/06-RealComplexForm.thetaSpace.md#frag-3e28dbfa) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
 - [`IsAppellHumbert.theta_eq_zero_iff_mem_lattice`](21-IsAppellHumbert.theta_eq_zero_iff_mem_lattice.md#frag-4c3caac5)
@@ -66,7 +67,7 @@ lemma IsAppellHumbert.weierstrassPMulSq_ne_zero [h : IsAppellHumbert L.hermitian
   obtain ⟨a, b, rfl⟩ := mem_span_pair.1 ((thetaSpace_two_eq_span_pair hf hf_ne hf_zero).le hg)
   exact fun h_zero ↦ hg_ne (by simp [h_zero, hz])
 ```
-<sub>`frag:4742c48b` · L395–404 · uses [`IsAppellHumbert`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zero`](../../../Shimura/ComplexTheta/DimensionFormula.lean/26-New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zer.md#frag-b24b7613), [`IsAppellHumbert.thetaSpace_two_eq_span_pair`](19-IsAppellHumbert.thetaSpace_two_eq_span_pair.md#frag-e8836747)</sub>
+<sub>`frag:4742c48b` · L395–404 · uses [`IsAppellHumbert`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zero`](../../../Shimura/ComplexTheta/DimensionFormula.lean/26-New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zer.md#frag-b24b7613), [`IsAppellHumbert.thetaSpace_two_eq_span_pair`](19-IsAppellHumbert.thetaSpace_two_eq_span_pair.md#frag-e8836747), [`RealComplexForm.thetaSpace`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/06-RealComplexForm.thetaSpace.md#frag-3e28dbfa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

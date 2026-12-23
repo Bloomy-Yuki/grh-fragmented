@@ -43,6 +43,7 @@ content_hash: 2d5ab22c898b
 - [`New.U.inl`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/19-New.U.inl.md#frag-9d7727ef) · `src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`
 - [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`New.Exchange.translatedCoeff`, `New.Exchange.sliceConst`](05-New.Exchange.translatedCoeff-and-1-more.md#frag-7cf499ab)
+- [`HasLargeGap`, `dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`conj`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`integral_decay_le`](../../../../Lib/DiscreteSeries/Haar/TotalMass.lean/20-integral_decay_le.md#frag-e807d2fe) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
 - [`New.DiscreteSeries.isProperMap_inl`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/21-New.DiscreteSeries.isProperMap_inl.md#frag-9b34128f) · `src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`
@@ -83,7 +84,7 @@ lemma New.Exchange.integrable_translatedCoeff_and_integral_norm_le {E : Type*} {
     Integrable (fun r : GInf E s ↦ translatedCoeff l α ω (g * inl s 1 ∘ r)) ∧
     ∫ r : GInf E s, ‖translatedCoeff l α ω (g * inl s 1 ∘ r)‖ ≤ sliceConst A α ω * t⁻¹ ^ A := by
 ```
-<sub>`frag:025434bc` · L243–261 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`New.U.inl`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/19-New.U.inl.md#frag-9d7727ef), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`New.Exchange.translatedCoeff`](05-New.Exchange.translatedCoeff-and-1-more.md#frag-7cf499ab), [`New.Exchange.sliceConst`](05-New.Exchange.translatedCoeff-and-1-more.md#frag-a3ae7f5a)</sub>
+<sub>`frag:025434bc` · L243–261 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`New.U.inl`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/19-New.U.inl.md#frag-9d7727ef), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`New.Exchange.translatedCoeff`](05-New.Exchange.translatedCoeff-and-1-more.md#frag-7cf499ab), [`New.Exchange.sliceConst`](05-New.Exchange.translatedCoeff-and-1-more.md#frag-a3ae7f5a), [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -138,7 +139,7 @@ TODO(agent): one line saying what this block is.
 
 end RealSlices
 ```
-<sub>`frag:9d68b319` · L263–297 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`conj`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72), [`New.U.inl`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/19-New.U.inl.md#frag-9d7727ef), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`integral_decay_le`](../../../../Lib/DiscreteSeries/Haar/TotalMass.lean/20-integral_decay_le.md#frag-e807d2fe), [`New.DiscreteSeries.isProperMap_inl`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/21-New.DiscreteSeries.isProperMap_inl.md#frag-9b34128f), [`U.norm_inv`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/19-U.norm_inv.md#frag-325a1472), [`New.Exchange.norm_dsCoeff_translate_le`](06-New.Exchange.norm_dsCoeff_translate_le.md#frag-f8a15cbf)</sub>
+<sub>`frag:9d68b319` · L263–297 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`conj`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72), [`New.U.inl`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/19-New.U.inl.md#frag-9d7727ef), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`integral_decay_le`](../../../../Lib/DiscreteSeries/Haar/TotalMass.lean/20-integral_decay_le.md#frag-e807d2fe), [`New.DiscreteSeries.isProperMap_inl`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/21-New.DiscreteSeries.isProperMap_inl.md#frag-9b34128f), [`U.norm_inv`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/19-U.norm_inv.md#frag-325a1472), [`New.Exchange.norm_dsCoeff_translate_le`](06-New.Exchange.norm_dsCoeff_translate_le.md#frag-f8a15cbf) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

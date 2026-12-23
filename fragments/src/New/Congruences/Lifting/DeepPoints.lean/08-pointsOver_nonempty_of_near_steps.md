@@ -38,6 +38,10 @@ content_hash: a983a33091cc
 
 **Depends on:**
 - [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`KummerChart.IsUnramified`, `KummerChart.differentBound`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`NoMultipleNear`](../SidePoints.lean/04-NoMultipleNear.md#frag-e15c0308) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`pointsOver`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-c719f4fb) · `src/New/Congruences/Lifting/SidePoints.lean`
@@ -82,7 +86,7 @@ lemma pointsOver_nonempty_of_near_steps {κ : ℕ} {i : k.Letter} {c : S.paramLa
   rw [h_free, mul_zero, add_zero] at hy
   exact ⟨y, mem_pointsOver_of_exponent_le hy h_exponent⟩
 ```
-<sub>`frag:cae7e9af` · L224–241 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895), [`NoMultipleNear`](../SidePoints.lean/04-NoMultipleNear.md#frag-e15c0308), [`pointsOver`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-c719f4fb), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705), [`twoWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-1890969d), [`improvedOrders`](../ExponentLattices.lean/54-improvedOrders.md#frag-b63afd70), [`KummerChart.differentBound`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-2cc6cf63) +2 more</sub>
+<sub>`frag:cae7e9af` · L224–241 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895), [`NoMultipleNear`](../SidePoints.lean/04-NoMultipleNear.md#frag-e15c0308), [`pointsOver`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-c719f4fb) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

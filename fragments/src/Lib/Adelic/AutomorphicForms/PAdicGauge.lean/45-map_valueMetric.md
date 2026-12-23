@@ -38,6 +38,9 @@ content_hash: 69221a83f891
 
 **Depends on:**
 - [`valueMetric`, `ValueIndex`](44-ValueIndex-and-2-more.md#frag-528fdc65)
+- [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1)
+- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51)
 - [`weylGramOver`](../../../GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-d5fe0dc8) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
@@ -62,7 +65,7 @@ lemma map_valueMetric :
   ext i k
   simp [valueMetric, one_apply, apply_ite (Rat.cast : ℚ → ℂ)]
 ```
-<sub>`frag:8e508cc8` · L850–856 · uses [`valueMetric`](44-ValueIndex-and-2-more.md#frag-528fdc65), [`ValueIndex`](44-ValueIndex-and-2-more.md#frag-de4a1d3a), [`weylGramOver`](../../../GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-d5fe0dc8)</sub>
+<sub>`frag:8e508cc8` · L850–856 · uses [`valueMetric`](44-ValueIndex-and-2-more.md#frag-528fdc65), [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`ValueIndex`](44-ValueIndex-and-2-more.md#frag-de4a1d3a), [`weylGramOver`](../../../GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-d5fe0dc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 257dbe40b85c
 
 **Depends on:**
 - [`IsConjApart`, `stdLevel.reduceFamily`](18-IsConjApart-and-2-more.md#frag-1779e506)
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localIntGL`](../Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ofSplitPlace`](../Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`reduceGL`](04-reduceGL.md#frag-c9a9dd7f)
@@ -76,7 +77,7 @@ lemma reduceFamily_ofSplitPlace [Finite ι] [IsConjApart w] [DecidableEq ι] (i 
   exact reduceAt_eq_one_of_atPlace
     (atPlace_ofSplitPlace_of_ne _ _ (IsConjApart.injective.ne hj) (IsConjApart.star_ne j i))
 ```
-<sub>`frag:e979c911` · L352–363 · uses [`IsConjApart`](18-IsConjApart-and-2-more.md#frag-1779e506), [`localIntGL`](../Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`stdLevel.reduceFamily`](18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`ofSplitPlace`](../Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`reduceGL`](04-reduceGL.md#frag-c9a9dd7f), [`stdLevel.reduceAt_eq_of_atPlace`](16-stdLevel.reduceAt_eq_of_atPlace.md#frag-1284afdb), [`atPlace_ofSplitPlace`](../Defs.lean/18-atPlace_ofSplitPlace.md#frag-f97cb341), [`stdLevel.reduceAt_eq_one_of_atPlace`](17-stdLevel.reduceAt_eq_one_of_atPlace.md#frag-c00d23e8) +1 more</sub>
+<sub>`frag:e979c911` · L352–363 · uses [`IsConjApart`](18-IsConjApart-and-2-more.md#frag-1779e506), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localIntGL`](../Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`stdLevel.reduceFamily`](18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`ofSplitPlace`](../Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`reduceGL`](04-reduceGL.md#frag-c9a9dd7f), [`stdLevel.reduceAt_eq_of_atPlace`](16-stdLevel.reduceAt_eq_of_atPlace.md#frag-1284afdb), [`atPlace_ofSplitPlace`](../Defs.lean/18-atPlace_ofSplitPlace.md#frag-f97cb341) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

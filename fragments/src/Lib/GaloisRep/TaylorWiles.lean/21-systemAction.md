@@ -37,6 +37,10 @@ content_hash: 571debcaac2f
 
 **Depends on:**
 - [`Eigensystem`, `formsOfLevel`](07-repOff-and-2-more.md#frag-b6bbb0a4)
+- [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca)
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
+- [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`EllAdicIntegers`](../Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`FormEnd`](10-FormEnd-and-1-more.md#frag-192f466a)
 - [`diagOp`](17-diagOp.md#frag-59ca37da)
@@ -79,7 +83,7 @@ def systemAction : (D.Eigensystem L → PadicAlgCl ℓ) →ₐ[EllAdicIntegers] 
   commutes' _ :=
     formEnd_ext fun x f hf ↦ Subtype.ext (by simp [diagOp_apply _ x hf, ← iota_ell_algebraMap])
 ```
-<sub>`frag:4c736746` · L465–483 · uses [`Eigensystem`](07-repOff-and-2-more.md#frag-b6bbb0a4), [`EllAdicIntegers`](../Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af), [`FormEnd`](10-FormEnd-and-1-more.md#frag-192f466a), [`diagOp`](17-diagOp.md#frag-59ca37da), [`formsOfLevel_le_of_eigensystem`](19-formsOfLevel_le_of_eigensystem.md#frag-763f6316), [`diagOp_apply`](18-diagOp_apply.md#frag-15e19048), [`formsOfLevel`](07-repOff-and-2-more.md#frag-a63a3713), [`formEnd_ext`](20-formEnd_ext.md#frag-38d6e2bb) +1 more</sub>
+<sub>`frag:4c736746` · L465–483 · uses [`Eigensystem`](07-repOff-and-2-more.md#frag-b6bbb0a4), [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`EllAdicIntegers`](../Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af), [`FormEnd`](10-FormEnd-and-1-more.md#frag-192f466a), [`diagOp`](17-diagOp.md#frag-59ca37da) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

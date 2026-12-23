@@ -37,16 +37,18 @@ content_hash: 1a6cd3738202
 
 **Depends on:**
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ResField`, `FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`AutChar`, `HeckeChar.atUniformizer`](../../HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`AutChar.L`](03-AutChar.L.md#frag-5e407691)
 - [`heckeCoeff`, `eulerProd`](../../HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`AutChar.baseChange`](../../HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`_root_.Set.conjClosure`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/03-_root_.Set.conjClosure.md#frag-15f7ef4c) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
-- [`HeckeChar.atUniformizer`](../../HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-1b3859bd) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`atUniformizer_star`](07-atUniformizer_star.md#frag-17a282a4)
-- [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`AutChar.HasWeight`](../../HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`q_star`](../../../Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-62378e37) · `src/Lib/Adelic/Adeles/Basic.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`L_inv_mul`](../../../../New/OneLift/HeckeValues/TwistedRatio.lean/03-cast_chosenGroupOrder_mul_denomBound_sq_ne_zero-and-5-more.md#frag-e943effd) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
 <!-- /frag:links -->
 
 <a id="frag-e304aeb6"></a>
@@ -65,7 +67,7 @@ trivial, and ν(u) = ∏_v u_v^{e(v)} · ∏_w ψ_w(u mod w) whenever u has inte
 `S ∪ S̄`. -/
 theorem L_inv (hS : ∀ v : FinPlace E, v ∉ S → ψ v = 1) : ν⁻¹.L S = ν.L S := by
 ```
-<sub>`frag:e304aeb6` · L168–173 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`AutChar.L`](03-AutChar.L.md#frag-5e407691)</sub>
+<sub>`frag:e304aeb6` · L168–173 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`AutChar`](../../HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`AutChar.L`](03-AutChar.L.md#frag-5e407691)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +111,7 @@ TODO(agent): one line saying what this block is.
   simp only [h_coeff, h_sum]
   rfl
 ```
-<sub>`frag:42e447f9` · L175–198 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`heckeCoeff`](../../HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7), [`AutChar.baseChange`](../../HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`_root_.Set.conjClosure`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/03-_root_.Set.conjClosure.md#frag-15f7ef4c), [`HeckeChar.atUniformizer`](../../HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-1b3859bd), [`atUniformizer_star`](07-atUniformizer_star.md#frag-17a282a4), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`q_star`](../../../Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-62378e37) +2 more</sub>
+<sub>`frag:42e447f9` · L175–198 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`heckeCoeff`](../../HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7), [`AutChar.baseChange`](../../HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`AutChar`](../../HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`_root_.Set.conjClosure`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/03-_root_.Set.conjClosure.md#frag-15f7ef4c), [`HeckeChar.atUniformizer`](../../HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-1b3859bd), [`atUniformizer_star`](07-atUniformizer_star.md#frag-17a282a4), [`AutChar.HasWeight`](../../HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

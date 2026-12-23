@@ -37,9 +37,9 @@ content_hash: a3a123202035
 
 **Depends on:**
 - [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf`, `localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.trivialOn`, `localLevel`, `Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`placesAbove`](../CommutingHeckeFamilies.lean/06-placesAbove.md#frag-8addae60) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
@@ -57,6 +57,8 @@ content_hash: a3a123202035
 - [`trivialOn_le_localLevel`](../CommutingHeckeFamilies.lean/11-baseChangeGf_mem_stdLevel-and-6-more.md#frag-1e3218ea) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
 - [`inf_supportedOn_le_inf_localLevel`](12-inf_supportedOn_le_inf_localLevel.md#frag-62f0c58e)
 - [`mem_levelSpace`](../../../Adelic/Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-e1002804) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`IsBaseChangeLevel.eq_localIntGL_of_mem_sphericalAt`](21-IsBaseChangeLevel.eq_localIntGL_of_mem_sphericalAt.md#frag-99eb5cee)
+- [`IsMatched.isStepUnramifiedAt`](16-IsMatched.isStepUnramifiedAt.md#frag-ce8dd382)
 - [`mem_stdLevel_iff`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-51a51d57) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`Gf.ext`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`Gf.supportedOn_le_trivialOn`](../CommutingHeckeFamilies.lean/24-Gf.supportedOn_le_trivialOn.md#frag-9b5048e1) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
@@ -90,7 +92,7 @@ private lemma exists_isTransferLevel [hμ : IsStep (E := E) E' μ]
     ∃ (X : Set (FinPlace E)) (K₁ C 𝓛 : Subgroup (Gf E' n)),
       IsTransferLevel σ μ f Z X K L₁ K₁ C 𝓛 := by
 ```
-<sub>`frag:3e24a0a2` · L539–551 · uses [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.trivialOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`placesAbove`](../CommutingHeckeFamilies.lean/06-placesAbove.md#frag-8addae60), [`galoisGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-986e42fa) +4 more</sub>
+<sub>`frag:3e24a0a2` · L539–551 · uses [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.trivialOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`placesAbove`](../CommutingHeckeFamilies.lean/06-placesAbove.md#frag-8addae60) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -180,7 +182,7 @@ TODO(agent): one line saying what this block is.
       hm.comap_le (baseChangeGf_mem_localLevel_univ g_off g_N)
     simpa [Subtype.ext_iff, funext_iff] using hg_stab
 ```
-<sub>`frag:25ffd2a2` · L553–622 · uses [`exists_isBaseChangeLevel`](../CongruenceLevelMatching.lean/35-exists_isBaseChangeLevel.md#frag-4a2443cc), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`placesAbove`](../CommutingHeckeFamilies.lean/06-placesAbove.md#frag-8addae60), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`IsMatched`](../CommutingHeckeFamilies.lean/05-IsMatched.md#frag-80ae1173), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc) +16 more</sub>
+<sub>`frag:25ffd2a2` · L553–622 · uses [`exists_isBaseChangeLevel`](../CongruenceLevelMatching.lean/35-exists_isBaseChangeLevel.md#frag-4a2443cc), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`placesAbove`](../CommutingHeckeFamilies.lean/06-placesAbove.md#frag-8addae60), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`IsMatched`](../CommutingHeckeFamilies.lean/05-IsMatched.md#frag-80ae1173), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +19 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

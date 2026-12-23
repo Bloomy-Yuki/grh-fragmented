@@ -41,7 +41,7 @@ content_hash: 0f47b7e6fc1d
 - [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`𝔸f`, `𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
-- [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`𝒮`, `vacElem`, `ω`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`stdLineHom`](30-stdLineHom.md#frag-2da6dde5)
 - [`LValueData`](05-LValueData.md#frag-4684ae8e)
 - [`IsSchwartzBruhat`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
@@ -53,6 +53,8 @@ content_hash: 0f47b7e6fc1d
 - [`detFin`, `G.onHom`, `G.det`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`multiplierRatio`](../../../../Lib/Weil/DualPair/GaloisLaw.lean/02-multiplierRatio.md#frag-33c0e639) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
 - [`pairWeil`, `pairChar`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space.ScalesTranslations`](../../../../Lib/Weil/DualPair/GaloisLaw.lean/10-Space.ScalesTranslations.md#frag-838df216) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
+- [`schrodingerOp`](../../../../Lib/Weil/MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`residueDatum`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/05-residueDatum.md#frag-a1b1eade) · `src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`
@@ -63,6 +65,7 @@ content_hash: 0f47b7e6fc1d
 - [`residueBlockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/11-residueBlockDatum.md#frag-6adfb468) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`isSchwartzBruhat_residueDatum`](../../../../Lib/General/Algebra/LevelModulus.lean/12-isSchwartzBruhat_residueDatum.md#frag-8b2c9c6a) · `src/Lib/General/Algebra/LevelModulus.lean`
 - [`G.onHom_fin`](../../../../Lib/Weil/DualPair/WeilAction.lean/06-G.adeleMatrix_onHom-and-9-more.md#frag-b42679f9) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`onHom_mul_scalarFin_inv`](29-onHom_mul_scalarFin_inv.md#frag-c4428ad9)
 - [`omega_mem_finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/53-omega_mem_finitePart.md#frag-657b8325) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -119,7 +122,7 @@ lemma LValueData.map_pairWeilFinite_blockDatum {P : Parameters} {s : ℕ} {n : T
         pairWeil (stdSpace (P.E s) Unit) (stdSpace (P.E s) n) Y.descentPair.charW
           Y.descentPair.charV ((1, g * scalarFin Unit z⁻¹), 1, h) Y.descentPair.blockDatum := by
 ```
-<sub>`frag:43271b55` · L646–679 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`stdLineHom`](30-stdLineHom.md#frag-2da6dde5), [`LValueData`](05-LValueData.md#frag-4684ae8e), [`IsSchwartzBruhat`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d) +10 more</sub>
+<sub>`frag:43271b55` · L646–679 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`stdLineHom`](30-stdLineHom.md#frag-2da6dde5), [`LValueData`](05-LValueData.md#frag-4684ae8e), [`IsSchwartzBruhat`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -217,7 +220,7 @@ TODO(agent): one line saying what this block is.
       rw [h_char, smul_smul]
       ring_nf
 ```
-<sub>`frag:3215216d` · L681–758 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`stdLineHom`](30-stdLineHom.md#frag-2da6dde5), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`residueDatum`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/05-residueDatum.md#frag-a1b1eade), [`descentPair`](06-descentPair.md#frag-47fa366d), [`blockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-664f59f6) +23 more</sub>
+<sub>`frag:3215216d` · L681–758 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`stdLineHom`](30-stdLineHom.md#frag-2da6dde5), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`residueDatum`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/05-residueDatum.md#frag-a1b1eade), [`descentPair`](06-descentPair.md#frag-47fa366d), [`schrodingerOp`](../../../../Lib/Weil/MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340) +27 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: 2db2e23c66fd
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`boxedPoints`](../../RemainingTerms/Box.lean/08-boxedPoints.md#frag-794c8159) · `src/New/Spanning/RemainingTerms/Box.lean`
 - [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -87,7 +89,7 @@ the embeddings `Φ v` of `S.termDisc γ` = |D_{ϱ+1}|² − N²|D_ϱ|², where D
 order l of `S.frameProducts γ`. -/
 def termDiscNorm (γ : S.G E) : ℝ := ∏ v : InfinitePlace E, ‖Φ v (S.termDisc γ)‖
 ```
-<sub>`frag:7bf8cb0f` · L136–139 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214)</sub>
+<sub>`frag:7bf8cb0f` · L136–139 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +113,7 @@ lie in the set `New.Filling.boxedPoints` of boxed points. -/
 def IsNear (γ : S.G E) : Prop :=
   ∃ y ∈ S.boxedPoints, (S.ratToInf γ)⁻¹ * y ∈ S.boxedPoints
 ```
-<sub>`frag:c81775c9` · L142–145 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`boxedPoints`](../../RemainingTerms/Box.lean/08-boxedPoints.md#frag-794c8159), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254)</sub>
+<sub>`frag:c81775c9` · L142–145 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`boxedPoints`](../../RemainingTerms/Box.lean/08-boxedPoints.md#frag-794c8159), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

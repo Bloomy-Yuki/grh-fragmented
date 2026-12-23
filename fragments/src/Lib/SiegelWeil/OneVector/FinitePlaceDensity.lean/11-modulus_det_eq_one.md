@@ -39,6 +39,7 @@ content_hash: c39c28398b35
 **Depends on:**
 - [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`integers`](03-integers.md#frag-6a44d18c)
+- [`IntegralPlace`](02-IntegralPlace.md#frag-6b7ab891)
 - [`genIndex_det_eq_one`](../../../General/Measure/HaarModulus.lean/17-genIndex_det_eq_one.md#frag-3cecdb72) · `src/Lib/General/Measure/HaarModulus.lean`
 
 **Used by:**
@@ -59,7 +60,7 @@ content_hash: c39c28398b35
 theorem modulus_det_eq_one {V : GL ι A} (hV : V ∈ intGL ι P.integers) : modulus V.val.det = 1 := by
   simp [modulus_eq_inv_genIndex, genIndex_det_eq_one isOpen_O, hV, isCompact_O]
 ```
-<sub>`frag:96650366` · L201–203 · uses [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`integers`](03-integers.md#frag-6a44d18c), [`genIndex_det_eq_one`](../../../General/Measure/HaarModulus.lean/17-genIndex_det_eq_one.md#frag-3cecdb72)</sub>
+<sub>`frag:96650366` · L201–203 · uses [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`integers`](03-integers.md#frag-6a44d18c), [`IntegralPlace`](02-IntegralPlace.md#frag-6b7ab891), [`genIndex_det_eq_one`](../../../General/Measure/HaarModulus.lean/17-genIndex_det_eq_one.md#frag-3cecdb72)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

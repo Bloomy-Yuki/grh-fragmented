@@ -37,6 +37,7 @@ content_hash: 6e7617258ac9
 
 **Depends on:**
 - [`Space.quotMeasure`](12-Space.quotMeasure.md#frag-9f1a0595)
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.lintegral_encard_ne_top`](25-Space.lintegral_encard_ne_top.md#frag-13faffd0)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -62,7 +63,7 @@ instance Space.isFiniteMeasure_quotMeasure : IsFiniteMeasure V.quotMeasure := by
 
 end New
 ```
-<sub>`frag:437a0bb0` · L815–824 · uses [`Space.quotMeasure`](12-Space.quotMeasure.md#frag-9f1a0595), [`Space.lintegral_encard_ne_top`](25-Space.lintegral_encard_ne_top.md#frag-13faffd0)</sub>
+<sub>`frag:437a0bb0` · L815–824 · uses [`Space.quotMeasure`](12-Space.quotMeasure.md#frag-9f1a0595), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.lintegral_encard_ne_top`](25-Space.lintegral_encard_ne_top.md#frag-13faffd0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

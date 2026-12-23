@@ -85,6 +85,7 @@ content_hash: 924d6a7eeda2
 - [`New.Space.card_eq_of_perp_subset`](../../Witt/IwasawaDecomposition.lean/09-New.Space.card_eq_of_perp_subset.md#frag-9c36b779) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`New.Space.exists_splitting_of_perp_eq`](../../Witt/IwasawaDecomposition.lean/10-New.Space.exists_splitting_of_perp_eq.md#frag-d2711e22) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`exists_mulVec_add_mulVec_of_orthogonal`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/05-exists_mulVec_add_mulVec_of_orthogonal.md#frag-b275b68a) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`Lagrangian.exists_completeSplitting`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/08-Lagrangian.exists_completeSplitting.md#frag-f3ea1357) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`exists_siegel_set`](../../../SiegelWeil/Formula/WeilRange.lean/04-exists_siegel_set.md#frag-3ad3749d) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`instance : Invertible V.J`](../../../Weil/DualPair/Defs.lean/37-instance-Invertible-V.J.md#frag-6dbd570a) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`isotropic_span_rankOneMaps`](../../../Weil/DualPair/KernelDecay.lean/08-isotropic_span_rankOneMaps.md#frag-94212281) · `src/Lib/Weil/DualPair/KernelDecay.lean`

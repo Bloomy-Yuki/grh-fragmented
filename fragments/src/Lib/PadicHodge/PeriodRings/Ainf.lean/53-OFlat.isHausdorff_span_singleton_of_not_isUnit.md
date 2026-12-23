@@ -86,7 +86,7 @@ TODO(agent): one line saying what this block is.
   rw [map_pow, hN k, zero_dvd_iff, sub_zero] at h_coeff_dvd
   exact h_coeff_dvd.trans (map_zero (PreTilt.coeff k)).symm
 ```
-<sub>`frag:fae8a7f4` · L912–919 · uses [`smodEq_span_pow_iff_dvd`](../../../General/Algebra/AdicCompletion.lean/11-smodEq_span_pow_iff_dvd-and-2-more.md#frag-db4877f8)</sub>
+<sub>`frag:fae8a7f4` · L912–919 · uses [`OFlat`](03-FrobGal-and-5-more.md#frag-ad08605d), [`smodEq_span_pow_iff_dvd`](../../../General/Algebra/AdicCompletion.lean/11-smodEq_span_pow_iff_dvd-and-2-more.md#frag-db4877f8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

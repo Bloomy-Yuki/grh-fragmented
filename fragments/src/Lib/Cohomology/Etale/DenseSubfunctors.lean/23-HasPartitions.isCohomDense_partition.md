@@ -38,6 +38,7 @@ content_hash: 9f519a6bb0d6
 
 **Depends on:**
 - [`HasPartitions`](../Basic.lean/06-HasPartitions.md#frag-387b19aa) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`elemKillingMaps`](19-elemKillingMaps.md#frag-d4c8f2d1)
 - [`IsCohomEquiv`, `Comparison.id`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -54,6 +55,7 @@ content_hash: 9f519a6bb0d6
 - [`homOfValue_app`](../BijectiveComparisons.lean/36-IsBijective.trans_iff-and-3-more.md#frag-e360cf25) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`isCohomEquiv_quotient_of_acyclic`](../../../General/Algebra/LongExactSequences.lean/25-isCohomEquiv_quotient_of_acyclic.md#frag-0e870ede) · `src/Lib/General/Algebra/LongExactSequences.lean`
 - [`HasPartitions.eq_zero_of_zero_ring`](21-HasPartitions.eq_zero_of_zero_ring.md#frag-0e6e9bfc)
+- [`homOfValue`](../BijectiveComparisons.lean/35-homOfValue.md#frag-1a727daf) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 
 **Used by:**
 - [`HasPartitions.hasZariskiDescent`](24-HasPartitions.hasZariskiDescent.md#frag-02719c0d)
@@ -74,7 +76,7 @@ lemma HasPartitions.isCohomDense_partition (hF : HasPartitions ι F) (e : ι A)
     (he : IsIdempotentElem e) :
     IsCohomDense F (elemKillingMaps e ⊔ elemKillingMaps (1 - e)) := by
 ```
-<sub>`frag:40e0bfd6` · L431–435 · uses [`HasPartitions`](../Basic.lean/06-HasPartitions.md#frag-387b19aa), [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`elemKillingMaps`](19-elemKillingMaps.md#frag-d4c8f2d1)</sub>
+<sub>`frag:40e0bfd6` · L431–435 · uses [`HasPartitions`](../Basic.lean/06-HasPartitions.md#frag-387b19aa), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`elemKillingMaps`](19-elemKillingMaps.md#frag-d4c8f2d1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -159,7 +161,7 @@ TODO(agent): one line saying what this block is.
     exact (isCohomEquiv_quotient_of_acyclic h_mv (hF.eq_zero_of_zero_ring h_inter_zero)
       _).injective.subsingleton
 ```
-<sub>`frag:1bf1ea91` · L437–501 · uses [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`elemKillingMaps`](19-elemKillingMaps.md#frag-d4c8f2d1), [`preimage_pointMap_elemKillingMaps_sup`](20-preimage_pointMap_elemKillingMaps_sup.md#frag-4176e0e8), [`isCohomEquiv`](05-isCohomEquiv.md#frag-5c54ce0d), [`of_top_le`](06-preimage-and-1-more.md#frag-caf7a797), [`projective_and_eval_bijective`](../BijectiveComparisons.lean/33-projective_and_eval_bijective.md#frag-84974a61), [`pointMap_bijective_of_existsUnique`](17-pointMap_bijective_of_existsUnique.md#frag-db191aa4) +8 more</sub>
+<sub>`frag:1bf1ea91` · L437–501 · uses [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`elemKillingMaps`](19-elemKillingMaps.md#frag-d4c8f2d1), [`preimage_pointMap_elemKillingMaps_sup`](20-preimage_pointMap_elemKillingMaps_sup.md#frag-4176e0e8), [`isCohomEquiv`](05-isCohomEquiv.md#frag-5c54ce0d), [`of_top_le`](06-preimage-and-1-more.md#frag-caf7a797), [`projective_and_eval_bijective`](../BijectiveComparisons.lean/33-projective_and_eval_bijective.md#frag-84974a61) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

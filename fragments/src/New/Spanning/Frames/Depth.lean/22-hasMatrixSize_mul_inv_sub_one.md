@@ -38,8 +38,11 @@ content_hash: e4ac8dd6e43a
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`Gauge.positionsOfSize`](../Correlations.lean/08-Gauge.positionsOfSize.md#frag-a700db50) · `src/New/Spanning/Frames/Correlations.lean`
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
 - [`HasMatrixSize.one`, `sub_mem_ofSize`](../Lengths.lean/18-sub_mem_ofSize-and-4-more.md#frag-3b283db3) · `src/New/Spanning/Frames/Lengths.lean`
 - [`HasMatrixSize.inv`](../Lengths.lean/25-HasMatrixSize.inv.md#frag-477342c6) · `src/New/Spanning/Frames/Lengths.lean`
 
@@ -63,7 +66,7 @@ lemma hasMatrixSize_mul_inv_sub_one {g x y : T.G} (hg : g ∈ F.boxSet) (hx : x 
     (hy : y ∈ Γ.positionsOfSize) :
     Γ.HasMatrixSize 14 (F.levelUnit⁻¹.val • ((g * x * (g * y)⁻¹).val.val - 1)) := by
 ```
-<sub>`frag:a44cb6b5` · L561–566 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Gauge.positionsOfSize`](../Correlations.lean/08-Gauge.positionsOfSize.md#frag-a700db50)</sub>
+<sub>`frag:a44cb6b5` · L561–566 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Gauge.positionsOfSize`](../Correlations.lean/08-Gauge.positionsOfSize.md#frag-a700db50), [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +103,7 @@ TODO(agent): one line saying what this block is.
   -- The matrix is `g ((x - 1) / M - (y - 1) / M) (g y)⁻¹`, of size `4 + 9 + 1`.
   simpa [mul_assoc, smul_sub, mul_sub, sub_mul] using h_diff.mul h_inv
 ```
-<sub>`frag:4a75f3c2` · L568–584 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`HasMatrixSize.one`](../Lengths.lean/18-sub_mem_ofSize-and-4-more.md#frag-3b283db3), [`sub_mem_ofSize`](../Lengths.lean/18-sub_mem_ofSize-and-4-more.md#frag-935d30f7), [`HasMatrixSize.inv`](../Lengths.lean/25-HasMatrixSize.inv.md#frag-477342c6)</sub>
+<sub>`frag:4a75f3c2` · L568–584 · uses [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`HasMatrixSize.one`](../Lengths.lean/18-sub_mem_ofSize-and-4-more.md#frag-3b283db3), [`sub_mem_ofSize`](../Lengths.lean/18-sub_mem_ofSize-and-4-more.md#frag-935d30f7), [`HasMatrixSize.inv`](../Lengths.lean/25-HasMatrixSize.inv.md#frag-477342c6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

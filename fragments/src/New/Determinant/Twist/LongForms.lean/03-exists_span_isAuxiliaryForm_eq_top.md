@@ -38,16 +38,20 @@ content_hash: 076f76534423
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`turnRatio`](../../AuxiliaryForms/Turns.lean/22-turnRatio.md#frag-9fca7f7c) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`targetForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac) · `src/New/UpperBound/Objects/Rows.lean`
 - [`IsAuxiliaryForm`](02-IsAuxiliaryForm.md#frag-72e07d13)
 - [`exists_span_short_lifts_eq_top`](../../AuxiliaryForms/SpanningForms.lean/28-exists_span_short_lifts_eq_top.md#frag-71d38b2a) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`isRamifiedRatio_turnRatio`](../../AuxiliaryForms/Turns.lean/24-isRamified_squarePair-and-4-more.md#frag-39bb692a) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`HasAbsUpToNormPower.exists_norm_div_eq`](../../Chain/Moduli.lean/11-HasAbsUpToNormPower.exists_norm_div_eq.md#frag-ebe75b66) · `src/New/Determinant/Chain/Moduli.lean`
 - [`goodProjTranslate`](../../../Spanning/Unfolding/FillingAdmissible.lean/05-goodProjTranslate.md#frag-1f660414) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`x`, `b`, `x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`goodProjTranslate_mem_integralForms`](../../../UpperBound/Size/ArchimedeanSize.lean/18-goodProjTranslate_mem_integralForms.md#frag-877e8f2a) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 - [`normSqAt_goodProjTranslate_le`](../../../UpperBound/Size/ArchimedeanSize.lean/19-normSqAt_goodProjTranslate_le.md#frag-9eb49961) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`IsRamifiedRatio.apply_one`](../../Chain/Moduli.lean/15-IsRamifiedRatio.nonneg-and-1-more.md#frag-162634b7) · `src/New/Determinant/Chain/Moduli.lean`
 
 **Used by:**
 - [`integral_forms_long`](09-integral_forms_long.md#frag-32e23b36)
@@ -77,7 +81,7 @@ theorem exists_span_isAuxiliaryForm_eq_top :
         ∏ i ∈ Finset.range D.m, ∏ j ∈ Finset.range D.m, D.turnRatio i j ϑ) ∧
       span ℂ {y : D.targetForms | D.IsAuxiliaryForm γ y} = ⊤ := by
 ```
-<sub>`frag:f6e7d452` · L56–69 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`turnRatio`](../../AuxiliaryForms/Turns.lean/22-turnRatio.md#frag-9fca7f7c), [`targetForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`IsAuxiliaryForm`](02-IsAuxiliaryForm.md#frag-72e07d13)</sub>
+<sub>`frag:f6e7d452` · L56–69 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`turnRatio`](../../AuxiliaryForms/Turns.lean/22-turnRatio.md#frag-9fca7f7c), [`targetForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`IsAuxiliaryForm`](02-IsAuxiliaryForm.md#frag-72e07d13)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -133,7 +137,7 @@ TODO(agent): one line saying what this block is.
   · exact goodProjTranslate_mem_integralForms ι.place (h_int ϑ ι.1 ι.place hϑ) 1
   · exact (normSqAt_goodProjTranslate_le (h_short σ)).trans (exp_le_exp.2 h_exponent_le)
 ```
-<sub>`frag:d8c5f710` · L71–106 · uses [`exists_span_short_lifts_eq_top`](../../AuxiliaryForms/SpanningForms.lean/28-exists_span_short_lifts_eq_top.md#frag-71d38b2a), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`turnRatio`](../../AuxiliaryForms/Turns.lean/22-turnRatio.md#frag-9fca7f7c), [`isRamifiedRatio_turnRatio`](../../AuxiliaryForms/Turns.lean/24-isRamified_squarePair-and-4-more.md#frag-39bb692a), [`goodProjTranslate`](../../../Spanning/Unfolding/FillingAdmissible.lean/05-goodProjTranslate.md#frag-1f660414), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657) +3 more</sub>
+<sub>`frag:d8c5f710` · L71–106 · uses [`exists_span_short_lifts_eq_top`](../../AuxiliaryForms/SpanningForms.lean/28-exists_span_short_lifts_eq_top.md#frag-71d38b2a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`turnRatio`](../../AuxiliaryForms/Turns.lean/22-turnRatio.md#frag-9fca7f7c), [`isRamifiedRatio_turnRatio`](../../AuxiliaryForms/Turns.lean/24-isRamified_squarePair-and-4-more.md#frag-39bb692a), [`HasAbsUpToNormPower.exists_norm_div_eq`](../../Chain/Moduli.lean/11-HasAbsUpToNormPower.exists_norm_div_eq.md#frag-ebe75b66), [`goodProjTranslate`](../../../Spanning/Unfolding/FillingAdmissible.lean/05-goodProjTranslate.md#frag-1f660414) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

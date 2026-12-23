@@ -40,9 +40,9 @@ content_hash: 47d5ae07cdeb
 **Depends on:**
 - [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`bicommutant`](06-bicommutant.md#frag-ffb2d607)
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`amaxImage`](../../PeriodRings/CrystallineRings.lean/03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
-- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877)
 
 **Used by:**
@@ -78,7 +78,7 @@ lemma mem_bicommutant_iff {y : BPlus} :
       ∀ x : BPlus, G (y * x) = y * G x :=
   forall₂_congr fun _ _ ↦ LinearMap.ext_iff
 ```
-<sub>`frag:1cee75c8` · L104–109 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`bicommutant`](06-bicommutant.md#frag-ffb2d607), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`amaxImage`](../../PeriodRings/CrystallineRings.lean/03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3)</sub>
+<sub>`frag:1cee75c8` · L104–109 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`bicommutant`](06-bicommutant.md#frag-ffb2d607), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`amaxImage`](../../PeriodRings/CrystallineRings.lean/03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

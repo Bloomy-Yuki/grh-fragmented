@@ -43,6 +43,8 @@ content_hash: 0d56c6664d3d
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`vecAtPoint_move`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/12-vecAtPoint_move.md#frag-b4d3eff7) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`vecAtPoint`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`move`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`baseLattice`](../../../../Lib/Adelic/Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`siegel_lemma`](23-siegel_lemma.md#frag-b19a5058)
@@ -71,7 +73,7 @@ lemma mulVec_mem_baseLattice (u : Gf E κ) {s : ℕ} {y : Matrix κ (Fin s) E}
   simpa [↓vecAtPoint_move, mulVec, mul_apply, Space.vecAtPoint, dotProduct, snd_sum] using
     h_int j i
 ```
-<sub>`frag:cdba6760` · L502–514 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`finAdeleMatrix`](02-finAdeleMatrix.md#frag-44a30aad), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`vecAtPoint_move`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/12-vecAtPoint_move.md#frag-b4d3eff7), [`vecAtPoint`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35)</sub>
+<sub>`frag:cdba6760` · L502–514 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`finAdeleMatrix`](02-finAdeleMatrix.md#frag-44a30aad), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`vecAtPoint_move`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/12-vecAtPoint_move.md#frag-b4d3eff7), [`vecAtPoint`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`move`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

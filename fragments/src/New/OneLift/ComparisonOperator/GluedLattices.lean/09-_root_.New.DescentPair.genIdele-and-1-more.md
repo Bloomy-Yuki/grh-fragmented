@@ -37,6 +37,7 @@ content_hash: 5a0f61aba98c
 
 **Depends on:**
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`generator_spec`](../../../../Lib/Weil/DualPair/Defs.lean/21-generator_mem-and-5-more.md#frag-1636f9bd) · `src/Lib/Weil/DualPair/Defs.lean`
 
@@ -70,7 +71,7 @@ TODO(agent): one line saying what this block is.
 all other places. -/
 def _root_.New.DescentPair.genIdele : (𝔸f E)ˣ := (O.levelModulus 1 false).generator
 ```
-<sub>`frag:d2d25b2f` · L155–157 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
+<sub>`frag:d2d25b2f` · L155–157 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ TODO(agent): one line saying what this block is.
 abbrev _root_.New.DescentPair.genIntAdele : Ô E :=
   ⟨O.genIdele, (generator_spec (O.levelModulus 1 false)).1⟩
 ```
-<sub>`frag:0146f2fd` · L160–162 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`_root_.New.DescentPair.genIdele`](#frag-d2d25b2f), [`generator_spec`](../../../../Lib/Weil/DualPair/Defs.lean/21-generator_mem-and-5-more.md#frag-1636f9bd)</sub>
+<sub>`frag:0146f2fd` · L160–162 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`_root_.New.DescentPair.genIdele`](#frag-d2d25b2f), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`generator_spec`](../../../../Lib/Weil/DualPair/Defs.lean/21-generator_mem-and-5-more.md#frag-1636f9bd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

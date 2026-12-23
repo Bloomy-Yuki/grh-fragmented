@@ -39,6 +39,9 @@ content_hash: 7bdb9fe6ec6f
 
 **Depends on:**
 - [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`PairOccursAt`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ab954c27) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`CharsAgree.mul_star_eq_of_pairOccursAt`](42-CharsAgree.mul_star_eq_of_pairOccursAt.md#frag-f5b805f3)
 - [`CharsAgree.pairOccursAt_mono`](41-CharsAgree.pairOccursAt_mono.md#frag-94a037a3)
@@ -69,7 +72,7 @@ lemma mul_star_eq_and_pairOccursAt_of_le (h_agree : S.CharsAgree γ) (j : Fin (�
   ⟨h_agree.mul_star_eq_of_pairOccursAt h_occurs,
     fun _ hl ↦ h_agree.pairOccursAt_mono h_occurs hl⟩
 ```
-<sub>`frag:06c095ab` · L856–863 · uses [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`PairOccursAt`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ab954c27), [`CharsAgree.mul_star_eq_of_pairOccursAt`](42-CharsAgree.mul_star_eq_of_pairOccursAt.md#frag-f5b805f3), [`CharsAgree.pairOccursAt_mono`](41-CharsAgree.pairOccursAt_mono.md#frag-94a037a3)</sub>
+<sub>`frag:06c095ab` · L856–863 · uses [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`PairOccursAt`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ab954c27), [`CharsAgree.mul_star_eq_of_pairOccursAt`](42-CharsAgree.mul_star_eq_of_pairOccursAt.md#frag-f5b805f3), [`CharsAgree.pairOccursAt_mono`](41-CharsAgree.pairOccursAt_mono.md#frag-94a037a3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +99,7 @@ lemma CharsAgree.mul_star_eq_of_isTopIndex (h_agree : S.CharsAgree γ) {x y : Fi
     (h_top : IsTopIndex x y j) : x j * star (x j) = y j * star (y j) :=
   h_agree.mul_star_eq_of_pairOccursAt ⟨x, y, hxy, rfl, rfl, h_top.1⟩
 ```
-<sub>`frag:6bf59469` · L866–872 · uses [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`IsTopIndex`](33-PairOccursInColumnsAt-and-1-more.md#frag-f61f89a3), [`CharsAgree.mul_star_eq_of_pairOccursAt`](42-CharsAgree.mul_star_eq_of_pairOccursAt.md#frag-f5b805f3)</sub>
+<sub>`frag:6bf59469` · L866–872 · uses [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`IsTopIndex`](33-PairOccursInColumnsAt-and-1-more.md#frag-f61f89a3), [`CharsAgree.mul_star_eq_of_pairOccursAt`](42-CharsAgree.mul_star_eq_of_pairOccursAt.md#frag-f5b805f3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: 4591f66a9c9b
 
 **Depends on:**
 - [`GridIndex`](02-GridIndex.md#frag-8e6efd31)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`exists_equiv_diagonal_signs`](14-exists_equiv_diagonal_signs.md#frag-5d7d129b)
 
 **Used by:**
@@ -82,7 +84,7 @@ def gridDiagEquiv : ∀ j : ℕ, D.GridIndex false j j ⊕ Unit ≃ D.GridIndex 
   | 0 => Equiv.refl (D.GridIndex false 0 0 ⊕ Unit)
   | j + 1 => (D.exists_equiv_diagonal_signs (j + 1)).choose.symm
 ```
-<sub>`frag:ca8d00d5` · L258–262 · uses [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`exists_equiv_diagonal_signs`](14-exists_equiv_diagonal_signs.md#frag-5d7d129b)</sub>
+<sub>`frag:ca8d00d5` · L258–262 · uses [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`exists_equiv_diagonal_signs`](14-exists_equiv_diagonal_signs.md#frag-5d7d129b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

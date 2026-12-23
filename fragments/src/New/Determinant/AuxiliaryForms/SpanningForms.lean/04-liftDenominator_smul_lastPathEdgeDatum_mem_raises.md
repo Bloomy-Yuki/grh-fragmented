@@ -42,10 +42,12 @@ content_hash: 6ca63ccef451
 - [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`liftDenominator`](03-liftDenominator.md#frag-b21fe219)
 - [`lastPathEdgeDatum`, `lastPathKernel`](../LastPath.lean/27-lastPathKernel-and-4-more.md#frag-a388cb94) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`New.Kernel.raises`](../../../UpperBound/Kernels/ThetaLiftGauge.lean/03-New.Kernel.raises.md#frag-c1093caf) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`LastPathIndex`](../LastPath.lean/10-LastPathIndex.md#frag-5ffc4c38) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`boxes`](../../../../Lib/Weil/Construction/ThetaJets.lean/04-boxes.md#frag-10bbc520) · `src/Lib/Weil/Construction/ThetaJets.lean`
 - [`lastPathColumns`](../LastPath.lean/12-lastPathColumns-and-1-more.md#frag-95648e61) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`boxes_lastPathColumns_le_natB_mul`](../LastPath.lean/23-boxes_lastPathColumns_le_natB_mul.md#frag-06612040) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
@@ -85,7 +87,7 @@ lemma liftDenominator_smul_lastPathEdgeDatum_mem_raises {ϑ : D.MFoldTwist} {p :
     [PadicPlace p] (hp : p.Coprime ϑ.normQ) (S : EdgeTuple ϑ) (z : Bool) {j : ℕ} (hj : j < D.m) :
     (D.liftDenominator : ℂ) • lastPathEdgeDatum S z j ∈ (lastPathKernel ϑ z j).raises 1 1 1 := by
 ```
-<sub>`frag:b31ae7f4` · L81–96 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`liftDenominator`](03-liftDenominator.md#frag-b21fe219), [`lastPathEdgeDatum`](../LastPath.lean/27-lastPathKernel-and-4-more.md#frag-a388cb94), [`lastPathKernel`](../LastPath.lean/27-lastPathKernel-and-4-more.md#frag-b43f6e87)</sub>
+<sub>`frag:b31ae7f4` · L81–96 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`liftDenominator`](03-liftDenominator.md#frag-b21fe219), [`lastPathEdgeDatum`](../LastPath.lean/27-lastPathKernel-and-4-more.md#frag-a388cb94), [`lastPathKernel`](../LastPath.lean/27-lastPathKernel-and-4-more.md#frag-b43f6e87), [`New.Kernel.raises`](../../../UpperBound/Kernels/ThetaLiftGauge.lean/03-New.Kernel.raises.md#frag-c1093caf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +118,7 @@ TODO(agent): one line saying what this block is.
       (by simp [ite_mem, Pi.single_apply]) hp)
     embValRing.one_mem h_dvd
 ```
-<sub>`frag:bde0a2bb` · L98–108 · uses [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`LastPathIndex`](../LastPath.lean/10-LastPathIndex.md#frag-5ffc4c38), [`boxes`](../../../../Lib/Weil/Construction/ThetaJets.lean/04-boxes.md#frag-10bbc520), [`lastPathColumns`](../LastPath.lean/12-lastPathColumns-and-1-more.md#frag-95648e61), [`liftDenominator`](03-liftDenominator.md#frag-b21fe219), [`boxes_lastPathColumns_le_natB_mul`](../LastPath.lean/23-boxes_lastPathColumns_le_natB_mul.md#frag-06612040) +7 more</sub>
+<sub>`frag:bde0a2bb` · L98–108 · uses [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`LastPathIndex`](../LastPath.lean/10-LastPathIndex.md#frag-5ffc4c38), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`boxes`](../../../../Lib/Weil/Construction/ThetaJets.lean/04-boxes.md#frag-10bbc520), [`lastPathColumns`](../LastPath.lean/12-lastPathColumns-and-1-more.md#frag-95648e61), [`liftDenominator`](03-liftDenominator.md#frag-b21fe219) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

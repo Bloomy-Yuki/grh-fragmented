@@ -37,9 +37,11 @@ content_hash: f680d7581ad1
 **Source:** [`src/Lib/ClassField/GreenbergWiles/Relations.lean` L246–264](../../../../../../src/Lib/ClassField/GreenbergWiles/Relations.lean#L246-L264) · **File overview:** [Relations.lean](README.md)
 
 **Depends on:**
+- [`RelationSetting`](03-RelationSetting.md#frag-4b97ca99)
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`Ω`, `DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
-- [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`cocycles`](04-cocycles-and-1-more.md#frag-823ec41b)
@@ -80,7 +82,7 @@ lemma exists_cocycle_three_values (hS : ∀ v ∈ D.localPrimes, ↑q ∈ v.asId
     D.ρ_eq_one_of_isComplexConj s hS hP, fun n ↦ ?_⟩
   simpa [← Nat.cast_smul_eq_nsmul (ZMod m)] using z_val n
 ```
-<sub>`frag:04a31598` · L246–264 · uses [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`cocycles`](04-cocycles-and-1-more.md#frag-823ec41b), [`exists_three_values`](../SelmerRelations.lean/08-exists_three_values.md#frag-c4746306), [`trivialised_mem_selmer`](../SelmerRelations.lean/09-trivialised_mem_selmer.md#frag-596924c3)</sub>
+<sub>`frag:04a31598` · L246–264 · uses [`RelationSetting`](03-RelationSetting.md#frag-4b97ca99), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

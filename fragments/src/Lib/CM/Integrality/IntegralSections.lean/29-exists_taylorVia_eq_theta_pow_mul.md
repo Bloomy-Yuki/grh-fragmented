@@ -38,6 +38,7 @@ content_hash: 83ac9e451e62
 
 **Depends on:**
 - [`sections`, `θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`HasIntegralValues`](../TorsionValues.lean/14-HasIntegralValues.md#frag-1414eebd) · `src/Lib/CM/Integrality/TorsionValues.lean`
 - [`integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 - [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
@@ -76,7 +77,7 @@ end CMLattice
 
 end New
 ```
-<sub>`frag:7e23afdd` · L573–588 · uses [`sections`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`HasIntegralValues`](../TorsionValues.lean/14-HasIntegralValues.md#frag-1414eebd), [`integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`exists_taylorVia_eq_theta_pow_mul_of_mem_span`](28-exists_taylorVia_eq_theta_pow_mul_of_mem_span.md#frag-c5349032), [`mk_mem_spanningExponents`](../../Sigma/ThetaSections.lean/46-mk_mem_spanningExponents.md#frag-7d1644ab), [`mem_span_monomialSection`](25-mem_span_monomialSection.md#frag-f9ab11d6)</sub>
+<sub>`frag:7e23afdd` · L573–588 · uses [`sections`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`HasIntegralValues`](../TorsionValues.lean/14-HasIntegralValues.md#frag-1414eebd), [`integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`exists_taylorVia_eq_theta_pow_mul_of_mem_span`](28-exists_taylorVia_eq_theta_pow_mul_of_mem_span.md#frag-c5349032), [`mk_mem_spanningExponents`](../../Sigma/ThetaSections.lean/46-mk_mem_spanningExponents.md#frag-7d1644ab) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

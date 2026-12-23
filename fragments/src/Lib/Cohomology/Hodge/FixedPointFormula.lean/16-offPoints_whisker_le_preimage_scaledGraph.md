@@ -44,7 +44,10 @@ content_hash: 1d03f152fec8
 - [`scaledGraph`](11-scaledGraph-and-1-more.md#frag-8a31c0cb)
 - [`isOpenSubfunctor_offDiagonal`](../../../General/Geometry/EtaleCharts.lean/18-isOpenSubfunctor_offDiagonal.md#frag-88b6e9de) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`preimage_lift_le_preimage_scaledGraph`](13-preimage_lift_le_preimage_scaledGraph.md#frag-c0cb85ce)
+- [`IsOpenSubfunctor.preimage`](../../../General/Geometry/EtaleCharts.lean/14-IsOpenSubfunctor.preimage.md#frag-9f0e2fba) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`mem_offDiagonal_of_ne`](../../../General/Geometry/EtaleCharts.lean/19-mem_offDiagonal_of_ne.md#frag-72158cfe) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`IsOpenSubfunctor.whisker_restrictAlg`](../../../General/Geometry/EtaleCharts.lean/15-IsOpenSubfunctor.whisker_restrictAlg.md#frag-74b944aa) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`IsOpenSubfunctor.fieldLocus_le`](../../../General/Geometry/EtaleCharts.lean/09-IsOpenSubfunctor.fieldLocus_le.md#frag-977150a4) · `src/Lib/General/Geometry/EtaleCharts.lean`
 
 **Used by:**
 - [`exists_diagonal_local_terms`](19-exists_diagonal_local_terms.md#frag-fa4036e3)
@@ -101,7 +104,7 @@ TODO(agent): one line saying what this block is.
   refine (off_open.preimage _).fieldLocus_le _ fun K α hK ↦ ?_
   exact mem_offDiagonal_of_ne (X := X) hK fun h_eq ↦ hx K α hK (h_field K hK _ h_eq.symm)
 ```
-<sub>`frag:566757ab` · L553–560 · uses [`IsOpenSubfunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-58e5d8aa), [`offDiagonal`](../../../General/Geometry/EtaleCharts.lean/04-offDiagonal.md#frag-445835a1), [`restrictAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc), [`isOpenSubfunctor_offDiagonal`](../../../General/Geometry/EtaleCharts.lean/18-isOpenSubfunctor_offDiagonal.md#frag-88b6e9de), [`preimage_lift_le_preimage_scaledGraph`](13-preimage_lift_le_preimage_scaledGraph.md#frag-c0cb85ce), [`mem_offDiagonal_of_ne`](../../../General/Geometry/EtaleCharts.lean/19-mem_offDiagonal_of_ne.md#frag-72158cfe)</sub>
+<sub>`frag:566757ab` · L553–560 · uses [`IsOpenSubfunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-58e5d8aa), [`offDiagonal`](../../../General/Geometry/EtaleCharts.lean/04-offDiagonal.md#frag-445835a1), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`restrictAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc), [`isOpenSubfunctor_offDiagonal`](../../../General/Geometry/EtaleCharts.lean/18-isOpenSubfunctor_offDiagonal.md#frag-88b6e9de), [`preimage_lift_le_preimage_scaledGraph`](13-preimage_lift_le_preimage_scaledGraph.md#frag-c0cb85ce), [`IsOpenSubfunctor.preimage`](../../../General/Geometry/EtaleCharts.lean/14-IsOpenSubfunctor.preimage.md#frag-9f0e2fba), [`mem_offDiagonal_of_ne`](../../../General/Geometry/EtaleCharts.lean/19-mem_offDiagonal_of_ne.md#frag-72158cfe) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

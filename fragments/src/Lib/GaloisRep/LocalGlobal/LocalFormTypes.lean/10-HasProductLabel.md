@@ -37,11 +37,13 @@ content_hash: e2dfa07222fe
 
 **Depends on:**
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsFaithfulMulChar`](../../../LocalGL/Green/TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-ee8496a1) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsLabel`, `detChar`](../../../LocalGL/Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`charName`](../../../LocalGL/Green/TauFunctions.lean/15-charName.md#frag-94f85ae1) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`HasLabel`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-3734796b) · `src/Lib/GaloisRep/Main/Defs.lean`
+- [`Hall.rankPart`, `Hall.evalGL`](../../../LocalGL/Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 
 **Used by:**
 - [`New.GaloisRep.Attached.isLabelledAt_one`](../LabelCompatibility.lean/11-New.GaloisRep.Attached.isLabelledAt_one.md#frag-559cc97a) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
@@ -79,7 +81,7 @@ def HasProductLabel (f : Gf E n → M → ℂ) (hw : star w ≠ w) (T : MulChar 
   -- (d) `f` has the class function induced from `labelChar T c` and the `χ l ∘ det` in size `t l`
   HasLabel f hw (labelChar T c * ∏ l : Fin s, (detChar (χ l)).rankPart (t l)).evalGL
 ```
-<sub>`frag:7e8606a0` · L251–264 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsFaithfulMulChar`](../../../LocalGL/Green/TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-ee8496a1), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`IsLabel`](../../../LocalGL/Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3), [`charName`](../../../LocalGL/Green/TauFunctions.lean/15-charName.md#frag-94f85ae1), [`HasLabel`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-3734796b), [`detChar`](../../../LocalGL/Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-68dd0f25)</sub>
+<sub>`frag:7e8606a0` · L251–264 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsFaithfulMulChar`](../../../LocalGL/Green/TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-ee8496a1), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`IsLabel`](../../../LocalGL/Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3), [`charName`](../../../LocalGL/Green/TauFunctions.lean/15-charName.md#frag-94f85ae1), [`HasLabel`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-3734796b), [`detChar`](../../../LocalGL/Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-68dd0f25) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

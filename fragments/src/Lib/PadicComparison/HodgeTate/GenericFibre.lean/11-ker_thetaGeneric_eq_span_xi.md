@@ -38,6 +38,7 @@ content_hash: f6e33c4c5720
 
 **Depends on:**
 - [`thetaGeneric`](06-instance-IsScalarTower-OC-C_-p-c.GenericRing-and-1-more.md#frag-3c6229a4)
+- [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`Ainf`, `OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`xi`](../../../PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -65,7 +66,7 @@ lemma ker_thetaGeneric_eq_span_xi :
     (WittVector.map (algebraMap OFlat c.TiltRing) xi))}
   simp [thetaGeneric, ker_map, map_span]
 ```
-<sub>`frag:8621f0b2` · L158–166 · uses [`thetaGeneric`](06-instance-IsScalarTower-OC-C_-p-c.GenericRing-and-1-more.md#frag-3c6229a4), [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`xi`](../../../PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d)</sub>
+<sub>`frag:8621f0b2` · L158–166 · uses [`thetaGeneric`](06-instance-IsScalarTower-OC-C_-p-c.GenericRing-and-1-more.md#frag-3c6229a4), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`xi`](../../../PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

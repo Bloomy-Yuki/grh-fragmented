@@ -38,7 +38,10 @@ content_hash: 0a3868a5c097
 
 **Depends on:**
 - [`Shape.besselGraph`](../Average.lean/03-Shape.besselGraph.md#frag-60b751c4) · `src/New/Spanning/Bessel/Average.lean`
-- [`definiteCols`, `frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0816a14b) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G₁`, `definiteCols`, `frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`New.DiscreteSeries.UnitarySignFrame`](02-New.DiscreteSeries.UnitarySignFrame.md#frag-c2fba7de)
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`InducesOn`](../../../Appendix/DiscreteSeries/Positions.lean/04-LowersFlag-and-1-more.md#frag-b5606ba1) · `src/New/Appendix/DiscreteSeries/Positions.lean`
 - [`subOnePair`](../../../Appendix/DiscreteSeries/SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
 - [`besselPairHom`](08-besselPairHom.md#frag-c737290b)
@@ -69,7 +72,7 @@ lemma inducesOn_besselPairHom (s : 𝔰.besselGraph)
     InducesOn 𝔰.ϱ v i₀ (subOnePair (besselPairHom x) s).fst
       (subOnePair (besselPairHom (ε := ε) x) s).snd := by
 ```
-<sub>`frag:f696b89b` · L339–347 · uses [`Shape.besselGraph`](../Average.lean/03-Shape.besselGraph.md#frag-60b751c4), [`definiteCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0816a14b), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`InducesOn`](../../../Appendix/DiscreteSeries/Positions.lean/04-LowersFlag-and-1-more.md#frag-b5606ba1), [`subOnePair`](../../../Appendix/DiscreteSeries/SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535), [`besselPairHom`](08-besselPairHom.md#frag-c737290b)</sub>
+<sub>`frag:f696b89b` · L339–347 · uses [`Shape.besselGraph`](../Average.lean/03-Shape.besselGraph.md#frag-60b751c4), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`New.DiscreteSeries.UnitarySignFrame`](02-New.DiscreteSeries.UnitarySignFrame.md#frag-c2fba7de), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`definiteCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0816a14b), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`InducesOn`](../../../Appendix/DiscreteSeries/Positions.lean/04-LowersFlag-and-1-more.md#frag-b5606ba1) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +99,7 @@ TODO(agent): one line saying what this block is.
     Matrix.mul_assoc, hC, initCols_eq_of_frame h_frame, Matrix.mul_add, ← Matrix.mul_assoc, h_inv,
     Matrix.mul_assoc]
 ```
-<sub>`frag:7b67d13c` · L349–355 · uses [`definiteCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0816a14b), [`exists_sub_one_mul_definiteCols_eq`](06-exists_sub_one_mul_definiteCols_eq.md#frag-cd827f8c), [`subOnePair_besselPairHom_fst`](09-isProperMap_besselPairHom_fst-and-3-more.md#frag-e20bc129), [`subOnePair_besselPairHom_snd`](09-isProperMap_besselPairHom_fst-and-3-more.md#frag-3b08c63d), [`initCols_eq_of_frame`](12-initCols_eq_of_frame.md#frag-be2f62d1)</sub>
+<sub>`frag:7b67d13c` · L349–355 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`New.DiscreteSeries.UnitarySignFrame`](02-New.DiscreteSeries.UnitarySignFrame.md#frag-c2fba7de), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`definiteCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0816a14b), [`exists_sub_one_mul_definiteCols_eq`](06-exists_sub_one_mul_definiteCols_eq.md#frag-cd827f8c), [`subOnePair_besselPairHom_fst`](09-isProperMap_besselPairHom_fst-and-3-more.md#frag-e20bc129), [`subOnePair_besselPairHom_snd`](09-isProperMap_besselPairHom_fst-and-3-more.md#frag-3b08c63d) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

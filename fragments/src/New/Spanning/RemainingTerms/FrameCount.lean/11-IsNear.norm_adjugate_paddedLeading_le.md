@@ -38,6 +38,8 @@ content_hash: 553bdd13aac4
 
 **Depends on:**
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G`, `frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`IsNear`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-c81775c9) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`paddedLeading`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
@@ -69,7 +71,7 @@ lemma IsNear.norm_adjugate_paddedLeading_le [S.IsAdmissible] {γ : S.G E} (h_nea
     ‖Φ v ((paddedLeading j (S.frameProducts γ)).adjugate k l)‖ ≤
       S.b ^ ((2 + 134 * 𝔰.n) * 𝔰.ϱ) := by
 ```
-<sub>`frag:6f80ac33` · L324–333 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`IsNear`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-c81775c9), [`paddedLeading`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
+<sub>`frag:6f80ac33` · L324–333 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`IsNear`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-c81775c9), [`paddedLeading`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +100,7 @@ TODO(agent): one line saying what this block is.
   have h_adj := norm_adjugate_le_pow h_entry k l
   rwa [← RingHom.map_adjugate] at h_adj
 ```
-<sub>`frag:55e09d74` · L335–343 · uses [`paddedLeading`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`IsNear.norm_frameProducts_le`](../../Unfolding/Terms.lean/33-IsNear.norm_frameProducts_le.md#frag-7676d091), [`norm_adjugate_le_pow`](06-norm_adjugate_le_pow.md#frag-687a4c1d)</sub>
+<sub>`frag:55e09d74` · L335–343 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`paddedLeading`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`IsNear.norm_frameProducts_le`](../../Unfolding/Terms.lean/33-IsNear.norm_frameProducts_le.md#frag-7676d091), [`norm_adjugate_le_pow`](06-norm_adjugate_le_pow.md#frag-687a4c1d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

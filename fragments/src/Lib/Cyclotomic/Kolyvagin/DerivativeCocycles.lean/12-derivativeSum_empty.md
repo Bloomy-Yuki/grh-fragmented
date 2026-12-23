@@ -37,6 +37,7 @@ content_hash: f42ed0f87676
 
 **Depends on:**
 - [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a)
+- [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
 - [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 
@@ -63,7 +64,7 @@ lemma derivativeSum_empty :
         (ψ (a : ZMod (N * l ^ n)).val : QuotSpan (l ^ n : O)) := by
   simp [derivativeSum]
 ```
-<sub>`frag:f76f3675` · L258–265 · uses [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a), [`ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b), [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202)</sub>
+<sub>`frag:f76f3675` · L258–265 · uses [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b), [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

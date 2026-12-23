@@ -38,6 +38,8 @@ content_hash: 782423b52854
 
 **Depends on:**
 - [`Shape.Form.besselS`](../FloorGroups.lean/43-Shape.Form.besselH-and-1-more.md#frag-6c3f0a52) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.besselU0`, `frameMatrix`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`mem_besselU0_iff`](../../../Adelic/Witt/WittTheorem.lean/26-mem_besselU0_iff.md#frag-6b227406) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`besselS_le_normalizer_besselU`](../FloorGroups.lean/48-besselS_le_normalizer_besselU.md#frag-b2d0df2d) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -63,7 +65,7 @@ TODO(agent): one line saying what this block is.
 `besselS` normalises `besselU0`, the group of the elements of `besselU` that fix the frame. -/
 lemma besselS_le_normalizer_besselU0 : T.besselS ≤ Subgroup.normalizer T.besselU0 := by
 ```
-<sub>`frag:78cad825` · L320–322 · uses [`Shape.Form.besselS`](../FloorGroups.lean/43-Shape.Form.besselH-and-1-more.md#frag-6c3f0a52), [`Shape.Form.besselU0`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70)</sub>
+<sub>`frag:78cad825` · L320–322 · uses [`Shape.Form.besselS`](../FloorGroups.lean/43-Shape.Form.besselH-and-1-more.md#frag-6c3f0a52), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.besselU0`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ TODO(agent): one line saying what this block is.
       rw [h_frame, mul_one, hs_inv, ← mul_assoc, frameMatrix_mul_besselH _ hh, frameMatrix_mul hv]
     _ = 1 := by simpa using (mem_besselU0_iff.1 (one_mem T.besselU0)).2
 ```
-<sub>`frag:5779213b` · L324–334 · uses [`mem_besselU0_iff`](../../../Adelic/Witt/WittTheorem.lean/26-mem_besselU0_iff.md#frag-6b227406), [`besselS_le_normalizer_besselU`](../FloorGroups.lean/48-besselS_le_normalizer_besselU.md#frag-b2d0df2d), [`_root_.New.mem_besselS`](13-_root_.New.mem_besselS.md#frag-26efae7c), [`frameMatrix`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711), [`frameMatrix_mul_besselH`](../FloorGroups.lean/46-frameMatrix_mul_besselH-and-3-more.md#frag-19cd0e90), [`frameMatrix_mul`](../../../Adelic/Witt/WittTheorem.lean/30-frameMatrix_mul.md#frag-7222b0bb), [`Shape.Form.besselU0`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70)</sub>
+<sub>`frag:5779213b` · L324–334 · uses [`mem_besselU0_iff`](../../../Adelic/Witt/WittTheorem.lean/26-mem_besselU0_iff.md#frag-6b227406), [`besselS_le_normalizer_besselU`](../FloorGroups.lean/48-besselS_le_normalizer_besselU.md#frag-b2d0df2d), [`_root_.New.mem_besselS`](13-_root_.New.mem_besselS.md#frag-26efae7c), [`frameMatrix`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711), [`frameMatrix_mul_besselH`](../FloorGroups.lean/46-frameMatrix_mul_besselH-and-3-more.md#frag-19cd0e90), [`frameMatrix_mul`](../../../Adelic/Witt/WittTheorem.lean/30-frameMatrix_mul.md#frag-7222b0bb), [`Shape.Form.besselU0`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

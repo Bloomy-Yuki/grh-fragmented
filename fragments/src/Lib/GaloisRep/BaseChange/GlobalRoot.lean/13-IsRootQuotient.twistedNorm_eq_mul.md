@@ -37,12 +37,12 @@ content_hash: 858d296e67ad
 
 **Depends on:**
 - [`IsRootQuotient`](../Defs.lean/09-IsRootQuotient-and-1-more.md#frag-019a5fcf) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
+- [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`twistedNorm`](../Defs.lean/02-twistedNorm.md#frag-36398821) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 - [`U.mapEnd`](../Defs.lean/04-IsTameAtLevel-and-2-more.md#frag-68ba8c56) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 - [`U.isRootQuotient_conj`](08-U.isRootQuotient_conj.md#frag-9a25676e)
 - [`U.isRootQuotient_map`](09-U.isRootQuotient_map.md#frag-cfa3cf4a)
 - [`twistedNorm_succ'`](../Defs.lean/08-twistedNorm_succ.md#frag-8559ac51) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
-- [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`aeval_semiconj`](../../../General/LinearAlgebra/MatrixPolynomials.lean/09-aeval_semiconj-and-1-more.md#frag-a6a5047a) · `src/Lib/General/LinearAlgebra/MatrixPolynomials.lean`
 - [`map_aeval_matrix`](../../../General/LinearAlgebra/MatrixPolynomials.lean/07-map_aeval_matrix.md#frag-ba6129b9) · `src/Lib/General/LinearAlgebra/MatrixPolynomials.lean`
 - [`U.existsUnique_isRootQuotient`](10-U.existsUnique_isRootQuotient.md#frag-eee3ff47)
@@ -70,7 +70,7 @@ lemma IsRootQuotient.twistedNorm_eq_mul
     (h_isUnit : IsUnit (aeval γ.val.val z)) :
     twistedNorm (mapEnd hσ) p c = γ * twistedNorm (mapEnd hσ) p (a⁻¹ * c) := by
 ```
-<sub>`frag:a41f1b92` · L394–402 · uses [`IsRootQuotient`](../Defs.lean/09-IsRootQuotient-and-1-more.md#frag-019a5fcf), [`twistedNorm`](../Defs.lean/02-twistedNorm.md#frag-36398821), [`U.mapEnd`](../Defs.lean/04-IsTameAtLevel-and-2-more.md#frag-68ba8c56)</sub>
+<sub>`frag:a41f1b92` · L394–402 · uses [`IsRootQuotient`](../Defs.lean/09-IsRootQuotient-and-1-more.md#frag-019a5fcf), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`twistedNorm`](../Defs.lean/02-twistedNorm.md#frag-36398821), [`U.mapEnd`](../Defs.lean/04-IsTameAtLevel-and-2-more.md#frag-68ba8c56)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +121,7 @@ TODO(agent): one line saying what this block is.
 
 end New
 ```
-<sub>`frag:4bbd7c36` · L404–434 · uses [`twistedNorm`](../Defs.lean/02-twistedNorm.md#frag-36398821), [`IsRootQuotient`](../Defs.lean/09-IsRootQuotient-and-1-more.md#frag-019a5fcf), [`U.mapEnd`](../Defs.lean/04-IsTameAtLevel-and-2-more.md#frag-68ba8c56), [`U.isRootQuotient_conj`](08-U.isRootQuotient_conj.md#frag-9a25676e), [`U.isRootQuotient_map`](09-U.isRootQuotient_map.md#frag-cfa3cf4a), [`twistedNorm_succ'`](../Defs.lean/08-twistedNorm_succ.md#frag-8559ac51), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`aeval_semiconj`](../../../General/LinearAlgebra/MatrixPolynomials.lean/09-aeval_semiconj-and-1-more.md#frag-a6a5047a) +2 more</sub>
+<sub>`frag:4bbd7c36` · L404–434 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`twistedNorm`](../Defs.lean/02-twistedNorm.md#frag-36398821), [`IsRootQuotient`](../Defs.lean/09-IsRootQuotient-and-1-more.md#frag-019a5fcf), [`U.mapEnd`](../Defs.lean/04-IsTameAtLevel-and-2-more.md#frag-68ba8c56), [`U.isRootQuotient_conj`](08-U.isRootQuotient_conj.md#frag-9a25676e), [`U.isRootQuotient_map`](09-U.isRootQuotient_map.md#frag-cfa3cf4a), [`twistedNorm_succ'`](../Defs.lean/08-twistedNorm_succ.md#frag-8559ac51), [`aeval_semiconj`](../../../General/LinearAlgebra/MatrixPolynomials.lean/09-aeval_semiconj-and-1-more.md#frag-a6a5047a) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

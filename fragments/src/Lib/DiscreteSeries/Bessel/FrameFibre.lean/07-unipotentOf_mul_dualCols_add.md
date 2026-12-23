@@ -38,6 +38,7 @@ content_hash: f5bccf13e22a
 
 **Depends on:**
 - [`UnipotentParams`, `dualCols`, `isotropicCols`, `definiteCols`](../Basic.lean/08-G1-and-9-more.md#frag-7af6305b) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`unipotentOf`](../Basic.lean/17-unipotentOf.md#frag-43e8e383) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`skewOfReal`](../../../General/LinearAlgebra/HermitianMatrices.lean/16-skewOfReal.md#frag-01255770) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 - [`inclMatrix_gram_eq_one`, `inclMatrix_gram_eq_zero`, `inclMatrix_gram_mul_eq_zero`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-64cef6d8) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -68,7 +69,7 @@ theorem unipotentOf_mul_dualCols_add (q : 𝔰.UnipotentParams) (a : Matrix (Fin
     Matrix.mul_assoc, inclMatrix_gram_eq_one, inclMatrix_gram_eq_zero, inclMatrix_gram_mul_eq_zero]
   abel
 ```
-<sub>`frag:bf1c584b` · L196–207 · uses [`UnipotentParams`](../Basic.lean/08-G1-and-9-more.md#frag-7af6305b), [`unipotentOf`](../Basic.lean/17-unipotentOf.md#frag-43e8e383), [`dualCols`](../Basic.lean/08-G1-and-9-more.md#frag-ada6e5f7), [`isotropicCols`](../Basic.lean/08-G1-and-9-more.md#frag-7bb435d4), [`skewOfReal`](../../../General/LinearAlgebra/HermitianMatrices.lean/16-skewOfReal.md#frag-01255770), [`definiteCols`](../Basic.lean/08-G1-and-9-more.md#frag-0816a14b), [`inclMatrix_gram_eq_one`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-64cef6d8), [`inclMatrix_gram_eq_zero`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-978f506c) +1 more</sub>
+<sub>`frag:bf1c584b` · L196–207 · uses [`UnipotentParams`](../Basic.lean/08-G1-and-9-more.md#frag-7af6305b), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`unipotentOf`](../Basic.lean/17-unipotentOf.md#frag-43e8e383), [`dualCols`](../Basic.lean/08-G1-and-9-more.md#frag-ada6e5f7), [`isotropicCols`](../Basic.lean/08-G1-and-9-more.md#frag-7bb435d4), [`skewOfReal`](../../../General/LinearAlgebra/HermitianMatrices.lean/16-skewOfReal.md#frag-01255770), [`definiteCols`](../Basic.lean/08-G1-and-9-more.md#frag-0816a14b), [`inclMatrix_gram_eq_one`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-64cef6d8) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

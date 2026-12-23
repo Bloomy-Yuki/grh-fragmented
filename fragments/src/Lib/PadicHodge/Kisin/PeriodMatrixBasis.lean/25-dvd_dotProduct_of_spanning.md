@@ -38,8 +38,9 @@ content_hash: bbcae72390b6
 
 **Depends on:**
 - [`IsPeriodMatrix`](10-IsPeriodMatrix.md#frag-ec41f219)
-- [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`E`](../Charts.lean/20-E.md#frag-8b1e2845) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
@@ -47,6 +48,8 @@ content_hash: bbcae72390b6
 - [`exists_dotProduct_pow_smul_sub_mul_mem_span_pow`](24-exists_dotProduct_pow_smul_sub_mul_mem_span_pow.md#frag-7410a58a)
 - [`dvd_dotProduct_of_dvd_dotProduct_pow_smul`](23-dvd_dotProduct_of_dvd_dotProduct_pow_smul.md#frag-275ce2c1)
 - [`dvd_of_forall_exists_sub_mem_span_pow`](../../PeriodRings/Ainf.lean/61-dvd_of_forall_exists_sub_mem_span_pow.md#frag-fc433b1d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Ainf.prime_p`](../../PeriodRings/Ainf.lean/58-tau_dvd_of_theta_frobEnd-and-1-more.md#frag-bbbbe592) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Ainf.prime_xi`](../../PeriodRings/Ainf.lean/63-Ainf.prime_xi-and-1-more.md#frag-b7475a11) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
 - [`exists_basis`](26-exists_basis.md#frag-e0b8e96f)
@@ -79,7 +82,7 @@ lemma dvd_dotProduct_of_spanning (hU : c.IsPeriodMatrix U h v) {Q : Matrix d d A
   exact dvd_dotProduct_of_dvd_dotProduct_pow_smul hδ l x N
     (dvd_of_forall_exists_sub_mem_span_pow prime_p.not_isUnit prime_xi.not_isUnit hδ h_approx)
 ```
-<sub>`frag:e7048d11` · L664–680 · uses [`IsPeriodMatrix`](10-IsPeriodMatrix.md#frag-ec41f219), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`exists_dotProduct_pow_smul_sub_mul_mem_span_pow`](24-exists_dotProduct_pow_smul_sub_mul_mem_span_pow.md#frag-7410a58a) +2 more</sub>
+<sub>`frag:e7048d11` · L664–680 · uses [`IsPeriodMatrix`](10-IsPeriodMatrix.md#frag-ec41f219), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

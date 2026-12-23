@@ -35,7 +35,8 @@ content_hash: df88f69b305f
 <!-- frag:links -->
 **Source:** [`src/Lib/Cohomology/Hodge/DepthVanishing.lean` L132–138](../../../../../../src/Lib/Cohomology/Hodge/DepthVanishing.lean#L132-L138) · **File overview:** [DepthVanishing.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
 
 **Used by:**
 - [`IsClosedClass.relFreeAb_iSup_commaUnitLocus`](08-IsClosedClass.relFreeAb_iSup_commaUnitLocus.md#frag-ec11b78d)
@@ -59,7 +60,7 @@ private def commaUnitLocus (g : c.baseAlg) :
   obj X := {t | IsUnit ((X.hom t.1).1 g)}
   map a _ h := congr(IsUnit (($a.w _).1 g)).mpr (h.map a.right.1.1)
 ```
-<sub>`frag:81817338` · L132–138</sub>
+<sub>`frag:81817338` · L132–138 · uses [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

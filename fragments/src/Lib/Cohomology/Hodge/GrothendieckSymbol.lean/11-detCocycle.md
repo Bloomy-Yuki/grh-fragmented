@@ -39,9 +39,13 @@ content_hash: 7cc7c85a995d
 - [`abCoker`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-4927a93c) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`boundary`, `reindexWitness`](../../Etale/BijectiveComparisons.lean/02-witnessed-and-2-more.md#frag-7e0ebe40) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`jouanolouRel`](06-jouanolouRel.md#frag-a2ada371)
+- [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`affineSpace`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-123aff76) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`abCoker.desc`](../../Etale/Basic.lean/60-abCoker.desc.md#frag-bc75c168) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`detCochain`](09-detCochain.md#frag-72e5ac9a)
+- [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`freeAb.hom_ext`](../../Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`sum_minor_eq_mul_det`](10-sum_minor_eq_mul_det.md#frag-f3803797)
 - [`sum_app_apply`](../../Etale/Basic.lean/56-sum_app_apply.md#frag-6a3eef7d) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -86,7 +90,7 @@ def detCocycle : abCoker (boundary (jouanolouRel f) d) ⟶ hodgeCoeff :=
       simpa [boundary, sum_app_apply, -NatTrans.app_sum, ← smul_assoc, sum_smul, reindexWitness]
         using congrArg (· • ω.app c (.of v)) h_sum
 ```
-<sub>`frag:c8a37e1a` · L234–255 · uses [`abCoker`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-4927a93c), [`boundary`](../../Etale/BijectiveComparisons.lean/02-witnessed-and-2-more.md#frag-7e0ebe40), [`jouanolouRel`](06-jouanolouRel.md#frag-a2ada371), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`abCoker.desc`](../../Etale/Basic.lean/60-abCoker.desc.md#frag-bc75c168), [`detCochain`](09-detCochain.md#frag-72e5ac9a), [`freeAb.hom_ext`](../../Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e), [`sum_minor_eq_mul_det`](10-sum_minor_eq_mul_det.md#frag-f3803797) +2 more</sub>
+<sub>`frag:c8a37e1a` · L234–255 · uses [`abCoker`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-4927a93c), [`boundary`](../../Etale/BijectiveComparisons.lean/02-witnessed-and-2-more.md#frag-7e0ebe40), [`jouanolouRel`](06-jouanolouRel.md#frag-a2ada371), [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`affineSpace`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-123aff76), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`abCoker.desc`](../../Etale/Basic.lean/60-abCoker.desc.md#frag-bc75c168) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

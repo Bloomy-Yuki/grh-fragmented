@@ -36,6 +36,8 @@ content_hash: 9bd2e4040611
 **Source:** [`src/New/Determinant/AuxiliaryForms/PathData.lean` L255–264](../../../../../../src/New/Determinant/AuxiliaryForms/PathData.lean#L255-L264) · **File overview:** [PathData.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsConjKernelPair`](../../../../Lib/Weil/Seesaw.lean/04-IsConjKernelPair-and-1-more.md#frag-2fb1d4bc) · `src/Lib/Weil/Seesaw.lean`
 - [`gridKernel`](10-gridKernel-and-2-more.md#frag-511795e9)
 - [`isConjKernelPair_kernelPair`](../../../../Lib/Weil/Seesaw.lean/05-isConjKernelPair_kernelPair.md#frag-84fda2c9) · `src/Lib/Weil/Seesaw.lean`
@@ -76,7 +78,7 @@ lemma isConjKernelPair_gridKernel (h_le : i ≤ D.m ∧ j ≤ D.m) :
   grw [gapThreshold, D.card_gridIndex_le h_le.1 h_le.2]
   simpa using D.nat_le_of_hasLogBound
 ```
-<sub>`frag:b9420410` · L255–264 · uses [`IsConjKernelPair`](../../../../Lib/Weil/Seesaw.lean/04-IsConjKernelPair-and-1-more.md#frag-2fb1d4bc), [`gridKernel`](10-gridKernel-and-2-more.md#frag-511795e9), [`isConjKernelPair_kernelPair`](../../../../Lib/Weil/Seesaw.lean/05-isConjKernelPair_kernelPair.md#frag-84fda2c9), [`hasGap_gridParam`](../../../UpperBound/Objects/Parameters.lean/40-hasGap_gridParam.md#frag-4b9ed18d), [`gapThreshold`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-5c71ec21), [`card_gridIndex_le`](../../../UpperBound/Objects/Parameters.lean/24-card_gridIndex_le.md#frag-3aa64cae), [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c)</sub>
+<sub>`frag:b9420410` · L255–264 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsConjKernelPair`](../../../../Lib/Weil/Seesaw.lean/04-IsConjKernelPair-and-1-more.md#frag-2fb1d4bc), [`gridKernel`](10-gridKernel-and-2-more.md#frag-511795e9), [`isConjKernelPair_kernelPair`](../../../../Lib/Weil/Seesaw.lean/05-isConjKernelPair_kernelPair.md#frag-84fda2c9), [`hasGap_gridParam`](../../../UpperBound/Objects/Parameters.lean/40-hasGap_gridParam.md#frag-4b9ed18d), [`gapThreshold`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-5c71ec21), [`card_gridIndex_le`](../../../UpperBound/Objects/Parameters.lean/24-card_gridIndex_le.md#frag-3aa64cae) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

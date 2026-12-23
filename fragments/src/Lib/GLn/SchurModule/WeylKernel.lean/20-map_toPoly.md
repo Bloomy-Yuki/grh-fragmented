@@ -37,6 +37,7 @@ content_hash: 1f863fc00ff0
 
 **Depends on:**
 - [`toPoly`](../Basic.lean/16-weylGramOver-and-3-more.md#frag-a32a34a6) · `src/Lib/GLn/SchurModule/Basic.lean`
+- [`WeylIndexFamily`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
 - [`exists_eval_detPowToPoly_eq_mul_branchKernel`](../../Branching/IntegralMap.lean/09-exists_eval_detPowToPoly_eq_mul_branchKernel.md#frag-0f14e891) · `src/Lib/GLn/Branching/IntegralMap.lean`
@@ -58,7 +59,7 @@ content_hash: 1f863fc00ff0
 lemma map_toPoly : MvPolynomial.map φ (toPoly n κ ξ) = toPoly n κ (φ ∘ ξ) := by
   simp [toPoly, ← C_mul', linearCombination_apply, mulVec, dotProduct]
 ```
-<sub>`frag:050898ef` · L407–409 · uses [`toPoly`](../Basic.lean/16-weylGramOver-and-3-more.md#frag-a32a34a6)</sub>
+<sub>`frag:050898ef` · L407–409 · uses [`toPoly`](../Basic.lean/16-weylGramOver-and-3-more.md#frag-a32a34a6), [`WeylIndexFamily`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

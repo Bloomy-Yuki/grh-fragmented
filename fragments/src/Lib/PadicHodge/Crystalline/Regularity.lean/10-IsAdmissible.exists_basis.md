@@ -43,7 +43,8 @@ content_hash: 45b563f5ee36
 - [`tensorAction_smul`](../Basic.lean/27-baseChange_eq_periodTensorMap-and-1-more.md#frag-30663056) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`fontaine_regularity`](08-fontaine_regularity.md#frag-f594cbea)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsAdmissible.of_retraction`](11-IsAdmissible.of_retraction.md#frag-c18e68da)
 <!-- /frag:links -->
 
 <a id="frag-13a5cd61"></a>

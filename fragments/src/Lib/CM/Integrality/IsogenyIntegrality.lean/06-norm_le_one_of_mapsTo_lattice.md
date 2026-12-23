@@ -92,7 +92,7 @@ TODO(agent): one line saying what this block is.
       (C.rescale_translatedY_mem_integralSeriesRing hN)
   rwa [coeff_rescale, C'.isSeriesGenerator_translatedY.coeff_one, pow_one, mul_one] at h_le
 ```
-<sub>`frag:6cfd0d4a` · L138–144 · uses [`exists_isIsogeny_of_mul_mem_lattice`](../../Sigma/Basic.lean/08-exists_isIsogeny_of_mul_mem_lattice.md#frag-4829b6cd), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`isSeriesGenerator_translatedY`](../../FormalGroup/IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b), [`rescale_translatedY_mem_integralSeriesRing`](04-rescale_translatedY_mem_integralSeriesRing.md#frag-1ee14d0d)</sub>
+<sub>`frag:6cfd0d4a` · L138–144 · uses [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`exists_isIsogeny_of_mul_mem_lattice`](../../Sigma/Basic.lean/08-exists_isIsogeny_of_mul_mem_lattice.md#frag-4829b6cd), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`isSeriesGenerator_translatedY`](../../FormalGroup/IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b), [`rescale_translatedY_mem_integralSeriesRing`](04-rescale_translatedY_mem_integralSeriesRing.md#frag-1ee14d0d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

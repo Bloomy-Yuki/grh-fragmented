@@ -38,8 +38,8 @@ content_hash: b5fd262fb6af
 
 **Depends on:**
 - [`IsHeckeOfType`, `eulerProd`, `heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_analyticAt_one_mul_eulerProd`](26-exists_analyticAt_one_mul_eulerProd.md#frag-e1f1ec6c)
-- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`eulerProd_erase`](../EulerProduct.lean/14-eulerProd_erase.md#frag-9b04cf73) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
@@ -67,7 +67,7 @@ lemma exists_analyticAt_one_eulerProd (h : IsHeckeOfType ψ n) (hS : S.Finite) (
     ∃ F : ℝ → ℂ, AnalyticAt ℝ F 1 ∧
       ∀ᶠ s : ℝ in nhds 1, 1 < s → F s = eulerProd (heckeCoeff ψ S) s := by
 ```
-<sub>`frag:3b7d5105` · L859–865 · uses [`IsHeckeOfType`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e), [`eulerProd`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7)</sub>
+<sub>`frag:3b7d5105` · L859–865 · uses [`IsHeckeOfType`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`eulerProd`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +104,7 @@ TODO(agent): one line saying what this block is.
   rw [h_eq s hs, heckeCoeff, heckeCoeff, hP T s hs, hP S s hs]
   ring
 ```
-<sub>`frag:935eb77a` · L867–883 · uses [`exists_analyticAt_one_mul_eulerProd`](26-exists_analyticAt_one_mul_eulerProd.md#frag-e1f1ec6c), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`eulerProd_erase`](../EulerProduct.lean/14-eulerProd_erase.md#frag-9b04cf73), [`norm_eq_one`](09-norm_eq_one.md#frag-e7f283fb), [`heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7)</sub>
+<sub>`frag:935eb77a` · L867–883 · uses [`exists_analyticAt_one_mul_eulerProd`](26-exists_analyticAt_one_mul_eulerProd.md#frag-e1f1ec6c), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`eulerProd_erase`](../EulerProduct.lean/14-eulerProd_erase.md#frag-9b04cf73), [`norm_eq_one`](09-norm_eq_one.md#frag-e7f283fb), [`heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

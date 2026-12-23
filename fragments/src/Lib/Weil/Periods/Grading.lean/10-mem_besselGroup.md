@@ -38,6 +38,8 @@ content_hash: d8e7dcbe7e67
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`besselGroup`](09-besselGroup.md#frag-1c1be7eb)
+- [`Grading`](03-Grading.md#frag-8d1e1435)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`gradeOf`](04-gradeOf.md#frag-87d30951)
 - [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6)
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -67,7 +69,7 @@ lemma mem_besselGroup {g : G E ε} :
   -- `gradeOf` is a local simp lemma, which would unfold the grades on one side only.
   simp [besselGroup, -gradeOf]
 ```
-<sub>`frag:4a48c2a6` · L185–194 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`gradeOf`](04-gradeOf.md#frag-87d30951), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67)</sub>
+<sub>`frag:4a48c2a6` · L185–194 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`gradeOf`](04-gradeOf.md#frag-87d30951), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

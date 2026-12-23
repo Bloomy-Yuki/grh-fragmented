@@ -37,13 +37,16 @@ content_hash: adaf1949e6ca
 
 **Depends on:**
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`Ω`, `decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Ω`, `ClosurePlace`, `decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsCompletionEmb`](../../Places/DecompositionCompletion.lean/15-IsCompletionEmb.md#frag-dfd3a11b) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`localArtin`](../../GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`IsLocalArtin`](../../GaloisCohomology/ContinuousCocycles.lean/23-IsLocalArtin.md#frag-d2810938) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`isLocalGalois_and_residueCard_eq_and_isUniformiser`](../../Places/DecompositionCompletion.lean/24-isLocalGalois_and_residueCard_eq_and_isUniformiser.md#frag-15e14453) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`isClassOfInvariant_classOfInvariant`](../InvariantMap.lean/06-isClassOfInvariant_classOfInvariant.md#frag-a70f2b84) · `src/Lib/ClassField/Local/InvariantMap.lean`
 - [`exists_hom_abelianLift_eq`](../../../General/Groups/ProfiniteCharacters.lean/25-exists_hom_abelianLift_eq.md#frag-49acdcf7) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
 - [`cyclicClass`](../../GaloisCohomology/ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
@@ -86,7 +89,7 @@ lemma isLocalArtin_localArtin {p : ℕ} [Fact p.Prime] [Algebra (LocField w) (Pa
     IsLocalArtin (decompGroup Γ A) (fixedFieldOf (decompGroup Γ A)) A
       (f.comp (Units.map (algebraMap K (LocField w)).toMonoidHom)) := by
 ```
-<sub>`frag:2f161623` · L320–335 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsCompletionEmb`](../../Places/DecompositionCompletion.lean/15-IsCompletionEmb.md#frag-dfd3a11b), [`localArtin`](../../GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9), [`IsLocalArtin`](../../GaloisCohomology/ContinuousCocycles.lean/23-IsLocalArtin.md#frag-d2810938), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d)</sub>
+<sub>`frag:2f161623` · L320–335 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsCompletionEmb`](../../Places/DecompositionCompletion.lean/15-IsCompletionEmb.md#frag-dfd3a11b), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`localArtin`](../../GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9), [`IsLocalArtin`](../../GaloisCohomology/ContinuousCocycles.lean/23-IsLocalArtin.md#frag-d2810938), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -132,7 +135,7 @@ TODO(agent): one line saying what this block is.
   rw [← agree] at hf
   exact ⟨hf, spec⟩
 ```
-<sub>`frag:c05249d8` · L337–362 · uses [`isLocalGalois_and_residueCard_eq_and_isUniformiser`](../../Places/DecompositionCompletion.lean/24-isLocalGalois_and_residueCard_eq_and_isUniformiser.md#frag-15e14453), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`exists_hom_abelianLift_eq`](../../../General/Groups/ProfiniteCharacters.lean/25-exists_hom_abelianLift_eq.md#frag-49acdcf7), [`cyclicClass`](../../GaloisCohomology/ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896), [`DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`IsLocalArtin`](../../GaloisCohomology/ContinuousCocycles.lean/23-IsLocalArtin.md#frag-d2810938), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153) +6 more</sub>
+<sub>`frag:c05249d8` · L337–362 · uses [`isLocalGalois_and_residueCard_eq_and_isUniformiser`](../../Places/DecompositionCompletion.lean/24-isLocalGalois_and_residueCard_eq_and_isUniformiser.md#frag-15e14453), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`isClassOfInvariant_classOfInvariant`](../InvariantMap.lean/06-isClassOfInvariant_classOfInvariant.md#frag-a70f2b84), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`exists_hom_abelianLift_eq`](../../../General/Groups/ProfiniteCharacters.lean/25-exists_hom_abelianLift_eq.md#frag-49acdcf7), [`cyclicClass`](../../GaloisCohomology/ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

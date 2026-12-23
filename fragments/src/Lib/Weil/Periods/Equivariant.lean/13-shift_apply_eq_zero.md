@@ -37,6 +37,8 @@ content_hash: 28b032bdbbb2
 
 **Depends on:**
 - [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`shift`](../Grading.lean/24-shift.md#frag-eafc9104) · `src/Lib/Weil/Periods/Grading.lean`
 - [`gradeOf_inr`](../Grading.lean/05-gradeOf_inl-and-1-more.md#frag-e5b47a96) · `src/Lib/Weil/Periods/Grading.lean`
 
@@ -58,7 +60,7 @@ omit [Fintype X] in
 `gradeOf b = gradeOf a + 2`. -/
 lemma shift_apply_eq_zero {a b : ι} (hab : Y.gradeOf b ≠ Y.gradeOf a + 2) : Y.shift a b = 0 := by
 ```
-<sub>`frag:b44978df` · L188–191 · uses [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`shift`](../Grading.lean/24-shift.md#frag-eafc9104)</sub>
+<sub>`frag:b44978df` · L188–191 · uses [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`shift`](../Grading.lean/24-shift.md#frag-eafc9104)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +90,7 @@ TODO(agent): one line saying what this block is.
       omega
     simp [shift, h_ne]
 ```
-<sub>`frag:9d8fd114` · L193–202 · uses [`shift`](../Grading.lean/24-shift.md#frag-eafc9104), [`gradeOf_inr`](../Grading.lean/05-gradeOf_inl-and-1-more.md#frag-e5b47a96)</sub>
+<sub>`frag:9d8fd114` · L193–202 · uses [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`shift`](../Grading.lean/24-shift.md#frag-eafc9104), [`gradeOf_inr`](../Grading.lean/05-gradeOf_inl-and-1-more.md#frag-e5b47a96)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

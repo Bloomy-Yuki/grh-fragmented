@@ -48,6 +48,7 @@ content_hash: b1525d448a34
 - [`New.strongIntegral`](../../../General/Analysis/HolomorphicIntegrals.lean/02-New.strongIntegral.md#frag-42e0ccae) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 - [`New.strongIntegral_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/05-New.strongIntegral_apply-and-1-more.md#frag-2e294b7b) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 - [`Space.isContPeriodic_ratPoints`](21-Space.isContPeriodic_ratPoints.md#frag-eb2b8219)
+- [`IsContPeriodic.integrable_out`](../../../Adelic/QuotientMeasure/Basic.lean/38-IsContPeriodic.integrable_out-and-1-more.md#frag-bda0be9d) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
 - [`exists_norm_schrodingerOp_le_of_isShortPair`](../KernelDecay.lean/11-exists_norm_schrodingerOp_le_of_isShortPair.md#frag-11f36ef3) · `src/Lib/Weil/DualPair/KernelDecay.lean`
@@ -78,7 +79,7 @@ lemma Space.exists_eq_subspaceMean {E n : Type} [Field E] [CMType E] [WeilData E
   exact ⟨strongIntegral (Measure.addHaarMeasure ⊤) A, strongIntegral_apply _ A
     fun f ↦ (isContPeriodic_ratPoints h_iso h_inv f).integrable_out⟩
 ```
-<sub>`frag:a168ae68` · L404–418 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`Space.subspaceMean`](18-Space.subspaceMean.md#frag-2e6bab7b), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) +6 more</sub>
+<sub>`frag:a168ae68` · L404–418 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`Space.subspaceMean`](18-Space.subspaceMean.md#frag-2e6bab7b), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

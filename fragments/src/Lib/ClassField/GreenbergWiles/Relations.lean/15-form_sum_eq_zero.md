@@ -36,6 +36,8 @@ content_hash: 626470aa3031
 **Source:** [`src/Lib/ClassField/GreenbergWiles/Relations.lean` L352–428](../../../../../../src/Lib/ClassField/GreenbergWiles/Relations.lean#L352-L428) · **File overview:** [Relations.lean](README.md)
 
 **Depends on:**
+- [`RelationSetting`](03-RelationSetting.md#frag-4b97ca99)
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`Ω`, `DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) · `src/Lib/ClassField/Places/GaloisDefs.lean`
@@ -46,6 +48,7 @@ content_hash: 626470aa3031
 - [`exists_cocycle_three_values`](11-exists_cocycle_three_values.md#frag-04a31598)
 - [`form_one_eq_zero`](13-form_one_eq_zero.md#frag-ac4b5eb1)
 - [`cocycles_mono`](09-cocycles_mono-and-1-more.md#frag-b90d712a)
+- [`IsLargeLevel.SplitPlaces.apply_inertia_eq_zero`](../SplitPrimeReciprocity.lean/14-IsLargeLevel.SplitPlaces.apply_inertia_eq_zero.md#frag-a07c3922) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`apply_eq_zero_of_notMem`](10-apply_eq_zero_of_notMem.md#frag-8ced89c7)
 
 **Used by:**
@@ -87,7 +90,7 @@ lemma form_sum_eq_zero (hS : ∀ v ∈ D.localPrimes, ↑q ∈ v.asIdeal)
     (hx : x ∈ D.cocycles (range fun j : J ↦ (p j).prime)) : ∑ j : J,
       ν (p j).frob (x (p j).tameGenerator) = 0 := by
 ```
-<sub>`frag:52a1102a` · L352–376 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e), [`cocycles`](04-cocycles-and-1-more.md#frag-823ec41b), [`SplitPrime`](02-SplitPrime.md#frag-066aadda)</sub>
+<sub>`frag:52a1102a` · L352–376 · uses [`RelationSetting`](03-RelationSetting.md#frag-4b97ca99), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -158,7 +161,7 @@ TODO(agent): one line saying what this block is.
       simp [x_γ]
     _ = 0 := hν _ diff_mem
 ```
-<sub>`frag:5ac4e3d8` · L378–428 · uses [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e), [`cocycles`](04-cocycles-and-1-more.md#frag-823ec41b), [`exists_cocycle_three_values`](11-exists_cocycle_three_values.md#frag-04a31598), [`form_one_eq_zero`](13-form_one_eq_zero.md#frag-ac4b5eb1), [`cocycles_mono`](09-cocycles_mono-and-1-more.md#frag-b90d712a), [`apply_eq_zero_of_notMem`](10-apply_eq_zero_of_notMem.md#frag-8ced89c7)</sub>
+<sub>`frag:5ac4e3d8` · L378–428 · uses [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`RelationSetting`](03-RelationSetting.md#frag-4b97ca99), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e), [`cocycles`](04-cocycles-and-1-more.md#frag-823ec41b), [`exists_cocycle_three_values`](11-exists_cocycle_three_values.md#frag-04a31598), [`form_one_eq_zero`](13-form_one_eq_zero.md#frag-ac4b5eb1) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

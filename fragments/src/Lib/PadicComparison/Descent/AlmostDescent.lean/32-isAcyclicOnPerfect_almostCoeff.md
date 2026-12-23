@@ -46,6 +46,7 @@ content_hash: 3a6e2ac0f54c
 - [`PadicTest.perfectTilt`](../../../General/Algebra/PerfectAlgebras.lean/03-PerfectAlg-and-3-more.md#frag-6e284209) · `src/Lib/General/Algebra/PerfectAlgebras.lean`
 - [`PadicTest`](../TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`isAcyclicAt_perfectTilt`](31-isAcyclicAt_perfectTilt.md#frag-bf0e90ef)
+- [`IsBijective.precomp_of_bijective`](../../../Cohomology/Etale/BijectiveComparisons.lean/39-IsBijective.precomp_of_bijective.md#frag-00a3395d) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 
 **Used by:**
 - [`hasLineFormula_locallyConstant`](../../../Cohomology/ProjectiveLine/ConstantLineFormula.lean/15-hasLineFormula_locallyConstant.md#frag-dedec35f) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
@@ -83,7 +84,7 @@ end New.Variety
 
 end
 ```
-<sub>`frag:9e8730db` · L982–998 · uses [`pFlat`](../TestCategory.lean/26-perfectRing_locConstAlg-and-3-more.md#frag-271f07b8), [`IsAcyclicOnPerfect`](29-IsAcyclicOnPerfect.md#frag-a0b6a122), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`almostCoeff`](02-tensorCoeff-and-1-more.md#frag-6ce15659), [`tilt`](../TestCategory.lean/17-tilt.md#frag-cedda30f), [`reprBy`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`PadicTest.perfectTilt`](../../../General/Algebra/PerfectAlgebras.lean/03-PerfectAlg-and-3-more.md#frag-6e284209), [`PadicTest`](../TestCategory.lean/13-PadicTest.md#frag-23861aed) +1 more</sub>
+<sub>`frag:9e8730db` · L982–998 · uses [`pFlat`](../TestCategory.lean/26-perfectRing_locConstAlg-and-3-more.md#frag-271f07b8), [`IsAcyclicOnPerfect`](29-IsAcyclicOnPerfect.md#frag-a0b6a122), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`almostCoeff`](02-tensorCoeff-and-1-more.md#frag-6ce15659), [`tilt`](../TestCategory.lean/17-tilt.md#frag-cedda30f), [`reprBy`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`PadicTest.perfectTilt`](../../../General/Algebra/PerfectAlgebras.lean/03-PerfectAlg-and-3-more.md#frag-6e284209), [`PadicTest`](../TestCategory.lean/13-PadicTest.md#frag-23861aed) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

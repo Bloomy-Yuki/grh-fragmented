@@ -37,6 +37,7 @@ content_hash: 96affe6c961c
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean` L382–433](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean#L382-L433) · **File overview:** [FloorFibre.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`LeFibreMeasure`](../../../General/Measure/FibreMeasure.lean/04-LeFibreMeasure.md#frag-6ec2c5a8) · `src/Lib/General/Measure/FibreMeasure.lean`
 - [`dualPoint`](15-dualPoint.md#frag-42c4c370)
 - [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -76,7 +77,7 @@ lemma leFibreMeasure_heisenbergMeasure (a : Fin 𝔰.ϱ) :
       ((2 : ENNReal)⁻¹ • (complexPlace.heisenbergMeasure a).map
         fun u : 𝔰.G₁ ↦ (u : Matrix 𝔰.BesselIndex 𝔰.BesselIndex ℂ) *ᵥ Pi.single (eStar a) 1) := by
 ```
-<sub>`frag:26b20147` · L382–390 · uses [`LeFibreMeasure`](../../../General/Measure/FibreMeasure.lean/04-LeFibreMeasure.md#frag-6ec2c5a8), [`dualPoint`](15-dualPoint.md#frag-42c4c370), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`J₁`](../../Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`complexPlace`](../ComplexPlace.lean/02-complexPlace.md#frag-0b0e72b3), [`G₁`](../../Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326)</sub>
+<sub>`frag:26b20147` · L382–390 · uses [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`LeFibreMeasure`](../../../General/Measure/FibreMeasure.lean/04-LeFibreMeasure.md#frag-6ec2c5a8), [`dualPoint`](15-dualPoint.md#frag-42c4c370), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`J₁`](../../Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`complexPlace`](../ComplexPlace.lean/02-complexPlace.md#frag-0b0e72b3), [`G₁`](../../Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -138,7 +139,7 @@ TODO(agent): one line saying what this block is.
           lintegral_const_mul', lintegral_prod, lintegral_smul_measure, smul_eq_mul]
     _ = ∫⁻ y, K y ∂volume.map (dualPoint a) := (lintegral_map_dualPoint a hq hK).symm
 ```
-<sub>`frag:9abdefba` · L392–433 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`J₁`](../../Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`dualPoint`](15-dualPoint.md#frag-42c4c370), [`G₁`](../../Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`_root_.New.Floors.TraceOne.heisenbergElem`](../FloorMeasures.lean/02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b) +7 more</sub>
+<sub>`frag:9abdefba` · L392–433 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`J₁`](../../Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`dualPoint`](15-dualPoint.md#frag-42c4c370), [`G₁`](../../Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

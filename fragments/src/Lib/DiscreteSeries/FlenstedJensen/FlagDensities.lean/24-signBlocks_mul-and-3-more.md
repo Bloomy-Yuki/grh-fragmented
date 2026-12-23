@@ -85,7 +85,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 theorem det_signBlocks : (signBlocks ε a b).det = a.det * b.det := by simp [signBlocks]
 ```
-<sub>`frag:b41a725d` · L630–630 · uses [`signBlocks`](23-PosIndex-and-2-more.md#frag-053d2871)</sub>
+<sub>`frag:b41a725d` · L630–630 · uses [`signBlocks`](23-PosIndex-and-2-more.md#frag-053d2871), [`PosIndex`](23-PosIndex-and-2-more.md#frag-aeb42a37), [`NegIndex`](23-PosIndex-and-2-more.md#frag-f3fa80ef)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -133,7 +133,7 @@ omit [DecidableEq n] in
 theorem conjTranspose_signBlocks : (signBlocks ε a b)ᴴ = signBlocks ε aᴴ bᴴ := by
   simp [signBlocks, fromBlocks_conjTranspose]
 ```
-<sub>`frag:c21b5e99` · L640–642 · uses [`signBlocks`](23-PosIndex-and-2-more.md#frag-053d2871)</sub>
+<sub>`frag:c21b5e99` · L640–642 · uses [`signBlocks`](23-PosIndex-and-2-more.md#frag-053d2871), [`PosIndex`](23-PosIndex-and-2-more.md#frag-aeb42a37), [`NegIndex`](23-PosIndex-and-2-more.md#frag-f3fa80ef)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

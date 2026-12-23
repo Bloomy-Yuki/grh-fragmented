@@ -36,7 +36,10 @@ content_hash: d0fe88a79675
 **Source:** [`src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean` L258–263](../../../../../../src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean#L258-L263) · **File overview:** [FiniteTateIntegral.lean](README.md)
 
 **Depends on:**
+- [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`IsHeckeOfType`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
+- [`exists_hasPrimeDensity`](../../../ClassField/HeckeL/ContinuationAtOne.lean/30-exists_hasPrimeDensity.md#frag-a39feb20) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
+- [`ne_one`](../../../ClassField/HeckeL/ContinuationAtOne.lean/11-ne_one.md#frag-718a75c0) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
 - [`SplitTameChar.weight_ne_zero`](03-SplitTameChar.weight_ne_zero-and-2-more.md#frag-d30e94c4)
 
 **Used by:**
@@ -59,7 +62,7 @@ lemma continuousOn_L : ContinuousOn (𝔠.character.L 𝔠.ramifiedPlaces) (Ici 
   exact (h_hecke.exists_hasPrimeDensity (by simp [Finite.star])
     (h_hecke.ne_one (smul_ne_zero two_ne_zero 𝔠.weight_ne_zero))).1
 ```
-<sub>`frag:87a87af6` · L258–263 · uses [`IsHeckeOfType`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e), [`SplitTameChar.weight_ne_zero`](03-SplitTameChar.weight_ne_zero-and-2-more.md#frag-d30e94c4)</sub>
+<sub>`frag:87a87af6` · L258–263 · uses [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`IsHeckeOfType`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e), [`exists_hasPrimeDensity`](../../../ClassField/HeckeL/ContinuationAtOne.lean/30-exists_hasPrimeDensity.md#frag-a39feb20), [`ne_one`](../../../ClassField/HeckeL/ContinuationAtOne.lean/11-ne_one.md#frag-718a75c0), [`SplitTameChar.weight_ne_zero`](03-SplitTameChar.weight_ne_zero-and-2-more.md#frag-d30e94c4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,7 +39,9 @@ content_hash: 5fc0172d3b34
 **Depends on:**
 - [`IsNeat`](../../HeckeTower/HeckeData.lean/47-IsNeat.md#frag-9a660044) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`IsRegularHecke`, `countTerm`, `heckeCosetFn`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-3ba079e7) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`heckeAlgebra`](../../HeckeTower/HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`IsCuspidalType`, `conjAtSplit`, `MarkedTriple`, `invAutInFrame`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0408b8f5) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`fixedToEigen`](../../HeckeTower/HeckeData.lean/05-fixedToEigen.md#frag-b15aa0d2) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
@@ -88,7 +90,7 @@ lemma finsum_countTerm_eq_zero_of_reducible (hN : IsNeat n 𝔑) (h_regular : Is
     (hu : ∀ P : E[X], Irreducible P → u P = 0) (ε : Prop) :
     ∑ᶠ c : orbitRel.Quotient (GL n E) (MarkedTriple (levelGU n 𝔑) n), countTerm ε f u c = 0 := by
 ```
-<sub>`frag:8e5776ac` · L696–708 · uses [`IsNeat`](../../HeckeTower/HeckeData.lean/47-IsNeat.md#frag-9a660044), [`IsRegularHecke`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-3ba079e7), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`IsCuspidalType`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0408b8f5), [`fixedToEigen`](../../HeckeTower/HeckeData.lean/05-fixedToEigen.md#frag-b15aa0d2), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`conjAtSplit`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38), [`MarkedTriple`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504) +1 more</sub>
+<sub>`frag:8e5776ac` · L696–708 · uses [`IsNeat`](../../HeckeTower/HeckeData.lean/47-IsNeat.md#frag-9a660044), [`IsRegularHecke`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-3ba079e7), [`heckeAlgebra`](../../HeckeTower/HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`IsCuspidalType`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0408b8f5), [`fixedToEigen`](../../HeckeTower/HeckeData.lean/05-fixedToEigen.md#frag-b15aa0d2), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -132,7 +134,7 @@ TODO(agent): one line saying what this block is.
 
 end Reducible
 ```
-<sub>`frag:bd3df7c8` · L710–733 · uses [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`GU`](../../Uniformisation/AdelicFrames.lean/06-GU.md#frag-bf85dc1f), [`finsum_orbits_eq_zero_of_blocks`](06-finsum_orbits_eq_zero_of_blocks.md#frag-cebb87a2), [`blockOf`](30-blockOf.md#frag-59af05b5), [`mem_blockOf_self`](31-blockOf_markedTriple-and-1-more.md#frag-b4b9e8e9), [`blockOf_smul`](32-blockOf_smul.md#frag-1c47e4f3), [`markedTriple`](20-markedTriple.md#frag-2d9c4665), [`markedTriple_out`](21-markedTriple_out-and-4-more.md#frag-b0fdfc16) +13 more</sub>
+<sub>`frag:bd3df7c8` · L710–733 · uses [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`GU`](../../Uniformisation/AdelicFrames.lean/06-GU.md#frag-bf85dc1f), [`finsum_orbits_eq_zero_of_blocks`](06-finsum_orbits_eq_zero_of_blocks.md#frag-cebb87a2), [`blockOf`](30-blockOf.md#frag-59af05b5), [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`mem_blockOf_self`](31-blockOf_markedTriple-and-1-more.md#frag-b4b9e8e9), [`blockOf_smul`](32-blockOf_smul.md#frag-1c47e4f3), [`markedTriple`](20-markedTriple.md#frag-2d9c4665) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

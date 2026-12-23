@@ -37,12 +37,12 @@ content_hash: 75237c865c52
 
 **Depends on:**
 - [`HasFlatValues`](../Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`H`, `restrictAlong`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`TensorClassFamily`](04-TensorClassFamily.md#frag-b4641183)
-- [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`TotalH.comp`](../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
-- [`map`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`map`, `_root_.CategoryTheory.Abelian.Ext.toTotalH`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`abTensor`](../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
@@ -76,7 +76,7 @@ structure IsTensorClass [HasFlatValues N] [HasFlatValues K] (ξ : H N K 2)
     (E : Type 1) [Category.{0} E] (ψ : E ⥤ D) :
     map (restrictAlong ψ) (h D φ S).toTotalH = (h E (ψ ⋙ φ) (ψ ⋙ S)).toTotalH
 ```
-<sub>`frag:0cc5a6e2` · L117–132 · uses [`HasFlatValues`](../Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1), [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`TensorClassFamily`](04-TensorClassFamily.md#frag-b4641183), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`TotalH.comp`](../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`map`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`abTensor`](../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054) +1 more</sub>
+<sub>`frag:0cc5a6e2` · L117–132 · uses [`HasFlatValues`](../Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`TensorClassFamily`](04-TensorClassFamily.md#frag-b4641183), [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`TotalH.comp`](../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`map`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`abTensor`](../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

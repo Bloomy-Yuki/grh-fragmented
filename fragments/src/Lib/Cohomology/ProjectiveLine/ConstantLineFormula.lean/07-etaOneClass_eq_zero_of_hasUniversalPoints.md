@@ -49,11 +49,16 @@ content_hash: 0f534bf50c77
 - [`projLine`](../ChernClass.lean/23-projLine.md#frag-8aee368c) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`TorsionCoeff`](../../TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`etaOneClass`](03-etaOneClass.md#frag-3ee0a4d7)
+- [`HasUniversalPoints`](../../Etale/BijectiveComparisons.lean/43-HasUniversalPoints.md#frag-3f5593a0) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`cupClass`](../ChernClass.lean/58-cupClass-and-2-more.md#frag-06e68764) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`freeAbMap`](../../Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`testOfPoint`, `projLineAlong`](../ChernClass.lean/24-projLinePow-and-3-more.md#frag-3154a796) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`TotalH.comp`](../../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`comp_id`, `pullbackAlong_id`](../../Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-047304dc) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`TorsionCoeff.onElements`](../../TorsionTheories.lean/33-TorsionCoeff.onElements.md#frag-f4f6080a) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`comp_pull_etaOneClass_eq_pullbackAlong_oneLocConst`](06-comp_pull_etaOneClass_eq_pullbackAlong_oneLocConst.md#frag-5b03c5c1)
+- [`Comparison.HasUniversalPoints.on_elements`](../../TorsionTheories.lean/11-Comparison.HasUniversalPoints.on_elements.md#frag-3536e825) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`_root_.CategoryTheory.Abelian.Ext.toTotalH`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-24bbc14a) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
 - [`hasLineFormula_of_lerayHirsch_ne_zero`](14-hasLineFormula_of_lerayHirsch_ne_zero.md#frag-91d68b19)
@@ -82,7 +87,7 @@ lemma etaOneClass_eq_zero_of_hasUniversalPoints {c : TestOver A}
         (TorsionCoeff.mk (locConstAlong g) h_torsion h_descent).cupClass.toTotalH = 0) :
     etaOneClass c = 0 := by
 ```
-<sub>`frag:9faec28f` · L207–219 · uses [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`onePointFunctor`](../../TorsionTheories.lean/02-onePointFunctor.md#frag-7a2e18ec), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`Comparison.restrict`](../../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`Theory.locallyConstant`](../../TorsionTheories.lean/31-Theory.locallyConstant.md#frag-2195e6c8), [`locConstAlong`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-e376fe5f), [`HasZariskiDescent`](../../Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-33a9aa63), [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb) +6 more</sub>
+<sub>`frag:9faec28f` · L207–219 · uses [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`onePointFunctor`](../../TorsionTheories.lean/02-onePointFunctor.md#frag-7a2e18ec), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`Comparison.restrict`](../../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`Theory.locallyConstant`](../../TorsionTheories.lean/31-Theory.locallyConstant.md#frag-2195e6c8), [`locConstAlong`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-e376fe5f), [`HasZariskiDescent`](../../Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-33a9aa63), [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +127,7 @@ TODO(agent): one line saying what this block is.
   have h_injective : Function.Injective P := (hu.on_elements.isBijective 2).injective
   exact (map_eq_zero_iff P h_injective).mp h_pull_two
 ```
-<sub>`frag:2473c8de` · L221–240 · uses [`Comparison.restrict`](../../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`projLine`](../ChernClass.lean/23-projLine.md#frag-8aee368c), [`Theory.locallyConstant`](../../TorsionTheories.lean/31-Theory.locallyConstant.md#frag-2195e6c8), [`freeAbMap`](../../Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`testOfPoint`](../ChernClass.lean/24-projLinePow-and-3-more.md#frag-3154a796), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) +14 more</sub>
+<sub>`frag:2473c8de` · L221–240 · uses [`Comparison.restrict`](../../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`projLine`](../ChernClass.lean/23-projLine.md#frag-8aee368c), [`Theory.locallyConstant`](../../TorsionTheories.lean/31-Theory.locallyConstant.md#frag-2195e6c8), [`freeAbMap`](../../Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`testOfPoint`](../ChernClass.lean/24-projLinePow-and-3-more.md#frag-3154a796), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

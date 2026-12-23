@@ -36,6 +36,9 @@ content_hash: d925de54a651
 **Source:** [`src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean` L384–406](../../../../../../src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean#L384-L406) · **File overview:** [ValuationAtNonSplitPrimes.lean](README.md)
 
 **Depends on:**
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`IsMarked`](../MarkedPrimes.lean/03-IsMarked.md#frag-2ab13cba) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
@@ -74,7 +77,7 @@ lemma IsMarked.notMem_asIdeal (hQ : p.Coprime ϑ.normQ) {Λ : Finset (FinPlace D
       l.asIdeal ∧
     ↑D.N ∉ l.asIdeal := by
 ```
-<sub>`frag:0d46da8e` · L384–395 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsMarked`](../MarkedPrimes.lean/03-IsMarked.md#frag-2ab13cba), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037)</sub>
+<sub>`frag:0d46da8e` · L384–395 · uses [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsMarked`](../MarkedPrimes.lean/03-IsMarked.md#frag-2ab13cba), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +107,7 @@ TODO(agent): one line saying what this block is.
   refine ⟨h_level, h_piM, ?_, h_N⟩
   simpa using h_piMBar
 ```
-<sub>`frag:242c2b1c` · L397–406 · uses [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`IsMarked.not_dvd_M_mul_N`](../MarkedPrimes.lean/17-IsMarked.card_le-and-4-more.md#frag-2eb4001e), [`IsMarked.natCast_mem_asIdeal`](../MarkedPrimes.lean/23-IsMarked.natCast_mem_asIdeal-and-2-more.md#frag-73b63fae), [`natCast_mem_iff_dvd`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/21-exists_natCast_mem-and-3-more.md#frag-e2ece18a), [`piM_mul_star`](../../../Derivatives/Field/ChosenPlaces.lean/03-piM_mul_star-and-2-more.md#frag-dcf6a956)</sub>
+<sub>`frag:242c2b1c` · L397–406 · uses [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsMarked.not_dvd_M_mul_N`](../MarkedPrimes.lean/17-IsMarked.card_le-and-4-more.md#frag-2eb4001e), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`IsMarked.natCast_mem_asIdeal`](../MarkedPrimes.lean/23-IsMarked.natCast_mem_asIdeal-and-2-more.md#frag-73b63fae), [`natCast_mem_iff_dvd`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/21-exists_natCast_mem-and-3-more.md#frag-e2ece18a), [`piM_mul_star`](../../../Derivatives/Field/ChosenPlaces.lean/03-piM_mul_star-and-2-more.md#frag-dcf6a956)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

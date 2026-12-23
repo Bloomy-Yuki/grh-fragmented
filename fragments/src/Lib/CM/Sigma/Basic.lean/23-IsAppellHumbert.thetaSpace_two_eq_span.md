@@ -41,6 +41,7 @@ content_hash: 88c3e22cd489
 - [`IsAppellHumbert.theta_eq_zero_iff_mem_lattice`](21-IsAppellHumbert.theta_eq_zero_iff_mem_lattice.md#frag-4c3caac5)
 - [`IsAppellHumbert.deriv_theta_ne_zero`](22-IsAppellHumbert.deriv_theta_ne_zero.md#frag-d99ec991)
 - [`IsAppellHumbert.thetaSpace_two_eq_span_pair`](19-IsAppellHumbert.thetaSpace_two_eq_span_pair.md#frag-e8836747)
+- [`RealComplexForm.thetaSpace`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/06-RealComplexForm.thetaSpace.md#frag-3e28dbfa) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -66,7 +67,7 @@ lemma IsAppellHumbert.thetaSpace_two_eq_span [IsAppellHumbert L.hermitianForm χ
   ⟨fun _ ↦ theta_eq_zero_iff_mem_lattice hf hf_ne hf_zero,
     fun _ ↦ deriv_theta_ne_zero hf hf_ne hf_zero, thetaSpace_two_eq_span_pair hf hf_ne hf_zero⟩
 ```
-<sub>`frag:a04d92c8` · L427–437 · uses [`IsAppellHumbert`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`IsAppellHumbert.theta_eq_zero_iff_mem_lattice`](21-IsAppellHumbert.theta_eq_zero_iff_mem_lattice.md#frag-4c3caac5), [`IsAppellHumbert.deriv_theta_ne_zero`](22-IsAppellHumbert.deriv_theta_ne_zero.md#frag-d99ec991), [`IsAppellHumbert.thetaSpace_two_eq_span_pair`](19-IsAppellHumbert.thetaSpace_two_eq_span_pair.md#frag-e8836747)</sub>
+<sub>`frag:a04d92c8` · L427–437 · uses [`IsAppellHumbert`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`IsAppellHumbert.theta_eq_zero_iff_mem_lattice`](21-IsAppellHumbert.theta_eq_zero_iff_mem_lattice.md#frag-4c3caac5), [`IsAppellHumbert.deriv_theta_ne_zero`](22-IsAppellHumbert.deriv_theta_ne_zero.md#frag-d99ec991), [`IsAppellHumbert.thetaSpace_two_eq_span_pair`](19-IsAppellHumbert.thetaSpace_two_eq_span_pair.md#frag-e8836747), [`RealComplexForm.thetaSpace`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/06-RealComplexForm.thetaSpace.md#frag-3e28dbfa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: b079a31f5f83
 
 **Depends on:**
 - [`TriangleForm`, `triangleRep`](12-TriangleForm-and-3-more.md#frag-c69b9dc3)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`triangleBase`, `triangleBaseLevel`](14-triangleBaseLevel-and-1-more.md#frag-9cbc89f7)
 
 **Used by:**
@@ -58,7 +60,7 @@ lemma mem_triangleBase_iff (v : D.TriangleForm z 0 0) :
   change (∀ u : D.triangleBaseLevel z, D.triangleRep z 0 0 u.val v = (1 : ℂ) • v) ↔ _
   simp
 ```
-<sub>`frag:e9acaa4d` · L289–292 · uses [`TriangleForm`](12-TriangleForm-and-3-more.md#frag-c69b9dc3), [`triangleBase`](14-triangleBaseLevel-and-1-more.md#frag-9cbc89f7), [`triangleBaseLevel`](14-triangleBaseLevel-and-1-more.md#frag-ac3c8c87), [`triangleRep`](12-TriangleForm-and-3-more.md#frag-adb437a7)</sub>
+<sub>`frag:e9acaa4d` · L289–292 · uses [`TriangleForm`](12-TriangleForm-and-3-more.md#frag-c69b9dc3), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`triangleBase`](14-triangleBaseLevel-and-1-more.md#frag-9cbc89f7), [`triangleBaseLevel`](14-triangleBaseLevel-and-1-more.md#frag-ac3c8c87), [`triangleRep`](12-TriangleForm-and-3-more.md#frag-adb437a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

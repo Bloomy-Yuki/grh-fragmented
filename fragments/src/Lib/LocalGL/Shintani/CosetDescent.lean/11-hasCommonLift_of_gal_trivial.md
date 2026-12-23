@@ -37,6 +37,7 @@ content_hash: d0ecc3119912
 
 **Depends on:**
 - [`Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
+- [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`virtualChars`](../../../General/Groups/CharacterTheory.lean/08-virtualChars.md#frag-a84b3dc0) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`HasCommonLift`, `GalSemidirect`, `DescendsTo`](02-galActionGL-and-5-more.md#frag-5e9b9349)
 - [`DescendsOnCoset`](../CosetRootChoice.lean/02-DescendsOnCoset-and-2-more.md#frag-fa9b6b7a) · `src/Lib/LocalGL/Shintani/CosetRootChoice.lean`
@@ -64,7 +65,7 @@ lemma hasCommonLift_of_gal_trivial [Finite k'] (h_triv : ∀ σ : Gal(k'/k), σ 
     (h_ev : ∀ g : GL n k, F'.evalGL (g.map (algebraMap k k')) = F.evalGL g) :
     HasCommonLift Z F F' n := by
 ```
-<sub>`frag:fc2081ee` · L279–285 · uses [`Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1), [`virtualChars`](../../../General/Groups/CharacterTheory.lean/08-virtualChars.md#frag-a84b3dc0), [`HasCommonLift`](02-galActionGL-and-5-more.md#frag-5e9b9349)</sub>
+<sub>`frag:fc2081ee` · L279–285 · uses [`Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1), [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`virtualChars`](../../../General/Groups/CharacterTheory.lean/08-virtualChars.md#frag-a84b3dc0), [`HasCommonLift`](02-galActionGL-and-5-more.md#frag-5e9b9349)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ TODO(agent): one line saying what this block is.
   have h_desc_k' : DescendsTo (F'.evalGL ∘ π) F' := by simp_all [π, DescendsTo, DescendsOnCoset]
   exact ⟨F'.evalGL ∘ π, comp_mem_virtualChars h π, h_desc_k, h_desc_k'⟩
 ```
-<sub>`frag:8ba5ba89` · L287–295 · uses [`GalSemidirect`](02-galActionGL-and-5-more.md#frag-cae79d18), [`DescendsTo`](02-galActionGL-and-5-more.md#frag-74c0cf67), [`Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1), [`DescendsOnCoset`](../CosetRootChoice.lean/02-DescendsOnCoset-and-2-more.md#frag-fa9b6b7a), [`comp_mem_virtualChars`](../../../General/Groups/CharacterTheory.lean/17-comp_mem_virtualChars.md#frag-7dd38ae9)</sub>
+<sub>`frag:8ba5ba89` · L287–295 · uses [`GalSemidirect`](02-galActionGL-and-5-more.md#frag-cae79d18), [`DescendsTo`](02-galActionGL-and-5-more.md#frag-74c0cf67), [`Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1), [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`DescendsOnCoset`](../CosetRootChoice.lean/02-DescendsOnCoset-and-2-more.md#frag-fa9b6b7a), [`comp_mem_virtualChars`](../../../General/Groups/CharacterTheory.lean/17-comp_mem_virtualChars.md#frag-7dd38ae9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

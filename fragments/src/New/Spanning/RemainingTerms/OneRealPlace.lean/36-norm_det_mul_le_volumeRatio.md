@@ -38,13 +38,14 @@ content_hash: 885921131bc1
 
 **Depends on:**
 - [`RealPlace.IsTriangularBasis`](26-RealPlace.IsTriangularBasis.md#frag-5e012748)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G₁`, `FrameMatrix`, `J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`NormOnePairOccursFrom`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`RealPlace.subframeBlock`, `RealPlace.subframeCols`](21-RealPlace.subframeCols-and-1-more.md#frag-dfa8dba3)
 - [`RealPlace.differenceX₀`, `RealPlace.imageBasis`](34-RealPlace.imageBasis-and-1-more.md#frag-d51c2e8a)
 - [`volumeRatio`](07-volumeRatio.md#frag-ca537f51)
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`gram_differenceX₀`](35-conjTranspose_frameCols_mul_J1_mul_sub_eq_zero-and-1-more.md#frag-3eed81c2)
 - [`RealPlace.posSemidef_neg_gram_mul_frameCols`](09-RealPlace.posSemidef_neg_gram_mul_frameCols.md#frag-8197e28f)
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -52,8 +53,10 @@ content_hash: 885921131bc1
 - [`ostrowski_taussky`](../../../../Lib/General/Analysis/GaussianIntegral.lean/04-ostrowski_taussky.md#frag-587b40e3) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 - [`isNegativeBasis`](29-isNegativeBasis.md#frag-a542ff28)
 - [`conjTranspose_subframeCols_mul_J₁_mul_eq`](28-conjTranspose_subframeCols_mul_J1_mul_eq.md#frag-2ec2ee8d)
+- [`RealPlace.IsNegativeBasis.volumeRatio_eq`](23-RealPlace.IsNegativeBasis.volumeRatio_eq.md#frag-f5d6a8ac)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`RealPlace.exists_majorant_volumeRatio_inv_pow`](43-RealPlace.exists_majorant_volumeRatio_inv_pow.md#frag-396890c7)
 <!-- /frag:links -->
 
 <a id="frag-417ee92c"></a>
@@ -78,7 +81,7 @@ lemma norm_det_mul_le_volumeRatio (h : IsTriangularBasis hi y Z ω L)
     ‖(subframeBlock hi Z).det‖ * ‖(1 + differenceX₀ hi γ Z ω L * (differenceX₀ hi γ Z ω L)ᴴ).det‖ ≤
       2 ^ (i + 1) * ‖L.det‖ ^ 2 * volumeRatio γ y := by
 ```
-<sub>`frag:417ee92c` · L703–714 · uses [`RealPlace.IsTriangularBasis`](26-RealPlace.IsTriangularBasis.md#frag-5e012748), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`NormOnePairOccursFrom`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304), [`RealPlace.subframeBlock`](21-RealPlace.subframeCols-and-1-more.md#frag-dfa8dba3), [`RealPlace.differenceX₀`](34-RealPlace.imageBasis-and-1-more.md#frag-d51c2e8a), [`volumeRatio`](07-volumeRatio.md#frag-ca537f51)</sub>
+<sub>`frag:417ee92c` · L703–714 · uses [`RealPlace.IsTriangularBasis`](26-RealPlace.IsTriangularBasis.md#frag-5e012748), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`NormOnePairOccursFrom`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304), [`RealPlace.subframeBlock`](21-RealPlace.subframeCols-and-1-more.md#frag-dfa8dba3) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +139,7 @@ TODO(agent): one line saying what this block is.
 
 end RealPlace.IsTriangularBasis
 ```
-<sub>`frag:55828173` · L716–753 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`RealPlace.imageBasis`](34-RealPlace.imageBasis-and-1-more.md#frag-70219aeb), [`RealPlace.differenceX₀`](34-RealPlace.imageBasis-and-1-more.md#frag-d51c2e8a), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`gram_differenceX₀`](35-conjTranspose_frameCols_mul_J1_mul_sub_eq_zero-and-1-more.md#frag-3eed81c2), [`RealPlace.posSemidef_neg_gram_mul_frameCols`](09-RealPlace.posSemidef_neg_gram_mul_frameCols.md#frag-8197e28f), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`RealPlace.subframeIndex`](19-RealPlace.subframeIndex.md#frag-076b2876) +6 more</sub>
+<sub>`frag:55828173` · L716–753 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`RealPlace.imageBasis`](34-RealPlace.imageBasis-and-1-more.md#frag-70219aeb), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`RealPlace.differenceX₀`](34-RealPlace.imageBasis-and-1-more.md#frag-d51c2e8a), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`gram_differenceX₀`](35-conjTranspose_frameCols_mul_J1_mul_sub_eq_zero-and-1-more.md#frag-3eed81c2) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

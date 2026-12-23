@@ -50,6 +50,7 @@ content_hash: e0ca616b24b9
 **Used by:**
 - [`enorm_besselS_mul`](31-enorm_besselS_mul.md#frag-aced7685)
 - [`New.sum_enorm_sq_integral_mul_star`](../../../../New/Spanning/Bessel/OpenCellBound.lean/08-New.sum_enorm_sq_integral_mul_star.md#frag-06828059) · `src/New/Spanning/Bessel/OpenCellBound.lean`
+- [`New.RealPlace.lintegral_gramSection_integral_le`](../../../../New/Spanning/Bessel/SobolevBound.lean/19-New.RealPlace.lintegral_gramSection_integral_le.md#frag-63c1a26c) · `src/New/Spanning/Bessel/SobolevBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-5535a34a"></a>
@@ -119,7 +120,7 @@ TODO(agent): one line saying what this block is.
     _ = ‖∫ y : 𝔰.G₁, A (β y • W (g * y)) ∂μ‖ₑ := by simp [← ofReal_norm, norm_smul]
     _ = ‖∫ y : 𝔰.G₁, β y • W (g * y) ∂μ‖ₑ := by rw [A.integral_comp_comm, A.enorm_map]
 ```
-<sub>`frag:3fad292a` · L697–711 · uses [`exists_besselU_mul_toBesselH`](../Basic.lean/05-exists_besselU_mul_toBesselH.md#frag-8887ec03), [`DiscreteSeries.besselValueRep`](../Basic.lean/32-DiscreteSeries.besselValueRep.md#frag-f79d5a19), [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`toBesselH`](../Basic.lean/02-toBesselH.md#frag-2923d17c), [`wave`](../../../General/Groups/BesselGroups.lean/05-wave.md#frag-4e47bdb4), [`simpleRootSum`](../../Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02)</sub>
+<sub>`frag:3fad292a` · L697–711 · uses [`exists_besselU_mul_toBesselH`](../Basic.lean/05-exists_besselU_mul_toBesselH.md#frag-8887ec03), [`DiscreteSeries.besselValueRep`](../Basic.lean/32-DiscreteSeries.besselValueRep.md#frag-f79d5a19), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`toBesselH`](../Basic.lean/02-toBesselH.md#frag-2923d17c), [`wave`](../../../General/Groups/BesselGroups.lean/05-wave.md#frag-4e47bdb4), [`simpleRootSum`](../../Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

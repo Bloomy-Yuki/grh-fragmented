@@ -38,6 +38,7 @@ content_hash: ce1d357584e7
 **Depends on:**
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Space.IsStd`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0) · `src/Lib/Weil/Construction/ThetaJets.lean`
 - [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`Λ`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
@@ -54,6 +55,7 @@ content_hash: ce1d357584e7
 - [`resolutionShift`, `resolutionFormCoeff`](../TightFrames.lean/29-resolutionShift-and-2-more.md#frag-00b36ce1) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`monomialSection`](../../../../Lib/CM/Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`zetaCoordThetaTranslate`, `zetaLinearSeries`](06-zetaCoordThetaTranslate-and-1-more.md#frag-5c971887)
+- [`IsTightFrame.repeat_vectors`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/04-IsTightFrame.repeat_vectors.md#frag-c292b3f3) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
 
 **Used by:**
 - [`exists_isThetaProduct_cmCurve`](10-exists_isThetaProduct_cmCurve.md#frag-59c62679)
@@ -75,7 +77,7 @@ lemma exists_isThetaProduct [DecidableEq n] (V : Space (P.E s) n ε) [V.IsStd] {
     {Ω : ℂˣ} {e : ℕ+} (he : Ω.val * e ∈ C.Λ) (h_area : C.area = ‖Ω.val‖ ^ 2 * √P.d / 2) :
     ∃ F : 𝒮 V, IsThetaProduct V C Ω e F := by
 ```
-<sub>`frag:a8d9c5bc` · L176–180 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`Space.IsStd`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`IsThetaProduct`](07-IsThetaProduct.md#frag-b270e041)</sub>
+<sub>`frag:a8d9c5bc` · L176–180 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Space.IsStd`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`IsThetaProduct`](07-IsThetaProduct.md#frag-b270e041)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +116,7 @@ TODO(agent): one line saying what this block is.
       monomialSection, resolutionFormCoeff, Fintype.prod_prod_type, Fintype.prod_sigma,
       Finset.prod_pow, zetaCoordThetaTranslate, zetaLinearSeries]
 ```
-<sub>`frag:4a38a739` · L182–200 · uses [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`exists_isResolutionProduct_of_isTightFrame`](../TightFrames.lean/39-exists_isResolutionProduct_of_isTightFrame.md#frag-5aab8b7c), [`isTightFrame_zeta_pow`](../TightFrames.lean/19-isTightFrame_zeta_pow.md#frag-e15244a1), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b), [`zetaCoord`](04-zetaCoord.md#frag-5c81d788) +7 more</sub>
+<sub>`frag:4a38a739` · L182–200 · uses [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`exists_isResolutionProduct_of_isTightFrame`](../TightFrames.lean/39-exists_isResolutionProduct_of_isTightFrame.md#frag-5aab8b7c), [`isTightFrame_zeta_pow`](../TightFrames.lean/19-isTightFrame_zeta_pow.md#frag-e15244a1), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

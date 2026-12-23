@@ -38,6 +38,7 @@ content_hash: e5d343fce3d1
 **Depends on:**
 - [`levelGU`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`conjAtSplit`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`SplitFinPlace`](../HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`continuous_ofSplitPlace`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/16-continuous_ofSplitPlace.md#frag-c1c98a79) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`Variety.isOpen_congruenceGL_span`](../../../Adelic/Unitary/CongruenceLevels.lean/10-Variety.isOpen_congruenceGL_span.md#frag-460d895a) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 
@@ -63,7 +64,7 @@ lemma isOpen_comap_conjAtSplit (h𝔑 : 𝔑 ≠ 0) :
     (Units.continuous_coe_inv.comp (continuous_ofSplitPlace w.2).subtype_val).matrix_transpose
   exact .and (by simp) ((isOpen_congruenceGL_span h𝔑).preimage h_cont)
 ```
-<sub>`frag:04709791` · L287–293 · uses [`levelGU`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`conjAtSplit`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38), [`continuous_ofSplitPlace`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/16-continuous_ofSplitPlace.md#frag-c1c98a79), [`Variety.isOpen_congruenceGL_span`](../../../Adelic/Unitary/CongruenceLevels.lean/10-Variety.isOpen_congruenceGL_span.md#frag-460d895a)</sub>
+<sub>`frag:04709791` · L287–293 · uses [`levelGU`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`conjAtSplit`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38), [`SplitFinPlace`](../HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`continuous_ofSplitPlace`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/16-continuous_ofSplitPlace.md#frag-c1c98a79), [`Variety.isOpen_congruenceGL_span`](../../../Adelic/Unitary/CongruenceLevels.lean/10-Variety.isOpen_congruenceGL_span.md#frag-460d895a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

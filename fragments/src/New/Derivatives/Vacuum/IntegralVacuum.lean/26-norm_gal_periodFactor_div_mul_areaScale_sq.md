@@ -42,6 +42,7 @@ content_hash: 260c72bb3750
 - [`cmCurve`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-fb041714) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`periodFactor`, `areaScale`](../TightFrames.lean/06-areaScale-and-2-more.md#frag-78421937) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`bigOmega`, `E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-85c1d2ed) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`PeriodPair.area`](../../../../Lib/CM/Sigma/Basic.lean/03-PeriodPair.area-and-2-more.md#frag-2a588ca5) · `src/Lib/CM/Sigma/Basic.lean`
 - [`vacuumRoot`](../../Field/WeilData.lean/28-vacuumRoot.md#frag-f28019c9) · `src/New/Derivatives/Field/WeilData.lean`
 - [`chowlaSelbergUnit`](../TightFrames.lean/04-chowlaSelbergUnit.md#frag-01d87698) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`chowlaSelbergConst`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-6306059c) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
@@ -73,7 +74,7 @@ lemma norm_gal_periodFactor_div_mul_areaScale_sq (P : Parameters) (s : ℕ) {σ 
     (h_area : (P.cmCurve.galConjugate σ).area = ‖Ω.val‖ ^ 2 * √P.d / 2) :
     ‖σ (P.periodFactor s) / Ω * P.areaScale‖ ^ 2 = (P.bigOmega s)⁻¹ := by
 ```
-<sub>`frag:3f98f17d` · L506–515 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`cmCurve`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-fb041714), [`periodFactor`](../TightFrames.lean/06-areaScale-and-2-more.md#frag-78421937), [`areaScale`](../TightFrames.lean/06-areaScale-and-2-more.md#frag-ef0e12ae), [`bigOmega`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-85c1d2ed)</sub>
+<sub>`frag:3f98f17d` · L506–515 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`cmCurve`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-fb041714), [`periodFactor`](../TightFrames.lean/06-areaScale-and-2-more.md#frag-78421937), [`areaScale`](../TightFrames.lean/06-areaScale-and-2-more.md#frag-ef0e12ae), [`bigOmega`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-85c1d2ed), [`PeriodPair.area`](../../../../Lib/CM/Sigma/Basic.lean/03-PeriodPair.area-and-2-more.md#frag-2a588ca5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
       rw [bigOmega]
       field [ne]
 ```
-<sub>`frag:20ab6eb8` · L517–527 · uses [`periodFactor`](../TightFrames.lean/06-areaScale-and-2-more.md#frag-78421937), [`areaScale`](../TightFrames.lean/06-areaScale-and-2-more.md#frag-ef0e12ae), [`vacuumRoot`](../../Field/WeilData.lean/28-vacuumRoot.md#frag-f28019c9), [`cmCurve`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-fb041714), [`chowlaSelbergUnit`](../TightFrames.lean/04-chowlaSelbergUnit.md#frag-01d87698), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`chowlaSelbergConst`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-6306059c), [`norm_gal_vacuumRoot`](../../Field/WeilData.lean/31-norm_gal_vacuumRoot.md#frag-6e5d8e7a) +2 more</sub>
+<sub>`frag:20ab6eb8` · L517–527 · uses [`periodFactor`](../TightFrames.lean/06-areaScale-and-2-more.md#frag-78421937), [`areaScale`](../TightFrames.lean/06-areaScale-and-2-more.md#frag-ef0e12ae), [`vacuumRoot`](../../Field/WeilData.lean/28-vacuumRoot.md#frag-f28019c9), [`cmCurve`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-fb041714), [`chowlaSelbergUnit`](../TightFrames.lean/04-chowlaSelbergUnit.md#frag-01d87698), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`chowlaSelbergConst`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-6306059c), [`norm_gal_vacuumRoot`](../../Field/WeilData.lean/31-norm_gal_vacuumRoot.md#frag-6e5d8e7a) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

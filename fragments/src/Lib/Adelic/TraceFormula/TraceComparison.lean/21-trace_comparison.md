@@ -51,6 +51,7 @@ content_hash: b433715b4a5d
 - [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`formRep`](../../AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`typeKernel`](../../AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`HasLargeGap`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`isCuspKernel_typeKernel`](../../AutomorphicForms/RealConvolution.lean/07-isCuspKernel_typeKernel.md#frag-c081ccb4) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
@@ -102,7 +103,7 @@ theorem trace_comparison [Nonempty n] [HasPrimitiveRoot5040 E] (hE : Even (Core.
     LinearMap.trace ℂ (levelSpace (V.formRep (typeKernel l s)) K) T =
       LinearMap.trace ℂ (levelSpace (V'.formRep (typeKernel l s')) K) T' := by
 ```
-<sub>`frag:da05420e` · L694–718 · uses [`HasPrimitiveRoot5040`](../../Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`toHCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) +7 more</sub>
+<sub>`frag:da05420e` · L694–718 · uses [`HasPrimitiveRoot5040`](../../Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`toHCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

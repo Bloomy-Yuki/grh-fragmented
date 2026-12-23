@@ -38,6 +38,8 @@ content_hash: f5c65f582f20
 
 **Depends on:**
 - [`reducedImage`, `reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -73,7 +75,7 @@ theorem exists_mulEquiv_reducedImage_besselH :
           stdLevel.reduceAt (p.2 : FinPlace E) k :=
   ⟨S.reducedImageBesselHEquiv, S.reducedImageBesselHEquiv_reduction_inclHFin⟩
 ```
-<sub>`frag:c25ef72a` · L570–581 · uses [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`reduction_inclHFin_mem_reducedImage_besselH`](25-reduction_inclHFin_mem_reducedImage_besselH.md#frag-746a9225) +3 more</sub>
+<sub>`frag:c25ef72a` · L570–581 · uses [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

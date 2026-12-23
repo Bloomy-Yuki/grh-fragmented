@@ -41,11 +41,11 @@ content_hash: c892b21b6271
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.det`](../../DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`ratCoordMatrix_eq`](../Grading.lean/41-ratCoordMatrix_eq-and-1-more.md#frag-04a12f21) · `src/Lib/Weil/Periods/Grading.lean`
 - [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb) · `src/Lib/Weil/Periods/Grading.lean`
 - [`det_eq_one_of_unitriangular`](../../../General/Groups/BesselGroups.lean/14-det_eq_one_of_unitriangular.md#frag-223aa65f) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
 - [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0) · `src/Lib/Weil/Periods/Grading.lean`
 - [`ratCoordMatrix_inclX`](../Grading.lean/08-ratCoordMatrix_inclX.md#frag-07a2f4e0) · `src/Lib/Weil/Periods/Grading.lean`
@@ -68,7 +68,7 @@ TODO(agent): one line saying what this block is.
 lemma det_ratCoordMatrix (g : G E t) : (U.ratCoordMatrix g).det = g.det := by
   simpa [ratCoordMatrix_eq] using det_units_conj ..
 ```
-<sub>`frag:3e59d78e` · L119–120 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`G.det`](../../DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`ratCoordMatrix_eq`](../Grading.lean/41-ratCoordMatrix_eq-and-1-more.md#frag-04a12f21)</sub>
+<sub>`frag:3e59d78e` · L119–120 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G.det`](../../DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`ratCoordMatrix_eq`](../Grading.lean/41-ratCoordMatrix_eq-and-1-more.md#frag-04a12f21)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +95,7 @@ lemma det_eq_one_of_hasDegreeGe_one (h_deg : HasDegreeGe wt wt 1 (U.ratCoordMatr
   rw [Subtype.ext_iff, ← det_ratCoordMatrix (U := U) g]
   exact det_eq_one_of_unitriangular (lev := -wt) (by simpa [HasDegreeGe, sub_eq_zero] using h_deg)
 ```
-<sub>`frag:3e1a47ad` · L123–129 · uses [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`G.det`](../../DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`det_ratCoordMatrix`](#frag-3e59d78e), [`det_eq_one_of_unitriangular`](../../../General/Groups/BesselGroups.lean/14-det_eq_one_of_unitriangular.md#frag-223aa65f)</sub>
+<sub>`frag:3e1a47ad` · L123–129 · uses [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.det`](../../DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`det_ratCoordMatrix`](#frag-3e59d78e), [`det_eq_one_of_unitriangular`](../../../General/Groups/BesselGroups.lean/14-det_eq_one_of_unitriangular.md#frag-223aa65f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

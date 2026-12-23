@@ -36,6 +36,7 @@ content_hash: 29011ad20273
 **Source:** [`src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean` L374–383](../../../../../../src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean#L374-L383) · **File overview:** [ImaginaryQuadraticField.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`q_eq_pow_inertiaDeg`](21-exists_natCast_mem-and-3-more.md#frag-73af03ea)
 - [`inertiaDeg_dvd_iff_forall_pow_eq`](22-inertiaDeg_dvd_iff_forall_pow_eq.md#frag-e9979411)
@@ -65,7 +66,7 @@ lemma exists_q_eq_pow (hw : (p : 𝓞 F) ∈ w.asIdeal) :
           ∀ x : 𝓞 F, Ideal.Quotient.mk w.asIdeal x ^ p ^ n = Ideal.Quotient.mk w.asIdeal x :=
   ⟨w.asIdeal.inertiaDeg ℤ, w.q_eq_pow_inertiaDeg hw, w.inertiaDeg_dvd_iff_forall_pow_eq hw⟩
 ```
-<sub>`frag:b00865d5` · L374–383 · uses [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`q_eq_pow_inertiaDeg`](21-exists_natCast_mem-and-3-more.md#frag-73af03ea), [`inertiaDeg_dvd_iff_forall_pow_eq`](22-inertiaDeg_dvd_iff_forall_pow_eq.md#frag-e9979411)</sub>
+<sub>`frag:b00865d5` · L374–383 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`q_eq_pow_inertiaDeg`](21-exists_natCast_mem-and-3-more.md#frag-73af03ea), [`inertiaDeg_dvd_iff_forall_pow_eq`](22-inertiaDeg_dvd_iff_forall_pow_eq.md#frag-e9979411)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

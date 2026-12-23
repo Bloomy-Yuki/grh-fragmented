@@ -38,6 +38,9 @@ content_hash: db209be70de6
 
 **Depends on:**
 - [`PadIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-d13fd7c5) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FlatIndex`, `SecondFactorIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-63cd4156) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -68,7 +71,7 @@ lemma card_padIndex_sum_flatIndex_sum_secondFactorIndex :
   simp only [Fintype.card_sum, Fintype.card_fin, D.card_rowIndex]
   omega
 ```
-<sub>`frag:b588b837` · L135–143 · uses [`PadIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-d13fd7c5), [`FlatIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-63cd4156), [`SecondFactorIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`hundred_mul_m_add_nine_lt_k`](../ExchangeData.lean/17-kernelWeight_of_eq_one-and-5-more.md#frag-7a5a8bc4), [`r_add_one`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-7f5f3d10), [`t_eq_five_mul_r`](../ExchangeData.lean/17-kernelWeight_of_eq_one-and-5-more.md#frag-dc14d33b) +1 more</sub>
+<sub>`frag:b588b837` · L135–143 · uses [`PadIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-d13fd7c5), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FlatIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-63cd4156), [`SecondFactorIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

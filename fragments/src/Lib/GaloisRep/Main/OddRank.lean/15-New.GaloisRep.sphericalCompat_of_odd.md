@@ -77,12 +77,16 @@ content_hash: 11da26518579
 - [`IsStepUnramifiedAt`](../../BaseChange/CongruenceLevelMatching.lean/12-IsStepUnramifiedAt.md#frag-50051b02) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
 - [`New.GaloisRep.isStepUnramifiedAt_of_decompGroup_le`](13-New.GaloisRep.isStepUnramifiedAt_of_decompGroup_le.md#frag-aff955a7)
 - [`QZChar.stepKerInclusion`](04-QZChar.stepKerInclusion.md#frag-63f226a6)
+- [`SphericalCompat.exists_attached`](../AttachedRepresentations.lean/07-SphericalCompat.exists_attached.md#frag-8657f76c) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
+- [`SphericalCompat.isCompatibleAt`](../AttachedRepresentations.lean/08-SphericalCompat.isCompatibleAt.md#frag-ce4038d2) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
+- [`IsWeakBaseChange.attached_comp_stepKerInclusion`](09-IsWeakBaseChange.attached_comp_stepKerInclusion.md#frag-f9f04315)
 - [`New.GaloisRep.exists_attached_of_open_subgroups`](14-New.GaloisRep.exists_attached_of_open_subgroups.md#frag-4265d546)
 - [`QZChar.isOpen_stepKer`](03-QZChar.isOpen_stepKer-and-1-more.md#frag-7bf0412b)
-- [`smul`](../../../ClassField/Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-6ef3e88d) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
+- [`smul`, `valuation_natCast_eq_one_iff`](../../../ClassField/Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-6ef3e88d) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`levelSpace_le_sphericalAt`](../../../Weil/Unramified/SplitHecke.lean/06-levelSpace_le_sphericalAt.md#frag-9318f9b9) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`New.isSplit_of_q_prime`](../../../General/NumberTheory/FrobeniusOrbits.lean/08-New.isSplit_of_q_prime.md#frag-0681a882) · `src/Lib/General/NumberTheory/FrobeniusOrbits.lean`
 - [`_root_.Set.conjClosure`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/03-_root_.Set.conjClosure.md#frag-15f7ef4c) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`IsWeakBaseChange.isCompatibleAt_of_attached`](11-IsWeakBaseChange.isCompatibleAt_of_attached.md#frag-d71eb481)
 
 **Used by:**
 - [`New.GaloisRep.avatarCompatAt_of_isSplit`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/04-New.GaloisRep.avatarCompatAt_of_isSplit.md#frag-296b99a6) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
@@ -202,7 +206,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨m, h_gen₀⟩ := h_gen 0
   refine ⟨?_, fun R' hR' f_sph_w A hA ↦ ?_⟩
 ```
-<sub>`frag:b1e52741` · L446–516 · uses [`exists_inf_trivialOn_le`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/27-exists_inf_trivialOn_le.md#frag-80e215c2), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.one_lt_q`](../../../Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-ce6d4d8c), [`QZChar`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`New.HasQuadSubfield`](../../../Shimura/HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-90479670), [`QZChar.stepField`](../../../ClassField/Grunwald.lean/09-QZChar.stepField.md#frag-02e94216) +33 more</sub>
+<sub>`frag:b1e52741` · L446–516 · uses [`exists_inf_trivialOn_le`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/27-exists_inf_trivialOn_le.md#frag-80e215c2), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.one_lt_q`](../../../Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-ce6d4d8c), [`QZChar`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`New.HasQuadSubfield`](../../../Shimura/HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-90479670), [`QZChar.stepField`](../../../ClassField/Grunwald.lean/09-QZChar.stepField.md#frag-02e94216) +36 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -247,7 +251,7 @@ TODO(agent): one line saying what this block is.
 
 end QuadraticDescent
 ```
-<sub>`frag:bc2367c8` · L518–542 · uses [`New.GaloisRep.exists_attached_of_open_subgroups`](14-New.GaloisRep.exists_attached_of_open_subgroups.md#frag-4265d546), [`QZChar.isOpen_stepKer`](03-QZChar.isOpen_stepKer-and-1-more.md#frag-7bf0412b), [`IsPlaceOver`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`smul`](../../../ClassField/Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-6ef3e88d), [`sphericalAt`](../../../Weil/Unramified/SplitHecke.lean/04-sphericalAt.md#frag-c4595a11), [`rightRegular`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-25912e41), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) +3 more</sub>
+<sub>`frag:bc2367c8` · L518–542 · uses [`New.GaloisRep.exists_attached_of_open_subgroups`](14-New.GaloisRep.exists_attached_of_open_subgroups.md#frag-4265d546), [`QZChar.isOpen_stepKer`](03-QZChar.isOpen_stepKer-and-1-more.md#frag-7bf0412b), [`IsPlaceOver`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`smul`](../../../ClassField/Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-6ef3e88d), [`sphericalAt`](../../../Weil/Unramified/SplitHecke.lean/04-sphericalAt.md#frag-c4595a11), [`rightRegular`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-25912e41), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

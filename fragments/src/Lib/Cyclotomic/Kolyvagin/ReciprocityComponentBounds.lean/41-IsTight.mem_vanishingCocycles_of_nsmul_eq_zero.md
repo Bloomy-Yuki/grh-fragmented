@@ -46,6 +46,7 @@ content_hash: bb1992f779b2
 
 **Used by:**
 - [`IsTight.insert`](42-IsTight.insert.md#frag-c46974ca)
+- [`nsmul_mem_vanishingCocycles_of_isTight`](43-nsmul_mem_vanishingCocycles_of_isTight.md#frag-32a146c3)
 <!-- /frag:links -->
 
 <a id="frag-707bbed1"></a>

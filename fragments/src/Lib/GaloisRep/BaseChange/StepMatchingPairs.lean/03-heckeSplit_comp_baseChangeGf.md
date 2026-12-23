@@ -37,14 +37,15 @@ content_hash: 4e9344800cbe
 
 **Depends on:**
 - [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`sphericalAt`](../../../Weil/Unramified/SplitHecke.lean/04-sphericalAt.md#frag-c4595a11) · `src/Lib/Weil/Unramified/SplitHecke.lean`
+- [`Gf`, `localIntGL`, `basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`heckeSplit`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`baseChangeGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-f36b2956) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`localIntGL`, `basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`HasFiniteCosets`](../../../Adelic/Hecke/Basic.lean/13-HasFiniteCosets-and-1-more.md#frag-5dd8219a) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`map_locMap_mem_intGL_iff`](../CommutingHeckeFamilies.lean/10-map_locMap_mem_intGL_iff.md#frag-cef8d5b7) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
 - [`heckeFun_comp`](../../../Adelic/Hecke/Basic.lean/18-heckeFun_comp.md#frag-92f0053c) · `src/Lib/Adelic/Hecke/Basic.lean`
@@ -57,6 +58,7 @@ content_hash: 4e9344800cbe
 - [`atPlace_ofSplitPlace_of_ne`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-1a4dce28) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`v_locMap_eq_of_isUnit_log`](../../../Adelic/Adeles/Basic.lean/23-v_locMap_eq_of_isUnit_log.md#frag-c711b560) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`map_heckeSplit_comap`](../PrimeDegreeTransfer.lean/06-map_heckeSplit_comap.md#frag-594b16b3) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
@@ -83,7 +85,7 @@ lemma heckeSplit_comp_baseChangeGf (hu : u.IsSplit) (hw : (u.below E).IsSplit)
     (h_fix : ∀ k ∈ supportedOn n (FinPlace.below E ⁻¹' {u.below E} \ {u}), π k x = x) :
     heckeSplit (π.comp baseChangeGf) hw j x = heckeSplit π hu j x := by
 ```
-<sub>`frag:404cd355` · L147–156 · uses [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b), [`sphericalAt`](../../../Weil/Unramified/SplitHecke.lean/04-sphericalAt.md#frag-c4595a11), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`heckeSplit`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008), [`baseChangeGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-f36b2956)</sub>
+<sub>`frag:404cd355` · L147–156 · uses [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b), [`sphericalAt`](../../../Weil/Unramified/SplitHecke.lean/04-sphericalAt.md#frag-c4595a11), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`heckeSplit`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -158,7 +160,7 @@ TODO(agent): one line saying what this block is.
     simp [φ, basicDoubleCoset, indicator_apply, ← map_inv, -coe_units_inv, ← map_det,
       ← mapMatrix_apply, h_val]
 ```
-<sub>`frag:b6c9607e` · L158–212 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`HasFiniteCosets`](../../../Adelic/Hecke/Basic.lean/13-HasFiniteCosets-and-1-more.md#frag-5dd8219a), [`map_locMap_mem_intGL_iff`](../CommutingHeckeFamilies.lean/10-map_locMap_mem_intGL_iff.md#frag-cef8d5b7), [`heckeFun_comp`](../../../Adelic/Hecke/Basic.lean/18-heckeFun_comp.md#frag-92f0053c) +12 more</sub>
+<sub>`frag:b6c9607e` · L158–212 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`HasFiniteCosets`](../../../Adelic/Hecke/Basic.lean/13-HasFiniteCosets-and-1-more.md#frag-5dd8219a), [`map_locMap_mem_intGL_iff`](../CommutingHeckeFamilies.lean/10-map_locMap_mem_intGL_iff.md#frag-cef8d5b7) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -51,7 +51,8 @@ content_hash: 3cf4bedb1530
 - [`IsHCParam.lowestKType_eq`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/23-IsHCParam.lowestKType_eq.md#frag-9a73d045) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`diagramWeight_apply`](../../../GLn/SchurModule/Basic.lean/32-diagramWeight_apply-and-4-more.md#frag-ffa56f9e) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`New.staircaseBlock`](../../Lift.lean/02-New.staircaseWeight-and-1-more.md#frag-cf497762) · `src/Lib/Weil/Lift.lean`
-- [`isJointHarmonic_jointHarmonicAt`](../../Lift.lean/11-ParamsCorrespond.isMatch-and-3-more.md#frag-472633a9) · `src/Lib/Weil/Lift.lean`
+- [`isJointHarmonic_jointHarmonicAt`, `ParamsCorrespond.isMatch`](../../Lift.lean/11-ParamsCorrespond.isMatch-and-3-more.md#frag-472633a9) · `src/Lib/Weil/Lift.lean`
+- [`FockDualPair.IsJointHighest.isPreJointHarmonic`](../../../DiscreteSeries/Theta/FockJointHarmonics.lean/15-FockDualPair.IsJointHighest.isPreJointHarmonic.md#frag-3912c8bb) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
 - [`permArray`, `schurDetExp`, `rowSubst`](../../../GLn/SchurModule/Basic.lean/07-hookNumber-and-7-more.md#frag-be8f623e) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`detPow`, `highestPoly`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-e1d0d9c3) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`eval_schurCoeffPoly`](../ThetaKernelDefs.lean/13-dotProduct_schurJet_mulVec-and-2-more.md#frag-e1a512c0) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
@@ -151,7 +152,7 @@ TODO(agent): one line saying what this block is.
   rw [smul_eval, mul_assoc, highestVector.eq_def κ l, h_schur]
   simp [jointHarmonic, hu, det_transpose, prod_mul_distrib, eval_rename, Function.comp_def]
 ```
-<sub>`frag:b0d13fc8` · L150–189 · uses [`IsMatch`](../../../DiscreteSeries/Theta/FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`New.IsHCParam.paramsCorrespond_iff`](03-New.IsHCParam.paramsCorrespond_iff.md#frag-eda5c460), [`decreasingPosition`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-c9077270), [`jointHarmonicAt`](../../Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-86b450c0), [`New.isJointHighest_prod_det_pow_staircaseWeight`](../../Lift.lean/07-New.isJointHighest_prod_det_pow_staircaseWeight.md#frag-681a1569), [`lowestKType`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`IsHCParam.lowestKType_eq`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/23-IsHCParam.lowestKType_eq.md#frag-9a73d045), [`diagramWeight_apply`](../../../GLn/SchurModule/Basic.lean/32-diagramWeight_apply-and-4-more.md#frag-ffa56f9e) +19 more</sub>
+<sub>`frag:b0d13fc8` · L150–189 · uses [`IsMatch`](../../../DiscreteSeries/Theta/FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`New.IsHCParam.paramsCorrespond_iff`](03-New.IsHCParam.paramsCorrespond_iff.md#frag-eda5c460), [`decreasingPosition`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-c9077270), [`jointHarmonicAt`](../../Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-86b450c0), [`New.isJointHighest_prod_det_pow_staircaseWeight`](../../Lift.lean/07-New.isJointHighest_prod_det_pow_staircaseWeight.md#frag-681a1569), [`lowestKType`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`IsHCParam.lowestKType_eq`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/23-IsHCParam.lowestKType_eq.md#frag-9a73d045), [`diagramWeight_apply`](../../../GLn/SchurModule/Basic.lean/32-diagramWeight_apply-and-4-more.md#frag-ffa56f9e) +21 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

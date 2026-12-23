@@ -37,6 +37,7 @@ content_hash: b933ecea353f
 
 **Depends on:**
 - [`filtration`](../RepresentationsAndCasimirs.lean/09-filtration.md#frag-83b33b63) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`apply_eq_sum`](../RepresentationsAndCasimirs.lean/10-map_single_mul_single-and-3-more.md#frag-df21f9c9) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`E_mem_filtration_succ`](../RepresentationsAndCasimirs.lean/14-filtration_mono-and-2-more.md#frag-de27cf2f) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 
@@ -60,7 +61,7 @@ theorem GlModule.apply_mem_filtration_succ (hy : y ∈ ρ.filtration ε x s) (X 
   simpa [ρ.apply_eq_sum X] using
     sum_mem fun a _ ↦ sum_mem fun b _ ↦ smul_mem _ (X a b) (E_mem_filtration_succ hy)
 ```
-<sub>`frag:0dceae58` · L409–413 · uses [`filtration`](../RepresentationsAndCasimirs.lean/09-filtration.md#frag-83b33b63), [`apply_eq_sum`](../RepresentationsAndCasimirs.lean/10-map_single_mul_single-and-3-more.md#frag-df21f9c9), [`E_mem_filtration_succ`](../RepresentationsAndCasimirs.lean/14-filtration_mono-and-2-more.md#frag-de27cf2f)</sub>
+<sub>`frag:0dceae58` · L409–413 · uses [`filtration`](../RepresentationsAndCasimirs.lean/09-filtration.md#frag-83b33b63), [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`apply_eq_sum`](../RepresentationsAndCasimirs.lean/10-map_single_mul_single-and-3-more.md#frag-df21f9c9), [`E_mem_filtration_succ`](../RepresentationsAndCasimirs.lean/14-filtration_mono-and-2-more.md#frag-de27cf2f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

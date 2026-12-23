@@ -39,6 +39,8 @@ content_hash: 0e80fb27551f
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) · `src/New/Spanning/Bessel/Basic.lean`
 - [`linkIsometry`](37-linkIsometry.md#frag-b2e98c85)
@@ -77,7 +79,7 @@ lemma linkIsometry_linkSource {γ : S.G E} {p : 𝔰.MiddleIndex ⊕ 𝔰.Middle
   rw [← linkSourceEquiv_apply γ ⟨p, hp⟩, ← linkTargetEquiv_apply γ ⟨p, hp⟩, linkIsometry,
     LinearEquiv.trans_apply, LinearEquiv.symm_apply_apply]
 ```
-<sub>`frag:0c266c8a` · L730–735 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`linkIsometry`](37-linkIsometry.md#frag-b2e98c85), [`linkSource`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`linkTarget`](19-isotropicSpan-and-5-more.md#frag-ea99d361), [`linkSourceEquiv_apply`](36-linkSourceEquiv_apply-and-1-more.md#frag-68ea028a), [`linkTargetEquiv_apply`](36-linkSourceEquiv_apply-and-1-more.md#frag-876f9824)</sub>
+<sub>`frag:0c266c8a` · L730–735 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`linkIsometry`](37-linkIsometry.md#frag-b2e98c85), [`linkSource`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`linkTarget`](19-isotropicSpan-and-5-more.md#frag-ea99d361) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ lemma exists_mem_link_linkSource_eq (γ : S.G E) (a : 𝔰.MiddleIndex → E) :
   obtain ⟨p, hpa⟩ := (linkSourceEquiv γ).surjective a
   exact ⟨p, p.property, (linkSourceEquiv_apply γ p).symm.trans hpa⟩
 ```
-<sub>`frag:b9f9e254` · L738–742 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`linkSource`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`linkSourceEquiv`](35-linkSourceEquiv-and-1-more.md#frag-cb395364), [`linkSourceEquiv_apply`](36-linkSourceEquiv_apply-and-1-more.md#frag-68ea028a)</sub>
+<sub>`frag:b9f9e254` · L738–742 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`linkSource`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`linkSourceEquiv`](35-linkSourceEquiv-and-1-more.md#frag-cb395364), [`linkSourceEquiv_apply`](36-linkSourceEquiv_apply-and-1-more.md#frag-68ea028a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

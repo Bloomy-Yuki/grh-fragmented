@@ -40,6 +40,7 @@ content_hash: 3302e8dd696c
 **Source:** [`src/Lib/DiscreteSeries/Bessel/FrameFibre.lean` L172–193](../../../../../../src/Lib/DiscreteSeries/Bessel/FrameFibre.lean#L172-L193) · **File overview:** [FrameFibre.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameCols`, `J₁`](../Basic.lean/08-G1-and-9-more.md#frag-93275aaf) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`inclMatrix_gram_eq_one`, `J₁_eq`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-64cef6d8) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`_root_.New.Shape.freeCols`](05-_root_.New.Shape.freeCols.md#frag-7beb4927)
@@ -65,7 +66,7 @@ standard hermitian form. -/
 theorem conjTranspose_frameCols_mul_self : 𝔰.frameColsᴴ * 𝔰.frameCols = 1 :=
   inclMatrix_gram_eq_one (by simp [Fin.forall_fin_succ'])
 ```
-<sub>`frag:9a08f19c` · L172–175 · uses [`frameCols`](../Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`inclMatrix_gram_eq_one`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-64cef6d8)</sub>
+<sub>`frag:9a08f19c` · L172–175 · uses [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameCols`](../Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`inclMatrix_gram_eq_one`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-64cef6d8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +89,7 @@ TODO(agent): one line saying what this block is.
 theorem conjTranspose_freeCols_mul_self : 𝔰.freeColsᴴ * 𝔰.freeCols = 1 := by
   simp [← ext_iff, inclMatrix, mul_apply, one_apply, eq_comm]
 ```
-<sub>`frag:578c769b` · L178–180 · uses [`_root_.New.Shape.freeCols`](05-_root_.New.Shape.freeCols.md#frag-7beb4927), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
+<sub>`frag:578c769b` · L178–180 · uses [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`_root_.New.Shape.freeCols`](05-_root_.New.Shape.freeCols.md#frag-7beb4927), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +113,7 @@ the form `J₁`. -/
 theorem frameCols_gram_freeCols : 𝔰.frameColsᴴ * 𝔰.J₁ * 𝔰.freeCols = 0 := by
   simp [← ext_iff, J₁_eq, inclMatrix, mul_apply, Fin.forall_fin_succ']
 ```
-<sub>`frag:d1222f33` · L183–186 · uses [`J₁`](../Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`_root_.New.Shape.freeCols`](05-_root_.New.Shape.freeCols.md#frag-7beb4927), [`J₁_eq`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-756fe51b), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
+<sub>`frag:d1222f33` · L183–186 · uses [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`J₁`](../Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`_root_.New.Shape.freeCols`](05-_root_.New.Shape.freeCols.md#frag-7beb4927), [`J₁_eq`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-756fe51b), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -137,7 +138,7 @@ theorem card_frame_add_card_free :
     card (Fin (𝔰.ϱ + 1)) + card (Fin 𝔰.ϱ ⊕ 𝔰.κ) = card 𝔰.BesselIndex := by
   simp +arith
 ```
-<sub>`frag:9e3572d0` · L189–193 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
+<sub>`frag:9e3572d0` · L189–193 · uses [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

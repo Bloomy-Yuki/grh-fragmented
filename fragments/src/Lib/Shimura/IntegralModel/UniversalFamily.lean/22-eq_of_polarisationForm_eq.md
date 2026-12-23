@@ -37,6 +37,7 @@ content_hash: fed0918e33df
 
 **Depends on:**
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`RealVectors`](../../Uniformisation/AdelicFrames.lean/14-RealVectors.md#frag-be57213a) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`polarisationForm`](../../ThetaModuli/PELThetaTori.lean/12-polarisationForm.md#frag-dc12a978) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`xi_im_pos_and_re_eq_zero`](../../ThetaModuli/PELThetaTori.lean/04-xi_im_pos_and_re_eq_zero.md#frag-b7fbd713) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
@@ -69,7 +70,7 @@ lemma eq_of_polarisationForm_eq {β β' : Matrix D.Index D.Index E}
   simpa [hξ, mul_assoc, mul_comm c, sub_eq_zero] using
     h_form (toRealVectors (Pi.single j c)) (toRealVectors (Pi.single i (star D.ξ⁻¹)))
 ```
-<sub>`frag:0b7f180a` · L774–786 · uses [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`RealVectors`](../../Uniformisation/AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`polarisationForm`](../../ThetaModuli/PELThetaTori.lean/12-polarisationForm.md#frag-dc12a978), [`xi_im_pos_and_re_eq_zero`](../../ThetaModuli/PELThetaTori.lean/04-xi_im_pos_and_re_eq_zero.md#frag-b7fbd713), [`toRealVectors`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-561fa202)</sub>
+<sub>`frag:0b7f180a` · L774–786 · uses [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`RealVectors`](../../Uniformisation/AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`polarisationForm`](../../ThetaModuli/PELThetaTori.lean/12-polarisationForm.md#frag-dc12a978), [`xi_im_pos_and_re_eq_zero`](../../ThetaModuli/PELThetaTori.lean/04-xi_im_pos_and_re_eq_zero.md#frag-b7fbd713), [`toRealVectors`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-561fa202)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: 668216e97ef4
 **Source:** [`src/Lib/Adelic/Witt/IwasawaDecomposition.lean` L377–388](../../../../../../src/Lib/Adelic/Witt/IwasawaDecomposition.lean#L377-L388) · **File overview:** [IwasawaDecomposition.lean](README.md)
 
 **Depends on:**
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -46,7 +48,8 @@ content_hash: 668216e97ef4
 - [`G.adeleMatrix_mul`](../../Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`New.mem_maxCompact_iff_isOrthoIntegral_adeleMatrix`](04-New.mem_maxCompact_iff_isOrthoIntegral_adeleMatrix.md#frag-dd0d52dc)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_eq_radicalElement_mul_levi_mul_isAdapted`](24-exists_eq_radicalElement_mul_levi_mul_isAdapted.md#frag-cad91eec)
 <!-- /frag:links -->
 
 <a id="frag-496203b6"></a>
@@ -71,7 +74,7 @@ lemma IsAdapted.mul_of_mem_maxCompact {h κ : G E s} {γ : GL p (𝔸 E)} (h_ada
   rw [IsAdapted, h_frame]
   exact (mem_maxCompact_iff_isOrthoIntegral_adeleMatrix.1 (inv_mem hκ)).mul h_adapted
 ```
-<sub>`frag:496203b6` · L377–388 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`IsAdapted`](../../../Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`New.maxCompact`](02-New.maxCompact.md#frag-11addb37), [`frameAt`](../../../Weil/MixedModel/IsotropicSplitting.lean/50-frameAt.md#frag-769a164e), [`G.adeleMatrix_mul`](../../Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949), [`New.mem_maxCompact_iff_isOrthoIntegral_adeleMatrix`](04-New.mem_maxCompact_iff_isOrthoIntegral_adeleMatrix.md#frag-dd0d52dc)</sub>
+<sub>`frag:496203b6` · L377–388 · uses [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`IsAdapted`](../../../Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`New.maxCompact`](02-New.maxCompact.md#frag-11addb37), [`frameAt`](../../../Weil/MixedModel/IsotropicSplitting.lean/50-frameAt.md#frag-769a164e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

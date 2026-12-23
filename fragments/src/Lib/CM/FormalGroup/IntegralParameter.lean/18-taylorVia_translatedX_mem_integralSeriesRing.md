@@ -39,6 +39,7 @@ content_hash: 3c5ad8bf0ea8
 **Depends on:**
 - [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`translatedX`, `translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`integralSeriesRing`](15-integralSeriesRing.md#frag-4febd673)
 - [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`norm_a₁_le_one`](../../Integrality/TorsionValues.lean/04-norm_a1_le_one.md#frag-0f32a041) · `src/Lib/CM/Integrality/TorsionValues.lean`
@@ -81,7 +82,7 @@ power series in the likewise expanded `y` with coefficients in the ring of integ
 lemma taylorVia_translatedX_mem_integralSeriesRing :
     taylorVia ιₚ C.translatedX ∈ C.integralSeriesRing := by
 ```
-<sub>`frag:3e94fcb6` · L321–329 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`integralSeriesRing`](15-integralSeriesRing.md#frag-4febd673)</sub>
+<sub>`frag:3e94fcb6` · L321–329 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`integralSeriesRing`](15-integralSeriesRing.md#frag-4febd673)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +132,7 @@ TODO(agent): one line saying what this block is.
     IsLocalRing.eq_of_eval_eq_zero_of_not_isUnit_sub hr_root.map hx_root h_congr h_simple
   exact C.mem_integralSeriesRing.2 ⟨r, by rw [← hΦ, h_eq]⟩
 ```
-<sub>`frag:282bd354` · L331–360 · uses [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`norm_a₁_le_one`](../../Integrality/TorsionValues.lean/04-norm_a1_le_one.md#frag-0f32a041), [`_root_.New.exists_isRoot_cubic_constantCoeff_eq_zero`](17-_root_.New.exists_isRoot_cubic_constantCoeff_eq_zero.md#frag-88aadd2d), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`constantCoeff_seriesToCp`](02-seriesToCp_eq_map-and-3-more.md#frag-47ad17b3) +3 more</sub>
+<sub>`frag:282bd354` · L331–360 · uses [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`norm_a₁_le_one`](../../Integrality/TorsionValues.lean/04-norm_a1_le_one.md#frag-0f32a041), [`_root_.New.exists_isRoot_cubic_constantCoeff_eq_zero`](17-_root_.New.exists_isRoot_cubic_constantCoeff_eq_zero.md#frag-88aadd2d), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

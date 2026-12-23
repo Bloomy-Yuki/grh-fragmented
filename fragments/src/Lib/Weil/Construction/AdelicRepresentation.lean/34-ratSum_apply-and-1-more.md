@@ -37,8 +37,11 @@ content_hash: a1a4c0d8b418
 
 **Depends on:**
 - [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`ratSum`](33-ratSum.md#frag-f806a92a)
+- [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsRatInvariant`](25-IsRatInvariant-and-1-more.md#frag-6e88e250)
 - [`beta_vecAtPoint_eq_one`](24-beta_vecAtPoint_eq_one.md#frag-18164e5e)
@@ -61,7 +64,7 @@ private lemma ratSum_apply (V : Space E n s) (u f : Model (adelicHeisenberg E s)
     V.ratSum u f = ∑' γ : n → E, modelInner u (heisenbergOp (V.vecAtPoint γ) f) :=
   rfl
 ```
-<sub>`frag:168e8b5e` · L733–735 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`ratSum`](33-ratSum.md#frag-f806a92a), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35)</sub>
+<sub>`frag:168e8b5e` · L733–735 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`ratSum`](33-ratSum.md#frag-f806a92a), [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad), [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +91,7 @@ private lemma isRatInvariant_ratSum (V : Space E n s) (u : Model (adelicHeisenbe
   simpa [ratSum_apply, beta_vecAtPoint_eq_one, Rep.mul] using
     (Equiv.addRight γ).tsum_eq fun δ ↦ modelInner u (heisenbergOp (V.vecAtPoint δ) f)
 ```
-<sub>`frag:365798cb` · L738–744 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`IsRatInvariant`](25-IsRatInvariant-and-1-more.md#frag-6e88e250), [`ratSum`](33-ratSum.md#frag-f806a92a), [`ratSum_apply`](#frag-168e8b5e), [`beta_vecAtPoint_eq_one`](24-beta_vecAtPoint_eq_one.md#frag-18164e5e), [`Rep`](../HeisenbergModel.lean/03-Rep.md#frag-1119c5ba), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35)</sub>
+<sub>`frag:365798cb` · L738–744 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`IsRatInvariant`](25-IsRatInvariant-and-1-more.md#frag-6e88e250), [`ratSum`](33-ratSum.md#frag-f806a92a), [`ratSum_apply`](#frag-168e8b5e), [`beta_vecAtPoint_eq_one`](24-beta_vecAtPoint_eq_one.md#frag-18164e5e), [`Rep`](../HeisenbergModel.lean/03-Rep.md#frag-1119c5ba) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

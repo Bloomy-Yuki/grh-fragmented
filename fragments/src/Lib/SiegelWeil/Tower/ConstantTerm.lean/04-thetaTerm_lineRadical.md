@@ -38,13 +38,17 @@ content_hash: 5192ad31fc88
 **Depends on:**
 - [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`thetaTerm`](../../../Weil/DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-cc943f5b) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`lineRadical`](../LineTerms.lean/02-lineRadical-and-2-more.md#frag-64c14cf2) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`stdAddChar`](../../../Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`homSlice`](../../../Weil/DualPair/MixedModel.lean/09-homSlice.md#frag-ca6d01d2) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`matrixToVec`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`homSlice_radicalElement`](../../../Weil/DualPair/MixedModel.lean/18-homSlice_radicalElement.md#frag-2272291d) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`Space.gram_at_point_eq_map`](../../../Weil/MixedModel/IsotropicSplitting.lean/13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-13c6bb95) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`theta_apply`, `rho_apply`](../../../Weil/Construction/AdelicRepresentation.lean/46-apply_eq_rawTheta-and-6-more.md#frag-41ee9d00) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`beta_zero_left`](../../../Weil/Construction/HeisenbergModel.lean/06-beta_ne_zero-and-7-more.md#frag-aab90ee9) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
@@ -80,7 +84,7 @@ lemma thetaTerm_lineRadical (x : Matrix r Unit E) (f : 𝒮 (W'.hom V))
   rw [Splitting.thetaTerm, homSlice_radicalElement, gram_at_point_eq_map]
   simp [← mul_assoc, ← map_mul, theta_apply, rho_apply, Heisenberg.beta_zero_left]
 ```
-<sub>`frag:f0ee6b20` · L83–97 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`thetaTerm`](../../../Weil/DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-cc943f5b), [`lineRadical`](../LineTerms.lean/02-lineRadical-and-2-more.md#frag-64c14cf2), [`stdAddChar`](../../../Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`homSlice`](../../../Weil/DualPair/MixedModel.lean/09-homSlice.md#frag-ca6d01d2) +6 more</sub>
+<sub>`frag:f0ee6b20` · L83–97 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`thetaTerm`](../../../Weil/DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-cc943f5b), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`lineRadical`](../LineTerms.lean/02-lineRadical-and-2-more.md#frag-64c14cf2) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

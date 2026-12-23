@@ -48,7 +48,9 @@ content_hash: ee75b042176e
 - [`homSource`](../../../../Lib/Weil/DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`vacVector`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e) · `src/Lib/Weil/Fock/Basic.lean`
+- [`zeroTerm_homSource_comp`](../../../../Lib/Weil/DualPair/MixedModel.lean/07-zeroTerm_homSource_comp.md#frag-7ce6250b) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`matrixToVec_zero`](../../../../Lib/Weil/DualPair/WeilAction.lean/02-vecToMatrix_matrixToVec-and-4-more.md#frag-5cb1ec74) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`projReal`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-b046fec5) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
 **Used by:**
 - [`exists_rowColExchangeIdentity_removing_planes`](20-exists_rowColExchangeIdentity_removing_planes.md#frag-9c1648e4)
@@ -103,7 +105,7 @@ TODO(agent): one line saying what this block is.
     ← h_vac]
   simp only [realSlice, matrixToVec_zero, Pi.zero_apply, Prod.fst_zero, ← Pi.zero_def]
 ```
-<sub>`frag:3e77b38d` · L300–310 · uses [`eq_of_integrated_zeroTerm_eq`](../../../../Lib/Weil/MixedModel/Slices.lean/05-eq_of_integrated_zeroTerm_eq.md#frag-3adf951e), [`isAdapted_homSource`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/09-isAdapted_homSource.md#frag-5096a77c), [`comp`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5), [`zeroTerm_integrated`](../../../../Lib/Weil/MixedModel/Slices.lean/07-zeroTerm_integrated.md#frag-b6afc2a0), [`homSource`](../../../../Lib/Weil/DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`vacVector`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e), [`New.Exchange.realSlice`](../../../../Lib/Weil/MixedModel/Slices.lean/11-New.Exchange.realSlice.md#frag-eb97021e) +1 more</sub>
+<sub>`frag:3e77b38d` · L300–310 · uses [`eq_of_integrated_zeroTerm_eq`](../../../../Lib/Weil/MixedModel/Slices.lean/05-eq_of_integrated_zeroTerm_eq.md#frag-3adf951e), [`isAdapted_homSource`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/09-isAdapted_homSource.md#frag-5096a77c), [`comp`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5), [`zeroTerm_integrated`](../../../../Lib/Weil/MixedModel/Slices.lean/07-zeroTerm_integrated.md#frag-b6afc2a0), [`homSource`](../../../../Lib/Weil/DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`vacVector`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

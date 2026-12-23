@@ -40,9 +40,12 @@ content_hash: 7bb2bd1358ed
 - [`IsHolomorphicImmersionAt`, `IsJet`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-5693ca66) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`LandsIn`, `specMap`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`PointFn.ofSection`](../LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`HolomorphicAt.exists_isJet`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/24-HolomorphicAt.exists_isJet.md#frag-4f7c412f) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`landsIn_opensRange`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-06b4a828) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`landsIn`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/19-landsIn-and-3-more.md#frag-4e591ddc) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`ofSection_map_fromSpec`](../LineBundles.lean/20-ofSection_map_fromSpec.md#frag-9a2d8107) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`New.Variety.inl_fst_eq_of_formallyUnramified`](11-New.Variety.inl_fst_eq_of_formallyUnramified.md#frag-ab5e7bed)
+- [`fst_comp`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/21-fst_comp.md#frag-b893a2c7) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 
 **Used by:**
 - [`New.Variety.eq_zero_of_eventually_ofSection_eq_zero`](14-New.Variety.eq_zero_of_eventually_ofSection_eq_zero.md#frag-6e4f9179)
@@ -112,7 +115,7 @@ TODO(agent): one line saying what this block is.
   conv_lhs => rw [θ_eq]
   simp [specMap, Spec.map_comp]
 ```
-<sub>`frag:58c6c12d` · L241–262 · uses [`IsJet`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-636755c8), [`specMap`](../LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`landsIn_opensRange`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-06b4a828), [`PointFn.ofSection`](../LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458), [`ofSection_map_fromSpec`](../LineBundles.lean/20-ofSection_map_fromSpec.md#frag-9a2d8107), [`New.Variety.inl_fst_eq_of_formallyUnramified`](11-New.Variety.inl_fst_eq_of_formallyUnramified.md#frag-ab5e7bed)</sub>
+<sub>`frag:58c6c12d` · L241–262 · uses [`IsJet`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-636755c8), [`HolomorphicAt.exists_isJet`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/24-HolomorphicAt.exists_isJet.md#frag-4f7c412f), [`specMap`](../LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`landsIn_opensRange`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-06b4a828), [`landsIn`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/19-landsIn-and-3-more.md#frag-4e591ddc), [`PointFn.ofSection`](../LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458), [`ofSection_map_fromSpec`](../LineBundles.lean/20-ofSection_map_fromSpec.md#frag-9a2d8107), [`New.Variety.inl_fst_eq_of_formallyUnramified`](11-New.Variety.inl_fst_eq_of_formallyUnramified.md#frag-ab5e7bed) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

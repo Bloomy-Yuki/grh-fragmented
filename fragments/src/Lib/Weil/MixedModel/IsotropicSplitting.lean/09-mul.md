@@ -40,7 +40,8 @@ content_hash: e4f493ac3787
 - [`Exchange.IsOrthoIntegral`](05-Exchange.IsOrthoIntegral.md#frag-44975a09)
 - [`conjTranspose_map_mul_map`, `snd_mem_Ô`](08-Exchange.isOrthoIntegral_hyperbolicSpace-and-4-more.md#frag-3494e9b2)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`of_eq_submatrix_mul_of_injective`](11-of_eq_submatrix_mul_of_injective.md#frag-18c981b2)
 <!-- /frag:links -->
 
 <a id="frag-49726327"></a>

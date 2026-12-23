@@ -38,6 +38,9 @@ content_hash: fa012c0c67f5
 
 **Depends on:**
 - [`_root_.New.Variety.HasProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/36-_root_.New.Variety.HasProjEmbedding.md#frag-53144584) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`ThetaClosure`](11-ThetaClosure-and-3-more.md#frag-79c1f197)
+- [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`HasProjEmbedding.of_isClosedImmersion_pi`](../../../General/Geometry/SerreTheorem.lean/16-HasProjEmbedding.of_isClosedImmersion_pi.md#frag-e272e472) · `src/Lib/General/Geometry/SerreTheorem.lean`
 - [`_root_.New.isProjEmbedding_projSpace`](../../../General/Geometry/ProjectiveSpace.lean/30-_root_.New.isProjEmbedding_projSpace.md#frag-0ccbd42c) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 
@@ -58,7 +61,7 @@ projective spaces. -/
 instance hasProjEmbedding : HasProjEmbedding C.scheme.hom :=
   HasProjEmbedding.of_isClosedImmersion_pi C.incl (h := fun _ ↦ ⟨isProjEmbedding_projSpace⟩)
 ```
-<sub>`frag:4481a558` · L286–289 · uses [`_root_.New.Variety.HasProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/36-_root_.New.Variety.HasProjEmbedding.md#frag-53144584), [`HasProjEmbedding.of_isClosedImmersion_pi`](../../../General/Geometry/SerreTheorem.lean/16-HasProjEmbedding.of_isClosedImmersion_pi.md#frag-e272e472), [`_root_.New.isProjEmbedding_projSpace`](../../../General/Geometry/ProjectiveSpace.lean/30-_root_.New.isProjEmbedding_projSpace.md#frag-0ccbd42c)</sub>
+<sub>`frag:4481a558` · L286–289 · uses [`_root_.New.Variety.HasProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/36-_root_.New.Variety.HasProjEmbedding.md#frag-53144584), [`ThetaClosure`](11-ThetaClosure-and-3-more.md#frag-79c1f197), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`HasProjEmbedding.of_isClosedImmersion_pi`](../../../General/Geometry/SerreTheorem.lean/16-HasProjEmbedding.of_isClosedImmersion_pi.md#frag-e272e472), [`_root_.New.isProjEmbedding_projSpace`](../../../General/Geometry/ProjectiveSpace.lean/30-_root_.New.isProjEmbedding_projSpace.md#frag-0ccbd42c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,8 +38,10 @@ content_hash: 51b5ac9bca5b
 
 **Depends on:**
 - [`𝒮`, `dataInner`, `ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`slice`](../ZeroTerm.lean/06-slice.md#frag-90eda251) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`integrable_slice`](03-integrable_slice.md#frag-d98043cb)
 - [`zeroTerm`](../ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`Rep`](../../Construction/HeisenbergModel.lean/03-Rep.md#frag-1119c5ba) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
@@ -71,7 +73,7 @@ lemma integrable_dataInner_slice (f f' : 𝒮 V) :
   simpa [Heisenberg.Rep.norm_map, slice] using
     (V₀.dataInner ∘SL D.zeroTerm).le_opNorm₂ (V.ϱ (D.lAdelic *ᵥ x) f) (D.slice x f')
 ```
-<sub>`frag:829efa33` · L204–214 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`dataInner`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`slice`](../ZeroTerm.lean/06-slice.md#frag-90eda251), [`integrable_slice`](03-integrable_slice.md#frag-d98043cb), [`zeroTerm`](../ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24), [`Rep`](../../Construction/HeisenbergModel.lean/03-Rep.md#frag-1119c5ba), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa) +1 more</sub>
+<sub>`frag:829efa33` · L204–214 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`dataInner`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`slice`](../ZeroTerm.lean/06-slice.md#frag-90eda251), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`integrable_slice`](03-integrable_slice.md#frag-d98043cb), [`zeroTerm`](../ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

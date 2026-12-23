@@ -38,6 +38,8 @@ content_hash: 862cfc090676
 
 **Depends on:**
 - [`Frame`](08-Frame.md#frag-c5f5b98d)
+- [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a) · `src/Lib/PadicHodge/Kisin/Modules.lean`
@@ -74,7 +76,7 @@ TODO(agent): one line saying what this block is.
 private lemma n_mem_kisinAinf (F : Frame L) (i : Fin (finrank ℤ_[p] L.Carrier)) :
     F.n i ∈ L.kisinAinf := by
 ```
-<sub>`frag:eea2c2a7` · L357–359 · uses [`Frame`](08-Frame.md#frag-c5f5b98d), [`kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45)</sub>
+<sub>`frag:eea2c2a7` · L357–359 · uses [`Frame`](08-Frame.md#frag-c5f5b98d), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +107,7 @@ TODO(agent): one line saying what this block is.
       (F.coord_mem_hodgeFil_zero_and_mem_valueField (m + 1) hμ ν).left algebraMap_mem_hodgeFil_zero
   simpa [F.frobE_pow_mul_apply_smul_n, phiInvToBdR] using h_sum
 ```
-<sub>`frag:03f4b27b` · L361–371 · uses [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a), [`ainfLattice`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-ebcc57bb), [`ainfLattice_eq_range_latticeVec`](06-ainfLattice_eq_range_latticeVec.md#frag-b90fd7e0), [`mul_mem_hodgeFil_iff_of_not_frobE_dvd`](../KummerChartDeRham.lean/16-mul_mem_hodgeFil_iff_of_not_frobE_dvd.md#frag-d04e6f72), [`not_frobE_dvd_frobE_of_ne`](../KummerChartDeRham.lean/09-not_frobE_dvd_frobE_of_ne.md#frag-573331c1), [`basisValues`](../Modules.lean/29-basisValues.md#frag-6774cb58), [`frobPowToBdR`](07-frobPowToBdR.md#frag-9733f800) +9 more</sub>
+<sub>`frag:03f4b27b` · L361–371 · uses [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`ainfLattice`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-ebcc57bb), [`ainfLattice_eq_range_latticeVec`](06-ainfLattice_eq_range_latticeVec.md#frag-b90fd7e0), [`mul_mem_hodgeFil_iff_of_not_frobE_dvd`](../KummerChartDeRham.lean/16-mul_mem_hodgeFil_iff_of_not_frobE_dvd.md#frag-d04e6f72), [`not_frobE_dvd_frobE_of_ne`](../KummerChartDeRham.lean/09-not_frobE_dvd_frobE_of_ne.md#frag-573331c1) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

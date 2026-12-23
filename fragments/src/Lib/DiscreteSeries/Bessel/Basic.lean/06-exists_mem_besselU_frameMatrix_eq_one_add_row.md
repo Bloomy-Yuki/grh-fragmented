@@ -39,12 +39,17 @@ content_hash: c3e956773415
 **Depends on:**
 - [`TraceOne`](../../../General/Measure/QuadricDisintegration.lean/02-TraceOne-and-1-more.md#frag-e9f2eb3b) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
-- [`Shape.middleGram`, `Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`frameMatrix`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.middleGram`, `Floors.hyperbolicGram`, `Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`frameMatrix`, `Shape.Form.besselU`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`, `Shape.z`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`inclMatrix_val_mulVec`, `splitGram_col`](../../Bruhat/FloorGroups.lean/26-splitGram_col-and-4-more.md#frag-9b0b168c) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`besselFrame_top`, `besselFrame_castSucc`](../../../Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-ce31e2db) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`_root_.New.Floors.TraceOne.heisenbergElem`](../../Bruhat/FloorMeasures.lean/02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`unipotentBelow_le_besselU`](../../Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-fab46bbe) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
+- [`heisenbergElem_mem_floorUnipotent`](../../Bruhat/FloorMeasures.lean/04-heisenbergElem_mem_floorUnipotent.md#frag-5dc6d5af) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`frameMatrix_heisenbergElem`](../../Bruhat/FloorMeasures.lean/22-frameMatrix_heisenbergElem.md#frag-ecaec603) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 
 **Used by:**
 - [`exists_mem_besselU_frameMatrix_eq`](07-exists_mem_besselU_frameMatrix_eq.md#frag-5048880a)
@@ -73,7 +78,7 @@ lemma exists_mem_besselU_frameMatrix_eq_one_add_row {A : Type} [CommRing A] [Sta
     ∃ u ∈ (𝔰.middleGram N).besselU,
       frameMatrix u = 1 + vecMulVec (Pi.single a.castSucc 1) r := by
 ```
-<sub>`frag:5cc4cad2` · L131–143 · uses [`TraceOne`](../../../General/Measure/QuadricDisintegration.lean/02-TraceOne-and-1-more.md#frag-e9f2eb3b), [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`frameMatrix`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711)</sub>
+<sub>`frag:5cc4cad2` · L131–143 · uses [`TraceOne`](../../../General/Measure/QuadricDisintegration.lean/02-TraceOne-and-1-more.md#frag-e9f2eb3b), [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameMatrix`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711), [`Shape.Form.besselU`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +127,7 @@ TODO(agent): one line saying what this block is.
   congr! with c
   simpa [h_incl] using h_row c
 ```
-<sub>`frag:55133e82` · L145–173 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape.z`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`besselFrame_top`](../../../Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-ce31e2db), [`besselFrame_castSucc`](../../../Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-67785ccb), [`_root_.New.Floors.TraceOne.heisenbergElem`](../../Bruhat/FloorMeasures.lean/02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b)</sub>
+<sub>`frag:55133e82` · L145–173 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`inclMatrix_val_mulVec`](../../Bruhat/FloorGroups.lean/26-splitGram_col-and-4-more.md#frag-9b0b168c), [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape.z`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783), [`Floors.hyperbolicGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-ba0b4a82), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

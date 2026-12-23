@@ -38,6 +38,7 @@ content_hash: dafa9e816afe
 **Depends on:**
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`α`](13-fragment.md#frag-ada03329)
 - [`betaKInE`](../PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-1d134102) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`relDifferentGen`](../PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
@@ -68,7 +69,7 @@ lemma v_alpha_apply (w : FinPlace (P.E s)) :
   rw [alpha_apply]
   split_ifs <;> simp
 ```
-<sub>`frag:e6783dce` · L306–314 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`α`](13-fragment.md#frag-ada03329), [`betaKInE`](../PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-1d134102), [`relDifferentGen`](../PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282), [`alpha_apply`](14-alpha_apply.md#frag-d85fdab6)</sub>
+<sub>`frag:e6783dce` · L306–314 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`α`](13-fragment.md#frag-ada03329), [`betaKInE`](../PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-1d134102), [`relDifferentGen`](../PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282), [`alpha_apply`](14-alpha_apply.md#frag-d85fdab6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

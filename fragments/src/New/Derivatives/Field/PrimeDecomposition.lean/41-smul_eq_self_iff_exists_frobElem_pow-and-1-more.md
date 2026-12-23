@@ -38,7 +38,9 @@ content_hash: cef72f430327
 **Source:** [`src/New/Derivatives/Field/PrimeDecomposition.lean` L712–725](../../../../../../src/New/Derivatives/Field/PrimeDecomposition.lean#L712-L725) · **File overview:** [PrimeDecomposition.lean](README.md)
 
 **Depends on:**
-- [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`frobElem`](31-frobElem-and-1-more.md#frag-939df9b3)
 - [`smul_eq_iff_exists_frobElem_pow`](40-smul_eq_iff_exists_frobElem_pow.md#frag-e93dd9fc)
@@ -67,7 +69,7 @@ lemma smul_eq_self_iff_exists_frobElem_pow (hp_mem : (p : 𝓞 (P.E s)) ∈ w.as
     v • w = w ↔ ∃ n : ℕ, (v, (1 : ℤ)) = P.frobElem s p ^ n :=
   smul_eq_iff_exists_frobElem_pow isIdOrConjWithSign_refl hp_mem hp_not_dvd
 ```
-<sub>`frag:2793bcb4` · L712–717 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`frobElem`](31-frobElem-and-1-more.md#frag-939df9b3), [`smul_eq_iff_exists_frobElem_pow`](40-smul_eq_iff_exists_frobElem_pow.md#frag-e93dd9fc), [`isIdOrConjWithSign_refl`](32-isIdOrConjWithSign_refl-and-2-more.md#frag-dd22275f)</sub>
+<sub>`frag:2793bcb4` · L712–717 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`frobElem`](31-frobElem-and-1-more.md#frag-939df9b3), [`smul_eq_iff_exists_frobElem_pow`](40-smul_eq_iff_exists_frobElem_pow.md#frag-e93dd9fc), [`isIdOrConjWithSign_refl`](32-isIdOrConjWithSign_refl-and-2-more.md#frag-dd22275f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +95,7 @@ lemma smul_eq_star_iff_exists_frobElem_pow (hp_mem : (p : 𝓞 (P.E s)) ∈ w.as
     v • w = star w ↔ ∃ n : ℕ, (v, (-1 : ℤ)) = P.frobElem s p ^ n :=
   smul_eq_iff_exists_frobElem_pow isIdOrConjWithSign_star hp_mem hp_not_dvd
 ```
-<sub>`frag:3cdef85d` · L720–725 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`frobElem`](31-frobElem-and-1-more.md#frag-939df9b3), [`smul_eq_iff_exists_frobElem_pow`](40-smul_eq_iff_exists_frobElem_pow.md#frag-e93dd9fc), [`isIdOrConjWithSign_star`](32-isIdOrConjWithSign_refl-and-2-more.md#frag-a379ed5b)</sub>
+<sub>`frag:3cdef85d` · L720–725 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`frobElem`](31-frobElem-and-1-more.md#frag-939df9b3), [`smul_eq_iff_exists_frobElem_pow`](40-smul_eq_iff_exists_frobElem_pow.md#frag-e93dd9fc), [`isIdOrConjWithSign_star`](32-isIdOrConjWithSign_refl-and-2-more.md#frag-a379ed5b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,10 +38,13 @@ content_hash: 9fcac786d8f6
 
 **Depends on:**
 - [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`torsionClass`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-92b20bca) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`ψf`](../../../Adelic/Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`Variety.xiForm`](02-Variety.xiForm-and-1-more.md#frag-943600a4)
+- [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e)
 - [`latticeOver`, `periodPoint`](23-latticeOver-and-4-more.md#frag-e472a704)
 - [`frameCoords`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-ab0decc8) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`denseRange_frameCoords`, `mem_classLattice`](../../Uniformisation/AdelicFrames.lean/21-ker_frameTorsionClass_one-and-6-more.md#frag-44defbbe) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
@@ -77,7 +80,7 @@ lemma dualLattice_inf_latticeOver_top
       torsionClass y ∈ S' ↔ ∀ w : D.Index → 𝔸f E, torsionClass w ∈ S → ψf E (xiForm D.ξ y w) = 1) :
     x.automorphyForm.dualLattice (L := x.latticeOver S) ⊓ x.latticeOver ⊤ = x.latticeOver S' := by
 ```
-<sub>`frag:81a8d4fe` · L499–507 · uses [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`torsionClass`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-92b20bca), [`ψf`](../../../Adelic/Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d), [`Variety.xiForm`](02-Variety.xiForm-and-1-more.md#frag-943600a4), [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704)</sub>
+<sub>`frag:81a8d4fe` · L499–507 · uses [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](03-PEL.md#frag-2cefcf8f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`torsionClass`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-92b20bca), [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1), [`ψf`](../../../Adelic/Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d), [`Variety.xiForm`](02-Variety.xiForm-and-1-more.md#frag-943600a4), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -133,7 +136,7 @@ TODO(agent): one line saying what this block is.
     rw [frameTorsionClass_apply] at hb
     exact fourierChar_eq_one_iff.mp ((h_riem a b).mpr (ha_ann _ hb))
 ```
-<sub>`frag:b9a88681` · L509–544 · uses [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`torsionClass`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-92b20bca), [`frameCoords`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-ab0decc8), [`ψf`](../../../Adelic/Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d), [`Variety.xiForm`](02-Variety.xiForm-and-1-more.md#frag-943600a4), [`denseRange_frameCoords`](../../Uniformisation/AdelicFrames.lean/21-ker_frameTorsionClass_one-and-6-more.md#frag-44defbbe), [`isOpen_preimage_torsionClass`](../../Uniformisation/AdelicFrames.lean/12-torsionClass_eq_iff-and-4-more.md#frag-5f901729) +6 more</sub>
+<sub>`frag:b9a88681` · L509–544 · uses [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](03-PEL.md#frag-2cefcf8f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`torsionClass`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-92b20bca), [`frameCoords`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-ab0decc8), [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1), [`ψf`](../../../Adelic/Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d), [`Variety.xiForm`](02-Variety.xiForm-and-1-more.md#frag-943600a4) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

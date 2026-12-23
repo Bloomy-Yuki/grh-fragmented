@@ -40,9 +40,9 @@ content_hash: 6313d656f4dd
 - [`PadicIntegerRing`, `relLength`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-0e44eed7) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
-- [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`reduceModPow`, `unionWithConj`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`tiedSelmer`, `classRelations`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-0370a5f0) · `src/New/Congruences/Selmer/SelmerData.lean`
@@ -54,7 +54,8 @@ content_hash: 6313d656f4dd
 - [`relLength_add_length_inf`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/05-relLength_add_length_inf.md#frag-8a88c62d) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`length_mono`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/10-relLength_mono-and-3-more.md#frag-3353432f) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`nonempty_twistPolynomials_of_isTiedPrimes`](20-nonempty_twistPolynomials_of_isTiedPrimes.md#frag-e9c36238)
 <!-- /frag:links -->
 
 <a id="frag-df4aab8d"></a>
@@ -83,7 +84,7 @@ lemma length_tiedSelmer_erase_le {O : Type} [CommRing O] [PadicIntegerRing O ℓ
     (h_tied : length O (T.tiedSelmer J J d i (ℓ ^ M)) ≤ T.globalTerm + T.placesTerm) :
     length O (T.tiedSelmer J (J.erase P₀) d i (ℓ ^ M)) ≤ T.β := by
 ```
-<sub>`frag:df4aab8d` · L258–273 · uses [`PadicIntegerRing`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-0e44eed7), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194), [`idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24) +4 more</sub>
+<sub>`frag:df4aab8d` · L258–273 · uses [`PadicIntegerRing`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-0e44eed7), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d), [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194), [`idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +120,7 @@ TODO(agent): one line saying what this block is.
       add_le_add h_release ((length_mono inf_le_right).trans h_tied)
     _ = T.β := by rw [β, localTerms, add_comm, add_assoc]
 ```
-<sub>`frag:b1dec19b` · L275–290 · uses [`tiedSelmer`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-0370a5f0), [`relLength`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-dc015919), [`firstPrimeTerm`](../SelmerData.lean/05-globalTerm-and-4-more.md#frag-b8782183), [`tieRelations`](../AuxiliaryPrimes.lean/14-tieRelations.md#frag-925a6e7f), [`tieRelations_union`](06-tieRelations_union.md#frag-84da4b31), [`IsTiedPrimes.relLength_tieRelations_le_sum_addVal_det`](../Untied.lean/23-IsTiedPrimes.relLength_tieRelations_le_sum_addVal_det.md#frag-9d78c492), [`reduceModPow_eq_one`](11-reduceModPow_eq_one.md#frag-c35e3402), [`unionWithConj`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-74498ee6) +7 more</sub>
+<sub>`frag:b1dec19b` · L275–290 · uses [`tiedSelmer`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-0370a5f0), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`relLength`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-dc015919), [`firstPrimeTerm`](../SelmerData.lean/05-globalTerm-and-4-more.md#frag-b8782183), [`tieRelations`](../AuxiliaryPrimes.lean/14-tieRelations.md#frag-925a6e7f), [`tieRelations_union`](06-tieRelations_union.md#frag-84da4b31), [`IsTiedPrimes.relLength_tieRelations_le_sum_addVal_det`](../Untied.lean/23-IsTiedPrimes.relLength_tieRelations_le_sum_addVal_det.md#frag-9d78c492), [`reduceModPow_eq_one`](11-reduceModPow_eq_one.md#frag-c35e3402) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

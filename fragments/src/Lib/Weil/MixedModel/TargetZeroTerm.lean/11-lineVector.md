@@ -37,6 +37,8 @@ content_hash: f6803b3911d2
 
 **Depends on:**
 - [`kAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`exists_realTargetZeroTerm_realPairWeil`](13-exists_realTargetZeroTerm_realPairWeil.md#frag-0b201519)
@@ -61,7 +63,7 @@ content_hash: f6803b3911d2
 /-- The component at the infinite place `w` of the vector that spans the isotropic line of `X`. -/
 def lineVector (w : InfinitePlace E) : r' → ℂ := fun i : r' ↦ (X.kAdelic i ()).1 w
 ```
-<sub>`frag:fcc5cdf3` · L276–277 · uses [`kAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679)</sub>
+<sub>`frag:fcc5cdf3` · L276–277 · uses [`kAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

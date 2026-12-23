@@ -37,12 +37,15 @@ content_hash: 747e95ca2136
 **Source:** [`src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean` L743–771](../../../../../../src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean#L743-L771) · **File overview:** [HodgeTateJumps.lean](README.md)
 
 **Depends on:**
+- [`IsPotentiallyCrystalline`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`nearOne`](../Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`jump`](../Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`jump_eq_zero_iff`](18-jump_eq_zero_iff.md#frag-62c914df)
 - [`hodgeTateMaps`](../Basic.lean/11-hodgeTateMaps.md#frag-2b075868) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`hodgeTateMaps.pull`](15-hodgeTateMaps.pull.md#frag-b7f6705a)
 - [`hodgeTateMaps.mem_span_same_weight`](../HodgeTateForms.lean/06-hodgeTateMaps.mem_span_same_weight.md#frag-34bf31b7) · `src/Lib/PadicHodge/Crystalline/HodgeTateForms.lean`
 - [`top_le_span_pullback`](24-top_le_span_pullback.md#frag-0444300b)
+- [`IsPotentiallyCrystalline.exists_isHodgeTateFrame`](13-IsPotentiallyCrystalline.exists_isHodgeTateFrame.md#frag-8ff0385f)
 
 **Used by:**
 - [`exists_jump_of_jointly_injective`](26-exists_jump_of_jointly_injective.md#frag-f3263082)
@@ -66,7 +69,7 @@ vectors (δ_i(l(f_i e_a)))_{i,l}, indexed by a, are ℂ_p-independent, where l r
 coordinates of S_i. Then every jump of T' at γ' is a jump of some S_i at δ_i. -/
 lemma exists_jump_of_linearIndependent : jump σ γ' u ≠ 0 → ∃ i : ι, jump (τ i) (δ i) u ≠ 0 := by
 ```
-<sub>`frag:19232501` · L743–749 · uses [`jump`](../Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9)</sub>
+<sub>`frag:19232501` · L743–749 · uses [`IsPotentiallyCrystalline`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`nearOne`](../Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`jump`](../Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +110,7 @@ TODO(agent): one line saying what this block is.
   have h_b_zero : b i l = 0 := jump_eq_zero_iff.1 (h_zero i) (b i l) (hb i l)
   simp [h_b_zero]
 ```
-<sub>`frag:9e0784ef` · L751–771 · uses [`jump_eq_zero_iff`](18-jump_eq_zero_iff.md#frag-62c914df), [`hodgeTateMaps`](../Basic.lean/11-hodgeTateMaps.md#frag-2b075868), [`hodgeTateMaps.pull`](15-hodgeTateMaps.pull.md#frag-b7f6705a), [`hodgeTateMaps.mem_span_same_weight`](../HodgeTateForms.lean/06-hodgeTateMaps.mem_span_same_weight.md#frag-34bf31b7), [`top_le_span_pullback`](24-top_le_span_pullback.md#frag-0444300b)</sub>
+<sub>`frag:9e0784ef` · L751–771 · uses [`IsPotentiallyCrystalline`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`jump_eq_zero_iff`](18-jump_eq_zero_iff.md#frag-62c914df), [`hodgeTateMaps`](../Basic.lean/11-hodgeTateMaps.md#frag-2b075868), [`hodgeTateMaps.pull`](15-hodgeTateMaps.pull.md#frag-b7f6705a), [`nearOne`](../Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`hodgeTateMaps.mem_span_same_weight`](../HodgeTateForms.lean/06-hodgeTateMaps.mem_span_same_weight.md#frag-34bf31b7), [`top_le_span_pullback`](24-top_le_span_pullback.md#frag-0444300b), [`IsPotentiallyCrystalline.exists_isHodgeTateFrame`](13-IsPotentiallyCrystalline.exists_isHodgeTateFrame.md#frag-8ff0385f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

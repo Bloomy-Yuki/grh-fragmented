@@ -38,7 +38,11 @@ content_hash: 8cdb1662a26d
 
 **Depends on:**
 - [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`KillsCokernel`](../CupProductBound.lean/22-constantAt-and-2-more.md#frag-1312b14b) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`cost`](../ExponentLattices.lean/02-cost.md#frag-8bbcb41f) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`pointsOver`, `plainDepth`, `standardDepth`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-c719f4fb) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`raisedOrdersAtZero`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-b6ac66cd) · `src/New/Congruences/Lifting/SidePoints.lean`
@@ -73,7 +77,7 @@ lemma pointsOver_nonempty_of_gap {a κ η stepCost : ℕ} {i : k.Letter}
     (h_cost : ∑ y ∈ steps, k.cost 0 y ≤ stepCost) (c : S.paramLattice.Carrier) :
     (S.pointsOver c i (κ + stepCost) (raisedOrdersAtZero 0) (plainDepth a η 1 0)).Nonempty := by
 ```
-<sub>`frag:d26bfcd7` · L131–141 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KillsCokernel`](../CupProductBound.lean/22-constantAt-and-2-more.md#frag-1312b14b), [`cost`](../ExponentLattices.lean/02-cost.md#frag-8bbcb41f), [`pointsOver`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-c719f4fb), [`raisedOrdersAtZero`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-b6ac66cd), [`plainDepth`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-aba7cdfc)</sub>
+<sub>`frag:d26bfcd7` · L131–141 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KillsCokernel`](../CupProductBound.lean/22-constantAt-and-2-more.md#frag-1312b14b), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`cost`](../ExponentLattices.lean/02-cost.md#frag-8bbcb41f), [`pointsOver`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-c719f4fb) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +115,7 @@ TODO(agent): one line saying what this block is.
       fun l u _ ↦ by grind [raisedOrdersAtZero, plainDepth, standardDepth]
   exact ⟨x, by simpa only [neg_zero] using h_no_pole⟩
 ```
-<sub>`frag:f429314d` · L143–160 · uses [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705), [`raisedOrdersAtZero`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-b6ac66cd), [`plainDepth`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-aba7cdfc), [`standardDepth`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-0bcb30c2), [`pointsOver`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-c719f4fb), [`improvedOrders`](../ExponentLattices.lean/54-improvedOrders.md#frag-b63afd70), [`pointsOver_nonempty_of_steps_level_zero`](04-pointsOver_nonempty_of_steps_level_zero.md#frag-77fc7ef8), [`pointsOver_nonempty_of_killsCokernel`](../SidePoints.lean/28-pointsOver_nonempty_of_killsCokernel.md#frag-5a9d3b71) +1 more</sub>
+<sub>`frag:f429314d` · L143–160 · uses [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705), [`raisedOrdersAtZero`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-b6ac66cd), [`plainDepth`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-aba7cdfc), [`standardDepth`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-0bcb30c2), [`pointsOver`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-c719f4fb), [`improvedOrders`](../ExponentLattices.lean/54-improvedOrders.md#frag-b63afd70) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: d690cd2a79e8
 
 **Depends on:**
 - [`IsChartCovered`](21-IsChartCovered.md#frag-2cd4a9e0)
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`EtaleChart.prod`](42-EtaleChart.prod.md#frag-5cb13e21)
 - [`EtaleChart.mem_locus_prod_iff`](43-EtaleChart.mem_locus_prod_iff.md#frag-e3b9173d)
 
@@ -63,7 +64,7 @@ instance IsChartCovered.prod [IsChartCovered d X] [IsChartCovered n Y] :
   obtain ⟨b, hb⟩ := exists_chart (d := n) K hK x₂
   exact ⟨a.prod b, (a.mem_locus_prod_iff b).2 ⟨ha, hb⟩⟩
 ```
-<sub>`frag:be95d6dd` · L841–850 · uses [`IsChartCovered`](21-IsChartCovered.md#frag-2cd4a9e0), [`EtaleChart.prod`](42-EtaleChart.prod.md#frag-5cb13e21), [`EtaleChart.mem_locus_prod_iff`](43-EtaleChart.mem_locus_prod_iff.md#frag-e3b9173d)</sub>
+<sub>`frag:be95d6dd` · L841–850 · uses [`IsChartCovered`](21-IsChartCovered.md#frag-2cd4a9e0), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`EtaleChart.prod`](42-EtaleChart.prod.md#frag-5cb13e21), [`EtaleChart.mem_locus_prod_iff`](43-EtaleChart.mem_locus_prod_iff.md#frag-e3b9173d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

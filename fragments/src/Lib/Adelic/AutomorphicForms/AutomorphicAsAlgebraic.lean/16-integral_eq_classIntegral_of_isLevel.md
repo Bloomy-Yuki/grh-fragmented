@@ -38,6 +38,7 @@ content_hash: 1a7d13971a9f
 
 **Depends on:**
 - [`Space.IsStd`](../../../Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0) · `src/Lib/Weil/Construction/ThetaJets.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`, `GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsAutomorphic`](../Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -75,7 +76,7 @@ lemma integral_eq_classIntegral_of_isLevel [hV : V.IsStd] {F : G E s → ℂ}
       (stdLevelIndex K : ℂ)⁻¹ *
         classIntegral stdRatPoints K fun g : Gf E n ↦ ∫ x : GInf E s, F (x, g) := by
 ```
-<sub>`frag:19e712e4` · L313–322 · uses [`Space.IsStd`](../../../Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsAutomorphic`](../Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`Space.quotMeasure`](../../Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`classIntegral`](../../Hecke/ClassSums.lean/04-classIntegral.md#frag-5ea8fbba), [`stdRatPoints`](../../Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8) +1 more</sub>
+<sub>`frag:19e712e4` · L313–322 · uses [`Space.IsStd`](../../../Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsAutomorphic`](../Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`Space.quotMeasure`](../../Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`classIntegral`](../../Hecke/ClassSums.lean/04-classIntegral.md#frag-5ea8fbba) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

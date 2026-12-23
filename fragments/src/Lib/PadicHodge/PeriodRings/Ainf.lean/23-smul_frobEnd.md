@@ -36,6 +36,7 @@ content_hash: 8c6e3aa38f42
 **Source:** [`src/Lib/PadicHodge/PeriodRings/Ainf.lean` L363–369](../../../../../../src/Lib/PadicHodge/PeriodRings/Ainf.lean#L363-L369) · **File overview:** [Ainf.lean](README.md)
 
 **Depends on:**
+- [`Gp`](../AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`frobEnd`](18-frobEnd-and-2-more.md#frag-db79c17f)
 - [`FrobGal`](03-FrobGal-and-5-more.md#frag-0bcca950)
 
@@ -66,7 +67,7 @@ lemma smul_frobEnd (x : A) : g • frobEnd x = frobEnd (g • x) := by
     ((Multiplicative.ofAdd 1, 1) : FrobGal) • ((1, g) : FrobGal) • x
   simp only [smul_smul, Prod.mk_mul_mk, one_mul, mul_one]
 ```
-<sub>`frag:ff34c960` · L363–369 · uses [`frobEnd`](18-frobEnd-and-2-more.md#frag-db79c17f), [`FrobGal`](03-FrobGal-and-5-more.md#frag-0bcca950)</sub>
+<sub>`frag:ff34c960` · L363–369 · uses [`Gp`](../AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`frobEnd`](18-frobEnd-and-2-more.md#frag-db79c17f), [`FrobGal`](03-FrobGal-and-5-more.md#frag-0bcca950)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

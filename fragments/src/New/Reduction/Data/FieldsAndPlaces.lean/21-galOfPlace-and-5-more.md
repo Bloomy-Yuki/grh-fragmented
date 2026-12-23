@@ -49,6 +49,7 @@ Through it, a place can be named by an integer $\nu$ and has a class modulo each
 
 **Depends on:**
 - [`Φ`, `E`](15-E-and-3-more.md#frag-b6fd2bec)
+- [`New.Parameters`](02-New.Parameters.md#frag-672c2ade)
 - [`K`](13-K-and-1-more.md#frag-ae0a4037)
 - [`q₁`](07-q1.md#frag-5634b076)
 - [`irreducible_cyclotomic`](16-irreducible_cyclotomic.md#frag-c1a07eef)
@@ -147,7 +148,7 @@ Isomorphism `galOfPlace` from $\Phi$ to $\operatorname{Gal}(E/K)$.
 corresponds to a in (ℤ/q₁)^× goes to the automorphism ζ ↦ ζ^a. -/
 def galOfPlace : P.Φ s ≃* Gal(P.E s/P.K) := Equiv.mulEquiv _
 ```
-<sub>`frag:80f7bc01` · L312–314 · uses [`Φ`](15-E-and-3-more.md#frag-b6fd2bec), [`E`](15-E-and-3-more.md#frag-0b2fd2c5), [`K`](13-K-and-1-more.md#frag-ae0a4037)</sub>
+<sub>`frag:80f7bc01` · L312–314 · uses [`Φ`](15-E-and-3-more.md#frag-b6fd2bec), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`E`](15-E-and-3-more.md#frag-0b2fd2c5), [`K`](13-K-and-1-more.md#frag-ae0a4037)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -168,7 +169,7 @@ Isomorphism `placeMulEquiv` from $\Phi$ to $(\mathbb Z/q_1)^\times$.
 def placeMulEquiv : P.Φ s ≃* (ZMod (P.q₁ s))ˣ :=
   (P.galOfPlace s).trans (autEquivPow (P.E s) (P.irreducible_cyclotomic s))
 ```
-<sub>`frag:d177cec8` · L317–320 · uses [`Φ`](15-E-and-3-more.md#frag-b6fd2bec), [`q₁`](07-q1.md#frag-5634b076), [`galOfPlace`](#frag-80f7bc01), [`E`](15-E-and-3-more.md#frag-0b2fd2c5), [`irreducible_cyclotomic`](16-irreducible_cyclotomic.md#frag-c1a07eef)</sub>
+<sub>`frag:d177cec8` · L317–320 · uses [`Φ`](15-E-and-3-more.md#frag-b6fd2bec), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`q₁`](07-q1.md#frag-5634b076), [`galOfPlace`](#frag-80f7bc01), [`E`](15-E-and-3-more.md#frag-0b2fd2c5), [`irreducible_cyclotomic`](16-irreducible_cyclotomic.md#frag-c1a07eef)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -189,7 +190,7 @@ the identity place otherwise. -/
 def placeOfInt (ν : ℤ) : P.Φ s :=
   if h : IsUnit (Int.cast ν) then (P.placeMulEquiv s).symm h.unit else 1
 ```
-<sub>`frag:df31554b` · L323–326 · uses [`Φ`](15-E-and-3-more.md#frag-b6fd2bec), [`placeMulEquiv`](#frag-d177cec8)</sub>
+<sub>`frag:df31554b` · L323–326 · uses [`Φ`](15-E-and-3-more.md#frag-b6fd2bec), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`placeMulEquiv`](#frag-d177cec8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -210,7 +211,7 @@ Definition of the class of a place modulo $m$.
 def placeClass {s m : ℕ} (d : m ∣ P.q₁ s) : P.Φ s →* (ZMod m)ˣ :=
   (ZMod.unitsMap d).comp (P.placeMulEquiv s).toMonoidHom
 ```
-<sub>`frag:a4d33d85` · L329–332 · uses [`q₁`](07-q1.md#frag-5634b076), [`Φ`](15-E-and-3-more.md#frag-b6fd2bec), [`placeMulEquiv`](#frag-d177cec8)</sub>
+<sub>`frag:a4d33d85` · L329–332 · uses [`q₁`](07-q1.md#frag-5634b076), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`Φ`](15-E-and-3-more.md#frag-b6fd2bec), [`placeMulEquiv`](#frag-d177cec8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -233,7 +234,7 @@ Definition of $\zeta$.
 /-- A chosen primitive q₁-th root of unity ζ in E. -/
 def ζ : P.E s := zeta (P.q₁ s) P.K (P.E s)
 ```
-<sub>`frag:1ad7130b` · L335–336 · uses [`E`](15-E-and-3-more.md#frag-0b2fd2c5), [`q₁`](07-q1.md#frag-5634b076), [`K`](13-K-and-1-more.md#frag-ae0a4037)</sub>
+<sub>`frag:1ad7130b` · L335–336 · uses [`E`](15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`q₁`](07-q1.md#frag-5634b076), [`K`](13-K-and-1-more.md#frag-ae0a4037)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -255,7 +256,7 @@ instance : CMType (P.E s) where
   Φ v := (lift.comp (P.galOfPlace s v).toAlgHom).toRingHom
   mk_Φ := (P.galOfPlace s).left_inv
 ```
-<sub>`frag:2bcb23e6` · L339–343 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`E`](15-E-and-3-more.md#frag-0b2fd2c5), [`Φ`](15-E-and-3-more.md#frag-b6fd2bec), [`galOfPlace`](#frag-80f7bc01)</sub>
+<sub>`frag:2bcb23e6` · L339–343 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`E`](15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`Φ`](15-E-and-3-more.md#frag-b6fd2bec), [`galOfPlace`](#frag-80f7bc01)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

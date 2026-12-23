@@ -37,6 +37,7 @@ content_hash: e1296ea38247
 
 **Depends on:**
 - [`HasLargeGap`, `dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`norm_dsCoeff_sub_le`](39-norm_dsCoeff_sub_le.md#frag-b7b62748)
 
@@ -60,7 +61,7 @@ theorem half_le_norm_dsCoeff [hg : l.HasLargeGap B] (hL : ∀ a : n, |l a| ≤ L
     (hβ : card n + L + 1 ≤ β) {g : USign ε} (hg_near : ‖g.val.val - 1‖ ≤ (200 * β ^ 5)⁻¹) :
     2⁻¹ ≤ ‖l.dsCoeff g‖ := by
 ```
-<sub>`frag:8b70b2a5` · L931–935 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e)</sub>
+<sub>`frag:8b70b2a5` · L931–935 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +88,7 @@ TODO(agent): one line saying what this block is.
       _ = 2⁻¹ := by field
   grind [abs_norm_sub_norm_le (l.dsCoeff g) 1, norm_one]
 ```
-<sub>`frag:82e1b584` · L937–943 · uses [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`norm_dsCoeff_sub_le`](39-norm_dsCoeff_sub_le.md#frag-b7b62748)</sub>
+<sub>`frag:82e1b584` · L937–943 · uses [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`norm_dsCoeff_sub_le`](39-norm_dsCoeff_sub_le.md#frag-b7b62748)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

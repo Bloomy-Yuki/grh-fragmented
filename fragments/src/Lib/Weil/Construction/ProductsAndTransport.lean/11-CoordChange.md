@@ -46,7 +46,16 @@ content_hash: f50669a2b993
 
 **Used by:**
 - [commands](../CanonicalTheta.lean/01-imports.md#frag-e8a6204d) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
+- [`_root_.New.CoordChange.exists_theta_omega_map`](../CanonicalTheta.lean/02-_root_.New.CoordChange.exists_theta_omega_map.md#frag-e639fb92) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
 - [`beta_phi`](12-beta_phi.md#frag-1f097f78)
+- [`vacuumFn_apply`](13-vacuumFn_apply.md#frag-87c8ff6c)
+- [`apply_finVec`](14-adelicSum_equiv_zero_fst-and-1-more.md#frag-c90aa68d)
+- [`map`](15-map.md#frag-0ebb22f8)
+- [`map_rho`](16-map_rho.md#frag-720def31)
+- [`norm_map`](17-norm_map-and-1-more.md#frag-d551513b)
+- [`map_omega`](18-map_omega.md#frag-6ffdb61d)
+- [`realMap`](19-realMap.md#frag-0f13ae9f)
+- [`map_integrated`](20-map_integrated.md#frag-1f3e1cd2)
 - [`negSource`](../../DualPair/FiniteAction.lean/20-negSource.md#frag-570f7310) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 - [`flipCoords`](../../DualPair/Flip.lean/03-flipCoords.md#frag-1f5c93d0) · `src/Lib/Weil/DualPair/Flip.lean`
 - [`CoordChange.map_schrodingerOp`](../../MixedModel/NamedData.lean/17-CoordChange.map_schrodingerOp.md#frag-fa113369) · `src/Lib/Weil/MixedModel/NamedData.lean`

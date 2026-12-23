@@ -37,14 +37,16 @@ content_hash: b0c2e4a5b04d
 
 **Depends on:**
 - [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
-- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsMatched`](../CommutingHeckeFamilies.lean/05-IsMatched.md#frag-80ae1173) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
 - [`IsStepUnramifiedAt`](../CongruenceLevelMatching.lean/12-IsStepUnramifiedAt.md#frag-50051b02) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
 - [`IsStep.exists_gal_ne_one`](../CommutingHeckeFamilies.lean/11-baseChangeGf_mem_stdLevel-and-6-more.md#frag-1409dae5) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
 - [`notMem_inertia_of_comap_ne`](../CongruenceLevelMatching.lean/28-notMem_inertia_of_comap_ne.md#frag-97b17000) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
 - [`localNorm`](../../../Adelic/Adeles/IdeleModulus.lean/25-localNorm.md#frag-c6bd3081) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`isWeakBaseChange_of_forall_heckeSplit_eq_smul`](20-isWeakBaseChange_of_forall_heckeSplit_eq_smul.md#frag-18f4ffa4)
+- [`exists_isTransferLevel`](23-exists_isTransferLevel.md#frag-25ffd2a2)
 <!-- /frag:links -->
 
 <a id="frag-ce8dd382"></a>
@@ -63,7 +65,7 @@ lemma IsMatched.isStepUnramifiedAt [hμ : IsStep (E := E) E' μ]
     {w : FinPlace E} (hw : IsMatched E' μ w) :
     IsStepUnramifiedAt E' μ w := by
 ```
-<sub>`frag:ce8dd382` · L349–354 · uses [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsMatched`](../CommutingHeckeFamilies.lean/05-IsMatched.md#frag-80ae1173), [`IsStepUnramifiedAt`](../CongruenceLevelMatching.lean/12-IsStepUnramifiedAt.md#frag-50051b02)</sub>
+<sub>`frag:ce8dd382` · L349–354 · uses [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsMatched`](../CommutingHeckeFamilies.lean/05-IsMatched.md#frag-80ae1173), [`IsStepUnramifiedAt`](../CongruenceLevelMatching.lean/12-IsStepUnramifiedAt.md#frag-50051b02)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

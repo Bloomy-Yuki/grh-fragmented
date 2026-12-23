@@ -39,13 +39,24 @@ content_hash: 63d0728cc0cb
 
 **Depends on:**
 - [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658) · `src/New/Spanning/Frames/Levels.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`partialUnitriangularGroup_anti`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-e4eda5e6) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`isNear_mul_iff`](09-isNear_mul_iff.md#frag-6368c843)
 - [`_root_.New.mem_partialUnitriangularGroup_of_mem_floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/20-partialUnitriangularGroup_inf_floorGroup_last-and-1-more.md#frag-0e36f5a0) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
+- [`lintegral_invDepthWeight_succ_le`](../Depth.lean/16-lintegral_invDepthWeight_succ_le.md#frag-bf69f77b) · `src/New/Spanning/Frames/Depth.lean`
 - [`PlaceData.invDepthWeight_weylElem_of_isNear_succ`](../Gains.lean/17-PlaceData.invDepthWeight_weylElem_of_isNear_succ.md#frag-41e9c79c) · `src/New/Spanning/Frames/Gains.lean`
+- [`Gauge.lintegral_weightedSquare_le`](../OneFrame.lean/22-Gauge.lintegral_weightedSquare_le.md#frag-11c9d4c3) · `src/New/Spanning/Frames/OneFrame.lean`
 - [`quotientMeasureFrom_isNear_le`](12-quotientMeasureFrom_isNear_le.md#frag-4184a611)
+- [`Gauge.hasMatrixSize_of_ne_zero`](../Densities.lean/14-Gauge.hasMatrixSize_of_ne_zero.md#frag-775c2206) · `src/New/Spanning/Frames/Densities.lean`
+- [`Gauge.isPairingKernel_frameCorrelation`](../Densities.lean/16-Gauge.isPairingKernel_frameCorrelation.md#frag-f08aa4dc) · `src/New/Spanning/Frames/Densities.lean`
+- [`prod_mem_of_formMajorant_ne_zero`](../FiniteDepth.lean/08-prod_mem_of_formMajorant_ne_zero.md#frag-1390bb0e) · `src/New/Spanning/Frames/FiniteDepth.lean`
+- [`Gauge.formIntegrandL1Norm_sq_le_of_char`](../Gains.lean/14-Gauge.formIntegrandL1Norm_sq_le_of_char.md#frag-7bb700a5) · `src/New/Spanning/Frames/Gains.lean`
+- [`fixesLeft_weightedSquareSum_and_eq_zero`](../OneFrame.lean/06-fixesLeft_weightedSquareSum_and_eq_zero.md#frag-a6529691) · `src/New/Spanning/Frames/OneFrame.lean`
 - [`floorMassLe_of_chart`](../QuadricPlancherel.lean/02-floorMassLe_of_chart.md#frag-14746e1e) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 <!-- /frag:links -->
 
@@ -64,7 +75,7 @@ lemma IsNear.anti (h_near : F.IsNear i g) (hji : j ≤ i) : F.IsNear j g := by
   obtain ⟨ξ, hξ, h_box⟩ : ∃ ξ ∈ partialUnitriangularGroup i, ξ * g ∈ F.boxSet := h_near
   exact ⟨ξ, partialUnitriangularGroup_anti hji hξ, h_box⟩
 ```
-<sub>`frag:a8482c32` · L243–247 · uses [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658), [`partialUnitriangularGroup_anti`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-e4eda5e6)</sub>
+<sub>`frag:a8482c32` · L243–247 · uses [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`partialUnitriangularGroup_anti`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-e4eda5e6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +101,7 @@ lemma IsNear.of_floorGroup_mul (h_near : F.IsNear i (x * g)) (hx : x ∈ floorGr
     F.IsNear j g :=
   (isNear_mul_iff (mem_partialUnitriangularGroup_of_mem_floorGroup hx)).mp (h_near.anti hji)
 ```
-<sub>`frag:3d53f345` · L250–255 · uses [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658), [`isNear_mul_iff`](09-isNear_mul_iff.md#frag-6368c843), [`_root_.New.mem_partialUnitriangularGroup_of_mem_floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/20-partialUnitriangularGroup_inf_floorGroup_last-and-1-more.md#frag-0e36f5a0), [`IsNear.anti`](#frag-a8482c32)</sub>
+<sub>`frag:3d53f345` · L250–255 · uses [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`isNear_mul_iff`](09-isNear_mul_iff.md#frag-6368c843), [`_root_.New.mem_partialUnitriangularGroup_of_mem_floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/20-partialUnitriangularGroup_inf_floorGroup_last-and-1-more.md#frag-0e36f5a0), [`IsNear.anti`](#frag-a8482c32)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

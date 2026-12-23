@@ -36,6 +36,7 @@ content_hash: 2c73023f0c52
 **Source:** [`src/Lib/General/Algebra/CohomologyBaseChange.lean` L113–124](../../../../../../src/Lib/General/Algebra/CohomologyBaseChange.lean#L113-L124) · **File overview:** [CohomologyBaseChange.lean](README.md)
 
 **Depends on:**
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`H.push`, `freeAb`, `reprBy`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-ff6e04ec) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`homReprEquiv`](../../../Cohomology/Etale/Basic.lean/53-freeAb.homEquiv-and-1-more.md#frag-7b1ffd5e) · `src/Lib/Cohomology/Etale/Basic.lean`
 
@@ -68,7 +69,7 @@ lemma push_homReprEquiv_symm (γ : K ⟶ N) (A : C) (x : (K.obj A)) :
     simp [AddEquiv.eq_symm_apply, h_natural]
   exact (mk₀_comp_mk₀ _ _).trans (congrArg mk₀ h_comp)
 ```
-<sub>`frag:14d25550` · L113–124 · uses [`H.push`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-ff6e04ec), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`reprBy`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`homReprEquiv`](../../../Cohomology/Etale/Basic.lean/53-freeAb.homEquiv-and-1-more.md#frag-7b1ffd5e)</sub>
+<sub>`frag:14d25550` · L113–124 · uses [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H.push`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-ff6e04ec), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`reprBy`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`homReprEquiv`](../../../Cohomology/Etale/Basic.lean/53-freeAb.homEquiv-and-1-more.md#frag-7b1ffd5e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

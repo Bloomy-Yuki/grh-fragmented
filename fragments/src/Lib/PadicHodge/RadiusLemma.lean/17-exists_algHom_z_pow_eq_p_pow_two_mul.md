@@ -37,6 +37,7 @@ content_hash: 72e33a3fd4aa
 **Source:** [`src/Lib/PadicHodge/RadiusLemma.lean` L435–444](../../../../../src/Lib/PadicHodge/RadiusLemma.lean#L435-L444) · **File overview:** [RadiusLemma.lean](README.md)
 
 **Depends on:**
+- [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`S`, `z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`Amax`, `BPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
@@ -67,7 +68,7 @@ private lemma exists_algHom_z_pow_eq_p_pow_two_mul {l : ℕ} (hl : 3 * c.e ≤ p
     exists_algHom_X_eq c.S (mem_span_singleton.mpr (dvd_mul_right (p : Amax) T))
   exact ⟨ev₀, by simp [h₀, hT, pow_succ, mul_assoc]⟩
 ```
-<sub>`frag:c070928b` · L435–444 · uses [`S`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Amax`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`BPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`exists_z_pow_eq`](09-exists_z_pow_eq.md#frag-d2b748a4), [`exists_algHom_X_eq`](../Kisin/Charts.lean/06-exists_algHom_X_eq.md#frag-e50dcd84)</sub>
+<sub>`frag:c070928b` · L435–444 · uses [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9), [`S`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Amax`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`BPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`exists_z_pow_eq`](09-exists_z_pow_eq.md#frag-d2b748a4), [`exists_algHom_X_eq`](../Kisin/Charts.lean/06-exists_algHom_X_eq.md#frag-e50dcd84)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

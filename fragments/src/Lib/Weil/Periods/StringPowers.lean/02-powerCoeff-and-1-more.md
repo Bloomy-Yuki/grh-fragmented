@@ -35,7 +35,9 @@ content_hash: 2eae21de8a85
 <!-- frag:links -->
 **Source:** [`src/Lib/Weil/Periods/StringPowers.lean` L48–58](../../../../../../src/Lib/Weil/Periods/StringPowers.lean#L48-L58) · **File overview:** [StringPowers.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`powerCoeff_of_lt`, `powerCoeff_of_le`, `powerCoeff_ne_zero`, `stringPower_eq_single`, `stringPower_eq_zero`](03-powerCoeff_of_lt-and-4-more.md#frag-d40a566f)
@@ -70,7 +72,7 @@ def powerCoeff (i : ℕ) : E :=
   if 2 * i < s then Y.genericConst.val ^ (i - s / 2 : ℤ) else -N * Y.genericConst.val ^
     (i - (s - 1) / 2 : ℤ)
 ```
-<sub>`frag:8c62c8c0` · L48–52</sub>
+<sub>`frag:8c62c8c0` · L48–52 · uses [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ the string vector `i`, and `0` for `s ≤ i`. -/
 def stringPower (i : ℕ) (k : ι) : E :=
   (Y.indexEquiv.symm k).elim 0 fun b : Fin s ↦ if b.val = i then Y.powerCoeff i else 0
 ```
-<sub>`frag:a521aa70` · L55–58 · uses [`powerCoeff`](#frag-8c62c8c0)</sub>
+<sub>`frag:a521aa70` · L55–58 · uses [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`powerCoeff`](#frag-8c62c8c0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

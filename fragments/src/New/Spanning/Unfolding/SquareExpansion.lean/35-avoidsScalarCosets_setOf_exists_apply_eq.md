@@ -39,6 +39,8 @@ content_hash: ee186197f189
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`AvoidsScalarCosets`](24-AvoidsScalarCosets.md#frag-e75859df)
 - [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -67,7 +69,7 @@ lemma avoidsScalarCosets_setOf_exists_apply_eq [HasPrimitiveRoot5040 E] [S.IsAdm
     (i : Fin 2) : S.AvoidsScalarCosets
       {s : S.ResidueGL | ∃ t ∈ S.reducedImage besselS, s i = t i} := by
 ```
-<sub>`frag:ab32c919` · L664–669 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`AvoidsScalarCosets`](24-AvoidsScalarCosets.md#frag-e75859df), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1)</sub>
+<sub>`frag:ab32c919` · L664–669 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`AvoidsScalarCosets`](24-AvoidsScalarCosets.md#frag-e75859df), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +97,7 @@ TODO(agent): one line saying what this block is.
     apply_besselFrame_zero_of_mem_reducedImage ht', one_apply_eq, mul_one] at h_entry
   exact h_entry.symm
 ```
-<sub>`frag:36bd099c` · L671–678 · uses [`eq_one_of_reduceAt_scalar_eq_one`](22-eq_one_of_reduceAt_scalar_eq_one.md#frag-d28aa3bf), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`reduceAt`](../../../../Lib/Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1), [`apply_besselFrame_zero_of_mem_reducedImage`](16-apply_besselFrame_zero_of_mem_reducedImage.md#frag-935d8d50)</sub>
+<sub>`frag:36bd099c` · L671–678 · uses [`eq_one_of_reduceAt_scalar_eq_one`](22-eq_one_of_reduceAt_scalar_eq_one.md#frag-d28aa3bf), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`reduceAt`](../../../../Lib/Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1), [`apply_besselFrame_zero_of_mem_reducedImage`](16-apply_besselFrame_zero_of_mem_reducedImage.md#frag-935d8d50)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

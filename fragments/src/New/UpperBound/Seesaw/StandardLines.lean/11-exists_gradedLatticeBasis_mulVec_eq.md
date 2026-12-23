@@ -38,6 +38,8 @@ content_hash: 9a469b6e529a
 
 **Depends on:**
 - [`Grading.SpansLattice`](../AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`gradedLatticeBasis`](../AdmissibleCombinations.lean/02-gradedLatticeBasis.md#frag-6372767b) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`lattice`](../../../../Lib/Weil/Periods/PointLattice.lean/04-lattice-and-1-more.md#frag-35cc3b43) · `src/Lib/Weil/Periods/PointLattice.lean`
@@ -72,7 +74,7 @@ lemma exists_gradedLatticeBasis_mulVec_eq (hL : Y.SpansLattice a π u) (y : ι �
     ∃ c : ι → 𝔸f E, gradedLatticeBasis Y.indexEquiv a π u *ᵥ c = y ∧
       (y ∈ V.lattice 1 ↔ ∀ i : ι, c i ∈ Ô E) := by
 ```
-<sub>`frag:b4018aa8` · L217–226 · uses [`Grading.SpansLattice`](../AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`gradedLatticeBasis`](../AdmissibleCombinations.lean/02-gradedLatticeBasis.md#frag-6372767b), [`lattice`](../../../../Lib/Weil/Periods/PointLattice.lean/04-lattice-and-1-more.md#frag-35cc3b43), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214)</sub>
+<sub>`frag:b4018aa8` · L217–226 · uses [`Grading.SpansLattice`](../AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`gradedLatticeBasis`](../AdmissibleCombinations.lean/02-gradedLatticeBasis.md#frag-6372767b), [`lattice`](../../../../Lib/Weil/Periods/PointLattice.lean/04-lattice-and-1-more.md#frag-35cc3b43), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +102,7 @@ TODO(agent): one line saying what this block is.
     refine ⟨hk_int.mulVec, fun hc i ↦ ?_⟩
     simpa only [mulVec_mulVec, Units.inv_mul_cancel_left] using hk_inv.mulVec hc i
 ```
-<sub>`frag:5864d74d` · L228–235 · uses [`intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`xFin`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`gradedLatticeBasis`](../AdmissibleCombinations.lean/02-gradedLatticeBasis.md#frag-6372767b), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`mem_intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4), [`mem_lattice`](../../../../Lib/Weil/Periods/PointLattice.lean/05-mem_lattice-and-6-more.md#frag-8250234a)</sub>
+<sub>`frag:5864d74d` · L228–235 · uses [`intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`xFin`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`gradedLatticeBasis`](../AdmissibleCombinations.lean/02-gradedLatticeBasis.md#frag-6372767b), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

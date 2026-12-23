@@ -42,6 +42,7 @@ content_hash: f270f65cdb84
 - [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`groupRingEval`](../StickelbergerSystems.lean/09-groupRingEval.md#frag-677fc6da) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
+- [`StickelbergerSystem`](../StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
 - [`eulerFactor`](../StickelbergerSystems.lean/11-eulerFactor.md#frag-d7b0168f) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
 - [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsFromU1`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/08-IsFromU1.md#frag-3661f793) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
@@ -78,7 +79,7 @@ lemma groupRingEval_element_eq_mul_prod_eulerFactor (h_tied : IsTiedPrimes ℓ S
         ∏ v ∈ J.erase P₀,
           eulerFactor Y.exponents ((Y.twistChar (x v).1.frob : PadicAlgCl ℓ) * ζ) v.q := by
 ```
-<sub>`frag:93a82e1b` · L399–414 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d), [`groupRingEval`](../StickelbergerSystems.lean/09-groupRingEval.md#frag-677fc6da), [`eulerFactor`](../StickelbergerSystems.lean/11-eulerFactor.md#frag-d7b0168f), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52)</sub>
+<sub>`frag:93a82e1b` · L399–414 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d), [`groupRingEval`](../StickelbergerSystems.lean/09-groupRingEval.md#frag-677fc6da), [`StickelbergerSystem`](../StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2), [`eulerFactor`](../StickelbergerSystems.lean/11-eulerFactor.md#frag-d7b0168f), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +119,7 @@ TODO(agent): one line saying what this block is.
           eulerFactor Y.exponents ((Y.twistChar (x v).1.frob : PadicAlgCl ℓ) * ζ) v.q :=
         congrArg _ (prod_congr rfl fun v hv ↦ by rw [hψ_frob v hv])
 ```
-<sub>`frag:5a3eeee3` · L416–435 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsFromU1`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/08-IsFromU1.md#frag-3661f793), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`groupRingEval`](../StickelbergerSystems.lean/09-groupRingEval.md#frag-677fc6da), [`eulerFactor`](../StickelbergerSystems.lean/11-eulerFactor.md#frag-d7b0168f), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`groupRingEval_element_union`](../StickelbergerSystems.lean/18-groupRingEval_element_union.md#frag-2b6ecb5e)</sub>
+<sub>`frag:5a3eeee3` · L416–435 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`IsFromU1`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/08-IsFromU1.md#frag-3661f793), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`groupRingEval`](../StickelbergerSystems.lean/09-groupRingEval.md#frag-677fc6da), [`StickelbergerSystem`](../StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2), [`eulerFactor`](../StickelbergerSystems.lean/11-eulerFactor.md#frag-d7b0168f) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

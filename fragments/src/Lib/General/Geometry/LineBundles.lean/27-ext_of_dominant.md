@@ -37,12 +37,17 @@ content_hash: 5c5b1d726657
 
 **Depends on:**
 - [`PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8)
+- [`PointFn`, `LandsIn`](02-specMap-and-2-more.md#frag-53689701)
 - [`LineBundle`](06-LineBundle.md#frag-b1f0541f)
-- [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca)
 - [`ext_of_dominant_of_isOpenCover`](26-ext_of_dominant_of_isOpenCover.md#frag-e6b3c22e)
 - [`LineBundle.isOpenCover`](10-LandsIn.mono-and-9-more.md#frag-28332b1b)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_isPullbackVia`](../../../Shimura/ThetaGroup.lean/08-exists_isPullbackVia.md#frag-46a50127) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`exists_isSectionLift_coordSection`](../../../Shimura/ThetaGroup.lean/11-exists_isSectionLift_coordSection.md#frag-79b1415b) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`IsSectionLift.comp`](../../../Shimura/ThetaGroup.lean/14-IsSectionLift.comp.md#frag-fcc2d360) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`IsSectionLift.exists_eq_smul`](../../../Shimura/ThetaGroup.lean/15-IsSectionLift.exists_eq_smul.md#frag-57b290fa) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`IsSectionLift.injective`](../../../Shimura/ThetaGroup.lean/16-IsSectionLift.injective.md#frag-442e9a63) · `src/Lib/Shimura/ThetaGroup.lean`
 <!-- /frag:links -->
 
 <a id="frag-c4af13d8"></a>
@@ -70,7 +75,7 @@ end PointFn
 
 end PointFunctions
 ```
-<sub>`frag:c4af13d8` · L641–655 · uses [`PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8), [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca), [`ext_of_dominant_of_isOpenCover`](26-ext_of_dominant_of_isOpenCover.md#frag-e6b3c22e), [`LineBundle.isOpenCover`](10-LandsIn.mono-and-9-more.md#frag-28332b1b)</sub>
+<sub>`frag:c4af13d8` · L641–655 · uses [`PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8), [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca), [`ext_of_dominant_of_isOpenCover`](26-ext_of_dominant_of_isOpenCover.md#frag-e6b3c22e), [`LineBundle.isOpenCover`](10-LandsIn.mono-and-9-more.md#frag-28332b1b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

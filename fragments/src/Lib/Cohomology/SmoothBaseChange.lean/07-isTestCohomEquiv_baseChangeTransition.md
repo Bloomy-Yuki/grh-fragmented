@@ -54,11 +54,13 @@ content_hash: ec8e641a14d5
 - [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`Comparison.restrict`](../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`TestOver.restrictScalars`](../ProjectiveLine/ConstantLineFormula.lean/08-TestOver.restrictScalars-and-1-more.md#frag-18927a53) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`Comparison.IsBijective`](../Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`relFreeAb`](../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`offClosedFibre`](../../PadicComparison/Duality/GoodPairs.lean/10-offClosedFibre-and-1-more.md#frag-61dcf097) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`isBijective_restrict_restrictScalars_iff`](06-isBijective_restrict_restrictScalars_iff.md#frag-f4e05c18)
 - [`freeAbMap`](../Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`TestOver.ofSelf`](../ProjectiveLine/ConstantLineFormula.lean/10-TestOver.ofSelf.md#frag-15f409bd) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`isBijective_of_repr`](../Etale/BijectiveComparisons.lean/38-isBijective_of_repr.md#frag-f900ab5b) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`structureMap`](../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-f9a36040) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`pointMap_ofSelf_bijective`](../ProjectiveLine/ConstantLineFormula.lean/11-pointMap_ofSelf_bijective.md#frag-a746979f) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
 - [`bijective_const_of_isDomain`](../Etale/FilteredLimits.lean/08-bijective_const_of_isDomain.md#frag-f5027527) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
@@ -66,8 +68,9 @@ content_hash: ec8e641a14d5
 - [`restrictAlg`, `algPointsOf`](../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`ComparedTheory.mem_of_isClosedClass_of_isCharting`](04-ComparedTheory.mem_of_isClosedClass_of_isCharting.md#frag-6a6e66e1)
 - [`isBijective_algToBaseChange`](03-isBijective_algToBaseChange.md#frag-37a8498e)
-- [`Comparison.IsBijective`](../Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`IsBijective.trans_iff`](../Etale/BijectiveComparisons.lean/36-IsBijective.trans_iff-and-3-more.md#frag-00c4a44d) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`freeAb.hom_ext`](../Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`HasLineFormula`](../ProjectiveLine/ChernClass.lean/60-HasLineFormula.md#frag-73841b01) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 
 **Used by:**
 - [`congruence_relation`](../../Shimura/CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-4c58c314) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
@@ -166,7 +169,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Variety
 ```
-<sub>`frag:c686dcaa` · L284–336 · uses [`InvertsPrime`](../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`Theory.locallyConstant`](../TorsionTheories.lean/31-Theory.locallyConstant.md#frag-2195e6c8), [`hasLineFormula_locallyConstant`](../ProjectiveLine/ConstantLineFormula.lean/15-hasLineFormula_locallyConstant.md#frag-a96d34a7), [`ComparedTheory`](../../PadicComparison/Duality/LineIntegration.lean/18-ComparedTheory.md#frag-f80e9b25), [`TestOver`](../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) +24 more</sub>
+<sub>`frag:c686dcaa` · L284–336 · uses [`InvertsPrime`](../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`Theory.locallyConstant`](../TorsionTheories.lean/31-Theory.locallyConstant.md#frag-2195e6c8), [`hasLineFormula_locallyConstant`](../ProjectiveLine/ConstantLineFormula.lean/15-hasLineFormula_locallyConstant.md#frag-a96d34a7), [`ComparedTheory`](../../PadicComparison/Duality/LineIntegration.lean/18-ComparedTheory.md#frag-f80e9b25), [`TestOver`](../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) +27 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

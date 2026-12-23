@@ -36,6 +36,8 @@ content_hash: db2c9d468772
 **Source:** [`src/New/Spanning/Bessel/Basic.lean` L439–453](../../../../../../src/New/Spanning/Bessel/Basic.lean#L439-L453) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
+- [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`orthoFrame`, `gramSchmidtMatrix`](22-orthoFrame-and-1-more.md#frag-ce55e98e)
 - [`frameMatrix`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -63,7 +65,7 @@ TODO(agent): one line saying what this block is.
 length at least `‖y‖⁻¹`, with the operator norm of `y`. -/
 lemma one_le_norm_mul_norm_orthoFrame : 1 ≤ ‖y.val.val‖ * ‖orthoFrame y a‖ := by
 ```
-<sub>`frag:5870df18` · L439–441 · uses [`orthoFrame`](22-orthoFrame-and-1-more.md#frag-ce55e98e)</sub>
+<sub>`frag:5870df18` · L439–441 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`orthoFrame`](22-orthoFrame-and-1-more.md#frag-ce55e98e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ TODO(agent): one line saying what this block is.
         (𝔰.besselFrame a)
   simpa [frameMatrix_unitriangular (inv_mem hu) a a le_rfl] using h_entry
 ```
-<sub>`frag:b69e7a2c` · L443–453 · uses [`frameMatrix`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711), [`gramSchmidtMatrix`](22-orthoFrame-and-1-more.md#frag-9745fe26), [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d), [`orthoFrame`](22-orthoFrame-and-1-more.md#frag-ce55e98e), [`exists_frameVector_mul_eq_orthoFrame`](24-exists_frameVector_mul_eq_orthoFrame.md#frag-bef925f5), [`frameVector_eq_sum`](07-frameVector_eq_sum.md#frag-a3c03269), [`besselFrame_injective`](../../../../Lib/Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-af1a4b55), [`norm_sum_le_mul_norm_sum_frameVector`](09-norm_sum_le_mul_norm_sum_frameVector.md#frag-fdb295d0) +2 more</sub>
+<sub>`frag:b69e7a2c` · L443–453 · uses [`frameMatrix`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711), [`gramSchmidtMatrix`](22-orthoFrame-and-1-more.md#frag-9745fe26), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d), [`orthoFrame`](22-orthoFrame-and-1-more.md#frag-ce55e98e), [`exists_frameVector_mul_eq_orthoFrame`](24-exists_frameVector_mul_eq_orthoFrame.md#frag-bef925f5), [`frameVector_eq_sum`](07-frameVector_eq_sum.md#frag-a3c03269) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,7 +36,8 @@ content_hash: 46c86157f3ed
 **Source:** [`src/Lib/Weil/DualPair/Flip.lean` L212–237](../../../../../../src/Lib/Weil/DualPair/Flip.lean#L212-L237) · **File overview:** [Flip.lean](README.md)
 
 **Depends on:**
-- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`flipCoords`](03-flipCoords.md#frag-1f5c93d0)
@@ -47,6 +48,7 @@ content_hash: 46c86157f3ed
 - [`map_J_inv`](../../../Adelic/Unitary/GramMatrix.lean/05-map_J_inv.md#frag-20ee0a53) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
 - [`flipCoords_apply`](04-flipCoords_apply.md#frag-5b25a394)
 - [`matrixToVec_smul`](../WeilAction.lean/02-vecToMatrix_matrixToVec-and-4-more.md#frag-534a7440) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`_root_.New.CoordChange.exists_theta_omega_map`](../../Construction/CanonicalTheta.lean/02-_root_.New.CoordChange.exists_theta_omega_map.md#frag-e639fb92) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
 
 **Used by:**
 - [`exists_pairTheta_flip`](10-exists_pairTheta_flip.md#frag-51cbfce9)
@@ -73,7 +75,7 @@ lemma exists_theta_flipCoords_map_eq_mul
     ∃ z : ℂ, ‖z‖ = 1 ∧
       ∀ f : 𝒮 (V.hom W), (W.hom V').θ ((flipCoords hc ht).map f) = z * (V.hom W).θ f := by
 ```
-<sub>`frag:a5e717d4` · L212–222 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`flipCoords`](03-flipCoords.md#frag-1f5c93d0)</sub>
+<sub>`frag:a5e717d4` · L212–222 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`flipCoords`](03-flipCoords.md#frag-1f5c93d0), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +109,7 @@ TODO(agent): one line saying what this block is.
   refine ⟨z⁻¹, by rw [norm_inv, hz, inv_one], fun f ↦ ?_⟩
   simpa [eq_inv_mul_iff_mul_eq₀ hz_ne] using (hθ f).symm
 ```
-<sub>`frag:e84cf2eb` · L224–237 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`flipCoords`](03-flipCoords.md#frag-1f5c93d0), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`Space.mem_ratVectors_hom`](../FiniteAction.lean/14-Space.mem_ratVectors_hom.md#frag-108d6f55), [`conjTranspose_map_toAdele`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-a7022917), [`map_J_inv`](../../../Adelic/Unitary/GramMatrix.lean/05-map_J_inv.md#frag-20ee0a53) +3 more</sub>
+<sub>`frag:e84cf2eb` · L224–237 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`flipCoords`](03-flipCoords.md#frag-1f5c93d0), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`Space.mem_ratVectors_hom`](../FiniteAction.lean/14-Space.mem_ratVectors_hom.md#frag-108d6f55) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

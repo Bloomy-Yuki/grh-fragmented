@@ -60,6 +60,7 @@ content_hash: 2ba45f60e280
 - [`New.Selmer.exists_diagonal_mem_norm_ge`](../HeckeStrings.lean/03-New.Selmer.exists_diagonal_mem_norm_ge.md#frag-bd1d0f89) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
 - [`preservesHeckeEigenspaces_toLin_diagonal`](35-preservesHeckeEigenspaces_toLin_diagonal.md#frag-f26b5619)
 - [`ellVal_le_ellVal`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/13-ellVal_le_ellVal.md#frag-f587d157) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
+- [`LevelForm.toSmoothForm`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/24-LevelForm.toSmoothForm.md#frag-38880072) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 
 **Used by:**
 - [`exists_operator_det_clearingBound`](38-exists_operator_det_clearingBound.md#frag-79ef2ae2)
@@ -166,7 +167,7 @@ TODO(agent): one line saying what this block is.
     calc ellVal (ιℓ (μ k)) ≤ ellVal (ιℓ (eig k k)) := ellVal_le_ellVal (hμ_ge k)
       _ ≤ liftValuationBound ℓ O ram sel := hG_bound k (eig k k) (h_eig k k)
 ```
-<sub>`frag:ea6629b6` · L1226–1274 · uses [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`IsLiftGenerator`](20-IsLiftGenerator.md#frag-e608a6ba), [`IsLiftGenerator.mono`](21-IsLiftGenerator.mono.md#frag-c2ed7f71), [`exists_linearMap_eq_smul_mem_integralForms`](33-exists_linearMap_eq_smul_mem_integralForms.md#frag-b53a8931), [`integralForms`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/42-integralForms.md#frag-0f8b24eb), [`_root_.New.PadicPlace.ofIso`](../../../OneLift/TestedForms.lean/17-groupAlgAction-and-4-more.md#frag-f31e600f), [`IsOrthogonalToFalseLifts`](../../../OneLift/TestedForms.lean/17-groupAlgAction-and-4-more.md#frag-943e8f51), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +9 more</sub>
+<sub>`frag:ea6629b6` · L1226–1274 · uses [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`IsLiftGenerator`](20-IsLiftGenerator.md#frag-e608a6ba), [`IsLiftGenerator.mono`](21-IsLiftGenerator.mono.md#frag-c2ed7f71), [`exists_linearMap_eq_smul_mem_integralForms`](33-exists_linearMap_eq_smul_mem_integralForms.md#frag-b53a8931), [`integralForms`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/42-integralForms.md#frag-0f8b24eb), [`_root_.New.PadicPlace.ofIso`](../../../OneLift/TestedForms.lean/17-groupAlgAction-and-4-more.md#frag-f31e600f), [`IsOrthogonalToFalseLifts`](../../../OneLift/TestedForms.lean/17-groupAlgAction-and-4-more.md#frag-943e8f51), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

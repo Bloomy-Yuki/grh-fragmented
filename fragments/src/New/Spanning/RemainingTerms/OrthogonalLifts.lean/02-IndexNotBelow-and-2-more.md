@@ -36,6 +36,7 @@ content_hash: 708313ceffb4
 **Source:** [`src/New/Spanning/RemainingTerms/OrthogonalLifts.lean` L47–62](../../../../../../src/New/Spanning/RemainingTerms/OrthogonalLifts.lean#L47-L62) · **File overview:** [OrthogonalLifts.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form`, `Shape.BesselIndex`, `Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`framePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-37062abc) · `src/New/Spanning/Bessel/Basic.lean`
@@ -44,18 +45,23 @@ content_hash: 708313ceffb4
 - [`IsOrthogonalLift.exists_basis_orthogonal`](../LinkLattice.lean/02-IsOrthogonalLift.exists_basis_orthogonal.md#frag-1c510030) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`classOf`](../LinkLattice.lean/03-classOf.md#frag-95881d72) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`classCoord_orthogonal`](../LinkLattice.lean/04-classCoord_orthogonal.md#frag-9e8012ee) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`gram_classOf`](../LinkLattice.lean/05-gram_classOf.md#frag-21f1e326) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`IsOrthogonalLift.toCols₁_mul_toCols₂`, `IsOrthogonalLift.toCols₁_mul_isotropicFramePair`, `IsOrthogonalLift.toCols₁_mul_lastPair`](../LinkLattice.lean/06-IsOrthogonalLift.toCols1_mul_toCols2-and-3-more.md#frag-34afffd4) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`IsOrthogonalLift.exists_mul_classOf_eq_and_linkMatrix_mul_eq`](../LinkLattice.lean/07-IsOrthogonalLift.exists_mul_classOf_eq_and_linkMatrix_mul_eq.md#frag-0ed66c40) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`IsOrthogonalLift.col_mem_colLattice_isotropicFramePair`](../LinkLattice.lean/08-IsOrthogonalLift.col_mem_colLattice_isotropicFramePair.md#frag-65c4653b) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`IsOrthogonalLift.gram_classOf_add_border`](../LinkLattice.lean/09-IsOrthogonalLift.gram_classOf_add_border.md#frag-a3cf5e5b) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`IsOrthogonalLift.linkDiscSq_mul_sq_eq`](../LinkLattice.lean/10-IsOrthogonalLift.linkDiscSq_mul_sq_eq.md#frag-a60931cb) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`exists_lifts_linkDiscSq_le`](../LinkLattice.lean/11-exists_lifts_linkDiscSq_le.md#frag-8b2fe6a4) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`IsOrthogonalLift.eq_mul_of_isotropicRows_mul_eq_zero`](../LinkLattice.lean/23-IsOrthogonalLift.eq_mul_of_isotropicRows_mul_eq_zero.md#frag-053d5591) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`hasLevelLifts_of_col_mem`](../LinkLattice.lean/24-hasLevelLifts_of_col_mem.md#frag-0d0e6704) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`IsOrthogonalLift`](03-IsOrthogonalLift.md#frag-096cec27)
 - [`exists_orthogonal_lift`](05-exists_orthogonal_lift.md#frag-77c3d732)
 - [`IsOrthogonalLift.apply_inl`](06-IsOrthogonalLift.apply_inl.md#frag-87455be3)
+- [`IsOrthogonalLift.orthogonal_toCols₁`, `IsOrthogonalLift.linkMatrix_mul_toCols₁`](07-IsOrthogonalLift.orthogonal_toCols1-and-1-more.md#frag-893555d1)
+- [`IsOrthogonalLift.toCols₁_eq_fromRows`](08-IsOrthogonalLift.toCols1_eq_fromRows.md#frag-743aa79c)
+- [`IsOrthogonalLift.conjTranspose_isotropicRows_mul_eq_zero`](09-IsOrthogonalLift.conjTranspose_isotropicRows_mul_eq_zero.md#frag-b470dda5)
+- [`IsOrthogonalLift.toCols₁_mul_framePair`](10-IsOrthogonalLift.toCols1_mul_framePair.md#frag-330f0a95)
 - [`IsOrthogonalLift.toCols₁_mul_self`](11-IsOrthogonalLift.toCols1_mul_self.md#frag-57ca9a0e)
-- [`IsOrthogonalLift.toCols₁_mul_lastPair`](../LinkLattice.lean/06-IsOrthogonalLift.toCols1_mul_toCols2-and-3-more.md#frag-aa1f4e40) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`IsOrthogonalLift.gram_classOf_add_border`](../LinkLattice.lean/09-IsOrthogonalLift.gram_classOf_add_border.md#frag-a3cf5e5b) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`IsOrthogonalLift.linkDiscSq_mul_sq_eq`](../LinkLattice.lean/10-IsOrthogonalLift.linkDiscSq_mul_sq_eq.md#frag-449a8003) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`IsOrthogonalLift.gram_add_border`](12-IsOrthogonalLift.gram_add_border.md#frag-005757ab)
 - [`abs_norm_det_gram_eq_abs_norm_subframeMinor_sq`](14-abs_norm_det_gram_eq_abs_norm_subframeMinor_sq.md#frag-47f89484)
 <!-- /frag:links -->
@@ -74,7 +80,7 @@ TODO(agent): one line saying what this block is.
 /-- The indices `b ≥ j` of the basis vectors `e_b` of `A`. -/
 abbrev IndexNotBelow (j : Fin (𝔰.ϱ + 2)) : Type := {a : Fin 𝔰.ϱ // ¬a.1 < j}
 ```
-<sub>`frag:7503c273` · L47–50</sub>
+<sub>`frag:7503c273` · L47–50 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +104,7 @@ abbrev lastPair {R : Type} [CommRing R] [StarRing R] {T : 𝔰.Form R} (k : T.G)
     Matrix 𝔰.BesselIndex (Unit ⊕ Unit) R :=
   (framePair k).submatrix id (.map (fun _ ↦ 𝔰.top) fun _ ↦ 𝔰.top)
 ```
-<sub>`frag:d274294f` · L53–56 · uses [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`framePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-37062abc), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb)</sub>
+<sub>`frag:d274294f` · L53–56 · uses [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`framePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-37062abc), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +128,7 @@ noncomputable def eStarCols (R : Type) [CommRing R] (j : Fin (𝔰.ϱ + 2)) :
     Matrix 𝔰.BesselIndex (IndexNotBelow j) R :=
   (diagonal 1).submatrix id (inr ∘ inr ∘ sumCompl (fun a : Fin 𝔰.ϱ ↦ a.1 < j) ∘ inr)
 ```
-<sub>`frag:ab4aad06` · L59–62 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IndexNotBelow`](#frag-7503c273)</sub>
+<sub>`frag:ab4aad06` · L59–62 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IndexNotBelow`](#frag-7503c273)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

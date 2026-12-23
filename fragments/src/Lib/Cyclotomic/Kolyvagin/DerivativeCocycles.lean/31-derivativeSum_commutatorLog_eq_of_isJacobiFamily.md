@@ -38,9 +38,9 @@ content_hash: b46b3582abf9
 
 **Depends on:**
 - [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2) · `src/Lib/Cyclotomic/Stickelberger.lean`
-- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a)
+- [`ClosurePlace`, `DiscreteUnits`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a)
 - [`commutatorLog`](19-commutatorLog.md#frag-f59639f1)
 - [`shift_indep_of_distribution`](10-shift_indep_of_distribution.md#frag-7442eb73)
 - [`derivativeSum_insert`](13-derivativeSum_insert.md#frag-1e516c2c)
@@ -73,7 +73,7 @@ private lemma derivativeSum_commutatorLog_eq_of_isJacobiFamily
     derivativeSum e ψ L S d (fun x : QZ ↦ commutatorLog (l ^ n) γ (y x) g) =
       derivativeSum e ψ L S f (fun x : QZ ↦ commutatorLog (l ^ n) γ (y x) g) := by
 ```
-<sub>`frag:bd97977d` · L726–735 · uses [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`commutatorLog`](19-commutatorLog.md#frag-f59639f1)</sub>
+<sub>`frag:bd97977d` · L726–735 · uses [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a), [`commutatorLog`](19-commutatorLog.md#frag-f59639f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

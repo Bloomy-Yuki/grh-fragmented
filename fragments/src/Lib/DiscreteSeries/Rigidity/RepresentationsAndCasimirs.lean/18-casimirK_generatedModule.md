@@ -37,6 +37,7 @@ content_hash: bc41938361dd
 
 **Depends on:**
 - [`GlModule.casimirK`](07-GlModule.casimirK.md#frag-f7fc4d91)
+- [`GlModule`](02-GlModule.md#frag-00f53042)
 - [`filtration`](09-filtration.md#frag-83b33b63)
 - [`generatedModule`](17-generatedModule.md#frag-51b47024)
 - [`casimirK_eq_smul_of_mem_filtration`](16-casimirK_eq_smul_of_mem_filtration.md#frag-9f42f50e)
@@ -69,7 +70,7 @@ theorem casimirK_generatedModule (hx : ρ.casimirK 1 x = c • x) (y : ↥(ρ.fi
 
 end New.GlModule
 ```
-<sub>`frag:429e2df5` · L355–365 · uses [`GlModule.casimirK`](07-GlModule.casimirK.md#frag-f7fc4d91), [`filtration`](09-filtration.md#frag-83b33b63), [`generatedModule`](17-generatedModule.md#frag-51b47024), [`casimirK_eq_smul_of_mem_filtration`](16-casimirK_eq_smul_of_mem_filtration.md#frag-9f42f50e), [`GlModule.casimir`](06-IsDerivedAction-and-5-more.md#frag-5cb3b0f0)</sub>
+<sub>`frag:429e2df5` · L355–365 · uses [`GlModule.casimirK`](07-GlModule.casimirK.md#frag-f7fc4d91), [`GlModule`](02-GlModule.md#frag-00f53042), [`filtration`](09-filtration.md#frag-83b33b63), [`generatedModule`](17-generatedModule.md#frag-51b47024), [`casimirK_eq_smul_of_mem_filtration`](16-casimirK_eq_smul_of_mem_filtration.md#frag-9f42f50e), [`GlModule.casimir`](06-IsDerivedAction-and-5-more.md#frag-5cb3b0f0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

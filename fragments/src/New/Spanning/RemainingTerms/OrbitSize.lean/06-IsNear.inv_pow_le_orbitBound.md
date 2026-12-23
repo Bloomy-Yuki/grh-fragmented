@@ -38,15 +38,18 @@ content_hash: fe4dca704fdf
 **Depends on:**
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`IsNear`, `termDiscNorm`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-c81775c9) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`G`, `M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.k`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`orbitBound`](02-cellRankSecondMoment-and-1-more.md#frag-a0d36886)
-- [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`two_le_M`, `pairCountScale_pos`, `one_le_tailScale`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-045c5c1a) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`pairCountScale`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-f860777a) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`orbitBound_top`, `IsNear.termDiscNorm_le`](04-IsNear.termDiscNorm_le-and-2-more.md#frag-de6bcd7f)
 - [`pairCountScale_le_mainSecondMoment`](05-pairCountScale_le_mainSecondMoment.md#frag-dfcf7981)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`enorm_amplitudeSum_le_orbitBound_top`](../Size.lean/17-enorm_amplitudeSum_le_orbitBound_top.md#frag-acfca881) · `src/New/Spanning/RemainingTerms/Size.lean`
 <!-- /frag:links -->
 
 <a id="frag-500556db"></a>
@@ -66,7 +69,7 @@ lemma IsNear.inv_pow_le_orbitBound [S.IsAdmissible] (h_near : S.IsNear γ)
     (h_one_le : 1 ≤ S.termDiscNorm γ) :
     (S.b ^ (𝔰.k ^ 3 * numInfPlaces E))⁻¹ ≤ S.orbitBound ⊤ (S.termDiscNorm γ) := by
 ```
-<sub>`frag:500556db` · L121–127 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`IsNear`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-c81775c9), [`termDiscNorm`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-7bf8cb0f), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`orbitBound`](02-cellRankSecondMoment-and-1-more.md#frag-a0d36886)</sub>
+<sub>`frag:500556db` · L121–127 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`IsNear`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-c81775c9), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`termDiscNorm`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-7bf8cb0f), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`orbitBound`](02-cellRankSecondMoment-and-1-more.md#frag-a0d36886)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +106,7 @@ TODO(agent): one line saying what this block is.
   rw [div_mul_cancel_left₀ h_pairs.ne', inv_pow, ← pow_mul]
   exact inv_anti₀ (by positivity) h_den
 ```
-<sub>`frag:84278f83` · L129–145 · uses [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`two_le_M`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-045c5c1a), [`pairCountScale`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-f860777a), [`pairCountScale_pos`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-3258e3d6), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`orbitBound_top`](04-IsNear.termDiscNorm_le-and-2-more.md#frag-de6bcd7f), [`pairCountScale_le_mainSecondMoment`](05-pairCountScale_le_mainSecondMoment.md#frag-dfcf7981) +3 more</sub>
+<sub>`frag:84278f83` · L129–145 · uses [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`two_le_M`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-045c5c1a), [`pairCountScale`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-f860777a), [`pairCountScale_pos`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-3258e3d6), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`orbitBound_top`](04-IsNear.termDiscNorm_le-and-2-more.md#frag-de6bcd7f) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

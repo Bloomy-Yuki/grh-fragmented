@@ -46,8 +46,11 @@ content_hash: 637bf5c09cb1
 - [`stdAddChar`](../../../Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`New.realAdele`](07-New.realAdele.md#frag-eb42956f)
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`New.exists_isAddFundamentalDomain_realAdele`](08-New.exists_isAddFundamentalDomain_realAdele.md#frag-bc4d2569)
 - [`splitWeil`](../../Formula/LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-87677bbc) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`homSlice_radicalElement`](../../../Weil/DualPair/MixedModel.lean/18-homSlice_radicalElement.md#frag-2272291d) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`New.SiegelWeil.shearSplitting`](02-New.SiegelWeil.shearSplitting.md#frag-102fba1c)
 - [`New.SiegelWeil.zeroTerm_shearSplitting`](04-New.SiegelWeil.zeroTerm_shearSplitting.md#frag-a1c14905)
 - [`New.isCompact_selfAdjointCodifferent`](../../../Adelic/Adeles/StrongApproximation.lean/34-New.isCompact_selfAdjointCodifferent.md#frag-60b25e36) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
@@ -55,6 +58,7 @@ content_hash: 637bf5c09cb1
 - [`New.integrable_and_integral_eq_tsum_of_fundamentalDomain`](10-New.integrable_and_integral_eq_tsum_of_fundamentalDomain.md#frag-55033606)
 - [`mixedValue_splitWeil`](../../Formula/LagrangianZeroTerms.lean/20-mixedValue_splitWeil-and-1-more.md#frag-1576c611) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`New.star_adeleMatrix_mulVec_dotProduct`](09-New.star_adeleMatrix_mulVec_dotProduct.md#frag-bd33c89c)
+- [`hasSum_theta_homSlice`](../../../Weil/DualPair/MixedModel.lean/10-homSlice_eq_slice-and-1-more.md#frag-49e870c1) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`pairThetaKer`](../../../Weil/DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e) · `src/Lib/Weil/DualPair/WeilAction.lean`
 
 **Used by:**
@@ -98,7 +102,7 @@ lemma New.SiegelWeil.siegel_weil_fourierCoeff {E κ : Type} [Field E] [CMType E]
       (stdSpace E κ).quotMeasure.real Set.univ * (√√|discr E| *
         ∫ z : (InfinitePlace E → ℝ) × selfAdjoint (𝔸f E), P z ∂volume.prod volume) := by
 ```
-<sub>`frag:9fe9f893` · L389–415 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`hyperbolicSpace`](../../../Weil/MixedModel/IsotropicSplitting.lean/03-hyperbolicSpace.md#frag-6295ae0f), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`mixedValue`](../../Formula/LagrangianZeroTerms.lean/06-mixedValue-and-1-more.md#frag-ed9c390e), [`New.hyperbolicSplitting`](../../../Weil/MixedModel/AdaptedSplitting.lean/03-New.hyperbolicSplitting.md#frag-4d9545e2) +5 more</sub>
+<sub>`frag:9fe9f893` · L389–415 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`hyperbolicSpace`](../../../Weil/MixedModel/IsotropicSplitting.lean/03-hyperbolicSpace.md#frag-6295ae0f), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`mixedValue`](../../Formula/LagrangianZeroTerms.lean/06-mixedValue-and-1-more.md#frag-ed9c390e), [`New.hyperbolicSplitting`](../../../Weil/MixedModel/AdaptedSplitting.lean/03-New.hyperbolicSplitting.md#frag-4d9545e2) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -197,7 +201,7 @@ TODO(agent): one line saying what this block is.
   · exact (pairThetaKer (hyperbolicSpace E Unit) (stdSpace E κ) _ 1).swap.theta_rat_mul γ hγ h
   · rw [hSW g, h_zero, zero_add, zero_terms]
 ```
-<sub>`frag:ad87365f` · L417–495 · uses [`hyperbolicSpace`](../../../Weil/MixedModel/IsotropicSplitting.lean/03-hyperbolicSpace.md#frag-6295ae0f), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`New.hyperbolicSplitting`](../../../Weil/MixedModel/AdaptedSplitting.lean/03-New.hyperbolicSplitting.md#frag-4d9545e2), [`New.exists_isAddFundamentalDomain_realAdele`](08-New.exists_isAddFundamentalDomain_realAdele.md#frag-bc4d2569), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`stdAddChar`](../../../Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801), [`New.realAdele`](07-New.realAdele.md#frag-eb42956f) +14 more</sub>
+<sub>`frag:ad87365f` · L417–495 · uses [`hyperbolicSpace`](../../../Weil/MixedModel/IsotropicSplitting.lean/03-hyperbolicSpace.md#frag-6295ae0f), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`New.hyperbolicSplitting`](../../../Weil/MixedModel/AdaptedSplitting.lean/03-New.hyperbolicSplitting.md#frag-4d9545e2), [`New.exists_isAddFundamentalDomain_realAdele`](08-New.exists_isAddFundamentalDomain_realAdele.md#frag-bc4d2569), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`stdAddChar`](../../../Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801), [`New.realAdele`](07-New.realAdele.md#frag-eb42956f) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

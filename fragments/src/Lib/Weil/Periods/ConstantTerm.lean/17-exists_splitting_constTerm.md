@@ -37,6 +37,7 @@ content_hash: 456c5bbe9f85
 
 **Depends on:**
 - [`stringReversal`, `mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
 - [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -44,6 +45,7 @@ content_hash: 456c5bbe9f85
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`constTerm`](11-Space.ratParabolic-and-4-more.md#frag-a3054d9a)
 - [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`zeroTerm`](../../MixedModel/ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`homHeisenbergOp`](../../DualPair/WeilAction.lean/39-homHeisenbergOp.md#frag-f7046f21) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`exists_splitting_k_eq_inclMatrix`](14-exists_splitting_k_eq_inclMatrix.md#frag-07fc02b8)
 - [`J_inv_mul_k_mul_eq_diagonal`](15-J_inv_mul_k_mul_eq_diagonal.md#frag-347f54ee)
@@ -83,7 +85,7 @@ lemma exists_splitting_constTerm (hd : ∀ b : ι', d (Y'.stringReversal b) = -d
   obtain ⟨m, s₀, U, D, hD⟩ := Y.exists_splitting_k_eq_inclMatrix hd
   exact ⟨m, s₀, U, D, hD, J_inv_mul_k_mul_eq_diagonal hd D hD, constTerm_eq_theta_zeroTerm D hD⟩
 ```
-<sub>`frag:45c06217` · L426–445 · uses [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`constTerm`](11-Space.ratParabolic-and-4-more.md#frag-a3054d9a) +5 more</sub>
+<sub>`frag:45c06217` · L426–445 · uses [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

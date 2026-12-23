@@ -124,7 +124,7 @@ TODO(agent): one line saying what this block is.
 def lineStabilizer : Subgroup (GL n (LocField w)) :=
   ((parabolic (· ≠ i)).comap reduceGL).map (localIntGL n w).subtype
 ```
-<sub>`frag:b65d8a78` · L163–165 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9)</sub>
+<sub>`frag:b65d8a78` · L163–165 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -147,7 +147,7 @@ TODO(agent): one line saying what this block is.
 def hyperplaneStabilizer : Subgroup (GL n (LocField w)) :=
   ((parabolic (· = i)).comap reduceGL).map (localIntGL n w).subtype
 ```
-<sub>`frag:69e64e88` · L168–170 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9)</sub>
+<sub>`frag:69e64e88` · L168–170 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -170,7 +170,7 @@ TODO(agent): one line saying what this block is.
 elsewhere. -/
 def lineElement : GL n (LocField w) := diagGL fun j : n ↦ if j = i then uniformizer w else 1
 ```
-<sub>`frag:d1ff0aa5` · L173–175 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`uniformizer`](../../Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635)</sub>
+<sub>`frag:d1ff0aa5` · L173–175 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`uniformizer`](../../Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

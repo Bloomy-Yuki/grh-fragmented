@@ -77,7 +77,7 @@ with `D.paddedNorm • s = 0`. -/
 def PEL.rTorsion : AddSubgroup (AdelicTorsion E D.Index) :=
   AddSubgroup.comap (nsmulAddMonoidHom D.paddedNorm) ⊥
 ```
-<sub>`frag:ae80091c` · L398–401 · uses [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)</sub>
+<sub>`frag:ae80091c` · L398–401 · uses [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](03-PEL.md#frag-2cefcf8f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

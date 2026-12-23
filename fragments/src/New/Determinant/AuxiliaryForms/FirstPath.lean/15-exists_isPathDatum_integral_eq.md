@@ -37,6 +37,8 @@ content_hash: cb1228706fce
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`EdgeTuple`, `edgeMatrixCountBound`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`first`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-42265a57) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
@@ -51,6 +53,7 @@ content_hash: cb1228706fce
 - [`lowerChainUpTo`](../../../UpperBound/Objects/RowChain.lean/14-lastLevel-and-2-more.md#frag-135277fc) · `src/New/UpperBound/Objects/RowChain.lean`
 - [`gridPeriod`](../PathData.lean/47-PeriodTriple-and-1-more.md#frag-9d10aee8) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`exists_isPathDatum_diagonalPeriodForm_eq`](../GridFirstColumns.lean/31-exists_isPathDatum_diagonalPeriodForm_eq.md#frag-4acde41c) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`IsFlatRestriction.integral_lowerChainUpTo`](14-IsFlatRestriction.integral_lowerChainUpTo.md#frag-5ba8c848)
 
 **Used by:**
 - [`exists_isPathDatum_first`](16-exists_isPathDatum_first.md#frag-56141574)
@@ -88,7 +91,7 @@ lemma exists_isPathDatum_integral_eq :
   exact ⟨Ψ, fun ϑ ↦ (hΨ ϑ).1, α, fun g r hr ϑ y' φ ↦
     (hr.integral_lowerChainUpTo ϑ y' φ).trans ((hΨ ϑ).2 g y' φ)⟩
 ```
-<sub>`frag:f058c4fa` · L437–458 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71), [`edgeMatrixCountBound`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-45578c8d), [`first`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-42265a57), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e) +8 more</sub>
+<sub>`frag:f058c4fa` · L437–458 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71), [`edgeMatrixCountBound`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-45578c8d), [`first`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-42265a57), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,11 +37,13 @@ content_hash: 304000eeb29f
 **Source:** [`src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean` L534–559](../../../../../../src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean#L534-L559) · **File overview:** [HeckeNeighbours.lean](README.md)
 
 **Depends on:**
+- [`groupScheme`, `ThetaObject`, `toFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`HasSpanningCoords`](../../ThetaModuli/ThetaFamilyRigidity.lean/27-HasSpanningCoords-and-1-more.md#frag-3247ebfa) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`pull`](../../../General/Geometry/LineBundles.lean/48-pull.md#frag-5bdba080) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`lineBundle`](../../ThetaModuli/ThetaFamilyRigidity.lean/06-lineBundle.md#frag-37052a5c) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
-- [`groupScheme`, `toFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`IsAdditive`, `IsLinear`](../../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-6cb39543) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`levelTorsion`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`levelPoints`](../../ThetaModuli/ThetaFamilyRigidity.lean/08-levelPoints.md#frag-2f50dd9c) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
@@ -75,7 +77,7 @@ lemma eq_of_comp_eq_of_pull_picClass_eq (h_rigid : x'.HasSpanningCoords)
     (hj : g' ≫ j = g) (h_level : ∀ s : D.levelTorsion, x'.levelPoints s ≫ j = x.levelPoints s) :
     x' = x ∧ j.left ≫ x.toFamily.left = x'.toFamily.left := by
 ```
-<sub>`frag:7528cf0b` · L534–544 · uses [`HasSpanningCoords`](../../ThetaModuli/ThetaFamilyRigidity.lean/27-HasSpanningCoords-and-1-more.md#frag-3247ebfa), [`pull`](../../../General/Geometry/LineBundles.lean/48-pull.md#frag-5bdba080), [`lineBundle`](../../ThetaModuli/ThetaFamilyRigidity.lean/06-lineBundle.md#frag-37052a5c), [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`IsAdditive`](../../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-6cb39543), [`levelTorsion`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`levelPoints`](../../ThetaModuli/ThetaFamilyRigidity.lean/08-levelPoints.md#frag-2f50dd9c) +1 more</sub>
+<sub>`frag:7528cf0b` · L534–544 · uses [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`HasSpanningCoords`](../../ThetaModuli/ThetaFamilyRigidity.lean/27-HasSpanningCoords-and-1-more.md#frag-3247ebfa), [`pull`](../../../General/Geometry/LineBundles.lean/48-pull.md#frag-5bdba080), [`lineBundle`](../../ThetaModuli/ThetaFamilyRigidity.lean/06-lineBundle.md#frag-37052a5c), [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +111,7 @@ TODO(agent): one line saying what this block is.
 
 end Multiplier
 ```
-<sub>`frag:0fc74d20` · L546–559 · uses [`IsLinear`](../../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-2ba19d7d), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`lineBundle`](../../ThetaModuli/ThetaFamilyRigidity.lean/06-lineBundle.md#frag-37052a5c), [`New.Variety.pairing_eq_of_fpqc_cover`](../../AbelianScheme/Pairings.lean/16-New.Variety.pairing_eq_of_fpqc_cover.md#frag-19854194), [`pairing_comm`](../../AbelianScheme/Pairings.lean/07-pairing_comm-and-1-more.md#frag-331a4faa), [`pairing_smul_eq_of_comp_eq_smul`](19-pairing_smul_eq_of_comp_eq_smul.md#frag-15ae65f8), [`eq_and_comp_toFamily_eq_of_hom`](../../ThetaModuli/ThetaFamilyRigidity.lean/30-eq_and_comp_toFamily_eq_of_hom.md#frag-a08a199c)</sub>
+<sub>`frag:0fc74d20` · L546–559 · uses [`IsLinear`](../../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-2ba19d7d), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`lineBundle`](../../ThetaModuli/ThetaFamilyRigidity.lean/06-lineBundle.md#frag-37052a5c), [`New.Variety.pairing_eq_of_fpqc_cover`](../../AbelianScheme/Pairings.lean/16-New.Variety.pairing_eq_of_fpqc_cover.md#frag-19854194), [`pairing_comm`](../../AbelianScheme/Pairings.lean/07-pairing_comm-and-1-more.md#frag-331a4faa) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

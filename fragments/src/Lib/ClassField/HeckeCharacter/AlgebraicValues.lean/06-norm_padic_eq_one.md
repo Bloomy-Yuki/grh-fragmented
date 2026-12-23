@@ -36,7 +36,8 @@ content_hash: 738d9e4ccd95
 **Source:** [`src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean` L173–181](../../../../../../src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean#L173-L181) · **File overview:** [AlgebraicValues.lean](README.md)
 
 **Depends on:**
-- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`AlgHeckeChar`](../../Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`adeleExtension`](../../Places/ValuationSubrings.lean/32-adeleExtension.md#frag-f7d76440) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`norm_adeleExtension_eq_iff`](../../Places/ValuationSubrings.lean/33-adeleExtension_algebraMap-and-3-more.md#frag-d185c928) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`natCast_mem_placeOfEmb`](../../Places/ValuationSubrings.lean/27-natCast_mem_placeOfEmb.md#frag-91c842f6) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
@@ -64,7 +65,7 @@ theorem norm_padic_eq_one {p : ℕ} [Fact p.Prime] (ι : ℂ →+* ℂ_[p])
     (norm_adeleExtension_eq_iff _ _).2 (by simpa using hy _ (natCast_mem_placeOfEmb _))
   simp [θ.norm_padic_eq_prod y ι, h_unit]
 ```
-<sub>`frag:c65cfb1c` · L173–181 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`adeleExtension`](../../Places/ValuationSubrings.lean/32-adeleExtension.md#frag-f7d76440), [`norm_adeleExtension_eq_iff`](../../Places/ValuationSubrings.lean/33-adeleExtension_algebraMap-and-3-more.md#frag-d185c928), [`natCast_mem_placeOfEmb`](../../Places/ValuationSubrings.lean/27-natCast_mem_placeOfEmb.md#frag-91c842f6), [`norm_padic_eq_prod`](05-norm_padic_eq_prod.md#frag-dc00246c)</sub>
+<sub>`frag:c65cfb1c` · L173–181 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`AlgHeckeChar`](../../Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0), [`adeleExtension`](../../Places/ValuationSubrings.lean/32-adeleExtension.md#frag-f7d76440), [`norm_adeleExtension_eq_iff`](../../Places/ValuationSubrings.lean/33-adeleExtension_algebraMap-and-3-more.md#frag-d185c928), [`natCast_mem_placeOfEmb`](../../Places/ValuationSubrings.lean/27-natCast_mem_placeOfEmb.md#frag-91c842f6), [`norm_padic_eq_prod`](05-norm_padic_eq_prod.md#frag-dc00246c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

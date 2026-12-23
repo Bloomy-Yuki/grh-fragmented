@@ -43,6 +43,7 @@ content_hash: 7712ac596bb9
 **Used by:**
 - [`bijective_pullₗ_toCrysBaseChange`](../../../PadicComparison/Crystalline/ComparisonMap.lean/34-bijective_pulll_toCrysBaseChange.md#frag-a86d6d70) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`mem_span_of_forall_mem_span_preimage`](../../Limit/CrystallineLimit.lean/16-mem_span_of_forall_mem_span_preimage.md#frag-7b7afa5c) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
+- [`_root_.New.Period.nonempty_adicBasis_span_natCast`](../../Limit/TraceLimit.lean/15-_root_.New.Period.nonempty_adicBasis_span_natCast-and-1-more.md#frag-5b6a5579) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 <!-- /frag:links -->
 
 <a id="frag-66cb43ca"></a>

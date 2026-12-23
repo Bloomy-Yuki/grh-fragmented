@@ -37,8 +37,12 @@ content_hash: a2ee96c49c98
 
 **Depends on:**
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Exchange.hyperbolicSum`](../../../Weil/MixedModel/IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`conjTranspose_J`](../../../Adelic/Unitary/GramMatrix.lean/06-isHermitian_J-and-1-more.md#frag-51c50bc2) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
+- [`gram_ki`, `gram_kl`](../../../Weil/MixedModel/IsotropicSplitting.lean/18-gram_kl-and-1-more.md#frag-974de53e) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`gram_li`](../../../Weil/MixedModel/IsotropicSplitting.lean/20-gram_li.md#frag-6a274ce9) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
 - [`planeSplitting_iAdelic_mul_planeModel_lAdelic`](10-planeSplitting_iAdelic_mul_planeModel_lAdelic.md#frag-7089b88b)
@@ -82,7 +86,7 @@ noncomputable def planeSplitting :
     fromBlocks_one]
   ring
 ```
-<sub>`frag:1e39848e` · L203–225 · uses [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Exchange.hyperbolicSum`](../../../Weil/MixedModel/IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49), [`conjTranspose_J`](../../../Adelic/Unitary/GramMatrix.lean/06-isHermitian_J-and-1-more.md#frag-51c50bc2)</sub>
+<sub>`frag:1e39848e` · L203–225 · uses [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Exchange.hyperbolicSum`](../../../Weil/MixedModel/IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`conjTranspose_J`](../../../Adelic/Unitary/GramMatrix.lean/06-isHermitian_J-and-1-more.md#frag-51c50bc2), [`gram_ki`](../../../Weil/MixedModel/IsotropicSplitting.lean/18-gram_kl-and-1-more.md#frag-974de53e), [`gram_li`](../../../Weil/MixedModel/IsotropicSplitting.lean/20-gram_li.md#frag-6a274ce9), [`gram_kl`](../../../Weil/MixedModel/IsotropicSplitting.lean/18-gram_kl-and-1-more.md#frag-8b0e636f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

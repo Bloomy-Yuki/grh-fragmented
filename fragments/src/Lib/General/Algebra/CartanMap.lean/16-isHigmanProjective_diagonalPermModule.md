@@ -39,6 +39,7 @@ content_hash: dd91d4bc036e
 **Depends on:**
 - [`New.DiscreteModule`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`diagonalPermModule`](13-diagonalPermModule.md#frag-8385797a)
+- [`IsHigmanProjective`](02-IsHigmanProjective-and-1-more.md#frag-dcd9792a)
 
 **Used by:**
 - [`exists_diagonalPermModule_isHigmanProjective`](17-exists_diagonalPermModule_isHigmanProjective.md#frag-7c62df94)
@@ -66,7 +67,7 @@ lemma isHigmanProjective_diagonalPermModule [IsTopologicalGroup G] [CompactSpace
     (a : Y → ZMod l) (h_sum : ∀ y : Y, ∑ g : (G ⧸ (U : Subgroup G)) ⧸ S, a (g⁻¹ • y) = 1) :
     (A.diagonalPermModule U S Y).IsHigmanProjective U := by
 ```
-<sub>`frag:f2609dc5` · L307–317 · uses [`New.DiscreteModule`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`diagonalPermModule`](13-diagonalPermModule.md#frag-8385797a)</sub>
+<sub>`frag:f2609dc5` · L307–317 · uses [`New.DiscreteModule`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`diagonalPermModule`](13-diagonalPermModule.md#frag-8385797a), [`IsHigmanProjective`](02-IsHigmanProjective-and-1-more.md#frag-dcd9792a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

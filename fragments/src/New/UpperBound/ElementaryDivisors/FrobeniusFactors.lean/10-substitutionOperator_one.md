@@ -38,6 +38,7 @@ content_hash: fc70f85a963c
 
 **Depends on:**
 - [`substitutionOperator`, `substitutionLetterMatrix`, `parityCofactor`](02-frobGenericMatrix-and-9-more.md#frag-5371a428)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
 - [`frobContraction_evalAtOne`](../AveragingMap.lean/12-frobContraction_evalAtOne.md#frag-fca8d173) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
@@ -64,7 +65,7 @@ lemma substitutionOperator_one :
 
 end
 ```
-<sub>`frag:82983a55` · L269–279 · uses [`substitutionOperator`](02-frobGenericMatrix-and-9-more.md#frag-5371a428), [`substitutionLetterMatrix`](02-frobGenericMatrix-and-9-more.md#frag-4b1ffafb), [`parityCofactor`](02-frobGenericMatrix-and-9-more.md#frag-3f4918f6)</sub>
+<sub>`frag:82983a55` · L269–279 · uses [`substitutionOperator`](02-frobGenericMatrix-and-9-more.md#frag-5371a428), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`substitutionLetterMatrix`](02-frobGenericMatrix-and-9-more.md#frag-4b1ffafb), [`parityCofactor`](02-frobGenericMatrix-and-9-more.md#frag-3f4918f6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,8 @@ content_hash: d2c81d99e54f
 **Depends on:**
 - [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Isotypic`](../../../../Lib/GaloisRep/Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`columnCount`, `detExp`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
@@ -104,7 +106,7 @@ lemma eventually_exists_hasRootChain {O : DescentPair D.E r n}
           (ιℓ.symm (normalizingAvatar O y.frob).val)⁻¹ O.rankDiff ∧
         e.eval 1 = 1 := by
 ```
-<sub>`frag:e27313f9` · L370–395 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Isotypic`](../../../../Lib/GaloisRep/Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`detExp`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-e88664d9), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`normalisedRep`](../../GaloisRepresentations/SelmerHypotheses.lean/32-normalisedRep-and-1-more.md#frag-4ece56e6) +9 more</sub>
+<sub>`frag:e27313f9` · L370–395 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Isotypic`](../../../../Lib/GaloisRep/Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`detExp`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-e88664d9) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -167,7 +169,7 @@ TODO(agent): one line saying what this block is.
 
 end HeckeString
 ```
-<sub>`frag:2e171cf5` · L397–439 · uses [`Isotypic.attached_galRep`](../../../../Lib/GaloisRep/Main/AllRanks.lean/28-Isotypic.attached_galRep.md#frag-b51a1bc7), [`tendsto_place_mostFrobenii`](../../../../Lib/GaloisRep/Main/Defs.lean/10-tendsto_mostFrobeniiAt-and-2-more.md#frag-28c059c8), [`Isotypic.isEigenform`](../../../../Lib/GaloisRep/Main/AllRanks.lean/23-Isotypic.isEigenform.md#frag-7b87905c), [`eventually_notMem_star_notMem`](../../../../Lib/GaloisRep/Main/QuadraticStep.lean/02-IsSplitPrimeToDisc.isSplit_of_below-and-1-more.md#frag-85df8f78), [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a), [`Isotypic.heckePolyAt`](../../../../Lib/GaloisRep/Main/AllRanks.lean/18-Isotypic.heckeEigenvalues-and-2-more.md#frag-5fd70c1c), [`normalizingAvatar`](../../GaloisRepresentations/SelmerHypotheses.lean/30-normalizingAvatar.md#frag-64b00f7f), [`prod_X_sub_C_dvd_comp_of_hasHeckePolyAt`](13-prod_X_sub_C_dvd_comp_of_hasHeckePolyAt.md#frag-094a56b0) +10 more</sub>
+<sub>`frag:2e171cf5` · L397–439 · uses [`Isotypic.attached_galRep`](../../../../Lib/GaloisRep/Main/AllRanks.lean/28-Isotypic.attached_galRep.md#frag-b51a1bc7), [`tendsto_place_mostFrobenii`](../../../../Lib/GaloisRep/Main/Defs.lean/10-tendsto_mostFrobeniiAt-and-2-more.md#frag-28c059c8), [`Isotypic.isEigenform`](../../../../Lib/GaloisRep/Main/AllRanks.lean/23-Isotypic.isEigenform.md#frag-7b87905c), [`eventually_notMem_star_notMem`](../../../../Lib/GaloisRep/Main/QuadraticStep.lean/02-IsSplitPrimeToDisc.isSplit_of_below-and-1-more.md#frag-85df8f78), [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a), [`Isotypic.heckePolyAt`](../../../../Lib/GaloisRep/Main/AllRanks.lean/18-Isotypic.heckeEigenvalues-and-2-more.md#frag-5fd70c1c), [`normalizingAvatar`](../../GaloisRepresentations/SelmerHypotheses.lean/30-normalizingAvatar.md#frag-64b00f7f), [`prod_X_sub_C_dvd_comp_of_hasHeckePolyAt`](13-prod_X_sub_C_dvd_comp_of_hasHeckePolyAt.md#frag-094a56b0) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

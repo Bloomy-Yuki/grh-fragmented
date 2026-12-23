@@ -38,6 +38,7 @@ content_hash: 3dae37b0ff5f
 **Depends on:**
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`charV`](20-fockPoly-and-6-more.md#frag-da5efe5a)
+- [`DescentPair`](09-DescentPair.md#frag-37e6e5a8)
 - [`detFin`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`stdLevel.reduceAt`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f) · `src/Lib/Adelic/Unitary/Defs.lean`
 
@@ -64,7 +65,7 @@ lemma DescentPair.charV_detFin_eq_prod (k : stdLevel E n) :
       O.tamePart (O.placeAt i) (stdLevel.reduceAt (O.placeAt i) k).val.det :=
   O.hasWeight.hasWeight_rankTwist.apply_det_eq_prod O.apart.injective O.tame_eq_one k
 ```
-<sub>`frag:aa281955` · L555–562 · uses [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`charV`](20-fockPoly-and-6-more.md#frag-da5efe5a), [`detFin`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca), [`stdLevel.reduceAt`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f)</sub>
+<sub>`frag:aa281955` · L555–562 · uses [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`charV`](20-fockPoly-and-6-more.md#frag-da5efe5a), [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`detFin`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca), [`stdLevel.reduceAt`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

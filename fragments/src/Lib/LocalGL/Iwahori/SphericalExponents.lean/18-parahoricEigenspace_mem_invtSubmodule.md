@@ -38,6 +38,7 @@ content_hash: e4913b3d04f7
 
 **Depends on:**
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`parahoricEigenspace`](16-parahoricEigenspace.md#frag-85e1964e)
 - [`heckeCoset`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-6a3204b8) · `src/Lib/Adelic/Hecke/Basic.lean`
@@ -79,7 +80,7 @@ lemma parahoricEigenspace_mem_invtSubmodule {ϖ : (LocField w)ˣ} (hϖ : v ϖ.va
     parahoricEigenspace ρ (min 1) (χ ∘ fun k : GL (Fin N) (LocField w) ↦ k 0 0) ∈
       (heckeCoset ρ.ρ proIwahori t).invtSubmodule := by
 ```
-<sub>`frag:fa64ecb0` · L417–426 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`parahoricEigenspace`](16-parahoricEigenspace.md#frag-85e1964e), [`heckeCoset`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-6a3204b8), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df)</sub>
+<sub>`frag:fa64ecb0` · L417–426 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`parahoricEigenspace`](16-parahoricEigenspace.md#frag-85e1964e), [`heckeCoset`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-6a3204b8), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -155,7 +156,7 @@ end New.Patching
 
 end HeckeOnLineStabiliser
 ```
-<sub>`frag:b450de12` · L428–483 · uses [`blockParahoric`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`proIwahori_le_blockParahoric`](../QuadraticRelation.lean/07-proIwahori_le_blockParahoric.md#frag-5203584b), [`isCompact_residuePreimage`](../ParahoricStructure.lean/09-isCompact_residuePreimage.md#frag-e42c5293), [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`conj_diagGL_mulSingle_zero_mem_blockParahoric`](17-conj_diagGL_mulSingle_zero_mem_blockParahoric.md#frag-2b4aea47), [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274) +6 more</sub>
+<sub>`frag:b450de12` · L428–483 · uses [`blockParahoric`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-29c97efa), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`proIwahori_le_blockParahoric`](../QuadraticRelation.lean/07-proIwahori_le_blockParahoric.md#frag-5203584b), [`isCompact_residuePreimage`](../ParahoricStructure.lean/09-isCompact_residuePreimage.md#frag-e42c5293), [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`conj_diagGL_mulSingle_zero_mem_blockParahoric`](17-conj_diagGL_mulSingle_zero_mem_blockParahoric.md#frag-2b4aea47) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

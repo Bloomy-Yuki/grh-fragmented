@@ -36,6 +36,7 @@ content_hash: e5ce1baf9b2d
 **Source:** [`src/New/Derivatives/Sharpness/OneCurve.lean` L201–207](../../../../../../src/New/Derivatives/Sharpness/OneCurve.lean#L201-L207) · **File overview:** [OneCurve.lean](README.md)
 
 **Depends on:**
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 - [`maxDerivNorm`](07-maxDerivNorm.md#frag-a6857049)
 - [`exists_isGreatest_norm_deriv`](08-exists_isGreatest_norm_deriv.md#frag-f18187fb)
@@ -64,7 +65,7 @@ lemma norm_deriv_le_maxDerivNorm {g : ℂ_[p]⟦X⟧} (hg : g ∈ C.integralSeri
   (C.exists_isGreatest_norm_deriv n).elim fun _i hi ↦
     le_csSup hi.bddAbove (Set.mem_image_of_mem _ hg)
 ```
-<sub>`frag:91a0dfc7` · L201–207 · uses [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`maxDerivNorm`](07-maxDerivNorm.md#frag-a6857049), [`exists_isGreatest_norm_deriv`](08-exists_isGreatest_norm_deriv.md#frag-f18187fb)</sub>
+<sub>`frag:91a0dfc7` · L201–207 · uses [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`maxDerivNorm`](07-maxDerivNorm.md#frag-a6857049), [`exists_isGreatest_norm_deriv`](08-exists_isGreatest_norm_deriv.md#frag-f18187fb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -44,6 +44,7 @@ content_hash: 337ee712df42
 - [`zeroTerm_lagrangian_eq_theta`](12-zeroTerm_lagrangian_eq_theta.md#frag-1e63eca7)
 - [`pairWeil`](../../../Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`slice_zero`](../../../Weil/MixedModel/ZeroTerm.lean/07-slice_zero-and-5-more.md#frag-5674b44c) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`vacuumFn`](../../../Weil/Construction/WeilData.lean/06-vacuumFn.md#frag-8520e30c) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`vacElem_apply_eq_prod_lineTheta`](../../../Weil/Construction/CanonicalTheta.lean/09-vacElem_apply_eq_prod_lineTheta.md#frag-463f6ead) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
 
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
     simp [vacElem_apply_eq_prod_lineTheta (h := fun _ ↦ Subsingleton.elim _ _), Fintype.prod_empty]
   simpa [h_zero, h_vac] using hc_ne
 ```
-<sub>`frag:760df7b8` · L563–575 · uses [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`zeroTerm_lagrangian_eq_theta`](12-zeroTerm_lagrangian_eq_theta.md#frag-1e63eca7), [`pairWeil`](../../../Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`vacuumFn`](../../../Weil/Construction/WeilData.lean/06-vacuumFn.md#frag-8520e30c), [`vacElem_apply_eq_prod_lineTheta`](../../../Weil/Construction/CanonicalTheta.lean/09-vacElem_apply_eq_prod_lineTheta.md#frag-463f6ead)</sub>
+<sub>`frag:760df7b8` · L563–575 · uses [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`zeroTerm_lagrangian_eq_theta`](12-zeroTerm_lagrangian_eq_theta.md#frag-1e63eca7), [`pairWeil`](../../../Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`slice_zero`](../../../Weil/MixedModel/ZeroTerm.lean/07-slice_zero-and-5-more.md#frag-5674b44c), [`vacuumFn`](../../../Weil/Construction/WeilData.lean/06-vacuumFn.md#frag-8520e30c), [`vacElem_apply_eq_prod_lineTheta`](../../../Weil/Construction/CanonicalTheta.lean/09-vacElem_apply_eq_prod_lineTheta.md#frag-463f6ead)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

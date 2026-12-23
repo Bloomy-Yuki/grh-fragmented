@@ -36,8 +36,10 @@ content_hash: 4bbea7025af2
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean` L473–491](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean#L473-L491) · **File overview:** [FloorGroups.lean](README.md)
 
 **Depends on:**
+- [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`apply_eq_one_apply_of_mem_floorGroup`, `floorOf_besselFrame`](15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-4898efa9)
 - [`conj_mem_unipotentBelow`](23-conj_mem_unipotentBelow.md#frag-724dd6a5)
 - [`floorGroup_anti`](19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-de3f7a22)
@@ -61,7 +63,7 @@ lemma superdiag_conj_eq (hg : g ∈ unipotentBelow l) (hs : s ∈ floorGroup (l 
     (s * g * s⁻¹).val (𝔰.besselFrame a.castSucc) (𝔰.besselFrame a.succ) =
       g.val (𝔰.besselFrame a.castSucc) (𝔰.besselFrame a.succ) := by
 ```
-<sub>`frag:086863ec` · L473–477 · uses [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b)</sub>
+<sub>`frag:086863ec` · L473–477 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ TODO(agent): one line saying what this block is.
   · -- Both matrices lie in `unipotentBelow l`, where this entry vanishes.
     grind [conj_mem_unipotentBelow (floorGroup_anti l.le_succ hs) hg]
 ```
-<sub>`frag:8fdbb892` · L479–491 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`apply_eq_one_apply_of_mem_floorGroup`](15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-4898efa9), [`floorOf_besselFrame`](15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-857f6589), [`conj_mem_unipotentBelow`](23-conj_mem_unipotentBelow.md#frag-724dd6a5), [`floorGroup_anti`](19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-de3f7a22)</sub>
+<sub>`frag:8fdbb892` · L479–491 · uses [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`apply_eq_one_apply_of_mem_floorGroup`](15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-4898efa9), [`floorOf_besselFrame`](15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-857f6589), [`conj_mem_unipotentBelow`](23-conj_mem_unipotentBelow.md#frag-724dd6a5) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

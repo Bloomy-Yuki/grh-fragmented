@@ -37,6 +37,7 @@ content_hash: b3ba3bcb1a72
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`besselLength`](02-besselLength.md#frag-39c24e8b)
 
 **Used by:**
@@ -55,7 +56,7 @@ content_hash: b3ba3bcb1a72
 lemma besselLength_nonneg (y : 𝔰.G₁) : 0 ≤ besselLength y :=
   Real.iInf_nonneg fun _ ↦ by positivity
 ```
-<sub>`frag:b5316721` · L72–73 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselLength`](02-besselLength.md#frag-39c24e8b)</sub>
+<sub>`frag:b5316721` · L72–73 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`besselLength`](02-besselLength.md#frag-39c24e8b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

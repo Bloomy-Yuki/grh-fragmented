@@ -43,6 +43,7 @@ content_hash: 3d95ca89bbc9
 **Depends on:**
 - [`𝔸f`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`𝒮`, `dataInner`, `ϱ`, `finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`semichar`](../FiniteMultiplier.lean/08-semichar.md#frag-26368a4f) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`selfDualAddChar_apply`](../FiniteMultiplier.lean/04-selfDualAddChar_apply-and-3-more.md#frag-d2c492e4) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
@@ -57,6 +58,7 @@ content_hash: 3d95ca89bbc9
 - [`dataInner_finHeisenbergOp_vacElem_eq_zero_of_sub_notMem`](31-dataInner_finHeisenbergOp_vacElem_eq_zero_of_sub_notMem.md#frag-743435e8)
 - [`dataInner_finHeisenbergOp_rep_vacElem`](32-dataInner_finHeisenbergOp_rep_vacElem.md#frag-fd0ef4b9)
 - [`rho_finVec_mem_finitePart`](49-rho_finVec_mem_finitePart.md#frag-f5adb0a6)
+- [`Parameters.norm_jet_le_of_isVacuumCombination`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/30-Parameters.norm_jet_le_of_isVacuumCombination.md#frag-1462e8ae) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`schrodingerOp_single_eq_mean_translate_projOn`](../../DualPair/Defs.lean/35-schrodingerOp_single_eq_mean_translate_projOn.md#frag-3a157154) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`projOn_rho`](12-projOn_rho.md#frag-2c267b18)
 - [`commute_rho_schrodingerOp`](../../MixedModel/NamedData.lean/05-commute_rho_schrodingerOp.md#frag-6607ba89) · `src/Lib/Weil/MixedModel/NamedData.lean`
@@ -81,7 +83,7 @@ lemma dataInner_finHeisenbergOp (x : n → 𝔸f E) (f f' : 𝒮 V) :
     V.dataInner (V.finHeisenbergOp x f) (V.finHeisenbergOp x f') = V.dataInner f f' := by
   simp [semichar, selfDualAddChar_apply, ← coe_inv_eq_conj, finHeisenbergOp]
 ```
-<sub>`frag:5e558ce0` · L122–125 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`dataInner`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`semichar`](../FiniteMultiplier.lean/08-semichar.md#frag-26368a4f), [`selfDualAddChar_apply`](../FiniteMultiplier.lean/04-selfDualAddChar_apply-and-3-more.md#frag-d2c492e4)</sub>
+<sub>`frag:5e558ce0` · L122–125 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`dataInner`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`semichar`](../FiniteMultiplier.lean/08-semichar.md#frag-26368a4f), [`selfDualAddChar_apply`](../FiniteMultiplier.lean/04-selfDualAddChar_apply-and-3-more.md#frag-d2c492e4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -133,7 +135,7 @@ lemma exists_isOfFinOrder_finHeisenbergOp_eq_smul_rho (y : n → 𝔸f E) :
     ∃ ζ : ℂ, IsOfFinOrder ζ ∧ V.finHeisenbergOp y = ζ • V.ϱ (finVec y) :=
   ⟨semichar y, isOfFinOrder_semichar y, rfl⟩
 ```
-<sub>`frag:0d9d2977` · L135–141 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`semichar`](../FiniteMultiplier.lean/08-semichar.md#frag-26368a4f), [`isOfFinOrder_semichar`](../FiniteMultiplier.lean/10-isOfFinOrder_semichar-and-1-more.md#frag-bea6c7f6)</sub>
+<sub>`frag:0d9d2977` · L135–141 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`semichar`](../FiniteMultiplier.lean/08-semichar.md#frag-26368a4f), [`isOfFinOrder_semichar`](../FiniteMultiplier.lean/10-isOfFinOrder_semichar-and-1-more.md#frag-bea6c7f6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -159,7 +161,7 @@ lemma finHeisenbergOp_eq_rho_of_dotProduct_self_eq_zero {y : n → 𝔸f E} (hy 
     V.finHeisenbergOp y = V.ϱ (finVec y) := by
   rw [finHeisenbergOp, semichar_eq_one_of_dotProduct_self_eq_zero hy, one_smul]
 ```
-<sub>`frag:397254ec` · L144–149 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`semichar_eq_one_of_dotProduct_self_eq_zero`](../FiniteMultiplier.lean/10-isOfFinOrder_semichar-and-1-more.md#frag-28d34fea)</sub>
+<sub>`frag:397254ec` · L144–149 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`semichar_eq_one_of_dotProduct_self_eq_zero`](../FiniteMultiplier.lean/10-isOfFinOrder_semichar-and-1-more.md#frag-28d34fea)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -185,7 +187,7 @@ lemma rho_swap (x y : n → 𝔸 E) (f : 𝒮 V) :
   -- Both sides are multiples of `V.ϱ (x + y) f`, and `β x y * β y x = 1`.
   simp [add_comm, sq, mul_assoc, mul, smul_smul]
 ```
-<sub>`frag:c44b459d` · L152–157 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378)</sub>
+<sub>`frag:c44b459d` · L152–157 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

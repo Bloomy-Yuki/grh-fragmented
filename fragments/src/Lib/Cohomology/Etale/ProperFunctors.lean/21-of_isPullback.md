@@ -45,7 +45,8 @@ content_hash: 4966c7fc5981
 - [`baseRingMap`](../Basic.lean/16-baseRingMap.md#frag-fa28cf00) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsProperOver.injective_map_valuationSubring`](../../ProperBaseChange/PlaceSpace.lean/04-IsProperOver.injective_map_valuationSubring.md#frag-bc0b9e0b) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.Variety.IsProperOver.proper_base_change`](../../ProperBaseChange/Theorem.lean/17-New.Variety.IsProperOver.proper_base_change.md#frag-617e4824) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-c4f6868a"></a>
@@ -124,7 +125,7 @@ TODO(agent): one line saying what this block is.
     hR_glue (of O) ⟨l⟩ ⟨f⟩ (hW.injective_map_valuationSubring O h_generic)
   exact ⟨k, (h_ext _ _ _).2 ⟨by simpa [hx_snd] using hl, by simpa [hx_fst] using hf⟩⟩
 ```
-<sub>`frag:57f0acf0` · L717–754 · uses [`isPullback_iff`](../BijectiveComparisons.lean/27-isPullback_iff.md#frag-2edaca94), [`isRelAffine_pointMap`](20-isRelAffine_pointMap.md#frag-8e713605), [`pointMap`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`baseRingMap`](../Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`IsProperOver.injective_map_valuationSubring`](../../ProperBaseChange/PlaceSpace.lean/04-IsProperOver.injective_map_valuationSubring.md#frag-bc0b9e0b)</sub>
+<sub>`frag:57f0acf0` · L717–754 · uses [`isPullback_iff`](../BijectiveComparisons.lean/27-isPullback_iff.md#frag-2edaca94), [`isRelAffine_pointMap`](20-isRelAffine_pointMap.md#frag-8e713605), [`pointMap`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`baseRingMap`](../Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`IsProperOver.injective_map_valuationSubring`](../../ProperBaseChange/PlaceSpace.lean/04-IsProperOver.injective_map_valuationSubring.md#frag-bc0b9e0b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

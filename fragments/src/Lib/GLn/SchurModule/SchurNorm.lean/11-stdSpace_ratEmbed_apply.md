@@ -37,6 +37,8 @@ content_hash: 1bbd22c33917
 
 **Depends on:**
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`realPairWeil_ratEmbed_inv_polyVector`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/14-realPairWeil_ratEmbed_inv_polyVector.md#frag-af12b5be) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
@@ -61,7 +63,7 @@ lemma stdSpace_ratEmbed_apply (w : NumberField.InfinitePlace E) :
   erw [Subtype.coe_mk]
   aesop
 ```
-<sub>`frag:cc6717e6` · L326–333 · uses [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9)</sub>
+<sub>`frag:cc6717e6` · L326–333 · uses [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

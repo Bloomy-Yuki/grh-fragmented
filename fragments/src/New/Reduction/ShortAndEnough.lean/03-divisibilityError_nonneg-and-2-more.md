@@ -44,6 +44,8 @@ Here $f$ is the number of infinite places of $E$, $a=xb$ the long order and $b$ 
 
 **Depends on:**
 - [`divisibilityError`](02-divisibilityError.md#frag-e9398bc7)
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`exists_err_gaugeLe_compositeLift`](../../UpperBound/Divisibility/LocalDivisibility.lean/15-exists_err_gaugeLe_compositeLift.md#frag-0f498d36) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
 - [`chiK`](../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`x₁`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -67,7 +69,7 @@ The errors are nonnegative.
 lemma divisibilityError_nonneg (l : ℕ) : 0 ≤ D.divisibilityError l :=
   D.exists_err_gaugeLe_compositeLift.choose_spec.1 l
 ```
-<sub>`frag:6e87e324` · L47–48 · uses [`divisibilityError`](02-divisibilityError.md#frag-e9398bc7), [`exists_err_gaugeLe_compositeLift`](../../UpperBound/Divisibility/LocalDivisibility.lean/15-exists_err_gaugeLe_compositeLift.md#frag-0f498d36)</sub>
+<sub>`frag:6e87e324` · L47–48 · uses [`divisibilityError`](02-divisibilityError.md#frag-e9398bc7), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`exists_err_gaugeLe_compositeLift`](../../UpperBound/Divisibility/LocalDivisibility.lean/15-exists_err_gaugeLe_compositeLift.md#frag-0f498d36)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +93,7 @@ lemma divisibilityError_eq_zero {l : ℕ} (hN : l ≠ D.N) (hl : chiK P.d l = 1 
   obtain ⟨-, h_zero, -⟩ := D.exists_err_gaugeLe_compositeLift.choose_spec
   exact h_zero l hN hl
 ```
-<sub>`frag:2357ebd2` · L51–57 · uses [`chiK`](../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`x₁`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`divisibilityError`](02-divisibilityError.md#frag-e9398bc7), [`exists_err_gaugeLe_compositeLift`](../../UpperBound/Divisibility/LocalDivisibility.lean/15-exists_err_gaugeLe_compositeLift.md#frag-0f498d36)</sub>
+<sub>`frag:2357ebd2` · L51–57 · uses [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`chiK`](../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`x₁`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`divisibilityError`](02-divisibilityError.md#frag-e9398bc7), [`exists_err_gaugeLe_compositeLift`](../../UpperBound/Divisibility/LocalDivisibility.lean/15-exists_err_gaugeLe_compositeLift.md#frag-0f498d36)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +116,7 @@ lemma sum_divisibilityError_mul_log_le (U : Finset ℕ) :
   obtain ⟨-, -, h_sum, -⟩ := D.exists_err_gaugeLe_compositeLift.choose_spec
   exact h_sum U
 ```
-<sub>`frag:4b0a0787` · L60–65 · uses [`divisibilityError`](02-divisibilityError.md#frag-e9398bc7), [`errorUnit`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d5767f0a), [`exists_err_gaugeLe_compositeLift`](../../UpperBound/Divisibility/LocalDivisibility.lean/15-exists_err_gaugeLe_compositeLift.md#frag-0f498d36)</sub>
+<sub>`frag:4b0a0787` · L60–65 · uses [`divisibilityError`](02-divisibilityError.md#frag-e9398bc7), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`errorUnit`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d5767f0a), [`exists_err_gaugeLe_compositeLift`](../../UpperBound/Divisibility/LocalDivisibility.lean/15-exists_err_gaugeLe_compositeLift.md#frag-0f498d36)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

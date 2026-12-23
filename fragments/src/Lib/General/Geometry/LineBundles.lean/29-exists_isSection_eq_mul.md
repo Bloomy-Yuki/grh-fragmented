@@ -38,12 +38,16 @@ content_hash: b053e1e3dfb0
 **Depends on:**
 - [`PointFn`, `LandsIn`](02-specMap-and-2-more.md#frag-53689701)
 - [`mul`, `inv`, `IsSection`, `pull`, `PointFn.pull`](07-PointFn.pull-and-8-more.md#frag-1e13489c)
+- [`LineBundle`](06-LineBundle.md#frag-b1f0541f)
 - [`PointFn.ofSection`](05-PointFn.ofSection.md#frag-5b0b8458)
 - [`exists_ofSection_glue`](24-exists_ofSection_glue.md#frag-1b057f96)
 - [`transition_mul_transition`](28-transition_mul_transition-and-3-more.md#frag-14737829)
 - [`isRegularOn_ofSection`](17-isRegularOn_ofSection.md#frag-884a65d0)
 - [`landsIn_inf`](03-landsIn_inf-and-3-more.md#frag-14785b2c)
 - [`ofSection_eq_zero`](15-ofSection_eq-and-1-more.md#frag-e412fb53)
+- [`LineBundle.isOpenCover`](10-LandsIn.mono-and-9-more.md#frag-28332b1b)
+- [`PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8)
+- [`ext_of_dominant_of_isOpenCover`](26-ext_of_dominant_of_isOpenCover.md#frag-e6b3c22e)
 
 **Used by:**
 - [`exists_section_mul`](31-exists_section_mul.md#frag-ff139ff7)
@@ -75,7 +79,7 @@ lemma exists_isSection_eq_mul (π : Y ⟶ X) [Flat π] [Surjective π] [QuasiCom
         LandsIn (t ≫ π) (M.opens i) → LandsIn (t ≫ π) (L.opens a) →
           r i A (t ≫ π) = u (i, a) A t * s a A (t ≫ π) := by
 ```
-<sub>`frag:2fe318ce` · L697–710 · uses [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`mul`](07-PointFn.pull-and-8-more.md#frag-1e13489c), [`inv`](07-PointFn.pull-and-8-more.md#frag-2a11b451), [`IsSection`](07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca)</sub>
+<sub>`frag:2fe318ce` · L697–710 · uses [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`mul`](07-PointFn.pull-and-8-more.md#frag-1e13489c), [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`inv`](07-PointFn.pull-and-8-more.md#frag-2a11b451), [`IsSection`](07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +140,7 @@ TODO(agent): one line saying what this block is.
     rw [Pi.mul_apply, Pi.mul_apply, hr i a B x hxi hxa, hr j a B x hxj hxa, hu_eq, mul_assoc]
   exact ⟨fun i ↦ ofSection (r i), r_sec, fun i A t ht ↦ ofSection_eq_zero ht (r i), hr⟩
 ```
-<sub>`frag:19bbe833` · L712–752 · uses [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca), [`PointFn.ofSection`](05-PointFn.ofSection.md#frag-5b0b8458), [`exists_ofSection_glue`](24-exists_ofSection_glue.md#frag-1b057f96), [`pull`](07-PointFn.pull-and-8-more.md#frag-adda6357), [`transition_mul_transition`](28-transition_mul_transition-and-3-more.md#frag-14737829), [`PointFn.pull`](07-PointFn.pull-and-8-more.md#frag-17893a75), [`IsSection`](07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`isRegularOn_ofSection`](17-isRegularOn_ofSection.md#frag-884a65d0) +2 more</sub>
+<sub>`frag:19bbe833` · L712–752 · uses [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca), [`PointFn.ofSection`](05-PointFn.ofSection.md#frag-5b0b8458), [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`exists_ofSection_glue`](24-exists_ofSection_glue.md#frag-1b057f96), [`pull`](07-PointFn.pull-and-8-more.md#frag-adda6357), [`transition_mul_transition`](28-transition_mul_transition-and-3-more.md#frag-14737829), [`PointFn.pull`](07-PointFn.pull-and-8-more.md#frag-17893a75) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

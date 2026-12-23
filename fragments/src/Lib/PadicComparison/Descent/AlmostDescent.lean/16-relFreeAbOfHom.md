@@ -43,6 +43,8 @@ content_hash: a35cc58f14d1
 **Used by:**
 - [`one_tmul_eq_zero_of_tensorPush`](17-one_tmul_eq_zero_of_tensorPush.md#frag-c96534dc)
 - [`exists_tensorPush_ne_zero_of_isChain`](19-exists_tensorPush_ne_zero_of_isChain.md#frag-b9816f77)
+- [`exists_maximal_tensorPush_ne_zero`](20-exists_maximal_tensorPush_ne_zero.md#frag-f3d59549)
+- [`tensorPush_quotient_ne_zero`](22-tensorPush_quotient_ne_zero.md#frag-92ead70e)
 - [`faithfullyFlat_descent`](23-faithfullyFlat_descent.md#frag-565cf2a5)
 - [`exists_tensorPush_ne_zero_and_dvd_total`](25-exists_tensorPush_ne_zero_and_dvd_total.md#frag-2d844634)
 - [`isCover_reprMap_of_forall_subsingleton`](26-isCover_reprMap_of_forall_subsingleton.md#frag-3e23e50a)

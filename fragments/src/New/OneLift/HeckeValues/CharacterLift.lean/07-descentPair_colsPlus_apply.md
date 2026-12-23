@@ -39,6 +39,7 @@ content_hash: f0af18751d73
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`descentPair`](06-descentPair.md#frag-47fa366d)
+- [`LValueData`](05-LValueData.md#frag-4684ae8e)
 
 **Used by:**
 - [`LValueData.fitsParams_descentPair`](26-LValueData.fitsParams_descentPair.md#frag-3537a6a4)
@@ -64,7 +65,7 @@ lemma descentPair_colsPlus_apply (τ : NumberField.InfinitePlace E) (k : ℕ) :
     X.descentPair.colsPlus τ k = if k = 1 then X.rowLength τ else 0 :=
       Pi.single_apply 1 (X.rowLength τ) k
 ```
-<sub>`frag:7caad7e8` · L159–168 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`descentPair`](06-descentPair.md#frag-47fa366d)</sub>
+<sub>`frag:7caad7e8` · L159–168 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`descentPair`](06-descentPair.md#frag-47fa366d), [`LValueData`](05-LValueData.md#frag-4684ae8e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

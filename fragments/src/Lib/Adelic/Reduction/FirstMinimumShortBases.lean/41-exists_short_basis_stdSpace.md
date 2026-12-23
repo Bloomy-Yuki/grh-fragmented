@@ -43,10 +43,12 @@ content_hash: 225d24f93f03
 - [`shortBasisConst`](39-shortBasisConst.md#frag-809eac6f)
 - [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`vecAtPoint_move`](12-vecAtPoint_move.md#frag-b4d3eff7)
+- [`latticeBall`, `firstMinimum`, `archCoords`](08-archCoords-and-4-more.md#frag-0719ed8a)
+- [`exists_short_basis`](40-exists_short_basis.md#frag-c8ac36dd)
 - [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`vecAtPoint_move`](12-vecAtPoint_move.md#frag-b4d3eff7)
 - [`one_le_firstMinimum`](29-one_le_firstMinimum-and-1-more.md#frag-b0c68cf0)
-- [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d)
+- [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
 - [`shortRows`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-f05cf9f1) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
@@ -121,7 +123,7 @@ end New.Space
 
 end ShortBasis
 ```
-<sub>`frag:00194509` · L965–990 · uses [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`shortBasisConst`](39-shortBasisConst.md#frag-809eac6f), [`𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`vecAtPoint_move`](12-vecAtPoint_move.md#frag-b4d3eff7), [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`one_le_firstMinimum`](29-one_le_firstMinimum-and-1-more.md#frag-b0c68cf0), [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d)</sub>
+<sub>`frag:00194509` · L965–990 · uses [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`latticeBall`](08-archCoords-and-4-more.md#frag-0719ed8a), [`shortBasisConst`](39-shortBasisConst.md#frag-809eac6f), [`firstMinimum`](08-archCoords-and-4-more.md#frag-1192dd31), [`exists_short_basis`](40-exists_short_basis.md#frag-c8ac36dd), [`𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

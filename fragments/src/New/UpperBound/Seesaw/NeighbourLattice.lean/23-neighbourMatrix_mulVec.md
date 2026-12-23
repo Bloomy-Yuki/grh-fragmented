@@ -37,7 +37,7 @@ content_hash: 85d7e40739c9
 
 **Depends on:**
 - [`PairIndex`, `PairIndex.lastSource`, `PairIndex.lastTarget`](06-PairIndex-and-2-more.md#frag-904a81c7)
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`neighbourMatrix`, `neighbourScale`, `neighbourAxis`](09-neighbourAxis-and-4-more.md#frag-bb89b1db)
 - [`Weil.normNegOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -69,7 +69,7 @@ lemma neighbourMatrix_mulVec [DecidableEq X] [DecidableEq X'']
   simp [neighbourMatrix, add_mulVec, smul_mulVec, vecMulVec_mulVec, star_neighbourAxis_dotProduct,
     mul_comm, mul_left_comm]
 ```
-<sub>`frag:aa6ca835` · L528–537 · uses [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`neighbourMatrix`](09-neighbourAxis-and-4-more.md#frag-bb89b1db), [`neighbourScale`](09-neighbourAxis-and-4-more.md#frag-6fea3598), [`PairIndex.lastSource`](06-PairIndex-and-2-more.md#frag-845c8bb7), [`Weil.normNegOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`PairIndex.lastTarget`](06-PairIndex-and-2-more.md#frag-e80f94d9) +2 more</sub>
+<sub>`frag:aa6ca835` · L528–537 · uses [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`neighbourMatrix`](09-neighbourAxis-and-4-more.md#frag-bb89b1db), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`neighbourScale`](09-neighbourAxis-and-4-more.md#frag-6fea3598), [`PairIndex.lastSource`](06-PairIndex-and-2-more.md#frag-845c8bb7), [`Weil.normNegOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

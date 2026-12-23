@@ -38,6 +38,7 @@ content_hash: 8b62a4269653
 **Depends on:**
 - [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`descentPair`](06-descentPair.md#frag-47fa366d)
+- [`LValueData`](05-LValueData.md#frag-4684ae8e)
 - [`conjWeylRep`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-f9dcede3) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`Exchange.schur_eq_one`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/05-Exchange.schur_eq_one.md#frag-ee789bb8) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`New.weylRep`](../../../../Lib/GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
@@ -65,7 +66,7 @@ lemma conjWeylRep_eq_one (x : GInf E X.descentPair.signs) :
 
 end
 ```
-<sub>`frag:cdc9ae51` · L217–226 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`descentPair`](06-descentPair.md#frag-47fa366d), [`conjWeylRep`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-f9dcede3), [`Exchange.schur_eq_one`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/05-Exchange.schur_eq_one.md#frag-ee789bb8), [`New.weylRep`](../../../../Lib/GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152)</sub>
+<sub>`frag:cdc9ae51` · L217–226 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`descentPair`](06-descentPair.md#frag-47fa366d), [`LValueData`](05-LValueData.md#frag-4684ae8e), [`conjWeylRep`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-f9dcede3), [`Exchange.schur_eq_one`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/05-Exchange.schur_eq_one.md#frag-ee789bb8), [`New.weylRep`](../../../../Lib/GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

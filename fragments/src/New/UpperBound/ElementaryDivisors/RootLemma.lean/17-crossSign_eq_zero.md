@@ -38,11 +38,15 @@ content_hash: 9760dbf53b0a
 
 **Depends on:**
 - [`IsFixed`](12-varX-and-9-more.md#frag-1e4b03ed)
+- [`FrobeniusCycle.RootAt`](11-FrobeniusCycle.RootAt.md#frag-bcf0679e)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`crossSign`](13-crossSign.md#frag-c6e053b6)
 - [`swapVar_eq`, `sign_eq_zero`](16-crossSign_varX-and-8-more.md#frag-ce0683d8)
 
 **Used by:**
 - [`IsFixed.swapVar_merge_eq_self_and_weights_eq_zero`](18-IsFixed.swapVar_merge_eq_self_and_weights_eq_zero.md#frag-6232c6c2)
+- [`HasBoundedIncrements.aeval_mem_and_sub_mem_iteratedGaussFiltration`](30-HasBoundedIncrements.aeval_mem_and_sub_mem_iteratedGaussFilt.md#frag-51ca31a8)
+- [`shiftCoeff_aeval_swapTransvection_X`](34-shiftCoeff_aeval_swapTransvection_X.md#frag-fedd8c10)
 <!-- /frag:links -->
 
 <a id="frag-4d71ba05"></a>
@@ -63,7 +67,7 @@ end FrobeniusCycle.RootAt
 
 end Root
 ```
-<sub>`frag:4d71ba05` · L410–417 · uses [`IsFixed`](12-varX-and-9-more.md#frag-1e4b03ed), [`crossSign`](13-crossSign.md#frag-c6e053b6), [`swapVar_eq`](16-crossSign_varX-and-8-more.md#frag-ce0683d8), [`sign_eq_zero`](16-crossSign_varX-and-8-more.md#frag-ae39d912)</sub>
+<sub>`frag:4d71ba05` · L410–417 · uses [`IsFixed`](12-varX-and-9-more.md#frag-1e4b03ed), [`FrobeniusCycle.RootAt`](11-FrobeniusCycle.RootAt.md#frag-bcf0679e), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`crossSign`](13-crossSign.md#frag-c6e053b6), [`swapVar_eq`](16-crossSign_varX-and-8-more.md#frag-ce0683d8), [`sign_eq_zero`](16-crossSign_varX-and-8-more.md#frag-ae39d912)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,6 +36,7 @@ content_hash: bd6ea223740a
 **Source:** [`src/Lib/PadicHodge/Kisin/KummerChartExistence.lean` L68–86](../../../../../../src/Lib/PadicHodge/Kisin/KummerChartExistence.lean#L68-L86) · **File overview:** [KummerChartExistence.lean](README.md)
 
 **Depends on:**
+- [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`WittFq`](../Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`wittToQpBar`](02-wittToQpBar.md#frag-bbc795f1)
@@ -64,7 +65,7 @@ lemma smul_algebraMap_wittFq_eq_iff :
     g • algebraMap (WittFq 𝔣) Ainf c = algebraMap (WittFq 𝔣) Ainf c ↔
       g (wittToQpBar c) = wittToQpBar c := by
 ```
-<sub>`frag:44f3da18` · L68–72 · uses [`WittFq`](../Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`wittToQpBar`](02-wittToQpBar.md#frag-bbc795f1)</sub>
+<sub>`frag:44f3da18` · L68–72 · uses [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`WittFq`](../Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`wittToQpBar`](02-wittToQpBar.md#frag-bbc795f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
 
 end WittEmbedding
 ```
-<sub>`frag:3b6d19f6` · L74–86 · uses [`WittFq`](../Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`WittFq.exists_smul_algebraMap_eq`](../Charts.lean/09-WittFq.exists_smul_algebraMap_eq.md#frag-e89c774f), [`wittToQpBar`](02-wittToQpBar.md#frag-bbc795f1), [`coe_wittToQpBar`](03-coe_wittToQpBar-and-1-more.md#frag-9eda34f3), [`theta_smul`](../../PeriodRings/Ainf.lean/37-frobEnd_eq_frobenius-and-9-more.md#frag-c807838a), [`wittToQpBar_injective`](03-coe_wittToQpBar-and-1-more.md#frag-ca958ef8)</sub>
+<sub>`frag:3b6d19f6` · L74–86 · uses [`WittFq`](../Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`WittFq.exists_smul_algebraMap_eq`](../Charts.lean/09-WittFq.exists_smul_algebraMap_eq.md#frag-e89c774f), [`wittToQpBar`](02-wittToQpBar.md#frag-bbc795f1), [`coe_wittToQpBar`](03-coe_wittToQpBar-and-1-more.md#frag-9eda34f3), [`theta_smul`](../../PeriodRings/Ainf.lean/37-frobEnd_eq_frobenius-and-9-more.md#frag-c807838a), [`wittToQpBar_injective`](03-coe_wittToQpBar-and-1-more.md#frag-ca958ef8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

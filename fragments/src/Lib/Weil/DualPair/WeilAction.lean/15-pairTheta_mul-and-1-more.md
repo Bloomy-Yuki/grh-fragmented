@@ -38,8 +38,10 @@ content_hash: 120191d5f554
 **Depends on:**
 - [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`pairTheta`, `pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 
 **Used by:**
 - [`integral_thetaIntegral_lineRadical`](../../../SiegelWeil/Tower/ConstantTerm.lean/09-integral_thetaIntegral_lineRadical.md#frag-2c900a0d) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
@@ -71,7 +73,7 @@ lemma pairTheta_mul (f : 𝒮 (S.hom T)) (p q : G E s × G E s') :
     pairTheta S T a b f (p * q) = pairTheta S T a b (pairWeil S T a b q f) p := by
   simp [pairTheta]
 ```
-<sub>`frag:50283b9a` · L312–316 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`pairTheta`](../Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0), [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470)</sub>
+<sub>`frag:50283b9a` · L312–316 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`pairTheta`](../Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +102,7 @@ lemma continuous_pairTheta : Continuous ↿(pairTheta S T a b) := by fun_prop [p
 
 end PairBasic
 ```
-<sub>`frag:5492f81c` · L319–327 · uses [`pairTheta`](../Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0)</sub>
+<sub>`frag:5492f81c` · L319–327 · uses [`pairTheta`](../Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,6 +41,7 @@ content_hash: d713bb69b990
 - [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`closurePart`](04-closureIntegers-and-1-more.md#frag-13f1673d)
+- [`mem_frameStabilizer`](../CentreCoefficients.lean/16-mem_frameStabilizer-and-2-more.md#frag-51f94b57) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`frameStabilizer`](../CentreCoefficients.lean/15-frameStabilizer.md#frag-c91a04b5) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`Exchange.idemAdele`](../../../Adelic/Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 
@@ -71,7 +72,7 @@ structure AgreesOnClosure (S : Set (FinPlace E)) {W : Space E n s} {W₁ : Space
   /-- `X` fixes the frame of `D` off `S ∪ S̄`. -/
   mem_frameStabilizer : X ∈ D.frameStabilizer (1 - idemAdele S.conjClosure)
 ```
-<sub>`frag:d445d92f` · L350–358 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`closurePart`](04-closureIntegers-and-1-more.md#frag-13f1673d), [`frameStabilizer`](../CentreCoefficients.lean/15-frameStabilizer.md#frag-c91a04b5), [`Exchange.idemAdele`](../../../Adelic/Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24)</sub>
+<sub>`frag:d445d92f` · L350–358 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`closurePart`](04-closureIntegers-and-1-more.md#frag-13f1673d), [`mem_frameStabilizer`](../CentreCoefficients.lean/16-mem_frameStabilizer-and-2-more.md#frag-51f94b57), [`frameStabilizer`](../CentreCoefficients.lean/15-frameStabilizer.md#frag-c91a04b5), [`Exchange.idemAdele`](../../../Adelic/Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,6 +41,7 @@ content_hash: da5d553775d7
 - [`QZChar.stepKer`](02-QZChar.stepKer.md#frag-7fdfcf97)
 - [`isOpen_ker`](../../../General/Groups/ProfiniteCharacters.lean/17-abelianLift_mk-and-2-more.md#frag-01786f32) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
 - [`QZChar.symmetrise`](../../../ClassField/Grunwald.lean/06-QZChar.symmetrise-and-1-more.md#frag-7c0d0ada) · `src/Lib/ClassField/Grunwald.lean`
+- [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2) · `src/Lib/General/Topology.lean`
 - [`QZChar.stepField`](../../../ClassField/Grunwald.lean/09-QZChar.stepField.md#frag-02e94216) · `src/Lib/ClassField/Grunwald.lean`
 
 **Used by:**
@@ -62,7 +63,7 @@ TODO(agent): one line saying what this block is.
 lemma QZChar.isOpen_stepKer (χ : QZChar Gal(Ω/E)) : (stepKer χ).IsOpen :=
   (isOpen_ker (symmetrise χ)).inter (isOpen_ker χ)
 ```
-<sub>`frag:7bf0412b` · L85–86 · uses [`QZChar`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QZChar.stepKer`](02-QZChar.stepKer.md#frag-7fdfcf97), [`isOpen_ker`](../../../General/Groups/ProfiniteCharacters.lean/17-abelianLift_mk-and-2-more.md#frag-01786f32), [`QZChar.symmetrise`](../../../ClassField/Grunwald.lean/06-QZChar.symmetrise-and-1-more.md#frag-7c0d0ada)</sub>
+<sub>`frag:7bf0412b` · L85–86 · uses [`QZChar`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QZChar.stepKer`](02-QZChar.stepKer.md#frag-7fdfcf97), [`isOpen_ker`](../../../General/Groups/ProfiniteCharacters.lean/17-abelianLift_mk-and-2-more.md#frag-01786f32), [`QZChar.symmetrise`](../../../ClassField/Grunwald.lean/06-QZChar.symmetrise-and-1-more.md#frag-7c0d0ada), [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

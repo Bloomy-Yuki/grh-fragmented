@@ -90,7 +90,7 @@ TODO(agent): one line saying what this block is.
     simpa [transition_self, hxN, hyN] using h_coord (j, k)
   exact hL.eq_of_transition_eq hxL hyL hL_coord (hN.eq_of_transition_eq hxN hyN hN_coord (by simpa))
 ```
-<sub>`frag:ed18f6e7` · L728–738 · uses [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca)</sub>
+<sub>`frag:ed18f6e7` · L728–738 · uses [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

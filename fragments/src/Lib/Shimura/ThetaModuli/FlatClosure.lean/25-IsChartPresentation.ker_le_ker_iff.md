@@ -47,6 +47,7 @@ content_hash: c436e344a265
 - [`PointFn.ofSection`](../../../General/Geometry/LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
+- [`flat_snd_and_iInf_ker_eq_of_isCutOutAt`](29-flat_snd_and_iInf_ker_eq_of_isCutOutAt.md#frag-eaf84b91)
 - [`exists_isHomogeneousCoords_of_ker_le_ker`](30-exists_isHomogeneousCoords_of_ker_le_ker.md#frag-02dd21c7)
 <!-- /frag:links -->
 

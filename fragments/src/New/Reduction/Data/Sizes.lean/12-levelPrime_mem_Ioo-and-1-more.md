@@ -41,6 +41,8 @@ $$b^2\lt p_i\lt N,\qquad \Omega\le 1 .$$
 - [`b`](../AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`lt_of_hasLogBound`](../Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-2719c0f7) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`bigOmega`](../FieldsAndPlaces.lean/15-E-and-3-more.md#frag-85c1d2ed) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`hasLogUpper_iff`](../Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-2425df5c) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`HasLogUpper`](../Magnitudes.lean/07-HasLogUpper-and-1-more.md#frag-fd810c6c) · `src/New/Reduction/Data/Magnitudes.lean`
 
@@ -95,7 +97,7 @@ lemma bigOmega_le_one : P.bigOmega D.towerExp ≤ 1 := by
   simpa using le_of_abs_le (D.hasLogUpper_iff.1
     (inferInstance : D.HasLogUpper (P.bigOmega D.towerExp) 0))
 ```
-<sub>`frag:b4b275c1` · L235–242 · uses [`bigOmega`](../FieldsAndPlaces.lean/15-E-and-3-more.md#frag-85c1d2ed), [`hasLogUpper_iff`](../Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-2425df5c), [`HasLogUpper`](../Magnitudes.lean/07-HasLogUpper-and-1-more.md#frag-fd810c6c)</sub>
+<sub>`frag:b4b275c1` · L235–242 · uses [`bigOmega`](../FieldsAndPlaces.lean/15-E-and-3-more.md#frag-85c1d2ed), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`hasLogUpper_iff`](../Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-2425df5c), [`HasLogUpper`](../Magnitudes.lean/07-HasLogUpper-and-1-more.md#frag-fd810c6c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

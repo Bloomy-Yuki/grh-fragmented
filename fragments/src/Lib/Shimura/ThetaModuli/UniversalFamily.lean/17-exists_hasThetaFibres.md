@@ -38,6 +38,7 @@ content_hash: a56a401dd577
 
 **Depends on:**
 - [`IsGoodOver`](02-IsGoodOver.md#frag-c454b926)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`New.IsDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-031506d2) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
 - [`complexPoint`, `toIntegers`, `coordBundle`](11-ThetaClosure-and-3-more.md#frag-84c36e5d)
 - [`ThetaFamily`](../ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
@@ -48,6 +49,7 @@ content_hash: a56a401dd577
 - [`thetaRanks`](../FlatClosure.lean/02-instance-Fintype-degree-1-d-Set-J-0-N-and-2-more.md#frag-2926e1a9) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
 - [`HasPeakCharts`](04-HasPeakCharts.md#frag-b2cd7928)
 - [`exists_isCutOutAt_and_hasPeakCharts`](06-exists_isCutOutAt_and_hasPeakCharts.md#frag-6123756c)
+- [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177)
 - [`isLinearSystem_coordBundle`, `isHomogeneousCoords_complexPoint`](12-isLinearSystem_coordBundle-and-1-more.md#frag-cd703ad1)
 - [`isUnit_star_sub_and_card_of_isGoodOver`](03-isUnit_star_sub_and_card_of_isGoodOver.md#frag-6471b7fb)
 - [`Variety.exists_thetaFamily_of_points`](../FamilyFromPoints.lean/28-Variety.exists_thetaFamily_of_points.md#frag-29d0bdf5) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
@@ -57,7 +59,9 @@ content_hash: a56a401dd577
 - [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`landsIn_iff_mem`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-deb58cd8) · `src/Lib/General/Geometry/LineBundles.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`point_eq_of_isLevelIso`](20-point_eq_of_isLevelIso.md#frag-f74fb5a4)
+- [`nonempty_universalFamily`](24-nonempty_universalFamily.md#frag-176e0748)
 <!-- /frag:links -->
 
 <a id="frag-e3ac118a"></a>
@@ -80,7 +84,7 @@ lemma exists_hasThetaFibres (M : Submonoid (𝓞 E)) [IsLocalization M R] (hR_go
     (h_dense : IsDenseFamily fun i : κ ↦ C.complexPoint (j i)) :
     ∃ X : ThetaFamily D C.scheme.left C.toIntegers, C.HasThetaFibres X := by
 ```
-<sub>`frag:e3ac118a` · L336–345 · uses [`IsGoodOver`](02-IsGoodOver.md#frag-c454b926), [`New.IsDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-031506d2), [`complexPoint`](11-ThetaClosure-and-3-more.md#frag-84c36e5d), [`ThetaFamily`](../ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`toIntegers`](11-ThetaClosure-and-3-more.md#frag-a8d8ad36), [`HasThetaFibres`](16-HasThetaFibres.md#frag-f3ba05bd)</sub>
+<sub>`frag:e3ac118a` · L336–345 · uses [`IsGoodOver`](02-IsGoodOver.md#frag-c454b926), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`New.IsDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-031506d2), [`complexPoint`](11-ThetaClosure-and-3-more.md#frag-84c36e5d), [`ThetaFamily`](../ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`toIntegers`](11-ThetaClosure-and-3-more.md#frag-a8d8ad36), [`HasThetaFibres`](16-HasThetaFibres.md#frag-f3ba05bd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -140,7 +144,7 @@ TODO(agent): one line saying what this block is.
 
 end AnyParameters
 ```
-<sub>`frag:a78ee850` · L347–386 · uses [`complexPoint`](11-ThetaClosure-and-3-more.md#frag-84c36e5d), [`toIntegers`](11-ThetaClosure-and-3-more.md#frag-a8d8ad36), [`exists_arc_isGoodAt`](15-exists_arc_isGoodAt.md#frag-523f9933), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`IsCutOutAt`](../FlatClosure.lean/18-IsCutOutAt.md#frag-2f67d902), [`thetaRanks`](../FlatClosure.lean/02-instance-Fintype-degree-1-d-Set-J-0-N-and-2-more.md#frag-2926e1a9), [`coordBundle`](11-ThetaClosure-and-3-more.md#frag-98a81e32), [`HasPeakCharts`](04-HasPeakCharts.md#frag-b2cd7928) +11 more</sub>
+<sub>`frag:a78ee850` · L347–386 · uses [`complexPoint`](11-ThetaClosure-and-3-more.md#frag-84c36e5d), [`toIntegers`](11-ThetaClosure-and-3-more.md#frag-a8d8ad36), [`exists_arc_isGoodAt`](15-exists_arc_isGoodAt.md#frag-523f9933), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`IsCutOutAt`](../FlatClosure.lean/18-IsCutOutAt.md#frag-2f67d902), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`thetaRanks`](../FlatClosure.lean/02-instance-Fintype-degree-1-d-Set-J-0-N-and-2-more.md#frag-2926e1a9), [`coordBundle`](11-ThetaClosure-and-3-more.md#frag-98a81e32) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

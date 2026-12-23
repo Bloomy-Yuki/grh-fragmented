@@ -37,12 +37,16 @@ content_hash: d9c64a4d8eb4
 
 **Depends on:**
 - [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`tuplesOn`, `edgeMatrixCountBound`](31-EdgeTuple-and-9-more.md#frag-7e697bf2)
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`TwoGridPath.edges`](44-TwoGridPath.edges.md#frag-3f5690c2)
 - [`diagonalIndex_le`](../GridPaths.lean/11-mem_squares-and-1-more.md#frag-66829c74) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
 - [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9)
 - [`eq_and_le_of_mem_edges`](42-eq_and_le_of_mem_edges.md#frag-1ed29603)
 - [`card_tuplesOn_le`](38-card_tuplesOn_le.md#frag-87241a66)
+- [`card_edges_le`](43-card_edges_le.md#frag-39ad020f)
 
 **Used by:**
 - [`exists_lastPathPeriod_mem_smul_norm_le`](../LastPath.lean/35-exists_lastPathPeriod_mem_smul_norm_le.md#frag-d4816b52) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
@@ -65,7 +69,7 @@ of `Γ` and are zero elsewhere. -/
 lemma card_tuplesOn_edges_le (Γ : TwoGridPath D.m) :
     #(tuplesOn ϑ Γ.edges) ≤ edgeMatrixCountBound ϑ ^ (2 * D.m) := by
 ```
-<sub>`frag:dd41f3df` · L846–852 · uses [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`tuplesOn`](31-EdgeTuple-and-9-more.md#frag-7e697bf2), [`TwoGridPath.edges`](44-TwoGridPath.edges.md#frag-3f5690c2), [`edgeMatrixCountBound`](31-EdgeTuple-and-9-more.md#frag-45578c8d)</sub>
+<sub>`frag:dd41f3df` · L846–852 · uses [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`tuplesOn`](31-EdgeTuple-and-9-more.md#frag-7e697bf2), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`TwoGridPath.edges`](44-TwoGridPath.edges.md#frag-3f5690c2), [`edgeMatrixCountBound`](31-EdgeTuple-and-9-more.md#frag-45578c8d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +104,7 @@ TODO(agent): one line saying what this block is.
   exact (card_tuplesOn_le h_ends).trans
     (Nat.pow_le_pow_right (pow_pos Fintype.card_pos _) h_card)
 ```
-<sub>`frag:a46e3c3c` · L854–868 · uses [`TwoGridPath.edges`](44-TwoGridPath.edges.md#frag-3f5690c2), [`diagonalIndex_le`](../GridPaths.lean/11-mem_squares-and-1-more.md#frag-66829c74), [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9), [`eq_and_le_of_mem_edges`](42-eq_and_le_of_mem_edges.md#frag-1ed29603), [`card_tuplesOn_le`](38-card_tuplesOn_le.md#frag-87241a66)</sub>
+<sub>`frag:a46e3c3c` · L854–868 · uses [`TwoGridPath.edges`](44-TwoGridPath.edges.md#frag-3f5690c2), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`diagonalIndex_le`](../GridPaths.lean/11-mem_squares-and-1-more.md#frag-66829c74), [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9), [`eq_and_le_of_mem_edges`](42-eq_and_le_of_mem_edges.md#frag-1ed29603), [`card_tuplesOn_le`](38-card_tuplesOn_le.md#frag-87241a66), [`card_edges_le`](43-card_edges_le.md#frag-39ad020f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

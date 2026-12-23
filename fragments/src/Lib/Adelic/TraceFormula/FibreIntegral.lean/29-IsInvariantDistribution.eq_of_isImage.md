@@ -38,6 +38,7 @@ content_hash: fbb6dcd2301c
 
 **Depends on:**
 - [`IsInvariantDistribution`](15-IsInvariantDistribution.md#frag-4db86b89)
+- [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`IsSlice`](21-IsSlice.md#frag-be20dd50)
 - [`IsImage`](23-fibreIntegral-and-1-more.md#frag-e4e8452a)
 
@@ -67,7 +68,7 @@ lemma IsInvariantDistribution.eq_of_isImage [IsTopologicalGroup G] [T2Space G]
   have hx_conj : x = j g * ((j g)⁻¹ * x * j g) * (j g)⁻¹ := by group
   rw [Submodule.coe_sub, Pi.sub_apply, hx_conj, hf g _ hg, hf' g _ hg, sub_self]
 ```
-<sub>`frag:eaf5b794` · L460–471 · uses [`IsInvariantDistribution`](15-IsInvariantDistribution.md#frag-4db86b89), [`IsSlice`](21-IsSlice.md#frag-be20dd50), [`IsImage`](23-fibreIntegral-and-1-more.md#frag-e4e8452a)</sub>
+<sub>`frag:eaf5b794` · L460–471 · uses [`IsInvariantDistribution`](15-IsInvariantDistribution.md#frag-4db86b89), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`IsSlice`](21-IsSlice.md#frag-be20dd50), [`IsImage`](23-fibreIntegral-and-1-more.md#frag-e4e8452a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

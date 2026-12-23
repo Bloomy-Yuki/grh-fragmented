@@ -39,6 +39,7 @@ content_hash: e33d10fb8b34
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`discriminantBound`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-e39cf498) · `src/New/Spanning/RemainingTerms/Data.lean`
 - [`Shape.k`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -70,7 +71,7 @@ of `S`, `k = #κ`, `f` is the number of infinite places of `E`, and
 lemma pow_mul_discriminantBound_pow_le (S : Filling E 𝔰) [S.IsAdmissible] :
     S.b ^ numInfPlaces E * S.discriminantBound ^ (2 * 𝔰.ϱ + 4 + 2) * 2 ^ 𝔰.k ≤ S.tailScale := by
 ```
-<sub>`frag:a9d159a0` · L725–734 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`discriminantBound`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-e39cf498), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e)</sub>
+<sub>`frag:a9d159a0` · L725–734 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`discriminantBound`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-e39cf498), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +104,7 @@ TODO(agent): one line saying what this block is.
       ring
     _ ≤ S.tailScale := pow_le_tailScale (Nat.mul_le_mul_right _ h_exponent)
 ```
-<sub>`frag:66128b61` · L736–748 · uses [`discriminantBound`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-e39cf498), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`add_mul_succ_pow_three_le`](26-add_mul_succ_pow_three_le.md#frag-3eff6a5c), [`tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e), [`pow_le_tailScale`](../../Unfolding/Terms.lean/30-pow_le_tailScale.md#frag-17878be0)</sub>
+<sub>`frag:66128b61` · L736–748 · uses [`discriminantBound`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-e39cf498), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`add_mul_succ_pow_three_le`](26-add_mul_succ_pow_three_le.md#frag-3eff6a5c), [`tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e), [`pow_le_tailScale`](../../Unfolding/Terms.lean/30-pow_le_tailScale.md#frag-17878be0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

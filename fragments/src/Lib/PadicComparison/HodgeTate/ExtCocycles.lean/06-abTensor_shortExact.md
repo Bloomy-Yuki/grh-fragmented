@@ -100,7 +100,7 @@ TODO(agent): one line saying what this block is.
   · exact lTensor_exact (K.obj c) (h_exact c) (h_surj c)
   · exact lTensor_surjective (K.obj c) (h_surj c)
 ```
-<sub>`frag:707c0faf` · L175–189 · uses [`exact_of_shortComplex_exact`](../../../General/Algebra/LongExactSequences.lean/10-Comparison.bijective_iff_of_comm_sq-and-1-more.md#frag-ee26d204), [`shortExact_of_app`](../../../Cohomology/Etale/Basic.lean/59-shortExact_of_app.md#frag-881f5032), [`HasFlatValues`](../../../Cohomology/Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1)</sub>
+<sub>`frag:707c0faf` · L175–189 · uses [`exact_of_shortComplex_exact`](../../../General/Algebra/LongExactSequences.lean/10-Comparison.bijective_iff_of_comm_sq-and-1-more.md#frag-ee26d204), [`shortExact_of_app`](../../../Cohomology/Etale/Basic.lean/59-shortExact_of_app.md#frag-881f5032), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`HasFlatValues`](../../../Cohomology/Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

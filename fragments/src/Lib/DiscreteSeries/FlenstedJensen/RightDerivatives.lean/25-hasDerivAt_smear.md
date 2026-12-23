@@ -46,6 +46,7 @@ content_hash: 995db4c17e8c
 - [`isClosedEmbedding_U`](../../Haar/CayleyChart.lean/03-exists_U_coe_eq-and-2-more.md#frag-d87d840a) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
 - [`integrable_bump_inv_smul`](22-integrable_bump_inv_smul.md#frag-60b23af3)
 - [`smear_apply_eq_integral_inv_mul`](24-smear_apply_eq_integral_inv_mul.md#frag-aaa3c86f)
+- [`IsCompact.image_of_continuous`](../../../General/Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-243c521d) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
 - [`rightDeriv_smear`](26-rightDeriv_smear.md#frag-2e712676)
@@ -133,7 +134,7 @@ TODO(agent): one line saying what this block is.
     (∫ y : USign ε, (rightDeriv ε ℂ X α.val).val (y⁻¹ * γ t) • F y) t
   simpa [integral_apply h_int] using h_deriv.hasDerivAt
 ```
-<sub>`frag:5f4b229c` · L484–524 · uses [`smoothMatrixFunctions.restrictU`](04-smoothMatrixFunctions.restrictU-and-1-more.md#frag-cd31f7f8), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`norm_bump_smul_sub_le_indicator`](21-norm_bump_smul_sub_le_indicator.md#frag-cdb2f9c4), [`rightDeriv`](14-rightDeriv.md#frag-ea69a1bf), [`hasDerivAt_curve`](16-hasDerivAt_curve.md#frag-d942dc6c), [`isClosedEmbedding_U`](../../Haar/CayleyChart.lean/03-exists_U_coe_eq-and-2-more.md#frag-d87d840a), [`integrable_bump_inv_smul`](22-integrable_bump_inv_smul.md#frag-60b23af3), [`smear_apply_eq_integral_inv_mul`](24-smear_apply_eq_integral_inv_mul.md#frag-aaa3c86f)</sub>
+<sub>`frag:5f4b229c` · L484–524 · uses [`smoothMatrixFunctions.restrictU`](04-smoothMatrixFunctions.restrictU-and-1-more.md#frag-cd31f7f8), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`norm_bump_smul_sub_le_indicator`](21-norm_bump_smul_sub_le_indicator.md#frag-cdb2f9c4), [`rightDeriv`](14-rightDeriv.md#frag-ea69a1bf), [`hasDerivAt_curve`](16-hasDerivAt_curve.md#frag-d942dc6c), [`isClosedEmbedding_U`](../../Haar/CayleyChart.lean/03-exists_U_coe_eq-and-2-more.md#frag-d87d840a), [`integrable_bump_inv_smul`](22-integrable_bump_inv_smul.md#frag-60b23af3), [`smear_apply_eq_integral_inv_mul`](24-smear_apply_eq_integral_inv_mul.md#frag-aaa3c86f) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

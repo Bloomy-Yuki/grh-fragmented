@@ -40,6 +40,7 @@ content_hash: 6df7cc6f8d46
 - [`IsAcyclicOnPerfect`](../../Descent/AlmostDescent.lean/29-IsAcyclicOnPerfect.md#frag-a0b6a122) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`tensorCoeff`](../../Descent/AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-69f64407) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`IsCharted`](../../../General/Geometry/EtaleCharts.lean/58-IsCharted.md#frag-38af2cd7) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`testIncl`, `locConstCoeff`](../../../Cohomology/Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`geomPoints`](../../../Cohomology/Etale/EllAdicCohomology.lean/04-geomPoints.md#frag-40e2ced2) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
@@ -52,7 +53,6 @@ content_hash: 6df7cc6f8d46
 - [`genericTestOver`](../PeriodCoefficients.lean/17-genericTestOver-and-1-more.md#frag-825a29b7) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`algToBaseChange`](../../../Cohomology/SmoothBaseChange.lean/02-algToBaseChange.md#frag-09180cd4) · `src/Lib/Cohomology/SmoothBaseChange.lean`
 - [`InvertsPrime`, `TestOver.toTest`, `TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`asModules`, `tensorWith`, `tensorWith.mk`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`locConstAlg`](../../Descent/TestCategory.lean/25-locConstAlg-and-1-more.md#frag-e2a6d5a8) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`tmul_ext`](../../Descent/TestCategory.lean/35-tmul_ext.md#frag-bdfc6aa6) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
@@ -64,6 +64,7 @@ content_hash: 6df7cc6f8d46
 - [`hasLineFormula_locallyConstant`](../../../Cohomology/ProjectiveLine/ConstantLineFormula.lean/15-hasLineFormula_locallyConstant.md#frag-a96d34a7) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
 - [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`IsLerayHirschBasis`, `lerayHirsch`](../../../Cohomology/LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-6416372b) · `src/Lib/Cohomology/LerayHirsch.lean`
+- [`Comparison.IsBijective`](../../../Cohomology/Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`H.push_bijective_of_isIso`](../../../Cohomology/Etale/BijectiveComparisons.lean/32-H.push_bijective_of_isIso-and-1-more.md#frag-86814c06) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`TotalH.comp`](../../../Cohomology/Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
@@ -74,11 +75,16 @@ content_hash: 6df7cc6f8d46
 - [`map_homClass`](../../../Cohomology/Hodge/CupProduct.lean/18-map_of-and-1-more.md#frag-2c6df2ef) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`bijective_totalH_iff_isBijective`](../../../Cohomology/TorsionTheories.lean/17-bijective_totalH_iff_isBijective.md#frag-446270bc) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`IsCohomEquiv.of_isIso`](../../../Cohomology/Etale/Basic.lean/37-mapExactFunctor_restrictAlong_id-and-3-more.md#frag-ce7dc077) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`IsFiniteLerayHirsch`](../../Duality/LineIntegration.lean/24-IsFiniteLerayHirsch.md#frag-4dd12d51) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`tiltReprIsoGenericRepr`](07-tiltReprIsoGenericRepr.md#frag-3ff5866f)
 - [`oFlatLocConstOfSelfIso`](08-oFlatLocConstOfSelfIso.md#frag-80ed2a21)
 - [`hasFlatBaseChange_freeAb_reprBy`](../../../General/Algebra/CohomologyBaseChange.lean/10-hasFlatBaseChange_freeAb_reprBy.md#frag-3e24a0b8) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
 - [`sectionEquiv`](../../../Cohomology/Hodge/CupProduct.lean/25-sectionEquiv.md#frag-9640fa5c) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`bijective_const_of_isDomain`](../../../Cohomology/Etale/FilteredLimits.lean/08-bijective_const_of_isDomain.md#frag-f5027527) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`IsCohomEquiv.bijective_pullbackAlong`](../../../Cohomology/Hodge/CupProduct.lean/26-IsCohomEquiv.bijective_pullbackAlong.md#frag-296dad98) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`ComparedTheory.mem_of_isClosedClass_of_isCharting`](../../../Cohomology/SmoothBaseChange.lean/04-ComparedTheory.mem_of_isClosedClass_of_isCharting.md#frag-6a6e66e1) · `src/Lib/Cohomology/SmoothBaseChange.lean`
+- [`isClosedClass_isFiniteLerayHirsch`](../../Duality/LineIntegration.lean/25-isClosedClass_isFiniteLerayHirsch.md#frag-41ba38de) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`ComparedTheory.isFiniteLerayHirsch_freeAb_iff_relFreeAb`](04-ComparedTheory.isFiniteLerayHirsch_freeAb_iff_relFreeAb.md#frag-a83d7f14)
 - [`hasFlatBaseChange_geomPoints`](06-hasFlatBaseChange_geomPoints.md#frag-b615482c)
 - [`isBijective_algToBaseChange`](../../../Cohomology/SmoothBaseChange.lean/03-isBijective_algToBaseChange.md#frag-37a8498e) · `src/Lib/Cohomology/SmoothBaseChange.lean`
 - [`hasFlatBaseChange_algPointsOf`](05-hasFlatBaseChange_algPointsOf.md#frag-7667b4f6)
@@ -126,7 +132,7 @@ lemma finite_and_primitive_comparison [IsAlgClosed Ω]
             whiskerLeft (genericTestOver Ω) (whiskerLeft _ (algToBaseChange Ω Y))))
         (tensorCoeff M) := by
 ```
-<sub>`frag:29b3fccd` · L231–256 · uses [`IsAcyclicOnPerfect`](../../Descent/AlmostDescent.lean/29-IsAcyclicOnPerfect.md#frag-a0b6a122), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`tensorCoeff`](../../Descent/AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-69f64407), [`IsCharted`](../../../General/Geometry/EtaleCharts.lean/58-IsCharted.md#frag-38af2cd7), [`testIncl`](../../../Cohomology/Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`geomPoints`](../../../Cohomology/Etale/EllAdicCohomology.lean/04-geomPoints.md#frag-40e2ced2), [`HasFlatBaseChange`](../../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-d72eab46), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) +8 more</sub>
+<sub>`frag:29b3fccd` · L231–256 · uses [`IsAcyclicOnPerfect`](../../Descent/AlmostDescent.lean/29-IsAcyclicOnPerfect.md#frag-a0b6a122), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`tensorCoeff`](../../Descent/AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-69f64407), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`IsCharted`](../../../General/Geometry/EtaleCharts.lean/58-IsCharted.md#frag-38af2cd7), [`testIncl`](../../../Cohomology/Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`geomPoints`](../../../Cohomology/Etale/EllAdicCohomology.lean/04-geomPoints.md#frag-40e2ced2), [`HasFlatBaseChange`](../../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-d72eab46) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -226,7 +232,7 @@ TODO(agent): one line saying what this block is.
       .of_surjective _ ((sectionEquiv ..).surjective.comp
         (bijective_const_of_isDomain (B := .of Ω)).2)⟩
 ```
-<sub>`frag:27fb3d60` · L258–337 · uses [`InvertsPrime`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`asModules`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da), [`TestOver.toTest`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-f5ad5b22), [`testIncl`](../../../Cohomology/Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`locConstAlg`](../../Descent/TestCategory.lean/25-locConstAlg-and-1-more.md#frag-e2a6d5a8), [`tensorWith`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`oFlatLocConst`](../PeriodCoefficients.lean/19-oFlatLocConst-and-1-more.md#frag-6a4f2be3) +38 more</sub>
+<sub>`frag:27fb3d60` · L258–337 · uses [`InvertsPrime`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`asModules`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da), [`TestOver.toTest`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-f5ad5b22), [`testIncl`](../../../Cohomology/Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`locConstAlg`](../../Descent/TestCategory.lean/25-locConstAlg-and-1-more.md#frag-e2a6d5a8), [`tensorWith`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`oFlatLocConst`](../PeriodCoefficients.lean/19-oFlatLocConst-and-1-more.md#frag-6a4f2be3) +41 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -264,7 +270,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Variety
 ```
-<sub>`frag:8df1491d` · L339–356 · uses [`IsCharted`](../../../General/Geometry/EtaleCharts.lean/58-IsCharted.md#frag-38af2cd7), [`hasFlatBaseChange_geomPoints`](06-hasFlatBaseChange_geomPoints.md#frag-b615482c), [`isBijective_algToBaseChange`](../../../Cohomology/SmoothBaseChange.lean/03-isBijective_algToBaseChange.md#frag-37a8498e), [`hasFlatBaseChange_algPointsOf`](05-hasFlatBaseChange_algPointsOf.md#frag-7667b4f6), [`isoOfAppBijective`](../../../Cohomology/Etale/Basic.lean/12-isoOfAppBijective.md#frag-ef11624b), [`toGenericPoints`](03-toGenericPoints.md#frag-a6f624b9), [`freeAb.hom_ext`](../../../Cohomology/Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e)</sub>
+<sub>`frag:8df1491d` · L339–356 · uses [`ComparedTheory.mem_of_isClosedClass_of_isCharting`](../../../Cohomology/SmoothBaseChange.lean/04-ComparedTheory.mem_of_isClosedClass_of_isCharting.md#frag-6a6e66e1), [`isClosedClass_isFiniteLerayHirsch`](../../Duality/LineIntegration.lean/25-isClosedClass_isFiniteLerayHirsch.md#frag-41ba38de), [`ComparedTheory.isFiniteLerayHirsch_freeAb_iff_relFreeAb`](04-ComparedTheory.isFiniteLerayHirsch_freeAb_iff_relFreeAb.md#frag-a83d7f14), [`IsCharted`](../../../General/Geometry/EtaleCharts.lean/58-IsCharted.md#frag-38af2cd7), [`hasFlatBaseChange_geomPoints`](06-hasFlatBaseChange_geomPoints.md#frag-b615482c), [`isBijective_algToBaseChange`](../../../Cohomology/SmoothBaseChange.lean/03-isBijective_algToBaseChange.md#frag-37a8498e), [`hasFlatBaseChange_algPointsOf`](05-hasFlatBaseChange_algPointsOf.md#frag-7667b4f6), [`isoOfAppBijective`](../../../Cohomology/Etale/Basic.lean/12-isoOfAppBijective.md#frag-ef11624b) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

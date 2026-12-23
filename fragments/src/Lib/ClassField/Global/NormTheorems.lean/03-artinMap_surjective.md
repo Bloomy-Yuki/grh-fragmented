@@ -54,6 +54,7 @@ content_hash: b6d7780f6471
 - [`hasPrimeDensity_const`](../../HeckeL/EulerProduct.lean/20-hasPrimeDensity_const.md#frag-54fe3e4f) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`hasPrimeDensity_card_degree_one`](../../HeckeL/EulerProduct.lean/22-hasPrimeDensity_card_degree_one.md#frag-afff7a94) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`finrank_fixedFieldOf`](../../Places/ProfiniteGalois.lean/14-fixedFieldOf_fixingSubgroup-and-3-more.md#frag-51dd5ddf) · `src/Lib/ClassField/Places/ProfiniteGalois.lean`
+- [`HasPrimeDensity.re_le_re`](../../HeckeL/EulerProduct.lean/19-HasPrimeDensity.re_le_re.md#frag-8c91f493) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 
 **Used by:**
 - [`IsFromU1.apply_idOrConjInv`](../CMSplittingCharacters.lean/38-IsFromU1.apply_idOrConjInv.md#frag-f70a4e95) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
@@ -143,7 +144,7 @@ TODO(agent): one line saying what this block is.
   have h_le : finrank K F ≤ 1 := by simpa using h_re_le
   exact (finrank_fixedFieldOf U).symm.trans (h_le.antisymm finrank_pos)
 ```
-<sub>`frag:e091d257` · L71–108 · uses [`mem_of_forall_abelianLift`](../../../General/Groups/ProfiniteCharacters.lean/23-mem_of_forall_abelianLift.md#frag-e2958dad), [`isClosed_range_artinMap`](02-isClosed_range_artinMap.md#frag-c990133e), [`QZChar.ker`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`abelianLift_mk`](../../../General/Groups/ProfiniteCharacters.lean/17-abelianLift_mk-and-2-more.md#frag-f40847b9), [`QZChar.toHom_apply`](../../GaloisCohomology/ContinuousCocycles.lean/17-QZChar.toHom_apply-and-2-more.md#frag-07bf4844), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +11 more</sub>
+<sub>`frag:e091d257` · L71–108 · uses [`mem_of_forall_abelianLift`](../../../General/Groups/ProfiniteCharacters.lean/23-mem_of_forall_abelianLift.md#frag-e2958dad), [`isClosed_range_artinMap`](02-isClosed_range_artinMap.md#frag-c990133e), [`QZChar.ker`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`abelianLift_mk`](../../../General/Groups/ProfiniteCharacters.lean/17-abelianLift_mk-and-2-more.md#frag-f40847b9), [`QZChar.toHom_apply`](../../GaloisCohomology/ContinuousCocycles.lean/17-QZChar.toHom_apply-and-2-more.md#frag-07bf4844), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

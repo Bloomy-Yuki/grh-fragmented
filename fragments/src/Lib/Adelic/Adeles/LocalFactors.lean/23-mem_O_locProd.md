@@ -37,6 +37,7 @@ content_hash: ff9792a613b9
 
 **Depends on:**
 - [`LocProd`](21-HasIntegralConductor-and-1-more.md#frag-94693fcb)
+- [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`SemilocalField`](17-SemilocalField.md#frag-53353504)
 
 **Used by:**
@@ -74,7 +75,7 @@ end New
 
 end
 ```
-<sub>`frag:df9b73f1` · L499–505 · uses [`LocProd`](21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`SemilocalField`](17-SemilocalField.md#frag-53353504)</sub>
+<sub>`frag:df9b73f1` · L499–505 · uses [`LocProd`](21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`SemilocalField`](17-SemilocalField.md#frag-53353504)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

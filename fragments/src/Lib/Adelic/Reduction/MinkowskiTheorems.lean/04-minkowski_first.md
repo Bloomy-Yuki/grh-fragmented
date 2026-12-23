@@ -37,8 +37,8 @@ content_hash: d4f9f4daa32c
 
 **Depends on:**
 - [`ideleAbs`](../../Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
+- [`𝔸`, `toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
-- [`toAdele`, `𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`lintegral_encard_rat_points`](02-lintegral_encard_rat_points.md#frag-a1d382e3)
 - [`isOpen_Ô`](../../Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-306540e6) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -70,7 +70,7 @@ lemma minkowski_first :
       ENNReal.ofReal (((2 * rootDiscr E) ^ Core.numInfPlaces E) ^ card n) *
         {ξ : n → E | ∀ i : n, (y⁻¹.val *ᵥ toAdele ∘ ξ) i ∈ ball 0 1 ×ˢ Ô E}.encard := by
 ```
-<sub>`frag:aed7e81e` · L103–112 · uses [`ideleAbs`](../../Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`Ô`](../../Adeles/Basic.lean/12-O.md#frag-dfbdf214)</sub>
+<sub>`frag:aed7e81e` · L103–112 · uses [`ideleAbs`](../../Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`Ô`](../../Adeles/Basic.lean/12-O.md#frag-dfbdf214)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

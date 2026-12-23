@@ -54,12 +54,13 @@ content_hash: 1f41c5c42163
 - [`stdSpace`](../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`isOfFinOrder_level_char`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/34-isOfFinOrder_level_char.md#frag-60edef7d) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`levelSpace_smoothFormRep_apply`](../../../Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean/02-levelSpace_smoothFormRep_apply.md#frag-8cf4e512) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
-- [`weylGauge`](../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`weylGauge`, `Space.weightRep`](../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`weylGauge_smul`, `weylGauge_le_one_iff`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/06-weylGauge_smul-and-2-more.md#frag-9292e17d) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`weylGauge_mul_of_mem_integralAbove`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/05-weylGauge_mul_of_mem_integralAbove.md#frag-109b6a1d) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`stdLevel_le_localLevel`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/09-stdLevel_le_localLevel.md#frag-0e5e2479) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`levelOf_le_stdLevel`](../../../Lib/Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-5ee67208) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`weylGauge_embFin`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/04-weylGauge_embFin.md#frag-9e173089) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`Γf`](../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`IsComparisonOperator.norm_padic_det_liftCompression_le`](26-IsComparisonOperator.norm_padic_det_liftCompression_le.md#frag-ce1d2dde)
@@ -138,7 +139,7 @@ TODO(agent): one line saying what this block is.
       _ ≤ 1 := (weylGauge_le_one_iff _ (hs_int q)).2 h_bound
   · simpa [h_smul, hx_ne] using (weylGauge_le_one_iff _ (hs_int x.1)).1 (hα (s x.1)) x.2
 ```
-<sub>`frag:9b7cf8af` · L141–174 · uses [`Gf`](../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`levelOf`](../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`descentResidueLevel`](../../UpperBound/Objects/AuxiliaryPair.lean/05-descentResidueLevel.md#frag-f1337d75), [`exists_reps_integralAbove`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/12-exists_reps_integralAbove.md#frag-3d4388cb), [`StdClasses`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`WeylIndex`](../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`columnCount`](../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`levelSpace_ext_doubleCosets`](../../../Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean/03-levelSpace_ext_doubleCosets.md#frag-7eda67fb) +13 more</sub>
+<sub>`frag:9b7cf8af` · L141–174 · uses [`Gf`](../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`levelOf`](../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`descentResidueLevel`](../../UpperBound/Objects/AuxiliaryPair.lean/05-descentResidueLevel.md#frag-f1337d75), [`exists_reps_integralAbove`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/12-exists_reps_integralAbove.md#frag-3d4388cb), [`StdClasses`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`WeylIndex`](../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`columnCount`](../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`levelSpace_ext_doubleCosets`](../../../Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean/03-levelSpace_ext_doubleCosets.md#frag-7eda67fb) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

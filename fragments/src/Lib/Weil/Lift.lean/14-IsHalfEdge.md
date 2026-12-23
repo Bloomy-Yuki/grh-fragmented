@@ -39,6 +39,7 @@ content_hash: f976fa2b2b13
 - [`IsCuspKernel`](../../Adelic/AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`GInf`, `G`, `HasLevel`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`fockInner`, `fockSpace`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46) · `src/Lib/Weil/Fock/Basic.lean`
+- [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`](../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`ThetaKernel`](../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
@@ -47,7 +48,6 @@ content_hash: f976fa2b2b13
 - [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.lift`](../DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`integrated`](../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`polyVector`](../Fock/Basic.lean/26-polyVector.md#frag-5dc10160) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realConv`](../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 
@@ -90,7 +90,7 @@ structure IsHalfEdge : Prop where
       {y : G E s → ℂ} {f : 𝒮 V} (Θ : ThetaKernel (𝒮 V) S T), Θ.HasRealPart Ω → S.IsForm e y →
       S.lift Θ (V.integrated v f) y = realConv α (S.lift Θ (V.integrated Φ f) y)
 ```
-<sub>`frag:787a78a3` · L369–391 · uses [`IsCuspKernel`](../../Adelic/AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`fockInner`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝒮`](../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`ThetaKernel`](../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`ThetaKernel.HasRealPart`](13-ThetaKernel.HasRealPart.md#frag-e9e951cf) +9 more</sub>
+<sub>`frag:787a78a3` · L369–391 · uses [`IsCuspKernel`](../../Adelic/AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`fockInner`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46), [`fockSpace`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝒮`](../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

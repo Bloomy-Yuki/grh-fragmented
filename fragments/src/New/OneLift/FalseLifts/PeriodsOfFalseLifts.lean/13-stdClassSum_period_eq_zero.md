@@ -37,6 +37,7 @@ content_hash: 751f5942e603
 
 **Depends on:**
 - [`FitsParams`](../../../UpperBound/Objects/AuxiliaryPair.lean/38-FitsParams.md#frag-021606db) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`HyperplaneSumsAnnihilate`](../BottomOfTower.lean/73-blockAction-and-1-more.md#frag-f4e45f6d) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`normalizedDescent`](../../../UpperBound/Objects/AuxiliaryPair.lean/21-normalizedDescent.md#frag-a4acd2ba) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
@@ -125,7 +126,7 @@ lemma stdClassSum_period_eq_zero (hO_fits : O.FitsParams l₀)
         (stdLevel.reduceAt (O.placeAt (inl i)) ⟨_, h_mem⟩).val * Y i = Y i) :
     stdClassSum K f = 0 := by
 ```
-<sub>`frag:ffd45bbb` · L623–664 · uses [`FitsParams`](../../../UpperBound/Objects/AuxiliaryPair.lean/38-FitsParams.md#frag-021606db), [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`HyperplaneSumsAnnihilate`](../BottomOfTower.lean/73-blockAction-and-1-more.md#frag-f4e45f6d), [`normalizedDescent`](../../../UpperBound/Objects/AuxiliaryPair.lean/21-normalizedDescent.md#frag-a4acd2ba), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`heckePolyOnForms`](../../../UpperBound/Objects/AuxiliaryPair.lean/22-heckePolyOnForms.md#frag-ab5ce5ac), [`liftHeckeRoot`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-0729d9a6), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) +22 more</sub>
+<sub>`frag:ffd45bbb` · L623–664 · uses [`FitsParams`](../../../UpperBound/Objects/AuxiliaryPair.lean/38-FitsParams.md#frag-021606db), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`HyperplaneSumsAnnihilate`](../BottomOfTower.lean/73-blockAction-and-1-more.md#frag-f4e45f6d), [`normalizedDescent`](../../../UpperBound/Objects/AuxiliaryPair.lean/21-normalizedDescent.md#frag-a4acd2ba), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`heckePolyOnForms`](../../../UpperBound/Objects/AuxiliaryPair.lean/22-heckePolyOnForms.md#frag-ab5ce5ac), [`liftHeckeRoot`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-0729d9a6) +23 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -168,7 +169,7 @@ TODO(agent): one line saying what this block is.
   exact stdClassSum_gramForm_kernelVector_eq_zero hO_fits h_twist h_reflect hθ h_hecke h_rank
     ε C hC b h𝔪 g h₁ h_supp hΨ hΞ
 ```
-<sub>`frag:db9e39b2` · L666–688 · uses [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`pointLift`](../../TestedForms.lean/08-pointLift.md#frag-9b570b21), [`isPointLift_pointLift`](../../TestedForms.lean/09-isPointLift_pointLift.md#frag-bc39ccaf), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`gramForm`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`kernelVector`](../../ComparisonOperator/GluedLattices.lean/14-kernelVector-and-1-more.md#frag-ecedec0a), [`U.block`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-5aa2980e), [`inner_pointForm`](../../TestedForms.lean/11-inner_pointForm.md#frag-519177c9) +10 more</sub>
+<sub>`frag:db9e39b2` · L666–688 · uses [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`pointLift`](../../TestedForms.lean/08-pointLift.md#frag-9b570b21), [`isPointLift_pointLift`](../../TestedForms.lean/09-isPointLift_pointLift.md#frag-bc39ccaf), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`gramForm`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`kernelVector`](../../ComparisonOperator/GluedLattices.lean/14-kernelVector-and-1-more.md#frag-ecedec0a), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`U.block`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-5aa2980e) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

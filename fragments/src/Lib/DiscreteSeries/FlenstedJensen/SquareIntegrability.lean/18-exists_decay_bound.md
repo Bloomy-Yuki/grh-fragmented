@@ -38,6 +38,7 @@ content_hash: 5de0d62cd22c
 
 **Depends on:**
 - [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HCParam.DsModule`](12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f)
 - [`gapThreshold`](../Defs.lean/04-weightMinors-and-9-more.md#frag-5c71ec21) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -74,7 +75,7 @@ theorem exists_decay_bound (hg : l.HasLargeGap A) (f : l.DsModule) (c : ℕ)
     (hc : c ≤ gapThreshold n A) :
     ∃ K : ℝ, ∀ g : USign ε, ‖f.1.1 g‖ ≤ K * (2 / ‖(g : Matrix n n ℂ)‖) ^ c := by
 ```
-<sub>`frag:32da72a4` · L518–528 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam.DsModule`](12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f), [`gapThreshold`](../Defs.lean/04-weightMinors-and-9-more.md#frag-5c71ec21), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717)</sub>
+<sub>`frag:32da72a4` · L518–528 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HCParam.DsModule`](12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f), [`gapThreshold`](../Defs.lean/04-weightMinors-and-9-more.md#frag-5c71ec21), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

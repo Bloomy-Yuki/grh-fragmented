@@ -37,6 +37,8 @@ content_hash: 589f2e121c65
 
 **Depends on:**
 - [`Φ`, `k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610) · `src/New/UpperBound/Objects/Weights.lean`
 - [`offWeight`, `halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-07dedb3b) · `src/New/Reduction/Data/AdmissibleData.lean`
 
@@ -64,7 +66,7 @@ columns of height `1` for the first row (`i = 0`), the weight `κ(τ) = D.weight
 def rowMainLength (τ : D.Φ) (i : ℕ) : ℕ :=
   if i = 0 then D.columnCount τ 1 else if i < D.k then D.weight τ else 0
 ```
-<sub>`frag:c8ae236c` · L185–191 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a)</sub>
+<sub>`frag:c8ae236c` · L185–191 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +91,7 @@ TODO(agent): one line saying what this block is.
 def rowSlack (i : ℕ) : ℕ :=
   (if i = 0 then D.natB + D.offWeight else 0) + D.halfGap ^ 2
 ```
-<sub>`frag:176a1af0` · L194–198 · uses [`offWeight`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-07dedb3b), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25)</sub>
+<sub>`frag:176a1af0` · L194–198 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`offWeight`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-07dedb3b), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

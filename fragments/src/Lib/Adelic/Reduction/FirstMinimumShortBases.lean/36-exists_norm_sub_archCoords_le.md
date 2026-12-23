@@ -37,6 +37,7 @@ content_hash: 4cf7096b8117
 
 **Depends on:**
 - [`baseLattice`](../../Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`archCoords`, `firstMinimum`](08-archCoords-and-4-more.md#frag-7ff2699d)
 - [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 - [`firstMinimum_le_norm_of_inner_int`](35-firstMinimum_le_norm_of_inner_int.md#frag-1ceb25a8)
@@ -44,6 +45,7 @@ content_hash: 4cf7096b8117
 - [`firstMinimum_pos`](32-firstMinimum_pos.md#frag-19eb576d)
 
 **Used by:**
+- [`New.exists_principal_near_of_mem_differentIdeal`](../../Adeles/SemilocalProducts.lean/02-New.exists_principal_near_of_mem_differentIdeal.md#frag-82146b40) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 - [`exists_short_basis`](40-exists_short_basis.md#frag-7bfdf037)
 <!-- /frag:links -->
 
@@ -66,7 +68,7 @@ lemma exists_norm_sub_archCoords_le {d : 𝓞 E} (hd : d ≠ 0) (h_diff : d ∈ 
     ∃ a ∈ V.baseLattice, ‖u - V.archCoords ((2 / d.val) • a)‖ ≤
       (2 * (Core.numInfPlaces E * Fintype.card n)) ^ 2 / V.firstMinimum := by
 ```
-<sub>`frag:ad077ccf` · L846–854 · uses [`baseLattice`](../../Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282), [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d), [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`firstMinimum`](08-archCoords-and-4-more.md#frag-1192dd31)</sub>
+<sub>`frag:ad077ccf` · L846–854 · uses [`baseLattice`](../../Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d), [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`firstMinimum`](08-archCoords-and-4-more.md#frag-1192dd31)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ TODO(agent): one line saying what this block is.
   simpa [Λ, ← mem_toAddSubgroup, finrank_real_of_complex] using
     weak_transference_covering_radius Λ V.firstMinimum_pos h_dual u
 ```
-<sub>`frag:f510d3f6` · L856–868 · uses [`baseLattice`](../../Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282), [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d), [`firstMinimum`](08-archCoords-and-4-more.md#frag-1192dd31), [`firstMinimum_le_norm_of_inner_int`](35-firstMinimum_le_norm_of_inner_int.md#frag-1ceb25a8), [`weak_transference_covering_radius`](05-weak_transference_covering_radius.md#frag-62a088d2), [`firstMinimum_pos`](32-firstMinimum_pos.md#frag-19eb576d)</sub>
+<sub>`frag:f510d3f6` · L856–868 · uses [`baseLattice`](../../Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d), [`firstMinimum`](08-archCoords-and-4-more.md#frag-1192dd31), [`firstMinimum_le_norm_of_inner_int`](35-firstMinimum_le_norm_of_inner_int.md#frag-1ceb25a8), [`weak_transference_covering_radius`](05-weak_transference_covering_radius.md#frag-62a088d2), [`firstMinimum_pos`](32-firstMinimum_pos.md#frag-19eb576d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

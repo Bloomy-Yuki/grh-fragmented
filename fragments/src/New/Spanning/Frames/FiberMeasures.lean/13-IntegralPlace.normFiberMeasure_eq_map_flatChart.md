@@ -38,6 +38,7 @@ content_hash: 5622c85f84f5
 
 **Depends on:**
 - [`planeSumGram`](../../../../Lib/General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4) · `src/Lib/General/Measure/QuadricDisintegration.lean`
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`flatChart`, `quadricMeasure`](../../../../Lib/General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-d639825c) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`IntegralPlace.normFiberMeasure_eq_map`](12-IntegralPlace.normFiberMeasure_eq_map.md#frag-e3379791)
 
@@ -70,7 +71,7 @@ lemma IntegralPlace.normFiberMeasure_eq_map_flatChart (h_rank : 2 ≤ card κ)
   rw [P.normFiberMeasure_eq_map h_rank hB, quadricMeasure, Measure.map_map hB_meas h_chart_meas]
   rfl
 ```
-<sub>`frag:aac3cba5` · L269–282 · uses [`planeSumGram`](../../../../Lib/General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4), [`flatChart`](../../../../Lib/General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-d639825c), [`IntegralPlace.normFiberMeasure_eq_map`](12-IntegralPlace.normFiberMeasure_eq_map.md#frag-e3379791), [`quadricMeasure`](../../../../Lib/General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-145da81f)</sub>
+<sub>`frag:aac3cba5` · L269–282 · uses [`planeSumGram`](../../../../Lib/General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`flatChart`](../../../../Lib/General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-d639825c), [`IntegralPlace.normFiberMeasure_eq_map`](12-IntegralPlace.normFiberMeasure_eq_map.md#frag-e3379791), [`quadricMeasure`](../../../../Lib/General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-145da81f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

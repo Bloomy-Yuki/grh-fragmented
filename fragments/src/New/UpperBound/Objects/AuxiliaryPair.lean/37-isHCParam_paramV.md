@@ -49,11 +49,14 @@ content_hash: 6da31b1f65e0
 - [`DescentPair.inner_thetaLift`](../../../Determinant/Norms/AdjointThetaLift.lean/12-DescentPair.inner_thetaLift.md#frag-3b03af88) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`DescentPair.isForm_normalizedDescent`](../../../Determinant/Norms/AdjointThetaLift.lean/13-DescentPair.isForm_normalizedDescent.md#frag-2750cd5d) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`DescentPair.thetaLift_eq_integral`](../../../Determinant/Norms/AdjointThetaLift.lean/16-DescentPair.thetaLift_eq_integral.md#frag-6402cd93) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`exists_hasSum_rallisTerm_inner_singleLift`](../../../Determinant/Norms/AdjointThetaLift.lean/45-exists_hasSum_rallisTerm_inner_singleLift.md#frag-a06304be) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`lift_polyVector_blockDatum_eq_zero`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/02-lift_polyVector_blockDatum_eq_zero.md#frag-492bcfa9) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`descentsVanish_hyperbolicSum`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/03-descentsVanish_hyperbolicSum.md#frag-dd7500fb) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`LValueData.inner_thetaLift_constForm_self`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/22-LValueData.inner_thetaLift_constForm_self.md#frag-a838e3ce) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`decreasingPosition_paramV`](46-decreasingPosition_paramV.md#frag-8a3374ee)
 - [`FitsParams.isJointHighest_productOfMinors`](48-FitsParams.isJointHighest_productOfMinors.md#frag-aa738415)
 - [`normalizedDescent_eq_smul_star_lift_swap`](55-normalizedDescent_eq_smul_star_lift_swap.md#frag-8c8b5b15)
+- [`isParam_paramV`](../Rows.lean/41-isParam_paramV.md#frag-3f9b03df) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
 <a id="frag-200955cd"></a>

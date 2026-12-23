@@ -37,6 +37,7 @@ content_hash: c6b858414eaf
 **Source:** [`src/New/Congruences/Lifting/CupOrthogonalityBounds.lean` L494–516](../../../../../../src/New/Congruences/Lifting/CupOrthogonalityBounds.lean#L494-L516) · **File overview:** [CupOrthogonalityBounds.lean](README.md)
 
 **Depends on:**
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`TameChart`](../TameCharts.lean/02-TameChart.md#frag-8aaf4750) · `src/New/Congruences/Lifting/TameCharts.lean`
 - [`IsWeilPair`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
@@ -47,6 +48,8 @@ content_hash: c6b858414eaf
 - [`IsAdmissible`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-8a04798e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`isAdmissible_comp_iff`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/39-IsCrystalline.isPotentiallyCrystalline-and-2-more.md#frag-e6379872) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`OverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`IsAdmissible.mono`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/37-IsAdmissible.mono.md#frag-bc465471) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia_fixes`](../../../../Lib/PadicHodge/Crystalline/Regularity.lean/28-New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia.md#frag-04b99024) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 
 **Used by:**
 - [`hasCupExponent_of_isTameType`](23-hasCupExponent_of_isTameType.md#frag-8ce50565)
@@ -74,7 +77,7 @@ lemma TameChart.inClass_of_pow_sub_one [TopologicalSpace Γ]
     {K : Γ → O[X] → Prop} (hK : ∀ s : Γ, IsWeilPair (toGp s) 0 → K s (X ^ d.e - 1))
     (Y : GalLattice O Γ) (hY : InClass F K U Y) : InClass (map d.subgroup.subtype ⊤) ⊥ U Y := by
 ```
-<sub>`frag:66e8dea8` · L494–505 · uses [`TameChart`](../TameCharts.lean/02-TameChart.md#frag-8aaf4750), [`IsWeilPair`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6), [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f)</sub>
+<sub>`frag:66e8dea8` · L494–505 · uses [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`TameChart`](../TameCharts.lean/02-TameChart.md#frag-8aaf4750), [`IsWeilPair`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6), [`InClass`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +107,7 @@ TODO(agent): one line saying what this block is.
         h_inertia)
   exact ⟨h_adm.mono (sup_le d.nearOne_le le_rfl), hY.mem_of_jump_ne_zero, fun _ _ ↦ False.elim⟩
 ```
-<sub>`frag:96198a13` · L507–516 · uses [`IsWeilPair`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`linearFrob`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-070596fe), [`TameChart.linearFrob_eq_one`](19-TameChart.linearFrob_eq_one.md#frag-fff1569a), [`InClass.isPotentiallyCrystalline`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/04-InClass.isAdmissible-and-3-more.md#frag-cec5b7a4), [`InClass.isKilledBy_of_isWeilPair`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/04-InClass.isAdmissible-and-3-more.md#frag-7f7b6699), [`IsAdmissible`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-8a04798e), [`isAdmissible_comp_iff`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/39-IsCrystalline.isPotentiallyCrystalline-and-2-more.md#frag-e6379872), [`OverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) +1 more</sub>
+<sub>`frag:96198a13` · L507–516 · uses [`IsWeilPair`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`linearFrob`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-070596fe), [`TameChart.linearFrob_eq_one`](19-TameChart.linearFrob_eq_one.md#frag-fff1569a), [`InClass.isPotentiallyCrystalline`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/04-InClass.isAdmissible-and-3-more.md#frag-cec5b7a4), [`InClass.isKilledBy_of_isWeilPair`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/04-InClass.isAdmissible-and-3-more.md#frag-7f7b6699), [`IsAdmissible`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-8a04798e), [`isAdmissible_comp_iff`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/39-IsCrystalline.isPotentiallyCrystalline-and-2-more.md#frag-e6379872), [`OverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

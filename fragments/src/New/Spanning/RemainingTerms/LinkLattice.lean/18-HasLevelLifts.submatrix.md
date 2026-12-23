@@ -37,8 +37,14 @@ content_hash: a0460c95d7a4
 
 **Depends on:**
 - [`HasLevelLifts`](15-HasLevelLifts.md#frag-d0af6b27)
+- [`Classes`, `G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`HasLevelLifts.exists_orthogonal_split`](../Cut.lean/05-HasLevelLifts.exists_orthogonal_split.md#frag-06e74d76) · `src/New/Spanning/RemainingTerms/Cut.lean`
 <!-- /frag:links -->
 
 <a id="frag-868bbe6c"></a>
@@ -62,7 +68,7 @@ lemma HasLevelLifts.submatrix (h_lift : HasLevelLifts c γ m) (e : σ → τ) :
 
 end LevelLifts
 ```
-<sub>`frag:868bbe6c` · L564–574 · uses [`HasLevelLifts`](15-HasLevelLifts.md#frag-d0af6b27)</sub>
+<sub>`frag:868bbe6c` · L564–574 · uses [`HasLevelLifts`](15-HasLevelLifts.md#frag-d0af6b27), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

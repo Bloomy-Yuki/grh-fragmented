@@ -37,9 +37,11 @@ content_hash: 013c9c61a316
 
 **Depends on:**
 - [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdKernel`](../Defs.lean/15-stdKernel.md#frag-60274b55) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`renameRowsCols`](04-modKernelStdSpace-and-2-more.md#frag-8564cd82)
 - [`G.sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`stdChar_sum`](../Defs.lean/09-stdChar_sum-and-1-more.md#frag-91a3dfaa) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -68,7 +70,7 @@ lemma stdKernel_sum_left (Ψ : Matrix n' n 𝔪.ResidueRing → ℂ) (Ψ' : Matr
       stdKernel S T 𝔪 Ψ P g h * stdKernel V T 𝔪 Ψ' P' g' h := by
   rw [stdKernel, stdChar_sum, modKernel_sum_left]
 ```
-<sub>`frag:0969dd83` · L349–358 · uses [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`stdKernel`](../Defs.lean/15-stdKernel.md#frag-60274b55), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`renameRowsCols`](04-modKernelStdSpace-and-2-more.md#frag-8564cd82), [`G.sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5), [`stdChar_sum`](../Defs.lean/09-stdChar_sum-and-1-more.md#frag-91a3dfaa), [`modKernel_sum_left`](16-modKernel_sum_left.md#frag-8b5c1103)</sub>
+<sub>`frag:0969dd83` · L349–358 · uses [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`stdKernel`](../Defs.lean/15-stdKernel.md#frag-60274b55), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`renameRowsCols`](04-modKernelStdSpace-and-2-more.md#frag-8564cd82), [`G.sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

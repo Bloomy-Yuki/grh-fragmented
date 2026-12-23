@@ -39,6 +39,7 @@ content_hash: 05f425c97442
 - [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
 
 **Used by:**
+- [`heisenbergRep`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c58946d9) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`isContPeriodic`](../AdelicRepresentation.lean/29-isContPeriodic.md#frag-1874c4e6) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`quotMean_eq_mul_modelInner`](../AdelicRepresentation.lean/30-quotMean_eq_mul_modelInner.md#frag-1cf63a4e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`hasSum_modelInner`](../AdelicRepresentation.lean/31-hasSum_modelInner.md#frag-c3d34f91) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -46,10 +47,13 @@ content_hash: 05f425c97442
 - [`exists_isThetaFunctional`](../AdelicRepresentation.lean/35-exists_isThetaFunctional.md#frag-0443393e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`exists_isThetaFunctional_signedSpace`](../AdelicRepresentation.lean/40-exists_isThetaFunctional_signedSpace.md#frag-c62b714d) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`norm_apply_le`](../AdelicRepresentation.lean/50-theta_rho-and-1-more.md#frag-be5a5ce6) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [commands](06-beta_ne_zero-and-7-more.md#frag-e6519867)
+- [commands, `Rep.rho_zero_apply`](06-beta_ne_zero-and-7-more.md#frag-e6519867)
 - [`moveBy`](09-moveBy.md#frag-0216a8d2)
+- [`moveBy_one`](10-moveBy_one-and-1-more.md#frag-de511718)
 - [`heisenbergRep`](18-heisenbergRep.md#frag-d04fe2e9)
 - [`Rep.integrated`](30-Rep.integrated.md#frag-c69c7eb2)
+- [`Rep.integrated_apply`, `Rep.map_integrated_eq_integral`](31-Rep.integrated_apply-and-1-more.md#frag-251b1cc0)
+- [`Rep.integrated_heisenbergOp`](32-Rep.integrated_heisenbergOp.md#frag-5fa7bbb8)
 - [`Rep.map_integrated`, `integrated_apply_eq_integral`](33-Rep.map_integrated-and-4-more.md#frag-1ca3d092)
 - [`integrated_eq_smul`](34-integrated_eq_smul.md#frag-af608f49)
 - [`integral_form_eq_mul_modelInner`](37-integral_form_eq_mul_modelInner.md#frag-41977d54)
@@ -57,6 +61,7 @@ content_hash: 05f425c97442
 - [`continuous_weilRep`](../WeilOperators.lean/18-continuous_weilRep.md#frag-2fca1927) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`IsVacuum.wiener_bound`](../WeilOperators.lean/21-IsVacuum.wiener_bound.md#frag-239e8d4d) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`Rep.left`, `Rep.right`](../WeilOperators.lean/22-Rep.left-and-2-more.md#frag-44cf7cde) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`Rep.integrated_tmul`](../WeilOperators.lean/29-Rep.integrated_tmul.md#frag-185ce396) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`differentiableAt_integral_smul_realHeisenbergOp`](../../Fock/Basic.lean/23-differentiableAt_integral_smul_realHeisenbergOp.md#frag-7fc8cb7e) · `src/Lib/Weil/Fock/Basic.lean`
 - [`fockMatrixCoeff_heisenbergDeriv_single`](../../Fock/PolynomialVectors.lean/05-fockMatrixCoeff_heisenbergDeriv_single.md#frag-332afe6b) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
 - [`New.Fock.hasDerivAt_realHeisenbergOp_realHeisenbergOp`](../../Fock/WeightedNorms.lean/21-New.Fock.hasDerivAt_realHeisenbergOp_realHeisenbergOp.md#frag-e216552c) · `src/Lib/Weil/Fock/WeightedNorms.lean`

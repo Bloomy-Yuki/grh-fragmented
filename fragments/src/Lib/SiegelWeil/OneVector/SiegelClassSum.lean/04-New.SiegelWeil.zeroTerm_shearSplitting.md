@@ -45,12 +45,18 @@ content_hash: c1e09428916d
 - [`New.hyperbolicSplitting`](../../../Weil/MixedModel/AdaptedSplitting.lean/03-New.hyperbolicSplitting.md#frag-4d9545e2) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`New.SiegelWeil.shearSplitting`](02-New.SiegelWeil.shearSplitting.md#frag-102fba1c)
 - [`stdAddChar`](../../../Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
+- [`kCoord`, `lCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-e257ff78) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`lAdelic`, `kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`symm`](../../../Weil/MixedModel/IsotropicSplitting.lean/19-symm.md#frag-aab982fe) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`homSlice`](../../../Weil/DualPair/MixedModel.lean/09-homSlice.md#frag-ca6d01d2) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`homSlice_zero`](../../Formula/LagrangianZeroTerms.lean/03-homSlice_zero.md#frag-710ef7de) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`zeroTerm_homSource_congr`](../../../Weil/DualPair/MixedModel.lean/06-zeroTerm_homSource_congr.md#frag-3b7d1111) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`θ`](../../../Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`matrixToVec`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`zeroTerm_lagrangian_eq_theta`](../../Formula/LagrangianZeroTerms.lean/12-zeroTerm_lagrangian_eq_theta.md#frag-1e63eca7) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`homSlice_rho`](../../../Weil/DualPair/MixedModel.lean/12-homSlice_rho.md#frag-f862fb5b) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`j_ne_zero`](../../../Weil/Construction/WeilData.lean/05-j_ne_zero.md#frag-d541df32) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`homSource`](../../../Weil/DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809) · `src/Lib/Weil/DualPair/MixedModel.lean`
 
 **Used by:**
 - [`New.SiegelWeil.siegel_weil_fourierCoeff`](11-New.SiegelWeil.siegel_weil_fourierCoeff.md#frag-ad87365f)
@@ -132,7 +138,7 @@ TODO(agent): one line saying what this block is.
   simp [trace, Matrix.add_mul, Matrix.mul_assoc, h_value, ← map_mul, ← mul_assoc, mul_comm (Ψ x),
     div_eq_inv_mul, j_ne_zero]
 ```
-<sub>`frag:55807b8b` · L133–166 · uses [`hyperbolicSpace`](../../../Weil/MixedModel/IsotropicSplitting.lean/03-hyperbolicSpace.md#frag-6295ae0f), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`New.hyperbolicSplitting`](../../../Weil/MixedModel/AdaptedSplitting.lean/03-New.hyperbolicSplitting.md#frag-4d9545e2), [`New.SiegelWeil.shearSplitting`](02-New.SiegelWeil.shearSplitting.md#frag-102fba1c), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`symm`](../../../Weil/MixedModel/IsotropicSplitting.lean/19-symm.md#frag-aab982fe), [`homSlice_zero`](../../Formula/LagrangianZeroTerms.lean/03-homSlice_zero.md#frag-710ef7de), [`CompleteSplitting.lagrangian`](../../Formula/LagrangianZeroTerms.lean/06-mixedValue-and-1-more.md#frag-91d88c16) +5 more</sub>
+<sub>`frag:55807b8b` · L133–166 · uses [`hyperbolicSpace`](../../../Weil/MixedModel/IsotropicSplitting.lean/03-hyperbolicSpace.md#frag-6295ae0f), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`New.hyperbolicSplitting`](../../../Weil/MixedModel/AdaptedSplitting.lean/03-New.hyperbolicSplitting.md#frag-4d9545e2), [`kCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-e257ff78), [`New.SiegelWeil.shearSplitting`](02-New.SiegelWeil.shearSplitting.md#frag-102fba1c), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`lCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0), [`lAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

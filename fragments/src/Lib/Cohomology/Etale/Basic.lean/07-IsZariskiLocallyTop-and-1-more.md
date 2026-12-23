@@ -37,6 +37,7 @@ content_hash: 2c6c2e9dbf4a
 
 **Depends on:**
 - [`IsCohomDense`](05-fibreProd.snd-and-5-more.md#frag-0c89b1fe)
+- [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)
 
 **Used by:**
 - [`IsZariskiLocallyTop.whisker`](08-IsZariskiLocallyTop.whisker.md#frag-9d1ec821)
@@ -106,7 +107,7 @@ TODO(agent): one line saying what this block is.
 def HasZariskiDescent : Prop :=
   ∀ ⦃Y : C ⥤ Type 1⦄ ⦃U : Subfunctor Y⦄, IsZariskiLocallyTop ι U → IsCohomDense F U
 ```
-<sub>`frag:33a9aa63` · L302–305 · uses [`IsZariskiLocallyTop`](#frag-d97d6bbd), [`IsCohomDense`](05-fibreProd.snd-and-5-more.md#frag-0c89b1fe)</sub>
+<sub>`frag:33a9aa63` · L302–305 · uses [`IsZariskiLocallyTop`](#frag-d97d6bbd), [`IsCohomDense`](05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

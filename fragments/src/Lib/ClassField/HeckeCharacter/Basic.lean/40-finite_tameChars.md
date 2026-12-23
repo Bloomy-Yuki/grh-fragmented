@@ -37,6 +37,7 @@ content_hash: cb17f42ddd1a
 
 **Depends on:**
 - [`tameChars`](37-tameChars.md#frag-88587c2e)
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_classGroup_char_eq_of_hasWeight_zero`](39-exists_classGroup_char_eq_of_hasWeight_zero.md#frag-7400ebfb)
 - [`AdelicU1ClassGroup`](22-AdelicU1ClassGroup.md#frag-7ef324da)
 - [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -70,7 +71,7 @@ instance finite_tameChars : Finite (tameChars S) := by
     · congrm $h.2 ⟨w, hw⟩ _
     · rw [χ.2.2 w hw, χ'.2.2 w hw]
 ```
-<sub>`frag:e92e16d2` · L757–772 · uses [`tameChars`](37-tameChars.md#frag-88587c2e), [`exists_classGroup_char_eq_of_hasWeight_zero`](39-exists_classGroup_char_eq_of_hasWeight_zero.md#frag-7400ebfb), [`AdelicU1ClassGroup`](22-AdelicU1ClassGroup.md#frag-7ef324da), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94)</sub>
+<sub>`frag:e92e16d2` · L757–772 · uses [`tameChars`](37-tameChars.md#frag-88587c2e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`exists_classGroup_char_eq_of_hasWeight_zero`](39-exists_classGroup_char_eq_of_hasWeight_zero.md#frag-7400ebfb), [`AdelicU1ClassGroup`](22-AdelicU1ClassGroup.md#frag-7ef324da), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

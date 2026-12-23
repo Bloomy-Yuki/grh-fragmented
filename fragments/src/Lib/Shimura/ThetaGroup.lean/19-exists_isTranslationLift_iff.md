@@ -37,6 +37,7 @@ content_hash: 176834b5db3b
 
 **Depends on:**
 - [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsTranslationLift`](03-IsSectionLift-and-2-more.md#frag-3a766c7c)
 - [`LineBundle.picClass`](../../General/Geometry/LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`translation`, `pairing`, `atPoint`](../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-0e6ec9b5) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
@@ -66,7 +67,7 @@ lemma exists_isTranslationLift_iff [IsLocalRing R] :
     (∃ Φ : Module.End R ↥(L.H0 R), IsTranslationLift L z Φ) ↔
       L.picClass.pairing (toUnit A ≫ z) (𝟙 A) = 0 := by
 ```
-<sub>`frag:2d6faf32` · L386–391 · uses [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`IsTranslationLift`](03-IsSectionLift-and-2-more.md#frag-3a766c7c), [`LineBundle.picClass`](../../General/Geometry/LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b)</sub>
+<sub>`frag:2d6faf32` · L386–391 · uses [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsTranslationLift`](03-IsSectionLift-and-2-more.md#frag-3a766c7c), [`LineBundle.picClass`](../../General/Geometry/LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
     simp [Pic.pairing, atPoint_toUnit_comp_eq_zero, atPoint_zero, add_comm]
   rw [h_cls, h_pair, Pic.atPoint, Pic.atPoint, Over.id_left, Pic.pull_id, sub_eq_zero, eq_comm]
 ```
-<sub>`frag:e6c5d5e1` · L393–401 · uses [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`IsTranslationLift`](03-IsSectionLift-and-2-more.md#frag-3a766c7c), [`LineBundle.picClass`](../../General/Geometry/LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b), [`translation`](../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-0e6ec9b5), [`exists_isSectionLift`](09-exists_isSectionLift.md#frag-9a36d89e), [`pairing`](../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc), [`atPoint_toUnit_comp_eq_zero`](../AbelianScheme/Pairings.lean/10-atPoint_toUnit_comp_eq_zero-and-1-more.md#frag-cad423c0), [`atPoint_zero`](../AbelianScheme/Pairings.lean/10-atPoint_toUnit_comp_eq_zero-and-1-more.md#frag-98459f02) +2 more</sub>
+<sub>`frag:e6c5d5e1` · L393–401 · uses [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsTranslationLift`](03-IsSectionLift-and-2-more.md#frag-3a766c7c), [`LineBundle.picClass`](../../General/Geometry/LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b), [`translation`](../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-0e6ec9b5), [`exists_isSectionLift`](09-exists_isSectionLift.md#frag-9a36d89e), [`pairing`](../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc), [`atPoint_toUnit_comp_eq_zero`](../AbelianScheme/Pairings.lean/10-atPoint_toUnit_comp_eq_zero-and-1-more.md#frag-cad423c0) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

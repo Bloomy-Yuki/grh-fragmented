@@ -36,7 +36,7 @@ content_hash: a24f22a989ba
 **Source:** [`src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean` L1043–1054](../../../../../../src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean#L1043-L1054) · **File overview:** [CrystallineRings.lean](README.md)
 
 **Depends on:**
-- [`BdRPlus`](02-Amax-and-3-more.md#frag-7138838b)
+- [`BdRPlus`, `BPlus`](02-Amax-and-3-more.md#frag-7138838b)
 - [`BdRPlus.prime_xi`](47-BdRPlus.prime_xi.md#frag-1784b7b5)
 - [`BdRPlus.exists_associated_xi_pow`](45-BdRPlus.exists_associated_xi_pow.md#frag-c774e14a)
 - [`Ainf.prime_xi`](../Ainf.lean/63-Ainf.prime_xi-and-1-more.md#frag-b7475a11) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -66,7 +66,7 @@ instance : IsDomain BdRPlus := by
     simp [hxy, ← map_pow, ← map_mul, Ainf.prime_xi.ne_zero] at h_assoc
   exact NoZeroDivisors.to_isDomain _
 ```
-<sub>`frag:2c29f4f9` · L1043–1054 · uses [`BdRPlus`](02-Amax-and-3-more.md#frag-7138838b), [`BdRPlus.prime_xi`](47-BdRPlus.prime_xi.md#frag-1784b7b5), [`BdRPlus.exists_associated_xi_pow`](45-BdRPlus.exists_associated_xi_pow.md#frag-c774e14a), [`Ainf.prime_xi`](../Ainf.lean/63-Ainf.prime_xi-and-1-more.md#frag-b7475a11)</sub>
+<sub>`frag:2c29f4f9` · L1043–1054 · uses [`BdRPlus`](02-Amax-and-3-more.md#frag-7138838b), [`BdRPlus.prime_xi`](47-BdRPlus.prime_xi.md#frag-1784b7b5), [`BPlus`](02-Amax-and-3-more.md#frag-786feb02), [`BdRPlus.exists_associated_xi_pow`](45-BdRPlus.exists_associated_xi_pow.md#frag-c774e14a), [`Ainf.prime_xi`](../Ainf.lean/63-Ainf.prime_xi-and-1-more.md#frag-b7475a11)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

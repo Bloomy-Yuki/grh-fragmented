@@ -38,6 +38,7 @@ content_hash: 363a9565506d
 
 **Depends on:**
 - [`raise`, `lower`, `quarticOp`](15-centre-and-4-more.md#frag-1ac97ba7)
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`lower_mul_lower`](17-lower_mul_lower.md#frag-4d785f62)
 
 **Used by:**
@@ -60,7 +61,7 @@ theorem sum_columns_eq_quarticOp :
     ∑ c : C, ∑ c' : C, ∑ a : R, ∑ b : R,
       T.raise a c * T.raise b c' * T.lower a c' * T.lower b c = T.quarticOp := by
 ```
-<sub>`frag:3d8a7b11` · L346–351 · uses [`raise`](15-centre-and-4-more.md#frag-1ac97ba7), [`lower`](15-centre-and-4-more.md#frag-74f6e16b), [`quarticOp`](15-centre-and-4-more.md#frag-967b03d9)</sub>
+<sub>`frag:3d8a7b11` · L346–351 · uses [`raise`](15-centre-and-4-more.md#frag-1ac97ba7), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`lower`](15-centre-and-4-more.md#frag-74f6e16b), [`quarticOp`](15-centre-and-4-more.md#frag-967b03d9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +88,7 @@ TODO(agent): one line saying what this block is.
           T.raise q.1 p.1 * T.raise q.2 p.2 * T.lower q.2 p.1 * T.lower q.1 p.2 := sum_comm
     _ = T.quarticOp := by simp only [quarticOp, Fintype.sum_prod_type]
 ```
-<sub>`frag:e515f8ec` · L353–359 · uses [`raise`](15-centre-and-4-more.md#frag-1ac97ba7), [`lower`](15-centre-and-4-more.md#frag-74f6e16b), [`lower_mul_lower`](17-lower_mul_lower.md#frag-4d785f62), [`quarticOp`](15-centre-and-4-more.md#frag-967b03d9)</sub>
+<sub>`frag:e515f8ec` · L353–359 · uses [`raise`](15-centre-and-4-more.md#frag-1ac97ba7), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`lower`](15-centre-and-4-more.md#frag-74f6e16b), [`lower_mul_lower`](17-lower_mul_lower.md#frag-4d785f62), [`quarticOp`](15-centre-and-4-more.md#frag-967b03d9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

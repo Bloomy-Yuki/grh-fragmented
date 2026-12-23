@@ -37,6 +37,7 @@ content_hash: 74727fd7d97c
 
 **Depends on:**
 - [`IsRapid`](../../Reduction/FirstMinimumShortBases.lean/09-IsRapid.md#frag-a293c3ff) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
@@ -57,7 +58,7 @@ content_hash: 74727fd7d97c
 theorem IsRapid.bounded (hF : V.IsRapid F) : ∃ C : ℝ, ∀ g : G E s, ‖F g‖ ≤ C := by
   simpa using hF 0
 ```
-<sub>`frag:e6ff10a1` · L394–397 · uses [`IsRapid`](../../Reduction/FirstMinimumShortBases.lean/09-IsRapid.md#frag-a293c3ff), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba)</sub>
+<sub>`frag:e6ff10a1` · L394–397 · uses [`IsRapid`](../../Reduction/FirstMinimumShortBases.lean/09-IsRapid.md#frag-a293c3ff), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

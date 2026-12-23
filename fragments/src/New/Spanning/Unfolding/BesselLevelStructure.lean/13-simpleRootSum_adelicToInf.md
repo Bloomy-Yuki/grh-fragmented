@@ -40,6 +40,7 @@ content_hash: a362a1d92576
 - [`𝔸`, `toAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`adelicToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-2c007fbb) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`realM`](../Setup.lean/04-reduction-and-4-more.md#frag-d33f8059) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`adelicToInf_apply`](../Setup.lean/21-adelicToInf_apply-and-2-more.md#frag-240a1b91) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
   simp only [simpleRootSum, h_entry, ← sum_mul]
   simp [fst_sum, Finset.sum_apply, coe_realM, field, mul_assoc]
 ```
-<sub>`frag:9e7879dc` · L272–280 · uses [`adelicToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-2c007fbb), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`realM`](../Setup.lean/04-reduction-and-4-more.md#frag-d33f8059), [`adelicToInf_apply`](../Setup.lean/21-adelicToInf_apply-and-2-more.md#frag-240a1b91), [`basisScale_besselFrame`](../Setup.lean/09-basisScale_besselFrame-and-5-more.md#frag-d3a2e89d), [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02), [`coe_realM`](../Setup.lean/09-basisScale_besselFrame-and-5-more.md#frag-f2c31c6e)</sub>
+<sub>`frag:9e7879dc` · L272–280 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`adelicToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-2c007fbb), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`realM`](../Setup.lean/04-reduction-and-4-more.md#frag-d33f8059), [`adelicToInf_apply`](../Setup.lean/21-adelicToInf_apply-and-2-more.md#frag-240a1b91), [`basisScale_besselFrame`](../Setup.lean/09-basisScale_besselFrame-and-5-more.md#frag-d3a2e89d), [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02), [`coe_realM`](../Setup.lean/09-basisScale_besselFrame-and-5-more.md#frag-f2c31c6e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

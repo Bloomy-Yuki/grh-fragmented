@@ -38,6 +38,7 @@ content_hash: 270efb5bd089
 **Depends on:**
 - [`IsStarStable`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/24-IsStarStable.md#frag-c9dfa82b) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`integralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-60a7cd7d) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`sub_adeleOfLocal_mem_iff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/09-mem_integralOff-and-7-more.md#frag-14043688) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 - [`star_evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/21-star_evalPlaces.md#frag-e201a2fa) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 - [`adeleOfLocal_star`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/22-adeleOfLocal_star.md#frag-3f271a0f) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
@@ -62,7 +63,7 @@ instance isStarStable_integralOff : IsStarStable (integralOff T) where
     rw [← star_evalPlaces, adeleOfLocal_star, ← star_sub]
     exact star_mem_Ô ha
 ```
-<sub>`frag:fe9ac974` · L243–248 · uses [`IsStarStable`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/24-IsStarStable.md#frag-c9dfa82b), [`integralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-60a7cd7d), [`sub_adeleOfLocal_mem_iff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/09-mem_integralOff-and-7-more.md#frag-14043688), [`star_evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/21-star_evalPlaces.md#frag-e201a2fa), [`adeleOfLocal_star`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/22-adeleOfLocal_star.md#frag-3f271a0f), [`star_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2)</sub>
+<sub>`frag:fe9ac974` · L243–248 · uses [`IsStarStable`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/24-IsStarStable.md#frag-c9dfa82b), [`integralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-60a7cd7d), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`sub_adeleOfLocal_mem_iff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/09-mem_integralOff-and-7-more.md#frag-14043688), [`star_evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/21-star_evalPlaces.md#frag-e201a2fa), [`adeleOfLocal_star`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/22-adeleOfLocal_star.md#frag-3f271a0f), [`star_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

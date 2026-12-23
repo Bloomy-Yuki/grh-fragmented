@@ -39,6 +39,8 @@ content_hash: 437e0d0b9f9b
 **Depends on:**
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
@@ -105,7 +107,7 @@ theorem exists_stickelbergerSystem_β_le_and_norm_eq {w : FinPlace D.E} (hw : D.
           ‖groupRingEval (1 : AbsGal D →* PadicAlgCl ℓ) (Y.element ∅)‖ *
             ‖ιℓ (p.ratio ξ δ)‖ ^ (if p.z = 1 then 2 else 1) := by
 ```
-<sub>`frag:84827a87` · L318–343 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`CriticalPair.IsRamified`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-5b128f09), [`StickelbergerSystem`](../StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2), [`badPlaces`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-1ec77384) +10 more</sub>
+<sub>`frag:84827a87` · L318–343 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`CriticalPair.IsRamified`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-5b128f09) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -168,7 +170,7 @@ TODO(agent): one line saying what this block is.
       split_ifs <;> rfl
     simp only [hΘ_one, hΘ ξ.Q hξ ξ ξ.tamePart_eq_one hψ, norm_apply_twist hF δ ξ hξ, h_exp]
 ```
-<sub>`frag:0643387a` · L345–387 · uses [`IsTwistMeasure`](../ClassSums.lean/02-IsTwistMeasure.md#frag-4324d53a), [`exists_isTwistMeasure`](../ClassSums.lean/11-exists_isTwistMeasure.md#frag-557ab84b), [`exists_groupRingEval_eq_of_isIntegralMeasure`](10-exists_groupRingEval_eq_of_isIntegralMeasure.md#frag-8c215644), [`_root_.New.Data.CriticalPair.stickelbergerChar`](03-_root_.New.Data.CriticalPair.stickelbergerChar.md#frag-767910b0), [`continuous_avatar`](../../../../Lib/PadicHodge/Characters.lean/04-continuous_avatar-and-1-more.md#frag-12b8e2eb), [`stickelbergerChar_eq_one_of_mem_inertiaAbove`](05-stickelbergerChar_eq_one_of_mem_inertiaAbove.md#frag-dd6b31ee), [`stickelbergerChar_tameGenerator_ne_one_and_pow_eq_one`](06-stickelbergerChar_tameGenerator_ne_one_and_pow_eq_one.md#frag-e9316da2), [`IsAuxiliary`](../AuxiliaryPrimes.lean/04-IsAuxiliary.md#frag-6107d4fa) +8 more</sub>
+<sub>`frag:0643387a` · L345–387 · uses [`IsTwistMeasure`](../ClassSums.lean/02-IsTwistMeasure.md#frag-4324d53a), [`exists_isTwistMeasure`](../ClassSums.lean/11-exists_isTwistMeasure.md#frag-557ab84b), [`exists_groupRingEval_eq_of_isIntegralMeasure`](10-exists_groupRingEval_eq_of_isIntegralMeasure.md#frag-8c215644), [`_root_.New.Data.CriticalPair.stickelbergerChar`](03-_root_.New.Data.CriticalPair.stickelbergerChar.md#frag-767910b0), [`continuous_avatar`](../../../../Lib/PadicHodge/Characters.lean/04-continuous_avatar-and-1-more.md#frag-12b8e2eb), [`stickelbergerChar_eq_one_of_mem_inertiaAbove`](05-stickelbergerChar_eq_one_of_mem_inertiaAbove.md#frag-dd6b31ee), [`stickelbergerChar_tameGenerator_ne_one_and_pow_eq_one`](06-stickelbergerChar_tameGenerator_ne_one_and_pow_eq_one.md#frag-e9316da2), [`IsAuxiliary`](../AuxiliaryPrimes.lean/04-IsAuxiliary.md#frag-6107d4fa) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

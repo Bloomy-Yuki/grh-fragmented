@@ -39,6 +39,8 @@ content_hash: 5e0132b34239
 **Depends on:**
 - [`IsBranchingPairing`](07-IsBranchingPairing.md#frag-8be0bb84)
 - [`sumElim_gridSigns_comp_gridDiagEquiv_symm`](../../../UpperBound/Objects/Parameters.lean/16-sumElim_gridSigns_comp_gridDiagEquiv_symm.md#frag-cc378619) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`lastPathDetExp`](12-lastPathColumns-and-1-more.md#frag-890fe484)
 - [`gridParam`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-bf5af8b1) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`lastPathBranching`](14-LastPathVector-and-3-more.md#frag-289268b2)
@@ -74,7 +76,7 @@ lemma isBranchingPairing_lastPathBranching :
     (D.isHCParam_lastPathColumns true le_rfl) (D.isHCParam_lastPathColumns false le_rfl)
     D.gridParam_interlace).choose_spec
 ```
-<sub>`frag:79e4da77` · L492–502 · uses [`IsBranchingPairing`](07-IsBranchingPairing.md#frag-8be0bb84), [`sumElim_gridSigns_comp_gridDiagEquiv_symm`](../../../UpperBound/Objects/Parameters.lean/16-sumElim_gridSigns_comp_gridDiagEquiv_symm.md#frag-cc378619), [`lastPathDetExp`](12-lastPathColumns-and-1-more.md#frag-890fe484), [`gridParam`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-bf5af8b1), [`lastPathBranching`](14-LastPathVector-and-3-more.md#frag-289268b2), [`exists_isBranchingPairing`](08-exists_isBranchingPairing.md#frag-e618f98a), [`gridSigns_eq_one`](../../../UpperBound/Objects/Parameters.lean/19-gridSigns_eq_one.md#frag-47ead65f), [`isHCParam_lastPathColumns`](13-isLiftWeight_lastPathColumns-and-2-more.md#frag-e3b15734) +1 more</sub>
+<sub>`frag:79e4da77` · L492–502 · uses [`IsBranchingPairing`](07-IsBranchingPairing.md#frag-8be0bb84), [`sumElim_gridSigns_comp_gridDiagEquiv_symm`](../../../UpperBound/Objects/Parameters.lean/16-sumElim_gridSigns_comp_gridDiagEquiv_symm.md#frag-cc378619), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`lastPathDetExp`](12-lastPathColumns-and-1-more.md#frag-890fe484), [`gridParam`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-bf5af8b1), [`lastPathBranching`](14-LastPathVector-and-3-more.md#frag-289268b2), [`exists_isBranchingPairing`](08-exists_isBranchingPairing.md#frag-e618f98a) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

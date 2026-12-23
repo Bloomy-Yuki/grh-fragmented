@@ -37,6 +37,7 @@ content_hash: 9fab6f35b03b
 **Source:** [`src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean` L71–76](../../../../../../src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean#L71-L76) · **File overview:** [SplitPrimeReciprocity.lean](README.md)
 
 **Depends on:**
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4)
 
 **Used by:**
@@ -64,7 +65,7 @@ lemma mem_trivialisedCocycles {f : X → V} {z : G → V} :
       Continuous z ∧ (∀ (g : G) (x : X), V.ρ g (f x) = f (g • x) + z g) ∧ ∀ g ∈ I, z g = 0 :=
   Iff.rfl
 ```
-<sub>`frag:19caef3d` · L71–76 · uses [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4)</sub>
+<sub>`frag:19caef3d` · L71–76 · uses [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -52,6 +52,7 @@ content_hash: d9c8efb6acb3
 - [`kerCompNorm`](../CommutingHeckeFamilies.lean/04-kerCompNorm.md#frag-63595b73) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
 - [`baseChangeGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-f36b2956) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 - [`IsOperatorOf`](../CommutingHeckeFamilies.lean/13-Variety.leftTranslation-and-1-more.md#frag-57c1b99b) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
+- [`Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`New.exists_trace_mul_weightRep_eq_of_twistedNorm_eq`](10-New.exists_trace_mul_weightRep_eq_of_twistedNorm_eq.md#frag-191e43d4)
 - [`ω`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`map`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -69,6 +70,12 @@ content_hash: d9c8efb6acb3
 - [`New.IsMatchingRoots`](15-New.IsMatchingRoots.md#frag-ea6f7a4c)
 - [`New.exists_isMatchingRoots`](22-New.exists_isMatchingRoots.md#frag-dc8fed19)
 - [`New.IsSampleTotal.mul_eq_mul_of_bijOn`](03-New.IsSampleTotal.mul_eq_mul_of_bijOn.md#frag-df98fe54)
+- [`New.IsMatchingRoots.apply_inv_mul_embFin_mul_eq`](21-New.IsMatchingRoots.apply_inv_mul_embFin_mul_eq.md#frag-af63f893)
+- [`New.IsMatchingRoots.twistedNorm_inv`](20-New.IsMatchingRoots.commute_inv-and-3-more.md#frag-5e47e324)
+- [`New.IsMatchingRoots.exists_bijOn_of_ne_zero`](23-New.IsMatchingRoots.exists_bijOn_of_ne_zero.md#frag-ef84a3f6)
+- [`embFin`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`New.Space.isSampleTotal_twisted_trace`](08-New.Space.isSampleTotal_twisted_trace.md#frag-ffd2734e)
+- [`Space.weightRep`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 
 **Used by:**
 - [`exists_eigenvector_of_isTransferLevel`](../PrimeDegreeTransfer.lean/27-exists_eigenvector_of_isTransferLevel.md#frag-f6c04d7f) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
@@ -114,7 +121,7 @@ lemma New.twisted_trace_identity {E E' n : Type} [Field E] [CMType E] [Field E']
             c * T.trace ℂ
               (levelSpace ((stdSpace E n).formTranslation κ) (L.comap baseChangeGf)) := by
 ```
-<sub>`frag:4bcdda4f` · L973–1002 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`CMTypeOver`](../CommutingHeckeFamilies.lean/03-CMTypeOver.md#frag-3c216c64), [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`twistedNorm`](../Defs.lean/02-twistedNorm.md#frag-36398821) +9 more</sub>
+<sub>`frag:4bcdda4f` · L973–1002 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`CMTypeOver`](../CommutingHeckeFamilies.lean/03-CMTypeOver.md#frag-3c216c64), [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`twistedNorm`](../Defs.lean/02-twistedNorm.md#frag-36398821) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -201,7 +208,7 @@ TODO(agent): one line saying what this block is.
 
 end TwistedTraceIdentity
 ```
-<sub>`frag:331c7574` · L1004–1070 · uses [`New.exists_trace_mul_weightRep_eq_of_twistedNorm_eq`](10-New.exists_trace_mul_weightRep_eq_of_twistedNorm_eq.md#frag-191e43d4), [`ω`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`map`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`star_algebraMap_finAdele`](../../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-c32ffb4d), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +16 more</sub>
+<sub>`frag:331c7574` · L1004–1070 · uses [`New.exists_trace_mul_weightRep_eq_of_twistedNorm_eq`](10-New.exists_trace_mul_weightRep_eq_of_twistedNorm_eq.md#frag-191e43d4), [`ω`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`map`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`star_algebraMap_finAdele`](../../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-c32ffb4d), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +22 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

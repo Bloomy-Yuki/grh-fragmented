@@ -39,6 +39,8 @@ $$f=\#\Phi_a\cdot\varphi(q_0).$$
 
 **Depends on:**
 - [`aPlaces`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`_root_.New.towerDeg`](../Data/FieldsAndPlaces.lean/05-_root_.New.towerDeg.md#frag-7849c389) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`card_placeClass_eq_one_eq_towerDeg`](../Data/FieldsAndPlaces.lean/25-card_placeClass_eq_one_eq_towerDeg.md#frag-c1ba9014) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`f`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -67,7 +69,7 @@ over `K`. -/
 lemma card_aPlaces : #D.aPlaces = towerDeg D.towerExp :=
   card_placeClass_eq_one_eq_towerDeg (P.q₀.dvd_mul_right (towerDeg D.towerExp))
 ```
-<sub>`frag:886b5771` · L83–88 · uses [`aPlaces`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`_root_.New.towerDeg`](../Data/FieldsAndPlaces.lean/05-_root_.New.towerDeg.md#frag-7849c389), [`card_placeClass_eq_one_eq_towerDeg`](../Data/FieldsAndPlaces.lean/25-card_placeClass_eq_one_eq_towerDeg.md#frag-c1ba9014)</sub>
+<sub>`frag:886b5771` · L83–88 · uses [`aPlaces`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`_root_.New.towerDeg`](../Data/FieldsAndPlaces.lean/05-_root_.New.towerDeg.md#frag-7849c389), [`card_placeClass_eq_one_eq_towerDeg`](../Data/FieldsAndPlaces.lean/25-card_placeClass_eq_one_eq_towerDeg.md#frag-c1ba9014)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +90,7 @@ lemma f_eq_card_aPlaces_mul : D.f = #D.aPlaces * P.q₀.totient := by
   rw [card_aPlaces]
   exact numInfPlaces_E D.towerExp
 ```
-<sub>`frag:52393f95` · L91–94 · uses [`f`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`aPlaces`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`card_aPlaces`](#frag-886b5771), [`numInfPlaces_E`](../Data/FieldsAndPlaces.lean/24-expand_towerDeg_cyclotomic-and-1-more.md#frag-e62dd53a)</sub>
+<sub>`frag:52393f95` · L91–94 · uses [`f`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`aPlaces`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`card_aPlaces`](#frag-886b5771), [`numInfPlaces_E`](../Data/FieldsAndPlaces.lean/24-expand_towerDeg_cyclotomic-and-1-more.md#frag-e62dd53a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

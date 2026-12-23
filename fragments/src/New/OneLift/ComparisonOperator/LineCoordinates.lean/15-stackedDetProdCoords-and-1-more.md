@@ -37,14 +37,18 @@ content_hash: 924f9bf264cb
 
 **Depends on:**
 - [`RowChoice`, `FlatIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-1a88803d) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`WeylIndexFamily`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`FirstFactorIndex`, `untwistedDescentPair`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`AddedIndex`, `posEquiv`](13-RowChoice.classRep-and-6-more.md#frag-9f253293)
 - [`firstColsCoord`](../DeterminantProducts.lean/05-firstColsCoord.md#frag-b14c85d5) · `src/New/OneLift/ComparisonOperator/DeterminantProducts.lean`
 - [`stackedDetProd`](../DeterminantProducts.lean/03-twoSidedSubst-and-2-more.md#frag-ab8401ef) · `src/New/OneLift/ComparisonOperator/DeterminantProducts.lean`
 - [`constantRows`](14-constantRows.md#frag-12b882cb)
 - [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543) · `src/New/UpperBound/Objects/Rows.lean`
+- [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`untwistedModulus`](../ExchangeData.lean/05-carrierCoeff-and-1-more.md#frag-2891c94c) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`reduceToChosenModulusSq`](../GluedLattices.lean/05-reduceToChosenModulusSq.md#frag-cf5edfd3) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 
@@ -93,7 +97,7 @@ abbrev stackedDetProdCoords (i : D.RowChoice) (Y : Matrix D.FlatIndex D.FlatInde
   firstColsCoord (untwistedDescentPair j).colsPlus
     (stackedDetProd (posEquiv j) (constantRows j i Y))
 ```
-<sub>`frag:ada1905a` · L316–327 · uses [`RowChoice`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-1a88803d), [`FlatIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-63cd4156), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`WeylIndexFamily`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`untwistedDescentPair`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-4e1ec647), [`AddedIndex`](13-RowChoice.classRep-and-6-more.md#frag-9f253293), [`firstColsCoord`](../DeterminantProducts.lean/05-firstColsCoord.md#frag-b14c85d5) +3 more</sub>
+<sub>`frag:ada1905a` · L316–327 · uses [`RowChoice`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-1a88803d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FlatIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-63cd4156), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`WeylIndexFamily`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +121,7 @@ the product of the places in `ϑ.Q`. -/
 abbrev forgetTwist : (D.twistModulus ϑ 2).ResidueRing →+* (D.untwistedModulus 2).ResidueRing :=
   reduceToChosenModulusSq
 ```
-<sub>`frag:9176810a` · L330–333 · uses [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`untwistedModulus`](../ExchangeData.lean/05-carrierCoeff-and-1-more.md#frag-2891c94c), [`reduceToChosenModulusSq`](../GluedLattices.lean/05-reduceToChosenModulusSq.md#frag-cf5edfd3)</sub>
+<sub>`frag:9176810a` · L330–333 · uses [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`untwistedModulus`](../ExchangeData.lean/05-carrierCoeff-and-1-more.md#frag-2891c94c), [`reduceToChosenModulusSq`](../GluedLattices.lean/05-reduceToChosenModulusSq.md#frag-cf5edfd3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

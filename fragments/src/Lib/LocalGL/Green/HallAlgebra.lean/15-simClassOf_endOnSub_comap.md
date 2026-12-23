@@ -36,7 +36,7 @@ content_hash: 4a6f96f93d0f
 **Source:** [`src/Lib/LocalGL/Green/HallAlgebra.lean` L336–344](../../../../../../src/Lib/LocalGL/Green/HallAlgebra.lean#L336-L344) · **File overview:** [HallAlgebra.lean](README.md)
 
 **Depends on:**
-- [`StableSubspace`](04-StableSubspace-and-3-more.md#frag-3000f6fc)
+- [`StableSubspace`, `StableSubspace.endOnSub`](04-StableSubspace-and-3-more.md#frag-3000f6fc)
 - [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc)
 - [`StableSubspace.comap`](14-StableSubspace.comap.md#frag-65b73d33)
 - [`simClassOf_eq_of_equiv`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-070f6819)
@@ -64,7 +64,7 @@ lemma simClassOf_endOnSub_comap (p : V →ₗ[k] V') (hp : ∀ x : V, p (g x) = 
   simClassOf_eq_of_equiv (comap_equiv_self_of_inj_of_le (ker_eq_bot.mp h_ker) h_le)
     fun x ↦ Subtype.ext (hp x)
 ```
-<sub>`frag:ee1733df` · L336–344 · uses [`StableSubspace`](04-StableSubspace-and-3-more.md#frag-3000f6fc), [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc), [`StableSubspace.comap`](14-StableSubspace.comap.md#frag-65b73d33), [`simClassOf_eq_of_equiv`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-070f6819)</sub>
+<sub>`frag:ee1733df` · L336–344 · uses [`StableSubspace`](04-StableSubspace-and-3-more.md#frag-3000f6fc), [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc), [`StableSubspace.comap`](14-StableSubspace.comap.md#frag-65b73d33), [`simClassOf_eq_of_equiv`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-070f6819), [`StableSubspace.endOnSub`](04-StableSubspace-and-3-more.md#frag-f362731e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

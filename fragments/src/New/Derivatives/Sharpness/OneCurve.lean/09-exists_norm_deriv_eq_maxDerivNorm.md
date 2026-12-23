@@ -38,6 +38,7 @@ content_hash: 24d02d295130
 
 **Depends on:**
 - [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`maxDerivNorm`](07-maxDerivNorm.md#frag-a6857049)
 - [`exists_isGreatest_norm_deriv`](08-exists_isGreatest_norm_deriv.md#frag-f18187fb)
 
@@ -61,7 +62,7 @@ lemma exists_norm_deriv_eq_maxDerivNorm (n : ℕ) :
     ∃ g ∈ C.integralSeriesRing, ‖n ! * coeff n g‖ = C.maxDerivNorm (p := p) n :=
   (C.exists_isGreatest_norm_deriv n).elim fun _i hi ↦ hi.csSup_mem
 ```
-<sub>`frag:2b664961` · L194–198 · uses [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`maxDerivNorm`](07-maxDerivNorm.md#frag-a6857049), [`exists_isGreatest_norm_deriv`](08-exists_isGreatest_norm_deriv.md#frag-f18187fb)</sub>
+<sub>`frag:2b664961` · L194–198 · uses [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`maxDerivNorm`](07-maxDerivNorm.md#frag-a6857049), [`exists_isGreatest_norm_deriv`](08-exists_isGreatest_norm_deriv.md#frag-f18187fb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

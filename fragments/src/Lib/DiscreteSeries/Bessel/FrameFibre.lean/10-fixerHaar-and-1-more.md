@@ -90,7 +90,7 @@ instance : SFinite (fixerHaar 𝔰) := by
   unfold fixerHaar
   infer_instance
 ```
-<sub>`frag:562044ce` · L306–308 · uses [`fixerHaar`](#frag-0fa21637)</sub>
+<sub>`frag:562044ce` · L306–308 · uses [`fixerHaar`](#frag-0fa21637), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

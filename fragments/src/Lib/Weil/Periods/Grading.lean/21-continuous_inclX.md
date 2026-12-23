@@ -37,6 +37,8 @@ content_hash: dd076a8b0eb2
 
 **Depends on:**
 - [`inclX`](07-inclX.md#frag-f731f0c0)
+- [`Grading`](03-Grading.md#frag-8d1e1435)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.isEmbedding_ratCoordMatrix`](14-Space.isEmbedding_ratCoordMatrix-and-2-more.md#frag-b9d1ca00)
 - [`ratCoordMatrix_inclX`](08-ratCoordMatrix_inclX.md#frag-07a2f4e0)
 
@@ -59,7 +61,7 @@ lemma continuous_inclX : Continuous Y.inclX := by
   simp only [Function.comp_def, ratCoordMatrix_inclX]
   fun_prop
 ```
-<sub>`frag:5a61b876` · L326–330 · uses [`inclX`](07-inclX.md#frag-f731f0c0), [`Space.isEmbedding_ratCoordMatrix`](14-Space.isEmbedding_ratCoordMatrix-and-2-more.md#frag-b9d1ca00), [`ratCoordMatrix_inclX`](08-ratCoordMatrix_inclX.md#frag-07a2f4e0)</sub>
+<sub>`frag:5a61b876` · L326–330 · uses [`inclX`](07-inclX.md#frag-f731f0c0), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.isEmbedding_ratCoordMatrix`](14-Space.isEmbedding_ratCoordMatrix-and-2-more.md#frag-b9d1ca00), [`ratCoordMatrix_inclX`](08-ratCoordMatrix_inclX.md#frag-07a2f4e0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

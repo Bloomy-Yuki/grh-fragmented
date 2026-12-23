@@ -36,9 +36,12 @@ content_hash: 93275468221b
 **Source:** [`src/Lib/Weil/MixedModel/TargetZeroTerm.lean` L118–121](../../../../../../src/Lib/Weil/MixedModel/TargetZeroTerm.lean#L118-L121) · **File overview:** [TargetZeroTerm.lean](README.md)
 
 **Depends on:**
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsBaseAdapted`](../AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`PairFock`](../../DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`isAdapted_homTarget`](04-isAdapted_homTarget.md#frag-572b9045)
+- [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3) · `src/Lib/Weil/MixedModel/Slices.lean`
 
 **Used by:**
 - [`lineTermReal_true_eq_realTargetZeroTerm`](07-lineTermReal_true_eq_realTargetZeroTerm.md#frag-41a556fc)
@@ -61,7 +64,7 @@ variable (W) in
 def realTargetZeroTerm [IsBaseAdapted X] : PairFock E s t' →L[ℂ] PairFock E s t :=
   (isAdapted_homTarget W X).mixedModel.slice 0
 ```
-<sub>`frag:fd7c7559` · L118–121 · uses [`IsBaseAdapted`](../AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`PairFock`](../../DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`isAdapted_homTarget`](04-isAdapted_homTarget.md#frag-572b9045)</sub>
+<sub>`frag:fd7c7559` · L118–121 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsBaseAdapted`](../AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`PairFock`](../../DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`isAdapted_homTarget`](04-isAdapted_homTarget.md#frag-572b9045), [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

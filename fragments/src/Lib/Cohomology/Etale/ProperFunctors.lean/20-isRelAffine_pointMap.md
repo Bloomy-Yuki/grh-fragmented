@@ -42,6 +42,7 @@ content_hash: 4c794d4eaa2b
 - [`IsProperOver`](../../ProperBaseChange/PlaceSpace.lean/02-IsProperOver.md#frag-db11591f) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 - [`IsRelAffine`](../FilteredLimits.lean/19-IsRelAffine.md#frag-255da5da) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`isRelAffine_ι_of_forall_map_mem_iff`](../FilteredLimits.lean/21-isRelAffine_-_of_forall_map_mem_iff.md#frag-f57608c9) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`IsRelAffine.baseChange`](../FilteredLimits.lean/20-IsRelAffine.baseChange-and-2-more.md#frag-0cc89cba) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 
 **Used by:**
 - [`of_isPullback`](21-of_isPullback.md#frag-57f0acf0)
@@ -111,7 +112,7 @@ TODO(agent): one line saying what this block is.
     (v := Subfunctor.toRange (lift (𝟙 Z) (𝟙 Z))) (u := (tensorLeftIsoProd Z).inv.app Z) ?_) _
   exact .of_horiz_isIso ⟨hom_ext _ _ (prod.lift_fst ..).symm (prod.lift_snd ..).symm⟩
 ```
-<sub>`frag:232ca5ed` · L694–705 · uses [`IsRelAffine`](../FilteredLimits.lean/19-IsRelAffine.md#frag-255da5da), [`isRelAffine_ι_of_forall_map_mem_iff`](../FilteredLimits.lean/21-isRelAffine_-_of_forall_map_mem_iff.md#frag-f57608c9)</sub>
+<sub>`frag:232ca5ed` · L694–705 · uses [`IsRelAffine`](../FilteredLimits.lean/19-IsRelAffine.md#frag-255da5da), [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`isRelAffine_ι_of_forall_map_mem_iff`](../FilteredLimits.lean/21-isRelAffine_-_of_forall_map_mem_iff.md#frag-f57608c9), [`IsRelAffine.baseChange`](../FilteredLimits.lean/20-IsRelAffine.baseChange-and-2-more.md#frag-0cc89cba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

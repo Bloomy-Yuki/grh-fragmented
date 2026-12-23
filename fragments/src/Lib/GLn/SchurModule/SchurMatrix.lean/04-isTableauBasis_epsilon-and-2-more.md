@@ -42,6 +42,7 @@ content_hash: 6cd359e24cda
 - [`Tableau`, `tableauPoly`](../Basic.lean/02-borelMul-and-9-more.md#frag-74a14c99) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`exists_isTableauBasis`](03-exists_isTableauBasis.md#frag-d238c867)
 - [`BasisTableau`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-6c17a23e) · `src/Lib/GLn/SchurModule/Basic.lean`
+- [`IsTableauBasis.linearIndepOn`](../Basic.lean/04-IsTableauBasis.linearIndepOn-and-2-more.md#frag-ce6c5526) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
 - [`sum_basisTableau_mul_alternant`](05-sum_basisTableau_mul_alternant.md#frag-0cc56606)
@@ -98,7 +99,7 @@ lemma linearIndependent_basisTableau {ι : Type} [Fintype ι] [DecidableEq ι] {
   -- `BasisTableau ι M k` is the subtype of the members of the chosen set.
   exact (isTableauBasis_epsilon (ι := ι) (M := M) (k := k)).linearIndepOn R
 ```
-<sub>`frag:188ed2b2` · L149–155 · uses [`BasisTableau`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-6c17a23e), [`tableauPoly`](../Basic.lean/02-borelMul-and-9-more.md#frag-e677d784), [`isTableauBasis_epsilon`](#frag-2e6e814c)</sub>
+<sub>`frag:188ed2b2` · L149–155 · uses [`BasisTableau`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-6c17a23e), [`tableauPoly`](../Basic.lean/02-borelMul-and-9-more.md#frag-e677d784), [`isTableauBasis_epsilon`](#frag-2e6e814c), [`IsTableauBasis.linearIndepOn`](../Basic.lean/04-IsTableauBasis.linearIndepOn-and-2-more.md#frag-ce6c5526)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

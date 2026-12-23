@@ -42,6 +42,7 @@ content_hash: ed7cab3bb47a
 - [`columnOrder`](02-columnOrder.md#frag-6cf4e744)
 - [`degree_rowExpansion_mem_interlacing`](19-degree_rowExpansion_mem_interlacing.md#frag-1bf98663)
 - [`HasLeadingTerm.leadingCoeff_mem_nabla`](20-HasLeadingTerm.leadingCoeff_mem_nabla.md#frag-e01acc1d)
+- [`HasLeadingTerm.degree_le`, `HasLeadingTerm.coeff_eq`](05-HasLeadingTerm.degree_le-and-4-more.md#frag-1ff119d5)
 
 **Used by:**
 - [`exists_isStdMinorFamily`](27-exists_isStdMinorFamily.md#frag-2e894ff5)
@@ -138,7 +139,7 @@ TODO(agent): one line saying what this block is.
 
 end LeadingTerms
 ```
-<sub>`frag:48d56741` · L750–792 · uses [`columnOrder`](02-columnOrder.md#frag-6cf4e744), [`rowExpansion`](08-rowExpansion-and-1-more.md#frag-573f58b8), [`interlacing`](08-rowExpansion-and-1-more.md#frag-23fd4a8d), [`degree_rowExpansion_mem_interlacing`](19-degree_rowExpansion_mem_interlacing.md#frag-1bf98663), [`nabla`](../Basic.lean/02-borelMul-and-9-more.md#frag-0cf4fad0), [`HasLeadingTerm.leadingCoeff_mem_nabla`](20-HasLeadingTerm.leadingCoeff_mem_nabla.md#frag-e01acc1d), [`MatrixPoly`](../Basic.lean/02-borelMul-and-9-more.md#frag-bf23200b), [`HasLeadingTerm`](04-HasLeadingTerm.md#frag-a24f42cf)</sub>
+<sub>`frag:48d56741` · L750–792 · uses [`columnOrder`](02-columnOrder.md#frag-6cf4e744), [`rowExpansion`](08-rowExpansion-and-1-more.md#frag-573f58b8), [`interlacing`](08-rowExpansion-and-1-more.md#frag-23fd4a8d), [`degree_rowExpansion_mem_interlacing`](19-degree_rowExpansion_mem_interlacing.md#frag-1bf98663), [`nabla`](../Basic.lean/02-borelMul-and-9-more.md#frag-0cf4fad0), [`HasLeadingTerm.leadingCoeff_mem_nabla`](20-HasLeadingTerm.leadingCoeff_mem_nabla.md#frag-e01acc1d), [`MatrixPoly`](../Basic.lean/02-borelMul-and-9-more.md#frag-bf23200b), [`HasLeadingTerm`](04-HasLeadingTerm.md#frag-a24f42cf) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

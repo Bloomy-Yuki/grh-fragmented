@@ -38,6 +38,7 @@ content_hash: 5ec76224bdb0
 
 **Depends on:**
 - [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocField`, `ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`proIwahori`](../../../../Lib/LocalGL/Iwahori/ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`reduceGL`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
@@ -72,7 +73,7 @@ lemma det_firstEntry_reduceGL_eq_one_of_mem_proIwahori {N : ℕ} [NeZero N] {g :
   exact ⟨Units.ext (det_eq_one_of_unitriangular entries),
     fun _ ↦ Units.ext ((entries 0 0 le_rfl).trans (one_apply_eq 0))⟩
 ```
-<sub>`frag:7aad5461` · L640–651 · uses [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`proIwahori`](../../../../Lib/LocalGL/Iwahori/ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`reduceGL`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`residueLineStabilizer`](19-residueLineStabilizer.md#frag-e2df1542), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`firstEntry`](21-firstEntry.md#frag-237e64bc), [`unitriangular`](../../../../Lib/General/Groups/BesselGroups.lean/11-unitriangular.md#frag-1d4775f4) +1 more</sub>
+<sub>`frag:7aad5461` · L640–651 · uses [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`proIwahori`](../../../../Lib/LocalGL/Iwahori/ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`reduceGL`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`residueLineStabilizer`](19-residueLineStabilizer.md#frag-e2df1542), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`firstEntry`](21-firstEntry.md#frag-237e64bc) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

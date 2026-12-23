@@ -37,12 +37,15 @@ content_hash: 0eb9c37e3435
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`targetForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac) · `src/New/UpperBound/Objects/Rows.lean`
 - [`levelPlaces`](../../../UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849) · `src/New/UpperBound/Objects/Rows.lean`
 - [`lastResidueLevel`](../../../UpperBound/Objects/RowChain.lean/11-lastResidueLevel.md#frag-3da28ce9) · `src/New/UpperBound/Objects/RowChain.lean`
 - [`lastLevelChar`](../../../UpperBound/Objects/RowChain.lean/20-lastLevelChar.md#frag-80caf2d0) · `src/New/UpperBound/Objects/RowChain.lean`
 - [`columnsY`, `lastEntry`](../../../UpperBound/Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d) · `src/New/UpperBound/Objects/Weights.lean`
 - [`lowerChainAtLevel`](../../../UpperBound/Objects/RowChain.lean/22-lowerChainAtLevel-and-1-more.md#frag-c0de42dc) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`LevelForm`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 
 **Used by:**
 - [`exists_inner_chain_eq`](10-exists_inner_chain_eq.md#frag-a67ad24a)
@@ -82,7 +85,7 @@ abbrev Θ (ϑ : D.MFoldTwist) :
       (lastLevelChar ϑ.toTameChar) D.columnsY (D.lastEntry D.m) :=
         D.lowerChainAtLevel ϑ ∘ₗ D.targetForms.subtype
 ```
-<sub>`frag:0af0119b` · L97–105 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`targetForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`levelPlaces`](../../../UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849), [`lastResidueLevel`](../../../UpperBound/Objects/RowChain.lean/11-lastResidueLevel.md#frag-3da28ce9), [`lastLevelChar`](../../../UpperBound/Objects/RowChain.lean/20-lastLevelChar.md#frag-80caf2d0), [`columnsY`](../../../UpperBound/Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d), [`lastEntry`](../../../UpperBound/Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d), [`lowerChainAtLevel`](../../../UpperBound/Objects/RowChain.lean/22-lowerChainAtLevel-and-1-more.md#frag-c0de42dc)</sub>
+<sub>`frag:0af0119b` · L97–105 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`targetForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`levelPlaces`](../../../UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849), [`lastResidueLevel`](../../../UpperBound/Objects/RowChain.lean/11-lastResidueLevel.md#frag-3da28ce9), [`lastLevelChar`](../../../UpperBound/Objects/RowChain.lean/20-lastLevelChar.md#frag-80caf2d0), [`columnsY`](../../../UpperBound/Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +109,7 @@ from forms of principal level on Y₀ to forms on Y_m, restricted to the target 
 on Y₀). -/
 def chainDeterminant (ϑ : D.MFoldTwist) : ℂ := ((D.Θ ϑ).normDet : ℂ) ^ 2
 ```
-<sub>`frag:bd454c9d` · L108–111 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`Θ`](#frag-0af0119b)</sub>
+<sub>`frag:bd454c9d` · L108–111 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Θ`](#frag-0af0119b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

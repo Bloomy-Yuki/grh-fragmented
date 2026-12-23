@@ -36,7 +36,9 @@ content_hash: 90c82e844a72
 **Source:** [`src/New/Spanning/RemainingTerms/OrthogonalLifts.lean` L65–78](../../../../../../src/New/Spanning/RemainingTerms/OrthogonalLifts.lean#L65-L78) · **File overview:** [OrthogonalLifts.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.MiddleIndex`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IndexNotBelow`, `eStarCols`](02-IndexNotBelow-and-2-more.md#frag-7503c273)
 - [`isotropicFramePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-9d469b50) · `src/New/Spanning/Bessel/Basic.lean`
@@ -87,7 +89,7 @@ structure IsOrthogonalLift (j : Fin (𝔰.ϱ + 2)) (γ : S.G E)
   them. -/
   dual : (eStarCols E j)ᴴ * S.ratGram * u = fromCols 1 0
 ```
-<sub>`frag:096cec27` · L65–78 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IndexNotBelow`](02-IndexNotBelow-and-2-more.md#frag-7503c273), [`isotropicFramePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-9d469b50), [`ratGram`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-44245809), [`eStarCols`](02-IndexNotBelow-and-2-more.md#frag-ab4aad06)</sub>
+<sub>`frag:096cec27` · L65–78 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IndexNotBelow`](02-IndexNotBelow-and-2-more.md#frag-7503c273), [`isotropicFramePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-9d469b50), [`ratGram`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

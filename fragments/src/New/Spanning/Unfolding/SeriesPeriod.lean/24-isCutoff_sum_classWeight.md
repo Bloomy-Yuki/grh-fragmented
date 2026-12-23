@@ -38,6 +38,13 @@ content_hash: cdb1a7973639
 
 **Depends on:**
 - [`Fits`](../PoincareSeries.lean/02-Fits.md#frag-0d753256) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`IsCutoff`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-971a1f9e) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`ratBessel`](../../../../Lib/Weil/Periods/Grading.lean/11-ratBessel.md#frag-a9be8114) · `src/Lib/Weil/Periods/Grading.lean`
@@ -78,7 +85,7 @@ lemma isCutoff_sum_classWeight (h : S.Fits V l kw Y η) [S.IsAdmissible] :
     IsCutoff (count : Measure (Y.ratBessel.subgroupOf Y.besselGroup))
       fun r : Y.besselGroup ↦ ∑ c : S.Classes, h.classWeight c r := by
 ```
-<sub>`frag:90150e76` · L537–542 · uses [`Fits`](../PoincareSeries.lean/02-Fits.md#frag-0d753256), [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`IsCutoff`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-971a1f9e), [`ratBessel`](../../../../Lib/Weil/Periods/Grading.lean/11-ratBessel.md#frag-a9be8114), [`besselGroup`](../../../../Lib/Weil/Periods/Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`classWeight`](22-classWeight.md#frag-3418459c)</sub>
+<sub>`frag:90150e76` · L537–542 · uses [`Fits`](../PoincareSeries.lean/02-Fits.md#frag-0d753256), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -134,7 +141,7 @@ TODO(agent): one line saying what this block is.
         (hι.tsum_eq fun γ hγ ↦ (h_ne γ d hγ).2).symm
     _ = 1 := by simp only [h_term, tsum_classCutoff_realHomeomorph]
 ```
-<sub>`frag:de8b60dd` · L544–579 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`classPoint`](../PoincareSeries.lean/32-classPoint.md#frag-9dace67d), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`stdPrincipalLevel`](../PoincareSeries.lean/03-stdPrincipalLevel.md#frag-ee28c16d), [`exists_ratBessel_mul_mem_coset`](20-exists_ratBessel_mul_mem_coset.md#frag-a8f77e24), [`ratBessel`](../../../../Lib/Weil/Periods/Grading.lean/11-ratBessel.md#frag-a9be8114), [`besselGroup`](../../../../Lib/Weil/Periods/Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89) +9 more</sub>
+<sub>`frag:de8b60dd` · L544–579 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`classPoint`](../PoincareSeries.lean/32-classPoint.md#frag-9dace67d), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`stdPrincipalLevel`](../PoincareSeries.lean/03-stdPrincipalLevel.md#frag-ee28c16d), [`exists_ratBessel_mul_mem_coset`](20-exists_ratBessel_mul_mem_coset.md#frag-a8f77e24) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

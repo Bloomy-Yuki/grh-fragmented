@@ -38,6 +38,8 @@ content_hash: e2f4d71e99c1
 
 **Depends on:**
 - [`Translations`, `translateDatum`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66) · `src/New/UpperBound/Objects/Columns.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -46,6 +48,7 @@ content_hash: e2f4d71e99c1
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d) · `src/New/UpperBound/Objects/Columns.lean`
 - [`standardData`, `intVacuum`](../../../Derivatives/Vacuum/IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-94ce4047) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`projOn`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`projOn_finHeisenbergOp`](../../../../Lib/Weil/Construction/VacuumProjections.lean/28-projOn_finHeisenbergOp.md#frag-b5a71178) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`boxIndicator_apply`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/05-boxIndicator_apply-and-2-more.md#frag-8b4d167b) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`isSplitLevel_nonInducedPlaces`](../SetupAtLevel.lean/04-isSplitLevel_nonInducedPlaces.md#frag-7a783fd8) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
@@ -78,7 +81,7 @@ lemma projOn_translateDatum_mem_standardData (x : D.Translations) (j : ℕ) (δ 
     (D.homX j).projOn 𝔪.places (D.translateDatum x j).1 ∈
       Parameters.standardData (p := D.N) (D.homX j) δ := by
 ```
-<sub>`frag:31d938ba` · L133–143 · uses [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`places`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`nonInducedPlaces`](../SetupAtLevel.lean/02-nonInducedPlaces.md#frag-dadef0a9), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d) +2 more</sub>
+<sub>`frag:31d938ba` · L133–143 · uses [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`places`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`nonInducedPlaces`](../SetupAtLevel.lean/02-nonInducedPlaces.md#frag-dadef0a9) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +113,7 @@ TODO(agent): one line saying what this block is.
       (idem_mul_mem_Ô.1 hx_box w hw_box)
   · simp
 ```
-<sub>`frag:3f2bdf18` · L145–156 · uses [`projOn_finHeisenbergOp`](../../../../Lib/Weil/Construction/VacuumProjections.lean/28-projOn_finHeisenbergOp.md#frag-b5a71178), [`intVacuum`](../../../Derivatives/Vacuum/IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-e0079d18), [`boxIndicator_apply`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/05-boxIndicator_apply-and-2-more.md#frag-8b4d167b), [`places`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`isSplitLevel_nonInducedPlaces`](../SetupAtLevel.lean/04-isSplitLevel_nonInducedPlaces.md#frag-7a783fd8), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +2 more</sub>
+<sub>`frag:3f2bdf18` · L145–156 · uses [`projOn_finHeisenbergOp`](../../../../Lib/Weil/Construction/VacuumProjections.lean/28-projOn_finHeisenbergOp.md#frag-b5a71178), [`intVacuum`](../../../Derivatives/Vacuum/IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-e0079d18), [`boxIndicator_apply`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/05-boxIndicator_apply-and-2-more.md#frag-8b4d167b), [`places`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`isSplitLevel_nonInducedPlaces`](../SetupAtLevel.lean/04-isSplitLevel_nonInducedPlaces.md#frag-7a783fd8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

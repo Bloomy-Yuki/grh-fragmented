@@ -36,7 +36,7 @@ content_hash: 1ac735555a63
 **Source:** [`src/Lib/Cohomology/TorsionTheories.lean` L715–729](../../../../../src/Lib/Cohomology/TorsionTheories.lean#L715-L729) · **File overview:** [TorsionTheories.lean](README.md)
 
 **Depends on:**
-- [`locConstAlong`, `ringOf`](19-InvertsPrime-and-4-more.md#frag-e376fe5f)
+- [`locConstAlong`, `TestOver`, `ringOf`](19-InvertsPrime-and-4-more.md#frag-e376fe5f)
 
 **Used by:**
 - [`Theory.locallyConstant`](31-Theory.locallyConstant.md#frag-2195e6c8)
@@ -68,7 +68,7 @@ lemma exists_locConst_eq_const {c : C} (s : locConstAlong g c)
   -- once `a` is a unit, every prime `Q` at `d` pulls back into `D(a)`, where `s` is constant
   exact h_const (Q.asIdeal.notMem_of_isUnit hf)
 ```
-<sub>`frag:61905323` · L715–729 · uses [`locConstAlong`](19-InvertsPrime-and-4-more.md#frag-e376fe5f), [`ringOf`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb)</sub>
+<sub>`frag:61905323` · L715–729 · uses [`locConstAlong`](19-InvertsPrime-and-4-more.md#frag-e376fe5f), [`TestOver`](19-InvertsPrime-and-4-more.md#frag-42ca373d), [`ringOf`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

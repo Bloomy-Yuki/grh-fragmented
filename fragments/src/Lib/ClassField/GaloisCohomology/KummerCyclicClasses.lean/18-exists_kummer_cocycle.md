@@ -41,10 +41,10 @@ content_hash: "5676e1004755"
 - [`Z1`](../ContinuousCocycles.lean/03-Z1.md#frag-57b184f5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`rootPowHom`](../../Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`H0`, `coboundary`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2734ad78) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`exists_nsmul`](05-exists_nsmul.md#frag-76664a9e)
 - [`cyclotomicCharMod_eq_one_iff`](../../Places/DecompositionCyclotomic.lean/11-cyclotomicCharMod_eq_one_iff.md#frag-5de03c8e) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
-- [`coboundary`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-713ebdd2) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
 - [`valuation_smul_div_sub_lt_one`](../../Local/ArtinMap.lean/29-valuation_smul_div_sub_lt_one.md#frag-f1528acf) · `src/Lib/ClassField/Local/ArtinMap.lean`
@@ -71,7 +71,7 @@ lemma exists_kummer_cocycle [IsAlgClosed Ω] [CharZero Ω] {n : ℕ} [NeZero n]
       ∀ b : (unitsModule Γ).V, n • b = x.val → ∀ g : Γ,
         (rootPowHom Ω n).val (f.val g) = unitsRep g b - b := by
 ```
-<sub>`frag:8a33f517` · L444–454 · uses [`cyclotomicCharMod`](../ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`unitsModule`](06-unitsModule-and-3-more.md#frag-ad41d816), [`Z1`](../ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`rootPowHom`](../../Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba)</sub>
+<sub>`frag:8a33f517` · L444–454 · uses [`cyclotomicCharMod`](../ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`unitsModule`](06-unitsModule-and-3-more.md#frag-ad41d816), [`Z1`](../ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`rootPowHom`](../../Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`H0`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2734ad78)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

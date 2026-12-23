@@ -36,7 +36,8 @@ content_hash: ad65fdcc6f40
 **Source:** [`src/Lib/Weil/Unramified/HeckeGL.lean` L414–419](../../../../../../src/Lib/Weil/Unramified/HeckeGL.lean#L414-L419) · **File overview:** [HeckeGL.lean](README.md)
 
 **Depends on:**
-- [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`LocField`, `ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_mem_basicDoubleCoset_residueKer_eq`](20-exists_mem_basicDoubleCoset_residueKer_eq.md#frag-48927531)
 
 **Used by:**
@@ -82,7 +83,7 @@ double coset, K = GL_n(O_w). -/
 def basicCosetRep : GL n (LocField w) :=
   (exists_mem_basicDoubleCoset_residueKer_eq U).choose
 ```
-<sub>`frag:5520d580` · L414–419 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`exists_mem_basicDoubleCoset_residueKer_eq`](20-exists_mem_basicDoubleCoset_residueKer_eq.md#frag-48927531)</sub>
+<sub>`frag:5520d580` · L414–419 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`exists_mem_basicDoubleCoset_residueKer_eq`](20-exists_mem_basicDoubleCoset_residueKer_eq.md#frag-48927531), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

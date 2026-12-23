@@ -36,7 +36,7 @@ content_hash: 02b760f1297b
 **Source:** [`src/Lib/Adelic/Adeles/Basic.lean` L939–942](../../../../../../src/Lib/Adelic/Adeles/Basic.lean#L939-L942) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9)
+- [`𝔸f`, `FinPlace`](03-instance-priority-and-9-more.md#frag-920b21c9)
 - [`conjLoc`](38-conjLoc.md#frag-9d6f7cc7)
 
 **Used by:**
@@ -62,7 +62,7 @@ map of completions `conjLoc`, of the component of `x` at the conjugate place `st
 @[simp]
 lemma finAdele_star_apply (x : 𝔸f E) : star x w = conjLoc (star_star w) (x (star w)) := rfl
 ```
-<sub>`frag:11b6f813` · L939–942 · uses [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9), [`conjLoc`](38-conjLoc.md#frag-9d6f7cc7)</sub>
+<sub>`frag:11b6f813` · L939–942 · uses [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d), [`conjLoc`](38-conjLoc.md#frag-9d6f7cc7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

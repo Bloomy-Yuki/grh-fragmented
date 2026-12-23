@@ -38,12 +38,14 @@ content_hash: a36b717b997b
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`PlaceData.IsCut`](02-PlaceData.headDensity-and-9-more.md#frag-e97cb293)
 - [`besselOrbitalIntegral`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-89bb452c) · `src/New/Spanning/Bessel/Basic.lean`
 - [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`Gauge.isCompact_hasMatrixSize`](09-PlaceData.partialGroupMeasure_top-and-1-more.md#frag-751c43d9)
-- [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Gauge.hasMatrixSize_of_ne_zero`](14-Gauge.hasMatrixSize_of_ne_zero.md#frag-42bc1d84)
 
 **Used by:**
@@ -76,7 +78,7 @@ theorem Gauge.inner_besselOrbitalIntegral {p q : ℕ → Aˣ} {W : T.G → Eucli
       ∫ z : T.G × T.G, ⟪W z.1, W z.2⟫_ℂ *
         conj ⟪W ((weylElem 𝔰.ϱ p * x)⁻¹ * z.1), W ((weylElem 𝔰.ϱ q * x)⁻¹ * z.2)⟫_ℂ ∂μ.prod μ := by
 ```
-<sub>`frag:561dd581` · L367–380 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`PlaceData.IsCut`](02-PlaceData.headDensity-and-9-more.md#frag-e97cb293), [`besselOrbitalIntegral`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-89bb452c), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221)</sub>
+<sub>`frag:561dd581` · L367–380 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`PlaceData.IsCut`](02-PlaceData.headDensity-and-9-more.md#frag-e97cb293), [`besselOrbitalIntegral`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-89bb452c), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +131,7 @@ TODO(agent): one line saying what this block is.
         _root_.map_sum, map_mul, conj_conj]
       exact sum_congr rfl fun i _ ↦ sum_congr rfl fun i' _ ↦ by ring
 ```
-<sub>`frag:39242b11` · L382–414 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221), [`Gauge.isCompact_hasMatrixSize`](09-PlaceData.partialGroupMeasure_top-and-1-more.md#frag-751c43d9), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Gauge.hasMatrixSize_of_ne_zero`](14-Gauge.hasMatrixSize_of_ne_zero.md#frag-42bc1d84), [`besselOrbitalIntegral`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-89bb452c)</sub>
+<sub>`frag:39242b11` · L382–414 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221), [`Gauge.isCompact_hasMatrixSize`](09-PlaceData.partialGroupMeasure_top-and-1-more.md#frag-751c43d9), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Gauge.hasMatrixSize_of_ne_zero`](14-Gauge.hasMatrixSize_of_ne_zero.md#frag-42bc1d84), [`besselOrbitalIntegral`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-89bb452c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

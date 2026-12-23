@@ -40,6 +40,8 @@ content_hash: 22c2aa5f7b58
 
 **Depends on:**
 - [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`agreeWithOneOn`](../../../../Lib/General/Groups/BesselGroups.lean/10-agreeWithOneOn.md#frag-595602a9) · `src/Lib/General/Groups/BesselGroups.lean`
 
@@ -55,6 +57,12 @@ content_hash: 22c2aa5f7b58
 - [`exists_eichler_mem_latticeStabilizer`](../Climbing.lean/49-exists_eichler_mem_latticeStabilizer.md#frag-91062a7d) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`exists_reduction_eq_of_invAdjoint`](../ReducedGroups.lean/15-exists_reduction_eq_of_invAdjoint.md#frag-b4c584cc) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
 - [`mem_reducedImage_iff_forall_place`](../ReducedGroups.lean/20-mem_reducedImage_iff_forall_place.md#frag-fc878362) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
+- [`IsFillingData.exists_injective_mem_besselU_and_isIntegralOff`](../../MainTerm/GlobalToLocal.lean/27-IsFillingData.exists_injective_mem_besselU_and_isIntegralOff.md#frag-01ed0471) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`IsFillingData.exists_scaledSiegelConst_eq_and_massRatio_le`](../../MainTerm/SiegelTopBound.lean/11-IsFillingData.exists_scaledSiegelConst_eq_and_massRatio_le.md#frag-448585ad) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`IsFillingData.testFunction_mulVec`](../../MainTerm/SiegelTopBound.lean/14-IsFillingData.testFunction_mulVec.md#frag-734f1e39) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`adelicToInf_mem_besselU`](../BesselFormula.lean/08-coe_realCoordsHomeomorph-and-2-more.md#frag-5e9140a6) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`extendedBesselChar_toPlaces_eq_reducedChar`](../Moments.lean/31-extendedBesselChar_toPlaces_eq_reducedChar.md#frag-497d9700) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`adelicToFin_adelicEquiv_mem_besselU`](../SeriesPeriod.lean/17-adelicToFin_adelicEquiv_mem_besselU.md#frag-c2e36ff0) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`eq_and_mem_classUnipotent_of_besselS`](46-eq_and_mem_classUnipotent_of_besselS.md#frag-8116b4fe)
 - [`mem_besselU_of_reduction_eq_one`](../Moments.lean/27-mem_besselU_of_reduction_eq_one.md#frag-8787b5d4) · `src/New/Spanning/Unfolding/Moments.lean`
 - [`translateByClassReps_mem_besselS`](../SquareExpansion.lean/11-translateByClassReps_mem_besselS.md#frag-a7ba4056) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
@@ -77,7 +85,7 @@ lemma map_splitGram_latticeMiddle (f : R →+* R') :
     (S.latticeMiddle R).splitGram.map f = (S.latticeMiddle R').splitGram := by
   aesop (add simp [fromBlocks_map, fromCols_map, fromRows_map])
 ```
-<sub>`frag:60168097` · L77–83 · uses [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba)</sub>
+<sub>`frag:60168097` · L77–83 · uses [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +113,7 @@ lemma _root_.Membership.mem.map_mem_agreeWithOneOn (f : R →+* R')
     GeneralLinearGroup.map f γ.val ∈ agreeWithOneOn r R' hr := by
   aesop (add simp [Subgroup.mem_subgroupOf, Matrix.one_apply])
 ```
-<sub>`frag:52404454` · L86–93 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`agreeWithOneOn`](../../../../Lib/General/Groups/BesselGroups.lean/10-agreeWithOneOn.md#frag-595602a9)</sub>
+<sub>`frag:52404454` · L86–93 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`agreeWithOneOn`](../../../../Lib/General/Groups/BesselGroups.lean/10-agreeWithOneOn.md#frag-595602a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

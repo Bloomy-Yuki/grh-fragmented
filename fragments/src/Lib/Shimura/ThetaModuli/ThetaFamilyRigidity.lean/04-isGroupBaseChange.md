@@ -37,7 +37,9 @@ content_hash: 69b0409b41c6
 
 **Depends on:**
 - [`IsGroupBaseChange`](../../AbelianScheme/Basic.lean/05-IsGroupBaseChange.md#frag-84896f30) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
-- [`toFamily`](03-ThetaObject-and-2-more.md#frag-285c99f5)
+- [`ThetaObject`, `toFamily`](03-ThetaObject-and-2-more.md#frag-86d716ff)
+- [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`isGroupBaseChange_counit`](../../AbelianScheme/Pairings.lean/06-isGroupBaseChange_counit.md#frag-220c984b) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
 
 **Used by:**
@@ -74,7 +76,7 @@ content_hash: 69b0409b41c6
 respects the group law and the `𝓞 E`-action. -/
 lemma isGroupBaseChange : IsGroupBaseChange x x.toFamily := isGroupBaseChange_counit _
 ```
-<sub>`frag:5a5662c8` · L137–139 · uses [`IsGroupBaseChange`](../../AbelianScheme/Basic.lean/05-IsGroupBaseChange.md#frag-84896f30), [`toFamily`](03-ThetaObject-and-2-more.md#frag-285c99f5), [`isGroupBaseChange_counit`](../../AbelianScheme/Pairings.lean/06-isGroupBaseChange_counit.md#frag-220c984b)</sub>
+<sub>`frag:5a5662c8` · L137–139 · uses [`IsGroupBaseChange`](../../AbelianScheme/Basic.lean/05-IsGroupBaseChange.md#frag-84896f30), [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`toFamily`](03-ThetaObject-and-2-more.md#frag-285c99f5), [`isGroupBaseChange_counit`](../../AbelianScheme/Pairings.lean/06-isGroupBaseChange_counit.md#frag-220c984b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

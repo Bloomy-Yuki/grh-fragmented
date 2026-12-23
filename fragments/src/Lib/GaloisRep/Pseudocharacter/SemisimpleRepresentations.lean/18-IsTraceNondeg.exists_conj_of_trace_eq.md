@@ -48,7 +48,9 @@ content_hash: d2fe05546131
 - [`exists_piMatrix_retract`](13-exists_piMatrix_retract.md#frag-bdec80db)
 
 **Used by:**
+- [`New.GaloisRep.exists_attached_of_open_subgroups`](../../Main/OddRank.lean/14-New.GaloisRep.exists_attached_of_open_subgroups.md#frag-f6b87e97) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`exists_blockDiagonal_lattice`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/18-exists_blockDiagonal_lattice.md#frag-3f3dddd2) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`isFiniteTypeAt_and_hasJumpsAt_of_conjPlace`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/17-isFiniteTypeAt_and_hasJumpsAt_of_conjPlace.md#frag-4c6134ec) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 <!-- /frag:links -->
 
 <a id="frag-8d8d3554"></a>

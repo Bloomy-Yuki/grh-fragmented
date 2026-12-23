@@ -41,6 +41,8 @@ content_hash: e17fdeb24a68
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`radicalSubgroup`](15-radicalSubgroup.md#frag-78d0b786)
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`hermitianPart`](10-RadicalCoord-and-2-more.md#frag-a4351673)
@@ -70,7 +72,7 @@ lemma mem_radicalSubgroup_iff (g : G E t') :
   ⟨fun ⟨⟨c, b⟩, hg⟩ ↦ ⟨c, b, hg⟩,
     fun ⟨c, b, hg⟩ ↦ ⟨(c, hermitianPart b), (radicalPoint_hermitianPart X c b).trans hg⟩⟩
 ```
-<sub>`frag:ccc0bcde` · L307–313 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`radicalSubgroup`](15-radicalSubgroup.md#frag-78d0b786), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`hermitianPart`](10-RadicalCoord-and-2-more.md#frag-a4351673), [`radicalPoint_hermitianPart`](12-radicalPoint_hermitianPart.md#frag-21d2103b)</sub>
+<sub>`frag:ccc0bcde` · L307–313 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`radicalSubgroup`](15-radicalSubgroup.md#frag-78d0b786), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`hermitianPart`](10-RadicalCoord-and-2-more.md#frag-a4351673), [`radicalPoint_hermitianPart`](12-radicalPoint_hermitianPart.md#frag-21d2103b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +95,7 @@ lemma radicalElement_mem_radicalSubgroup (c : Matrix r Unit (𝔸 E)) (b : Matri
     X.radicalElement c b ∈ radicalSubgroup X :=
   (mem_radicalSubgroup_iff X _).2 ⟨c, b, rfl⟩
 ```
-<sub>`frag:02e297d5` · L316–318 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`radicalSubgroup`](15-radicalSubgroup.md#frag-78d0b786), [`mem_radicalSubgroup_iff`](#frag-ccc0bcde)</sub>
+<sub>`frag:02e297d5` · L316–318 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`radicalSubgroup`](15-radicalSubgroup.md#frag-78d0b786), [`mem_radicalSubgroup_iff`](#frag-ccc0bcde)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

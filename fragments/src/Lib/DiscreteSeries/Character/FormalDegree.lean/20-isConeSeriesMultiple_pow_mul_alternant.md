@@ -42,6 +42,7 @@ content_hash: be09c56677bf
 - [`alternant`](../WeylCharacterFormula.lean/06-alternant-and-1-more.md#frag-c5a3ed4e) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`coeff_alternant_self`](11-coeff_alternant_self.md#frag-18d3238b)
 - [`HCParam.rootCone`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0fc7589d) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 
 **Used by:**
 - [`formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent`](21-formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent.md#frag-f78c6e52)
@@ -66,7 +67,7 @@ lemma isConeSeriesMultiple_pow_mul_alternant {ε : n → ℤˣ} (l : HCParam ε)
   ⟨(alternant ε κ).coeff, coeff_mul_apply_left _ _, coeff_alternant_self ε hκ,
     fun γ hγ ↦ ⟨κ, hγ, by simp [rootCone]⟩⟩
 ```
-<sub>`frag:667faa04` · L406–414 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`New.Orbital.IsConeSeriesMultiple`](../MultiplicityOrbitalIntegral.lean/08-New.Orbital.IsConeSeriesMultiple.md#frag-c9f9821c), [`alternant`](../WeylCharacterFormula.lean/06-alternant-and-1-more.md#frag-c5a3ed4e), [`coeff_alternant_self`](11-coeff_alternant_self.md#frag-18d3238b), [`HCParam.rootCone`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0fc7589d)</sub>
+<sub>`frag:667faa04` · L406–414 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`New.Orbital.IsConeSeriesMultiple`](../MultiplicityOrbitalIntegral.lean/08-New.Orbital.IsConeSeriesMultiple.md#frag-c9f9821c), [`alternant`](../WeylCharacterFormula.lean/06-alternant-and-1-more.md#frag-c5a3ed4e), [`coeff_alternant_self`](11-coeff_alternant_self.md#frag-18d3238b), [`HCParam.rootCone`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0fc7589d), [`_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: 2606fd611cdb
 
 **Depends on:**
 - [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`measurableSet_floorGroup`](38-measurableSet_floorGroup-and-2-more.md#frag-464b56f5)
 
 **Used by:**
@@ -64,7 +66,7 @@ lemma ae_mem_mconv (hμ : ∀ᵐ x : T.G ∂μ, x ∈ S) (hν : ∀ᵐ x : T.G �
   (ae_map_iff (by fun_prop) hS).2
     (.mono (measure_prod_compl_eq_zero hμ hν) fun _ hx ↦ S.mul_mem hx.1 hx.2)
 ```
-<sub>`frag:9d53a671` · L959–965 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`measurableSet_floorGroup`](38-measurableSet_floorGroup-and-2-more.md#frag-464b56f5)</sub>
+<sub>`frag:9d53a671` · L959–965 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`measurableSet_floorGroup`](38-measurableSet_floorGroup-and-2-more.md#frag-464b56f5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

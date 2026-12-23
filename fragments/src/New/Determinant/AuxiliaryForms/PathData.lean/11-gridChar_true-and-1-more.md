@@ -37,6 +37,9 @@ content_hash: a60d82e53925
 
 **Depends on:**
 - [`gridChar`](10-gridKernel-and-2-more.md#frag-9fddc4d7)
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`liftChar`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-88c5ea09) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0) · `src/Lib/Weil/DualPair/Defs.lean`
 
@@ -57,7 +60,7 @@ lemma gridChar_true :
       D.liftChar (ϑ.pow (l + 1)) (l + 1) * WeilData.upsilonU1 ^ (card n / 2) :=
   rfl
 ```
-<sub>`frag:0a3cf518` · L199–202 · uses [`gridChar`](10-gridKernel-and-2-more.md#frag-9fddc4d7), [`liftChar`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-88c5ea09), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0)</sub>
+<sub>`frag:0a3cf518` · L199–202 · uses [`gridChar`](10-gridKernel-and-2-more.md#frag-9fddc4d7), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`liftChar`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-88c5ea09), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -81,7 +84,7 @@ lemma gridChar_false :
       D.liftChar .one (l + 1) * WeilData.upsilonU1 ^ ((card n + 1) / 2) :=
   rfl
 ```
-<sub>`frag:f157cb8c` · L205–208 · uses [`gridChar`](10-gridKernel-and-2-more.md#frag-9fddc4d7), [`liftChar`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-88c5ea09), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0)</sub>
+<sub>`frag:f157cb8c` · L205–208 · uses [`gridChar`](10-gridKernel-and-2-more.md#frag-9fddc4d7), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`liftChar`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-88c5ea09), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

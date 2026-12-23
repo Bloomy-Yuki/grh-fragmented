@@ -45,6 +45,7 @@ content_hash: 408c28a8854f
 - [`evalPlaces_adeleOfLocal`, `adeleOfLocal_evalPlaces`](../../../Adelic/Adeles/SemilocalProducts.lean/07-continuous_evalPlaces-and-2-more.md#frag-6ae08eed) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 - [`mem_O_locProd`](../../../Adelic/Adeles/LocalFactors.lean/23-mem_O_locProd.md#frag-df9b73f1) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`idem_mul_mem_Ô`](../../../Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-e709dba6) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`_root_.Set.IsConjDisjoint`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/05-_root_.Set.IsConjDisjoint.md#frag-9915de0b) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
 - [`schrodingerOp_vacElem_of_isEmpty`](../../../SiegelWeil/Tower/FunctionalEquation.lean/10-schrodingerOp_vacElem_of_isEmpty.md#frag-0a7ed2e9) · `src/Lib/SiegelWeil/Tower/FunctionalEquation.lean`
@@ -125,7 +126,7 @@ lemma SplitTameChar.readsAt : ReadsAt 𝔠.ramifiedPlaces (evalPlaces 𝔠.ramif
     evalPlaces_adeleOfLocal _, adeleOfLocal_evalPlaces _⟩
   simp [mem_O_locProd, idem_mul_mem_Ô]
 ```
-<sub>`frag:1d478c15` · L302–309 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`ReadsAt`](09-ReadsAt.md#frag-51a62771), [`evalPlaces`](../../../Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`adeleOfLocal`](../../../Adelic/Adeles/SemilocalProducts.lean/04-adeleOfLocal.md#frag-d5624d68), [`continuous_adeleOfLocal`](../../../Adelic/Adeles/SemilocalProducts.lean/06-continuous_adeleOfLocal.md#frag-be5f6b21), [`evalPlaces_adeleOfLocal`](../../../Adelic/Adeles/SemilocalProducts.lean/07-continuous_evalPlaces-and-2-more.md#frag-6ae08eed), [`adeleOfLocal_evalPlaces`](../../../Adelic/Adeles/SemilocalProducts.lean/07-continuous_evalPlaces-and-2-more.md#frag-b1a7c8d5) +2 more</sub>
+<sub>`frag:1d478c15` · L302–309 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`ReadsAt`](09-ReadsAt.md#frag-51a62771), [`evalPlaces`](../../../Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`adeleOfLocal`](../../../Adelic/Adeles/SemilocalProducts.lean/04-adeleOfLocal.md#frag-d5624d68), [`continuous_adeleOfLocal`](../../../Adelic/Adeles/SemilocalProducts.lean/06-continuous_adeleOfLocal.md#frag-be5f6b21), [`evalPlaces_adeleOfLocal`](../../../Adelic/Adeles/SemilocalProducts.lean/07-continuous_evalPlaces-and-2-more.md#frag-6ae08eed), [`adeleOfLocal_evalPlaces`](../../../Adelic/Adeles/SemilocalProducts.lean/07-continuous_evalPlaces-and-2-more.md#frag-b1a7c8d5) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

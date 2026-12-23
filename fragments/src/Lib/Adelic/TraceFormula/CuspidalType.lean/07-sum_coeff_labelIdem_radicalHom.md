@@ -45,8 +45,10 @@ content_hash: 045efd29865f
 - [`finMean`, `IsIrreducibleChar`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-a5112aef) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`finMean_labelChar_radicalHom`](06-finMean_labelChar_radicalHom.md#frag-3b0ae107)
 - [`IsLabel.isIrreducibleChar_labelChar`](../../../LocalGL/Green/LabelCharacters.lean/11-IsLabel.isIrreducibleChar_labelChar.md#frag-615359e8) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
+- [`IsChar.asAlgebraHom_groupAlgElem_eq_zero`](../../../General/Groups/CharacterTheory.lean/40-IsChar.asAlgebraHom_groupAlgElem_eq_zero.md#frag-2f3bfcbe) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`asAlgebraHom_eq_sum`](../../../General/Groups/CharacterTheory.lean/19-IsClassFunction.commute-and-1-more.md#frag-498893a3) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`isClassFunction_evalGL`](../../../LocalGL/Shintani/CosetDescent.lean/05-Lift.hasCommonLift-and-4-more.md#frag-daf992b5) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
+- [`Hall.evalGL`](../../../LocalGL/Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 
 **Used by:**
 - [`sum_coeff_tupleIdem_radicalHom`](11-sum_coeff_tupleIdem_radicalHom.md#frag-69bc4344)
@@ -127,7 +129,7 @@ TODO(agent): one line saying what this block is.
 
 end FiniteField
 ```
-<sub>`frag:e768ace1` · L136–168 · uses [`labelChar`](../../../LocalGL/Green/TauFunctions.lean/07-labelChar.md#frag-98ba994b), [`faithfulChar`](../../../LocalGL/Green/TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-25054dd5), [`radicalHom`](../../../General/LinearAlgebra/IdempotentRadical.lean/04-radicalHom.md#frag-c2332a7e), [`isIdempotentElem_coordProjector`](../TestFunction.lean/11-isIdempotentElem_coordProjector.md#frag-f2a443e9), [`finMean`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-a5112aef), [`finMean_labelChar_radicalHom`](06-finMean_labelChar_radicalHom.md#frag-3b0ae107), [`IsIrreducibleChar`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-2be047f6), [`IsLabel.isIrreducibleChar_labelChar`](../../../LocalGL/Green/LabelCharacters.lean/11-IsLabel.isIrreducibleChar_labelChar.md#frag-615359e8) +3 more</sub>
+<sub>`frag:e768ace1` · L136–168 · uses [`labelChar`](../../../LocalGL/Green/TauFunctions.lean/07-labelChar.md#frag-98ba994b), [`faithfulChar`](../../../LocalGL/Green/TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-25054dd5), [`radicalHom`](../../../General/LinearAlgebra/IdempotentRadical.lean/04-radicalHom.md#frag-c2332a7e), [`isIdempotentElem_coordProjector`](../TestFunction.lean/11-isIdempotentElem_coordProjector.md#frag-f2a443e9), [`finMean`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-a5112aef), [`finMean_labelChar_radicalHom`](06-finMean_labelChar_radicalHom.md#frag-3b0ae107), [`IsIrreducibleChar`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-2be047f6), [`IsLabel.isIrreducibleChar_labelChar`](../../../LocalGL/Green/LabelCharacters.lean/11-IsLabel.isIrreducibleChar_labelChar.md#frag-615359e8) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

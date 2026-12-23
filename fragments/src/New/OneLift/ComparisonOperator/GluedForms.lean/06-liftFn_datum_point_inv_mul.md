@@ -38,12 +38,16 @@ content_hash: 090f5890b469
 
 **Depends on:**
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`genResidue`](../GluedLattices.lean/12-genResidue.md#frag-e006f3f8) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`DividedSplitting`](../GluedLattices.lean/08-DividedSplitting.md#frag-85c0d5e6) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`reduceToChosenModulusSq`](../GluedLattices.lean/05-reduceToChosenModulusSq.md#frag-cf5edfd3) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Rows.levelResidueAt`](../../../../Lib/General/Algebra/LevelModulus.lean/06-Rows.levelResidueAt.md#frag-d2918acb) · `src/Lib/General/Algebra/LevelModulus.lean`
 - [`vecToMatrix`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`DividedLattice`](../GluedLattices.lean/16-DividedLattice.md#frag-3ebcc43a) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`DividedLattice.reducedInverse`](../GluedLattices.lean/17-DividedLattice.reducedInverse-and-1-more.md#frag-85d55352) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`liftFn`](../../../../Lib/Weil/DualPair/Defs.lean/13-liftFn.md#frag-62711b29) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Gf.coe_inv`](../../../../Lib/Adelic/Unitary/Defs.lean/11-Gf.coe_mul-and-6-more.md#frag-116173da) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`factor_reduction`](../../../../Lib/Weil/DualPair/Defs.lean/27-factor_reduction.md#frag-ab4c0aae) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Rows.modulusResidue_reduction`](../../../../Lib/Weil/DualPair/KernelDecay.lean/16-Rows.modulusResidue_reduction.md#frag-caf2109c) · `src/Lib/Weil/DualPair/KernelDecay.lean`
@@ -93,7 +97,7 @@ lemma liftFn_datum_point_inv_mul (x : n × r → 𝔸f E) :
               ((T.map (levelResidueAt (inr i))).submatrix O.incl id).det
           else 0) ∘ vecToMatrix) x := by
 ```
-<sub>`frag:ed67dc14` · L176–200 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`genResidue`](../GluedLattices.lean/12-genResidue.md#frag-e006f3f8), [`reduceToChosenModulusSq`](../GluedLattices.lean/05-reduceToChosenModulusSq.md#frag-cf5edfd3), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`Rows.levelResidueAt`](../../../../Lib/General/Algebra/LevelModulus.lean/06-Rows.levelResidueAt.md#frag-d2918acb), [`vecToMatrix`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`DividedLattice.reducedInverse`](../GluedLattices.lean/17-DividedLattice.reducedInverse-and-1-more.md#frag-85d55352)</sub>
+<sub>`frag:ed67dc14` · L176–200 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`genResidue`](../GluedLattices.lean/12-genResidue.md#frag-e006f3f8), [`DividedSplitting`](../GluedLattices.lean/08-DividedSplitting.md#frag-85c0d5e6), [`reduceToChosenModulusSq`](../GluedLattices.lean/05-reduceToChosenModulusSq.md#frag-cf5edfd3), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`Rows.levelResidueAt`](../../../../Lib/General/Algebra/LevelModulus.lean/06-Rows.levelResidueAt.md#frag-d2918acb), [`vecToMatrix`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -150,7 +154,7 @@ TODO(agent): one line saying what this block is.
         ← map_sum, Matrix.one_apply] using congrArg (V.genResidue * ·) (h_cond i j)
     all_goals rfl
 ```
-<sub>`frag:14f3ac74` · L202–238 · uses [`vecToMatrix`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`DividedLattice.reducedInverse`](../GluedLattices.lean/17-DividedLattice.reducedInverse-and-1-more.md#frag-85d55352), [`Gf.coe_inv`](../../../../Lib/Adelic/Unitary/Defs.lean/11-Gf.coe_mul-and-6-more.md#frag-116173da), [`factor_reduction`](../../../../Lib/Weil/DualPair/Defs.lean/27-factor_reduction.md#frag-ab4c0aae), [`Rows.modulusResidue_reduction`](../../../../Lib/Weil/DualPair/KernelDecay.lean/16-Rows.modulusResidue_reduction.md#frag-caf2109c), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`idem_mul_mem_of_inv_mul_mem`](05-idem_mul_mem_of_inv_mul_mem.md#frag-1a97a6fa) +5 more</sub>
+<sub>`frag:14f3ac74` · L202–238 · uses [`vecToMatrix`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`DividedLattice.reducedInverse`](../GluedLattices.lean/17-DividedLattice.reducedInverse-and-1-more.md#frag-85d55352), [`Gf.coe_inv`](../../../../Lib/Adelic/Unitary/Defs.lean/11-Gf.coe_mul-and-6-more.md#frag-116173da), [`factor_reduction`](../../../../Lib/Weil/DualPair/Defs.lean/27-factor_reduction.md#frag-ab4c0aae), [`Rows.modulusResidue_reduction`](../../../../Lib/Weil/DualPair/KernelDecay.lean/16-Rows.modulusResidue_reduction.md#frag-caf2109c), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

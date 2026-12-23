@@ -39,15 +39,16 @@ content_hash: 3b56e58b05f2
 **Depends on:**
 - [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`PadicTest.tiltNearZeros`](17-genericTestOver-and-1-more.md#frag-5443cc5e)
+- [`GenericRing`](../../HodgeTate/GenericFibre.lean/02-GenericRing.md#frag-0114f308) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`mapGeneric`](../../HodgeTate/GenericFibre.lean/16-mapGeneric.md#frag-9c4caab2) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`ProdRing`](../../Descent/TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
-- [`GenericRing`](../../HodgeTate/GenericFibre.lean/02-GenericRing.md#frag-0114f308) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`exists_associated_localization`](../../../Cohomology/Etale/Basic.lean/25-IsComparableRing.id-and-3-more.md#frag-9e7dd489) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`mapGeneric_algebraMap`](../../HodgeTate/GenericFibre.lean/17-mapGeneric_algebraMap.md#frag-e5094e88) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`eq_of_forall_pow_dvd_sub`](../../../General/Algebra/AdicCompletion.lean/11-smodEq_span_pow_iff_dvd-and-2-more.md#frag-c7bb7fcd) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`isTest`](../../Descent/TestCovers.lean/03-isTest.md#frag-4e69a022) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`eq_zero_of_algebraMap_genericRing`](../../HodgeTate/GenericFibre.lean/03-eq_zero_of_algebraMap_genericRing.md#frag-0f710823) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 
 **Used by:**
 - [`tiltTheory`](23-tiltTheory.md#frag-b101fe2c)
@@ -69,7 +70,7 @@ of `c` that makes `1 - a` a unit. Then the induced map `mapGeneric f` of generic
 lemma PadicTest.le_ker_of_tiltNearZeros_le_ker {d : PadicTest} (f : c ⟶ d)
     (hf : c.tiltNearZeros I ≤ ker (tilt.map f).hom) : I ≤ ker (mapGeneric f) := by
 ```
-<sub>`frag:8a0a196a` · L588–593 · uses [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`PadicTest.tiltNearZeros`](17-genericTestOver-and-1-more.md#frag-5443cc5e), [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f), [`mapGeneric`](../../HodgeTate/GenericFibre.lean/16-mapGeneric.md#frag-9c4caab2)</sub>
+<sub>`frag:8a0a196a` · L588–593 · uses [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`PadicTest.tiltNearZeros`](17-genericTestOver-and-1-more.md#frag-5443cc5e), [`GenericRing`](../../HodgeTate/GenericFibre.lean/02-GenericRing.md#frag-0114f308), [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f), [`mapGeneric`](../../HodgeTate/GenericFibre.lean/16-mapGeneric.md#frag-9c4caab2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +126,7 @@ TODO(agent): one line saying what this block is.
     simpa [neg_add_eq_sub] using mem_jacobson_bot.mp (HenselianRing.jac h_mod) (-1)
   exact h_unit.dvd_mul_left.mp (by simpa using map_dvd f.toRingHom h_dvd')
 ```
-<sub>`frag:645c76bb` · L595–630 · uses [`ProdRing`](../../Descent/TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654), [`GenericRing`](../../HodgeTate/GenericFibre.lean/02-GenericRing.md#frag-0114f308), [`exists_associated_localization`](../../../Cohomology/Etale/Basic.lean/25-IsComparableRing.id-and-3-more.md#frag-9e7dd489), [`mapGeneric_algebraMap`](../../HodgeTate/GenericFibre.lean/17-mapGeneric_algebraMap.md#frag-e5094e88), [`eq_of_forall_pow_dvd_sub`](../../../General/Algebra/AdicCompletion.lean/11-smodEq_span_pow_iff_dvd-and-2-more.md#frag-c7bb7fcd), [`isTest`](../../Descent/TestCovers.lean/03-isTest.md#frag-4e69a022), [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`PadicTest.tiltNearZeros`](17-genericTestOver-and-1-more.md#frag-5443cc5e) +1 more</sub>
+<sub>`frag:645c76bb` · L595–630 · uses [`ProdRing`](../../Descent/TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`GenericRing`](../../HodgeTate/GenericFibre.lean/02-GenericRing.md#frag-0114f308), [`exists_associated_localization`](../../../Cohomology/Etale/Basic.lean/25-IsComparableRing.id-and-3-more.md#frag-9e7dd489), [`mapGeneric_algebraMap`](../../HodgeTate/GenericFibre.lean/17-mapGeneric_algebraMap.md#frag-e5094e88), [`eq_of_forall_pow_dvd_sub`](../../../General/Algebra/AdicCompletion.lean/11-smodEq_span_pow_iff_dvd-and-2-more.md#frag-c7bb7fcd), [`isTest`](../../Descent/TestCovers.lean/03-isTest.md#frag-4e69a022), [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

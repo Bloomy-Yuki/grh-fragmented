@@ -38,6 +38,7 @@ content_hash: 617c92b6df85
 **Depends on:**
 - [`HeckeChar`, `HeckeChar.finPart`, `HeckeChar.atUniformizer`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-0215137d) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`CharUnramifiedAt`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`locFullIdele`, `locIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-1f95a2e4) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`New.unitsMapNonUnital`](../../../General/Measure/HaarModulus.lean/02-New.unitsMapNonUnital.md#frag-9580f066) · `src/Lib/General/Measure/HaarModulus.lean`
@@ -45,6 +46,8 @@ content_hash: 617c92b6df85
 - [`CharUnramifiedAt.apply_locIdele_eq_zpow`](../../../ClassField/HeckeL/ContinuationAtOne.lean/02-CharUnramifiedAt.apply_locIdele_eq_zpow.md#frag-26ad8a08) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
 
 **Used by:**
+- [`New.SiegelWeil.exists_zeroTerm_transferPoint_eq`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/36-New.SiegelWeil.exists_zeroTerm_transferPoint_eq.md#frag-6a91f151) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`vacuumCoeff_ofSplitPlace_uniformizer_zpow`](../../../SiegelWeil/RallisInner/SharpData.lean/31-vacuumCoeff_ofSplitPlace_uniformizer_zpow.md#frag-517f9bb3) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`CharUnramifiedAt.det_maxCompactAt_eq_one`](08-CharUnramifiedAt.det_maxCompactAt_eq_one.md#frag-c2ce423a)
 - [`spaceChar_div_sqrt_ideleAbs_pow`](12-spaceChar_div_sqrt_ideleAbs_pow.md#frag-c0dbbdc7)
 - [`SiegelWeil.hasHeckePolynomial_of_apply_eq_smul_det`](26-SiegelWeil.hasHeckePolynomial_of_apply_eq_smul_det.md#frag-cc097974)
@@ -68,7 +71,7 @@ lemma CharUnramifiedAt.apply_locFullIdele {χ : HeckeChar E} (h : CharUnramified
   simpa [HeckeChar.atUniformizer, HeckeChar.finPart, locFullIdele, h_locIdele]
     using congrArg Units.val (h.apply_locIdele_eq_zpow x)
 ```
-<sub>`frag:b80559ac` · L93–100 · uses [`HeckeChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-0215137d), [`CharUnramifiedAt`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`HeckeChar.finPart`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-327d6cb8), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`locFullIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-1f95a2e4), [`HeckeChar.atUniformizer`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-1b3859bd), [`New.unitsMapNonUnital`](../../../General/Measure/HaarModulus.lean/02-New.unitsMapNonUnital.md#frag-9580f066), [`singleAdele`](../../../Adelic/Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab) +2 more</sub>
+<sub>`frag:b80559ac` · L93–100 · uses [`HeckeChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-0215137d), [`CharUnramifiedAt`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`HeckeChar.finPart`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-327d6cb8), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`locFullIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-1f95a2e4), [`HeckeChar.atUniformizer`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-1b3859bd), [`New.unitsMapNonUnital`](../../../General/Measure/HaarModulus.lean/02-New.unitsMapNonUnital.md#frag-9580f066) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

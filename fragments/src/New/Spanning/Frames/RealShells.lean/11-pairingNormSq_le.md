@@ -37,8 +37,10 @@ content_hash: e867d7114da7
 
 **Depends on:**
 - [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4)
-- [`isCut_complexData`](09-isCut_complexData-and-7-more.md#frag-2a8eae77)
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`isCut_complexData`](09-isCut_complexData-and-7-more.md#frag-2a8eae77)
 - [`wave`](../../../../Lib/General/Groups/BesselGroups.lean/05-wave.md#frag-4e47bdb4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
@@ -61,7 +63,7 @@ is the ratio of the two Haar measures. -/
 lemma pairingNormSq_le [Nonempty I] (hF : IsCutBessel F rep ρ s b F₀ f) :
     hF.complexData.pairingNormSq F ≤ hF.haarRatio ^ 2 * card I := by
 ```
-<sub>`frag:acf888d3` · L248–252 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4)</sub>
+<sub>`frag:acf888d3` · L248–252 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +107,7 @@ TODO(agent): one line saying what this block is.
     _ = hF.haarRatio * ∫⁻ x, ‖F x‖ₑ ^ 2 ∂μ := lintegral_const_mul _ h_meas
     _ ≤ hF.haarRatio ^ 2 * card I := by grw [h_norm, sq, mul_assoc]
 ```
-<sub>`frag:209871fb` · L254–277 · uses [`isCut_complexData`](09-isCut_complexData-and-7-more.md#frag-2a8eae77), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`wave`](../../../../Lib/General/Groups/BesselGroups.lean/05-wave.md#frag-4e47bdb4), [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005)</sub>
+<sub>`frag:209871fb` · L254–277 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`isCut_complexData`](09-isCut_complexData-and-7-more.md#frag-2a8eae77), [`wave`](../../../../Lib/General/Groups/BesselGroups.lean/05-wave.md#frag-4e47bdb4), [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

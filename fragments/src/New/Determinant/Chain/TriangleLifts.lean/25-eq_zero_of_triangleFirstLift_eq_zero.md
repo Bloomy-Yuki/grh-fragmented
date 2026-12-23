@@ -43,12 +43,14 @@ content_hash: a53433600998
 - [`triangleBase`](14-triangleBaseLevel-and-1-more.md#frag-9cbc89f7)
 - [`triangleFirstLift`](22-triangleFirstLift-and-2-more.md#frag-b6515518)
 - [`rallis_inner_product_cosetTerm`](../../../../Lib/SiegelWeil/RallisInner/SharpData.lean/14-rallis_inner_product_cosetTerm.md#frag-c3501498) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`gridSpace`](../../AuxiliaryForms/PathData.lean/09-gridSpace.md#frag-0b41185d) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`paramsCorrespond_grid_succ_right`](../../../UpperBound/Objects/Parameters.lean/46-paramsCorrespond_grid_succ_right.md#frag-d11420fa) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`two_mul_card_gridIndex_zero_lt`](23-two_mul_card_gridIndex_zero_lt.md#frag-b035f60f)
 - [`triangleNegEquiv`](12-TriangleForm-and-3-more.md#frag-2fac730e)
 - [`isSharp_pointDatum`](21-isSharp_pointDatum.md#frag-dc085273)
 - [`hasLevel_triangleNegEquiv`](19-hasLevel_triangleNegEquiv.md#frag-69b6294a)
+- [`ParamsCorrespond.isEdge_jointHarmonic`](../../../../Lib/Weil/Lift.lean/25-ParamsCorrespond.isEdge_jointHarmonic.md#frag-09e5f250) · `src/Lib/Weil/Lift.lean`
 
 **Used by:**
 - [`exists_hasSum_inner_triangleFirstLift`](27-exists_hasSum_inner_triangleFirstLift.md#frag-08276fce)
@@ -97,7 +99,7 @@ TODO(agent): one line saying what this block is.
     (h_rallis _ _ (D.isSharp_pointDatum z ϑ i) _ (D.hasLevel_triangleNegEquiv z ϑ i y)).1 hy
   simpa using h_copy
 ```
-<sub>`frag:486a56cc` · L485–493 · uses [`rallis_inner_product_cosetTerm`](../../../../Lib/SiegelWeil/RallisInner/SharpData.lean/14-rallis_inner_product_cosetTerm.md#frag-c3501498), [`gridSpace`](../../AuxiliaryForms/PathData.lean/09-gridSpace.md#frag-0b41185d), [`paramsCorrespond_grid_succ_right`](../../../UpperBound/Objects/Parameters.lean/46-paramsCorrespond_grid_succ_right.md#frag-d11420fa), [`two_mul_card_gridIndex_zero_lt`](23-two_mul_card_gridIndex_zero_lt.md#frag-b035f60f), [`triangleNegEquiv`](12-TriangleForm-and-3-more.md#frag-2fac730e), [`isSharp_pointDatum`](21-isSharp_pointDatum.md#frag-dc085273), [`hasLevel_triangleNegEquiv`](19-hasLevel_triangleNegEquiv.md#frag-69b6294a)</sub>
+<sub>`frag:486a56cc` · L485–493 · uses [`rallis_inner_product_cosetTerm`](../../../../Lib/SiegelWeil/RallisInner/SharpData.lean/14-rallis_inner_product_cosetTerm.md#frag-c3501498), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`gridSpace`](../../AuxiliaryForms/PathData.lean/09-gridSpace.md#frag-0b41185d), [`paramsCorrespond_grid_succ_right`](../../../UpperBound/Objects/Parameters.lean/46-paramsCorrespond_grid_succ_right.md#frag-d11420fa), [`two_mul_card_gridIndex_zero_lt`](23-two_mul_card_gridIndex_zero_lt.md#frag-b035f60f), [`triangleNegEquiv`](12-TriangleForm-and-3-more.md#frag-2fac730e), [`isSharp_pointDatum`](21-isSharp_pointDatum.md#frag-dc085273), [`hasLevel_triangleNegEquiv`](19-hasLevel_triangleNegEquiv.md#frag-69b6294a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,6 +36,7 @@ content_hash: 8ede5cbaacf1
 **Source:** [`src/Lib/Shimura/ThetaModuli/PELThetaTori.lean` L390–395](../../../../../../src/Lib/Shimura/ThetaModuli/PELThetaTori.lean#L390-L395) · **File overview:** [PELThetaTori.lean](README.md)
 
 **Depends on:**
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
 - [`torsionClass_induction`](../../Uniformisation/AdelicFrames.lean/12-torsionClass_eq_iff-and-4-more.md#frag-0a67cecc) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -64,7 +65,7 @@ lemma PEL.lagrangian_le_dualTorsion : D.lagrangian ≤ D.dualTorsion := by
   refine torsionClass_induction fun (y : D.Index → 𝔸f E) (hy : torsionClass y ∈ D.lagrangian) ↦ ?_
   exact (D.mem_dualTorsion y).mpr fun z hz ↦ (D.mem_lagrangian y).mp hy z (by simp [hz])
 ```
-<sub>`frag:20224d10` · L390–395 · uses [`torsionClass_induction`](../../Uniformisation/AdelicFrames.lean/12-torsionClass_eq_iff-and-4-more.md#frag-0a67cecc), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`torsionClass`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-92b20bca)</sub>
+<sub>`frag:20224d10` · L390–395 · uses [`PEL`](03-PEL.md#frag-2cefcf8f), [`torsionClass_induction`](../../Uniformisation/AdelicFrames.lean/12-torsionClass_eq_iff-and-4-more.md#frag-0a67cecc), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`torsionClass`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-92b20bca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

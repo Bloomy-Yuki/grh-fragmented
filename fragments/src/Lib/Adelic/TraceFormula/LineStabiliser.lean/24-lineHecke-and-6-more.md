@@ -117,7 +117,7 @@ TODO(agent): one line saying what this block is.
 `J_line diag (ϖ, 1, …, 1)⁻¹ J_line / J_line`. It acts as `T⁻`. -/
 def lineHeckeLower : ℂ[GL n (LocField w)] := doubleCosetSum (lineStabilizer w i) (lineElement w i)⁻¹
 ```
-<sub>`frag:0dfd7241` · L467–469 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`doubleCosetSum`](02-doubleCosetSum.md#frag-61c5cdd6), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5)</sub>
+<sub>`frag:0dfd7241` · L467–469 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`doubleCosetSum`](02-doubleCosetSum.md#frag-61c5cdd6), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -142,7 +142,7 @@ residue field. -/
 def sphericalMeanElement : ℂ[GL n (LocField w)] :=
   (Nat.card (GL n (ResField w)) : ℂ)⁻¹ • ∑ᶠ g : GL n (ResField w), .single (liftMatrix g.1).1 1
 ```
-<sub>`frag:30a0aa3f` · L472–476 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`liftMatrix`](15-liftMatrix.md#frag-6d963114)</sub>
+<sub>`frag:30a0aa3f` · L472–476 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`liftMatrix`](15-liftMatrix.md#frag-6d963114)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -166,7 +166,7 @@ variable {w} {W : Type} [AddCommGroup W] [Module ℂ W] (ρ : Representation ℂ
 /-- The operator `T⁺`, the sum over the cosets in `J_line diag (ϖ, 1, …, 1) J_line / J_line`. -/
 def lineRaise : Module.End ℂ W := heckeCoset ρ (lineStabilizer w i) (lineElement w i)
 ```
-<sub>`frag:c247dd60` · L479–482 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`heckeCoset`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-6a3204b8), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5)</sub>
+<sub>`frag:c247dd60` · L479–482 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`heckeCoset`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-6a3204b8), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -188,7 +188,7 @@ TODO(agent): one line saying what this block is.
 /-- The operator `T⁻`, the sum over the cosets in `J_line diag (ϖ, 1, …, 1)⁻¹ J_line / J_line`. -/
 def lineLower : Module.End ℂ W := heckeCoset ρ (lineStabilizer w i) (lineElement w i)⁻¹
 ```
-<sub>`frag:ffa36aa3` · L485–486 · uses [`heckeCoset`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-6a3204b8), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5)</sub>
+<sub>`frag:ffa36aa3` · L485–486 · uses [`heckeCoset`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-6a3204b8), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -211,7 +211,7 @@ TODO(agent): one line saying what this block is.
 `GL_n` of the residue field. -/
 def sphericalMean : Module.End ℂ W := ρ.asAlgebraHom (sphericalMeanElement n w)
 ```
-<sub>`frag:72fd78ae` · L489–491 · uses [`sphericalMeanElement`](#frag-30a0aa3f)</sub>
+<sub>`frag:72fd78ae` · L489–491 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`sphericalMeanElement`](#frag-30a0aa3f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -236,7 +236,7 @@ TODO(agent): one line saying what this block is.
 def lineTranslate (y : W) (z : n → ResField w) : W :=
   ρ (Function.invFun (fun k : localIntGL n w ↦ (reduceGL k).1.col i) z).1 y
 ```
-<sub>`frag:d226c253` · L494–498 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f)</sub>
+<sub>`frag:d226c253` · L494–498 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

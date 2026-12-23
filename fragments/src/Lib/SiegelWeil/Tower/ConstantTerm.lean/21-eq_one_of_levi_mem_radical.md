@@ -39,13 +39,18 @@ content_hash: d67c7a7596de
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`lineLevi`](../LineTerms.lean/02-lineRadical-and-2-more.md#frag-d9c6f79f) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`radicalSubgroup`](15-radicalSubgroup.md#frag-78d0b786)
 - [`mem_radicalSubgroup_iff`](16-mem_radicalSubgroup_iff-and-2-more.md#frag-ccc0bcde)
 - [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`levi`](../../../Weil/MixedModel/IsotropicSplitting.lean/33-levi.md#frag-58054cbb) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`G.adeleMatrix_ofMatrix`](../../../Adelic/Unitary/GramMatrix.lean/09-G.adeleMatrix_ofMatrix.md#frag-4d11aa9a) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
+- [`coord_mul_frame_mul`](../../../Weil/MixedModel/IsotropicSplitting.lean/28-coord_mul_frame_mul.md#frag-f39f42c9) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`coord_mul_frame`](../../../Weil/MixedModel/IsotropicSplitting.lean/23-coord_mul_frame.md#frag-07cf9efc) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`kCoord`, `iCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-e257ff78) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`kAdelic`, `iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.ext_adeleMatrix`](../../../Adelic/Unitary/WeakApproximation.lean/03-G.ext_adeleMatrix-and-1-more.md#frag-70066ef5) · `src/Lib/Adelic/Unitary/WeakApproximation.lean`
 - [`G.adeleMatrix_one`](../../../Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-c32ba79f) · `src/Lib/Adelic/Unitary/Defs.lean`
 
@@ -89,7 +94,7 @@ in the radical, then `p = 1`. -/
 lemma eq_one_of_levi_mem_radical {p : (𝔸 E)ˣ × G E t}
     (hp : lineLevi X p ∈ radicalSubgroup X) : p = 1 := by
 ```
-<sub>`frag:ef148f5d` · L400–403 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`lineLevi`](../LineTerms.lean/02-lineRadical-and-2-more.md#frag-d9c6f79f), [`radicalSubgroup`](15-radicalSubgroup.md#frag-78d0b786)</sub>
+<sub>`frag:ef148f5d` · L400–403 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`lineLevi`](../LineTerms.lean/02-lineRadical-and-2-more.md#frag-d9c6f79f), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`radicalSubgroup`](15-radicalSubgroup.md#frag-78d0b786)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +128,7 @@ TODO(agent): one line saying what this block is.
       using congrArg (X.iCoord * · * X.iAdelic) h_mat
   exact Prod.ext ha (G.ext_adeleMatrix (hg.trans G.adeleMatrix_one.symm))
 ```
-<sub>`frag:1c89a2c3` · L405–418 · uses [`mem_radicalSubgroup_iff`](16-mem_radicalSubgroup_iff-and-2-more.md#frag-ccc0bcde), [`lineLevi`](../LineTerms.lean/02-lineRadical-and-2-more.md#frag-d9c6f79f), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`levi`](../../../Weil/MixedModel/IsotropicSplitting.lean/33-levi.md#frag-58054cbb), [`G.adeleMatrix_ofMatrix`](../../../Adelic/Unitary/GramMatrix.lean/09-G.adeleMatrix_ofMatrix.md#frag-4d11aa9a), [`kCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-e257ff78), [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`iCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-4e96bff2) +3 more</sub>
+<sub>`frag:1c89a2c3` · L405–418 · uses [`mem_radicalSubgroup_iff`](16-mem_radicalSubgroup_iff-and-2-more.md#frag-ccc0bcde), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`lineLevi`](../LineTerms.lean/02-lineRadical-and-2-more.md#frag-d9c6f79f), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`levi`](../../../Weil/MixedModel/IsotropicSplitting.lean/33-levi.md#frag-58054cbb), [`G.adeleMatrix_ofMatrix`](../../../Adelic/Unitary/GramMatrix.lean/09-G.adeleMatrix_ofMatrix.md#frag-4d11aa9a), [`coord_mul_frame_mul`](../../../Weil/MixedModel/IsotropicSplitting.lean/28-coord_mul_frame_mul.md#frag-f39f42c9) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

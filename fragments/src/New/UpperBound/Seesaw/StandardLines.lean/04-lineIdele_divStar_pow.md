@@ -37,6 +37,7 @@ content_hash: 6a20f8971292
 
 **Depends on:**
 - [`lineIdele`, `powerIdele`](02-lineIdele-and-1-more.md#frag-c5e94e0b)
+- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`divStar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`toUnits_divStar_pow`, `powerIdele_mul_zpow`](03-powerIdele_eq_mul-and-2-more.md#frag-77e825a0)
 
@@ -61,7 +62,7 @@ lemma lineIdele_divStar_pow (b : Fin s) :
     lineIdele a (divStar a ^ ((s + 2) / 2)) b = powerIdele a s b *
       (a * star a) ^ (b - (if 2 * b.val < s then s else s - 1 : ℤ) / 2 : ℤ) := by
 ```
-<sub>`frag:e69415eb` · L95–101 · uses [`lineIdele`](02-lineIdele-and-1-more.md#frag-c5e94e0b), [`divStar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12), [`powerIdele`](02-lineIdele-and-1-more.md#frag-75fe1dee)</sub>
+<sub>`frag:e69415eb` · L95–101 · uses [`lineIdele`](02-lineIdele-and-1-more.md#frag-c5e94e0b), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`divStar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12), [`powerIdele`](02-lineIdele-and-1-more.md#frag-75fe1dee)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

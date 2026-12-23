@@ -38,9 +38,11 @@ content_hash: 26611ab2c95e
 
 **Depends on:**
 - [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
-- [`Ω`, `ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`reduceModPow`, `unionWithConj`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Ω`, `ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
+- [`reduceModPow`, `unionWithConj`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
+- [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`tiedSetting`](10-tiedSetting.md#frag-798b5c1b)
 - [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
@@ -49,6 +51,7 @@ content_hash: 26611ab2c95e
 - [`localCocycles`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/05-localCocycles-and-1-more.md#frag-d9cf12f2) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
 - [`localRelations`](../SelmerData.lean/07-localRelations.md#frag-38b65c5b) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`tieRelations`](../AuxiliaryPrimes.lean/14-tieRelations.md#frag-925a6e7f) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
+- [`cocycles`, `localCocycles`](../../../../Lib/ClassField/GreenbergWiles/Relations.lean/04-cocycles-and-1-more.md#frag-823ec41b) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
 - [`RelationSetting`](../../../../Lib/ClassField/GreenbergWiles/Relations.lean/03-RelationSetting.md#frag-4b97ca99) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
 - [`reductionModule`](03-reductionModule-and-1-more.md#frag-5685fc0f)
 - [`mem_reductionKer_of_mem_sahGroup`](04-mem_reductionKer-and-3-more.md#frag-3b5a38fd)
@@ -56,6 +59,8 @@ content_hash: 26611ab2c95e
 - [`bijective_γ_smul_sub`](../SelmerData.lean/28-bijective_-_smul_sub-and-1-more.md#frag-03ad975f) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.one_lt_q`](../../../../Lib/Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-ce6d4d8c) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`relations`](../../../../Lib/ClassField/GreenbergWiles/Relations.lean/06-relations.md#frag-68488549) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
+- [`exists_card_cocycles_le`](../../../../Lib/ClassField/GreenbergWiles/Relations.lean/21-exists_card_cocycles_le.md#frag-0b7593da) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
 - [`cyclotomicChar_γ`](../SelmerData.lean/21-_-and-2-more.md#frag-140f7314) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`tiedSetting_avoids`](12-tiedSetting_avoids.md#frag-a1526eda)
 - [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
@@ -99,7 +104,7 @@ lemma exists_length_cocycles_le (hp : IsTiedPrimes ℓ S₀ V W N P₀ J x)
             length O (localCocycles T.ρ (T.localRelations ∪ tieRelations J x i) (A v)
               (QuotSpan a)) := by
 ```
-<sub>`frag:c90f2441` · L379–399 · uses [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`tiedSetting`](10-tiedSetting.md#frag-798b5c1b), [`unionWithConj`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-74498ee6) +6 more</sub>
+<sub>`frag:c90f2441` · L379–399 · uses [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -160,7 +165,7 @@ TODO(agent): one line saying what this block is.
           sum_coe_sort D.localPrimes fun v ↦ length O (D.localCocycles v)]
     _ ≤ _ := add_le_add_right (sum_le_sum fun v _ ↦ length_mono inf_le_left) _
 ```
-<sub>`frag:06c84d5c` · L401–441 · uses [`RelationSetting`](../../../../Lib/ClassField/GreenbergWiles/Relations.lean/03-RelationSetting.md#frag-4b97ca99), [`reductionModule`](03-reductionModule-and-1-more.md#frag-5685fc0f), [`tiedSetting`](10-tiedSetting.md#frag-798b5c1b), [`unionWithConj`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-74498ee6), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`mem_reductionKer_of_mem_sahGroup`](04-mem_reductionKer-and-3-more.md#frag-3b5a38fd), [`commutator_γ_mem`](../SelmerData.lean/23-commutator_-_mem-and-2-more.md#frag-2cfcaa58) +12 more</sub>
+<sub>`frag:06c84d5c` · L401–441 · uses [`RelationSetting`](../../../../Lib/ClassField/GreenbergWiles/Relations.lean/03-RelationSetting.md#frag-4b97ca99), [`reductionModule`](03-reductionModule-and-1-more.md#frag-5685fc0f), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`tiedSetting`](10-tiedSetting.md#frag-798b5c1b), [`unionWithConj`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-74498ee6), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

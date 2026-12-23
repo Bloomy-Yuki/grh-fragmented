@@ -39,12 +39,16 @@ content_hash: 158f561af2ea
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`height`, `firstMinimum`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`CuspFrame`](05-CuspFrame.md#frag-e456cb68)
+- [`RadicalCovered`](04-adelicCoords-and-2-more.md#frag-dd22f172)
 - [`exists_principalLevel_subset`](../../Unitary/CongruenceLevels.lean/14-exists_principalLevel_subset.md#frag-2c819c5a) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`cuspConst`](02-cuspConst.md#frag-22242793)
 - [`one_le_cuspConst`](03-one_le_cuspConst-and-1-more.md#frag-1e0964ae)
 - [`height_pos`](../Basic.lean/22-one_le_height-and-1-more.md#frag-9393128f) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`firstMinimum_pos`](../../Reduction/FirstMinimumShortBases.lean/32-firstMinimum_pos.md#frag-19eb576d) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`Space.exists_cuspFrame`](21-Space.exists_cuspFrame.md#frag-c7acf2e5)
 
 **Used by:**
 - [`exists_norm_mul_height_pow_le`](33-exists_norm_mul_height_pow_le.md#frag-e640bb7b)
@@ -69,7 +73,7 @@ theorem exists_cuspFrame_of_height [Nonempty n] (J : OpenSubgroup (Gf E n)) :
       δ ^ Fintype.card n * V.height g = κ ∧
       (δ ≤ 1 → ∃ A : (V.move g).CuspFrame δ, (V.move g).RadicalCovered A.isotropicCols δ J) := by
 ```
-<sub>`frag:9198d8a0` · L856–862 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67)</sub>
+<sub>`frag:9198d8a0` · L856–862 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`CuspFrame`](05-CuspFrame.md#frag-e456cb68), [`RadicalCovered`](04-adelicCoords-and-2-more.md#frag-dd22f172)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +108,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨A, h_cover⟩ := (V.move g).exists_cuspFrame (absNorm_mem _) hM hδ_pos hδ_le h_short
   exact ⟨A, fun u hu ↦ (h_cover u hu).imp fun γ ⟨hγ, h_inf, h_fin⟩ ↦ ⟨hγ, h_inf, hMJ h_fin⟩⟩
 ```
-<sub>`frag:42634a26` · L864–878 · uses [`exists_principalLevel_subset`](../../Unitary/CongruenceLevels.lean/14-exists_principalLevel_subset.md#frag-2c819c5a), [`cuspConst`](02-cuspConst.md#frag-22242793), [`one_le_cuspConst`](03-one_le_cuspConst-and-1-more.md#frag-1e0964ae), [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`height_pos`](../Basic.lean/22-one_le_height-and-1-more.md#frag-9393128f), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67)</sub>
+<sub>`frag:42634a26` · L864–878 · uses [`exists_principalLevel_subset`](../../Unitary/CongruenceLevels.lean/14-exists_principalLevel_subset.md#frag-2c819c5a), [`cuspConst`](02-cuspConst.md#frag-22242793), [`one_le_cuspConst`](03-one_le_cuspConst-and-1-more.md#frag-1e0964ae), [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`height_pos`](../Basic.lean/22-one_le_height-and-1-more.md#frag-9393128f), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`firstMinimum`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-1192dd31), [`firstMinimum_pos`](../../Reduction/FirstMinimumShortBases.lean/32-firstMinimum_pos.md#frag-19eb576d) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

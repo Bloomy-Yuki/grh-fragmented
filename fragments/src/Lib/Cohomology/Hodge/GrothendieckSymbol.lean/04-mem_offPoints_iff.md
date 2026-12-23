@@ -37,6 +37,7 @@ content_hash: 3bbfcd768680
 
 **Depends on:**
 - [`IsSeparatedFunctor`, `offPoints`, `ComesFromPoints`, `structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-2d0b07d1) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`mem_offDiagonal_of_ne`](../../../General/Geometry/EtaleCharts.lean/19-mem_offDiagonal_of_ne.md#frag-72158cfe) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`map_map_structureMap`](../../../General/Geometry/EtaleCharts.lean/16-map_map_structureMap.md#frag-f5aad43c) · `src/Lib/General/Geometry/EtaleCharts.lean`
 
@@ -66,7 +67,7 @@ itself is not the image of a point of `s`. -/
 lemma mem_offPoints_iff [IsSeparatedFunctor X] (hK : IsField K) :
     x ∈ offPoints s K ↔ ¬ComesFromPoints (X := X) s K x := by
 ```
-<sub>`frag:0b53539d` · L91–99 · uses [`IsSeparatedFunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-2d0b07d1), [`offPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-b7bcdc58), [`ComesFromPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d02607d4)</sub>
+<sub>`frag:0b53539d` · L91–99 · uses [`IsSeparatedFunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-2d0b07d1), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`offPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-b7bcdc58), [`ComesFromPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d02607d4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
 
 end OffPoints
 ```
-<sub>`frag:601ef851` · L101–113 · uses [`structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-f9a36040), [`mem_offDiagonal_of_ne`](../../../General/Geometry/EtaleCharts.lean/19-mem_offDiagonal_of_ne.md#frag-72158cfe), [`map_map_structureMap`](../../../General/Geometry/EtaleCharts.lean/16-map_map_structureMap.md#frag-f5aad43c)</sub>
+<sub>`frag:601ef851` · L101–113 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-f9a36040), [`mem_offDiagonal_of_ne`](../../../General/Geometry/EtaleCharts.lean/19-mem_offDiagonal_of_ne.md#frag-72158cfe), [`map_map_structureMap`](../../../General/Geometry/EtaleCharts.lean/16-map_map_structureMap.md#frag-f5aad43c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

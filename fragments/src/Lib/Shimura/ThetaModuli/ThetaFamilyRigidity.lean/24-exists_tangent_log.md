@@ -37,7 +37,9 @@ content_hash: 76a0a93ce401
 
 **Depends on:**
 - [`baseHom`](18-baseHom.md#frag-c31b9a5b)
-- [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80)
+- [`ThetaObject`, `groupScheme`](03-ThetaObject-and-2-more.md#frag-86d716ff)
+- [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`IsSqZeroExt`, `IsInfinitesimal`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-f31fe955) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
 - [`exists_isTangentLog`](23-exists_isTangentLog.md#frag-e8ff6e2e)
 
@@ -73,7 +75,7 @@ lemma exists_tangent_log {b : ℤ} (hb : y.baseHom (D.β - b) = 0) :
   obtain ⟨h_smul, h_zero, h_add, h_inf, h_nat⟩ := h_log hx
   exact ⟨h_smul, h_zero, h_add, h_inf, h_nat⟩
 ```
-<sub>`frag:cc19d79d` · L434–451 · uses [`baseHom`](18-baseHom.md#frag-c31b9a5b), [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`IsSqZeroExt`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-f31fe955), [`IsInfinitesimal`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-b5de6580), [`exists_isTangentLog`](23-exists_isTangentLog.md#frag-e8ff6e2e)</sub>
+<sub>`frag:cc19d79d` · L434–451 · uses [`baseHom`](18-baseHom.md#frag-c31b9a5b), [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`IsSqZeroExt`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-f31fe955), [`IsInfinitesimal`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-b5de6580), [`exists_isTangentLog`](23-exists_isTangentLog.md#frag-e8ff6e2e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

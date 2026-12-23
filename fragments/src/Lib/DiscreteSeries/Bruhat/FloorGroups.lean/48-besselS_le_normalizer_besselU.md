@@ -37,9 +37,14 @@ content_hash: 91240589b60c
 
 **Depends on:**
 - [`Shape.Form.besselS`](43-Shape.Form.besselH-and-1-more.md#frag-6c3f0a52)
+- [`Shape.Form`, `Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.besselU`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`BesselIndex.level`, `parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894)
+- [`mem_partialUnitriangularGroup`](15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-60ef0879)
+- [`level_le_or_exists_eq_eStar`](39-level_le_or_exists_eq_eStar.md#frag-c455dccd)
+- [`partialUnitriangularGroup_apply_eStar`](41-partialUnitriangularGroup_apply_eStar.md#frag-70613b21)
 - [`conj_mem_unitriangular`](../../../General/Groups/BesselGroups.lean/13-conj_mem_unitriangular.md#frag-49dd2a07) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
@@ -73,7 +78,7 @@ TODO(agent): one line saying what this block is.
 normalises the group `𝖴` of block unitriangular isometries. -/
 lemma besselS_le_normalizer_besselU : T.besselS ≤ normalizer T.besselU := by
 ```
-<sub>`frag:b2d0df2d` · L984–988 · uses [`Shape.Form.besselS`](43-Shape.Form.besselH-and-1-more.md#frag-6c3f0a52), [`Shape.Form.besselU`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5)</sub>
+<sub>`frag:b2d0df2d` · L984–988 · uses [`Shape.Form.besselS`](43-Shape.Form.besselH-and-1-more.md#frag-6c3f0a52), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.besselU`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +113,7 @@ TODO(agent): one line saying what this block is.
   -- So is `s⁻¹`, and conjugation by such a matrix keeps the unitriangular group.
   exact conj_mem_unitriangular (d := s.val⁻¹) ((parabolic _).inv_mem h_tri) (mem_subgroupOf.1 hu)
 ```
-<sub>`frag:bfd9573c` · L990–1004 · uses [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`conj_mem_unitriangular`](../../../General/Groups/BesselGroups.lean/13-conj_mem_unitriangular.md#frag-49dd2a07), [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901)</sub>
+<sub>`frag:bfd9573c` · L990–1004 · uses [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`mem_partialUnitriangularGroup`](15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-60ef0879), [`level_le_or_exists_eq_eStar`](39-level_le_or_exists_eq_eStar.md#frag-c455dccd), [`partialUnitriangularGroup_apply_eStar`](41-partialUnitriangularGroup_apply_eStar.md#frag-70613b21), [`conj_mem_unitriangular`](../../../General/Groups/BesselGroups.lean/13-conj_mem_unitriangular.md#frag-49dd2a07) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

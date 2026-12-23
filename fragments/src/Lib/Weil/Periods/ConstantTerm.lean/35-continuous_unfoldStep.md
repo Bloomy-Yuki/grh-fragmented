@@ -37,16 +37,20 @@ content_hash: f94b7697dfb6
 
 **Depends on:**
 - [`IsEquivariant`](../Equivariant.lean/22-IsEquivariant.md#frag-56c1fe8e) · `src/Lib/Weil/Periods/Equivariant.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb) · `src/Lib/Weil/Periods/Grading.lean`
 - [`unfoldStep`, `constTerm`](11-Space.ratParabolic-and-4-more.md#frag-9451c4ee)
-- [`exists_splitting_k_eq_inclMatrix`](14-exists_splitting_k_eq_inclMatrix.md#frag-07fc02b8)
-- [`gradeOf_stringReversal`](../Grading.lean/26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-bed42484) · `src/Lib/Weil/Periods/Grading.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`exists_splitting_k_eq_inclMatrix`](14-exists_splitting_k_eq_inclMatrix.md#frag-07fc02b8)
+- [`gradeOf_stringReversal`](../Grading.lean/26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-bed42484) · `src/Lib/Weil/Periods/Grading.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
+- [`zeroTerm`](../../MixedModel/ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`homHeisenbergOp`](../../DualPair/WeilAction.lean/39-homHeisenbergOp.md#frag-f7046f21) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`constTerm_eq_theta_zeroTerm`](16-constTerm_eq_theta_zeroTerm.md#frag-6aac0ed5)
-- [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb) · `src/Lib/Weil/Periods/Grading.lean`
 - [`stringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68) · `src/Lib/Weil/Periods/Grading.lean`
 - [`twistedPairWeil`](../../DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-68058b4d) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`besselMeasure`](../BesselIntegral.lean/06-besselMeasure-and-3-more.md#frag-039abc3e) · `src/Lib/Weil/Periods/BesselIntegral.lean`
@@ -81,7 +85,7 @@ raising grades by at least `2`. Then `Y.unfoldStep Y' α f W` is continuous; thi
 Bessel group of `Y` modulo its rational points. -/
 lemma continuous_unfoldStep (hW : Y.IsEquivariant W) : Continuous (Y.unfoldStep Y' α f W) := by
 ```
-<sub>`frag:b2c58e41` · L905–911 · uses [`IsEquivariant`](../Equivariant.lean/22-IsEquivariant.md#frag-56c1fe8e), [`unfoldStep`](11-Space.ratParabolic-and-4-more.md#frag-9451c4ee)</sub>
+<sub>`frag:b2c58e41` · L905–911 · uses [`IsEquivariant`](../Equivariant.lean/22-IsEquivariant.md#frag-56c1fe8e), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`unfoldStep`](11-Space.ratParabolic-and-4-more.md#frag-9451c4ee), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +124,7 @@ TODO(agent): one line saying what this block is.
     simp [strongIntegral_apply _ _ F_int, F, unfoldStep, const_eq, rep_apply_apply]
   exact .congr (by fun_prop) unfold_eq
 ```
-<sub>`frag:d8e89edd` · L913–931 · uses [`exists_splitting_k_eq_inclMatrix`](14-exists_splitting_k_eq_inclMatrix.md#frag-07fc02b8), [`gradeOf_stringReversal`](../Grading.lean/26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-bed42484), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`constTerm`](11-Space.ratParabolic-and-4-more.md#frag-a3054d9a), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`homHeisenbergOp`](../../DualPair/WeilAction.lean/39-homHeisenbergOp.md#frag-f7046f21) +13 more</sub>
+<sub>`frag:d8e89edd` · L913–931 · uses [`exists_splitting_k_eq_inclMatrix`](14-exists_splitting_k_eq_inclMatrix.md#frag-07fc02b8), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`gradeOf_stringReversal`](../Grading.lean/26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-bed42484), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`constTerm`](11-Space.ratParabolic-and-4-more.md#frag-a3054d9a) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

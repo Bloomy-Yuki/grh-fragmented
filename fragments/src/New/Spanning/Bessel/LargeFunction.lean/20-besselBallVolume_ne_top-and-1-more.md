@@ -39,6 +39,9 @@ content_hash: 1dfdf59fff05
 
 **Depends on:**
 - [`besselBallVolume`](19-besselBallVolume.md#frag-39084609)
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`measure_ball_ne_top_of_isProperMap`](../../../../Lib/DiscreteSeries/Haar/TotalMass.lean/19-measure_ball_ne_top_of_isProperMap.md#frag-4a6bd180) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
 - [`Shape.besselGraphMeasure`](../Average.lean/07-Shape.besselGraphMeasure-and-2-more.md#frag-dd773935) · `src/New/Spanning/Bessel/Average.lean`
 - [`besselPairHom`](08-besselPairHom.md#frag-c737290b)
@@ -70,7 +73,7 @@ lemma besselBallVolume_ne_top : besselBallVolume (ε := ε) x ≠ ∞ :=
   measure_ball_ne_top_of_isProperMap 𝔰.besselGraphMeasure
     (j := (MonoidHom.fst _ _).comp (besselPairHom x)) (isProperMap_besselPairHom_fst x) 1
 ```
-<sub>`frag:6138554d` · L515–519 · uses [`besselBallVolume`](19-besselBallVolume.md#frag-39084609), [`measure_ball_ne_top_of_isProperMap`](../../../../Lib/DiscreteSeries/Haar/TotalMass.lean/19-measure_ball_ne_top_of_isProperMap.md#frag-4a6bd180), [`Shape.besselGraphMeasure`](../Average.lean/07-Shape.besselGraphMeasure-and-2-more.md#frag-dd773935), [`besselPairHom`](08-besselPairHom.md#frag-c737290b), [`isProperMap_besselPairHom_fst`](09-isProperMap_besselPairHom_fst-and-3-more.md#frag-6ceed0b0)</sub>
+<sub>`frag:6138554d` · L515–519 · uses [`besselBallVolume`](19-besselBallVolume.md#frag-39084609), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`measure_ball_ne_top_of_isProperMap`](../../../../Lib/DiscreteSeries/Haar/TotalMass.lean/19-measure_ball_ne_top_of_isProperMap.md#frag-4a6bd180), [`Shape.besselGraphMeasure`](../Average.lean/07-Shape.besselGraphMeasure-and-2-more.md#frag-dd773935), [`besselPairHom`](08-besselPairHom.md#frag-c737290b), [`isProperMap_besselPairHom_fst`](09-isProperMap_besselPairHom_fst-and-3-more.md#frag-6ceed0b0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +99,7 @@ lemma besselBallVolume_ne_zero : besselBallVolume (ε := ε) x ≠ 0 := by
     (isProperMap_besselPairHom_fst x).continuous
   exact measure_sublevel_ne_zero _
 ```
-<sub>`frag:292f6ad4` · L522–527 · uses [`besselBallVolume`](19-besselBallVolume.md#frag-39084609), [`Shape.besselGraph`](../Average.lean/03-Shape.besselGraph.md#frag-60b751c4), [`besselPairHom`](08-besselPairHom.md#frag-c737290b), [`isProperMap_besselPairHom_fst`](09-isProperMap_besselPairHom_fst-and-3-more.md#frag-6ceed0b0), [`New.measure_sublevel_ne_zero`](../../../../Lib/DiscreteSeries/Haar/TotalMass.lean/17-New.isCompact_U_norm_le-and-1-more.md#frag-fc00b432)</sub>
+<sub>`frag:292f6ad4` · L522–527 · uses [`besselBallVolume`](19-besselBallVolume.md#frag-39084609), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.besselGraph`](../Average.lean/03-Shape.besselGraph.md#frag-60b751c4), [`besselPairHom`](08-besselPairHom.md#frag-c737290b), [`isProperMap_besselPairHom_fst`](09-isProperMap_besselPairHom_fst-and-3-more.md#frag-6ceed0b0), [`New.measure_sublevel_ne_zero`](../../../../Lib/DiscreteSeries/Haar/TotalMass.lean/17-New.isCompact_U_norm_le-and-1-more.md#frag-fc00b432)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

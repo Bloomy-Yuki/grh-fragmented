@@ -62,6 +62,7 @@ content_hash: c56618ed23d6
 - [`absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietorisExact`](../SubringSplitting.lean/30-absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietor.md#frag-899d9e0e) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
 - [`surjective_of_isFilteredColimit_of_exists_lift`](../../Etale/ProperFunctors.lean/10-surjective_of_isFilteredColimit_of_exists_lift.md#frag-dcb9f4e2) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`New.Variety.ResiduePlace.exists_locConstClass_eq_of_isSplitting`](12-New.Variety.ResiduePlace.exists_locConstClass_eq_of_isSplitt.md#frag-d9fc25d6)
+- [`IsCohomContinuous.isFilteredColimit_antitoneFamily`](../../Etale/FilteredLimits.lean/26-IsCohomContinuous.isFilteredColimit_antitoneFamily.md#frag-102b2087) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 
 **Used by:**
 - [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre_killingPlaces`](14-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre_killin.md#frag-572099a9)
@@ -175,7 +176,7 @@ TODO(agent): one line saying what this block is.
     exact exists_locConstClass_eq_of_isSplitting hv h_anti h_split h_exact n (h_inj B₃)
       (fun m hm ↦ ih m hm B₃) y (h_above B₁ h_split.lt_left) (h_above B₂ h_split.lt_right)
 ```
-<sub>`frag:260c5eaa` · L474–533 · uses [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`absIntegrallyClosedSubrings`](../SubringSplitting.lean/02-absIntegrallyClosedSubrings.md#frag-7bad13d0), [`absIntegrallyClosedSubrings.quotientFunctor`](../SubringSplitting.lean/06-absIntegrallyClosedSubrings.quotientFunctor.md#frag-bc537a0c), [`locConstSpec`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-2f1fbf2e), [`New.Variety.ResiduePlace.valueMap`](06-New.Variety.ResiduePlace.valueMap.md#frag-96fe71b6), [`placesFiniteOn`](../PlaceSpace.lean/19-placesFiniteOn.md#frag-2e4e7c49), [`placeGraph`](../PlaceSpace.lean/16-placeGraph.md#frag-718cb161), [`New.Variety.ResiduePlace.baseRingMap_valueMap_mk`](07-New.Variety.ResiduePlace.baseRingMap_valueMap_mk.md#frag-e1478956) +17 more</sub>
+<sub>`frag:260c5eaa` · L474–533 · uses [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`absIntegrallyClosedSubrings`](../SubringSplitting.lean/02-absIntegrallyClosedSubrings.md#frag-7bad13d0), [`absIntegrallyClosedSubrings.quotientFunctor`](../SubringSplitting.lean/06-absIntegrallyClosedSubrings.quotientFunctor.md#frag-bc537a0c), [`locConstSpec`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-2f1fbf2e), [`New.Variety.ResiduePlace.valueMap`](06-New.Variety.ResiduePlace.valueMap.md#frag-96fe71b6), [`placesFiniteOn`](../PlaceSpace.lean/19-placesFiniteOn.md#frag-2e4e7c49), [`placeGraph`](../PlaceSpace.lean/16-placeGraph.md#frag-718cb161), [`New.Variety.ResiduePlace.baseRingMap_valueMap_mk`](07-New.Variety.ResiduePlace.baseRingMap_valueMap_mk.md#frag-e1478956) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

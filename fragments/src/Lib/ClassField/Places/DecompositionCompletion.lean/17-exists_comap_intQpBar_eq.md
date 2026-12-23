@@ -36,12 +36,13 @@ content_hash: ad0ce505aae1
 **Source:** [`src/Lib/ClassField/Places/DecompositionCompletion.lean` L358–372](../../../../../../src/Lib/ClassField/Places/DecompositionCompletion.lean#L358-L372) · **File overview:** [DecompositionCompletion.lean](README.md)
 
 **Depends on:**
-- [`Ω`, `ClosurePlace`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`exists_rat_place_of_prime`](../ValuationSubrings.lean/17-exists_rat_place_of_prime.md#frag-642d6fe0) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`valuation_comap_intQpBar_lt_one`](02-valuation_comap_intQpBar_lt_one-and-1-more.md#frag-d4311a19)
 - [`smul_eq_comap`](../GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-fd3deb4e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`IsPlaceOver.exists_smul`](../ValuationSubrings.lean/22-IsPlaceOver.exists_smul.md#frag-0aed0b4f) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 
 **Used by:**
 - [`IsPlaceOver.exists_isCompletionEmb`](20-IsPlaceOver.exists_isCompletionEmb.md#frag-6972bc06)
@@ -67,7 +68,7 @@ valuation below `1` (`A p` is the valuation of `p` at `A`) is the preimage of th
 lemma exists_comap_intQpBar_eq (h_val_lt_one : A p < 1) :
     ∃ e : Ω →+* PadicAlgCl p, (intQpBar p).comap e = A := by
 ```
-<sub>`frag:d8f56cad` · L358–363 · uses [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153)</sub>
+<sub>`frag:d8f56cad` · L358–363 · uses [`ClosurePlace`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
     (h_over _ (valuation_comap_intQpBar_lt_one ι)).exists_smul Gal(Ω/ℚ) (h_over A h_val_lt_one)
   exact ⟨ι.comp (toRingHom Gal(Ω/ℚ) Ω g⁻¹), smul_eq_comap.symm.trans hg⟩
 ```
-<sub>`frag:154da835` · L365–372 · uses [`ClosurePlace`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`exists_rat_place_of_prime`](../ValuationSubrings.lean/17-exists_rat_place_of_prime.md#frag-642d6fe0), [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`valuation_comap_intQpBar_lt_one`](02-valuation_comap_intQpBar_lt_one-and-1-more.md#frag-d4311a19), [`smul_eq_comap`](../GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-fd3deb4e)</sub>
+<sub>`frag:154da835` · L365–372 · uses [`ClosurePlace`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`exists_rat_place_of_prime`](../ValuationSubrings.lean/17-exists_rat_place_of_prime.md#frag-642d6fe0), [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`valuation_comap_intQpBar_lt_one`](02-valuation_comap_intQpBar_lt_one-and-1-more.md#frag-d4311a19), [`smul_eq_comap`](../GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-fd3deb4e), [`IsPlaceOver.exists_smul`](../ValuationSubrings.lean/22-IsPlaceOver.exists_smul.md#frag-0aed0b4f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,13 +38,15 @@ content_hash: 7d65b3114031
 
 **Depends on:**
 - [`New.Orbital.IsStraightening`, `New.Orbital.virtualChar`](23-New.Orbital.IsStraightening-and-1-more.md#frag-a2f261e6)
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`inner_virtualChar`](25-inner_virtualChar.md#frag-f21edad4)
 - [`apply_add_lowerCount`, `coeff_alternant`](24-coeff_alternant-and-2-more.md#frag-233474de)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.Orbital.exists_laurent_orbital_integral`](33-New.Orbital.exists_laurent_orbital_integral.md#frag-8f66faf5)
 <!-- /frag:links -->
 
 <a id="frag-417da2d2"></a>
@@ -66,7 +68,7 @@ lemma orthonormal_virtualChar (hs : IsStraightening l s ν) (hl : l.Injective) :
   simp [hs.inner_virtualChar hl, hs.apply_add_lowerCount hl i.2, hs.coeff_alternant hl j.2,
     Subtype.ext_iff]
 ```
-<sub>`frag:417da2d2` · L750–758 · uses [`New.Orbital.IsStraightening`](23-New.Orbital.IsStraightening-and-1-more.md#frag-a2f261e6), [`haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`New.Orbital.virtualChar`](23-New.Orbital.IsStraightening-and-1-more.md#frag-e8729bef), [`_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869), [`inner_virtualChar`](25-inner_virtualChar.md#frag-f21edad4), [`apply_add_lowerCount`](24-coeff_alternant-and-2-more.md#frag-233474de), [`coeff_alternant`](24-coeff_alternant-and-2-more.md#frag-61090293)</sub>
+<sub>`frag:417da2d2` · L750–758 · uses [`New.Orbital.IsStraightening`](23-New.Orbital.IsStraightening-and-1-more.md#frag-a2f261e6), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`New.Orbital.virtualChar`](23-New.Orbital.IsStraightening-and-1-more.md#frag-e8729bef), [`_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869), [`inner_virtualChar`](25-inner_virtualChar.md#frag-f21edad4), [`apply_add_lowerCount`](24-coeff_alternant-and-2-more.md#frag-233474de) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

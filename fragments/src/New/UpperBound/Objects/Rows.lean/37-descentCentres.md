@@ -37,6 +37,8 @@ content_hash: 7ba4d38cb737
 
 **Depends on:**
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`CentreSystem`](../InsertBlock.lean/02-CentreSystem.md#frag-9f0f3b5f) · `src/New/UpperBound/Objects/InsertBlock.lean`
 - [`gridCentres`](../Parameters.lean/30-gridCentres-and-1-more.md#frag-e15cb84e) · `src/New/UpperBound/Objects/Parameters.lean`
@@ -62,7 +64,7 @@ doubled target parameter {2ς_p : p < r}, and its only centre is the down centre
 def descentCentres (τ : D.Φ) (j : D.LiftIndex) : CentreSystem (ℕ ⊕ ℕ) :=
   { D.gridCentres τ false with centres := {.inr (j - 1)} }
 ```
-<sub>`frag:bd6bc47d` · L755–759 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`CentreSystem`](../InsertBlock.lean/02-CentreSystem.md#frag-9f0f3b5f), [`gridCentres`](../Parameters.lean/30-gridCentres-and-1-more.md#frag-e15cb84e)</sub>
+<sub>`frag:bd6bc47d` · L755–759 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`CentreSystem`](../InsertBlock.lean/02-CentreSystem.md#frag-9f0f3b5f), [`gridCentres`](../Parameters.lean/30-gridCentres-and-1-more.md#frag-e15cb84e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

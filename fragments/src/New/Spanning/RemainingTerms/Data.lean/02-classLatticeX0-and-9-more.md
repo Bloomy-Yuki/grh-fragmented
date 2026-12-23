@@ -57,14 +57,17 @@ content_hash: 8c5a66cefde0
 
 **Depends on:**
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`preimageLattice`, `colLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-c1c9903e) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`classCoordX₀`, `commonLink`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ee659e8a) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Classes`, `latticeMiddle`, `G`, `M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`ideleM`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8d2c778d) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
-- [`latticeMiddle`, `M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`frameMiddle`, `maxGauge`, `IsNearRepresentative`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-360c031d) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
+- [`Shape.Form.frameGram`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`saturatedLattice`](../Discriminants.lean/36-saturatedLattice.md#frag-2b7ee42c) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
 - [`gram_classCoordX₀`](../BorderedDeterminant.lean/09-gram_classCoordX0.md#frag-11a7715d) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`discriminant`](../Discriminants.lean/18-discriminant.md#frag-9e2f6d2d) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
@@ -150,7 +153,7 @@ TODO(agent): one line saying what this block is.
 `S.classCoordX₀ c` sends to integral vectors. -/
 def classLatticeX₀ : Submodule (Ô E) (𝔰.κ → 𝔸f E) := preimageLattice (Ô E) (S.classCoordX₀ c)
 ```
-<sub>`frag:ce0f2dc2` · L41–43 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`preimageLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-c1c9903e), [`classCoordX₀`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ee659e8a)</sub>
+<sub>`frag:ce0f2dc2` · L41–43 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`preimageLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-c1c9903e), [`classCoordX₀`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ee659e8a), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -180,7 +183,7 @@ def termLattice : Submodule (Ô E) (𝔰.κ → 𝔸f E) :=
       (((frameMiddle (S.translateByClassReps c c' γ).1.1)ᴴ * S.latticeMiddle (𝔸f E) *
         S.classCoordX₀ c).mulVecLin.restrictScalars (Ô E))
 ```
-<sub>`frag:2ec4693d` · L46–55 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`classLatticeX₀`](#frag-ce0f2dc2), [`ideleM`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8d2c778d), [`colLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-643fe847), [`isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f) +2 more</sub>
+<sub>`frag:2ec4693d` · L46–55 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`classLatticeX₀`](#frag-ce0f2dc2), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ideleM`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8d2c778d), [`colLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-643fe847) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -204,7 +207,7 @@ are the first entry of a pair, orthogonal to `z`, lying in both links. -/
 def commonPart : Submodule (Ô E) (𝔰.κ → 𝔸f E) :=
   saturatedLattice (S.gram_classCoordX₀ c) (commonLink γ γ') ⊓ S.termLattice c c' γ
 ```
-<sub>`frag:33f826c6` · L58–61 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`saturatedLattice`](../Discriminants.lean/36-saturatedLattice.md#frag-2b7ee42c), [`gram_classCoordX₀`](../BorderedDeterminant.lean/09-gram_classCoordX0.md#frag-11a7715d), [`commonLink`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9), [`termLattice`](#frag-2ec4693d)</sub>
+<sub>`frag:33f826c6` · L58–61 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`saturatedLattice`](../Discriminants.lean/36-saturatedLattice.md#frag-2b7ee42c), [`gram_classCoordX₀`](../BorderedDeterminant.lean/09-gram_classCoordX0.md#frag-11a7715d), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`commonLink`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -229,7 +232,7 @@ def pairLattice : Submodule (Ô E) (𝔰.κ → 𝔸f E) :=
   saturatedLattice (S.gram_classCoordX₀ c) (commonLink γ γ') ⊓
     (S.termLattice c c' γ ⊓ S.termLattice c c' γ')
 ```
-<sub>`frag:b52f5cef` · L64–68 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`saturatedLattice`](../Discriminants.lean/36-saturatedLattice.md#frag-2b7ee42c), [`gram_classCoordX₀`](../BorderedDeterminant.lean/09-gram_classCoordX0.md#frag-11a7715d), [`commonLink`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9), [`termLattice`](#frag-2ec4693d)</sub>
+<sub>`frag:b52f5cef` · L64–68 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`saturatedLattice`](../Discriminants.lean/36-saturatedLattice.md#frag-2b7ee42c), [`gram_classCoordX₀`](../BorderedDeterminant.lean/09-gram_classCoordX0.md#frag-11a7715d), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`commonLink`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -251,7 +254,7 @@ TODO(agent): one line saying what this block is.
 /-- The discriminant of the common lattice `L₁₂` of two terms, a lattice in `commonLink γ γ'`. -/
 def pairDiscriminant : ℝ := discriminant (finrank E (commonLink γ γ')) (S.pairLattice c c' γ γ')
 ```
-<sub>`frag:726e1345` · L71–72 · uses [`discriminant`](../Discriminants.lean/18-discriminant.md#frag-9e2f6d2d), [`commonLink`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9), [`pairLattice`](#frag-b52f5cef)</sub>
+<sub>`frag:726e1345` · L71–72 · uses [`discriminant`](../Discriminants.lean/18-discriminant.md#frag-9e2f6d2d), [`commonLink`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`pairLattice`](#frag-b52f5cef), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -274,7 +277,7 @@ TODO(agent): one line saying what this block is.
 having the dimension `k + 1`. -/
 def linkCorank : ℕ := 𝔰.k + 1 - finrank E ↥(link γ ⊓ link γ')
 ```
-<sub>`frag:c33559b8` · L75–77 · uses [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d)</sub>
+<sub>`frag:c33559b8` · L75–77 · uses [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -298,7 +301,7 @@ TODO(agent): one line saying what this block is.
 places. -/
 def levelGauge : ℝ := S.M ^ (2 * min 𝔰.ϱ j * numInfPlaces E) * S.maxGauge j c c' γ
 ```
-<sub>`frag:9ade1d71` · L80–83 · uses [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`maxGauge`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-940a37e2)</sub>
+<sub>`frag:9ade1d71` · L80–83 · uses [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`maxGauge`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-940a37e2), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -321,7 +324,7 @@ TODO(agent): one line saying what this block is.
 that are counted, where `f` is the number of infinite places. -/
 def discriminantBound : ℝ := S.b ^ (𝔰.n ^ 3 * numInfPlaces E)
 ```
-<sub>`frag:e39cf498` · L86–88 · uses [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
+<sub>`frag:e39cf498` · L86–88 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -345,7 +348,7 @@ index if there is none. For an element with a cell rank, `min ϱ (cellRank γ)` 
 `A / (A ∩ γ A)`. -/
 def cellRank : Fin (𝔰.ϱ + 2) := Classical.epsilon fun j ↦ S.HasCellRank j γ
 ```
-<sub>`frag:cb40dac6` · L91–94 · uses [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4)</sub>
+<sub>`frag:cb40dac6` · L91–94 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -369,7 +372,7 @@ TODO(agent): one line saying what this block is.
 def IsNearRepresentativeAtCellRank : Prop :=
   S.IsNearRepresentative c c' γ ∧ S.HasCellRank (S.cellRank γ) γ
 ```
-<sub>`frag:36306a64` · L97–100 · uses [`IsNearRepresentative`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-7e0802c6), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`cellRank`](#frag-cb40dac6)</sub>
+<sub>`frag:36306a64` · L97–100 · uses [`IsNearRepresentative`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-7e0802c6), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`cellRank`](#frag-cb40dac6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

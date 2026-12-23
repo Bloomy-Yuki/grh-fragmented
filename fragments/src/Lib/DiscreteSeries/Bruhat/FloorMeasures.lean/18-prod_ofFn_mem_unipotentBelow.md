@@ -38,6 +38,10 @@ content_hash: 02a9d018eeb5
 
 **Depends on:**
 - [`TraceOne`](../../../General/Measure/QuadricDisintegration.lean/02-TraceOne-and-1-more.md#frag-e9f2eb3b) · `src/Lib/General/Measure/QuadricDisintegration.lean`
+- [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
+- [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorUnipotent`](../FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`unipotentBelow_le_succ`](../FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-f77f9d09) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -66,7 +70,7 @@ lemma prod_ofFn_mem_unipotentBelow {j : ℕ} {x : Fin j → T.G}
     rw [List.ofFn_succ', List.prod_concat]
     exact mul_mem (unipotentBelow_le_succ (ih fun l ↦ hx l.castSucc)) (hx (Fin.last j)).2
 ```
-<sub>`frag:6eecfb2c` · L421–430 · uses [`TraceOne`](../../../General/Measure/QuadricDisintegration.lean/02-TraceOne-and-1-more.md#frag-e9f2eb3b), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`floorUnipotent`](../FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9), [`unipotentBelow_le_succ`](../FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-f77f9d09)</sub>
+<sub>`frag:6eecfb2c` · L421–430 · uses [`TraceOne`](../../../General/Measure/QuadricDisintegration.lean/02-TraceOne-and-1-more.md#frag-e9f2eb3b), [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`floorUnipotent`](../FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9), [`unipotentBelow_le_succ`](../FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-f77f9d09)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

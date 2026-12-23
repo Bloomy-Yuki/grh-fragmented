@@ -38,6 +38,8 @@ content_hash: d555bdd57040
 **Depends on:**
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`divStar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`ideleA`](10-ideleA-and-1-more.md#frag-a914e09a)
 - [`X`, `ϱ`, `Y`, `shape`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
@@ -69,7 +71,7 @@ TODO(agent): one line saying what this block is.
 the idele `New.Data.ideleA`. -/
 def latticeScale : unitary (𝔸f D.E) := divStar D.ideleA ^ ((D.m - j + 1) / 2)
 ```
-<sub>`frag:76c8572d` · L182–184 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`divStar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12), [`ideleA`](10-ideleA-and-1-more.md#frag-a914e09a)</sub>
+<sub>`frag:76c8572d` · L182–184 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`divStar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12), [`ideleA`](10-ideleA-and-1-more.md#frag-a914e09a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +100,7 @@ def indexEquivY : ∀ j < D.m, D.X j ⊕ Fin (2 * D.ϱ + 1 - j) ≃ D.Y j
       simp
       grind [n]
 ```
-<sub>`frag:14615c46` · L187–195 · uses [`X`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`ϱ`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`shape`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-e406cbec), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610)</sub>
+<sub>`frag:14615c46` · L187–195 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`X`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`ϱ`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`shape`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-e406cbec), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -107,7 +107,7 @@ TODO(agent): one line saying what this block is.
 /-- The natural number n_* = 2ft³, where f is the number of infinite places of E and t = 5r. -/
 abbrev nStar : ℕ := D.f * (2 * D.t ^ 3)
 ```
-<sub>`frag:dc0edc26` · L406–407 · uses [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc)</sub>
+<sub>`frag:dc0edc26` · L406–407 · uses [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

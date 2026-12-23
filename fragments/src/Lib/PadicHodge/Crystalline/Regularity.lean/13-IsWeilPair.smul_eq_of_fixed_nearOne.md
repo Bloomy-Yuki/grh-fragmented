@@ -43,6 +43,7 @@ content_hash: c1062cb4da33
 - [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`Period.Bmax.exists_witt_ratio`](../FixedRatios.lean/11-Period.Bmax.exists_witt_ratio.md#frag-bc737d02) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
 - [`nhds_one_le_map_nearOne`](../Basic.lean/22-nhds_one_le_map_nearOne.md#frag-dd4636ca) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`WittFq.exists_smul_algebraMap_eq`](../../Kisin/Charts.lean/09-WittFq.exists_smul_algebraMap_eq.md#frag-e89c774f) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`toWittResidue`](../../PeriodRings/Ainf.lean/32-instance-SMulDistribClass-G-Ainf-WittCFlat-and-3-more.md#frag-48a48531) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`toWittResidue_smul_of_isFrob`](../../PeriodRings/Ainf.lean/49-toWittResidue_smul_of_isFrob.md#frag-8df3e3b4) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`wittFq_map_residue_injective`](../../Kisin/Charts.lean/10-wittFq_map_residue_injective.md#frag-5936b411) · `src/Lib/PadicHodge/Kisin/Charts.lean`
@@ -50,6 +51,7 @@ content_hash: c1062cb4da33
 
 **Used by:**
 - [`linearFrob_apply`](14-linearFrob_apply.md#frag-ab0de1b0)
+- [`sum_coeff_smul_conjForm_apply_eq_zero`](../../../../New/Congruences/Lifting/TameCharts.lean/04-sum_coeff_smul_conjForm_apply_eq_zero.md#frag-e9f0994f) · `src/New/Congruences/Lifting/TameCharts.lean`
 <!-- /frag:links -->
 
 <a id="frag-ea0b2ed0"></a>
@@ -111,7 +113,7 @@ TODO(agent): one line saying what this block is.
   -- Cancel `p ^ n`, which is fixed and not zero.
   simpa [(NeZero.of_faithfulSMul ℚ_[p] Bmax p).out] using h_fix
 ```
-<sub>`frag:56d499b4` · L352–367 · uses [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`nearOne`](../Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`Period.Bmax.exists_witt_ratio`](../FixedRatios.lean/11-Period.Bmax.exists_witt_ratio.md#frag-bc737d02), [`nhds_one_le_map_nearOne`](../Basic.lean/22-nhds_one_le_map_nearOne.md#frag-dd4636ca), [`toWittResidue`](../../PeriodRings/Ainf.lean/32-instance-SMulDistribClass-G-Ainf-WittCFlat-and-3-more.md#frag-48a48531), [`toWittResidue_smul_of_isFrob`](../../PeriodRings/Ainf.lean/49-toWittResidue_smul_of_isFrob.md#frag-8df3e3b4), [`wittFq_map_residue_injective`](../../Kisin/Charts.lean/10-wittFq_map_residue_injective.md#frag-5936b411) +1 more</sub>
+<sub>`frag:56d499b4` · L352–367 · uses [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`nearOne`](../Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`Period.Bmax.exists_witt_ratio`](../FixedRatios.lean/11-Period.Bmax.exists_witt_ratio.md#frag-bc737d02), [`nhds_one_le_map_nearOne`](../Basic.lean/22-nhds_one_le_map_nearOne.md#frag-dd4636ca), [`WittFq.exists_smul_algebraMap_eq`](../../Kisin/Charts.lean/09-WittFq.exists_smul_algebraMap_eq.md#frag-e89c774f), [`toWittResidue`](../../PeriodRings/Ainf.lean/32-instance-SMulDistribClass-G-Ainf-WittCFlat-and-3-more.md#frag-48a48531), [`toWittResidue_smul_of_isFrob`](../../PeriodRings/Ainf.lean/49-toWittResidue_smul_of_isFrob.md#frag-8df3e3b4) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

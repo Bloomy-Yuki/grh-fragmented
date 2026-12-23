@@ -37,6 +37,8 @@ content_hash: f46fe1a18b8e
 
 **Depends on:**
 - [`G`, `frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.top`, `Shape.indexX₀`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`leadingMinor`, `frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -67,7 +69,7 @@ its absolute value: it is real and nonnegative. -/
 lemma map_termDisc_eq_norm {γ : S.G E} (v : InfinitePlace E) :
     Φ v (S.termDisc γ) = ‖Φ v (S.termDisc γ)‖ := by
 ```
-<sub>`frag:3fc77b32` · L328–333 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214)</sub>
+<sub>`frag:3fc77b32` · L328–333 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +103,7 @@ TODO(agent): one line saying what this block is.
     simp [hq, h_last, mul_pow, frameDisc, mul_conj']
   exact eq_coe_norm_of_nonneg (by rwa [h_disc, zero_le_real])
 ```
-<sub>`frag:29bb92dd` · L335–348 · uses [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`exists_mulVec_eq_single_det`](../../../../Lib/Adelic/Witt/WittTheorem.lean/36-exists_mulVec_eq_single_det.md#frag-875aa823), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`Shape.indexX₀`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c), [`mul_sum_norm_sq_frameImage_mulVec_eq`](14-mul_sum_norm_sq_frameImage_mulVec_eq.md#frag-2b94ce77), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214) +1 more</sub>
+<sub>`frag:29bb92dd` · L335–348 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`exists_mulVec_eq_single_det`](../../../../Lib/Adelic/Witt/WittTheorem.lean/36-exists_mulVec_eq_single_det.md#frag-875aa823), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`Shape.indexX₀`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

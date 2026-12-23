@@ -38,9 +38,13 @@ content_hash: 80c98387fe6f
 
 **Depends on:**
 - [`Frame`](08-Frame.md#frag-c5f5b98d)
+- [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`kisinModule`](../Modules.lean/13-kisinModule-and-9-more.md#frag-ae7954d1) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`frobEUnit`](../KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-c6fd02d0) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`span_n_eq_kisinModule`](27-linearIndependent_n-and-2-more.md#frag-04748b2c)
@@ -72,7 +76,7 @@ TODO(agent): one line saying what this block is.
 private lemma frobEUnit_pow_smul_phi_smul_mem_kisinModule (F : Frame L) {x : L.Ambient}
     (hx : x ∈ L.kisinModule) : k.frobEUnit 0 ^ L.jumpBound • φ • x ∈ L.kisinModule := by
 ```
-<sub>`frag:1fbefe31` · L722–725 · uses [`Frame`](08-Frame.md#frag-c5f5b98d), [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`kisinModule`](../Modules.lean/13-kisinModule-and-9-more.md#frag-ae7954d1), [`frobEUnit`](../KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-c6fd02d0), [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a), [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc)</sub>
+<sub>`frag:1fbefe31` · L722–725 · uses [`Frame`](08-Frame.md#frag-c5f5b98d), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`kisinModule`](../Modules.lean/13-kisinModule-and-9-more.md#frag-ae7954d1), [`frobEUnit`](../KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-c6fd02d0), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +107,7 @@ TODO(agent): one line saying what this block is.
 
 end Frame
 ```
-<sub>`frag:57da4c1a` · L727–737 · uses [`span_n_eq_kisinModule`](27-linearIndependent_n-and-2-more.md#frag-04748b2c), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`phi_smul_ainf`](../KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-e9925a59), [`tau_pow_smul_sum_eq_latticeVec`](12-tau_pow_smul_sum_eq_latticeVec.md#frag-c4f825cf), [`frobEUnit_pow_smul`](../Modules.lean/26-gal_smul_mem_letterPart-and-3-more.md#frag-47694ba1), [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`φ`](../Charts.lean/32-fragment-and-1-more.md#frag-ad1c3e46), [`frobE`](../Charts.lean/32-fragment-and-1-more.md#frag-55da642f) +5 more</sub>
+<sub>`frag:57da4c1a` · L727–737 · uses [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`span_n_eq_kisinModule`](27-linearIndependent_n-and-2-more.md#frag-04748b2c), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`phi_smul_ainf`](../KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-e9925a59), [`tau_pow_smul_sum_eq_latticeVec`](12-tau_pow_smul_sum_eq_latticeVec.md#frag-c4f825cf), [`frobEUnit_pow_smul`](../Modules.lean/26-gal_smul_mem_letterPart-and-3-more.md#frag-47694ba1), [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

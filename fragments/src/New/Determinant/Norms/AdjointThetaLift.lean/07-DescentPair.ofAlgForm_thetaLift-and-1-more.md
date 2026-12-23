@@ -37,6 +37,7 @@ content_hash: 915cb5f8e69a
 
 **Depends on:**
 - [`FitsParams`](../../../UpperBound/Objects/AuxiliaryPair.lean/38-FitsParams.md#frag-021606db) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`ofAlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-6070cfb7) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`paramV`](../../../UpperBound/Objects/AuxiliaryPair.lean/36-paramV.md#frag-01c13f1b) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
@@ -48,10 +49,13 @@ content_hash: 915cb5f8e69a
 - [`ofAlgForm_toAlgForm`](../../../../Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/12-ofAlgForm_toAlgForm-and-1-more.md#frag-3235640f) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
 - [`isHCParam_paramV`](../../../UpperBound/Objects/AuxiliaryPair.lean/37-isHCParam_paramV.md#frag-200955cd) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`toAlgForm`](../../../../Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/11-toAlgForm.md#frag-54106751) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
 
 **Used by:**
 - [`DescentPair.inner_thetaLift`](12-DescentPair.inner_thetaLift.md#frag-3b03af88)
 - [`DescentPair.thetaLift_eq_integral`](16-DescentPair.thetaLift_eq_integral.md#frag-6402cd93)
+- [`ofAlgForm_singleLift`](43-ofAlgForm_singleLift.md#frag-aa658093)
+- [`LValueData.inner_thetaLift_constForm_self`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/22-LValueData.inner_thetaLift_constForm_self.md#frag-a838e3ce) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`DescentPair.thetaLift_formRep`](08-DescentPair.thetaLift_formRep.md#frag-fc71a5ed)
 <!-- /frag:links -->
 
@@ -73,7 +77,7 @@ lemma DescentPair.ofAlgForm_thetaLift [Nonempty r] {l : NumberField.InfinitePlac
         (O.fockDatum (highestVector O.columnCount O.paramV)) y :=
   ofAlgForm_toAlgForm O.isHCParam_paramV _
 ```
-<sub>`frag:eb54f0d2` · L184–191 · uses [`FitsParams`](../../../UpperBound/Objects/AuxiliaryPair.lean/38-FitsParams.md#frag-021606db), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`ofAlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-6070cfb7), [`paramV`](../../../UpperBound/Objects/AuxiliaryPair.lean/36-paramV.md#frag-01c13f1b), [`DescentPair.thetaLift`](06-DescentPair.thetaLift.md#frag-f3106f31), [`formLift`](../../../../Lib/Weil/Lift.lean/26-formLift-and-2-more.md#frag-f13ab5cd), [`pairThetaKernel`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-d5863ff0), [`fockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-79b41f32) +4 more</sub>
+<sub>`frag:eb54f0d2` · L184–191 · uses [`FitsParams`](../../../UpperBound/Objects/AuxiliaryPair.lean/38-FitsParams.md#frag-021606db), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`ofAlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-6070cfb7), [`paramV`](../../../UpperBound/Objects/AuxiliaryPair.lean/36-paramV.md#frag-01c13f1b), [`DescentPair.thetaLift`](06-DescentPair.thetaLift.md#frag-f3106f31), [`formLift`](../../../../Lib/Weil/Lift.lean/26-formLift-and-2-more.md#frag-f13ab5cd), [`pairThetaKernel`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-d5863ff0) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +105,7 @@ lemma DescentPair.coe_thetaLift [Nonempty r] {l : NumberField.InfinitePlace E �
         (O.fockDatum (highestVector O.columnCount O.paramV)) y) :=
   rfl
 ```
-<sub>`frag:58bf88da` · L194–201 · uses [`FitsParams`](../../../UpperBound/Objects/AuxiliaryPair.lean/38-FitsParams.md#frag-021606db), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`DescentPair.thetaLift`](06-DescentPair.thetaLift.md#frag-f3106f31), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`isHCParam_paramV`](../../../UpperBound/Objects/AuxiliaryPair.lean/37-isHCParam_paramV.md#frag-200955cd), [`formLift`](../../../../Lib/Weil/Lift.lean/26-formLift-and-2-more.md#frag-f13ab5cd), [`pairThetaKernel`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-d5863ff0), [`paramV`](../../../UpperBound/Objects/AuxiliaryPair.lean/36-paramV.md#frag-01c13f1b) +3 more</sub>
+<sub>`frag:58bf88da` · L194–201 · uses [`FitsParams`](../../../UpperBound/Objects/AuxiliaryPair.lean/38-FitsParams.md#frag-021606db), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`DescentPair.thetaLift`](06-DescentPair.thetaLift.md#frag-f3106f31), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`isHCParam_paramV`](../../../UpperBound/Objects/AuxiliaryPair.lean/37-isHCParam_paramV.md#frag-200955cd), [`formLift`](../../../../Lib/Weil/Lift.lean/26-formLift-and-2-more.md#frag-f13ab5cd), [`pairThetaKernel`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-d5863ff0) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

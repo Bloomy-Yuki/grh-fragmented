@@ -101,7 +101,7 @@ TODO(agent): one line saying what this block is.
 /-- The class of `y / ȳ` in `Cl_Q`, for a finite idele `y`. -/
 def divStarClass : (𝔸f E)ˣ →* U1ClassGroup Q := (QuotientGroup.mk' _).comp divStar.toMonoidHom
 ```
-<sub>`frag:fb3ea5c5` · L120–121 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`U1ClassGroup`](#frag-19a30688), [`divStar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12)</sub>
+<sub>`frag:fb3ea5c5` · L120–121 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`U1ClassGroup`](#frag-19a30688), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`divStar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

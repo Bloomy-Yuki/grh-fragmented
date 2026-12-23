@@ -38,7 +38,9 @@ content_hash: 34c8f561fd0d
 
 **Depends on:**
 - [`HasLeftInv`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d) · `src/Lib/Adelic/Witt/WittTheorem.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`CompleteSplitting`](02-CompleteSplitting-and-2-more.md#frag-fc89c7d8)
 - [`New.Space.exists_splitting`](../../../Adelic/Witt/IwasawaDecomposition.lean/08-New.Space.exists_splitting.md#frag-1d91f2a9) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`witt`](../../../Adelic/Unitary/RationalPoints.lean/08-witt-and-1-more.md#frag-7325f466) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`gram_invariant`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-66dc5145) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -62,7 +64,7 @@ rational isometry `γ` makes the columns of `γ P.k` orthogonal to those of `A`.
 lemma exists_isometry_orthogonal (hA : HasLeftInv A) (h_isotropic : Aᴴ * S.J * A = 0) :
     ∃ γ : U S.J, Aᴴ * S.J * (γ.val.val * P.k) = 0 := by
 ```
-<sub>`frag:3cf94423` · L266–269 · uses [`HasLeftInv`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36)</sub>
+<sub>`frag:3cf94423` · L266–269 · uses [`HasLeftInv`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`CompleteSplitting`](02-CompleteSplitting-and-2-more.md#frag-fc89c7d8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ TODO(agent): one line saying what this block is.
     S.witt ⟨_, h_linv⟩ hA (h_gram.trans h_isotropic.symm)
   exact ⟨γ, by rw [← hγ, U.gram_invariant, h_orth]⟩
 ```
-<sub>`frag:68a7bba2` · L271–285 · uses [`New.Space.exists_splitting`](../../../Adelic/Witt/IwasawaDecomposition.lean/08-New.Space.exists_splitting.md#frag-1d91f2a9), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`witt`](../../../Adelic/Unitary/RationalPoints.lean/08-witt-and-1-more.md#frag-7325f466), [`gram_invariant`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-66dc5145)</sub>
+<sub>`frag:68a7bba2` · L271–285 · uses [`New.Space.exists_splitting`](../../../Adelic/Witt/IwasawaDecomposition.lean/08-New.Space.exists_splitting.md#frag-1d91f2a9), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`CompleteSplitting`](02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`witt`](../../../Adelic/Unitary/RationalPoints.lean/08-witt-and-1-more.md#frag-7325f466), [`gram_invariant`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-66dc5145)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

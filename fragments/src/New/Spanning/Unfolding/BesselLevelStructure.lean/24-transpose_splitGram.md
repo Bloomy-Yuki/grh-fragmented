@@ -37,6 +37,8 @@ content_hash: bfa662a691a7
 
 **Depends on:**
 - [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`intGL_map_reduceAboveM`](30-intGL_map_reduceAboveM.md#frag-12bd8308)
@@ -58,7 +60,7 @@ lemma transpose_splitGram : (S.latticeMiddle F).splitGramᵀ = (S.latticeMiddle 
   let : StarRing F := starRingOfComm
   exact (conjTranspose_eq : (S.latticeMiddle F).splitGramᴴ = (S.latticeMiddle F).splitGram)
 ```
-<sub>`frag:cb31813e` · L532–536 · uses [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba)</sub>
+<sub>`frag:cb31813e` · L532–536 · uses [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

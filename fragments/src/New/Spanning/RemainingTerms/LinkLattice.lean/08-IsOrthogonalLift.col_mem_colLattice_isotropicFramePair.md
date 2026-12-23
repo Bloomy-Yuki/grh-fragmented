@@ -38,6 +38,7 @@ content_hash: 6b8a60bb4d83
 
 **Depends on:**
 - [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Classes`, `G`, `GFin`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.MiddleIndex`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IndexNotBelow`](../OrthogonalLifts.lean/02-IndexNotBelow-and-2-more.md#frag-7503c273) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
@@ -52,7 +53,8 @@ content_hash: 6b8a60bb4d83
 - [`IsOrthogonalLift.toCols₁_eq_fromRows`](../OrthogonalLifts.lean/08-IsOrthogonalLift.toCols1_eq_fromRows.md#frag-743aa79c) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
 - [`classCoord_eq_fromBlocks`](../BorderedDeterminant.lean/07-classCoord_eq_fromBlocks.md#frag-ff874342) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_lifts_linkDiscSq_le`](11-exists_lifts_linkDiscSq_le.md#frag-8b2fe6a4)
 <!-- /frag:links -->
 
 <a id="frag-65c4653b"></a>
@@ -80,7 +82,7 @@ lemma IsOrthogonalLift.col_mem_colLattice_isotropicFramePair {τ : Type} {S : Fi
     (S.classCoord c * finAdeleMatrix u.toCols₁ * a.val).col x ∈
       colLattice (Ô E) (isotropicFramePair k) := by
 ```
-<sub>`frag:65c4653b` · L187–201 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IndexNotBelow`](../OrthogonalLifts.lean/02-IndexNotBelow-and-2-more.md#frag-7503c273), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsOrthogonalLift`](../OrthogonalLifts.lean/03-IsOrthogonalLift.md#frag-096cec27) +7 more</sub>
+<sub>`frag:65c4653b` · L187–201 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IndexNotBelow`](../OrthogonalLifts.lean/02-IndexNotBelow-and-2-more.md#frag-7503c273), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +118,7 @@ TODO(agent): one line saying what this block is.
     · simp [y, mulVec, dotProduct, h_rows]
   exact ⟨y, hy_int, hy_eq⟩
 ```
-<sub>`frag:9e913eb8` · L203–218 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IndexNotBelow`](../OrthogonalLifts.lean/02-IndexNotBelow-and-2-more.md#frag-7503c273), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`classCoord`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6a845f93), [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`IsOrthogonalLift.toCols₁_eq_fromRows`](../OrthogonalLifts.lean/08-IsOrthogonalLift.toCols1_eq_fromRows.md#frag-743aa79c), [`classCoord_eq_fromBlocks`](../BorderedDeterminant.lean/07-classCoord_eq_fromBlocks.md#frag-ff874342) +3 more</sub>
+<sub>`frag:9e913eb8` · L203–218 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IndexNotBelow`](../OrthogonalLifts.lean/02-IndexNotBelow-and-2-more.md#frag-7503c273), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`classCoord`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6a845f93), [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`IsOrthogonalLift.toCols₁_eq_fromRows`](../OrthogonalLifts.lean/08-IsOrthogonalLift.toCols1_eq_fromRows.md#frag-743aa79c) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,8 +37,13 @@ content_hash: aeaf1022e05d
 **Source:** [`src/New/Spanning/MainTerm/GlobalToLocal.lean` L850–882](../../../../../../src/New/Spanning/MainTerm/GlobalToLocal.lean#L850-L882) · **File overview:** [GlobalToLocal.lean](README.md)
 
 **Depends on:**
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76) · `src/New/Spanning/Bessel/Basic.lean`
 - [`G`, `GFin`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`besselOrbitalIntegral`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-89bb452c) · `src/New/Spanning/Bessel/Basic.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`besselFn`, `besselKernel`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-74a11c68) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -76,7 +81,7 @@ lemma besselOrbitalIntegral_ratToInf_besselU_mul {side : FullOrCut} {u u' : S.G 
         besselOrbitalIntegral volume
           (fun y : InfinitePlace E → 𝔰.G₁ ↦ WithLp.toLp 2 (S.besselFn side y)) (S.ratToInf γ) := by
 ```
-<sub>`frag:fd03a4b6` · L850–864 · uses [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`besselOrbitalIntegral`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-89bb452c), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselFn`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-74a11c68), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`unipotentChar`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-7a11114f), [`ratToFin`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732)</sub>
+<sub>`frag:fd03a4b6` · L850–864 · uses [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`besselOrbitalIntegral`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-89bb452c) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +118,7 @@ TODO(agent): one line saying what this block is.
     _ = χ * ∫ y, S.besselKernel side γ y i := by
       rw [integral_mul_left_eq_self (S.besselKernel side γ · i)]
 ```
-<sub>`frag:4f361d96` · L866–882 · uses [`unipotentChar`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-7a11114f), [`ratToFin`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732), [`GFin`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`norm_selfDualChar`](../../Unfolding/BesselLevelStructure.lean/12-simpleRootSum_ratToAdelic-and-2-more.md#frag-9d1c3d60), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselKernel`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-3b23b64f), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`besselKernel_besselU_mul`](../../Unfolding/AmplitudeSums.lean/08-besselKernel_besselU_mul.md#frag-2ee3361a)</sub>
+<sub>`frag:4f361d96` · L866–882 · uses [`unipotentChar`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-7a11114f), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ratToFin`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732), [`GFin`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`norm_selfDualChar`](../../Unfolding/BesselLevelStructure.lean/12-simpleRootSum_ratToAdelic-and-2-more.md#frag-9d1c3d60), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselKernel`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-3b23b64f) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

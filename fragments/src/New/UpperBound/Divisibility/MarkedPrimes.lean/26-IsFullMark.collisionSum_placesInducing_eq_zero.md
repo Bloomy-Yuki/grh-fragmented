@@ -38,9 +38,13 @@ content_hash: 351f73cca50d
 
 **Depends on:**
 - [`IsFullMark`, `placesInducing`, `placesInducingConj`](04-IsFullMark-and-4-more.md#frag-ae3e2280)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`E`, `Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`collisionSum`](../../Size/ShortColumns.lean/04-collisionSum.md#frag-6303abde) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`IsCollision`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-99307107) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`IsCollision.ne_and_odd_and_dvd`](../JetExponent.lean/05-heightOneColumns_eraseHeightOne-and-5-more.md#frag-3b054de1) · `src/New/UpperBound/Divisibility/JetExponent.lean`
 - [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
@@ -65,7 +69,7 @@ its product with the place `D.placeOfInt (-p ^ e)` are a-places that induce no p
 lemma IsFullMark.collisionSum_placesInducing_eq_zero (h : D.IsFullMark Λ) :
     D.collisionSum p (placesInducing Λ) = 0 := by
 ```
-<sub>`frag:c8c445a7` · L536–543 · uses [`IsFullMark`](04-IsFullMark-and-4-more.md#frag-ae3e2280), [`collisionSum`](../../Size/ShortColumns.lean/04-collisionSum.md#frag-6303abde), [`placesInducing`](04-IsFullMark-and-4-more.md#frag-de668c79)</sub>
+<sub>`frag:c8c445a7` · L536–543 · uses [`IsFullMark`](04-IsFullMark-and-4-more.md#frag-ae3e2280), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`collisionSum`](../../Size/ShortColumns.lean/04-collisionSum.md#frag-6303abde), [`placesInducing`](04-IsFullMark-and-4-more.md#frag-de668c79)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +103,7 @@ TODO(agent): one line saying what this block is.
 
 end MarkedPrimes
 ```
-<sub>`frag:a70b3899` · L545–558 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsCollision`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-99307107), [`placesInducing`](04-IsFullMark-and-4-more.md#frag-de668c79), [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`placesInducingConj`](04-IsFullMark-and-4-more.md#frag-6014de8d), [`collisionSum`](../../Size/ShortColumns.lean/04-collisionSum.md#frag-6303abde)</sub>
+<sub>`frag:a70b3899` · L545–558 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsCollision`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-99307107), [`placesInducing`](04-IsFullMark-and-4-more.md#frag-de668c79), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsCollision.ne_and_odd_and_dvd`](../JetExponent.lean/05-heightOneColumns_eraseHeightOne-and-5-more.md#frag-3b054de1) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

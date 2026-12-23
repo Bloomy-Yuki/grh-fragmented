@@ -45,6 +45,7 @@ content_hash: 318f2df828b0
 - [`riemannForm_hermitianForm`](../Sigma/Basic.lean/06-sigmaSign_neg-and-5-more.md#frag-6ddcdb88) · `src/Lib/CM/Sigma/Basic.lean`
 - [`IsAppellHumbert.thetaShift_add_eq_smul_of_mem`](../../Shimura/ComplexTheta/AppellHumbertData.lean/27-IsAppellHumbert.thetaShift_add_eq_smul_of_mem.md#frag-70b8a521) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`theta_mem`](../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-9c34ae63) · `src/Lib/CM/Sigma/ThetaSections.lean`
+- [`RealComplexForm.riemannForm`](../../Shimura/ComplexTheta/AppellHumbertData.lean/07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
 - [`twistedTranslate_theta_eq_of_isIntegral`](24-twistedTranslate_theta_eq_of_isIntegral.md#frag-7bf53a29)
@@ -108,7 +109,7 @@ TODO(agent): one line saying what this block is.
 
 end
 ```
-<sub>`frag:9830a752` · L583–604 · uses [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`multiplier`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-ae597ede), [`multiplier_eq_neg_sigmaSign`](../Sigma/ThetaSections.lean/07-multiplier_eq_neg_sigmaSign.md#frag-dc644d41), [`sigmaSign`](../Sigma/Basic.lean/05-sigmaSign.md#frag-2d086d0c), [`isAppellHumbert_multiplier`](../Sigma/ThetaSections.lean/02-isAppellHumbert_multiplier.md#frag-335466b0), [`riemannForm_hermitianForm`](../Sigma/Basic.lean/06-sigmaSign_neg-and-5-more.md#frag-6ddcdb88), [`twistedTranslate`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`IsAppellHumbert.thetaShift_add_eq_smul_of_mem`](../../Shimura/ComplexTheta/AppellHumbertData.lean/27-IsAppellHumbert.thetaShift_add_eq_smul_of_mem.md#frag-70b8a521) +1 more</sub>
+<sub>`frag:9830a752` · L583–604 · uses [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`multiplier`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-ae597ede), [`multiplier_eq_neg_sigmaSign`](../Sigma/ThetaSections.lean/07-multiplier_eq_neg_sigmaSign.md#frag-dc644d41), [`sigmaSign`](../Sigma/Basic.lean/05-sigmaSign.md#frag-2d086d0c), [`isAppellHumbert_multiplier`](../Sigma/ThetaSections.lean/02-isAppellHumbert_multiplier.md#frag-335466b0), [`riemannForm_hermitianForm`](../Sigma/Basic.lean/06-sigmaSign_neg-and-5-more.md#frag-6ddcdb88), [`twistedTranslate`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`IsAppellHumbert.thetaShift_add_eq_smul_of_mem`](../../Shimura/ComplexTheta/AppellHumbertData.lean/27-IsAppellHumbert.thetaShift_add_eq_smul_of_mem.md#frag-70b8a521) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

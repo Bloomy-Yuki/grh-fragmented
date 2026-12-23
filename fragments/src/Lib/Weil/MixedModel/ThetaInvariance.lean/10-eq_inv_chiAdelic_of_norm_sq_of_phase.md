@@ -38,6 +38,7 @@ content_hash: 6b05c2d4e18e
 
 **Depends on:**
 - [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
+- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`chiAdelic`](../../Construction/FiniteMultiplier.lean/34-chiAdelic-and-1-more.md#frag-fb4ecdba) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 
 **Used by:**
@@ -60,7 +61,7 @@ lemma eq_inv_chiAdelic_of_norm_sq_of_phase {c m : ℂ} {I J : ℝ} (hI : 0 < I) 
     (h_sign : 0 ≤ m * υ.val a.det) :
     c = (chiAdelic a.det)⁻¹ := by
 ```
-<sub>`frag:9fe99c39` · L319–324 · uses [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`chiAdelic`](../../Construction/FiniteMultiplier.lean/34-chiAdelic-and-1-more.md#frag-fb4ecdba)</sub>
+<sub>`frag:9fe99c39` · L319–324 · uses [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`chiAdelic`](../../Construction/FiniteMultiplier.lean/34-chiAdelic-and-1-more.md#frag-fb4ecdba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +88,7 @@ TODO(agent): one line saying what this block is.
   have h_norm : ‖c‖ = c * υ.val a.det := by simpa [norm_coe] using norm_of_nonneg' h_pos.le
   simp [chiAdelic, ← h_abs, h_norm]
 ```
-<sub>`frag:c83e9234` · L326–332 · uses [`chiAdelic`](../../Construction/FiniteMultiplier.lean/34-chiAdelic-and-1-more.md#frag-fb4ecdba)</sub>
+<sub>`frag:c83e9234` · L326–332 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`chiAdelic`](../../Construction/FiniteMultiplier.lean/34-chiAdelic-and-1-more.md#frag-fb4ecdba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

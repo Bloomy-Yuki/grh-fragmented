@@ -40,9 +40,10 @@ content_hash: 60f740e3dbec
 - [`ResidueGL`, `latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`FrameVector`, `vectorFixer`](../Climbing.lean/05-actionAt-and-2-more.md#frag-a9c44441) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`Shape.k`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsOpenElement`](../Climbing.lean/17-IsOpenElement-and-1-more.md#frag-f498f387) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`leadingMinor`, `Shape.Form.frameGram`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`sum_leadingMinor_eq_zero_le`](13-sum_leadingMinor_eq_zero_le.md#frag-17ae239f)
 
 **Used by:**
@@ -75,7 +76,7 @@ lemma sum_not_isOpenElement_le [S.IsAdmissible] {V : Type*} [NormedAddCommGroup 
       (∑ s : Γ, β s.val) / S.b ^ (6 * 𝔰.k)) :
     ∑ s : Γ with ¬S.IsOpenElement s.val, β s.val ≤ (S.b ^ 4)⁻¹ * ∑ s : Γ, β s.val := by
 ```
-<sub>`frag:20bffa34` · L416–431 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`FrameVector`](../Climbing.lean/05-actionAt-and-2-more.md#frag-a9c44441), [`vectorFixer`](../Climbing.lean/05-actionAt-and-2-more.md#frag-d7a5d1a5), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`IsOpenElement`](../Climbing.lean/17-IsOpenElement-and-1-more.md#frag-f498f387)</sub>
+<sub>`frag:20bffa34` · L416–431 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`FrameVector`](../Climbing.lean/05-actionAt-and-2-more.md#frag-a9c44441), [`vectorFixer`](../Climbing.lean/05-actionAt-and-2-more.md#frag-d7a5d1a5), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsOpenElement`](../Climbing.lean/17-IsOpenElement-and-1-more.md#frag-f498f387)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +117,7 @@ TODO(agent): one line saying what this block is.
       grw [Fintype.card_fin, nsmul_eq_mul, S.succ_le_b, h_three]
       exact le_of_eq (by field)
 ```
-<sub>`frag:785ab728` · L433–453 · uses [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`sum_leadingMinor_eq_zero_le`](13-sum_leadingMinor_eq_zero_le.md#frag-17ae239f)</sub>
+<sub>`frag:785ab728` · L433–453 · uses [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`sum_leadingMinor_eq_zero_le`](13-sum_leadingMinor_eq_zero_le.md#frag-17ae239f), [`Shape.Form.frameGram`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

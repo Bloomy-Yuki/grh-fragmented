@@ -38,6 +38,7 @@ content_hash: 828a1189b9f3
 
 **Depends on:**
 - [`HasLargeGap`, `dsCoeff`, `lowestKType`, `flenstedJensen`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353) · `src/Lib/General/LinearAlgebra/MatricesNearIdentity.lean`
 - [`logOneAdd`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/08-logOneAdd.md#frag-65c1d745) · `src/Lib/General/LinearAlgebra/MatricesNearIdentity.lean`
@@ -88,7 +89,7 @@ lemma exists_norm_dsCoeff_div_cexp_sub_le [Nonempty n] (hl : l.HasLargeGap A)
       ‖l.dsCoeff g / cexp (intDiagonal l.lowestKType * logOneAdd ((g : Matrix n n ℂ) - 1)).trace -
           ϱ‖ ≤ ϱ / 10 + Real.exp (-100 * T) := by
 ```
-<sub>`frag:5db6ff51` · L353–364 · uses [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`logOneAdd`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/08-logOneAdd.md#frag-65c1d745)</sub>
+<sub>`frag:5db6ff51` · L353–364 · uses [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`logOneAdd`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/08-logOneAdd.md#frag-65c1d745)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -162,7 +163,7 @@ TODO(agent): one line saying what this block is.
 
 end New.DiscreteSeries
 ```
-<sub>`frag:bd480bb1` · L366–419 · uses [`logOneAdd`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/08-logOneAdd.md#frag-65c1d745), [`unitaryLie`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/02-unitaryLie.md#frag-c4288e17), [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`logOneAdd_mem_unitaryLie`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/21-logOneAdd_mem_unitaryLie.md#frag-97a2a616), [`norm_logOneAdd_le`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/23-norm_logOneAdd_le.md#frag-84aaaae3), [`gapWeightedNormSq`](04-gapWeightedNormSq.md#frag-d708384b), [`paramAddRho`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e) +20 more</sub>
+<sub>`frag:bd480bb1` · L366–419 · uses [`logOneAdd`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/08-logOneAdd.md#frag-65c1d745), [`unitaryLie`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/02-unitaryLie.md#frag-c4288e17), [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`logOneAdd_mem_unitaryLie`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/21-logOneAdd_mem_unitaryLie.md#frag-97a2a616), [`norm_logOneAdd_le`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/23-norm_logOneAdd_le.md#frag-84aaaae3), [`gapWeightedNormSq`](04-gapWeightedNormSq.md#frag-d708384b), [`paramAddRho`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) +21 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

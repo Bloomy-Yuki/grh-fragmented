@@ -37,13 +37,14 @@ content_hash: 98b5a2ebd625
 **Source:** [`src/Lib/Cohomology/TorsionTheories.lean` L440–469](../../../../../src/Lib/Cohomology/TorsionTheories.lean#L440-L469) · **File overview:** [TorsionTheories.lean](README.md)
 
 **Depends on:**
+- [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`Comparison`, `Comparison.pull`](../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`pullbackAlong`, `homClass`](../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`mapThenComp`](../Hodge/CupProduct.lean/15-mapThenComp.md#frag-e4e0cfdb) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`restrictAlong`, `H.push`](../Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`Comparison.IsBijective`](../Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`TotalH.comp`](../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
-- [`Comparison.pull`](../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`map`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`map_of`](../Hodge/CupProduct.lean/18-map_of-and-1-more.md#frag-8271682b) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`of_comp_homClass`, `pullbackAlong_of`](../Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-452e1823) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
@@ -72,7 +73,7 @@ lemma bijective_totalH_iff_isBijective {α : N' ⟶ c.functor ⋙ N} :
           x)) ↔
       c.IsBijective α := by
 ```
-<sub>`frag:446270bc` · L440–448 · uses [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`pullbackAlong`](../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1), [`mapThenComp`](../Hodge/CupProduct.lean/15-mapThenComp.md#frag-e4e0cfdb), [`restrictAlong`](../Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`homClass`](../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-a1bcd739), [`Comparison.IsBijective`](../Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048)</sub>
+<sub>`frag:446270bc` · L440–448 · uses [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`Comparison`](../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`pullbackAlong`](../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1), [`mapThenComp`](../Hodge/CupProduct.lean/15-mapThenComp.md#frag-e4e0cfdb), [`restrictAlong`](../Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`homClass`](../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-a1bcd739), [`Comparison.IsBijective`](../Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +113,7 @@ TODO(agent): one line saying what this block is.
   rw [h_total_eq_sum]
   exact .trans (.and (DirectSum.map_injective _) (DirectSum.map_surjective _)) forall_and.symm
 ```
-<sub>`frag:7feee759` · L450–469 · uses [`TotalH.comp`](../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`mapThenComp`](../Hodge/CupProduct.lean/15-mapThenComp.md#frag-e4e0cfdb), [`restrictAlong`](../Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`Comparison.pull`](../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7), [`map`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`H.push`](../Etale/Basic.lean/03-H-and-9-more.md#frag-ff6e04ec), [`map_of`](../Hodge/CupProduct.lean/18-map_of-and-1-more.md#frag-8271682b), [`of_comp_homClass`](../Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-452e1823) +1 more</sub>
+<sub>`frag:7feee759` · L450–469 · uses [`TotalH.comp`](../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`mapThenComp`](../Hodge/CupProduct.lean/15-mapThenComp.md#frag-e4e0cfdb), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`restrictAlong`](../Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`Comparison`](../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`Comparison.pull`](../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7), [`map`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`H.push`](../Etale/Basic.lean/03-H-and-9-more.md#frag-ff6e04ec) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

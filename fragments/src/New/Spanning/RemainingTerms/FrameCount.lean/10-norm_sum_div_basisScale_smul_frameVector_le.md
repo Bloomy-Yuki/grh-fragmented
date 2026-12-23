@@ -38,6 +38,8 @@ content_hash: 3bc2c6e1f7d0
 
 **Depends on:**
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`frameBox`](../../Bessel/Basic.lean/04-frameBox.md#frag-2379eef2) · `src/New/Spanning/Bessel/Basic.lean`
 - [`frameBoxRadius`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-31b8cd92) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -73,7 +75,7 @@ lemma norm_sum_div_basisScale_smul_frameVector_le [S.IsAdmissible] {z : 𝔰.G�
     ‖∑ k : Fin (𝔰.ϱ + 1), (x k / S.basisScale v (𝔰.besselFrame k)) • frameVector z k‖ ≤
       B * S.b ^ (1 + 23 * 𝔰.ϱ + 37 * 𝔰.n) / ‖S.basisScale v (𝔰.besselFrame a)‖ := by
 ```
-<sub>`frag:6006ca42` · L296–306 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`frameBox`](../../Bessel/Basic.lean/04-frameBox.md#frag-2379eef2), [`frameBoxRadius`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-31b8cd92), [`basisScale`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-8deece9e), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
+<sub>`frag:6006ca42` · L296–306 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`frameBox`](../../Bessel/Basic.lean/04-frameBox.md#frag-2379eef2), [`frameBoxRadius`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-31b8cd92), [`basisScale`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-8deece9e), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +109,7 @@ TODO(agent): one line saying what this block is.
   grw [norm_sum_le_of_le _ fun k _ ↦ h_term k, Fin.sum_const, nsmul_eq_mul, S.succ_le_b]
   exact le_of_eq (by ring)
 ```
-<sub>`frag:24ca20e0` · L308–321 · uses [`basisScale`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-8deece9e), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`basisScale_ne_zero`](../../Unfolding/Setup.lean/09-basisScale_besselFrame-and-5-more.md#frag-1658b939), [`norm_basisScale_besselFrame_le`](09-norm_basisScale_besselFrame_le.md#frag-39aed618)</sub>
+<sub>`frag:24ca20e0` · L308–321 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`basisScale`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-8deece9e), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`basisScale_ne_zero`](../../Unfolding/Setup.lean/09-basisScale_besselFrame-and-5-more.md#frag-1658b939), [`norm_basisScale_besselFrame_le`](09-norm_basisScale_besselFrame_le.md#frag-39aed618)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

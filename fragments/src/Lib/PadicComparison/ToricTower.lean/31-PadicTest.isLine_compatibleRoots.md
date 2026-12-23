@@ -40,6 +40,7 @@ content_hash: ea762a2e3e42
 - [`IsAcyclicOnPerfect`](../Descent/AlmostDescent.lean/29-IsAcyclicOnPerfect.md#frag-a0b6a122) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`moduleCoeff`](../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`tensorCoeff`](../Descent/AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-69f64407) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`OFlat`](../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`PadicTest`](../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`algFunctor`, `TiltRing`](../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f2fa9ef6) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`underlyingSet`, `epsPowNNRat`](13-epsPowNNRat-and-1-more.md#frag-79ff2185)
@@ -52,7 +53,6 @@ content_hash: ea762a2e3e42
 - [`PadicTest.exists_rootSystem_periodicSeq`](30-PadicTest.exists_rootSystem_periodicSeq.md#frag-6fb130d5)
 - [`periodicSeq.perfectRing`](23-periodicSeq.perfectRing.md#frag-d87bcb47)
 - [`ProdRing`](../Descent/TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
-- [`OFlat`](../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`PadicTest.untilt_map_eq_mul_of_forall`](28-PadicTest.untilt_map_eq_mul_of_forall.md#frag-b09e2568)
 - [`PadicTest.baseOfHom`](25-PadicTest.baseOfHom.md#frag-8ac6436f)
 - [`periodicSeq.shift`](17-periodicSeq.shift.md#frag-767d0f69)
@@ -93,7 +93,7 @@ lemma PadicTest.isLine_compatibleRoots
     IsLine (tilt ⋙ moduleCoeff (tensorCoeff M)) (Y := compatibleRootsAt algFunctor v)
       (fibreProd.snd ..) := by
 ```
-<sub>`frag:b0b81430` · L791–804 · uses [`IsAcyclicOnPerfect`](../Descent/AlmostDescent.lean/29-IsAcyclicOnPerfect.md#frag-a0b6a122), [`moduleCoeff`](../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`tensorCoeff`](../Descent/AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-69f64407), [`PadicTest`](../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`algFunctor`](../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f2fa9ef6), [`underlyingSet`](13-epsPowNNRat-and-1-more.md#frag-79ff2185), [`HasFlatBaseChange`](../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-d72eab46), [`freeAb`](../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) +5 more</sub>
+<sub>`frag:b0b81430` · L791–804 · uses [`IsAcyclicOnPerfect`](../Descent/AlmostDescent.lean/29-IsAcyclicOnPerfect.md#frag-a0b6a122), [`moduleCoeff`](../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`tensorCoeff`](../Descent/AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-69f64407), [`OFlat`](../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`PadicTest`](../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`algFunctor`](../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f2fa9ef6), [`underlyingSet`](13-epsPowNNRat-and-1-more.md#frag-79ff2185), [`HasFlatBaseChange`](../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-d72eab46) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

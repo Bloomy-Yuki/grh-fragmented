@@ -40,6 +40,7 @@ content_hash: 490e3039c4ad
 - [`epsTilt`](../../PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`tau`, `mu`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`frobE`](../Charts.lean/32-fragment-and-1-more.md#frag-55da642f) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`associated_E_mul_tau_mu`](06-associated_E_mul_tau_mu-and-1-more.md#frag-53718aa4)
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`coe_phi_pow`](../Charts.lean/34-coe_phi_pow.md#frag-70745911) · `src/Lib/PadicHodge/Kisin/Charts.lean`
@@ -65,7 +66,7 @@ lemma associated_teichmuller_pow_p_pow_sub_one (a : ℕ) :
     Associated (WittVector.teichmuller p epsTilt ^ p ^ a - 1)
       (tau * ∏ b ∈ Finset.range (a + 1), (c.frobE b).val) := by
 ```
-<sub>`frag:9b0f1e18` · L145–150 · uses [`epsTilt`](../../PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`frobE`](../Charts.lean/32-fragment-and-1-more.md#frag-55da642f)</sub>
+<sub>`frag:9b0f1e18` · L145–150 · uses [`epsTilt`](../../PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`frobE`](../Charts.lean/32-fragment-and-1-more.md#frag-55da642f), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
     rw [Finset.prod_range_succ, ← mul_assoc, Function.iterate_succ_apply, frobEnd_tau]
     exact ih.mul_right _
 ```
-<sub>`frag:eec67341` · L152–165 · uses [`mu`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`frobE`](../Charts.lean/32-fragment-and-1-more.md#frag-55da642f), [`associated_E_mul_tau_mu`](06-associated_E_mul_tau_mu-and-1-more.md#frag-53718aa4), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`coe_phi_pow`](../Charts.lean/34-coe_phi_pow.md#frag-70745911), [`iterate_frobEnd_mu`](../../PeriodRings/Ainf.lean/43-frobEnd_bijective-and-6-more.md#frag-477fc211), [`frobEnd_tau`](../../PeriodRings/Ainf.lean/43-frobEnd_bijective-and-6-more.md#frag-98a7b97f)</sub>
+<sub>`frag:eec67341` · L152–165 · uses [`mu`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`frobE`](../Charts.lean/32-fragment-and-1-more.md#frag-55da642f), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`associated_E_mul_tau_mu`](06-associated_E_mul_tau_mu-and-1-more.md#frag-53718aa4), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`coe_phi_pow`](../Charts.lean/34-coe_phi_pow.md#frag-70745911), [`iterate_frobEnd_mu`](../../PeriodRings/Ainf.lean/43-frobEnd_bijective-and-6-more.md#frag-477fc211) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

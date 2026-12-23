@@ -40,6 +40,7 @@ content_hash: ef69804cdb0d
 
 **Used by:**
 - [`mem_smoothFunctions_of_eigen`](../../AutomorphicForms/HeckeEigenforms.lean/07-mem_smoothFunctions_of_eigen.md#frag-b493a6a8) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
+- [`deltaForm`](../../AutomorphicForms/HeckeEigenforms.lean/16-deltaForm.md#frag-8319cd9d) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 - [`exists_isUnitary_formTranslation`](../../AutomorphicForms/HeckeEigenforms.lean/25-exists_isUnitary_formTranslation.md#frag-87baffa4) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 - [`finite_formTranslation_levelSpace`](../../AutomorphicForms/HeckeEigenforms.lean/26-finite_formTranslation_levelSpace.md#frag-d92236b5) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 - [`instance : Fintype (StdClasses K)`](../../AutomorphicForms/PAdicGauge.lean/13-instance-Fintype-StdClasses-K.md#frag-86d85663) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`

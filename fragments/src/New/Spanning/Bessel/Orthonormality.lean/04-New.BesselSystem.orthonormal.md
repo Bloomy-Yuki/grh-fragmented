@@ -42,8 +42,10 @@ content_hash: 0e1fb9ae8fe9
 - [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`IsBesselFunction`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/31-IsBesselFunction.md#frag-99a04f6a) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`lintegral_enorm_sq`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/05-lintegral_enorm_sq.md#frag-66a6c77b) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
+- [`New.IsBesselFunction.integral_mul_conj_eq`](03-New.IsBesselFunction.integral_mul_conj_eq.md#frag-a4cc8c50)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`amplitudeSum_besselS_one_eq_ite`](../../Unfolding/AmplitudeSums.lean/37-amplitudeSum_besselS_one_eq_ite.md#frag-3be3395c) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
 <!-- /frag:links -->
 
 <a id="frag-4742d125"></a>
@@ -69,7 +71,7 @@ lemma New.BesselSystem.orthonormal {𝔰 : Shape} {b : ℝ} {f : ℕ} (B : Besse
   rw [hW.integral_mul_conj_eq B.isCutPair.integrable B.irreducible, h_mass]
   simp
 ```
-<sub>`frag:4742d125` · L123–135 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`BesselSystem`](../Basic.lean/59-BesselSystem.md#frag-8107fc94), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005), [`IsBesselFunction`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/31-IsBesselFunction.md#frag-99a04f6a), [`lintegral_enorm_sq`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/05-lintegral_enorm_sq.md#frag-66a6c77b)</sub>
+<sub>`frag:4742d125` · L123–135 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`BesselSystem`](../Basic.lean/59-BesselSystem.md#frag-8107fc94), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005), [`IsBesselFunction`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/31-IsBesselFunction.md#frag-99a04f6a), [`lintegral_enorm_sq`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/05-lintegral_enorm_sq.md#frag-66a6c77b), [`New.IsBesselFunction.integral_mul_conj_eq`](03-New.IsBesselFunction.integral_mul_conj_eq.md#frag-a4cc8c50)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

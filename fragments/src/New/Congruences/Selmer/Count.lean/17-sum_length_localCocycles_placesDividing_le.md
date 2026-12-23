@@ -39,6 +39,9 @@ content_hash: 7911dbc5e1f7
 **Depends on:**
 - [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`localCocycles`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/05-localCocycles-and-1-more.md#frag-d9cf12f2) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
+- [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`localRelations`](../SelmerData.lean/07-localRelations.md#frag-38b65c5b) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`placeOver`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
@@ -67,7 +70,7 @@ lemma sum_length_localCocycles_placesDividing_le (a : O) :
       (QuotSpan a)) ≤
       (Fintype.card (placesDividing E ℓ) + Core.numInfPlaces E) • length O (n → QuotSpan a) :=
 ```
-<sub>`frag:34edb84a` · L444–451 · uses [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`localCocycles`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/05-localCocycles-and-1-more.md#frag-d9cf12f2), [`localRelations`](../SelmerData.lean/07-localRelations.md#frag-38b65c5b), [`placeOver`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d)</sub>
+<sub>`frag:34edb84a` · L444–451 · uses [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`localCocycles`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/05-localCocycles-and-1-more.md#frag-d9cf12f2), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`localRelations`](../SelmerData.lean/07-localRelations.md#frag-38b65c5b), [`placeOver`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +100,7 @@ TODO(agent): one line saying what this block is.
     _ = (Fintype.card (placesDividing E ℓ) + Core.numInfPlaces E) • length O (n → QuotSpan a) := by
         rw [length_pi_of_fintype, sum_const, card_univ, smul_smul, nsmul_eq_mul]
 ```
-<sub>`frag:61725793` · L453–462 · uses [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`localCocycles`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/05-localCocycles-and-1-more.md#frag-d9cf12f2), [`localRelations`](../SelmerData.lean/07-localRelations.md#frag-38b65c5b), [`placeOver`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`length_localCocycles_le_finrank_mul`](../SelmerData.lean/10-length_localCocycles_le_finrank_mul.md#frag-36a77006), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d)</sub>
+<sub>`frag:61725793` · L453–462 · uses [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`localCocycles`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/05-localCocycles-and-1-more.md#frag-d9cf12f2), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`localRelations`](../SelmerData.lean/07-localRelations.md#frag-38b65c5b), [`placeOver`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

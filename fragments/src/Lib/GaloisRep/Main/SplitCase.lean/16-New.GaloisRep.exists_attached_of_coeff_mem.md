@@ -53,6 +53,8 @@ content_hash: 9f0eecf55dc5
 - [`exists_padic_field_of_form_values`](../../WeightCongruence.lean/05-exists_padic_field_of_form_values.md#frag-71d00616) · `src/Lib/GaloisRep/WeightCongruence.lean`
 - [`eventually_mostFrobenii`](../Defs.lean/10-tendsto_mostFrobeniiAt-and-2-more.md#frag-c25236de) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`eventually_notMem_star_notMem`](../QuadraticStep.lean/02-IsSplitPrimeToDisc.isSplit_of_below-and-1-more.md#frag-85df8f78) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
+- [`New.HasHeckePolyAt.isMonicOfDegree`](../Defs.lean/05-New.HasHeckePolyAt.isMonicOfDegree.md#frag-99170a14) · `src/Lib/GaloisRep/Main/Defs.lean`
+- [`New.HasHeckePolyAt.coeff_pred_mem`](04-New.HasHeckePolyAt.coeff_pred_mem.md#frag-4f658840)
 - [`New.GaloisRep.exists_attached_of_isApproximatingMonoid`](05-New.GaloisRep.exists_attached_of_isApproximatingMonoid.md#frag-d942af78)
 
 **Used by:**
@@ -140,7 +142,7 @@ TODO(agent): one line saying what this block is.
     L.toSubmodule.complete_of_finiteDimensional d
     most_frob
 ```
-<sub>`frag:72594e46` · L560–586 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`exists_padic_field_of_form_values`](../../WeightCongruence.lean/05-exists_padic_field_of_form_values.md#frag-71d00616), [`FrobeniusDatum`](../Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6), [`mostFrobenii`](../Defs.lean/08-mostFrobenii.md#frag-14315735), [`eventually_mostFrobenii`](../Defs.lean/10-tendsto_mostFrobeniiAt-and-2-more.md#frag-c25236de), [`eventually_notMem_star_notMem`](../QuadraticStep.lean/02-IsSplitPrimeToDisc.isSplit_of_below-and-1-more.md#frag-85df8f78), [`New.GaloisRep.exists_attached_of_isApproximatingMonoid`](05-New.GaloisRep.exists_attached_of_isApproximatingMonoid.md#frag-d942af78)</sub>
+<sub>`frag:72594e46` · L560–586 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`exists_padic_field_of_form_values`](../../WeightCongruence.lean/05-exists_padic_field_of_form_values.md#frag-71d00616), [`FrobeniusDatum`](../Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6), [`mostFrobenii`](../Defs.lean/08-mostFrobenii.md#frag-14315735), [`eventually_mostFrobenii`](../Defs.lean/10-tendsto_mostFrobeniiAt-and-2-more.md#frag-c25236de), [`eventually_notMem_star_notMem`](../QuadraticStep.lean/02-IsSplitPrimeToDisc.isSplit_of_below-and-1-more.md#frag-85df8f78), [`New.HasHeckePolyAt.isMonicOfDegree`](../Defs.lean/05-New.HasHeckePolyAt.isMonicOfDegree.md#frag-99170a14) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

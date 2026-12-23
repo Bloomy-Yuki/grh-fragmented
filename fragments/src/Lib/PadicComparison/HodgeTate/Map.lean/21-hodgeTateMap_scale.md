@@ -37,6 +37,8 @@ content_hash: 4006052e639b
 
 **Depends on:**
 - [`HodgeH`](../../../Cohomology/Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-666c807b) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`hodgeTateMap`](16-hodgeTateMap.md#frag-6a86489d)
 - [`HodgeH.scale`](../../../Cohomology/Hodge/Site.lean/21-HodgeH.scale.md#frag-196d5ade) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`comp_smul`, `comp_assoc_of_eq`](../../../Cohomology/Hodge/CupProduct.lean/21-smul_eq_comp-and-6-more.md#frag-155f2110) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
@@ -65,7 +67,7 @@ cohomology induced by `(a, m) ↦ (a, t m)` on `A ⊕ M`, into multiplication by
 lemma hodgeTateMap_scale {q h : ℕ} (t : k) (x : HodgeH N q) :
     hodgeTateMap h (HodgeH.scale t x) = t ^ h • hodgeTateMap h x := by
 ```
-<sub>`frag:491ad733` · L503–506 · uses [`HodgeH`](../../../Cohomology/Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`hodgeTateMap`](16-hodgeTateMap.md#frag-6a86489d), [`HodgeH.scale`](../../../Cohomology/Hodge/Site.lean/21-HodgeH.scale.md#frag-196d5ade)</sub>
+<sub>`frag:491ad733` · L503–506 · uses [`HodgeH`](../../../Cohomology/Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`hodgeTateMap`](16-hodgeTateMap.md#frag-6a86489d), [`HodgeH.scale`](../../../Cohomology/Hodge/Site.lean/21-HodgeH.scale.md#frag-196d5ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

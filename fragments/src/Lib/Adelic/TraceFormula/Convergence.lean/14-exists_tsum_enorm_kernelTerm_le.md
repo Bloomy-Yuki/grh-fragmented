@@ -41,6 +41,7 @@ content_hash: 000d3cf8d525
 - [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`kernelTerm`](03-kernelTerm-and-2-more.md#frag-3491d5b0)
 - [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
@@ -81,7 +82,7 @@ theorem exists_tsum_enorm_kernelTerm_le {B : ℕ} {k : GInf E s → ℂ} {j : �
       ∑' γ : U V.J, ‖V.kernelTerm k φ (Z.indicator 1) g γ x‖ₑ ≤
         ENNReal.ofReal (C * r ^ j * V.height x ^ (4 * Core.numInfPlaces E * card n ^ 2)) := by
 ```
-<sub>`frag:c9d11dd9` · L238–253 · uses [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`kernelTerm`](03-kernelTerm-and-2-more.md#frag-3491d5b0), [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) +1 more</sub>
+<sub>`frag:c9d11dd9` · L238–253 · uses [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`kernelTerm`](03-kernelTerm-and-2-more.md#frag-3491d5b0) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +127,7 @@ TODO(agent): one line saying what this block is.
         rw [← ENNReal.ofReal_mul (by positivity)]
         ring_nf
 ```
-<sub>`frag:5bce0e7c` · L255–279 · uses [`exists_tsum_majorant_le`](../KernelBound.lean/16-exists_tsum_majorant_le.md#frag-e8735447), [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`kernelTerm`](03-kernelTerm-and-2-more.md#frag-3491d5b0), [`majorant`](../KernelBound.lean/13-majorant.md#frag-14eef33e), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`majorant_le_pow_mul`](13-majorant_le_pow_mul.md#frag-6dd5f3ef), [`norm_mul_le_majorant`](12-norm_mul_le_majorant.md#frag-4bdbb6f1) +1 more</sub>
+<sub>`frag:5bce0e7c` · L255–279 · uses [`exists_tsum_majorant_le`](../KernelBound.lean/16-exists_tsum_majorant_le.md#frag-e8735447), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`kernelTerm`](03-kernelTerm-and-2-more.md#frag-3491d5b0), [`majorant`](../KernelBound.lean/13-majorant.md#frag-14eef33e), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`majorant_le_pow_mul`](13-majorant_le_pow_mul.md#frag-6dd5f3ef) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,6 +40,7 @@ content_hash: 7d521864084a
 - [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`Ainf`, `FrobGal`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`E`](../Charts.lean/20-E.md#frag-8b1e2845) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1) · `src/Lib/PadicHodge/Kisin/Charts.lean`
@@ -75,7 +76,7 @@ lemma exists_mul_map_eq_frobenius_smul {U Z F : Matrix d d BPlus} {Q : Matrix d 
     (hu : u ∈ c.bicommutant) (huE : u * ainfToBPlus (c.φ c.E) = 1) :
     ∃ B : Matrix d d c.S, Q * B.map (↑) = (v⁻¹ • 1) * ((.ofAdd 1, 1) : FrobGal) • Q := by
 ```
-<sub>`frag:af578113` · L334–345 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f), [`φ`](../Charts.lean/32-fragment-and-1-more.md#frag-ad1c3e46) +1 more</sub>
+<sub>`frag:af578113` · L334–345 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +117,7 @@ TODO(agent): one line saying what this block is.
   rw [one_pow, one_smul] at hQb
   exact ⟨bᵀ, hQb⟩
 ```
-<sub>`frag:5867f83f` · L347–367 · uses [`FrobGal`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-0bcca950), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`φ`](../Charts.lean/32-fragment-and-1-more.md#frag-ad1c3e46), [`mul_smul_mul_smul_eq_smul_map_of_mul_eq`](08-mul_smul_mul_smul_eq_smul_map_of_mul_eq.md#frag-4df0b71e), [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607) +3 more</sub>
+<sub>`frag:5867f83f` · L347–367 · uses [`FrobGal`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-0bcca950), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`φ`](../Charts.lean/32-fragment-and-1-more.md#frag-ad1c3e46), [`mul_smul_mul_smul_eq_smul_map_of_mul_eq`](08-mul_smul_mul_smul_eq_smul_map_of_mul_eq.md#frag-4df0b71e) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,8 +38,11 @@ content_hash: 859c53d6fcd6
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Classes`, `ResidueGL`, `G`, `frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.top`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`amplitude`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-98704a8b) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`entrySet`](../FillingLevel.lean/04-entrySet-and-1-more.md#frag-77cc44fe) · `src/New/Spanning/MainTerm/FillingLevel.lean`
@@ -78,7 +81,7 @@ lemma entry_mem_entrySet [WeilData E]
     (h_amp : S.amplitude .cut c c' (u⁻¹ * (weylElem 𝔰.ϱ p * σ) * u') ≠ 0)
     {a : ℕ} (ha : a ≤ 𝔰.ϱ) : p a ∈ S.entrySet := by
 ```
-<sub>`frag:a38fa525` · L214–228 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) +2 more</sub>
+<sub>`frag:a38fa525` · L214–228 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +112,7 @@ TODO(agent): one line saying what this block is.
   refine (Finite.mem_toFinset _).2 ⟨_, h_prod ⟨a + 1, by lia⟩, _, h_prod ⟨a, by lia⟩, ?_⟩
   rw [Finset.prod_range_succ, mul_div_cancel_left₀ _ (by simp [Finset.prod_eq_zero_iff])]
 ```
-<sub>`frag:92dd8d29` · L230–240 · uses [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`boundedNonzeroIntegers`](../FillingLevel.lean/02-IsIntegralOff-and-2-more.md#frag-16b00153), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`_root_.New.Filling.leadingMinor_frameGram_besselU_mul`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/37-_root_.New.Filling.leadingMinor_frameGram_besselU_mul.md#frag-e0c8a09c), [`leadingMinor_weylElem_mul_of_last_entry`](../../../../Lib/DiscreteSeries/Bruhat/BigCell.lean/05-leadingMinor_weylElem_mul_of_last_entry.md#frag-cd24852e), [`leadingMinor_mem_boundedNonzeroIntegers`](06-leadingMinor_mem_boundedNonzeroIntegers.md#frag-edcaf161)</sub>
+<sub>`frag:92dd8d29` · L230–240 · uses [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`boundedNonzeroIntegers`](../FillingLevel.lean/02-IsIntegralOff-and-2-more.md#frag-16b00153), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221), [`_root_.New.Filling.leadingMinor_frameGram_besselU_mul`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/37-_root_.New.Filling.leadingMinor_frameGram_besselU_mul.md#frag-e0c8a09c) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

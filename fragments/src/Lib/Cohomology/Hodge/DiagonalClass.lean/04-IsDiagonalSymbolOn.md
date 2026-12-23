@@ -39,8 +39,8 @@ content_hash: 0b6f6d89d275
 - [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`offDiagonal`](../../../General/Geometry/EtaleCharts.lean/04-offDiagonal.md#frag-445835a1) · `src/Lib/General/Geometry/EtaleCharts.lean`
-- [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`EtaleChart.locus`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-06a2a87b) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`IsLocalSymbol`](../GrothendieckSymbol.lean/41-IsLocalSymbol.md#frag-69558345) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 
@@ -76,7 +76,7 @@ structure IsDiagonalSymbolOn [CharZero k]
     IsLocalSymbol δ p (fun (C : CommAlg k) (q : (X ⊗ X).obj C) ↦ q.fst = q.snd)
       (fun i : Fin d ↦ φ (a.coordinate i) - ψ (a.coordinate i)) 1
 ```
-<sub>`frag:76ed3d5f` · L93–109 · uses [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`offDiagonal`](../../../General/Geometry/EtaleCharts.lean/04-offDiagonal.md#frag-445835a1), [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`EtaleChart.locus`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-06a2a87b), [`IsLocalSymbol`](../GrothendieckSymbol.lean/41-IsLocalSymbol.md#frag-69558345)</sub>
+<sub>`frag:76ed3d5f` · L93–109 · uses [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`offDiagonal`](../../../General/Geometry/EtaleCharts.lean/04-offDiagonal.md#frag-445835a1), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`EtaleChart.locus`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-06a2a87b), [`IsLocalSymbol`](../GrothendieckSymbol.lean/41-IsLocalSymbol.md#frag-69558345)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

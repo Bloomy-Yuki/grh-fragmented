@@ -39,6 +39,8 @@ content_hash: a1641b2b8cbd
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`relationsOn`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-f19cf734) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
+- [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c)
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
 - [`coboundary_mem_selmerModule`](../Count.lean/07-coboundary_mem_selmerModule.md#frag-76d633c1) · `src/New/Congruences/Selmer/Count.lean`
@@ -56,7 +58,8 @@ content_hash: a1641b2b8cbd
 - [`length_localCocycles_le_finrank_mul`](10-length_localCocycles_le_finrank_mul.md#frag-36a77006)
 - [`classRelations`](11-classRelations-and-1-more.md#frag-4f3d22bd)
 - [`SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe`](../TwistingTheorem.lean/07-SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe.md#frag-05bd067e) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
-- [`exists_selmerData_isTorsionLevel`](../TwistingTheorem.lean/11-exists_selmerData_isTorsionLevel.md#frag-fc3572e8) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`exists_selmerData_isTorsionLevel`](../TwistingTheorem.lean/11-exists_selmerData_isTorsionLevel.md#frag-41c1cbeb) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`exists_mFoldTwist_hasDivisibleSelmerLengthLe`](../TwistingTheorem.lean/12-exists_mFoldTwist_hasDivisibleSelmerLengthLe.md#frag-2b94ecbc) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-38b65c5b"></a>
@@ -74,7 +77,7 @@ decomposition group at some `w ∣ ℓ`, that hold for all `z` in `Z_w = T.Z w`.
 def localRelations : Set (Gal(Ω/E) →₀ Matrix n n O) :=
   ⋃ w : placesDividing E ℓ, Finsupp.mapDomain Subtype.val '' relationsOn (T.Z w)
 ```
-<sub>`frag:38b65c5b` · L201–205 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`relationsOn`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-f19cf734)</sub>
+<sub>`frag:38b65c5b` · L201–205 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`relationsOn`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-f19cf734), [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

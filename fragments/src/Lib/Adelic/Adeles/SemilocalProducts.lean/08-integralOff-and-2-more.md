@@ -175,7 +175,7 @@ TODO(agent): one line saying what this block is.
 /-- The diagonal ring homomorphism from `E` to the product of the completions `E_w`, `w ∈ S`. -/
 abbrev ratToPlaces : E →+* LocProd S := (evalPlaces S).comp (algebraMap E (𝔸f E))
 ```
-<sub>`frag:a7e71fdb` · L186–187 · uses [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`evalPlaces`](03-evalPlaces.md#frag-a4aeee50), [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
+<sub>`frag:a7e71fdb` · L186–187 · uses [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`evalPlaces`](03-evalPlaces.md#frag-a4aeee50), [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -197,7 +197,7 @@ TODO(agent): one line saying what this block is.
 /-- The ring of `S`-integers of `E`: the elements integral at every finite place outside `S`. -/
 abbrev Filling.ratIntegralOff : Subring E := (integralOff S).comap (algebraMap E (𝔸f E))
 ```
-<sub>`frag:d711082b` · L190–191 · uses [`integralOff`](#frag-60a7cd7d), [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
+<sub>`frag:d711082b` · L190–191 · uses [`integralOff`](#frag-60a7cd7d), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

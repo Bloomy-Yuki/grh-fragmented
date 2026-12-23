@@ -37,6 +37,8 @@ content_hash: 594340e3895e
 
 **Depends on:**
 - [`G`](03-M-and-9-more.md#frag-60ce0a29)
+- [`Filling`](02-Filling.md#frag-3ff070d0)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -53,7 +55,7 @@ content_hash: 594340e3895e
 /-- The rational points of the unitary group form a countable set. -/
 instance : Countable (S.G E) := Units.val_injective.injOn.injective.countable
 ```
-<sub>`frag:934ab33f` · L632–633 · uses [`G`](03-M-and-9-more.md#frag-60ce0a29)</sub>
+<sub>`frag:934ab33f` · L632–633 · uses [`G`](03-M-and-9-more.md#frag-60ce0a29), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

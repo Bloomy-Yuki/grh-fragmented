@@ -37,6 +37,7 @@ content_hash: c5ecd63ff79d
 **Source:** [`src/Lib/PadicHodge/Limit/CrystallineLimit.lean` L334–376](../../../../../../src/Lib/PadicHodge/Limit/CrystallineLimit.lean#L334-L376) · **File overview:** [CrystallineLimit.lean](README.md)
 
 **Depends on:**
+- [`PadicRep`](04-PadicRep.md#frag-7e2ffede)
 - [`New.IsTraceNondeg`](../../../General/LinearAlgebra/MatrixPolynomials.lean/04-New.IsTraceNondeg-and-1-more.md#frag-b1a96be8) · `src/Lib/General/LinearAlgebra/MatrixPolynomials.lean`
 - [`groupRingHom`](07-groupRingHom-and-1-more.md#frag-c0454a84)
 - [`nsmulRange`](../../../General/Algebra/AdicCompletion.lean/37-nsmulRange.md#frag-4a213a7f) · `src/Lib/General/Algebra/AdicCompletion.lean`
@@ -67,7 +68,7 @@ lemma exists_pos_mem_pow_of_norm_trace_le (hR : Continuous R.rep) (hR_nondeg : I
     (hq_ker : ∀ y : ℤ_[p][G], groupRingHom R y = 0 → q y = 0) (k : ℕ) :
     ∃ ε > (0 : ℝ), ∀ t : T, (∀ g : G, ‖(u t * R.rep g).trace‖ ≤ ε) → t ∈ nsmulRange (p ^ k) T := by
 ```
-<sub>`frag:10f15cdc` · L334–344 · uses [`New.IsTraceNondeg`](../../../General/LinearAlgebra/MatrixPolynomials.lean/04-New.IsTraceNondeg-and-1-more.md#frag-b1a96be8), [`groupRingHom`](07-groupRingHom-and-1-more.md#frag-c0454a84), [`nsmulRange`](../../../General/Algebra/AdicCompletion.lean/37-nsmulRange.md#frag-4a213a7f)</sub>
+<sub>`frag:10f15cdc` · L334–344 · uses [`PadicRep`](04-PadicRep.md#frag-7e2ffede), [`New.IsTraceNondeg`](../../../General/LinearAlgebra/MatrixPolynomials.lean/04-New.IsTraceNondeg-and-1-more.md#frag-b1a96be8), [`groupRingHom`](07-groupRingHom-and-1-more.md#frag-c0454a84), [`nsmulRange`](../../../General/Algebra/AdicCompletion.lean/37-nsmulRange.md#frag-4a213a7f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +119,7 @@ TODO(agent): one line saying what this block is.
   rw [← (finBasis ℤ_[p] T).sum_equivFun t]
   exact mem_span_pow_smul_top_iff.mp (sum_mem fun i _ ↦ smul_mem_smul (hcoord i) Submodule.mem_top)
 ```
-<sub>`frag:170bcce0` · L346–376 · uses [`groupRingHom`](07-groupRingHom-and-1-more.md#frag-c0454a84), [`nsmulRange.mem_span_pow_smul_top_iff`](../../../General/Algebra/AdicCompletion.lean/38-nsmulRange.map_mem-and-2-more.md#frag-ecfe67f8)</sub>
+<sub>`frag:170bcce0` · L346–376 · uses [`PadicRep`](04-PadicRep.md#frag-7e2ffede), [`groupRingHom`](07-groupRingHom-and-1-more.md#frag-c0454a84), [`nsmulRange.mem_span_pow_smul_top_iff`](../../../General/Algebra/AdicCompletion.lean/38-nsmulRange.map_mem-and-2-more.md#frag-ecfe67f8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,7 @@ content_hash: 81988bca87b4
 - [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`CoordChange`](../ProductsAndTransport.lean/11-CoordChange.md#frag-1c7d38de) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 - [`ratVectors`](../AdelicRepresentation.lean/21-ratVectors.md#frag-7be325d9) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`𝒮`, `ω`, `ϱ`, `dataInner`, `vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`θ`, `rawTheta`](../AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -55,7 +56,8 @@ content_hash: 81988bca87b4
 - [`quotMean_const_mul`](../../../Adelic/QuotientMeasure/Basic.lean/35-norm_quotMean_le-and-2-more.md#frag-a21fecda) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`theta_eq_rawTheta`](../AdelicRepresentation.lean/43-theta_eq_rawTheta.md#frag-47b02952) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_theta_flipCoords_map_eq_mul`](../../DualPair/Flip.lean/08-exists_theta_flipCoords_map_eq_mul.md#frag-e84cf2eb) · `src/Lib/Weil/DualPair/Flip.lean`
 <!-- /frag:links -->
 
 <a id="frag-e639fb92"></a>
@@ -76,7 +78,7 @@ lemma _root_.New.CoordChange.exists_theta_omega_map [RingHomInvPair σ σ] (V : 
     (g : G E s) (hΓ : ∀ x : n → 𝔸 E, D.φ x ∈ V₁.ratVectors → g • x ∈ V.ratVectors) :
     ∃ c : ℂ, ‖c‖ = 1 ∧ ∀ f : 𝒮 V₁, V₁.θ f = c * σ (V.θ (V.ω g (D.map f))) := by
 ```
-<sub>`frag:e639fb92` · L52–59 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ratVectors`](../AdelicRepresentation.lean/21-ratVectors.md#frag-7be325d9), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`θ`](../AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`map`](../ProductsAndTransport.lean/15-map.md#frag-0ebb22f8)</sub>
+<sub>`frag:e639fb92` · L52–59 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`CoordChange`](../ProductsAndTransport.lean/11-CoordChange.md#frag-1c7d38de), [`ratVectors`](../AdelicRepresentation.lean/21-ratVectors.md#frag-7be325d9), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`θ`](../AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +126,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨c, (pow_eq_one_iff_of_nonneg (norm_nonneg c) two_ne_zero).mp h_sq_real,
     fun f ↦ DFunLike.congr_fun hc f⟩
 ```
-<sub>`frag:dcf571a9` · L61–88 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`map`](../ProductsAndTransport.lean/15-map.md#frag-0ebb22f8), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`omega_rho`](../AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-7f558400), [`map_rho`](../ProductsAndTransport.lean/16-map_rho.md#frag-720def31) +15 more</sub>
+<sub>`frag:dcf571a9` · L61–88 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`map`](../ProductsAndTransport.lean/15-map.md#frag-0ebb22f8), [`CoordChange`](../ProductsAndTransport.lean/11-CoordChange.md#frag-1c7d38de), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,7 +39,9 @@ content_hash: fe97bbd2d805
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`HasAmplitudeBlocks`](03-HasAmplitudeBlocks.md#frag-5e50768d)
-- [`ResidueGL`, `M`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`ResidueGL`, `Classes`, `BesselCoord`, `M`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`hilbertSchmidtNorm`, `hilbertSchmidtVector`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-cfb0da43) · `src/New/Spanning/SecondMoment/FewTranslates.lean`
 - [`mainSecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`secondMoment`](../../RemainingTerms/Size.lean/02-secondMoment.md#frag-7ee428ce) · `src/New/Spanning/RemainingTerms/Size.lean`
@@ -83,7 +85,7 @@ theorem HasAmplitudeBlocks.sum_hilbertSchmidtNorm_sq_le [WeilData E] (hP : S.Has
     ∑ s : S.ResidueGL, hilbertSchmidtNorm (P.adjoint ∘ₗ ρ s ∘ₗ P) ^ 2 ≤
       (1 + 9 / S.b ^ 4) * S.mainSecondMoment := by
 ```
-<sub>`frag:142b9de1` · L584–603 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`HasAmplitudeBlocks`](03-HasAmplitudeBlocks.md#frag-5e50768d), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`hilbertSchmidtNorm`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-cfb0da43), [`mainSecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55)</sub>
+<sub>`frag:142b9de1` · L584–603 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`HasAmplitudeBlocks`](03-HasAmplitudeBlocks.md#frag-5e50768d), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`hilbertSchmidtNorm`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-cfb0da43) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +115,7 @@ TODO(agent): one line saying what this block is.
     exact hP.hilbertSchmidtNorm_adjoint_comp_sq_le
   simpa [hP.hilbertSchmidtNorm_sq_eq_secondMoment] using sum_secondMoment_le _ h_gram h_one
 ```
-<sub>`frag:4bf8f366` · L605–614 · uses [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`hilbertSchmidtVector`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-f9663cc6), [`secondMoment`](../../RemainingTerms/Size.lean/02-secondMoment.md#frag-7ee428ce), [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`inner_hilbertSchmidtVector_translate`](../../SecondMoment/FewTranslates.lean/18-inner_hilbertSchmidtVector_translate.md#frag-41f97e48), [`HasAmplitudeBlocks.hilbertSchmidtNorm_sq_eq_secondMoment`](05-HasAmplitudeBlocks.hilbertSchmidtNorm_sq_eq_secondMoment.md#frag-ae902db9), [`sourceDim`](../Setup.lean/17-besselFn-and-3-more.md#frag-85538693), [`M`](../Setup.lean/03-M-and-9-more.md#frag-0472cb5f) +2 more</sub>
+<sub>`frag:4bf8f366` · L605–614 · uses [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`hilbertSchmidtVector`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-f9663cc6), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`secondMoment`](../../RemainingTerms/Size.lean/02-secondMoment.md#frag-7ee428ce), [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

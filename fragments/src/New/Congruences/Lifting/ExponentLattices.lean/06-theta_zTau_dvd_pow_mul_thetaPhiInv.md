@@ -39,6 +39,8 @@ content_hash: 9b9759ef7828
 **Depends on:**
 - [`theta`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`zTau`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-466f4ff3) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`thetaPhiInv`](../../../../Lib/PadicHodge/Kisin/Charts.lean/40-thetaPhiInv.md#frag-e3a6c901) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`tau_dvd_xi_sub_p`](../../../../Lib/PadicHodge/PeriodRings/CrystallineRings.lean/27-tau_dvd_xi_sub_p-and-1-more.md#frag-aa154dca) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 
@@ -60,7 +62,7 @@ the image under `θ` divides `p ^ (2 a)` times the image under `thetaPhiInv a = 
 lemma theta_zTau_dvd_pow_mul_thetaPhiInv :
     theta k.zTau ∣ p ^ (2 * a) * thetaPhiInv a k.zTau := by
 ```
-<sub>`frag:4272bc70` · L163–166 · uses [`theta`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`zTau`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-466f4ff3), [`thetaPhiInv`](../../../../Lib/PadicHodge/Kisin/Charts.lean/40-thetaPhiInv.md#frag-e3a6c901)</sub>
+<sub>`frag:4272bc70` · L163–166 · uses [`theta`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`zTau`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-466f4ff3), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`thetaPhiInv`](../../../../Lib/PadicHodge/Kisin/Charts.lean/40-thetaPhiInv.md#frag-e3a6c901)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +89,7 @@ TODO(agent): one line saying what this block is.
       simp [sq]
     exact (h_sq.trans (pow_dvd_pow _ (by lia))).mul_right _
 ```
-<sub>`frag:37fb0909` · L168–174 · uses [`thetaPhiInv`](../../../../Lib/PadicHodge/Kisin/Charts.lean/40-thetaPhiInv.md#frag-e3a6c901), [`theta`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`zTau`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-466f4ff3), [`tau_dvd_xi_sub_p`](../../../../Lib/PadicHodge/PeriodRings/CrystallineRings.lean/27-tau_dvd_xi_sub_p-and-1-more.md#frag-aa154dca)</sub>
+<sub>`frag:37fb0909` · L168–174 · uses [`thetaPhiInv`](../../../../Lib/PadicHodge/Kisin/Charts.lean/40-thetaPhiInv.md#frag-e3a6c901), [`theta`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`zTau`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-466f4ff3), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`tau_dvd_xi_sub_p`](../../../../Lib/PadicHodge/PeriodRings/CrystallineRings.lean/27-tau_dvd_xi_sub_p-and-1-more.md#frag-aa154dca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

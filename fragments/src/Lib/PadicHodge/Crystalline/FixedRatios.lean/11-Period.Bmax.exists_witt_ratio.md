@@ -43,6 +43,7 @@ content_hash: 18955229b8c9
 - [`OverGp`](../Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`exists_kummerChart`](../../Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-cd8592b2) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf`](10-Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf.md#frag-d4ba4551)
+- [`KummerChart.chart_isChartOf`](../../Kisin/KummerChartExistence.lean/14-KummerChart.chart_isChartOf.md#frag-ff53b3bb) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 
 **Used by:**
 - [`crysCocycles.apply_eq_zero_of_cyclotomicGp`](../../BlochKato.lean/32-crysCocycles.apply_eq_zero_of_cyclotomicGp.md#frag-cc2d81ba) · `src/Lib/PadicHodge/BlochKato.lean`
@@ -98,7 +99,7 @@ TODO(agent): one line saying what this block is.
 
 end New
 ```
-<sub>`frag:13b962e1` · L414–422 · uses [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`OverGp`](../Basic.lean/02-OverGp.md#frag-ff0646e8), [`exists_kummerChart`](../../Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-cd8592b2), [`Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf`](10-Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf.md#frag-d4ba4551)</sub>
+<sub>`frag:13b962e1` · L414–422 · uses [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`OverGp`](../Basic.lean/02-OverGp.md#frag-ff0646e8), [`exists_kummerChart`](../../Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-cd8592b2), [`Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf`](10-Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf.md#frag-d4ba4551), [`KummerChart.chart_isChartOf`](../../Kisin/KummerChartExistence.lean/14-KummerChart.chart_isChartOf.md#frag-ff53b3bb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

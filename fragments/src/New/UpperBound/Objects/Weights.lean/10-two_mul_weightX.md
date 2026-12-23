@@ -37,6 +37,8 @@ content_hash: 4378eca89e5b
 
 **Depends on:**
 - [`Φ`, `k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`weightX`](09-weightX.md#frag-6673a386)
 - [`paramX`](07-firstRowExcess-and-1-more.md#frag-32220c03)
 - [`twiceBlockEntry`](04-lastEntry-and-3-more.md#frag-5bd39699)
@@ -71,7 +73,7 @@ lemma two_mul_weightX (j : ℕ) (τ : D.Φ) {p : ℕ} :
   simp only [weightX, paramX, twiceBlockEntry]
   split_ifs <;> omega
 ```
-<sub>`frag:4018f585` · L193–202 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`weightX`](09-weightX.md#frag-6673a386), [`paramX`](07-firstRowExcess-and-1-more.md#frag-32220c03), [`twiceBlockEntry`](04-lastEntry-and-3-more.md#frag-5bd39699), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`n_even`](06-n_zero-and-7-more.md#frag-fe1f396e), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`k_even`](../../../Reduction/Data/Magnitudes.lean/31-hundred_mul_m_le_k-and-3-more.md#frag-c4b74349) +2 more</sub>
+<sub>`frag:4018f585` · L193–202 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`weightX`](09-weightX.md#frag-6673a386), [`paramX`](07-firstRowExcess-and-1-more.md#frag-32220c03), [`twiceBlockEntry`](04-lastEntry-and-3-more.md#frag-5bd39699), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`n_even`](06-n_zero-and-7-more.md#frag-fe1f396e) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

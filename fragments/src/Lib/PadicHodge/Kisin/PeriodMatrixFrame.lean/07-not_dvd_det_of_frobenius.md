@@ -38,9 +38,11 @@ content_hash: e094a880b804
 **Depends on:**
 - [`Ainf`, `FrobGal`, `OFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`Gp`, `OC`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`exists_det_ne_zero_and_mulVec_eq_coord`](04-exists_det_ne_zero_and_mulVec_eq_coord.md#frag-43352723)
 - [`_root_.New.exists_mulVec_eq_zero_and_forall_comp_eq`](03-_root_.New.exists_mulVec_eq_zero_and_forall_comp_eq.md#frag-4c11ab95)
+- [`Witt.p_dvd_iff`](../../PeriodRings/Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-67fffd72) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`map_mulVec_comp_eq_zero_of_eq_mul_smul`](06-map_mulVec_comp_eq_zero_of_eq_mul_smul.md#frag-83233877)
 - [`eventually_exists_coeff_eq_of_fixed`](../Charts.lean/49-eventually_exists_coeff_eq_of_fixed.md#frag-4f61f01a) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -77,7 +79,7 @@ lemma not_dvd_det_of_frobenius {Q ρ : Matrix d d Ainf} {B : Matrix d d c.S}
        Q = ρ' * ((1, g) : FrobGal) • Q) :
     ¬↑p ∣ Q.det := by
 ```
-<sub>`frag:37e5919c` · L178–188 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`FrobGal`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-0bcca950), [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a)</sub>
+<sub>`frag:37e5919c` · L178–188 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`FrobGal`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-0bcca950), [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -165,7 +167,7 @@ TODO(agent): one line saying what this block is.
   rw [h_zero, zero_dvd_iff, h_pow] at h_map
   exact h_map.trans (map_zero _).symm
 ```
-<sub>`frag:7203507b` · L190–257 · uses [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`OFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`exists_det_ne_zero_and_mulVec_eq_coord`](04-exists_det_ne_zero_and_mulVec_eq_coord.md#frag-43352723), [`_root_.New.exists_mulVec_eq_zero_and_forall_comp_eq`](03-_root_.New.exists_mulVec_eq_zero_and_forall_comp_eq.md#frag-4c11ab95), [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`map_mulVec_comp_eq_zero_of_eq_mul_smul`](06-map_mulVec_comp_eq_zero_of_eq_mul_smul.md#frag-83233877), [`eventually_exists_coeff_eq_of_fixed`](../Charts.lean/49-eventually_exists_coeff_eq_of_fixed.md#frag-4f61f01a) +11 more</sub>
+<sub>`frag:7203507b` · L190–257 · uses [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`OFlat`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`exists_det_ne_zero_and_mulVec_eq_coord`](04-exists_det_ne_zero_and_mulVec_eq_coord.md#frag-43352723), [`_root_.New.exists_mulVec_eq_zero_and_forall_comp_eq`](03-_root_.New.exists_mulVec_eq_zero_and_forall_comp_eq.md#frag-4c11ab95), [`Witt.p_dvd_iff`](../../PeriodRings/Ainf.lean/33-Witt.p_dvd_iff-and-1-more.md#frag-67fffd72), [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,7 +38,12 @@ content_hash: 0a2cc97ab063
 
 **Depends on:**
 - [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`SidePairing`](12-inclKer-and-9-more.md#frag-53fe6f49)
 - [`KummerChart.PairingSide.wittFst`](../CupProductBound.lean/04-KummerChart.PairingSide.trivialLattice-and-2-more.md#frag-1c193bdc) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`wittPairing_wittFst_eq_zero_of_ne`](16-wittPairing_wittFst_eq_zero_of_ne.md#frag-154aab84)
 - [`Pairing.IsSafe`](../CupProductBound.lean/07-Pairing.wittPairing-and-3-more.md#frag-0b641186) · `src/New/Congruences/Lifting/CupProductBound.lean`
@@ -70,7 +75,7 @@ lemma isSafe_sum {u : k.Letter → S.extensionLattice.Ambient}
     (h_safe : ∀ i : k.Letter, P.IsSafe κ (u i) (v i)) :
     P.IsSafe κ (∑ i : k.Letter, u i) (∑ i : k.Letter, v i) := by
 ```
-<sub>`frag:bdf8b7de` · L385–396 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d)</sub>
+<sub>`frag:bdf8b7de` · L385–396 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`SidePairing`](12-inclKer-and-9-more.md#frag-53fe6f49)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +104,7 @@ TODO(agent): one line saying what this block is.
   rw [IsSafe, h_sum, smul_sum]
   exact sum_mem fun i _ ↦ h_safe i
 ```
-<sub>`frag:a37c4d95` · L398–406 · uses [`KummerChart.PairingSide.wittFst`](../CupProductBound.lean/04-KummerChart.PairingSide.trivialLattice-and-2-more.md#frag-1c193bdc), [`wittPairing_wittFst_eq_zero_of_ne`](16-wittPairing_wittFst_eq_zero_of_ne.md#frag-154aab84), [`Pairing.IsSafe`](../CupProductBound.lean/07-Pairing.wittPairing-and-3-more.md#frag-0b641186)</sub>
+<sub>`frag:a37c4d95` · L398–406 · uses [`SidePairing`](12-inclKer-and-9-more.md#frag-53fe6f49), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KummerChart.PairingSide.wittFst`](../CupProductBound.lean/04-KummerChart.PairingSide.trivialLattice-and-2-more.md#frag-1c193bdc), [`wittPairing_wittFst_eq_zero_of_ne`](16-wittPairing_wittFst_eq_zero_of_ne.md#frag-154aab84), [`Pairing.IsSafe`](../CupProductBound.lean/07-Pairing.wittPairing-and-3-more.md#frag-0b641186)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,11 +36,17 @@ content_hash: 46582962e96d
 **Source:** [`src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean` L780–819](../../../../../../src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean#L780-L819) · **File overview:** [AppellHumbertData.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)
 - [`IsAppellHumbert.apply_smul_of_nonpos`](40-IsAppellHumbert.apply_smul_of_nonpos.md#frag-1477e399)
 - [`IsAppellHumbert.neg`](18-IsAppellHumbert.add-and-1-more.md#frag-f2fa78c7)
+- [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806)
 - [`riemannForm_def`](08-riemannForm_def.md#frag-fc5d4edb)
+- [`RealComplexForm.thetaSpace`](06-RealComplexForm.thetaSpace.md#frag-3e28dbfa)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`PeriodPair.exists_weierstrassP_eq_of_cubic`](../../../CM/Sigma/Basic.lean/33-PeriodPair.exists_weierstrassP_eq_of_cubic.md#frag-a1c83074) · `src/Lib/CM/Sigma/Basic.lean`
+- [`New.exists_linear_logDeriv_of_periodic`](../../Uniformisation/AppellHumbert.lean/07-New.exists_linear_logDeriv_of_periodic.md#frag-67d03fb4) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
+- [`riemannForm_eq_of_isFrame`](../../Uniformisation/HolomorphicFamilies.lean/39-riemannForm_eq_of_isFrame.md#frag-19274de2) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 <!-- /frag:links -->
 
 <a id="frag-16c0a8ab"></a>
@@ -58,7 +64,7 @@ f(z) = f(0)·exp(B(z, z)/2) for all z. -/
 lemma IsAppellHumbert.eq_exp_of_ne_zero (hf_ne : ∀ z : V, f z ≠ 0) :
     B.riemannForm = 0 ∧ (∀ l ∈ L, χ l = 1) ∧ ∀ z : V, f z = exp (B z z / 2) * f 0 := by
 ```
-<sub>`frag:16c0a8ab` · L780–784</sub>
+<sub>`frag:16c0a8ab` · L780–784 · uses [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +118,7 @@ end New
 
 end
 ```
-<sub>`frag:5074819b` · L786–819 · uses [`IsAppellHumbert.apply_smul_of_nonpos`](40-IsAppellHumbert.apply_smul_of_nonpos.md#frag-1477e399), [`IsAppellHumbert.neg`](18-IsAppellHumbert.add-and-1-more.md#frag-f2fa78c7), [`riemannForm_def`](08-riemannForm_def.md#frag-fc5d4edb)</sub>
+<sub>`frag:5074819b` · L786–819 · uses [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert.apply_smul_of_nonpos`](40-IsAppellHumbert.apply_smul_of_nonpos.md#frag-1477e399), [`IsAppellHumbert.neg`](18-IsAppellHumbert.add-and-1-more.md#frag-f2fa78c7), [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806), [`riemannForm_def`](08-riemannForm_def.md#frag-fc5d4edb), [`RealComplexForm.thetaSpace`](06-RealComplexForm.thetaSpace.md#frag-3e28dbfa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

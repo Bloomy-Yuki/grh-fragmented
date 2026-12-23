@@ -37,10 +37,12 @@ content_hash: 6dd2f8ca7942
 
 **Depends on:**
 - [`Shape.k`, `Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`cellLaw`, `cellDensity`, `cellChart`](08-cellChart-and-2-more.md#frag-08e593fa)
 - [`embedH`](../../Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`orbitPoint`](../FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`complexBasis`](03-complexBasis.md#frag-90e63c62)
+- [`HyperbolicBasis.floorQuadricMeasure`](../FloorMeasures.lean/55-HyperbolicBasis.floorQuadricMeasure.md#frag-57fadeda) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`hyperboloidMeasure`, `hyperboloidPoint`](11-hyperboloidPoint-and-1-more.md#frag-3a3a938b)
 - [`map_inclMatrix_middle_eq_floorVolume`](../FloorMeasures.lean/30-map_inclMatrix_middle_eq_floorVolume.md#frag-8d82985a) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`isDisintegration_hyperboloidMeasure`](15-isDisintegration_hyperboloidMeasure.md#frag-ab6c7bfb)
@@ -50,6 +52,7 @@ content_hash: 6dd2f8ca7942
 - [`cellBoost`](05-cellBoost.md#frag-063bdc54)
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`cellChart_top_of_one_le`](09-cellChart_top_of_one_le-and-6-more.md#frag-c40f1cb0)
+- [`HyperbolicBasis.isDisintegration_floorVolume`](../FloorMeasures.lean/56-HyperbolicBasis.isDisintegration_floorVolume.md#frag-e55cec80) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 
 **Used by:**
 - [`RealPlaceSizes.complexData`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/13-RealPlaceSizes.complexData.md#frag-5f37bb3d) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
@@ -74,7 +77,7 @@ lemma map_orbitPoint_cellLaw_top (hk : 1 < 𝔰.k) :
     (cellLaw 𝔰.ϱ ∗ₘ volume.map embedH).map (orbitPoint 𝔰.top) =
     (complexBasis 𝔰).floorQuadricMeasure 𝔰.top := by
 ```
-<sub>`frag:04d6e329` · L429–437 · uses [`Shape.k`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`cellLaw`](08-cellChart-and-2-more.md#frag-08e593fa), [`embedH`](../../Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`orbitPoint`](../FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c), [`Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`complexBasis`](03-complexBasis.md#frag-90e63c62)</sub>
+<sub>`frag:04d6e329` · L429–437 · uses [`Shape.k`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`cellLaw`](08-cellChart-and-2-more.md#frag-08e593fa), [`embedH`](../../Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`orbitPoint`](../FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c), [`Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`complexBasis`](03-complexBasis.md#frag-90e63c62), [`HyperbolicBasis.floorQuadricMeasure`](../FloorMeasures.lean/55-HyperbolicBasis.floorQuadricMeasure.md#frag-57fadeda)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +128,7 @@ TODO(agent): one line saying what this block is.
       posPart_eq_zero.2 (sub_nonpos.2 (pow_le_one₀ (norm_nonneg c) (not_lt.1 hc)))
     simp [cellDensity, neg_add_eq_sub, h_pos, show 𝔰.k - 1 ≠ 0 by omega]
 ```
-<sub>`frag:5f2ed321` · L439–469 · uses [`complexBasis`](03-complexBasis.md#frag-90e63c62), [`Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`hyperboloidMeasure`](11-hyperboloidPoint-and-1-more.md#frag-3a3a938b), [`map_inclMatrix_middle_eq_floorVolume`](../FloorMeasures.lean/30-map_inclMatrix_middle_eq_floorVolume.md#frag-8d82985a), [`isDisintegration_hyperboloidMeasure`](15-isDisintegration_hyperboloidMeasure.md#frag-ab6c7bfb), [`lintegral_hyperboloidMeasure`](12-lintegral_hyperboloidMeasure.md#frag-75c5d4ed), [`cellDensity`](08-cellChart-and-2-more.md#frag-0948bd04), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) +9 more</sub>
+<sub>`frag:5f2ed321` · L439–469 · uses [`complexBasis`](03-complexBasis.md#frag-90e63c62), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`hyperboloidMeasure`](11-hyperboloidPoint-and-1-more.md#frag-3a3a938b), [`map_inclMatrix_middle_eq_floorVolume`](../FloorMeasures.lean/30-map_inclMatrix_middle_eq_floorVolume.md#frag-8d82985a), [`isDisintegration_hyperboloidMeasure`](15-isDisintegration_hyperboloidMeasure.md#frag-ab6c7bfb), [`lintegral_hyperboloidMeasure`](12-lintegral_hyperboloidMeasure.md#frag-75c5d4ed), [`cellDensity`](08-cellChart-and-2-more.md#frag-0948bd04) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -43,8 +43,15 @@ content_hash: c6d91b8feaf5
 - [`instance : Module.Finite ℤ_[p] L`](../../../ClassField/LocalDuality/CrystallineDuality.lean/16-instance-Module.Finite-Z_-p-L.md#frag-6061ebfe) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`Period.IsPotentiallyCrystalline.index_mul_index_dual`](../../../ClassField/LocalDuality/CrystallineDuality.lean/23-Period.IsPotentiallyCrystalline.index_mul_index_dual.md#frag-3cac35f1) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`Period.exists_div_rootOfUnity`](../../../ClassField/LocalDuality/CrystallineDuality.lean/25-Period.exists_div_rootOfUnity.md#frag-c078346d) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`Period.IsCupOrthogonal`](../../../ClassField/LocalDuality/CrystallineDuality.lean/27-Period.IsCupOrthogonal.md#frag-9c574570) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`Period.IsPotentiallyCrystalline.exists_twist_jump_pos`](../../../ClassField/LocalDuality/CrystallineDuality.lean/28-Period.IsPotentiallyCrystalline.exists_twist_jump_pos.md#frag-51c96f4c) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_card_dvd`](../../../ClassField/LocalDuality/CrystallineDuality.lean/35-Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_.md#frag-4bcdf2c3) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`Period.IsPotentiallyCrystalline.cup_mem_B2_of_jump_pos`](../../../ClassField/LocalDuality/CrystallineDuality.lean/29-Period.IsPotentiallyCrystalline.cup_mem_B2_of_jump_pos.md#frag-ac19331f) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`Period.IsPotentiallyCrystalline.card_range_reducedCocycle_mul`](../../../ClassField/LocalDuality/CrystallineDuality.lean/30-Period.IsPotentiallyCrystalline.card_range_reducedCocycle_mu.md#frag-d39bb0c9) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`Period.card_quotient_span_localFieldOf`](../../../ClassField/LocalDuality/CrystallineDuality.lean/31-Period.card_quotient_span_localFieldOf.md#frag-b1fe21a4) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`instMulSemiringActionPadicAlgCl`](../../../ClassField/LocalDuality/CrystallineDuality.lean/33-instMulSemiringActionPadicAlgCl.md#frag-2ae3c1d9) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`Period.dual_reduction_equivariant`](../../../ClassField/LocalDuality/CrystallineDuality.lean/34-Period.dual_reduction_equivariant.md#frag-4c0bd836) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_card_dvd`](../../../ClassField/LocalDuality/CrystallineDuality.lean/35-Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_.md#frag-0c984b8b) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`Period.IsPotentiallyCrystalline.relIndex_dvd_of_orthogonal`](../../../ClassField/LocalDuality/CrystallineDuality.lean/36-Period.IsPotentiallyCrystalline.relIndex_dvd_of_orthogonal.md#frag-cd068dc0) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`PadicPlaceEmbedding`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`isFrob_iff`](../../../GaloisRep/Main/LocalConditions.lean/06-isFrob_iff.md#frag-0d8de351) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`pow_pow_eq_of_isWeilPair`](../../../PadicComparison/CrystallineFrobenius.lean/11-pow_pow_eq_of_isWeilPair.md#frag-72b58693) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
@@ -54,18 +61,42 @@ content_hash: c6d91b8feaf5
 - [commands](../../BlochKato.lean/01-imports.md#frag-fc06fdc3) · `src/Lib/PadicHodge/BlochKato.lean`
 - [commands](../../BlochKato.lean/06-IsPotentiallyCrystalline.exists_hodge_basis.md#frag-477e1511) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`pPowMultiples`](../../BlochKato.lean/11-pPowMultiples.md#frag-5ab8d5aa) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`crysCocycles.continuous_comp`](../../BlochKato.lean/16-crysCocycles.continuous_comp.md#frag-390fa783) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`IsPotentiallyCrystalline.comp_mem_Z1`](../../BlochKato.lean/17-IsPotentiallyCrystalline.comp_mem_Z1.md#frag-5551865d) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`IsPotentiallyCrystalline.reducedCocycle`](../../BlochKato.lean/18-IsPotentiallyCrystalline.reducedCocycle.md#frag-bc614917) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`IsPotentiallyCrystalline.ker_reducedCocycle`](../../BlochKato.lean/19-IsPotentiallyCrystalline.ker_reducedCocycle.md#frag-c729920a) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`IsPotentiallyCrystalline.holdsCorestrictions`](../../BlochKato.lean/20-IsPotentiallyCrystalline.holdsCorestrictions.md#frag-d8ec10a8) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`rank_comap_eq_add`](../../BlochKato.lean/21-rank_comap_eq_add.md#frag-6ade835d) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`crysCocycles.finrank_eq`](../../BlochKato.lean/29-crysCocycles.finrank_eq.md#frag-f460ad4b) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`isAdmissible_twist`](../../Characters.lean/12-isAdmissible_twist.md#frag-0e14cb4e) · `src/Lib/PadicHodge/Characters.lean`
 - [`jump_twist`](../../Characters.lean/16-jump_twist.md#frag-96afad5b) · `src/Lib/PadicHodge/Characters.lean`
 - [commands](../../Characters.lean/19-instance-MulSemiringAction-FrobGal-Ainf-Z_-p-T.md#frag-a504ec2f) · `src/Lib/PadicHodge/Characters.lean`
+- [`exists_openSubgroup_trivial_on_inertia_and_norm_sub_lt_one`](../../Characters.lean/27-exists_openSubgroup_trivial_on_inertia_and_norm_sub_lt_one.md#frag-f05880ae) · `src/Lib/PadicHodge/Characters.lean`
+- [`exists_isFrob_and_dense`](../../Characters.lean/28-exists_isFrob_and_dense.md#frag-eaac8ed1) · `src/Lib/PadicHodge/Characters.lean`
+- [`exists_period_of_character`](../../Characters.lean/29-exists_period_of_character.md#frag-2b955e5e) · `src/Lib/PadicHodge/Characters.lean`
 - [`tensorAction_one_tmul_mul_toBmaxTensor`](../../Characters.lean/33-tensorAction_one_tmul_mul_toBmaxTensor.md#frag-fb84ac3a) · `src/Lib/PadicHodge/Characters.lean`
+- [`IsPotentiallyCrystalline.of_unramified_char`](../../Characters.lean/35-IsPotentiallyCrystalline.of_unramified_char.md#frag-06c9a9ea) · `src/Lib/PadicHodge/Characters.lean`
+- [`jump_eq_jump_one_of_unramified_char`](../../Characters.lean/36-jump_eq_jump_one_of_unramified_char.md#frag-3c084fb3) · `src/Lib/PadicHodge/Characters.lean`
+- [`isKilledBy_X_sub_C_of_unramified_char`](../../Characters.lean/37-isKilledBy_X_sub_C_of_unramified_char.md#frag-9d14804d) · `src/Lib/PadicHodge/Characters.lean`
+- [`isPotentiallyCrystalline_of_unramified_char`](../../Characters.lean/38-isPotentiallyCrystalline_of_unramified_char.md#frag-db4d8f45) · `src/Lib/PadicHodge/Characters.lean`
 - [`GroupOverGp`](03-GroupOverGp.md#frag-2c7fe28e)
 - [commands, `instance : CoeSort (GroupOverGp p) Type`](04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-c5cc2b42)
+- [`χ`, `nearOne`](08-fragment-and-1-more.md#frag-37003112)
 - [`hodgeTateMaps`](11-hodgeTateMaps.md#frag-2b075868)
 - [`flat_padicInt_of_algebra_padic`](17-flat_padicInt_of_algebra_padic.md#frag-bdd57658)
+- [`nearOne_eq_nhds_one`](18-nearOne_eq_nhds_one.md#frag-d17605c3)
+- [`localFieldOf`](19-localFieldOf.md#frag-662c297b)
+- [`mem_localFieldOf`](20-mem_localFieldOf.md#frag-913fbb48)
+- [`nhds_one_le_map_nearOne`](22-nhds_one_le_map_nearOne.md#frag-dd4636ca)
 - [commands](26-overZp-and-2-more.md#frag-c6bd824d)
+- [`isAdmissible_comp_iff`](39-IsCrystalline.isPotentiallyCrystalline-and-2-more.md#frag-e6379872)
+- [`map_nearOne`](40-map_nearOne.md#frag-c31dec7d)
+- [`IsPotentiallyCrystalline.comp`](41-IsPotentiallyCrystalline.comp.md#frag-02aef8ea)
 - [`repMatrix`](42-repMatrix-and-1-more.md#frag-ac28520f)
 - [`exists_pow_dvd_sub_of_separable`](../FixedRatios.lean/04-exists_pow_dvd_sub_of_separable.md#frag-219ed44d) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
+- [`Lift.Chart.IsChartOf.dvd_extendToBPlus`](../FixedRatios.lean/05-Lift.Chart.IsChartOf.dvd_extendToBPlus.md#frag-b0f135e8) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
+- [`Lift.Chart.IsChartOf.extendedCoord_eq_mul_of_eq_mul`](../FixedRatios.lean/07-Lift.Chart.IsChartOf.extendedCoord_eq_mul_of_eq_mul.md#frag-dfea5378) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
+- [`Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf`](../FixedRatios.lean/10-Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf.md#frag-d4ba4551) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
 - [`Period.Bmax.exists_witt_ratio`](../FixedRatios.lean/11-Period.Bmax.exists_witt_ratio.md#frag-13b962e1) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
 - [commands](../HodgeTateForms.lean/01-imports.md#frag-e071c4d0) · `src/Lib/PadicHodge/Crystalline/HodgeTateForms.lean`
 - [`IsHodgeFrame`](../HodgeTateJumps.lean/04-IsHodgeFrame.md#frag-653a6a85) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
@@ -74,12 +105,23 @@ content_hash: c6d91b8feaf5
 - [commands](../HodgeTateJumps.lean/15-hodgeTateMaps.pull.md#frag-9a2e2886) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [commands](../HodgeTateJumps.lean/23-commands.md#frag-16ac6734) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [commands](../Regularity.lean/02-commands.md#frag-55d93894) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`linearFrob_apply`](../Regularity.lean/14-linearFrob_apply.md#frag-71c9419c) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`linearFrob_mul`](../Regularity.lean/16-linearFrob_mul.md#frag-fb337b60) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`linearFrob_pow`](../Regularity.lean/17-linearFrob_pow.md#frag-90c4df31) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`baseChange_linearFrob`](../Regularity.lean/18-baseChange_linearFrob.md#frag-9243f7e0) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`linearFrob_twist_cyclotomicGp`](../Regularity.lean/20-linearFrob_twist_cyclotomicGp.md#frag-01c3508c) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`IsKilledBy.of_jointly_injective`](../Regularity.lean/21-IsKilledBy.of_jointly_injective.md#frag-a0f7892f) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`linearFrob_baseChangePairing`](../Regularity.lean/26-linearFrob_baseChangePairing.md#frag-6ccc9c8a) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia_fixes`](../Regularity.lean/28-New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia.md#frag-04b99024) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`instance : OverGp k.subgroup p`](../../Kisin/KummerChartDeRham.lean/07-instance-OverGp-k.subgroup-p.md#frag-8c703e7c) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`Chart.exists_smul_z_eq_of_transitive`](../../Kisin/KummerChartExistence.lean/15-Chart.exists_smul_z_eq_of_transitive.md#frag-901c1d29) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`KummerChart.IsChartFor`](../../Kisin/KummerChartExistence.lean/17-KummerChart.IsChartFor.md#frag-3e1b2fd4) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`exists_kummerChart`](../../Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-cd8592b2) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`_root_.New.Period.HasInvariantColumns`](../../Kisin/PeriodMatrixBasis.lean/27-_root_.New.Period.HasInvariantColumns.md#frag-15356d8d) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`IsChartOf.exists_mem_bicommutant_of_fixed`](../../Kisin/PeriodMatrixBasis.lean/37-IsChartOf.exists_mem_bicommutant_of_fixed.md#frag-44fb7c7c) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`IsChartOf.exists_transition_matrix`](../../Kisin/PeriodMatrixBasis.lean/38-IsChartOf.exists_transition_matrix.md#frag-dfbc7ce1) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`IsChartOf.exists_mulVec_extendToBPlus_eq_smul`](../../Kisin/PeriodMatrixBasis.lean/39-IsChartOf.exists_mulVec_extendToBPlus_eq_smul.md#frag-e15faa59) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`IsChartOf.exists_isPeriodMatrixOf`](../../Kisin/PeriodMatrixBasis.lean/40-IsChartOf.exists_isPeriodMatrixOf.md#frag-16e78454) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [commands](../../Limit/CrystallineLimit.lean/01-imports.md#frag-6e629664) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`New.Lift.uniform_period_bound`](../../Limit/CrystallineLimit.lean/06-New.Lift.uniform_period_bound.md#frag-fc8d2d58) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`groupRingHom`](../../Limit/CrystallineLimit.lean/07-groupRingHom-and-1-more.md#frag-c0454a84) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
@@ -95,6 +137,8 @@ content_hash: c6d91b8feaf5
 - [`KummerChart.linearFrob_comp_subtype`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/18-KummerChart.linearFrob_comp_subtype.md#frag-0ef3a5ac) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
 - [`TameChart.inClass_of_pow_sub_one`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/20-TameChart.inClass_of_pow_sub_one.md#frag-96198a13) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
 - [`matrixLattice`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/02-matrixLattice.md#frag-4ebcf6ab) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
+- [`finrank_crysCocycles_eq_add_neg_jumps`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/03-finrank_crysCocycles_eq_add_neg_jumps.md#frag-f1d72243) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
+- [`normLength_dualDefect_le_of_hasCupExponent`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/04-normLength_dualDefect_le_of_hasCupExponent.md#frag-37c1cfaa) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
 - [`New.Selmer.HasFewLowJumps`](../../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/11-New.Selmer.HasFewLowJumps.md#frag-ff303321) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
 - [`New.Selmer.complexEmbeddingOf_eq_of_coefficientEmbedding_eq`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/06-New.Selmer.complexEmbeddingOf_eq_of_coefficientEmbedding_eq.md#frag-699f7ded) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 - [`New.Selmer.eventually_exists_lettersReadThick`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/09-New.Selmer.eventually_exists_lettersReadThick.md#frag-b6f4e7d7) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`

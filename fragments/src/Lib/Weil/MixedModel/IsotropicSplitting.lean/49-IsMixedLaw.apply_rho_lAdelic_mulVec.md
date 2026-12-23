@@ -37,6 +37,8 @@ content_hash: c38f2a2aad1a
 **Source:** [`src/Lib/Weil/MixedModel/IsotropicSplitting.lean` L950–956](../../../../../../src/Lib/Weil/MixedModel/IsotropicSplitting.lean#L950-L956) · **File overview:** [IsotropicSplitting.lean](README.md)
 
 **Depends on:**
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`𝒮`, `ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`IsMixedLaw`](48-IsMixedLaw.md#frag-52d6c4cf)
@@ -63,7 +65,7 @@ lemma IsMixedLaw.apply_rho_lAdelic_mulVec {T : (p → 𝔸 E) → 𝒮 V →L[�
   -- The `k`- and `V₀`-coordinates of `l c` vanish and its `l`-coordinate is `c`.
   simp [hT x, mulVec_mulVec]
 ```
-<sub>`frag:913daa30` · L950–956 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`IsMixedLaw`](48-IsMixedLaw.md#frag-52d6c4cf), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0)</sub>
+<sub>`frag:913daa30` · L950–956 · uses [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`IsMixedLaw`](48-IsMixedLaw.md#frag-52d6c4cf), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

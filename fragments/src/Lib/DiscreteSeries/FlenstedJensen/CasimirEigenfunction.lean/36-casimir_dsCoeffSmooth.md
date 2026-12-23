@@ -41,6 +41,7 @@ content_hash: 0917d436096c
 - [`rightDeriv`](../RightDerivatives.lean/14-rightDeriv.md#frag-ea69a1bf) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
 - [`New.HCParam.dsCoeffSmooth`](31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2)
 - [`casimirValue`, `lowestKType`, `flenstedJensen`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-e1e4b856) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`GlModule.casimirK`](../../Rigidity/RepresentationsAndCasimirs.lean/07-GlModule.casimirK.md#frag-f7fc4d91) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`maxCompactU`, `weightMinors`, `blockDiagPart`, `paramAddRho`, `haarK`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`DiscreteSeries.IsAnalyticFamily`](../../../General/Analysis/HolomorphicIntegrals.lean/06-DiscreteSeries.IsAnalyticFamily.md#frag-c23648b7) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 - [`isAnalyticFamily_flenstedJensen`](05-isAnalyticFamily_flenstedJensen.md#frag-dd84a6d3)
@@ -59,6 +60,7 @@ content_hash: 0917d436096c
 - [`blockDiagPart_mem`](../../Holomorphic/MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-0059616a) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`GlModule.casimir`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-5cb3b0f0) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`rightDeriv_comp_clm`](../RightDerivatives.lean/19-rightDeriv_comp_clm.md#frag-05868a9b) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
+- [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 
 **Used by:**
 - [`isUnitaryCasimirGe`](../SquareIntegrability.lean/35-isUnitaryCasimirGe.md#frag-7d91e327) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
@@ -87,7 +89,7 @@ explicit function c_λ on U(p,q) (Flensted-Jensen's function), for any gap. -/
 theorem casimir_dsCoeffSmooth [DecidableEq n] {l : HCParam (n := n) ε} [hl : l.HasGap h] :
     (rightDeriv ε ℂ).casimirK 1 l.dsCoeffSmooth = (l.casimirValue : ℂ) • l.dsCoeffSmooth := by
 ```
-<sub>`frag:e49a3e5d` · L851–862 · uses [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`rightDeriv`](../RightDerivatives.lean/14-rightDeriv.md#frag-ea69a1bf), [`New.HCParam.dsCoeffSmooth`](31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2), [`casimirValue`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-e1e4b856)</sub>
+<sub>`frag:e49a3e5d` · L851–862 · uses [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`rightDeriv`](../RightDerivatives.lean/14-rightDeriv.md#frag-ea69a1bf), [`New.HCParam.dsCoeffSmooth`](31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2), [`casimirValue`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-e1e4b856), [`GlModule.casimirK`](../../Rigidity/RepresentationsAndCasimirs.lean/07-GlModule.casimirK.md#frag-f7fc4d91)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -152,7 +154,7 @@ TODO(agent): one line saying what this block is.
 
 end New
 ```
-<sub>`frag:64b20e12` · L864–908 · uses [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`blockDiagPart`](../Defs.lean/04-weightMinors-and-9-more.md#frag-5028ba54), [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`DiscreteSeries.IsAnalyticFamily`](../../../General/Analysis/HolomorphicIntegrals.lean/06-DiscreteSeries.IsAnalyticFamily.md#frag-c23648b7), [`isAnalyticFamily_flenstedJensen`](05-isAnalyticFamily_flenstedJensen.md#frag-dd84a6d3), [`New.isAccretive_blockDiagPart_inv_mul`](../../../General/LinearAlgebra/PolarDecomposition.lean/10-New.isAccretive_blockDiagPart_inv_mul.md#frag-77bee4a2) +19 more</sub>
+<sub>`frag:64b20e12` · L864–908 · uses [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`blockDiagPart`](../Defs.lean/04-weightMinors-and-9-more.md#frag-5028ba54), [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`DiscreteSeries.IsAnalyticFamily`](../../../General/Analysis/HolomorphicIntegrals.lean/06-DiscreteSeries.IsAnalyticFamily.md#frag-c23648b7), [`isAnalyticFamily_flenstedJensen`](05-isAnalyticFamily_flenstedJensen.md#frag-dd84a6d3), [`New.isAccretive_blockDiagPart_inv_mul`](../../../General/LinearAlgebra/PolarDecomposition.lean/10-New.isAccretive_blockDiagPart_inv_mul.md#frag-77bee4a2) +21 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

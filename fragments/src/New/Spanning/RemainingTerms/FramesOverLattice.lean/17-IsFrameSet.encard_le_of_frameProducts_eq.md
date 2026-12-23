@@ -38,8 +38,10 @@ content_hash: b86f1294f9ae
 
 **Depends on:**
 - [`IsFrameSet`](06-IsFrameSet.md#frag-586e3c63)
-- [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`Classes`, `G`, `frameProducts`, `M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`Shape.k`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -56,8 +58,11 @@ content_hash: b86f1294f9ae
 - [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`genIndex_pos`](../../../../Lib/General/Measure/HaarModulus.lean/15-genIndex_eq_inv_distribHaarChar-and-2-more.md#frag-6f3d92a5) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`IsFrameSet.encard_le_of_le_termLattice`](16-IsFrameSet.encard_le_of_le_termLattice.md#frag-73de3797)
+- [`IsNear.genIndex_M_mul_leadingMinor_le`](../FrameParts.lean/28-IsNear.genIndex_M_mul_leadingMinor_le.md#frag-93008a59) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
+- [`IsNear.genIndex_frameModulus_le`](../FrameParts.lean/30-IsNear.genIndex_frameModulus_le.md#frag-0affc9b1) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsFrameSet.encard_le`](18-IsFrameSet.encard_le.md#frag-d1ad4043)
 <!-- /frag:links -->
 
 <a id="frag-7d2cf7e8"></a>
@@ -84,7 +89,7 @@ private lemma IsFrameSet.encard_le_of_frameProducts_eq (hB : S.IsFrameSet c B)
     B.encard ≤ ENNReal.ofReal (S.b ^ ((366 * 𝔰.n ^ 4 +
       2 * 𝔰.n ^ 3 * (𝔰.ϱ + l * 𝔰.n + 𝔰.n * 𝔰.ϱ)) * numInfPlaces E)) := by
 ```
-<sub>`frag:7d2cf7e8` · L511–524 · uses [`IsFrameSet`](06-IsFrameSet.md#frag-586e3c63), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +8 more</sub>
+<sub>`frag:7d2cf7e8` · L511–524 · uses [`IsFrameSet`](06-IsFrameSet.md#frag-586e3c63), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +133,7 @@ TODO(agent): one line saying what this block is.
   simp only [N, ← pow_mul, ← pow_add]
   exact le_of_eq (by ring_nf)
 ```
-<sub>`frag:541f183f` · L526–549 · uses [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`discriminant`](../Discriminants.lean/18-discriminant.md#frag-9e2f6d2d), [`colLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-643fe847), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad), [`IsLatticeOfRank.discriminant_pos`](../Discriminants.lean/23-IsLatticeOfRank.discriminant_pos.md#frag-dec1afac), [`discriminantBound`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-e39cf498), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) +9 more</sub>
+<sub>`frag:541f183f` · L526–549 · uses [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`discriminant`](../Discriminants.lean/18-discriminant.md#frag-9e2f6d2d), [`colLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-643fe847), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad), [`IsLatticeOfRank.discriminant_pos`](../Discriminants.lean/23-IsLatticeOfRank.discriminant_pos.md#frag-dec1afac), [`discriminantBound`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-e39cf498) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

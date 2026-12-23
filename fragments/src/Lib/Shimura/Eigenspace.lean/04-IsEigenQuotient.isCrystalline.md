@@ -42,6 +42,7 @@ content_hash: ae4837d4eab0
 - [`IsCrystalline`](../../PadicHodge/Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-286170b5) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`matrixRep`](../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-98428bc9) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`isAdmissible_of_one_tmul_mem_span`](../../PadicHodge/Crystalline/Basic.lean/30-isAdmissible_of_one_tmul_mem_span.md#frag-9fedc526) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`IsAdmissible.periodTensorMap_mem_span_fixedPeriods`](../../PadicHodge/Crystalline/Basic.lean/38-IsAdmissible.periodTensorMap_mem_span_fixedPeriods.md#frag-086e3a42) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
 - [`IsEigenQuotient.isKilledBy`](05-IsEigenQuotient.isKilledBy.md#frag-38a08194)
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
   exact (hρ i).periodTensorMap_mem_span_fixedPeriods (ρ' := matrixRep r) (f := c • F i)
     (by simp [← h_equiv]) (1 ⊗ₜ x)
 ```
-<sub>`frag:c957bd02` · L228–237 · uses [`isAdmissible_of_one_tmul_mem_span`](../../PadicHodge/Crystalline/Basic.lean/30-isAdmissible_of_one_tmul_mem_span.md#frag-9fedc526), [`matrixRep`](../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-98428bc9)</sub>
+<sub>`frag:c957bd02` · L228–237 · uses [`IsEigenQuotient`](02-IsEigenQuotient.md#frag-06599898), [`isAdmissible_of_one_tmul_mem_span`](../../PadicHodge/Crystalline/Basic.lean/30-isAdmissible_of_one_tmul_mem_span.md#frag-9fedc526), [`IsCrystalline`](../../PadicHodge/Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-286170b5), [`matrixRep`](../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-98428bc9), [`IsAdmissible.periodTensorMap_mem_span_fixedPeriods`](../../PadicHodge/Crystalline/Basic.lean/38-IsAdmissible.periodTensorMap_mem_span_fixedPeriods.md#frag-086e3a42)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

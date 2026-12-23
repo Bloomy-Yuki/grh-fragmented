@@ -39,11 +39,12 @@ content_hash: 1420d85086fc
 **Depends on:**
 - [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
-- [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`DVR`, `relLength`, `QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-7c4b175a) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
-- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`selmerOnLine`](10-selmerOnLine-and-1-more.md#frag-33dd8daa)
 - [`tieRelations`](../AuxiliaryPrimes.lean/14-tieRelations.md#frag-925a6e7f) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`tiePolynomial`](12-tiePolynomial.md#frag-67075414)
@@ -92,7 +93,7 @@ lemma IsTiedPrimes.relLength_tied_le [ThePrime ℓ]
         (selmerOnLine ℓ M ρ P₀ J d i e y S (L ∪ tieRelations (J.erase P₀) d i)) ≤
       addVal O' ((tiePolynomial ρ (J.erase P₀) d).eval₂ e y) := by
 ```
-<sub>`frag:985819da` · L523–547 · uses [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d), [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DVR`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-7c4b175a), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`relLength`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-dc015919) +3 more</sub>
+<sub>`frag:985819da` · L523–547 · uses [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194), [`DVR`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-7c4b175a) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +124,7 @@ TODO(agent): one line saying what this block is.
       simp only [tiePolynomial, eval₂_finsetProd, eval₂_shiftedDet, addVal_prod,
         Fintype.sum_prod_type, Φ]
 ```
-<sub>`frag:ea3da1b6` · L549–559 · uses [`idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`IsTiedPrimes.relLength_tied_le_sum_ker`](21-IsTiedPrimes.relLength_tied_le_sum_ker.md#frag-0f25e88c), [`length_ker_le_addVal_det`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/13-length_ker_le_addVal_det.md#frag-1683cf00), [`tiePolynomial`](12-tiePolynomial.md#frag-67075414), [`eval₂_shiftedDet`](11-eval2_shiftedDet-and-1-more.md#frag-be164e4e), [`addVal_prod`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/12-length_quot_span_eq_addVal-and-1-more.md#frag-676baf35)</sub>
+<sub>`frag:ea3da1b6` · L549–559 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`IsTiedPrimes.relLength_tied_le_sum_ker`](21-IsTiedPrimes.relLength_tied_le_sum_ker.md#frag-0f25e88c), [`length_ker_le_addVal_det`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/13-length_ker_le_addVal_det.md#frag-1683cf00), [`tiePolynomial`](12-tiePolynomial.md#frag-67075414) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

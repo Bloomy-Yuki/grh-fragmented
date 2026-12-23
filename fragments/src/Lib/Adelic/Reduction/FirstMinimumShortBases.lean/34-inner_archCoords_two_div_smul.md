@@ -37,6 +37,7 @@ content_hash: 2106ad9c26ca
 
 **Depends on:**
 - [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d)
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
@@ -60,7 +61,7 @@ lemma inner_archCoords_two_div_smul (d : E) (x : EuclideanSpace ℂ (InfinitePla
     (ξ : n → E) : ⟪x, V.archCoords ((2 / d) • ξ)⟫ = ∑ w : InfinitePlace E,
       2 * (∑ i : n, star ((V.vecAtPoint ξ i).1 w) * (x ⟨w, i⟩ / star (Φ w d))).re := by
 ```
-<sub>`frag:cf4b1694` · L767–773 · uses [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d), [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35)</sub>
+<sub>`frag:cf4b1694` · L767–773 · uses [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +88,7 @@ TODO(agent): one line saying what this block is.
     simp [archCoords, map_ofNat]
   simp only [h_smul, PiLp.inner_apply, sum_prod_type, h_term, mul_sum, Complex.re_sum]
 ```
-<sub>`frag:acb03ef8` · L775–781 · uses [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d), [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35)</sub>
+<sub>`frag:acb03ef8` · L775–781 · uses [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

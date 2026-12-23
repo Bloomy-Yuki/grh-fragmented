@@ -105,7 +105,7 @@ TODO(agent): one line saying what this block is.
     _ = Ψ (0 + idem S • x) := h_small (c • u) (nsmul_mem hu c)
     _ = Ψ x := by rw [zero_add, hΨ.idem_smul]
 ```
-<sub>`frag:29bc9b05` · L569–585 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`comp_add`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/14-comp_add-and-1-more.md#frag-ca6a77ba), [`exists_natCast_smul_mem_of_isCompact`](../../../../Lib/Adelic/Adeles/Basic.lean/51-exists_natCast_smul_mem_of_isCompact.md#frag-acf10239), [`mem_factorialBox_iff_exists`](29-mem_factorialBox_iff_exists.md#frag-0ddbbae3)</sub>
+<sub>`frag:29bc9b05` · L569–585 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`comp_add`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/14-comp_add-and-1-more.md#frag-ca6a77ba), [`IsSchwartzBruhat`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d), [`exists_natCast_smul_mem_of_isCompact`](../../../../Lib/Adelic/Adeles/Basic.lean/51-exists_natCast_smul_mem_of_isCompact.md#frag-acf10239), [`mem_factorialBox_iff_exists`](29-mem_factorialBox_iff_exists.md#frag-0ddbbae3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

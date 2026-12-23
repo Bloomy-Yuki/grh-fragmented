@@ -38,12 +38,16 @@ content_hash: 78b4415bbab1
 
 **Depends on:**
 - [`RealPlace.IsTriangularBasis`](26-RealPlace.IsTriangularBasis.md#frag-5e012748)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G₁`, `FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`RealPlace.subframeBlock`](21-RealPlace.subframeCols-and-1-more.md#frag-dfa8dba3)
 - [`frameBox`](../../Bessel/Basic.lean/04-frameBox.md#frag-2379eef2) · `src/New/Spanning/Bessel/Basic.lean`
 - [`apply_eq_frameVector_dotProduct`](31-apply_eq_frameVector_dotProduct.md#frag-e6bcc643)
 - [`norm_dotProduct_J₁_mul_col_le_norm`](30-norm_dotProduct_J1_mul_col_le_norm.md#frag-90320781)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`RealPlace.exists_majorant_volumeRatio_inv_pow`](43-RealPlace.exists_majorant_volumeRatio_inv_pow.md#frag-396890c7)
 <!-- /frag:links -->
 
 <a id="frag-4a8713c3"></a>
@@ -66,7 +70,7 @@ lemma norm_det_le (h : IsTriangularBasis hi y Z ω L)
   rw [h.apply_eq_frameVector_dotProduct hδ]
   exact (h.norm_dotProduct_J₁_mul_col_le_norm _ l).trans (hρ _)
 ```
-<sub>`frag:4a8713c3` · L642–651 · uses [`RealPlace.IsTriangularBasis`](26-RealPlace.IsTriangularBasis.md#frag-5e012748), [`RealPlace.subframeBlock`](21-RealPlace.subframeCols-and-1-more.md#frag-dfa8dba3), [`frameBox`](../../Bessel/Basic.lean/04-frameBox.md#frag-2379eef2), [`apply_eq_frameVector_dotProduct`](31-apply_eq_frameVector_dotProduct.md#frag-e6bcc643), [`norm_dotProduct_J₁_mul_col_le_norm`](30-norm_dotProduct_J1_mul_col_le_norm.md#frag-90320781)</sub>
+<sub>`frag:4a8713c3` · L642–651 · uses [`RealPlace.IsTriangularBasis`](26-RealPlace.IsTriangularBasis.md#frag-5e012748), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`RealPlace.subframeBlock`](21-RealPlace.subframeCols-and-1-more.md#frag-dfa8dba3), [`frameBox`](../../Bessel/Basic.lean/04-frameBox.md#frag-2379eef2), [`apply_eq_frameVector_dotProduct`](31-apply_eq_frameVector_dotProduct.md#frag-e6bcc643) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

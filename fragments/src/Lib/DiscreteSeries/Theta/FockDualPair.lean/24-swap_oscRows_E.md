@@ -37,6 +37,7 @@ content_hash: 7064482405a0
 
 **Depends on:**
 - [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720)
+- [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7)
 - [`lowerOp`, `raiseOp`, `glOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-b32223b0) · `src/Lib/Weil/Fock/Basic.lean`
 - [`indexSign`](10-varSign-and-4-more.md#frag-f46f7a7c)
 - [`pairSign`](06-pairSign.md#frag-e875563b)
@@ -73,7 +74,7 @@ theorem swap_oscRows_E (a b : C) :
             (T.varEquiv (r, b)) +
         if a = b then ↑T.columnShift else 0 := by
 ```
-<sub>`frag:1871e521` · L415–427 · uses [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`lowerOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-b32223b0), [`indexSign`](10-varSign-and-4-more.md#frag-f46f7a7c), [`raiseOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-bd60e1f7)</sub>
+<sub>`frag:1871e521` · L415–427 · uses [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7), [`lowerOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-b32223b0), [`indexSign`](10-varSign-and-4-more.md#frag-f46f7a7c), [`raiseOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-bd60e1f7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +111,7 @@ end
 
 end FockDualPair
 ```
-<sub>`frag:115e765e` · L429–445 · uses [`indexSign`](10-varSign-and-4-more.md#frag-f46f7a7c), [`pairSign`](06-pairSign.md#frag-e875563b), [`glOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-0c813813), [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`lowerOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-b32223b0), [`raiseOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-bd60e1f7), [`swap_indexSign`](23-swap_indexSign.md#frag-5f6b86c3), [`_root_.New.Fock.glOp_neg`](12-_root_.New.Fock.glOp_neg.md#frag-b22159aa) +2 more</sub>
+<sub>`frag:115e765e` · L429–445 · uses [`indexSign`](10-varSign-and-4-more.md#frag-f46f7a7c), [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7), [`pairSign`](06-pairSign.md#frag-e875563b), [`glOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-0c813813), [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`lowerOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-b32223b0), [`raiseOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-bd60e1f7), [`swap_indexSign`](23-swap_indexSign.md#frag-5f6b86c3) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

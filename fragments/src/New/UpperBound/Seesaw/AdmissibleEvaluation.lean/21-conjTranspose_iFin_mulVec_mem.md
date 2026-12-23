@@ -38,18 +38,21 @@ content_hash: dc21a8c56c85
 
 **Depends on:**
 - [`IsSplitLevel`](../../Objects/LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
+- [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`IsScalingAtM`](../NeighbourLattice.lean/08-IsScalingAtM.md#frag-6fee5027) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`MatchesDenominators`](10-liftVector-and-4-more.md#frag-c7bc5ba8)
-- [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`MatchesDenominators`](10-liftVector-and-4-more.md#frag-c7bc5ba8)
+- [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`latticeLift`](12-latticeLift.md#frag-5fa26a67)
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`weightedTranslations`](../AdmissibleCombinations.lean/06-weightedTranslations-and-1-more.md#frag-88f2c668) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`selfOrConj`](../NeighbourLattice.lean/02-selfOrConj.md#frag-7aa67988) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`vanishingAbove`](../NeighbourLattice.lean/29-scalingUnitary-and-1-more.md#frag-4a6be6bd) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`splitting`](../EdgePairEvaluation.lean/46-homZeroPart-and-1-more.md#frag-8bbb78f5) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`latticeUnitary_mulVec_conjTranspose_latticeLift_mulVec`](20-latticeUnitary_mulVec_conjTranspose_latticeLift_mulVec.md#frag-a8dbb6de)
 - [`latticeUnitary_smul_of_mem_vanishingAbove`](../NeighbourLattice.lean/42-latticeUnitary_smul_of_mem_vanishingAbove.md#frag-2c76a7c2) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`mulVec_mem_vanishingAbove`](../NeighbourLattice.lean/30-mem_vanishingAbove-and-2-more.md#frag-5a3a5268) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
@@ -84,7 +87,7 @@ lemma conjTranspose_iFin_mulVec_mem (hP : IsSplitLevel P N) (hπ : IsSplitSquare
     D.splitting.iFinᴴ *ᵥ y ∈ weightedTranslations n
       fun j : PairIndex X X'' × (X' ⊕ Unit) ↦ selfOrConj β j.1 := by
 ```
-<sub>`frag:6a1dd367` · L514–528 · uses [`IsSplitLevel`](../../Objects/LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`IsScalingAtM`](../NeighbourLattice.lean/08-IsScalingAtM.md#frag-6fee5027), [`MatchesDenominators`](10-liftVector-and-4-more.md#frag-c7bc5ba8), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`latticeLift`](12-latticeLift.md#frag-5fa26a67), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +5 more</sub>
+<sub>`frag:6a1dd367` · L514–528 · uses [`IsSplitLevel`](../../Objects/LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsScalingAtM`](../NeighbourLattice.lean/08-IsScalingAtM.md#frag-6fee5027), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`MatchesDenominators`](10-liftVector-and-4-more.md#frag-c7bc5ba8) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +114,7 @@ TODO(agent): one line saying what this block is.
   rw [h_scaled, ← mul_assoc]
   exact D.conjTranspose_latticeLift_mulVec_mem hP hκ h_match h_int hy j w hw
 ```
-<sub>`frag:76708af1` · L530–536 · uses [`splitting`](../EdgePairEvaluation.lean/46-homZeroPart-and-1-more.md#frag-8bbb78f5), [`latticeLift`](12-latticeLift.md#frag-5fa26a67), [`latticeUnitary_mulVec_conjTranspose_latticeLift_mulVec`](20-latticeUnitary_mulVec_conjTranspose_latticeLift_mulVec.md#frag-a8dbb6de), [`latticeUnitary_smul_of_mem_vanishingAbove`](../NeighbourLattice.lean/42-latticeUnitary_smul_of_mem_vanishingAbove.md#frag-2c76a7c2), [`mulVec_mem_vanishingAbove`](../NeighbourLattice.lean/30-mem_vanishingAbove-and-2-more.md#frag-5a3a5268), [`conjTranspose_latticeLift_mulVec_mem`](19-conjTranspose_latticeLift_mulVec_mem.md#frag-8e078c35)</sub>
+<sub>`frag:76708af1` · L530–536 · uses [`splitting`](../EdgePairEvaluation.lean/46-homZeroPart-and-1-more.md#frag-8bbb78f5), [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`latticeLift`](12-latticeLift.md#frag-5fa26a67), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

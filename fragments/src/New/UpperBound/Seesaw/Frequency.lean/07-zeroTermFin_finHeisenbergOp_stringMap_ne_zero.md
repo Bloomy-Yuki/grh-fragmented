@@ -45,20 +45,22 @@ content_hash: cb8201e30d44
 - [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`𝒮`, `finCoord`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
-- [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`mapDegree`, `stringMap`](../../../../Lib/Weil/Periods/Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
 - [`gradeOf`](../../../../Lib/Weil/Periods/Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
 - [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`constTerm`, `constTermAtStringMap`](../../../../Lib/Weil/Periods/ConstantTerm.lean/11-Space.ratParabolic-and-4-more.md#frag-a3054d9a) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`zeroTerm`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`homHeisenbergOp`](../../../../Lib/Weil/DualPair/WeilAction.lean/39-homHeisenbergOp.md#frag-f7046f21) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`zeroTermFin`](../EdgePairEvaluation.lean/02-zeroTermFin.md#frag-013618af) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`homAtPoint`](../../../../Lib/Weil/DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-e2263a63) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`G.onHom`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`finHeisenbergOp`, `integrated`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`realWeil`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-43bbac1f) · `src/Lib/Weil/Fock/Basic.lean`
 - [`blockU`](../../../../Lib/Weil/Fock/Basic.lean/37-blockU.md#frag-4e7042e6) · `src/Lib/Weil/Fock/Basic.lean`
-- [`integrated`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`exists_zeroTerm_rho_integrated_eq`](../EdgePairEvaluation.lean/07-exists_zeroTerm_rho_integrated_eq.md#frag-60df56a4) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`omega_integrated`](../../../../Lib/Weil/Construction/VacuumProjections.lean/15-omega_integrated.md#frag-b43bb4d1) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`pairWeil_apply`](../../../../Lib/Weil/DualPair/WeilAction.lean/11-pairChar_apply-and-2-more.md#frag-fe02d217) · `src/Lib/Weil/DualPair/WeilAction.lean`
@@ -101,7 +103,7 @@ lemma zeroTermFin_finHeisenbergOp_stringMap_ne_zero {μ : (n : Type) → [Fintyp
     zeroTermFin D ((V.hom V').finHeisenbergOp (finCoord (V.homAtPoint V' (Y.stringMap Y')))
       ((V.hom V').ω (1, (G.onHom (x, x')).2) f)) ≠ 0 := by
 ```
-<sub>`frag:a36e97aa` · L172–195 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`IsVacuum.Model`](../../../../Lib/Weil/Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`realHeisenberg`](../../../../Lib/Weil/Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) +14 more</sub>
+<sub>`frag:a36e97aa` · L172–195 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`IsVacuum.Model`](../../../../Lib/Weil/Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`realHeisenberg`](../../../../Lib/Weil/Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -140,7 +142,7 @@ TODO(agent): one line saying what this block is.
   apply h_ne
   simp [h_theta, pairWeil_apply, h_zeroTerm, y]
 ```
-<sub>`frag:2b655f9c` · L197–215 · uses [`IsVacuum.Model`](../../../../Lib/Weil/Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`realHeisenberg`](../../../../Lib/Weil/Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`realWeil`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-43bbac1f), [`blockU`](../../../../Lib/Weil/Fock/Basic.lean/37-blockU.md#frag-4e7042e6), [`G.onHom`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) +10 more</sub>
+<sub>`frag:2b655f9c` · L197–215 · uses [`IsVacuum.Model`](../../../../Lib/Weil/Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`realHeisenberg`](../../../../Lib/Weil/Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`realWeil`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-43bbac1f), [`blockU`](../../../../Lib/Weil/Fock/Basic.lean/37-blockU.md#frag-4e7042e6), [`G.onHom`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

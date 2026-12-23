@@ -38,17 +38,24 @@ content_hash: 53b8b6db985a
 
 **Depends on:**
 - [`IsTurn`](04-IsTurn.md#frag-327aac28)
+- [`Corner`](02-Corner.md#frag-3a539caa)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`GridNode`, `NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`oldEdges`, `newEdges`, `char`](03-oldEdges-and-2-more.md#frag-e05b220a)
-- [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
-- [`NodeFamily`, `IsAdmissibleFamily`, `EdgeTuple`, `edgeCharProd`, `tupleAction` …](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e6a71a7f) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`EdgeTuple`, `NodeFamily`, `IsAdmissibleFamily`, `edgeCharProd`, `tupleAction` …](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`turned`, `columnFourier`, `newRow`, `sndGL`, `sumGL` …](05-oldMatrix-and-9-more.md#frag-ea091f88)
+- [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`matchOf`](../../Chain/SquareLaw.lean/12-matchOf.md#frag-b5df683a) · `src/New/Determinant/Chain/SquareLaw.lean`
 - [`AreMatched`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/04-AreMatched.md#frag-4dfb19db) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
 - [`areMatched_columnFourier`](15-areMatched_columnFourier.md#frag-b19774b0)
 - [`columnFourier_tupleAction`](11-columnFourier_tupleAction.md#frag-83af1242)
+- [`_root_.New.AreMatched.translate`](../../Chain/SquareLaw.lean/16-_root_.New.AreMatched.translate.md#frag-a0b30c9a) · `src/New/Determinant/Chain/SquareLaw.lean`
 - [`newRow_tupleAction`](13-newRow_tupleAction.md#frag-90d1902d)
 - [`newMatrix_tupleAction`](14-newMatrix_tupleAction.md#frag-6b68685d)
+- [`left_mul`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/20-left_mul.md#frag-9957b6a9) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
 - [`mem_intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`high_notMem`, `highExt_notMem`](06-oldColumn_oldTuple-and-9-more.md#frag-73767e4b)
 
@@ -76,7 +83,7 @@ lemma turned_tupleAction (hc : c.IsTurn ϑ w) (hΨ' : IsPathDatum N (c.oldEdges 
     {g : NodeFamily ϑ} (hg : IsAdmissibleFamily g) (S : EdgeTuple ϑ) :
     edgeCharProd g (c.newEdges w) * c.turned ε ψ Ψ' (tupleAction g S) = c.turned ε ψ Ψ' S := by
 ```
-<sub>`frag:d131b50b` · L452–461 · uses [`IsTurn`](04-IsTurn.md#frag-327aac28), [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71), [`oldEdges`](03-oldEdges-and-2-more.md#frag-e05b220a), [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5), [`NodeFamily`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e6a71a7f), [`IsAdmissibleFamily`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-02ffff30), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`edgeCharProd`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-bc13f864) +3 more</sub>
+<sub>`frag:d131b50b` · L452–461 · uses [`IsTurn`](04-IsTurn.md#frag-327aac28), [`Corner`](02-Corner.md#frag-3a539caa), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`GridNode`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9), [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71), [`oldEdges`](03-oldEdges-and-2-more.md#frag-e05b220a) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +132,7 @@ TODO(agent): one line saying what this block is.
     field [MulChar.apply_eq_zero_iff]
   rw [h_value, ← mul_assoc, h_char, h_sum]
 ```
-<sub>`frag:48d9e66b` · L463–491 · uses [`columnFourier`](05-oldMatrix-and-9-more.md#frag-1b944e5c), [`tupleAction`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-5254e150), [`newRow`](05-oldMatrix-and-9-more.md#frag-54a61edf), [`sndGL`](05-oldMatrix-and-9-more.md#frag-4f696a24), [`matchOf`](../../Chain/SquareLaw.lean/12-matchOf.md#frag-b5df683a), [`char`](03-oldEdges-and-2-more.md#frag-f68415b6), [`AreMatched`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/04-AreMatched.md#frag-4dfb19db), [`areMatched_columnFourier`](15-areMatched_columnFourier.md#frag-b19774b0) +12 more</sub>
+<sub>`frag:48d9e66b` · L463–491 · uses [`columnFourier`](05-oldMatrix-and-9-more.md#frag-1b944e5c), [`Corner`](02-Corner.md#frag-3a539caa), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`tupleAction`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-5254e150) +21 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

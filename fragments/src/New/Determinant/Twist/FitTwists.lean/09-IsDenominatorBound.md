@@ -38,9 +38,12 @@ content_hash: a0e79a6cba23
 **Depends on:**
 - [`PrimePadicIso`](../../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351) · `src/New/Reduction/Lattices/Heights.lean`
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`denominatorBudget`](06-denominatorBudget.md#frag-ff45326d)
 - [`HasDenominatorsLe`](08-HasDenominatorsLe.md#frag-db25d06e)
+- [`MFoldTwist.powTwist`](../../../Reduction/Data/LevelAndTwists.lean/24-MFoldTwist.powTwist.md#frag-5b981a53) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
 - [`IsRegularFamily`](12-IsRegularFamily.md#frag-0696a4d4)
@@ -67,7 +70,7 @@ structure IsDenominatorBound (θ : PrimePadicIso → D.MFoldTwist) (j : D.LiftIn
   `θ ι` with `β = γ ℓ`. -/
   hasDenominatorsLe (ι : PrimePadicIso) : D.HasDenominatorsLe ι.2 ((θ ι).powTwist j) j (γ ι.1)
 ```
-<sub>`frag:5a8166df` · L210–219 · uses [`PrimePadicIso`](../../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`denominatorBudget`](06-denominatorBudget.md#frag-ff45326d), [`HasDenominatorsLe`](08-HasDenominatorsLe.md#frag-db25d06e)</sub>
+<sub>`frag:5a8166df` · L210–219 · uses [`PrimePadicIso`](../../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`denominatorBudget`](06-denominatorBudget.md#frag-ff45326d), [`HasDenominatorsLe`](08-HasDenominatorsLe.md#frag-db25d06e), [`MFoldTwist.powTwist`](../../../Reduction/Data/LevelAndTwists.lean/24-MFoldTwist.powTwist.md#frag-5b981a53)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

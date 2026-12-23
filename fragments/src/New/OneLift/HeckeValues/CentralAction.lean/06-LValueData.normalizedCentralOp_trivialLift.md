@@ -39,7 +39,10 @@ content_hash: 727f20820643
 **Depends on:**
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`LValueData.normalizedCentralOp`](02-LValueData.centralRep-and-1-more.md#frag-e26f531b)
+- [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`trivialLift`, `chosenLevel`](../CharacterLift.lean/13-chosenLevel-and-1-more.md#frag-b03d1e40) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`stdClassSum`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-c04c0024) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`kernelForm`](../CharacterLift.lean/12-kernelForm.md#frag-ade70b39) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
@@ -72,7 +75,7 @@ lemma LValueData.normalizedCentralOp_trivialLift (z : Gf D.E Unit) :
         simp [← normalizedCentralOp_kernelForm]
     _ = Y.trivialLift := (Y.trivialLift_eq_stdClassSum_translate z⁻¹).symm
 ```
-<sub>`frag:e9f47aad` · L113–121 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`LValueData.normalizedCentralOp`](02-LValueData.centralRep-and-1-more.md#frag-e26f531b), [`trivialLift`](../CharacterLift.lean/13-chosenLevel-and-1-more.md#frag-b03d1e40), [`stdClassSum`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-c04c0024), [`chosenLevel`](../CharacterLift.lean/13-chosenLevel-and-1-more.md#frag-da6b2bc1), [`kernelForm`](../CharacterLift.lean/12-kernelForm.md#frag-ade70b39), [`map_classSum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/16-classSum_one_pos-and-2-more.md#frag-46f7c071) +2 more</sub>
+<sub>`frag:e9f47aad` · L113–121 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LValueData.normalizedCentralOp`](02-LValueData.centralRep-and-1-more.md#frag-e26f531b), [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e), [`trivialLift`](../CharacterLift.lean/13-chosenLevel-and-1-more.md#frag-b03d1e40), [`stdClassSum`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-c04c0024) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

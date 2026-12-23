@@ -39,6 +39,8 @@ content_hash: 875fe4a0bdf9
 **Depends on:**
 - [`boxes`](../../../../Lib/Weil/Construction/ThetaJets.lean/04-boxes.md#frag-10bbc520) · `src/Lib/Weil/Construction/ThetaJets.lean`
 - [`lastPathColumns`](12-lastPathColumns-and-1-more.md#frag-95648e61)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38)
 - [`LastPathVector`, `lastPathBranching`](14-LastPathVector-and-3-more.md#frag-75770549)
 - [`weylNormSq`](../../../../Lib/GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
@@ -67,7 +69,7 @@ lemma norm_dotProduct_lastPathBranching_mulVec_le {M : ℕ}
       ((M ^ M) ^ 3 : ℕ) * √(weylNormSq v') * √(weylNormSq v) :=
   D.isBranchingPairing_lastPathBranching.norm_le M hM v' v
 ```
-<sub>`frag:af2d0e12` · L538–546 · uses [`boxes`](../../../../Lib/Weil/Construction/ThetaJets.lean/04-boxes.md#frag-10bbc520), [`lastPathColumns`](12-lastPathColumns-and-1-more.md#frag-95648e61), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`LastPathVector`](14-LastPathVector-and-3-more.md#frag-75770549), [`lastPathBranching`](14-LastPathVector-and-3-more.md#frag-289268b2), [`weylNormSq`](../../../../Lib/GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e), [`isBranchingPairing_lastPathBranching`](15-isBranchingPairing_lastPathBranching.md#frag-79e4da77)</sub>
+<sub>`frag:af2d0e12` · L538–546 · uses [`boxes`](../../../../Lib/Weil/Construction/ThetaJets.lean/04-boxes.md#frag-10bbc520), [`lastPathColumns`](12-lastPathColumns-and-1-more.md#frag-95648e61), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`LastPathVector`](14-LastPathVector-and-3-more.md#frag-75770549), [`lastPathBranching`](14-LastPathVector-and-3-more.md#frag-289268b2), [`weylNormSq`](../../../../Lib/GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

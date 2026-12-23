@@ -37,6 +37,7 @@ content_hash: 6982296b08da
 
 **Depends on:**
 - [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`E_apply_E_apply`](../RepresentationsAndCasimirs.lean/10-map_single_mul_single-and-3-more.md#frag-448040fb) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 
 **Used by:**
@@ -63,7 +64,7 @@ theorem GlModule.E_self_E_apply_eq_smul {c : n} {m : ℂ} {v : H} (hv : ρ.E c c
     by_cases hcb : c = b <;> simp [hcb, eq_comm (a := b)]
   rw [E_apply_E_apply, hv, map_smul, h_left, h_right, add_smul, Pi.sub_apply, sub_smul]
 ```
-<sub>`frag:e1761399` · L84–92 · uses [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`E_apply_E_apply`](../RepresentationsAndCasimirs.lean/10-map_single_mul_single-and-3-more.md#frag-448040fb)</sub>
+<sub>`frag:e1761399` · L84–92 · uses [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`E_apply_E_apply`](../RepresentationsAndCasimirs.lean/10-map_single_mul_single-and-3-more.md#frag-448040fb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

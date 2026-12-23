@@ -45,6 +45,7 @@ content_hash: ddc1b52e62ba
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`map_splitGram_latticeMiddle`](../../Unfolding/BesselLevelStructure.lean/02-map_splitGram_latticeMiddle-and-2-more.md#frag-60168097) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`_root_.Finset.StarStable`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/18-_root_.Finset.StarStable.md#frag-0d6c967f) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 
 **Used by:**
 - [`toFibers_apply`, `toFibers_toPlaces`](21-toFibers_apply-and-1-more.md#frag-8ab8e6a6)
@@ -82,7 +83,7 @@ noncomputable def toFibers (S : Filling E 𝔰) (T : Finset (FinPlace E)) [fT : 
   MonoidHom.pi fun i : ι ↦
     U.map (evalFiber T blk i) (fun _ ↦ rfl) (S.map_splitGram_latticeMiddle (evalFiber T blk i))
 ```
-<sub>`frag:bb827fa6` · L541–553 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`placeFiber`](17-placeFiber-and-1-more.md#frag-3635648f), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) +3 more</sub>
+<sub>`frag:bb827fa6` · L541–553 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`placeFiber`](17-placeFiber-and-1-more.md#frag-3635648f), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

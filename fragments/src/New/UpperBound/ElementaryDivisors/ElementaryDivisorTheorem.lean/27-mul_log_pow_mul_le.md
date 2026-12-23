@@ -38,6 +38,7 @@ content_hash: 39c7e8bc987f
 
 **Depends on:**
 - [`IsLargeDegree`](17-IsLargeDegree.md#frag-6bab0fef)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`q`, `P`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
@@ -65,7 +66,7 @@ lemma mul_log_pow_mul_le (h_large : T.IsLargeDegree k n r θ) :
     _ ≤ θ ^ 5 * n := by grw [h_large.le_degree]
     _ ≤ θ * n := by grw [pow_le_of_le_one hθ.le h_large.proportion_le_one (by norm_num)]
 ```
-<sub>`frag:415545ac` · L569–578 · uses [`IsLargeDegree`](17-IsLargeDegree.md#frag-6bab0fef), [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac)</sub>
+<sub>`frag:415545ac` · L569–578 · uses [`IsLargeDegree`](17-IsLargeDegree.md#frag-6bab0fef), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

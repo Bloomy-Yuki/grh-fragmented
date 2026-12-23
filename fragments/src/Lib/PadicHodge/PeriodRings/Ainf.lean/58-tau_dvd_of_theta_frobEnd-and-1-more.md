@@ -47,12 +47,19 @@ content_hash: 20690a056938
 - [`tau_pow_dvd_of_frobEnd_tau_pow_dvd`](../../Kisin/PeriodMatrixBasis.lean/05-tau_pow_dvd_of_frobEnd_tau_pow_dvd.md#frag-9e083542) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`associated_smul_tau`](63-Ainf.prime_xi-and-1-more.md#frag-06032463)
 - [`tau_mul_z_dvd_smul_sub`](../../RadiusLemma.lean/08-tau_mul_z_dvd_smul_sub.md#frag-46ea0f34) · `src/Lib/PadicHodge/RadiusLemma.lean`
+- [`instance : IsHausdorff c.maxIdeal Ainf`](../../Kisin/Charts.lean/27-instance-IsHausdorff-c.maxIdeal-Ainf.md#frag-56076920) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`exists_adicBasis_coord_eq_self`](../../Kisin/Charts.lean/28-exists_adicBasis_coord_eq_self.md#frag-2d5cc960) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`zTauUnit`](../../Kisin/KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-9c13fba2) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`exists_spanning_matrix`](../../Kisin/PeriodMatrixBasis.lean/22-exists_spanning_matrix.md#frag-5ef36447) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`dvd_dotProduct_of_dvd_dotProduct_pow_smul`](../../Kisin/PeriodMatrixBasis.lean/23-dvd_dotProduct_of_dvd_dotProduct_pow_smul.md#frag-275ce2c1) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`dvd_dotProduct_of_spanning`](../../Kisin/PeriodMatrixBasis.lean/25-dvd_dotProduct_of_spanning.md#frag-e7048d11) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`exists_basis`](../../Kisin/PeriodMatrixBasis.lean/26-exists_basis.md#frag-e0b8e96f) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`dvd_of_forall_exists_sub_mem_span_pow`](61-dvd_of_forall_exists_sub_mem_span_pow.md#frag-379f026d)
 - [`Ainf.isAdicComplete_span_pair`](65-Ainf.isAdicComplete_span_pair.md#frag-43a5810b)
 - [`instance : IsAdicComplete (span {↑p, xi}) Ainf`](67-instance-IsAdicComplete-span-p-xi-Ainf.md#frag-456b7cc7)
 - [`Amax.p_mem_nonZeroDivisors`](../CrystallineRings.lean/09-Amax.p_mem_nonZeroDivisors.md#frag-d2be1459) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`dvd_of_algebraMap_BPlus_dvd`](../CrystallineRings.lean/31-dvd_of_algebraMap_BPlus_dvd.md#frag-7a3fe29e) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`mu_sq_dvd_smul_mu_sub`](../DeRhamPeriods.lean/04-mu_sq_dvd_smul_mu_sub.md#frag-a629c802) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 <!-- /frag:links -->
 
 <a id="frag-7f0e620d"></a>
@@ -72,7 +79,7 @@ lemma tau_dvd_of_theta_frobEnd (h_theta : ∀ j : ℕ, theta (frobEnd^[j + 1] a)
   have h_phi : frobEnd tau ∣ frobEnd a := by simpa using mu_dvd_of_theta_frobEnd h_theta
   exact (map_dvd_iff (MulEquiv.ofBijective (frobEnd : Ainf →+* Ainf) frobEnd_bijective)).mp h_phi
 ```
-<sub>`frag:7f0e620d` · L1006–1012 · uses [`theta`](03-FrobGal-and-5-more.md#frag-1a4bae68), [`tau`](12-tau-and-2-more.md#frag-4f1b2492), [`mu_dvd_of_theta_frobEnd`](57-mu_dvd_of_theta_frobEnd.md#frag-14eebe85), [`Ainf`](03-FrobGal-and-5-more.md#frag-f30299ea), [`frobEnd_bijective`](43-frobEnd_bijective-and-6-more.md#frag-4d5d760e)</sub>
+<sub>`frag:7f0e620d` · L1006–1012 · uses [`theta`](03-FrobGal-and-5-more.md#frag-1a4bae68), [`Ainf`](03-FrobGal-and-5-more.md#frag-f30299ea), [`tau`](12-tau-and-2-more.md#frag-4f1b2492), [`mu_dvd_of_theta_frobEnd`](57-mu_dvd_of_theta_frobEnd.md#frag-14eebe85), [`frobEnd_bijective`](43-frobEnd_bijective-and-6-more.md#frag-4d5d760e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

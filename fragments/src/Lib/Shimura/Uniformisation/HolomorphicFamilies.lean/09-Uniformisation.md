@@ -42,8 +42,17 @@ content_hash: b1f464d67c0b
 
 **Used by:**
 - [`thetaEval_injective`](../../ArcExtension.lean/10-thetaEval_injective.md#frag-2d9d708d) · `src/Lib/Shimura/ArcExtension.lean`
+- [`exists_thetaEval_eq_smul_thetaShift`](../../ArcExtension.lean/11-exists_thetaEval_eq_smul_thetaShift.md#frag-14e34086) · `src/Lib/Shimura/ArcExtension.lean`
 - [`exists_theta_evaluation`](../../ArcExtension.lean/12-exists_theta_evaluation.md#frag-060360c3) · `src/Lib/Shimura/ArcExtension.lean`
+- [`lift_commutator_iff_weil_pairing`](../../ArcExtension.lean/13-lift_commutator_iff_weil_pairing.md#frag-778d20a9) · `src/Lib/Shimura/ArcExtension.lean`
+- [`exists_sections_of_translation_stable`](../../ArcExtension.lean/14-exists_sections_of_translation_stable.md#frag-9cd91841) · `src/Lib/Shimura/ArcExtension.lean`
 - [commands](../../ArcExtension.lean/15-commands.md#frag-3c7c5b8a) · `src/Lib/Shimura/ArcExtension.lean`
+- [`exists_isTranslationLift_top_of_dualLattice`](../../ArcExtension.lean/16-exists_isTranslationLift_top_of_dualLattice.md#frag-23af3ff9) · `src/Lib/Shimura/ArcExtension.lean`
+- [`translation_comp_eq_of_nsmul_mem`](../../ArcExtension.lean/17-translation_comp_eq_of_nsmul_mem.md#frag-32e2e8d7) · `src/Lib/Shimura/ArcExtension.lean`
+- [`atGeneric_comp_translation`](../../ArcExtension.lean/18-atGeneric_comp_translation.md#frag-86303d21) · `src/Lib/Shimura/ArcExtension.lean`
+- [`comp_translation_eq_translation_comp`](../../ArcExtension.lean/19-comp_translation_eq_translation_comp.md#frag-f41a9cfb) · `src/Lib/Shimura/ArcExtension.lean`
+- [`exists_section_of_hasThetaCoords`](../../ArcExtension.lean/20-exists_section_of_hasThetaCoords.md#frag-4b14d252) · `src/Lib/Shimura/ArcExtension.lean`
+- [`exists_hom_of_hasThetaCoords`](../../ArcExtension.lean/21-exists_hom_of_hasThetaCoords.md#frag-cdbee483) · `src/Lib/Shimura/ArcExtension.lean`
 - [`New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/02-New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAl.md#frag-29ffcf85) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`Variety.exists_uniformisation_pullback_of_isSeparatingFamily`](../../ThetaModuli/FamilyFromPoints.lean/26-Variety.exists_uniformisation_pullback_of_isSeparatingFamily.md#frag-93051ba8) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`Variety.exists_isLieChart_hasSignature`](../../ThetaModuli/FamilyFromPoints.lean/27-Variety.exists_isLieChart_hasSignature.md#frag-b7d008bb) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
@@ -51,9 +60,11 @@ content_hash: b1f464d67c0b
 - [`New.Uniformisation.appell_humbert`](../AppellHumbert.lean/12-New.Uniformisation.appell_humbert.md#frag-7b6cc77b) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
 - [commands](10-HasThetaCoords.md#frag-ea501dcc)
 - [`instance : GermClass (AnalyticAt ℂ · w₀) w₀`](18-instance-GermClass-AnalyticAt-C-w0-w0.md#frag-fb783d74)
+- [`Uniformisation.isHolomorphicImmersionAt_of_isPullback`](27-Uniformisation.isHolomorphicImmersionAt_of_isPullback.md#frag-e4beb0ed)
+- [`Uniformisation.hasSignature_iff`](29-Uniformisation.hasSignature_iff.md#frag-57df1740)
 - [`Uniformisation.linear_ext`](30-Uniformisation.linear_ext.md#frag-cc2da253)
 - [`Uniformisation.card_torsion`](32-Uniformisation.card_torsion.md#frag-f0d11cef)
-- [`Uniformisation.atGeneric_add`](33-Uniformisation.atGeneric_add-and-3-more.md#frag-b78a1590)
+- [`Uniformisation.atGeneric_add`, `Uniformisation.atGeneric_add_of_mem`, `Uniformisation.holomorphicAt`](33-Uniformisation.atGeneric_add-and-3-more.md#frag-b78a1590)
 - [`LineBundle.IsProjEmbedding.nonempty_uniformisation`](../LieExponential.lean/23-LineBundle.IsProjEmbedding.nonempty_uniformisation.md#frag-37ca3674) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
 - [`exists_fourierChar_riemannForm_eq_ψf_xiForm`](../ModelExists.lean/02-exists_fourierChar_riemannForm_eq_-f_xiForm.md#frag-45b7d39d) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
 - [`exists_torusModel_of_isPeriodMap`](../ModelExists.lean/04-exists_torusModel_of_isPeriodMap.md#frag-6b912161) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`

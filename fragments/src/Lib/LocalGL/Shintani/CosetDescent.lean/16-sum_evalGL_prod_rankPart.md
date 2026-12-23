@@ -37,6 +37,7 @@ content_hash: 70db3326eb2e
 
 **Depends on:**
 - [`Hall.rankPart`, `Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
+- [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`Hall.mul_simClassOf`](../../Green/HallAlgebra.lean/18-Hall.mul_simClassOf.md#frag-3cbbfef6) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 
 **Used by:**
@@ -67,7 +68,7 @@ lemma sum_evalGL_prod_rankPart {m : ℕ} (γ : GL (Fin m) k) :
     card_fin_lt_of_le ∘ mem_Iic.mp, finrank_quotient, (finrank_le _).trans, evalGL,
     finsum_eq_sum_of_fintype]
 ```
-<sub>`frag:f460a04d` · L400–413 · uses [`Hall.rankPart`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd), [`Hall.mul_simClassOf`](../../Green/HallAlgebra.lean/18-Hall.mul_simClassOf.md#frag-3cbbfef6), [`Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1)</sub>
+<sub>`frag:f460a04d` · L400–413 · uses [`Hall.rankPart`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd), [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`Hall.mul_simClassOf`](../../Green/HallAlgebra.lean/18-Hall.mul_simClassOf.md#frag-3cbbfef6), [`Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

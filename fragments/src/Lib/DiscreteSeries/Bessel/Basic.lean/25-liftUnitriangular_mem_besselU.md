@@ -39,10 +39,13 @@ content_hash: 163fcd755952
 **Depends on:**
 - [`UpperEntries`, `unitriangularMatrix`](12-actOnCols-and-2-more.md#frag-0864a458)
 - [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`liftUnitriangular`](20-liftUnitriangular.md#frag-72214c26)
+- [`mem_partialUnitriangularGroup`](../../Bruhat/FloorGroups.lean/15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-60ef0879) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`mem_besselU`](../../../General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-aff91f5c) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
+- [`partialUnitriangularGroup_apply_eStar`](../../Bruhat/FloorGroups.lean/41-partialUnitriangularGroup_apply_eStar.md#frag-70613b21) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
 - [`_root_.New.Shape.besselHaar`](30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768)
@@ -64,7 +67,7 @@ TODO(agent): one line saying what this block is.
 𝖴 = `besselU`: it is block upper unitriangular for the levels `New.BesselIndex.level`. -/
 theorem liftUnitriangular_mem_besselU (x : UpperEntries 𝔰.n) : liftUnitriangular x ∈ besselU := by
 ```
-<sub>`frag:aebd10d3` · L557–560 · uses [`UpperEntries`](12-actOnCols-and-2-more.md#frag-0864a458), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`liftUnitriangular`](20-liftUnitriangular.md#frag-72214c26)</sub>
+<sub>`frag:aebd10d3` · L557–560 · uses [`UpperEntries`](12-actOnCols-and-2-more.md#frag-0864a458), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`liftUnitriangular`](20-liftUnitriangular.md#frag-72214c26)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +115,7 @@ TODO(agent): one line saying what this block is.
     simp [BesselIndex.level] at h_level -- the position is above the block diagonal
     lia
 ```
-<sub>`frag:1f4eac22` · L562–589 · uses [`liftUnitriangular`](20-liftUnitriangular.md#frag-72214c26), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`unitriangularMatrix`](12-actOnCols-and-2-more.md#frag-811bd6f8), [`mem_besselU`](../../../General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-aff91f5c)</sub>
+<sub>`frag:1f4eac22` · L562–589 · uses [`liftUnitriangular`](20-liftUnitriangular.md#frag-72214c26), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`mem_partialUnitriangularGroup`](../../Bruhat/FloorGroups.lean/15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-60ef0879), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`unitriangularMatrix`](12-actOnCols-and-2-more.md#frag-811bd6f8), [`mem_besselU`](../../../General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-aff91f5c), [`partialUnitriangularGroup_apply_eStar`](../../Bruhat/FloorGroups.lean/41-partialUnitriangularGroup_apply_eStar.md#frag-70613b21)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

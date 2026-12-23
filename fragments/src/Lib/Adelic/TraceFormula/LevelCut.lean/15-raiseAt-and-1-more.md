@@ -37,10 +37,13 @@ content_hash: 2d5b53f2345c
 
 **Depends on:**
 - [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e) · `src/Lib/Weil/Unramified/SplitHecke.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`cutLevel`](02-cutLevel-and-1-more.md#frag-a7d63c3d)
 - [`lineStabilizer`](../LineStabiliser.lean/09-lineStabilizer-and-2-more.md#frag-b65d8a78) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`localAction`](11-localAction.md#frag-cc5664c1)
+- [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`lineStabilizer_le_localIntGL`](../LineStabiliser.lean/10-lineStabilizer_le_localIntGL-and-1-more.md#frag-2b1153e4) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`lineHecke`, `lineHeckeLower`](../LineStabiliser.lean/24-lineHecke-and-6-more.md#frag-3ce32fee) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`asAlgebraHom_lineHecke`, `lineRaise_mem`, `asAlgebraHom_lineHeckeLower`, `lineLower_mem`](../LineStabiliser.lean/25-asAlgebraHom_lineHecke-and-4-more.md#frag-64934aab) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
@@ -66,7 +69,7 @@ def raiseAt (hK : maxCompactAt n w ≤ K) (i : n) :
   localAction hw ρ hK (lineStabilizer_le_localIntGL w i) ⟨lineHecke w i, fun y hy ↦ by
     simpa only [asAlgebraHom_lineHecke] using lineRaise_mem hy⟩
 ```
-<sub>`frag:613766d7` · L234–239 · uses [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`cutLevel`](02-cutLevel-and-1-more.md#frag-a7d63c3d), [`lineStabilizer`](../LineStabiliser.lean/09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`localAction`](11-localAction.md#frag-cc5664c1), [`lineStabilizer_le_localIntGL`](../LineStabiliser.lean/10-lineStabilizer_le_localIntGL-and-1-more.md#frag-2b1153e4), [`lineHecke`](../LineStabiliser.lean/24-lineHecke-and-6-more.md#frag-3ce32fee), [`asAlgebraHom_lineHecke`](../LineStabiliser.lean/25-asAlgebraHom_lineHecke-and-4-more.md#frag-64934aab) +1 more</sub>
+<sub>`frag:613766d7` · L234–239 · uses [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`cutLevel`](02-cutLevel-and-1-more.md#frag-a7d63c3d), [`lineStabilizer`](../LineStabiliser.lean/09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`localAction`](11-localAction.md#frag-cc5664c1), [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +95,7 @@ def lowerAt (hK : maxCompactAt n w ≤ K) (i : n) :
   localAction hw ρ hK (lineStabilizer_le_localIntGL w i) ⟨lineHeckeLower w i, fun y hy ↦ by
     simpa only [asAlgebraHom_lineHeckeLower] using lineLower_mem hy⟩
 ```
-<sub>`frag:bac84cab` · L242–247 · uses [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`cutLevel`](02-cutLevel-and-1-more.md#frag-a7d63c3d), [`lineStabilizer`](../LineStabiliser.lean/09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`localAction`](11-localAction.md#frag-cc5664c1), [`lineStabilizer_le_localIntGL`](../LineStabiliser.lean/10-lineStabilizer_le_localIntGL-and-1-more.md#frag-2b1153e4), [`lineHeckeLower`](../LineStabiliser.lean/24-lineHecke-and-6-more.md#frag-0dfd7241), [`asAlgebraHom_lineHeckeLower`](../LineStabiliser.lean/25-asAlgebraHom_lineHecke-and-4-more.md#frag-000c1e75) +1 more</sub>
+<sub>`frag:bac84cab` · L242–247 · uses [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`cutLevel`](02-cutLevel-and-1-more.md#frag-a7d63c3d), [`lineStabilizer`](../LineStabiliser.lean/09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`localAction`](11-localAction.md#frag-cc5664c1), [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

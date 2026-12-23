@@ -38,6 +38,8 @@ content_hash: 8324f38aadd0
 
 **Depends on:**
 - [`IsEdgeFamily`](04-IsConjKernelPair-and-1-more.md#frag-29573692)
+- [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`GInf`, `G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Modulus`](../DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`ResidueRing`](../DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -51,10 +53,11 @@ content_hash: 8324f38aadd0
 - [`homSigns`](../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`modTransposedLift`, `modLift`](02-kernelPair-and-2-more.md#frag-2c74c6d6)
 - [`conjForm`](../Lift.lean/26-formLift-and-2-more.md#frag-cb00a0d0) · `src/Lib/Weil/Lift.lean`
-- [`G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsEdgeFamily.isArrow_swap`](15-IsEdgeFamily.isArrow_swap.md#frag-0e46bb00)
 - [`IsEdgeFamily.isArrow_lift`](14-IsConjKernelPair.form_mem_rapidFunctions-and-1-more.md#frag-e02ae4be)
 - [`Space.schrodingerOp_mem_finitePart`](../MixedModel/NamedData.lean/19-Space.schrodingerOp_mem_finitePart_of_mem-and-1-more.md#frag-a12380b8) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`inner_formLift_adjoint`](../Lift.lean/33-inner_formLift_adjoint.md#frag-448870f7) · `src/Lib/Weil/Lift.lean`
+- [`coe_formLift`](../Lift.lean/32-coe_formLift-and-3-more.md#frag-067a29e7) · `src/Lib/Weil/Lift.lean`
 
 **Used by:**
 - [`Exchange.IsEdgeFamily.exists_inner_modLift_eq_inner_modTransposedLift`](../../../New/Determinant/Chain/TriangleLifts.lean/11-Exchange.IsEdgeFamily.exists_inner_modLift_eq_inner_modTrans.md#frag-e2789735) · `src/New/Determinant/Chain/TriangleLifts.lean`
@@ -84,7 +87,7 @@ theorem IsEdgeFamily.petersson_lift_eq_mul_inner_modTransposedLift (h : IsEdgeFa
           (modDatum S T 𝔪 x (polyVector (realSigns E (homSigns s s')) Q)) (star y.val))) =
         κ * inner ℂ (modTransposedLift S T (a i) P x (k' !d) (k !d) z) y := by
 ```
-<sub>`frag:0e31e95a` · L419–432 · uses [`IsEdgeFamily`](04-IsConjKernelPair-and-1-more.md#frag-29573692), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Modulus`](../DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](../DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`petersson`](../../Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0), [`Space.lift`](../DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b), [`pairThetaKer`](../DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e) +5 more</sub>
+<sub>`frag:0e31e95a` · L419–432 · uses [`IsEdgeFamily`](04-IsConjKernelPair-and-1-more.md#frag-29573692), [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Modulus`](../DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](../DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`petersson`](../../Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +132,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Exchange
 ```
-<sub>`frag:38ca316a` · L434–458 · uses [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`conjForm`](../Lift.lean/26-formLift-and-2-more.md#frag-cb00a0d0), [`modLift`](02-kernelPair-and-2-more.md#frag-8546e98e), [`G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.lift`](../DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b), [`pairThetaKer`](../DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`modDatum`](../DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-431e8323), [`polyVector`](../Fock/Basic.lean/26-polyVector.md#frag-5dc10160) +7 more</sub>
+<sub>`frag:38ca316a` · L434–458 · uses [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`conjForm`](../Lift.lean/26-formLift-and-2-more.md#frag-cb00a0d0), [`modLift`](02-kernelPair-and-2-more.md#frag-8546e98e), [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.lift`](../DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b), [`pairThetaKer`](../DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

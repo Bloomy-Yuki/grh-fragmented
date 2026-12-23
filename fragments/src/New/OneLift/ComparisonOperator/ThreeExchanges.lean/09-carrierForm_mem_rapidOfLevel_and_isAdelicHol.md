@@ -57,13 +57,16 @@ content_hash: d8b05ac91e77
 - [`isOpen_stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7ff2595c) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`modKernel_mul_stdLevel_left`](../../../../Lib/Weil/DualPair/KernelLaws.lean/10-modKernel_mul_stdLevel_left.md#frag-20da2cc7) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`apply_det`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/22-apply_det.md#frag-f7b5d7e3) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
+- [`IsRapid`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/09-IsRapid.md#frag-a293c3ff) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`isRapid_modKernel`](../OneExchange.lean/06-isRapid_modKernel.md#frag-17fe75a1) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
+- [`IsAutomorphic`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`modKernel`](../../../../Lib/Weil/DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`pairThetaKer`](../../../../Lib/Weil/DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`polyVector`](../../../../Lib/Weil/Fock/Basic.lean/26-polyVector.md#frag-5dc10160) · `src/Lib/Weil/Fock/Basic.lean`
 - [`prod_variableMinor_mem_holomorphicData`](../../../../Lib/SiegelWeil/Reproduction.lean/05-prod_variableMinor_mem_holomorphicData.md#frag-33cd3da1) · `src/Lib/SiegelWeil/Reproduction.lean`
 - [`isAdelicHol_pairTheta`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/05-isAdelicHol_pairTheta.md#frag-00af171c) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
 - [`mul_sum_mem_rapidOfLevel`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/07-mem_rapidOfLevel_iff-and-3-more.md#frag-8d884f59) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
+- [`theta_rat_mul`](../../../../Lib/Weil/DualPair/ThetaLiftConvergence.lean/12-theta_rat_mul.md#frag-52bf4755) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 
 **Used by:**
 - [`exists_choiceFn_approx`](../ProductsSpan.lean/20-exists_choiceFn_approx.md#frag-c690dd47) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
@@ -168,7 +171,7 @@ TODO(agent): one line saying what this block is.
   have h_one_mul (i : ι) : 1 * θ (h i) ∈ rapidOfLevel V N := by simpa using h_mem N (h i)
   simpa using mul_sum_mem_rapidOfLevel (c := coef) h_one_mul
 ```
-<sub>`frag:ef516697` · L403–444 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`signedSpace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`modKernelStdSpace`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-ad496f2b), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`carrierForm`](../ExchangeData.lean/04-carrierForm.md#frag-363edba8), [`exists_mul_stdClassSum_eq_carrierForm`](08-exists_mul_stdClassSum_eq_carrierForm.md#frag-89dd3204) +16 more</sub>
+<sub>`frag:ef516697` · L403–444 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`signedSpace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`modKernelStdSpace`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-ad496f2b), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`carrierForm`](../ExchangeData.lean/04-carrierForm.md#frag-363edba8), [`exists_mul_stdClassSum_eq_carrierForm`](08-exists_mul_stdClassSum_eq_carrierForm.md#frag-89dd3204) +19 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

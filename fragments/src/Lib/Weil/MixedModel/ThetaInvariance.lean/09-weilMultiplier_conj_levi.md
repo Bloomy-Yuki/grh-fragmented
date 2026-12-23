@@ -40,8 +40,11 @@ content_hash: 28d1ed8fb548
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`hyperbolicSigns`](../IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`frameAt`](../IsotropicSplitting.lean/50-frameAt.md#frag-769a164e) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`hyperbolicSpace`](../IsotropicSplitting.lean/03-hyperbolicSpace.md#frag-6295ae0f) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`weilMultiplier`](../../Construction/AdelicRepresentation.lean/06-weilMultiplier-and-3-more.md#frag-60659bd4) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`levi`](../IsotropicSplitting.lean/33-levi.md#frag-58054cbb) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`levi_mul_lAdelic`, `actsOnFrame_levi`, `levi_mul_iAdelic`](../IsotropicSplitting.lean/34-levi_mul_lAdelic-and-2-more.md#frag-528a6540) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
@@ -73,7 +76,7 @@ lemma weilMultiplier_conj_levi {k : G E s} {e : (p ⊕ p) ⊕ n₀ ≃ n} {g₁ 
       (hyperbolicSpace E p).x) :
     weilMultiplier (k⁻¹ * D.levi (a, g₀) * k) = weilMultiplier g₁ * weilMultiplier g₀ := by
 ```
-<sub>`frag:f1b777ca` · L286–296 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`hyperbolicSigns`](../IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`frameAt`](../IsotropicSplitting.lean/50-frameAt.md#frag-769a164e), [`hyperbolicSpace`](../IsotropicSplitting.lean/03-hyperbolicSpace.md#frag-6295ae0f), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`weilMultiplier`](../../Construction/AdelicRepresentation.lean/06-weilMultiplier-and-3-more.md#frag-60659bd4), [`levi`](../IsotropicSplitting.lean/33-levi.md#frag-58054cbb)</sub>
+<sub>`frag:f1b777ca` · L286–296 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`hyperbolicSigns`](../IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`frameAt`](../IsotropicSplitting.lean/50-frameAt.md#frag-769a164e), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`hyperbolicSpace`](../IsotropicSplitting.lean/03-hyperbolicSpace.md#frag-6295ae0f), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +115,7 @@ TODO(agent): one line saying what this block is.
     _ = fromBlocks g₁.adeleMatrix 0 0 g₀.adeleMatrix := by
       rw [← Matrix.mul_assoc, h_inv, Matrix.one_mul]
 ```
-<sub>`frag:2781fa84` · L298–316 · uses [`levi`](../IsotropicSplitting.lean/33-levi.md#frag-58054cbb), [`frameAt`](../IsotropicSplitting.lean/50-frameAt.md#frag-769a164e), [`hyperbolicSpace`](../IsotropicSplitting.lean/03-hyperbolicSpace.md#frag-6295ae0f), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`levi_mul_lAdelic`](../IsotropicSplitting.lean/34-levi_mul_lAdelic-and-2-more.md#frag-528a6540), [`actsOnFrame_levi`](../IsotropicSplitting.lean/34-levi_mul_lAdelic-and-2-more.md#frag-f455f09f), [`levi_mul_iAdelic`](../IsotropicSplitting.lean/34-levi_mul_lAdelic-and-2-more.md#frag-9ca61a97), [`G.adeleMatrix_mul`](../../../Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949) +1 more</sub>
+<sub>`frag:2781fa84` · L298–316 · uses [`levi`](../IsotropicSplitting.lean/33-levi.md#frag-58054cbb), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`frameAt`](../IsotropicSplitting.lean/50-frameAt.md#frag-769a164e), [`hyperbolicSpace`](../IsotropicSplitting.lean/03-hyperbolicSpace.md#frag-6295ae0f), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

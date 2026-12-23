@@ -37,6 +37,7 @@ content_hash: a8d44a671d65
 
 **Depends on:**
 - [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`LatticeSplitsAt`](02-LatticeSplitsAt.md#frag-9a76bd48)
@@ -46,6 +47,7 @@ content_hash: a8d44a671d65
 
 **Used by:**
 - [`LatticeSplitsAt.conj_scalarFin_mem`](07-LatticeSplitsAt.conj_scalarFin_mem.md#frag-729d52c0)
+- [`SpansLattice.hasLatticeBounds_or_latticeSplitsAt`](10-SpansLattice.hasLatticeBounds_or_latticeSplitsAt.md#frag-aacfbdcf)
 <!-- /frag:links -->
 
 <a id="frag-815706d4"></a>
@@ -67,7 +69,7 @@ lemma LatticeSplitsAt.conj {Y : Grading V N X s} {w : FinPlace E} {x : Gf E ι}
     exact eq_star_iff_eq_star.trans eq_comm
   simpa only [LatticeSplitsAt, h_idem] using star_smul_latticePlus_le_latticeMinus h_split
 ```
-<sub>`frag:815706d4` · L65–73 · uses [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`LatticeSplitsAt`](02-LatticeSplitsAt.md#frag-9a76bd48), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`star_idem`](../../../../Lib/Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-a94dbaf5), [`star_smul_latticePlus_le_latticeMinus`](../../../../Lib/Weil/Periods/PointLattice.lean/18-formFin_star_smul_mem-and-2-more.md#frag-ac035fa5)</sub>
+<sub>`frag:815706d4` · L65–73 · uses [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`LatticeSplitsAt`](02-LatticeSplitsAt.md#frag-9a76bd48), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`star_idem`](../../../../Lib/Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-a94dbaf5) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

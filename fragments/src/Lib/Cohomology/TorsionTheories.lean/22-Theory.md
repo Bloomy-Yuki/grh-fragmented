@@ -37,7 +37,7 @@ content_hash: 9c468655a5b6
 
 **Depends on:**
 - [`TorsionCoeff`](20-TorsionCoeff.md#frag-56bc14a4)
-- [`ringOf`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb)
+- [`TestOver`, `ringOf`](19-InvertsPrime-and-4-more.md#frag-42ca373d)
 - [`H.map`, `freeAb`](../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`killingMaps`](21-IdealFamily-and-1-more.md#frag-8647e036)
 
@@ -47,11 +47,21 @@ content_hash: 9c468655a5b6
 - [`hasLineFormula_of_lerayHirsch_ne_zero`](../ProjectiveLine/ConstantLineFormula.lean/14-hasLineFormula_of_lerayHirsch_ne_zero.md#frag-91d68b19) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
 - [`hasLineFormula_locallyConstant`](../ProjectiveLine/ConstantLineFormula.lean/15-hasLineFormula_locallyConstant.md#frag-dedec35f) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
 - [commands](../ProjectiveLine/TiltedLineFormula.lean/17-TorsionCoeff.sliceEquiv_mulClass.md#frag-10ed9c51) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`etaAt_swap`](../ProjectiveLine/TiltedLineFormula.lean/18-etaAt_swap.md#frag-46d03939) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`isLerayHirschBasis_lineBasis_of_injective`](../ProjectiveLine/TiltedLineFormula.lean/19-isLerayHirschBasis_lineBasis_of_injective.md#frag-345aef5a) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`hasLineFormula_of_isTodaCancellation`](../ProjectiveLine/TiltedLineFormula.lean/20-hasLineFormula_of_isTodaCancellation.md#frag-0577e243) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`hasLineFormula_tiltTheory`](../ProjectiveLine/TiltedLineFormula.lean/24-hasLineFormula_tiltTheory.md#frag-ecf7052f) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`Theory.locallyConstant`](31-Theory.locallyConstant.md#frag-2195e6c8)
 - [`oneLocConst`](32-oneLocConst.md#frag-48d7d632)
 - [`Theory.onElements`](34-Theory.onElements.md#frag-e8a6de4e)
+- [`Theory.isZariskiLocallyTop_ker_toZerosCoeff`](35-Theory.isZariskiLocallyTop_ker_toZerosCoeff.md#frag-6a458d73)
+- [`Theory.isCohomDense_botLocus`](36-Theory.isCohomDense_botLocus.md#frag-86db49e9)
+- [`Theory.onZeros`](37-Theory.onZeros.md#frag-0c5cdd15)
+- [`IdealFamily.isCohomEquiv_constToZeros`](43-IdealFamily.isCohomEquiv_constToZeros.md#frag-0e7ccd3d)
 - [`topPoints`](../../PadicComparison/Duality/LineIntegration.lean/02-projLinePow.component-and-3-more.md#frag-6119e1c7) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`zerosEquiv`](../../PadicComparison/Duality/LineIntegration.lean/03-zerosEquiv.md#frag-9f510dae) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`extendToZeros`](../../PadicComparison/Duality/LineIntegration.lean/04-extendToZeros.md#frag-ebc07f1c) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`zerosEquiv_extendToZeros`](../../PadicComparison/Duality/LineIntegration.lean/05-zerosEquiv_extendToZeros.md#frag-a7731e0c) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`extendToZeros_naturality`](../../PadicComparison/Duality/LineIntegration.lean/06-extendToZeros_naturality.md#frag-c48d12ff) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`exists_move_kernel_of_eq_imp_eq`](../../PadicComparison/Duality/LineIntegration.lean/08-exists_move_kernel_of_eq_imp_eq.md#frag-06d2c064) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`exists_move_kernel`](../../PadicComparison/Duality/LineIntegration.lean/09-exists_move_kernel.md#frag-5aa0d187) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
@@ -89,7 +99,7 @@ structure Theory extends TorsionCoeff g where
       ∃ a : (ringOf g).obj c, a ∉ m ∧
         ∀ (d : C) (f : c ⟶ d), IsUnit ((ringOf g).map f a) → functor.map f x = 0
 ```
-<sub>`frag:faff0a9f` · L576–593 · uses [`TorsionCoeff`](20-TorsionCoeff.md#frag-56bc14a4), [`ringOf`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`H.map`](../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`freeAb`](../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`killingMaps`](21-IdealFamily-and-1-more.md#frag-8647e036)</sub>
+<sub>`frag:faff0a9f` · L576–593 · uses [`TorsionCoeff`](20-TorsionCoeff.md#frag-56bc14a4), [`TestOver`](19-InvertsPrime-and-4-more.md#frag-42ca373d), [`ringOf`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`H.map`](../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`freeAb`](../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`killingMaps`](21-IdealFamily-and-1-more.md#frag-8647e036)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

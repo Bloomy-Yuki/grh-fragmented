@@ -38,10 +38,10 @@ content_hash: e44cb76be1f2
 **Depends on:**
 - [`PadicIntegerRing`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-0e44eed7) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`cycloGalGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
+- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaAbove`](../../../ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`placesDividing`](../../../GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`vanishingCocycles`](../../../GaloisRep/Main/SelmerModules.lean/15-vanishingCocycles.md#frag-f82edd93) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
-- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`selmerZ1.finite_unramified_cocycles`](../../../ClassField/GreenbergWiles/SelmerLevels.lean/09-selmerZ1.finite_unramified_cocycles.md#frag-4fb280a3) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`charRep`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-cec49b61) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`finite_natCast_mem`](../../../Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-6cf6bcdc) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -71,7 +71,7 @@ lemma finite_vanishingCocycles [Finite M] {n : ℕ}
     (hs : ↑(cycloGalGroup N) ∩ inertiaAbove (placesDividing ℚ l)ᶜ ⊆ s) :
     Finite (vanishingCocycles χ M s) := by
 ```
-<sub>`frag:d2944af7` · L141–148 · uses [`PadicIntegerRing`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-0e44eed7), [`cycloGalGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298), [`inertiaAbove`](../../../ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`placesDividing`](../../../GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`vanishingCocycles`](../../../GaloisRep/Main/SelmerModules.lean/15-vanishingCocycles.md#frag-f82edd93)</sub>
+<sub>`frag:d2944af7` · L141–148 · uses [`PadicIntegerRing`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-0e44eed7), [`cycloGalGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaAbove`](../../../ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`placesDividing`](../../../GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`vanishingCocycles`](../../../GaloisRep/Main/SelmerModules.lean/15-vanishingCocycles.md#frag-f82edd93)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

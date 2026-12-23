@@ -37,6 +37,8 @@ content_hash: 9a734e2c3c41
 
 **Depends on:**
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`branchExponent`](32-branchExponent.md#frag-8fb74b0f)
 - [`firstRowExcess`, `paramX`](07-firstRowExcess-and-1-more.md#frag-a33dc8ec)
 - [`halfGap`, `n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -64,7 +66,7 @@ TODO(agent): one line saying what this block is.
 weight `μ`, equals `a_τ - m Δ / 2`. -/
 lemma branchExponent_eq (τ : D.Φ) : D.branchExponent τ = D.firstRowExcess τ - D.m * D.halfGap := by
 ```
-<sub>`frag:ad2c7f58` · L687–689 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`branchExponent`](32-branchExponent.md#frag-8fb74b0f), [`firstRowExcess`](07-firstRowExcess-and-1-more.md#frag-a33dc8ec), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25)</sub>
+<sub>`frag:ad2c7f58` · L687–689 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`branchExponent`](32-branchExponent.md#frag-8fb74b0f), [`firstRowExcess`](07-firstRowExcess-and-1-more.md#frag-a33dc8ec), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +94,7 @@ TODO(agent): one line saying what this block is.
     at h_params
   linarith
 ```
-<sub>`frag:98a70f5c` · L691–698 · uses [`branchExponent`](32-branchExponent.md#frag-8fb74b0f), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`paramX`](07-firstRowExcess-and-1-more.md#frag-32220c03), [`sortedParamY`](22-sortedParamY.md#frag-798b2bb7), [`two_mul_weightX`](10-two_mul_weightX.md#frag-4018f585), [`two_mul_weightY`](27-twiceBlockEntry_n_sub_one-and-4-more.md#frag-408fba74), [`sum_twiceBlockEntry`](05-sum_twiceBlockEntry.md#frag-fc4f094c), [`sum_paramX`](33-sum_paramX.md#frag-2528ff0f) +1 more</sub>
+<sub>`frag:98a70f5c` · L691–698 · uses [`branchExponent`](32-branchExponent.md#frag-8fb74b0f), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`paramX`](07-firstRowExcess-and-1-more.md#frag-32220c03), [`sortedParamY`](22-sortedParamY.md#frag-798b2bb7), [`two_mul_weightX`](10-two_mul_weightX.md#frag-4018f585), [`two_mul_weightY`](27-twiceBlockEntry_n_sub_one-and-4-more.md#frag-408fba74) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

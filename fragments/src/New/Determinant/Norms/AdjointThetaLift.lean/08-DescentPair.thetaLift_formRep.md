@@ -37,6 +37,7 @@ content_hash: f5f29c483f3d
 
 **Depends on:**
 - [`FitsParams`](../../../UpperBound/Objects/AuxiliaryPair.lean/38-FitsParams.md#frag-021606db) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdLevel.reduceFamily`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
@@ -54,7 +55,8 @@ content_hash: f5f29c483f3d
 - [`toAlgForm_formRep`](../../../../Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/13-toAlgForm_formRep.md#frag-1dc1f5e7) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
 - [`DescentPair.FitsParams.isArrow_fockDatum`](05-DescentPair.FitsParams.isArrow_fockDatum-and-1-more.md#frag-e8a506f1)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`singleLift_principalRep`](50-singleLift_principalRep.md#frag-1b25c1b6)
 <!-- /frag:links -->
 
 <a id="frag-a1e5f6cb"></a>
@@ -76,7 +78,7 @@ lemma DescentPair.thetaLift_formRep [Nonempty r] {l : NumberField.InfinitePlace 
     O.thetaLift hfit (O.W.formRep (typeKernel l O.signs) k y) =
       O.formAction s (O.thetaLift hfit y) := by
 ```
-<sub>`frag:a1e5f6cb` · L204–212 · uses [`FitsParams`](../../../UpperBound/Objects/AuxiliaryPair.lean/38-FitsParams.md#frag-021606db), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`stdLevel.reduceFamily`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`DescentPair.thetaLift`](06-DescentPair.thetaLift.md#frag-f3106f31), [`formAction`](../../../UpperBound/Objects/AuxiliaryPair.lean/18-formAction-and-1-more.md#frag-ce760b0b)</sub>
+<sub>`frag:a1e5f6cb` · L204–212 · uses [`FitsParams`](../../../UpperBound/Objects/AuxiliaryPair.lean/38-FitsParams.md#frag-021606db), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`stdLevel.reduceFamily`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`DescentPair.thetaLift`](06-DescentPair.thetaLift.md#frag-f3106f31), [`formAction`](../../../UpperBound/Objects/AuxiliaryPair.lean/18-formAction-and-1-more.md#frag-ce760b0b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +111,7 @@ TODO(agent): one line saying what this block is.
   rw [coe_formAction, coe_thetaLift, coe_thetaLift, ← toAlgForm_formRep,
     hfit.isArrow_fockDatum.formRep_formLift_of_eq_smul h_datum, map_smul, smul_inv_smul₀ hc]
 ```
-<sub>`frag:fc71a5ed` · L214–226 · uses [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`liftResidue`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/39-liftResidue.md#frag-5c7cc126), [`firstBlockHom`](../../../UpperBound/Objects/AuxiliaryPair.lean/03-firstBlockHom.md#frag-d7a131f9), [`pairThetaKernel`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-d5863ff0), [`fockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-79b41f32), [`highestVector`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-32a53e4a), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`paramV`](../../../UpperBound/Objects/AuxiliaryPair.lean/36-paramV.md#frag-01c13f1b) +5 more</sub>
+<sub>`frag:fc71a5ed` · L214–226 · uses [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`liftResidue`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/39-liftResidue.md#frag-5c7cc126), [`firstBlockHom`](../../../UpperBound/Objects/AuxiliaryPair.lean/03-firstBlockHom.md#frag-d7a131f9), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`pairThetaKernel`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-d5863ff0), [`fockDatum`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-79b41f32), [`highestVector`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-32a53e4a), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,9 +39,9 @@ content_hash: 5c730469e404
 - [`IsLabel`](../TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`labelChar`](../TauFunctions.lean/07-labelChar.md#frag-98ba994b) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`charName`](../TauFunctions.lean/15-charName.md#frag-94f85ae1) · `src/Lib/LocalGL/Green/TauFunctions.lean`
+- [`Hall.evalGL`, `SimClass.charpoly`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`thetaChar`](../TauFunctions.lean/04-thetaChar-and-1-more.md#frag-b9f4b48f) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`SimClass`, `simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-e4ad9800) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
-- [`SimClass.charpoly`, `Hall.evalGL`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-b4cc582f) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`thetaChar_charName`, `labelChar_eq_greenTau`](../TauFunctions.lean/16-charName_symm_apply-and-3-more.md#frag-a25cc3de) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`charpoly_simClassOf`, `Hall.ext`](../HallAlgebra.lean/08-simClassOf_eq_of_equiv-and-5-more.md#frag-54b6ed9e) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`StableSubspace`, `StableSubspace.endOnSub`, `StableSubspace.endOnQuot`](../HallAlgebra.lean/04-StableSubspace-and-3-more.md#frag-3000f6fc) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
@@ -82,7 +82,7 @@ lemma evalGL_labelChar_mul_det [Algebra k K]
     (labelChar T c).evalGL g * χ g.val.det =
       (labelChar T (c.scaleRoots (charName T χ))).evalGL g := by
 ```
-<sub>`frag:6db97a78` · L643–652 · uses [`IsLabel`](../TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3), [`labelChar`](../TauFunctions.lean/07-labelChar.md#frag-98ba994b), [`charName`](../TauFunctions.lean/15-charName.md#frag-94f85ae1)</sub>
+<sub>`frag:6db97a78` · L643–652 · uses [`IsLabel`](../TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3), [`labelChar`](../TauFunctions.lean/07-labelChar.md#frag-98ba994b), [`charName`](../TauFunctions.lean/15-charName.md#frag-94f85ae1), [`Hall.evalGL`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

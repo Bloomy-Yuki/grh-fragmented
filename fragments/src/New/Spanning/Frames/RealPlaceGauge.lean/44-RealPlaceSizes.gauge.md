@@ -38,6 +38,8 @@ content_hash: 2cab9f366240
 **Depends on:**
 - [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
 - [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d)
+- [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`RealPlaceSizes.four_le`](30-RealPlaceSizes.four_le.md#frag-3d611a25)
 - [`IsHermitianInvolution`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/14-IsHermitianInvolution-and-2-more.md#frag-1992e3b3) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 - [`IsHermitianInvolution.mem_unitary`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/18-IsHermitianInvolution.isUnit-and-2-more.md#frag-f252399d) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
@@ -153,7 +155,7 @@ def RealPlaceSizes.gauge (hρ : ρ ≤ L := by rfl) : Gauge hF.complexData := by
     ring_nf
     bound
 ```
-<sub>`frag:05586070` · L1158–1239 · uses [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d), [`RealPlaceSizes.four_le`](30-RealPlaceSizes.four_le.md#frag-3d611a25), [`IsHermitianInvolution`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/14-IsHermitianInvolution-and-2-more.md#frag-1992e3b3), [`IsHermitianInvolution.mem_unitary`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/18-IsHermitianInvolution.isUnit-and-2-more.md#frag-f252399d), [`HasMatrixSize`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-3c0c0ae6), [`norm_apply_le_l2_opNorm`](../../../../Lib/General/Analysis/GaussianIntegral.lean/02-l2_opNorm_single-and-2-more.md#frag-5e01aac4), [`RealPlaceSizes.smul_mem_closePairs`](43-RealPlaceSizes.smul_mem_closePairs.md#frag-d35a69a9) +7 more</sub>
+<sub>`frag:05586070` · L1158–1239 · uses [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d), [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`RealPlaceSizes.four_le`](30-RealPlaceSizes.four_le.md#frag-3d611a25), [`IsHermitianInvolution`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/14-IsHermitianInvolution-and-2-more.md#frag-1992e3b3), [`IsHermitianInvolution.mem_unitary`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/18-IsHermitianInvolution.isUnit-and-2-more.md#frag-f252399d), [`HasMatrixSize`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-3c0c0ae6) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

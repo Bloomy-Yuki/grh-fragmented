@@ -37,6 +37,8 @@ content_hash: 83a1b71b51f3
 
 **Depends on:**
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-3469fc96) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`longRow`, `lowColumns`, `lowBoxes`](02-lowColumns-and-3-more.md#frag-233ba259)
 - [`partner`](../../../Derivatives/FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
@@ -69,7 +71,7 @@ noncomputable def partnerTerm (p j : ℕ) (ev : Finset D.Φ) (τ : D.Φ) (e : �
         p ^ e
   else 0
 ```
-<sub>`frag:ff2dc145` · L74–84 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-3469fc96), [`longRow`](02-lowColumns-and-3-more.md#frag-233ba259), [`partner`](../../../Derivatives/FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d), [`lowColumns`](02-lowColumns-and-3-more.md#frag-0d0f4c48), [`lowBoxes`](02-lowColumns-and-3-more.md#frag-542ee1f4)</sub>
+<sub>`frag:ff2dc145` · L74–84 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-3469fc96), [`longRow`](02-lowColumns-and-3-more.md#frag-233ba259), [`partner`](../../../Derivatives/FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d), [`lowColumns`](02-lowColumns-and-3-more.md#frag-0d0f4c48), [`lowBoxes`](02-lowColumns-and-3-more.md#frag-542ee1f4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,10 @@ content_hash: fbfa55e35c22
 
 **Depends on:**
 - [`FormEnd`](10-FormEnd-and-1-more.md#frag-192f466a)
+- [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca)
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
+- [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Eigensystem`, `formsOfLevel`](07-repOff-and-2-more.md#frag-b6bbb0a4)
 - [`Isotypic`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`formsOfLevel_le_of_eigensystem`](19-formsOfLevel_le_of_eigensystem.md#frag-763f6316)
@@ -63,7 +67,7 @@ lemma formEnd_ext {a b : D.FormEnd L}
       ∀ (x : D.Eigensystem L) (y : D.formsOfLevel L), ↑y ∈ (x : Isotypic V κ).val → a y = b y) :
     a = b := by
 ```
-<sub>`frag:38d6e2bb` · L448–453 · uses [`FormEnd`](10-FormEnd-and-1-more.md#frag-192f466a), [`Eigensystem`](07-repOff-and-2-more.md#frag-b6bbb0a4), [`formsOfLevel`](07-repOff-and-2-more.md#frag-a63a3713), [`Isotypic`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080)</sub>
+<sub>`frag:38d6e2bb` · L448–453 · uses [`FormEnd`](10-FormEnd-and-1-more.md#frag-192f466a), [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Eigensystem`](07-repOff-and-2-more.md#frag-b6bbb0a4), [`formsOfLevel`](07-repOff-and-2-more.md#frag-a63a3713), [`Isotypic`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +95,7 @@ TODO(agent): one line saying what this block is.
   obtain rfl : z = y := Subtype.ext hz_y
   exact hz
 ```
-<sub>`frag:9598d4d2` · L455–462 · uses [`formsOfLevel`](07-repOff-and-2-more.md#frag-a63a3713), [`formsOfLevel_le_of_eigensystem`](19-formsOfLevel_le_of_eigensystem.md#frag-763f6316)</sub>
+<sub>`frag:9598d4d2` · L455–462 · uses [`formsOfLevel`](07-repOff-and-2-more.md#frag-a63a3713), [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`formsOfLevel_le_of_eigensystem`](19-formsOfLevel_le_of_eigensystem.md#frag-763f6316)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

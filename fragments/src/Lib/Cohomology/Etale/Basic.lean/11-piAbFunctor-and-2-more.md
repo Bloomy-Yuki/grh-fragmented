@@ -113,7 +113,7 @@ factor F_i. -/
 def piAbFunctor.π (i : ι) : piAbFunctor F ⟶ F i where
   app _ := ofHom (Pi.evalAddMonoidHom _ i)
 ```
-<sub>`frag:87f5f367` · L366–369 · uses [`piAbFunctor`](#frag-b71b08da)</sub>
+<sub>`frag:87f5f367` · L366–369 · uses [`piAbFunctor`](#frag-b71b08da), [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

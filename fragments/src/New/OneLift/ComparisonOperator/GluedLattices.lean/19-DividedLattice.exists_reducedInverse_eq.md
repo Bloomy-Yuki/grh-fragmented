@@ -39,6 +39,7 @@ content_hash: 1261ccc529a7
 **Depends on:**
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`_root_.New.DescentPair.genIntAdele`, `_root_.New.DescentPair.genIdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-0146f2fd)
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`DividedLattice`](16-DividedLattice.md#frag-3ebcc43a)
 - [`DividedLattice.reducedInverse`](17-DividedLattice.reducedInverse-and-1-more.md#frag-85d55352)
 - [`Gf.ext`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -78,7 +79,7 @@ lemma DividedLattice.exists_reducedInverse_eq (C G : Matrix n n (Ô E))
     (hCG : C * G = O.genIntAdele • 1) :
     ∃ L : DividedLattice O, L.reducedInverse = G.map O.chosenModulusSq.reduction := by
 ```
-<sub>`frag:57f1701d` · L404–409 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`_root_.New.DescentPair.genIntAdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-0146f2fd), [`DividedLattice`](16-DividedLattice.md#frag-3ebcc43a), [`DividedLattice.reducedInverse`](17-DividedLattice.reducedInverse-and-1-more.md#frag-85d55352)</sub>
+<sub>`frag:57f1701d` · L404–409 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`_root_.New.DescentPair.genIntAdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-0146f2fd), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`DividedLattice`](16-DividedLattice.md#frag-3ebcc43a), [`DividedLattice.reducedInverse`](17-DividedLattice.reducedInverse-and-1-more.md#frag-85d55352)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -134,7 +135,7 @@ TODO(agent): one line saying what this block is.
   rw [h_entry]
   split_ifs <;> simp [h_star, e, hw, -finAdele_star_apply]
 ```
-<sub>`frag:0144ab0c` · L411–446 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`_root_.New.DescentPair.genIdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-d2d25b2f), [`Gf.ext`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`cutGL`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/08-cutGL.md#frag-ed70c3ae), [`idem_mul_self`](../../../../Lib/Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`idem_mul_star`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/19-idem_mul_star-and-1-more.md#frag-bd63f8c7) +11 more</sub>
+<sub>`frag:0144ab0c` · L411–446 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`_root_.New.DescentPair.genIdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-d2d25b2f), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`Gf.ext`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`cutGL`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/08-cutGL.md#frag-ed70c3ae), [`idem_mul_self`](../../../../Lib/Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

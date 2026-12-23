@@ -38,6 +38,8 @@ content_hash: 6f7adee8ea9c
 
 **Depends on:**
 - [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ChoiceIndex`](../ComparisonOperator/ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`SecondFactorClasses`, `SecondFactorIndex`](../ComparisonOperator/ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-ac4debb0) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`TightFrameIndex`](13-TightFrameIndex.md#frag-13201763)
@@ -53,6 +55,7 @@ content_hash: 6f7adee8ea9c
 - [`untwistedDescentPair`](../ComparisonOperator/ExchangeData.lean/09-PadIndex-and-9-more.md#frag-4e1ec647) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`card_columnFilling_colsMinus_le`](../ComparisonOperator/GluingMaps.lean/37-card_columnFilling_colsMinus_le.md#frag-bd642c2a) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`hookNumberMinus_le`](../ComparisonOperator/GluingMaps.lean/36-hookNumberMinus_le.md#frag-62e055e5) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`denominatorExponent`](../ComparisonOperator/GluedForms.lean/11-denominatorExponent.md#frag-17a2e486) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 
 **Used by:**
 - [`normSqAt_comparisonOp_le`](19-normSqAt_comparisonOp_le.md#frag-38a272d8)
@@ -80,7 +83,7 @@ lemma card_prod_mul_card_tightFrameIndex_mul_sq_le (j : D.LiftIndex) :
         (Fintype.card (TightFrameIndex j) * (D.chosenGroupOrder * hookNumberMinus j ^ 2) : ℝ) ^ 2 ≤
       exp (2 * (D.f * D.m * D.b * D.logB ^ 2)) := by
 ```
-<sub>`frag:b7f6e690` · L464–475 · uses [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`ChoiceIndex`](../ComparisonOperator/ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`SecondFactorClasses`](../ComparisonOperator/ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-ac4debb0), [`TightFrameIndex`](13-TightFrameIndex.md#frag-13201763), [`chosenGroupOrder`](../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b), [`hookNumberMinus`](../ComparisonOperator/GluingMaps.lean/02-hookNumberMinus-and-5-more.md#frag-3d6f8067), [`f`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`b`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049)</sub>
+<sub>`frag:b7f6e690` · L464–475 · uses [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ChoiceIndex`](../ComparisonOperator/ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`SecondFactorClasses`](../ComparisonOperator/ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-ac4debb0), [`TightFrameIndex`](13-TightFrameIndex.md#frag-13201763), [`chosenGroupOrder`](../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b), [`hookNumberMinus`](../ComparisonOperator/GluingMaps.lean/02-hookNumberMinus-and-5-more.md#frag-3d6f8067) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +134,7 @@ TODO(agent): one line saying what this block is.
       ring_nf
     _ ≤ exp (2 * A) := exp_le_exp.2 (by linarith)
 ```
-<sub>`frag:f22f8516` · L477–507 · uses [`f`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`b`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`ChoiceIndex`](../ComparisonOperator/ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`SecondFactorClasses`](../ComparisonOperator/ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-ac4debb0), [`chosenGroupOrder`](../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b), [`hookNumberMinus`](../ComparisonOperator/GluingMaps.lean/02-hookNumberMinus-and-5-more.md#frag-3d6f8067), [`hookNumber_pos`](../../../Lib/GLn/SchurModule/WeylKernel.lean/02-hookNumber_pos.md#frag-70c316bd), [`M`](../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) +9 more</sub>
+<sub>`frag:f22f8516` · L477–507 · uses [`f`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`b`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`ChoiceIndex`](../ComparisonOperator/ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`SecondFactorClasses`](../ComparisonOperator/ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-ac4debb0), [`chosenGroupOrder`](../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b), [`hookNumberMinus`](../ComparisonOperator/GluingMaps.lean/02-hookNumberMinus-and-5-more.md#frag-3d6f8067) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

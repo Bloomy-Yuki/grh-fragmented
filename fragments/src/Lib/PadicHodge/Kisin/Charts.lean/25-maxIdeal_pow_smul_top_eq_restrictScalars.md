@@ -38,6 +38,7 @@ content_hash: 169631d15630
 
 **Depends on:**
 - [`maxIdeal`, `S`, `z`](11-FixesLambda-and-4-more.md#frag-150cb204)
+- [`Chart`](05-Chart.md#frag-d6ef49e9)
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
@@ -62,7 +63,7 @@ private lemma maxIdeal_pow_smul_top_eq_restrictScalars (m : ℕ) :
   rw [Ideal.smul_top_eq_map, Ideal.map_pow, map_span, image_pair]
   simp [z]
 ```
-<sub>`frag:082317c3` · L439–445 · uses [`maxIdeal`](11-FixesLambda-and-4-more.md#frag-150cb204), [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a)</sub>
+<sub>`frag:082317c3` · L439–445 · uses [`maxIdeal`](11-FixesLambda-and-4-more.md#frag-150cb204), [`Chart`](05-Chart.md#frag-d6ef49e9), [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

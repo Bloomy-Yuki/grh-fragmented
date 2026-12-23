@@ -50,6 +50,7 @@ content_hash: 02cd9a70c60f
 - [`det_mul_dotProduct_mulVec_eq_extendedTensor`](../../Branching/NormBound.lean/26-det_mul_dotProduct_mulVec_eq_extendedTensor.md#frag-bcb6ae98) · `src/Lib/GLn/Branching/NormBound.lean`
 - [`GL.exists_int_duality_matrix`](../../Dual.lean/13-GL.exists_int_duality_matrix.md#frag-f68bde57) · `src/Lib/GLn/Dual.lean`
 - [`GL.ext_schur_weylEval`](32-GL.ext_schur_weylEval.md#frag-7c71a3e1)
+- [`weylNormSq_det_smul_weylRep_mulVec_weylEval_le`](../../../../New/UpperBound/Size/ShortColumns.lean/10-weylNormSq_det_smul_weylRep_mulVec_weylEval_le.md#frag-9c41d8de) · `src/New/UpperBound/Size/ShortColumns.lean`
 <!-- /frag:links -->
 
 <a id="frag-3a20334c"></a>

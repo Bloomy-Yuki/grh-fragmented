@@ -38,8 +38,11 @@ content_hash: 784cea8b01a6
 **Depends on:**
 - [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`CriticalPair.IsMainPair`](../../../Determinant/Twist/FitTwists.lean/04-CriticalPair.IsMainPair.md#frag-fbcc8af4) · `src/New/Determinant/Twist/FitTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsLiftSetting`](../SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`lValueData`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`HasLiftRank`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-ea839c44) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`RankOneIndex`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-8dab1ef6) · `src/New/Determinant/Twist/FitTwists.lean`
 - [`chiMLocal`](../../../Derivatives/Field/ChosenPlaces.lean/09-chiMLocal.md#frag-04eedf07) · `src/New/Derivatives/Field/ChosenPlaces.lean`
@@ -79,7 +82,7 @@ theorem isLiftSetting_mainPair (hp : p.IsMainPair j) :
     IsLiftSetting (p.lValueData hp.hasLiftRank ϑ).descentPair
       (fun _ : (p.lValueData hp.hasLiftRank ϑ).descentPair.ChosenIndex ↦ X - 1) ϑ := by
 ```
-<sub>`frag:651f1451` · L122–132 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`CriticalPair.IsMainPair`](../../../Determinant/Twist/FitTwists.lean/04-CriticalPair.IsMainPair.md#frag-fbcc8af4), [`IsLiftSetting`](../SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e), [`lValueData`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82)</sub>
+<sub>`frag:651f1451` · L122–132 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`CriticalPair.IsMainPair`](../../../Determinant/Twist/FitTwists.lean/04-CriticalPair.IsMainPair.md#frag-fbcc8af4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsLiftSetting`](../SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e), [`lValueData`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +120,7 @@ TODO(agent): one line saying what this block is.
   simp [MulEquiv.map_eq_one_iff, scaledTypePoly, ← C_1, -map_one, isChosen_chosenPlace, h_ram,
     sub_eq_zero]
 ```
-<sub>`frag:db15e8d6` · L134–151 · uses [`HasLiftRank`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-ea839c44), [`RankOneIndex`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-8dab1ef6), [`chiMLocal`](../../../Derivatives/Field/ChosenPlaces.lean/09-chiMLocal.md#frag-04eedf07), [`IsLabel`](../../../../Lib/LocalGL/Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3), [`chosenEquiv`](../../../UpperBound/Objects/LiftChains.lean/18-chosenEquiv.md#frag-b775d08c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13) +3 more</sub>
+<sub>`frag:db15e8d6` · L134–151 · uses [`HasLiftRank`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-ea839c44), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`RankOneIndex`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-8dab1ef6), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`chiMLocal`](../../../Derivatives/Field/ChosenPlaces.lean/09-chiMLocal.md#frag-04eedf07), [`IsLabel`](../../../../Lib/LocalGL/Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

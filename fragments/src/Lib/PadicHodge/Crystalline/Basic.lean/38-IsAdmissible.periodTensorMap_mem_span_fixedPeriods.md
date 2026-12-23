@@ -44,6 +44,7 @@ content_hash: 0b370a4bcadd
 
 **Used by:**
 - [`isAdmissible_extensionRep`](../../BlochKato.lean/08-isAdmissible_extensionRep.md#frag-efce7cb9) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`IsEigenQuotient.isCrystalline`](../../../Shimura/Eigenspace.lean/04-IsEigenQuotient.isCrystalline.md#frag-c957bd02) · `src/Lib/Shimura/Eigenspace.lean`
 <!-- /frag:links -->
 
 <a id="frag-086e3a42"></a>

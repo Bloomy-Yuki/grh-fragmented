@@ -37,6 +37,7 @@ content_hash: b20109dc4238
 
 **Depends on:**
 - [`IsAutomorphic`](04-IsAutomorphic.md#frag-3f6b5d41)
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 
@@ -56,7 +57,7 @@ TODO(agent): one line saying what this block is.
 lemma IsAutomorphic.comp_mul_right (hF : V.IsAutomorphic F) (a : G E s) :
     V.IsAutomorphic fun g : G E s ↦ F (g * a) := by
 ```
-<sub>`frag:8c0c2e87` · L165–167 · uses [`IsAutomorphic`](04-IsAutomorphic.md#frag-3f6b5d41), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba)</sub>
+<sub>`frag:8c0c2e87` · L165–167 · uses [`IsAutomorphic`](04-IsAutomorphic.md#frag-3f6b5d41), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -85,7 +86,7 @@ TODO(agent): one line saying what this block is.
     F (g * (1, k) * a) = F (g * a * (1, a.2⁻¹ * k * a.2)) := by simp [Prod.mul_def, mul_assoc]
     _ = F (g * a) := hK _ h_conj _
 ```
-<sub>`frag:65fed28a` · L169–177 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006)</sub>
+<sub>`frag:65fed28a` · L169–177 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

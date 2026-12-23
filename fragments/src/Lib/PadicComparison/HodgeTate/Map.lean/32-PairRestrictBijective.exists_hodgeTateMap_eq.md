@@ -50,8 +50,11 @@ content_hash: 2e0eb05aeabf
 - [`toHodgeTest`](04-testMap-and-6-more.md#frag-551ddaa1)
 - [`toSqZero`](09-toSqZero-and-4-more.md#frag-55a14bf8)
 - [`TotalH.comp_of`](../../../Cohomology/Hodge/CupProduct.lean/12-TotalH.comp_of.md#frag-3a0fa2cc) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`Comparison.pull`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7) · `src/Lib/Cohomology/Etale/Basic.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`projSpace.exists_relative_point_class`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/12-projSpace.exists_relative_point_class.md#frag-cd13892d) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.exists_hasHodgeTateWeight`](../PeriodMap.lean/06-New.Variety.exists_hasHodgeTateWeight.md#frag-f01d5b29) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-76a44552"></a>
@@ -77,7 +80,7 @@ lemma PairRestrictBijective.exists_hodgeTateMap_eq {N : CommAlg k ⥤ AddCommGrp
     (((Comparison.restrict toHodgeTest _).pull (Functor.whiskerRight toSqZero N) q x).comp y rfl)
   exact ⟨ξ, by simp [hodgeTateMap, restrictToPairs, comp_of, hy, hξ]⟩
 ```
-<sub>`frag:76a44552` · L761–773 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`PairRestrictBijective`](29-PairRestrictBijective.md#frag-27288c78), [`HodgeH`](../../../Cohomology/Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`genericOver`](../GenericFibre.lean/25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6), [`genericCoeff`](../GenericFibre.lean/23-genericCoeff.md#frag-abf4cf87), [`hodgeTateMap`](16-hodgeTateMap.md#frag-6a86489d), [`restrictToPairs`](18-restrictToPairs.md#frag-951ec312) +5 more</sub>
+<sub>`frag:76a44552` · L761–773 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`PairRestrictBijective`](29-PairRestrictBijective.md#frag-27288c78), [`HodgeH`](../../../Cohomology/Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`genericOver`](../GenericFibre.lean/25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6), [`genericCoeff`](../GenericFibre.lean/23-genericCoeff.md#frag-abf4cf87), [`hodgeTateMap`](16-hodgeTateMap.md#frag-6a86489d), [`restrictToPairs`](18-restrictToPairs.md#frag-951ec312) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

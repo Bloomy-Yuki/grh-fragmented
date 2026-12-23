@@ -37,6 +37,7 @@ content_hash: 5a5c74281a07
 
 **Depends on:**
 - [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -53,7 +54,7 @@ content_hash: 5a5c74281a07
 /-- The product of the local fields at the nonempty set `𝔠.ramifiedPlaces` is nontrivial. -/
 instance : Nontrivial (LocProd 𝔠.ramifiedPlaces) := Pi.nontrivial_at 𝔠.nonempty.coe_sort.some
 ```
-<sub>`frag:1d43a69a` · L459–460 · uses [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb)</sub>
+<sub>`frag:1d43a69a` · L459–460 · uses [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

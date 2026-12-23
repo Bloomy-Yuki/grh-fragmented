@@ -61,6 +61,7 @@ content_hash: 178cafc5c586
 - [`IsAppellHumbert.theta_eq_zero_iff_mem_lattice`](21-IsAppellHumbert.theta_eq_zero_iff_mem_lattice.md#frag-4c3caac5)
 - [`IsAppellHumbert.deriv_theta_ne_zero`](22-IsAppellHumbert.deriv_theta_ne_zero.md#frag-d99ec991)
 - [`IsAppellHumbert.thetaSpace_two_eq_span_pair`](19-IsAppellHumbert.thetaSpace_two_eq_span_pair.md#frag-e8836747)
+- [`RealComplexForm.thetaSpace`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/06-RealComplexForm.thetaSpace.md#frag-3e28dbfa) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
 - [`norm_squarePair_add_of_mem`](../../Integrality/TorsionValues.lean/19-norm_squarePair_add_of_mem.md#frag-ca6f1d15) · `src/Lib/CM/Integrality/TorsionValues.lean`
@@ -308,7 +309,7 @@ lemma thetaSpace_two_eq_span_sigma :
       span ℂ {L.weierstrassPMulSq L.σ, L.σ ^ 2} :=
   thetaSpace_two_eq_span_pair sigma_mem_thetaSpace sigma_ne_zero sigma_apply_zero
 ```
-<sub>`frag:14834b45` · L567–573 · uses [`sigmaSign`](05-sigmaSign.md#frag-2d086d0c), [`IsAppellHumbert.thetaSpace_two_eq_span_pair`](19-IsAppellHumbert.thetaSpace_two_eq_span_pair.md#frag-e8836747), [`sigma_mem_thetaSpace`](#frag-7c78afee), [`_root_.PeriodPair.sigma_ne_zero`](#frag-b93bc187), [`sigma_apply_zero`](#frag-8fe92645)</sub>
+<sub>`frag:14834b45` · L567–573 · uses [`sigmaSign`](05-sigmaSign.md#frag-2d086d0c), [`IsAppellHumbert.thetaSpace_two_eq_span_pair`](19-IsAppellHumbert.thetaSpace_two_eq_span_pair.md#frag-e8836747), [`sigma_mem_thetaSpace`](#frag-7c78afee), [`_root_.PeriodPair.sigma_ne_zero`](#frag-b93bc187), [`sigma_apply_zero`](#frag-8fe92645), [`RealComplexForm.thetaSpace`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/06-RealComplexForm.thetaSpace.md#frag-3e28dbfa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

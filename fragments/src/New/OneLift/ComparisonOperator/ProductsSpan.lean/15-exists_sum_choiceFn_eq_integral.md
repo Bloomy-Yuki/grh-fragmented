@@ -46,6 +46,9 @@ content_hash: 3b0ac47171db
 - [`G`, `GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`PadIndex`, `carrierChar`, `paddedMinorProd`, `FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-d13fd7c5) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`untwistedModulus`](../ExchangeData.lean/05-carrierCoeff-and-1-more.md#frag-2891c94c) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
@@ -56,11 +59,13 @@ content_hash: 3b0ac47171db
 - [`G.sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`pairedDetProd`](../../../../Lib/GLn/SchurModule/GramMatrix.lean/31-pairedDetProd.md#frag-01b66073) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 - [`RowChoice.rows`, `RowChoice.classRep`, `ChoiceIndex.matrix`, `ChoiceIndex.rowChoice`](../LineCoordinates.lean/13-RowChoice.classRep-and-6-more.md#frag-dee98d41) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 - [`modKernelStdSpace`, `renameRowsCols`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-ad496f2b) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space.quotMeasure`](../../../../Lib/Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`reducedHalfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-9e1a3e5e) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`prod_variableMinor_mem_holomorphicData`](../../../../Lib/SiegelWeil/Reproduction.lean/05-prod_variableMinor_mem_holomorphicData.md#frag-33cd3da1) · `src/Lib/SiegelWeil/Reproduction.lean`
@@ -70,6 +75,7 @@ content_hash: 3b0ac47171db
 - [`hasWeight_upsilonU1_pow`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/06-upsilonU1_hasWeight-and-4-more.md#frag-806fa46b) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`realPairWeil_mem_span_pairedDetProd`](../../../../Lib/SiegelWeil/Reproduction.lean/06-realPairWeil_mem_span_pairedDetProd.md#frag-da59abe8) · `src/Lib/SiegelWeil/Reproduction.lean`
 - [`exists_sum_smul_addChar_trace_eq`](../../../../Lib/General/Analysis/FiniteFourier.lean/09-exists_sum_smul_addChar_trace_eq.md#frag-6dadae86) · `src/Lib/General/Analysis/FiniteFourier.lean`
+- [`isPrimitive_primAddChar`](../../../../Lib/Weil/DualPair/Defs.lean/32-primAddChar_reduction-and-1-more.md#frag-8d2562e2) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`modKernel_sum_right`](../../../../Lib/Weil/DualPair/KernelLaws.lean/15-modKernel_sum_right.md#frag-fd14761c) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`modKernelBilin_apply`](../../../../Lib/Weil/DualPair/KernelLaws.lean/06-modKernelBilin_apply.md#frag-ff2c7a96) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`mul_modKernel_mem_rapidOfLevel`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/11-mul_modKernel_mem_rapidOfLevel.md#frag-5fc926cc) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
@@ -116,7 +122,7 @@ lemma exists_sum_choiceFn_eq_integral {o : D.CarrierIndex → ℤ} (ho : IsPosFi
           (D.untwistedModulus 2) Ψ (paddedMinorProd j) (g₁ * (h, 1)) (G.sum (g, 1)) *
         holMinorsPi (1 ⊕ᵥ -1) (flatKernelWeight D) h := by
 ```
-<sub>`frag:e070dcf1` · L426–451 · uses [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`IsPosFirstOrder`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`carrierForm`](../ExchangeData.lean/04-carrierForm.md#frag-363edba8), [`rapidOfLevel`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-bfc3b732), [`signedSpace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`holMinorsPi`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-686776f2), [`flatKernelWeight`](07-flatKernelWeight.md#frag-0ce9f791) +14 more</sub>
+<sub>`frag:e070dcf1` · L426–451 · uses [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`IsPosFirstOrder`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`carrierForm`](../ExchangeData.lean/04-carrierForm.md#frag-363edba8), [`rapidOfLevel`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-bfc3b732), [`signedSpace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`holMinorsPi`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-686776f2), [`flatKernelWeight`](07-flatKernelWeight.md#frag-0ce9f791) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -216,7 +222,7 @@ TODO(agent): one line saying what this block is.
         (φ * θ₁ g) (g₁ * (h, 1)) * holMinorsPi (1 ⊕ᵥ -1) (flatKernelWeight D) h :=
       (h_repro (φ * θ₁ g) (θ₁_level g)).symm
 ```
-<sub>`frag:800893f4` · L453–532 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`signedSpace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`carrierForm`](../ExchangeData.lean/04-carrierForm.md#frag-363edba8), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`untwistedModulus`](../ExchangeData.lean/05-carrierCoeff-and-1-more.md#frag-2891c94c) +43 more</sub>
+<sub>`frag:800893f4` · L453–532 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`signedSpace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`carrierForm`](../ExchangeData.lean/04-carrierForm.md#frag-363edba8), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`untwistedModulus`](../ExchangeData.lean/05-carrierCoeff-and-1-more.md#frag-2891c94c) +49 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

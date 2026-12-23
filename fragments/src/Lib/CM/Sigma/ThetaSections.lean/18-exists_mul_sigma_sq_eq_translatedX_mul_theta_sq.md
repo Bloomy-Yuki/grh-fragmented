@@ -37,6 +37,7 @@ content_hash: 8f96d6229a14
 **Source:** [`src/Lib/CM/Sigma/ThetaSections.lean` L329–365](../../../../../../src/Lib/CM/Sigma/ThetaSections.lean#L329-L365) · **File overview:** [ThetaSections.lean](README.md)
 
 **Depends on:**
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`Λ`, `translatedX`, `θ`, `twistedTranslate`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 - [`sigmaSign`](../Basic.lean/05-sigmaSign.md#frag-2d086d0c) · `src/Lib/CM/Sigma/Basic.lean`
 - [`thetaSpace_two_eq_span_sigma`](../Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-14834b45) · `src/Lib/CM/Sigma/Basic.lean`
@@ -46,6 +47,8 @@ content_hash: 8f96d6229a14
 - [`_root_.PeriodPair.weierstrassPMulSq_of_notMem`, `_root_.PeriodPair.weierstrassPMulSq_of_mem`](../Basic.lean/14-_root_.PeriodPair.weierstrassPMulSq_of_mem-and-1-more.md#frag-a9d591db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`thetaShift_apply_apply`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/12-differentiable_thetaShift-and-4-more.md#frag-dba9816a) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert.thetaShift_mem_of_mem_dualLattice`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/29-IsAppellHumbert.thetaShift_mem_of_mem_dualLattice.md#frag-24490cad) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`RealComplexForm.thetaSpace`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/06-RealComplexForm.thetaSpace.md#frag-3e28dbfa) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`RealComplexForm.dualLattice`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-adf464c1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
 - [`sigma_sq_eq_translatedX_mul_theta_sq`](21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-c74322c4)
@@ -67,7 +70,7 @@ with `K σ(z)² = x(z) θ(z)²` for all `z ∉ Λ − t`, where `x(z) = ℘(z + 
 lemma exists_mul_sigma_sq_eq_translatedX_mul_theta_sq :
     ∃ K : ℂ, ∀ z : ℂ, z + C.t ∉ C.Λ → K * C.σ z ^ 2 = C.translatedX z * C.θ z ^ 2 := by
 ```
-<sub>`frag:dcd9a773` · L329–334 · uses [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
+<sub>`frag:dcd9a773` · L329–334 · uses [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +120,7 @@ TODO(agent): one line saying what this block is.
     simpa [ha, h_translate hz] using congrFun hab z
   rw [div_mul_eq_mul_div, h_value, mul_div_cancel_left₀ _ (pow_ne_zero 2 hc_ne)]
 ```
-<sub>`frag:da383108` · L336–365 · uses [`twistedTranslate`](../Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`sigmaSign`](../Basic.lean/05-sigmaSign.md#frag-2d086d0c), [`thetaSpace_two_eq_span_sigma`](../Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-14834b45), [`ThetaTori.mem_dualLattice_nsmul`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/16-mem_thetaSpace_iff-and-4-more.md#frag-9faf2eba), [`isAppellHumbert_hermitianForm`](../Basic.lean/07-isAppellHumbert_hermitianForm.md#frag-d4800cc0), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) +5 more</sub>
+<sub>`frag:da383108` · L336–365 · uses [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`twistedTranslate`](../Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`sigmaSign`](../Basic.lean/05-sigmaSign.md#frag-2d086d0c), [`thetaSpace_two_eq_span_sigma`](../Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-14834b45), [`ThetaTori.mem_dualLattice_nsmul`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/16-mem_thetaSpace_iff-and-4-more.md#frag-9faf2eba), [`isAppellHumbert_hermitianForm`](../Basic.lean/07-isAppellHumbert_hermitianForm.md#frag-d4800cc0), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

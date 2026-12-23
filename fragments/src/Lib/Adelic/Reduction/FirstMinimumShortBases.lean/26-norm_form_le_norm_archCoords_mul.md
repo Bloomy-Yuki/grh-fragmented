@@ -37,6 +37,7 @@ content_hash: 64a4a9dc5a5d
 **Source:** [`src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean` L595–601](../../../../../../src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean#L595-L601) · **File overview:** [FirstMinimumShortBases.lean](README.md)
 
 **Depends on:**
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d)
 - [`norm_form_le`](25-norm_form_le.md#frag-594e316a)
 - [`norm_coordsAt_le`](24-norm_coordsAt_le.md#frag-f5b1b693)
@@ -62,7 +63,7 @@ lemma norm_form_le_norm_archCoords_mul (w : NumberField.InfinitePlace E) (a b : 
     ‖Φ w (star a ⬝ᵥ V.J *ᵥ b)‖ ≤ ‖V.archCoords a‖ * ‖V.archCoords b‖ := by
   grw [V.norm_form_le w a b, V.norm_coordsAt_le w a, V.norm_coordsAt_le w b]
 ```
-<sub>`frag:af841af2` · L595–601 · uses [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d), [`norm_form_le`](25-norm_form_le.md#frag-594e316a), [`norm_coordsAt_le`](24-norm_coordsAt_le.md#frag-f5b1b693)</sub>
+<sub>`frag:af841af2` · L595–601 · uses [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d), [`norm_form_le`](25-norm_form_le.md#frag-594e316a), [`norm_coordsAt_le`](24-norm_coordsAt_le.md#frag-f5b1b693)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

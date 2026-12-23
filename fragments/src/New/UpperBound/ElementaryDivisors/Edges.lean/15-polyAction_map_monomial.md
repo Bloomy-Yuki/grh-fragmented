@@ -38,7 +38,8 @@ content_hash: e413b3544c9f
 
 **Depends on:**
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
-- [`map`, `letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`map`, `letterRep`, `polyAction`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`exponentOf`, `polyOfCoeffs`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`polyAction_polyOfCoeffs`](../TwistingData.lean/16-polyAction_polyOfCoeffs.md#frag-a8c6971c) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`letterRep_map`](../TwistingData.lean/17-letterRep_map-and-3-more.md#frag-8ebe016c) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
@@ -72,7 +73,7 @@ lemma polyAction_map_monomial {K : Type} [CommRing K] [Algebra O K] (g : GL (Fin
   rw [h_single, polyAction_polyOfCoeffs, letterRep_map]
   simp [polyOfCoeffs, Algebra.smul_def, mul_comm]
 ```
-<sub>`frag:15b7bc91` · L253–266 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`map`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`polyOfCoeffs`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-9b3d2a8e), [`polyAction_polyOfCoeffs`](../TwistingData.lean/16-polyAction_polyOfCoeffs.md#frag-a8c6971c), [`letterRep_map`](../TwistingData.lean/17-letterRep_map-and-3-more.md#frag-8ebe016c)</sub>
+<sub>`frag:15b7bc91` · L253–266 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`map`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`polyOfCoeffs`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-9b3d2a8e), [`polyAction_polyOfCoeffs`](../TwistingData.lean/16-polyAction_polyOfCoeffs.md#frag-a8c6971c), [`letterRep_map`](../TwistingData.lean/17-letterRep_map-and-3-more.md#frag-8ebe016c) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

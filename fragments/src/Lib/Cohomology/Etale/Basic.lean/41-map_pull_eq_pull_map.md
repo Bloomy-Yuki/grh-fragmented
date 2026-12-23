@@ -37,8 +37,9 @@ content_hash: 78533135ef59
 **Source:** [`src/Lib/Cohomology/Etale/Basic.lean` L960–969](../../../../../../src/Lib/Cohomology/Etale/Basic.lean#L960-L969) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
+- [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)
+- [`Comparison`, `Comparison.pull`](04-CoeffAction-and-9-more.md#frag-098c4add)
 - [`H`, `H.map`, `H.push`](03-H-and-9-more.md#frag-9f2eca1b)
-- [`Comparison.pull`](04-CoeffAction-and-9-more.md#frag-afb04ac7)
 
 **Used by:**
 - [`bijectiveUpTo_of_cech_pred`](../BijectiveComparisons.lean/40-bijectiveUpTo_of_cech_pred.md#frag-813bee78) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
@@ -47,6 +48,7 @@ content_hash: 78533135ef59
 - [`bijectiveUpTo_congr`](../BijectiveComparisons.lean/48-bijectiveUpTo_congr.md#frag-f89e58c4) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`smul_grothendieckSymbol_eq_fractionClass`](../../Hodge/GrothendieckSymbol.lean/18-smul_grothendieckSymbol_eq_fractionClass.md#frag-5322a0ce) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`HodgeH.baseChange_map`](../../Hodge/Site.lean/24-HodgeH.baseChange_map.md#frag-82ae20dd) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`IdealFamily.isDetectedAtPoints_of_proper`](../../ProperBaseChange/Theorem.lean/32-IdealFamily.isDetectedAtPoints_of_proper.md#frag-bf682a54) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`Theory.onElements`](../../TorsionTheories.lean/34-Theory.onElements.md#frag-e8a6de4e) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`map_J_tensorAction_eq_pull`](../../../PadicComparison/CrystallineFrobenius.lean/16-map_J_tensorAction_eq_pull.md#frag-d7f2a486) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`exists_period_map`](../../../PadicComparison/HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
@@ -74,7 +76,7 @@ lemma map_pull_eq_pull_map {a' : M' ⟶ N'} {a : N' ⟶ c.functor ⋙ N} {α : M
   -- both sides precompose the restricted and pushed class with one side of the square
   simp [H.map, pull, H.push, mapExtAddHom, mapExactFunctor_comp, mapExactFunctor_mk₀, h_comm]
 ```
-<sub>`frag:9fdbbfc1` · L960–969 · uses [`H`](03-H-and-9-more.md#frag-9f2eca1b), [`H.map`](03-H-and-9-more.md#frag-e6fcd0ac), [`Comparison.pull`](04-CoeffAction-and-9-more.md#frag-afb04ac7), [`H.push`](03-H-and-9-more.md#frag-ff6e04ec)</sub>
+<sub>`frag:9fdbbfc1` · L960–969 · uses [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`Comparison`](04-CoeffAction-and-9-more.md#frag-098c4add), [`H`](03-H-and-9-more.md#frag-9f2eca1b), [`H.map`](03-H-and-9-more.md#frag-e6fcd0ac), [`Comparison.pull`](04-CoeffAction-and-9-more.md#frag-afb04ac7), [`H.push`](03-H-and-9-more.md#frag-ff6e04ec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

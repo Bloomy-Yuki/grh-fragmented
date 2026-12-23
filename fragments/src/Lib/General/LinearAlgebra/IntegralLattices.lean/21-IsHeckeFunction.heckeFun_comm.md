@@ -46,7 +46,9 @@ content_hash: 9a9faa61835d
 - [`invTransposeGL_mem_intGL`](16-transposeGL_mem_intGL_iff-and-2-more.md#frag-432b0a2e)
 - [`IsHeckeFunction.apply_invTransposeGL_inv`](19-IsHeckeFunction.apply_invTransposeGL_inv.md#frag-a5f319a8)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsIwahoriEigen.exists_hasHeckePolyAt`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/05-IsIwahoriEigen.exists_hasHeckePolyAt.md#frag-c1fb0bae) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`heckeSplit_comm`](../../../Weil/Unramified/SplitHecke.lean/15-heckeSplit_comm.md#frag-afdcf7fd) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 <!-- /frag:links -->
 
 <a id="frag-b07424a4"></a>

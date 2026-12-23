@@ -38,6 +38,7 @@ content_hash: 5a7ecb8a43c6
 **Depends on:**
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`finTateIntegrand`](12-finTateIntegrand.md#frag-5ab4299b)
+- [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`idelesUnitOff`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`_root_.Set.conjClosure`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/03-_root_.Set.conjClosure.md#frag-15f7ef4c) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`lineFinFactor`](06-lineFinFactor.md#frag-822461a9)
@@ -68,7 +69,7 @@ lemma integral_finTateIntegrand (ρ : Measure (𝔸f E)ˣ) [IsHaarMeasure ρ] {x
       ∫ a : (𝔸f E)ˣ, finTateIntegrand 𝔠 x a ∂ρ = 𝔠.character.L 𝔠.ramifiedPlaces x * ρ.real
         (idelesUnitOff (K := E) ∅) := by
 ```
-<sub>`frag:605b398a` · L239–246 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finTateIntegrand`](12-finTateIntegrand.md#frag-5ab4299b), [`idelesUnitOff`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1)</sub>
+<sub>`frag:605b398a` · L239–246 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finTateIntegrand`](12-finTateIntegrand.md#frag-5ab4299b), [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`idelesUnitOff`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ TODO(agent): one line saying what this block is.
   unfold finTateIntegrand AutChar.L
   simpa only [inter_univ] using h_tate x hx
 ```
-<sub>`frag:8a5d8387` · L248–255 · uses [`_root_.Set.conjClosure`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/03-_root_.Set.conjClosure.md#frag-15f7ef4c), [`lineFinFactor`](06-lineFinFactor.md#frag-822461a9), [`valuation_of_lineFinFactor_ne_zero`](09-valuation_of_lineFinFactor_ne_zero.md#frag-9c63eb26), [`lineFinFactor_mul_finPart`](10-lineFinFactor_mul_finPart.md#frag-332de4f2), [`lineFinFactor_congr`](11-lineFinFactor_congr.md#frag-86fb405d), [`finTateIntegrand`](12-finTateIntegrand.md#frag-5ab4299b), [`AutChar.L`](../../../ClassField/Avatar/HeckeBaseChange.lean/03-AutChar.L.md#frag-5e407691)</sub>
+<sub>`frag:8a5d8387` · L248–255 · uses [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`_root_.Set.conjClosure`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/03-_root_.Set.conjClosure.md#frag-15f7ef4c), [`lineFinFactor`](06-lineFinFactor.md#frag-822461a9), [`valuation_of_lineFinFactor_ne_zero`](09-valuation_of_lineFinFactor_ne_zero.md#frag-9c63eb26), [`lineFinFactor_mul_finPart`](10-lineFinFactor_mul_finPart.md#frag-332de4f2), [`lineFinFactor_congr`](11-lineFinFactor_congr.md#frag-86fb405d), [`finTateIntegrand`](12-finTateIntegrand.md#frag-5ab4299b), [`AutChar.L`](../../../ClassField/Avatar/HeckeBaseChange.lean/03-AutChar.L.md#frag-5e407691)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

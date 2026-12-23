@@ -37,6 +37,8 @@ content_hash: 75c25b7aed40
 
 **Depends on:**
 - [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`linkVectorPairs`](22-linkVectorPairs.md#frag-8330a042)
 - [`linkMetric`](../BorderedDeterminant.lean/05-linkMetric-and-1-more.md#frag-aec97c2b) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`linkVectors`](02-linkVectors-and-1-more.md#frag-375aa790)
@@ -73,7 +75,7 @@ lemma gram_linkVectorPairs (γ : S.G E) :
 
 end New.Filling
 ```
-<sub>`frag:b4b84ac8` · L496–509 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`linkVectorPairs`](22-linkVectorPairs.md#frag-8330a042), [`linkMetric`](../BorderedDeterminant.lean/05-linkMetric-and-1-more.md#frag-aec97c2b), [`linkVectors`](02-linkVectors-and-1-more.md#frag-375aa790), [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a), [`zFormIndex`](20-zFormIndex.md#frag-01eb2521), [`conjTranspose_linkVectorPairs_mul_mulVec_apply`](24-conjTranspose_linkVectorPairs_mul_mulVec_apply.md#frag-d2e0643a), [`col_linkVectorPairs_mem`](23-col_linkVectorPairs_mem-and-1-more.md#frag-b5ce87d1) +1 more</sub>
+<sub>`frag:b4b84ac8` · L496–509 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`linkVectorPairs`](22-linkVectorPairs.md#frag-8330a042), [`linkMetric`](../BorderedDeterminant.lean/05-linkMetric-and-1-more.md#frag-aec97c2b), [`linkVectors`](02-linkVectors-and-1-more.md#frag-375aa790), [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a), [`zFormIndex`](20-zFormIndex.md#frag-01eb2521) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

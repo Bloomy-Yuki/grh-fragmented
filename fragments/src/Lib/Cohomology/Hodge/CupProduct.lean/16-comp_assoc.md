@@ -37,6 +37,7 @@ content_hash: 7dfe997e782a
 
 **Depends on:**
 - [`TotalH`, `H.add`](09-H.add-and-2-more.md#frag-77e5d8a2)
+- [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8)
 - [`TotalH.comp_of`](12-TotalH.comp_of.md#frag-3a0fa2cc)
 
@@ -72,7 +73,7 @@ variable {Φ Ψ} {x : TotalH M N} (r : R) (y : TotalH N F)
 
 lemma comp_assoc (y : TotalH N F) (z : TotalH F G) : comp (comp x y) z = comp x (comp y z) := by
 ```
-<sub>`frag:e615fa6d` · L206–208 · uses [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2), [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8)</sub>
+<sub>`frag:e615fa6d` · L206–208 · uses [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +106,7 @@ TODO(agent): one line saying what this block is.
       | add x x' hx hx' => simp_all
       | of a x => simp [add_assoc, comp_of, Ext.comp_assoc]
 ```
-<sub>`frag:566e17f4` · L210–222 · uses [`H.add`](09-H.add-and-2-more.md#frag-96489a94), [`TotalH.comp_of`](12-TotalH.comp_of.md#frag-3a0fa2cc)</sub>
+<sub>`frag:566e17f4` · L210–222 · uses [`H.add`](09-H.add-and-2-more.md#frag-96489a94), [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TotalH.comp_of`](12-TotalH.comp_of.md#frag-3a0fa2cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

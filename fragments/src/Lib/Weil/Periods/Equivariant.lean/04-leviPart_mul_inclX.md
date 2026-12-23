@@ -38,6 +38,8 @@ content_hash: d8c5c4ca2014
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`leviPart`](02-leviPart.md#frag-fb08c153)
 - [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0) · `src/Lib/Weil/Periods/Grading.lean`
 - [`unipotent_le_besselGroup`](../Grading.lean/19-unipotent_le_besselGroup.md#frag-4bb91a09) · `src/Lib/Weil/Periods/Grading.lean`
@@ -68,7 +70,7 @@ lemma leviPart_mul_inclX {u : G E ε} (hu : u ∈ Y.unipotent) (a : G E (1 : X �
           Y.leviPart ⟨Y.inclX a, Y.inclX_mem_besselGroup a⟩ := by rw [map_mul]
     _ = a := by rw [h_unip, leviPart_inclX, one_mul]
 ```
-<sub>`frag:22930081` · L85–93 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db), [`leviPart`](02-leviPart.md#frag-fb08c153), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0), [`unipotent_le_besselGroup`](../Grading.lean/19-unipotent_le_besselGroup.md#frag-4bb91a09), [`inclX_mem_besselGroup`](../Grading.lean/18-inclX_mem_besselGroup.md#frag-0b643693), [`leviPart_eq_one_iff`](03-continuous_leviPart-and-4-more.md#frag-7d7f48fa), [`leviPart_inclX`](03-continuous_leviPart-and-4-more.md#frag-e2bc6a10)</sub>
+<sub>`frag:22930081` · L85–93 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`leviPart`](02-leviPart.md#frag-fb08c153), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0), [`unipotent_le_besselGroup`](../Grading.lean/19-unipotent_le_besselGroup.md#frag-4bb91a09), [`inclX_mem_besselGroup`](../Grading.lean/18-inclX_mem_besselGroup.md#frag-0b643693) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

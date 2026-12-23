@@ -37,6 +37,7 @@ content_hash: f77ac2eb806a
 
 **Depends on:**
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`depthScaling`](18-depthScaling.md#frag-28725bf0)
 - [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
@@ -86,7 +87,7 @@ def allEdgesForms (k n r : ℕ) : Submodule O (Exponents N k n → O) where
     · rw [mulVec_smul, ← hv, smul_comm]
     · simpa only [mulVec_smul, Pi.smul_apply, smul_eq_mul] using (h_dvd g β).mul_left c
 ```
-<sub>`frag:8ed8e087` · L415–437 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`depthScaling`](18-depthScaling.md#frag-28725bf0), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb)</sub>
+<sub>`frag:8ed8e087` · L415–437 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`depthScaling`](18-depthScaling.md#frag-28725bf0), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

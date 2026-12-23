@@ -36,7 +36,9 @@ content_hash: 5065c1ee2256
 <!-- frag:links -->
 **Source:** [`src/Lib/Weil/Construction/WeilOperators.lean` L882–891](../../../../../../src/Lib/Weil/Construction/WeilOperators.lean#L882-L891) · **File overview:** [WeilOperators.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
 - [`map_integral_and_map_vacuum`](36-map_integral_and_map_vacuum.md#frag-e98db155)
@@ -62,7 +64,7 @@ lemma map_vacuum_comp_equiv (hφ : ∀ x : W', e (φ x) = e' x) (x : W') : σ (e
   · simp [hφ]
   · simp [hφ, he'.conj_apply]
 ```
-<sub>`frag:4867f73c` · L882–891</sub>
+<sub>`frag:4867f73c` · L882–891 · uses [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

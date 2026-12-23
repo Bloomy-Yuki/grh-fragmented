@@ -38,8 +38,8 @@ content_hash: d1e515649969
 **Depends on:**
 - [`PlaceEmbedding`](../Basic.lean/02-PlaceEmbedding.md#frag-52b243d0) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Filling.ratIntegralOff`, `ratToPlaces`](08-integralOff-and-2-more.md#frag-d711082b)
-- [`genIndex`](../../../General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`FinPlace`, `𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`genIndex`](../../../General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`genIndex_eq_inv_prod_norm`](16-genIndex_eq_inv_prod_norm.md#frag-835d37e7)
 - [`mem_integralOff`](09-mem_integralOff-and-7-more.md#frag-1f133095)
 - [`abs_norm_eq_prod_norm_sq`](../StrongApproximation.lean/14-f_star-and-1-more.md#frag-a2080643) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
@@ -66,7 +66,7 @@ lemma sqrt_genIndex_le_prod_norm [IsTotallyComplex E] [PlaceEmbedding E] {y : E}
     (hy_int : y ∈ ratIntegralOff S) :
     √(genIndex (ratToPlaces S y)) ≤ ∏ v : InfinitePlace E, ‖Φ v y‖ := by
 ```
-<sub>`frag:57339fa1` · L385–390 · uses [`PlaceEmbedding`](../Basic.lean/02-PlaceEmbedding.md#frag-52b243d0), [`Filling.ratIntegralOff`](08-integralOff-and-2-more.md#frag-d711082b), [`genIndex`](../../../General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`ratToPlaces`](08-integralOff-and-2-more.md#frag-a7e71fdb)</sub>
+<sub>`frag:57339fa1` · L385–390 · uses [`PlaceEmbedding`](../Basic.lean/02-PlaceEmbedding.md#frag-52b243d0), [`Filling.ratIntegralOff`](08-integralOff-and-2-more.md#frag-d711082b), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`genIndex`](../../../General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`ratToPlaces`](08-integralOff-and-2-more.md#frag-a7e71fdb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

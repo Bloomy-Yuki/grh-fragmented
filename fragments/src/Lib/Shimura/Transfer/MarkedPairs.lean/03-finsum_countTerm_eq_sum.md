@@ -37,6 +37,7 @@ content_hash: c7545de6d37b
 
 **Depends on:**
 - [`countTerm`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-e6ec51c1) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`heckeAlgebra`](../../HeckeTower/HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`MarkedTriple`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 
@@ -62,7 +63,7 @@ lemma finsum_countTerm_eq_sum {ε : Prop} (w : E[X] → n → ℂ)
     ∑ᶠ c : orbitRel.Quotient (GL n E) (MarkedTriple (levelGU n 𝔑) n), countTerm ε f w c =
       ∑ c ∈ h_fin.toFinset, countTerm ε f 1 c * w c.out.2.1.val.charpoly c.out.2.2 := by
 ```
-<sub>`frag:921fe87b` · L68–74 · uses [`countTerm`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-e6ec51c1), [`MarkedTriple`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba)</sub>
+<sub>`frag:921fe87b` · L68–74 · uses [`countTerm`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-e6ec51c1), [`heckeAlgebra`](../../HeckeTower/HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9), [`MarkedTriple`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +92,7 @@ TODO(agent): one line saying what this block is.
   -- The remaining goal: the support of the weighted term lies in that of `countTerm ε f 1`.
   simp
 ```
-<sub>`frag:3d468195` · L76–84 · uses [`MarkedTriple`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`countTerm`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-e6ec51c1)</sub>
+<sub>`frag:3d468195` · L76–84 · uses [`MarkedTriple`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`countTerm`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-e6ec51c1), [`heckeAlgebra`](../../HeckeTower/HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

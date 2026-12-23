@@ -36,6 +36,7 @@ content_hash: 5fe09da3f10d
 **Source:** [`src/Lib/PadicHodge/RadiusLemma.lean` L196–207](../../../../../src/Lib/PadicHodge/RadiusLemma.lean#L196-L207) · **File overview:** [RadiusLemma.lean](README.md)
 
 **Depends on:**
+- [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`Amax`, `BPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a) · `src/Lib/PadicHodge/Kisin/Charts.lean`
@@ -64,7 +65,7 @@ TODO(agent): one line saying what this block is.
 lemma exists_z_pow_eq {n N : ℕ} (h_le : c.e * n ≤ N) :
     ∃ y : Amax, ainfToBPlus c.z ^ N = p ^ n * algebraMap Amax BPlus y := by
 ```
-<sub>`frag:d2b748a4` · L196–199 · uses [`Amax`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`BPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02)</sub>
+<sub>`frag:d2b748a4` · L196–199 · uses [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9), [`Amax`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`BPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +92,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨y, hy⟩ : (p : Amax) ^ n ∣ algebraMap Ainf Amax c.z ^ N := by grw [p_dvd, ← pow_mul, h_le]
   exact ⟨y, by simpa [← IsScalarTower.algebraMap_apply] using congrArg (algebraMap Amax BPlus) hy⟩
 ```
-<sub>`frag:72d0a6aa` · L201–207 · uses [`Amax`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`xi`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`Amax.xiDivP`](../PeriodRings/CrystallineRings.lean/05-Amax.xiDivP-and-2-more.md#frag-ae64a555), [`p_mul_X`](../PeriodRings/CrystallineRings.lean/08-p_mul_X.md#frag-80f22181), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`coe_z_eq_seriesMap_X`](02-exists_E_dvd_xi_sub_p_mul-and-3-more.md#frag-50602a77), [`BPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02)</sub>
+<sub>`frag:72d0a6aa` · L201–207 · uses [`Amax`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`xi`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`Amax.xiDivP`](../PeriodRings/CrystallineRings.lean/05-Amax.xiDivP-and-2-more.md#frag-ae64a555), [`p_mul_X`](../PeriodRings/CrystallineRings.lean/08-p_mul_X.md#frag-80f22181), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9), [`coe_z_eq_seriesMap_X`](02-exists_E_dvd_xi_sub_p_mul-and-3-more.md#frag-50602a77) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

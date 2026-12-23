@@ -37,6 +37,7 @@ content_hash: ed5bfb5b9b8e
 
 **Depends on:**
 - [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`twelve_dvd_q₁`](21-twelve_dvd_q1-and-1-more.md#frag-1a6beeb0)
@@ -60,7 +61,7 @@ TODO(agent): one line saying what this block is.
 `1` over `K`. -/
 lemma norm_zeta_sub_one_eq_one : Algebra.norm P.K (P.ζ s - 1) = 1 := by
 ```
-<sub>`frag:23959fc1` · L383–385 · uses [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b)</sub>
+<sub>`frag:23959fc1` · L383–385 · uses [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
   rw [isPrimitiveRoot_zeta.sub_one_norm_eq_eval_cyclotomic h_two_lt (P.irreducible_cyclotomic s),
     eval_one_cyclotomic_not_prime_pow h_not_prime_pow, Int.cast_one]
 ```
-<sub>`frag:e13ccf9c` · L387–398 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`twelve_dvd_q₁`](21-twelve_dvd_q1-and-1-more.md#frag-1a6beeb0), [`isPrimitiveRoot_zeta`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-50336869), [`irreducible_cyclotomic`](../../../Reduction/Data/FieldsAndPlaces.lean/16-irreducible_cyclotomic.md#frag-c1a07eef)</sub>
+<sub>`frag:e13ccf9c` · L387–398 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`twelve_dvd_q₁`](21-twelve_dvd_q1-and-1-more.md#frag-1a6beeb0), [`isPrimitiveRoot_zeta`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-50336869), [`irreducible_cyclotomic`](../../../Reduction/Data/FieldsAndPlaces.lean/16-irreducible_cyclotomic.md#frag-c1a07eef)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

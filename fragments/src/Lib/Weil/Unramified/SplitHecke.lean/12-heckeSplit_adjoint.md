@@ -37,6 +37,7 @@ content_hash: 949bdb35038c
 
 **Depends on:**
 - [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`sphericalAt`](04-sphericalAt.md#frag-c4595a11)
 - [`Gf`, `localIntGL`, `basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`heckeSplit`](02-maxCompactAt-and-1-more.md#frag-bf7b5008)
@@ -47,6 +48,7 @@ content_hash: 949bdb35038c
 - [`mem_sphericalAt_iff`](07-mem_sphericalAt_iff-and-1-more.md#frag-c2fb98c6)
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`heckeSplit_star`](09-heckeSplit_star.md#frag-19f8a56a)
+- [`IsHeckeFunction.heckeFun_adjoint`](../../../General/LinearAlgebra/IntegralLattices.lean/18-IsHeckeFunction.heckeFun_adjoint.md#frag-c670586d) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
 - [`IsUnitary.le_span_joint_eigenvectors`](17-IsUnitary.le_span_joint_eigenvectors.md#frag-4e2976ab)
@@ -70,7 +72,7 @@ lemma heckeSplit_adjoint (hw : w.IsSplit) (j : ℕ) {Z : Type*} [AddCommMonoid Z
     (hB : ∀ (g : Gf E n) (x : W) (y : W'), B (π g x) (π' g y) = B x y) :
     B (heckeSplit π hw j v) v' = B v (heckeSplit π' hw.star j v') := by
 ```
-<sub>`frag:d03c7425` · L223–229 · uses [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`sphericalAt`](04-sphericalAt.md#frag-c4595a11), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`heckeSplit`](02-maxCompactAt-and-1-more.md#frag-bf7b5008), [`FinPlace.IsSplit.star`](05-FinPlace.IsSplit.star-and-1-more.md#frag-5ed99afc)</sub>
+<sub>`frag:d03c7425` · L223–229 · uses [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`sphericalAt`](04-sphericalAt.md#frag-c4595a11), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`heckeSplit`](02-maxCompactAt-and-1-more.md#frag-bf7b5008), [`FinPlace.IsSplit.star`](05-FinPlace.IsSplit.star-and-1-more.md#frag-5ed99afc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +102,7 @@ TODO(agent): one line saying what this block is.
       fun g ↦ (basicDoubleCoset n w j).indicator 1 g⁻¹ := funext fun g ↦ by simp [indicator]
   rw [h_adj, h_sigma, heckeSplit_star hw j hv']
 ```
-<sub>`frag:a7a8f12f` · L231–240 · uses [`heckeSplit`](02-maxCompactAt-and-1-more.md#frag-bf7b5008), [`heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-47388c06), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`isHeckeFunction_basicDoubleCoset`](../HeckeGL.lean/28-isHeckeFunction_basicDoubleCoset.md#frag-0d4dcf45), [`mem_sphericalAt_iff`](07-mem_sphericalAt_iff-and-1-more.md#frag-c2fb98c6), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) +1 more</sub>
+<sub>`frag:a7a8f12f` · L231–240 · uses [`heckeSplit`](02-maxCompactAt-and-1-more.md#frag-bf7b5008), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-47388c06), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`isHeckeFunction_basicDoubleCoset`](../HeckeGL.lean/28-isHeckeFunction_basicDoubleCoset.md#frag-0d4dcf45) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

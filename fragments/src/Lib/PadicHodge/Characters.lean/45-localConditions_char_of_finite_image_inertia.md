@@ -37,8 +37,8 @@ content_hash: 9bf4ae045770
 **Source:** [`src/Lib/PadicHodge/Characters.lean` L1058–1073](../../../../../src/Lib/PadicHodge/Characters.lean#L1058-L1073) · **File overview:** [Characters.lean](README.md)
 
 **Depends on:**
+- [`Ω`, `ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaGroup`](../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`_root_.New.GalRep`, `IsFiniteTypeAt`, `PolyKillsAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`HasJumpsAt`](../../GaloisRep/Main/LocalConditions.lean/04-HasJumpsAt-and-1-more.md#frag-b7aa44d1) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`hasJumpsAt_zero_of_finite_image_inertia`](44-hasJumpsAt_zero_of_finite_image_inertia.md#frag-c36dd39d)
@@ -74,7 +74,7 @@ lemma localConditions_char_of_finite_image_inertia [Unique m] (hμ : Continuous 
   ⟨.scalar_of_finite_image_inertia hμ hfin, hasJumpsAt_zero_of_finite_image_inertia hμ hfin,
     polyKillsAt_X_sub_C_of_finite_image_inertia hμ hfin⟩
 ```
-<sub>`frag:c7d1202c` · L1058–1073 · uses [`inertiaGroup`](../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`_root_.New.GalRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`IsFiniteTypeAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-0467cd5e), [`HasJumpsAt`](../../GaloisRep/Main/LocalConditions.lean/04-HasJumpsAt-and-1-more.md#frag-b7aa44d1), [`PolyKillsAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4), [`hasJumpsAt_zero_of_finite_image_inertia`](44-hasJumpsAt_zero_of_finite_image_inertia.md#frag-c36dd39d), [`polyKillsAt_X_sub_C_of_finite_image_inertia`](42-polyKillsAt_X_sub_C_of_finite_image_inertia.md#frag-c8d1eaf6)</sub>
+<sub>`frag:c7d1202c` · L1058–1073 · uses [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaGroup`](../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`_root_.New.GalRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`IsFiniteTypeAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-0467cd5e), [`HasJumpsAt`](../../GaloisRep/Main/LocalConditions.lean/04-HasJumpsAt-and-1-more.md#frag-b7aa44d1), [`PolyKillsAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4), [`hasJumpsAt_zero_of_finite_image_inertia`](44-hasJumpsAt_zero_of_finite_image_inertia.md#frag-c36dd39d) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

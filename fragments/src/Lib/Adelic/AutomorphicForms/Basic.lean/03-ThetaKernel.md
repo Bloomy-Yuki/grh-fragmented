@@ -45,17 +45,39 @@ content_hash: 75013e947c95
 - [`lift_modDatum_eq_zero_of_mem_span`](../../../SiegelWeil/Reproduction.lean/09-lift_modDatum_eq_zero_of_mem_span.md#frag-9fb0b0b4) · `src/Lib/SiegelWeil/Reproduction.lean`
 - [`reproducing_formula_modKernel`](../../../SiegelWeil/Reproduction.lean/10-reproducing_formula_modKernel.md#frag-3855bc06) · `src/Lib/SiegelWeil/Reproduction.lean`
 - [commands](../../../Weil/DualPair/ThetaLiftConvergence.lean/01-imports.md#frag-db6c482e) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
-- [commands](../../../Weil/DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-21e87fff) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`exists_norm_le_of_isCompact`](../../../Weil/DualPair/ThetaLiftConvergence.lean/02-exists_norm_le_of_isCompact.md#frag-f8bbd3dd) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`eventually_exists_norm_omega_le_mul_height_pow`](../../../Weil/DualPair/ThetaLiftConvergence.lean/05-eventually_exists_norm_omega_le_mul_height_pow.md#frag-285e6fe8) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [commands, `Space.lift`](../../../Weil/DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-21e87fff) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`lift_mul_right`](../../../Weil/DualPair/ThetaLiftConvergence.lean/10-lift_mul_right.md#frag-7b8a2add) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`swap`](../../../Weil/DualPair/ThetaLiftConvergence.lean/11-swap.md#frag-88fc0532) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`theta_rat_mul`](../../../Weil/DualPair/ThetaLiftConvergence.lean/12-theta_rat_mul.md#frag-52bf4755) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`isAutomorphic`](../../../Weil/DualPair/ThetaLiftConvergence.lean/13-isAutomorphic.md#frag-675a6edf) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`moderate_growth`](../../../Weil/DualPair/ThetaLiftConvergence.lean/14-moderate_growth.md#frag-3a909ef1) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`isModerate`, `fixesLeft_lift`](../../../Weil/DualPair/ThetaLiftConvergence.lean/15-isModerate-and-1-more.md#frag-f8149f01) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`lift_equivariant`](../../../Weil/DualPair/ThetaLiftConvergence.lean/16-lift_equivariant.md#frag-f36dc7d4) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`lift_omega_left`](../../../Weil/DualPair/ThetaLiftConvergence.lean/17-lift_omega_left.md#frag-ba997fef) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`exists_norm_theta_mul_le`](../../../Weil/DualPair/ThetaLiftConvergence.lean/18-exists_norm_theta_mul_le.md#frag-8731c3e2) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`integrable_theta_mul`](../../../Weil/DualPair/ThetaLiftConvergence.lean/19-integrable_theta_mul.md#frag-6a6f9e48) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`liftBilin`](../../../Weil/DualPair/ThetaLiftConvergence.lean/20-liftBilin.md#frag-dc480673) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`exists_clm_lift`](../../../Weil/DualPair/ThetaLiftConvergence.lean/21-exists_clm_lift.md#frag-f175dda4) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`continuous_lift`](../../../Weil/DualPair/ThetaLiftConvergence.lean/22-continuous_lift.md#frag-a93b3dd2) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`isModerate_lift`](../../../Weil/DualPair/ThetaLiftConvergence.lean/23-isModerate_lift.md#frag-1fa2b3b4) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`isLinearMap_petersson_lift`](../../../Weil/DualPair/ThetaLiftConvergence.lean/24-isLinearMap_petersson_lift.md#frag-59682e9b) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`integrable_prod_weightFn`](../../../Weil/DualPair/ThetaLiftConvergence.lean/25-integrable_prod_weightFn.md#frag-b91f7369) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`integral_mul_lift_eq_integral_mul_lift_swap`](../../../Weil/DualPair/ThetaLiftConvergence.lean/26-integral_mul_lift_eq_integral_mul_lift_swap.md#frag-61ca5ca9) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`petersson_lift_eq_petersson_descent`](../../../Weil/DualPair/ThetaLiftConvergence.lean/27-petersson_lift_eq_petersson_descent.md#frag-20f0eb72) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`pairThetaKer`](../../../Weil/DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`ThetaKernel.HasRealPart`](../../../Weil/Lift.lean/13-ThetaKernel.HasRealPart.md#frag-e9e951cf) · `src/Lib/Weil/Lift.lean`
 - [`IsHalfEdge`](../../../Weil/Lift.lean/14-IsHalfEdge.md#frag-787a78a3) · `src/Lib/Weil/Lift.lean`
 - [`IsHalfEdge.lift_isForm_and_eq_realConv`](../../../Weil/Lift.lean/15-IsHalfEdge.lift_isForm_and_eq_realConv.md#frag-17ef725b) · `src/Lib/Weil/Lift.lean`
 - [`lift_piTensor_integratedRep`](../../../Weil/Lift.lean/20-lift_piTensor_integratedRep.md#frag-3ba51528) · `src/Lib/Weil/Lift.lean`
 - [`integral_mul_lift_eq_lift_piTensor`](../../../Weil/Lift.lean/21-integral_mul_lift_eq_lift_piTensor.md#frag-c851d9cc) · `src/Lib/Weil/Lift.lean`
-- [`formLift`](../../../Weil/Lift.lean/26-formLift-and-2-more.md#frag-f13ab5cd) · `src/Lib/Weil/Lift.lean`
+- [`formLift`, `IsArrow`](../../../Weil/Lift.lean/26-formLift-and-2-more.md#frag-f13ab5cd) · `src/Lib/Weil/Lift.lean`
 - [`IsEdge.isArrow`](../../../Weil/Lift.lean/28-IsEdge.isArrow.md#frag-b36c767e) · `src/Lib/Weil/Lift.lean`
 - [`IsEdge.exists_petersson_lift_eq_mul`](../../../Weil/Lift.lean/30-IsEdge.exists_petersson_lift_eq_mul.md#frag-602870c5) · `src/Lib/Weil/Lift.lean`
+- [`eq_formLift_of_coe_eq`](../../../Weil/Lift.lean/31-eq_formLift_of_coe_eq.md#frag-50a66e3e) · `src/Lib/Weil/Lift.lean`
+- [`coe_formLift`, `formRep_formLift`, `formRep_formLift_of_eq_smul`, `integral_mul_formLift_swap`](../../../Weil/Lift.lean/32-coe_formLift-and-3-more.md#frag-067a29e7) · `src/Lib/Weil/Lift.lean`
+- [`inner_formLift_adjoint`](../../../Weil/Lift.lean/33-inner_formLift_adjoint.md#frag-448870f7) · `src/Lib/Weil/Lift.lean`
 - [`lift_swap_heckePolyOp`](../../../Weil/Unramified/HeckeTransfer.lean/23-lift_swap_heckePolyOp.md#frag-e3d2c6dc) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`DescentsVanish.bddAbove_lift`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/11-DescentsVanish.bddAbove_lift.md#frag-a46604e0) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 - [`descentsVanish_hyperbolicSum`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/03-descentsVanish_hyperbolicSum.md#frag-dd7500fb) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`

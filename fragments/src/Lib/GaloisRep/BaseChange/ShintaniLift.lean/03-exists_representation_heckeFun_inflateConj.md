@@ -38,6 +38,7 @@ content_hash: dd9f16c057e5
 
 **Depends on:**
 - [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Weight`, `HasLabel`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -45,6 +46,7 @@ content_hash: dd9f16c057e5
 - [`localCongruence`](../../../Weil/Unramified/HeckeGL.lean/02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`ResField`, `LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`inflateConj`](02-inflateConj.md#frag-315cd5fd)
+- [`Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`reduceGL`](../../../Adelic/Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`mem_localCongruence_zero`](../../../Weil/Unramified/HeckeGL.lean/05-mem_localCongruence_zero.md#frag-2cc8531e) · `src/Lib/Weil/Unramified/HeckeGL.lean`
@@ -85,7 +87,7 @@ lemma exists_representation_heckeFun_inflateConj (hw : w.IsSplit) {κ : Weight E
       -- (b)
       (HasLabel v.val.val hw χ ↔ x ≠ 0) := by
 ```
-<sub>`frag:e386d316` · L56–72 · uses [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`localCongruence`](../../../Weil/Unramified/HeckeGL.lean/02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-47388c06) +2 more</sub>
+<sub>`frag:e386d316` · L56–72 · uses [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`localCongruence`](../../../Weil/Unramified/HeckeGL.lean/02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-2967a6bf), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -159,7 +161,7 @@ TODO(agent): one line saying what this block is.
     -- `formTranslation`)
     rfl
 ```
-<sub>`frag:04dcfeb1` · L74–127 · uses [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`reduceGL`](../../../Adelic/Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`mem_localCongruence_zero`](../../../Weil/Unramified/HeckeGL.lean/05-mem_localCongruence_zero.md#frag-2cc8531e), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`reduceGL_surjective`](../../../Adelic/Unitary/CongruenceLevels.lean/05-reduceGL_surjective-and-1-more.md#frag-f03df962), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`asAlgebraHom_eq_sum`](../../../General/Groups/CharacterTheory.lean/19-IsClassFunction.commute-and-1-more.md#frag-498893a3), [`rightRegular`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-25912e41) +6 more</sub>
+<sub>`frag:04dcfeb1` · L74–127 · uses [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`reduceGL`](../../../Adelic/Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`mem_localCongruence_zero`](../../../Weil/Unramified/HeckeGL.lean/05-mem_localCongruence_zero.md#frag-2cc8531e), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reduceGL_surjective`](../../../Adelic/Unitary/CongruenceLevels.lean/05-reduceGL_surjective-and-1-more.md#frag-f03df962), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`asAlgebraHom_eq_sum`](../../../General/Groups/CharacterTheory.lean/19-IsClassFunction.commute-and-1-more.md#frag-498893a3) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

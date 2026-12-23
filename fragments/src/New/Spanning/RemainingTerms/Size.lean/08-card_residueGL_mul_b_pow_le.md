@@ -38,6 +38,7 @@ content_hash: d872468c4a91
 **Depends on:**
 - [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 - [`card_GL_le`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/29-card_GL_le.md#frag-0ed21baf) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`card_resField_eq_levelPrime`](../../Unfolding/Climbing.lean/29-classSum_sourceLevel_eq_sum-and-1-more.md#frag-7194e462) · `src/New/Spanning/Unfolding/Climbing.lean`
@@ -61,7 +62,7 @@ lemma card_residueGL_mul_b_pow_le :
     (Fintype.card S.ResidueGL : ℝ) * S.b ^ 40 ≤
       (S.b ^ (𝔰.k ^ 3 * Core.numInfPlaces E) * 2) ^ 2 := by
 ```
-<sub>`frag:ff2941b3` · L164–168 · uses [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d)</sub>
+<sub>`frag:ff2941b3` · L164–168 · uses [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +103,7 @@ TODO(agent): one line saying what this block is.
     _ ≤ S.b ^ (k ^ 3 * f * 2) := by gcongr
     _ ≤ _ := by grw [pow_mul, ← le_mul_of_one_le_right (by positivity) one_le_two]
 ```
-<sub>`frag:8712c49c` · L170–190 · uses [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`card_GL_le`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/29-card_GL_le.md#frag-0ed21baf), [`card_resField_eq_levelPrime`](../../Unfolding/Climbing.lean/29-classSum_sourceLevel_eq_sum-and-1-more.md#frag-7194e462)</sub>
+<sub>`frag:8712c49c` · L170–190 · uses [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`card_GL_le`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/29-card_GL_le.md#frag-0ed21baf), [`card_resField_eq_levelPrime`](../../Unfolding/Climbing.lean/29-classSum_sourceLevel_eq_sum-and-1-more.md#frag-7194e462)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

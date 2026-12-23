@@ -37,7 +37,9 @@ content_hash: 4f8e01bf776d
 
 **Depends on:**
 - [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11) · `src/New/Spanning/Frames/Lengths.lean`
-- [`Shape.n`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.n`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`blockRank`, `FreeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-f156b292) · `src/New/Spanning/Frames/Levels.lean`
 - [`IsDisintegration`](../../../../Lib/General/Measure/QuadricDisintegration.lean/13-IsDisintegration.md#frag-233cecf4) · `src/Lib/General/Measure/QuadricDisintegration.lean`
@@ -50,7 +52,12 @@ content_hash: 4f8e01bf776d
 - [`Gauge.leadingMinor_mem_ofSize_of_isNear`](07-Gauge.leadingMinor_mem_ofSize_of_isNear.md#frag-89a4f455)
 - [`Gauge.positionsOfSize`](08-Gauge.positionsOfSize.md#frag-a700db50)
 - [`isNear_mul_iff`](09-isNear_mul_iff.md#frag-6368c843)
+- [`measurableSet_vecsOfSize`](17-measurableSet_vecsOfSize.md#frag-e9d2bec8)
+- [`isBalanced_of_isNear`](18-isBalanced_of_isNear.md#frag-5550e869)
+- [`orbitPoint_mem_vecsOfSize`](19-orbitPoint_mem_vecsOfSize.md#frag-3bad672c)
+- [`measurableSet_positionsOfSize`](20-measurableSet_positionsOfSize.md#frag-d75b962b)
 - [commands](../Densities.lean/01-imports.md#frag-a80c0294) · `src/New/Spanning/Frames/Densities.lean`
+- [`Gauge.weightedSquareProduct`](../Densities.lean/03-Gauge.weightedSquareProduct.md#frag-023135c5) · `src/New/Spanning/Frames/Densities.lean`
 - [`Gauge.isCompact_hasMatrixSize`](../Densities.lean/09-PlaceData.partialGroupMeasure_top-and-1-more.md#frag-751c43d9) · `src/New/Spanning/Frames/Densities.lean`
 - [`Gauge.leadingMinor_mem_ofSize_of_besselOrbitalIntegral_ne_zero`](../Densities.lean/12-Gauge.leadingMinor_mem_ofSize_of_besselOrbitalIntegral_ne_ze.md#frag-c6060648) · `src/New/Spanning/Frames/Densities.lean`
 - [`Gauge.hasMatrixSize_of_ne_zero`](../Densities.lean/14-Gauge.hasMatrixSize_of_ne_zero.md#frag-42bc1d84) · `src/New/Spanning/Frames/Densities.lean`
@@ -63,7 +70,22 @@ content_hash: 4f8e01bf776d
 - [`Gauge.integral_weight_mul_floorForm_succ`](../Densities.lean/21-Gauge.integral_weight_mul_floorForm_succ.md#frag-892c9d4f) · `src/New/Spanning/Frames/Densities.lean`
 - [`Gauge.integral_psi_mul_floorForm_succ`](../Densities.lean/22-Gauge.integral_psi_mul_floorForm_succ.md#frag-3add8b41) · `src/New/Spanning/Frames/Densities.lean`
 - [`isOrthogonalBelow_orthonormalPart_mulVec`](../Depth.lean/11-measurable_depthWeight-and-2-more.md#frag-f0c2f060) · `src/New/Spanning/Frames/Depth.lean`
+- [`floorsConst`](../Depth.lean/13-floorsConst.md#frag-f2433de7) · `src/New/Spanning/Frames/Depth.lean`
+- [`lintegral_depth_pow_section_le`](../Depth.lean/15-lintegral_depth_pow_section_le.md#frag-914a6a0b) · `src/New/Spanning/Frames/Depth.lean`
+- [`lintegral_invDepthWeight_succ_le`](../Depth.lean/16-lintegral_invDepthWeight_succ_le.md#frag-a8a0e197) · `src/New/Spanning/Frames/Depth.lean`
+- [`lintegral_invDepthWeight_le`](../Depth.lean/17-lintegral_invDepthWeight_le.md#frag-55c93374) · `src/New/Spanning/Frames/Depth.lean`
+- [`lintegral_mul_invDepthWeight_le`](../Depth.lean/18-lintegral_mul_invDepthWeight_le.md#frag-218258b1) · `src/New/Spanning/Frames/Depth.lean`
+- [`floorConst`](../Depth.lean/19-floorConst.md#frag-3c7b9271) · `src/New/Spanning/Frames/Depth.lean`
+- [`closeBelow`](../Depth.lean/21-closeBelow.md#frag-c5fec44b) · `src/New/Spanning/Frames/Depth.lean`
+- [`hasMatrixSize_mul_inv_sub_one`](../Depth.lean/22-hasMatrixSize_mul_inv_sub_one.md#frag-a44cb6b5) · `src/New/Spanning/Frames/Depth.lean`
+- [`exists_lift_of_mem_closeBelow`](../Depth.lean/23-exists_lift_of_mem_closeBelow.md#frag-82e03f31) · `src/New/Spanning/Frames/Depth.lean`
+- [`lintegral_depthWeight_succ_le`](../Depth.lean/27-lintegral_depthWeight_succ_le.md#frag-e667e64c) · `src/New/Spanning/Frames/Depth.lean`
+- [`lintegral_depthWeight_le`](../Depth.lean/28-lintegral_depthWeight_le.md#frag-a2fe7368) · `src/New/Spanning/Frames/Depth.lean`
 - [`exists_hasMatrixSize_of_isNear`](../Depth.lean/29-exists_hasMatrixSize_of_isNear.md#frag-2e1f8fe0) · `src/New/Spanning/Frames/Depth.lean`
+- [`hasShortDual_of_mem_stableProducts`](../Depth.lean/30-hasShortDual_of_mem_stableProducts.md#frag-f35cc537) · `src/New/Spanning/Frames/Depth.lean`
+- [`gaugesDifferLe_last_quotient_of_close`](../Depth.lean/31-gaugesDifferLe_last_quotient_of_close.md#frag-bcf09d64) · `src/New/Spanning/Frames/Depth.lean`
+- [`hasMatrixSize_sub_one_of_forall_stableProducts`](../Depth.lean/32-hasMatrixSize_sub_one_of_forall_stableProducts.md#frag-d30ba1ee) · `src/New/Spanning/Frames/Depth.lean`
+- [`exists_unit_mem_stableProducts_of_isHead`](../Depth.lean/33-exists_unit_mem_stableProducts_of_isHead.md#frag-0ba7739e) · `src/New/Spanning/Frames/Depth.lean`
 - [`hasMatrixSize_sub_one_of_stableProducts`](../Depth.lean/34-hasMatrixSize_sub_one_of_stableProducts.md#frag-5b956855) · `src/New/Spanning/Frames/Depth.lean`
 - [`exists_mem_boxSet_hasMatrixSize_of_inner_ne_zero`](../FiniteDepth.lean/07-exists_mem_boxSet_hasMatrixSize_of_inner_ne_zero.md#frag-41492dd5) · `src/New/Spanning/Frames/FiniteDepth.lean`
 - [`exists_gauge_of_formMajorant_ne_zero`](../FiniteDepth.lean/11-exists_gauge_of_formMajorant_ne_zero.md#frag-00e5d48e) · `src/New/Spanning/Frames/FiniteDepth.lean`
@@ -79,10 +101,26 @@ content_hash: 4f8e01bf776d
 - [`hasDeepVector_of_notMem_congruenceSubgroup`](../FiniteShells.lean/20-hasDeepVector_of_notMem_congruenceSubgroup.md#frag-37a03cb9) · `src/New/Spanning/Frames/FiniteShells.lean`
 - [`setLIntegral_compl_congruenceSubgroup_le_pow`](../FiniteShells.lean/21-setLIntegral_compl_congruenceSubgroup_le_pow.md#frag-ef2487f0) · `src/New/Spanning/Frames/FiniteShells.lean`
 - [commands](../Gains.lean/01-imports.md#frag-39acf34d) · `src/New/Spanning/Frames/Gains.lean`
+- [`Gauge.sq_lintegral_le_mul_lintegral`](../Gains.lean/02-Gauge.sq_lintegral_le_mul_lintegral.md#frag-b37ca88a) · `src/New/Spanning/Frames/Gains.lean`
+- [`Gauge.sq_lintegral_le_weightedSquareProduct`](../Gains.lean/03-Gauge.sq_lintegral_le_weightedSquareProduct.md#frag-def55cd8) · `src/New/Spanning/Frames/Gains.lean`
 - [`Gauge.lintegral_deepModulus_sq_le`](../Gains.lean/07-Gauge.lintegral_deepModulus_sq_le.md#frag-2427f3e8) · `src/New/Spanning/Frames/Gains.lean`
+- [`Gauge.pivotL1Norm_sq_le_of_deep`](../Gains.lean/08-Gauge.pivotL1Norm_sq_le_of_deep.md#frag-935b1743) · `src/New/Spanning/Frames/Gains.lean`
+- [`Gauge.formMajorant_sq_le_of_floorMassLe`](../Gains.lean/09-Gauge.formMajorant_sq_le_of_floorMassLe.md#frag-8f21fff1) · `src/New/Spanning/Frames/Gains.lean`
+- [`Gauge.formMajorant_sq_le_of_hasDeepVector`](../Gains.lean/10-Gauge.formMajorant_sq_le_of_hasDeepVector.md#frag-f333e591) · `src/New/Spanning/Frames/Gains.lean`
+- [`Gauge.formMajorant_sq_le`](../Gains.lean/11-Gauge.formMajorant_sq_le.md#frag-24d2d8df) · `src/New/Spanning/Frames/Gains.lean`
+- [`Gauge.formMajorant_zero_sq_le_of_hasDeepVector`](../Gains.lean/13-Gauge.formMajorant_zero_sq_le_of_hasDeepVector.md#frag-c8326878) · `src/New/Spanning/Frames/Gains.lean`
+- [`Gauge.sub_one_mulVec_eStar_mem_vecsOfSize`](../Gains.lean/15-Gauge.sub_one_mulVec_eStar_mem_vecsOfSize.md#frag-a12e09e5) · `src/New/Spanning/Frames/Gains.lean`
+- [`Gauge.lintegral_heisenbergMeasure_le_of_heads`](../Gains.lean/16-Gauge.lintegral_heisenbergMeasure_le_of_heads.md#frag-f9788bc5) · `src/New/Spanning/Frames/Gains.lean`
+- [`Gauge.lintegral_indicator_le_of_section`](../Gains.lean/18-Gauge.lintegral_indicator_le_of_section.md#frag-b77ae5c2) · `src/New/Spanning/Frames/Gains.lean`
+- [`Gauge.sq_lintegral_mul_comp_weylElem_inv_le_of_section`](../Gains.lean/19-Gauge.sq_lintegral_mul_comp_weylElem_inv_le_of_section.md#frag-0bda71b5) · `src/New/Spanning/Frames/Gains.lean`
 - [`Gauge.partialCorrelation_mul_eq_integral_sectionPoint`](../Gains.lean/20-Gauge.partialCorrelation_mul_eq_integral_sectionPoint.md#frag-a8560d82) · `src/New/Spanning/Frames/Gains.lean`
+- [`Gauge.lintegral_section_le`](../Gains.lean/21-Gauge.lintegral_section_le.md#frag-7c7e58cf) · `src/New/Spanning/Frames/Gains.lean`
+- [`Gauge.formIntegrandL1Norm_sq_le_of_heads`](../Gains.lean/22-Gauge.formIntegrandL1Norm_sq_le_of_heads.md#frag-8c8c4290) · `src/New/Spanning/Frames/Gains.lean`
 - [`Gauge.lintegral_invDepthWeight_floorMeasure_le`](../OneFrame.lean/11-Gauge.lintegral_invDepthWeight_floorMeasure_le.md#frag-9fd49383) · `src/New/Spanning/Frames/OneFrame.lean`
 - [`Gauge.lintegral_invDepthWeight_descConv_le`](../OneFrame.lean/12-Gauge.lintegral_invDepthWeight_descConv_le.md#frag-12ba6404) · `src/New/Spanning/Frames/OneFrame.lean`
+- [`Gauge.closeMass`, `Gauge.cutSquare`, `Gauge.climbConst`](../OneFrame.lean/16-Gauge.closeMass-and-2-more.md#frag-2b6b2e27) · `src/New/Spanning/Frames/OneFrame.lean`
+- [`Gauge.closeMass_mul_mul`](../OneFrame.lean/17-Gauge.closeMass_mul_mul.md#frag-b81fb38b) · `src/New/Spanning/Frames/OneFrame.lean`
+- [`Gauge.measurable_cutSquare`](../OneFrame.lean/18-Gauge.measurable_cutSquare.md#frag-ce454156) · `src/New/Spanning/Frames/OneFrame.lean`
 - [`Gauge.exists_centre_of_isNear`](../OneFrame.lean/19-Gauge.exists_centre_of_isNear.md#frag-24a69f1d) · `src/New/Spanning/Frames/OneFrame.lean`
 - [`Gauge.lintegral_cutSquare_le`](../OneFrame.lean/20-Gauge.lintegral_cutSquare_le.md#frag-7b1ad34c) · `src/New/Spanning/Frames/OneFrame.lean`
 - [`Gauge.exists_factor_cutSquare_le`](../OneFrame.lean/21-Gauge.exists_factor_cutSquare_le.md#frag-7e49e9cd) · `src/New/Spanning/Frames/OneFrame.lean`
@@ -90,8 +128,24 @@ content_hash: 4f8e01bf776d
 - [`Gauge.lintegral_weightedSquareIntegral_le`](../OneFrame.lean/23-Gauge.lintegral_weightedSquareIntegral_le.md#frag-0cd1e065) · `src/New/Spanning/Frames/OneFrame.lean`
 - [`Gauge.headDensity_mul_lintegral_le_mul_pairingNormSq`](../OneFrame.lean/25-Gauge.headDensity_mul_lintegral_le_mul_pairingNormSq.md#frag-3541ff5d) · `src/New/Spanning/Frames/OneFrame.lean`
 - [commands](../QuadricPlancherel.lean/01-imports.md#frag-521376e2) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
+- [`floorMassLe_one_of_le`](../QuadricPlancherel.lean/03-floorMassLe_one_of_le.md#frag-8d30291e) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
+- [`floorMassLe_one`](../QuadricPlancherel.lean/04-floorMassLe_one.md#frag-b1fcbe72) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
+- [`fourierSqNormLe_floorQuadricMeasure`](../QuadricPlancherel.lean/05-fourierSqNormLe_floorQuadricMeasure.md#frag-6b3e9671) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
+- [`correlation_support`](../QuadricPlancherel.lean/06-correlation_support.md#frag-0f0bc43a) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
+- [`correlation_plancherel`](../QuadricPlancherel.lean/07-correlation_plancherel.md#frag-096d74e1) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
+- [`parseval_heisenbergMeasure_le`](../QuadricPlancherel.lean/11-parseval_heisenbergMeasure_le.md#frag-df4a6237) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 - [commands](../QuadricVolumes.lean/01-imports.md#frag-196981ad) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`mem_vecsOfSize_of_floorBasis_mulVec`](../QuadricVolumes.lean/02-mem_vecsOfSize_of_floorBasis_mulVec.md#frag-d4b69341) · `src/New/Spanning/Frames/QuadricVolumes.lean`
 - [`exists_blocks`](../QuadricVolumes.lean/03-exists_blocks.md#frag-d1ae9889) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`exists_isSolvedIn`](../QuadricVolumes.lean/04-exists_isSolvedIn.md#frag-4fd19cc1) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`volume_pow_mul_le`](../QuadricVolumes.lean/05-volume_pow_mul_le.md#frag-d8b8b1ba) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`setLIntegral_map_floorBasis_le`](../QuadricVolumes.lean/06-setLIntegral_map_floorBasis_le.md#frag-9ebeaaec) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`setLIntegral_orthonormalPart_le`](../QuadricVolumes.lean/07-setLIntegral_orthonormalPart_le.md#frag-098c089a) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`skewMeasure_le_of_sub_mem_ofSize`](../QuadricVolumes.lean/08-skewMeasure_le_of_sub_mem_ofSize.md#frag-e54062aa) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`lintegral_heisenbergElem_skewMeasure_le`](../QuadricVolumes.lean/09-lintegral_heisenbergElem_skewMeasure_le.md#frag-c7a9d495) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`lintegral_heisenbergMeasure_le`](../QuadricVolumes.lean/10-lintegral_heisenbergMeasure_le.md#frag-dfbcda1f) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`Gauge.sectionPoint_mem_vecsOfSize_of_isNear`](../QuadricVolumes.lean/22-Gauge.sectionPoint_mem_vecsOfSize_of_isNear.md#frag-9de7c06d) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`Gauge.setLIntegral_sectionMeasure_le`](../QuadricVolumes.lean/23-Gauge.setLIntegral_sectionMeasure_le.md#frag-c0cd1a3c) · `src/New/Spanning/Frames/QuadricVolumes.lean`
 - [`IsCutBessel.continuous_normalizedCellIntegral`](../RealBandLimits.lean/03-IsCutBessel.continuous_normalizedCellIntegral.md#frag-663363c1) · `src/New/Spanning/Frames/RealBandLimits.lean`
 - [`RealPlaceSizes.gauge`](../RealPlaceGauge.lean/44-RealPlaceSizes.gauge.md#frag-05586070) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`exists_sq_le_realDepth`](../RealShells.lean/14-exists_sq_le_realDepth.md#frag-7dfd3764) · `src/New/Spanning/Frames/RealShells.lean`
@@ -100,6 +154,9 @@ content_hash: 4f8e01bf776d
 - [`Gauge.IsShell.subset_positions`](../Shells.lean/04-Gauge.IsShell.subset_positions.md#frag-7e48eae9) · `src/New/Spanning/Frames/Shells.lean`
 - [`Gauge.IsShell.inv_height_mul_height`](../Shells.lean/05-Gauge.IsShell.inv_height_mul_height.md#frag-d97933fe) · `src/New/Spanning/Frames/Shells.lean`
 - [`Gauge.IsShell.setLIntegral_le`](../Shells.lean/06-Gauge.IsShell.setLIntegral_le.md#frag-c9ae8057) · `src/New/Spanning/Frames/Shells.lean`
+- [`Gauge.IsShell.setLIntegral_formMajorant_le`](../Shells.lean/07-Gauge.IsShell.setLIntegral_formMajorant_le.md#frag-44c42bdc) · `src/New/Spanning/Frames/Shells.lean`
+- [`Gauge.IsShell.setLIntegral_le_inv_height`](../Shells.lean/08-Gauge.IsShell.setLIntegral_le_inv_height.md#frag-37278a3d) · `src/New/Spanning/Frames/Shells.lean`
+- [`Gauge.lintegral_le_of_shells`](../Shells.lean/09-Gauge.lintegral_le_of_shells.md#frag-dec39db7) · `src/New/Spanning/Frames/Shells.lean`
 - [`gauge`](../StandardLevel.lean/27-gauge.md#frag-ab3f11ea) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`exists_gauge_isHead`](../TopCorrelation.lean/20-exists_gauge_isHead.md#frag-3aee1ee4) · `src/New/Spanning/Frames/TopCorrelation.lean`
 - [`eventually_scaledOrbitalIntegral_mul_eq_self`](../TopCorrelation.lean/21-eventually_scaledOrbitalIntegral_mul_eq_self.md#frag-0dfd080f) · `src/New/Spanning/Frames/TopCorrelation.lean`
@@ -172,7 +229,7 @@ structure Gauge extends Size T where
   exists_commonBound : ∀ g ∈ F.boxSet, ∀ z ∈ F.positions, ∀ v : Matrix (Fin 𝔰.ϱ) F.FreeIndex A,
       ∃ φ : (F.FreeIndex → A) → ℝ≥0∞, F.IsCommonBound toSize loss (F.commonVectors g z v) φ
 ```
-<sub>`frag:cc8dcc5e` · L129–181 · uses [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`blockRank`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-f156b292), [`IsDisintegration`](../../../../Lib/General/Measure/QuadricDisintegration.lean/13-IsDisintegration.md#frag-233cecf4), [`FreeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c), [`IsCommonBound`](../Levels.lean/06-IsCommonBound.md#frag-04394471) +1 more</sub>
+<sub>`frag:cc8dcc5e` · L129–181 · uses [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`blockRank`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-f156b292) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

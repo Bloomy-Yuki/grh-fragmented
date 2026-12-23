@@ -42,6 +42,8 @@ content_hash: be8d58566421
 - [`flatFq`](02-flatFq.md#frag-1a51b2f4)
 
 **Used by:**
+- [`IsWeilPair.smul_eq_of_fixed_nearOne`](../../Crystalline/Regularity.lean/13-IsWeilPair.smul_eq_of_fixed_nearOne.md#frag-56d499b4) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`frobEnd_mem`](31-frobEnd_mem.md#frag-d3a7131a)
 - [`smul_algebraMap_wittFq_eq_iff`](../KummerChartExistence.lean/04-smul_algebraMap_wittFq_eq_iff.md#frag-3b6d19f6) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 <!-- /frag:links -->
 

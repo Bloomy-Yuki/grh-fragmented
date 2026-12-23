@@ -42,7 +42,8 @@ content_hash: 2eee9b12d4b1
 - [`IsLabel.exists_eq_prod_charName_of_splits`](05-IsLabel.exists_eq_prod_charName_of_splits.md#frag-caa56a81)
 - [`splits_of_forall_root_pow_card_eq`](04-splits_of_forall_root_pow_card_eq.md#frag-35b904c8)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.GaloisRep.Attached.isLabelledAt_one`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/11-New.GaloisRep.Attached.isLabelledAt_one.md#frag-db0bc15d) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 <!-- /frag:links -->
 
 <a id="frag-c429231d"></a>

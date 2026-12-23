@@ -37,6 +37,8 @@ content_hash: ef6a4ecaf4fd
 
 **Depends on:**
 - [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`m_eq_two_mul_varrho_add_two`](../../Objects/Columns.lean/47-m_eq_two_mul_varrho_add_two.md#frag-52959a74) · `src/New/UpperBound/Objects/Columns.lean`
 
 **Used by:**
@@ -60,7 +62,7 @@ content_hash: ef6a4ecaf4fd
 lemma lt_m_of_le {j : ℕ} (hj : j ≤ 2 * D.ϱ + 1) : j < D.m := by
   grind [D.m_eq_two_mul_varrho_add_two]
 ```
-<sub>`frag:7cd3c510` · L37–39 · uses [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`m_eq_two_mul_varrho_add_two`](../../Objects/Columns.lean/47-m_eq_two_mul_varrho_add_two.md#frag-52959a74)</sub>
+<sub>`frag:7cd3c510` · L37–39 · uses [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`m_eq_two_mul_varrho_add_two`](../../Objects/Columns.lean/47-m_eq_two_mul_varrho_add_two.md#frag-52959a74)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

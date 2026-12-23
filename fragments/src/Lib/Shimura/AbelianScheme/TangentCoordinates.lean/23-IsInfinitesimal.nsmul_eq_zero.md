@@ -39,7 +39,8 @@ content_hash: c26e770b2c28
 - [`IsInfinitesimal`, `IsSqZeroExt`](03-IsSqZeroExt-and-5-more.md#frag-b5de6580)
 - [`IsInfinitesimal.eq_zero_of_isUnit_and_nsmul_eq_zero_of_cast_eq_zero`](21-IsInfinitesimal.eq_zero_of_isUnit_and_nsmul_eq_zero_of_cast_.md#frag-8622040a)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`AgreeModEps.ringChar_smul_and_smul_eq_zero`](../../Deformation/TangentBound.lean/05-AgreeModEps.ringChar_smul_and_smul_eq_zero.md#frag-eef69f2a) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-18169e92"></a>

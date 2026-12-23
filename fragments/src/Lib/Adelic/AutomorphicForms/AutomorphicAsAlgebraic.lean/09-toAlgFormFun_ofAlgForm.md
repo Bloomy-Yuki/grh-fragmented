@@ -45,6 +45,7 @@ content_hash: eb715c46cec5
 - [`New.DiscreteSeries.integrable_of_compactSpace`](../../../General/Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-215396b9) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`schur_orthogonality`](../../../GLn/SchurModule/SchurOrthogonality.lean/15-schur_orthogonality.md#frag-10aa3741) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`gramForm_highestVector_self`](../../../GLn/SchurModule/SchurOrthogonality.lean/16-gramForm_highestVector_self.md#frag-f67c0f2e) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
+- [`isAutomorphic_algFormCoeff`](05-isAutomorphic_algFormCoeff.md#frag-b4d46207)
 
 **Used by:**
 - [`isForm_ofAlgForm`](10-isForm_ofAlgForm.md#frag-3d79af55)
@@ -108,7 +109,7 @@ TODO(agent): one line saying what this block is.
       rw [schur_orthogonality, gramForm_highestVector_self fun w ↦ (h w).1, mul_one,
         LinearMap.proj_apply, mul_inv_cancel_left₀ (Nat.cast_ne_zero.2 card_ne_zero)]
 ```
-<sub>`frag:537a61e5` · L184–201 · uses [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`highestVector`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-32a53e4a), [`ofAlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-6070cfb7), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`conjWeylRep`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-f9dcede3), [`New.DiscreteSeries.integrable_of_compactSpace`](../../../General/Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-215396b9), [`toAlgFormFun`](06-toAlgFormFun.md#frag-b43baf0c) +3 more</sub>
+<sub>`frag:537a61e5` · L184–201 · uses [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`highestVector`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-32a53e4a), [`ofAlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-6070cfb7), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`conjWeylRep`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-f9dcede3), [`New.DiscreteSeries.integrable_of_compactSpace`](../../../General/Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-215396b9), [`toAlgFormFun`](06-toAlgFormFun.md#frag-b43baf0c) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

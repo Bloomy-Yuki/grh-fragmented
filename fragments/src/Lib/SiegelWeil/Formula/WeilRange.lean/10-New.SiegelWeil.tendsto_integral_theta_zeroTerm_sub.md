@@ -39,11 +39,11 @@ content_hash: a04d9d993e90
 **Depends on:**
 - [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`CompleteSplitting`, `splitWeil`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-fc89c7d8) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`𝒮`, `ϱ`, `heisenbergRep`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`θ`](../../../Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`splitWeil`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-87677bbc) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`homSource`](../../../Weil/DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`normalisedTorus`](../LagrangianZeroTerms.lean/21-normalisedTorus.md#frag-bd677ef8) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
@@ -57,11 +57,15 @@ content_hash: a04d9d993e90
 - [`homSlice_levi`](../../../Weil/DualPair/MixedModel.lean/17-homSlice_levi.md#frag-09f7b7b4) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`theta_apply`](../../../Weil/Construction/AdelicRepresentation.lean/46-apply_eq_rawTheta-and-6-more.md#frag-41ee9d00) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`zeroTerm_apply`](../../../Weil/MixedModel/ZeroTerm.lean/05-zeroTerm_apply-and-2-more.md#frag-63a78822) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`isContPeriodic_along_k`](../../../Weil/MixedModel/ZeroTerm.lean/02-isContPeriodic_along_k.md#frag-d7a18b22) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`twoAtInfinity`](../../../Adelic/Reduction/MinkowskiTheorems.lean/06-twoAtInfinity.md#frag-b3d301d0) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`rho_pairWeil`](../../../Weil/DualPair/MixedModel.lean/03-rho_pairWeil.md#frag-e0b6be8b) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`theta_rho`](../../../Weil/Construction/AdelicRepresentation.lean/50-theta_rho-and-1-more.md#frag-e0459b52) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`kronecker_mulVec_eq_matrixToVec`](../../../Weil/DualPair/WeilAction.lean/05-kronecker_mulVec_eq_matrixToVec.md#frag-51f9e559) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`homSource_kAdelic`](../../../Weil/DualPair/MixedModel.lean/08-homSource_kAdelic-and-4-more.md#frag-6950fa26) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`IsContPeriodic.integrable_out`](../../../Adelic/QuotientMeasure/Basic.lean/38-IsContPeriodic.integrable_out-and-1-more.md#frag-bda0be9d) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
+- [`iAdelic`, `kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
 - [`New.SiegelWeil.tendsto_tsum_zeroTerm_sub_integral_theta`](14-New.SiegelWeil.tendsto_tsum_zeroTerm_sub_integral_theta.md#frag-20fed5e9)
@@ -94,7 +98,7 @@ lemma New.SiegelWeil.tendsto_integral_theta_zeroTerm_sub
           θ (S.hom T) (splitWeil S T (1, h) (normalisedTorus T P z.1 z.2)) ∂T.quotMeasure)
       (atTop.comap fun z : (p → ℕ) × C ↦ z.1 ι) (nhds 0) := by
 ```
-<sub>`frag:ccf0f2f1` · L453–469 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`θ`](../../../Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`splitWeil`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-87677bbc), [`homSource`](../../../Weil/DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809) +2 more</sub>
+<sub>`frag:ccf0f2f1` · L453–469 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`CompleteSplitting`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`θ`](../../../Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`splitWeil`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-87677bbc) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -199,7 +203,7 @@ TODO(agent): one line saying what this block is.
     _ ≤ B h * ‖translate h y f - f‖ₑ := h_theta h x _
     _ ≤ B h * modulus (Prod.swap (M * 1, z (x ι)), h) := mul_right_mono h_mem
 ```
-<sub>`frag:4f7ad37b` · L471–555 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`splitWeil`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-87677bbc), [`normalisedTorus`](../LagrangianZeroTerms.lean/21-normalisedTorus.md#frag-bd677ef8), [`theta_normalisedTorus_le`](../LagrangianZeroTerms.lean/23-theta_normalisedTorus_le.md#frag-baac3657), [`IsCovolOneLattice`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-562033a3) +20 more</sub>
+<sub>`frag:4f7ad37b` · L471–555 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`splitWeil`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-87677bbc), [`normalisedTorus`](../LagrangianZeroTerms.lean/21-normalisedTorus.md#frag-bd677ef8), [`CompleteSplitting`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-fc89c7d8) +27 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: 7279ed54a709
 
 **Depends on:**
 - [`Classes`, `ResidueGL`, `G`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`termsOver`, `frameBoxRadius`, `classUnipotent₀`, `classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`besselLength`](../../Bessel/Basic.lean/02-besselLength.md#frag-39c24e8b) · `src/New/Spanning/Bessel/Basic.lean`
@@ -92,7 +94,7 @@ lemma tsum_le_of_le_classCutoff_mul {c : S.Classes} {s : S.ResidueGL} {α : Type
         (fun v : NumberField.InfinitePlace E ↦ frameVector (((S.ratToInf (γ q))⁻¹ * y) v)) ∈ V) :
     ∑' p : α, w p ≤ ENNReal.ofReal ((S.b ^ (6 * 𝔰.n ^ 2) * R ^ 2) ^ finrank ℝ V) * x := by
 ```
-<sub>`frag:1726fc24` · L462–485 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`besselLength`](../../Bessel/Basic.lean/02-besselLength.md#frag-39c24e8b), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) +3 more</sub>
+<sub>`frag:1726fc24` · L462–485 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`besselLength`](../../Bessel/Basic.lean/02-besselLength.md#frag-39c24e8b) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -156,7 +158,7 @@ TODO(agent): one line saying what this block is.
         grw [← ENNReal.tsum_comp_le_tsum_of_injective hι, ENNReal.tsum_mul_right]
       _ = x := by rw [tsum_classCutoff_eq_one, one_mul]
 ```
-<sub>`frag:cd4f4b95` · L487–530 · uses [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`frameBox`](../../Bessel/Basic.lean/04-frameBox.md#frag-2379eef2), [`frameBoxRadius`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-31b8cd92), [`classCutoff`](../Setup.lean/26-classCutoff.md#frag-ba711383), [`mem_frameBox_of_classCutoff_ne_zero`](06-mem_frameBox_of_classCutoff_ne_zero.md#frag-86bef55b), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`tsum_le_of_encard_range_le`](../ReducedPoints.lean/10-tsum_le_of_encard_range_le.md#frag-5ecb6930) +6 more</sub>
+<sub>`frag:cd4f4b95` · L487–530 · uses [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameBox`](../../Bessel/Basic.lean/04-frameBox.md#frag-2379eef2), [`frameBoxRadius`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-31b8cd92), [`classCutoff`](../Setup.lean/26-classCutoff.md#frag-ba711383), [`mem_frameBox_of_classCutoff_ne_zero`](06-mem_frameBox_of_classCutoff_ne_zero.md#frag-86bef55b), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,11 +38,15 @@ content_hash: f4c632275725
 **Depends on:**
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`frameAt`](50-frameAt.md#frag-769a164e)
-- [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G`, `stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`gram_invariant`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-66dc5145) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
 - [`IsAdapted.inv_mul_mem_maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/11-IsAdapted.inv_mul_mem_maxCompact.md#frag-8ed051be) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
+- [`signMatrix_mul_frameAt_real`](../../../SiegelWeil/Tower/TestVector.lean/03-signMatrix_mul_frameAt_real.md#frag-8d6438bf) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
 - [`exists_isAdapted_and_frame_eq`](53-exists_isAdapted_and_frame_eq.md#frag-6f9de384)
 - [`adjoint_mulVec_finFrameVector`](../ZeroTerm.lean/13-adjoint_mulVec_finFrameVector.md#frag-6413ff46) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 <!-- /frag:links -->
@@ -67,7 +71,7 @@ lemma gram_frameAt :
   aesop (add simp [conjTranspose_nonsing_inv, conjTranspose_fromCols_eq_fromRows_conjTranspose,
     Matrix.mul_assoc])
 ```
-<sub>`frag:f65e4734` · L967–976 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`frameAt`](50-frameAt.md#frag-769a164e), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`gram_invariant`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-66dc5145)</sub>
+<sub>`frag:f65e4734` · L967–976 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`frameAt`](50-frameAt.md#frag-769a164e), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`gram_invariant`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-66dc5145)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

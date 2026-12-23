@@ -48,6 +48,7 @@ content_hash: 7ac1e2b0a976
 - [`New.Shape.fixerBall`, `New.Shape.fixerMeasure`, `New.Shape.EntryIndex`](04-New.Shape.FrameCoord-and-4-more.md#frag-eddcc924)
 - [`gramSection`](../GramSection.lean/27-gramSection.md#frag-9584201d) · `src/New/Spanning/Bessel/GramSection.lean`
 - [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape.Form.besselU0`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsBesselFunction`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/31-IsBesselFunction.md#frag-99a04f6a) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`New.Shape.ConvolutionDerivIndex`, `New.RealPlace.convolutionWeight`](15-New.Shape.ConvolutionDerivIndex-and-1-more.md#frag-c3d6df26)
 - [`New.RealPlace.measurable_convolutionWeight`, `New.RealPlace.convolutionWeight_cons`, `New.RealPlace.convolutionWeight_nil`](16-New.RealPlace.convolutionWeight_nil-and-2-more.md#frag-ae82cc29)
@@ -56,6 +57,7 @@ content_hash: 7ac1e2b0a976
 - [`New.RealPlace.hasDerivWords_integral`](18-New.RealPlace.hasDerivWords_integral.md#frag-e47e469e)
 - [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`New.RealPlace.lintegral_gramSection_le_of_hasDerivWords`](14-New.RealPlace.lintegral_gramSection_le_of_hasDerivWords.md#frag-d81a0e3e)
+- [`enorm_integral_besselS_mul`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/30-enorm_integral_besselS_mul.md#frag-5535a34a) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
 
 **Used by:**
 - [`New.BesselSystem.isL2Contraction_gramSection`](../OpenCellBound.lean/15-New.BesselSystem.isL2Contraction_gramSection.md#frag-e4e1cfbb) · `src/New/Spanning/Bessel/OpenCellBound.lean`
@@ -95,7 +97,7 @@ theorem New.RealPlace.lintegral_gramSection_integral_le {𝔰 : Shape} {I : Type
         ∂𝔰.fixerMeasure c ≤
       ENNReal.ofReal (P ^ (2000 * 𝔰.n ^ 2)) * D * ∫⁻ y : 𝔰.G₁, ‖φ y‖ₑ ^ 2 := by
 ```
-<sub>`frag:bcee8353` · L620–643 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`RealPlace.HasSchurBound`](../Basic.lean/53-RealPlace.HasSchurBound.md#frag-c2c54f64), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b), [`IsBoundedInCell`](../GramSection.lean/03-IsBoundedInCell.md#frag-2bdd94a2) +7 more</sub>
+<sub>`frag:bcee8353` · L620–643 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`RealPlace.HasSchurBound`](../Basic.lean/53-RealPlace.HasSchurBound.md#frag-c2c54f64), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b), [`IsBoundedInCell`](../GramSection.lean/03-IsBoundedInCell.md#frag-2bdd94a2) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -167,7 +169,7 @@ TODO(agent): one line saying what this block is.
 
 end SobolevCell
 ```
-<sub>`frag:63c1a26c` · L645–696 · uses [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`New.Shape.EntryIndex`](04-New.Shape.FrameCoord-and-4-more.md#frag-68a25c1c), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`IsBesselFunction`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/31-IsBesselFunction.md#frag-99a04f6a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`SchurLe`](../Basic.lean/52-InCut-and-4-more.md#frag-2451b393), [`RealPlace.HasSchurBound`](../Basic.lean/53-RealPlace.HasSchurBound.md#frag-c2c54f64) +10 more</sub>
+<sub>`frag:63c1a26c` · L645–696 · uses [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`New.Shape.EntryIndex`](04-New.Shape.FrameCoord-and-4-more.md#frag-68a25c1c), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`IsBesselFunction`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/31-IsBesselFunction.md#frag-99a04f6a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`SchurLe`](../Basic.lean/52-InCut-and-4-more.md#frag-2451b393), [`RealPlace.HasSchurBound`](../Basic.lean/53-RealPlace.HasSchurBound.md#frag-c2c54f64) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

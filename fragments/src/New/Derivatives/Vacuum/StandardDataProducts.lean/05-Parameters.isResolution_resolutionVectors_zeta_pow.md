@@ -43,6 +43,7 @@ content_hash: edc335770806
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`isTightFrame_zeta_pow`](../TightFrames.lean/19-isTightFrame_zeta_pow.md#frag-e15244a1) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`IsTightFrame.repeat_vectors`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/04-IsTightFrame.repeat_vectors.md#frag-c292b3f3) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -67,7 +68,7 @@ lemma Parameters.isResolution_resolutionVectors_zeta_pow (P : Parameters) (s : �
   simpa only [mul_one] using (P.isTightFrame_zeta_pow s (P.q₁ s)).repeat_vectors.isResolution
     (NeZero.ne (P.q₁ s)) one_ne_zero
 ```
-<sub>`frag:18ebdc57` · L99–108 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsResolution`](../../FormalGroup/Resolution.lean/02-dagger-and-1-more.md#frag-ec9ca602), [`resolutionVectors`](02-resolutionVectors.md#frag-544bc199), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b), [`isTightFrame_zeta_pow`](../TightFrames.lean/19-isTightFrame_zeta_pow.md#frag-e15244a1)</sub>
+<sub>`frag:18ebdc57` · L99–108 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsResolution`](../../FormalGroup/Resolution.lean/02-dagger-and-1-more.md#frag-ec9ca602), [`resolutionVectors`](02-resolutionVectors.md#frag-544bc199), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b), [`isTightFrame_zeta_pow`](../TightFrames.lean/19-isTightFrame_zeta_pow.md#frag-e15244a1), [`IsTightFrame.repeat_vectors`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/04-IsTightFrame.repeat_vectors.md#frag-c292b3f3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

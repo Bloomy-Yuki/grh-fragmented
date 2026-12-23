@@ -38,8 +38,11 @@ content_hash: 126e4e422caa
 
 **Depends on:**
 - [`IsPairingKernel`](03-IsPairingKernel.md#frag-918c307d)
-- [`partialCorrelation`](02-FloorMassLe-and-1-more.md#frag-530ae8c5)
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`partialCorrelation`](02-FloorMassLe-and-1-more.md#frag-530ae8c5)
 - [`floorMeasure`, `quotientMeasureFrom`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357) · `src/New/Spanning/Frames/Levels.lean`
 - [`integrable_quotientMeasureFrom_mconv_floorMeasure`](23-integrable_quotientMeasureFrom_mconv_floorMeasure.md#frag-b11cbc36)
 - [`quotientMeasureFrom_eq_succ_mconv`](../Levels.lean/17-quotientMeasureFrom_eq_succ_mconv.md#frag-4e24b863) · `src/New/Spanning/Frames/Levels.lean`
@@ -47,6 +50,7 @@ content_hash: 126e4e422caa
 **Used by:**
 - [`partialCorrelation_eq_integral_succ`, `enorm_partialCorrelation_le`](26-partialCorrelation_eq_integral_succ-and-1-more.md#frag-68b523e6)
 - [`partialCorrelation_mul_left`](27-partialCorrelation_mul_left.md#frag-615d49d2)
+- [`PlaceData.partialCorrelationProduct_eq`](../Densities.lean/18-PlaceData.partialCorrelationProduct_eq.md#frag-b8a3aa83) · `src/New/Spanning/Frames/Densities.lean`
 - [`partialCorrelation_heisenbergElem_eq_integral`](../QuadricPlancherel.lean/08-partialCorrelation_heisenbergElem_eq_integral.md#frag-092bb3b4) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 <!-- /frag:links -->
 
@@ -66,7 +70,7 @@ lemma partialCorrelation_eq_integral_floorMeasure (hk : F.IsPairingKernel j k d)
     F.partialCorrelation l k g y =
       ∫ σ : T.G, F.partialCorrelation (l + 1) k (σ * g) (σ * y) ∂F.floorMeasure l := by
 ```
-<sub>`frag:124a8b81` · L525–530 · uses [`IsPairingKernel`](03-IsPairingKernel.md#frag-918c307d), [`partialCorrelation`](02-FloorMassLe-and-1-more.md#frag-530ae8c5), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357)</sub>
+<sub>`frag:124a8b81` · L525–530 · uses [`IsPairingKernel`](03-IsPairingKernel.md#frag-918c307d), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`partialCorrelation`](02-FloorMassLe-and-1-more.md#frag-530ae8c5), [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +105,7 @@ TODO(agent): one line saying what this block is.
     _ = ∫ σ : T.G, F.partialCorrelation (l + 1) k (σ * g) (σ * y) ∂F.floorMeasure l := by
       simp only [partialCorrelation, mul_assoc]
 ```
-<sub>`frag:cfa463ca` · L532–546 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`quotientMeasureFrom`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-00e79447), [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357), [`integrable_quotientMeasureFrom_mconv_floorMeasure`](23-integrable_quotientMeasureFrom_mconv_floorMeasure.md#frag-b11cbc36), [`partialCorrelation`](02-FloorMassLe-and-1-more.md#frag-530ae8c5), [`quotientMeasureFrom_eq_succ_mconv`](../Levels.lean/17-quotientMeasureFrom_eq_succ_mconv.md#frag-4e24b863)</sub>
+<sub>`frag:cfa463ca` · L532–546 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`quotientMeasureFrom`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-00e79447), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357), [`integrable_quotientMeasureFrom_mconv_floorMeasure`](23-integrable_quotientMeasureFrom_mconv_floorMeasure.md#frag-b11cbc36), [`partialCorrelation`](02-FloorMassLe-and-1-more.md#frag-530ae8c5) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

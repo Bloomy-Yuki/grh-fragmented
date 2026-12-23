@@ -92,7 +92,7 @@ TODO(agent): one line saying what this block is.
   · simp [classPoints, Fin.last]
   · simp [classPoints, h_gt.not_gt, Nat.not_lt.2 h_gt, h_gt.ne']
 ```
-<sub>`frag:59e8c6f6` · L227–234 · uses [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`classPoints`](08-IsJointlyInvariant-and-1-more.md#frag-e7bc5297)</sub>
+<sub>`frag:59e8c6f6` · L227–234 · uses [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`classPoints`](08-IsJointlyInvariant-and-1-more.md#frag-e7bc5297)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

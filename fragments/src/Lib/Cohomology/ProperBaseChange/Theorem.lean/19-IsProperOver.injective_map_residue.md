@@ -45,6 +45,7 @@ content_hash: 0c61a2874239
 - [`baseChangeOf`, `zeroPoints`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-7cf0e7fb) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`fibreProd.snd`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`baseChange`](../../Etale/ProperFunctors.lean/23-baseChange.md#frag-3ba3fe52) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`New.Variety.IsProperOver.proper_base_change`](17-New.Variety.IsProperOver.proper_base_change.md#frag-9d2d7930)
 - [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`fibreProd.fst`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-39828360) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`baseChangeOf.ext`, `TestCohomology.map_comp`](../../Etale/FilteredLimits.lean/22-isRelAffine_zeroPoints-and-2-more.md#frag-691a79b0) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
@@ -126,7 +127,7 @@ TODO(agent): one line saying what this block is.
     _ = map ⟨ZMod ℓ⟩ w n (map ⟨ZMod ℓ⟩ res n y) := by rw [hxy]
     _ = map ⟨ZMod ℓ⟩ X₀.ι n y := by rw [← h_fac, map_comp]
 ```
-<sub>`frag:c1c80480` · L757–784 · uses [`baseChangeOf`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-7cf0e7fb), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`fibreProd.snd`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4), [`reprMap`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-2e386cb7), [`zeroPoints`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-5212a3c5), [`baseChangeTransition`](../../Etale/FilteredLimits.lean/27-baseChangeFunctor-and-1-more.md#frag-14e02f11), [`IsProperOver`](../PlaceSpace.lean/02-IsProperOver.md#frag-db11591f), [`baseChange`](../../Etale/ProperFunctors.lean/23-baseChange.md#frag-3ba3fe52) +6 more</sub>
+<sub>`frag:c1c80480` · L757–784 · uses [`baseChangeOf`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-7cf0e7fb), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`fibreProd.snd`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4), [`reprMap`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-2e386cb7), [`zeroPoints`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-5212a3c5), [`baseChangeTransition`](../../Etale/FilteredLimits.lean/27-baseChangeFunctor-and-1-more.md#frag-14e02f11), [`IsProperOver`](../PlaceSpace.lean/02-IsProperOver.md#frag-db11591f), [`baseChange`](../../Etale/ProperFunctors.lean/23-baseChange.md#frag-3ba3fe52) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

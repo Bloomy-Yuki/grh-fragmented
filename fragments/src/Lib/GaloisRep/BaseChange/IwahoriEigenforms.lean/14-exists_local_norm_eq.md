@@ -54,6 +54,7 @@ content_hash: 161b815e75fc
 - [`isProfiniteRing_intAdeles`](../../Hilbert90/TameActions.lean/09-isProfiniteRing_intAdeles.md#frag-3d6cc418) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
 - [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`iterate_adeleMap_apply`](13-iterate_adeleMap_apply.md#frag-3ede781c)
+- [`IsTameAtLevel.exists_prod_range_pow_apply_eq`](../../Hilbert90/TameActions.lean/29-IsTameAtLevel.exists_prod_range_pow_apply_eq.md#frag-96063062) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
 
 **Used by:**
 - [`isMatchingPairAbove_proIwahori`](20-isMatchingPairAbove_proIwahori.md#frag-bda5e7ef)
@@ -128,7 +129,7 @@ TODO(agent): one line saying what this block is.
   · -- read the norm equation `∏ (τ ^ i) z = 1 + a` at `u`
     simpa [iterate_adeleMap_apply hs, a] using congrArg (fun b : Ô E' ↦ evalAt u (b : 𝔸f E')) hz
 ```
-<sub>`frag:2f865d60` · L479–504 · uses [`exists_isTameAtLevel_intAdeleMap`](../CongruenceLevelMatching.lean/34-exists_isTameAtLevel_intAdeleMap.md#frag-5ae3a93f), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`singleAdele`](../../../Adelic/Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab), [`mem_Ô`](../../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +10 more</sub>
+<sub>`frag:2f865d60` · L479–504 · uses [`exists_isTameAtLevel_intAdeleMap`](../CongruenceLevelMatching.lean/34-exists_isTameAtLevel_intAdeleMap.md#frag-5ae3a93f), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`singleAdele`](../../../Adelic/Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab), [`mem_Ô`](../../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

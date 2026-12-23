@@ -36,7 +36,9 @@ content_hash: 9a8490607251
 **Source:** [`src/New/Spanning/Bessel/Basic.lean` L372–381](../../../../../../src/New/Spanning/Bessel/Basic.lean#L372-L381) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`orthoFrame`, `gramSchmidtMatrix`](22-orthoFrame-and-1-more.md#frag-ce55e98e)
+- [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`unitriangularMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/12-actOnCols-and-2-more.md#frag-811bd6f8) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
@@ -61,7 +63,7 @@ TODO(agent): one line saying what this block is.
 lemma inner_orthoFrame_eq_zero_of_ne {a b : Fin (𝔰.ϱ + 1)} (hab : a ≠ b) :
     ⟪orthoFrame y a, orthoFrame y b⟫_ℂ = 0 := gramSchmidt_orthogonal ℂ _ hab
 ```
-<sub>`frag:691baaf0` · L372–373 · uses [`orthoFrame`](22-orthoFrame-and-1-more.md#frag-ce55e98e)</sub>
+<sub>`frag:691baaf0` · L372–373 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`orthoFrame`](22-orthoFrame-and-1-more.md#frag-ce55e98e), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +89,7 @@ lemma frameVector_eq_sum_orthoFrame :
   simpa [gramSchmidtMatrix, unitriangularMatrix, orthoFrame, add_comm (gramSchmidt ..), sum_ite,
     filter_gt_eq_Iio, filter_filter] using gramSchmidt_def'' ℂ (frameVector y) b
 ```
-<sub>`frag:5c18d6e0` · L376–381 · uses [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d), [`gramSchmidtMatrix`](22-orthoFrame-and-1-more.md#frag-9745fe26), [`orthoFrame`](22-orthoFrame-and-1-more.md#frag-ce55e98e), [`unitriangularMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/12-actOnCols-and-2-more.md#frag-811bd6f8)</sub>
+<sub>`frag:5c18d6e0` · L376–381 · uses [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`gramSchmidtMatrix`](22-orthoFrame-and-1-more.md#frag-9745fe26), [`orthoFrame`](22-orthoFrame-and-1-more.md#frag-ce55e98e), [`unitriangularMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/12-actOnCols-and-2-more.md#frag-811bd6f8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

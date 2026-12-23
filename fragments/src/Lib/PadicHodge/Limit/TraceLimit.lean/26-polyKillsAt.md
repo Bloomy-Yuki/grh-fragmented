@@ -37,12 +37,15 @@ content_hash: a9b0fd0ddc1d
 
 **Depends on:**
 - [`IsTraceLimit`](14-IsTraceLimit.md#frag-65ef39b6)
-- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`PolyKillsAt`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`_root_.New.GalRep`, `PolyKillsAt`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`ClosurePlace`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`isKilledBy`](25-isKilledBy.md#frag-8c3fe63a)
 - [`eq_zero_of_relation`](22-eq_zero_of_relation.md#frag-0c8a4e42)
 
 **Used by:**
+- [`New.GaloisRep.isGoodAt_hasJumpsAt_of_trace_eq_sub`](../../../GaloisRep/Main/AllRanks.lean/04-New.GaloisRep.isGoodAt_hasJumpsAt_of_trace_eq_sub.md#frag-1940cf24) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid`](../../../GaloisRep/Main/SplitCase.lean/10-New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid.md#frag-08e5bdb3) · `src/Lib/GaloisRep/Main/SplitCase.lean`
 - [`local_clauses_of_trace_limit`](27-local_clauses_of_trace_limit.md#frag-d69ea8fb)
 <!-- /frag:links -->
 
@@ -73,7 +76,7 @@ theorem polyKillsAt (h : IsTraceLimit r A F a ρ) {s : Gal(Ω/E)} {n : ℕ} {P :
 
 end IsTraceLimit
 ```
-<sub>`frag:64d91794` · L917–933 · uses [`IsTraceLimit`](14-IsTraceLimit.md#frag-65ef39b6), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`PolyKillsAt`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4), [`isKilledBy`](25-isKilledBy.md#frag-8c3fe63a), [`eq_zero_of_relation`](22-eq_zero_of_relation.md#frag-0c8a4e42)</sub>
+<sub>`frag:64d91794` · L917–933 · uses [`IsTraceLimit`](14-IsTraceLimit.md#frag-65ef39b6), [`_root_.New.GalRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`PolyKillsAt`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4), [`isKilledBy`](25-isKilledBy.md#frag-8c3fe63a), [`eq_zero_of_relation`](22-eq_zero_of_relation.md#frag-0c8a4e42)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

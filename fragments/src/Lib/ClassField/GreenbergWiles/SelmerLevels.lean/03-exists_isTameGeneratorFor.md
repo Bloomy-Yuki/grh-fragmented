@@ -37,13 +37,15 @@ content_hash: 99d1bedddf92
 
 **Depends on:**
 - [`IsPlaceOver`, `unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `Ω`, `DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsTameGeneratorFor`](02-IsTameGeneratorFor.md#frag-c25b570e)
 - [`exists_uniformiser`](../../Places/DecompositionCompletion.lean/26-exists_uniformiser.md#frag-cf2d4c44) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
-- [`Ω`, `DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`rootPowHom`](../../Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`isPrimitiveRoot_rootPowHom_one`](../../Places/DecompositionCyclotomic.lean/22-isPrimitiveRoot_rootPowHom_one.md#frag-3ee388dd) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`isLocalGalois_and_residueCard_eq_and_isUniformiser`](../../Places/DecompositionCompletion.lean/24-isLocalGalois_and_residueCard_eq_and_isUniformiser.md#frag-15e14453) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`IsLocalGalois.exists_inertia_smul_eq_of_pow_eq`](../../Places/TameInertia.lean/08-IsLocalGalois.exists_inertia_smul_eq_of_pow_eq.md#frag-41a12986) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`isUniformiser_iff`](../../Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-99a3e41d) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 
 **Used by:**
@@ -71,7 +73,7 @@ uniformiser `π` of `K` for `B` and some `m`-th root `y` of `π`, the quotient `
 primitive `m`-th root of unity `rootPowHom Ω m 1`. -/
 lemma exists_isTameGeneratorFor (h : IsPlaceOver B v) : ∃ γ : G, IsTameGeneratorFor m B γ := by
 ```
-<sub>`frag:a859fbd6` · L73–79 · uses [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`IsTameGeneratorFor`](02-IsTameGeneratorFor.md#frag-c25b570e)</sub>
+<sub>`frag:a859fbd6` · L73–79 · uses [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsTameGeneratorFor`](02-IsTameGeneratorFor.md#frag-c25b570e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +107,7 @@ TODO(agent): one line saying what this block is.
   have h_act : unitsRep (γ : G) y = ζ + y := Additive.toMul.injective (Units.ext hγy)
   exact ⟨γ, hγ, π, y, h.isUniformiser_iff.2 hπ, hy, by rw [h_act, add_sub_cancel_right]⟩
 ```
-<sub>`frag:70e51321` · L81–94 · uses [`exists_uniformiser`](../../Places/DecompositionCompletion.lean/26-exists_uniformiser.md#frag-cf2d4c44), [`DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`rootPowHom`](../../Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf), [`isPrimitiveRoot_rootPowHom_one`](../../Places/DecompositionCyclotomic.lean/22-isPrimitiveRoot_rootPowHom_one.md#frag-3ee388dd), [`isLocalGalois_and_residueCard_eq_and_isUniformiser`](../../Places/DecompositionCompletion.lean/24-isLocalGalois_and_residueCard_eq_and_isUniformiser.md#frag-15e14453), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) +1 more</sub>
+<sub>`frag:70e51321` · L81–94 · uses [`exists_uniformiser`](../../Places/DecompositionCompletion.lean/26-exists_uniformiser.md#frag-cf2d4c44), [`DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`rootPowHom`](../../Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf), [`isPrimitiveRoot_rootPowHom_one`](../../Places/DecompositionCyclotomic.lean/22-isPrimitiveRoot_rootPowHom_one.md#frag-3ee388dd), [`isLocalGalois_and_residueCard_eq_and_isUniformiser`](../../Places/DecompositionCompletion.lean/24-isLocalGalois_and_residueCard_eq_and_isUniformiser.md#frag-15e14453), [`IsLocalGalois.exists_inertia_smul_eq_of_pow_eq`](../../Places/TameInertia.lean/08-IsLocalGalois.exists_inertia_smul_eq_of_pow_eq.md#frag-41a12986) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

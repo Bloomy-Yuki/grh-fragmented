@@ -39,6 +39,8 @@ content_hash: ada3efe17038
 - [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`mapThenComp`](../Hodge/CupProduct.lean/15-mapThenComp.md#frag-e4e0cfdb) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`_root_.CategoryTheory.Abelian.Ext.toTotalH`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-24bbc14a) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
 - [`exists_basis_forms_lerayHirsch`](../Hodge/Kunneth.lean/04-exists_basis_forms_lerayHirsch.md#frag-a453de62) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
@@ -87,7 +89,7 @@ supported families in total Ext(S, G) to total Ext(ΦS, F). -/
 def lerayHirsch (S : AbFunctor A) : (I →₀ TotalH S G) →ₗ[ℤ] TotalH (Φ S) F :=
   lsum ℤ fun i ↦ (mapThenComp Φ (θ i).toTotalH).toIntLinearMap
 ```
-<sub>`frag:7e081fa4` · L50–55 · uses [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`mapThenComp`](../Hodge/CupProduct.lean/15-mapThenComp.md#frag-e4e0cfdb)</sub>
+<sub>`frag:7e081fa4` · L50–55 · uses [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`mapThenComp`](../Hodge/CupProduct.lean/15-mapThenComp.md#frag-e4e0cfdb), [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`_root_.CategoryTheory.Abelian.Ext.toTotalH`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-24bbc14a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +112,7 @@ TODO(agent): one line saying what this block is.
 bijective. -/
 abbrev IsLerayHirschBasis (S : AbFunctor A) : Prop := Bijective (lerayHirsch θ S)
 ```
-<sub>`frag:6416372b` · L58–60 · uses [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`lerayHirsch`](#frag-7e081fa4)</sub>
+<sub>`frag:6416372b` · L58–60 · uses [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`lerayHirsch`](#frag-7e081fa4), [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

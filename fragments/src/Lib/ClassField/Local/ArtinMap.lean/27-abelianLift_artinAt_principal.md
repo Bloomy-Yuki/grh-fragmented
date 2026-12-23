@@ -39,20 +39,24 @@ content_hash: 70d6dbc3ebf7
 **Depends on:**
 - [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`Cohomology.classOfInvariant`](../../GaloisCohomology/ContinuousCocycles.lean/21-Cohomology.classOfInvariant.md#frag-d13affe3) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
-- [`decompGroup`, `Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`decompGroup`, `ClosurePlace`, `Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`QZChar.abelianLift`, `DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`artinAt`](05-artinAt.md#frag-f09a1377)
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ideleAt`, `principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-7f56aaff) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`cyclicClass`](../../GaloisCohomology/ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`IsPlaceOver.exists_isCompletionEmb`](../../Places/DecompositionCompletion.lean/20-IsPlaceOver.exists_isCompletionEmb.md#frag-e13a4d53) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`abelianLift_artinAt`](26-abelianLift_artinAt.md#frag-b91f9391)
 - [`isLocalArtin_localArtin`](13-isLocalArtin_localArtin.md#frag-2f161623)
 - [`New.QZChar.comap`](../../GaloisCohomology/ShapiroCorestriction.lean/02-New.QZChar.comap.md#frag-3afa2435) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
 - [`New.subgroupIncl`](../../GaloisCohomology/ContinuousCocycles.lean/29-New.subgroupIncl.md#frag-659d5a61) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`resH2`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
+- [`resH2_ker_cyclicClass_eq_zero`](../../Global/ArtinReciprocity.lean/11-resH2_ker_cyclicClass_eq_zero.md#frag-b7a57dd3) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
 - [`abelianLift_artinAt_eq_one_iff`](28-abelianLift_artinAt_eq_one_iff.md#frag-19746479)
 <!-- /frag:links -->
 
@@ -80,7 +84,7 @@ lemma abelianLift_artinAt_principal (χ : ↥(QZChar Γ)) (x : Kˣ) :
   -- the same as pairing the restricted character with `x`.
   exact (h.isLocalArtin_localArtin emb).right (QZChar.comap (subgroupIncl (decompGroup Γ A)) χ) x
 ```
-<sub>`frag:31792331` · L825–838 · uses [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`Cohomology.classOfInvariant`](../../GaloisCohomology/ContinuousCocycles.lean/21-Cohomology.classOfInvariant.md#frag-d13affe3), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0), [`artinAt`](05-artinAt.md#frag-f09a1377), [`ideleAt`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-7f56aaff), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac) +9 more</sub>
+<sub>`frag:31792331` · L825–838 · uses [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`Cohomology.classOfInvariant`](../../GaloisCohomology/ContinuousCocycles.lean/21-Cohomology.classOfInvariant.md#frag-d13affe3), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0), [`artinAt`](05-artinAt.md#frag-f09a1377), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

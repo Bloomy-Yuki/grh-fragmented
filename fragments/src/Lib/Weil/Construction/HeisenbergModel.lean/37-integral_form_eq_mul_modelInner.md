@@ -38,17 +38,20 @@ content_hash: df7b0853f956
 
 **Depends on:**
 - [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)
+- [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
 - [`heisenbergOp`, `vacElem`](19-heisenbergOp-and-2-more.md#frag-34239bae)
 - [`modelInner`](21-modelInner.md#frag-90af4dad)
 - [`New.strongIntegral`](../../../General/Analysis/HolomorphicIntegrals.lean/02-New.strongIntegral.md#frag-42e0ccae) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 - [`New.strongIntegral_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/05-New.strongIntegral_apply-and-1-more.md#frag-2e294b7b) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 - [`Rep`](03-Rep.md#frag-1119c5ba)
 - [`map_eq_integral`, `hom_ext`](33-Rep.map_integrated-and-4-more.md#frag-aedcd91c)
+- [`IsVacuum`](04-IsVacuum.md#frag-81357a6a)
 - [`heisenbergRep`](18-heisenbergRep.md#frag-d04fe2e9)
 - [`Rep.map_integrated_eq_integral`](31-Rep.integrated_apply-and-1-more.md#frag-e0790c01)
 - [`conj_modelInner`](24-modelInner_apply-and-1-more.md#frag-8dc8d1ef)
 
 **Used by:**
+- [`quotMean_eq_mul_modelInner`](../AdelicRepresentation.lean/30-quotMean_eq_mul_modelInner.md#frag-1cf63a4e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`form_eq_mul_modelInner`](38-form_eq_mul_modelInner.md#frag-cfe002c6)
 - [`integral_dataInner_slice`](../../MixedModel/ThetaInvariance.lean/06-integral_dataInner_slice.md#frag-b3d3e816) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 <!-- /frag:links -->
@@ -76,7 +79,7 @@ lemma integral_form_eq_mul_modelInner [LocallyCompactSpace W] {Z : Type*} {m : M
     (v w : Model H) :
     ∫ z : Z, B z v w ∂ν = (∫ z : Z, B z vacElem vacElem ∂ν) * modelInner v w := by
 ```
-<sub>`frag:c2f72a24` · L753–765 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`heisenbergOp`](19-heisenbergOp-and-2-more.md#frag-34239bae), [`vacElem`](19-heisenbergOp-and-2-more.md#frag-f1961696), [`modelInner`](21-modelInner.md#frag-90af4dad)</sub>
+<sub>`frag:c2f72a24` · L753–765 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`heisenbergOp`](19-heisenbergOp-and-2-more.md#frag-34239bae), [`vacElem`](19-heisenbergOp-and-2-more.md#frag-f1961696), [`modelInner`](21-modelInner.md#frag-90af4dad)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +131,7 @@ TODO(agent): one line saying what this block is.
     simp [← conj_modelInner (heisenbergOp y vacElem)]
   rw [← h_right v w, h_form, _root_.smul_apply, smul_eq_mul]
 ```
-<sub>`frag:41977d54` · L767–798 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.strongIntegral`](../../../General/Analysis/HolomorphicIntegrals.lean/02-New.strongIntegral.md#frag-42e0ccae), [`New.strongIntegral_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/05-New.strongIntegral_apply-and-1-more.md#frag-2e294b7b), [`heisenbergOp`](19-heisenbergOp-and-2-more.md#frag-34239bae), [`Rep`](03-Rep.md#frag-1119c5ba), [`vacElem`](19-heisenbergOp-and-2-more.md#frag-f1961696), [`map_eq_integral`](33-Rep.map_integrated-and-4-more.md#frag-aedcd91c), [`heisenbergRep`](18-heisenbergRep.md#frag-d04fe2e9) +4 more</sub>
+<sub>`frag:41977d54` · L767–798 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`New.strongIntegral`](../../../General/Analysis/HolomorphicIntegrals.lean/02-New.strongIntegral.md#frag-42e0ccae), [`New.strongIntegral_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/05-New.strongIntegral_apply-and-1-more.md#frag-2e294b7b), [`heisenbergOp`](19-heisenbergOp-and-2-more.md#frag-34239bae), [`Rep`](03-Rep.md#frag-1119c5ba), [`vacElem`](19-heisenbergOp-and-2-more.md#frag-f1961696), [`map_eq_integral`](33-Rep.map_integrated-and-4-more.md#frag-aedcd91c) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

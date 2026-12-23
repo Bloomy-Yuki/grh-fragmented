@@ -36,11 +36,12 @@ content_hash: 30e7035379dc
 **Source:** [`src/Lib/Weil/Unramified/HeckeGL.lean` L295–333](../../../../../../src/Lib/Weil/Unramified/HeckeGL.lean#L295-L333) · **File overview:** [HeckeGL.lean](README.md)
 
 **Depends on:**
+- [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`residueKer`, `residueOrZero`](08-residueOrZero-and-1-more.md#frag-e4c1f500)
 - [`New.v_matrix_mul_le`](../../../General/LinearAlgebra/HermiteForm.lean/09-New.v_matrix_mul_le.md#frag-5f60e1f1) · `src/Lib/General/LinearAlgebra/HermiteForm.lean`
 - [`map_residueOrZero_mul`](10-map_residueOrZero_mul.md#frag-e28ded81)
-- [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`residueOrZero_eq_zero_iff_lt`](09-residueOrZero_coe-and-2-more.md#frag-5a2759de)
 - [`v_uniformizer_inv_mul_le_one_iff`](../../../Adelic/Adeles/IdeleModulus.lean/08-v_uniformizer_inv_mul_le_one_iff-and-1-more.md#frag-f13257ba) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
@@ -67,7 +68,7 @@ lemma v_mul_inv_le_one_iff (hg : g ∈ basicDoubleCoset n w j) :
     (∀ (a : m) (b : n), v ((z * g⁻¹.val) a b) ≤ 1) ↔
       (∀ (a : m) (b : n), v (z a b) ≤ 1) ∧ residueKer g.val ≤ residueKer z := by
 ```
-<sub>`frag:efa4ebf5` · L295–300 · uses [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500)</sub>
+<sub>`frag:efa4ebf5` · L295–300 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +120,7 @@ TODO(agent): one line saying what this block is.
     rw [h_entry]
     exact v_uniformizer_inv_mul_le_one_iff.mpr h_lt
 ```
-<sub>`frag:f1bb862f` · L302–333 · uses [`New.v_matrix_mul_le`](../../../General/LinearAlgebra/HermiteForm.lean/09-New.v_matrix_mul_le.md#frag-5f60e1f1), [`residueOrZero`](08-residueOrZero-and-1-more.md#frag-cb87abc0), [`map_residueOrZero_mul`](10-map_residueOrZero_mul.md#frag-e28ded81), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500), [`residueOrZero_eq_zero_iff_lt`](09-residueOrZero_coe-and-2-more.md#frag-5a2759de), [`v_uniformizer_inv_mul_le_one_iff`](../../../Adelic/Adeles/IdeleModulus.lean/08-v_uniformizer_inv_mul_le_one_iff-and-1-more.md#frag-f13257ba)</sub>
+<sub>`frag:f1bb862f` · L302–333 · uses [`New.v_matrix_mul_le`](../../../General/LinearAlgebra/HermiteForm.lean/09-New.v_matrix_mul_le.md#frag-5f60e1f1), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`residueOrZero`](08-residueOrZero-and-1-more.md#frag-cb87abc0), [`map_residueOrZero_mul`](10-map_residueOrZero_mul.md#frag-e28ded81), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500), [`residueOrZero_eq_zero_iff_lt`](09-residueOrZero_coe-and-2-more.md#frag-5a2759de) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

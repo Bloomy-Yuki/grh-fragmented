@@ -65,6 +65,7 @@ content_hash: cd4d5fdf215e
 
 **Used by:**
 - [`tsum_kernel_eq_sum`](12-tsum_kernel_eq_sum.md#frag-adf24549)
+- [`New.Exchange.poincare_period_translatedCoeff_eq_zero`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/11-New.Exchange.poincare_period_translatedCoeff_eq_zero.md#frag-0ba23b37) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 <!-- /frag:links -->
 
 <a id="frag-1a76b035"></a>

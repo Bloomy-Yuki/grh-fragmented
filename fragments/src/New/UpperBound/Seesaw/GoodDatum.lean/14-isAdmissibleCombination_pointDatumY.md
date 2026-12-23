@@ -46,6 +46,7 @@ content_hash: 9b2f38c36ad5
 - [`vacElem`, `𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`translations`](../AdmissibleCombinations.lean/06-weightedTranslations-and-1-more.md#frag-880bbbaa) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`twistModulus`](../../Objects/Rows.lean/06-twistModulus.md#frag-ec760543) · `src/New/UpperBound/Objects/Rows.lean`
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`inclY`](../../Objects/Rows.lean/19-inclY.md#frag-80b623a2) · `src/New/UpperBound/Objects/Rows.lean`
@@ -53,6 +54,7 @@ content_hash: 9b2f38c36ad5
 - [`isAdmissibleCombination_schrodingerOp`](../AdmissibleCombinations.lean/38-isAdmissibleCombination_schrodingerOp.md#frag-87e28291) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`piM_mul_normQ_mem_ideal`](13-piM_mul_normQ_mem_ideal.md#frag-761c031b)
 - [`projOn_vacElem`](../../../../Lib/Weil/Construction/VacuumProjections.lean/26-projOn_vacElem-and-2-more.md#frag-a602871a) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`schrodingerOp`](../../../../Lib/Weil/MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340) · `src/Lib/Weil/MixedModel/NamedData.lean`
 
 **Used by:**
 - [`isAdmissibleCombination_translatedPointDatumY`](15-isAdmissibleCombination_translatedPointDatumY.md#frag-afd4be2c)
@@ -86,7 +88,7 @@ lemma isAdmissibleCombination_pointDatumY (ϑ : D.TameChar) (k : ℕ) (p : Prop)
       (absNorm (span {D.piM}) ^ Fintype.card (D.Y (k + 1) × D.Y k)) p 1
       (pointDatumY ϑ k : 𝒮 ((D.spaceY k).hom (D.spaceY (k + 1)))) := by
 ```
-<sub>`frag:8ad37cfd` · L353–370 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Seesaw.IsAdmissibleCombination`](../AdmissibleCombinations.lean/23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`spaceY`](../../Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`vacElem`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`translations`](../AdmissibleCombinations.lean/06-weightedTranslations-and-1-more.md#frag-880bbbaa) +2 more</sub>
+<sub>`frag:8ad37cfd` · L353–370 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Seesaw.IsAdmissibleCombination`](../AdmissibleCombinations.lean/23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`spaceY`](../../Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`vacElem`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`translations`](../AdmissibleCombinations.lean/06-weightedTranslations-and-1-more.md#frag-880bbbaa) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +125,7 @@ TODO(agent): one line saying what this block is.
   exact isAdmissibleCombination_schrodingerOp _ _ (D.piM_mul_normQ_mem_ideal ϑ)
     (fun x ↦ by simp [Ψ, Pi.single_apply, ite_mem]) (fun _ ↦ hΨ_size) (projOn_vacElem _)
 ```
-<sub>`frag:e25ef83b` · L372–388 · uses [`twistModulus`](../../Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`inclY`](../../Objects/Rows.lean/19-inclY.md#frag-80b623a2), [`vecToMatrix`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`matrixToVec`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`spaceY`](../../Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2) +4 more</sub>
+<sub>`frag:e25ef83b` · L372–388 · uses [`twistModulus`](../../Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`inclY`](../../Objects/Rows.lean/19-inclY.md#frag-80b623a2), [`vecToMatrix`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`matrixToVec`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`spaceY`](../../Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

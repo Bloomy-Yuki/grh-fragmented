@@ -38,11 +38,13 @@ content_hash: 86f7f8164a58
 
 **Depends on:**
 - [`New.Orbital.IsStraightening`, `New.Orbital.virtualChar`](23-New.Orbital.IsStraightening-and-1-more.md#frag-a2f261e6)
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`apply_add_lowerCount`](24-coeff_alternant-and-2-more.md#frag-233474de)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.Orbital.exists_laurent_orbital_integral`](33-New.Orbital.exists_laurent_orbital_integral.md#frag-8f66faf5)
 <!-- /frag:links -->
 
 <a id="frag-e9c88141"></a>
@@ -65,7 +67,7 @@ lemma virtualChar_mem_span (hs : IsStraightening l s ν) (hl : l.Injective) (γ 
 
 end New.Orbital.IsStraightening
 ```
-<sub>`frag:e9c88141` · L761–770 · uses [`New.Orbital.IsStraightening`](23-New.Orbital.IsStraightening-and-1-more.md#frag-a2f261e6), [`New.Orbital.virtualChar`](23-New.Orbital.IsStraightening-and-1-more.md#frag-e8729bef), [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869), [`apply_add_lowerCount`](24-coeff_alternant-and-2-more.md#frag-233474de)</sub>
+<sub>`frag:e9c88141` · L761–770 · uses [`New.Orbital.IsStraightening`](23-New.Orbital.IsStraightening-and-1-more.md#frag-a2f261e6), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`New.Orbital.virtualChar`](23-New.Orbital.IsStraightening-and-1-more.md#frag-e8729bef), [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869), [`apply_add_lowerCount`](24-coeff_alternant-and-2-more.md#frag-233474de)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

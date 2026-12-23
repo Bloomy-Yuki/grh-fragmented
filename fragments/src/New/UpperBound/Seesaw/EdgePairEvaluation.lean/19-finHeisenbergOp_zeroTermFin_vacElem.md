@@ -38,6 +38,7 @@ content_hash: d84268681fa5
 
 **Depends on:**
 - [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`zeroTermLattice`](11-zeroTermLattice.md#frag-f3734f74)
 - [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -70,7 +71,7 @@ lemma finHeisenbergOp_zeroTermFin_vacElem (D : V.Splitting V₀ p) {x : n₀ →
   rw [← zeroTermFin_finHeisenbergOp_finFrameVector D b (finFrameVector_zero D x b).symm,
     finHeisenbergOp_vacElem hb]
 ```
-<sub>`frag:e63d24a6` · L398–405 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`zeroTermLattice`](11-zeroTermLattice.md#frag-f3734f74), [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`zeroTermFin`](02-zeroTermFin.md#frag-013618af), [`vacElem`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`zeroTermFin_finHeisenbergOp_finFrameVector`](08-zeroTermFin_finHeisenbergOp_finFrameVector.md#frag-0c4431f7), [`finFrameVector_zero`](12-finFrameVector_zero.md#frag-9bec8ab8) +1 more</sub>
+<sub>`frag:e63d24a6` · L398–405 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`zeroTermLattice`](11-zeroTermLattice.md#frag-f3734f74), [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`zeroTermFin`](02-zeroTermFin.md#frag-013618af), [`vacElem`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`zeroTermFin_finHeisenbergOp_finFrameVector`](08-zeroTermFin_finHeisenbergOp_finFrameVector.md#frag-0c4431f7) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

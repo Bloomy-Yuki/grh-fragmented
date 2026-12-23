@@ -40,7 +40,10 @@ content_hash: f61950eeccaf
 - [`HodgeTest.sqZeroExt`](10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f)
 
 **Used by:**
+- [`hasZariskiDescent_hodgeCoeff`](../DepthVanishing.lean/13-hasZariskiDescent_hodgeCoeff.md#frag-28033345) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
+- [`preimage_lift_le_preimage_scaledGraph`](../FixedPointFormula.lean/13-preimage_lift_le_preimage_scaledGraph.md#frag-dc8f4d2b) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`exists_jouanolouRel_of_unimodular`](../GrothendieckSymbol.lean/07-exists_jouanolouRel_of_unimodular.md#frag-2ed3895d) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`EtaleChart.exists_section_isCohomEquiv`](../GrothendieckSymbol.lean/37-EtaleChart.exists_section_isCohomEquiv.md#frag-d35b718b) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`HodgeTest.baseProj_apply`, `HodgeTest.sqZeroExt_map_comp_baseProj`](18-HodgeTest.snd_sqZeroExt_map_apply-and-2-more.md#frag-eccf4efc)
 - [`EtaleChart.existsUnique_univPoint`](25-EtaleChart.existsUnique_univPoint.md#frag-ba3263da)
 - [`EtaleChart.univPoint_comp_baseProj`](27-EtaleChart.univPoint_comp_baseProj-and-2-more.md#frag-ec115afb)

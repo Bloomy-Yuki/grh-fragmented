@@ -143,7 +143,7 @@ lemma norm_intVacuum_le_one {x : n → 𝔸f (P.E s)} {p : ℕ} [Fact p.Prime] [
   rw [intVacuum_finVec_eq_prod, map_prod, norm_prod]
   exact Finset.prod_le_one₀ (by simp) fun _ _ ↦ (P.isVacuumScale_vacuumScale s).norm_le_one p _
 ```
-<sub>`frag:92d0d8a5` · L398–403 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`intVacuum`](18-intVacuum-and-2-more.md#frag-e0079d18), [`finVec`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`intVacuum_finVec_eq_prod`](#frag-207768f8), [`isVacuumScale_vacuumScale`](17-isVacuumScale_vacuumScale.md#frag-c16a597b)</sub>
+<sub>`frag:92d0d8a5` · L398–403 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`intVacuum`](18-intVacuum-and-2-more.md#frag-e0079d18), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`finVec`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`intVacuum_finVec_eq_prod`](#frag-207768f8) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -170,7 +170,7 @@ lemma norm_gal_intVacuum_le {x : n → 𝔸f (P.E s)} (σ : Gal(ℂ/K P)) :
   gcongr with i
   exact (P.isVacuumScale_vacuumScale s).norm_gal_le σ _
 ```
-<sub>`frag:bebd326a` · L406–412 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`intVacuum`](18-intVacuum-and-2-more.md#frag-e0079d18), [`finVec`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`vacuumBoundConst`](14-vacuumBoundConst.md#frag-cd79cb7c), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`intVacuum_finVec_eq_prod`](#frag-207768f8) +1 more</sub>
+<sub>`frag:bebd326a` · L406–412 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`intVacuum`](18-intVacuum-and-2-more.md#frag-e0079d18), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`finVec`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`vacuumBoundConst`](14-vacuumBoundConst.md#frag-cd79cb7c) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

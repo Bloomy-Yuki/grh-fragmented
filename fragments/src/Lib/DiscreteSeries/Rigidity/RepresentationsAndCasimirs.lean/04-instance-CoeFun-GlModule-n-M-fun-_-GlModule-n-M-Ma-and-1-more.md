@@ -117,7 +117,7 @@ TODO(agent): one line saying what this block is.
 acts. -/
 abbrev GlModule.E (a b : n) : End ℂ M := ρ (single a b 1)
 ```
-<sub>`frag:852f0a55` · L90–92</sub>
+<sub>`frag:852f0a55` · L90–92 · uses [`GlModule`](02-GlModule.md#frag-00f53042)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

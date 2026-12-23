@@ -38,6 +38,8 @@ content_hash: 1afbcac71734
 
 **Depends on:**
 - [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`scaledBesselLengthProd`](11-scaledBesselLengthProd.md#frag-bebabf3e)
 - [`one_le_scaledBesselLengthProd`](12-one_le_scaledBesselLengthProd-and-1-more.md#frag-eaf854be)
@@ -70,7 +72,7 @@ lemma le_scaledBesselLengthProd_pow_mul (y : InfinitePlace E → 𝔰.G₁) (i :
     x ≤ ENNReal.ofReal (S.scaledBesselLengthProd y) ^ i * x :=
   le_mul_of_one_le_left' (one_le_pow₀ (one_le_ofReal.2 (one_le_scaledBesselLengthProd y)))
 ```
-<sub>`frag:9e3ea961` · L557–569 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`scaledBesselLengthProd`](11-scaledBesselLengthProd.md#frag-bebabf3e), [`one_le_scaledBesselLengthProd`](12-one_le_scaledBesselLengthProd-and-1-more.md#frag-eaf854be)</sub>
+<sub>`frag:9e3ea961` · L557–569 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`scaledBesselLengthProd`](11-scaledBesselLengthProd.md#frag-bebabf3e), [`one_le_scaledBesselLengthProd`](12-one_le_scaledBesselLengthProd-and-1-more.md#frag-eaf854be)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

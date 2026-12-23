@@ -38,7 +38,9 @@ content_hash: 3cbc5e15df01
 
 **Depends on:**
 - [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`TrivialOn`](../../../General/Algebra/CartanMap.lean/02-IsHigmanProjective-and-1-more.md#frag-ba542116) · `src/Lib/General/Algebra/CartanMap.lean`
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`fixedFieldOf`, `cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
@@ -56,10 +58,13 @@ content_hash: 3cbc5e15df01
 - [`fixedSUnitsRep`](../SelmerLevels.lean/13-fixedSUnitsRep.md#frag-46e5f00e) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4)
 - [`PlaceAboveLevel`](../SelmerLevels.lean/04-PlaceAboveLevel-and-1-more.md#frag-8a9a96dd) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`H0`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2734ad78) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`sUnits`](../SelmerLevels.lean/10-sUnits.md#frag-280166e4) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`IsLargeLevel.SplitPlaces.kummer_frob_liftToFixedField`](20-IsLargeLevel.SplitPlaces.kummer_frob_liftToFixedField.md#frag-881332fb)
 - [`ofBase_mem_sUnits`](../SelmerLevels.lean/15-ofBase_mem_sUnits.md#frag-f77f1ca0) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_valuation`](27-IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_v.md#frag-5d501e33)
+- [`exists_localArtin_eq_of_isFrob`](../../Local/ArtinMap.lean/24-exists_localArtin_eq_of_mem_inertiaGroup-and-2-more.md#frag-7508e6e8) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`artinAt_eq_of_localArtin_eq`](../../Local/ArtinMap.lean/25-artinAt_eq_of_localArtin_eq.md#frag-69d29937) · `src/Lib/ClassField/Local/ArtinMap.lean`
 
 **Used by:**
 - [`IsLargeLevel.SplitPlaces.exists_powerResidueSymbols`](30-IsLargeLevel.SplitPlaces.exists_powerResidueSymbols.md#frag-f618436f)
@@ -104,7 +109,7 @@ private lemma IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_sum_sym
     ∃ P ∈ V.trivialisedCocycles (PlaceAboveLevel N) I, ∀ i : ι,
       P.snd (γ i) = ∑ δ : G ⧸ (U.toOpenSubgroup : Subgroup G), V.ρ δ.out (f (i, δ) • a) := by
 ```
-<sub>`frag:bde9d5fc` · L812–840 · uses [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e), [`TrivialOn`](../../../General/Algebra/CartanMap.lean/02-IsHigmanProjective-and-1-more.md#frag-ba542116), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`IsKummerMap`](18-IsKummerMap-and-1-more.md#frag-92e70c2d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +15 more</sub>
+<sub>`frag:bde9d5fc` · L812–840 · uses [`IsTameGeneratorFor`](../SelmerLevels.lean/02-IsTameGeneratorFor.md#frag-c25b570e), [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`TrivialOn`](../../../General/Algebra/CartanMap.lean/02-IsHigmanProjective-and-1-more.md#frag-ba542116), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`IsKummerMap`](18-IsKummerMap-and-1-more.md#frag-92e70c2d) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -163,7 +168,7 @@ TODO(agent): one line saying what this block is.
     fun u hN h_new ↦ by simp [← h_val u hN, Ne.symm (h_new ⟨_, ·⟩)]
   exact s.exists_mem_trivialisedCocycles_of_valuation hγ h_triv hκ f a x hx_pow hx_unit val_S
 ```
-<sub>`frag:33810034` · L842–880 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`liftToFixedField`](18-IsKummerMap-and-1-more.md#frag-b25b002d), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`sUnits`](../SelmerLevels.lean/10-sUnits.md#frag-280166e4), [`cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`fixedSUnitsRep`](../SelmerLevels.lean/13-fixedSUnitsRep.md#frag-46e5f00e), [`IsLargeLevel.SplitPlaces.kummer_frob_liftToFixedField`](20-IsLargeLevel.SplitPlaces.kummer_frob_liftToFixedField.md#frag-881332fb) +12 more</sub>
+<sub>`frag:33810034` · L842–880 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`liftToFixedField`](18-IsKummerMap-and-1-more.md#frag-b25b002d), [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`sUnits`](../SelmerLevels.lean/10-sUnits.md#frag-280166e4), [`cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`fixedSUnitsRep`](../SelmerLevels.lean/13-fixedSUnitsRep.md#frag-46e5f00e) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

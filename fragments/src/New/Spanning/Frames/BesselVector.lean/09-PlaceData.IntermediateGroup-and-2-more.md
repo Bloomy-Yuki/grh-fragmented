@@ -42,6 +42,8 @@ content_hash: 4e08a15a273d
 - [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`PlaceData.congruenceSubgroup`](../StandardLevel.lean/05-PlaceData.congruenceSubgroup-and-1-more.md#frag-6cc0295b) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`unitaryLevel`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
@@ -53,11 +55,26 @@ content_hash: 4e08a15a273d
 **Used by:**
 - [`PlaceData.IntermediateGroup.le_unitaryLevel_one`](10-PlaceData.IntermediateGroup.le_unitaryLevel_one.md#frag-e9c1c6a4)
 - [`PlaceData.IntermediateGroup.Cosets`](11-PlaceData.IntermediateGroup.Cosets.md#frag-fdeeb079)
-- [`PlaceData.IntermediateGroup.massRatio`](13-PlaceData.IntermediateGroup.massRatio-and-1-more.md#frag-e0ea40f6)
+- [`instance : Fintype Z.Cosets`](12-instance-Fintype-Z.Cosets.md#frag-db5fe8f2)
+- [`PlaceData.IntermediateGroup.massRatio`, `PlaceData.IntermediateGroup.besselVector`](13-PlaceData.IntermediateGroup.massRatio-and-1-more.md#frag-e0ea40f6)
 - [`PlaceData.exists_mem_congruenceSubgroup_of_inner_ne_zero`](15-PlaceData.exists_mem_congruenceSubgroup_of_inner_ne_zero.md#frag-e2377cb2)
+- [`PlaceData.IntermediateGroup.isOpen`](16-PlaceData.IntermediateGroup.isOpen.md#frag-1ed81f49)
 - [`PlaceData.IntermediateGroup.exists_forall_mul_inv_mem_congruenceSubgroup_iff_eq`](17-PlaceData.IntermediateGroup.exists_forall_mul_inv_mem_congru.md#frag-40cdb5b2)
+- [`massRatio_ne_zero_and_ne_top`](21-massRatio_ne_zero_and_ne_top.md#frag-e2831e51)
+- [`setLIntegral_congruenceSubgroup_integral_sq`](22-setLIntegral_congruenceSubgroup_integral_sq.md#frag-0b79ca0a)
+- [`isCut_besselVector`](23-isCut_besselVector.md#frag-46fa10fc)
 - [`leadingMinor_mem_of_besselOrbitalIntegral_ne_zero`](24-leadingMinor_mem_of_besselOrbitalIntegral_ne_zero.md#frag-a3c92c42)
+- [`unipotentMass_mul_inner_besselVector`](25-unipotentMass_mul_inner_besselVector.md#frag-2f7450bf)
+- [`ascConv_setOf_mul_mem_le_one`](27-ascConv_setOf_mul_mem_le_one.md#frag-8fcebe1b)
+- [`enorm_sq_besselVector_mul_unipotentMass`](28-enorm_sq_besselVector_mul_unipotentMass.md#frag-e15ff4b7)
+- [`enorm_sq_besselVector_mul_le_one`](29-enorm_sq_besselVector_mul_le_one.md#frag-0dd8644d)
+- [`lintegral_enorm_sq_besselVector`](30-lintegral_enorm_sq_besselVector.md#frag-2a43c276)
+- [`lintegral_inner_besselVector_sq_mul_le`](31-lintegral_inner_besselVector_sq_mul_le.md#frag-3b5f1b67)
+- [`pairingNormSq_mul_le_massRatio`](32-pairingNormSq_mul_le_massRatio.md#frag-9df78b6f)
+- [`enorm_integral_extendedBesselChar_eq_enorm_mul`](33-enorm_integral_extendedBesselChar_eq_enorm_mul.md#frag-26da6d9c)
 - [commands](../FiniteDepth.lean/01-imports.md#frag-9e8f4c99) · `src/New/Spanning/Frames/FiniteDepth.lean`
+- [`exists_unit_mem_stableProducts`](../FiniteDepth.lean/06-exists_unit_mem_stableProducts.md#frag-da75c940) · `src/New/Spanning/Frames/FiniteDepth.lean`
+- [`exists_mem_boxSet_hasMatrixSize_of_inner_ne_zero`](../FiniteDepth.lean/07-exists_mem_boxSet_hasMatrixSize_of_inner_ne_zero.md#frag-41492dd5) · `src/New/Spanning/Frames/FiniteDepth.lean`
 - [`prod_mem_of_formMajorant_ne_zero`](../FiniteDepth.lean/08-prod_mem_of_formMajorant_ne_zero.md#frag-8a118e98) · `src/New/Spanning/Frames/FiniteDepth.lean`
 - [`exists_gauge_of_formMajorant_ne_zero`](../FiniteDepth.lean/11-exists_gauge_of_formMajorant_ne_zero.md#frag-00e5d48e) · `src/New/Spanning/Frames/FiniteDepth.lean`
 - [`mem_positions_of_formMajorant_ne_zero`](../FiniteDepth.lean/12-mem_positions_of_formMajorant_ne_zero.md#frag-c45a1c35) · `src/New/Spanning/Frames/FiniteDepth.lean`
@@ -77,7 +94,11 @@ content_hash: 4e08a15a273d
 - [`IsFillingData.exists_intermediateGroup_one_place`](../FixedLines.lean/16-IsFillingData.exists_intermediateGroup_one_place.md#frag-7650f7c9) · `src/New/Spanning/Frames/FixedLines.lean`
 - [`IsFillingData.exists_intermediateGroup_places`](../FixedLines.lean/32-IsFillingData.exists_intermediateGroup_places.md#frag-7411ebe5) · `src/New/Spanning/Frames/FixedLines.lean`
 - [`PlaceData.scaledOrbitalIntegral`](../TopCorrelation.lean/11-PlaceData.scaledOrbitalIntegral.md#frag-eafef6d8) · `src/New/Spanning/Frames/TopCorrelation.lean`
+- [`PlaceData.besselVector_apply`](../TopCorrelation.lean/12-PlaceData.besselVector_apply.md#frag-3d09a7f7) · `src/New/Spanning/Frames/TopCorrelation.lean`
 - [`PlaceData.besselVector_mul_left`](../TopCorrelation.lean/13-PlaceData.besselVector_mul_left.md#frag-25c1ca54) · `src/New/Spanning/Frames/TopCorrelation.lean`
+- [`PlaceData.continuous_besselVector`](../TopCorrelation.lean/15-PlaceData.continuous_besselVector.md#frag-bef430d2) · `src/New/Spanning/Frames/TopCorrelation.lean`
+- [`PlaceData.unfoldedPairing`](../TopCorrelation.lean/16-PlaceData.unfoldedPairing.md#frag-a2f96321) · `src/New/Spanning/Frames/TopCorrelation.lean`
+- [`PlaceData.continuous_unfoldedPairing`](../TopCorrelation.lean/17-PlaceData.continuous_unfoldedPairing.md#frag-2e693162) · `src/New/Spanning/Frames/TopCorrelation.lean`
 - [`eventually_scaledOrbitalIntegral_mul_eq_self`](../TopCorrelation.lean/21-eventually_scaledOrbitalIntegral_mul_eq_self.md#frag-7427e032) · `src/New/Spanning/Frames/TopCorrelation.lean`
 - [`exists_isCompact_scaledOrbitalIntegral_support`](../TopCorrelation.lean/22-exists_isCompact_scaledOrbitalIntegral_support.md#frag-d64fe0fe) · `src/New/Spanning/Frames/TopCorrelation.lean`
 - [`inner_scaledOrbitalIntegral`](../TopCorrelation.lean/23-inner_scaledOrbitalIntegral.md#frag-4635cd11) · `src/New/Spanning/Frames/TopCorrelation.lean`
@@ -89,8 +110,11 @@ content_hash: 4e08a15a273d
 - [`identDistrib_unfoldedPairing`](../TopCorrelation.lean/29-identDistrib_unfoldedPairing.md#frag-5a72efcd) · `src/New/Spanning/Frames/TopCorrelation.lean`
 - [`floorForm_top_eq_integral`](../TopCorrelation.lean/31-floorForm_top_eq_integral.md#frag-21cd389a) · `src/New/Spanning/Frames/TopCorrelation.lean`
 - [commands](../TopFloor.lean/01-imports.md#frag-43fe3935) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`PlaceData.fiberPairing`](../TopFloor.lean/02-PlaceData.fiberPairing.md#frag-c618f141) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`PlaceData.fiberPairing_orbitPoint`](../TopFloor.lean/04-PlaceData.fiberPairing_orbitPoint.md#frag-d34bbb90) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`PlaceData.headSumNormSq`](../TopFloor.lean/06-PlaceData.headSumNormSq.md#frag-1fad9873) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`PlaceData.headSumNormSq_eq_sum`](../TopFloor.lean/07-PlaceData.headSumNormSq_eq_sum.md#frag-5cb2c27a) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`PlaceData.headSumNormSq_nonneg`](../TopFloor.lean/08-PlaceData.headSumNormSq_nonneg.md#frag-a4a46145) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`lintegral_headSumNormSq_eq`](../TopFloor.lean/11-lintegral_headSumNormSq_eq.md#frag-0f617c88) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`sum_fiberPairing_nonneg`](../TopFloor.lean/12-sum_fiberPairing_nonneg.md#frag-b2cb05f7) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`_root_.New.Floors.PlaceData.scaledOrbitalIntegral_mul_left`](../TopFloor.lean/13-_root_.New.Floors.PlaceData.scaledOrbitalIntegral_mul_left.md#frag-e7c2617b) · `src/New/Spanning/Frames/TopFloor.lean`
@@ -123,13 +147,6 @@ content_hash: 4e08a15a273d
 - [`IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le_fiberPairing`](../../MainTerm/SiegelTopBound.lean/20-IsFillingData.mul_sum_norm_sum_cosetAmplitude_sq_le_fiberPai.md#frag-46fc0e4b) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 - [`IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntryDensity`](../../MainTerm/SiegelTopBound.lean/24-IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntr.md#frag-d200321f) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 - [`PlaceData.unipotentMass_ne_zero_and_ne_top`](14-PlaceData.unipotentMass_ne_zero_and_ne_top.md#frag-0b12d4ad)
-- [`unipotentMass_mul_inner_besselVector`](25-unipotentMass_mul_inner_besselVector.md#frag-2f7450bf)
-- [`enorm_sq_besselVector_mul_unipotentMass`](28-enorm_sq_besselVector_mul_unipotentMass.md#frag-e15ff4b7)
-- [`enorm_sq_besselVector_mul_le_one`](29-enorm_sq_besselVector_mul_le_one.md#frag-0dd8644d)
-- [`lintegral_enorm_sq_besselVector`](30-lintegral_enorm_sq_besselVector.md#frag-2a43c276)
-- [`lintegral_inner_besselVector_sq_mul_le`](31-lintegral_inner_besselVector_sq_mul_le.md#frag-3b5f1b67)
-- [`pairingNormSq_mul_le_massRatio`](32-pairingNormSq_mul_le_massRatio.md#frag-9df78b6f)
-- [`enorm_integral_extendedBesselChar_eq_enorm_mul`](33-enorm_integral_extendedBesselChar_eq_enorm_mul.md#frag-26da6d9c)
 - [`IsFillingData.unipotentOrder_mul_unipotentMass_eq_one`](../../MainTerm/GlobalToLocal.lean/23-IsFillingData.unipotentOrder_mul_unipotentMass_eq_one.md#frag-3d90f524) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 - [`IsFillingData.exists_massIntegral_pi_eq`](../FixedLines.lean/29-IsFillingData.exists_massIntegral_pi_eq.md#frag-7d8ea7d2) · `src/New/Spanning/Frames/FixedLines.lean`
 - [`IsFillingData.massIntegral_pi_mul_le`](../FixedLines.lean/30-IsFillingData.massIntegral_pi_mul_le.md#frag-9e7a3f8e) · `src/New/Spanning/Frames/FixedLines.lean`
@@ -153,7 +170,7 @@ principal congruence subgroup of the place datum `F` and K is the integral unita
 abbrev PlaceData.IntermediateGroup (F : PlaceData ι T (m + 1)) : Type :=
   ↥(Set.Icc F.congruenceSubgroup (unitaryLevel integers 1 T.splitGram))
 ```
-<sub>`frag:9adb88e9` · L196–201 · uses [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`PlaceData.congruenceSubgroup`](../StandardLevel.lean/05-PlaceData.congruenceSubgroup-and-1-more.md#frag-6cc0295b), [`unitaryLevel`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c)</sub>
+<sub>`frag:9adb88e9` · L196–201 · uses [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData.congruenceSubgroup`](../StandardLevel.lean/05-PlaceData.congruenceSubgroup-and-1-more.md#frag-6cc0295b), [`unitaryLevel`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -177,7 +194,7 @@ it is the mass of 𝖴 ∩ K(g) in the Bessel unipotent group 𝖴, where K(g) =
 abbrev PlaceData.unipotentMass (F : PlaceData ι T (m + 1)) : ℝ≥0∞ :=
   ∏ l ∈ Finset.range 𝔰.ϱ, F.floorModulus l
 ```
-<sub>`frag:06b975d8` · L204–207 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`floorModulus`](../Levels.lean/07-floorModulus-and-2-more.md#frag-5c3d19c5)</sub>
+<sub>`frag:06b975d8` · L204–207 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorModulus`](../Levels.lean/07-floorModulus-and-2-more.md#frag-5c3d19c5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -203,7 +220,7 @@ def PlaceData.massIntegral (F : PlaceData ι T (m + 1)) (Z : Subgroup T.G) : ℝ
   ∫⁻ x : T.G, ‖∫ y : T.G in Z, extendedBesselChar F.levelUnit (y * x * y⁻¹) ∂F.groupMeasure‖ₑ ^ 2
     ∂F.groupMeasure
 ```
-<sub>`frag:d167e6a4` · L210–215 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`IntegralPlace.extendedBesselChar`](02-IntegralPlace.extendedBesselChar.md#frag-9e182106), [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f)</sub>
+<sub>`frag:d167e6a4` · L210–215 · uses [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`IntegralPlace.extendedBesselChar`](02-IntegralPlace.extendedBesselChar.md#frag-9e182106), [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

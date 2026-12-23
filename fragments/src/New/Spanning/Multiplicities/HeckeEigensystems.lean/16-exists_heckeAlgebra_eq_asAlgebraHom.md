@@ -38,6 +38,8 @@ content_hash: 335c1034792e
 
 **Depends on:**
 - [`offLevelGroup`](07-offLevelGroup.md#frag-880f1b17)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`sphericalAlgebra`](12-sphericalAlgebra.md#frag-bdf295f6)
 - [`heckeAlgebra`](14-heckeAlgebra.md#frag-cc34bd5b)
 - [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
@@ -77,7 +79,7 @@ lemma exists_heckeAlgebra_eq_asAlgebraHom {a : ℂ[D.offLevelGroup]} (ha : a ∈
         (T.val V y).val = (V.formRep (typeKernel D.paramW s)).asAlgebraHom
           (mapDomain D.offLevelGroup.subtype a) y := by
 ```
-<sub>`frag:db39a75b` · L232–240 · uses [`offLevelGroup`](07-offLevelGroup.md#frag-880f1b17), [`sphericalAlgebra`](12-sphericalAlgebra.md#frag-bdf295f6), [`heckeAlgebra`](14-heckeAlgebra.md#frag-cc34bd5b), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b) +2 more</sub>
+<sub>`frag:db39a75b` · L232–240 · uses [`offLevelGroup`](07-offLevelGroup.md#frag-880f1b17), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`sphericalAlgebra`](12-sphericalAlgebra.md#frag-bdf295f6), [`heckeAlgebra`](14-heckeAlgebra.md#frag-cc34bd5b), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +108,7 @@ TODO(agent): one line saying what this block is.
   -- By the definition of the restriction, each operator of this family acts as the element.
   exact ⟨⟨T, D.mem_heckeAlgebra.2 ⟨a, ha, fun _ _ ↦ rfl⟩⟩, fun _ _ ↦ rfl⟩
 ```
-<sub>`frag:98238cf1` · L242–250 · uses [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`offLevelGroup`](07-offLevelGroup.md#frag-880f1b17), [`levelAlgebra`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/04-levelAlgebra.md#frag-7c471df5), [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564) +6 more</sub>
+<sub>`frag:98238cf1` · L242–250 · uses [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`offLevelGroup`](07-offLevelGroup.md#frag-880f1b17), [`levelAlgebra`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/04-levelAlgebra.md#frag-7c471df5), [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

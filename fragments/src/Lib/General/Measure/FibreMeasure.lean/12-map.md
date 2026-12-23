@@ -38,7 +38,9 @@ content_hash: 1401761d632f
 **Depends on:**
 - [`LeFibreMeasure`](04-LeFibreMeasure.md#frag-6ec2c5a8)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`leFibreMeasure_definiteCols`](../../../DiscreteSeries/Bessel/FrameFibre.lean/03-leFibreMeasure_definiteCols.md#frag-f071aa6b) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
+- [`LeGramFibre.append_vector`](../../../DiscreteSeries/Haar/GramFibre.lean/13-LeGramFibre.append_vector.md#frag-e180a52f) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
 <!-- /frag:links -->
 
 <a id="frag-e230a6da"></a>

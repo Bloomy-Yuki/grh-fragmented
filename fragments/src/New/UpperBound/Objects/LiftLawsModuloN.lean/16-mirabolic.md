@@ -37,7 +37,9 @@ content_hash: 210d3b878cf7
 
 **Depends on:**
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`reductionGL`, `inclGL`](09-inclGL-and-2-more.md#frag-c55ebe90)
+- [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825)
 
 **Used by:**
 - [`atPlaces_conj_mem_mirabolic`](../../Divisibility/SetupAtLevel.lean/09-atPlaces_conj_mem_mirabolic.md#frag-94712efc) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
@@ -67,7 +69,7 @@ def mirabolic : Subgroup (GL (n ⊕ Unit) (LocProd P)) :=
   ((stabilizer (GL (n ⊕ Unit) (P → ZMod N)) (lastBasisVector : n ⊕ Unit → P → ZMod N)).comap
     Λ.reductionGL).map inclGL
 ```
-<sub>`frag:2e5ddc43` · L232–236 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932)</sub>
+<sub>`frag:2e5ddc43` · L232–236 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

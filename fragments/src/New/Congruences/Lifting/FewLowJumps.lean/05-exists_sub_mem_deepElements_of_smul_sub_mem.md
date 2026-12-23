@@ -38,12 +38,17 @@ content_hash: bfed9344bb81
 
 **Depends on:**
 - [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`deepElements`, `kerWithOrders`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-285b8c41) · `src/New/Congruences/Lifting/SidePoints.lean`
+- [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`locKisinPart`, `invariantsMod`](../ExponentLattices.lean/52-instance-Module-Z_-p-L.kisinLoc-and-2-more.md#frag-3b5e9abc) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`raiseOrdersAt`, `raiseOrder`](../HodgeExpansion.lean/25-raiseOrder-and-1-more.md#frag-f03a08af) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`exists_isOperatorOfCost_zero_mem_deepElements`](04-exists_isOperatorOfCost_zero_mem_deepElements.md#frag-de50ff0f)
-- [`locKisinPart_kerWithOrders_le_deepElements`](../SidePoints.lean/21-IsOperatorOfCost.apply_mem_of_kerWithOrders_le-and-2-more.md#frag-16e8383e) · `src/New/Congruences/Lifting/SidePoints.lean`
+- [`locKisinPart_kerWithOrders_le_deepElements`, `IsOperatorOfCost.apply_mem_of_kerWithOrders_le`](../SidePoints.lean/21-IsOperatorOfCost.apply_mem_of_kerWithOrders_le-and-2-more.md#frag-16e8383e) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`mem_locKisinPart_kerWithOrders_iff`, `natCast_dvd_frobE_zero_pow_sub_frobE`, `mem_deepElements_iff_mem_range_and_invariantsMod`](03-mem_locKisinPart_kerWithOrders_iff-and-2-more.md#frag-845477c2)
 - [`frobEUnit`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-c6fd02d0) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`frobEUnit_zpow_smul_mem_kisinLoc_iff`](../ExponentLattices.lean/17-frobEUnit_zpow_smul_mem_kisinLoc_iff.md#frag-1e7da7e6) · `src/New/Congruences/Lifting/ExponentLattices.lean`
@@ -82,7 +87,7 @@ lemma exists_sub_mem_deepElements_of_smul_sub_mem (hk : k.IsUnramified) {a : ℕ
     ∃ m ∈ locKisinPart (S.kerWithOrders i c),
       x - m ∈ S.deepElements i (raiseOrder c a u) := by
 ```
-<sub>`frag:63df756c` · L148–158 · uses [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`deepElements`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-285b8c41), [`locKisinPart`](../ExponentLattices.lean/52-instance-Module-Z_-p-L.kisinLoc-and-2-more.md#frag-3b5e9abc), [`kerWithOrders`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-daa155b8), [`raiseOrdersAt`](../HodgeExpansion.lean/25-raiseOrder-and-1-more.md#frag-f03a08af), [`raiseOrder`](../HodgeExpansion.lean/25-raiseOrder-and-1-more.md#frag-b344f00b)</sub>
+<sub>`frag:63df756c` · L148–158 · uses [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`deepElements`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-285b8c41), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -161,7 +166,7 @@ TODO(agent): one line saying what this block is.
   rw [Nat.cast_smul_eq_nsmul, smul_sub, ← smul_comm g, ← AddSubmonoidClass.coe_nsmul]
   exact h_smul_inv g
 ```
-<sub>`frag:2add412f` · L160–218 · uses [`exists_isOperatorOfCost_zero_mem_deepElements`](04-exists_isOperatorOfCost_zero_mem_deepElements.md#frag-de50ff0f), [`deepElements`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-285b8c41), [`raiseOrdersAt`](../HodgeExpansion.lean/25-raiseOrder-and-1-more.md#frag-f03a08af), [`locKisinPart_kerWithOrders_le_deepElements`](../SidePoints.lean/21-IsOperatorOfCost.apply_mem_of_kerWithOrders_le-and-2-more.md#frag-16e8383e), [`locKisinPart`](../ExponentLattices.lean/52-instance-Module-Z_-p-L.kisinLoc-and-2-more.md#frag-3b5e9abc), [`kerWithOrders`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-daa155b8), [`mem_locKisinPart_kerWithOrders_iff`](03-mem_locKisinPart_kerWithOrders_iff-and-2-more.md#frag-845477c2), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d) +15 more</sub>
+<sub>`frag:2add412f` · L160–218 · uses [`exists_isOperatorOfCost_zero_mem_deepElements`](04-exists_isOperatorOfCost_zero_mem_deepElements.md#frag-de50ff0f), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`deepElements`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-285b8c41), [`raiseOrdersAt`](../HodgeExpansion.lean/25-raiseOrder-and-1-more.md#frag-f03a08af) +21 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

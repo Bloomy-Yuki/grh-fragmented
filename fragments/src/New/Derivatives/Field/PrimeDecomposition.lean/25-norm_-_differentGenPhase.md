@@ -37,6 +37,7 @@ content_hash: 6aae03e6351c
 
 **Depends on:**
 - [`Φ`, `E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`differentGenPhase`](20-differentGenPhase.md#frag-3e7ad92c)
 - [`star_differentGenPhase_mul_self`](21-star_differentGenPhase_mul_self-and-2-more.md#frag-fd493d31)
 
@@ -60,7 +61,7 @@ lemma norm_Φ_differentGenPhase (v : P.Φ s) : ‖Φ v (P.differentGenPhase s).v
     simpa [sq] using congrArg (fun x : 𝓞 (P.E s) ↦ ‖Φ v x.val‖) star_differentGenPhase_mul_self
   exact (pow_eq_one_iff_of_nonneg (norm_nonneg _) two_ne_zero).1 h_sq
 ```
-<sub>`frag:5c6b1251` · L438–443 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`differentGenPhase`](20-differentGenPhase.md#frag-3e7ad92c), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`star_differentGenPhase_mul_self`](21-star_differentGenPhase_mul_self-and-2-more.md#frag-fd493d31)</sub>
+<sub>`frag:5c6b1251` · L438–443 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`differentGenPhase`](20-differentGenPhase.md#frag-3e7ad92c), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`star_differentGenPhase_mul_self`](21-star_differentGenPhase_mul_self-and-2-more.md#frag-fd493d31)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

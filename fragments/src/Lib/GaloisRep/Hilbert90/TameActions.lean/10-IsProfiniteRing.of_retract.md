@@ -39,6 +39,7 @@ content_hash: c8646895d99b
 - [`IsProfiniteRing`](../../BaseChange/Defs.lean/04-IsTameAtLevel-and-2-more.md#frag-a6251c17) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 
 **Used by:**
+- [`IsProfiniteRing.of_addEquiv_pi`](11-IsProfiniteRing.of_addEquiv_pi.md#frag-2cefc636)
 - [`IsProfiniteRing.eqLocus`](12-IsProfiniteRing.eqLocus.md#frag-a4e36286)
 <!-- /frag:links -->
 

@@ -38,8 +38,11 @@ content_hash: 9494fb69ed48
 
 **Depends on:**
 - [`IsAppellHumbert`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`RealComplexForm.thetaSpace`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/06-RealComplexForm.thetaSpace.md#frag-3e28dbfa) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert.nsmul`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/19-IsAppellHumbert.nsmul.md#frag-de5da256) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`addSubgroupOf_dualLattice_nsmul_eq_range`](11-addSubgroupOf_dualLattice_nsmul_eq_range.md#frag-0fa87c19)
+- [`RealComplexForm.dualLattice`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-adf464c1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`IsAppellHumbert.finrank_thetaSpace_sq`](../../../Shimura/ComplexTheta/DimensionFormula.lean/21-IsAppellHumbert.finrank_thetaSpace_sq-and-1-more.md#frag-0d7471ab) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 
 **Used by:**
 - [`theta_eq_of_latticeModule_eq`](../../FiniteLattices.lean/09-theta_eq_of_latticeModule_eq.md#frag-1896cab2) · `src/Lib/CM/FiniteLattices.lean`
@@ -63,7 +66,7 @@ This is Frobenius's dimension formula for theta functions, in one variable. -/
 lemma IsAppellHumbert.finrank_thetaSpace_nsmul [h : IsAppellHumbert L.hermitianForm χ] [NeZero m] :
     finrank ℂ ((m • L.hermitianForm).thetaSpace (χ ^ m)) = m := by
 ```
-<sub>`frag:6a0167b2` · L254–259 · uses [`IsAppellHumbert`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806)</sub>
+<sub>`frag:6a0167b2` · L254–259 · uses [`IsAppellHumbert`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`RealComplexForm.thetaSpace`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/06-RealComplexForm.thetaSpace.md#frag-3e28dbfa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +96,7 @@ TODO(agent): one line saying what this block is.
       _ = m ^ finrank ℤ Λ' := index_range_nsmul Λ' m
   simpa [Λ', ZLattice.rank ℝ] using sq_eq
 ```
-<sub>`frag:99768220` · L261–270 · uses [`IsAppellHumbert.nsmul`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/19-IsAppellHumbert.nsmul.md#frag-de5da256), [`addSubgroupOf_dualLattice_nsmul_eq_range`](11-addSubgroupOf_dualLattice_nsmul_eq_range.md#frag-0fa87c19)</sub>
+<sub>`frag:99768220` · L261–270 · uses [`IsAppellHumbert.nsmul`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/19-IsAppellHumbert.nsmul.md#frag-de5da256), [`addSubgroupOf_dualLattice_nsmul_eq_range`](11-addSubgroupOf_dualLattice_nsmul_eq_range.md#frag-0fa87c19), [`RealComplexForm.dualLattice`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-adf464c1), [`RealComplexForm.thetaSpace`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/06-RealComplexForm.thetaSpace.md#frag-3e28dbfa), [`IsAppellHumbert.finrank_thetaSpace_sq`](../../../Shimura/ComplexTheta/DimensionFormula.lean/21-IsAppellHumbert.finrank_thetaSpace_sq-and-1-more.md#frag-0d7471ab)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

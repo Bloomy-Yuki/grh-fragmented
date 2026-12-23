@@ -54,8 +54,10 @@ content_hash: fb4aa5bad711
 - [`DescentPair.integrable_smul_vectorKernelForm`](../AdjointThetaLift.lean/14-DescentPair.integrable_smul_vectorKernelForm.md#frag-6f9b73b6) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`DescentPair.ofAlgForm_vectorKernelForm`](../AdjointThetaLift.lean/15-DescentPair.ofAlgForm_vectorKernelForm.md#frag-9e36b1d6) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`DescentPair.thetaLift_eq_integral`](../AdjointThetaLift.lean/16-DescentPair.thetaLift_eq_integral.md#frag-255a3089) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`adjoint_singleLift_apply`, `singleLift_eq_integral`](../AdjointThetaLift.lean/41-adjoint_singleLift_apply-and-1-more.md#frag-f404fcc2) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`vectorKernelForm_apply`](09-vectorKernelForm_apply.md#frag-389e3508)
 - [`normalizedDescent_eq_inner_vectorKernelForm`](10-normalizedDescent_eq_inner_vectorKernelForm.md#frag-f2a2e25c)
+- [`inner_adjoint_glue_goodLift_eq_integral`](../../../OneLift/ComparisonOperator/GluingMaps.lean/30-inner_adjoint_glue_goodLift_eq_integral.md#frag-6fd1ef11) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 <!-- /frag:links -->
 
 <a id="frag-c0738374"></a>

@@ -43,7 +43,9 @@ content_hash: 0e50663fe9d7
 - [`EllAdicIntegers`](../Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`integralAbove`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`WeylIndex`](../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
+- [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`Space.forms`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`diagOp`](17-diagOp.md#frag-59ca37da)
 
@@ -102,7 +104,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Patching.BaseLevel
 ```
-<sub>`frag:a02d2b9b` · L508–524 · uses [`Eigensystem`](07-repOff-and-2-more.md#frag-b6bbb0a4), [`ellIntegralForms`](05-ellIntegralForms.md#frag-4b4166f3), [`formsOfLevel`](07-repOff-and-2-more.md#frag-a63a3713), [`EllAdicIntegers`](../Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af), [`integralAbove`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60), [`WeylIndex`](../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Space.forms`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +1 more</sub>
+<sub>`frag:a02d2b9b` · L508–524 · uses [`Eigensystem`](07-repOff-and-2-more.md#frag-b6bbb0a4), [`ellIntegralForms`](05-ellIntegralForms.md#frag-4b4166f3), [`formsOfLevel`](07-repOff-and-2-more.md#frag-a63a3713), [`EllAdicIntegers`](../Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af), [`integralAbove`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60), [`WeylIndex`](../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`Space.forms`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

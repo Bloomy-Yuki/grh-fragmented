@@ -37,6 +37,7 @@ content_hash: b8e06ea0bfa9
 
 **Depends on:**
 - [`θ`, `rawTheta`](42-rawTheta-and-1-more.md#frag-c3612c81)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 
 **Used by:**
@@ -61,7 +62,7 @@ lemma theta_eq_rawTheta : V.θ = V.rawTheta := by
   ext
   simp [θ]
 ```
-<sub>`frag:47b02952` · L1015–1017 · uses [`θ`](42-rawTheta-and-1-more.md#frag-c3612c81), [`rawTheta`](42-rawTheta-and-1-more.md#frag-75ebf9b8), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b)</sub>
+<sub>`frag:47b02952` · L1015–1017 · uses [`θ`](42-rawTheta-and-1-more.md#frag-c3612c81), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`rawTheta`](42-rawTheta-and-1-more.md#frag-75ebf9b8), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 6dd084df2763
 **Depends on:**
 - [`USign`](../../Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`blockDiagPart`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-5028ba54) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`Matrix.IsAccretive`](../../Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 - [`signMatrix`](../../Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`U.inv_coe_eq_mul_conjTranspose_mul`](../../../DiscreteSeries/Holomorphic/MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-27508e02) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`Matrix.IsAccretive.det_ne_zero_and_inv_mul`](09-Matrix.IsAccretive.det_ne_zero_and_inv_mul.md#frag-c5b5024e)
@@ -67,7 +68,7 @@ B⁻¹ g and its conjugate transpose is positive definite. -/
 theorem New.isAccretive_blockDiagPart_inv_mul {ε : n → ℤˣ} (g : USign ε) :
     (blockDiagPart ε g).det ≠ 0 ∧ ((blockDiagPart ε g)⁻¹ * g).IsAccretive := by
 ```
-<sub>`frag:77bee4a2` · L220–225 · uses [`USign`](../../Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`blockDiagPart`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-5028ba54)</sub>
+<sub>`frag:77bee4a2` · L220–225 · uses [`USign`](../../Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`blockDiagPart`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-5028ba54), [`Matrix.IsAccretive`](../../Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

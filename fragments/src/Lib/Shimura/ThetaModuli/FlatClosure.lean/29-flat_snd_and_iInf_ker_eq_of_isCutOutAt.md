@@ -44,11 +44,15 @@ content_hash: 5577e558ad7b
 - [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`pull`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsChartPresentation`](21-IsChartPresentation.md#frag-cfe38127)
+- [`IsLinearSystem`](../../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`eq_map_and_flat_of_isCutOut`](17-eq_map_and_flat_of_isCutOut.md#frag-f4b0df18)
 - [`stalk_eq_zero_of_dense`](../../../General/Geometry/GeometricPoints.lean/19-stalk_eq_zero_of_dense.md#frag-16473499) · `src/Lib/General/Geometry/GeometricPoints.lean`
 - [`isCutOut_of_isCutOutAt`](19-isCutOut_of_isCutOutAt.md#frag-7b68069b)
 - [`flat_of_isChartPresentation`](22-flat_of_isChartPresentation.md#frag-2b13642d)
 - [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`LineBundle.exists_landsIn`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-9f45fb45) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`IsChartPresentation.mem_ker_stalk_iff`](26-IsChartPresentation.mem_ker_stalk_iff.md#frag-2f10d234)
+- [`IsChartPresentation.ker_le_ker_iff`](25-IsChartPresentation.ker_le_ker_iff.md#frag-c8b70b0e)
 
 **Used by:**
 - [`exists_isFlatClosure`](31-exists_isFlatClosure.md#frag-5318b35a)
@@ -90,7 +94,7 @@ lemma flat_snd_and_iInf_ker_eq_of_isCutOutAt {J W ι I κ : Type} {S : Scheme} {
     Flat (snd z (S.fromSpecStalk (t (IsLocalRing.closedPoint k)))) ∧
       ∀ c : J, ⨅ v ∈ {v ∈ Z | v c ≠ 0}, ker (eval (v · / v c)) = ker (u t c) := by
 ```
-<sub>`frag:b9d76ae2` · L823–848 · uses [`New.IsDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-031506d2), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsCutDegree`](02-instance-Fintype-degree-1-d-Set-J-0-N-and-2-more.md#frag-da93d3dc), [`IsCutOutAt`](18-IsCutOutAt.md#frag-2f67d902), [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0), [`pull`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`IsChartPresentation`](21-IsChartPresentation.md#frag-cfe38127)</sub>
+<sub>`frag:b9d76ae2` · L823–848 · uses [`New.IsDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-031506d2), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsCutDegree`](02-instance-Fintype-degree-1-d-Set-J-0-N-and-2-more.md#frag-da93d3dc), [`IsCutOutAt`](18-IsCutOutAt.md#frag-2f67d902), [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0), [`pull`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`IsChartPresentation`](21-IsChartPresentation.md#frag-cfe38127), [`IsLinearSystem`](../../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -140,7 +144,7 @@ TODO(agent): one line saying what this block is.
       (hu t c).ker_le_ker_iff]
     simp [comp_assoc, ht, specMap]
 ```
-<sub>`frag:eaf84b91` · L850–879 · uses [`eq_map_and_flat_of_isCutOut`](17-eq_map_and_flat_of_isCutOut.md#frag-f4b0df18), [`stalk_eq_zero_of_dense`](../../../General/Geometry/GeometricPoints.lean/19-stalk_eq_zero_of_dense.md#frag-16473499), [`isCutOut_of_isCutOutAt`](19-isCutOut_of_isCutOutAt.md#frag-7b68069b), [`flat_of_isChartPresentation`](22-flat_of_isChartPresentation.md#frag-2b13642d), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca)</sub>
+<sub>`frag:eaf84b91` · L850–879 · uses [`eq_map_and_flat_of_isCutOut`](17-eq_map_and_flat_of_isCutOut.md#frag-f4b0df18), [`stalk_eq_zero_of_dense`](../../../General/Geometry/GeometricPoints.lean/19-stalk_eq_zero_of_dense.md#frag-16473499), [`isCutOut_of_isCutOutAt`](19-isCutOut_of_isCutOutAt.md#frag-7b68069b), [`flat_of_isChartPresentation`](22-flat_of_isChartPresentation.md#frag-2b13642d), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`LineBundle.exists_landsIn`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-9f45fb45), [`IsChartPresentation.mem_ker_stalk_iff`](26-IsChartPresentation.mem_ker_stalk_iff.md#frag-2f10d234), [`IsChartPresentation.ker_le_ker_iff`](25-IsChartPresentation.ker_le_ker_iff.md#frag-c8b70b0e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

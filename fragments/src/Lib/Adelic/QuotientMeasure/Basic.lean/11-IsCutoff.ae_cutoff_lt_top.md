@@ -42,6 +42,8 @@ content_hash: f1d11ac22937
 **Used by:**
 - [`IsCutoff.integral_orbitMeasure`](12-IsCutoff.integral_orbitMeasure-and-1-more.md#frag-ee51d200)
 - [`IsCutoff.integrable_orbitMeasure_iff`](../MovingTheQuotient.lean/02-IsCutoff.integrable_orbitMeasure_iff.md#frag-ab6a7152) · `src/Lib/Adelic/QuotientMeasure/MovingTheQuotient.lean`
+- [`sigmaFinite_orbitMeasure`](../../../../New/Spanning/Unfolding/AmplitudeSums.lean/03-sigmaFinite_orbitMeasure.md#frag-c963218a) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`exists_integral_besselMeasure_eq_sum`](../../../../New/Spanning/Unfolding/SeriesPeriod.lean/25-exists_integral_besselMeasure_eq_sum.md#frag-ade2d467) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-4ba9d081"></a>

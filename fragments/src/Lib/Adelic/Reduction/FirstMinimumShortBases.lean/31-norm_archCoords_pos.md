@@ -37,6 +37,7 @@ content_hash: 6033437aab1c
 
 **Depends on:**
 - [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d)
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`eq_zero_of_vecAtPoint_fst_eq_zero`](11-eq_zero_of_vecAtPoint_fst_eq_zero.md#frag-28e8be3d)
 
 **Used by:**
@@ -58,7 +59,7 @@ lemma norm_archCoords_pos {y : n → E} (hy_ne : y ≠ 0) : 0 < ‖V.archCoords 
   exact eq_zero_of_vecAtPoint_fst_eq_zero (w := Classical.ofNonempty)
     (funext fun i ↦ show V.archCoords y (Classical.ofNonempty, i) = 0 by simp [h_zero])
 ```
-<sub>`frag:bd9098d5` · L678–682 · uses [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d), [`eq_zero_of_vecAtPoint_fst_eq_zero`](11-eq_zero_of_vecAtPoint_fst_eq_zero.md#frag-28e8be3d)</sub>
+<sub>`frag:bd9098d5` · L678–682 · uses [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`eq_zero_of_vecAtPoint_fst_eq_zero`](11-eq_zero_of_vecAtPoint_fst_eq_zero.md#frag-28e8be3d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

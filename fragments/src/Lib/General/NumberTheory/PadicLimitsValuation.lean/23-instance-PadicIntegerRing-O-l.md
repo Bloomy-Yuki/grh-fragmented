@@ -37,6 +37,7 @@ content_hash: 6e40b965c93e
 
 **Depends on:**
 - [`PadicIntegerRing`](../../Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-0e44eed7) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
+- [`CoeffRing`](../CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -61,7 +62,7 @@ end Valuation
 
 end New
 ```
-<sub>`frag:44d68bdf` · L397–406 · uses [`PadicIntegerRing`](../../Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-0e44eed7)</sub>
+<sub>`frag:44d68bdf` · L397–406 · uses [`PadicIntegerRing`](../../Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-0e44eed7), [`CoeffRing`](../CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

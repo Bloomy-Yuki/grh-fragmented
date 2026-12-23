@@ -38,6 +38,8 @@ content_hash: 5e13ddf64105
 
 **Depends on:**
 - [`IsBaseAdapted`](../AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`PairFock`](../../DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`lineTermReal`](../Slices.lean/10-lineTermReal.md#frag-25f5f9b8) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`realTargetZeroTerm`](05-realTargetZeroTerm.md#frag-fd7c7559)
@@ -47,13 +49,17 @@ content_hash: 5e13ddf64105
 - [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`LineIndex`](../../../SiegelWeil/Tower/LineTerms.lean/07-LineIndex-and-1-more.md#frag-521ed842) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`lineTermSplitting`, `lineTermBasis`](../../../SiegelWeil/Tower/LineTerms.lean/13-lineTermSplitting-and-1-more.md#frag-f4321768) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
+- [`IsAdapted`](../IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`isAdapted_lineTermSplitting`](../../../SiegelWeil/Tower/LineTerms.lean/16-isAdapted_lineTermSplitting.md#frag-282c17d4) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`eq_of_integrated_zeroTerm_eq`](../Slices.lean/05-eq_of_integrated_zeroTerm_eq.md#frag-3adf951e) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`scaleIdele`](../../Construction/WeilData.lean/04-scaleIdele-and-1-more.md#frag-b518e7dd) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`𝒮`, `realCoord`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`zeroTerm`](../ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`homTarget`](../../DualPair/MixedModel.lean/05-homTarget.md#frag-f0a1b357) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`homSource`](../../DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`lineTerm`](../../../SiegelWeil/Tower/LineTerms.lean/02-lineRadical-and-2-more.md#frag-5e7b0e67) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
+- [`homSlice`](../../DualPair/MixedModel.lean/09-homSlice.md#frag-ca6d01d2) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`slice_zero`](../ZeroTerm.lean/07-slice_zero-and-5-more.md#frag-5674b44c) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`matrixToVec_zero`](../../DualPair/WeilAction.lean/02-vecToMatrix_matrixToVec-and-4-more.md#frag-5cb1ec74) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`lineTerm_eq_slice`](../../../SiegelWeil/Tower/LineTerms.lean/14-lineTerm_eq_slice.md#frag-f3a64c3f) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`MixedModel`](../FockSections.lean/02-MixedModel.md#frag-14b49c51) · `src/Lib/Weil/MixedModel/FockSections.lean`
@@ -64,9 +70,9 @@ content_hash: 5e13ddf64105
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`scaleIdele_fst_apply_ne_zero`](../Slices.lean/02-scaleIdele_fst_apply_ne_zero.md#frag-e16bc124) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`slice_integrated`](../Slices.lean/08-slice_integrated.md#frag-280ad750) · `src/Lib/Weil/MixedModel/Slices.lean`
-- [`homSlice`](../../DualPair/MixedModel.lean/09-homSlice.md#frag-ca6d01d2) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`homSlice_integrated_of_real`](06-homSlice_integrated_of_real.md#frag-0395eb8a)
 - [`isAdapted_homTarget`](04-isAdapted_homTarget.md#frag-572b9045)
+- [`projReal`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-b046fec5) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
 **Used by:**
 - [`exists_coneIntegrand_eq_smul`](../../../../New/Determinant/Exchange/ConeImage.lean/16-exists_coneIntegrand_eq_smul.md#frag-1b070acf) · `src/New/Determinant/Exchange/ConeImage.lean`
@@ -92,7 +98,7 @@ lemma lineTermReal_true_eq_realTargetZeroTerm [IsBaseAdapted A] [IsBaseAdapted X
     lineTermReal A X true a v =
       realTargetZeroTerm W X (realSlice A V' (((a, 0) : 𝔸 E) • X.kAdelic) v) := by
 ```
-<sub>`frag:41a556fc` · L140–149 · uses [`IsBaseAdapted`](../AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`PairFock`](../../DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`lineTermReal`](../Slices.lean/10-lineTermReal.md#frag-25f5f9b8), [`realTargetZeroTerm`](05-realTargetZeroTerm.md#frag-fd7c7559), [`New.Exchange.realSlice`](../Slices.lean/11-New.Exchange.realSlice.md#frag-eb97021e), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`kAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679)</sub>
+<sub>`frag:41a556fc` · L140–149 · uses [`IsBaseAdapted`](../AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`PairFock`](../../DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`lineTermReal`](../Slices.lean/10-lineTermReal.md#frag-25f5f9b8), [`realTargetZeroTerm`](05-realTargetZeroTerm.md#frag-fd7c7559), [`New.Exchange.realSlice`](../Slices.lean/11-New.Exchange.realSlice.md#frag-eb97021e), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -145,7 +151,7 @@ TODO(agent): one line saying what this block is.
   rw [← h_one, lineTerm, ite_eq_left rfl, ContinuousLinearMap.comp_apply, h_slice,
     zeroTerm_integrated (isAdapted_homTarget W X), ← h_vac, ← h_zero, realTargetZeroTerm]
 ```
-<sub>`frag:dc339633` · L151–183 · uses [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`LineIndex`](../../../SiegelWeil/Tower/LineTerms.lean/07-LineIndex-and-1-more.md#frag-521ed842), [`lineTermSplitting`](../../../SiegelWeil/Tower/LineTerms.lean/13-lineTermSplitting-and-1-more.md#frag-f4321768), [`lineTermBasis`](../../../SiegelWeil/Tower/LineTerms.lean/13-lineTermSplitting-and-1-more.md#frag-1865a3e2), [`isAdapted_lineTermSplitting`](../../../SiegelWeil/Tower/LineTerms.lean/16-isAdapted_lineTermSplitting.md#frag-282c17d4), [`eq_of_integrated_zeroTerm_eq`](../Slices.lean/05-eq_of_integrated_zeroTerm_eq.md#frag-3adf951e), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`scaleIdele`](../../Construction/WeilData.lean/04-scaleIdele-and-1-more.md#frag-b518e7dd) +22 more</sub>
+<sub>`frag:dc339633` · L151–183 · uses [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`LineIndex`](../../../SiegelWeil/Tower/LineTerms.lean/07-LineIndex-and-1-more.md#frag-521ed842), [`lineTermSplitting`](../../../SiegelWeil/Tower/LineTerms.lean/13-lineTermSplitting-and-1-more.md#frag-f4321768), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`IsAdapted`](../IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`lineTermBasis`](../../../SiegelWeil/Tower/LineTerms.lean/13-lineTermSplitting-and-1-more.md#frag-1865a3e2), [`isAdapted_lineTermSplitting`](../../../SiegelWeil/Tower/LineTerms.lean/16-isAdapted_lineTermSplitting.md#frag-282c17d4) +28 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

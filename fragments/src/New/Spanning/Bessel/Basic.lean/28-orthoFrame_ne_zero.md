@@ -37,6 +37,8 @@ content_hash: 62a6c380b5cd
 
 **Depends on:**
 - [`orthoFrame`](22-orthoFrame-and-1-more.md#frag-ce55e98e)
+- [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`one_le_norm_mul_norm_orthoFrame`](27-one_le_norm_mul_norm_orthoFrame.md#frag-5870df18)
 
 **Used by:**
@@ -57,7 +59,7 @@ content_hash: 62a6c380b5cd
 lemma orthoFrame_ne_zero : orthoFrame y a ≠ 0 := fun h_zero ↦
   zero_lt_one.not_ge (by simpa [h_zero] using one_le_norm_mul_norm_orthoFrame y a)
 ```
-<sub>`frag:0a94234d` · L456–457 · uses [`orthoFrame`](22-orthoFrame-and-1-more.md#frag-ce55e98e), [`one_le_norm_mul_norm_orthoFrame`](27-one_le_norm_mul_norm_orthoFrame.md#frag-5870df18)</sub>
+<sub>`frag:0a94234d` · L456–457 · uses [`orthoFrame`](22-orthoFrame-and-1-more.md#frag-ce55e98e), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`one_le_norm_mul_norm_orthoFrame`](27-one_le_norm_mul_norm_orthoFrame.md#frag-5870df18)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

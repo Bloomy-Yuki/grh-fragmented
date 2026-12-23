@@ -43,12 +43,16 @@ content_hash: b37407019887
 **Depends on:**
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`lineShift`](17-lineShift.md#frag-551b01e5)
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`ratMatrices`, `ratAdeles`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`mem_ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/16-mem_ratVectors-and-3-more.md#frag-bfb788b3) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`comp`](../../../Weil/MixedModel/IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`comp_kAdelic`](../../../Weil/MixedModel/ZeroTerm.lean/07-slice_zero-and-5-more.md#frag-4d59cc26) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`ActsOnFrame`](../../../Weil/MixedModel/IsotropicSplitting.lean/30-ActsOnFrame.md#frag-59ad676f) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
 - [`isContPeriodic_centreCoeff_lineShift`](23-isContPeriodic_centreCoeff_lineShift.md#frag-0566ab52)
@@ -58,6 +62,7 @@ content_hash: b37407019887
 - [`shiftedMean_apply_zero`](20-shiftedMean_apply_zero-and-3-more.md#frag-b1e5d3d4)
 - [`centreCoeff_eq_zero_of_shiftedMean_eq_zero`](33-centreCoeff_eq_zero_of_shiftedMean_eq_zero-and-1-more.md#frag-2ecc33a1)
 - [`borderedCentreCoeff_radicalElement_mul`](40-borderedCentreCoeff_radicalElement_mul.md#frag-f4b23d02)
+- [`isIntMatrix_of_shiftedMean_ne_zero`](../UnimodularCoefficients.lean/36-isIntMatrix_of_shiftedMean_ne_zero.md#frag-271e08d5) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-e5862fb6"></a>
@@ -73,7 +78,7 @@ lemma lineShift_add (a b : Matrix Unit p (𝔸 E)) :
     A.lineShift B (a + b) = A.lineShift B a * A.lineShift B b := by
   simp [lineShift, ← AddChar.map_add_eq_mul, fromBlocks_add]
 ```
-<sub>`frag:e5862fb6` · L369–371 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`lineShift`](17-lineShift.md#frag-551b01e5)</sub>
+<sub>`frag:e5862fb6` · L369–371 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`lineShift`](17-lineShift.md#frag-551b01e5), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +99,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma lineShift_zero : A.lineShift B 0 = 1 := by simp [lineShift]
 ```
-<sub>`frag:b3ad4ccd` · L374–374 · uses [`lineShift`](17-lineShift.md#frag-551b01e5)</sub>
+<sub>`frag:b3ad4ccd` · L374–374 · uses [`lineShift`](17-lineShift.md#frag-551b01e5), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +123,7 @@ lemma continuous_lineShift : Continuous (A.lineShift B) := by
   unfold lineShift
   fun_prop
 ```
-<sub>`frag:0e5d9fd8` · L377–380 · uses [`lineShift`](17-lineShift.md#frag-551b01e5)</sub>
+<sub>`frag:0e5d9fd8` · L377–380 · uses [`lineShift`](17-lineShift.md#frag-551b01e5), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -142,7 +147,7 @@ lemma lineShift_mem {a : Matrix Unit p (𝔸 E)} (ha : a ∈ ratMatrices E Unit 
   obtain ⟨a₀, rfl⟩ := ha
   simp [lineShift, mem_ratMatrices, ratAdeles]
 ```
-<sub>`frag:7b579b4b` · L383–386 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`lineShift`](17-lineShift.md#frag-551b01e5), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`mem_ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/16-mem_ratVectors-and-3-more.md#frag-bfb788b3), [`ratAdeles`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-f5e63ad5)</sub>
+<sub>`frag:7b579b4b` · L383–386 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`lineShift`](17-lineShift.md#frag-551b01e5), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`mem_ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/16-mem_ratVectors-and-3-more.md#frag-bfb788b3) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -170,7 +175,7 @@ lemma actsOnFrame_lineShift (a : Matrix Unit p (𝔸 E)) :
     Matrix.mul_add, fromCols_mul_fromBlocks, Matrix.mul_assoc, Matrix.add_mul,
     fromCols_mul_fromRows]
 ```
-<sub>`frag:e8cc5302` · L389–396 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`comp`](../../../Weil/MixedModel/IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5), [`lineShift`](17-lineShift.md#frag-551b01e5), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`comp_kAdelic`](../../../Weil/MixedModel/ZeroTerm.lean/07-slice_zero-and-5-more.md#frag-4d59cc26)</sub>
+<sub>`frag:e8cc5302` · L389–396 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`comp`](../../../Weil/MixedModel/IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`lineShift`](17-lineShift.md#frag-551b01e5), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`comp_kAdelic`](../../../Weil/MixedModel/ZeroTerm.lean/07-slice_zero-and-5-more.md#frag-4d59cc26) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,6 +40,8 @@ Names the two halves of the bound class: an upper bound $|F|\le e^{l}$ and a low
 - [`le_constantBound`](03-le_constantBound.md#frag-c1b11e9d)
 - [`r_odd`, `m_even`](06-dvd_levelPrime_sub_one-and-2-more.md#frag-9f1abee4)
 - [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
 - [`hasLogUpper_pow_ceilLogQ₁`](../../../Derivatives/Vacuum/ShortVectors.lean/37-hasLogUpper_pow_ceilLogQ1.md#frag-5177f15c) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
@@ -106,7 +108,7 @@ Upper bounds.
 /-- The upper bound `|F| ≤ exp l`; see `hasLogUpper_iff`. -/
 abbrev HasLogUpper : ℝ → outParam ℝ → Prop := D.HasLogBound true
 ```
-<sub>`frag:fd810c6c` · L187–190 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)</sub>
+<sub>`frag:fd810c6c` · L187–190 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +127,7 @@ Lower bounds.
 /-- The lower bound `exp l ≤ F`; see `hasLogLower_iff`. -/
 abbrev HasLogLower : ℝ → outParam ℝ → Prop := D.HasLogBound false
 ```
-<sub>`frag:d2c0b94d` · L193–194 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)</sub>
+<sub>`frag:d2c0b94d` · L193–194 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

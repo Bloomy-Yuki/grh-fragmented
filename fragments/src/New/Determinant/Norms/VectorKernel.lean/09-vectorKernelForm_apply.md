@@ -37,6 +37,7 @@ content_hash: 13e5b9e7c163
 
 **Depends on:**
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`vectorKernelForm`](08-vectorKernelForm.md#frag-c0738374)
 - [`vectorKernel`](03-vectorKernel.md#frag-a993023f)
@@ -57,7 +58,7 @@ content_hash: 13e5b9e7c163
 lemma vectorKernelForm_apply (g : G E O.signs) (h : Gf E n) :
     O.vectorKernelForm g h = O.vectorKernel g h := rfl
 ```
-<sub>`frag:389e3508` · L172–173 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`vectorKernelForm`](08-vectorKernelForm.md#frag-c0738374), [`vectorKernel`](03-vectorKernel.md#frag-a993023f)</sub>
+<sub>`frag:389e3508` · L172–173 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`vectorKernelForm`](08-vectorKernelForm.md#frag-c0738374), [`vectorKernel`](03-vectorKernel.md#frag-a993023f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

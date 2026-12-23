@@ -65,7 +65,7 @@ TODO(agent): one line saying what this block is.
 lemma fockMoment_integral_le :
     fockMoment N (integral ν F) ≤ ∫⁻ t : Y, fockMoment N (F t) ∂ν := by
 ```
-<sub>`frag:283cea84` · L174–178 · uses [`fockMoment`](02-fockMoment.md#frag-6dab8915)</sub>
+<sub>`frag:283cea84` · L174–178 · uses [`fockMoment`](02-fockMoment.md#frag-6dab8915), [`fockSpace`](../Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

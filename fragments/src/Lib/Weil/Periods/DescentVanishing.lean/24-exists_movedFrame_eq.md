@@ -46,6 +46,7 @@ content_hash: 26e8f8f1a568
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`frameWeight_ne_zero_iff`](23-frameWeight_ne_zero_iff.md#frag-b10a6c30)
 - [`witt_Ô_of_orthonormal`](../../../Adelic/Witt/WittTheorem.lean/24-witt_O-_of_orthonormal.md#frag-33854ffa) · `src/Lib/Adelic/Witt/WittTheorem.lean`
+- [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 
 **Used by:**
@@ -111,7 +112,7 @@ TODO(agent): one line saying what this block is.
     simpa [γInv, X, X', inclMatrix, Matrix.mul_apply, Matrix.one_apply] using congrFun₂ hdX i j
   exact ⟨γInv⁻¹, inv_mem hd_mem, by rw [movedFrame, inv_inv, h_frame, movedFrame]⟩
 ```
-<sub>`frag:79e1fb73` · L540–562 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`gram_invariant`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-66dc5145), [`IsIntMatrix`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`movedFrame`](19-firstFrame-and-5-more.md#frag-c478fa7c), [`firstFrame`](19-firstFrame-and-5-more.md#frag-6064eafe), [`frameWeight_ne_zero_iff`](23-frameWeight_ne_zero_iff.md#frag-b10a6c30) +3 more</sub>
+<sub>`frag:79e1fb73` · L540–562 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`gram_invariant`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-66dc5145), [`IsIntMatrix`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`movedFrame`](19-firstFrame-and-5-more.md#frag-c478fa7c), [`firstFrame`](19-firstFrame-and-5-more.md#frag-6064eafe), [`frameWeight_ne_zero_iff`](23-frameWeight_ne_zero_iff.md#frag-b10a6c30) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

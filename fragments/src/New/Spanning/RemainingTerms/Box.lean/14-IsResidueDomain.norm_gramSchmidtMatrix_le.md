@@ -38,6 +38,8 @@ content_hash: f608b689fe2d
 
 **Depends on:**
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsResidueDomain`](../../Unfolding/Setup.lean/14-IsResidueDomain.md#frag-61caf3cc) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`reducedPoints`, `ratTriangle`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-e9a7750f) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -50,6 +52,7 @@ content_hash: f608b689fe2d
 
 **Used by:**
 - [`IsResidueDomain.mem_frameBox`](15-IsResidueDomain.mem_frameBox.md#frag-81d22e1d)
+- [`exists_gramSchmidtMatrix_le`](../../Unfolding/Packing.lean/03-exists_gramSchmidtMatrix_le.md#frag-b49a089e) · `src/New/Spanning/Unfolding/Packing.lean`
 <!-- /frag:links -->
 
 <a id="frag-2dcc0eaf"></a>
@@ -69,7 +72,7 @@ lemma IsResidueDomain.norm_gramSchmidtMatrix_le [S.IsAdmissible] (hD : S.IsResid
     {y : InfinitePlace E → 𝔰.G₁} (hy : y ∈ S.reducedPoints D) (v : InfinitePlace E)
     (a b : Fin (𝔰.ϱ + 1)) : ‖gramSchmidtMatrix (y v) a b‖ ≤ S.b ^ 26 := by
 ```
-<sub>`frag:2dcc0eaf` · L288–294 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`IsResidueDomain`](../../Unfolding/Setup.lean/14-IsResidueDomain.md#frag-61caf3cc), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`reducedPoints`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-e9a7750f), [`gramSchmidtMatrix`](../../Bessel/Basic.lean/22-orthoFrame-and-1-more.md#frag-9745fe26)</sub>
+<sub>`frag:2dcc0eaf` · L288–294 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsResidueDomain`](../../Unfolding/Setup.lean/14-IsResidueDomain.md#frag-61caf3cc), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`reducedPoints`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-e9a7750f), [`gramSchmidtMatrix`](../../Bessel/Basic.lean/22-orthoFrame-and-1-more.md#frag-9745fe26)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +102,7 @@ TODO(agent): one line saying what this block is.
   · simp [ratTriangle_eq_one_apply_of_le y hba.le, hba.ne',
     pow_nonneg (zero_le_one.trans S.one_le_b)]
 ```
-<sub>`frag:eeccc5ab` · L296–305 · uses [`gramSchmidtMatrix`](../../Bessel/Basic.lean/22-orthoFrame-and-1-more.md#frag-9745fe26), [`ratTriangle`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-fe824889), [`basisScale`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-8deece9e), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`basisScale_ne_zero`](../../Unfolding/Setup.lean/09-basisScale_besselFrame-and-5-more.md#frag-1658b939), [`norm_basisScale_div_le_one`](13-norm_basisScale_div_le_one.md#frag-7752ffb1), [`ratTriangle_eq_one_apply_of_le`](11-ratTriangle_eq_one_apply_of_le.md#frag-cb56a4f4)</sub>
+<sub>`frag:eeccc5ab` · L296–305 · uses [`gramSchmidtMatrix`](../../Bessel/Basic.lean/22-orthoFrame-and-1-more.md#frag-9745fe26), [`ratTriangle`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-fe824889), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`basisScale`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-8deece9e), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`basisScale_ne_zero`](../../Unfolding/Setup.lean/09-basisScale_besselFrame-and-5-more.md#frag-1658b939), [`norm_basisScale_div_le_one`](13-norm_basisScale_div_le_one.md#frag-7752ffb1) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

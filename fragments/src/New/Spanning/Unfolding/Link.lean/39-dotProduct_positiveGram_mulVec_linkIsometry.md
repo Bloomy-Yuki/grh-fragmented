@@ -38,6 +38,8 @@ content_hash: fa3c753224c7
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`linkIsometry`](37-linkIsometry.md#frag-b2e98c85)
 - [`positiveGram`](19-isotropicSpan-and-5-more.md#frag-77d7213a)
@@ -72,7 +74,7 @@ theorem dotProduct_positiveGram_mulVec_linkIsometry (γ : S.G E) (a b : 𝔰.Mid
   rw [linkIsometry_linkSource hp, linkIsometry_linkSource hq,
     form_linkSource_eq_form_linkTarget hp hq]
 ```
-<sub>`frag:88d92081` · L745–753 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`linkIsometry`](37-linkIsometry.md#frag-b2e98c85), [`positiveGram`](19-isotropicSpan-and-5-more.md#frag-77d7213a), [`exists_mem_link_linkSource_eq`](38-linkIsometry_linkSource-and-1-more.md#frag-b9f9e254), [`linkIsometry_linkSource`](38-linkIsometry_linkSource-and-1-more.md#frag-0c266c8a), [`form_linkSource_eq_form_linkTarget`](24-form_linkSource_eq_form_linkTarget.md#frag-aea68629)</sub>
+<sub>`frag:88d92081` · L745–753 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`linkIsometry`](37-linkIsometry.md#frag-b2e98c85), [`positiveGram`](19-isotropicSpan-and-5-more.md#frag-77d7213a), [`exists_mem_link_linkSource_eq`](38-linkIsometry_linkSource-and-1-more.md#frag-b9f9e254), [`linkIsometry_linkSource`](38-linkIsometry_linkSource-and-1-more.md#frag-0c266c8a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

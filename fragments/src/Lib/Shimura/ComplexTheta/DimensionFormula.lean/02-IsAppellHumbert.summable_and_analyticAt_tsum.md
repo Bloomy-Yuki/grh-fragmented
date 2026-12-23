@@ -38,6 +38,8 @@ content_hash: b2c3ed2b1989
 
 **Depends on:**
 - [`FinComplexSpace`](../AppellHumbertData.lean/04-FinComplexSpace.md#frag-1003025b) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`analyticAt_of_eventually_differentiableAt`](../../../General/Analysis/HolomorphicIntegrals.lean/13-analyticAt_of_eventually_differentiableAt.md#frag-68d42b43) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 - [`New.eventually_differentiableAt_integral`](../../../General/Analysis/HolomorphicIntegrals.lean/18-New.eventually_differentiableAt_integral.md#frag-3ce3777d) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 - [`integral_count_eq_tsum`](../../../Adelic/QuotientMeasure/Basic.lean/15-measurePreserving_count-and-1-more.md#frag-46b6b6cc) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
@@ -72,7 +74,7 @@ lemma IsAppellHumbert.summable_and_analyticAt_tsum {P : Type*} {b : P} [FinCompl
     Summable (term (b, p)) ∧ AnalyticAt ℂ (fun q : P × StrongDual ℂ V × V × V ↦ tsum (term q))
       (b, p) := by
 ```
-<sub>`frag:dcf8f3e0` · L66–81 · uses [`FinComplexSpace`](../AppellHumbertData.lean/04-FinComplexSpace.md#frag-1003025b)</sub>
+<sub>`frag:dcf8f3e0` · L66–81 · uses [`FinComplexSpace`](../AppellHumbertData.lean/04-FinComplexSpace.md#frag-1003025b), [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -156,7 +158,7 @@ TODO(agent): one line saying what this block is.
         dominated)
   simpa [integral_count_eq_tsum] using h_analytic_integral
 ```
-<sub>`frag:f69ff7ce` · L83–146 · uses [`analyticAt_of_eventually_differentiableAt`](../../../General/Analysis/HolomorphicIntegrals.lean/13-analyticAt_of_eventually_differentiableAt.md#frag-68d42b43), [`New.eventually_differentiableAt_integral`](../../../General/Analysis/HolomorphicIntegrals.lean/18-New.eventually_differentiableAt_integral.md#frag-3ce3777d), [`integral_count_eq_tsum`](../../../Adelic/QuotientMeasure/Basic.lean/15-measurePreserving_count-and-1-more.md#frag-46b6b6cc)</sub>
+<sub>`frag:f69ff7ce` · L83–146 · uses [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`analyticAt_of_eventually_differentiableAt`](../../../General/Analysis/HolomorphicIntegrals.lean/13-analyticAt_of_eventually_differentiableAt.md#frag-68d42b43), [`New.eventually_differentiableAt_integral`](../../../General/Analysis/HolomorphicIntegrals.lean/18-New.eventually_differentiableAt_integral.md#frag-3ce3777d), [`integral_count_eq_tsum`](../../../Adelic/QuotientMeasure/Basic.lean/15-measurePreserving_count-and-1-more.md#frag-46b6b6cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

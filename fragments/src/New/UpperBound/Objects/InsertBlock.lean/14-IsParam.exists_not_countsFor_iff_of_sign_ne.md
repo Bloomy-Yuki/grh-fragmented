@@ -38,6 +38,8 @@ content_hash: cfe2db2a7dff
 
 **Depends on:**
 - [`IsParam`](05-IsParam.md#frag-cf21d840)
+- [`CentreSystem`](02-CentreSystem.md#frag-9f0f3b5f)
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`CountsFor`, `lowering`, `sign`](03-block-and-6-more.md#frag-a5ca7bcc)
 
 **Used by:**
@@ -63,7 +65,7 @@ lemma IsParam.exists_not_countsFor_iff_of_sign_ne (hl : X.IsParam B σ l) {x x' 
   apply h_sign_ne
   rw [hl.sign_eq, hl.sign_eq, sign, sign, filter_congr h_same]
 ```
-<sub>`frag:4f380ce8` · L236–244 · uses [`IsParam`](05-IsParam.md#frag-cf21d840), [`CountsFor`](03-block-and-6-more.md#frag-a5ca7bcc), [`lowering`](03-block-and-6-more.md#frag-0661507e), [`sign`](03-block-and-6-more.md#frag-fc7c0408)</sub>
+<sub>`frag:4f380ce8` · L236–244 · uses [`IsParam`](05-IsParam.md#frag-cf21d840), [`CentreSystem`](02-CentreSystem.md#frag-9f0f3b5f), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`CountsFor`](03-block-and-6-more.md#frag-a5ca7bcc), [`lowering`](03-block-and-6-more.md#frag-0661507e), [`sign`](03-block-and-6-more.md#frag-fc7c0408)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 05f34170482a
 **Source:** [`src/New/Spanning/Frames/Levels.lean` L309–314](../../../../../../src/New/Spanning/Frames/Levels.lean#L309-L314) · **File overview:** [Levels.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorIndexEnum`](07-floorModulus-and-2-more.md#frag-c8119e45)
 
 **Used by:**
@@ -59,7 +60,7 @@ lemma floorIndexEnum_injective (a : Fin 𝔰.ϱ) : Injective (floorIndexEnum a) 
     simpa [floorIndexEnum, Injective] using this
   exact ⟨fun c hc ↦ hc.ne, fun c hc ↦ hc.ne'⟩
 ```
-<sub>`frag:23e0d81f` · L309–314 · uses [`floorIndexEnum`](07-floorModulus-and-2-more.md#frag-c8119e45)</sub>
+<sub>`frag:23e0d81f` · L309–314 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorIndexEnum`](07-floorModulus-and-2-more.md#frag-c8119e45)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

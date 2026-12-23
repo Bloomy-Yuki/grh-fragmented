@@ -62,6 +62,7 @@ content_hash: 1a35710811ca
 - [`pairWeil_apply`](../WeilAction.lean/11-pairChar_apply-and-2-more.md#frag-fe02d217) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`col_rankOneMaps_mem_latticeBall`](07-col_rankOneMaps_mem_latticeBall.md#frag-e9715329)
 - [`isotropic_span_rankOneMaps`](08-isotropic_span_rankOneMaps.md#frag-3655fbb7)
+- [`IsShortPair.invariant_span`](10-IsShortPair.invariant_span.md#frag-569584c8)
 - [`Space.exists_eq_subspaceMean`](../ShortIsotropicVectors.lean/22-Space.exists_eq_subspaceMean.md#frag-a168ae68) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
 - [`integrated_schrodingerOp`](../../MixedModel/NamedData.lean/04-integrated_schrodingerOp.md#frag-9b41af4f) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`map_schrodingerOp_eq_zero_of_invariant`](../ShortIsotropicVectors.lean/09-map_schrodingerOp_eq_zero_of_invariant.md#frag-886bf185) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
@@ -70,6 +71,11 @@ content_hash: 1a35710811ca
 - [`Space.subspaceMean_rho`](../ShortIsotropicVectors.lean/23-Space.subspaceMean_rho.md#frag-6f958424) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
 - [`Space.mem_adelicPoints_span_col_iff`](05-Space.mem_adelicPoints_span_col_iff.md#frag-18f8f83e)
 - [`quotMean_const_mul`](../../../Adelic/QuotientMeasure/Basic.lean/35-norm_quotMean_le-and-2-more.md#frag-a21fecda) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
+- [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`latticeBall`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-0719ed8a) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space.subspaceMean`](../ShortIsotropicVectors.lean/18-Space.subspaceMean.md#frag-2e6bab7b) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
+- [`Space.compactSpace_adelicPoints_quotient`](../ShortIsotropicVectors.lean/17-Space.compactSpace_adelicPoints_quotient.md#frag-26f90124) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
 
 **Used by:**
 - [`exists_norm_pairWeil_schrodingerOp_mul_pow_le`](12-exists_norm_pairWeil_schrodingerOp_mul_pow_le.md#frag-09551dd4)
@@ -162,7 +168,7 @@ TODO(agent): one line saying what this block is.
     h_short k |t| _ Z Λ Λ₀ (abs_nonneg t) h_ball rfl h_iso h_inv h_mean v hv
   rwa [_root_.sub_apply, h_zero, sub_zero, ← ContinuousLinearMap.comp_apply, ← hΛ] at h_bound
 ```
-<sub>`frag:11f36ef3` · L281–318 · uses [`Space.exists_norm_sub_subspaceMean_le`](../ShortIsotropicVectors.lean/28-Space.exists_norm_sub_subspaceMean_le.md#frag-dda6ff7c), [`Space.schrodingerOp_mem_finitePart`](../../MixedModel/NamedData.lean/19-Space.schrodingerOp_mem_finitePart_of_mem-and-1-more.md#frag-a12380b8), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`G.onHom`](../Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551), [`Space.rankOneMaps`](02-Space.rankOneMaps.md#frag-1c0b442b), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) +19 more</sub>
+<sub>`frag:11f36ef3` · L281–318 · uses [`Space.exists_norm_sub_subspaceMean_le`](../ShortIsotropicVectors.lean/28-Space.exists_norm_sub_subspaceMean_le.md#frag-dda6ff7c), [`Space.schrodingerOp_mem_finitePart`](../../MixedModel/NamedData.lean/19-Space.schrodingerOp_mem_finitePart_of_mem-and-1-more.md#frag-a12380b8), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`G.onHom`](../Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551), [`Space.rankOneMaps`](02-Space.rankOneMaps.md#frag-1c0b442b), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) +25 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

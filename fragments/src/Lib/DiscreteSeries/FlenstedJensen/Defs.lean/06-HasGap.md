@@ -35,9 +35,11 @@ content_hash: dbd64fcca0d3
 <!-- frag:links -->
 **Source:** [`src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean` L178–186](../../../../../../src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean#L178-L186) · **File overview:** [Defs.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`HCParam`](05-HCParam-and-3-more.md#frag-52a433a9)
 
 **Used by:**
+- [`IsHCParam.hasGap`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/22-IsHCParam.hasGap.md#frag-c877aabb) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`prod_noncompact_neg`](../../Character/FormalDegree.lean/07-prod_noncompact_neg.md#frag-823a441b) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
 - [`add_smul_lowerCount_lt`](../../Character/FormalDegree.lean/09-add_smul_lowerCount_lt.md#frag-523c1746) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
 - [`two_mul_numeratorExponent`](../../Character/FormalDegree.lean/15-two_mul_numeratorExponent.md#frag-7ed1efda) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
@@ -109,6 +111,7 @@ content_hash: dbd64fcca0d3
 - [`IsBlockRule`](../../Theta/BlockRule.lean/03-IsBlockRule.md#frag-128da08a) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
 - [`shiftedEntry_injective`, `even_shiftedEntry_add_sub_one`](../../Theta/BlockRule.lean/09-shiftedEntry_injective-and-1-more.md#frag-4135e85c) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
 - [`isMatch_std_iff`](../../Theta/BlockRule.lean/12-isMatch_std_iff.md#frag-c99d8ee6) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
+- [`IsBlockRule.neg`](../../Theta/BlockRule.lean/18-IsBlockRule.neg.md#frag-b1d8e78b) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
 - [`IsBlockRule.shift`](../../Theta/BlockRule.lean/20-IsBlockRule.shift.md#frag-3372026e) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
 - [`isBlockRule_iff_of_offsets`](../../Theta/BlockRule.lean/22-isBlockRule_iff_of_offsets.md#frag-0063beb6) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
 - [`isBlockRule_iff_of_character`](../../Theta/BlockRule.lean/23-isBlockRule_iff_of_character.md#frag-250a3b35) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
@@ -120,7 +123,26 @@ content_hash: dbd64fcca0d3
 - [`exists_bump_integratedRep_eq`](../../Theta/LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-485d01dc) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 - [`exists_weightMinors_neg_paramAddRho_eq_cexp`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/13-exists_weightMinors_neg_paramAddRho_eq_cexp.md#frag-fdbf3ea4) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
 - [`flenstedJensen_reducedExp`](../../../../New/Appendix/DiscreteSeries/OneMinor.lean/10-flenstedJensen_reducedExp.md#frag-bb7a09bc) · `src/New/Appendix/DiscreteSeries/OneMinor.lean`
+- [`New.Data.exists_eq_zero_of_orthogonal_gridLevelForms`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/20-New.Data.exists_eq_zero_of_orthogonal_gridLevelForms.md#frag-698bc3f9) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`exists_isHCParam_of_le`](../../../../New/Determinant/AuxiliaryForms/RegularParameters.lean/06-exists_isHCParam_of_le.md#frag-63656fc0) · `src/New/Determinant/AuxiliaryForms/RegularParameters.lean`
+- [`exists_isHCParam_of_hasGap`](../../../../New/Determinant/AuxiliaryForms/RegularParameters.lean/07-exists_isHCParam_of_hasGap.md#frag-3a01f2e8) · `src/New/Determinant/AuxiliaryForms/RegularParameters.lean`
+- [`exists_heckeAlgebra_eq_mul_inner_of_hasSum_rallisTerm`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/05-exists_heckeAlgebra_eq_mul_inner_of_hasSum_rallisTerm.md#frag-c27b4428) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`trace_heckeOnGood_eq_sum`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/06-trace_heckeOnGood_eq_sum.md#frag-47de7889) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`trace_mul_tupleIdem_eq`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/07-trace_mul_tupleIdem_eq.md#frag-6bc59586) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`trace_heckeOnGood_eq`, `charpoly_heckeOnGood_eq`, `det_heckeOnGood_eq`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/08-trace_heckeOnGood_eq-and-2-more.md#frag-7a87e65b) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`exists_hecke_eq_rallisOperator`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/09-exists_hecke_eq_rallisOperator.md#frag-8dbeddfa) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`rallisOnGood`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/10-rallisOnGood.md#frag-4fdfb8c9) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`coe_rallisOnGood_apply`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/11-coe_rallisOnGood_apply.md#frag-cbc3d268) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`det_rallisOnGood_eq`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/12-det_rallisOnGood_eq.md#frag-528714c1) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`trace_heckeOnGood_eq_finrank`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/13-trace_heckeOnGood_eq_finrank.md#frag-988c131d) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`finrank_goodForms_inf_eigenPart_eq`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/14-finrank_goodForms_inf_eigenPart_eq.md#frag-4761f7dd) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`goodForms_inf_eigenPart_eq_bot_of_eq_bot`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/15-goodForms_inf_eigenPart_eq_bot_of_eq_bot.md#frag-23e878b7) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
 - [`IsParam.hasGap`](../../../../New/UpperBound/Objects/InsertBlock.lean/15-IsParam.hasGap.md#frag-a5f33c57) · `src/New/UpperBound/Objects/InsertBlock.lean`
+- [`hasGap_gridParam`](../../../../New/UpperBound/Objects/Parameters.lean/40-hasGap_gridParam.md#frag-4b9ed18d) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`hasGap_signsY_paramW`](../../../../New/UpperBound/Objects/Rows.lean/25-instance-D.spaceW-D.m-.IsStd-and-1-more.md#frag-21c09565) · `src/New/UpperBound/Objects/Rows.lean`
+- [`hasGap_paramW`](../../../../New/UpperBound/Objects/Rows.lean/26-hasGap_paramW.md#frag-4ce873e7) · `src/New/UpperBound/Objects/Rows.lean`
+- [`isCuspKernel_typeKernel_paramW`](../../../../New/UpperBound/Objects/Rows.lean/27-isCuspKernel_typeKernel_paramW.md#frag-ce1d13af) · `src/New/UpperBound/Objects/Rows.lean`
+- [`instance {V : Space D.E D.RowIndex s} : Module.Finite ℂ (D.…`](../../../../New/UpperBound/Objects/Rows.lean/28-instance-V-Space-D.E-D.RowIndex-s-Module.Finite-C-D.md#frag-65164805) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
 <a id="frag-7c793ca7"></a>
@@ -142,7 +164,7 @@ class HasGap (h : outParam ℕ) where
   /-- Entries of `λ` with different signs `ε` are at least `h` apart. -/
   gap (i j : n) : ε i ≠ ε j → 2 * h ≤ |l i - l j|
 ```
-<sub>`frag:7c793ca7` · L178–186</sub>
+<sub>`frag:7c793ca7` · L178–186 · uses [`HCParam`](05-HCParam-and-3-more.md#frag-52a433a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

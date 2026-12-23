@@ -38,8 +38,12 @@ content_hash: c4de1d4c2693
 
 **Depends on:**
 - [`FrobGroup`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
-- [`letterTeich`](05-Letter-and-5-more.md#frag-2b634752)
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`letterTeich`, `Letter`](05-Letter-and-5-more.md#frag-2b634752)
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4)
+- [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7)
+- [`Coeffs`](06-Coeffs.md#frag-44653798)
 - [`letterProj`](13-kisinModule-and-9-more.md#frag-8951ef17)
 - [`induction`](../../ArtinSchreierSequence.lean/09-induction-and-2-more.md#frag-9f332f02) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 - [`smul_eq_val_smul`](20-mem_letterPart_iff_mulZeta-and-2-more.md#frag-e99e92f8)
@@ -49,6 +53,7 @@ content_hash: c4de1d4c2693
 - [`gal_smul_letterProj`](22-gal_smul_letterProj.md#frag-59350947)
 - [`phi_pow_smul_mem_letterPart_iff`](26-gal_smul_mem_letterPart-and-3-more.md#frag-7d330a88)
 - [`phi_pow_smul_constantAt`](../../../../New/Congruences/Lifting/CupProductBound.lean/23-mem_liftIdeal_iff-and-2-more.md#frag-3852f0a9) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`aeval_tameMultiplier_pow_mul_mem_liftIdeal`](../../../../New/Congruences/Lifting/TameCharts.lean/08-aeval_tameMultiplier_pow_mul_mem_liftIdeal.md#frag-493b576a) · `src/New/Congruences/Lifting/TameCharts.lean`
 <!-- /frag:links -->
 
 <a id="frag-1617aa80"></a>
@@ -70,7 +75,7 @@ lemma smul_letterProj {m : FrobGroup Γ}
     frobGroup_smul_smul]
   | h_add x y hx hy => simp [hx, hy]
 ```
-<sub>`frag:1617aa80` · L487–495 · uses [`FrobGroup`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3), [`letterTeich`](05-Letter-and-5-more.md#frag-2b634752), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`letterProj`](13-kisinModule-and-9-more.md#frag-8951ef17), [`induction`](../../ArtinSchreierSequence.lean/09-induction-and-2-more.md#frag-9f332f02), [`smul_eq_val_smul`](20-mem_letterPart_iff_mulZeta-and-2-more.md#frag-e99e92f8), [`frobGroup_smul_smul`](10-frobGroup_smul_smul.md#frag-3b4cd8af)</sub>
+<sub>`frag:1617aa80` · L487–495 · uses [`FrobGroup`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`letterTeich`](05-Letter-and-5-more.md#frag-2b634752), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`Letter`](05-Letter-and-5-more.md#frag-4adbc929), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

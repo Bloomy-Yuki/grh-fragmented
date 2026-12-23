@@ -36,6 +36,7 @@ content_hash: 08ecb7811b04
 **Source:** [`src/Lib/Weil/MixedModel/IsotropicSplitting.lean` L345–365](../../../../../../src/Lib/Weil/MixedModel/IsotropicSplitting.lean#L345-L365) · **File overview:** [IsotropicSplitting.lean](README.md)
 
 **Depends on:**
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Exchange.hyperbolicSum`](15-Exchange.hyperbolicSum.md#frag-0d56ca49)
 - [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
 
@@ -78,7 +79,7 @@ def Exchange.splittingOfGram (M : Matrix n ((p ⊕ p) ⊕ n₀) E)
 
 end New
 ```
-<sub>`frag:773c5a14` · L345–365 · uses [`Exchange.hyperbolicSum`](15-Exchange.hyperbolicSum.md#frag-0d56ca49), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)</sub>
+<sub>`frag:773c5a14` · L345–365 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Exchange.hyperbolicSum`](15-Exchange.hyperbolicSum.md#frag-0d56ca49), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

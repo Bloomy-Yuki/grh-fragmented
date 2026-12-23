@@ -38,15 +38,19 @@ content_hash: 26f202167853
 
 **Depends on:**
 - [`ClassEdges`](18-ClassEdges.md#frag-5d8d5fc9)
+- [`Gf`, `localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localGL`](02-valuationRingAt-and-1-more.md#frag-0a431e22)
-- [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`HeckeEdges`](19-HeckeEdges.md#frag-287c7fd4)
+- [`FinPlace.IsSplit`](../../../../Lib/Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`atPlace_embFin`](04-atPlace_embFin.md#frag-87c3264c)
 - [`embFin_rationalPart`](22-embFin_rationalPart.md#frag-933a6b36)
 - [`atPlace_ofSplitPlace_of_ne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-1a4dce28) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`atPlace_mem_localIntGL_of_isLevel`](20-atPlace_mem_localIntGL_of_isLevel.md#frag-32ea6285)
+- [`Gf.atPlace`](../../../../Lib/Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle`](36-isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle.md#frag-e7c8835c)
 <!-- /frag:links -->
 
 <a id="frag-808aba29"></a>
@@ -64,7 +68,7 @@ lemma localGL_rationalPart_mem_localIntGL (e : ClassEdges K l k r) {v : FinPlace
     (hpv : (p : 𝓞 E) ∈ v.asIdeal) (hv : v ≠ l) (hv_star : star v ≠ l) :
     localGL v (C.rationalPart e) ∈ localIntGL n v := by
 ```
-<sub>`frag:808aba29` · L416–420 · uses [`ClassEdges`](18-ClassEdges.md#frag-5d8d5fc9), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localGL`](02-valuationRingAt-and-1-more.md#frag-0a431e22), [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9)</sub>
+<sub>`frag:808aba29` · L416–420 · uses [`ClassEdges`](18-ClassEdges.md#frag-5d8d5fc9), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localGL`](02-valuationRingAt-and-1-more.md#frag-0a431e22), [`HeckeEdges`](19-HeckeEdges.md#frag-287c7fd4), [`FinPlace.IsSplit`](../../../../Lib/Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +95,7 @@ TODO(agent): one line saying what this block is.
   exact mul_mem (mul_mem (C.rep_mem_integralAbove x v hpv)
     (inv_mem (atPlace_mem_localIntGL_of_isLevel _ v))) (inv_mem (C.rep_mem_integralAbove _ v hpv))
 ```
-<sub>`frag:c028d4db` · L422–428 · uses [`localGL`](02-valuationRingAt-and-1-more.md#frag-0a431e22), [`atPlace_embFin`](04-atPlace_embFin.md#frag-87c3264c), [`embFin_rationalPart`](22-embFin_rationalPart.md#frag-933a6b36), [`atPlace_ofSplitPlace_of_ne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-1a4dce28), [`atPlace_mem_localIntGL_of_isLevel`](20-atPlace_mem_localIntGL_of_isLevel.md#frag-32ea6285)</sub>
+<sub>`frag:c028d4db` · L422–428 · uses [`localGL`](02-valuationRingAt-and-1-more.md#frag-0a431e22), [`HeckeEdges`](19-HeckeEdges.md#frag-287c7fd4), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`FinPlace.IsSplit`](../../../../Lib/Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`atPlace_embFin`](04-atPlace_embFin.md#frag-87c3264c), [`embFin_rationalPart`](22-embFin_rationalPart.md#frag-933a6b36), [`atPlace_ofSplitPlace_of_ne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-1a4dce28) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

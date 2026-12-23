@@ -36,6 +36,7 @@ content_hash: 2a575caf1854
 **Source:** [`src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean` L55–65](../../../../../../src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean#L55-L65) · **File overview:** [EichlerShimura.lean](README.md)
 
 **Depends on:**
+- [`PointFunctor`](../../../Cohomology/Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`frobPow`](../../../General/Algebra/AbsIntegrallyClosed.lean/02-frobPow-and-2-more.md#frag-5161ff89) · `src/Lib/General/Algebra/AbsIntegrallyClosed.lean`
 
 **Used by:**
@@ -65,7 +66,7 @@ def frobEnd : U ⟶ U where
     congr 3
     aesop
 ```
-<sub>`frag:74b59075` · L55–65 · uses [`frobPow`](../../../General/Algebra/AbsIntegrallyClosed.lean/02-frobPow-and-2-more.md#frag-5161ff89)</sub>
+<sub>`frag:74b59075` · L55–65 · uses [`PointFunctor`](../../../Cohomology/Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`frobPow`](../../../General/Algebra/AbsIntegrallyClosed.lean/02-frobPow-and-2-more.md#frag-5161ff89)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,7 +38,9 @@ content_hash: 06c2cd321127
 
 **Depends on:**
 - [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`normBall`](11-normBall.md#frag-985d1b41)
+- [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 - [`mem_normBall`](12-mem_normBall.md#frag-f79cb8bf)
 - [`exists_smul_thetaNorm_eq`](15-exists_smul_thetaNorm_eq.md#frag-21149ac1)
 
@@ -67,7 +69,7 @@ lemma mem_of_mem_normBall (h_le : L ≤ L₀) [IsFullRankLattice L₀]
     (h_shift : ∀ u ∈ B.dualLattice (L := L₀), B.thetaShift u f ∈ M) (hg : g ∈ G.normBall f) :
     g ∈ M := by
 ```
-<sub>`frag:a69e1f3f` · L438–446 · uses [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`normBall`](11-normBall.md#frag-985d1b41)</sub>
+<sub>`frag:a69e1f3f` · L438–446 · uses [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`normBall`](11-normBall.md#frag-985d1b41), [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +100,7 @@ TODO(agent): one line saying what this block is.
   have hc : v c ≤ 1 := by simpa [h_norm, G.thetaNorm_pos hf hf_ne] using hg_le
   exact M.smul_mem ⟨c, hc⟩ hx
 ```
-<sub>`frag:2d66ed40` · L448–458 · uses [`mem_normBall`](12-mem_normBall.md#frag-f79cb8bf), [`exists_smul_thetaNorm_eq`](15-exists_smul_thetaNorm_eq.md#frag-21149ac1)</sub>
+<sub>`frag:2d66ed40` · L448–458 · uses [`mem_normBall`](12-mem_normBall.md#frag-f79cb8bf), [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`exists_smul_thetaNorm_eq`](15-exists_smul_thetaNorm_eq.md#frag-21149ac1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

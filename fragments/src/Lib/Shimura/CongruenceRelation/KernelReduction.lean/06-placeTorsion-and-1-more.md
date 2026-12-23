@@ -157,7 +157,7 @@ noncomputable def placeTorsionMap : placeTorsion x C →ₗ[𝓞 E] placeTorsion
   map_add' := by simp [comp_add]
   map_smul' := by simp
 ```
-<sub>`frag:7cab8159` · L296–301 · uses [`placeTorsion`](#frag-2535d930), [`map`](../../../General/Geometry/PointsOfProperSchemes.lean/02-map.md#frag-57e53949), [`ModuleObj`](../../AbelianScheme/Basic.lean/03-ModuleObj.md#frag-97bb3d1b)</sub>
+<sub>`frag:7cab8159` · L296–301 · uses [`placeTorsion`](#frag-2535d930), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`map`](../../../General/Geometry/PointsOfProperSchemes.lean/02-map.md#frag-57e53949), [`ModuleObj`](../../AbelianScheme/Basic.lean/03-ModuleObj.md#frag-97bb3d1b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

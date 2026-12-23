@@ -37,11 +37,12 @@ content_hash: 5f5ec3975dbd
 **Source:** [`src/Lib/General/Geometry/EtaleCharts.lean` L490–527](../../../../../../src/Lib/General/Geometry/EtaleCharts.lean#L490-L527) · **File overview:** [EtaleCharts.lean](README.md)
 
 **Depends on:**
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b)
+- [`EtaleChart`](05-EtaleChart.md#frag-02e7344c)
 - [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa)
 - [`EtaleChart.fieldLocus_eq_of_le_locus`](26-EtaleChart.point_mem_locus-and-1-more.md#frag-af2d8cd3)
 - [`isOpenSubfunctor_fieldLocus`](11-isOpenSubfunctor_fieldLocus.md#frag-e3121c08)
-- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`CommAlg.toAway`](24-CommAlg.toAway.md#frag-6f35e793)
 - [`CommAlg.exists_toAway_comp_iff`](25-CommAlg.exists_toAway_comp_iff.md#frag-0c11a2c0)
 - [`IsOpenSubfunctor.exists_basicOpen`](10-IsOpenSubfunctor.exists_basicOpen.md#frag-061accf4)
@@ -64,7 +65,7 @@ TODO(agent): one line saying what this block is.
 lemma EtaleChart.isOpenSubfunctor_of_le_locus {V : Subfunctor X} (h_le : V ≤ a.locus)
     (hV : IsOpenSubfunctor (V.preimage a.locus.ι)) : IsOpenSubfunctor V := by
 ```
-<sub>`frag:810eb8f1` · L490–493 · uses [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b), [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa)</sub>
+<sub>`frag:810eb8f1` · L490–493 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b), [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +118,7 @@ TODO(agent): one line saying what this block is.
   rw [X.map_comp_apply]
   exact h_sub B ω (isUnit_of_mul_isUnit_left hψr)
 ```
-<sub>`frag:36c223ef` · L495–527 · uses [`EtaleChart.fieldLocus_eq_of_le_locus`](26-EtaleChart.point_mem_locus-and-1-more.md#frag-af2d8cd3), [`isOpenSubfunctor_fieldLocus`](11-isOpenSubfunctor_fieldLocus.md#frag-e3121c08), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b), [`CommAlg.toAway`](24-CommAlg.toAway.md#frag-6f35e793), [`CommAlg.exists_toAway_comp_iff`](25-CommAlg.exists_toAway_comp_iff.md#frag-0c11a2c0), [`IsOpenSubfunctor.exists_basicOpen`](10-IsOpenSubfunctor.exists_basicOpen.md#frag-061accf4)</sub>
+<sub>`frag:36c223ef` · L495–527 · uses [`EtaleChart.fieldLocus_eq_of_le_locus`](26-EtaleChart.point_mem_locus-and-1-more.md#frag-af2d8cd3), [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`isOpenSubfunctor_fieldLocus`](11-isOpenSubfunctor_fieldLocus.md#frag-e3121c08), [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b), [`CommAlg.toAway`](24-CommAlg.toAway.md#frag-6f35e793), [`CommAlg.exists_toAway_comp_iff`](25-CommAlg.exists_toAway_comp_iff.md#frag-0c11a2c0), [`IsOpenSubfunctor.exists_basicOpen`](10-IsOpenSubfunctor.exists_basicOpen.md#frag-061accf4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

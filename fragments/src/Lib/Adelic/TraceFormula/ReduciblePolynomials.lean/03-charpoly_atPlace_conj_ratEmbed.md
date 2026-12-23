@@ -106,7 +106,7 @@ TODO(agent): one line saying what this block is.
       rw [charpoly_map, Polynomial.map_map]
       rfl
 ```
-<sub>`frag:3f9d0d87` · L72–85 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`xFin`](../../Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`embFin`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360), [`coe_embFin`](../../Adeles/StrongApproximation.lean/05-coe_embFin-and-1-more.md#frag-e9e9be6f), [`evalAt`](../../Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f)</sub>
+<sub>`frag:3f9d0d87` · L72–85 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`xFin`](../../Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`embFin`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360), [`coe_embFin`](../../Adeles/StrongApproximation.lean/05-coe_embFin-and-1-more.md#frag-e9e9be6f), [`evalAt`](../../Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

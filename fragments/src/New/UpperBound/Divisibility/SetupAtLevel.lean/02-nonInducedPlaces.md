@@ -38,6 +38,8 @@ content_hash: d16554a43424
 **Depends on:**
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`, `Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`inducedPlace`](../MarkedPrimes.lean/02-inducedPlace.md#frag-d7cab9e8) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 
 **Used by:**
@@ -83,7 +85,7 @@ open scoped Classical in
 def nonInducedPlaces : Finset (FinPlace D.E) :=
   univ.image fun τ : D.Φ ↦ star (D.inducedPlace τ)
 ```
-<sub>`frag:dadef0a9` · L35–38 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`inducedPlace`](../MarkedPrimes.lean/02-inducedPlace.md#frag-d7cab9e8)</sub>
+<sub>`frag:dadef0a9` · L35–38 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`inducedPlace`](../MarkedPrimes.lean/02-inducedPlace.md#frag-d7cab9e8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

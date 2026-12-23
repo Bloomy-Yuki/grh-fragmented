@@ -38,6 +38,8 @@ content_hash: 0aefd44ca0c8
 
 **Depends on:**
 - [`E`, `q₁`, `b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
 - [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
@@ -77,7 +79,7 @@ theorem exists_short_isTightFrame_coprime :
         ((∃ i : Fin D.q₁, P.ζ D.towerExp ^ i.val = y) ∨ ∃ i : I, v i = y) ∧
         P.HasUnitLinearForm D.towerExp p y := by
 ```
-<sub>`frag:96e7b82c` · L819–833 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`q₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b), [`HasUnitLinearForm`](28-HasUnitLinearForm.md#frag-088d8bb1)</sub>
+<sub>`frag:96e7b82c` · L819–833 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +115,7 @@ TODO(agent): one line saying what this block is.
   · exact .inl ⟨⟨0, zero_lt_one.trans hq₁⟩, pow_zero _⟩
   · exact .inr ⟨i₀, hi₀⟩
 ```
-<sub>`frag:b1fd02ec` · L835–850 · uses [`exists_isTightFrame_coprime`](26-exists_isTightFrame_coprime.md#frag-6c57e9a3), [`q₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97), [`one_lt_q₁`](22-exists_pow_add_conj_pow_eq_intCast-and-1-more.md#frag-5db22977), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`le_b_of_eq_dualResolutionFactor`](38-le_b_of_eq_dualResolutionFactor.md#frag-2a876418), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b), [`dualVector`](14-ceilLogQ1-and-2-more.md#frag-28a5b286) +2 more</sub>
+<sub>`frag:b1fd02ec` · L835–850 · uses [`exists_isTightFrame_coprime`](26-exists_isTightFrame_coprime.md#frag-6c57e9a3), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`q₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97), [`one_lt_q₁`](22-exists_pow_add_conj_pow_eq_intCast-and-1-more.md#frag-5db22977), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`le_b_of_eq_dualResolutionFactor`](38-le_b_of_eq_dualResolutionFactor.md#frag-2a876418), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,14 +37,14 @@ content_hash: 41f57a57298a
 **Source:** [`src/Lib/DiscreteSeries/Character/FormalDegree.lean` L366–390](../../../../../../src/Lib/DiscreteSeries/Character/FormalDegree.lean#L366-L390) · **File overview:** [FormalDegree.lean](README.md)
 
 **Depends on:**
-- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`, `compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`numeratorExponent`](14-numeratorExponent.md#frag-39374a81)
 - [`alternant`](../WeylCharacterFormula.lean/06-alternant-and-1-more.md#frag-c5a3ed4e) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`_root_.New.HCParam.lowerCount`, `_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`two_mul_numeratorExponent`](15-two_mul_numeratorExponent.md#frag-7ed1efda)
 - [`lowerCount_neg_compactForm_lt`](13-lowerCount_neg_compactForm_lt.md#frag-9453f9b7)
 - [`coeff_mul_alternant_of_level_le`](10-coeff_mul_alternant_of_level_le.md#frag-f450da0e)
-- [`_root_.New.HCParam.rootProd`, `_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`level_add_lt_of_coeff_ne_zero`](17-level_add_lt_of_coeff_ne_zero.md#frag-98b9d9b0)
 
 **Used by:**
@@ -71,7 +71,7 @@ lemma coeff_pow_mul_alternant_one_of_level_le [Nonempty n] {ε : n → ℤˣ} {l
     ((-l).rootProd Ne ^ (4 * card n ^ 2) * alternant 1 (numeratorExponent l)).coeff γ =
       ((-l).rootProd Ne ^ (4 * card n ^ 2) * alternant ε (numeratorExponent l)).coeff γ := by
 ```
-<sub>`frag:5c37a93f` · L366–375 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`numeratorExponent`](14-numeratorExponent.md#frag-39374a81), [`alternant`](../WeylCharacterFormula.lean/06-alternant-and-1-more.md#frag-c5a3ed4e)</sub>
+<sub>`frag:5c37a93f` · L366–375 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`numeratorExponent`](14-numeratorExponent.md#frag-39374a81), [`alternant`](../WeylCharacterFormula.lean/06-alternant-and-1-more.md#frag-c5a3ed4e), [`compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-64577e40), [`_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869), [`_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +105,7 @@ TODO(agent): one line saying what this block is.
   simpa [rootProd, lowerCount.eq_unfold, hh] using
     level_add_lt_of_coeff_ne_zero hgap Ne κ (γ := β) (by simpa [rootProd] using hβ)
 ```
-<sub>`frag:83bec417` · L377–390 · uses [`numeratorExponent`](14-numeratorExponent.md#frag-39374a81), [`two_mul_numeratorExponent`](15-two_mul_numeratorExponent.md#frag-7ed1efda), [`lowerCount_neg_compactForm_lt`](13-lowerCount_neg_compactForm_lt.md#frag-9453f9b7), [`coeff_mul_alternant_of_level_le`](10-coeff_mul_alternant_of_level_le.md#frag-f450da0e), [`_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155), [`_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869), [`level_add_lt_of_coeff_ne_zero`](17-level_add_lt_of_coeff_ne_zero.md#frag-98b9d9b0)</sub>
+<sub>`frag:83bec417` · L377–390 · uses [`numeratorExponent`](14-numeratorExponent.md#frag-39374a81), [`two_mul_numeratorExponent`](15-two_mul_numeratorExponent.md#frag-7ed1efda), [`lowerCount_neg_compactForm_lt`](13-lowerCount_neg_compactForm_lt.md#frag-9453f9b7), [`coeff_mul_alternant_of_level_le`](10-coeff_mul_alternant_of_level_le.md#frag-f450da0e), [`_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155), [`_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869), [`level_add_lt_of_coeff_ne_zero`](17-level_add_lt_of_coeff_ne_zero.md#frag-98b9d9b0), [`compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-64577e40)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

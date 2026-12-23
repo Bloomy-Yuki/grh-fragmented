@@ -36,6 +36,8 @@ content_hash: 33eebaec91ee
 **Source:** [`src/New/UpperBound/Divisibility/JetExponent.lean` L361–369](../../../../../../src/New/UpperBound/Divisibility/JetExponent.lean#L361-L369) · **File overview:** [JetExponent.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`, `k`, `x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`lowBoxes`](02-lowColumns-and-3-more.md#frag-542ee1f4)
 - [`mul_weight_le_lowBoxes`](09-mul_weight_le_lowBoxes.md#frag-07c84bb1)
@@ -64,7 +66,7 @@ lemma mul_posPart_weight_le (hj : j < D.m) (τ τ' : D.Φ) {z : ℝ} (hz : 0 < z
   rw [posPart_def, posPart_def, mul_max_of_nonneg _ _ (Nat.cast_nonneg _), mul_zero, mul_sub]
   grind [lowBoxes_le hj τ', show 0 ≤ D.x ^ 60 by positivity]
 ```
-<sub>`frag:25dd729d` · L361–369 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`lowBoxes`](02-lowColumns-and-3-more.md#frag-542ee1f4), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`mul_weight_le_lowBoxes`](09-mul_weight_le_lowBoxes.md#frag-07c84bb1), [`lowBoxes_le`](11-lowBoxes_le.md#frag-db3eb786)</sub>
+<sub>`frag:25dd729d` · L361–369 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`lowBoxes`](02-lowColumns-and-3-more.md#frag-542ee1f4), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`mul_weight_le_lowBoxes`](09-mul_weight_le_lowBoxes.md#frag-07c84bb1), [`lowBoxes_le`](11-lowBoxes_le.md#frag-db3eb786)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

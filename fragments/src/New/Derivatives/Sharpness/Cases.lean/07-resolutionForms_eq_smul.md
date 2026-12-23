@@ -37,6 +37,7 @@ content_hash: a5dce6296d2d
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`Parameters.resolutionForms`, `taylorScale`, `resolutionVectors`](04-Parameters.resolutionForms-and-2-more.md#frag-d6c1d59c)
 - [`daggerForms`](../../FormalGroup/Resolution.lean/07-daggerForms.md#frag-d839a180) · `src/New/Derivatives/FormalGroup/Resolution.lean`
@@ -69,7 +70,7 @@ lemma resolutionForms_eq_smul (D : Data P) {w : J → D.E} :
     phi_resolutionVectors, ← map_mul ιₚ, map_div₀ (starRingEnd ℂ)]
   rw [mul_assoc, mul_div_cancel₀ _ ((map_ne_zero _).2 D.coe_piMBar_ne_zero)]
 ```
-<sub>`frag:a1a05957` · L155–165 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Parameters.resolutionForms`](04-Parameters.resolutionForms-and-2-more.md#frag-d6c1d59c), [`taylorScale`](04-Parameters.resolutionForms-and-2-more.md#frag-d46697b1), [`daggerForms`](../../FormalGroup/Resolution.lean/07-daggerForms.md#frag-d839a180), [`resolutionVectors`](04-Parameters.resolutionForms-and-2-more.md#frag-ac1d76e2), [`dagger`](../../FormalGroup/Resolution.lean/02-dagger-and-1-more.md#frag-4f78a951), [`phi_resolutionVectors`](05-piMBar_mul_conj-and-3-more.md#frag-a4a5216e) +1 more</sub>
+<sub>`frag:a1a05957` · L155–165 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Parameters.resolutionForms`](04-Parameters.resolutionForms-and-2-more.md#frag-d6c1d59c), [`taylorScale`](04-Parameters.resolutionForms-and-2-more.md#frag-d46697b1), [`daggerForms`](../../FormalGroup/Resolution.lean/07-daggerForms.md#frag-d839a180), [`resolutionVectors`](04-Parameters.resolutionForms-and-2-more.md#frag-ac1d76e2), [`dagger`](../../FormalGroup/Resolution.lean/02-dagger-and-1-more.md#frag-4f78a951) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

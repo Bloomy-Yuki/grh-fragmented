@@ -42,6 +42,7 @@ content_hash: 376161fc077c
 - [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`heckeCoeff`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`AutChar.HasWeight`](../../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`New.AlgHeckeChar.heckeChar`](02-New.AlgHeckeChar.heckeChar.md#frag-bf7303b0)
 - [`exists_hasWeight_of_prod_eq_one`](../../../ClassField/HeckeCharacter/Basic.lean/36-exists_hasWeight_of_prod_eq_one.md#frag-7a5359f4) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`pow_torsionOrder_eq_one`](../../../ClassField/HeckeCharacter/Basic.lean/27-pow_torsionOrder_eq_one.md#frag-bb9c65a1) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`divStar`](../../../ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
@@ -82,7 +83,7 @@ lemma New.AutChar.exists_pair_heckeCoeff_ne {E : Type} [Field E] [CMType E] [Wei
         heckeCoeff ((h 0).toAlgebraic k j).heckeChar ∅ w ≠
           heckeCoeff ((h 1).toAlgebraic k j').heckeChar ∅ w := by
 ```
-<sub>`frag:1cfeb866` · L112–128 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`heckeCoeff`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7)</sub>
+<sub>`frag:1cfeb866` · L112–128 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`heckeCoeff`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7), [`AutChar.HasWeight`](../../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`New.AlgHeckeChar.heckeChar`](02-New.AlgHeckeChar.heckeChar.md#frag-bf7303b0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

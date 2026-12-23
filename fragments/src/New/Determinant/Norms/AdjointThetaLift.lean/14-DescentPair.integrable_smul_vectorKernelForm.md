@@ -39,6 +39,7 @@ content_hash: 13e43354cd06
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`FitsParams`](../../../UpperBound/Objects/AuxiliaryPair.lean/38-FitsParams.md#frag-021606db) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`vectorKernelForm`](../VectorKernel.lean/08-vectorKernelForm.md#frag-c0738374) · `src/New/Determinant/Norms/VectorKernel.lean`
@@ -49,6 +50,7 @@ content_hash: 13e43354cd06
 
 **Used by:**
 - [`DescentPair.thetaLift_eq_integral`](16-DescentPair.thetaLift_eq_integral.md#frag-6402cd93)
+- [`inner_adjoint_glue_goodLift_eq_integral`](../../../OneLift/ComparisonOperator/GluingMaps.lean/30-inner_adjoint_glue_goodLift_eq_integral.md#frag-6fd1ef11) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 <!-- /frag:links -->
 
 <a id="frag-6f9b73b6"></a>
@@ -68,7 +70,7 @@ lemma DescentPair.integrable_smul_vectorKernelForm [WeilData E] [Nonempty r]
     MeasureTheory.Integrable (fun g : G E O.signs ↦ y g • O.vectorKernelForm g)
       O.W.quotMeasure := by
 ```
-<sub>`frag:6f9b73b6` · L366–372 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FitsParams`](../../../UpperBound/Objects/AuxiliaryPair.lean/38-FitsParams.md#frag-021606db), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`vectorKernelForm`](../VectorKernel.lean/08-vectorKernelForm.md#frag-c0738374)</sub>
+<sub>`frag:6f9b73b6` · L366–372 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FitsParams`](../../../UpperBound/Objects/AuxiliaryPair.lean/38-FitsParams.md#frag-021606db), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`vectorKernelForm`](../VectorKernel.lean/08-vectorKernelForm.md#frag-c0738374)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +102,7 @@ TODO(agent): one line saying what this block is.
   simp only [normalizedDescent_eq_inner_vectorKernelForm, inner_conj_symm, ← inner_smul_right,
     b.sum_repr']
 ```
-<sub>`frag:85b00045` · L374–385 · uses [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`normalizedDescent`](../../../UpperBound/Objects/AuxiliaryPair.lean/21-normalizedDescent.md#frag-a4acd2ba), [`DescentPair.isForm_normalizedDescent`](13-DescentPair.isForm_normalizedDescent.md#frag-53849389), [`normalizedDescent_eq_inner_vectorKernelForm`](../VectorKernel.lean/10-normalizedDescent_eq_inner_vectorKernelForm.md#frag-f2a2e25c)</sub>
+<sub>`frag:85b00045` · L374–385 · uses [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`normalizedDescent`](../../../UpperBound/Objects/AuxiliaryPair.lean/21-normalizedDescent.md#frag-a4acd2ba), [`DescentPair.isForm_normalizedDescent`](13-DescentPair.isForm_normalizedDescent.md#frag-53849389), [`normalizedDescent_eq_inner_vectorKernelForm`](../VectorKernel.lean/10-normalizedDescent_eq_inner_vectorKernelForm.md#frag-f2a2e25c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 7ee33fc474ec
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`dyadicShell`](05-dyadicShell.md#frag-205bf484)
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`norm_apply_le_l2_opNorm`](../../../../Lib/General/Analysis/GaussianIntegral.lean/02-l2_opNorm_single-and-2-more.md#frag-5e01aac4) · `src/Lib/General/Analysis/GaussianIntegral.lean`
@@ -57,7 +58,7 @@ TODO(agent): one line saying what this block is.
 /-- Every position lies in a dyadic shell. -/
 lemma exists_mem_dyadicShell (x : 𝔰.G₁) : ∃ i : ℕ, x ∈ dyadicShell 𝔰 i := by
 ```
-<sub>`frag:c07d57fe` · L100–101 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`dyadicShell`](05-dyadicShell.md#frag-205bf484)</sub>
+<sub>`frag:c07d57fe` · L100–101 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`dyadicShell`](05-dyadicShell.md#frag-205bf484)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -84,7 +85,7 @@ TODO(agent): one line saying what this block is.
     ⟨l, fun a c ↦ (hB a c).trans hl.le⟩
   exact ⟨Nat.find h_bound, Nat.isLeast_find h_bound⟩
 ```
-<sub>`frag:c7366cc7` · L103–109 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`norm_apply_le_l2_opNorm`](../../../../Lib/General/Analysis/GaussianIntegral.lean/02-l2_opNorm_single-and-2-more.md#frag-5e01aac4)</sub>
+<sub>`frag:c7366cc7` · L103–109 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`norm_apply_le_l2_opNorm`](../../../../Lib/General/Analysis/GaussianIntegral.lean/02-l2_opNorm_single-and-2-more.md#frag-5e01aac4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

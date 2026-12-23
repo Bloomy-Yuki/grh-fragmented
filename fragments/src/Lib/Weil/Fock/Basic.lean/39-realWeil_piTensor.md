@@ -36,11 +36,15 @@ content_hash: 4594e9c88ddc
 **Source:** [`src/Lib/Weil/Fock/Basic.lean` L967–981](../../../../../../src/Lib/Weil/Fock/Basic.lean#L967-L981) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
-- [`realWeil`](22-fockSpace-and-4-more.md#frag-43bbac1f)
+- [`realWeil`, `fockSpace`](22-fockSpace-and-4-more.md#frag-43bbac1f)
 - [`blockU`](37-blockU.md#frag-4e7042e6)
+- [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`piTensor`](33-piTensor.md#frag-8746ce8b)
+- [`ext`](../../Construction/HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-433397df) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`realAction`](21-realAction.md#frag-c33e927c)
+- [`weilRep`](../../Construction/WeilOperators.lean/12-weilRep.md#frag-8d8dcc3b) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`realMultiplier`](09-realMultiplier.md#frag-908ff84c)
+- [`integrated_apply_eq_integral`](../../Construction/HeisenbergModel.lean/33-Rep.map_integrated-and-4-more.md#frag-300403b1) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`realVac`](03-realVac-and-2-more.md#frag-2d111554)
 - [`realHeisenberg`](02-realHeisenberg.md#frag-3a63bbef)
 - [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -65,7 +69,7 @@ TODO(agent): one line saying what this block is.
 lemma realWeil_piTensor :
     realWeil (blockU u) (piTensor v) = piTensor fun τ : T ↦ realWeil (u τ) (v τ) := by
 ```
-<sub>`frag:e824389b` · L967–970 · uses [`realWeil`](22-fockSpace-and-4-more.md#frag-43bbac1f), [`blockU`](37-blockU.md#frag-4e7042e6), [`piTensor`](33-piTensor.md#frag-8746ce8b)</sub>
+<sub>`frag:e824389b` · L967–970 · uses [`realWeil`](22-fockSpace-and-4-more.md#frag-43bbac1f), [`blockU`](37-blockU.md#frag-4e7042e6), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`piTensor`](33-piTensor.md#frag-8746ce8b), [`fockSpace`](22-fockSpace-and-4-more.md#frag-847e0d4f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +99,7 @@ TODO(agent): one line saying what this block is.
   simp [mulVec, blockDiagonal, realHeisenberg, diagonal, signMatrix, dotProduct, sum_prod_type,
     ← exp_sum, ← sum_div, MeasurableEquiv.curry_apply_eq]
 ```
-<sub>`frag:5cb639ae` · L972–981 · uses [`realAction`](21-realAction.md#frag-c33e927c), [`realMultiplier`](09-realMultiplier.md#frag-908ff84c), [`realVac`](03-realVac-and-2-more.md#frag-2d111554), [`realHeisenberg`](02-realHeisenberg.md#frag-3a63bbef), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`_root_.MeasurableEquiv.curry_apply_eq`](31-_root_.MeasurableEquiv.curry_apply_eq.md#frag-a8e8811c)</sub>
+<sub>`frag:5cb639ae` · L972–981 · uses [`ext`](../../Construction/HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-433397df), [`realAction`](21-realAction.md#frag-c33e927c), [`weilRep`](../../Construction/WeilOperators.lean/12-weilRep.md#frag-8d8dcc3b), [`realMultiplier`](09-realMultiplier.md#frag-908ff84c), [`integrated_apply_eq_integral`](../../Construction/HeisenbergModel.lean/33-Rep.map_integrated-and-4-more.md#frag-300403b1), [`realVac`](03-realVac-and-2-more.md#frag-2d111554), [`realHeisenberg`](02-realHeisenberg.md#frag-3a63bbef), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

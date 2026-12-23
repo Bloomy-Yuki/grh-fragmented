@@ -37,6 +37,7 @@ content_hash: c896df1bc5ee
 
 **Depends on:**
 - [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsIntegralUnit`](../../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-9d5f0150) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`residueAt_eq_zero`, `isUnit_iff_residueAt_ne_zero`](14-evalPlaces_mem_O-and-2-more.md#frag-e76a9824)
 - [`isIntegralUnit_iff_isUnit`](../../../Adelic/Adeles/LocalFactors.lean/20-isIntegralUnit_iff_isUnit.md#frag-b721b66c) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
@@ -62,7 +63,7 @@ TODO(agent): one line saying what this block is.
 lemma isIntegralUnit_iff_v_eq_one {t : LocProd P} :
     IsIntegralUnit t ↔ ∀ i : P, Valued.v (t i) = 1 := by
 ```
-<sub>`frag:c197d302` · L362–364 · uses [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`IsIntegralUnit`](../../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-9d5f0150)</sub>
+<sub>`frag:c197d302` · L362–364 · uses [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsIntegralUnit`](../../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-9d5f0150)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +92,7 @@ TODO(agent): one line saying what this block is.
   · intro h_val
     exact (h_unit_iff (mem_O_locProd.mpr fun i ↦ (h_val i).le)).mpr fun i ↦ (h_val i).ge
 ```
-<sub>`frag:3189e9c2` · L366–374 · uses [`IsIntegralUnit`](../../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-9d5f0150), [`residueAt_eq_zero`](14-evalPlaces_mem_O-and-2-more.md#frag-e76a9824), [`isIntegralUnit_iff_isUnit`](../../../Adelic/Adeles/LocalFactors.lean/20-isIntegralUnit_iff_isUnit.md#frag-b721b66c), [`isUnit_iff_residueAt_ne_zero`](14-evalPlaces_mem_O-and-2-more.md#frag-d3e86545), [`mem_O_locProd`](../../../Adelic/Adeles/LocalFactors.lean/23-mem_O_locProd.md#frag-df9b73f1)</sub>
+<sub>`frag:3189e9c2` · L366–374 · uses [`IsIntegralUnit`](../../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-9d5f0150), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`residueAt_eq_zero`](14-evalPlaces_mem_O-and-2-more.md#frag-e76a9824), [`isIntegralUnit_iff_isUnit`](../../../Adelic/Adeles/LocalFactors.lean/20-isIntegralUnit_iff_isUnit.md#frag-b721b66c), [`isUnit_iff_residueAt_ne_zero`](14-evalPlaces_mem_O-and-2-more.md#frag-d3e86545), [`mem_O_locProd`](../../../Adelic/Adeles/LocalFactors.lean/23-mem_O_locProd.md#frag-df9b73f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

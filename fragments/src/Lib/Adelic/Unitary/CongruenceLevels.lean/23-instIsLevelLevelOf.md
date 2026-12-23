@@ -38,6 +38,8 @@ content_hash: 2fb995864563
 **Depends on:**
 - [`IsLevel`](../Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levelOf`](18-IsConjApart-and-2-more.md#frag-84196329)
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelOf_le_stdLevel`](19-levelOf_le_stdLevel-and-1-more.md#frag-5ee67208)
 - [`isOpen_levelOf`](22-isOpen_levelOf.md#frag-6ef8b3dc)
 
@@ -59,7 +61,7 @@ instance instIsLevelLevelOf [Finite ι] : IsLevel (levelOf w H) where
   le := levelOf_le_stdLevel
   isOpen := isOpen_levelOf
 ```
-<sub>`frag:ba29be56` · L337–341 · uses [`IsLevel`](../Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`levelOf`](18-IsConjApart-and-2-more.md#frag-84196329), [`levelOf_le_stdLevel`](19-levelOf_le_stdLevel-and-1-more.md#frag-5ee67208), [`isOpen_levelOf`](22-isOpen_levelOf.md#frag-6ef8b3dc)</sub>
+<sub>`frag:ba29be56` · L337–341 · uses [`IsLevel`](../Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`levelOf`](18-IsConjApart-and-2-more.md#frag-84196329), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`levelOf_le_stdLevel`](19-levelOf_le_stdLevel-and-1-more.md#frag-5ee67208), [`isOpen_levelOf`](22-isOpen_levelOf.md#frag-6ef8b3dc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

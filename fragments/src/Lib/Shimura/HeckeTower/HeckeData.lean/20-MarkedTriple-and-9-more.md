@@ -179,6 +179,8 @@ content_hash: 84cb20421980
 - [`New.Variety.Model.aeval_heckePoly_eq_zero_of_isEigenQuotient`](../../Eigenspace.lean/10-New.Variety.Model.aeval_heckePoly_eq_zero_of_isEigenQuotient.md#frag-6e1fadda) · `src/Lib/Shimura/Eigenspace.lean`
 - [`New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient`](../../Eigenspace.lean/11-New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient.md#frag-6308ece5) · `src/Lib/Shimura/Eigenspace.lean`
 - [commands](../Model.lean/03-entryConj.md#frag-af24422a) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`tauHecke`](../Model.lean/23-tauHecke.md#frag-400edc6f) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`asAlgebraHom_tauHecke_mem_levelSpace`](../Model.lean/24-asAlgebraHom_tauHecke_mem_levelSpace.md#frag-33ea4691) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`Model.IsHeckeAction`](../Model.lean/27-Model.IsHeckeAction.md#frag-f365ee14) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`Model.eventually_cosetSum_mul_prod_of_legPullback_comp`](../Model.lean/28-Model.eventually_cosetSum_mul_prod_of_legPullback_comp.md#frag-d5d4f05a) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`Model.exists_isHeckeAction`](../Model.lean/29-Model.exists_isHeckeAction.md#frag-5235db44) · `src/Lib/Shimura/HeckeTower/Model.lean`
@@ -230,7 +232,7 @@ instance {Z : Type} : MulAction (GL n E) (MarkedTriple K Z) :=
   @mulAction _ _ _ _ (.compHom _ toFinGL)
     (@mulAction _ _ _ _ (.compHom _ MulAut.conj) (.ofEndHom 1))
 ```
-<sub>`frag:ef6610da` · L319–321 · uses [`MarkedTriple`](#frag-e8735504), [`toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9)</sub>
+<sub>`frag:ef6610da` · L319–321 · uses [`MarkedTriple`](#frag-e8735504), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

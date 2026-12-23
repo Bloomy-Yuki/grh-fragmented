@@ -38,9 +38,9 @@ content_hash: a8624435dd05
 
 **Depends on:**
 - [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
+- [`𝔸f`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7)
 - [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`neighbourCoeff`](09-neighbourAxis-and-4-more.md#frag-91d9d274)
 - [`idem_conjClosure_eq_add_star`, `idem_mul_star`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/19-idem_mul_star-and-1-more.md#frag-7ffd3292) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`IsSplitSquarefree.isConjDisjoint`, `star_idem_mul_self`](11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-db0443bc)
@@ -70,7 +70,7 @@ lemma idem_conjClosure_mul_neighbourCoeff (hπ : IsSplitSquarefree P (N : E) π)
     grind [idem_mul_self (P : Set (FinPlace E)), star_idem_mul_self (P : Set (FinPlace E)),
       idem_mul_star hπ.isConjDisjoint]
 ```
-<sub>`frag:0707a39d` · L457–466 · uses [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`neighbourCoeff`](09-neighbourAxis-and-4-more.md#frag-91d9d274), [`idem_conjClosure_eq_add_star`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/19-idem_mul_star-and-1-more.md#frag-7ffd3292), [`IsSplitSquarefree.isConjDisjoint`](11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-db0443bc), [`idem_mul_self`](../../../../Lib/Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5) +2 more</sub>
+<sub>`frag:0707a39d` · L457–466 · uses [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`neighbourCoeff`](09-neighbourAxis-and-4-more.md#frag-91d9d274), [`idem_conjClosure_eq_add_star`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/19-idem_mul_star-and-1-more.md#frag-7ffd3292), [`IsSplitSquarefree.isConjDisjoint`](11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-db0443bc) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

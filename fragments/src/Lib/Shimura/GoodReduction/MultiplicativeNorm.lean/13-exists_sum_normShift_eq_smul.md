@@ -37,7 +37,9 @@ content_hash: a7346b1b7632
 **Source:** [`src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean` L270–323](../../../../../../src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean#L270-L323) · **File overview:** [MultiplicativeNorm.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`MulKernel`, `multiplier`, `normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-6a4caa9c) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`quotMean`, `IsContPeriodic`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`isAppellHumbert`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`exists_averagedPullback_eq_smul`](12-exists_averagedPullback_eq_smul.md#frag-91e6d705)
@@ -46,7 +48,7 @@ content_hash: a7346b1b7632
 - [`quotMean_comp`](../../../Adelic/QuotientMeasure/Basic.lean/40-quotMean_comp.md#frag-9b712ecf) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`isContPeriodic_poincareSeries`](../GaussSums.lean/20-isContPeriodic_poincareSeries.md#frag-d0917a6e) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`action_isInvertible`](../GaussSums.lean/06-action_isInvertible.md#frag-4e8af63f) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
-- [`quotMean_translate`](../../../Adelic/QuotientMeasure/Basic.lean/38-IsContPeriodic.integrable_out-and-1-more.md#frag-2e41a049) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
+- [`quotMean_translate`, `IsContPeriodic.integrable_out`](../../../Adelic/QuotientMeasure/Basic.lean/38-IsContPeriodic.integrable_out-and-1-more.md#frag-2e41a049) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
 - [`exists_theta_identity`](16-exists_theta_identity.md#frag-4f7675a6)
@@ -76,7 +78,7 @@ lemma exists_sum_normShift_eq_smul (hd : star c = d)
       ∀ t ∈ B.thetaSpace h.multiplier,
         (∑ z : h.MulKernel d, h.normShift (F d z.out)) (t ∘ F c ∘ (F d).inverse) = μ • t := by
 ```
-<sub>`frag:717f9a24` · L270–283 · uses [`MulKernel`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-6a4caa9c), [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`isAppellHumbert`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f), [`multiplier`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-dcac8d20), [`normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca)</sub>
+<sub>`frag:717f9a24` · L270–283 · uses [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`MulKernel`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-6a4caa9c), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`isAppellHumbert`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f), [`multiplier`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-dcac8d20), [`normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -135,7 +137,7 @@ TODO(agent): one line saying what this block is.
       (integral_finsetSum _ fun z _ ↦ (h.isContPeriodic_poincareSeries c z.out).integrable_out).symm
     _ = μ := by simp [sum_G, diag_pullback, diag_mean]
 ```
-<sub>`frag:91f01d77` · L285–323 · uses [`exists_averagedPullback_eq_smul`](12-exists_averagedPullback_eq_smul.md#frag-91e6d705), [`multiplier`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-dcac8d20), [`MulKernel`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-6a4caa9c), [`normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca), [`isAppellHumbert`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f), [`ThetaTori.normalizedShift`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6), [`poincareSeries_add`](../GaussSums.lean/19-poincareSeries_add.md#frag-8cd11a84), [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4) +6 more</sub>
+<sub>`frag:91f01d77` · L285–323 · uses [`exists_averagedPullback_eq_smul`](12-exists_averagedPullback_eq_smul.md#frag-91e6d705), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`multiplier`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-dcac8d20), [`MulKernel`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-6a4caa9c), [`normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca), [`isAppellHumbert`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f), [`ThetaTori.normalizedShift`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,11 @@ content_hash: 613e790d5815
 
 **Depends on:**
 - [`IsSharp`](../Doubling.lean/07-IsSharp.md#frag-8d23a03e) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`weilMatrixCoeff`](../Doubling.lean/06-cosetTerm-and-2-more.md#frag-cd72de87) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`isOpen_stdLevel`](../../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7ff2595c) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -59,7 +64,7 @@ TODO(agent): one line saying what this block is.
 /-- If the finite datum `F` is sharp for the group `J`, then `J` is open. -/
 lemma IsSharp.isOpen_level (hF : IsSharp b S₀ F J c) : IsOpen (J : Set (Gf E n)) := by
 ```
-<sub>`frag:7cd3570f` · L103–104 · uses [`IsSharp`](../Doubling.lean/07-IsSharp.md#frag-8d23a03e), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006)</sub>
+<sub>`frag:7cd3570f` · L103–104 · uses [`IsSharp`](../Doubling.lean/07-IsSharp.md#frag-8d23a03e), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +93,7 @@ TODO(agent): one line saying what this block is.
       (ite_eq_right (mt And.left h_not))
   exact J.isOpen_of_mem_nhds (mem_nhds_iff.2 ⟨U, h_sub, h_open, h_one⟩)
 ```
-<sub>`frag:37e4ee68` · L106–114 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`weilMatrixCoeff`](../Doubling.lean/06-cosetTerm-and-2-more.md#frag-cd72de87), [`isOpen_stdLevel`](../../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7ff2595c), [`stdLevel_le_localLevel`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/09-stdLevel_le_localLevel.md#frag-0e5e2479)</sub>
+<sub>`frag:37e4ee68` · L106–114 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`weilMatrixCoeff`](../Doubling.lean/06-cosetTerm-and-2-more.md#frag-cd72de87), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`isOpen_stdLevel`](../../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7ff2595c), [`stdLevel_le_localLevel`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/09-stdLevel_le_localLevel.md#frag-0e5e2479)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

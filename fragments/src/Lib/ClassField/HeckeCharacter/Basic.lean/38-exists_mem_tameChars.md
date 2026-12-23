@@ -72,7 +72,7 @@ lemma exists_mem_tameChars (χ : unitary (𝔸 E) ⧸ (rationalU1 ⊔ integralU1
     ∃ μ : tameChars S, ∀ u : unitary (𝔸 E),
       ((μ.val.fst : unitary (𝔸 E) →ₜ* Circle) u : ℂ) = χ ↑u := by
 ```
-<sub>`frag:4e8b682a` · L696–703 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`rationalU1`](09-rationalU1.md#frag-b7ddfb71), [`integralU1`](10-integralU1.md#frag-a74fce16), [`tameChars`](37-tameChars.md#frag-88587c2e)</sub>
+<sub>`frag:4e8b682a` · L696–703 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`rationalU1`](09-rationalU1.md#frag-b7ddfb71), [`integralU1`](10-integralU1.md#frag-a74fce16), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`tameChars`](37-tameChars.md#frag-88587c2e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +125,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨μ, hμ, hμχ⟩ := exists_hasWeight (e := 0) _ h_rat hψ h_formula
   exact ⟨⟨(μ, ψ), hμ, hψ⟩, hμχ⟩
 ```
-<sub>`frag:f2a4f57e` · L705–737 · uses [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`integralU1`](10-integralU1.md#frag-a74fce16), [`reduceU1`](19-reduceU1.md#frag-957818fc), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`New.exists_monoidHom_extend`](../../../General/Groups/ProfiniteCharacters.lean/27-New.exists_monoidHom_extend.md#frag-0e3d4ff0), [`snd_mem_Ô_of_mem_integralU1`](26-mem_integralU1_empty_of_snd_mem_O-and-6-more.md#frag-d5ad89dd), [`rationalU1`](09-rationalU1.md#frag-b7ddfb71) +5 more</sub>
+<sub>`frag:f2a4f57e` · L705–737 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`integralU1`](10-integralU1.md#frag-a74fce16), [`reduceU1`](19-reduceU1.md#frag-957818fc), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`New.exists_monoidHom_extend`](../../../General/Groups/ProfiniteCharacters.lean/27-New.exists_monoidHom_extend.md#frag-0e3d4ff0), [`snd_mem_Ô_of_mem_integralU1`](26-mem_integralU1_empty_of_snd_mem_O-and-6-more.md#frag-d5ad89dd), [`rationalU1`](09-rationalU1.md#frag-b7ddfb71) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

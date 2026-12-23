@@ -39,10 +39,12 @@ content_hash: cf0bf15e6f89
 **Depends on:**
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`algFormCoeff`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-977d2b45) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`isAutomorphic_algFormCoeff`](../../../../Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/05-isAutomorphic_algFormCoeff.md#frag-b4d46207) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
+- [`IsAutomorphic`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 
 **Used by:**
 - [`descentPairing`](62-descentPairing.md#frag-7017777c)
@@ -68,7 +70,7 @@ lemma isAutomorphic_star_algFormCoeff (u : (WeylIndex n O.columnCount → ℂ) �
     (stdSpace E n).IsAutomorphic (star (algFormCoeff 1 u y.val)) :=
   (isAutomorphic_algFormCoeff y.val).conj
 ```
-<sub>`frag:4a79ef11` · L1149–1153 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`algFormCoeff`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-977d2b45), [`isAutomorphic_algFormCoeff`](../../../../Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/05-isAutomorphic_algFormCoeff.md#frag-b4d46207)</sub>
+<sub>`frag:4a79ef11` · L1149–1153 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`algFormCoeff`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-977d2b45), [`isAutomorphic_algFormCoeff`](../../../../Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/05-isAutomorphic_algFormCoeff.md#frag-b4d46207), [`IsAutomorphic`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

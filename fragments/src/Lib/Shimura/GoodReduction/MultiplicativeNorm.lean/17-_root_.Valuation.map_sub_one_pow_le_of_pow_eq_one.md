@@ -37,6 +37,8 @@ content_hash: 38b1a84fce25
 **Source:** [`src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean` L466–482](../../../../../../src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean#L466-L482) · **File overview:** [MultiplicativeNorm.lean](README.md)
 
 **Depends on:**
+- [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`valuation_eq_one_of_pow_eq_one`](../TorsionSizes.lean/05-sizeAt_mul-and-2-more.md#frag-86bbdfa8) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -57,7 +59,7 @@ of unity. Then `v (ζ - 1) ^ p ^ n ≤ v p`. -/
 theorem _root_.Valuation.map_sub_one_pow_le_of_pow_eq_one {v : Valuation ℂ ℝ≥0} {p n : ℕ}
     (hp : p.Prime) {ζ : ℂ} (hζ : ζ ^ p ^ n = 1) : v (ζ - 1) ^ p ^ n ≤ v p := by
 ```
-<sub>`frag:fbdc6d12` · L466–470</sub>
+<sub>`frag:fbdc6d12` · L466–470 · uses [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: eb018cf882f9
 **Source:** [`src/New/UpperBound/Seesaw/SeesawIdentity.lean` L87–159](../../../../../../src/New/UpperBound/Seesaw/SeesawIdentity.lean#L87-L159) · **File overview:** [SeesawIdentity.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`X`, `InitIndex`, `Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610) · `src/New/UpperBound/Objects/Weights.lean`
@@ -48,6 +50,8 @@ content_hash: eb018cf882f9
 - [`lastGrading`](../EdgePairEvaluation.lean/55-lastGrading.md#frag-14175a38) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`algFormCoeff`, `AlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-977d2b45) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`restrictToFormY`](02-restrictToFormY.md#frag-020b01a4)
+- [`inclX`](../../../../Lib/Weil/Periods/Grading.lean/07-inclX.md#frag-f731f0c0) · `src/Lib/Weil/Periods/Grading.lean`
+- [`ratBessel`](../../../../Lib/Weil/Periods/Grading.lean/11-ratBessel.md#frag-a9be8114) · `src/Lib/Weil/Periods/Grading.lean`
 - [`isStd_spaceY_last`](../../Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c1ad65fa) · `src/New/UpperBound/Objects/Rows.lean`
 - [`IsHCParam`, `highestVector`, `gramForm`, `conjWeylRep`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`columnsY`, `lastEntry`](../../Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d) · `src/New/UpperBound/Objects/Weights.lean`
@@ -73,6 +77,7 @@ content_hash: eb018cf882f9
 - [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`integral_mul_eq_classIntegral`](../../../../Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/18-integral_mul_eq_classIntegral.md#frag-b233fba0) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
 - [`restrictToY`](../../Objects/Columns.lean/42-restrictToY.md#frag-7b0d9475) · `src/New/UpperBound/Objects/Columns.lean`
+- [`Space.isEmbedding_ratCoordMatrix`](../../../../Lib/Weil/Periods/Grading.lean/14-Space.isEmbedding_ratCoordMatrix-and-2-more.md#frag-b9d1ca00) · `src/Lib/Weil/Periods/Grading.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -103,7 +108,7 @@ lemma exists_integral_eq_mul_inner_restrictToFormY (hM : D.m = M)
       ∫ g : New.G D.E (D.signsY M), (F * star x.val) g ∂(D.lastGrading hM).ratBessel.quotMeasure =
         C * inner ℂ x (restrictToFormY hM ψ) := by
 ```
-<sub>`frag:918fb73c` · L87–102 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`FormY`](../../Objects/RowChain.lean/04-instance-j-N-Nonempty-D.Y-j-and-1-more.md#frag-276a9ad9), [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`signsY`](../../Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d) +4 more</sub>
+<sub>`frag:918fb73c` · L87–102 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`FormY`](../../Objects/RowChain.lean/04-instance-j-N-Nonempty-D.Y-j-and-1-more.md#frag-276a9ad9), [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -179,7 +184,7 @@ end New.Data
 
 end TopStage
 ```
-<sub>`frag:a798de57` · L104–159 · uses [`signsY`](../../Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d), [`isStd_spaceY_last`](../../Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c1ad65fa), [`IsHCParam`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`columnsY`](../../Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d), [`lastEntry`](../../Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d), [`paramY`](../../Objects/Parameters.lean/10-signsY-and-3-more.md#frag-52b6087d), [`isHCParam_paramY`](../../Objects/Rows.lean/30-isHCParam_paramY.md#frag-ebb8131d), [`integral_algFormCoeff_blockEmb`](../../../../Lib/Adelic/AutomorphicForms/BlockPeriods.lean/06-integral_algFormCoeff_blockEmb.md#frag-2efeb97b) +34 more</sub>
+<sub>`frag:a798de57` · L104–159 · uses [`signsY`](../../Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`isStd_spaceY_last`](../../Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c1ad65fa), [`IsHCParam`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`columnsY`](../../Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d), [`lastEntry`](../../Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d), [`paramY`](../../Objects/Parameters.lean/10-signsY-and-3-more.md#frag-52b6087d) +38 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

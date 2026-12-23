@@ -38,6 +38,8 @@ content_hash: 3a2e4871e50e
 
 **Depends on:**
 - [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Classes`, `GFin`, `G`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -75,7 +77,7 @@ lemma exists_rat_approx_unipotentChar_eq [_hS : S.IsAdmissible] (c : S.Classes) 
       u⁻¹ * S.translateByClassReps c c u₀ ∈ S.principalLevel ∧
       S.unipotentChar (S.ratToFin u₀) = S.unipotentChar u := by
 ```
-<sub>`frag:209d9a98` · L937–946 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b), [`unipotentChar`](../Setup.lean/33-ideleM-and-4-more.md#frag-7a11114f), [`ratToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732)</sub>
+<sub>`frag:209d9a98` · L937–946 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +105,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨u₀, hu₀, h_level,
     unipotentChar_eq_of_mem_principalLevel hu (ratToFin_mem_besselU_iff.2 hu₀) c.out h_level⟩
 ```
-<sub>`frag:0a3257f9` · L948–955 · uses [`classRep`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-44a42a53), [`besselS_le_normalizer_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/48-besselS_le_normalizer_besselU.md#frag-b2d0df2d), [`classRep_mem_besselS`](10-classBasis_eq_latticeBasis_mul_classRep-and-5-more.md#frag-fcf5d919), [`exists_besselU_approx`](42-exists_besselU_approx.md#frag-f80514d1), [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b), [`unipotentChar_eq_of_mem_principalLevel`](43-unipotentChar_eq_of_mem_principalLevel.md#frag-431c6e40), [`ratToFin_mem_besselU_iff`](05-ratToFin_mem_besselU_iff.md#frag-b8d9b9d0)</sub>
+<sub>`frag:0a3257f9` · L948–955 · uses [`classRep`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-44a42a53), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`besselS_le_normalizer_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/48-besselS_le_normalizer_besselU.md#frag-b2d0df2d), [`classRep_mem_besselS`](10-classBasis_eq_latticeBasis_mul_classRep-and-5-more.md#frag-fcf5d919), [`exists_besselU_approx`](42-exists_besselU_approx.md#frag-f80514d1), [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

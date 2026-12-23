@@ -37,6 +37,7 @@ content_hash: 5db738448355
 
 **Depends on:**
 - [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6)
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`_root_.New.DescentPair.genIntAdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-0146f2fd)
 
 **Used by:**
@@ -77,7 +78,7 @@ namespace DividedSplitting
 abbrev genResidue (_ : DividedSplitting N m a O z) : O.chosenModulusSq.ResidueRing :=
   O.chosenModulusSq.reduction O.genIntAdele
 ```
-<sub>`frag:e006f3f8` · L193–198 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`_root_.New.DescentPair.genIntAdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-0146f2fd)</sub>
+<sub>`frag:e006f3f8` · L193–198 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`_root_.New.DescentPair.genIntAdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-0146f2fd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

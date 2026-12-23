@@ -39,6 +39,7 @@ content_hash: f192629da731
 **Depends on:**
 - [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`letterMatrix`](../TwistingData.lean/05-P-and-9-more.md#frag-cbd262de) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
 - [`commute_depthScaling_letterRep`](22-commute_depthScaling_letterRep.md#frag-d10328f7)
@@ -62,7 +63,7 @@ lemma letterMatrix_eq_zero_of_mem_levi {τ : Fin k → ℕ} {g : GL (Fin k) W} (
   rw [letterMatrix_apply, Matrix.map_apply]
   split_ifs <;> simp only [transpose_apply, hg i j hij, h_inv, map_zero]
 ```
-<sub>`frag:d03a9b01` · L380–387 · uses [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f), [`letterMatrix`](../TwistingData.lean/05-P-and-9-more.md#frag-cbd262de)</sub>
+<sub>`frag:d03a9b01` · L380–387 · uses [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f), [`letterMatrix`](../TwistingData.lean/05-P-and-9-more.md#frag-cbd262de), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

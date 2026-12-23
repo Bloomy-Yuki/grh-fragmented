@@ -40,6 +40,7 @@ content_hash: 5044a9d7988e
 - [`HasUniversalPoints`](../Etale/BijectiveComparisons.lean/43-HasUniversalPoints.md#frag-3f5593a0) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`Comparison.restrict`](../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`elementsProj`](10-sectionLift-and-2-more.md#frag-ba599a0f)
+- [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`reprBy`](../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`bijective_map_id`](12-bijective_map_id.md#frag-98063cb0)
 
@@ -65,7 +66,7 @@ lemma hasUniversalPoints_reprBy_elements (a : E.Elements) :
     HasUniversalPoints (Comparison.restrict (elementsProj E) G) (Y := reprBy a.obj) (Y' := reprBy a)
       { app _ := ↾fun f ↦ ⟨f.down.1⟩ } := by
 ```
-<sub>`frag:2d2b47c4` · L371–376 · uses [`HasUniversalPoints`](../Etale/BijectiveComparisons.lean/43-HasUniversalPoints.md#frag-3f5593a0), [`Comparison.restrict`](../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`elementsProj`](10-sectionLift-and-2-more.md#frag-ba599a0f), [`reprBy`](../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93)</sub>
+<sub>`frag:2d2b47c4` · L371–376 · uses [`HasUniversalPoints`](../Etale/BijectiveComparisons.lean/43-HasUniversalPoints.md#frag-3f5593a0), [`Comparison.restrict`](../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`elementsProj`](10-sectionLift-and-2-more.md#frag-ba599a0f), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`reprBy`](../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
   refine ⟨⟨f, hf_el⟩, ?_⟩
   aesop
 ```
-<sub>`frag:f1cca852` · L378–389 · uses [`bijective_map_id`](12-bijective_map_id.md#frag-98063cb0)</sub>
+<sub>`frag:f1cca852` · L378–389 · uses [`bijective_map_id`](12-bijective_map_id.md#frag-98063cb0), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

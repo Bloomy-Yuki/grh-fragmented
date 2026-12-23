@@ -36,6 +36,8 @@ content_hash: c2a3bce84906
 **Source:** [`src/New/OneLift/ComparisonOperator/ThreeExchanges.lean` L89–95](../../../../../../src/New/OneLift/ComparisonOperator/ThreeExchanges.lean#L89-L95) · **File overview:** [ThreeExchanges.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
@@ -59,7 +61,7 @@ TODO(agent): one line saying what this block is.
 /-- The point `z_±` of the pair of sign `s`: it is `m` for `s = 1` and `m / 2` for `s = -1`. -/
 def signPoint (s : ℤˣ) : ℕ := if s = 1 then D.m else D.m / 2
 ```
-<sub>`frag:f71f1af4` · L89–90</sub>
+<sub>`frag:f71f1af4` · L89–90 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -82,7 +84,7 @@ TODO(agent): one line saying what this block is.
 `k = r + 1 - m` is the rank of the source. -/
 def mainPairPoint : ℕ := 7 * (D.m / 2) + D.k / 2
 ```
-<sub>`frag:55f1c652` · L93–95 · uses [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a)</sub>
+<sub>`frag:55f1c652` · L93–95 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

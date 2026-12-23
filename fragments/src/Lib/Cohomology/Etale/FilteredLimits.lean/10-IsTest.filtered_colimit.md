@@ -37,6 +37,7 @@ content_hash: 26c224c15ba6
 
 **Depends on:**
 - [`IsTest`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-ee27562d) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`exists_root_of_coeffs_subset_range`](../../../General/Algebra/AbsIntegrallyClosed.lean/05-exists_root_of_coeffs_subset_range.md#frag-9b36b867) · `src/Lib/General/Algebra/AbsIntegrallyClosed.lean`
 
 **Used by:**
 - [`continuousUpTo_locConstCoeff`](13-continuousUpTo_locConstCoeff.md#frag-82a80f09)
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
       (hL i).isReduced.eq_zero _ ⟨n, by rw [← map_pow, h_fg, map_zero]⟩
     rw [← hy x, ← w_apply L f (y x), h_zero, map_zero]
 ```
-<sub>`frag:8493d2f6` · L376–397</sub>
+<sub>`frag:8493d2f6` · L376–397 · uses [`exists_root_of_coeffs_subset_range`](../../../General/Algebra/AbsIntegrallyClosed.lean/05-exists_root_of_coeffs_subset_range.md#frag-9b36b867)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

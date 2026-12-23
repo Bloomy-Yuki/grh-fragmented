@@ -40,6 +40,7 @@ content_hash: 37db3bb3209c
 - [`ParahoricCosets`](../Edges.lean/02-ParahoricCosets.md#frag-775f9a6c) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`IsEdgePairing`](../Edges.lean/25-multinomialExponent-and-1-more.md#frag-bbdbc14f) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`EdgeCoordinates`](16-EdgeCoordinates.md#frag-a5e01c5a)
 - [`edgeHeckeOperator`, `depthPower`](36-depthPower-and-1-more.md#frag-532c306a)
 - [`pairingMap`](14-pairingMap-and-1-more.md#frag-827ed113)
@@ -55,7 +56,8 @@ content_hash: 37db3bb3209c
 - [`regroup_apply`](10-regroup_apply-and-1-more.md#frag-a41cc079)
 - [`transpose_edgeRestriction_mulVec`](../Edges.lean/32-transpose_edgeRestriction_mulVec.md#frag-709729e7) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`elementary_divisors`](47-elementary_divisors.md#frag-afd5065d)
 <!-- /frag:links -->
 
 <a id="frag-b564ad29"></a>
@@ -92,7 +94,7 @@ lemma IsEdgePairing.edgeHeckeOperator_regroup [Fintype X] [DecidableEq X]
             fun e : H × X × ParahoricCosets W k r ↦
               transposeGL (𝓔.originBasisChange e.2)) *ᵥ F) := by
 ```
-<sub>`frag:b564ad29` · L858–881 · uses [`ParahoricCosets`](../Edges.lean/02-ParahoricCosets.md#frag-775f9a6c), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`IsEdgePairing`](../Edges.lean/25-multinomialExponent-and-1-more.md#frag-bbdbc14f), [`EdgeCoordinates`](16-EdgeCoordinates.md#frag-a5e01c5a), [`edgeHeckeOperator`](36-depthPower-and-1-more.md#frag-532c306a), [`pairingMap`](14-pairingMap-and-1-more.md#frag-827ed113), [`edgeRestriction`](../Edges.lean/29-edgeRestriction.md#frag-9987c360), [`transposeGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264)</sub>
+<sub>`frag:b564ad29` · L858–881 · uses [`ParahoricCosets`](../Edges.lean/02-ParahoricCosets.md#frag-775f9a6c), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`IsEdgePairing`](../Edges.lean/25-multinomialExponent-and-1-more.md#frag-bbdbc14f), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`EdgeCoordinates`](16-EdgeCoordinates.md#frag-a5e01c5a), [`edgeHeckeOperator`](36-depthPower-and-1-more.md#frag-532c306a), [`pairingMap`](14-pairingMap-and-1-more.md#frag-827ed113), [`edgeRestriction`](../Edges.lean/29-edgeRestriction.md#frag-9987c360) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -160,7 +162,7 @@ TODO(agent): one line saying what this block is.
 
 end Operator
 ```
-<sub>`frag:71f877fb` · L883–930 · uses [`ParahoricCosets`](../Edges.lean/02-ParahoricCosets.md#frag-775f9a6c), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`edgeRestriction`](../Edges.lean/29-edgeRestriction.md#frag-9987c360), [`transposeGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`edgewise`](11-edgewise.md#frag-80d4eb54), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`depthPower`](36-depthPower-and-1-more.md#frag-b5f21ab8), [`depthScaling`](../Edges.lean/18-depthScaling.md#frag-28725bf0) +8 more</sub>
+<sub>`frag:71f877fb` · L883–930 · uses [`ParahoricCosets`](../Edges.lean/02-ParahoricCosets.md#frag-775f9a6c), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`edgeRestriction`](../Edges.lean/29-edgeRestriction.md#frag-9987c360), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`transposeGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`edgewise`](11-edgewise.md#frag-80d4eb54), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`depthPower`](36-depthPower-and-1-more.md#frag-b5f21ab8) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

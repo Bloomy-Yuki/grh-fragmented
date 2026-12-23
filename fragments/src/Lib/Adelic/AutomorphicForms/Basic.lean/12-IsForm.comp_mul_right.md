@@ -37,8 +37,9 @@ content_hash: 4da8141f591e
 
 **Depends on:**
 - [`IsForm`](06-petersson-and-1-more.md#frag-bd30ff02)
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`GInf`, `G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`G`, `GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`realConv`](02-typeKernel-and-2-more.md#frag-12040bde)
 
 **Used by:**
@@ -64,7 +65,7 @@ lemma IsForm.comp_mul_right (hF : V.IsForm e F) (a : Gf E n) :
   have h_comm (x : GInf E s) : g * (x, 1) * (1, a) = g * (1, a) * (x, 1) := by simp [mul_assoc]
   simpa only [realConv, h_comm] using congrFun (h_fix he) (g * (1, a))
 ```
-<sub>`frag:10dc4403` · L206–214 · uses [`IsForm`](06-petersson-and-1-more.md#frag-bd30ff02), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`realConv`](02-typeKernel-and-2-more.md#frag-12040bde)</sub>
+<sub>`frag:10dc4403` · L206–214 · uses [`IsForm`](06-petersson-and-1-more.md#frag-bd30ff02), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`realConv`](02-typeKernel-and-2-more.md#frag-12040bde)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

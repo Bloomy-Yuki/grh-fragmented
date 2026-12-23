@@ -40,6 +40,7 @@ content_hash: 4263c4c76a9c
 - [`profileBases`](../MinkowskiTheorems.lean/08-dyadicDiag-and-1-more.md#frag-009a69af) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
 - [`twoAtInfinity`](../MinkowskiTheorems.lean/06-twoAtInfinity.md#frag-b3d301d0) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
 - [`gram_mul_of_gram_eq`, `gram_inv_of_gram_eq`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-b3803452) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`IsCompact.image_of_continuous`](../../../General/Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-243c521d) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
 - [`exists_isBoundedDualBasis`](10-exists_isBoundedDualBasis.md#frag-1714416e)
@@ -105,7 +106,7 @@ TODO(agent): one line saying what this block is.
   ext <;>
     simp [dyadicDiag, twoAtInfinity, field, zpow_add₀, ← map_zpow, ← map_inv, ← Matrix.map_mul]
 ```
-<sub>`frag:5239dee0` · L138–155 · uses [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`gram_mul_of_gram_eq`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-b3803452), [`gram_inv_of_gram_eq`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-9e132d70), [`twoAtInfinity`](../MinkowskiTheorems.lean/06-twoAtInfinity.md#frag-b3d301d0)</sub>
+<sub>`frag:5239dee0` · L138–155 · uses [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`gram_mul_of_gram_eq`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-b3803452), [`gram_inv_of_gram_eq`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-9e132d70), [`twoAtInfinity`](../MinkowskiTheorems.lean/06-twoAtInfinity.md#frag-b3d301d0), [`IsCompact.image_of_continuous`](../../../General/Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-243c521d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

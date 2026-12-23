@@ -38,6 +38,7 @@ content_hash: 32251d0186db
 
 **Depends on:**
 - [`ProjSpace.hyperplaneBundle`](07-ProjSpace.hyperplaneBundle.md#frag-787d2054)
+- [`IsLinearSystem`](12-IsLinearSystem.md#frag-2dbe73af)
 - [`isRegularOn_ofSection`](../LineBundles.lean/17-isRegularOn_ofSection.md#frag-884a65d0) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`ProjSpace.coordSection`](04-ProjSpace-and-3-more.md#frag-8c7e0dce)
 - [`ProjSpace.landsIn_chart_iff_isUnit`](09-ProjSpace.landsIn_chart_iff_isUnit.md#frag-54341d3f)
@@ -67,7 +68,7 @@ space. -/
 lemma _root_.New.ProjSpace.isLinearSystem_hyperplaneBundle :
     (hyperplaneBundle ι).IsLinearSystem where
 ```
-<sub>`frag:90dc7904` · L225–228 · uses [`ProjSpace.hyperplaneBundle`](07-ProjSpace.hyperplaneBundle.md#frag-787d2054)</sub>
+<sub>`frag:90dc7904` · L225–228 · uses [`ProjSpace.hyperplaneBundle`](07-ProjSpace.hyperplaneBundle.md#frag-787d2054), [`IsLinearSystem`](12-IsLinearSystem.md#frag-2dbe73af)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

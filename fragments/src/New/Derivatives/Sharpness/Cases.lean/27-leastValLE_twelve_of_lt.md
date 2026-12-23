@@ -37,6 +37,7 @@ content_hash: 402269c225ce
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`, `E`, `k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`IsNearWeights`](15-IsNearWeights.md#frag-64903fa4)
 - [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
@@ -82,7 +83,7 @@ lemma leastValLE_twelve_of_lt (D : Data P) {p : ℕ} [hp : Fact p.Prime] {l : D.
       (D.localPrimeSumTotal p + 2 * ∑ x : D.Φ × Unit, (padicValNat p (D.lossProduct (l x)) : ℝ) -
         ∑ x : D.Φ × Unit, (padicValNat p (l x)! : ℝ)) := by
 ```
-<sub>`frag:134648c8` · L586–595 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsNearWeights`](15-IsNearWeights.md#frag-64903fa4), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) +5 more</sub>
+<sub>`frag:134648c8` · L586–595 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsNearWeights`](15-IsNearWeights.md#frag-64903fa4), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +132,7 @@ TODO(agent): one line saying what this block is.
   simp only [Fintype.sum_prod_type, Fintype.sum_unique]
   linarith
 ```
-<sub>`frag:ff16919c` · L597–625 · uses [`thirteen_le_of_chiK_ne_one`](../../../Reduction/Data/FieldsAndPlaces.lean/12-thirteen_le_of_chiK_ne_one.md#frag-7447b1a3), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`lossFactorCount`](../NearPairs.lean/11-lossFactorCount-and-1-more.md#frag-32ebcbde), [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d), [`IsCouplingFamily`](../Couplings.lean/02-IsCouplingFamily.md#frag-923ae102), [`partner_bijective`](24-partner_bijective.md#frag-f9f1346c), [`powerDegree_add_partnerDegree_le_of_k_lt`](25-powerDegree_add_partnerDegree_le_of_k_lt.md#frag-6d5f217b), [`exists_hasNormalForm_resolutionForms`](13-exists_hasNormalForm_resolutionForms.md#frag-56d44a89) +9 more</sub>
+<sub>`frag:ff16919c` · L597–625 · uses [`thirteen_le_of_chiK_ne_one`](../../../Reduction/Data/FieldsAndPlaces.lean/12-thirteen_le_of_chiK_ne_one.md#frag-7447b1a3), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`lossFactorCount`](../NearPairs.lean/11-lossFactorCount-and-1-more.md#frag-32ebcbde), [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d), [`IsCouplingFamily`](../Couplings.lean/02-IsCouplingFamily.md#frag-923ae102), [`partner_bijective`](24-partner_bijective.md#frag-f9f1346c), [`powerDegree_add_partnerDegree_le_of_k_lt`](25-powerDegree_add_partnerDegree_le_of_k_lt.md#frag-6d5f217b) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

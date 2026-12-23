@@ -37,8 +37,11 @@ content_hash: 3e2af4acf281
 
 **Depends on:**
 - [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`, `ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`boxProd`](06-boxProd.md#frag-fde710aa)
+- [`OrthogonalSum.weilRep_tmul`](../WeilOperators.lean/28-OrthogonalSum.weilRep_tmul.md#frag-73d0f347) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`_root_.New.weilMultiplier_fromBlocks`](09-_root_.New.weilMultiplier_fromBlocks.md#frag-106166f0)
 
 **Used by:**
@@ -68,7 +71,7 @@ lemma omega_boxProd
     (f₁ : 𝒮 V₁) (f₂ : 𝒮 V₂) :
     V.ω g (boxProd hs f₁ f₂) = boxProd hs (V₁.ω g₁ f₁) (V₂.ω g₂ f₂) := by
 ```
-<sub>`frag:f9280ed1` · L252–259 · uses [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`boxProd`](06-boxProd.md#frag-fde710aa)</sub>
+<sub>`frag:f9280ed1` · L252–259 · uses [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`boxProd`](06-boxProd.md#frag-fde710aa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +104,7 @@ end Space
 
 end DataProduct
 ```
-<sub>`frag:63a5506f` · L261–273 · uses [`_root_.New.weilMultiplier_fromBlocks`](09-_root_.New.weilMultiplier_fromBlocks.md#frag-106166f0), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b)</sub>
+<sub>`frag:63a5506f` · L261–273 · uses [`OrthogonalSum.weilRep_tmul`](../WeilOperators.lean/28-OrthogonalSum.weilRep_tmul.md#frag-73d0f347), [`_root_.New.weilMultiplier_fromBlocks`](09-_root_.New.weilMultiplier_fromBlocks.md#frag-106166f0), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

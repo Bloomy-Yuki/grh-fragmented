@@ -37,6 +37,7 @@ content_hash: 5ece63e6a99d
 
 **Depends on:**
 - [`LevelPlaces.levelModulus`](03-LevelPlaces.levelModulus.md#frag-5af2a258)
+- [`LevelPlaces`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`Rows.prod_places_le_iff`](02-Rows.prod_places_le_iff.md#frag-4dbc48fa)
 
 **Used by:**
@@ -83,7 +84,7 @@ lemma Rows.places_levelModulus {c : ℕ} [NeZero c] :
   rw [w.isPrime.mul_le, pow_le_iff (NeZero.ne c), prod_places_le_iff, prod_places_le_iff]
   simp
 ```
-<sub>`frag:f925f74f` · L105–117 · uses [`LevelPlaces.levelModulus`](03-LevelPlaces.levelModulus.md#frag-5af2a258), [`Rows.prod_places_le_iff`](02-Rows.prod_places_le_iff.md#frag-4dbc48fa)</sub>
+<sub>`frag:f925f74f` · L105–117 · uses [`LevelPlaces.levelModulus`](03-LevelPlaces.levelModulus.md#frag-5af2a258), [`LevelPlaces`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1), [`Rows.prod_places_le_iff`](02-Rows.prod_places_le_iff.md#frag-4dbc48fa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

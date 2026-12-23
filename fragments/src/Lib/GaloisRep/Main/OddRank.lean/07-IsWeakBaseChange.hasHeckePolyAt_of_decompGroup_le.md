@@ -39,11 +39,13 @@ content_hash: 1ec9019c7cfb
 **Depends on:**
 - [`IsWeakBaseChange`](../../BaseChange/PrimeDegreeTransfer.lean/02-IsWeakBaseChange.md#frag-e273af60) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`QZChar.ideleChar`](../../../ClassField/Grunwald.lean/06-QZChar.symmetrise-and-1-more.md#frag-0871e535) · `src/Lib/ClassField/Grunwald.lean`
+- [`QZChar`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`Ω`, `ClosurePlace`, `decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`ClosurePlace`, `decompGroup`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`QZChar.stepField`](../../../ClassField/Grunwald.lean/09-QZChar.stepField.md#frag-02e94216) · `src/Lib/ClassField/Grunwald.lean`
 - [`IsPlaceOver`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`QZChar.stepKer`](02-QZChar.stepKer.md#frag-7fdfcf97)
-- [`QZChar.stepField`](../../../ClassField/Grunwald.lean/09-QZChar.stepField.md#frag-02e94216) · `src/Lib/ClassField/Grunwald.lean`
 - [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HasHeckePolyAt`](../Defs.lean/02-Weight-and-5-more.md#frag-83ab1a2d) · `src/Lib/GaloisRep/Main/Defs.lean`
@@ -79,7 +81,7 @@ lemma IsWeakBaseChange.hasHeckePolyAt_of_decompGroup_le
   have h_matched : IsMatched (stepField χ) (ideleChar χ) w := hA.isMatched_of_decompGroup_le h_dec
   exact ⟨(h_matched.2 u h_below).1, (hs.2 w h_off u h_below).2 h_matched hw Q hQ⟩
 ```
-<sub>`frag:44dad832` · L125–137 · uses [`IsWeakBaseChange`](../../BaseChange/PrimeDegreeTransfer.lean/02-IsWeakBaseChange.md#frag-e273af60), [`QZChar.ideleChar`](../../../ClassField/Grunwald.lean/06-QZChar.symmetrise-and-1-more.md#frag-0871e535), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QZChar.stepKer`](02-QZChar.stepKer.md#frag-7fdfcf97) +7 more</sub>
+<sub>`frag:44dad832` · L125–137 · uses [`IsWeakBaseChange`](../../BaseChange/PrimeDegreeTransfer.lean/02-IsWeakBaseChange.md#frag-e273af60), [`QZChar.ideleChar`](../../../ClassField/Grunwald.lean/06-QZChar.symmetrise-and-1-more.md#frag-0871e535), [`QZChar`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`QZChar.stepField`](../../../ClassField/Grunwald.lean/09-QZChar.stepField.md#frag-02e94216), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

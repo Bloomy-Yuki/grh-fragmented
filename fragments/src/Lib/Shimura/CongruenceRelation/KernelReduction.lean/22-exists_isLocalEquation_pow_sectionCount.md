@@ -38,11 +38,13 @@ content_hash: 98667b735510
 
 **Depends on:**
 - [`FullLevelStructure`](../../ThetaModuli/ThetaFamilyRigidity.lean/19-FullLevelStructure.md#frag-07368d3f) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaObject`, `groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
-- [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`IsLocalEquation`](16-IsLocalEquation.md#frag-f52535be)
@@ -86,7 +88,7 @@ lemma exists_isLocalEquation_pow_sectionCount (e : y.FullLevelStructure)
       IsLocalEquation e c z
         (t ^ sectionCount e c ((Over.map (specMap φ)).map (specOver.map π) ≫ z)) := by
 ```
-<sub>`frag:aac93a98` · L725–738 · uses [`FullLevelStructure`](../../ThetaModuli/ThetaFamilyRigidity.lean/19-FullLevelStructure.md#frag-07368d3f), [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) +3 more</sub>
+<sub>`frag:aac93a98` · L725–738 · uses [`FullLevelStructure`](../../ThetaModuli/ThetaFamilyRigidity.lean/19-FullLevelStructure.md#frag-07368d3f), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -166,7 +168,7 @@ TODO(agent): one line saying what this block is.
     intro A hA ψ hψ h_ker B' hB' G h_pow
     exact vanishesAlong_of_map_pow_card_eq_zero e hθ θ_inj hT hz' γ_unit γ_t ψ h_ker h_pow
 ```
-<sub>`frag:c42348c4` · L740–799 · uses [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`ThetaObject.isIsogeny_smul_id`](../../HeckeTower/Model.lean/31-ThetaObject.isIsogeny_smul_id.md#frag-3759ef55), [`exists_finite_kernel_ring`](../../AbelianScheme/Basic.lean/24-exists_finite_kernel_ring.md#frag-f5b65ed8), [`exists_detecting_tangent_vectors`](12-exists_detecting_tangent_vectors.md#frag-5024fd2b), [`IsPullbackAlong.baseHom_eq_comp`](../../ThetaModuli/ThetaFamilyRigidity.lean/20-IsPullbackAlong.baseHom_eq_comp.md#frag-f3e90fd5), [`exists_spec_map_comp_eq_torsionPoint_of_smul_eq_zero`](20-exists_spec_map_comp_eq_torsionPoint_of_smul_eq_zero.md#frag-56eb4507), [`sectionCount`](15-sectionCount.md#frag-2c11f029), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) +4 more</sub>
+<sub>`frag:c42348c4` · L740–799 · uses [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`ThetaObject.isIsogeny_smul_id`](../../HeckeTower/Model.lean/31-ThetaObject.isIsogeny_smul_id.md#frag-3759ef55), [`exists_finite_kernel_ring`](../../AbelianScheme/Basic.lean/24-exists_finite_kernel_ring.md#frag-f5b65ed8), [`exists_detecting_tangent_vectors`](12-exists_detecting_tangent_vectors.md#frag-5024fd2b), [`IsPullbackAlong.baseHom_eq_comp`](../../ThetaModuli/ThetaFamilyRigidity.lean/20-IsPullbackAlong.baseHom_eq_comp.md#frag-f3e90fd5) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

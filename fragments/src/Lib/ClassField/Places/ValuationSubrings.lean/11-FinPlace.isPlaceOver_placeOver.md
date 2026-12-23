@@ -57,7 +57,9 @@ content_hash: a773339cd802
 - [`resH2_ker_cyclicClass_eq_zero`](../../Global/ArtinReciprocity.lean/11-resH2_ker_cyclicClass_eq_zero.md#frag-b7a57dd3) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
 - [`abelianLift_artinAt_eq_of_cyclicClass_eq`](../../Global/ArtinReciprocity.lean/12-abelianLift_artinAt_eq_of_cyclicClass_eq.md#frag-f75e1bfd) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
 - [`artin_reciprocity`](../../Global/ArtinReciprocity.lean/14-artin_reciprocity.md#frag-ea25fec6) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
+- [`exists_abelianLift_artinAt_ne_one`](../../Global/CMSplittingCharacters.lean/07-exists_abelianLift_artinAt_ne_one.md#frag-09d1fda3) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`New.chebotarev`](../../Global/Chebotarev.lean/02-New.chebotarev.md#frag-39929866) · `src/Lib/ClassField/Global/Chebotarev.lean`
+- [`QZChar.sup_le_ker_abelianLift_artinMap`](../../Global/ExistenceTheorem.lean/08-QZChar.sup_le_ker_abelianLift_artinMap.md#frag-abae8db6) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 - [`sum_ord_smul_frob_eq_zero`](../../Global/ExistenceTheorem.lean/10-sum_ord_smul_frob_eq_zero.md#frag-37904347) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 - [`kummerChar_ofBase_apply_eq_zero_of_mem_inertiaGroup`](../../Global/ExistenceTheorem.lean/20-kummerChar_ofBase_apply_eq_zero_of_mem_inertiaGroup.md#frag-192ec5f1) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 - [`subgroupOf_comap_idelesPowAt_le_range_powMonoidHom`](../../Global/ExistenceTheorem.lean/24-subgroupOf_comap_idelesPowAt_le_range_powMonoidHom.md#frag-4f91f1da) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
@@ -73,6 +75,7 @@ content_hash: a773339cd802
 - [`mem_range_of_valuation_lt_one`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/13-mem_range_of_valuation_lt_one.md#frag-0400a288) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`artin_reciprocity_of_mem_component`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/14-artin_reciprocity_of_mem_component.md#frag-f3329d24) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`exists_notMem_placesDividing_isPlaceOver`](../../../Cyclotomic/OddSha.lean/07-exists_notMem_placesDividing_isPlaceOver.md#frag-1754a1c6) · `src/Lib/Cyclotomic/OddSha.lean`
+- [`New.length_shaOdd_zero_le_addVal_classNumber`](../../../Cyclotomic/OddSha.lean/10-New.length_shaOdd_zero_le_addVal_classNumber.md#frag-b039c7d5) · `src/Lib/Cyclotomic/OddSha.lean`
 - [`New.GaloisRep.sphericalCompat_of_odd`](../../../GaloisRep/Main/OddRank.lean/15-New.GaloisRep.sphericalCompat_of_odd.md#frag-b1e52741) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`exists_mul_mem_ker_symmetrise_inf_ker`](../../../GaloisRep/Main/QuadraticStep.lean/15-exists_mul_mem_ker_symmetrise_inf_ker.md#frag-311e9c18) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
 - [`exists_mem_inertiaGroup_smul_eq_neg`](../../../GaloisRep/Main/QuadraticStep.lean/17-exists_mem_inertiaGroup_smul_eq_neg.md#frag-5d2d0902) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
@@ -80,6 +83,9 @@ content_hash: a773339cd802
 - [`exists_cyclotomicChar_pow_sub_one_dvd_pow_padicValNat`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/03-exists_cyclotomicChar_pow_sub_one_dvd_pow_padicValNat.md#frag-580e67f5) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`isRoot_hecke_chain`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/12-isRoot_hecke_chain.md#frag-6cd131bf) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
 - [`isPlaceOver_familyPlace`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/23-exists_familyPlace_eq-and-2-more.md#frag-4a360c97) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
+- [`ribet_columns`](../../../../New/Congruences/FirstOrder/RibetElement.lean/10-ribet_columns.md#frag-417810d7) · `src/New/Congruences/FirstOrder/RibetElement.lean`
+- [`apply_eq_zero_of_mem_obeying_crysRelations`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/04-apply_eq_zero_of_mem_obeying_crysRelations.md#frag-64485dd4) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
+- [`IsRepOfType.isMainSummandLike`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/16-IsRepOfType.isMainSummandLike.md#frag-8e808c51) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`eq_of_complexEmbeddingOf_localChart_eq`](../../../../New/Congruences/LocalLoss/Basic.lean/23-eq_of_complexEmbeddingOf_localChart_eq.md#frag-4d1d9247) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`exists_sum_length_localCocycles_tied_le`](../../../../New/Congruences/Selmer/Count.lean/19-exists_sum_length_localCocycles_tied_le.md#frag-6160ec81) · `src/New/Congruences/Selmer/Count.lean`
 - [`stickelbergerChar_tameGenerator_ne_one_and_pow_eq_one`](../../../../New/Congruences/Selmer/LValueSystems.lean/06-stickelbergerChar_tameGenerator_ne_one_and_pow_eq_one.md#frag-e9316da2) · `src/New/Congruences/Selmer/LValueSystems.lean`
@@ -91,6 +97,7 @@ content_hash: a773339cd802
 - [`IsMainSummandLike.normLength_placeTerms_add_firstPrimeTerms_le`](../../../../New/Congruences/Selmer/MainSummands.lean/13-IsMainSummandLike.normLength_placeTerms_add_firstPrimeTerms_.md#frag-36c89cd4) · `src/New/Congruences/Selmer/MainSummands.lean`
 - [`IsMainSummandLike.eventually_exists_selmerDatum`](../../../../New/Congruences/Selmer/MainSummands.lean/15-IsMainSummandLike.eventually_exists_selmerDatum.md#frag-e26b9bf2) · `src/New/Congruences/Selmer/MainSummands.lean`
 - [`IsSmallTwist.isAuxTwist`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/04-IsSmallTwist.isAuxTwist.md#frag-dbf4dab6) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/07-SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe.md#frag-951cbcb4) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 - [`exists_selmerData_isTorsionLevel`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/11-exists_selmerData_isTorsionLevel.md#frag-41c1cbeb) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 - [`exists_mFoldTwist_hasDivisibleSelmerLengthLe`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/12-exists_mFoldTwist_hasDivisibleSelmerLengthLe.md#frag-2b94ecbc) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 <!-- /frag:links -->

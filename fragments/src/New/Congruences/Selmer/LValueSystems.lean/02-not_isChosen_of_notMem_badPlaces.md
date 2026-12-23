@@ -40,11 +40,13 @@ content_hash: 3cf4f92b8f67
 - [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`badPlaces`, `placesAboveM`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-1ec77384) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`placesDividing_union_subset_badPlaces`](../../GaloisRepresentations/SelmerHypotheses.lean/05-placesDividing_union_subset_badPlaces.md#frag-daa93b18) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`star_mem_placesAboveM`](../../GaloisRepresentations/SelmerHypotheses.lean/06-_root_.New.Data.IsChosen.mem_placesAboveM-and-1-more.md#frag-0a910c12) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`_root_.New.Data.IsChosen.mem_placesAboveM`, `star_mem_placesAboveM`](../../GaloisRepresentations/SelmerHypotheses.lean/06-_root_.New.Data.IsChosen.mem_placesAboveM-and-1-more.md#frag-7c625dd4) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 
 **Used by:**
 - [`charUnramifiedAt_zpow_neg_of_notMem_badPlaces`](04-charUnramifiedAt_zpow_neg_of_notMem_badPlaces.md#frag-89738ea2)
@@ -73,7 +75,7 @@ lemma not_isChosen_of_notMem_badPlaces {v : FinPlace D.E} (hv : v ∉ badPlaces 
   exact ⟨fun h ↦ h_bad (.inl h), fun h ↦ h_bad (.inr h.mem_placesAboveM),
     fun h ↦ h_bad (.inr (star_mem_placesAboveM.1 h.mem_placesAboveM))⟩
 ```
-<sub>`frag:86eb83d6` · L46–56 · uses [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`badPlaces`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-1ec77384), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`placesAboveM`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-e8697966), [`placesDividing_union_subset_badPlaces`](../../GaloisRepresentations/SelmerHypotheses.lean/05-placesDividing_union_subset_badPlaces.md#frag-daa93b18) +1 more</sub>
+<sub>`frag:86eb83d6` · L46–56 · uses [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`badPlaces`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-1ec77384), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

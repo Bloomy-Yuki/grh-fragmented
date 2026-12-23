@@ -38,6 +38,9 @@ content_hash: 13ecf7e9f5e5
 
 **Depends on:**
 - [`HasLiftRank`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-ea839c44) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`TrivialLiftIndex`, `liftPoint`](11-TrivialLiftIndex-and-1-more.md#frag-36251e73)
 - [`G.det`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -81,7 +84,7 @@ lemma norm_sq_trivialLift_eq_sum (H : p.HasLiftRank n) (ϑ : D.TameChar) {ϑ' : 
         ϑ'.toAutChar.1 (G.det (s := 1) ((1, liftPoint ϑ b) / (1, liftPoint ϑ a))) *
           kernelPairing H ϑ a b := by
 ```
-<sub>`frag:1665c189` · L328–341 · uses [`HasLiftRank`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-ea839c44), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`TrivialLiftIndex`](11-TrivialLiftIndex-and-1-more.md#frag-36251e73), [`G.det`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`liftPoint`](11-TrivialLiftIndex-and-1-more.md#frag-829b68cc), [`kernelPairing`](13-kernelPairing.md#frag-9f5ca392)</sub>
+<sub>`frag:1665c189` · L328–341 · uses [`HasLiftRank`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-ea839c44), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`TrivialLiftIndex`](11-TrivialLiftIndex-and-1-more.md#frag-36251e73), [`G.det`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`liftPoint`](11-TrivialLiftIndex-and-1-more.md#frag-829b68cc) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +122,7 @@ TODO(agent): one line saying what this block is.
           ← mul_classSum, kernelPairing]
     _ = _ := by simp_rw [c, map_div, Circle.coe_div, div_eq_inv_mul, mul_assoc]
 ```
-<sub>`frag:e09a9fdf` · L343–360 · uses [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82), [`TrivialLiftIndex`](11-TrivialLiftIndex-and-1-more.md#frag-36251e73), [`G.det`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`liftPoint`](11-TrivialLiftIndex-and-1-more.md#frag-829b68cc), [`classSum`](../../../../Lib/Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +6 more</sub>
+<sub>`frag:e09a9fdf` · L343–360 · uses [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82), [`TrivialLiftIndex`](11-TrivialLiftIndex-and-1-more.md#frag-36251e73), [`G.det`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`liftPoint`](11-TrivialLiftIndex-and-1-more.md#frag-829b68cc), [`classSum`](../../../../Lib/Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

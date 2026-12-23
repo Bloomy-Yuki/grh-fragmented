@@ -38,8 +38,8 @@ content_hash: 55173b7fdf8d
 
 **Depends on:**
 - [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`, `compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
-- [`compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-64577e40) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`lowestKType_neg`](../../FlenstedJensen/Defs.lean/17-lowestKType_neg.md#frag-c4d4b32a) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HCParam.HasGap.signs_one`](../../FlenstedJensen/Defs.lean/16-HCParam.HasGap.mono-and-2-more.md#frag-dedb45f7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
@@ -65,7 +65,7 @@ lemma isKDominant_neg_compactForm_lowestKType (hg : l.HasGap h) :
     IsKDominant 1 l (-l.compactForm.lowestKType) := by
   simpa [lowestKType_neg hg.signs_one] using hg.signs_one.neg.isKDominant_lowestKType
 ```
-<sub>`frag:55dfb649` · L226–232 · uses [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-64577e40), [`lowestKType_neg`](../../FlenstedJensen/Defs.lean/17-lowestKType_neg.md#frag-c4d4b32a), [`HCParam.HasGap.signs_one`](../../FlenstedJensen/Defs.lean/16-HCParam.HasGap.mono-and-2-more.md#frag-dedb45f7)</sub>
+<sub>`frag:55dfb649` · L226–232 · uses [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-64577e40), [`lowestKType_neg`](../../FlenstedJensen/Defs.lean/17-lowestKType_neg.md#frag-c4d4b32a), [`HCParam.HasGap.signs_one`](../../FlenstedJensen/Defs.lean/16-HCParam.HasGap.mono-and-2-more.md#frag-dedb45f7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

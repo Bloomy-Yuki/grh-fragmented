@@ -40,6 +40,7 @@ content_hash: 2b345efcb720
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`groupRingEval`](09-groupRingEval.md#frag-677fc6da)
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`StickelbergerSystem`](13-StickelbergerSystem.md#frag-6c0788f2)
 - [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`map_groupRingEval`](10-map_groupRingEval-and-1-more.md#frag-aada5d84)
 - [`norm_coe_le_one`](../../../../Lib/General/NumberTheory/GaussValuation.lean/02-norm_coe_le_one-and-3-more.md#frag-ca7cc28d) · `src/Lib/General/NumberTheory/GaussValuation.lean`
@@ -68,7 +69,7 @@ lemma norm_groupRingEval_one_element_le_one (Q : Finset (FinPlace E)) :
   rw [← h_coe]
   exact norm_coe_le_one _
 ```
-<sub>`frag:466349df` · L290–299 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`groupRingEval`](09-groupRingEval.md#frag-677fc6da), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`map_groupRingEval`](10-map_groupRingEval-and-1-more.md#frag-aada5d84), [`norm_coe_le_one`](../../../../Lib/General/NumberTheory/GaussValuation.lean/02-norm_coe_le_one-and-3-more.md#frag-ca7cc28d)</sub>
+<sub>`frag:466349df` · L290–299 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`groupRingEval`](09-groupRingEval.md#frag-677fc6da), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`StickelbergerSystem`](13-StickelbergerSystem.md#frag-6c0788f2), [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`map_groupRingEval`](10-map_groupRingEval-and-1-more.md#frag-aada5d84), [`norm_coe_le_one`](../../../../Lib/General/NumberTheory/GaussValuation.lean/02-norm_coe_le_one-and-3-more.md#frag-ca7cc28d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

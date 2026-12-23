@@ -39,6 +39,7 @@ content_hash: 4c52fd215c6b
 **Depends on:**
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelGroup`](../../../UpperBound/Objects/AuxiliaryPair.lean/10-levelGroup.md#frag-3a7ec2bd) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`levelTranslate`](55-levelTranslate.md#frag-7fa5f76f)
 - [`cosetIndicator`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-3cc17f35) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`factorialIdele`](25-factorialIdele.md#frag-3ab6d388)
@@ -73,7 +74,7 @@ lemma finite_range_levelTranslate (i : ℕ) (z : n × r → 𝔸f E) :
     (Set.range fun h : O.levelGroup ↦
       O.levelTranslate h (cosetIndicator O.places (factorialIdele E i) z)).Finite := by
 ```
-<sub>`frag:0cca4de4` · L985–989 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`levelGroup`](../../../UpperBound/Objects/AuxiliaryPair.lean/10-levelGroup.md#frag-3a7ec2bd), [`levelTranslate`](55-levelTranslate.md#frag-7fa5f76f), [`cosetIndicator`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-3cc17f35), [`factorialIdele`](25-factorialIdele.md#frag-3ab6d388)</sub>
+<sub>`frag:0cca4de4` · L985–989 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`levelGroup`](../../../UpperBound/Objects/AuxiliaryPair.lean/10-levelGroup.md#frag-3a7ec2bd), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`levelTranslate`](55-levelTranslate.md#frag-7fa5f76f), [`cosetIndicator`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-3cc17f35), [`factorialIdele`](25-factorialIdele.md#frag-3ab6d388)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +111,7 @@ TODO(agent): one line saying what this block is.
   rw [h_translate]
   exact Set.mem_image2_of_mem ⟨levelOf.reduction _ _ h, rfl⟩ (Set.mem_range_self k)
 ```
-<sub>`frag:391b74c5` · L991–1007 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`cosetIndicator`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-3cc17f35), [`factorialIdele`](25-factorialIdele.md#frag-3ab6d388), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`leftMul`](38-leftMul.md#frag-ca7dbe2d), [`leftMul_apply`](39-leftMul_apply-and-1-more.md#frag-a6e2c9b0), [`matrixToVec`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`isCompact_stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-bd9884a0) +7 more</sub>
+<sub>`frag:391b74c5` · L991–1007 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`cosetIndicator`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-3cc17f35), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`factorialIdele`](25-factorialIdele.md#frag-3ab6d388), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`leftMul`](38-leftMul.md#frag-ca7dbe2d), [`leftMul_apply`](39-leftMul_apply-and-1-more.md#frag-a6e2c9b0), [`matrixToVec`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

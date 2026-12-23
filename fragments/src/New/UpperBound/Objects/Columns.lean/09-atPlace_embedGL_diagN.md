@@ -37,11 +37,14 @@ content_hash: 9b26955f2e49
 
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`embedGL`](07-Space.vacuumProjFinPart-and-3-more.md#frag-22483165)
 - [`diagN`](../LiftLawsModuloN.lean/05-diagN-and-2-more.md#frag-de206628) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
+- [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
 - [`diagGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`atPlace_ofSplitPlaces`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/18-atPlace_ofSplitPlaces.md#frag-6e39ff25) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`Gf.atPlace`](../../../../Lib/Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`map_adeleExtension_diagPoint`](../../Divisibility/SetupAtLevel.lean/06-map_adeleExtension_diagPoint.md#frag-7383b10d) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
@@ -65,7 +68,7 @@ lemma atPlace_embedGL_diagN (w : P) : (embedGL (h.diagN n S)).atPlace w =
       if i.isLeft then 1 else if ↑w ∈ S then .mk0 (N : LocField w.1) NeZero.out else 1 :=
   (atPlace_ofSplitPlaces star_notMem _ w).trans (by simp [diagN, Units.ext_iff])
 ```
-<sub>`frag:ef6e5cf3` · L176–183 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`embedGL`](07-Space.vacuumProjFinPart-and-3-more.md#frag-22483165), [`diagN`](../LiftLawsModuloN.lean/05-diagN-and-2-more.md#frag-de206628), [`diagGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`atPlace_ofSplitPlaces`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/18-atPlace_ofSplitPlaces.md#frag-6e39ff25)</sub>
+<sub>`frag:ef6e5cf3` · L176–183 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`embedGL`](07-Space.vacuumProjFinPart-and-3-more.md#frag-22483165), [`diagN`](../LiftLawsModuloN.lean/05-diagN-and-2-more.md#frag-de206628), [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`diagGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`atPlace_ofSplitPlaces`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/18-atPlace_ofSplitPlaces.md#frag-6e39ff25) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

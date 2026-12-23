@@ -36,6 +36,7 @@ content_hash: 3539490fe111
 **Source:** [`src/New/UpperBound/Objects/AuxiliaryPair.lean` L565–591](../../../../../../src/New/UpperBound/Objects/AuxiliaryPair.lean#L565-L591) · **File overview:** [AuxiliaryPair.lean](README.md)
 
 **Depends on:**
+- [`DescentPair`](09-DescentPair.md#frag-37e6e5a8)
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`residueBlockDatum`](11-residueBlockDatum.md#frag-6adfb468)
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -68,7 +69,7 @@ lemma DescentPair.residueBlockDatum_eq_sum
         ∏ i : O.TwistIndex, O.tamePart (O.placeAt (.inr i)) (A i).val.det
       else 0 := by
 ```
-<sub>`frag:1783ae07` · L565–578 · uses [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`residueBlockDatum`](11-residueBlockDatum.md#frag-6adfb468), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
+<sub>`frag:1783ae07` · L565–578 · uses [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`residueBlockDatum`](11-residueBlockDatum.md#frag-6adfb468), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
     rw [prod_eq_zero (mem_univ i) h_zero, ite_self, sum_eq_zero]
     exact fun A _ ↦ ite_eq_right fun ⟨_, hA⟩ ↦ hi (by simpa only [hA i] using (A i).isUnit)
 ```
-<sub>`frag:6efc9804` · L580–591 · uses [`residueBlockDatum`](11-residueBlockDatum.md#frag-6adfb468)</sub>
+<sub>`frag:6efc9804` · L580–591 · uses [`residueBlockDatum`](11-residueBlockDatum.md#frag-6adfb468), [`DescentPair`](09-DescentPair.md#frag-37e6e5a8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

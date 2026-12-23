@@ -38,10 +38,12 @@ content_hash: 790d21adc494
 
 **Depends on:**
 - [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa)
-- [`restrictAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`CommAlg`, `restrictAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
+- [`offPoints_whisker_le_preimage_scaledGraph`](../../../Cohomology/Hodge/FixedPointFormula.lean/16-offPoints_whisker_le_preimage_scaledGraph.md#frag-566757ab) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`map_pointMap_map_scaledGraph_eq_smul_symbolClass`](../../../Cohomology/Hodge/FixedPointFormula.lean/18-map_pointMap_map_scaledGraph_eq_smul_symbolClass.md#frag-c90e86c7) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`exists_diagonal_local_terms`](../../../Cohomology/Hodge/FixedPointFormula.lean/19-exists_diagonal_local_terms.md#frag-fa4036e3) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 <!-- /frag:links -->
 
 <a id="frag-74b944aa"></a>
@@ -62,7 +64,7 @@ lemma IsOpenSubfunctor.whisker_restrictAlg {E : Type} [CommRing E] [Algebra k E]
   obtain ⟨I, hI⟩ := hV ((restrictAlg k E).obj A) x
   exact ⟨I, fun B φ ↦ hI _ ((restrictAlg k E).map φ)⟩
 ```
-<sub>`frag:74b944aa` · L330–337 · uses [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa), [`restrictAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc)</sub>
+<sub>`frag:74b944aa` · L330–337 · uses [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`restrictAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

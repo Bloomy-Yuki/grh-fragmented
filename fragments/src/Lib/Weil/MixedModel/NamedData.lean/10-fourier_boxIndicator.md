@@ -36,7 +36,7 @@ content_hash: e896e33d303c
 **Source:** [`src/Lib/Weil/MixedModel/NamedData.lean` L216–243](../../../../../../src/Lib/Weil/MixedModel/NamedData.lean#L216-L243) · **File overview:** [NamedData.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`boxIndicator`](../SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`selfDualAddChar`, `_root_.New.stdLattice`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -76,7 +76,7 @@ lemma fourier_boxIndicator {F : (n → 𝔸f E) → ℂ} (m z : n → 𝔸f E) (
     ∫ x : n → 𝔸f E in integralBox n Sᶜ, F x ∂latticeMeasure E n =
       boxIndicator n S.conjClosure z * c := by
 ```
-<sub>`frag:2618c711` · L216–225 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`boxIndicator`](../SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`selfDualAddChar`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`_root_.New.latticeMeasure`](../../Construction/FiniteMultiplier.lean/15-_root_.New.latticeMeasure.md#frag-04b68ee5)</sub>
+<sub>`frag:2618c711` · L216–225 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`boxIndicator`](../SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`selfDualAddChar`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`_root_.New.latticeMeasure`](../../Construction/FiniteMultiplier.lean/15-_root_.New.latticeMeasure.md#frag-04b68ee5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +113,7 @@ TODO(agent): one line saying what this block is.
   -- `z` is integral on `S.conjClosure` when it is integral on `S` and on its conjugate.
   grind
 ```
-<sub>`frag:b6e2e593` · L227–243 · uses [`boxIndicator`](../SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`selfDualAddChar`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`_root_.New.latticeMeasure`](../../Construction/FiniteMultiplier.lean/15-_root_.New.latticeMeasure.md#frag-04b68ee5), [`_root_.New.stdLattice`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`integralBox_compl_inter`](../SchwartzBruhat.lean/11-integralBox_compl_inter-and-1-more.md#frag-73332461), [`isOpen_integralBox`](../SchwartzBruhat.lean/05-boxIndicator_apply-and-2-more.md#frag-5de58e6f), [`_root_.New.integral_selfDualAddChar_stdLattice`](../../Construction/FiniteMultiplier.lean/21-_root_.New.integral_selfDualAddChar_stdLattice.md#frag-3e9c164e) +6 more</sub>
+<sub>`frag:b6e2e593` · L227–243 · uses [`boxIndicator`](../SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`selfDualAddChar`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`_root_.New.latticeMeasure`](../../Construction/FiniteMultiplier.lean/15-_root_.New.latticeMeasure.md#frag-04b68ee5), [`_root_.New.stdLattice`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`integralBox_compl_inter`](../SchwartzBruhat.lean/11-integralBox_compl_inter-and-1-more.md#frag-73332461), [`isOpen_integralBox`](../SchwartzBruhat.lean/05-boxIndicator_apply-and-2-more.md#frag-5de58e6f) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

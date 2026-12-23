@@ -118,7 +118,7 @@ TODO(agent): one line saying what this block is.
       · rw [h_succ, h_succ, h_y, h_y, map_add, map_add, map_add, map_add, hσ_a₁, h_sq, (ih _).2]
   simpa [PowerSeries.ext_iff, forall_and] using fun n ↦ h_coeff n 1
 ```
-<sub>`frag:b14a34fc` · L82–112 · uses [`taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`translatedY`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`derivative_taylorVia_translatedX`](../Sigma/ThetaSections.lean/52-derivative_taylorVia_translatedX.md#frag-8e7d4008), [`derivative_taylorVia_translatedY`](../Sigma/ThetaSections.lean/53-derivative_taylorVia_translatedY.md#frag-2e05e3d4)</sub>
+<sub>`frag:b14a34fc` · L82–112 · uses [`taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`translatedY`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`derivative_taylorVia_translatedX`](../Sigma/ThetaSections.lean/52-derivative_taylorVia_translatedX.md#frag-8e7d4008), [`derivative_taylorVia_translatedY`](../Sigma/ThetaSections.lean/53-derivative_taylorVia_translatedY.md#frag-2e05e3d4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

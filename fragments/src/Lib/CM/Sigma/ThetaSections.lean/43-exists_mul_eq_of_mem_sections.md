@@ -114,7 +114,7 @@ TODO(agent): one line saying what this block is.
   · -- At a zero of `g` both sides vanish by `h_zero`; elsewhere the quotient is `f z / g z`.
     grind [Pi.mul_apply]
 ```
-<sub>`frag:1754dd51` · L802–824 · uses [`deriv_twistedTranslate_theta_comp_mul_ne_zero`](41-deriv_twistedTranslate_theta_comp_mul_ne_zero.md#frag-b6d29225), [`mem_sections_iff`](34-mem_sections_iff.md#frag-e0a7df2e), [`differentiable_ite_deriv_div_deriv`](42-differentiable_ite_deriv_div_deriv.md#frag-40d34b79), [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede), [`isAppellHumbert_multiplier`](02-isAppellHumbert_multiplier.md#frag-335466b0), [`deriv_add_of_mem_sections`](35-deriv_add_of_mem_sections.md#frag-3f931cd1)</sub>
+<sub>`frag:1754dd51` · L802–824 · uses [`deriv_twistedTranslate_theta_comp_mul_ne_zero`](41-deriv_twistedTranslate_theta_comp_mul_ne_zero.md#frag-b6d29225), [`mem_sections_iff`](34-mem_sections_iff.md#frag-e0a7df2e), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`differentiable_ite_deriv_div_deriv`](42-differentiable_ite_deriv_div_deriv.md#frag-40d34b79), [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede), [`isAppellHumbert_multiplier`](02-isAppellHumbert_multiplier.md#frag-335466b0), [`deriv_add_of_mem_sections`](35-deriv_add_of_mem_sections.md#frag-3f931cd1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

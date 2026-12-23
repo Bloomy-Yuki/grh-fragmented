@@ -36,7 +36,7 @@ content_hash: b387543b843e
 **Source:** [`src/Lib/Adelic/Adeles/Basic.lean` L1015–1018](../../../../../../src/Lib/Adelic/Adeles/Basic.lean#L1015-L1018) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9)
+- [`𝔸f`, `FinPlace`](03-instance-priority-and-9-more.md#frag-920b21c9)
 - [`evalAt_apply`](09-evalAt_apply.md#frag-97aeba03)
 - [`evalAt`](08-evalAt.md#frag-f93e6d91)
 
@@ -68,7 +68,7 @@ nonzero. -/
 lemma idele_inv_apply_and_ne_zero (x : (𝔸f E)ˣ) : x⁻¹.val w = (x.val w)⁻¹ ∧ x.val w ≠ 0 := by
   simp [← evalAt_apply, (x.isUnit.map (evalAt w)).ne_zero]
 ```
-<sub>`frag:e4c0e0f9` · L1015–1018 · uses [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9), [`evalAt_apply`](09-evalAt_apply.md#frag-97aeba03), [`evalAt`](08-evalAt.md#frag-f93e6d91)</sub>
+<sub>`frag:e4c0e0f9` · L1015–1018 · uses [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d), [`evalAt_apply`](09-evalAt_apply.md#frag-97aeba03), [`evalAt`](08-evalAt.md#frag-f93e6d91)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

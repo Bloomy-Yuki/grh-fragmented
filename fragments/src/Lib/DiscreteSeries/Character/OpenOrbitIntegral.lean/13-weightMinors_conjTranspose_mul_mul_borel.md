@@ -37,6 +37,7 @@ content_hash: 8bd32b112d3c
 **Source:** [`src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean` L372–388](../../../../../../src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean#L372-L388) · **File overview:** [OpenOrbitIntegral.lean](README.md)
 
 **Depends on:**
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsKDominant`, `IsBorelMatrix`, `diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsKDominant.weightMinors_oppBorel_mul`](../../Holomorphic/MaximalCompactMinors.lean/18-IsKDominant.weightMinors_oppBorel_mul.md#frag-f5530bb6) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
@@ -64,7 +65,7 @@ lemma weightMinors_conjTranspose_mul_mul_borel (hl : l.Injective) {w : n → ℤ
     weightMinors w (((y : Matrix n n ℂ) * b)ᴴ * M * (y * b)) =
       ‖diagChar w b‖ ^ 2 * weightMinors w ((y : Matrix n n ℂ)ᴴ * M * y) := by
 ```
-<sub>`frag:44bff302` · L372–379 · uses [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`IsBorelMatrix`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-6892a721)</sub>
+<sub>`frag:44bff302` · L372–379 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`IsBorelMatrix`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-6892a721)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
           hw.weightMinors_mul_borel (ε := 1) hl]
     _ = _ := by linear_combination weightMinors w ((y : Matrix n n ℂ)ᴴ * M * y) * h_conj
 ```
-<sub>`frag:def8a674` · L381–388 · uses [`IsBorelMatrix`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e), [`diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-6892a721), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`IsKDominant.weightMinors_oppBorel_mul`](../../Holomorphic/MaximalCompactMinors.lean/18-IsKDominant.weightMinors_oppBorel_mul.md#frag-f5530bb6), [`IsKDominant.weightMinors_mul_borel`](../../Holomorphic/MaximalCompactMinors.lean/17-IsKDominant.weightMinors_mul_borel.md#frag-db7d904b)</sub>
+<sub>`frag:def8a674` · L381–388 · uses [`IsBorelMatrix`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-6892a721), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`IsKDominant.weightMinors_oppBorel_mul`](../../Holomorphic/MaximalCompactMinors.lean/18-IsKDominant.weightMinors_oppBorel_mul.md#frag-f5530bb6), [`IsKDominant.weightMinors_mul_borel`](../../Holomorphic/MaximalCompactMinors.lean/17-IsKDominant.weightMinors_mul_borel.md#frag-db7d904b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,11 +37,16 @@ content_hash: a491f16e1ee1
 
 **Depends on:**
 - [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`torsionPoints`, `LatticeForm.sizeAt`](02-torsionPoints-and-5-more.md#frag-a7d03d66)
 - [`IsAppellHumbert.thetaShift_thetaShift`](../../ComplexTheta/AppellHumbertData.lean/17-IsAppellHumbert.thetaShift_thetaShift.md#frag-e11b753c) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`_root_.New.IsAppellHumbert.valuation_exp_riemannForm`](06-_root_.New.IsAppellHumbert.valuation_exp_riemannForm.md#frag-9db8c63e)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`factorsThrough_mkQ_of_mem_sizes`](08-factorsThrough_mkQ_of_mem_sizes.md#frag-67ce3f96)
+- [`mul_shift_mem_sizes`](09-mul_shift_mem_sizes.md#frag-e14e6ef0)
+- [`bddAbove_of_mem_sizes`](15-bddAbove_of_mem_sizes.md#frag-62dae216)
+- [`LatticeForm.HasShiftBound.of_isPosRiemann_sub`](19-LatticeForm.HasShiftBound.of_isPosRiemann_sub.md#frag-1798a74f)
 <!-- /frag:links -->
 
 <a id="frag-4e906c45"></a>
@@ -60,7 +65,7 @@ lemma _root_.New.IsAppellHumbert.sizeAt_thetaShift (hB : IsAppellHumbert B χ)
     B.sizeAt v (B.thetaShift w f) x = B.sizeAt v f (x + w) := by
   simp [sizeAt, hB.thetaShift_thetaShift, hB.valuation_exp_riemannForm]
 ```
-<sub>`frag:4e906c45` · L151–156 · uses [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`torsionPoints`](02-torsionPoints-and-5-more.md#frag-a7d03d66), [`LatticeForm.sizeAt`](02-torsionPoints-and-5-more.md#frag-d7b2e9ec), [`IsAppellHumbert.thetaShift_thetaShift`](../../ComplexTheta/AppellHumbertData.lean/17-IsAppellHumbert.thetaShift_thetaShift.md#frag-e11b753c), [`_root_.New.IsAppellHumbert.valuation_exp_riemannForm`](06-_root_.New.IsAppellHumbert.valuation_exp_riemannForm.md#frag-9db8c63e)</sub>
+<sub>`frag:4e906c45` · L151–156 · uses [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`torsionPoints`](02-torsionPoints-and-5-more.md#frag-a7d03d66), [`LatticeForm.sizeAt`](02-torsionPoints-and-5-more.md#frag-d7b2e9ec), [`IsAppellHumbert.thetaShift_thetaShift`](../../ComplexTheta/AppellHumbertData.lean/17-IsAppellHumbert.thetaShift_thetaShift.md#frag-e11b753c), [`_root_.New.IsAppellHumbert.valuation_exp_riemannForm`](06-_root_.New.IsAppellHumbert.valuation_exp_riemannForm.md#frag-9db8c63e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

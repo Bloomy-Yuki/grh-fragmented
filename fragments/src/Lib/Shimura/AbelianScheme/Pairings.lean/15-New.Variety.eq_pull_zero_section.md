@@ -47,6 +47,7 @@ content_hash: e2f0a8b3d90d
 - [`New.Variety.exists_apply_lift_eq_mul_of_isFrame`](14-New.Variety.exists_apply_lift_eq_mul_of_isFrame.md#frag-17ece758)
 - [`New.Variety.lift_left_comp_whiskerRight_left`](12-New.Variety.lift_left_comp_whiskerRight_left.md#frag-cd890178)
 - [`landsIn_inf`](../../../General/Geometry/LineBundles.lean/03-landsIn_inf-and-3-more.md#frag-14785b2c) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`IsFrame`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-9d63ea3f) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
 - [`New.Variety.pairing_eq_of_fpqc_cover`](16-New.Variety.pairing_eq_of_fpqc_cover.md#frag-5606a6bf)
@@ -132,7 +133,7 @@ TODO(agent): one line saying what this block is.
   linear_combination (u i.1 R (lift y z).left * Ring.inverse (u i.2 R (lift y 0).left)) *
     Ring.mul_inverse_cancel r hr_unit
 ```
-<sub>`frag:f85fcc18` · L349–391 · uses [`PointFn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`LineBundle.exists_isFrame_of_picClass_eq_zero`](../../../General/Geometry/LineBundles.lean/47-LineBundle.picClass_mul-and-3-more.md#frag-26029812), [`pull_comp`](../../../General/Geometry/LineBundles.lean/28-transition_mul_transition-and-3-more.md#frag-8790363a), [`LineBundle.picClass_eq_iff`](../../../General/Geometry/LineBundles.lean/43-LineBundle.picClass_eq_iff.md#frag-007ac90a), [`exists_isFrame_of_fpqc`](../../../General/Geometry/LineBundles.lean/32-exists_isFrame_of_fpqc.md#frag-eb130b89), [`New.Variety.exists_eq_lift_of_comp_whiskerRight_eq`](13-New.Variety.exists_eq_lift_of_comp_whiskerRight_eq.md#frag-106b2324), [`New.Variety.exists_apply_lift_eq_mul_of_isFrame`](14-New.Variety.exists_apply_lift_eq_mul_of_isFrame.md#frag-17ece758), [`New.Variety.lift_left_comp_whiskerRight_left`](12-New.Variety.lift_left_comp_whiskerRight_left.md#frag-cd890178) +2 more</sub>
+<sub>`frag:f85fcc18` · L349–391 · uses [`PointFn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`LineBundle.exists_isFrame_of_picClass_eq_zero`](../../../General/Geometry/LineBundles.lean/47-LineBundle.picClass_mul-and-3-more.md#frag-26029812), [`pull_comp`](../../../General/Geometry/LineBundles.lean/28-transition_mul_transition-and-3-more.md#frag-8790363a), [`LineBundle.picClass_eq_iff`](../../../General/Geometry/LineBundles.lean/43-LineBundle.picClass_eq_iff.md#frag-007ac90a), [`exists_isFrame_of_fpqc`](../../../General/Geometry/LineBundles.lean/32-exists_isFrame_of_fpqc.md#frag-eb130b89), [`New.Variety.exists_eq_lift_of_comp_whiskerRight_eq`](13-New.Variety.exists_eq_lift_of_comp_whiskerRight_eq.md#frag-106b2324), [`New.Variety.exists_apply_lift_eq_mul_of_isFrame`](14-New.Variety.exists_apply_lift_eq_mul_of_isFrame.md#frag-17ece758), [`New.Variety.lift_left_comp_whiskerRight_left`](12-New.Variety.lift_left_comp_whiskerRight_left.md#frag-cd890178) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

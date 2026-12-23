@@ -38,6 +38,7 @@ content_hash: 62be21df061c
 **Depends on:**
 - [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`α`](../../Field/WeilData.lean/13-fragment.md#frag-ada03329) · `src/New/Derivatives/Field/WeilData.lean`
 - [`betaKInE`](../../Field/PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-1d134102) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`placeOfEmb`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/24-placeOfEmb.md#frag-0567ebc1) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
@@ -72,7 +73,7 @@ lemma adeleExtension_alpha (φ : P.E s →+* ℂ_[p]) :
   rw [h_expand]
   split_ifs with h_mem <;> simp [e, adeleExtension, h_mem]
 ```
-<sub>`frag:b420755c` · L267–279 · uses [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`α`](../../Field/WeilData.lean/13-fragment.md#frag-ada03329), [`betaKInE`](../../Field/PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-1d134102), [`placeOfEmb`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/24-placeOfEmb.md#frag-0567ebc1), [`relDifferentGen`](../../Field/PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e)</sub>
+<sub>`frag:b420755c` · L267–279 · uses [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`α`](../../Field/WeilData.lean/13-fragment.md#frag-ada03329), [`betaKInE`](../../Field/PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-1d134102), [`placeOfEmb`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/24-placeOfEmb.md#frag-0567ebc1), [`relDifferentGen`](../../Field/PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

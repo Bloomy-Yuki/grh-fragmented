@@ -39,7 +39,8 @@ content_hash: 6ab6c2fe486c
 - [`IsLabel`](../TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`scaleRootsEquiv`](20-scaleRootsEquiv.md#frag-b70df10b)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`HasParahoricType.hasProductLabel`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/13-HasParahoricType.hasProductLabel.md#frag-f724eb0f) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
 <!-- /frag:links -->
 
 <a id="frag-ce36956b"></a>

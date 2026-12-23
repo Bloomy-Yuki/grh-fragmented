@@ -36,6 +36,7 @@ content_hash: d0b71c4eaaee
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean` L1203–1244](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean#L1203-L1244) · **File overview:** [FloorMeasures.lean](README.md)
 
 **Depends on:**
+- [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`lintegral_eq_mul_lintegral_map`](../../../General/Measure/QuadricDisintegration.lean/05-measurableEmbedding_units_val-and-5-more.md#frag-c49c0883) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`map_mul_volume`](../../../General/Measure/QuadricDisintegration.lean/17-map_mul_volume.md#frag-b2208de4) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`modulus_ne_zero`, `modulus_ne_top`](../../../General/Measure/QuadricDisintegration.lean/16-modulus_inv-and-3-more.md#frag-4f2342cf) · `src/Lib/General/Measure/QuadricDisintegration.lean`
@@ -64,7 +65,7 @@ lemma Place.plancherel_inequality (η : Aˣ) {f : (ι → A) → ℂ} (hf : Inte
     ∫⁻ v : ι → A, ‖∫ w : ι → A, P.ψ (η * star v ⬝ᵥ w) * f w‖ₑ ^ 2 ≤
       (P.kernelBound / P.modulus η) ^ card ι * ∫⁻ w : ι → A, ‖f w‖ₑ ^ 2 := by
 ```
-<sub>`frag:44b7e262` · L1203–1211</sub>
+<sub>`frag:44b7e262` · L1203–1211 · uses [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +117,7 @@ end New.Floors
 
 end
 ```
-<sub>`frag:60e8dc89` · L1213–1244 · uses [`lintegral_eq_mul_lintegral_map`](../../../General/Measure/QuadricDisintegration.lean/05-measurableEmbedding_units_val-and-5-more.md#frag-c49c0883), [`map_mul_volume`](../../../General/Measure/QuadricDisintegration.lean/17-map_mul_volume.md#frag-b2208de4), [`modulus_ne_zero`](../../../General/Measure/QuadricDisintegration.lean/16-modulus_inv-and-3-more.md#frag-4f2342cf), [`modulus_ne_top`](../../../General/Measure/QuadricDisintegration.lean/16-modulus_inv-and-3-more.md#frag-615982f3), [`Place.lintegral_damped_fourier_le`](63-Place.lintegral_damped_fourier_le.md#frag-605f206e)</sub>
+<sub>`frag:60e8dc89` · L1213–1244 · uses [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028), [`lintegral_eq_mul_lintegral_map`](../../../General/Measure/QuadricDisintegration.lean/05-measurableEmbedding_units_val-and-5-more.md#frag-c49c0883), [`map_mul_volume`](../../../General/Measure/QuadricDisintegration.lean/17-map_mul_volume.md#frag-b2208de4), [`modulus_ne_zero`](../../../General/Measure/QuadricDisintegration.lean/16-modulus_inv-and-3-more.md#frag-4f2342cf), [`modulus_ne_top`](../../../General/Measure/QuadricDisintegration.lean/16-modulus_inv-and-3-more.md#frag-615982f3), [`Place.lintegral_damped_fourier_le`](63-Place.lintegral_damped_fourier_le.md#frag-605f206e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

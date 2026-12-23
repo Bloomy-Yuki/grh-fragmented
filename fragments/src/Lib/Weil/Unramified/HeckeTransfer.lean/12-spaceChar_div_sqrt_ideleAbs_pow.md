@@ -43,6 +43,8 @@ content_hash: f096176743ee
 - [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`CharUnramifiedAt`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`AutChar.baseChange`](../../../ClassField/HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`AutChar`, `HeckeChar.atUniformizer`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocField`, `FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`AutChar.spaceChar`](../../DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`locFullIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-1f95a2e4) · `src/Lib/ClassField/Places/Ideles.lean`
@@ -50,7 +52,6 @@ content_hash: f096176743ee
 - [`New.AutChar.frobValue`](02-New.AutChar.frobValue.md#frag-a50bdd67)
 - [`CharUnramifiedAt.apply_locFullIdele`](04-CharUnramifiedAt.apply_locFullIdele.md#frag-b80559ac)
 - [`WeilData.charUnramifiedAt_upsilon`](../../../ClassField/Avatar/HeckeBaseChange.lean/02-WeilData.charUnramifiedAt_upsilon.md#frag-b1cec5a7) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
-- [`HeckeChar.atUniformizer`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-1b3859bd) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`ideleAbs_locFullIdele`](../../Construction/FiniteMultiplier.lean/24-IsSaturating.inv_mul_mem-and-9-more.md#frag-b0c8f7a2) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`norm_locField_eq_q_zpow`](../../../Adelic/Adeles/IdeleModulus.lean/08-v_uniformizer_inv_mul_le_one_iff-and-1-more.md#frag-cbc0da02) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 
@@ -79,7 +80,7 @@ lemma spaceChar_div_sqrt_ideleAbs_pow (ha : CharUnramifiedAt a.baseChange.finPar
     (a.spaceChar (card n)).val (locFullIdele w x) / (√(ideleAbs (locFullIdele w x)) : ℂ) ^ card n =
       a.frobValue n w ^ i := by
 ```
-<sub>`frag:1af374aa` · L219–228 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`CharUnramifiedAt`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`AutChar.baseChange`](../../../ClassField/HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`AutChar.spaceChar`](../../DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9) +3 more</sub>
+<sub>`frag:1af374aa` · L219–228 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`CharUnramifiedAt`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`AutChar.baseChange`](../../../ClassField/HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +108,7 @@ TODO(agent): one line saying what this block is.
       ← Real.rpow_pow_comm, Real.inv_rpow]
   simp [h_char, h_abs, frobValue, mul_pow, pow_right_comm]
 ```
-<sub>`frag:c0dbbdc7` · L230–237 · uses [`AutChar.spaceChar`](../../DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9), [`locFullIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-1f95a2e4), [`CharUnramifiedAt.apply_locFullIdele`](04-CharUnramifiedAt.apply_locFullIdele.md#frag-b80559ac), [`WeilData.charUnramifiedAt_upsilon`](../../../ClassField/Avatar/HeckeBaseChange.lean/02-WeilData.charUnramifiedAt_upsilon.md#frag-b1cec5a7), [`HeckeChar.atUniformizer`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-1b3859bd), [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`ideleAbs_locFullIdele`](../../Construction/FiniteMultiplier.lean/24-IsSaturating.inv_mul_mem-and-9-more.md#frag-b0c8f7a2) +2 more</sub>
+<sub>`frag:c0dbbdc7` · L230–237 · uses [`AutChar.spaceChar`](../../DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`locFullIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-1f95a2e4), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`CharUnramifiedAt.apply_locFullIdele`](04-CharUnramifiedAt.apply_locFullIdele.md#frag-b80559ac), [`WeilData.charUnramifiedAt_upsilon`](../../../ClassField/Avatar/HeckeBaseChange.lean/02-WeilData.charUnramifiedAt_upsilon.md#frag-b1cec5a7), [`HeckeChar.atUniformizer`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-1b3859bd), [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

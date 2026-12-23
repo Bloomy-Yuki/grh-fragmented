@@ -37,20 +37,25 @@ content_hash: 1c1d112345cc
 **Source:** [`src/New/Spanning/Frames/Depth.lean` L180–214](../../../../../../src/New/Spanning/Frames/Depth.lean#L180-L214) · **File overview:** [Depth.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FreeIndex`, `orthonormalPart`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c) · `src/New/Spanning/Frames/Levels.lean`
 - [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11) · `src/New/Spanning/Frames/Lengths.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsCommonBound`](../Levels.lean/06-IsCommonBound.md#frag-04394471) · `src/New/Spanning/Frames/Levels.lean`
 - [`commonVectors`, `depth`, `stableProducts`, `IsShortFrom`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-57cc415b) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsOrthogonalBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa) · `src/New/Spanning/Frames/Lengths.lean`
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.splitGram`, `Shape.besselFrame`, `eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`orbitPoint`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`orbitPoint_eq_iff`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/16-orbitPoint_eq_iff-and-1-more.md#frag-a86eef13) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`form_mulVec_mulVec`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-0b32633e) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`IsShortFrom.isStable`](02-IsShortFrom.isStable.md#frag-7a09f341)
 - [`star_mulVec_dotProduct`](../../../../Lib/Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d) · `src/Lib/Base.lean`
 - [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`floorMassLe_depth_pow`](12-floorMassLe_depth_pow.md#frag-d7f171e1)
+- [`lintegral_depth_pow_section_le`](15-lintegral_depth_pow_section_le.md#frag-77cc934a)
 <!-- /frag:links -->
 
 <a id="frag-c0087830"></a>
@@ -76,7 +81,7 @@ lemma IsCommonBound.depth_le {v : Matrix (Fin 𝔰.ϱ) F.FreeIndex A}
       IsOrthogonalBelow a (σ *ᵥ F.orthonormalPart *ᵥ w : 𝔰.BesselIndex → A)) :
     F.depth a (σ * g) x ≤ φ (F.orthonormalPartᴴ *ᵥ T.splitGram *ᵥ orbitPoint a.castSucc σ) := by
 ```
-<sub>`frag:c0087830` · L180–192 · uses [`FreeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c), [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11), [`IsCommonBound`](../Levels.lean/06-IsCommonBound.md#frag-04394471), [`commonVectors`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-57cc415b), [`IsOrthogonalBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa), [`orthonormalPart`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-52a5555e), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206) +2 more</sub>
+<sub>`frag:c0087830` · L180–192 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FreeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c), [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`IsCommonBound`](../Levels.lean/06-IsCommonBound.md#frag-04394471), [`commonVectors`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-57cc415b), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`IsOrthogonalBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +122,7 @@ TODO(agent): one line saying what this block is.
   rintro _ ⟨w, hw, rfl⟩
   exact h_mem w hw
 ```
-<sub>`frag:5253a76a` · L194–214 · uses [`FreeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c), [`commonVectors`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-57cc415b), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`orbitPoint`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c), [`stableProducts`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-749643e9), [`IsShortFrom`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-492f91c2), [`orthonormalPart`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-52a5555e), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) +7 more</sub>
+<sub>`frag:5253a76a` · L194–214 · uses [`FreeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c), [`commonVectors`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-57cc415b), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`orbitPoint`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c), [`stableProducts`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-749643e9) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

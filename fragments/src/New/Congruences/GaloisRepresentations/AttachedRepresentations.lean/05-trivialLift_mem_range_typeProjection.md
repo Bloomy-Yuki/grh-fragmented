@@ -38,7 +38,11 @@ content_hash: d6e9bcdd2acf
 
 **Depends on:**
 - [`CriticalPair.IsMainPair`](../../../Determinant/Twist/FitTwists.lean/04-CriticalPair.IsMainPair.md#frag-fbcc8af4) · `src/New/Determinant/Twist/FitTwists.lean`
+- [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`lValueData`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`typeProjection`](../SelmerHypotheses.lean/34-typeProjection-and-1-more.md#frag-185ebdd7) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -53,6 +57,7 @@ content_hash: d6e9bcdd2acf
 - [`asAlgebraHom_eq_sum`](../../../../Lib/General/Groups/CharacterTheory.lean/19-IsClassFunction.commute-and-1-more.md#frag-498893a3) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`tupleIdem`](../../../../Lib/LocalGL/Green/LabelCharacters.lean/18-tupleIdem.md#frag-7bc4aa60) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`labelIdem`](../../../../Lib/LocalGL/Green/TauFunctions.lean/09-labelIdem.md#frag-a6a5e337) · `src/Lib/LocalGL/Green/TauFunctions.lean`
+- [`Hall.evalGL`](../../../../Lib/LocalGL/Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 
 **Used by:**
 - [`New.Selmer.denominatorLe_span_trivialLift`](../../FitTwistsExist.lean/18-New.Selmer.denominatorLe_span_trivialLift.md#frag-02c231d3) · `src/New/Congruences/FitTwistsExist.lean`
@@ -78,7 +83,7 @@ theorem trivialLift_mem_range_typeProjection (hp : p.IsMainPair j) :
       (typeProjection (p.lValueData hp.hasLiftRank ϑ).descentPair
         fun _ : (p.lValueData hp.hasLiftRank ϑ).descentPair.ChosenIndex ↦ X - 1).range := by
 ```
-<sub>`frag:0869f86e` · L154–163 · uses [`CriticalPair.IsMainPair`](../../../Determinant/Twist/FitTwists.lean/04-CriticalPair.IsMainPair.md#frag-fbcc8af4), [`lValueData`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82), [`typeProjection`](../SelmerHypotheses.lean/34-typeProjection-and-1-more.md#frag-185ebdd7)</sub>
+<sub>`frag:0869f86e` · L154–163 · uses [`CriticalPair.IsMainPair`](../../../Determinant/Twist/FitTwists.lean/04-CriticalPair.IsMainPair.md#frag-fbcc8af4), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`lValueData`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`typeProjection`](../SelmerHypotheses.lean/34-typeProjection-and-1-more.md#frag-185ebdd7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +122,7 @@ TODO(agent): one line saying what this block is.
 
 end AptInstances
 ```
-<sub>`frag:21991730` · L165–183 · uses [`lValueData`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`labelChar`](../../../../Lib/LocalGL/Green/TauFunctions.lean/07-labelChar.md#frag-98ba994b), [`faithfulChar`](../../../../Lib/LocalGL/Green/TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-25054dd5), [`charName`](../../../../Lib/LocalGL/Green/TauFunctions.lean/15-charName.md#frag-94f85ae1), [`labelChar_X_sub_C`](../../../../Lib/LocalGL/Green/LabelCharacters.lean/03-labelChar_X_sub_C.md#frag-e556bfa0) +7 more</sub>
+<sub>`frag:21991730` · L165–183 · uses [`lValueData`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

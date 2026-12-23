@@ -36,7 +36,9 @@ content_hash: 03e38ee38322
 **Source:** [`src/New/UpperBound/Objects/LiftLawsModuloN.lean` L155–157](../../../../../../src/New/UpperBound/Objects/LiftLawsModuloN.lean#L155-L157) · **File overview:** [LiftLawsModuloN.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`reductionGL`, `liftGL`](09-inclGL-and-2-more.md#frag-c55ebe90)
+- [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825)
 
 **Used by:**
 - [`lastRowColGL_col_and_row`](14-lastRowColGL_col_and_row-and-2-more.md#frag-1ec0ab55)
@@ -56,7 +58,7 @@ lemma reductionGL_liftGL (k : GL n (P → ZMod N)) : reductionGL (Λ.liftGL k) =
 
 end
 ```
-<sub>`frag:1fd8780f` · L155–157 · uses [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90), [`liftGL`](09-inclGL-and-2-more.md#frag-5249a91e)</sub>
+<sub>`frag:1fd8780f` · L155–157 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90), [`liftGL`](09-inclGL-and-2-more.md#frag-5249a91e), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

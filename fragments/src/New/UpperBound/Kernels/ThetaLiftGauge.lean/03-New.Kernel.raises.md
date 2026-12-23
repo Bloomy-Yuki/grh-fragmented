@@ -38,13 +38,34 @@ content_hash: bd94009c149e
 **Depends on:**
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`weylGauge`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`Kernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/07-Kernel.md#frag-62f79daf) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 - [`New.weylGauge_add_le_max`](02-New.weylGauge_add_le_max.md#frag-ab4bc4d4)
 
 **Used by:**
+- [`liftDenominator_smul_lastPathEdgeDatum_mem_raises`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/04-liftDenominator_smul_lastPathEdgeDatum_mem_raises.md#frag-b31ae7f4) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`weylGauge_denomBound_smul_pointKernel_le_one`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/07-weylGauge_denomBound_smul_pointKernel_le_one.md#frag-4ef20dd9) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
+- [`gaugeLe_chainCombination`](../../Divisibility/ChainValuation.lean/08-gaugeLe_chainCombination.md#frag-d9ecf056) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
+- [`IsWeakChainDatum.gaugeLe_chain`](../../Divisibility/ChainValuation.lean/09-IsWeakChainDatum.gaugeLe_chain.md#frag-40f9ab93) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
+- [`IsWeakChainDatum.gaugeLe_restrictedChain_of_mem_raises`](../../Divisibility/LocalDivisibility.lean/04-IsWeakChainDatum.gaugeLe_restrictedChain_of_mem_raises.md#frag-f60761d2) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`IsWeakChainDatum.gaugeLe_restrictedChain_one`](../../Divisibility/LocalDivisibility.lean/05-IsWeakChainDatum.gaugeLe_restrictedChain_one.md#frag-849dd27e) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`IsWeakChainDatum.gaugeLe_restrictedChain_collisionSum`](../../Divisibility/LocalDivisibility.lean/06-IsWeakChainDatum.gaugeLe_restrictedChain_collisionSum.md#frag-00232a70) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`schrodingerOpAt_directDatum_mem_raises`](../../Divisibility/ValuationAtLevel.lean/05-schrodingerOpAt_directDatum_mem_raises.md#frag-436fd60f) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`schrodingerOpAtN_directDatum_mem_raises`](../../Divisibility/ValuationAtLevel.lean/17-schrodingerOpAtN_directDatum_mem_raises.md#frag-467cb32f) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`mem_raises_neg_divisibilityBound`](../../Divisibility/ValuationAtNonSplitPrimes.lean/03-mem_raises_neg_divisibilityBound.md#frag-34ad32ba) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsMarked.ω_ofSplitPlaces_mem_raises`](../../Divisibility/ValuationAtNonSplitPrimes.lean/14-IsMarked.-_ofSplitPlaces_mem_raises.md#frag-8635ce71) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsMarked.ω_heckeSplit_mem_raises`](../../Divisibility/ValuationAtNonSplitPrimes.lean/32-IsMarked.-_heckeSplit_mem_raises.md#frag-cd97f9d4) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator`](../../Divisibility/ValuationAtNonSplitPrimes.lean/33-IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator.md#frag-e8b8a702) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow`](../../Divisibility/ValuationAtNonSplitPrimes.lean/34-IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow.md#frag-c9edef1e) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`New.Kernel.smul_mem_raises`](04-New.Kernel.smul_mem_raises.md#frag-a3d46500)
 - [`New.Kernel.omega_mem_raises_iff`](05-New.Kernel.omega_mem_raises_iff.md#frag-6f73b55f)
+- [`omega_mem_raises_of_schurJet_le`](09-omega_mem_raises_of_schurJet_le.md#frag-2ef81d85)
+- [`omega_mem_raises_of_jet_minorProd_le`](10-omega_mem_raises_of_jet_minorProd_le.md#frag-20579e26)
+- [`mem_raises_of_standardData`](11-mem_raises_of_standardData.md#frag-206d0c5b)
+- [`mem_raises_predictedDivisibility`](12-mem_raises_predictedDivisibility.md#frag-b134312c)
+- [`smul_mem_raises_of_dvd`](13-smul_mem_raises_of_dvd.md#frag-f4b81c76)
 <!-- /frag:links -->
 
 <a id="frag-c1093caf"></a>
@@ -69,7 +90,7 @@ def New.Kernel.raises (d : Gf (E P s) n) (d' : Gf (E P s) n') (c : ℝ) : AddSub
     exact (weylGauge_add_le_max _ _ _).trans (max_le (hΦ g h ξ) (hΨ g h ξ))
   zero_mem' := by simp [weylGauge, mul_nonneg]
 ```
-<sub>`frag:c1093caf` · L73–84 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`weylGauge`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041), [`New.weylGauge_add_le_max`](02-New.weylGauge_add_le_max.md#frag-ab4bc4d4)</sub>
+<sub>`frag:c1093caf` · L73–84 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`weylGauge`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-4443c041), [`Kernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/07-Kernel.md#frag-62f79daf), [`New.weylGauge_add_le_max`](02-New.weylGauge_add_le_max.md#frag-ab4bc4d4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

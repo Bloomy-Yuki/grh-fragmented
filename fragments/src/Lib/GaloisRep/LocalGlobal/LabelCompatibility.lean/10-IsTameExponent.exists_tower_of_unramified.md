@@ -39,7 +39,7 @@ content_hash: c62b3b8dfa46
 **Depends on:**
 - [`IsFaithfulMulChar`](../../../LocalGL/Green/TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-ee8496a1) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`EmbeddedNumberField`](../../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
-- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`Ω`, `ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsTameExponent`](03-IsTameExponent.md#frag-0c42e5f4)
 - [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -51,6 +51,7 @@ content_hash: c62b3b8dfa46
 - [`algebraMap_ResField_surjective`, `card_ResField`](../../../Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-0f31ffd0) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsUniformiser`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-77527e4c) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`isUniformiser_iff`](../../../ClassField/Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-99a3e41d) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
+- [`FinPlace.one_lt_q`](../../../Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-ce6d4d8c) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
 - [`New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one`](14-New.GaloisRep.Attached.isLabelledAt_of_root_pow_eq_one.md#frag-f82f84b6)
@@ -81,7 +82,7 @@ lemma IsTameExponent.exists_tower_of_unramified {L : Type} [Field L] [EmbeddedNu
         algebraMap (𝓞 L) (ResField u) (algebraMap (𝓞 E) (𝓞 L) x)) ∧
       IsTameExponent u A T g σ a := by
 ```
-<sub>`frag:a1a7a8de` · L244–258 · uses [`IsFaithfulMulChar`](../../../LocalGL/Green/TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-ee8496a1), [`EmbeddedNumberField`](../../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsTameExponent`](03-IsTameExponent.md#frag-0c42e5f4), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`IsPlaceOver`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) +1 more</sub>
+<sub>`frag:a1a7a8de` · L244–258 · uses [`IsFaithfulMulChar`](../../../LocalGL/Green/TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-ee8496a1), [`EmbeddedNumberField`](../../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsTameExponent`](03-IsTameExponent.md#frag-0c42e5f4), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`IsPlaceOver`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +128,7 @@ TODO(agent): one line saying what this block is.
 
 end New.GaloisRep
 ```
-<sub>`frag:916e533d` · L260–285 · uses [`exists_resField_hom`](02-exists_resField_hom.md#frag-46880c2a), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`algebraMap_ResField_eq_zero`](../../../Adelic/Adeles/Basic.lean/41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-2333189b), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`centrePrime_liesOver`](../../../ClassField/Places/ValuationSubrings.lean/08-of_le_centrePrime-and-2-more.md#frag-efb7e476), [`algebraMap_ResField_surjective`](../../../Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-0f31ffd0), [`card_ResField`](../../../Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793) +2 more</sub>
+<sub>`frag:916e533d` · L260–285 · uses [`exists_resField_hom`](02-exists_resField_hom.md#frag-46880c2a), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`algebraMap_ResField_eq_zero`](../../../Adelic/Adeles/Basic.lean/41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-2333189b), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`centrePrime_liesOver`](../../../ClassField/Places/ValuationSubrings.lean/08-of_le_centrePrime-and-2-more.md#frag-efb7e476), [`algebraMap_ResField_surjective`](../../../Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-0f31ffd0), [`card_ResField`](../../../Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

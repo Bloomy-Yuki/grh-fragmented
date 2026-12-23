@@ -41,11 +41,14 @@ $$\Gamma\cap gKg^{-1}=1 .$$
 
 **Depends on:**
 - [`TameChar`](../Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`levelOf`](../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`levelPlaces`](../../UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849) · `src/New/UpperBound/Objects/Rows.lean`
 - [`lastResidueLevel`](../../UpperBound/Objects/RowChain.lean/11-lastResidueLevel.md#frag-3da28ce9) · `src/New/UpperBound/Objects/RowChain.lean`
 - [`chosenLevel`](../../UpperBound/Objects/LiftChains.lean/25-chosenLevel.md#frag-8c43dd59) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`eq_one_of_mem_lastResidueLevel`](../../UpperBound/Objects/RowChain.lean/12-mem_lastResidueLevel-and-1-more.md#frag-52c70af5) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`placeAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`Gf`](../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`Y`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
@@ -81,7 +84,7 @@ lemma levelOf_lastResidueLevel_le_chosenLevel (ϑ : D.TameChar) :
   funext w
   exact eq_one_of_mem_lastResidueLevel ϑ hk w
 ```
-<sub>`frag:a9eb458e` · L36–46 · uses [`TameChar`](../Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`levelOf`](../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`levelPlaces`](../../UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849), [`lastResidueLevel`](../../UpperBound/Objects/RowChain.lean/11-lastResidueLevel.md#frag-3da28ce9), [`chosenLevel`](../../UpperBound/Objects/LiftChains.lean/25-chosenLevel.md#frag-8c43dd59), [`eq_one_of_mem_lastResidueLevel`](../../UpperBound/Objects/RowChain.lean/12-mem_lastResidueLevel-and-1-more.md#frag-52c70af5)</sub>
+<sub>`frag:a9eb458e` · L36–46 · uses [`TameChar`](../Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`levelOf`](../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`levelPlaces`](../../UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849), [`lastResidueLevel`](../../UpperBound/Objects/RowChain.lean/11-lastResidueLevel.md#frag-3da28ce9), [`chosenLevel`](../../UpperBound/Objects/LiftChains.lean/25-chosenLevel.md#frag-8c43dd59), [`eq_one_of_mem_lastResidueLevel`](../../UpperBound/Objects/RowChain.lean/12-mem_lastResidueLevel-and-1-more.md#frag-52c70af5) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +110,7 @@ lemma classAut_lastResidueLevel_eq_bot (ϑ : D.TameChar) (g : Gf D.E (D.Y D.m)) 
   have h_card : Fintype.card (D.Y D.m) ≤ 2 * D.n D.m := by linarith [D.card_Y_le le_rfl]
   exact D.classAut_eq_bot_of_le_chosenLevel (levelOf_lastResidueLevel_le_chosenLevel ϑ) h_card g
 ```
-<sub>`frag:983f1fe2` · L49–57 · uses [`TameChar`](../Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`Gf`](../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`classAut`](../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c), [`stdRatPoints`](../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`levelOf`](../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`levelPlaces`](../../UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849) +5 more</sub>
+<sub>`frag:983f1fe2` · L49–57 · uses [`TameChar`](../Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Gf`](../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`classAut`](../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c), [`stdRatPoints`](../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

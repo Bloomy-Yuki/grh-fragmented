@@ -38,6 +38,7 @@ content_hash: 09acf158c222
 **Depends on:**
 - [`PointFunctor`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`ValuativeLift`](../PlaceSpace.lean/11-ValuativeLift.md#frag-3fe2df04) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 - [`killingPlaces`, `finiteValueSubring`](../PlaceSpace.lean/18-killingPlaces-and-1-more.md#frag-52a01d1e) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 - [`placeGraph`](../PlaceSpace.lean/16-placeGraph.md#frag-718cb161) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 - [`placeGraph_unique`](../PlaceSpace.lean/20-placeGraph_unique.md#frag-de07dc2e) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
@@ -73,7 +74,7 @@ private def New.Variety.ResiduePlace.residueValue {C : CommRingCat} (y : killing
         (y.prop w.val.1 ((ker_algebraMap_residueField q).le
           (congrArg Subtype.val (RingHom.mem_ker.mp hw))))⟩
 ```
-<sub>`frag:d8f0cfee` · L142–156 · uses [`PointFunctor`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`killingPlaces`](../PlaceSpace.lean/18-killingPlaces-and-1-more.md#frag-52a01d1e), [`finiteValueSubring`](../PlaceSpace.lean/18-killingPlaces-and-1-more.md#frag-c989277f), [`placeGraph`](../PlaceSpace.lean/16-placeGraph.md#frag-718cb161), [`placeGraph_unique`](../PlaceSpace.lean/20-placeGraph_unique.md#frag-de07dc2e)</sub>
+<sub>`frag:d8f0cfee` · L142–156 · uses [`PointFunctor`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`ValuativeLift`](../PlaceSpace.lean/11-ValuativeLift.md#frag-3fe2df04), [`killingPlaces`](../PlaceSpace.lean/18-killingPlaces-and-1-more.md#frag-52a01d1e), [`finiteValueSubring`](../PlaceSpace.lean/18-killingPlaces-and-1-more.md#frag-c989277f), [`placeGraph`](../PlaceSpace.lean/16-placeGraph.md#frag-718cb161), [`placeGraph_unique`](../PlaceSpace.lean/20-placeGraph_unique.md#frag-de07dc2e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

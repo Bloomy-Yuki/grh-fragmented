@@ -38,6 +38,8 @@ content_hash: 687ef35964d1
 
 **Depends on:**
 - [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Translations`](46-Translations-and-3-more.md#frag-683a2c66)
 - [`IsChainDatum`, `admissibleTranslations`](48-gluedDoubleLiftDatum-and-8-more.md#frag-ec824cd1)
 
@@ -63,7 +65,7 @@ lemma IsChainDatum.mem_admissibleTranslations {ϑ : D.Twist} {Ψ : D.Translation
     x ∈ D.admissibleTranslations ϑ.normQ :=
   Set.inter_subset_left (hΨ.support_subset x hx)
 ```
-<sub>`frag:75c34637` · L1054–1059 · uses [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`Translations`](46-Translations-and-3-more.md#frag-683a2c66), [`IsChainDatum`](48-gluedDoubleLiftDatum-and-8-more.md#frag-ec824cd1), [`admissibleTranslations`](48-gluedDoubleLiftDatum-and-8-more.md#frag-752a5b11)</sub>
+<sub>`frag:75c34637` · L1054–1059 · uses [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Translations`](46-Translations-and-3-more.md#frag-683a2c66), [`IsChainDatum`](48-gluedDoubleLiftDatum-and-8-more.md#frag-ec824cd1), [`admissibleTranslations`](48-gluedDoubleLiftDatum-and-8-more.md#frag-752a5b11)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

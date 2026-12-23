@@ -36,9 +36,12 @@ content_hash: 3695c021ee5f
 **Source:** [`src/Lib/Weil/MixedModel/IsotropicSplitting.lean` L424–427](../../../../../../src/Lib/Weil/MixedModel/IsotropicSplitting.lean#L424-L427) · **File overview:** [IsotropicSplitting.lean](README.md)
 
 **Depends on:**
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`conjTranspose_mul_J_mul_swap`](../../../Adelic/Unitary/GramMatrix.lean/07-conjTranspose_mul_J_mul_swap.md#frag-a039546b) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
 
 **Used by:**
+- [`planeSplitting`](../../../SiegelWeil/Tower/LineTerms.lean/08-planeSplitting.md#frag-1e39848e) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [commands](21-kCoord-and-2-more.md#frag-ce1385db)
 - [`kCoord_mul_iAdelic`](22-kCoord_mul_kAdelic-and-8-more.md#frag-d2dd3b59)
 <!-- /frag:links -->
@@ -57,7 +60,7 @@ lemma gram_li : D.lᴴ * V.J * D.i = 0 := by
 
 end
 ```
-<sub>`frag:6a274ce9` · L424–427 · uses [`conjTranspose_mul_J_mul_swap`](../../../Adelic/Unitary/GramMatrix.lean/07-conjTranspose_mul_J_mul_swap.md#frag-a039546b)</sub>
+<sub>`frag:6a274ce9` · L424–427 · uses [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`conjTranspose_mul_J_mul_swap`](../../../Adelic/Unitary/GramMatrix.lean/07-conjTranspose_mul_J_mul_swap.md#frag-a039546b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

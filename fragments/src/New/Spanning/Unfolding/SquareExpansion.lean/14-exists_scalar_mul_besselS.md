@@ -37,6 +37,8 @@ content_hash: e3d6ed259db3
 
 **Depends on:**
 - [`G`, `Classes`, `ResidueGL`, `ratMiddle`, `latticeStabilizer` …](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`termsOver`, `translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`NormOnePairOccursFrom`, `PairOccursAt`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`𝔸f`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -55,6 +57,7 @@ content_hash: e3d6ed259db3
 - [`translateByClassReps_mem_besselS`](11-translateByClassReps_mem_besselS.md#frag-44f5fddb)
 - [`reduceAt`](../../../../Lib/Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`val_reduction_of_eq_smul_one`](13-val_reduction_of_eq_smul_one.md#frag-241a9e87)
+- [`PairOccursAt.apply_besselFrame_zero`](09-PairOccursAt.apply_besselFrame_zero.md#frag-abd51b26)
 
 **Used by:**
 - [`AvoidsScalarCosets.not_normOnePairOccursFrom_zero`](25-AvoidsScalarCosets.not_normOnePairOccursFrom_zero.md#frag-8470c7b3)
@@ -82,7 +85,7 @@ lemma exists_scalar_mul_besselS {γ : S.G E} {c c' : S.Classes} {s : S.ResidueGL
       (∃ γ₀ ∈ besselS, γ = scalarIsometry (S.ratMiddle E).splitGram ζ hζ * γ₀) ∧
         S.InScalarCoset ⟨ζ, h_int⟩ s := by
 ```
-<sub>`frag:06b5f846` · L209–220 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`NormOnePairOccursFrom`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`scalarIsometry`](02-scalarIsometry.md#frag-44267347) +2 more</sub>
+<sub>`frag:06b5f846` · L209–220 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`NormOnePairOccursFrom`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -135,7 +138,7 @@ TODO(agent): one line saying what this block is.
     _ = New.reduceAt (w : FinPlace E) ⟨ζ, h_int⟩ • (S.reduction k₀ i w).val := by
       rw [val_reduction_of_eq_smul_one (z := z) (ζ := ⟨ζ, h_int⟩) rfl, smul_one_mul]
 ```
-<sub>`frag:beac82c0` · L222–254 · uses [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`PairOccursAt`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ab954c27), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`apply_besselFrame_zero_mem_Ô`](12-apply_besselFrame_zero_mem_O.md#frag-2c6b037a) +14 more</sub>
+<sub>`frag:beac82c0` · L222–254 · uses [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`PairOccursAt`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ab954c27), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 9c3ebae88aac
 
 **Depends on:**
 - [`continuous_of_equivariant_emb`](04-continuous_of_equivariant_emb.md#frag-99849dfb)
+- [`IsProGalois`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
 - [`isGalois_fixedFieldOf`](../../GaloisCohomology/KummerCyclicClasses.lean/15-isGalois_fixedFieldOf.md#frag-f0ec4ff9) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
@@ -88,7 +89,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨y, rfl⟩ : ∃ y : K, algebraMap K Ω y = x := G.isInvariant.isInvariant x h_fixed
   exact σ.commutes y
 ```
-<sub>`frag:da295774` · L128–135 · uses [`continuous_of_equivariant_emb`](04-continuous_of_equivariant_emb.md#frag-99849dfb)</sub>
+<sub>`frag:da295774` · L128–135 · uses [`continuous_of_equivariant_emb`](04-continuous_of_equivariant_emb.md#frag-99849dfb), [`IsProGalois`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

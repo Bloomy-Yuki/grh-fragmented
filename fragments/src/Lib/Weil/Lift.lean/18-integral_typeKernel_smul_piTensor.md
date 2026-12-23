@@ -38,14 +38,16 @@ content_hash: 7d4ecf48cf1f
 **Depends on:**
 - [`FockDualPair`](../../DiscreteSeries/Theta/FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`_root_.New.OscillatorPair`](../Fock/OscillatorPair.lean/21-_root_.New.OscillatorPair.md#frag-277684b2) · `src/Lib/Weil/Fock/OscillatorPair.lean`
-- [`IsJointHarmonic`](../../DiscreteSeries/Theta/FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`USign`](../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`fockSpace`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f) · `src/Lib/Weil/Fock/Basic.lean`
+- [`IsJointHarmonic`](../../DiscreteSeries/Theta/FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`typeKernel`](../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`integratedRep`](../../DiscreteSeries/Rigidity/KernelFixes.lean/03-integratedRep.md#frag-492dffd6) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
-- [`USign`](../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`integral_piTensor_eq_integratedRep`](17-integral_piTensor_eq_integratedRep.md#frag-ff103343)
+- [`IsMatch.hasLargeGap`](../../DiscreteSeries/Theta/FockJointHarmonics.lean/04-IsMatch.hasLargeGap.md#frag-85dfbaa6) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
+- [`integrable_dsKernel_mul_norm_pow`](../../DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/21-integrable-and-3-more.md#frag-737d53e0) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 
 **Used by:**
 - [`lift_piTensor_integratedRep`](20-lift_piTensor_integratedRep.md#frag-493f6067)
@@ -85,7 +87,7 @@ theorem integral_typeKernel_smul_piTensor {T : InfinitePlace E → FockDualPair 
   simpa [← hΩ_left, ContinuousMultilinearMap.map_smul_univ] using
     integral_piTensor_eq_integratedRep (fun w ↦ (hp w).unitary_rep) _ (by fun_prop) h_moment v L
 ```
-<sub>`frag:0488c790` · L474–496 · uses [`FockDualPair`](../../DiscreteSeries/Theta/FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`_root_.New.OscillatorPair`](../Fock/OscillatorPair.lean/21-_root_.New.OscillatorPair.md#frag-277684b2), [`IsJointHarmonic`](../../DiscreteSeries/Theta/FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c), [`fockSpace`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`typeKernel`](../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`integratedRep`](../../DiscreteSeries/Rigidity/KernelFixes.lean/03-integratedRep.md#frag-492dffd6) +2 more</sub>
+<sub>`frag:0488c790` · L474–496 · uses [`FockDualPair`](../../DiscreteSeries/Theta/FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`_root_.New.OscillatorPair`](../Fock/OscillatorPair.lean/21-_root_.New.OscillatorPair.md#frag-277684b2), [`USign`](../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`fockSpace`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`IsJointHarmonic`](../../DiscreteSeries/Theta/FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`typeKernel`](../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

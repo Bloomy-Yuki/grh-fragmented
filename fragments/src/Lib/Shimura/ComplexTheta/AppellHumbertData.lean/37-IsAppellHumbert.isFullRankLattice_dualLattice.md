@@ -37,7 +37,8 @@ content_hash: 460bf2254db8
 **Source:** [`src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean` L674–681](../../../../../../src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean#L674-L681) · **File overview:** [AppellHumbertData.lean](README.md)
 
 **Depends on:**
-- [`RealComplexForm.dualLattice`](10-IsPosRiemann-and-2-more.md#frag-adf464c1)
+- [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)
+- [`RealComplexForm.dualLattice`, `IsPosRiemann`](10-IsPosRiemann-and-2-more.md#frag-adf464c1)
 - [`IsPosRiemann.nondegenerate`](35-IsPosRiemann.nondegenerate.md#frag-62fc4d14)
 
 **Used by:**
@@ -62,7 +63,7 @@ scoped instance IsAppellHumbert.isFullRankLattice_dualLattice :
     dualSubmodule_span_of_basis _ hp.nondegenerate]
   exact {}
 ```
-<sub>`frag:58794540` · L674–681 · uses [`RealComplexForm.dualLattice`](10-IsPosRiemann-and-2-more.md#frag-adf464c1), [`IsPosRiemann.nondegenerate`](35-IsPosRiemann.nondegenerate.md#frag-62fc4d14)</sub>
+<sub>`frag:58794540` · L674–681 · uses [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`RealComplexForm.dualLattice`](10-IsPosRiemann-and-2-more.md#frag-adf464c1), [`IsPosRiemann.nondegenerate`](35-IsPosRiemann.nondegenerate.md#frag-62fc4d14), [`IsPosRiemann`](10-IsPosRiemann-and-2-more.md#frag-98ceb4fc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

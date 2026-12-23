@@ -39,6 +39,7 @@ content_hash: 2f5f68ef0e5e
 - [`New.IsSeparatingFamily`](03-New.IsDenseFamily-and-1-more.md#frag-87297b4b)
 
 **Used by:**
+- [`exists_section_of_hasThetaCoords`](../../../Shimura/ArcExtension.lean/20-exists_section_of_hasThetaCoords.md#frag-bdd0de91) · `src/Lib/Shimura/ArcExtension.lean`
 - [`exists_isAbelianScheme`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/06-exists_isAbelianScheme.md#frag-7b59fd15) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`Variety.hasClassLaws_picClass`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/21-Variety.hasClassLaws_picClass.md#frag-fdd7598a) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`Variety.exists_linearMap_coe_eq_of_comp_eq_torsionLift`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/23-Variety.exists_linearMap_coe_eq_of_comp_eq_torsionLift.md#frag-87e69690) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`

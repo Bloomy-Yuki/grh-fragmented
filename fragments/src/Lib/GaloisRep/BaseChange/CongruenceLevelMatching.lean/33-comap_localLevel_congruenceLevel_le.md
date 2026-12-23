@@ -49,6 +49,7 @@ content_hash: fd9c2d47f6ce
 - [`mem_Ô`](../../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`atPlace_sub_one_apply`](../CommutingHeckeFamilies.lean/09-continuous_baseChangeGf-and-3-more.md#frag-9f09cf7d) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
+- [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`exists_isBaseChangeLevel`](35-exists_isBaseChangeLevel.md#frag-b8ff369d)
@@ -106,7 +107,7 @@ TODO(agent): one line saying what this block is.
     rw [smul_smul, hmk, one_smul, sub_sub_self]
   exact h_mem_of_congr Y hY_int g hg_int h_eq
 ```
-<sub>`frag:d3b2af68` · L813–826 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`congruenceLevel`](22-congruenceLevel.md#frag-5a0eadfe), [`mem_localLevel`](../../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-da456619), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`baseChangeGf_mem_stdLevel`](../CommutingHeckeFamilies.lean/11-baseChangeGf_mem_stdLevel-and-6-more.md#frag-34baf7fb), [`mem_stdLevel_iff`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-51a51d57), [`mem_congruenceLevel`](23-mem_congruenceLevel.md#frag-4bff2a03) +5 more</sub>
+<sub>`frag:d3b2af68` · L813–826 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`congruenceLevel`](22-congruenceLevel.md#frag-5a0eadfe), [`mem_localLevel`](../../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-da456619), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`baseChangeGf_mem_stdLevel`](../CommutingHeckeFamilies.lean/11-baseChangeGf_mem_stdLevel-and-6-more.md#frag-34baf7fb), [`mem_stdLevel_iff`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-51a51d57), [`mem_congruenceLevel`](23-mem_congruenceLevel.md#frag-4bff2a03) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

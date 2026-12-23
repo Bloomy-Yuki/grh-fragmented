@@ -44,6 +44,8 @@ content_hash: 530d97bfc77c
 
 **Used by:**
 - [`New.IsLocalArtin.exists_frob_of_isUniformiser`](../ArtinMap.lean/08-New.IsLocalArtin.exists_frob_of_isUniformiser.md#frag-04589913) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`isLocalArtin_localArtin`](../ArtinMap.lean/13-isLocalArtin_localArtin.md#frag-c05249d8) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`abelianLift_artinAt_eq_one_iff`](../ArtinMap.lean/28-abelianLift_artinAt_eq_one_iff.md#frag-19746479) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`valuation_smul_div_sub_lt_one`](../ArtinMap.lean/29-valuation_smul_div_sub_lt_one.md#frag-f1528acf) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`pairMapH2_classOfInvariant_of_ordRat_eq`](07-pairMapH2_classOfInvariant_of_ordRat_eq.md#frag-51eccb9b)
 - [`classOfInvariant_bijective`](11-classOfInvariant_bijective.md#frag-81c2d9f7)

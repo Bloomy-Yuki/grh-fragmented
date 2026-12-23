@@ -39,6 +39,8 @@ content_hash: 9bc9f9823189
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`besselGroup`](09-besselGroup.md#frag-1c1be7eb)
+- [`Grading`](03-Grading.md#frag-8d1e1435)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`HasDegreeGe`](12-HasDegreeGe.md#frag-bb3515fb)
 - [`gradeOf`](04-gradeOf.md#frag-87d30951)
 - [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6)
@@ -46,6 +48,7 @@ content_hash: 9bc9f9823189
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`hasDegreeGe_neg_one_stringMap`](51-hasDegreeGe_neg_one_stringMap.md#frag-240e33f4)
 - [`mem_besselGroup_iff`](29-mem_besselGroup_iff.md#frag-9763ce49)
+- [`HasDegreeGe.mul`](13-HasDegreeGe.mul.md#frag-16a67854)
 - [`hasDegreeGe_zero_of_mem_besselGroup`](30-hasDegreeGe_zero_of_mem_besselGroup.md#frag-f08cd2cb)
 
 **Used by:**
@@ -71,7 +74,7 @@ lemma hasDegreeGe_zero_mul_stringMap_mul_sub {g : G E ε} {δ : G E ε'}
     HasDegreeGe Y'.gradeOf Y.gradeOf 0
       (V'.ratCoordMatrix δ * (Y.stringMap Y' * V.ratCoordMatrix g) - Y.stringMap Y') := by
 ```
-<sub>`frag:bfb31baf` · L896–901 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`HasDegreeGe`](12-HasDegreeGe.md#frag-bb3515fb), [`gradeOf`](04-gradeOf.md#frag-87d30951), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`stringMap`](23-stringReversal-and-4-more.md#frag-33425e68)</sub>
+<sub>`frag:bfb31baf` · L896–901 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`HasDegreeGe`](12-HasDegreeGe.md#frag-bb3515fb), [`gradeOf`](04-gradeOf.md#frag-87d30951), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`stringMap`](23-stringReversal-and-4-more.md#frag-33425e68)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +117,7 @@ TODO(agent): one line saying what this block is.
   rw [h_split, Matrix.add_apply, h_right b a hlt,
     h_left.mul (Y.hasDegreeGe_zero_of_mem_besselGroup hg) (zero_add 0).ge b a hlt, add_zero]
 ```
-<sub>`frag:a4e0b7be` · L903–925 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`stringMap`](23-stringReversal-and-4-more.md#frag-33425e68), [`HasDegreeGe`](12-HasDegreeGe.md#frag-bb3515fb), [`gradeOf`](04-gradeOf.md#frag-87d30951), [`hasDegreeGe_neg_one_stringMap`](51-hasDegreeGe_neg_one_stringMap.md#frag-240e33f4), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`mem_besselGroup_iff`](29-mem_besselGroup_iff.md#frag-9763ce49), [`hasDegreeGe_zero_of_mem_besselGroup`](30-hasDegreeGe_zero_of_mem_besselGroup.md#frag-f08cd2cb)</sub>
+<sub>`frag:a4e0b7be` · L903–925 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`stringMap`](23-stringReversal-and-4-more.md#frag-33425e68), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`HasDegreeGe`](12-HasDegreeGe.md#frag-bb3515fb), [`gradeOf`](04-gradeOf.md#frag-87d30951), [`hasDegreeGe_neg_one_stringMap`](51-hasDegreeGe_neg_one_stringMap.md#frag-240e33f4), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

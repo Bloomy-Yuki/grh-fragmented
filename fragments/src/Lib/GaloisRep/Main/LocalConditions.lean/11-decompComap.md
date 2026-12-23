@@ -36,7 +36,7 @@ content_hash: ce7ee570773c
 **Source:** [`src/Lib/GaloisRep/Main/LocalConditions.lean` L290–294](../../../../../../src/Lib/GaloisRep/Main/LocalConditions.lean#L290-L294) · **File overview:** [LocalConditions.lean](README.md)
 
 **Depends on:**
-- [`Ω`, `decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`Ω`, `decompGroup`, `ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`apply_mem_decompGroup_iff`](09-Matrix.eq_zero_of_mulVec_eq_zero_of_mul_eq_one-and-1-more.md#frag-843ef4d4)
 
 **Used by:**
@@ -63,7 +63,7 @@ private noncomputable def decompComap (hφ : ∀ (g : Gal(Ω/E')) (x : Ω), φ g
     decompGroup Gal(Ω/E') (A.comap c.toRingHom) →* decompGroup Gal(Ω/E) A :=
   φ.restrict fun g hg ↦ (apply_mem_decompGroup_iff c hφ g).mpr hg
 ```
-<sub>`frag:c1154537` · L290–294 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`apply_mem_decompGroup_iff`](09-Matrix.eq_zero_of_mulVec_eq_zero_of_mul_eq_one-and-1-more.md#frag-843ef4d4)</sub>
+<sub>`frag:c1154537` · L290–294 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`apply_mem_decompGroup_iff`](09-Matrix.eq_zero_of_mulVec_eq_zero_of_mul_eq_one-and-1-more.md#frag-843ef4d4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

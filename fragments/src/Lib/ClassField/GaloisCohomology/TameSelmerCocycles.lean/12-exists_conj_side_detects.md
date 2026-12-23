@@ -37,9 +37,9 @@ content_hash: 29a6b575ed5c
 
 **Depends on:**
 - [`IsPlaceOver`, `IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`placesDividing`](../../../GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
+- [`ClosurePlace`, `Ω`, `decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`Ω`, `ClosurePlace`, `decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`placesDividing`](../../../GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`inertiaAbove`](../../Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`selmerModule`](../../../GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`idOrConjInv`](../../Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
@@ -51,7 +51,7 @@ content_hash: 29a6b575ed5c
 - [`eq_zero_on_inertiaAbove`](10-eq_zero_on_inertiaAbove.md#frag-707a0149)
 - [`eq_zero_on_decompGroup`](08-eq_zero_on_decompGroup.md#frag-e885e7f4)
 - [`conjPlace`](../../Global/CMSplittingCharacters.lean/34-conjPlace.md#frag-76b9f220) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
-- [`IsPlaceOver.conjPlace_star`](../../Global/CMSplittingCharacters.lean/35-conjPlace_conjPlace-and-2-more.md#frag-c3c4ff3e) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`IsPlaceOver.conjPlace_star`, `IsFrob.conjPlace_conjGal`](../../Global/CMSplittingCharacters.lean/35-conjPlace_conjPlace-and-2-more.md#frag-c3c4ff3e) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`conjGal`](../../../GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`cocycle_apply_inv`](06-affineAction_apply_eq-and-1-more.md#frag-2d97906d)
 - [`continuous_conjGal`](../../Global/CMSplittingCharacters.lean/32-idOrConjInv_true-and-5-more.md#frag-bda7b6fe) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
@@ -93,7 +93,7 @@ lemma exists_conj_side_detects [NumberField.IsCMField E] (hB : ∀ b : B, ℓ ^ 
         ∀ φ : Gal(Ω/E), IsFrob A P.q φ → c (idOrConjInv b φ) = 0 →
           ∀ g : decompGroup Gal(Ω/E) A', c g = 0 := by
 ```
-<sub>`frag:09aec193` · L276–294 · uses [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`placesDividing`](../../../GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaAbove`](../../Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`selmerModule`](../../../GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`idOrConjInv`](../../Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24) +4 more</sub>
+<sub>`frag:09aec193` · L276–294 · uses [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`placesDividing`](../../../GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaAbove`](../../Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`selmerModule`](../../../GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`idOrConjInv`](../../Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -142,7 +142,7 @@ end TameCocycles
 
 end New.Selmer
 ```
-<sub>`frag:5e377751` · L296–324 · uses [`mem_selmerModule_iff`](02-mem_selmerModule_iff.md#frag-76240ec2), [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`eq_zero_on_inertiaGroup_of_tameGenerator`](11-eq_zero_on_inertiaGroup_of_tameGenerator.md#frag-ad86eaea), [`eq_zero_on_inertiaAbove`](10-eq_zero_on_inertiaAbove.md#frag-707a0149), [`eq_zero_on_decompGroup`](08-eq_zero_on_decompGroup.md#frag-e885e7f4), [`conjPlace`](../../Global/CMSplittingCharacters.lean/34-conjPlace.md#frag-76b9f220), [`IsPlaceOver.conjPlace_star`](../../Global/CMSplittingCharacters.lean/35-conjPlace_conjPlace-and-2-more.md#frag-c3c4ff3e) +6 more</sub>
+<sub>`frag:5e377751` · L296–324 · uses [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`mem_selmerModule_iff`](02-mem_selmerModule_iff.md#frag-76240ec2), [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`eq_zero_on_inertiaGroup_of_tameGenerator`](11-eq_zero_on_inertiaGroup_of_tameGenerator.md#frag-ad86eaea), [`eq_zero_on_inertiaAbove`](10-eq_zero_on_inertiaAbove.md#frag-707a0149), [`eq_zero_on_decompGroup`](08-eq_zero_on_decompGroup.md#frag-e885e7f4), [`conjPlace`](../../Global/CMSplittingCharacters.lean/34-conjPlace.md#frag-76b9f220) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

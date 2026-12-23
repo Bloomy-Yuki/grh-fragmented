@@ -47,6 +47,7 @@ content_hash: 0036d7ec30d2
 - [`abCoker.desc`](../Basic.lean/60-abCoker.desc.md#frag-bc75c168) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`isCohomEquiv_of_locallyZero`](11-isCohomEquiv_of_locallyZero.md#frag-6fc7abd8)
 - [`locallyZero`](09-zeroSection-and-1-more.md#frag-f09e9e41)
+- [`of_preimage_le`](../DenseSubfunctors.lean/08-mono-and-1-more.md#frag-f106eeb4) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`relFreeAb.mem_of_map_eq_zero`](08-relFreeAb.mem_of_map_eq_zero.md#frag-9f301c7e)
 
 **Used by:**
@@ -135,7 +136,7 @@ TODO(agent): one line saying what this block is.
         (eq_zero_iff _).2 ⟨⟦of x⟧, congrArg of hx⟩
     exact fun c t ↦ t.induction_on (zero_mem _) (gen_zero c) (fun _ ↦ neg_mem) fun _ _ ↦ add_mem
 ```
-<sub>`frag:6eeaa11a` · L269–305 · uses [`cech`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-4db63bab), [`permutedPairs`](13-permutedPairs.md#frag-4f7179f3), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`cech.proj`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-5c4b1a3e), [`abCoker`](../Basic.lean/57-abCoker-and-5-more.md#frag-4927a93c), [`abCoker.π`](../Basic.lean/57-abCoker-and-5-more.md#frag-6fc9bfaa), [`freeAb.hom_ext`](../Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e), [`sum_app_apply`](../Basic.lean/56-sum_app_apply.md#frag-6a3eef7d) +5 more</sub>
+<sub>`frag:6eeaa11a` · L269–305 · uses [`cech`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-4db63bab), [`permutedPairs`](13-permutedPairs.md#frag-4f7179f3), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`cech.proj`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-5c4b1a3e), [`abCoker`](../Basic.lean/57-abCoker-and-5-more.md#frag-4927a93c), [`abCoker.π`](../Basic.lean/57-abCoker-and-5-more.md#frag-6fc9bfaa), [`freeAb.hom_ext`](../Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e), [`sum_app_apply`](../Basic.lean/56-sum_app_apply.md#frag-6a3eef7d) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

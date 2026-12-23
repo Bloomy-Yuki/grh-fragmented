@@ -38,6 +38,10 @@ content_hash: dc2676fda07c
 
 **Depends on:**
 - [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e)
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
+- [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`multiplier`, `periodLattice`](23-latticeOver-and-4-more.md#frag-a542090e)
 - [`isAppellHumbert_periodLattice`](32-isAppellHumbert_periodLattice-and-1-more.md#frag-964eec76)
 - [`intAction_mem_periodLattice`](26-intAction_mem_periodLattice.md#frag-c7352581)
@@ -70,7 +74,7 @@ multiplicative. -/
 lemma hasGoodReduction_one :
     HasGoodReduction x.automorphyForm x.multiplier (1 : Valuation ℂ NNReal) D.paddedNorm := by
 ```
-<sub>`frag:8433ff0a` · L1090–1096 · uses [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e)</sub>
+<sub>`frag:8433ff0a` · L1090–1096 · uses [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -132,7 +136,7 @@ TODO(agent): one line saying what this block is.
   rw [h_norm_one (B + C) (f * f') (hf.mul hf') h_prod_ne, h_norm_one B f hf hf_zero,
     h_norm_one C f' hf' hf'_zero, mul_one]
 ```
-<sub>`frag:58f9bdaa` · L1098–1139 · uses [`periodLattice`](23-latticeOver-and-4-more.md#frag-7ad7feb2), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e), [`isAppellHumbert_periodLattice`](32-isAppellHumbert_periodLattice-and-1-more.md#frag-964eec76), [`intAction_mem_periodLattice`](26-intAction_mem_periodLattice.md#frag-c7352581), [`IsAmpleType`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-7bd6e9a9), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`LatticeForm.thetaNorm`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-8384c9a7), [`LatticeForm.sizeAt`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-d7b2e9ec) +5 more</sub>
+<sub>`frag:58f9bdaa` · L1098–1139 · uses [`periodLattice`](23-latticeOver-and-4-more.md#frag-7ad7feb2), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e), [`isAppellHumbert_periodLattice`](32-isAppellHumbert_periodLattice-and-1-more.md#frag-964eec76), [`intAction_mem_periodLattice`](26-intAction_mem_periodLattice.md#frag-c7352581) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

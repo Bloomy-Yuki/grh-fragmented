@@ -38,6 +38,8 @@ content_hash: af31b869bc90
 
 **Depends on:**
 - [`LiftLaw`](23-LiftLaw.md#frag-5de22410)
+- [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851)
 - [`apply_liftFn_eq_zero_of_smul_invariant`](42-apply_liftFn_eq_zero_of_smul_invariant.md#frag-7e58e926)
 
@@ -74,7 +76,7 @@ lemma apply_liftFn_indicator_eq_zero (H : LiftLaw π π' L γ) (hφ : φ ∈ ram
   have h_iff : c • r T = y ↔ r T = y := by rw [← hc.smul_left_cancel (x := r T), h_fix]
   simp only [hr, h_iff]
 ```
-<sub>`frag:145cd08b` · L704–721 · uses [`LiftLaw`](23-LiftLaw.md#frag-5de22410), [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851), [`apply_liftFn_eq_zero_of_smul_invariant`](42-apply_liftFn_eq_zero_of_smul_invariant.md#frag-7e58e926)</sub>
+<sub>`frag:145cd08b` · L704–721 · uses [`LiftLaw`](23-LiftLaw.md#frag-5de22410), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851), [`apply_liftFn_eq_zero_of_smul_invariant`](42-apply_liftFn_eq_zero_of_smul_invariant.md#frag-7e58e926)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

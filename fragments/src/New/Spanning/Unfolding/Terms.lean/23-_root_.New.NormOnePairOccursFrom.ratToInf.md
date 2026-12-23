@@ -37,6 +37,8 @@ content_hash: 2891131165c0
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`NormOnePairOccursFrom`](02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304)
 - [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -64,7 +66,7 @@ lemma _root_.New.NormOnePairOccursFrom.ratToInf {γ : S.G E} (v : InfinitePlace 
     (h_pair : NormOnePairOccursFrom j γ) :
     NormOnePairOccursFrom j (S.ratToInf γ v) := by
 ```
-<sub>`frag:c8a2571d` · L435–439 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`NormOnePairOccursFrom`](02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254)</sub>
+<sub>`frag:c8a2571d` · L435–439 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`NormOnePairOccursFrom`](02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ TODO(agent): one line saying what this block is.
           (frameImage_ratToInf_mulVec γ v (𝔰.besselFrame a) i y).symm
   · simp +contextual [hd, hxa, hya, h_above]
 ```
-<sub>`frag:0fd70567` · L441–458 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`basisScale`](../Setup.lean/04-reduction-and-4-more.md#frag-8deece9e), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`basisScale_ne_zero`](../Setup.lean/09-basisScale_besselFrame-and-5-more.md#frag-1658b939), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`frameImage_ratToInf_mulVec`](22-frameImage_ratToInf_mulVec.md#frag-0cb3b611), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254)</sub>
+<sub>`frag:0fd70567` · L441–458 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`basisScale`](../Setup.lean/04-reduction-and-4-more.md#frag-8deece9e), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`basisScale_ne_zero`](../Setup.lean/09-basisScale_besselFrame-and-5-more.md#frag-1658b939), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`frameImage_ratToInf_mulVec`](22-frameImage_ratToInf_mulVec.md#frag-0cb3b611) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

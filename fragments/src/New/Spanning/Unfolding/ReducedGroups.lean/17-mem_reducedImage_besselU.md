@@ -37,6 +37,8 @@ content_hash: 61dcaa71c6c3
 
 **Depends on:**
 - [`ResidueGL`, `latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`unitriangular`](../../../../Lib/General/Groups/BesselGroups.lean/11-unitriangular.md#frag-1d4775f4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -72,7 +74,7 @@ theorem mem_reducedImage_besselU {s : S.ResidueGL} :
     s ∈ S.reducedImage besselU ↔ ∀ (i : Fin 2) (w : S.chosenPlaces i),
       s i w ∈ unitriangular BesselIndex.level (ResField (w : FinPlace E)) := by
 ```
-<sub>`frag:75744328` · L318–324 · uses [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`unitriangular`](../../../../Lib/General/Groups/BesselGroups.lean/11-unitriangular.md#frag-1d4775f4), [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
+<sub>`frag:75744328` · L318–324 · uses [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`unitriangular`](../../../../Lib/General/Groups/BesselGroups.lean/11-unitriangular.md#frag-1d4775f4), [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +113,7 @@ TODO(agent): one line saying what this block is.
       rw [hk_red ⟨i, w⟩, ite_eq_left (Set.mem_univ _)]
     _ = (s i w).val := congrArg Units.val (hu_red ⟨i, w⟩)
 ```
-<sub>`frag:dceb2ffb` · L326–344 · uses [`reduction_apply_eq_one_apply`](16-reduction_apply_eq_one_apply.md#frag-a6f44995), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduceAt`](../../../../Lib/Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1), [`exists_reduceAboveM_eq`](../Climbing.lean/04-exists_reduceAboveM_eq.md#frag-d503b1cd), [`exists_unitriangular_map_eq`](08-exists_unitriangular_map_eq.md#frag-9236f7b3), [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd) +4 more</sub>
+<sub>`frag:dceb2ffb` · L326–344 · uses [`reduction_apply_eq_one_apply`](16-reduction_apply_eq_one_apply.md#frag-a6f44995), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduceAt`](../../../../Lib/Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1), [`exists_reduceAboveM_eq`](../Climbing.lean/04-exists_reduceAboveM_eq.md#frag-d503b1cd) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

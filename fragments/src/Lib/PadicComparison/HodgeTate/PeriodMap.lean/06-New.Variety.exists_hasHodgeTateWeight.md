@@ -59,22 +59,27 @@ content_hash: 1e29b32f0a95
 - [`mapₗ`](../../../Cohomology/Etale/Basic.lean/36-mapl.md#frag-f1a4bac8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCohomEquiv.of_bijective`](../../../Cohomology/Etale/BijectiveComparisons.lean/26-IsCohomEquiv.of_bijective.md#frag-aabc37ca) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`toGenericPoints`](../../Primitive/ComparisonTheorem.lean/03-toGenericPoints.md#frag-a6f624b9) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`PadicTest.bijective_generic_points`](../../Primitive/ComparisonTheorem.lean/02-PadicTest.bijective_generic_points.md#frag-39983de2) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 - [`PairRestrictBijective`](../Map.lean/29-PairRestrictBijective.md#frag-27288c78) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`hasAtlas_algPointsOf`](../../../General/Geometry/PointsOfProperSchemes.lean/15-hasAtlas_algPointsOf.md#frag-f9a9d01b) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
 - [`HodgeH.baseChange`](../../../Cohomology/Hodge/Site.lean/23-HodgeTest.baseComparison-and-1-more.md#frag-7cd056bd) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`restrictToPairs`](../Map.lean/18-restrictToPairs.md#frag-951ec312) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`PairRestrictBijective.exists_hodgeTateMap_eq`](../Map.lean/32-PairRestrictBijective.exists_hodgeTateMap_eq.md#frag-76a44552) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`Comparison`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`twistGenericCoeff`](../GaloisWeight.lean/05-twistGenericCoeff-and-2-more.md#frag-86ae5a10) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
 - [`freeAbMap`](../../../Cohomology/Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`toTwistPoints`, `periodTmul`](02-toTwistAlg-and-4-more.md#frag-250f0eab)
 - [`PadicTest.genericStructureMap_twist`](../GaloisWeight.lean/02-PadicTest.genericStructureMap_twist.md#frag-3d6bfe6d) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
 - [`cyclotomicGp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/20-cyclotomicGp-and-1-more.md#frag-80758b15) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
+- [`PairRestrictBijective.injective_restrictToPairs`](../Map.lean/30-PairRestrictBijective.injective_restrictToPairs.md#frag-e3adb0e8) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`hodgeTateMap_galois_twist`](../GaloisWeight.lean/07-hodgeTateMap_galois_twist.md#frag-6b082012) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
 - [`map_pull_eq_pull_map`](../../../Cohomology/Etale/Basic.lean/41-map_pull_eq_pull_map.md#frag-9fdbbfc1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`freeAb.hom_ext`](../../../Cohomology/Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`ProdRing`](../../Descent/TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`hodgeTateMap_map`](../Map.lean/20-hodgeTateMap_map.md#frag-549c3870) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`restrictToPairs_map`](../Map.lean/19-restrictToPairs_map.md#frag-f5b7e197) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`map_comp`](../../../Cohomology/Etale/Basic.lean/33-map_id-and-2-more.md#frag-e1588403) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`HasAtlas.isChartCovered`](../../../General/Geometry/EtaleCharts.lean/44-HasAtlas.isChartCovered.md#frag-d93d9f57) · `src/Lib/General/Geometry/EtaleCharts.lean`
 
 **Used by:**
 - [`New.Variety.Model.isNullHecke_mul_of_kills_weight`](../../../Shimura/Eigenspace.lean/08-New.Variety.Model.isNullHecke_mul_of_kills_weight.md#frag-5769f996) · `src/Lib/Shimura/Eigenspace.lean`
@@ -233,7 +238,7 @@ TODO(agent): one line saying what this block is.
 
 end HodgeTateVectors
 ```
-<sub>`frag:f01d5b29` · L304–389 · uses [`exists_periodAlg_iso_genericAlg`](../GenericFibre.lean/24-exists_periodAlg_iso_genericAlg.md#frag-ca5422ea), [`theta`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`OC.toPadicIntAlgHom`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/07-OC.toPadicIntAlgHom.md#frag-d8a7e435), [`exists_period_map`](05-exists_period_map.md#frag-bacf0860), [`isPeriodRingPair_OC`](../../Primitive/PeriodCoefficients.lean/05-isPeriodRingPair_OC.md#frag-43b32d9a), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) +28 more</sub>
+<sub>`frag:f01d5b29` · L304–389 · uses [`exists_periodAlg_iso_genericAlg`](../GenericFibre.lean/24-exists_periodAlg_iso_genericAlg.md#frag-ca5422ea), [`theta`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`OC.toPadicIntAlgHom`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/07-OC.toPadicIntAlgHom.md#frag-d8a7e435), [`exists_period_map`](05-exists_period_map.md#frag-bacf0860), [`isPeriodRingPair_OC`](../../Primitive/PeriodCoefficients.lean/05-isPeriodRingPair_OC.md#frag-43b32d9a), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) +33 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

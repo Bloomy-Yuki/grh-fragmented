@@ -37,6 +37,7 @@ content_hash: 3ca4cffdd458
 
 **Depends on:**
 - [`powerIdele`](02-lineIdele-and-1-more.md#frag-75fe1dee)
+- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`divStar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`coe_divStar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/05-coe_divStar-and-1-more.md#frag-cedb6ee1) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 
@@ -58,7 +59,7 @@ lemma powerIdele_eq_mul (hs : 0 < s) (i : ℕ) : powerIdele a s i = a * powerIde
   rw [powerIdele, powerIdele, show (s - i : ℤ) = 1 + ((s - 1 : ℕ) - i : ℤ) by omega,
     _root_.zpow_one_add, mul_assoc]
 ```
-<sub>`frag:85b16eb9` · L77–79 · uses [`powerIdele`](02-lineIdele-and-1-more.md#frag-75fe1dee)</sub>
+<sub>`frag:85b16eb9` · L77–79 · uses [`powerIdele`](02-lineIdele-and-1-more.md#frag-75fe1dee), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -83,7 +84,7 @@ lemma powerIdele_mul_zpow (i : ℕ) (n : ℤ) : powerIdele a s i * (a * star a) 
     a ^ (s - i + n : ℤ) * star a ^ (-1 - i + n : ℤ) := by
   rw [powerIdele, mul_zpow, mul_mul_mul_comm, ← _root_.zpow_add, ← _root_.zpow_add]
 ```
-<sub>`frag:cd999224` · L82–86 · uses [`powerIdele`](02-lineIdele-and-1-more.md#frag-75fe1dee)</sub>
+<sub>`frag:cd999224` · L82–86 · uses [`powerIdele`](02-lineIdele-and-1-more.md#frag-75fe1dee), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +108,7 @@ lemma toUnits_divStar_pow (k : ℕ) :
   rw [map_pow, show Unitary.toUnits (divStar a) = a * (star a)⁻¹ from Units.ext (coe_divStar a),
     ← zpow_natCast, mul_zpow, _root_.inv_zpow']
 ```
-<sub>`frag:77e825a0` · L89–92 · uses [`divStar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12), [`coe_divStar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/05-coe_divStar-and-1-more.md#frag-cedb6ee1)</sub>
+<sub>`frag:77e825a0` · L89–92 · uses [`divStar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`coe_divStar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/05-coe_divStar-and-1-more.md#frag-cedb6ee1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

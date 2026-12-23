@@ -37,15 +37,18 @@ content_hash: 7ecdd70474a8
 **Source:** [`src/Lib/ClassField/Global/ArtinMap.lean` L83–113](../../../../../../src/Lib/ClassField/Global/ArtinMap.lean#L83-L113) · **File overview:** [ArtinMap.lean](README.md)
 
 **Depends on:**
-- [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`decompGroup`, `ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.below`, `FinPlace.comap`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ncard_above_mul_relIndex_eq_finrank`](03-ncard_above_mul_relIndex_eq_finrank.md#frag-e20571fb)
+- [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`New.FinPlace.ncard_mul_ramificationIdx_mul_inertiaDeg`](../../Places/ValuationSubrings.lean/38-New.FinPlace.ncard_mul_ramificationIdx_mul_inertiaDeg.md#frag-dd6f0ab7) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`FinPlace.exists_gal_comap_eq`](../../../Adelic/Adeles/Basic.lean/81-FinPlace.exists_gal_comap_eq.md#frag-41089c7f) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040`](../../Avatar/LocalGlobalCompatibility.lean/05-New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040.md#frag-1e7446d3) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
+- [`exists_abelianLift_artinAt_ne_one`](../CMSplittingCharacters.lean/07-exists_abelianLift_artinAt_ne_one.md#frag-09d1fda3) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`IsPlaceOver.isMatched_of_decompGroup_le`](../../../GaloisRep/Main/OddRank.lean/06-IsPlaceOver.isMatched_of_decompGroup_le.md#frag-e602a04d) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`New.GaloisRep.isStepUnramifiedAt_of_decompGroup_le`](../../../GaloisRep/Main/OddRank.lean/13-New.GaloisRep.isStepUnramifiedAt_of_decompGroup_le.md#frag-70a243d3) · `src/Lib/GaloisRep/Main/OddRank.lean`
 <!-- /frag:links -->
@@ -68,7 +71,7 @@ lemma q_eq_and_comap_ne_self_of_decompGroup_le (h_dec : decompGroup Γ A ≤ U) 
     (hu : u.below K = v) :
     u.q = v.q ∧ ∀ σ : Gal(L/K), σ ≠ 1 → u.comap σ ≠ u := by
 ```
-<sub>`frag:84295153` · L83–90 · uses [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace.comap`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4)</sub>
+<sub>`frag:84295153` · L83–90 · uses [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace.comap`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +113,7 @@ TODO(agent): one line saying what this block is.
       (rangeFactorization_surjective.bijective_of_nat_card_le h_le).injective
     exact h_inj (Subtype.ext h_fix)
 ```
-<sub>`frag:4828f289` · L92–113 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`ncard_above_mul_relIndex_eq_finrank`](03-ncard_above_mul_relIndex_eq_finrank.md#frag-e20571fb), [`New.FinPlace.ncard_mul_ramificationIdx_mul_inertiaDeg`](../../Places/ValuationSubrings.lean/38-New.FinPlace.ncard_mul_ramificationIdx_mul_inertiaDeg.md#frag-dd6f0ab7), [`FinPlace.comap`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4), [`FinPlace.exists_gal_comap_eq`](../../../Adelic/Adeles/Basic.lean/81-FinPlace.exists_gal_comap_eq.md#frag-41089c7f)</sub>
+<sub>`frag:4828f289` · L92–113 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`ncard_above_mul_relIndex_eq_finrank`](03-ncard_above_mul_relIndex_eq_finrank.md#frag-e20571fb), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`New.FinPlace.ncard_mul_ramificationIdx_mul_inertiaDeg`](../../Places/ValuationSubrings.lean/38-New.FinPlace.ncard_mul_ramificationIdx_mul_inertiaDeg.md#frag-dd6f0ab7), [`FinPlace.comap`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4), [`FinPlace.exists_gal_comap_eq`](../../../Adelic/Adeles/Basic.lean/81-FinPlace.exists_gal_comap_eq.md#frag-41089c7f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

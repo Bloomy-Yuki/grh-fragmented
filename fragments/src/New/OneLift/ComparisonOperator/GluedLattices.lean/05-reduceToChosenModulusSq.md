@@ -37,6 +37,7 @@ content_hash: 0384c2b58126
 
 **Depends on:**
 - [`LevelPlaces.levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/03-LevelPlaces.levelModulus.md#frag-5af2a258) · `src/Lib/General/Algebra/LevelModulus.lean`
+- [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`_root_.New.LevelPlaces.chosenModulusSq`](02-_root_.New.LevelPlaces.chosenModulusSq.md#frag-e5af91b1)
 - [`levelModulus_ideal_le`](04-levelModulus_ideal_le-and-1-more.md#frag-4fb067b5)
 
@@ -66,7 +67,7 @@ content_hash: 0384c2b58126
 abbrev reduceToChosenModulusSq : (S.levelModulus 2).ResidueRing →+* S.chosenModulusSq.ResidueRing :=
   factor levelModulus_ideal_le
 ```
-<sub>`frag:cf5edfd3` · L105–107 · uses [`LevelPlaces.levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/03-LevelPlaces.levelModulus.md#frag-5af2a258), [`_root_.New.LevelPlaces.chosenModulusSq`](02-_root_.New.LevelPlaces.chosenModulusSq.md#frag-e5af91b1), [`levelModulus_ideal_le`](04-levelModulus_ideal_le-and-1-more.md#frag-4fb067b5)</sub>
+<sub>`frag:cf5edfd3` · L105–107 · uses [`LevelPlaces.levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/03-LevelPlaces.levelModulus.md#frag-5af2a258), [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1), [`_root_.New.LevelPlaces.chosenModulusSq`](02-_root_.New.LevelPlaces.chosenModulusSq.md#frag-e5af91b1), [`levelModulus_ideal_le`](04-levelModulus_ideal_le-and-1-more.md#frag-4fb067b5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,11 +38,14 @@ content_hash: d70d0ddf86a9
 
 **Depends on:**
 - [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsTube`](34-IsTube.md#frag-09399467)
 - [`_root_.New.Shape.besselHaar₀`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape.Form.besselU0`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70) · `src/Lib/General/Groups/BesselGroups.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.BesselSystem.exists_isKernelBound_gramSection`](../../../../New/Spanning/Bessel/OpenCellBound.lean/22-New.BesselSystem.exists_isKernelBound_gramSection.md#frag-a0d96e1b) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-9c6d40d4"></a>
@@ -63,7 +66,7 @@ lemma IsTube.lintegral_indicator_le {T : ℝ} {B : Set 𝔰.G₁}
       3 * 𝔰.besselHaar₀ Ω :=
   (lintegral_indicator_one_le _).trans (h_tube.measure_slice_le y)
 ```
-<sub>`frag:9c6d40d4` · L949–956 · uses [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`IsTube`](34-IsTube.md#frag-09399467), [`_root_.New.Shape.besselHaar₀`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b)</sub>
+<sub>`frag:9c6d40d4` · L949–956 · uses [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`IsTube`](34-IsTube.md#frag-09399467), [`_root_.New.Shape.besselHaar₀`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b), [`Shape.Form.besselU0`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

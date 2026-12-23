@@ -37,6 +37,7 @@ content_hash: 3a02b830a58d
 
 **Depends on:**
 - [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`echelonRows`](17-echelonRows.md#frag-e315942f)
 
 **Used by:**
@@ -57,7 +58,7 @@ TODO(agent): one line saying what this block is.
 lemma mem_echelonRows {u : Fin N → ResField w} :
     u ∈ echelonRows r ↔ u r = 1 ∧ ∀ i < r, u i = 0 := by
 ```
-<sub>`frag:136be592` · L398–400 · uses [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`echelonRows`](17-echelonRows.md#frag-e315942f)</sub>
+<sub>`frag:136be592` · L398–400 · uses [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`echelonRows`](17-echelonRows.md#frag-e315942f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

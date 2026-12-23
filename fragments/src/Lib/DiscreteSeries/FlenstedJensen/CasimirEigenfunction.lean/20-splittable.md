@@ -37,6 +37,7 @@ content_hash: 1cc6e5b1eb2b
 
 **Depends on:**
 - [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 
 **Used by:**
 - [`mem_splittable_iff`](21-mem_splittable_iff.md#frag-c3eeb934)
@@ -65,7 +66,7 @@ is block diagonal for the signs `ε`; such an `a` is invertible. These are the p
 def splittable : Set (Matrix n n ℂ) :=
   {g : Matrix n n ℂ | ∃ a ∈ blockDiagAlg ε, (a⁻¹ * g).IsAccretive}
 ```
-<sub>`frag:1c1479e7` · L503–510 · uses [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07)</sub>
+<sub>`frag:1c1479e7` · L503–510 · uses [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,10 @@ content_hash: e0c05e3f1ce0
 
 **Depends on:**
 - [`IsMarked`](../MarkedPrimes.lean/03-IsMarked.md#frag-2ab13cba) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`E`, `Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d) · `src/New/UpperBound/Objects/Columns.lean`
 - [`standardData`](../../../Derivatives/Vacuum/IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-94ce4047) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
@@ -49,8 +53,8 @@ content_hash: e0c05e3f1ce0
 - [`ofSplitPlaces`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/17-ofSplitPlaces.md#frag-786fa793) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`heckeScalingExponent`, `placesInducing`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-8010ccbd) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`liftLoss`](02-liftLoss.md#frag-141da442)
-- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`E`, `Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`New.Kernel.raises`](../../Kernels/ThetaLiftGauge.lean/03-New.Kernel.raises.md#frag-c1093caf) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`neighborDiagonal`](07-neighborDiagonal.md#frag-d80ca1ac)
 - [`IsMarked.exists_eq_mul_neighborDiagonal_mul`](10-IsMarked.exists_eq_mul_neighborDiagonal_mul.md#frag-42e8e46d)
 - [`integralAbove`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
@@ -74,6 +78,7 @@ content_hash: e0c05e3f1ce0
 - [`New.diagonalWeight`](../../Kernels/ThetaLiftGauge.lean/06-New.diagonalWeight.md#frag-eab5acd5) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`lastEntry`](../../Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d) · `src/New/UpperBound/Objects/Weights.lean`
 - [`IsMarked.sum_neighborExponent_mul_lastEntry_eq_zero`](12-IsMarked.sum_neighborExponent_mul_lastEntry_eq_zero.md#frag-58c196b7)
+- [`Space.jetSeries`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-b39ef381) · `src/Lib/Weil/Construction/ThetaJets.lean`
 
 **Used by:**
 - [`IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator`](33-IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator.md#frag-5150dffc)
@@ -107,7 +112,7 @@ lemma IsMarked.ω_ofSplitPlaces_mem_raises (hΛ : D.IsMarked Λ) (ϑ : D.Twist) 
     (D.liftKernel ϑ j).ω (1, ofSplitPlaces hΛ.star_notMem g) φ ∈
       (D.liftKernel ϑ j).raises 1 1 (p ^ (∑ l ∈ Λ, heckeScalingExponent l + liftLoss Λ j)) := by
 ```
-<sub>`frag:8635ce71` · L313–330 · uses [`IsMarked`](../MarkedPrimes.lean/03-IsMarked.md#frag-2ab13cba), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`standardData`](../../../Derivatives/Vacuum/IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-94ce4047), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`ceilLogLifts`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-ac035ab5), [`basicDoubleCoset`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da) +4 more</sub>
+<sub>`frag:8635ce71` · L313–330 · uses [`IsMarked`](../MarkedPrimes.lean/03-IsMarked.md#frag-2ab13cba), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`standardData`](../../../Derivatives/Vacuum/IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-94ce4047) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -177,7 +182,7 @@ TODO(agent): one line saying what this block is.
   grw [h_weight, h_jet, ← rpow_add hp_pos]
   exact rpow_le_rpow_of_exponent_le (mod_cast hp.1.pos) h_exponent
 ```
-<sub>`frag:f0c9b048` · L332–381 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`ceilLogLifts`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-ac035ab5), [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`neighborDiagonal`](07-neighborDiagonal.md#frag-d80ca1ac), [`IsMarked.exists_eq_mul_neighborDiagonal_mul`](10-IsMarked.exists_eq_mul_neighborDiagonal_mul.md#frag-42e8e46d) +28 more</sub>
+<sub>`frag:f0c9b048` · L332–381 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`ceilLogLifts`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-ac035ab5), [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) +31 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

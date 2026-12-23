@@ -38,6 +38,7 @@ content_hash: b6cf565b50b5
 
 **Depends on:**
 - [`LocField`, `ResField`, `FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`New.heckePolyCoeff`, `New.SiegelWeil.qPochhammer`](../../../General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-7d1ff0c9) · `src/Lib/General/Combinatorics.lean`
 - [`basicCosetRep`](../HeckeGL.lean/21-basicCosetRep.md#frag-5520d580) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`residueOrZero`](../HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0) · `src/Lib/Weil/Unramified/HeckeGL.lean`
@@ -74,7 +75,7 @@ private lemma sum_heckePolyCoeff_mul_ite_integral_eq {ι₁ ι₂ : Type} [Finty
       qPochhammer w.q (card ι₂ - (y.map residueOrZero).rank) (X * c) *
         if ∀ (i : ι₁) (j : ι₂), v (y i j) ≤ 1 then 1 else 0 := by
 ```
-<sub>`frag:59b49869` · L178–190 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`New.heckePolyCoeff`](../../../General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-7d1ff0c9), [`basicCosetRep`](../HeckeGL.lean/21-basicCosetRep.md#frag-5520d580), [`New.SiegelWeil.qPochhammer`](../../../General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-4461dc29), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`residueOrZero`](../HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0)</sub>
+<sub>`frag:59b49869` · L178–190 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`New.heckePolyCoeff`](../../../General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-7d1ff0c9), [`basicCosetRep`](../HeckeGL.lean/21-basicCosetRep.md#frag-5520d580), [`New.SiegelWeil.qPochhammer`](../../../General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-4461dc29), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`residueOrZero`](../HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +112,7 @@ TODO(agent): one line saying what this block is.
   · simp only [← h_binom, sum_filter, ite_eq_left hy, and_iff_right hy, mul_one, mul_boole]
   · simp [hy]
 ```
-<sub>`frag:1e8830af` · L192–208 · uses [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`basicCosetRep`](../HeckeGL.lean/21-basicCosetRep.md#frag-5520d580), [`v_mul_inv_le_one_iff`](../HeckeGL.lean/16-v_mul_inv_le_one_iff.md#frag-efa4ebf5), [`basicCosetRep_mem_and_residueKer_eq`](../HeckeGL.lean/22-basicCosetRep_mem_basicDoubleCoset-and-2-more.md#frag-14adbd93), [`New.heckePolyCoeff`](../../../General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-7d1ff0c9), [`New.SiegelWeil.qPochhammer`](../../../General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-4461dc29), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`residueOrZero`](../HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0) +3 more</sub>
+<sub>`frag:1e8830af` · L192–208 · uses [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`basicCosetRep`](../HeckeGL.lean/21-basicCosetRep.md#frag-5520d580), [`v_mul_inv_le_one_iff`](../HeckeGL.lean/16-v_mul_inv_le_one_iff.md#frag-efa4ebf5), [`basicCosetRep_mem_and_residueKer_eq`](../HeckeGL.lean/22-basicCosetRep_mem_basicDoubleCoset-and-2-more.md#frag-14adbd93), [`New.heckePolyCoeff`](../../../General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-7d1ff0c9), [`New.SiegelWeil.qPochhammer`](../../../General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-4461dc29), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

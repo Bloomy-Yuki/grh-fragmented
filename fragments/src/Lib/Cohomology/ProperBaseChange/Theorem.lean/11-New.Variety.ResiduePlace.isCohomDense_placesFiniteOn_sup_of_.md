@@ -39,10 +39,12 @@ content_hash: 164207d8e49c
 **Depends on:**
 - [`absIntegrallyClosedSubrings`](../SubringSplitting.lean/02-absIntegrallyClosedSubrings.md#frag-7bad13d0) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
 - [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`PointFunctor`, `locConstCoeff`, `testIncl`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`absIntegrallyClosedSubrings.IsSplitting`](../SubringSplitting.lean/23-absIntegrallyClosedSubrings.IsSplitting.md#frag-d3af5e88) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
 - [`IsCohomDense`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`locConstCoeff`, `testIncl`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`placesFiniteOn`](../PlaceSpace.lean/19-placesFiniteOn.md#frag-2e4e7c49) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
+- [`ValuativeLift`](../PlaceSpace.lean/11-ValuativeLift.md#frag-3fe2df04) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 - [`isRelAffine_placesFiniteOn`](../PlaceSpace.lean/25-isRelAffine_placesFiniteOn.md#frag-e3dc30fd) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 - [`finiteValueSubring_mem_or_inv_mem`](../PlaceSpace.lean/30-finiteValueSubring_mem_or_inv_mem.md#frag-23314bc3) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 
@@ -70,7 +72,7 @@ private lemma New.Variety.ResiduePlace.isCohomDense_placesFiniteOn_sup_of_isSpli
       (((placesFiniteOn z J B₁.val ⊔ placesFiniteOn z J B₂.val).preimage
         (placesFiniteOn z J B.val).ι).whisker testIncl) := by
 ```
-<sub>`frag:bf6c3e8b` · L345–354 · uses [`absIntegrallyClosedSubrings`](../SubringSplitting.lean/02-absIntegrallyClosedSubrings.md#frag-7bad13d0), [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`absIntegrallyClosedSubrings.IsSplitting`](../SubringSplitting.lean/23-absIntegrallyClosedSubrings.IsSplitting.md#frag-d3af5e88), [`IsCohomDense`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`locConstCoeff`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`placesFiniteOn`](../PlaceSpace.lean/19-placesFiniteOn.md#frag-2e4e7c49), [`testIncl`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1)</sub>
+<sub>`frag:bf6c3e8b` · L345–354 · uses [`absIntegrallyClosedSubrings`](../SubringSplitting.lean/02-absIntegrallyClosedSubrings.md#frag-7bad13d0), [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`PointFunctor`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`absIntegrallyClosedSubrings.IsSplitting`](../SubringSplitting.lean/23-absIntegrallyClosedSubrings.IsSplitting.md#frag-d3af5e88), [`IsCohomDense`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`locConstCoeff`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`placesFiniteOn`](../PlaceSpace.lean/19-placesFiniteOn.md#frag-2e4e7c49) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ TODO(agent): one line saying what this block is.
   obtain hx | hx := h_split.le_or_le ⟨_, finiteValueSubring_mem_or_inv_mem _⟩ hx_finite
   exacts [⟨true, by tauto, hx_zero, hx⟩, ⟨false, by tauto, hx_zero, hx⟩]
 ```
-<sub>`frag:4375b6bd` · L356–362 · uses [`placesFiniteOn`](../PlaceSpace.lean/19-placesFiniteOn.md#frag-2e4e7c49), [`isRelAffine_placesFiniteOn`](../PlaceSpace.lean/25-isRelAffine_placesFiniteOn.md#frag-e3dc30fd), [`finiteValueSubring_mem_or_inv_mem`](../PlaceSpace.lean/30-finiteValueSubring_mem_or_inv_mem.md#frag-23314bc3)</sub>
+<sub>`frag:4375b6bd` · L356–362 · uses [`placesFiniteOn`](../PlaceSpace.lean/19-placesFiniteOn.md#frag-2e4e7c49), [`ValuativeLift`](../PlaceSpace.lean/11-ValuativeLift.md#frag-3fe2df04), [`PointFunctor`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`isRelAffine_placesFiniteOn`](../PlaceSpace.lean/25-isRelAffine_placesFiniteOn.md#frag-e3dc30fd), [`finiteValueSubring_mem_or_inv_mem`](../PlaceSpace.lean/30-finiteValueSubring_mem_or_inv_mem.md#frag-23314bc3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

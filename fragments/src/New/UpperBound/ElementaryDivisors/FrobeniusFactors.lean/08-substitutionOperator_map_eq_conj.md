@@ -40,6 +40,7 @@ content_hash: df4c1d3bfcb8
 - [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`twoBlock`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`substitutionOperator`, `letterConj`](02-frobGenericMatrix-and-9-more.md#frag-5371a428)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`kroneckerPi_mul`, `kroneckerPi_map`](../../../../Lib/General/Groups/BesselGroups.lean/04-kroneckerPi_mul-and-2-more.md#frag-60c5dccd) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`symPowMatrix_map`](../../../../Lib/GLn/SchurModule/Basic.lean/23-symPowMatrix_map.md#frag-40142a4f) · `src/Lib/GLn/SchurModule/Basic.lean`
@@ -70,7 +71,7 @@ lemma substitutionOperator_map_eq_conj (χ : R →+* O) (h_levi : h ∈ levi W (
   simp_rw [letterRep_apply, substitutionOperator, ← kroneckerPi_mul, ← map_mul, ← kroneckerPi_map,
     ← symPowMatrix_map, T.substitutionLetterMatrix_map χ h_levi]
 ```
-<sub>`frag:d1f9be38` · L250–259 · uses [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f), [`twoBlock`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3), [`substitutionOperator`](02-frobGenericMatrix-and-9-more.md#frag-5371a428), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`letterConj`](02-frobGenericMatrix-and-9-more.md#frag-e3643281), [`kroneckerPi_mul`](../../../../Lib/General/Groups/BesselGroups.lean/04-kroneckerPi_mul-and-2-more.md#frag-60c5dccd), [`kroneckerPi_map`](../../../../Lib/General/Groups/BesselGroups.lean/04-kroneckerPi_mul-and-2-more.md#frag-13259e8b), [`symPowMatrix_map`](../../../../Lib/GLn/SchurModule/Basic.lean/23-symPowMatrix_map.md#frag-40142a4f) +1 more</sub>
+<sub>`frag:d1f9be38` · L250–259 · uses [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f), [`twoBlock`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3), [`substitutionOperator`](02-frobGenericMatrix-and-9-more.md#frag-5371a428), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`letterConj`](02-frobGenericMatrix-and-9-more.md#frag-e3643281), [`kroneckerPi_mul`](../../../../Lib/General/Groups/BesselGroups.lean/04-kroneckerPi_mul-and-2-more.md#frag-60c5dccd), [`kroneckerPi_map`](../../../../Lib/General/Groups/BesselGroups.lean/04-kroneckerPi_mul-and-2-more.md#frag-13259e8b) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

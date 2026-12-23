@@ -37,6 +37,9 @@ content_hash: 4be8373fe66f
 
 **Depends on:**
 - [`placeTorsion`, `placeTorsionMap`](06-placeTorsion-and-1-more.md#frag-2535d930)
+- [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 
 **Used by:**
 - [`exists_local_universal_point`](../../Deformation/TangentCount.lean/03-exists_local_universal_point.md#frag-f69999ca) · `src/Lib/Shimura/Deformation/TangentCount.lean`
@@ -60,7 +63,7 @@ lemma placeTorsionMap_comp {C'' : Type} [CommRing C''] [Algebra k C''] (ψ : C''
     placeTorsionMap (G.comp ψ) y = placeTorsionMap G (placeTorsionMap ψ y) :=
   Subtype.ext (map_comp_assoc ..).symm
 ```
-<sub>`frag:16d3d6b9` · L304–308 · uses [`placeTorsion`](06-placeTorsion-and-1-more.md#frag-2535d930), [`placeTorsionMap`](06-placeTorsion-and-1-more.md#frag-7cab8159)</sub>
+<sub>`frag:16d3d6b9` · L304–308 · uses [`placeTorsion`](06-placeTorsion-and-1-more.md#frag-2535d930), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`placeTorsionMap`](06-placeTorsion-and-1-more.md#frag-7cab8159)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

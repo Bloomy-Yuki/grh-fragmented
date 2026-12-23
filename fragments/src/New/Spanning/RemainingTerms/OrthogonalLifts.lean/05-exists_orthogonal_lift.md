@@ -37,6 +37,9 @@ content_hash: 834fdeeda390
 
 **Depends on:**
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.MiddleIndex`, `Shape.BesselIndex`, `Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`link`, `linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) · `src/New/Spanning/Bessel/Basic.lean`
@@ -48,7 +51,6 @@ content_hash: 834fdeeda390
 - [`orthogonal_isotropicFramePair_iff`](../../Unfolding/Link.lean/04-orthogonal_isotropicFramePair_iff.md#frag-8e298a3d) · `src/New/Spanning/Unfolding/Link.lean`
 - [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HasCellRank.exists_isotropic_inter_vector`](04-HasCellRank.exists_isotropic_inter_vector.md#frag-27a83e58)
-- [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`New.Filling.exists_mul_eq_of_col_mem_range`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/03-New.Filling.exists_mul_eq_of_col_mem_range.md#frag-0d1f07ba) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
@@ -74,7 +76,7 @@ lemma exists_orthogonal_lift [Fintype τ] [DecidableEq τ] (hj : S.HasCellRank j
     {v : Matrix (𝔰.MiddleIndex ⊕ 𝔰.MiddleIndex) τ E} (hL : colSpan v = link γ) :
     ∃ u : Matrix 𝔰.BesselIndex (IndexNotBelow j ⊕ τ) E, IsOrthogonalLift j γ v u := by
 ```
-<sub>`frag:77c3d732` · L104–111 · uses [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IndexNotBelow`](02-IndexNotBelow-and-2-more.md#frag-7503c273), [`IsOrthogonalLift`](03-IsOrthogonalLift.md#frag-096cec27)</sub>
+<sub>`frag:77c3d732` · L104–111 · uses [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -150,7 +152,7 @@ TODO(agent): one line saying what this block is.
     simpa only [fromRows_mul, fromRows_ext_iff] using hu
   exact ⟨u, h_orth, h_link, h_dual⟩
 ```
-<sub>`frag:8db1a5a4` · L113–168 · uses [`IndexBelow`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-be1bff7b), [`IndexNotBelow`](02-IndexNotBelow-and-2-more.md#frag-7503c273), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`isotropicFramePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-9d469b50), [`eStarCols`](02-IndexNotBelow-and-2-more.md#frag-ab4aad06), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`ratGram`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-44245809) +6 more</sub>
+<sub>`frag:8db1a5a4` · L113–168 · uses [`IndexBelow`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-be1bff7b), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IndexNotBelow`](02-IndexNotBelow-and-2-more.md#frag-7503c273), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`isotropicFramePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-9d469b50), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`eStarCols`](02-IndexNotBelow-and-2-more.md#frag-ab4aad06) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

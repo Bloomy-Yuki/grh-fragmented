@@ -36,6 +36,8 @@ content_hash: 93815feaa0de
 **Source:** [`src/New/Spanning/MainTerm/GlobalSieve.lean` L374–379](../../../../../../src/New/Spanning/MainTerm/GlobalSieve.lean#L374-L379) · **File overview:** [GlobalSieve.lean](README.md)
 
 **Depends on:**
+- [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`extendToAdeles`](15-extendToAdeles.md#frag-b1ad9345)
 - [`isOpen_integralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/09-mem_integralOff-and-7-more.md#frag-4617222c) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 - [`measurePreserving_scale_evalPlaces`](11-measurePreserving_scale_evalPlaces.md#frag-66a788c1)
@@ -60,7 +62,7 @@ lemma integrable_extendToAdeles (hr : ∀ v : InfinitePlace E, 0 < r v) (hF : In
     ((measurePreserving_scale_evalPlaces T hr).integrable_comp_of_integrable
       (hF.smul_measure ofReal_ne_top))
 ```
-<sub>`frag:947a5add` · L374–379 · uses [`extendToAdeles`](15-extendToAdeles.md#frag-b1ad9345), [`isOpen_integralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/09-mem_integralOff-and-7-more.md#frag-4617222c), [`measurePreserving_scale_evalPlaces`](11-measurePreserving_scale_evalPlaces.md#frag-66a788c1)</sub>
+<sub>`frag:947a5add` · L374–379 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`extendToAdeles`](15-extendToAdeles.md#frag-b1ad9345), [`isOpen_integralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/09-mem_integralOff-and-7-more.md#frag-4617222c), [`measurePreserving_scale_evalPlaces`](11-measurePreserving_scale_evalPlaces.md#frag-66a788c1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

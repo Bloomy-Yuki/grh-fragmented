@@ -61,8 +61,11 @@ content_hash: 1f429fad3091
 - [`WittFq`](../../Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`smul_algebraMap_eq_algebraMap_smul`](../../../General/Algebra/AdicCompletion.lean/22-smul_algebraMap_eq_algebraMap_smul-and-1-more.md#frag-a7ee6c14) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`injective_BPlus_Bmax`](../../PeriodRings/CrystallineRings.lean/50-injective_BPlus_Bmax.md#frag-1eee1f09) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`theta_E`](../../Kisin/Charts.lean/21-associated_E_xi-and-6-more.md#frag-b277cbf4) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`KummerChart.chart_isChartOf`](../../Kisin/KummerChartExistence.lean/14-KummerChart.chart_isChartOf.md#frag-ff53b3bb) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`TameChart.inClass_of_pow_sub_one`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/20-TameChart.inClass_of_pow_sub_one.md#frag-96198a13) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-04b99024"></a>
@@ -177,7 +180,7 @@ TODO(agent): one line saying what this block is.
 
 end CrystallineDescent
 ```
-<sub>`frag:b5d33ca9` · L781–835 · uses [`nhds_one_le_map_nearOne`](../Basic.lean/22-nhds_one_le_map_nearOne.md#frag-dd4636ca), [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`intQpBar`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`isLocalGalois_padic`](../../../ClassField/Places/DecompositionCompletion.lean/05-isLocalGalois_padic.md#frag-612e3d0a), [`exists_kummerChart`](../../Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-cd8592b2), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`New.Period.mem_span_fixed`](../../../ClassField/GaloisCohomology/KummerCyclicClasses.lean/14-New.Period.mem_span_fixed.md#frag-3e078f5b) +14 more</sub>
+<sub>`frag:b5d33ca9` · L781–835 · uses [`nhds_one_le_map_nearOne`](../Basic.lean/22-nhds_one_le_map_nearOne.md#frag-dd4636ca), [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`intQpBar`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`isLocalGalois_padic`](../../../ClassField/Places/DecompositionCompletion.lean/05-isLocalGalois_padic.md#frag-612e3d0a), [`exists_kummerChart`](../../Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-cd8592b2), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`New.Period.mem_span_fixed`](../../../ClassField/GaloisCohomology/KummerCyclicClasses.lean/14-New.Period.mem_span_fixed.md#frag-3e078f5b) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

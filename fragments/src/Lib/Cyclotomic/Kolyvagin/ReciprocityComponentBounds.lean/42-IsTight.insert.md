@@ -47,7 +47,8 @@ content_hash: 0ae0e4fe43a8
 - [`mem_vanishingCocycles_of_mem_insert`](32-mem_vanishingCocycles_of_mem_insert.md#frag-60a0278a)
 - [`IsTight.mem_vanishingCocycles_of_nsmul_eq_zero`](41-IsTight.mem_vanishingCocycles_of_nsmul_eq_zero.md#frag-707bbed1)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_detecting_points_component`](44-exists_detecting_points_component.md#frag-c58e93ac)
 <!-- /frag:links -->
 
 <a id="frag-cf15448e"></a>

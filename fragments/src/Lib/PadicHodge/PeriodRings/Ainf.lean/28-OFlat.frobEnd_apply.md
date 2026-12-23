@@ -37,11 +37,13 @@ content_hash: e9e3a9335fd3
 
 **Depends on:**
 - [`frobEnd`](18-frobEnd-and-2-more.md#frag-db79c17f)
+- [`OFlat`](03-FrobGal-and-5-more.md#frag-ad08605d)
 - [`tiltMap`](../AxTheorem.lean/02-tiltMap.md#frag-9e6782e6) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`Gp`, `OC`](../AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`tiltMap_id`](../AxTheorem.lean/03-coeff_tiltMap-and-2-more.md#frag-9ae8b94f) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 
 **Used by:**
+- [`phi_smul_oFlat`, `phi_smul_wittCFlat`](../../Kisin/KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-fedf7063) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`not_dvd_det_of_frobenius`](../../Kisin/PeriodMatrixFrame.lean/07-not_dvd_det_of_frobenius.md#frag-7203507b) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
 - [`frobEnd_eq_frobenius`, `frobEnd_teichmuller`](37-frobEnd_eq_frobenius-and-9-more.md#frag-55fcbff0)
 <!-- /frag:links -->
@@ -60,7 +62,7 @@ lemma OFlat.frobEnd_apply : frobEnd x = x ^ p := by
   have h_frob : frobEnd x = tiltMap (toRingHom (Gp p) OC 1) x ^ p ^ 1 := rfl
   simp [h_frob, show toRingHom (Gp p) OC 1 = RingHom.id OC by aesop, tiltMap_id]
 ```
-<sub>`frag:b5ad9981` · L410–413 · uses [`frobEnd`](18-frobEnd-and-2-more.md#frag-db79c17f), [`tiltMap`](../AxTheorem.lean/02-tiltMap.md#frag-9e6782e6), [`Gp`](../AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`OC`](../AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`tiltMap_id`](../AxTheorem.lean/03-coeff_tiltMap-and-2-more.md#frag-9ae8b94f)</sub>
+<sub>`frag:b5ad9981` · L410–413 · uses [`frobEnd`](18-frobEnd-and-2-more.md#frag-db79c17f), [`OFlat`](03-FrobGal-and-5-more.md#frag-ad08605d), [`tiltMap`](../AxTheorem.lean/02-tiltMap.md#frag-9e6782e6), [`Gp`](../AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`OC`](../AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`tiltMap_id`](../AxTheorem.lean/03-coeff_tiltMap-and-2-more.md#frag-9ae8b94f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

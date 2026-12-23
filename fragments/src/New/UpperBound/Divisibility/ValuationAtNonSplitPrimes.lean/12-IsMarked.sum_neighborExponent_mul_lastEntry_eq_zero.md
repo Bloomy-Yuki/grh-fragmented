@@ -40,6 +40,8 @@ content_hash: 900e2eac83c6
 - [`IsMarked`](../MarkedPrimes.lean/03-IsMarked.md#frag-2ab13cba) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`, `Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`neighborExponent`](05-neighborExponent.md#frag-c7574747)
 - [`lastEntry`](../../Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d) · `src/New/UpperBound/Objects/Weights.lean`
 - [`IsMarked.sum_inducedPlace_sub_star_eq_zero`](../MarkedPrimes.lean/22-IsMarked.sum_inducedPlace_sub_star_eq_zero.md#frag-f7980270) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
@@ -67,7 +69,7 @@ lemma IsMarked.sum_neighborExponent_mul_lastEntry_eq_zero (hΛ : D.IsMarked Λ) 
     [Fintype ι] (J : FinPlace D.E → Finset ι) (j : ℕ) :
     ∑ τ : D.Φ, (∑ b : ι, neighborExponent Λ J τ b : ℝ) * D.lastEntry (j + 1) τ = 0 := by
 ```
-<sub>`frag:58c196b7` · L254–259 · uses [`IsMarked`](../MarkedPrimes.lean/03-IsMarked.md#frag-2ab13cba), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`neighborExponent`](05-neighborExponent.md#frag-c7574747), [`lastEntry`](../../Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d)</sub>
+<sub>`frag:58c196b7` · L254–259 · uses [`IsMarked`](../MarkedPrimes.lean/03-IsMarked.md#frag-2ab13cba), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`neighborExponent`](05-neighborExponent.md#frag-c7574747), [`lastEntry`](../../Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ TODO(agent): one line saying what this block is.
   · by_cases h_star_mem : star (inducedPlace τ) ∈ Λ <;>
       simp [lastEntry, neighborExponent, markedIndices, h_mem, h_star_mem]
 ```
-<sub>`frag:1423b6e0` · L261–267 · uses [`IsMarked.sum_inducedPlace_sub_star_eq_zero`](../MarkedPrimes.lean/22-IsMarked.sum_inducedPlace_sub_star_eq_zero.md#frag-f7980270), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`inducedPlace`](../MarkedPrimes.lean/02-inducedPlace.md#frag-d7cab9e8), [`lastEntry`](../../Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d), [`neighborExponent`](05-neighborExponent.md#frag-c7574747), [`markedIndices`](04-markedIndices.md#frag-6e121c08)</sub>
+<sub>`frag:1423b6e0` · L261–267 · uses [`IsMarked.sum_inducedPlace_sub_star_eq_zero`](../MarkedPrimes.lean/22-IsMarked.sum_inducedPlace_sub_star_eq_zero.md#frag-f7980270), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`inducedPlace`](../MarkedPrimes.lean/02-inducedPlace.md#frag-d7cab9e8), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`lastEntry`](../../Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -120,7 +120,7 @@ TODO(agent): one line saying what this block is.
       refine lintegral_congr fun u ↦ ?_
       rw [lintegral_mul_const _ (by fun_prop), hβ, one_mul]
 ```
-<sub>`frag:6c8d278e` · L310–331 · uses [`besselFin`](../../../../Lib/Weil/Periods/Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20), [`besselGroup`](../../../../Lib/Weil/Periods/Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`snd_mem_besselFin`](../../../../Lib/Weil/Periods/Grading.lean/46-snd_mem_besselFin.md#frag-3018744a)</sub>
+<sub>`frag:6c8d278e` · L310–331 · uses [`besselFin`](../../../../Lib/Weil/Periods/Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`besselGroup`](../../../../Lib/Weil/Periods/Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`snd_mem_besselFin`](../../../../Lib/Weil/Periods/Grading.lean/46-snd_mem_besselFin.md#frag-3018744a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

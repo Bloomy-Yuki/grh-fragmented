@@ -36,15 +36,21 @@ content_hash: c713eefa1403
 **Source:** [`src/Lib/Weil/Construction/VacuumProjections.lean` L369–386](../../../../../../src/Lib/Weil/Construction/VacuumProjections.lean#L369-L386) · **File overview:** [VacuumProjections.lean](README.md)
 
 **Depends on:**
-- [`dataInner`, `vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`dataInner`, `vacElem`, `𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`projReal`, `projOn`, `finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-b046fec5) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`modelInner_vacElem`](../WeilOperators.lean/04-map_integrated_moveBy-and-1-more.md#frag-8c6f3329) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`integrated_eq_smul`](../HeisenbergModel.lean/34-integrated_eq_smul.md#frag-0033baa3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`adelicSum`](../AdelicRepresentation.lean/04-adelicSum.md#frag-6dd420eb) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Rep.integrated_tmul`](../WeilOperators.lean/29-Rep.integrated_tmul.md#frag-185ce396) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`map_projOn_eq_integral`](10-map_projOn_eq_integral.md#frag-6d407374)
+- [`Rep.map_integrated_eq_integral`](../HeisenbergModel.lean/31-Rep.integrated_apply-and-1-more.md#frag-e0790c01) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`finVac`](../FiniteMultiplier.lean/11-finVac.md#frag-4cae930d) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`semichar`](../FiniteMultiplier.lean/08-semichar.md#frag-26368a4f) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`heisenbergRep_right_rho`](02-heisenbergRep_left_rho-and-2-more.md#frag-ee952b41)
 - [`isOpen_stdLattice`](../FiniteMultiplier.lean/14-isOpen_stdLattice-and-2-more.md#frag-c497f194) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
+- [`OrthogonalSum.tmul_vacElem`](../WeilOperators.lean/30-OrthogonalSum.tmul_vacElem.md#frag-a6e87acd) · `src/Lib/Weil/Construction/WeilOperators.lean`
 
 **Used by:**
 - [`projReal_vacElem`](26-projOn_vacElem-and-2-more.md#frag-632acf41)
@@ -67,7 +73,7 @@ by the real vacuum projection. -/
 lemma dataInner_vacElem_smul_vacElem :
     V.dataInner V.vacElem f • V.vacElem = V.projReal (V.projOn univ f) := by
 ```
-<sub>`frag:8c4abb67` · L369–372 · uses [`dataInner`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`projReal`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-b046fec5), [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600)</sub>
+<sub>`frag:8c4abb67` · L369–372 · uses [`dataInner`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`projReal`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-b046fec5), [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +106,7 @@ TODO(agent): one line saying what this block is.
   -- Heisenberg operators; a rewrite lemma for it does not match the implicit arguments here.
   rfl
 ```
-<sub>`frag:9a27f460` · L374–386 · uses [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`adelicSum`](../AdelicRepresentation.lean/04-adelicSum.md#frag-6dd420eb), [`map_projOn_eq_integral`](10-map_projOn_eq_integral.md#frag-6d407374), [`finVac`](../FiniteMultiplier.lean/11-finVac.md#frag-4cae930d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`semichar`](../FiniteMultiplier.lean/08-semichar.md#frag-26368a4f), [`heisenbergRep_right_rho`](02-heisenbergRep_left_rho-and-2-more.md#frag-ee952b41), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) +1 more</sub>
+<sub>`frag:9a27f460` · L374–386 · uses [`modelInner_vacElem`](../WeilOperators.lean/04-map_integrated_moveBy-and-1-more.md#frag-8c6f3329), [`integrated_eq_smul`](../HeisenbergModel.lean/34-integrated_eq_smul.md#frag-0033baa3), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`adelicSum`](../AdelicRepresentation.lean/04-adelicSum.md#frag-6dd420eb), [`Rep.integrated_tmul`](../WeilOperators.lean/29-Rep.integrated_tmul.md#frag-185ce396), [`map_projOn_eq_integral`](10-map_projOn_eq_integral.md#frag-6d407374), [`Rep.map_integrated_eq_integral`](../HeisenbergModel.lean/31-Rep.integrated_apply-and-1-more.md#frag-e0790c01), [`finVac`](../FiniteMultiplier.lean/11-finVac.md#frag-4cae930d) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

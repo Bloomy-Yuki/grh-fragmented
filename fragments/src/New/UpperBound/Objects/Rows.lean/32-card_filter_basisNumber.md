@@ -37,6 +37,8 @@ content_hash: 125357ffaa4c
 
 **Depends on:**
 - [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`basisNumber`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-be35be71) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 
 **Used by:**
@@ -65,7 +67,7 @@ lemma card_filter_basisNumber {q : D.RowIndex → Prop} [DecidablePred q] (a b :
     _ = #((Ico a b).attachFin h_lt) := card_equiv D.basisNumber (by simp [hq])
     _ = b - a := by rw [card_attachFin, card_Ico]
 ```
-<sub>`frag:30793170` · L635–644 · uses [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`basisNumber`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-be35be71)</sub>
+<sub>`frag:30793170` · L635–644 · uses [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`basisNumber`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-be35be71)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

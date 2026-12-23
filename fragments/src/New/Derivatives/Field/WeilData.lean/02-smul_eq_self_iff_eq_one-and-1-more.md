@@ -37,6 +37,7 @@ content_hash: b2b9b48729a8
 
 **Depends on:**
 - [`Φ`, `E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`smul_eq_self_iff_exists_frobElem_pow`](../PrimeDecomposition.lean/41-smul_eq_self_iff_exists_frobElem_pow-and-1-more.md#frag-2793bcb4) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
@@ -71,7 +72,7 @@ lemma smul_eq_self_iff_eq_one {v : P.Φ s} {w : FinPlace (P.E s)}
     frobElem_eq_one hp_mod]
   simp
 ```
-<sub>`frag:14d5c9a0` · L58–65 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`smul_eq_self_iff_exists_frobElem_pow`](../PrimeDecomposition.lean/41-smul_eq_self_iff_exists_frobElem_pow-and-1-more.md#frag-2793bcb4), [`not_dvd_q₁_mul_d_of_modEq_one`](../PrimeDecomposition.lean/53-q_eq_pow_lcm_of_inert-and-3-more.md#frag-1f3f6124), [`frobElem_eq_one`](../PrimeDecomposition.lean/53-q_eq_pow_lcm_of_inert-and-3-more.md#frag-e569fc09)</sub>
+<sub>`frag:14d5c9a0` · L58–65 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`smul_eq_self_iff_exists_frobElem_pow`](../PrimeDecomposition.lean/41-smul_eq_self_iff_exists_frobElem_pow-and-1-more.md#frag-2793bcb4), [`not_dvd_q₁_mul_d_of_modEq_one`](../PrimeDecomposition.lean/53-q_eq_pow_lcm_of_inert-and-3-more.md#frag-1f3f6124), [`frobElem_eq_one`](../PrimeDecomposition.lean/53-q_eq_pow_lcm_of_inert-and-3-more.md#frag-e569fc09)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +99,7 @@ lemma q_eq_of_modEq_one {w : FinPlace (P.E s)} (hp_mod : p ≡ 1 [MOD P.q₁ s *
     frobElem_eq_one hp_mod, orderOf_one,
     pow_one]
 ```
-<sub>`frag:96e143e9` · L68–74 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`q_eq_pow_orderOf_frobElem`](../PrimeDecomposition.lean/42-q_eq_pow_orderOf_frobElem.md#frag-dd500353), [`not_dvd_q₁_mul_d_of_modEq_one`](../PrimeDecomposition.lean/53-q_eq_pow_lcm_of_inert-and-3-more.md#frag-1f3f6124), [`frobElem_eq_one`](../PrimeDecomposition.lean/53-q_eq_pow_lcm_of_inert-and-3-more.md#frag-e569fc09)</sub>
+<sub>`frag:96e143e9` · L68–74 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`q_eq_pow_orderOf_frobElem`](../PrimeDecomposition.lean/42-q_eq_pow_orderOf_frobElem.md#frag-dd500353), [`not_dvd_q₁_mul_d_of_modEq_one`](../PrimeDecomposition.lean/53-q_eq_pow_lcm_of_inert-and-3-more.md#frag-1f3f6124), [`frobElem_eq_one`](../PrimeDecomposition.lean/53-q_eq_pow_lcm_of_inert-and-3-more.md#frag-e569fc09)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

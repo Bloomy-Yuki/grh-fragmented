@@ -38,6 +38,8 @@ content_hash: 99fc2059806b
 
 **Depends on:**
 - [`IdealFamily.constToZeros`](41-IdealFamily.constToZeros.md#frag-c6a3dfbe)
+- [`IdealFamily`](21-IdealFamily-and-1-more.md#frag-75bdbdb9)
+- [`ringOf`, `TestOver`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb)
 - [`relFreeAb.mk`](../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-782f5bec) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IdealFamily.topLocus`](23-IdealFamily.whisker-and-2-more.md#frag-4556a985)
 - [`oneLocConst`](32-oneLocConst.md#frag-48d7d632)
@@ -62,7 +64,7 @@ class of the constant function `n`. -/
 lemma IdealFamily.constToZeros_zsmul_mk (c : C) (n : ℤ) :
     I.constToZeros c ⟦n • relFreeAb.mk I.topLocus ⟨⟩⟧ = ⟦⟨.const _ n⟩⟧ := by
 ```
-<sub>`frag:ecf9c4ea` · L961–965 · uses [`IdealFamily.constToZeros`](41-IdealFamily.constToZeros.md#frag-c6a3dfbe), [`relFreeAb.mk`](../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-782f5bec), [`IdealFamily.topLocus`](23-IdealFamily.whisker-and-2-more.md#frag-4556a985)</sub>
+<sub>`frag:ecf9c4ea` · L961–965 · uses [`IdealFamily.constToZeros`](41-IdealFamily.constToZeros.md#frag-c6a3dfbe), [`IdealFamily`](21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`ringOf`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`TestOver`](19-InvertsPrime-and-4-more.md#frag-42ca373d), [`relFreeAb.mk`](../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-782f5bec), [`IdealFamily.topLocus`](23-IdealFamily.whisker-and-2-more.md#frag-4556a985)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +91,7 @@ TODO(agent): one line saying what this block is.
   rw [map_zsmul, h_one, ← zsmul_one]
   rfl
 ```
-<sub>`frag:c4d77942` · L967–973 · uses [`oneLocConst`](32-oneLocConst.md#frag-48d7d632), [`freeAb.desc_of`](../Etale/Basic.lean/51-freeAb.desc_of.md#frag-412e22ae)</sub>
+<sub>`frag:c4d77942` · L967–973 · uses [`oneLocConst`](32-oneLocConst.md#frag-48d7d632), [`TestOver`](19-InvertsPrime-and-4-more.md#frag-42ca373d), [`freeAb.desc_of`](../Etale/Basic.lean/51-freeAb.desc_of.md#frag-412e22ae)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

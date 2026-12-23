@@ -37,7 +37,9 @@ content_hash: 461b69bce0c7
 
 **Depends on:**
 - [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsPlusMinusOneModLifts`, `o₀`, `ceilLogLifts`](02-localPrimeSum-and-9-more.md#frag-2697d0e1)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-3469fc96) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -79,7 +81,7 @@ infinite place named by −p^e is an a-place. -/
 def IsExceptional : Prop :=
   chiK P.d p = -1 ∧ ¬D.IsPlusMinusOneModLifts p ∧ Odd (D.o₀ p) ∧ D.o₀ p ≤ D.ceilLogLifts p
 ```
-<sub>`frag:991a1b05` · L128–132 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`IsPlusMinusOneModLifts`](02-localPrimeSum-and-9-more.md#frag-2697d0e1), [`o₀`](02-localPrimeSum-and-9-more.md#frag-57665719), [`ceilLogLifts`](02-localPrimeSum-and-9-more.md#frag-ac035ab5)</sub>
+<sub>`frag:991a1b05` · L128–132 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsPlusMinusOneModLifts`](02-localPrimeSum-and-9-more.md#frag-2697d0e1), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`o₀`](02-localPrimeSum-and-9-more.md#frag-57665719), [`ceilLogLifts`](02-localPrimeSum-and-9-more.md#frag-ac035ab5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +106,7 @@ def IsCollision (ev : Finset D.Φ) (τ : D.Φ) (e : ℕ) : Prop :=
   e ∈ positivePartnerExponents P.d p ∧ τ ∈ D.aPlaces \ ev ∧
     D.placeOfInt (-p ^ e) * τ ∈ D.aPlaces \ ev
 ```
-<sub>`frag:99307107` · L135–139 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-3469fc96), [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35)</sub>
+<sub>`frag:99307107` · L135–139 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-3469fc96), [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

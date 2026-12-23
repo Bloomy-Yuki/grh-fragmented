@@ -38,6 +38,8 @@ content_hash: 32f019396f9d
 
 **Depends on:**
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Classes`, `G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.n`, `Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`boundedDiscNearPairs`](07-boundedDiscNearPairs.md#frag-12ee57a6)
@@ -89,7 +91,7 @@ lemma sum_pairDiscriminant_inv_le_tsum [S.IsAdmissible] {c : S.Classes} {r l : �
           ENNReal.ofReal (discriminant r (L : Submodule (Ô E) (𝔰.κ → 𝔸f E)) ^ 𝔰.k)⁻¹) *
         ENNReal.ofReal S.tailScale := by
 ```
-<sub>`frag:4062be5e` · L126–143 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`boundedDiscNearPairs`](07-boundedDiscNearPairs.md#frag-12ee57a6), [`pairDiscriminant`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-726e1345), [`reducedImage`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`ClassBoundedDiscLattice`](06-ClassBoundedDiscLattice.md#frag-2e362ec5) +4 more</sub>
+<sub>`frag:4062be5e` · L126–143 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`boundedDiscNearPairs`](07-boundedDiscNearPairs.md#frag-12ee57a6), [`pairDiscriminant`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-726e1345) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -152,7 +154,7 @@ TODO(agent): one line saying what this block is.
       _ ≤ .ofReal S.tailScale := ofReal_le_ofReal (pow_le_tailScale h_exponent)
   · simp [ENNReal.tsum_prod', ENat.card_eq_coe_natCard]
 ```
-<sub>`frag:d5017eef` · L145–187 · uses [`reducedImage`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`ClassBoundedDiscLattice`](06-ClassBoundedDiscLattice.md#frag-2e362ec5), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`IsNearTermAt`](../BorderedDeterminant.lean/22-IsNearTermAt.md#frag-acf7713b), [`termLattice`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-2ec4693d), [`boundedDiscNearPairs`](07-boundedDiscNearPairs.md#frag-12ee57a6), [`tsum_le_tsum_mul_of_encard_le`](02-tsum_le_tsum_mul_of_encard_le.md#frag-91fbfe2e) +11 more</sub>
+<sub>`frag:d5017eef` · L145–187 · uses [`reducedImage`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ClassBoundedDiscLattice`](06-ClassBoundedDiscLattice.md#frag-2e362ec5), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`IsNearTermAt`](../BorderedDeterminant.lean/22-IsNearTermAt.md#frag-acf7713b), [`termLattice`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-2ec4693d) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,12 +37,15 @@ content_hash: cb219f54ba01
 **Source:** [`src/New/Spanning/Unfolding/TermStructure.lean` L293–306](../../../../../../src/New/Spanning/Unfolding/TermStructure.lean#L293-L306) · **File overview:** [TermStructure.lean](README.md)
 
 **Depends on:**
+- [`Shape.BesselIndex`, `Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`framePerp`, `framePerpToX₀`](03-frameSum-and-4-more.md#frag-724c3302)
+- [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b) · `src/New/Spanning/Unfolding/Link.lean`
 - [`ker_framePerpToX₀`](16-ker_framePerpToX0.md#frag-0ad083af)
 - [`form_framePerpToX₀`](14-form_framePerpToX0.md#frag-8e16c855)
-- [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`eq_zero_of_positiveGram_form_eq_zero`](../Link.lean/22-eq_zero_of_positiveGram_form_eq_zero.md#frag-93b89a06) · `src/New/Spanning/Unfolding/Link.lean`
 - [`dotProduct_positiveGram_mulVec_eq_sum_add`](../Link.lean/21-dotProduct_positiveGram_mulVec_eq_sum_add-and-1-more.md#frag-3213713e) · `src/New/Spanning/Unfolding/Link.lean`
 
@@ -64,7 +67,7 @@ lies in `commonIsotropic γ = A ∩ γ A`, where `A = ⟨e_1, …, e_ϱ⟩`. -/
 lemma form_self_eq_zero_iff_mem_commonIsotropic (hy : y ∈ framePerp γ) :
     star y ⬝ᵥ S.ratGram *ᵥ y = 0 ↔ y ∈ commonIsotropic γ := by
 ```
-<sub>`frag:9b33c635` · L293–296 · uses [`framePerp`](03-frameSum-and-4-more.md#frag-724c3302), [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b)</sub>
+<sub>`frag:9b33c635` · L293–296 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`framePerp`](03-frameSum-and-4-more.md#frag-724c3302), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +96,7 @@ TODO(agent): one line saying what this block is.
       (by rw [dotProduct_positiveGram_mulVec_eq_sum_add]; simpa [dotProduct] using h_norm)
   exact funext fun i ↦ congrFun h_zero (inl i)
 ```
-<sub>`frag:8c8335c3` · L298–306 · uses [`framePerpToX₀`](03-frameSum-and-4-more.md#frag-7cffd27f), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`ker_framePerpToX₀`](16-ker_framePerpToX0.md#frag-0ad083af), [`form_framePerpToX₀`](14-form_framePerpToX0.md#frag-8e16c855), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`eq_zero_of_positiveGram_form_eq_zero`](../Link.lean/22-eq_zero_of_positiveGram_form_eq_zero.md#frag-93b89a06), [`dotProduct_positiveGram_mulVec_eq_sum_add`](../Link.lean/21-dotProduct_positiveGram_mulVec_eq_sum_add-and-1-more.md#frag-3213713e)</sub>
+<sub>`frag:8c8335c3` · L298–306 · uses [`framePerpToX₀`](03-frameSum-and-4-more.md#frag-7cffd27f), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`ker_framePerpToX₀`](16-ker_framePerpToX0.md#frag-0ad083af), [`form_framePerpToX₀`](14-form_framePerpToX0.md#frag-8e16c855) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

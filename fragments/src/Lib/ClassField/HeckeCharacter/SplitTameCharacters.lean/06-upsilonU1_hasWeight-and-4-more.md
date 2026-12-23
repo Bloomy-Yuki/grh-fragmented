@@ -45,7 +45,10 @@ content_hash: dc9466216084
 - [`WeilData.upsilonU1`](../../../Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`star_mem_Ô`](../../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`AutChar.HasWeight.of_weight_eq`](02-AutChar.HasWeight.of_weight_eq.md#frag-e51a441d)
 - [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HasWeight.mul`](../Basic.lean/32-HasWeight.mul.md#frag-b93c7a02) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`rankTwist`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2) · `src/Lib/Weil/DualPair/Defs.lean`
 
@@ -70,6 +73,8 @@ content_hash: dc9466216084
 - [`vacuumCoeff_ofSplitPlace_uniformizer_zpow`](../../../SiegelWeil/RallisInner/SharpData.lean/31-vacuumCoeff_ofSplitPlace_uniformizer_zpow.md#frag-517f9bb3) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`vacuumSum_pair`](../../../SiegelWeil/RallisInner/SharpData.lean/33-vacuumSum_pair.md#frag-cc9718e3) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`vacuumSum_eq_L_div_eulerProd`](../../../SiegelWeil/RallisInner/SharpData.lean/34-vacuumSum_eq_L_div_eulerProd.md#frag-3f11784a) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`hasWeight_mul_upsilonU1`](../../../../New/Congruences/Selmer/ClassSums.lean/06-hasWeight_mul_upsilonU1.md#frag-0894c223) · `src/New/Congruences/Selmer/ClassSums.lean`
+- [`liftKernel`](../../../../New/UpperBound/Objects/Columns.lean/45-liftKernel.md#frag-b607e60f) · `src/New/UpperBound/Objects/Columns.lean`
 <!-- /frag:links -->
 
 <a id="frag-33041dc6"></a>
@@ -121,7 +126,7 @@ instance hasWeight_upsilonU1_zpow (z : ℤ) :
     simpa only [one_zpow] using upsilonU1_hasWeight.zpow z
   exact h_zpow.of_weight_eq (funext fun _ ↦ by simp)
 ```
-<sub>`frag:0cc945ed` · L156–163 · uses [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`upsilonU1_hasWeight`](#frag-33041dc6)</sub>
+<sub>`frag:0cc945ed` · L156–163 · uses [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`upsilonU1_hasWeight`](#frag-33041dc6), [`AutChar.HasWeight.of_weight_eq`](02-AutChar.HasWeight.of_weight_eq.md#frag-e51a441d), [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -146,7 +151,7 @@ instance hasWeight_upsilonU1_pow (n : ℕ) :
     (upsilonU1 ^ n : AutChar E).HasWeight (fun _ : InfinitePlace E ↦ (n : ℤ)) 1 :=
   hasWeight_upsilonU1_zpow n
 ```
-<sub>`frag:806fa46b` · L166–170 · uses [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`hasWeight_upsilonU1_zpow`](#frag-0cc945ed)</sub>
+<sub>`frag:806fa46b` · L166–170 · uses [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`hasWeight_upsilonU1_zpow`](#frag-0cc945ed), [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -172,7 +177,7 @@ instance _root_.New.AutChar.HasWeight.mul_upsilonU1_pow [h : μ.HasWeight e ψ] 
     simpa only [mul_one] using h.mul (hasWeight_upsilonU1_pow n)
   exact h_mul.of_weight_eq (funext fun _ ↦ add_comm _ _)
 ```
-<sub>`frag:eb4dfe21` · L173–178 · uses [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`WeilData.upsilonU1`](../../../Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`HasWeight.mul`](../Basic.lean/32-HasWeight.mul.md#frag-b93c7a02), [`hasWeight_upsilonU1_pow`](#frag-806fa46b)</sub>
+<sub>`frag:eb4dfe21` · L173–178 · uses [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`WeilData.upsilonU1`](../../../Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`HasWeight.mul`](../Basic.lean/32-HasWeight.mul.md#frag-b93c7a02), [`hasWeight_upsilonU1_pow`](#frag-806fa46b), [`AutChar.HasWeight.of_weight_eq`](02-AutChar.HasWeight.of_weight_eq.md#frag-e51a441d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -198,7 +203,7 @@ instance _root_.New.AutChar.HasWeight.hasWeight_rankTwist [h : μ.HasWeight e ψ
     (rankTwist μ n).HasWeight (fun v : InfinitePlace E ↦ ((Fintype.card n / 2 : ℕ) : ℤ) + e v) ψ :=
   h.mul_upsilonU1_pow (Fintype.card n / 2)
 ```
-<sub>`frag:2f469323` · L181–186 · uses [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`rankTwist`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`_root_.New.AutChar.HasWeight.mul_upsilonU1_pow`](#frag-eb4dfe21)</sub>
+<sub>`frag:2f469323` · L181–186 · uses [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`rankTwist`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`_root_.New.AutChar.HasWeight.mul_upsilonU1_pow`](#frag-eb4dfe21)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,6 +40,10 @@ content_hash: b6e218df2d18
 
 **Depends on:**
 - [`IsChosen`](02-piM-and-2-more.md#frag-9ca29f13)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`chiMLocal`](09-chiMLocal.md#frag-04eedf07)
 - [`chiMLocalRoot`](07-chiMLocalRoot.md#frag-1c6ee304)
 - [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
@@ -70,7 +74,7 @@ q₂². -/
 lemma chiMLocal_of_isChosen (hw : D.IsChosen w) :
     D.chiMLocal w = D.chiMLocalRoot hw ^ P.q₂ D.towerExp := dite_eq_left hw
 ```
-<sub>`frag:6fd5b522` · L179–182 · uses [`IsChosen`](02-piM-and-2-more.md#frag-9ca29f13), [`chiMLocal`](09-chiMLocal.md#frag-04eedf07), [`chiMLocalRoot`](07-chiMLocalRoot.md#frag-1c6ee304), [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567)</sub>
+<sub>`frag:6fd5b522` · L179–182 · uses [`IsChosen`](02-piM-and-2-more.md#frag-9ca29f13), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`chiMLocal`](09-chiMLocal.md#frag-04eedf07), [`chiMLocalRoot`](07-chiMLocalRoot.md#frag-1c6ee304), [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +97,7 @@ lemma orderOf_chiMLocal (hw : D.IsChosen w) : orderOf (D.chiMLocal w) = P.q₂ D
   rw [D.chiMLocal_of_isChosen hw, orderOf_pow' _ (NeZero.ne _), D.orderOf_chiMLocalRoot hw, sq,
     Nat.gcd_mul_left_left, Nat.mul_div_cancel _ (NeZero.pos _)]
 ```
-<sub>`frag:5f3aab13` · L185–187 · uses [`IsChosen`](02-piM-and-2-more.md#frag-9ca29f13), [`chiMLocal`](09-chiMLocal.md#frag-04eedf07), [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567), [`chiMLocal_of_isChosen`](#frag-6fd5b522), [`orderOf_chiMLocalRoot`](08-orderOf_chiMLocalRoot.md#frag-322fb68b)</sub>
+<sub>`frag:5f3aab13` · L185–187 · uses [`IsChosen`](02-piM-and-2-more.md#frag-9ca29f13), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`chiMLocal`](09-chiMLocal.md#frag-04eedf07), [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567), [`chiMLocal_of_isChosen`](#frag-6fd5b522) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +119,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma chiMLocal_eq_one_of_not_isChosen (hw : ¬D.IsChosen w) : D.chiMLocal w = 1 := dite_eq_right hw
 ```
-<sub>`frag:1949b51a` · L190–191 · uses [`IsChosen`](02-piM-and-2-more.md#frag-9ca29f13), [`chiMLocal`](09-chiMLocal.md#frag-04eedf07)</sub>
+<sub>`frag:1949b51a` · L190–191 · uses [`IsChosen`](02-piM-and-2-more.md#frag-9ca29f13), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`chiMLocal`](09-chiMLocal.md#frag-04eedf07)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

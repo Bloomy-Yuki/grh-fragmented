@@ -42,6 +42,7 @@ content_hash: c4cf864ff31a
 - [`IsProGalois`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsLocalExtension`](15-IsLocalExtension.md#frag-85ff46ec)
 - [`IsLocalGalois.isLocalExtension`](18-IsLocalGalois.isLocalExtension.md#frag-b03f5c03)
+- [`IsLocalGalois`](../GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
 - [`mem_zmultiples_of_index_prime`](../../Local/InvariantMap.lean/03-mem_zmultiples_of_index_prime.md#frag-c157bd40) · `src/Lib/ClassField/Local/InvariantMap.lean`
@@ -74,7 +75,7 @@ lemma IsLocalGalois.of_finite (V : OpenSubgroup Γ)
     IsLocalExtension k A (V : Subgroup Γ) k' :=
   G.isLocalExtension V k'
 ```
-<sub>`frag:0fde9505` · L604–611 · uses [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`IsProGalois`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1), [`IsLocalExtension`](15-IsLocalExtension.md#frag-85ff46ec), [`IsLocalGalois.isLocalExtension`](18-IsLocalGalois.isLocalExtension.md#frag-b03f5c03)</sub>
+<sub>`frag:0fde9505` · L604–611 · uses [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`IsProGalois`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1), [`IsLocalExtension`](15-IsLocalExtension.md#frag-85ff46ec), [`IsLocalGalois.isLocalExtension`](18-IsLocalGalois.isLocalExtension.md#frag-b03f5c03), [`IsLocalGalois`](../GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +100,7 @@ lemma IsLocalGalois.isLocalExtension_fixedFieldOf (V : OpenSubgroup Γ) :
     IsLocalExtension k A (V : Subgroup Γ) (fixedFieldOf (V : Subgroup Γ)) :=
   G.isLocalExtension V (fixedFieldOf (V : Subgroup Γ))
 ```
-<sub>`frag:6793c9fb` · L614–618 · uses [`IsLocalExtension`](15-IsLocalExtension.md#frag-85ff46ec), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`IsLocalGalois.isLocalExtension`](18-IsLocalGalois.isLocalExtension.md#frag-b03f5c03)</sub>
+<sub>`frag:6793c9fb` · L614–618 · uses [`IsLocalExtension`](15-IsLocalExtension.md#frag-85ff46ec), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`IsLocalGalois.isLocalExtension`](18-IsLocalGalois.isLocalExtension.md#frag-b03f5c03), [`IsLocalGalois`](../GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

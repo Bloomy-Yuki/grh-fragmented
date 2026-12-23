@@ -37,6 +37,10 @@ content_hash: 018d4816d6d0
 
 **Depends on:**
 - [`NodeFamily`, `EdgeTuple`, `tuplesOn`, `tupleAction`](31-EdgeTuple-and-9-more.md#frag-e6a71a7f)
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9)
 - [`mem_tuplesOn`, `tupleAction_mul`, `tupleAction_one`](33-IsPathDatum.mono-and-6-more.md#frag-36d6acc7)
 
 **Used by:**
@@ -65,7 +69,7 @@ lemma sum_tuplesOn_tupleAction {M : Type*} [AddCommMonoid M] (g : NodeFamily ϑ)
     (fun S _ ↦ by simp [← tupleAction_mul, tupleAction_one])
     (fun S _ ↦ by simp [← tupleAction_mul, tupleAction_one]) fun _ _ ↦ rfl
 ```
-<sub>`frag:45638906` · L679–689 · uses [`NodeFamily`](31-EdgeTuple-and-9-more.md#frag-e6a71a7f), [`EdgeTuple`](31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`tuplesOn`](31-EdgeTuple-and-9-more.md#frag-7e697bf2), [`tupleAction`](31-EdgeTuple-and-9-more.md#frag-5254e150), [`mem_tuplesOn`](33-IsPathDatum.mono-and-6-more.md#frag-36d6acc7), [`tupleAction_mul`](33-IsPathDatum.mono-and-6-more.md#frag-ebed5ab0), [`tupleAction_one`](33-IsPathDatum.mono-and-6-more.md#frag-cbcafa25)</sub>
+<sub>`frag:45638906` · L679–689 · uses [`NodeFamily`](31-EdgeTuple-and-9-more.md#frag-e6a71a7f), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`EdgeTuple`](31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`tuplesOn`](31-EdgeTuple-and-9-more.md#frag-7e697bf2), [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9), [`tupleAction`](31-EdgeTuple-and-9-more.md#frag-5254e150) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

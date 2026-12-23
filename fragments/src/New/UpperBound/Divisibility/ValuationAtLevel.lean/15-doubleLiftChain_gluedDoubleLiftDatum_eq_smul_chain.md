@@ -52,8 +52,10 @@ content_hash: ca2e413fb366
 - [`directDatum`](../../Objects/LiftLawsModuloN.lean/20-lastRowDatum-and-5-more.md#frag-280cee57) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
 - [`upOperator`](../../Objects/LiftLawsModuloN.lean/15-upOperator.md#frag-1ac6c8aa) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
 - [`formRepAtN`](../SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-1c800936) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`gluedFactor`](12-gluedFactor.md#frag-bdb672f8)
 - [`primitiveVectors`](../../Objects/LiftLawsModuloN.lean/22-primitiveVectors.md#frag-6e2f937a) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`nonInducedPlaces`](../SetupAtLevel.lean/02-nonInducedPlaces.md#frag-dadef0a9) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
 - [`upCommutationFactor`](10-upCommutationFactor.md#frag-aa322dcd)
 - [`norm_detCharAt_diagN_anti`](../../Objects/Columns.lean/19-norm_detCharAt_diagN_anti.md#frag-77ebb977) · `src/New/UpperBound/Objects/Columns.lean`
@@ -117,7 +119,7 @@ lemma doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain : ∃ c : ℂ,
           (2 * (D.ϱ + 1))
           ((upOperator (D.formRepAtN 0) ^ (D.ϱ + 1)) φ) := by
 ```
-<sub>`frag:7ddc9e6f` · L431–446 · uses [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`ramifiedSourceForms`](../../Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7), [`doubleLiftChain`](../../Objects/LiftChains.lean/06-doubleLiftChain-and-1-more.md#frag-529f7fa4), [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f), [`gluedDoubleLiftDatum`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-b94b522b) +8 more</sub>
+<sub>`frag:7ddc9e6f` · L431–446 · uses [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`ramifiedSourceForms`](../../Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7), [`doubleLiftChain`](../../Objects/LiftChains.lean/06-doubleLiftChain-and-1-more.md#frag-529f7fa4), [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f), [`gluedDoubleLiftDatum`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-b94b522b) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -160,7 +162,7 @@ TODO(agent): one line saying what this block is.
 
 end ChainAtLevel
 ```
-<sub>`frag:4f5f822f` · L448–470 · uses [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`gluedFactor`](12-gluedFactor.md#frag-bdb672f8), [`primitiveVectors`](../../Objects/LiftLawsModuloN.lean/22-primitiveVectors.md#frag-6e2f937a), [`nonInducedPlaces`](../SetupAtLevel.lean/02-nonInducedPlaces.md#frag-dadef0a9), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`upCommutationFactor`](10-upCommutationFactor.md#frag-aa322dcd), [`norm_detCharAt_diagN_anti`](../../Objects/Columns.lean/19-norm_detCharAt_diagN_anti.md#frag-77ebb977), [`n_mono`](../../../Reduction/Data/Magnitudes.lean/31-hundred_mul_m_le_k-and-3-more.md#frag-f6cd3792) +10 more</sub>
+<sub>`frag:4f5f822f` · L448–470 · uses [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`gluedFactor`](12-gluedFactor.md#frag-bdb672f8), [`primitiveVectors`](../../Objects/LiftLawsModuloN.lean/22-primitiveVectors.md#frag-6e2f937a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`nonInducedPlaces`](../SetupAtLevel.lean/02-nonInducedPlaces.md#frag-dadef0a9), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`upCommutationFactor`](10-upCommutationFactor.md#frag-aa322dcd), [`norm_detCharAt_diagN_anti`](../../Objects/Columns.lean/19-norm_detCharAt_diagN_anti.md#frag-77ebb977) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

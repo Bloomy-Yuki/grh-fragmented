@@ -38,7 +38,12 @@ content_hash: bbcdca9f539f
 
 **Depends on:**
 - [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`relLength`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-dc015919) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`deepConstants`](02-deepConstants-and-2-more.md#frag-30cd6f44)
 - [`raiseOrder`](../HodgeExpansion.lean/25-raiseOrder-and-1-more.md#frag-b344f00b) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
@@ -52,6 +57,7 @@ content_hash: bbcdca9f539f
 - [`relLength_mono`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/10-relLength_mono-and-3-more.md#frag-082ef73b) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`relLength_le_of_relations`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/18-relLength_le_of_relations.md#frag-47d32990) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`exists_isOperatorOfCost_mem_deepElements_raiseOrder`](06-exists_isOperatorOfCost_mem_deepElements_raiseOrder.md#frag-75fc9862)
+- [`IsOperatorOfCost.apply_mem_of_kerWithOrders_le`](../SidePoints.lean/21-IsOperatorOfCost.apply_mem_of_kerWithOrders_le-and-2-more.md#frag-0eb1b8f1) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`exists_sum_smul_sub_mem_deepElements`](07-exists_sum_smul_sub_mem_deepElements.md#frag-4a82741c)
 
 **Used by:**
@@ -81,7 +87,7 @@ lemma relLength_deepConstants_raiseOrder_le (hk : k.IsUnramified) {a : ℕ} {u :
     relLength (S.deepConstants i 0 c) (S.deepConstants i 0 (raiseOrder c a u)) ≤
       (k.cost a (c a u) * (k.f * S.jumpMultiplicity (i.stepBack a) u) : ℕ) := by
 ```
-<sub>`frag:2c9fc126` · L282–294 · uses [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705), [`relLength`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-dc015919), [`deepConstants`](02-deepConstants-and-2-more.md#frag-30cd6f44), [`raiseOrder`](../HodgeExpansion.lean/25-raiseOrder-and-1-more.md#frag-b344f00b), [`cost`](../ExponentLattices.lean/02-cost.md#frag-8bbcb41f)</sub>
+<sub>`frag:2c9fc126` · L282–294 · uses [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`relLength`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-dc015919) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +137,7 @@ TODO(agent): one line saying what this block is.
       ⟨sub_mem (sum_smul_mem _ β fun j _ ↦ hx_no_pole j) (hM_no_pole hm), h_sub⟩
     exact ⟨β, j, hβ_one, mem_sup.mpr ⟨_, h_sub_mem, m, hm, sub_add_cancel _ m⟩⟩
 ```
-<sub>`frag:abd62554` · L296–325 · uses [`raiseOrder`](../HodgeExpansion.lean/25-raiseOrder-and-1-more.md#frag-b344f00b), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`locKisinPart`](../ExponentLattices.lean/52-instance-Module-Z_-p-L.kisinLoc-and-2-more.md#frag-3b5e9abc), [`raisedOrdersAtZero`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-b6ac66cd), [`deepElements`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-285b8c41), [`kerWithOrders`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-daa155b8), [`mem_withOrders_of_le`](../ExponentLattices.lean/24-mem_withOrders_of_le.md#frag-e556f23c), [`relLength`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-dc015919) +6 more</sub>
+<sub>`frag:abd62554` · L296–325 · uses [`raiseOrder`](../HodgeExpansion.lean/25-raiseOrder-and-1-more.md#frag-b344f00b), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`locKisinPart`](../ExponentLattices.lean/52-instance-Module-Z_-p-L.kisinLoc-and-2-more.md#frag-3b5e9abc), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -42,6 +42,7 @@ content_hash: 4170162c594f
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db) · `src/Lib/Weil/Periods/Grading.lean`
 - [`besselRow`](06-besselMeasure-and-3-more.md#frag-87b2fdbc)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`gradeOf_inl`](../Grading.lean/05-gradeOf_inl-and-1-more.md#frag-008f11f6) · `src/Lib/Weil/Periods/Grading.lean`
 - [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6) · `src/Lib/Weil/Periods/Grading.lean`
 - [`eichlerMap`](../../../Adelic/Witt/WittTheorem.lean/32-eichlerMap.md#frag-49db2034) · `src/Lib/Adelic/Witt/WittTheorem.lean`
@@ -119,7 +120,7 @@ TODO(agent): one line saying what this block is.
     Y.besselRow_eq_of_ratCoordMatrix_eq_eichlerMap v b _ (u_mat b)
   rw [h_add, row_u, add_comm]
 ```
-<sub>`frag:20097df0` · L359–384 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`gradeOf_inl`](../Grading.lean/05-gradeOf_inl-and-1-more.md#frag-008f11f6), [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`eichlerMap`](../../../Adelic/Witt/WittTheorem.lean/32-eichlerMap.md#frag-49db2034), [`exists_ratCoordMatrix_eq_eichlerMap`](05-exists_ratCoordMatrix_eq_eichlerMap.md#frag-0ce9a75d) +4 more</sub>
+<sub>`frag:20097df0` · L359–384 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`gradeOf_inl`](../Grading.lean/05-gradeOf_inl-and-1-more.md#frag-008f11f6), [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`eichlerMap`](../../../Adelic/Witt/WittTheorem.lean/32-eichlerMap.md#frag-49db2034) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

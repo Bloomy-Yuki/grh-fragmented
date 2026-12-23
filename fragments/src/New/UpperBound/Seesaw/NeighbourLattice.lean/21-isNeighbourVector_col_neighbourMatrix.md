@@ -38,14 +38,14 @@ content_hash: 692d1a6326e3
 
 **Depends on:**
 - [`IsSplitLevel`](../../Objects/LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
+- [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027)
+- [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7)
 - [`IsNeighbourVector`](07-IsNeighbourVector.md#frag-580e4c5a)
 - [`neighbourCoeff`, `neighbourMatrix`, `neighbourScale`](09-neighbourAxis-and-4-more.md#frag-91d9d274)
-- [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`idem_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-3de53e6b) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsSplitSquarefree.one_sub_idem_mul_inv_mem`, `IsSplitSquarefree.star_mem_integralAdeles`](11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-11593ad9)
 - [`neighbourMatrix_apply`, `neighbourAxis_mem`](16-normNegOne_mem-and-4-more.md#frag-f41a6b0a)
@@ -80,7 +80,7 @@ lemma isNeighbourVector_col_neighbourMatrix [DecidableEq X] [DecidableEq X'']
     (hπ : IsSplitSquarefree P (N : E) π) (hκ : IsScalingAtM N β δ κ) (m : PairIndex X X'') :
     IsNeighbourVector π δ (neighbourCoeff X X'' P π m) ((neighbourMatrix X X'' P π).col m) := by
 ```
-<sub>`frag:60d85b96` · L469–479 · uses [`IsSplitLevel`](../../Objects/LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`IsNeighbourVector`](07-IsNeighbourVector.md#frag-580e4c5a), [`neighbourCoeff`](09-neighbourAxis-and-4-more.md#frag-91d9d274), [`neighbourMatrix`](09-neighbourAxis-and-4-more.md#frag-bb89b1db)</sub>
+<sub>`frag:60d85b96` · L469–479 · uses [`IsSplitLevel`](../../Objects/LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`IsNeighbourVector`](07-IsNeighbourVector.md#frag-580e4c5a) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +127,7 @@ TODO(agent): one line saying what this block is.
 
 end Entries
 ```
-<sub>`frag:f0128750` · L481–507 · uses [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idem_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-3de53e6b), [`IsSplitSquarefree.one_sub_idem_mul_inv_mem`](11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-11593ad9), [`neighbourMatrix`](09-neighbourAxis-and-4-more.md#frag-bb89b1db), [`neighbourScale`](09-neighbourAxis-and-4-more.md#frag-6fea3598) +8 more</sub>
+<sub>`frag:f0128750` · L481–507 · uses [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idem_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-3de53e6b), [`IsSplitSquarefree.one_sub_idem_mul_inv_mem`](11-IsSplitSquarefree.isConjDisjoint-and-8-more.md#frag-11593ad9), [`neighbourMatrix`](09-neighbourAxis-and-4-more.md#frag-bb89b1db) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

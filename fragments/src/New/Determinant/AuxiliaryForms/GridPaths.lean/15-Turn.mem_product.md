@@ -37,10 +37,13 @@ content_hash: f55107a944b0
 
 **Depends on:**
 - [`Turn`](09-Turn.md#frag-3deba320)
+- [`TwoGridPath`](08-TwoGridPath-and-2-more.md#frag-0d62bc27)
 - [`Turn.squares_eq`](14-Turn.squares_eq.md#frag-6d74b5d5)
 - [`squares_subset`](12-squares_subset.md#frag-99ae3c85)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_transfersPeriods_first_last`](../DiagonalTurns.lean/29-exists_transfersPeriods_first_last.md#frag-b792b05a) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`turn_induction`](20-turn_induction.md#frag-9da3c9a9)
 <!-- /frag:links -->
 
 <a id="frag-14918974"></a>
@@ -57,7 +60,7 @@ lemma Turn.mem_product (h_turn : Γ.Turn s Γ') : s ∈ range m ×ˢ range m := 
   obtain ⟨-, h_eq⟩ := h_turn.squares_eq
   exact Γ'.squares_subset (by simp [h_eq])
 ```
-<sub>`frag:14918974` · L291–294 · uses [`Turn`](09-Turn.md#frag-3deba320), [`Turn.squares_eq`](14-Turn.squares_eq.md#frag-6d74b5d5), [`squares_subset`](12-squares_subset.md#frag-99ae3c85)</sub>
+<sub>`frag:14918974` · L291–294 · uses [`Turn`](09-Turn.md#frag-3deba320), [`TwoGridPath`](08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`Turn.squares_eq`](14-Turn.squares_eq.md#frag-6d74b5d5), [`squares_subset`](12-squares_subset.md#frag-99ae3c85)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

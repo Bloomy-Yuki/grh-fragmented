@@ -37,9 +37,11 @@ content_hash: 454fdb9d000e
 **Source:** [`src/Lib/Cohomology/Hodge/FixedPointFormula.lean` L464–482](../../../../../../src/Lib/Cohomology/Hodge/FixedPointFormula.lean#L464-L482) · **File overview:** [FixedPointFormula.lean](README.md)
 
 **Depends on:**
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsOpenSubfunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-58e5d8aa) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`scaledGraph`](11-scaledGraph-and-1-more.md#frag-8a31c0cb)
+- [`HodgeTest.baseProj`](../Site.lean/16-HodgeTest.baseProj.md#frag-e44eb019) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`HodgeTest.scaleModule`](../Site.lean/20-HodgeTest.scaleModule.md#frag-9f3f719e) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`IsOpenSubfunctor.mem_of_isSquareZero`](../../../General/Geometry/EtaleCharts.lean/12-IsOpenSubfunctor.mem_of_isSquareZero.md#frag-119e8c0b) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`fst_surjective_and_kerIdeal_sq_eq_bot`](../../Etale/Basic.lean/44-fst_surjective_and_kerIdeal_sq_eq_bot.md#frag-94097f2c) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -67,7 +69,7 @@ lemma preimage_lift_le_preimage_scaledGraph (t : k) (u c : W ⟶ X) {U : Subfunc
     (U.preimage (CartesianMonoidalCategory.lift u c)).whisker HodgeTest.sqZeroExt ≤
       (U.whisker HodgeTest.sqZeroExt).preimage (scaledGraph t u c) := by
 ```
-<sub>`frag:c0cb85ce` · L464–471 · uses [`IsOpenSubfunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-58e5d8aa), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`scaledGraph`](11-scaledGraph-and-1-more.md#frag-8a31c0cb)</sub>
+<sub>`frag:c0cb85ce` · L464–471 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsOpenSubfunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-58e5d8aa), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`scaledGraph`](11-scaledGraph-and-1-more.md#frag-8a31c0cb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ TODO(agent): one line saying what this block is.
   refine hU.mem_of_isSquareZero C.baseProj fst_surjective_and_kerIdeal_sq_eq_bot _ ?_
   exact (congrArg (fun p ↦ p ∈ U.obj C.baseAlg) base_eq).mpr (U.map C.baseProj hx)
 ```
-<sub>`frag:dc8f4d2b` · L473–482 · uses [`scaledGraph`](11-scaledGraph-and-1-more.md#frag-8a31c0cb), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`HodgeTest.scaleModule`](../Site.lean/20-HodgeTest.scaleModule.md#frag-9f3f719e), [`IsOpenSubfunctor.mem_of_isSquareZero`](../../../General/Geometry/EtaleCharts.lean/12-IsOpenSubfunctor.mem_of_isSquareZero.md#frag-119e8c0b), [`fst_surjective_and_kerIdeal_sq_eq_bot`](../../Etale/Basic.lean/44-fst_surjective_and_kerIdeal_sq_eq_bot.md#frag-94097f2c)</sub>
+<sub>`frag:dc8f4d2b` · L473–482 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HodgeTest.baseProj`](../Site.lean/16-HodgeTest.baseProj.md#frag-e44eb019), [`scaledGraph`](11-scaledGraph-and-1-more.md#frag-8a31c0cb), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`HodgeTest.scaleModule`](../Site.lean/20-HodgeTest.scaleModule.md#frag-9f3f719e), [`IsOpenSubfunctor.mem_of_isSquareZero`](../../../General/Geometry/EtaleCharts.lean/12-IsOpenSubfunctor.mem_of_isSquareZero.md#frag-119e8c0b), [`fst_surjective_and_kerIdeal_sq_eq_bot`](../../Etale/Basic.lean/44-fst_surjective_and_kerIdeal_sq_eq_bot.md#frag-94097f2c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

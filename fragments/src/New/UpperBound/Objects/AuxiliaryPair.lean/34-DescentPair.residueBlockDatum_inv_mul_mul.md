@@ -38,6 +38,7 @@ content_hash: eed6629eb218
 
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`DescentPair`](09-DescentPair.md#frag-37e6e5a8)
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`descentResidueLevel`](05-descentResidueLevel.md#frag-f1337d75)
 - [`extendGL`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/06-extendGL.md#frag-3c92c39c) · `src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`
@@ -79,7 +80,7 @@ lemma DescentPair.residueBlockDatum_inv_mul_mul
         O.tamePart (O.placeAt (.inr i)) (k (.inr i)).val.det) *
         O.residueBlockDatum X := by
 ```
-<sub>`frag:fa3bf670` · L629–646 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`descentResidueLevel`](05-descentResidueLevel.md#frag-f1337d75), [`extendGL`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/06-extendGL.md#frag-3c92c39c), [`residueBlockDatum`](11-residueBlockDatum.md#frag-6adfb468), [`residueLevelChar`](13-residueLevelChar.md#frag-d7cd78e8)</sub>
+<sub>`frag:fa3bf670` · L629–646 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`descentResidueLevel`](05-descentResidueLevel.md#frag-f1337d75), [`extendGL`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/06-extendGL.md#frag-3c92c39c), [`residueBlockDatum`](11-residueBlockDatum.md#frag-6adfb468), [`residueLevelChar`](13-residueLevelChar.md#frag-d7cd78e8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +124,7 @@ TODO(agent): one line saying what this block is.
   simp only [h_block, h_char, det_mul, map_mul, prod_mul_distrib]
   ring
 ```
-<sub>`frag:d20d333c` · L648–671 · uses [`mem_descentResidueLevel_iff`](06-mem_descentResidueLevel_iff.md#frag-ecb40e63), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`submatrix_mul_of_mem_rangeParabolic`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/13-submatrix_mul_of_mem_rangeParabolic.md#frag-51f149fc), [`residueLevelChar`](13-residueLevelChar.md#frag-d7cd78e8), [`residueBlockDatum`](11-residueBlockDatum.md#frag-6adfb468)</sub>
+<sub>`frag:d20d333c` · L648–671 · uses [`mem_descentResidueLevel_iff`](06-mem_descentResidueLevel_iff.md#frag-ecb40e63), [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`submatrix_mul_of_mem_rangeParabolic`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/13-submatrix_mul_of_mem_rangeParabolic.md#frag-51f149fc), [`residueLevelChar`](13-residueLevelChar.md#frag-d7cd78e8), [`residueBlockDatum`](11-residueBlockDatum.md#frag-6adfb468)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

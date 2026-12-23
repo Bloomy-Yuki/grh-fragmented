@@ -46,7 +46,7 @@ content_hash: 503faef79a4f
 - [`homSigns`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`ReadsAt`](09-ReadsAt.md#frag-51a62771)
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`idem_mul_mem_Ô`](../../../Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-e709dba6) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`v_star_apply`, `star_idem`](../../../Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-8443ce44) · `src/Lib/Adelic/Adeles/Basic.lean`
 
@@ -73,7 +73,7 @@ omit [WeilData E] in
 components at the conjugate places `star ⁻¹' A`. -/
 lemma ReadsAt.star (h_read : ReadsAt A π) : ReadsAt (star ⁻¹' A) (π.comp (starRingEnd (𝔸f E))) := by
 ```
-<sub>`frag:6e013a20` · L282–290 · uses [`SplitTameChar`](08-SplitTameChar.md#frag-65f2d66b), [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`IsVacuum.Model`](../../../Weil/Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`realHeisenberg`](../../../Weil/Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../../../Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) +3 more</sub>
+<sub>`frag:6e013a20` · L282–290 · uses [`SplitTameChar`](08-SplitTameChar.md#frag-65f2d66b), [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`IsVacuum.Model`](../../../Weil/Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`realHeisenberg`](../../../Weil/Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../../../Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +101,7 @@ TODO(agent): one line saying what this block is.
     grind [idem_mul_mem_Ô, v_star_apply, star_star, starRingEnd_apply, π.comp_apply]
   · simp [h_sect, star_idem, starRingEnd_apply]
 ```
-<sub>`frag:939573a3` · L292–299 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idem_mul_mem_Ô`](../../../Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-e709dba6), [`v_star_apply`](../../../Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-8443ce44), [`star_idem`](../../../Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-a94dbaf5)</sub>
+<sub>`frag:939573a3` · L292–299 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idem_mul_mem_Ô`](../../../Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-e709dba6), [`v_star_apply`](../../../Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-8443ce44), [`star_idem`](../../../Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-a94dbaf5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

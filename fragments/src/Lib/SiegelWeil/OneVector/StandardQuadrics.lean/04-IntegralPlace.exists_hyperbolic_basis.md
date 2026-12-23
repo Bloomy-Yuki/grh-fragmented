@@ -39,6 +39,7 @@ content_hash: 9cb6807d0e43
 **Depends on:**
 - [`planeSumGram`](../../../General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`card_eq_card_pair_sum`](03-card_eq_card_pair_sum.md#frag-d031cb7a)
 
 **Used by:**
@@ -101,7 +102,7 @@ TODO(agent): one line saying what this block is.
   refine ⟨D.submatrix e id, ?_⟩
   rw [conjTranspose_submatrix, submatrix_mul_equiv, hD, submatrix_id_id]
 ```
-<sub>`frag:bb8c88c3` · L107–125 · uses [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`card_eq_card_pair_sum`](03-card_eq_card_pair_sum.md#frag-d031cb7a), [`planeSumGram`](../../../General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4)</sub>
+<sub>`frag:bb8c88c3` · L107–125 · uses [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`card_eq_card_pair_sum`](03-card_eq_card_pair_sum.md#frag-d031cb7a), [`planeSumGram`](../../../General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -57,13 +57,15 @@ content_hash: f8ae7f3e5f12
 
 **Depends on:**
 - [`Shape.BesselIndex`, `Shape.MiddleIndex`, `Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`frameImage`, `leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`frameImage`, `Shape.Form.frameGram`, `leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`sublatticeDiscriminant`](../SiegelLemma.lean/09-sublatticeDiscriminant-and-1-more.md#frag-49316d17) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 - [`gram_classCoordX₀`](09-gram_classCoordX0.md#frag-11a7715d)
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Classes`, `latticeMiddle`, `GFin`, `G`, `frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`submoduleIndex`, `intVectors`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-0cc942e2) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`colLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-643fe847) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`latticeMiddle`, `G`, `frameProducts`, `Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IndexBelow`, `isotropicRows`](19-IndexBelow-and-2-more.md#frag-be1bff7b)
 - [`isotropicFramePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-9d469b50) · `src/New/Spanning/Bessel/Basic.lean`
@@ -152,7 +154,7 @@ abbrev frameMiddle (γ : Matrix 𝔰.BesselIndex 𝔰.BesselIndex R) :
     Matrix 𝔰.MiddleIndex (Fin (𝔰.ϱ + 1)) R :=
   (frameImage (R := R) (𝔰 := 𝔰) γ).toRows₂.toRows₁
 ```
-<sub>`frag:360c031d` · L425–430 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d)</sub>
+<sub>`frag:360c031d` · L425–430 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -175,7 +177,7 @@ TODO(agent): one line saying what this block is.
 class `c` and a subspace `V` of `X₀`. -/
 def latticeDisc : Submodule E (𝔰.κ → E) → ℝ := sublatticeDiscriminant (S.gram_classCoordX₀ c)
 ```
-<sub>`frag:6edcf477` · L433–435 · uses [`sublatticeDiscriminant`](../SiegelLemma.lean/09-sublatticeDiscriminant-and-1-more.md#frag-49316d17), [`gram_classCoordX₀`](09-gram_classCoordX0.md#frag-11a7715d)</sub>
+<sub>`frag:6edcf477` · L433–435 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`sublatticeDiscriminant`](../SiegelLemma.lean/09-sublatticeDiscriminant-and-1-more.md#frag-49316d17), [`gram_classCoordX₀`](09-gram_classCoordX0.md#frag-11a7715d), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -202,7 +204,7 @@ def isotropicRowsIndex : ℕ :=
       (submatrix ((S.latticeMiddle (𝔸f E)).frameGram k) (fun a : IndexBelow j ↦ a.1.castSucc) id)ᴴ)
     (colLattice (Ô E) (isotropicRows ((S.latticeMiddle (𝔸f E)).frameGram k))ᴴ)
 ```
-<sub>`frag:efc9ea9a` · L438–444 · uses [`submoduleIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-0cc942e2), [`colLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-643fe847), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IndexBelow`](19-IndexBelow-and-2-more.md#frag-be1bff7b), [`isotropicRows`](19-IndexBelow-and-2-more.md#frag-8464a3f6)</sub>
+<sub>`frag:efc9ea9a` · L438–444 · uses [`submoduleIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-0cc942e2), [`colLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-643fe847), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`GFin`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-8e207ca9) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -227,7 +229,7 @@ def torsionIndex : ℕ :=
   submoduleIndex (colLattice (Ô E) (isotropicFramePair k))
     (intVectors (Ô E) 𝔰.BesselIndex ⊓ (colSpan (isotropicFramePair k)).restrictScalars (Ô E))
 ```
-<sub>`frag:01d87d9a` · L447–451 · uses [`submoduleIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-0cc942e2), [`colLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-643fe847), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`isotropicFramePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-9d469b50), [`intVectors`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78)</sub>
+<sub>`frag:01d87d9a` · L447–451 · uses [`submoduleIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-0cc942e2), [`colLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-643fe847), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`isotropicFramePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-9d469b50), [`GFin`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`intVectors`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -253,7 +255,7 @@ def minorNorm (j : Fin (𝔰.ϱ + 2)) (γ : S.G E) : ℝ :=
   |(Algebra.norm ℚ (leadingMinor (S.frameProducts γ) j) : ℝ)| /
     S.N ^ (2 * (j - 𝔰.ϱ) * numInfPlaces E)
 ```
-<sub>`frag:f7e38b01` · L454–459 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851)</sub>
+<sub>`frag:f7e38b01` · L454–459 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -277,7 +279,7 @@ last vector `z`. For `j = ϱ` and `j = ϱ + 1` the subframe is the whole frame. 
 abbrev subframeIndices (j : Fin (𝔰.ϱ + 2)) : Finset (Fin (𝔰.ϱ + 1)) :=
   {a : Fin (𝔰.ϱ + 1) | a.val < j.val ∨ a = 𝔰.top}
 ```
-<sub>`frag:76a01a96` · L462–465 · uses [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb)</sub>
+<sub>`frag:76a01a96` · L462–465 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -303,7 +305,7 @@ def subframeMinor (j : Fin (𝔰.ϱ + 2)) (γ : S.G E) : E :=
   ((S.frameProducts γ).submatrix ((↑) : subframeIndices j → Fin (𝔰.ϱ + 1))
     ((↑) : subframeIndices j → Fin (𝔰.ϱ + 1))).det
 ```
-<sub>`frag:573827ff` · L468–473 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`subframeIndices`](#frag-76a01a96)</sub>
+<sub>`frag:573827ff` · L468–473 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`subframeIndices`](#frag-76a01a96)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -331,7 +333,7 @@ def minorGauge (j : Fin (𝔰.ϱ + 2)) (c c' : S.Classes) (γ : S.G E) : ℝ :=
       (S.translateByClassReps c c' γ)⁻¹ *
       S.N ^ numInfPlaces E)
 ```
-<sub>`frag:a270164a` · L476–483 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`subframeMinor`](#frag-573827ff), [`isotropicRowsIndex`](#frag-efc9ea9a), [`translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f)</sub>
+<sub>`frag:a270164a` · L476–483 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`subframeMinor`](#frag-573827ff), [`isotropicRowsIndex`](#frag-efc9ea9a), [`translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -356,7 +358,7 @@ congruence level `S.M`. -/
 def maxGauge (j : Fin (𝔰.ϱ + 2)) (c c' : S.Classes) (γ : S.G E) : ℝ :=
   max (S.minorGauge j c c' γ) (S.termDiscNorm γ)
 ```
-<sub>`frag:940a37e2` · L486–490 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`minorGauge`](#frag-a270164a), [`termDiscNorm`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-7bf8cb0f)</sub>
+<sub>`frag:940a37e2` · L486–490 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`minorGauge`](#frag-a270164a), [`termDiscNorm`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-7bf8cb0f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -383,7 +385,7 @@ rational `u` in the unipotent group `besselU` that fix every vector of the frame
 def IsNearRepresentative (c c' : S.Classes) (γ : S.G E) : Prop :=
   S.IsNear γ ∧ (DoubleCoset.mk (S.classUnipotent₀ c) (S.classUnipotent₀ c') γ).out = γ
 ```
-<sub>`frag:7e0802c6` · L493–499 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`IsNear`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-c81775c9), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee)</sub>
+<sub>`frag:7e0802c6` · L493–499 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`IsNear`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-c81775c9), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

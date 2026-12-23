@@ -39,8 +39,8 @@ content_hash: cef32aa90e36
 **Depends on:**
 - [`Ainf`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`mu`, `xi`](../Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`BPlus`, `Amax`](02-Amax-and-3-more.md#frag-786feb02)
 - [`amaxImage`](03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3)
-- [`Amax`, `BPlus`](02-Amax-and-3-more.md#frag-b456e51d)
 - [`xi_mul_tau`](../Ainf.lean/13-xi_mul_tau.md#frag-3d54dbb4) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`tau_dvd_xi_sub_p`](27-tau_dvd_xi_sub_p-and-1-more.md#frag-aa154dca)
 - [`BPlus.exists_p_pow_mul_eq_amax`](26-BPlus.exists_p_pow_mul_eq_amax.md#frag-e0b4cfe8)
@@ -70,7 +70,7 @@ TODO(agent): one line saying what this block is.
 lemma amaxImage.p_pow_mul_mem_of_dvd_mu {e : Ainf} {n : ℕ} (he_dvd_mu : e ∣ mu)
     (h_mem : e ^ n • y ∈ amaxImage) : p ^ (2 * n) * y ∈ amaxImage := by
 ```
-<sub>`frag:9963d188` · L703–709 · uses [`Ainf`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`mu`](../Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9), [`amaxImage`](03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3)</sub>
+<sub>`frag:9963d188` · L703–709 · uses [`Ainf`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`mu`](../Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9), [`BPlus`](02-Amax-and-3-more.md#frag-786feb02), [`amaxImage`](03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

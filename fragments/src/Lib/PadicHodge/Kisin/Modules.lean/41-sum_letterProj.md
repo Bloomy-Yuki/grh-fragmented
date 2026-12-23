@@ -38,8 +38,12 @@ content_hash: 398f41890916
 
 **Depends on:**
 - [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4)
+- [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7)
+- [`Coeffs`](06-Coeffs.md#frag-44653798)
 - [`Letter`, `letterTeich`](05-Letter-and-5-more.md#frag-4adbc929)
 - [`letterProj`, `mulZeta`, `letterOp`](13-kisinModule-and-9-more.md#frag-8951ef17)
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`flatFq`](../Charts.lean/02-flatFq.md#frag-1a51b2f4) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 
 **Used by:**
@@ -62,7 +66,7 @@ TODO(agent): one line saying what this block is.
 /-- The projectors to the letters sum to the identity of W(C^♭) ⊗ L. -/
 lemma sum_letterProj (x : L.Ambient) : ∑ i : Letter, L.letterProj i x = x := by
 ```
-<sub>`frag:cd4a36be` · L708–711 · uses [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`Letter`](05-Letter-and-5-more.md#frag-4adbc929), [`letterProj`](13-kisinModule-and-9-more.md#frag-8951ef17)</sub>
+<sub>`frag:cd4a36be` · L708–711 · uses [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`Letter`](05-Letter-and-5-more.md#frag-4adbc929), [`letterProj`](13-kisinModule-and-9-more.md#frag-8951ef17)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +108,7 @@ TODO(agent): one line saying what this block is.
   · -- Elaborator: `erw`, as the scalar `0` of `S` acts here through A_inf only up to unfolding.
     erw [← sum_smul, h_orth n hn hn₀, zero_smul]
 ```
-<sub>`frag:ade890e0` · L713–734 · uses [`Letter`](05-Letter-and-5-more.md#frag-4adbc929), [`letterTeich`](05-Letter-and-5-more.md#frag-2b634752), [`flatFq`](../Charts.lean/02-flatFq.md#frag-1a51b2f4), [`mulZeta`](13-kisinModule-and-9-more.md#frag-77a43d7f), [`letterProj`](13-kisinModule-and-9-more.md#frag-8951ef17), [`letterOp`](13-kisinModule-and-9-more.md#frag-c409250f)</sub>
+<sub>`frag:ade890e0` · L713–734 · uses [`Letter`](05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`letterTeich`](05-Letter-and-5-more.md#frag-2b634752), [`flatFq`](../Charts.lean/02-flatFq.md#frag-1a51b2f4), [`mulZeta`](13-kisinModule-and-9-more.md#frag-77a43d7f), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

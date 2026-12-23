@@ -38,6 +38,8 @@ content_hash: 56fd80ccb643
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`mem_unipotent`](../Grading.lean/15-mem_unipotent.md#frag-3a78f48a) · `src/Lib/Weil/Periods/Grading.lean`
 - [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6) · `src/Lib/Weil/Periods/Grading.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -68,7 +70,7 @@ lemma mk_one_snd_mem_unipotent {u : G E ε} (hu : u ∈ Y.unipotent) : (1, u.2) 
     h_entry]
   by_cases h_eq : i = j <;> simp [h_eq, one_apply]
 ```
-<sub>`frag:c07c31c6` · L96–104 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db), [`mem_unipotent`](../Grading.lean/15-mem_unipotent.md#frag-3a78f48a), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ratCoordMatrix_inr`](../Grading.lean/42-ratCoordMatrix_inr.md#frag-f97ddbeb), [`ratCoordMatrixFin_snd`](../Grading.lean/41-ratCoordMatrix_eq-and-1-more.md#frag-3e1a3dd7)</sub>
+<sub>`frag:c07c31c6` · L96–104 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`mem_unipotent`](../Grading.lean/15-mem_unipotent.md#frag-3a78f48a), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ratCoordMatrix_inr`](../Grading.lean/42-ratCoordMatrix_inr.md#frag-f97ddbeb) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

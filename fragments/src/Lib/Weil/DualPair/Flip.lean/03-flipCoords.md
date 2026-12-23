@@ -40,6 +40,7 @@ content_hash: d43a9c9abc27
 - [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`starCoordEquiv`](../../Construction/ProductsAndTransport.lean/21-starCoordEquiv.md#frag-ff91e1e3) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 - [`flipIdele`](02-flipIdele.md#frag-7524cb63)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`adelicSum`](../../Construction/AdelicRepresentation.lean/04-adelicSum.md#frag-6dd420eb) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef) · `src/Lib/Weil/Fock/Basic.lean`
@@ -114,7 +115,7 @@ def flipCoords : CoordChange E (.id ℂ) (homSigns t s) (homSigns s t') where
     simp [intVectors, stdLattice]
     grind [star_star, star_mem_Ô]
 ```
-<sub>`frag:1f5c93d0` · L83–117 · uses [`CoordChange`](../../Construction/ProductsAndTransport.lean/11-CoordChange.md#frag-1c7d38de), [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`starCoordEquiv`](../../Construction/ProductsAndTransport.lean/21-starCoordEquiv.md#frag-ff91e1e3), [`flipIdele`](02-flipIdele.md#frag-7524cb63), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`adelicSum`](../../Construction/AdelicRepresentation.lean/04-adelicSum.md#frag-6dd420eb), [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) +7 more</sub>
+<sub>`frag:1f5c93d0` · L83–117 · uses [`CoordChange`](../../Construction/ProductsAndTransport.lean/11-CoordChange.md#frag-1c7d38de), [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`starCoordEquiv`](../../Construction/ProductsAndTransport.lean/21-starCoordEquiv.md#frag-ff91e1e3), [`flipIdele`](02-flipIdele.md#frag-7524cb63), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`adelicSum`](../../Construction/AdelicRepresentation.lean/04-adelicSum.md#frag-6dd420eb), [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

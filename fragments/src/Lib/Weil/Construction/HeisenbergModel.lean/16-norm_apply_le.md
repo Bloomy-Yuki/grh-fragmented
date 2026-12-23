@@ -36,6 +36,8 @@ content_hash: cbd683ef3a65
 **Source:** [`src/Lib/Weil/Construction/HeisenbergModel.lean` L390–399](../../../../../../src/Lib/Weil/Construction/HeisenbergModel.lean#L390-L399) · **File overview:** [HeisenbergModel.lean](README.md)
 
 **Depends on:**
+- [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)
+- [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
 - [`Model.integral_mul_beta_mul_eq`, `Model.integrable`, `norm_eq_integral_norm`](15-add_apply-and-6-more.md#frag-a7cefe0c)
 - [`IsVacuum.norm_mul_beta_mul_le`](11-IsVacuum.norm_mul_beta_mul_le.md#frag-909a97a8)
 
@@ -66,7 +68,7 @@ lemma norm_apply_le : ‖v x‖ ≤ ‖v‖ := by
         (.of_forall fun y ↦ norm_mul_beta_mul_le x y (v y))
     _ = ‖v‖ := (norm_eq_integral_norm v).symm
 ```
-<sub>`frag:99efa966` · L390–399 · uses [`Model.integral_mul_beta_mul_eq`](15-add_apply-and-6-more.md#frag-a7cefe0c), [`Model.integrable`](15-add_apply-and-6-more.md#frag-b3e7e264), [`IsVacuum.norm_mul_beta_mul_le`](11-IsVacuum.norm_mul_beta_mul_le.md#frag-909a97a8), [`norm_eq_integral_norm`](15-add_apply-and-6-more.md#frag-48ff3b7c)</sub>
+<sub>`frag:99efa966` · L390–399 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`Model.integral_mul_beta_mul_eq`](15-add_apply-and-6-more.md#frag-a7cefe0c), [`Model.integrable`](15-add_apply-and-6-more.md#frag-b3e7e264), [`IsVacuum.norm_mul_beta_mul_le`](11-IsVacuum.norm_mul_beta_mul_le.md#frag-909a97a8), [`norm_eq_integral_norm`](15-add_apply-and-6-more.md#frag-48ff3b7c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

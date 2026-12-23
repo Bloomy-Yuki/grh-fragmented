@@ -38,7 +38,11 @@ content_hash: 8fe6faf655bc
 
 **Depends on:**
 - [`Rep.integrated`](30-Rep.integrated.md#frag-c69c7eb2)
+- [`Rep`](03-Rep.md#frag-1119c5ba)
+- [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
 - [`heisenbergOp`](19-heisenbergOp-and-2-more.md#frag-34239bae)
+- [`IsVacuum`](04-IsVacuum.md#frag-81357a6a)
+- [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)
 - [`Rep.map_integrated_eq_integral`, `Rep.integrated_apply`](31-Rep.integrated_apply-and-1-more.md#frag-e0790c01)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -64,7 +68,7 @@ lemma Rep.integrated_heisenbergOp :
   rw [map_integrated_eq_integral, integrated_apply, ← integral_add_left_eq_self _ x]
   exact integral_congr_ae (.of_forall h_point)
 ```
-<sub>`frag:5fa7bbb8` · L645–654 · uses [`Rep.integrated`](30-Rep.integrated.md#frag-c69c7eb2), [`heisenbergOp`](19-heisenbergOp-and-2-more.md#frag-34239bae), [`Rep.map_integrated_eq_integral`](31-Rep.integrated_apply-and-1-more.md#frag-e0790c01), [`Rep.integrated_apply`](31-Rep.integrated_apply-and-1-more.md#frag-251b1cc0)</sub>
+<sub>`frag:5fa7bbb8` · L645–654 · uses [`Rep.integrated`](30-Rep.integrated.md#frag-c69c7eb2), [`Rep`](03-Rep.md#frag-1119c5ba), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`heisenbergOp`](19-heisenbergOp-and-2-more.md#frag-34239bae), [`IsVacuum`](04-IsVacuum.md#frag-81357a6a), [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`Rep.map_integrated_eq_integral`](31-Rep.integrated_apply-and-1-more.md#frag-e0790c01), [`Rep.integrated_apply`](31-Rep.integrated_apply-and-1-more.md#frag-251b1cc0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

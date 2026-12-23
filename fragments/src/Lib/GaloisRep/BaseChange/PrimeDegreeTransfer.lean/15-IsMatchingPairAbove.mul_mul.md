@@ -74,7 +74,7 @@ lemma IsMatchingPairAbove.mul_mul {σ : Gal(E'/E)} {Z X Y : Set (FinPlace E)}
     IsMatchingPair (adeleMap_star σ) (finrank E E') 1 (kerCompNorm E' μ) baseChangeGf (K ⊓ (B ⊓ C))
       (f₁ * (f₂ * f₃)) (φ₁ * (φ₂ * φ₃)) := by
 ```
-<sub>`frag:7726f1d5` · L317–328 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsMatchingPairAbove`](../CommutingHeckeFamilies.lean/08-IsMatchingPairAbove.md#frag-179b61d5), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`placesAbove`](../CommutingHeckeFamilies.lean/06-placesAbove.md#frag-8addae60), [`IsMatchingPair`](../Defs.lean/10-IsMatchingPair.md#frag-aa37290e), [`adeleMap_star`](../../../Adelic/Adeles/Basic.lean/82-adeleMap_mem_O-and-4-more.md#frag-68cd9bd4), [`kerCompNorm`](../CommutingHeckeFamilies.lean/04-kerCompNorm.md#frag-63595b73) +1 more</sub>
+<sub>`frag:7726f1d5` · L317–328 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsMatchingPairAbove`](../CommutingHeckeFamilies.lean/08-IsMatchingPairAbove.md#frag-179b61d5), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`placesAbove`](../CommutingHeckeFamilies.lean/06-placesAbove.md#frag-8addae60), [`IsMatchingPair`](../Defs.lean/10-IsMatchingPair.md#frag-aa37290e), [`adeleMap_star`](../../../Adelic/Adeles/Basic.lean/82-adeleMap_mem_O-and-4-more.md#frag-68cd9bd4) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +111,7 @@ TODO(agent): one line saying what this block is.
   exact IsMatchingPair.mul pair_Z pair_XY h_orth (idem_mul_self _) h_compl_idem (star_idem_above Z)
     h_compl_star
 ```
-<sub>`frag:4f1b0473` · L330–346 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`placesAbove`](../CommutingHeckeFamilies.lean/06-placesAbove.md#frag-8addae60), [`star_idem`](../../../Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-a94dbaf5), [`IsMatchingPair`](../Defs.lean/10-IsMatchingPair.md#frag-aa37290e), [`adeleMap_star`](../../../Adelic/Adeles/Basic.lean/82-adeleMap_mem_O-and-4-more.md#frag-68cd9bd4), [`kerCompNorm`](../CommutingHeckeFamilies.lean/04-kerCompNorm.md#frag-63595b73), [`baseChangeGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-f36b2956) +3 more</sub>
+<sub>`frag:4f1b0473` · L330–346 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`placesAbove`](../CommutingHeckeFamilies.lean/06-placesAbove.md#frag-8addae60), [`star_idem`](../../../Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-a94dbaf5), [`IsMatchingPair`](../Defs.lean/10-IsMatchingPair.md#frag-aa37290e), [`adeleMap_star`](../../../Adelic/Adeles/Basic.lean/82-adeleMap_mem_O-and-4-more.md#frag-68cd9bd4), [`kerCompNorm`](../CommutingHeckeFamilies.lean/04-kerCompNorm.md#frag-63595b73), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

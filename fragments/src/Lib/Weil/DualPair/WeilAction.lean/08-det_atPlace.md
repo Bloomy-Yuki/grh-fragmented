@@ -37,6 +37,7 @@ content_hash: 3ec3ff314cb8
 
 **Depends on:**
 - [`G.det`](../Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.det_snd`](06-G.adeleMatrix_onHom-and-9-more.md#frag-35af3c95)
 - [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91) · `src/Lib/Adelic/Adeles/Basic.lean`
 
@@ -65,7 +66,7 @@ end
 
 end
 ```
-<sub>`frag:d3549e99` · L216–226 · uses [`G.det`](../Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`G.det_snd`](06-G.adeleMatrix_onHom-and-9-more.md#frag-35af3c95), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91)</sub>
+<sub>`frag:d3549e99` · L216–226 · uses [`G.det`](../Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.det_snd`](06-G.adeleMatrix_onHom-and-9-more.md#frag-35af3c95), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

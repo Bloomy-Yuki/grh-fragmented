@@ -38,6 +38,7 @@ content_hash: 483f73b88738
 **Depends on:**
 - [`LeFibreMeasure`](../../../General/Measure/FibreMeasure.lean/04-LeFibreMeasure.md#frag-6ec2c5a8) · `src/Lib/General/Measure/FibreMeasure.lean`
 - [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`J₁`, `dualCols`, `G₁`, `frameCols`, `UnipotentParams` …](../Basic.lean/08-G1-and-9-more.md#frag-086b4b97) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`gramCoords`, `hermOfReal`](../../Haar/GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-23b0e3b3) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
 - [`_root_.New.Shape.besselHaar₀`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -50,6 +51,7 @@ content_hash: 483f73b88738
 - [`gramCoords_U_mul`](../../Haar/GramPolar.lean/03-IsHermitianInvolution.norm_det-and-2-more.md#frag-5f018b28) · `src/Lib/DiscreteSeries/Haar/GramPolar.lean`
 - [`gramCoords_eq_iff`](../../Haar/GramFibre.lean/08-gramCoords_eq_iff-and-1-more.md#frag-fdedf8d4) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
 - [`lintegral_eq_unipotent_coords`](08-lintegral_eq_unipotent_coords.md#frag-d97caa2a)
+- [`trans`](../../../General/Measure/FibreMeasure.lean/10-trans.md#frag-e8d33ad2) · `src/Lib/General/Measure/FibreMeasure.lean`
 
 **Used by:**
 - [`_root_.New.LeGramFibre.mconv_fixerHaar_le`](11-_root_.New.LeGramFibre.mconv_fixerHaar_le.md#frag-fae566d1)
@@ -78,7 +80,7 @@ theorem leFibreMeasure_dualCols :
       ((((2 : ℝ≥0∞) ^ 𝔰.ϱ)⁻¹ • 𝔰.besselHaar₀.map Subtype.val).map
         fun g : 𝔰.G₁ ↦ g.val.val * 𝔰.dualCols) := by
 ```
-<sub>`frag:afa8945c` · L249–261 · uses [`LeFibreMeasure`](../../../General/Measure/FibreMeasure.lean/04-LeFibreMeasure.md#frag-6ec2c5a8), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`J₁`](../Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`gramCoords`](../../Haar/GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-23b0e3b3), [`dualCols`](../Basic.lean/08-G1-and-9-more.md#frag-ada6e5f7), [`_root_.New.Shape.besselHaar₀`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b), [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22)</sub>
+<sub>`frag:afa8945c` · L249–261 · uses [`LeFibreMeasure`](../../../General/Measure/FibreMeasure.lean/04-LeFibreMeasure.md#frag-6ec2c5a8), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`J₁`](../Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`gramCoords`](../../Haar/GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-23b0e3b3), [`dualCols`](../Basic.lean/08-G1-and-9-more.md#frag-ada6e5f7), [`_root_.New.Shape.besselHaar₀`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b), [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -133,7 +135,7 @@ TODO(agent): one line saying what this block is.
     ← Measure.map_smul, Measure.map_map, Function.comp_def, volume_eq_prod]
     using h_linear.trans h_gram (by fun_prop)
 ```
-<sub>`frag:2adc2aee` · L263–297 · uses [`J₁`](../Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`frameCols`](../Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`dualCols`](../Basic.lean/08-G1-and-9-more.md#frag-ada6e5f7), [`J₁_eq`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-756fe51b), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`_root_.New.Shape.freeCols`](05-_root_.New.Shape.freeCols.md#frag-7beb4927), [`LeFibreMeasure`](../../../General/Measure/FibreMeasure.lean/04-LeFibreMeasure.md#frag-6ec2c5a8) +18 more</sub>
+<sub>`frag:2adc2aee` · L263–297 · uses [`J₁`](../Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameCols`](../Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`dualCols`](../Basic.lean/08-G1-and-9-more.md#frag-ada6e5f7), [`J₁_eq`](../Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-756fe51b), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`_root_.New.Shape.freeCols`](05-_root_.New.Shape.freeCols.md#frag-7beb4927) +20 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

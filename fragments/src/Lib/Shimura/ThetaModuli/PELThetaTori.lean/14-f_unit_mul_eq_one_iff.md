@@ -100,7 +100,7 @@ TODO(agent): one line saying what this block is.
   rw [← h_cancel]
   exact h_mul_eq_one (ν⁻¹ : (Ô ℚ)ˣ) h_unit
 ```
-<sub>`frag:b6e128ce` · L306–319 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ψf`](../../../Adelic/Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d), [`finAdeleIncl`](../../../Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-2fe2293e), [`denseRange_algebraMap_Ô`](../../../Adelic/Adeles/Basic.lean/60-denseRange_algebraMap_O.md#frag-ed9af69a), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2)</sub>
+<sub>`frag:b6e128ce` · L306–319 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ψf`](../../../Adelic/Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d), [`finAdeleIncl`](../../../Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-2fe2293e), [`denseRange_algebraMap_Ô`](../../../Adelic/Adeles/Basic.lean/60-denseRange_algebraMap_O.md#frag-ed9af69a), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](03-PEL.md#frag-2cefcf8f), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

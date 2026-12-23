@@ -38,11 +38,13 @@ content_hash: 08382c34aca9
 
 **Depends on:**
 - [`IsSignedFrame`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-ad5764ff) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`eigenReflection`](../../HeckeTower/HeckeData.lean/17-eigenReflection.md#frag-f446773c) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`tripleBlock`](25-tripleBlock.md#frag-d5721ab8)
 - [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`MarkedTriple`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`countTerm`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-e6ec51c1) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`heckeAlgebra`](../../HeckeTower/HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localAut`](22-localAut.md#frag-9d0e056a)
 - [`splittingPoly`](10-splittingPoly-and-1-more.md#frag-2bb248a0)
@@ -82,7 +84,7 @@ lemma finite_tripleBlock_inter_support (h𝔑 : 𝔑 ≠ 0)
     (tripleBlock (levelGU n 𝔑) w₀ x y μ ∩
       {p : MarkedTriple (levelGU n 𝔑) n | countTerm ε f u ⟦p⟧ ≠ 0}).Finite := by
 ```
-<sub>`frag:7c985b48` · L630–639 · uses [`IsSignedFrame`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-ad5764ff), [`eigenReflection`](../../HeckeTower/HeckeData.lean/17-eigenReflection.md#frag-f446773c), [`tripleBlock`](25-tripleBlock.md#frag-d5721ab8), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`MarkedTriple`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504), [`countTerm`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-e6ec51c1)</sub>
+<sub>`frag:7c985b48` · L630–639 · uses [`IsSignedFrame`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-ad5764ff), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`eigenReflection`](../../HeckeTower/HeckeData.lean/17-eigenReflection.md#frag-f446773c), [`tripleBlock`](25-tripleBlock.md#frag-d5721ab8), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`MarkedTriple`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504), [`countTerm`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-e6ec51c1), [`heckeAlgebra`](../../HeckeTower/HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +123,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨ofAdd (aeval (a⁻¹ * g * a).1 p), mem_image_of_mem _ h_int,
     by rw [blockPoint, splittingRadical_aeval_conj ⟨Y, rfl⟩]⟩
 ```
-<sub>`frag:3d9acfa7` · L641–659 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`localAut`](22-localAut.md#frag-9d0e056a), [`splittingPoly`](10-splittingPoly-and-1-more.md#frag-2bb248a0), [`isCompact_LocInt`](../../../Adelic/Adeles/Basic.lean/45-isCompact_LocInt.md#frag-125dd5af), [`tripleBlock_eq_range_blockPoint`](39-tripleBlock_eq_range_blockPoint-and-1-more.md#frag-9c59ac83), [`finite_range_inter_support`](08-finite_range_inter_support.md#frag-45885f5f), [`countTerm`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-e6ec51c1), [`blockPoint_eq_iff`](39-tripleBlock_eq_range_blockPoint-and-1-more.md#frag-3ff9f6e1) +8 more</sub>
+<sub>`frag:3d9acfa7` · L641–659 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`localAut`](22-localAut.md#frag-9d0e056a), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`splittingPoly`](10-splittingPoly-and-1-more.md#frag-2bb248a0), [`isCompact_LocInt`](../../../Adelic/Adeles/Basic.lean/45-isCompact_LocInt.md#frag-125dd5af), [`tripleBlock_eq_range_blockPoint`](39-tripleBlock_eq_range_blockPoint-and-1-more.md#frag-9c59ac83), [`finite_range_inter_support`](08-finite_range_inter_support.md#frag-45885f5f), [`countTerm`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-e6ec51c1) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,8 +36,11 @@ content_hash: 80e73c8417be
 **Source:** [`src/New/UpperBound/Divisibility/MarkOperator.lean` L202–209](../../../../../../src/New/UpperBound/Divisibility/MarkOperator.lean#L202-L209) · **File overview:** [MarkOperator.lean](README.md)
 
 **Depends on:**
-- [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`Φ`, `E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`inducedPlace`](../MarkedPrimes.lean/02-inducedPlace.md#frag-d7cab9e8) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`placeOfEmb`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/24-placeOfEmb.md#frag-0567ebc1) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`embeddingToward`](05-embeddingToward.md#frag-cfccee21)
 - [`placeOfEmb_comp_star`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/34-placeOfEmb_comp_star.md#frag-d461bd03) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
@@ -64,7 +67,7 @@ lemma placeOfEmb_embeddingToward {σ : D.Φ} (hσ : inducedPlace σ = l ∨ indu
   · rw [← comp_assoc, placeOfEmb_comp_star]
     exact star_eq_iff_star_eq.1 (hσ.resolve_left h).symm
 ```
-<sub>`frag:b44b0078` · L202–209 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`inducedPlace`](../MarkedPrimes.lean/02-inducedPlace.md#frag-d7cab9e8), [`placeOfEmb`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/24-placeOfEmb.md#frag-0567ebc1), [`embeddingToward`](05-embeddingToward.md#frag-cfccee21), [`placeOfEmb_comp_star`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/34-placeOfEmb_comp_star.md#frag-d461bd03)</sub>
+<sub>`frag:b44b0078` · L202–209 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`inducedPlace`](../MarkedPrimes.lean/02-inducedPlace.md#frag-d7cab9e8), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`placeOfEmb`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/24-placeOfEmb.md#frag-0567ebc1), [`embeddingToward`](05-embeddingToward.md#frag-cfccee21) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

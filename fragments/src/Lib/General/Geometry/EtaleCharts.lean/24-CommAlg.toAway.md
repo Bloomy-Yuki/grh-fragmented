@@ -35,7 +35,8 @@ content_hash: 6f6ba32e3c56
 <!-- frag:links -->
 **Source:** [`src/Lib/General/Geometry/EtaleCharts.lean` L460–462](../../../../../../src/Lib/General/Geometry/EtaleCharts.lean#L460-L462) · **File overview:** [EtaleCharts.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
 - [`EtaleChart.exists_chart_near_diagonal`](../../../Cohomology/Hodge/DiagonalClass.lean/05-EtaleChart.exists_chart_near_diagonal.md#frag-2412fb8b) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
@@ -61,7 +62,7 @@ content_hash: 6f6ba32e3c56
 abbrev CommAlg.toAway (g : A) : CommAlgCat.of k A ⟶ CommAlgCat.of k (Localization.Away g) :=
   ofHom (IsScalarTower.toAlgHom k A (Localization.Away g))
 ```
-<sub>`frag:6f35e793` · L460–462</sub>
+<sub>`frag:6f35e793` · L460–462 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,8 +38,12 @@ content_hash: 6357d056f345
 
 **Depends on:**
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`mainPairPoint`](../../ComparisonOperator/ThreeExchanges.lean/02-signPoint-and-1-more.md#frag-55f1c652) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`exchangePair`](../../ComparisonOperator/ThreeExchanges.lean/04-exchangePair.md#frag-0a7d3e1b) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`CriticalPair.lowerPoint`](../TwistedRatio.lean/18-CriticalPair.lowerPoint.md#frag-30c349aa) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
+- [`CriticalPair.IsMainPair`](../../../Determinant/Twist/FitTwists.lean/04-CriticalPair.IsMainPair.md#frag-fbcc8af4) · `src/New/Determinant/Twist/FitTwists.lean`
 - [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`ten_thousand_le_m`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-b29474d1) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`RankOneIndex`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-8dab1ef6) · `src/New/Determinant/Twist/FitTwists.lean`
@@ -68,7 +72,7 @@ lemma isMainPair_lowerPoint_exchangePair_none (j : D.LiftIndex) {z : ℕ}
     (hz : z ∈ Ioc (7 * (D.m / 2)) D.mainPairPoint) :
       ((exchangePair j none).lowerPoint z).IsMainPair j := by
 ```
-<sub>`frag:76e478f3` · L1005–1011 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`mainPairPoint`](../../ComparisonOperator/ThreeExchanges.lean/02-signPoint-and-1-more.md#frag-55f1c652), [`exchangePair`](../../ComparisonOperator/ThreeExchanges.lean/04-exchangePair.md#frag-0a7d3e1b)</sub>
+<sub>`frag:76e478f3` · L1005–1011 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`mainPairPoint`](../../ComparisonOperator/ThreeExchanges.lean/02-signPoint-and-1-more.md#frag-55f1c652), [`exchangePair`](../../ComparisonOperator/ThreeExchanges.lean/04-exchangePair.md#frag-0a7d3e1b), [`CriticalPair.lowerPoint`](../TwistedRatio.lean/18-CriticalPair.lowerPoint.md#frag-30c349aa), [`CriticalPair.IsMainPair`](../../../Determinant/Twist/FitTwists.lean/04-CriticalPair.IsMainPair.md#frag-fbcc8af4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +106,7 @@ TODO(agent): one line saying what this block is.
       negWeight_le v := by grind [ten_thousand_le_m]
       le_negWeight v := by grind [ten_thousand_le_m] }
 ```
-<sub>`frag:eb144c97` · L1013–1026 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`exchangePair`](../../ComparisonOperator/ThreeExchanges.lean/04-exchangePair.md#frag-0a7d3e1b), [`mainPairPoint`](../../ComparisonOperator/ThreeExchanges.lean/02-signPoint-and-1-more.md#frag-55f1c652), [`ten_thousand_le_m`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-b29474d1), [`RankOneIndex`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-8dab1ef6), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc)</sub>
+<sub>`frag:eb144c97` · L1013–1026 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`exchangePair`](../../ComparisonOperator/ThreeExchanges.lean/04-exchangePair.md#frag-0a7d3e1b), [`mainPairPoint`](../../ComparisonOperator/ThreeExchanges.lean/02-signPoint-and-1-more.md#frag-55f1c652), [`ten_thousand_le_m`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-b29474d1), [`RankOneIndex`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-8dab1ef6), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

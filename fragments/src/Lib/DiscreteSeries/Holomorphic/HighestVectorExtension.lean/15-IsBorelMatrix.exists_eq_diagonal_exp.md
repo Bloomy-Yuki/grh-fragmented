@@ -44,6 +44,7 @@ content_hash: 90c105fd0942
 - [`IsBorelMatrix.diag_ne_zero`, `IsBorelMatrix.inv`](../../../General/LinearAlgebra/MinorProducts.lean/10-weightMinors_one-and-6-more.md#frag-75db2c06) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
 
 **Used by:**
+- [`IsBorelMatrix.unitary_eq_of_mul_eq`](../../FlenstedJensen/FlagDensities.lean/03-IsBorelMatrix.unitary_eq_of_mul_eq.md#frag-d832fb91) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
 - [`HCParam.IsKHighest.coef_mul_triangular`](17-HCParam.IsKHighest.coef_mul_triangular.md#frag-d95470ee)
 <!-- /frag:links -->
 

@@ -39,6 +39,8 @@ content_hash: 035aa1f6e93b
 **Depends on:**
 - [`IsRelAffine`](../../Etale/FilteredLimits.lean/19-IsRelAffine.md#frag-255da5da) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`placesFiniteOn`](19-placesFiniteOn.md#frag-2e4e7c49)
+- [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04)
+- [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`isRelAffine_ι_of_forall_map_mem_iff`](../../Etale/FilteredLimits.lean/21-isRelAffine_-_of_forall_map_mem_iff.md#frag-f57608c9) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`denominator`](08-denominator-and-1-more.md#frag-a7bc9f5c)
@@ -64,7 +66,7 @@ maximal ideal `q` of `P`, are finite on `B` and whose structure map kills `J`
 affine. -/
 lemma isRelAffine_placesFiniteOn : IsRelAffine (placesFiniteOn z J B).ι := by
 ```
-<sub>`frag:e3dc30fd` · L374–378 · uses [`IsRelAffine`](../../Etale/FilteredLimits.lean/19-IsRelAffine.md#frag-255da5da), [`placesFiniteOn`](19-placesFiniteOn.md#frag-2e4e7c49)</sub>
+<sub>`frag:e3dc30fd` · L374–378 · uses [`IsRelAffine`](../../Etale/FilteredLimits.lean/19-IsRelAffine.md#frag-255da5da), [`placesFiniteOn`](19-placesFiniteOn.md#frag-2e4e7c49), [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ TODO(agent): one line saying what this block is.
   · exact q.algebraMap_residueField_surjective.forall.trans
       (forall₂_congr fun _ _ ↦ mem_finiteValueSubring_iff _)
 ```
-<sub>`frag:60c0cebe` · L380–392 · uses [`isRelAffine_ι_of_forall_map_mem_iff`](../../Etale/FilteredLimits.lean/21-isRelAffine_-_of_forall_map_mem_iff.md#frag-f57608c9), [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`denominator`](08-denominator-and-1-more.md#frag-a7bc9f5c), [`mem_finiteValueSubring_iff`](22-mem_finiteValueSubring_iff.md#frag-0169cec7)</sub>
+<sub>`frag:60c0cebe` · L380–392 · uses [`isRelAffine_ι_of_forall_map_mem_iff`](../../Etale/FilteredLimits.lean/21-isRelAffine_-_of_forall_map_mem_iff.md#frag-f57608c9), [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04), [`denominator`](08-denominator-and-1-more.md#frag-a7bc9f5c), [`mem_finiteValueSubring_iff`](22-mem_finiteValueSubring_iff.md#frag-0169cec7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

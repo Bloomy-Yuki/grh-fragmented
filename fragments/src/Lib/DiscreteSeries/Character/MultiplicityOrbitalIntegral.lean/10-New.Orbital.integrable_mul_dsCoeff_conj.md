@@ -37,10 +37,12 @@ content_hash: 02713cc0b889
 
 **Depends on:**
 - [`HasLargeGap`, `dsCoeff`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`maxCompactU`, `gapThreshold`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`integral_decay_le`](../../Haar/TotalMass.lean/20-integral_decay_le.md#frag-e807d2fe) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
 - [`oppositePairs`](../WeylCharacterFormula.lean/04-oppositePairs.md#frag-9105f3ff) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`exists_conj_diagTorusK`](../WeylCharacterFormula.lean/40-exists_conj_diagTorusK.md#frag-dd2a6fce) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
@@ -79,7 +81,7 @@ lemma New.Orbital.integrable_mul_dsCoeff_conj [Nonempty n] (hg : l.HasLargeGap (
     (hψ : ∀ (g : USign ε) (k : maxCompactU ε), ψ g k = l.dsCoeff (g⁻¹ * k * g :)) :
     Integrable fun g : USign ε ↦ d * ψ g := by
 ```
-<sub>`frag:8a0b8849` · L389–402 · uses [`HasLargeGap`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758), [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e)</sub>
+<sub>`frag:8a0b8849` · L389–402 · uses [`HasLargeGap`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758), [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +133,7 @@ TODO(agent): one line saying what this block is.
       grw [minor, DiscreteSeries.norm_dsCoeff_le_pow hg gap]
     _ = _ := by simp [norm_u, div_pow, field, mul_pow, ← pow_mul, mul_comm]
 ```
-<sub>`frag:339b9584` · L404–435 · uses [`integral_decay_le`](../../Haar/TotalMass.lean/20-integral_decay_le.md#frag-e807d2fe), [`oppositePairs`](../WeylCharacterFormula.lean/04-oppositePairs.md#frag-9105f3ff), [`exists_conj_diagTorusK`](../WeylCharacterFormula.lean/40-exists_conj_diagTorusK.md#frag-dd2a6fce), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`diagTorus`](../../FlenstedJensen/Defs.lean/19-diagTorus.md#frag-ffc9e409), [`gapThreshold`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-5c71ec21), [`New.Orbital.sq_norm_mul_norm_prod_sub_le`](09-New.Orbital.sq_norm_mul_norm_prod_sub_le.md#frag-7e50fd0e), [`maxCompactU.coe_inv`](../../Holomorphic/MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-b5724f1d) +3 more</sub>
+<sub>`frag:339b9584` · L404–435 · uses [`integral_decay_le`](../../Haar/TotalMass.lean/20-integral_decay_le.md#frag-e807d2fe), [`oppositePairs`](../WeylCharacterFormula.lean/04-oppositePairs.md#frag-9105f3ff), [`exists_conj_diagTorusK`](../WeylCharacterFormula.lean/40-exists_conj_diagTorusK.md#frag-dd2a6fce), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`diagTorus`](../../FlenstedJensen/Defs.lean/19-diagTorus.md#frag-ffc9e409), [`gapThreshold`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-5c71ec21), [`New.Orbital.sq_norm_mul_norm_prod_sub_le`](09-New.Orbital.sq_norm_mul_norm_prod_sub_le.md#frag-7e50fd0e), [`maxCompactU.coe_inv`](../../Holomorphic/MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-b5724f1d) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

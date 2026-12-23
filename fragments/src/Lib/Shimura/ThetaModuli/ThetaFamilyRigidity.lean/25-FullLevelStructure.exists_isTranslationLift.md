@@ -38,6 +38,9 @@ content_hash: f882559f1435
 
 **Depends on:**
 - [`FullLevelStructure`](19-FullLevelStructure.md#frag-07368d3f)
+- [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff)
+- [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`lineBundle`](06-lineBundle.md#frag-37052a5c)
@@ -45,6 +48,7 @@ content_hash: f882559f1435
 - [`exists_isTranslationLift_iff`](../../ThetaGroup.lean/19-exists_isTranslationLift_iff.md#frag-2d6faf32) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`hasClassLaws`](10-hasClassLaws.md#frag-23330e13)
 - [`pairing`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
+- [`H0`](../../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
 - [`FullLevelStructure.exists_pullback`](26-FullLevelStructure.exists_pullback.md#frag-92c3fcda)
@@ -72,7 +76,7 @@ lemma FullLevelStructure.exists_isTranslationLift (e : y.FullLevelStructure) {m 
     ← comp_nsmul,
     ← map_nsmul, hl, pairing.eq_1]
 ```
-<sub>`frag:67ebecbd` · L454–464 · uses [`FullLevelStructure`](19-FullLevelStructure.md#frag-07368d3f), [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`lineBundle`](06-lineBundle.md#frag-37052a5c), [`IsTranslationLift`](../../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-3a766c7c), [`exists_isTranslationLift_iff`](../../ThetaGroup.lean/19-exists_isTranslationLift_iff.md#frag-2d6faf32), [`hasClassLaws`](10-hasClassLaws.md#frag-23330e13), [`pairing`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc)</sub>
+<sub>`frag:67ebecbd` · L454–464 · uses [`FullLevelStructure`](19-FullLevelStructure.md#frag-07368d3f), [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`lineBundle`](06-lineBundle.md#frag-37052a5c), [`IsTranslationLift`](../../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-3a766c7c) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

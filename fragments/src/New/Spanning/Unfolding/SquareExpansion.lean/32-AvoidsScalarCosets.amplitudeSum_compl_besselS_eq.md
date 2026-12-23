@@ -39,6 +39,8 @@ content_hash: 6685023fc18f
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76) · `src/New/Spanning/Bessel/Basic.lean`
 - [`ResidueGL`, `Classes`, `ratMiddle`, `G`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`AvoidsScalarCosets`](24-AvoidsScalarCosets.md#frag-e75859df)
@@ -55,6 +57,8 @@ content_hash: 6685023fc18f
 - [`AvoidsScalarCosets.not_normOnePairOccursFrom_zero`](25-AvoidsScalarCosets.not_normOnePairOccursFrom_zero.md#frag-8470c7b3)
 - [`CharsAgree.normOnePairOccursFrom_zero`](../TermStructure.lean/58-CharsAgree.normOnePairOccursFrom_zero.md#frag-3aa1ae36) · `src/New/Spanning/Unfolding/TermStructure.lean`
 - [`amplitudeSum_eq_inter_compl_add_inter`](../../RemainingTerms/Size.lean/04-amplitudeSum_eq_inter_compl_add_inter.md#frag-2331cfe7) · `src/New/Spanning/RemainingTerms/Size.lean`
+- [`Shape.Form.besselS`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/43-Shape.Form.besselH-and-1-more.md#frag-6c3f0a52) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
+- [`_root_.New.NormOnePairOccursFrom.notMem_remainingTerms`](../TermStructure.lean/57-_root_.New.NormOnePairOccursFrom.notMem_remainingTerms.md#frag-5f759f59) · `src/New/Spanning/Unfolding/TermStructure.lean`
 
 **Used by:**
 - [`sqrt_secondMoment_compl_besselS_le`](33-sqrt_secondMoment_compl_besselS_le.md#frag-46e5c1db)
@@ -82,7 +86,7 @@ lemma AvoidsScalarCosets.amplitudeSum_compl_besselS_eq [HasPrimitiveRoot5040 E] 
     S.amplitudeSum side (S.ratMiddle E).besselSᶜ c s c' =
       S.amplitudeSum side S.remainingTerms c s c' := by
 ```
-<sub>`frag:aa4a502d` · L562–573 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`AvoidsScalarCosets`](24-AvoidsScalarCosets.md#frag-e75859df), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96) +1 more</sub>
+<sub>`frag:aa4a502d` · L562–573 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`AvoidsScalarCosets`](24-AvoidsScalarCosets.md#frag-e75859df), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +130,7 @@ TODO(agent): one line saying what this block is.
     amplitudeSum_eq_inter_compl_add_inter (offBessel ∩ S.remainingTermsᶜ) agreeing]
   simp [h_disagree, h_agree]
 ```
-<sub>`frag:8d5e49a4` · L575–598 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`remainingTerms`](../TermStructure.lean/55-remainingTerms.md#frag-ae04468b), [`normOnePairOccursFrom_zero_of_mem_besselS`](26-normOnePairOccursFrom_zero_of_mem_besselS.md#frag-4079acdc), [`IsStable`](../Setup.lean/33-ideleM-and-4-more.md#frag-8a125326), [`isStable_compl_besselS`](21-isStable_compl_besselS.md#frag-7e8d1503), [`isStable_remainingTerms`](../TermStructure.lean/56-mem_remainingTerms_iff-and-2-more.md#frag-da45cbe6) +7 more</sub>
+<sub>`frag:8d5e49a4` · L575–598 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`remainingTerms`](../TermStructure.lean/55-remainingTerms.md#frag-ae04468b), [`normOnePairOccursFrom_zero_of_mem_besselS`](26-normOnePairOccursFrom_zero_of_mem_besselS.md#frag-4079acdc), [`IsStable`](../Setup.lean/33-ideleM-and-4-more.md#frag-8a125326) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

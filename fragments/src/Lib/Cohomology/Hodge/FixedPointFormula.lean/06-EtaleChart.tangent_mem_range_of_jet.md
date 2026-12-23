@@ -158,7 +158,7 @@ TODO(agent): one line saying what this block is.
   · obtain rfl : α = g φ := A.injective _ (hα.trans (h_jet_eq φ))
     exact hL_coord φ
 ```
-<sub>`frag:d48e6b75` · L223–283 · uses [`IsSquareZero`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-77c70d27), [`restrictAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc), [`SqZeroExt.fst`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-07f7c8cb), [`fst_surjective_and_kerIdeal_sq_eq_bot`](../../Etale/Basic.lean/44-fst_surjective_and_kerIdeal_sq_eq_bot.md#frag-94097f2c), [`EtaleChart.lift_unique`](../../../General/Geometry/EtaleCharts.lean/34-EtaleChart.lift_unique.md#frag-a3351909), [`jetTangent`](05-jetTangent.md#frag-1d98db34)</sub>
+<sub>`frag:d48e6b75` · L223–283 · uses [`IsSquareZero`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-77c70d27), [`restrictAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc), [`SqZeroExt.fst`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-07f7c8cb), [`fst_surjective_and_kerIdeal_sq_eq_bot`](../../Etale/Basic.lean/44-fst_surjective_and_kerIdeal_sq_eq_bot.md#frag-94097f2c), [`EtaleChart.lift_unique`](../../../General/Geometry/EtaleCharts.lean/34-EtaleChart.lift_unique.md#frag-a3351909), [`jetTangent`](05-jetTangent.md#frag-1d98db34), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

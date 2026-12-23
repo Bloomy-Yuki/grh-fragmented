@@ -37,13 +37,16 @@ content_hash: 6da85dd30183
 **Source:** [`src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean` L730–738](../../../../../../src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean#L730-L738) · **File overview:** [PAdicGauge.lean](README.md)
 
 **Depends on:**
+- [`LevelForm`, `placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467)
+- [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1)
+- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`normSqAt`](37-normSqAt.md#frag-76109ed1)
 - [`LevelForm.inner_eq_stdClassSum`](32-LevelForm.inner_eq_stdClassSum.md#frag-1e08835b)
 - [`norm_map_stdClassSum_gramForm_le`](19-norm_map_stdClassSum_gramForm_le.md#frag-3aa1955d)
 - [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
-- [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51)
 
 **Used by:**
+- [`New.Data.CriticalPair.norm_map_integralAlgebraicPart_le`](../../../../New/OneLift/HeckeValues/AlgebraicPartSize.lean/05-New.Data.CriticalPair.norm_map_integralAlgebraicPart_le.md#frag-6f7e660c) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 - [`normSqAt_comparisonOp_le`](../../../../New/OneLift/LiftVolumeHeight.lean/19-normSqAt_comparisonOp_le.md#frag-38a272d8) · `src/New/OneLift/LiftVolumeHeight.lean`
 <!-- /frag:links -->
 
@@ -66,7 +69,7 @@ lemma norm_map_inner_le :
   rw [inner_eq_stdClassSum, mul_comm]
   exact norm_map_stdClassSum_gramForm_le (levelOf S.placeAt H) σ φ' φ
 ```
-<sub>`frag:5b7d3603` · L730–738 · uses [`normSqAt`](37-normSqAt.md#frag-76109ed1), [`LevelForm.inner_eq_stdClassSum`](32-LevelForm.inner_eq_stdClassSum.md#frag-1e08835b), [`norm_map_stdClassSum_gramForm_le`](19-norm_map_stdClassSum_gramForm_le.md#frag-3aa1955d), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51)</sub>
+<sub>`frag:5b7d3603` · L730–738 · uses [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`normSqAt`](37-normSqAt.md#frag-76109ed1), [`LevelForm.inner_eq_stdClassSum`](32-LevelForm.inner_eq_stdClassSum.md#frag-1e08835b), [`norm_map_stdClassSum_gramForm_le`](19-norm_map_stdClassSum_gramForm_le.md#frag-3aa1955d), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

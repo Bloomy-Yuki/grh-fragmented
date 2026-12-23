@@ -44,6 +44,8 @@ content_hash: 131846064bb0
 - [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`realIdele`](02-realIdele.md#frag-6910d636)
 - [`lineTermReal`](../../../Weil/MixedModel/Slices.lean/10-lineTermReal.md#frag-25f5f9b8) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`realPairWeil`](../../../Weil/DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`targetWeight`](../../../Weil/MixedModel/Slices.lean/09-targetWeight.md#frag-41edd5d6) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -96,7 +98,7 @@ def coneIntegrand (β : Bool) (z : ℝ) (v : PairFock E s' t')
       (ideleAbs (realIdele p.2) ^ z : ℝ)) •
     lineTermReal A X β p.2 (realPairWeil (targetWeight n' μ) 0 (1, (p.1 : G E t').1) v)
 ```
-<sub>`frag:0faa9994` · L59–69 · uses [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`fockSpace`](../../../Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realSigns`](../../../Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`realIdele`](02-realIdele.md#frag-6910d636), [`lineTermReal`](../../../Weil/MixedModel/Slices.lean/10-lineTermReal.md#frag-25f5f9b8) +3 more</sub>
+<sub>`frag:0faa9994` · L59–69 · uses [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`fockSpace`](../../../Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realSigns`](../../../Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`realIdele`](02-realIdele.md#frag-6910d636), [`lineTermReal`](../../../Weil/MixedModel/Slices.lean/10-lineTermReal.md#frag-25f5f9b8) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +123,7 @@ maximal compact subgroup of `U(V')` and `a` over the archimedean ideles `(E ⊗ 
 def cone (z : ℝ) (v : PairFock E s' t') : PairFock E s t :=
   ∫ p : maxCompact E t' × (InfinitePlace E → ℂ)ˣ, coneIntegrand A X μ true z v p ∂haar.prod haar
 ```
-<sub>`frag:f80e4f30` · L72–76 · uses [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`coneIntegrand`](#frag-0faa9994)</sub>
+<sub>`frag:f80e4f30` · L72–76 · uses [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`coneIntegrand`](#frag-0faa9994), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -144,7 +146,7 @@ TODO(agent): one line saying what this block is.
 def dualCone (z : ℝ) (v : PairFock E s' t') : PairFock E s t :=
   ∫ p : maxCompact E t' × (InfinitePlace E → ℂ)ˣ, coneIntegrand A X μ false z v p ∂haar.prod haar
 ```
-<sub>`frag:6650f83b` · L79–81 · uses [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`coneIntegrand`](#frag-0faa9994)</sub>
+<sub>`frag:6650f83b` · L79–81 · uses [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`coneIntegrand`](#frag-0faa9994), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

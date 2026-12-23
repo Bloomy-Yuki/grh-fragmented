@@ -36,6 +36,9 @@ content_hash: 5b5a63a382a1
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean` L302–317](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean#L302-L317) · **File overview:** [FloorMeasures.lean](README.md)
 
 **Depends on:**
+- [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`exists_floorGroup_mul_unipotentBelow`](12-exists_floorGroup_mul_unipotentBelow.md#frag-578371dd)
 - [`unipotentBelow_le_besselU`, `_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](../FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-fab46bbe) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`conj_mem_unipotentBelow`](../FloorGroups.lean/23-conj_mem_unipotentBelow.md#frag-724dd6a5) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -67,7 +70,7 @@ in `besselH`, the isometries fixing every basis vector of floor at most ϱ (the 
 `z`). -/
 lemma _root_.New.mem_besselS : s ∈ besselS ↔ ∃ u ∈ besselU, ∃ h ∈ besselH, s = u * h := by
 ```
-<sub>`frag:26efae7c` · L302–308</sub>
+<sub>`frag:26efae7c` · L302–308 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

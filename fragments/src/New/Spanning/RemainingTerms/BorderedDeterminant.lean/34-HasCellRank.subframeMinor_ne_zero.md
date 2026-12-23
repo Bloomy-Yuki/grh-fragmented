@@ -38,6 +38,7 @@ content_hash: 60862e0bd2d9
 
 **Depends on:**
 - [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
@@ -65,7 +66,7 @@ theorem HasCellRank.subframeMinor_ne_zero {S : Filling E 𝔰} {j : Fin (𝔰.ϱ
   intro h_zero
   simpa [h_zero, S.N_prime.ne_zero, hγ.minorNorm_pos.ne'] using hγ.abs_norm_subframeMinor
 ```
-<sub>`frag:ff129c13` · L795–801 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`subframeMinor`](21-frameMiddle-and-9-more.md#frag-573827ff), [`HasCellRank.minorNorm_pos`](24-HasCellRank.minorNorm_pos.md#frag-1f594285), [`HasCellRank.abs_norm_subframeMinor`](33-HasCellRank.abs_norm_subframeMinor.md#frag-78f448ca)</sub>
+<sub>`frag:ff129c13` · L795–801 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`subframeMinor`](21-frameMiddle-and-9-more.md#frag-573827ff), [`HasCellRank.minorNorm_pos`](24-HasCellRank.minorNorm_pos.md#frag-1f594285), [`HasCellRank.abs_norm_subframeMinor`](33-HasCellRank.abs_norm_subframeMinor.md#frag-78f448ca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ $$r+6\le t.$$
 **Source:** [`src/New/Reduction/Data/Magnitudes.lean` L685–692](../../../../../../src/New/Reduction/Data/Magnitudes.lean#L685-L692) · **File overview:** [Magnitudes.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`t`](../AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
@@ -66,7 +68,7 @@ lemma r_add_six_le_t : D.r + 6 ≤ D.t := by
   rw [t]
   omega
 ```
-<sub>`frag:10eab6fc` · L685–692 · uses [`t`](../AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc)</sub>
+<sub>`frag:10eab6fc` · L685–692 · uses [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`t`](../AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

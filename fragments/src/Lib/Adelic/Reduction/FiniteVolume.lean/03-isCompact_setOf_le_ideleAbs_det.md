@@ -44,6 +44,7 @@ content_hash: cfba8c67cfc0
 - [`isCompact_closedBall_prod_integral`](../MinkowskiTheorems.lean/09-isCompact_closedBall_prod_integral.md#frag-27e633ec) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
 - [`finite_setOf_toAdele_mem`](../../Adeles/AdditiveCharacter.lean/25-finite_setOf_toAdele_mem-and-2-more.md#frag-7626c85c) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`exists_mul_twoAtInfinity_pow_mul_eq_toAdele`](02-exists_mul_twoAtInfinity_pow_mul_eq_toAdele.md#frag-9918a49f)
+- [`IsCompact.image_of_continuous`](../../../General/Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-243c521d) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
 - [`exists_isCompact_profileBases`](05-exists_isCompact_profileBases.md#frag-442ec6d3)
@@ -118,7 +119,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨(A, b * toAdele ξ⁻¹), ⟨hA, mul_mem_mul hb (mem_image_of_mem _ hξ_mem)⟩,
     Prod.ext rfl (congrArg MulOpposite.op h_inv.symm)⟩
 ```
-<sub>`frag:26e6d5c7` · L93–123 · uses [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`twoAtInfinity`](../MinkowskiTheorems.lean/06-twoAtInfinity.md#frag-b3d301d0), [`Ô`](../../Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`isCompact_closedBall_prod_integral`](../MinkowskiTheorems.lean/09-isCompact_closedBall_prod_integral.md#frag-27e633ec), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`finite_setOf_toAdele_mem`](../../Adeles/AdditiveCharacter.lean/25-finite_setOf_toAdele_mem-and-2-more.md#frag-7626c85c), [`ideleAbs`](../../Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40) +1 more</sub>
+<sub>`frag:26e6d5c7` · L93–123 · uses [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`twoAtInfinity`](../MinkowskiTheorems.lean/06-twoAtInfinity.md#frag-b3d301d0), [`Ô`](../../Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`isCompact_closedBall_prod_integral`](../MinkowskiTheorems.lean/09-isCompact_closedBall_prod_integral.md#frag-27e633ec), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`finite_setOf_toAdele_mem`](../../Adeles/AdditiveCharacter.lean/25-finite_setOf_toAdele_mem-and-2-more.md#frag-7626c85c), [`ideleAbs`](../../Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: 662b642102a3
 
 **Depends on:**
 - [`galMonoid`, `zTau`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Ainf`, `theta`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`IsDepthStep`](07-IsDepthStep.md#frag-bf2591b0)
 - [`epsTilt`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -82,7 +84,7 @@ index e of the chart is 1, and v_p(e) + 1 otherwise. -/
 lemma exists_isDepthStep (a : ℕ) {n : ℤ} (hn : n ≠ 0) :
     ∃ (g : k.galMonoid) (ω : Ainfˣ) (υ X : Ainf), IsDepthStep a n g ω υ X := by
 ```
-<sub>`frag:d71011cc` · L192–199 · uses [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`IsDepthStep`](07-IsDepthStep.md#frag-bf2591b0)</sub>
+<sub>`frag:d71011cc` · L192–199 · uses [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`IsDepthStep`](07-IsDepthStep.md#frag-bf2591b0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -147,7 +149,7 @@ TODO(agent): one line saying what this block is.
   · simp [frobE_dvd_iff, hυ, mul_comm]
   · simp [ω', ← hX, smul_sub, ← map_zpow]
 ```
-<sub>`frag:d9c8b1ee` · L201–245 · uses [`epsTilt`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401), [`zTau`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-466f4ff3), [`zTau_dvd_sub_one_of_mul_eq_smul_E`](03-associated_pow_natAbs_sub_one-and-1-more.md#frag-8fe24a78), [`associated_pow_natAbs_sub_one`](03-associated_pow_natAbs_sub_one-and-1-more.md#frag-d1746ba1), [`FrobGroup.φ`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`zTau_dvd_phi_pow_smul`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/10-smul_phi_pow_comm-and-3-more.md#frag-8ef44e6c), [`FrobGroup`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) +20 more</sub>
+<sub>`frag:d9c8b1ee` · L201–245 · uses [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`epsTilt`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401), [`zTau`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-466f4ff3), [`zTau_dvd_sub_one_of_mul_eq_smul_E`](03-associated_pow_natAbs_sub_one-and-1-more.md#frag-8fe24a78), [`associated_pow_natAbs_sub_one`](03-associated_pow_natAbs_sub_one-and-1-more.md#frag-d1746ba1), [`FrobGroup.φ`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`zTau_dvd_phi_pow_smul`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/10-smul_phi_pow_comm-and-3-more.md#frag-8ef44e6c) +22 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

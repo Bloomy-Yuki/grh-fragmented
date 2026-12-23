@@ -38,14 +38,23 @@ content_hash: f97826c5f71a
 
 **Depends on:**
 - [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Classes`, `BesselCoord`, `GFin`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`cutBessel`](16-cutBessel.md#frag-0d25475c)
+- [`Fits`](02-Fits.md#frag-0d753256)
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratEquiv`](05-ratEquiv-and-1-more.md#frag-632e195a)
+- [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`classRep`, `inclHFin`, `ratToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-44a42a53) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`finiteEquiv`](10-finiteEquiv.md#frag-16ea3d9f)
 - [`principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`besselFn`](../Setup.lean/17-besselFn-and-3-more.md#frag-74a11c68) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`realHomeomorph`](08-realHomeomorph.md#frag-a5fa7383)
-- [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`cutBessel_ratEquiv_mul`](17-cutBessel_ratEquiv_mul.md#frag-e828b8c5)
 - [`besselFn_mul_of_mem_classUnipotent`](../AmplitudeSums.lean/07-besselFn_mul_of_mem_classUnipotent.md#frag-17c6d3ac) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
 - [`tsum_toReal_smul_of_tsum_eq_one`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/16-tsum_toReal_smul_of_tsum_eq_one.md#frag-952761b1) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
@@ -77,7 +86,7 @@ theorem tsum_cutBessel_classUnipotent :
         S.besselFn .full (X.realHomeomorph g.1) a.2
       else 0 := by
 ```
-<sub>`frag:85fdfe1a` · L348–359 · uses [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`cutBessel`](16-cutBessel.md#frag-0d25475c), [`ratEquiv`](05-ratEquiv-and-1-more.md#frag-632e195a), [`classRep`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-44a42a53), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`finiteEquiv`](10-finiteEquiv.md#frag-16ea3d9f), [`principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b), [`besselFn`](../Setup.lean/17-besselFn-and-3-more.md#frag-74a11c68) +1 more</sub>
+<sub>`frag:85fdfe1a` · L348–359 · uses [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`cutBessel`](16-cutBessel.md#frag-0d25475c), [`Fits`](02-Fits.md#frag-0d753256), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +119,7 @@ TODO(agent): one line saying what this block is.
   · exact tsum_toReal_smul_of_tsum_eq_one (S.tsum_classCutoff_eq_one a.1 (X.realHomeomorph g.1)) _
   · exact tsum_zero
 ```
-<sub>`frag:eab44c9d` · L361–373 · uses [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`finiteEquiv`](10-finiteEquiv.md#frag-16ea3d9f), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`classRep`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-44a42a53), [`ratToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732), [`principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b), [`cutBessel_ratEquiv_mul`](17-cutBessel_ratEquiv_mul.md#frag-e828b8c5) +4 more</sub>
+<sub>`frag:eab44c9d` · L361–373 · uses [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`finiteEquiv`](10-finiteEquiv.md#frag-16ea3d9f), [`Fits`](02-Fits.md#frag-0d753256), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

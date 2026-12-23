@@ -42,6 +42,8 @@ content_hash: 72049a003d2d
 - [`IsCrystalline`, `IsAdmissible`, `fixedPeriods`, `tensorAction`](04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-286170b5)
 - [`IsPotentiallyCrystalline`](10-Dpcris-and-3-more.md#frag-7b703fd0)
 - [`isAdmissible_of_one_tmul_mem_span`](30-isAdmissible_of_one_tmul_mem_span.md#frag-9fedc526)
+- [`IsAdmissible.tate_twist`](36-IsAdmissible.tate_twist.md#frag-e065f9a7)
+- [`OverGp`](02-OverGp.md#frag-ff0646e8)
 - [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 
 **Used by:**
@@ -100,7 +102,7 @@ lemma isAdmissible_of_cyclotomicGp_zpow (c : ℤ)
     isAdmissible_of_one_tmul_mem_span fun x ↦ subset_span (by simp [fixedPeriods, tensorAction])
   exact h_trivial.tate_twist c (by simpa using h_act)
 ```
-<sub>`frag:d9cb0395` · L666–673 · uses [`IsAdmissible`](04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-8a04798e), [`isAdmissible_of_one_tmul_mem_span`](30-isAdmissible_of_one_tmul_mem_span.md#frag-9fedc526), [`fixedPeriods`](04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-2faa8575), [`tensorAction`](04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-d801845b)</sub>
+<sub>`frag:d9cb0395` · L666–673 · uses [`IsAdmissible`](04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-8a04798e), [`isAdmissible_of_one_tmul_mem_span`](30-isAdmissible_of_one_tmul_mem_span.md#frag-9fedc526), [`fixedPeriods`](04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-2faa8575), [`tensorAction`](04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-d801845b), [`IsAdmissible.tate_twist`](36-IsAdmissible.tate_twist.md#frag-e065f9a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -130,7 +132,7 @@ lemma isAdmissible_comp_iff (h_open : Fact (IsOpen ((𝒥.toGp.comp φ).range : 
     {F : Filter Γ'} :
     IsAdmissible (𝒥 := ⟨toGp.comp φ, h_open⟩) (ρ.comp φ) F ↔ IsAdmissible ρ (F.map φ) := Iff.rfl
 ```
-<sub>`frag:e6379872` · L676–685 · uses [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`IsAdmissible`](04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-8a04798e)</sub>
+<sub>`frag:e6379872` · L676–685 · uses [`OverGp`](02-OverGp.md#frag-ff0646e8), [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`IsAdmissible`](04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-8a04798e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

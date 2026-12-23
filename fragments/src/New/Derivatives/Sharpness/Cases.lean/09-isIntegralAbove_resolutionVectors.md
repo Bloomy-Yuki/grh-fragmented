@@ -38,6 +38,7 @@ content_hash: faaec8261a76
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`E`, `q₁`, `Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`IsTightFrame`, `finiteImage`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
 - [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -82,7 +83,7 @@ lemma isIntegralAbove_resolutionVectors (D : Data P) {w : J → D.E} {c : J → 
     (hw : IsTightFrame w c D.M) (h_nonsplit : chiK P.d p ≠ 1) (i : J) (x : Unit) :
     IsIntegralAbove p (D.resolutionVectors w i x) := by
 ```
-<sub>`frag:4de1a4a0` · L180–189 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`IsIntegralAbove`](../../FormalGroup/Resolution.lean/04-IsIntegralAbove.md#frag-90e3c004), [`resolutionVectors`](04-Parameters.resolutionForms-and-2-more.md#frag-ac1d76e2)</sub>
+<sub>`frag:4de1a4a0` · L180–189 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`IsIntegralAbove`](../../FormalGroup/Resolution.lean/04-IsIntegralAbove.md#frag-90e3c004), [`resolutionVectors`](04-Parameters.resolutionForms-and-2-more.md#frag-ac1d76e2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +120,7 @@ TODO(agent): one line saying what this block is.
   rw [h_eq]
   exact h_int.mul (RingOfIntegers.isIntegral_coe (star D.piMBar)).algebraMap
 ```
-<sub>`frag:4e2002ec` · L191–207 · uses [`isIntegralAbove_of_isIntegral_mul`](02-isIntegralAbove_of_isIntegral_mul.md#frag-5fb74ee3), [`not_dvd_q₁_mul_M`](08-not_dvd_q1_mul_M.md#frag-91c7d385), [`q₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97), [`algebraMap_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/50-algebraMap_mem_O-and-2-more.md#frag-0246a550), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`α`](../../Field/WeilData.lean/13-fragment.md#frag-ada03329), [`finiteImage`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0) +12 more</sub>
+<sub>`frag:4e2002ec` · L191–207 · uses [`isIntegralAbove_of_isIntegral_mul`](02-isIntegralAbove_of_isIntegral_mul.md#frag-5fb74ee3), [`not_dvd_q₁_mul_M`](08-not_dvd_q1_mul_M.md#frag-91c7d385), [`q₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97), [`algebraMap_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/50-algebraMap_mem_O-and-2-more.md#frag-0246a550), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`α`](../../Field/WeilData.lean/13-fragment.md#frag-ada03329), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

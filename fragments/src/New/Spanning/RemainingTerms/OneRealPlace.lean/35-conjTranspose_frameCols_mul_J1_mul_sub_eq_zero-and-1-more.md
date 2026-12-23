@@ -39,8 +39,10 @@ content_hash: f6c08955d8e9
 
 **Depends on:**
 - [`RealPlace.IsTriangularBasis`](26-RealPlace.IsTriangularBasis.md#frag-5e012748)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G₁`, `FrameMatrix`, `J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
-- [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`RealPlace.imageBasis`, `RealPlace.differenceX₀`](34-RealPlace.imageBasis-and-1-more.md#frag-70219aeb)
 - [`RealPlace.frameCols_mul_mul_subframeCols`](25-RealPlace.inclMatrix_mul_dualProducts-and-1-more.md#frag-45b82616)
 - [`RealPlace.dualProducts`](24-RealPlace.dualProducts.md#frag-33c8e085)
@@ -72,7 +74,7 @@ lemma conjTranspose_frameCols_mul_J₁_mul_sub_eq_zero (h : IsTriangularBasis hi
   rw [Matrix.mul_sub, h.products_eq, imageBasis, ← Matrix.mul_assoc, ← Matrix.mul_assoc,
     frameCols_mul_mul_subframeCols hi hZ, dualProducts, sub_self]
 ```
-<sub>`frag:da405d15` · L681–691 · uses [`RealPlace.IsTriangularBasis`](26-RealPlace.IsTriangularBasis.md#frag-5e012748), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`RealPlace.imageBasis`](34-RealPlace.imageBasis-and-1-more.md#frag-70219aeb), [`RealPlace.frameCols_mul_mul_subframeCols`](25-RealPlace.inclMatrix_mul_dualProducts-and-1-more.md#frag-45b82616), [`RealPlace.dualProducts`](24-RealPlace.dualProducts.md#frag-33c8e085)</sub>
+<sub>`frag:da405d15` · L681–691 · uses [`RealPlace.IsTriangularBasis`](26-RealPlace.IsTriangularBasis.md#frag-5e012748), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`RealPlace.imageBasis`](34-RealPlace.imageBasis-and-1-more.md#frag-70219aeb) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ lemma gram_differenceX₀ (h : IsTriangularBasis hi y Z ω L) (hZ : realFrameGra
       (imageBasis hi γ Z L - ω)ᴴ * 𝔰.J₁ * (imageBasis hi γ Z L - ω) :=
   gram_definiteCols_mul_eq (h.conjTranspose_frameCols_mul_J₁_mul_sub_eq_zero hZ)
 ```
-<sub>`frag:3eed81c2` · L694–700 · uses [`RealPlace.IsTriangularBasis`](26-RealPlace.IsTriangularBasis.md#frag-5e012748), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`RealPlace.differenceX₀`](34-RealPlace.imageBasis-and-1-more.md#frag-d51c2e8a), [`RealPlace.imageBasis`](34-RealPlace.imageBasis-and-1-more.md#frag-70219aeb), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`RealPlace.gram_definiteCols_mul_eq`](10-RealPlace.gram_definiteCols_mul_eq.md#frag-af6b6f6f), [`conjTranspose_frameCols_mul_J₁_mul_sub_eq_zero`](#frag-da405d15)</sub>
+<sub>`frag:3eed81c2` · L694–700 · uses [`RealPlace.IsTriangularBasis`](26-RealPlace.IsTriangularBasis.md#frag-5e012748), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`RealPlace.differenceX₀`](34-RealPlace.imageBasis-and-1-more.md#frag-d51c2e8a), [`RealPlace.imageBasis`](34-RealPlace.imageBasis-and-1-more.md#frag-70219aeb) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

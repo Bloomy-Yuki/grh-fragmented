@@ -38,14 +38,28 @@ content_hash: 7c86a0da318d
 **Depends on:**
 - [`Rep`](03-Rep.md#frag-1119c5ba)
 - [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)
+- [`IsVacuum`](04-IsVacuum.md#frag-81357a6a)
+- [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
 - [`kernelIntegral`](20-kernelIntegral.md#frag-02823fd7)
 
 **Used by:**
+- [`integrated`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Rep.integrated_apply`, `Rep.map_integrated_eq_integral`](31-Rep.integrated_apply-and-1-more.md#frag-251b1cc0)
 - [`Rep.integrated_heisenbergOp`](32-Rep.integrated_heisenbergOp.md#frag-5fa7bbb8)
 - [`Rep.map_integrated`, `integrated_apply_eq_integral`](33-Rep.map_integrated-and-4-more.md#frag-1ca3d092)
+- [`weilOp`](../WeilOperators.lean/02-weilOp.md#frag-fe7061a9) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`integrated_moveBy_integrated`](../WeilOperators.lean/03-integrated_moveBy_integrated.md#frag-32b458fe) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`map_integrated_moveBy`](../WeilOperators.lean/04-map_integrated_moveBy-and-1-more.md#frag-e55e0fe8) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`integrated_moveBy_vacElem_eq_smul`](../WeilOperators.lean/05-integrated_moveBy_vacElem_eq_smul.md#frag-1f393aa1) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`weilOp_inv_mul_weilOp_mul_weilOp`](../WeilOperators.lean/06-weilOp_inv_mul_weilOp_mul_weilOp.md#frag-622e0045) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`norm_integrated_flip_le`](../WeilOperators.lean/07-norm_integrated_flip_le.md#frag-8a287026) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`conj_delta_mul_weilRep_vacElem`](../WeilOperators.lean/16-conj_delta_mul_weilRep_vacElem.md#frag-d369d9a8) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`norm_weilRep_le`](../WeilOperators.lean/17-norm_weilRep_le.md#frag-3f8703ce) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`continuous_weilRep`](../WeilOperators.lean/18-continuous_weilRep.md#frag-2fca1927) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`OrthogonalSum.tmul`](../WeilOperators.lean/22-Rep.left-and-2-more.md#frag-e3e39053) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`OrthogonalSum.tmul_apply`](../WeilOperators.lean/25-OrthogonalSum.tmul_apply.md#frag-a1c99129) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`Rep.integrated_tmul`](../WeilOperators.lean/29-Rep.integrated_tmul.md#frag-185ce396) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`OrthogonalSum.exists_restriction`](../WeilOperators.lean/32-OrthogonalSum.exists_restriction.md#frag-cd9b3ff9) · `src/Lib/Weil/Construction/WeilOperators.lean`
 <!-- /frag:links -->
 
 <a id="frag-c69c7eb2"></a>
@@ -67,7 +81,7 @@ bounded bilinear map (v, f) ↦ ∫ v(y) • R.ρ y f dμ(y), see `New.Heisenber
 def Rep.integrated : he.Model →L[ℂ] X →L[ℂ] X :=
   he.kernelIntegral (RingHom.id ℂ) R.ρ (by fun_prop) (by simp [norm_map])
 ```
-<sub>`frag:c69c7eb2` · L622–630 · uses [`Rep`](03-Rep.md#frag-1119c5ba), [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`kernelIntegral`](20-kernelIntegral.md#frag-02823fd7)</sub>
+<sub>`frag:c69c7eb2` · L622–630 · uses [`Rep`](03-Rep.md#frag-1119c5ba), [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`IsVacuum`](04-IsVacuum.md#frag-81357a6a), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`kernelIntegral`](20-kernelIntegral.md#frag-02823fd7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

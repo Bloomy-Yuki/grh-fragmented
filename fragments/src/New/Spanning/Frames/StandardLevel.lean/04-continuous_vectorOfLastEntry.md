@@ -37,6 +37,7 @@ content_hash: 8a9ef34db454
 
 **Depends on:**
 - [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`vectorOfLastEntry`](02-vectorOfLastEntry.md#frag-968d4da7)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -60,7 +61,7 @@ lemma continuous_vectorOfLastEntry [TopologicalSpace A] [MeasureSpace A] [P : Pl
 
 end TailVector
 ```
-<sub>`frag:041358c4` · L105–112 · uses [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028), [`vectorOfLastEntry`](02-vectorOfLastEntry.md#frag-968d4da7)</sub>
+<sub>`frag:041358c4` · L105–112 · uses [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`vectorOfLastEntry`](02-vectorOfLastEntry.md#frag-968d4da7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

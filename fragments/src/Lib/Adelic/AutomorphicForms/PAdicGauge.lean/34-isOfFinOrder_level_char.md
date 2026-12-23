@@ -38,6 +38,8 @@ content_hash: 3022c316114a
 **Depends on:**
 - [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51)
+- [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1)
+- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelOf.reduction`](../../Unitary/CongruenceLevels.lean/20-levelOf.reduction.md#frag-8de71884) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 
 **Used by:**
@@ -64,7 +66,7 @@ lemma isOfFinOrder_level_char (k : levelOf S.placeAt H) :
     IsOfFinOrder (χ.comp (levelOf.reduction S.placeAt H) k) :=
   χ.isOfFinOrder (isMulTorsion_of_finite _)
 ```
-<sub>`frag:60edef7d` · L667–670 · uses [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`levelOf.reduction`](../../Unitary/CongruenceLevels.lean/20-levelOf.reduction.md#frag-8de71884)</sub>
+<sub>`frag:60edef7d` · L667–670 · uses [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`levelOf.reduction`](../../Unitary/CongruenceLevels.lean/20-levelOf.reduction.md#frag-8de71884)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

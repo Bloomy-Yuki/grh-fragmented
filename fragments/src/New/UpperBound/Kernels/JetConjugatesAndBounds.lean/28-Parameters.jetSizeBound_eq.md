@@ -37,6 +37,7 @@ content_hash: a9862d22c9b5
 
 **Depends on:**
 - [`Parameters.jetSizeBound`](27-Parameters.jetSizeBound.md#frag-7877986f)
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.Parameters.constantBound`](../../../Reduction/Data/AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md#frag-e0ec810e) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
@@ -64,7 +65,7 @@ lemma Parameters.jetSizeBound_eq (B : ℝ) (L : ℕ) (w : ℝ) :
   simp only [jetSizeBound, exp_add, exp_nat_mul, exp_log (show 0 < (2 * L + 2 : ℝ) by positivity)]
   ring
 ```
-<sub>`frag:a4420308` · L742–750 · uses [`Parameters.jetSizeBound`](27-Parameters.jetSizeBound.md#frag-7877986f), [`New.Parameters.constantBound`](../../../Reduction/Data/AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md#frag-e0ec810e), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec)</sub>
+<sub>`frag:a4420308` · L742–750 · uses [`Parameters.jetSizeBound`](27-Parameters.jetSizeBound.md#frag-7877986f), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Parameters.constantBound`](../../../Reduction/Data/AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md#frag-e0ec810e), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

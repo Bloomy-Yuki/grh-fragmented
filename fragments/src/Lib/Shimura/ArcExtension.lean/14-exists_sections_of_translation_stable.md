@@ -38,8 +38,12 @@ content_hash: c3072df3ac92
 
 **Depends on:**
 - [`IsPosRiemann`](../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`ThetaTori.LatticeForm`](../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`Uniformisation`](../Uniformisation/HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsTranslationLift`, `coordSection`](../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-3a766c7c) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`translation`](../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-0e6ec9b5) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`thetaEval`](07-thetaEval.md#frag-357482b5)
@@ -48,10 +52,10 @@ content_hash: c3072df3ac92
 - [`thetaEval_injective`](10-thetaEval_injective.md#frag-2d9d708d)
 - [`exists_thetaEval_eq_smul_thetaShift`](11-exists_thetaEval_eq_smul_thetaShift.md#frag-14e34086)
 - [`LineBundle.exists_landsIn`](../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-9f45fb45) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`_root_.New.LineBundle.IsFrame.isUnit_apply`, `_root_.New.LineBundle.H0.val_eq_zero_of_not_landsIn`](02-_root_.New.LineBundle.H0.isSection_val-and-4-more.md#frag-58027aa1)
 - [`LandsIn`](../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`ValuativeArc`](../Uniformisation/HolomorphicFamilies.lean/02-ValuativeArc.md#frag-b89c4b85) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`H0_smul`](../ThetaGroup.lean/06-H0_smul-and-1-more.md#frag-4ad33df7) · `src/Lib/Shimura/ThetaGroup.lean`
-- [`_root_.New.LineBundle.H0.val_eq_zero_of_not_landsIn`](02-_root_.New.LineBundle.H0.isSection_val-and-4-more.md#frag-5c15a3c7)
 
 **Used by:**
 - [`exists_section_of_hasThetaCoords`](20-exists_section_of_hasThetaCoords.md#frag-9b02c241)
@@ -91,7 +95,7 @@ lemma exists_sections_of_translation_stable [Finite κ] [IsPosRiemann B] {n : �
         ∃ a ∈ B.dualLattice, ∃ (j : ι) (k : κ),
           (r j : L.H0 O).val k ⟨K⟩ (t ≫ (translation (u.expMap a)).left) ≠ 0 := by
 ```
-<sub>`frag:9cd91841` · L298–320 · uses [`IsPosRiemann`](../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`IsTranslationLift`](../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-3a766c7c), [`coordSection`](../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-c866a1c5), [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`translation`](../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-0e6ec9b5)</sub>
+<sub>`frag:9cd91841` · L298–320 · uses [`IsPosRiemann`](../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`ThetaTori.LatticeForm`](../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`Uniformisation`](../Uniformisation/HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311), [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsTranslationLift`](../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-3a766c7c), [`coordSection`](../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-c866a1c5), [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -184,7 +188,7 @@ TODO(agent): one line saying what this block is.
 
 end ComplexComparison
 ```
-<sub>`frag:23459141` · L322–394 · uses [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`thetaEval`](07-thetaEval.md#frag-357482b5), [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`thetaEval_eq_iff`](08-thetaEval_eq_iff.md#frag-904bd150), [`coordSection`](../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-c866a1c5), [`thetaEval_coordSection`](09-thetaEval_coordSection.md#frag-2100faf3), [`thetaEval_injective`](10-thetaEval_injective.md#frag-2d9d708d), [`exists_thetaEval_eq_smul_thetaShift`](11-exists_thetaEval_eq_smul_thetaShift.md#frag-14e34086) +6 more</sub>
+<sub>`frag:23459141` · L322–394 · uses [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`thetaEval`](07-thetaEval.md#frag-357482b5), [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582), [`Uniformisation`](../Uniformisation/HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311), [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`ThetaTori.LatticeForm`](../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`thetaEval_eq_iff`](08-thetaEval_eq_iff.md#frag-904bd150) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

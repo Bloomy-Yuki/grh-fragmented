@@ -38,8 +38,10 @@ content_hash: 97280b18124c
 **Depends on:**
 - [`isotropicSpan`, `commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ec4cff1e) · `src/New/Spanning/Unfolding/Link.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`finrank_isotropicSpan_coe`](../Link.lean/30-finrank_isotropicSpan_coe-and-2-more.md#frag-dd958851) · `src/New/Spanning/Unfolding/Link.lean`
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`commonIsotropic_le_isotropicSpan_one`, `commonIsotropic_le_isotropicSpan_coe`](04-framePerpToX0_apply-and-3-more.md#frag-09499334)
 
 **Used by:**
@@ -63,7 +65,7 @@ lemma isotropicSpan_eq_iff_finrank :
     isotropicSpan 1 = isotropicSpan (γ : Matrix 𝔰.BesselIndex 𝔰.BesselIndex E) ↔
       finrank E (commonIsotropic γ) = 𝔰.ϱ := by
 ```
-<sub>`frag:e1aa11e0` · L907–912 · uses [`isotropicSpan`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ec4cff1e), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b)</sub>
+<sub>`frag:e1aa11e0` · L907–912 · uses [`isotropicSpan`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ec4cff1e), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +94,7 @@ TODO(agent): one line saying what this block is.
       (h.trans (finrank_isotropicSpan_coe γ).symm)
   exact h_eq_one.symm.trans h_eq_coe
 ```
-<sub>`frag:597e7db6` · L914–922 · uses [`isotropicSpan`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ec4cff1e), [`finrank_isotropicSpan_coe`](../Link.lean/30-finrank_isotropicSpan_coe-and-2-more.md#frag-dd958851), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`commonIsotropic_le_isotropicSpan_one`](04-framePerpToX0_apply-and-3-more.md#frag-09499334), [`commonIsotropic_le_isotropicSpan_coe`](04-framePerpToX0_apply-and-3-more.md#frag-3d4ebb8b)</sub>
+<sub>`frag:597e7db6` · L914–922 · uses [`isotropicSpan`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ec4cff1e), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`finrank_isotropicSpan_coe`](../Link.lean/30-finrank_isotropicSpan_coe-and-2-more.md#frag-dd958851), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`commonIsotropic_le_isotropicSpan_one`](04-framePerpToX0_apply-and-3-more.md#frag-09499334), [`commonIsotropic_le_isotropicSpan_coe`](04-framePerpToX0_apply-and-3-more.md#frag-3d4ebb8b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,11 +37,13 @@ content_hash: ff6fd9956eaf
 **Source:** [`src/Lib/Weil/DualPair/ThetaIntegrals.lean` L164–184](../../../../../../src/Lib/Weil/DualPair/ThetaIntegrals.lean#L164-L184) · **File overview:** [ThetaIntegrals.lean](README.md)
 
 **Depends on:**
+- [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`homSlice`](../MixedModel.lean/09-homSlice.md#frag-ca6d01d2) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`ϱ`, `𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`matrixToVec`](../Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`kAdelic`, `iAdelic`, `lAdelic`](../../MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
@@ -53,6 +55,7 @@ content_hash: ff6fd9956eaf
 - [`stdAddChar_toAdele`](../../../Adelic/Adeles/StrongApproximation.lean/16-trace_eq_sum_-and-1-more.md#frag-aaf0fc90) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`theta_apply`, `rho_apply`](../../Construction/AdelicRepresentation.lean/46-apply_eq_rawTheta-and-6-more.md#frag-41ee9d00) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`apply_vecAtPoint`](../ShortIsotropicVectors.lean/06-apply_vecAtPoint.md#frag-cee6d0a3) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
+- [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`theta_homSlice_rho_ratMap_frame`](07-theta_homSlice_rho_ratMap_frame.md#frag-38fa8b57)
@@ -74,7 +77,7 @@ lemma theta_homSlice_rho_ratMap {y : Matrix n' n E} (hy : y * D.k = 0) :
         (ϱ (S.hom T) (matrixToVec (T.ratMap S y)) f)) =
       θ (S₀.hom T) (D.homSlice T (T.x⁻¹.val * x.map toAdele) f) := by
 ```
-<sub>`frag:b7dada12` · L164–169 · uses [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`homSlice`](../MixedModel.lean/09-homSlice.md#frag-ca6d01d2), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`matrixToVec`](../Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef)</sub>
+<sub>`frag:b7dada12` · L164–169 · uses [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`homSlice`](../MixedModel.lean/09-homSlice.md#frag-ca6d01d2), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`matrixToVec`](../Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +111,7 @@ TODO(agent): one line saying what this block is.
     stdAddChar_toAdele]
   simp [theta_apply, rho_apply, apply_vecAtPoint]
 ```
-<sub>`frag:eeab63e3` · L171–184 · uses [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef), [`kAdelic`](../../MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`ratMap_mul_toAdele`](../../MixedModel/ZeroTerm.lean/07-slice_zero-and-5-more.md#frag-49ec1d2e), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`matrixToVec`](../Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`iAdelic`](../../MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`ratMap_mul_ratMap`](../../MixedModel/ZeroTerm.lean/07-slice_zero-and-5-more.md#frag-73aef717) +9 more</sub>
+<sub>`frag:eeab63e3` · L171–184 · uses [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`kAdelic`](../../MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`ratMap_mul_toAdele`](../../MixedModel/ZeroTerm.lean/07-slice_zero-and-5-more.md#frag-49ec1d2e), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`matrixToVec`](../Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`iAdelic`](../../MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

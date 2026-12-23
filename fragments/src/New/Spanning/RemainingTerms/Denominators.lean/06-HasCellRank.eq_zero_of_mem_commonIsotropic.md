@@ -38,6 +38,9 @@ content_hash: 7158a3348431
 
 **Depends on:**
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`subframeIndices`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-76a01a96) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`commonIsotropic`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b) · `src/New/Spanning/Unfolding/Link.lean`
@@ -75,7 +78,7 @@ lemma HasCellRank.eq_zero_of_mem_commonIsotropic (hγ : S.HasCellRank j γ)
     {x' : Fin (𝔰.ϱ + 1) → E} (h_off : ∀ a : Fin (𝔰.ϱ + 1), a ∉ subframeIndices j → x' a = 0)
     (h_mem : frameImage γ *ᵥ x' ∈ commonIsotropic γ) : x' = 0 := by
 ```
-<sub>`frag:22c0c524` · L126–137 · uses [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`subframeIndices`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-76a01a96), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`commonIsotropic`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b)</sub>
+<sub>`frag:22c0c524` · L126–137 · uses [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`subframeIndices`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-76a01a96), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`commonIsotropic`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +109,7 @@ TODO(agent): one line saying what this block is.
   obtain rfl | h_ne := eq_or_ne a 𝔰.top
   exacts [ht_top, h_off a (by simp [ha, h_ne])]
 ```
-<sub>`frag:437a7d3d` · L139–149 · uses [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`commonIsotropic_le_colSpan_frameImage_one`](../../Unfolding/TermStructure.lean/19-commonIsotropic_le_colSpan_frameImage_one-and-3-more.md#frag-7c570b68), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`mem_isotropicSpan`](../../Unfolding/TermStructure.lean/35-mem_isotropicSpan.md#frag-3c779056), [`commonIsotropic_le_isotropicSpan_coe`](../../Unfolding/TermStructure.lean/04-framePerpToX0_apply-and-3-more.md#frag-3d4ebb8b), [`frameImage_mulVec_eq_zero_iff`](../../Unfolding/Link.lean/53-frameImage_mulVec_eq_zero_iff.md#frag-b388d07a), [`HasCellRank.eq_zero_of_frameProducts_mulVec_eq_zero`](05-HasCellRank.eq_zero_of_frameProducts_mulVec_eq_zero.md#frag-ecc87a3b), [`HasCellRank.frameProducts_mulVec_eq_zero_of_shared`](04-HasCellRank.frameProducts_mulVec_eq_zero_of_shared.md#frag-3b7cc36b)</sub>
+<sub>`frag:437a7d3d` · L139–149 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`commonIsotropic_le_colSpan_frameImage_one`](../../Unfolding/TermStructure.lean/19-commonIsotropic_le_colSpan_frameImage_one-and-3-more.md#frag-7c570b68), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`mem_isotropicSpan`](../../Unfolding/TermStructure.lean/35-mem_isotropicSpan.md#frag-3c779056), [`commonIsotropic_le_isotropicSpan_coe`](../../Unfolding/TermStructure.lean/04-framePerpToX0_apply-and-3-more.md#frag-3d4ebb8b) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,7 +37,10 @@ content_hash: 891ed453c266
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`PlaceData.IsActive`](04-PlaceData.IsActive.md#frag-99f800e8)
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206) · `src/New/Spanning/Frames/Levels.lean`
 
 **Used by:**
@@ -65,7 +68,7 @@ content_hash: 891ed453c266
 def PlaceData.HasDeepVector (D : ℝ≥0∞) : Prop :=
   ∀ y : T.G, F.IsActive j p q W x y → ∃ a : Fin 𝔰.ϱ, j ≤ a ∧ D ≤ F.depth a y x
 ```
-<sub>`frag:d15bacc6` · L160–163 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`PlaceData.IsActive`](04-PlaceData.IsActive.md#frag-99f800e8), [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206)</sub>
+<sub>`frag:d15bacc6` · L160–163 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData.IsActive`](04-PlaceData.IsActive.md#frag-99f800e8), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

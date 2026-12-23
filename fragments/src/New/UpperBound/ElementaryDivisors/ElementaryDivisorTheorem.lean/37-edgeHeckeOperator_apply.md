@@ -40,6 +40,7 @@ content_hash: faefd0fa914c
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`EdgeCoordinates`](16-EdgeCoordinates.md#frag-a5e01c5a)
 - [`edgeHeckeOperator`, `depthPower`](36-depthPower-and-1-more.md#frag-532c306a)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`ParahoricCosets`](../Edges.lean/02-ParahoricCosets.md#frag-775f9a6c) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
 - [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
@@ -70,7 +71,7 @@ lemma edgeHeckeOperator_apply (n : ℕ) (J : I ≃ Exponents N k n × H)
   -- `-transpose_mul` keeps the product of the three matrices under one transpose.
   simp [edgeHeckeOperator, mul_comm (𝓔.transition _ _ _), -transpose_mul, mulVec, dotProduct]
 ```
-<sub>`frag:72564aa0` · L815–826 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`EdgeCoordinates`](16-EdgeCoordinates.md#frag-a5e01c5a), [`edgeHeckeOperator`](36-depthPower-and-1-more.md#frag-532c306a), [`ParahoricCosets`](../Edges.lean/02-ParahoricCosets.md#frag-775f9a6c), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`depthPower`](36-depthPower-and-1-more.md#frag-b5f21ab8)</sub>
+<sub>`frag:72564aa0` · L815–826 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`EdgeCoordinates`](16-EdgeCoordinates.md#frag-a5e01c5a), [`edgeHeckeOperator`](36-depthPower-and-1-more.md#frag-532c306a), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`ParahoricCosets`](../Edges.lean/02-ParahoricCosets.md#frag-775f9a6c), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`depthPower`](36-depthPower-and-1-more.md#frag-b5f21ab8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

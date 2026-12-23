@@ -36,9 +36,12 @@ content_hash: a122385db8a8
 **Source:** [`src/New/Spanning/Frames/QuadricVolumes.lean` L132–155](../../../../../../src/New/Spanning/Frames/QuadricVolumes.lean#L132-L155) · **File overview:** [QuadricVolumes.lean](README.md)
 
 **Depends on:**
+- [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FloorPairs`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/31-FloorPairs-and-1-more.md#frag-39c8b824) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`FreeIndex`, `blockRank`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c) · `src/New/Spanning/Frames/Levels.lean`
-- [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Gauge.one_le_loss`](../Correlations.lean/06-Gauge.one_le_loss.md#frag-424cb138) · `src/New/Spanning/Frames/Correlations.lean`
 
 **Used by:**
@@ -63,7 +66,7 @@ lemma volume_pow_mul_le :
         Fintype.card F.FreeIndex - Fintype.card (Fin F.blockRank)) *
       Γ.loss ^ (F.blockRank * (j + 1)) ≤ Γ.loss ^ (99 * 𝔰.n * (j + 2)) := by
 ```
-<sub>`frag:d8b8b1ba` · L132–138 · uses [`FloorPairs`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/31-FloorPairs-and-1-more.md#frag-39c8b824), [`FreeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c), [`blockRank`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-f156b292), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
+<sub>`frag:d8b8b1ba` · L132–138 · uses [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FloorPairs`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/31-FloorPairs-and-1-more.md#frag-39c8b824), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`FreeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c), [`blockRank`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-f156b292)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +102,7 @@ TODO(agent): one line saying what this block is.
     _ ≤ Γ.loss ^ (99 * 𝔰.n * (j + 2)) :=
         pow_le_pow_right₀ Γ.one_le_loss (Nat.mul_le_mul h_card (by lia))
 ```
-<sub>`frag:414cde3c` · L140–155 · uses [`FloorPairs`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/31-FloorPairs-and-1-more.md#frag-39c8b824), [`FreeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c), [`blockRank`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-f156b292), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Gauge.one_le_loss`](../Correlations.lean/06-Gauge.one_le_loss.md#frag-424cb138)</sub>
+<sub>`frag:414cde3c` · L140–155 · uses [`FloorPairs`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/31-FloorPairs-and-1-more.md#frag-39c8b824), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FreeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`blockRank`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-f156b292), [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

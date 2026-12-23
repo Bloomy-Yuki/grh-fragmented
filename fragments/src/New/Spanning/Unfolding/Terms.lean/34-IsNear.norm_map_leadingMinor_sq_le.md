@@ -38,14 +38,17 @@ content_hash: 19127c2b4329
 
 **Depends on:**
 - [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsNear`](04-termDiscNorm-and-1-more.md#frag-c81775c9)
+- [`G`, `frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`b_pos`](31-tailScale_pow_four-and-9-more.md#frag-9c6ea7b9)
 - [`IsNear.norm_frameProducts_le`](33-IsNear.norm_frameProducts_le.md#frag-7676d091)
 
 **Used by:**
+- [`leadingMinor_mem_boundedNonzeroIntegers`](../../MainTerm/GlobalToLocal.lean/06-leadingMinor_mem_boundedNonzeroIntegers.md#frag-c2d06db3) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 - [`IsNear.genIndex_M_mul_leadingMinor_le`](../../RemainingTerms/FrameParts.lean/28-IsNear.genIndex_M_mul_leadingMinor_le.md#frag-30b3fecf) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 - [`IsNear.genIndex_frameModulus_le`](../../RemainingTerms/FrameParts.lean/30-IsNear.genIndex_frameModulus_le.md#frag-44817a2c) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 - [`IsNear.levelGauge_le`](../../RemainingTerms/Gain.lean/32-IsNear.levelGauge_le.md#frag-a5619866) · `src/New/Spanning/RemainingTerms/Gain.lean`
@@ -68,7 +71,7 @@ lemma IsNear.norm_map_leadingMinor_sq_le [S.IsAdmissible] (l : Fin (𝔰.ϱ + 1 
     (w : InfinitePlace E) (h_near : S.IsNear γ) :
     ‖Φ w (leadingMinor (S.frameProducts γ) l)‖ ^ 2 ≤ S.b ^ (270 * 𝔰.n ^ 2) := by
 ```
-<sub>`frag:109164ea` · L625–630 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`IsNear`](04-termDiscNorm-and-1-more.md#frag-c81775c9), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
+<sub>`frag:109164ea` · L625–630 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsNear`](04-termDiscNorm-and-1-more.md#frag-c81775c9), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +105,7 @@ TODO(agent): one line saying what this block is.
   grw [h_det, hl, ← pow_add, ← pow_mul]
   exact pow_le_pow_right₀ S.one_le_b h_exponent
 ```
-<sub>`frag:e8ac34e8` · L632–645 · uses [`b_pos`](31-tailScale_pow_four-and-9-more.md#frag-9c6ea7b9), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`IsNear.norm_frameProducts_le`](33-IsNear.norm_frameProducts_le.md#frag-7676d091)</sub>
+<sub>`frag:e8ac34e8` · L632–645 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`b_pos`](31-tailScale_pow_four-and-9-more.md#frag-9c6ea7b9), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`IsNear.norm_frameProducts_le`](33-IsNear.norm_frameProducts_le.md#frag-7676d091)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

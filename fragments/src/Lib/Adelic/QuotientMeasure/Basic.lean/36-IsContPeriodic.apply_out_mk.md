@@ -44,6 +44,9 @@ content_hash: 3f6ab850b6da
 - [`quotMean_quotMean`](39-quotMean_quotMean.md#frag-c6fb436c)
 - [`average_quotMeasure_eq_quotMean`](41-average_quotMeasure_eq_quotMean.md#frag-08002e44)
 - [`fourier_inversion`](../../../General/Analysis/FourierTransforms.lean/09-fourier_inversion.md#frag-bee5ffbc) · `src/Lib/General/Analysis/FourierTransforms.lean`
+- [`differentiable_pairingMean`](../../../Shimura/ComplexTheta/DimensionFormula.lean/12-differentiable_pairingMean.md#frag-b464faa2) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`continuous_centreCoeff`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/06-continuous_centreCoeff.md#frag-bf6bb5b2) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`continuous_partialMean`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/24-continuous_partialMean.md#frag-fd365f45) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-bec2d76a"></a>

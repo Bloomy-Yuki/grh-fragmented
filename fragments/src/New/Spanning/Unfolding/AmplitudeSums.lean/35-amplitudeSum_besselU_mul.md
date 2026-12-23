@@ -37,8 +37,11 @@ content_hash: 4ae840eb4d14
 
 **Depends on:**
 - [`IsStable`, `unipotentChar`](../Setup.lean/33-ideleM-and-4-more.md#frag-8a125326) · `src/New/Spanning/Unfolding/Setup.lean`
-- [`latticeStabilizer`, `Classes`, `ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`, `latticeStabilizer`, `Classes`, `ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76) · `src/New/Spanning/Bessel/Basic.lean`
 - [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`exists_rat_approx_unipotentChar_eq`](../BesselLevelStructure.lean/47-exists_rat_approx_unipotentChar_eq.md#frag-209d9a98) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -71,7 +74,7 @@ lemma amplitudeSum_besselU_mul (hT : S.IsStable T) {u u' : S.latticeStabilizer}
     S.amplitudeSum side T c (S.reduction u * s * (S.reduction u')⁻¹) c' =
       ((S.unipotentChar u)⁻¹ * S.unipotentChar u') • S.amplitudeSum side T c s c' := by
 ```
-<sub>`frag:45ca6a43` · L896–905 · uses [`IsStable`](../Setup.lean/33-ideleM-and-4-more.md#frag-8a125326), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`unipotentChar`](../Setup.lean/33-ideleM-and-4-more.md#frag-7a11114f)</sub>
+<sub>`frag:45ca6a43` · L896–905 · uses [`IsStable`](../Setup.lean/33-ideleM-and-4-more.md#frag-8a125326), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +107,7 @@ TODO(agent): one line saying what this block is.
     (fun γ ↦ (hT x⁻¹ (inv_mem hx) _ (inv_mem hx') γ).symm) (.lsmul ℂ ℂ _)
     (besselKernel_besselU_mul hx hx') s
 ```
-<sub>`frag:e94ddbc3` · L907–919 · uses [`exists_rat_approx_unipotentChar_eq`](../BesselLevelStructure.lean/47-exists_rat_approx_unipotentChar_eq.md#frag-209d9a98), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`amplitudeSum_mul_mul_inv`](34-amplitudeSum_mul_mul_inv.md#frag-21c3116f), [`_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-6b2d27f5), [`besselKernel_besselU_mul`](08-besselKernel_besselU_mul.md#frag-2ee3361a)</sub>
+<sub>`frag:e94ddbc3` · L907–919 · uses [`exists_rat_approx_unipotentChar_eq`](../BesselLevelStructure.lean/47-exists_rat_approx_unipotentChar_eq.md#frag-209d9a98), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`amplitudeSum_mul_mul_inv`](34-amplitudeSum_mul_mul_inv.md#frag-21c3116f), [`_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-6b2d27f5), [`besselKernel_besselU_mul`](08-besselKernel_besselU_mul.md#frag-2ee3361a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

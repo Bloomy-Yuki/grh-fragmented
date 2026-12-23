@@ -36,12 +36,14 @@ content_hash: ba1d3b670950
 **Source:** [`src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean` L574–592](../../../../../../src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean#L574-L592) · **File overview:** [FirstMinimumShortBases.lean](README.md)
 
 **Depends on:**
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`coordsAt`](23-coordsAt.md#frag-acc4951f)
 - [`stdForm_vecAtPoint`](../../Unitary/RationalPoints.lean/09-stdForm_vecAtPoint.md#frag-1857e15a) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`stdForm`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`norm_form_le_norm_archCoords_mul`](26-norm_form_le_norm_archCoords_mul.md#frag-af841af2)
+- [`exists_one_le_pow_mul_prod_norm`](../../TraceFormula/Stretch.lean/04-exists_one_le_pow_mul_prod_norm.md#frag-d5a75fc7) · `src/Lib/Adelic/TraceFormula/Stretch.lean`
 <!-- /frag:links -->
 
 <a id="frag-594e316a"></a>
@@ -60,7 +62,7 @@ lengths of `a` and `b` at `w`. -/
 lemma norm_form_le (w : NumberField.InfinitePlace E) (a b : n → E) :
     ‖Φ w (star a ⬝ᵥ V.J *ᵥ b)‖ ≤ ‖V.coordsAt w a‖ * ‖V.coordsAt w b‖ := by
 ```
-<sub>`frag:594e316a` · L574–579 · uses [`coordsAt`](23-coordsAt.md#frag-acc4951f)</sub>
+<sub>`frag:594e316a` · L574–579 · uses [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`coordsAt`](23-coordsAt.md#frag-acc4951f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +94,7 @@ TODO(agent): one line saying what this block is.
       rw [norm_eq, norm_eq]
       exact Real.sum_mul_le_sqrt_mul_sqrt _ _ _
 ```
-<sub>`frag:9e2e7660` · L581–592 · uses [`coordsAt`](23-coordsAt.md#frag-acc4951f), [`stdForm_vecAtPoint`](../../Unitary/RationalPoints.lean/09-stdForm_vecAtPoint.md#frag-1857e15a), [`stdForm`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a)</sub>
+<sub>`frag:9e2e7660` · L581–592 · uses [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`coordsAt`](23-coordsAt.md#frag-acc4951f), [`stdForm_vecAtPoint`](../../Unitary/RationalPoints.lean/09-stdForm_vecAtPoint.md#frag-1857e15a), [`stdForm`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

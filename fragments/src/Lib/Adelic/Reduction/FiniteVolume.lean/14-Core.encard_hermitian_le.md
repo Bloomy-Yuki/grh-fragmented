@@ -42,6 +42,7 @@ content_hash: 57674659b316
 - [`exists_isUnit_sub_star`](../../Unitary/Defs.lean/37-exists_isUnit_sub_star.md#frag-6559c69f) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`encard_le_of_dyadic_box`](../MinkowskiTheorems.lean/29-encard_le_of_dyadic_box.md#frag-90e6034d) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
 - [`Core.eq_of_add_smul_eq_of_hermitian`](13-Core.eq_of_add_smul_eq_of_hermitian.md#frag-bb728785)
+- [`IsCompact.image_of_continuous`](../../../General/Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-243c521d) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
 - [`Space.lintegral_ne_top_of_le_encard_profileBases`](23-Space.lintegral_ne_top_of_le_encard_profileBases.md#frag-e6a76e45)
@@ -110,7 +111,7 @@ TODO(agent): one line saying what this block is.
     refine ⟨_, add_mem_add hS (smul_mem_smul_set hT), funext fun (i, j) ↦ ?_⟩
     simp [add_comm (-x i), mul_add, mul_left_comm]
 ```
-<sub>`frag:43d6da6f` · L444–466 · uses [`exists_isUnit_sub_star`](../../Unitary/Defs.lean/37-exists_isUnit_sub_star.md#frag-6559c69f), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`encard_le_of_dyadic_box`](../MinkowskiTheorems.lean/29-encard_le_of_dyadic_box.md#frag-90e6034d), [`twoAtInfinity`](../MinkowskiTheorems.lean/06-twoAtInfinity.md#frag-b3d301d0), [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`Core.eq_of_add_smul_eq_of_hermitian`](13-Core.eq_of_add_smul_eq_of_hermitian.md#frag-bb728785)</sub>
+<sub>`frag:43d6da6f` · L444–466 · uses [`exists_isUnit_sub_star`](../../Unitary/Defs.lean/37-exists_isUnit_sub_star.md#frag-6559c69f), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`encard_le_of_dyadic_box`](../MinkowskiTheorems.lean/29-encard_le_of_dyadic_box.md#frag-90e6034d), [`twoAtInfinity`](../MinkowskiTheorems.lean/06-twoAtInfinity.md#frag-b3d301d0), [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`Core.eq_of_add_smul_eq_of_hermitian`](13-Core.eq_of_add_smul_eq_of_hermitian.md#frag-bb728785), [`IsCompact.image_of_continuous`](../../../General/Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-243c521d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

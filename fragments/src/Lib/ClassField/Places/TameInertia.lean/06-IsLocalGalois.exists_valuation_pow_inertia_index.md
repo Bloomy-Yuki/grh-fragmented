@@ -37,6 +37,7 @@ content_hash: 82ee1bd44a81
 **Source:** [`src/Lib/ClassField/Places/TameInertia.lean` L122–146](../../../../../../src/Lib/ClassField/Places/TameInertia.lean#L122-L146) · **File overview:** [TameInertia.lean](README.md)
 
 **Depends on:**
+- [`IsUniformiser`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-77527e4c) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`IsLocalGalois`](../GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206) · `src/Lib/ClassField/Places/GaloisDefs.lean`
@@ -73,7 +74,7 @@ valuation of `y ^ m` is an integral power of that of the uniformiser `π` (the s
 lemma IsLocalGalois.exists_valuation_pow_inertia_index (hy_ne : y ≠ 0) :
     ∃ d : ℤ, A y ^ (stabilizer (inertiaGroup Γ A) y).index = valuationVia k A π ^ d := by
 ```
-<sub>`frag:764d5573` · L122–132 · uses [`IsLocalGalois`](../GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542), [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206)</sub>
+<sub>`frag:764d5573` · L122–132 · uses [`IsUniformiser`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-77527e4c), [`IsLocalGalois`](../GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542), [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +107,7 @@ TODO(agent): one line saying what this block is.
       (by simpa using hd)
   exact ⟨d, by simpa [hc] using h_val⟩
 ```
-<sub>`frag:210b8768` · L134–146 · uses [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Cohomology.exists_val_eq_pow_index`](../LocalFields.lean/08-Cohomology.exists_val_eq_pow_index.md#frag-b9f2ae7d), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`IsLocalGalois.exists_ordRat_eq_intCast`](../LocalFields.lean/20-IsLocalGalois.exists_ordRat_eq_intCast.md#frag-12c3bbd2), [`ext`](../../GaloisCohomology/KummerCyclicClasses.lean/02-ext.md#frag-330b9a07), [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206), [`IsUniformiser.valuation_pow_eq_zpow_iff_mul_ordRat_eq`](../LocalFields.lean/12-IsUniformiser.valuation_pow_eq_zpow_iff_mul_ordRat-and-3-more.md#frag-d7da4804)</sub>
+<sub>`frag:210b8768` · L134–146 · uses [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Cohomology.exists_val_eq_pow_index`](../LocalFields.lean/08-Cohomology.exists_val_eq_pow_index.md#frag-b9f2ae7d), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`IsLocalGalois.exists_ordRat_eq_intCast`](../LocalFields.lean/20-IsLocalGalois.exists_ordRat_eq_intCast.md#frag-12c3bbd2), [`IsLocalGalois`](../GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542), [`ext`](../../GaloisCohomology/KummerCyclicClasses.lean/02-ext.md#frag-330b9a07), [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

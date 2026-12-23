@@ -38,8 +38,10 @@ content_hash: 75869e6c416f
 **Depends on:**
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f) · `src/New/Spanning/Unfolding/Setup.lean`
-- [`IsGlobalSieveSystem`, `BoundsDecay`, `GlobalHead`, `scaledHead`, `poissonConst`](22-GlobalHead-and-6-more.md#frag-fa6966ff)
+- [`IsGlobalSieveSystem`, `GlobalHead`, `BoundsDecay`, `scaledHead`, `poissonConst`](22-GlobalHead-and-6-more.md#frag-fa6966ff)
+- [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`densitySum`](24-entryDensity-and-1-more.md#frag-0adf1eb6)
 - [`poissonConst_nonneg`](23-poissonConst_nonneg.md#frag-af49aae7)
 - [`densitySum_succ_le_mul_densitySum_add`](31-densitySum_succ_le_mul_densitySum_add.md#frag-5c4c6330)
@@ -70,7 +72,7 @@ lemma densitySum_le [S.IsAdmissible]
       Γ * ∏ a ∈ range i, S.poissonConst a) {i : ℕ} (hi : i ≤ n + 1) :
     S.densitySum T A J i ≤ (∏ a ∈ range i, S.poissonConst a) * (massBound + 2 * i * Γ * ε) := by
 ```
-<sub>`frag:b3f34acd` · L803–814 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`IsGlobalSieveSystem`](22-GlobalHead-and-6-more.md#frag-fa6966ff), [`BoundsDecay`](22-GlobalHead-and-6-more.md#frag-b929e84f), [`GlobalHead`](22-GlobalHead-and-6-more.md#frag-ca9f1c34), [`scaledHead`](22-GlobalHead-and-6-more.md#frag-de5f7606), [`poissonConst`](22-GlobalHead-and-6-more.md#frag-b018be9f) +1 more</sub>
+<sub>`frag:b3f34acd` · L803–814 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`IsGlobalSieveSystem`](22-GlobalHead-and-6-more.md#frag-fa6966ff), [`GlobalHead`](22-GlobalHead-and-6-more.md#frag-ca9f1c34), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`BoundsDecay`](22-GlobalHead-and-6-more.md#frag-b929e84f) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +102,7 @@ TODO(agent): one line saying what this block is.
 
 end OneEntryFewer
 ```
-<sub>`frag:f2cc2212` · L816–825 · uses [`densitySum`](24-entryDensity-and-1-more.md#frag-0adf1eb6), [`poissonConst`](22-GlobalHead-and-6-more.md#frag-b018be9f), [`poissonConst_nonneg`](23-poissonConst_nonneg.md#frag-af49aae7), [`densitySum_succ_le_mul_densitySum_add`](31-densitySum_succ_le_mul_densitySum_add.md#frag-5c4c6330)</sub>
+<sub>`frag:f2cc2212` · L816–825 · uses [`densitySum`](24-entryDensity-and-1-more.md#frag-0adf1eb6), [`poissonConst`](22-GlobalHead-and-6-more.md#frag-b018be9f), [`poissonConst_nonneg`](23-poissonConst_nonneg.md#frag-af49aae7), [`densitySum_succ_le_mul_densitySum_add`](31-densitySum_succ_le_mul_densitySum_add.md#frag-5c4c6330), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

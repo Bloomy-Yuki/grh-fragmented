@@ -37,6 +37,9 @@ content_hash: 26c66f0bb1c4
 
 **Depends on:**
 - [`HasLiftRank`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-ea839c44) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`algPart`, `trivialLift`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-ec21ebce) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`trivialLift_ne_zero`](04-trivialLift_ne_zero.md#frag-06ddc72c)
@@ -66,7 +69,7 @@ lemma algPart_pos (H : p.HasLiftRank n) (ϑ : D.TameChar) : 0 < algPart H ϑ := 
   rw [algPart]
   exact_mod_cast (show (0 : ℝ) < ‖trivialLift H ϑ‖ ^ 2 / ϑ.normQ ^ (card n - 1) by positivity)
 ```
-<sub>`frag:cecc6fe6` · L169–177 · uses [`HasLiftRank`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-ea839c44), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`algPart`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-ec21ebce), [`trivialLift`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-5fb6ca57), [`trivialLift_ne_zero`](04-trivialLift_ne_zero.md#frag-06ddc72c), [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137)</sub>
+<sub>`frag:cecc6fe6` · L169–177 · uses [`HasLiftRank`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-ea839c44), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`algPart`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-ec21ebce), [`trivialLift`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-5fb6ca57), [`trivialLift_ne_zero`](04-trivialLift_ne_zero.md#frag-06ddc72c) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

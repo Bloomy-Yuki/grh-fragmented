@@ -38,6 +38,7 @@ content_hash: 061c399511eb
 
 **Depends on:**
 - [`oscRows`](18-oscRows.md#frag-c3940438)
+- [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7)
 - [`polarisation`](20-fockLaplacian-and-4-more.md#frag-e1574b4f)
 - [`vacuumWeight`, `varSign`, `indexSign`](10-varSign-and-4-more.md#frag-8860046b)
 - [`pairSign`](06-pairSign.md#frag-e875563b)
@@ -70,7 +71,7 @@ theorem oscRows_E_eq_polarisation_sub {a b : R} {P : MvPolynomial ι ℂ} (hab :
       T.polarisation P a b 1 - T.polarisation P b a (-1) +
         (if a = b then (T.vacuumWeight (ε a) : ℂ) else 0) • P := by
 ```
-<sub>`frag:90924b3a` · L552–561 · uses [`oscRows`](18-oscRows.md#frag-c3940438), [`polarisation`](20-fockLaplacian-and-4-more.md#frag-e1574b4f), [`vacuumWeight`](10-varSign-and-4-more.md#frag-8860046b)</sub>
+<sub>`frag:90924b3a` · L552–561 · uses [`oscRows`](18-oscRows.md#frag-c3940438), [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7), [`polarisation`](20-fockLaplacian-and-4-more.md#frag-e1574b4f), [`vacuumWeight`](10-varSign-and-4-more.md#frag-8860046b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +102,7 @@ TODO(agent): one line saying what this block is.
     pairSign, units_ne_iff_eq_neg, sum_sub_distrib, DFunLike.ite_apply]
   split_ifs <;> simp [Algebra.smul_def] <;> ring
 ```
-<sub>`frag:f3ed9687` · L563–573 · uses [`varSign`](10-varSign-and-4-more.md#frag-77e4231c), [`pairSign`](06-pairSign.md#frag-e875563b), [`glOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-0c813813), [`indexSign`](10-varSign-and-4-more.md#frag-f46f7a7c), [`raiseOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-bd60e1f7), [`lowerOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-b32223b0)</sub>
+<sub>`frag:f3ed9687` · L563–573 · uses [`varSign`](10-varSign-and-4-more.md#frag-77e4231c), [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7), [`pairSign`](06-pairSign.md#frag-e875563b), [`glOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-0c813813), [`indexSign`](10-varSign-and-4-more.md#frag-f46f7a7c), [`raiseOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-bd60e1f7), [`lowerOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-b32223b0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

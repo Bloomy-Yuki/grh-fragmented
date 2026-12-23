@@ -38,8 +38,8 @@ content_hash: 614c49060586
 
 **Depends on:**
 - [`QuadField`](06-PrimeSevenModEight-and-2-more.md#frag-12293f78)
-- [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`absNorm_span_eq_mul_star`](15-absNorm_span_eq_mul_star.md#frag-0c673767)
 
 **Used by:**
@@ -64,7 +64,7 @@ lemma span_eq_or_exists_span_eq_mul (hw : (p : 𝓞 (QuadField d)) ∈ w.asIdeal
       ∃ J : FinPlace (QuadField d),
         span {(p : 𝓞 (QuadField d))} = w.asIdeal * J.asIdeal ∧ w.q = p ∧ J.q = p := by
 ```
-<sub>`frag:6dc573ae` · L610–617 · uses [`QuadField`](06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
+<sub>`frag:6dc573ae` · L610–617 · uses [`QuadField`](06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +98,7 @@ TODO(agent): one line saying what this block is.
     have J_prime : Prime J := (irreducible_of_irreducible_absNorm norm_irreducible).prime
     exact .inr ⟨ofPrime J_prime, hJ, norm_w, norm_J⟩
 ```
-<sub>`frag:02d90293` · L619–632 · uses [`QuadField`](06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`absNorm_span_eq_mul_star`](15-absNorm_span_eq_mul_star.md#frag-0c673767)</sub>
+<sub>`frag:02d90293` · L619–632 · uses [`QuadField`](06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`absNorm_span_eq_mul_star`](15-absNorm_span_eq_mul_star.md#frag-0c673767)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,11 +39,11 @@ content_hash: 103dfe2308c7
 - [`asModules`, `tensorWith`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`periodAlg`](../../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-92b22a1b) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`HasPartitions`](../../../Cohomology/Etale/Basic.lean/06-HasPartitions.md#frag-387b19aa) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`ringFunctor`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-a973ca9d) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`exists_isQuotientByElem`](../../Descent/TestCovers.lean/10-exists_isQuotientByElem.md#frag-f1927837) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
-- [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`wittFunctor`](../../Descent/TestCategory.lean/20-wittFunctor.md#frag-2174245b) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`bijective_prod_tilt`](03-bijective_prod_tilt.md#frag-f040b7ab)
@@ -73,7 +73,7 @@ product of its values. -/
 lemma hasPartitions_periodAlg (θ : asModules (tilt ⋙ periodAlg S) ⋙ tensorWith K K ≅ Ψ) :
     HasPartitions ringFunctor (moduleCoeff Ψ) := by
 ```
-<sub>`frag:ab288656` · L149–153 · uses [`asModules`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da), [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f), [`periodAlg`](../../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-92b22a1b), [`tensorWith`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`HasPartitions`](../../../Cohomology/Etale/Basic.lean/06-HasPartitions.md#frag-387b19aa), [`ringFunctor`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-a973ca9d), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c)</sub>
+<sub>`frag:ab288656` · L149–153 · uses [`asModules`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da), [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f), [`periodAlg`](../../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-92b22a1b), [`tensorWith`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`HasPartitions`](../../../Cohomology/Etale/Basic.lean/06-HasPartitions.md#frag-387b19aa), [`ringFunctor`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-a973ca9d), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

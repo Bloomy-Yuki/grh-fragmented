@@ -41,15 +41,21 @@ content_hash: c04e6fa6680f
 - [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`TameChart`](02-TameChart.md#frag-8aaf4750)
 - [`linearFrob`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-070596fe) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`conjForm`](../../../../Lib/PadicHodge/Kisin/Modules.lean/33-conjForm.md#frag-98acc4de) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Bmax`](../../../../Lib/PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`mk`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 - [`BdR`](../../../../Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`IsPotentiallyCrystalline`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`overZp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`tensorAction`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-d801845b) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`conjForm_mem_forms`](../../../../Lib/PadicHodge/Kisin/FrameTheorem.lean/43-conjForm_mem_forms.md#frag-e56ccf65) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`IsWeilPair`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`linearFrob_apply`](../../../../Lib/PadicHodge/Crystalline/Regularity.lean/14-linearFrob_apply.md#frag-71c9419c) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`IsWeilPair.smul_eq_of_fixed_nearOne`](../../../../Lib/PadicHodge/Crystalline/Regularity.lean/13-IsWeilPair.smul_eq_of_fixed_nearOne.md#frag-ea0b2ed0) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`linearFrob_pow`](../../../../Lib/PadicHodge/Crystalline/Regularity.lean/17-linearFrob_pow.md#frag-90c4df31) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`basisValues`](../../../../Lib/PadicHodge/Kisin/Modules.lean/29-basisValues.md#frag-6774cb58) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`apply_eq_of_mem_fracSpan`](../../../../Lib/PadicHodge/Kisin/Modules.lean/31-apply_eq_of_mem_fracSpan.md#frag-0e3b017f) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`kisinAinf_le_fracSpan`](../../../../Lib/PadicHodge/Kisin/FrameTheorem.lean/04-kisinAinf_le_fracSpan.md#frag-55137856) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 
 **Used by:**
 - [`exists_z_smul_eq_sum_tameGen`](05-exists_z_smul_eq_sum_tameGen.md#frag-e16e88e1)
@@ -84,7 +90,7 @@ lemma sum_coeff_smul_conjForm_apply_eq_zero {p : ℕ} [ThePrime p] [Γ : GroupOv
     {x : L.Ambient} (hx_mem : x ∈ L.kisinAinf) :
     ∑ k ∈ range (q.natDegree + 1), q.coeff k • conjForm μ (d.tameGen ^ k) x = 0 := by
 ```
-<sub>`frag:2d432dea` · L110–128 · uses [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`TameChart`](02-TameChart.md#frag-8aaf4750), [`linearFrob`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-070596fe)</sub>
+<sub>`frag:2d432dea` · L110–128 · uses [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`TameChart`](02-TameChart.md#frag-8aaf4750), [`linearFrob`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-070596fe), [`conjForm`](../../../../Lib/PadicHodge/Kisin/Modules.lean/33-conjForm.md#frag-98acc4de)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -155,7 +161,7 @@ TODO(agent): one line saying what this block is.
     simpa [basisValues, algebraMap.smul, hℓ_tmul] using h_rel _
   simpa using apply_eq_of_mem_fracSpan _ 0 h_values (kisinAinf_le_fracSpan hx_mem)
 ```
-<sub>`frag:e9f0994f` · L130–180 · uses [`Bmax`](../../../../Lib/PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`mk`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d), [`BdR`](../../../../Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`IsPotentiallyCrystalline`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`overZp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`tensorAction`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-d801845b), [`linearFrob`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-070596fe), [`IsWeilPair`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d) +2 more</sub>
+<sub>`frag:e9f0994f` · L130–180 · uses [`Bmax`](../../../../Lib/PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`mk`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d), [`BdR`](../../../../Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`IsPotentiallyCrystalline`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`overZp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`conjForm`](../../../../Lib/PadicHodge/Kisin/Modules.lean/33-conjForm.md#frag-98acc4de), [`tensorAction`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-d801845b), [`conjForm_mem_forms`](../../../../Lib/PadicHodge/Kisin/FrameTheorem.lean/43-conjForm_mem_forms.md#frag-e56ccf65) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

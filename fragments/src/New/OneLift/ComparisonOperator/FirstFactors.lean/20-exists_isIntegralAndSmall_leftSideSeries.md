@@ -59,7 +59,10 @@ content_hash: 77b9217c1706
 - [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543) · `src/New/UpperBound/Objects/Rows.lean`
 - [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`AutChar.HasWeight`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Modulus.normNegOne`](../../../../Lib/Weil/DualPair/KernelLaws.lean/19-Modulus.normNegOne.md#frag-dc206deb) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`integralAway`](../../../UpperBound/Seesaw/AdmissibleCombinations.lean/04-integralAway.md#frag-8afa2ddf) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`normQ_mul_M_pow_mem_modulus`](03-normQ_mul_M_pow_mem_modulus.md#frag-bcb682d8)
@@ -214,7 +217,7 @@ TODO(agent): one line saying what this block is.
     refine (mul_le_of_le_one_left (norm_nonneg _) ?_).trans gauge₂
     simpa [ι] using (mul_le_of_le_one_left (norm_nonneg _) int₀).trans int₁
 ```
-<sub>`frag:95532724` · L696–775 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`offWeight`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-07dedb3b), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`DetIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-f309a0a9), [`card_detIndex_le`](../LineCoordinates.lean/19-card_detIndex_le-and-1-more.md#frag-59f5e74d), [`exists_isHomogeneousOverEntries_smul_stackedDetProdCoords`](../LineCoordinates.lean/32-exists_isHomogeneousOverEntries_smul_stackedDetProdCoords.md#frag-fcea5463), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c) +42 more</sub>
+<sub>`frag:95532724` · L696–775 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`offWeight`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-07dedb3b), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`DetIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-f309a0a9), [`card_detIndex_le`](../LineCoordinates.lean/19-card_detIndex_le-and-1-more.md#frag-59f5e74d), [`exists_isHomogeneousOverEntries_smul_stackedDetProdCoords`](../LineCoordinates.lean/32-exists_isHomogeneousOverEntries_smul_stackedDetProdCoords.md#frag-fcea5463), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c) +45 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

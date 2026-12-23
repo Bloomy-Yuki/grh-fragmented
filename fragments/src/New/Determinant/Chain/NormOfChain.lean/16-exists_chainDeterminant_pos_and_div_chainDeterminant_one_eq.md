@@ -38,6 +38,8 @@ content_hash: 7f9a84b74477
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`chainDeterminant`](05-fragment-and-1-more.md#frag-bd454c9d)
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`liftDeterminant`](03-liftDeterminant.md#frag-658b1da2)
@@ -80,7 +82,7 @@ theorem exists_chainDeterminant_pos_and_div_chainDeterminant_one_eq :
   obtain ⟨e, h_factor⟩ := D.exists_div_chainDeterminant_one_eq
   exact ⟨e, fun ϑ ↦ ⟨D.chainDeterminant_pos ϑ, D.liftDeterminant_pos ϑ, h_factor ϑ⟩⟩
 ```
-<sub>`frag:9d907874` · L438–456 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`chainDeterminant`](05-fragment-and-1-more.md#frag-bd454c9d), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`liftDeterminant`](03-liftDeterminant.md#frag-658b1da2), [`quotientRatio`](../Moduli.lean/18-quotientRatio.md#frag-f84d8140), [`targetDim`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c55362ea), [`exists_div_chainDeterminant_one_eq`](15-exists_div_chainDeterminant_one_eq.md#frag-696fe7b5), [`chainDeterminant_pos`](06-chainDeterminant_pos.md#frag-eb112249) +1 more</sub>
+<sub>`frag:9d907874` · L438–456 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`chainDeterminant`](05-fragment-and-1-more.md#frag-bd454c9d), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`liftDeterminant`](03-liftDeterminant.md#frag-658b1da2), [`quotientRatio`](../Moduli.lean/18-quotientRatio.md#frag-f84d8140), [`targetDim`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c55362ea) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

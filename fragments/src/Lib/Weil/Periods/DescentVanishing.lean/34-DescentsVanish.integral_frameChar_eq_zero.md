@@ -49,17 +49,24 @@ content_hash: 2e03bade657b
 - [`New.hyperbolicSplitting`](../../MixedModel/AdaptedSplitting.lean/03-New.hyperbolicSplitting.md#frag-4d9545e2) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`homSource`](../../DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`adaptedHomBasis`](../../MixedModel/AdaptedSplitting.lean/06-adaptedHomBasis.md#frag-a1e6e3fa) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`scaleIdele`](../../Construction/WeilData.lean/04-scaleIdele-and-1-more.md#frag-b518e7dd) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`Exchange.idemAdele`](../../../Adelic/Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`projOn`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`hyperbolicSigns`](../../MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`pairTheta`, `pairWeil`](../../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`G.toUnitary`](../../../Adelic/Unitary/Defs.lean/23-G.toUnitary.md#frag-121eb792) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`HasIntegrableTerms`, `thetaTerm`](../../DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-1a76f42d) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
 - [`hasIntegrableTerms_hyperbolicSplitting_of_isRapid`](32-hasIntegrableTerms_hyperbolicSplitting_of_isRapid.md#frag-ec7a5e0f)
 - [`isRapid_of_isCocompact`](../../../Adelic/AutomorphicForms/Basic.lean/32-isRapid_of_isCocompact.md#frag-c9b7d245) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`isCocompact_Gamma`](../../../Adelic/Reduction/DefiniteClassSums.lean/05-isCocompact_of_definite-and-2-more.md#frag-fd8b1602) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
+- [`centreCoeff`](../../../Adelic/Witt/IwasawaDecomposition.lean/18-centreCoeff.md#frag-63156215) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
+- [`centreCoeff_eq_integral_stabilizer`](17-centreCoeff_eq_integral_stabilizer.md#frag-7dfb4ab8)
 - [`mem_map_Gamma_secondBlock`](30-mem_map_Gamma_secondBlock.md#frag-0bd5600c)
+- [`homSlice`](../../DualPair/MixedModel.lean/09-homSlice.md#frag-ca6d01d2) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`exists_theta_homSlice_eq_mul_frameChar`](33-exists_theta_homSlice_eq_mul_frameChar.md#frag-32641020)
 - [`AutChar.spaceChar`](../../DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
@@ -67,7 +74,8 @@ content_hash: 2e03bade657b
 - [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`pairWeil_apply`](../../DualPair/WeilAction.lean/11-pairChar_apply-and-2-more.md#frag-fe02d217) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`G.onHom`](../../DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551) · `src/Lib/Weil/DualPair/Defs.lean`
-- [`thetaTerm`](../../DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-cc943f5b) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
+- [`homSlice_levi`](../../DualPair/MixedModel.lean/17-homSlice_levi.md#frag-09f7b7b4) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`kAdelic`](../../MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
 - [`DescentsVanish.integral_frameChar_mul_blockPeriod_eq_zero`](35-DescentsVanish.integral_frameChar_mul_blockPeriod_eq_zero.md#frag-c3c5487a)
@@ -177,7 +185,7 @@ TODO(agent): one line saying what this block is.
   simp only [h_term, integral_const_mul, mul_eq_zero_iff_left hc_ne] at h_int h_zero
   exact ⟨(integrable_const_mul_iff hc_ne.isUnit _).1 h_int, h_zero⟩
 ```
-<sub>`frag:39981acf` · L758–813 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`hyperbolicSpace`](../../MixedModel/IsotropicSplitting.lean/03-hyperbolicSpace.md#frag-6295ae0f), [`New.hyperbolicSplitting`](../../MixedModel/AdaptedSplitting.lean/03-New.hyperbolicSplitting.md#frag-4d9545e2), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`WeilData.upsilonU1`](../../DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`adaptedHomBasis`](../../MixedModel/AdaptedSplitting.lean/06-adaptedHomBasis.md#frag-a1e6e3fa) +25 more</sub>
+<sub>`frag:39981acf` · L758–813 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`hyperbolicSpace`](../../MixedModel/IsotropicSplitting.lean/03-hyperbolicSpace.md#frag-6295ae0f), [`New.hyperbolicSplitting`](../../MixedModel/AdaptedSplitting.lean/03-New.hyperbolicSplitting.md#frag-4d9545e2), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`WeilData.upsilonU1`](../../DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`homSource`](../../DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809) +34 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

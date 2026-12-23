@@ -54,7 +54,8 @@ content_hash: f2e86fba6764
 - [`IsReductionMod.exact`](../../Descent/TestCategory.lean/27-IsReductionMod.surjective-and-2-more.md#frag-9c82d692) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`IsReductionMod.comp_of_exact_of_comp`](03-IsReductionMod.comp_of_exact_of_comp.md#frag-3f65b2d8)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`primitivePeriodMap_isBijective`](13-primitivePeriodMap_isBijective.md#frag-345cf9a7)
 <!-- /frag:links -->
 
 <a id="frag-9fe3eebb"></a>

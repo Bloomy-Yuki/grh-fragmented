@@ -42,6 +42,7 @@ content_hash: 360ebb97895f
 
 **Used by:**
 - [`IsAbsIntegrallyClosed.isLocalization_away`](../../../Cohomology/ProperBaseChange/SubringSplitting.lean/11-IsAbsIntegrallyClosed.isLocalization_away.md#frag-316e176a) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
+- [`absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietorisExact`](../../../Cohomology/ProperBaseChange/SubringSplitting.lean/30-absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietor.md#frag-9badc9a3) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
 <!-- /frag:links -->
 
 <a id="frag-252c3cd9"></a>

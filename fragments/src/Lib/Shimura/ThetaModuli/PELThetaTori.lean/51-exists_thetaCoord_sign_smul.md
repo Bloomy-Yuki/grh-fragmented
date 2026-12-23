@@ -37,7 +37,11 @@ content_hash: 8c2cf7ad7324
 **Source:** [`src/Lib/Shimura/ThetaModuli/PELThetaTori.lean` L1017–1056](../../../../../../src/Lib/Shimura/ThetaModuli/PELThetaTori.lean#L1017-L1056) · **File overview:** [PELThetaTori.lean](README.md)
 
 **Depends on:**
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
 - [`thetaCoord`](44-thetaCoord.md#frag-668b7754)
+- [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e)
+- [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`lagrangianTheta_mem_thetaSpace_lagrangian`, `exists_smul_lagrangianTheta_eq`](43-lagrangianTheta_mem_thetaSpace_lagrangian-and-2-more.md#frag-f1810b7a)
 - [`lagrangianTheta`](42-lagrangianTheta.md#frag-9ef8e3a9)
 - [`latticeOver`, `multiplier`, `torsionLift`, `periodPoint`](23-latticeOver-and-4-more.md#frag-e472a704)
@@ -47,7 +51,8 @@ content_hash: 8c2cf7ad7324
 - [`thetaCoord_eq_normalizedShift`](48-thetaCoord_eq_normalizedShift.md#frag-93fb9d04)
 - [`ratLift`](19-PEL.rTorsion-and-1-more.md#frag-df734ee5)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`Variety.exists_isThetaStructure`](../FamilyFromPoints.lean/22-Variety.exists_isThetaStructure.md#frag-02aee4d4) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-52598a4c"></a>
@@ -66,7 +71,7 @@ lemma exists_thetaCoord_sign_smul (m : ℤˣ) :
     ∃ ε : ℂ, ∀ (z : V) (t : D.dualTorsion),
       x.thetaCoord t (m.val • z) = ε * x.thetaCoord (m.val • t) z := by
 ```
-<sub>`frag:52598a4c` · L1017–1022 · uses [`thetaCoord`](44-thetaCoord.md#frag-668b7754)</sub>
+<sub>`frag:52598a4c` · L1017–1022 · uses [`PEL`](03-PEL.md#frag-2cefcf8f), [`thetaCoord`](44-thetaCoord.md#frag-668b7754), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +124,7 @@ TODO(agent): one line saying what this block is.
       smul_eq_mul, h_reflect]
     simp [canonicalMultiplier, field]
 ```
-<sub>`frag:b85d695b` · L1024–1056 · uses [`lagrangianTheta_mem_thetaSpace_lagrangian`](43-lagrangianTheta_mem_thetaSpace_lagrangian-and-2-more.md#frag-f1810b7a), [`lagrangianTheta`](42-lagrangianTheta.md#frag-9ef8e3a9), [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e), [`ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b), [`exists_smul_lagrangianTheta_eq`](43-lagrangianTheta_mem_thetaSpace_lagrangian-and-2-more.md#frag-d3e28067), [`thetaCoord`](44-thetaCoord.md#frag-668b7754), [`ThetaTori.normalizedShift`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6) +6 more</sub>
+<sub>`frag:b85d695b` · L1024–1056 · uses [`lagrangianTheta_mem_thetaSpace_lagrangian`](43-lagrangianTheta_mem_thetaSpace_lagrangian-and-2-more.md#frag-f1810b7a), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`lagrangianTheta`](42-lagrangianTheta.md#frag-9ef8e3a9), [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

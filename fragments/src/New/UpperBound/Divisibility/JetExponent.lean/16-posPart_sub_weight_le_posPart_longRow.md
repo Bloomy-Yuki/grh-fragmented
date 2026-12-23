@@ -40,6 +40,7 @@ content_hash: 1d85c5effbf5
 - [`IsSmallNonsplit`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-dc8fde8f) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`Φ`, `x₁`, `x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-3469fc96) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsCollision`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-99307107) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`a`, `placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -79,7 +80,7 @@ lemma posPart_sub_weight_le_posPart_longRow (hj : j < D.m) (hp : D.IsSmallNonspl
         (if τ ∈ D.aPlaces ∩ S then (D.a / p ^ e : ℝ) else 0) +
         (if D.IsCollision p S τ e then (D.a / p ^ e : ℝ) else 0) + D.x ^ 60 := by
 ```
-<sub>`frag:75f41873` · L322–339 · uses [`IsSmallNonsplit`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-dc8fde8f), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-3469fc96), [`IsCollision`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-99307107), [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657) +3 more</sub>
+<sub>`frag:75f41873` · L322–339 · uses [`IsSmallNonsplit`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-dc8fde8f), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-3469fc96), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsCollision`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-99307107), [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

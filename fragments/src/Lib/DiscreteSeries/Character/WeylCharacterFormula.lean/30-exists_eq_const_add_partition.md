@@ -38,6 +38,7 @@ content_hash: 155263a7ec37
 
 **Depends on:**
 - [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`diagramWeight`](../../../GLn/SchurModule/Basic.lean/02-borelMul-and-9-more.md#frag-59c1a71c) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`diagramWeight_eq_succ_add`](../../../GLn/SchurModule/WeylKernel.lean/15-diagramWeight_eq_succ_add.md#frag-99b06597) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 
@@ -68,7 +69,7 @@ lemma exists_eq_const_add_partition (hν : IsKDominant ε (-l) ν)
         ν (q τ (Fin.rev ⟨k, hk⟩)) =
           e τ + diagramWeight (rankAt fun τ : ℤˣ ↦ {i : n // ε i = τ}) κ (τ, k) := by
 ```
-<sub>`frag:44a96072` · L532–544 · uses [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`diagramWeight`](../../../GLn/SchurModule/Basic.lean/02-borelMul-and-9-more.md#frag-59c1a71c)</sub>
+<sub>`frag:44a96072` · L532–544 · uses [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`diagramWeight`](../../../GLn/SchurModule/Basic.lean/02-borelMul-and-9-more.md#frag-59c1a71c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +113,7 @@ TODO(agent): one line saying what this block is.
       simp [h_succ, κ, h_antitone]
     linarith [ih hk']
 ```
-<sub>`frag:cd117fc7` · L546–569 · uses [`diagramWeight`](../../../GLn/SchurModule/Basic.lean/02-borelMul-and-9-more.md#frag-59c1a71c), [`diagramWeight_eq_succ_add`](../../../GLn/SchurModule/WeylKernel.lean/15-diagramWeight_eq_succ_add.md#frag-99b06597)</sub>
+<sub>`frag:cd117fc7` · L546–569 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`diagramWeight`](../../../GLn/SchurModule/Basic.lean/02-borelMul-and-9-more.md#frag-59c1a71c), [`diagramWeight_eq_succ_add`](../../../GLn/SchurModule/WeylKernel.lean/15-diagramWeight_eq_succ_add.md#frag-99b06597)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

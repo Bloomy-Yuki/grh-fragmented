@@ -40,6 +40,7 @@ content_hash: 96f16f2541f8
 - [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`twoBlock`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`substitutionLetterMatrix`, `letterConj`, `parityCofactor`](02-frobGenericMatrix-and-9-more.md#frag-4b1ffafb)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`letterMatrix`, `deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-cbd262de) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`parityCofactor_map`](05-parityCofactor_map.md#frag-ba413ebe)
 - [`letterMatrix_mul_parityCofactor_letterConj_mul`](04-letterMatrix_mul_parityCofactor_letterConj_mul.md#frag-18f5fd9e)
@@ -77,7 +78,7 @@ lemma substitutionLetterMatrix_map (χ : R →+* O) (h_levi : h ∈ levi W (twoB
           (fun (t : ZMod N) (d : ℕ) ↦ T.letterConj h t ((ψ t d).map χ)) s *
         T.letterMatrix s h := by
 ```
-<sub>`frag:0a739d65` · L207–224 · uses [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f), [`twoBlock`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3), [`substitutionLetterMatrix`](02-frobGenericMatrix-and-9-more.md#frag-4b1ffafb), [`letterMatrix`](../TwistingData.lean/05-P-and-9-more.md#frag-cbd262de), [`letterConj`](02-frobGenericMatrix-and-9-more.md#frag-e3643281)</sub>
+<sub>`frag:0a739d65` · L207–224 · uses [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f), [`twoBlock`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3), [`substitutionLetterMatrix`](02-frobGenericMatrix-and-9-more.md#frag-4b1ffafb), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`letterMatrix`](../TwistingData.lean/05-P-and-9-more.md#frag-cbd262de), [`letterConj`](02-frobGenericMatrix-and-9-more.md#frag-e3643281)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +120,7 @@ TODO(agent): one line saying what this block is.
   rw [map_apply, substitutionLetterMatrix, of_apply, ← map_apply (f := χ), h_prod]
   simp only [Matrix.mul_apply (M := _ * _), h_row]
 ```
-<sub>`frag:301b61f4` · L226–247 · uses [`parityCofactor`](02-frobGenericMatrix-and-9-more.md#frag-3f4918f6), [`letterMatrix`](../TwistingData.lean/05-P-and-9-more.md#frag-cbd262de), [`letterConj`](02-frobGenericMatrix-and-9-more.md#frag-e3643281), [`parityCofactor_map`](05-parityCofactor_map.md#frag-ba413ebe), [`letterMatrix_mul_parityCofactor_letterConj_mul`](04-letterMatrix_mul_parityCofactor_letterConj_mul.md#frag-18f5fd9e), [`substitutionLetterMatrix`](02-frobGenericMatrix-and-9-more.md#frag-4b1ffafb), [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3), [`letterMatrix_inv_apply_eq_zero`](06-letterMatrix_inv_apply_eq_zero.md#frag-08296811)</sub>
+<sub>`frag:301b61f4` · L226–247 · uses [`parityCofactor`](02-frobGenericMatrix-and-9-more.md#frag-3f4918f6), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`letterMatrix`](../TwistingData.lean/05-P-and-9-more.md#frag-cbd262de), [`letterConj`](02-frobGenericMatrix-and-9-more.md#frag-e3643281), [`parityCofactor_map`](05-parityCofactor_map.md#frag-ba413ebe), [`letterMatrix_mul_parityCofactor_letterConj_mul`](04-letterMatrix_mul_parityCofactor_letterConj_mul.md#frag-18f5fd9e), [`substitutionLetterMatrix`](02-frobGenericMatrix-and-9-more.md#frag-4b1ffafb), [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

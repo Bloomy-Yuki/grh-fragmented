@@ -37,6 +37,8 @@ content_hash: 43fe4122d286
 **Source:** [`src/Lib/Weil/Construction/WeilOperators.lean` L325–350](../../../../../../src/Lib/Weil/Construction/WeilOperators.lean#L325-L350) · **File overview:** [WeilOperators.lean](README.md)
 
 **Depends on:**
+- [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`weilRep`](12-weilRep.md#frag-8d8dcc3b)
 - [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
@@ -47,6 +49,8 @@ content_hash: 43fe4122d286
 - [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`modelInner_vacElem`](04-map_integrated_moveBy-and-1-more.md#frag-8c6f3329)
 - [`vacElem_apply`](../HeisenbergModel.lean/22-valueAt_apply-and-2-more.md#frag-54358e97) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`Rep.integrated`](../HeisenbergModel.lean/30-Rep.integrated.md#frag-c69c7eb2) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
 - [`dataInner_vacElem_omega_vacElem`](../AdelicRepresentation.lean/18-dataInner_vacElem_omega_vacElem.md#frag-b4c16f73) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -70,7 +74,7 @@ representation on `Model H` (the integrable v with v(x) = ∫ v(y) β(y,x) e(x�
 operator of `g` is the inverse of conj Δ(g): conj Δ(g) · (ω(g) e)(0) = 1. -/
 lemma conj_delta_mul_weilRep_vacElem : starRingEnd ℂ (A.Δ g) * weilRep A g vacElem 0 = 1 := by
 ```
-<sub>`frag:83e403f6` · L325–330 · uses [`weilRep`](12-weilRep.md#frag-8d8dcc3b), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696)</sub>
+<sub>`frag:83e403f6` · L325–330 · uses [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`weilRep`](12-weilRep.md#frag-8d8dcc3b), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +113,7 @@ TODO(agent): one line saying what this block is.
       _ = 1 := by rw [← h_eq, h_unit]
   simpa using congrArg (starRingEnd ℂ) h_one
 ```
-<sub>`frag:d369d9a8` · L332–350 · uses [`weilRep`](12-weilRep.md#frag-8d8dcc3b), [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696), [`heisenbergRep`](../HeisenbergModel.lean/18-heisenbergRep.md#frag-d04fe2e9), [`integrated_moveBy_vacElem_eq_smul`](05-integrated_moveBy_vacElem_eq_smul.md#frag-1f393aa1), [`modelInner_weilRep`](13-modelInner_weilRep.md#frag-c1a32771), [`weilRep_heisenbergOp`](14-weilRep_heisenbergOp-and-2-more.md#frag-9089e016), [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad) +2 more</sub>
+<sub>`frag:d369d9a8` · L332–350 · uses [`weilRep`](12-weilRep.md#frag-8d8dcc3b), [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696), [`heisenbergRep`](../HeisenbergModel.lean/18-heisenbergRep.md#frag-d04fe2e9), [`integrated_moveBy_vacElem_eq_smul`](05-integrated_moveBy_vacElem_eq_smul.md#frag-1f393aa1), [`modelInner_weilRep`](13-modelInner_weilRep.md#frag-c1a32771) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

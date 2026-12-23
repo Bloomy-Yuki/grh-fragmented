@@ -42,11 +42,13 @@ content_hash: 0d5b1477b3e4
 - [`virtualChars`](../../../General/Groups/CharacterTheory.lean/08-virtualChars.md#frag-a84b3dc0) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`induceClassFn`](../CosetRootChoice.lean/02-DescendsOnCoset-and-2-more.md#frag-6a65dedc) · `src/Lib/LocalGL/Shintani/CosetRootChoice.lean`
+- [`Hall.rankPart`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`exists_isRootChoice_GL`](08-exists_isRootChoice_GL.md#frag-16985e77)
 - [`IsClassFunction`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-1bd884ed) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`isClassFunction_of_mem_virtualChars`](../../../General/Groups/CharacterTheory.lean/18-isClassFunction_of_mem_virtualChars.md#frag-08e5856a) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`comp_mem_virtualChars`](../../../General/Groups/CharacterTheory.lean/17-comp_mem_virtualChars.md#frag-7dd38ae9) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`DescendsOnCoset.induce`](../CosetRootChoice.lean/21-DescendsOnCoset.induce.md#frag-f1a05546) · `src/Lib/LocalGL/Shintani/CosetRootChoice.lean`
+- [`IsRootChoice.restrict_subgroup`](../CosetRootChoice.lean/18-IsRootChoice.restrict_subgroup.md#frag-c3ed36d7) · `src/Lib/LocalGL/Shintani/CosetRootChoice.lean`
 - [`isClassFunction_evalGL`](05-Lift.hasCommonLift-and-4-more.md#frag-daf992b5)
 - [`classInner_evalGL_prod`](../../Green/HallAlgebra.lean/44-classInner_evalGL_prod.md#frag-8913fbf0) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 
@@ -85,7 +87,7 @@ lemma DescendsTo.induceClassFn_parabolic {ι : Type*} [Fintype ι] [LinearOrder 
     DescendsTo (induceClassFn rightHom P.subtype (∏ i : ι, Ψ i ∘ β i))
       (∏ i : ι, (Y i).rankPart (Nat.card {j // b j = i})) := by
 ```
-<sub>`frag:4360b538` · L348–368 · uses [`GalSemidirect`](02-galActionGL-and-5-more.md#frag-cae79d18), [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`blockHom`](../../../General/Groups/BesselGroups.lean/09-blockHom.md#frag-8b60c436), [`virtualChars`](../../../General/Groups/CharacterTheory.lean/08-virtualChars.md#frag-a84b3dc0), [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`DescendsTo`](02-galActionGL-and-5-more.md#frag-74c0cf67), [`induceClassFn`](../CosetRootChoice.lean/02-DescendsOnCoset-and-2-more.md#frag-6a65dedc)</sub>
+<sub>`frag:4360b538` · L348–368 · uses [`GalSemidirect`](02-galActionGL-and-5-more.md#frag-cae79d18), [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`blockHom`](../../../General/Groups/BesselGroups.lean/09-blockHom.md#frag-8b60c436), [`virtualChars`](../../../General/Groups/CharacterTheory.lean/08-virtualChars.md#frag-a84b3dc0), [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`DescendsTo`](02-galActionGL-and-5-more.md#frag-74c0cf67), [`induceClassFn`](../CosetRootChoice.lean/02-DescendsOnCoset-and-2-more.md#frag-6a65dedc), [`Hall.rankPart`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -133,7 +135,7 @@ TODO(agent): one line saying what this block is.
     rfl
   exact hY i σ hσ (β i s) (blockHom b i γ) (by simpa [hβ] using hs) h_pow
 ```
-<sub>`frag:586e4caa` · L370–397 · uses [`exists_isRootChoice_GL`](08-exists_isRootChoice_GL.md#frag-16985e77), [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`IsClassFunction`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-1bd884ed), [`isClassFunction_of_mem_virtualChars`](../../../General/Groups/CharacterTheory.lean/18-isClassFunction_of_mem_virtualChars.md#frag-08e5856a), [`comp_mem_virtualChars`](../../../General/Groups/CharacterTheory.lean/17-comp_mem_virtualChars.md#frag-7dd38ae9), [`DescendsOnCoset.induce`](../CosetRootChoice.lean/21-DescendsOnCoset.induce.md#frag-f1a05546), [`isClassFunction_evalGL`](05-Lift.hasCommonLift-and-4-more.md#frag-daf992b5), [`classInner_evalGL_prod`](../../Green/HallAlgebra.lean/44-classInner_evalGL_prod.md#frag-8913fbf0) +1 more</sub>
+<sub>`frag:586e4caa` · L370–397 · uses [`exists_isRootChoice_GL`](08-exists_isRootChoice_GL.md#frag-16985e77), [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`IsClassFunction`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-1bd884ed), [`isClassFunction_of_mem_virtualChars`](../../../General/Groups/CharacterTheory.lean/18-isClassFunction_of_mem_virtualChars.md#frag-08e5856a), [`comp_mem_virtualChars`](../../../General/Groups/CharacterTheory.lean/17-comp_mem_virtualChars.md#frag-7dd38ae9), [`DescendsOnCoset.induce`](../CosetRootChoice.lean/21-DescendsOnCoset.induce.md#frag-f1a05546), [`IsRootChoice.restrict_subgroup`](../CosetRootChoice.lean/18-IsRootChoice.restrict_subgroup.md#frag-c3ed36d7), [`isClassFunction_evalGL`](05-Lift.hasCommonLift-and-4-more.md#frag-daf992b5) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

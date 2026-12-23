@@ -37,6 +37,7 @@ content_hash: bb2ea5b80167
 
 **Depends on:**
 - [`shapiroH2`](06-shapiroZ1-and-2-more.md#frag-162331cf)
+- [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`exists_coset_section`](07-exists_coset_section.md#frag-bd9d13c9)
 
 **Used by:**
@@ -58,7 +59,7 @@ H²(Γ, Fun(Γ/U, M)) → H²(U, M), restriction followed by evaluation at the t
 injective. -/
 lemma shapiroH2_injective : Injective (M.shapiroH2 U) := by
 ```
-<sub>`frag:7aeb1286` · L185–188 · uses [`shapiroH2`](06-shapiroZ1-and-2-more.md#frag-162331cf)</sub>
+<sub>`frag:7aeb1286` · L185–188 · uses [`shapiroH2`](06-shapiroZ1-and-2-more.md#frag-162331cf), [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +110,7 @@ TODO(agent): one line saying what this block is.
   simp only [b, hc_at, h_ρ_st, h_st, h_t_mul, map_sub, map_add, mul_inv_rev, mul_smul]
   abel
 ```
-<sub>`frag:c307a92c` · L190–220 · uses [`exists_coset_section`](07-exists_coset_section.md#frag-bd9d13c9)</sub>
+<sub>`frag:c307a92c` · L190–220 · uses [`exists_coset_section`](07-exists_coset_section.md#frag-bd9d13c9), [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

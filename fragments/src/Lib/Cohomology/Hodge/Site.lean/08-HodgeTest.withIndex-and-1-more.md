@@ -40,6 +40,7 @@ content_hash: 4119c2bc3286
 - [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
 
 **Used by:**
+- [`DepthVanishing.subsingleton_of_isWeaklyRegular`](../DepthVanishing.lean/09-DepthVanishing.subsingleton_of_isWeaklyRegular.md#frag-b90ea75e) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
 - [`apply_tangent_sub_sum_eq_zero`](../FixedPointFormula.lean/17-apply_tangent_sub_sum_eq_zero.md#frag-b85b8f9c) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`map_constMap_eq_of_forall_affine_eq`](../FixedPointFormula.lean/23-map_constMap_eq_of_forall_affine_eq.md#frag-dbc13143) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`HodgeTest.withIndex_map_snd_single`](14-HodgeTest.withIndex_map_snd_single.md#frag-5c86ee1a)

@@ -37,8 +37,10 @@ content_hash: 4d424c033c61
 
 **Depends on:**
 - [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaObject`, `groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
-- [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`map`](../../../General/Geometry/PointsOfProperSchemes.lean/02-map.md#frag-57e53949) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
 - [`placeTorsion`, `placeTorsionMap`](../../CongruenceRelation/KernelReduction.lean/06-placeTorsion-and-1-more.md#frag-2535d930) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
 - [`IsLocalParameter`](07-IsLocalParameter.md#frag-5c182e5c)
@@ -82,7 +84,7 @@ lemma exists_isLocalParameter {p : NumberField.RingOfIntegers E} (hp : x.baseHom
       (s : B →ₐ[k] TrivSqZeroExt k k) (τ : B),
       IsLocalParameter L (Nat.card {t' : T // ν t' = 0}) u s τ := by
 ```
-<sub>`frag:1a668f44` · L226–247 · uses [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`map`](../../../General/Geometry/PointsOfProperSchemes.lean/02-map.md#frag-57e53949), [`placeTorsion`](../../CongruenceRelation/KernelReduction.lean/06-placeTorsion-and-1-more.md#frag-2535d930), [`placeTorsionMap`](../../CongruenceRelation/KernelReduction.lean/06-placeTorsion-and-1-more.md#frag-7cab8159), [`IsLocalParameter`](07-IsLocalParameter.md#frag-5c182e5c)</sub>
+<sub>`frag:1a668f44` · L226–247 · uses [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`map`](../../../General/Geometry/PointsOfProperSchemes.lean/02-map.md#frag-57e53949), [`placeTorsion`](../../CongruenceRelation/KernelReduction.lean/06-placeTorsion-and-1-more.md#frag-2535d930) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -143,7 +145,7 @@ TODO(agent): one line saying what this block is.
       val_map_eq := hs_map, fst_eq_zero := hτ_fst, snd_ne_zero := hτ_snd, pow_eq_zero := hN,
       dvd_of_fst_eq_zero := h_dvd, exists_lift := h_lift }⟩
 ```
-<sub>`frag:4fa62381` · L249–289 · uses [`exists_local_universal_point`](03-exists_local_universal_point.md#frag-6011b1e8), [`placeTorsion`](../../CongruenceRelation/KernelReduction.lean/06-placeTorsion-and-1-more.md#frag-2535d930), [`placeTorsionMap`](../../CongruenceRelation/KernelReduction.lean/06-placeTorsion-and-1-more.md#frag-7cab8159), [`map`](../../../General/Geometry/PointsOfProperSchemes.lean/02-map.md#frag-57e53949), [`placeTorsionMap_comp`](../../CongruenceRelation/KernelReduction.lean/07-placeTorsionMap_comp.md#frag-16d3d6b9), [`adjoin_eq_top_and_exists_algHom_eq_smul`](04-adjoin_eq_top_and_exists_algHom_eq_smul.md#frag-317fccd6)</sub>
+<sub>`frag:4fa62381` · L249–289 · uses [`exists_local_universal_point`](03-exists_local_universal_point.md#frag-6011b1e8), [`placeTorsion`](../../CongruenceRelation/KernelReduction.lean/06-placeTorsion-and-1-more.md#frag-2535d930), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`placeTorsionMap`](../../CongruenceRelation/KernelReduction.lean/06-placeTorsion-and-1-more.md#frag-7cab8159), [`map`](../../../General/Geometry/PointsOfProperSchemes.lean/02-map.md#frag-57e53949), [`placeTorsionMap_comp`](../../CongruenceRelation/KernelReduction.lean/07-placeTorsionMap_comp.md#frag-16d3d6b9) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

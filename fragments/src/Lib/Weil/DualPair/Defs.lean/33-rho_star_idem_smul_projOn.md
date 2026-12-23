@@ -41,6 +41,7 @@ content_hash: 4b964917ff9d
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`places`](12-ResidueRing-and-5-more.md#frag-06262d03)
+- [`Modulus`](11-Modulus.md#frag-3acaf0aa)
 - [`projOn`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`schrodingerOp`](../../MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`selfDualAddChar`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
@@ -77,7 +78,7 @@ lemma rho_star_idem_smul_projOn {s : n → ℤˣ} (V : Space E n s) (f : 𝒮 V)
         (fun x : n → 𝔸f E ↦ selfDualAddChar E (star y ⬝ᵥ idem 𝔪.places • x) *
           boxIndicator n 𝔪.places x) f := by
 ```
-<sub>`frag:2cbcc9a6` · L661–671 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`places`](12-ResidueRing-and-5-more.md#frag-06262d03), [`projOn`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600) +3 more</sub>
+<sub>`frag:2cbcc9a6` · L661–671 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`places`](12-ResidueRing-and-5-more.md#frag-06262d03), [`Modulus`](11-Modulus.md#frag-3acaf0aa) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +108,7 @@ TODO(agent): one line saying what this block is.
         (V.schrodingerOp_schrodingerAct_boxIndicator 𝔪.isConjDisjoint_places _ f).symm
     _ = _ := by rw [IsSchwartzBruhat.schrodingerAct_star_idem_smul 𝔪.isConjDisjoint_places]
 ```
-<sub>`frag:f051c13f` · L673–682 · uses [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`places`](12-ResidueRing-and-5-more.md#frag-06262d03), [`idem_conjClosure_eq_add_star`](../../MixedModel/SchwartzBruhat.lean/19-idem_mul_star-and-1-more.md#frag-7ffd3292), [`isConjDisjoint_places`](19-isGenerator_generator-and-3-more.md#frag-e3975637), [`idem_mul_star`](../../MixedModel/SchwartzBruhat.lean/19-idem_mul_star-and-1-more.md#frag-bd63f8c7), [`idem_mul_self`](../../../Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c) +6 more</sub>
+<sub>`frag:f051c13f` · L673–682 · uses [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`places`](12-ResidueRing-and-5-more.md#frag-06262d03), [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`idem_conjClosure_eq_add_star`](../../MixedModel/SchwartzBruhat.lean/19-idem_mul_star-and-1-more.md#frag-7ffd3292), [`isConjDisjoint_places`](19-isGenerator_generator-and-3-more.md#frag-e3975637), [`idem_mul_star`](../../MixedModel/SchwartzBruhat.lean/19-idem_mul_star-and-1-more.md#frag-bd63f8c7), [`idem_mul_self`](../../../Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,7 +36,9 @@ content_hash: 69739b27ab60
 **Source:** [`src/Lib/Shimura/Deformation/TangentBound.lean` L71–82](../../../../../../src/Lib/Shimura/Deformation/TangentBound.lean#L71-L82) · **File overview:** [TangentBound.lean](README.md)
 
 **Depends on:**
-- [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`groupScheme`, `ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`Variety.sqZeroReduction`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-8f93b76a) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
 - [`isGroupBaseChange`](../../ThetaModuli/ThetaFamilyRigidity.lean/04-isGroupBaseChange.md#frag-5a5662c8) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 
@@ -70,7 +72,7 @@ def AgreeModEps (T : Over (Spec (of (TrivSqZeroExt k k)))) (y : T ⟶ x.groupSch
     x.isGroupBaseChange.pointEquiv (t ≫ y) =
       homMk (𝟙 (Spec B)) ≫ x'.isGroupBaseChange.pointEquiv (t ≫ y')
 ```
-<sub>`frag:1f99da12` · L71–82 · uses [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`Variety.sqZeroReduction`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-8f93b76a), [`isGroupBaseChange`](../../ThetaModuli/ThetaFamilyRigidity.lean/04-isGroupBaseChange.md#frag-5a5662c8)</sub>
+<sub>`frag:1f99da12` · L71–82 · uses [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`Variety.sqZeroReduction`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-8f93b76a), [`isGroupBaseChange`](../../ThetaModuli/ThetaFamilyRigidity.lean/04-isGroupBaseChange.md#frag-5a5662c8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

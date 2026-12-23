@@ -36,6 +36,8 @@ content_hash: 5eb6a2eeffc8
 **Source:** [`src/Lib/PadicComparison/HodgeTate/Map.lean` L477–500](../../../../../../src/Lib/PadicComparison/HodgeTate/Map.lean#L477-L500) · **File overview:** [Map.lean](README.md)
 
 **Depends on:**
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HodgeH`, `HodgeH.map`](../../../Cohomology/Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-666c807b) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`hodgeTateMap`](16-hodgeTateMap.md#frag-6a86489d)
 - [`PairH.map`](17-PairH.map.md#frag-4f4f19f5)
@@ -50,6 +52,8 @@ content_hash: 5eb6a2eeffc8
 - [`HodgeTest.sqZeroExt`](../../../Cohomology/Hodge/Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`comp_assoc_of_eq`](../../../Cohomology/Hodge/CupProduct.lean/21-smul_eq_comp-and-6-more.md#frag-0bf2fdad) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`Comparison.pull_comp_restrictAlong`](../../../Cohomology/Hodge/CupProduct.lean/33-Comparison.pull_comp_restrictAlong.md#frag-3bee3e64) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`Comparison.pull`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`_root_.CategoryTheory.Abelian.Ext.toTotalH`](../../../Cohomology/Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-24bbc14a) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
 - [`New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet`](../../../Cohomology/PointClass/LinearIndependence.lean/17-New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet.md#frag-9f2d6803) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
@@ -75,7 +79,7 @@ of `λ_h x`. -/
 lemma hodgeTateMap_map {q h : ℕ} (α : N' ⟶ N) (x : HodgeH N q) :
     hodgeTateMap h (HodgeH.map α x) = PairH.map α (hodgeTateMap h x) := by
 ```
-<sub>`frag:549c3870` · L477–481 · uses [`HodgeH`](../../../Cohomology/Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`hodgeTateMap`](16-hodgeTateMap.md#frag-6a86489d), [`HodgeH.map`](../../../Cohomology/Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-38512370), [`PairH.map`](17-PairH.map.md#frag-4f4f19f5)</sub>
+<sub>`frag:549c3870` · L477–481 · uses [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HodgeH`](../../../Cohomology/Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`hodgeTateMap`](16-hodgeTateMap.md#frag-6a86489d), [`HodgeH.map`](../../../Cohomology/Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-38512370), [`PairH.map`](17-PairH.map.md#frag-4f4f19f5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +117,7 @@ TODO(agent): one line saying what this block is.
         x).toTotalH (contractionPow h))
   simpa [Ext.mapExactFunctor_mk₀] using h_nat.symm
 ```
-<sub>`frag:c7b36a58` · L483–500 · uses [`TotalH.comp`](../../../Cohomology/Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`restrictAlong`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`pairAlg`](08-pairAlg.md#frag-a1174d6e), [`Comparison.restrict`](../../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`toHodgeTest`](04-testMap-and-6-more.md#frag-551ddaa1), [`hodgeCoeff`](../../../Cohomology/Hodge/Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`toSqZero`](09-toSqZero-and-4-more.md#frag-55a14bf8), [`contractionPow`](11-contractionPow.md#frag-979713fa) +3 more</sub>
+<sub>`frag:c7b36a58` · L483–500 · uses [`TotalH.comp`](../../../Cohomology/Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`restrictAlong`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`pairAlg`](08-pairAlg.md#frag-a1174d6e), [`Comparison.restrict`](../../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`toHodgeTest`](04-testMap-and-6-more.md#frag-551ddaa1), [`hodgeCoeff`](../../../Cohomology/Hodge/Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`toSqZero`](09-toSqZero-and-4-more.md#frag-55a14bf8), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

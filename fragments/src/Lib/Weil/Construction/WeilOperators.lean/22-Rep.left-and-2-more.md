@@ -37,13 +37,22 @@ content_hash: 1fe717cbd311
 
 **Depends on:**
 - [`Rep`](../HeisenbergModel.lean/03-Rep.md#frag-1119c5ba) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`OrthogonalSum`](20-OrthogonalSum.md#frag-5e1c7efb)
 - [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`heisenbergRep`](../HeisenbergModel.lean/18-heisenbergRep.md#frag-d04fe2e9) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`Rep.integrated`](../HeisenbergModel.lean/30-Rep.integrated.md#frag-c69c7eb2) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
+- [`boxProd_integrated`](../ProductsAndTransport.lean/08-boxProd_integrated.md#frag-32f293b6) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
+- [`heisenbergRep_left_rho`](../VacuumProjections.lean/02-heisenbergRep_left_rho-and-2-more.md#frag-f077ee79) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`rho_integrated`](../VacuumProjections.lean/05-rho_integrated.md#frag-c8cee2e8) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`Rep.integrated_tmul`](29-Rep.integrated_tmul.md#frag-185ce396)
+- [`realBoxProd_realHeisenbergOp_vacVector`](../../../SiegelWeil/Tower/TestVector.lean/14-realBoxProd_realHeisenbergOp_vacVector.md#frag-1fd80c29) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`boxProd`](../ProductsAndTransport.lean/06-boxProd.md#frag-fde710aa) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
+- [`integrated_integrated`](../VacuumProjections.lean/14-integrated_integrated.md#frag-b9284621) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`omega_integrated`](../VacuumProjections.lean/15-omega_integrated.md#frag-a081f1ce) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`OrthogonalSum.tmul_apply`](25-OrthogonalSum.tmul_apply.md#frag-3ce41453)
 - [`OrthogonalSum.modelInner_tmul`](26-OrthogonalSum.modelInner_tmul.md#frag-c017a811)
 - [`OrthogonalSum.norm_tmul`](27-OrthogonalSum.norm_tmul.md#frag-6990ae07)
@@ -51,6 +60,8 @@ content_hash: 1fe717cbd311
 - [`OrthogonalSum.tmul_vacElem`](30-OrthogonalSum.tmul_vacElem.md#frag-a6e87acd)
 - [`OrthogonalSum.heisenbergOp_tmul`, `OrthogonalSum.heisenbergOp_equiv_vacElem`](31-OrthogonalSum.heisenbergOp_tmul-and-1-more.md#frag-a206826a)
 - [`OrthogonalSum.exists_restriction`](32-OrthogonalSum.exists_restriction.md#frag-cd9b3ff9)
+- [`realBoxProd`](../../Fock/Basic.lean/30-realBoxProd.md#frag-3e8ce089) · `src/Lib/Weil/Fock/Basic.lean`
+- [`dataInner_integrated`](../../MixedModel/RealTheta.lean/03-dataInner_integrated.md#frag-795261ad) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 <!-- /frag:links -->
 
 <a id="frag-44cf7cde"></a>
@@ -73,7 +84,7 @@ def Rep.left : H₁.Rep X where
   norm_map := by simp [norm_map]
   cont := by fun_prop
 ```
-<sub>`frag:44cf7cde` · L534–543 · uses [`Rep`](../HeisenbergModel.lean/03-Rep.md#frag-1119c5ba), [`OrthogonalSum`](20-OrthogonalSum.md#frag-5e1c7efb)</sub>
+<sub>`frag:44cf7cde` · L534–543 · uses [`Rep`](../HeisenbergModel.lean/03-Rep.md#frag-1119c5ba), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`OrthogonalSum`](20-OrthogonalSum.md#frag-5e1c7efb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +112,7 @@ def Rep.right : H₂.Rep X where
   norm_map := by simp [norm_map]
   cont := by fun_prop
 ```
-<sub>`frag:26b78b61` · L546–553 · uses [`Rep`](../HeisenbergModel.lean/03-Rep.md#frag-1119c5ba), [`OrthogonalSum`](20-OrthogonalSum.md#frag-5e1c7efb)</sub>
+<sub>`frag:26b78b61` · L546–553 · uses [`Rep`](../HeisenbergModel.lean/03-Rep.md#frag-1119c5ba), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`OrthogonalSum`](20-OrthogonalSum.md#frag-5e1c7efb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +139,7 @@ integral `∫ v(y₁) ρ(φ(y₁, 0)) (∫ w(y₂) ρ(φ(0, y₂)) e dμ₂) dμ
 noncomputable def OrthogonalSum.tmul : Model H₁ →L[ℂ] Model H₂ →L[ℂ] Model H :=
   ((heisenbergRep.left S).integrated.flip ∘L (heisenbergRep.right S).integrated.flip vacElem).flip
 ```
-<sub>`frag:e3e39053` · L556–562 · uses [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`heisenbergRep`](../HeisenbergModel.lean/18-heisenbergRep.md#frag-d04fe2e9), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696)</sub>
+<sub>`frag:e3e39053` · L556–562 · uses [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`heisenbergRep`](../HeisenbergModel.lean/18-heisenbergRep.md#frag-d04fe2e9), [`OrthogonalSum`](20-OrthogonalSum.md#frag-5e1c7efb), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696), [`Rep.integrated`](../HeisenbergModel.lean/30-Rep.integrated.md#frag-c69c7eb2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

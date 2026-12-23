@@ -50,6 +50,7 @@ content_hash: 7e2d8b0fbbcf
 - [`placeOver`](../../GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`restrictTo`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`QZChar.eq_zero_of_unramified_off`](../../Global/ExistenceTheorem.lean/09-QZChar.eq_zero_of_unramified_off.md#frag-073c79a4) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`IsComplexConj.cyclotomicCharMod_eq_neg_one`](../../Global/AlbertBrauerHasseNoether.lean/08-IsComplexConj.cyclotomicCharMod_eq_neg_one.md#frag-5eae17c9) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`cocycleKer`](../../Places/DecompositionCompletion.lean/21-cocycleKer.md#frag-0fcfb68b) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 
 **Used by:**
@@ -155,7 +156,7 @@ TODO(agent): one line saying what this block is.
   have h_prod : z ((g : G ⧸ U).out⁻¹ * g) = 0 := h_zero ⟨_, by simp [← QuotientGroup.eq]⟩
   exact ((cocycleKer V.ρ hz_mul).mul_mem_cancel_left (h_coset g)).1 h_prod
 ```
-<sub>`frag:cc5cbe23` · L169–226 · uses [`exists_openNormalSubgroup_apply_eq`](../../Places/LocalFields.lean/21-exists_openNormalSubgroup_apply_eq.md#frag-5a5d7895), [`cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`isOpen_ker_cyclotomicCharMod`](../../Places/DecompositionCyclotomic.lean/20-isOpen_ker_cyclotomicCharMod.md#frag-406d6e8a), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`tendsto_place_comap_cofinite`](../../../Adelic/Adeles/Basic.lean/25-tendsto_place_comap_cofinite.md#frag-97d1dad9), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`idelesUnitOff`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1) +8 more</sub>
+<sub>`frag:cc5cbe23` · L169–226 · uses [`exists_openNormalSubgroup_apply_eq`](../../Places/LocalFields.lean/21-exists_openNormalSubgroup_apply_eq.md#frag-5a5d7895), [`cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`isOpen_ker_cyclotomicCharMod`](../../Places/DecompositionCyclotomic.lean/20-isOpen_ker_cyclotomicCharMod.md#frag-406d6e8a), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`tendsto_place_comap_cofinite`](../../../Adelic/Adeles/Basic.lean/25-tendsto_place_comap_cofinite.md#frag-97d1dad9), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`idelesUnitOff`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

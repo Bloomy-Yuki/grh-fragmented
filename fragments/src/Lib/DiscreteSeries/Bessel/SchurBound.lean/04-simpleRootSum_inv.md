@@ -37,6 +37,8 @@ content_hash: 111e1d81de10
 
 **Depends on:**
 - [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`simpleRootSum`](../../Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`simpleRootSum_mul`](../../Bruhat/FloorGroups.lean/50-simpleRootSum_mul.md#frag-717a8885) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`simpleRootSum_eq_zero_of_mem_besselH`](../../Bruhat/FloorGroups.lean/53-simpleRootSum_eq_zero_of_mem_besselH-and-1-more.md#frag-1ff7b49d) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -64,7 +66,7 @@ lemma simpleRootSum_inv (u : T.G) (hu : u ∈ besselS) : simpleRootSum u⁻¹ = 
 
 end New.Filling
 ```
-<sub>`frag:422de094` · L90–97 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`simpleRootSum`](../../Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02), [`simpleRootSum_mul`](../../Bruhat/FloorGroups.lean/50-simpleRootSum_mul.md#frag-717a8885), [`simpleRootSum_eq_zero_of_mem_besselH`](../../Bruhat/FloorGroups.lean/53-simpleRootSum_eq_zero_of_mem_besselH-and-1-more.md#frag-1ff7b49d)</sub>
+<sub>`frag:422de094` · L90–97 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`simpleRootSum`](../../Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02), [`simpleRootSum_mul`](../../Bruhat/FloorGroups.lean/50-simpleRootSum_mul.md#frag-717a8885), [`simpleRootSum_eq_zero_of_mem_besselH`](../../Bruhat/FloorGroups.lean/53-simpleRootSum_eq_zero_of_mem_besselH-and-1-more.md#frag-1ff7b49d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

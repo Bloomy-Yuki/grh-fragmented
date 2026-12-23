@@ -38,6 +38,7 @@ content_hash: f82fc6aea829
 
 **Depends on:**
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`relDifferentGen`](../../Field/PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`relDifferent_spec`](../../Field/PrimeDecomposition.lean/15-relDifferent_spec.md#frag-e90044ac) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
@@ -64,7 +65,7 @@ lemma exists_coe_eq_trace_of_isIntegral {z : P.E s}
     (hz : IsIntegral ℤ (z * (P.relDifferentGen s).val)) :
     ∃ c : 𝓞 P.K, (c : P.K) = Algebra.trace P.K (P.E s) z := by
 ```
-<sub>`frag:0c177fcf` · L218–222 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`relDifferentGen`](../../Field/PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037)</sub>
+<sub>`frag:0c177fcf` · L218–222 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`relDifferentGen`](../../Field/PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ TODO(agent): one line saying what this block is.
   exact Submodule.mem_one.1
     ((differentialIdeal_le_iff (K := P.K) (L := P.E s) h_bot).1 h_le ⟨z, h_mem, rfl⟩)
 ```
-<sub>`frag:4c35b346` · L224–235 · uses [`relDifferent_spec`](../../Field/PrimeDecomposition.lean/15-relDifferent_spec.md#frag-e90044ac), [`isPrimitiveRoot_zetaInt`](../../Field/PrimeDecomposition.lean/06-coe_zetaInt-and-1-more.md#frag-aef9ba3b), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`relDifferentGen`](../../Field/PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282), [`relDifferentGen_ne_zero`](../../Field/PrimeDecomposition.lean/17-relDifferentGen_dvd_q1-and-5-more.md#frag-2c532f05)</sub>
+<sub>`frag:4c35b346` · L224–235 · uses [`relDifferent_spec`](../../Field/PrimeDecomposition.lean/15-relDifferent_spec.md#frag-e90044ac), [`isPrimitiveRoot_zetaInt`](../../Field/PrimeDecomposition.lean/06-coe_zetaInt-and-1-more.md#frag-aef9ba3b), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`relDifferentGen`](../../Field/PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282), [`relDifferentGen_ne_zero`](../../Field/PrimeDecomposition.lean/17-relDifferentGen_dvd_q1-and-5-more.md#frag-2c532f05)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

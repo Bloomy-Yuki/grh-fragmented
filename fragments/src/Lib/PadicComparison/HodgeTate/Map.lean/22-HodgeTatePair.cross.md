@@ -53,6 +53,7 @@ content_hash: bb2f9a4bcd6a
 - [`homClass_comp`](../../../Cohomology/Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-724bccf2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`TotalH.comp`](../../../Cohomology/Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`abTensor_hom_ext`](../../../Cohomology/Hodge/CupProduct.lean/05-abTensor_hom_ext.md#frag-babb4b55) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`_root_.CategoryTheory.Functor.mulPairing`](../../../Cohomology/Hodge/Site.lean/12-hodgeCoeff-and-2-more.md#frag-3711217f) · `src/Lib/Cohomology/Hodge/Site.lean`
 
 **Used by:**
 - [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
@@ -89,7 +90,7 @@ def HodgeTatePair.cross {M L : AbFunctor HodgeTatePair} [HasFlatValues M]
     refine congrArg (comp (x.cup y)) (congrArg TotalH.homClass ?_)
     exact abTensor_hom_ext fun _ _ _ ↦ congrArg _ (smul_mul_assoc ..)
 ```
-<sub>`frag:586db465` · L520–537 · uses [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`HodgeTatePair`](02-HodgeTatePair-and-1-more.md#frag-6f042b04), [`HasFlatValues`](../../../Cohomology/Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1), [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`scalarCoeff`](09-toSqZero-and-4-more.md#frag-79401dfe), [`abTensor`](../../../Cohomology/Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054), [`homClass`](../../../Cohomology/Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-a1bcd739), [`toTest`](04-testMap-and-6-more.md#frag-0e2d4425) +9 more</sub>
+<sub>`frag:586db465` · L520–537 · uses [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`HodgeTatePair`](02-HodgeTatePair-and-1-more.md#frag-6f042b04), [`HasFlatValues`](../../../Cohomology/Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1), [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`scalarCoeff`](09-toSqZero-and-4-more.md#frag-79401dfe), [`abTensor`](../../../Cohomology/Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054), [`homClass`](../../../Cohomology/Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-a1bcd739), [`toTest`](04-testMap-and-6-more.md#frag-0e2d4425) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

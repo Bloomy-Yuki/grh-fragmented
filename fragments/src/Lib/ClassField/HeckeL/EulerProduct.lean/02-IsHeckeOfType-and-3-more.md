@@ -37,8 +37,8 @@ content_hash: 61fc9e54e7fc
 
 **Depends on:**
 - [`PlaceEmbedding`](../../../Adelic/Adeles/Basic.lean/02-PlaceEmbedding.md#frag-52b243d0) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`principalIdele`, `locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac) · `src/Lib/ClassField/Places/Ideles.lean`
-- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635) · `src/Lib/Adelic/Adeles/Basic.lean`
 
@@ -156,7 +156,7 @@ def IsHeckeOfType [PlaceEmbedding K] : Prop :=
   ψ.ker.IsOpen ∧
   ∀ x : Kˣ, ψ (principalIdele x) * ∏ w : InfinitePlace K, (Φ w x.val / ‖Φ w x‖) ^ n w = 1
 ```
-<sub>`frag:335c293e` · L51–57 · uses [`PlaceEmbedding`](../../../Adelic/Adeles/Basic.lean/02-PlaceEmbedding.md#frag-52b243d0), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac)</sub>
+<sub>`frag:335c293e` · L51–57 · uses [`PlaceEmbedding`](../../../Adelic/Adeles/Basic.lean/02-PlaceEmbedding.md#frag-52b243d0), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -180,7 +180,7 @@ valuation `1`, read as finite ideles by `New.locIdele v`. -/
 def CharUnramifiedAt (v : FinPlace K) : Prop :=
   ∀ u : (LocField v)ˣ, Valued.v u.val = 1 → ψ (locIdele v u) = 1
 ```
-<sub>`frag:a1a1f88d` · L60–63 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23)</sub>
+<sub>`frag:a1a1f88d` · L60–63 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -204,7 +204,7 @@ chosen uniformiser `uniformizer v` of `K_v`, and `v ∈ S` to `0`. -/
 def heckeCoeff (S : Set (FinPlace K)) : FinPlace K → ℂ :=
   indicator Sᶜ fun v : FinPlace K ↦ (ψ (locIdele v (uniformizer v))).val
 ```
-<sub>`frag:aca1c5e7` · L66–69 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635)</sub>
+<sub>`frag:aca1c5e7` · L66–69 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

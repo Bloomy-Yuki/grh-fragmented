@@ -37,15 +37,21 @@ content_hash: c12ea4913602
 **Source:** [`src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean` L364–418](../../../../../../src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean#L364-L418) · **File overview:** [RowsAndColumnsFromLabels.lean](README.md)
 
 **Depends on:**
-- [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a) · `src/Lib/General/Algebra/AdicCompletion.lean`
+- [`PadicIso`, `ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`IsLiftSetting`](../SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`IsPrimitivePolynomial`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/02-IsPrimitivePolynomial.md#frag-bbc82503) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`chiMLocal`](../../../Derivatives/Field/ChosenPlaces.lean/09-chiMLocal.md#frag-04eedf07) · `src/New/Derivatives/Field/ChosenPlaces.lean`
-- [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsCommonRootPower`](10-IsCommonRootPower.md#frag-75790389)
 - [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`IsLiftSetting.isChosen_chosenPlace`](../SelmerHypotheses.lean/37-IsLiftSetting.card_le-and-2-more.md#frag-5ff93e76) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`placesAboveM`](../SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-e8697966) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`_root_.New.Data.IsChosen.mem_placesAboveM`](../SelmerHypotheses.lean/06-_root_.New.Data.IsChosen.mem_placesAboveM-and-1-more.md#frag-7c625dd4) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`card_ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`q_eq_levelPrime`](../../../Derivatives/Field/ChosenPlaces.lean/05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-c0e96e76) · `src/New/Derivatives/Field/ChosenPlaces.lean`
@@ -54,6 +60,7 @@ content_hash: c12ea4913602
 - [`scaledTypePoly`](../SelmerHypotheses.lean/32-normalisedRep-and-1-more.md#frag-52c2c0eb) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`IsPrimitivePolynomial.scaleRoots`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/04-IsPrimitivePolynomial.scaleRoots.md#frag-0a4651b1) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`charName_pow_eq_one`](../../../../Lib/LocalGL/Green/TauFunctions.lean/16-charName_symm_apply-and-3-more.md#frag-5624881b) · `src/Lib/LocalGL/Green/TauFunctions.lean`
+- [`IsPrimitivePolynomial.isPrimitiveRoot_prod_aroots_and_exists_pow_eq`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/07-IsPrimitivePolynomial.isPrimitiveRoot_prod_aroots_and_exists.md#frag-6f7cc622) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`root_pow_card_pow_eq_self_iff`](../../../../Lib/General/NumberTheory/FrobeniusOrbits.lean/09-pow_pred_eq_one_iff-and-2-more.md#frag-8b1108de) · `src/Lib/General/NumberTheory/FrobeniusOrbits.lean`
 - [`exists_pow_card_pow_eq_of_root`](../../../../Lib/General/NumberTheory/FrobeniusOrbits.lean/13-exists_pow_card_pow_eq_of_root-and-1-more.md#frag-a731bf2c) · `src/Lib/General/NumberTheory/FrobeniusOrbits.lean`
 - [`injOn_Iio_pow_card_pow_of_isPrimitiveRoot`](../../../../Lib/LocalGL/Green/LabelCharacters.lean/22-injOn_Iio_pow_card_pow_of_isPrimitiveRoot.md#frag-1949777a) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
@@ -88,7 +95,7 @@ lemma IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynomial (hc : IsLi
     ∃ (e : ℕ) (y : AlgebraicClosure (ResField (O.chosenPlace i))),
       IsCommonRootPower ℓ O c i j e y := by
 ```
-<sub>`frag:43f3ad3b` · L364–379 · uses [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`IsLiftSetting`](../SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e), [`IsPrimitivePolynomial`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/02-IsPrimitivePolynomial.md#frag-bbc82503), [`chiMLocal`](../../../Derivatives/Field/ChosenPlaces.lean/09-chiMLocal.md#frag-04eedf07), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`IsCommonRootPower`](10-IsCommonRootPower.md#frag-75790389)</sub>
+<sub>`frag:43f3ad3b` · L364–379 · uses [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`IsLiftSetting`](../SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -146,7 +153,7 @@ TODO(agent): one line saying what this block is.
     grw [dvd_pow_self (P.q₂ D.towerExp) two_ne_zero, h_Mω_sq, h_prod.dvd_of_pow_eq_one x hx]
     exact dvd_mul_left x j
 ```
-<sub>`frag:79e698f6` · L381–418 · uses [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`IsLiftSetting.isChosen_chosenPlace`](../SelmerHypotheses.lean/37-IsLiftSetting.card_le-and-2-more.md#frag-5ff93e76), [`placesAboveM`](../SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-e8697966), [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`card_ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793), [`q_eq_levelPrime`](../../../Derivatives/Field/ChosenPlaces.lean/05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-c0e96e76), [`dvd_levelPrime_sub_one`](../../../Reduction/Data/Magnitudes.lean/06-dvd_levelPrime_sub_one-and-2-more.md#frag-9d98c48b) +8 more</sub>
+<sub>`frag:79e698f6` · L381–418 · uses [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsLiftSetting.isChosen_chosenPlace`](../SelmerHypotheses.lean/37-IsLiftSetting.card_le-and-2-more.md#frag-5ff93e76), [`placesAboveM`](../SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-e8697966), [`_root_.New.Data.IsChosen.mem_placesAboveM`](../SelmerHypotheses.lean/06-_root_.New.Data.IsChosen.mem_placesAboveM-and-1-more.md#frag-7c625dd4) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

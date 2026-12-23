@@ -37,6 +37,8 @@ content_hash: 53cdfe56100e
 
 **Depends on:**
 - [`GridIndex`](02-GridIndex.md#frag-8e6efd31)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`BlockIndex`](../LabelsAndIndexTypes.lean/12-BlockIndex-and-1-more.md#frag-04eb69f1) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -56,7 +58,7 @@ TODO(agent): one line saying what this block is.
 lemma gridIndex_false (j : ℕ) :
     D.GridIndex false i j = BlockIndex (BlockIndex D.RowIndex (Fin D.t) i) (Fin D.t) j := rfl
 ```
-<sub>`frag:2ec245e9` · L61–62 · uses [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`BlockIndex`](../LabelsAndIndexTypes.lean/12-BlockIndex-and-1-more.md#frag-04eb69f1), [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc)</sub>
+<sub>`frag:2ec245e9` · L61–62 · uses [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`BlockIndex`](../LabelsAndIndexTypes.lean/12-BlockIndex-and-1-more.md#frag-04eb69f1), [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -80,7 +82,7 @@ with `i` blocks `Fin (D.t + 1)` and then `j` blocks `Fin (D.t - 1)`. -/
 lemma gridIndex_true (j : ℕ) : D.GridIndex true i j =
     BlockIndex (BlockIndex (D.RowIndex ⊕ Unit) (Fin (D.t + 1)) i) (Fin (D.t - 1)) j := rfl
 ```
-<sub>`frag:493be356` · L65–68 · uses [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`BlockIndex`](../LabelsAndIndexTypes.lean/12-BlockIndex-and-1-more.md#frag-04eb69f1), [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc)</sub>
+<sub>`frag:493be356` · L65–68 · uses [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`BlockIndex`](../LabelsAndIndexTypes.lean/12-BlockIndex-and-1-more.md#frag-04eb69f1), [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

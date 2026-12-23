@@ -39,6 +39,7 @@ content_hash: 691a99e85be2
 
 **Depends on:**
 - [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`zeroTermLattice`](11-zeroTermLattice.md#frag-f3734f74)
 - [`selfDualAddChar`, `_root_.New.stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
@@ -66,7 +67,7 @@ lemma mem_zeroTermLattice_iff_selfDualAddChar (D : V.Splitting V₀ p) {w : n₀
   obtain ⟨g, hg⟩ := exists_zeroTermLattice_eq_map D
   simpa only [hg] using mem_map_stdLattice_iff_selfDualAddChar g
 ```
-<sub>`frag:1533c105` · L554–559 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`zeroTermLattice`](11-zeroTermLattice.md#frag-f3734f74), [`selfDualAddChar`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12), [`exists_zeroTermLattice_eq_map`](25-exists_zeroTermLattice_eq_map.md#frag-4511f244), [`mem_map_stdLattice_iff_selfDualAddChar`](26-mem_map_stdLattice_iff_selfDualAddChar.md#frag-ec35e28e)</sub>
+<sub>`frag:1533c105` · L554–559 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`zeroTermLattice`](11-zeroTermLattice.md#frag-f3734f74), [`selfDualAddChar`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12), [`exists_zeroTermLattice_eq_map`](25-exists_zeroTermLattice_eq_map.md#frag-4511f244), [`mem_map_stdLattice_iff_selfDualAddChar`](26-mem_map_stdLattice_iff_selfDualAddChar.md#frag-ec35e28e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +95,7 @@ lemma zeroTermLattice_eq_map_of_le (D : V.Splitting V₀ p) {g : Gf E n₀}
   le_antisymm (fun _ hw ↦ (mem_map_stdLattice_iff_selfDualAddChar g).2 fun x hx ↦
     (mem_zeroTermLattice_iff_selfDualAddChar D).1 hw x (h_le hx)) h_le
 ```
-<sub>`frag:eacf3406` · L562–569 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`_root_.New.stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`zeroTermLattice`](11-zeroTermLattice.md#frag-f3734f74), [`mem_map_stdLattice_iff_selfDualAddChar`](26-mem_map_stdLattice_iff_selfDualAddChar.md#frag-ec35e28e), [`mem_zeroTermLattice_iff_selfDualAddChar`](#frag-1533c105)</sub>
+<sub>`frag:eacf3406` · L562–569 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`_root_.New.stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`zeroTermLattice`](11-zeroTermLattice.md#frag-f3734f74), [`mem_map_stdLattice_iff_selfDualAddChar`](26-mem_map_stdLattice_iff_selfDualAddChar.md#frag-ec35e28e), [`mem_zeroTermLattice_iff_selfDualAddChar`](#frag-1533c105)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

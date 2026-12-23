@@ -41,6 +41,8 @@ content_hash: bc002d4dead7
 **Depends on:**
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stringMapFin`, `stringProj`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-8db290fc) · `src/Lib/Weil/Periods/PointLattice.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stringMap`](../../../../Lib/Weil/Periods/Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68) · `src/Lib/Weil/Periods/Grading.lean`
 - [`New.reindex_equiv`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`stringProj_apply_inr`, `stringProj_eq_self_iff`](../../../../Lib/Weil/Periods/PointLattice.lean/13-stringProj_apply_inl-and-9-more.md#frag-46f5dafc) · `src/Lib/Weil/Periods/PointLattice.lean`
@@ -78,7 +80,7 @@ lemma stringMapFin_stringProj (y : ι → 𝔸f E) :
     obtain ⟨b | b, rfl⟩ := Y'.indexEquiv.surjective p <;> simp [stringMap]
   simp [stringMapFin, mulVec, dotProduct, reindex_equiv Y.indexEquiv, stringProj_apply_inr, h_inl]
 ```
-<sub>`frag:f1fae071` · L114–122 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringMapFin`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-8db290fc), [`stringProj`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-25531d22), [`stringMap`](../../../../Lib/Weil/Periods/Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68), [`New.reindex_equiv`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`stringProj_apply_inr`](../../../../Lib/Weil/Periods/PointLattice.lean/13-stringProj_apply_inl-and-9-more.md#frag-46f5dafc)</sub>
+<sub>`frag:f1fae071` · L114–122 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringMapFin`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-8db290fc), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stringProj`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-25531d22), [`stringMap`](../../../../Lib/Weil/Periods/Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68), [`New.reindex_equiv`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`stringProj_apply_inr`](../../../../Lib/Weil/Periods/PointLattice.lean/13-stringProj_apply_inl-and-9-more.md#frag-46f5dafc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +106,7 @@ lemma stringProj_stringMapFin (y : ι → 𝔸f E) :
   simp [stringProj_eq_self_iff, stringMapFin, stringMap, mulVec, dotProduct,
     reindex_equiv Y.indexEquiv]
 ```
-<sub>`frag:1e27fdd8` · L125–130 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringProj`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-25531d22), [`stringMapFin`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-8db290fc), [`stringProj_eq_self_iff`](../../../../Lib/Weil/Periods/PointLattice.lean/13-stringProj_apply_inl-and-9-more.md#frag-0e38f7e3), [`stringMap`](../../../../Lib/Weil/Periods/Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68), [`New.reindex_equiv`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2)</sub>
+<sub>`frag:1e27fdd8` · L125–130 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringProj`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-25531d22), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stringMapFin`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-8db290fc), [`stringProj_eq_self_iff`](../../../../Lib/Weil/Periods/PointLattice.lean/13-stringProj_apply_inl-and-9-more.md#frag-0e38f7e3), [`stringMap`](../../../../Lib/Weil/Periods/Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68), [`New.reindex_equiv`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -133,7 +135,7 @@ lemma hasDegreeGe_zero_ratCoordMatrixFin {r : Gf E ι} (hr : r ∈ Y.besselFin) 
   simpa [ratCoordMatrix_inr] using
     congrArg Prod.snd (Y.hasDegreeGe_zero_of_mem_besselGroup h_mem p q h)
 ```
-<sub>`frag:e823e642` · L133–141 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`besselFin`](../../../../Lib/Weil/Periods/Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20), [`HasDegreeGe`](../../../../Lib/Weil/Periods/Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`gradeOf`](../../../../Lib/Weil/Periods/Grading.lean/04-gradeOf.md#frag-87d30951), [`ratCoordMatrixFin`](../../../../Lib/Weil/Periods/Grading.lean/40-ratCoordMatrixFin.md#frag-48fe2e54), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselGroup`](../../../../Lib/Weil/Periods/Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`ratCoordMatrix_inr`](../../../../Lib/Weil/Periods/Grading.lean/42-ratCoordMatrix_inr.md#frag-f97ddbeb) +1 more</sub>
+<sub>`frag:e823e642` · L133–141 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`besselFin`](../../../../Lib/Weil/Periods/Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`HasDegreeGe`](../../../../Lib/Weil/Periods/Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`gradeOf`](../../../../Lib/Weil/Periods/Grading.lean/04-gradeOf.md#frag-87d30951), [`ratCoordMatrixFin`](../../../../Lib/Weil/Periods/Grading.lean/40-ratCoordMatrixFin.md#frag-48fe2e54), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

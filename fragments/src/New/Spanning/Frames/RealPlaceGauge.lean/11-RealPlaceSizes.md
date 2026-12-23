@@ -42,6 +42,8 @@ content_hash: 171124104bc7
 **Used by:**
 - [`realPlaceSizes`](../../Bessel/FillingData.lean/11-realPlaceSizes.md#frag-126f25f1) · `src/New/Spanning/Bessel/FillingData.lean`
 - [`norm_apply_le_one_of_sq_add_sq_lt_one`](12-norm_apply_le_one_of_sq_add_sq_lt_one-and-1-more.md#frag-372600df)
+- [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d)
+- [`RealPlaceSizes.haarRatio`](14-RealPlaceSizes.haarRatio.md#frag-fca3c605)
 - [`RealPlaceSizes.leGramFibre_mconv_floorMeasure`](15-RealPlaceSizes.leGramFibre_mconv_floorMeasure.md#frag-de78dfe5)
 - [`RealPlaceSizes.leGramFibre_partialGroupMeasure`](17-RealPlaceSizes.leGramFibre_partialGroupMeasure.md#frag-64119949)
 - [`RealPlaceSizes.inv_groupMeasure_le`](18-RealPlaceSizes.inv_groupMeasure_le.md#frag-93d29a7e)
@@ -49,6 +51,7 @@ content_hash: 171124104bc7
 - [`RealPlaceSizes.haarRatio_le`](20-RealPlaceSizes.haarRatio_le.md#frag-a8be5198)
 - [`RealPlaceSizes.lintegral_quotientMeasureFrom_eq_haarRatio_mul`](21-RealPlaceSizes.lintegral_quotientMeasureFrom_eq_haarRatio_mu.md#frag-8482f578)
 - [`RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul`](22-RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul.md#frag-d6eae4b3)
+- [`instance : hF.complexData.groupMeasure.IsHaarMeasure`](23-instance-hF.complexData.groupMeasure.IsHaarMeasure.md#frag-36772298)
 - [`RealPlaceSizes.four_le`](30-RealPlaceSizes.four_le.md#frag-3d611a25)
 - [`RealPlaceSizes.norm_sq_mulVec_of_fixed`](31-RealPlaceSizes.norm_sq_mulVec_of_fixed.md#frag-e6306330)
 - [`RealPlaceSizes.norm_le_of_mem_productDifferences`](32-RealPlaceSizes.norm_le_of_mem_productDifferences.md#frag-78d4f88f)
@@ -59,6 +62,7 @@ content_hash: 171124104bc7
 - [`RealPlaceSizes.exists_orthonormal_mul_eq_zero_and_fixed`](40-RealPlaceSizes.exists_orthonormal_mul_eq_zero_and_fixed.md#frag-b22af6e1)
 - [`RealPlaceSizes.exists_isCommonBound`](41-RealPlaceSizes.exists_isCommonBound.md#frag-edd0c109)
 - [`RealPlaceSizes.smul_mem_closePairs`](43-RealPlaceSizes.smul_mem_closePairs.md#frag-d35a69a9)
+- [`RealPlaceSizes.gauge`](44-RealPlaceSizes.gauge.md#frag-05586070)
 - [`RealPlaceSizes.mem_gauge_ofSize_iff`, `RealPlaceSizes.norm_leadingMinor_le_of_isNear`](45-RealPlaceSizes.mem_gauge_ofSize_iff-and-1-more.md#frag-1d350abd)
 - [`RealPlaceSizes.mem_stableProducts_iff`](50-RealPlaceSizes.mem_stableProducts_iff.md#frag-17f8208b)
 - [`RealPlaceSizes.stableProducts_eq`](51-RealPlaceSizes.stableProducts_eq.md#frag-f1c49650)

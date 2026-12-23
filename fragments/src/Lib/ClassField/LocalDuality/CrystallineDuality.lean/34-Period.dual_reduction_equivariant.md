@@ -38,7 +38,9 @@ content_hash: 139d2d2d2e5b
 **Depends on:**
 - [`IsLocalGalois`](../../Places/GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`OverGp`](../../../PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
+- [`GalLattice`](02-GalLattice.md#frag-383770f6)
 - [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) · `src/Lib/ClassField/Places/GaloisDefs.lean`
@@ -74,7 +76,7 @@ lemma Period.dual_reduction_equivariant [IsLocalGalois Γ (fixedFieldOf 𝒥.toG
       r x (q y) = zmodPowToUnits m (Ideal.Quotient.mk (Ideal.span {(ℓ : ℤ_[ℓ]) ^ m}) (b x y)))
     (g : Γ) (x : L') : r (L'.ρ g x) = V.cartierDual.ρ g (r x) := by
 ```
-<sub>`frag:4c0bd836` · L739–749 · uses [`IsLocalGalois`](../../Places/GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`zmodPowToUnits`](../../../PadicHodge/BlochKato.lean/13-zmodPowToUnits.md#frag-be6d2435), [`DiscreteModule.cartierDual`](../../GaloisCohomology/KummerCyclicClasses.lean/10-DiscreteModule.cartierDual.md#frag-979fb578)</sub>
+<sub>`frag:4c0bd836` · L739–749 · uses [`IsLocalGalois`](../../Places/GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`OverGp`](../../../PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`GalLattice`](02-GalLattice.md#frag-383770f6), [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ TODO(agent): one line saying what this block is.
         map_cyclotomicGp_smul u (fun _ ↦ nsmul_zmodPowToUnits _) (b x y) (𝒥.toGp g)
     _ = unitsRep (𝒥.toGp g) (r x (V.ρ g⁻¹ (q (L.ρ g y)))) := by simp [← hq_equivariant, hru]
 ```
-<sub>`frag:acc97843` · L751–758 · uses [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`zmodPowToUnits`](../../../PadicHodge/BlochKato.lean/13-zmodPowToUnits.md#frag-be6d2435), [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`map_cyclotomicGp_smul`](../../../PadicHodge/BlochKato.lean/14-map_cyclotomicGp_smul.md#frag-883c1f7f), [`nsmul_zmodPowToUnits`](../../../PadicHodge/BlochKato.lean/15-nsmul_zmodPowToUnits.md#frag-94dc992d)</sub>
+<sub>`frag:acc97843` · L751–758 · uses [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`zmodPowToUnits`](../../../PadicHodge/BlochKato.lean/13-zmodPowToUnits.md#frag-be6d2435), [`GalLattice`](02-GalLattice.md#frag-383770f6), [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`OverGp`](../../../PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`map_cyclotomicGp_smul`](../../../PadicHodge/BlochKato.lean/14-map_cyclotomicGp_smul.md#frag-883c1f7f), [`nsmul_zmodPowToUnits`](../../../PadicHodge/BlochKato.lean/15-nsmul_zmodPowToUnits.md#frag-94dc992d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

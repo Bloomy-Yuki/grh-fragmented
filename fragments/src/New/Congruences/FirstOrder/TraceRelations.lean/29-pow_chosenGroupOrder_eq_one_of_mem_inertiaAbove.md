@@ -54,6 +54,8 @@ content_hash: fe4d94e9bbfd
 - [`exists_inertiaGroup_isInertiaSpectrum`](../../GaloisRepresentations/RowsAndColumnsFromLabels.lean/08-exists_inertiaGroup_isInertiaSpectrum.md#frag-c7882382) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`levelPrime_pow_sub_one_dvd_chosenGroupOrder`](../../GaloisRepresentations/AttachedRepresentations.lean/06-levelPrime_pow_sub_one_dvd_chosenGroupOrder.md#frag-5dd8e495) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c) · `src/New/Reduction/Data/Magnitudes.lean`
+- [`IsFiniteTypeAt.aeval_eq_zero_of_roots`](../../../../Lib/PadicHodge/Characters.lean/06-IsFiniteTypeAt.aeval_eq_zero_of_roots.md#frag-1d2d7c26) · `src/Lib/PadicHodge/Characters.lean`
+- [`valuation_natCast_eq_one_iff`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-9857e52f) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 
 **Used by:**
 - [`exists_tame_relations`](30-exists_tame_relations.md#frag-7c3d1274)
@@ -121,7 +123,7 @@ TODO(agent): one line saying what this block is.
       (by simpa [eval_multiset_prod, sub_eq_zero] using h_root)
   simpa [sub_eq_zero] using h_aeval
 ```
-<sub>`frag:25a8f56a` · L920–939 · uses [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`PolyKillsAt`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4), [`exists_inertiaGroup_isInertiaSpectrum`](../../GaloisRepresentations/RowsAndColumnsFromLabels.lean/08-exists_inertiaGroup_isInertiaSpectrum.md#frag-c7882382), [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b), [`levelPrime_pow_sub_one_dvd_chosenGroupOrder`](../../GaloisRepresentations/AttachedRepresentations.lean/06-levelPrime_pow_sub_one_dvd_chosenGroupOrder.md#frag-5dd8e495), [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c), [`IsFiniteTypeAt`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-0467cd5e)</sub>
+<sub>`frag:25a8f56a` · L920–939 · uses [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`PolyKillsAt`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4), [`exists_inertiaGroup_isInertiaSpectrum`](../../GaloisRepresentations/RowsAndColumnsFromLabels.lean/08-exists_inertiaGroup_isInertiaSpectrum.md#frag-c7882382), [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b), [`levelPrime_pow_sub_one_dvd_chosenGroupOrder`](../../GaloisRepresentations/AttachedRepresentations.lean/06-levelPrime_pow_sub_one_dvd_chosenGroupOrder.md#frag-5dd8e495), [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c), [`IsFiniteTypeAt`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-0467cd5e), [`IsFiniteTypeAt.aeval_eq_zero_of_roots`](../../../../Lib/PadicHodge/Characters.lean/06-IsFiniteTypeAt.aeval_eq_zero_of_roots.md#frag-1d2d7c26) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

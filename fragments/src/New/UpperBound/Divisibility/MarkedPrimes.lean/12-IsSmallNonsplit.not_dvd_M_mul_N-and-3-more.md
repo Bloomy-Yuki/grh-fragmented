@@ -41,6 +41,8 @@ content_hash: 17208dc51c71
 
 **Depends on:**
 - [`IsSmallNonsplit`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-dc8fde8f) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`x₁`, `Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd) · `src/New/Reduction/Data/Magnitudes.lean`
@@ -88,7 +90,7 @@ lemma IsSmallNonsplit.not_dvd_M_mul_N (h : D.IsSmallNonsplit p) :
   have h_ne : p ≠ D.levelPrime 0 ∧ p ≠ D.levelPrime 1 ∧ p ≠ D.N := by grind [h.1]
   grind [M, hq.out, levelPrime_prime, N_prime, Nat.Prime.dvd_mul, Nat.prime_dvd_prime_iff_eq]
 ```
-<sub>`frag:39d2fa12` · L216–224 · uses [`IsSmallNonsplit`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-dc8fde8f), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd)</sub>
+<sub>`frag:39d2fa12` · L216–224 · uses [`IsSmallNonsplit`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-dc8fde8f), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +116,7 @@ variable (D) [PadicPlace p]
 /-- The prime induced by an infinite place lies above `p`. -/
 lemma p_mem_inducedPlace (σ : D.Φ) : ↑p ∈ (D.inducedPlace σ).asIdeal := natCast_mem_placeOfEmb _
 ```
-<sub>`frag:1fc03042` · L227–232 · uses [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8), [`natCast_mem_placeOfEmb`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/27-natCast_mem_placeOfEmb.md#frag-91c842f6)</sub>
+<sub>`frag:1fc03042` · L227–232 · uses [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8), [`natCast_mem_placeOfEmb`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/27-natCast_mem_placeOfEmb.md#frag-91c842f6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -139,7 +141,7 @@ lemma inducedPlace_mul (σ τ : D.Φ) : D.inducedPlace (σ * τ) = τ • induce
   ext
   simp [inducedPlace, phi_mul]
 ```
-<sub>`frag:f242d264` · L235–239 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8), [`phi_mul`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-7ae41fde)</sub>
+<sub>`frag:f242d264` · L235–239 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8), [`phi_mul`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-7ae41fde)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -166,7 +168,7 @@ lemma inducedPlace_neg_pow_mul_of_odd (h_inert : chiK P.d p = -1) {e : ℕ} (he 
   exact (smul_eq_star_iff_of_inert (D.p_mem_inducedPlace σ) h_inert).2
     ⟨e, by rw [placeOfInt_pow, he.neg_pow], he⟩
 ```
-<sub>`frag:adf46fd0` · L242–248 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`inducedPlace_mul`](#frag-f242d264), [`smul_eq_star_iff_of_inert`](../../../Derivatives/Field/PrimeDecomposition.lean/48-smul_eq_self_iff_of_inert-and-1-more.md#frag-c51423b4), [`p_mem_inducedPlace`](#frag-1fc03042), [`placeOfInt_pow`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-69301a94)</sub>
+<sub>`frag:adf46fd0` · L242–248 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`inducedPlace_mul`](#frag-f242d264), [`smul_eq_star_iff_of_inert`](../../../Derivatives/Field/PrimeDecomposition.lean/48-smul_eq_self_iff_of_inert-and-1-more.md#frag-c51423b4) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

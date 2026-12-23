@@ -38,7 +38,7 @@ content_hash: 2b38b24abc2e
 **Depends on:**
 - [`adelicSum`](04-adelicSum.md#frag-6dd420eb)
 - [`realVec`](12-S-and-9-more.md#frag-6bd055e9)
-- [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
+- [`ext`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-433397df) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
 - [`entireTheta_translate_finiteImage`](../ThetaJets.lean/12-entireTheta_translate_finiteImage.md#frag-ea4c022e) · `src/Lib/Weil/Construction/ThetaJets.lean`
@@ -62,7 +62,7 @@ lemma adelicSum_real_eq_realVec (s : n → ℤˣ) (y : InfinitePlace E × n → 
     (adelicSum E (n := n) s).equiv (y, 0) = realVec y := by
   ext i <;> simp [adelicSum, realVec]
 ```
-<sub>`frag:265dab17` · L324–329 · uses [`adelicSum`](04-adelicSum.md#frag-6dd420eb), [`realVec`](12-S-and-9-more.md#frag-6bd055e9), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b)</sub>
+<sub>`frag:265dab17` · L324–329 · uses [`adelicSum`](04-adelicSum.md#frag-6dd420eb), [`realVec`](12-S-and-9-more.md#frag-6bd055e9), [`ext`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-433397df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

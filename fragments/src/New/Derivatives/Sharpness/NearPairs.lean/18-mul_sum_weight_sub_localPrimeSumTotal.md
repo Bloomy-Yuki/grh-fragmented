@@ -38,6 +38,7 @@ content_hash: 9cefba546681
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`gammaPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/08-gammaPrime.md#frag-6d364285) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`localPrimeSumTotal`, `localPrimeSum`](../../../UpperBound/Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-df32fe7a) · `src/New/UpperBound/Size/ShortColumns.lean`
@@ -71,7 +72,7 @@ lemma mul_sum_weight_sub_localPrimeSumTotal (D : Data P) (p : ℕ) [Fact p.Prime
     gammaPrime P.d p * ∑ τ : D.Φ, (D.weight τ : ℝ) - D.localPrimeSumTotal p =
       piPrimeValuation P.d p * ∑ τ : D.Φ, D.partnerMinSum p τ := by
 ```
-<sub>`frag:edc2e9f8` · L371–377 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`gammaPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/08-gammaPrime.md#frag-6d364285), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`localPrimeSumTotal`](../../../UpperBound/Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-df32fe7a), [`piPrimeValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/04-instance-d-p-N-Fact-d.Prime-Fact-p.Prime-NeZero-and-1-more.md#frag-f9f5146b), [`partnerMinSum`](16-partnerMinTerm-and-1-more.md#frag-0d9927ca)</sub>
+<sub>`frag:edc2e9f8` · L371–377 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gammaPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/08-gammaPrime.md#frag-6d364285), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`localPrimeSumTotal`](../../../UpperBound/Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-df32fe7a), [`piPrimeValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/04-instance-d-p-N-Fact-d.Prime-Fact-p.Prime-NeZero-and-1-more.md#frag-f9f5146b), [`partnerMinSum`](16-partnerMinTerm-and-1-more.md#frag-0d9927ca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
   rw [h_min, localPrimeSum]
   field [(piPrimeValuation_pos P.d p).ne']
 ```
-<sub>`frag:910c07b4` · L379–391 · uses [`localPrimeSumTotal`](../../../UpperBound/Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-df32fe7a), [`hasSum_div_pow_positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/16-hasSum_div_pow_positivePartnerExponents-and-3-more.md#frag-cc40cf1f), [`partnerMinSum`](16-partnerMinTerm-and-1-more.md#frag-0d9927ca), [`gammaPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/08-gammaPrime.md#frag-6d364285), [`piPrimeValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/04-instance-d-p-N-Fact-d.Prime-Fact-p.Prime-NeZero-and-1-more.md#frag-f9f5146b), [`positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-3469fc96), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`summable_posPart_sub_weight`](03-summable_posPart_sub_weight.md#frag-1d673213) +4 more</sub>
+<sub>`frag:910c07b4` · L379–391 · uses [`localPrimeSumTotal`](../../../UpperBound/Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-df32fe7a), [`hasSum_div_pow_positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/16-hasSum_div_pow_positivePartnerExponents-and-3-more.md#frag-cc40cf1f), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`partnerMinSum`](16-partnerMinTerm-and-1-more.md#frag-0d9927ca), [`gammaPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/08-gammaPrime.md#frag-6d364285), [`piPrimeValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/04-instance-d-p-N-Fact-d.Prime-Fact-p.Prime-NeZero-and-1-more.md#frag-f9f5146b), [`positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-3469fc96), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

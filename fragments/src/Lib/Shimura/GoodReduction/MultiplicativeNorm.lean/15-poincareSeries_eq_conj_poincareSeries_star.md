@@ -38,6 +38,8 @@ content_hash: 810113144bd8
 
 **Depends on:**
 - [`isAppellHumbert`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert.poincareSeries`, `IsAppellHumbert.poincareTerm`](../../ComplexTheta/AppellHumbertData.lean/15-instance-h-IsPosRiemann-B-NeZero-n-IsPosRiemann-n-and-2-more.md#frag-a5b6212a) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`multiplier_eq_exp`](../GaussSums.lean/12-multiplier_eq_exp.md#frag-f7a3ad19) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`exp_eq_of_mem_lattice`](../GaussSums.lean/18-exp_eq_of_mem_lattice.md#frag-491bcdb6) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
@@ -64,7 +66,7 @@ lemma poincareSeries_eq_conj_poincareSeries_star (c : R) (x : V) :
     h.isAppellHumbert.poincareSeries (F c x) (F (star c) x) =
       starRingEnd ℂ (h.isAppellHumbert.poincareSeries (F (star c) x) (F c x)) := by
 ```
-<sub>`frag:9a093857` · L386–392 · uses [`isAppellHumbert`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f)</sub>
+<sub>`frag:9a093857` · L386–392 · uses [`isAppellHumbert`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +95,7 @@ TODO(agent): one line saying what this block is.
   -- the exponents differ by `B x y - B y x` for lattice vectors, by adjointness and symmetry
   grind [h.exp_eq_of_mem_lattice l.prop (h.map_mem β _ l.prop), action_comm, adjoint, conj_symm]
 ```
-<sub>`frag:78fc7657` · L394–402 · uses [`IsAppellHumbert.poincareSeries`](../../ComplexTheta/AppellHumbertData.lean/15-instance-h-IsPosRiemann-B-NeZero-n-IsPosRiemann-n-and-2-more.md#frag-a5b6212a), [`IsAppellHumbert.poincareTerm`](../../ComplexTheta/AppellHumbertData.lean/15-instance-h-IsPosRiemann-B-NeZero-n-IsPosRiemann-n-and-2-more.md#frag-945bfa73), [`multiplier_eq_exp`](../GaussSums.lean/12-multiplier_eq_exp.md#frag-f7a3ad19), [`exp_eq_of_mem_lattice`](../GaussSums.lean/18-exp_eq_of_mem_lattice.md#frag-491bcdb6), [`action_comm`](../GaussSums.lean/04-action_comm.md#frag-bb75ce6f)</sub>
+<sub>`frag:78fc7657` · L394–402 · uses [`IsAppellHumbert.poincareSeries`](../../ComplexTheta/AppellHumbertData.lean/15-instance-h-IsPosRiemann-B-NeZero-n-IsPosRiemann-n-and-2-more.md#frag-a5b6212a), [`IsAppellHumbert.poincareTerm`](../../ComplexTheta/AppellHumbertData.lean/15-instance-h-IsPosRiemann-B-NeZero-n-IsPosRiemann-n-and-2-more.md#frag-945bfa73), [`multiplier_eq_exp`](../GaussSums.lean/12-multiplier_eq_exp.md#frag-f7a3ad19), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`exp_eq_of_mem_lattice`](../GaussSums.lean/18-exp_eq_of_mem_lattice.md#frag-491bcdb6), [`action_comm`](../GaussSums.lean/04-action_comm.md#frag-bb75ce6f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

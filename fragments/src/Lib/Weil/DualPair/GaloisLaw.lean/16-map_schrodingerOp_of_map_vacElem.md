@@ -39,8 +39,9 @@ content_hash: 772f126de083
 **Depends on:**
 - [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Space.ScalesTranslations`](10-Space.ScalesTranslations.md#frag-838df216)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝒮`, `vacElem`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`vacElem`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`IsSchwartzBruhat`](../../MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`schrodingerOp`](../../MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`schrodingerAct`](../../MixedModel/SchwartzBruhat.lean/08-schrodingerAct.md#frag-9dc428d1) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
@@ -72,7 +73,7 @@ lemma map_schrodingerOp_of_map_vacElem {a : 𝔸f E} (hL : V.ScalesTranslations 
     (hc : L V.vacElem = c • V.vacElem) {Ψ : (n → 𝔸f E) → ℂ} (hΨ : IsSchwartzBruhat R Ψ) :
     L (V.schrodingerOp R Ψ V.vacElem) = c • V.schrodingerOp R (σ ∘ Ψ) V.vacElem := by
 ```
-<sub>`frag:bf16d123` · L359–366 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Space.ScalesTranslations`](10-Space.ScalesTranslations.md#frag-838df216), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`vacElem`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`IsSchwartzBruhat`](../../MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d), [`schrodingerOp`](../../MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340)</sub>
+<sub>`frag:bf16d123` · L359–366 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Space.ScalesTranslations`](10-Space.ScalesTranslations.md#frag-838df216), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`vacElem`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`IsSchwartzBruhat`](../../MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +106,7 @@ TODO(agent): one line saying what this block is.
     simp [funext_iff, ← map_schrodingerAct_boxIndicator hL.map_selfDualAddChar ha]
   simp [h_sum, h_term, Finset.smul_sum, smul_comm c]
 ```
-<sub>`frag:af1577e6` · L368–380 · uses [`schrodingerAct`](../../MixedModel/SchwartzBruhat.lean/08-schrodingerAct.md#frag-9dc428d1), [`boxIndicator`](../../MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`_root_.New.Space.mem_range_schrodingerCombination`](../../MixedModel/SchwartzBruhat.lean/26-_root_.New.Space.mem_range_schrodingerCombination.md#frag-ca237ee8), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`schrodingerOp`](../../MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`vacElem`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`schrodingerOp_schrodingerAct_boxIndicator`](../../MixedModel/NamedData.lean/13-schrodingerOp_schrodingerAct_boxIndicator-and-1-more.md#frag-02be2fb2), [`projOn_vacElem`](../../Construction/VacuumProjections.lean/26-projOn_vacElem-and-2-more.md#frag-a602871a) +2 more</sub>
+<sub>`frag:af1577e6` · L368–380 · uses [`schrodingerAct`](../../MixedModel/SchwartzBruhat.lean/08-schrodingerAct.md#frag-9dc428d1), [`boxIndicator`](../../MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`_root_.New.Space.mem_range_schrodingerCombination`](../../MixedModel/SchwartzBruhat.lean/26-_root_.New.Space.mem_range_schrodingerCombination.md#frag-ca237ee8), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`schrodingerOp`](../../MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`vacElem`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

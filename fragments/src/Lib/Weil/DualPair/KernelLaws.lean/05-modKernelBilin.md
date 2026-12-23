@@ -38,7 +38,10 @@ content_hash: d40e786c102b
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`modKernel`, `modDatum`](../Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`pairTheta`](../Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
@@ -73,7 +76,7 @@ def modKernelBilin (g : G E s) (h : G E s') :
     (fun Ψ P P' ↦ by simp [modKernel, pairTheta, modDatum])
     (fun c Ψ P ↦ by simp [modKernel, pairTheta, modDatum])
 ```
-<sub>`frag:4f873c2d` · L94–104 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`modKernel`](../Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704), [`pairTheta`](../Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0), [`modDatum`](../Defs.lean/14-modDatum-and-1-more.md#frag-431e8323)</sub>
+<sub>`frag:4f873c2d` · L94–104 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa), [`modKernel`](../Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`pairTheta`](../Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0), [`modDatum`](../Defs.lean/14-modDatum-and-1-more.md#frag-431e8323)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

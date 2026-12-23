@@ -46,6 +46,7 @@ content_hash: 247efca1f013
 - [`genericOver`](../../../PadicComparison/HodgeTate/GenericFibre.lean/25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`genericAlg`](../../../PadicComparison/HodgeTate/GenericFibre.lean/21-genericAlg.md#frag-281dd77c) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`thickeningOver`](../../../PadicComparison/HodgeTate/GenericFibre.lean/26-thickeningOver.md#frag-efd750b9) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`ker_thickeningProj_sq`](../../../PadicComparison/HodgeTate/GenericFibre.lean/12-thickeningProj_surjective_and_ker_thetaGeneric-and-1-more.md#frag-2d45f10d) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 
 **Used by:**
 - [`pull_mk₀_comp_contractionPow_one_eq_pull_extClass_oneSubMu`](06-pull_mk0_comp_contractionPow_one_eq_pull_extClass_oneSubMu.md#frag-a84404ae)
@@ -110,7 +111,7 @@ TODO(agent): one line saying what this block is.
       (.of_map (RingHom.quotientKerEquivOfSurjective (h_surj c)) _ ⟨u, hb.symm⟩)
     exact ⟨⟨h_unit.unit⟩, Gm.ext.mpr hb⟩
 ```
-<sub>`frag:9a02555d` · L111–128 · uses [`shortExact_of_app`](../../Etale/Basic.lean/59-shortExact_of_app.md#frag-881f5032), [`Gm.ext`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/08-Gm.ext.md#frag-602a6363), [`genericOver`](../../../PadicComparison/HodgeTate/GenericFibre.lean/25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6), [`genericAlg`](../../../PadicComparison/HodgeTate/GenericFibre.lean/21-genericAlg.md#frag-281dd77c), [`proj`](../../../PadicComparison/HodgeTate/GenericFibre.lean/28-proj-and-1-more.md#frag-c87a9873), [`mulMu`](../../../PadicComparison/HodgeTate/GenericFibre.lean/28-proj-and-1-more.md#frag-47675fff), [`thickeningOver`](../../../PadicComparison/HodgeTate/GenericFibre.lean/26-thickeningOver.md#frag-efd750b9)</sub>
+<sub>`frag:9a02555d` · L111–128 · uses [`shortExact_of_app`](../../Etale/Basic.lean/59-shortExact_of_app.md#frag-881f5032), [`Gm.ext`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/08-Gm.ext.md#frag-602a6363), [`genericOver`](../../../PadicComparison/HodgeTate/GenericFibre.lean/25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6), [`genericAlg`](../../../PadicComparison/HodgeTate/GenericFibre.lean/21-genericAlg.md#frag-281dd77c), [`proj`](../../../PadicComparison/HodgeTate/GenericFibre.lean/28-proj-and-1-more.md#frag-c87a9873), [`mulMu`](../../../PadicComparison/HodgeTate/GenericFibre.lean/28-proj-and-1-more.md#frag-47675fff), [`thickeningOver`](../../../PadicComparison/HodgeTate/GenericFibre.lean/26-thickeningOver.md#frag-efd750b9), [`ker_thickeningProj_sq`](../../../PadicComparison/HodgeTate/GenericFibre.lean/12-thickeningProj_surjective_and_ker_thetaGeneric-and-1-more.md#frag-2d45f10d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

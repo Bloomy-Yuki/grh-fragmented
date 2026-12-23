@@ -38,6 +38,7 @@ content_hash: acd2880f608e
 
 **Depends on:**
 - [`multinomialExponent`](../Edges.lean/25-multinomialExponent-and-1-more.md#frag-7fd837c0) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
 - [`exists_isEdgeCondition`](35-exists_isEdgeCondition.md#frag-49fa359d)
@@ -62,7 +63,7 @@ lemma two_le_mul_multinomialExponent (hk : 2 ≤ k) : 2 ≤ N * T.multinomialExp
     _ ≤ k ^ 2 * (T.frobExp * N) := Nat.le_mul_of_pos_right _ (Nat.mul_pos h_frobExp hN)
     _ ≤ N * T.multinomialExponent k := Nat.le_mul_of_pos_left _ hN
 ```
-<sub>`frag:700b2ad2` · L442–449 · uses [`multinomialExponent`](../Edges.lean/25-multinomialExponent-and-1-more.md#frag-7fd837c0)</sub>
+<sub>`frag:700b2ad2` · L442–449 · uses [`multinomialExponent`](../Edges.lean/25-multinomialExponent-and-1-more.md#frag-7fd837c0), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

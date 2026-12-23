@@ -37,6 +37,7 @@ content_hash: ae7eed6db1ad
 
 **Depends on:**
 - [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stringMapFin`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-8db290fc) · `src/Lib/Weil/Periods/PointLattice.lean`
 - [`stringSum`](13-stringSum.md#frag-deefe9ac)
@@ -64,7 +65,7 @@ lemma stringMapFin_stringSum {Y' : Grading V' N X' (s - 1)} (hc : Y'.genericCons
     (t : ℕ → 𝔸f E) :
     Y.stringMapFin Y' (Y.stringSum t) = Y'.stringSum t := by
 ```
-<sub>`frag:88938901` · L315–320 · uses [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringMapFin`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-8db290fc), [`stringSum`](13-stringSum.md#frag-deefe9ac)</sub>
+<sub>`frag:88938901` · L315–320 · uses [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringMapFin`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-8db290fc), [`stringSum`](13-stringSum.md#frag-deefe9ac)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +98,7 @@ end New.Grading
 
 end
 ```
-<sub>`frag:aaff7b1b` · L322–334 · uses [`stringMapFin`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-8db290fc), [`stringSum`](13-stringSum.md#frag-deefe9ac), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70), [`stringMapFin_stringPower`](16-stringMapFin_stringPower.md#frag-47deb819), [`stringPower_eq_zero`](03-powerCoeff_of_lt-and-4-more.md#frag-39bf2d4f)</sub>
+<sub>`frag:aaff7b1b` · L322–334 · uses [`stringMapFin`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-8db290fc), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stringSum`](13-stringSum.md#frag-deefe9ac), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70), [`stringMapFin_stringPower`](16-stringMapFin_stringPower.md#frag-47deb819), [`stringPower_eq_zero`](03-powerCoeff_of_lt-and-4-more.md#frag-39bf2d4f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

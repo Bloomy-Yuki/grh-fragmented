@@ -58,6 +58,7 @@ content_hash: "10e812481876"
 - [`vacuumFactor`](../../../../Lib/Weil/MixedModel/Slices.lean/03-vacuumFactor.md#frag-001ed26b) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`isAdapted_homSource`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/09-isAdapted_homSource.md#frag-5096a77c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`isSchwartzVector_integral_coneIntegrand`](../../../../Lib/SiegelWeil/Tower/RealConeIntegral.lean/12-isSchwartzVector_integral_coneIntegrand.md#frag-b0d7c901) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
+- [`MixedModel.isSchwartzVector_slice`](../../../../Lib/Weil/MixedModel/FockSections.lean/04-MixedModel.isSchwartzVector_slice.md#frag-c0db655e) · `src/Lib/Weil/MixedModel/FockSections.lean`
 - [`thetaSmall`](../EquivariantDifference.lean/02-thetaSmall.md#frag-ceb43363) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
 - [`adaptedFrame`](../../../../Lib/Weil/MixedModel/Slices.lean/20-adaptedFrame.md#frag-f66309bc) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`SplitTameChar.readsAt`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/12-SplitTameChar.readsAt.md#frag-1d478c15) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
@@ -65,6 +66,7 @@ content_hash: "10e812481876"
 - [`levi`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/33-levi.md#frag-58054cbb) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`radicalMeasure`](../../../../Lib/SiegelWeil/Tower/ConstantTerm.lean/02-radicalMeasure.md#frag-0c793e58) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
 - [`integral_thetaSmall_lineRadical_eq_mul_thetaSmall`](14-integral_thetaSmall_lineRadical_eq_mul_thetaSmall.md#frag-bff12f88)
+- [`IntegralFrame.blockRelations`](../../../../Lib/Weil/TameGaussSum.lean/10-IntegralFrame.blockRelations.md#frag-e9977ffe) · `src/Lib/Weil/TameGaussSum.lean`
 
 **Used by:**
 - [`RowColExchangeIdentity.cone`](17-RowColExchangeIdentity.cone.md#frag-22778a07)
@@ -168,7 +170,7 @@ TODO(agent): one line saying what this block is.
         rw [Pi.smul_apply, smul_eq_mul]
         field
 ```
-<sub>`frag:e472cec2` · L556–584 · uses [`vacuumFactor`](../../../../Lib/Weil/MixedModel/Slices.lean/03-vacuumFactor.md#frag-001ed26b), [`isAdapted_homSource`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/09-isAdapted_homSource.md#frag-5096a77c), [`isSchwartzVector_integral_coneIntegrand`](../../../../Lib/SiegelWeil/Tower/RealConeIntegral.lean/12-isSchwartzVector_integral_coneIntegrand.md#frag-b0d7c901), [`lValueProdInt`](../../../../Lib/SiegelWeil/Tower/FiniteTateIntegral.lean/02-lValueProd-and-2-more.md#frag-133c060c), [`planeConstantTerm`](../../../../Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean/05-planeConstantTerm.md#frag-3d10d028), [`thetaSmall`](../EquivariantDifference.lean/02-thetaSmall.md#frag-ceb43363), [`stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-aa8be911), [`semilocalChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/16-semilocalChar.md#frag-78573179) +7 more</sub>
+<sub>`frag:e472cec2` · L556–584 · uses [`vacuumFactor`](../../../../Lib/Weil/MixedModel/Slices.lean/03-vacuumFactor.md#frag-001ed26b), [`isAdapted_homSource`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/09-isAdapted_homSource.md#frag-5096a77c), [`isSchwartzVector_integral_coneIntegrand`](../../../../Lib/SiegelWeil/Tower/RealConeIntegral.lean/12-isSchwartzVector_integral_coneIntegrand.md#frag-b0d7c901), [`MixedModel.isSchwartzVector_slice`](../../../../Lib/Weil/MixedModel/FockSections.lean/04-MixedModel.isSchwartzVector_slice.md#frag-c0db655e), [`lValueProdInt`](../../../../Lib/SiegelWeil/Tower/FiniteTateIntegral.lean/02-lValueProd-and-2-more.md#frag-133c060c), [`planeConstantTerm`](../../../../Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean/05-planeConstantTerm.md#frag-3d10d028), [`thetaSmall`](../EquivariantDifference.lean/02-thetaSmall.md#frag-ceb43363), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

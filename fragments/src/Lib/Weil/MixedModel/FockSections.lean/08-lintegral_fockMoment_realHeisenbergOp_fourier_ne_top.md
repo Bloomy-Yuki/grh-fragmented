@@ -42,6 +42,7 @@ content_hash: c8089b9e9f77
 - [`fockMoment`](../../Fock/WeightedNorms.lean/02-fockMoment.md#frag-6dab8915) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 - [`exists_norm_fourier_coherent_le`](07-exists_norm_fourier_coherent_le.md#frag-f93f36d8)
+- [`valueAt`](../../Construction/HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-6a847983) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`fockMoment_realHeisenbergOp_le`](../../Fock/WeightedNorms.lean/04-fockMoment_realHeisenbergOp_le.md#frag-fca43eca) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`fockMoment_eq`](../../Fock/WeightedNorms.lean/03-integrable_fockVector-and-4-more.md#frag-e2be7ea8) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 
@@ -150,7 +151,7 @@ TODO(agent): one line saying what this block is.
   simpa (disch := finiteness) [↓← toReal_le_toReal, toReal_add, abs_of_pos, ← mul_assoc] using
     h_point y b w
 ```
-<sub>`frag:ebb1a9f3` · L281–334 · uses [`fockSpace`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realHeisenbergOp`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-3aeb96c5), [`vacVector`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e), [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342), [`exists_norm_fourier_coherent_le`](07-exists_norm_fourier_coherent_le.md#frag-f93f36d8), [`fockMoment_realHeisenbergOp_le`](../../Fock/WeightedNorms.lean/04-fockMoment_realHeisenbergOp_le.md#frag-fca43eca), [`fockMoment_eq`](../../Fock/WeightedNorms.lean/03-integrable_fockVector-and-4-more.md#frag-e2be7ea8)</sub>
+<sub>`frag:ebb1a9f3` · L281–334 · uses [`fockSpace`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realHeisenbergOp`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-3aeb96c5), [`vacVector`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e), [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342), [`exists_norm_fourier_coherent_le`](07-exists_norm_fourier_coherent_le.md#frag-f93f36d8), [`valueAt`](../../Construction/HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-6a847983), [`fockMoment_realHeisenbergOp_le`](../../Fock/WeightedNorms.lean/04-fockMoment_realHeisenbergOp_le.md#frag-fca43eca), [`fockMoment_eq`](../../Fock/WeightedNorms.lean/03-integrable_fockVector-and-4-more.md#frag-e2be7ea8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

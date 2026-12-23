@@ -37,6 +37,8 @@ content_hash: 665fc2252f53
 
 **Depends on:**
 - [`targetForms`, `targetDim`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac) · `src/New/UpperBound/Objects/Rows.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`b`, `f`, `x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`targetLattice`](../../../Reduction/IntegralTargetForms.lean/03-targetLattice.md#frag-441a5056) · `src/New/Reduction/IntegralTargetForms.lean`
 - [`mainAmount`](../../../Reduction/PrimeSums.lean/04-mainAmount-and-2-more.md#frag-9ba440b4) · `src/New/Reduction/PrimeSums.lean`
@@ -53,6 +55,7 @@ content_hash: 665fc2252f53
 - [`normSqAt_targetLattice`, `volume_targetLattice`](../../../Reduction/IntegralTargetForms.lean/04-mem_integralVectors_targetLattice-and-2-more.md#frag-528640bb) · `src/New/Reduction/IntegralTargetForms.lean`
 - [`HeightLe`](../../../Reduction/Lattices/Heights.lean/03-HeightLe.md#frag-cc0bcb79) · `src/New/Reduction/Lattices/Heights.lean`
 - [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd) · `src/New/Reduction/Data/Magnitudes.lean`
+- [`HasSmallRatios.heightLe_inv_rpow_mul_prod_turnRatio`](04-HasSmallRatios.heightLe_inv_rpow_mul_prod_turnRatio.md#frag-929f3f20)
 - [`heightLe_chainDeterminant_one_div`](08-heightLe_chainDeterminant_one_div.md#frag-2929c2b2)
 - [`covolume_add_index_nonneg`](../../../Reduction/Lattices/TwistedLattice.lean/28-covolume_add_index_nonneg.md#frag-3db6fa83) · `src/New/Reduction/Lattices/TwistedLattice.lean`
 - [`injective_lift_targetLattice`](../../../Reduction/IntegralTargetForms.lean/05-injective_lift_targetLattice.md#frag-56ab73ea) · `src/New/Reduction/IntegralTargetForms.lean`
@@ -84,7 +87,7 @@ theorem integral_forms_long {n : ℕ} {y : Fin n → D.targetForms} {δ c : ℝ}
     (hδ : D.targetLattice.IndexLe y δ) (hc : D.targetLattice.CovolumeLe y c) :
     D.targetDim * (D.mainAmount - 3 * (D.f * D.a * D.logB ^ 4)) ≤ c + 2 * δ := by
 ```
-<sub>`frag:a7a42d3f` · L220–231 · uses [`targetForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`targetDim`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c55362ea), [`targetLattice`](../../../Reduction/IntegralTargetForms.lean/03-targetLattice.md#frag-441a5056), [`mainAmount`](../../../Reduction/PrimeSums.lean/04-mainAmount-and-2-more.md#frag-9ba440b4), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a)</sub>
+<sub>`frag:a7a42d3f` · L220–231 · uses [`targetForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`targetDim`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c55362ea), [`targetLattice`](../../../Reduction/IntegralTargetForms.lean/03-targetLattice.md#frag-441a5056), [`mainAmount`](../../../Reduction/PrimeSums.lean/04-mainAmount-and-2-more.md#frag-9ba440b4), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -137,7 +140,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Data
 ```
-<sub>`frag:32e23b36` · L233–265 · uses [`exists_hasSmallRatios_heightLe_liftDeterminant_div`](06-exists_hasSmallRatios_heightLe_liftDeterminant_div.md#frag-5f3b7936), [`exists_span_isAuxiliaryForm_eq_top`](03-exists_span_isAuxiliaryForm_eq_top.md#frag-f6e7d452), [`exists_extend_basis_of_span_eq_top`](../../../../Lib/General/LinearAlgebra/GramDeterminant.lean/02-exists_extend_basis_of_span_eq_top.md#frag-18ca9bdf), [`IsAuxiliaryForm`](02-IsAuxiliaryForm.md#frag-72e07d13), [`PrimePadicIso`](../../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`Θ`](../../Chain/NormOfChain.lean/05-fragment-and-1-more.md#frag-0af0119b), [`integralForms`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/42-integralForms.md#frag-0f8b24eb) +17 more</sub>
+<sub>`frag:32e23b36` · L233–265 · uses [`exists_hasSmallRatios_heightLe_liftDeterminant_div`](06-exists_hasSmallRatios_heightLe_liftDeterminant_div.md#frag-5f3b7936), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`exists_span_isAuxiliaryForm_eq_top`](03-exists_span_isAuxiliaryForm_eq_top.md#frag-f6e7d452), [`exists_extend_basis_of_span_eq_top`](../../../../Lib/General/LinearAlgebra/GramDeterminant.lean/02-exists_extend_basis_of_span_eq_top.md#frag-18ca9bdf), [`IsAuxiliaryForm`](02-IsAuxiliaryForm.md#frag-72e07d13), [`PrimePadicIso`](../../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) +20 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -60,6 +60,7 @@ content_hash: dae13582834a
 - [`exists_hasSum_inner_triangleFirstLift`](../TriangleLifts.lean/27-exists_hasSum_inner_triangleFirstLift.md#frag-08276fce) · `src/New/Determinant/Chain/TriangleLifts.lean`
 - [`exists_triangleTransposedLift_adjoint_comm`](18-exists_triangleTransposedLift_adjoint_comm.md#frag-505c7279)
 - [`exists_inner_triangleLift_eq`](17-exists_inner_triangleLift_eq.md#frag-bb43cdca)
+- [`Exchange.IsEdgeFamily.exists_inner_modLift_eq_inner_modTransposedLift`](../TriangleLifts.lean/11-Exchange.IsEdgeFamily.exists_inner_modLift_eq_inner_modTrans.md#frag-122e3153) · `src/New/Determinant/Chain/TriangleLifts.lean`
 
 **Used by:**
 - [`eq_zero_of_weightedChain_triangleLift_eq_zero`](../../AuxiliaryForms/FirstPath.lean/07-eq_zero_of_weightedChain_triangleLift_eq_zero.md#frag-f901a338) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
@@ -184,7 +185,7 @@ end New
 
 end TriangleArrows
 ```
-<sub>`frag:accd21eb` · L626–696 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`exists_isLeftPair`](../TriangleLifts.lean/32-isEdgeFamily_triangleKernel-and-1-more.md#frag-3ea5d345), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`EdgeDatum`](../TriangleLifts.lean/29-triangleKernel-and-8-more.md#frag-d7ab04e1), [`TriangleForm`](../TriangleLifts.lean/12-TriangleForm-and-3-more.md#frag-c69b9dc3), [`triangleLift`](../TriangleLifts.lean/12-TriangleForm-and-3-more.md#frag-c723c416), [`triangleTransposedLift`](../TriangleLifts.lean/29-triangleKernel-and-8-more.md#frag-66260162), [`formNegEquiv`](../TriangleLifts.lean/03-formNegEquiv.md#frag-8a482b7f) +17 more</sub>
+<sub>`frag:accd21eb` · L626–696 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`exists_isLeftPair`](../TriangleLifts.lean/32-isEdgeFamily_triangleKernel-and-1-more.md#frag-3ea5d345), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`EdgeDatum`](../TriangleLifts.lean/29-triangleKernel-and-8-more.md#frag-d7ab04e1), [`TriangleForm`](../TriangleLifts.lean/12-TriangleForm-and-3-more.md#frag-c69b9dc3), [`triangleLift`](../TriangleLifts.lean/12-TriangleForm-and-3-more.md#frag-c723c416), [`triangleTransposedLift`](../TriangleLifts.lean/29-triangleKernel-and-8-more.md#frag-66260162), [`formNegEquiv`](../TriangleLifts.lean/03-formNegEquiv.md#frag-8a482b7f) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

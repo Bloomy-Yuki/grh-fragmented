@@ -37,6 +37,7 @@ content_hash: 094940c75fc7
 
 **Depends on:**
 - [`G₁`, `J₁`, `frameCols`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`LeGramFibre`](../../Haar/GramFibre.lean/02-LeGramFibre.md#frag-002ebfb6) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
 - [`fixerHaar`](10-fixerHaar-and-1-more.md#frag-0fa21637)
 - [`volU`](../../Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-19d58a2e) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
@@ -50,6 +51,7 @@ content_hash: 094940c75fc7
 - [`LeGramFibre.append`](../../Haar/GramFibre.lean/12-LeGramFibre.append.md#frag-00c932b2) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
 - [`leFibreMeasure_dualCols`](09-leFibreMeasure_dualCols.md#frag-afa8945c)
 - [`embedH`](../Basic.lean/18-embedH.md#frag-b2b28ba4) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`_root_.New.LeGramFibre.mconv_embedH_le`](04-_root_.New.LeGramFibre.mconv_embedH_le.md#frag-95333a96)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -72,7 +74,7 @@ theorem _root_.New.LeGramFibre.mconv_fixerHaar_le {m : Measure 𝔰.G₁} [SFini
     (hm : LeGramFibre 𝔰.J₁ 𝔰.frameCols m) :
     m ∗ₘ fixerHaar 𝔰 ≤ ENNReal.ofReal (volU 𝔰.r / volU 𝔰.k / 2 ^ (𝔰.ϱ + 1)) • volume := by
 ```
-<sub>`frag:ae2e32f5` · L311–318 · uses [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`LeGramFibre`](../../Haar/GramFibre.lean/02-LeGramFibre.md#frag-002ebfb6), [`J₁`](../Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`frameCols`](../Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`fixerHaar`](10-fixerHaar-and-1-more.md#frag-0fa21637), [`volU`](../../Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-19d58a2e), [`Shape.r`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`Shape.k`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
+<sub>`frag:ae2e32f5` · L311–318 · uses [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`LeGramFibre`](../../Haar/GramFibre.lean/02-LeGramFibre.md#frag-002ebfb6), [`J₁`](../Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`frameCols`](../Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`fixerHaar`](10-fixerHaar-and-1-more.md#frag-0fa21637), [`volU`](../../Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-19d58a2e), [`Shape.r`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +125,7 @@ end New.RealPlace
 
 end
 ```
-<sub>`frag:fae566d1` · L320–350 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`Shape.indexX₀`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c), [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`_root_.New.Shape.besselHaar₀`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b), [`frameCols`](../Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`ae_map_mul_eq`](02-conjTranspose_definiteCols_mul_self-and-3-more.md#frag-a30b131e) +12 more</sub>
+<sub>`frag:fae566d1` · L320–350 · uses [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`Shape.indexX₀`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c), [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`_root_.New.Shape.besselHaar₀`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b), [`frameCols`](../Basic.lean/08-G1-and-9-more.md#frag-93275aaf) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

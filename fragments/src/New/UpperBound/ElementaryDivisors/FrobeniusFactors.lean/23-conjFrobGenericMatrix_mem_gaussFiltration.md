@@ -38,11 +38,13 @@ content_hash: 777afe335c16
 
 **Depends on:**
 - [`P`, `map`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`conjFrobGenericMatrix`](20-conjFrobGenericMatrix.md#frag-64db96b0)
 - [`gaussFiltration`](../RootLemma.lean/05-instance-w-R-IsRealFiltration-adicFiltration-w-and-1-more.md#frag-c6cadbfb) · `src/New/UpperBound/ElementaryDivisors/RootLemma.lean`
 - [`adicFiltration`](../RootLemma.lean/03-IsRealFiltration-and-1-more.md#frag-96a37017) · `src/New/UpperBound/ElementaryDivisors/RootLemma.lean`
 - [`X_mem_gaussFiltration`, `_root_.New.mem_gaussFiltration_adicFiltration_iff`, `_root_.New.le_weight_of_mem_gaussFiltration_zero`](18-_root_.New.mem_gaussFiltration_adicFiltration_iff-and-2-more.md#frag-1060c8f0)
 - [`letterConj_mem_gaussFiltration`](22-letterConj_mem_gaussFiltration.md#frag-0231929e)
+- [`p_dvd_letterConj_pow_sub`](19-p_dvd_letterConj_pow_sub.md#frag-47fb8e63)
 
 **Used by:**
 - [`substitutionOperator_conj_mem_gaussFiltration`](28-substitutionOperator_conj_mem_gaussFiltration.md#frag-fe4fb1ec)
@@ -66,7 +68,7 @@ lemma conjFrobGenericMatrix_mem_gaussFiltration {ω : ZMod N × Fin k × Fin k �
     T.conjFrobGenericMatrix h s d b c ∈
       gaussFiltration (adicFiltration T.sqrtPrime) ω (T.P ^ d • ω (s - d, b, c)) := by
 ```
-<sub>`frag:0cd7c2e6` · L578–585 · uses [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`conjFrobGenericMatrix`](20-conjFrobGenericMatrix.md#frag-64db96b0), [`gaussFiltration`](../RootLemma.lean/05-instance-w-R-IsRealFiltration-adicFiltration-w-and-1-more.md#frag-c6cadbfb), [`adicFiltration`](../RootLemma.lean/03-IsRealFiltration-and-1-more.md#frag-96a37017)</sub>
+<sub>`frag:0cd7c2e6` · L578–585 · uses [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`conjFrobGenericMatrix`](20-conjFrobGenericMatrix.md#frag-64db96b0), [`gaussFiltration`](../RootLemma.lean/05-instance-w-R-IsRealFiltration-adicFiltration-w-and-1-more.md#frag-c6cadbfb), [`adicFiltration`](../RootLemma.lean/03-IsRealFiltration-and-1-more.md#frag-96a37017)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +118,7 @@ TODO(agent): one line saying what this block is.
 
 end
 ```
-<sub>`frag:593ec722` · L587–616 · uses [`gaussFiltration`](../RootLemma.lean/05-instance-w-R-IsRealFiltration-adicFiltration-w-and-1-more.md#frag-c6cadbfb), [`adicFiltration`](../RootLemma.lean/03-IsRealFiltration-and-1-more.md#frag-96a37017), [`conjFrobGenericMatrix`](20-conjFrobGenericMatrix.md#frag-64db96b0), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`X_mem_gaussFiltration`](18-_root_.New.mem_gaussFiltration_adicFiltration_iff-and-2-more.md#frag-1060c8f0), [`letterConj_mem_gaussFiltration`](22-letterConj_mem_gaussFiltration.md#frag-0231929e), [`_root_.New.mem_gaussFiltration_adicFiltration_iff`](18-_root_.New.mem_gaussFiltration_adicFiltration_iff-and-2-more.md#frag-6e33ad3e), [`_root_.New.le_weight_of_mem_gaussFiltration_zero`](18-_root_.New.mem_gaussFiltration_adicFiltration_iff-and-2-more.md#frag-44a2de4b) +1 more</sub>
+<sub>`frag:593ec722` · L587–616 · uses [`gaussFiltration`](../RootLemma.lean/05-instance-w-R-IsRealFiltration-adicFiltration-w-and-1-more.md#frag-c6cadbfb), [`adicFiltration`](../RootLemma.lean/03-IsRealFiltration-and-1-more.md#frag-96a37017), [`conjFrobGenericMatrix`](20-conjFrobGenericMatrix.md#frag-64db96b0), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`X_mem_gaussFiltration`](18-_root_.New.mem_gaussFiltration_adicFiltration_iff-and-2-more.md#frag-1060c8f0), [`letterConj_mem_gaussFiltration`](22-letterConj_mem_gaussFiltration.md#frag-0231929e), [`_root_.New.mem_gaussFiltration_adicFiltration_iff`](18-_root_.New.mem_gaussFiltration_adicFiltration_iff-and-2-more.md#frag-6e33ad3e) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

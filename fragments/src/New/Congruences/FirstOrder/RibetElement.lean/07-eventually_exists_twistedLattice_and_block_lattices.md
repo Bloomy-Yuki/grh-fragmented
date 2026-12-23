@@ -40,6 +40,8 @@ content_hash: a55bf03d2ebe
 - [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsConjSelfDual`](../../GaloisRepresentations/SelmerHypotheses.lean/15-IsConjSelfDual.md#frag-83412e9c) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`IsMainSummandLike`](../../GaloisRepresentations/SelmerHypotheses.lean/26-IsMainSummandLike.md#frag-ee094026) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
@@ -51,6 +53,7 @@ content_hash: a55bf03d2ebe
 - [`Selmer.IsLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/23-Selmer.IsLatticeIn.md#frag-0bf7ed60) · `src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`
 - [`eventually_exists_isLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/25-eventually_exists_isLatticeIn.md#frag-128f8e70) · `src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`
 - [`exists_blockDiagonal_lattices`](../TraceRelations.lean/19-exists_blockDiagonal_lattices.md#frag-686127f1) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`IsMainSummandLike.eventually_span_eq_top_and_exists_eq_smul_one`](../../GaloisRepresentations/SelmerHypotheses.lean/27-IsMainSummandLike.eventually_span_eq_top_and_exists_eq_smul_.md#frag-d6be91d2) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 
 **Used by:**
 - [`ribet_columns`](10-ribet_columns.md#frag-417810d7)
@@ -97,7 +100,7 @@ lemma eventually_exists_twistedLattice_and_block_lattices [PadicIso ℓ] {t : �
         ∀ (x : 𝓧) (g : AbsGal D), u' x g = reindex ϵ ϵ (blockDiagonal' fun i : Option (Fin t) ↦
           summandRep (twistRep (.id O) (ψ' x) (R₀ x)) i g) := by
 ```
-<sub>`frag:a0921f73` · L155–185 · uses [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsConjSelfDual`](../../GaloisRepresentations/SelmerHypotheses.lean/15-IsConjSelfDual.md#frag-83412e9c), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`IsMainSummandLike`](../../GaloisRepresentations/SelmerHypotheses.lean/26-IsMainSummandLike.md#frag-ee094026), [`cyclotomicInv`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-9ab393c2), [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153) +6 more</sub>
+<sub>`frag:a0921f73` · L155–185 · uses [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsConjSelfDual`](../../GaloisRepresentations/SelmerHypotheses.lean/15-IsConjSelfDual.md#frag-83412e9c), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`IsMainSummandLike`](../../GaloisRepresentations/SelmerHypotheses.lean/26-IsMainSummandLike.md#frag-ee094026) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +131,7 @@ TODO(agent): one line saying what this block is.
     (fun x ↦ (h_tw x).isLatticeIn) (fun x ↦ (h_tw x).twist_eq) h_span_twist ϵ
   exact ⟨R₀, ψ', ζ', u', fun x ↦ ⟨h_tw x, h_good x⟩, h_span_twist, hu', hu'_block⟩
 ```
-<sub>`frag:904d5962` · L187–197 · uses [`eventually_exists_isLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/25-eventually_exists_isLatticeIn.md#frag-128f8e70), [`twistRep`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-a6117b26), [`exists_blockDiagonal_lattices`](../TraceRelations.lean/19-exists_blockDiagonal_lattices.md#frag-686127f1)</sub>
+<sub>`frag:904d5962` · L187–197 · uses [`eventually_exists_isLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/25-eventually_exists_isLatticeIn.md#frag-128f8e70), [`twistRep`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-a6117b26), [`exists_blockDiagonal_lattices`](../TraceRelations.lean/19-exists_blockDiagonal_lattices.md#frag-686127f1), [`IsMainSummandLike.eventually_span_eq_top_and_exists_eq_smul_one`](../../GaloisRepresentations/SelmerHypotheses.lean/27-IsMainSummandLike.eventually_span_eq_top_and_exists_eq_smul_.md#frag-d6be91d2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

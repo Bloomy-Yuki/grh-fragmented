@@ -36,6 +36,7 @@ content_hash: b104d8db4e01
 **Source:** [`src/New/Spanning/RemainingTerms/Cut.lean` L327–345](../../../../../../src/New/Spanning/RemainingTerms/Cut.lean#L327-L345) · **File overview:** [Cut.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`submoduleIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-0cc942e2) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`termLattice`, `classLatticeX₀`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-2ec4693d) · `src/New/Spanning/RemainingTerms/Data.lean`
 - [`saturatedLattice`](../Discriminants.lean/36-saturatedLattice.md#frag-2b7ee42c) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
@@ -54,6 +55,7 @@ content_hash: b104d8db4e01
 - [`saturatedLattice_le`](../Discriminants.lean/37-saturatedLattice_le-and-2-more.md#frag-82af6b32) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
 - [`classCoordX₀`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ee659e8a) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`sublatticeBasis`](../SiegelLemma.lean/07-sublatticeBasis.md#frag-8ecc1994) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
+- [`Shape.Form.frameGram`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`HasLevelLifts.discriminant_sq_le`](12-HasLevelLifts.discriminant_sq_le.md#frag-0a6f8d2a)
@@ -88,7 +90,7 @@ lemma submoduleIndex_termLattice (V : Submodule E (𝔰.κ → E)) :
     ← Matrix.mul_assoc _ (S.classCoordX₀ c), mulVecLin_mul _ (sublatticeBasis _ V).val]
   rfl
 ```
-<sub>`frag:d8680861` · L327–345 · uses [`submoduleIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-0cc942e2), [`termLattice`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-2ec4693d), [`saturatedLattice`](../Discriminants.lean/36-saturatedLattice.md#frag-2b7ee42c), [`gram_classCoordX₀`](../BorderedDeterminant.lean/09-gram_classCoordX0.md#frag-11a7715d), [`sublatticeIndex`](../SiegelLemma.lean/09-sublatticeDiscriminant-and-1-more.md#frag-b0326021), [`frameMiddle`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-360c031d), [`translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) +11 more</sub>
+<sub>`frag:d8680861` · L327–345 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`submoduleIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-0cc942e2), [`termLattice`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-2ec4693d), [`saturatedLattice`](../Discriminants.lean/36-saturatedLattice.md#frag-2b7ee42c), [`gram_classCoordX₀`](../BorderedDeterminant.lean/09-gram_classCoordX0.md#frag-11a7715d), [`sublatticeIndex`](../SiegelLemma.lean/09-sublatticeDiscriminant-and-1-more.md#frag-b0326021), [`frameMiddle`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-360c031d), [`translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

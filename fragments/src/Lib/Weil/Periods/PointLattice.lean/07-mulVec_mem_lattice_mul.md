@@ -37,6 +37,9 @@ content_hash: db6d327c2176
 
 **Depends on:**
 - [`ratCoordMatrixFin`](../Grading.lean/40-ratCoordMatrixFin.md#frag-48fe2e54) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43)
 - [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`Gf.coe_mul`](../../../Adelic/Unitary/Defs.lean/11-Gf.coe_mul-and-6-more.md#frag-61ace51a) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -65,7 +68,7 @@ lemma mulVec_mem_lattice_mul :
     simp [Gf.coe_mul, mul_assoc]
   simp only [mem_lattice, mulVec_mulVec, ratCoordMatrixFin, ← Units.val_mul, h_coord]
 ```
-<sub>`frag:912c10ab` · L145–151 · uses [`ratCoordMatrixFin`](../Grading.lean/40-ratCoordMatrixFin.md#frag-48fe2e54), [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43), [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`Gf.coe_mul`](../../../Adelic/Unitary/Defs.lean/11-Gf.coe_mul-and-6-more.md#frag-61ace51a), [`mem_lattice`](05-mem_lattice-and-6-more.md#frag-8250234a)</sub>
+<sub>`frag:912c10ab` · L145–151 · uses [`ratCoordMatrixFin`](../Grading.lean/40-ratCoordMatrixFin.md#frag-48fe2e54), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43), [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`Gf.coe_mul`](../../../Adelic/Unitary/Defs.lean/11-Gf.coe_mul-and-6-more.md#frag-61ace51a), [`mem_lattice`](05-mem_lattice-and-6-more.md#frag-8250234a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

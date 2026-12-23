@@ -42,6 +42,8 @@ content_hash: 9fae0a7fb9e2
 **Used by:**
 - [`IsDisintegration.unique`](26-IsDisintegration.unique.md#frag-6f03ceea)
 - [`Place.IsDisintegration.continuous_integral`](../../../../New/Spanning/Frames/FiberMeasures.lean/02-Place.IsDisintegration.continuous_integral.md#frag-0c37cf0d) · `src/New/Spanning/Frames/FiberMeasures.lean`
+- [`HyperbolicBasis.integral_floorQuadricMeasure_top`](../../../../New/Spanning/Frames/FiberMeasures.lean/19-HyperbolicBasis.integral_floorQuadricMeasure_top.md#frag-821ef285) · `src/New/Spanning/Frames/FiberMeasures.lean`
+- [`integrable_fiberPairing_vectorOfLastEntry`](../../../../New/Spanning/Frames/TopFloor.lean/25-integrable_fiberPairing_vectorOfLastEntry.md#frag-38ea2ae4) · `src/New/Spanning/Frames/TopFloor.lean`
 <!-- /frag:links -->
 
 <a id="frag-93f8ecad"></a>

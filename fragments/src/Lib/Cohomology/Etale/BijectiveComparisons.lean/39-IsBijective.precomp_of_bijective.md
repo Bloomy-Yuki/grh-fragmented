@@ -46,7 +46,9 @@ content_hash: 31f5451ea2e9
 - [`IsCohomEquiv.of_bijective`](26-IsCohomEquiv.of_bijective.md#frag-aabc37ca)
 - [`freeAb.hom_ext`](../Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e) · `src/Lib/Cohomology/Etale/Basic.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`isBijective_of_fibres`](41-isBijective_of_fibres.md#frag-25d8ce2e)
+- [`isAcyclicOnPerfect_almostCoeff`](../../../PadicComparison/Descent/AlmostDescent.lean/32-isAcyclicOnPerfect_almostCoeff.md#frag-9e8730db) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 <!-- /frag:links -->
 
 <a id="frag-00a3395d"></a>

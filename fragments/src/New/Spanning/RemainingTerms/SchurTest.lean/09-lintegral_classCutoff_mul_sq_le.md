@@ -38,6 +38,8 @@ content_hash: 3566fbdf9a9a
 
 **Depends on:**
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Classes`, `BesselCoord`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`classCutoff`](../../Unfolding/Setup.lean/26-classCutoff.md#frag-ba711383) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -69,7 +71,7 @@ lemma lintegral_classCutoff_mul_sq_le [S.IsAdmissible] (c : S.Classes) :
     ∫⁻ y : NumberField.InfinitePlace E → 𝔰.G₁, S.classCutoff c y * S.besselCutNormSq y ≤
       ENNReal.ofReal S.unipotentCovolume * card S.BesselCoord := by
 ```
-<sub>`frag:ae18de89` · L221–228 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`classCutoff`](../../Unfolding/Setup.lean/26-classCutoff.md#frag-ba711383), [`besselCutNormSq`](02-boxCutoff-and-3-more.md#frag-b2a6d58c), [`unipotentCovolume`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91), [`BesselCoord`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-55f320d9)</sub>
+<sub>`frag:ae18de89` · L221–228 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`classCutoff`](../../Unfolding/Setup.lean/26-classCutoff.md#frag-ba711383), [`besselCutNormSq`](02-boxCutoff-and-3-more.md#frag-b2a6d58c), [`unipotentCovolume`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ TODO(agent): one line saying what this block is.
       exact (S.besselSystem v).isCutPair.lintegral_sq_cut_le
     _ = _ := by rw [card_pi, Nat.cast_prod]
 ```
-<sub>`frag:d20a1183` · L230–242 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`enorm_besselSystem_cut_mul`](08-enorm_besselSystem_cut_mul.md#frag-f9b0ac22), [`unipotentCovolume`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91), [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005), [`lintegral_classCutoff_mul_prod`](../../Unfolding/AmplitudeSums.lean/09-lintegral_classCutoff_mul_prod.md#frag-5b09ee2c)</sub>
+<sub>`frag:d20a1183` · L230–242 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`enorm_besselSystem_cut_mul`](08-enorm_besselSystem_cut_mul.md#frag-f9b0ac22), [`unipotentCovolume`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91), [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005), [`lintegral_classCutoff_mul_prod`](../../Unfolding/AmplitudeSums.lean/09-lintegral_classCutoff_mul_prod.md#frag-5b09ee2c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

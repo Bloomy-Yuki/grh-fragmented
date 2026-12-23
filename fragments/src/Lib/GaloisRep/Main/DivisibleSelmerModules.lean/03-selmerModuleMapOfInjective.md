@@ -38,6 +38,7 @@ content_hash: 32b4f929152f
 **Depends on:**
 - [`selmerModule`](../SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`comp_mem_selmerModule_iff`](02-comp_mem_selmerModule_iff.md#frag-685a6c42)
 
 **Used by:**
@@ -62,7 +63,7 @@ def selmerModuleMapOfInjective {f : B →ₗ[O] B'} (hf : Function.Injective f) 
   ((f.compLeft n).compLeft Gal(Ω/E)).restrict fun (_ : Gal(Ω/E) → n → B) hz ↦
     (comp_mem_selmerModule_iff ρ S L hf).2 hz
 ```
-<sub>`frag:19d2c5d9` · L72–77 · uses [`selmerModule`](../SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`comp_mem_selmerModule_iff`](02-comp_mem_selmerModule_iff.md#frag-685a6c42)</sub>
+<sub>`frag:19d2c5d9` · L72–77 · uses [`selmerModule`](../SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`comp_mem_selmerModule_iff`](02-comp_mem_selmerModule_iff.md#frag-685a6c42)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

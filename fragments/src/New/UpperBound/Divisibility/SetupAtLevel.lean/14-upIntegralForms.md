@@ -38,6 +38,8 @@ content_hash: eac6e877a39a
 **Depends on:**
 - [`embValRing`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`FormX`, `SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06) · `src/New/UpperBound/Objects/Columns.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`integralFormsAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/08-integralFormsAt.md#frag-d355b77f) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`diagPointN`, `formRepAtN`](05-diagPoint-and-4-more.md#frag-03603058)
 - [`upOperator`](../../Objects/LiftLawsModuloN.lean/15-upOperator.md#frag-1ac6c8aa) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
@@ -72,7 +74,7 @@ end PlacesAtLevel
 
 end
 ```
-<sub>`frag:58606ed6` · L349–361 · uses [`embValRing`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a), [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06), [`integralFormsAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/08-integralFormsAt.md#frag-d355b77f), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`diagPointN`](05-diagPoint-and-4-more.md#frag-03603058), [`upOperator`](../../Objects/LiftLawsModuloN.lean/15-upOperator.md#frag-1ac6c8aa), [`formRepAtN`](05-diagPoint-and-4-more.md#frag-1c800936), [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad)</sub>
+<sub>`frag:58606ed6` · L349–361 · uses [`embValRing`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a), [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`integralFormsAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/08-integralFormsAt.md#frag-d355b77f), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`diagPointN`](05-diagPoint-and-4-more.md#frag-03603058), [`upOperator`](../../Objects/LiftLawsModuloN.lean/15-upOperator.md#frag-1ac6c8aa) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

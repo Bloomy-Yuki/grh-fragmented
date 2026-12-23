@@ -37,6 +37,7 @@ content_hash: 2a25cc7becea
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`scaledBesselLength`](50-Shape.scaledVolumeRatio-and-1-more.md#frag-70d6529b)
 - [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`besselLength`](02-besselLength.md#frag-39c24e8b)
@@ -61,7 +62,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma one_le_scaledBesselLength (y : 𝔰.G₁) (b : ℝ) : 1 ≤ scaledBesselLength y b := le_max_left _ _
 ```
-<sub>`frag:6e478e74` · L943–943 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`scaledBesselLength`](50-Shape.scaledVolumeRatio-and-1-more.md#frag-70d6529b)</sub>
+<sub>`frag:6e478e74` · L943–943 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`scaledBesselLength`](50-Shape.scaledVolumeRatio-and-1-more.md#frag-70d6529b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +90,7 @@ lemma le_scaledBesselLength {y : 𝔰.G₁} {b : ℝ} (hb : 2 ≤ b)
     _ ≤ b * b ^ (6 * 𝔰.n) * b / 2 := by gcongr
     _ = b ^ (6 * 𝔰.n + 2) / 2 := by ring
 ```
-<sub>`frag:e6581d33` · L946–953 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`besselLength`](02-besselLength.md#frag-39c24e8b), [`scaledBesselLength`](50-Shape.scaledVolumeRatio-and-1-more.md#frag-70d6529b)</sub>
+<sub>`frag:e6581d33` · L946–953 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`besselLength`](02-besselLength.md#frag-39c24e8b), [`scaledBesselLength`](50-Shape.scaledVolumeRatio-and-1-more.md#frag-70d6529b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

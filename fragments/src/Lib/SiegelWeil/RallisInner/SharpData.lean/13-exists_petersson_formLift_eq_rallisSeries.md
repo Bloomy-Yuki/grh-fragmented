@@ -47,6 +47,7 @@ content_hash: 0f5b8cd5d079
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`AutChar.HasWeight`](../../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`IsSharp`](../Doubling.lean/07-IsSharp.md#frag-8d23a03e) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`Form`](../../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
@@ -57,11 +58,15 @@ content_hash: 0f5b8cd5d079
 - [`fockInner`](../../../Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46) · `src/Lib/Weil/Fock/Basic.lean`
 - [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`IsEdge.isArrow`](../../../Weil/Lift.lean/28-IsEdge.isArrow.md#frag-a9bcae73) · `src/Lib/Weil/Lift.lean`
+- [`coe_formLift`](../../../Weil/Lift.lean/32-coe_formLift-and-3-more.md#frag-067a29e7) · `src/Lib/Weil/Lift.lean`
 - [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`IsSharp.inf_supportedOn_le`](07-IsSharp.inf_supportedOn_le.md#frag-279b3d3f)
 - [`exists_form_eq_rallisSeries`](../../UnramifiedSeries/RallisSeries.lean/14-exists_form_eq_rallisSeries.md#frag-1c569a65) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
 - [`stdLevel_le_localLevel`](../../../Adelic/AutomorphicForms/PAdicGauge.lean/09-stdLevel_le_localLevel.md#frag-0e5e2479) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`Space.lift`](../../../Weil/DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`IsSharp.petersson_lift_eq_integral`](11-IsSharp.petersson_lift_eq_integral.md#frag-cfb8986d)
 - [`inner_eq_petersson`](../../../Adelic/AutomorphicForms/RealConvolution.lean/21-inner_eq_petersson.md#frag-f8b839b2) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`IsSharp.mass_ne_zero`](03-IsSharp.mass_ne_zero.md#frag-6ec18c49)
 - [`eq_zero_of_rallisSeries_eq_zero`](../../UnramifiedSeries/RallisSeries.lean/19-eq_zero_of_rallisSeries_eq_zero.md#frag-2e5299cc) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
 
 **Used by:**
@@ -98,7 +103,7 @@ theorem exists_petersson_formLift_eq_rallisSeries {γ : NumberField.InfinitePlac
         ∀ y' : S.Form e,
           T.petersson (L y') (L y) = C * c * S.petersson y' (rallisSeries (card m) b S₀ᶜ y) := by
 ```
-<sub>`frag:f3b41e25` · L381–400 · uses [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`IsEdge`](../../../Weil/Lift.lean/16-IsEdge.md#frag-257b496c), [`realPairWeil`](../../../Weil/DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +10 more</sub>
+<sub>`frag:f3b41e25` · L381–400 · uses [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`IsEdge`](../../../Weil/Lift.lean/16-IsEdge.md#frag-257b496c), [`realPairWeil`](../../../Weil/DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -161,7 +166,7 @@ TODO(agent): one line saying what this block is.
   exact Subtype.ext (eq_zero_of_rallisSeries_eq_zero h_rank hF.isUnramifiedOn y.property.bounded
     y_level h_series)
 ```
-<sub>`frag:810867fa` · L402–444 · uses [`GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`fockInner`](../../../Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46), [`realPairWeil`](../../../Weil/DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323), [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`IsArrow`](../../../Weil/Lift.lean/26-formLift-and-2-more.md#frag-cf42fbab), [`pairThetaKer`](../../../Weil/DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`IsEdge.isArrow`](../../../Weil/Lift.lean/28-IsEdge.isArrow.md#frag-a9bcae73) +12 more</sub>
+<sub>`frag:810867fa` · L402–444 · uses [`GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`fockInner`](../../../Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46), [`realPairWeil`](../../../Weil/DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323), [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsArrow`](../../../Weil/Lift.lean/26-formLift-and-2-more.md#frag-cf42fbab), [`pairThetaKer`](../../../Weil/DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,14 +37,18 @@ content_hash: 5df15c8bfec3
 
 **Depends on:**
 - [`HasLargeGap`, `dsKernel`, `casimirValue`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsUnitaryRep`](../RepresentationsAndCasimirs.lean/03-IsUnitaryRep.md#frag-4e9e3ec5) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`IsDerivedAction`, `GlModule.casimir`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`integratedRep`](03-integratedRep.md#frag-492dffd6)
 - [`GlModule.casimirK`](../RepresentationsAndCasimirs.lean/07-GlModule.casimirK.md#frag-f7fc4d91) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`exists_integration_by_parts`](10-exists_integration_by_parts.md#frag-c231ff82)
 - [`casimirK_generatedModule`](../RepresentationsAndCasimirs.lean/18-casimirK_generatedModule.md#frag-429e2df5) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`casimir_dsCoeffSmooth`](../../FlenstedJensen/CasimirEigenfunction.lean/36-casimir_dsCoeffSmooth.md#frag-e49a3e5d) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`twoRho_neg`](../../FlenstedJensen/Defs.lean/11-abs_twoRho_le-and-1-more.md#frag-df538362) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam.dsAction`, `HCParam.dsGenerator`](../../FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-741b23f9) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 
 **Used by:**
 - [`integratedRep_integratedRep_eq_self`](../../Theta/LocalCorrespondence.lean/24-integratedRep_integratedRep_eq_self.md#frag-9a584939) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
@@ -69,7 +73,7 @@ theorem integratedRep_dsKernel_casimir (hg : l.HasLargeGap A) (hu : IsUnitaryRep
     integratedRep π l.dsKernel (ι (ρ.casimirK 1 v)) =
       ofReal l.casimirValue • integratedRep π l.dsKernel (ι v) := by
 ```
-<sub>`frag:ff102227` · L259–267 · uses [`HasLargeGap`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`IsUnitaryRep`](../RepresentationsAndCasimirs.lean/03-IsUnitaryRep.md#frag-4e9e3ec5), [`IsDerivedAction`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb), [`integratedRep`](03-integratedRep.md#frag-492dffd6), [`dsKernel`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-63aff901), [`GlModule.casimirK`](../RepresentationsAndCasimirs.lean/07-GlModule.casimirK.md#frag-f7fc4d91), [`casimirValue`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-e1e4b856)</sub>
+<sub>`frag:ff102227` · L259–267 · uses [`HasLargeGap`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsUnitaryRep`](../RepresentationsAndCasimirs.lean/03-IsUnitaryRep.md#frag-4e9e3ec5), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`IsDerivedAction`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb), [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`integratedRep`](03-integratedRep.md#frag-492dffd6), [`dsKernel`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-63aff901) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +107,7 @@ TODO(agent): one line saying what this block is.
     _ = ofReal l.casimirValue • integratedRep π l.dsKernel (ι v) := by
         simp [hP_eq, h_generator, casimirValue, twoRho_neg]
 ```
-<sub>`frag:5057346b` · L269–282 · uses [`exists_integration_by_parts`](10-exists_integration_by_parts.md#frag-c231ff82), [`casimirK_generatedModule`](../RepresentationsAndCasimirs.lean/18-casimirK_generatedModule.md#frag-429e2df5), [`casimir_dsCoeffSmooth`](../../FlenstedJensen/CasimirEigenfunction.lean/36-casimir_dsCoeffSmooth.md#frag-e49a3e5d), [`integratedRep`](03-integratedRep.md#frag-492dffd6), [`dsKernel`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-63aff901), [`GlModule.casimirK`](../RepresentationsAndCasimirs.lean/07-GlModule.casimirK.md#frag-f7fc4d91), [`GlModule.casimir`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-5cb3b0f0), [`casimirValue`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-e1e4b856) +1 more</sub>
+<sub>`frag:5057346b` · L269–282 · uses [`exists_integration_by_parts`](10-exists_integration_by_parts.md#frag-c231ff82), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`casimirK_generatedModule`](../RepresentationsAndCasimirs.lean/18-casimirK_generatedModule.md#frag-429e2df5), [`casimir_dsCoeffSmooth`](../../FlenstedJensen/CasimirEigenfunction.lean/36-casimir_dsCoeffSmooth.md#frag-e49a3e5d), [`integratedRep`](03-integratedRep.md#frag-492dffd6), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsKernel`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-63aff901), [`GlModule.casimirK`](../RepresentationsAndCasimirs.lean/07-GlModule.casimirK.md#frag-f7fc4d91) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

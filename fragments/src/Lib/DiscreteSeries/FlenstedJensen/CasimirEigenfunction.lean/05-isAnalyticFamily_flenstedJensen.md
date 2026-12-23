@@ -40,6 +40,7 @@ content_hash: d010ccda1cd8
 - [`DiscreteSeries.IsAnalyticFamily`](../../../General/Analysis/HolomorphicIntegrals.lean/06-DiscreteSeries.IsAnalyticFamily.md#frag-c23648b7) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 - [`maxCompactU`, `weightMinors`, `paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 - [`conj_weightMinors`](../../../General/LinearAlgebra/MinorProducts.lean/02-DiscreteSeries.neg_sum_abs_le_and_le_sum_abs-and-2-more.md#frag-cd359fcb) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
 - [`DiscreteSeries.IsAnalyticFamily.of_analyticAt`](../../../General/Analysis/HolomorphicIntegrals.lean/12-DiscreteSeries.IsAnalyticFamily.of_analyticAt.md#frag-c47089f2) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
@@ -74,7 +75,7 @@ theorem isAnalyticFamily_flenstedJensen (l : HCParam ε) {g : Matrix n n ℂ}
           weightMinors (-paramAddRho l) ((k : Matrix n n ℂ)ᴴ * ((a x)⁻¹ * x) * k))
       g := by
 ```
-<sub>`frag:dd84a6d3` · L128–142 · uses [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`DiscreteSeries.IsAnalyticFamily`](../../../General/Analysis/HolomorphicIntegrals.lean/06-DiscreteSeries.IsAnalyticFamily.md#frag-c23648b7), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685)</sub>
+<sub>`frag:dd84a6d3` · L128–142 · uses [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`DiscreteSeries.IsAnalyticFamily`](../../../General/Analysis/HolomorphicIntegrals.lean/06-DiscreteSeries.IsAnalyticFamily.md#frag-c23648b7), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +109,7 @@ TODO(agent): one line saying what this block is.
   fun_prop (disch := simp [ha_det, hz, hz.det_ne_zero, -det_mul, det_mul (a g),
     GeneralLinearGroup.det_ne_zero])
 ```
-<sub>`frag:8e5d270f` · L144–157 · uses [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`conj_weightMinors`](../../../General/LinearAlgebra/MinorProducts.lean/02-DiscreteSeries.neg_sum_abs_le_and_le_sum_abs-and-2-more.md#frag-cd359fcb), [`DiscreteSeries.IsAnalyticFamily.of_analyticAt`](../../../General/Analysis/HolomorphicIntegrals.lean/12-DiscreteSeries.IsAnalyticFamily.of_analyticAt.md#frag-c47089f2), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f)</sub>
+<sub>`frag:8e5d270f` · L144–157 · uses [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`conj_weightMinors`](../../../General/LinearAlgebra/MinorProducts.lean/02-DiscreteSeries.neg_sum_abs_le_and_le_sum_abs-and-2-more.md#frag-cd359fcb), [`DiscreteSeries.IsAnalyticFamily.of_analyticAt`](../../../General/Analysis/HolomorphicIntegrals.lean/12-DiscreteSeries.IsAnalyticFamily.of_analyticAt.md#frag-c47089f2), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

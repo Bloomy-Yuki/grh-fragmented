@@ -41,14 +41,15 @@ content_hash: edc7c703a41a
 **Source:** [`src/Lib/Adelic/TraceFormula/LineStabiliser.lean` L501–530](../../../../../../src/Lib/Adelic/TraceFormula/LineStabiliser.lean#L501-L530) · **File overview:** [LineStabiliser.lean](README.md)
 
 **Depends on:**
+- [`LocField`, `ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`lineHecke`, `lineRaise`, `lineHeckeLower`, `lineLower`, `sphericalMeanElement` …](24-lineHecke-and-6-more.md#frag-3ce32fee)
 - [`asAlgebraHom_doubleCosetSum`](05-asAlgebraHom_doubleCosetSum-and-2-more.md#frag-344454ff)
 - [`isHeckeFunction_indicator_doubleCoset`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-b081c7c2)
 - [`lineElement`, `lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5)
-- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`ResField`, `LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`IsHeckeFunction.heckeFun_mem`](../../Hecke/Basic.lean/23-IsHeckeFunction.heckeFun_mem.md#frag-76d28c55) · `src/Lib/Adelic/Hecke/Basic.lean`
 
 **Used by:**
 - [`raiseAt`, `lowerAt`](../LevelCut.lean/15-raiseAt-and-1-more.md#frag-613766d7) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
@@ -69,7 +70,7 @@ TODO(agent): one line saying what this block is.
 lemma asAlgebraHom_lineHecke : ρ.asAlgebraHom (lineHecke w i) = lineRaise i ρ :=
   asAlgebraHom_doubleCosetSum (isHeckeFunction_indicator_doubleCoset w i (lineElement w i)).1
 ```
-<sub>`frag:64934aab` · L501–502 · uses [`lineHecke`](24-lineHecke-and-6-more.md#frag-3ce32fee), [`lineRaise`](24-lineHecke-and-6-more.md#frag-c247dd60), [`asAlgebraHom_doubleCosetSum`](05-asAlgebraHom_doubleCosetSum-and-2-more.md#frag-344454ff), [`isHeckeFunction_indicator_doubleCoset`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-b081c7c2), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5)</sub>
+<sub>`frag:64934aab` · L501–502 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`lineHecke`](24-lineHecke-and-6-more.md#frag-3ce32fee), [`lineRaise`](24-lineHecke-and-6-more.md#frag-c247dd60), [`asAlgebraHom_doubleCosetSum`](05-asAlgebraHom_doubleCosetSum-and-2-more.md#frag-344454ff), [`isHeckeFunction_indicator_doubleCoset`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-b081c7c2), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +92,7 @@ TODO(agent): one line saying what this block is.
 lemma asAlgebraHom_lineHeckeLower : ρ.asAlgebraHom (lineHeckeLower w i) = lineLower i ρ :=
   asAlgebraHom_doubleCosetSum (isHeckeFunction_indicator_doubleCoset w i (lineElement w i)⁻¹).1
 ```
-<sub>`frag:000c1e75` · L505–506 · uses [`lineHeckeLower`](24-lineHecke-and-6-more.md#frag-0dfd7241), [`lineLower`](24-lineHecke-and-6-more.md#frag-ffa36aa3), [`asAlgebraHom_doubleCosetSum`](05-asAlgebraHom_doubleCosetSum-and-2-more.md#frag-344454ff), [`isHeckeFunction_indicator_doubleCoset`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-b081c7c2), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5)</sub>
+<sub>`frag:000c1e75` · L505–506 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`lineHeckeLower`](24-lineHecke-and-6-more.md#frag-0dfd7241), [`lineLower`](24-lineHecke-and-6-more.md#frag-ffa36aa3), [`asAlgebraHom_doubleCosetSum`](05-asAlgebraHom_doubleCosetSum-and-2-more.md#frag-344454ff), [`isHeckeFunction_indicator_doubleCoset`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-b081c7c2), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +116,7 @@ lemma asAlgebraHom_sphericalMeanElement :
 
 end Operators
 ```
-<sub>`frag:6a753ad4` · L509–512 · uses [`sphericalMeanElement`](24-lineHecke-and-6-more.md#frag-30a0aa3f), [`sphericalMean`](24-lineHecke-and-6-more.md#frag-72fd78ae)</sub>
+<sub>`frag:6a753ad4` · L509–512 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`sphericalMeanElement`](24-lineHecke-and-6-more.md#frag-30a0aa3f), [`sphericalMean`](24-lineHecke-and-6-more.md#frag-72fd78ae)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -146,7 +147,7 @@ lemma lineRaise_mem (hy : y ∈ levelSpace ρ (lineStabilizer w i)) :
     lineRaise i ρ y ∈ levelSpace ρ (lineStabilizer w i) :=
   (isHeckeFunction_indicator_doubleCoset w i (lineElement w i)).heckeFun_mem hy
 ```
-<sub>`frag:255a5bf5` · L515–525 · uses [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`lineRaise`](24-lineHecke-and-6-more.md#frag-c247dd60), [`isHeckeFunction_indicator_doubleCoset`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-b081c7c2) +1 more</sub>
+<sub>`frag:255a5bf5` · L515–525 · uses [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`lineRaise`](24-lineHecke-and-6-more.md#frag-c247dd60), [`isHeckeFunction_indicator_doubleCoset`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-b081c7c2) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -169,7 +170,7 @@ lemma lineLower_mem (hy : y ∈ levelSpace ρ (lineStabilizer w i)) :
     lineLower i ρ y ∈ levelSpace ρ (lineStabilizer w i) :=
   (isHeckeFunction_indicator_doubleCoset w i (lineElement w i)⁻¹).heckeFun_mem hy
 ```
-<sub>`frag:4045b333` · L528–530 · uses [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`lineLower`](24-lineHecke-and-6-more.md#frag-ffa36aa3), [`isHeckeFunction_indicator_doubleCoset`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-b081c7c2), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5)</sub>
+<sub>`frag:4045b333` · L528–530 · uses [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`lineLower`](24-lineHecke-and-6-more.md#frag-ffa36aa3), [`isHeckeFunction_indicator_doubleCoset`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-b081c7c2), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5), [`IsHeckeFunction.heckeFun_mem`](../../Hecke/Basic.lean/23-IsHeckeFunction.heckeFun_mem.md#frag-76d28c55)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

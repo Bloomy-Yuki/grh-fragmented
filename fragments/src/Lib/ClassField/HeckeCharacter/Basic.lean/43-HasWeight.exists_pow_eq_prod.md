@@ -37,7 +37,8 @@ content_hash: 17fa451d0c37
 
 **Depends on:**
 - [`AutChar.HasWeight`](08-AutChar.HasWeight.md#frag-fff010f2)
-- [`𝔸`, `𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`rationalU1`](09-rationalU1.md#frag-b7ddfb71)
 - [`integralU1`](10-integralU1.md#frag-a74fce16)
 - [`exists_unitary_of_mem_rationalU1`](29-exists_unitary_of_mem_rationalU1.md#frag-3c19d5a0)
@@ -70,7 +71,7 @@ lemma HasWeight.exists_pow_eq_prod (h : μ.HasWeight e ψ) (hu : (u : 𝔸 E).fs
       -- (b)
       (μ.val u : ℂ) ^ n = ∏ v : InfinitePlace E, Φ v (γ : E) ^ e v := by
 ```
-<sub>`frag:d751aa37` · L805–814 · uses [`AutChar.HasWeight`](08-AutChar.HasWeight.md#frag-fff010f2), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
+<sub>`frag:d751aa37` · L805–814 · uses [`AutChar.HasWeight`](08-AutChar.HasWeight.md#frag-fff010f2), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

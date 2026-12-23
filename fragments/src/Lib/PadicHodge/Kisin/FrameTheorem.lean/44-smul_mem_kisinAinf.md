@@ -38,10 +38,13 @@ content_hash: 7fa835d06da5
 
 **Depends on:**
 - [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`Ambient`, `ainfLattice`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`FrobGroup.inr`, `FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fda255ae) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
-- [`ainfLattice`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-ebcc57bb) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`frobGroup_smul_smul`](../Modules.lean/10-frobGroup_smul_smul.md#frag-3b4cd8af) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`smul_mem_ainfLattice`](../Modules.lean/35-smul_mem_ainfLattice.md#frag-726cfd43) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`associated_smul_tau`](../../PeriodRings/Ainf.lean/63-Ainf.prime_xi-and-1-more.md#frag-06032463) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -54,6 +57,7 @@ content_hash: 7fa835d06da5
 
 **Used by:**
 - [`galMonoid_smul_mem_kisinAinf`](../../../../New/Congruences/Lifting/ExponentLattices.lean/20-galMonoid_smul_mem_kisinAinf-and-1-more.md#frag-78821af9) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`exists_z_smul_eq_sum_tameGen`](../../../../New/Congruences/Lifting/TameCharts.lean/05-exists_z_smul_eq_sum_tameGen.md#frag-e16e88e1) · `src/New/Congruences/Lifting/TameCharts.lean`
 <!-- /frag:links -->
 
 <a id="frag-77186773"></a>
@@ -70,7 +74,7 @@ of `L` into itself. -/
 lemma smul_mem_kisinAinf {g : GroupOverGp.G} (hg : ∀ γ ∈ k.subgroup, g * γ * g⁻¹ ∈ k.subgroup)
     (hx : x ∈ L.kisinAinf) : inr g • x ∈ L.kisinAinf := by
 ```
-<sub>`frag:77186773` · L1125–1128 · uses [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45), [`FrobGroup.inr`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fda255ae)</sub>
+<sub>`frag:77186773` · L1125–1128 · uses [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45), [`FrobGroup.inr`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fda255ae)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +111,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Lift.KummerChart.JumpLattice
 ```
-<sub>`frag:da95811f` · L1130–1146 · uses [`FrobGroup.inr`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fda255ae), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`ainfLattice`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-ebcc57bb), [`frobGroup_smul_smul`](../Modules.lean/10-frobGroup_smul_smul.md#frag-3b4cd8af), [`smul_mem_ainfLattice`](../Modules.lean/35-smul_mem_ainfLattice.md#frag-726cfd43), [`associated_smul_tau`](../../PeriodRings/Ainf.lean/63-Ainf.prime_xi-and-1-more.md#frag-06032463), [`mem_saturateBy_of_smul`](../Modules.lean/03-mem_saturateBy_of_mem-and-1-more.md#frag-81f3fb97), [`mem_saturateBy_of_mem`](../Modules.lean/03-mem_saturateBy_of_mem-and-1-more.md#frag-97ece71c) +6 more</sub>
+<sub>`frag:da95811f` · L1130–1146 · uses [`FrobGroup.inr`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fda255ae), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`ainfLattice`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-ebcc57bb), [`frobGroup_smul_smul`](../Modules.lean/10-frobGroup_smul_smul.md#frag-3b4cd8af), [`smul_mem_ainfLattice`](../Modules.lean/35-smul_mem_ainfLattice.md#frag-726cfd43) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

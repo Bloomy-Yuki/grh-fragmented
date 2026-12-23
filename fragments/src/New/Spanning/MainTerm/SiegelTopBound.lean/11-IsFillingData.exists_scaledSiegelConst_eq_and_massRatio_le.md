@@ -63,6 +63,7 @@ content_hash: 3b24b579bb6f
 - [`IsIntegralOff`](../FillingLevel.lean/02-IsIntegralOff-and-2-more.md#frag-5c54a2bd) · `src/New/Spanning/MainTerm/FillingLevel.lean`
 - [`exists_isIntegralOff_toPlaces_eq`](../FillingLevel.lean/10-exists_isIntegralOff_toPlaces_eq.md#frag-49862f3f) · `src/New/Spanning/MainTerm/FillingLevel.lean`
 - [`IsFillingData.card_reducedImage_mul_measure_congruenceSubgroup_eq`](../GlobalToLocal.lean/24-IsFillingData.card_reducedImage_mul_measure_congruenceSubgro.md#frag-9d644c92) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`_root_.Membership.mem.map_mem_agreeWithOneOn`](../../Unfolding/BesselLevelStructure.lean/02-map_splitGram_latticeMiddle-and-2-more.md#frag-52404454) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`PlaceData.IntermediateGroup.exists_forall_mul_inv_mem_congruenceSubgroup_iff_eq`](../../Frames/BesselVector.lean/17-PlaceData.IntermediateGroup.exists_forall_mul_inv_mem_congru.md#frag-40cdb5b2) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`IsFillingData.unipotentOrder_mul_unipotentMass_eq_one`](../GlobalToLocal.lean/23-IsFillingData.unipotentOrder_mul_unipotentMass_eq_one.md#frag-3d90f524) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
@@ -172,7 +173,7 @@ TODO(agent): one line saying what this block is.
       push_cast
       ring
 ```
-<sub>`frag:448585ad` · L278–323 · uses [`reducedImage`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`unipotentOrder`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-89818237), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`two_le_M`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-045c5c1a), [`unitaryLevel`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) +12 more</sub>
+<sub>`frag:448585ad` · L278–323 · uses [`reducedImage`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`unipotentOrder`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-89818237), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`two_le_M`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-045c5c1a), [`unitaryLevel`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

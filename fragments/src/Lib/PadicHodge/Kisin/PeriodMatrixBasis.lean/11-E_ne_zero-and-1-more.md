@@ -37,7 +37,9 @@ content_hash: 8784c916499b
 
 **Depends on:**
 - [`E`](../Charts.lean/20-E.md#frag-8b1e2845) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`associated_E_xi`](../Charts.lean/21-associated_E_xi-and-6-more.md#frag-084cc24c) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Ainf.prime_xi`](../../PeriodRings/Ainf.lean/63-Ainf.prime_xi-and-1-more.md#frag-b7475a11) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
 - [`IsPeriodMatrix.exists_eq_mul_smul_of_forall_smul_eq`](../PeriodMatrixFrame.lean/14-IsPeriodMatrix.exists_eq_mul_smul_of_forall_smul_eq.md#frag-41f02377) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
@@ -59,7 +61,7 @@ TODO(agent): one line saying what this block is.
 /-- `E` is nonzero, being associated to the prime `ξ`. -/
 lemma E_ne_zero : c.E.val ≠ 0 := (c.associated_E_xi.symm.prime prime_xi).ne_zero
 ```
-<sub>`frag:9bbdcc3d` · L234–235 · uses [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`associated_E_xi`](../Charts.lean/21-associated_E_xi-and-6-more.md#frag-084cc24c)</sub>
+<sub>`frag:9bbdcc3d` · L234–235 · uses [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`associated_E_xi`](../Charts.lean/21-associated_E_xi-and-6-more.md#frag-084cc24c), [`Ainf.prime_xi`](../../PeriodRings/Ainf.lean/63-Ainf.prime_xi-and-1-more.md#frag-b7475a11)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -81,7 +83,7 @@ TODO(agent): one line saying what this block is.
 /-- `E` is nonzero as an element of the subring `S`. -/
 lemma E_ne_zero' : c.E ≠ 0 := fun h_E_zero ↦ c.E_ne_zero (congrArg Subtype.val h_E_zero)
 ```
-<sub>`frag:8a3313d6` · L238–239 · uses [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`E_ne_zero`](#frag-9bbdcc3d)</sub>
+<sub>`frag:8a3313d6` · L238–239 · uses [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`E_ne_zero`](#frag-9bbdcc3d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

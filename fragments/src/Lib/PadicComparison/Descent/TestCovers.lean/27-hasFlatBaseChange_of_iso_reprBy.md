@@ -44,6 +44,7 @@ content_hash: 59e3c56fb7b3
 - [`reprBy`, `freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HasFlatBaseChange`](../TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-d72eab46) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`HasFlatBaseChange.isClosedClass`, `isAffinelyCovered_reprBy`](23-HasFlatBaseChange.isClosedClass-and-1-more.md#frag-43de4d24)
+- [`IsAffinelyCovered.hasFlatBaseChange`](26-IsAffinelyCovered.hasFlatBaseChange.md#frag-1b49dc2a)
 
 **Used by:**
 - [`hasFlatBaseChange_freeAb_tiltPointsSum`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/17-hasFlatBaseChange_freeAb_tiltPointsSum.md#frag-278d9a95) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
@@ -74,7 +75,7 @@ end New.Variety
 
 end
 ```
-<sub>`frag:b8154f99` · L647–659 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`PadicTest`](../TestCategory.lean/13-PadicTest.md#frag-23861aed), [`algFunctor`](../TestCategory.lean/16-TiltRing-and-4-more.md#frag-f2fa9ef6), [`reprBy`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`HasFlatBaseChange`](../TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-d72eab46), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`HasFlatBaseChange.isClosedClass`](23-HasFlatBaseChange.isClosedClass-and-1-more.md#frag-43de4d24) +1 more</sub>
+<sub>`frag:b8154f99` · L647–659 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`PadicTest`](../TestCategory.lean/13-PadicTest.md#frag-23861aed), [`algFunctor`](../TestCategory.lean/16-TiltRing-and-4-more.md#frag-f2fa9ef6), [`reprBy`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`HasFlatBaseChange`](../TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-d72eab46), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`HasFlatBaseChange.isClosedClass`](23-HasFlatBaseChange.isClosedClass-and-1-more.md#frag-43de4d24) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

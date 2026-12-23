@@ -45,6 +45,7 @@ content_hash: 9da688af39d0
 - [`PadicIntegerRing`, `QuotSpan`](../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-0e44eed7) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`selmerModule`, `tateTwist`](../../GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`placesDividing`](../../GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
+- [`MonoidHom.IsGeneratorModKer`](../../General/Topology.lean/07-MonoidHom.IsGeneratorModKer.md#frag-3ee23227) · `src/Lib/General/Topology.lean`
 - [`New.OddPart.exists_detecting_points_cocycles`](08-New.OddPart.exists_detecting_points_cocycles.md#frag-90648536)
 - [`continuous_cyclotomicChar`](../../ClassField/Places/DecompositionCyclotomic.lean/19-continuous_cyclotomicChar.md#frag-c6542e4d) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`mem_selmerModule_iff`](../../ClassField/GaloisCohomology/TameSelmerCocycles.lean/02-mem_selmerModule_iff.md#frag-76240ec2) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
@@ -80,7 +81,7 @@ lemma New.OddPart.exists_detecting_points_mem_ker {N : ℕ} {E : Type} [NeZero N
         ∀ z ∈ selmerModule (tateTwist l E O e) (placesDividing E l) ∅ (QuotSpan (l ^ n : O)),
           z g₀ = 0 → (∀ g ∈ s, z g = 0) → z = 0 := by
 ```
-<sub>`frag:aeefa8ad` · L271–286 · uses [`EmbeddedNumberField`](../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cycloField`](../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-2cc8bc67), [`ThePrime`](../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`cyclotomicChar`](../../ClassField/Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-87dbbeb3), [`PadicIntegerRing`](../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-0e44eed7), [`selmerModule`](../../GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`tateTwist`](../../GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-56d006e3) +2 more</sub>
+<sub>`frag:aeefa8ad` · L271–286 · uses [`EmbeddedNumberField`](../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cycloField`](../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-2cc8bc67), [`ThePrime`](../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`cyclotomicChar`](../../ClassField/Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-87dbbeb3), [`PadicIntegerRing`](../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-0e44eed7), [`selmerModule`](../../GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`tateTwist`](../../GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-56d006e3) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

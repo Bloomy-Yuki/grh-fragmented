@@ -38,7 +38,8 @@ content_hash: 2e9519407ba7
 
 **Depends on:**
 - [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`tameGenerator`](../../Local/ArtinMap.lean/33-tameGenerator.md#frag-349ce553) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`affineAction`](05-localCocycles-and-1-more.md#frag-3dcde835)
@@ -71,7 +72,7 @@ lemma cocycle_eq_zero_on_inertia_of_tameGenerator (hB : ∀ b : B, ℓ ^ M • b
     (γ : inertiaGroup Gal(Ω/E) A) (h_prime : A.valuation (m * ℓ ^ M : ℕ) = 1)
     (hc_lc : IsLocallyConstant c) (h_zero : c hA.tameGenerator = 0) : c γ = 0 := by
 ```
-<sub>`frag:5f69ee0e` · L153–163 · uses [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`tameGenerator`](../../Local/ArtinMap.lean/33-tameGenerator.md#frag-349ce553)</sub>
+<sub>`frag:5f69ee0e` · L153–163 · uses [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`tameGenerator`](../../Local/ArtinMap.lean/33-tameGenerator.md#frag-349ce553)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +109,7 @@ TODO(agent): one line saying what this block is.
   have h_apply (g : Gal(Ω/E)) : affineAction hc g 0 = c g := by simp [affineAction_apply_eq]
   rw [← h_apply γ, ha, coe_pow, Function.iterate_fixed ((h_apply _).trans h_zero)]
 ```
-<sub>`frag:cc0d6e50` · L165–181 · uses [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`affineAction`](05-localCocycles-and-1-more.md#frag-3dcde835), [`affineAction_apply_eq`](06-affineAction_apply_eq-and-1-more.md#frag-b5e1d03e), [`tameGenerator`](../../Local/ArtinMap.lean/33-tameGenerator.md#frag-349ce553), [`tame_inertia`](../../Local/ArtinMap.lean/36-tame_inertia.md#frag-db46ab2a)</sub>
+<sub>`frag:cc0d6e50` · L165–181 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`affineAction`](05-localCocycles-and-1-more.md#frag-3dcde835), [`affineAction_apply_eq`](06-affineAction_apply_eq-and-1-more.md#frag-b5e1d03e), [`tameGenerator`](../../Local/ArtinMap.lean/33-tameGenerator.md#frag-349ce553), [`tame_inertia`](../../Local/ArtinMap.lean/36-tame_inertia.md#frag-db46ab2a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

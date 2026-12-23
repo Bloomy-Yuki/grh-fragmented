@@ -161,7 +161,7 @@ TODO(agent): one line saying what this block is.
       exact ih (n + m) (c * (n + m).choose n)
   exact ⟨y, .mk h_indep h_span.ge, fun a n ↦ Basis.mk_apply h_indep h_span.ge (a, n), hy⟩
 ```
-<sub>`frag:30a65a38` · L323–387 · uses [`preEnvelope`](11-preEnvelope.md#frag-64f4501b)</sub>
+<sub>`frag:30a65a38` · L323–387 · uses [`CrysTest`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-4223b912), [`preEnvelope`](11-preEnvelope.md#frag-64f4501b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

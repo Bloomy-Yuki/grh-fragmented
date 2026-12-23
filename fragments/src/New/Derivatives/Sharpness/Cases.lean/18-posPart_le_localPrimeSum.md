@@ -37,6 +37,7 @@ content_hash: f41135fddbc9
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
@@ -68,7 +69,7 @@ lemma posPart_le_localPrimeSum (D : Data P) {p : ℕ} [Fact p.Prime] (h_inert : 
     (D.weight τ / p - D.weight (P.partner D.towerExp p 1 τ) : ℝ)⁺ ≤
       D.localPrimeSum p (D.weight τ) τ := by
 ```
-<sub>`frag:a3443dd0` · L355–361 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d), [`localPrimeSum`](../../../UpperBound/Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-1746dfae)</sub>
+<sub>`frag:a3443dd0` · L355–361 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d), [`localPrimeSum`](../../../UpperBound/Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-1746dfae)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ TODO(agent): one line saying what this block is.
     _ = D.localPrimeSum p (D.weight τ) τ := by
       rw [localPrimeSum, piPrimeValuation_of_ne h_ne, one_mul]
 ```
-<sub>`frag:3cab8849` · L363–370 · uses [`ne_of_chiK_ne_zero`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/05-piPrimeValuation_self-and-6-more.md#frag-f215bfd4), [`positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-3469fc96), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d), [`one_mem_positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/13-chiK_ne_one_of_mem_partnerExponents-and-3-more.md#frag-b9ddb8e4), [`summable_posPart_sub_weight`](../NearPairs.lean/03-summable_posPart_sub_weight.md#frag-1d673213), [`localPrimeSum`](../../../UpperBound/Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-1746dfae), [`piPrimeValuation_of_ne`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/05-piPrimeValuation_self-and-6-more.md#frag-97994890)</sub>
+<sub>`frag:3cab8849` · L363–370 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ne_of_chiK_ne_zero`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/05-piPrimeValuation_self-and-6-more.md#frag-f215bfd4), [`positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-3469fc96), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d), [`one_mem_positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/13-chiK_ne_one_of_mem_partnerExponents-and-3-more.md#frag-b9ddb8e4), [`summable_posPart_sub_weight`](../NearPairs.lean/03-summable_posPart_sub_weight.md#frag-1d673213), [`localPrimeSum`](../../../UpperBound/Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-1746dfae) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

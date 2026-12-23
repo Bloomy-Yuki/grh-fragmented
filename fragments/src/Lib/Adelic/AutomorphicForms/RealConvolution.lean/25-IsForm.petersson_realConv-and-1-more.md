@@ -37,8 +37,9 @@ content_hash: 5869fa0eac8c
 
 **Depends on:**
 - [`IsIdempotentKernel`](../../../General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1) · `src/Lib/General/Measure/IdempotentKernel.lean`
+- [`GInf`, `G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsForm`, `petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
-- [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsAutomorphic`](../Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb) · `src/Lib/General/Measure/IdempotentKernel.lean`
 - [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
@@ -69,7 +70,7 @@ theorem IsForm.petersson_realConv (he : IsIdempotentKernel e) (hF : V.IsForm e F
   rw [petersson_realConv_comm he hF.toIsAutomorphic hF.isBoundedMeasurable hT_aut hT_bdd,
     hF.realConv_eq he.integrable]
 ```
-<sub>`frag:63c5a4a1` · L510–517 · uses [`IsIdempotentKernel`](../../../General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1), [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsAutomorphic`](../Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41), [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb), [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`petersson_realConv_comm`](24-petersson_realConv_comm.md#frag-b38ad0cd) +1 more</sub>
+<sub>`frag:63c5a4a1` · L510–517 · uses [`IsIdempotentKernel`](../../../General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsAutomorphic`](../Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41), [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb), [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +99,7 @@ theorem IsForm.conj (h : V.IsForm e F) : V.IsForm (star e) (star F) := by
   have h_fix : realConv e F = F := h.realConv_eq ((starL' ℝ).integrable_comp_iff.1 h_int)
   simpa [realConv, ← integral_conj] using congrArg (starRingEnd ℂ) (congrFun h_fix g)
 ```
-<sub>`frag:9e3b5f40` · L520–528 · uses [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde)</sub>
+<sub>`frag:9e3b5f40` · L520–528 · uses [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

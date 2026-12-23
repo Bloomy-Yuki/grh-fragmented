@@ -41,8 +41,10 @@ content_hash: fbe857028029
 - [`IsTest.localization`](25-IsComparableRing.id-and-3-more.md#frag-6604bd3e)
 
 **Used by:**
+- [`exists_valuativeLift_hasCohomDenseImage`](../ProperFunctors.lean/25-exists_valuativeLift_hasCohomDenseImage.md#frag-86aa2e96) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`New.Variety.CutsOutLocus.exists_geometric_point_near_prime`](../../PointClass/ProjectiveSpace.lean/18-New.Variety.CutsOutLocus.exists_geometric_point_near_prime.md#frag-45b72888) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
 - [`isCohomEquiv_tensorPoint_tateGen`](../../ProjectiveLine/ChernClass.lean/13-isCohomEquiv_tensorPoint_tateGen.md#frag-7081b851) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`exists_isLocalHom_eq_projHom_comp`](../../ProperBaseChange/PlaceSpace.lean/27-exists_isLocalHom_eq_projHom_comp.md#frag-594e7945) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 <!-- /frag:links -->
 
 <a id="frag-5787b44e"></a>

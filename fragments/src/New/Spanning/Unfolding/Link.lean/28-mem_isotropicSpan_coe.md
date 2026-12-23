@@ -37,6 +37,8 @@ content_hash: 56154474ba31
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`isotropicSpan`](19-isotropicSpan-and-5-more.md#frag-ec4cff1e)
 - [`isotropicSpan_eq_map`](27-isotropicSpan_eq_map.md#frag-3ffe95b1)
@@ -64,7 +66,7 @@ lemma mem_isotropicSpan_coe {γ : S.G E} {y : 𝔰.BesselIndex → E} :
   rintro ⟨x, hx, rfl⟩
   simpa using hx
 ```
-<sub>`frag:5c21fb10` · L603–609 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`isotropicSpan`](19-isotropicSpan-and-5-more.md#frag-ec4cff1e), [`isotropicSpan_eq_map`](27-isotropicSpan_eq_map.md#frag-3ffe95b1)</sub>
+<sub>`frag:5c21fb10` · L603–609 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`isotropicSpan`](19-isotropicSpan-and-5-more.md#frag-ec4cff1e), [`isotropicSpan_eq_map`](27-isotropicSpan_eq_map.md#frag-3ffe95b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,10 +38,14 @@ content_hash: 2a529890d8ea
 
 **Depends on:**
 - [`IsSplitLevel`](../../Objects/LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
+- [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsScalingAtM`](../NeighbourLattice.lean/08-IsScalingAtM.md#frag-6fee5027) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`MatchesDenominators`, `neighbourLift`](10-liftVector-and-4-more.md#frag-c7bc5ba8)
+- [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
-- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`MatchesDenominators`, `neighbourLift`](10-liftVector-and-4-more.md#frag-c7bc5ba8)
+- [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`selfOrConj`](../NeighbourLattice.lean/02-selfOrConj.md#frag-7aa67988) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`evalAt`](../../../../Lib/Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`v_selfOrConj_eq_one`](../NeighbourVacuum.lean/09-v_selfOrConj_eq_one.md#frag-f02d5f6e) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
@@ -75,7 +79,7 @@ lemma evalAt_neighbourLift_eq_zero (hP : IsSplitLevel P N) (hκ : IsScalingAtM N
     (h_ne : v (selfOrConj β i w) ≠ v ((selfOrConj β j * κ j) w)) :
     evalAt (star w) (D.neighbourLift P π u κ i j) = 0 := by
 ```
-<sub>`frag:d2f55eb3` · L419–431 · uses [`IsSplitLevel`](../../Objects/LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`IsScalingAtM`](../NeighbourLattice.lean/08-IsScalingAtM.md#frag-6fee5027), [`MatchesDenominators`](10-liftVector-and-4-more.md#frag-c7bc5ba8), [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`selfOrConj`](../NeighbourLattice.lean/02-selfOrConj.md#frag-7aa67988), [`evalAt`](../../../../Lib/Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`neighbourLift`](10-liftVector-and-4-more.md#frag-c347f80f)</sub>
+<sub>`frag:d2f55eb3` · L419–431 · uses [`IsSplitLevel`](../../Objects/LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsScalingAtM`](../NeighbourLattice.lean/08-IsScalingAtM.md#frag-6fee5027), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`MatchesDenominators`](10-liftVector-and-4-more.md#frag-c7bc5ba8), [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +119,7 @@ TODO(agent): one line saying what this block is.
     · simp
     · exact absurd h_val h_ne
 ```
-<sub>`frag:58d0f158` · L433–452 · uses [`v_selfOrConj_eq_one`](../NeighbourVacuum.lean/09-v_selfOrConj_eq_one.md#frag-f02d5f6e), [`neighbourLift`](10-liftVector-and-4-more.md#frag-c347f80f), [`evalAt_liftVector_eq_zero`](17-evalAt_liftVector_eq_zero.md#frag-e458e0ee), [`selfOrConj`](../NeighbourLattice.lean/02-selfOrConj.md#frag-7aa67988), [`inv_xFin_flipSum`](05-inv_xFin_flipSum.md#frag-d80f48ed)</sub>
+<sub>`frag:58d0f158` · L433–452 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`v_selfOrConj_eq_one`](../NeighbourVacuum.lean/09-v_selfOrConj_eq_one.md#frag-f02d5f6e), [`neighbourLift`](10-liftVector-and-4-more.md#frag-c347f80f), [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

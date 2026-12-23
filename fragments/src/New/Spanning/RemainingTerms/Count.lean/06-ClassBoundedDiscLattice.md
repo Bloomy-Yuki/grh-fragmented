@@ -36,6 +36,8 @@ content_hash: 926050dd6978
 **Source:** [`src/New/Spanning/RemainingTerms/Count.lean` L109–113](../../../../../../src/New/Spanning/RemainingTerms/Count.lean#L109-L113) · **File overview:** [Count.lean](README.md)
 
 **Depends on:**
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -63,7 +65,7 @@ abbrev ClassBoundedDiscLattice (c : S.Classes) (r : ℕ) : Type :=
   {L : Submodule (Ô E) (𝔰.κ → 𝔸f E) // IsLatticeOfRank r L ∧
     L ≤ S.classLatticeX₀ c ∧ discriminant r L ≤ S.discriminantBound}
 ```
-<sub>`frag:2e362ec5` · L109–113 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsLatticeOfRank`](../Discriminants.lean/17-IsLatticeOfRank.md#frag-d0845573), [`classLatticeX₀`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-ce0f2dc2), [`discriminant`](../Discriminants.lean/18-discriminant.md#frag-9e2f6d2d), [`discriminantBound`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-e39cf498)</sub>
+<sub>`frag:2e362ec5` · L109–113 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsLatticeOfRank`](../Discriminants.lean/17-IsLatticeOfRank.md#frag-d0845573), [`classLatticeX₀`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-ce0f2dc2), [`discriminant`](../Discriminants.lean/18-discriminant.md#frag-9e2f6d2d) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

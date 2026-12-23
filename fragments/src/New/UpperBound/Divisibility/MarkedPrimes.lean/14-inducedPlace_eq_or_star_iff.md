@@ -39,6 +39,8 @@ content_hash: 1247aec6f26f
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`, `Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8)
 - [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`inducedPlace_mul`, `p_mem_inducedPlace`](12-IsSmallNonsplit.not_dvd_M_mul_N-and-3-more.md#frag-f242d264)
@@ -69,7 +71,7 @@ lemma inducedPlace_eq_or_star_iff (h_inert : chiK P.d p = -1) (σ τ : D.Φ) :
     D.inducedPlace σ = inducedPlace τ ∨ inducedPlace σ = star (inducedPlace τ) ↔
       ∃ i : ℕ, σ = D.placeOfInt (-p) ^ i * τ := by
 ```
-<sub>`frag:ed869e24` · L278–285 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35)</sub>
+<sub>`frag:ed869e24` · L278–285 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +98,7 @@ TODO(agent): one line saying what this block is.
     smul_eq_star_iff_of_inert (D.p_mem_inducedPlace τ) h_inert]
   grind [Nat.even_or_odd, div_eq_iff_eq_mul]
 ```
-<sub>`frag:9c7d4a89` · L287–293 · uses [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8), [`inducedPlace_mul`](12-IsSmallNonsplit.not_dvd_M_mul_N-and-3-more.md#frag-f242d264), [`smul_eq_self_iff_of_inert`](../../../Derivatives/Field/PrimeDecomposition.lean/48-smul_eq_self_iff_of_inert-and-1-more.md#frag-71ffd133), [`p_mem_inducedPlace`](12-IsSmallNonsplit.not_dvd_M_mul_N-and-3-more.md#frag-1fc03042), [`smul_eq_star_iff_of_inert`](../../../Derivatives/Field/PrimeDecomposition.lean/48-smul_eq_self_iff_of_inert-and-1-more.md#frag-c51423b4)</sub>
+<sub>`frag:9c7d4a89` · L287–293 · uses [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8), [`inducedPlace_mul`](12-IsSmallNonsplit.not_dvd_M_mul_N-and-3-more.md#frag-f242d264), [`smul_eq_self_iff_of_inert`](../../../Derivatives/Field/PrimeDecomposition.lean/48-smul_eq_self_iff_of_inert-and-1-more.md#frag-71ffd133), [`p_mem_inducedPlace`](12-IsSmallNonsplit.not_dvd_M_mul_N-and-3-more.md#frag-1fc03042), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`smul_eq_star_iff_of_inert`](../../../Derivatives/Field/PrimeDecomposition.lean/48-smul_eq_self_iff_of_inert-and-1-more.md#frag-c51423b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

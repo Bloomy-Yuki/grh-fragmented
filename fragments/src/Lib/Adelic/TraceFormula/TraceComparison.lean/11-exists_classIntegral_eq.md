@@ -51,8 +51,10 @@ content_hash: 7f96fb569e2c
 - [`USign`, `U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`toHCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`diagTorus`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/19-diagTorus.md#frag-ffc9e409) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`dsKernel`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-63aff901) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`exists_ratEmbed_eq_diagTorus`](08-exists_ratEmbed_eq_diagTorus.md#frag-768a6e1d)
 - [`IsCutoff`](../../QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-971a1f9e) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
+- [`Γf`, `embFin`, `ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`hasCutoff_count`](../../QuotientMeasure/Basic.lean/21-instance-DiscreteTopology-.subgroupOf-N-and-5-more.md#frag-6125befb) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`Space.exists_x_eq_and_ratEmbed_conj_eq`](../../Landherr.lean/13-Space.exists_x_eq_and_ratEmbed_conj_eq.md#frag-c701b742) · `src/Lib/Adelic/Landherr.lean`
 - [`conj`](../../../General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -61,10 +63,10 @@ content_hash: 7f96fb569e2c
 - [`mem_U_one_iff_gram_eq`](../OrbitalUnfolding.lean/06-mem_U_one_iff_gram_eq.md#frag-106f0a6f) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`gram_xFin`](../../../Weil/Periods/Grading.lean/43-gram_xFin.md#frag-ba9c5126) · `src/Lib/Weil/Periods/Grading.lean`
 - [`coe_embFin`](../../Adeles/StrongApproximation.lean/05-coe_embFin-and-1-more.md#frag-e9e9be6f) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
-- [`map_symm_centralizer_singleton`](10-map_embFin_centralizer_eq-and-1-more.md#frag-85f20401)
-- [`ratEmbed`, `embFin`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`map_embFin_centralizer_eq`, `map_symm_centralizer_singleton`](10-map_embFin_centralizer_eq-and-1-more.md#frag-b7e273a9)
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratEmbed_injective`](../../Adeles/StrongApproximation.lean/07-ratEmbed_injective.md#frag-d04b831c) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
+- [`fact_embFin_injective`](../../Adeles/StrongApproximation.lean/06-fact_embFin_injective.md#frag-6416660c) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`orbitalIntegral_unfold`](../OrbitalUnfolding.lean/17-orbitalIntegral_unfold.md#frag-8f2c0ef8) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`orbitalIntegral_eq_prod_mul`](07-orbitalIntegral_eq_prod_mul.md#frag-d14b2407)
 
@@ -103,7 +105,7 @@ theorem exists_classIntegral_eq [Nonempty n] (hB : 13 * card n ^ 3 ≤ B)
         (∏ w : InfinitePlace E, ∫ h : USign s,
           (toHCParam s (l w)).dsKernel (h⁻¹ * diagTorus s (z w ∘ σ w) * h)) * c := by
 ```
-<sub>`frag:a0884863` · L365–385 · uses [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`HasPrimitiveRoot5040`](../../Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`HasSignType`](../ChangingSigns.lean/05-HasSignType.md#frag-2d7d2901), [`numberedRoots`](../../../Shimura/HeckeTower/HeckeData.lean/15-numberedRoots.md#frag-485b1741), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) +7 more</sub>
+<sub>`frag:a0884863` · L365–385 · uses [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`HasPrimitiveRoot5040`](../../Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`HasSignType`](../ChangingSigns.lean/05-HasSignType.md#frag-2d7d2901), [`numberedRoots`](../../../Shimura/HeckeTower/HeckeData.lean/15-numberedRoots.md#frag-485b1741), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -175,7 +177,7 @@ TODO(agent): one line saying what this block is.
   rw [← class_eq, ← h_poly, h_unfold,
     V.orbitalIntegral_eq_prod_mul φ he.continuous.measurable h_embed cutoff]
 ```
-<sub>`frag:17097c80` · L387–438 · uses [`exists_ratEmbed_eq_diagTorus`](08-exists_ratEmbed_eq_diagTorus.md#frag-768a6e1d), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsCutoff`](../../QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-971a1f9e), [`hasCutoff_count`](../../QuotientMeasure/Basic.lean/21-instance-DiscreteTopology-.subgroupOf-N-and-5-more.md#frag-6125befb), [`Space.exists_x_eq_and_ratEmbed_conj_eq`](../../Landherr.lean/13-Space.exists_x_eq_and_ratEmbed_conj_eq.md#frag-c701b742), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`conj`](../../../General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72), [`frameClass`](../OrbitalUnfolding.lean/03-FrameClass-and-1-more.md#frag-7e8b20a0) +16 more</sub>
+<sub>`frag:17097c80` · L387–438 · uses [`exists_ratEmbed_eq_diagTorus`](08-exists_ratEmbed_eq_diagTorus.md#frag-768a6e1d), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsCutoff`](../../QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-971a1f9e), [`Γf`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c), [`embFin`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360), [`hasCutoff_count`](../../QuotientMeasure/Basic.lean/21-instance-DiscreteTopology-.subgroupOf-N-and-5-more.md#frag-6125befb), [`Space.exists_x_eq_and_ratEmbed_conj_eq`](../../Landherr.lean/13-Space.exists_x_eq_and_ratEmbed_conj_eq.md#frag-c701b742), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) +19 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,7 +37,9 @@ content_hash: 591b216243cf
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean` L240–250](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean#L240-L250) · **File overview:** [FloorGroups.lean](README.md)
 
 **Depends on:**
-- [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorOf`, `oppositeIndex`](02-floorOf-and-1-more.md#frag-ca51c894)
 - [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`mem_floorGroup`](13-mem_floorGroup.md#frag-065e3ac3)
@@ -69,7 +71,7 @@ lemma floorGroup_apply_row (hg : g ∈ floorGroup l) (i j : 𝔰.BesselIndex) (h
   simpa [mem_floorGroup.1 hg, oppositeIndex_oppositeIndex, floorOf_oppositeIndex, hi, hi_pair,
     apply_ite, Matrix.one_apply, Matrix.mul_apply] using h_isometry
 ```
-<sub>`frag:f0a9188f` · L240–250 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`oppositeIndex`](02-floorOf-and-1-more.md#frag-6f2210bf), [`mem_floorGroup`](13-mem_floorGroup.md#frag-065e3ac3), [`oppositeIndex_oppositeIndex`](04-floorOf_level_cases-and-2-more.md#frag-03dfa5c6), [`floorOf_oppositeIndex`](04-floorOf_level_cases-and-2-more.md#frag-8102d0ec)</sub>
+<sub>`frag:f0a9188f` · L240–250 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`oppositeIndex`](02-floorOf-and-1-more.md#frag-6f2210bf), [`mem_floorGroup`](13-mem_floorGroup.md#frag-065e3ac3) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

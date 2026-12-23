@@ -38,6 +38,8 @@ content_hash: 07256aaad9bb
 **Depends on:**
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`, `Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`placesInducing`, `placesInducingConj`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-de668c79) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 - [`markedIndices`](04-markedIndices.md#frag-6e121c08)
 
@@ -66,7 +68,7 @@ noncomputable def neighborExponent {n' : Type} (Λ : Finset (FinPlace D.E))
   (if τ ∈ placesInducing Λ ∧ b ∈ markedIndices Λ J τ then 1 else 0) -
     if τ ∈ placesInducingConj Λ ∧ b ∈ markedIndices Λ J τ then 1 else 0
 ```
-<sub>`frag:c7574747` · L89–96 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`placesInducing`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-de668c79), [`markedIndices`](04-markedIndices.md#frag-6e121c08), [`placesInducingConj`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-6014de8d)</sub>
+<sub>`frag:c7574747` · L89–96 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`placesInducing`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-de668c79), [`markedIndices`](04-markedIndices.md#frag-6e121c08), [`placesInducingConj`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-6014de8d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

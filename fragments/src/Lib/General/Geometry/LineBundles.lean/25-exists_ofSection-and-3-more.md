@@ -41,7 +41,7 @@ content_hash: dbfc9ddd9a53
 
 **Depends on:**
 - [`PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8)
-- [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca)
+- [`PointFn`, `LandsIn`](02-specMap-and-2-more.md#frag-53689701)
 - [`PointFn.ofSection`](05-PointFn.ofSection.md#frag-5b0b8458)
 - [`exists_ofSection_glue`](24-exists_ofSection_glue.md#frag-1b057f96)
 - [`isOpenCover_top`](10-LandsIn.mono-and-9-more.md#frag-c5d02403)
@@ -51,6 +51,10 @@ content_hash: dbfc9ddd9a53
 **Used by:**
 - [`pointFn_ext`](../DenseComplexPoints.lean/06-pointFn_ext.md#frag-f998445a) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
 - [`ext_of_dominant_of_isOpenCover`](26-ext_of_dominant_of_isOpenCover.md#frag-f9767386)
+- [`IsSection.isFrame_of_eq_mul`](30-IsSection.isFrame_of_eq_mul.md#frag-a81832ba)
+- [`exists_landsIn_opens_iff_isUnit`](../ProjectiveSpace.lean/32-exists_landsIn_opens_iff_isUnit.md#frag-2df2a6fa) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`exists_mul_pow_mem_formSpan_of_isSection`](../SerreTheorem.lean/11-exists_mul_pow_mem_formSpan_of_isSection.md#frag-3a139ab0) · `src/Lib/General/Geometry/SerreTheorem.lean`
+- [`of_affine`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/14-of_affine.md#frag-09ce8802) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 <!-- /frag:links -->
 
 <a id="frag-2e0e2fc3"></a>
@@ -74,7 +78,7 @@ lemma exists_ofSection (hf : f.IsRegularOn U) :
   simpa using exists_ofSection_glue (𝟙 X) isOpenCover_top (fun _ ↦ f)
     (fun _ ↦ by simpa [IsRegularOn] using hf) (by simp +contextual)
 ```
-<sub>`frag:2e0e2fc3` · L587–597 · uses [`PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca), [`PointFn.ofSection`](05-PointFn.ofSection.md#frag-5b0b8458), [`exists_ofSection_glue`](24-exists_ofSection_glue.md#frag-1b057f96), [`isOpenCover_top`](10-LandsIn.mono-and-9-more.md#frag-c5d02403)</sub>
+<sub>`frag:2e0e2fc3` · L587–597 · uses [`PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8), [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca), [`PointFn.ofSection`](05-PointFn.ofSection.md#frag-5b0b8458), [`exists_ofSection_glue`](24-exists_ofSection_glue.md#frag-1b057f96), [`isOpenCover_top`](10-LandsIn.mono-and-9-more.md#frag-c5d02403)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +100,7 @@ TODO(agent): one line saying what this block is.
 /-- If `f` is regular on `U`, its pull-back along `p : Y ⟶ X` is regular on the preimage of `U`. -/
 lemma pull (hf : f.IsRegularOn U) : (f.pull p).IsRegularOn (p ⁻¹ᵁ U) := by aesop_cat
 ```
-<sub>`frag:adcb7452` · L600–601 · uses [`PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8), [`PointFn.pull`](07-PointFn.pull-and-8-more.md#frag-17893a75)</sub>
+<sub>`frag:adcb7452` · L600–601 · uses [`PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8), [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`PointFn.pull`](07-PointFn.pull-and-8-more.md#frag-17893a75)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +122,7 @@ TODO(agent): one line saying what this block is.
 lemma mono (hf : f.IsRegularOn U) {V : X.Opens} (h_le : V ≤ U) : f.IsRegularOn V :=
   fun _ _ φ t ht ↦ hf φ t (ht.mono h_le)
 ```
-<sub>`frag:dbe6da8b` · L604–605 · uses [`PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8)</sub>
+<sub>`frag:dbe6da8b` · L604–605 · uses [`PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8), [`PointFn`](02-specMap-and-2-more.md#frag-53689701)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -143,7 +147,7 @@ lemma mul (hf : f.IsRegularOn U) {V : X.Opens} (hg : g.IsRegularOn V) :
   obtain ⟨htU, htV⟩ : LandsIn t U ∧ LandsIn t V := landsIn_inf.1 ht
   simp [hf φ t htU, hg φ t htV]
 ```
-<sub>`frag:ed15e4d7` · L608–612 · uses [`PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca), [`landsIn_inf`](03-landsIn_inf-and-3-more.md#frag-14785b2c)</sub>
+<sub>`frag:ed15e4d7` · L608–612 · uses [`PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8), [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca), [`landsIn_inf`](03-landsIn_inf-and-3-more.md#frag-14785b2c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

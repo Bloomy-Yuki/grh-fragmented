@@ -37,8 +37,10 @@ content_hash: 24ddf525bb40
 
 **Depends on:**
 - [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`transport`](../WeilOperators.lean/37-transport.md#frag-fa5b0fec) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`beta_phi`](12-beta_phi.md#frag-1f097f78)
+- [`CoordChange`](11-CoordChange.md#frag-1c7d38de)
 - [`vacuumFn_apply`](13-vacuumFn_apply.md#frag-87c8ff6c)
 
 **Used by:**
@@ -65,7 +67,7 @@ content_hash: 24ddf525bb40
 𝒮(V) sending the coefficient function c to σ∘c∘φ. -/
 def map : 𝒮 V₁ →SL[σ] 𝒮 V := IsVacuum.transport D.beta_phi D.vacuumFn_apply
 ```
-<sub>`frag:0ebb22f8` · L376–380 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`transport`](../WeilOperators.lean/37-transport.md#frag-fa5b0fec), [`beta_phi`](12-beta_phi.md#frag-1f097f78), [`vacuumFn_apply`](13-vacuumFn_apply.md#frag-87c8ff6c)</sub>
+<sub>`frag:0ebb22f8` · L376–380 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`transport`](../WeilOperators.lean/37-transport.md#frag-fa5b0fec), [`beta_phi`](12-beta_phi.md#frag-1f097f78), [`CoordChange`](11-CoordChange.md#frag-1c7d38de), [`vacuumFn_apply`](13-vacuumFn_apply.md#frag-87c8ff6c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

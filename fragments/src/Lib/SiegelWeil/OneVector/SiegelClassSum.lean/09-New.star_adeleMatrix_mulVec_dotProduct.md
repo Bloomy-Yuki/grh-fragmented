@@ -41,6 +41,8 @@ content_hash: 4d03153b6373
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`vecAtPoint_move`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/12-vecAtPoint_move.md#frag-b4d3eff7) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`stdForm_vecAtPoint`](../../../Adelic/Unitary/RationalPoints.lean/09-stdForm_vecAtPoint.md#frag-1857e15a) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 
 **Used by:**
 - [`New.SiegelWeil.siegel_weil_fourierCoeff`](11-New.SiegelWeil.siegel_weil_fourierCoeff.md#frag-ad87365f)
@@ -69,7 +71,7 @@ lemma New.star_adeleMatrix_mulVec_dotProduct {E κ : Type} [Field E] [CMType E] 
   rw [vecAtPoint_move] at h_move
   simpa [vecAtPoint] using h_move
 ```
-<sub>`frag:bd33c89c` · L350–361 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`vecAtPoint_move`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/12-vecAtPoint_move.md#frag-b4d3eff7), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35)</sub>
+<sub>`frag:bd33c89c` · L350–361 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`vecAtPoint_move`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/12-vecAtPoint_move.md#frag-b4d3eff7), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`stdForm_vecAtPoint`](../../../Adelic/Unitary/RationalPoints.lean/09-stdForm_vecAtPoint.md#frag-1857e15a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

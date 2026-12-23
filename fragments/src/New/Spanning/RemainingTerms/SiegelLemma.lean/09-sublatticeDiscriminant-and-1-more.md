@@ -36,9 +36,9 @@ content_hash: ac80dc99f492
 **Source:** [`src/New/Spanning/RemainingTerms/SiegelLemma.lean` L195–208](../../../../../../src/New/Spanning/RemainingTerms/SiegelLemma.lean#L195-L208) · **File overview:** [SiegelLemma.lean](README.md)
 
 **Depends on:**
+- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`sublatticeBasis`](07-sublatticeBasis.md#frag-8ecc1994)
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`submoduleIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-0cc942e2) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`colLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-643fe847) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
@@ -79,7 +79,7 @@ lattice with a basis `x` over `E` the discriminant is `√|N(det xᴴ x)|`. -/
 def sublatticeDiscriminant (hLH : L * H = 1) (V : Submodule E (σ → E)) : ℝ :=
   √(genIndex ((sublatticeBasis hLH V).valᴴ * (sublatticeBasis hLH V).val).det)
 ```
-<sub>`frag:49316d17` · L195–200 · uses [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`sublatticeBasis`](07-sublatticeBasis.md#frag-8ecc1994)</sub>
+<sub>`frag:49316d17` · L195–200 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`sublatticeBasis`](07-sublatticeBasis.md#frag-8ecc1994)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

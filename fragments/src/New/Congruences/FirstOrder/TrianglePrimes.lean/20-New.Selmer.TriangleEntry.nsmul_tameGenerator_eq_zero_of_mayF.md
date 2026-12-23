@@ -53,6 +53,7 @@ content_hash: bb01a209f0a6
 - [`tateTwist_eq_one_of_cyclotomicChar_eq_one`](../EvenClasses.lean/07-tateTwist_eq_one_of_cyclotomicChar_eq_one.md#frag-8644cfd9) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
 - [`primeBelowPlus`](../KummerMaps.lean/02-IsNuSplitPlace-and-1-more.md#frag-07996f96) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 - [`New.Selmer.TriangleEntry.primeBelowPlus_injective_of_mayFollow`](18-New.Selmer.TriangleEntry.primeBelowPlus_injective_of_mayFoll.md#frag-38cc72de)
+- [`IsTameGeneratorFamily.mem_selmerModule_of_tame_eq_zero`](../EvenClasses.lean/09-IsTameGeneratorFamily.mem_selmerModule_of_tame_eq_zero.md#frag-77f04fe9) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
 
 **Used by:**
 - [`New.Selmer.exists_isPrimeTriangle`](23-New.Selmer.exists_isPrimeTriangle.md#frag-96ff24c9)
@@ -147,7 +148,7 @@ TODO(agent): one line saying what this block is.
       (j := ⊥)
     h_zero hz_later h_frob (hf j).two_mul_dvd
 ```
-<sub>`frag:fbb6c0cf` · L593–633 · uses [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`withConjInv`](../EvenClasses.lean/02-evenClasses-and-2-more.md#frag-1b4fd8e2), [`idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24), [`cocycle_apply_inv`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/06-affineAction_apply_eq-and-1-more.md#frag-2d97906d), [`mem_selmerModule_iff`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/02-mem_selmerModule_iff.md#frag-76240ec2), [`evenClasses`](../EvenClasses.lean/02-evenClasses-and-2-more.md#frag-6ff95433), [`tateTwist_eq_one_of_cyclotomicChar_eq_one`](../EvenClasses.lean/07-tateTwist_eq_one_of_cyclotomicChar_eq_one.md#frag-8644cfd9), [`primeBelowPlus`](../KummerMaps.lean/02-IsNuSplitPlace-and-1-more.md#frag-07996f96) +1 more</sub>
+<sub>`frag:fbb6c0cf` · L593–633 · uses [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`withConjInv`](../EvenClasses.lean/02-evenClasses-and-2-more.md#frag-1b4fd8e2), [`idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24), [`cocycle_apply_inv`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/06-affineAction_apply_eq-and-1-more.md#frag-2d97906d), [`mem_selmerModule_iff`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/02-mem_selmerModule_iff.md#frag-76240ec2), [`evenClasses`](../EvenClasses.lean/02-evenClasses-and-2-more.md#frag-6ff95433), [`tateTwist_eq_one_of_cyclotomicChar_eq_one`](../EvenClasses.lean/07-tateTwist_eq_one_of_cyclotomicChar_eq_one.md#frag-8644cfd9), [`primeBelowPlus`](../KummerMaps.lean/02-IsNuSplitPlace-and-1-more.md#frag-07996f96) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

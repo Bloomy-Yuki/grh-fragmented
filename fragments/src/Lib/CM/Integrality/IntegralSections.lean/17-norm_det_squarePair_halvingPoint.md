@@ -38,6 +38,7 @@ content_hash: d9007a3f0c25
 
 **Depends on:**
 - [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`squarePair`](../TorsionValues.lean/17-squarePair.md#frag-898cc3d9) · `src/Lib/CM/Integrality/TorsionValues.lean`
 - [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b)
 - [`doublingForms`](../Doubling.lean/08-doublingForms.md#frag-c5df0817) · `src/Lib/CM/Integrality/Doubling.lean`
@@ -71,7 +72,7 @@ lemma norm_det_squarePair_halvingPoint {j : ℕ} {v : ℂ} (hv : 2 ^ j * v ∈ C
     ‖(C.squarePair (C.halvingPoint j)).1 * (C.squarePair v).2 -
       (C.squarePair (C.halvingPoint j)).2 * (C.squarePair v).1‖ = 1 := by
 ```
-<sub>`frag:5e777d22` · L293–298 · uses [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`squarePair`](../TorsionValues.lean/17-squarePair.md#frag-898cc3d9), [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b)</sub>
+<sub>`frag:5e777d22` · L293–298 · uses [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`squarePair`](../TorsionValues.lean/17-squarePair.md#frag-898cc3d9), [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +103,7 @@ TODO(agent): one line saying what this block is.
     (C.norm_squarePair (C.isTorsion_halvingPoint j))
     (C.norm_squarePair ⟨2 ^ j, by positivity, mod_cast hv⟩) h_norm h_fst h_snd
 ```
-<sub>`frag:1bdc211d` · L300–310 · uses [`doublingForms`](../Doubling.lean/08-doublingForms.md#frag-c5df0817), [`squarePair`](../TorsionValues.lean/17-squarePair.md#frag-898cc3d9), [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b), [`squarePair_two_pow_mul`](../TorsionValues.lean/23-squarePair_two_pow_mul.md#frag-223fb4b1), [`norm_squarePair_two_pow_mul`](../TorsionValues.lean/24-norm_squarePair_two_pow_mul.md#frag-4177ded0), [`norm_squarePair`](../TorsionValues.lean/26-norm_squarePair.md#frag-8370cfa3), [`isTorsion_halvingPoint`](16-two_pow_mul_halvingPoint-and-5-more.md#frag-0e7448da), [`two_pow_mul_halvingPoint`](16-two_pow_mul_halvingPoint-and-5-more.md#frag-431750bd) +4 more</sub>
+<sub>`frag:1bdc211d` · L300–310 · uses [`doublingForms`](../Doubling.lean/08-doublingForms.md#frag-c5df0817), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`squarePair`](../TorsionValues.lean/17-squarePair.md#frag-898cc3d9), [`halvingPoint`](15-halvingPoint.md#frag-d1bd801b), [`squarePair_two_pow_mul`](../TorsionValues.lean/23-squarePair_two_pow_mul.md#frag-223fb4b1), [`norm_squarePair_two_pow_mul`](../TorsionValues.lean/24-norm_squarePair_two_pow_mul.md#frag-4177ded0), [`norm_squarePair`](../TorsionValues.lean/26-norm_squarePair.md#frag-8370cfa3), [`isTorsion_halvingPoint`](16-two_pow_mul_halvingPoint-and-5-more.md#frag-0e7448da) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,8 +38,9 @@ content_hash: 6ac0cac4f195
 **Depends on:**
 - [`abCoker`, `relFreeAb`](../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-4927a93c) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IdealFamily.topLocus`](23-IdealFamily.whisker-and-2-more.md#frag-4556a985)
+- [`IdealFamily`](21-IdealFamily-and-1-more.md#frag-75bdbdb9)
+- [`ringOf`, `TestOver`, `locConstAlong`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb)
 - [`IdealFamily.zerosCoeff`](25-IdealFamily.zerosCoeff.md#frag-4abaee7f)
-- [`locConstAlong`](19-InvertsPrime-and-4-more.md#frag-e376fe5f)
 - [`abCoker.desc`](../Etale/Basic.lean/60-abCoker.desc.md#frag-bc75c168) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`oneLocConst`](32-oneLocConst.md#frag-48d7d632)
 - [`IdealFamily.toZerosCoeff`](26-IdealFamily.toZerosCoeff.md#frag-9efb4890)
@@ -51,6 +52,7 @@ content_hash: 6ac0cac4f195
 - [`IdealFamily.constToZeros_zsmul_mk`](42-IdealFamily.constToZeros_zsmul_mk.md#frag-ecf9c4ea)
 - [`IdealFamily.isCohomEquiv_constToZeros`](43-IdealFamily.isCohomEquiv_constToZeros.md#frag-0e7ccd3d)
 - [`TorsionCoeff.pullbackAlong_oneLocConst_surjective`](44-TorsionCoeff.pullbackAlong_oneLocConst_surjective.md#frag-42f3a2cd)
+- [`isFiniteLerayHirsch_principal_open`](../../PadicComparison/Duality/GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-5823de57) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`zerosEquiv`](../../PadicComparison/Duality/LineIntegration.lean/03-zerosEquiv.md#frag-9f510dae) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`extendToZeros_naturality`](../../PadicComparison/Duality/LineIntegration.lean/06-extendToZeros_naturality.md#frag-a5c05433) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`isFiniteLerayHirsch_topPoints_of_surjective`](../../PadicComparison/Duality/LineIntegration.lean/30-isFiniteLerayHirsch_topPoints_of_surjective.md#frag-e4e6b198) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
@@ -79,7 +81,7 @@ def IdealFamily.constToZeros :
     (relFreeAb.hom_ext fun _ _ ↦ congr(⟦$(by
       rw [map_nsmul, Theory.locallyConstant.prime_smul_eq_zero])⟧))
 ```
-<sub>`frag:c6a3dfbe` · L946–958 · uses [`abCoker`](../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-4927a93c), [`relFreeAb`](../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`IdealFamily.topLocus`](23-IdealFamily.whisker-and-2-more.md#frag-4556a985), [`IdealFamily.zerosCoeff`](25-IdealFamily.zerosCoeff.md#frag-4abaee7f), [`locConstAlong`](19-InvertsPrime-and-4-more.md#frag-e376fe5f), [`abCoker.desc`](../Etale/Basic.lean/60-abCoker.desc.md#frag-bc75c168), [`oneLocConst`](32-oneLocConst.md#frag-48d7d632), [`IdealFamily.toZerosCoeff`](26-IdealFamily.toZerosCoeff.md#frag-9efb4890) +3 more</sub>
+<sub>`frag:c6a3dfbe` · L946–958 · uses [`abCoker`](../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-4927a93c), [`relFreeAb`](../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`IdealFamily.topLocus`](23-IdealFamily.whisker-and-2-more.md#frag-4556a985), [`IdealFamily`](21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`ringOf`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`TestOver`](19-InvertsPrime-and-4-more.md#frag-42ca373d), [`IdealFamily.zerosCoeff`](25-IdealFamily.zerosCoeff.md#frag-4abaee7f), [`locConstAlong`](19-InvertsPrime-and-4-more.md#frag-e376fe5f) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

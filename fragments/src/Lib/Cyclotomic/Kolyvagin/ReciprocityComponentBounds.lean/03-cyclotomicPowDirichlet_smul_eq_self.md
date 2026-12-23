@@ -37,9 +37,9 @@ content_hash: 27cd022b7739
 **Source:** [`src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean` L111–120](../../../../../../src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean#L111-L120) · **File overview:** [ReciprocityComponentBounds.lean](README.md)
 
 **Depends on:**
+- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`cycloGalGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`_root_.New.cyclotomicPowDirichlet`](../../../GaloisRep/Main/SelmerModules.lean/14-_root_.New.cyclotomicPowDirichlet.md#frag-de9d3573) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
-- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`cyclotomicPowDirichlet_smul`](../DerivativeCocycles.lean/07-cyclotomicPowDirichlet_smul.md#frag-5ab8322c) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 
 **Used by:**
@@ -75,7 +75,7 @@ lemma cyclotomicPowDirichlet_smul_eq_self (hg : g ∈ cycloGalGroup (N * m)) {y 
     simpa using cyclotomicPowDirichlet_smul (a := 1) (by simp [mem_ker.1 hσ]) hy
   exact ⟨h_fix hg, by simpa using h_fix (inv_mem hg)⟩
 ```
-<sub>`frag:01027c0f` · L111–120 · uses [`cycloGalGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298), [`_root_.New.cyclotomicPowDirichlet`](../../../GaloisRep/Main/SelmerModules.lean/14-_root_.New.cyclotomicPowDirichlet.md#frag-de9d3573), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cyclotomicPowDirichlet_smul`](../DerivativeCocycles.lean/07-cyclotomicPowDirichlet_smul.md#frag-5ab8322c)</sub>
+<sub>`frag:01027c0f` · L111–120 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cycloGalGroup`](../../../ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298), [`_root_.New.cyclotomicPowDirichlet`](../../../GaloisRep/Main/SelmerModules.lean/14-_root_.New.cyclotomicPowDirichlet.md#frag-de9d3573), [`cyclotomicPowDirichlet_smul`](../DerivativeCocycles.lean/07-cyclotomicPowDirichlet_smul.md#frag-5ab8322c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

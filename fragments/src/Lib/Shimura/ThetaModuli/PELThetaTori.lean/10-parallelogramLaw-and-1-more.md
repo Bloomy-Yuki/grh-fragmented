@@ -86,7 +86,7 @@ lemma pairing_smul_beta (h_laws : D.HasClassLaws c) {T : CategoryTheory.Over S} 
     c.pairing (D.β • x) y = c.pairing x ((1 - D.β) • y) :=
   (h_laws.right x y).left
 ```
-<sub>`frag:39428791` · L228–231 · uses [`HasClassLaws`](09-HasClassLaws.md#frag-38eeaaea), [`pairing`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc)</sub>
+<sub>`frag:39428791` · L228–231 · uses [`HasClassLaws`](09-HasClassLaws.md#frag-38eeaaea), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Pic`](../../../General/Geometry/LineBundles.lean/41-Pic.md#frag-1d6203b7), [`pairing`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

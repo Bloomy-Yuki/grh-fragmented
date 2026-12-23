@@ -39,13 +39,16 @@ content_hash: 0dc3c4294002
 **Depends on:**
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 - [`IsTameGeneratorFamily`, `withConjInv`](../EvenClasses.lean/02-evenClasses-and-2-more.md#frag-4b2296f7) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
 - [`cyclotomicInv`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-9ab393c2) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`IsTameGeneratorFamily.cyclotomicInv_withConjInv_eq_one_and_dvd`](../EvenClasses.lean/08-IsTameGeneratorFamily.cyclotomicInv_withConjInv_eq_one_and_d.md#frag-d2ee9510) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`ribet_columns`](10-ribet_columns.md#frag-417810d7)
 <!-- /frag:links -->
 
 <a id="frag-f1f3ebfd"></a>
@@ -70,7 +73,7 @@ lemma IsTameGeneratorFamily.dvd_eval_cyclotomicInv_sub_one {ν : ℕ} {w : K →
     (hw.cyclotomicInv_withConjInv_eq_one_and_dvd O k).2 e
   simpa [hH] using h_dvd.trans (sub_dvd_eval_sub _ 1 H)
 ```
-<sub>`frag:f1f3ebfd` · L93–104 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`IsTameGeneratorFamily`](../EvenClasses.lean/02-evenClasses-and-2-more.md#frag-4b2296f7), [`cyclotomicInv`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-9ab393c2), [`withConjInv`](../EvenClasses.lean/02-evenClasses-and-2-more.md#frag-1b4fd8e2), [`IsTameGeneratorFamily.cyclotomicInv_withConjInv_eq_one_and_dvd`](../EvenClasses.lean/08-IsTameGeneratorFamily.cyclotomicInv_withConjInv_eq_one_and_d.md#frag-d2ee9510)</sub>
+<sub>`frag:f1f3ebfd` · L93–104 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`IsTameGeneratorFamily`](../EvenClasses.lean/02-evenClasses-and-2-more.md#frag-4b2296f7), [`cyclotomicInv`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-9ab393c2) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

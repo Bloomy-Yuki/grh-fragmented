@@ -37,8 +37,10 @@ content_hash: 33b252d55e5c
 
 **Depends on:**
 - [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)
+- [`GlModule`](02-GlModule.md#frag-00f53042)
 
 **Used by:**
+- [`HCParam.DsModule`](../../FlenstedJensen/SquareIntegrability.lean/12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`HCParam.IsKHighest.filtration_le_of_word_mem`](../HighestVectorsAndFiltration.lean/07-HCParam.IsKHighest.filtration_le_of_word_mem.md#frag-29776ca5) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 - [`HCParam.IsKHighest.finite_filtration`](../HighestVectorsAndFiltration.lean/08-HCParam.IsKHighest.finite_filtration.md#frag-7ca20b42) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 - [`HCParam.IsKHighest.casimirK_bound_of_highest`](../HighestVectorsAndFiltration.lean/12-HCParam.IsKHighest.casimirK_bound_of_highest.md#frag-ee6f5209) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
@@ -83,7 +85,7 @@ end GlModule
 
 end New
 ```
-<sub>`frag:83b33b63` · L198–208 · uses [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)</sub>
+<sub>`frag:83b33b63` · L198–208 · uses [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`GlModule`](02-GlModule.md#frag-00f53042)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

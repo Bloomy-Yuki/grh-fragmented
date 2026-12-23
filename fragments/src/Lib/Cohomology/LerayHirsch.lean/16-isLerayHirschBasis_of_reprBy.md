@@ -37,8 +37,8 @@ content_hash: 21c740a902ec
 
 **Depends on:**
 - [`H`, `restrictAlong`, `freeAb`, `reprBy`, `H.map`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`IsLerayHirschBasis`, `lerayHirsch`](02-lerayHirsch-and-1-more.md#frag-6416372b)
 - [`AbFunctor`, `sigma`, `sigma.ι`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`IsLerayHirschBasis`, `lerayHirsch`](02-lerayHirsch-and-1-more.md#frag-6416372b)
 - [`isLerayHirschBasis_iff_allBijective_truncMap`](09-isLerayHirschBasis_iff_allBijective_truncMap.md#frag-4671c19a)
 - [`lerayHirsch.devissage`](13-lerayHirsch.devissage.md#frag-daaf92e6)
 - [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
@@ -72,7 +72,7 @@ lemma isLerayHirschBasis_of_reprBy [Finite I] {φ : C ⥤ A}
     (h_repr : ∀ c : A, IsLerayHirschBasis θ (freeAb (reprBy c))) (S : AbFunctor A) :
     IsLerayHirschBasis θ S := by
 ```
-<sub>`frag:1496d82e` · L319–326 · uses [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`restrictAlong`](../Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`IsLerayHirschBasis`](02-lerayHirsch-and-1-more.md#frag-6416372b), [`freeAb`](../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`reprBy`](../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)</sub>
+<sub>`frag:1496d82e` · L319–326 · uses [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`restrictAlong`](../Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`IsLerayHirschBasis`](02-lerayHirsch-and-1-more.md#frag-6416372b), [`freeAb`](../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`reprBy`](../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

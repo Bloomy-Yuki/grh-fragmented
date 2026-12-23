@@ -37,6 +37,8 @@ content_hash: 1224ab1a4829
 
 **Depends on:**
 - [`Classes`, `ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`secondMoment`](02-secondMoment.md#frag-7ee428ce)
 
 **Used by:**
@@ -58,7 +60,7 @@ lemma secondMoment_nonneg {A : S.Classes → S.ResidueGL → S.Classes → V} {�
   unfold secondMoment
   positivity
 ```
-<sub>`frag:4ad906dc` · L102–105 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`secondMoment`](02-secondMoment.md#frag-7ee428ce)</sub>
+<sub>`frag:4ad906dc` · L102–105 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`secondMoment`](02-secondMoment.md#frag-7ee428ce)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

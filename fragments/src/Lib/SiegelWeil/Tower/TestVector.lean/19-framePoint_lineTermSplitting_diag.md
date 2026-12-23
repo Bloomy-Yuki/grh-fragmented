@@ -42,12 +42,14 @@ content_hash: 71838f24dd77
 - [`LineIndex`](../LineTerms.lean/07-LineIndex-and-1-more.md#frag-521ed842) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`framePoint`](05-framePoint.md#frag-079e6685)
 - [`isAdapted_lineTermSplitting`](../LineTerms.lean/16-isAdapted_lineTermSplitting.md#frag-282c17d4) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`kAdelic`, `lAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`kCoord`, `lCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-e257ff78) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`evalInf`](../../../Adelic/Unitary/Defs.lean/03-evalInf.md#frag-1c345c59) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`sum_frame_mul_coord_eq_one`](../../../Weil/MixedModel/IsotropicSplitting.lean/29-sum_frame_mul_coord_eq_one.md#frag-4b92c539) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`framePoint_eq_mulVec`](06-framePoint_eq_mulVec.md#frag-4439b392)
 - [`frameAt_lineTermSplitting`](../LineTerms.lean/15-frameAt_lineTermSplitting.md#frag-7221c289) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
+- [`realMatrix`](../../../Weil/MixedModel/RealTheta.lean/10-realMatrix.md#frag-03b5c7a0) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`vecToMatrix`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
@@ -78,7 +80,7 @@ lemma framePoint_lineTermSplitting_diag (β : Bool) (a : InfinitePlace E → ℂ
       fun p : InfinitePlace E × LineIndex n n ↦ a p.1 * p.2.isRight.toNat
     framePoint (isAdapted_lineTermSplitting A A β) (-x) u (-x) (w, i, i) = -a w := by
 ```
-<sub>`frag:c8615c3e` · L329–342 · uses [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`IsBaseAdapted`](../../../Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`LineIndex`](../LineTerms.lean/07-LineIndex-and-1-more.md#frag-521ed842), [`framePoint`](05-framePoint.md#frag-079e6685), [`isAdapted_lineTermSplitting`](../LineTerms.lean/16-isAdapted_lineTermSplitting.md#frag-282c17d4)</sub>
+<sub>`frag:c8615c3e` · L329–342 · uses [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`IsBaseAdapted`](../../../Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`LineIndex`](../LineTerms.lean/07-LineIndex-and-1-more.md#frag-521ed842), [`framePoint`](05-framePoint.md#frag-079e6685), [`isAdapted_lineTermSplitting`](../LineTerms.lean/16-isAdapted_lineTermSplitting.md#frag-282c17d4), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +116,7 @@ TODO(agent): one line saying what this block is.
       univ_eq_empty, add_comm]
   linear_combination h_value - a w * h_real
 ```
-<sub>`frag:1997215a` · L344–359 · uses [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`kCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-e257ff78), [`lAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0), [`lCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0), [`evalInf`](../../../Adelic/Unitary/Defs.lean/03-evalInf.md#frag-1c345c59), [`sum_frame_mul_coord_eq_one`](../../../Weil/MixedModel/IsotropicSplitting.lean/29-sum_frame_mul_coord_eq_one.md#frag-4b92c539), [`framePoint`](05-framePoint.md#frag-079e6685), [`isAdapted_lineTermSplitting`](../LineTerms.lean/16-isAdapted_lineTermSplitting.md#frag-282c17d4) +3 more</sub>
+<sub>`frag:1997215a` · L344–359 · uses [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`kCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-e257ff78), [`lAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0), [`lCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0), [`evalInf`](../../../Adelic/Unitary/Defs.lean/03-evalInf.md#frag-1c345c59), [`sum_frame_mul_coord_eq_one`](../../../Weil/MixedModel/IsotropicSplitting.lean/29-sum_frame_mul_coord_eq_one.md#frag-4b92c539) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

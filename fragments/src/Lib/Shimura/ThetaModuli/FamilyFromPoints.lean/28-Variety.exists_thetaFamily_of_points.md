@@ -51,9 +51,15 @@ content_hash: da8c5299b6e1
 - [`thetaRanks`](../FlatClosure.lean/02-instance-Fintype-degree-1-d-Set-J-0-N-and-2-more.md#frag-2926e1a9) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
 - [`Variety.ThetaNull.IsNonvanishingIndex`, `ThetaFamily.IsModelledOn`](07-Variety.ThetaNull.IsNonvanishingIndex-and-1-more.md#frag-878c88c3)
 - [`ThetaFamily`](../ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`IsLinearSystem`](../../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`thetaCoord`](../PELThetaTori.lean/44-thetaCoord.md#frag-668b7754) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`torsionLift`, `periodLattice`](../PELThetaTori.lean/23-latticeOver-and-4-more.md#frag-c34e8c85) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`IsFlatClosure`](../FlatClosure.lean/20-IsFlatClosure.md#frag-26dde5e5) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
 - [`exists_isFlatClosure`](../FlatClosure.lean/31-exists_isFlatClosure.md#frag-e8f2e5ab) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
 - [`pull`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`exists_map_of_coords`](../../../General/Geometry/DenseComplexPoints.lean/08-exists_map_of_coords.md#frag-935835d7) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
 - [`Variety.exists_add_and_intAction`](20-Variety.exists_add_and_intAction.md#frag-ef9cfa57)
 - [`exists_isAbelianScheme`](06-exists_isAbelianScheme.md#frag-16acb5e6)
 - [`HasClassLaws`](../PELThetaTori.lean/09-HasClassLaws.md#frag-38eeaaea) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
@@ -69,7 +75,11 @@ content_hash: da8c5299b6e1
 - [`Variety.exists_isThetaStructure`](22-Variety.exists_isThetaStructure.md#frag-00f90fb0)
 - [`Variety.exists_isLieChart_hasSignature`](27-Variety.exists_isLieChart_hasSignature.md#frag-b7d008bb)
 - [`pull_pi`](../../../General/Geometry/ProjectiveSpace.lean/46-pull_pi.md#frag-f86e4631) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`PeriodMap.intAction`](../PELThetaTori.lean/21-PeriodMap.intAction.md#frag-47a7dcba) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`Variety.fibrePointMap`](24-Variety.fibrePointMap.md#frag-d796413d)
+- [`thetaCoord_vector_ne_zero`](../PELThetaTori.lean/56-thetaCoord_vector_ne_zero.md#frag-566303be) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`ThetaTori.ThetaTorus.isCutOutAt_range_thetaCoord`](08-ThetaTori.ThetaTorus.isCutOutAt_range_thetaCoord.md#frag-42024f78)
+- [`ThetaTori.ThetaTorus.map_eq_zero_of_mem_periodLattice`](12-ThetaTori.ThetaTorus.map_eq_zero_of_mem_periodLattice.md#frag-745d9067)
 
 **Used by:**
 - [`exists_hasThetaFibres`](../UniversalFamily.lean/17-exists_hasThetaFibres.md#frag-a78ee850) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
@@ -129,7 +139,7 @@ theorem Variety.exists_thetaFamily_of_points (j : ι → κ) (hη : IsDenseFamil
       IsNonvanishingIndex c t a ∧ IsNonvanishingIndex c t (-a) ∧ IsNonvanishingIndex c t (s - a)) :
     ∃ X : ThetaFamily D S (π ≫ specMap φ), ∀ i : κ, X.IsModelledOn (η i) (x i) := by
 ```
-<sub>`frag:29d0bdf5` · L1066–1088 · uses [`New.IsDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-031506d2), [`CMBase`](../../Uniformisation/AdelicFrames.lean/02-CMBase.md#frag-92afa7d9), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) +8 more</sub>
+<sub>`frag:29d0bdf5` · L1066–1088 · uses [`New.IsDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-031506d2), [`CMBase`](../../Uniformisation/AdelicFrames.lean/02-CMBase.md#frag-92afa7d9), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -220,7 +230,7 @@ TODO(agent): one line saying what this block is.
 
 end New
 ```
-<sub>`frag:e0e860d3` · L1090–1160 · uses [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsFlatClosure`](../FlatClosure.lean/20-IsFlatClosure.md#frag-26dde5e5), [`exists_isFlatClosure`](../FlatClosure.lean/31-exists_isFlatClosure.md#frag-e8f2e5ab), [`New.IsSeparatingFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-87297b4b), [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`pull`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`Variety.exists_add_and_intAction`](20-Variety.exists_add_and_intAction.md#frag-ef9cfa57), [`exists_isAbelianScheme`](06-exists_isAbelianScheme.md#frag-16acb5e6) +16 more</sub>
+<sub>`frag:e0e860d3` · L1090–1160 · uses [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsFlatClosure`](../FlatClosure.lean/20-IsFlatClosure.md#frag-26dde5e5), [`exists_isFlatClosure`](../FlatClosure.lean/31-exists_isFlatClosure.md#frag-e8f2e5ab), [`New.IsSeparatingFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-87297b4b), [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`pull`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`exists_map_of_coords`](../../../General/Geometry/DenseComplexPoints.lean/08-exists_map_of_coords.md#frag-935835d7), [`Variety.exists_add_and_intAction`](20-Variety.exists_add_and_intAction.md#frag-ef9cfa57) +24 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

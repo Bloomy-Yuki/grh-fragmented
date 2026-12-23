@@ -38,9 +38,11 @@ content_hash: 60507956021b
 
 **Depends on:**
 - [`AnalyticFamily`](../../Uniformisation/BallModel.lean/03-AnalyticFamily.md#frag-65703540) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`BallBase`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`complexPoint`](11-ThetaClosure-and-3-more.md#frag-84c36e5d)
+- [`complexPoint`, `ThetaClosure`](11-ThetaClosure-and-3-more.md#frag-84c36e5d)
+- [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177)
 
 **Used by:**
 - [`exists_finite_isDenseFamily`](22-exists_finite_isDenseFamily.md#frag-2c4acfcc)
@@ -62,7 +64,7 @@ def IsGenericParameter (F : AnalyticFamily D) (b : BallBase D.Index) : Prop :=
   b ∈ F.domain ∧
     ∀ b' ∈ F.domain, C.complexPoint (F, b) (closedPoint ℂ) ⤳ C.complexPoint (F, b') (closedPoint ℂ)
 ```
-<sub>`frag:5854b76d` · L471–475 · uses [`AnalyticFamily`](../../Uniformisation/BallModel.lean/03-AnalyticFamily.md#frag-65703540), [`BallBase`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`complexPoint`](11-ThetaClosure-and-3-more.md#frag-84c36e5d)</sub>
+<sub>`frag:5854b76d` · L471–475 · uses [`AnalyticFamily`](../../Uniformisation/BallModel.lean/03-AnalyticFamily.md#frag-65703540), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`BallBase`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`complexPoint`](11-ThetaClosure-and-3-more.md#frag-84c36e5d), [`ThetaClosure`](11-ThetaClosure-and-3-more.md#frag-79c1f197), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

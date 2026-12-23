@@ -41,6 +41,7 @@ content_hash: 2e91bc66eda7
 - [`detFin`](../../../Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`finMultiplier`](../../../Weil/Construction/FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`localLevel`, `Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf.componentOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/11-Gf.componentOn.md#frag-f99d22c0) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`Gf.componentOn_mem_supportedOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/12-Gf.atPlace_componentOn-and-2-more.md#frag-7fc2fdfc) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
@@ -131,7 +132,7 @@ supported on `A` and its conjugate. -/
 def cosetRep (γ : Gf E n ⧸ localLevel n A) : supportedOn n A :=
   ⟨componentOn n A γ.out, componentOn_mem_supportedOn⟩
 ```
-<sub>`frag:84c491a4` · L84–88 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`Gf.componentOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/11-Gf.componentOn.md#frag-f99d22c0), [`Gf.componentOn_mem_supportedOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/12-Gf.atPlace_componentOn-and-2-more.md#frag-7fc2fdfc)</sub>
+<sub>`frag:84c491a4` · L84–88 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`Gf.componentOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/11-Gf.componentOn.md#frag-f99d22c0), [`Gf.componentOn_mem_supportedOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/12-Gf.atPlace_componentOn-and-2-more.md#frag-7fc2fdfc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

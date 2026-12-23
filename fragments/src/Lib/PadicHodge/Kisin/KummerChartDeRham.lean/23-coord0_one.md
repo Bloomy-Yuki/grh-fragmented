@@ -35,7 +35,9 @@ content_hash: a181cf8e1574
 <!-- frag:links -->
 **Source:** [`src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean` L409–410](../../../../../../src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean#L409-L410) · **File overview:** [KummerChartDeRham.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -52,7 +54,7 @@ content_hash: a181cf8e1574
 @[simp]
 lemma coord₀_one : k.coord₀ 1 = 1 := k.coord₀_coe 1
 ```
-<sub>`frag:b1e31eb7` · L409–410</sub>
+<sub>`frag:b1e31eb7` · L409–410 · uses [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

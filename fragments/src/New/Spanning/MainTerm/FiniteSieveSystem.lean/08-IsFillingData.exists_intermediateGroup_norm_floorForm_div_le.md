@@ -59,6 +59,8 @@ content_hash: f217b1b0082c
 - [`PlaceData.IntermediateGroup.besselVector`, `PlaceData.IntermediateGroup.massRatio`](../../Frames/BesselVector.lean/13-PlaceData.IntermediateGroup.massRatio-and-1-more.md#frag-d26ebb79) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`IsFillingData.exists_intermediateGroup_places`](../../Frames/FixedLines.lean/32-IsFillingData.exists_intermediateGroup_places.md#frag-7411ebe5) · `src/New/Spanning/Frames/FixedLines.lean`
 - [`IsFillingData.norm_floorForm_zero_div_massRatio_le`](07-IsFillingData.norm_floorForm_zero_div_massRatio_le.md#frag-e1dabe20)
+- [`PlaceData.floorForm_zero_eq_integral`](../../Frames/Densities.lean/19-PlaceData.floorForm_zero_eq_integral.md#frag-6f98e2c4) · `src/New/Spanning/Frames/Densities.lean`
+- [`isCut_besselVector`](../../Frames/BesselVector.lean/23-isCut_besselVector.md#frag-46fa10fc) · `src/New/Spanning/Frames/BesselVector.lean`
 
 **Used by:**
 - [`IsFillingData.exists_intermediateGroup_sieveSystem`](10-IsFillingData.exists_intermediateGroup_sieveSystem.md#frag-6d8679a9)
@@ -104,7 +106,7 @@ theorem IsFillingData.exists_intermediateGroup_norm_floorForm_div_le {E : Type} 
   rw [floorForm_zero_eq_integral hF.gauge (isCut_besselVector Z), ← Complex.ofReal_div]
   positivity
 ```
-<sub>`frag:108de33b` · L218–247 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) +17 more</sub>
+<sub>`frag:108de33b` · L218–247 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) +19 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

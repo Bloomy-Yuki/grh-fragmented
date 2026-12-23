@@ -61,6 +61,7 @@ content_hash: 81a6691d69ef
 - [`SplitTameChar.readsAt`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/12-SplitTameChar.readsAt.md#frag-1d478c15) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`pairTheta`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`vacVector`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e) · `src/Lib/Weil/Fock/Basic.lean`
+- [`Space.quotMeasure`](../../../../Lib/Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`areMatched_stdRowDatum_stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/09-areMatched_stdRowDatum_stdColDatum.md#frag-cec3f3ac) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 - [`G.det`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-8cce19cc) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`pairWeil_apply`, `pairChar_apply`](../../../../Lib/Weil/DualPair/WeilAction.lean/11-pairChar_apply-and-2-more.md#frag-fe02d217) · `src/Lib/Weil/DualPair/WeilAction.lean`
@@ -143,7 +144,7 @@ TODO(agent): one line saying what this block is.
         simp [pairTheta_source_zero, stdColDatum, IsIntMatrix, invOnUnits, IsIntegralUnit, Z, γ,
           field]
 ```
-<sub>`frag:a328a1c7` · L638–660 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`exchange_of_matches`](12-exchange_of_matches.md#frag-878421e6), [`isSchwartzVector_vacVector`](../../../../Lib/Weil/Fock/WeightedNorms.lean/08-isSchwartzVector_vacVector.md#frag-ebba93ca), [`negCount_one_and_neg_one`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/09-negCount_neg_add-and-4-more.md#frag-1393e459), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`rankTwist`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) +16 more</sub>
+<sub>`frag:a328a1c7` · L638–660 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`exchange_of_matches`](12-exchange_of_matches.md#frag-878421e6), [`isSchwartzVector_vacVector`](../../../../Lib/Weil/Fock/WeightedNorms.lean/08-isSchwartzVector_vacVector.md#frag-ebba93ca), [`negCount_one_and_neg_one`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/09-negCount_neg_add-and-4-more.md#frag-1393e459), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`rankTwist`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

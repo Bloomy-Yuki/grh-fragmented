@@ -38,6 +38,7 @@ content_hash: e2ae1f4222a2
 **Depends on:**
 - [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`GenericRing`](02-GenericRing.md#frag-0114f308)
+- [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`genericStructureMap_coe`](05-genericStructureMap_coe.md#frag-f74b263a)
 - [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`ProdRing`](../../Descent/TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
@@ -68,7 +69,7 @@ TODO(agent): one line saying what this block is.
 instance : IsScalarTower OC ℂ_[p] c.GenericRing :=
   .of_algebraMap_eq fun x ↦ (c.genericStructureMap_coe x).symm
 ```
-<sub>`frag:93aeac04` · L100–103 · uses [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`GenericRing`](02-GenericRing.md#frag-0114f308), [`genericStructureMap_coe`](05-genericStructureMap_coe.md#frag-f74b263a)</sub>
+<sub>`frag:93aeac04` · L100–103 · uses [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`GenericRing`](02-GenericRing.md#frag-0114f308), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`genericStructureMap_coe`](05-genericStructureMap_coe.md#frag-f74b263a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ def thetaGeneric : Localization.Away (p : WittVector p c.TiltRing) →+* c.Gener
   IsLocalization.map c.GenericRing (fontaineTheta c.ProdRing p)
     (powers_le_comap_powers p (fontaineTheta c.ProdRing p))
 ```
-<sub>`frag:3c6229a4` · L106–110 · uses [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`GenericRing`](02-GenericRing.md#frag-0114f308), [`ProdRing`](../../Descent/TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654), [`New.Variety.powers_le_comap_powers`](../../../General/Algebra/CohomologyBaseChange.lean/20-New.Variety.powers_le_comap_powers.md#frag-40e385dc)</sub>
+<sub>`frag:3c6229a4` · L106–110 · uses [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`GenericRing`](02-GenericRing.md#frag-0114f308), [`ProdRing`](../../Descent/TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654), [`New.Variety.powers_le_comap_powers`](../../../General/Algebra/CohomologyBaseChange.lean/20-New.Variety.powers_le_comap_powers.md#frag-40e385dc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

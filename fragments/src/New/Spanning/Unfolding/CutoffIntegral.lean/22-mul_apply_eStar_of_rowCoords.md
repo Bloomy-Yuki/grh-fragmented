@@ -38,9 +38,11 @@ content_hash: f03793cb5aa7
 **Depends on:**
 - [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Shape.middleGram`, `eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`freeRowCoords`, `imRowCoords`](12-freeRowCoords-and-2-more.md#frag-dd7039ae)
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`besselU_mul_apply_eq_add`](05-besselU_mul_apply_eq_add.md#frag-8d46d304)
+- [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`exists_box_existsUnique_rowCoords_mem`](32-exists_box_existsUnique_rowCoords_mem.md#frag-608041bd)
@@ -70,7 +72,7 @@ lemma mul_apply_eStar_of_rowCoords {u : InfinitePlace E → (𝔰.middleGram (1 
     fun d k hd hk ↦ congrFun₂ (h_free d ?_) ⟨k, hk⟩ v
   simpa [le_iff_lt_or_eq] using hd
 ```
-<sub>`frag:209b1782` · L496–509 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`freeRowCoords`](12-freeRowCoords-and-2-more.md#frag-dd7039ae), [`imRowCoords`](12-freeRowCoords-and-2-more.md#frag-13616572), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`besselU_mul_apply_eq_add`](05-besselU_mul_apply_eq_add.md#frag-8d46d304)</sub>
+<sub>`frag:209b1782` · L496–509 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`freeRowCoords`](12-freeRowCoords-and-2-more.md#frag-dd7039ae), [`imRowCoords`](12-freeRowCoords-and-2-more.md#frag-13616572), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`besselU_mul_apply_eq_add`](05-besselU_mul_apply_eq_add.md#frag-8d46d304) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

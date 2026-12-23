@@ -37,6 +37,7 @@ content_hash: c456d6702bb8
 
 **Depends on:**
 - [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`Z1`](../ContinuousCocycles.lean/03-Z1.md#frag-57b184f5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`exists_openNormalSubgroup_apply_eq`](../../Places/LocalFields.lean/21-exists_openNormalSubgroup_apply_eq.md#frag-5a5d7895) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`New.Period.mem_span_fixed`](14-New.Period.mem_span_fixed.md#frag-3e078f5b)
@@ -66,7 +67,7 @@ Every continuous 1-cocycle `f` of `Γ` with values in `Ωˣ` is a coboundary: `f
 `m`, written additively as `unitsRep g m - m`. -/
 lemma hilbert90_unitsRep : ∃ m : DiscreteUnits Ω, ∀ g : Γ, f.val g = unitsRep g m - m := by
 ```
-<sub>`frag:42be7166` · L408–413 · uses [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba)</sub>
+<sub>`frag:42be7166` · L408–413 · uses [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Z1`](../ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +114,7 @@ TODO(agent): one line saying what this block is.
     (eq_div_iff ((smul_ne_zero_iff_ne g).mpr hx0)).mpr (hx g)
   simpa [DiscreteUnits.ext_iff, field] using h_val
 ```
-<sub>`frag:67537aff` · L415–441 · uses [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`exists_openNormalSubgroup_apply_eq`](../../Places/LocalFields.lean/21-exists_openNormalSubgroup_apply_eq.md#frag-5a5d7895), [`New.Period.mem_span_fixed`](14-New.Period.mem_span_fixed.md#frag-3e078f5b), [`fixingSubgroup_fixedFieldOf`](../../Places/ProfiniteGalois.lean/14-fixedFieldOf_fixingSubgroup-and-3-more.md#frag-e78b4ff8), [`ofNeZero`](03-ofNeZero.md#frag-3e30d616), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851)</sub>
+<sub>`frag:67537aff` · L415–441 · uses [`Z1`](../ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`exists_openNormalSubgroup_apply_eq`](../../Places/LocalFields.lean/21-exists_openNormalSubgroup_apply_eq.md#frag-5a5d7895), [`New.Period.mem_span_fixed`](14-New.Period.mem_span_fixed.md#frag-3e078f5b), [`fixingSubgroup_fixedFieldOf`](../../Places/ProfiniteGalois.lean/14-fixedFieldOf_fixingSubgroup-and-3-more.md#frag-e78b4ff8), [`ofNeZero`](03-ofNeZero.md#frag-3e30d616), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

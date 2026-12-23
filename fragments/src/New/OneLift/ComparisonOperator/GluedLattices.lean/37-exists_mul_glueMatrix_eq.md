@@ -38,6 +38,7 @@ content_hash: 6c40ca0dea55
 
 **Depends on:**
 - [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6)
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`_root_.New.DescentPair.genIntAdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-0146f2fd)
 - [`glueMatrix`](30-glueMatrix.md#frag-94945bfb)
@@ -69,7 +70,7 @@ lemma exists_mul_glueMatrix_eq (V : DividedSplitting N m a O z) {B D : Matrix N 
     ∃ C : Matrix (N ⊕ m) (N ⊕ m) (Ô E),
       C * glueMatrix O z V.fixedEmb D = O.genIntAdele • 1 := by
 ```
-<sub>`frag:8a3601fa` · L804–812 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`_root_.New.DescentPair.genIntAdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-0146f2fd), [`glueMatrix`](30-glueMatrix.md#frag-94945bfb)</sub>
+<sub>`frag:8a3601fa` · L804–812 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`_root_.New.DescentPair.genIntAdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-0146f2fd), [`glueMatrix`](30-glueMatrix.md#frag-94945bfb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +111,7 @@ TODO(agent): one line saying what this block is.
   · ext i j
     by_cases i ∈ Set.range z <;> simp_all [diagonal_apply, Matrix.one_apply]
 ```
-<sub>`frag:bc5d987f` · L814–834 · uses [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`_root_.New.DescentPair.genIntAdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-0146f2fd), [`Gf.ext`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b), [`glueMatrix`](30-glueMatrix.md#frag-94945bfb), [`inclMatrix_transpose_mul`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/04-map_inclMatrix-and-3-more.md#frag-a89e2596), [`mul_inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/08-signMatrix_one-and-3-more.md#frag-aa24ced3)</sub>
+<sub>`frag:bc5d987f` · L814–834 · uses [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`_root_.New.DescentPair.genIntAdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-0146f2fd), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`Gf.ext`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b), [`glueMatrix`](30-glueMatrix.md#frag-94945bfb), [`inclMatrix_transpose_mul`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/04-map_inclMatrix-and-3-more.md#frag-a89e2596), [`mul_inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/08-signMatrix_one-and-3-more.md#frag-aa24ced3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

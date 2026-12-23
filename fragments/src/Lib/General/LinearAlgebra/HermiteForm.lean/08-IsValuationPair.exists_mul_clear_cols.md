@@ -43,6 +43,7 @@ content_hash: 086fb08ec810
 - [`mem_intGL`](../../Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
+- [`exists_genResidue_mul_stackOverGenScalar_eq_zero`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/36-exists_genResidue_mul_stackOverGenScalar_eq_zero.md#frag-a7b466f2) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`_root_.New.IsValuationPair.exists_square_colLattice_eq`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/15-_root_.New.IsValuationPair.exists_square_colLattice_eq.md#frag-751929bc) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
 <!-- /frag:links -->
 

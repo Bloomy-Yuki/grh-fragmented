@@ -36,7 +36,7 @@ content_hash: 16d0bd2fca48
 **Source:** [`src/Lib/LocalGL/Green/HallAlgebra.lean` L89–90](../../../../../../src/Lib/LocalGL/Green/HallAlgebra.lean#L89-L90) · **File overview:** [HallAlgebra.lean](README.md)
 
 **Depends on:**
-- [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc)
+- [`simClassOf`, `SimClass`](02-SimClass-and-2-more.md#frag-233d4ecc)
 
 **Used by:**
 - [`isCuspidal_greenCuspidal`](../CuspidalFunctions.lean/10-isCuspidal_greenCuspidal.md#frag-cd55245f) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
@@ -57,7 +57,7 @@ content_hash: 16d0bd2fca48
 @[simp]
 lemma simClassOf_out : simClassOf c.out.2 = c := (sound ⟨_, rfl⟩).symm.trans c.out_eq
 ```
-<sub>`frag:854df0bb` · L89–90 · uses [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc)</sub>
+<sub>`frag:854df0bb` · L89–90 · uses [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc), [`SimClass`](02-SimClass-and-2-more.md#frag-e4ad9800)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

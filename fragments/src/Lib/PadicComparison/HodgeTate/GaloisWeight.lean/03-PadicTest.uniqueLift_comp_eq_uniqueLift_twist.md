@@ -44,7 +44,7 @@ content_hash: 6185abc7770e
 - [`twist`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-04e57725) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`PadicTest.genericStructureMap_twist`](02-PadicTest.genericStructureMap_twist.md#frag-3d6bfe6d)
 - [`smul_coe_Cp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/14-smul_coe_Cp.md#frag-d8be3084) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
-- [`thickeningProj_uniqueLift`](../GenericFibre.lean/15-thickeningProj_uniqueLift-and-1-more.md#frag-7856b331) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`thickeningProj_uniqueLift`, `eq_uniqueLift`](../GenericFibre.lean/15-thickeningProj_uniqueLift-and-1-more.md#frag-7856b331) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 
 **Used by:**
 - [`hodgeTateMap_galois_twist`](07-hodgeTateMap_galois_twist.md#frag-e64c1fe3)
@@ -67,7 +67,7 @@ lemma PadicTest.uniqueLift_comp_eq_uniqueLift_twist [ThePrime p] (g : Gp p) (c :
   rw [c.genericStructureMap_twist, smul_coe_Cp]
   exact c.thickeningProj_uniqueLift (g z)
 ```
-<sub>`frag:14b41a66` · L71–77 · uses [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`Gp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`uniqueLift`](../GenericFibre.lean/14-uniqueLift.md#frag-562fb62a), [`twist`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-04e57725), [`PadicTest.genericStructureMap_twist`](02-PadicTest.genericStructureMap_twist.md#frag-3d6bfe6d), [`smul_coe_Cp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/14-smul_coe_Cp.md#frag-d8be3084), [`thickeningProj_uniqueLift`](../GenericFibre.lean/15-thickeningProj_uniqueLift-and-1-more.md#frag-7856b331)</sub>
+<sub>`frag:14b41a66` · L71–77 · uses [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`Gp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`uniqueLift`](../GenericFibre.lean/14-uniqueLift.md#frag-562fb62a), [`twist`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-04e57725), [`PadicTest.genericStructureMap_twist`](02-PadicTest.genericStructureMap_twist.md#frag-3d6bfe6d), [`smul_coe_Cp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/14-smul_coe_Cp.md#frag-d8be3084), [`thickeningProj_uniqueLift`](../GenericFibre.lean/15-thickeningProj_uniqueLift-and-1-more.md#frag-7856b331) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

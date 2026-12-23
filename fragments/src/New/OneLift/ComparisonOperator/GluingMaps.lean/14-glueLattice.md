@@ -37,9 +37,14 @@ content_hash: 608269cfca32
 
 **Depends on:**
 - [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`DividedLattice`](../GluedLattices.lean/16-DividedLattice.md#frag-3ebcc43a) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`splittingV`](11-splittingV.md#frag-d6b1297e)
+- [`exists_isGlued`](../GluedLattices.lean/38-exists_isGlued.md#frag-9e627cc0) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 
 **Used by:**
 - [`isGlued_glueLattice`, `weilScalar_glueLattice`](16-isGlued_glueLattice-and-1-more.md#frag-feb54f76)
@@ -90,7 +95,7 @@ TODO(agent): one line saying what this block is.
 def glueLattice (i : ChoiceIndex j) : DividedLattice (D.descentPair ϑ j) :=
   { ((splittingV j 1).exists_isGlued i.1).choose with }
 ```
-<sub>`frag:af6a45a4` · L232–236 · uses [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`DividedLattice`](../GluedLattices.lean/16-DividedLattice.md#frag-3ebcc43a), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`splittingV`](11-splittingV.md#frag-d6b1297e)</sub>
+<sub>`frag:af6a45a4` · L232–236 · uses [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`DividedLattice`](../GluedLattices.lean/16-DividedLattice.md#frag-3ebcc43a), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`splittingV`](11-splittingV.md#frag-d6b1297e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

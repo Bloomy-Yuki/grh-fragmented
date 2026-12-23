@@ -38,9 +38,12 @@ content_hash: d7c527179758
 
 **Depends on:**
 - [`pi`](../../../General/Geometry/ProjectiveSpace.lean/42-pi.md#frag-62b9b1f5) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
-- [`coordBundle`](11-ThetaClosure-and-3-more.md#frag-98a81e32)
+- [`coordBundle`, `ThetaClosure`](11-ThetaClosure-and-3-more.md#frag-98a81e32)
+- [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`isProjEmbedding_pi`](../../../General/Geometry/ProjectiveSpace.lean/47-isProjEmbedding_pi.md#frag-ea0157de) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`_root_.New.isProjEmbedding_projSpace`](../../../General/Geometry/ProjectiveSpace.lean/30-_root_.New.isProjEmbedding_projSpace.md#frag-0ccbd42c) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 
 **Used by:**
 - [`exists_hasThetaFibres`](17-exists_hasThetaFibres.md#frag-a78ee850)
@@ -62,7 +65,7 @@ space over `R`. -/
 lemma isProjEmbedding_pi_coordBundle : (pi C.coordBundle).IsProjEmbedding C.scheme.hom :=
   isProjEmbedding_pi C.proj (fun _ ↦ isProjEmbedding_projSpace) C.hom_ext
 ```
-<sub>`frag:84934007` · L292–295 · uses [`pi`](../../../General/Geometry/ProjectiveSpace.lean/42-pi.md#frag-62b9b1f5), [`coordBundle`](11-ThetaClosure-and-3-more.md#frag-98a81e32), [`isProjEmbedding_pi`](../../../General/Geometry/ProjectiveSpace.lean/47-isProjEmbedding_pi.md#frag-ea0157de), [`_root_.New.isProjEmbedding_projSpace`](../../../General/Geometry/ProjectiveSpace.lean/30-_root_.New.isProjEmbedding_projSpace.md#frag-0ccbd42c)</sub>
+<sub>`frag:84934007` · L292–295 · uses [`pi`](../../../General/Geometry/ProjectiveSpace.lean/42-pi.md#frag-62b9b1f5), [`coordBundle`](11-ThetaClosure-and-3-more.md#frag-98a81e32), [`ThetaClosure`](11-ThetaClosure-and-3-more.md#frag-79c1f197), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`isProjEmbedding_pi`](../../../General/Geometry/ProjectiveSpace.lean/47-isProjEmbedding_pi.md#frag-ea0157de), [`_root_.New.isProjEmbedding_projSpace`](../../../General/Geometry/ProjectiveSpace.lean/30-_root_.New.isProjEmbedding_projSpace.md#frag-0ccbd42c), [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

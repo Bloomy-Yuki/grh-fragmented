@@ -44,14 +44,16 @@ content_hash: 22ca8684b3a8
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`sourceFn`](23-sourceFn.md#frag-b6e5873a)
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
+- [`AlgForm`, `algFormCoeff`, `algFormRep`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0) · `src/Lib/Weil/Periods/Grading.lean`
 - [`inclX_mem_besselGroup`](../Grading.lean/18-inclX_mem_besselGroup.md#frag-0b643693) · `src/Lib/Weil/Periods/Grading.lean`
-- [`algFormCoeff`, `AlgForm`, `algFormRep`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-977d2b45) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`leviPart_inclX`](03-continuous_leviPart-and-4-more.md#frag-e2bc6a10)
 - [`unipotentChar_of_mem_Gamma`](20-unipotentChar_of_mem_Gamma.md#frag-689a4046)
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb) · `src/Lib/Weil/Periods/Grading.lean`
 
 **Used by:**
@@ -77,7 +79,7 @@ lemma sourceFn_inclX (a : G E (1 : X → ℤˣ)) :
     Y.sourceFn t φ ⟨Y.inclX a, Y.inclX_mem_besselGroup a⟩ = algFormCoeff 1 t φ a := by
   rw [sourceFn, leviPart_inclX, mul_inv_cancel, Y.unipotentChar_of_mem_Gamma (one_mem _), one_mul]
 ```
-<sub>`frag:99ef9766` · L363–366 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`sourceFn`](23-sourceFn.md#frag-b6e5873a), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0), [`inclX_mem_besselGroup`](../Grading.lean/18-inclX_mem_besselGroup.md#frag-0b643693), [`algFormCoeff`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-977d2b45), [`leviPart_inclX`](03-continuous_leviPart-and-4-more.md#frag-e2bc6a10), [`unipotentChar_of_mem_Gamma`](20-unipotentChar_of_mem_Gamma.md#frag-689a4046)</sub>
+<sub>`frag:99ef9766` · L363–366 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`sourceFn`](23-sourceFn.md#frag-b6e5873a), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`AlgForm`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0), [`inclX_mem_besselGroup`](../Grading.lean/18-inclX_mem_besselGroup.md#frag-0b643693) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +131,7 @@ lemma sourceFn_mul_inclX (r : Y.besselGroup) (a : Gf E X) :
     mul_assoc, mul_inv_cancel_left, algFormCoeff_apply, algFormCoeff_apply, Prod.fst_mul, mul_one,
     Prod.snd_mul, algFormRep_apply]
 ```
-<sub>`frag:00bfebc5` · L376–382 · uses [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`sourceFn`](23-sourceFn.md#frag-b6e5873a), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0), [`inclX_mem_besselGroup`](../Grading.lean/18-inclX_mem_besselGroup.md#frag-0b643693), [`algFormRep`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`leviPart_inclX`](03-continuous_leviPart-and-4-more.md#frag-e2bc6a10), [`algFormRep_apply`](#frag-30d2d97a)</sub>
+<sub>`frag:00bfebc5` · L376–382 · uses [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`sourceFn`](23-sourceFn.md#frag-b6e5873a), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`AlgForm`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -152,7 +154,7 @@ lemma sourceFn_add (ψ : AlgForm (E := E) X κ e) (r : Y.besselGroup) :
     Y.sourceFn t (φ + ψ) r = Y.sourceFn t φ r + Y.sourceFn t ψ r := by
   rw [sourceFn, map_add, Pi.add_apply, mul_add, sourceFn, sourceFn]
 ```
-<sub>`frag:4a0fd633` · L385–387 · uses [`AlgForm`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`sourceFn`](23-sourceFn.md#frag-b6e5873a)</sub>
+<sub>`frag:4a0fd633` · L385–387 · uses [`AlgForm`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`sourceFn`](23-sourceFn.md#frag-b6e5873a), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -175,7 +177,7 @@ lemma sourceFn_smul (c : ℂ) (r : Y.besselGroup) :
     Y.sourceFn t (c • φ) r = c * Y.sourceFn t φ r := by
   rw [sourceFn, map_smul, Pi.smul_apply, smul_eq_mul, mul_left_comm, sourceFn]
 ```
-<sub>`frag:f2e6173e` · L390–392 · uses [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`sourceFn`](23-sourceFn.md#frag-b6e5873a)</sub>
+<sub>`frag:f2e6173e` · L390–392 · uses [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`sourceFn`](23-sourceFn.md#frag-b6e5873a), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`AlgForm`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -199,7 +201,7 @@ lemma sourceFn_smul_left (c : ℂ) (r : Y.besselGroup) :
   rw [sourceFn, sourceFn, algFormCoeff_apply, algFormCoeff_apply, LinearMap.smul_apply, smul_eq_mul,
     mul_left_comm]
 ```
-<sub>`frag:06ff1b8f` · L395–398 · uses [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`sourceFn`](23-sourceFn.md#frag-b6e5873a)</sub>
+<sub>`frag:06ff1b8f` · L395–398 · uses [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`sourceFn`](23-sourceFn.md#frag-b6e5873a), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`AlgForm`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

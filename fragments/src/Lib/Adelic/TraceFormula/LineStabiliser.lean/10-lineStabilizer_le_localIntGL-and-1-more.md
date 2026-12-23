@@ -37,11 +37,13 @@ content_hash: 9a4b5c85a430
 
 **Depends on:**
 - [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78)
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`isOpen_localCongruence`](../../../Weil/Unramified/HeckeGL.lean/04-isOpen_localCongruence.md#frag-28a3c2e6) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`mem_localCongruence_zero`](../../../Weil/Unramified/HeckeGL.lean/05-mem_localCongruence_zero.md#frag-2cc8531e) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2) · `src/Lib/General/Topology.lean`
 
 **Used by:**
 - [`raiseAt`, `lowerAt`](../LevelCut.lean/15-raiseAt-and-1-more.md#frag-613766d7) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
@@ -69,7 +71,7 @@ TODO(agent): one line saying what this block is.
 lemma lineStabilizer_le_localIntGL : lineStabilizer w i ≤ localIntGL n w :=
   Subgroup.map_subtype_le _
 ```
-<sub>`frag:2b1153e4` · L178–179 · uses [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9)</sub>
+<sub>`frag:2b1153e4` · L178–179 · uses [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +97,7 @@ lemma isOpen_lineStabilizer : (lineStabilizer w i).IsOpen := by
   have h_mem : reduceGL ⟨g, h_int⟩ ∈ parabolic (· ≠ i) := by simp only [h_one, one_mem]
   exact ⟨⟨g, h_int⟩, Subgroup.mem_comap.2 h_mem, rfl⟩
 ```
-<sub>`frag:3652b798` · L182–187 · uses [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`isOpen_localCongruence`](../../../Weil/Unramified/HeckeGL.lean/04-isOpen_localCongruence.md#frag-28a3c2e6), [`mem_localCongruence_zero`](../../../Weil/Unramified/HeckeGL.lean/05-mem_localCongruence_zero.md#frag-2cc8531e), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901)</sub>
+<sub>`frag:3652b798` · L182–187 · uses [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`isOpen_localCongruence`](../../../Weil/Unramified/HeckeGL.lean/04-isOpen_localCongruence.md#frag-28a3c2e6), [`mem_localCongruence_zero`](../../../Weil/Unramified/HeckeGL.lean/05-mem_localCongruence_zero.md#frag-2cc8531e), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

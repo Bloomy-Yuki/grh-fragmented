@@ -38,7 +38,12 @@ content_hash: 95579c676c21
 
 **Depends on:**
 - [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`wittPairing`](../HodgeExpansion.lean/02-wittPairing-and-1-more.md#frag-35113145) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`SidePairing`](12-inclKer-and-9-more.md#frag-53fe6f49)
 - [`_root_.New.Lift.diagTensor_induction`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/09-induction-and-2-more.md#frag-147cb3e1) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 - [`constantAt`](../CupProductBound.lean/22-constantAt-and-2-more.md#frag-03c16b50) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`wittPairing_letterProj_left`](../HodgeExpansion.lean/03-wittPairing_letterProj_left.md#frag-2a8620db) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
@@ -64,7 +69,7 @@ lemma wittPairing_constantAt_one (i : k.Letter) (w : S.Ambient) :
   revert w
   exact diagTensor_induction (by simp [constantAt, wittPairing_letterProj_left])
 ```
-<sub>`frag:b59fab46` · L881–887 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`wittPairing`](../HodgeExpansion.lean/02-wittPairing-and-1-more.md#frag-35113145), [`_root_.New.Lift.diagTensor_induction`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/09-induction-and-2-more.md#frag-147cb3e1), [`constantAt`](../CupProductBound.lean/22-constantAt-and-2-more.md#frag-03c16b50), [`wittPairing_letterProj_left`](../HodgeExpansion.lean/03-wittPairing_letterProj_left.md#frag-2a8620db)</sub>
+<sub>`frag:b59fab46` · L881–887 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`wittPairing`](../HodgeExpansion.lean/02-wittPairing-and-1-more.md#frag-35113145), [`SidePairing`](12-inclKer-and-9-more.md#frag-53fe6f49), [`_root_.New.Lift.diagTensor_induction`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/09-induction-and-2-more.md#frag-147cb3e1) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

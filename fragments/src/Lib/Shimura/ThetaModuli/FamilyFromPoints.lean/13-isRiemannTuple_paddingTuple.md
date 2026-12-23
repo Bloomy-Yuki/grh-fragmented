@@ -36,6 +36,8 @@ content_hash: 801c269d2348
 **Source:** [`src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean` L466–476](../../../../../../src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean#L466-L476) · **File overview:** [FamilyFromPoints.lean](README.md)
 
 **Depends on:**
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`IsRiemannTuple`](../../ThetaNormality/RiemannRelation.lean/03-IsRiemannTuple.md#frag-99bcdecf) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 - [`_root_.New.paddingTuple`](../../ThetaNormality/RiemannRelation.lean/18-_root_.New.paddingTuple.md#frag-88058127) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 
 **Used by:**
@@ -65,7 +67,7 @@ lemma isRiemannTuple_paddingTuple {a : Fin (D.paddedNorm - 3) → 𝓞 E} {d : �
   simp [IsRiemannTuple, ← ha, paddingTuple]
   ring
 ```
-<sub>`frag:c9d3db4e` · L466–476 · uses [`_root_.New.paddingTuple`](../../ThetaNormality/RiemannRelation.lean/18-_root_.New.paddingTuple.md#frag-88058127)</sub>
+<sub>`frag:c9d3db4e` · L466–476 · uses [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`IsRiemannTuple`](../../ThetaNormality/RiemannRelation.lean/03-IsRiemannTuple.md#frag-99bcdecf), [`_root_.New.paddingTuple`](../../ThetaNormality/RiemannRelation.lean/18-_root_.New.paddingTuple.md#frag-88058127)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

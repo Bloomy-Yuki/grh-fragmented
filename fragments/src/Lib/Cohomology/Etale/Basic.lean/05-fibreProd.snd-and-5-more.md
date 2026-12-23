@@ -44,7 +44,7 @@ content_hash: 4cd296c99120
 **Depends on:**
 - [`fibreProd`, `IsCohomEquiv`](04-CoeffAction-and-9-more.md#frag-1c1ac80b)
 - [`reprBy`, `freeAb`](03-H-and-9-more.md#frag-cc596e93)
-- [`sigma`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-aae3816d)
+- [`sigma`, `AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-aae3816d)
 
 **Used by:**
 - [`isPullback_fibreProd`](../BijectiveComparisons.lean/28-isPullback_fibreProd.md#frag-efdf03e0) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
@@ -279,7 +279,7 @@ of U in h_A is an equivalence for F. -/
 def IsCohomDense : Prop :=
   ∀ (A : C) (y : Y A), IsCohomEquiv F (freeAb.map (U.preimage (pointMap y)).ι)
 ```
-<sub>`frag:0c89b1fe` · L261–264 · uses [`IsCohomEquiv`](04-CoeffAction-and-9-more.md#frag-404690ff), [`freeAb`](03-H-and-9-more.md#frag-c9e99bdd), [`pointMap`](#frag-17afb6a9)</sub>
+<sub>`frag:0c89b1fe` · L261–264 · uses [`IsCohomEquiv`](04-CoeffAction-and-9-more.md#frag-404690ff), [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`freeAb`](03-H-and-9-more.md#frag-c9e99bdd), [`pointMap`](#frag-17afb6a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

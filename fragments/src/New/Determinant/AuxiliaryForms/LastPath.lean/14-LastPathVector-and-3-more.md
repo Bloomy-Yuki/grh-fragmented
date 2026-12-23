@@ -42,10 +42,13 @@ content_hash: 09925a12bc6a
 **Depends on:**
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`lastPathColumns`, `lastPathDetExp`](12-lastPathColumns-and-1-more.md#frag-95648e61)
 - [`AlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`exists_isBranchingPairing`](08-exists_isBranchingPairing.md#frag-e618f98a)
 - [`sumElim_gridSigns_comp_gridDiagEquiv_symm`](../../../UpperBound/Objects/Parameters.lean/16-sumElim_gridSigns_comp_gridDiagEquiv_symm.md#frag-cc378619) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`gridSigns_eq_one`](../../../UpperBound/Objects/Parameters.lean/19-gridSigns_eq_one.md#frag-47ead65f) · `src/New/UpperBound/Objects/Parameters.lean`
@@ -81,7 +84,7 @@ TODO(agent): one line saying what this block is.
 /-- The space of values of the algebraic forms at the node `(z, j, m)`. -/
 abbrev LastPathVector : Type := WeylIndex (D.LastPathIndex z j) (D.lastPathColumns z) → ℂ
 ```
-<sub>`frag:75770549` · L463–464 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`lastPathColumns`](12-lastPathColumns-and-1-more.md#frag-95648e61)</sub>
+<sub>`frag:75770549` · L463–464 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`lastPathColumns`](12-lastPathColumns-and-1-more.md#frag-95648e61)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +108,7 @@ TODO(agent): one line saying what this block is.
 abbrev LastPathForm : Type := AlgForm (D.LastPathIndex z j) (D.lastPathColumns z)
   (D.lastPathDetExp z j)
 ```
-<sub>`frag:2c6715ec` · L467–470 · uses [`AlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`lastPathColumns`](12-lastPathColumns-and-1-more.md#frag-95648e61), [`lastPathDetExp`](12-lastPathColumns-and-1-more.md#frag-890fe484)</sub>
+<sub>`frag:2c6715ec` · L467–470 · uses [`AlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`lastPathColumns`](12-lastPathColumns-and-1-more.md#frag-95648e61), [`lastPathDetExp`](12-lastPathColumns-and-1-more.md#frag-890fe484)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -130,7 +133,7 @@ of data on the matrices (`hom`) between the standard spaces of the two ranks, th
 abbrev LastPathFiniteDatum : Type :=
   ((stdSpace D.E (D.LastPathIndex z j)).hom (stdSpace D.E (D.LastPathIndex z (j + 1)))).finitePart
 ```
-<sub>`frag:f430748d` · L473–477 · uses [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38)</sub>
+<sub>`frag:f430748d` · L473–477 · uses [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -160,7 +163,7 @@ def lastPathBranching : Matrix (WeylIndex (D.LastPathIndex false D.m) (D.lastPat
     (D.isHCParam_lastPathColumns true le_rfl) (D.isHCParam_lastPathColumns false le_rfl)
     D.gridParam_interlace).choose
 ```
-<sub>`frag:289268b2` · L480–489 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`lastPathColumns`](12-lastPathColumns-and-1-more.md#frag-95648e61), [`exists_isBranchingPairing`](08-exists_isBranchingPairing.md#frag-e618f98a), [`sumElim_gridSigns_comp_gridDiagEquiv_symm`](../../../UpperBound/Objects/Parameters.lean/16-sumElim_gridSigns_comp_gridDiagEquiv_symm.md#frag-cc378619), [`gridSigns_eq_one`](../../../UpperBound/Objects/Parameters.lean/19-gridSigns_eq_one.md#frag-47ead65f), [`isHCParam_lastPathColumns`](13-isLiftWeight_lastPathColumns-and-2-more.md#frag-e3b15734), [`gridParam_interlace`](../../../UpperBound/Objects/Parameters.lean/22-gridParam_interlace.md#frag-db3c299d)</sub>
+<sub>`frag:289268b2` · L480–489 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`lastPathColumns`](12-lastPathColumns-and-1-more.md#frag-95648e61), [`exists_isBranchingPairing`](08-exists_isBranchingPairing.md#frag-e618f98a), [`sumElim_gridSigns_comp_gridDiagEquiv_symm`](../../../UpperBound/Objects/Parameters.lean/16-sumElim_gridSigns_comp_gridDiagEquiv_symm.md#frag-cc378619), [`gridSigns_eq_one`](../../../UpperBound/Objects/Parameters.lean/19-gridSigns_eq_one.md#frag-47ead65f) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

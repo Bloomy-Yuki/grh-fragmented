@@ -42,6 +42,7 @@ content_hash: d259e850b207
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`isHeckeFunction_basicDoubleCoset`](../HeckeGL.lean/28-isHeckeFunction_basicDoubleCoset.md#frag-0d4dcf45) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`IsHeckeFunction.heckeFun_adjoint`](../../../General/LinearAlgebra/IntegralLattices.lean/18-IsHeckeFunction.heckeFun_adjoint.md#frag-c670586d) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
 - [`heckeSplit_comm`](15-heckeSplit_comm.md#frag-afdcf7fd)
@@ -69,7 +70,7 @@ private lemma isHeckeFunction_basicDoubleCoset_inv (w : FinPlace E) (j : ℕ) :
   exact ((isHeckeFunction_basicDoubleCoset j).heckeFun_adjoint (σ := RingHom.id A) (Z := A) 0
     h_zero (by simp) h_zero).left
 ```
-<sub>`frag:bbd80649` · L256–267 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsHeckeFunction`](../../../Adelic/Hecke/Basic.lean/13-HasFiniteCosets-and-1-more.md#frag-a4b8d268), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`isHeckeFunction_basicDoubleCoset`](../HeckeGL.lean/28-isHeckeFunction_basicDoubleCoset.md#frag-0d4dcf45)</sub>
+<sub>`frag:bbd80649` · L256–267 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsHeckeFunction`](../../../Adelic/Hecke/Basic.lean/13-HasFiniteCosets-and-1-more.md#frag-a4b8d268), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`isHeckeFunction_basicDoubleCoset`](../HeckeGL.lean/28-isHeckeFunction_basicDoubleCoset.md#frag-0d4dcf45), [`IsHeckeFunction.heckeFun_adjoint`](../../../General/LinearAlgebra/IntegralLattices.lean/18-IsHeckeFunction.heckeFun_adjoint.md#frag-c670586d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

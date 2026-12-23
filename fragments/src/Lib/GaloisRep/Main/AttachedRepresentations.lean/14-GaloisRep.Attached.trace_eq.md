@@ -39,9 +39,11 @@ content_hash: 9620b2722217
 - [`PadicIso`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`Attached`](02-Attached.md#frag-75db6800)
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`GaloisRep.Attached.tendsto_charpoly_coeff`](13-GaloisRep.Attached.tendsto_charpoly_coeff.md#frag-a126dd00)
 
 **Used by:**
+- [`IsWeakBaseChange.descendsAt`](../OddRank.lean/10-IsWeakBaseChange.descendsAt.md#frag-768a6322) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`New.GaloisRep.exists_attached_of_open_subgroups`](../OddRank.lean/14-New.GaloisRep.exists_attached_of_open_subgroups.md#frag-f6b87e97) · `src/Lib/GaloisRep/Main/OddRank.lean`
 <!-- /frag:links -->
 
@@ -67,7 +69,7 @@ lemma GaloisRep.Attached.trace_eq [PadicIso ℓ] {G : Type} [Group G] [Topologic
 
 end New
 ```
-<sub>`frag:bdd2894a` · L264–275 · uses [`PadicIso`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`Attached`](02-Attached.md#frag-75db6800), [`GaloisRep.Attached.tendsto_charpoly_coeff`](13-GaloisRep.Attached.tendsto_charpoly_coeff.md#frag-a126dd00)</sub>
+<sub>`frag:bdd2894a` · L264–275 · uses [`PadicIso`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`Attached`](02-Attached.md#frag-75db6800), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`GaloisRep.Attached.tendsto_charpoly_coeff`](13-GaloisRep.Attached.tendsto_charpoly_coeff.md#frag-a126dd00)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

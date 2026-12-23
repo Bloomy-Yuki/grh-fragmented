@@ -39,6 +39,7 @@ content_hash: 4ab2c583fe95
 - [`Hall`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`greenCuspidal`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-63f4668d) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`thetaChar`, `chosenRoot`](04-thetaChar-and-1-more.md#frag-b9f4b48f)
+- [`Hall.rankPart`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 
 **Used by:**
 - [`finMean_labelChar_radicalHom`](../../../Adelic/TraceFormula/CuspidalType.lean/06-finMean_labelChar_radicalHom.md#frag-17ea4ef7) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
@@ -73,7 +74,7 @@ def greenTau : Hall k :=
     (greenCuspidal k (thetaChar T (Nat.card k ^ P.natDegree) (chosenRoot K P))).rankPart
       P.natDegree
 ```
-<sub>`frag:28e517fb` · L143–148 · uses [`Hall`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`greenCuspidal`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-63f4668d), [`thetaChar`](04-thetaChar-and-1-more.md#frag-b9f4b48f), [`chosenRoot`](04-thetaChar-and-1-more.md#frag-0980e427)</sub>
+<sub>`frag:28e517fb` · L143–148 · uses [`Hall`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`greenCuspidal`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-63f4668d), [`thetaChar`](04-thetaChar-and-1-more.md#frag-b9f4b48f), [`chosenRoot`](04-thetaChar-and-1-more.md#frag-0980e427), [`Hall.rankPart`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

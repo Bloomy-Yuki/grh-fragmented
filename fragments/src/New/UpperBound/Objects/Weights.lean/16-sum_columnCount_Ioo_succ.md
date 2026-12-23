@@ -37,6 +37,8 @@ content_hash: 60c52afb446f
 
 **Depends on:**
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`columnCount`](02-columnCount.md#frag-1fc6d610)
 - [`n_succ`](06-n_zero-and-7-more.md#frag-c9a5f5e6)
@@ -66,7 +68,7 @@ lemma sum_columnCount_Ioo_succ (j : ℕ) (τ : D.Φ) {p : ℕ} (hp : p < D.n j) 
     fun u hu hu_not_mem ↦ D.columnCount_eq_zero_of_mem_Ioo j τ (by grind)
   rw [sum_Ioo_add_eq_sum_Ioc hp, sum_subset h_subset h_zero]
 ```
-<sub>`frag:fe0c984f` · L313–321 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`columnCount`](02-columnCount.md#frag-1fc6d610), [`n_succ`](06-n_zero-and-7-more.md#frag-c9a5f5e6), [`columnCount_eq_zero_of_mem_Ioo`](15-columnCount_eq_zero_of_lt_k-and-3-more.md#frag-cfd0d839)</sub>
+<sub>`frag:fe0c984f` · L313–321 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`columnCount`](02-columnCount.md#frag-1fc6d610), [`n_succ`](06-n_zero-and-7-more.md#frag-c9a5f5e6), [`columnCount_eq_zero_of_mem_Ioo`](15-columnCount_eq_zero_of_lt_k-and-3-more.md#frag-cfd0d839)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

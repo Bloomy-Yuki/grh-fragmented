@@ -37,6 +37,8 @@ content_hash: 92300888cbd7
 
 **Depends on:**
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`unitSphereMass`, `frameMass`](07-unitSphereMass-and-1-more.md#frag-99ba4539)
 - [`deltaE`](../../../Derivatives/Field/PrimeDecomposition.lean/22-deltaE.md#frag-d2b0ae4d) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d) · `src/New/Spanning/Bessel/FillingData.lean`
@@ -63,7 +65,7 @@ lemma unitSphereMass_pos (l : ℕ) (v : D.Φ) : 0 < D.unitSphereMass l v := by
   unfold unitSphereMass
   positivity
 ```
-<sub>`frag:f4578391` · L134–137 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`unitSphereMass`](07-unitSphereMass-and-1-more.md#frag-99ba4539), [`deltaE`](../../../Derivatives/Field/PrimeDecomposition.lean/22-deltaE.md#frag-d2b0ae4d), [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d)</sub>
+<sub>`frag:f4578391` · L134–137 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`unitSphereMass`](07-unitSphereMass-and-1-more.md#frag-99ba4539), [`deltaE`](../../../Derivatives/Field/PrimeDecomposition.lean/22-deltaE.md#frag-d2b0ae4d), [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -85,7 +87,7 @@ TODO(agent): one line saying what this block is.
 lemma frameMass_pos (v : D.Φ) : 0 < D.frameMass v :=
   mul_pos (pow_pos (mod_cast D.N_prime.pos) _) (prod_pos fun _ _ ↦ D.unitSphereMass_pos _ v)
 ```
-<sub>`frag:c4742255` · L140–141 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`frameMass`](07-unitSphereMass-and-1-more.md#frag-fde3482e), [`unitSphereMass_pos`](#frag-f4578391)</sub>
+<sub>`frag:c4742255` · L140–141 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`frameMass`](07-unitSphereMass-and-1-more.md#frag-fde3482e), [`unitSphereMass_pos`](#frag-f4578391)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

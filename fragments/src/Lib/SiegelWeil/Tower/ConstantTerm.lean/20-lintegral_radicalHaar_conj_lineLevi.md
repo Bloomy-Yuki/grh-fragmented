@@ -40,6 +40,8 @@ content_hash: 9ffc423dcb3c
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`radicalSubgroup`](15-radicalSubgroup.md#frag-78d0b786)
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`lineLevi`](../LineTerms.lean/02-lineRadical-and-2-more.md#frag-d9c6f79f) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`radicalHaar`](17-radicalHomeomorph-and-1-more.md#frag-9a941610)
 - [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
@@ -76,7 +78,7 @@ lemma lintegral_radicalHaar_conj_lineLevi (p : (𝔸 E)ˣ × G E t) (f : G E t' 
       ENNReal.ofReal (ideleAbs p.1 ^ (Fintype.card r + 1)) *
         ∫⁻ n : radicalSubgroup X, f n ∂radicalHaar X := by
 ```
-<sub>`frag:58a4d4c1` · L360–367 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`radicalSubgroup`](15-radicalSubgroup.md#frag-78d0b786), [`lineLevi`](../LineTerms.lean/02-lineRadical-and-2-more.md#frag-d9c6f79f), [`radicalHaar`](17-radicalHomeomorph-and-1-more.md#frag-9a941610), [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40)</sub>
+<sub>`frag:58a4d4c1` · L360–367 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`radicalSubgroup`](15-radicalSubgroup.md#frag-78d0b786), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`lineLevi`](../LineTerms.lean/02-lineRadical-and-2-more.md#frag-d9c6f79f), [`radicalHaar`](17-radicalHomeomorph-and-1-more.md#frag-9a941610), [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +124,7 @@ TODO(agent): one line saying what this block is.
   exact (hC.lintegral_comp (hf.comp (isClosedEmbedding_radicalPoint X).measurable)).trans
     (lintegral_smul_measure _ _)
 ```
-<sub>`frag:8f56eb90` · L369–394 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`RadicalCoord`](10-RadicalCoord-and-2-more.md#frag-6053fc2d), [`lineLevi`](../LineTerms.lean/02-lineRadical-and-2-more.md#frag-d9c6f79f), [`radicalPoint`](10-RadicalCoord-and-2-more.md#frag-0459ca82), [`levi_conj_radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/42-levi_conj_radicalElement.md#frag-7a9f16ef), [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`volume_map_mul_mul_adele`](../../../Adelic/Adeles/IdeleModulus.lean/19-volume_map_mul_mul_adele.md#frag-98ad5d27), [`map_conjugate_selfAdjoint`](../../SingularForms/UnimodularCoefficients.lean/03-map_conjugate_selfAdjoint.md#frag-7e939736) +6 more</sub>
+<sub>`frag:8f56eb90` · L369–394 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`RadicalCoord`](10-RadicalCoord-and-2-more.md#frag-6053fc2d), [`lineLevi`](../LineTerms.lean/02-lineRadical-and-2-more.md#frag-d9c6f79f), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`radicalPoint`](10-RadicalCoord-and-2-more.md#frag-0459ca82), [`levi_conj_radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/42-levi_conj_radicalElement.md#frag-7a9f16ef), [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

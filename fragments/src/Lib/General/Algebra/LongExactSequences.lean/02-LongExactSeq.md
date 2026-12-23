@@ -49,6 +49,12 @@ content_hash: 1a8fecd44dc5
 - [`contravariant`](11-contravariant.md#frag-751c2904)
 - [`covariant`](12-covariant.md#frag-6ba23d84)
 - [`bijective_succ_family`](13-bijective_succ_family.md#frag-f46635f0)
+- [`eq_zero_of_delta_eq_zero`](14-eq_zero_of_delta_eq_zero.md#frag-8454c538)
+- [`exists_preimage_mod_f`](15-exists_preimage_mod_f.md#frag-f048c284)
+- [`exists_preimage`](16-exists_preimage.md#frag-bc10bd5c)
+- [`rotateMap_injective`, `rotateMap_surjective`](17-rotateMap_injective-and-1-more.md#frag-ad551c03)
+- [`four_lemma`](18-four_lemma.md#frag-62500e4e)
+- [`five_lemma`](19-five_lemma.md#frag-3888e9ce)
 - [`LongExactSeq.f_injective_of_g_surjective`](20-LongExactSeq.f_injective_of_g_surjective.md#frag-40c5d14a)
 <!-- /frag:links -->
 

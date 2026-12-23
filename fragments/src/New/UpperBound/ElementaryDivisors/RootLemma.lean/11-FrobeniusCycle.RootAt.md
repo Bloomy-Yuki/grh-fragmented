@@ -39,7 +39,12 @@ content_hash: 3636f5cefa3f
 - [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
-- [`varX`, `card`](12-varX-and-9-more.md#frag-3c1281da)
+- [`varX`, `varY`, `IsFixed`, `swapVar`, `merge` …](12-varX-and-9-more.md#frag-3c1281da)
+- [`crossSign`](13-crossSign.md#frag-c6e053b6)
+- [`cast_card_pos`, `varX_snd`, `varY_snd`, `varX_ne_varY`, `varY_ne_varX` …](14-cast_card_pos-and-9-more.md#frag-db64ecd8)
+- [`sign_varX`, `sign_varY_letter`, `sign_varY_eq_one_or_neg_one`, `frobPower_letter`, `merge_varX` …](15-sign_varX-and-9-more.md#frag-23f23fb3)
+- [`crossSign_varX`, `crossSign_varY`, `ne_varX`, `ne_varY`, `swapVar_eq` …](16-crossSign_varX-and-8-more.md#frag-a8995aff)
+- [`crossSign_eq_zero`](17-crossSign_eq_zero.md#frag-4d71ba05)
 - [`IsFixed.swapVar_merge_eq_self_and_weights_eq_zero`](18-IsFixed.swapVar_merge_eq_self_and_weights_eq_zero.md#frag-6232c6c2)
 - [`defectWeight_eq`](19-defectWeight_eq.md#frag-b29e0fa7)
 - [`swapTransvection`, `moveSign`](20-swapTransvection-and-1-more.md#frag-019a265f)

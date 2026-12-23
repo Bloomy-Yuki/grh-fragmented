@@ -77,9 +77,16 @@ content_hash: 8d09f897ec51
 - [`IsLocalGalois.isLocalExtension`](../../Places/LocalFields.lean/18-IsLocalGalois.isLocalExtension.md#frag-bc068945) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`IsLocalGalois.exists_ordRat_eq_intCast`](../../Places/LocalFields.lean/20-IsLocalGalois.exists_ordRat_eq_intCast.md#frag-2cfac979) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [commands](../../Places/TameInertia.lean/01-imports.md#frag-f03be8dd) · `src/Lib/ClassField/Places/TameInertia.lean`
+- [`IsLocalGalois.exists_valuation_pow_inertia_index`](../../Places/TameInertia.lean/06-IsLocalGalois.exists_valuation_pow_inertia_index.md#frag-764d5573) · `src/Lib/ClassField/Places/TameInertia.lean`
+- [`Cohomology.exists_inertia_smul_eq_of_orbit_subset`](../../Places/TameInertia.lean/07-Cohomology.exists_inertia_smul_eq_of_orbit_subset.md#frag-8e0954db) · `src/Lib/ClassField/Places/TameInertia.lean`
+- [`IsLocalGalois.exists_inertia_smul_eq_of_pow_eq`](../../Places/TameInertia.lean/08-IsLocalGalois.exists_inertia_smul_eq_of_pow_eq.md#frag-5454275f) · `src/Lib/ClassField/Places/TameInertia.lean`
+- [`IsLocalGalois.stabilizer_le_ker_of_pow_eq`](../../Places/TameInertia.lean/09-IsLocalGalois.stabilizer_le_ker_of_pow_eq.md#frag-488d622e) · `src/Lib/ClassField/Places/TameInertia.lean`
+- [`IsFrob.conj_mem_inertiaGroup`](../../Places/TameInertia.lean/10-IsFrob.conj_mem_inertiaGroup.md#frag-027a909b) · `src/Lib/ClassField/Places/TameInertia.lean`
+- [`map_eq_pow_of_smul_div_eq`](../../Places/TameInertia.lean/11-map_eq_pow_of_smul_div_eq.md#frag-1e23eb00) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`IsLocalGalois.stabilizer_le_ker_of_pow_eq_one`](../../Places/TameInertia.lean/12-IsLocalGalois.stabilizer_le_ker_of_pow_eq_one.md#frag-6d9d7d80) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`IsLocalGalois.exists_map_eq_pow_of_isPrimitiveRoot`](../../Places/TameInertia.lean/13-IsLocalGalois.exists_map_eq_pow_of_isPrimitiveRoot.md#frag-21823b6e) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`IsLocalGalois.map_conj_eq_pow_of_isFrob`](../../Places/TameInertia.lean/14-IsLocalGalois.map_conj_eq_pow_of_isFrob.md#frag-4f6f5a28) · `src/Lib/ClassField/Places/TameInertia.lean`
+- [`IsLocalGalois.tame_inertia`](../../Places/TameInertia.lean/15-IsLocalGalois.tame_inertia.md#frag-6ba9a7af) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`isUniformiser_ell`](../../Places/TameInertia.lean/16-isUniformiser_ell-and-2-more.md#frag-ece24975) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`isUniformiser_iff_of_isEquiv`](../../Places/ValuationSubrings.lean/06-isUniformiser_iff_of_isEquiv.md#frag-bb35dda7) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`isUniformiser_iff`](../../Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-99a3e41d) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
@@ -432,7 +439,7 @@ TODO(agent): one line saying what this block is.
 /-- The kernel of a continuous character `χ : Γ → ℚ/ℤ`, as a subgroup of `Γ`. -/
 abbrev QZChar.ker : Subgroup Γ := (toHom χ).ker
 ```
-<sub>`frag:4643a1e0` · L346–347 · uses [`QZChar.toHom`](#frag-4978f937)</sub>
+<sub>`frag:4643a1e0` · L346–347 · uses [`QZChar.toHom`](#frag-4978f937), [`QZChar`](12-QZChar.md#frag-d0b0f789)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,6 +36,7 @@ content_hash: 6318861fb375
 **Source:** [`src/Lib/PadicComparison/Descent/TestCovers.lean` L102–114](../../../../../../src/Lib/PadicComparison/Descent/TestCovers.lean#L102-L114) · **File overview:** [TestCovers.lean](README.md)
 
 **Depends on:**
+- [`PadicTest`](../TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`tiltMap`](../../../PadicHodge/PeriodRings/AxTheorem.lean/02-tiltMap.md#frag-9e6782e6) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 
 **Used by:**
@@ -66,7 +67,7 @@ def tiltPiEquiv :
             (by simp [funext_iff, forall_comm (α := ℕ)])).trans Equiv.subtypePiEquivPi
       (split.trans (Equiv.piCongrRight fun _ ↦ (quotientMulEquiv ..).1)).bijective
 ```
-<sub>`frag:a298b65f` · L102–114 · uses [`tiltMap`](../../../PadicHodge/PeriodRings/AxTheorem.lean/02-tiltMap.md#frag-9e6782e6)</sub>
+<sub>`frag:a298b65f` · L102–114 · uses [`PadicTest`](../TestCategory.lean/13-PadicTest.md#frag-23861aed), [`tiltMap`](../../../PadicHodge/PeriodRings/AxTheorem.lean/02-tiltMap.md#frag-9e6782e6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

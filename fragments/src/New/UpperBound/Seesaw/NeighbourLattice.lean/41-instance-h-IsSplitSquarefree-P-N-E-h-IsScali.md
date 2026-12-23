@@ -37,7 +37,10 @@ content_hash: d75e48be2462
 
 **Depends on:**
 - [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
+- [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027)
+- [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7)
 - [`AwayLatticeQuotient`, `latticeUnitary`](31-kroneckerOne-and-4-more.md#frag-1afdb33c)
 - [`relIndex_map_stdLattice_ne_zero`](../EdgePairEvaluation.lean/28-relIndex_map_stdLattice_ne_zero.md#frag-214fa43c) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 
@@ -62,7 +65,7 @@ instance (hπ : IsSplitSquarefree P (N : E) π) (hκ : IsScalingAtM N β δ κ) 
 
 end Unitary
 ```
-<sub>`frag:19edfc6e` · L842–849 · uses [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027), [`AwayLatticeQuotient`](31-kroneckerOne-and-4-more.md#frag-1afdb33c), [`relIndex_map_stdLattice_ne_zero`](../EdgePairEvaluation.lean/28-relIndex_map_stdLattice_ne_zero.md#frag-214fa43c), [`latticeUnitary`](31-kroneckerOne-and-4-more.md#frag-f77fdad4)</sub>
+<sub>`frag:19edfc6e` · L842–849 · uses [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`AwayLatticeQuotient`](31-kroneckerOne-and-4-more.md#frag-1afdb33c), [`relIndex_map_stdLattice_ne_zero`](../EdgePairEvaluation.lean/28-relIndex_map_stdLattice_ne_zero.md#frag-214fa43c) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

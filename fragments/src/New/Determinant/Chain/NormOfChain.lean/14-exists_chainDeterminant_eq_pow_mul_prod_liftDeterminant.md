@@ -38,6 +38,8 @@ content_hash: 154e7d1813fb
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`chainDeterminant`, `Θ`](05-fragment-and-1-more.md#frag-bd454c9d)
 - [`quotientRatio`](../Moduli.lean/18-quotientRatio.md#frag-f84d8140) · `src/New/Determinant/Chain/Moduli.lean`
 - [`targetDim`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c55362ea) · `src/New/UpperBound/Objects/Rows.lean`
@@ -48,6 +50,7 @@ content_hash: 154e7d1813fb
 - [`rallisOnGood`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/10-rallisOnGood.md#frag-4fdfb8c9) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
 - [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2) · `src/New/UpperBound/Objects/Rows.lean`
 - [`rallisProduct`](08-rallisProduct.md#frag-e0741b6d)
+- [`DescentPair.twistFactor`](../../Norms/AdjointThetaLift.lean/29-DescentPair.twistFactor-and-1-more.md#frag-7e31f54b) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 
 **Used by:**
 - [`exists_div_chainDeterminant_one_eq`](15-exists_div_chainDeterminant_one_eq.md#frag-847a4830)
@@ -77,7 +80,7 @@ lemma exists_chainDeterminant_eq_pow_mul_prod_liftDeterminant :
             ∏ i ∈ Ioc 0 D.m, ∏ j ∈ Ioc i D.m, D.quotientRatio i j ϑ) : ℝ) : ℂ) ^ D.targetDim *
           ∏ j ∈ Icc 1 D.m, D.liftDeterminant ϑ j := by
 ```
-<sub>`frag:099ebb86` · L368–381 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`chainDeterminant`](05-fragment-and-1-more.md#frag-bd454c9d), [`quotientRatio`](../Moduli.lean/18-quotientRatio.md#frag-f84d8140), [`targetDim`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c55362ea), [`liftDeterminant`](03-liftDeterminant.md#frag-658b1da2)</sub>
+<sub>`frag:099ebb86` · L368–381 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`chainDeterminant`](05-fragment-and-1-more.md#frag-bd454c9d), [`quotientRatio`](../Moduli.lean/18-quotientRatio.md#frag-f84d8140), [`targetDim`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c55362ea), [`liftDeterminant`](03-liftDeterminant.md#frag-658b1da2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -130,7 +133,7 @@ TODO(agent): one line saying what this block is.
   rw [mul_right_comm, ← hc]
   simpa [chainDeterminant, liftDeterminant] using congrArg (fun z : ℂ ↦ (‖z‖ : ℂ)) h_eq
 ```
-<sub>`frag:5a432312` · L383–415 · uses [`exists_adjoint_chain_comp_eq_smul_rallisProduct`](13-exists_adjoint_chain_comp_eq_smul_rallisProduct.md#frag-a6f6f9c4), [`exists_normDet_goodLift_sq_eq`](07-exists_normDet_goodLift_sq_eq.md#frag-f216cc65), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`rallisOnGood`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/10-rallisOnGood.md#frag-4fdfb8c9), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`liftDeterminant`](03-liftDeterminant.md#frag-658b1da2), [`targetDim`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c55362ea), [`rallisProduct`](08-rallisProduct.md#frag-e0741b6d) +2 more</sub>
+<sub>`frag:5a432312` · L383–415 · uses [`exists_adjoint_chain_comp_eq_smul_rallisProduct`](13-exists_adjoint_chain_comp_eq_smul_rallisProduct.md#frag-a6f6f9c4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`exists_normDet_goodLift_sq_eq`](07-exists_normDet_goodLift_sq_eq.md#frag-f216cc65), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`rallisOnGood`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/10-rallisOnGood.md#frag-4fdfb8c9), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`liftDeterminant`](03-liftDeterminant.md#frag-658b1da2) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

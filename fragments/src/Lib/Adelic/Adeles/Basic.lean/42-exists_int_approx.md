@@ -37,6 +37,7 @@ content_hash: c7be7e0edfef
 
 **Depends on:**
 - [`LocInt`, `LocField`](04-LocField-and-5-more.md#frag-185d96c8)
+- [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)
 - [`isOpen_v_lt`](41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-63e5a628)
 - [`v_algebraMap_eq_valuation`](15-v_algebraMap_eq_valuation-and-5-more.md#frag-0e3c9ab2)
 
@@ -60,7 +61,7 @@ approximated by algebraic integers `a` of `E` to any order: `a - x` has valuatio
 lemma exists_int_approx (x : LocInt w) (n : ℤ) :
     ∃ a : 𝓞 E, v (algebraMap E (adicCompletion E w) a - x.val) < exp n := by
 ```
-<sub>`frag:4785aa94` · L629–633 · uses [`LocInt`](04-LocField-and-5-more.md#frag-185d96c8)</sub>
+<sub>`frag:4785aa94` · L629–633 · uses [`LocInt`](04-LocField-and-5-more.md#frag-185d96c8), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
   -- The ultrametric inequality for `(a - y) + (y - x)`.
   exact ⟨a, by simpa using v.map_add_lt ha hy⟩
 ```
-<sub>`frag:b695fe79` · L635–646 · uses [`LocField`](04-LocField-and-5-more.md#frag-1be7107f), [`LocInt`](04-LocField-and-5-more.md#frag-185d96c8), [`isOpen_v_lt`](41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-63e5a628), [`v_algebraMap_eq_valuation`](15-v_algebraMap_eq_valuation-and-5-more.md#frag-0e3c9ab2)</sub>
+<sub>`frag:b695fe79` · L635–646 · uses [`LocField`](04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d), [`LocInt`](04-LocField-and-5-more.md#frag-185d96c8), [`isOpen_v_lt`](41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-63e5a628), [`v_algebraMap_eq_valuation`](15-v_algebraMap_eq_valuation-and-5-more.md#frag-0e3c9ab2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

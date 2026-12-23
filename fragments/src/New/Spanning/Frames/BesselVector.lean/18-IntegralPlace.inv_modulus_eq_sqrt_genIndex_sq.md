@@ -37,6 +37,7 @@ content_hash: 83aec6485e6f
 **Source:** [`src/New/Spanning/Frames/BesselVector.lean` L308–312](../../../../../../src/New/Spanning/Frames/BesselVector.lean#L308-L312) · **File overview:** [BesselVector.lean](README.md)
 
 **Depends on:**
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`genIndex_pos`](../../../../Lib/General/Measure/HaarModulus.lean/15-genIndex_eq_inv_distribHaarChar-and-2-more.md#frag-6f3d92a5) · `src/Lib/General/Measure/HaarModulus.lean`
 
@@ -62,7 +63,7 @@ theorem IntegralPlace.inv_modulus_eq_sqrt_genIndex_sq (u : Aˣ) :
     (P.modulus u)⁻¹ = (ENNReal.ofReal √(genIndex u.val)) ^ 2 := by
   simp [modulus_eq_inv_genIndex, ← ofReal_pow, genIndex_pos, le_of_lt]
 ```
-<sub>`frag:fc1e1f94` · L308–312 · uses [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`genIndex_pos`](../../../../Lib/General/Measure/HaarModulus.lean/15-genIndex_eq_inv_distribHaarChar-and-2-more.md#frag-6f3d92a5)</sub>
+<sub>`frag:fc1e1f94` · L308–312 · uses [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`genIndex_pos`](../../../../Lib/General/Measure/HaarModulus.lean/15-genIndex_eq_inv_distribHaarChar-and-2-more.md#frag-6f3d92a5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

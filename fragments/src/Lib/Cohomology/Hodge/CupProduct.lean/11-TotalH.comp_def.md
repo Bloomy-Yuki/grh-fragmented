@@ -37,6 +37,7 @@ content_hash: 5be7f92f0786
 
 **Depends on:**
 - [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2)
+- [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
@@ -62,7 +63,7 @@ lemma TotalH.comp_def :
   unfold comp
   exact exists_eq.choose_spec
 ```
-<sub>`frag:5f44a29f` · L152–160 · uses [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b)</sub>
+<sub>`frag:5f44a29f` · L152–160 · uses [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

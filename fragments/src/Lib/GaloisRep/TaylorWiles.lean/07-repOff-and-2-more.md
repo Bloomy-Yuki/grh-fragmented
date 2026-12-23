@@ -41,10 +41,14 @@ content_hash: 832b200d2f72
 **Depends on:**
 - [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.forms`, `Space.formTranslation`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`Gf.componentOn`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/11-Gf.componentOn.md#frag-f99d22c0) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`_root_.Set.conjClosure`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/03-_root_.Set.conjClosure.md#frag-15f7ef4c) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca)
 - [`levelSpace`](../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`levelOf`](../../Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
+- [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Isotypic`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 
 **Used by:**
@@ -103,6 +107,7 @@ content_hash: 832b200d2f72
 - [`exists_eventually_hasRootChain_mostFrobeniiAt`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/10-exists_eventually_hasRootChain_mostFrobeniiAt.md#frag-cba65b95) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`exists_taylorWilesPlaces_hasRootChain`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/11-exists_taylorWilesPlaces_hasRootChain.md#frag-8759a1a6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`diagOp_toSmoothForm_typeProjection`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/31-diagOp_toSmoothForm_typeProjection.md#frag-21fd62a6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_linearMap_eq_smul_mem_integralForms`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/33-exists_linearMap_eq_smul_mem_integralForms.md#frag-15d42d92) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`charpoly_coeff_mem_heckeAlgebra`](../../../New/Congruences/FirstOrder/TiedTraces.lean/16-charpoly_coeff_mem_heckeAlgebra.md#frag-a46276c5) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`exists_indicator_isCongruent`](../../../New/Congruences/FirstOrder/TiedTraces.lean/18-exists_indicator_isCongruent.md#frag-8b1409ce) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`traceElement`](../../../New/Congruences/FirstOrder/TiedTraces.lean/19-traceElement.md#frag-daaf6895) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
@@ -122,7 +127,7 @@ places outside `D.places` and its conjugates. -/
 abbrev repOff : Gf E n →* V.forms κ →ₗ[ℂ] V.forms κ :=
   (V.formTranslation κ).comp (componentOn n (Set.conjClosure D.places)ᶜ)
 ```
-<sub>`frag:6c833e84` · L170–173 · uses [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Space.forms`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`Space.formTranslation`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098), [`Gf.componentOn`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/11-Gf.componentOn.md#frag-f99d22c0), [`_root_.Set.conjClosure`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/03-_root_.Set.conjClosure.md#frag-15f7ef4c)</sub>
+<sub>`frag:6c833e84` · L170–173 · uses [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Space.forms`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`Space.formTranslation`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098), [`Gf.componentOn`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/11-Gf.componentOn.md#frag-f99d22c0), [`_root_.Set.conjClosure`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/03-_root_.Set.conjClosure.md#frag-15f7ef4c), [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -146,7 +151,7 @@ principal level subgroup of K₀ at the places L. -/
 abbrev formsOfLevel : Submodule ℂ ↥(V.forms κ) :=
   D.forms ⊓ levelSpace D.repOff (levelOf L ⊥)
 ```
-<sub>`frag:a63a3713` · L176–179 · uses [`Space.forms`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`levelSpace`](../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`repOff`](#frag-6c833e84), [`levelOf`](../../Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329)</sub>
+<sub>`frag:a63a3713` · L176–179 · uses [`Space.forms`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca), [`levelSpace`](../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`repOff`](#frag-6c833e84), [`levelOf`](../../Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -170,7 +175,7 @@ TODO(agent): one line saying what this block is.
 def Eigensystem : Set (Isotypic V κ) :=
   {x : Isotypic V κ | ∃ f ∈ x.val ⊓ D.formsOfLevel L, f ≠ 0}
 ```
-<sub>`frag:b6bbb0a4` · L182–185 · uses [`Isotypic`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`formsOfLevel`](#frag-a63a3713)</sub>
+<sub>`frag:b6bbb0a4` · L182–185 · uses [`Isotypic`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`formsOfLevel`](#frag-a63a3713), [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

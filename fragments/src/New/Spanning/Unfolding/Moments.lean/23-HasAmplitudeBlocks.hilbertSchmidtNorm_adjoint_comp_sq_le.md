@@ -39,9 +39,11 @@ content_hash: 886e6a682df2
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HasAmplitudeBlocks`](03-HasAmplitudeBlocks.md#frag-5e50768d)
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`ResidueGL`, `Classes`, `BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`hilbertSchmidtNorm`, `hilbertSchmidtVector`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-cfb0da43) · `src/New/Spanning/SecondMoment/FewTranslates.lean`
 - [`sourceDim`](../Setup.lean/17-besselFn-and-3-more.md#frag-85538693) · `src/New/Spanning/Unfolding/Setup.lean`
-- [`Classes`, `BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasAmplitudeBlocks.hilbertSchmidtNorm_sub_one_sq_le`](21-HasAmplitudeBlocks.hilbertSchmidtNorm_sub_one_sq_le.md#frag-534c132b)
 - [`hilbertSchmidtNorm_one_sq_eq_sourceDim`](22-hilbertSchmidtNorm_one_sq_eq_sourceDim.md#frag-6b1b54cf)
 - [`hilbertSchmidtNorm_nonneg`](../../SecondMoment/FewTranslates.lean/03-hilbertSchmidtNorm_nonneg-and-5-more.md#frag-7d0f29a8) · `src/New/Spanning/SecondMoment/FewTranslates.lean`
@@ -75,7 +77,7 @@ lemma HasAmplitudeBlocks.hilbertSchmidtNorm_adjoint_comp_sq_le [HasPrimitiveRoot
     (hP : S.HasAmplitudeBlocks ρ P) :
     hilbertSchmidtNorm (P.adjoint ∘ₗ P) ^ 2 ≤ 2 * S.sourceDim := by
 ```
-<sub>`frag:365bb41f` · L548–562 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`HasAmplitudeBlocks`](03-HasAmplitudeBlocks.md#frag-5e50768d), [`hilbertSchmidtNorm`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-cfb0da43), [`sourceDim`](../Setup.lean/17-besselFn-and-3-more.md#frag-85538693)</sub>
+<sub>`frag:365bb41f` · L548–562 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`HasAmplitudeBlocks`](03-HasAmplitudeBlocks.md#frag-5e50768d), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`hilbertSchmidtNorm`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-cfb0da43) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +115,7 @@ TODO(agent): one line saying what this block is.
   rw [← hilbertSchmidtNorm_one_sq_eq_sourceDim]
   nlinarith [hilbertSchmidtNorm_nonneg (P.adjoint ∘ₗ P), hilbertSchmidtNorm_nonneg one]
 ```
-<sub>`frag:2a21cc7b` · L564–581 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`hilbertSchmidtNorm`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-cfb0da43), [`hilbertSchmidtVector`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-f9663cc6), [`HasAmplitudeBlocks.hilbertSchmidtNorm_sub_one_sq_le`](21-HasAmplitudeBlocks.hilbertSchmidtNorm_sub_one_sq_le.md#frag-534c132b), [`hilbertSchmidtNorm_one_sq_eq_sourceDim`](22-hilbertSchmidtNorm_one_sq_eq_sourceDim.md#frag-6b1b54cf), [`hilbertSchmidtNorm_nonneg`](../../SecondMoment/FewTranslates.lean/03-hilbertSchmidtNorm_nonneg-and-5-more.md#frag-7d0f29a8)</sub>
+<sub>`frag:2a21cc7b` · L564–581 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`hilbertSchmidtNorm`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-cfb0da43), [`hilbertSchmidtVector`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-f9663cc6), [`HasAmplitudeBlocks.hilbertSchmidtNorm_sub_one_sq_le`](21-HasAmplitudeBlocks.hilbertSchmidtNorm_sub_one_sq_le.md#frag-534c132b), [`hilbertSchmidtNorm_one_sq_eq_sourceDim`](22-hilbertSchmidtNorm_one_sq_eq_sourceDim.md#frag-6b1b54cf) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

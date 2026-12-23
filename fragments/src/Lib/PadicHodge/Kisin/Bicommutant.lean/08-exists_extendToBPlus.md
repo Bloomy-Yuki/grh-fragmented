@@ -38,12 +38,15 @@ content_hash: ebd52138def6
 **Depends on:**
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`BPlus`, `Amax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877)
 - [`amaxImage`](../../PeriodRings/CrystallineRings.lean/03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`associated_E_xi`](../Charts.lean/21-associated_E_xi-and-6-more.md#frag-084cc24c) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`E`](../Charts.lean/20-E.md#frag-8b1e2845) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Amax.p_pow_dvd_of_mem_pow`](../../PeriodRings/CrystallineRings.lean/11-Amax.p_pow_dvd_of_mem_pow.md#frag-bfb23ca0) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`mem_span_pow_of_p_pow_dvd`](../../PeriodRings/CrystallineRings.lean/24-mem_span_pow_of_p_pow_dvd.md#frag-eee83892) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`Amax.exists_algebraMap_eq_p_pow_mul_sub`](../../PeriodRings/CrystallineRings.lean/13-Amax.exists_algebraMap_eq_p_pow_mul_sub.md#frag-5cbb771b) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`exists_adic_extension`](../../../General/Algebra/AdicCompletion.lean/30-exists_adic_extension.md#frag-2d5a79e9) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
@@ -69,7 +72,7 @@ lemma exists_extendToBPlus (f : Ainf →ₗ[c.S] Ainf) :
     ∃ G : BPlus →ₗ[c.S] BPlus,
       (∀ a : Ainf, G (ainfToBPlus a) = ainfToBPlus (f a)) ∧ ∀ y ∈ amaxImage, G y ∈ amaxImage := by
 ```
-<sub>`frag:a5495425` · L117–123 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877), [`amaxImage`](../../PeriodRings/CrystallineRings.lean/03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3)</sub>
+<sub>`frag:a5495425` · L117–123 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877), [`amaxImage`](../../PeriodRings/CrystallineRings.lean/03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -160,7 +163,7 @@ TODO(agent): one line saying what this block is.
     rintro _ ⟨x, rfl⟩
     exact ⟨G₀ x, (hG x).symm⟩
 ```
-<sub>`frag:b4bc34a2` · L125–195 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Amax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`associated_E_xi`](../Charts.lean/21-associated_E_xi-and-6-more.md#frag-084cc24c), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`Amax.exists_algebraMap_eq_p_pow_mul_sub`](../../PeriodRings/CrystallineRings.lean/13-Amax.exists_algebraMap_eq_p_pow_mul_sub.md#frag-5cbb771b), [`exists_adic_extension`](../../../General/Algebra/AdicCompletion.lean/30-exists_adic_extension.md#frag-2d5a79e9) +1 more</sub>
+<sub>`frag:b4bc34a2` · L125–195 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`Amax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`associated_E_xi`](../Charts.lean/21-associated_E_xi-and-6-more.md#frag-084cc24c), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`Amax.p_pow_dvd_of_mem_pow`](../../PeriodRings/CrystallineRings.lean/11-Amax.p_pow_dvd_of_mem_pow.md#frag-bfb23ca0) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -51,6 +51,8 @@ content_hash: aa3389953c03
 - [`PlaceData.IntermediateGroup`](../../Frames/BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`PlaceData.lastEntryDensity`](../../Frames/TopFloor.lean/22-PlaceData.lastEntryDensity.md#frag-bda2aba2) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`piNAt`](../SiegelTopBound.lean/09-piNAt.md#frag-eb539c67) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`PlaceData.fiberPairing`](../../Frames/TopFloor.lean/02-PlaceData.fiberPairing.md#frag-c618f141) · `src/New/Spanning/Frames/TopFloor.lean`
+- [`sum_lastEntryDensity_nonneg`](../../Frames/TopFloor.lean/27-sum_lastEntryDensity_nonneg.md#frag-fbcd6ab7) · `src/New/Spanning/Frames/TopFloor.lean`
 - [`piNAt_mul_star`](../SiegelTopBound.lean/10-piNAt_mul_star.md#frag-d8e63978) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 
 **Used by:**
@@ -133,7 +135,7 @@ TODO(agent): one line saying what this block is.
       sum_lastEntryDensity_nonneg Z piNAt_mul_star (Matrix.posSemidef_vecMulVec_star_self x) a ha
     simpa [x.sum_fintype, Matrix.vecMulVec_apply, mul_right_comm] using h_nonneg
 ```
-<sub>`frag:d8925503` · L269–277 · uses [`PlaceData.lastEntryDensity`](../../Frames/TopFloor.lean/22-PlaceData.lastEntryDensity.md#frag-bda2aba2), [`piNAt`](../SiegelTopBound.lean/09-piNAt.md#frag-eb539c67), [`piNAt_mul_star`](../SiegelTopBound.lean/10-piNAt_mul_star.md#frag-d8e63978)</sub>
+<sub>`frag:d8925503` · L269–277 · uses [`PlaceData.lastEntryDensity`](../../Frames/TopFloor.lean/22-PlaceData.lastEntryDensity.md#frag-bda2aba2), [`PlaceData.fiberPairing`](../../Frames/TopFloor.lean/02-PlaceData.fiberPairing.md#frag-c618f141), [`piNAt`](../SiegelTopBound.lean/09-piNAt.md#frag-eb539c67), [`sum_lastEntryDensity_nonneg`](../../Frames/TopFloor.lean/27-sum_lastEntryDensity_nonneg.md#frag-fbcd6ab7), [`piNAt_mul_star`](../SiegelTopBound.lean/10-piNAt_mul_star.md#frag-d8e63978)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

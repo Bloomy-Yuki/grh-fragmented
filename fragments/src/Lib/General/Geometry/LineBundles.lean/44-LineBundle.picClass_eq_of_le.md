@@ -36,10 +36,12 @@ content_hash: 4264ecc9089a
 **Source:** [`src/Lib/General/Geometry/LineBundles.lean` L991–1006](../../../../../../src/Lib/General/Geometry/LineBundles.lean#L991-L1006) · **File overview:** [LineBundles.lean](README.md)
 
 **Depends on:**
+- [`LineBundle`](06-LineBundle.md#frag-b1f0541f)
 - [`LandsIn`, `PointFn`](02-specMap-and-2-more.md#frag-a65e5dca)
 - [`LineBundle.picClass`](42-LineBundle.picClass.md#frag-2d22769b)
-- [`mul`, `inv`](07-PointFn.pull-and-8-more.md#frag-1e13489c)
+- [`mul`, `inv`, `IsFrame`](07-PointFn.pull-and-8-more.md#frag-1e13489c)
 - [`IsIsomorphic.refl`](33-IsIsomorphic.refl.md#frag-2bc2c9c4)
+- [`IsFrame.comp_of_le`](37-IsFrame.comp_of_le.md#frag-9a5ba1df)
 - [`landsIn_inf`](03-landsIn_inf-and-3-more.md#frag-14785b2c)
 - [`LineBundle.picClass_eq_iff`](43-LineBundle.picClass_eq_iff.md#frag-007ac90a)
 
@@ -68,7 +70,7 @@ lemma LineBundle.picClass_eq_of_le (e : κ → ι) (h_le : ∀ a : κ, M.opens a
       M.transition a b A t = L.transition (e a) (e b) A t) :
     L.picClass = M.picClass := by
 ```
-<sub>`frag:2a778eb5` · L991–998 · uses [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca), [`LineBundle.picClass`](42-LineBundle.picClass.md#frag-2d22769b)</sub>
+<sub>`frag:2a778eb5` · L991–998 · uses [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca), [`LineBundle.picClass`](42-LineBundle.picClass.md#frag-2d22769b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +97,7 @@ TODO(agent): one line saying what this block is.
     simp [h_transition b a A t (landsIn_inf.1 hj).2]
   exact picClass_eq_iff.2 ⟨_, h_frame⟩
 ```
-<sub>`frag:ee282a1c` · L1000–1006 · uses [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`mul`](07-PointFn.pull-and-8-more.md#frag-1e13489c), [`inv`](07-PointFn.pull-and-8-more.md#frag-2a11b451), [`IsIsomorphic.refl`](33-IsIsomorphic.refl.md#frag-2bc2c9c4), [`landsIn_inf`](03-landsIn_inf-and-3-more.md#frag-14785b2c), [`LineBundle.picClass_eq_iff`](43-LineBundle.picClass_eq_iff.md#frag-007ac90a)</sub>
+<sub>`frag:ee282a1c` · L1000–1006 · uses [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`mul`](07-PointFn.pull-and-8-more.md#frag-1e13489c), [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`inv`](07-PointFn.pull-and-8-more.md#frag-2a11b451), [`IsIsomorphic.refl`](33-IsIsomorphic.refl.md#frag-2bc2c9c4), [`IsFrame.comp_of_le`](37-IsFrame.comp_of_le.md#frag-9a5ba1df), [`landsIn_inf`](03-landsIn_inf-and-3-more.md#frag-14785b2c), [`LineBundle.picClass_eq_iff`](43-LineBundle.picClass_eq_iff.md#frag-007ac90a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

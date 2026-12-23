@@ -134,7 +134,7 @@ end New.AutChar.HasWeight
 
 end
 ```
-<sub>`frag:a245e354` · L869–902 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`rationalU1`](09-rationalU1.md#frag-b7ddfb71), [`exists_unitary_of_mem_rationalU1`](29-exists_unitary_of_mem_rationalU1.md#frag-3c19d5a0), [`norm_map_unitary`](26-mem_integralU1_empty_of_snd_mem_O-and-6-more.md#frag-f37a2035), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduceAt`](../../../Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1), [`exists_hasWeight`](35-exists_hasWeight.md#frag-d7d603d4)</sub>
+<sub>`frag:a245e354` · L869–902 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`AutChar`](03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`rationalU1`](09-rationalU1.md#frag-b7ddfb71), [`exists_unitary_of_mem_rationalU1`](29-exists_unitary_of_mem_rationalU1.md#frag-3c19d5a0), [`norm_map_unitary`](26-mem_integralU1_empty_of_snd_mem_O-and-6-more.md#frag-f37a2035), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

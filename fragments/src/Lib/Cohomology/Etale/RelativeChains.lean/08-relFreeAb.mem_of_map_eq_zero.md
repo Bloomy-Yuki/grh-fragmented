@@ -37,6 +37,7 @@ content_hash: 4d2a4c80dea4
 
 **Depends on:**
 - [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`relFreeAb.π`](../Basic.lean/57-abCoker-and-5-more.md#frag-9e832946) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
@@ -63,7 +64,7 @@ lemma relFreeAb.mem_of_map_eq_zero (φ : freeAb V' ⟶ N) {A : C} (S : AddSubgro
     (t : (freeAb.obj V').obj A) (ht : (freeAb.map u ≫ π U) A t = 0) :
     φ A t ∈ S := by
 ```
-<sub>`frag:9f301c7e` · L122–129 · uses [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`relFreeAb.π`](../Basic.lean/57-abCoker-and-5-more.md#frag-9e832946)</sub>
+<sub>`frag:9f301c7e` · L122–129 · uses [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`relFreeAb.π`](../Basic.lean/57-abCoker-and-5-more.md#frag-9e832946)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +104,7 @@ TODO(agent): one line saying what this block is.
     _ = l (freeAb.map U.ι A s) := congrArg l hs.symm
     _ = 0 := DFunLike.congr_fun h_kill s
 ```
-<sub>`frag:ee6b36fc` · L131–150 · uses [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd)</sub>
+<sub>`frag:ee6b36fc` · L131–150 · uses [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

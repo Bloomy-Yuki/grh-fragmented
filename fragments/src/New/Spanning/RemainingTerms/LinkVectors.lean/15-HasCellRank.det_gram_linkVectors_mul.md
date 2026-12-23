@@ -38,16 +38,19 @@ content_hash: d89672f6d007
 
 **Depends on:**
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`, `frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`linkVectors`](02-linkVectors-and-1-more.md#frag-375aa790)
 - [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a) · `src/New/Spanning/Unfolding/Link.lean`
 - [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`gram_linkVectors`](14-gram_linkVectors.md#frag-7c9f0650)
 - [`HasCellRank.termDisc_eq_mul_linkIsometry_symm`](13-HasCellRank.termDisc_eq_mul_linkIsometry_symm.md#frag-3c66a7f8)
 
 **Used by:**
 - [`HasCellRank.norm_det_gram_linkVectors`](16-HasCellRank.norm_det_gram_linkVectors.md#frag-8a607869)
+- [`linearIndependent_linkVectors`](17-linearIndependent_linkVectors.md#frag-9d60ced2)
 <!-- /frag:links -->
 
 <a id="frag-698f3538"></a>
@@ -69,7 +72,7 @@ lemma HasCellRank.det_gram_linkVectors_mul (hγ : S.HasCellRank j γ) :
   rw [gram_linkVectors, det_fin_two_of, hγ.termDisc_eq_mul_linkIsometry_symm]
   ring
 ```
-<sub>`frag:698f3538` · L344–352 · uses [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`linkVectors`](02-linkVectors-and-1-more.md#frag-375aa790), [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`gram_linkVectors`](14-gram_linkVectors.md#frag-7c9f0650), [`HasCellRank.termDisc_eq_mul_linkIsometry_symm`](13-HasCellRank.termDisc_eq_mul_linkIsometry_symm.md#frag-3c66a7f8)</sub>
+<sub>`frag:698f3538` · L344–352 · uses [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`linkVectors`](02-linkVectors-and-1-more.md#frag-375aa790), [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

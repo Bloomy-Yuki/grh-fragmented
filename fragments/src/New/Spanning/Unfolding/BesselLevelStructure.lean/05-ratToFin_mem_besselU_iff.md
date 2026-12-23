@@ -37,6 +37,8 @@ content_hash: 2350f3a37439
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`ratToFin`, `toLatticeBasis`, `adelicToFin`, `ratToAdelic`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -67,7 +69,7 @@ lattice basis does. -/
 @[simp]
 lemma ratToFin_mem_besselU_iff {γ : S.G E} : S.ratToFin γ ∈ besselU ↔ γ ∈ besselU := by
 ```
-<sub>`frag:b8d9b9d0` · L122–125 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`ratToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732)</sub>
+<sub>`frag:b8d9b9d0` · L122–125 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ratToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +98,7 @@ TODO(agent): one line saying what this block is.
     simp [Matrix.one_apply, apply_ite]
   simp only [mem_besselU, h_entry, h_one, (algebraMap E (𝔸f E)).injective.eq_iff]
 ```
-<sub>`frag:645ba0e9` · L127–135 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`toLatticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-87570e10), [`ratToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adelicToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-17f7710c), [`ratToAdelic`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-a26e01dd), [`map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214), [`toLatticeBasis_mem_besselU`](04-toLatticeBasis_mem_besselU.md#frag-37b8a309) +1 more</sub>
+<sub>`frag:645ba0e9` · L127–135 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`toLatticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-87570e10), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`ratToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-864f1732), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adelicToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-17f7710c), [`ratToAdelic`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-a26e01dd) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

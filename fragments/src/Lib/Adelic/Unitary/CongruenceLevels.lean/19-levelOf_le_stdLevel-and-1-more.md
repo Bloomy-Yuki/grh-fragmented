@@ -37,6 +37,8 @@ content_hash: c057b2fb9f75
 
 **Depends on:**
 - [`levelOf`, `stdLevel.reduceFamily`](18-IsConjApart-and-2-more.md#frag-84196329)
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf`](../Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 
@@ -121,7 +123,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma levelOf_le_stdLevel : levelOf w H ≤ stdLevel E n := map_subtype_le _
 ```
-<sub>`frag:5ee67208` · L292–292 · uses [`levelOf`](18-IsConjApart-and-2-more.md#frag-84196329), [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1)</sub>
+<sub>`frag:5ee67208` · L292–292 · uses [`levelOf`](18-IsConjApart-and-2-more.md#frag-84196329), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -146,7 +148,7 @@ lemma mem_levelOf {g : Gf E n} :
     g ∈ levelOf w H ↔ ∃ h : g ∈ stdLevel E n, reduceFamily w ⟨g, h⟩ ∈ H := by
   simp [levelOf]
 ```
-<sub>`frag:0f091f93` · L295–299 · uses [`Gf`](../Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`levelOf`](18-IsConjApart-and-2-more.md#frag-84196329), [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`stdLevel.reduceFamily`](18-IsConjApart-and-2-more.md#frag-8e17e3c1)</sub>
+<sub>`frag:0f091f93` · L295–299 · uses [`Gf`](../Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`levelOf`](18-IsConjApart-and-2-more.md#frag-84196329), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`stdLevel.reduceFamily`](18-IsConjApart-and-2-more.md#frag-8e17e3c1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

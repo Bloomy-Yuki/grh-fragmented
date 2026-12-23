@@ -38,6 +38,7 @@ content_hash: 9a4f7ef78e4b
 
 **Depends on:**
 - [`QZChar`](../ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`H0`, `resH2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2734ad78) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`cyclicClass`](../ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`resH2_cyclicClass_eq_zero_of_nsmul_eq`](15-resH2_cyclicClass_eq_zero_of_nsmul_eq.md#frag-08581e4d)
@@ -70,7 +71,7 @@ end New.DiscreteModule
 
 end Corestriction
 ```
-<sub>`frag:c3b05eb1` · L307–318 · uses [`QZChar`](../ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`H0`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2734ad78), [`resH2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0), [`cyclicClass`](../ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896), [`resH2_cyclicClass_eq_zero_of_nsmul_eq`](15-resH2_cyclicClass_eq_zero_of_nsmul_eq.md#frag-08581e4d)</sub>
+<sub>`frag:c3b05eb1` · L307–318 · uses [`QZChar`](../ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`H0`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2734ad78), [`resH2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0), [`cyclicClass`](../ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896), [`resH2_cyclicClass_eq_zero_of_nsmul_eq`](15-resH2_cyclicClass_eq_zero_of_nsmul_eq.md#frag-08581e4d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

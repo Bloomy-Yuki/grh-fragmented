@@ -40,13 +40,14 @@ content_hash: f28a809887c1
 - [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`embFin`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`integralAbove`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`integralAbove`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`stdLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`isOpen_stdLevel`, `mem_localLevel`](../../Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7ff2595c) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`weak_approximation`](../../Unitary/WeakApproximation.lean/19-weak_approximation.md#frag-c2c5950e) · `src/Lib/Adelic/Unitary/WeakApproximation.lean`
 - [`finite_natCast_mem`](../../Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-6cf6bcdc) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.trivialOn`](../../Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`mem_stdLevel_iff`](../../Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-51a51d57) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
@@ -81,7 +82,7 @@ lemma exists_mul_mem_integralAbove (V : Space E n 1 := stdSpace E n) :
       V.embFin γ * g ∈ integralAbove n p ∧
       d * (V.embFin γ * g) * d⁻¹ ∈ integralAbove n p := by
 ```
-<sub>`frag:166ab833` · L89–96 · uses [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`embFin`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360), [`integralAbove`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60)</sub>
+<sub>`frag:166ab833` · L89–96 · uses [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`embFin`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`integralAbove`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +116,7 @@ TODO(agent): one line saying what this block is.
   · simpa [h_triv w hw] using mem_stdLevel_iff.1 h_int w
   · simpa [h_triv w hw] using mem_stdLevel_iff.1 h_conj w
 ```
-<sub>`frag:6c3ed286` · L98–111 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`isOpen_stdLevel`](../../Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7ff2595c), [`weak_approximation`](../../Unitary/WeakApproximation.lean/19-weak_approximation.md#frag-c2c5950e), [`finite_natCast_mem`](../../Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-6cf6bcdc), [`embFin`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.trivialOn`](../../Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57) +2 more</sub>
+<sub>`frag:6c3ed286` · L98–111 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`isOpen_stdLevel`](../../Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7ff2595c), [`weak_approximation`](../../Unitary/WeakApproximation.lean/19-weak_approximation.md#frag-c2c5950e), [`finite_natCast_mem`](../../Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-6cf6bcdc), [`embFin`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

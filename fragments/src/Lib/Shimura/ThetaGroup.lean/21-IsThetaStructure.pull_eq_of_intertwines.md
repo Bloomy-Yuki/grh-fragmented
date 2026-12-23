@@ -130,7 +130,7 @@ TODO(agent): one line saying what this block is.
     simpa [← ha, hU] using h_intertwine s
   exact hT.pull_eq_of_coordSection hN' hN h_coord
 ```
-<sub>`frag:798a04c4` · L448–479 · uses [`coordSection`](03-IsSectionLift-and-2-more.md#frag-c866a1c5), [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`IsSectionLift.pull_eq_of_coordSection`](10-IsSectionLift.pull_eq_of_coordSection.md#frag-93afc5e9)</sub>
+<sub>`frag:798a04c4` · L448–479 · uses [`coordSection`](03-IsSectionLift-and-2-more.md#frag-c866a1c5), [`IsLinearSystem`](../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`IsSectionLift.pull_eq_of_coordSection`](10-IsSectionLift.pull_eq_of_coordSection.md#frag-93afc5e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

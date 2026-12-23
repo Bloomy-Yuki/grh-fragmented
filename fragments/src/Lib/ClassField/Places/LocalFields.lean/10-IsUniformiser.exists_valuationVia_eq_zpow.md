@@ -45,6 +45,8 @@ content_hash: 786d4acb8d30
 **Used by:**
 - [`New.IsLocalGalois.exists_surjective_ord`](../../LocalDuality/KummerFiniteness.lean/06-New.IsLocalGalois.exists_surjective_ord.md#frag-895a273f) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
 - [`IsUniformiser.exists_addMonoidHom_valuation_pow_eq_iff`](11-IsUniformiser.exists_addMonoidHom_valuation_pow_eq_iff.md#frag-2dab1849)
+- [`IsLocalGalois.isLocalExtension`](18-IsLocalGalois.isLocalExtension.md#frag-bc068945)
+- [`IsLocalGalois.exists_ordRat_eq_intCast`](20-IsLocalGalois.exists_ordRat_eq_intCast.md#frag-2cfac979)
 <!-- /frag:links -->
 
 <a id="frag-45f15d92"></a>

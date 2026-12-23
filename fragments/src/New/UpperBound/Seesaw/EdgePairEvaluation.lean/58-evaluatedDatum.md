@@ -37,6 +37,8 @@ content_hash: 878d45697091
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`doubleLiftEvalY`](56-doubleLiftEvalY.md#frag-a51e6227)
 - [`arrowProduct`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-f41d76aa) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`translatedPointDatumY`](57-residueMatrixCount-and-1-more.md#frag-59f848db)
@@ -76,7 +78,7 @@ end New.Data
 
 end
 ```
-<sub>`frag:4a7f453a` · L1275–1283 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`doubleLiftEvalY`](56-doubleLiftEvalY.md#frag-a51e6227), [`arrowProduct`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-f41d76aa), [`translatedPointDatumY`](57-residueMatrixCount-and-1-more.md#frag-59f848db)</sub>
+<sub>`frag:4a7f453a` · L1275–1283 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`doubleLiftEvalY`](56-doubleLiftEvalY.md#frag-a51e6227), [`arrowProduct`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-f41d76aa), [`translatedPointDatumY`](57-residueMatrixCount-and-1-more.md#frag-59f848db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

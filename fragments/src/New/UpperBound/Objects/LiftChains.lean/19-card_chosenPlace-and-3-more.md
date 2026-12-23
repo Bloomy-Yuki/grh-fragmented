@@ -41,8 +41,11 @@ content_hash: 5276252101af
 
 **Depends on:**
 - [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7) · `src/New/Derivatives/Field/ChosenPlaces.lean`
-- [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`f`, `E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`chosenEquiv`](18-chosenEquiv.md#frag-b775d08c)
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`v_algebraMap_eq_intValuation`](../../../../Lib/Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-defb59c2) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`intValuation_natCast_eq_exp_neg_one`](../../../Derivatives/Field/PrimeDecomposition.lean/44-intValuation_natCast_eq_exp_neg_one.md#frag-41563f69) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
@@ -78,7 +81,7 @@ TODO(agent): one line saying what this block is.
 lemma card_chosenPlace : Fintype.card (D.ChosenPlace i) = D.f :=
   (card_congr (D.chosenEquiv i)).symm
 ```
-<sub>`frag:324b8d63` · L411–412 · uses [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`chosenEquiv`](18-chosenEquiv.md#frag-b775d08c)</sub>
+<sub>`frag:324b8d63` · L411–412 · uses [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`chosenEquiv`](18-chosenEquiv.md#frag-b775d08c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +107,7 @@ lemma v_N_eq_exp_neg_one (hN_mem : ↑D.N ∈ w.asIdeal) :
   simpa [← v_algebraMap_eq_intValuation] using
     intValuation_natCast_eq_exp_neg_one hN_mem (not_dvd_q₁_mul_d_of_modEq_one D.N_modEq_one)
 ```
-<sub>`frag:63690feb` · L415–420 · uses [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`v_algebraMap_eq_intValuation`](../../../../Lib/Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-defb59c2), [`intValuation_natCast_eq_exp_neg_one`](../../../Derivatives/Field/PrimeDecomposition.lean/44-intValuation_natCast_eq_exp_neg_one.md#frag-41563f69), [`not_dvd_q₁_mul_d_of_modEq_one`](../../../Derivatives/Field/PrimeDecomposition.lean/53-q_eq_pow_lcm_of_inert-and-3-more.md#frag-1f3f6124), [`N_modEq_one`](../../../Reduction/Data/LevelAndTwists.lean/14-logLevelTarget_eq_logLevelMin-and-4-more.md#frag-0e8ab02f)</sub>
+<sub>`frag:63690feb` · L415–420 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`v_algebraMap_eq_intValuation`](../../../../Lib/Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-defb59c2), [`intValuation_natCast_eq_exp_neg_one`](../../../Derivatives/Field/PrimeDecomposition.lean/44-intValuation_natCast_eq_exp_neg_one.md#frag-41563f69), [`not_dvd_q₁_mul_d_of_modEq_one`](../../../Derivatives/Field/PrimeDecomposition.lean/53-q_eq_pow_lcm_of_inert-and-3-more.md#frag-1f3f6124) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +130,7 @@ TODO(agent): one line saying what this block is.
 primes `≡ 1` modulo `P.q₁ D.towerExp * P.d` take it. -/
 lemma piN_mul_star_eq_N_mul_one : D.piN * star D.piN = D.N * (1 : ℕ) := by simp [D.piN_mul_star]
 ```
-<sub>`frag:f2c2e2be` · L423–425</sub>
+<sub>`frag:f2c2e2be` · L423–425 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -154,7 +157,7 @@ lemma intValuation_piN (hπ_mem : D.piN ∈ w.asIdeal) : w.intValuation D.piN = 
     D.N.coprime_one_right hπ_mem
   simpa [D.piN_mul_star] using w.asIdeal.mul_mem_right (star D.piN) hπ_mem
 ```
-<sub>`frag:8c78787d` · L428–434 · uses [`intValuation_eq_of_mul_star`](../../../Derivatives/Field/WeilData.lean/04-intValuation_eq_of_mul_star.md#frag-70a39941), [`N_modEq_one`](../../../Reduction/Data/LevelAndTwists.lean/14-logLevelTarget_eq_logLevelMin-and-4-more.md#frag-0e8ab02f), [`piN_mul_star_eq_N_mul_one`](#frag-f2c2e2be)</sub>
+<sub>`frag:8c78787d` · L428–434 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`intValuation_eq_of_mul_star`](../../../Derivatives/Field/WeilData.lean/04-intValuation_eq_of_mul_star.md#frag-70a39941), [`N_modEq_one`](../../../Reduction/Data/LevelAndTwists.lean/14-logLevelTarget_eq_logLevelMin-and-4-more.md#frag-0e8ab02f), [`piN_mul_star_eq_N_mul_one`](#frag-f2c2e2be)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

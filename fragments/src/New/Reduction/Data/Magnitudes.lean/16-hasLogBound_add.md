@@ -39,6 +39,8 @@ $$e^{\max(l,l')}\le F+G\quad\text{(lower)},\qquad |F+G|\le e^{\max(l,l')+1}\quad
 
 **Depends on:**
 - [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`hasLogLower_iff`, `hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-70e84684)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -76,7 +78,7 @@ instance hasLogBound_add : HasLogBound D u (F + G) (max l l' + if u then 1 else 
       _ ≤ exp (max l l') * exp 1 := by gcongr; exact exp_one_gt_two.le
       _ = exp (max l l' + 1) := (exp_add (max l l') 1).symm
 ```
-<sub>`frag:d7e1fd4a` · L310–331 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`hasLogLower_iff`](08-hasLogUpper_iff-and-2-more.md#frag-70e84684), [`hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-2425df5c)</sub>
+<sub>`frag:d7e1fd4a` · L310–331 · uses [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`hasLogLower_iff`](08-hasLogUpper_iff-and-2-more.md#frag-70e84684), [`hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-2425df5c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: eb2f2675bbe1
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Translations`, `translateDatum`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66) · `src/New/UpperBound/Objects/Columns.lean`
 - [`admissibleTranslations`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-752a5b11) · `src/New/UpperBound/Objects/Columns.lean`
 - [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137) · `src/New/Reduction/Data/LevelAndTwists.lean`
@@ -78,7 +80,7 @@ lemma vacuumProjFinPart_translateDatum (ϑ : D.TameChar) {t : D.Translations}
   have hN : ↑D.N ∈ w.asIdeal := by simpa [D.isSplitLevel_piNPlaces.natCast_mem_iff] using hw
   exact ⟨ϑ.normQ_notMem_of_N_mem hN, .inr (D.not_isChosen_of_N_mem hN).right⟩
 ```
-<sub>`frag:24585745` · L55–67 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`admissibleTranslations`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-752a5b11), [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137), [`Space.vacuumProjFinPart`](../../Objects/Columns.lean/07-Space.vacuumProjFinPart-and-3-more.md#frag-94bba48c), [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`piNPlaces`](../../Objects/Columns.lean/28-piNPlaces.md#frag-83b44058), [`translateDatum`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-a161c661) +5 more</sub>
+<sub>`frag:24585745` · L55–67 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`admissibleTranslations`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-752a5b11), [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137), [`Space.vacuumProjFinPart`](../../Objects/Columns.lean/07-Space.vacuumProjFinPart-and-3-more.md#frag-94bba48c), [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

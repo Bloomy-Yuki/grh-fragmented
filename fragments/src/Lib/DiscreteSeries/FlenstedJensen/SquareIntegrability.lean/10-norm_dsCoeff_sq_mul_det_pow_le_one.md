@@ -37,6 +37,7 @@ content_hash: eb1ba9eb9f2b
 
 **Depends on:**
 - [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`dsCoeff`, `lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`blockDiagPart`, `maxCompactU`, `weightMinors`, `haarK`, `paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-5028ba54) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
@@ -69,7 +70,7 @@ discrete series coefficient and a_g is the block diagonal part of g. -/
 theorem norm_dsCoeff_sq_mul_det_pow_le_one {h : ℕ} (hg : l.HasGap h) {c : ℕ} (hc : c ≤ h)
     (g : USign ε) : ‖l.dsCoeff g‖ ^ 2 * ‖(blockDiagPart ε g).det‖ ^ c ≤ 1 := by
 ```
-<sub>`frag:b6a7085c` · L274–278 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`blockDiagPart`](../Defs.lean/04-weightMinors-and-9-more.md#frag-5028ba54)</sub>
+<sub>`frag:b6a7085c` · L274–278 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`blockDiagPart`](../Defs.lean/04-weightMinors-and-9-more.md#frag-5028ba54)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +123,7 @@ TODO(agent): one line saying what this block is.
     · exact (((h_int.comp_mul_left k).add h_int).div_const 2).div_const _
   grw [h_psi, div_pow, sq_sqrt hD_pos.le, one_pow, one_div_mul_cancel hD_pos.ne']
 ```
-<sub>`frag:eeb44754` · L280–312 · uses [`New.exists_polar`](../../../General/LinearAlgebra/PolarDecomposition.lean/05-New.exists_polar.md#frag-e583c842), [`blockDiagPart`](../Defs.lean/04-weightMinors-and-9-more.md#frag-5028ba54), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`haarK`](../Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`New.DiscreteSeries.integrable_of_compactSpace`](../../../General/Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-215396b9), [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685) +7 more</sub>
+<sub>`frag:eeb44754` · L280–312 · uses [`New.exists_polar`](../../../General/LinearAlgebra/PolarDecomposition.lean/05-New.exists_polar.md#frag-e583c842), [`blockDiagPart`](../Defs.lean/04-weightMinors-and-9-more.md#frag-5028ba54), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`haarK`](../Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`New.DiscreteSeries.integrable_of_compactSpace`](../../../General/Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-215396b9) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

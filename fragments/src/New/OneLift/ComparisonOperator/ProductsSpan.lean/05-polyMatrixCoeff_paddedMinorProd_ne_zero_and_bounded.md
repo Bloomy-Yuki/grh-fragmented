@@ -38,8 +38,11 @@ content_hash: 676fcef8d520
 
 **Depends on:**
 - [`Φ`, `E`, `f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`polyMatrixCoeff`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-9abab766) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
 - [`padSigns`, `paddedMinorProd`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-c6adba04) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`realSigns`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -51,6 +54,7 @@ content_hash: 676fcef8d520
 - [`realWeil`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-43bbac1f) · `src/Lib/Weil/Fock/Basic.lean`
 - [`pairHomInf`](../../../../Lib/Weil/DualPair/WeilAction.lean/17-pairHomInf.md#frag-a1f8e9e6) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`realPairWeil`](../../../../Lib/Weil/DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`IsUnitaryRep.exists_innerProductSpace`](../../../../Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean/25-IsUnitaryRep.exists_innerProductSpace.md#frag-a37dd0a0) · `src/Lib/DiscreteSeries/Rigidity/HighestVectorsAndFiltration.lean`
 
 **Used by:**
 - [`exists_choiceFn_approx`](20-exists_choiceFn_approx.md#frag-c690dd47)
@@ -76,7 +80,7 @@ lemma polyMatrixCoeff_paddedMinorProd_ne_zero_and_bounded (γ e : D.Φ → ℤ) 
     ∃ B : ℝ, ∀ (h : GInf D.E (1 ⊕ᵥ -1 : D.CarrierIndex → ℤˣ)) (h' : GInf D.E (padSigns j)),
       ‖polyMatrixCoeff (1 ⊕ᵥ -1) (padSigns j) γ e (paddedMinorProd j) h h'‖ ≤ B := by
 ```
-<sub>`frag:0f77a58f` · L196–205 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`polyMatrixCoeff`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-9abab766), [`padSigns`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-c6adba04), [`paddedMinorProd`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-ad44bb76), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789)</sub>
+<sub>`frag:0f77a58f` · L196–205 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`polyMatrixCoeff`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-9abab766), [`padSigns`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-c6adba04), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`paddedMinorProd`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-ad44bb76), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +118,7 @@ TODO(agent): one line saying what this block is.
       simpa [ε] using h_unitary (pairHomInf (h, h')) v
     grw [h_phase, norm_inner_le_norm, h_iso]
 ```
-<sub>`frag:0ccceef4` · L207–224 · uses [`realSigns`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`padSigns`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-c6adba04), [`polyVector`](../../../../Lib/Weil/Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`paddedMinorProd`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-ad44bb76) +7 more</sub>
+<sub>`frag:0ccceef4` · L207–224 · uses [`realSigns`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`padSigns`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-c6adba04) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

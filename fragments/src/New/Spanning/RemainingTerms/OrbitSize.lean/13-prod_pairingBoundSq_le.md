@@ -37,7 +37,10 @@ content_hash: 00138838fb99
 
 **Depends on:**
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`termDiscNorm`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-7bf8cb0f) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`G`, `M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`pairingBoundSq`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-5f910d2a) · `src/New/Spanning/Bessel/Basic.lean`
 - [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`frameBoxRadius`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-31b8cd92) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -45,7 +48,6 @@ content_hash: 00138838fb99
 - [`orbitBound`](02-cellRankSecondMoment-and-1-more.md#frag-a0d36886)
 - [`mainSecondMoment`, `tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`pairCountScale`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-f860777a) · `src/New/Spanning/Unfolding/Terms.lean`
-- [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.k`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`mainSecondMoment_nonneg`, `pairCountScale_pos`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dc83ac6b) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`prod_pairingBoundSq_eq`](08-prod_pairingBoundSq_eq.md#frag-60a90497)
@@ -76,7 +78,7 @@ lemma prod_pairingBoundSq_le [S.IsAdmissible] (h_one_le : 1 ≤ S.termDiscNorm �
           (card (S.besselSystem v).Index) ≤
       (S.unipotentCovolume * S.orbitBound ⊤ (S.termDiscNorm γ) / 2) ^ 2 := by
 ```
-<sub>`frag:1281efce` · L385–394 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`termDiscNorm`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-7bf8cb0f), [`pairingBoundSq`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-5f910d2a), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`frameBoxRadius`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-31b8cd92), [`unipotentCovolume`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91), [`orbitBound`](02-cellRankSecondMoment-and-1-more.md#frag-a0d36886)</sub>
+<sub>`frag:1281efce` · L385–394 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`termDiscNorm`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-7bf8cb0f), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`pairingBoundSq`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-5f910d2a), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`frameBoxRadius`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-31b8cd92) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +122,7 @@ end OrbitBound
 
 end
 ```
-<sub>`frag:a3bfd145` · L396–419 · uses [`mainSecondMoment`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55), [`pairCountScale`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-f860777a), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`mainSecondMoment_nonneg`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dc83ac6b), [`pairCountScale_pos`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-3258e3d6), [`termDiscNorm`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-7bf8cb0f), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) +5 more</sub>
+<sub>`frag:a3bfd145` · L396–419 · uses [`mainSecondMoment`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`pairCountScale`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-f860777a), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`mainSecondMoment_nonneg`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dc83ac6b), [`pairCountScale_pos`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-3258e3d6) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

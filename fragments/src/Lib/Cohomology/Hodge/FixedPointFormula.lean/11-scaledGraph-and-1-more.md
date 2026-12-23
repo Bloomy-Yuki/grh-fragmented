@@ -120,7 +120,7 @@ the image of `z` in `X(A)`. -/
 def constMap (z : X (of k k)) : W ⟶ X where
   app A := ↾fun _ ↦ X.map structureMap z
 ```
-<sub>`frag:6a983f40` · L439–442 · uses [`structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-f9a36040)</sub>
+<sub>`frag:6a983f40` · L439–442 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-f9a36040)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

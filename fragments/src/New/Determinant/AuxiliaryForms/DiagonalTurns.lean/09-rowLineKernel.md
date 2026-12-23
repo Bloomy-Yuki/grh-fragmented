@@ -49,6 +49,7 @@ content_hash: 2005d91674bc
 - [`gridChar`](../PathData.lean/10-gridKernel-and-2-more.md#frag-9fddc4d7) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`pairThetaKer`](../../../../Lib/Weil/DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`Modulus.flipScalar`](../../../../Lib/Weil/DualPair/Flip.lean/13-Modulus.flipScalar-and-1-more.md#frag-8c06e3d6) · `src/Lib/Weil/DualPair/Flip.lean`
 
 **Used by:**
 - [`rowLineKernel_weightFn`](10-rowLineKernel_weightFn.md#frag-64b61145)
@@ -86,7 +87,7 @@ def rowLineKernel (j : ℕ) (ϑ : D.MFoldTwist)
     -- a theta kernel has moderate growth in each variable
     ((pairThetaKer ..).isModerate ..)
 ```
-<sub>`frag:77565f44` · L140–156 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`Space.ModerateWeight`](../../../../Lib/Weil/DualPair/ThetaLiftConvergence.lean/09-Space.ModerateWeight.md#frag-6ee2a14c), [`gridSpace`](../PathData.lean/09-gridSpace.md#frag-0b41185d), [`subdiagWeight`](06-subdiagWeight.md#frag-a0d53fc0), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +6 more</sub>
+<sub>`frag:77565f44` · L140–156 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`Space.ModerateWeight`](../../../../Lib/Weil/DualPair/ThetaLiftConvergence.lean/09-Space.ModerateWeight.md#frag-6ee2a14c), [`gridSpace`](../PathData.lean/09-gridSpace.md#frag-0b41185d), [`subdiagWeight`](06-subdiagWeight.md#frag-a0d53fc0), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

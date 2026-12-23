@@ -38,7 +38,7 @@ content_hash: 0419734cce45
 **Depends on:**
 - [`Theory`](22-Theory.md#frag-faff0a9f)
 - [`IdealFamily`](21-IdealFamily-and-1-more.md#frag-75bdbdb9)
-- [`ringOf`, `locConstAlong`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb)
+- [`ringOf`, `locConstAlong`, `TestOver`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb)
 - [`TorsionCoeff`](20-TorsionCoeff.md#frag-56bc14a4)
 - [`freeAb`](../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`onePointFunctor`](02-onePointFunctor.md#frag-7a2e18ec)
@@ -71,7 +71,7 @@ functions on Spec g(c), sending the generator to the constant function 1. -/
 def oneLocConst : freeAb (onePointFunctor C) ⟶ locConstAlong g :=
   freeAb.desc (fun _ _ ↦ ⟨LocallyConstant.const _ 1⟩) (by tauto)
 ```
-<sub>`frag:48d7d632` · L770–775 · uses [`Theory`](22-Theory.md#frag-faff0a9f), [`IdealFamily`](21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`ringOf`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`TorsionCoeff`](20-TorsionCoeff.md#frag-56bc14a4), [`freeAb`](../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`onePointFunctor`](02-onePointFunctor.md#frag-7a2e18ec), [`locConstAlong`](19-InvertsPrime-and-4-more.md#frag-e376fe5f), [`freeAb.desc`](../Etale/Basic.lean/50-freeAb.desc.md#frag-c739d075)</sub>
+<sub>`frag:48d7d632` · L770–775 · uses [`Theory`](22-Theory.md#frag-faff0a9f), [`IdealFamily`](21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`ringOf`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`TorsionCoeff`](20-TorsionCoeff.md#frag-56bc14a4), [`freeAb`](../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`onePointFunctor`](02-onePointFunctor.md#frag-7a2e18ec), [`locConstAlong`](19-InvertsPrime-and-4-more.md#frag-e376fe5f), [`TestOver`](19-InvertsPrime-and-4-more.md#frag-42ca373d) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

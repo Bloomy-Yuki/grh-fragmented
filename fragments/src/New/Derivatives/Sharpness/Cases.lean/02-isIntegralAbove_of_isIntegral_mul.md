@@ -38,6 +38,7 @@ content_hash: ce98b91c8d59
 **Depends on:**
 - [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsIntegralAbove`](../../FormalGroup/Resolution.lean/04-IsIntegralAbove.md#frag-90e3c004) · `src/New/Derivatives/FormalGroup/Resolution.lean`
+- [`natCast_mem_iff_dvd`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/21-exists_natCast_mem-and-3-more.md#frag-e2ece18a) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 
 **Used by:**
 - [`isIntegralAbove_resolutionVectors`](09-isIntegralAbove_resolutionVectors.md#frag-4e2002ec)
@@ -63,7 +64,7 @@ lemma isIntegralAbove_of_isIntegral_mul {E : Type} [Field E] [CMType E] {N : ℕ
   have h_val : v.valuation E (N * y) ≤ 1 := v.valuation_le_one (⟨N * y, hy⟩ : 𝓞 E)
   rwa [map_mul, hN_val, one_mul] at h_val
 ```
-<sub>`frag:5fb74ee3` · L57–66 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`IsIntegralAbove`](../../FormalGroup/Resolution.lean/04-IsIntegralAbove.md#frag-90e3c004)</sub>
+<sub>`frag:5fb74ee3` · L57–66 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`IsIntegralAbove`](../../FormalGroup/Resolution.lean/04-IsIntegralAbove.md#frag-90e3c004), [`natCast_mem_iff_dvd`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/21-exists_natCast_mem-and-3-more.md#frag-e2ece18a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

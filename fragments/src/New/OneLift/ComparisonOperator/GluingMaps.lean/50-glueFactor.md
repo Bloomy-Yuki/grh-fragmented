@@ -37,10 +37,16 @@ content_hash: b943b6cefde7
 
 **Depends on:**
 - [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`splittingV`](11-splittingV.md#frag-d6b1297e)
 - [`glueLattice`](14-glueLattice.md#frag-af6a45a4)
 - [`firstFactorScale`](17-firstFactorScale.md#frag-be822ea9)
+- [`denominatorExponent`](../GluedForms.lean/11-denominatorExponent.md#frag-17a2e486) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`DividedLattice.weilScalar`](../GluedLattices.lean/17-DividedLattice.reducedInverse-and-1-more.md#frag-371fea57) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`congruenceGroup`](../GluedLattices.lean/22-congruenceGroup.md#frag-a74a697f) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 
 **Used by:**
 - [`glueFactor_ne_zero`](51-glueFactor_ne_zero.md#frag-bf2dfed0)
@@ -65,7 +71,7 @@ def glueFactor (i : ChoiceIndex j) : ℂ :=
   D.M ^ (splittingV j 1).denominatorExponent * (glueLattice j 1 i).weilScalar *
     Nat.card (splittingV j 1).congruenceGroup * firstFactorScale j
 ```
-<sub>`frag:6a0179f0` · L1084–1090 · uses [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`splittingV`](11-splittingV.md#frag-d6b1297e), [`glueLattice`](14-glueLattice.md#frag-af6a45a4), [`firstFactorScale`](17-firstFactorScale.md#frag-be822ea9)</sub>
+<sub>`frag:6a0179f0` · L1084–1090 · uses [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`splittingV`](11-splittingV.md#frag-d6b1297e), [`glueLattice`](14-glueLattice.md#frag-af6a45a4), [`firstFactorScale`](17-firstFactorScale.md#frag-be822ea9) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

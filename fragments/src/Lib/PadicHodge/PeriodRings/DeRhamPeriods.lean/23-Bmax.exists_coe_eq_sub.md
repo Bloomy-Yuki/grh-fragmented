@@ -43,6 +43,7 @@ content_hash: 9d633a8d7776
 - [`tau`](../Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`xi_mul_tau`](../Ainf.lean/13-xi_mul_tau.md#frag-3d54dbb4) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`Ainf.prime_xi`](../Ainf.lean/63-Ainf.prime_xi-and-1-more.md#frag-b7475a11) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`BdRPlus.exists_xi_pow_dvd_sub`](../CrystallineRings.lean/41-thetaBdR_algebraMap_BPlus-and-3-more.md#frag-4a9ec9af) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 
 **Used by:**
 - [`Bmax.fundamental_sequence_surjective`](25-Bmax.fundamental_sequence_surjective.md#frag-eb551786)
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
   simp [smul_def, Ainf.prime_xi.ne_zero, hr, ← IsScalarTower.algebraMap_apply, sub_eq_zero]
   ring
 ```
-<sub>`frag:f0a59455` · L423–435 · uses [`BdRPlus`](../CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`BdRPlus.exists_associated_xi_pow`](../CrystallineRings.lean/45-BdRPlus.exists_associated_xi_pow.md#frag-c774e14a), [`Bmax`](../CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`isUnit_coe_Bmax_of_dvd_mu`](22-isUnit_coe_Bmax_of_dvd_mu.md#frag-2ef14fc5), [`tau`](../Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`xi_mul_tau`](../Ainf.lean/13-xi_mul_tau.md#frag-3d54dbb4), [`BdR`](14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`Ainf.prime_xi`](../Ainf.lean/63-Ainf.prime_xi-and-1-more.md#frag-b7475a11)</sub>
+<sub>`frag:f0a59455` · L423–435 · uses [`BdRPlus`](../CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`BdRPlus.exists_associated_xi_pow`](../CrystallineRings.lean/45-BdRPlus.exists_associated_xi_pow.md#frag-c774e14a), [`Bmax`](../CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`isUnit_coe_Bmax_of_dvd_mu`](22-isUnit_coe_Bmax_of_dvd_mu.md#frag-2ef14fc5), [`tau`](../Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`xi_mul_tau`](../Ainf.lean/13-xi_mul_tau.md#frag-3d54dbb4), [`BdR`](14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`Ainf.prime_xi`](../Ainf.lean/63-Ainf.prime_xi-and-1-more.md#frag-b7475a11) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

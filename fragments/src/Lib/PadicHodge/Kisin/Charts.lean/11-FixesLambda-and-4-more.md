@@ -44,6 +44,7 @@ content_hash: 32633604ed78
 - [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791)
 - [`Ainf`, `theta`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Chart`](05-Chart.md#frag-d6ef49e9)
 
 **Used by:**
 - [`Lift.Chart.IsChartOf.dvd_extendToBPlus`](../../Crystalline/FixedRatios.lean/05-Lift.Chart.IsChartOf.dvd_extendToBPlus.md#frag-263f5faa) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
@@ -149,6 +150,7 @@ content_hash: 32633604ed78
 - [`instance : c.maxIdeal.IsMaximal`](23-instance-c.maxIdeal.IsMaximal.md#frag-a3a447f8)
 - [`instance : IsHausdorff c.maxIdeal Ainf`](27-instance-IsHausdorff-c.maxIdeal-Ainf.md#frag-56076920)
 - [`IsChartOf`](13-IsChartOf.md#frag-03e8c09a)
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`IsChartOf.exists_isPeriodMatrixOf`](../PeriodMatrixBasis.lean/40-IsChartOf.exists_isPeriodMatrixOf.md#frag-222f40f5) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`IsPeriodMatrix.exists_mul_smul_eq_of_fixesThetaZ`](../PeriodMatrixFrame.lean/12-IsPeriodMatrix.exists_mul_smul_eq_of_fixesThetaZ.md#frag-85c801dc) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
 <!-- /frag:links -->
@@ -193,7 +195,7 @@ namespace Chart
 A_inf. -/
 def S : Subalgebra (WittFq c.f) Ainf := c.seriesMap.range
 ```
-<sub>`frag:fd4ae1d1` · L256–262 · uses [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea)</sub>
+<sub>`frag:fd4ae1d1` · L256–262 · uses [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`Chart`](05-Chart.md#frag-d6ef49e9), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -215,7 +217,7 @@ TODO(agent): one line saying what this block is.
 /-- For a chart, the image z of the variable X, as an element of S. -/
 def z : c.S := ⟨c.seriesMap X, X, rfl⟩
 ```
-<sub>`frag:0af11d6a` · L265–266 · uses [`S`](#frag-fd4ae1d1)</sub>
+<sub>`frag:0af11d6a` · L265–266 · uses [`S`](#frag-fd4ae1d1), [`Chart`](05-Chart.md#frag-d6ef49e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -237,7 +239,7 @@ TODO(agent): one line saying what this block is.
 /-- For a chart, the ideal (p, z) of S, which is its maximal ideal. -/
 abbrev maxIdeal : Ideal c.S := span {↑p, c.z}
 ```
-<sub>`frag:150cb204` · L269–270 · uses [`S`](#frag-fd4ae1d1), [`z`](#frag-0af11d6a)</sub>
+<sub>`frag:150cb204` · L269–270 · uses [`S`](#frag-fd4ae1d1), [`Chart`](05-Chart.md#frag-d6ef49e9), [`z`](#frag-0af11d6a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -261,7 +263,7 @@ coordinate of the chart c. The two parts are `New.Lift.Chart.FixesThetaZ.fixesLa
 `New.Lift.Chart.FixesThetaZ.smul_theta_z`. -/
 abbrev FixesThetaZ (g : Gp p) : Prop := FixesLambda c.f g ∧ g • theta c.z = theta c.z
 ```
-<sub>`frag:762add4d` · L273–276 · uses [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`FixesLambda`](#frag-680346fe), [`theta`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`z`](#frag-0af11d6a)</sub>
+<sub>`frag:762add4d` · L273–276 · uses [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`FixesLambda`](#frag-680346fe), [`Chart`](05-Chart.md#frag-d6ef49e9), [`theta`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`z`](#frag-0af11d6a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

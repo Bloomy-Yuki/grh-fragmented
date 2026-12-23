@@ -38,6 +38,7 @@ content_hash: 4c9396d0f890
 **Depends on:**
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratCoordMatrixFin`](../Grading.lean/40-ratCoordMatrixFin.md#frag-48fe2e54) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`gram_mul_of_gram_eq`, `gram_inv_of_gram_eq`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-b3803452) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
@@ -69,7 +70,7 @@ end Space
 
 end
 ```
-<sub>`frag:3da78b38` · L189–199 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ratCoordMatrixFin`](../Grading.lean/40-ratCoordMatrixFin.md#frag-48fe2e54), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`gram_mul_of_gram_eq`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-b3803452), [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`gram_xFin_mul_eq_one`](05-mem_lattice-and-6-more.md#frag-9327fad9), [`gram_inv_of_gram_eq`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-9e132d70), [`gram_xFin`](../Grading.lean/43-gram_xFin.md#frag-ba9c5126)</sub>
+<sub>`frag:3da78b38` · L189–199 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ratCoordMatrixFin`](../Grading.lean/40-ratCoordMatrixFin.md#frag-48fe2e54), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`gram_mul_of_gram_eq`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-b3803452), [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`gram_xFin_mul_eq_one`](05-mem_lattice-and-6-more.md#frag-9327fad9), [`gram_inv_of_gram_eq`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-9e132d70) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

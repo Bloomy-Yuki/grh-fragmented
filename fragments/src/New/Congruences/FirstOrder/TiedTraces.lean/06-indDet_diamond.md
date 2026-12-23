@@ -38,9 +38,12 @@ content_hash: 25e31b8c39fd
 
 **Depends on:**
 - [`indDet`, `diamond`](04-indLine-and-2-more.md#frag-0fbaf2fc)
+- [`LocalChoice`](02-LocalChoice.md#frag-67c88107)
+- [`TaylorWilesPlaces`](../../../../Lib/GaloisRep/TaylorWiles.lean/02-TaylorWilesPlaces.md#frag-89eab70b) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`residueUnit`](../OnePrime.lean/29-residueUnit.md#frag-2f4f4748) · `src/New/Congruences/FirstOrder/OnePrime.lean`
 
 **Used by:**
+- [`exists_mul_traceElement_tameGenerator_eq_frob`](../AuxiliaryPrimeTie.lean/05-exists_mul_traceElement_tameGenerator_eq_frob.md#frag-64820d73) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
 - [`tameTrace_smul_eq_diamond_sub_one`](24-tameTrace_smul_eq_diamond_sub_one.md#frag-24460afc)
 <!-- /frag:links -->
 
@@ -61,7 +64,7 @@ end LocalChoice
 
 end New.Patching.TaylorWilesPlaces
 ```
-<sub>`frag:a83cb5b0` · L143–149 · uses [`indDet`](04-indLine-and-2-more.md#frag-0fbaf2fc), [`diamond`](04-indLine-and-2-more.md#frag-a9ca8906), [`residueUnit`](../OnePrime.lean/29-residueUnit.md#frag-2f4f4748)</sub>
+<sub>`frag:a83cb5b0` · L143–149 · uses [`indDet`](04-indLine-and-2-more.md#frag-0fbaf2fc), [`LocalChoice`](02-LocalChoice.md#frag-67c88107), [`TaylorWilesPlaces`](../../../../Lib/GaloisRep/TaylorWiles.lean/02-TaylorWilesPlaces.md#frag-89eab70b), [`diamond`](04-indLine-and-2-more.md#frag-a9ca8906), [`residueUnit`](../OnePrime.lean/29-residueUnit.md#frag-2f4f4748)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

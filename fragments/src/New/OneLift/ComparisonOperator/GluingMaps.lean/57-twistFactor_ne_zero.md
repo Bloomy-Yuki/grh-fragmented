@@ -37,6 +37,10 @@ content_hash: ad65741b329f
 
 **Depends on:**
 - [`twistFactor`](23-twistFactor.md#frag-8b8753ad)
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`periodLift`](53-periodLift.md#frag-d5a86e76)
 - [`twistFactor_smul_adjoint_glue_comp`](54-inner_periodLift-and-1-more.md#frag-a4377a90)
 - [`finrank_targetForms_ne_zero`](../../../Spanning/SecondMoment/SpanningTheorem.lean/19-finrank_targetForms_ne_zero.md#frag-0456148f) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
@@ -70,7 +74,7 @@ end New.Rows
 
 end
 ```
-<sub>`frag:9fba7815` · L1181–1191 · uses [`twistFactor`](23-twistFactor.md#frag-8b8753ad), [`periodLift`](53-periodLift.md#frag-d5a86e76), [`twistFactor_smul_adjoint_glue_comp`](54-inner_periodLift-and-1-more.md#frag-a4377a90), [`finrank_targetForms_ne_zero`](../../../Spanning/SecondMoment/SpanningTheorem.lean/19-finrank_targetForms_ne_zero.md#frag-0456148f), [`targetDim_eq_finrank_goodForms_spaceW`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/16-targetDim_eq_finrank_goodForms_spaceW.md#frag-c23bb9f7), [`periodLift_injective`](56-periodLift_injective.md#frag-f63d35ad)</sub>
+<sub>`frag:9fba7815` · L1181–1191 · uses [`twistFactor`](23-twistFactor.md#frag-8b8753ad), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`periodLift`](53-periodLift.md#frag-d5a86e76), [`twistFactor_smul_adjoint_glue_comp`](54-inner_periodLift-and-1-more.md#frag-a4377a90), [`finrank_targetForms_ne_zero`](../../../Spanning/SecondMoment/SpanningTheorem.lean/19-finrank_targetForms_ne_zero.md#frag-0456148f) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

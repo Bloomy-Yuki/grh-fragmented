@@ -38,6 +38,7 @@ content_hash: 117a764c59b0
 
 **Depends on:**
 - [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`signedSpace`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -77,7 +78,7 @@ lemma vacElem_apply_eq_prod_lineTheta
     exact ⟨y, (h y).trans (one_smul (G E s) _).symm⟩
   simpa using V.theta_omega_rho_vacElem_eq_prod_lineTheta h_one x
 ```
-<sub>`frag:463f6ead` · L187–197 · uses [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`signedSpace`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`lineTheta`](../AdelicRepresentation.lean/39-lineTheta.md#frag-d8377db7), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ratVectors`](../AdelicRepresentation.lean/21-ratVectors.md#frag-7be325d9), [`theta_omega_rho_vacElem_eq_prod_lineTheta`](06-theta_omega_rho_vacElem_eq_prod_lineTheta.md#frag-2c287c14)</sub>
+<sub>`frag:463f6ead` · L187–197 · uses [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`signedSpace`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`lineTheta`](../AdelicRepresentation.lean/39-lineTheta.md#frag-d8377db7), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ratVectors`](../AdelicRepresentation.lean/21-ratVectors.md#frag-7be325d9) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

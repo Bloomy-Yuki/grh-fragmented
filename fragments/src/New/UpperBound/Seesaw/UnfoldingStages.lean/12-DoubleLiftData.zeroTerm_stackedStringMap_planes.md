@@ -38,6 +38,8 @@ content_hash: 19fd96af66fb
 
 **Depends on:**
 - [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`, `heisenbergRep`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -51,15 +53,18 @@ content_hash: 19fd96af66fb
 - [`homZeroPart`](../EdgePairEvaluation.lean/46-homZeroPart-and-1-more.md#frag-31fc680b) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`homHeisenbergOp`](../../../../Lib/Weil/DualPair/WeilAction.lean/39-homHeisenbergOp.md#frag-f7046f21) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`stackedStringMap`](../EdgePairEvaluation.lean/40-stackedStringMap-and-1-more.md#frag-d489a311) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`kAdelic`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`Space.ratCoordMatrix`](../../../../Lib/Weil/Periods/Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6) · `src/Lib/Weil/Periods/Grading.lean`
 - [`constTerm`](../../../../Lib/Weil/Periods/ConstantTerm.lean/11-Space.ratParabolic-and-4-more.md#frag-a3054d9a) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`gradeOf`](../../../../Lib/Weil/Periods/Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
 - [`stringMap`](../../../../Lib/Weil/Periods/Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68) · `src/Lib/Weil/Periods/Grading.lean`
+- [`homTarget`](../../../../Lib/Weil/DualPair/MixedModel.lean/05-homTarget.md#frag-f0a1b357) · `src/Lib/Weil/DualPair/MixedModel.lean`
 - [`DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap`](07-DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap.md#frag-0b4ab8c2)
 - [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`adelicHeisenberg`](../../../../Lib/Weil/Construction/WeilData.lean/08-adelicHeisenberg.md#frag-1af19378) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`theta_rho`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/50-theta_rho-and-1-more.md#frag-e0459b52) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`zeroTerm_rho_iAdelic`, `zeroTerm_rho_kAdelic`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/05-zeroTerm_apply-and-2-more.md#frag-d93885cc) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`homBicharacter`](../../../../Lib/Weil/DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-791c3c51) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`homBicharacter_eq`](../../../../Lib/Weil/DualPair/WeilAction.lean/38-homBicharacter_eq-and-1-more.md#frag-fe92f672) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`formAdjoint_stackedStringMap_mul_stackedStringMap`](08-formAdjoint_stackedStringMap_mul_stackedStringMap.md#frag-cb157ea1)
@@ -108,7 +113,7 @@ lemma DoubleLiftData.zeroTerm_stackedStringMap_planes (D : DoubleLiftData X'' q 
       Y.constTerm Y'.gradeOf f (V'.ratCoordMatrix n⁻¹ * Y.stringMap Y') *
         Y'.constTerm Y''.gradeOf f' (Y'.stringMap Y'' * V'.ratCoordMatrix n) := by
 ```
-<sub>`frag:ad379ba5` · L417–442 · uses [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`arrowProduct`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-f41d76aa), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotent`](../../../../Lib/Weil/Periods/Grading.lean/06-unipotent.md#frag-2b9ea3db) +11 more</sub>
+<sub>`frag:ad379ba5` · L417–442 · uses [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`arrowProduct`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-f41d76aa) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -145,7 +150,7 @@ TODO(agent): one line saying what this block is.
   simp [D.constTerm_mul_constTerm_eq_inv_mul_zeroTerm hz hθ, stackedStringMap, Matrix.mul_sub,
     ← homHeisenbergOp_arrowProduct, formAdjoint_ratCoordMatrix_mul, GradeZeroPart.splitting]
 ```
-<sub>`frag:93dcb5d8` · L444–460 · uses [`DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap`](07-DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap.md#frag-0b4ab8c2), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`adelicHeisenberg`](../../../../Lib/Weil/Construction/WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`homZeroPart`](../EdgePairEvaluation.lean/46-homZeroPart-and-1-more.md#frag-31fc680b), [`theta_rho`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/50-theta_rho-and-1-more.md#frag-e0459b52), [`heisenbergRep`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c58946d9), [`homBicharacter`](../../../../Lib/Weil/DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-791c3c51) +7 more</sub>
+<sub>`frag:93dcb5d8` · L444–460 · uses [`DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap`](07-DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap.md#frag-0b4ab8c2), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`adelicHeisenberg`](../../../../Lib/Weil/Construction/WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`homZeroPart`](../EdgePairEvaluation.lean/46-homZeroPart-and-1-more.md#frag-31fc680b), [`theta_rho`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/50-theta_rho-and-1-more.md#frag-e0459b52), [`zeroTerm_rho_iAdelic`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/05-zeroTerm_apply-and-2-more.md#frag-d93885cc), [`zeroTerm_rho_kAdelic`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/05-zeroTerm_apply-and-2-more.md#frag-9a5a6ea0) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

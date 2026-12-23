@@ -37,6 +37,8 @@ content_hash: 321a7076c0b0
 
 **Depends on:**
 - [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.blockNumber`](02-New.blockNumber.md#frag-2191d953)
 - [`det_toSquareBlock_toBlocks₁₁`](15-det_toSquareBlock_toBlocks11.md#frag-6b840099)
 
@@ -62,7 +64,7 @@ lemma det_eq_det_toBlocks₁₁_mul (j : ℕ) {R : Type*} [CommRing R]
     fun a b hab ↦ hM (castSucc_lt_castSucc_iff.2 hab)
   simp [hM.det_fintype, prod_univ_castSucc, h_corner.det_fintype, det_toSquareBlock_toBlocks₁₁]
 ```
-<sub>`frag:518bc36e` · L216–223 · uses [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`New.blockNumber`](02-New.blockNumber.md#frag-2191d953), [`det_toSquareBlock_toBlocks₁₁`](15-det_toSquareBlock_toBlocks11.md#frag-6b840099)</sub>
+<sub>`frag:518bc36e` · L216–223 · uses [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.blockNumber`](02-New.blockNumber.md#frag-2191d953), [`det_toSquareBlock_toBlocks₁₁`](15-det_toSquareBlock_toBlocks11.md#frag-6b840099)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

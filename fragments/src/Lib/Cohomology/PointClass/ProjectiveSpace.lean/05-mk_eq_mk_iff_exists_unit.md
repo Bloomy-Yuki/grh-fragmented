@@ -37,6 +37,7 @@ content_hash: 97e06c9aae76
 **Source:** [`src/Lib/Cohomology/PointClass/ProjectiveSpace.lean` L93–97](../../../../../../src/Lib/Cohomology/PointClass/ProjectiveSpace.lean#L93-L97) · **File overview:** [ProjectiveSpace.lean](README.md)
 
 **Depends on:**
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`mk`](04-mk.md#frag-0f6f9461)
 
 **Used by:**
@@ -62,7 +63,7 @@ lemma mk_eq_mk_iff_exists_unit {hv : span (Set.range v) = ⊤} {hw : span (Set.r
     mk v hv = mk w hw ↔ ∃ u : Aˣ, u • v = w :=
   eq_comm.trans Quotient.eq
 ```
-<sub>`frag:f53fea60` · L93–97 · uses [`mk`](04-mk.md#frag-0f6f9461)</sub>
+<sub>`frag:f53fea60` · L93–97 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`mk`](04-mk.md#frag-0f6f9461)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

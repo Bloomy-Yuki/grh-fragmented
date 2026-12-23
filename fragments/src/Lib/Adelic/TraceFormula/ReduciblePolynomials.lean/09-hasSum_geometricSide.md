@@ -37,10 +37,11 @@ content_hash: 7c91d8192992
 
 **Depends on:**
 - [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`GInf`, `G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`geometricSide`](06-geometricSide.md#frag-145e3151)
-- [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`polyTerm`, `kernelTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-8be26b9c) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
 - [`summable_polyTerm`](../Convergence.lean/17-summable_polyTerm.md#frag-0fec8cd7) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
@@ -71,7 +72,7 @@ theorem hasSum_geometricSide (hB : 13 * Fintype.card n ^ 3 ≤ B) (he : IsCuspKe
     (φ : TestFunction (Gf E n)) :
     HasSum (fun R : E[X] ↦ V.geometricSide hB he {R} φ) (V.geometricSide hB he .univ φ) := by
 ```
-<sub>`frag:ffc50616` · L168–176 · uses [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`geometricSide`](06-geometricSide.md#frag-145e3151)</sub>
+<sub>`frag:ffc50616` · L168–176 · uses [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`geometricSide`](06-geometricSide.md#frag-145e3151), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +114,7 @@ TODO(agent): one line saying what this block is.
       ⟨D, .of_forall fun F ↦ .of_forall fun x ↦ hD x F⟩ (.of_forall h_pointwise)
   exact h_limit.congr fun F ↦ V.geometricSide_coe_finset hB he F φ
 ```
-<sub>`frag:3b15d3d1` · L178–199 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`polyTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-8be26b9c), [`summable_polyTerm`](../Convergence.lean/17-summable_polyTerm.md#frag-0fec8cd7), [`kernelTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-3491d5b0), [`exists_norm_tsum_polyTerm_le`](../Convergence.lean/21-exists_norm_tsum_polyTerm_le.md#frag-e6ce01fb), [`geometricSide`](06-geometricSide.md#frag-145e3151), [`integrable_tsum_polyTerm`](05-measurable_tsum_polyTerm-and-1-more.md#frag-3b6fb6c8) +1 more</sub>
+<sub>`frag:3b15d3d1` · L178–199 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`polyTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-8be26b9c), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`summable_polyTerm`](../Convergence.lean/17-summable_polyTerm.md#frag-0fec8cd7), [`kernelTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-3491d5b0), [`exists_norm_tsum_polyTerm_le`](../Convergence.lean/21-exists_norm_tsum_polyTerm_le.md#frag-e6ce01fb) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

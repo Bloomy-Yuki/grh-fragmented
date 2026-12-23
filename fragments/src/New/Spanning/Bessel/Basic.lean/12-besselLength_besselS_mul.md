@@ -36,6 +36,8 @@ content_hash: a8ea6098da9c
 **Source:** [`src/New/Spanning/Bessel/Basic.lean` L157–158](../../../../../../src/New/Spanning/Bessel/Basic.lean#L157-L158) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
+- [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`besselLength`](02-besselLength.md#frag-39c24e8b)
 
 **Used by:**
@@ -58,7 +60,7 @@ content_hash: a8ea6098da9c
 lemma besselLength_besselS_mul (hs : s ∈ besselS) : besselLength (s * y) = besselLength y :=
   (Equiv.mulRight ⟨s, hs⟩).iInf_congr (by simp [mul_assoc])
 ```
-<sub>`frag:9759d125` · L157–158 · uses [`besselLength`](02-besselLength.md#frag-39c24e8b)</sub>
+<sub>`frag:9759d125` · L157–158 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`besselLength`](02-besselLength.md#frag-39c24e8b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

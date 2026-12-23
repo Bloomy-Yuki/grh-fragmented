@@ -37,6 +37,7 @@ content_hash: b0d537f6d5ce
 
 **Depends on:**
 - [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finitePart`](45-finitePart.md#frag-ed11d073)
 
 **Used by:**
@@ -76,7 +77,7 @@ content_hash: b0d537f6d5ce
 @[simp]
 lemma vacElem_mem_finitePart : V.vacElem ∈ V.finitePart := subset_span ⟨0, by simp⟩
 ```
-<sub>`frag:5e037009` · L885–886 · uses [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`finitePart`](45-finitePart.md#frag-ed11d073)</sub>
+<sub>`frag:5e037009` · L885–886 · uses [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`finitePart`](45-finitePart.md#frag-ed11d073)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

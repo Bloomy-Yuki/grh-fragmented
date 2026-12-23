@@ -37,6 +37,7 @@ content_hash: 51747c9b8c96
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`taylorScale`](04-Parameters.resolutionForms-and-2-more.md#frag-d46697b1)
 - [`norm_taylorScale_eq_one_of_not_dvd`](10-norm_taylorScale_eq_one_of_not_dvd.md#frag-d1949a57)
@@ -62,7 +63,7 @@ lemma norm_taylorScale (D : Data P) (h_nonsplit : chiK P.d p ≠ 1) :
     ‖(D.taylorScale : ℂ_[p])‖ = 1 :=
   D.norm_taylorScale_eq_one_of_not_dvd (D.not_dvd_q₁_mul_M h_nonsplit)
 ```
-<sub>`frag:9748fd59` · L231–235 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`taylorScale`](04-Parameters.resolutionForms-and-2-more.md#frag-d46697b1), [`norm_taylorScale_eq_one_of_not_dvd`](10-norm_taylorScale_eq_one_of_not_dvd.md#frag-d1949a57), [`not_dvd_q₁_mul_M`](08-not_dvd_q1_mul_M.md#frag-91c7d385)</sub>
+<sub>`frag:9748fd59` · L231–235 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`taylorScale`](04-Parameters.resolutionForms-and-2-more.md#frag-d46697b1), [`norm_taylorScale_eq_one_of_not_dvd`](10-norm_taylorScale_eq_one_of_not_dvd.md#frag-d1949a57), [`not_dvd_q₁_mul_M`](08-not_dvd_q1_mul_M.md#frag-91c7d385)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

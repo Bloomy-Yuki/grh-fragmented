@@ -38,14 +38,17 @@ content_hash: 8a03d4d50d22
 
 **Depends on:**
 - [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaObject`, `groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) · `src/Lib/General/Geometry/LineBundles.lean`
-- [`groupScheme`, `ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`IsLinear`](../../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-2ba19d7d) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`pull`](../../../General/Geometry/LineBundles.lean/48-pull.md#frag-5bdba080) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`lineBundle`](../../ThetaModuli/ThetaFamilyRigidity.lean/06-lineBundle.md#frag-37052a5c) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`IsTwistedReduction`](23-IsTwistedReduction.md#frag-c06fcb71)
 - [`exists_isPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/17-exists_isPullbackAlong.md#frag-dc0b05a4) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`exists_isTwistedReduction`](24-exists_isTwistedReduction.md#frag-d2ae276c)
+- [`IsTwistedReduction.pull_picClass_eq_nsmul`](25-IsTwistedReduction.pull_picClass_eq_nsmul.md#frag-21dfb5fd)
 - [`isIsogeny_of_locallyQuasiFinite`](../../AbelianScheme/IsogenyFlatness.lean/10-isIsogeny_of_locallyQuasiFinite.md#frag-09cc8e9d) · `src/Lib/Shimura/AbelianScheme/IsogenyFlatness.lean`
 - [`Variety.locallyQuasiFinite_of_pull_picClass`](../../AbelianScheme/Pairings.lean/02-Variety.locallyQuasiFinite_of_pull_picClass.md#frag-0fd86376) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
 - [`isProjEmbedding`](../../ThetaModuli/ThetaFamilyRigidity.lean/07-isProjEmbedding.md#frag-27afe01b) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
@@ -77,7 +80,7 @@ lemma exists_isTwistedReduction_isIsogeny [IsAlgClosed k] (hπ : Function.Surjec
       (g : x₀.groupScheme ⟶ x.groupScheme), IsTwistedReduction hx₀ hx ψ g ∧
         pull g.left x.lineBundle.picClass = M • x₀.lineBundle.picClass ∧ IsIsogeny g := by
 ```
-<sub>`frag:7f307cf9` · L688–700 · uses [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`IsLinear`](../../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-2ba19d7d), [`pull`](../../../General/Geometry/LineBundles.lean/48-pull.md#frag-5bdba080), [`lineBundle`](../../ThetaModuli/ThetaFamilyRigidity.lean/06-lineBundle.md#frag-37052a5c), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`IsTwistedReduction`](23-IsTwistedReduction.md#frag-c06fcb71)</sub>
+<sub>`frag:7f307cf9` · L688–700 · uses [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`IsLinear`](../../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-2ba19d7d), [`pull`](../../../General/Geometry/LineBundles.lean/48-pull.md#frag-5bdba080) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +115,7 @@ TODO(agent): one line saying what this block is.
 
 end TwistedReduction
 ```
-<sub>`frag:b8a41217` · L702–716 · uses [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`exists_isPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/17-exists_isPullbackAlong.md#frag-dc0b05a4), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`IsTwistedReduction`](23-IsTwistedReduction.md#frag-c06fcb71), [`exists_isTwistedReduction`](24-exists_isTwistedReduction.md#frag-d2ae276c), [`IsLinear`](../../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-2ba19d7d) +5 more</sub>
+<sub>`frag:b8a41217` · L702–716 · uses [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`exists_isPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/17-exists_isPullbackAlong.md#frag-dc0b05a4), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`IsTwistedReduction`](23-IsTwistedReduction.md#frag-c06fcb71) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

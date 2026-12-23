@@ -37,6 +37,7 @@ content_hash: cf5d0fd5de36
 
 **Depends on:**
 - [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`torsionValue_comp_isogeny`](10-torsionValue_mul-and-3-more.md#frag-5545590e)
 - [`isIsogeny_two`](../Doubling.lean/02-isIsogeny_two-and-2-more.md#frag-4819709e) · `src/Lib/CM/Integrality/Doubling.lean`
 - [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
@@ -65,7 +66,7 @@ lemma torsionValue_two_mul (G : ℂ → ℂ) (u : ℂ) :
     C.torsionValue 1 G (2 * u) = C.torsionValue 4 (fun z : ℂ ↦ G (2 * z)) u :=
   (C.torsionValue_comp_isogeny C.isIsogeny_two 1 G u).symm
 ```
-<sub>`frag:5dec7f6b` · L319–323 · uses [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c), [`torsionValue_comp_isogeny`](10-torsionValue_mul-and-3-more.md#frag-5545590e), [`isIsogeny_two`](../Doubling.lean/02-isIsogeny_two-and-2-more.md#frag-4819709e)</sub>
+<sub>`frag:5dec7f6b` · L319–323 · uses [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`torsionValue_comp_isogeny`](10-torsionValue_mul-and-3-more.md#frag-5545590e), [`isIsogeny_two`](../Doubling.lean/02-isIsogeny_two-and-2-more.md#frag-4819709e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ lemma torsionValue_theta_two_mul [PrimeSevenModEight d] (u : ℂ) :
   simp only [torsionValue_eq, theta_two_mul]
   ring
 ```
-<sub>`frag:2cf4a20c` · L326–332 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`torsionValue_two_mul`](#frag-5dec7f6b), [`torsionValue_eq`](09-torsionValue_eq.md#frag-a1b448d4), [`theta_two_mul`](../Doubling.lean/05-theta_two_mul.md#frag-98caa7cb)</sub>
+<sub>`frag:2cf4a20c` · L326–332 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`torsionValue_two_mul`](#frag-5dec7f6b), [`torsionValue_eq`](09-torsionValue_eq.md#frag-a1b448d4), [`theta_two_mul`](../Doubling.lean/05-theta_two_mul.md#frag-98caa7cb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

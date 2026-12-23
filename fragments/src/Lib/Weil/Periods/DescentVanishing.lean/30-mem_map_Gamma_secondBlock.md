@@ -41,6 +41,7 @@ content_hash: ed75c262d5b2
 - [`secondBlock`, `firstFrame`](19-firstFrame-and-5-more.md#frag-ed8b303e)
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`mem_range_secondBlock`](21-mem_range_secondBlock.md#frag-53d0c837)
 - [`adeleMatrix_ratEmbed`](../../../Adelic/Adeles/StrongApproximation.lean/03-adeleMatrix_ratEmbed.md#frag-52db25eb) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -67,7 +68,7 @@ lemma mem_map_Gamma_secondBlock (k : G E (1 : n → ℤˣ)) :
         (γ : Matrix n n E) * inclMatrix E (o ∘ .inl) = inclMatrix E (o ∘ .inl) ∧
           (stdSpace E n).ratEmbed γ = k := by
 ```
-<sub>`frag:0bd5600c` · L640–646 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`secondBlock`](19-firstFrame-and-5-more.md#frag-ed8b303e), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
+<sub>`frag:0bd5600c` · L640–646 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`secondBlock`](19-firstFrame-and-5-more.md#frag-ed8b303e), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +99,7 @@ TODO(agent): one line saying what this block is.
   · rintro ⟨γ, hγ, rfl⟩
     exact ⟨(h_fix γ).2 hγ, γ, rfl⟩
 ```
-<sub>`frag:75f4921c` · L648–658 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`secondBlock`](19-firstFrame-and-5-more.md#frag-ed8b303e), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`mem_range_secondBlock`](21-mem_range_secondBlock.md#frag-53d0c837), [`adeleMatrix_ratEmbed`](../../../Adelic/Adeles/StrongApproximation.lean/03-adeleMatrix_ratEmbed.md#frag-52db25eb), [`firstFrame`](19-firstFrame-and-5-more.md#frag-6064eafe), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) +1 more</sub>
+<sub>`frag:75f4921c` · L648–658 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`secondBlock`](19-firstFrame-and-5-more.md#frag-ed8b303e), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`mem_range_secondBlock`](21-mem_range_secondBlock.md#frag-53d0c837), [`adeleMatrix_ratEmbed`](../../../Adelic/Adeles/StrongApproximation.lean/03-adeleMatrix_ratEmbed.md#frag-52db25eb), [`firstFrame`](19-firstFrame-and-5-more.md#frag-6064eafe), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

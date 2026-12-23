@@ -52,6 +52,7 @@ content_hash: 2375ed838458
 - [`FitsParams.isJointHarmonic_productOfMinors`](50-FitsParams.isJointHarmonic_productOfMinors.md#frag-791f3a1d)
 - [`fockPoly_highestVector`](47-fockPoly_highestVector.md#frag-29489dfb)
 - [`FitsParams.lowestKType_eq_staircaseWeight`](49-FitsParams.lowestKType_eq_staircaseWeight.md#frag-27cbd4ef)
+- [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
 - [`FitsParams.isEdge`](52-FitsParams.isEdge.md#frag-50f5d6ab)
@@ -88,7 +89,7 @@ lemma FitsParams.exists_isJointHarmonic (O : DescentPair E r n) {l : InfinitePla
   ⟨⟨O.productOfMinors, h_fits.isJointHarmonic_productOfMinors, O.fockPoly_highestVector⟩,
     h_fits.lowestKType_eq_staircaseWeight⟩
 ```
-<sub>`frag:0e8e2965` · L1036–1056 · uses [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`FitsParams`](38-FitsParams.md#frag-021606db), [`IsJointHarmonic`](../../../../Lib/DiscreteSeries/Theta/FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c), [`FockDualPair.std`](../../../../Lib/DiscreteSeries/Theta/FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-37829be6), [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2), [`paramV`](36-paramV.md#frag-01c13f1b), [`fockPoly`](20-fockPoly-and-6-more.md#frag-304f8f37), [`highestVector`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-32a53e4a) +7 more</sub>
+<sub>`frag:0e8e2965` · L1036–1056 · uses [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`FitsParams`](38-FitsParams.md#frag-021606db), [`IsJointHarmonic`](../../../../Lib/DiscreteSeries/Theta/FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c), [`FockDualPair.std`](../../../../Lib/DiscreteSeries/Theta/FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-37829be6), [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2), [`paramV`](36-paramV.md#frag-01c13f1b), [`fockPoly`](20-fockPoly-and-6-more.md#frag-304f8f37), [`highestVector`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-32a53e4a) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

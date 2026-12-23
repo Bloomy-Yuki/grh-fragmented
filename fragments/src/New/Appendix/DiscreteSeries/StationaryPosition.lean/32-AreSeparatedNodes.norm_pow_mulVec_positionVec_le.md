@@ -39,6 +39,7 @@ content_hash: 29b68b9a469c
 **Depends on:**
 - [`AreSeparatedNodes`](11-AreSeparatedNodes.md#frag-d54c2c4e)
 - [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353) · `src/Lib/General/LinearAlgebra/MatricesNearIdentity.lean`
 - [`positionVec`](17-positionVec-and-1-more.md#frag-07978332)
 - [`positionVec_apply_inl`](18-positionVec_apply_inl.md#frag-a9f52557)
@@ -47,7 +48,8 @@ content_hash: 29b68b9a469c
 - [`abs_polyVec_le`](15-abs_polyVec_le.md#frag-c87a4450)
 - [`positionVec_apply_inr`](19-positionVec_apply_inr.md#frag-518f7d3a)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsSteep.exists_isStationary`](35-IsSteep.exists_isStationary.md#frag-d5c6be1e)
 <!-- /frag:links -->
 
 <a id="frag-8c5fd13b"></a>
@@ -71,7 +73,7 @@ lemma AreSeparatedNodes.norm_pow_mulVec_positionVec_le (h : AreSeparatedNodes μ
     {a : ℕ} (ha : a ≤ 2 * d) (i : n) :
     ‖(intDiagonal l.lowestKType ^ a *ᵥ (positionVec e μ μ' d).col 0) i‖ ≤ D ^ L := by
 ```
-<sub>`frag:8c5fd13b` · L677–687 · uses [`AreSeparatedNodes`](11-AreSeparatedNodes.md#frag-d54c2c4e), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353), [`positionVec`](17-positionVec-and-1-more.md#frag-07978332)</sub>
+<sub>`frag:8c5fd13b` · L677–687 · uses [`AreSeparatedNodes`](11-AreSeparatedNodes.md#frag-d54c2c4e), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353), [`positionVec`](17-positionVec-and-1-more.md#frag-07978332)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +100,7 @@ TODO(agent): one line saying what this block is.
       simpa [pow_mul_polyVec] using h.abs_polyVec_le hL ha i
     simpa [diagonal_pow, mulVec_diagonal, positionVec_apply_inr, hi] using h_bound
 ```
-<sub>`frag:11382808` · L689–695 · uses [`positionVec_apply_inl`](18-positionVec_apply_inl.md#frag-a9f52557), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`polyVec`](03-polyVec-and-2-more.md#frag-67a1d91e), [`pow_mul_polyVec`](04-mul_polyVec-and-7-more.md#frag-ca28291e), [`abs_polyVec_le`](15-abs_polyVec_le.md#frag-c87a4450), [`positionVec_apply_inr`](19-positionVec_apply_inr.md#frag-518f7d3a)</sub>
+<sub>`frag:11382808` · L689–695 · uses [`positionVec_apply_inl`](18-positionVec_apply_inl.md#frag-a9f52557), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`polyVec`](03-polyVec-and-2-more.md#frag-67a1d91e), [`pow_mul_polyVec`](04-mul_polyVec-and-7-more.md#frag-ca28291e), [`abs_polyVec_le`](15-abs_polyVec_le.md#frag-c87a4450), [`positionVec_apply_inr`](19-positionVec_apply_inr.md#frag-518f7d3a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

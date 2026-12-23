@@ -37,7 +37,9 @@ content_hash: 10e64d1c2d44
 
 **Depends on:**
 - [`CMLattice.latticeModule`](02-CMLattice.latticeModule.md#frag-6a5fcd20)
+- [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`QuadField.scaledIdeal`](03-QuadField.scaledIdeal.md#frag-333f8d6b)
+- [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 - [`QuadField.mem_scaledIdeal`](04-QuadField.mem_scaledIdeal.md#frag-24514f21)
 
@@ -63,7 +65,7 @@ def QuadField.latticeEquiv (h : latticeModule C = scaledIdeal d x) : x.2 ≃+ C.
     ⟨fun y z hyz ↦ Subtype.ext (by simpa using congrArg Subtype.val hyz),
       fun z ↦ by simpa [mem_scaledIdeal, Subtype.ext_iff] using h.le z.2⟩
 ```
-<sub>`frag:69705fff` · L277–284 · uses [`CMLattice.latticeModule`](02-CMLattice.latticeModule.md#frag-6a5fcd20), [`QuadField.scaledIdeal`](03-QuadField.scaledIdeal.md#frag-333f8d6b), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`QuadField.mem_scaledIdeal`](04-QuadField.mem_scaledIdeal.md#frag-24514f21)</sub>
+<sub>`frag:69705fff` · L277–284 · uses [`CMLattice.latticeModule`](02-CMLattice.latticeModule.md#frag-6a5fcd20), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField.scaledIdeal`](03-QuadField.scaledIdeal.md#frag-333f8d6b), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`QuadField.mem_scaledIdeal`](04-QuadField.mem_scaledIdeal.md#frag-24514f21)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,7 +39,7 @@ content_hash: 68a446fde5e9
 **Depends on:**
 - [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`vanishingAbove`](../NeighbourLattice.lean/29-scalingUnitary-and-1-more.md#frag-4a6be6bd) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`neighbourTranslation`](../NeighbourLattice.lean/09-neighbourAxis-and-4-more.md#frag-22d22ef7) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
@@ -79,7 +79,7 @@ lemma star_neighbourTranslation_dotProduct_eq_zero (hπ : IsSplitSquarefree P (N
     smul_dotProduct,
     ← dotProduct_smul, mem_vanishingAbove.1 hx, dotProduct_zero]
 ```
-<sub>`frag:12348647` · L114–130 · uses [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`vanishingAbove`](../NeighbourLattice.lean/29-scalingUnitary-and-1-more.md#frag-4a6be6bd), [`neighbourTranslation`](../NeighbourLattice.lean/09-neighbourAxis-and-4-more.md#frag-22d22ef7), [`idem_conjClosure_smul_neighbourTranslation`](../NeighbourLattice.lean/49-idem_conjClosure_smul_neighbourTranslation.md#frag-09e66eed), [`star_idem_conjClosure`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/10-Gf.mem_stdLevel_iff_of_supportedOn-and-1-more.md#frag-4c652384) +1 more</sub>
+<sub>`frag:12348647` · L114–130 · uses [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`vanishingAbove`](../NeighbourLattice.lean/29-scalingUnitary-and-1-more.md#frag-4a6be6bd), [`neighbourTranslation`](../NeighbourLattice.lean/09-neighbourAxis-and-4-more.md#frag-22d22ef7), [`idem_conjClosure_smul_neighbourTranslation`](../NeighbourLattice.lean/49-idem_conjClosure_smul_neighbourTranslation.md#frag-09e66eed) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: aaf52573b8b4
 
 **Depends on:**
 - [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`SplitTameChar`](../SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`evalPlaces`](../../../Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 - [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`finIdeleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/11-instance-IsCMField-E-IsStarStable-O-E-and-1-more.md#frag-e74ff80c) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
@@ -70,7 +71,7 @@ lemma exists_idele_star_eq_uniformizer :
       evalPlaces 𝔠.ramifiedPlaces (star c.val) = (ϖ : (LocProd 𝔠.ramifiedPlaces)ˣ).val ∧
       finIdeleAbs c⁻¹ = ∏ i : 𝔠.ramifiedPlaces, ↑i.val.q := by
 ```
-<sub>`frag:b53ae7ff` · L446–453 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`evalPlaces`](../../../Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50), [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`finIdeleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/11-instance-IsCMField-E-IsStarStable-O-E-and-1-more.md#frag-e74ff80c)</sub>
+<sub>`frag:b53ae7ff` · L446–453 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`SplitTameChar`](../SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`evalPlaces`](../../../Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50), [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`finIdeleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/11-instance-IsCMField-E-IsStarStable-O-E-and-1-more.md#frag-e74ff80c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +107,7 @@ end New.Exchange
 
 end
 ```
-<sub>`frag:f7f93260` · L455–470 · uses [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`star_locIdele`](../../Local/ArtinMap.lean/02-star_locIdele.md#frag-02f0f5a0), [`evalAt_apply`](../../../Adelic/Adeles/Basic.lean/09-evalAt_apply.md#frag-97aeba03), [`locIdele_apply_of_ne`](../../Places/Ideles.lean/03-locIdele_apply_self-and-9-more.md#frag-c81de4d5), [`evalPlaces`](../../../Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50), [`norm_locField_eq_q_zpow`](../../../Adelic/Adeles/IdeleModulus.lean/08-v_uniformizer_inv_mul_le_one_iff-and-1-more.md#frag-cbc0da02)</sub>
+<sub>`frag:f7f93260` · L455–470 · uses [`SplitTameChar`](../SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`star_locIdele`](../../Local/ArtinMap.lean/02-star_locIdele.md#frag-02f0f5a0), [`evalAt_apply`](../../../Adelic/Adeles/Basic.lean/09-evalAt_apply.md#frag-97aeba03), [`locIdele_apply_of_ne`](../../Places/Ideles.lean/03-locIdele_apply_self-and-9-more.md#frag-c81de4d5), [`evalPlaces`](../../../Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50), [`norm_locField_eq_q_zpow`](../../../Adelic/Adeles/IdeleModulus.lean/08-v_uniformizer_inv_mul_le_one_iff-and-1-more.md#frag-cbc0da02)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

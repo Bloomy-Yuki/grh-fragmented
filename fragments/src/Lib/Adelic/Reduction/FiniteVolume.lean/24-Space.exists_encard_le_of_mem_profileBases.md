@@ -41,8 +41,10 @@ content_hash: 5a24ea96487c
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`profileBases`, `dyadicDiag`](../MinkowskiTheorems.lean/08-dyadicDiag-and-1-more.md#frag-009a69af) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
 - [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`toRatCoords`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-239b4619) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`encard_le_of_dyadic_box`](../MinkowskiTheorems.lean/29-encard_le_of_dyadic_box.md#frag-90e6034d) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
+- [`IsCompact.image_of_continuous`](../../../General/Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-243c521d) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
 - [`Space.lintegral_encard_ne_top`](25-Space.lintegral_encard_ne_top.md#frag-83e4e697)
@@ -70,7 +72,7 @@ lemma Space.exists_encard_le_of_mem_profileBases {t : Type*} [Fintype t] {M : Se
       {ξ : Matrix n t E | (V.toRatCoords g).val⁻¹.val * ξ.map toAdele ∈ Ω}.encard ≤
         C * (2 ^ (numInfPlaces E * ∑ p : t × n, (-x p.2).toNat)) ^ 2 := by
 ```
-<sub>`frag:ccd57339` · L718–729 · uses [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`profileBases`](../MinkowskiTheorems.lean/08-dyadicDiag-and-1-more.md#frag-009a69af), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`toRatCoords`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-239b4619), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
+<sub>`frag:ccd57339` · L718–729 · uses [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`profileBases`](../MinkowskiTheorems.lean/08-dyadicDiag-and-1-more.md#frag-009a69af), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`toRatCoords`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-239b4619), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +106,7 @@ TODO(agent): one line saying what this block is.
   refine ⟨(A, η), ⟨hY, hξ⟩, funext fun p ↦ ?_⟩
   simp [A, η, Core.dyadicDiag, move, toRatCoords, ← Matrix.map_mul, ← map_inv, Matrix.mul_assoc]
 ```
-<sub>`frag:1240f2e5` · L731–744 · uses [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`encard_le_of_dyadic_box`](../MinkowskiTheorems.lean/29-encard_le_of_dyadic_box.md#frag-90e6034d), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`dyadicDiag`](../MinkowskiTheorems.lean/08-dyadicDiag-and-1-more.md#frag-9adb6295), [`toRatCoords`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-239b4619)</sub>
+<sub>`frag:1240f2e5` · L731–744 · uses [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`encard_le_of_dyadic_box`](../MinkowskiTheorems.lean/29-encard_le_of_dyadic_box.md#frag-90e6034d), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`dyadicDiag`](../MinkowskiTheorems.lean/08-dyadicDiag-and-1-more.md#frag-9adb6295), [`toRatCoords`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-239b4619), [`IsCompact.image_of_continuous`](../../../General/Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-243c521d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

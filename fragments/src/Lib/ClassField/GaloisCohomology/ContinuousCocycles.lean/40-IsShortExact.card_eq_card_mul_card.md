@@ -38,10 +38,13 @@ content_hash: 71b764da6b3e
 
 **Depends on:**
 - [`Hom`, `IsShortExact`](30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-67267190)
+- [`New.DiscreteModule`](28-New.DiscreteModule.md#frag-67c35618)
 - [`card_eq_mul_of_exact`](39-card_eq_mul_of_exact.md#frag-cadc4e60)
 
 **Used by:**
+- [`New.IsLargeLevel.SplitPlaces.card_trivialised_eq_of_map_range_eq_top`](../../GreenbergWiles/CocycleCounts.lean/17-New.IsLargeLevel.SplitPlaces.card_trivialised_eq_of_map_rang.md#frag-34038359) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
 - [`hasFewCocycles_of_isShortExact`](../../GreenbergWiles/SplitPrimeReciprocity.lean/11-hasFewCocycles_of_isShortExact.md#frag-42d0c163) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
+- [`card_mul_card_le_of_le_pairingAnnihilator`](../../LocalDuality/DualityInequality.lean/06-card_mul_card_le_of_le_pairingAnnihilator.md#frag-ad1bed37) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 <!-- /frag:links -->
 
 <a id="frag-51df26b0"></a>
@@ -64,7 +67,7 @@ lemma IsShortExact.card_eq_card_mul_card {ι : M.Hom N} (h : M.IsShortExact ι �
     card_eq_mul_of_exact (ι : M →+ N) (π : N →+ P) h_inj h_exact ⊤
   rwa [comap_top, map_top_of_surjective (π : N →+ P) h_surj, card_top, card_top, card_top] at h_card
 ```
-<sub>`frag:51df26b0` · L742–751 · uses [`Hom`](30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-67267190), [`IsShortExact`](30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eb1cf2b7), [`card_eq_mul_of_exact`](39-card_eq_mul_of_exact.md#frag-cadc4e60)</sub>
+<sub>`frag:51df26b0` · L742–751 · uses [`Hom`](30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-67267190), [`New.DiscreteModule`](28-New.DiscreteModule.md#frag-67c35618), [`IsShortExact`](30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eb1cf2b7), [`card_eq_mul_of_exact`](39-card_eq_mul_of_exact.md#frag-cadc4e60)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

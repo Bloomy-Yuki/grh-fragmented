@@ -39,6 +39,7 @@ content_hash: 46a0e638a79e
 
 **Depends on:**
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`upOperator`](15-upOperator.md#frag-1ac6c8aa)
 - [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932)
 
@@ -62,7 +63,7 @@ lemma commute_upOperator {T : Module.End ℂ π}
     (hT : ∀ g : GL (n ⊕ Unit) (LocProd P), Commute T (π.ρ g)) : Commute T (upOperator π) :=
   (hT _).mul_right (Commute.sum_right _ _ _ fun _ _ ↦ (hT _).smul_right _)
 ```
-<sub>`frag:49b17b74` · L603–607 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`upOperator`](15-upOperator.md#frag-1ac6c8aa)</sub>
+<sub>`frag:49b17b74` · L603–607 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`upOperator`](15-upOperator.md#frag-1ac6c8aa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +87,7 @@ lemma scalar_commute_upOperator (x : (O (F := LocProd P))ˣ) :
   simp [upOperator, commute_iff_eq, mul_sum, sum_mul, ← map_mul, map_scalar,
     GeneralLinearGroup.scalar_commute]
 ```
-<sub>`frag:852559e8` · L610–613 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932), [`upOperator`](15-upOperator.md#frag-1ac6c8aa)</sub>
+<sub>`frag:852559e8` · L610–613 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932), [`upOperator`](15-upOperator.md#frag-1ac6c8aa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

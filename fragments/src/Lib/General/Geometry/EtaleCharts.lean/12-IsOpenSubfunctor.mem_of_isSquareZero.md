@@ -37,9 +37,9 @@ content_hash: 25e3593668d8
 **Source:** [`src/Lib/General/Geometry/EtaleCharts.lean` L295–309](../../../../../../src/Lib/General/Geometry/EtaleCharts.lean#L295-L309) · **File overview:** [EtaleCharts.lean](README.md)
 
 **Depends on:**
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa)
 - [`IsSquareZero`](06-IsSquareZero-and-2-more.md#frag-77c70d27)
-- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
 - [`preimage_lift_le_preimage_scaledGraph`](../../../Cohomology/Hodge/FixedPointFormula.lean/13-preimage_lift_le_preimage_scaledGraph.md#frag-dc8f4d2b) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
@@ -60,7 +60,7 @@ extension `φ` (a surjection whose kernel has square zero) does. -/
 lemma IsOpenSubfunctor.mem_of_isSquareZero (φ : A ⟶ B) (hV : IsOpenSubfunctor V)
     (hφ : IsSquareZero φ) (x : X.obj A) (hx : X.map φ x ∈ V B) : x ∈ V A := by
 ```
-<sub>`frag:119e8c0b` · L295–298 · uses [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa), [`IsSquareZero`](06-IsSquareZero-and-2-more.md#frag-77c70d27)</sub>
+<sub>`frag:119e8c0b` · L295–298 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa), [`IsSquareZero`](06-IsSquareZero-and-2-more.md#frag-77c70d27)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

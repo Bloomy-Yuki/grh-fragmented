@@ -36,6 +36,7 @@ content_hash: 07d428651b28
 **Source:** [`src/New/Spanning/RemainingTerms/SiegelLemma.lean` L263–275](../../../../../../src/New/Spanning/RemainingTerms/SiegelLemma.lean#L263-L275) · **File overview:** [SiegelLemma.lean](README.md)
 
 **Depends on:**
+- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`sublatticeDiscriminant`](09-sublatticeDiscriminant-and-1-more.md#frag-49316d17)
 - [`exists_finAdeleMatrix_mul_eq_sublatticeBasis_mul`](10-exists_finAdeleMatrix_mul_eq_sublatticeBasis_mul.md#frag-9b79dbba)
@@ -70,7 +71,7 @@ lemma sublatticeDiscriminant_pos (hLH : L * H = 1) {V : Submodule E (σ → E)}
   refine (Real.sqrt_nonneg _).lt_of_ne' fun h_zero : sublatticeDiscriminant hLH V = 0 ↦ hx_det ?_
   simpa [h_zero] using h_sq.symm
 ```
-<sub>`frag:60d9ea7b` · L263–275 · uses [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`sublatticeDiscriminant`](09-sublatticeDiscriminant-and-1-more.md#frag-49316d17), [`exists_finAdeleMatrix_mul_eq_sublatticeBasis_mul`](10-exists_finAdeleMatrix_mul_eq_sublatticeBasis_mul.md#frag-9b79dbba), [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`sublatticeDiscriminant_sq_mul_genIndex_sq`](11-sublatticeDiscriminant_sq_mul_genIndex_sq.md#frag-5ce84936), [`New.genIndex_algebraMap`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/20-New.genIndex_algebraMap-and-1-more.md#frag-540c0652)</sub>
+<sub>`frag:60d9ea7b` · L263–275 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`sublatticeDiscriminant`](09-sublatticeDiscriminant-and-1-more.md#frag-49316d17), [`exists_finAdeleMatrix_mul_eq_sublatticeBasis_mul`](10-exists_finAdeleMatrix_mul_eq_sublatticeBasis_mul.md#frag-9b79dbba), [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`sublatticeDiscriminant_sq_mul_genIndex_sq`](11-sublatticeDiscriminant_sq_mul_genIndex_sq.md#frag-5ce84936), [`New.genIndex_algebraMap`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/20-New.genIndex_algebraMap-and-1-more.md#frag-540c0652)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

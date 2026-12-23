@@ -40,6 +40,7 @@ content_hash: e3cce3487e18
 - [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`quadInt`, `taylorAtZero`, `taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95) · `src/Lib/CM/Sigma/Basic.lean`
 - [`sections`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840) · `src/Lib/CM/Sigma/Basic.lean`
+- [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`exists_isIsogeny_of_mul_mem_lattice`](../Sigma/Basic.lean/08-exists_isIsogeny_of_mul_mem_lattice.md#frag-4829b6cd) · `src/Lib/CM/Sigma/Basic.lean`
 - [`comp_mul_mem_sections`](../Sigma/ThetaSections.lean/33-comp_mul_mem_sections.md#frag-c716ac1d) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`eq_of_taylorAtZero_eq`](../../General/Analysis/MeanValueAndTaylor.lean/07-eq_of_taylorAtZero_eq-and-1-more.md#frag-d7e18e89) · `src/Lib/General/Analysis/MeanValueAndTaylor.lean`
@@ -69,7 +70,7 @@ lemma exists_forall_apply_mul_eq_pow_mul {C D : CMLattice d} {a u u' μ : ℂ} (
     ∃ N : ℕ, ∀ {m : ℕ} {f g : ℂ → ℂ}, f ∈ D.sections m → taylorAtZero g = taylorVia σ f →
       Differentiable ℂ g → g (a * u) = μ ^ (m * N) * σ (f (a * u')) := by
 ```
-<sub>`frag:0e9856f8` · L635–643 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`quadInt`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`sections`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`taylorAtZero`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401)</sub>
+<sub>`frag:0e9856f8` · L635–643 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`quadInt`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`sections`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`taylorAtZero`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
       map_eq_self_of_mem_quadInt σ ha]
   exact hG_val
 ```
-<sub>`frag:d0aec351` · L645–654 · uses [`exists_isIsogeny_of_mul_mem_lattice`](../Sigma/Basic.lean/08-exists_isIsogeny_of_mul_mem_lattice.md#frag-4829b6cd), [`comp_mul_mem_sections`](../Sigma/ThetaSections.lean/33-comp_mul_mem_sections.md#frag-c716ac1d), [`eq_of_taylorAtZero_eq`](../../General/Analysis/MeanValueAndTaylor.lean/07-eq_of_taylorAtZero_eq-and-1-more.md#frag-d7e18e89), [`taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`map_eq_self_of_mem_quadInt`](12-map_eq_self_of_mem_quadInt.md#frag-4e61ec40)</sub>
+<sub>`frag:d0aec351` · L645–654 · uses [`exists_isIsogeny_of_mul_mem_lattice`](../Sigma/Basic.lean/08-exists_isIsogeny_of_mul_mem_lattice.md#frag-4829b6cd), [`comp_mul_mem_sections`](../Sigma/ThetaSections.lean/33-comp_mul_mem_sections.md#frag-c716ac1d), [`eq_of_taylorAtZero_eq`](../../General/Analysis/MeanValueAndTaylor.lean/07-eq_of_taylorAtZero_eq-and-1-more.md#frag-d7e18e89), [`taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`map_eq_self_of_mem_quadInt`](12-map_eq_self_of_mem_quadInt.md#frag-4e61ec40), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

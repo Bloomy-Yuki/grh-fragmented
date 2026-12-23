@@ -38,7 +38,12 @@ content_hash: cf6b6523afea
 
 **Depends on:**
 - [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f) · `src/New/Spanning/Frames/Levels.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`IntegralPlace.IsLargeLatticeData`](08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7)
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`exists_eq_smul_haar`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/33-exists_eq_smul_haar.md#frag-b86095a5) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`isMulRightInvariant_groupMeasure`](../Levels.lean/24-isMulRightInvariant_groupMeasure.md#frag-29a36ce6) · `src/New/Spanning/Frames/Levels.lean`
 - [`partialGroupMeasure_ne_zero`](../Levels.lean/27-partialGroupMeasure_ne_zero.md#frag-c2d3539d) · `src/New/Spanning/Frames/Levels.lean`
@@ -46,7 +51,8 @@ content_hash: cf6b6523afea
 - [`unitaryLevel_open_compact`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/10-unitaryLevel_open_compact.md#frag-36a33136) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`groupMeasure_boxSet_le`](33-groupMeasure_boxSet_le.md#frag-f3054356)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsFillingData.exists_massIntegral_pi_eq`](../FixedLines.lean/29-IsFillingData.exists_massIntegral_pi_eq.md#frag-a9a2fce8) · `src/New/Spanning/Frames/FixedLines.lean`
 <!-- /frag:links -->
 
 <a id="frag-04698272"></a>
@@ -82,7 +88,7 @@ end New.Floors
 
 end
 ```
-<sub>`frag:04698272` · L1050–1072 · uses [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`exists_eq_smul_haar`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/33-exists_eq_smul_haar.md#frag-b86095a5), [`isMulRightInvariant_groupMeasure`](../Levels.lean/24-isMulRightInvariant_groupMeasure.md#frag-29a36ce6), [`partialGroupMeasure_ne_zero`](../Levels.lean/27-partialGroupMeasure_ne_zero.md#frag-c2d3539d), [`boxSet_eq`](21-boxSet_eq-and-3-more.md#frag-f2699727), [`unitaryLevel_open_compact`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/10-unitaryLevel_open_compact.md#frag-36a33136), [`groupMeasure_boxSet_le`](33-groupMeasure_boxSet_le.md#frag-f3054356)</sub>
+<sub>`frag:04698272` · L1050–1072 · uses [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`IntegralPlace.IsLargeLatticeData`](08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`exists_eq_smul_haar`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/33-exists_eq_smul_haar.md#frag-b86095a5) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

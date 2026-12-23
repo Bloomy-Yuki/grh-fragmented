@@ -40,8 +40,13 @@ content_hash: db8a7d432b41
 - [`HasSemiprimeSpan`](14-HasSemiprimeSpan.md#frag-97ac6bcc)
 
 **Used by:**
+- [`New.GaloisRep.exists_rep_span_diagonal`](../../Main/CuspidalTypes.lean/11-New.GaloisRep.exists_rep_span_diagonal.md#frag-864429a7) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
+- [`IsWeakBaseChange.descendsAt`](../../Main/OddRank.lean/10-IsWeakBaseChange.descendsAt.md#frag-768a6322) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`New.GaloisRep.exists_attached_of_open_subgroups`](../../Main/OddRank.lean/14-New.GaloisRep.exists_attached_of_open_subgroups.md#frag-f6b87e97) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`IsTraceNondeg.comp`](17-IsTraceNondeg.comp.md#frag-86b2ee27)
 - [`IsTraceNondeg.exists_conj_of_trace_eq`](18-IsTraceNondeg.exists_conj_of_trace_eq.md#frag-fa434b09)
+- [`New.IsTraceNondeg.exists_cancel_chars`](22-New.IsTraceNondeg.exists_cancel_chars.md#frag-8896b72e)
+- [`isFiniteTypeAt_and_hasJumpsAt_of_conjPlace`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/17-isFiniteTypeAt_and_hasJumpsAt_of_conjPlace.md#frag-4c6134ec) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 <!-- /frag:links -->
 
 <a id="frag-fbba72ab"></a>

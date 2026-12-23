@@ -39,13 +39,18 @@ content_hash: fdbc901784d9
 **Depends on:**
 - [`AlgHeckeChar`, `AlgHeckeChar.character`, `AlgHeckeChar.infinityType`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`AvatarCompatAt`](46-AvatarCompatAt.md#frag-cf5a2518)
+- [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`CharUnramifiedAt`, `heckeCoeff`](../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`IsSphericalAbove`](../../GaloisRep/Main/LocalConditions.lean/05-IsSphericalAbove.md#frag-67d2bbd2) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`avatar`](03-avatar.md#frag-4f2d6ca8)
 - [`isGoodAt_iff`](09-isGoodAt_iff.md#frag-a03f0fd4)
 - [`CharUnramifiedAt.apply_locIdele_eq_zpow`](../../ClassField/HeckeL/ContinuationAtOne.lean/02-CharUnramifiedAt.apply_locIdele_eq_zpow.md#frag-26ad8a08) · `src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`Variety.exists_twist_algHeckeChar`](../../ClassField/Avatar/HeckeBaseChange.lean/21-Variety.exists_twist_algHeckeChar.md#frag-61a0fb7a) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
+- [`New.GaloisRep.exists_attached_mul_prod_X_sub_C`](../../GaloisRep/Main/AllRanks.lean/11-New.GaloisRep.exists_attached_mul_prod_X_sub_C.md#frag-83e3c50a) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`New.GaloisRep.sphericalCompat_std`](../../GaloisRep/Main/AllRanks.lean/12-New.GaloisRep.sphericalCompat_std.md#frag-bb84a44b) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`IsRepOfType.twist_avatar`](../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/19-IsRepOfType.twist_avatar.md#frag-cdc0c372) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 <!-- /frag:links -->
 
 <a id="frag-9dba32c4"></a>
@@ -68,7 +73,7 @@ lemma AvatarCompatAt.isSphericalAbove_of_unramified {θ : AlgHeckeChar E} (h_av 
     IsSphericalAbove ((scalar (Fin 1)).comp (avatar θ)) Eq (fun τ : E →+* ℂ ↦ {-θ.infinityType τ}) w
       (X - C (ιℓ (heckeCoeff θ.character ∅ w))) := by
 ```
-<sub>`frag:9dba32c4` · L1159–1168 · uses [`AlgHeckeChar`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0), [`AvatarCompatAt`](46-AvatarCompatAt.md#frag-cf5a2518), [`CharUnramifiedAt`](../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`AlgHeckeChar.character`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-e3ddaf72), [`IsSphericalAbove`](../../GaloisRep/Main/LocalConditions.lean/05-IsSphericalAbove.md#frag-67d2bbd2), [`avatar`](03-avatar.md#frag-4f2d6ca8), [`AlgHeckeChar.infinityType`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-7d83ab86), [`heckeCoeff`](../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7)</sub>
+<sub>`frag:9dba32c4` · L1159–1168 · uses [`AlgHeckeChar`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0), [`AvatarCompatAt`](46-AvatarCompatAt.md#frag-cf5a2518), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`CharUnramifiedAt`](../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d), [`AlgHeckeChar.character`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-e3ddaf72), [`IsSphericalAbove`](../../GaloisRep/Main/LocalConditions.lean/05-IsSphericalAbove.md#frag-67d2bbd2), [`avatar`](03-avatar.md#frag-4f2d6ca8), [`AlgHeckeChar.infinityType`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-7d83ab86) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

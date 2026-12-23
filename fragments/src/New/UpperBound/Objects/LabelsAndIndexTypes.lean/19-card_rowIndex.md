@@ -37,6 +37,8 @@ content_hash: 138813bc2c05
 
 **Depends on:**
 - [`RowIndex`, `ϱ`](18-fragment-and-5-more.md#frag-bdf1ebd4)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`m_even`](../../../Reduction/Data/Magnitudes.lean/06-dvd_levelPrime_sub_one-and-2-more.md#frag-1bdd1401) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`k_pos`](../../../Reduction/Data/Magnitudes.lean/31-hundred_mul_m_le_k-and-3-more.md#frag-ddb2f02b) · `src/New/Reduction/Data/Magnitudes.lean`
@@ -105,7 +107,7 @@ lemma card_rowIndex : card D.RowIndex = D.r := by
   -- Here ϱ = m/2 - 1 for an even m ≥ 2, and n₀ = k > 0.
   grind [ϱ, n, D.m_even, D.k_pos]
 ```
-<sub>`frag:36f3a5f8` · L302–309 · uses [`RowIndex`](18-fragment-and-5-more.md#frag-bdf1ebd4), [`ϱ`](18-fragment-and-5-more.md#frag-a0a8baad), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`m_even`](../../../Reduction/Data/Magnitudes.lean/06-dvd_levelPrime_sub_one-and-2-more.md#frag-1bdd1401), [`k_pos`](../../../Reduction/Data/Magnitudes.lean/31-hundred_mul_m_le_k-and-3-more.md#frag-ddb2f02b)</sub>
+<sub>`frag:36f3a5f8` · L302–309 · uses [`RowIndex`](18-fragment-and-5-more.md#frag-bdf1ebd4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ϱ`](18-fragment-and-5-more.md#frag-a0a8baad), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`m_even`](../../../Reduction/Data/Magnitudes.lean/06-dvd_levelPrime_sub_one-and-2-more.md#frag-1bdd1401), [`k_pos`](../../../Reduction/Data/Magnitudes.lean/31-hundred_mul_m_le_k-and-3-more.md#frag-ddb2f02b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

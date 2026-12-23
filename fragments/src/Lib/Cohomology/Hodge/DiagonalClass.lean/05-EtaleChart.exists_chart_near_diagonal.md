@@ -38,16 +38,19 @@ content_hash: 75eadef86cc6
 
 **Depends on:**
 - [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c) · `src/Lib/General/Geometry/EtaleCharts.lean`
-- [`CutsOutLocus`](../GrothendieckSymbol.lean/03-CutsOutLocus.md#frag-9e1c4c89) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`CutsOutLocus`](../GrothendieckSymbol.lean/03-CutsOutLocus.md#frag-9e1c4c89) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`EtaleChart.locus`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-06a2a87b) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`EtaleChart.exists_eq_iff_coordinate_eq`](../../../General/Geometry/EtaleCharts.lean/48-EtaleChart.exists_eq_iff_coordinate_eq.md#frag-fd1701f3) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`EtaleChart.prod`](../../../General/Geometry/EtaleCharts.lean/42-EtaleChart.prod.md#frag-5cb13e21) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`CommAlg.toAway`](../../../General/Geometry/EtaleCharts.lean/24-CommAlg.toAway.md#frag-6f35e793) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`CommAlg.exists_toAway_comp_iff`](../../../General/Geometry/EtaleCharts.lean/25-CommAlg.exists_toAway_comp_iff.md#frag-0c11a2c0) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`range_pointMap_prod`](../../../General/Geometry/EtaleCharts.lean/41-range_pointMap_prod.md#frag-2e0ac04b) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`EtaleChart.away`](../../../General/Geometry/EtaleCharts.lean/36-EtaleChart.away.md#frag-a2ddeef5) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`EtaleChart.mem_locus_away`](../../../General/Geometry/EtaleCharts.lean/37-EtaleChart.mem_locus_away.md#frag-11558cd5) · `src/Lib/General/Geometry/EtaleCharts.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_diagonal_class`](07-exists_diagonal_class.md#frag-6c7adf4a)
 <!-- /frag:links -->
 
 <a id="frag-5a1a2cb8"></a>
@@ -71,7 +74,7 @@ lemma EtaleChart.exists_chart_near_diagonal (a : EtaleChart d X) :
         (V.coordinate ∘ Fin.castAdd d - V.coordinate ∘ Fin.natAdd d) ∧
       ∀ (K : CommAlg k), ∀ z ∈ a.locus.obj K, (z, z) ∈ V.locus.obj K := by
 ```
-<sub>`frag:5a1a2cb8` · L112–122 · uses [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`CutsOutLocus`](../GrothendieckSymbol.lean/03-CutsOutLocus.md#frag-9e1c4c89), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`EtaleChart.locus`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-06a2a87b)</sub>
+<sub>`frag:5a1a2cb8` · L112–122 · uses [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`CutsOutLocus`](../GrothendieckSymbol.lean/03-CutsOutLocus.md#frag-9e1c4c89), [`EtaleChart.locus`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-06a2a87b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +130,7 @@ TODO(agent): one line saying what this block is.
     rw [← hχ]
     exact ((a.prod a).mem_locus_away e χ).mpr h_unit
 ```
-<sub>`frag:2412fb8b` · L124–159 · uses [`EtaleChart.exists_eq_iff_coordinate_eq`](../../../General/Geometry/EtaleCharts.lean/48-EtaleChart.exists_eq_iff_coordinate_eq.md#frag-fd1701f3), [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`EtaleChart.prod`](../../../General/Geometry/EtaleCharts.lean/42-EtaleChart.prod.md#frag-5cb13e21), [`CommAlg.toAway`](../../../General/Geometry/EtaleCharts.lean/24-CommAlg.toAway.md#frag-6f35e793), [`CommAlg.exists_toAway_comp_iff`](../../../General/Geometry/EtaleCharts.lean/25-CommAlg.exists_toAway_comp_iff.md#frag-0c11a2c0), [`range_pointMap_prod`](../../../General/Geometry/EtaleCharts.lean/41-range_pointMap_prod.md#frag-2e0ac04b)</sub>
+<sub>`frag:2412fb8b` · L124–159 · uses [`EtaleChart.exists_eq_iff_coordinate_eq`](../../../General/Geometry/EtaleCharts.lean/48-EtaleChart.exists_eq_iff_coordinate_eq.md#frag-fd1701f3), [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`EtaleChart.prod`](../../../General/Geometry/EtaleCharts.lean/42-EtaleChart.prod.md#frag-5cb13e21), [`CommAlg.toAway`](../../../General/Geometry/EtaleCharts.lean/24-CommAlg.toAway.md#frag-6f35e793), [`CommAlg.exists_toAway_comp_iff`](../../../General/Geometry/EtaleCharts.lean/25-CommAlg.exists_toAway_comp_iff.md#frag-0c11a2c0), [`range_pointMap_prod`](../../../General/Geometry/EtaleCharts.lean/41-range_pointMap_prod.md#frag-2e0ac04b), [`EtaleChart.away`](../../../General/Geometry/EtaleCharts.lean/36-EtaleChart.away.md#frag-a2ddeef5) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,12 +38,15 @@ content_hash: 9493bcecb06b
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`sourceFn`](23-sourceFn.md#frag-b6e5873a)
+- [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
+- [`AlgForm`, `algFormCoeff`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0) · `src/Lib/Weil/Periods/Grading.lean`
 - [`unipotent_le_besselGroup`](../Grading.lean/19-unipotent_le_besselGroup.md#frag-4bb91a09) · `src/Lib/Weil/Periods/Grading.lean`
 - [`inclX_mem_besselGroup`](../Grading.lean/18-inclX_mem_besselGroup.md#frag-0b643693) · `src/Lib/Weil/Periods/Grading.lean`
 - [`unipotentChar`](17-unipotentChar.md#frag-00c140cc)
-- [`algFormCoeff`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-977d2b45) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`leviPart_mul_inclX`](04-leviPart_mul_inclX.md#frag-22930081)
 
 **Used by:**
@@ -72,7 +75,7 @@ lemma sourceFn_mul {u : G E ε} (hu : u ∈ Y.unipotent) (a : G E (1 : X → ℤ
       Y.unipotentChar u * algFormCoeff 1 t φ a := by
   rw [sourceFn, Y.leviPart_mul_inclX hu a, mul_inv_cancel_right]
 ```
-<sub>`frag:dbc35ae4` · L332–342 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db), [`sourceFn`](23-sourceFn.md#frag-b6e5873a), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0), [`unipotent_le_besselGroup`](../Grading.lean/19-unipotent_le_besselGroup.md#frag-4bb91a09), [`inclX_mem_besselGroup`](../Grading.lean/18-inclX_mem_besselGroup.md#frag-0b643693), [`unipotentChar`](17-unipotentChar.md#frag-00c140cc), [`algFormCoeff`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-977d2b45) +1 more</sub>
+<sub>`frag:dbc35ae4` · L332–342 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`sourceFn`](23-sourceFn.md#frag-b6e5873a), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`AlgForm`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

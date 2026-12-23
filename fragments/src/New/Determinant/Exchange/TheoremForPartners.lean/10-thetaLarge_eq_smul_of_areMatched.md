@@ -58,6 +58,7 @@ content_hash: e720f6aaed02
 - [`stdColDatum_mem_schwartzBruhat`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/10-stdColDatum_mem_schwartzBruhat.md#frag-f16eb05b) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 - [`areMatched_stdRowDatum_stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/09-areMatched_stdRowDatum_stdColDatum.md#frag-cec3f3ac) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 - [`match_mem_of_stdColDatum`](../StableSpacesStandardData.lean/05-match_mem_of_stdColDatum.md#frag-e238c6fb) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`comp_mul_mem_ker`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/25-comp_mul_mem_ker.md#frag-f199c256) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 
 **Used by:**
 - [`exchange_of_matches`](12-exchange_of_matches.md#frag-02a3c1ff)
@@ -132,7 +133,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨-, hΨ_value⟩ := h_diff hΨ hΦΨ
   exact ⟨h𝒟.le_schwartzBruhat hΨ_mem, sub_eq_zero.1 (hΨ_value.symm.trans hΨ_ker)⟩
 ```
-<sub>`frag:02e8eff6` · L266–287 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsEquivariantLift`](../../../../Lib/SiegelWeil/SingularForms/CentreCoefficients.lean/11-IsEquivariantLift.md#frag-bf7369a3), [`AreMatched`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/04-AreMatched.md#frag-4dfb19db), [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504), [`semilocalChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/16-semilocalChar.md#frag-78573179), [`thetaLarge`](../../../../Lib/Weil/DualPair/ThetaIntegrals.lean/14-thetaLarge-and-1-more.md#frag-9b79801e), [`thetaSmall`](../EquivariantDifference.lean/02-thetaSmall.md#frag-ceb43363) +6 more</sub>
+<sub>`frag:02e8eff6` · L266–287 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsEquivariantLift`](../../../../Lib/SiegelWeil/SingularForms/CentreCoefficients.lean/11-IsEquivariantLift.md#frag-bf7369a3), [`AreMatched`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/04-AreMatched.md#frag-4dfb19db), [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504), [`semilocalChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/16-semilocalChar.md#frag-78573179), [`thetaLarge`](../../../../Lib/Weil/DualPair/ThetaIntegrals.lean/14-thetaLarge-and-1-more.md#frag-9b79801e), [`thetaSmall`](../EquivariantDifference.lean/02-thetaSmall.md#frag-ceb43363) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

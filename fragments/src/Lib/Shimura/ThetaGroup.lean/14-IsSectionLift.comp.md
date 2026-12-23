@@ -39,12 +39,15 @@ content_hash: 8460ca401399
 - [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsSectionLift`](03-IsSectionLift-and-2-more.md#frag-8dead5ab)
-- [`pull`, `mul`, `IsFrame`, `IsSection`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`pull`, `mul`, `inv`, `IsFrame`, `IsSection`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`PointFn.IsRegularOn`](../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`exists_section_mul`](../../General/Geometry/LineBundles.lean/31-exists_section_mul.md#frag-ff139ff7) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`LandsIn`](../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`ext_of_dominant`](../../General/Geometry/LineBundles.lean/27-ext_of_dominant.md#frag-c4af13d8) · `src/Lib/General/Geometry/LineBundles.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`apply_mem_of_forall_apply_sectionLift_mem`](../IntegralModel/UniversalFamily.lean/08-apply_mem_of_forall_apply_sectionLift_mem.md#frag-5e793292) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`FullLevelStructure.exists_pullback`](../ThetaModuli/ThetaFamilyRigidity.lean/26-FullLevelStructure.exists_pullback.md#frag-92c3fcda) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 <!-- /frag:links -->
 
 <a id="frag-3c0d2772"></a>
@@ -115,7 +118,7 @@ TODO(agent): one line saying what this block is.
     grind
   simpa [M] using h_left.ext_of_dominant (𝟙 _) h_right (L'.pull g) h_local
 ```
-<sub>`frag:fcc2d360` · L271–299 · uses [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`mul`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c), [`IsFrame`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-9d63ea3f), [`IsSection`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`PointFn.IsRegularOn`](../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8), [`exists_section_mul`](../../General/Geometry/LineBundles.lean/31-exists_section_mul.md#frag-ff139ff7), [`LandsIn`](../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca)</sub>
+<sub>`frag:fcc2d360` · L271–299 · uses [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`mul`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c), [`inv`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-2a11b451), [`IsFrame`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-9d63ea3f), [`IsSection`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`PointFn.IsRegularOn`](../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8), [`exists_section_mul`](../../General/Geometry/LineBundles.lean/31-exists_section_mul.md#frag-ff139ff7) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

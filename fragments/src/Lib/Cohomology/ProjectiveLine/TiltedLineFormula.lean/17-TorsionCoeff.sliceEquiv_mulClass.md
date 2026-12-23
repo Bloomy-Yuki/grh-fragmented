@@ -47,7 +47,7 @@ content_hash: bec59c510382
 - [`TorsionCoeff.mulClass`](../ChernClass.lean/18-TorsionCoeff.mulClass.md#frag-4bddb45f) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`etaClass`](../ChernClass.lean/40-etaClass-and-1-more.md#frag-20ad7154) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`TotalH.comp`](../../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
-- [`map`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`map`, `_root_.CategoryTheory.Abelian.Ext.toTotalH`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`restrictAlong`, `freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`elementsProj`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`projLineAlong`](../ChernClass.lean/24-projLinePow-and-3-more.md#frag-32d127c0) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
@@ -110,7 +110,7 @@ lemma TorsionCoeff.sliceEquiv_mulClass (v : TotalH S M.functor) :
     sliceEquiv (M.mulClass (etaClass g).toTotalH v) =
       comp (TotalH.map (restrictAlong (elementsProj (projLineAlong g))) v) M.cupClass.toTotalH := by
 ```
-<sub>`frag:1a924904` · L619–625 · uses [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`sliceEquiv`](../../TorsionTheories.lean/18-sliceEquiv.md#frag-a83f1f84), [`TorsionCoeff.mulClass`](../ChernClass.lean/18-TorsionCoeff.mulClass.md#frag-4bddb45f), [`etaClass`](../ChernClass.lean/40-etaClass-and-1-more.md#frag-20ad7154), [`TotalH.comp`](../../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`map`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`restrictAlong`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`elementsProj`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f) +2 more</sub>
+<sub>`frag:1a924904` · L619–625 · uses [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TorsionCoeff`](../../TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`sliceEquiv`](../../TorsionTheories.lean/18-sliceEquiv.md#frag-a83f1f84), [`TorsionCoeff.mulClass`](../ChernClass.lean/18-TorsionCoeff.mulClass.md#frag-4bddb45f), [`etaClass`](../ChernClass.lean/40-etaClass-and-1-more.md#frag-20ad7154), [`TotalH.comp`](../../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -155,7 +155,7 @@ TODO(agent): one line saying what this block is.
     _ = comp (TotalH.map (restrictAlong π) v) M.cupClass.toTotalH :=
       M.onElements.mulClass_eq_comp_etaAt (S := π ⋙ S) η _ rfl _
 ```
-<sub>`frag:b94a34c9` · L627–651 · uses [`projLineAlong`](../ChernClass.lean/24-projLinePow-and-3-more.md#frag-32d127c0), [`elementsProj`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f), [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`tateModule`](../ChernClass.lean/04-tateModule.md#frag-783af17f), [`etaClass`](../ChernClass.lean/40-etaClass-and-1-more.md#frag-20ad7154), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`mapThenComp`](../../Hodge/CupProduct.lean/15-mapThenComp.md#frag-e4e0cfdb) +14 more</sub>
+<sub>`frag:b94a34c9` · L627–651 · uses [`projLineAlong`](../ChernClass.lean/24-projLinePow-and-3-more.md#frag-32d127c0), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`elementsProj`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f), [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`tateModule`](../ChernClass.lean/04-tateModule.md#frag-783af17f), [`etaClass`](../ChernClass.lean/40-etaClass-and-1-more.md#frag-20ad7154), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: f7cc288fb189
 
 **Depends on:**
 - [`KeepsLineMod`](39-KeepsLineMod.md#frag-3b08a411)
+- [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`New.v_matrix_mul_le`](../../../General/LinearAlgebra/HermiteForm.lean/09-New.v_matrix_mul_le.md#frag-5f60e1f1) · `src/Lib/General/LinearAlgebra/HermiteForm.lean`
 - [`map_residueOrZero_mul`](../../../Weil/Unramified/HeckeGL.lean/10-map_residueOrZero_mul.md#frag-e28ded81) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`residueOrZero`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0) · `src/Lib/Weil/Unramified/HeckeGL.lean`
@@ -66,7 +68,7 @@ lemma KeepsLineMod.mul (hg : KeepsLineMod i g) (hh : KeepsLineMod i h) :
     rw [Units.val_mul, map_residueOrZero_mul hg.v_le_one hh.v_le_one]
     exact hg.keepsLine.mul hh.keepsLine
 ```
-<sub>`frag:5b956a06` · L849–854 · uses [`KeepsLineMod`](39-KeepsLineMod.md#frag-3b08a411), [`New.v_matrix_mul_le`](../../../General/LinearAlgebra/HermiteForm.lean/09-New.v_matrix_mul_le.md#frag-5f60e1f1), [`map_residueOrZero_mul`](../../../Weil/Unramified/HeckeGL.lean/10-map_residueOrZero_mul.md#frag-e28ded81)</sub>
+<sub>`frag:5b956a06` · L849–854 · uses [`KeepsLineMod`](39-KeepsLineMod.md#frag-3b08a411), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`New.v_matrix_mul_le`](../../../General/LinearAlgebra/HermiteForm.lean/09-New.v_matrix_mul_le.md#frag-5f60e1f1), [`map_residueOrZero_mul`](../../../Weil/Unramified/HeckeGL.lean/10-map_residueOrZero_mul.md#frag-e28ded81)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +97,7 @@ lemma KeepsLineMod.residue_mul_apply_self (hg : KeepsLineMod i g) (hh : KeepsLin
       congrFun₂ (map_residueOrZero_mul hg.v_le_one hh.v_le_one) i i
     _ = residueOrZero (g i i) * residueOrZero (h i i) := hh.keepsLine.mul_apply_self
 ```
-<sub>`frag:2510f68a` · L857–865 · uses [`KeepsLineMod`](39-KeepsLineMod.md#frag-3b08a411), [`residueOrZero`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0), [`map_residueOrZero_mul`](../../../Weil/Unramified/HeckeGL.lean/10-map_residueOrZero_mul.md#frag-e28ded81)</sub>
+<sub>`frag:2510f68a` · L857–865 · uses [`KeepsLineMod`](39-KeepsLineMod.md#frag-3b08a411), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`residueOrZero`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0), [`map_residueOrZero_mul`](../../../Weil/Unramified/HeckeGL.lean/10-map_residueOrZero_mul.md#frag-e28ded81)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +124,7 @@ lemma keepsLineMod_of_mem (hg : g ∈ lineStabilizer w i) : KeepsLineMod i g whe
     rw [← coe_reduceGL ⟨g, lineStabilizer_le_localIntGL w i hg⟩]
     exact keepsLine_of_mem_parabolic (coe_mem_lineStabilizer.1 hg)
 ```
-<sub>`frag:f4db41c8` · L868–874 · uses [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`KeepsLineMod`](39-KeepsLineMod.md#frag-3b08a411), [`v_le_one_of_mem_localIntGL`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-f8da4287), [`lineStabilizer_le_localIntGL`](10-lineStabilizer_le_localIntGL-and-1-more.md#frag-2b1153e4), [`coe_reduceGL`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-6c348bf5), [`keepsLine_of_mem_parabolic`](../LineCount.lean/18-keepsLine_of_mem_parabolic.md#frag-e9f2b29d), [`coe_mem_lineStabilizer`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-ab946316)</sub>
+<sub>`frag:f4db41c8` · L868–874 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`KeepsLineMod`](39-KeepsLineMod.md#frag-3b08a411), [`v_le_one_of_mem_localIntGL`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-f8da4287), [`lineStabilizer_le_localIntGL`](10-lineStabilizer_le_localIntGL-and-1-more.md#frag-2b1153e4), [`coe_reduceGL`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-6c348bf5), [`keepsLine_of_mem_parabolic`](../LineCount.lean/18-keepsLine_of_mem_parabolic.md#frag-e9f2b29d) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,6 +36,7 @@ content_hash: 7c2a90e2d830
 **Source:** [`src/Lib/Adelic/Unitary/WeakApproximation.lean` L225–240](../../../../../../src/Lib/Adelic/Unitary/WeakApproximation.lean#L225-L240) · **File overview:** [WeakApproximation.lean](README.md)
 
 **Depends on:**
+- [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`_root_.New.cayleyTransform`](06-_root_.New.cayleyTransform.md#frag-dc070176)
 
 **Used by:**
@@ -57,7 +58,7 @@ lemma smul_cayleyTransform_isometry (c : unitary E) {u : Matrix n n E}
     (hu : uᴴ * V.J = -(V.J * u)) (h_det : (1 + u).det ≠ 0) :
     (c.1⁻¹ • cayleyTransform u)ᴴ * V.J * (c.1⁻¹ • cayleyTransform u) = V.J := by
 ```
-<sub>`frag:6082feee` · L225–229 · uses [`_root_.New.cayleyTransform`](06-_root_.New.cayleyTransform.md#frag-dc070176)</sub>
+<sub>`frag:6082feee` · L225–229 · uses [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1), [`_root_.New.cayleyTransform`](06-_root_.New.cayleyTransform.md#frag-dc070176)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +88,7 @@ TODO(agent): one line saying what this block is.
         simp only [hc, h_gram, one_smul, conjTranspose_mul, Matrix.mul_assoc]
     _ = V.J := by simp [h_det]
 ```
-<sub>`frag:b94e2c7a` · L231–240 · uses [`_root_.New.cayleyTransform`](06-_root_.New.cayleyTransform.md#frag-dc070176)</sub>
+<sub>`frag:b94e2c7a` · L231–240 · uses [`Space`](../Defs.lean/31-Space.md#frag-1fe6e1f1), [`_root_.New.cayleyTransform`](06-_root_.New.cayleyTransform.md#frag-dc070176)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

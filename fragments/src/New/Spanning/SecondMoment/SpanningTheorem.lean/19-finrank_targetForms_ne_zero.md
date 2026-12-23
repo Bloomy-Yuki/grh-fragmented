@@ -37,6 +37,8 @@ content_hash: 24ab8adca206
 
 **Depends on:**
 - [`targetForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac) · `src/New/UpperBound/Objects/Rows.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`isNearIsometry_e₀_comp_scaledPoincare`](16-isNearIsometry_e0_comp_scaledPoincare.md#frag-6bd76d6a)
 - [`lt_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-2719c0f7) · `src/New/Reduction/Data/Magnitudes.lean`
 
@@ -59,7 +61,7 @@ dimension. -/
 lemma finrank_targetForms_ne_zero : finrank ℂ D.targetForms ≠ 0 :=
   (D.isNearIsometry_e₀_comp_scaledPoincare.finrank_range_pos D.lt_of_hasLogBound).ne'
 ```
-<sub>`frag:0456148f` · L334–337 · uses [`targetForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`isNearIsometry_e₀_comp_scaledPoincare`](16-isNearIsometry_e0_comp_scaledPoincare.md#frag-6bd76d6a), [`lt_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-2719c0f7)</sub>
+<sub>`frag:0456148f` · L334–337 · uses [`targetForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`isNearIsometry_e₀_comp_scaledPoincare`](16-isNearIsometry_e0_comp_scaledPoincare.md#frag-6bd76d6a), [`lt_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-2719c0f7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

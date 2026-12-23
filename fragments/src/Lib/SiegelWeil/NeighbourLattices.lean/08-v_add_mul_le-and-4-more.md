@@ -42,6 +42,7 @@ content_hash: d3fe4d000f34
 
 **Depends on:**
 - [`LocField`, `LocInt`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`mem_LocInt`](../../Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-f07cdc6b) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`residueOrZero_coe`, `residueOrZero_eq_zero`](../../Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-a0ed9592) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`polarResidue`](05-polarResidue-and-1-more.md#frag-7f905c55)
@@ -70,7 +71,7 @@ lemma v_add_mul_le {s s' : LocField w} (hs : v s ≤ exp 1) (hs' : v s' ≤ exp 
     v (s + c * s') ≤ exp 1 :=
   v.map_add_le hs (by simpa using mul_le_mul' (mem_LocInt.1 c.prop) hs')
 ```
-<sub>`frag:9722d286` · L160–163 · uses [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`LocInt`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`mem_LocInt`](../../Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-f07cdc6b)</sub>
+<sub>`frag:9722d286` · L160–163 · uses [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocInt`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`mem_LocInt`](../../Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-f07cdc6b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +95,7 @@ lemma residue_eq_zero_iff_v_ne_one (a : LocInt w) :
     residue (LocInt w) a = 0 ↔ v (a : LocField w) ≠ 1 := by
   rw [← residueOrZero_coe, residueOrZero_eq_zero]
 ```
-<sub>`frag:041ebccd` · L166–169 · uses [`LocInt`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`residueOrZero_coe`](../../Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-a0ed9592), [`residueOrZero_eq_zero`](../../Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-81388f58)</sub>
+<sub>`frag:041ebccd` · L166–169 · uses [`LocInt`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`residueOrZero_coe`](../../Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-a0ed9592), [`residueOrZero_eq_zero`](../../Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-81388f58)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +123,7 @@ lemma polarResidue_add_mul {s s' : LocField w} (hs : v s ≤ exp 1) (hs' : v s' 
     polarResidue_eq_residue (v_add_mul_le hs hs' c), ← map_mul, ← map_add]
   exact congrArg _ (Subtype.ext (by simp [mul_add, mul_left_comm]))
 ```
-<sub>`frag:430812c3` · L172–179 · uses [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`LocInt`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`polarResidue`](05-polarResidue-and-1-more.md#frag-7f905c55), [`polarResidue_eq_residue`](06-uniformizer_mul_mem-and-1-more.md#frag-c9c79530), [`v_add_mul_le`](#frag-9722d286)</sub>
+<sub>`frag:430812c3` · L172–179 · uses [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocInt`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`polarResidue`](05-polarResidue-and-1-more.md#frag-7f905c55), [`polarResidue_eq_residue`](06-uniformizer_mul_mem-and-1-more.md#frag-c9c79530), [`v_add_mul_le`](#frag-9722d286)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -150,7 +151,7 @@ lemma polarResidue_eq_mul_iff {s s' : LocField w} (hs : v s ≤ exp 1) (hs' : v 
   rw [h_sub, ← polarResidue_eq_zero_iff (v_add_mul_le hs hs' (-c)), polarResidue_add_mul hs hs',
     map_neg, neg_mul, add_neg_eq_zero]
 ```
-<sub>`frag:38239ed7` · L182–189 · uses [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`LocInt`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`polarResidue`](05-polarResidue-and-1-more.md#frag-7f905c55), [`polarResidue_eq_zero_iff`](07-polarResidue_eq_zero_iff.md#frag-96157783), [`v_add_mul_le`](#frag-9722d286), [`polarResidue_add_mul`](#frag-430812c3)</sub>
+<sub>`frag:38239ed7` · L182–189 · uses [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocInt`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`polarResidue`](05-polarResidue-and-1-more.md#frag-7f905c55), [`polarResidue_eq_zero_iff`](07-polarResidue_eq_zero_iff.md#frag-96157783), [`v_add_mul_le`](#frag-9722d286), [`polarResidue_add_mul`](#frag-430812c3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -175,7 +176,7 @@ lemma polarResidue_eq_iff {s s' : LocField w} (hs : v s ≤ exp 1) (hs' : v s' �
     polarResidue s = polarResidue s' ↔ v (s - s') ≤ 1 := by
   simpa using polarResidue_eq_mul_iff hs hs' 1
 ```
-<sub>`frag:fcd6e803` · L192–196 · uses [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`polarResidue`](05-polarResidue-and-1-more.md#frag-7f905c55), [`polarResidue_eq_mul_iff`](#frag-38239ed7)</sub>
+<sub>`frag:fcd6e803` · L192–196 · uses [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`polarResidue`](05-polarResidue-and-1-more.md#frag-7f905c55), [`polarResidue_eq_mul_iff`](#frag-38239ed7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

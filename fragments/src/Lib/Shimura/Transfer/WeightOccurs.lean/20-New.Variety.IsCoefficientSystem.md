@@ -50,6 +50,7 @@ content_hash: a0f095f7436a
 - [`SafePlace`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-93b67080) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`New.Variety.IsTestEigenform`](08-New.Variety.IsTestEigenform.md#frag-16826602)
 - [`OccursInWeight`](../Lefschetz.lean/02-IsNullHecke-and-1-more.md#frag-12206cee) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`Space.weightRep`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 
 **Used by:**
 - [`New.Variety.exists_isCoefficientSystem`](22-New.Variety.exists_isCoefficientSystem.md#frag-f09876c2)
@@ -93,7 +94,7 @@ structure New.Variety.IsCoefficientSystem {E : Type} [Field E] [CMType E] {a d�
     {θ : SafePlace 𝔑 → ℕ → ℂ} (h_form : IsTestEigenform 𝔑 ξ φ θ) :
     OccursInWeight a (N + 1) θ (z + μ).toNat
 ```
-<sub>`frag:ca976e8b` · L618–645 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`New.HasQuadSubfield`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-90479670), [`QuadField`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`Weight`](../../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`entryConj`](../../HeckeTower/Model.lean/03-entryConj.md#frag-df20acc2) +7 more</sub>
+<sub>`frag:ca976e8b` · L618–645 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`New.HasQuadSubfield`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-90479670), [`QuadField`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`Weight`](../../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`entryConj`](../../HeckeTower/Model.lean/03-entryConj.md#frag-df20acc2) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

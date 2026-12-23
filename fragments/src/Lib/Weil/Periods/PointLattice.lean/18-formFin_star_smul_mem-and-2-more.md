@@ -42,6 +42,9 @@ content_hash: e236078f6f96
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`latticeMinus`, `latticePlus`](12-gradeProj-and-7-more.md#frag-99b3d72f)
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`formFin`](04-lattice-and-1-more.md#frag-8d986ee6)
 - [`formFin_star_smul`](05-mem_lattice-and-6-more.md#frag-50dd6eac)
 - [`mem_latticePlus_iff_formFin`](17-mem_latticePlus_iff_formFin.md#frag-a93f6c91)
@@ -73,7 +76,7 @@ lemma formFin_star_smul_mem {A : Submodule (Ô E) (ι → 𝔸f E)} (h_le : c �
   exact (mem_latticePlus_iff_formFin (stringProj_eq_of_mem_latticePlus hz)).1 hz _
     (smul_le_iff_forall.1 h_le y hy)
 ```
-<sub>`frag:87fc43cb` · L409–416 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`latticeMinus`](12-gradeProj-and-7-more.md#frag-99b3d72f), [`latticePlus`](12-gradeProj-and-7-more.md#frag-2486e290), [`formFin`](04-lattice-and-1-more.md#frag-8d986ee6), [`formFin_star_smul`](05-mem_lattice-and-6-more.md#frag-50dd6eac), [`mem_latticePlus_iff_formFin`](17-mem_latticePlus_iff_formFin.md#frag-a93f6c91), [`stringProj_eq_of_mem_latticePlus`](13-stringProj_apply_inl-and-9-more.md#frag-312d5cb1) +1 more</sub>
+<sub>`frag:87fc43cb` · L409–416 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`latticeMinus`](12-gradeProj-and-7-more.md#frag-99b3d72f), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`latticePlus`](12-gradeProj-and-7-more.md#frag-2486e290), [`formFin`](04-lattice-and-1-more.md#frag-8d986ee6) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +102,7 @@ lemma star_smul_latticePlus_le (h_le : c • Y.latticeMinus x ≤ Y.latticeMinus
   smul_le_iff_forall.2 fun _ hz ↦ (mem_latticePlus_iff_formFin
     (stringProj_smul_of_mem_latticePlus hz)).2 (formFin_star_smul_mem h_le hz)
 ```
-<sub>`frag:2781a239` · L419–424 · uses [`latticeMinus`](12-gradeProj-and-7-more.md#frag-99b3d72f), [`latticePlus`](12-gradeProj-and-7-more.md#frag-2486e290), [`smul_le_iff_forall`](02-smul_le_iff_forall.md#frag-101b9c9b), [`mem_latticePlus_iff_formFin`](17-mem_latticePlus_iff_formFin.md#frag-a93f6c91), [`stringProj_smul_of_mem_latticePlus`](13-stringProj_apply_inl-and-9-more.md#frag-eb04ad28), [`formFin_star_smul_mem`](#frag-87fc43cb)</sub>
+<sub>`frag:2781a239` · L419–424 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`latticeMinus`](12-gradeProj-and-7-more.md#frag-99b3d72f), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`latticePlus`](12-gradeProj-and-7-more.md#frag-2486e290), [`smul_le_iff_forall`](02-smul_le_iff_forall.md#frag-101b9c9b), [`mem_latticePlus_iff_formFin`](17-mem_latticePlus_iff_formFin.md#frag-a93f6c91) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +128,7 @@ lemma star_smul_latticePlus_le_latticeMinus (h_le : c • Y.latticePlus x ≤ Y.
   smul_le_iff_forall.2 fun _ hz ↦ (mem_latticeMinus_iff_formFin
     (stringProj_smul_of_mem_latticePlus hz)).2 (formFin_star_smul_mem h_le hz)
 ```
-<sub>`frag:ac035fa5` · L427–432 · uses [`latticePlus`](12-gradeProj-and-7-more.md#frag-2486e290), [`latticeMinus`](12-gradeProj-and-7-more.md#frag-99b3d72f), [`smul_le_iff_forall`](02-smul_le_iff_forall.md#frag-101b9c9b), [`mem_latticeMinus_iff_formFin`](14-formFin_stringProj-and-1-more.md#frag-4924ecad), [`stringProj_smul_of_mem_latticePlus`](13-stringProj_apply_inl-and-9-more.md#frag-eb04ad28), [`formFin_star_smul_mem`](#frag-87fc43cb)</sub>
+<sub>`frag:ac035fa5` · L427–432 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`latticePlus`](12-gradeProj-and-7-more.md#frag-2486e290), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`latticeMinus`](12-gradeProj-and-7-more.md#frag-99b3d72f), [`smul_le_iff_forall`](02-smul_le_iff_forall.md#frag-101b9c9b), [`mem_latticeMinus_iff_formFin`](14-formFin_stringProj-and-1-more.md#frag-4924ecad) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

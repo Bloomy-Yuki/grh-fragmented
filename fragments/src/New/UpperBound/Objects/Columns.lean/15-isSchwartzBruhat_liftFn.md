@@ -36,9 +36,9 @@ content_hash: 514452823ac6
 **Source:** [`src/New/UpperBound/Objects/Columns.lean` L279–285](../../../../../../src/New/UpperBound/Objects/Columns.lean#L279-L285) · **File overview:** [Columns.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsSchwartzBruhat`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`liftFn`](../LiftLawsModuloN.lean/18-ramified-and-1-more.md#frag-957219e5) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`vecToMatrix`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 - [`liftFn_eq_residueDatum`](14-liftFn_eq_residueDatum.md#frag-6a4f0cc8)
@@ -65,7 +65,7 @@ instance isSchwartzBruhat_liftFn (f : Matrix n' n (P → ZMod N) → ℂ) :
   simpa [liftFn_eq_residueDatum] using
     isSchwartzBruhat_residueDatum (w := fun w : P ↦ w.1) _ (by grind [star_notMem])
 ```
-<sub>`frag:8f8779f8` · L279–285 · uses [`IsSchwartzBruhat`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d), [`liftFn`](../LiftLawsModuloN.lean/18-ramified-and-1-more.md#frag-957219e5), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`vecToMatrix`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50), [`liftFn_eq_residueDatum`](14-liftFn_eq_residueDatum.md#frag-6a4f0cc8), [`isSchwartzBruhat_residueDatum`](../../../../Lib/General/Algebra/LevelModulus.lean/12-isSchwartzBruhat_residueDatum.md#frag-8b2c9c6a)</sub>
+<sub>`frag:8f8779f8` · L279–285 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsSchwartzBruhat`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d), [`liftFn`](../LiftLawsModuloN.lean/18-ramified-and-1-more.md#frag-957219e5), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`vecToMatrix`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50), [`liftFn_eq_residueDatum`](14-liftFn_eq_residueDatum.md#frag-6a4f0cc8), [`isSchwartzBruhat_residueDatum`](../../../../Lib/General/Algebra/LevelModulus.lean/12-isSchwartzBruhat_residueDatum.md#frag-8b2c9c6a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

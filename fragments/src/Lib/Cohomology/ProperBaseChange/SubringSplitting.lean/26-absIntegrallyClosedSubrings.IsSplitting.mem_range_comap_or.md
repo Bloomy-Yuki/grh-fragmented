@@ -38,6 +38,7 @@ content_hash: acd70fc6fe6b
 
 **Depends on:**
 - [`absIntegrallyClosedSubrings.IsSplitting`](23-absIntegrallyClosedSubrings.IsSplitting.md#frag-d3af5e88)
+- [`absIntegrallyClosedSubrings`](02-absIntegrallyClosedSubrings.md#frag-7bad13d0)
 - [`absIntegrallyClosedSubrings.quotientFunctor`](06-absIntegrallyClosedSubrings.quotientFunctor.md#frag-bc537a0c)
 - [`absIntegrallyClosedSubrings.exists_valuationSubring_mem_range_comap`](22-absIntegrallyClosedSubrings.exists_valuationSubring_mem_rang.md#frag-087e9110)
 
@@ -64,7 +65,7 @@ lemma absIntegrallyClosedSubrings.IsSplitting.mem_range_comap_or (h_split : IsSp
   obtain ⟨V, hBV, h_range⟩ := exists_valuationSubring_mem_range_comap J γ B p
   exact (h_split.le_or_le V hBV).imp (h_range B₁ _) (h_range B₂ _)
 ```
-<sub>`frag:8955aaa1` · L423–430 · uses [`absIntegrallyClosedSubrings.IsSplitting`](23-absIntegrallyClosedSubrings.IsSplitting.md#frag-d3af5e88), [`absIntegrallyClosedSubrings.quotientFunctor`](06-absIntegrallyClosedSubrings.quotientFunctor.md#frag-bc537a0c), [`absIntegrallyClosedSubrings.exists_valuationSubring_mem_range_comap`](22-absIntegrallyClosedSubrings.exists_valuationSubring_mem_rang.md#frag-087e9110)</sub>
+<sub>`frag:8955aaa1` · L423–430 · uses [`absIntegrallyClosedSubrings.IsSplitting`](23-absIntegrallyClosedSubrings.IsSplitting.md#frag-d3af5e88), [`absIntegrallyClosedSubrings`](02-absIntegrallyClosedSubrings.md#frag-7bad13d0), [`absIntegrallyClosedSubrings.quotientFunctor`](06-absIntegrallyClosedSubrings.quotientFunctor.md#frag-bc537a0c), [`absIntegrallyClosedSubrings.exists_valuationSubring_mem_range_comap`](22-absIntegrallyClosedSubrings.exists_valuationSubring_mem_rang.md#frag-087e9110)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

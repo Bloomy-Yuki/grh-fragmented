@@ -71,8 +71,14 @@ content_hash: b84076c68eac
 - [`TestFunction.map_eq_zero_of_integral_eq_zero`](../FibreIntegral.lean/20-TestFunction.map_eq_zero_of_integral_eq_zero.md#frag-cfcdc8d3) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
 - [`fibreIntegral`, `IsImage`](../FibreIntegral.lean/23-fibreIntegral-and-1-more.md#frag-104064e9) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
 - [`isLocallyConstant_fibreIntegral`](../FibreIntegral.lean/24-isLocallyConstant_fibreIntegral.md#frag-da875873) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
+- [`mem_image_tsupport_of_fibreIntegral_ne_zero`](../FibreIntegral.lean/25-mem_image_tsupport_of_fibreIntegral_ne_zero.md#frag-26221eba) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
+- [`IsImage.smul`](../FibreIntegral.lean/26-IsImage.smul.md#frag-1cb04401) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
+- [`IsImage.conjugate`](../FibreIntegral.lean/27-IsImage.conjugate.md#frag-f3a88e4f) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
+- [`IsSlice.isImage_zero`](../FibreIntegral.lean/28-IsSlice.isImage_zero.md#frag-2370dbc0) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
+- [`IsInvariantDistribution.eq_of_isImage`](../FibreIntegral.lean/29-IsInvariantDistribution.eq_of_isImage.md#frag-eaf5b794) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
 - [`fibreIntegral_mul_conj`](../FibreIntegral.lean/30-fibreIntegral_mul_conj.md#frag-1542ec38) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
 - [`TestFunction.integrable_mul_conj`](../FibreIntegral.lean/31-TestFunction.integrable_mul_conj.md#frag-7351a8a7) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
+- [`IsImage.add`](../FibreIntegral.lean/32-IsImage.add.md#frag-49f78b9a) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
 - [`IsSlice.fibreIntegral_conj_eq`](../FibreIntegral.lean/33-IsSlice.fibreIntegral_conj_eq.md#frag-7921a06b) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
 - [`IsSlice.isLocallyConstant_fibreIntegral_conj`](../FibreIntegral.lean/34-IsSlice.isLocallyConstant_fibreIntegral_conj.md#frag-4279ea2b) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
 - [`IsSlice.exists_isImage`](../FibreIntegral.lean/35-IsSlice.exists_isImage.md#frag-c325d0e0) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`

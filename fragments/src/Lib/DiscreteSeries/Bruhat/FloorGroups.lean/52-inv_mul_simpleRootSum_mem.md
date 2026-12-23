@@ -36,6 +36,9 @@ content_hash: e2eddb399e9d
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean` L1044–1057](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean#L1044-L1057) · **File overview:** [FloorGroups.lean](README.md)
 
 **Depends on:**
+- [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`unitaryLevel`](../../../General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Shape.Form.splitGram`, `Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`simpleRootSum`](49-simpleRootSum.md#frag-a16f5a02)
@@ -61,7 +64,7 @@ its entries just above the diagonal on the frame is divisible by `g` in `Q`. -/
 lemma inv_mul_simpleRootSum_mem (hu : u ∈ unitaryLevel Q g T.splitGram) :
     (g⁻¹ : Rˣ) * simpleRootSum u ∈ Q := by
 ```
-<sub>`frag:a4363deb` · L1044–1047 · uses [`unitaryLevel`](../../../General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`simpleRootSum`](49-simpleRootSum.md#frag-a16f5a02)</sub>
+<sub>`frag:a4363deb` · L1044–1047 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`unitaryLevel`](../../../General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`simpleRootSum`](49-simpleRootSum.md#frag-a16f5a02)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +93,7 @@ TODO(agent): one line saying what this block is.
   rwa [Matrix.smul_apply, Matrix.sub_apply, one_apply_ne h_ne, sub_zero, Units.smul_def,
     smul_eq_mul] at h_entry
 ```
-<sub>`frag:efdb7f51` · L1049–1057 · uses [`simpleRootSum`](49-simpleRootSum.md#frag-a16f5a02), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`mem_unitaryLevel_splitGram_iff`](51-mem_unitaryLevel_splitGram_iff.md#frag-c798c790), [`besselFrame_injective`](../../../Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-af1a4b55)</sub>
+<sub>`frag:efdb7f51` · L1049–1057 · uses [`simpleRootSum`](49-simpleRootSum.md#frag-a16f5a02), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`mem_unitaryLevel_splitGram_iff`](51-mem_unitaryLevel_splitGram_iff.md#frag-c798c790), [`besselFrame_injective`](../../../Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-af1a4b55)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

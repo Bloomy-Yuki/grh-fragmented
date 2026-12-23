@@ -51,6 +51,7 @@ content_hash: e3fa4e272a0e
 - [`cup`](../../Hodge/CupProduct.lean/29-cup.md#frag-ff232eb4) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`genericAlg`](../../../PadicComparison/HodgeTate/GenericFibre.lean/21-genericAlg.md#frag-281dd77c) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`_root_.CategoryTheory.Functor.mulPairing`](../../Hodge/Site.lean/12-hodgeCoeff-and-2-more.md#frag-3711217f) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`projSpace.exists_relative_point_class`](12-projSpace.exists_relative_point_class.md#frag-0d5ec070)
 - [`relFreeAb.π`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-9e832946) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`offPoints`, `affineSpace`, `unimodular`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-b7bcdc58) · `src/Lib/General/Geometry/EtaleCharts.lean`
@@ -108,7 +109,7 @@ lemma projSpace.exists_hodgeTateMap_pointClass_line :
       cup (genericAlg ⋙ forget₂ (CommAlg ℂ_[p]) (AlgCat ℂ_[p])).mulPairing x η (add_comm 2 n) = 0 →
         x = 0 := by
 ```
-<sub>`frag:6815950f` · L677–691 · uses [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`genericOver`](../../../PadicComparison/HodgeTate/GenericFibre.lean/25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`New.Variety.projSpace`](../ProjectiveSpace.lean/02-New.Variety.projSpace.md#frag-c2b4a387), [`genericCoeff`](../../../PadicComparison/HodgeTate/GenericFibre.lean/23-genericCoeff.md#frag-abf4cf87), [`hodgeTateMap`](../../../PadicComparison/HodgeTate/Map.lean/16-hodgeTateMap.md#frag-6a86489d), [`pointClass`](../../Hodge/GrothendieckSymbol.lean/43-IsPointSum-and-1-more.md#frag-8f89598a), [`affinePoint`](../ProjectiveSpace.lean/07-affinePoint.md#frag-692f8d9f) +7 more</sub>
+<sub>`frag:6815950f` · L677–691 · uses [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`genericOver`](../../../PadicComparison/HodgeTate/GenericFibre.lean/25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`New.Variety.projSpace`](../ProjectiveSpace.lean/02-New.Variety.projSpace.md#frag-c2b4a387), [`genericCoeff`](../../../PadicComparison/HodgeTate/GenericFibre.lean/23-genericCoeff.md#frag-abf4cf87), [`hodgeTateMap`](../../../PadicComparison/HodgeTate/Map.lean/16-hodgeTateMap.md#frag-6a86489d), [`pointClass`](../../Hodge/GrothendieckSymbol.lean/43-IsPointSum-and-1-more.md#frag-8f89598a), [`affinePoint`](../ProjectiveSpace.lean/07-affinePoint.md#frag-692f8d9f) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -203,7 +204,7 @@ end New.Variety
 
 end LinePointClass
 ```
-<sub>`frag:39783fd5` · L693–767 · uses [`projSpace.exists_relative_point_class`](12-projSpace.exists_relative_point_class.md#frag-0d5ec070), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`genericOver`](../../../PadicComparison/HodgeTate/GenericFibre.lean/25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`New.Variety.projSpace`](../ProjectiveSpace.lean/02-New.Variety.projSpace.md#frag-c2b4a387), [`genericCoeff`](../../../PadicComparison/HodgeTate/GenericFibre.lean/23-genericCoeff.md#frag-abf4cf87), [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`relFreeAb.π`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-9e832946) +39 more</sub>
+<sub>`frag:39783fd5` · L693–767 · uses [`projSpace.exists_relative_point_class`](12-projSpace.exists_relative_point_class.md#frag-0d5ec070), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`genericOver`](../../../PadicComparison/HodgeTate/GenericFibre.lean/25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`New.Variety.projSpace`](../ProjectiveSpace.lean/02-New.Variety.projSpace.md#frag-c2b4a387), [`genericCoeff`](../../../PadicComparison/HodgeTate/GenericFibre.lean/23-genericCoeff.md#frag-abf4cf87), [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`relFreeAb.π`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-9e832946) +40 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

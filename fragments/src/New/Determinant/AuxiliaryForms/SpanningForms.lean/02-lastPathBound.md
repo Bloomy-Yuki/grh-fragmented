@@ -36,6 +36,8 @@ content_hash: b6817e70234b
 **Source:** [`src/New/Determinant/AuxiliaryForms/SpanningForms.lean` L61–67](../../../../../../src/New/Determinant/AuxiliaryForms/SpanningForms.lean#L61-L67) · **File overview:** [SpanningForms.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`vectorCountBound`, `edgeMatrixCountBound`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e4bc5b70) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 
@@ -62,7 +64,7 @@ of matrices modulo `𝔪` at an edge. -/
 abbrev lastPathBound (ϑ : D.MFoldTwist) : ℕ :=
   vectorCountBound ϑ ^ D.m ^ 2 * edgeMatrixCountBound ϑ ^ (2 * D.m)
 ```
-<sub>`frag:f15033b1` · L61–67 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`vectorCountBound`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e4bc5b70), [`edgeMatrixCountBound`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-45578c8d)</sub>
+<sub>`frag:f15033b1` · L61–67 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`vectorCountBound`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e4bc5b70), [`edgeMatrixCountBound`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-45578c8d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,9 +37,14 @@ content_hash: f91f7c164393
 
 **Depends on:**
 - [`pFlat`](../TestCategory.lean/26-perfectRing_locConstAlg-and-3-more.md#frag-271f07b8) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`relFreeAbOfHom`](16-relFreeAbOfHom.md#frag-a60fdcda)
+- [`PerfectAlg`, `MaxIdealFlat`](../../../General/Algebra/PerfectAlgebras.lean/03-PerfectAlg-and-3-more.md#frag-3be37a01) · `src/Lib/General/Algebra/PerfectAlgebras.lean`
+- [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`perfectAlmostCoeff`](18-instance-priority-and-2-more.md#frag-3b6121a8)
+- [`tensorWith`](../TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`tensorPush`](10-tensorPush.md#frag-848bdd72)
-- [`PerfectAlg`, `MaxIdealFlat`](../../../General/Algebra/PerfectAlgebras.lean/03-PerfectAlg-and-3-more.md#frag-3be37a01) · `src/Lib/General/Algebra/PerfectAlgebras.lean`
 - [`pFlat_ne_zero`](../TestCategory.lean/33-pFlat_ne_zero-and-2-more.md#frag-673a6bfc) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`H.push_bijective_of_isIso`](../../../Cohomology/Etale/BijectiveComparisons.lean/32-H.push_bijective_of_isIso-and-1-more.md#frag-86814c06) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`isoOfAppBijective`](../../../Cohomology/Etale/Basic.lean/12-isoOfAppBijective.md#frag-ef11624b) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -66,7 +71,7 @@ lemma tensorPush_quotient_ne_zero (hN : ∀ x : N, pFlat • x = 0) (hz : z ≠ 
     (hI : (∀ y ∈ I, algebraMap OFlat a.obj pFlat ∣ y) ∨ IsRadical (algebraMap OFlat a.obj pFlat)) :
     tensorPush (mkₐ S I).toLinearMap z ≠ 0 := by
 ```
-<sub>`frag:92ead70e` · L620–627 · uses [`pFlat`](../TestCategory.lean/26-perfectRing_locConstAlg-and-3-more.md#frag-271f07b8), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`tensorPush`](10-tensorPush.md#frag-848bdd72)</sub>
+<sub>`frag:92ead70e` · L620–627 · uses [`pFlat`](../TestCategory.lean/26-perfectRing_locConstAlg-and-3-more.md#frag-271f07b8), [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`relFreeAbOfHom`](16-relFreeAbOfHom.md#frag-a60fdcda), [`PerfectAlg`](../../../General/Algebra/PerfectAlgebras.lean/03-PerfectAlg-and-3-more.md#frag-3be37a01), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`perfectAlmostCoeff`](18-instance-priority-and-2-more.md#frag-3b6121a8), [`tensorWith`](../TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

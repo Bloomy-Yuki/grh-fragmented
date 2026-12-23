@@ -37,6 +37,8 @@ content_hash: ebf95313c75e
 
 **Depends on:**
 - [`SourceForm`](../../../UpperBound/Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05) · `src/New/UpperBound/Objects/Columns.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d) · `src/New/Spanning/Bessel/FillingData.lean`
 - [`centralRep`](../../../UpperBound/Size/ShortColumns.lean/29-centralRep.md#frag-4f15abe0) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`latticeScale`](../../../UpperBound/Objects/Rows.lean/12-latticeScale-and-1-more.md#frag-76c8572d) · `src/New/UpperBound/Objects/Rows.lean`
@@ -68,7 +70,7 @@ def sourceFormCoords :
   LinearEquiv.ofBijective (D.centralRep (D.latticeScale 0))
     (D.centralRep.apply_bijective (D.latticeScale 0)) ≪≫ₗ D.filling_fits.sourceFormCoords
 ```
-<sub>`frag:a5d8780a` · L130–135 · uses [`SourceForm`](../../../UpperBound/Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`centralRep`](../../../UpperBound/Size/ShortColumns.lean/29-centralRep.md#frag-4f15abe0), [`latticeScale`](../../../UpperBound/Objects/Rows.lean/12-latticeScale-and-1-more.md#frag-76c8572d), [`filling_fits`](02-filling_fits.md#frag-4a38336f)</sub>
+<sub>`frag:a5d8780a` · L130–135 · uses [`SourceForm`](../../../UpperBound/Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`centralRep`](../../../UpperBound/Size/ShortColumns.lean/29-centralRep.md#frag-4f15abe0), [`latticeScale`](../../../UpperBound/Objects/Rows.lean/12-latticeScale-and-1-more.md#frag-76c8572d), [`filling_fits`](02-filling_fits.md#frag-4a38336f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

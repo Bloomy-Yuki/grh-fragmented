@@ -56,10 +56,13 @@ content_hash: 513e44f80eaf
 - [`placeOver`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`FinPlace.isPlaceOver_placeOver`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/11-FinPlace.isPlaceOver_placeOver.md#frag-a058cfc1) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`exists_isFrob`](../../../../Lib/ClassField/Places/DecompositionCompletion.lean/28-exists_isFrob.md#frag-0cf15049) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`IsCompatibleAt`](../../../../Lib/GaloisRep/Main/AttachedRepresentations.lean/03-IsCompatibleAt.md#frag-74defb55) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 - [`New.GaloisRep.sphericalCompat_std`](../../../../Lib/GaloisRep/Main/AllRanks.lean/12-New.GaloisRep.sphericalCompat_std.md#frag-f5c011d5) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`Isotypic.isEigenform`](../../../../Lib/GaloisRep/Main/AllRanks.lean/23-Isotypic.isEigenform.md#frag-7b87905c) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`Isotypic.attached_galRep`](../../../../Lib/GaloisRep/Main/AllRanks.lean/28-Isotypic.attached_galRep.md#frag-b51a1bc7) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`IsCompatibleAt.polyKillsAt`](../../../../Lib/GaloisRep/Main/AttachedRepresentations.lean/06-IsCompatibleAt.polyKillsAt.md#frag-c3983111) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
+- [`valuation_natCast_eq_one_iff`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-9857e52f) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`normalizingAvatar`](../../GaloisRepresentations/SelmerHypotheses.lean/30-normalizingAvatar.md#frag-64b00f7f) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`isRoot_of_isRoot_charpoly`](../../../../Lib/GaloisRep/Main/AttachedRepresentations.lean/09-isRoot_of_isRoot_charpoly.md#frag-f8f7f032) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 - [`normalizingAvatar_eq_of_isFrob`](11-normalizingAvatar_eq_of_isFrob.md#frag-a6e9034b)
@@ -67,6 +70,7 @@ content_hash: 513e44f80eaf
 - [`hasHeckePolyAt_iff_localFormRep`](../../../../Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean/08-hasHeckePolyAt_iff_localFormRep.md#frag-d828957a) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
 - [`New.Patching.isRoot_chain_of_norm`](../../../../Lib/LocalGL/SphericalChainLemma.lean/19-New.Patching.isRoot_chain_of_norm.md#frag-de426e44) · `src/Lib/LocalGL/SphericalChainLemma.lean`
 - [`isUnitary_localFormRep`](../../../../Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean/06-Space.isUnitary_formTranslation-and-1-more.md#frag-c5fb984b) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
+- [`SphericalCompat.isCompatibleAt`](../../../../Lib/GaloisRep/Main/AttachedRepresentations.lean/08-SphericalCompat.isCompatibleAt.md#frag-ce4038d2) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 
 **Used by:**
 - [`exists_heckePolyOnForms_eq_zero`](../DenominatorBound.lean/18-exists_heckePolyOnForms_eq_zero.md#frag-47aca46e) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
@@ -147,7 +151,7 @@ TODO(agent): one line saying what this block is.
   exact Patching.isRoot_chain_of_norm isUnitary_localFormRep h_sph hf_ne h_poly h_eig h_root h_norm
     hi
 ```
-<sub>`frag:6cd131bf` · L315–340 · uses [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`placeOver`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289), [`FinPlace.isPlaceOver_placeOver`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/11-FinPlace.isPlaceOver_placeOver.md#frag-a058cfc1), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`IsFrob`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`IsCompatibleAt`](../../../../Lib/GaloisRep/Main/AttachedRepresentations.lean/03-IsCompatibleAt.md#frag-74defb55), [`Isotypic.galRep`](../../../../Lib/GaloisRep/Main/AllRanks.lean/18-Isotypic.heckeEigenvalues-and-2-more.md#frag-abbecd78) +13 more</sub>
+<sub>`frag:6cd131bf` · L315–340 · uses [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`placeOver`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289), [`FinPlace.isPlaceOver_placeOver`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/11-FinPlace.isPlaceOver_placeOver.md#frag-a058cfc1), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsFrob`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) +19 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

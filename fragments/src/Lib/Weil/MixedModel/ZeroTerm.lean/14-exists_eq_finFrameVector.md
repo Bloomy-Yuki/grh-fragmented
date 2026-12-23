@@ -38,8 +38,11 @@ content_hash: 0d7b540ebb1e
 
 **Depends on:**
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`finFrameVector`](11-finFrameVector-and-1-more.md#frag-e76b5816)
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`frameAt`](../IsotropicSplitting.lean/50-frameAt.md#frag-769a164e) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`adjoint_mulVec_finFrameVector`](13-adjoint_mulVec_finFrameVector.md#frag-7b59d832)
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
@@ -63,7 +66,7 @@ omit [WeilData E] in
 lemma exists_eq_finFrameVector (y : n → 𝔸f E) :
     ∃ (a : p → 𝔸f E) (w : n₀ → 𝔸f E) (b : p → 𝔸f E), y = D.finFrameVector g t a w b := by
 ```
-<sub>`frag:740b0fa2` · L380–383 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finFrameVector`](11-finFrameVector-and-1-more.md#frag-e76b5816)</sub>
+<sub>`frag:740b0fa2` · L380–383 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finFrameVector`](11-finFrameVector-and-1-more.md#frag-e76b5816), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +98,7 @@ TODO(agent): one line saying what this block is.
   -- The vector built from the three blocks of `A y` has the same image as `y`.
   exact ⟨_, _, _, h_bij.injective (h_section (A y)).symm⟩
 ```
-<sub>`frag:c3a56a5d` · L385–396 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`frameAt`](../IsotropicSplitting.lean/50-frameAt.md#frag-769a164e), [`finFrameVector`](11-finFrameVector-and-1-more.md#frag-e76b5816), [`adjoint_mulVec_finFrameVector`](13-adjoint_mulVec_finFrameVector.md#frag-7b59d832), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b)</sub>
+<sub>`frag:c3a56a5d` · L385–396 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`frameAt`](../IsotropicSplitting.lean/50-frameAt.md#frag-769a164e), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`finFrameVector`](11-finFrameVector-and-1-more.md#frag-e76b5816), [`adjoint_mulVec_finFrameVector`](13-adjoint_mulVec_finFrameVector.md#frag-7b59d832) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

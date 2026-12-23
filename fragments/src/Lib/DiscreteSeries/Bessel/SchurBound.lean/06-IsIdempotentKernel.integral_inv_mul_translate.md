@@ -39,7 +39,9 @@ content_hash: 211c18ea2533
 **Depends on:**
 - [`IsIdempotentKernel`](../../../General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1) · `src/Lib/General/Measure/IdempotentKernel.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`convolve_besselAverage`](../../../../New/Spanning/Bessel/LargeFunction.lean/28-convolve_besselAverage.md#frag-3555bf22) · `src/New/Spanning/Bessel/LargeFunction.lean`
+- [`convolve_formalDegree_mul_dsCoeffInFrame_self`](../../../../New/Spanning/Bessel/SchurBound.lean/04-convolve_formalDegree_mul_dsCoeffInFrame_self.md#frag-e8de8e64) · `src/New/Spanning/Bessel/SchurBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-24adc938"></a>

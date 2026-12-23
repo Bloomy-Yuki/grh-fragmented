@@ -40,13 +40,19 @@ content_hash: 2fa64b55355d
 - [`New.IsDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-031506d2) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
 - [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`Variety.UniversalFamily.datumPoint`](16-Variety.UniversalFamily.datumPoint.md#frag-937b6d04)
+- [`Variety.UniversalFamily`](11-Variety.UniversalFamily.md#frag-c3a3f954)
 - [`NonzeroTorsion`](../../HeckeTower/Model.lean/35-NonzeroTorsion-and-1-more.md#frag-6683433c) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`smoothOfRelativeDimension_fibrePower_one`](30-smoothOfRelativeDimension_fibrePower_one.md#frag-8ce9d8e8)
+- [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`BallFibre`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`isGroupBaseChange`](../../ThetaModuli/ThetaFamilyRigidity.lean/04-isGroupBaseChange.md#frag-5a5662c8) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`AnalyticFamily.ballPoint`](../../Uniformisation/BallModel.lean/20-AnalyticFamily.ballPoint.md#frag-6fce54f3) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [`fibrePower_ext_iff`](17-fibrePower_ext_iff.md#frag-d23d126c)
 - [`ThetaObject.pointOf_hom`](14-ThetaObject.pointOf_hom-and-1-more.md#frag-a83a0128)
+- [`π`](../../Uniformisation/TorusModel.lean/05-fragment.md#frag-052511df) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`pointEquiv`](../../AbelianScheme/Basic.lean/14-pointEquiv.md#frag-105a78d4) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`IsPointOf.eq_datumPoint`](26-isPointOf_datumPoint-and-2-more.md#frag-33dfadf1)
 
@@ -68,7 +74,7 @@ dense in the fibre power of 𝒜 with one factor for each marked vector. -/
 lemma isDenseFamily_datumPoint (ν : ℕ) :
     IsDenseFamily fun a : ModuliPoint E D.Index ν ↦ (U.datumPoint 1 a).left := by
 ```
-<sub>`frag:313f3802` · L1051–1054 · uses [`New.IsDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-031506d2), [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`Variety.UniversalFamily.datumPoint`](16-Variety.UniversalFamily.datumPoint.md#frag-937b6d04)</sub>
+<sub>`frag:313f3802` · L1051–1054 · uses [`New.IsDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-031506d2), [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`Variety.UniversalFamily.datumPoint`](16-Variety.UniversalFamily.datumPoint.md#frag-937b6d04), [`Variety.UniversalFamily`](11-Variety.UniversalFamily.md#frag-c3a3f954)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +111,7 @@ TODO(agent): one line saying what this block is.
     · simp [π, IsGroupBaseChange.pointEquiv, hP i]
   exact ⟨f.ballPoint 0 (p, P), (IsPointOf.eq_datumPoint h_pt).symm⟩
 ```
-<sub>`frag:a3154960` · L1056–1072 · uses [`NonzeroTorsion`](../../HeckeTower/Model.lean/35-NonzeroTorsion-and-1-more.md#frag-6683433c), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`smoothOfRelativeDimension_fibrePower_one`](30-smoothOfRelativeDimension_fibrePower_one.md#frag-8ce9d8e8), [`BallFibre`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`isGroupBaseChange`](../../ThetaModuli/ThetaFamilyRigidity.lean/04-isGroupBaseChange.md#frag-5a5662c8), [`fibrePower_ext_iff`](17-fibrePower_ext_iff.md#frag-d23d126c), [`ThetaObject.pointOf_hom`](14-ThetaObject.pointOf_hom-and-1-more.md#frag-a83a0128), [`pointEquiv`](../../AbelianScheme/Basic.lean/14-pointEquiv.md#frag-105a78d4) +1 more</sub>
+<sub>`frag:a3154960` · L1056–1072 · uses [`NonzeroTorsion`](../../HeckeTower/Model.lean/35-NonzeroTorsion-and-1-more.md#frag-6683433c), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`Variety.UniversalFamily`](11-Variety.UniversalFamily.md#frag-c3a3f954), [`smoothOfRelativeDimension_fibrePower_one`](30-smoothOfRelativeDimension_fibrePower_one.md#frag-8ce9d8e8), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`BallFibre`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

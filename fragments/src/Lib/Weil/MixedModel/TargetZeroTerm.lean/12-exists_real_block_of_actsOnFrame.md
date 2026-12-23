@@ -40,6 +40,8 @@ content_hash: 45e680d75395
 - [`GInf`, `G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ActsOnFrame`](../IsotropicSplitting.lean/30-ActsOnFrame.md#frag-59ad676f) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`iCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-4e96bff2) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`iAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
@@ -69,7 +71,7 @@ lemma exists_real_block_of_actsOnFrame {g : GInf E t'} {m : Matrix Unit Unit (�
       X.iCoord * (G.adeleMatrix ((g, 1) : G E t') * X.iAdelic) = G.adeleMatrix
         ((h, 1) : G E t) := by
 ```
-<sub>`frag:4120a6d3` · L280–286 · uses [`GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ActsOnFrame`](../IsotropicSplitting.lean/30-ActsOnFrame.md#frag-59ad676f), [`iCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-4e96bff2), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`iAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed)</sub>
+<sub>`frag:4120a6d3` · L280–286 · uses [`GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ActsOnFrame`](../IsotropicSplitting.lean/30-ActsOnFrame.md#frag-59ad676f), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`iCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-4e96bff2), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ TODO(agent): one line saying what this block is.
     simpa [h_coord, G.adeleMatrix_snd, Gf.coe_one, one_apply, apply_ite Prod.snd] using h_entry
   exact ⟨h, h_block.symm⟩
 ```
-<sub>`frag:be4028db` · L288–300 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`iCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-4e96bff2), [`iAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`exists_eq_radicalElement_mul_levi`](../IsotropicSplitting.lean/46-exists_eq_radicalElement_mul_levi.md#frag-e67201ac), [`coord_mul_frame`](../IsotropicSplitting.lean/23-coord_mul_frame.md#frag-07cf9efc), [`Gf.val_ext`](../../../Adelic/Unitary/Defs.lean/11-Gf.coe_mul-and-6-more.md#frag-fddca410), [`G.adeleMatrix_snd`](../../../Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-5593cbdf) +1 more</sub>
+<sub>`frag:be4028db` · L288–300 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`iCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-4e96bff2), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`iAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`exists_eq_radicalElement_mul_levi`](../IsotropicSplitting.lean/46-exists_eq_radicalElement_mul_levi.md#frag-e67201ac), [`coord_mul_frame`](../IsotropicSplitting.lean/23-coord_mul_frame.md#frag-07cf9efc) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,7 @@ content_hash: 5e1153fa63bc
 **Depends on:**
 - [`IsUnimodular`](../../../General/LinearAlgebra/IntegralLattices.lean/28-IsUnimodular.md#frag-980f5ac6) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`latticeMultiple`](../ResidueClasses.lean/02-latticeMultiple.md#frag-912412f3) · `src/Lib/SiegelWeil/OneVector/ResidueClasses.lean`
 - [`intVectors`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`mulVec_mem_intVectors_iff`](../../../General/LinearAlgebra/IntegralLattices.lean/30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-d1f0f0c3) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
@@ -67,7 +68,7 @@ lemma smul_mem_intVectors_of_psi_eq_one (hJ : IsUnimodular P.integers J) {g : A�
     {d : κ → A} (h_triv : ∀ y ∈ latticeMultiple κ g, P.ψ (b * (star y ⬝ᵥ J *ᵥ d)) = 1) :
     (b * star g.val) • d ∈ intVectors P.integers κ := by
 ```
-<sub>`frag:b97c6d7a` · L85–93 · uses [`IsUnimodular`](../../../General/LinearAlgebra/IntegralLattices.lean/28-IsUnimodular.md#frag-980f5ac6), [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`latticeMultiple`](../ResidueClasses.lean/02-latticeMultiple.md#frag-912412f3), [`intVectors`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90)</sub>
+<sub>`frag:b97c6d7a` · L85–93 · uses [`IsUnimodular`](../../../General/LinearAlgebra/IntegralLattices.lean/28-IsUnimodular.md#frag-980f5ac6), [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`latticeMultiple`](../ResidueClasses.lean/02-latticeMultiple.md#frag-912412f3), [`intVectors`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +103,7 @@ TODO(agent): one line saying what this block is.
   rw [h_eq]
   exact h_triv _ h_mem
 ```
-<sub>`frag:bc401c9a` · L95–109 · uses [`mulVec_mem_intVectors_iff`](../../../General/LinearAlgebra/IntegralLattices.lean/30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-d1f0f0c3), [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`latticeMultiple`](../ResidueClasses.lean/02-latticeMultiple.md#frag-912412f3), [`mem_latticeMultiple`](../ResidueClasses.lean/03-mem_latticeMultiple-and-2-more.md#frag-ac7f0fc0)</sub>
+<sub>`frag:bc401c9a` · L95–109 · uses [`mulVec_mem_intVectors_iff`](../../../General/LinearAlgebra/IntegralLattices.lean/30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-d1f0f0c3), [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`latticeMultiple`](../ResidueClasses.lean/02-latticeMultiple.md#frag-912412f3), [`mem_latticeMultiple`](../ResidueClasses.lean/03-mem_latticeMultiple-and-2-more.md#frag-ac7f0fc0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

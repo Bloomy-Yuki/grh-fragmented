@@ -38,6 +38,7 @@ content_hash: 2effce388438
 
 **Depends on:**
 - [`FinComplexSpace`](../AppellHumbertData.lean/04-FinComplexSpace.md#frag-1003025b) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`analyticAt_of_eventually_differentiableAt`](../../../General/Analysis/HolomorphicIntegrals.lean/13-analyticAt_of_eventually_differentiableAt.md#frag-68d42b43) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
 **Used by:**
@@ -76,7 +77,7 @@ lemma New.ThetaTori.eq_zero_of_differentiable_of_mul_eq_zero {f g : V → ℂ} (
     (hg : Differentiable ℂ g) (h : f * g = 0) (hf_ne : f ≠ 0) :
     g = 0 := by
 ```
-<sub>`frag:cf045b57` · L664–684 · uses [`FinComplexSpace`](../AppellHumbertData.lean/04-FinComplexSpace.md#frag-1003025b)</sub>
+<sub>`frag:cf045b57` · L664–684 · uses [`FinComplexSpace`](../AppellHumbertData.lean/04-FinComplexSpace.md#frag-1003025b), [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

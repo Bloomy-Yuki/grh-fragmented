@@ -40,6 +40,7 @@ content_hash: 7e4353f27ebd
 - [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`translatedX`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`norm_coeff_pow_taylorVia_translatedX_recursion_lt_one`](16-norm_coeff_pow_taylorVia_translatedX_recursion_lt_one.md#frag-1ef2ba83)
 - [`norm_a₁_le_one`](../../../../Lib/CM/Integrality/TorsionValues.lean/04-norm_a1_le_one.md#frag-0f32a041) · `src/Lib/CM/Integrality/TorsionValues.lean`
 - [`norm_lt_one_of_eq_mul_add_mul`](../../../../Lib/CM/GoodReduction.lean/42-norm_lt_one_of_eq_mul_add_mul.md#frag-17275ff8) · `src/Lib/CM/GoodReduction.lean`
@@ -65,7 +66,7 @@ lemma norm_coeff_pow_taylorVia_translatedX_lt_one (hp : chiK d p = -1) {m : ℕ}
     {n : ℕ} (hn : n ≤ m) :
     ‖coeff (p - 1) (taylorVia ιₚ C.translatedX ^ n)‖ < 1 := by
 ```
-<sub>`frag:d77427ff` · L408–414 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad)</sub>
+<sub>`frag:d77427ff` · L408–414 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +115,7 @@ TODO(agent): one line saying what this block is.
             -((n + 1) * ιₚ C.a₁ ^ 2 * c₁ + (4 * n + 2) * c₀)‖ := by ring_nf
       _ < 1 := (norm_add_le_max _ _).trans_lt (max_lt h_rec (by rwa [norm_neg]))
 ```
-<sub>`frag:4b52f0b3` · L416–444 · uses [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`norm_coeff_pow_taylorVia_translatedX_recursion_lt_one`](16-norm_coeff_pow_taylorVia_translatedX_recursion_lt_one.md#frag-1ef2ba83), [`norm_a₁_le_one`](../../../../Lib/CM/Integrality/TorsionValues.lean/04-norm_a1_le_one.md#frag-0f32a041), [`norm_lt_one_of_eq_mul_add_mul`](../../../../Lib/CM/GoodReduction.lean/42-norm_lt_one_of_eq_mul_add_mul.md#frag-17275ff8)</sub>
+<sub>`frag:4b52f0b3` · L416–444 · uses [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`norm_coeff_pow_taylorVia_translatedX_recursion_lt_one`](16-norm_coeff_pow_taylorVia_translatedX_recursion_lt_one.md#frag-1ef2ba83), [`norm_a₁_le_one`](../../../../Lib/CM/Integrality/TorsionValues.lean/04-norm_a1_le_one.md#frag-0f32a041), [`norm_lt_one_of_eq_mul_add_mul`](../../../../Lib/CM/GoodReduction.lean/42-norm_lt_one_of_eq_mul_add_mul.md#frag-17275ff8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

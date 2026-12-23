@@ -44,6 +44,7 @@ content_hash: 8b2c3f08f88b
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`IsNearPair`](05-IsNearPair.md#frag-2dd4716a)
 - [`ne_d_of_placeClass_eq`](02-ne_d_of_placeClass_eq.md#frag-b7444f9d)
@@ -54,6 +55,8 @@ content_hash: 8b2c3f08f88b
 - [`placeOfInt_pow`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-69301a94) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
+- [`isCouplingFamily_of_isNearPair`](../Cases.lean/22-isCouplingFamily_of_isNearPair.md#frag-7eef37ba) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`leastValLE_six_of_isNearPair`](../Cases.lean/29-leastValLE_six_of_isNearPair.md#frag-8abd0ad4) · `src/New/Derivatives/Sharpness/Cases.lean`
 - [`IsNearPair.exponent_unique`](07-IsNearPair.exponent_unique.md#frag-23da5c1a)
 - [`IsNearPair.eq_and_eq_of_partner_eq`](08-IsNearPair.eq_and_eq_of_partner_eq.md#frag-e66aa99d)
 - [`IsNearPair.end_ne_start`](09-IsNearPair.end_ne_start.md#frag-f0da0ef4)
@@ -74,7 +77,7 @@ lemma IsNearPair.ne_d {D : Data P} {p : ℕ} {τ : D.Φ} {e : ℕ} (h : D.IsNear
     ((D.placeClass_of_mem_bPlaces _ h.end_mem).trans
       (D.placeClass_of_mem_bPlaces _ h.start_mem).symm)
 ```
-<sub>`frag:c5b47602` · L134–138 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsNearPair`](05-IsNearPair.md#frag-2dd4716a), [`ne_d_of_placeClass_eq`](02-ne_d_of_placeClass_eq.md#frag-b7444f9d)</sub>
+<sub>`frag:c5b47602` · L134–138 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsNearPair`](05-IsNearPair.md#frag-2dd4716a), [`ne_d_of_placeClass_eq`](02-ne_d_of_placeClass_eq.md#frag-b7444f9d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +103,7 @@ lemma IsNearPair.inert_and_odd {D : Data P} {p : ℕ} {τ : D.Φ} {e : ℕ} (h :
   obtain ⟨-, h_mem⟩ := mem_positivePartnerExponents.1 h.exponent_mem
   exact (mem_partnerExponents.1 h_mem).resolve_left h.ne_d
 ```
-<sub>`frag:8d75b9a4` · L141–146 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsNearPair`](05-IsNearPair.md#frag-2dd4716a), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`mem_positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/11-mem_partnerExponents-and-1-more.md#frag-3e37d15b), [`mem_partnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/11-mem_partnerExponents-and-1-more.md#frag-371059fa), [`IsNearPair.ne_d`](#frag-c5b47602)</sub>
+<sub>`frag:8d75b9a4` · L141–146 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsNearPair`](05-IsNearPair.md#frag-2dd4716a), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`mem_positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/11-mem_partnerExponents-and-1-more.md#frag-3e37d15b), [`mem_partnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/11-mem_partnerExponents-and-1-more.md#frag-371059fa), [`IsNearPair.ne_d`](#frag-c5b47602)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +125,7 @@ TODO(agent): one line saying what this block is.
 lemma IsNearPair.inert {D : Data P} {p : ℕ} {τ : D.Φ} {e : ℕ} (h : D.IsNearPair p τ e) :
     chiK P.d p = -1 := h.inert_and_odd.1
 ```
-<sub>`frag:a7907cdf` · L149–150 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsNearPair`](05-IsNearPair.md#frag-2dd4716a), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`IsNearPair.inert_and_odd`](#frag-8d75b9a4)</sub>
+<sub>`frag:a7907cdf` · L149–150 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsNearPair`](05-IsNearPair.md#frag-2dd4716a), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`IsNearPair.inert_and_odd`](#frag-8d75b9a4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -144,7 +147,7 @@ TODO(agent): one line saying what this block is.
 lemma IsNearPair.odd {D : Data P} {p : ℕ} {τ : D.Φ} {e : ℕ} (h : D.IsNearPair p τ e) : Odd e :=
   h.inert_and_odd.2
 ```
-<sub>`frag:687d1db4` · L153–154 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsNearPair`](05-IsNearPair.md#frag-2dd4716a), [`IsNearPair.inert_and_odd`](#frag-8d75b9a4)</sub>
+<sub>`frag:687d1db4` · L153–154 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsNearPair`](05-IsNearPair.md#frag-2dd4716a), [`IsNearPair.inert_and_odd`](#frag-8d75b9a4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -166,7 +169,7 @@ TODO(agent): one line saying what this block is.
 lemma IsNearPair.pos {D : Data P} {p : ℕ} {τ : D.Φ} {e : ℕ} (h : D.IsNearPair p τ e) : 0 < e :=
   h.odd.pos
 ```
-<sub>`frag:ecef2d18` · L157–158 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsNearPair`](05-IsNearPair.md#frag-2dd4716a), [`IsNearPair.odd`](#frag-687d1db4)</sub>
+<sub>`frag:ecef2d18` · L157–158 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsNearPair`](05-IsNearPair.md#frag-2dd4716a), [`IsNearPair.odd`](#frag-687d1db4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -190,7 +193,7 @@ lemma IsNearPair.partner_eq {D : Data P} {p : ℕ} {τ : D.Φ} {e : ℕ} (h : D.
     P.partner D.towerExp p e τ = D.placeOfInt (-p) ^ e * τ := by
   rw [partner, ← h.odd.neg_pow, placeOfInt_pow]
 ```
-<sub>`frag:faaafdc2` · L161–164 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsNearPair`](05-IsNearPair.md#frag-2dd4716a), [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`IsNearPair.odd`](#frag-687d1db4), [`placeOfInt_pow`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-69301a94)</sub>
+<sub>`frag:faaafdc2` · L161–164 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsNearPair`](05-IsNearPair.md#frag-2dd4716a), [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`IsNearPair.odd`](#frag-687d1db4), [`placeOfInt_pow`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-69301a94)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -214,7 +217,7 @@ lemma IsNearPair.pow_mul_mem {D : Data P} {p : ℕ} {τ : D.Φ} {e : ℕ} (h : D
     D.placeOfInt (-p) ^ e * τ ∈ D.bPlaces := by
   simpa only [h.partner_eq] using h.end_mem
 ```
-<sub>`frag:c96fdbd2` · L167–170 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsNearPair`](05-IsNearPair.md#frag-2dd4716a), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`IsNearPair.partner_eq`](#frag-faaafdc2)</sub>
+<sub>`frag:c96fdbd2` · L167–170 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsNearPair`](05-IsNearPair.md#frag-2dd4716a), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`IsNearPair.partner_eq`](#frag-faaafdc2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: 8d8a6f03b5df
 
 **Depends on:**
 - [`placeSpace`](13-placeSpace.md#frag-fabe6882)
+- [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04)
+- [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`killingPlaces`, `finiteValueSubring`](18-killingPlaces-and-1-more.md#frag-52a01d1e)
 - [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`projHom`](06-prodValuationRing-and-3-more.md#frag-041ba761)
@@ -74,7 +76,7 @@ private lemma exists_valuationSubring_eq_finiteValueSubring {x : placeSpace z �
         (h_le : O ≤ V),
         x = ⟨⟦projHom ⟨⟨q, M.isPrime⟩, O, hO⟩ ≫ ofHom (φ.comp (O.inclusion V h_le))⟧⟩ := by
 ```
-<sub>`frag:c50ae303` · L554–564 · uses [`placeSpace`](13-placeSpace.md#frag-fabe6882), [`killingPlaces`](18-killingPlaces-and-1-more.md#frag-52a01d1e), [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`finiteValueSubring`](18-killingPlaces-and-1-more.md#frag-c989277f), [`projHom`](06-prodValuationRing-and-3-more.md#frag-041ba761)</sub>
+<sub>`frag:c50ae303` · L554–564 · uses [`placeSpace`](13-placeSpace.md#frag-fabe6882), [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`killingPlaces`](18-killingPlaces-and-1-more.md#frag-52a01d1e), [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`finiteValueSubring`](18-killingPlaces-and-1-more.md#frag-c989277f), [`projHom`](06-prodValuationRing-and-3-more.md#frag-041ba761)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +122,7 @@ TODO(agent): one line saying what this block is.
     simp [denominator, ht]
     exact h_nonunit _
 ```
-<sub>`frag:86ba9fc8` · L566–591 · uses [`exists_isLocalHom_eq_projHom_comp`](27-exists_isLocalHom_eq_projHom_comp.md#frag-c79ca62f), [`killingPlaces`](18-killingPlaces-and-1-more.md#frag-52a01d1e), [`projHom_mem_killingPlaces`](24-projHom_mem_killingPlaces.md#frag-396bbc64), [`placeGraph`](16-placeGraph.md#frag-718cb161), [`placeGraph_unique`](20-placeGraph_unique.md#frag-de07dc2e), [`mem_finiteValueSubring_iff`](22-mem_finiteValueSubring_iff.md#frag-0169cec7), [`denominator`](08-denominator-and-1-more.md#frag-a7bc9f5c)</sub>
+<sub>`frag:86ba9fc8` · L566–591 · uses [`exists_isLocalHom_eq_projHom_comp`](27-exists_isLocalHom_eq_projHom_comp.md#frag-c79ca62f), [`killingPlaces`](18-killingPlaces-and-1-more.md#frag-52a01d1e), [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`projHom_mem_killingPlaces`](24-projHom_mem_killingPlaces.md#frag-396bbc64), [`placeGraph`](16-placeGraph.md#frag-718cb161), [`placeGraph_unique`](20-placeGraph_unique.md#frag-de07dc2e), [`mem_finiteValueSubring_iff`](22-mem_finiteValueSubring_iff.md#frag-0169cec7) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,11 +37,12 @@ content_hash: 52874bde85e3
 
 **Depends on:**
 - [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
-- [`map`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`map`, `_root_.CategoryTheory.Abelian.Ext.toTotalH`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`lerayHirsch`](02-lerayHirsch-and-1-more.md#frag-7e081fa4)
+- [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`TotalH.comp`](../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`mapThenComp`](../Hodge/CupProduct.lean/15-mapThenComp.md#frag-e4e0cfdb) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
-- [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`map_comp_assoc`](../Hodge/CupProduct.lean/21-smul_eq_comp-and-6-more.md#frag-9330fed4) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`lerayHirsch_naturality`](04-lerayHirsch_naturality.md#frag-03bc58a5)
 
@@ -79,7 +80,7 @@ lemma lerayHirsch_mapRange_comp {ξ : TotalH S' S} {ζ : TotalH (Φ.obj S') (Φ.
 
 end
 ```
-<sub>`frag:5aa57e88` · L85–98 · uses [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`map`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`lerayHirsch`](02-lerayHirsch-and-1-more.md#frag-7e081fa4), [`TotalH.comp`](../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`mapThenComp`](../Hodge/CupProduct.lean/15-mapThenComp.md#frag-e4e0cfdb), [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`map_comp_assoc`](../Hodge/CupProduct.lean/21-smul_eq_comp-and-6-more.md#frag-9330fed4), [`lerayHirsch_naturality`](04-lerayHirsch_naturality.md#frag-03bc58a5)</sub>
+<sub>`frag:5aa57e88` · L85–98 · uses [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`map`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`lerayHirsch`](02-lerayHirsch-and-1-more.md#frag-7e081fa4), [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`TotalH.comp`](../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`mapThenComp`](../Hodge/CupProduct.lean/15-mapThenComp.md#frag-e4e0cfdb), [`map_comp_assoc`](../Hodge/CupProduct.lean/21-smul_eq_comp-and-6-more.md#frag-9330fed4) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

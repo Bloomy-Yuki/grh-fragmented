@@ -38,6 +38,7 @@ content_hash: c0d9b437343c
 
 **Depends on:**
 - [`classGaussSum`](02-classGaussSum.md#frag-a42189d9)
+- [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 
 **Used by:**
 - [`measure_residueClass_le_lintegral`](10-measure_residueClass_le_lintegral.md#frag-67eea411)
@@ -62,7 +63,7 @@ lemma integrable_classGaussSum {g : Aˣ} {x₀ : κ → A} {α : A}
     (h_lt : ∫⁻ b : skewAdjoint A, ‖classGaussSum J g x₀ α b‖ₑ ∂P.skewMeasure < ∞) :
     Integrable (fun b : skewAdjoint A ↦ classGaussSum J g x₀ α b) P.skewMeasure := by
 ```
-<sub>`frag:5b1349b4` · L196–203 · uses [`classGaussSum`](02-classGaussSum.md#frag-a42189d9)</sub>
+<sub>`frag:5b1349b4` · L196–203 · uses [`classGaussSum`](02-classGaussSum.md#frag-a42189d9), [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +92,7 @@ TODO(agent): one line saying what this block is.
     exact h_cont.stronglyMeasurable.integral_prod_right.aestronglyMeasurable
   exact ⟨h_meas, h_lt⟩
 ```
-<sub>`frag:c0c5b503` · L205–213 · uses [`classGaussSum`](02-classGaussSum.md#frag-a42189d9)</sub>
+<sub>`frag:c0c5b503` · L205–213 · uses [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`classGaussSum`](02-classGaussSum.md#frag-a42189d9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

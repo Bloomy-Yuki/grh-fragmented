@@ -38,6 +38,7 @@ content_hash: c536debd4e9a
 
 **Depends on:**
 - [`IsProperOver`](02-IsProperOver.md#frag-db11591f)
+- [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsProperOver.ext_of_jointly_injective`](03-IsProperOver.ext_of_jointly_injective.md#frag-41fb5df9)
 
 **Used by:**
@@ -62,7 +63,7 @@ lemma IsProperOver.injective_map_valuationSubring (hs : IsProperOver s) (U : Val
     (Z.map (ofHom U.subtype) ·).Injective := fun _ _ hxy ↦
   hs.ext_of_jointly_injective (fun _ : Unit ↦ ofHom U.subtype) (by simp) fun _ ↦ hxy
 ```
-<sub>`frag:bc0b9e0b` · L77–81 · uses [`IsProperOver`](02-IsProperOver.md#frag-db11591f), [`IsProperOver.ext_of_jointly_injective`](03-IsProperOver.ext_of_jointly_injective.md#frag-41fb5df9)</sub>
+<sub>`frag:bc0b9e0b` · L77–81 · uses [`IsProperOver`](02-IsProperOver.md#frag-db11591f), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`IsProperOver.ext_of_jointly_injective`](03-IsProperOver.ext_of_jointly_injective.md#frag-41fb5df9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,7 @@ content_hash: bacb3982a24f
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`eulerProd`, `heckeCoeff`](../../HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`AutChar.baseChange`](../../HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`AutChar`](../../HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`_root_.Set.conjClosure`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/03-_root_.Set.conjClosure.md#frag-15f7ef4c) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
@@ -66,7 +67,7 @@ It is the partial Hecke `L`-function if `S ∪ S̄` contains the ramified places
 def AutChar.L (S : Set (FinPlace E)) : ℝ → ℂ :=
   eulerProd (heckeCoeff ν.baseChange.finPart (Set.conjClosure S))
 ```
-<sub>`frag:5e407691` · L73–76 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`eulerProd`](../../HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`heckeCoeff`](../../HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7), [`AutChar.baseChange`](../../HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`_root_.Set.conjClosure`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/03-_root_.Set.conjClosure.md#frag-15f7ef4c)</sub>
+<sub>`frag:5e407691` · L73–76 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`eulerProd`](../../HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`heckeCoeff`](../../HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7), [`AutChar.baseChange`](../../HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`AutChar`](../../HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`_root_.Set.conjClosure`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/03-_root_.Set.conjClosure.md#frag-15f7ef4c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

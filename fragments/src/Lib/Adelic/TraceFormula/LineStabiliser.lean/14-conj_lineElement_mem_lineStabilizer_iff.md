@@ -38,6 +38,7 @@ content_hash: 7b480ef21a19
 
 **Depends on:**
 - [`lineElement`, `lineStabilizer`, `hyperplaneStabilizer`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5)
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`uniformizer`](../../Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`coe_lineElement_inv`, `coe_lineElement`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-6d3c3cbf)
@@ -68,7 +69,7 @@ lemma conj_lineElement_mem_lineStabilizer_iff :
     (lineElement w i)⁻¹ * g * lineElement w i ∈ lineStabilizer w i ↔
       g ∈ hyperplaneStabilizer w i := by
 ```
-<sub>`frag:b6c3efc4` · L310–315 · uses [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`hyperplaneStabilizer`](09-lineStabilizer-and-2-more.md#frag-69e64e88)</sub>
+<sub>`frag:b6c3efc4` · L310–315 · uses [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`hyperplaneStabilizer`](09-lineStabilizer-and-2-more.md#frag-69e64e88)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +117,7 @@ TODO(agent): one line saying what this block is.
       (fun j hj ↦ (h_small' j hj).le)
       fun a ha b hb ↦ (h_rest a b ha hb).2 (h_int a b), h_unit⟩, h_small'⟩
 ```
-<sub>`frag:bcf7356e` · L317–344 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5), [`uniformizer`](../../Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`coe_lineElement_inv`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-6d3c3cbf), [`coe_lineElement`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-4cec302f), [`v_uniformizer_inv_mul_le_one_iff`](../../Adeles/IdeleModulus.lean/08-v_uniformizer_inv_mul_le_one_iff-and-1-more.md#frag-f13257ba), [`v_mul_uniformizer_lt_one_iff`](13-mem_lineStabilizer-and-6-more.md#frag-514bd3ee), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) +4 more</sub>
+<sub>`frag:bcf7356e` · L317–344 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5), [`uniformizer`](../../Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`coe_lineElement_inv`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-6d3c3cbf), [`coe_lineElement`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-4cec302f), [`v_uniformizer_inv_mul_le_one_iff`](../../Adeles/IdeleModulus.lean/08-v_uniformizer_inv_mul_le_one_iff-and-1-more.md#frag-f13257ba), [`v_mul_uniformizer_lt_one_iff`](13-mem_lineStabilizer-and-6-more.md#frag-514bd3ee) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

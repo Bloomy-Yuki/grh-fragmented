@@ -46,6 +46,14 @@ content_hash: 02a2ffd1881f
 **Used by:**
 - [`Exchange.IsTameFor`](19-Exchange.IsTameFor.md#frag-30469a25)
 - [`AutChar.HasWeight.apply_det_eq_charOfTamePart`](20-AutChar.HasWeight.apply_det_eq_charOfTamePart.md#frag-d41fc52b)
+- [`gridChar_detFin_eq_one`](../../../../New/Determinant/AuxiliaryForms/FirstPath.lean/02-gridChar_detFin_eq_one.md#frag-e84a8a24) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`map_eq_one_and_edgeChar_eq_one_of_mem_nodeLevel`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/22-map_eq_one_and_edgeChar_eq_one_of_mem_nodeLevel.md#frag-711b1f16) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`gridChar_det`](../../../../New/Determinant/AuxiliaryForms/PathData.lean/25-gridChar_det.md#frag-23f85d72) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`edgeChar`](../../../../New/Determinant/AuxiliaryForms/PathData.lean/31-EdgeTuple-and-9-more.md#frag-e9f2f923) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`charOfTamePart_gridModulus_mul`](../../../../New/Determinant/AuxiliaryForms/Turns.lean/24-isRamified_squarePair-and-4-more.md#frag-8ecde0ee) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`edgeChar_columnEdge_mul_rowEdge`](../../../../New/Determinant/AuxiliaryForms/Turns.lean/25-edgeChar_columnEdge_mul_rowEdge.md#frag-d5011777) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`exists_squareLaw_grid_hasAbsUpToNormPower`](../../../../New/Determinant/AuxiliaryForms/Turns.lean/28-exists_squareLaw_grid_hasAbsUpToNormPower.md#frag-2502717f) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`exists_triangleLift_triangleReversedLift_comm`](../../../../New/Determinant/Chain/ChainNorms.lean/11-exists_triangleLift_triangleReversedLift_comm.md#frag-16ac2058) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`CriticalPair.isTameFor_mul`, `CriticalPair.isTameFor_mul_inv`](../../../../New/Determinant/Chain/Moduli.lean/22-CriticalPair.isTameFor_mul-and-1-more.md#frag-84d66c52) · `src/New/Determinant/Chain/Moduli.lean`
 - [`CriticalPair.isTameFor_mul_and_lValueProd_eq`](../../../../New/Determinant/Chain/Moduli.lean/24-CriticalPair.isTameFor_mul_and_lValueProd_eq.md#frag-29f72ba2) · `src/New/Determinant/Chain/Moduli.lean`
 - [`CriticalPair.isTameFor_inv_mul_pow`](../../../../New/Determinant/Chain/Moduli.lean/25-CriticalPair.isTameFor_inv_mul_pow.md#frag-c26d790e) · `src/New/Determinant/Chain/Moduli.lean`
@@ -55,6 +63,7 @@ content_hash: 02a2ffd1881f
 - [`prod_twist_det_eq_inv_mul_charOfTamePart`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/08-prod_twist_det_eq_inv_mul_charOfTamePart.md#frag-c4d55940) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`normalizedDescent_productForm`](../../../../New/OneLift/ComparisonOperator/GluedForms.lean/09-normalizedDescent_productForm.md#frag-2bf6a369) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`kernelClassSum`](../../../../New/OneLift/ComparisonOperator/GluedLattices.lean/15-kernelClassSum.md#frag-211fbfc6) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
+- [`twistedChiMod`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/19-twistedChiMod.md#frag-0b95f2d9) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`detPeriod`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/02-detKernel-and-1-more.md#frag-dcdc2e09) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
 - [`liftFn_charOfTamePart_det_eq_residueDatum`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/04-liftFn_charOfTamePart_det_eq_residueDatum.md#frag-1d5dd1f9) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
 - [`detPeriod_eq_stdClassSum_sum`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/07-detPeriod_eq_stdClassSum_sum.md#frag-1436c3ff) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`

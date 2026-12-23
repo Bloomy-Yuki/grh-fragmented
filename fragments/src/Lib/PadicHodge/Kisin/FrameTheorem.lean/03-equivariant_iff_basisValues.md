@@ -38,6 +38,8 @@ content_hash: 003658dfeb2f
 
 **Depends on:**
 - [`Functional`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-c484559e) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`repMatrix`](../../Crystalline/Basic.lean/42-repMatrix-and-1-more.md#frag-ac28520f) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`mk`](../../ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
@@ -73,7 +75,7 @@ lemma equivariant_iff_basisValues {μ : L.Functional} {g : GroupOverGp.G}
     (∀ t : L.Carrier, μ' (DiagTensor.mk 1 (L.ρ g t)) = toGp g • μ (DiagTensor.mk 1 t)) ↔
       basisValues μ' ᵥ* A = toGp g • basisValues μ ᵥ* A := by
 ```
-<sub>`frag:f8e63c00` · L118–129 · uses [`Functional`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-c484559e), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`repMatrix`](../../Crystalline/Basic.lean/42-repMatrix-and-1-more.md#frag-ac28520f), [`mk`](../../ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d)</sub>
+<sub>`frag:f8e63c00` · L118–129 · uses [`Functional`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-c484559e), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`repMatrix`](../../Crystalline/Basic.lean/42-repMatrix-and-1-more.md#frag-ac28520f), [`mk`](../../ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +116,7 @@ TODO(agent): one line saying what this block is.
     apply_eq_of_mem_fracSpan (conjForm μ' g) μ h_row
       (mem_saturateBy_of_mem (mk_one_mem_ainfLattice t))
 ```
-<sub>`frag:fc8faeb0` · L131–151 · uses [`repMatrix`](../../Crystalline/Basic.lean/42-repMatrix-and-1-more.md#frag-ac28520f), [`conjForm`](../Modules.lean/33-conjForm.md#frag-98acc4de), [`apply_eq_of_mem_fracSpan`](../Modules.lean/31-apply_eq_of_mem_fracSpan.md#frag-0e3b017f), [`mem_saturateBy_of_mem`](../Modules.lean/03-mem_saturateBy_of_mem-and-1-more.md#frag-97ece71c), [`mk_one_mem_ainfLattice`](../Modules.lean/38-mk_one_mem_ainfLattice-and-1-more.md#frag-e1f4becf)</sub>
+<sub>`frag:fc8faeb0` · L131–151 · uses [`repMatrix`](../../Crystalline/Basic.lean/42-repMatrix-and-1-more.md#frag-ac28520f), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`conjForm`](../Modules.lean/33-conjForm.md#frag-98acc4de), [`apply_eq_of_mem_fracSpan`](../Modules.lean/31-apply_eq_of_mem_fracSpan.md#frag-0e3b017f), [`mem_saturateBy_of_mem`](../Modules.lean/03-mem_saturateBy_of_mem-and-1-more.md#frag-97ece71c), [`mk_one_mem_ainfLattice`](../Modules.lean/38-mk_one_mem_ainfLattice-and-1-more.md#frag-e1f4becf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

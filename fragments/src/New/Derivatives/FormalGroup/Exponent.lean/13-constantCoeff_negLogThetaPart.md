@@ -38,6 +38,7 @@ content_hash: 95270ab034ac
 
 **Depends on:**
 - [`negLogThetaPart`](12-negLogThetaPart-and-1-more.md#frag-b6365968)
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`congruencePart`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/21-congruencePart.md#frag-b4422d98) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 - [`constantCoeff_negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/09-constantCoeff_taylorVia_theta-and-5-more.md#frag-77a3ba83) · `src/Lib/CM/Integrality/LogTheta.lean`
 
@@ -59,7 +60,7 @@ lemma constantCoeff_negLogThetaPart : constantCoeff C.negLogThetaPart = (0 : ℂ
   rw [← coeff_zero_eq_constantCoeff_apply, negLogThetaPart, congruencePart, coeff_mk,
     coeff_zero_eq_constantCoeff_apply, constantCoeff_negLogTheta, ite_self]
 ```
-<sub>`frag:ccdb1b76` · L220–222 · uses [`negLogThetaPart`](12-negLogThetaPart-and-1-more.md#frag-b6365968), [`congruencePart`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/21-congruencePart.md#frag-b4422d98), [`constantCoeff_negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/09-constantCoeff_taylorVia_theta-and-5-more.md#frag-77a3ba83)</sub>
+<sub>`frag:ccdb1b76` · L220–222 · uses [`negLogThetaPart`](12-negLogThetaPart-and-1-more.md#frag-b6365968), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`congruencePart`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/21-congruencePart.md#frag-b4422d98), [`constantCoeff_negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/09-constantCoeff_taylorVia_theta-and-5-more.md#frag-77a3ba83)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: e408c9f3ed8c
 
 **Depends on:**
 - [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
+- [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`Λ`, `θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 - [`exists_conj_isogeny_sections`](09-exists_conj_isogeny_sections.md#frag-2ad64c3e)
 - [`theta_eq_zero_iff`](../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-89dca075) · `src/Lib/CM/Sigma/ThetaSections.lean`
@@ -69,7 +70,7 @@ lemma mul_t_mem_of_conj_isogeny_mul_t_mem {C' D' : CMLattice d'} {N : ℕ}
   have hA_zero : A C'.t = 0 := by simpa [hθ_ne, sigma_eq_zero_iff.2 ht] using h_quot C'.t
   exact hA_t hA_zero
 ```
-<sub>`frag:e8c2f937` · L340–352 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`exists_conj_isogeny_sections`](09-exists_conj_isogeny_sections.md#frag-2ad64c3e), [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`theta_eq_zero_iff`](../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-89dca075), [`sigma_eq_zero_iff`](../Sigma/Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-eceea77b)</sub>
+<sub>`frag:e8c2f937` · L340–352 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`exists_conj_isogeny_sections`](09-exists_conj_isogeny_sections.md#frag-2ad64c3e), [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`theta_eq_zero_iff`](../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-89dca075), [`sigma_eq_zero_iff`](../Sigma/Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-eceea77b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

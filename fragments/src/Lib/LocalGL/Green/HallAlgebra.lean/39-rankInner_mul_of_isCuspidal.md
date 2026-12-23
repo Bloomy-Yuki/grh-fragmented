@@ -36,10 +36,10 @@ content_hash: 6828129c21e0
 **Source:** [`src/Lib/LocalGL/Green/HallAlgebra.lean` L1022–1047](../../../../../../src/Lib/LocalGL/Green/HallAlgebra.lean#L1022-L1047) · **File overview:** [HallAlgebra.lean](README.md)
 
 **Depends on:**
-- [`rankInner`, `skew`, `blockAverage`, `IsCuspidal`](25-blockAverage-and-7-more.md#frag-ee12d5ec)
+- [`IsCuspidal`, `rankInner`, `skew`, `blockAverage`](25-blockAverage-and-7-more.md#frag-67433c21)
+- [`Hall`, `SimClass`](02-SimClass-and-2-more.md#frag-875e0b31)
 - [`Hall.constOne`](06-SimClass.charpoly-and-5-more.md#frag-50f2590b)
 - [`rankInner_mul_eq_sum_skew`](35-rankInner_mul_eq_sum_skew.md#frag-415733c3)
-- [`SimClass`](02-SimClass-and-2-more.md#frag-e4ad9800)
 - [`SimClass.dim`](04-StableSubspace-and-3-more.md#frag-8c83ee64)
 - [`finMean_conj`, `finMean_eq`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-46b5135c) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`blockAverage_of_dim_eq_zero`](30-blockAverage_of_dim_eq_zero.md#frag-00dea874)
@@ -66,7 +66,7 @@ lemma rankInner_mul_of_isCuspidal :
     rankInner d c (F * H) =
       rankInner d c F * rankInner 0 constOne H + rankInner 0 constOne F * rankInner d c H := by
 ```
-<sub>`frag:04688ba1` · L1022–1028 · uses [`rankInner`](25-blockAverage-and-7-more.md#frag-ee12d5ec), [`Hall.constOne`](06-SimClass.charpoly-and-5-more.md#frag-50f2590b)</sub>
+<sub>`frag:04688ba1` · L1022–1028 · uses [`IsCuspidal`](25-blockAverage-and-7-more.md#frag-67433c21), [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31), [`rankInner`](25-blockAverage-and-7-more.md#frag-ee12d5ec), [`Hall.constOne`](06-SimClass.charpoly-and-5-more.md#frag-50f2590b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +104,7 @@ TODO(agent): one line saying what this block is.
   -- what is left is to pull the constant `rankInner 0 constOne H` out of an average
   simp [finMean_eq, sum_mul, field, mul_assoc]
 ```
-<sub>`frag:ef9f296c` · L1030–1047 · uses [`rankInner`](25-blockAverage-and-7-more.md#frag-ee12d5ec), [`skew`](25-blockAverage-and-7-more.md#frag-31b09979), [`rankInner_mul_eq_sum_skew`](35-rankInner_mul_eq_sum_skew.md#frag-415733c3), [`SimClass`](02-SimClass-and-2-more.md#frag-e4ad9800), [`SimClass.dim`](04-StableSubspace-and-3-more.md#frag-8c83ee64), [`blockAverage`](25-blockAverage-and-7-more.md#frag-6b99b793), [`finMean_conj`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-46b5135c), [`IsCuspidal`](25-blockAverage-and-7-more.md#frag-67433c21) +2 more</sub>
+<sub>`frag:ef9f296c` · L1030–1047 · uses [`rankInner`](25-blockAverage-and-7-more.md#frag-ee12d5ec), [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31), [`skew`](25-blockAverage-and-7-more.md#frag-31b09979), [`rankInner_mul_eq_sum_skew`](35-rankInner_mul_eq_sum_skew.md#frag-415733c3), [`SimClass`](02-SimClass-and-2-more.md#frag-e4ad9800), [`SimClass.dim`](04-StableSubspace-and-3-more.md#frag-8c83ee64), [`blockAverage`](25-blockAverage-and-7-more.md#frag-6b99b793), [`IsCuspidal`](25-blockAverage-and-7-more.md#frag-67433c21) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

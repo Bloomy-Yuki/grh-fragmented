@@ -41,6 +41,7 @@ content_hash: 8c72f1b2f82b
 - [`𝔸`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.ratCoordMatrix`, `gradedGram`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`eichlerMap`](../../../Adelic/Witt/WittTheorem.lean/32-eichlerMap.md#frag-49db2034) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`besselRow`](06-besselMeasure-and-3-more.md#frag-87b2fdbc)
 - [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -70,7 +71,7 @@ private lemma besselRow_eq_of_ratCoordMatrix_eq_eichlerMap {q : Type*} [Fintype 
         (if l = Y.indexEquiv (.inl k.snd) then ↑(Y.genericConst : E)⁻¹ else 0) * star (b k)) ς) :
     Y.besselRow v u = b := by
 ```
-<sub>`frag:4eae18ad` · L315–323 · uses [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`eichlerMap`](../../../Adelic/Witt/WittTheorem.lean/32-eichlerMap.md#frag-49db2034), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`besselRow`](06-besselMeasure-and-3-more.md#frag-87b2fdbc)</sub>
+<sub>`frag:4eae18ad` · L315–323 · uses [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`eichlerMap`](../../../Adelic/Witt/WittTheorem.lean/32-eichlerMap.md#frag-49db2034), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`besselRow`](06-besselMeasure-and-3-more.md#frag-87b2fdbc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +113,7 @@ TODO(agent): one line saying what this block is.
   simp [besselRow, hu, eichlerMap, vecMulVec_apply, h_x, h_xJ, h_yJ, ← mul_assoc, ← map_mul,
     Y.genericConst.property]
 ```
-<sub>`frag:74ed4d75` · L325–346 · uses [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`vecMul_J_apply`](../Grading.lean/26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-f27b8084), [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`gradedGram`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-8797489a), [`besselRow`](06-besselMeasure-and-3-more.md#frag-87b2fdbc) +1 more</sub>
+<sub>`frag:74ed4d75` · L325–346 · uses [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`vecMul_J_apply`](../Grading.lean/26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-f27b8084), [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`gradedGram`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-8797489a) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

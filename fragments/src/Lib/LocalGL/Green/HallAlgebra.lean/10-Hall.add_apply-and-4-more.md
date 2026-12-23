@@ -64,7 +64,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma Hall.add_apply (c : SimClass k) : (f + h) c = f c + h c := rfl
 ```
-<sub>`frag:6b8bc6da` · L269–270 · uses [`SimClass`](02-SimClass-and-2-more.md#frag-e4ad9800)</sub>
+<sub>`frag:6b8bc6da` · L269–270 · uses [`SimClass`](02-SimClass-and-2-more.md#frag-e4ad9800), [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +108,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 theorem Hall.neg_apply (c : SimClass k) : (-f) c = -f c := rfl
 ```
-<sub>`frag:417f16ff` · L277–278 · uses [`SimClass`](02-SimClass-and-2-more.md#frag-e4ad9800)</sub>
+<sub>`frag:417f16ff` · L277–278 · uses [`SimClass`](02-SimClass-and-2-more.md#frag-e4ad9800), [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -130,7 +130,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma Hall.smul_apply (a : ℂ) (c : SimClass k) : (a • f) c = a * f c := rfl
 ```
-<sub>`frag:1c3b00e1` · L281–282 · uses [`SimClass`](02-SimClass-and-2-more.md#frag-e4ad9800)</sub>
+<sub>`frag:1c3b00e1` · L281–282 · uses [`SimClass`](02-SimClass-and-2-more.md#frag-e4ad9800), [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 73e52353f16a
 
 **Depends on:**
 - [`HasLargeGap`, `lowestKType`, `dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`maxCompactU`, `weightMinors`, `haarK`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`New.integral_conj_weightMinors_lowestKType_mul_dsCoeff`](../PsiKTypes.lean/19-New.integral_conj_weightMinors_lowestKType_mul_dsCoeff.md#frag-3914d25a) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
@@ -73,7 +74,7 @@ theorem integral_mul_dsCoeff_translate [Nonempty n] (hg : l.HasLargeGap A) {w : 
     ∫ g : USign ε, w g * l.dsCoeff (x * g * a :) =
       l.dsCoeff x * ∫ g : USign ε, w g * l.dsCoeff (g * a :) := by
 ```
-<sub>`frag:9d429731` · L423–436 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`haarK`](../Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e)</sub>
+<sub>`frag:9d429731` · L423–436 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`haarK`](../Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +111,7 @@ TODO(agent): one line saying what this block is.
   -- cancel the constant `kTypeNormSq`
   simpa [mul_left_comm (w _), mul_assoc, integral_const_mul, ne_of_gt] using h_eq
 ```
-<sub>`frag:a5b3f1ae` · L438–454 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`haarK`](../Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`New.integral_conj_weightMinors_lowestKType_mul_dsCoeff`](../PsiKTypes.lean/19-New.integral_conj_weightMinors_lowestKType_mul_dsCoeff.md#frag-3914d25a), [`integral_conv`](../../../General/Measure/IdempotentKernel.lean/14-integral_conv.md#frag-776354c7) +2 more</sub>
+<sub>`frag:a5b3f1ae` · L438–454 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`haarK`](../Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`New.integral_conj_weightMinors_lowestKType_mul_dsCoeff`](../PsiKTypes.lean/19-New.integral_conj_weightMinors_lowestKType_mul_dsCoeff.md#frag-3914d25a) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

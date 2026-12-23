@@ -39,9 +39,10 @@ content_hash: 482283dbd8c0
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
-- [`height`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`height`, `latticeBall`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`move`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`ratEmbed`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.exists_short_isotropic`](../../../../Lib/Weil/DualPair/ShortIsotropicVectors.lean/05-Space.exists_short_isotropic.md#frag-0dc94776) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
@@ -72,7 +73,7 @@ lemma exists_col_k_mem_latticeBall (D : W'.Splitting W Unit) (g : G E t) :
     ∃ γ : U W'.J, 2 < W'.height g → ∀ j : Unit,
       D.k.col j ∈ (W'.move (W'.ratEmbed γ * g)).latticeBall (2 / W'.height g) := by
 ```
-<sub>`frag:6d3da364` · L202–209 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`height`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`move`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`ratEmbed`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a)</sub>
+<sub>`frag:6d3da364` · L202–209 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`height`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`move`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`ratEmbed`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +109,7 @@ TODO(agent): one line saying what this block is.
     exact Set.mem_image_of_mem _ h_mem
   · rwa [norm_archCoords_move_ratEmbed_mul_mulVec]
 ```
-<sub>`frag:cde84e7f` · L211–226 · uses [`height`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`Space.exists_short_isotropic`](../../../../Lib/Weil/DualPair/ShortIsotropicVectors.lean/05-Space.exists_short_isotropic.md#frag-0dc94776), [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`witt`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/08-witt-and-1-more.md#frag-7325f466), [`baseLattice_move_ratEmbed_mul`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/14-baseLattice_move_ratEmbed_mul.md#frag-c1979c56), [`norm_archCoords_move_ratEmbed_mul_mulVec`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/15-norm_archCoords_move_ratEmbed_mul_mulVec-and-1-more.md#frag-0d488e24)</sub>
+<sub>`frag:cde84e7f` · L211–226 · uses [`height`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.exists_short_isotropic`](../../../../Lib/Weil/DualPair/ShortIsotropicVectors.lean/05-Space.exists_short_isotropic.md#frag-0dc94776), [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`witt`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/08-witt-and-1-more.md#frag-7325f466), [`baseLattice_move_ratEmbed_mul`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/14-baseLattice_move_ratEmbed_mul.md#frag-c1979c56), [`norm_archCoords_move_ratEmbed_mul_mulVec`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/15-norm_archCoords_move_ratEmbed_mul_mulVec-and-1-more.md#frag-0d488e24)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

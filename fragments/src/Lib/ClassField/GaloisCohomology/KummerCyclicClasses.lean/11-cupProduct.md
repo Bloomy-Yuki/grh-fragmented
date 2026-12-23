@@ -37,6 +37,7 @@ content_hash: caf88d35d695
 
 **Depends on:**
 - [`Z1`](../ContinuousCocycles.lean/03-Z1.md#frag-57b184f5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`H2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-985a3724) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`Z2`](../ContinuousCocycles.lean/05-Z2.md#frag-78bd4e59) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
@@ -75,7 +76,7 @@ def cupProduct : Z1 M.ρ →+ Z1 N.ρ →+ W.H2 :=
           (by simp [funext_iff]))
       (by simp [ext_iff, funext_iff])).compr₂ (QuotientAddGroup.mk' _)
 ```
-<sub>`frag:4057b29f` · L227–244 · uses [`Z1`](../ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`H2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-985a3724), [`Z2`](../ContinuousCocycles.lean/05-Z2.md#frag-78bd4e59)</sub>
+<sub>`frag:4057b29f` · L227–244 · uses [`Z1`](../ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`H2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-985a3724), [`Z2`](../ContinuousCocycles.lean/05-Z2.md#frag-78bd4e59)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

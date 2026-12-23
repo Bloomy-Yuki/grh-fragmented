@@ -107,7 +107,7 @@ is the weight, and `c₁ = (logDerivMean P.d 1 1).re`. -/
 def mainPrimeSum : ℝ :=
   D.a * (log D.a - (∑ τ : D.Φ, log (D.weight τ)) / D.f + (logDerivMean P.d 1 1).re)
 ```
-<sub>`frag:d380f646` · L70–75 · uses [`a`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`Φ`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`f`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`logDerivMean`](../Zeros/PrimeError.lean/02-lambdaKResidueClass-and-3-more.md#frag-95a60dd3)</sub>
+<sub>`frag:d380f646` · L70–75 · uses [`a`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`f`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`logDerivMean`](../Zeros/PrimeError.lean/02-lambdaKResidueClass-and-3-more.md#frag-95a60dd3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +131,7 @@ The total remainder.
 `D.primeSum` and `s_main` is `D.mainPrimeSum`. -/
 def totalRemainder : ℝ := ∑ τ ∈ D.aPlaces, (D.primeSum D.a τ - D.mainPrimeSum)
 ```
-<sub>`frag:3169b991` · L78–80 · uses [`aPlaces`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`primeSum`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-0ff7f584), [`a`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`mainPrimeSum`](#frag-d380f646)</sub>
+<sub>`frag:3169b991` · L78–80 · uses [`aPlaces`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`primeSum`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-0ff7f584), [`a`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`mainPrimeSum`](#frag-d380f646)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,11 +37,14 @@ content_hash: 036b679b09a6
 
 **Depends on:**
 - [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e) · `src/Lib/Weil/Unramified/SplitHecke.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`cutLevel`](02-cutLevel-and-1-more.md#frag-a7d63c3d)
 - [`lineStabilizer`](../LineStabiliser.lean/09-lineStabilizer-and-2-more.md#frag-b65d8a78) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`sphericalMean`, `sphericalMeanElement`](../LineStabiliser.lean/24-lineHecke-and-6-more.md#frag-72fd78ae) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`localRep`](04-offRep-and-1-more.md#frag-f8fb237b)
+- [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`mem_levelSpace_cutLevel_iff`](08-mem_levelSpace_cutLevel_iff.md#frag-1c692210)
 - [`lineStabilizer_le_localIntGL`](../LineStabiliser.lean/10-lineStabilizer_le_localIntGL-and-1-more.md#frag-2b1153e4) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`mem_levelSpace_iff_offRep_localRep`](09-mem_levelSpace_iff_offRep_localRep.md#frag-01e5e28b)
@@ -76,7 +79,7 @@ def meanAt (hK : maxCompactAt n w ≤ K) (i : n) :
     simpa only [asAlgebraHom_sphericalMeanElement] using commute_offRep_localRep hw ρ k
       (sphericalMeanElement n w)
 ```
-<sub>`frag:84570b53` · L250–259 · uses [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`cutLevel`](02-cutLevel-and-1-more.md#frag-a7d63c3d), [`lineStabilizer`](../LineStabiliser.lean/09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`sphericalMean`](../LineStabiliser.lean/24-lineHecke-and-6-more.md#frag-72fd78ae), [`localRep`](04-offRep-and-1-more.md#frag-f8fb237b), [`mem_levelSpace_cutLevel_iff`](08-mem_levelSpace_cutLevel_iff.md#frag-1c692210), [`lineStabilizer_le_localIntGL`](../LineStabiliser.lean/10-lineStabilizer_le_localIntGL-and-1-more.md#frag-2b1153e4) +6 more</sub>
+<sub>`frag:84570b53` · L250–259 · uses [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`cutLevel`](02-cutLevel-and-1-more.md#frag-a7d63c3d), [`lineStabilizer`](../LineStabiliser.lean/09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`sphericalMean`](../LineStabiliser.lean/24-lineHecke-and-6-more.md#frag-72fd78ae), [`localRep`](04-offRep-and-1-more.md#frag-f8fb237b) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

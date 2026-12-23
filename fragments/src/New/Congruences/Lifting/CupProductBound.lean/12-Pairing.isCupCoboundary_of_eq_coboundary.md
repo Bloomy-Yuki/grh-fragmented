@@ -37,25 +37,33 @@ content_hash: 5f727e2658cf
 **Source:** [`src/New/Congruences/Lifting/CupProductBound.lean` L226–294](../../../../../../src/New/Congruences/Lifting/CupProductBound.lean#L226-L294) · **File overview:** [CupProductBound.lean](README.md)
 
 **Depends on:**
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`crysCocycles`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf)
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
+- [`Pairing`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/06-Pairing.md#frag-dfce91c8) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`Pairing.modPairing`, `Pairing.IsCupCoboundary`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/07-Pairing.modPairing-and-1-more.md#frag-9eee32c1) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`charRep`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-cec49b61) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`χ`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Period.isLocalGalois_of_isOpenEmbedding`](../../../../Lib/ClassField/Places/DecompositionCompletion.lean/09-Period.isLocalGalois_of_isOpenEmbedding.md#frag-e937b52e) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
-- [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf)
 - [`nearOne_eq_nhds_one`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/18-nearOne_eq_nhds_one.md#frag-d17605c3) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`crysCocycles.eventually_eq_pow_smul`](../../../../Lib/PadicHodge/BlochKato.lean/10-crysCocycles.eventually_eq_pow_smul.md#frag-6fbd4a15) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`New.DiscreteModule`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`unitsModule`](../../../../Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`Gp`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`zmodPowToUnits`](../../../../Lib/PadicHodge/BlochKato.lean/13-zmodPowToUnits.md#frag-be6d2435) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`Z2`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/05-Z2.md#frag-78bd4e59) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`coboundary_mem`](../../../../Lib/PadicHodge/BlochKato.lean/03-coboundary_mem.md#frag-65554889) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`apply_mul`](../../../../Lib/PadicHodge/BlochKato.lean/04-apply_mul.md#frag-c6c4e400) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`Selmer.nsmul_quot_eq_zero`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/06-relLength_bot-and-6-more.md#frag-1ccba349) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`map_cyclotomicGp_smul`](../../../../Lib/PadicHodge/BlochKato.lean/14-map_cyclotomicGp_smul.md#frag-883c1f7f) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`nsmul_zmodPowToUnits`](../../../../Lib/PadicHodge/BlochKato.lean/15-nsmul_zmodPowToUnits.md#frag-94dc992d) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`Pairing.modPairing_rho`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/15-Pairing.modPairing_rho.md#frag-ae988028) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`H2`, `resH2`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-985a3724) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`isLocallyConstant_of_eventually_mul`](../../../../Lib/Adelic/Hecke/Basic.lean/09-isLocallyConstant_of_eventually_mul.md#frag-06a73a11) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`index_smul_eq_zero_of_resH2`](../../../../Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean/14-index_smul_eq_zero_of_resH2.md#frag-f9a58d47) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
 - [`B2`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/06-B2.md#frag-6292d48d) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`unitsRep`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
@@ -85,7 +93,7 @@ lemma Pairing.isCupCoboundary_of_eq_coboundary [TopologicalSpace Γ]
         charRep (QuotSpan ((p : ℤ_[p]) ^ P.exponent)) χ (g : Γ) (κ h) - κ (g * h) + κ g) :
     P.IsCupCoboundary a a' := by
 ```
-<sub>`frag:423cfde2` · L226–237 · uses [`crysCocycles`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`Pairing.modPairing`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/07-Pairing.modPairing-and-1-more.md#frag-9eee32c1), [`charRep`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-cec49b61), [`χ`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`Pairing.IsCupCoboundary`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/07-Pairing.modPairing-and-1-more.md#frag-50fb2e7a)</sub>
+<sub>`frag:423cfde2` · L226–237 · uses [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`crysCocycles`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`Pairing`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/06-Pairing.md#frag-dfce91c8), [`Pairing.modPairing`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/07-Pairing.modPairing-and-1-more.md#frag-9eee32c1), [`charRep`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-cec49b61) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -161,7 +169,7 @@ TODO(agent): one line saying what this block is.
     exact Submodule.mem_comap.1 ((Submodule.Quotient.mk_eq_zero _).1 h_zero)
   exact h_B2
 ```
-<sub>`frag:385038be` · L239–294 · uses [`Period.isLocalGalois_of_isOpenEmbedding`](../../../../Lib/ClassField/Places/DecompositionCompletion.lean/09-Period.isLocalGalois_of_isOpenEmbedding.md#frag-e937b52e), [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`crysCocycles`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`nearOne_eq_nhds_one`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/18-nearOne_eq_nhds_one.md#frag-d17605c3), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`Pairing.modPairing`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/07-Pairing.modPairing-and-1-more.md#frag-9eee32c1), [`New.DiscreteModule`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`unitsModule`](../../../../Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816) +12 more</sub>
+<sub>`frag:385038be` · L239–294 · uses [`Period.isLocalGalois_of_isOpenEmbedding`](../../../../Lib/ClassField/Places/DecompositionCompletion.lean/09-Period.isLocalGalois_of_isOpenEmbedding.md#frag-e937b52e), [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`crysCocycles`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`Pairing`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/06-Pairing.md#frag-dfce91c8), [`nearOne_eq_nhds_one`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/18-nearOne_eq_nhds_one.md#frag-d17605c3), [`crysCocycles.eventually_eq_pow_smul`](../../../../Lib/PadicHodge/BlochKato.lean/10-crysCocycles.eventually_eq_pow_smul.md#frag-6fbd4a15) +21 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

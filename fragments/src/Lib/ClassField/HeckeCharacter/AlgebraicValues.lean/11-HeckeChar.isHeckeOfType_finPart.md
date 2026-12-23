@@ -42,7 +42,9 @@ content_hash: dfbdbee1e984
 - [`char_eventually_eq_one`](../../../Adelic/Unitary/CongruenceLevels.lean/28-char_eventually_eq_one.md#frag-27c8686b) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac) · `src/Lib/ClassField/Places/Ideles.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`toAlgebraic`](../../Avatar/HeckeBaseChange.lean/09-toAlgebraic.md#frag-973a6519) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
+- [`chiFinAlgebraic`](19-chiFinAlgebraic.md#frag-1cf8cda0)
 <!-- /frag:links -->
 
 <a id="frag-2f989edb"></a>

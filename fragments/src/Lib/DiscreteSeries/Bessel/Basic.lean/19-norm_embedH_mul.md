@@ -37,6 +37,7 @@ content_hash: 4f47fc878712
 
 **Depends on:**
 - [`G₁`](08-G1-and-9-more.md#frag-ad37fb22)
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`embedH`](18-embedH.md#frag-b2b28ba4)
 - [`inv_val_eq_conjTranspose`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-86297c24) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -65,7 +66,7 @@ lemma norm_embedH_mul {u : 𝔰.G₁} (h : U (1 : Matrix 𝔰.κ 𝔰.κ ℂ)) :
   simp [unitary, star, ← U.inv_val_eq_conjTranspose, val_toBesselH_apply_coe,
     fromBlocks_conjTranspose, fromBlocks_multiply]
 ```
-<sub>`frag:5096fbb0` · L480–486 · uses [`G₁`](08-G1-and-9-more.md#frag-ad37fb22), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`embedH`](18-embedH.md#frag-b2b28ba4), [`inv_val_eq_conjTranspose`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-86297c24)</sub>
+<sub>`frag:5096fbb0` · L480–486 · uses [`G₁`](08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`embedH`](18-embedH.md#frag-b2b28ba4), [`inv_val_eq_conjTranspose`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-86297c24)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

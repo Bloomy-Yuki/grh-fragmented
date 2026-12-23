@@ -38,6 +38,8 @@ content_hash: 382dda56cff7
 
 **Depends on:**
 - [`ResidueGL`, `Classes`, `BesselCoord`, `latticeMiddle`, `ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`besselTranslate`](06-besselTranslate.md#frag-be111de8)
 - [`sourceDim`](../Setup.lean/17-besselFn-and-3-more.md#frag-85538693) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`reducedChar`](28-reducedChar-and-1-more.md#frag-f7acc5b7)
@@ -52,6 +54,8 @@ content_hash: 382dda56cff7
 - [`unipotentCovolume_pos`](../Setup.lean/32-unipotentCovolume_pos.md#frag-14ad27aa) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`mem_besselU_of_reduction_eq_one`](27-mem_besselU_of_reduction_eq_one.md#frag-185b3801)
+- [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form.besselS`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/43-Shape.Form.besselH-and-1-more.md#frag-6c3f0a52) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
 - [`re_sum_coeff_mul_trace_besselTranslate_le`](36-re_sum_coeff_mul_trace_besselTranslate_le.md#frag-7f9fc88f)
@@ -75,7 +79,7 @@ lemma trace_besselTranslate_eq_mul_reducedChar {j : Fin 2} {s : S.ResidueGL} (hs
     LinearMap.trace ℂ (EuclideanSpace ℂ (S.Classes × S.BesselCoord)) (S.besselTranslate s) =
       S.sourceDim * S.reducedChar s := by
 ```
-<sub>`frag:4bc608ab` · L790–797 · uses [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`besselTranslate`](06-besselTranslate.md#frag-be111de8), [`sourceDim`](../Setup.lean/17-besselFn-and-3-more.md#frag-85538693), [`reducedChar`](28-reducedChar-and-1-more.md#frag-f7acc5b7)</sub>
+<sub>`frag:4bc608ab` · L790–797 · uses [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`besselTranslate`](06-besselTranslate.md#frag-be111de8), [`sourceDim`](../Setup.lean/17-besselFn-and-3-more.md#frag-85538693), [`reducedChar`](28-reducedChar-and-1-more.md#frag-f7acc5b7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +120,7 @@ TODO(agent): one line saying what this block is.
       exact h ⟨k⁻¹, inv_mem hk_unip, by simp [hk_red]⟩
     simp [amplitudeSum, tsum_empty]
 ```
-<sub>`frag:f74f6191` · L799–819 · uses [`trace_besselTranslate`](14-trace_besselTranslate.md#frag-70c89793), [`reducedChar`](28-reducedChar-and-1-more.md#frag-f7acc5b7), [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96) +8 more</sub>
+<sub>`frag:f74f6191` · L799–819 · uses [`trace_besselTranslate`](14-trace_besselTranslate.md#frag-70c89793), [`reducedChar`](28-reducedChar-and-1-more.md#frag-f7acc5b7), [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

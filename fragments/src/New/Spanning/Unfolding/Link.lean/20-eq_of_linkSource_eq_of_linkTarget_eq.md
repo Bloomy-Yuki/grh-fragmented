@@ -39,6 +39,7 @@ content_hash: 1f9376a87741
 **Depends on:**
 - [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`linkSource`, `linkTarget`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc)
 
 **Used by:**
@@ -65,7 +66,7 @@ lemma eq_of_linkSource_eq_of_linkTarget_eq {p q : 𝔰.MiddleIndex ⊕ 𝔰.Midd
   exacts [congrFun h_source (inl j), congrFun h_target (inr z), congrFun h_target (inl j),
     congrFun h_source (inr z)]
 ```
-<sub>`frag:48212b85` · L441–449 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`linkSource`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`linkTarget`](19-isotropicSpan-and-5-more.md#frag-ea99d361)</sub>
+<sub>`frag:48212b85` · L441–449 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`linkSource`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`linkTarget`](19-isotropicSpan-and-5-more.md#frag-ea99d361)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

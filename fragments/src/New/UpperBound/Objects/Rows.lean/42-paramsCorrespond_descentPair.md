@@ -47,6 +47,7 @@ content_hash: 46692f4e4af8
 - [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`paramW`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`descentPair`](18-descentPair.md#frag-4422e573)
+- [`paramV`](../AuxiliaryPair.lean/36-paramV.md#frag-01c13f1b) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`gridCentres`](../Parameters.lean/30-gridCentres-and-1-more.md#frag-e15cb84e) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`card_rowIndex_sum_fin`](31-card_rowIndex_sum_fin.md#frag-07cb53f2)
@@ -57,6 +58,8 @@ content_hash: 46692f4e4af8
 - [`isParam_paramV`](41-isParam_paramV.md#frag-53414763)
 - [`isSeparated_gridCentres`](../Parameters.lean/32-isSeparated_gridCentres.md#frag-b1a9d040) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`negCount_signsW`](34-negCount_signsW.md#frag-edd72aa3)
+- [`IsBlockRule.shift`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/20-IsBlockRule.shift.md#frag-485b99cc) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
+- [`IsParam.isBlockRule_insert_of_down`](../InsertBlock.lean/19-IsParam.isBlockRule_insert_of_down.md#frag-e36ff0eb) · `src/New/UpperBound/Objects/InsertBlock.lean`
 
 **Used by:**
 - [`fitsParams_descentPair`](43-fitsParams_descentPair.md#frag-7e81b391)
@@ -81,7 +84,7 @@ lemma paramsCorrespond_descentPair (ϑ : D.TameChar) (j : D.LiftIndex) :
       (fun τ : D.Φ ↦ (card (D.RowIndex ⊕ Fin D.t) / 2 : ℕ) + -(D.liftWeight j τ : ℤ))
       D.paramW (D.descentPair ϑ j).paramV (D.signsW j) 1 := by
 ```
-<sub>`frag:7f4a0e0b` · L876–884 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`ParamsCorrespond`](../../../../Lib/Weil/Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-28f6232c), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2), [`signsW`](../LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) +3 more</sub>
+<sub>`frag:7f4a0e0b` · L876–884 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`ParamsCorrespond`](../../../../Lib/Weil/Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-28f6232c), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2), [`signsW`](../LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +124,7 @@ TODO(agent): one line saying what this block is.
   rw [h_weight]
   simpa [add_comm] using h_rule.shift u 0
 ```
-<sub>`frag:1a3530b3` · L886–905 · uses [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`gridCentres`](../Parameters.lean/30-gridCentres-and-1-more.md#frag-e15cb84e), [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c), [`card_rowIndex_sum_fin`](31-card_rowIndex_sum_fin.md#frag-07cb53f2), [`card_rowIndex`](../LabelsAndIndexTypes.lean/19-card_rowIndex.md#frag-36f3a5f8) +10 more</sub>
+<sub>`frag:1a3530b3` · L886–905 · uses [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`gridCentres`](../Parameters.lean/30-gridCentres-and-1-more.md#frag-e15cb84e), [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c), [`card_rowIndex_sum_fin`](31-card_rowIndex_sum_fin.md#frag-07cb53f2), [`card_rowIndex`](../LabelsAndIndexTypes.lean/19-card_rowIndex.md#frag-36f3a5f8) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

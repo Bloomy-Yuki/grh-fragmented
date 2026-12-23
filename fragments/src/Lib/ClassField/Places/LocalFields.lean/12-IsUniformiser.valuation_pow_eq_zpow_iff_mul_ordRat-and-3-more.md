@@ -50,13 +50,20 @@ content_hash: ec7f48f36626
 - [`isUniformiser_iff_irreducible`](07-isUniformiser_iff_irreducible.md#frag-bea70c9e)
 
 **Used by:**
+- [`ordRat_nonneg_iff`](../DecompositionCompletion.lean/30-ordRat_nonneg_iff.md#frag-9b8fc5d9) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`ordRat_ofBase`](../DecompositionCompletion.lean/31-ordRat_ofBase.md#frag-d88f6d90) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`ordRat_eq_nsmul_ordRat_of_valuationVia_eq_zpow`](16-ordRat_eq_nsmul_ordRat_of_valuationVia_eq_zpow.md#frag-dd145ebc)
+- [`IsLocalGalois.exists_ordRat_eq_intCast`](20-IsLocalGalois.exists_ordRat_eq_intCast.md#frag-2cfac979)
 - [`IsLocalGalois.exists_valuation_pow_inertia_index`](../TameInertia.lean/06-IsLocalGalois.exists_valuation_pow_inertia_index.md#frag-210b8768) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`New.IsLocalArtin.exists_frob_of_isUniformiser`](../../Local/ArtinMap.lean/08-New.IsLocalArtin.exists_frob_of_isUniformiser.md#frag-04589913) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`exists_isClassOfInvariant`](../../Local/InvariantMap.lean/05-exists_isClassOfInvariant.md#frag-7144f842) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`isLocalArtin_comp_unitsMap`](../../Local/ArtinMap.lean/12-isLocalArtin_comp_unitsMap.md#frag-a142560f) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`localArtin_localNorm_eq_of_isCompletionEmb`](../../Local/ArtinMap.lean/17-localArtin_localNorm_eq_of_isCompletionEmb.md#frag-b1f43c6f) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`_root_.New.Cohomology.resH2_classOfInvariant`](../../Local/InvariantMap.lean/09-_root_.New.Cohomology.resH2_classOfInvariant.md#frag-c918dd2f) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`associated_pow_neg_of_irreducible`](../../../PadicHodge/Kisin/KummerChartExistence.lean/16-associated_pow_neg_of_irreducible.md#frag-f6e52bc6) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`exists_isClassOfInvariant`](../../Local/InvariantMap.lean/05-exists_isClassOfInvariant.md#frag-7144f842) · `src/Lib/ClassField/Local/InvariantMap.lean`
 - [`New.cokerKerIndex_local_units`](../../LocalDuality/KummerFiniteness.lean/07-New.cokerKerIndex_local_units.md#frag-a04b510f) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
 - [`IsLocalGalois.isLocalExtension`](18-IsLocalGalois.isLocalExtension.md#frag-bc068945)
+- [`ordRat_eq_zero_iff`](../DecompositionCompletion.lean/29-ordRat_eq_zero_iff.md#frag-57ea2876) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 <!-- /frag:links -->
 
 <a id="frag-d7da4804"></a>

@@ -37,7 +37,10 @@ content_hash: 7d7a98d77c09
 **Source:** [`src/New/Spanning/Unfolding/TermStructure.lean` L596–607](../../../../../../src/New/Spanning/Unfolding/TermStructure.lean#L596-L607) · **File overview:** [TermStructure.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b) · `src/New/Spanning/Unfolding/Link.lean`
 - [`star_mul_last_eq_of_frameImage_eq`](../Terms.lean/09-star_mul_last_eq_of_frameImage_eq.md#frag-c21a6e8e) · `src/New/Spanning/Unfolding/Terms.lean`
@@ -71,7 +74,7 @@ lemma frameImage_mulVec_mem_commonIsotropic {x x' : Fin (𝔰.ϱ + 1) → E}
   exact mem_commonIsotropic_iff.2
     ⟨mem_isotropicSpan.2 ⟨x, hx, rfl⟩, mem_isotropicSpan.2 ⟨x', hx', hxx'.symm⟩⟩
 ```
-<sub>`frag:76871c85` · L596–607 · uses [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`star_mul_last_eq_of_frameImage_eq`](../Terms.lean/09-star_mul_last_eq_of_frameImage_eq.md#frag-c21a6e8e), [`mem_commonIsotropic_iff`](04-framePerpToX0_apply-and-3-more.md#frag-eb91b087), [`mem_isotropicSpan`](35-mem_isotropicSpan.md#frag-3c779056)</sub>
+<sub>`frag:76871c85` · L596–607 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`star_mul_last_eq_of_frameImage_eq`](../Terms.lean/09-star_mul_last_eq_of_frameImage_eq.md#frag-c21a6e8e), [`mem_commonIsotropic_iff`](04-framePerpToX0_apply-and-3-more.md#frag-eb91b087) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

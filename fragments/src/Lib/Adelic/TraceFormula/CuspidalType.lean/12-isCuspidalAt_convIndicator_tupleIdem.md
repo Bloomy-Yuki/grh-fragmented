@@ -37,6 +37,7 @@ content_hash: dfd3ff0404e3
 
 **Depends on:**
 - [`IsConjApart`, `levelOf`, `stdLevel.reduceFamily`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-1779e506) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsLabel`](../../../LocalGL/Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3) · `src/Lib/LocalGL/Green/TauFunctions.lean`
@@ -83,7 +84,7 @@ theorem isCuspidalAt_convIndicator_tupleIdem [hw : IsConjApart w]
       (b * mapDomain (fun s : ∀ i : ι, GL n (ResField (w i)) ↦ (liftResidue s).1)
         (tupleIdem n c))) := by
 ```
-<sub>`frag:84ff730a` · L253–266 · uses [`IsConjApart`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-1779e506), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`IsLabel`](../../../LocalGL/Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3), [`IsCuspidalAt`](../TestFunction.lean/13-IsCuspidalAt.md#frag-3ce3dde0), [`convIndicator`](../TestFunction.lean/06-TestFunction.indicator-and-1-more.md#frag-400fd2fc), [`liftResidue`](../../Unitary/CongruenceLevels.lean/39-liftResidue.md#frag-5c7cc126) +1 more</sub>
+<sub>`frag:84ff730a` · L253–266 · uses [`IsConjApart`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-1779e506), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`IsLabel`](../../../LocalGL/Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3), [`IsCuspidalAt`](../TestFunction.lean/13-IsCuspidalAt.md#frag-3ce3dde0), [`convIndicator`](../TestFunction.lean/06-TestFunction.indicator-and-1-more.md#frag-400fd2fc) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +128,7 @@ TODO(agent): one line saying what this block is.
 
 end New
 ```
-<sub>`frag:d33742b3` · L268–291 · uses [`IsCuspidalAt.convIndicator_mul`](../TestFunction.lean/16-IsCuspidalAt.convIndicator_mul.md#frag-c3dccbc0), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`stdLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`ofSplitPlace_mem_stdLevel`](../../Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-04a262d4), [`stdLevel.reduceFamily`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`radicalHom`](../../../General/LinearAlgebra/IdempotentRadical.lean/04-radicalHom.md#frag-c2332a7e), [`isIdempotentElem_coordProjector`](../TestFunction.lean/11-isIdempotentElem_coordProjector.md#frag-f2a443e9) +7 more</sub>
+<sub>`frag:d33742b3` · L268–291 · uses [`IsCuspidalAt.convIndicator_mul`](../TestFunction.lean/16-IsCuspidalAt.convIndicator_mul.md#frag-c3dccbc0), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`stdLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`ofSplitPlace_mem_stdLevel`](../../Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-04a262d4), [`stdLevel.reduceFamily`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`radicalHom`](../../../General/LinearAlgebra/IdempotentRadical.lean/04-radicalHom.md#frag-c2332a7e) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

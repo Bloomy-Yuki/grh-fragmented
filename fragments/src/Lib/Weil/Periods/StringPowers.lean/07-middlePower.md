@@ -37,6 +37,8 @@ content_hash: c8cfcfbd3cc2
 
 **Depends on:**
 - [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70)
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`middlePower_eq_single`](08-middlePower_eq_single.md#frag-4b6ed850)
@@ -57,7 +59,7 @@ content_hash: c8cfcfbd3cc2
 of grade `0`. -/
 def middlePower : ι → E := Y.stringPower (s / 2)
 ```
-<sub>`frag:be2e7c67` · L178–180 · uses [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70)</sub>
+<sub>`frag:be2e7c67` · L178–180 · uses [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

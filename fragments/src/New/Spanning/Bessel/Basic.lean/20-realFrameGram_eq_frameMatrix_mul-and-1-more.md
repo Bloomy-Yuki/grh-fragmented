@@ -37,6 +37,7 @@ content_hash: 68cabc8de864
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`realFrameGram`, `frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`frameMatrix`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`mem_besselU0_iff`](../../../../Lib/Adelic/Witt/WittTheorem.lean/26-mem_besselU0_iff.md#frag-6b227406) · `src/Lib/Adelic/Witt/WittTheorem.lean`
@@ -70,7 +71,7 @@ theorem realFrameGram_eq_frameMatrix_mul (y : 𝔰.G₁) {s : 𝔰.G₁} (hs : s
   have h_one : frameMatrix (1 : 𝔰.G₁) = 1 := (mem_besselU0_iff.mp (one_mem _)).2
   simpa [h_one, realFrameGram] using frameGram_inv_mul_mul (γ := s * y) hs (one_mem _)
 ```
-<sub>`frag:f47847c3` · L308–315 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`frameMatrix`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711), [`mem_besselU0_iff`](../../../../Lib/Adelic/Witt/WittTheorem.lean/26-mem_besselU0_iff.md#frag-6b227406), [`frameGram_inv_mul_mul`](../../../../Lib/Adelic/Witt/WittTheorem.lean/31-frameGram_inv_mul_mul.md#frag-d3e31617)</sub>
+<sub>`frag:f47847c3` · L308–315 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`frameMatrix`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711), [`mem_besselU0_iff`](../../../../Lib/Adelic/Witt/WittTheorem.lean/26-mem_besselU0_iff.md#frag-6b227406), [`frameGram_inv_mul_mul`](../../../../Lib/Adelic/Witt/WittTheorem.lean/31-frameGram_inv_mul_mul.md#frag-d3e31617)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ lemma norm_realFrameGram_le_mul :
     ‖realFrameGram γ a b‖ ≤ ‖frameVector y a‖ * ‖frameVector (γ⁻¹ * y) b‖ := by
   grw [realFrameGram_eq_inner, norm_inner_J₁_le]
 ```
-<sub>`frag:351fb368` · L318–322 · uses [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d), [`realFrameGram_eq_inner`](18-realFrameGram_eq_inner.md#frag-9ad3195a), [`norm_inner_J₁_le`](17-norm_inner_J1_le.md#frag-2f868719)</sub>
+<sub>`frag:351fb368` · L318–322 · uses [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d), [`realFrameGram_eq_inner`](18-realFrameGram_eq_inner.md#frag-9ad3195a), [`norm_inner_J₁_le`](17-norm_inner_J1_le.md#frag-2f868719)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

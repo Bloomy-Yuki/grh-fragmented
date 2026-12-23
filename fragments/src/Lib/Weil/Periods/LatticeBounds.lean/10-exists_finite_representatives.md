@@ -42,6 +42,8 @@ content_hash: b44b490a5d39
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`HasBoundedOrbit`, `HasLatticeBounds`, `latticeMinus`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-27bac2f5) · `src/Lib/Weil/Periods/PointLattice.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`besselFin`, `inclXFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20) · `src/Lib/Weil/Periods/Grading.lean`
 - [`finite_image_latticeMinus`](08-finite_image_latticeMinus.md#frag-a6ec7ec7)
 - [`Gf.componentOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/11-Gf.componentOn.md#frag-f99d22c0) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -51,8 +53,10 @@ content_hash: b44b490a5d39
 - [`snd_mem_besselFin`](../Grading.lean/46-snd_mem_besselFin.md#frag-3018744a) · `src/Lib/Weil/Periods/Grading.lean`
 - [`inclX_mem_besselGroup`](../Grading.lean/18-inclX_mem_besselGroup.md#frag-0b643693) · `src/Lib/Weil/Periods/Grading.lean`
 - [`lattice_eq_iff`](../PointLattice.lean/09-lattice_eq_iff.md#frag-5f968d7f) · `src/Lib/Weil/Periods/PointLattice.lean`
+- [`HasLatticeBounds.latticeMinus_componentOn`](09-HasLatticeBounds.latticeMinus_componentOn.md#frag-240e6ddf)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_isStageCut`](../../../../New/UpperBound/Seesaw/Cut.lean/05-exists_isStageCut.md#frag-f4fd5244) · `src/New/UpperBound/Seesaw/Cut.lean`
 <!-- /frag:links -->
 
 <a id="frag-e3b29619"></a>
@@ -79,7 +83,7 @@ lemma exists_finite_representatives [Fintype X] [HasPrimitiveRoot5040 E] (q : (�
       ∀ x : Gf E ι, Y.HasBoundedOrbit q.val k x →
         ∃ r ∈ Y.besselFin, r * x ∈ T * (stdLevel E ι : Set (Gf E ι)) := by
 ```
-<sub>`frag:e3b29619` · L201–214 · uses [`HasPrimitiveRoot5040`](../../../Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`HasBoundedOrbit`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-27bac2f5), [`besselFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20)</sub>
+<sub>`frag:e3b29619` · L201–214 · uses [`HasPrimitiveRoot5040`](../../../Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`HasBoundedOrbit`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-27bac2f5), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +129,7 @@ end New
 
 end
 ```
-<sub>`frag:c553b94e` · L216–241 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`HasLatticeBounds`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-be975181), [`latticeMinus`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-99b3d72f), [`finite_image_latticeMinus`](08-finite_image_latticeMinus.md#frag-a6ec7ec7), [`Gf.componentOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/11-Gf.componentOn.md#frag-f99d22c0), [`Gf.componentOn_mem_supportedOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/12-Gf.atPlace_componentOn-and-2-more.md#frag-7fc2fdfc), [`lattice`](../PointLattice.lean/04-lattice-and-1-more.md#frag-35cc3b43), [`inclXFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-ae386f95) +4 more</sub>
+<sub>`frag:c553b94e` · L216–241 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`HasLatticeBounds`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-be975181), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`latticeMinus`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-99b3d72f), [`finite_image_latticeMinus`](08-finite_image_latticeMinus.md#frag-a6ec7ec7), [`Gf.componentOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/11-Gf.componentOn.md#frag-f99d22c0), [`Gf.componentOn_mem_supportedOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/12-Gf.atPlace_componentOn-and-2-more.md#frag-7fc2fdfc) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

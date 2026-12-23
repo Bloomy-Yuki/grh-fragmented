@@ -37,6 +37,7 @@ content_hash: ca7337874def
 
 **Depends on:**
 - [`ResField`, `FinPlace.q`](04-LocField-and-5-more.md#frag-09ea8d94)
+- [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)
 - [`exists_int_approx`](42-exists_int_approx.md#frag-4785aa94)
 - [`residue_eq_iff_valuation_sub_lt_one`](41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-df301f81)
 
@@ -117,7 +118,7 @@ lemma algebraMap_ResField_surjective : Function.Surjective (algebraMap (𝓞 E) 
   rintro ⟨x⟩
   exact (exists_int_approx w x 0).imp fun a ha ↦ residue_eq_iff_valuation_sub_lt_one.2 ha
 ```
-<sub>`frag:0f31ffd0` · L649–653 · uses [`ResField`](04-LocField-and-5-more.md#frag-09ea8d94), [`exists_int_approx`](42-exists_int_approx.md#frag-4785aa94), [`residue_eq_iff_valuation_sub_lt_one`](41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-df301f81)</sub>
+<sub>`frag:0f31ffd0` · L649–653 · uses [`ResField`](04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d), [`exists_int_approx`](42-exists_int_approx.md#frag-4785aa94), [`residue_eq_iff_valuation_sub_lt_one`](41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-df301f81)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -143,7 +144,7 @@ lemma card_ResField : Nat.card (ResField w) = w.q := by
   exact (card_congr
     (RingHom.quotientKerEquivOfSurjective (algebraMap_ResField_surjective w)).toEquiv).symm
 ```
-<sub>`frag:969d7793` · L656–661 · uses [`ResField`](04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace.q`](04-LocField-and-5-more.md#frag-1f30da52), [`algebraMap_ResField_surjective`](#frag-0f31ffd0)</sub>
+<sub>`frag:969d7793` · L656–661 · uses [`ResField`](04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.q`](04-LocField-and-5-more.md#frag-1f30da52), [`algebraMap_ResField_surjective`](#frag-0f31ffd0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

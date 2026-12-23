@@ -36,7 +36,9 @@ content_hash: 85d75f7a325c
 **Source:** [`src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean` L368–373](../../../../../../src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean#L368-L373) · **File overview:** [ThetaFamilyRigidity.lean](README.md)
 
 **Depends on:**
-- [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80)
+- [`groupScheme`, `ThetaObject`](03-ThetaObject-and-2-more.md#frag-0ea4cb80)
+- [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`IsSqZeroExt`, `IsInfinitesimal`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-f31fe955) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
 - [`IsTangentLogAt`](21-IsTangentLogAt.md#frag-8d0f7b0f)
 
@@ -60,7 +62,7 @@ def IsTangentLog (b : ℤ)
   ∀ ⦃C C' : CommRingCat⦄ ⦃ψ : C ⟶ C'⦄ [IsSqZeroExt ψ] ⦃t : Spec C ⟶ Spec ⟨R⟩⦄
     ⦃x : Over.mk t ⟶ y.groupScheme⦄, IsInfinitesimal ψ x → y.IsTangentLogAt b ω ψ x
 ```
-<sub>`frag:4b228072` · L368–373 · uses [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`IsSqZeroExt`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-f31fe955), [`IsInfinitesimal`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-b5de6580), [`IsTangentLogAt`](21-IsTangentLogAt.md#frag-8d0f7b0f)</sub>
+<sub>`frag:4b228072` · L368–373 · uses [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`IsSqZeroExt`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-f31fe955), [`IsInfinitesimal`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-b5de6580), [`IsTangentLogAt`](21-IsTangentLogAt.md#frag-8d0f7b0f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

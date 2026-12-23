@@ -38,6 +38,11 @@ content_hash: 1514a2480c3d
 
 **Depends on:**
 - [`IsTurn`](04-IsTurn.md#frag-327aac28)
+- [`Corner`](02-Corner.md#frag-3a539caa)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`GridNode`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`NodeFamily`, `IsAdmissibleFamily`, `EdgeTuple`, `tupleAction`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e6a71a7f) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`newRow`, `sndGL`](05-oldMatrix-and-9-more.md#frag-54a61edf)
 - [`New.reindex_equiv`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -64,7 +69,7 @@ lemma newRow_tupleAction (hc : c.IsTurn ϑ w) {g : NodeFamily ϑ} (hg : IsAdmiss
   simp [newRow, tupleAction, hc.apply_highExt g hg, ← map_inv, Matrix.mul_apply,
     reindex_equiv c.sndEquiv, reindex_equiv c.highEquiv, toRows₂, one_apply]
 ```
-<sub>`frag:90d1902d` · L410–417 · uses [`IsTurn`](04-IsTurn.md#frag-327aac28), [`NodeFamily`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e6a71a7f), [`IsAdmissibleFamily`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-02ffff30), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`newRow`](05-oldMatrix-and-9-more.md#frag-54a61edf), [`tupleAction`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-5254e150), [`sndGL`](05-oldMatrix-and-9-more.md#frag-4f696a24), [`New.reindex_equiv`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2)</sub>
+<sub>`frag:90d1902d` · L410–417 · uses [`IsTurn`](04-IsTurn.md#frag-327aac28), [`Corner`](02-Corner.md#frag-3a539caa), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`GridNode`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9), [`NodeFamily`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e6a71a7f), [`IsAdmissibleFamily`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-02ffff30) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

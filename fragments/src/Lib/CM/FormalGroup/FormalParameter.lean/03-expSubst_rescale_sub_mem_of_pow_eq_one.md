@@ -40,6 +40,7 @@ content_hash: 4853cdc88d3d
 - [`primeNorm`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`expSubst`](../../../General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 - [`negLogTheta`](../../Integrality/LogTheta.lean/08-negLogTheta.md#frag-39b5834e) · `src/Lib/CM/Integrality/LogTheta.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 - [`expSubst_sub_rescale_mem`](../../Integrality/LogTheta.lean/19-expSubst_sub_rescale_mem.md#frag-889a8a86) · `src/Lib/CM/Integrality/LogTheta.lean`
 - [`mem_normPairClosure_of_pow_eq_one`, `rescale_translatedY_mem_of_pow_eq_one`](02-mem_normPairClosure_of_pow_eq_one-and-3-more.md#frag-707fd286)
@@ -69,7 +70,7 @@ ring is `𝒪[[y]]`, the integral power series in the `p`-adic Taylor series `y`
 lemma expSubst_rescale_sub_mem_of_pow_eq_one {ζ : ℂ_[p]} (hζ : ζ ^ (primeNorm d p - 1) = 1) :
     expSubst (ζ⁻¹ ^ (p + 1) • rescale ζ C.negLogTheta - C.negLogTheta) ∈ C.integralSeriesRing := by
 ```
-<sub>`frag:68210c2f` · L83–89 · uses [`primeNorm`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`expSubst`](../../../General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23), [`negLogTheta`](../../Integrality/LogTheta.lean/08-negLogTheta.md#frag-39b5834e), [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673)</sub>
+<sub>`frag:68210c2f` · L83–89 · uses [`primeNorm`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`expSubst`](../../../General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23), [`negLogTheta`](../../Integrality/LogTheta.lean/08-negLogTheta.md#frag-39b5834e), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +102,7 @@ TODO(agent): one line saying what this block is.
   rwa [rescale_subst (by simp [hf, constantCoeff_rescale, constantCoeff_negLogTheta]), h_eq]
     at h_rescale
 ```
-<sub>`frag:db0cbc85` · L91–102 · uses [`negLogTheta`](../../Integrality/LogTheta.lean/08-negLogTheta.md#frag-39b5834e), [`expSubst`](../../../General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23), [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`expSubst_sub_rescale_mem`](../../Integrality/LogTheta.lean/19-expSubst_sub_rescale_mem.md#frag-889a8a86), [`mem_normPairClosure_of_pow_eq_one`](02-mem_normPairClosure_of_pow_eq_one-and-3-more.md#frag-707fd286), [`isSeriesGenerator_translatedY`](../IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b), [`rescale_translatedY_mem_of_pow_eq_one`](02-mem_normPairClosure_of_pow_eq_one-and-3-more.md#frag-c1978517), [`rescale_smul`](../IntegralParameter.lean/04-constantCoeff_rescale-and-2-more.md#frag-51bac08b) +3 more</sub>
+<sub>`frag:db0cbc85` · L91–102 · uses [`negLogTheta`](../../Integrality/LogTheta.lean/08-negLogTheta.md#frag-39b5834e), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`expSubst`](../../../General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23), [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`expSubst_sub_rescale_mem`](../../Integrality/LogTheta.lean/19-expSubst_sub_rescale_mem.md#frag-889a8a86), [`mem_normPairClosure_of_pow_eq_one`](02-mem_normPairClosure_of_pow_eq_one-and-3-more.md#frag-707fd286), [`isSeriesGenerator_translatedY`](../IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b), [`rescale_translatedY_mem_of_pow_eq_one`](02-mem_normPairClosure_of_pow_eq_one-and-3-more.md#frag-c1978517) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

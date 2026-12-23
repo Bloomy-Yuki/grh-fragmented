@@ -113,7 +113,7 @@ lemma smul_mem_standardData_of_norm_le_one {c : ℂ} (hc : ‖ιₚ c‖ ≤ 1)
     (hf : f ∈ standardData V δ) : c • f ∈ standardData V δ :=
   smul_mem _ (⟨c, hc⟩ : embValRing) hf
 ```
-<sub>`frag:ced40aff` · L251–259 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`standardData`](../IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-94ce4047), [`embValRing`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a)</sub>
+<sub>`frag:ced40aff` · L251–259 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`standardData`](../IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-94ce4047), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`embValRing`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -142,7 +142,7 @@ lemma finHeisenbergOp_intVacuum_mem_standardData {x : n → 𝔸f (P.E s)}
     V.finHeisenbergOp x (intVacuum V) ∈ standardData V δ :=
   subset_span ⟨x, hx, rfl⟩
 ```
-<sub>`frag:8b1129c6` · L262–270 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`integralAfter`](../IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-ab192b79), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`intVacuum`](../IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-e0079d18), [`standardData`](../IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-94ce4047)</sub>
+<sub>`frag:8b1129c6` · L262–270 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`integralAfter`](../IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-ab192b79), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

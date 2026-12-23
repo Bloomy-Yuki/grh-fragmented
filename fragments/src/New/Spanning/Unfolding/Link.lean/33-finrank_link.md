@@ -37,6 +37,8 @@ content_hash: 5c07262b751b
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) · `src/New/Spanning/Bessel/Basic.lean`
 - [`Shape.k`, `Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`commonIsotropic`, `isotropicPerp`](19-isotropicSpan-and-5-more.md#frag-d8a0d87b)
@@ -66,7 +68,7 @@ TODO(agent): one line saying what this block is.
 to `A = ⟨e_1, …, e_ϱ⟩` and to `γ A`. It has rank `𝔰.k + 1`, where `𝔰.k` is the rank of `X₀`. -/
 lemma finrank_link (γ : S.G E) : finrank E (link γ) = 𝔰.k + 1 := by
 ```
-<sub>`frag:77baf999` · L675–677 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
+<sub>`frag:77baf999` · L675–677 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +97,7 @@ TODO(agent): one line saying what this block is.
   have h_r : 𝔰.r = 𝔰.ϱ + (𝔰.k + 1 + 𝔰.ϱ) := by simp [Shape.r]
   lia
 ```
-<sub>`frag:682aca38` · L679–687 · uses [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`commonIsotropic`](19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`isotropicPerp`](19-isotropicSpan-and-5-more.md#frag-ae4f6dfb), [`finrank_link_add_finrank_commonIsotropic`](32-finrank_link_add_finrank_commonIsotropic.md#frag-71aa6a4a), [`isotropicFramePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-9d469b50), [`rank_isotropicFramePair_add_finrank_commonIsotropic`](30-finrank_isotropicSpan_coe-and-2-more.md#frag-9311d442), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`rank_add_finrank_isotropicPerp`](31-rank_add_finrank_isotropicPerp.md#frag-0fc998df) +1 more</sub>
+<sub>`frag:682aca38` · L679–687 · uses [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`commonIsotropic`](19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`isotropicPerp`](19-isotropicSpan-and-5-more.md#frag-ae4f6dfb), [`finrank_link_add_finrank_commonIsotropic`](32-finrank_link_add_finrank_commonIsotropic.md#frag-71aa6a4a), [`isotropicFramePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-9d469b50), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`rank_isotropicFramePair_add_finrank_commonIsotropic`](30-finrank_isotropicSpan_coe-and-2-more.md#frag-9311d442), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

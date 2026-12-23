@@ -41,7 +41,9 @@ content_hash: c76847a4220b
 - [`PairRestrictBijective`](29-PairRestrictBijective.md#frag-27288c78)
 - [`restrictToPairs`](18-restrictToPairs.md#frag-951ec312)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`projSpace.exists_relative_point_class`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/12-projSpace.exists_relative_point_class.md#frag-cd13892d) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.exists_hasHodgeTateWeight`](../PeriodMap.lean/06-New.Variety.exists_hasHodgeTateWeight.md#frag-f01d5b29) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-e3adb0e8"></a>

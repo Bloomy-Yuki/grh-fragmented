@@ -50,6 +50,7 @@ content_hash: d0467893424f
 - [`quotientPair`](../Moduli.lean/16-quotientPair.md#frag-432aade4) · `src/New/Determinant/Chain/Moduli.lean`
 - [`triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`Exchange.IsTameFor`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/19-Exchange.IsTameFor.md#frag-30469a25) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
+- [`CriticalPair.isTameFor_inv_mul_pow`](../Moduli.lean/25-CriticalPair.isTameFor_inv_mul_pow.md#frag-c26d790e) · `src/New/Determinant/Chain/Moduli.lean`
 - [`isRamified_quotientPair`](../Moduli.lean/17-quotientPair_character-and-1-more.md#frag-9d9eea6c) · `src/New/Determinant/Chain/Moduli.lean`
 - [`exists_squareLaw_triangleReversedLift`](09-exists_squareLaw_triangleReversedLift.md#frag-dcca0a6d)
 - [`SquareLaw.exists_sum_matrixFourier_eq_sum_nextDatum`](../SquareLaw.lean/22-SquareLaw.exists_sum_matrixFourier_eq_sum_nextDatum.md#frag-28067d70) · `src/New/Determinant/Chain/SquareLaw.lean`
@@ -57,8 +58,10 @@ content_hash: d0467893424f
 - [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`isPrimitive_primAddChar`](../../../../Lib/Weil/DualPair/Defs.lean/32-primAddChar_reduction-and-1-more.md#frag-8d2562e2) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`isPrimitiveMulChar_of_isTameFor`](../Moduli.lean/21-isPrimitiveMulChar_of_isTameFor.md#frag-06e16865) · `src/New/Determinant/Chain/Moduli.lean`
+- [`HasAbsUpToNormPower.mul`](../Moduli.lean/08-HasAbsUpToNormPower.mul.md#frag-adce862c) · `src/New/Determinant/Chain/Moduli.lean`
 - [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`triangleLift_eq_triangleDatumLift`, `triangleReversedLift_eq_sum`](../TriangleLifts.lean/30-triangleLift_eq_triangleDatumLift-and-2-more.md#frag-9828b83d) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`Modulus.charOfTamePart`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/18-Modulus.charOfTamePart.md#frag-9ef1e76d) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 
 **Used by:**
 - [`exists_triangleTransposedLift_adjoint_comm`](18-exists_triangleTransposedLift_adjoint_comm.md#frag-53bca592)
@@ -150,7 +153,7 @@ TODO(agent): one line saying what this block is.
     rw [D.triangleReversedLift_eq_sum false ϑ Φ₀, D.triangleReversedLift_eq_sum false ϑ Φ₁]
     simpa [inner_sum, inner_smul_right] using h_points
 ```
-<sub>`frag:16ac2058` · L350–385 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`quotientPair`](../Moduli.lean/16-quotientPair.md#frag-432aade4), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f), [`Exchange.IsTameFor`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/19-Exchange.IsTameFor.md#frag-30469a25), [`isRamified_quotientPair`](../Moduli.lean/17-quotientPair_character-and-1-more.md#frag-9d9eea6c), [`exists_squareLaw_triangleReversedLift`](09-exists_squareLaw_triangleReversedLift.md#frag-dcca0a6d) +13 more</sub>
+<sub>`frag:16ac2058` · L350–385 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`quotientPair`](../Moduli.lean/16-quotientPair.md#frag-432aade4), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f), [`Exchange.IsTameFor`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/19-Exchange.IsTameFor.md#frag-30469a25), [`CriticalPair.isTameFor_inv_mul_pow`](../Moduli.lean/25-CriticalPair.isTameFor_inv_mul_pow.md#frag-c26d790e), [`isRamified_quotientPair`](../Moduli.lean/17-quotientPair_character-and-1-more.md#frag-9d9eea6c) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

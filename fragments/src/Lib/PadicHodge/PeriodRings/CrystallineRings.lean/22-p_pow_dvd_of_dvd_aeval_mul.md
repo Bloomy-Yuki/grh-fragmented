@@ -37,6 +37,7 @@ content_hash: 269c7e08a840
 **Source:** [`src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean` L457–466](../../../../../../src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean#L457-L466) · **File overview:** [CrystallineRings.lean](README.md)
 
 **Depends on:**
+- [`Ainf`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`Amax`](02-Amax-and-3-more.md#frag-b456e51d)
 - [`Amax.xiDivP`](05-Amax.xiDivP-and-2-more.md#frag-ae64a555)
 - [`pow_dvd_of_map`](../../../General/Algebra/AdicCompletion.lean/10-pow_dvd_of_map.md#frag-e94052c4) · `src/Lib/General/Algebra/AdicCompletion.lean`
@@ -45,6 +46,7 @@ content_hash: 269c7e08a840
 
 **Used by:**
 - [`mem_span_pow_of_p_pow_dvd`](24-mem_span_pow_of_p_pow_dvd.md#frag-00d7dad4)
+- [`BPlus.eq_zero_of_forall_pow_dvd`](37-BPlus.eq_zero_of_forall_pow_dvd.md#frag-929f375a)
 <!-- /frag:links -->
 
 <a id="frag-66cde164"></a>
@@ -67,7 +69,7 @@ lemma p_pow_dvd_of_dvd_aeval_mul (hf_monic : f.Monic) (y : Amax) (m : ℕ)
   obtain ⟨F, hF, h_ker⟩ := exists_reduction_mod_p (p := p)
   simp [hF, h_ker, (hf_monic.map _).isRegular]
 ```
-<sub>`frag:66cde164` · L457–466 · uses [`Amax`](02-Amax-and-3-more.md#frag-b456e51d), [`Amax.xiDivP`](05-Amax.xiDivP-and-2-more.md#frag-ae64a555), [`pow_dvd_of_map`](../../../General/Algebra/AdicCompletion.lean/10-pow_dvd_of_map.md#frag-e94052c4), [`Amax.p_mem_nonZeroDivisors`](09-Amax.p_mem_nonZeroDivisors.md#frag-243b906f), [`exists_reduction_mod_p`](21-exists_reduction_mod_p.md#frag-8150386f)</sub>
+<sub>`frag:66cde164` · L457–466 · uses [`Ainf`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Amax`](02-Amax-and-3-more.md#frag-b456e51d), [`Amax.xiDivP`](05-Amax.xiDivP-and-2-more.md#frag-ae64a555), [`pow_dvd_of_map`](../../../General/Algebra/AdicCompletion.lean/10-pow_dvd_of_map.md#frag-e94052c4), [`Amax.p_mem_nonZeroDivisors`](09-Amax.p_mem_nonZeroDivisors.md#frag-243b906f), [`exists_reduction_mod_p`](21-exists_reduction_mod_p.md#frag-8150386f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

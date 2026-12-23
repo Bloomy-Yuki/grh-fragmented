@@ -38,6 +38,7 @@ content_hash: bf4d79e418b9
 **Depends on:**
 - [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`adjoinEDivP`](18-adjoinEDivP.md#frag-eca1b8da)
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`amaxImage`](../../PeriodRings/CrystallineRings.lean/03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 
 **Used by:**
@@ -61,7 +62,7 @@ def adjoinEDivPClosure : Set BPlus :=
   {y : BPlus | ∃ m : ℕ, ∀ n : ℕ, ∃ s ∈ c.adjoinEDivP, ∃ w ∈ amaxImage,
     (p : BPlus) ^ m * y = s + (p : BPlus) ^ n * w}
 ```
-<sub>`frag:4c407d24` · L351–357 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`adjoinEDivP`](18-adjoinEDivP.md#frag-eca1b8da), [`amaxImage`](../../PeriodRings/CrystallineRings.lean/03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3)</sub>
+<sub>`frag:4c407d24` · L351–357 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`adjoinEDivP`](18-adjoinEDivP.md#frag-eca1b8da), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`amaxImage`](../../PeriodRings/CrystallineRings.lean/03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

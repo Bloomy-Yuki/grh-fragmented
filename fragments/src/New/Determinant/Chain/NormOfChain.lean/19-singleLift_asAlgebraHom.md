@@ -37,13 +37,17 @@ content_hash: 61aa4e85f70a
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`chosenGL`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`principalForms`, `spaceW`, `principalRep`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a) · `src/New/UpperBound/Objects/Rows.lean`
 - [`Data.singleLift`](../../Norms/AdjointThetaLift.lean/10-Data.singleLift.md#frag-24e61d66) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
+- [`groupAlgAction`](../../../OneLift/TestedForms.lean/17-groupAlgAction-and-4-more.md#frag-9ba2df26) · `src/New/OneLift/TestedForms.lean`
 - [`asAlgebraHom_eq_sum`](../../../../Lib/General/Groups/CharacterTheory.lean/19-IsClassFunction.commute-and-1-more.md#frag-498893a3) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`singleLift_principalRep`](../../Norms/AdjointThetaLift.lean/50-singleLift_principalRep.md#frag-1b25c1b6) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`formAction`](../../../UpperBound/Objects/AuxiliaryPair.lean/18-formAction-and-1-more.md#frag-ce760b0b) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
 - [`range_goodLift_le`](20-range_goodLift_le.md#frag-bc12d3a2)
@@ -91,7 +95,7 @@ lemma singleLift_asAlgebraHom {ϑ : D.TameChar} {j : D.LiftIndex} {x : MonoidAlg
     D.singleLift ϑ j ((D.principalRep (D.spaceW j)).asAlgebraHom x y) =
       (D.descentPair ϑ j).groupAlgAction x (D.singleLift ϑ j y) := by
 ```
-<sub>`frag:3989eba6` · L499–507 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`chosenGL`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`Data.singleLift`](../../Norms/AdjointThetaLift.lean/10-Data.singleLift.md#frag-24e61d66), [`principalRep`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-3aa06e3c), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573)</sub>
+<sub>`frag:3989eba6` · L499–507 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`chosenGL`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`Data.singleLift`](../../Norms/AdjointThetaLift.lean/10-Data.singleLift.md#frag-24e61d66) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +123,7 @@ TODO(agent): one line saying what this block is.
   rw [h_sum, asAlgebraHom_eq_sum]
   simp [singleLift_principalRep]
 ```
-<sub>`frag:50c08529` · L509–516 · uses [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`Data.singleLift`](../../Norms/AdjointThetaLift.lean/10-Data.singleLift.md#frag-24e61d66), [`chosenGL`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`asAlgebraHom_eq_sum`](../../../../Lib/General/Groups/CharacterTheory.lean/19-IsClassFunction.commute-and-1-more.md#frag-498893a3), [`singleLift_principalRep`](../../Norms/AdjointThetaLift.lean/50-singleLift_principalRep.md#frag-1b25c1b6)</sub>
+<sub>`frag:50c08529` · L509–516 · uses [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Data.singleLift`](../../Norms/AdjointThetaLift.lean/10-Data.singleLift.md#frag-24e61d66), [`chosenGL`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`asAlgebraHom_eq_sum`](../../../../Lib/General/Groups/CharacterTheory.lean/19-IsClassFunction.commute-and-1-more.md#frag-498893a3), [`singleLift_principalRep`](../../Norms/AdjointThetaLift.lean/50-singleLift_principalRep.md#frag-1b25c1b6), [`groupAlgAction`](../../../OneLift/TestedForms.lean/17-groupAlgAction-and-4-more.md#frag-9ba2df26) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

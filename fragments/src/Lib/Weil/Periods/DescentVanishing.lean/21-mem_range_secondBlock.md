@@ -47,9 +47,9 @@ content_hash: 3dc5f385d842
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`U.sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-34418871) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`stdForm_sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/28-stdForm_sum.md#frag-a47511b4) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`G.toUnitary`](../../../Adelic/Unitary/Defs.lean/23-G.toUnitary.md#frag-121eb792) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U.exists_sum_eq_iff_toCols_eq`](../../../Adelic/Unitary/RationalPoints.lean/04-U.exists_sum_eq_iff_toCols_eq.md#frag-7ec2c97e) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`G.sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
-- [`G.toUnitary`](../../../Adelic/Unitary/Defs.lean/23-G.toUnitary.md#frag-121eb792) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.ext_adeleMatrix`](../../../Adelic/Unitary/WeakApproximation.lean/03-G.ext_adeleMatrix-and-1-more.md#frag-70066ef5) · `src/Lib/Adelic/Unitary/WeakApproximation.lean`
 - [`G.adeleMatrix_sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/26-G.adeleMatrix_sum.md#frag-e7af81d1) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 

@@ -62,7 +62,10 @@ content_hash: 690da1d7409e
 - [`IsParam.hasGap`](15-IsParam.hasGap.md#frag-600dc733)
 - [`IsSeparated.lowering_eq_rank_emod_two`](16-IsSeparated.lowering_eq_rank_emod_two.md#frag-64a2c082)
 - [`IsParam.exists_not_countsFor_iff_of_sign_ne`](14-IsParam.exists_not_countsFor_iff_of_sign_ne.md#frag-4f380ce8)
-- [`gridParam_add_lowering`](../Parameters.lean/34-gridParam_add_lowering.md#frag-75c286d6) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`gridParam_add_lowering`](../Parameters.lean/34-gridParam_add_lowering.md#frag-fe2fcd2b) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`gridParam_injective`](../Parameters.lean/37-gridParam_injective.md#frag-1eefeb24) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`two_mul_gap_le_abs_gridParam_sub`](../Parameters.lean/39-two_mul_gap_le_abs_gridParam_sub.md#frag-08fd38de) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`gridSigns_eq_mul_sign`](../Parameters.lean/41-gridSigns_eq_mul_sign.md#frag-a32baee0) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`sign_eq_ite_sign_insert`](07-sign_eq_ite_sign_insert.md#frag-d16d6642)
 - [`IsParam.isBlockRule_insert_of_down`](19-IsParam.isBlockRule_insert_of_down.md#frag-8134eeb5)
 - [`IsParam.isBlockRule_neg_insert_of_up`](20-IsParam.isBlockRule_neg_insert_of_up.md#frag-ec187cb5)
@@ -110,7 +113,7 @@ TODO(agent): one line saying what this block is.
 /-- The doubled entries of λ⁺_B: the stem and the blocks of the centres in B. -/
 def entries (B : Finset ι) : Finset ℤ := X.stem ∪ B.biUnion X.block
 ```
-<sub>`frag:4fdc01e9` · L64–65 · uses [`block`](#frag-cb428f69)</sub>
+<sub>`frag:4fdc01e9` · L64–65 · uses [`CentreSystem`](02-CentreSystem.md#frag-9f0f3b5f), [`block`](#frag-cb428f69)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -132,7 +135,7 @@ TODO(agent): one line saying what this block is.
 /-- The rank n_B: the length of the stem plus the lengths of the blocks in B. -/
 def rank (B : Finset ι) : ℕ := #X.stem + ∑ c ∈ B, X.length c
 ```
-<sub>`frag:f331cfa5` · L68–69</sub>
+<sub>`frag:f331cfa5` · L68–69 · uses [`CentreSystem`](02-CentreSystem.md#frag-9f0f3b5f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -155,7 +158,7 @@ TODO(agent): one line saying what this block is.
 0 otherwise. -/
 def lowering (B : Finset ι) : ℤ := if Odd #X.stem ∧ Odd #B then 1 else 0
 ```
-<sub>`frag:0661507e` · L72–74</sub>
+<sub>`frag:0661507e` · L72–74 · uses [`CentreSystem`](02-CentreSystem.md#frag-9f0f3b5f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -178,7 +181,7 @@ TODO(agent): one line saying what this block is.
 def CountsFor (c : ι) (y : ℤ) : Prop :=
   if X.isUp c then 2 * X.centre c < y else y < 2 * X.centre c
 ```
-<sub>`frag:a5ca7bcc` · L77–79</sub>
+<sub>`frag:a5ca7bcc` · L77–79 · uses [`CentreSystem`](02-CentreSystem.md#frag-9f0f3b5f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -201,7 +204,7 @@ instance (c : ι) (y : ℤ) : Decidable (X.CountsFor c y) := by
   unfold CountsFor
   infer_instance
 ```
-<sub>`frag:5355b9f1` · L82–84 · uses [`CountsFor`](#frag-a5ca7bcc)</sub>
+<sub>`frag:5355b9f1` · L82–84 · uses [`CountsFor`](#frag-a5ca7bcc), [`CentreSystem`](02-CentreSystem.md#frag-9f0f3b5f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -224,7 +227,7 @@ TODO(agent): one line saying what this block is.
 outside B count for y. -/
 def sign (B : Finset ι) (y : ℤ) : ℤˣ := (-1) ^ #{c ∈ X.centres \ B | X.CountsFor c y}
 ```
-<sub>`frag:fc7c0408` · L87–89 · uses [`CountsFor`](#frag-a5ca7bcc)</sub>
+<sub>`frag:fc7c0408` · L87–89 · uses [`CentreSystem`](02-CentreSystem.md#frag-9f0f3b5f), [`CountsFor`](#frag-a5ca7bcc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,9 @@ content_hash: 1a2db84a9abc
 
 **Depends on:**
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.BesselIndex`, `Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`flagSpan`](../../Unfolding/TermStructure.lean/33-flagSpan.md#frag-e41917e1) · `src/New/Spanning/Unfolding/TermStructure.lean`
@@ -79,7 +82,7 @@ lemma HasCellRank.exists_mem_commonIsotropic (hγ : S.HasCellRank j γ)
       (∀ a : Fin (𝔰.ϱ + 1), a ∉ subframeIndices j → t a = x a) ∧
       frameImage M *ᵥ t ∈ commonIsotropic γ := by
 ```
-<sub>`frag:bc7e2588` · L152–168 · uses [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`flagSpan`](../../Unfolding/TermStructure.lean/33-flagSpan.md#frag-e41917e1), [`commonIsotropic`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`isotropicSpan`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-ec4cff1e), [`subframeIndices`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-76a01a96), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d)</sub>
+<sub>`frag:bc7e2588` · L152–168 · uses [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`flagSpan`](../../Unfolding/TermStructure.lean/33-flagSpan.md#frag-e41917e1), [`commonIsotropic`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +114,7 @@ TODO(agent): one line saying what this block is.
     simp [h_above a h_le, h_ne]
   · rwa [mulVec_sub, ← h_split, add_sub_cancel_left]
 ```
-<sub>`frag:758c4fc4` · L170–181 · uses [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`flagSpan`](../../Unfolding/TermStructure.lean/33-flagSpan.md#frag-e41917e1), [`commonIsotropic`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`mem_isotropicSpan`](../../Unfolding/TermStructure.lean/35-mem_isotropicSpan.md#frag-3c779056), [`mem_flagSpan`](../../Unfolding/TermStructure.lean/34-mem_flagSpan.md#frag-8182ffb0)</sub>
+<sub>`frag:758c4fc4` · L170–181 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`flagSpan`](../../Unfolding/TermStructure.lean/33-flagSpan.md#frag-e41917e1), [`commonIsotropic`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

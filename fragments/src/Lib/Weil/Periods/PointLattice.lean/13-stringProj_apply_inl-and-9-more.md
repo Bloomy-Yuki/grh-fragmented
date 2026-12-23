@@ -59,6 +59,8 @@ content_hash: e900e0127c7f
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stringProj`, `latticeMinus`, `latticePlus`](12-gradeProj-and-7-more.md#frag-25531d22)
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43)
 
 **Used by:**
@@ -99,7 +101,7 @@ lemma stringProj_apply_inl (y : ι → 𝔸f E) (a : X) :
     Y.stringProj y (Y.indexEquiv (.inl a)) = 0 := by
   simp [stringProj, mulVec_diagonal]
 ```
-<sub>`frag:71efacec` · L257–261 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22)</sub>
+<sub>`frag:71efacec` · L257–261 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +124,7 @@ lemma stringProj_apply_inr (y : ι → 𝔸f E) (b : Fin s) :
     Y.stringProj y (Y.indexEquiv (.inr b)) = y (Y.indexEquiv (.inr b)) := by
   simp [stringProj, mulVec_diagonal]
 ```
-<sub>`frag:46f5dafc` · L264–266 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22)</sub>
+<sub>`frag:46f5dafc` · L264–266 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -146,7 +148,7 @@ lemma stringProj_eq_self_iff : Y.stringProj y = y ↔ ∀ a : X, y (Y.indexEquiv
   simp [funext_iff, Y.indexEquiv.forall_congr_right.symm, stringProj_apply_inl,
     stringProj_apply_inr, eq_comm]
 ```
-<sub>`frag:0e38f7e3` · L269–272 · uses [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22), [`stringProj_apply_inl`](#frag-71efacec), [`stringProj_apply_inr`](#frag-46f5dafc)</sub>
+<sub>`frag:0e38f7e3` · L269–272 · uses [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringProj_apply_inl`](#frag-71efacec), [`stringProj_apply_inr`](#frag-46f5dafc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -168,7 +170,7 @@ TODO(agent): one line saying what this block is.
 lemma stringProj_stringProj (y : ι → 𝔸f E) : Y.stringProj (Y.stringProj y) = Y.stringProj y :=
   stringProj_eq_self_iff.2 (stringProj_apply_inl y)
 ```
-<sub>`frag:f7ae79eb` · L275–276 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22), [`stringProj_eq_self_iff`](#frag-0e38f7e3), [`stringProj_apply_inl`](#frag-71efacec)</sub>
+<sub>`frag:f7ae79eb` · L275–276 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stringProj_eq_self_iff`](#frag-0e38f7e3), [`stringProj_apply_inl`](#frag-71efacec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -193,7 +195,7 @@ lemma mem_latticeMinus : y ∈ Y.latticeMinus x ↔ y ∈ V.lattice x ∧ Y.stri
   rintro ⟨z, rfl⟩
   exact stringProj_stringProj z
 ```
-<sub>`frag:acce06fa` · L279–283 · uses [`latticeMinus`](12-gradeProj-and-7-more.md#frag-99b3d72f), [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43), [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22), [`stringProj_stringProj`](#frag-f7ae79eb)</sub>
+<sub>`frag:acce06fa` · L279–283 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`latticeMinus`](12-gradeProj-and-7-more.md#frag-99b3d72f), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43), [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22), [`stringProj_stringProj`](#frag-f7ae79eb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -214,7 +216,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma mem_latticePlus : y ∈ Y.latticePlus x ↔ ∃ z ∈ V.lattice x, Y.stringProj z = y := Iff.rfl
 ```
-<sub>`frag:5a7aad3e` · L286–286 · uses [`latticePlus`](12-gradeProj-and-7-more.md#frag-2486e290), [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43), [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22)</sub>
+<sub>`frag:5a7aad3e` · L286–286 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`latticePlus`](12-gradeProj-and-7-more.md#frag-2486e290), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43), [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -237,7 +239,7 @@ lemma stringProj_eq_of_mem_latticePlus (hy : y ∈ Y.latticePlus x) : Y.stringPr
   obtain ⟨z, -, rfl⟩ := mem_latticePlus.1 hy
   exact stringProj_stringProj z
 ```
-<sub>`frag:312d5cb1` · L289–291 · uses [`latticePlus`](12-gradeProj-and-7-more.md#frag-2486e290), [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22), [`mem_latticePlus`](#frag-5a7aad3e), [`stringProj_stringProj`](#frag-f7ae79eb)</sub>
+<sub>`frag:312d5cb1` · L289–291 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`latticePlus`](12-gradeProj-and-7-more.md#frag-2486e290), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22), [`mem_latticePlus`](#frag-5a7aad3e), [`stringProj_stringProj`](#frag-f7ae79eb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -261,7 +263,7 @@ lemma stringProj_smul_of_mem_latticePlus (hy : y ∈ Y.latticePlus x) :
     Y.stringProj (c • y) = c • y := by
   rw [map_smul, stringProj_eq_of_mem_latticePlus hy]
 ```
-<sub>`frag:eb04ad28` · L294–297 · uses [`latticePlus`](12-gradeProj-and-7-more.md#frag-2486e290), [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22), [`stringProj_eq_of_mem_latticePlus`](#frag-312d5cb1)</sub>
+<sub>`frag:eb04ad28` · L294–297 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`latticePlus`](12-gradeProj-and-7-more.md#frag-2486e290), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22), [`stringProj_eq_of_mem_latticePlus`](#frag-312d5cb1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -282,7 +284,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma latticeMinus_le_lattice : Y.latticeMinus x ≤ V.lattice x := inf_le_left
 ```
-<sub>`frag:79b3be45` · L300–300 · uses [`latticeMinus`](12-gradeProj-and-7-more.md#frag-99b3d72f), [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43)</sub>
+<sub>`frag:79b3be45` · L300–300 · uses [`latticeMinus`](12-gradeProj-and-7-more.md#frag-99b3d72f), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`lattice`](04-lattice-and-1-more.md#frag-35cc3b43)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -304,7 +306,7 @@ TODO(agent): one line saying what this block is.
 lemma latticeMinus_le_latticePlus : Y.latticeMinus x ≤ Y.latticePlus x :=
   fun y hy ↦ mem_latticePlus.2 ⟨y, mem_latticeMinus.1 hy⟩
 ```
-<sub>`frag:39f0b458` · L303–304 · uses [`latticeMinus`](12-gradeProj-and-7-more.md#frag-99b3d72f), [`latticePlus`](12-gradeProj-and-7-more.md#frag-2486e290), [`mem_latticePlus`](#frag-5a7aad3e), [`mem_latticeMinus`](#frag-acce06fa)</sub>
+<sub>`frag:39f0b458` · L303–304 · uses [`latticeMinus`](12-gradeProj-and-7-more.md#frag-99b3d72f), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`latticePlus`](12-gradeProj-and-7-more.md#frag-2486e290), [`mem_latticePlus`](#frag-5a7aad3e), [`mem_latticeMinus`](#frag-acce06fa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

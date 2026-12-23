@@ -37,6 +37,8 @@ content_hash: 5ef0518335eb
 
 **Depends on:**
 - [`unipotentChar`](17-unipotentChar.md#frag-00c140cc)
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6) · `src/Lib/Weil/Periods/Grading.lean`
 - [`Space.isEmbedding_ratCoordMatrix`](../Grading.lean/14-Space.isEmbedding_ratCoordMatrix-and-2-more.md#frag-b9d1ca00) · `src/Lib/Weil/Periods/Grading.lean`
 - [`continuous_stdAddChar`](../../../Adelic/Adeles/StrongApproximation.lean/10-isOfFinOrder_-f-and-4-more.md#frag-df9d1b48) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
@@ -59,7 +61,7 @@ lemma continuous_unipotentChar : Continuous Y.unipotentChar := by
   have h_mat : Continuous V.ratCoordMatrix := V.isEmbedding_ratCoordMatrix.continuous
   exact continuous_subtype_val.comp (continuous_stdAddChar.comp (by fun_prop))
 ```
-<sub>`frag:2a31a91b` · L250–254 · uses [`unipotentChar`](17-unipotentChar.md#frag-00c140cc), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`Space.isEmbedding_ratCoordMatrix`](../Grading.lean/14-Space.isEmbedding_ratCoordMatrix-and-2-more.md#frag-b9d1ca00), [`continuous_stdAddChar`](../../../Adelic/Adeles/StrongApproximation.lean/10-isOfFinOrder_-f-and-4-more.md#frag-df9d1b48)</sub>
+<sub>`frag:2a31a91b` · L250–254 · uses [`unipotentChar`](17-unipotentChar.md#frag-00c140cc), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`Space.isEmbedding_ratCoordMatrix`](../Grading.lean/14-Space.isEmbedding_ratCoordMatrix-and-2-more.md#frag-b9d1ca00), [`continuous_stdAddChar`](../../../Adelic/Adeles/StrongApproximation.lean/10-isOfFinOrder_-f-and-4-more.md#frag-df9d1b48)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

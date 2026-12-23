@@ -37,6 +37,7 @@ content_hash: 6941e44e04bf
 
 **Depends on:**
 - [`ne_zero_of_tame_root`, `smul_root_eq_ratio_mul`](04-ne_zero_of_tame_root-and-1-more.md#frag-aede1045)
+- [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
 - [`exists_isTameUnit`](../../Local/ArtinMap.lean/38-exists_isTameUnit.md#frag-546a88f7) · `src/Lib/ClassField/Local/ArtinMap.lean`
@@ -66,7 +67,7 @@ lemma inertia_pow_smul_div [SMulCommClass Γ k Ω] (i : ℕ) : s ^ i • y / y =
 
 end Cohomology
 ```
-<sub>`frag:40cfdbff` · L109–119 · uses [`ne_zero_of_tame_root`](04-ne_zero_of_tame_root-and-1-more.md#frag-aede1045), [`smul_root_eq_ratio_mul`](04-ne_zero_of_tame_root-and-1-more.md#frag-c052eac3)</sub>
+<sub>`frag:40cfdbff` · L109–119 · uses [`ne_zero_of_tame_root`](04-ne_zero_of_tame_root-and-1-more.md#frag-aede1045), [`smul_root_eq_ratio_mul`](04-ne_zero_of_tame_root-and-1-more.md#frag-c052eac3), [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

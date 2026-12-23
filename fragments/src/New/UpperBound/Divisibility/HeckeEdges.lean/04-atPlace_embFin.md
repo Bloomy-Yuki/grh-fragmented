@@ -42,6 +42,8 @@ content_hash: 036417f3fc52
 - [`localGL`](02-valuationRingAt-and-1-more.md#frag-0a431e22)
 - [`evalAt`](../../../../Lib/Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`_root_.New.stdSpace_embFin`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/05-coe_embFin-and-1-more.md#frag-ae936056) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
+- [`embFin`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Gf.atPlace`](../../../../Lib/Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`exists_edgeStep_eq`](17-exists_edgeStep_eq.md#frag-c525aa1e)
@@ -65,7 +67,7 @@ lemma atPlace_embFin (v : FinPlace E) (γ : U (stdSpace E n).J) :
     ((stdSpace E n).embFin γ).atPlace v = localGL v γ :=
   congrArg (GeneralLinearGroup.map (evalAt v)) (stdSpace_embFin γ)
 ```
-<sub>`frag:87c3264c` · L83–87 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`localGL`](02-valuationRingAt-and-1-more.md#frag-0a431e22), [`evalAt`](../../../../Lib/Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`_root_.New.stdSpace_embFin`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/05-coe_embFin-and-1-more.md#frag-ae936056)</sub>
+<sub>`frag:87c3264c` · L83–87 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`localGL`](02-valuationRingAt-and-1-more.md#frag-0a431e22), [`evalAt`](../../../../Lib/Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`_root_.New.stdSpace_embFin`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/05-coe_embFin-and-1-more.md#frag-ae936056), [`embFin`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360), [`Gf.atPlace`](../../../../Lib/Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

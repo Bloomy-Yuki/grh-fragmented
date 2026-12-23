@@ -36,7 +36,8 @@ content_hash: f4bab8b7a13c
 **Source:** [`src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean` L518–540](../../../../../../src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean#L518-L540) · **File overview:** [IwahoriEigenforms.lean](README.md)
 
 **Depends on:**
-- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.below`, `FinPlace.comap`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -69,7 +70,7 @@ private lemma mem_range_locMap_of_locMap_eq_self
     (hτ : τ ≠ 1) (hs : u.comap τ = u) {x : LocField u} (hx : locMap (τ : E' →+* E') hs x = x) :
     x ∈ (locMap (algebraMap E E') rfl : LocField (u.below E) →+* LocField u).range := by
 ```
-<sub>`frag:9a3c583a` · L518–526 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`FinPlace.comap`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b)</sub>
+<sub>`frag:9a3c583a` · L518–526 · uses [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`FinPlace.comap`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +103,7 @@ TODO(agent): one line saying what this block is.
     mem_range_finAdeleIncl_of_adeleMap_eq hτ h_single
   exact ⟨y (u.below E), by simp_all [← adeleMap_apply]⟩
 ```
-<sub>`frag:56f1b569` · L528–540 · uses [`adeleMap`](../../../Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-9d3b8de9), [`singleAdele`](../../../Adelic/Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab), [`adeleMap_apply`](../../../Adelic/Adeles/Basic.lean/27-adeleMap_apply-and-2-more.md#frag-987c1407), [`FinPlace.comap`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4), [`below_comap`](../Defs.lean/12-below_comap.md#frag-dbfc5795), [`finAdeleIncl`](../../../Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-2fe2293e), [`mem_range_finAdeleIncl_of_adeleMap_eq`](../../../Adelic/Landherr.lean/16-mem_range_finAdeleIncl_of_adeleMap_eq.md#frag-8040ed86), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620)</sub>
+<sub>`frag:56f1b569` · L528–540 · uses [`adeleMap`](../../../Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-9d3b8de9), [`singleAdele`](../../../Adelic/Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`adeleMap_apply`](../../../Adelic/Adeles/Basic.lean/27-adeleMap_apply-and-2-more.md#frag-987c1407), [`FinPlace.comap`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4), [`below_comap`](../Defs.lean/12-below_comap.md#frag-dbfc5795), [`finAdeleIncl`](../../../Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-2fe2293e), [`mem_range_finAdeleIncl_of_adeleMap_eq`](../../../Adelic/Landherr.lean/16-mem_range_finAdeleIncl_of_adeleMap_eq.md#frag-8040ed86) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

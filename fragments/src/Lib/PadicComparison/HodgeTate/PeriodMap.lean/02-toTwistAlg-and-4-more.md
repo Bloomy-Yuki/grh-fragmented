@@ -42,9 +42,12 @@ content_hash: d96ea1a9fc1b
 **Depends on:**
 - [`algFunctor`, `twist`, `TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f2fa9ef6) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`restrictAlg`, `CommAlg.homOfRingHom`, `algPointsOf`, `moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`testPoints`](../../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-418e3198) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
-- [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`Gp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
+- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`testPoints`, `periodAlg`](../../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-418e3198) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`asModules`, `tensorWith`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 
 **Used by:**
 - [`map_J_tensorAction_eq_pull`](../../CrystallineFrobenius.lean/16-map_J_tensorAction_eq_pull.md#frag-d7f2a486) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
@@ -72,7 +75,7 @@ noncomputable def toTwistAlg (g : Γ) :
   app c := CommAlg.homOfRingHom (RingHom.id ((algFunctor ⋙ restrictAlg R OC).obj c)) fun z ↦
     congrArg c.structureMap (Subtype.ext (by simp [← he, hj]))
 ```
-<sub>`frag:7e2c60d3` · L75–82 · uses [`algFunctor`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f2fa9ef6), [`restrictAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc), [`twist`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-04e57725), [`CommAlg.homOfRingHom`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-28d0a24e)</sub>
+<sub>`frag:7e2c60d3` · L75–82 · uses [`algFunctor`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f2fa9ef6), [`restrictAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc), [`twist`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-04e57725), [`Gp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`CommAlg.homOfRingHom`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-28d0a24e), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +99,7 @@ noncomputable def toTwistPoints (g : Γ) (Y : Over (Spec R)) :
     testPoints.obj Y ⟶ PadicTest.twist (j g) ⋙ testPoints.obj Y :=
   whiskerRight (toTwistAlg he hj g) (algPointsOf R R Y)
 ```
-<sub>`frag:250f0eab` · L85–88 · uses [`testPoints`](../../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-418e3198), [`twist`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-04e57725), [`toTwistAlg`](#frag-7e2c60d3), [`algPointsOf`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-2661f6b5)</sub>
+<sub>`frag:250f0eab` · L85–88 · uses [`testPoints`](../../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-418e3198), [`twist`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-04e57725), [`Gp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`toTwistAlg`](#frag-7e2c60d3), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`algPointsOf`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-2661f6b5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -147,7 +150,7 @@ the test `c`. -/
 noncomputable abbrev periodTmul (c : PadicTest) (a : K) (w : WittVector p c.TiltRing) : Ψ.obj c :=
   θ.hom.app c (a ⊗ₜ AdicCompletion.of _ _ (1 ⊗ₜ w))
 ```
-<sub>`frag:525b014a` · L96–103 · uses [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36)</sub>
+<sub>`frag:525b014a` · L96–103 · uses [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`asModules`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da), [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f), [`periodAlg`](../../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-92b22a1b), [`tensorWith`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -174,7 +177,7 @@ def ActsAsOnFrobeniusFixed (g : Gp p) (β : PadicTest.twist g ⋙ moduleCoeff Ψ
   ∀ (c : PadicTest) (a : K) (w : WittVector p c.TiltRing), (∀ i : ℕ, w.coeff i ^ p = w.coeff i) →
     β.app c ⟨periodTmul θ ((PadicTest.twist g).obj c) a w⟩ = ⟨periodTmul θ c (σ a) w⟩
 ```
-<sub>`frag:588b577e` · L106–112 · uses [`Gp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`twist`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-04e57725), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`periodTmul`](#frag-525b014a)</sub>
+<sub>`frag:588b577e` · L106–112 · uses [`Gp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`twist`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-04e57725), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`periodTmul`](#frag-525b014a), [`asModules`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da), [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

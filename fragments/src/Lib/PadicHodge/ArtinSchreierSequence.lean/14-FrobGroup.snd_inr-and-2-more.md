@@ -100,7 +100,7 @@ TODO(agent): one line saying what this block is.
 lemma FrobGroup.commute_phi (n : FrobGroup Γ) : Commute φ n :=
   .prod (.all _ _) (.one_left _)
 ```
-<sub>`frag:911b3c47` · L350–351 · uses [`FrobGroup`](../Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3), [`FrobGroup.φ`](../Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc)</sub>
+<sub>`frag:911b3c47` · L350–351 · uses [`FrobGroup`](../Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3), [`GroupOverGp`](../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`FrobGroup.φ`](../Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

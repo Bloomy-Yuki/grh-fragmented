@@ -37,6 +37,7 @@ content_hash: 5da7e288648f
 
 **Depends on:**
 - [`IsParam`](05-IsParam.md#frag-cf21d840)
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsSeparated`](04-IsSeparated.md#frag-367a3af9)
 - [`HasGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`lowering`, `rank`, `CountsFor`](03-block-and-6-more.md#frag-0661507e)
@@ -69,7 +70,7 @@ coordinates of opposite signs are at least h apart. -/
 theorem IsParam.hasGap (hl : X.IsParam B σ l) (hX : X.IsSeparated h) (hB : B ⊆ X.centres) :
     l.HasGap h where
 ```
-<sub>`frag:a5f33c57` · L247–253 · uses [`IsParam`](05-IsParam.md#frag-cf21d840), [`IsSeparated`](04-IsSeparated.md#frag-367a3af9), [`HasGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7)</sub>
+<sub>`frag:a5f33c57` · L247–253 · uses [`IsParam`](05-IsParam.md#frag-cf21d840), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsSeparated`](04-IsSeparated.md#frag-367a3af9), [`HasGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +109,7 @@ TODO(agent): one line saying what this block is.
     -- The two entries lie on opposite sides of c, and both are far from it.
     grind [CountsFor, h_far x, h_far x']
 ```
-<sub>`frag:600dc733` · L255–273 · uses [`lowering`](03-block-and-6-more.md#frag-0661507e), [`IsSeparated.card_entries`](10-IsSeparated.card_entries.md#frag-b2dec08f), [`IsSeparated.odd_add_card_of_mem_entries`](11-IsSeparated.odd_add_card_of_mem_entries.md#frag-0abef1d2), [`IsParam.add_lowering_mem`](13-IsParam.add_lowering_mem-and-1-more.md#frag-a5be741b), [`rank`](03-block-and-6-more.md#frag-f331cfa5), [`IsSeparated.rank_mod_two`](12-IsSeparated.rank_mod_two.md#frag-405a1cf1), [`CountsFor`](03-block-and-6-more.md#frag-a5ca7bcc), [`IsParam.exists_not_countsFor_iff_of_sign_ne`](14-IsParam.exists_not_countsFor_iff_of_sign_ne.md#frag-4f380ce8) +1 more</sub>
+<sub>`frag:600dc733` · L255–273 · uses [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`lowering`](03-block-and-6-more.md#frag-0661507e), [`IsSeparated.card_entries`](10-IsSeparated.card_entries.md#frag-b2dec08f), [`IsSeparated.odd_add_card_of_mem_entries`](11-IsSeparated.odd_add_card_of_mem_entries.md#frag-0abef1d2), [`IsParam.add_lowering_mem`](13-IsParam.add_lowering_mem-and-1-more.md#frag-a5be741b), [`rank`](03-block-and-6-more.md#frag-f331cfa5), [`IsSeparated.rank_mod_two`](12-IsSeparated.rank_mod_two.md#frag-405a1cf1), [`CountsFor`](03-block-and-6-more.md#frag-a5ca7bcc) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

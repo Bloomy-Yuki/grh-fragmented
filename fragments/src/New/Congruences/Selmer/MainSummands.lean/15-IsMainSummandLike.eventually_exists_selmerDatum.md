@@ -38,8 +38,11 @@ content_hash: 3506abd15810
 
 **Depends on:**
 - [`IsMainSummandLike`](../../GaloisRepresentations/SelmerHypotheses.lean/26-IsMainSummandLike.md#frag-ee094026) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`E`, `f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`placesAboveM`, `badPlaces`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-e8697966) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
@@ -69,7 +72,8 @@ content_hash: 3506abd15810
 - [`coboundary_mem`](../../../../Lib/PadicHodge/BlochKato.lean/03-coboundary_mem.md#frag-65554889) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`IsMainSummandLike.sum_finrank_crysCocyclesAt_le`](08-IsMainSummandLike.sum_finrank_crysCocyclesAt_le.md#frag-dbf84184)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_selmerData_isTorsionLevel`](../TwistingTheorem.lean/11-exists_selmerData_isTorsionLevel.md#frag-fc3572e8) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-e26b9bf2"></a>
@@ -106,7 +110,7 @@ theorem IsMainSummandLike.eventually_exists_selmerDatum (hrow : IsMainSummandLik
         T.localRelations = crysRelations T.ρ ∧
         O.normLength T.β ≤ (4 * D.f + 3) * card n * padicValNat ℓ D.chosenGroupOrder := by
 ```
-<sub>`frag:e26b9bf2` · L302–325 · uses [`IsMainSummandLike`](../../GaloisRepresentations/SelmerHypotheses.lean/26-IsMainSummandLike.md#frag-ee094026), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`placesAboveM`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-e8697966), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c) +9 more</sub>
+<sub>`frag:e26b9bf2` · L302–325 · uses [`IsMainSummandLike`](../../GaloisRepresentations/SelmerHypotheses.lean/26-IsMainSummandLike.md#frag-ee094026), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`placesAboveM`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-e8697966) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -179,7 +183,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Selmer
 ```
-<sub>`frag:c81b418e` · L327–379 · uses [`IsMainSummandLike.eventually_span_eq_top_and_exists_eq_smul_one`](../../GaloisRepresentations/SelmerHypotheses.lean/27-IsMainSummandLike.eventually_span_eq_top_and_exists_eq_smul_.md#frag-d6be91d2), [`eventually_exists_isLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/25-eventually_exists_isLatticeIn.md#frag-128f8e70), [`IsMainSummandLike.exists_mem_inertiaAbove_eq_smul_one_isUnit`](14-IsMainSummandLike.exists_mem_inertiaAbove_eq_smul_one_isUnit.md#frag-c8d035ce), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`placesAboveM`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-e8697966), [`badPlaces`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-1ec77384), [`placesDividing_union_subset_badPlaces`](../../GaloisRepresentations/SelmerHypotheses.lean/05-placesDividing_union_subset_badPlaces.md#frag-daa93b18) +25 more</sub>
+<sub>`frag:c81b418e` · L327–379 · uses [`IsMainSummandLike.eventually_span_eq_top_and_exists_eq_smul_one`](../../GaloisRepresentations/SelmerHypotheses.lean/27-IsMainSummandLike.eventually_span_eq_top_and_exists_eq_smul_.md#frag-d6be91d2), [`eventually_exists_isLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/25-eventually_exists_isLatticeIn.md#frag-128f8e70), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsMainSummandLike.exists_mem_inertiaAbove_eq_smul_one_isUnit`](14-IsMainSummandLike.exists_mem_inertiaAbove_eq_smul_one_isUnit.md#frag-c8d035ce), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`placesAboveM`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-e8697966) +27 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

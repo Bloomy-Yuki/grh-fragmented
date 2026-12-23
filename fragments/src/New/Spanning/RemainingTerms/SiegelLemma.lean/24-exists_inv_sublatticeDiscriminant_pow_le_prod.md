@@ -41,6 +41,9 @@ content_hash: 98cf73336edd
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`sublatticeDiscriminant`](09-sublatticeDiscriminant-and-1-more.md#frag-49316d17)
 - [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
+- [`move`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`baseLattice`](../../../../Lib/Adelic/Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`archCoords`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-7ff2699d) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`siegel_lemma`](23-siegel_lemma.md#frag-aad125e5)
 - [`one_le_norm_archCoords`](21-one_le_norm_archCoords.md#frag-f13ee655)
 
@@ -95,7 +98,7 @@ lemma exists_inv_sublatticeDiscriminant_pow_le_prod (u : Gf E κ) {T : Submodule
           (8 * (numInfPlaces E * Fintype.card κ) * rootDiscr E) ^
             (numInfPlaces E * (Fintype.card κ + 1)) := by
 ```
-<sub>`frag:9c3cf568` · L627–641 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`sublatticeDiscriminant`](09-sublatticeDiscriminant-and-1-more.md#frag-49316d17), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d)</sub>
+<sub>`frag:9c3cf568` · L627–641 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`sublatticeDiscriminant`](09-sublatticeDiscriminant-and-1-more.md#frag-49316d17), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`move`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`baseLattice`](../../../../Lib/Adelic/Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282), [`archCoords`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-7ff2699d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -140,7 +143,7 @@ TODO(agent): one line saying what this block is.
         (by rwa [div_mul_eq_mul_div, one_le_div (by positivity)])
     _ = _ := by simp [P, field, prod_pow, prod_mul_distrib]
 ```
-<sub>`frag:3ba479ae` · L643–667 · uses [`siegel_lemma`](23-siegel_lemma.md#frag-aad125e5), [`sublatticeDiscriminant`](09-sublatticeDiscriminant-and-1-more.md#frag-49316d17), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`one_le_norm_archCoords`](21-one_le_norm_archCoords.md#frag-f13ee655)</sub>
+<sub>`frag:3ba479ae` · L643–667 · uses [`siegel_lemma`](23-siegel_lemma.md#frag-aad125e5), [`sublatticeDiscriminant`](09-sublatticeDiscriminant-and-1-more.md#frag-49316d17), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`one_le_norm_archCoords`](21-one_le_norm_archCoords.md#frag-f13ee655), [`move`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`archCoords`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-7ff2699d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

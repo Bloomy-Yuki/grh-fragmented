@@ -38,6 +38,7 @@ content_hash: cb45157c171c
 
 **Depends on:**
 - [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`paddedLeading`](../../RemainingTerms/BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`det_paddedLeading`](../../RemainingTerms/BorderedDeterminant.lean/20-det_paddedLeading.md#frag-2beb7c5c) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
@@ -69,7 +70,7 @@ lemma leadingMinor_eq_zero_of_mulVec_eq_zero {j : Fin (𝔰.ϱ + 2)}
   rw [← det_paddedLeading]
   exact exists_mulVec_eq_zero_iff.1 ⟨x, hx_ne, h_padded⟩
 ```
-<sub>`frag:e4c255c9` · L665–677 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`paddedLeading`](../../RemainingTerms/BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c), [`det_paddedLeading`](../../RemainingTerms/BorderedDeterminant.lean/20-det_paddedLeading.md#frag-2beb7c5c)</sub>
+<sub>`frag:e4c255c9` · L665–677 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`paddedLeading`](../../RemainingTerms/BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c), [`det_paddedLeading`](../../RemainingTerms/BorderedDeterminant.lean/20-det_paddedLeading.md#frag-2beb7c5c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -68,6 +68,7 @@ content_hash: d6dd0019d9e0
 - [`isFiniteTypeAt_and_hasJumpsAt_of_conjPlace`](17-isFiniteTypeAt_and_hasJumpsAt_of_conjPlace.md#frag-07952081)
 - [`New.GaloisRep.sphericalCompat_std`](../../../../Lib/GaloisRep/Main/AllRanks.lean/12-New.GaloisRep.sphericalCompat_std.md#frag-f5c011d5) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`isGoodAt_iff`](../../../../Lib/PadicHodge/Characters.lean/09-isGoodAt_iff.md#frag-a03f0fd4) · `src/Lib/PadicHodge/Characters.lean`
+- [`_root_.New.Data.IsChosen.mem_placesAboveM`](../SelmerHypotheses.lean/06-_root_.New.Data.IsChosen.mem_placesAboveM-and-1-more.md#frag-7c625dd4) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 
 **Used by:**
 - [`isRepOfType_normalisedRep`](../BaseLevelOfLabel.lean/10-isRepOfType_normalisedRep.md#frag-d204b6d7) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
@@ -177,7 +178,7 @@ end New.Selmer
 
 end
 ```
-<sub>`frag:4db5655f` · L695–742 · uses [`ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`IsFiniteTypeAt`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-0467cd5e), [`HasJumpsAt`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/04-HasJumpsAt-and-1-more.md#frag-b7aa44d1), [`jumps`](../../../../Lib/GaloisRep/Main/Defs.lean/03-jumps.md#frag-8d232b8e), [`IsLabelledAt`](../../../../Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean/04-IsLabelledAt.md#frag-6040c6c4), [`faithfulChar`](../../../../Lib/LocalGL/Green/TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-25054dd5), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) +10 more</sub>
+<sub>`frag:4db5655f` · L695–742 · uses [`ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`IsFiniteTypeAt`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-0467cd5e), [`HasJumpsAt`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/04-HasJumpsAt-and-1-more.md#frag-b7aa44d1), [`jumps`](../../../../Lib/GaloisRep/Main/Defs.lean/03-jumps.md#frag-8d232b8e), [`IsLabelledAt`](../../../../Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean/04-IsLabelledAt.md#frag-6040c6c4), [`faithfulChar`](../../../../Lib/LocalGL/Green/TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-25054dd5), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

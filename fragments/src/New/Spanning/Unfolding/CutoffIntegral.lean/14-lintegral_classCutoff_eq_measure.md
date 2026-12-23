@@ -39,12 +39,15 @@ content_hash: 24b4536692f1
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`classUnipotentToInf`](10-classUnipotentToInf.md#frag-98a3279b)
 - [`classCutoff`](../Setup.lean/26-classCutoff.md#frag-ba711383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`_root_.New.Shape.besselHaar`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`classUnipotentToInf_injective`](11-coe_classUnipotentToInf_apply-and-1-more.md#frag-73da6b24)
 - [`tsum_classCutoff_eq_one`](../Packing.lean/08-tsum_classCutoff_eq_one.md#frag-2715efd1) · `src/New/Spanning/Unfolding/Packing.lean`
 
@@ -78,7 +81,7 @@ lemma lintegral_classCutoff_eq_measure [HasPrimitiveRoot5040 E] [S.IsAdmissible]
         S.classCutoff c (fun v : InfinitePlace E ↦ u v * y v) ∂(.pi fun _ ↦ 𝔰.besselHaar) =
       Measure.pi (fun _ ↦ 𝔰.besselHaar) B := by
 ```
-<sub>`frag:19d8bf98` · L342–357 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`classUnipotentToInf`](10-classUnipotentToInf.md#frag-98a3279b), [`classCutoff`](../Setup.lean/26-classCutoff.md#frag-ba711383), [`_root_.New.Shape.besselHaar`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768)</sub>
+<sub>`frag:19d8bf98` · L342–357 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`classUnipotentToInf`](10-classUnipotentToInf.md#frag-98a3279b) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +121,7 @@ TODO(agent): one line saying what this block is.
   rw [h_fund.lintegral_eq_tsum'', ← lintegral_tsum (by fun_prop), lintegral_congr h_sum]
   simp
 ```
-<sub>`frag:fff9d8f2` · L359–378 · uses [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`classUnipotentToInf`](10-classUnipotentToInf.md#frag-98a3279b), [`_root_.New.Shape.besselHaar`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768), [`classCutoff`](../Setup.lean/26-classCutoff.md#frag-ba711383), [`classUnipotentToInf_injective`](11-coe_classUnipotentToInf_apply-and-1-more.md#frag-73da6b24), [`tsum_classCutoff_eq_one`](../Packing.lean/08-tsum_classCutoff_eq_one.md#frag-2715efd1)</sub>
+<sub>`frag:fff9d8f2` · L359–378 · uses [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`classUnipotentToInf`](10-classUnipotentToInf.md#frag-98a3279b), [`_root_.New.Shape.besselHaar`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768), [`classCutoff`](../Setup.lean/26-classCutoff.md#frag-ba711383), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`classUnipotentToInf_injective`](11-coe_classUnipotentToInf_apply-and-1-more.md#frag-73da6b24), [`tsum_classCutoff_eq_one`](../Packing.lean/08-tsum_classCutoff_eq_one.md#frag-2715efd1) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

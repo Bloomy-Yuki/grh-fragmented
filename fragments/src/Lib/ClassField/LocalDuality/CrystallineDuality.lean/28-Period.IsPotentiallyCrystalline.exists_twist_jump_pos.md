@@ -38,6 +38,7 @@ content_hash: 492eb1adefb9
 
 **Depends on:**
 - [`IsPotentiallyCrystalline`](../../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`GalLattice`](02-GalLattice.md#frag-383770f6)
 - [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`OverGp`](../../../PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
@@ -80,7 +81,7 @@ lemma Period.IsPotentiallyCrystalline.exists_twist_jump_pos (hL : IsPotentiallyC
       (∀ (g : Γ) (x : L), q (σ g x) = V.ρ g (q x)) ∧
       ∀ k : ℤ, jump (overZp (σ'.comp U.subtype)) (ofId ℤ_[ℓ] ℂ_[ℓ]) k ≠ 0 → 0 < k := by
 ```
-<sub>`frag:51c96f4c` · L613–631 · uses [`IsPotentiallyCrystalline`](../../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`OverGp`](../../../PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`jump`](../../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`overZp`](../../../PadicHodge/Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500)</sub>
+<sub>`frag:51c96f4c` · L613–631 · uses [`IsPotentiallyCrystalline`](../../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`GalLattice`](02-GalLattice.md#frag-383770f6), [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`OverGp`](../../../PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`jump`](../../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`overZp`](../../../PadicHodge/Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +122,7 @@ TODO(agent): one line saying what this block is.
     obtain ⟨h_bound, -⟩ : -(a : ℤ) ≤ k - N ∧ k - N ≤ a := ha (k - N) (h_shift.trans_ne hk)
     nlinarith [Nat.card_pos (α := Perm V)]
 ```
-<sub>`frag:edc0b860` · L633–653 · uses [`jump`](../../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`overZp`](../../../PadicHodge/Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`exists_jump_bound`](../../../PadicHodge/Crystalline/HodgeTateJumps.lean/19-exists_jump_bound.md#frag-17886f1f), [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`IsAdmissible.tate_twist`](../../../PadicHodge/Crystalline/Basic.lean/36-IsAdmissible.tate_twist.md#frag-e065f9a7), [`jump_twist_cyclotomicGp`](../../../PadicHodge/Crystalline/HodgeTateJumps.lean/22-jump_twist_cyclotomicGp.md#frag-06dbef43)</sub>
+<sub>`frag:edc0b860` · L633–653 · uses [`jump`](../../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`overZp`](../../../PadicHodge/Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`GalLattice`](02-GalLattice.md#frag-383770f6), [`exists_jump_bound`](../../../PadicHodge/Crystalline/HodgeTateJumps.lean/19-exists_jump_bound.md#frag-17886f1f), [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`IsAdmissible.tate_twist`](../../../PadicHodge/Crystalline/Basic.lean/36-IsAdmissible.tate_twist.md#frag-e065f9a7), [`jump_twist_cyclotomicGp`](../../../PadicHodge/Crystalline/HodgeTateJumps.lean/22-jump_twist_cyclotomicGp.md#frag-06dbef43)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

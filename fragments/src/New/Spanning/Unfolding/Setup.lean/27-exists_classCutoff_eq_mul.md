@@ -37,6 +37,8 @@ content_hash: ac3031fb1667
 
 **Depends on:**
 - [`Classes`](03-M-and-9-more.md#frag-3f23a102)
+- [`Filling`](02-Filling.md#frag-3ff070d0)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`classCutoff`](26-classCutoff.md#frag-ba711383)
 - [`reducedIndicator`](15-ratTriangle-and-2-more.md#frag-0c8326b5)
@@ -74,7 +76,7 @@ lemma exists_classCutoff_eq_mul (c : S.Classes) :
     ((S.classUnipotent₀ c).subgroupOf (S.classUnipotent c))).choose_spec
   exact ⟨_, by rw [classCutoff], hβ_meas, hβ_sum⟩
 ```
-<sub>`frag:98887ba4` · L732–745 · uses [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`classCutoff`](26-classCutoff.md#frag-ba711383), [`reducedIndicator`](15-ratTriangle-and-2-more.md#frag-0c8326b5), [`classUnipotent₀`](13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`classUnipotent`](13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`ratToInf`](12-latticeBasis-and-9-more.md#frag-eca86254), [`exists_cutoff_classUnipotent`](25-exists_cutoff_classUnipotent.md#frag-68226984)</sub>
+<sub>`frag:98887ba4` · L732–745 · uses [`Classes`](03-M-and-9-more.md#frag-3f23a102), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`classCutoff`](26-classCutoff.md#frag-ba711383), [`reducedIndicator`](15-ratTriangle-and-2-more.md#frag-0c8326b5), [`classUnipotent₀`](13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`classUnipotent`](13-translateByClassReps-and-5-more.md#frag-ff2f6d89) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -42,7 +42,14 @@ content_hash: c919a4599ce5
 - [`integralEnd`](../../../../Lib/GaloisRep/TaylorWiles.lean/10-FormEnd-and-1-more.md#frag-88d23ded) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`IsOffLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/08-IsOffLevel.md#frag-5302fd23) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`BaseLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/04-BaseLevel.md#frag-3be4c7ca) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
+- [`TaylorWilesPlaces`](../../../../Lib/GaloisRep/TaylorWiles.lean/02-TaylorWilesPlaces.md#frag-89eab70b) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`IsGalRepTwist`](14-IsGalRepTwist.md#frag-6f73d247)
+- [`Isotypic`](../../../../Lib/GaloisRep/Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`formsOfLevel`, `Eigensystem`](../../../../Lib/GaloisRep/TaylorWiles.lean/07-repOff-and-2-more.md#frag-a63a3713) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`Space.forms`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`aevalHecke`](25-aevalHecke.md#frag-3e91b7d2)
@@ -50,7 +57,6 @@ content_hash: c919a4599ce5
 - [`lineRep`](07-placeRep-and-1-more.md#frag-c221e429)
 - [`indLine`](04-indLine-and-2-more.md#frag-716cb5a7)
 - [`IsReductionMod`](../OnePrime.lean/02-IsReductionMod.md#frag-9eb1cf3b) · `src/New/Congruences/FirstOrder/OnePrime.lean`
-- [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`heckeAction`](../../../../Lib/GaloisRep/TaylorWiles.lean/22-heckeAlgebra-and-1-more.md#frag-ee7dcf0c) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`tameTrace`](20-tameTrace.md#frag-3a3bfb24)
 - [`map_valMinAbs_eq_zero_of_shift`](../OnePrime.lean/45-map_valMinAbs_eq_zero_of_shift.md#frag-4b497eaf) · `src/New/Congruences/FirstOrder/OnePrime.lean`
@@ -58,7 +64,6 @@ content_hash: c919a4599ce5
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localOperators`](../../../../Lib/GaloisRep/TaylorWiles.lean/25-localOperators.md#frag-d128e847) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`residueRep_mem_localOperators`](../../../../Lib/GaloisRep/TaylorWiles.lean/31-residueRep_mem_localOperators.md#frag-657dd073) · `src/Lib/GaloisRep/TaylorWiles.lean`
-- [`Isotypic`](../../../../Lib/GaloisRep/Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`tameTrace_smul_eq_aevalHecke`](26-tameTrace_smul_eq_aevalHecke.md#frag-5a139a95)
 - [`weightedSum_mul_heckeAction_eq_of_eigen`](23-weightedSum_mul_heckeAction_eq_of_eigen.md#frag-8dff2394)
 
@@ -97,7 +102,7 @@ lemma map_aevalHecke_valMinAbs_mul_tameTrace (hQ : ∀ j : J, D.IsOffLevel ![] (
       σ (weightedSum (D.lineRep Q j) P.indLine ZMod.valMinAbs *
         heckeAction (tameTrace Q hN j p g)) := by
 ```
-<sub>`frag:ff81e6af` · L719–739 · uses [`LocalChoice`](02-LocalChoice.md#frag-67c88107), [`EllAdicIntegers`](../../../../Lib/GaloisRep/Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af), [`integralEnd`](../../../../Lib/GaloisRep/TaylorWiles.lean/10-FormEnd-and-1-more.md#frag-88d23ded), [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`IsOffLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/08-IsOffLevel.md#frag-5302fd23), [`IsGalRepTwist`](14-IsGalRepTwist.md#frag-6f73d247), [`formsOfLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/07-repOff-and-2-more.md#frag-a63a3713), [`Space.forms`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42) +8 more</sub>
+<sub>`frag:ff81e6af` · L719–739 · uses [`LocalChoice`](02-LocalChoice.md#frag-67c88107), [`EllAdicIntegers`](../../../../Lib/GaloisRep/Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af), [`integralEnd`](../../../../Lib/GaloisRep/TaylorWiles.lean/10-FormEnd-and-1-more.md#frag-88d23ded), [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`IsOffLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/08-IsOffLevel.md#frag-5302fd23), [`BaseLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -143,7 +148,7 @@ TODO(agent): one line saying what this block is.
   exact weightedSum_mul_heckeAction_eq_of_eigen Q (shift := ((card n)! : ZMod (ℓ ^ ν))) (root := 1)
     (B := U) lineRep_mem (hB _) (f := fun s ↦ (f s : ℂ)) dict (by simp)
 ```
-<sub>`frag:eeefef14` · L741–766 · uses [`integralEnd`](../../../../Lib/GaloisRep/TaylorWiles.lean/10-FormEnd-and-1-more.md#frag-88d23ded), [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`heckeAction`](../../../../Lib/GaloisRep/TaylorWiles.lean/22-heckeAlgebra-and-1-more.md#frag-ee7dcf0c), [`tameTrace`](20-tameTrace.md#frag-3a3bfb24), [`weightedSum`](../OnePrime.lean/34-weightedSum.md#frag-e5f94764), [`lineRep`](07-placeRep-and-1-more.md#frag-c221e429), [`indLine`](04-indLine-and-2-more.md#frag-716cb5a7), [`map_valMinAbs_eq_zero_of_shift`](../OnePrime.lean/45-map_valMinAbs_eq_zero_of_shift.md#frag-4b497eaf) +11 more</sub>
+<sub>`frag:eeefef14` · L741–766 · uses [`integralEnd`](../../../../Lib/GaloisRep/TaylorWiles.lean/10-FormEnd-and-1-more.md#frag-88d23ded), [`BaseLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`TaylorWilesPlaces.place`](../../../../Lib/GaloisRep/TaylorWiles.lean/03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`TaylorWilesPlaces`](../../../../Lib/GaloisRep/TaylorWiles.lean/02-TaylorWilesPlaces.md#frag-89eab70b), [`heckeAction`](../../../../Lib/GaloisRep/TaylorWiles.lean/22-heckeAlgebra-and-1-more.md#frag-ee7dcf0c), [`tameTrace`](20-tameTrace.md#frag-3a3bfb24) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

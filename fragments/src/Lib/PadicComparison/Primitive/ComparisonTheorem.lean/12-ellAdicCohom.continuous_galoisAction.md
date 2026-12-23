@@ -51,6 +51,8 @@ content_hash: 6358d2ece3e3
 - [`pointsToBase`](../../../Cohomology/Etale/Basic.lean/15-pointsToBase.md#frag-ca81f928) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`map_push`](../../../Cohomology/Etale/Basic.lean/35-map_push.md#frag-d89afde6) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`TestCohomology.map_comp`](../../../Cohomology/Etale/FilteredLimits.lean/22-isRelAffine_zeroPoints-and-2-more.md#frag-f9d61cec) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`ModShortExact.exists_smul_eq_of_push_eq_zero`](../../Completion.lean/11-modShortExact_of_isReductionMod-and-1-more.md#frag-93a7ba54) · `src/Lib/PadicComparison/Completion.lean`
+- [`isCohomContinuous`](../../../Cohomology/Etale/ProperFunctors.lean/26-isCohomContinuous.md#frag-ece3a949) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 
 **Used by:**
 - [`New.Variety.Model.exists_galois_rep`](../../../Shimura/Eigenspace.lean/12-New.Variety.Model.exists_galois_rep.md#frag-e984c15f) · `src/Lib/Shimura/Eigenspace.lean`
@@ -144,7 +146,7 @@ end New.Variety
 
 end FiniteCohomology
 ```
-<sub>`frag:dda74c4c` · L400–449 · uses [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`testIncl`](../../../Cohomology/Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`geomPoints`](../../../Cohomology/Etale/EllAdicCohomology.lean/04-geomPoints.md#frag-40e2ced2), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ellAdicCoeff`](../../../Cohomology/Etale/EllAdicCohomology.lean/02-ellAdicCoeff-and-1-more.md#frag-3b92a486), [`ellAdicCohom.galoisAction`](../../../Cohomology/Etale/EllAdicCohomology.lean/06-ellAdicCohom.galoisAction.md#frag-af582656), [`finite_padic_cohomology`](10-finite_padic_cohomology.md#frag-a87a7461) +9 more</sub>
+<sub>`frag:dda74c4c` · L400–449 · uses [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`testIncl`](../../../Cohomology/Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`geomPoints`](../../../Cohomology/Etale/EllAdicCohomology.lean/04-geomPoints.md#frag-40e2ced2), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ellAdicCoeff`](../../../Cohomology/Etale/EllAdicCohomology.lean/02-ellAdicCoeff-and-1-more.md#frag-3b92a486), [`ellAdicCohom.galoisAction`](../../../Cohomology/Etale/EllAdicCohomology.lean/06-ellAdicCohom.galoisAction.md#frag-af582656), [`finite_padic_cohomology`](10-finite_padic_cohomology.md#frag-a87a7461) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

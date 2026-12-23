@@ -36,6 +36,7 @@ content_hash: 7e95e106f14f
 **Source:** [`src/Lib/Cohomology/Etale/RelativeChains.lean` L234–240](../../../../../../src/Lib/Cohomology/Etale/RelativeChains.lean#L234-L240) · **File overview:** [RelativeChains.lean](README.md)
 
 **Depends on:**
+- [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`locallyZero`](09-zeroSection-and-1-more.md#frag-f09e9e41)
 - [`abCoker.π`, `abCoker`](../Basic.lean/57-abCoker-and-5-more.md#frag-6fc9bfaa) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -65,7 +66,7 @@ lemma LocalIso.isCohomEquiv
     IsCohomEquiv F α :=
   isCohomEquiv_of_locallyZero h.1 h.2
 ```
-<sub>`frag:6878cb30` · L234–240 · uses [`locallyZero`](09-zeroSection-and-1-more.md#frag-f09e9e41), [`abCoker.π`](../Basic.lean/57-abCoker-and-5-more.md#frag-6fc9bfaa), [`abCoker`](../Basic.lean/57-abCoker-and-5-more.md#frag-4927a93c), [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`isCohomEquiv_of_locallyZero`](11-isCohomEquiv_of_locallyZero.md#frag-6fc7abd8)</sub>
+<sub>`frag:6878cb30` · L234–240 · uses [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`locallyZero`](09-zeroSection-and-1-more.md#frag-f09e9e41), [`abCoker.π`](../Basic.lean/57-abCoker-and-5-more.md#frag-6fc9bfaa), [`abCoker`](../Basic.lean/57-abCoker-and-5-more.md#frag-4927a93c), [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`isCohomEquiv_of_locallyZero`](11-isCohomEquiv_of_locallyZero.md#frag-6fc7abd8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

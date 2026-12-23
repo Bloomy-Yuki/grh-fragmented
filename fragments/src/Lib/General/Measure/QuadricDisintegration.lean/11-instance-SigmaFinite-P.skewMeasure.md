@@ -35,7 +35,8 @@ content_hash: d8273a4f516c
 <!-- frag:links -->
 **Source:** [`src/Lib/General/Measure/QuadricDisintegration.lean` L248–253](../../../../../../src/Lib/General/Measure/QuadricDisintegration.lean#L248-L253) · **File overview:** [QuadricDisintegration.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`Place`](03-Place.md#frag-afd32028)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -74,7 +75,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 instance : SigmaFinite P.skewMeasure := inferInstance
 ```
-<sub>`frag:2da40ce2` · L253–253</sub>
+<sub>`frag:2da40ce2` · L253–253 · uses [`Place`](03-Place.md#frag-afd32028)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

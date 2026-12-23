@@ -39,6 +39,7 @@ content_hash: 813a9985f543
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`adeleExtension`](../../../ClassField/Places/ValuationSubrings.lean/32-adeleExtension.md#frag-f7d76440) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`weightEmbedding`](../../../ClassField/Places/ValuationSubrings.lean/36-weightEmbedding.md#frag-477d6024) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
+- [`PadicPlace`](../../../General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`inv_val_eq_conjTranspose`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-86297c24) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`adeleExtension_star`](../../../ClassField/Places/ValuationSubrings.lean/35-adeleExtension_star.md#frag-5d39aa25) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
@@ -69,7 +70,7 @@ lemma _root_.New.map_inv_weightEmbedding_comp_conj (g : Gf E n) (τ : InfinitePl
   change adeleExtension _ (g⁻¹.val.val i k) = adeleExtension _ (g.val.val k i)
   rw [U.inv_val_eq_conjTranspose, conjTranspose_apply, adeleExtension_star, h_conj]
 ```
-<sub>`frag:b91a509c` · L753–764 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`adeleExtension`](../../../ClassField/Places/ValuationSubrings.lean/32-adeleExtension.md#frag-f7d76440), [`weightEmbedding`](../../../ClassField/Places/ValuationSubrings.lean/36-weightEmbedding.md#frag-477d6024), [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`inv_val_eq_conjTranspose`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-86297c24), [`adeleExtension_star`](../../../ClassField/Places/ValuationSubrings.lean/35-adeleExtension_star.md#frag-5d39aa25)</sub>
+<sub>`frag:b91a509c` · L753–764 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`adeleExtension`](../../../ClassField/Places/ValuationSubrings.lean/32-adeleExtension.md#frag-f7d76440), [`weightEmbedding`](../../../ClassField/Places/ValuationSubrings.lean/36-weightEmbedding.md#frag-477d6024), [`PadicPlace`](../../../General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`inv_val_eq_conjTranspose`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-86297c24), [`adeleExtension_star`](../../../ClassField/Places/ValuationSubrings.lean/35-adeleExtension_star.md#frag-5d39aa25)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

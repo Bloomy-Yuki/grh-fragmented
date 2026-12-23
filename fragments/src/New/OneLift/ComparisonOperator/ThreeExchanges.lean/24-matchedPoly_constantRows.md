@@ -37,8 +37,11 @@ content_hash: 3cfdc162f770
 
 **Depends on:**
 - [`RowChoice`, `shortRows`, `FlatIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-1a88803d) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`matchedPoly`](../../../Determinant/Exchange/ExplicitMatching.lean/06-matchedPoly.md#frag-9ade5a38) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
 - [`signOrder`](15-signOrder.md#frag-ffc3bab6)
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`constantRows`](../LineCoordinates.lean/14-constantRows.md#frag-12b882cb) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 - [`renameRowsCols`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-8564cd82) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`paddedMinorProd`, `negIndex`, `posRowIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-ad44bb76) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
@@ -83,7 +86,7 @@ lemma matchedPoly_constantRows (i : D.RowChoice) :
           fun (τ : InfinitePlace D.E) (k : Fin D.reducedHalfGap) ↦
             ((D.shortRows i).map (Φ τ)).submatrix (i.rows τ k) id)) := by
 ```
-<sub>`frag:55827ce2` · L716–735 · uses [`RowChoice`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-1a88803d), [`matchedPoly`](../../../Determinant/Exchange/ExplicitMatching.lean/06-matchedPoly.md#frag-9ade5a38), [`signOrder`](15-signOrder.md#frag-ffc3bab6), [`constantRows`](../LineCoordinates.lean/14-constantRows.md#frag-12b882cb), [`shortRows`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-f05cf9f1), [`renameRowsCols`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-8564cd82), [`paddedMinorProd`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-ad44bb76), [`pairedDetProd`](../../../../Lib/GLn/SchurModule/GramMatrix.lean/31-pairedDetProd.md#frag-01b66073) +5 more</sub>
+<sub>`frag:55827ce2` · L716–735 · uses [`RowChoice`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-1a88803d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`matchedPoly`](../../../Determinant/Exchange/ExplicitMatching.lean/06-matchedPoly.md#frag-9ade5a38), [`signOrder`](15-signOrder.md#frag-ffc3bab6), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`constantRows`](../LineCoordinates.lean/14-constantRows.md#frag-12b882cb), [`shortRows`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-f05cf9f1) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

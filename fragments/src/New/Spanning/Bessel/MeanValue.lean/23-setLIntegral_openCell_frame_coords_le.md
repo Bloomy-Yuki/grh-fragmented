@@ -38,6 +38,7 @@ content_hash: a70ce250a045
 
 **Depends on:**
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FrameMatrix`, `J₁`, `frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`_root_.New.Shape.openCell`](../GramSection.lean/02-invCorner-and-2-more.md#frag-17050a39) · `src/New/Spanning/Bessel/GramSection.lean`
 - [`_root_.New.Shape.freeCols`](../../../../Lib/DiscreteSeries/Bessel/FrameFibre.lean/05-_root_.New.Shape.freeCols.md#frag-7beb4927) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
@@ -65,7 +66,7 @@ theorem setLIntegral_openCell_frame_coords_le
         K (𝔰.J₁ * 𝔰.frameCols * Z + 𝔰.freeCols * p) ≤
       ∫⁻ y : Matrix 𝔰.BesselIndex (Fin (𝔰.ϱ + 1)) ℂ, K y := by
 ```
-<sub>`frag:4a76af99` · L536–542 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`_root_.New.Shape.openCell`](../GramSection.lean/02-invCorner-and-2-more.md#frag-17050a39), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`_root_.New.Shape.freeCols`](../../../../Lib/DiscreteSeries/Bessel/FrameFibre.lean/05-_root_.New.Shape.freeCols.md#frag-7beb4927)</sub>
+<sub>`frag:4a76af99` · L536–542 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`_root_.New.Shape.openCell`](../GramSection.lean/02-invCorner-and-2-more.md#frag-17050a39), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`_root_.New.Shape.freeCols`](../../../../Lib/DiscreteSeries/Bessel/FrameFibre.lean/05-_root_.New.Shape.freeCols.md#frag-7beb4927)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
   rw [← h_vol.lintegral_comp hK, volume_eq_prod, lintegral_prod _ (by fun_prop)]
   exact setLIntegral_le_lintegral _ _
 ```
-<sub>`frag:512e1087` · L544–550 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`_root_.New.Shape.freeCols`](../../../../Lib/DiscreteSeries/Bessel/FrameFibre.lean/05-_root_.New.Shape.freeCols.md#frag-7beb4927), [`measurePreserving_mul_mul_add_mul`](../../../../Lib/DiscreteSeries/Haar/GramFibre.lean/08-gramCoords_eq_iff-and-1-more.md#frag-efa2d8a9), [`conjTranspose_frameCols_mul_self`](../../../../Lib/DiscreteSeries/Bessel/FrameFibre.lean/06-conjTranspose_frameCols_mul_self-and-3-more.md#frag-9a08f19c), [`conjTranspose_freeCols_mul_self`](../../../../Lib/DiscreteSeries/Bessel/FrameFibre.lean/06-conjTranspose_frameCols_mul_self-and-3-more.md#frag-578c769b), [`frameCols_gram_freeCols`](../../../../Lib/DiscreteSeries/Bessel/FrameFibre.lean/06-conjTranspose_frameCols_mul_self-and-3-more.md#frag-d1222f33) +1 more</sub>
+<sub>`frag:512e1087` · L544–550 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`_root_.New.Shape.freeCols`](../../../../Lib/DiscreteSeries/Bessel/FrameFibre.lean/05-_root_.New.Shape.freeCols.md#frag-7beb4927), [`measurePreserving_mul_mul_add_mul`](../../../../Lib/DiscreteSeries/Haar/GramFibre.lean/08-gramCoords_eq_iff-and-1-more.md#frag-efa2d8a9), [`conjTranspose_frameCols_mul_self`](../../../../Lib/DiscreteSeries/Bessel/FrameFibre.lean/06-conjTranspose_frameCols_mul_self-and-3-more.md#frag-9a08f19c), [`conjTranspose_freeCols_mul_self`](../../../../Lib/DiscreteSeries/Bessel/FrameFibre.lean/06-conjTranspose_frameCols_mul_self-and-3-more.md#frag-578c769b) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,9 @@ content_hash: f0c08c116c75
 
 **Depends on:**
 - [`goodForms`, `spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9) · `src/New/UpperBound/Objects/Rows.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -73,7 +76,7 @@ is automorphic of level `D.piM ^ 2` and rapidly decreasing. -/
 lemma mul_choiceFn_mem_rapidOfLevel (F : D.goodForms (D.spaceW j)) (i : ChoiceIndex j) :
     (F : New.G D.E (D.signsW j) → ℂ) * choiceFn j i ∈ rapidOfLevel (D.spaceW j) (D.piM ^ 2) := by
 ```
-<sub>`frag:49b2e16d` · L1059–1062 · uses [`goodForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`choiceFn`](../ExchangeData.lean/12-choiceFn.md#frag-1e4e8eaa), [`rapidOfLevel`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-bfc3b732) +1 more</sub>
+<sub>`frag:49b2e16d` · L1059–1062 · uses [`goodForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +105,7 @@ TODO(agent): one line saying what this block is.
   -- The tame part of the character of the kernels is trivial off the modulus.
   exact (D.descentPair (1 : D.Twist) j).tame_eq_one v (places_levelModulus.ge.mt hv)
 ```
-<sub>`frag:b0639740` · L1064–1072 · uses [`exists_choiceFn_eq_mul_kernelClassSum`](33-exists_choiceFn_eq_mul_kernelClassSum.md#frag-f68a0b25), [`kernelClassSum`](../GluedLattices.lean/15-kernelClassSum.md#frag-211fbfc6), [`classSum`](../../../../Lib/Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`mul_sum_mem_rapidOfLevel`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/07-mem_rapidOfLevel_iff-and-3-more.md#frag-8d884f59), [`mul_modKernel_mem_rapidOfLevel`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/11-mul_modKernel_mem_rapidOfLevel.md#frag-5fc926cc), [`ideal_untwistedModulus_eq_span`](../ExchangeData.lean/06-ideal_untwistedModulus_eq_span.md#frag-4cf6815a), [`goodForms_mem_rapidOfLevel`](31-goodForms_mem_rapidOfLevel.md#frag-a1f2b93c), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22) +3 more</sub>
+<sub>`frag:b0639740` · L1064–1072 · uses [`exists_choiceFn_eq_mul_kernelClassSum`](33-exists_choiceFn_eq_mul_kernelClassSum.md#frag-f68a0b25), [`kernelClassSum`](../GluedLattices.lean/15-kernelClassSum.md#frag-211fbfc6), [`classSum`](../../../../Lib/Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`mul_sum_mem_rapidOfLevel`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/07-mem_rapidOfLevel_iff-and-3-more.md#frag-8d884f59), [`mul_modKernel_mem_rapidOfLevel`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/11-mul_modKernel_mem_rapidOfLevel.md#frag-5fc926cc), [`ideal_untwistedModulus_eq_span`](../ExchangeData.lean/06-ideal_untwistedModulus_eq_span.md#frag-4cf6815a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

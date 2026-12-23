@@ -41,6 +41,7 @@ content_hash: 92bec4d6bc59
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`jetScale`](../../Vacuum/TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75) · `src/New/Derivatives/Vacuum/TightFrames.lean`
@@ -71,7 +72,7 @@ TODO(agent): one line saying what this block is.
 lemma piMBar_mul_conj (D : Data P) : D.piMBar * conj (D.piMBar : ℂ) = D.M := by
   simpa [M] using congrArg (fun z : 𝓞 P.K ↦ (z : ℂ)) D.piMBar_mul_star
 ```
-<sub>`frag:e5b202fb` · L107–108 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037)</sub>
+<sub>`frag:e5b202fb` · L107–108 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ TODO(agent): one line saying what this block is.
 lemma coe_piMBar_ne_zero (D : Data P) : (D.piMBar : ℂ) ≠ 0 :=
   left_ne_zero_of_mul (D.piMBar_mul_conj.trans_ne (cast_ne_zero.2 (NeZero.ne D.M)))
 ```
-<sub>`frag:065e210e` · L111–112 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`piMBar_mul_conj`](#frag-e5b202fb), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda)</sub>
+<sub>`frag:065e210e` · L111–112 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`piMBar_mul_conj`](#frag-e5b202fb), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +125,7 @@ lemma norm_conj_piMBar_mul_jetScale_sq (D : Data P) :
     exact_mod_cast (Complex.mul_conj _).symm.trans D.piMBar_mul_conj
   rw [norm_mul, mul_pow, h_norm, P.norm_jetScale_sq, div_eq_mul_inv]
 ```
-<sub>`frag:95c4ad5c` · L115–125 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`jetScale`](../../Vacuum/TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`bigOmega`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-85c1d2ed), [`piMBar_mul_conj`](#frag-e5b202fb), [`norm_jetScale_sq`](../../Vacuum/Scale.lean/07-norm_jetScale_sq.md#frag-5e510be3)</sub>
+<sub>`frag:95c4ad5c` · L115–125 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`jetScale`](../../Vacuum/TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`bigOmega`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-85c1d2ed), [`piMBar_mul_conj`](#frag-e5b202fb), [`norm_jetScale_sq`](../../Vacuum/Scale.lean/07-norm_jetScale_sq.md#frag-5e510be3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -148,7 +149,7 @@ lemma phi_resolutionVectors (D : Data P) {w : J → D.E} (τ : D.Φ) (i : J) :
     New.Φ τ (D.resolutionVectors w i ()) = New.Φ τ (w i) / D.piMBar := by
   rw [resolutionVectors, map_div₀, P.phi_algebraMap]
 ```
-<sub>`frag:a4a5216e` · L128–131 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`resolutionVectors`](04-Parameters.resolutionForms-and-2-more.md#frag-ac1d76e2), [`phi_algebraMap`](../../../Reduction/Data/FieldsAndPlaces.lean/22-phi_algebraMap.md#frag-fc3d6126)</sub>
+<sub>`frag:a4a5216e` · L128–131 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`resolutionVectors`](04-Parameters.resolutionForms-and-2-more.md#frag-ac1d76e2), [`phi_algebraMap`](../../../Reduction/Data/FieldsAndPlaces.lean/22-phi_algebraMap.md#frag-fc3d6126)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

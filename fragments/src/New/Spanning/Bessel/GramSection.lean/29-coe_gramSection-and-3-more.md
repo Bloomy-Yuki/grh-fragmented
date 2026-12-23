@@ -41,6 +41,7 @@ content_hash: e87f01fece4b
 
 **Depends on:**
 - [`FrameMatrix`, `G₁`, `J₁`, `frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39)
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5)
@@ -76,7 +77,7 @@ theorem coe_gramSection {Z : 𝔰.FrameMatrix} (hZ : Z ∈ 𝔰.openCell) :
       sectionMatrix Z Zᴴ :=
   ite_eq_left hZ
 ```
-<sub>`frag:b16ba7be` · L663–668 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5)</sub>
+<sub>`frag:b16ba7be` · L663–668 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +103,7 @@ lemma gramSection_eventuallyEq {Z : 𝔰.FrameMatrix} (hZ : Z ∈ 𝔰.openCell)
         sectionMatrix Y Yᴴ :=
   .mono (isOpen_openCell.mem_nhds hZ) fun _ ↦ coe_gramSection
 ```
-<sub>`frag:50b41949` · L671–676 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5), [`isOpen_openCell`](07-mem_openCell_iff-and-6-more.md#frag-f1167a4a), [`coe_gramSection`](#frag-b16ba7be)</sub>
+<sub>`frag:50b41949` · L671–676 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5), [`isOpen_openCell`](07-mem_openCell_iff-and-6-more.md#frag-f1167a4a), [`coe_gramSection`](#frag-b16ba7be)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +130,7 @@ lemma realFrameGram_eq_conjTranspose_mul (γ : 𝔰.G₁) :
   rw [← Matrix.mul_assoc, Matrix.mul_assoc 𝔰.frameColsᴴ,
     conjTranspose_inclMatrix_mul_mul_inclMatrix, realFrameGram, frameGram]
 ```
-<sub>`frag:32ad704b` · L679–685 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`conjTranspose_inclMatrix_mul_mul_inclMatrix`](23-sectionMatrix_mul_frameCols-and-3-more.md#frag-dcb032fa)</sub>
+<sub>`frag:32ad704b` · L679–685 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`conjTranspose_inclMatrix_mul_mul_inclMatrix`](23-sectionMatrix_mul_frameCols-and-3-more.md#frag-dcb032fa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -154,7 +155,7 @@ theorem realFrameGram_gramSection {Z : 𝔰.FrameMatrix} (hZ : Z ∈ 𝔰.openCe
     realFrameGram (gramSection Z) = Z := by
   rw [realFrameGram_eq_conjTranspose_mul, coe_gramSection hZ, frameCols_gram_sectionMatrix]
 ```
-<sub>`frag:ce4d6354` · L688–692 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`gramSection`](27-gramSection.md#frag-9584201d), [`realFrameGram_eq_conjTranspose_mul`](#frag-32ad704b), [`coe_gramSection`](#frag-b16ba7be), [`frameCols_gram_sectionMatrix`](24-frameCols_gram_sectionMatrix.md#frag-8569ebf7)</sub>
+<sub>`frag:ce4d6354` · L688–692 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`gramSection`](27-gramSection.md#frag-9584201d), [`realFrameGram_eq_conjTranspose_mul`](#frag-32ad704b), [`coe_gramSection`](#frag-b16ba7be), [`frameCols_gram_sectionMatrix`](24-frameCols_gram_sectionMatrix.md#frag-8569ebf7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

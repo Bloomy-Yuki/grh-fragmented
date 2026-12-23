@@ -36,8 +36,10 @@ content_hash: a2030680ece4
 **Source:** [`src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean` L252–265](../../../../../../src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean#L252-L265) · **File overview:** [SmoothAlgebraicForms.lean](README.md)
 
 **Depends on:**
-- [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
+- [`Weight`](../../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
+- [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.weightRep`](04-Space.weightRep-and-6-more.md#frag-20ed14ca)
 - [`Space.forms`](07-Space.forms-and-1-more.md#frag-b8d69e42)
 - [`classIntegral`](../../Hecke/ClassSums.lean/04-classIntegral.md#frag-5ea8fbba) · `src/Lib/Adelic/Hecke/ClassSums.lean`
@@ -78,7 +80,7 @@ def smoothPairing
     (fun φ ψ₁ ψ₂ ↦ by simp [classIntegral_add, ← Pi.add_def, hB])
     (fun c φ ψ ↦ by simp)
 ```
-<sub>`frag:717bbf6f` · L252–265 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Space.weightRep`](04-Space.weightRep-and-6-more.md#frag-20ed14ca), [`Space.forms`](07-Space.forms-and-1-more.md#frag-b8d69e42), [`classIntegral`](../../Hecke/ClassSums.lean/04-classIntegral.md#frag-5ea8fbba), [`Γf`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c), [`stdLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`classIntegral_add`](../../Hecke/ClassSums.lean/23-classIntegral_add-and-1-more.md#frag-775ca457)</sub>
+<sub>`frag:717bbf6f` · L252–265 · uses [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Weight`](../../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.weightRep`](04-Space.weightRep-and-6-more.md#frag-20ed14ca), [`Space.forms`](07-Space.forms-and-1-more.md#frag-b8d69e42), [`classIntegral`](../../Hecke/ClassSums.lean/04-classIntegral.md#frag-5ea8fbba), [`Γf`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

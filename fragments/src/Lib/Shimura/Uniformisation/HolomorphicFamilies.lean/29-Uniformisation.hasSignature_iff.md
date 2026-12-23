@@ -37,11 +37,13 @@ content_hash: 41c25a7d17da
 
 **Depends on:**
 - [`ModuleObj`](../../AbelianScheme/Basic.lean/03-ModuleObj.md#frag-97bb3d1b) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
+- [`Uniformisation`](09-Uniformisation.md#frag-84139311)
 - [`IsLieChart`](../../AbelianScheme/TangentCoordinates.lean/04-IsLieChart.md#frag-0d83841a) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
 - [`IsGroupBaseChange`](../../AbelianScheme/Basic.lean/05-IsGroupBaseChange.md#frag-84896f30) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`HasSignature`](../../AbelianScheme/TangentCoordinates.lean/05-HasSignature.md#frag-65bd5dee) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
 - [`IsJet`](08-HasGermAt-and-4-more.md#frag-636755c8)
 - [`atGeneric`](06-atGeneric.md#frag-51ef456b)
+- [`HolomorphicAt.exists_isJet`](24-HolomorphicAt.exists_isJet.md#frag-4f7c412f)
 - [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`pullSection_comp`](../../AbelianScheme/Basic.lean/16-pullSection_comp-and-3-more.md#frag-40a25cb5) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`LandsIn`, `specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
@@ -50,10 +52,16 @@ content_hash: 41c25a7d17da
 - [`PointFn.ofSection`](../../../General/Geometry/LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`isRegularOn_ofSection`](../../../General/Geometry/LineBundles.lean/17-isRegularOn_ofSection.md#frag-884a65d0) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`Uniformisation.isHolomorphicImmersionAt_of_isPullback`](27-Uniformisation.isHolomorphicImmersionAt_of_isPullback.md#frag-e4beb0ed)
+- [`eq_zero_of_tangentCoords_eq_zero`](../../AbelianScheme/TangentCoordinates.lean/17-eq_zero_of_tangentCoords_eq_zero.md#frag-10f87e26) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
 - [`isJet_comp_iff`](25-isJet_comp_iff.md#frag-4b7d06a5)
+- [`unique`](19-landsIn-and-3-more.md#frag-bfb3ee7d)
 - [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`comp_base_eq`](22-comp_base_eq.md#frag-921f2789)
+- [`fst_comp`](21-fst_comp.md#frag-b893a2c7)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`Variety.exists_isLieChart_hasSignature`](../../ThetaModuli/FamilyFromPoints.lean/27-Variety.exists_isLieChart_hasSignature.md#frag-b26862b3) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`exists_torusModel`](../ModelExists.lean/11-exists_torusModel.md#frag-6ec621c1) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
 <!-- /frag:links -->
 
 <a id="frag-57df1740"></a>
@@ -84,7 +92,7 @@ lemma Uniformisation.hasSignature_iff {O : Type} {d : ℕ} [CommRing O] [ModuleO
       ∃ Y ≠ (0 : V), (∀ a : O, F a Y = ρ a • Y) ∧
         ∃ ξ : V →ₗ[ℂ] ℂ, ∀ w : V, F b w - ρ c • w = ξ w • Y := by
 ```
-<sub>`frag:57df1740` · L644–661 · uses [`ModuleObj`](../../AbelianScheme/Basic.lean/03-ModuleObj.md#frag-97bb3d1b), [`IsLieChart`](../../AbelianScheme/TangentCoordinates.lean/04-IsLieChart.md#frag-0d83841a), [`IsGroupBaseChange`](../../AbelianScheme/Basic.lean/05-IsGroupBaseChange.md#frag-84896f30), [`HasSignature`](../../AbelianScheme/TangentCoordinates.lean/05-HasSignature.md#frag-65bd5dee)</sub>
+<sub>`frag:57df1740` · L644–661 · uses [`ModuleObj`](../../AbelianScheme/Basic.lean/03-ModuleObj.md#frag-97bb3d1b), [`Uniformisation`](09-Uniformisation.md#frag-84139311), [`IsLieChart`](../../AbelianScheme/TangentCoordinates.lean/04-IsLieChart.md#frag-0d83841a), [`IsGroupBaseChange`](../../AbelianScheme/Basic.lean/05-IsGroupBaseChange.md#frag-84896f30), [`HasSignature`](../../AbelianScheme/TangentCoordinates.lean/05-HasSignature.md#frag-65bd5dee)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -171,7 +179,7 @@ end HolomorphicFamily
 
 end New
 ```
-<sub>`frag:84412e20` · L663–729 · uses [`IsJet`](08-HasGermAt-and-4-more.md#frag-636755c8), [`atGeneric`](06-atGeneric.md#frag-51ef456b), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744), [`pullSection_comp`](../../AbelianScheme/Basic.lean/16-pullSection_comp-and-3-more.md#frag-40a25cb5), [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`IsInfinitesimal`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-b5de6580), [`pointEquiv`](../../AbelianScheme/Basic.lean/14-pointEquiv.md#frag-105a78d4), [`PointFn.ofSection`](../../../General/Geometry/LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458) +7 more</sub>
+<sub>`frag:84412e20` · L663–729 · uses [`Uniformisation`](09-Uniformisation.md#frag-84139311), [`IsJet`](08-HasGermAt-and-4-more.md#frag-636755c8), [`atGeneric`](06-atGeneric.md#frag-51ef456b), [`HolomorphicAt.exists_isJet`](24-HolomorphicAt.exists_isJet.md#frag-4f7c412f), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744), [`pullSection_comp`](../../AbelianScheme/Basic.lean/16-pullSection_comp-and-3-more.md#frag-40a25cb5), [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`IsInfinitesimal`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-b5de6580) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

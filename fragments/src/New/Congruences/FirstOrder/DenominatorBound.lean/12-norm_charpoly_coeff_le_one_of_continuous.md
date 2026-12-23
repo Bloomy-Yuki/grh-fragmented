@@ -41,6 +41,7 @@ content_hash: 0205d8315ab5
 - [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 - [`Selmer.IsLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/23-Selmer.IsLatticeIn.md#frag-0bf7ed60) · `src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`
 - [`eventually_exists_isLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/25-eventually_exists_isLatticeIn.md#frag-128f8e70) · `src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`
+- [`Selmer.IsLatticeIn.charpoly_eq_map`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/24-Selmer.IsLatticeIn.charpoly_eq_map.md#frag-f98eaaa0) · `src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`
 
 **Used by:**
 - [`exists_ellVal_le_and_diagOp_mem_ellIntegralForms`](17-exists_ellVal_le_and_diagOp_mem_ellIntegralForms.md#frag-3118872d)
@@ -65,7 +66,7 @@ lemma norm_charpoly_coeff_le_one_of_continuous {ℓ : ℕ} [ThePrime ℓ] {G n :
     (eventually_exists_isLatticeIn hρ).exists
   simp [hu.charpoly_eq_map]
 ```
-<sub>`frag:21958db2` · L408–416 · uses [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`Selmer.IsLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/23-Selmer.IsLatticeIn.md#frag-0bf7ed60), [`eventually_exists_isLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/25-eventually_exists_isLatticeIn.md#frag-128f8e70)</sub>
+<sub>`frag:21958db2` · L408–416 · uses [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`Selmer.IsLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/23-Selmer.IsLatticeIn.md#frag-0bf7ed60), [`eventually_exists_isLatticeIn`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/25-eventually_exists_isLatticeIn.md#frag-128f8e70), [`Selmer.IsLatticeIn.charpoly_eq_map`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/24-Selmer.IsLatticeIn.charpoly_eq_map.md#frag-f98eaaa0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

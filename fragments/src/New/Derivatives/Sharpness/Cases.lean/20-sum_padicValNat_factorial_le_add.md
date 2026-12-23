@@ -38,6 +38,7 @@ content_hash: fbfce75d2fa1
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`, `f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`IsNearWeights`](15-IsNearWeights.md#frag-64903fa4)
 - [`padicValNat_factorial_add_add_le`](../NearPairs.lean/14-padicValNat_factorial_add_add_le.md#frag-5245a578) · `src/New/Derivatives/Sharpness/NearPairs.lean`
@@ -75,7 +76,7 @@ lemma sum_padicValNat_factorial_le_add (D : Data P) {p : ℕ} [Fact p.Prime] {l 
   refine (sum_le_sum fun x _ ↦ h_place x).trans_eq ?_
   simp [sum_add_distrib, mul_left_comm, mul_assoc]
 ```
-<sub>`frag:996f1fbb` · L406–423 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsNearWeights`](15-IsNearWeights.md#frag-64903fa4), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`padicValNat_factorial_add_add_le`](../NearPairs.lean/14-padicValNat_factorial_add_add_le.md#frag-5245a578), [`le_two_mul_b`](16-le_two_mul_b.md#frag-d748854d)</sub>
+<sub>`frag:996f1fbb` · L406–423 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsNearWeights`](15-IsNearWeights.md#frag-64903fa4), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`padicValNat_factorial_add_add_le`](../NearPairs.lean/14-padicValNat_factorial_add_add_le.md#frag-5245a578), [`le_two_mul_b`](16-le_two_mul_b.md#frag-d748854d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

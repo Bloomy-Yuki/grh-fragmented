@@ -39,11 +39,16 @@ content_hash: d55cae3c3c22
 **Depends on:**
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
-- [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
+- [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`totalTiedLength`](17-totalTiedLength.md#frag-de188237)
+- [`tiedSelmer`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-0370a5f0) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`globalTerm`, `placesTerm`](../SelmerData.lean/05-globalTerm-and-4-more.md#frag-20995d29) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`exists_slope_totalTiedLength_lt`](18-exists_slope_totalTiedLength_lt.md#frag-2af16512)
+- [`IsTiedPrimes.insert_of_isNewAuxiliaryPrime`](../SelmerData.lean/18-IsTiedPrimes.insert_of_isNewAuxiliaryPrime.md#frag-a31401bd) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`length_tiedSelmer_pow_le`](16-length_tiedSelmer_pow_le.md#frag-321ab7fb)
 
 **Used by:**
 - [`exists_isTiedPrimes_card_le_and_length_le`](21-exists_isTiedPrimes_card_le_and_length_le.md#frag-5dba5c48)
@@ -76,7 +81,7 @@ lemma exists_isTiedPrimes_length_tiedSelmer_le [Fintype ι] {ϖ : O} (hϖ : Irre
       ∀ i : ι,
         length O ((T i).tiedSelmer J' J' x' i (ϖ ^ e)) ≤ (T i).globalTerm + (T i).placesTerm := by
 ```
-<sub>`frag:64b1c3cc` · L605–621 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194), [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`totalTiedLength`](17-totalTiedLength.md#frag-de188237)</sub>
+<sub>`frag:64b1c3cc` · L605–621 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`totalTiedLength`](17-totalTiedLength.md#frag-de188237), [`tiedSelmer`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-0370a5f0) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +125,7 @@ TODO(agent): one line saying what this block is.
 
 end Steps
 ```
-<sub>`frag:4b898c8e` · L623–646 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d), [`totalTiedLength`](17-totalTiedLength.md#frag-de188237), [`exists_slope_totalTiedLength_lt`](18-exists_slope_totalTiedLength_lt.md#frag-2af16512)</sub>
+<sub>`frag:4b898c8e` · L623–646 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`totalTiedLength`](17-totalTiedLength.md#frag-de188237), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`exists_slope_totalTiedLength_lt`](18-exists_slope_totalTiedLength_lt.md#frag-2af16512), [`IsTiedPrimes.insert_of_isNewAuxiliaryPrime`](../SelmerData.lean/18-IsTiedPrimes.insert_of_isNewAuxiliaryPrime.md#frag-a31401bd) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -45,6 +45,8 @@ content_hash: 24ffd20db937
 
 **Used by:**
 - [`eq_zero_of_tangentCoords_eq_zero`](17-eq_zero_of_tangentCoords_eq_zero.md#frag-10f87e26)
+- [`exists_isLieChart`](20-exists_isLieChart.md#frag-ddae1a81)
+- [`exists_isLieLine`](../../CongruenceRelation/KernelReduction.lean/10-exists_isLieLine.md#frag-f34159b7) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
 <!-- /frag:links -->
 
 <a id="frag-058a69c8"></a>

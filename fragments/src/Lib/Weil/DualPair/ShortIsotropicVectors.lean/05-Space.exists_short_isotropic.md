@@ -36,9 +36,14 @@ content_hash: ba5ff5f5413f
 **Source:** [`src/Lib/Weil/DualPair/ShortIsotropicVectors.lean` L111–131](../../../../../../src/Lib/Weil/DualPair/ShortIsotropicVectors.lean#L111-L131) · **File overview:** [ShortIsotropicVectors.lean](README.md)
 
 **Depends on:**
-- [`height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`height`, `latticeBall`, `firstMinimum`, `archCoords`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`le_firstMinimum_iff`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/16-le_firstMinimum_iff.md#frag-e12e248b) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`firstMinimum_pos`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/32-firstMinimum_pos.md#frag-19eb576d) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`baseLattice`](../../../Adelic/Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`form_eq_zero_of_norm_mul_lt_one`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/27-form_eq_zero_of_norm_mul_lt_one.md#frag-4ac16234) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 
 **Used by:**
 - [`pairTheta_decay_of_onto`](../KernelDecay.lean/13-pairTheta_decay_of_onto.md#frag-699189fe) · `src/Lib/Weil/DualPair/KernelDecay.lean`
@@ -62,7 +67,7 @@ lemma Space.exists_short_isotropic (h_ht : 2 < S.height g) :
     ∃ x : Matrix n Unit E, x ≠ 0 ∧ xᴴ * S.J * x = 0 ∧
       ∀ j : Unit, x.col j ∈ (S.move g).latticeBall (2 / S.height g) := by
 ```
-<sub>`frag:0dc94776` · L111–115 · uses [`height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67)</sub>
+<sub>`frag:0dc94776` · L111–115 · uses [`height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`latticeBall`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-0719ed8a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +102,7 @@ TODO(agent): one line saying what this block is.
     Matrix.ext fun _ _ ↦ (dotProduct_mulVec (star x) S.J x).symm.trans hx_iso
   exact ⟨replicateCol Unit x, by simpa using hx_ne, h_gram, fun _ ↦ ⟨hx, hx_le⟩⟩
 ```
-<sub>`frag:c44d4e1e` · L117–131 · uses [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`le_firstMinimum_iff`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/16-le_firstMinimum_iff.md#frag-e12e248b)</sub>
+<sub>`frag:c44d4e1e` · L117–131 · uses [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`le_firstMinimum_iff`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/16-le_firstMinimum_iff.md#frag-e12e248b), [`firstMinimum`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-1192dd31), [`firstMinimum_pos`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/32-firstMinimum_pos.md#frag-19eb576d), [`baseLattice`](../../../Adelic/Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

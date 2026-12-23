@@ -39,7 +39,9 @@ content_hash: 089a540d43e8
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`mirabolic`](16-mirabolic.md#frag-2e5ddc43)
+- [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825)
 - [`directDatum`, `lastColDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57)
 - [`mem_mirabolic`](17-mem_mirabolic.md#frag-83c859d7)
 - [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90)
@@ -71,7 +73,7 @@ lemma directDatum_ne_zero_of_mem_mirabolic {g : GL (n ⊕ Unit) (LocProd P)} (hg
   rw [directDatum, lastColDatum, liftFn_inclGL, ite_eq_left h_col]
   exact one_ne_zero
 ```
-<sub>`frag:370d992f` · L471–480 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`mirabolic`](16-mirabolic.md#frag-2e5ddc43), [`directDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57), [`mem_mirabolic`](17-mem_mirabolic.md#frag-83c859d7), [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90), [`lastBasisVector`](11-diagNInv-and-2-more.md#frag-1a360044), [`lastColDatum`](20-lastRowDatum-and-5-more.md#frag-3501817f) +1 more</sub>
+<sub>`frag:370d992f` · L471–480 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`mirabolic`](16-mirabolic.md#frag-2e5ddc43), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`directDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57), [`mem_mirabolic`](17-mem_mirabolic.md#frag-83c859d7), [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

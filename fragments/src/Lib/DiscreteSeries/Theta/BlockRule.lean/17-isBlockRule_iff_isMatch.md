@@ -37,8 +37,10 @@ content_hash: 69c576cbd8e1
 
 **Depends on:**
 - [`IsBlockRule`](03-IsBlockRule.md#frag-128da08a)
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`isBlockRule_iff_isMatch_of_le`](16-isBlockRule_iff_isMatch_of_le.md#frag-e1a5250e)
+- [`IsMatch.std_symm`](13-IsMatch.std_symm.md#frag-40f99793)
 
 **Used by:**
 - [`IsBlockRule.shiftedEntry_ne_zero`](21-IsBlockRule.shiftedEntry_ne_zero.md#frag-f4b66ac3)
@@ -65,7 +67,7 @@ theorem isBlockRule_iff_isMatch :
   · exact ⟨fun h ↦ ((isBlockRule_iff_isMatch_of_le hge).1 h.symm).std_symm,
       fun h ↦ ((isBlockRule_iff_isMatch_of_le hge).2 h.std_symm).symm⟩
 ```
-<sub>`frag:eeb7ed81` · L331–339 · uses [`IsBlockRule`](03-IsBlockRule.md#frag-128da08a), [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`isBlockRule_iff_isMatch_of_le`](16-isBlockRule_iff_isMatch_of_le.md#frag-e1a5250e)</sub>
+<sub>`frag:eeb7ed81` · L331–339 · uses [`IsBlockRule`](03-IsBlockRule.md#frag-128da08a), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`isBlockRule_iff_isMatch_of_le`](16-isBlockRule_iff_isMatch_of_le.md#frag-e1a5250e), [`IsMatch.std_symm`](13-IsMatch.std_symm.md#frag-40f99793)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

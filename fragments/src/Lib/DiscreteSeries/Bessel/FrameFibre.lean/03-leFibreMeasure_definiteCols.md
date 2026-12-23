@@ -38,6 +38,7 @@ content_hash: 66bc2ef1f4c0
 
 **Depends on:**
 - [`LeFibreMeasure`](../../../General/Measure/FibreMeasure.lean/04-LeFibreMeasure.md#frag-6ec2c5a8) · `src/Lib/General/Measure/FibreMeasure.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`definiteCols`, `J₁`, `G₁`](../Basic.lean/08-G1-and-9-more.md#frag-0816a14b) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`gramCoords`](../../Haar/GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-23b0e3b3) · `src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`
 - [`volU`](../../Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-19d58a2e) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
@@ -48,6 +49,7 @@ content_hash: 66bc2ef1f4c0
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`LeGramFibre`](../../Haar/GramFibre.lean/02-LeGramFibre.md#frag-002ebfb6) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
 - [`leGramFibre_haar`](../../Haar/GramFibre.lean/05-leGramFibre_haar.md#frag-a3f38a1e) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
+- [`map`](../../../General/Measure/FibreMeasure.lean/12-map.md#frag-e230a6da) · `src/Lib/General/Measure/FibreMeasure.lean`
 
 **Used by:**
 - [`_root_.New.LeGramFibre.mconv_embedH_le`](04-_root_.New.LeGramFibre.mconv_embedH_le.md#frag-b19b17f9)
@@ -75,7 +77,7 @@ theorem leFibreMeasure_definiteCols :
       ((ENNReal.ofReal (volU 𝔰.k / 2 ^ 𝔰.k) • volume.map embedH).map
         fun g : 𝔰.G₁ ↦ g.val.val * 𝔰.definiteCols) := by
 ```
-<sub>`frag:78a68457` · L80–91 · uses [`LeFibreMeasure`](../../../General/Measure/FibreMeasure.lean/04-LeFibreMeasure.md#frag-6ec2c5a8), [`definiteCols`](../Basic.lean/08-G1-and-9-more.md#frag-0816a14b), [`gramCoords`](../../Haar/GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-23b0e3b3), [`J₁`](../Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`volU`](../../Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-19d58a2e), [`Shape.k`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`embedH`](../Basic.lean/18-embedH.md#frag-b2b28ba4), [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22)</sub>
+<sub>`frag:78a68457` · L80–91 · uses [`LeFibreMeasure`](../../../General/Measure/FibreMeasure.lean/04-LeFibreMeasure.md#frag-6ec2c5a8), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`definiteCols`](../Basic.lean/08-G1-and-9-more.md#frag-0816a14b), [`gramCoords`](../../Haar/GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-23b0e3b3), [`J₁`](../Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`volU`](../../Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-19d58a2e), [`Shape.k`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`embedH`](../Basic.lean/18-embedH.md#frag-b2b28ba4) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +110,7 @@ TODO(agent): one line saying what this block is.
     Matrix.mul_one, embedH_mul_definiteCols] using
     h_haar.map (φ := φ) (by fun_prop) (by fun_prop) (by fun_prop)
 ```
-<sub>`frag:f071aa6b` · L93–105 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`definiteCols`](../Basic.lean/08-G1-and-9-more.md#frag-0816a14b), [`gramCoords`](../../Haar/GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-23b0e3b3), [`J₁`](../Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`gram_mul`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-f5d263f1), [`J₁_mul_definiteCols`](02-conjTranspose_definiteCols_mul_self-and-3-more.md#frag-6da77cd2), [`conjTranspose_definiteCols_mul_self`](02-conjTranspose_definiteCols_mul_self-and-3-more.md#frag-3bffa22b), [`LeFibreMeasure`](../../../General/Measure/FibreMeasure.lean/04-LeFibreMeasure.md#frag-6ec2c5a8) +6 more</sub>
+<sub>`frag:f071aa6b` · L93–105 · uses [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`definiteCols`](../Basic.lean/08-G1-and-9-more.md#frag-0816a14b), [`gramCoords`](../../Haar/GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-23b0e3b3), [`J₁`](../Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`gram_mul`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-f5d263f1), [`J₁_mul_definiteCols`](02-conjTranspose_definiteCols_mul_self-and-3-more.md#frag-6da77cd2), [`conjTranspose_definiteCols_mul_self`](02-conjTranspose_definiteCols_mul_self-and-3-more.md#frag-3bffa22b) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

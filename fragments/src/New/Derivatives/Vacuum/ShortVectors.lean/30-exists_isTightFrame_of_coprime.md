@@ -38,12 +38,14 @@ content_hash: ca950992569e
 
 **Depends on:**
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`isTightFrame_pow`](../TightFrames.lean/18-isTightFrame_pow.md#frag-e649eddc) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`isPrimitiveRoot_zeta`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-50336869) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsTightFrame.mul_left`](../TightFrames.lean/07-IsTightFrame.mul_left.md#frag-fa607588) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`IsTightFrame.sumElim`](02-finiteImage_add_mem-and-3-more.md#frag-70077d4e)
 
 **Used by:**
 - [`exists_isTightFrame`](40-exists_isTightFrame.md#frag-1ebf13ef)
@@ -68,7 +70,7 @@ lemma exists_isTightFrame_of_coprime {h : ℕ} {I : Type} [Fintype I] {v : I →
       IsTightFrame (Sum.elim (fun i : Fin (P.q₁ s) ↦ P.ζ s ^ i.val) v) c m ∧
       ∀ j : Fin (P.q₁ s) ⊕ I, R ≤ c j := by
 ```
-<sub>`frag:a8bc7e93` · L635–643 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b)</sub>
+<sub>`frag:a8bc7e93` · L635–643 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +102,7 @@ TODO(agent): one line saying what this block is.
   have hv_mul : IsTightFrame v (fun _ ↦ b + R) ((b + R) * h) := by simpa using hv.mul_left (b + R)
   exact ⟨_, by simpa only [h_sum] using h_pow.sumElim hv_mul, by simp⟩
 ```
-<sub>`frag:99d4d53e` · L645–656 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b), [`isTightFrame_pow`](../TightFrames.lean/18-isTightFrame_pow.md#frag-e649eddc), [`isPrimitiveRoot_zeta`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-50336869), [`IsTightFrame.mul_left`](../TightFrames.lean/07-IsTightFrame.mul_left.md#frag-fa607588)</sub>
+<sub>`frag:99d4d53e` · L645–656 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b), [`isTightFrame_pow`](../TightFrames.lean/18-isTightFrame_pow.md#frag-e649eddc), [`isPrimitiveRoot_zeta`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-50336869), [`IsTightFrame.mul_left`](../TightFrames.lean/07-IsTightFrame.mul_left.md#frag-fa607588), [`IsTightFrame.sumElim`](02-finiteImage_add_mem-and-3-more.md#frag-70077d4e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

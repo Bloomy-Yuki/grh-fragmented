@@ -38,6 +38,9 @@ content_hash: d6f0caee5230
 
 **Depends on:**
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`linkIsometry`](../../Unfolding/Link.lean/37-linkIsometry.md#frag-b2e98c85) · `src/New/Spanning/Unfolding/Link.lean`
 - [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -69,7 +72,7 @@ theorem HasCellRank.exists_linkIsometry_symm_eq_smul (hγ : S.HasCellRank j γ)
     (h_disc : S.termDisc γ = 0) :
     ∃ μ : E, (linkIsometry γ).symm (Pi.single (inr ()) 1) = μ • Pi.single (inr ()) 1 := by
 ```
-<sub>`frag:bcd25024` · L253–260 · uses [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`linkIsometry`](../../Unfolding/Link.lean/37-linkIsometry.md#frag-b2e98c85)</sub>
+<sub>`frag:bcd25024` · L253–260 · uses [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`linkIsometry`](../../Unfolding/Link.lean/37-linkIsometry.md#frag-b2e98c85)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +107,7 @@ TODO(agent): one line saying what this block is.
     simp [h_coord]
   · simp
 ```
-<sub>`frag:ebdaf027` · L262–276 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`linkIsometry`](../../Unfolding/Link.lean/37-linkIsometry.md#frag-b2e98c85), [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a), [`linkVectors`](02-linkVectors-and-1-more.md#frag-375aa790), [`linkVectors_mulVec_eq_zero_iff`](04-linkVectors_mulVec_eq_zero_iff.md#frag-a6590257), [`HasCellRank.linkedX₀_eq_top`](../../Unfolding/TermStructure.lean/26-HasCellRank.linkedX0_eq_top.md#frag-f41fdeb0), [`dotProduct_positiveGram_mulVec_eq_sum_add`](../../Unfolding/Link.lean/21-dotProduct_positiveGram_mulVec_eq_sum_add-and-1-more.md#frag-3213713e)</sub>
+<sub>`frag:ebdaf027` · L262–276 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`linkIsometry`](../../Unfolding/Link.lean/37-linkIsometry.md#frag-b2e98c85), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a), [`linkVectors`](02-linkVectors-and-1-more.md#frag-375aa790), [`linkVectors_mulVec_eq_zero_iff`](04-linkVectors_mulVec_eq_zero_iff.md#frag-a6590257) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: cdbee1ac0045
 **Source:** [`src/Lib/Cohomology/Hodge/DepthVanishing.lean` L170–276](../../../../../../src/Lib/Cohomology/Hodge/DepthVanishing.lean#L170-L276) · **File overview:** [DepthVanishing.lean](README.md)
 
 **Depends on:**
+- [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`H`, `restrictAlong`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`someUnitLocus`](03-someUnitLocus.md#frag-0d9b520e)
@@ -46,6 +47,8 @@ content_hash: cdbee1ac0045
 - [`commaUnitLocus`](07-commaUnitLocus.md#frag-81817338)
 - [`piAbFunctor`](../../Etale/Basic.lean/11-piAbFunctor-and-2-more.md#frag-b71b08da) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`asModules`, `tensorWith`](../../../PadicComparison/Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`HodgeTest.withIndex`](../Site.lean/08-HodgeTest.withIndex-and-1-more.md#frag-567858d1) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`HodgeTest.repr_withIndex_map`](../Site.lean/15-HodgeTest.repr_withIndex_map.md#frag-573a46b6) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HasFlatBaseChange`](../../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-d72eab46) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`IsClosedClass.relFreeAb_iSup_commaUnitLocus`](08-IsClosedClass.relFreeAb_iSup_commaUnitLocus.md#frag-ec11b78d)
@@ -53,12 +56,18 @@ content_hash: cdbee1ac0045
 - [`hasFlatBaseChange_freeAb_reprBy`](../../../General/Algebra/CohomologyBaseChange.lean/10-hasFlatBaseChange_freeAb_reprBy.md#frag-3e24a0b8) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
 - [`IsCohomDense`, `pointMap`, `_root_.CategoryTheory.Subfunctor.whisker`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-f9a36040) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`isBijective_of_repr`](../../Etale/BijectiveComparisons.lean/38-isBijective_of_repr.md#frag-f900ab5b) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`bijective_lTensor_lTensor_toAlgHom_away`](02-bijective_lTensor_lTensor_toAlgHom_away.md#frag-b9ef4497)
 - [`relFreeAb.isCohomEquiv_iff_subsingleton_rel`](../../Etale/RelativeChains.lean/02-relFreeAb.shortExact-and-2-more.md#frag-f5053368) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
+- [`isCohomEquiv`](../../Etale/DenseSubfunctors.lean/05-isCohomEquiv.md#frag-5c54ce0d) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`eq_of_tensorPush_eq`](../../../PadicComparison/Descent/AlmostDescent.lean/14-eq_of_tensorPush_eq.md#frag-b0e8daee) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`depth_vanishing`](04-depth_vanishing.md#frag-b5828587)
+- [`Comparison.IsBijective`](../../Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`Comparison.isClosedClass`](../../../General/Geometry/EtaleCharts.lean/56-Comparison.isClosedClass.md#frag-20e3f767) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`isBijective_congr`](../../Etale/BijectiveComparisons.lean/49-isBijective_congr.md#frag-6f68a472) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`pointMap_comp`](../../Etale/BijectiveComparisons.lean/32-H.push_bijective_of_isIso-and-1-more.md#frag-4df56409) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`pointMap_bijective_of_existsUnique`](../../Etale/DenseSubfunctors.lean/17-pointMap_bijective_of_existsUnique.md#frag-db191aa4) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
+- [`HodgeTest.existsUnique_lift_away`](../Site.lean/22-HodgeTest.existsUnique_lift_away.md#frag-c509cd3b) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`pointMap_id_bijective_of_fullyFaithful`](../../Etale/BijectiveComparisons.lean/34-pointMap_id_bijective_of_fullyFaithful.md#frag-352fc80c) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`H.pi_bijective`](../../../General/Algebra/LongExactSequences.lean/31-H.pi_bijective.md#frag-6cebc46c) · `src/Lib/General/Algebra/LongExactSequences.lean`
 
@@ -85,7 +94,7 @@ lemma DepthVanishing.subsingleton_of_isWeaklyRegular {f : ι → c.baseAlg} (l :
     (h_reg : IsWeaklyRegular c.baseAlg l) :
     Subsingleton (H (relFreeAb (someUnitLocus f)) hodgeCoeff n) := by
 ```
-<sub>`frag:4198f03d` · L170–177 · uses [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`someUnitLocus`](03-someUnitLocus.md#frag-0d9b520e), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4)</sub>
+<sub>`frag:4198f03d` · L170–177 · uses [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`someUnitLocus`](03-someUnitLocus.md#frag-0d9b520e), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -178,7 +187,7 @@ TODO(agent): one line saying what this block is.
   have HN_subsingleton : Subsingleton (HN n (.of _ c.baseAlg)) :=
     depth_vanishing HN le_radical_torsionOf isSMulRegular_HN hl_le hn _ h_reg
 ```
-<sub>`frag:b90ea75e` · L179–251 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`flatAlgebras`](05-flatAlgebras-and-3-more.md#frag-35544d5e), [`commaUnitLocus`](07-commaUnitLocus.md#frag-81817338), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`piAbFunctor`](../../Etale/Basic.lean/11-piAbFunctor-and-2-more.md#frag-b71b08da), [`moduleCoeff`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`asModules`](../../../PadicComparison/Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da), [`tensorWith`](../../../PadicComparison/Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af) +15 more</sub>
+<sub>`frag:b90ea75e` · L179–251 · uses [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`flatAlgebras`](05-flatAlgebras-and-3-more.md#frag-35544d5e), [`commaUnitLocus`](07-commaUnitLocus.md#frag-81817338), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`piAbFunctor`](../../Etale/Basic.lean/11-piAbFunctor-and-2-more.md#frag-b71b08da), [`moduleCoeff`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`asModules`](../../../PadicComparison/Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da) +20 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -222,7 +231,7 @@ TODO(agent): one line saying what this block is.
   apply (H.pi_bijective ..).injective.comp (comparison_bijective n).injective
   exact funext fun i ↦ HN_subsingleton.elim ..
 ```
-<sub>`frag:7e2731cf` · L253–276 · uses [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`IsClosedClass.relFreeAb_iSup_commaUnitLocus`](08-IsClosedClass.relFreeAb_iSup_commaUnitLocus.md#frag-ec11b78d), [`pointMap_comp`](../../Etale/BijectiveComparisons.lean/32-H.push_bijective_of_isIso-and-1-more.md#frag-4df56409), [`commaUnitLocus`](07-commaUnitLocus.md#frag-81817338), [`pointMap_bijective_of_existsUnique`](../../Etale/DenseSubfunctors.lean/17-pointMap_bijective_of_existsUnique.md#frag-db191aa4), [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`pointMap_id_bijective_of_fullyFaithful`](../../Etale/BijectiveComparisons.lean/34-pointMap_id_bijective_of_fullyFaithful.md#frag-352fc80c), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4) +3 more</sub>
+<sub>`frag:7e2731cf` · L253–276 · uses [`Comparison.IsBijective`](../../Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`IsClosedClass.relFreeAb_iSup_commaUnitLocus`](08-IsClosedClass.relFreeAb_iSup_commaUnitLocus.md#frag-ec11b78d), [`Comparison.isClosedClass`](../../../General/Geometry/EtaleCharts.lean/56-Comparison.isClosedClass.md#frag-20e3f767), [`isBijective_congr`](../../Etale/BijectiveComparisons.lean/49-isBijective_congr.md#frag-6f68a472), [`pointMap_comp`](../../Etale/BijectiveComparisons.lean/32-H.push_bijective_of_isIso-and-1-more.md#frag-4df56409), [`commaUnitLocus`](07-commaUnitLocus.md#frag-81817338), [`pointMap_bijective_of_existsUnique`](../../Etale/DenseSubfunctors.lean/17-pointMap_bijective_of_existsUnique.md#frag-db191aa4) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

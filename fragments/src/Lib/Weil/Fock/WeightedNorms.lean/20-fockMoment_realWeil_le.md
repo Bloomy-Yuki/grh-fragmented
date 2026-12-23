@@ -73,7 +73,7 @@ lemma fockMoment_realWeil_le (u : USign ε) :
         ((1 + ‖(u : Matrix ι ι ℂ)‖ₑ) ^ N * fockMoment N (vacVector : fockSpace ε) *
           fockMoment N v) := by
 ```
-<sub>`frag:86354491` · L454–463 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`fockMoment`](02-fockMoment.md#frag-6dab8915), [`realWeil`](../Basic.lean/22-fockSpace-and-4-more.md#frag-43bbac1f), [`realMultiplier`](../Basic.lean/09-realMultiplier.md#frag-908ff84c), [`fockSpace`](../Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f)</sub>
+<sub>`frag:86354491` · L454–463 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`fockMoment`](02-fockMoment.md#frag-6dab8915), [`realWeil`](../Basic.lean/22-fockSpace-and-4-more.md#frag-43bbac1f), [`fockSpace`](../Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realMultiplier`](../Basic.lean/09-realMultiplier.md#frag-908ff84c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

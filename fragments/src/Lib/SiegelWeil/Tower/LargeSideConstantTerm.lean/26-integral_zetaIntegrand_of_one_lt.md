@@ -38,6 +38,14 @@ content_hash: 81ac746b7831
 
 **Depends on:**
 - [`LineValueFactors`](18-LineValueFactors.md#frag-74ddfc19)
+- [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`𝔸f`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`lineFinFactor`](../FiniteTateIntegral.lean/06-lineFinFactor.md#frag-822461a9) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
 - [`_root_.New.Exchange.IsSchwartzVector`](../../../Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d) · `src/Lib/Weil/Fock/WeightedNorms.lean`
@@ -46,7 +54,6 @@ content_hash: 81ac746b7831
 - [`shiftIdele`](19-shiftIdele.md#frag-4171be15)
 - [`zetaIntegrand`](12-zetaIntegrand.md#frag-4575a5ad)
 - [`zetaMeasure`, `coneKernel`](17-coneKernel-and-1-more.md#frag-fd6c3d50)
-- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`idelesUnitOff`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1) · `src/Lib/ClassField/Places/Ideles.lean`
@@ -97,7 +104,7 @@ theorem integral_zetaIntegrand_of_one_lt [Fintype b] [DecidableEq b]
           (κ β * 𝔠.character.baseChange.val K * (ideleAbs K ^ x : ℝ) *
             (𝔠.character.L 𝔠.ramifiedPlaces x * ρ.real (idelesUnitOff (K := E) ∅))) := by
 ```
-<sub>`frag:e25eb527` · L601–623 · uses [`LineValueFactors`](18-LineValueFactors.md#frag-74ddfc19), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`lineFinFactor`](../FiniteTateIntegral.lean/06-lineFinFactor.md#frag-822461a9), [`_root_.New.Exchange.IsSchwartzVector`](../../../Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`poissonVariable`](../FiniteTateIntegral.lean/16-poissonVariable.md#frag-13462915), [`ideleParts`](../FiniteTateIntegral.lean/20-ideleParts.md#frag-d9bf72a1), [`shiftIdele`](19-shiftIdele.md#frag-4171be15) +7 more</sub>
+<sub>`frag:e25eb527` · L601–623 · uses [`LineValueFactors`](18-LineValueFactors.md#frag-74ddfc19), [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -134,7 +141,7 @@ TODO(agent): one line saying what this block is.
     simp [mul_assoc]
   simpa only [h_idele] using baseChange_mul_lineValue_eq_coneKernel_mul A X h_factor hc β x _ h k
 ```
-<sub>`frag:6d0c7f81` · L625–641 · uses [`finTateIntegrand`](../FiniteTateIntegral.lean/12-finTateIntegrand.md#frag-5ab4299b), [`idelesUnitOff`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1), [`integral_finTateIntegrand`](../FiniteTateIntegral.lean/14-integral_finTateIntegrand.md#frag-605b398a), [`integral_ideleClass_tsum`](../FiniteTateIntegral.lean/26-integral_ideleClass_tsum.md#frag-5d452984), [`integrable_coneKernel`](21-integrable_coneKernel.md#frag-74aa8c08), [`poissonVariable`](../FiniteTateIntegral.lean/16-poissonVariable.md#frag-13462915), [`zetaIntegrand_eq_tsum`](13-zetaIntegrand_eq_tsum.md#frag-8b2fe7a4), [`lineValue_zero_of_factor`](24-lineValue_zero_of_factor.md#frag-b22fea98) +2 more</sub>
+<sub>`frag:6d0c7f81` · L625–641 · uses [`finTateIntegrand`](../FiniteTateIntegral.lean/12-finTateIntegrand.md#frag-5ab4299b), [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`idelesUnitOff`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1), [`integral_finTateIntegrand`](../FiniteTateIntegral.lean/14-integral_finTateIntegrand.md#frag-605b398a), [`integral_ideleClass_tsum`](../FiniteTateIntegral.lean/26-integral_ideleClass_tsum.md#frag-5d452984), [`integrable_coneKernel`](21-integrable_coneKernel.md#frag-74aa8c08), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,6 +41,7 @@ content_hash: ec37fddcab15
 - [`IsSqZeroExt.surjective_specMap`](07-IsSqZeroExt.surjective_specMap.md#frag-f0f21427)
 
 **Used by:**
+- [`exists_isEtaleChart`](09-exists_isEtaleChart.md#frag-9b1f957d)
 - [`tangentCoords_comp`](15-tangentCoords_comp.md#frag-21345e70)
 <!-- /frag:links -->
 

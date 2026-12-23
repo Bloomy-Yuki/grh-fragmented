@@ -36,10 +36,13 @@ content_hash: bd3435eeef74
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean` L959–981](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean#L959-L981) · **File overview:** [FloorGroups.lean](README.md)
 
 **Depends on:**
-- [`SplitIndex`, `Shape.MiddleIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-0a67783e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form.G`, `frameImage`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `SplitIndex`, `Shape.MiddleIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`BesselIndex.level`, `Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`frameImage`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`mem_partialUnitriangularGroup`, `floorOf_besselFrame`](15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-60ef0879)
 - [`level_besselFrame`](../../../Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-b6d1e13e) · `src/Lib/Adelic/Witt/WittTheorem.lean`
+- [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894)
 
 **Used by:**
 - [`exists_besselGraph_fst_eq`](../../../../New/Spanning/Bessel/LargeFunction.lean/07-exists_besselGraph_fst_eq.md#frag-9fb56867) · `src/New/Spanning/Bessel/LargeFunction.lean`
@@ -66,7 +69,7 @@ lemma Filling.mem_besselS_iff_frameImage :
       ∀ (i : SplitIndex 𝔰.ϱ 𝔰.MiddleIndex) (a : Fin (𝔰.ϱ + 1)),
         a.val ≤ BesselIndex.level i → frameImage s.val.val i a = frameImage 1 i a := by
 ```
-<sub>`frag:ddda769a` · L959–965 · uses [`SplitIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-0a67783e), [`Shape.MiddleIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`frameImage`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d)</sub>
+<sub>`frag:ddda769a` · L959–965 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`SplitIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-0a67783e), [`Shape.MiddleIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`frameImage`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +104,7 @@ TODO(agent): one line saying what this block is.
         lia
     exact h i a (by rwa [level_besselFrame] at hji)
 ```
-<sub>`frag:c66a0156` · L967–981 · uses [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`level_besselFrame`](../../../Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-b6d1e13e), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd)</sub>
+<sub>`frag:c66a0156` · L967–981 · uses [`mem_partialUnitriangularGroup`](15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-60ef0879), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`level_besselFrame`](../../../Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-b6d1e13e), [`floorOf_besselFrame`](15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-857f6589), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

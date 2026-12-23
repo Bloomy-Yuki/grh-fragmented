@@ -38,12 +38,14 @@ content_hash: 0dccdc916661
 **Depends on:**
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratCoordMatrixFin`](40-ratCoordMatrixFin.md#frag-48fe2e54)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`inclXFin`](44-besselFin-and-1-more.md#frag-ae386f95)
 - [`gradedBlocks`](02-gradedBlocks-and-2-more.md#frag-5bca7737)
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`ratCoordMatrixFin_snd`](41-ratCoordMatrix_eq-and-1-more.md#frag-3e1a3dd7)
 - [`ratCoordMatrix_inclX`](08-ratCoordMatrix_inclX.md#frag-07a2f4e0)
 - [`inclX`](07-inclX.md#frag-f731f0c0)
+- [`Grading`](03-Grading.md#frag-8d1e1435)
 - [`Space.isEmbedding_ratCoordMatrix`](14-Space.isEmbedding_ratCoordMatrix-and-2-more.md#frag-b9d1ca00)
 - [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`ratCoordMatrix_inr`](42-ratCoordMatrix_inr.md#frag-f97ddbeb)
@@ -75,7 +77,7 @@ lemma ratCoordMatrixFin_inclXFin (h : Gf E X) :
   ext (by simp [reindex_equiv Y.indexEquiv, apply_ite, inclXFin, ratCoordMatrixFin_snd,
     ratCoordMatrix_inclX, Matrix.one_apply])
 ```
-<sub>`frag:fc501482` · L763–768 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ratCoordMatrixFin`](40-ratCoordMatrixFin.md#frag-48fe2e54), [`inclXFin`](44-besselFin-and-1-more.md#frag-ae386f95), [`gradedBlocks`](02-gradedBlocks-and-2-more.md#frag-5bca7737), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`ratCoordMatrixFin_snd`](41-ratCoordMatrix_eq-and-1-more.md#frag-3e1a3dd7), [`ratCoordMatrix_inclX`](08-ratCoordMatrix_inclX.md#frag-07a2f4e0)</sub>
+<sub>`frag:fc501482` · L763–768 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ratCoordMatrixFin`](40-ratCoordMatrixFin.md#frag-48fe2e54), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`inclXFin`](44-besselFin-and-1-more.md#frag-ae386f95), [`gradedBlocks`](02-gradedBlocks-and-2-more.md#frag-5bca7737), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`ratCoordMatrixFin_snd`](41-ratCoordMatrix_eq-and-1-more.md#frag-3e1a3dd7), [`ratCoordMatrix_inclX`](08-ratCoordMatrix_inclX.md#frag-07a2f4e0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +103,7 @@ lemma inclX_inr (h : Gf E X) : Y.inclX (1, h) = (1, Y.inclXFin h) := by
     Matrix.one_apply, ratCoordMatrixFin_snd]
   aesop
 ```
-<sub>`frag:e6090eb7` · L771–776 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`inclX`](07-inclX.md#frag-f731f0c0), [`inclXFin`](44-besselFin-and-1-more.md#frag-ae386f95), [`Space.isEmbedding_ratCoordMatrix`](14-Space.isEmbedding_ratCoordMatrix-and-2-more.md#frag-b9d1ca00), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`ratCoordMatrix_inclX`](08-ratCoordMatrix_inclX.md#frag-07a2f4e0), [`ratCoordMatrix_inr`](42-ratCoordMatrix_inr.md#frag-f97ddbeb) +1 more</sub>
+<sub>`frag:e6090eb7` · L771–776 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`inclX`](07-inclX.md#frag-f731f0c0), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`inclXFin`](44-besselFin-and-1-more.md#frag-ae386f95), [`Space.isEmbedding_ratCoordMatrix`](14-Space.isEmbedding_ratCoordMatrix-and-2-more.md#frag-b9d1ca00), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

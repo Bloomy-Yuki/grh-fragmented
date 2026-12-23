@@ -36,9 +36,10 @@ content_hash: 342d47bdaa05
 **Source:** [`src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean` L829–885](../../../../../../src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean#L829-L885) · **File overview:** [CongruenceLevelMatching.lean](README.md)
 
 **Depends on:**
+- [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`intAdeleMap`](26-intAdeleMap.md#frag-b37b1b07)
-- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`reduceAt`](../../../Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsTameAtLevel`](../Defs.lean/04-IsTameAtLevel-and-2-more.md#frag-61374f17) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 - [`bijective_pow_of_ne_one_of_prime_finrank`](../Defs.lean/13-bijective_pow_of_ne_one_of_prime_finrank.md#frag-c8c87dca) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
@@ -74,7 +75,7 @@ lemma exists_isTameAtLevel_intAdeleMap :
         (∀ g : Gal(E'/E), g ∈ u.asIdeal.inertia Gal(E'/E)) → reduceAt u m = 0) →
       IsTameAtLevel (intAdeleMap σ) (finrank E E') m := by
 ```
-<sub>`frag:5ae3a93f` · L829–839 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`intAdeleMap`](26-intAdeleMap.md#frag-b37b1b07), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reduceAt`](../../../Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1), [`IsTameAtLevel`](../Defs.lean/04-IsTameAtLevel-and-2-more.md#frag-61374f17)</sub>
+<sub>`frag:5ae3a93f` · L829–839 · uses [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`intAdeleMap`](26-intAdeleMap.md#frag-b37b1b07), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reduceAt`](../../../Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1), [`IsTameAtLevel`](../Defs.lean/04-IsTameAtLevel-and-2-more.md#frag-61374f17)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -139,7 +140,7 @@ TODO(agent): one line saying what this block is.
     at hm_red
   exact map_le_of_le_comap (fun _ ↦ algebraMap_ResField_eq_zero.1) hm_red
 ```
-<sub>`frag:0b56b9ab` · L841–885 · uses [`bijective_pow_of_ne_one_of_prime_finrank`](../Defs.lean/13-bijective_pow_of_ne_one_of_prime_finrank.md#frag-c8c87dca), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`adeleMap_gal_pow`](../../Hilbert90/UnitaryGroups.lean/14-adeleMap_gal_pow.md#frag-fad87fd8), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adeleMap_pow_finrank_eq_one`](../CommutingHeckeFamilies.lean/12-adeleMap_pow_finrank_eq_one.md#frag-34b0cff3), [`intAdeleMap`](26-intAdeleMap.md#frag-b37b1b07), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reduceAt`](../../../Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1) +2 more</sub>
+<sub>`frag:0b56b9ab` · L841–885 · uses [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`bijective_pow_of_ne_one_of_prime_finrank`](../Defs.lean/13-bijective_pow_of_ne_one_of_prime_finrank.md#frag-c8c87dca), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`adeleMap_gal_pow`](../../Hilbert90/UnitaryGroups.lean/14-adeleMap_gal_pow.md#frag-fad87fd8), [`adeleMap_pow_finrank_eq_one`](../CommutingHeckeFamilies.lean/12-adeleMap_pow_finrank_eq_one.md#frag-34b0cff3), [`intAdeleMap`](26-intAdeleMap.md#frag-b37b1b07), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

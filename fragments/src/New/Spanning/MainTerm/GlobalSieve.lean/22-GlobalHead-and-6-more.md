@@ -44,12 +44,15 @@ content_hash: 3d7ee18d4b08
 
 **Depends on:**
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`unitOrOne`, `padTuple`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-2cc38518) · `src/Lib/General/Measure/IntegralOperators.lean`
 - [`SieveSystem`](../SieveSystem.lean/04-SieveSystem.md#frag-99289dff) · `src/New/Spanning/MainTerm/SieveSystem.lean`
 - [`ratToPlaces`, `Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-a7e71fdb) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 - [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`globalChar`](05-globalChar.md#frag-8a68dbdf)
 - [`realM`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-d33f8059) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`ratPoint`](07-frequencyDecay-and-1-more.md#frag-1b1ae7b2)
 - [`frameScaleSq`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`volÔ`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/04-volO.md#frag-a69b8f5b) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
@@ -57,6 +60,9 @@ content_hash: 3d7ee18d4b08
 **Used by:**
 - [`entryDensity`, `densitySum`](24-entryDensity-and-1-more.md#frag-cad1f332)
 - [`entryDensity_scaledEntry`](25-entryDensity_scaledEntry.md#frag-89b4f279)
+- [`entryDensity_nonneg`, `scaledHead_snoc`](26-scaledHead_snoc-and-1-more.md#frag-d70805ad)
+- [`lowerSemicontinuousAt_entryDensity`](27-lowerSemicontinuousAt_entryDensity.md#frag-296f0915)
+- [`densitySum_succ_le`](28-densitySum_succ_le.md#frag-ea6b7529)
 - [`re_le_of_last_entries_ne`](29-re_le_of_last_entries_ne.md#frag-ad8ace09)
 - [`re_sum_sum_le_densitySum_add`](30-re_sum_sum_le_densitySum_add.md#frag-cc9f0149)
 - [`densitySum_succ_le_mul_densitySum_add`](31-densitySum_succ_le_mul_densitySum_add.md#frag-5c4c6330)
@@ -64,9 +70,6 @@ content_hash: 3d7ee18d4b08
 - [`globalWeight`](43-globalWeight.md#frag-045ebe9b)
 - [`globalWeight_nonneg`](44-globalWeight_nonneg.md#frag-dad608a3)
 - [`sieve`](51-sieve.md#frag-aaf1ea06)
-- [`lowerSemicontinuousAt_entryDensity`](27-lowerSemicontinuousAt_entryDensity.md#frag-27ca2694)
-- [`entryDensity_nonneg`, `scaledHead_snoc`](26-scaledHead_snoc-and-1-more.md#frag-d70805ad)
-- [`densitySum_succ_le`](28-densitySum_succ_le.md#frag-ea6b7529)
 - [`boundsDecay_prod`](37-boundsDecay_prod.md#frag-7ad0ba41)
 - [`globalWeight_scaledHead`](45-globalWeight_scaledHead.md#frag-268ff2a6)
 - [`isIntegral_headProduct_and_norm_le`](46-isIntegral_headProduct_and_norm_le.md#frag-07bdfc39)
@@ -93,7 +96,7 @@ TODO(agent): one line saying what this block is.
 is a unit at every infinite place together with a unit of the product of the completions at `T`. -/
 abbrev GlobalHead : Type := ℕ → (InfinitePlace E → ℂˣ) × (LocProd T)ˣ
 ```
-<sub>`frag:ca9f1c34` · L521–523 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb)</sub>
+<sub>`frag:ca9f1c34` · L521–523 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +122,7 @@ noncomputable abbrev unitOrOneAtPlaces (x : (InfinitePlace E → ℂ) × LocProd
     (InfinitePlace E → ℂˣ) × (LocProd T)ˣ :=
   Prod.map (unitOrOne ∘ ·) unitOrOne x
 ```
-<sub>`frag:6ee44530` · L526–531 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`unitOrOne`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-2cc38518)</sub>
+<sub>`frag:6ee44530` · L526–531 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`unitOrOne`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-2cc38518)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -153,7 +156,7 @@ abbrev IsGlobalSieveSystem (n : ℕ) (J : ℕ → GlobalHead T → GlobalHead T 
       fun w : (LocProd T)ˣ ↦ ratToPlaces T (S.M : E)⁻¹ * ((w⁻¹ : (LocProd T)ˣ) : LocProd T))
     n J (S.globalChar T) En Λ β
 ```
-<sub>`frag:fa6966ff` · L534–547 · uses [`GlobalHead`](#frag-ca9f1c34), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`SieveSystem`](../SieveSystem.lean/04-SieveSystem.md#frag-99289dff), [`unitOrOneAtPlaces`](#frag-6ee44530), [`ratToPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-a7e71fdb), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`globalChar`](05-globalChar.md#frag-8a68dbdf)</sub>
+<sub>`frag:fa6966ff` · L534–547 · uses [`GlobalHead`](#frag-ca9f1c34), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`SieveSystem`](../SieveSystem.lean/04-SieveSystem.md#frag-99289dff), [`unitOrOneAtPlaces`](#frag-6ee44530), [`ratToPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-a7e71fdb), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`globalChar`](05-globalChar.md#frag-8a68dbdf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -182,7 +185,7 @@ def BoundsDecay (β : (InfinitePlace E → ℂ) × LocProd T → ℝ) (ε : ℝ)
     ∀ X : Finset E, (∀ y ∈ X, y ≠ 0) → (∀ y ∈ X, y ∈ ratIntegralOff T) →
       ∑ y ∈ X, β (ratPoint T (fun v : InfinitePlace E ↦ c v / S.frameScaleSq v a) y) ≤ ε
 ```
-<sub>`frag:b929e84f` · L550–558 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`realM`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-d33f8059), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b), [`ratPoint`](07-frequencyDecay-and-1-more.md#frag-1b1ae7b2), [`frameScaleSq`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013)</sub>
+<sub>`frag:b929e84f` · L550–558 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`realM`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-d33f8059), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`Filling.ratIntegralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-d711082b), [`ratPoint`](07-frequencyDecay-and-1-more.md#frag-1b1ae7b2) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -206,7 +209,7 @@ TODO(agent): one line saying what this block is.
 noncomputable def scaledEntry (a : ℕ) (t : Eˣ) : (InfinitePlace E → ℂ) × LocProd T :=
   ratPoint T (fun v : InfinitePlace E ↦ (S.frameScaleSq v a : ℂ)) (t : E)
 ```
-<sub>`frag:e4c942c4` · L561–564 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`ratPoint`](07-frequencyDecay-and-1-more.md#frag-1b1ae7b2), [`frameScaleSq`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013)</sub>
+<sub>`frag:e4c942c4` · L561–564 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ratPoint`](07-frequencyDecay-and-1-more.md#frag-1b1ae7b2), [`frameScaleSq`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -230,7 +233,7 @@ at the infinite places and at `T`. -/
 noncomputable def scaledHead {A : Finset Eˣ} {i : ℕ} (p : Fin i → A) (t : Eˣ) : GlobalHead T :=
   fun a : ℕ ↦ unitOrOneAtPlaces T (S.scaledEntry T a (padTuple (fun j : Fin i ↦ (p j : Eˣ)) t a))
 ```
-<sub>`frag:de5f7606` · L567–570 · uses [`GlobalHead`](#frag-ca9f1c34), [`unitOrOneAtPlaces`](#frag-6ee44530), [`scaledEntry`](#frag-e4c942c4), [`padTuple`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-ed7f21dc)</sub>
+<sub>`frag:de5f7606` · L567–570 · uses [`GlobalHead`](#frag-ca9f1c34), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`unitOrOneAtPlaces`](#frag-6ee44530), [`scaledEntry`](#frag-e4c942c4), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`padTuple`](../../../../Lib/General/Measure/IntegralOperators.lean/18-padTuple-and-1-more.md#frag-ed7f21dc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -254,7 +257,7 @@ divided by the Jacobian of the scaling at the infinite places. -/
 noncomputable def poissonConst (a : ℕ) : ℝ :=
   volÔ E / ∏ v : InfinitePlace E, S.frameScaleSq v a ^ 2
 ```
-<sub>`frag:b018be9f` · L573–576 · uses [`volÔ`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/04-volO.md#frag-a69b8f5b), [`frameScaleSq`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013)</sub>
+<sub>`frag:b018be9f` · L573–576 · uses [`volÔ`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/04-volO.md#frag-a69b8f5b), [`frameScaleSq`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

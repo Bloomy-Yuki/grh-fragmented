@@ -41,8 +41,8 @@ content_hash: 8d295ff14b05
 **Source:** [`src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean` L80–108](../../../../../../src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean#L80-L108) · **File overview:** [ReciprocityComponentBounds.lean](README.md)
 
 **Depends on:**
-- [`vanishingCocycles`](../../../GaloisRep/Main/SelmerModules.lean/15-vanishingCocycles.md#frag-f82edd93) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`Ω`, `ClosurePlace`, `decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`vanishingCocycles`](../../../GaloisRep/Main/SelmerModules.lean/15-vanishingCocycles.md#frag-f82edd93) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
@@ -80,7 +80,7 @@ private lemma apply_mul_of_mem_vanishingCocycles (hz : z ∈ vanishingCocycles �
     (g h : Gal(Ω/ℚ)) : z (g * h) = z g + (χ g).val • z h :=
   hz.2.1 g h
 ```
-<sub>`frag:fbe1fd6d` · L80–84 · uses [`vanishingCocycles`](../../../GaloisRep/Main/SelmerModules.lean/15-vanishingCocycles.md#frag-f82edd93), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e)</sub>
+<sub>`frag:fbe1fd6d` · L80–84 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`vanishingCocycles`](../../../GaloisRep/Main/SelmerModules.lean/15-vanishingCocycles.md#frag-f82edd93)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +104,7 @@ private lemma isLocallyConstant_of_mem_vanishingCocycles (hz : z ∈ vanishingCo
     IsLocallyConstant z :=
   hz.1
 ```
-<sub>`frag:db95457f` · L87–90 · uses [`vanishingCocycles`](../../../GaloisRep/Main/SelmerModules.lean/15-vanishingCocycles.md#frag-f82edd93)</sub>
+<sub>`frag:db95457f` · L87–90 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`vanishingCocycles`](../../../GaloisRep/Main/SelmerModules.lean/15-vanishingCocycles.md#frag-f82edd93)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +128,7 @@ private lemma apply_eq_zero_of_mem_vanishingCocycles (hz : z ∈ vanishingCocycl
     {g : Gal(Ω/ℚ)} (hg : g ∈ s) : z g = 0 :=
   hz.2.2 g hg
 ```
-<sub>`frag:1de9f9eb` · L93–96 · uses [`vanishingCocycles`](../../../GaloisRep/Main/SelmerModules.lean/15-vanishingCocycles.md#frag-f82edd93), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e)</sub>
+<sub>`frag:1de9f9eb` · L93–96 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`vanishingCocycles`](../../../GaloisRep/Main/SelmerModules.lean/15-vanishingCocycles.md#frag-f82edd93)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,6 +36,8 @@ content_hash: fc2fcde25001
 **Source:** [`src/New/Determinant/Chain/Moduli.lean` L144–149](../../../../../../src/New/Determinant/Chain/Moduli.lean#L144-L149) · **File overview:** [Moduli.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
 **Used by:**
@@ -82,7 +84,7 @@ twists `ϑ`, with `Q` the modulus of `ϑ` and with a real `C` and an integer `k`
 def HasAbsUpToNormPower : Prop :=
   ∃ (C : ℝ) (k : ℤ), ∀ ϑ : D.MFoldTwist, ‖c ϑ‖ ^ 2 = C * (ϑ.normQ : ℝ) ^ k * f ϑ ^ 2
 ```
-<sub>`frag:e4c02c0c` · L144–149 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9)</sub>
+<sub>`frag:e4c02c0c` · L144–149 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

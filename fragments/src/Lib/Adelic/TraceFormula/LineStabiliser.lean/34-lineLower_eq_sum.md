@@ -37,6 +37,7 @@ content_hash: dde7cdbf1ce1
 
 **Depends on:**
 - [`ResField`, `LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`lineStabilizer`, `lineElement`, `hyperplaneStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78)
 - [`lineLower`](24-lineHecke-and-6-more.md#frag-ffa36aa3)
@@ -77,7 +78,7 @@ lemma lineLower_eq_sum [Fintype (ResField w)] [DecidableEq (ResField w)]
     (hy : y ∈ levelSpace ρ (lineStabilizer w i)) :
     lineLower i ρ y = ∑ z : n → ResField w with z i = 1, ρ (lowerCosetRep i z) y := by
 ```
-<sub>`frag:04b114fb` · L681–687 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`lineLower`](24-lineHecke-and-6-more.md#frag-ffa36aa3), [`lowerCosetRep`](17-raiseCosetRep-and-1-more.md#frag-b2c887a5)</sub>
+<sub>`frag:04b114fb` · L681–687 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`lineLower`](24-lineHecke-and-6-more.md#frag-ffa36aa3), [`lowerCosetRep`](17-raiseCosetRep-and-1-more.md#frag-b2c887a5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +122,7 @@ TODO(agent): one line saying what this block is.
   exact heckeCoset_eq_sum hy (fun z hz ↦ lowerCosetRep_mem_doubleCoset (mem_filter.1 hz).2)
     (by simpa using fun z hz z' ↦ h_inj z z' hz) (by simpa using h_cover)
 ```
-<sub>`frag:3a756ed6` · L689–712 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`lowerCosetRep`](17-raiseCosetRep-and-1-more.md#frag-b2c887a5), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`lowerCosetRep_inv_mul_mem_lineStabilizer_iff`](23-lowerCosetRep_inv_mul_mem_lineStabilizer_iff.md#frag-7cd069dd), [`liftMatrix`](15-liftMatrix.md#frag-6d963114), [`col_reduceGL_liftMatrix_updateCol`](18-reduceGL_liftMatrix_updateRow-and-2-more.md#frag-3b343255), [`eq_of_eq_smul_of_apply_eq_one`](21-eq_of_eq_smul_of_apply_eq_one.md#frag-7d41007d), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) +11 more</sub>
+<sub>`frag:3a756ed6` · L689–712 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`lowerCosetRep`](17-raiseCosetRep-and-1-more.md#frag-b2c887a5), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`lowerCosetRep_inv_mul_mem_lineStabilizer_iff`](23-lowerCosetRep_inv_mul_mem_lineStabilizer_iff.md#frag-7cd069dd), [`liftMatrix`](15-liftMatrix.md#frag-6d963114), [`col_reduceGL_liftMatrix_updateCol`](18-reduceGL_liftMatrix_updateRow-and-2-more.md#frag-3b343255), [`eq_of_eq_smul_of_apply_eq_one`](21-eq_of_eq_smul_of_apply_eq_one.md#frag-7d41007d) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

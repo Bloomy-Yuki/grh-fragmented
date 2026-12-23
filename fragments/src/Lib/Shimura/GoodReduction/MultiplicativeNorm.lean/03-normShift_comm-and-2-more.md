@@ -39,6 +39,8 @@ content_hash: 33d7159fcfe3
 **Source:** [`src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean` L79–103](../../../../../../src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean#L79-L103) · **File overview:** [MultiplicativeNorm.lean](README.md)
 
 **Depends on:**
+- [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`normShift`, `multiplier`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`ThetaTori.normalizedShift`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`isAppellHumbert`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
@@ -83,7 +85,7 @@ lemma normShift_comm (x y : V) :
   simp [normalizedShift, h.isAppellHumbert.thetaShift_comm x]
   module
 ```
-<sub>`frag:70b50a27` · L79–93 · uses [`normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca), [`ThetaTori.normalizedShift`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6), [`isAppellHumbert`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f)</sub>
+<sub>`frag:70b50a27` · L79–93 · uses [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca), [`ThetaTori.normalizedShift`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6), [`isAppellHumbert`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +107,7 @@ TODO(agent): one line saying what this block is.
 lemma multiplier_sq (l : V) (hl : l ∈ L) : h.multiplier l ^ 2 = 1 :=
   h.isAppellHumbert.exp_riemannForm_pow_eq_one (nsmul_mem (h.map_mem β l hl) 1) (nsmul_mem hl 1)
 ```
-<sub>`frag:75fb706c` · L96–97 · uses [`multiplier`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-dcac8d20), [`isAppellHumbert`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f)</sub>
+<sub>`frag:75fb706c` · L96–97 · uses [`multiplier`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-dcac8d20), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`isAppellHumbert`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +131,7 @@ lemma isAmpleType : IsAmpleType B h.multiplier where
   isPosRiemann := isPosRiemann_of_re_pos h.pos
   finite_order := ⟨2, two_ne_zero, h.multiplier_sq⟩
 ```
-<sub>`frag:578d184d` · L100–103 · uses [`IsAmpleType`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-7bd6e9a9), [`multiplier`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-dcac8d20), [`isAppellHumbert`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f), [`isPosRiemann_of_re_pos`](../../ComplexTheta/AppellHumbertData.lean/14-thetaShift_zero-and-4-more.md#frag-405e150d), [`multiplier_sq`](#frag-75fb706c)</sub>
+<sub>`frag:578d184d` · L100–103 · uses [`IsAmpleType`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-7bd6e9a9), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`multiplier`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-dcac8d20), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`isAppellHumbert`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f), [`isPosRiemann_of_re_pos`](../../ComplexTheta/AppellHumbertData.lean/14-thetaShift_zero-and-4-more.md#frag-405e150d), [`multiplier_sq`](#frag-75fb706c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

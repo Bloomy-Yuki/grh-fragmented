@@ -40,6 +40,7 @@ content_hash: 2b7b0610d352
 - [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`varpiValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`formalParam`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/04-formalParam.md#frag-c7b24b54) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`New.seriesToCp`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 - [`piPrimeInt`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/20-piPrimeInt.md#frag-fdc0cb97) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`primeNorm`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
@@ -85,7 +86,7 @@ lemma CMLattice.exists_exponentSeries_tsum_of_ramified {ϖ : ℂ_[p]} {Y : (valR
         (if (x.1 : ℕ) = 0 then if x.2 = 0 then l * half else l else 2 * l) •
           (X ^ p ^ (x.1 : ℕ) * X) ^ p ^ x.2 := by
 ```
-<sub>`frag:35e64549` · L711–727 · uses [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`varpiValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a), [`formalParam`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/04-formalParam.md#frag-c7b24b54), [`New.seriesToCp`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`piPrimeInt`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/20-piPrimeInt.md#frag-fdc0cb97), [`primeNorm`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`exponentSeries`](12-negLogThetaPart-and-1-more.md#frag-389fb242)</sub>
+<sub>`frag:35e64549` · L711–727 · uses [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`varpiValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a), [`formalParam`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/04-formalParam.md#frag-c7b24b54), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`New.seriesToCp`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`piPrimeInt`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/20-piPrimeInt.md#frag-fdc0cb97), [`primeNorm`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`exponentSeries`](12-negLogThetaPart-and-1-more.md#frag-389fb242)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +125,7 @@ TODO(agent): one line saying what this block is.
   rw [(hasSum_primePowerSeries_univ_sq_sub hp_ne_two h_half l).tsum_eq]
   exact dvd_sub_smul_of_dvd_sub hΞ_congr (by rwa [sub_sub_sub_cancel_right])
 ```
-<sub>`frag:ce028f63` · L729–747 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`chiK_eq_zero_of_ramified`](07-chiK_eq_zero_of_ramified-and-2-more.md#frag-728c80a7), [`primeNorm`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`ne_two_of_chiK_ne_one`](../FrobeniusCongruence.lean/02-ne_two_of_chiK_ne_one-and-2-more.md#frag-ca6a1f2d), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`primePowerSeries`](../../../../Lib/General/Algebra/SeriesCongruences.lean/02-primePowerSeries.md#frag-b61ec7dc), [`piPrimeInt`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/20-piPrimeInt.md#frag-fdc0cb97), [`C_dvd_sq_sub_primePowerSeries_univ_sq`](31-C_dvd_sq_sub_primePowerSeries_univ_sq.md#frag-a058cc1f) +7 more</sub>
+<sub>`frag:ce028f63` · L729–747 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`chiK_eq_zero_of_ramified`](07-chiK_eq_zero_of_ramified-and-2-more.md#frag-728c80a7), [`primeNorm`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`ne_two_of_chiK_ne_one`](../FrobeniusCongruence.lean/02-ne_two_of_chiK_ne_one-and-2-more.md#frag-ca6a1f2d), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`primePowerSeries`](../../../../Lib/General/Algebra/SeriesCongruences.lean/02-primePowerSeries.md#frag-b61ec7dc), [`piPrimeInt`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/20-piPrimeInt.md#frag-fdc0cb97), [`C_dvd_sq_sub_primePowerSeries_univ_sq`](31-C_dvd_sq_sub_primePowerSeries_univ_sq.md#frag-a058cc1f) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

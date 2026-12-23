@@ -37,6 +37,7 @@ content_hash: 6674819ec1e0
 
 **Depends on:**
 - [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)
+- [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
 - [`heisenbergOp`, `vacElem`, `valueAt`](19-heisenbergOp-and-2-more.md#frag-34239bae)
 - [`Model.integrable`](15-add_apply-and-6-more.md#frag-b3e7e264)
 - [`New.strongIntegral`](../../../General/Analysis/HolomorphicIntegrals.lean/02-New.strongIntegral.md#frag-42e0ccae) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
@@ -46,6 +47,7 @@ content_hash: 6674819ec1e0
 
 **Used by:**
 - [`OrthogonalSum.exists_restriction`](../WeilOperators.lean/32-OrthogonalSum.exists_restriction.md#frag-6e578590) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`IsAdapted.exists_apply_zero_omega_integrated_eq`](../../MixedModel/RealTheta.lean/18-IsAdapted.exists_apply_zero_omega_integrated_eq.md#frag-a5f75906) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`exists_zeroTerm`](../../MixedModel/ZeroTerm.lean/03-exists_zeroTerm.md#frag-870fa522) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 <!-- /frag:links -->
 
@@ -66,7 +68,7 @@ lemma exists_lift {K : W → X} (hK : Continuous K) {C : ℝ} (hC : ∀ y : W, �
     ∃ L : Model H →L[ℂ] X, ∀ (M : X →L[ℂ] Y) (N : Model H →L[ℂ] Y),
       (∀ y : W, M (K y) = N (heisenbergOp y vacElem)) → ∀ v : Model H, M (L v) = N v := by
 ```
-<sub>`frag:003361c1` · L734–740 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`heisenbergOp`](19-heisenbergOp-and-2-more.md#frag-34239bae), [`vacElem`](19-heisenbergOp-and-2-more.md#frag-f1961696)</sub>
+<sub>`frag:003361c1` · L734–740 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`heisenbergOp`](19-heisenbergOp-and-2-more.md#frag-34239bae), [`vacElem`](19-heisenbergOp-and-2-more.md#frag-f1961696)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +97,7 @@ TODO(agent): one line saying what this block is.
   rw [strongIntegral_apply _ _ h_int, ← M.integral_comp_comm (h_int v), map_eq_integral]
   exact integral_congr_ae (.of_forall h_point)
 ```
-<sub>`frag:1794f8e2` · L742–750 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`valueAt`](19-heisenbergOp-and-2-more.md#frag-6a847983), [`Model.integrable`](15-add_apply-and-6-more.md#frag-b3e7e264), [`New.strongIntegral`](../../../General/Analysis/HolomorphicIntegrals.lean/02-New.strongIntegral.md#frag-42e0ccae), [`heisenbergOp`](19-heisenbergOp-and-2-more.md#frag-34239bae), [`vacElem`](19-heisenbergOp-and-2-more.md#frag-f1961696), [`valueAt_apply`](22-valueAt_apply-and-2-more.md#frag-f6f7f656), [`New.strongIntegral_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/05-New.strongIntegral_apply-and-1-more.md#frag-2e294b7b) +1 more</sub>
+<sub>`frag:1794f8e2` · L742–750 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`valueAt`](19-heisenbergOp-and-2-more.md#frag-6a847983), [`Model.integrable`](15-add_apply-and-6-more.md#frag-b3e7e264), [`New.strongIntegral`](../../../General/Analysis/HolomorphicIntegrals.lean/02-New.strongIntegral.md#frag-42e0ccae), [`heisenbergOp`](19-heisenbergOp-and-2-more.md#frag-34239bae), [`vacElem`](19-heisenbergOp-and-2-more.md#frag-f1961696), [`valueAt_apply`](22-valueAt_apply-and-2-more.md#frag-f6f7f656) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

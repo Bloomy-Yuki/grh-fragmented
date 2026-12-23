@@ -39,10 +39,14 @@ content_hash: 8b3851101663
 **Depends on:**
 - [`valueFieldPoints`](../Modules.lean/12-valueFieldPoints.md#frag-ee0a8f78) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`frobKisinAinf`, `kisinModule`](../Modules.lean/13-kisinModule-and-9-more.md#frag-481c0133) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`Frame`](08-Frame.md#frag-c5f5b98d)
 - [`nonempty_frame`](09-nonempty_frame.md#frag-ff508ede)
+- [`span_phi_pow_smul_n_eq_valueFieldPoints`](26-span_phi_pow_smul_n_eq_valueFieldPoints.md#frag-defd8f39)
+- [`span_n_eq_kisinModule`](27-linearIndependent_n-and-2-more.md#frag-04748b2c)
 - [`smul_eq_val_smul`](../Modules.lean/20-mem_letterPart_iff_mulZeta-and-2-more.md#frag-e99e92f8) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`frobGroup_smul_smul`](../Modules.lean/10-frobGroup_smul_smul.md#frag-3b4cd8af) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`coe_phi_pow`](../Charts.lean/34-coe_phi_pow.md#frag-70745911) · `src/Lib/PadicHodge/Kisin/Charts.lean`
@@ -69,7 +73,7 @@ lemma valueFieldPoints_frobKisinAinf_eq_span (l : ℕ) :
     L.valueFieldPoints (L.frobKisinAinf l) =
       span k.S ((fun y : L.Ambient ↦ φ ^ l • y) '' (L.kisinModule : Set L.Ambient)) := by
 ```
-<sub>`frag:7d56a808` · L872–878 · uses [`valueFieldPoints`](../Modules.lean/12-valueFieldPoints.md#frag-ee0a8f78), [`frobKisinAinf`](../Modules.lean/13-kisinModule-and-9-more.md#frag-481c0133), [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`kisinModule`](../Modules.lean/13-kisinModule-and-9-more.md#frag-ae7954d1)</sub>
+<sub>`frag:7d56a808` · L872–878 · uses [`valueFieldPoints`](../Modules.lean/12-valueFieldPoints.md#frag-ee0a8f78), [`frobKisinAinf`](../Modules.lean/13-kisinModule-and-9-more.md#frag-481c0133), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`kisinModule`](../Modules.lean/13-kisinModule-and-9-more.md#frag-ae7954d1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +102,7 @@ TODO(agent): one line saying what this block is.
     refine (mem_span_range_iff_exists_fun k.S).mpr ⟨fun i ↦ (k.φ ^ l) (c i), ?_⟩
     simp only [smul_sum, smul_eq_val_smul, frobGroup_smul_smul, Chart.coe_phi_pow, phi_pow_smul]
 ```
-<sub>`frag:10b34125` · L880–888 · uses [`Frame`](08-Frame.md#frag-c5f5b98d), [`nonempty_frame`](09-nonempty_frame.md#frag-ff508ede), [`smul_eq_val_smul`](../Modules.lean/20-mem_letterPart_iff_mulZeta-and-2-more.md#frag-e99e92f8), [`frobGroup_smul_smul`](../Modules.lean/10-frobGroup_smul_smul.md#frag-3b4cd8af), [`coe_phi_pow`](../Charts.lean/34-coe_phi_pow.md#frag-70745911), [`FrobGroup.phi_pow_smul`](../KummerChartExistence.lean/06-phi_smul_oFlat-and-4-more.md#frag-e34223e0)</sub>
+<sub>`frag:10b34125` · L880–888 · uses [`Frame`](08-Frame.md#frag-c5f5b98d), [`nonempty_frame`](09-nonempty_frame.md#frag-ff508ede), [`span_phi_pow_smul_n_eq_valueFieldPoints`](26-span_phi_pow_smul_n_eq_valueFieldPoints.md#frag-defd8f39), [`span_n_eq_kisinModule`](27-linearIndependent_n-and-2-more.md#frag-04748b2c), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`smul_eq_val_smul`](../Modules.lean/20-mem_letterPart_iff_mulZeta-and-2-more.md#frag-e99e92f8), [`frobGroup_smul_smul`](../Modules.lean/10-frobGroup_smul_smul.md#frag-3b4cd8af) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

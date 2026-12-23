@@ -38,13 +38,16 @@ content_hash: 4dcb8729a96c
 
 **Depends on:**
 - [`ProdRing`](../../Descent/TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`GenericRing`](02-GenericRing.md#frag-0114f308)
 - [`isLeftRegular_p`](../../Descent/TestCovers.lean/05-isLeftRegular_p.md#frag-af6443d4) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 
 **Used by:**
+- [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`hasZariskiDescent_genericOver`](27-hasZariskiDescent_genericOver.md#frag-a18c2313)
 - [`PadicTest.bijective_generic_points`](../../Primitive/ComparisonTheorem.lean/02-PadicTest.bijective_generic_points.md#frag-ab4ba887) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 - [`PadicTest.bijective_locConstAlg_map_algebraMap`](../../Primitive/PeriodCoefficients.lean/16-PadicTest.bijective_locConstAlg_map_algebraMap.md#frag-594b6a6a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`PadicTest.le_ker_of_tiltNearZeros_le_ker`](../../Primitive/PeriodCoefficients.lean/20-PadicTest.le_ker_of_tiltNearZeros_le_ker.md#frag-645c76bb) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-0f710823"></a>
@@ -68,7 +71,7 @@ lemma eq_zero_of_algebraMap_genericRing (x : c.ProdRing)
 
 end New.Variety.PadicTest
 ```
-<sub>`frag:0f710823` · L46–56 · uses [`ProdRing`](../../Descent/TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654), [`GenericRing`](02-GenericRing.md#frag-0114f308), [`isLeftRegular_p`](../../Descent/TestCovers.lean/05-isLeftRegular_p.md#frag-af6443d4)</sub>
+<sub>`frag:0f710823` · L46–56 · uses [`ProdRing`](../../Descent/TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`GenericRing`](02-GenericRing.md#frag-0114f308), [`isLeftRegular_p`](../../Descent/TestCovers.lean/05-isLeftRegular_p.md#frag-af6443d4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

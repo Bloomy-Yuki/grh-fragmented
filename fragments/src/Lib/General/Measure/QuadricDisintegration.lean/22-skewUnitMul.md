@@ -37,6 +37,7 @@ content_hash: ea819adf6c50
 
 **Depends on:**
 - [`Floors.IsHermitianUnit`](../../LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
+- [`Place`](03-Place.md#frag-afd32028)
 
 **Used by:**
 - [`skewUnitMul_eq_skewOfLevel`](../../../DiscreteSeries/Bruhat/FloorFibre.lean/09-skewUnitMul_eq_skewOfLevel.md#frag-e94ec4da) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
@@ -63,7 +64,7 @@ is a diagonal entry of a matrix of class `IsHermitianUnit` (hermitian and invert
       skewAdjoint A :=
   ⟨P.skewUnit * Γ, by simp [skewAdjoint, star_skewUnit, hΓ]⟩
 ```
-<sub>`frag:3b5afcc8` · L419–424 · uses [`Floors.IsHermitianUnit`](../../LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40)</sub>
+<sub>`frag:3b5afcc8` · L419–424 · uses [`Floors.IsHermitianUnit`](../../LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Place`](03-Place.md#frag-afd32028)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,16 +38,20 @@ content_hash: 2293b592c595
 
 **Depends on:**
 - [`IsPairingKernel`](03-IsPairingKernel.md#frag-918c307d)
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form.G`, `Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`partialCorrelation`](02-FloorMassLe-and-1-more.md#frag-530ae8c5)
-- [`Shape.Form.besselU`, `Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`partialUnitriangularGroup_add_two_eq_besselU`, `partialUnitriangularGroup_anti`, `unipotentBelow_eq_besselU`, `floorGroup_anti`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-c563c8f6) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
-- [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357) · `src/New/Spanning/Frames/Levels.lean`
 - [`lintegral_floorMeasure_mul_right`](../Levels.lean/21-lintegral_floorMeasure_mul_right.md#frag-dfbaade8) · `src/New/Spanning/Frames/Levels.lean`
 - [`partialCorrelation_eq_integral_floorMeasure`](25-partialCorrelation_eq_integral_floorMeasure.md#frag-124a8b81)
 
 **Used by:**
+- [`PlaceData.integrable_and_integral_succ_eq_mul_floorForm`](../Densities.lean/20-PlaceData.integrable_and_integral_succ_eq_mul_floorForm.md#frag-959df6bb) · `src/New/Spanning/Frames/Densities.lean`
+- [`Gauge.formIntegrandL1Norm_sq_le_of_heads`](../Gains.lean/22-Gauge.formIntegrandL1Norm_sq_le_of_heads.md#frag-5d994a7c) · `src/New/Spanning/Frames/Gains.lean`
 - [`fixesLeft_weightedSquare_and_eq_zero`](../OneFrame.lean/05-fixesLeft_weightedSquare_and_eq_zero.md#frag-c5639146) · `src/New/Spanning/Frames/OneFrame.lean`
 - [`correlation_plancherel`](../QuadricPlancherel.lean/07-correlation_plancherel.md#frag-7aa16dbc) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 <!-- /frag:links -->
@@ -68,7 +72,7 @@ lemma partialCorrelation_mul_left (hk : F.IsPairingKernel j k d) (hl : j ≤ l)
     (hs : s ∈ partialUnitriangularGroup l ⊓ floorGroup j) :
     F.partialCorrelation l k (s * g) (s * y) = F.partialCorrelation l k g y := by
 ```
-<sub>`frag:4437cc4b` · L568–573 · uses [`IsPairingKernel`](03-IsPairingKernel.md#frag-918c307d), [`partialCorrelation`](02-FloorMassLe-and-1-more.md#frag-530ae8c5)</sub>
+<sub>`frag:4437cc4b` · L568–573 · uses [`IsPairingKernel`](03-IsPairingKernel.md#frag-918c307d), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`partialCorrelation`](02-FloorMassLe-and-1-more.md#frag-530ae8c5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +129,7 @@ end New.Floors.PlaceData
 
 end
 ```
-<sub>`frag:615d49d2` · L575–611 · uses [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5), [`partialUnitriangularGroup_add_two_eq_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-c563c8f6), [`partialUnitriangularGroup_anti`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-e4eda5e6), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`unipotentBelow_eq_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-b5e9cea4), [`partialCorrelation`](02-FloorMassLe-and-1-more.md#frag-530ae8c5), [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) +4 more</sub>
+<sub>`frag:615d49d2` · L575–611 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5), [`partialUnitriangularGroup_add_two_eq_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-c563c8f6), [`partialUnitriangularGroup_anti`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-e4eda5e6), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`unipotentBelow_eq_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-b5e9cea4) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

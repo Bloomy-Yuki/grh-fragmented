@@ -37,6 +37,7 @@ content_hash: d466373537dc
 
 **Depends on:**
 - [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d)
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`, `toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 
@@ -59,7 +60,7 @@ members span their space over `ℝ`. -/
 lemma span_eq_top_of_span_archCoords {S : Set (n → E)}
     (h_span : span ℝ (V.archCoords '' S) = ⊤) : span E S = ⊤ := by
 ```
-<sub>`frag:348d133c` · L871–875 · uses [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d)</sub>
+<sub>`frag:348d133c` · L871–875 · uses [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +99,7 @@ TODO(agent): one line saying what this block is.
     simp [h_extend, LinearMap.mem_ker.1 (hφ (subset_span hξ))]
   exact hφ_ne (LinearMap.ext fun ξ ↦ by simpa [hψ] using (h_extend ξ).symm)
 ```
-<sub>`frag:fd68c7d2` · L877–895 · uses [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
+<sub>`frag:fd68c7d2` · L877–895 · uses [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

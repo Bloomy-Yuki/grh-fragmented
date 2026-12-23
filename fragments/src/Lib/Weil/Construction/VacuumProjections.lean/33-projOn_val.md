@@ -37,7 +37,8 @@ content_hash: 55314d3f4910
 
 **Depends on:**
 - [`𝒮`, `finCoord`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝔸`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`boxIndicator`, `integralBox`](../../MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`exists_rho_vacElem_eq_integrated`](29-exists_rho_vacElem_eq_integrated.md#frag-e2ec28b9)
@@ -71,7 +72,7 @@ lemma projOn_val (f : 𝒮 V) (y : n → 𝔸 E) :
   by_cases h_int : finCoord y ∈ integralBox n S.conjClosure <;>
     simp [projOn_finHeisenbergOp, h_int]
 ```
-<sub>`frag:78ff0a76` · L612–621 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600), [`boxIndicator`](../../MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`finCoord`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-910d6df3), [`exists_rho_vacElem_eq_integrated`](29-exists_rho_vacElem_eq_integrated.md#frag-e2ec28b9), [`val_eq_dataInner_rho_vacElem`](23-val_eq_dataInner_rho_vacElem.md#frag-8d6ba151), [`dataInner_projOn`](22-dataInner_projOn.md#frag-619a7001) +2 more</sub>
+<sub>`frag:78ff0a76` · L612–621 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`boxIndicator`](../../MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`finCoord`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-910d6df3), [`exists_rho_vacElem_eq_integrated`](29-exists_rho_vacElem_eq_integrated.md#frag-e2ec28b9) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

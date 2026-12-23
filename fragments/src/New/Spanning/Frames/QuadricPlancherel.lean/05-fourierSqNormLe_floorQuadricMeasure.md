@@ -37,10 +37,14 @@ content_hash: e95de67e60b5
 **Source:** [`src/New/Spanning/Frames/QuadricPlancherel.lean` L129–172](../../../../../../src/New/Spanning/Frames/QuadricPlancherel.lean#L129-L172) · **File overview:** [QuadricPlancherel.lean](README.md)
 
 **Depends on:**
-- [`Shape.BesselIndex`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.BesselIndex`, `Shape.n`, `Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FloorGroups.floorVolume`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/24-FloorGroups.floorVolume.md#frag-280ea19e) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`FourierSqNormLe`](../../../../Lib/DiscreteSeries/Bruhat/FourierKernels.lean/07-FourierSqNormLe.md#frag-e0aa6c91) · `src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean`
 - [`Shape.Form.splitGram`, `Floors.hyperbolicGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
+- [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`FreeIndex`, `blockRank`, `freeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c) · `src/New/Spanning/Frames/Levels.lean`
 - [`FloorPairs`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/31-FloorPairs-and-1-more.md#frag-39c8b824) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`IsSolvedIn`](../../../../Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean/07-IsSolvedIn.md#frag-2b5b16e2) · `src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`
@@ -52,6 +56,7 @@ content_hash: e95de67e60b5
 - [`measurableSet_vecsOfSize`](../Correlations.lean/17-measurableSet_vecsOfSize.md#frag-e9d2bec8) · `src/New/Spanning/Frames/Correlations.lean`
 - [`mem_vecsOfSize_of_floorBasis_mulVec`](../QuadricVolumes.lean/02-mem_vecsOfSize_of_floorBasis_mulVec.md#frag-d4b69341) · `src/New/Spanning/Frames/QuadricVolumes.lean`
 - [`IsSolvedIn.fourierSqNormLe`](../../../../Lib/DiscreteSeries/Bruhat/FourierKernels.lean/24-IsSolvedIn.fourierSqNormLe.md#frag-ce1e77fd) · `src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean`
+- [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`volume_pow_mul_le`](../QuadricVolumes.lean/05-volume_pow_mul_le.md#frag-d8b8b1ba) · `src/New/Spanning/Frames/QuadricVolumes.lean`
 
 **Used by:**
@@ -78,7 +83,7 @@ lemma fourierSqNormLe_floorQuadricMeasure (ξ : Aˣ) {ρ : Measure (𝔰.BesselI
       (Γ.loss ^ (99 * 𝔰.n * (i + 6)) * Γ.loss ^ (99 * 𝔰.n * (j + 6)) *
         (P.kernelBound / P.modulus ξ) ^ Fintype.card F.FreeIndex) := by
 ```
-<sub>`frag:6b3e9671` · L129–138 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`FloorGroups.floorVolume`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/24-FloorGroups.floorVolume.md#frag-280ea19e), [`FourierSqNormLe`](../../../../Lib/DiscreteSeries/Bruhat/FourierKernels.lean/07-FourierSqNormLe.md#frag-e0aa6c91), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`FreeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c)</sub>
+<sub>`frag:6b3e9671` · L129–138 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FloorGroups.floorVolume`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/24-FloorGroups.floorVolume.md#frag-280ea19e), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`FourierSqNormLe`](../../../../Lib/DiscreteSeries/Bruhat/FourierKernels.lean/07-FourierSqNormLe.md#frag-e0aa6c91), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +136,7 @@ TODO(agent): one line saying what this block is.
   · -- the outer coordinates and one block cost `Λ ^ (99 n (l + 6))` at size `l + 4`
     grw [volume_pow_mul_le (j := i + 4), volume_pow_mul_le (j := j + 4)]
 ```
-<sub>`frag:928b2325` · L140–172 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`FloorGroups.floorVolume`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/24-FloorGroups.floorVolume.md#frag-280ea19e), [`FloorPairs`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/31-FloorPairs-and-1-more.md#frag-39c8b824), [`blockRank`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-f156b292), [`IsSolvedIn`](../../../../Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean/07-IsSolvedIn.md#frag-2b5b16e2), [`exists_isSolvedIn`](../QuadricVolumes.lean/04-exists_isSolvedIn.md#frag-4fd19cc1), [`freeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-a92174d5), [`exists_blocks`](../QuadricVolumes.lean/03-exists_blocks.md#frag-d1ae9889) +9 more</sub>
+<sub>`frag:928b2325` · L140–172 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FloorGroups.floorVolume`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/24-FloorGroups.floorVolume.md#frag-280ea19e), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`FloorPairs`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/31-FloorPairs-and-1-more.md#frag-39c8b824), [`blockRank`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-f156b292) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

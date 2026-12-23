@@ -37,6 +37,8 @@ content_hash: 32ba22ebb526
 **Source:** [`src/New/Determinant/AuxiliaryForms/Turns.lean` L736–757](../../../../../../src/New/Determinant/AuxiliaryForms/Turns.lean#L736-L757) · **File overview:** [Turns.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`gridChar`](../PathData.lean/10-gridKernel-and-2-more.md#frag-9fddc4d7) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
@@ -74,7 +76,7 @@ lemma gridChar_mul_gridChar_eq_rankTwist (z : Bool) (ha : a < D.m) (hb : b < D.m
       rankTwist ((squarePair ha hb).character * ϑ.toAutChar ^ ((if z then a else b) + 1))
         (D.GridIndex z a (b + 1) ⊕ D.GridIndex z (a + 1) b) := by
 ```
-<sub>`frag:b8363dbe` · L736–748 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`gridChar`](../PathData.lean/10-gridKernel-and-2-more.md#frag-9fddc4d7), [`rankTwist`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`squarePair`](23-squarePair.md#frag-611c0c83)</sub>
+<sub>`frag:b8363dbe` · L736–748 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`gridChar`](../PathData.lean/10-gridKernel-and-2-more.md#frag-9fddc4d7), [`rankTwist`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`squarePair`](23-squarePair.md#frag-611c0c83)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ TODO(agent): one line saying what this block is.
     Bool.cond_false, Bool.not_true, Bool.not_false, Bool.toNat_true, Bool.toNat_false, ite_true,
     ite_false, Bool.false_eq_true, pow_add] <;> ac_rfl
 ```
-<sub>`frag:d4638675` · L750–757 · uses [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`card_gridIndex`](../../../UpperBound/Objects/Parameters.lean/11-card_gridIndex-and-1-more.md#frag-0956a170), [`rankTwist`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`squarePair`](23-squarePair.md#frag-611c0c83), [`gridChar`](../PathData.lean/10-gridKernel-and-2-more.md#frag-9fddc4d7), [`liftChar`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-88c5ea09), [`TameChar.pow`](../../../Reduction/Data/LevelAndTwists.lean/22-TameChar.pow.md#frag-a92f2139), [`TameChar.one`](../../../Reduction/Data/LevelAndTwists.lean/19-instance-Coe-D.Twist-D.TameChar-and-2-more.md#frag-ba4e0e8a)</sub>
+<sub>`frag:d4638675` · L750–757 · uses [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`card_gridIndex`](../../../UpperBound/Objects/Parameters.lean/11-card_gridIndex-and-1-more.md#frag-0956a170), [`rankTwist`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`squarePair`](23-squarePair.md#frag-611c0c83), [`gridChar`](../PathData.lean/10-gridKernel-and-2-more.md#frag-9fddc4d7), [`liftChar`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-88c5ea09) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

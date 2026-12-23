@@ -39,6 +39,8 @@ content_hash: f309104aaf59
 
 **Depends on:**
 - [`New.Exchange.HasDeepLevelSizes`](03-New.Exchange.HasDeepLevelSizes.md#frag-86849234)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
 - [`New.Exchange.HasDeepLevelSizes.pow_places_le_div`](05-New.Exchange.HasDeepLevelSizes.pow_places_le_div.md#frag-83054aa6)
@@ -69,7 +71,7 @@ lemma New.Exchange.HasDeepLevelSizes.sixteen_le
     (h_size : Exchange.HasDeepLevelSizes D n A L N β m) : 16 ≤ β :=
   h_size.rank_pow_le.trans' (mod_cast by lia)
 ```
-<sub>`frag:6cfae239` · L155–164 · uses [`New.Exchange.HasDeepLevelSizes`](03-New.Exchange.HasDeepLevelSizes.md#frag-86849234)</sub>
+<sub>`frag:6cfae239` · L155–164 · uses [`New.Exchange.HasDeepLevelSizes`](03-New.Exchange.HasDeepLevelSizes.md#frag-86849234), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +98,7 @@ lemma New.Exchange.HasDeepLevelSizes.beta_le_m (h_size : Exchange.HasDeepLevelSi
   have hA : N < A := h_size.exponent_lt
   exact (le_self_pow₀ one_le (by lia)).trans h_size.pow_le
 ```
-<sub>`frag:066f0003` · L167–173 · uses [`New.Exchange.HasDeepLevelSizes`](03-New.Exchange.HasDeepLevelSizes.md#frag-86849234), [`New.Exchange.HasDeepLevelSizes.sixteen_le`](#frag-6cfae239)</sub>
+<sub>`frag:066f0003` · L167–173 · uses [`New.Exchange.HasDeepLevelSizes`](03-New.Exchange.HasDeepLevelSizes.md#frag-86849234), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Exchange.HasDeepLevelSizes.sixteen_le`](#frag-6cfae239)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

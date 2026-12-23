@@ -37,6 +37,7 @@ content_hash: 957441eb0206
 
 **Depends on:**
 - [`OC`](../AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
+- [`OFlat`](03-FrobGal-and-5-more.md#frag-ad08605d)
 
 **Used by:**
 - [`eventually_coeff_smul_eq`](../../ArtinSchreierSequence.lean/04-eventually_coeff_smul_eq.md#frag-3f832322) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
@@ -56,7 +57,7 @@ content_hash: 957441eb0206
 /-- For n ∈ ℕ and x in O^♭, the untilt (x^{1/p^n})^♯ in O_C of the p^n-th root of x. -/
 def OFlat.untiltRoot : OC := untilt ((frobeniusEquiv (PreTilt OC p) p).symm^[n] x)
 ```
-<sub>`frag:c7d380d9` · L372–373 · uses [`OC`](../AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc)</sub>
+<sub>`frag:c7d380d9` · L372–373 · uses [`OC`](../AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`OFlat`](03-FrobGal-and-5-more.md#frag-ad08605d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,12 +36,15 @@ content_hash: 694dfdb4e7a5
 **Source:** [`src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean` L742–777](../../../../../../src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean#L742-L777) · **File overview:** [AppellHumbertData.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)
 - [`differentiable_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-afa3dce7)
+- [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806)
 - [`IsAppellHumbert.isCompact_range_norm_thetaShift`](39-IsAppellHumbert.isCompact_range_norm_thetaShift.md#frag-0db61a22)
 
 **Used by:**
 - [`sections_zero_le_const`](../../../CM/Sigma/ThetaSections.lean/40-sections_zero_le_const.md#frag-51343948) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`IsAppellHumbert.eq_exp_of_ne_zero`](41-IsAppellHumbert.eq_exp_of_ne_zero.md#frag-5074819b)
+- [`ThetaTori.PeriodMap.multiplier_eq_of_pullback`](../../Uniformisation/TorusModel.lean/03-ThetaTori.PeriodMap.multiplier_eq_of_pullback.md#frag-901e1811) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-1477e399"></a>
@@ -60,7 +63,7 @@ lemma IsAppellHumbert.apply_smul_of_nonpos (u : V) (h_nonpos : B.riemannForm u (
     (t : ℂ) :
     f (t • u) = exp (t * t * B u u / 2) * f 0 := by
 ```
-<sub>`frag:1477e399` · L742–747</sub>
+<sub>`frag:1477e399` · L742–747 · uses [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +112,7 @@ TODO(agent): one line saying what this block is.
     (isBounded_iff_forall_norm_le.mpr ⟨C, Set.forall_mem_range.mpr g_le⟩) t 0
   simpa [g, field, exp_neg] using g_const
 ```
-<sub>`frag:86ef8900` · L749–777 · uses [`differentiable_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-afa3dce7), [`IsAppellHumbert.isCompact_range_norm_thetaShift`](39-IsAppellHumbert.isCompact_range_norm_thetaShift.md#frag-0db61a22)</sub>
+<sub>`frag:86ef8900` · L749–777 · uses [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`differentiable_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-afa3dce7), [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806), [`IsAppellHumbert.isCompact_range_norm_thetaShift`](39-IsAppellHumbert.isCompact_range_norm_thetaShift.md#frag-0db61a22)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

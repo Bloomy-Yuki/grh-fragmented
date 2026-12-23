@@ -61,6 +61,7 @@ content_hash: 2fe5763d3ab1
 - [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`New.HasHeckePolyAt.rightRegular_ofSplitPlace_scalar`](18-New.HasHeckePolyAt.rightRegular_ofSplitPlace_scalar.md#frag-efe5fcaa)
 - [`FrobeniusDatum`](../Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`mostFrobenii`](../Defs.lean/08-mostFrobenii.md#frag-14315735) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`eventually_mostFrobenii`, `tendsto_mostFrobeniiAt`](../Defs.lean/10-tendsto_mostFrobeniiAt-and-2-more.md#frag-c25236de) · `src/Lib/GaloisRep/Main/Defs.lean`
@@ -70,7 +71,8 @@ content_hash: 2fe5763d3ab1
 - [`mostFrobeniiAt`](../Defs.lean/09-mostFrobeniiAt.md#frag-c2b59a0c) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`GaloisRep.Attached.tendsto_charpoly_coeff`](13-GaloisRep.Attached.tendsto_charpoly_coeff.md#frag-a126dd00)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.GaloisRep.avatarCompatAt_of_isSplit`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/04-New.GaloisRep.avatarCompatAt_of_isSplit.md#frag-296b99a6) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
 <!-- /frag:links -->
 
 <a id="frag-8ca37852"></a>
@@ -157,7 +159,7 @@ TODO(agent): one line saying what this block is.
   rw [h_det]
   exact tendsto_nhds_unique (hr.tendsto_charpoly_coeff g 0).neg h_lim
 ```
-<sub>`frag:b08207ea` · L421–462 · uses [`rightRegular`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-25912e41), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`scalarFin`](../../../Weil/DualPair/FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b), [`divStar`](../../../ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12), [`New.exists_character_of_eigenvalues`](15-New.exists_character_of_eigenvalues.md#frag-6c4db67f), [`rightStabilizer`](../../../Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51) +22 more</sub>
+<sub>`frag:b08207ea` · L421–462 · uses [`rightRegular`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-25912e41), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`scalarFin`](../../../Weil/DualPair/FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b), [`divStar`](../../../ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12), [`New.exists_character_of_eigenvalues`](15-New.exists_character_of_eigenvalues.md#frag-6c4db67f), [`rightStabilizer`](../../../Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51) +23 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 5abc291ad03a
 **Depends on:**
 - [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsJointHighest`](22-IsJointHighest.md#frag-b5ca0ab5)
+- [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7)
 - [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720)
 - [`swap_swap`](09-swap_swap.md#frag-23995e44)
 
@@ -68,7 +69,7 @@ theorem FockDualPair.IsJointHighest.swap [Fintype ι]
   isKHighest_rows := hP.isKHighest_cols
   isTermwiseHarmonic_swap := by simpa only [T.swap_swap] using hP.isTermwiseHarmonic
 ```
-<sub>`frag:cbc507eb` · L525–538 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsJointHighest`](22-IsJointHighest.md#frag-b5ca0ab5), [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`swap_swap`](09-swap_swap.md#frag-23995e44)</sub>
+<sub>`frag:cbc507eb` · L525–538 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsJointHighest`](22-IsJointHighest.md#frag-b5ca0ab5), [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7), [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`swap_swap`](09-swap_swap.md#frag-23995e44)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

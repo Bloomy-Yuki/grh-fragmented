@@ -52,25 +52,40 @@ content_hash: d193a93ccca9
 
 **Used by:**
 - [`LevelForm.algFormRep_eq_self_of_mem`, `LevelForm.mem_sphericalAt`](21-LevelForm.algFormRep_eq_self_of_mem-and-1-more.md#frag-1a9c1976)
+- [`_root_.New.Rows.evalForm`](22-_root_.New.Rows.evalForm.md#frag-58a72ebb)
+- [`_root_.New.Rows.apply_eq_evalForm`](23-_root_.New.Rows.apply_eq_evalForm.md#frag-6ac8ca4c)
+- [`LevelForm.toSmoothForm`](24-LevelForm.toSmoothForm.md#frag-38880072)
 - [`LevelForm.innerAt`](25-LevelForm.innerAt.md#frag-c09dbd4c)
 - [`LevelForm.apply_mul_eq_smul`](26-LevelForm.apply_mul_eq_smul.md#frag-b4296c24)
 - [`LevelForm.innerAt_eq_stdClassSum`](27-LevelForm.innerAt_eq_stdClassSum.md#frag-ed91c40c)
-- [`LevelForm.eq_zero_of_innerAt_self`](29-LevelForm.eq_zero_of_innerAt_self.md#frag-56be9ae0)
+- [`LevelForm.conj_innerAt`](28-LevelForm.conj_innerAt.md#frag-ffc2798f)
+- [`LevelForm.eq_zero_of_innerAt_self`](29-LevelForm.eq_zero_of_innerAt_self.md#frag-f8437904)
 - [`instance : NormedAddCommGroup (S.LevelForm H χ κ e)`](30-instance-NormedAddCommGroup-S.LevelForm-H-e.md#frag-9fdc2c30)
+- [`instance : InnerProductSpace ℂ (S.LevelForm H χ κ e)`](31-instance-InnerProductSpace-C-S.LevelForm-H-e.md#frag-d85c06ef)
 - [`LevelForm.inner_eq_stdClassSum`](32-LevelForm.inner_eq_stdClassSum.md#frag-1e08835b)
+- [`instance : FiniteDimensional ℂ (S.LevelForm H χ κ e)`](33-instance-FiniteDimensional-C-S.LevelForm-H-e.md#frag-4bcbeb42)
 - [`isOfFinOrder_level_char`](34-isOfFinOrder_level_char.md#frag-60edef7d)
 - [`instance : Fact (χ.comp (levelOf.reduction S.placeAt H) =ᶠ[…`](35-instance-Fact-.comp-levelOf.reduction-S.placeAt-H-f.md#frag-2f340781)
+- [`map_inner_self_eq`](36-map_inner_self_eq.md#frag-2d634406)
 - [`normSqAt`](37-normSqAt.md#frag-76109ed1)
 - [`norm_map_inner_le`](38-norm_map_inner_le.md#frag-5b7d3603)
+- [`integralForms`](42-integralForms.md#frag-0f8b24eb)
 - [`norm_nsmul_inner_le_one`](43-norm_nsmul_inner_le_one.md#frag-cd6b8910)
-- [`ValueIndex`, `valueMetric`, `valueCoord`](44-ValueIndex-and-2-more.md#frag-de4a1d3a)
+- [`ValueIndex`, `valueCoord`, `valueMetric`](44-ValueIndex-and-2-more.md#frag-de4a1d3a)
+- [`map_valueMetric`](45-map_valueMetric.md#frag-8e508cc8)
+- [`posDef_valueMetric`](46-posDef_valueMetric.md#frag-3a09e88e)
 - [`stdClassSum_gramForm_eq`](47-stdClassSum_gramForm_eq.md#frag-261d00e1)
 - [`inner_eq_valueCoord`](48-inner_eq_valueCoord.md#frag-af71574e)
 - [`normSqAt_eq_re_valueCoord`](49-normSqAt_eq_re_valueCoord.md#frag-ebf7853e)
+- [`exists_petersson_eq_diagonalPeriodForm`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/09-exists_petersson_eq_diagonalPeriodForm.md#frag-8ddf6f72) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`fixedByOuterLevels_lastPathConjDelta`](../../../../New/Determinant/AuxiliaryForms/SpanningForms.lean/21-fixedByOuterLevels_lastPathConjDelta.md#frag-0f4ca6eb) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`stdLevelIndex_lastLevel_eq_prod`](../../../../New/Determinant/Chain/ChainNorms.lean/21-stdLevelIndex_lastLevel_eq_prod.md#frag-c393d6c6) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`triangleGLCard_false_eq_prod`](../../../../New/Determinant/Chain/ChainNorms.lean/22-triangleGLCard_false_eq_prod.md#frag-7402620e) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`DescentPair.gramFactor_div_card`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/32-DescentPair.gramFactor_div_card.md#frag-e79b5019) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`piM_sq_mem_placeAt_descentPair_one`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/42-piM_sq_mem_placeAt_descentPair_one.md#frag-cefeec0f) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`LevelPlaces.LevelForm.inner_eq_petersson`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/02-LevelPlaces.LevelForm.inner_eq_petersson.md#frag-454b80d4) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`levelOf_lastResidueLevel_le_chosenLevel`, `classAut_lastResidueLevel_eq_bot`](../../../../New/Reduction/IntegralTargetForms.lean/02-levelOf_lastResidueLevel_le_chosenLevel-and-1-more.md#frag-a9eb458e) · `src/New/Reduction/IntegralTargetForms.lean`
+- [`targetLattice`](../../../../New/Reduction/IntegralTargetForms.lean/03-targetLattice.md#frag-441a5056) · `src/New/Reduction/IntegralTargetForms.lean`
 - [`firstBlockHom`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/03-firstBlockHom.md#frag-d7a131f9) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`firstBlockHom_apply_inl`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/04-firstBlockHom_apply_inl-and-1-more.md#frag-5e7af090) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`descentResidueLevel`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/05-descentResidueLevel.md#frag-f1337d75) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
@@ -81,13 +96,22 @@ content_hash: d193a93ccca9
 - [`LevelPlaces.reduceFamily_twistResidueLift`, `LevelPlaces.reduceAt_twistResidueLift_inl`, `LevelPlaces.reduceAt_twistResidueLift_inr`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/29-LevelPlaces.reduceFamily_twistResidueLift-and-2-more.md#frag-ec40c017) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`ker_reductionGL_eq`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/56-ker_reductionGL_eq.md#frag-ec49aeb9) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`card_GL_levelModulus`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/58-card_GL_levelModulus.md#frag-444c0276) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`lastResidueLevel`](../../../../New/UpperBound/Objects/RowChain.lean/11-lastResidueLevel.md#frag-3da28ce9) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`lastLevel`](../../../../New/UpperBound/Objects/RowChain.lean/14-lastLevel-and-2-more.md#frag-a58208be) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`formRep_liftY`](../../../../New/UpperBound/Objects/RowChain.lean/17-formRep_liftY.md#frag-a48deedd) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`formRep_lowerChainUpTo_eq_lowerChainUpTo_smul`](../../../../New/UpperBound/Objects/RowChain.lean/18-formRep_lowerChainUpTo_eq_lowerChainUpTo_smul.md#frag-2f806dd6) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`algFormRep_lowerChain`](../../../../New/UpperBound/Objects/RowChain.lean/19-algFormRep_lowerChain.md#frag-25202c9d) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`lastLevelChar`](../../../../New/UpperBound/Objects/RowChain.lean/20-lastLevelChar.md#frag-80caf2d0) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`lowerChain_mem_levelSpace`](../../../../New/UpperBound/Objects/RowChain.lean/21-lowerChain_mem_levelSpace.md#frag-edafc02b) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`lowerChain_principalRep`](../../../../New/UpperBound/Objects/RowChain.lean/23-lowerChain_principalRep.md#frag-c1dded81) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`levelY`](../../../../New/UpperBound/Objects/Rows.lean/21-levelY.md#frag-3dee62af) · `src/New/UpperBound/Objects/Rows.lean`
+- [`LevelReductionsY`](../../../../New/UpperBound/Objects/Rows.lean/23-LevelReductionsY-and-3-more.md#frag-4acf30de) · `src/New/UpperBound/Objects/Rows.lean`
+- [`thetaKernelY_omega_pointDatumY_eq_smul`](../../../../New/UpperBound/Objects/Rows.lean/24-thetaKernelY_omega_pointDatumY_eq_smul.md#frag-36019bf1) · `src/New/UpperBound/Objects/Rows.lean`
+- [`chosenLevel_inf_trivialOn_le`](../../../../New/UpperBound/Seesaw/LevelIdeles.lean/07-chosenLevel_inf_trivialOn_le.md#frag-308e9265) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
+- [`unfoldStage_eq_zero_of_latticeSplitsAt`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/38-unfoldStage_eq_zero_of_latticeSplitsAt.md#frag-c8071916) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`normSqAt_goodProjTranslate_le`](../../../../New/UpperBound/Size/ArchimedeanSize.lean/19-normSqAt_goodProjTranslate_le.md#frag-2e1a30c1) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 - [`LValueData.map_trivialLift`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/32-LValueData.map_trivialLift.md#frag-17a8b108) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
-- [`_root_.New.Rows.evalForm`](22-_root_.New.Rows.evalForm.md#frag-58a72ebb)
-- [`LevelForm.toSmoothForm`](24-LevelForm.toSmoothForm.md#frag-38880072)
-- [`instance : InnerProductSpace ℂ (S.LevelForm H χ κ e)`](31-instance-InnerProductSpace-C-S.LevelForm-H-e.md#frag-d85c06ef)
-- [`instance : FiniteDimensional ℂ (S.LevelForm H χ κ e)`](33-instance-FiniteDimensional-C-S.LevelForm-H-e.md#frag-4bcbeb42)
-- [`map_inner_self_eq`](36-map_inner_self_eq.md#frag-2d634406)
-- [`integralForms`](42-integralForms.md#frag-0f8b24eb)
+- [`Θ`](../../../../New/Determinant/Chain/NormOfChain.lean/05-fragment-and-1-more.md#frag-0af0119b) · `src/New/Determinant/Chain/NormOfChain.lean`
 - [`lowerChainAtLevel`](../../../../New/UpperBound/Objects/RowChain.lean/22-lowerChainAtLevel-and-1-more.md#frag-c0de42dc) · `src/New/UpperBound/Objects/RowChain.lean`
 <!-- /frag:links -->
 
@@ -155,7 +179,7 @@ TODO(agent): one line saying what this block is.
 disjoint union of the two index sets. -/
 abbrev placeAt : P.ChosenIndex ⊕ P.TwistIndex → FinPlace E := P.chosenPlace ⊕ᵥ P.twistPlace
 ```
-<sub>`frag:57d84d51` · L486–488 · uses [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
+<sub>`frag:57d84d51` · L486–488 · uses [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -179,7 +203,7 @@ abbrev places : Set (FinPlace E) := Set.range P.placeAt
 
 end
 ```
-<sub>`frag:5f9daff4` · L491–494 · uses [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`placeAt`](#frag-57d84d51)</sub>
+<sub>`frag:5f9daff4` · L491–494 · uses [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`placeAt`](#frag-57d84d51), [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -234,7 +258,7 @@ instance : CoeFun (S.LevelForm H χ κ e) fun _ ↦ Gf E n → WeylIndex n κ �
 
 end Defs
 ```
-<sub>`frag:5149ed68` · L510–513 · uses [`LevelForm`](#frag-e500f467), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6)</sub>
+<sub>`frag:5149ed68` · L510–513 · uses [`LevelForm`](#frag-e500f467), [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](#frag-57d84d51), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

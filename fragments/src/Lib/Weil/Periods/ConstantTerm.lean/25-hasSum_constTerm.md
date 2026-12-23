@@ -37,6 +37,8 @@ content_hash: 252dd5d86c04
 
 **Depends on:**
 - [`stringReversal`, `nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`constTerm`](11-Space.ratParabolic-and-4-more.md#frag-a3054d9a)
 - [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -70,7 +72,7 @@ lemma hasSum_constTerm (hd : ∀ b : ι', d (Y'.stringReversal b) = -d b) :
       ∑' x : ratMatrices E ι' ι ⧸ Y.nonnegMaps d, ‖Y.constTerm d f x.out‖ₑ ≤ M * ‖f‖ₑ :=
   ⟨hasSum_constTerm_out hd, exists_tsum_enorm_constTerm_le hd⟩
 ```
-<sub>`frag:368626e4` · L605–617 · uses [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200), [`constTerm`](11-Space.ratParabolic-and-4-more.md#frag-a3054d9a), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`hasSum_constTerm_out`](23-hasSum_constTerm_out.md#frag-ca0cbd4d), [`exists_tsum_enorm_constTerm_le`](24-exists_tsum_enorm_constTerm_le.md#frag-4fd9b280)</sub>
+<sub>`frag:368626e4` · L605–617 · uses [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200), [`constTerm`](11-Space.ratParabolic-and-4-more.md#frag-a3054d9a), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

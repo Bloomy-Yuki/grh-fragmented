@@ -43,6 +43,9 @@ content_hash: 94153ed90570
 - [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`AgreesOnClosure`](19-AgreesOnClosure.md#frag-d445d92f)
+- [`FinPlace`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`closurePart`](04-closureIntegers-and-1-more.md#frag-13f1673d)
 - [`G.ext_adeleMatrix`](../../../Adelic/Unitary/WeakApproximation.lean/03-G.ext_adeleMatrix-and-1-more.md#frag-70066ef5) · `src/Lib/Adelic/Unitary/WeakApproximation.lean`
 - [`mem_frameStabilizer`](../CentreCoefficients.lean/16-mem_frameStabilizer-and-2-more.md#frag-51f94b57) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
@@ -54,12 +57,14 @@ content_hash: 94153ed90570
 - [`Gf.eq_of_supportedOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/09-Gf.eq_of_supportedOn.md#frag-47253793) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`Gf.componentOn_mem_supportedOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/12-Gf.atPlace_componentOn-and-2-more.md#frag-7fc2fdfc) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`kAdelic`, `iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
-- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`lineShift`](../CentreCoefficients.lean/17-lineShift.md#frag-551b01e5) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`actsOnFrame_lineShift_one`](../CentreCoefficients.lean/20-shiftedMean_apply_zero-and-3-more.md#frag-082d4326) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 
 **Used by:**
 - [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/19-New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched.md#frag-dc068af8) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`exists_straightPoint`](35-exists_straightPoint.md#frag-88f1fc1e)
+- [`exists_centreCoeff_ne_zero`](33-exists_centreCoeff_ne_zero.md#frag-b8bcf520)
 - [`centreCoeff_eq_zero_of_unimodular`](39-centreCoeff_eq_zero_of_unimodular.md#frag-9adb5105)
 <!-- /frag:links -->
 
@@ -81,7 +86,7 @@ lemma AgreesOnClosure.closurePart_self (g : G E s) : AgreesOnClosure S D (closur
   ⟨ext_adeleMatrix (by simp [smul_smul, mul_sub]), Splitting.mem_frameStabilizer.2 <| by
     simp [Matrix.add_mul, smul_smul, sub_mul, mul_sub]⟩
 ```
-<sub>`frag:fa438900` · L361–368 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`AgreesOnClosure`](19-AgreesOnClosure.md#frag-d445d92f), [`closurePart`](04-closureIntegers-and-1-more.md#frag-13f1673d), [`G.ext_adeleMatrix`](../../../Adelic/Unitary/WeakApproximation.lean/03-G.ext_adeleMatrix-and-1-more.md#frag-70066ef5), [`mem_frameStabilizer`](../CentreCoefficients.lean/16-mem_frameStabilizer-and-2-more.md#frag-51f94b57)</sub>
+<sub>`frag:fa438900` · L361–368 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`AgreesOnClosure`](19-AgreesOnClosure.md#frag-d445d92f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`closurePart`](04-closureIntegers-and-1-more.md#frag-13f1673d), [`G.ext_adeleMatrix`](../../../Adelic/Unitary/WeakApproximation.lean/03-G.ext_adeleMatrix-and-1-more.md#frag-70066ef5) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +113,7 @@ lemma mem_frameStabilizer_of_mem_supportedOn {g : Gf E n} (hg : g ∈ supportedO
   simpa [closurePart, Prod.map, hg_on] using
     (AgreesOnClosure.closurePart_self (S := S) (D := D) (1, g)).mem_frameStabilizer
 ```
-<sub>`frag:5116b33a` · L371–377 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`frameStabilizer`](../CentreCoefficients.lean/15-frameStabilizer.md#frag-c91a04b5), [`Exchange.idemAdele`](../../../Adelic/Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24), [`Gf.componentOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/11-Gf.componentOn.md#frag-f99d22c0), [`Gf.eq_of_supportedOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/09-Gf.eq_of_supportedOn.md#frag-47253793), [`Gf.componentOn_mem_supportedOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/12-Gf.atPlace_componentOn-and-2-more.md#frag-7fc2fdfc) +2 more</sub>
+<sub>`frag:5116b33a` · L371–377 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`frameStabilizer`](../CentreCoefficients.lean/15-frameStabilizer.md#frag-c91a04b5), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Exchange.idemAdele`](../../../Adelic/Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +141,7 @@ lemma AgreesOnClosure.mul {X Y g k : G E s} (hX : AgreesOnClosure S D X g)
 
 end
 ```
-<sub>`frag:77e43989` · L380–387 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`AgreesOnClosure`](19-AgreesOnClosure.md#frag-d445d92f)</sub>
+<sub>`frag:77e43989` · L380–387 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`AgreesOnClosure`](19-AgreesOnClosure.md#frag-d445d92f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -163,7 +168,7 @@ lemma AgreesOnClosure.lineShift_mul (hD : D.kAdelic = A.iAdelic * B.kAdelic) {X 
     AgreesOnClosure S D (A.lineShift B a * X) (A.lineShift B a * g) :=
   .mul ⟨rfl, (actsOnFrame_lineShift_one hD a).mem_frameStabilizer _⟩ hX
 ```
-<sub>`frag:5748ccdd` · L390–396 · uses [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`AgreesOnClosure`](19-AgreesOnClosure.md#frag-d445d92f), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`lineShift`](../CentreCoefficients.lean/17-lineShift.md#frag-551b01e5)</sub>
+<sub>`frag:5748ccdd` · L390–396 · uses [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`AgreesOnClosure`](19-AgreesOnClosure.md#frag-d445d92f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

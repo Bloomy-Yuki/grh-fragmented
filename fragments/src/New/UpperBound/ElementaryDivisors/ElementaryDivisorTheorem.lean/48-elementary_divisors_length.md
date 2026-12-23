@@ -47,6 +47,7 @@ content_hash: d241f7ca07af
 - [`relLength`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-dc015919) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`IsOntoUpToColength`](../../../Reduction/Lattices/Colength.lean/08-IsOntoUpToColength.md#frag-760866c6) · `src/New/Reduction/Lattices/Colength.lean`
 - [`elementary_divisors`](47-elementary_divisors.md#frag-6efa2d7e)
+- [`IsOntoUpToColength.exists_relLength_le`](../../../Reduction/Lattices/Colength.lean/15-IsOntoUpToColength.exists_relLength_le.md#frag-fa773b65) · `src/New/Reduction/Lattices/Colength.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -96,7 +97,7 @@ end New
 
 end
 ```
-<sub>`frag:b345a07e` · L1296–1330 · uses [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`IsLargeDegree`](17-IsLargeDegree.md#frag-6bab0fef), [`ParahoricCosets`](../Edges.lean/02-ParahoricCosets.md#frag-775f9a6c), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`EdgeCoordinates`](16-EdgeCoordinates.md#frag-a5e01c5a), [`edgeHeckeOperator`](36-depthPower-and-1-more.md#frag-532c306a), [`New.FrobeniusCycle.divisorConstant`](../Depth.lean/28-New.FrobeniusCycle.divisorConstant.md#frag-56556e82), [`relLength`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-dc015919) +2 more</sub>
+<sub>`frag:b345a07e` · L1296–1330 · uses [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`IsLargeDegree`](17-IsLargeDegree.md#frag-6bab0fef), [`ParahoricCosets`](../Edges.lean/02-ParahoricCosets.md#frag-775f9a6c), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`EdgeCoordinates`](16-EdgeCoordinates.md#frag-a5e01c5a), [`edgeHeckeOperator`](36-depthPower-and-1-more.md#frag-532c306a), [`New.FrobeniusCycle.divisorConstant`](../Depth.lean/28-New.FrobeniusCycle.divisorConstant.md#frag-56556e82), [`relLength`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-dc015919) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

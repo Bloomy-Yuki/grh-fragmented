@@ -41,6 +41,7 @@ content_hash: 41f436cd9358
 - [`IsExpansion`](05-IsExpansion.md#frag-bfcc5a4d)
 - [`isExpansion_exp`](07-isExpansion_exp.md#frag-f35bffe0)
 - [`crossTrace_eq_trace_sub_trace`](11-crossTrace_eq_trace_sub_trace.md#frag-8d16c3cb)
+- [`IsExpansion.exists_det_one_add_mul_eq_exp`](09-IsExpansion.exists_det_one_add_mul_eq_exp.md#frag-b636f189)
 
 **Used by:**
 - [`expMinor_eq_cexp_logMinorQuadratic_add_logMinorRemainder`](14-expMinor_eq_cexp_logMinorQuadratic_add_logMinorRemainder.md#frag-c86697f4)
@@ -105,7 +106,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨r, h_det, hr⟩ := h_product.exists_det_one_add_mul_eq_exp hQ (by linarith)
   exact ⟨r, by rw [expMinor, h_det, h_main], hr.trans_eq (by ring)⟩
 ```
-<sub>`frag:049ade74` · L277–296 · uses [`IsExpansion`](05-IsExpansion.md#frag-bfcc5a4d), [`isExpansion_exp`](07-isExpansion_exp.md#frag-f35bffe0), [`logMinorQuadratic`](12-crossTraceSum-and-3-more.md#frag-627cf88d), [`crossTraceSum`](12-crossTraceSum-and-3-more.md#frag-ebb717be), [`crossTrace_eq_trace_sub_trace`](11-crossTrace_eq_trace_sub_trace.md#frag-8d16c3cb), [`expMinor`](12-crossTraceSum-and-3-more.md#frag-749acdec)</sub>
+<sub>`frag:049ade74` · L277–296 · uses [`IsExpansion`](05-IsExpansion.md#frag-bfcc5a4d), [`isExpansion_exp`](07-isExpansion_exp.md#frag-f35bffe0), [`logMinorQuadratic`](12-crossTraceSum-and-3-more.md#frag-627cf88d), [`crossTraceSum`](12-crossTraceSum-and-3-more.md#frag-ebb717be), [`crossTrace_eq_trace_sub_trace`](11-crossTrace_eq_trace_sub_trace.md#frag-8d16c3cb), [`IsExpansion.exists_det_one_add_mul_eq_exp`](09-IsExpansion.exists_det_one_add_mul_eq_exp.md#frag-b636f189), [`expMinor`](12-crossTraceSum-and-3-more.md#frag-749acdec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

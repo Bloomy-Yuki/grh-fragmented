@@ -37,6 +37,7 @@ content_hash: 8de834fe92f8
 
 **Depends on:**
 - [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`reducedOrder`](03-reducedOrder.md#frag-df3cdc4e)
 - [`exists_eq_subst_of_mem_integralSeriesRing`, `constantCoeff_taylorVia_translatedY`](04-constantCoeff_taylorVia_translatedY-and-2-more.md#frag-b00543cc)
 - [`reducedOrder_subst_translatedY`](05-reducedOrder_subst_translatedY.md#frag-8669dbfc)
@@ -66,7 +67,7 @@ lemma reducedOrder_mul {f g : ℂ_[p]⟦X⟧} (hf : f ∈ C.integralSeriesRing)
     reducedOrder_subst_translatedY, map_mul, order_mul, reducedOrder_subst_translatedY,
     reducedOrder_subst_translatedY]
 ```
-<sub>`frag:1622a7e5` · L101–110 · uses [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`reducedOrder`](03-reducedOrder.md#frag-df3cdc4e), [`exists_eq_subst_of_mem_integralSeriesRing`](04-constantCoeff_taylorVia_translatedY-and-2-more.md#frag-b00543cc), [`constantCoeff_taylorVia_translatedY`](04-constantCoeff_taylorVia_translatedY-and-2-more.md#frag-4cbb6268), [`reducedOrder_subst_translatedY`](05-reducedOrder_subst_translatedY.md#frag-8669dbfc)</sub>
+<sub>`frag:1622a7e5` · L101–110 · uses [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`reducedOrder`](03-reducedOrder.md#frag-df3cdc4e), [`exists_eq_subst_of_mem_integralSeriesRing`](04-constantCoeff_taylorVia_translatedY-and-2-more.md#frag-b00543cc), [`constantCoeff_taylorVia_translatedY`](04-constantCoeff_taylorVia_translatedY-and-2-more.md#frag-4cbb6268), [`reducedOrder_subst_translatedY`](05-reducedOrder_subst_translatedY.md#frag-8669dbfc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

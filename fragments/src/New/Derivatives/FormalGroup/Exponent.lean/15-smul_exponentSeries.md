@@ -37,6 +37,7 @@ content_hash: e423d9c52b2d
 
 **Depends on:**
 - [`exponentSeries`, `negLogThetaPart`](12-negLogThetaPart-and-1-more.md#frag-389fb242)
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
 - [`exists_rescale_theta_eq_mul_expSubst`](16-exists_rescale_theta_eq_mul_expSubst.md#frag-c0dbd609)
@@ -57,7 +58,7 @@ lemma smul_exponentSeries {ϖ : ℂ_[p]} (hϖ0 : ϖ ≠ 0) :
     (ϖ ^ (p + 1) / p) • C.exponentSeries ϖ = -rescale ϖ C.negLogThetaPart := by
   simp [exponentSeries, smul_smul, hϖ0, (Fact.out : p.Prime).ne_zero]
 ```
-<sub>`frag:5dffa58d` · L254–258 · uses [`exponentSeries`](12-negLogThetaPart-and-1-more.md#frag-389fb242), [`negLogThetaPart`](12-negLogThetaPart-and-1-more.md#frag-b6365968)</sub>
+<sub>`frag:5dffa58d` · L254–258 · uses [`exponentSeries`](12-negLogThetaPart-and-1-more.md#frag-389fb242), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`negLogThetaPart`](12-negLogThetaPart-and-1-more.md#frag-b6365968)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

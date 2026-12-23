@@ -37,8 +37,8 @@ content_hash: cf0caccea226
 
 **Depends on:**
 - [`LocField`](04-LocField-and-5-more.md#frag-1be7107f)
-- [`singleAdele`](10-singleAdele.md#frag-93d587ab)
 - [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)
+- [`singleAdele`](10-singleAdele.md#frag-93d587ab)
 
 **Used by:**
 - [`evalAt_singleGL`](../../Unitary/Defs.lean/06-evalAt_singleGL.md#frag-ebe92c12) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -60,7 +60,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 @[simp] lemma singleAdele_same (x : LocField w) : singleAdele w x w = x := dite_eq_left rfl
 ```
-<sub>`frag:0567b0e0` · L203–203 · uses [`LocField`](04-LocField-and-5-more.md#frag-1be7107f), [`singleAdele`](10-singleAdele.md#frag-93d587ab)</sub>
+<sub>`frag:0567b0e0` · L203–203 · uses [`LocField`](04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d), [`singleAdele`](10-singleAdele.md#frag-93d587ab)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

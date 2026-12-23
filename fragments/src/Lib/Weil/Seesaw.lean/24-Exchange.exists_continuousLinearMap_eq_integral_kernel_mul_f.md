@@ -38,15 +38,16 @@ content_hash: 38e0d92779bb
 
 **Depends on:**
 - [`IsConjKernelPair`](04-IsConjKernelPair-and-1-more.md#frag-2fb1d4bc)
+- [`GInf`, `G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`Modulus`](../DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`ResidueRing`, `places`](../DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Space.ModerateWeight`](../DualPair/ThetaLiftConvergence.lean/09-Space.ModerateWeight.md#frag-6ee2a14c) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`fockSpace`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`homSigns`, `vecToMatrix`](../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) · `src/Lib/Weil/DualPair/Defs.lean`
-- [`G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.hom`](../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`pairWeil`](../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`modDatum`](../DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-431e8323) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -55,6 +56,7 @@ content_hash: 38e0d92779bb
 - [`Exchange.integrable_kernel_mul_forms`](23-Exchange.integrable_kernel_mul_forms.md#frag-ca2b83fe)
 - [`New.exists_continuousLinearMap_apply_eq_integral`](../../General/Analysis/HolomorphicIntegrals.lean/04-New.exists_continuousLinearMap_apply_eq_integral.md#frag-f926ec2b) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 - [`liftFn`](../DualPair/Defs.lean/13-liftFn.md#frag-62711b29) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`schrodingerOp`](../MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340) · `src/Lib/Weil/MixedModel/NamedData.lean`
 
 **Used by:**
 - [`Exchange.seesaw_periods`](28-Exchange.seesaw_periods.md#frag-0cf3dc1c)
@@ -86,7 +88,7 @@ lemma Exchange.exists_continuousLinearMap_eq_integral_kernel_mul_forms
             ((T'.hom S').θ (pairWeil T' S' a b (N.comparisonMap g, x) (modDatum T' S' 𝔪 Ψ v)) * f x)
           ∂S'.quotMeasure ∂S.quotMeasure := by
 ```
-<sub>`frag:7f28373c` · L564–579 · uses [`IsConjKernelPair`](04-IsConjKernelPair-and-1-more.md#frag-2fb1d4bc), [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`Modulus`](../DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](../DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Space.ModerateWeight`](../DualPair/ThetaLiftConvergence.lean/09-Space.ModerateWeight.md#frag-6ee2a14c), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`fockSpace`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) +6 more</sub>
+<sub>`frag:7f28373c` · L564–579 · uses [`IsConjKernelPair`](04-IsConjKernelPair-and-1-more.md#frag-2fb1d4bc), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`Modulus`](../DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](../DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Space.ModerateWeight`](../DualPair/ThetaLiftConvergence.lean/09-Space.ModerateWeight.md#frag-6ee2a14c), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +128,7 @@ TODO(agent): one line saying what this block is.
   rw [ContinuousLinearMap.comp_apply, D_apply, hΛ, integral_prod _ (F_int _)]
   simp only [F_apply]
 ```
-<sub>`frag:210acf19` · L581–600 · uses [`G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝒮`](../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`pairWeil`](../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`Space.quotMeasure`](../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`Exchange.integrable_kernel_mul_forms`](23-Exchange.integrable_kernel_mul_forms.md#frag-ca2b83fe), [`New.exists_continuousLinearMap_apply_eq_integral`](../../General/Analysis/HolomorphicIntegrals.lean/04-New.exists_continuousLinearMap_apply_eq_integral.md#frag-f926ec2b), [`fockSpace`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f) +6 more</sub>
+<sub>`frag:210acf19` · L581–600 · uses [`G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝒮`](../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`pairWeil`](../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`Space.quotMeasure`](../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`Exchange.integrable_kernel_mul_forms`](23-Exchange.integrable_kernel_mul_forms.md#frag-ca2b83fe), [`New.exists_continuousLinearMap_apply_eq_integral`](../../General/Analysis/HolomorphicIntegrals.lean/04-New.exists_continuousLinearMap_apply_eq_integral.md#frag-f926ec2b) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,12 +39,16 @@ content_hash: 511d3bfa027d
 **Depends on:**
 - [`IsWeakBaseChange`](../../BaseChange/PrimeDegreeTransfer.lean/02-IsWeakBaseChange.md#frag-e273af60) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`QZChar.ideleChar`](../../../ClassField/Grunwald.lean/06-QZChar.symmetrise-and-1-more.md#frag-0871e535) · `src/Lib/ClassField/Grunwald.lean`
+- [`QZChar`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`Ω`, `decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`QZChar.stepField`](../../../ClassField/Grunwald.lean/09-QZChar.stepField.md#frag-02e94216) · `src/Lib/ClassField/Grunwald.lean`
 - [`Attached`](../AttachedRepresentations.lean/02-Attached.md#frag-75db6800) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
+- [`_root_.New.GalRep`](../LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`IsEigenform`, `HasHeckePolyAt`](../Defs.lean/02-Weight-and-5-more.md#frag-7013507b) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`QZChar.stepKerInclusion`](04-QZChar.stepKerInclusion.md#frag-63f226a6)
 - [`QZChar.stepKer`](02-QZChar.stepKer.md#frag-7fdfcf97)
-- [`Ω`, `decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`QZChar.stepField`](../../../ClassField/Grunwald.lean/09-QZChar.stepField.md#frag-02e94216) · `src/Lib/ClassField/Grunwald.lean`
 - [`isOpenEmbedding_galois_restrict`](../../../ClassField/Places/ProfiniteGalois.lean/13-isOpenEmbedding_galois_restrict.md#frag-d31c70dd) · `src/Lib/ClassField/Places/ProfiniteGalois.lean`
 - [`New.IsTraceNondeg`](../../../General/LinearAlgebra/MatrixPolynomials.lean/04-New.IsTraceNondeg-and-1-more.md#frag-b1a96be8) · `src/Lib/General/LinearAlgebra/MatrixPolynomials.lean`
 - [`QZChar.isOpen_stepKer`](03-QZChar.isOpen_stepKer-and-1-more.md#frag-7bf0412b)
@@ -60,6 +64,7 @@ content_hash: 511d3bfa027d
 
 **Used by:**
 - [`IsWeakBaseChange.descendsAt`](10-IsWeakBaseChange.descendsAt.md#frag-768a6322)
+- [`New.GaloisRep.sphericalCompat_of_odd`](15-New.GaloisRep.sphericalCompat_of_odd.md#frag-b1e52741)
 <!-- /frag:links -->
 
 <a id="frag-f9f04315"></a>
@@ -82,7 +87,7 @@ lemma IsWeakBaseChange.attached_comp_stepKerInclusion
     (he : IsEigenform f P) :
     Attached P (r'.comp (stepKerInclusion χ)) (stepKer χ).subtype := by
 ```
-<sub>`frag:f9f04315` · L150–159 · uses [`IsWeakBaseChange`](../../BaseChange/PrimeDegreeTransfer.lean/02-IsWeakBaseChange.md#frag-e273af60), [`QZChar.ideleChar`](../../../ClassField/Grunwald.lean/06-QZChar.symmetrise-and-1-more.md#frag-0871e535), [`Attached`](../AttachedRepresentations.lean/02-Attached.md#frag-75db6800), [`IsEigenform`](../Defs.lean/02-Weight-and-5-more.md#frag-7013507b), [`QZChar.stepKerInclusion`](04-QZChar.stepKerInclusion.md#frag-63f226a6), [`QZChar.stepKer`](02-QZChar.stepKer.md#frag-7fdfcf97)</sub>
+<sub>`frag:f9f04315` · L150–159 · uses [`IsWeakBaseChange`](../../BaseChange/PrimeDegreeTransfer.lean/02-IsWeakBaseChange.md#frag-e273af60), [`QZChar.ideleChar`](../../../ClassField/Grunwald.lean/06-QZChar.symmetrise-and-1-more.md#frag-0871e535), [`QZChar`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`QZChar.stepField`](../../../ClassField/Grunwald.lean/09-QZChar.stepField.md#frag-02e94216), [`Attached`](../AttachedRepresentations.lean/02-Attached.md#frag-75db6800) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -145,7 +150,7 @@ TODO(agent): one line saying what this block is.
   have hP : P' u = P x.place := h_hecke_u'.unique he'.1 h_hecke_u
   simpa only [hP, MonoidHom.comp_apply] using h_close (stepKerInclusion χ s) rfl
 ```
-<sub>`frag:eaa4904a` · L161–203 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QZChar.stepField`](../../../ClassField/Grunwald.lean/09-QZChar.stepField.md#frag-02e94216), [`isOpenEmbedding_galois_restrict`](../../../ClassField/Places/ProfiniteGalois.lean/13-isOpenEmbedding_galois_restrict.md#frag-d31c70dd), [`QZChar.stepKerInclusion`](04-QZChar.stepKerInclusion.md#frag-63f226a6), [`New.IsTraceNondeg`](../../../General/LinearAlgebra/MatrixPolynomials.lean/04-New.IsTraceNondeg-and-1-more.md#frag-b1a96be8), [`QZChar.isOpen_stepKer`](03-QZChar.isOpen_stepKer-and-1-more.md#frag-7bf0412b), [`FrobeniusDatum`](../Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6), [`mostFrobenii`](../Defs.lean/08-mostFrobenii.md#frag-14315735) +10 more</sub>
+<sub>`frag:eaa4904a` · L161–203 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QZChar.stepField`](../../../ClassField/Grunwald.lean/09-QZChar.stepField.md#frag-02e94216), [`QZChar`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`isOpenEmbedding_galois_restrict`](../../../ClassField/Places/ProfiniteGalois.lean/13-isOpenEmbedding_galois_restrict.md#frag-d31c70dd), [`QZChar.stepKerInclusion`](04-QZChar.stepKerInclusion.md#frag-63f226a6), [`New.IsTraceNondeg`](../../../General/LinearAlgebra/MatrixPolynomials.lean/04-New.IsTraceNondeg-and-1-more.md#frag-b1a96be8), [`_root_.New.GalRep`](../LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`QZChar.isOpen_stepKer`](03-QZChar.isOpen_stepKer-and-1-more.md#frag-7bf0412b) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

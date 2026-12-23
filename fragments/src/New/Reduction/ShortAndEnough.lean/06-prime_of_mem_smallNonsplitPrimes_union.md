@@ -38,6 +38,8 @@ Bookkeeping for the product $c_B=\prod_l l^{-g_l}$: every index $l$, whether a n
 
 **Depends on:**
 - [`smallNonsplitPrimes`](../../UpperBound/Size/Estimates.lean/02-smallNonsplitPrimes.md#frag-4d37fcfa) · `src/New/UpperBound/Size/Estimates.lean`
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
 - [`invGainFactor_pos`](07-invGainFactor_pos.md#frag-3bbe9a49)
@@ -65,7 +67,7 @@ lemma prime_of_mem_smallNonsplitPrimes_union {l : ℕ} (hl : l ∈ D.smallNonspl
   · rw [mem_singleton.1 hN]
     exact D.N_prime
 ```
-<sub>`frag:b92a16dc` · L105–114 · uses [`smallNonsplitPrimes`](../../UpperBound/Size/Estimates.lean/02-smallNonsplitPrimes.md#frag-4d37fcfa)</sub>
+<sub>`frag:b92a16dc` · L105–114 · uses [`smallNonsplitPrimes`](../../UpperBound/Size/Estimates.lean/02-smallNonsplitPrimes.md#frag-4d37fcfa), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

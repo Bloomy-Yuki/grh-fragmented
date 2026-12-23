@@ -37,7 +37,9 @@ content_hash: 0296db1c87f7
 
 **Depends on:**
 - [`AutChar.HasWeight`](../../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`AutChar`, `HeckeChar.atUniformizer`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ResField`, `FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`vacuumSum`](../../UnramifiedSeries/RallisSeries.lean/20-vacuumSum.md#frag-c1347779) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
 - [`WeilData.upsilonU1`](../../../Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`eulerProd`, `heckeCoeff`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
@@ -45,10 +47,8 @@ content_hash: 0296db1c87f7
 - [`HasWeight.inv`](../../../ClassField/HeckeCharacter/Basic.lean/33-HasWeight.inv.md#frag-55017564) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`norm_placeSign_le`](27-norm_placeSign_le.md#frag-dc55d2a4)
 - [`eulerProd_eq_exp_neg_tsum_log_of_norm_le_one`](../../../ClassField/HeckeL/EulerProduct.lean/12-eulerProd_eq_exp_neg_tsum_log_of_norm_le_one-and-1-more.md#frag-028301d4) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
-- [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`hasProd_eulerProd`](../../../ClassField/HeckeL/EulerProduct.lean/13-hasProd_eulerProd.md#frag-0de36a83) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`AutChar.baseChange`](../../../ClassField/HeckeCharacter/Basic.lean/06-AutChar.baseChange.md#frag-9990e820) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
-- [`HeckeChar.atUniformizer`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-1b3859bd) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`IsUnramifiedOn`](../../UnramifiedSeries/VacuumCoefficients.lean/05-IsUnramifiedOn.md#frag-27374788) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
 - [`_root_.New.AutChar.HasWeight.mul_upsilonU1_pow`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/06-upsilonU1_hasWeight-and-4-more.md#frag-eb4dfe21) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`vacuumSum_eq_of_hasProd`](../../UnramifiedSeries/RallisSeries.lean/26-vacuumSum_eq_of_hasProd.md#frag-a60ff581) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
@@ -81,7 +81,7 @@ theorem vacuumSum_eq_L_div_eulerProd {k : ℕ} (hν : ν.HasWeight l ψ) {S : Se
     vacuumSum Unit (card m) (ν * upsilonU1 ^ k) S.conjClosureᶜ =
       ν⁻¹.L S k / eulerProd (S.conjClosureᶜ.indicator placeSign) k := by
 ```
-<sub>`frag:16fb3e42` · L993–1005 · uses [`AutChar.HasWeight`](../../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`vacuumSum`](../../UnramifiedSeries/RallisSeries.lean/20-vacuumSum.md#frag-c1347779), [`WeilData.upsilonU1`](../../../Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`eulerProd`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`placeSign`](26-placeSign.md#frag-112f59b6)</sub>
+<sub>`frag:16fb3e42` · L993–1005 · uses [`AutChar.HasWeight`](../../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`vacuumSum`](../../UnramifiedSeries/RallisSeries.lean/20-vacuumSum.md#frag-c1347779), [`WeilData.upsilonU1`](../../../Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`eulerProd`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`placeSign`](26-placeSign.md#frag-112f59b6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +136,7 @@ end New
 
 end
 ```
-<sub>`frag:3f11784a` · L1007–1041 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`heckeCoeff`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7), [`placeSign`](26-placeSign.md#frag-112f59b6), [`HasWeight.inv`](../../../ClassField/HeckeCharacter/Basic.lean/33-HasWeight.inv.md#frag-55017564), [`norm_placeSign_le`](27-norm_placeSign_le.md#frag-dc55d2a4), [`eulerProd`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`eulerProd_eq_exp_neg_tsum_log_of_norm_le_one`](../../../ClassField/HeckeL/EulerProduct.lean/12-eulerProd_eq_exp_neg_tsum_log_of_norm_le_one-and-1-more.md#frag-028301d4), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) +8 more</sub>
+<sub>`frag:3f11784a` · L1007–1041 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`heckeCoeff`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`placeSign`](26-placeSign.md#frag-112f59b6), [`HasWeight.inv`](../../../ClassField/HeckeCharacter/Basic.lean/33-HasWeight.inv.md#frag-55017564), [`norm_placeSign_le`](27-norm_placeSign_le.md#frag-dc55d2a4), [`eulerProd`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

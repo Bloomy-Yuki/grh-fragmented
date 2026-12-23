@@ -39,6 +39,7 @@ content_hash: 4da4f2100a31
 - [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`quadGen`](../Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb) · `src/Lib/CM/Sigma/Basic.lean`
 - [`Λ`, `multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`CMLattice.quadGen_mem_quadInt`, `conj_mem_quadInt`, `conj_quadGen`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-7b172497) · `src/Lib/General/NumberTheory/SUnitsAndClassNumber.lean`
 - [`multiplier_eq_neg_sigmaSign`](07-multiplier_eq_neg_sigmaSign.md#frag-dc644d41)
 - [`sigmaSign`](../Basic.lean/05-sigmaSign.md#frag-2d086d0c) · `src/Lib/CM/Sigma/Basic.lean`
@@ -64,7 +65,7 @@ multiplier of θ at az is 1. -/
 lemma multiplier_quadGen_mul {a : ℂ} (ha : a = quadGen d ∨ a = conj (quadGen d)) (hz : z ∈ C.Λ) :
     C.multiplier (a * z) = 1 := by
 ```
-<sub>`frag:5bb1efc1` · L491–496 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`quadGen`](../Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede)</sub>
+<sub>`frag:5bb1efc1` · L491–496 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`quadGen`](../Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
     grind [conj_quadGen, quadGen_mul_t_notMem]
   rw [multiplier_eq_neg_sigmaSign _ (h_mul hz), sigmaSign, ite_eq_right h_notMem, neg_neg]
 ```
-<sub>`frag:db4439dd` · L498–513 · uses [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`CMLattice.quadGen_mem_quadInt`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-7b172497), [`conj_mem_quadInt`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-313466e9), [`quadGen`](../Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`conj_quadGen`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-f8f32940), [`multiplier_eq_neg_sigmaSign`](07-multiplier_eq_neg_sigmaSign.md#frag-dc644d41), [`sigmaSign`](../Basic.lean/05-sigmaSign.md#frag-2d086d0c)</sub>
+<sub>`frag:db4439dd` · L498–513 · uses [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`CMLattice.quadGen_mem_quadInt`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-7b172497), [`conj_mem_quadInt`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-313466e9), [`quadGen`](../Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`conj_quadGen`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-f8f32940), [`multiplier_eq_neg_sigmaSign`](07-multiplier_eq_neg_sigmaSign.md#frag-dc644d41) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

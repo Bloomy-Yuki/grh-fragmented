@@ -37,6 +37,7 @@ content_hash: 9105c81e6720
 
 **Depends on:**
 - [`Space.IsStd`](../../../Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0) · `src/Lib/Weil/Construction/ThetaJets.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Form`](../Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
@@ -72,7 +73,7 @@ lemma toAlgForm_formRep [V.IsStd] (h : IsHCParam (n := n) κ e l) (a : Gf E n)
     (y : V.Form (typeKernel l s)) :
     V.toAlgForm h (V.formRep (typeKernel l s) a y) = algFormRep κ e a (V.toAlgForm h y) := by
 ```
-<sub>`frag:1dc1f5e7` · L262–268 · uses [`Space.IsStd`](../../../Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Form`](../Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`typeKernel`](../Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`toAlgForm`](11-toAlgForm.md#frag-54106751), [`formRep`](../Basic.lean/21-formRep.md#frag-67b3dc7b), [`algFormRep`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e)</sub>
+<sub>`frag:1dc1f5e7` · L262–268 · uses [`Space.IsStd`](../../../Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Form`](../Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`typeKernel`](../Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`toAlgForm`](11-toAlgForm.md#frag-54106751), [`formRep`](../Basic.lean/21-formRep.md#frag-67b3dc7b) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
     _ = ofAlgForm l s (algFormRep κ e a (V.toAlgForm h y)) g :=
       (algFormCoeff_algFormRep _ a g).symm
 ```
-<sub>`frag:47ad2c73` · L270–276 · uses [`toAlgForm`](11-toAlgForm.md#frag-54106751), [`ofAlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-6070cfb7), [`ofAlgForm_toAlgForm`](12-ofAlgForm_toAlgForm-and-1-more.md#frag-3235640f), [`algFormRep`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`algFormCoeff_algFormRep`](04-algFormCoeff_algFormRep.md#frag-38f52683)</sub>
+<sub>`frag:47ad2c73` · L270–276 · uses [`toAlgForm`](11-toAlgForm.md#frag-54106751), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ofAlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-6070cfb7), [`ofAlgForm_toAlgForm`](12-ofAlgForm_toAlgForm-and-1-more.md#frag-3235640f), [`algFormRep`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-aeadf12e), [`algFormCoeff_algFormRep`](04-algFormCoeff_algFormRep.md#frag-38f52683)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

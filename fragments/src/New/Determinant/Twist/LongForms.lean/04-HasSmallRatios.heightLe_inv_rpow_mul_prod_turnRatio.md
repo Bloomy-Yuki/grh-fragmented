@@ -39,6 +39,8 @@ content_hash: 99922f0cbffe
 **Depends on:**
 - [`PrimePadicIso`](../../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351) · `src/New/Reduction/Lattices/Heights.lean`
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`HasSmallRatios`](../FitTwists.lean/11-HasSmallRatios.md#frag-877357c2) · `src/New/Determinant/Twist/FitTwists.lean`
 - [`HeightLe`](../../../Reduction/Lattices/Heights.lean/03-HeightLe.md#frag-cc0bcb79) · `src/New/Reduction/Lattices/Heights.lean`
 - [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -46,8 +48,10 @@ content_hash: 99922f0cbffe
 - [`turnRatio`](../../AuxiliaryForms/Turns.lean/22-turnRatio.md#frag-9fca7f7c) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`HasSmallRatios.heightLe_inv_rpow_mul_prod`](../../Chain/Moduli.lean/14-HasSmallRatios.heightLe_inv_rpow_mul_prod.md#frag-3c93e4a5) · `src/New/Determinant/Chain/Moduli.lean`
 - [`isRamifiedRatio_turnRatio_of_mem`](../../AuxiliaryForms/Turns.lean/24-isRamified_squarePair-and-4-more.md#frag-c015ae2d) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`integral_forms_long`](09-integral_forms_long.md#frag-32e23b36)
 <!-- /frag:links -->
 
 <a id="frag-929f3f20"></a>
@@ -73,7 +77,7 @@ lemma HasSmallRatios.heightLe_inv_rpow_mul_prod_turnRatio {θ : PrimePadicIso �
     (le_of_eq (by simp)) fun ι ↦ le_of_eq ?_
   rw [prod_product]
 ```
-<sub>`frag:929f3f20` · L109–121 · uses [`PrimePadicIso`](../../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`HasSmallRatios`](../FitTwists.lean/11-HasSmallRatios.md#frag-877357c2), [`HeightLe`](../../../Reduction/Lattices/Heights.lean/03-HeightLe.md#frag-cc0bcb79), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`turnRatio`](../../AuxiliaryForms/Turns.lean/22-turnRatio.md#frag-9fca7f7c), [`HasSmallRatios.heightLe_inv_rpow_mul_prod`](../../Chain/Moduli.lean/14-HasSmallRatios.heightLe_inv_rpow_mul_prod.md#frag-3c93e4a5) +1 more</sub>
+<sub>`frag:929f3f20` · L109–121 · uses [`PrimePadicIso`](../../../Reduction/Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`HasSmallRatios`](../FitTwists.lean/11-HasSmallRatios.md#frag-877357c2), [`HeightLe`](../../../Reduction/Lattices/Heights.lean/03-HeightLe.md#frag-cc0bcb79), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

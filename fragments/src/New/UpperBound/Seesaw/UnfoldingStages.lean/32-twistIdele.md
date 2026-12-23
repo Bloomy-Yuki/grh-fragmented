@@ -38,7 +38,10 @@ content_hash: 6bd3f867c8d6
 **Depends on:**
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`twistModulus`](../../Objects/Rows.lean/06-twistModulus.md#frag-ec760543) · `src/New/UpperBound/Objects/Rows.lean`
+- [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`chosenIdele`](../../Objects/Rows.lean/08-chosenIdele.md#frag-f3545908) · `src/New/UpperBound/Objects/Rows.lean`
 
 **Used by:**
@@ -60,7 +63,7 @@ content_hash: 6bd3f867c8d6
 /-- An idele that generates the ideal `Q`: the generator of `π_M Q` divided by that of `π_M`. -/
 noncomputable def twistIdele : (𝔸f D.E)ˣ := (D.twistModulus ϑ 1).generator / D.chosenIdele
 ```
-<sub>`frag:6fb128af` · L995–996 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`twistModulus`](../../Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`chosenIdele`](../../Objects/Rows.lean/08-chosenIdele.md#frag-f3545908)</sub>
+<sub>`frag:6fb128af` · L995–996 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`twistModulus`](../../Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`chosenIdele`](../../Objects/Rows.lean/08-chosenIdele.md#frag-f3545908)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

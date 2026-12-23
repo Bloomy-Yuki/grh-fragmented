@@ -38,6 +38,8 @@ content_hash: ac73716be96f
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`TameChar.IsIntegralMeasure`](02-TameChar.IsIntegralMeasure.md#frag-a28016c2)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -59,7 +61,7 @@ it under the conjugate-linear map with `[u] ↦ [u⁻¹]`. -/
 lemma TameChar.IsIntegralMeasure.norm_sq {F : D.TameChar → ℂ} (hF : ϑ.IsIntegralMeasure F) :
     ϑ.IsIntegralMeasure fun ϑ' : D.TameChar ↦ (‖F ϑ'‖ : ℂ) ^ 2 := by
 ```
-<sub>`frag:8dbc1323` · L70–75 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`TameChar.IsIntegralMeasure`](02-TameChar.IsIntegralMeasure.md#frag-a28016c2)</sub>
+<sub>`frag:8dbc1323` · L70–75 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`TameChar.IsIntegralMeasure`](02-TameChar.IsIntegralMeasure.md#frag-a28016c2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

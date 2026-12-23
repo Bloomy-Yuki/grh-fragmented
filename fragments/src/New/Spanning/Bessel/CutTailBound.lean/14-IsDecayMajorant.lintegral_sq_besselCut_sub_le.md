@@ -38,6 +38,7 @@ content_hash: be6bddb11c45
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsDecayMajorant`](../Basic.lean/57-IsDecayMajorant.md#frag-ee515c2b) · `src/New/Spanning/Bessel/Basic.lean`
 - [`FullOrCut.select`](../Basic.lean/56-FullOrCut-and-1-more.md#frag-1c0453f6) · `src/New/Spanning/Bessel/Basic.lean`
 - [`besselCut`](12-besselCut.md#frag-1e2a0d7e)
@@ -46,7 +47,8 @@ content_hash: be6bddb11c45
 - [`enorm_besselCut_sub_le`, `lt_besselLength_of_besselCut_ne`](13-besselCut_apply-and-5-more.md#frag-79129814)
 - [`le_scaledBesselLength`](../Basic.lean/51-one_le_scaledBesselLength-and-1-more.md#frag-e6581d33) · `src/New/Spanning/Bessel/Basic.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_isCutPair_besselAverage`](17-exists_isCutPair_besselAverage.md#frag-2296eaa4)
 <!-- /frag:links -->
 
 <a id="frag-489f5b92"></a>
@@ -72,7 +74,7 @@ lemma IsDecayMajorant.lintegral_sq_besselCut_sub_le {f : ℕ} [NeZero f] {w : �
     ∫⁻ y : 𝔰.G₁, ‖besselCut b F y - F y‖ₑ ^ 2 ∂besselQuotMeasure ≤
       .ofReal (b⁻¹ ^ (𝔰.r ^ 3 * f)) ^ 2 * card I := by
 ```
-<sub>`frag:489f5b92` · L309–321 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`IsDecayMajorant`](../Basic.lean/57-IsDecayMajorant.md#frag-ee515c2b), [`FullOrCut.select`](../Basic.lean/56-FullOrCut-and-1-more.md#frag-1c0453f6), [`besselCut`](12-besselCut.md#frag-1e2a0d7e), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005)</sub>
+<sub>`frag:489f5b92` · L309–321 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsDecayMajorant`](../Basic.lean/57-IsDecayMajorant.md#frag-ee515c2b), [`FullOrCut.select`](../Basic.lean/56-FullOrCut-and-1-more.md#frag-1c0453f6), [`besselCut`](12-besselCut.md#frag-1e2a0d7e), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +124,7 @@ TODO(agent): one line saying what this block is.
 
 end Cut
 ```
-<sub>`frag:628bae8b` · L323–352 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`besselCut`](12-besselCut.md#frag-1e2a0d7e), [`enorm_besselCut_sub_le`](13-besselCut_apply-and-5-more.md#frag-79129814), [`le_scaledBesselLength`](../Basic.lean/51-one_le_scaledBesselLength-and-1-more.md#frag-e6581d33), [`lt_besselLength_of_besselCut_ne`](13-besselCut_apply-and-5-more.md#frag-789bd275), [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005)</sub>
+<sub>`frag:628bae8b` · L323–352 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`besselCut`](12-besselCut.md#frag-1e2a0d7e), [`enorm_besselCut_sub_le`](13-besselCut_apply-and-5-more.md#frag-79129814), [`le_scaledBesselLength`](../Basic.lean/51-one_le_scaledBesselLength-and-1-more.md#frag-e6581d33), [`lt_besselLength_of_besselCut_ne`](13-besselCut_apply-and-5-more.md#frag-789bd275), [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

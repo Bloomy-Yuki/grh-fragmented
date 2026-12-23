@@ -38,6 +38,8 @@ content_hash: f0827ec0c7df
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`unipotent`](06-unipotent.md#frag-2b9ea3db)
+- [`Grading`](03-Grading.md#frag-8d1e1435)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`HasDegreeGe`](12-HasDegreeGe.md#frag-bb3515fb)
 - [`gradeOf`](04-gradeOf.md#frag-87d30951)
 - [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6)
@@ -67,7 +69,7 @@ lemma hasDegreeGe_two_of_odd {g : G E ε} (hs : Odd s) (hg : g ∈ Y.unipotent) 
     obtain ⟨x | a, rfl⟩ := Y.indexEquiv.surjective i <;> simp [hs, parity_simps]
   exact fun i k hik ↦ Y.mem_unipotent.1 hg i k (by grind [h_even i, h_even k])
 ```
-<sub>`frag:b8af228c` · L281–288 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotent`](06-unipotent.md#frag-2b9ea3db), [`HasDegreeGe`](12-HasDegreeGe.md#frag-bb3515fb), [`gradeOf`](04-gradeOf.md#frag-87d30951), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`mem_unipotent`](15-mem_unipotent.md#frag-3a78f48a)</sub>
+<sub>`frag:b8af228c` · L281–288 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotent`](06-unipotent.md#frag-2b9ea3db), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`HasDegreeGe`](12-HasDegreeGe.md#frag-bb3515fb), [`gradeOf`](04-gradeOf.md#frag-87d30951), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`mem_unipotent`](15-mem_unipotent.md#frag-3a78f48a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 85d108acdd65
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`fixerHaar`](../../../../Lib/DiscreteSeries/Bessel/FrameFibre.lean/10-fixerHaar-and-1-more.md#frag-0fa21637) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -67,7 +68,7 @@ theorem lintegral_fixerHaar_eq_inv {φ : 𝔰.G₁ → ℝ≥0∞} (hφ : Measur
     ∫⁻ s : 𝔰.G₁, φ s ∂fixerHaar 𝔰 =
       ∫⁻ h : U (1 : Matrix 𝔰.κ 𝔰.κ ℂ), ∫⁻ u : besselU0, φ (u.val * embedH h)⁻¹ ∂𝔰.besselHaar₀ := by
 ```
-<sub>`frag:a54b8c2b` · L85–89 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`fixerHaar`](../../../../Lib/DiscreteSeries/Bessel/FrameFibre.lean/10-fixerHaar-and-1-more.md#frag-0fa21637), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`_root_.New.Shape.besselHaar₀`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b)</sub>
+<sub>`frag:a54b8c2b` · L85–89 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`fixerHaar`](../../../../Lib/DiscreteSeries/Bessel/FrameFibre.lean/10-fixerHaar-and-1-more.md#frag-0fa21637), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`_root_.New.Shape.besselHaar₀`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ TODO(agent): one line saying what this block is.
     h_mem).comp (measurePreserving_inv 𝔰.besselHaar₀)).lintegral_comp (by fun_prop)]
   simp [mul_assoc]
 ```
-<sub>`frag:08302b96` · L91–99 · uses [`lintegral_fixerHaar`](02-lintegral_fixerHaar-and-1-more.md#frag-1ee868d5), [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`mem_besselS_of_mem_besselFixer`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/46-frameMatrix_mul_besselH-and-3-more.md#frag-226714eb), [`mem_besselFixer_of_mem_besselH`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/46-frameMatrix_mul_besselH-and-3-more.md#frag-005b8410), [`toBesselH_mem`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/03-toBesselH_mem.md#frag-07072f5c), [`measurePreserving_conj_bessel`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/05-measurePreserving_conj_bessel.md#frag-9c687384), [`mem_besselU0_iff_apply`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/02-mem_besselU0_iff_apply-and-1-more.md#frag-a95bcd53), [`besselS_le_normalizer_besselU0`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/14-besselS_le_normalizer_besselU0.md#frag-78cad825) +1 more</sub>
+<sub>`frag:08302b96` · L91–99 · uses [`lintegral_fixerHaar`](02-lintegral_fixerHaar-and-1-more.md#frag-1ee868d5), [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`mem_besselS_of_mem_besselFixer`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/46-frameMatrix_mul_besselH-and-3-more.md#frag-226714eb), [`mem_besselFixer_of_mem_besselH`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/46-frameMatrix_mul_besselH-and-3-more.md#frag-005b8410), [`toBesselH_mem`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/03-toBesselH_mem.md#frag-07072f5c), [`measurePreserving_conj_bessel`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/05-measurePreserving_conj_bessel.md#frag-9c687384), [`mem_besselU0_iff_apply`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/02-mem_besselU0_iff_apply-and-1-more.md#frag-a95bcd53), [`besselS_le_normalizer_besselU0`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/14-besselS_le_normalizer_besselU0.md#frag-78cad825) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

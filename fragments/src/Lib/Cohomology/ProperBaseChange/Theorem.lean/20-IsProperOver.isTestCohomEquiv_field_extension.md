@@ -50,8 +50,10 @@ content_hash: 636b10e5b4fa
 - [`TestCohomology.map_comp`](../../Etale/FilteredLimits.lean/22-isRelAffine_zeroPoints-and-2-more.md#frag-f9d61cec) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`TestCohomology.map_id_apply`, `TestCohomology.map_eq_zero_of_factors`](18-TestCohomology.map_eq_zero_of_factors-and-1-more.md#frag-5b0137ba)
 - [`IsProperOver.injective_map_residue`](19-IsProperOver.injective_map_residue.md#frag-8d1e024f)
+- [`IsCohomContinuous.isFilteredColimit_adjoin`](../../Etale/FilteredLimits.lean/28-IsCohomContinuous.isFilteredColimit_adjoin.md#frag-d0a3f0d0) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IdealFamily.isDetectedAtPoints_of_proper`](32-IdealFamily.isDetectedAtPoints_of_proper.md#frag-bf682a54)
 <!-- /frag:links -->
 
 <a id="frag-178fb277"></a>
@@ -157,7 +159,7 @@ TODO(agent): one line saying what this block is.
       _ = map _ gen n (map _ toA n x) := congrArg _ h_agree
       _ = map _ (inc t) n x := (map_comp gen toA x).symm
 ```
-<sub>`frag:4025c804` · L801–860 · uses [`isAlgClosed`](../../../General/Algebra/AbsIntegrallyClosed.lean/03-isAlgClosed-and-1-more.md#frag-3cc66342), [`New.nullstellensatz_exists_le_ker`](../../../General/Algebra/MultivariatePolynomials.lean/12-New.nullstellensatz_exists_le_ker.md#frag-10c00231), [`baseChangeOf`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-7cf0e7fb), [`baseChangeTransition`](../../Etale/FilteredLimits.lean/27-baseChangeFunctor-and-1-more.md#frag-14e02f11), [`isCohomContinuous`](../../Etale/ProperFunctors.lean/26-isCohomContinuous.md#frag-ece3a949), [`TestCohomology.map`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-090b4823), [`TestCohomology.map_comp`](../../Etale/FilteredLimits.lean/22-isRelAffine_zeroPoints-and-2-more.md#frag-f9d61cec), [`TestCohomology.map_id_apply`](18-TestCohomology.map_eq_zero_of_factors-and-1-more.md#frag-5b0137ba) +2 more</sub>
+<sub>`frag:4025c804` · L801–860 · uses [`isAlgClosed`](../../../General/Algebra/AbsIntegrallyClosed.lean/03-isAlgClosed-and-1-more.md#frag-3cc66342), [`New.nullstellensatz_exists_le_ker`](../../../General/Algebra/MultivariatePolynomials.lean/12-New.nullstellensatz_exists_le_ker.md#frag-10c00231), [`baseChangeOf`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-7cf0e7fb), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`baseChangeTransition`](../../Etale/FilteredLimits.lean/27-baseChangeFunctor-and-1-more.md#frag-14e02f11), [`isCohomContinuous`](../../Etale/ProperFunctors.lean/26-isCohomContinuous.md#frag-ece3a949), [`TestCohomology.map`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-090b4823), [`TestCohomology.map_comp`](../../Etale/FilteredLimits.lean/22-isRelAffine_zeroPoints-and-2-more.md#frag-f9d61cec) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

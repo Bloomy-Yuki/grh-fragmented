@@ -35,7 +35,8 @@ content_hash: 0009f0b0d64a
 <!-- frag:links -->
 **Source:** [`src/Lib/Adelic/Adeles/Basic.lean` L129–151](../../../../../../src/Lib/Adelic/Adeles/Basic.lean#L129-L151) · **File overview:** [Basic.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)
 
 **Used by:**
 - [`instance : MeasureSpace (LocField w)`, `instance : IsAddHaarMeasure (volume (α`](../AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-2a1e803a) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
@@ -101,28 +102,43 @@ content_hash: 0009f0b0d64a
 - [`exists_conj_eq_mul_radicalHom`](../../TraceFormula/CoprimeFactors.lean/45-exists_conj_eq_mul_radicalHom.md#frag-f39ecda9) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
 - [`sum_indicator_iwasawaSet_mul_eq_zero`](../../TraceFormula/CoprimeFactors.lean/46-sum_indicator_iwasawaSet_mul_eq_zero.md#frag-871cc21c) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
 - [`integral_indicator_iwasawaSet_eq_zero`](../../TraceFormula/CoprimeFactors.lean/47-integral_indicator_iwasawaSet_eq_zero.md#frag-63d52a73) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
-- [`eq_zero_of_coprime_factors`](../../TraceFormula/CoprimeFactors.lean/48-eq_zero_of_coprime_factors.md#frag-2726a9b5) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
+- [`eq_zero_of_coprime_factors`](../../TraceFormula/CoprimeFactors.lean/48-eq_zero_of_coprime_factors.md#frag-40e06f08) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
 - [`trace_eq_of_isCuspidalAt`](../../TraceFormula/CuspidalComparison.lean/04-trace_eq_of_isCuspidalAt.md#frag-46bca3af) · `src/Lib/Adelic/TraceFormula/CuspidalComparison.lean`
 - [`cutLevel`](../../TraceFormula/LevelCut.lean/02-cutLevel-and-1-more.md#frag-a7d63c3d) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
 - [`commute_offPlace_ofSplitPlace`, `ofSplitPlace_mem_of_maxCompactAt_le`](../../TraceFormula/LevelCut.lean/03-commute_offPlace_ofSplitPlace-and-1-more.md#frag-8ebf8260) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
 - [`offRep`, `localRep`](../../TraceFormula/LevelCut.lean/04-offRep-and-1-more.md#frag-dabfe93c) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
 - [`commute_offRep_localRep`, `commute_localRep_offRep`](../../TraceFormula/LevelCut.lean/05-apply_eq_offRep_localRep-and-2-more.md#frag-7b7e25b4) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
-- [`coe_localAction_apply`](../../TraceFormula/LevelCut.lean/12-coe_offAction_apply-and-1-more.md#frag-8a7c6409) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`mem_levelSpace_cutLevel_iff`](../../TraceFormula/LevelCut.lean/08-mem_levelSpace_cutLevel_iff.md#frag-1c692210) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`offAction`](../../TraceFormula/LevelCut.lean/10-offAction.md#frag-9de24d9e) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`localAction`](../../TraceFormula/LevelCut.lean/11-localAction.md#frag-cc5664c1) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`coe_offAction_apply`, `coe_localAction_apply`](../../TraceFormula/LevelCut.lean/12-coe_offAction_apply-and-1-more.md#frag-b169b6da) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`commute_offAction_localAction`](../../TraceFormula/LevelCut.lean/13-commute_offAction_localAction.md#frag-8b4e6116) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`coe_offAction_mul_localAction_apply`](../../TraceFormula/LevelCut.lean/14-coe_offAction_mul_localAction_apply.md#frag-66a249af) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
 - [`lineStabilizer`, `hyperplaneStabilizer`, `lineElement`](../../TraceFormula/LineStabiliser.lean/09-lineStabilizer-and-2-more.md#frag-b65d8a78) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`isHeckeFunction_indicator_doubleCoset`, `v_le_one_of_mem_localIntGL`, `coe_reduceGL`](../../TraceFormula/LineStabiliser.lean/12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-b081c7c2) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`v_mul_uniformizer_lt_one_iff`, `inv_mul_mem_lineStabilizer`, `mul_inv_mem_hyperplaneStabilizer`](../../TraceFormula/LineStabiliser.lean/13-mem_lineStabilizer-and-6-more.md#frag-514bd3ee) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`conj_lineElement_mem_lineStabilizer_iff`](../../TraceFormula/LineStabiliser.lean/14-conj_lineElement_mem_lineStabilizer_iff.md#frag-bcf7356e) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`mem_lineStabilizer`, `mem_hyperplaneStabilizer`, `v_mul_uniformizer_lt_one_iff`, `inv_mul_mem_lineStabilizer`, `mul_inv_mem_hyperplaneStabilizer`](../../TraceFormula/LineStabiliser.lean/13-mem_lineStabilizer-and-6-more.md#frag-54525a2b) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`conj_lineElement_mem_lineStabilizer_iff`](../../TraceFormula/LineStabiliser.lean/14-conj_lineElement_mem_lineStabilizer_iff.md#frag-b6c3efc4) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`raiseCosetRep`, `lowerCosetRep`](../../TraceFormula/LineStabiliser.lean/17-raiseCosetRep-and-1-more.md#frag-de0fe070) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`lineHecke`, `lineHeckeLower`, `sphericalMeanElement`, `lineRaise`, `lineTranslate`](../../TraceFormula/LineStabiliser.lean/24-lineHecke-and-6-more.md#frag-3ce32fee) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`lineRaise_mem`](../../TraceFormula/LineStabiliser.lean/25-asAlgebraHom_lineHecke-and-4-more.md#frag-255a5bf5) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`lineRaise_eq_sum`](../../TraceFormula/LineStabiliser.lean/33-lineRaise_eq_sum.md#frag-9b56f469) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`lineLower_eq_sum`](../../TraceFormula/LineStabiliser.lean/34-lineLower_eq_sum.md#frag-3a756ed6) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`lineHecke`, `lineHeckeLower`, `sphericalMeanElement`, `lineRaise`, `lineLower` …](../../TraceFormula/LineStabiliser.lean/24-lineHecke-and-6-more.md#frag-3ce32fee) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`asAlgebraHom_lineHecke`, `asAlgebraHom_lineHeckeLower`, `asAlgebraHom_sphericalMeanElement`, `lineRaise_mem`, `lineLower_mem`](../../TraceFormula/LineStabiliser.lean/25-asAlgebraHom_lineHecke-and-4-more.md#frag-64934aab) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`lineTranslate_eq_apply_of_col_eq_smul`](../../TraceFormula/LineStabiliser.lean/26-lineTranslate_eq_apply_of_col_eq_smul.md#frag-4e04e9fc) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`lineTranslate_eq_self`](../../TraceFormula/LineStabiliser.lean/27-lineTranslate_eq_self.md#frag-07397897) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`apply_lineTranslate`](../../TraceFormula/LineStabiliser.lean/28-apply_lineTranslate.md#frag-8213ced9) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`apply_sum_lineTranslate`](../../TraceFormula/LineStabiliser.lean/29-apply_sum_lineTranslate.md#frag-32316a47) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`apply_liftMatrix_eq`, `sphericalMean_apply`, `sphericalMean_eq_self`](../../TraceFormula/LineStabiliser.lean/30-apply_liftMatrix_eq-and-2-more.md#frag-c61f2a11) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`sphericalMean_mem`](../../TraceFormula/LineStabiliser.lean/31-sphericalMean_mem.md#frag-26580d80) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`sphericalMean_apply_translate`](../../TraceFormula/LineStabiliser.lean/32-sphericalMean_apply_translate.md#frag-e9936091) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`lineRaise_eq_sum`](../../TraceFormula/LineStabiliser.lean/33-lineRaise_eq_sum.md#frag-1f3a8744) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`lineLower_eq_sum`](../../TraceFormula/LineStabiliser.lean/34-lineLower_eq_sum.md#frag-04b114fb) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`raiseCosetRep_apply_lineLower`](../../TraceFormula/LineStabiliser.lean/35-raiseCosetRep_apply_lineLower.md#frag-24b626be) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`inner_lineRaise`](../../TraceFormula/LineStabiliser.lean/38-inner_lineRaise.md#frag-992dc130) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`KeepsLineMod`](../../TraceFormula/LineStabiliser.lean/39-KeepsLineMod.md#frag-3b08a411) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`KeepsLineMod.mul`, `KeepsLineMod.residue_mul_apply_self`, `keepsLineMod_of_mem`](../../TraceFormula/LineStabiliser.lean/40-KeepsLineMod.mul-and-2-more.md#frag-5b956a06) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`keepsLineMod_lineElement`](../../TraceFormula/LineStabiliser.lean/41-keepsLineMod_lineElement.md#frag-9a1b0405) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`keepsLineMod_of_mem_doubleCoset`](../../TraceFormula/LineStabiliser.lean/42-keepsLineMod_of_mem_doubleCoset.md#frag-ccc6be45) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`lineHecke_pow_mem_spanOn`](../../TraceFormula/LineStabiliser.lean/44-lineHecke_pow_mem_spanOn.md#frag-cc6fa27f) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`convIndicator_mapDomain_offPlace`](../../TraceFormula/OffPlace.lean/04-convIndicator_mapDomain_offPlace.md#frag-7078c6fa) · `src/Lib/Adelic/TraceFormula/OffPlace.lean`
-- [`IsCuspidalAt.convIndicator_offPlace`](../../TraceFormula/OffPlace.lean/05-IsCuspidalAt.convIndicator_offPlace.md#frag-f6f2317a) · `src/Lib/Adelic/TraceFormula/OffPlace.lean`
+- [`IsCuspidalAt.convIndicator_offPlace`](../../TraceFormula/OffPlace.lean/05-IsCuspidalAt.convIndicator_offPlace.md#frag-df2e7d40) · `src/Lib/Adelic/TraceFormula/OffPlace.lean`
 - [`exists_atPlace_eq_of_convIndicator_ne_zero`](../../TraceFormula/OffPlace.lean/06-exists_atPlace_eq_of_convIndicator_ne_zero.md#frag-791dca52) · `src/Lib/Adelic/TraceFormula/OffPlace.lean`
 - [`charpoly_atPlace_conj_ratEmbed`](../../TraceFormula/ReduciblePolynomials.lean/03-charpoly_atPlace_conj_ratEmbed.md#frag-79f40b0e) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
 - [`geometricSide_singleton_eq_zero_of_forall`](../../TraceFormula/ReduciblePolynomials.lean/11-geometricSide_singleton_eq_zero_of_forall.md#frag-b1a583bc) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
@@ -132,7 +148,7 @@ content_hash: 0009f0b0d64a
 - [`HasSimpleZero`](../../TraceFormula/TestFunction.lean/17-HasSimpleZero.md#frag-dba7f221) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`HasSimpleZero.charpoly_ne_pow`](../../TraceFormula/TestFunction.lean/19-HasSimpleZero.charpoly_ne_pow.md#frag-3aba6457) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`isCompact_localIntGL`](../../Unitary/ComponentsAndBlockSums.lean/02-map_evalAt_cutGL-and-3-more.md#frag-d95479ad) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
-- [`atPlace_ofSplitPlace_of_ne`](../../Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-1a4dce28) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`atPlace_ofSplitPlace_of_ne`, `ofSplitPlace_mem_supportedOn`, `ofSplitPlace_mem_stdLevel`](../../Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-1a4dce28) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`continuous_ofSplitPlace`](../../Unitary/ComponentsAndBlockSums.lean/16-continuous_ofSplitPlace.md#frag-b2dba606) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`ofSplitPlaces`](../../Unitary/ComponentsAndBlockSums.lean/17-ofSplitPlaces.md#frag-786fa793) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`atPlace_ofSplitPlaces`](../../Unitary/ComponentsAndBlockSums.lean/18-atPlace_ofSplitPlaces.md#frag-6e39ff25) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -248,8 +264,10 @@ content_hash: 0009f0b0d64a
 - [`inflateConj`](../../../GaloisRep/BaseChange/ShintaniLift.lean/02-inflateConj.md#frag-315cd5fd) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
 - [`exists_representation_heckeFun_inflateConj`](../../../GaloisRep/BaseChange/ShintaniLift.lean/03-exists_representation_heckeFun_inflateConj.md#frag-04dcfeb1) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
 - [`galActionGL_apply`](../../../GaloisRep/BaseChange/ShintaniLift.lean/05-galActionGL_apply.md#frag-cba65988) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
-- [`exists_mk_reduceGL_pow_eq_mk_reduceGL_twistedNorm`](../../../GaloisRep/BaseChange/ShintaniLift.lean/06-exists_mk_reduceGL_pow_eq_mk_reduceGL_twistedNorm.md#frag-c607ca53) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
+- [`exists_mk_reduceGL_pow_eq_mk_reduceGL_twistedNorm`](../../../GaloisRep/BaseChange/ShintaniLift.lean/06-exists_mk_reduceGL_pow_eq_mk_reduceGL_twistedNorm.md#frag-600012af) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
+- [`exists_ne_one_and_frobeniusAlgEquivOfAlgebraic_apply_eq`](../../../GaloisRep/BaseChange/ShintaniLift.lean/07-exists_ne_one_and_frobeniusAlgEquivOfAlgebraic_apply_eq.md#frag-177f48c3) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
 - [`isLocalMatching_shintani`](../../../GaloisRep/BaseChange/ShintaniLift.lean/08-isLocalMatching_shintani.md#frag-3129dbb8) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
+- [`exists_baseChange_hasLabel`](../../../GaloisRep/BaseChange/ShintaniLift.lean/09-exists_baseChange_hasLabel.md#frag-f4fdb9b5) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
 - [`IsStep.isNormRoot_of_one_side`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/02-IsStep.isNormRoot_of_one_side.md#frag-f108ad4f) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
 - [`heckeSplit_comp_baseChangeGf`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/03-heckeSplit_comp_baseChangeGf.md#frag-b6c9607e) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
 - [`isMatchingPairAbove_of_mem_biInvariantPairs`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/14-isMatchingPairAbove_of_mem_biInvariantPairs.md#frag-9b6968b5) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
@@ -263,7 +281,8 @@ content_hash: 0009f0b0d64a
 - [`IsIwahoriEigen.eq_of_localArtin_eq`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/08-IsIwahoriEigen.eq_of_localArtin_eq.md#frag-ea59a592) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`IsIwahoriEigen.order_eq_one_and_unramified`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/09-IsIwahoriEigen.order_eq_one_and_unramified.md#frag-f8df164b) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`GaloisRep.Attached.local_global_of_eigencharacter_of_unramified`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/12-GaloisRep.Attached.local_global_of_eigencharacter_of_unramif.md#frag-a64fe39f) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`GaloisRep.Attached.local_global_of_eigencharacter_of_pos`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/13-GaloisRep.Attached.local_global_of_eigencharacter_of_pos.md#frag-145e1124) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`GaloisRep.Attached.local_global_of_eigencharacter_of_pos`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/13-GaloisRep.Attached.local_global_of_eigencharacter_of_pos.md#frag-a0147c3a) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`GaloisRep.Attached.local_global_of_eigencharacter`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/14-GaloisRep.Attached.local_global_of_eigencharacter.md#frag-31f4edcf) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`IsParahoricCompatible`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/15-IsParahoricCompatible.md#frag-9ec2c836) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`isParahoricCompatible_galRep`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/16-isParahoricCompatible_galRep.md#frag-25425f45) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`hecke_eq_frob_on_parahoricEigenspace`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/18-hecke_eq_frob_on_parahoricEigenspace.md#frag-93af9719) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
@@ -289,6 +308,7 @@ content_hash: 0009f0b0d64a
 - [`residueRep_mulSingle`](../../../GaloisRep/TaylorWiles.lean/30-residueRep_mulSingle.md#frag-739f0a0d) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`exists_localOperators_aeval_hecke`](../../../GaloisRep/TaylorWiles.lean/33-exists_localOperators_aeval_hecke.md#frag-40f241dc) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`InducesPlacePair`](../../../GaloisRep/WeightCongruence.lean/11-InducesPlacePair.md#frag-645291b9) · `src/Lib/GaloisRep/WeightCongruence.lean`
+- [`padicComponents_ofSplitPlace`](../../../GaloisRep/WeightCongruence.lean/13-padicComponents_ofSplitPlace.md#frag-40c2368d) · `src/Lib/GaloisRep/WeightCongruence.lean`
 - [`GaloisRep.exists_padicModel_hecke_contraction`](../../../GaloisRep/WeightCongruence.lean/15-GaloisRep.exists_padicModel_hecke_contraction.md#frag-daf30c83) · `src/Lib/GaloisRep/WeightCongruence.lean`
 - [commands](../../../LocalGL/Iwahori/HeckeDegrees.lean/01-imports.md#frag-0399e1e8) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`iwahoriDegree`](../../../LocalGL/Iwahori/HeckeDegrees.lean/02-iwahoriDegree.md#frag-ce8385b8) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
@@ -302,14 +322,18 @@ content_hash: 0009f0b0d64a
 - [`heckeCoset_mulSingle_zero_eq`](../../../LocalGL/Iwahori/HeckeDegrees.lean/10-heckeCoset_mulSingle_zero_eq.md#frag-c77fbf0e) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`partialCosets`, `partialHecke`](../../../LocalGL/Iwahori/HeckeDegrees.lean/11-partialCosets-and-1-more.md#frag-eef684e7) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`mul_mem_partialCosets_iff`](../../../LocalGL/Iwahori/HeckeDegrees.lean/12-mul_mem_partialCosets_iff.md#frag-b796e1ff) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
-- [`partialHecke_top_eq_zero`](../../../LocalGL/Iwahori/HeckeDegrees.lean/14-partialHecke_top_eq_zero.md#frag-badf7001) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`partialHecke_zero_eq_heckeGL`](../../../LocalGL/Iwahori/HeckeDegrees.lean/13-hasFiniteCosets_partialCosets-and-1-more.md#frag-227e2b6e) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`partialHecke_top_eq_zero`](../../../LocalGL/Iwahori/HeckeDegrees.lean/14-partialHecke_top_eq_zero.md#frag-6d0441cc) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`inv_mul_mem_partialCosets_iff`](../../../LocalGL/Iwahori/HeckeDegrees.lean/15-inv_mul_mem_partialCosets_iff.md#frag-b1c8e633) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
-- [`mem_partialCosets_iff_residueKer`](../../../LocalGL/Iwahori/HeckeDegrees.lean/16-mem_partialCosets_iff_residueKer.md#frag-25f13855) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`mem_partialCosets_iff_residueKer`](../../../LocalGL/Iwahori/HeckeDegrees.lean/16-mem_partialCosets_iff_residueKer.md#frag-789240bd) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`card_echelonRows_mem_residueKer`](../../../LocalGL/Iwahori/HeckeDegrees.lean/20-card_echelonRows_mem_residueKer.md#frag-8d6cdfbe) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`partialHecke_mem_levelSpace`](../../../LocalGL/Iwahori/HeckeDegrees.lean/21-partialHecke_mem_levelSpace.md#frag-e885b13a) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`partialHecke_zero_right`](../../../LocalGL/Iwahori/HeckeDegrees.lean/22-partialHecke_zero_right.md#frag-98ff4313) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`sum_echelonRows_indicator_partialCosets_eq`](../../../LocalGL/Iwahori/HeckeDegrees.lean/23-sum_echelonRows_indicator_partialCosets_eq.md#frag-a80ed378) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
-- [`partialHecke_hyperplane_count_of_invariant`](../../../LocalGL/Iwahori/HeckeDegrees.lean/24-partialHecke_hyperplane_count_of_invariant.md#frag-05e4f247) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`partialHecke_hyperplane_count_of_invariant`](../../../LocalGL/Iwahori/HeckeDegrees.lean/24-partialHecke_hyperplane_count_of_invariant.md#frag-2b90f491) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`partialHecke_hyperplane_count`](../../../LocalGL/Iwahori/HeckeDegrees.lean/25-partialHecke_hyperplane_count.md#frag-30afc55d) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`IsExponent.apply_partialHecke`](../../../LocalGL/Iwahori/HeckeDegrees.lean/26-IsExponent.apply_partialHecke.md#frag-822e5f37) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
-- [`partialHecke_dual`](../../../LocalGL/Iwahori/HeckeDegrees.lean/27-partialHecke_dual.md#frag-94ec95ca) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`partialHecke_dual`](../../../LocalGL/Iwahori/HeckeDegrees.lean/27-partialHecke_dual.md#frag-0b2399d8) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`exists_clear_first_row`](../../../LocalGL/Iwahori/SphericalExponents.lean/15-exists_clear_first_row.md#frag-33fdea20) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
 - [`parahoricEigenspace`](../../../LocalGL/Iwahori/SphericalExponents.lean/16-parahoricEigenspace.md#frag-85e1964e) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
 - [`conj_diagGL_mulSingle_zero_mem_blockParahoric`](../../../LocalGL/Iwahori/SphericalExponents.lean/17-conj_diagGL_mulSingle_zero_mem_blockParahoric.md#frag-2b4aea47) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
@@ -321,11 +345,20 @@ content_hash: 0009f0b0d64a
 - [`New.Patching.apply_inv_partialHecke_zero_top`](../../../LocalGL/SphericalChainLemma.lean/07-New.Patching.apply_inv_partialHecke_zero_top.md#frag-d8af255b) · `src/Lib/LocalGL/SphericalChainLemma.lean`
 - [`New.Patching.eq_zero_of_partialHecke_zero_top`](../../../LocalGL/SphericalChainLemma.lean/08-New.Patching.eq_zero_of_partialHecke_zero_top.md#frag-88b043c1) · `src/Lib/LocalGL/SphericalChainLemma.lean`
 - [`New.Patching.partialHecke_hyperplane_count_dual`](../../../LocalGL/SphericalChainLemma.lean/09-New.Patching.partialHecke_hyperplane_count_dual.md#frag-8bb8ad05) · `src/Lib/LocalGL/SphericalChainLemma.lean`
+- [`New.Patching.aeval_cofactor_eq_zero`](../../../LocalGL/SphericalChainLemma.lean/10-New.Patching.aeval_cofactor_eq_zero.md#frag-d8c7ace5) · `src/Lib/LocalGL/SphericalChainLemma.lean`
+- [`New.Patching.aeval_conj_eq_zero`](../../../LocalGL/SphericalChainLemma.lean/11-New.Patching.aeval_conj_eq_zero.md#frag-e732eecf) · `src/Lib/LocalGL/SphericalChainLemma.lean`
+- [`New.Patching.aeval_heckePoly_apply`](../../../LocalGL/SphericalChainLemma.lean/13-New.Patching.aeval_heckePoly_apply.md#frag-477e4ede) · `src/Lib/LocalGL/SphericalChainLemma.lean`
+- [`New.Patching.exists_mul_eq_sub_eval_and_apply`](../../../LocalGL/SphericalChainLemma.lean/14-New.Patching.exists_mul_eq_sub_eval_and_apply.md#frag-04c9a006) · `src/Lib/LocalGL/SphericalChainLemma.lean`
+- [`New.Patching.le_norm_sq_of_pairing`](../../../LocalGL/SphericalChainLemma.lean/15-New.Patching.le_norm_sq_of_pairing.md#frag-55499ec3) · `src/Lib/LocalGL/SphericalChainLemma.lean`
+- [`New.Patching.chain_lemma_of_adjoint`](../../../LocalGL/SphericalChainLemma.lean/16-New.Patching.chain_lemma_of_adjoint.md#frag-8ec76958) · `src/Lib/LocalGL/SphericalChainLemma.lean`
 - [`New.Patching.chain_lemma`](../../../LocalGL/SphericalChainLemma.lean/17-New.Patching.chain_lemma.md#frag-3e22e71b) · `src/Lib/LocalGL/SphericalChainLemma.lean`
+- [`New.Patching.le_norm_sq_of_isRoot_of_not_isRoot_mul`](../../../LocalGL/SphericalChainLemma.lean/18-New.Patching.le_norm_sq_of_isRoot_of_not_isRoot_mul.md#frag-8dff121a) · `src/Lib/LocalGL/SphericalChainLemma.lean`
+- [`New.Patching.isRoot_chain_of_norm`](../../../LocalGL/SphericalChainLemma.lean/19-New.Patching.isRoot_chain_of_norm.md#frag-de426e44) · `src/Lib/LocalGL/SphericalChainLemma.lean`
 - [`New.Patching.pairing_aeval_heckeCoset_eq_zero`](../../../LocalGL/SphericalChainLemma.lean/20-New.Patching.pairing_aeval_heckeCoset_eq_zero.md#frag-733fb4fd) · `src/Lib/LocalGL/SphericalChainLemma.lean`
 - [`smul_torsionClass_eq_zero_iff`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/03-smul_torsionClass_eq_zero_iff.md#frag-88572e33) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`conjAtSplit`, `dualComponent`](../../../Shimura/HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [commands](../../../Shimura/HeckeTower/Model.lean/03-entryConj.md#frag-af24422a) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`conjAtSplit_unitary`, `conjAtSplit_mem_GU`, `evalAt_conjAtSplit`, `evalAt_conjAtSplit_of_ne`, `dualComponent_conjAtSplit`](../../../Shimura/HeckeTower/Model.lean/04-conjAtSplit_unitary-and-4-more.md#frag-3da17f71) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`conj_conjAtSplit`](../../../Shimura/HeckeTower/Model.lean/05-conj_conjAtSplit.md#frag-92f13251) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`commute_conjAtSplit`](../../../Shimura/HeckeTower/Model.lean/06-commute_conjAtSplit.md#frag-2cd122ec) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`conjAtSplit_mem_intGL_iff`](../../../Shimura/HeckeTower/Model.lean/07-conjAtSplit_mem_intGL_iff.md#frag-c061b126) · `src/Lib/Shimura/HeckeTower/Model.lean`
@@ -386,25 +419,33 @@ content_hash: 0009f0b0d64a
 - [`_root_.New.Gf.mulVec_mem_integralBox`](../../../Weil/Construction/VacuumProjections.lean/09-_root_.New.Gf.mulVec_mem_integralBox.md#frag-efed55a8) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`v_eq_one_of_map_selfDualAddChar`](../../../Weil/DualPair/GaloisLaw.lean/06-v_eq_one_of_map_selfDualAddChar.md#frag-77668b8b) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
 - [`instance : CompactSpace 𝒪[LocField w]`, `localCongruence`](../../../Weil/Unramified/HeckeGL.lean/02-instance-CompactSpace-O-LocField-w-and-2-more.md#frag-0146e08f) · `src/Lib/Weil/Unramified/HeckeGL.lean`
-- [commands](../../../Weil/Unramified/HeckeGL.lean/03-mem_localCongruence.md#frag-747f24b3) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [commands, `mem_localCongruence`](../../../Weil/Unramified/HeckeGL.lean/03-mem_localCongruence.md#frag-747f24b3) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`isOpen_localCongruence`](../../../Weil/Unramified/HeckeGL.lean/04-isOpen_localCongruence.md#frag-f9bde967) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`mem_localCongruence_zero`](../../../Weil/Unramified/HeckeGL.lean/05-mem_localCongruence_zero.md#frag-2cc8531e) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`eventually_localCongruence_subset`](../../../Weil/Unramified/HeckeGL.lean/06-eventually_localCongruence_subset.md#frag-20bba3f0) · `src/Lib/Weil/Unramified/HeckeGL.lean`
-- [`pow_pow_mem_localCongruence`](../../../Weil/Unramified/HeckeGL.lean/07-pow_pow_mem_localCongruence.md#frag-722ac363) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`pow_pow_mem_localCongruence`](../../../Weil/Unramified/HeckeGL.lean/07-pow_pow_mem_localCongruence.md#frag-4801aa3b) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`residueOrZero`, `residueKer`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`residueOrZero_eq_zero`, `residueOrZero_eq_zero_iff_lt`, `residueOrZero_coe`](../../../Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-81388f58) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`map_residueOrZero_mul`](../../../Weil/Unramified/HeckeGL.lean/10-map_residueOrZero_mul.md#frag-e28ded81) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`diagGL_ite_mem_basicDoubleCoset`](../../../Weil/Unramified/HeckeGL.lean/13-diagGL_ite_mem_basicDoubleCoset.md#frag-c6b5c043) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`finrank_residueKer_diagGL`, `diagGL_mem_basicDoubleCoset`](../../../Weil/Unramified/HeckeGL.lean/14-finrank_residueKer_diagGL-and-1-more.md#frag-cb9854f9) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`mul_mul_mem_basicDoubleCoset`](../../../Weil/Unramified/HeckeGL.lean/15-mul_mul_mem_basicDoubleCoset.md#frag-fb05d67d) · `src/Lib/Weil/Unramified/HeckeGL.lean`
-- [`v_mul_inv_le_one_iff`](../../../Weil/Unramified/HeckeGL.lean/16-v_mul_inv_le_one_iff.md#frag-f1bb862f) · `src/Lib/Weil/Unramified/HeckeGL.lean`
-- [`exists_residueKer_eq_and_inv_mul_mem_localIntGL`](../../../Weil/Unramified/HeckeGL.lean/18-exists_residueKer_eq_and_inv_mul_mem_localIntGL.md#frag-bf748c03) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`v_mul_inv_le_one_iff`](../../../Weil/Unramified/HeckeGL.lean/16-v_mul_inv_le_one_iff.md#frag-efa4ebf5) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`mul_inv_mem_localIntGL_iff`](../../../Weil/Unramified/HeckeGL.lean/17-mul_inv_mem_localIntGL_iff.md#frag-e672f076) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`exists_residueKer_eq_and_inv_mul_mem_localIntGL`](../../../Weil/Unramified/HeckeGL.lean/18-exists_residueKer_eq_and_inv_mul_mem_localIntGL.md#frag-260a1bd6) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`exists_mem_basicDoubleCoset_residueKer_eq`](../../../Weil/Unramified/HeckeGL.lean/20-exists_mem_basicDoubleCoset_residueKer_eq.md#frag-3ddf7c8a) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`basicCosetRep`](../../../Weil/Unramified/HeckeGL.lean/21-basicCosetRep.md#frag-5520d580) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`finrank_residueKer`](../../../Weil/Unramified/HeckeGL.lean/23-finrank_residueKer.md#frag-f4b33c59) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`basicDoubleCoset_eq`](../../../Weil/Unramified/HeckeGL.lean/24-basicDoubleCoset_eq.md#frag-ea1c08ba) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`le_card_of_mem_basicDoubleCoset`](../../../Weil/Unramified/HeckeGL.lean/25-le_card_of_mem_basicDoubleCoset.md#frag-cdb9ba2c) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`transposeGL_mem_basicDoubleCoset`](../../../Weil/Unramified/HeckeGL.lean/27-transposeGL_mem_basicDoubleCoset.md#frag-7fa13e05) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`isHeckeFunction_basicDoubleCoset`](../../../Weil/Unramified/HeckeGL.lean/28-isHeckeFunction_basicDoubleCoset.md#frag-0d4dcf45) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`indicator_basicDoubleCoset_mul_inv`](../../../Weil/Unramified/HeckeGL.lean/29-indicator_basicDoubleCoset_mul_inv.md#frag-fb100569) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`heckeFun_basicDoubleCoset_inv`](../../../Weil/Unramified/HeckeGL.lean/30-heckeFun_basicDoubleCoset_inv.md#frag-4314881c) · `src/Lib/Weil/Unramified/HeckeGL.lean`
-- [`heckeGL_eq_sum`](../../../Weil/Unramified/HeckeGL.lean/31-heckeGL_eq_sum.md#frag-290281da) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`heckeGL_eq_sum`](../../../Weil/Unramified/HeckeGL.lean/31-heckeGL_eq_sum.md#frag-37b30192) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`scalar_mul_mem_basicDoubleCoset_iff`](../../../Weil/Unramified/HeckeGL.lean/32-scalar_mul_mem_basicDoubleCoset_iff.md#frag-d6029307) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`heckeGL_dual`](../../../Weil/Unramified/HeckeGL.lean/33-heckeGL_dual.md#frag-cf820f37) · `src/Lib/Weil/Unramified/HeckeGL.lean`
-- [`heckeGL_zero`](../../../Weil/Unramified/HeckeGL.lean/34-heckeGL_zero.md#frag-1eec708e) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`heckeGL_zero`](../../../Weil/Unramified/HeckeGL.lean/34-heckeGL_zero.md#frag-24d42bd7) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`CharUnramifiedAt.apply_locFullIdele`](../../../Weil/Unramified/HeckeTransfer.lean/04-CharUnramifiedAt.apply_locFullIdele.md#frag-b80559ac) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`sum_heckePolyCoeff_mul_ite_integral_eq`](../../../Weil/Unramified/HeckeTransfer.lean/10-sum_heckePolyCoeff_mul_ite_integral_eq.md#frag-59b49869) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`spaceChar_div_sqrt_ideleAbs_pow`](../../../Weil/Unramified/HeckeTransfer.lean/12-spaceChar_div_sqrt_ideleAbs_pow.md#frag-1af374aa) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
@@ -438,9 +479,9 @@ content_hash: 0009f0b0d64a
 - [`HasIntegralBlockRatio`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/17-HasIntegralBlockRatio.md#frag-eb46c3d2) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`IsAnnihilatingRow`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/18-IsAnnihilatingRow.md#frag-5791b359) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`exists_isAnnihilatingRow_of_max`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/19-exists_isAnnihilatingRow_of_max.md#frag-18b626e0) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`exists_isAnnihilatingRow_of_det_eq_zero`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/20-exists_isAnnihilatingRow_of_det_eq_zero.md#frag-a2f0f2de) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`exists_isAnnihilatingRow_of_one_le`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/21-exists_isAnnihilatingRow_of_one_le.md#frag-6e3b9bf6) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`exists_isAnnihilatingRow_of_not_hasIntegralBlockRatio`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/22-exists_isAnnihilatingRow_of_not_hasIntegralBlockRatio.md#frag-e3a17920) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`exists_isAnnihilatingRow_of_det_eq_zero`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/20-exists_isAnnihilatingRow_of_det_eq_zero.md#frag-e708b1d3) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`exists_isAnnihilatingRow_of_one_le`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/21-exists_isAnnihilatingRow_of_one_le.md#frag-5daed329) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`exists_isAnnihilatingRow_of_not_hasIntegralBlockRatio`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/22-exists_isAnnihilatingRow_of_not_hasIntegralBlockRatio.md#frag-b547afe1) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`matrixAt`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/36-matrixAt.md#frag-6b1fbfe1) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`matrixAt_inclMatrix_mul`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/37-matrixAt_apply-and-2-more.md#frag-3f00b0ec) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`exists_atPlace_eq`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/43-exists_atPlace_eq.md#frag-a7894d6f) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
@@ -509,65 +550,109 @@ content_hash: 0009f0b0d64a
 - [`algebraMap_ResField_surjective`, `card_ResField`](43-algebraMap_ResField_surjective-and-1-more.md#frag-0f31ffd0)
 - [`reduceAt_algebraMap`](70-reduceAt_algebraMap-and-2-more.md#frag-e14d9938)
 - [`maxCompactAt_le_levelOf`](../../AutomorphicForms/PAdicGauge.lean/17-maxCompactAt_le_levelOf.md#frag-20b7272f) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`LevelForm`](../../AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`LevelForm.algFormRep_eq_self_of_mem`](../../AutomorphicForms/PAdicGauge.lean/21-LevelForm.algFormRep_eq_self_of_mem-and-1-more.md#frag-1a9c1976) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`LevelForm`, `instance : CoeFun (S.LevelForm H χ κ e) fun _ ↦ Gf E n → We…`](../../AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`LevelForm.algFormRep_eq_self_of_mem`, `LevelForm.mem_sphericalAt`](../../AutomorphicForms/PAdicGauge.lean/21-LevelForm.algFormRep_eq_self_of_mem-and-1-more.md#frag-1a9c1976) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`_root_.New.Rows.evalForm`](../../AutomorphicForms/PAdicGauge.lean/22-_root_.New.Rows.evalForm.md#frag-58a72ebb) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`_root_.New.Rows.apply_eq_evalForm`](../../AutomorphicForms/PAdicGauge.lean/23-_root_.New.Rows.apply_eq_evalForm.md#frag-6ac8ca4c) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`LevelForm.toSmoothForm`](../../AutomorphicForms/PAdicGauge.lean/24-LevelForm.toSmoothForm.md#frag-38880072) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`LevelForm.innerAt`](../../AutomorphicForms/PAdicGauge.lean/25-LevelForm.innerAt.md#frag-c09dbd4c) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`LevelForm.apply_mul_eq_smul`](../../AutomorphicForms/PAdicGauge.lean/26-LevelForm.apply_mul_eq_smul.md#frag-b4296c24) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`LevelForm.innerAt_eq_stdClassSum`](../../AutomorphicForms/PAdicGauge.lean/27-LevelForm.innerAt_eq_stdClassSum.md#frag-ed91c40c) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`LevelForm.conj_innerAt`](../../AutomorphicForms/PAdicGauge.lean/28-LevelForm.conj_innerAt.md#frag-ffc2798f) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`LevelForm.eq_zero_of_innerAt_self`](../../AutomorphicForms/PAdicGauge.lean/29-LevelForm.eq_zero_of_innerAt_self.md#frag-f8437904) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`instance : NormedAddCommGroup (S.LevelForm H χ κ e)`](../../AutomorphicForms/PAdicGauge.lean/30-instance-NormedAddCommGroup-S.LevelForm-H-e.md#frag-9fdc2c30) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`instance : InnerProductSpace ℂ (S.LevelForm H χ κ e)`](../../AutomorphicForms/PAdicGauge.lean/31-instance-InnerProductSpace-C-S.LevelForm-H-e.md#frag-d85c06ef) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`LevelForm.inner_eq_stdClassSum`](../../AutomorphicForms/PAdicGauge.lean/32-LevelForm.inner_eq_stdClassSum.md#frag-1e08835b) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`instance : FiniteDimensional ℂ (S.LevelForm H χ κ e)`](../../AutomorphicForms/PAdicGauge.lean/33-instance-FiniteDimensional-C-S.LevelForm-H-e.md#frag-4bcbeb42) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`isOfFinOrder_level_char`](../../AutomorphicForms/PAdicGauge.lean/34-isOfFinOrder_level_char.md#frag-60edef7d) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`instance : Fact (χ.comp (levelOf.reduction S.placeAt H) =ᶠ[…`](../../AutomorphicForms/PAdicGauge.lean/35-instance-Fact-.comp-levelOf.reduction-S.placeAt-H-f.md#frag-2f340781) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
-- [`ValueIndex`, `valueMetric`](../../AutomorphicForms/PAdicGauge.lean/44-ValueIndex-and-2-more.md#frag-de4a1d3a) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`map_inner_self_eq`](../../AutomorphicForms/PAdicGauge.lean/36-map_inner_self_eq.md#frag-2d634406) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`normSqAt`](../../AutomorphicForms/PAdicGauge.lean/37-normSqAt.md#frag-76109ed1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`norm_map_inner_le`](../../AutomorphicForms/PAdicGauge.lean/38-norm_map_inner_le.md#frag-5b7d3603) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`integralForms`](../../AutomorphicForms/PAdicGauge.lean/42-integralForms.md#frag-0f8b24eb) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`norm_nsmul_inner_le_one`](../../AutomorphicForms/PAdicGauge.lean/43-norm_nsmul_inner_le_one.md#frag-cd6b8910) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`ValueIndex`, `valueCoord`, `valueMetric`](../../AutomorphicForms/PAdicGauge.lean/44-ValueIndex-and-2-more.md#frag-de4a1d3a) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`map_valueMetric`](../../AutomorphicForms/PAdicGauge.lean/45-map_valueMetric.md#frag-8e508cc8) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`posDef_valueMetric`](../../AutomorphicForms/PAdicGauge.lean/46-posDef_valueMetric.md#frag-3a09e88e) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`stdClassSum_gramForm_eq`](../../AutomorphicForms/PAdicGauge.lean/47-stdClassSum_gramForm_eq.md#frag-261d00e1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`inner_eq_valueCoord`](../../AutomorphicForms/PAdicGauge.lean/48-inner_eq_valueCoord.md#frag-af71574e) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`normSqAt_eq_re_valueCoord`](../../AutomorphicForms/PAdicGauge.lean/49-normSqAt_eq_re_valueCoord.md#frag-ebf7853e) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`convIndicator_mapDomain_liftResidue`](../../TraceFormula/CuspidalType.lean/09-convIndicator_mapDomain_liftResidue.md#frag-2dfd0f36) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
 - [`convIndicator_mapDomain_liftResidue_of_notMem`](../../TraceFormula/CuspidalType.lean/10-convIndicator_mapDomain_liftResidue_of_notMem.md#frag-4cd9b0b3) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
 - [`isCuspidalAt_convIndicator_tupleIdem`](../../TraceFormula/CuspidalType.lean/12-isCuspidalAt_convIndicator_tupleIdem.md#frag-84ff730a) · `src/Lib/Adelic/TraceFormula/CuspidalType.lean`
 - [`liftMatrix`](../../TraceFormula/LineStabiliser.lean/15-liftMatrix.md#frag-6d963114) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`reduceGL_liftMatrix`, `reduceGL_liftMatrix_val`](../../TraceFormula/LineStabiliser.lean/16-reduceGL_liftMatrix-and-1-more.md#frag-d0259c66) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`reduceGL_liftMatrix_updateRow`](../../TraceFormula/LineStabiliser.lean/18-reduceGL_liftMatrix_updateRow-and-2-more.md#frag-650f7da2) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`reduceGL_liftMatrix_updateRow`, `reduceGL_liftMatrix_updateCol`, `col_reduceGL_liftMatrix_updateCol`](../../TraceFormula/LineStabiliser.lean/18-reduceGL_liftMatrix_updateRow-and-2-more.md#frag-650f7da2) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`raiseCosetRep_mem_doubleCoset`](../../TraceFormula/LineStabiliser.lean/19-raiseCosetRep_mem_doubleCoset.md#frag-a2755da9) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`lowerCosetRep_mem_doubleCoset`](../../TraceFormula/LineStabiliser.lean/20-lowerCosetRep_mem_doubleCoset.md#frag-6d0100ca) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`eq_of_eq_smul_of_apply_eq_one`](../../TraceFormula/LineStabiliser.lean/21-eq_of_eq_smul_of_apply_eq_one.md#frag-7d41007d) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`raiseCosetRep_inv_mul_mem_lineStabilizer_iff`](../../TraceFormula/LineStabiliser.lean/22-raiseCosetRep_inv_mul_mem_lineStabilizer_iff.md#frag-b4077443) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`lowerCosetRep_inv_mul_mem_lineStabilizer_iff`](../../TraceFormula/LineStabiliser.lean/23-lowerCosetRep_inv_mul_mem_lineStabilizer_iff.md#frag-7cd069dd) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`lineTranslate_eq_apply_of_col_eq_smul`](../../TraceFormula/LineStabiliser.lean/26-lineTranslate_eq_apply_of_col_eq_smul.md#frag-4e04e9fc) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`apply_lineTranslate`](../../TraceFormula/LineStabiliser.lean/28-apply_lineTranslate.md#frag-63b040ad) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`apply_sum_lineTranslate`](../../TraceFormula/LineStabiliser.lean/29-apply_sum_lineTranslate.md#frag-32316a47) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`apply_liftMatrix_eq`, `sphericalMean_apply`, `sphericalMean_eq_self`](../../TraceFormula/LineStabiliser.lean/30-apply_liftMatrix_eq-and-2-more.md#frag-c61f2a11) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`sphericalMean_mem`](../../TraceFormula/LineStabiliser.lean/31-sphericalMean_mem.md#frag-aec856c2) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`sphericalMean_apply_translate`](../../TraceFormula/LineStabiliser.lean/32-sphericalMean_apply_translate.md#frag-d1de46c8) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
-- [`raiseCosetRep_apply_lineLower`](../../TraceFormula/LineStabiliser.lean/35-raiseCosetRep_apply_lineLower.md#frag-24b626be) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`sum_lineTranslate`](../../TraceFormula/LineStabiliser.lean/36-sum_lineTranslate.md#frag-f0f04646) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`lineRaise_lineLower`](../../TraceFormula/LineStabiliser.lean/37-lineRaise_lineLower.md#frag-9273490d) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`IsCuspidalAt`](../../TraceFormula/TestFunction.lean/13-IsCuspidalAt.md#frag-3ce3dde0) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`IsConjApart`, `stdLevel.reduceFamily`, `levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-1779e506) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
+- [`levelOf_le_stdLevel`, `mem_levelOf`](../../Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-5ee67208) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`levelOf.reduction`](../../Unitary/CongruenceLevels.lean/20-levelOf.reduction.md#frag-8de71884) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
+- [`inf_trivialOn_le_levelOf`, `principalLevel_le_levelOf`](../../Unitary/CongruenceLevels.lean/21-inf_trivialOn_le_levelOf-and-1-more.md#frag-b1dfc331) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
+- [`isOpen_levelOf`](../../Unitary/CongruenceLevels.lean/22-isOpen_levelOf.md#frag-6ef8b3dc) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
+- [`instIsLevelLevelOf`](../../Unitary/CongruenceLevels.lean/23-instIsLevelLevelOf.md#frag-ba29be56) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`exists_reduceFamily_eq`](../../Unitary/CongruenceLevels.lean/26-exists_reduceFamily_eq.md#frag-af551788) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
+- [`relIndex_levelOf`](../../Unitary/CongruenceLevels.lean/27-relIndex_levelOf.md#frag-fd788cd7) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`levelSpace_levelOf_apply`](../../Unitary/CongruenceLevels.lean/38-levelSpace_levelOf_apply.md#frag-9c95639b) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`liftResidue`](../../Unitary/CongruenceLevels.lean/39-liftResidue.md#frag-5c7cc126) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
+- [`liftResidue_mem_supportedOn`, `reduceFamily_liftResidue`](../../Unitary/CongruenceLevels.lean/40-liftResidue_mem_supportedOn-and-1-more.md#frag-4e4a2114) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`apply_liftResidue_eq`](../../Unitary/CongruenceLevels.lean/41-apply_liftResidue_eq.md#frag-ac3c582e) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`map_liftResidue_mem_levelSpace`](../../Unitary/CongruenceLevels.lean/42-map_liftResidue_mem_levelSpace.md#frag-8350a672) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`levelRep`](../../Unitary/CongruenceLevels.lean/43-levelRep.md#frag-acdca9ee) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`exists_isUnit_add_Ô`](../../Witt/WittTheorem.lean/21-exists_isUnit_add_O.md#frag-6c56f1dd) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`eulerProd_one_eq_zeta_mul`](../../../CM/ChowlaSelberg.lean/05-eulerProd_one_eq_zeta_mul.md#frag-e0af8245) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`baseChange_mul_upsilon_zpow_inv_apply`](../../../ClassField/Avatar/HeckeBaseChange.lean/04-baseChange_mul_upsilon_zpow_inv_apply.md#frag-08e12fb0) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
+- [`spaceChar_apply_of_snd_eq_one`, `L_ne_zero`](../../../ClassField/Avatar/HeckeBaseChange.lean/05-spaceChar_apply_of_snd_eq_one-and-1-more.md#frag-712a5e6d) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
+- [`charUnramifiedAt`](../../../ClassField/Avatar/HeckeBaseChange.lean/06-charUnramifiedAt.md#frag-7ebb432f) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
+- [`atUniformizer_star`](../../../ClassField/Avatar/HeckeBaseChange.lean/07-atUniformizer_star.md#frag-17a282a4) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
+- [`L_inv`](../../../ClassField/Avatar/HeckeBaseChange.lean/08-L_inv.md#frag-e304aeb6) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
+- [`toAlgebraic`](../../../ClassField/Avatar/HeckeBaseChange.lean/09-toAlgebraic.md#frag-973a6519) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
+- [`charUnramifiedAt_toAlgebraic`](../../../ClassField/Avatar/HeckeBaseChange.lean/10-charUnramifiedAt_toAlgebraic.md#frag-d3f6aad4) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
 - [`baseChange_apply_inf`](../../../ClassField/HeckeCharacter/AlgebraicValues.lean/12-baseChange_apply_inf.md#frag-b8cee57b) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
+- [`isHeckeOfType`](../../../ClassField/HeckeCharacter/AlgebraicValues.lean/13-isHeckeOfType.md#frag-f180ce4e) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
 - [`baseChangeAlgebraic`](../../../ClassField/HeckeCharacter/AlgebraicValues.lean/14-baseChangeAlgebraic.md#frag-2e874a7f) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
+- [`baseChangeAlgebraic_exponent`](../../../ClassField/HeckeCharacter/AlgebraicValues.lean/15-baseChangeAlgebraic_exponent.md#frag-4fc71aff) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
+- [`exists_baseChangeAlgebraic_apply_eq`](../../../ClassField/HeckeCharacter/AlgebraicValues.lean/16-exists_baseChangeAlgebraic_apply_eq.md#frag-27dc9c60) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
+- [`norm_map_eq_one`](../../../ClassField/HeckeCharacter/AlgebraicValues.lean/17-norm_map_eq_one.md#frag-1a728c01) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
+- [`norm_padic_eq_prod`](../../../ClassField/HeckeCharacter/AlgebraicValues.lean/18-norm_padic_eq_prod.md#frag-72dd4a13) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
 - [`AutChar.HasWeight`](../../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`reduceU1`](../../../ClassField/HeckeCharacter/Basic.lean/19-reduceU1.md#frag-957818fc) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`mem_integralU1_empty_of_snd_mem_Ô`, `val_reduceU1`](../../../ClassField/HeckeCharacter/Basic.lean/26-mem_integralU1_empty_of_snd_mem_O-and-6-more.md#frag-0ceda2db) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`finprod_tame_eq_prod_reduceU1`](../../../ClassField/HeckeCharacter/Basic.lean/28-finprod_tame_eq_prod_reduceU1.md#frag-8b1a1a93) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`exists_unitary_of_mem_rationalU1`](../../../ClassField/HeckeCharacter/Basic.lean/29-exists_unitary_of_mem_rationalU1.md#frag-3c19d5a0) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
-- [`HasWeight.mul`](../../../ClassField/HeckeCharacter/Basic.lean/32-HasWeight.mul.md#frag-c54d31bb) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`eq_of_mem_integralU1`](../../../ClassField/HeckeCharacter/Basic.lean/30-eq_of_mem_integralU1.md#frag-a58eabc3) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`HasWeight.mul`](../../../ClassField/HeckeCharacter/Basic.lean/32-HasWeight.mul.md#frag-b93c7a02) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`HasWeight.inv`](../../../ClassField/HeckeCharacter/Basic.lean/33-HasWeight.inv.md#frag-55017564) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`HasWeight.zpow`](../../../ClassField/HeckeCharacter/Basic.lean/34-HasWeight.zpow.md#frag-717d648c) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`exists_hasWeight`](../../../ClassField/HeckeCharacter/Basic.lean/35-exists_hasWeight.md#frag-d7d603d4) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`exists_hasWeight_of_prod_eq_one`](../../../ClassField/HeckeCharacter/Basic.lean/36-exists_hasWeight_of_prod_eq_one.md#frag-7a5359f4) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`tameChars`](../../../ClassField/HeckeCharacter/Basic.lean/37-tameChars.md#frag-88587c2e) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`exists_mem_tameChars`](../../../ClassField/HeckeCharacter/Basic.lean/38-exists_mem_tameChars.md#frag-f2a4f57e) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`exists_classGroup_char_eq_of_hasWeight_zero`](../../../ClassField/HeckeCharacter/Basic.lean/39-exists_classGroup_char_eq_of_hasWeight_zero.md#frag-7400ebfb) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`finite_tameChars`](../../../ClassField/HeckeCharacter/Basic.lean/40-finite_tameChars.md#frag-e92e16d2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`finite_setOf_hasWeight`](../../../ClassField/HeckeCharacter/Basic.lean/41-finite_setOf_hasWeight.md#frag-5fe01d58) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`HasWeight.isOfFinOrder_apply`](../../../ClassField/HeckeCharacter/Basic.lean/42-HasWeight.isOfFinOrder_apply.md#frag-78c1bbfe) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`HasWeight.exists_pow_eq_prod`](../../../ClassField/HeckeCharacter/Basic.lean/43-HasWeight.exists_pow_eq_prod.md#frag-d751aa37) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`exists_conj`](../../../ClassField/HeckeCharacter/Basic.lean/44-exists_conj.md#frag-530bf6f3) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [commands](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/01-imports.md#frag-30f35715) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
+- [`AutChar.HasWeight.of_weight_eq`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/02-AutChar.HasWeight.of_weight_eq.md#frag-e51a441d) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
+- [`_root_.New.AutChar.HasWeight.mul_upsilonU1_pow`, `_root_.New.AutChar.HasWeight.hasWeight_rankTwist`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/06-upsilonU1_hasWeight-and-4-more.md#frag-eb4dfe21) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`isUnit_iff_residueAt_ne_zero`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/14-evalPlaces_mem_O-and-2-more.md#frag-d3e86545) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`character_apply_of_integral`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/18-character_apply_of_integral.md#frag-f4582b40) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [commands](../../../ClassField/HeckeCharacter/TameModulus.lean/01-imports.md#frag-c51f712a) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
+- [`apply_det_eq_prod`](../../../ClassField/HeckeCharacter/TameModulus.lean/02-apply_det_eq_prod.md#frag-37946421) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
+- [`apply_det_eq_one_of_supportedOn`](../../../ClassField/HeckeCharacter/TameModulus.lean/04-apply_det_eq_one_of_supportedOn.md#frag-7f8f45ce) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`Modulus.charOfTamePart`](../../../ClassField/HeckeCharacter/TameModulus.lean/18-Modulus.charOfTamePart.md#frag-9ef1e76d) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`Exchange.IsTameFor`](../../../ClassField/HeckeCharacter/TameModulus.lean/19-Exchange.IsTameFor.md#frag-30469a25) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`AutChar.HasWeight.apply_det_eq_charOfTamePart`](../../../ClassField/HeckeCharacter/TameModulus.lean/20-AutChar.HasWeight.apply_det_eq_charOfTamePart.md#frag-d41fc52b) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`reduceGL_map_locMap`](../../../GaloisRep/BaseChange/ShintaniLift.lean/04-reduceGL_map_locMap.md#frag-97ca89a5) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
-- [`exists_ne_one_and_frobeniusAlgEquivOfAlgebraic_apply_eq`](../../../GaloisRep/BaseChange/ShintaniLift.lean/07-exists_ne_one_and_frobeniusAlgEquivOfAlgebraic_apply_eq.md#frag-177f48c3) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
-- [`exists_baseChange_hasLabel`](../../../GaloisRep/BaseChange/ShintaniLift.lean/09-exists_baseChange_hasLabel.md#frag-c79b322c) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
 - [`exists_resField_hom`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/02-exists_resField_hom.md#frag-46880c2a) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 - [`IsTameExponent`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/03-IsTameExponent.md#frag-0c42e5f4) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 - [`IsLabelledAt`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/04-IsLabelledAt.md#frag-6040c6c4) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
@@ -594,14 +679,16 @@ content_hash: 0009f0b0d64a
 - [`isSchwartzBruhat_residueDatum`](../../../General/Algebra/LevelModulus.lean/12-isSchwartzBruhat_residueDatum.md#frag-8b2c9c6a) · `src/Lib/General/Algebra/LevelModulus.lean`
 - [`echelonRows`](../../../LocalGL/Iwahori/HeckeDegrees.lean/17-echelonRows.md#frag-e315942f) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`mem_echelonRows`](../../../LocalGL/Iwahori/HeckeDegrees.lean/18-mem_echelonRows.md#frag-136be592) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
-- [`card_echelonRows_mem_residueKer`](../../../LocalGL/Iwahori/HeckeDegrees.lean/20-card_echelonRows_mem_residueKer.md#frag-24dd1f2f) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`exists_residue_torsion_emb`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/02-exists_residue_torsion_emb.md#frag-174c4809) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`invHeckeIsogeny_inv_at_eq_basicCosetRep`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/04-invHeckeIsogeny_inv_at_eq_basicCosetRep.md#frag-552531b7) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`invHeckeIsogeny_inv_mulVec_of_ne`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/05-invHeckeIsogeny_inv_mulVec_of_ne.md#frag-99a4ec40) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`isScalarFrame_invHeckeIsogeny`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/06-isScalarFrame_invHeckeIsogeny.md#frag-fa2fb4d4) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`mem_torsionBySet_of_pow_smul_eq_zero_of_torsionClass_inv_mulVec_eq_zero`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/08-mem_torsionBySet_of_pow_smul_eq_zero_of_torsionClass_inv_mul.md#frag-418fcfe3) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`q_pow_smul_torsionClass_eq_zero`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/10-q_pow_smul_torsionClass_eq_zero.md#frag-9f957930) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`iterateFrobenius_comp_eq_of_ker_eq`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/12-iterateFrobenius_comp_eq_of_ker_eq.md#frag-23785428) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`torsionPoint_comp_eq_of_mem_levelTorsion`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/14-torsionPoint_comp_eq_of_mem_levelTorsion.md#frag-8722cfcb) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`nsmul_eq_zero_of_torsionPoint_comp_eq_zero`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/15-nsmul_eq_zero_of_torsionPoint_comp_eq_zero.md#frag-219a8d65) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`mem_torsionBySet_of_pow_smul_eq_zero_of_torsionPoint_comp_eq_zero`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/16-mem_torsionBySet_of_pow_smul_eq_zero_of_torsionPoint_comp_eq.md#frag-c7168a3c) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`torsionPoint_comp_of_heckeIsogeny`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/17-torsionPoint_comp_of_heckeIsogeny.md#frag-3233c3a2) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`torsionPoint_comp_eq_zero_iff_mem`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/18-torsionPoint_comp_eq_zero_iff_mem.md#frag-b004d0e1) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`exists_apply_eq_conj_pow_smul_of_comp_eq_zero`](../../../Shimura/CongruenceRelation/HeckeNeighbours.lean/31-exists_apply_eq_conj_pow_smul_of_comp_eq_zero.md#frag-c6d90852) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
@@ -627,6 +714,13 @@ content_hash: 0009f0b0d64a
 - [`IsNeighbourVector.line`](../../../SiegelWeil/NeighbourLattices.lean/14-IsNeighbourVector.line.md#frag-de877639) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
 - [`exists_family_mapsNeighbour`](../../../SiegelWeil/NeighbourLattices.lean/27-exists_family_mapsNeighbour.md#frag-5b5d35d0) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
 - [commands](../../../SiegelWeil/RallisInner/SharpData.lean/01-imports.md#frag-98541c7a) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`weilMatrixCoeff_integrated`](../../../SiegelWeil/RallisInner/SharpData.lean/05-weilMatrixCoeff_integrated.md#frag-f4f0f772) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`IsSharp.weilMatrixCoeff_integrated_mul`](../../../SiegelWeil/RallisInner/SharpData.lean/06-IsSharp.weilMatrixCoeff_integrated_mul.md#frag-a75b73e5) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`IsSharp.inf_supportedOn_le`](../../../SiegelWeil/RallisInner/SharpData.lean/07-IsSharp.inf_supportedOn_le.md#frag-279b3d3f) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`IsSharp.isUnramifiedOn`](../../../SiegelWeil/RallisInner/SharpData.lean/08-IsSharp.isUnramifiedOn.md#frag-1c6a3367) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`IsSharp.hasSum_integral_weilMatrixCoeff_mul`](../../../SiegelWeil/RallisInner/SharpData.lean/10-IsSharp.hasSum_integral_weilMatrixCoeff_mul.md#frag-08f9c8a9) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`IsSharp.petersson_lift_eq_integral`](../../../SiegelWeil/RallisInner/SharpData.lean/11-IsSharp.petersson_lift_eq_integral.md#frag-cfb8986d) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`realConv_eq_zero_of_lift_eq_zero`](../../../SiegelWeil/RallisInner/SharpData.lean/12-realConv_eq_zero_of_lift_eq_zero.md#frag-4dca16be) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`exists_petersson_formLift_eq_rallisSeries`](../../../SiegelWeil/RallisInner/SharpData.lean/13-exists_petersson_formLift_eq_rallisSeries.md#frag-f3b41e25) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`rallis_inner_product_cosetTerm`](../../../SiegelWeil/RallisInner/SharpData.lean/14-rallis_inner_product_cosetTerm.md#frag-c3501498) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`SiegelWeil.isSharpFn_of_mul_eq_one`](../../../SiegelWeil/RallisInner/SharpData.lean/22-SiegelWeil.isSharpFn_of_mul_eq_one.md#frag-5b529dca) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
@@ -634,6 +728,7 @@ content_hash: 0009f0b0d64a
 - [`SiegelWeil.vacuumCoeff_eq_spaceChar`](../../../SiegelWeil/RallisInner/SharpData.lean/25-SiegelWeil.vacuumCoeff_eq_spaceChar.md#frag-ad6b19f4) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`exists_hasSum_vacuumCoeff_at_place`](../../../SiegelWeil/RallisInner/SharpData.lean/32-exists_hasSum_vacuumCoeff_at_place.md#frag-7c86a75f) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`vacuumSum_pair`](../../../SiegelWeil/RallisInner/SharpData.lean/33-vacuumSum_pair.md#frag-4873999c) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`vacuumSum_eq_L_div_eulerProd`](../../../SiegelWeil/RallisInner/SharpData.lean/34-vacuumSum_eq_L_div_eulerProd.md#frag-16fb3e42) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`_root_.New.AutChar.HasWeight.isUnramifiedOn`](../../../SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean/06-_root_.New.AutChar.HasWeight.isUnramifiedOn.md#frag-3e5d03d6) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
 - [`_root_.New.FinPlace.four_le_q`](../../../SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean/25-_root_.New.FinPlace.four_le_q.md#frag-77b11d19) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
 - [`NeighbourStep`](../../../SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean/26-NeighbourStep.md#frag-464b9390) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
@@ -648,6 +743,7 @@ content_hash: 0009f0b0d64a
 - [`mul_modKernel_mem_rapidOfLevel`](../../../Weil/DualPair/HolomorphicData.lean/11-mul_modKernel_mem_rapidOfLevel.md#frag-5fc926cc) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
 - [`Rows.modulusResidue`](../../../Weil/DualPair/KernelDecay.lean/15-Rows.modulusResidue.md#frag-aea2eee4) · `src/Lib/Weil/DualPair/KernelDecay.lean`
 - [`pairThetaKer`](../../../Weil/DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`pairWeil_integrated`](../../../Weil/DualPair/WeilAction.lean/32-pairWeil_integrated.md#frag-2c62897f) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`pairWeil_integrated_right`](../../../Weil/DualPair/WeilAction.lean/34-pairWeil_integrated_right.md#frag-6435aa08) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`pairWeil_integrated_all`](../../../Weil/DualPair/WeilAction.lean/35-pairWeil_integrated_all.md#frag-e3b8d735) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`IsEdge.isArrow`](../../../Weil/Lift.lean/28-IsEdge.isArrow.md#frag-a9bcae73) · `src/Lib/Weil/Lift.lean`
@@ -657,10 +753,8 @@ content_hash: 0009f0b0d64a
 - [`isEdgeFamily_of_paramsCorrespond`](../../../Weil/Seesaw.lean/06-isEdgeFamily_of_paramsCorrespond.md#frag-e80d72bc) · `src/Lib/Weil/Seesaw.lean`
 - [`IsPairEdge`](../../../Weil/Seesaw.lean/07-pairLift-and-2-more.md#frag-91a482f8) · `src/Lib/Weil/Seesaw.lean`
 - [`isPairEdge_of_isJointHarmonic`](../../../Weil/Seesaw.lean/08-isPairEdge_of_isJointHarmonic.md#frag-9e637287) · `src/Lib/Weil/Seesaw.lean`
-- [`finrank_residueKer_diagGL`, `diagGL_mem_basicDoubleCoset`](../../../Weil/Unramified/HeckeGL.lean/14-finrank_residueKer_diagGL-and-1-more.md#frag-cb9854f9) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`exists_card_eq_finrank`](../../../Weil/Unramified/HeckeGL.lean/19-exists_card_eq_finrank.md#frag-eacf88c9) · `src/Lib/Weil/Unramified/HeckeGL.lean`
-- [`basicCosetRep_mem_basicDoubleCoset`, `basicCosetRep_mem_and_residueKer_eq`](../../../Weil/Unramified/HeckeGL.lean/22-basicCosetRep_mem_basicDoubleCoset-and-2-more.md#frag-6e78553c) · `src/Lib/Weil/Unramified/HeckeGL.lean`
-- [`finrank_residueKer`](../../../Weil/Unramified/HeckeGL.lean/23-finrank_residueKer.md#frag-f4b33c59) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`basicCosetRep_mem_basicDoubleCoset`, `residueKer_basicCosetRep`, `basicCosetRep_mem_and_residueKer_eq`](../../../Weil/Unramified/HeckeGL.lean/22-basicCosetRep_mem_basicDoubleCoset-and-2-more.md#frag-6e78553c) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`instance : Fintype (Submodule (ResField w) (n → ResField w))`](../../../Weil/Unramified/HeckeGL.lean/26-instance-Fintype-Submodule-ResField-w-n-ResField-w.md#frag-68dbf9c6) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`heckePolyEval_sum_finrank_eq`](../../../Weil/Unramified/HeckeTransfer.lean/05-heckePolyEval_sum_finrank_eq.md#frag-79fdd5a7) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`heckePolyOp_eq_sum`](../../../Weil/Unramified/HeckeTransfer.lean/06-heckePolyOp_eq_sum.md#frag-68a77985) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
@@ -715,15 +809,20 @@ content_hash: 0009f0b0d64a
 - [`IsFormOfType.isRepOfType_normalisedRep`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/20-IsFormOfType.isRepOfType_normalisedRep.md#frag-3c38ac56) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 - [`exists_baseLevel`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/21-exists_baseLevel.md#frag-047c0b8f) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 - [`IsInertiaSpectrum`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/05-IsInertiaSpectrum.md#frag-ea170485) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
-- [`exists_isInertiaSpectrum_chosenPlace`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/07-exists_isInertiaSpectrum_chosenPlace.md#frag-fdaea98e) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`IsInertiaSpectrum.of_conjPlace`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/06-IsInertiaSpectrum.of_conjPlace.md#frag-952c0ec4) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`exists_isInertiaSpectrum_chosenPlace`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/07-exists_isInertiaSpectrum_chosenPlace.md#frag-1af16213) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`exists_inertiaGroup_isInertiaSpectrum`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/08-exists_inertiaGroup_isInertiaSpectrum.md#frag-c7882382) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`IsRepOfType.exists_map_pow_eq_one_and_ellVal_det_le`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/09-IsRepOfType.exists_map_pow_eq_one_and_ellVal_det_le.md#frag-383671e4) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`IsCommonRootPower`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/10-IsCommonRootPower.md#frag-75790389) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynomial`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/11-IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynom.md#frag-43f3ad3b) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`IsLiftSetting.exists_isCommonRootPower_of_eq_X_sub_one`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/12-IsLiftSetting.exists_isCommonRootPower_of_eq_X_sub_one.md#frag-1a2fe028) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`IsLiftSetting.exists_isCommonRootPower`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/13-IsLiftSetting.exists_isCommonRootPower.md#frag-ff5a8c4a) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`IsRepOfType.exists_inertia_isRoot_charpoly`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/14-IsRepOfType.exists_inertia_isRoot_charpoly.md#frag-d0483de0) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`IsRepOfType.isMainSummandLike`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/16-IsRepOfType.isMainSummandLike.md#frag-14d230c6) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`invAvatar_eq_of_isTameExponent`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/17-invAvatar_eq_of_isTameExponent.md#frag-3e433578) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`HasTwistParahoricType`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/19-HasTwistParahoricType.md#frag-b35e62bc) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
-- [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-40e05e59) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-38538784) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`normalisedRep_quadratic_on_inertia`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/22-normalisedRep_quadratic_on_inertia.md#frag-0dc01518) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`IsRepOfType.isMainSummandLike_twistByChar`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/10-IsRepOfType.isMainSummandLike_twistByChar.md#frag-69019aa0) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 - [`eventually_trace_frob_eq_of_hasLiftHeckePolynomial`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/12-eventually_trace_frob_eq_of_hasLiftHeckePolynomial.md#frag-3a18f0fa) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 - [`exists_isMainSummand_of_isRepOfType`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/13-exists_isMainSummand_of_isRepOfType.md#frag-6a206ae4) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
@@ -732,8 +831,11 @@ content_hash: 0009f0b0d64a
 - [`avatar_conjGal_mul_avatar`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/11-avatar_conjGal_mul_avatar.md#frag-81ebb932) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`isLabelledAt_avatar`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/12-isLabelledAt_avatar.md#frag-4814da36) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`normalisedRep`, `scaledTypePoly`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/32-normalisedRep-and-1-more.md#frag-4ece56e6) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`IsLiftSetting`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`typeProjection`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/34-typeProjection-and-1-more.md#frag-185ebdd7) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`IsRepOfType`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/36-IsRepOfType.md#frag-5ba53108) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`IsLiftSetting.card_le`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/37-IsLiftSetting.card_le-and-2-more.md#frag-6fb7b93e) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`IsLiftSetting.card_le`, `IsLiftSetting.isChosen_chosenPlace`, `IsLiftSetting.isSymmetric_typeProjection`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/37-IsLiftSetting.card_le-and-2-more.md#frag-6fb7b93e) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`IsLiftSetting.typeProjection_eq_self_of_mem_range`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/38-IsLiftSetting.typeProjection_eq_self_of_mem_range.md#frag-4157861b) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`IsLiftSetting.range_typeProjection_mem_invtSubmodule`](../../../../New/Congruences/GaloisRepresentations/SelmerHypotheses.lean/39-IsLiftSetting.range_typeProjection_mem_invtSubmodule.md#frag-7d9f2a36) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`exists_mulChar_orderOf_eq_sq_of_isChosen`](../../../../New/Derivatives/Field/ChosenPlaces.lean/06-exists_mulChar_orderOf_eq_sq_of_isChosen.md#frag-c46544ae) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`chiMLocalRoot`](../../../../New/Derivatives/Field/ChosenPlaces.lean/07-chiMLocalRoot.md#frag-1c6ee304) · `src/New/Derivatives/Field/ChosenPlaces.lean`
@@ -788,11 +890,14 @@ content_hash: 0009f0b0d64a
 - [`LValueData.index_rangeParabolic_incl`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/10-LValueData.index_rangeParabolic_incl.md#frag-99c9f313) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`LValueData.index_stabilizer_inclMatrix_col`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/11-LValueData.index_stabilizer_inclMatrix_col.md#frag-98c95528) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`natCard_GL_unit_resField`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/14-natCard_GL_unit_resField.md#frag-f0e02445) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
-- [`detKernel`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/02-detKernel-and-1-more.md#frag-78105fbf) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
+- [`detKernel`, `detPeriod`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/02-detKernel-and-1-more.md#frag-78105fbf) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
 - [`prod_range_corank_one_sub_q_pow`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/03-prod_range_corank_one_sub_q_pow.md#frag-52e8a046) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
 - [`liftFn_charOfTamePart_det_eq_residueDatum`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/04-liftFn_charOfTamePart_det_eq_residueDatum.md#frag-1d5dd1f9) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
+- [`detKernel_stdEmbFin_mul`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/06-detKernel_stdEmbFin_mul.md#frag-e8ac4bb1) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
+- [`detPeriod_eq_stdClassSum_sum`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/07-detPeriod_eq_stdClassSum_sum.md#frag-a41fe74f) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
+- [`stdLevel_le_rightStabilizer_detKernel`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/08-stdLevel_le_rightStabilizer_detKernel.md#frag-c78c8b86) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
 - [`sum_heckePolyCoeff_smul_modDatum_eq_modDatum`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/09-sum_heckePolyCoeff_smul_modDatum_eq_modDatum.md#frag-0a0bed2c) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
-- [`detPeriod_insert`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/10-detPeriod_insert.md#frag-35fdc629) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
+- [`detPeriod_insert`](../../../../New/OneLift/HeckeValues/PeriodAtOne.lean/10-detPeriod_insert.md#frag-5c70b0be) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
 - [`pointForm_mem_integralForms`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/05-pointForm_mem_integralForms.md#frag-926acee1) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`testColumn`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/11-testColumn.md#frag-592fc122) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`IsPointLift`](../../../../New/OneLift/TestedForms.lean/02-IsPointLift.md#frag-c1c2ae7f) · `src/New/OneLift/TestedForms.lean`
@@ -834,6 +939,8 @@ content_hash: 0009f0b0d64a
 - [`re_sum_coeff_mul_trace_besselTranslate_le`](../../../../New/Spanning/Unfolding/Moments.lean/36-re_sum_coeff_mul_trace_besselTranslate_le.md#frag-e880b505) · `src/New/Spanning/Unfolding/Moments.lean`
 - [`HasAmplitudeBlocks.hilbertSchmidtNorm_asAlgebraHom_comp_sq_le`](../../../../New/Spanning/Unfolding/Moments.lean/37-HasAmplitudeBlocks.hilbertSchmidtNorm_asAlgebraHom_comp_sq_l.md#frag-2c12c36e) · `src/New/Spanning/Unfolding/Moments.lean`
 - [`finrank_source_eq_sourceDim`](../../../../New/Spanning/Unfolding/Moments.lean/38-finrank_source_eq_sourceDim.md#frag-dcc84c82) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`HasAmplitudeBlocks.hilbertSchmidtNorm_one_sub_piTensorElem_comp_sq_le`](../../../../New/Spanning/Unfolding/Moments.lean/39-HasAmplitudeBlocks.hilbertSchmidtNorm_one_sub_piTensorElem_c.md#frag-26446017) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`HasAmplitudeBlocks.isNearIsometry_piTensorElem_comp`](../../../../New/Spanning/Unfolding/Moments.lean/40-HasAmplitudeBlocks.isNearIsometry_piTensorElem_comp.md#frag-e235d8ec) · `src/New/Spanning/Unfolding/Moments.lean`
 - [`reduction_apply_eq_one_apply`](../../../../New/Spanning/Unfolding/ReducedGroups.lean/16-reduction_apply_eq_one_apply.md#frag-a6f44995) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
 - [`mem_reducedImage_besselU`](../../../../New/Spanning/Unfolding/ReducedGroups.lean/17-mem_reducedImage_besselU.md#frag-75744328) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
 - [`card_reducedImage_besselU`](../../../../New/Spanning/Unfolding/ReducedGroups.lean/19-card_reducedImage_besselU.md#frag-946f51ca) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
@@ -893,7 +1000,6 @@ content_hash: 0009f0b0d64a
 - [`le_span_isSphericalOff`](../../AutomorphicForms/HeckeEigenforms.lean/31-le_span_isSphericalOff.md#frag-937c381c) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 - [`lineRelation_offAction`](../../TraceFormula/LevelCut.lean/20-lineRelation_offAction.md#frag-d0f60da6) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
 - [`eulerFactor_mul_eq_prod_inv`](../../../CM/ChowlaSelberg.lean/04-eulerFactor_mul_eq_prod_inv.md#frag-821fed77) · `src/Lib/CM/ChowlaSelberg.lean`
-- [`L_inv`](../../../ClassField/Avatar/HeckeBaseChange.lean/08-L_inv.md#frag-42e447f9) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
 - [`New.GaloisRep.exists_eigenform_rank_one`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/03-New.GaloisRep.exists_eigenform_rank_one.md#frag-f687e888) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
 - [`New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/05-New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040.md#frag-1e7446d3) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
 - [`eq_zero_on_decompGroup`](../../../ClassField/GaloisCohomology/TameSelmerCocycles.lean/08-eq_zero_on_decompGroup.md#frag-e885e7f4) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
@@ -942,7 +1048,6 @@ content_hash: 0009f0b0d64a
 - [`exists_isEigenform_of_hasHeckePolyAt`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/13-exists_isEigenform_of_hasHeckePolyAt.md#frag-b716bf71) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`isWeakBaseChange_of_forall_heckeSplit_eq_smul`](../../../GaloisRep/BaseChange/PrimeDegreeTransfer.lean/20-isWeakBaseChange_of_forall_heckeSplit_eq_smul.md#frag-18f4ffa4) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`GaloisRep.PolyKillsAt.of_mul_frob_pow`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/04-GaloisRep.PolyKillsAt.of_mul_frob_pow.md#frag-156e2542) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
-- [`GaloisRep.Attached.local_global_of_eigencharacter`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/14-GaloisRep.Attached.local_global_of_eigencharacter.md#frag-31f4edcf) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`New.GaloisRep.exists_attached_mul_prod_X_sub_C`](../../../GaloisRep/Main/AllRanks.lean/11-New.GaloisRep.exists_attached_mul_prod_X_sub_C.md#frag-d1852d3c) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`Isotypic.heckePolyAt`](../../../GaloisRep/Main/AllRanks.lean/18-Isotypic.heckeEigenvalues-and-2-more.md#frag-5fd70c1c) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`hasHeckePolyAt_of_mem_eigenformsAt`](../../../GaloisRep/Main/AllRanks.lean/21-mem_eigenformsAt_iff-and-2-more.md#frag-a046d74e) · `src/Lib/GaloisRep/Main/AllRanks.lean`
@@ -980,16 +1085,14 @@ content_hash: 0009f0b0d64a
 - [`span_eq_or_exists_span_eq_mul`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/35-span_eq_or_exists_span_eq_mul.md#frag-6dc573ae) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`prime_inert_or_eq_mul`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/36-prime_inert_or_eq_mul.md#frag-98ab0590) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`card_echelonRows`](../../../LocalGL/Iwahori/HeckeDegrees.lean/19-card_echelonRows.md#frag-d33f2332) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
-- [`New.Patching.le_norm_sq_of_isRoot_of_not_isRoot_mul`](../../../LocalGL/SphericalChainLemma.lean/18-New.Patching.le_norm_sq_of_isRoot_of_not_isRoot_mul.md#frag-8dff121a) · `src/Lib/LocalGL/SphericalChainLemma.lean`
-- [`New.Patching.isRoot_chain_of_norm`](../../../LocalGL/SphericalChainLemma.lean/19-New.Patching.isRoot_chain_of_norm.md#frag-de426e44) · `src/Lib/LocalGL/SphericalChainLemma.lean`
 - [`AvatarCompatAt`](../../../PadicHodge/Characters.lean/46-AvatarCompatAt.md#frag-cf5a2518) · `src/Lib/PadicHodge/Characters.lean`
 - [`_root_.New.AlgHeckeChar.avatar_frob`](../../../PadicHodge/Characters.lean/47-_root_.New.AlgHeckeChar.avatar_frob.md#frag-4d5606fa) · `src/Lib/PadicHodge/Characters.lean`
 - [`New.GaloisRep.IsSplitPrimeToDisc.isSplit_and_prime_q`](../../../Shimura/HeckeTower/HeckeData.lean/11-New.GaloisRep.IsSplitPrimeToDisc.isSplit_and_prime_q.md#frag-0cb1f236) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`New.GaloisRep.IsSplitPrimeToDisc.prime_q`, `New.GaloisRep.IsSplitPrimeToDisc.q_mem_asIdeal_iff`](../../../Shimura/HeckeTower/HeckeData.lean/12-New.GaloisRep.IsSplitPrimeToDisc.isSplit-and-2-more.md#frag-b7c1e710) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`eventually_isNeat`](../../../Shimura/HeckeTower/HeckeData.lean/50-eventually_isNeat.md#frag-eb07c2c9) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`pel_good_of_safe`](../../../Shimura/IntegralModel/PELDataExistence.lean/07-pel_good_of_safe.md#frag-10bba10b) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
 - [`natCast_notMem_of_coprime`](../../../Shimura/IntegralModel/PELDataExistence.lean/15-natCast_notMem_of_coprime.md#frag-9a47e7ae) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
 - [`exists_forall_dvd_exists_isSafeGoodPEL`](../../../Shimura/IntegralModel/PELDataExistence.lean/17-exists_forall_dvd_exists_isSafeGoodPEL.md#frag-928c641f) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
-- [`vacuumSum_eq_L_div_eulerProd`](../../../SiegelWeil/RallisInner/SharpData.lean/34-vacuumSum_eq_L_div_eulerProd.md#frag-3f11784a) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`lValueProd`](../../../SiegelWeil/Tower/FiniteTateIntegral.lean/02-lValueProd-and-2-more.md#frag-579e9da0) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
 - [`lValueProd_succ`](../../../SiegelWeil/Tower/FiniteTateIntegral.lean/04-lValueProd_succ.md#frag-6ff99fbc) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
 - [`stepWeight`](../../../SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean/27-stepWeight.md#frag-571159d0) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
@@ -1093,7 +1196,7 @@ TODO(agent): one line saying what this block is.
 /-- The completion E_w of E at the finite place w. -/
 abbrev LocField : Type _ := w.adicCompletion E
 ```
-<sub>`frag:1be7107f` · L129–130</sub>
+<sub>`frag:1be7107f` · L129–130 · uses [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -1115,7 +1218,7 @@ TODO(agent): one line saying what this block is.
 /-- The ring of integers of the completion E_w of E at the finite place w. -/
 abbrev LocInt : ValuationSubring (adicCompletion E w) := w.adicCompletionIntegers E
 ```
-<sub>`frag:185d96c8` · L133–134</sub>
+<sub>`frag:185d96c8` · L133–134 · uses [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -1136,7 +1239,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 instance : CommSemiring (LocInt w) := CommRing.toCommSemiring
 ```
-<sub>`frag:9200e4a8` · L137–137 · uses [`LocInt`](#frag-185d96c8)</sub>
+<sub>`frag:9200e4a8` · L137–137 · uses [`LocInt`](#frag-185d96c8), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -1158,7 +1261,7 @@ TODO(agent): one line saying what this block is.
 -- The local ring structure, for the semiring structure that comes from the commutative ring one.
 instance : @IsLocalRing (LocInt w) CommRing.toCommSemiring.toSemiring := inferInstance
 ```
-<sub>`frag:fffb37c5` · L140–141 · uses [`LocInt`](#frag-185d96c8)</sub>
+<sub>`frag:fffb37c5` · L140–141 · uses [`LocInt`](#frag-185d96c8), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -1182,7 +1285,7 @@ TODO(agent): one line saying what this block is.
 def ResField : Type _ := IsLocalRing.ResidueField (LocInt w)
   deriving Field, Algebra (𝓞 E)
 ```
-<sub>`frag:09ea8d94` · L144–147 · uses [`LocInt`](#frag-185d96c8)</sub>
+<sub>`frag:09ea8d94` · L144–147 · uses [`LocInt`](#frag-185d96c8), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -1204,7 +1307,7 @@ TODO(agent): one line saying what this block is.
 /-- The absolute norm of the prime ideal w, that is, the order of its residue field. -/
 abbrev FinPlace.q : ℕ := w.asIdeal.absNorm
 ```
-<sub>`frag:1f30da52` · L150–151</sub>
+<sub>`frag:1f30da52` · L150–151 · uses [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

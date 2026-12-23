@@ -36,6 +36,7 @@ content_hash: 7b69195f44ef
 **Source:** [`src/Lib/General/Geometry/EtaleCharts.lean` L340–346](../../../../../../src/Lib/General/Geometry/EtaleCharts.lean#L340-L346) · **File overview:** [EtaleCharts.lean](README.md)
 
 **Depends on:**
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`structureMap`](03-affineSpace-and-9-more.md#frag-f9a36040)
 
 **Used by:**
@@ -64,7 +65,7 @@ lemma map_map_structureMap (φ : A ⟶ B) (z : X.obj (of k k)) :
   rw [← X.map_comp_apply]
   rcongr
 ```
-<sub>`frag:f5aad43c` · L340–346 · uses [`structureMap`](03-affineSpace-and-9-more.md#frag-f9a36040)</sub>
+<sub>`frag:f5aad43c` · L340–346 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`structureMap`](03-affineSpace-and-9-more.md#frag-f9a36040)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

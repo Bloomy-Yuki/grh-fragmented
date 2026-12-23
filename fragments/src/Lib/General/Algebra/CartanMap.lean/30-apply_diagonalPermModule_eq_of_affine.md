@@ -45,6 +45,7 @@ content_hash: "439608e29949"
 - [`perm_pow_eq_one_of_map_sub`](21-perm_pow_eq_one_of_map_sub.md#frag-5eeebc5f)
 - [`apply_restrictAlong_eq_of_inv_mul_mem`](29-apply_restrictAlong_eq_of_inv_mul_mem.md#frag-53c3ad3e)
 - [`permModule`](05-permModule.md#frag-645a890e)
+- [`restrictTo`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
 - [`IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective`](31-IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective.md#frag-7c0a01b5)
@@ -132,7 +133,7 @@ TODO(agent): one line saying what this block is.
 
 end Multiplicative
 ```
-<sub>`frag:d3f6dec1` · L585–616 · uses [`perm_pow_eq_one_of_map_sub`](21-perm_pow_eq_one_of_map_sub.md#frag-5eeebc5f), [`apply_restrictAlong_eq_of_inv_mul_mem`](29-apply_restrictAlong_eq_of_inv_mul_mem.md#frag-53c3ad3e), [`permModule`](05-permModule.md#frag-645a890e)</sub>
+<sub>`frag:d3f6dec1` · L585–616 · uses [`perm_pow_eq_one_of_map_sub`](21-perm_pow_eq_one_of_map_sub.md#frag-5eeebc5f), [`apply_restrictAlong_eq_of_inv_mul_mem`](29-apply_restrictAlong_eq_of_inv_mul_mem.md#frag-53c3ad3e), [`permModule`](05-permModule.md#frag-645a890e), [`restrictTo`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

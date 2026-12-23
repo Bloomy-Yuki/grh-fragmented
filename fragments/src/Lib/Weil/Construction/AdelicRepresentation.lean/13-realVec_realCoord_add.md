@@ -37,9 +37,10 @@ content_hash: 2526922f1145
 
 **Depends on:**
 - [`realVec`, `realCoord`](12-S-and-9-more.md#frag-6bd055e9)
+- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`scaleIdele`](../WeilData.lean/04-scaleIdele-and-1-more.md#frag-b518e7dd) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`WeilData.conj_scaleIdele_mul`](02-WeilData.conj_scaleIdele_mul.md#frag-63b11ee6)
-- [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
+- [`ext`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-433397df) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
 - [`rho_integrated_realCoord`](../VacuumProjections.lean/07-rho_integrated_realCoord.md#frag-619f28c7) · `src/Lib/Weil/Construction/VacuumProjections.lean`
@@ -65,7 +66,7 @@ lemma realVec_realCoord_add : realVec (realCoord y) + (fun i : n ↦ (0, (y i).2
     grind [conj_scaleIdele_mul]
   ext <;> simp [realVec, realCoord, mul_div_cancel₀ _ (h_ne _)]
 ```
-<sub>`frag:61743d16` · L315–321 · uses [`realVec`](12-S-and-9-more.md#frag-6bd055e9), [`realCoord`](12-S-and-9-more.md#frag-2ded737c), [`scaleIdele`](../WeilData.lean/04-scaleIdele-and-1-more.md#frag-b518e7dd), [`WeilData.conj_scaleIdele_mul`](02-WeilData.conj_scaleIdele_mul.md#frag-63b11ee6), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b)</sub>
+<sub>`frag:61743d16` · L315–321 · uses [`realVec`](12-S-and-9-more.md#frag-6bd055e9), [`realCoord`](12-S-and-9-more.md#frag-2ded737c), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`scaleIdele`](../WeilData.lean/04-scaleIdele-and-1-more.md#frag-b518e7dd), [`WeilData.conj_scaleIdele_mul`](02-WeilData.conj_scaleIdele_mul.md#frag-63b11ee6), [`ext`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-433397df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

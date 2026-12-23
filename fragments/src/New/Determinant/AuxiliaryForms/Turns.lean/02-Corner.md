@@ -37,12 +37,29 @@ content_hash: 492bac72b630
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`GridNode`, `NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 
 **Used by:**
 - [`diagonalCorner`](../DiagonalTurns.lean/11-diagonalCorner.md#frag-c126c588) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`oldEdges`](03-oldEdges-and-2-more.md#frag-e05b220a)
-- [`oldColumn_oldTuple`](06-oldColumn_oldTuple-and-9-more.md#frag-14ba63d1)
+- [`oldEdges`, `newEdges`, `char`](03-oldEdges-and-2-more.md#frag-e05b220a)
+- [`IsTurn`](04-IsTurn.md#frag-327aac28)
+- [`oldMatrix`, `oldColumn`, `newMatrix`, `newRow`, `oldTuple` …](05-oldMatrix-and-9-more.md#frag-b91dbe54)
+- [`oldColumn_oldTuple`, `newRow_newTuple`, `low_notMem`, `lowExt_notMem`, `high_notMem` …](06-oldColumn_oldTuple-and-9-more.md#frag-14ba63d1)
+- [`oldMatrix_oldTuple`, `newMatrix_newTuple`](07-oldMatrix_oldTuple-and-1-more.md#frag-5d2fed2d)
+- [`sum_tuplesOn_oldEdges`](08-sum_tuplesOn_oldEdges.md#frag-3d4b9986)
+- [`sum_tuplesOn_newEdges`](09-sum_tuplesOn_newEdges.md#frag-1dac81a2)
+- [`columnFourier_congr`](10-columnFourier_congr.md#frag-3e79bd23)
+- [`columnFourier_tupleAction`](11-columnFourier_tupleAction.md#frag-83af1242)
+- [`hasLeftInv_of_columnFourier_ne_zero`](12-hasLeftInv_of_columnFourier_ne_zero.md#frag-b9e601bf)
+- [`newRow_tupleAction`](13-newRow_tupleAction.md#frag-90d1902d)
+- [`newMatrix_tupleAction`](14-newMatrix_tupleAction.md#frag-6b68685d)
+- [`areMatched_columnFourier`](15-areMatched_columnFourier.md#frag-b19774b0)
+- [`turned_tupleAction`](16-turned_tupleAction.md#frag-d131b50b)
+- [`exists_turned_eq`](17-exists_turned_eq.md#frag-40b60d23)
+- [`hasLeftInv_of_turned_ne_zero`](18-hasLeftInv_of_turned_ne_zero.md#frag-7083ec85)
+- [`isSumOfRootsOfUnity_turned`](19-isSumOfRootsOfUnity_turned.md#frag-1b2d2dae)
+- [`sum_eq_of_squareLaw`](21-sum_eq_of_squareLaw.md#frag-82346da3)
 - [`innerCorner`](32-innerCorner.md#frag-962b5e71)
 - [`sum_formMap_eq_of_squareLaw`](35-sum_formMap_eq_of_squareLaw.md#frag-41cf6b76)
 - [`exists_transfersPeriods_off_diagonal`](36-exists_transfersPeriods_off_diagonal.md#frag-1d587efe)
@@ -81,7 +98,7 @@ structure Corner (D : Data P) (B T : Type) where
   /-- The basis of `Ṽ` is that of `V` and `T`. -/
   highEquiv : D.NodeIndex high ⊕ T ≃ D.NodeIndex highExt
 ```
-<sub>`frag:3a539caa` · L70–92 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`GridNode`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9), [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5)</sub>
+<sub>`frag:3a539caa` · L70–92 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GridNode`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9), [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

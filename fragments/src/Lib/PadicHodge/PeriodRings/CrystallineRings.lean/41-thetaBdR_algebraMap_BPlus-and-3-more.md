@@ -41,19 +41,22 @@ content_hash: a81c71c1312b
 
 **Depends on:**
 - [`thetaBdR`](40-thetaEquiv-and-1-more.md#frag-67f976d9)
+- [`BPlus`, `BdRPlus`](02-Amax-and-3-more.md#frag-786feb02)
 - [`thetaBPlus`](18-actBmax-and-3-more.md#frag-080ec7f0)
-- [`theta`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Ainf`, `theta`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`thetaBPlus_ainf`](19-thetaAmax_algebraMap-and-2-more.md#frag-4d65f258)
-- [`BdRPlus`, `BPlus`](02-Amax-and-3-more.md#frag-7138838b)
 - [`pow_dvd_iff`, `exists_approx`](../../../General/Algebra/AdicCompletion.lean/25-exists_approx-and-3-more.md#frag-16b8300e) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
 - [`pow_smul_mem_range_BPlus`](../../Crystalline/FixedRatios.lean/02-pow_smul_mem_range_BPlus.md#frag-a891ec03) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
 - [`New.Period.exists_norm_thetaBdR_mul_le`](../../Limit/TraceLimit.lean/02-New.Period.exists_norm_thetaBdR_mul_le.md#frag-02c41807) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`BdRPlus.isUnit_iff`](44-BdRPlus.isUnit_iff.md#frag-0b7f0b7e)
+- [`Lift.Chart.IsChartOf.dvd_extendToBPlus`](../../Crystalline/FixedRatios.lean/05-Lift.Chart.IsChartOf.dvd_extendToBPlus.md#frag-263f5faa) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
+- [`IsChartOf.exists_mulVec_extendToBPlus_eq_smul`](../../Kisin/PeriodMatrixBasis.lean/39-IsChartOf.exists_mulVec_extendToBPlus_eq_smul.md#frag-0cc9e27e) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`thetaBdR_eq_zero_iff`](43-thetaBdR_eq_zero_iff.md#frag-f61f720f)
 - [`instance [FaithfulSMul R BPlus] : FaithfulSMul R BdRPlus`](46-instance-FaithfulSMul-R-BPlus-FaithfulSMul-R-BdRPlus.md#frag-5353e8e9)
 - [`BdRPlus.exists_Ainf_approx`](42-BdRPlus.exists_Ainf_approx.md#frag-8ec87c85)
+- [`Bmax.exists_coe_eq_sub`](../DeRhamPeriods.lean/23-Bmax.exists_coe_eq_sub.md#frag-f0a59455) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 <!-- /frag:links -->
 
 <a id="frag-eeee0c62"></a>
@@ -69,7 +72,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma thetaBdR_algebraMap_BPlus : thetaBdR y = thetaBPlus y := (rfl)
 ```
-<sub>`frag:eeee0c62` · L926–928 · uses [`thetaBdR`](40-thetaEquiv-and-1-more.md#frag-67f976d9), [`thetaBPlus`](18-actBmax-and-3-more.md#frag-080ec7f0)</sub>
+<sub>`frag:eeee0c62` · L926–928 · uses [`thetaBdR`](40-thetaEquiv-and-1-more.md#frag-67f976d9), [`BPlus`](02-Amax-and-3-more.md#frag-786feb02), [`thetaBPlus`](18-actBmax-and-3-more.md#frag-080ec7f0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +95,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma thetaBdR_ainf : thetaBdR a = (theta a).val := thetaBPlus_ainf a
 ```
-<sub>`frag:df8b65eb` · L931–933 · uses [`thetaBdR`](40-thetaEquiv-and-1-more.md#frag-67f976d9), [`theta`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`thetaBPlus_ainf`](19-thetaAmax_algebraMap-and-2-more.md#frag-4d65f258)</sub>
+<sub>`frag:df8b65eb` · L931–933 · uses [`thetaBdR`](40-thetaEquiv-and-1-more.md#frag-67f976d9), [`Ainf`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`theta`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`thetaBPlus_ainf`](19-thetaAmax_algebraMap-and-2-more.md#frag-4d65f258)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

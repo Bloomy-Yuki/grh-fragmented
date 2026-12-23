@@ -37,6 +37,8 @@ content_hash: 799b2d3843a3
 
 **Depends on:**
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.k`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 - [`scaledSiegelConst`, `mainSecondMoment`, `identitySecondMoment`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-8548a98a) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -94,7 +96,7 @@ lemma sieve_constant_le [S.IsAdmissible] {kPred numSieved : ℕ} (hk : 𝔰.k = 
         ((1 + (S.b ^ 4)⁻¹) * (S.b ^ (6 * 𝔰.k))⁻¹ ^ numSieved * S.mainSecondMoment *
           S.unipotentCovolume ^ 2) := by
 ```
-<sub>`frag:5e664149` · L278–299 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`scaledSiegelConst`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-8548a98a), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`poissonConst`](../GlobalSieve.lean/22-GlobalHead-and-6-more.md#frag-b018be9f), [`decayConst`](../GlobalSieve.lean/35-decayConst.md#frag-fb3964dc), [`normalizingConst`](07-normalizingConst.md#frag-cf78b537) +2 more</sub>
+<sub>`frag:5e664149` · L278–299 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`scaledSiegelConst`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-8548a98a), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`poissonConst`](../GlobalSieve.lean/22-GlobalHead-and-6-more.md#frag-b018be9f) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -177,7 +179,7 @@ TODO(agent): one line saying what this block is.
         (by simpa using inv_anti₀ (by simp) S.thousand_le_b)]
     _ = _ := by ring
 ```
-<sub>`frag:90dafd23` · L301–363 · uses [`mainSecondMoment`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55), [`mainSecondMoment_nonneg`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dc83ac6b), [`identitySecondMoment`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-bad32240), [`identitySecondMoment_nonneg`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dff6883d), [`besselDegree`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-d3272cd0), [`besselDegree_pos`](../../Unfolding/Setup.lean/18-besselDegree_pos.md#frag-4efb5c94), [`Shape.openCellConst`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-8f2308c7), [`Shape.openCellConst_pos`](../../Bessel/Basic.lean/49-Shape.openCellConst_pos.md#frag-097fbb1b) +17 more</sub>
+<sub>`frag:90dafd23` · L301–363 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`mainSecondMoment`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55), [`mainSecondMoment_nonneg`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dc83ac6b), [`identitySecondMoment`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-bad32240), [`identitySecondMoment_nonneg`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dff6883d), [`besselDegree`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-d3272cd0), [`besselDegree_pos`](../../Unfolding/Setup.lean/18-besselDegree_pos.md#frag-4efb5c94) +19 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

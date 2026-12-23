@@ -36,7 +36,7 @@ content_hash: 1945f1228ab8
 **Source:** [`src/Lib/LocalGL/Green/HallAlgebra.lean` L682–789](../../../../../../src/Lib/LocalGL/Green/HallAlgebra.lean#L682-L789) · **File overview:** [HallAlgebra.lean](README.md)
 
 **Depends on:**
-- [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc)
+- [`Hall`, `simClassOf`](02-SimClass-and-2-more.md#frag-875e0b31)
 - [`StableSubspace`, `StableSubspace.endOnSub`, `StableSubspace.endOnQuot`](04-StableSubspace-and-3-more.md#frag-3000f6fc)
 - [`blockAverage`](25-blockAverage-and-7-more.md#frag-6b99b793)
 - [`blockTriangularEnd`](11-blockTriangularEnd-and-2-more.md#frag-bbfa9756)
@@ -81,7 +81,7 @@ lemma blockAverage_mul :
         (F.blockAverage (simClassOf A.endOnSub) * H.blockAverage (simClassOf A.endOnQuot))
           (simClassOf b) := by
 ```
-<sub>`frag:a34ec7bd` · L682–692 · uses [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc), [`StableSubspace`](04-StableSubspace-and-3-more.md#frag-3000f6fc), [`blockAverage`](25-blockAverage-and-7-more.md#frag-6b99b793)</sub>
+<sub>`frag:a34ec7bd` · L682–692 · uses [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31), [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc), [`StableSubspace`](04-StableSubspace-and-3-more.md#frag-3000f6fc), [`blockAverage`](25-blockAverage-and-7-more.md#frag-6b99b793), [`StableSubspace.endOnSub`](04-StableSubspace-and-3-more.md#frag-f362731e), [`StableSubspace.endOnQuot`](04-StableSubspace-and-3-more.md#frag-238654b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -179,7 +179,7 @@ TODO(agent): one line saying what this block is.
     simpa using (B.compatibleMaps A).card_eq_card_quotient_mul_card
   simp_rw [S, h_card, ← card_prod, ← finMean_eq]
 ```
-<sub>`frag:a6a4fcb9` · L694–771 · uses [`StableSubspace`](04-StableSubspace-and-3-more.md#frag-3000f6fc), [`blockTriangularEnd`](11-blockTriangularEnd-and-2-more.md#frag-bbfa9756), [`StableSubspace.comap`](14-StableSubspace.comap.md#frag-65b73d33), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc), [`Hall.mul_simClassOf`](18-Hall.mul_simClassOf.md#frag-3cbbfef6), [`blockAverage_simClassOf`](26-blockAverage_simClassOf.md#frag-e7e0e014), [`finMean_eq`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-dc924eeb) +1 more</sub>
+<sub>`frag:a6a4fcb9` · L694–771 · uses [`StableSubspace`](04-StableSubspace-and-3-more.md#frag-3000f6fc), [`blockTriangularEnd`](11-blockTriangularEnd-and-2-more.md#frag-bbfa9756), [`StableSubspace.comap`](14-StableSubspace.comap.md#frag-65b73d33), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31), [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc), [`Hall.mul_simClassOf`](18-Hall.mul_simClassOf.md#frag-3cbbfef6), [`blockAverage_simClassOf`](26-blockAverage_simClassOf.md#frag-e7e0e014) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

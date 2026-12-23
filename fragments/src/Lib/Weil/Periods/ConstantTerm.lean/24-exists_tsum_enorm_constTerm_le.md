@@ -38,12 +38,15 @@ content_hash: 4d09a4bd77c2
 
 **Depends on:**
 - [`stringReversal`, `nonnegMaps`, `mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`constTerm`](11-Space.ratParabolic-and-4-more.md#frag-a3054d9a)
 - [`exists_splitting_k_eq_inclMatrix`](14-exists_splitting_k_eq_inclMatrix.md#frag-07fc02b8)
 - [`exists_equiv_constTerm_eq_theta_slice`](22-exists_equiv_constTerm_eq_theta_slice.md#frag-e647a590)
+- [`tsum_enorm_slice_le`](../../MixedModel/ZeroTerm.lean/23-tsum_enorm_slice_le.md#frag-0c7a164b) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
@@ -67,7 +70,7 @@ lemma exists_tsum_enorm_constTerm_le (hd : ∀ b : ι', d (Y'.stringReversal b) 
     ∃ M : NNReal, ∀ f : 𝒮 (V.hom V'),
       ∑' x : ratMatrices E ι' ι ⧸ Y.nonnegMaps d, ‖Y.constTerm d f x.out‖ₑ ≤ M * ‖f‖ₑ := by
 ```
-<sub>`frag:4fd9b280` · L586–591 · uses [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200), [`constTerm`](11-Space.ratParabolic-and-4-more.md#frag-a3054d9a)</sub>
+<sub>`frag:4fd9b280` · L586–591 · uses [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200), [`constTerm`](11-Space.ratParabolic-and-4-more.md#frag-a3054d9a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +100,7 @@ TODO(agent): one line saying what this block is.
     _ ≤ ‖U.θ‖ₑ * (M * ‖f‖ₑ) := by grw [U.θ.le_opENorm, ENNReal.tsum_mul_left, hM]
     _ = (‖U.θ‖₊ * M : NNReal) * ‖f‖ₑ := by rw [ENNReal.coe_mul, mul_assoc, enorm_eq_nnnorm]
 ```
-<sub>`frag:a6dd0c9f` · L593–602 · uses [`exists_splitting_k_eq_inclMatrix`](14-exists_splitting_k_eq_inclMatrix.md#frag-07fc02b8), [`exists_equiv_constTerm_eq_theta_slice`](22-exists_equiv_constTerm_eq_theta_slice.md#frag-e647a590), [`mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
+<sub>`frag:a6dd0c9f` · L593–602 · uses [`exists_splitting_k_eq_inclMatrix`](14-exists_splitting_k_eq_inclMatrix.md#frag-07fc02b8), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`exists_equiv_constTerm_eq_theta_slice`](22-exists_equiv_constTerm_eq_theta_slice.md#frag-e647a590), [`tsum_enorm_slice_le`](../../MixedModel/ZeroTerm.lean/23-tsum_enorm_slice_le.md#frag-0c7a164b), [`mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

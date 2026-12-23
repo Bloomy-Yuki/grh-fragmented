@@ -58,6 +58,7 @@ content_hash: f536f0fbb406
 - [`coprime_card_of_le_torsionBySet`](09-coprime_card_of_le_torsionBySet.md#frag-f1455e4a)
 - [`IsCutDegree`, `thetaRanks`](../../ThetaModuli/FlatClosure.lean/02-instance-Fintype-degree-1-d-Set-J-0-N-and-2-more.md#frag-da93d3dc) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
 - [`eventually_isCutDegree`](../../ThetaModuli/FlatClosure.lean/03-eventually_isCutDegree.md#frag-ccccb5c0) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
+- [`FinPlace.one_lt_q`](../../../Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-ce6d4d8c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`natCast_notMem_of_coprime`](15-natCast_notMem_of_coprime.md#frag-9a47e7ae)
 - [`conjugate_comp_eq_of_comp_ne`](14-conjugate_comp_eq_of_comp_ne.md#frag-f05275b1)
 - [`ψf_xiForm_eq_one_of_torsionClass_eq_zero`](08-f_xiForm_eq_one_of_torsionClass_eq_zero.md#frag-9d842eb1)
@@ -189,7 +190,7 @@ TODO(agent): one line saying what this block is.
     simpa [D, ← eq_zero_iff_mem] using h𝔑_notMem ∘ w.asIdeal.mem_of_dvd hN
   exact pel_good_of_safe D rfl hw h_units.left h_units.right
 ```
-<sub>`frag:928c641f` · L399–478 · uses [`QuadField`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`betaK`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/16-betaK.md#frag-97775e3a), [`sqrtNegD`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-6d36d963), [`map_star_CM`](../../../Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-0d27e464), [`Variety.HasPadding`](../../ThetaModuli/PELThetaTori.lean/02-Variety.xiForm-and-1-more.md#frag-b64a9bba), [`eventually_hasPadding`](03-eventually_hasPadding.md#frag-a16d4b1c), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`exists_star_eq_neg_and_im_pos`](04-exists_star_eq_neg_and_im_pos.md#frag-f18fa09e) +16 more</sub>
+<sub>`frag:928c641f` · L399–478 · uses [`QuadField`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`betaK`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/16-betaK.md#frag-97775e3a), [`sqrtNegD`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-6d36d963), [`map_star_CM`](../../../Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-0d27e464), [`Variety.HasPadding`](../../ThetaModuli/PELThetaTori.lean/02-Variety.xiForm-and-1-more.md#frag-b64a9bba), [`eventually_hasPadding`](03-eventually_hasPadding.md#frag-a16d4b1c), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`exists_star_eq_neg_and_im_pos`](04-exists_star_eq_neg_and_im_pos.md#frag-f18fa09e) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

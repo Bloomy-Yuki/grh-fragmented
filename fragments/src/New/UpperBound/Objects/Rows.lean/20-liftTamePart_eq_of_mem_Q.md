@@ -36,6 +36,9 @@ content_hash: b05113ebc615
 **Source:** [`src/New/UpperBound/Objects/Rows.lean` L387–391](../../../../../../src/New/UpperBound/Objects/Rows.lean#L387-L391) · **File overview:** [Rows.lean](README.md)
 
 **Depends on:**
+- [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`liftTamePart`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-01ee6540) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`normQ_mem_and_notMem_of_mem_Q`](04-normQ_mem_and_notMem_of_mem_Q.md#frag-998c1cb7)
@@ -59,7 +62,7 @@ places. -/
 lemma liftTamePart_eq_of_mem_Q (w : ϑ.Q) : D.liftTamePart ϑ j w = ϑ.tamePart w := by
   simp [liftTamePart, IsChosen, (D.normQ_mem_and_notMem_of_mem_Q ϑ (.inl w.prop)).right.left]
 ```
-<sub>`frag:7b7f0036` · L387–391 · uses [`liftTamePart`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-01ee6540), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`normQ_mem_and_notMem_of_mem_Q`](04-normQ_mem_and_notMem_of_mem_Q.md#frag-998c1cb7)</sub>
+<sub>`frag:7b7f0036` · L387–391 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`liftTamePart`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-01ee6540), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`normQ_mem_and_notMem_of_mem_Q`](04-normQ_mem_and_notMem_of_mem_Q.md#frag-998c1cb7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

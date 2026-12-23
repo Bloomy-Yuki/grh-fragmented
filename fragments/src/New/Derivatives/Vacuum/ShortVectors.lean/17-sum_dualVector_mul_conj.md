@@ -37,6 +37,7 @@ content_hash: 7fdf5e91efcb
 
 **Depends on:**
 - [`Φ`, `E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`dualVector`, `ceilLogQ₁`, `cyclotomicQuotient`](14-ceilLogQ1-and-2-more.md#frag-28a5b286)
 - [`ζ`, `galOfPlace`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
@@ -70,7 +71,7 @@ lemma sum_dualVector_mul_conj (σ τ : P.Φ s) :
     ∑ i : Fin (P.q₁ s).totient, Φ σ (P.dualVector s i) * conj (Φ τ ((P.ζ s)⁻¹ ^ i.val)) =
       if σ = τ then conj (quadGen P.d) ^ P.ceilLogQ₁ s else 0 := by
 ```
-<sub>`frag:1a629179` · L350–355 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`dualVector`](14-ceilLogQ1-and-2-more.md#frag-28a5b286), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b), [`quadGen`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`ceilLogQ₁`](14-ceilLogQ1-and-2-more.md#frag-b65b8a43)</sub>
+<sub>`frag:1a629179` · L350–355 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`dualVector`](14-ceilLogQ1-and-2-more.md#frag-28a5b286), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b), [`quadGen`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`ceilLogQ₁`](14-ceilLogQ1-and-2-more.md#frag-b65b8a43)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +113,7 @@ TODO(agent): one line saying what this block is.
         exact sum_congr rfl fun i _ ↦ by ring
     _ = _ := by simp [h_swap, Matrix.one_apply, eq_comm]
 ```
-<sub>`frag:c75782b4` · L357–378 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`cyclotomicQuotient`](14-ceilLogQ1-and-2-more.md#frag-d0845233), [`relDifferentGen`](../../Field/PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b), [`coe_trace_eq_sum`](../TightFrames.lean/09-coe_trace_eq_sum-and-1-more.md#frag-65c0b48f), [`trace_coeff_cyclotomicQuotient_div_mul_pow`](16-trace_coeff_cyclotomicQuotient_div_mul_pow.md#frag-7b177fc3) +8 more</sub>
+<sub>`frag:c75782b4` · L357–378 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`cyclotomicQuotient`](14-ceilLogQ1-and-2-more.md#frag-d0845233), [`relDifferentGen`](../../Field/PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b), [`coe_trace_eq_sum`](../TightFrames.lean/09-coe_trace_eq_sum-and-1-more.md#frag-65c0b48f) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -44,6 +44,8 @@ content_hash: bde06f5fe33f
 
 **Used by:**
 - [`eq_pow_of_isFrob`](../TameInertia.lean/21-eq_pow_of_isFrob.md#frag-a0dfe43d) · `src/Lib/ClassField/Places/TameInertia.lean`
+- [`exists_cyclotomicChar_pow_sub_one_dvd_pow_padicValNat`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/03-exists_cyclotomicChar_pow_sub_one_dvd_pow_padicValNat.md#frag-580e67f5) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`eventually_span_eq_top_and_exists_scalar_of_tame_pair`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/15-eventually_span_eq_top_and_exists_scalar_of_tame_pair.md#frag-f2d4b329) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 <!-- /frag:links -->
 
 <a id="frag-1073615c"></a>

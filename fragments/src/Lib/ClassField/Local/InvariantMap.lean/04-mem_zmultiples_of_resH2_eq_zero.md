@@ -38,10 +38,12 @@ content_hash: b842d5e016c1
 
 **Depends on:**
 - [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
+- [`resH2`, `restrictTo`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`mem_of_prime_step`](../../GaloisCohomology/ShapiroCorestriction.lean/19-mem_of_prime_step.md#frag-0008da12) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
 - [`resH2_subgroupOf_eq_zero_symm`](../../GaloisCohomology/ShapiroCorestriction.lean/18-resH2_subgroupOf_eq_zero_symm.md#frag-616788f5) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
 - [`index_smul_eq_zero_of_resH2`](../../GaloisCohomology/ShapiroCorestriction.lean/14-index_smul_eq_zero_of_resH2.md#frag-f9a58d47) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
 - [`mem_zmultiples_of_index_prime`](03-mem_zmultiples_of_index_prime.md#frag-e9ea0b30)
+- [`IsLocalGalois`](../../Places/GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsLocalGalois.of_finite`](../../Places/LocalFields.lean/19-IsLocalGalois.of_finite-and-1-more.md#frag-0fde9505) · `src/Lib/ClassField/Places/LocalFields.lean`
 
 **Used by:**
@@ -65,7 +67,7 @@ lemma mem_zmultiples_of_resH2_eq_zero [V.Normal] {β x : (unitsModule Γ).H2}
     (hβ : (unitsModule Γ).resH2 V β = 0) (hβ_order : ∀ n : ℕ, n • β = 0 → V.index ∣ n)
     (hx : (unitsModule Γ).resH2 V x = 0) : x ∈ AddSubgroup.zmultiples β := by
 ```
-<sub>`frag:deaccc0f` · L115–120 · uses [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816)</sub>
+<sub>`frag:deaccc0f` · L115–120 · uses [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`resH2`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +123,7 @@ TODO(agent): one line saying what this block is.
   refine ⟨s + j • V'.index • β, by aesop, ?_⟩
   rw [← sub_sub, map_sub, ← hj, map_zsmul, map_nsmul, sub_self]
 ```
-<sub>`frag:11df70eb` · L122–157 · uses [`mem_of_prime_step`](../../GaloisCohomology/ShapiroCorestriction.lean/19-mem_of_prime_step.md#frag-0008da12), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`resH2_subgroupOf_eq_zero_symm`](../../GaloisCohomology/ShapiroCorestriction.lean/18-resH2_subgroupOf_eq_zero_symm.md#frag-616788f5), [`index_smul_eq_zero_of_resH2`](../../GaloisCohomology/ShapiroCorestriction.lean/14-index_smul_eq_zero_of_resH2.md#frag-f9a58d47), [`mem_zmultiples_of_index_prime`](03-mem_zmultiples_of_index_prime.md#frag-e9ea0b30), [`IsLocalGalois.of_finite`](../../Places/LocalFields.lean/19-IsLocalGalois.of_finite-and-1-more.md#frag-0fde9505)</sub>
+<sub>`frag:11df70eb` · L122–157 · uses [`mem_of_prime_step`](../../GaloisCohomology/ShapiroCorestriction.lean/19-mem_of_prime_step.md#frag-0008da12), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`resH2_subgroupOf_eq_zero_symm`](../../GaloisCohomology/ShapiroCorestriction.lean/18-resH2_subgroupOf_eq_zero_symm.md#frag-616788f5), [`index_smul_eq_zero_of_resH2`](../../GaloisCohomology/ShapiroCorestriction.lean/14-index_smul_eq_zero_of_resH2.md#frag-f9a58d47), [`mem_zmultiples_of_index_prime`](03-mem_zmultiples_of_index_prime.md#frag-e9ea0b30), [`IsLocalGalois`](../../Places/GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542), [`IsLocalGalois.of_finite`](../../Places/LocalFields.lean/19-IsLocalGalois.of_finite-and-1-more.md#frag-0fde9505), [`restrictTo`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

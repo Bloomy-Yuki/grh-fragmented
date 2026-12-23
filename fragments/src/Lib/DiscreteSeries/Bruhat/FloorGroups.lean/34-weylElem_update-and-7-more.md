@@ -46,6 +46,8 @@ content_hash: 6190652ca947
 **Depends on:**
 - [`weylElem`](09-weylElem-and-1-more.md#frag-f246c221)
 - [`Shape.Form.G`, `Shape.Form.frameGram`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894)
 - [`weylOn`](08-weylOn.md#frag-80ae30c5)
 - [`commute_weylOn`](31-commute_weylOn.md#frag-d7f898e7)
@@ -55,10 +57,12 @@ content_hash: 6190652ca947
 - [`orbitPoint_eq_iff`](16-orbitPoint_eq_iff-and-1-more.md#frag-a86eef13)
 
 **Used by:**
+- [`exists_pivot_mul_eq_one`](../BigCell.lean/09-exists_pivot_mul_eq_one.md#frag-436f4c35) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 - [`Gauge.integral_weight_mul_floorForm_succ`](../../../../New/Spanning/Frames/Densities.lean/21-Gauge.integral_weight_mul_floorForm_succ.md#frag-6ac07fe4) · `src/New/Spanning/Frames/Densities.lean`
 - [`lintegral_partialGroupMeasure_weylElem_inv_mul`](../../../../New/Spanning/Frames/Levels.lean/29-lintegral_partialGroupMeasure_weylElem_inv_mul.md#frag-c6f787db) · `src/New/Spanning/Frames/Levels.lean`
 - [`Gauge.sq_lintegral_le_mul_lintegral`](../../../../New/Spanning/Frames/Gains.lean/02-Gauge.sq_lintegral_le_mul_lintegral.md#frag-1c2d6422) · `src/New/Spanning/Frames/Gains.lean`
 - [`Gauge.sq_lintegral_mul_comp_weylElem_inv_le_of_section`](../../../../New/Spanning/Frames/Gains.lean/19-Gauge.sq_lintegral_mul_comp_weylElem_inv_le_of_section.md#frag-58cffa91) · `src/New/Spanning/Frames/Gains.lean`
+- [`exists_integral_big_cell_decomp`](../BigCell.lean/11-exists_integral_big_cell_decomp.md#frag-81376ec7) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 - [`Gauge.isPairingKernel_frameCorrelation`](../../../../New/Spanning/Frames/Densities.lean/16-Gauge.isPairingKernel_frameCorrelation.md#frag-f08aa4dc) · `src/New/Spanning/Frames/Densities.lean`
 - [`PlaceData.integrable_and_integral_succ_eq_mul_floorForm`](../../../../New/Spanning/Frames/Densities.lean/20-PlaceData.integrable_and_integral_succ_eq_mul_floorForm.md#frag-959df6bb) · `src/New/Spanning/Frames/Densities.lean`
 - [`lintegral_invDepthWeight_succ_le`](../../../../New/Spanning/Frames/Depth.lean/16-lintegral_invDepthWeight_succ_le.md#frag-bf69f77b) · `src/New/Spanning/Frames/Depth.lean`
@@ -94,7 +98,7 @@ lemma weylElem_update (c : Aˣ) : (weylElem l (Function.update p l c) : T.G) = w
   · simp [weylElem, weylOn, Function.update_of_ne hk.left.ne]
   · simp [weylElem, weylOn, hk]
 ```
-<sub>`frag:d7338a86` · L663–669 · uses [`weylElem`](09-weylElem-and-1-more.md#frag-f246c221), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`weylOn`](08-weylOn.md#frag-80ae30c5)</sub>
+<sub>`frag:d7338a86` · L663–669 · uses [`weylElem`](09-weylElem-and-1-more.md#frag-f246c221), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`weylOn`](08-weylOn.md#frag-80ae30c5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +121,7 @@ TODO(agent): one line saying what this block is.
 lemma commute_weylElem (hs : s ∈ floorGroup l) : Commute (weylElem l p) s :=
   commute_weylOn (fun _ ha ↦ ha) hs
 ```
-<sub>`frag:8a07d025` · L672–674 · uses [`weylElem`](09-weylElem-and-1-more.md#frag-f246c221), [`commute_weylOn`](31-commute_weylOn.md#frag-d7f898e7)</sub>
+<sub>`frag:8a07d025` · L672–674 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`weylElem`](09-weylElem-and-1-more.md#frag-f246c221), [`commute_weylOn`](31-commute_weylOn.md#frag-d7f898e7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -143,7 +147,7 @@ lemma weylElem_star : (weylElem l (star p) : T.G) = (weylElem l p)⁻¹ := by
   ext
   rfl
 ```
-<sub>`frag:73bd5441` · L677–682 · uses [`weylElem`](09-weylElem-and-1-more.md#frag-f246c221), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4)</sub>
+<sub>`frag:73bd5441` · L677–682 · uses [`weylElem`](09-weylElem-and-1-more.md#frag-f246c221), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -166,7 +170,7 @@ lemma weylElem_left_comm (hs : s ∈ floorGroup l) :
     weylElem l p * (s * g) = s * (weylElem l p * g) :=
   (commute_weylElem hs).left_comm g
 ```
-<sub>`frag:99bc44a4` · L685–687 · uses [`weylElem`](09-weylElem-and-1-more.md#frag-f246c221), [`commute_weylElem`](#frag-8a07d025)</sub>
+<sub>`frag:99bc44a4` · L685–687 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`weylElem`](09-weylElem-and-1-more.md#frag-f246c221), [`commute_weylElem`](#frag-8a07d025)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -189,7 +193,7 @@ lemma weylElem_inv_left_comm (hs : s ∈ floorGroup l) :
     (weylElem l p)⁻¹ * (s * g) = s * ((weylElem l p)⁻¹ * g) :=
   (commute_weylElem hs).inv_left.left_comm g
 ```
-<sub>`frag:c034a223` · L690–692 · uses [`weylElem`](09-weylElem-and-1-more.md#frag-f246c221), [`commute_weylElem`](#frag-8a07d025)</sub>
+<sub>`frag:c034a223` · L690–692 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`weylElem`](09-weylElem-and-1-more.md#frag-f246c221), [`commute_weylElem`](#frag-8a07d025)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -215,7 +219,7 @@ lemma weylElem_mul_left_comm (hs : s ∈ floorGroup l) :
     (weylElem l p)⁻¹ * (s * g) = s * ((weylElem l p)⁻¹ * g) :=
   ⟨weylElem_left_comm hs, weylElem_inv_left_comm hs⟩
 ```
-<sub>`frag:b6f49b03` · L695–700 · uses [`weylElem`](09-weylElem-and-1-more.md#frag-f246c221), [`weylElem_left_comm`](#frag-99bc44a4), [`weylElem_inv_left_comm`](#frag-c034a223)</sub>
+<sub>`frag:b6f49b03` · L695–700 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`weylElem`](09-weylElem-and-1-more.md#frag-f246c221), [`weylElem_left_comm`](#frag-99bc44a4), [`weylElem_inv_left_comm`](#frag-c034a223)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -244,7 +248,7 @@ lemma frameGram_eq_form_orbitPoint :
   rw [← U.form_mulVec_mulVec σ, orbitPoint_eq_iff.1 rfl, orbitPoint, mulVec_mulVec, mulVec_mulVec]
   simp [frameGram, mul_assoc]
 ```
-<sub>`frag:89bd9c78` · L703–711 · uses [`Shape.Form.frameGram`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385), [`orbitPoint`](03-orbitPoint.md#frag-fcd4bf3c), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`form_mulVec_mulVec`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-0b32633e), [`orbitPoint_eq_iff`](16-orbitPoint_eq_iff-and-1-more.md#frag-a86eef13)</sub>
+<sub>`frag:89bd9c78` · L703–711 · uses [`Shape.Form.frameGram`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`orbitPoint`](03-orbitPoint.md#frag-fcd4bf3c), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`form_mulVec_mulVec`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-0b32633e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -269,7 +273,7 @@ lemma frameGram_floorWeyl (c : Aˣ) :
     T.frameGram (floorWeyl a c : T.G).val a.castSucc a.castSucc = c := by
   simp [frameGram, floorWeyl, weylOn, level, Matrix.mul_apply]
 ```
-<sub>`frag:1cc5312a` · L714–718 · uses [`Shape.Form.frameGram`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`weylOn`](08-weylOn.md#frag-80ae30c5), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd)</sub>
+<sub>`frag:1cc5312a` · L714–718 · uses [`Shape.Form.frameGram`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`weylOn`](08-weylOn.md#frag-80ae30c5), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

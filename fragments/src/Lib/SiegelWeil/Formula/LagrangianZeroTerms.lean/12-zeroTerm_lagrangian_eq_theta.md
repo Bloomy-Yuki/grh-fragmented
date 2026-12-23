@@ -39,10 +39,11 @@ content_hash: 784a69303dc0
 **Depends on:**
 - [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`CompleteSplitting.lagrangian`, `mixedValue`](06-mixedValue-and-1-more.md#frag-91d88c16)
+- [`CompleteSplitting`](02-CompleteSplitting-and-2-more.md#frag-fc89c7d8)
 - [`θ`](../../../Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`CompleteSplitting`](02-CompleteSplitting-and-2-more.md#frag-fc89c7d8)
 - [`New.Filling.exists_mul_eq_of_col_mem_range`](../../../General/LinearAlgebra/IntegralLattices.lean/03-New.Filling.exists_mul_eq_of_col_mem_range.md#frag-0d1f07ba) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
@@ -73,7 +74,7 @@ number. -/
 lemma zeroTerm_lagrangian_eq_theta (f : 𝒮 (S.hom T)) :
     P.lagrangian.zeroTerm T f = θ ((stdSpace E Empty).hom T) ((P.homSource T).zeroTerm f) := by
 ```
-<sub>`frag:1e63eca7` · L216–221 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`CompleteSplitting.lagrangian`](06-mixedValue-and-1-more.md#frag-91d88c16), [`θ`](../../../Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9)</sub>
+<sub>`frag:1e63eca7` · L216–221 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`CompleteSplitting.lagrangian`](06-mixedValue-and-1-more.md#frag-91d88c16), [`CompleteSplitting`](02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`θ`](../../../Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +104,7 @@ TODO(agent): one line saying what this block is.
   change mixedValue T Q 0 f = _
   simp [mixedValue, h_congr]
 ```
-<sub>`frag:3d2a3983` · L223–232 · uses [`CompleteSplitting`](02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`CompleteSplitting.lagrangian`](06-mixedValue-and-1-more.md#frag-91d88c16), [`New.Filling.exists_mul_eq_of_col_mem_range`](../../../General/LinearAlgebra/IntegralLattices.lean/03-New.Filling.exists_mul_eq_of_col_mem_range.md#frag-0d1f07ba), [`mixedValue`](06-mixedValue-and-1-more.md#frag-ed9c390e)</sub>
+<sub>`frag:3d2a3983` · L223–232 · uses [`CompleteSplitting`](02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`CompleteSplitting.lagrangian`](06-mixedValue-and-1-more.md#frag-91d88c16), [`New.Filling.exists_mul_eq_of_col_mem_range`](../../../General/LinearAlgebra/IntegralLattices.lean/03-New.Filling.exists_mul_eq_of_col_mem_range.md#frag-0d1f07ba), [`mixedValue`](06-mixedValue-and-1-more.md#frag-ed9c390e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

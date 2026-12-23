@@ -37,6 +37,7 @@ content_hash: fbc8620a2362
 
 **Depends on:**
 - [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6)
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`DividedLattice`](16-DividedLattice.md#frag-3ebcc43a)
 - [`DividedLattice.reducedInverse`](17-DividedLattice.reducedInverse-and-1-more.md#frag-85d55352)
 - [`genResidue`](12-genResidue.md#frag-e006f3f8)
@@ -50,6 +51,8 @@ content_hash: fbc8620a2362
 - [`weylGauge_cartanProduct_le`](../GluedForms.lean/14-weylGauge_cartanProduct_le.md#frag-6ef99819) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`IsGlued.indicator_eq_sum`](27-IsGlued.indicator_eq_sum.md#frag-9cd11dab)
 - [`exists_isGlued`](38-exists_isGlued.md#frag-9e627cc0)
+- [`isGlued_splittingV_of_isGlued`](../GluingMaps.lean/15-isGlued_splittingV_of_isGlued.md#frag-e83f23b6) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`isGlued_glueLattice`](../GluingMaps.lean/16-isGlued_glueLattice-and-1-more.md#frag-feb54f76) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 <!-- /frag:links -->
 
 <a id="frag-0919a024"></a>
@@ -86,7 +89,7 @@ structure IsGlued (V : DividedSplitting N m a O z)
     ∀ y : N, y ∉ univ.map V.dividedEmb →
     V.genResidue * (L.reducedInverse.submatrix id (V.ε ∘ inl) * K.val) x y = 0
 ```
-<sub>`frag:0919a024` · L535–558 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`DividedLattice`](16-DividedLattice.md#frag-3ebcc43a), [`DividedLattice.reducedInverse`](17-DividedLattice.reducedInverse-and-1-more.md#frag-85d55352), [`genResidue`](12-genResidue.md#frag-e006f3f8), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`congruenceGroup`](22-congruenceGroup.md#frag-a74a697f), [`IsBlockNormalised`](25-IsBlockNormalised.md#frag-c1a855ec)</sub>
+<sub>`frag:0919a024` · L535–558 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`DividedLattice`](16-DividedLattice.md#frag-3ebcc43a), [`DividedLattice.reducedInverse`](17-DividedLattice.reducedInverse-and-1-more.md#frag-85d55352), [`genResidue`](12-genResidue.md#frag-e006f3f8), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`congruenceGroup`](22-congruenceGroup.md#frag-a74a697f), [`IsBlockNormalised`](25-IsBlockNormalised.md#frag-c1a855ec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

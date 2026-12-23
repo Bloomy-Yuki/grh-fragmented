@@ -37,6 +37,9 @@ content_hash: 5f773165fdaa
 
 **Depends on:**
 - [`G₁`, `frameCols`, `isotropicCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`New.DiscreteSeries.UnitarySignFrame`](02-New.DiscreteSeries.UnitarySignFrame.md#frag-c2fba7de)
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`initCols`](../../../Appendix/DiscreteSeries/Positions.lean/02-formAdjoint-and-1-more.md#frag-534f234a) · `src/New/Appendix/DiscreteSeries/Positions.lean`
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
@@ -64,7 +67,7 @@ images of `e₁, …, e_ϱ`, the columns of `isotropicCols`, under the inverse o
 lemma initCols_eq_of_frame (h_frame : (x.val * p.matrix).val * v = 𝔰.frameCols) :
     initCols v = (x.val * p.matrix)⁻¹.val * 𝔰.isotropicCols := by
 ```
-<sub>`frag:be2f62d1` · L308–315 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`initCols`](../../../Appendix/DiscreteSeries/Positions.lean/02-formAdjoint-and-1-more.md#frag-534f234a), [`isotropicCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-7bb435d4)</sub>
+<sub>`frag:be2f62d1` · L308–315 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`New.DiscreteSeries.UnitarySignFrame`](02-New.DiscreteSeries.UnitarySignFrame.md#frag-c2fba7de), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`initCols`](../../../Appendix/DiscreteSeries/Positions.lean/02-formAdjoint-and-1-more.md#frag-534f234a), [`isotropicCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-7bb435d4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +94,7 @@ TODO(agent): one line saying what this block is.
       _ = 𝔰.isotropicCols i a := by simp [inclMatrix, Matrix.one_apply]
   rw [← h_isotropic, ← Matrix.mul_assoc, Units.inv_mul, Matrix.one_mul]
 ```
-<sub>`frag:f5fa56b8` · L317–323 · uses [`initCols`](../../../Appendix/DiscreteSeries/Positions.lean/02-formAdjoint-and-1-more.md#frag-534f234a), [`isotropicCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-7bb435d4), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
+<sub>`frag:f5fa56b8` · L317–323 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`New.DiscreteSeries.UnitarySignFrame`](02-New.DiscreteSeries.UnitarySignFrame.md#frag-c2fba7de), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`initCols`](../../../Appendix/DiscreteSeries/Positions.lean/02-formAdjoint-and-1-more.md#frag-534f234a), [`isotropicCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-7bb435d4), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

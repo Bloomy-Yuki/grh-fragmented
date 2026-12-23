@@ -47,6 +47,7 @@ content_hash: c6dcd39b03b3
 - [`IsSaturating`](23-IsSaturating.md#frag-782e735a)
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`mem_stdLevel`](../../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7afe4c25) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`IsSaturating.glMultiplier_eq`](37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-4ef64422)
 - [`chiFin`](34-chiAdelic-and-1-more.md#frag-48de798e)
 - [`_root_.New.stdLattice`](03-_root_.New.stdLattice-and-3-more.md#frag-87c85281)
 - [`norm_glMultiplier_sq`](51-norm_glMultiplier_sq.md#frag-4d8bcdef)
@@ -104,7 +105,7 @@ lemma finMultiplier_eq_one_of_mem {k : Gf E ι} (hk : k ∈ stdLevel E ι) : fin
   have h_sat : IsSaturating (Ô E).matrix k.val 1 := .of_mem (mem_stdLevel.1 hk)
   simp [finMultiplier, h_sat.glMultiplier_eq]
 ```
-<sub>`frag:3e7df9b4` · L1089–1092 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`finMultiplier`](52-finMultiplier.md#frag-935ed841), [`IsSaturating`](23-IsSaturating.md#frag-782e735a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`mem_stdLevel`](../../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7afe4c25)</sub>
+<sub>`frag:3e7df9b4` · L1089–1092 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`finMultiplier`](52-finMultiplier.md#frag-935ed841), [`IsSaturating`](23-IsSaturating.md#frag-782e735a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`mem_stdLevel`](../../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7afe4c25), [`IsSaturating.glMultiplier_eq`](37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-4ef64422)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

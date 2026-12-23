@@ -37,6 +37,8 @@ content_hash: 41ee24aa4f62
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`LevelCosets`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-de050567)
 - [`levelIndex`](../PathData.lean/14-levelIndex-and-1-more.md#frag-436c4a37) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`triangleGLCard`, `NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c67e9156) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
@@ -63,7 +65,7 @@ the `Ỹ`, over `i < m`. -/
 lemma card_levelCosets_eq (ϑ : D.MFoldTwist) : (card (LevelCosets ϑ) : ℂ) =
     ∏ i ∈ range D.m, levelIndex ϑ false 0 i * triangleGLCard true ϑ i := by
 ```
-<sub>`frag:d6f095c0` · L803–807 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`LevelCosets`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-de050567), [`levelIndex`](../PathData.lean/14-levelIndex-and-1-more.md#frag-436c4a37), [`triangleGLCard`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c67e9156)</sub>
+<sub>`frag:d6f095c0` · L803–807 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LevelCosets`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-de050567), [`levelIndex`](../PathData.lean/14-levelIndex-and-1-more.md#frag-436c4a37), [`triangleGLCard`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c67e9156)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +92,7 @@ TODO(agent): one line saying what this block is.
   rw [Fintype.card_pi, Nat.cast_prod, Fintype.prod_prod_type, Fintype.prod_bool, mul_comm]
   simp only [h_index, h_true, prod_range, prod_mul_distrib]
 ```
-<sub>`frag:7ce90a1e` · L809–815 · uses [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`nodeLevel`](../PathData.lean/13-nodeLevel.md#frag-6f8103f8), [`levelIndex`](../PathData.lean/14-levelIndex-and-1-more.md#frag-436c4a37), [`triangleGLCard`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c67e9156), [`levelIndex_eq_card_GL_untwisted`](../PathData.lean/26-levelIndex_eq_card_GL_untwisted.md#frag-8b3af6b9)</sub>
+<sub>`frag:7ce90a1e` · L809–815 · uses [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`nodeLevel`](../PathData.lean/13-nodeLevel.md#frag-6f8103f8), [`levelIndex`](../PathData.lean/14-levelIndex-and-1-more.md#frag-436c4a37), [`triangleGLCard`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c67e9156), [`levelIndex_eq_card_GL_untwisted`](../PathData.lean/26-levelIndex_eq_card_GL_untwisted.md#frag-8b3af6b9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,12 +36,14 @@ content_hash: fedd60181b74
 **Source:** [`src/New/Spanning/RemainingTerms/Gain.lean` L372–381](../../../../../../src/New/Spanning/RemainingTerms/Gain.lean#L372-L381) · **File overview:** [Gain.lean](README.md)
 
 **Depends on:**
+- [`G`, `Classes`, `ResidueGL`, `M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`levelGauge`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-9ade1d71) · `src/New/Spanning/RemainingTerms/Data.lean`
 - [`maxGauge`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-940a37e2) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`maxGauge_pos`](../LinkLattice.lean/14-maxGauge_pos.md#frag-1d76ecae) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
 - [`torsionIndex_mul_discriminant_commonPart_le`](18-torsionIndex_mul_discriminant_commonPart_le.md#frag-a537ad11)
@@ -69,7 +71,7 @@ lemma levelGauge_pos (h_over : γ ∈ S.termsOver c s c') (h_cell : S.HasCellRan
   unfold levelGauge
   positivity
 ```
-<sub>`frag:d9497cb0` · L372–381 · uses [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`levelGauge`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-9ade1d71), [`maxGauge`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-940a37e2), [`maxGauge_pos`](../LinkLattice.lean/14-maxGauge_pos.md#frag-1d76ecae), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f)</sub>
+<sub>`frag:d9497cb0` · L372–381 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`levelGauge`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-9ade1d71) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

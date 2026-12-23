@@ -38,13 +38,15 @@ content_hash: 547835ee1825
 
 **Depends on:**
 - [`IsLinearSystem`](12-IsLinearSystem.md#frag-2dbe73af)
+- [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`le_of_cover`](../LineBundles.lean/13-le_of_cover.md#frag-17513cf8) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`LineBundle.isOpenCover`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-28332b1b) · `src/Lib/General/Geometry/LineBundles.lean`
-- [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`IsHomogeneousCoords.landsIn_iff_isUnit`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-ad34876a)
 
 **Used by:**
 - [`IsLinearSystem.exists_hom_projSpace`](35-IsLinearSystem.exists_hom_projSpace.md#frag-5fbd362b)
+- [`Variety.locallyQuasiFinite_of_pull_picClass`](../../../Shimura/AbelianScheme/Pairings.lean/02-Variety.locallyQuasiFinite_of_pull_picClass.md#frag-ad30aa4d) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
 - [`IsSectionLift.pull_eq_of_coordSection`](../../../Shimura/ThetaGroup.lean/10-IsSectionLift.pull_eq_of_coordSection.md#frag-6e997598) · `src/Lib/Shimura/ThetaGroup.lean`
 <!-- /frag:links -->
 
@@ -64,7 +66,7 @@ lemma IsLinearSystem.ext_of_transition_eq_mul (hL : L.IsLinearSystem) (hM : M.Is
       LandsIn t (M.opens j) → M.transition j k A t = M.transition j i A t * L.transition i k A t) :
     M = L := by
 ```
-<sub>`frag:f7b77d19` · L239–244 · uses [`IsLinearSystem`](12-IsLinearSystem.md#frag-2dbe73af), [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca)</sub>
+<sub>`frag:f7b77d19` · L239–244 · uses [`IsLinearSystem`](12-IsLinearSystem.md#frag-2dbe73af), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +103,7 @@ TODO(agent): one line saying what this block is.
   · rw [h_mul i i k A t (by rwa [← hU]) hMt, M.transition_self i A t hMt, one_mul]
   · rw [hM.transition_eq_zero k hMt, hL.transition_eq_zero k (by rwa [← hU])]
 ```
-<sub>`frag:add2ddeb` · L246–262 · uses [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`le_of_cover`](../LineBundles.lean/13-le_of_cover.md#frag-17513cf8), [`LineBundle.isOpenCover`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-28332b1b), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f)</sub>
+<sub>`frag:add2ddeb` · L246–262 · uses [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`le_of_cover`](../LineBundles.lean/13-le_of_cover.md#frag-17513cf8), [`LineBundle.isOpenCover`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-28332b1b), [`IsHomogeneousCoords.landsIn_iff_isUnit`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-ad34876a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

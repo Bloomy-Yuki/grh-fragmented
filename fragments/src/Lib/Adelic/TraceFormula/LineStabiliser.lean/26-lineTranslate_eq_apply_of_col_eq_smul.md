@@ -38,8 +38,9 @@ content_hash: d6d1aa0d5bac
 
 **Depends on:**
 - [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`LocField`, `ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78)
-- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`lineTranslate`](24-lineHecke-and-6-more.md#frag-d226c253)
 - [`exists_col_eq`](../LineCount.lean/06-diag_ne_zero_of_col-and-4-more.md#frag-b2121a6f) · `src/Lib/Adelic/TraceFormula/LineCount.lean`
@@ -70,7 +71,7 @@ lemma lineTranslate_eq_apply_of_col_eq_smul (hy : y ∈ levelSpace ρ (lineStabi
     (hz : z ≠ 0) {c : ResField w} (hk : (reduceGL k).1.col i = c • z) :
     lineTranslate i ρ y z = ρ k.1 y := by
 ```
-<sub>`frag:4e04e9fc` · L533–538 · uses [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`lineTranslate`](24-lineHecke-and-6-more.md#frag-d226c253)</sub>
+<sub>`frag:4e04e9fc` · L533–538 · uses [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`lineTranslate`](24-lineHecke-and-6-more.md#frag-d226c253)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
     inv_mul_mem_lineStabilizer.2 ⟨c, by rw [hk, h_col]⟩
   rw [lineTranslate, ← hk₀, apply_eq_of_inv_mul_mem hy h_mem]
 ```
-<sub>`frag:fdb14cf1` · L540–548 · uses [`exists_col_eq`](../LineCount.lean/06-diag_ne_zero_of_col-and-4-more.md#frag-b2121a6f), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`reduceGL_surjective`](../../Unitary/CongruenceLevels.lean/05-reduceGL_surjective-and-1-more.md#frag-f03df962), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`inv_mul_mem_lineStabilizer`](13-mem_lineStabilizer-and-6-more.md#frag-4b28f9cf), [`lineTranslate`](24-lineHecke-and-6-more.md#frag-d226c253), [`apply_eq_of_inv_mul_mem`](05-asAlgebraHom_doubleCosetSum-and-2-more.md#frag-f756bcad)</sub>
+<sub>`frag:fdb14cf1` · L540–548 · uses [`exists_col_eq`](../LineCount.lean/06-diag_ne_zero_of_col-and-4-more.md#frag-b2121a6f), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reduceGL`](../../Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`reduceGL_surjective`](../../Unitary/CongruenceLevels.lean/05-reduceGL_surjective-and-1-more.md#frag-f03df962), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`inv_mul_mem_lineStabilizer`](13-mem_lineStabilizer-and-6-more.md#frag-4b28f9cf) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

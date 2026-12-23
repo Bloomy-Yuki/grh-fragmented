@@ -37,7 +37,7 @@ content_hash: 7da41f56a765
 **Source:** [`src/New/UpperBound/Seesaw/NeighbourLattice.lean` L306–311](../../../../../../src/New/UpperBound/Seesaw/NeighbourLattice.lean#L306-L311) · **File overview:** [NeighbourLattice.lean](README.md)
 
 **Depends on:**
-- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`evalAt`](../../../../Lib/Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`neighbourScale`](09-neighbourAxis-and-4-more.md#frag-6fea3598)
 - [`star_idem`](../../../../Lib/Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-a94dbaf5) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -62,7 +62,7 @@ lemma neighbourScale_apply_of_notMem {w : FinPlace E} (hw : w ∉ P) (hw_star : 
 
 end Relations
 ```
-<sub>`frag:b2dda403` · L306–311 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`evalAt`](../../../../Lib/Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`neighbourScale`](09-neighbourAxis-and-4-more.md#frag-6fea3598), [`star_idem`](../../../../Lib/Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-a94dbaf5)</sub>
+<sub>`frag:b2dda403` · L306–311 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`evalAt`](../../../../Lib/Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`neighbourScale`](09-neighbourAxis-and-4-more.md#frag-6fea3598), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`star_idem`](../../../../Lib/Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-a94dbaf5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

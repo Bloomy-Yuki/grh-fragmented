@@ -42,9 +42,14 @@ content_hash: 080b9a4f28e1
 - [`TameChart`](02-TameChart.md#frag-8aaf4750)
 - [`linearFrob`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-070596fe) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`FrobGroup.inr`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fda255ae) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`mem_kisinModule_iff_crysForms`](../../../../Lib/PadicHodge/Kisin/FrameTheorem.lean/41-mem_kisinModule_iff_crysForms.md#frag-d418901b) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`smul_mem_kisinAinf`](../../../../Lib/PadicHodge/Kisin/FrameTheorem.lean/44-smul_mem_kisinAinf.md#frag-77186773) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`mem_smul_kisinAinf_of_crysForms`](../../../../Lib/PadicHodge/Kisin/FrameTheorem.lean/35-kisinAinf_eq_span_kisinModule-and-5-more.md#frag-5f5b354f) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`conjForm`](../../../../Lib/PadicHodge/Kisin/Modules.lean/33-conjForm.md#frag-98acc4de) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`BPlus`](../../../../Lib/PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`BdR`](../../../../Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
+- [`pow_smul_gal_sub_mem_span_of_dvd`](../../../../Lib/PadicHodge/Kisin/FrameTheorem.lean/42-pow_smul_gal_sub_mem_span_of_dvd.md#frag-57855bf9) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`conjForm_mem_crysForms`](03-conjForm_mem_crysForms.md#frag-d6bb2c9b)
 - [`sum_coeff_smul_conjForm_apply_eq_zero`](04-sum_coeff_smul_conjForm_apply_eq_zero.md#frag-2d432dea)
 
@@ -126,7 +131,7 @@ TODO(agent): one line saying what this block is.
   simpa only [h_value, smul_sum, smul_comm (d.E.val ^ (2 * n))] using
     sum_mem fun k _ ↦ smul_of_tower_mem _ (q.coeff k) (h_term k)
 ```
-<sub>`frag:e16e88e1` · L203–227 · uses [`FrobGroup.inr`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fda255ae), [`BPlus`](../../../../Lib/PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`BdR`](../../../../Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`conjForm_mem_crysForms`](03-conjForm_mem_crysForms.md#frag-d6bb2c9b), [`sum_coeff_smul_conjForm_apply_eq_zero`](04-sum_coeff_smul_conjForm_apply_eq_zero.md#frag-2d432dea)</sub>
+<sub>`frag:e16e88e1` · L203–227 · uses [`mem_kisinModule_iff_crysForms`](../../../../Lib/PadicHodge/Kisin/FrameTheorem.lean/41-mem_kisinModule_iff_crysForms.md#frag-d418901b), [`FrobGroup.inr`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fda255ae), [`smul_mem_kisinAinf`](../../../../Lib/PadicHodge/Kisin/FrameTheorem.lean/44-smul_mem_kisinAinf.md#frag-77186773), [`mem_smul_kisinAinf_of_crysForms`](../../../../Lib/PadicHodge/Kisin/FrameTheorem.lean/35-kisinAinf_eq_span_kisinModule-and-5-more.md#frag-5f5b354f), [`conjForm`](../../../../Lib/PadicHodge/Kisin/Modules.lean/33-conjForm.md#frag-98acc4de), [`BPlus`](../../../../Lib/PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`BdR`](../../../../Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

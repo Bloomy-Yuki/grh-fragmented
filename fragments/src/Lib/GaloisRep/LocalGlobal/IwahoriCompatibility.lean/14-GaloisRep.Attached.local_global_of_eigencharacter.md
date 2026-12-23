@@ -40,15 +40,16 @@ content_hash: 3c6d545a6c56
 - [`IsIwahoriEigen`](../../../LocalGL/Iwahori/ParahoricStructure.lean/13-IsIwahoriEigen.md#frag-34fe0f44) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`Patching.localFormRep`](../LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`, `IsEigenform`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`torusChar`](../../../LocalGL/Iwahori/ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`LocField`, `FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`EmbeddedNumberField`](../../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`_root_.New.GalRep`, `IsFiniteTypeAt`, `PolyKillsAt`](../../Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`ClosurePlace`, `decompGroup`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`IsEigenform`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7013507b) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`Attached`](../../Main/AttachedRepresentations.lean/02-Attached.md#frag-75db6800) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 - [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsPlaceOver`, `IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localArtin`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`HasJumpsAt`](../../Main/LocalConditions.lean/04-HasJumpsAt-and-1-more.md#frag-b7aa44d1) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`jumps`](../../Main/Defs.lean/03-jumps.md#frag-8d232b8e) · `src/Lib/GaloisRep/Main/Defs.lean`
@@ -58,6 +59,7 @@ content_hash: 3c6d545a6c56
 - [`v_uniformizer`](../../../Adelic/Adeles/Basic.lean/07-v_uniformizer.md#frag-918d1e87) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`isParahoricCompatible_galRep`](16-isParahoricCompatible_galRep.md#frag-13f1df8c)
 - [`New.GaloisRep.Attached.isLabelledAt_one`](../LabelCompatibility.lean/11-New.GaloisRep.Attached.isLabelledAt_one.md#frag-db0bc15d) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 <!-- /frag:links -->
 
@@ -92,7 +94,7 @@ lemma GaloisRep.Attached.local_global_of_eigencharacter
     HasJumpsAt r A (jumps κ (card n)) ∧
     PolyKillsAt r A s.val (∏ i : Fin (card n), (X - C (ιℓ (ξ i x)))) := by
 ```
-<sub>`frag:31f4edcf` · L469–489 · uses [`IsIwahoriEigen`](../../../LocalGL/Iwahori/ParahoricStructure.lean/13-IsIwahoriEigen.md#frag-34fe0f44), [`Patching.localFormRep`](../LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`torusChar`](../../../LocalGL/Iwahori/ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b), [`EmbeddedNumberField`](../../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922), [`_root_.New.GalRep`](../../Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsEigenform`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7013507b) +12 more</sub>
+<sub>`frag:31f4edcf` · L469–489 · uses [`IsIwahoriEigen`](../../../LocalGL/Iwahori/ParahoricStructure.lean/13-IsIwahoriEigen.md#frag-34fe0f44), [`Patching.localFormRep`](../LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`torusChar`](../../../LocalGL/Iwahori/ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`EmbeddedNumberField`](../../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -134,7 +136,7 @@ TODO(agent): one line saying what this block is.
 
 end New
 ```
-<sub>`frag:bb6ad4fa` · L491–512 · uses [`GaloisRep.Attached.local_global_of_eigencharacter_of_pos`](13-GaloisRep.Attached.local_global_of_eigencharacter_of_pos.md#frag-a0147c3a), [`IsIwahoriEigen.antitone_norm`](06-IsIwahoriEigen.antitone_norm.md#frag-93d6b167), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`localArtin`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635) +6 more</sub>
+<sub>`frag:bb6ad4fa` · L491–512 · uses [`GaloisRep.Attached.local_global_of_eigencharacter_of_pos`](13-GaloisRep.Attached.local_global_of_eigencharacter_of_pos.md#frag-a0147c3a), [`IsIwahoriEigen.antitone_norm`](06-IsIwahoriEigen.antitone_norm.md#frag-93d6b167), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localArtin`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

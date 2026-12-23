@@ -124,7 +124,7 @@ lemma ideleAbs_nonneg_and_ne_zero : 0 ≤ ideleAbs x ∧ ideleAbs x ≠ 0 := by
   refine ⟨mul_nonneg ?_ (finprod_nonneg fun w ↦ norm_nonneg _), (toHomUnits ideleAbs x).ne_zero⟩
   positivity
 ```
-<sub>`frag:f9166684` · L86–89 · uses [`ideleAbs`](02-ideleAbs.md#frag-0f7eea40)</sub>
+<sub>`frag:f9166684` · L86–89 · uses [`ideleAbs`](02-ideleAbs.md#frag-0f7eea40), [`𝔸`](../Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -147,7 +147,7 @@ TODO(agent): one line saying what this block is.
 lemma ideleAbs_pos : 0 < ideleAbs x :=
   lt_of_le_of_ne' ideleAbs_nonneg_and_ne_zero.1 ideleAbs_nonneg_and_ne_zero.2
 ```
-<sub>`frag:db25e654` · L92–94 · uses [`ideleAbs`](02-ideleAbs.md#frag-0f7eea40), [`ideleAbs_nonneg_and_ne_zero`](#frag-f9166684)</sub>
+<sub>`frag:db25e654` · L92–94 · uses [`ideleAbs`](02-ideleAbs.md#frag-0f7eea40), [`𝔸`](../Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ideleAbs_nonneg_and_ne_zero`](#frag-f9166684)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -196,7 +196,7 @@ lemma ideleAbs_finIdeleIncl_eq_one {y : (𝔸f E)ˣ} (hy : y ∈ idelesUnitOff �
     ideleAbs (finIdeleIncl y) = 1 := by
   simp [ideleAbs_eq_prod_of_v_eq_one (x := finIdeleIncl y) (by simpa using hy)]
 ```
-<sub>`frag:0149e438` · L104–107 · uses [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idelesUnitOff`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1), [`ideleAbs`](02-ideleAbs.md#frag-0f7eea40), [`finIdeleIncl`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-e4197d0a), [`ideleAbs_eq_prod_of_v_eq_one`](#frag-e2f2a8c1)</sub>
+<sub>`frag:0149e438` · L104–107 · uses [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idelesUnitOff`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1), [`ideleAbs`](02-ideleAbs.md#frag-0f7eea40), [`finIdeleIncl`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-e4197d0a), [`ideleAbs_eq_prod_of_v_eq_one`](#frag-e2f2a8c1), [`𝔸`](../Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

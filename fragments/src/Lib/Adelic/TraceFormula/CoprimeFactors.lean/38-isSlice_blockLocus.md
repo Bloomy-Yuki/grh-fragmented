@@ -37,8 +37,10 @@ content_hash: 45946d3d2521
 
 **Depends on:**
 - [`LocField`, `LocInt`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsSlice`](../FibreIntegral.lean/21-IsSlice.md#frag-be20dd50) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
 - [`atSplitContinuous`](29-atSplitContinuous.md#frag-7dea351b)
+- [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`blockDiagonalGroup`](02-blockDiagonalGroup.md#frag-126e28ca)
 - [`coordProjector`](../TestFunction.lean/10-coordProjector.md#frag-b3beaa03) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`charpolyLocus`](32-charpolyLocus.md#frag-2eb99d2c)
@@ -80,7 +82,7 @@ lemma isSlice_blockLocus (huv : u * A + v * B = 1) {T : Finset n} (hT : T.card =
     IsSlice (atSplitContinuous hw) (blockDiagonalGroup (coordProjector T)) (charpolyLocus n (A * B))
       (blockLocus n (A * B) (v * B) (coordProjector T)) where
 ```
-<sub>`frag:da24987e` · L550–557 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`IsSlice`](../FibreIntegral.lean/21-IsSlice.md#frag-be20dd50), [`atSplitContinuous`](29-atSplitContinuous.md#frag-7dea351b), [`blockDiagonalGroup`](02-blockDiagonalGroup.md#frag-126e28ca), [`coordProjector`](../TestFunction.lean/10-coordProjector.md#frag-b3beaa03), [`charpolyLocus`](32-charpolyLocus.md#frag-2eb99d2c), [`blockLocus`](34-blockLocus.md#frag-727b2b11)</sub>
+<sub>`frag:da24987e` · L550–557 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsSlice`](../FibreIntegral.lean/21-IsSlice.md#frag-be20dd50), [`atSplitContinuous`](29-atSplitContinuous.md#frag-7dea351b), [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`blockDiagonalGroup`](02-blockDiagonalGroup.md#frag-126e28ca), [`coordProjector`](../TestFunction.lean/10-coordProjector.md#frag-b3beaa03), [`charpolyLocus`](32-charpolyLocus.md#frag-2eb99d2c) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +124,7 @@ TODO(agent): one line saying what this block is.
       h_lim (isIdempotentElem_coordProjector T) h_idem hO] with x hx ⟨g, hg, hg_semiconj⟩
     exact ⟨g, hg, (conj_mem_blockLocus_iff hw).2 ⟨hx, hg_semiconj⟩⟩
 ```
-<sub>`frag:e9168825` · L559–580 · uses [`isClosed_setOf_charpoly_eq`](26-isClosed_setOf_charpoly_eq.md#frag-00f565fa), [`Gf.continuous_atPlace`](../../Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-fec86399), [`conj_mem_blockLocus_iff`](36-conj_mem_blockLocus_iff.md#frag-43acfb9a), [`exists_mem_iwasawaSet_semiconjBy`](20-exists_mem_iwasawaSet_semiconjBy.md#frag-c3b0e984), [`isValuationPair_valuationSubring`](../../../General/LinearAlgebra/IntegralLattices.lean/06-isValuationPair_valuationSubring.md#frag-01984b1a), [`LocInt`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`isIdempotentElem_aeval_of_charpoly_eq`](22-trace_aeval_eq_sum_roots-and-1-more.md#frag-7ff2975e), [`rank_aeval_eq_natDegree`](24-rank_aeval_eq_natDegree.md#frag-e8fc5258) +9 more</sub>
+<sub>`frag:e9168825` · L559–580 · uses [`isClosed_setOf_charpoly_eq`](26-isClosed_setOf_charpoly_eq.md#frag-00f565fa), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.continuous_atPlace`](../../Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-fec86399), [`conj_mem_blockLocus_iff`](36-conj_mem_blockLocus_iff.md#frag-43acfb9a), [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`exists_mem_iwasawaSet_semiconjBy`](20-exists_mem_iwasawaSet_semiconjBy.md#frag-c3b0e984), [`isValuationPair_valuationSubring`](../../../General/LinearAlgebra/IntegralLattices.lean/06-isValuationPair_valuationSubring.md#frag-01984b1a) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

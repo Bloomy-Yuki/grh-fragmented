@@ -38,6 +38,10 @@ content_hash: d49be6c61d83
 
 **Depends on:**
 - [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsOperatorOfCost`](12-inclKer-and-9-more.md#frag-09699f7f)
 - [`IsOperatorOfCost.mem_deepElements`](21-IsOperatorOfCost.apply_mem_of_kerWithOrders_le-and-2-more.md#frag-1aa49cc1)
 
@@ -65,7 +69,7 @@ lemma IsOperatorOfCost.comp {A B : S.extensionLattice.kisinLoc →+ S.extensionL
   rw [h_split]
   exact add_mem (hB (hA.mem_deepElements hx_deep)) (nsmul_mem (hA hx_deep) (p ^ e'))
 ```
-<sub>`frag:82e40a9c` · L525–535 · uses [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`IsOperatorOfCost`](12-inclKer-and-9-more.md#frag-09699f7f), [`IsOperatorOfCost.mem_deepElements`](21-IsOperatorOfCost.apply_mem_of_kerWithOrders_le-and-2-more.md#frag-1aa49cc1)</sub>
+<sub>`frag:82e40a9c` · L525–535 · uses [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`IsOperatorOfCost`](12-inclKer-and-9-more.md#frag-09699f7f), [`IsOperatorOfCost.mem_deepElements`](21-IsOperatorOfCost.apply_mem_of_kerWithOrders_le-and-2-more.md#frag-1aa49cc1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

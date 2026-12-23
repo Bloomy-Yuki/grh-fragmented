@@ -41,6 +41,7 @@ content_hash: 2a952f925372
 - [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`_root_.New.Period.HasInvariantColumns`](27-_root_.New.Period.HasInvariantColumns.md#frag-15356d8d)
 - [`equivFun_tensorAction`](../../Crystalline/Basic.lean/43-equivFun_tensorAction.md#frag-80e40f68) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`intGL.toMatrix`](../../../General/Groups/CongruenceSubgroups.lean/13-intGL.toMatrix.md#frag-7eb650cc) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
 - [`IsChartOf.exists_isPeriodMatrixOf`](40-IsChartOf.exists_isPeriodMatrixOf.md#frag-222f40f5)
@@ -89,7 +90,7 @@ TODO(agent): one line saying what this block is.
     (equivFun_tensorAction ρ e g (u' i)).symm.trans
       (congrArg (e.baseChange Bmax).equivFun (hu' g i))⟩
 ```
-<sub>`frag:89c3f5b1` · L777–785 · uses [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`tensorAction`](../../Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-d801845b), [`equivFun_tensorAction`](../../Crystalline/Basic.lean/43-equivFun_tensorAction.md#frag-80e40f68)</sub>
+<sub>`frag:89c3f5b1` · L777–785 · uses [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`tensorAction`](../../Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-d801845b), [`equivFun_tensorAction`](../../Crystalline/Basic.lean/43-equivFun_tensorAction.md#frag-80e40f68), [`intGL.toMatrix`](../../../General/Groups/CongruenceSubgroups.lean/13-intGL.toMatrix.md#frag-7eb650cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

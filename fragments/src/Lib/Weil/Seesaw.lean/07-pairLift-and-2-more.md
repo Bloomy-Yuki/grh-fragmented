@@ -39,6 +39,7 @@ content_hash: 2415f9b14b35
 - [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`ResidueRing`](../DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Modulus`](../DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`formLift`](../Lift.lean/26-formLift-and-2-more.md#frag-f13ab5cd) · `src/Lib/Weil/Lift.lean`
@@ -51,6 +52,7 @@ content_hash: 2415f9b14b35
 - [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsEdge`](../Lift.lean/16-IsEdge.md#frag-257b496c) · `src/Lib/Weil/Lift.lean`
 - [`realPairWeil`](../DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`AutChar.HasWeight`](../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 
 **Used by:**
 - [`IsPairEdge.exists_lift_eq_realConv`](12-IsPairEdge.exists_lift_eq_realConv.md#frag-97e53b88)
@@ -92,7 +94,7 @@ abbrev pairLift (S : Space E n s) (T : Space E n' s') (a b : AutChar E)
   formLift (pairThetaKer S T a b) e e'
     (modDatum S T 𝔪 Ψ (polyVector (realSigns E (homSigns s s')) P))
 ```
-<sub>`frag:ee2ee063` · L194–207 · uses [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`ResidueRing`](../DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`formLift`](../Lift.lean/26-formLift-and-2-more.md#frag-f13ab5cd), [`pairThetaKer`](../DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`modDatum`](../DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-431e8323) +3 more</sub>
+<sub>`frag:ee2ee063` · L194–207 · uses [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`ResidueRing`](../DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus`](../DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`formLift`](../Lift.lean/26-formLift-and-2-more.md#frag-f13ab5cd), [`pairThetaKer`](../DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +122,7 @@ abbrev pairTransposedLift (S : Space E n s) (T : Space E n' s') (a b : AutChar E
   formLift (pairThetaKer S T a b).swap e' e
     (modDatum S T 𝔪 Ψ (polyVector (realSigns E (homSigns s s')) P))
 ```
-<sub>`frag:97405f86` · L210–217 · uses [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`ResidueRing`](../DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`formLift`](../Lift.lean/26-formLift-and-2-more.md#frag-f13ab5cd), [`pairThetaKer`](../DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`modDatum`](../DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-431e8323) +3 more</sub>
+<sub>`frag:97405f86` · L210–217 · uses [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`ResidueRing`](../DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus`](../DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`formLift`](../Lift.lean/26-formLift-and-2-more.md#frag-f13ab5cd), [`pairThetaKer`](../DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -149,7 +151,7 @@ def IsPairEdge (a b : I → AutChar E) (e : GInf E s → ℂ) (e' : GInf E s' �
     (∀ i : I, ∃ ψ : (w : FinPlace E) → MulChar (ResField w) ℂ, (b i).HasWeight γ' ψ) ∧
     IsEdge (realPairWeil γ γ') e e' (polyVector (realSigns E (homSigns s s')) P)
 ```
-<sub>`frag:91a482f8` · L220–228 · uses [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`IsEdge`](../Lift.lean/16-IsEdge.md#frag-257b496c), [`realPairWeil`](../DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323), [`polyVector`](../Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) +1 more</sub>
+<sub>`frag:91a482f8` · L220–228 · uses [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`IsEdge`](../Lift.lean/16-IsEdge.md#frag-257b496c), [`realPairWeil`](../DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323), [`polyVector`](../Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

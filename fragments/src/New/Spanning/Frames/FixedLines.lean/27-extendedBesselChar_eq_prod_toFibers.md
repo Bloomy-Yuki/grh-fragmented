@@ -37,18 +37,26 @@ content_hash: cb97e3f9018d
 **Source:** [`src/New/Spanning/Frames/FixedLines.lean` L682–722](../../../../../../src/New/Spanning/Frames/FixedLines.lean#L682-L722) · **File overview:** [FixedLines.lean](README.md)
 
 **Depends on:**
-- [`charOnPlaces`](../../MainTerm/GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`placeFiber`, `evalFiber`](17-placeFiber-and-1-more.md#frag-3635648f)
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`charOnPlaces`](../../MainTerm/GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`placeFiber`, `evalFiber`](17-placeFiber-and-1-more.md#frag-3635648f)
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`IntegralPlace.extendedBesselChar`](../BesselVector.lean/02-IntegralPlace.extendedBesselChar.md#frag-9e182106) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`toFibers`](20-toFibers.md#frag-bb827fa6)
 - [`unitaryLevel`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
+- [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`mem_unitaryLevel_iff_toFibers`](23-mem_unitaryLevel_iff_toFibers.md#frag-adf78edc)
+- [`IntegralPlace.extendedBesselChar_eq`](../BesselVector.lean/04-IntegralPlace.extendedBesselChar_eq.md#frag-4b373801) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`mem_besselU_iff_toFibers`](25-mem_besselU_iff_toFibers.md#frag-014baf9d)
 - [`toFibers_apply`](21-toFibers_apply-and-1-more.md#frag-8ab8e6a6)
 - [`charOnPlaces_eq_prod_fibers`](19-charOnPlaces_eq_prod_fibers.md#frag-8ad258b5)
+- [`IntegralPlace.exists_besselU_of_extendedBesselChar_ne_zero`](../BesselVector.lean/03-IntegralPlace.extendedBesselChar_eq_zero-and-2-more.md#frag-1df53b6c) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`toFibers_surjective`](22-toFibers_surjective.md#frag-255bbef0)
 
 **Used by:**
@@ -73,7 +81,7 @@ lemma extendedBesselChar_eq_prod_toFibers (hψ : P.ψ = S.charOnPlaces T)
     extendedBesselChar a x = ∏ i : ι, extendedBesselChar (a.map (evalFiber T blk i))
       (S.toFibers T blk x i) := by
 ```
-<sub>`frag:ca9a12bb` · L682–689 · uses [`charOnPlaces`](../../MainTerm/GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176), [`placeFiber`](17-placeFiber-and-1-more.md#frag-3635648f), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`evalFiber`](17-placeFiber-and-1-more.md#frag-855bd2e7), [`toFibers`](20-toFibers.md#frag-bb827fa6)</sub>
+<sub>`frag:ca9a12bb` · L682–689 · uses [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`charOnPlaces`](../../MainTerm/GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`placeFiber`](17-placeFiber-and-1-more.md#frag-3635648f), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +133,7 @@ TODO(agent): one line saying what this block is.
       (mem_unitaryLevel_iff_toFibers blk).2 fun i ↦ by simpa using hux i
     exact ⟨v, (mem_besselU_iff_toFibers blk).2 hu, h_level⟩
 ```
-<sub>`frag:da7fdfe6` · L691–722 · uses [`unitaryLevel`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`evalFiber`](17-placeFiber-and-1-more.md#frag-855bd2e7), [`toFibers`](20-toFibers.md#frag-bb827fa6), [`charOnPlaces`](../../MainTerm/GlobalSieve.lean/03-charOnPlaces.md#frag-ec140176), [`placeFiber`](17-placeFiber-and-1-more.md#frag-3635648f), [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02) +5 more</sub>
+<sub>`frag:da7fdfe6` · L691–722 · uses [`unitaryLevel`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/27-unitaryLevel.md#frag-f897ce7f), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IntegralPlace.extendedBesselChar`](../BesselVector.lean/02-IntegralPlace.extendedBesselChar.md#frag-9e182106) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

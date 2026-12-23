@@ -38,8 +38,9 @@ content_hash: fcfd1d552212
 
 **Depends on:**
 - [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
-- [`PadicTest.tiltNearZeros`](17-genericTestOver-and-1-more.md#frag-5443cc5e)
 - [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`PadicTest.tiltNearZeros`](17-genericTestOver-and-1-more.md#frag-5443cc5e)
+- [`GenericRing`](../../HodgeTate/GenericFibre.lean/02-GenericRing.md#frag-0114f308) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`mapGeneric`](../../HodgeTate/GenericFibre.lean/16-mapGeneric.md#frag-9c4caab2) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`isReduced_of_perfectRing`](../../../General/Algebra/PerfectAlgebras.lean/06-isReduced_of_perfectRing.md#frag-5a1c27b7) · `src/Lib/General/Algebra/PerfectAlgebras.lean`
@@ -65,7 +66,7 @@ ideal `PadicTest.tiltNearZeros c I` is perfect. -/
 lemma PadicTest.perfectRing_quotient_tiltNearZeros :
     PerfectRing (TiltRing c ⧸ c.tiltNearZeros I) p := by
 ```
-<sub>`frag:abb5531a` · L633–636 · uses [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`PadicTest.tiltNearZeros`](17-genericTestOver-and-1-more.md#frag-5443cc5e)</sub>
+<sub>`frag:abb5531a` · L633–636 · uses [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`PadicTest.tiltNearZeros`](17-genericTestOver-and-1-more.md#frag-5443cc5e), [`GenericRing`](../../HodgeTate/GenericFibre.lean/02-GenericRing.md#frag-0114f308)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
     c.isPerfectTorsionFree_tilt.left.bijective_frobenius.surjective y
   exact ⟨Ideal.Quotient.mk _ x, (map_pow _ x p).symm⟩
 ```
-<sub>`frag:1682d10f` · L638–651 · uses [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`PadicTest.tiltNearZeros`](17-genericTestOver-and-1-more.md#frag-5443cc5e), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`mapGeneric`](../../HodgeTate/GenericFibre.lean/16-mapGeneric.md#frag-9c4caab2), [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f), [`isReduced_of_perfectRing`](../../../General/Algebra/PerfectAlgebras.lean/06-isReduced_of_perfectRing.md#frag-5a1c27b7), [`isPerfectTorsionFree_tilt`](../../Descent/TestCovers.lean/08-isPerfectTorsionFree_tilt.md#frag-817f6dde), [`perfectRing_of_pow_surjective`](../../../General/Algebra/PerfectAlgebras.lean/11-perfectRing_of_pow_surjective.md#frag-dfaa33a8) +1 more</sub>
+<sub>`frag:1682d10f` · L638–651 · uses [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`PadicTest.tiltNearZeros`](17-genericTestOver-and-1-more.md#frag-5443cc5e), [`GenericRing`](../../HodgeTate/GenericFibre.lean/02-GenericRing.md#frag-0114f308), [`mapGeneric`](../../HodgeTate/GenericFibre.lean/16-mapGeneric.md#frag-9c4caab2), [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f), [`isReduced_of_perfectRing`](../../../General/Algebra/PerfectAlgebras.lean/06-isReduced_of_perfectRing.md#frag-5a1c27b7), [`isPerfectTorsionFree_tilt`](../../Descent/TestCovers.lean/08-isPerfectTorsionFree_tilt.md#frag-817f6dde) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

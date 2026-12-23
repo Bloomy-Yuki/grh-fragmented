@@ -62,7 +62,7 @@ lemma add_smul_lowerCount_lt [Nonempty n] {ε : n → ℤˣ} {l : HCParam ε} {�
     (κ + (4 * card n ^ 2) • (-l).lowerCount Ne) j <
       (κ + (4 * card n ^ 2) • (-l).lowerCount Ne) i := by
 ```
-<sub>`frag:523c1746` · L237–244 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7)</sub>
+<sub>`frag:523c1746` · L237–244 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

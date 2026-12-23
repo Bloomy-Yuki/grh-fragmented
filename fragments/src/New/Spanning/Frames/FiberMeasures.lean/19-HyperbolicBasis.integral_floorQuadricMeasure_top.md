@@ -39,8 +39,10 @@ content_hash: 989a9a1b36c8
 **Depends on:**
 - [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436) · `src/New/Spanning/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HyperbolicBasis`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/25-HyperbolicBasis.md#frag-31ba82be) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`Shape.BesselIndex`, `Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`vectorOfLastEntry`](../StandardLevel.lean/02-vectorOfLastEntry.md#frag-968d4da7) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`lastEntrySphereIndex`](03-Place.normFiberMeasure-and-1-more.md#frag-cde87387)
 - [`HyperbolicBasis.floorQuadricMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/55-HyperbolicBasis.floorQuadricMeasure.md#frag-57fadeda) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
@@ -50,6 +52,7 @@ content_hash: 989a9a1b36c8
 - [`HyperbolicBasis.measurePreserving_vectorOfLastEntry_flatChart`](18-HyperbolicBasis.measurePreserving_vectorOfLastEntry_flatChar.md#frag-670a80b0)
 - [`HyperbolicBasis.isDisintegration_floorVolume`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/56-HyperbolicBasis.isDisintegration_floorVolume.md#frag-e55cec80) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`IntegralPlace.normFiberMeasure_eq_map_flatChart`](13-IntegralPlace.normFiberMeasure_eq_map_flatChart.md#frag-aac3cba5)
+- [`IsDisintegration.isFiniteMeasureOnCompacts`](../../../../Lib/General/Measure/QuadricDisintegration.lean/25-IsDisintegration.isFiniteMeasureOnCompacts.md#frag-93f8ecad) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -89,7 +92,7 @@ theorem HyperbolicBasis.integral_floorQuadricMeasure_top
             (lastEntrySphereIndex π t) =
         ∫ e : 𝔰.BesselIndex → A, f e ∂F.floorQuadricMeasure 𝔰.top := by
 ```
-<sub>`frag:41783ee9` · L495–519 · uses [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436), [`HyperbolicBasis`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/25-HyperbolicBasis.md#frag-31ba82be), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`vectorOfLastEntry`](../StandardLevel.lean/02-vectorOfLastEntry.md#frag-968d4da7), [`lastEntrySphereIndex`](03-Place.normFiberMeasure-and-1-more.md#frag-cde87387), [`HyperbolicBasis.floorQuadricMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/55-HyperbolicBasis.floorQuadricMeasure.md#frag-57fadeda), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb)</sub>
+<sub>`frag:41783ee9` · L495–519 · uses [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`latticeMiddleGram`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-c3863436), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HyperbolicBasis`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/25-HyperbolicBasis.md#frag-31ba82be), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`vectorOfLastEntry`](../StandardLevel.lean/02-vectorOfLastEntry.md#frag-968d4da7), [`lastEntrySphereIndex`](03-Place.normFiberMeasure-and-1-more.md#frag-cde87387) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -146,7 +149,7 @@ end New.Floors
 
 end
 ```
-<sub>`frag:821ef285` · L521–557 · uses [`planeSumGram`](../../../../Lib/General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4), [`IntegralPlace.exists_hyperbolic_basis`](../../../../Lib/SiegelWeil/OneVector/StandardQuadrics.lean/04-IntegralPlace.exists_hyperbolic_basis.md#frag-27549d9b), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`vectorOfLastEntry`](../StandardLevel.lean/02-vectorOfLastEntry.md#frag-968d4da7), [`flatChart`](../../../../Lib/General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-d639825c), [`lastEntrySphereIndex`](03-Place.normFiberMeasure-and-1-more.md#frag-cde87387), [`HyperbolicBasis.floorQuadricMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/55-HyperbolicBasis.floorQuadricMeasure.md#frag-57fadeda), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) +3 more</sub>
+<sub>`frag:821ef285` · L521–557 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`planeSumGram`](../../../../Lib/General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4), [`IntegralPlace.exists_hyperbolic_basis`](../../../../Lib/SiegelWeil/OneVector/StandardQuadrics.lean/04-IntegralPlace.exists_hyperbolic_basis.md#frag-27549d9b), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`vectorOfLastEntry`](../StandardLevel.lean/02-vectorOfLastEntry.md#frag-968d4da7), [`flatChart`](../../../../Lib/General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-d639825c), [`lastEntrySphereIndex`](03-Place.normFiberMeasure-and-1-more.md#frag-cde87387) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

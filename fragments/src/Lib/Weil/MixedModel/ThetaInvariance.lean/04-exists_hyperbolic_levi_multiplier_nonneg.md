@@ -65,6 +65,7 @@ content_hash: 947b517a77c5
 - [`glMultiplier_fromBlocks`](../../Construction/FiniteMultiplier.lean/46-glMultiplier_fromBlocks.md#frag-603307c5) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`glMultiplier_star_inv_mul`](../../Construction/FiniteMultiplier.lean/47-glMultiplier_star_inv_mul.md#frag-2070e61e) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`upsilon_eq_prod_mul_of_v_eq`](../../../Adelic/Adeles/LocalFactors.lean/07-upsilon_eq_prod_mul_of_v_eq.md#frag-a4f915af) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`toRatCoords`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-239b4619) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`zeroTerm_omega_levi`](12-zeroTerm_omega_levi.md#frag-892892df)
@@ -182,7 +183,7 @@ TODO(agent): one line saying what this block is.
   -- In the finite factor, the phases of `conj (chiFin a_fin.det)` and of `υ` cancel.
   simp [chiFin, chiAdelic, field, ← coe_inv_eq_conj]
 ```
-<sub>`frag:97c3fdec` · L148–201 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`hyperbolicSigns`](../IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`hyperbolicSpace`](../IsotropicSplitting.lean/03-hyperbolicSpace.md#frag-6295ae0f), [`blockGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/21-blockGL.md#frag-51bb7796), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`realMultiplier`](../../Fock/Basic.lean/09-realMultiplier.md#frag-908ff84c) +15 more</sub>
+<sub>`frag:97c3fdec` · L148–201 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`hyperbolicSigns`](../IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`hyperbolicSpace`](../IsotropicSplitting.lean/03-hyperbolicSpace.md#frag-6295ae0f), [`blockGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/21-blockGL.md#frag-51bb7796), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

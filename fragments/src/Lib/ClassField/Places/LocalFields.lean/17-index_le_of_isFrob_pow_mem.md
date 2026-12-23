@@ -40,6 +40,7 @@ content_hash: 5d94e39a34f4
 - [`residueCard`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-6e90084f) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`New.IsLocalGalois.denseRange_frob_pow_mul_inertia`](05-New.IsLocalGalois.exists_isFrob-and-2-more.md#frag-77024c6a)
+- [`IsLocalGalois`](../GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
 - [`IsLocalGalois.isLocalExtension`](18-IsLocalGalois.isLocalExtension.md#frag-bc068945)
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
   simpa [Subgroup.index] using card_le_card_of_surjective
     (fun i : Fin f ↦ ((σ ^ i.val : Γ) : Γ ⧸ (V : Subgroup Γ))) (Quotient.ind h_cover)
 ```
-<sub>`frag:ce4a4184` · L509–522 · uses [`New.IsLocalGalois.denseRange_frob_pow_mul_inertia`](05-New.IsLocalGalois.exists_isFrob-and-2-more.md#frag-77024c6a)</sub>
+<sub>`frag:ce4a4184` · L509–522 · uses [`New.IsLocalGalois.denseRange_frob_pow_mul_inertia`](05-New.IsLocalGalois.exists_isFrob-and-2-more.md#frag-77024c6a), [`IsLocalGalois`](../GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

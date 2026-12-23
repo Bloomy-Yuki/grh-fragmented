@@ -37,6 +37,7 @@ content_hash: 497c4572a20d
 
 **Depends on:**
 - [`cyclotomicGp`](../../PeriodRings/AxTheorem.lean/20-cyclotomicGp-and-1-more.md#frag-80758b15) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
+- [`OverGp`](02-OverGp.md#frag-ff0646e8)
 
 **Used by:**
 - [`GalLattice.tateDual`, `InClass`](../../../ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-819d5618) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
@@ -108,10 +109,13 @@ content_hash: 497c4572a20d
 - [`hodgeTateMaps.pull`](../HodgeTateJumps.lean/15-hodgeTateMaps.pull.md#frag-b7f6705a) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [`jump_baseChange`](../HodgeTateJumps.lean/16-jump_baseChange.md#frag-46a03cc9) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [commands](../HodgeTateJumps.lean/23-commands.md#frag-16ac6734) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`exists_jump_of_linearIndependent`](../HodgeTateJumps.lean/25-exists_jump_of_linearIndependent.md#frag-19232501) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [commands](../Regularity.lean/02-commands.md#frag-55d93894) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`fontaine_regularity`](../Regularity.lean/08-fontaine_regularity.md#frag-f594cbea) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`le_of_fixed_mem_of_saturated`](../Regularity.lean/09-le_of_fixed_mem_of_saturated.md#frag-0297f288) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`IsAdmissible.exists_basis`](../Regularity.lean/10-IsAdmissible.exists_basis.md#frag-13a5cd61) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`IsAdmissible.of_retraction`](../Regularity.lean/11-IsAdmissible.of_retraction.md#frag-4bea37e5) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`IsAdmissible.of_jointly_injective`](../Regularity.lean/12-IsAdmissible.of_jointly_injective-and-1-more.md#frag-15cad375) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`IsWeilPair.smul_eq_of_fixed_nearOne`](../Regularity.lean/13-IsWeilPair.smul_eq_of_fixed_nearOne.md#frag-ea0b2ed0) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`linearFrob_mul`](../Regularity.lean/16-linearFrob_mul.md#frag-7c713847) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`baseChange_linearFrob`](../Regularity.lean/18-baseChange_linearFrob.md#frag-9243f7e0) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
@@ -138,7 +142,7 @@ TODO(agent): one line saying what this block is.
 /-- The p-adic cyclotomic character of `Γ`: the cyclotomic character of `Gp p` composed with `j`. -/
 abbrev χ : Γ →* ℤ_[p]ˣ := cyclotomicGp.comp 𝒥.toGp
 ```
-<sub>`frag:37003112` · L158–159 · uses [`cyclotomicGp`](../../PeriodRings/AxTheorem.lean/20-cyclotomicGp-and-1-more.md#frag-80758b15)</sub>
+<sub>`frag:37003112` · L158–159 · uses [`cyclotomicGp`](../../PeriodRings/AxTheorem.lean/20-cyclotomicGp-and-1-more.md#frag-80758b15), [`OverGp`](02-OverGp.md#frag-ff0646e8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -162,7 +166,7 @@ variable (Γ) in
 neighbourhoods of the identity. -/
 def nearOne : Filter Γ := (nhds 1).comap 𝒥.toGp
 ```
-<sub>`frag:eb0b93f2` · L162–165</sub>
+<sub>`frag:eb0b93f2` · L162–165 · uses [`OverGp`](02-OverGp.md#frag-ff0646e8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

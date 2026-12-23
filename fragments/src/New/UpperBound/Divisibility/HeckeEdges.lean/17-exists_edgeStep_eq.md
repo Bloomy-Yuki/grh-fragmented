@@ -37,6 +37,7 @@ content_hash: f20c638d19cd
 
 **Depends on:**
 - [`FinPlace.IsSplit`](../../../../Lib/Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf`, `basicDoubleCoset`, `localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`integralAbove`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -74,7 +75,7 @@ lemma exists_edgeStep_eq (q : n ≃ Fin k) (hl : l.IsSplit) (hp : l.valuation E 
     ∃ β : GL (Fin k) (valuationRingAt l),
       (edgeStep q p r g β : GL n (LocField l) ⧸ localIntGL n l) = z := by
 ```
-<sub>`frag:1a8943d9` · L272–280 · uses [`FinPlace.IsSplit`](../../../../Lib/Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`integralAbove`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`basicDoubleCoset`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`valuationRingAt`](02-valuationRingAt-and-1-more.md#frag-8635c19f), [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9)</sub>
+<sub>`frag:1a8943d9` · L272–280 · uses [`FinPlace.IsSplit`](../../../../Lib/Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`integralAbove`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60), [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`basicDoubleCoset`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`valuationRingAt`](02-valuationRingAt-and-1-more.md#frag-8635c19f), [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +116,7 @@ TODO(agent): one line saying what this block is.
     simp [edgeStep, hβ, d, mul_assoc]
   exact ⟨β⁻¹, QuotientGroup.eq.2 (by simpa only [h_eq] using mul_mem hη_conj_l hu₂)⟩
 ```
-<sub>`frag:c525aa1e` · L282–302 · uses [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`localGL`](02-valuationRingAt-and-1-more.md#frag-0a431e22), [`blockScaling`](07-blockScaling.md#frag-6481b863), [`natCast_mem_of_valuation_eq`](14-natCast_mem_of_valuation_eq.md#frag-91cc773a), [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`basicDoubleCoset_eq`](../../../../Lib/Weil/Unramified/HeckeGL.lean/24-basicDoubleCoset_eq.md#frag-ea1c08ba), [`blockScaling_mem_basicDoubleCoset`](09-blockScaling_mem_basicDoubleCoset.md#frag-b202a7a6), [`exists_mul_mem_integralAbove`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/03-exists_mul_mem_integralAbove.md#frag-166ab833) +4 more</sub>
+<sub>`frag:c525aa1e` · L282–302 · uses [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localGL`](02-valuationRingAt-and-1-more.md#frag-0a431e22), [`blockScaling`](07-blockScaling.md#frag-6481b863), [`natCast_mem_of_valuation_eq`](14-natCast_mem_of_valuation_eq.md#frag-91cc773a), [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`basicDoubleCoset_eq`](../../../../Lib/Weil/Unramified/HeckeGL.lean/24-basicDoubleCoset_eq.md#frag-ea1c08ba), [`blockScaling_mem_basicDoubleCoset`](09-blockScaling_mem_basicDoubleCoset.md#frag-b202a7a6) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

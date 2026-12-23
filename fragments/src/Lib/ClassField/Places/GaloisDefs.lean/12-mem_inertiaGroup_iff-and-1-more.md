@@ -42,7 +42,12 @@ content_hash: 1a7be19091d9
 
 **Used by:**
 - [`New.IsLocalGalois.frobenius_spec`](../LocalFields.lean/04-New.IsLocalGalois.frobenius_spec.md#frag-d4bb8584) · `src/Lib/ClassField/Places/LocalFields.lean`
+- [`New.chebotarev`](../../Global/Chebotarev.lean/02-New.chebotarev.md#frag-39929866) · `src/Lib/ClassField/Global/Chebotarev.lean`
+- [`exists_mem_inertiaGroup_localArtin_eq`](../../Local/ArtinMap.lean/22-exists_mem_inertiaGroup_localArtin_eq.md#frag-4ccf6f7b) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`exists_localArtin_eq_of_isFrob_pow`](../../Local/ArtinMap.lean/23-exists_localArtin_eq_of_isFrob_pow.md#frag-ca0e4062) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`exists_isClassOfInvariant`](../../Local/InvariantMap.lean/05-exists_isClassOfInvariant.md#frag-7144f842) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`pairMapH2_classOfInvariant_of_ordRat_eq`](../../Local/InvariantMap.lean/07-pairMapH2_classOfInvariant_of_ordRat_eq.md#frag-51eccb9b) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`IsLocalGalois.isLocalExtension`](../LocalFields.lean/18-IsLocalGalois.isLocalExtension.md#frag-bc068945) · `src/Lib/ClassField/Places/LocalFields.lean`
 <!-- /frag:links -->
 
 <a id="frag-b212aa4e"></a>

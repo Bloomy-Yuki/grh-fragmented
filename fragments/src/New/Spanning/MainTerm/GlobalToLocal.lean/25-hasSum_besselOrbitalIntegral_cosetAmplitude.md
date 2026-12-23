@@ -37,10 +37,16 @@ content_hash: 6efc257fe59e
 **Source:** [`src/New/Spanning/MainTerm/GlobalToLocal.lean` L670–748](../../../../../../src/New/Spanning/MainTerm/GlobalToLocal.lean#L670-L748) · **File overview:** [GlobalToLocal.lean](README.md)
 
 **Depends on:**
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76) · `src/New/Spanning/Bessel/Basic.lean`
 - [`G`, `Classes`, `ResidueGL`, `ratMiddle`, `BesselCoord`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`termsOver`, `classUnipotent`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`besselOrbitalIntegral`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-89bb452c) · `src/New/Spanning/Bessel/Basic.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -51,6 +57,7 @@ content_hash: 6efc257fe59e
 - [`IsStable`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8a125326) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`amplitudeSum`, `amplitude`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-343e4044) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`hasSum_amplitudeSum_of_cutoff`](../../Unfolding/AmplitudeSums.lean/33-hasSum_amplitudeSum_of_cutoff.md#frag-04e35212) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`IsFillingData.cosetAmplitude_eq_kloostermanSum_smul`](30-IsFillingData.cosetAmplitude_eq_kloostermanSum_smul.md#frag-b8fc60a9)
@@ -91,7 +98,7 @@ lemma hasSum_besselOrbitalIntegral_cosetAmplitude [WeilData E]
         ((r w.1)⁻¹ * (weylElem 𝔰.ϱ p * σ) * r' w.2))
       (S.cosetAmplitude side c s c' (weylElem 𝔰.ϱ p * σ)) := by
 ```
-<sub>`frag:251fdc6a` · L670–694 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`classUnipotent`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89) +5 more</sub>
+<sub>`frag:251fdc6a` · L670–694 · uses [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -164,7 +171,7 @@ TODO(agent): one line saying what this block is.
     simp [besselOrbitalIntegral, besselKernel]
   · rw [indicator_of_notMem hw, Function.comp_apply, indicator_of_notMem fun h ↦ hw h.2]
 ```
-<sub>`frag:0cd90fac` · L696–748 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`ratMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`big_cell_unique`](../../../../Lib/DiscreteSeries/Bruhat/BigCell.lean/15-big_cell_unique.md#frag-540407b7), [`IsStable`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8a125326), [`amplitudeSum`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`cosetAmplitude`](../FillingLevel.lean/02-IsIntegralOff-and-2-more.md#frag-1279d7e6), [`amplitude`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-98704a8b), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) +5 more</sub>
+<sub>`frag:0cd90fac` · L696–748 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221), [`ratMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`big_cell_unique`](../../../../Lib/DiscreteSeries/Bruhat/BigCell.lean/15-big_cell_unique.md#frag-540407b7), [`IsStable`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8a125326), [`amplitudeSum`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-343e4044) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -47,8 +47,10 @@ content_hash: 8aa754a2961a
 - [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`HasPeakCharts`](04-HasPeakCharts.md#frag-b2cd7928)
+- [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`exists_forall_valuation_thetaCoord_zero_le`](../../ThetaNormality/RiemannRelation.lean/11-exists_forall_valuation_thetaCoord_zero_le.md#frag-7e3c5fc4) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 - [`dualTorsion_le_levelTorsion`](../PELThetaTori.lean/06-dualTorsion_le_levelTorsion.md#frag-3f257321) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`valuation_multiplier_mul_bicharacter_eq_one`](../PELThetaTori.lean/52-valuation_multiplier_mul_bicharacter_eq_one.md#frag-16a58b54) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`torsionLift`](../PELThetaTori.lean/23-latticeOver-and-4-more.md#frag-c34e8c85) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`frameTorsionClass_ratLift`](../PELThetaTori.lean/20-frameTorsionClass_ratLift.md#frag-1c20fd81) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 
@@ -85,7 +87,7 @@ private lemma hasPeakCharts_of_hasGoodReduction {E V : Type} [Field E] [CMBase E
         fun j : D.dualTorsion ↦ residue v.valuationSubring (p ω j)) :
     HasPeakCharts c (specMap (residue v.valuationSubring) ≫ α) := by
 ```
-<sub>`frag:d4faf784` · L92–110 · uses [`CMBase`](../../Uniformisation/AdelicFrames.lean/02-CMBase.md#frag-92afa7d9), [`FinComplexSpace`](../../ComplexTheta/AppellHumbertData.lean/04-FinComplexSpace.md#frag-1003025b), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ThetaTorus`](../PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94), [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff) +3 more</sub>
+<sub>`frag:d4faf784` · L92–110 · uses [`CMBase`](../../Uniformisation/AdelicFrames.lean/02-CMBase.md#frag-92afa7d9), [`FinComplexSpace`](../../ComplexTheta/AppellHumbertData.lean/04-FinComplexSpace.md#frag-1003025b), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ThetaTorus`](../PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94), [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +128,7 @@ TODO(agent): one line saying what this block is.
   refine (h_red ω k).left.mpr ?_
   simpa [v.mem_maximalIdeal_iff, hp, one_le_div₀, h_ne, pos_iff_ne_zero] using h_le
 ```
-<sub>`frag:ae0f1468` · L112–132 · uses [`exists_forall_valuation_thetaCoord_zero_le`](../../ThetaNormality/RiemannRelation.lean/11-exists_forall_valuation_thetaCoord_zero_le.md#frag-7e3c5fc4), [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`dualTorsion_le_levelTorsion`](../PELThetaTori.lean/06-dualTorsion_le_levelTorsion.md#frag-3f257321), [`torsionLift`](../PELThetaTori.lean/23-latticeOver-and-4-more.md#frag-c34e8c85), [`frameTorsionClass_ratLift`](../PELThetaTori.lean/20-frameTorsionClass_ratLift.md#frag-1c20fd81)</sub>
+<sub>`frag:ae0f1468` · L112–132 · uses [`exists_forall_valuation_thetaCoord_zero_le`](../../ThetaNormality/RiemannRelation.lean/11-exists_forall_valuation_thetaCoord_zero_le.md#frag-7e3c5fc4), [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`dualTorsion_le_levelTorsion`](../PELThetaTori.lean/06-dualTorsion_le_levelTorsion.md#frag-3f257321), [`valuation_multiplier_mul_bicharacter_eq_one`](../PELThetaTori.lean/52-valuation_multiplier_mul_bicharacter_eq_one.md#frag-16a58b54), [`torsionLift`](../PELThetaTori.lean/23-latticeOver-and-4-more.md#frag-c34e8c85), [`frameTorsionClass_ratLift`](../PELThetaTori.lean/20-frameTorsionClass_ratLift.md#frag-1c20fd81)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

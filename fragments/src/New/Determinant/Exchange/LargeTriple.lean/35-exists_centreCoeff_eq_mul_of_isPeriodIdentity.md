@@ -41,6 +41,8 @@ content_hash: 105b339d6417
 - [`GInf`, `G`, `stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`_root_.New.Exchange.IsSchwartzVector`](../../../../Lib/Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`SlicesVanishOutside`](04-SlicesVanishOutside.md#frag-bccc7b39)
+- [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`SplitTameChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
@@ -79,6 +81,7 @@ content_hash: 105b339d6417
 - [`New.Exchange.centreCoeff_eq_zero_of_not_representedBy`](../NegativeIndices.lean/15-New.Exchange.centreCoeff_eq_zero_of_not_representedBy.md#frag-0a052f86) · `src/New/Determinant/Exchange/NegativeIndices.lean`
 - [`rankTwist_eq_mul_of_splitting`](../../../../Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean/02-rankTwist_eq_mul_of_splitting-and-1-more.md#frag-6a603f3c) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`negCount_neg_add`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/09-negCount_neg_add-and-4-more.md#frag-30ce076b) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`IntegralFrame.exists_stdRowDatum_eq_stdDatum`](../StableSpacesStandardData.lean/02-IntegralFrame.exists_stdRowDatum_eq_stdDatum.md#frag-fd15ed95) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 
 **Used by:**
 - [`exists_thetaLarge_eq_smul_of_isPeriodIdentity`](36-exists_thetaLarge_eq_smul_of_isPeriodIdentity.md#frag-85b938e8)
@@ -127,7 +130,7 @@ lemma exists_centreCoeff_eq_mul_of_isPeriodIdentity {σ' : b ⊕ b ⊕ n ≃ m}
             (thetaSmall X V' 𝔠 v' (stdColDatum 𝔠.semilocalChar (adaptedFrame 𝔠.readsAt D).dualL))
             (D.radicalElement c z * D.levi (q, g)) := by
 ```
-<sub>`frag:7226b470` · L1051–1083 · uses [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`_root_.New.Exchange.IsSchwartzVector`](../../../../Lib/Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`SlicesVanishOutside`](04-SlicesVanishOutside.md#frag-bccc7b39), [`sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2), [`SplitTameChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`IsPeriodIdentity`](28-IsPeriodIdentity.md#frag-0db7f948) +13 more</sub>
+<sub>`frag:7226b470` · L1051–1083 · uses [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`_root_.New.Exchange.IsSchwartzVector`](../../../../Lib/Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`SlicesVanishOutside`](04-SlicesVanishOutside.md#frag-bccc7b39), [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -205,7 +208,7 @@ TODO(agent): one line saying what this block is.
     suffices (N : ℤ) < negCount (-s) + μ τ by simpa [hN]
     linarith [negCount_neg_add s, 𝔠.weight_pos τ]
 ```
-<sub>`frag:dfba0cd9` · L1085–1142 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`U.blockSumOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-67449981), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`isOpen_stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7ff2595c), [`New.Exchange.exists_integral_stages_eq_mul`](../../../../Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean/10-New.Exchange.exists_integral_stages_eq_mul.md#frag-53c3612b), [`Γ`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`G.sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5) +23 more</sub>
+<sub>`frag:dfba0cd9` · L1085–1142 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`U.blockSumOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-67449981), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`isOpen_stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-7ff2595c), [`New.Exchange.exists_integral_stages_eq_mul`](../../../../Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean/10-New.Exchange.exists_integral_stages_eq_mul.md#frag-53c3612b), [`Γ`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +26 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

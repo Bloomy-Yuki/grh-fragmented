@@ -52,7 +52,8 @@ content_hash: 6efcd510c36d
 - [`heckeSplit_dual`](../../../Weil/Unramified/SplitHecke.lean/10-heckeSplit_dual.md#frag-6349892d) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`New.coeff_heckePoly`](../Defs.lean/04-New.coeff_heckePoly.md#frag-baabd3e4) · `src/Lib/GaloisRep/Main/Defs.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.GaloisRep.Attached.exists_det_eq_avatar`](20-New.GaloisRep.Attached.exists_det_eq_avatar.md#frag-b08207ea)
 <!-- /frag:links -->
 
 <a id="frag-efe5fcaa"></a>

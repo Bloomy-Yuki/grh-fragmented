@@ -41,12 +41,13 @@ content_hash: 615af374bbc4
 
 **Depends on:**
 - [`mul`, `IsFrame`, `IsSection`](07-PointFn.pull-and-8-more.md#frag-1e13489c)
-- [`LineBundle.picClass`](42-LineBundle.picClass.md#frag-2d22769b)
 - [`LineBundle`](06-LineBundle.md#frag-b1f0541f)
+- [`LineBundle.picClass`](42-LineBundle.picClass.md#frag-2d22769b)
 - [`Pic`](41-Pic.md#frag-1d6203b7)
 - [`PointFn`](02-specMap-and-2-more.md#frag-53689701)
 - [`LineBundle.picClass_eq_iff`](43-LineBundle.picClass_eq_iff.md#frag-007ac90a)
 - [`PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8)
+- [`IsIsomorphic.exists_isFrame`](34-IsIsomorphic.exists_isFrame-and-2-more.md#frag-7771642d)
 
 **Used by:**
 - [`picClass_pi`](../ProjectiveSpace.lean/44-picClass_pi.md#frag-833169c6) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
@@ -67,7 +68,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma LineBundle.picClass_mul : (L.mul M).picClass = L.picClass + M.picClass := rfl
 ```
-<sub>`frag:a2a45a04` · L1056–1057 · uses [`mul`](07-PointFn.pull-and-8-more.md#frag-1e13489c), [`LineBundle.picClass`](42-LineBundle.picClass.md#frag-2d22769b)</sub>
+<sub>`frag:a2a45a04` · L1056–1057 · uses [`mul`](07-PointFn.pull-and-8-more.md#frag-1e13489c), [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`LineBundle.picClass`](42-LineBundle.picClass.md#frag-2d22769b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +89,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma LineBundle.picClass_one : (one : LineBundle X Unit).picClass = 0 := rfl
 ```
-<sub>`frag:8c13ad9f` · L1060–1060 · uses [`LineBundle`](06-LineBundle.md#frag-b1f0541f)</sub>
+<sub>`frag:8c13ad9f` · L1060–1060 · uses [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`LineBundle.picClass`](42-LineBundle.picClass.md#frag-2d22769b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +137,7 @@ lemma LineBundle.exists_isFrame_of_picClass_eq_zero (h_zero : L.picClass = 0) :
   (picClass_eq_iff.1 (h_zero.trans picClass_one.symm)).exists_isFrame
     ⟨1, by simp [IsFrame, IsSection, IsRegularOn]⟩
 ```
-<sub>`frag:26029812` · L1068–1072 · uses [`LineBundle.picClass`](42-LineBundle.picClass.md#frag-2d22769b), [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`IsFrame`](07-PointFn.pull-and-8-more.md#frag-9d63ea3f), [`LineBundle.picClass_eq_iff`](43-LineBundle.picClass_eq_iff.md#frag-007ac90a), [`LineBundle.picClass_one`](#frag-8c13ad9f), [`IsSection`](07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8)</sub>
+<sub>`frag:26029812` · L1068–1072 · uses [`LineBundle.picClass`](42-LineBundle.picClass.md#frag-2d22769b), [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`IsFrame`](07-PointFn.pull-and-8-more.md#frag-9d63ea3f), [`LineBundle.picClass_eq_iff`](43-LineBundle.picClass_eq_iff.md#frag-007ac90a), [`LineBundle.picClass_one`](#frag-8c13ad9f), [`IsSection`](07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`PointFn.IsRegularOn`](04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

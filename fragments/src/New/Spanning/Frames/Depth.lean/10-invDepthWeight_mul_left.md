@@ -37,7 +37,11 @@ content_hash: 166596d29bd1
 **Source:** [`src/New/Spanning/Frames/Depth.lean` L247–255](../../../../../../src/New/Spanning/Frames/Depth.lean#L247-L255) · **File overview:** [Depth.lean](README.md)
 
 **Depends on:**
+- [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`invDepthWeight`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-98fb2ab0) · `src/New/Spanning/Frames/Correlations.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 
 **Used by:**
 - [`PlaceData.invDepthWeight_weylElem_of_isNear_succ`](../Gains.lean/17-PlaceData.invDepthWeight_weylElem_of_isNear_succ.md#frag-41e9c79c) · `src/New/Spanning/Frames/Gains.lean`
@@ -63,7 +67,7 @@ lemma invDepthWeight_mul_left (h : ξ ∈ partialUnitriangularGroup j) :
 
 end PlaceData
 ```
-<sub>`frag:39aae5c0` · L247–255 · uses [`invDepthWeight`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-98fb2ab0)</sub>
+<sub>`frag:39aae5c0` · L247–255 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`invDepthWeight`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-98fb2ab0), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

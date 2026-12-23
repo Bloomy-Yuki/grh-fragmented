@@ -41,6 +41,7 @@ content_hash: c6c243ceb942
 - [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`ResidueRing`, `reduction`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`modKernel`, `modDatum`](../Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`G.neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/27-G.neg.md#frag-fe0269a3) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -54,6 +55,7 @@ content_hash: c6c243ceb942
 - [`divStar`](../../../ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`generator`](../Defs.lean/18-generator.md#frag-c5fea6a4) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Modulus.exists_pairWeil_vacTranslate`](16-Modulus.exists_pairWeil_vacTranslate.md#frag-b13d8f7a)
+- [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`flipIdele`](02-flipIdele.md#frag-7524cb63)
 - [`G.adeleMatrix_scalarFin`](../FiniteAction.lean/06-G.adeleMatrix_scalarFin.md#frag-786f5d32) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 - [`coe_divStar`](../../../ClassField/HeckeCharacter/Basic.lean/05-coe_divStar-and-1-more.md#frag-cedb6ee1) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
@@ -107,7 +109,7 @@ lemma Modulus.exists_modKernel_flip (c : (Ô E)ˣ) (hc : star (c : 𝔸f E) * c 
             (matrixFourier (𝔪.primAddChar.mulShift (𝔪.reduction (-star c))) D) (flipPoly t s P) h
             (g * (1, 𝔪.flipScalar m)) := by
 ```
-<sub>`frag:466a4644` · L487–507 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`modKernel`](../Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704) +7 more</sub>
+<sub>`frag:466a4644` · L487–507 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -179,7 +181,7 @@ TODO(agent): one line saying what this block is.
     ← modKernelBilin_apply]
   simp [Finset.mul_sum, mul_left_comm _ (D _), h_single]
 ```
-<sub>`frag:65f826fb` · L509–560 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`scalarFin`](../FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b), [`divStar`](../../../ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12), [`generator`](../Defs.lean/18-generator.md#frag-c5fea6a4), [`Modulus.exists_pairWeil_vacTranslate`](16-Modulus.exists_pairWeil_vacTranslate.md#frag-b13d8f7a), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`flipIdele`](02-flipIdele.md#frag-7524cb63) +28 more</sub>
+<sub>`frag:65f826fb` · L509–560 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`scalarFin`](../FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b), [`divStar`](../../../ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12), [`generator`](../Defs.lean/18-generator.md#frag-c5fea6a4), [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa), [`Modulus.exists_pairWeil_vacTranslate`](16-Modulus.exists_pairWeil_vacTranslate.md#frag-b13d8f7a), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +31 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

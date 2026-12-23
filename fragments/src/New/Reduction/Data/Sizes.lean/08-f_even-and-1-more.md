@@ -37,6 +37,8 @@ Two facts on the field $E$ of the data: its number $f$ of infinite places is eve
 
 **Depends on:**
 - [`f`, `q₁`, `x`](../AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`numInfPlaces_E`](../FieldsAndPlaces.lean/24-expand_towerDeg_cyclotomic-and-1-more.md#frag-e62dd53a) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`_root_.New.towerDeg`](../FieldsAndPlaces.lean/05-_root_.New.towerDeg.md#frag-7849c389) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`towerExp_ne_zero`](04-towerExp_ne_zero.md#frag-eb2c5155)
@@ -60,7 +62,7 @@ lemma f_even : Even D.f := by
   rw [f, P.numInfPlaces_E, towerDeg]
   simp [Nat.even_pow, D.towerExp_ne_zero]
 ```
-<sub>`frag:0dfa22c8` · L151–154 · uses [`f`](../AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`numInfPlaces_E`](../FieldsAndPlaces.lean/24-expand_towerDeg_cyclotomic-and-1-more.md#frag-e62dd53a), [`_root_.New.towerDeg`](../FieldsAndPlaces.lean/05-_root_.New.towerDeg.md#frag-7849c389), [`towerExp_ne_zero`](04-towerExp_ne_zero.md#frag-eb2c5155)</sub>
+<sub>`frag:0dfa22c8` · L151–154 · uses [`f`](../AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`numInfPlaces_E`](../FieldsAndPlaces.lean/24-expand_towerDeg_cyclotomic-and-1-more.md#frag-e62dd53a), [`_root_.New.towerDeg`](../FieldsAndPlaces.lean/05-_root_.New.towerDeg.md#frag-7849c389), [`towerExp_ne_zero`](04-towerExp_ne_zero.md#frag-eb2c5155)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

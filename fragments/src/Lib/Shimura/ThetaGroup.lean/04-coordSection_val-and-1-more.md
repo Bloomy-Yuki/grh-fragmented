@@ -37,6 +37,8 @@ content_hash: 839710bd713a
 
 **Depends on:**
 - [`coordSection`](03-IsSectionLift-and-2-more.md#frag-c866a1c5)
+- [`IsLinearSystem`](../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsSection`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1788bbf2) · `src/Lib/General/Geometry/LineBundles.lean`
 
@@ -58,7 +60,7 @@ TODO(agent): one line saying what this block is.
 lemma coordSection_val (i j : ι) : (coordSection h j).val i = L.transition i j :=
   rfl
 ```
-<sub>`frag:75e6ecfd` · L101–102 · uses [`coordSection`](03-IsSectionLift-and-2-more.md#frag-c866a1c5)</sub>
+<sub>`frag:75e6ecfd` · L101–102 · uses [`coordSection`](03-IsSectionLift-and-2-more.md#frag-c866a1c5), [`IsLinearSystem`](../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -80,7 +82,7 @@ TODO(agent): one line saying what this block is.
 lemma isSection_val (s : L.H0 R) : L.IsSection s.val :=
   s.prop.1
 ```
-<sub>`frag:cf4fa182` · L105–106 · uses [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`IsSection`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1788bbf2)</sub>
+<sub>`frag:cf4fa182` · L105–106 · uses [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsSection`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1788bbf2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

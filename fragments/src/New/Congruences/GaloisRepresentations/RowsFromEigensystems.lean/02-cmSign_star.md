@@ -37,6 +37,8 @@ content_hash: 910f65131459
 
 **Depends on:**
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`cmSign`](../../LocalLoss/Basic.lean/02-cmSign-and-1-more.md#frag-1bf43c85) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`Φ_mk_eq_or_star_eq`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/14-_mk_eq_or_star_eq.md#frag-f2d61d3c) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 
@@ -60,7 +62,7 @@ conjugation. -/
 lemma cmSign_star (σ : D.E →+* ℂ) : cmSign (E := D.E) (star σ) = -cmSign σ := by
   grind [cmSign, neg_neg, Φ_mk_eq_or_star_eq, InfinitePlace.mk_eq_iff]
 ```
-<sub>`frag:4de84a52` · L63–67 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`cmSign`](../../LocalLoss/Basic.lean/02-cmSign-and-1-more.md#frag-1bf43c85), [`Φ_mk_eq_or_star_eq`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/14-_mk_eq_or_star_eq.md#frag-f2d61d3c)</sub>
+<sub>`frag:4de84a52` · L63–67 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`cmSign`](../../LocalLoss/Basic.lean/02-cmSign-and-1-more.md#frag-1bf43c85), [`Φ_mk_eq_or_star_eq`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/14-_mk_eq_or_star_eq.md#frag-f2d61d3c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

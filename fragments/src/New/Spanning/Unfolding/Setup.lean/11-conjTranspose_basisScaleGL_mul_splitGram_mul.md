@@ -38,6 +38,8 @@ content_hash: 26df236e960c
 
 **Depends on:**
 - [`basisScaleGL`](10-basisScaleGL.md#frag-2742210b)
+- [`Filling`](02-Filling.md#frag-3ff070d0)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`ratMiddle`](03-M-and-9-more.md#frag-ec4adb96)
 - [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`basisScale`](04-reduction-and-4-more.md#frag-8deece9e)
@@ -66,7 +68,7 @@ lemma conjTranspose_basisScaleGL_mul_splitGram_mul (v : InfinitePlace E) :
   simp +contextual [basisScaleGL, basisScale, ← ext_iff, ← ofReal_pow, splitGram, middleGram,
     Nat.Prime.ne_zero, Matrix.one_apply, fieldEq]
 ```
-<sub>`frag:ab2f9034` · L351–359 · uses [`basisScaleGL`](10-basisScaleGL.md#frag-2742210b), [`ratMiddle`](03-M-and-9-more.md#frag-ec4adb96), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`basisScale`](04-reduction-and-4-more.md#frag-8deece9e)</sub>
+<sub>`frag:ab2f9034` · L351–359 · uses [`basisScaleGL`](10-basisScaleGL.md#frag-2742210b), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ratMiddle`](03-M-and-9-more.md#frag-ec4adb96), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`basisScale`](04-reduction-and-4-more.md#frag-8deece9e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

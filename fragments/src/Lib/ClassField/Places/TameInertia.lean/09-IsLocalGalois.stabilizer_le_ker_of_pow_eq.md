@@ -41,6 +41,8 @@ content_hash: a870469dc3e8
 - [`ne_zero_of_tame_root`](04-ne_zero_of_tame_root-and-1-more.md#frag-aede1045)
 - [`fixingSubgroup_fixedFieldOf`](../ProfiniteGalois.lean/14-fixedFieldOf_fixingSubgroup-and-3-more.md#frag-e78b4ff8) · `src/Lib/ClassField/Places/ProfiniteGalois.lean`
 - [`IsLocalGalois.exists_valuation_pow_inertia_index`](06-IsLocalGalois.exists_valuation_pow_inertia_index.md#frag-764d5573)
+- [`IsLocalGalois`](../GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`IsUniformiser`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-77527e4c) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`valuation_smul_div_sub_one_lt_one`](02-valuation_smul_div_sub_one_lt_one.md#frag-2c037180)
 
@@ -117,7 +119,7 @@ TODO(agent): one line saying what this block is.
     A.valuation.map_sum_lt' one_pos fun i _ ↦ valuation_smul_div_sub_one_lt_one (r ^ i).2 w_unit
   simp only [sum_eq, Valuation.map_neg, hn, lt_self_iff_false] at h_sum_lt
 ```
-<sub>`frag:488d622e` · L214–243 · uses [`ne_zero_of_tame_root`](04-ne_zero_of_tame_root-and-1-more.md#frag-aede1045), [`fixingSubgroup_fixedFieldOf`](../ProfiniteGalois.lean/14-fixedFieldOf_fixingSubgroup-and-3-more.md#frag-e78b4ff8), [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`IsLocalGalois.exists_valuation_pow_inertia_index`](06-IsLocalGalois.exists_valuation_pow_inertia_index.md#frag-764d5573), [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206), [`valuation_smul_div_sub_one_lt_one`](02-valuation_smul_div_sub_one_lt_one.md#frag-2c037180)</sub>
+<sub>`frag:488d622e` · L214–243 · uses [`ne_zero_of_tame_root`](04-ne_zero_of_tame_root-and-1-more.md#frag-aede1045), [`fixingSubgroup_fixedFieldOf`](../ProfiniteGalois.lean/14-fixedFieldOf_fixingSubgroup-and-3-more.md#frag-e78b4ff8), [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`IsLocalGalois.exists_valuation_pow_inertia_index`](06-IsLocalGalois.exists_valuation_pow_inertia_index.md#frag-764d5573), [`IsLocalGalois`](../GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542), [`IsUniformiser`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-77527e4c), [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206), [`valuation_smul_div_sub_one_lt_one`](02-valuation_smul_div_sub_one_lt_one.md#frag-2c037180)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

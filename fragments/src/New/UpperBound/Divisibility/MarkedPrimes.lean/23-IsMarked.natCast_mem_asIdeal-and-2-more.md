@@ -40,8 +40,11 @@ content_hash: d1c25d8fac44
 
 **Depends on:**
 - [`IsMarked`](03-IsMarked.md#frag-2ab13cba)
-- [`p_mem_inducedPlace`](12-IsSmallNonsplit.not_dvd_M_mul_N-and-3-more.md#frag-1fc03042)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`p_mem_inducedPlace`](12-IsSmallNonsplit.not_dvd_M_mul_N-and-3-more.md#frag-1fc03042)
 - [`intValuation_natCast_eq_exp_neg_one`](../../../Derivatives/Field/PrimeDecomposition.lean/44-intValuation_natCast_eq_exp_neg_one.md#frag-41563f69) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`not_dvd_q₁_mul_d_of_inert`](../../../Derivatives/Field/PrimeDecomposition.lean/47-not_dvd_q1_mul_d_of_inert.md#frag-d9c62291) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`FinPlace.IsSplit`](../../../../Lib/Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -75,7 +78,7 @@ lemma IsMarked.natCast_mem_asIdeal (h : D.IsMarked Λ) (hl : l ∈ Λ) : ↑p �
   obtain ⟨τ, -, rfl⟩ := h.induced_by_aPlace l hl
   exact D.p_mem_inducedPlace τ
 ```
-<sub>`frag:73b63fae` · L474–477 · uses [`IsMarked`](03-IsMarked.md#frag-2ab13cba), [`p_mem_inducedPlace`](12-IsSmallNonsplit.not_dvd_M_mul_N-and-3-more.md#frag-1fc03042)</sub>
+<sub>`frag:73b63fae` · L474–477 · uses [`IsMarked`](03-IsMarked.md#frag-2ab13cba), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`p_mem_inducedPlace`](12-IsSmallNonsplit.not_dvd_M_mul_N-and-3-more.md#frag-1fc03042)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +107,7 @@ lemma IsMarked.valuation_natCast_eq_exp_neg_one (h : D.IsMarked Λ) (hl : l ∈ 
   exact intValuation_natCast_eq_exp_neg_one (h.natCast_mem_asIdeal hl)
     (not_dvd_q₁_mul_d_of_inert h.isExceptional.chiK_eq_neg_one)
 ```
-<sub>`frag:b72b5051` · L480–488 · uses [`IsMarked`](03-IsMarked.md#frag-2ab13cba), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`intValuation_natCast_eq_exp_neg_one`](../../../Derivatives/Field/PrimeDecomposition.lean/44-intValuation_natCast_eq_exp_neg_one.md#frag-41563f69), [`IsMarked.natCast_mem_asIdeal`](#frag-73b63fae), [`not_dvd_q₁_mul_d_of_inert`](../../../Derivatives/Field/PrimeDecomposition.lean/47-not_dvd_q1_mul_d_of_inert.md#frag-d9c62291)</sub>
+<sub>`frag:b72b5051` · L480–488 · uses [`IsMarked`](03-IsMarked.md#frag-2ab13cba), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`intValuation_natCast_eq_exp_neg_one`](../../../Derivatives/Field/PrimeDecomposition.lean/44-intValuation_natCast_eq_exp_neg_one.md#frag-41563f69), [`IsMarked.natCast_mem_asIdeal`](#frag-73b63fae), [`not_dvd_q₁_mul_d_of_inert`](../../../Derivatives/Field/PrimeDecomposition.lean/47-not_dvd_q1_mul_d_of_inert.md#frag-d9c62291)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +131,7 @@ an a-place) is split (`l.IsSplit`): `l` differs from its complex conjugate. -/
 lemma IsMarked.isSplit (h : D.IsMarked Λ) (hl : l ∈ Λ) : l.IsSplit :=
   fun h_eq : star l = l ↦ h.star_notMem l hl (by rwa [h_eq])
 ```
-<sub>`frag:84bfd4cb` · L491–494 · uses [`IsMarked`](03-IsMarked.md#frag-2ab13cba), [`FinPlace.IsSplit`](../../../../Lib/Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c)</sub>
+<sub>`frag:84bfd4cb` · L491–494 · uses [`IsMarked`](03-IsMarked.md#frag-2ab13cba), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`FinPlace.IsSplit`](../../../../Lib/Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

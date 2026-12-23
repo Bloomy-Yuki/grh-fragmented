@@ -37,16 +37,19 @@ content_hash: 56c0bb496f3c
 **Source:** [`src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean` L808–848](../../../../../../src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean#L808-L848) · **File overview:** [CasimirEigenfunction.lean](README.md)
 
 **Depends on:**
-- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`, `compactForm`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`SmoothU`](../RightDerivatives.lean/04-smoothMatrixFunctions.restrictU-and-1-more.md#frag-5fc32f49) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`rightDeriv`](../RightDerivatives.lean/14-rightDeriv.md#frag-ea69a1bf) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
+- [`GlModule.casimirK`](../../Rigidity/RepresentationsAndCasimirs.lean/07-GlModule.casimirK.md#frag-f7fc4d91) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`rightDeriv_comp_clm`](../RightDerivatives.lean/19-rightDeriv_comp_clm.md#frag-05868a9b) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
 - [`GlModule`](../../Rigidity/RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`adTwist`](../../Rigidity/RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-a1d734fb) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`casimirValue_eq_casimirKValue_paramAddRho`](33-casimirValue_eq_casimirKValue_paramAddRho.md#frag-61678608)
+- [`HCParam.IsKHighest.casimirK_eq_smul`](../../Rigidity/RepresentationsAndCasimirs.lean/21-HCParam.IsKHighest.casimirK_eq_smul.md#frag-eec20a53) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`casimirK_one_adTwist`](../../Rigidity/RepresentationsAndCasimirs.lean/13-casimirK_one_adTwist.md#frag-62490db0) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`GlModule.casimir`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-5cb3b0f0) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`GlModule.exists_action_on_range`](../RightDerivatives.lean/07-GlModule.exists_action_on_range.md#frag-a9ac4090) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
 
 **Used by:**
 - [`casimir_dsCoeffSmooth`](36-casimir_dsCoeffSmooth.md#frag-64b20e12)
@@ -75,7 +78,7 @@ theorem apply_casimirK_rightDeriv_of_lowest_weight [DecidableEq n] {l : HCParam 
         (if a = b then (paramAddRho l a : ℂ) else 0) * L (f.val y)) :
     L (((rightDeriv ε E).casimirK 1 f).val g) = l.casimirValue * L (f.val g) := by
 ```
-<sub>`frag:8dd97ebe` · L808–820 · uses [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`SmoothU`](../RightDerivatives.lean/04-smoothMatrixFunctions.restrictU-and-1-more.md#frag-5fc32f49), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`rightDeriv`](../RightDerivatives.lean/14-rightDeriv.md#frag-ea69a1bf)</sub>
+<sub>`frag:8dd97ebe` · L808–820 · uses [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`SmoothU`](../RightDerivatives.lean/04-smoothMatrixFunctions.restrictU-and-1-more.md#frag-5fc32f49), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`rightDeriv`](../RightDerivatives.lean/14-rightDeriv.md#frag-ea69a1bf), [`GlModule.casimirK`](../../Rigidity/RepresentationsAndCasimirs.lean/07-GlModule.casimirK.md#frag-f7fc4d91)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +125,7 @@ TODO(agent): one line saying what this block is.
     simp [GlModule.casimir, hσ]
   exact congrArg (fun v : germ.range ↦ v.val.value) h_germ
 ```
-<sub>`frag:ecc024dc` · L822–848 · uses [`SmoothU`](../RightDerivatives.lean/04-smoothMatrixFunctions.restrictU-and-1-more.md#frag-5fc32f49), [`rightDeriv`](../RightDerivatives.lean/14-rightDeriv.md#frag-ea69a1bf), [`rightDeriv_comp_clm`](../RightDerivatives.lean/19-rightDeriv_comp_clm.md#frag-05868a9b), [`GlModule`](../../Rigidity/RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`adTwist`](../../Rigidity/RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-a1d734fb), [`casimirValue_eq_casimirKValue_paramAddRho`](33-casimirValue_eq_casimirKValue_paramAddRho.md#frag-61678608), [`casimirK_one_adTwist`](../../Rigidity/RepresentationsAndCasimirs.lean/13-casimirK_one_adTwist.md#frag-62490db0), [`GlModule.casimir`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-5cb3b0f0)</sub>
+<sub>`frag:ecc024dc` · L822–848 · uses [`SmoothU`](../RightDerivatives.lean/04-smoothMatrixFunctions.restrictU-and-1-more.md#frag-5fc32f49), [`rightDeriv`](../RightDerivatives.lean/14-rightDeriv.md#frag-ea69a1bf), [`rightDeriv_comp_clm`](../RightDerivatives.lean/19-rightDeriv_comp_clm.md#frag-05868a9b), [`GlModule`](../../Rigidity/RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`adTwist`](../../Rigidity/RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-a1d734fb), [`casimirValue_eq_casimirKValue_paramAddRho`](33-casimirValue_eq_casimirKValue_paramAddRho.md#frag-61678608), [`HCParam.IsKHighest.casimirK_eq_smul`](../../Rigidity/RepresentationsAndCasimirs.lean/21-HCParam.IsKHighest.casimirK_eq_smul.md#frag-eec20a53), [`casimirK_one_adTwist`](../../Rigidity/RepresentationsAndCasimirs.lean/13-casimirK_one_adTwist.md#frag-62490db0) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

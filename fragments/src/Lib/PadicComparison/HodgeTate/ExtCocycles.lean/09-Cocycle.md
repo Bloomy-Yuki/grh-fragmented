@@ -42,7 +42,11 @@ content_hash: 4d4be9dd8a1a
 - [`pull_mk₀_comp_contractionPow_one_eq_pull_extClass_oneSubMu`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/06-pull_mk0_comp_contractionPow_one_eq_pull_extClass_oneSubMu.md#frag-a5e7d597) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`cocycle`](../../../Cohomology/ProjectiveLine/ChernClass.lean/36-cocycle.md#frag-3f90edcb) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`extension`](10-extension.md#frag-233ae1f8)
+- [`shortExact_extension`](11-shortExact_extension.md#frag-19acfe12)
+- [`cohomClass`](12-cohomClass.md#frag-0b3a12a8)
+- [`cohomClass_comp_eq_extClass`](13-cohomClass_comp_eq_extClass.md#frag-66da64d0)
 - [`cohomClass_naturality`](14-cohomClass_naturality.md#frag-7ebb5941)
+- [`map_cohomClass_restrict`](15-map_cohomClass_restrict.md#frag-af5306b2)
 - [`contractionCocycle`](../Map.lean/10-contractionCocycle.md#frag-fb36739c) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`HodgeTatePair.tensorContractionCocycle`](../Map.lean/23-HodgeTatePair.tensorContractionCocycle.md#frag-89fdd9f5) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->

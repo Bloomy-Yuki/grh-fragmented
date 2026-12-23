@@ -135,7 +135,7 @@ TODO(agent): one line saying what this block is.
 
 end VDescent
 ```
-<sub>`frag:bc97297b` · L840–877 · uses [`isCover_reprMap_of_forall_subsingleton`](26-isCover_reprMap_of_forall_subsingleton.md#frag-3e23e50a), [`perfectAlgAlong`](24-perfectAlgAlong.md#frag-77b665fe), [`structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-f9a36040), [`exists_tensorPush_ne_zero_and_dvd_total`](25-exists_tensorPush_ne_zero_and_dvd_total.md#frag-2d844634), [`exists_perfect_valuationRing_factor`](21-exists_perfect_valuationRing_factor.md#frag-3ae5e011), [`tensorPush`](10-tensorPush.md#frag-848bdd72), [`tensorPush_comp`](13-tensorCoeffMap_comp-and-3-more.md#frag-6661c428), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) +4 more</sub>
+<sub>`frag:bc97297b` · L840–877 · uses [`isCover_reprMap_of_forall_subsingleton`](26-isCover_reprMap_of_forall_subsingleton.md#frag-3e23e50a), [`perfectAlgAlong`](24-perfectAlgAlong.md#frag-77b665fe), [`structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-f9a36040), [`exists_tensorPush_ne_zero_and_dvd_total`](25-exists_tensorPush_ne_zero_and_dvd_total.md#frag-2d844634), [`exists_perfect_valuationRing_factor`](21-exists_perfect_valuationRing_factor.md#frag-3ae5e011), [`tensorPush`](10-tensorPush.md#frag-848bdd72), [`tensorPush_comp`](13-tensorCoeffMap_comp-and-3-more.md#frag-6661c428), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

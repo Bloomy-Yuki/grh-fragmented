@@ -42,7 +42,10 @@ content_hash: 1d9c8f9e51ce
 - [`localGroupAlgebra`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-b1a07e28) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`endPreserving`](../Main/AllRanks.lean/15-endPreserving.md#frag-fdfd424d) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`Space.forms`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`ellIntegralForms`](05-ellIntegralForms.md#frag-4b4166f3)
+- [`Gf.atPlace`](../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`mem_star_place`](../../Adelic/Adeles/Basic.lean/31-mem_star_place.md#frag-726c9f20) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf.mem_supportedOn`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-945044fc) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`integralAbove`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
@@ -68,7 +71,7 @@ lemma localGroupAlgebra_le_endPreserving [ThePrime ℓ] [PadicIso ℓ] {w : FinP
     (hw : ↑ℓ ∉ w.asIdeal) :
     localGroupAlgebra w ≤ endPreserving (W := V.forms κ) ellIntegralForms := by
 ```
-<sub>`frag:2694e2d0` · L148–152 · uses [`ThePrime`](../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`PadicIso`](../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localGroupAlgebra`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-b1a07e28), [`endPreserving`](../Main/AllRanks.lean/15-endPreserving.md#frag-fdfd424d), [`Space.forms`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`ellIntegralForms`](05-ellIntegralForms.md#frag-4b4166f3)</sub>
+<sub>`frag:2694e2d0` · L148–152 · uses [`ThePrime`](../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`PadicIso`](../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localGroupAlgebra`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-b1a07e28), [`endPreserving`](../Main/AllRanks.lean/15-endPreserving.md#frag-fdfd424d), [`Space.forms`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +105,7 @@ TODO(agent): one line saying what this block is.
     exact mem_localLevel.mp hg v hv
   exact hf (g * a) h_mul i
 ```
-<sub>`frag:3448ae35` · L154–167 · uses [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`mem_star_place`](../../Adelic/Adeles/Basic.lean/31-mem_star_place.md#frag-726c9f20), [`Gf.mem_supportedOn`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-945044fc), [`integralAbove`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60), [`mem_localLevel`](../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-da456619)</sub>
+<sub>`frag:3448ae35` · L154–167 · uses [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.atPlace`](../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`mem_star_place`](../../Adelic/Adeles/Basic.lean/31-mem_star_place.md#frag-726c9f20), [`Gf.mem_supportedOn`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-945044fc), [`integralAbove`](../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60), [`mem_localLevel`](../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-da456619)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

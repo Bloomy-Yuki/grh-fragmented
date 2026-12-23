@@ -38,7 +38,12 @@ content_hash: 0bf1971c9dc0
 
 **Depends on:**
 - [`Ambient`, `stdOrders`, `Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`JumpLattice.constantsModE`](02-JumpLattice.shiftedStdOrders-and-1-more.md#frag-1b31f388)
+- [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`withOrders`](../ExponentLattices.lean/13-withOrders.md#frag-d076e758) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 - [`JumpLattice.frobEUnit_zero_smul`](05-JumpLattice.Hom.wittMap_mem_constantsModE-and-1-more.md#frag-0f436e97)
 - [`frobEUnit`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-c6fd02d0) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
@@ -71,7 +76,7 @@ lemma JumpLattice.mem_withOrders_of_add_E_smul_mem (hl : 0 < l) {ξ y : L.Ambien
     (h_exp : ξ + k.E • y ∈ L.withOrders i (shiftedStdOrders l o)) :
     ξ ∈ L.withOrders i (shiftedStdOrders l fun u : ℤ ↦ if o u ≤ 0 then 0 else A) := by
 ```
-<sub>`frag:1ba26dbe` · L129–137 · uses [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice.constantsModE`](02-JumpLattice.shiftedStdOrders-and-1-more.md#frag-1b31f388), [`withOrders`](../ExponentLattices.lean/13-withOrders.md#frag-d076e758), [`stdOrders`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-4e016f40)</sub>
+<sub>`frag:1ba26dbe` · L129–137 · uses [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`JumpLattice.constantsModE`](02-JumpLattice.shiftedStdOrders-and-1-more.md#frag-1b31f388), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`withOrders`](../ExponentLattices.lean/13-withOrders.md#frag-d076e758) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +110,7 @@ TODO(agent): one line saying what this block is.
           (shiftedStdOrders l fun _ : ℤ ↦ A) a u := by grind
   exact mem_withOrders_of_le (mem_withOrders_improvedOrders h_min hξ_inv) h_improved
 ```
-<sub>`frag:857a90a5` · L139–152 · uses [`withOrders`](../ExponentLattices.lean/13-withOrders.md#frag-d076e758), [`JumpLattice.frobEUnit_zero_smul`](05-JumpLattice.Hom.wittMap_mem_constantsModE-and-1-more.md#frag-0f436e97), [`frobEUnit`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-c6fd02d0), [`frobEUnit_zpow_smul_mem_withOrders`](../ExponentLattices.lean/29-frobEUnit_zpow_smul_mem_withOrders.md#frag-29de14d2), [`JumpLattice.mem_withOrders_shiftedStdOrders_of_le`](03-JumpLattice.mem_withOrders_shiftedStdOrders_of_le-and-2-more.md#frag-8cb9956b), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705), [`improvedOrders`](../ExponentLattices.lean/54-improvedOrders.md#frag-b63afd70), [`mem_withOrders_of_le`](../ExponentLattices.lean/24-mem_withOrders_of_le.md#frag-e556f23c) +1 more</sub>
+<sub>`frag:857a90a5` · L139–152 · uses [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`withOrders`](../ExponentLattices.lean/13-withOrders.md#frag-d076e758), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`JumpLattice.frobEUnit_zero_smul`](05-JumpLattice.Hom.wittMap_mem_constantsModE-and-1-more.md#frag-0f436e97), [`frobEUnit`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-c6fd02d0) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

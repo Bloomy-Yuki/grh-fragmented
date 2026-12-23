@@ -37,6 +37,8 @@ Upper bounds pass to smaller quantities: if $|F|\le e^{l}$ and $|G|\le F$, then 
 
 **Depends on:**
 - [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c)
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-2425df5c)
 
 **Used by:**
@@ -67,7 +69,7 @@ Domination in absolute value.
 lemma hasLogUpper_of_abs_le [D.HasLogUpper F l] (hGF : |G| ≤ F) : D.HasLogUpper G l :=
   D.hasLogUpper_iff.2 (hGF.trans ((le_abs_self F).trans (D.hasLogUpper_iff.1 inferInstance)))
 ```
-<sub>`frag:0214d6a4` · L387–389 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-2425df5c)</sub>
+<sub>`frag:0214d6a4` · L387–389 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`hasLogUpper_iff`](08-hasLogUpper_iff-and-2-more.md#frag-2425df5c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +91,7 @@ lemma hasLogUpper_of_le_of_nonneg [D.HasLogUpper F l] (hGF : G ≤ F) (hG : 0 �
     D.HasLogUpper G l :=
   hasLogUpper_of_abs_le ((abs_of_nonneg hG).trans_le hGF)
 ```
-<sub>`frag:ed6169bd` · L392–396 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`hasLogUpper_of_abs_le`](#frag-0214d6a4)</sub>
+<sub>`frag:ed6169bd` · L392–396 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`hasLogUpper_of_abs_le`](#frag-0214d6a4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

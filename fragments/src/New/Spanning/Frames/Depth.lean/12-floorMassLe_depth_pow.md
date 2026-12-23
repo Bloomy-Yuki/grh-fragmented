@@ -36,9 +36,11 @@ content_hash: 6930d3555992
 **Source:** [`src/New/Spanning/Frames/Depth.lean` L291–321](../../../../../../src/New/Spanning/Frames/Depth.lean#L291-L321) · **File overview:** [Depth.lean](README.md)
 
 **Depends on:**
-- [`FloorMassLe`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-a0d142b8) · `src/New/Spanning/Frames/Correlations.lean`
-- [`Shape.n`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.n`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`FloorMassLe`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-a0d142b8) · `src/New/Spanning/Frames/Correlations.lean`
 - [`depth`, `volumeExponent`, `commonVectors`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206) · `src/New/Spanning/Frames/Levels.lean`
 - [`floorMassLe_of_chart`](../QuadricPlancherel.lean/02-floorMassLe_of_chart.md#frag-75dbe7d7) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 - [`depth_mul_left`](07-depth_ne_zero-and-5-more.md#frag-d99dcf9b)
@@ -46,6 +48,7 @@ content_hash: 6930d3555992
 - [`IsCommonBound`](../Levels.lean/06-IsCommonBound.md#frag-04394471) · `src/New/Spanning/Frames/Levels.lean`
 - [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`orbitPoint`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
+- [`IsCommonBound.depth_le`](08-IsCommonBound.depth_le.md#frag-c0087830)
 - [`isOrthogonalBelow_orthonormalPart_mulVec`](11-measurable_depthWeight-and-2-more.md#frag-f0c2f060)
 - [`_root_.New.mem_partialUnitriangularGroup_of_mem_floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/20-partialUnitriangularGroup_inf_floorGroup_last-and-1-more.md#frag-0e36f5a0) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`setLIntegral_orthonormalPart_le`](../QuadricVolumes.lean/07-setLIntegral_orthonormalPart_le.md#frag-098c089a) · `src/New/Spanning/Frames/QuadricVolumes.lean`
@@ -71,7 +74,7 @@ constant of the gauge and n = `𝔰.n`. -/
 lemma floorMassLe_depth_pow (hx : x ∈ F.positions) :
     F.FloorMassLe a (Γ.loss ^ (10 ^ 4 * 𝔰.n)) fun g : T.G ↦ F.depth a g x ^ F.volumeExponent := by
 ```
-<sub>`frag:d052c670` · L291–296 · uses [`FloorMassLe`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-a0d142b8), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`volumeExponent`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b78ea115)</sub>
+<sub>`frag:d052c670` · L291–296 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`FloorMassLe`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-a0d142b8), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`volumeExponent`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b78ea115)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +118,7 @@ TODO(agent): one line saying what this block is.
       _ ≤ Γ.loss ^ (10 ^ 4 * 𝔰.n) := pow_le_pow_right₀ Γ.one_le_loss (by lia)
   exact ⟨Ψ, h_quadric, by fun_prop, fun σ hσ ↦ pow_le_pow_left' (h_depth σ hσ) _⟩
 ```
-<sub>`frag:d7f171e1` · L298–321 · uses [`floorMassLe_of_chart`](../QuadricPlancherel.lean/02-floorMassLe_of_chart.md#frag-75dbe7d7), [`depth_mul_left`](07-depth_ne_zero-and-5-more.md#frag-d99dcf9b), [`FreeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c), [`IsCommonBound`](../Levels.lean/06-IsCommonBound.md#frag-04394471), [`commonVectors`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-57cc415b), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) +8 more</sub>
+<sub>`frag:d7f171e1` · L298–321 · uses [`floorMassLe_of_chart`](../QuadricPlancherel.lean/02-floorMassLe_of_chart.md#frag-75dbe7d7), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`depth_mul_left`](07-depth_ne_zero-and-5-more.md#frag-d99dcf9b), [`FreeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`IsCommonBound`](../Levels.lean/06-IsCommonBound.md#frag-04394471), [`commonVectors`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-57cc415b) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

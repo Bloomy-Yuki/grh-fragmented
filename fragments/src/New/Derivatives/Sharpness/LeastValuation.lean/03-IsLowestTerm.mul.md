@@ -38,7 +38,8 @@ content_hash: 2495eade3095
 **Depends on:**
 - [`IsLowestTerm`](02-IsLowestTerm.md#frag-b87b296a)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsCouplingFamily.norm_coeff_powerDegree`](../Couplings.lean/14-IsCouplingFamily.norm_coeff_powerDegree.md#frag-c2a30f41) · `src/New/Derivatives/Sharpness/Couplings.lean`
 <!-- /frag:links -->
 
 <a id="frag-c4938d46"></a>

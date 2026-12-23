@@ -38,6 +38,8 @@ content_hash: f86752aadda1
 
 **Depends on:**
 - [`ϱ`, `Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af) · `src/New/UpperBound/Objects/Rows.lean`
@@ -82,7 +84,7 @@ lemma isAdmissibleCombination_cutSumAt {k : ℕ} (hk : k ≤ 2 * D.ϱ + 1)
       Set.univ ϑ.normQ 1 (ϑ.Q = ∅) D.residueMatrixCount
       (cutSumAt ϑ k hk S fun i : ℕ ↦ ⟦(y i).val⟧) := by
 ```
-<sub>`frag:b92e09e6` · L341–356 · uses [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af), [`localLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`New.Seesaw.IsAdmissibleCombination`](../AdmissibleCombinations.lean/23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f) +1 more</sub>
+<sub>`frag:b92e09e6` · L341–356 · uses [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af), [`localLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +123,7 @@ TODO(agent): one line saying what this block is.
   congr! with i
   obtain rfl | hi := eq_or_ne i k <;> simp [*, QuotientGroup.mk]
 ```
-<sub>`frag:7c60b01b` · L358–376 · uses [`cutPoints`](06-cutPoints.md#frag-8b21d353), [`integralAway`](../AdmissibleCombinations.lean/04-integralAway.md#frag-8afa2ddf), [`exists_cutMultiplicity_dvd`](09-mk_mem_cutPoints_zero-and-3-more.md#frag-e0dec062), [`Seesaw.div_mem_integralAway`](../AdmissibleCombinations.lean/19-Seesaw.div_mem_integralAway.md#frag-9bacb1fb), [`residueMatrixCount`](../EdgePairEvaluation.lean/57-residueMatrixCount-and-1-more.md#frag-2f04f3c4), [`card_le_residueMatrixCount`](12-card_le_residueMatrixCount.md#frag-60ae54b1), [`lt_m_of_le`](02-lt_m_of_le.md#frag-7cd3c510), [`mem_localLevel_of_mem_cutPoints`](09-mk_mem_cutPoints_zero-and-3-more.md#frag-25ec12f5)</sub>
+<sub>`frag:7c60b01b` · L358–376 · uses [`cutPoints`](06-cutPoints.md#frag-8b21d353), [`integralAway`](../AdmissibleCombinations.lean/04-integralAway.md#frag-8afa2ddf), [`exists_cutMultiplicity_dvd`](09-mk_mem_cutPoints_zero-and-3-more.md#frag-e0dec062), [`Seesaw.div_mem_integralAway`](../AdmissibleCombinations.lean/19-Seesaw.div_mem_integralAway.md#frag-9bacb1fb), [`residueMatrixCount`](../EdgePairEvaluation.lean/57-residueMatrixCount-and-1-more.md#frag-2f04f3c4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`card_le_residueMatrixCount`](12-card_le_residueMatrixCount.md#frag-60ae54b1) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

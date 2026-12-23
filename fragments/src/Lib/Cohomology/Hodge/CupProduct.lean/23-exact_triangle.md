@@ -106,7 +106,7 @@ TODO(agent): one line saying what this block is.
       exact .inl ((injective_iff_map_eq_zero (L.f 0)).1 L.injective_f y (hy 0 rfl))
     · exact .inr ⟨n, add_comm 1 n, (L.exact_delta_f n y).1 (hy (n + 1) (zero_add (n + 1)))⟩
 ```
-<sub>`frag:ca3540ad` · L426–439 · uses [`contravariant`](../../../General/Algebra/LongExactSequences.lean/11-contravariant.md#frag-751c2904), [`exact_precomp`](22-exact_precomp.md#frag-c8cda853)</sub>
+<sub>`frag:ca3540ad` · L426–439 · uses [`contravariant`](../../../General/Algebra/LongExactSequences.lean/11-contravariant.md#frag-751c2904), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`exact_precomp`](22-exact_precomp.md#frag-c8cda853)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

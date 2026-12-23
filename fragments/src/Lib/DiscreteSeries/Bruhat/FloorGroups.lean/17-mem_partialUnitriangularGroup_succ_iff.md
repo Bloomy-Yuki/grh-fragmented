@@ -37,9 +37,11 @@ content_hash: a16ae1ba8e8e
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean` L306–329](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean#L306-L329) · **File overview:** [FloorGroups.lean](README.md)
 
 **Depends on:**
+- [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.n`, `Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`orbitPoint`](03-orbitPoint.md#frag-fcd4bf3c)
 - [`Shape.besselFrame`, `BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`orbitPoint_eq_iff`, `eq_besselFrame_of_floorOf_eq`](16-orbitPoint_eq_iff-and-1-more.md#frag-a86eef13)
 - [`mem_partialUnitriangularGroup`, `floorOf_besselFrame`](15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-60ef0879)
 - [`level_besselFrame`](../../../Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-b6d1e13e) · `src/Lib/Adelic/Witt/WittTheorem.lean`
@@ -69,7 +71,7 @@ exactly when it fixes the frame vector `f_b = 𝔰.besselFrame b`, that is, when
 lemma mem_partialUnitriangularGroup_succ_iff (hs : s ∈ floorGroup b) :
     s ∈ partialUnitriangularGroup (b + 1) ↔ orbitPoint b s = Pi.single (𝔰.besselFrame b) 1 := by
 ```
-<sub>`frag:faab3b29` · L306–310 · uses [`orbitPoint`](03-orbitPoint.md#frag-fcd4bf3c), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b)</sub>
+<sub>`frag:faab3b29` · L306–310 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`orbitPoint`](03-orbitPoint.md#frag-fcd4bf3c), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +109,7 @@ TODO(agent): one line saying what this block is.
       rw [eq_besselFrame_of_floorOf_eq h_floor_eq h_level]
       exact h_frame i
 ```
-<sub>`frag:47745304` · L312–329 · uses [`orbitPoint`](03-orbitPoint.md#frag-fcd4bf3c), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`orbitPoint_eq_iff`](16-orbitPoint_eq_iff-and-1-more.md#frag-a86eef13), [`mem_partialUnitriangularGroup`](15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-60ef0879), [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`floorOf_besselFrame`](15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-857f6589), [`level_besselFrame`](../../../Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-b6d1e13e) +4 more</sub>
+<sub>`frag:47745304` · L312–329 · uses [`orbitPoint`](03-orbitPoint.md#frag-fcd4bf3c), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`orbitPoint_eq_iff`](16-orbitPoint_eq_iff-and-1-more.md#frag-a86eef13) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

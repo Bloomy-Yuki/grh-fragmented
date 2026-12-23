@@ -37,7 +37,10 @@ content_hash: 49029c5eeb3a
 
 **Depends on:**
 - [`pullSections`](07-pullSections.md#frag-adb85bcd)
+- [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`coordSection`](03-IsSectionLift-and-2-more.md#frag-c866a1c5)
+- [`IsLinearSystem`](../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`IsLinearSystem.pull`](../../General/Geometry/ProjectiveSpace.lean/16-IsLinearSystem.pull.md#frag-a38d80e7) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 
 **Used by:**
@@ -61,7 +64,7 @@ lemma pullSections_coordSection (i : ι) :
     pullSections φ hf e (coordSection h i) = coordSection (e ▸ h.pull f) i := by
   aesop
 ```
-<sub>`frag:78b65753` · L252–258 · uses [`pullSections`](07-pullSections.md#frag-adb85bcd), [`coordSection`](03-IsSectionLift-and-2-more.md#frag-c866a1c5), [`IsLinearSystem.pull`](../../General/Geometry/ProjectiveSpace.lean/16-IsLinearSystem.pull.md#frag-a38d80e7)</sub>
+<sub>`frag:78b65753` · L252–258 · uses [`pullSections`](07-pullSections.md#frag-adb85bcd), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`coordSection`](03-IsSectionLift-and-2-more.md#frag-c866a1c5), [`IsLinearSystem`](../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af), [`IsLinearSystem.pull`](../../General/Geometry/ProjectiveSpace.lean/16-IsLinearSystem.pull.md#frag-a38d80e7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

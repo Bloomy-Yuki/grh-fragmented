@@ -108,7 +108,7 @@ abbrev kummerSeq : ShortComplex (AbFunctor C) :=
         ofHom (AddMonoidHom.compHom ((ringOf g ⋙ Gm).map f).hom))
     (G := ringOf g ⋙ Gm) {app _ := ofHom (AddMonoidHom.eval 1)}
 ```
-<sub>`frag:e5164ebb` · L76–86 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`kerComplex`](../../../General/Algebra/LongExactSequences.lean/27-kerComplex.md#frag-c4b48cbe), [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`Gm`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/07-Gm.md#frag-62dcfe94), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba)</sub>
+<sub>`frag:e5164ebb` · L76–86 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`kerComplex`](../../../General/Algebra/LongExactSequences.lean/27-kerComplex.md#frag-c4b48cbe), [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`Gm`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/07-Gm.md#frag-62dcfe94), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

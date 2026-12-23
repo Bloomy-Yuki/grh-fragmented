@@ -49,7 +49,8 @@ content_hash: 2f96bcbcb057
 - [`G.adeleMatrix`](../../../../Lib/Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.adeleMatrix_sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/26-G.adeleMatrix_sum.md#frag-e7af81d1) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.Exchange.norm_poincare_period_sub_le`](25-New.Exchange.norm_poincare_period_sub_le.md#frag-f9f5fe4c)
 <!-- /frag:links -->
 
 <a id="frag-5344098f"></a>

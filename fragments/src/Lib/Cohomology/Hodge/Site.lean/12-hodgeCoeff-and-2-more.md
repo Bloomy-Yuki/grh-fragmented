@@ -61,6 +61,7 @@ content_hash: fcc28dd02e0e
 - [`instance : Module c.baseAlg (hodgeCoeff.obj c)`](../GrothendieckSymbol.lean/08-instance-Module-c.baseAlg-hodgeCoeff.obj-c.md#frag-dad35fb4) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`detCochain`](../GrothendieckSymbol.lean/09-detCochain.md#frag-72e5ac9a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`detCocycle`](../GrothendieckSymbol.lean/11-detCocycle.md#frag-c8a37e1a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`pi_comp_detCocycle`](../GrothendieckSymbol.lean/12-pi_comp_detCocycle.md#frag-32bb4b8e) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`volumeForm`](../GrothendieckSymbol.lean/13-volumeForm-and-3-more.md#frag-8724c02a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`grothendieckSymbol`](../GrothendieckSymbol.lean/15-grothendieckSymbol.md#frag-e5444f64) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`formOfExteriorPower`, `fractionClass`](../GrothendieckSymbol.lean/17-formOfExteriorPower-and-1-more.md#frag-e45803ae) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
@@ -90,6 +91,12 @@ content_hash: fcc28dd02e0e
 - [`hodgeTateMap`](../../../PadicComparison/HodgeTate/Map.lean/16-hodgeTateMap.md#frag-6a86489d) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`hodgeTateMap_map`](../../../PadicComparison/HodgeTate/Map.lean/20-hodgeTateMap_map.md#frag-c7b36a58) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`hodgeTateMap_cup`](../../../PadicComparison/HodgeTate/Map.lean/28-hodgeTateMap_cup.md#frag-b79007e3) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`New.Variety.IsPointSum.cup_pointClass`](../FixedPointFormula.lean/26-New.Variety.IsPointSum.cup_pointClass.md#frag-842d6ffb) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`eq_zero_of_cup_eq_zero_of_isTodaCancellation`](../../PointClass/ProjectiveNonvanishing.lean/22-eq_zero_of_cup_eq_zero_of_isTodaCancellation.md#frag-288c8bd1) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`projSpace.exists_hodgeTateMap_pointClass_line`](../../PointClass/ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-6815950f) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup`](../../PointClass/ProjectiveNonvanishing.lean/26-New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup.md#frag-b815be7a) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../../PointClass/ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`HodgeTatePair.cross`](../../../PadicComparison/HodgeTate/Map.lean/22-HodgeTatePair.cross.md#frag-586db465) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`exteriorMap_formBasis`](13-exteriorMap_formBasis.md#frag-0173eb5c)
 - [`HodgeTest.repr_withIndex_map`](15-HodgeTest.repr_withIndex_map.md#frag-573a46b6)
 <!-- /frag:links -->

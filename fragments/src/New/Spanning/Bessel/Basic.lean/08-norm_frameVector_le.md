@@ -37,6 +37,8 @@ content_hash: 4386a66390ff
 
 **Depends on:**
 - [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`U.norm_inv`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/19-U.norm_inv.md#frag-325a1472) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
@@ -59,7 +61,7 @@ TODO(agent): one line saying what this block is.
 z), is not longer than the operator norm of `y`. -/
 lemma norm_frameVector_le : ‖frameVector y a‖ ≤ ‖y.val.val‖ := by
 ```
-<sub>`frag:45ca2447` · L109–111 · uses [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d)</sub>
+<sub>`frag:45ca2447` · L109–111 · uses [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +89,7 @@ TODO(agent): one line saying what this block is.
   rw [← U.norm_inv, h_col]
   exact (l2_opNorm_mulVec _ _).trans (by simp)
 ```
-<sub>`frag:1076cb89` · L113–120 · uses [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`U.norm_inv`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/19-U.norm_inv.md#frag-325a1472)</sub>
+<sub>`frag:1076cb89` · L113–120 · uses [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`U.norm_inv`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/19-U.norm_inv.md#frag-325a1472)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -58,6 +58,7 @@ content_hash: b34e6fa7e1fd
 - [`almostCoeff`](../../Descent/AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-6ce15659) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`primitivePeriodMap_app_tmul`](10-primitivePeriodMap_app_tmul.md#frag-28aec163)
 - [`primitivePeriodMap_isBijective`](13-primitivePeriodMap_isBijective.md#frag-d0be4651)
+- [`Comparison.IsBijective`](../../../Cohomology/Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 
 **Used by:**
 - [`exists_period_map`](../../HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
@@ -96,7 +97,7 @@ lemma exists_primitive_period_comparison {p : ℕ} [ThePrime p] {S : Type} [Comm
 
 end New.Variety
 ```
-<sub>`frag:22f839d7` · L319–341 · uses [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`asModules`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da), [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f), [`periodAlg`](../../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-92b22a1b), [`tensorWith`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`IsPeriodRingPair`](../PeriodCoefficients.lean/04-IsPeriodRingPair.md#frag-1c875f4d) +17 more</sub>
+<sub>`frag:22f839d7` · L319–341 · uses [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`asModules`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da), [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f), [`periodAlg`](../../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-92b22a1b), [`tensorWith`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`IsPeriodRingPair`](../PeriodCoefficients.lean/04-IsPeriodRingPair.md#frag-1c875f4d) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

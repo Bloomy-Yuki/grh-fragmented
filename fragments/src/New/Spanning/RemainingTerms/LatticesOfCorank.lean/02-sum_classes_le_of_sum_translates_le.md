@@ -38,7 +38,9 @@ content_hash: 5d7c4fe83666
 
 **Depends on:**
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`rightStabilizer`](../../../../Lib/Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`smoothInvariants`](../../../../Lib/Adelic/Hecke/ClassSums.lean/07-smoothInvariants.md#frag-3840e413) · `src/Lib/Adelic/Hecke/ClassSums.lean`
@@ -70,7 +72,7 @@ lemma sum_classes_le_of_sum_translates_le {A : Type} [Fintype A] [Nonempty A] (a
     (h_translates : ∀ u : Gf E 𝔰.κ, ∑ φ : A, f ⟦u * a φ⟧ ≤ .ofReal (card A * b)) :
     ∑ c : S.Classes, f c ≤ .ofReal (card S.Classes * b) := by
 ```
-<sub>`frag:67041428` · L38–46 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102)</sub>
+<sub>`frag:67041428` · L38–46 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -130,7 +132,7 @@ TODO(agent): one line saying what this block is.
   rw [← ofNNReal_finsetSum]
   exact (le_ofReal_iff_toReal_le coe_ne_top (by positivity)).mpr h_real
 ```
-<sub>`frag:1972720b` · L48–87 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`rightStabilizer`](../../../../Lib/Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51), [`smoothInvariants`](../../../../Lib/Adelic/Hecke/ClassSums.lean/07-smoothInvariants.md#frag-3840e413), [`classIntegral`](../../../../Lib/Adelic/Hecke/ClassSums.lean/04-classIntegral.md#frag-5ea8fbba), [`classIntegral_sum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/22-classIntegral_sum.md#frag-168773f2), [`classIntegral_eq_classSum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/11-classIntegral_eq_classSum.md#frag-ef2eef42) +1 more</sub>
+<sub>`frag:1972720b` · L48–87 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`rightStabilizer`](../../../../Lib/Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51), [`smoothInvariants`](../../../../Lib/Adelic/Hecke/ClassSums.lean/07-smoothInvariants.md#frag-3840e413), [`classIntegral`](../../../../Lib/Adelic/Hecke/ClassSums.lean/04-classIntegral.md#frag-5ea8fbba) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

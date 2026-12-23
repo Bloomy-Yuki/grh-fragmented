@@ -37,6 +37,8 @@ content_hash: 3e83f58bb8c5
 
 **Depends on:**
 - [`Classes`, `ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`secondMoment`](02-secondMoment.md#frag-7ee428ce)
 - [`unipotentCovolume`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`unipotentCovolume_pos`](../../Unfolding/Setup.lean/32-unipotentCovolume_pos.md#frag-14ad27aa) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -61,7 +63,7 @@ lemma sqrt_secondMoment_add_le {A B : S.Classes → S.ResidueGL → S.Classes �
     {Ω : Set S.ResidueGL} :
     √(secondMoment (A + B) Ω) ≤ √(secondMoment A Ω) + √(secondMoment B Ω) := by
 ```
-<sub>`frag:0e129ceb` · L108–113 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`secondMoment`](02-secondMoment.md#frag-7ee428ce)</sub>
+<sub>`frag:0e129ceb` · L108–113 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`secondMoment`](02-secondMoment.md#frag-7ee428ce)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ TODO(agent): one line saying what this block is.
   simp only [h_norm, ← add_div]
   exact div_le_div_of_nonneg_right (norm_add_le (vec A) (vec B)) S.unipotentCovolume_pos.le
 ```
-<sub>`frag:78298b35` · L115–127 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`secondMoment`](02-secondMoment.md#frag-7ee428ce), [`unipotentCovolume`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91), [`unipotentCovolume_pos`](../../Unfolding/Setup.lean/32-unipotentCovolume_pos.md#frag-14ad27aa)</sub>
+<sub>`frag:78298b35` · L115–127 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`secondMoment`](02-secondMoment.md#frag-7ee428ce), [`unipotentCovolume`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91), [`unipotentCovolume_pos`](../../Unfolding/Setup.lean/32-unipotentCovolume_pos.md#frag-14ad27aa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

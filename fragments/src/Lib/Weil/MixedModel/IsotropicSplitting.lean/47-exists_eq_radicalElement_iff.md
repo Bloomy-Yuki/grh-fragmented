@@ -38,7 +38,10 @@ content_hash: 82f4ac549c55
 
 **Depends on:**
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`radicalElement`](37-radicalElement.md#frag-06870528)
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ActsOnFrame`](30-ActsOnFrame.md#frag-59ad676f)
 - [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2)
 - [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -71,7 +74,7 @@ lemma exists_eq_radicalElement_iff :
     (∃ (c : Matrix n₀ p (𝔸 E)) (b : Matrix p p (𝔸 E)), g = D.radicalElement c b) ↔
       D.ActsOnFrame g 1 ∧ D.iCoord * (g.adeleMatrix * D.iAdelic) = 1 := by
 ```
-<sub>`frag:3fab5761` · L915–920 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`radicalElement`](37-radicalElement.md#frag-06870528), [`ActsOnFrame`](30-ActsOnFrame.md#frag-59ad676f), [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed)</sub>
+<sub>`frag:3fab5761` · L915–920 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`radicalElement`](37-radicalElement.md#frag-06870528), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ActsOnFrame`](30-ActsOnFrame.md#frag-59ad676f), [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +104,7 @@ TODO(agent): one line saying what this block is.
     obtain rfl : g₀ = 1 := ext_adeleMatrix (by rw [hg₀, hi, G.adeleMatrix_one])
     exact ⟨c, b, by rw [hg, Prod.mk_one_one, map_one, mul_one]⟩
 ```
-<sub>`frag:f1cef514` · L922–931 · uses [`actsOnFrame_radicalElement`](39-actsOnFrame_radicalElement-and-1-more.md#frag-e433c192), [`radicalElement_mul_iAdelic`](39-actsOnFrame_radicalElement-and-1-more.md#frag-82b5fb8d), [`exists_eq_radicalElement_mul_levi`](46-exists_eq_radicalElement_mul_levi.md#frag-e67201ac), [`G.ext_adeleMatrix`](../../../Adelic/Unitary/WeakApproximation.lean/03-G.ext_adeleMatrix-and-1-more.md#frag-70066ef5), [`G.adeleMatrix_one`](../../../Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-c32ba79f)</sub>
+<sub>`frag:f1cef514` · L922–931 · uses [`actsOnFrame_radicalElement`](39-actsOnFrame_radicalElement-and-1-more.md#frag-e433c192), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`radicalElement_mul_iAdelic`](39-actsOnFrame_radicalElement-and-1-more.md#frag-82b5fb8d), [`exists_eq_radicalElement_mul_levi`](46-exists_eq_radicalElement_mul_levi.md#frag-e67201ac), [`G.ext_adeleMatrix`](../../../Adelic/Unitary/WeakApproximation.lean/03-G.ext_adeleMatrix-and-1-more.md#frag-70066ef5), [`G.adeleMatrix_one`](../../../Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-c32ba79f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

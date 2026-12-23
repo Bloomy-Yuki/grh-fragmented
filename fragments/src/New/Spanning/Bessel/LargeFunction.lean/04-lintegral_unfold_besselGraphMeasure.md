@@ -47,6 +47,7 @@ content_hash: 14420643b70d
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`lintegral_orbitMeasure_lintegral`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/14-lintegral_orbitMeasure_lintegral.md#frag-90e570f6) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
+- [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`exists_isDecayMajorant_besselAverage`](../CutTailBound.lean/16-exists_isDecayMajorant_besselAverage.md#frag-ab53a581) · `src/New/Spanning/Bessel/CutTailBound.lean`
@@ -118,7 +119,7 @@ TODO(agent): one line saying what this block is.
   rw [h_orbit, lintegral_lintegral_swap (by fun_prop)]
   simp [← mul_assoc, lintegral_mul_left_eq_self]
 ```
-<sub>`frag:c41d627a` · L117–128 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`_root_.New.Shape.besselHaar`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768), [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005), [`lintegral_orbitMeasure_lintegral`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/14-lintegral_orbitMeasure_lintegral.md#frag-90e570f6), [`Shape.besselGraphMeasure`](../Average.lean/07-Shape.besselGraphMeasure-and-2-more.md#frag-dd773935) +1 more</sub>
+<sub>`frag:c41d627a` · L117–128 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`_root_.New.Shape.besselHaar`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768), [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005), [`lintegral_orbitMeasure_lintegral`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/14-lintegral_orbitMeasure_lintegral.md#frag-90e570f6) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

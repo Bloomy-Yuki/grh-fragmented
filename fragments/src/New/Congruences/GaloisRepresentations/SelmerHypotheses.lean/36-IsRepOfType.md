@@ -37,11 +37,16 @@ content_hash: 24bbb8caeddb
 
 **Depends on:**
 - [`IsConjSelfDualOfLevel`](25-IsConjSelfDualOfLevel.md#frag-905cdd3d)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`_root_.New.GalRep`, `PolyKillsAt`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsLabelledAt`](../../../../Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean/04-IsLabelledAt.md#frag-6040c6c4) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 - [`faithfulChar`](../../../../Lib/LocalGL/Green/TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-25054dd5) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`PolyKillsAt`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 
 **Used by:**
 - [`exists_isCommonRibetElement_ellVal_le`](../../FirstOrder/DenominatorBound.lean/16-exists_isCommonRibetElement_ellVal_le.md#frag-d464fe9a) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
@@ -87,7 +92,7 @@ structure IsRepOfType extends IsConjSelfDualOfLevel (n := m) D k J S R where
 
 end AptTupleDefs
 ```
-<sub>`frag:5ba53108` · L683–693 · uses [`IsConjSelfDualOfLevel`](25-IsConjSelfDualOfLevel.md#frag-905cdd3d), [`ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsLabelledAt`](../../../../Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean/04-IsLabelledAt.md#frag-6040c6c4), [`faithfulChar`](../../../../Lib/LocalGL/Green/TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-25054dd5), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`PolyKillsAt`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4)</sub>
+<sub>`frag:5ba53108` · L683–693 · uses [`IsConjSelfDualOfLevel`](25-IsConjSelfDualOfLevel.md#frag-905cdd3d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

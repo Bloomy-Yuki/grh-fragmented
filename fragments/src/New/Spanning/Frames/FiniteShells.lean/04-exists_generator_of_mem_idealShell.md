@@ -37,7 +37,12 @@ content_hash: b4d2435026b0
 **Source:** [`src/New/Spanning/Frames/FiniteShells.lean` L115–131](../../../../../../src/New/Spanning/Frames/FiniteShells.lean#L115-L131) · **File overview:** [FiniteShells.lean](README.md)
 
 **Depends on:**
+- [`IntegralPlace.IsLargeLatticeData`](../StandardLevel.lean/08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`_root_.New.Floors.PlaceData.idealShell`](02-_root_.New.Floors.PlaceData.idealShell.md#frag-e0bfd8f0)
 - [`exists_denominator_ideal`](03-exists_denominator_ideal.md#frag-65f28df9)
@@ -66,7 +71,7 @@ theorem exists_generator_of_mem_idealShell {J : Ideal P.integers} {x : T.G}
       J.cardQuot = (P.modulus c)⁻¹ ∧
       integers.subtype '' J = {ε : A | c⁻¹.val * ε ∈ integers} := by
 ```
-<sub>`frag:b321b5d1` · L115–123 · uses [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`_root_.New.Floors.PlaceData.idealShell`](02-_root_.New.Floors.PlaceData.idealShell.md#frag-e0bfd8f0)</sub>
+<sub>`frag:b321b5d1` · L115–123 · uses [`IntegralPlace.IsLargeLatticeData`](../StandardLevel.lean/08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`_root_.New.Floors.PlaceData.idealShell`](02-_root_.New.Floors.PlaceData.idealShell.md#frag-e0bfd8f0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +98,7 @@ TODO(agent): one line saying what this block is.
     SetLike.coe_injective (integers.subtype_injective.image_injective h_image)
   exact ⟨c, hc, h_card, hJ'⟩
 ```
-<sub>`frag:858a1c10` · L125–131 · uses [`exists_denominator_ideal`](03-exists_denominator_ideal.md#frag-65f28df9), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c)</sub>
+<sub>`frag:858a1c10` · L125–131 · uses [`exists_denominator_ideal`](03-exists_denominator_ideal.md#frag-65f28df9), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

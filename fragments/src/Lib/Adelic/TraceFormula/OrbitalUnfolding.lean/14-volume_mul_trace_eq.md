@@ -39,14 +39,15 @@ content_hash: b38c408c030d
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`GInf`, `G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`formRep`](../../AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Form`](../../AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`geometricSide`](../ReduciblePolynomials.lean/06-geometricSide.md#frag-145e3151) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
 - [`convIndicator`](../TestFunction.lean/06-TestFunction.indicator-and-1-more.md#frag-400fd2fc) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`IsLevel.isCompact`](../../Unitary/Defs.lean/28-IsLevel.isCompact.md#frag-ccb40c00) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finite_levelSpace`](../../AutomorphicForms/Cuspidality.lean/35-finite_levelSpace.md#frag-aeadde18) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
-- [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`polyTerm`, `kernelTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-8be26b9c) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
 - [`partialKernel_convIndicator_eq_sum`](13-partialKernel_convIndicator_eq_sum.md#frag-23af06e6)
@@ -80,7 +81,7 @@ theorem volume_mul_trace_eq {K : Subgroup (Gf E n)} [hK : IsLevel K] [Nonempty n
     volume.real (K : Set (Gf E n)) * LinearMap.trace ℂ (levelSpace (V.formRep e) K) T =
       V.geometricSide hB he .univ (convIndicator hK.isOpen hK.isCompact a) := by
 ```
-<sub>`frag:f6e70eef` · L360–369 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`formRep`](../../AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b), [`Form`](../../AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`geometricSide`](../ReduciblePolynomials.lean/06-geometricSide.md#frag-145e3151), [`convIndicator`](../TestFunction.lean/06-TestFunction.indicator-and-1-more.md#frag-400fd2fc) +1 more</sub>
+<sub>`frag:f6e70eef` · L360–369 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsLevel`](../../Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`formRep`](../../AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Form`](../../AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +115,7 @@ TODO(agent): one line saying what this block is.
     LinearMap.trace_eq_sum_inner T b]
   simp only [Submodule.coe_inner, inner_eq_petersson, petersson, mul_comm]
 ```
-<sub>`frag:d22fbce9` · L371–384 · uses [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`formRep`](../../AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b), [`finite_levelSpace`](../../AutomorphicForms/Cuspidality.lean/35-finite_levelSpace.md#frag-aeadde18), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`polyTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-8be26b9c), [`convIndicator`](../TestFunction.lean/06-TestFunction.indicator-and-1-more.md#frag-400fd2fc), [`IsLevel.isCompact`](../../Unitary/Defs.lean/28-IsLevel.isCompact.md#frag-ccb40c00) +8 more</sub>
+<sub>`frag:d22fbce9` · L371–384 · uses [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`formRep`](../../AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`finite_levelSpace`](../../AutomorphicForms/Cuspidality.lean/35-finite_levelSpace.md#frag-aeadde18), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`polyTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-8be26b9c) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

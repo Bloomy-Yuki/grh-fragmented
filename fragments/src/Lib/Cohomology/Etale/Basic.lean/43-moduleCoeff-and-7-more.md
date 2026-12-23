@@ -85,10 +85,12 @@ content_hash: ee43bb02784f
 - [commands](../../../PadicComparison/Descent/AlmostDescent.lean/06-commands.md#frag-73203913) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`tensorPush`](../../../PadicComparison/Descent/AlmostDescent.lean/10-tensorPush.md#frag-848bdd72) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`coeffMap_id`](../../../PadicComparison/Descent/AlmostDescent.lean/11-coeffMap_comp-and-1-more.md#frag-8b660c37) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`tensorPush_apply`](../../../PadicComparison/Descent/AlmostDescent.lean/13-tensorCoeffMap_comp-and-3-more.md#frag-154a4995) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`tensorPush_apply`, `tensorPush_comp`](../../../PadicComparison/Descent/AlmostDescent.lean/13-tensorCoeffMap_comp-and-3-more.md#frag-154a4995) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`eq_of_tensorPush_eq`](../../../PadicComparison/Descent/AlmostDescent.lean/14-eq_of_tensorPush_eq.md#frag-b0e8daee) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`one_tmul_eq_zero_of_tensorPush`](../../../PadicComparison/Descent/AlmostDescent.lean/17-one_tmul_eq_zero_of_tensorPush.md#frag-c96534dc) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`exists_tensorPush_ne_zero_of_isChain`](../../../PadicComparison/Descent/AlmostDescent.lean/19-exists_tensorPush_ne_zero_of_isChain.md#frag-b9816f77) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`exists_maximal_tensorPush_ne_zero`](../../../PadicComparison/Descent/AlmostDescent.lean/20-exists_maximal_tensorPush_ne_zero.md#frag-f3d59549) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`tensorPush_quotient_ne_zero`](../../../PadicComparison/Descent/AlmostDescent.lean/22-tensorPush_quotient_ne_zero.md#frag-92ead70e) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`faithfullyFlat_descent`](../../../PadicComparison/Descent/AlmostDescent.lean/23-faithfullyFlat_descent.md#frag-565cf2a5) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`exists_tensorPush_ne_zero_and_dvd_total`](../../../PadicComparison/Descent/AlmostDescent.lean/25-exists_tensorPush_ne_zero_and_dvd_total.md#frag-2d844634) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`isCover_reprMap_of_forall_subsingleton`](../../../PadicComparison/Descent/AlmostDescent.lean/26-isCover_reprMap_of_forall_subsingleton.md#frag-3e23e50a) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
@@ -121,20 +123,24 @@ content_hash: ee43bb02784f
 - [`flatAlgebras`](../../Hodge/DepthVanishing.lean/05-flatAlgebras-and-3-more.md#frag-35544d5e) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
 - [`hasZariskiDescent_hodgeCoeff`](../../Hodge/DepthVanishing.lean/13-hasZariskiDescent_hodgeCoeff.md#frag-da760c48) · `src/Lib/Cohomology/Hodge/DepthVanishing.lean`
 - [commands](../../Hodge/DiagonalClass.lean/01-imports.md#frag-e33b5de3) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
+- [`EtaleChart.isCohomEquiv_relFreeAb_map_pointMap`](../../Hodge/DiagonalClass.lean/02-EtaleChart.isCohomEquiv_relFreeAb_map_pointMap.md#frag-a64af1bd) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
 - [`EtaleChart.subsingleton_hodgeH_offDiagonal`](../../Hodge/DiagonalClass.lean/03-EtaleChart.subsingleton_hodgeH_offDiagonal.md#frag-db793e71) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
 - [`IsDiagonalSymbolOn`](../../Hodge/DiagonalClass.lean/04-IsDiagonalSymbolOn.md#frag-76ed3d5f) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
 - [`EtaleChart.exists_chart_near_diagonal`](../../Hodge/DiagonalClass.lean/05-EtaleChart.exists_chart_near_diagonal.md#frag-5a1a2cb8) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
 - [`exists_isLocalSymbol_of_charts_near_diagonal`](../../Hodge/DiagonalClass.lean/06-exists_isLocalSymbol_of_charts_near_diagonal.md#frag-5cb24637) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
 - [`exists_diagonal_class`](../../Hodge/DiagonalClass.lean/07-exists_diagonal_class.md#frag-b7bd1a5f) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
 - [commands](../../Hodge/FixedPointFormula.lean/01-imports.md#frag-7937a8f8) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`IsCoincidenceSet`](../../Hodge/FixedPointFormula.lean/02-ConstIfCoincident-and-1-more.md#frag-5b3313ac) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`ConstIfCoincident`, `IsCoincidenceSet`](../../Hodge/FixedPointFormula.lean/02-ConstIfCoincident-and-1-more.md#frag-f4930b38) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`exists_isCoincidenceSet`](../../Hodge/FixedPointFormula.lean/03-exists_isCoincidenceSet.md#frag-2b06fc85) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`HasJacobianRatio`](../../Hodge/FixedPointFormula.lean/04-HasJacobianRatio.md#frag-1d2b5ae2) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`jetTangent`](../../Hodge/FixedPointFormula.lean/05-jetTangent.md#frag-1d98db34) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`EtaleChart.tangent_mem_range_of_jet`](../../Hodge/FixedPointFormula.lean/06-EtaleChart.tangent_mem_range_of_jet.md#frag-bca4ecd2) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`EtaleChart.mem_range_jetTangent_of_injective`](../../Hodge/FixedPointFormula.lean/07-EtaleChart.mem_range_jetTangent_of_injective.md#frag-3f2aed91) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`EtaleChart.exists_linearEquiv_coordinate_jetTangent`](../../Hodge/FixedPointFormula.lean/08-EtaleChart.exists_linearEquiv_coordinate_jetTangent.md#frag-79b1656c) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`IsTangentPoly.hasJacobianRatio_eval_div`](../../Hodge/FixedPointFormula.lean/09-IsTangentPoly.hasJacobianRatio_eval_div.md#frag-d2e44dac) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`scaledGraph`](../../Hodge/FixedPointFormula.lean/11-scaledGraph-and-1-more.md#frag-8a31c0cb) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`IsTangentPoly.constIfCoincident`](../../Hodge/FixedPointFormula.lean/10-IsTangentPoly.constIfCoincident.md#frag-1cfdb955) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`scaledGraph`, `constMap`](../../Hodge/FixedPointFormula.lean/11-scaledGraph-and-1-more.md#frag-8a31c0cb) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`preimage_lift_le_preimage_scaledGraph`](../../Hodge/FixedPointFormula.lean/13-preimage_lift_le_preimage_scaledGraph.md#frag-c0cb85ce) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`ker_le_of_cuts_out_coincidences`](../../Hodge/FixedPointFormula.lean/14-ker_le_of_cuts_out_coincidences.md#frag-f5ab1c63) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`map_comp_map_point_eq_app_map_of_map_point_eq`](../../Hodge/FixedPointFormula.lean/15-map_comp_map_point_eq_app_map_of_map_point_eq.md#frag-4fa3b448) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`offPoints_whisker_le_preimage_scaledGraph`](../../Hodge/FixedPointFormula.lean/16-offPoints_whisker_le_preimage_scaledGraph.md#frag-4091f7ca) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
@@ -143,27 +149,46 @@ content_hash: ee43bb02784f
 - [`exists_diagonal_local_terms`](../../Hodge/FixedPointFormula.lean/19-exists_diagonal_local_terms.md#frag-f625b94b) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`exists_diagonal_map_scaledGraph_eq_sum_pointClass`](../../Hodge/FixedPointFormula.lean/20-exists_diagonal_map_scaledGraph_eq_sum_pointClass.md#frag-d7e46406) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`exists_diagonal_pointClass`](../../Hodge/FixedPointFormula.lean/21-exists_diagonal_pointClass.md#frag-30562c84) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`map_pointClass_eq_sum_of_isCoincidenceSet`](../../Hodge/FixedPointFormula.lean/22-exists_isPointSum_singleton-and-2-more.md#frag-451c8502) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`exists_isPointSum_singleton`, `exists_map_lift_constMap_eq_pointClass`, `map_pointClass_eq_sum_of_isCoincidenceSet`](../../Hodge/FixedPointFormula.lean/22-exists_isPointSum_singleton-and-2-more.md#frag-972cb888) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`map_constMap_eq_of_forall_affine_eq`](../../Hodge/FixedPointFormula.lean/23-map_constMap_eq_of_forall_affine_eq.md#frag-ce3f2744) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`pointClass_eq_of_functions_eq`](../../Hodge/FixedPointFormula.lean/24-pointClass_eq_of_functions_eq.md#frag-ebe260ae) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`New.Variety.pull_cup_along_pair`](../../Hodge/FixedPointFormula.lean/25-New.Variety.pull_cup_along_pair.md#frag-c535fe39) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`New.Variety.IsPointSum.cup_pointClass`](../../Hodge/FixedPointFormula.lean/26-New.Variety.IsPointSum.cup_pointClass.md#frag-842d6ffb) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [commands](../../Hodge/GrothendieckSymbol.lean/01-imports.md#frag-067ceb31) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`eq_comp_structureMap_of_ker_le`](../../Hodge/GrothendieckSymbol.lean/02-eq_comp_structureMap_of_ker_le.md#frag-4688c093) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`CutsOutLocus`](../../Hodge/GrothendieckSymbol.lean/03-CutsOutLocus.md#frag-9e1c4c89) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`mem_offPoints_iff`](../../Hodge/GrothendieckSymbol.lean/04-mem_offPoints_iff.md#frag-0b53539d) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`CutsOutLocus.preimage_fieldLocus_not`](../../Hodge/GrothendieckSymbol.lean/05-CutsOutLocus.preimage_fieldLocus_not.md#frag-1c5cbb34) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`snocRel`](../../Hodge/GrothendieckSymbol.lean/26-snocRel.md#frag-b923355a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [commands](../../Hodge/GrothendieckSymbol.lean/37-EtaleChart.exists_section_isCohomEquiv.md#frag-a88738eb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [commands, `EtaleChart.exists_section_isCohomEquiv`](../../Hodge/GrothendieckSymbol.lean/37-EtaleChart.exists_section_isCohomEquiv.md#frag-a88738eb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`EtaleChart.symbolClass_eq_of_cutsOutLocus`](../../Hodge/GrothendieckSymbol.lean/38-EtaleChart.symbolClass_eq_of_cutsOutLocus.md#frag-7cf60f5f) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`hodge_excision`](../../Hodge/GrothendieckSymbol.lean/39-hodge_excision.md#frag-310e1356) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`HodgeH.map_comp`, `HodgeH.map_zero`](../../Hodge/GrothendieckSymbol.lean/40-HodgeH.map_comp-and-1-more.md#frag-3983a937) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`IsLocalSymbol`](../../Hodge/GrothendieckSymbol.lean/41-IsLocalSymbol.md#frag-69558345) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`IsLocalSymbol.map`](../../Hodge/GrothendieckSymbol.lean/42-IsLocalSymbol.map.md#frag-842140e5) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`IsPointSum`, `pointClass`](../../Hodge/GrothendieckSymbol.lean/43-IsPointSum-and-1-more.md#frag-433e076d) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`exists_isOpenSubfunctor_le_offPoints`](../../Hodge/GrothendieckSymbol.lean/44-exists_isOpenSubfunctor_le_offPoints.md#frag-374c20a8) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`EtaleChart.exists_isLocalSymbol`](../../Hodge/GrothendieckSymbol.lean/45-EtaleChart.exists_isLocalSymbol.md#frag-85a97e4a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`IsPointSum.map_eq_smul_pointClass`](../../Hodge/GrothendieckSymbol.lean/46-IsPointSum.map_eq_smul_pointClass.md#frag-b5069bb5) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`IsPointSum.map_eq_pointClass`](../../Hodge/GrothendieckSymbol.lean/47-IsPointSum.map_eq_pointClass.md#frag-649b1203) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`IsPointSum.map_eq_sum_pointClass`](../../Hodge/GrothendieckSymbol.lean/48-IsPointSum.map_eq_sum_pointClass.md#frag-2954ed13) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`kunneth`](../../Hodge/Kunneth.lean/07-kunneth.md#frag-d65806ed) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
 - [`HodgeTest.withIndex`, `semilinearOfBasis`](../../Hodge/Site.lean/08-HodgeTest.withIndex-and-1-more.md#frag-567858d1) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`HodgeTest.sqZeroExt`](../../Hodge/Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f) · `src/Lib/Cohomology/Hodge/Site.lean`
-- [`HodgeH`](../../Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-666c807b) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`exteriorAlg`](../../Hodge/Site.lean/11-exteriorAlg.md#frag-65548870) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`HodgeTest.withIndex_map_snd_single`](../../Hodge/Site.lean/14-HodgeTest.withIndex_map_snd_single.md#frag-5c86ee1a) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`HodgeTest.repr_withIndex_map`](../../Hodge/Site.lean/15-HodgeTest.repr_withIndex_map.md#frag-573a46b6) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`HodgeH`, `HodgeH.map`](../../Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-666c807b) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`HodgeTest.scaleModule`](../../Hodge/Site.lean/20-HodgeTest.scaleModule.md#frag-9f3f719e) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`HodgeH.scale`](../../Hodge/Site.lean/21-HodgeH.scale.md#frag-196d5ade) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`HodgeTest.existsUnique_lift_away`](../../Hodge/Site.lean/22-HodgeTest.existsUnique_lift_away.md#frag-c509cd3b) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`HodgeTest.baseComparison`, `HodgeH.baseChange`](../../Hodge/Site.lean/23-HodgeTest.baseComparison-and-1-more.md#frag-117285cc) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`HodgeH.baseChange_map`](../../Hodge/Site.lean/24-HodgeH.baseChange_map.md#frag-82ae20dd) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`EtaleChart.existsUnique_univPoint`](../../Hodge/Site.lean/25-EtaleChart.existsUnique_univPoint.md#frag-ba3263da) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`EtaleChart.univPoint`](../../Hodge/Site.lean/26-EtaleChart.univPoint.md#frag-1072e21e) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`EtaleChart.univPoint_comp_baseProj`, `EtaleChart.univPoint_coordinate`, `EtaleChart.leftInverse_fst_univPoint`](../../Hodge/Site.lean/27-EtaleChart.univPoint_comp_baseProj-and-2-more.md#frag-ec115afb) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`EtaleChart.bijective_pointMap_univPoint`](../../Hodge/Site.lean/28-EtaleChart.bijective_pointMap_univPoint.md#frag-003ea3ae) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`EtaleChart.exists_univPoint`](../../Hodge/Site.lean/29-EtaleChart.exists_univPoint.md#frag-cee4fc30) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`New.Variety.exists_fibre_mem_of_isOpenSubfunctor`](../../PointClass/LinearIndependence.lean/05-New.Variety.exists_fibre_mem_of_isOpenSubfunctor.md#frag-5ea6503f) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`New.Variety.IsEtaleProjection`](../../PointClass/LinearIndependence.lean/07-New.Variety.IsEtaleProjection.md#frag-c40ca822) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`New.Variety.pointClass_eq_of_isHomogeneousSolution`](../../PointClass/LinearIndependence.lean/09-New.Variety.pointClass_eq_of_isHomogeneousSolution.md#frag-893c1fe1) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
@@ -178,8 +203,13 @@ content_hash: ee43bb02784f
 - [`New.Variety.isSeparatedFunctor_of_injective`](../../PointClass/LinearIndependence.lean/18-New.Variety.isSeparatedFunctor_of_injective.md#frag-8e28b79b) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`New.Variety.exists_map_separating_class`](../../PointClass/LinearIndependence.lean/19-New.Variety.exists_map_separating_class.md#frag-f81e65ec) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`IsCoordsWithUnit`](../../PointClass/NoetherNormalization.lean/22-IsCoordsWithUnit.md#frag-3d3c7db6) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
-- [`IsCoordsWithUnit.exists_chart_coords`](../../PointClass/NoetherNormalization.lean/23-IsCoordsWithUnit.exists_chart_coords.md#frag-5a2f17be) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
-- [`IsCoordsWithUnit.exists_universal_chart`](../../PointClass/NoetherNormalization.lean/29-IsCoordsWithUnit.exists_universal_chart.md#frag-f2ab8aec) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
+- [`IsCoordsWithUnit.exists_chart_coords`](../../PointClass/NoetherNormalization.lean/23-IsCoordsWithUnit.exists_chart_coords.md#frag-051ad335) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
+- [`IsCoordsWithUnit.exists_unit_smul_eq`](../../PointClass/NoetherNormalization.lean/24-IsCoordsWithUnit.exists_unit_smul_eq.md#frag-5fb2ed51) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
+- [`IsCoordsWithUnit.map_unit_smul`](../../PointClass/NoetherNormalization.lean/25-IsCoordsWithUnit.map_unit_smul.md#frag-c4705ee7) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
+- [`IsCoordsWithUnit.comp`](../../PointClass/NoetherNormalization.lean/26-IsCoordsWithUnit.comp.md#frag-03fd0ea5) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
+- [`IsCoordsWithUnit.ext`](../../PointClass/NoetherNormalization.lean/27-IsCoordsWithUnit.ext.md#frag-3910690c) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
+- [`IsCoordsWithUnit.exists_descend_of_injective`](../../PointClass/NoetherNormalization.lean/28-IsCoordsWithUnit.exists_descend_of_injective.md#frag-755aac36) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
+- [`IsCoordsWithUnit.exists_universal_chart`](../../PointClass/NoetherNormalization.lean/29-IsCoordsWithUnit.exists_universal_chart.md#frag-6b0849c2) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
 - [`IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSolution`](../../PointClass/NoetherNormalization.lean/30-IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSo.md#frag-c412ffe7) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
 - [`IsCoordsWithUnit.exists_mem_open_of_isUnit`](../../PointClass/NoetherNormalization.lean/31-IsCoordsWithUnit.exists_mem_open_of_isUnit.md#frag-a8018db3) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
 - [`isUnit_of_unimodular_one`](../../PointClass/ProjectiveNonvanishing.lean/02-isUnit_of_unimodular_one.md#frag-ebc744cc) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
@@ -196,7 +226,20 @@ content_hash: ee43bb02784f
 - [`New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup`](../../PointClass/ProjectiveNonvanishing.lean/26-New.Variety.projSpace.exists_map_pointClass_eq_nsmul_map_cup.md#frag-09ceecf2) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`New.Variety.projSpace`](../../PointClass/ProjectiveSpace.lean/02-New.Variety.projSpace.md#frag-c2b4a387) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
 - [`exists_isUnit_of_span_eq_top`](../../PointClass/ProjectiveSpace.lean/03-exists_isUnit_of_span_eq_top.md#frag-99d619cb) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
+- [`mk`](../../PointClass/ProjectiveSpace.lean/04-mk.md#frag-0f6f9461) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
+- [`mk_eq_mk_iff_exists_unit`](../../PointClass/ProjectiveSpace.lean/05-mk_eq_mk_iff_exists_unit.md#frag-f53fea60) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
+- [`mk_eq_mk_iff_cross_mul`](../../PointClass/ProjectiveSpace.lean/06-mk_eq_mk_iff_cross_mul.md#frag-edb6f3e2) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
+- [`affinePoint`](../../PointClass/ProjectiveSpace.lean/07-affinePoint.md#frag-692f8d9f) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
+- [`mk_mem_stdChart_iff`](../../PointClass/ProjectiveSpace.lean/08-mk_mem_stdChart_iff.md#frag-1720f354) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
 - [`map_mk`](../../PointClass/ProjectiveSpace.lean/09-map_mk.md#frag-b39e8bdf) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
+- [`exists_isUnit_coord_of_mul_eq_zero`](../../PointClass/ProjectiveSpace.lean/10-exists_isUnit_coord_of_mul_eq_zero.md#frag-08e6ebb5) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
+- [`isUnit_mul_sum_of_mul_eq_zero`](../../PointClass/ProjectiveSpace.lean/11-isUnit_mul_sum_of_mul_eq_zero.md#frag-062b1c2d) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
+- [`exists_eq_map_affinePoint_of_mul_eq_zero`](../../PointClass/ProjectiveSpace.lean/12-exists_eq_map_affinePoint_of_mul_eq_zero.md#frag-a6131f6d) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
+- [`isUnit_and_exists_eq_affinePoint_of_mul_eq_zero`](../../PointClass/ProjectiveSpace.lean/13-isUnit_and_exists_eq_affinePoint_of_mul_eq_zero.md#frag-d6d71999) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
+- [`stdChart`](../../PointClass/ProjectiveSpace.lean/14-stdChart.md#frag-1a9d5640) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
+- [`hasAtlas`](../../PointClass/ProjectiveSpace.lean/15-hasAtlas.md#frag-a3ed1368) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
+- [`span_range_cons_mul_eq_top`](../../PointClass/ProjectiveSpace.lean/16-span_range_cons_mul_eq_top.md#frag-b08146c4) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
+- [`lineProductMap`](../../PointClass/ProjectiveSpace.lean/17-lineProductMap.md#frag-c0e8e9fa) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
 - [`New.Variety.CutsOutLocus.exists_lift_near_prime`](../../PointClass/ProjectiveSpace.lean/19-New.Variety.CutsOutLocus.exists_lift_near_prime.md#frag-18b5c405) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
 - [`New.Variety.CutsOutLocus.exists_point_of_isUnit_coord`](../../PointClass/ProjectiveSpace.lean/20-New.Variety.CutsOutLocus.exists_point_of_isUnit_coord.md#frag-71c3b378) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
 - [`New.Variety.CutsOutLocus.galoisCover`](../../PointClass/ProjectiveSpace.lean/21-New.Variety.CutsOutLocus.galoisCover.md#frag-c8726d08) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
@@ -204,7 +247,12 @@ content_hash: ee43bb02784f
 - [`New.Variety.CutsOutLocus.exists_map_mul_eq_map_near_prime`](../../PointClass/ProjectiveSpace.lean/23-New.Variety.CutsOutLocus.exists_map_mul_eq_map_near_prime.md#frag-4412d587) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
 - [`New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_injective`](../../PointClass/ProjectiveSpace.lean/25-New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_inj.md#frag-40323a21) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
 - [`monoidAlg`, `pointOrTorus`](../../ProjectiveLine/PerfectLine.lean/03-monoidAlg-and-4-more.md#frag-e68784ea) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
-- [`origin`](../../ProjectiveLine/PerfectLine.lean/08-origin-and-2-more.md#frag-cc85013d) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
+- [`tiltPointsSum`, `twoDiscs`](../../ProjectiveLine/PerfectLine.lean/05-tiltPointsSum-and-1-more.md#frag-0263d9a5) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
+- [`gluing`](../../ProjectiveLine/PerfectLine.lean/06-gluing.md#frag-bb541792) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
+- [`evalZero_comp`](../../ProjectiveLine/PerfectLine.lean/07-evalZero_comp.md#frag-229f7f22) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
+- [`origin`, `projFirst`, `oneSub`](../../ProjectiveLine/PerfectLine.lean/08-origin-and-2-more.md#frag-cc85013d) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
+- [`charTwist_comp_evalZero`](../../ProjectiveLine/PerfectLine.lean/09-charTwist_comp_evalZero-and-1-more.md#frag-a1702ffc) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
+- [`discTwist_comp_evalZero`](../../ProjectiveLine/PerfectLine.lean/11-discTwist_comp_evalZero.md#frag-53a7e62a) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
 - [`perfectRing_tensorLeft_tilt`](../../ProjectiveLine/PerfectLine.lean/15-perfectRing_tensorLeft_tilt.md#frag-d07f11ab) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
 - [`glueLinear`](../../ProjectiveLine/PerfectLine.lean/19-glueLinear.md#frag-a55a7b23) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
 - [`subsingleton_H_cokernel_gluing`](../../ProjectiveLine/PerfectLine.lean/25-subsingleton_H_cokernel_gluing.md#frag-d4b52e46) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
@@ -222,32 +270,59 @@ content_hash: ee43bb02784f
 - [`PerfectAlg.isClosedUnderColimitsOfShape_widePushoutShape`](../../../General/Algebra/PerfectAlgebras.lean/09-PerfectAlg.isClosedUnderColimitsOfShape_widePushoutShape.md#frag-184883f1) · `src/Lib/General/Algebra/PerfectAlgebras.lean`
 - [`exists_etale_lift`](../../../General/Algebra/PerfectAlgebras.lean/23-exists_etale_lift.md#frag-6544f752) · `src/Lib/General/Algebra/PerfectAlgebras.lean`
 - [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
-- [`affineSpace`, `unimodular`, `fieldLocus`, `ComesFromPoints`, `IsOpenSubfunctor` …](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-123aff76) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`affineSpace`, `unimodular`, `structureMap`, `fieldLocus`, `ComesFromPoints` …](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-123aff76) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`offDiagonal`](../../../General/Geometry/EtaleCharts.lean/04-offDiagonal.md#frag-445835a1) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c) · `src/Lib/General/Geometry/EtaleCharts.lean`
-- [`IsSquareZero`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-77c70d27) · `src/Lib/General/Geometry/EtaleCharts.lean`
-- [`EtaleChart.mem_locus_iff`](../../../General/Geometry/EtaleCharts.lean/07-EtaleChart.mem_locus_iff-and-2-more.md#frag-4ce62c48) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`IsSquareZero`, `EtaleChart.locus`, `EtaleChart.mono_pointMap`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-77c70d27) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`EtaleChart.mem_locus_iff`, `EtaleChart.eq_comp_of_map_point_eq`, `projSpace.span_eq_top_of_isUnit`](../../../General/Geometry/EtaleCharts.lean/07-EtaleChart.mem_locus_iff-and-2-more.md#frag-4ce62c48) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`map_eq_top_iff_forall_isField`](../../../General/Geometry/EtaleCharts.lean/08-map_eq_top_iff_forall_isField.md#frag-937b4b1d) · `src/Lib/General/Geometry/EtaleCharts.lean`
-- [`IsOpenSubfunctor.fieldLocus_le`](../../../General/Geometry/EtaleCharts.lean/09-IsOpenSubfunctor.fieldLocus_le.md#frag-ddf614a1) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`IsOpenSubfunctor.fieldLocus_le`](../../../General/Geometry/EtaleCharts.lean/09-IsOpenSubfunctor.fieldLocus_le.md#frag-977150a4) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`IsOpenSubfunctor.exists_basicOpen`](../../../General/Geometry/EtaleCharts.lean/10-IsOpenSubfunctor.exists_basicOpen.md#frag-061accf4) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`isOpenSubfunctor_fieldLocus`](../../../General/Geometry/EtaleCharts.lean/11-isOpenSubfunctor_fieldLocus.md#frag-e3121c08) · `src/Lib/General/Geometry/EtaleCharts.lean`
-- [`IsOpenSubfunctor.mem_of_isSquareZero`](../../../General/Geometry/EtaleCharts.lean/12-IsOpenSubfunctor.mem_of_isSquareZero.md#frag-ea54093f) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`IsOpenSubfunctor.mem_of_isSquareZero`](../../../General/Geometry/EtaleCharts.lean/12-IsOpenSubfunctor.mem_of_isSquareZero.md#frag-119e8c0b) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`IsOpenSubfunctor.inf`](../../../General/Geometry/EtaleCharts.lean/13-IsOpenSubfunctor.inf.md#frag-219c3446) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`IsOpenSubfunctor.preimage`](../../../General/Geometry/EtaleCharts.lean/14-IsOpenSubfunctor.preimage.md#frag-9f0e2fba) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`IsOpenSubfunctor.whisker_restrictAlg`](../../../General/Geometry/EtaleCharts.lean/15-IsOpenSubfunctor.whisker_restrictAlg.md#frag-74b944aa) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`map_map_structureMap`](../../../General/Geometry/EtaleCharts.lean/16-map_map_structureMap.md#frag-f5aad43c) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`isOpenSubfunctor_offPoints`](../../../General/Geometry/EtaleCharts.lean/17-isOpenSubfunctor_offPoints.md#frag-d2b6b9c7) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`isOpenSubfunctor_offDiagonal`](../../../General/Geometry/EtaleCharts.lean/18-isOpenSubfunctor_offDiagonal.md#frag-88b6e9de) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`mem_offDiagonal_of_ne`](../../../General/Geometry/EtaleCharts.lean/19-mem_offDiagonal_of_ne.md#frag-72158cfe) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`isZariskiLocallyTop_of_open_cover`](../../../General/Geometry/EtaleCharts.lean/20-isZariskiLocallyTop_of_open_cover.md#frag-640e4ada) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`IsChartCovered`](../../../General/Geometry/EtaleCharts.lean/21-IsChartCovered.md#frag-2cd4a9e0) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`HasAtlas`](../../../General/Geometry/EtaleCharts.lean/22-HasAtlas.md#frag-4cd52700) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`instance [IsSeparatedFunctor X] [IsSeparatedFunctor Y] : Is…`](../../../General/Geometry/EtaleCharts.lean/23-instance-IsSeparatedFunctor-X-IsSeparatedFunctor-Y-Is.md#frag-5abd416a) · `src/Lib/General/Geometry/EtaleCharts.lean`
-- [`EtaleChart.isOpenSubfunctor_of_le_locus`](../../../General/Geometry/EtaleCharts.lean/27-EtaleChart.isOpenSubfunctor_of_le_locus.md#frag-36c223ef) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`CommAlg.toAway`](../../../General/Geometry/EtaleCharts.lean/24-CommAlg.toAway.md#frag-6f35e793) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`CommAlg.exists_toAway_comp_iff`](../../../General/Geometry/EtaleCharts.lean/25-CommAlg.exists_toAway_comp_iff.md#frag-0c11a2c0) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`EtaleChart.point_mem_locus`, `EtaleChart.fieldLocus_eq_of_le_locus`](../../../General/Geometry/EtaleCharts.lean/26-EtaleChart.point_mem_locus-and-1-more.md#frag-d3eecef1) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`EtaleChart.isOpenSubfunctor_of_le_locus`](../../../General/Geometry/EtaleCharts.lean/27-EtaleChart.isOpenSubfunctor_of_le_locus.md#frag-810eb8f1) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`polyEval`, `EtaleChart.polyAlgebra`](../../../General/Geometry/EtaleCharts.lean/28-polyEval-and-1-more.md#frag-9b5e37db) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`instance : Smooth k a.coordRing`](../../../General/Geometry/EtaleCharts.lean/29-instance-Smooth-k-a.coordRing.md#frag-e344350e) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`map_aeval_of_forall_eq`](../../../General/Geometry/EtaleCharts.lean/30-map_aeval_of_forall_eq.md#frag-a3eadd45) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`existsUnique_lift_of_etale_polyEval`](../../../General/Geometry/EtaleCharts.lean/31-existsUnique_lift_of_etale_polyEval.md#frag-2117b338) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`etale_polyEval_of_existsUnique_lift`](../../../General/Geometry/EtaleCharts.lean/32-etale_polyEval_of_existsUnique_lift.md#frag-67bc7a92) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`etale_polyEval_iff`](../../../General/Geometry/EtaleCharts.lean/33-etale_polyEval_iff.md#frag-3ac57bce) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`EtaleChart.lift_unique`](../../../General/Geometry/EtaleCharts.lean/34-EtaleChart.lift_unique.md#frag-a3351909) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`EtaleChart.restrict`](../../../General/Geometry/EtaleCharts.lean/35-EtaleChart.restrict.md#frag-4611ea3c) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`EtaleChart.away`](../../../General/Geometry/EtaleCharts.lean/36-EtaleChart.away.md#frag-a2ddeef5) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`EtaleChart.mem_locus_away`](../../../General/Geometry/EtaleCharts.lean/37-EtaleChart.mem_locus_away.md#frag-11558cd5) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`IsOpenSubfunctor.exists_mem_locus_and_point_mem`](../../../General/Geometry/EtaleCharts.lean/38-IsOpenSubfunctor.exists_mem_locus_and_point_mem.md#frag-0708660b) · `src/Lib/General/Geometry/EtaleCharts.lean`
-- [`EtaleChart.exists_locus_eq_inf`](../../../General/Geometry/EtaleCharts.lean/46-EtaleChart.exists_locus_eq_inf.md#frag-47ac7382) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`tensorInl`, `tensorInr`](../../../General/Geometry/EtaleCharts.lean/39-tensorInl-and-1-more.md#frag-272fb0c8) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`existsUnique_tensor_desc`](../../../General/Geometry/EtaleCharts.lean/40-existsUnique_tensor_desc.md#frag-46e92472) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`range_pointMap_prod`](../../../General/Geometry/EtaleCharts.lean/41-range_pointMap_prod.md#frag-2e0ac04b) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`EtaleChart.prod`](../../../General/Geometry/EtaleCharts.lean/42-EtaleChart.prod.md#frag-5cb13e21) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`EtaleChart.mem_locus_prod_iff`](../../../General/Geometry/EtaleCharts.lean/43-EtaleChart.mem_locus_prod_iff.md#frag-e3b9173d) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`HasAtlas.isChartCovered`](../../../General/Geometry/EtaleCharts.lean/44-HasAtlas.isChartCovered.md#frag-d93d9f57) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`IsChartCovered.prod`](../../../General/Geometry/EtaleCharts.lean/45-IsChartCovered.prod.md#frag-be95d6dd) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`EtaleChart.exists_locus_eq_inf`](../../../General/Geometry/EtaleCharts.lean/46-EtaleChart.exists_locus_eq_inf.md#frag-b036243a) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`EtaleChart.nonempty_basis_kaehler`](../../../General/Geometry/EtaleCharts.lean/47-EtaleChart.nonempty_basis_kaehler.md#frag-c68a471a) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`EtaleChart.exists_eq_iff_coordinate_eq`](../../../General/Geometry/EtaleCharts.lean/48-EtaleChart.exists_eq_iff_coordinate_eq.md#frag-fd1701f3) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`EtaleChart.range_pointMap_eq_preimage_locus`](../../../General/Geometry/EtaleCharts.lean/49-EtaleChart.range_pointMap_eq_preimage_locus.md#frag-70ec8248) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`EtaleChart.comap`](../../../General/Geometry/EtaleCharts.lean/50-EtaleChart.comap.md#frag-d0e215ed) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`IsChartCovered.comap`](../../../General/Geometry/EtaleCharts.lean/51-IsChartCovered.comap.md#frag-1ed4380e) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`IsCharting`](../../../General/Geometry/EtaleCharts.lean/52-IsCharting.md#frag-fff605ba) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`EtaleChart.etale_polyEval_coordinate_add_ite`](../../../General/Geometry/EtaleCharts.lean/53-EtaleChart.etale_polyEval_coordinate_add_ite.md#frag-d770639b) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`IsClosedClass.freeAb_iSup_locus`](../../../General/Geometry/EtaleCharts.lean/54-IsClosedClass.freeAb_iSup_locus.md#frag-c50a4fc7) · `src/Lib/General/Geometry/EtaleCharts.lean`
-- [`HasAtlas.exists_isCharting`](../../../General/Geometry/EtaleCharts.lean/55-HasAtlas.exists_isCharting.md#frag-ff4dceda) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`HasAtlas.exists_isCharting`](../../../General/Geometry/EtaleCharts.lean/55-HasAtlas.exists_isCharting.md#frag-924b9167) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`isOpenSubfunctor_of_landsIn`](../../../General/Geometry/PointsOfProperSchemes.lean/10-isOpenSubfunctor_of_landsIn.md#frag-78c0f869) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
 - [`left_comp_hom`, `PointsIn.eq_of_left_eq`, `PointsIn.map_left`, `exists_hom_specMap_eq`](../../../General/Geometry/PointsOfProperSchemes.lean/11-left_comp_hom-and-3-more.md#frag-7a8042ae) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
 - [`exists_etale_coordinates_of_smooth`](../../../General/Geometry/PointsOfProperSchemes.lean/13-exists_etale_coordinates_of_smooth.md#frag-322801aa) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
@@ -265,13 +340,15 @@ content_hash: ee43bb02784f
 - [`compatibleRootsAreLines_padicTest`](../../../PadicComparison/Crystalline/ComparisonMap.lean/24-compatibleRootsAreLines_padicTest.md#frag-0f4b2b77) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`hasCrysComparison_chart`](../../../PadicComparison/Crystalline/ComparisonMap.lean/25-hasCrysComparison_chart.md#frag-ced34bf8) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`HasFlatBaseChange.pdReduction_reprBy`](../../../PadicComparison/Crystalline/ComparisonMap.lean/26-HasFlatBaseChange.pdReduction_reprBy.md#frag-eb8cba08) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`hasFlatBaseChange_freeAb_pdReduction_of_isCharting`](../../../PadicComparison/Crystalline/ComparisonMap.lean/27-hasFlatBaseChange_freeAb_pdReduction_of_isCharting.md#frag-f4e7fada) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`counitCoeff`](../../../PadicComparison/Crystalline/ComparisonMap.lean/28-counitCoeff.md#frag-b657da2a) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`toCrysPoints`](../../../PadicComparison/Crystalline/ComparisonMap.lean/31-toCrysPoints.md#frag-033f9d65) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`toCrysBaseChange`](../../../PadicComparison/Crystalline/ComparisonMap.lean/32-crysBaseChange-and-1-more.md#frag-e78696c0) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`IsCompletionBijective.comp_bijective`](../../../PadicComparison/Crystalline/DividedPowerEnvelope.lean/07-IsCompletionBijective.comp_bijective.md#frag-8ec60d1d) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
 - [`exists_tensor_twist`](../../../PadicComparison/CrystallineFrobenius.lean/07-exists_tensor_twist.md#frag-45a9a4b6) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`exists_period_twist`](../../../PadicComparison/CrystallineFrobenius.lean/09-exists_period_twist.md#frag-dc17dd81) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`tensorCoeff`, `almostCoeff`](../../../PadicComparison/Descent/AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-69f64407) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`instance : Algebra Ainf b`](../../../PadicComparison/Descent/AlmostDescent.lean/04-instance-Algebra-Ainf-b-and-2-more.md#frag-28fe59bb) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`instance : Algebra Ainf b`, `instance : IsScalarTower Ainf OFlat b`, `wittConstCoeff`](../../../PadicComparison/Descent/AlmostDescent.lean/04-instance-Algebra-Ainf-b-and-2-more.md#frag-28fe59bb) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`isSMulRegular_tensor_witt`](../../../PadicComparison/Descent/AlmostDescent.lean/05-isSMulRegular_tensor_witt.md#frag-5e01d91f) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`exists_faithfullyFlat_padicTest`](../../../PadicComparison/Descent/AlmostDescent.lean/08-exists_faithfullyFlat_padicTest.md#frag-034106cf) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`exists_repr_cech`](../../../PadicComparison/Descent/AlmostDescent.lean/15-exists_repr_cech.md#frag-757b5d79) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
@@ -289,6 +366,8 @@ content_hash: ee43bb02784f
 - [`homTiltIso`](../../../PadicComparison/Descent/TestCovers.lean/14-homTiltIso.md#frag-9befbe34) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`HasFlatBaseChange.isClosedClass`, `isAffinelyCovered_reprBy`](../../../PadicComparison/Descent/TestCovers.lean/23-HasFlatBaseChange.isClosedClass-and-1-more.md#frag-43de4d24) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`isAffinelyCovered_cech`](../../../PadicComparison/Descent/TestCovers.lean/24-isAffinelyCovered_cech.md#frag-ffd8d305) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`IsAffinelyCovered.devissage_bijective`](../../../PadicComparison/Descent/TestCovers.lean/25-IsAffinelyCovered.devissage_bijective.md#frag-e327b5d8) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`IsAffinelyCovered.hasFlatBaseChange`](../../../PadicComparison/Descent/TestCovers.lean/26-IsAffinelyCovered.hasFlatBaseChange.md#frag-1b49dc2a) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`hasFlatBaseChange_of_iso_reprBy`](../../../PadicComparison/Descent/TestCovers.lean/27-hasFlatBaseChange_of_iso_reprBy.md#frag-b8154f99) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`testSpec`, `testSpec.asAlgHom`](../../../PadicComparison/Duality/GoodPairs.lean/04-testSpec-and-2-more.md#frag-3c911151) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`hodgeTateMap_galois_twist`](../../../PadicComparison/HodgeTate/GaloisWeight.lean/07-hodgeTateMap_galois_twist.md#frag-6b082012) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
@@ -300,7 +379,14 @@ content_hash: ee43bb02784f
 - [`GenericRing`](../../../PadicComparison/HodgeTate/Map.lean/02-HodgeTatePair-and-1-more.md#frag-7369c591) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`pairAlg`](../../../PadicComparison/HodgeTate/Map.lean/08-pairAlg.md#frag-a1174d6e) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`PairH`](../../../PadicComparison/HodgeTate/Map.lean/15-PairH.md#frag-da28c46b) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`hodgeTateMap`](../../../PadicComparison/HodgeTate/Map.lean/16-hodgeTateMap.md#frag-6a86489d) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`PairH.map`](../../../PadicComparison/HodgeTate/Map.lean/17-PairH.map.md#frag-4f4f19f5) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`restrictToPairs`](../../../PadicComparison/HodgeTate/Map.lean/18-restrictToPairs.md#frag-951ec312) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`restrictToPairs_map`](../../../PadicComparison/HodgeTate/Map.lean/19-restrictToPairs_map.md#frag-f5b7e197) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`hodgeTateMap_map`](../../../PadicComparison/HodgeTate/Map.lean/20-hodgeTateMap_map.md#frag-549c3870) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`hodgeTateMap_scale`](../../../PadicComparison/HodgeTate/Map.lean/21-hodgeTateMap_scale.md#frag-491ad733) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`HodgeTatePair.cross`](../../../PadicComparison/HodgeTate/Map.lean/22-HodgeTatePair.cross.md#frag-586db465) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
+- [`hodgeTateMap_cup`](../../../PadicComparison/HodgeTate/Map.lean/28-hodgeTateMap_cup.md#frag-bf67d518) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`PairRestrictBijective`](../../../PadicComparison/HodgeTate/Map.lean/29-PairRestrictBijective.md#frag-27288c78) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`PairRestrictBijective.injective_restrictToPairs`](../../../PadicComparison/HodgeTate/Map.lean/30-PairRestrictBijective.injective_restrictToPairs.md#frag-e3adb0e8) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`PairRestrictBijective.exists_hodgeTateMap_eq`](../../../PadicComparison/HodgeTate/Map.lean/32-PairRestrictBijective.exists_hodgeTateMap_eq.md#frag-76a44552) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
@@ -314,7 +400,7 @@ content_hash: ee43bb02784f
 - [`underlyingSet`](../../../PadicComparison/ToricTower.lean/13-epsPowNNRat-and-1-more.md#frag-79ff2185) · `src/Lib/PadicComparison/ToricTower.lean`
 - [`compatibleRoots`](../../../PadicComparison/ToricTower.lean/14-compatibleRoots.md#frag-f075e1cc) · `src/Lib/PadicComparison/ToricTower.lean`
 - [`compatibleRoots.atOne`](../../../PadicComparison/ToricTower.lean/15-compatibleRoots.atOne.md#frag-899531fc) · `src/Lib/PadicComparison/ToricTower.lean`
-- [`compatibleRootsAt`](../../../PadicComparison/ToricTower.lean/16-compatibleRootsAt-and-2-more.md#frag-7ae0e6f7) · `src/Lib/PadicComparison/ToricTower.lean`
+- [`compatibleRootsAt`, `CompatibleRootsAreLines`](../../../PadicComparison/ToricTower.lean/16-compatibleRootsAt-and-2-more.md#frag-7ae0e6f7) · `src/Lib/PadicComparison/ToricTower.lean`
 - [`TestOver.structurePt`, `TestOver.restrictScalars`](../../ProjectiveLine/ConstantLineFormula.lean/08-TestOver.restrictScalars-and-1-more.md#frag-04838300) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
 - [`hasUniversalPoints_structurePt`](../../ProjectiveLine/ConstantLineFormula.lean/09-hasUniversalPoints_structurePt.md#frag-fd05d393) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
 - [`residueTest`](../../ProperBaseChange/Theorem.lean/27-residueTest.md#frag-ad36d21c) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
@@ -324,11 +410,8 @@ content_hash: ee43bb02784f
 - [`frobPowHom`](../../../PadicComparison/CrystallineFrobenius.lean/13-frobPowHom.md#frag-0ff74cc5) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`proj`](../../../PadicComparison/HodgeTate/GenericFibre.lean/28-proj-and-1-more.md#frag-c87a9873) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`toGenericPoints`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/03-toGenericPoints.md#frag-a6f624b9) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
-- [`HodgeH.baseChange_map`](../../Hodge/Site.lean/24-HodgeH.baseChange_map.md#frag-82ae20dd) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`isTestCohomEquiv_baseChangeTransition`](../../SmoothBaseChange.lean/07-isTestCohomEquiv_baseChangeTransition.md#frag-c686dcaa) · `src/Lib/Cohomology/SmoothBaseChange.lean`
 - [`algBaseChangeAdj`](../../../General/Algebra/CohomologyBaseChange.lean/17-algBaseChangeAdj.md#frag-37d628f5) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
-- [`IsOpenSubfunctor.whisker_restrictAlg`](../../../General/Geometry/EtaleCharts.lean/15-IsOpenSubfunctor.whisker_restrictAlg.md#frag-74b944aa) · `src/Lib/General/Geometry/EtaleCharts.lean`
-- [`toCrysPoints`](../../../PadicComparison/Crystalline/ComparisonMap.lean/31-toCrysPoints.md#frag-033f9d65) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`New.Variety.exists_cancels_frobPow_locally`](../../../PadicComparison/CrystallineFrobenius.lean/06-New.Variety.exists_cancels_frobPow_locally.md#frag-9ee242ee) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`map_J_tensorAction_eq_pull`](../../../PadicComparison/CrystallineFrobenius.lean/16-map_J_tensorAction_eq_pull.md#frag-1557dd4b) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`sum_linearFrob_apply_eq_zero`](../../../PadicComparison/CrystallineFrobenius.lean/17-sum_linearFrob_apply_eq_zero.md#frag-cb2e49da) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
@@ -338,7 +421,6 @@ content_hash: ee43bb02784f
 - [`genericTestOver`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/17-genericTestOver-and-1-more.md#frag-825a29b7) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`locConstToTilt`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/18-locConstToTilt.md#frag-919855b2) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`wittIncludeRight`](../../../PadicComparison/Primitive/Periods.lean/05-wittIncludeRight.md#frag-ee6c135e) · `src/Lib/PadicComparison/Primitive/Periods.lean`
-- [`IsCoordsWithUnit.exists_descend_of_injective`](../../PointClass/NoetherNormalization.lean/28-IsCoordsWithUnit.exists_descend_of_injective.md#frag-0b7a2a28) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
 - [`IsNullFamily`](47-IsNullFamily.md#frag-f810b75b)
 - [`New.Variety.Model.isNullHecke_mul_of_kills_weight`](../../../Shimura/Eigenspace.lean/08-New.Variety.Model.isNullHecke_mul_of_kills_weight.md#frag-5769f996) · `src/Lib/Shimura/Eigenspace.lean`
 - [`New.Variety.Model`](../../../Shimura/HeckeTower/Model.lean/02-New.Variety.Model.md#frag-fbf5c99a) · `src/Lib/Shimura/HeckeTower/Model.lean`

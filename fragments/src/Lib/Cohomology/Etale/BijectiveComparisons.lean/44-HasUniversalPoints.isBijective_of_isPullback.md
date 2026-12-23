@@ -38,6 +38,8 @@ content_hash: 38c6bf03bbff
 
 **Depends on:**
 - [`HasUniversalPoints`](43-HasUniversalPoints.md#frag-3f5593a0)
+- [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048)
 - [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`isBijective_of_fibres`](41-isBijective_of_fibres.md#frag-02087eb1)
@@ -65,7 +67,7 @@ lemma HasUniversalPoints.isBijective_of_isPullback (h_points : c.HasUniversalPoi
     (p' : E' ⟶ Y') (t : E ⟶ Y) (h_pb : IsPullback v p' (c.functor.whiskerLeft t) u) :
     c.IsBijective (freeAbMap v) := by
 ```
-<sub>`frag:9fca59b6` · L924–930 · uses [`HasUniversalPoints`](43-HasUniversalPoints.md#frag-3f5593a0), [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048), [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b)</sub>
+<sub>`frag:9fca59b6` · L924–930 · uses [`HasUniversalPoints`](43-HasUniversalPoints.md#frag-3f5593a0), [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048), [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +103,7 @@ TODO(agent): one line saying what this block is.
     rintro ⟨h_map, h_comp⟩
     exact Subtype.ext (Prod.ext h_map (ULift.down_injective h_comp))
 ```
-<sub>`frag:160257e9` · L932–947 · uses [`isBijective_of_fibres`](41-isBijective_of_fibres.md#frag-02087eb1), [`IsUnivPoint`](42-IsUnivPoint.md#frag-64837f24), [`isBijective_of_repr`](38-isBijective_of_repr.md#frag-f900ab5b)</sub>
+<sub>`frag:160257e9` · L932–947 · uses [`isBijective_of_fibres`](41-isBijective_of_fibres.md#frag-02087eb1), [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`IsUnivPoint`](42-IsUnivPoint.md#frag-64837f24), [`isBijective_of_repr`](38-isBijective_of_repr.md#frag-f900ab5b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

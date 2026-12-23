@@ -35,7 +35,8 @@ content_hash: a47b143b000f
 <!-- frag:links -->
 **Source:** [`src/New/UpperBound/Objects/LiftLawsModuloN.lean` L330–333](../../../../../../src/New/UpperBound/Objects/LiftLawsModuloN.lean#L330-L333) · **File overview:** [LiftLawsModuloN.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
 - [`doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain`](../../Divisibility/ValuationAtLevel.lean/15-doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain.md#frag-4f5f822f) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
@@ -58,7 +59,7 @@ open scoped Classical in
 abbrev primitiveVectors (n : Type) [Fintype n] [DecidableEq n] : Finset (n → P → ZMod N) :=
   {y : n → P → ZMod N | ∀ w : P, ∃ a : n, IsUnit (y a w)}
 ```
-<sub>`frag:6e2f937a` · L330–333</sub>
+<sub>`frag:6e2f937a` · L330–333 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

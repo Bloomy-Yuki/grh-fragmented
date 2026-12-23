@@ -60,6 +60,8 @@ $$\kappa_j(\sigma)=\kappa(\sigma)+j\Delta+\frac{\Delta}{2},\qquad p_0,p_1\equiv 
 **Depends on:**
 - [`a`, `offWeight`, `gap`, `halfGap`](../AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`x`, `b`, `q₁`, `x₁`, `Φ`](../AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`liftWeight`, `shiftedWeight`](../AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`q₁`](../FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`q₁_mul_d_dvd_q₂`](../FieldsAndPlaces.lean/14-q1_mul_d_dvd_q2-and-1-more.md#frag-66cf14c7) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
@@ -128,7 +130,7 @@ Divisibility of a.
 `q₁ = D.q₁` is the order of the root of unity that generates the field `E` of the data over `K`. -/
 lemma q₁_mul_natX₁_dvd_a : D.q₁ * D.natX₁ ∣ D.a := D.dvd_natB.mul_left D.natX
 ```
-<sub>`frag:e9f31f74` · L98–100 · uses [`q₁`](../AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97), [`a`](../AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a)</sub>
+<sub>`frag:e9f31f74` · L98–100 · uses [`q₁`](../AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`a`](../AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -191,7 +193,7 @@ places), the weight is `b` if `σ` lies in the set `D.bPlaces` of `b`-places and
 lemma weight_eq_ite (σ : D.Φ) : D.weight σ = if σ ∈ D.bPlaces then D.natB else D.offWeight :=
   D.weight_eq σ
 ```
-<sub>`frag:71cdd473` · L114–118 · uses [`Φ`](../AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`offWeight`](../AdmissibleData.lean/05-t-and-9-more.md#frag-07dedb3b)</sub>
+<sub>`frag:71cdd473` · L114–118 · uses [`Φ`](../AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`offWeight`](../AdmissibleData.lean/05-t-and-9-more.md#frag-07dedb3b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -238,7 +240,7 @@ lemma weight_le_natB_add_offWeight (σ : D.Φ) : D.weight σ ≤ D.natB + D.offW
   rw [weight_eq_ite]
   split <;> omega
 ```
-<sub>`frag:0440c56c` · L131–135 · uses [`Φ`](../AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`offWeight`](../AdmissibleData.lean/05-t-and-9-more.md#frag-07dedb3b), [`weight_eq_ite`](#frag-71cdd473)</sub>
+<sub>`frag:0440c56c` · L131–135 · uses [`Φ`](../AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`offWeight`](../AdmissibleData.lean/05-t-and-9-more.md#frag-07dedb3b), [`weight_eq_ite`](#frag-71cdd473)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -263,7 +265,7 @@ lemma q₁_dvd_weight (σ : D.Φ) : D.q₁ ∣ D.weight σ := by
   · exact (dvd_mul_right D.q₁ D.natX₁).trans D.dvd_natB
   · exact Nat.dvd_div_of_mul_dvd ((mul_comm D.natX₁ D.q₁).dvd.trans D.q₁_mul_natX₁_dvd_a)
 ```
-<sub>`frag:e9cd898f` · L138–145 · uses [`Φ`](../AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`q₁`](../AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97), [`weight_eq_ite`](#frag-71cdd473), [`q₁_mul_natX₁_dvd_a`](#frag-e9f31f74)</sub>
+<sub>`frag:e9cd898f` · L138–145 · uses [`Φ`](../AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97), [`weight_eq_ite`](#frag-71cdd473), [`q₁_mul_natX₁_dvd_a`](#frag-e9f31f74)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -287,7 +289,7 @@ lemma liftWeight_eq (j : ℕ) (σ : D.Φ) : D.liftWeight j σ = D.weight σ + j 
   rw [liftWeight, shiftedWeight, gap]
   ring
 ```
-<sub>`frag:7abb7ccf` · L148–154 · uses [`Φ`](../AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`liftWeight`](../AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`gap`](../AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`halfGap`](../AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25), [`shiftedWeight`](../AdmissibleData.lean/06-M-and-7-more.md#frag-018e5942)</sub>
+<sub>`frag:7abb7ccf` · L148–154 · uses [`Φ`](../AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`liftWeight`](../AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`gap`](../AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`halfGap`](../AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25), [`shiftedWeight`](../AdmissibleData.lean/06-M-and-7-more.md#frag-018e5942)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -309,7 +311,7 @@ data with `2 ^ s = m ^ 22`, and `q₁ = P.q₁ s` is `q₀ * 3 ^ (Nat.log 3 s + 
 lemma levelPrime_modEq_one (i : Fin 2) : D.levelPrime i ≡ 1 [MOD P.q₁ D.towerExp * P.d] :=
   (D.levelPrime_modEq_one_q₂_sq i).of_dvd (Parameters.q₁_mul_d_dvd_q₂.pow two_ne_zero)
 ```
-<sub>`frag:fe700ec4` · L157–161 · uses [`q₁`](../FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`q₁_mul_d_dvd_q₂`](../FieldsAndPlaces.lean/14-q1_mul_d_dvd_q2-and-1-more.md#frag-66cf14c7)</sub>
+<sub>`frag:fe700ec4` · L157–161 · uses [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`q₁_mul_d_dvd_q₂`](../FieldsAndPlaces.lean/14-q1_mul_d_dvd_q2-and-1-more.md#frag-66cf14c7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

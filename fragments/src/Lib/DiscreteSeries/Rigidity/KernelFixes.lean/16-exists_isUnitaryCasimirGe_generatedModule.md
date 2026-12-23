@@ -38,10 +38,12 @@ content_hash: c139f8ea61db
 
 **Depends on:**
 - [`IsUnitaryRep`](../RepresentationsAndCasimirs.lean/03-IsUnitaryRep.md#frag-4e9e3ec5) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`IsDerivedAction`, `GlModule.casimir`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`GlModule.casimirK`](../RepresentationsAndCasimirs.lean/07-GlModule.casimirK.md#frag-f7fc4d91) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`casimirValue`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-e1e4b856) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
-- [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsUnitaryCasimirGe`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`generatedModule`](../RepresentationsAndCasimirs.lean/17-generatedModule.md#frag-51b47024) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
@@ -84,7 +86,7 @@ theorem exists_isUnitaryCasimirGe_generatedModule (hu : IsUnitaryRep A π B)
         (j.toLinearMap ∘ₗ ι).rangeRestrict (ρ Y w)) ∧
       IsUnitaryCasimirGe l (σ.generatedModule ((j.toLinearMap ∘ₗ ι).rangeRestrict v)) := by
 ```
-<sub>`frag:15873fda` · L487–505 · uses [`IsUnitaryRep`](../RepresentationsAndCasimirs.lean/03-IsUnitaryRep.md#frag-4e9e3ec5), [`IsDerivedAction`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb), [`GlModule.casimirK`](../RepresentationsAndCasimirs.lean/07-GlModule.casimirK.md#frag-f7fc4d91), [`casimirValue`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-e1e4b856), [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`IsUnitaryCasimirGe`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531), [`generatedModule`](../RepresentationsAndCasimirs.lean/17-generatedModule.md#frag-51b47024)</sub>
+<sub>`frag:15873fda` · L487–505 · uses [`IsUnitaryRep`](../RepresentationsAndCasimirs.lean/03-IsUnitaryRep.md#frag-4e9e3ec5), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`IsDerivedAction`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb), [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`GlModule.casimirK`](../RepresentationsAndCasimirs.lean/07-GlModule.casimirK.md#frag-f7fc4d91), [`casimirValue`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-e1e4b856), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsUnitaryCasimirGe`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +133,7 @@ TODO(agent): one line saying what this block is.
     grw [hc_ge, casimirK_generatedModule Ω_x]
     simp [sq]
 ```
-<sub>`frag:4cc9eea1` · L507–533 · uses [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`IsDerivedAction.form_E_eq_sign_mul`](../HighestVectorsAndFiltration.lean/27-IsDerivedAction.form_E_eq_sign_mul.md#frag-2baf1fb8), [`apply_eq_sum`](../RepresentationsAndCasimirs.lean/10-map_single_mul_single-and-3-more.md#frag-df21f9c9), [`GlModule.exists_action_on_range`](../../FlenstedJensen/RightDerivatives.lean/07-GlModule.exists_action_on_range.md#frag-a9ac4090), [`IsUnitaryCasimirGe`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531), [`generatedModule`](../RepresentationsAndCasimirs.lean/17-generatedModule.md#frag-51b47024), [`filtration`](../RepresentationsAndCasimirs.lean/09-filtration.md#frag-83b33b63), [`GlModule.casimirK`](../RepresentationsAndCasimirs.lean/07-GlModule.casimirK.md#frag-f7fc4d91) +2 more</sub>
+<sub>`frag:4cc9eea1` · L507–533 · uses [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`IsDerivedAction.form_E_eq_sign_mul`](../HighestVectorsAndFiltration.lean/27-IsDerivedAction.form_E_eq_sign_mul.md#frag-2baf1fb8), [`apply_eq_sum`](../RepresentationsAndCasimirs.lean/10-map_single_mul_single-and-3-more.md#frag-df21f9c9), [`GlModule.exists_action_on_range`](../../FlenstedJensen/RightDerivatives.lean/07-GlModule.exists_action_on_range.md#frag-a9ac4090), [`IsUnitaryCasimirGe`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-0920b531), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`generatedModule`](../RepresentationsAndCasimirs.lean/17-generatedModule.md#frag-51b47024) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

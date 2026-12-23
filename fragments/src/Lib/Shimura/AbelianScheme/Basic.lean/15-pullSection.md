@@ -37,6 +37,7 @@ content_hash: aee9cd881962
 
 **Depends on:**
 - [`pointEquiv`](14-pointEquiv.md#frag-105a78d4)
+- [`IsGroupBaseChange`](05-IsGroupBaseChange.md#frag-84896f30)
 
 **Used by:**
 - [`pullSection_comp`](16-pullSection_comp-and-3-more.md#frag-40a25cb5)
@@ -63,7 +64,7 @@ def pullSection : (𝟙_ (Over S) ⟶ A) →ₗ[O] 𝟙_ (Over S') ⟶ A' :=
         comp_add (toUnit ((Over.map b).obj (𝟙_ (Over S'))))⟩,
       by simp⟩
 ```
-<sub>`frag:ac8cd0dd` · L282–288 · uses [`pointEquiv`](14-pointEquiv.md#frag-105a78d4)</sub>
+<sub>`frag:ac8cd0dd` · L282–288 · uses [`pointEquiv`](14-pointEquiv.md#frag-105a78d4), [`IsGroupBaseChange`](05-IsGroupBaseChange.md#frag-84896f30)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

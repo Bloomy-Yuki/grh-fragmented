@@ -125,7 +125,7 @@ and `v x = exp k`. -/
 lemma norm_locField_eq_q_zpow {x : LocField w} (hx : x ≠ 0) : ‖x‖ = w.q ^ (v x).log := by
   simp [FinitePlace.norm_def, WithZeroMulInt.toNNReal, hx]
 ```
-<sub>`frag:cbc0da02` · L196–199 · uses [`LocField`](../Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace.q`](../Basic.lean/04-LocField-and-5-more.md#frag-1f30da52)</sub>
+<sub>`frag:cbc0da02` · L196–199 · uses [`LocField`](../Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.q`](../Basic.lean/04-LocField-and-5-more.md#frag-1f30da52)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

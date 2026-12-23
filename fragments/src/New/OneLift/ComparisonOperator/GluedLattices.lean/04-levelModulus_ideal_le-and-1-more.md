@@ -37,6 +37,7 @@ content_hash: e4f070be90a5
 
 **Depends on:**
 - [`LevelPlaces.levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/03-LevelPlaces.levelModulus.md#frag-5af2a258) · `src/Lib/General/Algebra/LevelModulus.lean`
+- [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`_root_.New.LevelPlaces.chosenModulusSq`](02-_root_.New.LevelPlaces.chosenModulusSq.md#frag-e5af91b1)
 - [`Gf.ext`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`places`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -69,7 +70,7 @@ and `Q` is the product of the twist places of `S`. -/
 lemma levelModulus_ideal_le : (S.levelModulus 2).ideal ≤ S.chosenModulusSq.ideal :=
   mul_mono_right (by simp)
 ```
-<sub>`frag:4fb067b5` · L91–94 · uses [`LevelPlaces.levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/03-LevelPlaces.levelModulus.md#frag-5af2a258), [`_root_.New.LevelPlaces.chosenModulusSq`](02-_root_.New.LevelPlaces.chosenModulusSq.md#frag-e5af91b1)</sub>
+<sub>`frag:4fb067b5` · L91–94 · uses [`LevelPlaces.levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/03-LevelPlaces.levelModulus.md#frag-5af2a258), [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1), [`_root_.New.LevelPlaces.chosenModulusSq`](02-_root_.New.LevelPlaces.chosenModulusSq.md#frag-e5af91b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ lemma places_levelModulus_false {c : ℕ} [NeZero c] :
   ext w
   simp [Modulus.places, levelModulus, IsPrime.pow_le_iff, NeZero.ne, prod_places_le_iff]
 ```
-<sub>`frag:6429a825` · L97–102 · uses [`LevelPlaces.levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/03-LevelPlaces.levelModulus.md#frag-5af2a258), [`Gf.ext`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b), [`places`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`Rows.prod_places_le_iff`](../../../../Lib/General/Algebra/LevelModulus.lean/02-Rows.prod_places_le_iff.md#frag-4dbc48fa)</sub>
+<sub>`frag:6429a825` · L97–102 · uses [`LevelPlaces.levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/03-LevelPlaces.levelModulus.md#frag-5af2a258), [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1), [`Gf.ext`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b), [`places`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`Rows.prod_places_le_iff`](../../../../Lib/General/Algebra/LevelModulus.lean/02-Rows.prod_places_le_iff.md#frag-4dbc48fa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

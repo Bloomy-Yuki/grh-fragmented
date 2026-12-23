@@ -37,6 +37,7 @@ content_hash: 3412c7f1612a
 
 **Depends on:**
 - [`DividedLattice`](16-DividedLattice.md#frag-3ebcc43a)
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`_root_.New.DescentPair.genIdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-d2d25b2f)
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -56,6 +57,10 @@ content_hash: 3412c7f1612a
 - [`exists_isGlued`](38-exists_isGlued.md#frag-864c45e4)
 - [`normalizedDescent_productForm`](../GluedForms.lean/09-normalizedDescent_productForm.md#frag-2bf6a369) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`normalizedDescent_stdClassSum_productForm`](../GluedForms.lean/10-normalizedDescent_stdClassSum_productForm.md#frag-40cc59b1) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`weilScalar_glueLattice`](../GluingMaps.lean/16-isGlued_glueLattice-and-1-more.md#frag-6a91fe57) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`conj_normalizedDescent_glue`](../GluingMaps.lean/29-conj_normalizedDescent_glue.md#frag-dc28e439) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`inner_adjoint_glue_goodLift_eq_sum_integral`](../GluingMaps.lean/32-inner_adjoint_glue_goodLift_eq_sum_integral.md#frag-a3a302dc) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`glueFactor`](../GluingMaps.lean/50-glueFactor.md#frag-6a0179f0) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`glueFactor_ne_zero`](../GluingMaps.lean/51-glueFactor_ne_zero.md#frag-bf2dfed0) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 <!-- /frag:links -->
 
@@ -74,7 +79,7 @@ def DividedLattice.reducedInverse (L : DividedLattice O) :
   of fun a b : n ↦ O.chosenModulusSq.reduction
     ⟨O.genIdele * L.point⁻¹.val.val a b, L.mul_inv_mem a b⟩
 ```
-<sub>`frag:85d55352` · L328–332 · uses [`DividedLattice`](16-DividedLattice.md#frag-3ebcc43a), [`_root_.New.DescentPair.genIdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-d2d25b2f)</sub>
+<sub>`frag:85d55352` · L328–332 · uses [`DividedLattice`](16-DividedLattice.md#frag-3ebcc43a), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`_root_.New.DescentPair.genIdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-d2d25b2f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +105,7 @@ def DividedLattice.weilScalar [WeilData E] (L : DividedLattice O) : ℂ :=
   let δ : (𝔸 E)ˣ := detOn (Set.range O.chosenPlace) L.point.val
   (O.charW.spaceChar (Fintype.card r)).val δ / √(ideleAbs δ) ^ Fintype.card r
 ```
-<sub>`frag:371fea57` · L335–340 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`DividedLattice`](16-DividedLattice.md#frag-3ebcc43a), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`detOn`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-abe72652), [`charW`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-3aa37406), [`ideleAbs`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40)</sub>
+<sub>`frag:371fea57` · L335–340 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`DividedLattice`](16-DividedLattice.md#frag-3ebcc43a), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`detOn`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-abe72652), [`charW`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-3aa37406), [`ideleAbs`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,11 +37,14 @@ content_hash: 6ca7fce42684
 
 **Depends on:**
 - [`RadicalCoord`, `radicalPoint`, `hermitianPart`](10-RadicalCoord-and-2-more.md#frag-6053fc2d)
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`toAdele`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`coe_hermitianPart`](11-coe_hermitianPart.md#frag-2ef7f1b5)
 - [`radicalPoint_hermitianPart`](12-radicalPoint_hermitianPart.md#frag-21d2103b)
+- [`radicalElement_mul`](../../../Weil/MixedModel/IsotropicSplitting.lean/40-radicalElement_mul.md#frag-d77c6334) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
 - [`isHaarMeasure_radicalHaar`](18-isHaarMeasure_radicalHaar.md#frag-889c393f)
@@ -69,7 +72,7 @@ lemma radicalPoint_mul (x q : RadicalCoord E r) :
     match_scalars <;> grind
   rw [h_part, radicalPoint_hermitianPart, radicalPoint, radicalPoint, radicalElement_mul]
 ```
-<sub>`frag:d6d98d67` · L284–295 · uses [`RadicalCoord`](10-RadicalCoord-and-2-more.md#frag-6053fc2d), [`radicalPoint`](10-RadicalCoord-and-2-more.md#frag-0459ca82), [`hermitianPart`](10-RadicalCoord-and-2-more.md#frag-a4351673), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`coe_hermitianPart`](11-coe_hermitianPart.md#frag-2ef7f1b5) +1 more</sub>
+<sub>`frag:d6d98d67` · L284–295 · uses [`RadicalCoord`](10-RadicalCoord-and-2-more.md#frag-6053fc2d), [`radicalPoint`](10-RadicalCoord-and-2-more.md#frag-0459ca82), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`hermitianPart`](10-RadicalCoord-and-2-more.md#frag-a4351673), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

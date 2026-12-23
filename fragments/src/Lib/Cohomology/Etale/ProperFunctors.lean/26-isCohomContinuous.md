@@ -38,14 +38,20 @@ content_hash: 88cbeac33e11
 
 **Depends on:**
 - [`IsProperOver`](../../ProperBaseChange/PlaceSpace.lean/02-IsProperOver.md#frag-db11591f) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
+- [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCohomContinuous`](../FilteredLimits.lean/23-pullbackOver-and-2-more.md#frag-1f9a7111) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`HasCohomDenseImage`](../Basic.lean/14-HasCohomDenseImage.md#frag-77c743a1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`pointMap`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`isRelAffine_pointMap`](20-isRelAffine_pointMap.md#frag-8e713605)
 - [`IsProperOver.injective_map_valuationSubring`](../../ProperBaseChange/PlaceSpace.lean/04-IsProperOver.injective_map_valuationSubring.md#frag-bc0b9e0b) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
+- [`IsRelAffine.hasCohomDenseImage_of_lifts`](18-IsRelAffine.hasCohomDenseImage_of_lifts.md#frag-fe743487)
 
 **Used by:**
+- [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre`](../../ProperBaseChange/Theorem.lean/16-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre.md#frag-726f0be1) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`IsProperOver.isTestCohomEquiv_field_extension`](../../ProperBaseChange/Theorem.lean/20-IsProperOver.isTestCohomEquiv_field_extension.md#frag-4025c804) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`exists_notMem_map_unitPoints_ι_eq_zero_of_map_residue_eq_zero`](../../ProperBaseChange/Theorem.lean/24-exists_notMem_map_unitPoints_-_eq_zero_of_map_residue_eq_zer.md#frag-973e6988) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`ellAdicCohom.continuous_galoisAction`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/12-ellAdicCohom.continuous_galoisAction.md#frag-dda74c4c) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-ece3a949"></a>
@@ -61,7 +67,7 @@ TODO(agent): one line saying what this block is.
 for filtered limits, with locally constant `Λ`-valued coefficients. -/
 lemma isCohomContinuous (h : IsProperOver s) : IsCohomContinuous Λ Z := by
 ```
-<sub>`frag:ece3a949` · L876–878 · uses [`IsProperOver`](../../ProperBaseChange/PlaceSpace.lean/02-IsProperOver.md#frag-db11591f), [`IsCohomContinuous`](../FilteredLimits.lean/23-pullbackOver-and-2-more.md#frag-1f9a7111)</sub>
+<sub>`frag:ece3a949` · L876–878 · uses [`IsProperOver`](../../ProperBaseChange/PlaceSpace.lean/02-IsProperOver.md#frag-db11591f), [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`IsCohomContinuous`](../FilteredLimits.lean/23-pullbackOver-and-2-more.md#frag-1f9a7111)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +99,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Variety.IsProperOver
 ```
-<sub>`frag:a7f878f7` · L880–891 · uses [`HasCohomDenseImage`](../Basic.lean/14-HasCohomDenseImage.md#frag-77c743a1), [`pointMap`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`isRelAffine_pointMap`](20-isRelAffine_pointMap.md#frag-8e713605), [`IsProperOver.injective_map_valuationSubring`](../../ProperBaseChange/PlaceSpace.lean/04-IsProperOver.injective_map_valuationSubring.md#frag-bc0b9e0b)</sub>
+<sub>`frag:a7f878f7` · L880–891 · uses [`HasCohomDenseImage`](../Basic.lean/14-HasCohomDenseImage.md#frag-77c743a1), [`pointMap`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`isRelAffine_pointMap`](20-isRelAffine_pointMap.md#frag-8e713605), [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`IsProperOver.injective_map_valuationSubring`](../../ProperBaseChange/PlaceSpace.lean/04-IsProperOver.injective_map_valuationSubring.md#frag-bc0b9e0b), [`IsRelAffine.hasCohomDenseImage_of_lifts`](18-IsRelAffine.hasCohomDenseImage_of_lifts.md#frag-fe743487)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

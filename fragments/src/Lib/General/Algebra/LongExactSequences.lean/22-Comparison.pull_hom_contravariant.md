@@ -37,6 +37,7 @@ content_hash: d25550a0432a
 **Source:** [`src/Lib/General/Algebra/LongExactSequences.lean` L392–407](../../../../../../src/Lib/General/Algebra/LongExactSequences.lean#L392-L407) · **File overview:** [LongExactSequences.lean](README.md)
 
 **Depends on:**
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`Comparison`, `Comparison.pull`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`restrictAlong`, `H.map`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`contravariant`](11-contravariant.md#frag-751c2904)
@@ -67,7 +68,7 @@ lemma Comparison.pull_hom_contravariant (hS : S.ShortExact) (hS' : S'.ShortExact
     (c : Comparison F F') (τ : S' ⟶ S.map (restrictAlong c.functor)) :
     (contravariant hS F).Hom (contravariant hS' F') (c.pull τ.τ₃) (c.pull τ.τ₂) (c.pull τ.τ₁) := by
 ```
-<sub>`frag:1259dd5a` · L392–398 · uses [`Comparison`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`restrictAlong`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`contravariant`](11-contravariant.md#frag-751c2904), [`Comparison.pull`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7)</sub>
+<sub>`frag:1259dd5a` · L392–398 · uses [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`Comparison`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`restrictAlong`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`contravariant`](11-contravariant.md#frag-751c2904), [`Comparison.pull`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

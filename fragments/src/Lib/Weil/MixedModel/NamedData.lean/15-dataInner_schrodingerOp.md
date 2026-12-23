@@ -37,7 +37,9 @@ content_hash: 7af92a6d3e85
 
 **Depends on:**
 - [`IsSchwartzBruhat`](../SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`𝒮`, `dataInner`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340)
 - [`localInner`](../SchwartzBruhat.lean/10-schrodingerCombination-and-1-more.md#frag-e35b52d9) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`projOn`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -75,7 +77,7 @@ lemma dataInner_schrodingerOp [IsSchwartzBruhat S Ψ] [IsSchwartzBruhat S Ψ'] (
   rw [V.schrodingerOp_schrodingerCombination hS, V.schrodingerOp_schrodingerCombination hS,
     V.dataInner_heisenbergCombination hS]
 ```
-<sub>`frag:3f80dab7` · L352–364 · uses [`IsSchwartzBruhat`](../SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`dataInner`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`localInner`](../SchwartzBruhat.lean/10-schrodingerCombination-and-1-more.md#frag-e35b52d9), [`projOn`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600), [`_root_.New.Space.mem_range_schrodingerCombination`](../SchwartzBruhat.lean/26-_root_.New.Space.mem_range_schrodingerCombination.md#frag-ca237ee8), [`schrodingerOp_schrodingerCombination`](12-schrodingerOp_schrodingerCombination.md#frag-cab359ef) +1 more</sub>
+<sub>`frag:3f80dab7` · L352–364 · uses [`IsSchwartzBruhat`](../SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`dataInner`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`localInner`](../SchwartzBruhat.lean/10-schrodingerCombination-and-1-more.md#frag-e35b52d9) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

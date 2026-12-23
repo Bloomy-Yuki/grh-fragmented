@@ -37,8 +37,8 @@ content_hash: afa4a25ecd3f
 
 **Depends on:**
 - [`IsPosRiemann`](10-IsPosRiemann-and-2-more.md#frag-98ceb4fc)
+- [`RealComplexForm`, `ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a)
 - [`IsPosRiemann.nsmul`](14-thetaShift_zero-and-4-more.md#frag-8fe34a1a)
-- [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)
 - [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806)
 
 **Used by:**
@@ -47,6 +47,7 @@ content_hash: afa4a25ecd3f
 - [`hasSum_poincareSeries_mulKernel`](../../GoodReduction/GaussSums.lean/22-hasSum_poincareSeries_mulKernel.md#frag-6cd2b427) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`poincareSeries_eq_conj_poincareSeries_star`](../../GoodReduction/MultiplicativeNorm.lean/15-poincareSeries_eq_conj_poincareSeries_star.md#frag-78fc7657) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`AnalyticFamily.exists_analytic_thetaCoord`](../../Uniformisation/BallModel.lean/05-AnalyticFamily.exists_analytic_thetaCoord.md#frag-fe1eda83) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`IsAppellHumbert.exists_mem_thetaSpace_ne_zero`](../DimensionFormula.lean/05-IsAppellHumbert.exists_mem_thetaSpace_ne_zero.md#frag-277d3fd5) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 <!-- /frag:links -->
 
 <a id="frag-0afe9d81"></a>
@@ -60,7 +61,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 instance [h : IsPosRiemann B] [NeZero n] : IsPosRiemann (n • B) := h.nsmul NeZero.out
 ```
-<sub>`frag:0afe9d81` · L254–254 · uses [`IsPosRiemann`](10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`IsPosRiemann.nsmul`](14-thetaShift_zero-and-4-more.md#frag-8fe34a1a)</sub>
+<sub>`frag:0afe9d81` · L254–254 · uses [`IsPosRiemann`](10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`RealComplexForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a), [`IsPosRiemann.nsmul`](14-thetaShift_zero-and-4-more.md#frag-8fe34a1a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +111,7 @@ TODO(agent): one line saying what this block is.
 Appell–Humbert data (B, χ). -/
 def IsAppellHumbert.poincareSeries (x y : V) : ℂ := tsum (hB.poincareTerm x y)
 ```
-<sub>`frag:a5b6212a` · L266–268 · uses [`IsAppellHumbert.poincareTerm`](#frag-945bfa73)</sub>
+<sub>`frag:a5b6212a` · L266–268 · uses [`IsAppellHumbert.poincareTerm`](#frag-945bfa73), [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806), [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

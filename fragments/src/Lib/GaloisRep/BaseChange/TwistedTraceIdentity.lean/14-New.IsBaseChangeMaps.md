@@ -43,6 +43,7 @@ content_hash: f841614887c3
 - [`galoisGf`, `baseChangeGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-986e42fa) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`twistedNorm`](../Defs.lean/02-twistedNorm.md#frag-36398821) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
+- [`embFin`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`New.isBaseChangeMaps`](17-New.isBaseChangeMaps.md#frag-1b9668b7)
@@ -95,7 +96,7 @@ private structure New.IsBaseChangeMaps (σ : Gal(E'/E))
     e s = u * (galoisGf σ u)⁻¹ → twistedNorm ω (finrank E E') s = 1 →
       ∃ g : U (1 : Matrix n n E'), ω g = s⁻¹ * g
 ```
-<sub>`frag:69fb6527` · L604–633 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`CMTypeOver`](../CommutingHeckeFamilies.lean/03-CMTypeOver.md#frag-3c216c64), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`galoisGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-986e42fa), [`baseChangeGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-f36b2956), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`twistedNorm`](../Defs.lean/02-twistedNorm.md#frag-36398821)</sub>
+<sub>`frag:69fb6527` · L604–633 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`CMTypeOver`](../CommutingHeckeFamilies.lean/03-CMTypeOver.md#frag-3c216c64), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`galoisGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-986e42fa), [`baseChangeGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-f36b2956), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`twistedNorm`](../Defs.lean/02-twistedNorm.md#frag-36398821) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

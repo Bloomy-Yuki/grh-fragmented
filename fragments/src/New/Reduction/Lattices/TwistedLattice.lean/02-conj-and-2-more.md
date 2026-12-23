@@ -94,7 +94,7 @@ The embedding of $\mathbb{C}$ into $\mathbb{C}_l$.
 /-- The embedding `ℂ → ℂ_l` given by `ι ∣ l`. -/
 abbrev place : PadicPlace ι.prime := ⟨complexToCp ι.iso⟩
 ```
-<sub>`frag:82d431e5` · L58–59 · uses [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`complexToCp`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/26-complexToCp-and-1-more.md#frag-fe4f6137)</sub>
+<sub>`frag:82d431e5` · L58–59 · uses [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`PrimePadicIso`](../Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`complexToCp`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/26-complexToCp-and-1-more.md#frag-fe4f6137)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +113,7 @@ The valuation ring $\mathcal{O}_\iota$.
 /-- The valuation ring `𝒪_ι` of the valuation that `ι` induces on `ℂ`. -/
 abbrev integers : ValuationSubring ℂ := (NormedField.valuation.comap ι.place.ιₚ).valuationSubring
 ```
-<sub>`frag:356d93b8` · L62–63 · uses [`place`](#frag-82d431e5)</sub>
+<sub>`frag:356d93b8` · L62–63 · uses [`place`](#frag-82d431e5), [`PrimePadicIso`](../Heights.lean/02-PrimePadicIso.md#frag-a2b7b351)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

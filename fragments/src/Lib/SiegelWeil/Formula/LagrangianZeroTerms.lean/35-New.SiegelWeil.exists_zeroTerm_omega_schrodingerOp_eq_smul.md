@@ -49,6 +49,8 @@ content_hash: 3fee2e81a3b1
 - [`boxIndicator`](../../../Weil/MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`projOn`](../../../Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`sliceDatum`](../../../Weil/MixedModel/ZeroTerm.lean/11-finFrameVector-and-1-more.md#frag-a7d8da92) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`slice_zero`, `isMixedLaw_slice`](../../../Weil/MixedModel/ZeroTerm.lean/07-slice_zero-and-5-more.md#frag-5674b44c) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`IsAdapted.omega_schrodingerOp_of_isMixedLaw`](../../../Weil/MixedModel/ZeroTerm.lean/21-IsAdapted.omega_schrodingerOp_of_isMixedLaw.md#frag-700b2bf5) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`comp_mulVec`](../../../Weil/MixedModel/SchwartzBruhat.lean/14-comp_add-and-1-more.md#frag-ef4a6634) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 - [`omega_schrodingerOp`](../../../Weil/MixedModel/NamedData.lean/23-omega_schrodingerOp.md#frag-5a27710f) · `src/Lib/Weil/MixedModel/NamedData.lean`
@@ -119,7 +121,7 @@ TODO(agent): one line saying what this block is.
   rw [← rep_apply_apply, (V.omega_schrodingerOp hA h f).2, h_zero, h_slice, map_smul,
     _root_.smul_apply]
 ```
-<sub>`frag:284cd305` · L836–855 · uses [`exists_isAdapted_and_frame_eq`](../../../Weil/MixedModel/IsotropicSplitting.lean/53-exists_isAdapted_and_frame_eq.md#frag-d5591d9d), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`ω`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`schrodingerOp`](../../../Weil/MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`boxIndicator`](../../../Weil/MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`zeroTerm`](../../../Weil/MixedModel/ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24) +5 more</sub>
+<sub>`frag:284cd305` · L836–855 · uses [`exists_isAdapted_and_frame_eq`](../../../Weil/MixedModel/IsotropicSplitting.lean/53-exists_isAdapted_and_frame_eq.md#frag-d5591d9d), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`ω`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`schrodingerOp`](../../../Weil/MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`boxIndicator`](../../../Weil/MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`zeroTerm`](../../../Weil/MixedModel/ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

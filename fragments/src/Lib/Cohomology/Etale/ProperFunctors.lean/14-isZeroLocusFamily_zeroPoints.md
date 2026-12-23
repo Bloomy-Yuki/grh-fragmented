@@ -36,6 +36,7 @@ content_hash: 5eccff5a8210
 **Source:** [`src/Lib/Cohomology/Etale/ProperFunctors.lean` L366–378](../../../../../../src/Lib/Cohomology/Etale/ProperFunctors.lean#L366-L378) · **File overview:** [ProperFunctors.lean](README.md)
 
 **Depends on:**
+- [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsZeroLocusFamily`](11-IsZeroLocusFamily.md#frag-96df41e5)
 - [`zeroPoints`](../Basic.lean/18-zeroPoints-and-2-more.md#frag-5212a3c5) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -61,7 +62,7 @@ of zero loci (`New.Variety.IsZeroLocusFamily`). -/
 lemma isZeroLocusFamily_zeroPoints {S : CommRingCat} (s : X ⟶ reprBy S) :
     IsZeroLocusFamily fun J : Ideal S ↦ zeroPoints s J where
 ```
-<sub>`frag:51f07951` · L366–370 · uses [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`IsZeroLocusFamily`](11-IsZeroLocusFamily.md#frag-96df41e5), [`zeroPoints`](../Basic.lean/18-zeroPoints-and-2-more.md#frag-5212a3c5)</sub>
+<sub>`frag:51f07951` · L366–370 · uses [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`IsZeroLocusFamily`](11-IsZeroLocusFamily.md#frag-96df41e5), [`zeroPoints`](../Basic.lean/18-zeroPoints-and-2-more.md#frag-5212a3c5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

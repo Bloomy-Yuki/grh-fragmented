@@ -37,6 +37,7 @@ content_hash: 2e234e775e5f
 
 **Depends on:**
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`BallBase`, `BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsSignedFrameFor`](../AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-95f54f34) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
@@ -48,6 +49,7 @@ content_hash: 2e234e775e5f
 - [`ballFormAt`](10-ballFormAt.md#frag-0584ee75)
 - [`ballFormAt_ballPeriod`](11-ballFormAt_ballPeriod.md#frag-803a1c70)
 - [`IsFrameFor`](../AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-a7f08d46) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`IsFrameFor.isHermitian_map`](../../HeckeTower/HeckeData.lean/33-IsFrameFor.isHermitian_map.md#frag-98d37d2a) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`xi_im_pos_and_re_eq_zero`](../../ThetaModuli/PELThetaTori.lean/04-xi_im_pos_and_re_eq_zero.md#frag-b7fbd713) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`re_form_lt_of_mem_positiveBall`](09-re_form_lt_of_mem_positiveBall.md#frag-8d2d29e3)
 - [`star_dotProduct_mulVec_comm`](../../../Adelic/Witt/WittTheorem.lean/03-star_dotProduct_mulVec_comm.md#frag-b2039605) · `src/Lib/Adelic/Witt/WittTheorem.lean`
@@ -88,7 +90,7 @@ lemma exists_form_along_ballPeriod (e : (D.Index → ℂ) ≃L[ℂ] ℂ × BallB
         A (cmEmbedding c • y) (ballPeriod E e H (1, b) z) =
           A y (ballPeriod E e H (1, b) (cmEmbedding (star c) • z)) := by
 ```
-<sub>`frag:0f748173` · L439–460 · uses [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsSignedFrameFor`](../AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-95f54f34), [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`positiveBall`](07-positiveBall-and-1-more.md#frag-032484e8), [`ballPeriod`](06-ballPeriod.md#frag-588d4eb2) +2 more</sub>
+<sub>`frag:0f748173` · L439–460 · uses [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsSignedFrameFor`](../AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-95f54f34), [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`positiveBall`](07-positiveBall-and-1-more.md#frag-032484e8) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -172,7 +174,7 @@ TODO(agent): one line saying what this block is.
     rw [f_P, f_P]
     by_cases h_v : v = v₀ <;> simp [h_v, -smul_eq_mul, ← Pi.smul_def, mulVec_smul]
 ```
-<sub>`frag:8e27573a` · L462–525 · uses [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`ballFormAt`](10-ballFormAt.md#frag-0584ee75), [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`ballPeriod`](06-ballPeriod.md#frag-588d4eb2), [`ballFormAt_ballPeriod`](11-ballFormAt_ballPeriod.md#frag-803a1c70), [`IsFrameFor`](../AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-a7f08d46) +4 more</sub>
+<sub>`frag:8e27573a` · L462–525 · uses [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`ballFormAt`](10-ballFormAt.md#frag-0584ee75), [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`ballPeriod`](06-ballPeriod.md#frag-588d4eb2), [`ballFormAt_ballPeriod`](11-ballFormAt_ballPeriod.md#frag-803a1c70) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

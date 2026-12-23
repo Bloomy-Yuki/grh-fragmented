@@ -37,12 +37,12 @@ content_hash: fa56dfb9940a
 **Source:** [`src/Lib/ClassField/HeckeL/IdelicThetaSum.lean` L122–144](../../../../../../src/Lib/ClassField/HeckeL/IdelicThetaSum.lean#L122-L144) · **File overview:** [IdelicThetaSum.lean](README.md)
 
 **Depends on:**
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ideleModule`](03-principalIdeles-and-2-more.md#frag-3c669801)
 - [`finIdeleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/11-instance-IsCMField-E-IsStarStable-O-E-and-1-more.md#frag-e74ff80c) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`genIndex_eq_inv_finIdeleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/14-genIndex_eq_inv_finIdeleAbs.md#frag-740cff28) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`genIndex_eq_inv_distribHaarChar`](../../../General/Measure/HaarModulus.lean/15-genIndex_eq_inv_distribHaarChar-and-2-more.md#frag-225fdb18) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`map_smul_eq_inv_distribHaarChar_smul`](../../../General/Measure/HaarModulus.lean/13-map_const_smul_eq_inv_distribHaarChar_smul-and-1-more.md#frag-f42e3bc5) · `src/Lib/General/Measure/HaarModulus.lean`
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
 - [`exists_principal_mul_mem_box`](14-exists_principal_mul_mem_box.md#frag-5ed2d196)
@@ -65,7 +65,7 @@ open scoped Classical in
 lemma measurePreserving_idele_mul :
     MeasurePreserving (a.map val val * ·) volume (ENNReal.ofReal (ideleModule a)⁻¹ • volume) := by
 ```
-<sub>`frag:de9bad14` · L122–126 · uses [`ideleModule`](03-principalIdeles-and-2-more.md#frag-3c669801)</sub>
+<sub>`frag:de9bad14` · L122–126 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ideleModule`](03-principalIdeles-and-2-more.md#frag-3c669801)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +102,7 @@ TODO(agent): one line saying what this block is.
   rw [h_measure]
   exact h_inf.prod h_fin
 ```
-<sub>`frag:98df1abb` · L128–144 · uses [`finIdeleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/11-instance-IsCMField-E-IsStarStable-O-E-and-1-more.md#frag-e74ff80c), [`genIndex_eq_inv_finIdeleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/14-genIndex_eq_inv_finIdeleAbs.md#frag-740cff28), [`genIndex_eq_inv_distribHaarChar`](../../../General/Measure/HaarModulus.lean/15-genIndex_eq_inv_distribHaarChar-and-2-more.md#frag-225fdb18), [`map_smul_eq_inv_distribHaarChar_smul`](../../../General/Measure/HaarModulus.lean/13-map_const_smul_eq_inv_distribHaarChar_smul-and-1-more.md#frag-f42e3bc5), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ideleModule`](03-principalIdeles-and-2-more.md#frag-3c669801)</sub>
+<sub>`frag:98df1abb` · L128–144 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finIdeleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/11-instance-IsCMField-E-IsStarStable-O-E-and-1-more.md#frag-e74ff80c), [`genIndex_eq_inv_finIdeleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/14-genIndex_eq_inv_finIdeleAbs.md#frag-740cff28), [`genIndex_eq_inv_distribHaarChar`](../../../General/Measure/HaarModulus.lean/15-genIndex_eq_inv_distribHaarChar-and-2-more.md#frag-225fdb18), [`map_smul_eq_inv_distribHaarChar_smul`](../../../General/Measure/HaarModulus.lean/13-map_const_smul_eq_inv_distribHaarChar_smul-and-1-more.md#frag-f42e3bc5), [`ideleModule`](03-principalIdeles-and-2-more.md#frag-3c669801)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

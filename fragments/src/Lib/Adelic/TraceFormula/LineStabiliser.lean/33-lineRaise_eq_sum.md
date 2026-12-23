@@ -37,6 +37,7 @@ content_hash: 14549f642972
 
 **Depends on:**
 - [`ResField`, `LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`lineStabilizer`, `lineElement`](09-lineStabilizer-and-2-more.md#frag-b65d8a78)
 - [`lineRaise`](24-lineHecke-and-6-more.md#frag-c247dd60)
@@ -76,7 +77,7 @@ lemma lineRaise_eq_sum [Fintype (ResField w)] [DecidableEq (ResField w)]
     (hy : y ∈ levelSpace ρ (lineStabilizer w i)) :
     lineRaise i ρ y = ∑ ξ : n → ResField w with ξ i = 1, ρ (raiseCosetRep i ξ) y := by
 ```
-<sub>`frag:1f3a8744` · L651–657 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`lineRaise`](24-lineHecke-and-6-more.md#frag-c247dd60), [`raiseCosetRep`](17-raiseCosetRep-and-1-more.md#frag-de0fe070)</sub>
+<sub>`frag:1f3a8744` · L651–657 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`lineRaise`](24-lineHecke-and-6-more.md#frag-c247dd60), [`raiseCosetRep`](17-raiseCosetRep-and-1-more.md#frag-de0fe070)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +117,7 @@ TODO(agent): one line saying what this block is.
   exact heckeCoset_eq_sum hy (fun ξ hξ ↦ raiseCosetRep_mem_doubleCoset (mem_filter.1 hξ).2)
     (by simpa using fun ξ hξ η ↦ h_inj ξ η hξ) (by simpa using h_cover)
 ```
-<sub>`frag:9b56f469` · L659–678 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`raiseCosetRep`](17-raiseCosetRep-and-1-more.md#frag-de0fe070), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`raiseCosetRep_inv_mul_mem_lineStabilizer_iff`](22-raiseCosetRep_inv_mul_mem_lineStabilizer_iff.md#frag-b4077443), [`liftMatrix`](15-liftMatrix.md#frag-6d963114), [`reduceGL_liftMatrix_updateRow`](18-reduceGL_liftMatrix_updateRow-and-2-more.md#frag-650f7da2), [`eq_of_eq_smul_of_apply_eq_one`](21-eq_of_eq_smul_of_apply_eq_one.md#frag-7d41007d), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) +9 more</sub>
+<sub>`frag:9b56f469` · L659–678 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`raiseCosetRep`](17-raiseCosetRep-and-1-more.md#frag-de0fe070), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`raiseCosetRep_inv_mul_mem_lineStabilizer_iff`](22-raiseCosetRep_inv_mul_mem_lineStabilizer_iff.md#frag-b4077443), [`liftMatrix`](15-liftMatrix.md#frag-6d963114), [`reduceGL_liftMatrix_updateRow`](18-reduceGL_liftMatrix_updateRow-and-2-more.md#frag-650f7da2), [`eq_of_eq_smul_of_apply_eq_one`](21-eq_of_eq_smul_of_apply_eq_one.md#frag-7d41007d) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

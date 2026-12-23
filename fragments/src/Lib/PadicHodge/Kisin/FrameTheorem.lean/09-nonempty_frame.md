@@ -38,8 +38,12 @@ content_hash: 56aef07805d9
 
 **Depends on:**
 - [`Frame`](08-Frame.md#frag-c5f5b98d)
+- [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`overZp`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`exists_jump_bound`](../../Crystalline/HodgeTateJumps.lean/19-exists_jump_bound.md#frag-17886f1f) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -64,7 +68,7 @@ TODO(agent): one line saying what this block is.
 /-- Every lattice has a frame. -/
 private lemma nonempty_frame : Nonempty (Frame L) := by
 ```
-<sub>`frag:ff508ede` · L232–233 · uses [`Frame`](08-Frame.md#frag-c5f5b98d)</sub>
+<sub>`frag:ff508ede` · L232–233 · uses [`Frame`](08-Frame.md#frag-c5f5b98d), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +103,7 @@ TODO(agent): one line saying what this block is.
   choose n hn using fun i : Fin (finrank ℤ_[p] L.Carrier) ↦ h_surj (latticeVec L (Qᵀ i))
   exact ⟨⟨M, U, v, hM, Q, Q', Z, Y, B, hQQ', hZ, hUZ, hYZ, hφQ, hZ_gal, n, hn⟩⟩
 ```
-<sub>`frag:eff733ea` · L235–249 · uses [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a), [`overZp`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`exists_jump_bound`](../../Crystalline/HodgeTateJumps.lean/19-exists_jump_bound.md#frag-17886f1f), [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`isUnit_algebraMap_wittCFlat_of_not_p_dvd`](../../PeriodRings/Ainf.lean/41-isUnit_algebraMap_wittCFlat_of_not_p_dvd.md#frag-37f8c93a), [`not_p_dvd_tau`](../../PeriodRings/Ainf.lean/50-not_p_dvd_tau-and-4-more.md#frag-90dbe19d), [`latticeVec`](05-instance-IsTorsionFree-Ainf-L.Ambient-and-1-more.md#frag-3576022b)</sub>
+<sub>`frag:eff733ea` · L235–249 · uses [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a), [`overZp`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`exists_jump_bound`](../../Crystalline/HodgeTateJumps.lean/19-exists_jump_bound.md#frag-17886f1f), [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

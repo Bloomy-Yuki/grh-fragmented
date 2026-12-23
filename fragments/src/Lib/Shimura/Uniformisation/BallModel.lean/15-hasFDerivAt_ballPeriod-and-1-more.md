@@ -39,6 +39,7 @@ content_hash: 5f86b773190a
 
 **Depends on:**
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`BallBase`, `BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`ballPeriod`](06-ballPeriod.md#frag-588d4eb2)
@@ -65,7 +66,7 @@ private lemma hasFDerivAt_ballPeriod (e : (D.Index → ℂ) ≃L[ℂ] ℂ × Bal
   (ContinuousLinearMap.hasFDerivAt ((ballPeriod E e H).flip w).toContinuousLinearMap).comp b
     (hasFDerivAt_prodMk_right (1 : ℂ) b)
 ```
-<sub>`frag:f875a938` · L557–564 · uses [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`ballPeriod`](06-ballPeriod.md#frag-588d4eb2)</sub>
+<sub>`frag:f875a938` · L557–564 · uses [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`ballPeriod`](06-ballPeriod.md#frag-588d4eb2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ lemma finrank_realVectors_eq_finrank_ballFibre :
   simp [Fin.pos', finrank_real_of_complex, Module.finrank_pi_fintype]
   ring
 ```
-<sub>`frag:a954d5c3` · L567–573 · uses [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa)</sub>
+<sub>`frag:a954d5c3` · L567–573 · uses [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

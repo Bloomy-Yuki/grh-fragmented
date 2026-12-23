@@ -40,8 +40,10 @@ content_hash: 62e5b56e6a86
 
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90)
 - [`lastRowColGL`](13-lastRowColGL.md#frag-94b15bfe)
+- [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825)
 - [`reductionGL_liftGL`](10-reductionGL_liftGL.md#frag-1fd8780f)
 - [`exists_GL_last_col_and_row`](12-exists_GL_last_col_and_row.md#frag-3e2fda33)
 - [`lastBasisVector`](11-diagNInv-and-2-more.md#frag-1a360044)
@@ -72,7 +74,7 @@ lemma lastRowColGL_col_and_row {y : n ⊕ Unit → P → ZMod N} (hy : IsUnit (y
       (reductionGL (Λ.lastRowColGL y)).val.row (.inr ()) = y := by
   simpa only [lastRowColGL, reductionGL_liftGL] using exists_GL_last_col_and_row.choose_spec y hy
 ```
-<sub>`frag:1ec0ab55` · L197–206 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90), [`lastRowColGL`](13-lastRowColGL.md#frag-94b15bfe), [`reductionGL_liftGL`](10-reductionGL_liftGL.md#frag-1fd8780f), [`exists_GL_last_col_and_row`](12-exists_GL_last_col_and_row.md#frag-3e2fda33)</sub>
+<sub>`frag:1ec0ab55` · L197–206 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90), [`lastRowColGL`](13-lastRowColGL.md#frag-94b15bfe), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`reductionGL_liftGL`](10-reductionGL_liftGL.md#frag-1fd8780f), [`exists_GL_last_col_and_row`](12-exists_GL_last_col_and_row.md#frag-3e2fda33)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ lemma lastRowColGL_smul_lastBasisVector {y : n ⊕ Unit → P → ZMod N} (hy : 
     reductionGL (Λ.lastRowColGL y) • lastBasisVector = y := by
   simpa [Units.smul_def] using (lastRowColGL_col_and_row hy).left
 ```
-<sub>`frag:eba25468` · L209–213 · uses [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90), [`lastRowColGL`](13-lastRowColGL.md#frag-94b15bfe), [`lastBasisVector`](11-diagNInv-and-2-more.md#frag-1a360044), [`lastRowColGL_col_and_row`](#frag-1ec0ab55)</sub>
+<sub>`frag:eba25468` · L209–213 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90), [`lastRowColGL`](13-lastRowColGL.md#frag-94b15bfe), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`lastBasisVector`](11-diagNInv-and-2-more.md#frag-1a360044), [`lastRowColGL_col_and_row`](#frag-1ec0ab55)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +124,7 @@ lemma lastBasisVector_vecMul_lastRowColGL {y : n ⊕ Unit → P → ZMod N} (hy 
     lastBasisVector ᵥ* (reductionGL (Λ.lastRowColGL y)).val = y := by
   simpa using (lastRowColGL_col_and_row hy).right
 ```
-<sub>`frag:82270bc9` · L216–220 · uses [`lastBasisVector`](11-diagNInv-and-2-more.md#frag-1a360044), [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90), [`lastRowColGL`](13-lastRowColGL.md#frag-94b15bfe), [`lastRowColGL_col_and_row`](#frag-1ec0ab55)</sub>
+<sub>`frag:82270bc9` · L216–220 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`lastBasisVector`](11-diagNInv-and-2-more.md#frag-1a360044), [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90), [`lastRowColGL`](13-lastRowColGL.md#frag-94b15bfe), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`lastRowColGL_col_and_row`](#frag-1ec0ab55)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

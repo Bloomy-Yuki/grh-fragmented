@@ -43,6 +43,7 @@ content_hash: 3b4bd51dfc6b
 - [`card_eq_finrank_colSpan`](../../../../New/Spanning/RemainingTerms/BorderedDeterminant.lean/16-card_eq_finrank_colSpan-and-2-more.md#frag-0b0509a0) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`minorNorm_sq_le_linkDiscSq_mul`](../../../../New/Spanning/RemainingTerms/Cut.lean/08-minorNorm_sq_le_linkDiscSq_mul.md#frag-0a3512af) · `src/New/Spanning/RemainingTerms/Cut.lean`
 - [`det_gram_ne_zero`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/22-det_gram_ne_zero.md#frag-acaf94bf) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`IsLatticeOfRank.exists_eq_colLattice_sublatticeBasis_mul`](../../../../New/Spanning/RemainingTerms/Discriminants.lean/39-IsLatticeOfRank.exists_eq_colLattice_sublatticeBasis_mul.md#frag-c91fd78b) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
 - [`RealPlace.exists_isTriangularBasis`](../../../../New/Spanning/RemainingTerms/OneRealPlace.lean/27-RealPlace.exists_isTriangularBasis.md#frag-3bfd3d42) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
 - [`finrank_isotropicSpan_coe`](../../../../New/Spanning/Unfolding/Link.lean/30-finrank_isotropicSpan_coe-and-2-more.md#frag-dd958851) · `src/New/Spanning/Unfolding/Link.lean`
 - [`finrank_flagSpan_coe`](../../../../New/Spanning/Unfolding/TermStructure.lean/36-finrank_flagSpan_coe.md#frag-4ff98fb1) · `src/New/Spanning/Unfolding/TermStructure.lean`

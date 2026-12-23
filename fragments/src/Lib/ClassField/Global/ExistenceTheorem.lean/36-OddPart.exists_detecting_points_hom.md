@@ -37,8 +37,8 @@ content_hash: 3b3e3ccce80d
 
 **Depends on:**
 - [`idelesPowAt`](03-idelesPowAt.md#frag-1d3f56b6)
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`OddPart.IsUnramifiedTorsionHom`](34-OddPart.IsUnramifiedTorsionHom.md#frag-7c6272b8)
-- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`principalIdele`, `idelesUnitOff`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`artinMap`](../../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`index_map_artinMap_dvd_classNumber_mul_index`](35-index_map_artinMap_dvd_classNumber_mul_index.md#frag-d36b6af7)
@@ -85,7 +85,7 @@ lemma OddPart.exists_detecting_points_hom [IsTotallyComplex K] (m : ℕ)
       ∀ {B : Type*} [AddCommGroup B] {x : Γ → B}, IsUnramifiedTorsionHom S m x →
         (∀ i : ι, n i • x (p i) = 0) ∧ ((∀ i : ι, x (p i) = 0) → x = 0) := by
 ```
-<sub>`frag:b4c72940` · L1012–1028 · uses [`idelesPowAt`](03-idelesPowAt.md#frag-1d3f56b6), [`OddPart.IsUnramifiedTorsionHom`](34-OddPart.IsUnramifiedTorsionHom.md#frag-7c6272b8)</sub>
+<sub>`frag:b4c72940` · L1012–1028 · uses [`idelesPowAt`](03-idelesPowAt.md#frag-1d3f56b6), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`OddPart.IsUnramifiedTorsionHom`](34-OddPart.IsUnramifiedTorsionHom.md#frag-7c6272b8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -156,7 +156,7 @@ end ExistenceTheorem
 
 end New
 ```
-<sub>`frag:635f9f53` · L1030–1080 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`idelesPowAt`](03-idelesPowAt.md#frag-1d3f56b6), [`idelesUnitOff`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1), [`artinMap`](../../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21), [`index_map_artinMap_dvd_classNumber_mul_index`](35-index_map_artinMap_dvd_classNumber_mul_index.md#frag-d36b6af7), [`QZ`](../../GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789) +11 more</sub>
+<sub>`frag:635f9f53` · L1030–1080 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`idelesPowAt`](03-idelesPowAt.md#frag-1d3f56b6), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`idelesUnitOff`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1), [`artinMap`](../../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21), [`index_map_artinMap_dvd_classNumber_mul_index`](35-index_map_artinMap_dvd_classNumber_mul_index.md#frag-d36b6af7), [`QZ`](../../GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

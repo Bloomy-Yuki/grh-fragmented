@@ -36,8 +36,8 @@ content_hash: 443bbfd35234
 **Source:** [`src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean` L358–365](../../../../../../src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean#L358-L365) · **File overview:** [ComponentsAndBlockSums.lean](README.md)
 
 **Depends on:**
-- [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ofSplitPlaces`](17-ofSplitPlaces.md#frag-786fa793)
 - [`Gf.supportedOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`range_ofSplitPlace`](15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-088f9904)
@@ -69,7 +69,7 @@ lemma ofSplitPlaces_mem_supportedOn (g : (i : S) → GL n (LocField (i : FinPlac
   exact (noncommPiCoprod_range _).trans_le
     (iSup_le fun w ↦ (range_ofSplitPlace _).trans_le (supportedOn_mono (by simp)))
 ```
-<sub>`frag:2c9b4bf7` · L358–365 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ofSplitPlaces`](17-ofSplitPlaces.md#frag-786fa793), [`Gf.supportedOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`range_ofSplitPlace`](15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-088f9904), [`Gf.supportedOn_mono`](08-mem_stdLevel_iff-and-8-more.md#frag-2c9104f5)</sub>
+<sub>`frag:2c9b4bf7` · L358–365 · uses [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`ofSplitPlaces`](17-ofSplitPlaces.md#frag-786fa793), [`Gf.supportedOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`range_ofSplitPlace`](15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-088f9904), [`Gf.supportedOn_mono`](08-mem_stdLevel_iff-and-8-more.md#frag-2c9104f5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

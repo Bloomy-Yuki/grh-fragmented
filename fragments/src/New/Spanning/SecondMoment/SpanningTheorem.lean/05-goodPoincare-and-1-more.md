@@ -37,6 +37,8 @@ content_hash: 7b5f149e134e
 
 **Depends on:**
 - [`chosenGL`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`SourceForm`](../../../UpperBound/Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05) · `src/New/UpperBound/Objects/Columns.lean`
 - [`targetForms`, `principalForms`, `principalRep`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac) · `src/New/UpperBound/Objects/Rows.lean`
 - [`goodProjTranslate`](../../Unfolding/FillingAdmissible.lean/05-goodProjTranslate.md#frag-1f660414) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
@@ -77,7 +79,7 @@ is central, it is the translate by `s` of `#Ḡ · e₀ P`. -/
 noncomputable def goodPoincare (s : D.chosenGL) : D.SourceForm →ₗ[ℂ] D.targetForms :=
   D.goodProjTranslate s ∘ₗ D.poincare
 ```
-<sub>`frag:e2ddc9f9` · L119–129 · uses [`chosenGL`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`SourceForm`](../../../UpperBound/Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`targetForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`goodProjTranslate`](../../Unfolding/FillingAdmissible.lean/05-goodProjTranslate.md#frag-1f660414), [`poincare`](../../Unfolding/SeriesPeriod.lean/29-besselPoint-and-2-more.md#frag-20887008)</sub>
+<sub>`frag:e2ddc9f9` · L119–129 · uses [`chosenGL`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`SourceForm`](../../../UpperBound/Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`targetForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`goodProjTranslate`](../../Unfolding/FillingAdmissible.lean/05-goodProjTranslate.md#frag-1f660414), [`poincare`](../../Unfolding/SeriesPeriod.lean/29-besselPoint-and-2-more.md#frag-20887008)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ noncomputable def levelRepresentation :
     Representation ℂ D.filling.ResidueGL (D.principalForms (D.spaceY 0)) :=
   .comp (D.principalRep (D.spaceY 0)) (.mk' Sigma.uncurry fun _ _ ↦ rfl)
 ```
-<sub>`frag:3dfcf2b2` · L132–136 · uses [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`principalRep`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-3aa06e3c)</sub>
+<sub>`frag:3dfcf2b2` · L132–136 · uses [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`principalRep`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-3aa06e3c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,10 +38,12 @@ content_hash: 2f2945843928
 
 **Depends on:**
 - [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-d4bc1ae8) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`_root_.New.Shape.besselHaar₀`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape.Form.besselU0`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`exists_freeEntries_unipotentOf_eq_shear`](11-exists_freeEntries_unipotentOf_eq_shear.md#frag-bd7ea5f4)
 - [`UnipotentParams`](../Basic.lean/08-G1-and-9-more.md#frag-7af6305b) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`unipotentOf`](../Basic.lean/17-unipotentOf.md#frag-43e8e383) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -70,7 +72,7 @@ theorem measurePreserving_freeEntries_besselHaar₀ :
     MeasurePreserving (fun u : (𝔰.middleGram (1 : ℂ)).besselU0 ↦
       freeEntries IsFreeEntry₀ (u : Matrix 𝔰.BesselIndex 𝔰.BesselIndex ℂ)) 𝔰.besselHaar₀ := by
 ```
-<sub>`frag:560412fa` · L494–501 · uses [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36), [`IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-d4bc1ae8), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`_root_.New.Shape.besselHaar₀`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b)</sub>
+<sub>`frag:560412fa` · L494–501 · uses [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36), [`IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-d4bc1ae8), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`_root_.New.Shape.besselHaar₀`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b), [`Shape.Form.besselU0`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ TODO(agent): one line saying what this block is.
     (hE.comp h_shear).congr (by fun_prop) (.of_forall fun q ↦ (h_coord q).symm)
   exact .map_of_comp h_param (by fun_prop) (by fun_prop)
 ```
-<sub>`frag:3bf69c0c` · L503–511 · uses [`exists_freeEntries_unipotentOf_eq_shear`](11-exists_freeEntries_unipotentOf_eq_shear.md#frag-bd7ea5f4), [`UnipotentParams`](../Basic.lean/08-G1-and-9-more.md#frag-7af6305b), [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36), [`IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-d4bc1ae8), [`unipotentOf`](../Basic.lean/17-unipotentOf.md#frag-43e8e383)</sub>
+<sub>`frag:3bf69c0c` · L503–511 · uses [`exists_freeEntries_unipotentOf_eq_shear`](11-exists_freeEntries_unipotentOf_eq_shear.md#frag-bd7ea5f4), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`UnipotentParams`](../Basic.lean/08-G1-and-9-more.md#frag-7af6305b), [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36), [`IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-d4bc1ae8), [`unipotentOf`](../Basic.lean/17-unipotentOf.md#frag-43e8e383)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

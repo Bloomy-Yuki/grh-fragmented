@@ -39,7 +39,10 @@ content_hash: e33cab67d6e9
 **Depends on:**
 - [`absIntegrallyClosedSubrings`](../SubringSplitting.lean/02-absIntegrallyClosedSubrings.md#frag-7bad13d0) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
 - [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`PointFunctor`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`placesFiniteOn`](../PlaceSpace.lean/19-placesFiniteOn.md#frag-2e4e7c49) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
+- [`ValuativeLift`](../PlaceSpace.lean/11-ValuativeLift.md#frag-3fe2df04) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 - [`absIntegrallyClosedSubrings.extendedIdeal`](../SubringSplitting.lean/04-absIntegrallyClosedSubrings.toRingHom-and-1-more.md#frag-4de3a45d) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
 - [`New.Variety.ResiduePlace.residueValue`](03-New.Variety.ResiduePlace.residueValue.md#frag-d8f0cfee)
 - [`New.Variety.ResiduePlace.residueValue_apply`](04-New.Variety.ResiduePlace.residueValue_apply.md#frag-ae9d4348)
@@ -68,7 +71,7 @@ private lemma New.Variety.ResiduePlace.extendedIdeal_le_ker_residueValue_comp
   map_le_of_le_comap (K := ker _) fun a ha ↦
     (residueValue_apply (baseRingMap_mem_placeGraph a)).trans (x.prop.left a ha)
 ```
-<sub>`frag:975d39a6` · L166–174 · uses [`absIntegrallyClosedSubrings`](../SubringSplitting.lean/02-absIntegrallyClosedSubrings.md#frag-7bad13d0), [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`placesFiniteOn`](../PlaceSpace.lean/19-placesFiniteOn.md#frag-2e4e7c49), [`absIntegrallyClosedSubrings.extendedIdeal`](../SubringSplitting.lean/04-absIntegrallyClosedSubrings.toRingHom-and-1-more.md#frag-4de3a45d), [`New.Variety.ResiduePlace.residueValue`](03-New.Variety.ResiduePlace.residueValue.md#frag-d8f0cfee), [`New.Variety.ResiduePlace.residueValue_apply`](04-New.Variety.ResiduePlace.residueValue_apply.md#frag-ae9d4348), [`baseRingMap_mem_placeGraph`](../PlaceSpace.lean/26-baseRingMap_mem_placeGraph.md#frag-8576050a)</sub>
+<sub>`frag:975d39a6` · L166–174 · uses [`absIntegrallyClosedSubrings`](../SubringSplitting.lean/02-absIntegrallyClosedSubrings.md#frag-7bad13d0), [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`PointFunctor`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`placesFiniteOn`](../PlaceSpace.lean/19-placesFiniteOn.md#frag-2e4e7c49), [`ValuativeLift`](../PlaceSpace.lean/11-ValuativeLift.md#frag-3fe2df04), [`absIntegrallyClosedSubrings.extendedIdeal`](../SubringSplitting.lean/04-absIntegrallyClosedSubrings.toRingHom-and-1-more.md#frag-4de3a45d), [`New.Variety.ResiduePlace.residueValue`](03-New.Variety.ResiduePlace.residueValue.md#frag-d8f0cfee) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

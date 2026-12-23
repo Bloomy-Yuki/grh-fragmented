@@ -46,6 +46,7 @@ content_hash: 0caa7fb88ed5
 - [`places`, `ResidueRing`, `reduction`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`liftFn`](../Defs.lean/13-liftFn.md#frag-62711b29) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`primAddChar`](../Defs.lean/31-primAddChar.md#frag-48ae9dcc) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`schrodingerOp`](../../MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`generator`](../Defs.lean/18-generator.md#frag-c5fea6a4) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`starCoordEquiv`](../../Construction/ProductsAndTransport.lean/21-starCoordEquiv.md#frag-ff91e1e3) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
@@ -83,7 +84,7 @@ private lemma Modulus.flipCoords_map_vacTranslate {c : (Ô E)ˣ}
           (ρ * of fun (i : n) (j : m) ↦ 𝔪.reduction (v i j)).trace) ∘ vecToMatrix))
         (S.hom T).vacElem := by
 ```
-<sub>`frag:35e8db50` · L456–469 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`flipCoords`](03-flipCoords.md#frag-1f5c93d0), [`Modulus.vacTranslate`](13-Modulus.flipScalar-and-1-more.md#frag-03ccc84f), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`matrixToVec`](../Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`places`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03) +5 more</sub>
+<sub>`frag:35e8db50` · L456–469 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`flipCoords`](03-flipCoords.md#frag-1f5c93d0), [`Modulus.vacTranslate`](13-Modulus.flipScalar-and-1-more.md#frag-03ccc84f), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`matrixToVec`](../Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`places`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +118,7 @@ TODO(agent): one line saying what this block is.
   simp [y, vecToMatrix, trace, mul_apply, dotProduct, sum_prod_type, mul_left_comm (x _),
     ← Finset.mul_sum, matrixToVec]
 ```
-<sub>`frag:9fdeec8c` · L471–484 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`matrixToVec`](../Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`places`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`generator`](../Defs.lean/18-generator.md#frag-c5fea6a4), [`flipCoords`](03-flipCoords.md#frag-1f5c93d0), [`starCoordEquiv`](../../Construction/ProductsAndTransport.lean/21-starCoordEquiv.md#frag-ff91e1e3) +7 more</sub>
+<sub>`frag:9fdeec8c` · L471–484 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`matrixToVec`](../Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`places`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`generator`](../Defs.lean/18-generator.md#frag-c5fea6a4), [`flipCoords`](03-flipCoords.md#frag-1f5c93d0), [`starCoordEquiv`](../../Construction/ProductsAndTransport.lean/21-starCoordEquiv.md#frag-ff91e1e3) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

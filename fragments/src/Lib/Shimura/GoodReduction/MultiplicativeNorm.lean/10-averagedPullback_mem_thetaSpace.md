@@ -37,7 +37,9 @@ content_hash: ad73b8593723
 **Source:** [`src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean` L172–191](../../../../../../src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean#L172-L191) · **File overview:** [MultiplicativeNorm.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`multiplier`, `normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-dcac8d20) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`averagedPullback`](08-averagedPullback.md#frag-192414c6)
 - [`ThetaTori.mem_thetaSpace_iff_normalizedShift`](../../ComplexTheta/DimensionFormula.lean/29-ThetaTori.mem_thetaSpace_iff_normalizedShift.md#frag-42d5647c) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`normShift_comp_inverse_eq`](07-normShift_comp_inverse_eq.md#frag-3cea2a2f)
@@ -65,7 +67,7 @@ private lemma averagedPullback_mem_thetaSpace (hd : star c = d) {t : V → ℂ}
     (ht : t ∈ B.thetaSpace h.multiplier) :
     h.averagedPullback c d t ∈ B.thetaSpace h.multiplier := by
 ```
-<sub>`frag:9b272e98` · L172–176 · uses [`multiplier`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-dcac8d20), [`averagedPullback`](08-averagedPullback.md#frag-192414c6)</sub>
+<sub>`frag:9b272e98` · L172–176 · uses [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`multiplier`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-dcac8d20), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`averagedPullback`](08-averagedPullback.md#frag-192414c6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ TODO(agent): one line saying what this block is.
     simpa [averagedPullback, funLeft] using
       h.normShift_sum_eq_char_smul d pullback_fixed 1 ⟨x, hx⟩ rfl
 ```
-<sub>`frag:f289f03c` · L178–191 · uses [`normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca), [`ThetaTori.mem_thetaSpace_iff_normalizedShift`](../../ComplexTheta/DimensionFormula.lean/29-ThetaTori.mem_thetaSpace_iff_normalizedShift.md#frag-42d5647c), [`normShift_comp_inverse_eq`](07-normShift_comp_inverse_eq.md#frag-3cea2a2f), [`averagedPullback`](08-averagedPullback.md#frag-192414c6), [`ThetaTori.normalizedShift`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6), [`ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b), [`action_isInvertible`](../GaussSums.lean/06-action_isInvertible.md#frag-4e8af63f), [`normShift_sum_eq_char_smul`](../GaussSums.lean/16-normShift_sum_eq_char_smul.md#frag-d48fddf0)</sub>
+<sub>`frag:f289f03c` · L178–191 · uses [`normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`ThetaTori.mem_thetaSpace_iff_normalizedShift`](../../ComplexTheta/DimensionFormula.lean/29-ThetaTori.mem_thetaSpace_iff_normalizedShift.md#frag-42d5647c), [`normShift_comp_inverse_eq`](07-normShift_comp_inverse_eq.md#frag-3cea2a2f), [`averagedPullback`](08-averagedPullback.md#frag-192414c6), [`ThetaTori.normalizedShift`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6), [`ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

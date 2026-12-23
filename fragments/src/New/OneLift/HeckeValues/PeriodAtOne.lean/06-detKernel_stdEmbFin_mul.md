@@ -37,7 +37,11 @@ content_hash: b1443a8669d9
 
 **Depends on:**
 - [`AutChar.HasWeight`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`stdSpace`, `stdEmbFin`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -71,7 +75,7 @@ lemma detKernel_stdEmbFin_mul [hα : α.HasWeight (fun τ : NumberField.Infinite
     (Ψ : Matrix n n 𝔪.ResidueRing → ℂ) (γ : U (stdSpace E n).J) (g : Gf E n) :
     detKernel n α c 𝔪 Ψ (stdEmbFin γ * g) = detKernel n α c 𝔪 Ψ g := by
 ```
-<sub>`frag:e8ac4bb1` · L140–145 · uses [`AutChar.HasWeight`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`detKernel`](02-detKernel-and-1-more.md#frag-78105fbf), [`stdEmbFin`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-81629e7b)</sub>
+<sub>`frag:e8ac4bb1` · L140–145 · uses [`AutChar.HasWeight`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +114,7 @@ TODO(agent): one line saying what this block is.
   simp only [modKernelStdSpace, ← modKernelBilin_apply, map_smul, smul_eq_mul, prod_inv_distrib]
   exact mul_inv_cancel_left₀ (by simp [prod_ne_zero_iff, γ.1.det_ne_zero]) _
 ```
-<sub>`frag:77bf7c4e` · L147–165 · uses [`New.Rows.variableMinor`](../../../../Lib/General/LinearAlgebra/MatrixPolynomials.lean/02-New.Rows.variableMinor.md#frag-1d71f497), [`twoSidedSubst`](../../ComparisonOperator/DeterminantProducts.lean/03-twoSidedSubst-and-2-more.md#frag-f04fb1d0), [`stackedDetProd`](../../ComparisonOperator/DeterminantProducts.lean/03-twoSidedSubst-and-2-more.md#frag-ab8401ef), [`stackedDet`](../../ComparisonOperator/ExchangeData.lean/03-stackedDet-and-1-more.md#frag-41dccf25), [`twoSidedSubst_stackedDetProd`](../../ComparisonOperator/DeterminantProducts.lean/04-twoSidedSubst_stackedDetProd.md#frag-756b4e27), [`modKernelStdSpace`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-ad496f2b), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`stdEmbFin`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-81629e7b) +3 more</sub>
+<sub>`frag:77bf7c4e` · L147–165 · uses [`New.Rows.variableMinor`](../../../../Lib/General/LinearAlgebra/MatrixPolynomials.lean/02-New.Rows.variableMinor.md#frag-1d71f497), [`twoSidedSubst`](../../ComparisonOperator/DeterminantProducts.lean/03-twoSidedSubst-and-2-more.md#frag-f04fb1d0), [`stackedDetProd`](../../ComparisonOperator/DeterminantProducts.lean/03-twoSidedSubst-and-2-more.md#frag-ab8401ef), [`stackedDet`](../../ComparisonOperator/ExchangeData.lean/03-stackedDet-and-1-more.md#frag-41dccf25), [`twoSidedSubst_stackedDetProd`](../../ComparisonOperator/DeterminantProducts.lean/04-twoSidedSubst_stackedDetProd.md#frag-756b4e27), [`modKernelStdSpace`](../../../../Lib/Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-ad496f2b), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

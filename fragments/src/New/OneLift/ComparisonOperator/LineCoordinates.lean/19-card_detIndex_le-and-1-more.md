@@ -37,6 +37,8 @@ content_hash: fb6bf93475f0
 
 **Depends on:**
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`DetIndex`, `FirstFactorIndex`, `untwistedDescentPair`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-f309a0a9) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`offWeight`, `gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-07dedb3b) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -68,7 +70,7 @@ lemma card_detIndex_le (j : D.LiftIndex) (τ : NumberField.InfinitePlace D.E) :
   have h_mul : j * D.gap ≤ D.m * D.gap := mul_le_mul_left j.2.2 D.gap
   grind [card_detIndex_add_firstFactorCharExp j τ, D.weight_le_natB_add_offWeight τ]
 ```
-<sub>`frag:59f5e74d` · L415–423 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`DetIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-f309a0a9), [`offWeight`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-07dedb3b), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`New.Data.card_detIndex_add_firstFactorCharExp`](../ExchangeData.lean/13-New.Data.card_detIndex_add_firstFactorCharExp.md#frag-66f480b0), [`weight_le_natB_add_offWeight`](../../../Reduction/Data/Magnitudes.lean/05-cast_a-and-9-more.md#frag-0440c56c)</sub>
+<sub>`frag:59f5e74d` · L415–423 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`DetIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-f309a0a9), [`offWeight`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-07dedb3b), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`New.Data.card_detIndex_add_firstFactorCharExp`](../ExchangeData.lean/13-New.Data.card_detIndex_add_firstFactorCharExp.md#frag-66f480b0) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +98,7 @@ lemma card_detIndex (j : D.LiftIndex) (τ : NumberField.InfinitePlace D.E) :
       Fintype.card (DetIndex j τ) ≤ D.natB + D.offWeight + D.gap + D.m * D.gap :=
   ⟨card_detIndex_eq_sum j τ, card_detIndex_le j τ⟩
 ```
-<sub>`frag:f6a8a241` · L426–433 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`DetIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-f309a0a9), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`untwistedDescentPair`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-4e1ec647), [`offWeight`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-07dedb3b), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`card_detIndex_eq_sum`](18-card_detIndex_eq_sum.md#frag-0f9b1732) +1 more</sub>
+<sub>`frag:f6a8a241` · L426–433 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`DetIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-f309a0a9), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`untwistedDescentPair`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-4e1ec647), [`offWeight`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-07dedb3b) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

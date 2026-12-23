@@ -38,6 +38,7 @@ content_hash: "000e43191628"
 
 **Depends on:**
 - [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6)
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`congruenceGroup`](22-congruenceGroup.md#frag-a74a697f)
 - [`genResidue`](12-genResidue.md#frag-e006f3f8)
 
@@ -65,7 +66,7 @@ lemma mem_congruenceGroup_iff (V : DividedSplitting N m a O z)
     A ∈ V.congruenceGroup ↔ V.genResidue • A.val = V.genResidue • 1 := by
   simp [congruenceGroup, MulAction.mem_stabilizer_iff, Units.smul_def]
 ```
-<sub>`frag:57ae4f80` · L495–502 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`congruenceGroup`](22-congruenceGroup.md#frag-a74a697f), [`genResidue`](12-genResidue.md#frag-e006f3f8)</sub>
+<sub>`frag:57ae4f80` · L495–502 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`congruenceGroup`](22-congruenceGroup.md#frag-a74a697f), [`genResidue`](12-genResidue.md#frag-e006f3f8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

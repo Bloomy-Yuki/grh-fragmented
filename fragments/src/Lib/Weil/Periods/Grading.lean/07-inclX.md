@@ -38,6 +38,8 @@ content_hash: 25d18c8f5aba
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U.reindex`, `U.sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-ac64e60b) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`Grading`](03-Grading.md#frag-8d1e1435)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`toRatCoords`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-239b4619) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.toUnitary`](../../../Adelic/Unitary/Defs.lean/23-G.toUnitary.md#frag-121eb792) · `src/Lib/Adelic/Unitary/Defs.lean`
 
@@ -81,6 +83,8 @@ content_hash: 25d18c8f5aba
 - [`_root_.New.Seesaw.GradeZeroPart.zeroTerm_hom_omega`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/49-_root_.New.Seesaw.GradeZeroPart.zeroTerm_hom_omega.md#frag-b62bc667) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`zeroTerm_splitting_tripleWeil`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/50-zeroTerm_splitting_tripleWeil.md#frag-209f5892) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`finEval_arrowProduct_equivariant`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/51-finEval_arrowProduct_equivariant.md#frag-ecccfaf8) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`exists_integral_eq_mul_inner_restrictToFormY`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/04-exists_integral_eq_mul_inner_restrictToFormY.md#frag-918fb73c) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`exists_lowerChainUpTo_poincareAt_eq`](../../../../New/UpperBound/Seesaw/SeesawIdentity.lean/21-exists_lowerChainUpTo_poincareAt_eq.md#frag-7ff744f0) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/13-DoubleLiftData.exists_integral_constTermAtStringMap_mul_eq.md#frag-9bc9aef5) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`exists_unfoldStage_eq_algFormCoeff_of_sourceFn`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/24-exists_unfoldStage_eq_algFormCoeff_of_sourceFn.md#frag-1b60d530) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`exists_unfoldStage_eq_algFormCoeff`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/26-exists_unfoldStage_eq_algFormCoeff.md#frag-8072d705) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
@@ -105,7 +109,7 @@ def inclX : G E (1 : X → ℤˣ) →* G E ε :=
         aesop (add simp fromBlocks_map))).trans V.toRatCoords.symm).toMonoidHom.comp
     ((U.sum rfl).comp ((G.toUnitary (s := 1)).toMonoidHom.prod 1))
 ```
-<sub>`frag:f731f0c0` · L148–156 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`U.reindex`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-ac64e60b), [`toRatCoords`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-239b4619), [`U.sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-34418871), [`G.toUnitary`](../../../Adelic/Unitary/Defs.lean/23-G.toUnitary.md#frag-121eb792)</sub>
+<sub>`frag:f731f0c0` · L148–156 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`U.reindex`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-ac64e60b), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`toRatCoords`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-239b4619), [`U.sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-34418871), [`G.toUnitary`](../../../Adelic/Unitary/Defs.lean/23-G.toUnitary.md#frag-121eb792)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

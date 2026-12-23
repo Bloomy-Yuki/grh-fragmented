@@ -36,6 +36,8 @@ content_hash: 003636f958db
 **Source:** [`src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean` L236–249](../../../../../../src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean#L236-L249) · **File overview:** [DiagonalTurns.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`EdgeTuple`, `tuplesOn`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
@@ -50,6 +52,8 @@ content_hash: 003636f958db
 - [`rowLineKernel`](09-rowLineKernel.md#frag-77565f44)
 - [`diagonalCorner`](11-diagonalCorner.md#frag-c126c588)
 - [`transposedMove`, `liftMove`](../PathData.lean/24-transposedMove-and-1-more.md#frag-bf61719b) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`newRow`, `newMatrix`](../Turns.lean/05-oldMatrix-and-9-more.md#frag-54a61edf) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`formMap`](../PathData.lean/39-columnEdge-and-3-more.md#frag-f9ca464d) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 
 **Used by:**
 - [`IsProportional.exists_rowPeriod_eq_mul`](20-IsProportional.exists_rowPeriod_eq_mul.md#frag-3363b0d3)
@@ -81,7 +85,7 @@ def rowPeriod (hj : j < D.m) (q : Bool → GridPath 0 D.m j (j + 1))
         (liftMove ((D.diagonalCorner j).newMatrix S).toCols₁
           ((q false).formMap S false x.2.1)))
 ```
-<sub>`frag:e0591bfb` · L236–249 · uses [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31) +9 more</sub>
+<sub>`frag:e0591bfb` · L236–249 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

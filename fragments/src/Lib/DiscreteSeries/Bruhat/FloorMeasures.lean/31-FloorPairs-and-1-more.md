@@ -36,7 +36,9 @@ content_hash: cec175eebbe0
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean` L626–636](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean#L626-L636) · **File overview:** [FloorMeasures.lean](README.md)
 
 **Depends on:**
-- [`SplitIndex`, `Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-0a67783e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.n`, `SplitIndex`, `Shape.BesselIndex`, `Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`HyperbolicBasis`](25-HyperbolicBasis.md#frag-31ba82be)
 
 **Used by:**
 - [`leFibreMeasure_floorQuadric`](../FloorFibre.lean/12-leFibreMeasure_floorQuadric.md#frag-6f6e88ac) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
@@ -71,7 +73,7 @@ TODO(agent): one line saying what this block is.
 the pairs `e_a`, `e*_a` with `b ≤ a`. -/
 abbrev FloorPairs (m : ℕ) : Type := Fin m ⊕ {i : Fin 𝔰.ϱ // b.val ≤ i}
 ```
-<sub>`frag:39c8b824` · L626–628</sub>
+<sub>`frag:39c8b824` · L626–628 · uses [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ def HyperbolicBasis.middleVector (j : Fin 2 ⊕ SplitIndex m ι) : 𝔰.BesselIn
   | inr (inl i) => F.basisMatrix i j
   | inr (inr _) => 0
 ```
-<sub>`frag:f7c9acfd` · L631–636 · uses [`SplitIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-0a67783e), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
+<sub>`frag:f7c9acfd` · L631–636 · uses [`SplitIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-0a67783e), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HyperbolicBasis`](25-HyperbolicBasis.md#frag-31ba82be), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

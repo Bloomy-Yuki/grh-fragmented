@@ -38,6 +38,8 @@ content_hash: 08e0e6afba02
 
 **Depends on:**
 - [`IsJointHarmonic`](../FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsTermwiseHarmonic`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-076d19cd) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
@@ -81,7 +83,7 @@ end JointHarmonicUnique
 
 end
 ```
-<sub>`frag:4c2610c8` · L693–714 · uses [`IsJointHarmonic`](../FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c), [`IsTermwiseHarmonic`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-076d19cd), [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438), [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`IsJointHarmonic.swap`](../FockDualPair.lean/30-IsJointHarmonic.swap.md#frag-e8bb1ec6), [`swap_swap`](../FockDualPair.lean/09-swap_swap.md#frag-23995e44)</sub>
+<sub>`frag:4c2610c8` · L693–714 · uses [`IsJointHarmonic`](../FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsTermwiseHarmonic`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-076d19cd), [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438), [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

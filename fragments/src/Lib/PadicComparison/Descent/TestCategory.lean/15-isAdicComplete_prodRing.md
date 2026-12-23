@@ -38,9 +38,11 @@ content_hash: f233747d2833
 
 **Depends on:**
 - [`ProdRing`](14-ProdRing-and-3-more.md#frag-da5af654)
+- [`PadicTest`](13-PadicTest.md#frag-23861aed)
 - [`smodEq_span_pow_iff_dvd`](../../../General/Algebra/AdicCompletion.lean/11-smodEq_span_pow_iff_dvd-and-2-more.md#frag-db4877f8) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
+- [`hasCrysComparison_of_witt`](../../Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`exists_periodAlg_iso_genericAlg`](../../HodgeTate/GenericFibre.lean/24-exists_periodAlg_iso_genericAlg.md#frag-f561851e) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 <!-- /frag:links -->
 
@@ -68,7 +70,7 @@ instance isAdicComplete_prodRing : IsAdicComplete (span {(p : c.ProdRing)}) c.Pr
     choose L hL using h_lim
     exact ⟨L, fun n ↦ (h_smodEq (f n) L n).mpr fun i ↦ hL i n⟩
 ```
-<sub>`frag:8d9abf7f` · L315–328 · uses [`ProdRing`](14-ProdRing-and-3-more.md#frag-da5af654), [`smodEq_span_pow_iff_dvd`](../../../General/Algebra/AdicCompletion.lean/11-smodEq_span_pow_iff_dvd-and-2-more.md#frag-db4877f8)</sub>
+<sub>`frag:8d9abf7f` · L315–328 · uses [`ProdRing`](14-ProdRing-and-3-more.md#frag-da5af654), [`PadicTest`](13-PadicTest.md#frag-23861aed), [`smodEq_span_pow_iff_dvd`](../../../General/Algebra/AdicCompletion.lean/11-smodEq_span_pow_iff_dvd-and-2-more.md#frag-db4877f8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

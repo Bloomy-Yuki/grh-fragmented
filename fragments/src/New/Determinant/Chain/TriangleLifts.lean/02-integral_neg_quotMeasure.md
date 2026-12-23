@@ -38,6 +38,7 @@ content_hash: 34ed818b8f3f
 **Depends on:**
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`neg`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.neg`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/27-G.neg.md#frag-fe0269a3) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`Space.quotMeasure`](../../../../Lib/Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`isForm_neg_iff_and_integral_neg`](../../Exchange/RemovingPlanes.lean/03-isForm_neg_iff_and_integral_neg.md#frag-49c52890) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
@@ -64,7 +65,7 @@ lemma integral_neg_quotMeasure (F : G E (-s) → ℂ) :
     ∫ g : G E (-s), F g ∂S.neg.quotMeasure = ∫ g : G E s, F (G.neg g) ∂S.quotMeasure :=
   (isForm_neg_iff_and_integral_neg S S.neg (neg_mem_neg_Gamma_iff S)).right F
 ```
-<sub>`frag:edbd2cad` · L58–64 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`neg`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e), [`G.neg`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/27-G.neg.md#frag-fe0269a3), [`Space.quotMeasure`](../../../../Lib/Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`isForm_neg_iff_and_integral_neg`](../../Exchange/RemovingPlanes.lean/03-isForm_neg_iff_and_integral_neg.md#frag-49c52890), [`neg_mem_neg_Gamma_iff`](../../Exchange/RemovingPlanes.lean/02-neg_mem_neg_Gamma_iff.md#frag-7e0bc51e)</sub>
+<sub>`frag:edbd2cad` · L58–64 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`neg`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G.neg`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/27-G.neg.md#frag-fe0269a3), [`Space.quotMeasure`](../../../../Lib/Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`isForm_neg_iff_and_integral_neg`](../../Exchange/RemovingPlanes.lean/03-isForm_neg_iff_and_integral_neg.md#frag-49c52890), [`neg_mem_neg_Gamma_iff`](../../Exchange/RemovingPlanes.lean/02-neg_mem_neg_Gamma_iff.md#frag-7e0bc51e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

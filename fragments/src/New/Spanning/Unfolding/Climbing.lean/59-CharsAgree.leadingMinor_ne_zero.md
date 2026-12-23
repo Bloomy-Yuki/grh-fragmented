@@ -38,9 +38,11 @@ content_hash: e3d98c705a25
 
 **Depends on:**
 - [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`, `frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`NormOnePairOccursFrom`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`paddedLeading`](../../RemainingTerms/BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`det_paddedLeading`](../../RemainingTerms/BorderedDeterminant.lean/20-det_paddedLeading.md#frag-2beb7c5c) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`Filling.exists_frameImage_eq_of_normOnePairOccursFrom`](../Link.lean/08-Filling.exists_frameImage_eq_of_normOnePairOccursFrom.md#frag-06d6208e) · `src/New/Spanning/Unfolding/Link.lean`
@@ -74,7 +76,7 @@ lemma CharsAgree.leadingMinor_ne_zero (h_agree : S.CharsAgree γ) {j : Fin (𝔰
     (h_least : IsLeast {i : ℕ | NormOnePairOccursFrom i γ} j.val) (hj : j.val ≤ 𝔰.ϱ) :
     leadingMinor (S.frameProducts γ) j ≠ 0 := by
 ```
-<sub>`frag:b680f3bb` · L1317–1325 · uses [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`NormOnePairOccursFrom`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851)</sub>
+<sub>`frag:b680f3bb` · L1317–1325 · uses [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`NormOnePairOccursFrom`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +125,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨l, hl, -, hyl⟩ := h_agree.exists_coords_ne_zero_of_common_vector h_least hxy hx
   exact hyl (h_above l hl)
 ```
-<sub>`frag:092292f5` · L1327–1355 · uses [`paddedLeading`](../../RemainingTerms/BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c), [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`det_paddedLeading`](../../RemainingTerms/BorderedDeterminant.lean/20-det_paddedLeading.md#frag-2beb7c5c), [`Filling.exists_frameImage_eq_of_normOnePairOccursFrom`](../Link.lean/08-Filling.exists_frameImage_eq_of_normOnePairOccursFrom.md#frag-06d6208e), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`star_mulVec_dotProduct`](../../../../Lib/Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d), [`frameProducts_mulVec_of_frameImage_eq`](../Terms.lean/10-frameProducts_mulVec_of_frameImage_eq.md#frag-54b674d8), [`exists_frameImage_eq_of_frameProducts_mulVec_eq_zero`](../Link.lean/51-exists_frameImage_eq_of_frameProducts_mulVec_eq_zero.md#frag-db6ec591) +2 more</sub>
+<sub>`frag:092292f5` · L1327–1355 · uses [`paddedLeading`](../../RemainingTerms/BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c), [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`det_paddedLeading`](../../RemainingTerms/BorderedDeterminant.lean/20-det_paddedLeading.md#frag-2beb7c5c), [`Filling.exists_frameImage_eq_of_normOnePairOccursFrom`](../Link.lean/08-Filling.exists_frameImage_eq_of_normOnePairOccursFrom.md#frag-06d6208e), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

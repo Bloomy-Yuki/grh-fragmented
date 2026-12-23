@@ -37,6 +37,7 @@ content_hash: 2eae0b8f7e09
 
 **Depends on:**
 - [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`LValueData.isForm_const_one`](05-LValueData.isForm_const_one.md#frag-10135732)
 
@@ -61,7 +62,7 @@ content_hash: 2eae0b8f7e09
 def LValueData.constForm : X.descentPair.W.Form (typeKernel 0 X.descentPair.signs) :=
   ⟨fun _ ↦ 1, X.isForm_const_one⟩
 ```
-<sub>`frag:dde882e1` · L167–169 · uses [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`LValueData.isForm_const_one`](05-LValueData.isForm_const_one.md#frag-10135732)</sub>
+<sub>`frag:dde882e1` · L167–169 · uses [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`LValueData.isForm_const_one`](05-LValueData.isForm_const_one.md#frag-10135732)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

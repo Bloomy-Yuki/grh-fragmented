@@ -38,17 +38,26 @@ content_hash: f132d3dc938c
 
 **Depends on:**
 - [`IsChainDatum`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-ec824cd1) · `src/New/UpperBound/Objects/Columns.lean`
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`Translations`, `restrictedChain`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66) · `src/New/UpperBound/Objects/Columns.lean`
 - [`IsFullMark`, `integralSourceForms`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-ae3e2280) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05) · `src/New/UpperBound/Objects/Columns.lean`
 - [`embValRing`, `GaugeLe`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`collisionExponent`, `loss`, `gain`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-8204ef33) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`compositeLift`](../../Objects/Columns.lean/52-chainOfTensor-and-1-more.md#frag-80b3181a) · `src/New/UpperBound/Objects/Columns.lean`
 - [`le_loss`](../JetExponent.lean/05-heightOneColumns_eraseHeightOne-and-5-more.md#frag-4abc11ce) · `src/New/UpperBound/Divisibility/JetExponent.lean`
-- [`Translations`, `restrictedChain`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66) · `src/New/UpperBound/Objects/Columns.lean`
 - [`IsWeakChainDatum`](../../Objects/Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76) · `src/New/UpperBound/Objects/Columns.lean`
 - [`IsChainDatum.exists_isWeakChainDatum_compositeLift_eq`](../ChainDatumExpansion.lean/22-IsChainDatum.exists_isWeakChainDatum_compositeLift_eq.md#frag-22a259b6) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`IsWeakChainDatum.gaugeLe_restrictedChain_of_isFullMark`](08-IsWeakChainDatum.gaugeLe_restrictedChain_of_isFullMark.md#frag-0fd0dab2)
+- [`IsWeakChainDatum.gaugeLe_pow_collisionExponent_smul`](07-IsWeakChainDatum.gaugeLe_pow_collisionExponent_smul.md#frag-4a5163b9)
+- [`rpow_mono`](02-rpow_mono-and-2-more.md#frag-fa0bbf37)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_colengthDvd_gaugeLe_compositeLift`](14-exists_colengthDvd_gaugeLe_compositeLift.md#frag-a7e06bf3)
 <!-- /frag:links -->
 
 <a id="frag-88b46014"></a>
@@ -77,7 +86,7 @@ lemma IsChainDatum.gaugeLe_compositeLift_of_isFullMark (hΨ : IsChainDatum ϑ Ψ
       (p : embValRing) ^ D.collisionExponent p • D.integralSourceForms) :
     GaugeLe 1 (p ^ (2 * D.loss p - D.gain p)) (compositeLift ϑ Ψ φ) := by
 ```
-<sub>`frag:88b46014` · L394–409 · uses [`IsChainDatum`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-ec824cd1), [`IsFullMark`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-ae3e2280), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`integralSourceForms`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-79dcc2fb), [`embValRing`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a), [`collisionExponent`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-8204ef33), [`GaugeLe`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-cb2d7021), [`loss`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-b7a5e2ce) +2 more</sub>
+<sub>`frag:88b46014` · L394–409 · uses [`IsChainDatum`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-ec824cd1), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`IsFullMark`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-ae3e2280), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +120,7 @@ TODO(agent): one line saying what this block is.
 
 end FixedPrime
 ```
-<sub>`frag:b1f5d8ab` · L411–424 · uses [`loss`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-b7a5e2ce), [`le_loss`](../JetExponent.lean/05-heightOneColumns_eraseHeightOne-and-5-more.md#frag-4abc11ce), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`IsWeakChainDatum`](../../Objects/Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`compositeLift`](../../Objects/Columns.lean/52-chainOfTensor-and-1-more.md#frag-80b3181a), [`restrictedChain`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-e57b764e), [`IsChainDatum.exists_isWeakChainDatum_compositeLift_eq`](../ChainDatumExpansion.lean/22-IsChainDatum.exists_isWeakChainDatum_compositeLift_eq.md#frag-22a259b6) +2 more</sub>
+<sub>`frag:b1f5d8ab` · L411–424 · uses [`loss`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-b7a5e2ce), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`le_loss`](../JetExponent.lean/05-heightOneColumns_eraseHeightOne-and-5-more.md#frag-4abc11ce), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`IsWeakChainDatum`](../../Objects/Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

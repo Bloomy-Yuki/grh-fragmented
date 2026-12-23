@@ -36,7 +36,7 @@ content_hash: 04f5af8bab42
 **Source:** [`src/New/OneLift/FalseLifts/BottomOfTower.lean` L524–530](../../../../../../src/New/OneLift/FalseLifts/BottomOfTower.lean#L524-L530) · **File overview:** [BottomOfTower.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`cosetIndicator`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-3cc17f35) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`factorialIdele`](25-factorialIdele.md#frag-3ab6d388)
 - [`factorialBox`](27-factorialBox.md#frag-8df631f1)
@@ -65,7 +65,7 @@ lemma cosetIndicator_factorialIdele (i : ℕ) (x : m → 𝔸f E) :
       fun y : m → 𝔸f E ↦ if y - x ∈ factorialBox m S i then 1 else 0 :=
   funext fun _ ↦ if_congr mem_factorialBox.symm rfl rfl
 ```
-<sub>`frag:2ab211c0` · L524–530 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`cosetIndicator`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-3cc17f35), [`factorialIdele`](25-factorialIdele.md#frag-3ab6d388), [`factorialBox`](27-factorialBox.md#frag-8df631f1), [`mem_factorialBox`](28-mem_factorialBox.md#frag-cbd5e87c)</sub>
+<sub>`frag:2ab211c0` · L524–530 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`cosetIndicator`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-3cc17f35), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`factorialIdele`](25-factorialIdele.md#frag-3ab6d388), [`factorialBox`](27-factorialBox.md#frag-8df631f1), [`mem_factorialBox`](28-mem_factorialBox.md#frag-cbd5e87c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

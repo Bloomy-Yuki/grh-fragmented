@@ -118,7 +118,7 @@ abbrev CompatibleRootsAreLines : Prop :=
 
 end RootSystems
 ```
-<sub>`frag:28da846a` · L411–418 · uses [`underlyingSet`](13-epsPowNNRat-and-1-more.md#frag-79ff2185), [`IsLine`](02-TimesBNat-and-5-more.md#frag-1f660f40), [`compatibleRootsAt`](#frag-7ae0e6f7), [`fibreProd.snd`](../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4)</sub>
+<sub>`frag:28da846a` · L411–418 · uses [`CommAlg`](../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`OC`](../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`underlyingSet`](13-epsPowNNRat-and-1-more.md#frag-79ff2185), [`IsLine`](02-TimesBNat-and-5-more.md#frag-1f660f40), [`AbFunctor`](../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`compatibleRootsAt`](#frag-7ae0e6f7), [`fibreProd.snd`](../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,11 +36,12 @@ content_hash: 8e79341e23c5
 **Source:** [`src/Lib/LocalGL/Iwahori/HeckeDegrees.lean` L376–389](../../../../../../src/Lib/LocalGL/Iwahori/HeckeDegrees.lean#L376-L389) · **File overview:** [HeckeDegrees.lean](README.md)
 
 **Depends on:**
+- [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`partialCosets`](11-partialCosets-and-1-more.md#frag-eef684e7)
 - [`residueKer`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-e4c1f500) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
-- [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`v_mul_inv_le_one_iff`](../../../Weil/Unramified/HeckeGL.lean/16-v_mul_inv_le_one_iff.md#frag-efa4ebf5) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`transposeGL_mem_basicDoubleCoset`](../../../Weil/Unramified/HeckeGL.lean/27-transposeGL_mem_basicDoubleCoset.md#frag-7fa13e05) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 
@@ -63,7 +64,7 @@ lemma mem_partialCosets_iff_residueKer (hg : g ∈ basicDoubleCoset (Fin N) w j)
     g ∈ partialCosets m j ↔
       ∀ u ∈ residueKer (transposeGL g).val, ∀ i : Fin N, i.val < m → u i = 0 := by
 ```
-<sub>`frag:789240bd` · L376–380 · uses [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`partialCosets`](11-partialCosets-and-1-more.md#frag-eef684e7), [`residueKer`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-e4c1f500), [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264)</sub>
+<sub>`frag:789240bd` · L376–380 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`partialCosets`](11-partialCosets-and-1-more.md#frag-eef684e7), [`residueKer`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-e4c1f500), [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +92,7 @@ TODO(agent): one line saying what this block is.
   simpa [z, partialCosets, hg, IsConcreteLE.le_iff, funext_iff, mulVec_diagonal, apply_ite,
     diagonal_apply, ite_apply, ← transpose_nonsing_inv] using h_integral_iff
 ```
-<sub>`frag:25f13855` · L382–389 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`residueKer`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-e4c1f500), [`v_mul_inv_le_one_iff`](../../../Weil/Unramified/HeckeGL.lean/16-v_mul_inv_le_one_iff.md#frag-efa4ebf5), [`transposeGL_mem_basicDoubleCoset`](../../../Weil/Unramified/HeckeGL.lean/27-transposeGL_mem_basicDoubleCoset.md#frag-7fa13e05), [`partialCosets`](11-partialCosets-and-1-more.md#frag-eef684e7)</sub>
+<sub>`frag:25f13855` · L382–389 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`residueKer`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-e4c1f500), [`v_mul_inv_le_one_iff`](../../../Weil/Unramified/HeckeGL.lean/16-v_mul_inv_le_one_iff.md#frag-efa4ebf5), [`transposeGL_mem_basicDoubleCoset`](../../../Weil/Unramified/HeckeGL.lean/27-transposeGL_mem_basicDoubleCoset.md#frag-7fa13e05), [`partialCosets`](11-partialCosets-and-1-more.md#frag-eef684e7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: 3886b62f1ca2
 
 **Depends on:**
 - [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05) · `src/New/UpperBound/Objects/Columns.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ramifiedSourceForms`](../../Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`ramified`](../../Objects/LiftLawsModuloN.lean/18-ramified-and-1-more.md#frag-6f5ef851) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
 - [`formRepAtN`, `conjEmbedGL`](05-diagPoint-and-4-more.md#frag-1c800936)
@@ -80,7 +82,7 @@ is `1` modulo `N` at the other places of `Σ_N`. -/
 lemma mem_ramified_of_mem_ramifiedSourceForms {φ : D.SourceForm} (hφ : φ ∈ D.ramifiedSourceForms) :
     φ.val ∈ ramified (D.formRepAtN 0) := by
 ```
-<sub>`frag:4c6a7652` · L267–275 · uses [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`ramifiedSourceForms`](../../Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7), [`ramified`](../../Objects/LiftLawsModuloN.lean/18-ramified-and-1-more.md#frag-6f5ef851), [`formRepAtN`](05-diagPoint-and-4-more.md#frag-1c800936)</sub>
+<sub>`frag:4c6a7652` · L267–275 · uses [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ramifiedSourceForms`](../../Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7), [`ramified`](../../Objects/LiftLawsModuloN.lean/18-ramified-and-1-more.md#frag-6f5ef851), [`formRepAtN`](05-diagPoint-and-4-more.md#frag-1c800936)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +118,7 @@ TODO(agent): one line saying what this block is.
     D.exists_eq_sub_scalingGenerator u hφ
   exact ⟨x, hx_one, ψ, by simp [h_conj, hψ]⟩
 ```
-<sub>`frag:2b1c5646` · L277–292 · uses [`piNPlaces`](../../Objects/Columns.lean/28-piNPlaces.md#frag-83b44058), [`isSplitLevel_piNPlaces`](../../Objects/Columns.lean/30-isSplitLevel_piNPlaces.md#frag-bd5febb1), [`natCast_level_mem`](../../Objects/Columns.lean/10-embedGL_mem_supportedOn-and-2-more.md#frag-3dcdbe76), [`isScalingAt_scalingGenerator`](../../Size/ShortColumns.lean/25-isScalingAt_scalingGenerator-and-1-more.md#frag-2a6d0e9b), [`scalingGenerator`](../../Size/ShortColumns.lean/24-scalingGenerator.md#frag-28088f95), [`exists_embedGL_scalar_eq_scalarFin`](../../Objects/Columns.lean/13-exists_embedGL_scalar_eq_scalarFin.md#frag-023e819d), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) +9 more</sub>
+<sub>`frag:2b1c5646` · L277–292 · uses [`piNPlaces`](../../Objects/Columns.lean/28-piNPlaces.md#frag-83b44058), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`isSplitLevel_piNPlaces`](../../Objects/Columns.lean/30-isSplitLevel_piNPlaces.md#frag-bd5febb1), [`natCast_level_mem`](../../Objects/Columns.lean/10-embedGL_mem_supportedOn-and-2-more.md#frag-3dcdbe76), [`isScalingAt_scalingGenerator`](../../Size/ShortColumns.lean/25-isScalingAt_scalingGenerator-and-1-more.md#frag-2a6d0e9b), [`scalingGenerator`](../../Size/ShortColumns.lean/24-scalingGenerator.md#frag-28088f95), [`exists_embedGL_scalar_eq_scalarFin`](../../Objects/Columns.lean/13-exists_embedGL_scalar_eq_scalarFin.md#frag-023e819d) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

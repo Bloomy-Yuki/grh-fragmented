@@ -38,6 +38,8 @@ content_hash: 705e744ec494
 
 **Depends on:**
 - [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`, `b`, `E`, `k`, `f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`frameMass`](../FrameMass.lean/07-unitSphereMass-and-1-more.md#frag-fde3482e) · `src/New/Spanning/Unfolding/FrameMass.lean`
 - [`frameMass_pos`](../FrameMass.lean/08-unitSphereMass_pos-and-1-more.md#frag-c4742255) · `src/New/Spanning/Unfolding/FrameMass.lean`
@@ -74,7 +76,7 @@ theorem card_mul_card_classes_mul_prod_le :
           (D.filling.besselSystem v).deg ≤
       (1 + D.b⁻¹ ^ 9) * D.filling.mainSecondMoment := by
 ```
-<sub>`frag:eece59bf` · L511–520 · uses [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`frameMass`](../FrameMass.lean/07-unitSphereMass-and-1-more.md#frag-fde3482e), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049)</sub>
+<sub>`frag:eece59bf` · L511–520 · uses [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`frameMass`](../FrameMass.lean/07-unitSphereMass-and-1-more.md#frag-fde3482e), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +114,7 @@ TODO(agent): one line saying what this block is.
       rw [← D.prod_unitSphereMass_mul_div_eq]
       exact D.card_sq_mul_mass_mul_prod_le
 ```
-<sub>`frag:cfd4e507` · L522–539 · uses [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`frameMass`](../FrameMass.lean/07-unitSphereMass-and-1-more.md#frag-fde3482e), [`frameMass_pos`](../FrameMass.lean/08-unitSphereMass_pos-and-1-more.md#frag-c4742255), [`mass`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-0aedeaa9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`mass_pos`](../../../../Lib/SiegelWeil/Mass.lean/04-mass_pos.md#frag-e1afd8fd) +7 more</sub>
+<sub>`frag:cfd4e507` · L522–539 · uses [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`frameMass`](../FrameMass.lean/07-unitSphereMass-and-1-more.md#frag-fde3482e), [`frameMass_pos`](../FrameMass.lean/08-unitSphereMass_pos-and-1-more.md#frag-c4742255), [`mass`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-0aedeaa9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

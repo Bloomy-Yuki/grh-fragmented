@@ -40,6 +40,7 @@ content_hash: 44f50eab2865
 - [`partialSums`](06-partialSums.md#frag-cc725a18)
 - [`shiftDiff`](../../General/Algebra/AdicCompletion.lean/13-shiftDiff.md#frag-55be49b8) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`IsDerivedComplete.exists_apply_eq_of_approx`, `IsDerivedComplete.pi`](03-IsDerivedComplete.of_isAdicComplete-and-2-more.md#frag-71e56a5b)
+- [`IsDerivedComplete.of_retract`](04-IsDerivedComplete.of_retract.md#frag-ea06d4d7)
 
 **Used by:**
 - [`HasFlatBaseChange.isBijective_of_isReductionMod`](21-HasFlatBaseChange.isBijective_of_isReductionMod.md#frag-204097de)
@@ -138,7 +139,7 @@ TODO(agent): one line saying what this block is.
   | tmul c y => simp [τ_σ, ← map_pow]
   | add x y hx hy => rw [LinearMap.map_add, LinearMap.map_add, hx, hy, smul_add]
 ```
-<sub>`frag:2e2193c8` · L142–196 · uses [`partialSums`](06-partialSums.md#frag-cc725a18), [`shiftDiff`](../../General/Algebra/AdicCompletion.lean/13-shiftDiff.md#frag-55be49b8), [`IsDerivedComplete.exists_apply_eq_of_approx`](03-IsDerivedComplete.of_isAdicComplete-and-2-more.md#frag-71e56a5b), [`IsDerivedComplete.pi`](03-IsDerivedComplete.of_isAdicComplete-and-2-more.md#frag-160bce04), [`IsDerivedComplete`](02-IsDerivedComplete.md#frag-550e191e)</sub>
+<sub>`frag:2e2193c8` · L142–196 · uses [`partialSums`](06-partialSums.md#frag-cc725a18), [`shiftDiff`](../../General/Algebra/AdicCompletion.lean/13-shiftDiff.md#frag-55be49b8), [`IsDerivedComplete.exists_apply_eq_of_approx`](03-IsDerivedComplete.of_isAdicComplete-and-2-more.md#frag-71e56a5b), [`IsDerivedComplete.pi`](03-IsDerivedComplete.of_isAdicComplete-and-2-more.md#frag-160bce04), [`IsDerivedComplete`](02-IsDerivedComplete.md#frag-550e191e), [`IsDerivedComplete.of_retract`](04-IsDerivedComplete.of_retract.md#frag-ea06d4d7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

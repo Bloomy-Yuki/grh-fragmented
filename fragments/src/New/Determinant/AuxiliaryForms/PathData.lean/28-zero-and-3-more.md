@@ -45,6 +45,7 @@ content_hash: 79bc472347b3
 **Used by:**
 - [`isSumOfRootsOfUnity_firstPointDatum`](../GridFirstColumns.lean/16-isSumOfRootsOfUnity_firstPointDatum.md#frag-9abdb28f) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`isSumOfRootsOfUnity_turned`](../Turns.lean/19-isSumOfRootsOfUnity_turned.md#frag-0a0646f5) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`isPathDatum_firstPathDatum`](../GridFirstColumns.lean/27-isPathDatum_firstPathDatum.md#frag-aba71ddf) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 <!-- /frag:links -->
 
 <a id="frag-d58eb114"></a>

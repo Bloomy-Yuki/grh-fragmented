@@ -37,6 +37,7 @@ content_hash: eb32df6e193c
 **Source:** [`src/Lib/Adelic/QuotientMeasure/IwasawaUnfolding.lean` L592–623](../../../../../../src/Lib/Adelic/QuotientMeasure/IwasawaUnfolding.lean#L592-L623) · **File overview:** [IwasawaUnfolding.lean](README.md)
 
 **Depends on:**
+- [`_root_.Subgroup.quotMeasure`](../Basic.lean/05-_root_.Subgroup.quotMeasure.md#frag-569ff6ed) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`New.exists_equiv_prod_subgroupOf`](19-New.exists_equiv_prod_subgroupOf.md#frag-890028ea)
 - [`lintegral_orbitMeasure_lintegral`](../Basic.lean/14-lintegral_orbitMeasure_lintegral.md#frag-90e570f6) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
@@ -70,7 +71,7 @@ lemma New.ofReal_mul_lintegral_quotMeasure_tsum [IsMulRightInvariant lam]
         ∫⁻ n : N, ∑' γ : Γ, f (γ * (n * (i m * k))) ∂(Γ.subgroupOf N).quotMeasure lam =
       ∑' d : D, ∫⁻ n : N, f (i (δ d * m) * n * k) ∂lam := by
 ```
-<sub>`frag:8516bf4d` · L592–607</sub>
+<sub>`frag:8516bf4d` · L592–607 · uses [`_root_.Subgroup.quotMeasure`](../Basic.lean/05-_root_.Subgroup.quotMeasure.md#frag-569ff6ed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +106,7 @@ TODO(agent): one line saying what this block is.
       (h_conj m (fun y ↦ f (i (δ d) * y * i m * k)) (by fun_prop)).symm
     _ = ∫⁻ n : N, f (i (δ d * m) * n * k) ∂lam := by simp [mul_assoc]
 ```
-<sub>`frag:84911ca6` · L609–623 · uses [`New.exists_equiv_prod_subgroupOf`](19-New.exists_equiv_prod_subgroupOf.md#frag-890028ea), [`lintegral_orbitMeasure_lintegral`](../Basic.lean/14-lintegral_orbitMeasure_lintegral.md#frag-90e570f6)</sub>
+<sub>`frag:84911ca6` · L609–623 · uses [`New.exists_equiv_prod_subgroupOf`](19-New.exists_equiv_prod_subgroupOf.md#frag-890028ea), [`lintegral_orbitMeasure_lintegral`](../Basic.lean/14-lintegral_orbitMeasure_lintegral.md#frag-90e570f6), [`_root_.Subgroup.quotMeasure`](../Basic.lean/05-_root_.Subgroup.quotMeasure.md#frag-569ff6ed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

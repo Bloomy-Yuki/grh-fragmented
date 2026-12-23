@@ -39,6 +39,7 @@ content_hash: 292a9815165e
 **Depends on:**
 - [`PrimeSevenModEight`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/28-multiSeriesRing.md#frag-4926773d) · `src/Lib/CM/Integrality/LogTheta.lean`
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`taylorVia`, `linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`translatedY`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce) · `src/Lib/CM/Sigma/Basic.lean`
 - [`exists_monomial_max_norm_coeff`](02-exists_monomial_max_norm_coeff.md#frag-de9d2d15)
@@ -72,7 +73,7 @@ lemma exists_norm_coeff_le_norm_coeff_prod_pow {I σ : Type} [Fintype I] [Fintyp
   obtain ⟨G, rfl⟩ := C.mem_multiSeriesRing_iff.1 hg
   simpa only [mul_one] using he G
 ```
-<sub>`frag:b8f609ca` · L244–256 · uses [`PrimeSevenModEight`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/28-multiSeriesRing.md#frag-4926773d), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`exists_monomial_max_norm_coeff`](02-exists_monomial_max_norm_coeff.md#frag-de9d2d15), [`hasSubst_translatedY_subst`](../../../../Lib/CM/Integrality/LogTheta.lean/27-constantCoeff_translatedY_subst_linearSeries-and-1-more.md#frag-701178df), [`mem_multiSeriesRing_iff`](../../../../Lib/CM/Integrality/LogTheta.lean/29-mem_multiSeriesRing_iff-and-2-more.md#frag-a1949c45)</sub>
+<sub>`frag:b8f609ca` · L244–256 · uses [`PrimeSevenModEight`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`multiSeriesRing`](../../../../Lib/CM/Integrality/LogTheta.lean/28-multiSeriesRing.md#frag-4926773d), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`exists_monomial_max_norm_coeff`](02-exists_monomial_max_norm_coeff.md#frag-de9d2d15), [`hasSubst_translatedY_subst`](../../../../Lib/CM/Integrality/LogTheta.lean/27-constantCoeff_translatedY_subst_linearSeries-and-1-more.md#frag-701178df) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

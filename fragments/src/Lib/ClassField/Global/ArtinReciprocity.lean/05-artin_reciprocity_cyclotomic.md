@@ -54,6 +54,7 @@ content_hash: e2bd2853fae7
 - [`QZ`](../../GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`artinAt`](../../Local/ArtinMap.lean/05-artinAt.md#frag-f09a1377) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`algebraMap_ringOfIntegers_mem`](../../Places/ValuationSubrings.lean/02-algebraMap_ringOfIntegers_mem.md#frag-e3147c0d) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
+- [`IsUniformiser.valuationVia_lt_one`](../../Places/LocalFields.lean/06-IsUniformiser.valuationVia_lt_one-and-1-more.md#frag-12ee03bd) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`abelianLift_artinAt_eq_toHom_iff_of_tame`](04-abelianLift_artinAt_eq_toHom_iff_of_tame.md#frag-aa261689)
 - [`cyclotomicCharMod_eq_one_of_mem_inertiaGroup`](../../Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-592c6727) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`abelianLift_artinMap_eq_finprod`](../ArtinMap.lean/10-abelianLift_artinMap_eq_finprod.md#frag-3dff3dfa) · `src/Lib/ClassField/Global/ArtinMap.lean`
@@ -63,6 +64,9 @@ content_hash: e2bd2853fae7
 - [`map_adeleNorm_principalIdele`](../AlbertBrauerHasseNoether.lean/17-map_adeleNorm_principalIdele.md#frag-6ffe18d1) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`artinMap_map_adeleNorm`](../ArtinMap.lean/13-artinMap_map_adeleNorm.md#frag-702e4011) · `src/Lib/ClassField/Global/ArtinMap.lean`
 - [`map_eq_one_iff_pos`](03-map_eq_one_iff_pos.md#frag-8892dcb6)
+- [`valuationVia_eq_one_iff`](../../Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-7fa3b1a4) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
+- [`abelianLift_artinAt_of_inertiaGroup_le_ker`](../ArtinMap.lean/08-abelianLift_artinAt_of_inertiaGroup_le_ker.md#frag-f5e2ca26) · `src/Lib/ClassField/Global/ArtinMap.lean`
+- [`IsFrob.cyclotomicCharMod_eq`](../../Places/DecompositionCyclotomic.lean/12-IsFrob.cyclotomicCharMod_eq.md#frag-9676c5c1) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 
 **Used by:**
 - [`exists_reciprocity_character`](08-exists_reciprocity_character.md#frag-3066efb3)
@@ -187,7 +191,7 @@ TODO(agent): one line saying what this block is.
   have h_comap : (comap res ξ).val g = ξ.val (res g) := rfl
   simpa [F, h_res, ← hg, h_comap] using h_law
 ```
-<sub>`frag:5a5079a4` · L193–272 · uses [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QZChar.ker`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0), [`cycloGalGroup`](../../Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298), [`New.QZChar.exists_ker_eq_of_isCyclic`](../../GaloisCohomology/ShapiroCorestriction.lean/04-New.QZChar.exists_ker_eq_of_isCyclic.md#frag-7fb321ef), [`isOpen_ker_cyclotomicCharMod`](../../Places/DecompositionCyclotomic.lean/20-isOpen_ker_cyclotomicCharMod.md#frag-406d6e8a), [`exists_rat_place_of_prime`](../../Places/ValuationSubrings.lean/17-exists_rat_place_of_prime.md#frag-642d6fe0), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +26 more</sub>
+<sub>`frag:5a5079a4` · L193–272 · uses [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QZChar.ker`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0), [`cycloGalGroup`](../../Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-f4a45298), [`New.QZChar.exists_ker_eq_of_isCyclic`](../../GaloisCohomology/ShapiroCorestriction.lean/04-New.QZChar.exists_ker_eq_of_isCyclic.md#frag-7fb321ef), [`isOpen_ker_cyclotomicCharMod`](../../Places/DecompositionCyclotomic.lean/20-isOpen_ker_cyclotomicCharMod.md#frag-406d6e8a), [`exists_rat_place_of_prime`](../../Places/ValuationSubrings.lean/17-exists_rat_place_of_prime.md#frag-642d6fe0), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +30 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

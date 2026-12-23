@@ -38,6 +38,8 @@ content_hash: 303714e3dbb8
 **Depends on:**
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`lastPathColumns`](../LastPath.lean/12-lastPathColumns-and-1-more.md#frag-95648e61) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`columnsY`](../../../UpperBound/Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d) · `src/New/UpperBound/Objects/Weights.lean`
 - [`exists_isDualPairing_of_isHCParam`](../../../../Lib/GLn/Dual.lean/41-exists_isDualPairing_of_isHCParam.md#frag-c73ab962) · `src/Lib/GLn/Dual.lean`
@@ -46,8 +48,11 @@ content_hash: 303714e3dbb8
 
 **Used by:**
 - [`weylNormSq_le_of_dualPairing`](18-weylNormSq_le_of_dualPairing.md#frag-b8854393)
-- [`lastPathDelta`](19-lastPathDelta-and-1-more.md#frag-66559ec2)
-- [`integral_lastPathConjDelta_mul`](22-integral_lastPathConjDelta_mul.md#frag-c2b8d46b)
+- [`lastPathDelta`, `lastPathConjDelta`](19-lastPathDelta-and-1-more.md#frag-66559ec2)
+- [`lastPathToAlgForm_lastPathConjDelta`](20-lastPathToAlgForm_lastPathConjDelta.md#frag-173f4c7c)
+- [`fixedByOuterLevels_lastPathConjDelta`](21-fixedByOuterLevels_lastPathConjDelta.md#frag-ec516b1c)
+- [`integral_lastPathConjDelta_mul`](22-integral_lastPathConjDelta_mul.md#frag-1f4ba954)
+- [`weylNormSq_lastPathConjDelta_le`](24-weylNormSq_lastPathConjDelta_le.md#frag-73242c4e)
 - [`exists_dualPairing_eq_mul_lastPathPeriod`](25-exists_dualPairing_eq_mul_lastPathPeriod.md#frag-f53e87a6)
 - [`exists_lowerChain_integral_and_weylNormSq_le`](26-exists_lowerChain_integral_and_weylNormSq_le.md#frag-0f4792eb)
 - [`isDualPairing_dualPairing`](14-isDualPairing_dualPairing.md#frag-856d8fb8)
@@ -68,7 +73,7 @@ TODO(agent): one line saying what this block is.
 /-- The space of values of the algebraic forms on `Y_m` of the dual weight. -/
 abbrev DualVector : Type := WeylIndex (D.Y D.m) (D.lastPathColumns false) → ℂ
 ```
-<sub>`frag:ce061f77` · L450–453 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`lastPathColumns`](../LastPath.lean/12-lastPathColumns-and-1-more.md#frag-95648e61)</sub>
+<sub>`frag:ce061f77` · L450–453 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`lastPathColumns`](../LastPath.lean/12-lastPathColumns-and-1-more.md#frag-95648e61)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +99,7 @@ def dualPairing : Matrix (WeylIndex (D.Y D.m) (D.lastPathColumns false))
   (exists_isDualPairing_of_isHCParam D.isHCParam_paramY
     (D.isHCParam_lastPathColumns false zero_le)).choose
 ```
-<sub>`frag:daeda20d` · L456–461 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`lastPathColumns`](../LastPath.lean/12-lastPathColumns-and-1-more.md#frag-95648e61), [`columnsY`](../../../UpperBound/Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d), [`exists_isDualPairing_of_isHCParam`](../../../../Lib/GLn/Dual.lean/41-exists_isDualPairing_of_isHCParam.md#frag-c73ab962), [`isHCParam_paramY`](../../../UpperBound/Objects/Rows.lean/30-isHCParam_paramY.md#frag-ebb8131d), [`isHCParam_lastPathColumns`](../LastPath.lean/13-isLiftWeight_lastPathColumns-and-2-more.md#frag-e3b15734)</sub>
+<sub>`frag:daeda20d` · L456–461 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`lastPathColumns`](../LastPath.lean/12-lastPathColumns-and-1-more.md#frag-95648e61), [`columnsY`](../../../UpperBound/Objects/Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d), [`exists_isDualPairing_of_isHCParam`](../../../../Lib/GLn/Dual.lean/41-exists_isDualPairing_of_isHCParam.md#frag-c73ab962), [`isHCParam_paramY`](../../../UpperBound/Objects/Rows.lean/30-isHCParam_paramY.md#frag-ebb8131d) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -48,6 +48,7 @@ content_hash: f6634f52bb43
 - [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`New.Weight.baseChange`](09-New.Weight.baseChange.md#frag-8f915444)
 - [`twistedNorm`](../Defs.lean/02-twistedNorm.md#frag-36398821) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
+- [`Space.weightRep`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`bijective_pow_of_ne_one_of_prime_finrank`](../Defs.lean/13-bijective_pow_of_ne_one_of_prime_finrank.md#frag-c8c87dca) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 - [`New.weylRep`](../../../GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 - [`stdSpace_weightRep_apply`](../../../GLn/SchurModule/SchurNorm.lean/12-stdSpace_weightRep_apply.md#frag-315dcef6) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
@@ -88,7 +89,7 @@ lemma New.exists_trace_mul_weightRep_eq_of_twistedNorm_eq [DecidableEq n] (hσ :
         (s * ρ δ).trace ℂ (WeylIndex n κ.baseChange.fst → ℂ) =
           ((stdSpace E n).weightRep κ.fst κ.snd γ).trace ℂ (WeylIndex n κ.fst → ℂ) := by
 ```
-<sub>`frag:191e43d4` · L351–370 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`CMTypeOver`](../CommutingHeckeFamilies.lean/03-CMTypeOver.md#frag-3c216c64), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`map`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214), [`map_star_CM`](../../../Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-0d27e464), [`U.mapEnd`](../Defs.lean/04-IsTameAtLevel-and-2-more.md#frag-68ba8c56), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +3 more</sub>
+<sub>`frag:191e43d4` · L351–370 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`CMTypeOver`](../CommutingHeckeFamilies.lean/03-CMTypeOver.md#frag-3c216c64), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`map`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-6c118214), [`map_star_CM`](../../../Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-0d27e464), [`U.mapEnd`](../Defs.lean/04-IsTameAtLevel-and-2-more.md#frag-68ba8c56), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -192,7 +193,7 @@ TODO(agent): one line saying what this block is.
 
 end BaseChangeWeight
 ```
-<sub>`frag:4011d192` · L372–455 · uses [`bijective_pow_of_ne_one_of_prime_finrank`](../Defs.lean/13-bijective_pow_of_ne_one_of_prime_finrank.md#frag-c8c87dca), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`New.Weight.baseChange`](09-New.Weight.baseChange.md#frag-8f915444), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`New.weylRep`](../../../GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace_weightRep_apply`](../../../GLn/SchurModule/SchurNorm.lean/12-stdSpace_weightRep_apply.md#frag-315dcef6), [`schur_apply_eq_prod`](../../../GLn/SchurModule/SchurMatrix.lean/27-schur_apply_eq_prod.md#frag-207186ed) +4 more</sub>
+<sub>`frag:4011d192` · L372–455 · uses [`bijective_pow_of_ne_one_of_prime_finrank`](../Defs.lean/13-bijective_pow_of_ne_one_of_prime_finrank.md#frag-c8c87dca), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`New.Weight.baseChange`](09-New.Weight.baseChange.md#frag-8f915444), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`New.weylRep`](../../../GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace_weightRep_apply`](../../../GLn/SchurModule/SchurNorm.lean/12-stdSpace_weightRep_apply.md#frag-315dcef6), [`schur_apply_eq_prod`](../../../GLn/SchurModule/SchurMatrix.lean/27-schur_apply_eq_prod.md#frag-207186ed) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

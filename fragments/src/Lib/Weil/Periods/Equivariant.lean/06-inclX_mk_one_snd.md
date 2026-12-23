@@ -38,6 +38,8 @@ content_hash: d56ab43c3f16
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.isEmbedding_ratCoordMatrix`](../Grading.lean/14-Space.isEmbedding_ratCoordMatrix-and-2-more.md#frag-b9d1ca00) · `src/Lib/Weil/Periods/Grading.lean`
 - [`inclX_inr`, `ratCoordMatrixFin_inclXFin`](../Grading.lean/45-ratCoordMatrixFin_inclXFin-and-1-more.md#frag-e6090eb7) · `src/Lib/Weil/Periods/Grading.lean`
 - [`ratCoordMatrix_inr`](../Grading.lean/42-ratCoordMatrix_inr.md#frag-f97ddbeb) · `src/Lib/Weil/Periods/Grading.lean`
@@ -68,7 +70,7 @@ lemma inclX_mk_one_snd (a : G E (1 : X → ℤˣ)) : Y.inclX (1, a.2) = (1, (Y.i
   obtain ⟨x | k, rfl⟩ := Y.indexEquiv.surjective i <;>
     obtain ⟨y | l, rfl⟩ := Y.indexEquiv.surjective j <;> simp [one_apply, apply_ite]
 ```
-<sub>`frag:f9d33aed` · L107–115 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0), [`Space.isEmbedding_ratCoordMatrix`](../Grading.lean/14-Space.isEmbedding_ratCoordMatrix-and-2-more.md#frag-b9d1ca00), [`inclX_inr`](../Grading.lean/45-ratCoordMatrixFin_inclXFin-and-1-more.md#frag-e6090eb7), [`ratCoordMatrix_inr`](../Grading.lean/42-ratCoordMatrix_inr.md#frag-f97ddbeb), [`ratCoordMatrixFin_inclXFin`](../Grading.lean/45-ratCoordMatrixFin_inclXFin-and-1-more.md#frag-fc501482), [`ratCoordMatrixFin_snd`](../Grading.lean/41-ratCoordMatrix_eq-and-1-more.md#frag-3e1a3dd7), [`ratCoordMatrix_inclX`](../Grading.lean/08-ratCoordMatrix_inclX.md#frag-07a2f4e0)</sub>
+<sub>`frag:f9d33aed` · L107–115 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`inclX`](../Grading.lean/07-inclX.md#frag-f731f0c0), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.isEmbedding_ratCoordMatrix`](../Grading.lean/14-Space.isEmbedding_ratCoordMatrix-and-2-more.md#frag-b9d1ca00), [`inclX_inr`](../Grading.lean/45-ratCoordMatrixFin_inclXFin-and-1-more.md#frag-e6090eb7), [`ratCoordMatrix_inr`](../Grading.lean/42-ratCoordMatrix_inr.md#frag-f97ddbeb), [`ratCoordMatrixFin_inclXFin`](../Grading.lean/45-ratCoordMatrixFin_inclXFin-and-1-more.md#frag-fc501482) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

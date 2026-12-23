@@ -37,6 +37,7 @@ content_hash: 18974dc5cc1e
 
 **Depends on:**
 - [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4)
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
 - [`New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanProjective`](../CocycleCounts.lean/12-New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanPro.md#frag-4d39e35a) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
@@ -45,6 +46,7 @@ content_hash: 18974dc5cc1e
 - [`New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_hasFewCocycles`](../CocycleCounts.lean/19-New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_h.md#frag-6376e704) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
 - [`New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central`](../CocycleCounts.lean/22-New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central.md#frag-c8a03a7c) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
 - [`exists_card_cocycles_le`](../Relations.lean/21-exists_card_cocycles_le.md#frag-04aae6bf) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
+- [`exists_hasFewCocycles_torsion`](../RelationsModL.lean/15-exists_hasFewCocycles_torsion.md#frag-a5df670e) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
 - [`card_mul_pow_le`](../SelmerRelations.lean/03-card_mul_pow_le.md#frag-399570b6) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
 - [`card_relations_ge`](../SelmerRelations.lean/10-card_relations_ge.md#frag-6ac059b1) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
 - [`hasFewCocycles_of_isShortExact`](11-hasFewCocycles_of_isShortExact.md#frag-b26827b8)
@@ -63,7 +65,7 @@ content_hash: 18974dc5cc1e
 abbrev HasFewCocycles (k : ℕ) : Prop :=
   Nat.card (V.trivialisedCocycles X I) ∈ Ioc 0 (Nat.card V ^ k)
 ```
-<sub>`frag:520639d9` · L79–81 · uses [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4)</sub>
+<sub>`frag:520639d9` · L79–81 · uses [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -101,7 +101,7 @@ TODO(agent): one line saying what this block is.
   have h_unit : IsUnit (u (i, j) A t) := hu_unit (i, j) A t (by tauto)
   rw [← h_unit.mul_right_inj, ← h_val, ← mul_assoc, ← h_val, L'.transition_self i A t hi, mul_one]
 ```
-<sub>`frag:6e997598` · L196–208 · uses [`IsLinearSystem.ext_of_transition_eq_mul`](../../General/Geometry/ProjectiveSpace.lean/14-IsLinearSystem.ext_of_transition_eq_mul.md#frag-f7b77d19), [`IsLinearSystem.pull`](../../General/Geometry/ProjectiveSpace.lean/16-IsLinearSystem.pull.md#frag-a38d80e7), [`pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`coordSection`](03-IsSectionLift-and-2-more.md#frag-c866a1c5), [`H0_smul`](06-H0_smul-and-1-more.md#frag-4ad33df7), [`coordSection_val`](04-coordSection_val-and-1-more.md#frag-75e6ecfd)</sub>
+<sub>`frag:6e997598` · L196–208 · uses [`IsLinearSystem.ext_of_transition_eq_mul`](../../General/Geometry/ProjectiveSpace.lean/14-IsLinearSystem.ext_of_transition_eq_mul.md#frag-f7b77d19), [`IsLinearSystem.pull`](../../General/Geometry/ProjectiveSpace.lean/16-IsLinearSystem.pull.md#frag-a38d80e7), [`IsLinearSystem`](../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`coordSection`](03-IsSectionLift-and-2-more.md#frag-c866a1c5), [`H0_smul`](06-H0_smul-and-1-more.md#frag-4ad33df7), [`coordSection_val`](04-coordSection_val-and-1-more.md#frag-75e6ecfd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

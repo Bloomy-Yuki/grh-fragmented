@@ -38,6 +38,7 @@ content_hash: b52d5778f071
 **Depends on:**
 - [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`LocInt`, `LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stdLevel.reduceAt`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`reduceGL`](04-reduceGL.md#frag-c9a9dd7f)
@@ -71,7 +72,7 @@ lemma stdLevel.reduceAt_eq_of_atPlace {k : stdLevel E n} {t : GL n (LocInt w)}
       ⟨GeneralLinearGroup.map (LocInt w).subtype t, t, rfl⟩ := Subtype.ext h_atPlace
   exact congrArg reduceGL h_comp
 ```
-<sub>`frag:1284afdb` · L239–249 · uses [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`LocInt`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`stdLevel.reduceAt`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`reduceGL`](04-reduceGL.md#frag-c9a9dd7f)</sub>
+<sub>`frag:1284afdb` · L239–249 · uses [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`LocInt`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`stdLevel.reduceAt`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`reduceGL`](04-reduceGL.md#frag-c9a9dd7f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

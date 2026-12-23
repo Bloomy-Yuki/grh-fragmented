@@ -41,6 +41,7 @@ content_hash: cdfcd5b2de93
 
 **Used by:**
 - [`IntegralFrame.stdDatum_blocks`](23-IntegralFrame.stdDatum_blocks.md#frag-e75c9b71)
+- [`ReadsAt.homSlice_localDatum`](26-ReadsAt.homSlice_localDatum.md#frag-1428af14)
 <!-- /frag:links -->
 
 <a id="frag-ceee1d87"></a>

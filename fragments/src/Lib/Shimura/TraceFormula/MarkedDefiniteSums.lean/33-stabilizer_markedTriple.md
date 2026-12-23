@@ -103,7 +103,7 @@ TODO(agent): one line saying what this block is.
     rw [ratConj_eigenReflection, ← h_comm]
   exact hN.2 h_sign h_mem h_fix
 ```
-<sub>`frag:64c40908` · L548–554 · uses [`smul_markedTriple`](21-markedTriple_out-and-4-more.md#frag-c1c38a6a), [`markedTriple_eq_iff`](21-markedTriple_out-and-4-more.md#frag-439dad5f), [`toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`ratConj`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-d967a0a8), [`eigenReflection`](../../HeckeTower/HeckeData.lean/17-eigenReflection.md#frag-f446773c), [`ratConj_eigenReflection`](../../Transfer/MarkedPairs.lean/02-ratConj_eigenReflection-and-1-more.md#frag-e39a8230)</sub>
+<sub>`frag:64c40908` · L548–554 · uses [`smul_markedTriple`](21-markedTriple_out-and-4-more.md#frag-c1c38a6a), [`markedTriple_eq_iff`](21-markedTriple_out-and-4-more.md#frag-439dad5f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`ratConj`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-d967a0a8), [`eigenReflection`](../../HeckeTower/HeckeData.lean/17-eigenReflection.md#frag-f446773c), [`ratConj_eigenReflection`](../../Transfer/MarkedPairs.lean/02-ratConj_eigenReflection-and-1-more.md#frag-e39a8230)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,7 @@ $$K=\mathbb Q(i\sqrt d)\subset\mathbb C,\qquad q_2=(q_0d)^{s+6}.$$
 
 **Depends on:**
 - [`QuadField`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
+- [`New.Parameters`](02-New.Parameters.md#frag-672c2ade)
 
 **Used by:**
 - [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22) · `src/New/Derivatives/Field/ChosenPlaces.lean`
@@ -87,8 +88,10 @@ $$K=\mathbb Q(i\sqrt d)\subset\mathbb C,\qquad q_2=(q_0d)^{s+6}.$$
 - [`exists_rational_translate_eq`](../../../Derivatives/Vacuum/IntegralVacuum.lean/29-exists_rational_translate_eq.md#frag-3a3ea6a5) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`IsThetaProduct.isJetConjugate_of_map_taylorAtZero_eq`](../../../Derivatives/Vacuum/IntegralVacuum.lean/30-IsThetaProduct.isJetConjugate_of_map_taylorAtZero_eq.md#frag-b3d5e14b) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`exists_isJetConjugate_translates`](../../../Derivatives/Vacuum/IntegralVacuum.lean/31-exists_isJetConjugate_translates.md#frag-14353990) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
-- [`integralAfter.stdLattice_le`](../../../Derivatives/Vacuum/JetIntegrality.lean/09-integralAfter.stdLattice_le-and-2-more.md#frag-9e7753fe) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
-- [`mulVec_mem_integralAfter`](../../../Derivatives/Vacuum/JetIntegrality.lean/11-mulVec_mem_integralAfter.md#frag-a73cf396) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
+- [`integralAfter.stdLattice_le`, `smul_mem_standardData_of_norm_le_one`, `finHeisenbergOp_intVacuum_mem_standardData`](../../../Derivatives/Vacuum/JetIntegrality.lean/09-integralAfter.stdLattice_le-and-2-more.md#frag-9e7753fe) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
+- [`finHeisenbergOp_mem_standardData`](../../../Derivatives/Vacuum/JetIntegrality.lean/10-finHeisenbergOp_mem_standardData.md#frag-c50b8a82) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
+- [`mulVec_mem_integralAfter`](../../../Derivatives/Vacuum/JetIntegrality.lean/11-mulVec_mem_integralAfter.md#frag-b06d0be1) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
+- [`omega_mem_standardData`](../../../Derivatives/Vacuum/JetIntegrality.lean/13-omega_mem_standardData.md#frag-215a4076) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
 - [`norm_periodFactor_mul_daggerForms_le_one`](../../../Derivatives/Vacuum/Scale.lean/06-norm_periodFactor_mul_daggerForms_le_one.md#frag-7fc545b4) · `src/New/Derivatives/Vacuum/Scale.lean`
 - [`trace_coeff_cyclotomicQuotient_div_mul_pow`](../../../Derivatives/Vacuum/ShortVectors.lean/16-trace_coeff_cyclotomicQuotient_div_mul_pow.md#frag-7b177fc3) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 - [`isCoprime_of_pow_add_conj_pow_eq`](../../../Derivatives/Vacuum/ShortVectors.lean/21-isCoprime_of_pow_add_conj_pow_eq.md#frag-43101de5) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
@@ -196,7 +199,7 @@ Definition of $K$.
 /-- The imaginary quadratic field K = ℚ(i√d), as a subfield of ℂ. -/
 abbrev K : IntermediateField ℚ ℂ := QuadField P.d
 ```
-<sub>`frag:ae0a4037` · L188–191 · uses [`QuadField`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78)</sub>
+<sub>`frag:ae0a4037` · L188–191 · uses [`QuadField`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -217,7 +220,7 @@ modulo its square. -/
 def q₂ : ℕ := (P.q₀ * P.d) ^ (s + 6)
   deriving NeZero
 ```
-<sub>`frag:8d942567` · L194–197</sub>
+<sub>`frag:8d942567` · L194–197 · uses [`New.Parameters`](02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

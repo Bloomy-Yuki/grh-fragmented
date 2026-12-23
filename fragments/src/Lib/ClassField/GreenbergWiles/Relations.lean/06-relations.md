@@ -37,7 +37,10 @@ content_hash: 668b80d64358
 
 **Depends on:**
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsRelation`](05-IsRelation.md#frag-56dd6625)
+- [`RelationSetting`](03-RelationSetting.md#frag-4b97ca99)
 
 **Used by:**
 - [`mem_relations`](07-mem_relations.md#frag-aa2cb9c4)
@@ -46,6 +49,11 @@ content_hash: 668b80d64358
 - [`exists_card_cocycles_le`](21-exists_card_cocycles_le.md#frag-0b7593da)
 - [`reductions`](../RelationsModL.lean/03-reductions-and-1-more.md#frag-1f6e0647) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
 - [`pow_le_card_reductions_mul`](../RelationsModL.lean/05-pow_le_card_reductions_mul.md#frag-571a85d7) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
+- [`IsKummerMap`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/28-IsKummerMap.md#frag-00df526d) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
+- [`exists_apply_toGalPlus_eq_ofZMod`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/42-exists_apply_toGalPlus_eq_ofZMod.md#frag-2d67eb02) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
+- [`card_reductions_le`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/44-card_reductions_le.md#frag-857f39af) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
+- [`dualSelmer`](../../../../New/Congruences/Selmer/Count.lean/13-dualSelmer.md#frag-4fc06fe7) · `src/New/Congruences/Selmer/Count.lean`
+- [`exists_length_cocycles_le`](../../../../New/Congruences/Selmer/Count.lean/16-exists_length_cocycles_le.md#frag-06c84d5c) · `src/New/Congruences/Selmer/Count.lean`
 <!-- /frag:links -->
 
 <a id="frag-68488549"></a>
@@ -93,7 +101,7 @@ def relations (T : Finset (FinPlace K)) : Submodule R (Gal(Ω/K) → CharacterMo
       sum_eq_zero := fun p hp hT z hz ↦ by
         simpa using hy.sum_eq_zero p hp hT (r • z) (Submodule.smul_mem _ r hz) }
 ```
-<sub>`frag:68488549` · L147–181 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsRelation`](05-IsRelation.md#frag-56dd6625)</sub>
+<sub>`frag:68488549` · L147–181 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsRelation`](05-IsRelation.md#frag-56dd6625), [`RelationSetting`](03-RelationSetting.md#frag-4b97ca99)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

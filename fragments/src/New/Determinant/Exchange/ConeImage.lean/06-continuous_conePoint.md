@@ -38,6 +38,8 @@ content_hash: c68ae9d5f971
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`conePoint`](04-maxCompactInf-and-1-more.md#frag-25d1d2d5)
+- [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`New.maxCompact`](../../../../Lib/Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 
 **Used by:**
@@ -61,7 +63,7 @@ lemma continuous_conePoint : Continuous (conePoint X) := by
   simp only [conePoint, mulVec, dotProduct, Pi.smul_apply]
   fun_prop
 ```
-<sub>`frag:9a98b240` · L107–113 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`conePoint`](04-maxCompactInf-and-1-more.md#frag-25d1d2d5), [`New.maxCompact`](../../../../Lib/Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37)</sub>
+<sub>`frag:9a98b240` · L107–113 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`conePoint`](04-maxCompactInf-and-1-more.md#frag-25d1d2d5), [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`New.maxCompact`](../../../../Lib/Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

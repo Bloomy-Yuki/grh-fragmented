@@ -37,6 +37,8 @@ content_hash: b67b27a8226b
 
 **Depends on:**
 - [`jetSize`, `M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-1545fcc8) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`bigOmega`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-85c1d2ed) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd) · `src/New/Reduction/Data/Magnitudes.lean`
 
@@ -63,7 +65,7 @@ lemma jetSize_le_add {l r e : ℕ} (hl : l ≤ r + e) :
     D.jetSize l ≤
       D.jetSize r + (Real.log (↑(r + e) + 1) + Real.log (D.M / P.bigOmega D.towerExp)) * e := by
 ```
-<sub>`frag:500f7a20` · L240–247 · uses [`jetSize`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-1545fcc8), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`bigOmega`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-85c1d2ed)</sub>
+<sub>`frag:500f7a20` · L240–247 · uses [`jetSize`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-1545fcc8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`bigOmega`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-85c1d2ed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +97,7 @@ TODO(agent): one line saying what this block is.
   rw [jetSize, jetSize]
   linarith
 ```
-<sub>`frag:96c57185` · L249–260 · uses [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`bigOmega`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-85c1d2ed), [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd), [`jetSize`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-1545fcc8)</sub>
+<sub>`frag:96c57185` · L249–260 · uses [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`bigOmega`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-85c1d2ed), [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd), [`jetSize`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-1545fcc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

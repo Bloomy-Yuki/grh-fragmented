@@ -44,6 +44,7 @@ content_hash: f813f0156ce5
 - [`stdAddChar`](../AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`mul_quotMean_translate`](../../../General/Analysis/FourierTransforms.lean/08-mul_quotMean_translate.md#frag-13d65d54) · `src/Lib/General/Analysis/FourierTransforms.lean`
 - [`isDualFamily_ratAdeles`](21-isDualFamily_ratAdeles.md#frag-12728dca)
+- [`IsContPeriodic.integrable_out`](../../QuotientMeasure/Basic.lean/38-IsContPeriodic.integrable_out-and-1-more.md#frag-bda0be9d) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
 - [`IsDualFamily.integral_mul_le_of_sum_norm_le`](29-IsDualFamily.integral_mul_le_of_sum_norm_le.md#frag-7c98ea19)
@@ -125,7 +126,7 @@ TODO(agent): one line saying what this block is.
   rw [integral_integral_swap h_int]
   simp only [integral_mul_const, h_shift]
 ```
-<sub>`frag:5e6840b9` · L602–618 · uses [`𝔸`](../Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`stdAddChar`](../AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801), [`toAdele`](../Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`quotMean`](../../QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`ratAdeles`](../AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-f5e63ad5), [`IsContPeriodic`](../../QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-3d297cda), [`mul_quotMean_translate`](../../../General/Analysis/FourierTransforms.lean/08-mul_quotMean_translate.md#frag-13d65d54), [`isDualFamily_ratAdeles`](21-isDualFamily_ratAdeles.md#frag-12728dca)</sub>
+<sub>`frag:5e6840b9` · L602–618 · uses [`𝔸`](../Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`stdAddChar`](../AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801), [`toAdele`](../Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`quotMean`](../../QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`ratAdeles`](../AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-f5e63ad5), [`IsContPeriodic`](../../QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-3d297cda), [`mul_quotMean_translate`](../../../General/Analysis/FourierTransforms.lean/08-mul_quotMean_translate.md#frag-13d65d54), [`isDualFamily_ratAdeles`](21-isDualFamily_ratAdeles.md#frag-12728dca) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

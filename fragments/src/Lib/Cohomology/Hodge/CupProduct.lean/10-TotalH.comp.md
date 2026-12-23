@@ -37,6 +37,7 @@ content_hash: 869ef540916c
 
 **Depends on:**
 - [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2)
+- [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
@@ -135,7 +136,7 @@ def TotalH.comp : TotalH M N →+ TotalH N F →+ TotalH M F :=
         ((bilinearComp M N F a b (a + b) rfl).compr₂
           (DirectSum.of (H M F) (a + b))).flip).flip)).choose
 ```
-<sub>`frag:0855caa8` · L140–149 · uses [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b)</sub>
+<sub>`frag:0855caa8` · L140–149 · uses [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

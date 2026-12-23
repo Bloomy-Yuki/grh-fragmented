@@ -44,6 +44,7 @@ content_hash: a8baad7548f3
 **Used by:**
 - [`IsBoundedMeasurable.integral_smul_convolve`](17-IsBoundedMeasurable.integral_smul_convolve-and-1-more.md#frag-b482c09e)
 - [`IsBoundedMeasurable.lintegral_sq_convolve_convolve_le`](29-IsBoundedMeasurable.lintegral_sq_convolve_convolve_le.md#frag-7b9a2df6)
+- [`exists_derivative_kernels`](../../../../New/Spanning/Bessel/SchurBound.lean/07-exists_derivative_kernels.md#frag-35bcd227) · `src/New/Spanning/Bessel/SchurBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-122a3e05"></a>

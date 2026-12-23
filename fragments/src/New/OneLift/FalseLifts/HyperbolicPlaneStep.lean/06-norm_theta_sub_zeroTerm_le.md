@@ -38,14 +38,19 @@ content_hash: c342307e0a69
 
 **Depends on:**
 - [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`, `ϱ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`homSource`](../../../../Lib/Weil/DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`kAdelic`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`IsContPeriodic`, `quotMean`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-3d297cda) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`ratVectors`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-87d6e1b8) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
+- [`zeroTerm_apply`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/05-zeroTerm_apply-and-2-more.md#frag-63a78822) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`IsContPeriodic.integrable_out`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/38-IsContPeriodic.integrable_out-and-1-more.md#frag-bda0be9d) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`norm_quotMean_le`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/35-norm_quotMean_le-and-2-more.md#frag-b07e5ef3) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
+- [`isContPeriodic_along_k`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/02-isContPeriodic_along_k.md#frag-d7a18b22) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 
 **Used by:**
 - [`exists_norm_theta_sub_zeroTerm_le`](10-exists_norm_theta_sub_zeroTerm_le.md#frag-beca78fc)
@@ -69,7 +74,7 @@ lemma norm_theta_sub_zeroTerm_le (D : W'.Splitting W Unit) {φ : 𝒮 (W'.hom V)
       θ (W'.hom V) (ϱ (W'.hom V) ((D.homSource V).kAdelic *ᵥ b) φ)‖ ≤ B) :
     ‖(θ (W'.hom V) - θ (W.hom V) ∘L (D.homSource V).zeroTerm) φ‖ ≤ B := by
 ```
-<sub>`frag:d7ac81c1` · L163–170 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`ϱ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`homSource`](../../../../Lib/Weil/DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809)</sub>
+<sub>`frag:d7ac81c1` · L163–170 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`ϱ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`homSource`](../../../../Lib/Weil/DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +102,7 @@ TODO(agent): one line saying what this block is.
     simp [quotMean, integral_sub, zeroTerm_apply, h_periodic.integrable_out]
   simpa only [h_mean] using norm_quotMean_le _ h_diff
 ```
-<sub>`frag:22a40334` · L172–179 · uses [`IsContPeriodic`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-3d297cda), [`ratVectors`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-87d6e1b8), [`homSource`](../../../../Lib/Weil/DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809), [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`quotMean`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`ϱ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`norm_quotMean_le`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/35-norm_quotMean_le-and-2-more.md#frag-b07e5ef3)</sub>
+<sub>`frag:22a40334` · L172–179 · uses [`IsContPeriodic`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-3d297cda), [`ratVectors`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-87d6e1b8), [`homSource`](../../../../Lib/Weil/DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`quotMean`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`ϱ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

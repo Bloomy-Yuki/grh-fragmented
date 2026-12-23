@@ -43,6 +43,7 @@ content_hash: c350aa97e98b
 - [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`placeOver`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`FinPlace.isPlaceOver_placeOver`](../../../ClassField/Places/ValuationSubrings.lean/11-FinPlace.isPlaceOver_placeOver.md#frag-a058cfc1) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
+- [`IsLocalGalois.exists_inertia_smul_eq_of_pow_eq`](../../../ClassField/Places/TameInertia.lean/08-IsLocalGalois.exists_inertia_smul_eq_of_pow_eq.md#frag-41a12986) · `src/Lib/ClassField/Places/TameInertia.lean`
 
 **Used by:**
 - [`exists_isQuadraticStep`](19-exists_isQuadraticStep.md#frag-16e0a10b)
@@ -91,7 +92,7 @@ TODO(agent): one line saying what this block is.
     (h_unif (π := .mk0 (x : E) hx_ne) (P.isPlaceOver_placeOver.isUniformiser_iff.mpr hP))
     two_pos hy (neg_sq y)
 ```
-<sub>`frag:5d2d0902` · L452–458 · uses [`FinPlace.isPlaceOver_placeOver`](../../../ClassField/Places/ValuationSubrings.lean/11-FinPlace.isPlaceOver_placeOver.md#frag-a058cfc1), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e)</sub>
+<sub>`frag:5d2d0902` · L452–458 · uses [`FinPlace.isPlaceOver_placeOver`](../../../ClassField/Places/ValuationSubrings.lean/11-FinPlace.isPlaceOver_placeOver.md#frag-a058cfc1), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsLocalGalois.exists_inertia_smul_eq_of_pow_eq`](../../../ClassField/Places/TameInertia.lean/08-IsLocalGalois.exists_inertia_smul_eq_of_pow_eq.md#frag-41a12986)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 2d024716afee
 
 **Depends on:**
 - [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsSchwartzBruhat`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
@@ -70,6 +71,7 @@ content_hash: 2d024716afee
 - [`fockMoment_polyVector_ne_top`](../../../../Lib/Weil/Fock/WeightedNorms.lean/07-fockMoment_polyVector_ne_top.md#frag-5f33e898) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`one_le_height`, `height_pos`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/22-one_le_height-and-1-more.md#frag-cdcb1989) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`firstMinimum_move_eq_one`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/29-one_le_firstMinimum-and-1-more.md#frag-50666ecc) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`theta_rat_mul`](../../../../Lib/Weil/DualPair/ThetaLiftConvergence.lean/12-theta_rat_mul.md#frag-52bf4755) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 
 **Used by:**
 - [`DescentsVanish.bddAbove_lift`](11-DescentsVanish.bddAbove_lift.md#frag-a46604e0)
@@ -99,7 +101,7 @@ lemma exists_norm_theta_sub_zeroTerm_le (D : W'.Splitting W Unit) (χ : AutChar 
         (integrated (W'.hom V) (polyVector (realSigns E (homSigns t 1)) P)
           (schrodingerOp (W'.hom V) A Ψ (vacElem (W'.hom V)))))‖ ≤ K := by
 ```
-<sub>`frag:fcf2efb5` · L278–291 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsSchwartzBruhat`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) +9 more</sub>
+<sub>`frag:fcf2efb5` · L278–291 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsSchwartzBruhat`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -162,7 +164,7 @@ TODO(agent): one line saying what this block is.
   have h_height : V.height h = 1 := by rw [height, firstMinimum_move_eq_one (by simp), inv_one]
   simpa only [h_height, pow_zero, one_pow, mul_one, zero_add] using h_est
 ```
-<sub>`frag:beca78fc` · L293–335 · uses [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`homSource`](../../../../Lib/Weil/DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809), [`fockSpace`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realSigns`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`polyVector`](../../../../Lib/Weil/Fock/Basic.lean/26-polyVector.md#frag-5dc10160) +23 more</sub>
+<sub>`frag:beca78fc` · L293–335 · uses [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`homSource`](../../../../Lib/Weil/DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809), [`fockSpace`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realSigns`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) +25 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

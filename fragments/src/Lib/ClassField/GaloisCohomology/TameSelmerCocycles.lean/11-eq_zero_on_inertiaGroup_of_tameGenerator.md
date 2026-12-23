@@ -38,8 +38,9 @@ content_hash: 6734f4a50d08
 
 **Depends on:**
 - [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`placesDividing`](../../../GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
-- [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`tameGenerator`](../../Local/ArtinMap.lean/33-tameGenerator.md#frag-349ce553) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`cocycle_eq_zero_on_inertia_of_tameGenerator`](07-cocycle_eq_zero_on_inertia_of_tameGenerator.md#frag-5f69ee0e)
@@ -71,7 +72,7 @@ lemma eq_zero_on_inertiaGroup_of_tameGenerator (hB : ∀ b : B, ℓ ^ M • b = 
   cocycle_eq_zero_on_inertia_of_tameGenerator hB hA (ρ := ρ.comp θ) hc (m := 1) (by simpa)
     (.of_forall hθ) ⟨g, hg⟩ (by simp [hA.valuation_natCast_eq_one_iff.2 hP]) hc_lc h_zero
 ```
-<sub>`frag:ad86eaea` · L262–273 · uses [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`placesDividing`](../../../GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`tameGenerator`](../../Local/ArtinMap.lean/33-tameGenerator.md#frag-349ce553), [`cocycle_eq_zero_on_inertia_of_tameGenerator`](07-cocycle_eq_zero_on_inertia_of_tameGenerator.md#frag-5f69ee0e), [`valuation_natCast_eq_one_iff`](../../Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-9857e52f)</sub>
+<sub>`frag:ad86eaea` · L262–273 · uses [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`placesDividing`](../../../GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`tameGenerator`](../../Local/ArtinMap.lean/33-tameGenerator.md#frag-349ce553), [`cocycle_eq_zero_on_inertia_of_tameGenerator`](07-cocycle_eq_zero_on_inertia_of_tameGenerator.md#frag-5f69ee0e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,7 @@ content_hash: 9cf782fcab09
 **Depends on:**
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`HasIntegralBlockRatio`](17-HasIntegralBlockRatio.md#frag-eb46c3d2)
 - [`matrixAt`](36-matrixAt.md#frag-6b1fbfe1)
 - [`translatedBlockFn`](46-translatedBlockFn.md#frag-3cf9fc98)
@@ -76,7 +77,7 @@ lemma translatedBlockFn_eq_one_of_hasIntegralBlockRatio {A : Gf E r} {z : n × r
       ((matrixAt (O.placeAt j) z).submatrix O.incl id)⁻¹) :
     O.translatedBlockFn A z = 1 := by
 ```
-<sub>`frag:65f3e9c2` · L1044–1054 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`HasIntegralBlockRatio`](17-HasIntegralBlockRatio.md#frag-eb46c3d2), [`matrixAt`](36-matrixAt.md#frag-6b1fbfe1), [`translatedBlockFn`](46-translatedBlockFn.md#frag-3cf9fc98)</sub>
+<sub>`frag:65f3e9c2` · L1044–1054 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`HasIntegralBlockRatio`](17-HasIntegralBlockRatio.md#frag-eb46c3d2), [`matrixAt`](36-matrixAt.md#frag-6b1fbfe1), [`translatedBlockFn`](46-translatedBlockFn.md#frag-3cf9fc98)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +125,7 @@ TODO(agent): one line saying what this block is.
   rw [translatedBlockFn, residueDatum_of_eq_map _ u hu, residueBlockDatum, ite_eq_left h_chosen]
   exact prod_eq_one fun i _ ↦ by rw [h_res_top, det_one, map_one]
 ```
-<sub>`frag:99b3dc95` · L1056–1083 · uses [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`matrixAt`](36-matrixAt.md#frag-6b1fbfe1), [`LocInt`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`matrixToVec`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`vecToMatrix`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`matrixAt_mul`](37-matrixAt_apply-and-2-more.md#frag-f39ebdde), [`residueOrZero_coe`](../../../../Lib/Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-a0ed9592) +7 more</sub>
+<sub>`frag:99b3dc95` · L1056–1083 · uses [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`matrixAt`](36-matrixAt.md#frag-6b1fbfe1), [`LocInt`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`matrixToVec`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`vecToMatrix`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`matrixAt_mul`](37-matrixAt_apply-and-2-more.md#frag-f39ebdde) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

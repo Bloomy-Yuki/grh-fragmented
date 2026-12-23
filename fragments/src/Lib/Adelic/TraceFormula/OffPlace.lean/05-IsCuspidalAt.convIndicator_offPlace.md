@@ -37,6 +37,8 @@ content_hash: 47155d854e9e
 
 **Depends on:**
 - [`Gf`, `localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e) · `src/Lib/Weil/Unramified/SplitHecke.lean`
@@ -44,7 +46,6 @@ content_hash: 47155d854e9e
 - [`IsCuspidalAt`](../TestFunction.lean/13-IsCuspidalAt.md#frag-3ce3dde0) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`convIndicator`](../TestFunction.lean/06-TestFunction.indicator-and-1-more.md#frag-400fd2fc) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`offPlace`](02-offPlace.md#frag-cf0b7606)
-- [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`atPlace_ofSplitPlace_of_ne`](../../Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-1a4dce28) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`convIndicator_mapDomain_offPlace`](04-convIndicator_mapDomain_offPlace.md#frag-7078c6fa)
@@ -79,7 +80,7 @@ lemma IsCuspidalAt.convIndicator_offPlace {hK_open : IsOpen (K : Set (Gf E n))}
     (h_cusp : IsCuspidalAt hw (convIndicator hK_open hK_compact a)) :
     IsCuspidalAt hw (convIndicator hK'_open hK'_compact (mapDomain (offPlace hv) a)) := by
 ```
-<sub>`frag:df2e7d40` · L100–115 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e), [`spanOn`](../../../Shimura/HeckeTower/HeckeData.lean/02-spanOn.md#frag-45d16a39), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`IsCuspidalAt`](../TestFunction.lean/13-IsCuspidalAt.md#frag-3ce3dde0), [`convIndicator`](../TestFunction.lean/06-TestFunction.indicator-and-1-more.md#frag-400fd2fc) +1 more</sub>
+<sub>`frag:df2e7d40` · L100–115 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e), [`spanOn`](../../../Shimura/HeckeTower/HeckeData.lean/02-spanOn.md#frag-45d16a39), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +109,7 @@ TODO(agent): one line saying what this block is.
   split_ifs
   exacts [h_cusp T hT_empty hT_univ t lift h_lift g, finsum_zero]
 ```
-<sub>`frag:f6f2317a` · L117–125 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`atPlace_ofSplitPlace_of_ne`](../../Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-1a4dce28), [`convIndicator_mapDomain_offPlace`](04-convIndicator_mapDomain_offPlace.md#frag-7078c6fa)</sub>
+<sub>`frag:f6f2317a` · L117–125 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`atPlace_ofSplitPlace_of_ne`](../../Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-1a4dce28), [`convIndicator_mapDomain_offPlace`](04-convIndicator_mapDomain_offPlace.md#frag-7078c6fa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,14 +36,17 @@ content_hash: 1e6ff47547d3
 **Source:** [`src/Lib/Weil/Construction/ProductsAndTransport.lean` L434–438](../../../../../../src/Lib/Weil/Construction/ProductsAndTransport.lean#L434-L438) · **File overview:** [ProductsAndTransport.lean](README.md)
 
 **Depends on:**
+- [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realSigns`](../AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`transport`](../WeilOperators.lean/37-transport.md#frag-fa5b0fec) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`CoordChange`](11-CoordChange.md#frag-1c7d38de)
 
 **Used by:**
 - [`map_integrated`](20-map_integrated.md#frag-1f3e1cd2)
-- [`realMap_flipCoords_polyVector`](../../DualPair/Flip.lean/12-realMap_flipCoords_polyVector.md#frag-56e4522c) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`realMap_flipCoords_polyVector`](../../DualPair/Flip.lean/12-realMap_flipCoords_polyVector.md#frag-545ed6a3) · `src/Lib/Weil/DualPair/Flip.lean`
 - [`map_negSource_modDatum`](../../DualPair/KernelLaws.lean/20-map_negSource_modDatum.md#frag-58801846) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`adjointDatum`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/04-adjointDatum.md#frag-54302688) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-0f13ae9f"></a>
@@ -61,7 +64,7 @@ def realMap :
     Model (realHeisenberg (realSigns E s₁)) →SL[σ] Model (realHeisenberg (realSigns E s)) :=
   IsVacuum.transport D.beta_realEquiv D.vac_realEquiv
 ```
-<sub>`frag:0f13ae9f` · L434–438 · uses [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`transport`](../WeilOperators.lean/37-transport.md#frag-fa5b0fec)</sub>
+<sub>`frag:0f13ae9f` · L434–438 · uses [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`transport`](../WeilOperators.lean/37-transport.md#frag-fa5b0fec), [`CoordChange`](11-CoordChange.md#frag-1c7d38de)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

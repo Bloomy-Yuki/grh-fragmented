@@ -37,6 +37,7 @@ content_hash: c67f7613b7fe
 
 **Depends on:**
 - [`ResidueRing`](12-ResidueRing-and-5-more.md#frag-f4a26c32)
+- [`Modulus`](11-Modulus.md#frag-3acaf0aa)
 - [`exists_isPrimitive_addChar`](30-exists_isPrimitive_addChar.md#frag-6c4568b7)
 
 **Used by:**
@@ -49,6 +50,7 @@ content_hash: c67f7613b7fe
 - [`Exchange.exists_conj_modKernel_eq_swap`](../Flip.lean/19-Exchange.exists_conj_modKernel_eq_swap.md#frag-cc579a30) · `src/Lib/Weil/DualPair/Flip.lean`
 - [`exists_modKernel_flip_line`](../Flip.lean/20-exists_modKernel_flip_line.md#frag-c648c0b7) · `src/Lib/Weil/DualPair/Flip.lean`
 - [`traceChar`](../HolomorphicData.lean/02-traceChar-and-4-more.md#frag-b727762e) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
+- [`fourierDatum`](../../../../New/Determinant/Chain/TriangleLifts.lean/31-fourierDatum.md#frag-81c002cb) · `src/New/Determinant/Chain/TriangleLifts.lean`
 - [`dataInner_traceChar`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/05-dataInner_traceChar.md#frag-ff0dd5aa) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 - [`isAdmissibleCombination_schrodingerOp_of_reduction`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/37-isAdmissibleCombination_schrodingerOp_of_reduction.md#frag-552cf96c) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 <!-- /frag:links -->
@@ -68,7 +70,7 @@ content_hash: c67f7613b7fe
 (`forall_selfDualAddChar_mul_eq_one_iff`). -/
 noncomputable def primAddChar : AddChar 𝔪.ResidueRing ℂ := 𝔪.exists_isPrimitive_addChar.choose
 ```
-<sub>`frag:48ae9dcc` · L638–642 · uses [`ResidueRing`](12-ResidueRing-and-5-more.md#frag-f4a26c32), [`exists_isPrimitive_addChar`](30-exists_isPrimitive_addChar.md#frag-6c4568b7)</sub>
+<sub>`frag:48ae9dcc` · L638–642 · uses [`ResidueRing`](12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`exists_isPrimitive_addChar`](30-exists_isPrimitive_addChar.md#frag-6c4568b7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

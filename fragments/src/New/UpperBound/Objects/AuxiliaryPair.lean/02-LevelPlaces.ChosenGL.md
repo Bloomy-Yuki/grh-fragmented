@@ -36,9 +36,11 @@ content_hash: fa8c4443b840
 **Source:** [`src/New/UpperBound/Objects/AuxiliaryPair.lean` L88–90](../../../../../../src/New/UpperBound/Objects/AuxiliaryPair.lean#L88-L90) · **File overview:** [AuxiliaryPair.lean](README.md)
 
 **Depends on:**
+- [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`hyperplaneSum_apply_eq_zero`](../../../OneLift/ComparisonOperator/GluingMaps.lean/44-hyperplaneSum_apply_eq_zero.md#frag-815da0a1) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`firstBlockHom`](03-firstBlockHom.md#frag-d7a131f9)
 - [`firstBlockHom_apply_inl`, `firstBlockHom_apply_inr`](04-firstBlockHom_apply_inl-and-1-more.md#frag-5e7af090)
 - [`firstBlockHom_conj_apply_inr`](07-firstBlockHom_conj_apply_inr.md#frag-c6c9db2f)
@@ -58,7 +60,7 @@ content_hash: fa8c4443b840
 abbrev LevelPlaces.ChosenGL (r : Type) [Fintype r] [DecidableEq r] : Type :=
   ∀ i : S.ChosenIndex, GL r (ResField (S.chosenPlace i))
 ```
-<sub>`frag:51464399` · L88–90 · uses [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94)</sub>
+<sub>`frag:51464399` · L88–90 · uses [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

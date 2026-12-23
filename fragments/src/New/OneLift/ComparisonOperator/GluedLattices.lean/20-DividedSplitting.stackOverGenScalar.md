@@ -38,6 +38,7 @@ content_hash: a50ab82ba0e8
 
 **Depends on:**
 - [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6)
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`genResidue`](12-genResidue.md#frag-e006f3f8)
 
 **Used by:**
@@ -51,6 +52,9 @@ content_hash: a50ab82ba0e8
 - [`exists_divisor_assoc_stackOverGenScalar`](35-exists_divisor_assoc_stackOverGenScalar.md#frag-5c5c14f4)
 - [`exists_genResidue_mul_stackOverGenScalar_eq_zero`](36-exists_genResidue_mul_stackOverGenScalar_eq_zero.md#frag-f1ca9932)
 - [`exists_isGlued`](38-exists_isGlued.md#frag-864c45e4)
+- [`gluingLevel`](../GluingMaps.lean/12-gluingLevel.md#frag-72b3f3b7) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`firstFactorPairing`](../GluingMaps.lean/19-firstFactor-and-1-more.md#frag-b7b67ff2) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`firstFactorPairing_eq_mul_thirdExchangeLeftSide`](../GluingMaps.lean/20-firstFactorPairing_eq_mul_thirdExchangeLeftSide.md#frag-22c349ec) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 <!-- /frag:links -->
 
 <a id="frag-66a06a9c"></a>
@@ -70,7 +74,7 @@ def DividedSplitting.stackOverGenScalar (V : DividedSplitting N m a O z)
     Matrix (a ⊕ N) N O.chosenModulusSq.ResidueRing :=
   fromRows s (V.genResidue • 1 : Matrix N N O.chosenModulusSq.ResidueRing)
 ```
-<sub>`frag:66a06a9c` · L449–455 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`genResidue`](12-genResidue.md#frag-e006f3f8)</sub>
+<sub>`frag:66a06a9c` · L449–455 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`genResidue`](12-genResidue.md#frag-e006f3f8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

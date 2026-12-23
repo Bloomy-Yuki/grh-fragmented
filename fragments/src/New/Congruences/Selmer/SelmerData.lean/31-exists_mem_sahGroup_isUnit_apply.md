@@ -38,8 +38,9 @@ content_hash: bc142f9ae10d
 
 **Depends on:**
 - [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c)
-- [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`sahGroup`](22-sahGroup.md#frag-60a48b98)
 - [`cocycle_eq_zero_of_sahGroup`](30-cocycle_eq_zero_of_sahGroup.md#frag-b0c7947f)
 
@@ -66,7 +67,7 @@ lemma exists_mem_sahGroup_isUnit_apply {T : SelmerDatum ℓ S₀ g₀ O n} {a : 
     (hz_unit : ∃ (g : Gal(Ω/E)) (j : n), IsUnit (z g j)) :
     ∃ h ∈ T.sahGroup, ∃ j : n, IsUnit (z h j) := by
 ```
-<sub>`frag:93e65360` · L627–635 · uses [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`sahGroup`](22-sahGroup.md#frag-60a48b98)</sub>
+<sub>`frag:93e65360` · L627–635 · uses [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`sahGroup`](22-sahGroup.md#frag-60a48b98)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

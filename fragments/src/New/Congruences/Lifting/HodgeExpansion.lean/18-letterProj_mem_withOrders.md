@@ -37,9 +37,14 @@ content_hash: 14a330a69dbc
 **Source:** [`src/New/Congruences/Lifting/HodgeExpansion.lean` L445–456](../../../../../../src/New/Congruences/Lifting/HodgeExpansion.lean#L445-L456) · **File overview:** [HodgeExpansion.lean](README.md)
 
 **Depends on:**
+- [`Ambient`, `stdOrders`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`frobKisinAinf`, `letterProj`, `mulZeta`, `letterOp`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-481c0133) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`withOrders`](../ExponentLattices.lean/13-withOrders.md#frag-d076e758) · `src/New/Congruences/Lifting/ExponentLattices.lean`
-- [`stdOrders`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-4e016f40) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`mem_withOrders_stdOrders_iff`](14-mem_withOrders_stdOrders_iff.md#frag-24e40f58)
 - [`letterProj_mem_letterPart`](../../../../Lib/PadicHodge/Kisin/Modules.lean/24-letterProj_mem_letterPart.md#frag-0748b9b6) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 
@@ -48,6 +53,7 @@ content_hash: 14a330a69dbc
 - [`exists_forall_z_pow_mem_liftIdeal`](../CupProductBound.lean/41-exists_forall_z_pow_mem_liftIdeal.md#frag-f7aef677) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`letterProj_mem_stdOrdersPart`](19-letterProj_mem_stdOrdersPart.md#frag-0eb1b0ac)
 - [`frobEUnit_pow_smul_mem_frobKisinAinf_one`](20-frobEUnit_pow_smul_mem_frobKisinAinf_one.md#frag-f281541f)
+- [`aeval_tameMultiplier_pow_mul_mem_liftIdeal`](../TameCharts.lean/08-aeval_tameMultiplier_pow_mul_mem_liftIdeal.md#frag-493b576a) · `src/New/Congruences/Lifting/TameCharts.lean`
 <!-- /frag:links -->
 
 <a id="frag-be8b0e15"></a>
@@ -64,7 +70,7 @@ exponents `stdOrders l` at `i`. -/
 lemma letterProj_mem_withOrders (hx : x ∈ L.frobKisinAinf l) :
     L.letterProj i x ∈ L.withOrders i (stdOrders l) := by
 ```
-<sub>`frag:be8b0e15` · L445–448 · uses [`frobKisinAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-481c0133), [`letterProj`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-8951ef17), [`withOrders`](../ExponentLattices.lean/13-withOrders.md#frag-d076e758), [`stdOrders`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-4e016f40)</sub>
+<sub>`frag:be8b0e15` · L445–448 · uses [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`frobKisinAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-481c0133), [`letterProj`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-8951ef17), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +97,7 @@ TODO(agent): one line saying what this block is.
   simp [letterProj, letterOp, smul_pow, End.pow_apply, sum_mem, smul_of_tower_mem,
     smul_of_tower_mem _ _ (h_iter _)]
 ```
-<sub>`frag:7ece034e` · L450–456 · uses [`mulZeta`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-77a43d7f), [`frobKisinAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-481c0133), [`mem_withOrders_stdOrders_iff`](14-mem_withOrders_stdOrders_iff.md#frag-24e40f58), [`letterProj_mem_letterPart`](../../../../Lib/PadicHodge/Kisin/Modules.lean/24-letterProj_mem_letterPart.md#frag-0748b9b6), [`letterProj`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-8951ef17), [`letterOp`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-c409250f)</sub>
+<sub>`frag:7ece034e` · L450–456 · uses [`mulZeta`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-77a43d7f), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`frobKisinAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-481c0133), [`mem_withOrders_stdOrders_iff`](14-mem_withOrders_stdOrders_iff.md#frag-24e40f58), [`letterProj_mem_letterPart`](../../../../Lib/PadicHodge/Kisin/Modules.lean/24-letterProj_mem_letterPart.md#frag-0748b9b6), [`letterProj`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-8951ef17) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

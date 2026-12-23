@@ -37,8 +37,8 @@ content_hash: 4b53bab08fa0
 
 **Depends on:**
 - [`wittToQpBar`](02-wittToQpBar.md#frag-bbc795f1)
-- [`theta`, `Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`WittFq`](../Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`theta`, `Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`exists_algHom_lift`](../../Crystalline/HodgeTateForms.lean/03-exists_algHom_lift.md#frag-57869a17) · `src/Lib/PadicHodge/Crystalline/HodgeTateForms.lean`
 
 **Used by:**
@@ -60,7 +60,7 @@ TODO(agent): one line saying what this block is.
 lemma coe_wittToQpBar : wittToQpBar c = (theta (algebraMap (WittFq 𝔣) Ainf c)).val :=
   ((exists_algHom_lift _).choose_spec c).symm
 ```
-<sub>`frag:9eda34f3` · L57–58 · uses [`wittToQpBar`](02-wittToQpBar.md#frag-bbc795f1), [`theta`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`WittFq`](../Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`exists_algHom_lift`](../../Crystalline/HodgeTateForms.lean/03-exists_algHom_lift.md#frag-57869a17)</sub>
+<sub>`frag:9eda34f3` · L57–58 · uses [`wittToQpBar`](02-wittToQpBar.md#frag-bbc795f1), [`WittFq`](../Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`theta`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`exists_algHom_lift`](../../Crystalline/HodgeTateForms.lean/03-exists_algHom_lift.md#frag-57869a17)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

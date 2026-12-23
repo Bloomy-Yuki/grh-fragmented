@@ -51,7 +51,12 @@ content_hash: a7284a3d8c78
 - [`valuation_smul_div_sub_lt_one`](../../Local/ArtinMap.lean/29-valuation_smul_div_sub_lt_one.md#frag-f1528acf) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`exists_isClassOfInvariant`](../../Local/InvariantMap.lean/05-exists_isClassOfInvariant.md#frag-7144f842) · `src/Lib/ClassField/Local/InvariantMap.lean`
 - [`pairMapH2_classOfInvariant_of_ordRat_eq`](../../Local/InvariantMap.lean/07-pairMapH2_classOfInvariant_of_ordRat_eq.md#frag-51eccb9b) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`exists_isFrob`](../DecompositionCompletion.lean/28-exists_isFrob.md#frag-0cf15049) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`decompGroup_le`](../DecompositionCompletion.lean/37-decompGroup_le.md#frag-6a5881db) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`New.IsLocalGalois.exists_isFrob`, `New.IsLocalGalois.denseRange_frob_pow_mul_inertia`, `New.IsLocalGalois.isIntegral_valRingBelow`](05-New.IsLocalGalois.exists_isFrob-and-2-more.md#frag-1eeda320)
+- [`exists_apply_eq_pow`](../TameInertia.lean/17-exists_apply_eq_pow.md#frag-fb3bd950) · `src/Lib/ClassField/Places/TameInertia.lean`
+- [`exists_isFrob_and_dense`](../../../PadicHodge/Characters.lean/28-exists_isFrob_and_dense.md#frag-121703a3) · `src/Lib/PadicHodge/Characters.lean`
+- [`exists_kummerChart`](../../../PadicHodge/Kisin/KummerChartExistence.lean/18-exists_kummerChart.md#frag-22e0d18c) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 <!-- /frag:links -->
 
 <a id="frag-407601ca"></a>

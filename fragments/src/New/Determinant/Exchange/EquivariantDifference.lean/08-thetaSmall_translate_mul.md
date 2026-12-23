@@ -45,6 +45,7 @@ content_hash: a2d3eb8867e0
 - [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`thetaSmall`](02-thetaSmall.md#frag-ceb43363)
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`localChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/10-localChar.md#frag-28dd7ba7) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`FinPlace`, `𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf.mem_supportedOn`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-945044fc) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -54,6 +55,7 @@ content_hash: a2d3eb8867e0
 - [`AutChar.spaceChar`](../../../../Lib/Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`thetaIntegral_pairWeil`](../../../../Lib/Weil/DualPair/ThetaIntegrals.lean/18-thetaIntegral_pairWeil.md#frag-777a1c0f) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
 - [`SplitTameChar.readsAt`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/12-SplitTameChar.readsAt.md#frag-1d478c15) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
+- [`_root_.Membership.mem.transpose_mem_schwartzBruhat`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/04-_root_.Membership.mem.transpose_mem_schwartzBruhat.md#frag-58877313) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 - [`thetaIntegral_smul`](04-thetaIntegral_smul.md#frag-e1ee5bcd)
 - [`Exchange.detOn_preimage_star`](../../../../Lib/Weil/DualPair/FiniteAction.lean/02-Exchange.detOn_preimage_star-and-4-more.md#frag-102b7bb6) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 - [`atPlaces_star`](../../../../Lib/Weil/DualPair/ThetaIntegrals.lean/12-map_evalPlaces_eq_atPlaces-and-2-more.md#frag-8d9e9d8a) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
@@ -87,7 +89,7 @@ lemma thetaSmall_translate_mul (v' : PairFock E s t')
       thetaSmall W V' 𝔠 v' Ψ x / localChar 𝔠.ramifiedPlaces υ 1
         (atPlaces 𝔠.ramifiedPlaces g).val.det ^ card b := by
 ```
-<sub>`frag:8dce4068` · L166–180 · uses [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`_root_.New.atPlaces`](../../../../Lib/SiegelWeil/SingularForms/CentreCoefficients.lean/10-componentsAt-and-1-more.md#frag-9ff66780), [`schwartzBruhat`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/12-schwartzBruhat.md#frag-5b2db5bb), [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +2 more</sub>
+<sub>`frag:8dce4068` · L166–180 · uses [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.supportedOn`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`_root_.New.atPlaces`](../../../../Lib/SiegelWeil/SingularForms/CentreCoefficients.lean/10-componentsAt-and-1-more.md#frag-9ff66780), [`schwartzBruhat`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/12-schwartzBruhat.md#frag-5b2db5bb), [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +123,7 @@ TODO(agent): one line saying what this block is.
       ← h_scalar]
   simp [d, thetaSmall, atPlaces_star, -coe_comp]
 ```
-<sub>`frag:10225bd9` · L182–195 · uses [`Gf.supportedOn`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.mem_supportedOn`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-945044fc), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`detOn`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-abe72652), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`ideleAbs`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`localChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/10-localChar.md#frag-28dd7ba7) +8 more</sub>
+<sub>`frag:10225bd9` · L182–195 · uses [`Gf.supportedOn`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.mem_supportedOn`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-945044fc), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`detOn`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-abe72652), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`ideleAbs`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`localChar`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/10-localChar.md#frag-28dd7ba7) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,13 @@ content_hash: 8d83bd45bfbd
 
 **Depends on:**
 - [`Fits`](../PoincareSeries.lean/02-Fits.md#frag-0d753256) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`besselRealToPi`](11-besselRealToPi.md#frag-9a41567c)
 - [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`realCoords`](05-realCoords.md#frag-4d0477f8)
@@ -78,7 +85,7 @@ TODO(agent): one line saying what this block is.
 lemma besselRealToPi_surjective (h : S.Fits V l kw Y η) :
     Function.Surjective h.besselRealToPi := by
 ```
-<sub>`frag:adc81e43` · L209–214 · uses [`Fits`](../PoincareSeries.lean/02-Fits.md#frag-0d753256), [`besselRealToPi`](11-besselRealToPi.md#frag-9a41567c)</sub>
+<sub>`frag:adc81e43` · L209–214 · uses [`Fits`](../PoincareSeries.lean/02-Fits.md#frag-0d753256), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +125,7 @@ TODO(agent): one line saying what this block is.
   · rw [besselRealToPi_apply_fst, hs]
   · simp [besselRealToPi_apply_snd, h_levi, a]
 ```
-<sub>`frag:6773b2b8` · L216–235 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`realCoords`](05-realCoords.md#frag-4d0477f8), [`coe_realCoordsHomeomorph`](08-coe_realCoordsHomeomorph-and-2-more.md#frag-0ea58922), [`realCoordsHomeomorph`](07-realCoordsHomeomorph.md#frag-b066cf93), [`unitSignEquiv`](03-unitSignEquiv.md#frag-8baa9586), [`inclX`](../../../../Lib/Weil/Periods/Grading.lean/07-inclX.md#frag-f731f0c0), [`finiteEquiv`](../PoincareSeries.lean/10-finiteEquiv.md#frag-16ea3d9f), [`finiteEquiv_inclX`](../PoincareSeries.lean/44-coe_adelicEquiv_inclX-and-5-more.md#frag-f929346b) +11 more</sub>
+<sub>`frag:6773b2b8` · L216–235 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`realCoords`](05-realCoords.md#frag-4d0477f8), [`coe_realCoordsHomeomorph`](08-coe_realCoordsHomeomorph-and-2-more.md#frag-0ea58922), [`realCoordsHomeomorph`](07-realCoordsHomeomorph.md#frag-b066cf93), [`unitSignEquiv`](03-unitSignEquiv.md#frag-8baa9586), [`inclX`](../../../../Lib/Weil/Periods/Grading.lean/07-inclX.md#frag-f731f0c0) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

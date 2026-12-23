@@ -38,6 +38,8 @@ content_hash: 878fe7ad7b6b
 
 **Depends on:**
 - [`IsLayering`](04-IsLayering.md#frag-ca1ef5f0)
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
@@ -75,7 +77,7 @@ theorem IsLayering.isKHighest_and_isTermwiseHarmonic (H : IsLayering T l ν ρ �
     (hP : P = ∏ t : L, det (of fun i j : I t ↦ X (T.varEquiv (ρ t i, κ t j)))ᵀ) :
     l.IsKHighest T.oscRows ν P ∧ T.swap.IsTermwiseHarmonic P := by
 ```
-<sub>`frag:e0e964f0` · L190–203 · uses [`IsLayering`](04-IsLayering.md#frag-ca1ef5f0), [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438), [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720)</sub>
+<sub>`frag:e0e964f0` · L190–203 · uses [`IsLayering`](04-IsLayering.md#frag-ca1ef5f0), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438), [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +129,7 @@ TODO(agent): one line saying what this block is.
         map_zero]
     · rw [h_absent (c, b) fun t i j h_eq ↦ h_occurs ⟨t, i, j, h_eq⟩, map_zero]
 ```
-<sub>`frag:a3793f5c` · L205–236 · uses [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c), [`oscRows_E_eq_polarisation_sub`](../FockDualPair.lean/31-oscRows_E_eq_polarisation_sub.md#frag-90924b3a), [`IsLayering.polarisation_prod_det`](05-IsLayering.polarisation_prod_det.md#frag-1f73dad0), [`derivation_prod_det`](03-derivation_prod_det.md#frag-09207bc6), [`New.pderiv_comm`](../../../General/Algebra/MultivariatePolynomials.lean/02-New.pderiv_comm.md#frag-a2766553)</sub>
+<sub>`frag:a3793f5c` · L205–236 · uses [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`oscRows_E_eq_polarisation_sub`](../FockDualPair.lean/31-oscRows_E_eq_polarisation_sub.md#frag-90924b3a), [`IsLayering.polarisation_prod_det`](05-IsLayering.polarisation_prod_det.md#frag-1f73dad0), [`derivation_prod_det`](03-derivation_prod_det.md#frag-09207bc6), [`New.pderiv_comm`](../../../General/Algebra/MultivariatePolynomials.lean/02-New.pderiv_comm.md#frag-a2766553)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

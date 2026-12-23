@@ -44,6 +44,9 @@ content_hash: a24dbb4e6f85
 
 **Depends on:**
 - [`EdgeTuple`, `NodeFamily`, `edgeCharProd`, `edgeChar`, `tupleAction` …](31-EdgeTuple-and-9-more.md#frag-4bf9962c)
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsPathDatum`](32-IsPathDatum.md#frag-82b3fd71)
 - [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9)
 - [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
@@ -72,7 +75,7 @@ lemma IsPathDatum.mono {N N' : ℕ} {Ψ : EdgeTuple ϑ → ℂ} (hΨ : IsPathDat
     IsPathDatum N' w Ψ :=
   { hΨ with isSumOfRootsOfUnity S := (hΨ.isSumOfRootsOfUnity S).mono hN }
 ```
-<sub>`frag:39ceb87d` · L611–613 · uses [`EdgeTuple`](31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`IsPathDatum`](32-IsPathDatum.md#frag-82b3fd71)</sub>
+<sub>`frag:39ceb87d` · L611–613 · uses [`EdgeTuple`](31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsPathDatum`](32-IsPathDatum.md#frag-82b3fd71), [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +100,7 @@ lemma edgeCharProd_mul (g g' : NodeFamily ϑ) (w : Finset (GridNode × GridNode)
     edgeCharProd (g * g') w = edgeCharProd g w * edgeCharProd g' w := by
   simp [edgeCharProd, prod_mul_distrib, field]
 ```
-<sub>`frag:40f60d0b` · L616–620 · uses [`NodeFamily`](31-EdgeTuple-and-9-more.md#frag-e6a71a7f), [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9), [`edgeCharProd`](31-EdgeTuple-and-9-more.md#frag-bc13f864)</sub>
+<sub>`frag:40f60d0b` · L616–620 · uses [`NodeFamily`](31-EdgeTuple-and-9-more.md#frag-e6a71a7f), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9), [`edgeCharProd`](31-EdgeTuple-and-9-more.md#frag-bc13f864)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +125,7 @@ lemma isOfFinOrder_edgeCharProd (g : NodeFamily ϑ) (w : Finset (GridNode × Gri
     show IsOfFinOrder (((edgeChar ϑ e).toUnitHom ((g e.2).det / (g e.1).det) : ℂˣ) : ℂ) from
       (edgeChar ϑ e).isOfFinOrder (Units.isUnit _).isOfFinOrder
 ```
-<sub>`frag:e59a1d90` · L623–627 · uses [`NodeFamily`](31-EdgeTuple-and-9-more.md#frag-e6a71a7f), [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9), [`edgeCharProd`](31-EdgeTuple-and-9-more.md#frag-bc13f864), [`edgeChar`](31-EdgeTuple-and-9-more.md#frag-e9f2f923)</sub>
+<sub>`frag:e59a1d90` · L623–627 · uses [`NodeFamily`](31-EdgeTuple-and-9-more.md#frag-e6a71a7f), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9), [`edgeCharProd`](31-EdgeTuple-and-9-more.md#frag-bc13f864), [`edgeChar`](31-EdgeTuple-and-9-more.md#frag-e9f2f923)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -147,7 +150,7 @@ lemma tupleAction_mul (g g' : NodeFamily ϑ) (S : EdgeTuple ϑ) :
   funext e
   simp [tupleAction, Matrix.mul_assoc]
 ```
-<sub>`frag:ebed5ab0` · L630–634 · uses [`NodeFamily`](31-EdgeTuple-and-9-more.md#frag-e6a71a7f), [`EdgeTuple`](31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`tupleAction`](31-EdgeTuple-and-9-more.md#frag-5254e150)</sub>
+<sub>`frag:ebed5ab0` · L630–634 · uses [`NodeFamily`](31-EdgeTuple-and-9-more.md#frag-e6a71a7f), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`EdgeTuple`](31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`tupleAction`](31-EdgeTuple-and-9-more.md#frag-5254e150)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -170,7 +173,7 @@ lemma tupleAction_one (S : EdgeTuple ϑ) : tupleAction 1 S = S := by
   funext e
   simp [tupleAction]
 ```
-<sub>`frag:cbcafa25` · L637–639 · uses [`EdgeTuple`](31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`tupleAction`](31-EdgeTuple-and-9-more.md#frag-5254e150)</sub>
+<sub>`frag:cbcafa25` · L637–639 · uses [`EdgeTuple`](31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`tupleAction`](31-EdgeTuple-and-9-more.md#frag-5254e150)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -196,7 +199,7 @@ lemma mem_tuplesOn : S ∈ tuplesOn ϑ w ↔ ∀ e : GridNode × GridNode, e ∉
     simp [updateFinset, he]
   · by_cases he : e ∈ w <;> simp [updateFinset, he, hS e]
 ```
-<sub>`frag:36d6acc7` · L642–647 · uses [`tuplesOn`](31-EdgeTuple-and-9-more.md#frag-7e697bf2), [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9)</sub>
+<sub>`frag:36d6acc7` · L642–647 · uses [`EdgeTuple`](31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`tuplesOn`](31-EdgeTuple-and-9-more.md#frag-7e697bf2), [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -219,7 +222,7 @@ lemma tuplesOn_empty : tuplesOn ϑ ∅ = {0} := by
   ext S
   simp [mem_tuplesOn, funext_iff]
 ```
-<sub>`frag:38494f2a` · L650–652 · uses [`tuplesOn`](31-EdgeTuple-and-9-more.md#frag-7e697bf2), [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`mem_tuplesOn`](#frag-36d6acc7)</sub>
+<sub>`frag:38494f2a` · L650–652 · uses [`tuplesOn`](31-EdgeTuple-and-9-more.md#frag-7e697bf2), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`mem_tuplesOn`](#frag-36d6acc7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

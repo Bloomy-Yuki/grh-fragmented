@@ -37,6 +37,8 @@ content_hash: d804558a036a
 **Source:** [`src/New/Spanning/Unfolding/Climbing.lean` L204–221](../../../../../../src/New/Spanning/Unfolding/Climbing.lean#L204-L221) · **File overview:** [Climbing.lean](README.md)
 
 **Depends on:**
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FrameVector`, `vectorFixer`, `actionAt`](05-actionAt-and-2-more.md#frag-a9c44441)
 - [`reducedImage`, `reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -69,7 +71,7 @@ That is, `S.reducedImage besselH` lies in `S.vectorFixer w d`. -/
 lemma reducedImage_besselH_le_vectorFixer {i : Fin 2} (w : S.chosenPlaces i)
     (d : S.FrameVector w) : S.reducedImage besselH ≤ S.vectorFixer w d := by
 ```
-<sub>`frag:2f0f3940` · L204–209 · uses [`FrameVector`](05-actionAt-and-2-more.md#frag-a9c44441), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`vectorFixer`](05-actionAt-and-2-more.md#frag-d7a5d1a5)</sub>
+<sub>`frag:2f0f3940` · L204–209 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FrameVector`](05-actionAt-and-2-more.md#frag-a9c44441), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`vectorFixer`](05-actionAt-and-2-more.md#frag-d7a5d1a5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +102,7 @@ TODO(agent): one line saying what this block is.
       ← Submonoid.one_def, ← ZeroMemClass.zero_def]
   rw [mem_vectorFixer, mulVec_frameImage_one_mulVec, h_action]
 ```
-<sub>`frag:423db702` · L211–221 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`frameImage_mul_of_mem_agreeWithOneOn`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/45-frameImage_mul_of_mem_agreeWithOneOn.md#frag-e2e769ee), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`actionAt`](05-actionAt-and-2-more.md#frag-6a6dd005), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`intGL_map_reduceAboveM`](../BesselLevelStructure.lean/30-intGL_map_reduceAboveM.md#frag-8360b092) +3 more</sub>
+<sub>`frag:423db702` · L211–221 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`frameImage_mul_of_mem_agreeWithOneOn`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/45-frameImage_mul_of_mem_agreeWithOneOn.md#frag-e2e769ee), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`actionAt`](05-actionAt-and-2-more.md#frag-6a6dd005) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -47,6 +47,7 @@ content_hash: 300adb72aa95
 - [`IsIntBounded`](../UnipotentRadical.lean/22-IsIntBounded.md#frag-66df750c) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
 - [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isIntBounded_adelicCoords`](06-adelicCoords_gram-and-5-more.md#frag-af23af2b)
+- [`IsIntBounded.mul`, `IsIntBounded.star`](../UnipotentRadical.lean/23-IsIntBounded.star-and-2-more.md#frag-4e31e912) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
 - [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 - [`rootDiscr_pos`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/05-finrank_eq_two_mul_card_infinitePlace-and-3-more.md#frag-4becf115) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 - [`dist_le_and_mem_principalLevel_of_adeleMatrix_eq`](13-dist_le_and_mem_principalLevel_of_adeleMatrix_eq.md#frag-cb5645eb)
@@ -128,7 +129,7 @@ TODO(agent): one line saying what this block is.
       _ = δ / 6 / M := by field_simp
   exact ⟨γ, hγ, dist_le_and_mem_principalLevel_of_adeleMatrix_eq hM hδ_pos hδ_le T_small hγu⟩
 ```
-<sub>`frag:13eea91d` · L543–573 · uses [`cuspConst`](02-cuspConst.md#frag-22242793), [`one_le_cuspConst`](03-one_le_cuspConst-and-1-more.md#frag-1e0964ae), [`exists_isIntBounded_sub_map`](14-exists_isIntBounded_sub_map.md#frag-930bddd7), [`Space.exists_mem_Gamma_adeleMatrix_mul_eq_radicalElem`](17-Space.exists_mem_Gamma_adeleMatrix_mul_eq_radicalElem.md#frag-89679618), [`IsIntBounded`](../UnipotentRadical.lean/22-IsIntBounded.md#frag-66df750c), [`adelicCoords`](04-adelicCoords-and-2-more.md#frag-8078a44a), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`isIntBounded_adelicCoords`](06-adelicCoords_gram-and-5-more.md#frag-af23af2b) +3 more</sub>
+<sub>`frag:13eea91d` · L543–573 · uses [`cuspConst`](02-cuspConst.md#frag-22242793), [`one_le_cuspConst`](03-one_le_cuspConst-and-1-more.md#frag-1e0964ae), [`exists_isIntBounded_sub_map`](14-exists_isIntBounded_sub_map.md#frag-930bddd7), [`Space.exists_mem_Gamma_adeleMatrix_mul_eq_radicalElem`](17-Space.exists_mem_Gamma_adeleMatrix_mul_eq_radicalElem.md#frag-89679618), [`IsIntBounded`](../UnipotentRadical.lean/22-IsIntBounded.md#frag-66df750c), [`adelicCoords`](04-adelicCoords-and-2-more.md#frag-8078a44a), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`isIntBounded_adelicCoords`](06-adelicCoords_gram-and-5-more.md#frag-af23af2b) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

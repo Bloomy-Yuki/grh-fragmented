@@ -35,7 +35,8 @@ content_hash: 2cdd5f761c6b
 <!-- frag:links -->
 **Source:** [`src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean` L53–61](../../../../../../src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean#L53-L61) · **File overview:** [ClassGaussSums.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 
 **Used by:**
 - [`conj_psi_mul_psi_add`](04-conj_psi_mul_psi_add.md#frag-c24904c4)
@@ -60,7 +61,7 @@ lemma psi_mul_trace (hψ : ∀ x : A, P.ψ (x + star x) = 1) {b : A} (hb : star 
     linear_combination (b * s) * P.element_add_star
   rw [h_split, P.ψ.map_add_eq_mul, hψ, mul_one]
 ```
-<sub>`frag:8b4e57cf` · L53–61</sub>
+<sub>`frag:8b4e57cf` · L53–61 · uses [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

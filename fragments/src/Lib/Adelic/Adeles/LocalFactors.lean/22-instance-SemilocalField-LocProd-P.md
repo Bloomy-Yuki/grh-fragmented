@@ -38,6 +38,7 @@ content_hash: 260028c45b3f
 **Depends on:**
 - [`SemilocalField`](17-SemilocalField.md#frag-53353504)
 - [`LocProd`](21-HasIntegralConductor-and-1-more.md#frag-94693fcb)
+- [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocField`](../Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`mem_LocInt`](../Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-f07cdc6b) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`uniformizer`](../Basic.lean/06-uniformizer.md#frag-d11eb635) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -86,7 +87,7 @@ noncomputable instance : SemilocalField (LocProd P) where
     simp only [sup_le_iff, Submodule.span_singleton_le_iff_mem, Submodule.mem_span_singleton]
     exact ⟨⟨⟨y, fun i _ ↦ hy_mem i⟩, funext hy⟩, ⟨z, fun i _ ↦ hz_mem i⟩, funext hz⟩
 ```
-<sub>`frag:475fbd8f` · L468–496 · uses [`SemilocalField`](17-SemilocalField.md#frag-53353504), [`LocProd`](21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`LocField`](../Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`mem_LocInt`](../Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-f07cdc6b), [`uniformizer`](../Basic.lean/06-uniformizer.md#frag-d11eb635), [`isCompact_LocInt`](../Basic.lean/45-isCompact_LocInt.md#frag-125dd5af), [`isValuationPair_valuationSubring`](../../../General/LinearAlgebra/IntegralLattices.lean/06-isValuationPair_valuationSubring.md#frag-01984b1a)</sub>
+<sub>`frag:475fbd8f` · L468–496 · uses [`SemilocalField`](17-SemilocalField.md#frag-53353504), [`LocProd`](21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`mem_LocInt`](../Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-f07cdc6b), [`uniformizer`](../Basic.lean/06-uniformizer.md#frag-d11eb635), [`isCompact_LocInt`](../Basic.lean/45-isCompact_LocInt.md#frag-125dd5af), [`isValuationPair_valuationSubring`](../../../General/LinearAlgebra/IntegralLattices.lean/06-isValuationPair_valuationSubring.md#frag-01984b1a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

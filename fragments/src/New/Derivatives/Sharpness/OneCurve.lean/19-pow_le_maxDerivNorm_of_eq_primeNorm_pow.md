@@ -40,6 +40,7 @@ content_hash: a8e2edcdddeb
 - [`primeNorm`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`gammaPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/08-gammaPrime.md#frag-6d364285) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`maxDerivNorm`](07-maxDerivNorm.md#frag-a6857049)
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`varpiValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`formalParam`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/04-formalParam.md#frag-c7b24b54) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
 - [`norm_coeff_formalParam_of_eq_primeNorm_pow`](18-norm_coeff_formalParam_of_eq_primeNorm_pow.md#frag-7b421a0d)
@@ -66,7 +67,7 @@ over the valuation ring of `ℂ_p`, is at least `p ^ (-n γ_p)`. -/
 lemma pow_le_maxDerivNorm_of_eq_primeNorm_pow {n j : ℕ} (hn : n + 1 = primeNorm d p ^ j) :
     ((p : ℝ) ^ (-gammaPrime d p)) ^ n ≤ C.maxDerivNorm (p := p) (n + 1) := by
 ```
-<sub>`frag:2823c7bc` · L341–345 · uses [`primeNorm`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`gammaPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/08-gammaPrime.md#frag-6d364285), [`maxDerivNorm`](07-maxDerivNorm.md#frag-a6857049)</sub>
+<sub>`frag:2823c7bc` · L341–345 · uses [`primeNorm`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`gammaPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/08-gammaPrime.md#frag-6d364285), [`maxDerivNorm`](07-maxDerivNorm.md#frag-a6857049), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
     _ ≤ C.maxDerivNorm (n + 1) :=
         norm_deriv_le_maxDerivNorm C.isSeriesGenerator_formalParam.generator_mem _
 ```
-<sub>`frag:cbc1e526` · L347–355 · uses [`gammaPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/08-gammaPrime.md#frag-6d364285), [`varpiValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a), [`formalParam`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/04-formalParam.md#frag-c7b24b54), [`norm_coeff_formalParam_of_eq_primeNorm_pow`](18-norm_coeff_formalParam_of_eq_primeNorm_pow.md#frag-7b421a0d), [`rpow_pow_le_norm_factorial_succ`](04-rpow_pow_le_norm_factorial_succ.md#frag-8de52d09), [`maxDerivNorm`](07-maxDerivNorm.md#frag-a6857049), [`norm_deriv_le_maxDerivNorm`](10-norm_deriv_le_maxDerivNorm.md#frag-91a0dfc7), [`isSeriesGenerator_formalParam`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/05-isSeriesGenerator_formalParam.md#frag-25024017)</sub>
+<sub>`frag:cbc1e526` · L347–355 · uses [`gammaPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/08-gammaPrime.md#frag-6d364285), [`varpiValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a), [`formalParam`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/04-formalParam.md#frag-c7b24b54), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`norm_coeff_formalParam_of_eq_primeNorm_pow`](18-norm_coeff_formalParam_of_eq_primeNorm_pow.md#frag-7b421a0d), [`rpow_pow_le_norm_factorial_succ`](04-rpow_pow_le_norm_factorial_succ.md#frag-8de52d09), [`maxDerivNorm`](07-maxDerivNorm.md#frag-a6857049), [`norm_deriv_le_maxDerivNorm`](10-norm_deriv_le_maxDerivNorm.md#frag-91a0dfc7) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

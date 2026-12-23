@@ -35,7 +35,10 @@ content_hash: 3c6425673c0d
 <!-- frag:links -->
 **Source:** [`src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean` L306–310](../../../../../../src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean#L306-L310) · **File overview:** [ThetaFamilyRigidity.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff)
+- [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 
 **Used by:**
 - [`eq_of_comp_eq_of_pull_picClass_eq`](../../CongruenceRelation/HeckeNeighbours.lean/21-eq_of_comp_eq_of_pull_picClass_eq.md#frag-7528cf0b) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
@@ -93,7 +96,7 @@ content_hash: 3c6425673c0d
 morphism of the base of the family to Spec O_E. -/
 def baseHom : 𝓞 E →+* R := (preimage (y ≫ τ)).hom
 ```
-<sub>`frag:c31b9a5b` · L306–310</sub>
+<sub>`frag:c31b9a5b` · L306–310 · uses [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

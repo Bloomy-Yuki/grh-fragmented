@@ -42,6 +42,7 @@ content_hash: 9fd20f19d4ed
 - [`IsPotentiallyCrystalline.exists_isHodgeTateFrame`](13-IsPotentiallyCrystalline.exists_isHodgeTateFrame.md#frag-8ff0385f)
 - [`cyclotomicGp`](../../PeriodRings/AxTheorem.lean/20-cyclotomicGp-and-1-more.md#frag-80758b15) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`hasJumps_of_rows`](11-hasJumps_of_rows.md#frag-d40550c3)
+- [`intGL.toMatrix`](../../../General/Groups/CongruenceSubgroups.lean/13-intGL.toMatrix.md#frag-7eb650cc) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
 - [`jump_tateDual`](../../../ClassField/LocalDuality/CrystallineDuality.lean/17-InClass.of_cyclotomic_pow-and-1-more.md#frag-944a29f7) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
@@ -127,7 +128,7 @@ TODO(agent): one line saying what this block is.
   rw [h_jumps, h_dual, Multiset.count_map, Multiset.count_map]
   exact congrArg _ (Multiset.filter_congr fun i _ ↦ by omega)
 ```
-<sub>`frag:fcc3ebea` · L623–660 · uses [`IsPotentiallyCrystalline.exists_isHodgeTateFrame`](13-IsPotentiallyCrystalline.exists_isHodgeTateFrame.md#frag-8ff0385f), [`nearOne`](../Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`χ`](../Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`cyclotomicGp`](../../PeriodRings/AxTheorem.lean/20-cyclotomicGp-and-1-more.md#frag-80758b15), [`HasJumps`](../Basic.lean/12-jump-and-2-more.md#frag-9101e40a), [`hasJumps_of_rows`](11-hasJumps_of_rows.md#frag-d40550c3)</sub>
+<sub>`frag:fcc3ebea` · L623–660 · uses [`IsPotentiallyCrystalline.exists_isHodgeTateFrame`](13-IsPotentiallyCrystalline.exists_isHodgeTateFrame.md#frag-8ff0385f), [`nearOne`](../Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`χ`](../Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`cyclotomicGp`](../../PeriodRings/AxTheorem.lean/20-cyclotomicGp-and-1-more.md#frag-80758b15), [`HasJumps`](../Basic.lean/12-jump-and-2-more.md#frag-9101e40a), [`hasJumps_of_rows`](11-hasJumps_of_rows.md#frag-d40550c3), [`intGL.toMatrix`](../../../General/Groups/CongruenceSubgroups.lean/13-intGL.toMatrix.md#frag-7eb650cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

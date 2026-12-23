@@ -38,6 +38,7 @@ content_hash: b8ab765158d7
 
 **Depends on:**
 - [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsRelAffine`](19-IsRelAffine.md#frag-255da5da)
 - [`IsCohomContinuous`](23-pullbackOver-and-2-more.md#frag-1f9a7111)
 
@@ -66,7 +67,7 @@ lemma IsCohomContinuous.of_isRelAffine {q : X ⟶ Y} (h : IsRelAffine q)
   -- the same system, seen over `Y` through `q`, is affine over `Y`
   exact hY (c := (map q).mapCone c) hc fun j ↦ (hD j).comp h
 ```
-<sub>`frag:b3d752aa` · L794–805 · uses [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`IsRelAffine`](19-IsRelAffine.md#frag-255da5da), [`IsCohomContinuous`](23-pullbackOver-and-2-more.md#frag-1f9a7111)</sub>
+<sub>`frag:b3d752aa` · L794–805 · uses [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`IsRelAffine`](19-IsRelAffine.md#frag-255da5da), [`IsCohomContinuous`](23-pullbackOver-and-2-more.md#frag-1f9a7111)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

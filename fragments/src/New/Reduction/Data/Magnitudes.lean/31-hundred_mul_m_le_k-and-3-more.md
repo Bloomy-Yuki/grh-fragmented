@@ -38,6 +38,8 @@ $$k\ge 100\,m,\quad k\gt 0,\quad n_j=k+j(t+1)\ \text{non-decreasing in } j,\quad
 **Source:** [`src/New/Reduction/Data/Magnitudes.lean` L653–673](../../../../../../src/New/Reduction/Data/Magnitudes.lean#L653-L673) · **File overview:** [Magnitudes.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`k`](../AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`nat_le_of_hasLogBound`](21-hasLogUpper_of_le-and-5-more.md#frag-b727450c)
 - [`n`](../AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -99,7 +101,7 @@ k dominates m.
 /-- The rank `k = r + 1 - m` is at least `100 m`, for the number `m` of lifts. -/
 lemma hundred_mul_m_le_k : 100 * D.m ≤ D.k := D.nat_le_of_hasLogBound
 ```
-<sub>`frag:92d6a3b6` · L653–656 · uses [`k`](../AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`nat_le_of_hasLogBound`](21-hasLogUpper_of_le-and-5-more.md#frag-b727450c)</sub>
+<sub>`frag:92d6a3b6` · L653–656 · uses [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`k`](../AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`nat_le_of_hasLogBound`](21-hasLogUpper_of_le-and-5-more.md#frag-b727450c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +123,7 @@ lemma k_pos : 0 < D.k := by
   have h_one : 1 ≤ D.k := D.nat_le_of_hasLogBound
   exact h_one
 ```
-<sub>`frag:ddb2f02b` · L659–663 · uses [`k`](../AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`nat_le_of_hasLogBound`](21-hasLogUpper_of_le-and-5-more.md#frag-b727450c)</sub>
+<sub>`frag:ddb2f02b` · L659–663 · uses [`k`](../AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`nat_le_of_hasLogBound`](21-hasLogUpper_of_le-and-5-more.md#frag-b727450c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -142,7 +144,7 @@ lemma n_mono : Monotone D.n := fun i j hij ↦ by
   simp only [n]
   gcongr
 ```
-<sub>`frag:f6cd3792` · L666–669 · uses [`n`](../AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610)</sub>
+<sub>`frag:f6cd3792` · L666–669 · uses [`n`](../AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -161,7 +163,7 @@ Parity of k.
 /-- `k = r + 1 - m` is even, as `r` is odd and `m` is even. -/
 lemma k_even : Even D.k := by grind
 ```
-<sub>`frag:c4b74349` · L672–673 · uses [`k`](../AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a)</sub>
+<sub>`frag:c4b74349` · L672–673 · uses [`k`](../AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

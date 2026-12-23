@@ -37,6 +37,8 @@ content_hash: 210345313c63
 
 **Depends on:**
 - [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`TransfersPeriods`](29-TransfersPeriods.md#frag-54443c2a)
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 
@@ -56,7 +58,7 @@ TODO(agent): one line saying what this block is.
 lemma TransfersPeriods.refl (Γ : TwoGridPath D.m) : TransfersPeriods Γ Γ 1 1 :=
   fun N Ψ hΨ ↦ ⟨Ψ, by simpa using hΨ, by simp⟩
 ```
-<sub>`frag:80c62d9b` · L881–882 · uses [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`TransfersPeriods`](29-TransfersPeriods.md#frag-54443c2a)</sub>
+<sub>`frag:80c62d9b` · L881–882 · uses [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`TransfersPeriods`](29-TransfersPeriods.md#frag-54443c2a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -83,7 +85,7 @@ lemma TransfersPeriods.mono {Γ' Γ : TwoGridPath D.m} {k k' : D.MFoldTwist → 
   refine fun N Ψ' hΨ' ↦ (h_transfer N Ψ' hΨ').imp fun Ψ ⟨hΨ, h_prop⟩ ↦ ⟨fun ϑ ↦ ?_, h_prop⟩
   exact (hΨ ϑ).mono (Nat.mul_le_mul_right (N ϑ) (hk ϑ))
 ```
-<sub>`frag:fb235671` · L885–891 · uses [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`TransfersPeriods`](29-TransfersPeriods.md#frag-54443c2a)</sub>
+<sub>`frag:fb235671` · L885–891 · uses [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`TransfersPeriods`](29-TransfersPeriods.md#frag-54443c2a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

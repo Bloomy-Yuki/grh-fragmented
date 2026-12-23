@@ -38,6 +38,7 @@ content_hash: 0bc7738e1058
 
 **Depends on:**
 - [`Shape.k`, `Shape.MiddleIndex`, `Shape.BesselIndex`, `Shape.z`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`complexPlace`](02-complexPlace.md#frag-0b0e72b3)
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -72,7 +73,7 @@ lemma isDisintegration_hyperboloidMeasure (hk : 1 < 𝔰.k) :
       (𝔰.middleGram (1 : ℂ)).splitGram
       fun β : skewAdjoint ℂ ↦ hyperboloidMeasure (2 * im (β : ℂ)) := by
 ```
-<sub>`frag:ab6c7bfb` · L391–400 · uses [`Shape.k`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`complexPlace`](02-complexPlace.md#frag-0b0e72b3), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`Shape.MiddleIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`hyperboloidMeasure`](11-hyperboloidPoint-and-1-more.md#frag-3a3a938b)</sub>
+<sub>`frag:ab6c7bfb` · L391–400 · uses [`Shape.k`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`complexPlace`](02-complexPlace.md#frag-0b0e72b3), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`Shape.MiddleIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`hyperboloidMeasure`](11-hyperboloidPoint-and-1-more.md#frag-3a3a938b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +118,7 @@ TODO(agent): one line saying what this block is.
     lintegral_map (by fun_prop) (by fun_prop)]
   simp [mul_comm, mul_left_comm, ← mul_assoc I, I_mul_I]
 ```
-<sub>`frag:ba06843c` · L402–426 · uses [`Shape.z`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`continuous_lintegral_and_lt_top`](../../../General/Measure/QuadricDisintegration.lean/07-continuous_lintegral_and_lt_top.md#frag-3bc0f297), [`Shape.MiddleIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`measurePreserving_sumElim`](../../../General/Measure/QuadricDisintegration.lean/08-measurePreserving_sumElim-and-1-more.md#frag-482c066f), [`lintegral_hyperboloidMeasure`](12-lintegral_hyperboloidMeasure.md#frag-75c5d4ed), [`lintegral_slice_eq_hyperboloid`](14-lintegral_slice_eq_hyperboloid.md#frag-1e72a09c)</sub>
+<sub>`frag:ba06843c` · L402–426 · uses [`Shape.z`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`continuous_lintegral_and_lt_top`](../../../General/Measure/QuadricDisintegration.lean/07-continuous_lintegral_and_lt_top.md#frag-3bc0f297), [`Shape.MiddleIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`measurePreserving_sumElim`](../../../General/Measure/QuadricDisintegration.lean/08-measurePreserving_sumElim-and-1-more.md#frag-482c066f), [`lintegral_hyperboloidMeasure`](12-lintegral_hyperboloidMeasure.md#frag-75c5d4ed), [`lintegral_slice_eq_hyperboloid`](14-lintegral_slice_eq_hyperboloid.md#frag-1e72a09c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

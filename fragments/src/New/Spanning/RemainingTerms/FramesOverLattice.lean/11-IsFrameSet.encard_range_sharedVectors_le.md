@@ -38,14 +38,17 @@ content_hash: da362424e500
 
 **Depends on:**
 - [`IsFrameSet`](06-IsFrameSet.md#frag-586e3c63)
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Classes`, `G`, `ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`sharedVectors`](../FrameCount.lean/12-sharedVectors.md#frag-503a8f72) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
 - [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`encard_le_of_isIntegral_norm_le`](../Box.lean/03-encard_le_of_isIntegral_norm_le.md#frag-ad60d9da) · `src/New/Spanning/RemainingTerms/Box.lean`
-- [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`isIntegral_sharedVectors`](10-isIntegral_sharedVectors.md#frag-8079f22f)
 - [`one_add_two_mul_pow_le_pow`](04-one_add_two_mul_pow_le_pow-and-2-more.md#frag-8d9f2b1d)
+- [`HasCellRank.norm_sharedVectors_le`](../FrameCount.lean/16-HasCellRank.norm_sharedVectors_le.md#frag-70a2fbdd) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
 
 **Used by:**
 - [`IsFrameSet.encard_le_of_framePartX₀_eq`](14-IsFrameSet.encard_le_of_framePartX0_eq.md#frag-c8ce72fd)
@@ -70,7 +73,7 @@ lemma IsFrameSet.encard_range_sharedVectors_le (hB : S.IsFrameSet c B)
     (Set.range fun p : B ↦ S.sharedVectors j p.val.2).encard ≤
       ENNReal.ofReal (S.b ^ (366 * 𝔰.n ^ 4 * numInfPlaces E)) := by
 ```
-<sub>`frag:0322ae35` · L213–221 · uses [`IsFrameSet`](06-IsFrameSet.md#frag-586e3c63), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`sharedVectors`](../FrameCount.lean/12-sharedVectors.md#frag-503a8f72), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
+<sub>`frag:0322ae35` · L213–221 · uses [`IsFrameSet`](06-IsFrameSet.md#frag-586e3c63), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`sharedVectors`](../FrameCount.lean/12-sharedVectors.md#frag-503a8f72), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +111,7 @@ TODO(agent): one line saying what this block is.
   grw [h_packing, h_radius, ← pow_mul]
   exact ofReal_le_ofReal (pow_le_pow_right₀ (by linarith) h_exponent)
 ```
-<sub>`frag:e042e3c7` · L223–240 · uses [`sharedVectors`](../FrameCount.lean/12-sharedVectors.md#frag-503a8f72), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`encard_le_of_isIntegral_norm_le`](../Box.lean/03-encard_le_of_isIntegral_norm_le.md#frag-ad60d9da), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`isIntegral_sharedVectors`](10-isIntegral_sharedVectors.md#frag-8079f22f), [`one_add_two_mul_pow_le_pow`](04-one_add_two_mul_pow_le_pow-and-2-more.md#frag-8d9f2b1d)</sub>
+<sub>`frag:e042e3c7` · L223–240 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`sharedVectors`](../FrameCount.lean/12-sharedVectors.md#frag-503a8f72), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`encard_le_of_isIntegral_norm_le`](../Box.lean/03-encard_le_of_isIntegral_norm_le.md#frag-ad60d9da), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

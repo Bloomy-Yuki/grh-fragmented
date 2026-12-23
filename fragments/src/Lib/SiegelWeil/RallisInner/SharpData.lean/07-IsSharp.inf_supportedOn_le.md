@@ -38,11 +38,16 @@ content_hash: 18ca86b6e93a
 
 **Depends on:**
 - [`IsSharp`](../Doubling.lean/07-IsSharp.md#frag-8d23a03e) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`AutChar.HasWeight`](../../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
-- [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`AutChar.HasWeight`](../../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`integrated`](../../../Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`vacVector`](../../../Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e) · `src/Lib/Weil/Fock/Basic.lean`
 - [`weilMatrixCoeff`](../Doubling.lean/06-cosetTerm-and-2-more.md#frag-cd72de87) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
@@ -55,6 +60,8 @@ content_hash: 18ca86b6e93a
 **Used by:**
 - [`IsSharp.isUnramifiedOn`](08-IsSharp.isUnramifiedOn.md#frag-59abeda2)
 - [`realConv_eq_zero_of_lift_eq_zero`](12-realConv_eq_zero_of_lift_eq_zero.md#frag-7171c42d)
+- [`exists_petersson_formLift_eq_rallisSeries`](13-exists_petersson_formLift_eq_rallisSeries.md#frag-810867fa)
+- [`exists_principalForms_eq_liftSeries`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/35-exists_principalForms_eq_liftSeries.md#frag-de6e0aae) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 <!-- /frag:links -->
 
 <a id="frag-279b3d3f"></a>
@@ -72,7 +79,7 @@ whose component is 1 at every place outside `S₀ᶜ` and the conjugate places o
 lemma IsSharp.inf_supportedOn_le (hF : IsSharp b S₀ F J c) [b.HasWeight γ' ψ] :
     stdLevel E n ⊓ Gf.supportedOn n S₀ᶜ ≤ J := by
 ```
-<sub>`frag:279b3d3f` · L166–170 · uses [`IsSharp`](../Doubling.lean/07-IsSharp.md#frag-8d23a03e), [`AutChar.HasWeight`](../../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34)</sub>
+<sub>`frag:279b3d3f` · L166–170 · uses [`IsSharp`](../Doubling.lean/07-IsSharp.md#frag-8d23a03e), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`AutChar.HasWeight`](../../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +110,7 @@ TODO(agent): one line saying what this block is.
     simp [h_not]
   exact h_ne (by rw [mul_one, ← h_zero, one_mul])
 ```
-<sub>`frag:adda2048` · L172–182 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`integrated`](../../../Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819), [`vacVector`](../../../Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e), [`weilMatrixCoeff`](../Doubling.lean/06-cosetTerm-and-2-more.md#frag-cd72de87), [`IsSharp.weilMatrixCoeff_integrated_mul`](06-IsSharp.weilMatrixCoeff_integrated_mul.md#frag-a75b73e5), [`vacuumCoeff`](../../UnramifiedSeries/VacuumCoefficients.lean/03-vacuumCoeff-and-1-more.md#frag-063b1d90), [`finMultiplier_ne_zero`](../../../Weil/Construction/FiniteMultiplier.lean/55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-bd922f22) +2 more</sub>
+<sub>`frag:adda2048` · L172–182 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`integrated`](../../../Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819), [`vacVector`](../../../Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e), [`weilMatrixCoeff`](../Doubling.lean/06-cosetTerm-and-2-more.md#frag-cd72de87), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`IsSharp.weilMatrixCoeff_integrated_mul`](06-IsSharp.weilMatrixCoeff_integrated_mul.md#frag-a75b73e5) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

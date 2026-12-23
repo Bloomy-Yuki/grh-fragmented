@@ -50,9 +50,12 @@ content_hash: 200e3b8d916e
 - [`Variety.fibrePointMap`](24-Variety.fibrePointMap.md#frag-d796413d)
 - [`IsLieChart`](../../AbelianScheme/TangentCoordinates.lean/04-IsLieChart.md#frag-0d83841a) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
 - [`HasSignature`](../../AbelianScheme/TangentCoordinates.lean/05-HasSignature.md#frag-65bd5dee) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
+- [`PeriodMap.intAction`](../PELThetaTori.lean/21-PeriodMap.intAction.md#frag-47a7dcba) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`exists_isLieChart`](../../AbelianScheme/TangentCoordinates.lean/20-exists_isLieChart.md#frag-4b35e6ed) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
 - [`stalk_eq_zero_of_dense`](../../../General/Geometry/GeometricPoints.lean/19-stalk_eq_zero_of_dense.md#frag-16473499) · `src/Lib/General/Geometry/GeometricPoints.lean`
 - [`isGroupBaseChange_counit`](../../AbelianScheme/Pairings.lean/06-isGroupBaseChange_counit.md#frag-220c984b) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [`Uniformisation.hasSignature_iff`](../../Uniformisation/HolomorphicFamilies.lean/29-Uniformisation.hasSignature_iff.md#frag-57df1740) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`ThetaTori.ThetaTorus.exists_eigenline`](11-ThetaTori.ThetaTorus.exists_eigenline.md#frag-574e5793)
 
 **Used by:**
 - [`Variety.exists_thetaFamily_of_points`](28-Variety.exists_thetaFamily_of_points.md#frag-e0e860d3)
@@ -89,7 +92,7 @@ lemma Variety.exists_isLieChart_hasSignature (j : ι → κ) (hη : IsDenseFamil
       IsLieChart A (ι := Fin (abelianDim E D.Index)) s U z m ∧
       HasSignature (preimage (s ≫ π ≫ specMap φ)).hom (star D.β - b) (D.β - b) m := by
 ```
-<sub>`frag:b7d008bb` · L1027–1047 · uses [`New.IsDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-031506d2), [`CMBase`](../../Uniformisation/AdelicFrames.lean/02-CMBase.md#frag-92afa7d9), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ThetaTorus`](../PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`ModuleObj`](../../AbelianScheme/Basic.lean/03-ModuleObj.md#frag-97bb3d1b) +5 more</sub>
+<sub>`frag:b7d008bb` · L1027–1047 · uses [`New.IsDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-031506d2), [`CMBase`](../../Uniformisation/AdelicFrames.lean/02-CMBase.md#frag-92afa7d9), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ThetaTorus`](../PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`ModuleObj`](../../AbelianScheme/Basic.lean/03-ModuleObj.md#frag-97bb3d1b) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +125,7 @@ TODO(agent): one line saying what this block is.
       ((x (j i)).exists_eigenline b fun d ↦ by simpa [← hψ] using hη_base (j i) d)
   · simpa [← assoc] using hβ.map (preimage (S.fromSpecStalk (s (closedPoint _)) ≫ π)).hom
 ```
-<sub>`frag:b26862b3` · L1049–1061 · uses [`exists_isLieChart`](../../AbelianScheme/TangentCoordinates.lean/20-exists_isLieChart.md#frag-4b35e6ed), [`stalk_eq_zero_of_dense`](../../../General/Geometry/GeometricPoints.lean/19-stalk_eq_zero_of_dense.md#frag-16473499), [`isGroupBaseChange_counit`](../../AbelianScheme/Pairings.lean/06-isGroupBaseChange_counit.md#frag-220c984b)</sub>
+<sub>`frag:b26862b3` · L1049–1061 · uses [`exists_isLieChart`](../../AbelianScheme/TangentCoordinates.lean/20-exists_isLieChart.md#frag-4b35e6ed), [`stalk_eq_zero_of_dense`](../../../General/Geometry/GeometricPoints.lean/19-stalk_eq_zero_of_dense.md#frag-16473499), [`isGroupBaseChange_counit`](../../AbelianScheme/Pairings.lean/06-isGroupBaseChange_counit.md#frag-220c984b), [`Uniformisation.hasSignature_iff`](../../Uniformisation/HolomorphicFamilies.lean/29-Uniformisation.hasSignature_iff.md#frag-57df1740), [`PeriodMap.intAction`](../PELThetaTori.lean/21-PeriodMap.intAction.md#frag-47a7dcba), [`ThetaTori.ThetaTorus.exists_eigenline`](11-ThetaTori.ThetaTorus.exists_eigenline.md#frag-574e5793)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

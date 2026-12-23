@@ -44,7 +44,8 @@ content_hash: 536e80167d0b
 - [`jetTangent`](05-jetTangent.md#frag-1d98db34)
 - [`EtaleChart.tangent_mem_range_of_jet`](06-EtaleChart.tangent_mem_range_of_jet.md#frag-bca4ecd2)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsTangentPoly.hasJacobianRatio_eval_div`](09-IsTangentPoly.hasJacobianRatio_eval_div.md#frag-cfa4025d)
 <!-- /frag:links -->
 
 <a id="frag-79b1656c"></a>

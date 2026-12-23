@@ -36,11 +36,14 @@ content_hash: 6b4284716d58
 **Source:** [`src/Lib/Adelic/TraceFormula/CoprimeFactors.lean` L826–886](../../../../../../src/Lib/Adelic/TraceFormula/CoprimeFactors.lean#L826-L886) · **File overview:** [CoprimeFactors.lean](README.md)
 
 **Depends on:**
+- [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`Gf`, `localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`TestFunction.translate`](../TestFunction.lean/04-TestFunction.translate.md#frag-b057dc30) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsCuspidalAt`](../TestFunction.lean/13-IsCuspidalAt.md#frag-3ce3dde0) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
+- [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsInvariantDistribution`](../FibreIntegral.lean/15-IsInvariantDistribution.md#frag-4db86b89) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
 - [`atSplitContinuous`](29-atSplitContinuous.md#frag-7dea351b)
 - [`charpolyLocus`](32-charpolyLocus.md#frag-2eb99d2c)
@@ -49,7 +52,6 @@ content_hash: 6b4284716d58
 - [`IsCuspidalAt.exists_sum_translate_eq_zero`](../TestFunction.lean/15-IsCuspidalAt.exists_sum_translate_eq_zero.md#frag-d8bcd8c1) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`compactMean`](../../Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`TestFunction.conjugate`](../FibreIntegral.lean/02-TestFunction.conjugate.md#frag-c733df44) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
-- [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`apply_compactMean`](../../Hecke/ClassSums.lean/34-map_compactMean-and-2-more.md#frag-c57b9fee) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`TestFunction.conjugate_apply`](../FibreIntegral.lean/03-TestFunction.conjugate_apply.md#frag-a5f829e5) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
 - [`atSplitContinuous_apply`](30-atSplitContinuous_apply.md#frag-5066b233)
@@ -67,7 +69,9 @@ content_hash: 6b4284716d58
 - [`isImage_blockLocus_smul`](42-isImage_blockLocus_smul.md#frag-027a6a69)
 - [`integral_indicator_iwasawaSet_eq_zero`](47-integral_indicator_iwasawaSet_eq_zero.md#frag-63d52a73)
 - [`TestFunction.integrable_prodMk_left`](../FibreIntegral.lean/09-TestFunction.integrable_prodMk_left.md#frag-5d42393b) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
+- [`IsInvariantDistribution.eq_zero_of_isImage`](../FibreIntegral.lean/37-IsInvariantDistribution.eq_zero_of_isImage.md#frag-9cc100ed) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
 - [`isOpen_localIntGL`, `isCompact_localIntGL`](../../Unitary/ComponentsAndBlockSums.lean/02-map_evalAt_cutGL-and-3-more.md#frag-696754f0) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`IsInvariantDistribution.map_compactMean`](../FibreIntegral.lean/16-IsInvariantDistribution.map_compactMean.md#frag-b66c6084) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
 
 **Used by:**
 - [`geometricSide_singleton_eq_zero`](../ReduciblePolynomials.lean/12-geometricSide_singleton_eq_zero.md#frag-53aa8e60) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
@@ -97,7 +101,7 @@ theorem eq_zero_of_coprime_factors (hAB : IsCoprime A B) (hA : ¬IsUnit A) (hB :
       (∀ y : Gf E n, (y.atPlace w).1.charpoly = A * B → f.1 y = 0) → I f = 0)
     {φ : TestFunction (Gf E n)} (hφ : IsCuspidalAt hw φ) : I φ = 0 := by
 ```
-<sub>`frag:40e06f08` · L826–839 · uses [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`TestFunction.translate`](../TestFunction.lean/04-TestFunction.translate.md#frag-b057dc30), [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`IsCuspidalAt`](../TestFunction.lean/13-IsCuspidalAt.md#frag-3ce3dde0)</sub>
+<sub>`frag:40e06f08` · L826–839 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`TestFunction.translate`](../TestFunction.lean/04-TestFunction.translate.md#frag-b057dc30), [`Gf.atPlace`](../../Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`IsCuspidalAt`](../TestFunction.lean/13-IsCuspidalAt.md#frag-3ce3dde0), [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -163,7 +167,7 @@ end Place
 
 end New
 ```
-<sub>`frag:2726a9b5` · L841–886 · uses [`IsInvariantDistribution`](../FibreIntegral.lean/15-IsInvariantDistribution.md#frag-4db86b89), [`atSplitContinuous`](29-atSplitContinuous.md#frag-7dea351b), [`charpolyLocus`](32-charpolyLocus.md#frag-2eb99d2c), [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`exists_finset_card_eq_natDegree`](25-exists_finset_card_eq_natDegree.md#frag-3a1a66f4), [`IsCuspidalAt.exists_sum_translate_eq_zero`](../TestFunction.lean/15-IsCuspidalAt.exists_sum_translate_eq_zero.md#frag-d8bcd8c1), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +23 more</sub>
+<sub>`frag:2726a9b5` · L841–886 · uses [`IsInvariantDistribution`](../FibreIntegral.lean/15-IsInvariantDistribution.md#frag-4db86b89), [`atSplitContinuous`](29-atSplitContinuous.md#frag-7dea351b), [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`charpolyLocus`](32-charpolyLocus.md#frag-2eb99d2c), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`ofSplitPlace`](../../Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`exists_finset_card_eq_natDegree`](25-exists_finset_card_eq_natDegree.md#frag-3a1a66f4) +27 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

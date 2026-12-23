@@ -39,6 +39,7 @@ content_hash: 6195d29b6f3e
 **Depends on:**
 - [`quadInt`, `taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95) · `src/Lib/CM/Sigma/Basic.lean`
 - [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 - [`exists_isIsogeny_of_mul_mem_lattice`](../../Sigma/Basic.lean/08-exists_isIsogeny_of_mul_mem_lattice.md#frag-4829b6cd) · `src/Lib/CM/Sigma/Basic.lean`
 - [`rescale_translatedY_mem_integralSeriesRing`](../../Integrality/IsogenyIntegrality.lean/04-rescale_translatedY_mem_integralSeriesRing.md#frag-1ee14d0d) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
@@ -66,7 +67,7 @@ lemma rescale_translatedY_mem_of_mem_quadInt {α : ℂ} (hα : α ∈ quadInt d)
   obtain ⟨ν, hν⟩ := exists_isIsogeny_of_mul_mem_lattice (C.mul_mem_of_quadInt hα)
   exact C.rescale_translatedY_mem_integralSeriesRing hν
 ```
-<sub>`frag:ef41bb74` · L193–198 · uses [`quadInt`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`exists_isIsogeny_of_mul_mem_lattice`](../../Sigma/Basic.lean/08-exists_isIsogeny_of_mul_mem_lattice.md#frag-4829b6cd), [`rescale_translatedY_mem_integralSeriesRing`](../../Integrality/IsogenyIntegrality.lean/04-rescale_translatedY_mem_integralSeriesRing.md#frag-1ee14d0d)</sub>
+<sub>`frag:ef41bb74` · L193–198 · uses [`quadInt`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`exists_isIsogeny_of_mul_mem_lattice`](../../Sigma/Basic.lean/08-exists_isIsogeny_of_mul_mem_lattice.md#frag-4829b6cd), [`rescale_translatedY_mem_integralSeriesRing`](../../Integrality/IsogenyIntegrality.lean/04-rescale_translatedY_mem_integralSeriesRing.md#frag-1ee14d0d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -45,7 +45,8 @@ content_hash: 9c05875455ca
 - [`IsIntMatrix.mulVec`](../../../General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-5ef09b4f) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`IsSaturating.mul_val_mem`, `IsSaturating.val_mem`](24-IsSaturating.inv_mul_mem-and-9-more.md#frag-770de305)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`latticeMeasure_inter_eq_glMultiplier`](50-latticeMeasure_inter_eq_glMultiplier.md#frag-8b94a3c4)
 <!-- /frag:links -->
 
 <a id="frag-266aec3a"></a>
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
     have h_x : u.val *ᵥ u⁻¹.val *ᵥ x ∈ stdLattice E ι := IsIntMatrix.mulVec h.val_mem hx
     exact ⟨by simpa using h_gx, by simpa using h_x⟩
 ```
-<sub>`frag:1c81d78c` · L1003–1012 · uses [`IsIntMatrix.mulVec`](../../../General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-5ef09b4f), [`_root_.New.stdLattice`](03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`IsSaturating.mul_val_mem`](24-IsSaturating.inv_mul_mem-and-9-more.md#frag-770de305), [`IsSaturating.val_mem`](24-IsSaturating.inv_mul_mem-and-9-more.md#frag-dacf36f2)</sub>
+<sub>`frag:1c81d78c` · L1003–1012 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsIntMatrix.mulVec`](../../../General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-5ef09b4f), [`_root_.New.stdLattice`](03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`IsSaturating.mul_val_mem`](24-IsSaturating.inv_mul_mem-and-9-more.md#frag-770de305), [`IsSaturating.val_mem`](24-IsSaturating.inv_mul_mem-and-9-more.md#frag-dacf36f2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

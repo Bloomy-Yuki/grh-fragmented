@@ -41,6 +41,7 @@ $$|c_B|_l=|l|_l^{-g_l}.$$
 - [`invGainFactor`, `gainExponent`](05-gainExponent-and-1-more.md#frag-9591e106)
 - [`prime_of_mem_smallNonsplitPrimes_union`](06-prime_of_mem_smallNonsplitPrimes_union.md#frag-b92a16dc)
 - [`chiK`](../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`x₁`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`chiK_eq_one_or_le_of_notMem_smallNonsplitPrimes`](../../UpperBound/Divisibility/LocalDivisibility.lean/12-chiK_eq_one_or_le_of_notMem_smallNonsplitPrimes.md#frag-c4516052) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
 - [`gain_eq_zero`](../../UpperBound/Size/Estimates.lean/06-gain_eq_zero.md#frag-bb8434b6) · `src/New/UpperBound/Size/Estimates.lean`
@@ -93,7 +94,7 @@ Proof.
       chiK_eq_one_or_le_of_notMem_smallNonsplitPrimes h_notMem
     simp [gainExponent, D.gain_eq_zero h_cases, D.divisibilityError_eq_zero hN h_cases]
 ```
-<sub>`frag:84d6d78b` · L172–183 · uses [`prime_of_mem_smallNonsplitPrimes_union`](06-prime_of_mem_smallNonsplitPrimes_union.md#frag-b92a16dc), [`chiK`](../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`x₁`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`chiK_eq_one_or_le_of_notMem_smallNonsplitPrimes`](../../UpperBound/Divisibility/LocalDivisibility.lean/12-chiK_eq_one_or_le_of_notMem_smallNonsplitPrimes.md#frag-c4516052), [`gainExponent`](05-gainExponent-and-1-more.md#frag-824f6625), [`gain_eq_zero`](../../UpperBound/Size/Estimates.lean/06-gain_eq_zero.md#frag-bb8434b6), [`divisibilityError_eq_zero`](03-divisibilityError_nonneg-and-2-more.md#frag-2357ebd2)</sub>
+<sub>`frag:84d6d78b` · L172–183 · uses [`prime_of_mem_smallNonsplitPrimes_union`](06-prime_of_mem_smallNonsplitPrimes_union.md#frag-b92a16dc), [`chiK`](../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`x₁`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`chiK_eq_one_or_le_of_notMem_smallNonsplitPrimes`](../../UpperBound/Divisibility/LocalDivisibility.lean/12-chiK_eq_one_or_le_of_notMem_smallNonsplitPrimes.md#frag-c4516052), [`gainExponent`](05-gainExponent-and-1-more.md#frag-824f6625), [`gain_eq_zero`](../../UpperBound/Size/Estimates.lean/06-gain_eq_zero.md#frag-bb8434b6), [`divisibilityError_eq_zero`](03-divisibilityError_nonneg-and-2-more.md#frag-2357ebd2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

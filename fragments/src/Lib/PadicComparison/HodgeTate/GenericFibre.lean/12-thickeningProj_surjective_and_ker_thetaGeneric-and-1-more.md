@@ -39,6 +39,7 @@ content_hash: 77c67ea7d9e9
 
 **Depends on:**
 - [`thickeningProj`](09-Thickening-and-2-more.md#frag-0d098326)
+- [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`thetaGeneric`](06-instance-IsScalarTower-OC-C_-p-c.GenericRing-and-1-more.md#frag-3c6229a4)
 - [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
@@ -54,6 +55,8 @@ content_hash: 77c67ea7d9e9
 - [`mulMu_proj_mul`](30-mulMu_proj_mul.md#frag-6d5eb426)
 - [`map_mulMu`](31-map_mulMu.md#frag-d989e4ea)
 - [`exact_mulMu_proj`](33-exact_mulMu_proj.md#frag-106c1e15)
+- [`thickeningOver.shortExact_oneSubMu`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/05-thickeningOver.shortExact_oneSubMu.md#frag-9a02555d) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`thickeningOver.mulMu_twist`](../GaloisWeight.lean/04-thickeningOver.mulMu_twist.md#frag-82300ef1) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
 <!-- /frag:links -->
 
 <a id="frag-b01802df"></a>
@@ -71,7 +74,7 @@ lemma thickeningProj_surjective_and_ker_thetaGeneric :
         span {algebraMap Ainf (Localization.Away (p : WittVector p c.TiltRing)) xi} :=
   ⟨c.thickeningProj_surjective, c.ker_thetaGeneric_eq_span_xi⟩
 ```
-<sub>`frag:b01802df` · L169–173 · uses [`thickeningProj`](09-Thickening-and-2-more.md#frag-0d098326), [`thetaGeneric`](06-instance-IsScalarTower-OC-C_-p-c.GenericRing-and-1-more.md#frag-3c6229a4), [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`xi`](../../../PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`thickeningProj_surjective`](10-thickeningProj_surjective.md#frag-c185a78f), [`ker_thetaGeneric_eq_span_xi`](11-ker_thetaGeneric_eq_span_xi.md#frag-8621f0b2)</sub>
+<sub>`frag:b01802df` · L169–173 · uses [`thickeningProj`](09-Thickening-and-2-more.md#frag-0d098326), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`thetaGeneric`](06-instance-IsScalarTower-OC-C_-p-c.GenericRing-and-1-more.md#frag-3c6229a4), [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`xi`](../../../PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`thickeningProj_surjective`](10-thickeningProj_surjective.md#frag-c185a78f), [`ker_thetaGeneric_eq_span_xi`](11-ker_thetaGeneric_eq_span_xi.md#frag-8621f0b2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +96,7 @@ TODO(agent): one line saying what this block is.
 lemma ker_thickeningProj_sq : ker c.thickeningProj ^ 2 = ⊥ := by
   simp [thickeningProj, ker_quotient_lift, ← Ideal.map_pow]
 ```
-<sub>`frag:2d45f10d` · L176–177 · uses [`thickeningProj`](09-Thickening-and-2-more.md#frag-0d098326)</sub>
+<sub>`frag:2d45f10d` · L176–177 · uses [`thickeningProj`](09-Thickening-and-2-more.md#frag-0d098326), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

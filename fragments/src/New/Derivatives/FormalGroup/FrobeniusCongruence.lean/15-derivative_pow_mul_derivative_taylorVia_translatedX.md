@@ -39,6 +39,7 @@ content_hash: b0d5ff3276da
 **Depends on:**
 - [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`translatedX`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`derivative_derivative_taylorVia_translatedX`](14-derivative_derivative_taylorVia_translatedX.md#frag-fc2bc51b)
 - [`derivative_taylorVia_translatedX_sq`](13-derivative_taylorVia_translatedX_sq.md#frag-ceadc461)
 
@@ -63,7 +64,7 @@ lemma derivative_pow_mul_derivative_taylorVia_translatedX (n : ℕ) :
       ((n + 1) * ι C.a₁ ^ 2 : K) • taylorVia ι C.translatedX ^ (n + 1) +
       (4 * n + 2 : K) • taylorVia ι C.translatedX ^ n := by
 ```
-<sub>`frag:bf95d2c7` · L347–353 · uses [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad)</sub>
+<sub>`frag:bf95d2c7` · L347–353 · uses [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
 
 end Derivatives
 ```
-<sub>`frag:ffbfb440` · L355–366 · uses [`derivative_derivative_taylorVia_translatedX`](14-derivative_derivative_taylorVia_translatedX.md#frag-fc2bc51b), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`derivative_taylorVia_translatedX_sq`](13-derivative_taylorVia_translatedX_sq.md#frag-ceadc461)</sub>
+<sub>`frag:ffbfb440` · L355–366 · uses [`derivative_derivative_taylorVia_translatedX`](14-derivative_derivative_taylorVia_translatedX.md#frag-fc2bc51b), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`derivative_taylorVia_translatedX_sq`](13-derivative_taylorVia_translatedX_sq.md#frag-ceadc461)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

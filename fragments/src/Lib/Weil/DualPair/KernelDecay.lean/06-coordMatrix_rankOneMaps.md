@@ -38,11 +38,12 @@ content_hash: e690f43cbe3d
 **Depends on:**
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.onHom`](../Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`G`, `stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.rankOneMaps`](02-Space.rankOneMaps.md#frag-1c0b442b)
 - [`shiftMatrix`](../ShortIsotropicVectors.lean/08-shiftMatrix.md#frag-1ddefe43) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
 - [`Space.coordMatrix`](../ShortIsotropicVectors.lean/02-Space.coordMatrix.md#frag-7f08aaad) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
-- [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.adeleMatrix_mul`, `G.adeleMatrix_one`](../../../Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleMatrix`](../../MixedModel/IsotropicSplitting.lean/13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-7bdb3ae4) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
@@ -71,7 +72,7 @@ lemma coordMatrix_rankOneMaps :
     (S.hom T).coordMatrix (onHom (g, h)) (S.rankOneMaps d c) =
       shiftMatrix s (T.coordMatrix h d) (S.coordMatrix g c) := by
 ```
-<sub>`frag:01ab07a1` · L143–148 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`G.onHom`](../Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551), [`Space.rankOneMaps`](02-Space.rankOneMaps.md#frag-1c0b442b), [`shiftMatrix`](../ShortIsotropicVectors.lean/08-shiftMatrix.md#frag-1ddefe43), [`Space.coordMatrix`](../ShortIsotropicVectors.lean/02-Space.coordMatrix.md#frag-7f08aaad)</sub>
+<sub>`frag:01ab07a1` · L143–148 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G.onHom`](../Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.rankOneMaps`](02-Space.rankOneMaps.md#frag-1c0b442b), [`shiftMatrix`](../ShortIsotropicVectors.lean/08-shiftMatrix.md#frag-1ddefe43), [`Space.coordMatrix`](../ShortIsotropicVectors.lean/02-Space.coordMatrix.md#frag-7f08aaad)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +107,7 @@ TODO(agent): one line saying what this block is.
     ← mul_kronecker_mul, ← transpose_mul, ← transpose_mul, Prod.fst_inv, inv_inv, h_source]
   rfl
 ```
-<sub>`frag:5419a8a7` · L150–164 · uses [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`G.adeleMatrix_mul`](../../../Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949), [`G.adeleMatrix_one`](../../../Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-c32ba79f), [`G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleMatrix`](../../MixedModel/IsotropicSplitting.lean/13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-7bdb3ae4), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`Space.coordMatrix`](../ShortIsotropicVectors.lean/02-Space.coordMatrix.md#frag-7f08aaad), [`map_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-43c04ff2) +3 more</sub>
+<sub>`frag:5419a8a7` · L150–164 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`G.adeleMatrix_mul`](../../../Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949), [`G.adeleMatrix_one`](../../../Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-c32ba79f), [`G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleMatrix`](../../MixedModel/IsotropicSplitting.lean/13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-7bdb3ae4), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

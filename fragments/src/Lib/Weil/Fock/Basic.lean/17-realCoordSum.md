@@ -39,6 +39,7 @@ content_hash: d4fac9b9a01b
 - [`realHeisenberg`](02-realHeisenberg.md#frag-3a63bbef)
 - [`realVac`](03-realVac-and-2-more.md#frag-2d111554)
 - [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`OrthogonalSum`](../../Construction/WeilOperators.lean/20-OrthogonalSum.md#frag-5e1c7efb) · `src/Lib/Weil/Construction/WeilOperators.lean`
 
 **Used by:**
 - [`realBoxProd_realHeisenbergOp_vacVector`](../../../SiegelWeil/Tower/TestVector.lean/14-realBoxProd_realHeisenbergOp_vacVector.md#frag-1fd80c29) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
@@ -115,7 +116,7 @@ def realCoordSum {ι₁ ι₂ : Type*} [Fintype ι₁] [DecidableEq ι₁] [Fint
     simp [← exp_add, ← e.sum_comp, dotProduct, realVac]
     grind
 ```
-<sub>`frag:a9794400` · L425–441 · uses [`realHeisenberg`](02-realHeisenberg.md#frag-3a63bbef), [`realVac`](03-realVac-and-2-more.md#frag-2d111554), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639)</sub>
+<sub>`frag:a9794400` · L425–441 · uses [`realHeisenberg`](02-realHeisenberg.md#frag-3a63bbef), [`realVac`](03-realVac-and-2-more.md#frag-2d111554), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`OrthogonalSum`](../../Construction/WeilOperators.lean/20-OrthogonalSum.md#frag-5e1c7efb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

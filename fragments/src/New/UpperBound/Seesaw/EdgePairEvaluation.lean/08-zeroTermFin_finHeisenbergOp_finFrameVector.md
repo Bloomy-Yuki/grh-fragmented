@@ -38,17 +38,21 @@ content_hash: f222b59ea38b
 
 **Depends on:**
 - [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`finFrameVector`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/11-finFrameVector-and-1-more.md#frag-e76b5816) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`𝒮`, `ϱ`, `finVec`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`zeroTermFin`](02-zeroTermFin.md#frag-013618af)
 - [`finHeisenbergOp`, `integrated`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`semichar`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/08-semichar.md#frag-26368a4f) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
+- [`star_dot_finFrameVector`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/15-star_dot_finFrameVector.md#frag-ab6ebede) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`IsVacuum.Model`](../../../../Lib/Weil/Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`realHeisenberg`](../../../../Lib/Weil/Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realSigns`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`rho_integrated`](../../../../Lib/Weil/Construction/VacuumProjections.lean/05-rho_integrated.md#frag-c8cee2e8) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`zeroTerm`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`slice_zero`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/07-slice_zero-and-5-more.md#frag-5674b44c) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`frameAt`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/50-frameAt.md#frag-769a164e) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`_root_.New.mulVec_finVec`](../../../../Lib/Weil/Construction/VacuumProjections.lean/08-exists_rho_integrated_eq-and-4-more.md#frag-6716b653) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 
 **Used by:**
@@ -74,7 +78,7 @@ lemma zeroTermFin_finHeisenbergOp_finFrameVector (D : V.Splitting V₀ p) (b : p
     {z : n → 𝔸f E} {w : n₀ → 𝔸f E} (hz : z = D.finFrameVector 1 1 0 w b) (f : 𝒮 V) :
     zeroTermFin D (V.finHeisenbergOp z f) = V₀.finHeisenbergOp w (zeroTermFin D f) := by
 ```
-<sub>`frag:0c4431f7` · L196–202 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finFrameVector`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/11-finFrameVector-and-1-more.md#frag-e76b5816), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`zeroTermFin`](02-zeroTermFin.md#frag-013618af), [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8)</sub>
+<sub>`frag:0c4431f7` · L196–202 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finFrameVector`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/11-finFrameVector-and-1-more.md#frag-e76b5816), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`zeroTermFin`](02-zeroTermFin.md#frag-013618af), [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +107,7 @@ TODO(agent): one line saying what this block is.
       mulVec_finVec, mulVec_add, ← Matrix.map_mul]
   simp [finHeisenbergOp, zeroTermFin, h_char, h_real, h_law]
 ```
-<sub>`frag:4a883dd5` · L204–212 · uses [`semichar`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/08-semichar.md#frag-26368a4f), [`IsVacuum.Model`](../../../../Lib/Weil/Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`realHeisenberg`](../../../../Lib/Weil/Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`integrated`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819), [`ϱ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finVec`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`rho_integrated`](../../../../Lib/Weil/Construction/VacuumProjections.lean/05-rho_integrated.md#frag-c8cee2e8) +5 more</sub>
+<sub>`frag:4a883dd5` · L204–212 · uses [`semichar`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/08-semichar.md#frag-26368a4f), [`star_dot_finFrameVector`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/15-star_dot_finFrameVector.md#frag-ab6ebede), [`IsVacuum.Model`](../../../../Lib/Weil/Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`realHeisenberg`](../../../../Lib/Weil/Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`integrated`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ϱ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

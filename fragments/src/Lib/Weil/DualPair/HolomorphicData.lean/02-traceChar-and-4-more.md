@@ -56,6 +56,7 @@ content_hash: 2f94932693ca
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finRightRep`](../../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-ecf19fa0) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`principalLevel`](../../../Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 
@@ -228,7 +229,7 @@ def rapidOfLevel : Submodule ℂ (G E s → ℂ) :=
   V.rapidFunctions.toSubmodule ⊓
     Representation.invariants ((finRightRep E s).comp (principalLevel n a).subtype)
 ```
-<sub>`frag:bfc3b732` · L113–117 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59), [`finRightRep`](../../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-ecf19fa0), [`principalLevel`](../../../Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260)</sub>
+<sub>`frag:bfc3b732` · L113–117 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`finRightRep`](../../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-ecf19fa0), [`principalLevel`](../../../Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

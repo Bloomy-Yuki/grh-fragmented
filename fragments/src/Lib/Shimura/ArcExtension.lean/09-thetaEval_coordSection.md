@@ -38,6 +38,8 @@ content_hash: 0aadde90bd35
 **Depends on:**
 - [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`ThetaTori.LatticeForm`](../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`thetaEval`](07-thetaEval.md#frag-357482b5)
 - [`coordSection`](../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-c866a1c5) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`thetaEval_eq_iff`](08-thetaEval_eq_iff.md#frag-904bd150)
@@ -64,7 +66,7 @@ lemma thetaEval_coordSection (h : HasThetaCoords Λ (atGeneric s) L B χ θ) (i 
 
 end ThetaEval
 ```
-<sub>`frag:2100faf3` · L188–193 · uses [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582), [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`thetaEval`](07-thetaEval.md#frag-357482b5), [`coordSection`](../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-c866a1c5), [`thetaEval_eq_iff`](08-thetaEval_eq_iff.md#frag-904bd150)</sub>
+<sub>`frag:2100faf3` · L188–193 · uses [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582), [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`ThetaTori.LatticeForm`](../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`thetaEval`](07-thetaEval.md#frag-357482b5), [`coordSection`](../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-c866a1c5), [`thetaEval_eq_iff`](08-thetaEval_eq_iff.md#frag-904bd150)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

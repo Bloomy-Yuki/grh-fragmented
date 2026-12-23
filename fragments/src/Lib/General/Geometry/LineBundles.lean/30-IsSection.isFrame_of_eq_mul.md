@@ -39,11 +39,17 @@ content_hash: 98ab6db2b981
 **Depends on:**
 - [`PointFn`, `LandsIn`](02-specMap-and-2-more.md#frag-53689701)
 - [`IsSection`, `mul`, `inv`, `IsFrame`, `pull`](07-PointFn.pull-and-8-more.md#frag-1788bbf2)
+- [`LineBundle`](06-LineBundle.md#frag-b1f0541f)
 - [`le_of_cover`](13-le_of_cover.md#frag-17513cf8)
 - [`landsIn_preimage`](03-landsIn_inf-and-3-more.md#frag-7e530292)
 - [`landsIn_basicOpen`](22-landsIn_basicOpen.md#frag-c9d00754)
+- [`exists_ofSection`](25-exists_ofSection-and-3-more.md#frag-2e0e2fc3)
+- [`LineBundle.isOpenCover`](10-LandsIn.mono-and-9-more.md#frag-28332b1b)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_section_mul`](31-exists_section_mul.md#frag-ff139ff7)
+- [`exists_isFrame_of_fpqc`](32-exists_isFrame_of_fpqc.md#frag-6882c0c6)
+- [`IsIsomorphic.exists_isFrame`](34-IsIsomorphic.exists_isFrame-and-2-more.md#frag-7771642d)
 <!-- /frag:links -->
 
 <a id="frag-da23f30c"></a>
@@ -65,7 +71,7 @@ lemma IsSection.isFrame_of_eq_mul (p : Y ⟶ X) [Surjective p] {r : κ → Point
         r i A (t ≫ p) = u (i, a) A t * s a A (t ≫ p)) :
     M.IsFrame r := by
 ```
-<sub>`frag:da23f30c` · L755–763 · uses [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`IsSection`](07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`mul`](07-PointFn.pull-and-8-more.md#frag-1e13489c), [`inv`](07-PointFn.pull-and-8-more.md#frag-2a11b451), [`IsFrame`](07-PointFn.pull-and-8-more.md#frag-9d63ea3f), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca)</sub>
+<sub>`frag:da23f30c` · L755–763 · uses [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`IsSection`](07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`mul`](07-PointFn.pull-and-8-more.md#frag-1e13489c), [`inv`](07-PointFn.pull-and-8-more.md#frag-2a11b451), [`IsFrame`](07-PointFn.pull-and-8-more.md#frag-9d63ea3f), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +106,7 @@ TODO(agent): one line saying what this block is.
   rw [← hc A t ht]
   exact (landsIn_basicOpen ht c).1 (ht.mono h_le)
 ```
-<sub>`frag:a81832ba` · L765–779 · uses [`le_of_cover`](13-le_of_cover.md#frag-17513cf8), [`pull`](07-PointFn.pull-and-8-more.md#frag-adda6357), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca), [`landsIn_preimage`](03-landsIn_inf-and-3-more.md#frag-7e530292), [`landsIn_basicOpen`](22-landsIn_basicOpen.md#frag-c9d00754)</sub>
+<sub>`frag:a81832ba` · L765–779 · uses [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`le_of_cover`](13-le_of_cover.md#frag-17513cf8), [`pull`](07-PointFn.pull-and-8-more.md#frag-adda6357), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca), [`landsIn_preimage`](03-landsIn_inf-and-3-more.md#frag-7e530292), [`landsIn_basicOpen`](22-landsIn_basicOpen.md#frag-c9d00754), [`exists_ofSection`](25-exists_ofSection-and-3-more.md#frag-2e0e2fc3), [`LineBundle.isOpenCover`](10-LandsIn.mono-and-9-more.md#frag-28332b1b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,12 +38,15 @@ content_hash: b569c0e40859
 
 **Depends on:**
 - [`IsEquivariantLift`](../../SingularForms/CentreCoefficients.lean/11-IsEquivariantLift.md#frag-bf7369a3) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
-- [`SplitTameChar.exists_atPlaces_eq`](../../../ClassField/HeckeCharacter/TameModulus.lean/09-SplitTameChar.exists_atPlaces_eq.md#frag-b9349450) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`SplitTameChar.exists_atPlaces_eq`](../../../ClassField/HeckeCharacter/TameModulus.lean/09-SplitTameChar.exists_atPlaces_eq.md#frag-b9349450) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 
 **Used by:**
 - [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_eq_zero`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/11-New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_.md#frag-35004703) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`thetaLarge_eq_smul_of_areMatched`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/10-thetaLarge_eq_smul_of_areMatched.md#frag-02e8eff6) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-f199c256"></a>
@@ -62,7 +65,7 @@ lemma comp_mul_mem_ker (h𝒟 : IsEquivariantLift 𝔠 X M 𝒟) (g : GL m (LocP
     (Ψ : Matrix m b (LocProd 𝔠.ramifiedPlaces) → ℂ) (hΨ : Ψ ∈ M ⊓ 𝒟.ker) :
     (fun y : Matrix m b (LocProd 𝔠.ramifiedPlaces) ↦ Ψ (g.val * y)) ∈ M ⊓ 𝒟.ker := by
 ```
-<sub>`frag:f199c256` · L690–695 · uses [`IsEquivariantLift`](../../SingularForms/CentreCoefficients.lean/11-IsEquivariantLift.md#frag-bf7369a3), [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb)</sub>
+<sub>`frag:f199c256` · L690–695 · uses [`IsEquivariantLift`](../../SingularForms/CentreCoefficients.lean/11-IsEquivariantLift.md#frag-bf7369a3), [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +97,7 @@ end New.Exchange.IsEquivariantLift
 
 end
 ```
-<sub>`frag:4169eda9` · L697–708 · uses [`SplitTameChar.exists_atPlaces_eq`](../../../ClassField/HeckeCharacter/TameModulus.lean/09-SplitTameChar.exists_atPlaces_eq.md#frag-b9349450), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba)</sub>
+<sub>`frag:4169eda9` · L697–708 · uses [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`SplitTameChar.exists_atPlaces_eq`](../../../ClassField/HeckeCharacter/TameModulus.lean/09-SplitTameChar.exists_atPlaces_eq.md#frag-b9349450)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

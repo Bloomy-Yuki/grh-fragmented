@@ -36,7 +36,8 @@ content_hash: f7fe038c7bb7
 <!-- frag:links -->
 **Source:** [`src/New/UpperBound/ElementaryDivisors/Depth.lean` L92–98](../../../../../../src/New/UpperBound/ElementaryDivisors/Depth.lean#L92-L98) · **File overview:** [Depth.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
 - [`entryFormValue_injective`](25-entryFormValue_injective.md#frag-66e50027)
@@ -59,7 +60,7 @@ theorem residue_eq_of_embedding_eq {s : ZMod N} {u v : W}
   rw [← sub_eq_zero, ← map_sub, residue_eq_zero_iff, mem_maximalIdeal, mem_nonunits_iff]
   exact fun h_unit ↦ (h_unit.map (T.embedding s)).ne_zero (by rw [map_sub, huv, sub_self])
 ```
-<sub>`frag:19dcea93` · L92–98</sub>
+<sub>`frag:19dcea93` · L92–98 · uses [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

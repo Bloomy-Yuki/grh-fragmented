@@ -50,7 +50,9 @@ content_hash: 3e89214430e5
 - [`IsSplitPrimeToDisc.isSplit_of_below`](../../../GaloisRep/Main/QuadraticStep.lean/02-IsSplitPrimeToDisc.isSplit_of_below-and-1-more.md#frag-ceaa506e) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
 - [`IsSplitPrimeToDisc.exists_place_above_ne`](../../../GaloisRep/Main/QuadraticStep.lean/03-IsSplitPrimeToDisc.exists_place_above_ne.md#frag-8106d4d2) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
 - [`New.GaloisRep.mem_or_star_mem_insert_filter_of_isSplitPrimeToDisc`](../../../GaloisRep/Main/SeedRepresentation.lean/12-New.GaloisRep.mem_or_star_mem_insert_filter_of_isSplitPrimeT.md#frag-12d7eeda) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`invHeckeIsogeny_inv_at_eq_basicCosetRep`](../../CongruenceRelation/HeckeNeighbours.lean/04-invHeckeIsogeny_inv_at_eq_basicCosetRep.md#frag-85de9781) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`New.GaloisRep.IsSplitPrimeToDisc.isSplit`, `New.GaloisRep.IsSplitPrimeToDisc.prime_q`, `New.GaloisRep.IsSplitPrimeToDisc.q_mem_asIdeal_iff`](12-New.GaloisRep.IsSplitPrimeToDisc.isSplit-and-2-more.md#frag-b15d1783)
+- [`pel_good_of_safe`](../../IntegralModel/PELDataExistence.lean/07-pel_good_of_safe.md#frag-10bba10b) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
 <!-- /frag:links -->
 
 <a id="frag-0cb1f236"></a>

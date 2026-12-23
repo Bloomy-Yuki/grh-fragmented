@@ -37,6 +37,8 @@ Weakening rule: from $e^{l}\le F$ and $|F|\le e^{l'}$ one gets $|F|\le e^{c}$ fo
 
 **Depends on:**
 - [`HasLogLower`, `HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-d2c0b94d)
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -58,7 +60,7 @@ lemma HasLogBound.of_lower_of_upper {F l l' c : ℝ} {u : Bool}
     (h_exp : if u then l' ≤ c else c ≤ l) : HasLogBound D u F c :=
   .of_mem_Icc F F ⟨le_rfl, le_rfl⟩ h_exp
 ```
-<sub>`frag:34a8c390` · L234–239 · uses [`HasLogLower`](07-HasLogUpper-and-1-more.md#frag-d2c0b94d), [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)</sub>
+<sub>`frag:34a8c390` · L234–239 · uses [`HasLogLower`](07-HasLogUpper-and-1-more.md#frag-d2c0b94d), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

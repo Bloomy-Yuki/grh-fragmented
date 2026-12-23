@@ -39,6 +39,9 @@ content_hash: cd173987d148
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`, `frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`linkVectors`](../LinkVectors.lean/02-linkVectors-and-1-more.md#frag-375aa790) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
 - [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a) · `src/New/Spanning/Unfolding/Link.lean`
 - [`minorNorm`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-f7e38b01) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
@@ -47,7 +50,6 @@ content_hash: cd173987d148
 - [`gram_linkVectors`](../LinkVectors.lean/14-gram_linkVectors.md#frag-7c9f0650) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
 - [`abs_norm_eq_prod_norm_sq`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/14-f_star-and-1-more.md#frag-a2080643) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasCellRank.norm_det_gram_linkVectors`](../LinkVectors.lean/16-HasCellRank.norm_det_gram_linkVectors.md#frag-d54eb52a) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
 
 **Used by:**
@@ -79,7 +81,7 @@ lemma HasCellRank.abs_norm_minor_gram_linkVectors_mul_le (h_cell : S.HasCellRank
         S.minorNorm j γ ^ 2 ≤
       (S.termDiscNorm γ ⊔ S.N ^ numInfPlaces E * S.minorNorm j γ) ^ 2 := by
 ```
-<sub>`frag:d3808260` · L210–224 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`linkVectors`](../LinkVectors.lean/02-linkVectors-and-1-more.md#frag-375aa790), [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a), [`minorNorm`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-f7e38b01), [`termDiscNorm`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-7bf8cb0f)</sub>
+<sub>`frag:d3808260` · L210–224 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`linkVectors`](../LinkVectors.lean/02-linkVectors-and-1-more.md#frag-375aa790), [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a), [`minorNorm`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-f7e38b01) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +131,7 @@ TODO(agent): one line saying what this block is.
       simp [field, prod_pow, pow_mul, prod_mul_distrib, prod_div_distrib]
     grw [h_det, h_norm, termDiscNorm, ← le_max_left]
 ```
-<sub>`frag:98e5bfd7` · L226–255 · uses [`minorNorm`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-f7e38b01), [`HasCellRank.minorNorm_pos`](../BorderedDeterminant.lean/24-HasCellRank.minorNorm_pos.md#frag-1f594285), [`linkVectors`](../LinkVectors.lean/02-linkVectors-and-1-more.md#frag-375aa790), [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a), [`gram_linkVectors`](../LinkVectors.lean/14-gram_linkVectors.md#frag-7c9f0650), [`abs_norm_eq_prod_norm_sq`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/14-f_star-and-1-more.md#frag-a2080643), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851) +2 more</sub>
+<sub>`frag:98e5bfd7` · L226–255 · uses [`minorNorm`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-f7e38b01), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`HasCellRank.minorNorm_pos`](../BorderedDeterminant.lean/24-HasCellRank.minorNorm_pos.md#frag-1f594285), [`linkVectors`](../LinkVectors.lean/02-linkVectors-and-1-more.md#frag-375aa790), [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a), [`gram_linkVectors`](../LinkVectors.lean/14-gram_linkVectors.md#frag-7c9f0650) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -99,7 +99,7 @@ TODO(agent): one line saying what this block is.
     ring
   linarith
 ```
-<sub>`frag:5289bbdc` · L382–398 · uses [`star_dotProduct_mulVec_comm`](../../../Adelic/Witt/WittTheorem.lean/03-star_dotProduct_mulVec_comm.md#frag-b2039605)</sub>
+<sub>`frag:5289bbdc` · L382–398 · uses [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`star_dotProduct_mulVec_comm`](../../../Adelic/Witt/WittTheorem.lean/03-star_dotProduct_mulVec_comm.md#frag-b2039605)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,6 +41,7 @@ content_hash: 0ceecbadd6a4
 **Depends on:**
 - [`torusEval`](02-torusEval.md#frag-4c4c6189)
 - [`_root_.New.HCParam.rootProd`](10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155)
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`alternant`](06-alternant-and-1-more.md#frag-c5a3ed4e)
 
 **Used by:**
@@ -99,7 +100,7 @@ lemma torusEval_rootProd_ne_zero {x : n → Circle} (hx : Injective x) :
   exact prod_ne_zero_iff.2 fun a _ ↦ prod_ne_zero_iff.2 fun b hb ↦
     sub_ne_zero.2 (Circle.coe_injective.ne (hx.ne (by grind)))
 ```
-<sub>`frag:0d929679` · L206–213 · uses [`torusEval`](02-torusEval.md#frag-4c4c6189), [`_root_.New.HCParam.rootProd`](10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155), [`torusEval_rootProd`](#frag-d25f7176)</sub>
+<sub>`frag:0d929679` · L206–213 · uses [`torusEval`](02-torusEval.md#frag-4c4c6189), [`_root_.New.HCParam.rootProd`](10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`torusEval_rootProd`](#frag-d25f7176)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

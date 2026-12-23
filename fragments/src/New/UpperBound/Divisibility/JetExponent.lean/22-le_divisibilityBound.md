@@ -40,6 +40,7 @@ content_hash: f18e9ec58871
 - [`Φ`, `x₁`, `f`, `x`, `k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`collisionSum`](../../Size/ShortColumns.lean/04-collisionSum.md#frag-6303abde) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`piPrimeValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/04-instance-d-p-N-Fact-d.Prime-Fact-p.Prime-NeZero-and-1-more.md#frag-f9f5146b) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`a`, `n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`divisibilityBound`](02-lowColumns-and-3-more.md#frag-d7a13817)
@@ -95,7 +96,7 @@ lemma le_divisibilityBound (hj : j < D.m) (hp : D.IsSmallNonsplit p) (S : Finset
         D.f * D.logB ^ 2 * (D.a / p) / D.m ≤
       D.divisibilityBound p j S := by
 ```
-<sub>`frag:bb811147` · L537–552 · uses [`IsSmallNonsplit`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-dc8fde8f), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`gain`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-5b3c562a), [`collisionSum`](../../Size/ShortColumns.lean/04-collisionSum.md#frag-6303abde), [`piPrimeValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/04-instance-d-p-N-Fact-d.Prime-Fact-p.Prime-NeZero-and-1-more.md#frag-f9f5146b), [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657) +2 more</sub>
+<sub>`frag:bb811147` · L537–552 · uses [`IsSmallNonsplit`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-dc8fde8f), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`gain`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-5b3c562a), [`collisionSum`](../../Size/ShortColumns.lean/04-collisionSum.md#frag-6303abde), [`piPrimeValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/04-instance-d-p-N-Fact-d.Prime-Fact-p.Prime-NeZero-and-1-more.md#frag-f9f5146b), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -167,7 +168,7 @@ end New.Data
 
 end
 ```
-<sub>`frag:46b54f10` · L554–605 · uses [`hasLogUpper_of_le`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-6fc90faf), [`n_mono`](../../../Reduction/Data/Magnitudes.lean/31-hundred_mul_m_le_k-and-3-more.md#frag-f6cd3792), [`HasLogUpper`](../../../Reduction/Data/Magnitudes.lean/07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`hasLogUpper_of_le_of_nonneg`](../../../Reduction/Data/Magnitudes.lean/18-hasLogUpper_of_abs_le-and-1-more.md#frag-ed6169bd), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`gammaPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/08-gammaPrime.md#frag-6d364285), [`piPrimeValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/04-instance-d-p-N-Fact-d.Prime-Fact-p.Prime-NeZero-and-1-more.md#frag-f9f5146b), [`piPrimeValuation_pos`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/05-piPrimeValuation_self-and-6-more.md#frag-3eea94f4) +28 more</sub>
+<sub>`frag:46b54f10` · L554–605 · uses [`hasLogUpper_of_le`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-6fc90faf), [`n_mono`](../../../Reduction/Data/Magnitudes.lean/31-hundred_mul_m_le_k-and-3-more.md#frag-f6cd3792), [`HasLogUpper`](../../../Reduction/Data/Magnitudes.lean/07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`hasLogUpper_of_le_of_nonneg`](../../../Reduction/Data/Magnitudes.lean/18-hasLogUpper_of_abs_le-and-1-more.md#frag-ed6169bd), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`gammaPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/08-gammaPrime.md#frag-6d364285), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`piPrimeValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/04-instance-d-p-N-Fact-d.Prime-Fact-p.Prime-NeZero-and-1-more.md#frag-f9f5146b) +29 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

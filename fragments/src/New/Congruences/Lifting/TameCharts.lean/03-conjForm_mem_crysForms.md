@@ -40,10 +40,12 @@ content_hash: bdef1df1a8de
 - [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`TameChart`](02-TameChart.md#frag-8aaf4750)
+- [`conjForm`](../../../../Lib/PadicHodge/Kisin/Modules.lean/33-conjForm.md#frag-98acc4de) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Bmax`](../../../../Lib/PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`mk`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 - [`BdR`](../../../../Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`overZp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`conjForm_mem_forms`](../../../../Lib/PadicHodge/Kisin/FrameTheorem.lean/43-conjForm_mem_forms.md#frag-e56ccf65) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 
 **Used by:**
 - [`exists_z_smul_eq_sum_tameGen`](05-exists_z_smul_eq_sum_tameGen.md#frag-e16e88e1)
@@ -72,7 +74,7 @@ lemma conjForm_mem_crysForms {p : ℕ} [ThePrime p] [Γ : GroupOverGp p] {d : Ta
     {O : d.Coeffs} {L : d.JumpLattice O}
     {μ : L.Functional} (hμ : μ ∈ L.crysForms) (g : Γ) : conjForm μ g ∈ L.crysForms := by
 ```
-<sub>`frag:d6bb2c9b` · L85–97 · uses [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`TameChart`](02-TameChart.md#frag-8aaf4750)</sub>
+<sub>`frag:d6bb2c9b` · L85–97 · uses [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`TameChart`](02-TameChart.md#frag-8aaf4750), [`conjForm`](../../../../Lib/PadicHodge/Kisin/Modules.lean/33-conjForm.md#frag-98acc4de)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +103,7 @@ TODO(agent): one line saying what this block is.
     simp [l', hl]
   exact ⟨conjForm_mem_forms h_normal h_equiv, l', hl'⟩
 ```
-<sub>`frag:40e9474e` · L99–107 · uses [`Bmax`](../../../../Lib/PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`mk`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d), [`BdR`](../../../../Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`overZp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500)</sub>
+<sub>`frag:40e9474e` · L99–107 · uses [`Bmax`](../../../../Lib/PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`mk`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d), [`BdR`](../../../../Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`overZp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`conjForm`](../../../../Lib/PadicHodge/Kisin/Modules.lean/33-conjForm.md#frag-98acc4de), [`conjForm_mem_forms`](../../../../Lib/PadicHodge/Kisin/FrameTheorem.lean/43-conjForm_mem_forms.md#frag-e56ccf65)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -42,6 +42,7 @@ content_hash: 3155f6f5cdb2
 - [`norm_scaledDisc_le_one`](39-norm_scaledDisc_le_one.md#frag-00b21281)
 - [`prod_scaledDisc_t`](40-prod_scaledDisc_t.md#frag-fd251f14)
 - [`scaledDisc_t`](29-isOrderTwo_t-and-3-more.md#frag-49f4670a)
+- [`scaledDisc`](16-IsOrderTwo-and-1-more.md#frag-79c838a2)
 
 **Used by:**
 - [`CMLattice.chowla_selberg`](../ChowlaSelberg.lean/20-CMLattice.chowla_selberg.md#frag-dd2c77fa) · `src/Lib/CM/ChowlaSelberg.lean`
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
 
 end CMLattice
 ```
-<sub>`frag:d2888c14` · L862–872 · uses [`exists_forall_isInClass`](36-exists_forall_isInClass.md#frag-221eb562), [`norm_scaledDisc_le_one`](39-norm_scaledDisc_le_one.md#frag-00b21281), [`prod_scaledDisc_t`](40-prod_scaledDisc_t.md#frag-fd251f14), [`scaledDisc_t`](29-isOrderTwo_t-and-3-more.md#frag-49f4670a)</sub>
+<sub>`frag:d2888c14` · L862–872 · uses [`exists_forall_isInClass`](36-exists_forall_isInClass.md#frag-221eb562), [`norm_scaledDisc_le_one`](39-norm_scaledDisc_le_one.md#frag-00b21281), [`prod_scaledDisc_t`](40-prod_scaledDisc_t.md#frag-fd251f14), [`scaledDisc_t`](29-isOrderTwo_t-and-3-more.md#frag-49f4670a), [`scaledDisc`](16-IsOrderTwo-and-1-more.md#frag-79c838a2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -44,6 +44,7 @@ content_hash: 41a4336935e7
 - [`IsIdempotentKernel.inner_convolve_eq`](21-IsIdempotentKernel.inner_convolve_eq.md#frag-3696b8f7)
 - [`IsIdempotentKernel.integral_mul_conj_translate`](19-IsIdempotentKernel.integral_mul_conj_translate.md#frag-175baa2a)
 - [`IsIdempotentKernel.norm_convolve_sq`](22-IsIdempotentKernel.norm_convolve_sq.md#frag-093a109d)
+- [`IsBoundedMeasurable.convolve_right`](10-IsBoundedMeasurable.convolve_right.md#frag-e12da925)
 
 **Used by:**
 - [`IsIdempotentKernel.enorm_integral_convolve_sq_le`](26-IsIdempotentKernel.enorm_integral_convolve_sq_le.md#frag-fd2bde71)
@@ -119,7 +120,7 @@ TODO(agent): one line saying what this block is.
   | smul_right t u u' _ _ ih =>
     simp only [inner_smul_right, mul_left_comm _ t, integral_const_mul, ih]
 ```
-<sub>`frag:4bae5e59` · L482–510 · uses [`IsIdempotentKernel.isBoundedMeasurable_of_inner_eq`](20-IsIdempotentKernel.isBoundedMeasurable_of_inner_eq.md#frag-4c079cbf), [`IsIdempotentKernel.integrable_inner_convolve`](23-IsIdempotentKernel.integrable_inner_convolve.md#frag-adb89ba4), [`IsIdempotentKernel.inner_convolve_eq`](21-IsIdempotentKernel.inner_convolve_eq.md#frag-3696b8f7), [`IsIdempotentKernel.integral_mul_conj_translate`](19-IsIdempotentKernel.integral_mul_conj_translate.md#frag-175baa2a), [`IsIdempotentKernel.norm_convolve_sq`](22-IsIdempotentKernel.norm_convolve_sq.md#frag-093a109d)</sub>
+<sub>`frag:4bae5e59` · L482–510 · uses [`IsIdempotentKernel.isBoundedMeasurable_of_inner_eq`](20-IsIdempotentKernel.isBoundedMeasurable_of_inner_eq.md#frag-4c079cbf), [`IsIdempotentKernel.integrable_inner_convolve`](23-IsIdempotentKernel.integrable_inner_convolve.md#frag-adb89ba4), [`IsIdempotentKernel.inner_convolve_eq`](21-IsIdempotentKernel.inner_convolve_eq.md#frag-3696b8f7), [`IsIdempotentKernel.integral_mul_conj_translate`](19-IsIdempotentKernel.integral_mul_conj_translate.md#frag-175baa2a), [`IsIdempotentKernel.norm_convolve_sq`](22-IsIdempotentKernel.norm_convolve_sq.md#frag-093a109d), [`IsBoundedMeasurable.convolve_right`](10-IsBoundedMeasurable.convolve_right.md#frag-e12da925)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

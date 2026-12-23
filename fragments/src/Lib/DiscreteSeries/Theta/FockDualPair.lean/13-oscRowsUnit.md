@@ -36,6 +36,7 @@ content_hash: 8057835eb1f8
 **Source:** [`src/Lib/DiscreteSeries/Theta/FockDualPair.lean` L226–232](../../../../../../src/Lib/DiscreteSeries/Theta/FockDualPair.lean#L226-L232) · **File overview:** [FockDualPair.lean](README.md)
 
 **Depends on:**
+- [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7)
 - [`glOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-0c813813) · `src/Lib/Weil/Fock/Basic.lean`
 - [`indexSign`](10-varSign-and-4-more.md#frag-f46f7a7c)
 
@@ -64,7 +65,7 @@ def oscRowsUnit (a b : R) : Module.End ℂ (MvPolynomial ι ℂ) :=
       ∑ c : C, glOp T.indexSign (T.varEquiv (a, c)) (T.varEquiv (b, c)) +
     if a = b then ↑T.rowShift else 0
 ```
-<sub>`frag:41c6c5e3` · L226–232 · uses [`glOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-0c813813), [`indexSign`](10-varSign-and-4-more.md#frag-f46f7a7c)</sub>
+<sub>`frag:41c6c5e3` · L226–232 · uses [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7), [`glOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-0c813813), [`indexSign`](10-varSign-and-4-more.md#frag-f46f7a7c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

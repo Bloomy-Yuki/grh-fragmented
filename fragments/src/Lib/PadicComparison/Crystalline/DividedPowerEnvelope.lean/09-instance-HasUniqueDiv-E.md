@@ -35,7 +35,8 @@ content_hash: 1fccc4e081f7
 <!-- frag:links -->
 **Source:** [`src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean` L204–212](../../../../../../src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean#L204-L212) · **File overview:** [DividedPowerEnvelope.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`CrysTest`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-4223b912) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -59,7 +60,7 @@ instance : HasUniqueDiv E where
     refine E.property.regular.pow n ?_
     grind
 ```
-<sub>`frag:efd61f5c` · L204–212</sub>
+<sub>`frag:efd61f5c` · L204–212 · uses [`CrysTest`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-4223b912)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

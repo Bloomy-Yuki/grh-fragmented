@@ -125,7 +125,7 @@ lemma eq_iff_evalFiber_eq {x y : LocProd T} :
   simp only [funext_iff, evalFiber_apply]
   exact forall_placeFiber blk
 ```
-<sub>`frag:76bc96c6` · L504–509 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`evalFiber`](17-placeFiber-and-1-more.md#frag-855bd2e7), [`evalFiber_apply`](#frag-03f05848), [`forall_placeFiber`](#frag-ec8913d8)</sub>
+<sub>`frag:76bc96c6` · L504–509 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`evalFiber`](17-placeFiber-and-1-more.md#frag-855bd2e7), [`evalFiber_apply`](#frag-03f05848), [`forall_placeFiber`](#frag-ec8913d8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -151,7 +151,7 @@ lemma mem_O_iff_evalFiber_mem {x : LocProd T} :
   simp only [mem_O_locProd, evalFiber_apply]
   exact forall_placeFiber blk
 ```
-<sub>`frag:df8dd4f3` · L512–517 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504), [`evalFiber`](17-placeFiber-and-1-more.md#frag-855bd2e7), [`mem_O_locProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/23-mem_O_locProd.md#frag-df9b73f1), [`evalFiber_apply`](#frag-03f05848), [`forall_placeFiber`](#frag-ec8913d8)</sub>
+<sub>`frag:df8dd4f3` · L512–517 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504), [`evalFiber`](17-placeFiber-and-1-more.md#frag-855bd2e7), [`mem_O_locProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/23-mem_O_locProd.md#frag-df9b73f1), [`evalFiber_apply`](#frag-03f05848), [`forall_placeFiber`](#frag-ec8913d8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

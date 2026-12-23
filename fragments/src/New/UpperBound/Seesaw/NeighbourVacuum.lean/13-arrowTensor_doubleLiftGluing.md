@@ -46,6 +46,8 @@ content_hash: 09e5226ee4c9
 - [`Seesaw.doubleLiftGluing`](../../Objects/Columns.lean/06-Seesaw.doubleLiftGluing.md#frag-8542a171) · `src/New/UpperBound/Objects/Columns.lean`
 - [`stdPairSpace`](02-stdPairSpace.md#frag-ba56e1f0)
 - [`neighbourTranslation`](../NeighbourLattice.lean/09-neighbourAxis-and-4-more.md#frag-22d22ef7) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Weil.normNegOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`Seesaw.poleColumn`, `Seesaw.poleRow`](../../Objects/Columns.lean/04-Seesaw.poleColumn-and-1-more.md#frag-5def1ecb) · `src/New/UpperBound/Objects/Columns.lean`
 - [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
@@ -92,7 +94,7 @@ lemma arrowTensor_doubleLiftGluing (hπ : IsSplitSquarefree P (N : E) π)
         (stdPairSpace E X X' X'').finHeisenbergOp (neighbourTranslation X X'' y)
           (arrowTensor t) := by
 ```
-<sub>`frag:5b35f126` · L240–262 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +4 more</sub>
+<sub>`frag:5b35f126` · L240–262 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -133,7 +135,7 @@ TODO(agent): one line saying what this block is.
       finHeisenbergOp_arrowProduct, h_column, h_row, h_phase, one_pow, one_smul,
       heisenbergFinPart_apply_coe]
 ```
-<sub>`frag:86d8c775` · L264–284 · uses [`Weil.normNegOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`neighbourTranslation`](../NeighbourLattice.lean/09-neighbourAxis-and-4-more.md#frag-22d22ef7), [`Seesaw.poleColumn`](../../Objects/Columns.lean/04-Seesaw.poleColumn-and-1-more.md#frag-5def1ecb), [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`Seesaw.poleRow`](../../Objects/Columns.lean/04-Seesaw.poleColumn-and-1-more.md#frag-36d675ae), [`semichar`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/08-semichar.md#frag-26368a4f), [`semichar_eq_one_of_smul_eq`](05-semichar_eq_one_of_smul_eq.md#frag-05071915) +4 more</sub>
+<sub>`frag:86d8c775` · L264–284 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Weil.normNegOne`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/33-Weil.normNegOne.md#frag-2e2c389e), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`neighbourTranslation`](../NeighbourLattice.lean/09-neighbourAxis-and-4-more.md#frag-22d22ef7), [`Seesaw.poleColumn`](../../Objects/Columns.lean/04-Seesaw.poleColumn-and-1-more.md#frag-5def1ecb), [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`Seesaw.poleRow`](../../Objects/Columns.lean/04-Seesaw.poleColumn-and-1-more.md#frag-36d675ae), [`semichar`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/08-semichar.md#frag-26368a4f) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

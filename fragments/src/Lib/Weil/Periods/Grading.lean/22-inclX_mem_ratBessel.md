@@ -39,6 +39,8 @@ content_hash: 99ca4b698a0c
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`inclX`](07-inclX.md#frag-f731f0c0)
+- [`Grading`](03-Grading.md#frag-8d1e1435)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratBessel`](11-ratBessel.md#frag-a9be8114)
 - [`Space.mem_Gamma_iff_ratCoordMatrix`](14-Space.isEmbedding_ratCoordMatrix-and-2-more.md#frag-c6f2e939)
 - [`inclX_mem_besselGroup`](18-inclX_mem_besselGroup.md#frag-0b643693)
@@ -66,7 +68,7 @@ rational points in the Bessel subgroup. -/
 lemma inclX_mem_ratBessel {a : G E (1 : X → ℤˣ)} (ha : a ∈ (stdSpace E X).Γ) :
     Y.inclX a ∈ Y.ratBessel := by
 ```
-<sub>`frag:4d4c0eb1` · L333–336 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`inclX`](07-inclX.md#frag-f731f0c0), [`ratBessel`](11-ratBessel.md#frag-a9be8114)</sub>
+<sub>`frag:4d4c0eb1` · L333–336 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`inclX`](07-inclX.md#frag-f731f0c0), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ratBessel`](11-ratBessel.md#frag-a9be8114)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ end Grading
 
 end New
 ```
-<sub>`frag:3b0e96a0` · L338–348 · uses [`Space.mem_Gamma_iff_ratCoordMatrix`](14-Space.isEmbedding_ratCoordMatrix-and-2-more.md#frag-c6f2e939), [`inclX_mem_besselGroup`](18-inclX_mem_besselGroup.md#frag-0b643693), [`ratCoordMatrix_inclX`](08-ratCoordMatrix_inclX.md#frag-07a2f4e0)</sub>
+<sub>`frag:3b0e96a0` · L338–348 · uses [`Space.mem_Gamma_iff_ratCoordMatrix`](14-Space.isEmbedding_ratCoordMatrix-and-2-more.md#frag-c6f2e939), [`inclX_mem_besselGroup`](18-inclX_mem_besselGroup.md#frag-0b643693), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ratCoordMatrix_inclX`](08-ratCoordMatrix_inclX.md#frag-07a2f4e0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

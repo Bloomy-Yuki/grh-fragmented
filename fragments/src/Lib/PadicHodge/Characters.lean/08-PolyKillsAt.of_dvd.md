@@ -36,12 +36,14 @@ content_hash: 888e24a9c35e
 **Source:** [`src/Lib/PadicHodge/Characters.lean` L251–259](../../../../../src/Lib/PadicHodge/Characters.lean#L251-L259) · **File overview:** [Characters.lean](README.md)
 
 **Depends on:**
-- [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`PolyKillsAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`Ω`, `ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`PolyKillsAt`, `_root_.New.GalRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`commute_coeffEnd_linearFrob`](../Crystalline/Regularity.lean/19-commute_coeffEnd_linearFrob.md#frag-d1f01edd) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 
 **Used by:**
+- [`New.GaloisRep.avatarCompatAt_of_isSplit`](../../ClassField/Avatar/LocalGlobalCompatibility.lean/04-New.GaloisRep.avatarCompatAt_of_isSplit.md#frag-296b99a6) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
 - [`New.GaloisRep.PolyKillsAt.of_mul_of_isCoprime`](../../GaloisRep/Main/AllRanks.lean/06-New.GaloisRep.PolyKillsAt.of_mul_of_isCoprime.md#frag-737438d2) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`IsRepOfType.twist_avatar`](../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/19-IsRepOfType.twist_avatar.md#frag-cdc0c372) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 <!-- /frag:links -->
 
 <a id="frag-c9206951"></a>
@@ -63,7 +65,7 @@ lemma PolyKillsAt.of_dvd {s : Gal(Ω/E)} {P Q : (PadicAlgCl ℓ)[X]} (hP : PolyK
   refine ⟨h_pcr, ?_⟩
   rw [eval₂_mul_noncomm _ _ fun _ ↦ commute_coeffEnd_linearFrob h_pcr hk _, h_kill, zero_mul]
 ```
-<sub>`frag:c9206951` · L251–259 · uses [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`PolyKillsAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4), [`commute_coeffEnd_linearFrob`](../Crystalline/Regularity.lean/19-commute_coeffEnd_linearFrob.md#frag-d1f01edd)</sub>
+<sub>`frag:c9206951` · L251–259 · uses [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`PolyKillsAt`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4), [`_root_.New.GalRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`commute_coeffEnd_linearFrob`](../Crystalline/Regularity.lean/19-commute_coeffEnd_linearFrob.md#frag-d1f01edd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

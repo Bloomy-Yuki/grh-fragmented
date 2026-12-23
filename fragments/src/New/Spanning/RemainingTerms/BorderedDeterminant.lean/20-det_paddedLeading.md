@@ -36,6 +36,7 @@ content_hash: 66c5a95549b2
 **Source:** [`src/New/Spanning/RemainingTerms/BorderedDeterminant.lean` L409–422](../../../../../../src/New/Spanning/RemainingTerms/BorderedDeterminant.lean#L409-L422) · **File overview:** [BorderedDeterminant.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`paddedLeading`](19-IndexBelow-and-2-more.md#frag-aec2cb6c)
 - [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) · `src/Lib/General/Groups/BesselGroups.lean`
 
@@ -65,7 +66,7 @@ lemma det_paddedLeading [CommRing R] {j : Fin (𝔰.ϱ + 2)}
     {Z : Matrix (Fin (𝔰.ϱ + 1)) (Fin (𝔰.ϱ + 1)) R} :
     (paddedLeading j Z).det = leadingMinor Z j := by
 ```
-<sub>`frag:2beb7c5c` · L409–414 · uses [`paddedLeading`](19-IndexBelow-and-2-more.md#frag-aec2cb6c), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4)</sub>
+<sub>`frag:2beb7c5c` · L409–414 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`paddedLeading`](19-IndexBelow-and-2-more.md#frag-aec2cb6c), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
   -- What is left is to match the piecewise rows and the decidability instances.
   convert! Z.det_piecewise_one_eq_submatrix_det {a : Fin (𝔰.ϱ + 1) | a.val < j} <;> aesop
 ```
-<sub>`frag:b556562c` · L416–422 · uses [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`paddedLeading`](19-IndexBelow-and-2-more.md#frag-aec2cb6c)</sub>
+<sub>`frag:b556562c` · L416–422 · uses [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`paddedLeading`](19-IndexBelow-and-2-more.md#frag-aec2cb6c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

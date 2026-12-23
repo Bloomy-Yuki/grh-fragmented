@@ -38,12 +38,14 @@ content_hash: 538966df62e8
 
 **Depends on:**
 - [`H2`, `resH2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-985a3724) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`mapH2_sum_eq_index_smul`](12-mapH2_sum_eq_index_smul.md#frag-747668db)
 
 **Used by:**
 - [`mem_of_prime_step`](19-mem_of_prime_step.md#frag-13e1021f)
 - [`mem_zmultiples_of_resH2_eq_zero`](../../Local/InvariantMap.lean/04-mem_zmultiples_of_resH2_eq_zero.md#frag-11df70eb) · `src/Lib/ClassField/Local/InvariantMap.lean`
 - [`exists_isClassOfInvariant`](../../Local/InvariantMap.lean/05-exists_isClassOfInvariant.md#frag-7144f842) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`Pairing.isCupCoboundary_of_eq_coboundary`](../../../../New/Congruences/Lifting/CupProductBound.lean/12-Pairing.isCupCoboundary_of_eq_coboundary.md#frag-385038be) · `src/New/Congruences/Lifting/CupProductBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-f9a58d47"></a>
@@ -61,7 +63,7 @@ lemma index_smul_eq_zero_of_resH2 {x : M.H2} : M.resH2 U x = 0 → U.index • x
   intro h_res
   rw [← mapH2_sum_eq_index_smul U 0 x (by rw [h_res, map_zero]), map_zero]
 ```
-<sub>`frag:f9a58d47` · L279–283 · uses [`H2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-985a3724), [`resH2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0), [`mapH2_sum_eq_index_smul`](12-mapH2_sum_eq_index_smul.md#frag-747668db)</sub>
+<sub>`frag:f9a58d47` · L279–283 · uses [`H2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-985a3724), [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`resH2`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0), [`mapH2_sum_eq_index_smul`](12-mapH2_sum_eq_index_smul.md#frag-747668db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

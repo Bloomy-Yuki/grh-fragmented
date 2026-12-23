@@ -36,6 +36,7 @@ content_hash: 465230fa7026
 **Source:** [`src/Lib/Cohomology/Etale/ProperFunctors.lean` L312–321](../../../../../../src/Lib/Cohomology/Etale/ProperFunctors.lean#L312-L321) · **File overview:** [ProperFunctors.lean](README.md)
 
 **Depends on:**
+- [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsRelAffine`](../FilteredLimits.lean/19-IsRelAffine.md#frag-255da5da) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 
 **Used by:**
@@ -68,7 +69,7 @@ structure IsZeroLocusFamily (U : Ideal R → Subfunctor Y) : Prop where
   /-- The zero locus of the unit ideal has points only over the zero ring. -/
   subsingleton_of_mem_top {A : CommRingCat} {x : Y.obj A} (hx : x ∈ (U ⊤).obj A) : Subsingleton A
 ```
-<sub>`frag:96df41e5` · L312–321 · uses [`IsRelAffine`](../FilteredLimits.lean/19-IsRelAffine.md#frag-255da5da)</sub>
+<sub>`frag:96df41e5` · L312–321 · uses [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`IsRelAffine`](../FilteredLimits.lean/19-IsRelAffine.md#frag-255da5da)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

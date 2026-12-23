@@ -37,6 +37,7 @@ content_hash: 72b3e54987a8
 
 **Depends on:**
 - [`maxIdeal`, `S`](11-FixesLambda-and-4-more.md#frag-150cb204)
+- [`Chart`](05-Chart.md#frag-d6ef49e9)
 - [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791)
 - [`isPrecomplete_of_shiftDiff_surjective`](../../../General/Algebra/AdicCompletion.lean/15-isPrecomplete_of_shiftDiff_surjective.md#frag-c66bf505) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`shiftDiff`](../../../General/Algebra/AdicCompletion.lean/13-shiftDiff.md#frag-55be49b8) · `src/Lib/General/Algebra/AdicCompletion.lean`
@@ -77,7 +78,7 @@ instance : IsAdicComplete c.maxIdeal c.S := by
   rw [← h_map]
   exact (IsPrecomplete.congr_ringEquiv _ c.seriesEquiv.toRingEquiv).mpr precomplete
 ```
-<sub>`frag:67d6ca3d` · L416–436 · uses [`maxIdeal`](11-FixesLambda-and-4-more.md#frag-150cb204), [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`isPrecomplete_of_shiftDiff_surjective`](../../../General/Algebra/AdicCompletion.lean/15-isPrecomplete_of_shiftDiff_surjective.md#frag-c66bf505), [`shiftDiff`](../../../General/Algebra/AdicCompletion.lean/13-shiftDiff.md#frag-55be49b8), [`seriesEquiv`](18-seriesEquiv.md#frag-321fea95), [`seriesEquiv_X`](21-associated_E_xi-and-6-more.md#frag-809975c6)</sub>
+<sub>`frag:67d6ca3d` · L416–436 · uses [`maxIdeal`](11-FixesLambda-and-4-more.md#frag-150cb204), [`Chart`](05-Chart.md#frag-d6ef49e9), [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`isPrecomplete_of_shiftDiff_surjective`](../../../General/Algebra/AdicCompletion.lean/15-isPrecomplete_of_shiftDiff_surjective.md#frag-c66bf505), [`shiftDiff`](../../../General/Algebra/AdicCompletion.lean/13-shiftDiff.md#frag-55be49b8), [`seriesEquiv`](18-seriesEquiv.md#frag-321fea95), [`seriesEquiv_X`](21-associated_E_xi-and-6-more.md#frag-809975c6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

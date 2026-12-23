@@ -39,10 +39,12 @@ content_hash: 842b425e5d32
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357)
+- [`PlaceData`](02-PlaceData.md#frag-bd9f0c39)
 - [`lintegral_congr_of_ae_imp`](../../../../Lib/General/Measure/QuadricDisintegration.lean/05-measurableEmbedding_units_val-and-5-more.md#frag-e58dabeb) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`ae_floorMeasure_mem`](15-ae_floorMeasure_mem.md#frag-ceee2fc9)
-- [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`lintegral_floorMeasure_mul_right`](21-lintegral_floorMeasure_mul_right.md#frag-88f029c5)
@@ -72,7 +74,7 @@ lemma lintegral_floorMeasure_congr {μ : Measure T.G} (hμ : F.floorMeasure l = 
   rw [← hμ]
   exact lintegral_congr_of_ae_imp ae_floorMeasure_mem h_eq
 ```
-<sub>`frag:47e9f3df` · L533–540 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357), [`lintegral_congr_of_ae_imp`](../../../../Lib/General/Measure/QuadricDisintegration.lean/05-measurableEmbedding_units_val-and-5-more.md#frag-e58dabeb), [`ae_floorMeasure_mem`](15-ae_floorMeasure_mem.md#frag-ceee2fc9)</sub>
+<sub>`frag:47e9f3df` · L533–540 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357), [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`lintegral_congr_of_ae_imp`](../../../../Lib/General/Measure/QuadricDisintegration.lean/05-measurableEmbedding_units_val-and-5-more.md#frag-e58dabeb), [`ae_floorMeasure_mem`](15-ae_floorMeasure_mem.md#frag-ceee2fc9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +97,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma floorMeasure_top : F.floorMeasure 𝔰.n = F.measureH := by simp [floorMeasure]
 ```
-<sub>`frag:07da3e44` · L543–545 · uses [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
+<sub>`frag:07da3e44` · L543–545 · uses [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357), [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

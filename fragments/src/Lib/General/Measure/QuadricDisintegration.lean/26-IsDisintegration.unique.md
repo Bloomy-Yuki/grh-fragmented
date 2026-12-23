@@ -39,7 +39,8 @@ content_hash: 04ef44c3a78c
 - [`IsDisintegration`](13-IsDisintegration.md#frag-233cecf4)
 - [`IsDisintegration.isFiniteMeasureOnCompacts`](25-IsDisintegration.isFiniteMeasureOnCompacts.md#frag-93f8ecad)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`measurePreserving_mulVec_orbitPoint`](../../../../New/Spanning/Frames/Levels.lean/14-measurePreserving_mulVec_orbitPoint.md#frag-cfb8b30a) · `src/New/Spanning/Frames/Levels.lean`
 <!-- /frag:links -->
 
 <a id="frag-778b0748"></a>

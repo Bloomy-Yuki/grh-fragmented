@@ -36,7 +36,7 @@ content_hash: 4a7ed3058547
 **Source:** [`src/Lib/ClassField/HeckeCharacter/Basic.lean` L367–382](../../../../../../src/Lib/ClassField/HeckeCharacter/Basic.lean#L367-L382) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
-- [`𝔸`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸`, `FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`rationalU1`](09-rationalU1.md#frag-b7ddfb71)
 - [`integralU1`](10-integralU1.md#frag-a74fce16)
 - [`divStar`](04-divStar.md#frag-514bfe12)
@@ -76,7 +76,7 @@ instance finite_u1_classGroup : Finite (unitary (𝔸 E) ⧸ rationalU1 ⊔ inte
   obtain ⟨y, hy⟩ := exists_mk_divStar_eq S q
   exact ⟨y, hy⟩
 ```
-<sub>`frag:bc635a99` · L367–382 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`rationalU1`](09-rationalU1.md#frag-b7ddfb71), [`integralU1`](10-integralU1.md#frag-a74fce16), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`divStar`](04-divStar.md#frag-514bfe12), [`finIdeleIncl`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-e4197d0a), [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2), [`isOpen_integralU1`](12-isOpen_integralU1.md#frag-851ab540) +3 more</sub>
+<sub>`frag:bc635a99` · L367–382 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`rationalU1`](09-rationalU1.md#frag-b7ddfb71), [`integralU1`](10-integralU1.md#frag-a74fce16), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`divStar`](04-divStar.md#frag-514bfe12), [`finIdeleIncl`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-e4197d0a), [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,11 +40,16 @@ content_hash: 57841db6f04e
 - [`Index`, `levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ThetaTorus`](../PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`IsCutOutAt`](../FlatClosure.lean/18-IsCutOutAt.md#frag-2f67d902) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
+- [`thetaRanks`](../FlatClosure.lean/02-instance-Fintype-degree-1-d-Set-J-0-N-and-2-more.md#frag-2926e1a9) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
+- [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`IsIntegralCoords`](../../ThetaNormality/NormalGeneration.lean/08-IsIntegralCoords.md#frag-0214a456) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 - [`isCutOutAt_reduction`](../../ThetaNormality/RiemannRelation.lean/17-isCutOutAt_reduction.md#frag-9be58f45) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`Variety.exists_thetaFamily_of_points`](28-Variety.exists_thetaFamily_of_points.md#frag-e0e860d3)
 <!-- /frag:links -->
 
 <a id="frag-42024f78"></a>
@@ -71,7 +76,7 @@ lemma ThetaTori.ThetaTorus.isCutOutAt_range_thetaCoord {S : Scheme}
     IsCutOutAt D.paddedNorm D.exponentBound (thetaRanks D.dualTorsion D.paddedNorm) c t
       (Set.range fun (z : V) (k : D.dualTorsion) ↦ x.thetaCoord k z) := by
 ```
-<sub>`frag:42024f78` · L354–367 · uses [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ThetaTorus`](../PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f)</sub>
+<sub>`frag:42024f78` · L354–367 · uses [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ThetaTorus`](../PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsCutOutAt`](../FlatClosure.lean/18-IsCutOutAt.md#frag-2f67d902), [`thetaRanks`](../FlatClosure.lean/02-instance-Fintype-degree-1-d-Set-J-0-N-and-2-more.md#frag-2926e1a9) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +106,7 @@ TODO(agent): one line saying what this block is.
     x.hasGoodReduction_one h_aff
     (fun ω : D.levelTorsion ↦ h_aff (x.torsionLift ω)) hx
 ```
-<sub>`frag:bdbb2a03` · L369–378 · uses [`IsIntegralCoords`](../../ThetaNormality/NormalGeneration.lean/08-IsIntegralCoords.md#frag-0214a456), [`isCutOutAt_reduction`](../../ThetaNormality/RiemannRelation.lean/17-isCutOutAt_reduction.md#frag-9be58f45), [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff)</sub>
+<sub>`frag:bdbb2a03` · L369–378 · uses [`IsIntegralCoords`](../../ThetaNormality/NormalGeneration.lean/08-IsIntegralCoords.md#frag-0214a456), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`ThetaTorus`](../PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`isCutOutAt_reduction`](../../ThetaNormality/RiemannRelation.lean/17-isCutOutAt_reduction.md#frag-9be58f45), [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

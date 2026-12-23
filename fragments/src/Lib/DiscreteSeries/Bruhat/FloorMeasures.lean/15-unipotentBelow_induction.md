@@ -38,6 +38,8 @@ content_hash: afc6c4fe9fad
 
 **Depends on:**
 - [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorUnipotent`](../FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`eq_one_of_mem_floorGroup_inf`](../FloorGroups.lean/21-eq_one_of_mem_floorGroup_inf.md#frag-821bf1da) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`floorGroup_zero`, `unipotentBelow_le_partialUnitriangularGroup`, `unipotentBelow_le_succ`](../FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-ef84e900) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -45,6 +47,7 @@ content_hash: afc6c4fe9fad
 
 **Used by:**
 - [`ascConv_heisenbergMeasure_invariant`](61-ascConv_heisenbergMeasure_invariant.md#frag-96c864a5)
+- [`New.besselU_dense`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/40-New.besselU_dense.md#frag-c7ebc1bb) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 <!-- /frag:links -->
 
 <a id="frag-43d4fc75"></a>
@@ -62,7 +65,7 @@ lemma unipotentBelow_induction {C : ℕ → T.G → Prop} (h_one : C 0 1)
     (h_step : ∀ j : ℕ, ∀ γ ∈ floorUnipotent j, ∀ ν : T.G, C j ν → C (j + 1) (γ * ν)) (j : ℕ) :
     ∀ s ∈ unipotentBelow j, C j s := by
 ```
-<sub>`frag:43d4fc75` · L337–341 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`floorUnipotent`](../FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9)</sub>
+<sub>`frag:43d4fc75` · L337–341 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorUnipotent`](../FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,9 +38,11 @@ content_hash: 711a8198c946
 
 **Depends on:**
 - [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
-- [`vanishingAbove`](../NeighbourLattice.lean/29-scalingUnitary-and-1-more.md#frag-4a6be6bd) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
+- [`vanishingAbove`](../NeighbourLattice.lean/29-scalingUnitary-and-1-more.md#frag-4a6be6bd) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`neighbourTranslation`](../NeighbourLattice.lean/09-neighbourAxis-and-4-more.md#frag-22d22ef7) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 - [`finHeisenbergOp_finHeisenbergOp`](../../../../Lib/Weil/Construction/VacuumProjections.lean/03-finHeisenbergOp_finHeisenbergOp.md#frag-1ec5f5fb) · `src/Lib/Weil/Construction/VacuumProjections.lean`
@@ -72,7 +74,7 @@ lemma finHeisenbergOp_neighbourTranslation_add (hπ : IsSplitSquarefree P (N : E
     star_neighbourTranslation_dotProduct_eq_zero hπ y hx, star_zero, mul_zero,
     AddChar.map_zero_eq_one, one_smul]
 ```
-<sub>`frag:f870114f` · L133–144 · uses [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`vanishingAbove`](../NeighbourLattice.lean/29-scalingUnitary-and-1-more.md#frag-4a6be6bd), [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`neighbourTranslation`](../NeighbourLattice.lean/09-neighbourAxis-and-4-more.md#frag-22d22ef7), [`finHeisenbergOp_finHeisenbergOp`](../../../../Lib/Weil/Construction/VacuumProjections.lean/03-finHeisenbergOp_finHeisenbergOp.md#frag-1ec5f5fb), [`star_neighbourTranslation_dotProduct_eq_zero`](06-star_neighbourTranslation_dotProduct_eq_zero.md#frag-12348647)</sub>
+<sub>`frag:f870114f` · L133–144 · uses [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`PairIndex`](../NeighbourLattice.lean/06-PairIndex-and-2-more.md#frag-904a81c7), [`vanishingAbove`](../NeighbourLattice.lean/29-scalingUnitary-and-1-more.md#frag-4a6be6bd), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

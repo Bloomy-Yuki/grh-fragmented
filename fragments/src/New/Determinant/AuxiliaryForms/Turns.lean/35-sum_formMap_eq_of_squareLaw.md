@@ -37,6 +37,8 @@ content_hash: 070f36c5586c
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`GridNode`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`innerCorner`](32-innerCorner.md#frag-962b5e71)
 - [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
@@ -48,8 +50,12 @@ content_hash: 070f36c5586c
 - [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`SquareLaw`](../../Chain/SquareLaw.lean/02-SquareLaw.md#frag-7fd0ae3b) · `src/New/Determinant/Chain/SquareLaw.lean`
 - [`transposedMove`, `liftMove`](../PathData.lean/24-transposedMove-and-1-more.md#frag-bf61719b) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`IsTurn`](04-IsTurn.md#frag-327aac28)
+- [`char`, `oldEdges`, `newEdges`](03-oldEdges-and-2-more.md#frag-f68415b6)
+- [`newTuple`, `columnFourier`, `oldMatrix`, `newMatrix`](05-oldMatrix-and-9-more.md#frag-e3a557de)
 - [`Corner`](02-Corner.md#frag-3a539caa)
 - [`formMap_congr`](../PathData.lean/41-formMap_congr.md#frag-677fd96e) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`sum_eq_of_squareLaw`](21-sum_eq_of_squareLaw.md#frag-82346da3)
 - [`formMap_append`](../PathData.lean/40-edges_append-and-1-more.md#frag-86c2754e) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 
 **Used by:**
@@ -98,7 +104,7 @@ lemma sum_formMap_eq_of_squareLaw {z : Bool} {ϑ : D.MFoldTwist} {w : Finset (Gr
       C * ∑ S ∈ tuplesOn ϑ ((D.innerCorner z a b).newEdges w),
         Ψ S * l S ((q.right.down.append r).formMap S z F) := by
 ```
-<sub>`frag:0d50c1c5` · L964–995 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`GridNode`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9), [`innerCorner`](32-innerCorner.md#frag-962b5e71), [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca), [`edges`](../PathData.lean/39-columnEdge-and-3-more.md#frag-81ae9134), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be) +6 more</sub>
+<sub>`frag:0d50c1c5` · L964–995 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GridNode`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9), [`innerCorner`](32-innerCorner.md#frag-962b5e71), [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca), [`edges`](../PathData.lean/39-columnEdge-and-3-more.md#frag-81ae9134), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +142,7 @@ TODO(agent): one line saying what this block is.
   simp only [GridPath.formMap_append, GridPath.formMap, LinearMap.comp_apply]
   exact h_square
 ```
-<sub>`frag:41cf6b76` · L997–1014 · uses [`Corner`](02-Corner.md#frag-3a539caa), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`innerCorner`](32-innerCorner.md#frag-962b5e71), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`formMap`](../PathData.lean/39-columnEdge-and-3-more.md#frag-f9ca464d), [`GridNode`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9), [`formMap_congr`](../PathData.lean/41-formMap_congr.md#frag-677fd96e) +5 more</sub>
+<sub>`frag:41cf6b76` · L997–1014 · uses [`Corner`](02-Corner.md#frag-3a539caa), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`innerCorner`](32-innerCorner.md#frag-962b5e71), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`formMap`](../PathData.lean/39-columnEdge-and-3-more.md#frag-f9ca464d) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

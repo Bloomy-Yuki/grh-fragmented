@@ -37,10 +37,11 @@ content_hash: 1e295e4ad0a3
 
 **Depends on:**
 - [`IsSplitLevel`](../../Objects/LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
+- [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027)
+- [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7)
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`neighbourMatrix`](09-neighbourAxis-and-4-more.md#frag-bb89b1db)
 - [`coe_kroneckerOne`](32-coe_kroneckerOne.md#frag-6f90ea72)
 - [`commute_neighbourMatrix_diagonal`](28-commute_neighbourMatrix_diagonal.md#frag-20ea2615)
@@ -72,7 +73,7 @@ lemma coe_latticeUnitary [Fact N.Prime] (hP : IsSplitLevel P N)
   rw [latticeUnitary, coe_kroneckerOne, ← (commute_neighbourMatrix_diagonal hP hκ).eq]
   rfl
 ```
-<sub>`frag:6178db30` · L823–830 · uses [`IsSplitLevel`](../../Objects/LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`neighbourMatrix`](09-neighbourAxis-and-4-more.md#frag-bb89b1db), [`coe_kroneckerOne`](32-coe_kroneckerOne.md#frag-6f90ea72), [`commute_neighbourMatrix_diagonal`](28-commute_neighbourMatrix_diagonal.md#frag-20ea2615)</sub>
+<sub>`frag:6178db30` · L823–830 · uses [`IsSplitLevel`](../../Objects/LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`neighbourMatrix`](09-neighbourAxis-and-4-more.md#frag-bb89b1db) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +100,7 @@ lemma latticeUnitary_smul (hπ : IsSplitSquarefree P (N : E) π) (hκ : IsScalin
         fun i : PairIndex X X'' × X' ↦ κ i.1 * x i := by
   rw [latticeUnitary, map_mul, mul_smul, funext (kroneckerOne_scalingUnitary_smul hκ x)]
 ```
-<sub>`frag:9bc9df41` · L833–839 · uses [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`latticeUnitary`](31-kroneckerOne-and-4-more.md#frag-f77fdad4), [`kroneckerOne`](31-kroneckerOne-and-4-more.md#frag-c64e99c3), [`neighbourUnitary`](24-neighbourUnitary.md#frag-5bb61096)</sub>
+<sub>`frag:9bc9df41` · L833–839 · uses [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsScalingAtM`](08-IsScalingAtM.md#frag-6fee5027), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`latticeUnitary`](31-kroneckerOne-and-4-more.md#frag-f77fdad4), [`kroneckerOne`](31-kroneckerOne-and-4-more.md#frag-c64e99c3) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

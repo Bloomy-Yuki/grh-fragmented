@@ -37,6 +37,7 @@ content_hash: 9e4c462baaeb
 
 **Depends on:**
 - [`ProdRing`](../TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`PadicTest`](../TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`IsCell`](../TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-bd342d32) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 
 **Used by:**
@@ -59,7 +60,7 @@ content_hash: 9e4c462baaeb
 lemma isLeftRegular_p : IsLeftRegular (p : c.ProdRing) :=
   Pi.isLeftRegular_iff.2 fun i ↦ by simp [isRegular_iff_ne_zero, IsCell.p_ne_zero]
 ```
-<sub>`frag:af6443d4` · L96–99 · uses [`ProdRing`](../TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654), [`IsCell`](../TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-bd342d32)</sub>
+<sub>`frag:af6443d4` · L96–99 · uses [`ProdRing`](../TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654), [`PadicTest`](../TestCategory.lean/13-PadicTest.md#frag-23861aed), [`IsCell`](../TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-bd342d32)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

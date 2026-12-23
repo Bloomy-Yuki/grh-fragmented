@@ -39,6 +39,10 @@ content_hash: 4a23455feb14
 **Depends on:**
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`Ambient`, `forms`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4)
+- [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7)
+- [`Coeffs`](06-Coeffs.md#frag-44653798)
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`KummerChart.valueField`, `phiInvToBdR`](../KummerChartDeRham.lean/12-phiInvToBdR-and-1-more.md#frag-c9092447) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`phiInvToBdR_mem_valueField`](../KummerChartDeRham.lean/18-phiInvToBdR_mem_valueField-and-1-more.md#frag-840a2620) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
@@ -81,7 +85,7 @@ def valueFieldPoints (Q : Submodule Ainf L.Ambient) : Submodule k.S L.Ambient wh
     simpa [phiInvToBdR, smul_def', IsScalarTower.algebraMap_apply k.S Ainf BdR] using
       mul_mem (phiInvToBdR_mem_valueField s) (hx_val μ hμ)
 ```
-<sub>`frag:ee0a8f78` · L280–292 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`forms`](09-Letter.stepBack-and-6-more.md#frag-dfd51aea), [`KummerChart.valueField`](../KummerChartDeRham.lean/12-phiInvToBdR-and-1-more.md#frag-c9092447), [`phiInvToBdR`](../KummerChartDeRham.lean/12-phiInvToBdR-and-1-more.md#frag-3fcd5eac), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`phiInvToBdR_mem_valueField`](../KummerChartDeRham.lean/18-phiInvToBdR_mem_valueField-and-1-more.md#frag-840a2620)</sub>
+<sub>`frag:ee0a8f78` · L280–292 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`forms`](09-Letter.stepBack-and-6-more.md#frag-dfd51aea), [`KummerChart.valueField`](../KummerChartDeRham.lean/12-phiInvToBdR-and-1-more.md#frag-c9092447) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

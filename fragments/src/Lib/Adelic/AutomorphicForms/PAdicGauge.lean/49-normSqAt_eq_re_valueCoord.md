@@ -42,6 +42,8 @@ content_hash: 06e9e4c66c94
 - [`stdRatPoints`](../../Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`placeAt`, `LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51)
+- [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1)
+- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`normSqAt`](37-normSqAt.md#frag-76109ed1)
 - [`valueCoord`, `valueMetric`](44-ValueIndex-and-2-more.md#frag-317485e1)
 - [`stdClassSum_gramForm_eq`](47-stdClassSum_gramForm_eq.md#frag-261d00e1)
@@ -78,7 +80,7 @@ end LevelPlaces
 
 end New
 ```
-<sub>`frag:ebf7853e` · L892–906 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`classAut`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c), [`stdRatPoints`](../../Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`normSqAt`](37-normSqAt.md#frag-76109ed1), [`valueCoord`](44-ValueIndex-and-2-more.md#frag-317485e1) +5 more</sub>
+<sub>`frag:ebf7853e` · L892–906 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`classAut`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c), [`stdRatPoints`](../../Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

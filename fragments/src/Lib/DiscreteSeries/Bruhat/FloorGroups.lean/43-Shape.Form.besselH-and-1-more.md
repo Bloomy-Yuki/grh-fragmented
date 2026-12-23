@@ -57,6 +57,23 @@ content_hash: 3c9b0e0ccb20
 - [`besselS_le_normalizer_besselU0`](../FloorMeasures.lean/14-besselS_le_normalizer_besselU0.md#frag-78cad825) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`New.IsBesselFunction.integral_mul_conj_embedH_mul`](../../../../New/Spanning/Bessel/Orthonormality.lean/02-New.IsBesselFunction.integral_mul_conj_embedH_mul.md#frag-b6fe0687) · `src/New/Spanning/Bessel/Orthonormality.lean`
 - [`IntegralPlace.extendedBesselChar_besselS_mul`](../../../../New/Spanning/Frames/BesselVector.lean/05-IntegralPlace.extendedBesselChar_besselS_mul.md#frag-c88b3159) · `src/New/Spanning/Frames/BesselVector.lean`
+- [`isStable_besselS`](../../../../New/Spanning/Unfolding/AmplitudeSums.lean/02-isStable_besselS.md#frag-a72aeed1) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`tsum_classCutoff_ratToInf_mul_eq_one`](../../../../New/Spanning/Unfolding/AmplitudeSums.lean/29-tsum_classCutoff_ratToInf_mul_eq_one.md#frag-27266fe0) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`amplitudeSum_besselS_one_eq_ite`](../../../../New/Spanning/Unfolding/AmplitudeSums.lean/37-amplitudeSum_besselS_one_eq_ite.md#frag-59c04e01) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
+- [`secondMoment_univ_eq_secondMoment_compl_besselS`](../../../../New/Spanning/Unfolding/MomentBounds.lean/03-secondMoment_univ_eq_secondMoment_compl_besselS.md#frag-f6a8039c) · `src/New/Spanning/Unfolding/MomentBounds.lean`
+- [`besselTranslate`](../../../../New/Spanning/Unfolding/Moments.lean/06-besselTranslate.md#frag-be111de8) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`trace_besselTranslate`](../../../../New/Spanning/Unfolding/Moments.lean/14-trace_besselTranslate.md#frag-70c89793) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`HasAmplitudeBlocks.adjoint_comp_rep_mul_right`](../../../../New/Spanning/Unfolding/Moments.lean/15-HasAmplitudeBlocks.adjoint_comp_rep_mul_right.md#frag-f6944590) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`HasAmplitudeBlocks.hilbertSchmidtNorm_sub_besselTranslate_sq`](../../../../New/Spanning/Unfolding/Moments.lean/18-HasAmplitudeBlocks.hilbertSchmidtNorm_sub_besselTranslate_sq.md#frag-6c0716f4) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`mem_besselU_of_reduction_eq_one`](../../../../New/Spanning/Unfolding/Moments.lean/27-mem_besselU_of_reduction_eq_one.md#frag-185b3801) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`trace_besselTranslate_eq_mul_reducedChar`](../../../../New/Spanning/Unfolding/Moments.lean/30-trace_besselTranslate_eq_mul_reducedChar.md#frag-f74f6191) · `src/New/Spanning/Unfolding/Moments.lean`
+- [`scalarIsometry_inv_mul_mem_besselS`](../../../../New/Spanning/Unfolding/SquareExpansion.lean/10-scalarIsometry_inv_mul_mem_besselS.md#frag-641ca9d7) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
+- [`amplitudeSum_besselS_eq_zero`](../../../../New/Spanning/Unfolding/SquareExpansion.lean/20-amplitudeSum_besselS_eq_zero.md#frag-36fc493b) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
+- [`isStable_compl_besselS`](../../../../New/Spanning/Unfolding/SquareExpansion.lean/21-isStable_compl_besselS.md#frag-7e8d1503) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
+- [`AvoidsScalarCosets.not_normOnePairOccursFrom_zero`](../../../../New/Spanning/Unfolding/SquareExpansion.lean/25-AvoidsScalarCosets.not_normOnePairOccursFrom_zero.md#frag-8470c7b3) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
+- [`amplitudeSum_besselS_apply`](../../../../New/Spanning/Unfolding/SquareExpansion.lean/29-amplitudeSum_besselS_apply.md#frag-e85d2276) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
+- [`amplitudeSum_besselS_inv`](../../../../New/Spanning/Unfolding/SquareExpansion.lean/30-amplitudeSum_besselS_inv.md#frag-afecc544) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
+- [`AvoidsScalarCosets.amplitudeSum_compl_besselS_eq`](../../../../New/Spanning/Unfolding/SquareExpansion.lean/32-AvoidsScalarCosets.amplitudeSum_compl_besselS_eq.md#frag-8d5e49a4) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
 <!-- /frag:links -->
 
 <a id="frag-b91592b2"></a>
@@ -107,7 +124,7 @@ agree with those of the identity matrix on and below the diagonal blocks. It con
 unipotent group `New.Shape.Form.besselU` and H = `New.Shape.Form.besselH`. -/
 abbrev Shape.Form.besselS : Subgroup T.G := T.partialUnitriangularGroup 𝔰.n
 ```
-<sub>`frag:6c3f0a52` · L898–901 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`_root_.New.Shape.Form.partialUnitriangularGroup`](12-_root_.New.Shape.Form.partialUnitriangularGroup.md#frag-d0c7de2c), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
+<sub>`frag:6c3f0a52` · L898–901 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`_root_.New.Shape.Form.partialUnitriangularGroup`](12-_root_.New.Shape.Form.partialUnitriangularGroup.md#frag-d0c7de2c), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: c28e7943605d
 **Depends on:**
 - [`taylorVia`, `linearSeries`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`hasSubst_translatedY_subst`](27-constantCoeff_translatedY_subst_linearSeries-and-1-more.md#frag-701178df)
 - [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 
@@ -84,7 +85,7 @@ noncomputable def multiSeriesRing (μ : I → X → ℂ_[p]) : Subring (MvPowerS
   ((substAlgHom (a := (taylorVia ιₚ C.translatedY).subst ∘ linearSeries ∘ μ)
     (C.hasSubst_translatedY_subst μ)).toRingHom.comp (seriesToCp (p := p))).range
 ```
-<sub>`frag:4926773d` · L553–558 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`linearSeries`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`hasSubst_translatedY_subst`](27-constantCoeff_translatedY_subst_linearSeries-and-1-more.md#frag-701178df), [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1)</sub>
+<sub>`frag:4926773d` · L553–558 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`linearSeries`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`hasSubst_translatedY_subst`](27-constantCoeff_translatedY_subst_linearSeries-and-1-more.md#frag-701178df), [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

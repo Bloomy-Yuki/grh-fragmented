@@ -37,6 +37,7 @@ content_hash: f8bf5ce00e2f
 
 **Depends on:**
 - [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`GroupOverGp`](../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`map`, `mk`](08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-2ae263bf)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -54,7 +55,7 @@ content_hash: f8bf5ce00e2f
 @[simp]
 lemma map_mk (a : WittCFlat) (t : ρ) : map f (no_index (mk a t)) = mk a (f t) := rfl
 ```
-<sub>`frag:bcf60fc3` · L303–304 · uses [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`map`](08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-2ae263bf), [`mk`](08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d)</sub>
+<sub>`frag:bcf60fc3` · L303–304 · uses [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`GroupOverGp`](../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`map`](08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-2ae263bf), [`mk`](08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

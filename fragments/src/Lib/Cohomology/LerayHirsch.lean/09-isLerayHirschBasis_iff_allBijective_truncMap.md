@@ -38,12 +38,13 @@ content_hash: 47c0184f12bc
 
 **Depends on:**
 - [`IsLerayHirschBasis`, `lerayHirsch`](02-lerayHirsch-and-1-more.md#frag-6416372b)
+- [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`AllBijective`](../Etale/Basic.lean/11-piAbFunctor-and-2-more.md#frag-492a3178) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`truncMap`](08-truncMap.md#frag-9a798202)
 - [`degreeTrunc_comp_lerayHirsch`](07-degreeTrunc_comp_precomp-and-1-more.md#frag-2469ee69)
 - [`TotalH`, `H.add`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`degreeTrunc`](06-degreeTrunc.md#frag-b4335ecd)
-- [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
 - [`lerayHirsch.devissage`](13-lerayHirsch.devissage.md#frag-d8ab8388)
@@ -71,7 +72,7 @@ degree below n is a bijection onto the classes of degree below n. Here `S`, `G` 
 lemma isLerayHirschBasis_iff_allBijective_truncMap : IsLerayHirschBasis θ S ↔
     AllBijective fun n : ℕ ↦ truncMap (degreeTrunc_comp_lerayHirsch θ S n) := by
 ```
-<sub>`frag:4671c19a` · L146–152 · uses [`IsLerayHirschBasis`](02-lerayHirsch-and-1-more.md#frag-6416372b), [`AllBijective`](../Etale/Basic.lean/11-piAbFunctor-and-2-more.md#frag-492a3178), [`truncMap`](08-truncMap.md#frag-9a798202), [`degreeTrunc_comp_lerayHirsch`](07-degreeTrunc_comp_precomp-and-1-more.md#frag-2469ee69)</sub>
+<sub>`frag:4671c19a` · L146–152 · uses [`IsLerayHirschBasis`](02-lerayHirsch-and-1-more.md#frag-6416372b), [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`AllBijective`](../Etale/Basic.lean/11-piAbFunctor-and-2-more.md#frag-492a3178), [`truncMap`](08-truncMap.md#frag-9a798202), [`degreeTrunc_comp_lerayHirsch`](07-degreeTrunc_comp_precomp-and-1-more.md#frag-2469ee69)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +130,7 @@ TODO(agent): one line saying what this block is.
       simpa [degreeTrunc] using h_val
     | add x y hx hy => exact (lerayHirsch θ S).range.add_mem hx hy
 ```
-<sub>`frag:90b6fbc4` · L154–191 · uses [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`lerayHirsch`](02-lerayHirsch-and-1-more.md#frag-7e081fa4), [`degreeTrunc`](06-degreeTrunc.md#frag-b4335ecd), [`degreeTrunc_comp_lerayHirsch`](07-degreeTrunc_comp_precomp-and-1-more.md#frag-2469ee69), [`AllBijective`](../Etale/Basic.lean/11-piAbFunctor-and-2-more.md#frag-492a3178), [`truncMap`](08-truncMap.md#frag-9a798202), [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`H.add`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-96489a94)</sub>
+<sub>`frag:90b6fbc4` · L154–191 · uses [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`lerayHirsch`](02-lerayHirsch-and-1-more.md#frag-7e081fa4), [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`degreeTrunc`](06-degreeTrunc.md#frag-b4335ecd), [`degreeTrunc_comp_lerayHirsch`](07-degreeTrunc_comp_precomp-and-1-more.md#frag-2469ee69), [`AllBijective`](../Etale/Basic.lean/11-piAbFunctor-and-2-more.md#frag-492a3178), [`truncMap`](08-truncMap.md#frag-9a798202) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

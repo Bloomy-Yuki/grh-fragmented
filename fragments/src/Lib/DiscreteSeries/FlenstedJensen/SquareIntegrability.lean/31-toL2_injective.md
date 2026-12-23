@@ -37,6 +37,7 @@ content_hash: dd8988f62ce7
 
 **Depends on:**
 - [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`toL2`](23-toL2.md#frag-3ea926e1)
 - [`inner_toL2_dsGenerator_rightRegularL2`](29-inner_toL2_dsGenerator_rightRegularL2.md#frag-b31654a2)
 
@@ -60,7 +61,7 @@ theorem toL2_injective (hg : l.HasLargeGap A) : Function.Injective hg.toL2 := by
   ext g
   simp only [← hg.inner_toL2_dsGenerator_rightRegularL2, h_eq]
 ```
-<sub>`frag:0e78d10c` · L740–745 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`toL2`](23-toL2.md#frag-3ea926e1), [`inner_toL2_dsGenerator_rightRegularL2`](29-inner_toL2_dsGenerator_rightRegularL2.md#frag-b31654a2)</sub>
+<sub>`frag:0e78d10c` · L740–745 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`toL2`](23-toL2.md#frag-3ea926e1), [`inner_toL2_dsGenerator_rightRegularL2`](29-inner_toL2_dsGenerator_rightRegularL2.md#frag-b31654a2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

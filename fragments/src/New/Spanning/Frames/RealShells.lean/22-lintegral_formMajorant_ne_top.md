@@ -38,6 +38,9 @@ content_hash: 789619e4b0a3
 
 **Depends on:**
 - [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4)
+- [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`exists_gauge_isHead`](10-exists_gauge_isHead.md#frag-145b8a6d)
 - [`formConst`](08-formConst.md#frag-88fe4abc)
@@ -67,7 +70,7 @@ lemma lintegral_formMajorant_ne_top [Nonempty I]
     ∫⁻ x : (𝔰.middleGram (1 : ℂ)).G,
       hF.complexData.formMajorant j p q F x ∂hF.complexData.groupMeasure ≠ ∞ := by
 ```
-<sub>`frag:999c6d28` · L616–622 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e)</sub>
+<sub>`frag:999c6d28` · L616–622 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +102,7 @@ TODO(agent): one line saying what this block is.
   rw [h_top, ← mul_assoc, ← mul_assoc, ENNReal.mul_top h_factor] at h_finite
   exact h_finite rfl
 ```
-<sub>`frag:9118a154` · L624–635 · uses [`exists_gauge_isHead`](10-exists_gauge_isHead.md#frag-145b8a6d), [`formConst`](08-formConst.md#frag-88fe4abc), [`formConst_mul_lintegral_le`](20-formConst_mul_lintegral_le.md#frag-d17d93eb), [`PlaceData.headDensity`](../Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-bf934ad1), [`RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul`](../RealPlaceGauge.lean/22-RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul.md#frag-d6eae4b3)</sub>
+<sub>`frag:9118a154` · L624–635 · uses [`exists_gauge_isHead`](10-exists_gauge_isHead.md#frag-145b8a6d), [`formConst`](08-formConst.md#frag-88fe4abc), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`formConst_mul_lintegral_le`](20-formConst_mul_lintegral_le.md#frag-d17d93eb), [`PlaceData.headDensity`](../Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-bf934ad1), [`RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul`](../RealPlaceGauge.lean/22-RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul.md#frag-d6eae4b3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

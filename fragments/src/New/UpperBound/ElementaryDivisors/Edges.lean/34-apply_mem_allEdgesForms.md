@@ -40,6 +40,7 @@ content_hash: 07c0e388b50a
 - [`ParahoricCosets`](02-ParahoricCosets.md#frag-775f9a6c)
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`originFunctions`](30-originFunctions.md#frag-064bd2b4)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`allEdgesForms`](23-allEdgesForms.md#frag-8ed8e087)
 - [`edgeRestriction`](29-edgeRestriction.md#frag-9987c360)
 - [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
@@ -78,7 +79,7 @@ lemma apply_mem_allEdgesForms {r : ℕ} {src : E → X} {g : E → GL (Fin k) W}
     exact T.dvd_depthScaling_mulVec_of_dvd_edgeRestriction h_surj (fun x ↦ by simp [← hφ])
       (src e) (γ * g e) β
 ```
-<sub>`frag:adf78ee6` · L617–634 · uses [`ParahoricCosets`](02-ParahoricCosets.md#frag-775f9a6c), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`originFunctions`](30-originFunctions.md#frag-064bd2b4), [`allEdgesForms`](23-allEdgesForms.md#frag-8ed8e087), [`edgeRestriction`](29-edgeRestriction.md#frag-9987c360), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`edgeRestriction_mulVec_apply`](31-edgeRestriction_mulVec_apply.md#frag-3012a50e), [`dvd_depthScaling_mulVec_of_dvd_edgeRestriction`](33-dvd_depthScaling_mulVec_of_dvd_edgeRestriction.md#frag-dddfa781)</sub>
+<sub>`frag:adf78ee6` · L617–634 · uses [`ParahoricCosets`](02-ParahoricCosets.md#frag-775f9a6c), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`originFunctions`](30-originFunctions.md#frag-064bd2b4), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`allEdgesForms`](23-allEdgesForms.md#frag-8ed8e087), [`edgeRestriction`](29-edgeRestriction.md#frag-9987c360), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`edgeRestriction_mulVec_apply`](31-edgeRestriction_mulVec_apply.md#frag-3012a50e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

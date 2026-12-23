@@ -38,9 +38,9 @@ content_hash: 06a3ebdb9bb8
 **Depends on:**
 - [`Ô`](12-O.md#frag-dfbdf214)
 - [`ResField`, `LocInt`, `LocField`](04-LocField-and-5-more.md#frag-09ea8d94)
+- [`FinPlace`, `𝔸f`](03-instance-priority-and-9-more.md#frag-05eff02d)
 - [`evalAt`](08-evalAt.md#frag-f93e6d91)
 - [`mem_Ô`](13-mem_O.md#frag-f5d1a4c4)
-- [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9)
 
 **Used by:**
 - [`reduceAt_algebraMap`](70-reduceAt_algebraMap-and-2-more.md#frag-e14d9938)
@@ -128,7 +128,7 @@ def reduceAt : Ô E →+* ResField w :=
   (residue (LocInt w)).comp
     (((evalAt w).domRestrict (Ô E)).codRestrict (LocInt w) fun x ↦ mem_Ô.1 x.2 w)
 ```
-<sub>`frag:489e4de1` · L220–224 · uses [`Ô`](12-O.md#frag-dfbdf214), [`ResField`](04-LocField-and-5-more.md#frag-09ea8d94), [`LocInt`](04-LocField-and-5-more.md#frag-185d96c8), [`evalAt`](08-evalAt.md#frag-f93e6d91), [`mem_Ô`](13-mem_O.md#frag-f5d1a4c4)</sub>
+<sub>`frag:489e4de1` · L220–224 · uses [`Ô`](12-O.md#frag-dfbdf214), [`ResField`](04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d), [`LocInt`](04-LocField-and-5-more.md#frag-185d96c8), [`evalAt`](08-evalAt.md#frag-f93e6d91), [`mem_Ô`](13-mem_O.md#frag-f5d1a4c4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -149,7 +149,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 instance : MeasurableSpace (LocField w) := borel _
 ```
-<sub>`frag:87f72d90` · L227–227 · uses [`LocField`](04-LocField-and-5-more.md#frag-1be7107f)</sub>
+<sub>`frag:87f72d90` · L227–227 · uses [`LocField`](04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -170,7 +170,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 instance : BorelSpace (LocField w) := ⟨rfl⟩
 ```
-<sub>`frag:b714a104` · L230–230 · uses [`LocField`](04-LocField-and-5-more.md#frag-1be7107f)</sub>
+<sub>`frag:b714a104` · L230–230 · uses [`LocField`](04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

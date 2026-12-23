@@ -37,6 +37,8 @@ content_hash: 8e891eac1bc0
 
 **Depends on:**
 - [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d)
+- [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul`](22-RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul.md#frag-d6eae4b3)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -55,7 +57,7 @@ content_hash: 8e891eac1bc0
 instance : hF.complexData.groupMeasure.IsHaarMeasure := by
   simp [hF.haarRatio_ne_zero_and_groupMeasure_eq_smul, IsHaarMeasure.smul]
 ```
-<sub>`frag:36772298` · L617–619 · uses [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d), [`RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul`](22-RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul.md#frag-d6eae4b3)</sub>
+<sub>`frag:36772298` · L617–619 · uses [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d), [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul`](22-RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul.md#frag-d6eae4b3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

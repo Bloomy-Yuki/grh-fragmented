@@ -40,6 +40,7 @@ $$\det v=\det u\cdot\gamma^{\,n'} .$$
 
 **Depends on:**
 - [`PrimePadicIso`](../Heights.lean/02-PrimePadicIso.md#frag-a2b7b351) · `src/New/Reduction/Lattices/Heights.lean`
+- [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d)
 - [`integers`](02-conj-and-2-more.md#frag-356d93b8)
 - [`integralVectors`](08-integralVectors.md#frag-b7d9485c)
 - [`mem_integralVectors`](09-mem_integralVectors.md#frag-65d4f2bd)
@@ -70,7 +71,7 @@ lemma exists_matrix_elim_mem_lattice {n n' : ℕ} {y : Fin n → V} {z : Fin n' 
       ∀ i : Fin n ⊕ Fin n',
         ∑ k : Fin n ⊕ Fin n', v i k • L.lift ξ (Sum.elim y z k) ∈ L.lattice ξ ι := by
 ```
-<sub>`frag:b11119ce` · L425–436 · uses [`PrimePadicIso`](../Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`integers`](02-conj-and-2-more.md#frag-356d93b8), [`integralVectors`](08-integralVectors.md#frag-b7d9485c)</sub>
+<sub>`frag:b11119ce` · L425–436 · uses [`PrimePadicIso`](../Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d), [`integers`](02-conj-and-2-more.md#frag-356d93b8), [`integralVectors`](08-integralVectors.md#frag-b7d9485c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ Proof.
     simpa [← ValuationSubring.algebraMap_apply] using h_lift
   · simpa [one_apply] using hz i
 ```
-<sub>`frag:54c4acf3` · L438–446 · uses [`integers`](02-conj-and-2-more.md#frag-356d93b8), [`mem_integralVectors`](09-mem_integralVectors.md#frag-65d4f2bd)</sub>
+<sub>`frag:54c4acf3` · L438–446 · uses [`integers`](02-conj-and-2-more.md#frag-356d93b8), [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d), [`mem_integralVectors`](09-mem_integralVectors.md#frag-65d4f2bd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 586b5538f920
 
 **Depends on:**
 - [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`centre`](15-centre-and-4-more.md#frag-595a93eb)
 - [`centredCasimir_swap_oscRows`](23-centredCasimir_swap_oscRows.md#frag-297d909e)
@@ -63,7 +64,7 @@ theorem centredCasimir_swap_oscRows_eq_add : T.swap.oscRows.centredCasimir T.swa
   rw [centredCasimir_swap_oscRows, centredCasimir_oscRows]
   module
 ```
-<sub>`frag:4f15e6be` · L452–457 · uses [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438), [`centre`](15-centre-and-4-more.md#frag-595a93eb), [`centredCasimir_swap_oscRows`](23-centredCasimir_swap_oscRows.md#frag-297d909e), [`centredCasimir_oscRows`](22-centredCasimir_oscRows.md#frag-6dd1840c)</sub>
+<sub>`frag:4f15e6be` · L452–457 · uses [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438), [`centre`](15-centre-and-4-more.md#frag-595a93eb), [`centredCasimir_swap_oscRows`](23-centredCasimir_swap_oscRows.md#frag-297d909e), [`centredCasimir_oscRows`](22-centredCasimir_oscRows.md#frag-6dd1840c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

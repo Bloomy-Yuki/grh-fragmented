@@ -41,6 +41,7 @@ content_hash: 701efe556579
 - [`CoeffCompBijective`](../../General/Algebra/CohomologyBaseChange.lean/15-IsAcyclicAt-and-1-more.md#frag-6c17b2e1) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
 - [`Comparison.restrict`](../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`moduleCoeff`](../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`Comparison.IsBijective`](../../Cohomology/Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`isBijective_iff_of_coeff_iso`](../../Cohomology/Etale/BijectiveComparisons.lean/36-IsBijective.trans_iff-and-3-more.md#frag-2f2e9be5) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 
 **Used by:**
@@ -74,7 +75,7 @@ lemma New.Variety.Comparison.coeffCompBijective_id_iff_restrict {C C' : Type 1} 
     (θ : Ψ ⋙ G ≅ M) :
     CoeffCompBijective (S := S) (𝟙 (φ ⋙ Ψ)) α G ↔ (restrict φ (moduleCoeff M)).IsBijective α := by
 ```
-<sub>`frag:f859a511` · L533–548 · uses [`AbFunctor`](../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`CoeffCompBijective`](../../General/Algebra/CohomologyBaseChange.lean/15-IsAcyclicAt-and-1-more.md#frag-6c17b2e1), [`Comparison.restrict`](../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`moduleCoeff`](../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c)</sub>
+<sub>`frag:f859a511` · L533–548 · uses [`AbFunctor`](../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`CoeffCompBijective`](../../General/Algebra/CohomologyBaseChange.lean/15-IsAcyclicAt-and-1-more.md#frag-6c17b2e1), [`Comparison.restrict`](../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`moduleCoeff`](../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`Comparison.IsBijective`](../../Cohomology/Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

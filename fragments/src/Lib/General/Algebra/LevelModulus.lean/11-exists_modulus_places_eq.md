@@ -36,9 +36,9 @@ content_hash: e69386ba8f4f
 **Source:** [`src/Lib/General/Algebra/LevelModulus.lean` L210–230](../../../../../../src/Lib/General/Algebra/LevelModulus.lean#L210-L230) · **File overview:** [LevelModulus.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`places`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03) · `src/Lib/Weil/DualPair/Defs.lean`
-- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Rows.prod_places_le_iff`](02-Rows.prod_places_le_iff.md#frag-4dbc48fa)
 
 **Used by:**
@@ -63,7 +63,7 @@ lemma exists_modulus_places_eq (hw : ∀ i j : ι, star (w i) ≠ w j) :
     ∃ 𝔪 : Modulus E,
       places 𝔪 = range w ∧ (Finset.univ.inf fun i : ι ↦ (w i).asIdeal) ≤ 𝔪.ideal := by
 ```
-<sub>`frag:6e8a8129` · L210–216 · uses [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`places`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03)</sub>
+<sub>`frag:6e8a8129` · L210–216 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`places`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,10 +38,11 @@ content_hash: a2e55226196e
 
 **Depends on:**
 - [`AnalyticFamily`](../../Uniformisation/BallModel.lean/03-AnalyticFamily.md#frag-65703540) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`BallBase`, `BallFibre`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaObject`, `toFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`atGeneric`](../../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`HolomorphicAt`, `IsHolomorphicImmersionAt`, `IsFirstOrderConst`](../../Uniformisation/HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-56783a19) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`RealVectors`](../../Uniformisation/AdelicFrames.lean/14-RealVectors.md#frag-be57213a) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
@@ -53,9 +54,11 @@ content_hash: a2e55226196e
 - [`PointFn.ofSection`](../../../General/Geometry/LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`isRegularOn_ofSection`](../../../General/Geometry/LineBundles.lean/17-isRegularOn_ofSection.md#frag-884a65d0) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`fderiv_apply_eq_neg_of_eventually_eq_zero`](02-fderiv_apply_eq_neg_of_eventually_eq_zero.md#frag-81bc2092)
+- [`HolomorphicAt.isFirstOrderConst_of_nsmul`](../../Uniformisation/HolomorphicFamilies.lean/28-HolomorphicAt.isFirstOrderConst_of_nsmul.md#frag-4bd1c64c) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 
 **Used by:**
 - [`UniversalFamily.isHolomorphicImmersionAt_datumPoint`](07-UniversalFamily.isHolomorphicImmersionAt_datumPoint.md#frag-b99d9269)
+- [`exists_smooth_near_arc`](../../ThetaModuli/UniversalFamily.lean/23-exists_smooth_near_arc.md#frag-1d4e4305) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 <!-- /frag:links -->
 
 <a id="frag-a8bfb8ce"></a>
@@ -83,7 +86,7 @@ lemma AnalyticFamily.isHolomorphicImmersionAt_of_holomorphicAt {f : AnalyticFami
       atGeneric (m q.1).uniformisation.expMap q.2 ≫ (x q.1).toFamily.left
     (∀ z : BallFibre E D.Index, HolomorphicAt ψ (b, z)) → IsHolomorphicImmersionAt x b := by
 ```
-<sub>`frag:a8bfb8ce` · L106–120 · uses [`AnalyticFamily`](../../Uniformisation/BallModel.lean/03-AnalyticFamily.md#frag-65703540), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`BallBase`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`BallFibre`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`atGeneric`](../../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`HolomorphicAt`](../../Uniformisation/HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-56783a19) +1 more</sub>
+<sub>`frag:a8bfb8ce` · L106–120 · uses [`AnalyticFamily`](../../Uniformisation/BallModel.lean/03-AnalyticFamily.md#frag-65703540), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`BallBase`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`BallFibre`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`atGeneric`](../../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -181,7 +184,7 @@ TODO(agent): one line saying what this block is.
   dsimp only [T, T'] at h_fderiv_T'_eq
   simp [h_fderiv_T'_eq]
 ```
-<sub>`frag:964a9300` · L122–199 · uses [`BallFibre`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`BallBase`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`RealVectors`](../../Uniformisation/AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`IsFirstOrderConst`](../../Uniformisation/HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-806251aa), [`ThetaObject.TorusModel`](../../Uniformisation/TorusModel.lean/02-ThetaObject.TorusModel.md#frag-8b62c300), [`mem_classLattice`](../../Uniformisation/AdelicFrames.lean/21-ker_frameTorsionClass_one-and-6-more.md#frag-a7a46de9), [`isJet_comp_iff`](../../Uniformisation/HolomorphicFamilies.lean/25-isJet_comp_iff.md#frag-4b7d06a5) +5 more</sub>
+<sub>`frag:964a9300` · L122–199 · uses [`BallFibre`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`BallBase`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`RealVectors`](../../Uniformisation/AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`IsFirstOrderConst`](../../Uniformisation/HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-806251aa), [`ThetaObject.TorusModel`](../../Uniformisation/TorusModel.lean/02-ThetaObject.TorusModel.md#frag-8b62c300), [`mem_classLattice`](../../Uniformisation/AdelicFrames.lean/21-ker_frameTorsionClass_one-and-6-more.md#frag-a7a46de9) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

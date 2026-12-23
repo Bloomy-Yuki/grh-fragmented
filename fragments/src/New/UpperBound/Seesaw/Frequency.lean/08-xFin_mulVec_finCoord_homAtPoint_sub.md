@@ -40,6 +40,7 @@ content_hash: 1d8762eb878e
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finCoord`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-910d6df3) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`homAtPoint`](../../../../Lib/Weil/DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-e2263a63) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`G.onHom`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -75,7 +76,7 @@ lemma xFin_mulVec_finCoord_homAtPoint_sub {x : G E ε} {x' : G E ε'} (M : Matri
       matrixToVec ((α : (𝔸f E)ˣ)⁻¹.val • M.map Prod.snd -
         c • ((V'.xFin * x'.2.val).val * vecToMatrix l * (V.xFin * x.2.val)⁻¹.val)) := by
 ```
-<sub>`frag:64729c1f` · L218–228 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`finCoord`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-910d6df3), [`homAtPoint`](../../../../Lib/Weil/DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-e2263a63), [`G.onHom`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551), [`matrixToVec`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9) +2 more</sub>
+<sub>`frag:64729c1f` · L218–228 · uses [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`finCoord`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-910d6df3), [`homAtPoint`](../../../../Lib/Weil/DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-e2263a63), [`G.onHom`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +104,7 @@ TODO(agent): one line saying what this block is.
   -- `coe_units_inv` would turn the inverse units into matrix inverses and hide the cancellations.
   simp [matrixToVec, Matrix.mul_assoc, -coe_units_inv, h_cancel]
 ```
-<sub>`frag:f0cb700f` · L230–237 · uses [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`xFin`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finCoord_homAtPoint`](../../../../Lib/Weil/DualPair/WeilAction.lean/38-homBicharacter_eq-and-1-more.md#frag-55798cbb), [`G.onHom_snd`](../../../../Lib/Weil/DualPair/WeilAction.lean/06-G.adeleMatrix_onHom-and-9-more.md#frag-950da0d0), [`kronecker_mulVec_eq_matrixToVec`](../../../../Lib/Weil/DualPair/WeilAction.lean/05-kronecker_mulVec_eq_matrixToVec.md#frag-51f9e559), [`vecToMatrix_matrixToVec`](../../../../Lib/Weil/DualPair/WeilAction.lean/02-vecToMatrix_matrixToVec-and-4-more.md#frag-e19b20e9), [`matrixToVec`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9)</sub>
+<sub>`frag:f0cb700f` · L230–237 · uses [`Space.hom`](../../../../Lib/Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`xFin`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finCoord_homAtPoint`](../../../../Lib/Weil/DualPair/WeilAction.lean/38-homBicharacter_eq-and-1-more.md#frag-55798cbb), [`G.onHom_snd`](../../../../Lib/Weil/DualPair/WeilAction.lean/06-G.adeleMatrix_onHom-and-9-more.md#frag-950da0d0), [`kronecker_mulVec_eq_matrixToVec`](../../../../Lib/Weil/DualPair/WeilAction.lean/05-kronecker_mulVec_eq_matrixToVec.md#frag-51f9e559), [`vecToMatrix_matrixToVec`](../../../../Lib/Weil/DualPair/WeilAction.lean/02-vecToMatrix_matrixToVec-and-4-more.md#frag-e19b20e9) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

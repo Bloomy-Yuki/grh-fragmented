@@ -37,10 +37,10 @@ content_hash: 04c1bd01d3d7
 
 **Depends on:**
 - [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`, `𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`starRingOfInvolution`](../Basic.lean/14-reduceAt-and-5-more.md#frag-30bcd300) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`conjLoc`](../Basic.lean/38-conjLoc.md#frag-9d6f7cc7) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`star_mem_of_starStable`](19-star_mem_of_starStable.md#frag-d2ed331d)
-- [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`evalPlaces`](03-evalPlaces.md#frag-a4aeee50)
 - [`evalPlaces_adeleOfLocal`](07-continuous_evalPlaces-and-2-more.md#frag-6ae08eed)
 - [`finAdele_star_apply`](../Basic.lean/65-finAdele_star_apply.md#frag-11b6f813) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -69,7 +69,7 @@ instance : StarRing (LocProd S) :=
       obtain ⟨y, rfl⟩ : ∃ y : 𝔸f E, evalPlaces S y = x := ⟨_, evalPlaces_adeleOfLocal S x⟩
       simp [funext_iff, ← finAdele_star_apply]
 ```
-<sub>`frag:5627e9ea` · L427–437 · uses [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`starRingOfInvolution`](../Basic.lean/14-reduceAt-and-5-more.md#frag-30bcd300), [`conjLoc`](../Basic.lean/38-conjLoc.md#frag-9d6f7cc7), [`star_mem_of_starStable`](19-star_mem_of_starStable.md#frag-d2ed331d), [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`evalPlaces`](03-evalPlaces.md#frag-a4aeee50), [`evalPlaces_adeleOfLocal`](07-continuous_evalPlaces-and-2-more.md#frag-6ae08eed), [`finAdele_star_apply`](../Basic.lean/65-finAdele_star_apply.md#frag-11b6f813)</sub>
+<sub>`frag:5627e9ea` · L427–437 · uses [`LocProd`](../LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`starRingOfInvolution`](../Basic.lean/14-reduceAt-and-5-more.md#frag-30bcd300), [`conjLoc`](../Basic.lean/38-conjLoc.md#frag-9d6f7cc7), [`star_mem_of_starStable`](19-star_mem_of_starStable.md#frag-d2ed331d), [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`evalPlaces`](03-evalPlaces.md#frag-a4aeee50), [`evalPlaces_adeleOfLocal`](07-continuous_evalPlaces-and-2-more.md#frag-6ae08eed) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

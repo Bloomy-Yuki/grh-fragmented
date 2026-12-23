@@ -47,8 +47,12 @@ content_hash: 85585442117c
 - [`IsProjEmbedding.of_isPullback`](26-IsProjEmbedding.of_isPullback.md#frag-e50823fd)
 - [`ProjSpace.isAffineOpen_chart`](08-ProjSpace.isAffineOpen_chart.md#frag-bfbc1543)
 - [`exists_isClosedImmersion`](40-exists_isClosedImmersion.md#frag-f6d9292d)
+- [`pull`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`landsIn_fromSpec`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-76967835) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0)
 - [`_root_.New.ProjSpace.exists_isHomogeneousCoords`](23-_root_.New.ProjSpace.exists_isHomogeneousCoords.md#frag-30c3ec58)
+- [`IsHomogeneousCoords.landsIn_iff_isUnit`, `IsHomogeneousCoords.transition_eq_mul_inverse`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-ad34876a)
+- [`LandsIn.comp`](../LineBundles.lean/03-landsIn_inf-and-3-more.md#frag-3c53741b) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`isRegularOn_ofSection`](../LineBundles.lean/17-isRegularOn_ofSection.md#frag-884a65d0) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`ofSection_map_fromSpec`](../LineBundles.lean/20-ofSection_map_fromSpec.md#frag-9a2d8107) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`map_evalSection_fromSpec`](../LineBundles.lean/19-landsIn_fromSpecStalk-and-2-more.md#frag-8c8ab062) · `src/Lib/General/Geometry/LineBundles.lean`
@@ -56,6 +60,7 @@ content_hash: 85585442117c
 
 **Used by:**
 - [`exists_mul_pow_mem_formSpan_of_isSection`](../SerreTheorem.lean/11-exists_mul_pow_mem_formSpan_of_isSection.md#frag-3a139ab0) · `src/Lib/General/Geometry/SerreTheorem.lean`
+- [`exists_isFlatClosure`](../../../Shimura/ThetaModuli/FlatClosure.lean/31-exists_isFlatClosure.md#frag-5318b35a) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
 - [`of_isHomogeneousCoords`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/15-of_isHomogeneousCoords.md#frag-12fdf3f3) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 <!-- /frag:links -->
 
@@ -149,7 +154,7 @@ end Embeddings
 
 end New
 ```
-<sub>`frag:e94090d7` · L774–820 · uses [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`ProjSpace`](04-ProjSpace-and-3-more.md#frag-36c33089), [`ProjSpace.hyperplaneBundle`](07-ProjSpace.hyperplaneBundle.md#frag-787d2054), [`_root_.New.isProjEmbedding_projSpace`](30-_root_.New.isProjEmbedding_projSpace.md#frag-0ccbd42c), [`IsProjEmbedding.of_isPullback`](26-IsProjEmbedding.of_isPullback.md#frag-e50823fd), [`ProjSpace.isAffineOpen_chart`](08-ProjSpace.isAffineOpen_chart.md#frag-bfbc1543), [`exists_isClosedImmersion`](40-exists_isClosedImmersion.md#frag-f6d9292d), [`LandsIn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) +8 more</sub>
+<sub>`frag:e94090d7` · L774–820 · uses [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`ProjSpace`](04-ProjSpace-and-3-more.md#frag-36c33089), [`ProjSpace.hyperplaneBundle`](07-ProjSpace.hyperplaneBundle.md#frag-787d2054), [`IsProjEmbedding`](24-IsProjEmbedding.md#frag-c0e04fbf), [`_root_.New.isProjEmbedding_projSpace`](30-_root_.New.isProjEmbedding_projSpace.md#frag-0ccbd42c), [`IsProjEmbedding.of_isPullback`](26-IsProjEmbedding.of_isPullback.md#frag-e50823fd), [`ProjSpace.isAffineOpen_chart`](08-ProjSpace.isAffineOpen_chart.md#frag-bfbc1543), [`exists_isClosedImmersion`](40-exists_isClosedImmersion.md#frag-f6d9292d) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

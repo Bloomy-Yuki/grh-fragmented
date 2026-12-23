@@ -47,6 +47,7 @@ content_hash: 12a0a9c0fcb6
 
 **Used by:**
 - [`IsWittBump.isPeriodIdentity`](26-IsWittBump.isPeriodIdentity.md#frag-b1f1419b)
+- [`exists_rowColExchangeIdentity_sum`](27-exists_rowColExchangeIdentity_sum.md#frag-b36ba364)
 <!-- /frag:links -->
 
 <a id="frag-6cca86af"></a>

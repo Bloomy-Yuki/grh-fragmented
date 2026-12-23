@@ -50,7 +50,8 @@ content_hash: 676920c701f4
 - [`SiegelWeil.projOn_pairWeil`](../../DualPair/FiniteAction.lean/10-SiegelWeil.projOn_pairWeil.md#frag-ac58b403) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 - [`G.onHom_atPlace_mem`](../../DualPair/FiniteAction.lean/02-Exchange.detOn_preimage_star-and-4-more.md#frag-032f9c8e) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`descentsVanish_hyperbolicSum`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/03-descentsVanish_hyperbolicSum.md#frag-dd7500fb) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 <!-- /frag:links -->
 
 <a id="frag-f2a1407f"></a>
@@ -101,7 +102,7 @@ TODO(agent): one line saying what this block is.
   exact h_vanish _ (projOn_pairWeil hf (1, h₀⁻¹) fun w hw ↦
     G.onHom_atPlace_mem (by simp) (by simpa using inv_mem (hh₀ w hw)))
 ```
-<sub>`frag:9a5a3b9b` · L84–92 · uses [`Space.lift`](../../DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b), [`pairThetaKer`](../../DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`pairWeil`](../../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`SiegelWeil.projOn_pairWeil`](../../DualPair/FiniteAction.lean/10-SiegelWeil.projOn_pairWeil.md#frag-ac58b403), [`G.onHom_atPlace_mem`](../../DualPair/FiniteAction.lean/02-Exchange.detOn_preimage_star-and-4-more.md#frag-032f9c8e)</sub>
+<sub>`frag:9a5a3b9b` · L84–92 · uses [`Space.lift`](../../DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b), [`pairThetaKer`](../../DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`pairWeil`](../../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`SiegelWeil.projOn_pairWeil`](../../DualPair/FiniteAction.lean/10-SiegelWeil.projOn_pairWeil.md#frag-ac58b403), [`G.onHom_atPlace_mem`](../../DualPair/FiniteAction.lean/02-Exchange.detOn_preimage_star-and-4-more.md#frag-032f9c8e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

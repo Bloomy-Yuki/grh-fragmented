@@ -36,6 +36,7 @@ content_hash: bff5373e28fc
 **Source:** [`src/Lib/CM/ConjugateCurve.lean` L115–127](../../../../../src/Lib/CM/ConjugateCurve.lean#L115-L127) · **File overview:** [ConjugateCurve.lean](README.md)
 
 **Depends on:**
+- [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`taylorAtZero`, `taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098) · `src/Lib/CM/Sigma/Basic.lean`
 - [`monomialSection`, `monomialDeg`](../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`thetaQuotient`](02-thetaQuotient.md#frag-69d216d0)
@@ -73,7 +74,7 @@ lemma taylorAtZero_monomialSection (ha₁ : C'.a₁ = σ C.a₁) (j : ℕ × ℕ
   rw [taylorAtZero_monomialSection_eq, taylorAtZero_monomialSection_eq, map_mul, map_mul, map_pow,
     map_pow, map_pow, hx, hy, ← hθ, mul_pow, mul_assoc]
 ```
-<sub>`frag:161b0f0e` · L115–127 · uses [`taylorAtZero`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`monomialSection`](../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac), [`thetaQuotient`](02-thetaQuotient.md#frag-69d216d0), [`monomialDeg`](../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-a6c6cec3), [`taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`map_taylorAtZero_translatedX_and_translatedY`](03-map_taylorAtZero_translatedX_and_translatedY.md#frag-643e090a), [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`taylorAtZero_monomialSection_eq`](../Sigma/ThetaSections.lean/50-constantCoeff_taylorVia-and-3-more.md#frag-e4e73e69)</sub>
+<sub>`frag:161b0f0e` · L115–127 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`taylorAtZero`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`monomialSection`](../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac), [`thetaQuotient`](02-thetaQuotient.md#frag-69d216d0), [`monomialDeg`](../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-a6c6cec3), [`taylorVia`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`map_taylorAtZero_translatedX_and_translatedY`](03-map_taylorAtZero_translatedX_and_translatedY.md#frag-643e090a), [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: 4c6017342253
 
 **Depends on:**
 - [`besselReal`](../Equivariant.lean/29-besselReal-and-1-more.md#frag-a7c7bea0) · `src/Lib/Weil/Periods/Equivariant.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`besselFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20) · `src/Lib/Weil/Periods/Grading.lean`
 - [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb) · `src/Lib/Weil/Periods/Grading.lean`
 - [`mk_mem_besselGroup`, `fst_mem_besselReal`](03-mem_besselReal_iff-and-3-more.md#frag-35c1205d)
@@ -72,7 +74,7 @@ def besselProdEquiv : Y.besselReal × Y.besselFin ≃ₜ* Y.besselGroup where
   continuous_toFun := by fun_prop
   continuous_invFun := by fun_prop
 ```
-<sub>`frag:5925ac1d` · L98–106 · uses [`besselReal`](../Equivariant.lean/29-besselReal-and-1-more.md#frag-a7c7bea0), [`besselFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`mk_mem_besselGroup`](03-mem_besselReal_iff-and-3-more.md#frag-35c1205d), [`fst_mem_besselReal`](03-mem_besselReal_iff-and-3-more.md#frag-60440dba), [`snd_mem_besselFin`](../Grading.lean/46-snd_mem_besselFin.md#frag-3018744a)</sub>
+<sub>`frag:5925ac1d` · L98–106 · uses [`besselReal`](../Equivariant.lean/29-besselReal-and-1-more.md#frag-a7c7bea0), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`besselFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`mk_mem_besselGroup`](03-mem_besselReal_iff-and-3-more.md#frag-35c1205d), [`fst_mem_besselReal`](03-mem_besselReal_iff-and-3-more.md#frag-60440dba), [`snd_mem_besselFin`](../Grading.lean/46-snd_mem_besselFin.md#frag-3018744a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

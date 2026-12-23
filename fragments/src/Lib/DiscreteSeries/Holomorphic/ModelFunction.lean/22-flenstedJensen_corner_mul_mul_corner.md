@@ -37,6 +37,7 @@ content_hash: b9328dda1450
 
 **Depends on:**
 - [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsInCornerBlock`](10-IsInCornerBlock.md#frag-b8b39225)
 - [`flenstedJensen`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-f313e81e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsKDominant`, `IsBorelMatrix`, `diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
@@ -45,6 +46,8 @@ content_hash: b9328dda1450
 - [`IsInCornerBlock.conj_sub_one`](12-IsInCornerBlock.conj_sub_one.md#frag-62048dfe)
 - [`HCParam.HasGap.neg`](../../FlenstedJensen/Defs.lean/16-HCParam.HasGap.mono-and-2-more.md#frag-bb35acd0) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`maxCompactU.coe_inv`](../MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-b5724f1d) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
+- [`IsKDominant.weightMinors_mul_mul_of_isBorelMatrix`](17-IsKDominant.weightMinors_mul_mul_of_isBorelMatrix.md#frag-d4ec49a5)
+- [`IsInCornerBlock.isBorelMatrix_and_diagChar_eq_one`](13-IsInCornerBlock.isBorelMatrix_and_diagChar_eq_one.md#frag-a598818a)
 
 **Used by:**
 - [`dsCoeff_eq_holMinors_lowestKType`](24-dsCoeff_eq_holMinors_lowestKType.md#frag-f1267663)
@@ -70,7 +73,7 @@ theorem flenstedJensen_corner_mul_mul_corner (hl : l.HasGap h)
     (hx' : IsInCornerBlock ε (-1) (x' - 1)) (ha : a.det ≠ 0) (hx : IsInCornerBlock ε 1 (x - 1)) :
     l.flenstedJensen 1 (x' * a * x) = l.flenstedJensen 1 a := by
 ```
-<sub>`frag:175c127b` · L559–568 · uses [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`IsInCornerBlock`](10-IsInCornerBlock.md#frag-b8b39225), [`flenstedJensen`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-f313e81e)</sub>
+<sub>`frag:175c127b` · L559–568 · uses [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsInCornerBlock`](10-IsInCornerBlock.md#frag-b8b39225), [`flenstedJensen`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-f313e81e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +115,7 @@ TODO(agent): one line saying what this block is.
       one_mul, one_mul]
   simp only [flenstedJensen, h_denom]
 ```
-<sub>`frag:b3d69858` · L570–591 · uses [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`paramAddRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`HCParam.HasGap.isKDominant_neg_paramAddRho`](../../FlenstedJensen/CasimirEigenfunction.lean/07-HCParam.HasGap.paramAddRho_lt_iff-and-1-more.md#frag-6dd71c65), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`IsBorelMatrix`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e), [`diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-6892a721), [`IsInCornerBlock.conj_sub_one`](12-IsInCornerBlock.conj_sub_one.md#frag-62048dfe) +2 more</sub>
+<sub>`frag:b3d69858` · L570–591 · uses [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`paramAddRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`HCParam.HasGap.isKDominant_neg_paramAddRho`](../../FlenstedJensen/CasimirEigenfunction.lean/07-HCParam.HasGap.paramAddRho_lt_iff-and-1-more.md#frag-6dd71c65), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`IsBorelMatrix`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e), [`diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-6892a721) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

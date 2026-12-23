@@ -38,6 +38,8 @@ content_hash: b57c1b7d15d1
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameSum`, `framePerp`](03-frameSum-and-4-more.md#frag-01d07990)
 - [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7) · `src/New/Spanning/Unfolding/Terms.lean`
@@ -70,7 +72,7 @@ lemma finrank_frameSum_add_finrank_framePerp (γ : S.G E) :
   rw [← h_rank, Shape.r, ← finrank_fintype_fun_eq_card E, framePerp]
   exact ((framePair γ)ᴴ * S.ratGram).mulVecLin.finrank_range_add_finrank_ker
 ```
-<sub>`frag:30ee9fc1` · L492–501 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`frameSum`](03-frameSum-and-4-more.md#frag-01d07990), [`framePerp`](03-frameSum-and-4-more.md#frag-724c3302), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`framePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-37062abc), [`rank_conjTranspose_eq`](../Link.lean/17-rank_conjTranspose_eq.md#frag-4e3a43d2) +1 more</sub>
+<sub>`frag:30ee9fc1` · L492–501 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameSum`](03-frameSum-and-4-more.md#frag-01d07990), [`framePerp`](03-frameSum-and-4-more.md#frag-724c3302), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

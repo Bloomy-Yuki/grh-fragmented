@@ -44,6 +44,7 @@ content_hash: 0464a5e7600d
 
 **Used by:**
 - [`New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central`](../../../ClassField/GreenbergWiles/CocycleCounts.lean/22-New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central.md#frag-0682f6ea) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`exists_hasFewCocycles_torsion`](../../../ClassField/GreenbergWiles/RelationsModL.lean/15-exists_hasFewCocycles_torsion.md#frag-8e6f2d62) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
 <!-- /frag:links -->
 
 <a id="frag-681e176b"></a>

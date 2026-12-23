@@ -36,6 +36,7 @@ content_hash: d6c39fde96ca
 **Source:** [`src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean` L541–553](../../../../../../src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean#L541-L553) · **File overview:** [FirstMinimumShortBases.lean](README.md)
 
 **Depends on:**
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`baseLattice`](../../Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -46,6 +47,7 @@ content_hash: d6c39fde96ca
 
 **Used by:**
 - [`form_eq_zero_of_norm_mul_lt_one`](27-form_eq_zero_of_norm_mul_lt_one.md#frag-4ac16234)
+- [`exists_one_le_pow_mul_prod_norm`](../../TraceFormula/Stretch.lean/04-exists_one_le_pow_mul_prod_norm.md#frag-d5a75fc7) · `src/Lib/Adelic/TraceFormula/Stretch.lean`
 <!-- /frag:links -->
 
 <a id="frag-afce6d1c"></a>
@@ -63,7 +65,7 @@ variable (V) in
 lemma isIntegral_form {a b : n → E} (ha : a ∈ V.baseLattice) (hb : b ∈ V.baseLattice) :
     IsIntegral ℤ (star a ⬝ᵥ V.J *ᵥ b) := by
 ```
-<sub>`frag:afce6d1c` · L541–545 · uses [`baseLattice`](../../Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282)</sub>
+<sub>`frag:afce6d1c` · L541–545 · uses [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`baseLattice`](../../Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +92,7 @@ TODO(agent): one line saying what this block is.
   rw [← algebraMap_mem_Ô, ← toAdele_apply_snd, h_fin]
   exact sum_mem fun i _ ↦ mul_mem (star_mem_Ô (ha i)) (hb i)
 ```
-<sub>`frag:45e8799b` · L547–553 · uses [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`stdForm_vecAtPoint`](../../Unitary/RationalPoints.lean/09-stdForm_vecAtPoint.md#frag-1857e15a), [`stdForm`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`algebraMap_mem_Ô`](../../Adeles/Basic.lean/50-algebraMap_mem_O-and-2-more.md#frag-0246a550), [`star_mem_Ô`](../../Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2)</sub>
+<sub>`frag:45e8799b` · L547–553 · uses [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`stdForm_vecAtPoint`](../../Unitary/RationalPoints.lean/09-stdForm_vecAtPoint.md#frag-1857e15a), [`stdForm`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`algebraMap_mem_Ô`](../../Adeles/Basic.lean/50-algebraMap_mem_O-and-2-more.md#frag-0246a550), [`star_mem_Ô`](../../Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

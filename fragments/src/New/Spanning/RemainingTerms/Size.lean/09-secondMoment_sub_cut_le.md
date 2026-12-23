@@ -45,6 +45,7 @@ content_hash: d411b24db2eb
 - [`unipotentCovolume`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`unipotentCovolume_pos`](../../Unfolding/Setup.lean/32-unipotentCovolume_pos.md#frag-14ad27aa) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`sourceDim`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-85538693) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`sum_norm_amplitudeSum_sub_cut_le`](07-sum_norm_amplitudeSum_sub_cut_le.md#frag-5e74c4e9)
 - [`card_residueGL_mul_b_pow_le`](08-card_residueGL_mul_b_pow_le.md#frag-ff2941b3)
@@ -122,7 +123,7 @@ end New.Filling
 
 end SecondMoment
 ```
-<sub>`frag:878504ce` · L202–232 · uses [`unipotentCovolume`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91), [`unipotentCovolume_pos`](../../Unfolding/Setup.lean/32-unipotentCovolume_pos.md#frag-14ad27aa), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`identitySecondMoment`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-bad32240), [`sourceDim`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-85538693), [`amplitudeSum`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`secondMoment`](02-secondMoment.md#frag-7ee428ce) +3 more</sub>
+<sub>`frag:878504ce` · L202–232 · uses [`unipotentCovolume`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91), [`unipotentCovolume_pos`](../../Unfolding/Setup.lean/32-unipotentCovolume_pos.md#frag-14ad27aa), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`identitySecondMoment`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-bad32240), [`sourceDim`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-85538693), [`amplitudeSum`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-343e4044) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

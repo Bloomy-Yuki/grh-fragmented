@@ -46,6 +46,7 @@ content_hash: adaa61f0af79
 - [`GalLattice.tateDual`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-819d5618) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`crysCocycles`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`mem_of_smul_mem`](../../../../Lib/PadicHodge/BlochKato.lean/05-mem_of_smul_mem.md#frag-aeda8222) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`coboundary_mem`](../../../../Lib/PadicHodge/BlochKato.lean/03-coboundary_mem.md#frag-65554889) · `src/Lib/PadicHodge/BlochKato.lean`
 
 **Used by:**
 - [`New.Selmer.relLength_le_of_comesFromClass`](05-New.Selmer.relLength_le_of_comesFromClass.md#frag-d272cbbc)
@@ -107,7 +108,7 @@ TODO(agent): one line saying what this block is.
   rw [show (ℓ : ℤ_[ℓ]) ^ m • c = _ from funext c_cob]
   exact coboundary_mem ψ
 ```
-<sub>`frag:8be4edf7` · L90–105 · uses [`GalLattice.tensor`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/05-GalLattice.tensor.md#frag-abc46bf6), [`GalLattice.tateDual`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-819d5618), [`mem_of_smul_mem`](../../../../Lib/PadicHodge/BlochKato.lean/05-mem_of_smul_mem.md#frag-aeda8222)</sub>
+<sub>`frag:8be4edf7` · L90–105 · uses [`GalLattice.tensor`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/05-GalLattice.tensor.md#frag-abc46bf6), [`GalLattice.tateDual`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-819d5618), [`mem_of_smul_mem`](../../../../Lib/PadicHodge/BlochKato.lean/05-mem_of_smul_mem.md#frag-aeda8222), [`coboundary_mem`](../../../../Lib/PadicHodge/BlochKato.lean/03-coboundary_mem.md#frag-65554889)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

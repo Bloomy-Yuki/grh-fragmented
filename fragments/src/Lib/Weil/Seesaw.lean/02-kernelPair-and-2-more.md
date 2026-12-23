@@ -144,7 +144,7 @@ abbrev modTransposedLift (e' : GInf E s' → ℂ) (e : GInf E s → ℂ) : T.For
   formLift (pairThetaKer S T (a n) (a n')).swap e' e
     (modDatum S T 𝔪 Ψ (polyVector (realSigns E (homSigns s s')) P))
 ```
-<sub>`frag:2c74c6d6` · L97–101 · uses [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`formLift`](../Lift.lean/26-formLift-and-2-more.md#frag-f13ab5cd), [`pairThetaKer`](../DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`modDatum`](../DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-431e8323), [`polyVector`](../Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3)</sub>
+<sub>`frag:2c74c6d6` · L97–101 · uses [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`formLift`](../Lift.lean/26-formLift-and-2-more.md#frag-f13ab5cd), [`pairThetaKer`](../DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`modDatum`](../DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-431e8323), [`Modulus`](../DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

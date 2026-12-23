@@ -36,9 +36,11 @@ content_hash: c13ce78a2f49
 **Source:** [`src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean` L522–530](../../../../../../src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean#L522-L530) · **File overview:** [MarkedDefiniteSums.lean](README.md)
 
 **Depends on:**
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`GU`](../../Uniformisation/AdelicFrames.lean/06-GU.md#frag-bf85dc1f) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`MarkedTriple`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`blockOf`](30-blockOf.md#frag-59af05b5)
+- [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`mem_tripleBlock`](26-mem_tripleBlock.md#frag-177bab76)
 - [`smul_markedTriple`](21-markedTriple_out-and-4-more.md#frag-c1c38a6a)
 - [`blockOf_markedTriple`](31-blockOf_markedTriple-and-1-more.md#frag-4bdaff08)
@@ -68,7 +70,7 @@ lemma blockOf_smul (hK : K ≤ GU E n) (z : GL n E) {p q : MarkedTriple K n}
 
 end Blocks
 ```
-<sub>`frag:1c47e4f3` · L522–530 · uses [`GU`](../../Uniformisation/AdelicFrames.lean/06-GU.md#frag-bf85dc1f), [`MarkedTriple`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504), [`blockOf`](30-blockOf.md#frag-59af05b5), [`mem_tripleBlock`](26-mem_tripleBlock.md#frag-177bab76), [`smul_markedTriple`](21-markedTriple_out-and-4-more.md#frag-c1c38a6a), [`blockOf_markedTriple`](31-blockOf_markedTriple-and-1-more.md#frag-4bdaff08), [`smul_tripleBlock`](29-smul_tripleBlock.md#frag-dbbf2f5a), [`tripleBlock_mul_conjAtSplit`](28-tripleBlock_mul_conjAtSplit.md#frag-04ba2e96)</sub>
+<sub>`frag:1c47e4f3` · L522–530 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`GU`](../../Uniformisation/AdelicFrames.lean/06-GU.md#frag-bf85dc1f), [`MarkedTriple`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504), [`blockOf`](30-blockOf.md#frag-59af05b5), [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`mem_tripleBlock`](26-mem_tripleBlock.md#frag-177bab76), [`smul_markedTriple`](21-markedTriple_out-and-4-more.md#frag-c1c38a6a), [`blockOf_markedTriple`](31-blockOf_markedTriple-and-1-more.md#frag-4bdaff08) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

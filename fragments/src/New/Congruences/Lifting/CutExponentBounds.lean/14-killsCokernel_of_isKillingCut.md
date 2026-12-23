@@ -38,7 +38,11 @@ content_hash: ed978997776f
 
 **Depends on:**
 - [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`CutSizes`](08-CutSizes.md#frag-cd5c4787)
+- [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Letter.IsKillingCut`](07-Letter.IsKillingCut.md#frag-35e69e95)
 - [`KillsCokernel`](../CupProductBound.lean/22-constantAt-and-2-more.md#frag-1312b14b) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`killsCokernel_zero_of_next_le`](13-killsCokernel_zero_of_next_le.md#frag-86acd2d9)
@@ -69,7 +73,7 @@ lemma killsCokernel_of_isKillingCut {s β : k.Letter → ℕ} {W X δ κ b n J s
     (h_jump : ∀ i : k.Letter, ∀ u ∈ S.jumpSet i, u ≤ β i + W) {i : k.Letter}
     (h_cut : i.IsKillingCut s β W J G s₀ κ) : S.KillsCokernel i κ (s i) := by
 ```
-<sub>`frag:84f39a70` · L300–308 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`CutSizes`](08-CutSizes.md#frag-cd5c4787), [`Letter.IsKillingCut`](07-Letter.IsKillingCut.md#frag-35e69e95), [`KillsCokernel`](../CupProductBound.lean/22-constantAt-and-2-more.md#frag-1312b14b)</sub>
+<sub>`frag:84f39a70` · L300–308 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`CutSizes`](08-CutSizes.md#frag-cd5c4787), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`Letter.IsKillingCut`](07-Letter.IsKillingCut.md#frag-35e69e95), [`KillsCokernel`](../CupProductBound.lean/22-constantAt-and-2-more.md#frag-1312b14b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +101,7 @@ TODO(agent): one line saying what this block is.
     exact killsCokernel_of_isUnramified κ (s i)
       (fun i' u hu ↦ (h_jump i' u hu).trans (mod_cast h_bound i')) hk hp
 ```
-<sub>`frag:69b74ab8` · L310–317 · uses [`killsCokernel_zero_of_next_le`](13-killsCokernel_zero_of_next_le.md#frag-86acd2d9), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`killsCokernel_of_isUnramified`](../CupProductBound.lean/44-killsCokernel_of_isUnramified.md#frag-ff6cbe16)</sub>
+<sub>`frag:69b74ab8` · L310–317 · uses [`killsCokernel_zero_of_next_le`](13-killsCokernel_zero_of_next_le.md#frag-86acd2d9), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`killsCokernel_of_isUnramified`](../CupProductBound.lean/44-killsCokernel_of_isUnramified.md#frag-ff6cbe16)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

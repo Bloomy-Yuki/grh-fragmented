@@ -37,6 +37,7 @@ content_hash: 8f1899def57b
 
 **Depends on:**
 - [`IsConjApart`, `levelOf`, `stdLevel.reduceFamily`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-1779e506) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stdLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -71,7 +72,7 @@ lemma convIndicator_mapDomain_liftResidue [hw : IsConjApart w]
       (mapDomain (fun s : ∀ i : ι, GL n (ResField (w i)) ↦ (liftResidue s).1) a)).1 k.1 =
       a.coeff (stdLevel.reduceFamily w k) := by
 ```
-<sub>`frag:2dfd0f36` · L180–190 · uses [`IsConjApart`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-1779e506), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`stdLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`convIndicator`](../TestFunction.lean/06-TestFunction.indicator-and-1-more.md#frag-400fd2fc), [`liftResidue`](../../Unitary/CongruenceLevels.lean/39-liftResidue.md#frag-5c7cc126), [`stdLevel.reduceFamily`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1)</sub>
+<sub>`frag:2dfd0f36` · L180–190 · uses [`IsConjApart`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-1779e506), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`stdLevel`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`convIndicator`](../TestFunction.lean/06-TestFunction.indicator-and-1-more.md#frag-400fd2fc), [`liftResidue`](../../Unitary/CongruenceLevels.lean/39-liftResidue.md#frag-5c7cc126) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +102,7 @@ TODO(agent): one line saying what this block is.
         reduceFamily_liftResidue, inv_mul_eq_one]
     simp [convIndicator_single, Finsupp.single_apply, h_iff]
 ```
-<sub>`frag:7f3ba432` · L192–201 · uses [`liftResidue`](../../Unitary/CongruenceLevels.lean/39-liftResidue.md#frag-5c7cc126), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`stdLevel.reduceFamily`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`coe_mem_levelOf_bot`](08-coe_mem_levelOf_bot.md#frag-660ee7aa), [`reduceFamily_liftResidue`](../../Unitary/CongruenceLevels.lean/40-liftResidue_mem_supportedOn-and-1-more.md#frag-07e7ac40), [`convIndicator_single`](../TestFunction.lean/07-convIndicator_single.md#frag-490fd3bc)</sub>
+<sub>`frag:7f3ba432` · L192–201 · uses [`liftResidue`](../../Unitary/CongruenceLevels.lean/39-liftResidue.md#frag-5c7cc126), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`stdLevel.reduceFamily`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`coe_mem_levelOf_bot`](08-coe_mem_levelOf_bot.md#frag-660ee7aa), [`reduceFamily_liftResidue`](../../Unitary/CongruenceLevels.lean/40-liftResidue_mem_supportedOn-and-1-more.md#frag-07e7ac40), [`convIndicator_single`](../TestFunction.lean/07-convIndicator_single.md#frag-490fd3bc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

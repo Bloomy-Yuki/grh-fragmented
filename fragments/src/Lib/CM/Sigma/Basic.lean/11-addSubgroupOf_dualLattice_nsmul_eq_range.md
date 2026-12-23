@@ -37,10 +37,12 @@ content_hash: c8f369051c0b
 **Source:** [`src/Lib/CM/Sigma/Basic.lean` L214–251](../../../../../../src/Lib/CM/Sigma/Basic.lean#L214-L251) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
+- [`RealComplexForm.dualLattice`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-adf464c1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`isAppellHumbert_hermitianForm`](07-isAppellHumbert_hermitianForm.md#frag-d4800cc0)
 - [`ThetaTori.mem_dualLattice_nsmul`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/16-mem_thetaSpace_iff-and-4-more.md#frag-9faf2eba) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`exists_riemannForm_periods_eq_sign`](06-sigmaSign_neg-and-5-more.md#frag-e6283588)
 - [`riemannForm_periods_mul_eq_sub`](10-riemannForm_periods_mul_eq_sub.md#frag-62c6e897)
+- [`RealComplexForm.riemannForm`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
 - [`IsAppellHumbert.finrank_thetaSpace_nsmul`](12-IsAppellHumbert.finrank_thetaSpace_nsmul.md#frag-99768220)
@@ -64,7 +66,7 @@ lemma addSubgroupOf_dualLattice_nsmul_eq_range (L : PeriodPair) (m : ℕ) [NeZer
       (nsmulAddMonoidHom m :
         (m • L.hermitianForm).dualLattice →+ (m • L.hermitianForm).dualLattice).range := by
 ```
-<sub>`frag:0fa87c19` · L214–221</sub>
+<sub>`frag:0fa87c19` · L214–221 · uses [`RealComplexForm.dualLattice`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-adf464c1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +115,7 @@ TODO(agent): one line saying what this block is.
     push_cast
     linear_combination (m • x) * hk_sq - (k : ℂ) * h_expand
 ```
-<sub>`frag:0c208c15` · L223–251 · uses [`isAppellHumbert_hermitianForm`](07-isAppellHumbert_hermitianForm.md#frag-d4800cc0), [`ThetaTori.mem_dualLattice_nsmul`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/16-mem_thetaSpace_iff-and-4-more.md#frag-9faf2eba), [`exists_riemannForm_periods_eq_sign`](06-sigmaSign_neg-and-5-more.md#frag-e6283588), [`riemannForm_periods_mul_eq_sub`](10-riemannForm_periods_mul_eq_sub.md#frag-62c6e897)</sub>
+<sub>`frag:0c208c15` · L223–251 · uses [`isAppellHumbert_hermitianForm`](07-isAppellHumbert_hermitianForm.md#frag-d4800cc0), [`ThetaTori.mem_dualLattice_nsmul`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/16-mem_thetaSpace_iff-and-4-more.md#frag-9faf2eba), [`exists_riemannForm_periods_eq_sign`](06-sigmaSign_neg-and-5-more.md#frag-e6283588), [`riemannForm_periods_mul_eq_sub`](10-riemannForm_periods_mul_eq_sub.md#frag-62c6e897), [`RealComplexForm.riemannForm`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

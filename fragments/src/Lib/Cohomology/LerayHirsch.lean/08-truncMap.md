@@ -37,6 +37,7 @@ content_hash: 008efff45db2
 
 **Depends on:**
 - [`degreeTrunc`](06-degreeTrunc.md#frag-b4335ecd)
+- [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
 - [`isLerayHirschBasis_iff_allBijective_truncMap`](09-isLerayHirschBasis_iff_allBijective_truncMap.md#frag-4671c19a)
@@ -70,7 +71,7 @@ def truncMap {J b m φ} [DecidableEq J]
       rintro _ ⟨w, rfl⟩
       exact ⟨φ w, congr($h w).symm⟩)).toAddMonoidHom
 ```
-<sub>`frag:9a798202` · L131–143 · uses [`degreeTrunc`](06-degreeTrunc.md#frag-b4335ecd)</sub>
+<sub>`frag:9a798202` · L131–143 · uses [`degreeTrunc`](06-degreeTrunc.md#frag-b4335ecd), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

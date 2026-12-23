@@ -43,6 +43,7 @@ with $T_1,T_2$ as in the block note.
 **Depends on:**
 - [`aPlaces`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`lambdaKResidueClass`](../Zeros/PrimeError.lean/02-lambdaKResidueClass-and-3-more.md#frag-dfcec411) · `src/New/Reduction/Zeros/PrimeError.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`a`, `placeOfInt`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`x₁`, `x`, `Φ`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`cast_weight`](../Data/Magnitudes.lean/05-cast_a-and-9-more.md#frag-b060c48e) · `src/New/Reduction/Data/Magnitudes.lean`
@@ -73,7 +74,7 @@ lemma sum_aPlaces_lambdaKResidueClass_mul_posPart (n : ℕ) :
         #D.bPlaces * (lambdaKResidueClass P.d P.q₀ n * (D.a / n - D.a / D.x : ℝ)⁺ -
           lambdaKResidueClass P.d P.q₀ n * (D.a / n - D.a / D.x₁ : ℝ)⁺) := by
 ```
-<sub>`frag:43c07623` · L122–131 · uses [`aPlaces`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`lambdaKResidueClass`](../Zeros/PrimeError.lean/02-lambdaKResidueClass-and-3-more.md#frag-dfcec411), [`a`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`placeOfInt`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`x₁`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`x`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d)</sub>
+<sub>`frag:43c07623` · L122–131 · uses [`aPlaces`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`lambdaKResidueClass`](../Zeros/PrimeError.lean/02-lambdaKResidueClass-and-3-more.md#frag-dfcec411), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`a`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`placeOfInt`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`x₁`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`x`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +104,7 @@ Proof by splitting the weight.
   rw [← mul_sum, h_sum, card_filter_mem_bPlaces, lambdaKResidueClass_eq_ite (q := P.q₀)]
   split_ifs <;> simp [mul_add, mul_sub, mul_left_comm]
 ```
-<sub>`frag:c56f2338` · L133–143 · uses [`Φ`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`a`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`x₁`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`x`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`cast_weight`](../Data/Magnitudes.lean/05-cast_a-and-9-more.md#frag-b060c48e), [`aPlaces`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`placeOfInt`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`card_filter_mem_bPlaces`](07-card_filter_mem_bPlaces.md#frag-63201c4f) +1 more</sub>
+<sub>`frag:c56f2338` · L133–143 · uses [`Φ`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`a`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`x₁`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`x`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`cast_weight`](../Data/Magnitudes.lean/05-cast_a-and-9-more.md#frag-b060c48e), [`aPlaces`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`placeOfInt`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`card_filter_mem_bPlaces`](07-card_filter_mem_bPlaces.md#frag-63201c4f) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

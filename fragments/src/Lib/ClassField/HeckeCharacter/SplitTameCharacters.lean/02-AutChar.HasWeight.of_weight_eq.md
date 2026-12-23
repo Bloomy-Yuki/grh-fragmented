@@ -37,8 +37,15 @@ content_hash: d6eafd67dad5
 
 **Depends on:**
 - [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`hasWeight_upsilonU1_zpow`, `_root_.New.AutChar.HasWeight.mul_upsilonU1_pow`](06-upsilonU1_hasWeight-and-4-more.md#frag-0cc945ed)
+- [`hasWeight_mul_upsilonU1`](../../../../New/Congruences/Selmer/ClassSums.lean/06-hasWeight_mul_upsilonU1.md#frag-0894c223) · `src/New/Congruences/Selmer/ClassSums.lean`
+- [`exchangePair`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/04-exchangePair.md#frag-0a7d3e1b) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`charW_hasWeight`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/10-charW_hasWeight-and-2-more.md#frag-18887782) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 <!-- /frag:links -->
 
 <a id="frag-e51a441d"></a>
@@ -56,7 +63,7 @@ lemma AutChar.HasWeight.of_weight_eq (h : μ.HasWeight e ψ) {e' : InfinitePlace
     (he : e = e') : μ.HasWeight e' ψ := by
   rwa [← he]
 ```
-<sub>`frag:e51a441d` · L61–65 · uses [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2)</sub>
+<sub>`frag:e51a441d` · L61–65 · uses [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,9 @@ content_hash: 851a8b9a2752
 **Depends on:**
 - [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9)
 - [`EdgeTuple`, `NodeFamily`, `IsAdmissibleFamily`, `edgeCharProd`, `tupleAction` …](31-EdgeTuple-and-9-more.md#frag-4bf9962c)
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`IsSumOfRootsOfUnity`](27-IsSumOfRootsOfUnity.md#frag-f6b7d0d6)
 
@@ -94,7 +97,7 @@ structure IsPathDatum (N : ℕ) (w : Finset (GridNode × GridNode)) (Ψ : EdgeTu
   /-- (iii) The values of `Ψ` are sums of at most `N` roots of unity. -/
   isSumOfRootsOfUnity (S : EdgeTuple ϑ) : IsSumOfRootsOfUnity N (Ψ S)
 ```
-<sub>`frag:82b3fd71` · L594–608 · uses [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9), [`EdgeTuple`](31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`NodeFamily`](31-EdgeTuple-and-9-more.md#frag-e6a71a7f), [`IsAdmissibleFamily`](31-EdgeTuple-and-9-more.md#frag-02ffff30), [`edgeCharProd`](31-EdgeTuple-and-9-more.md#frag-bc13f864), [`tupleAction`](31-EdgeTuple-and-9-more.md#frag-5254e150), [`IsVerticalEdge`](31-EdgeTuple-and-9-more.md#frag-02d26552), [`HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d) +1 more</sub>
+<sub>`frag:82b3fd71` · L594–608 · uses [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9), [`EdgeTuple`](31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`NodeFamily`](31-EdgeTuple-and-9-more.md#frag-e6a71a7f), [`IsAdmissibleFamily`](31-EdgeTuple-and-9-more.md#frag-02ffff30), [`edgeCharProd`](31-EdgeTuple-and-9-more.md#frag-bc13f864) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,14 +36,17 @@ content_hash: 7694de8199d2
 **Source:** [`src/New/Spanning/Frames/Lengths.lean` L374–400](../../../../../../src/New/Spanning/Frames/Lengths.lean#L374-L400) · **File overview:** [Lengths.lean](README.md)
 
 **Depends on:**
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.BesselIndex`, `Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`CongrBelow`, `IsOrthogonalBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b)
 - [`eStar`, `Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`CongrBelow.sub_smul`](13-CongrBelow.sub_smul.md#frag-06914867)
 - [`CongrBelow.apply_eStar`, `IsOrthogonalBelow.of_congrBelow`](08-le_level_eStar-and-9-more.md#frag-accaa66a)
+- [`CongrBelow.form_eq_right`](12-CongrBelow.form_eq_right.md#frag-c5aaa2c1)
 - [`CongrBelow.form_eq_left`](11-CongrBelow.form_eq_left.md#frag-64383e14)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`GaugesDifferLe.of_succ`](../TwoGauges.lean/03-GaugesDifferLe.of_succ.md#frag-ba7a111a) · `src/New/Spanning/Frames/TwoGauges.lean`
 <!-- /frag:links -->
 
 <a id="frag-455eb2f1"></a>
@@ -65,7 +68,7 @@ lemma CongrBelow.form_sub_form {ζ ζ' : 𝔰.BesselIndex → A} (h : CongrBelow
     (hζ' : CongrBelow a ζ ζ') :
     star ζ' ⬝ᵥ T.splitGram *ᵥ ω' - star ζ ⬝ᵥ T.splitGram *ᵥ ω = ω' (inl a) - ω (inl a) := by
 ```
-<sub>`frag:455eb2f1` · L374–382 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`CongrBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b), [`IsOrthogonalBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c)</sub>
+<sub>`frag:455eb2f1` · L374–382 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`CongrBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b), [`IsOrthogonalBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +105,7 @@ TODO(agent): one line saying what this block is.
 
 end Lifts
 ```
-<sub>`frag:a79c9207` · L384–400 · uses [`CongrBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b), [`CongrBelow.sub_smul`](13-CongrBelow.sub_smul.md#frag-06914867), [`IsOrthogonalBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`CongrBelow.apply_eStar`](08-le_level_eStar-and-9-more.md#frag-accaa66a), [`IsOrthogonalBelow.of_congrBelow`](08-le_level_eStar-and-9-more.md#frag-bb1fcf51), [`CongrBelow.form_eq_left`](11-CongrBelow.form_eq_left.md#frag-64383e14)</sub>
+<sub>`frag:a79c9207` · L384–400 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`CongrBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b), [`CongrBelow.sub_smul`](13-CongrBelow.sub_smul.md#frag-06914867), [`IsOrthogonalBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`CongrBelow.apply_eStar`](08-le_level_eStar-and-9-more.md#frag-accaa66a) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

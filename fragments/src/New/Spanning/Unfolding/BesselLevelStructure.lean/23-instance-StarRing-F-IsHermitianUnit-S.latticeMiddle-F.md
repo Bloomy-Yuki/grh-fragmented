@@ -38,6 +38,8 @@ content_hash: 127b85cb6422
 **Depends on:**
 - [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsUnimodular`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/28-IsUnimodular.md#frag-980f5ac6) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`isUnimodular_latticeMiddle`](22-isUnimodular_latticeMiddle.md#frag-7bec2837)
 
@@ -57,7 +59,7 @@ instance [StarRing F] : IsHermitianUnit (S.latticeMiddle F) := by
   obtain ⟨h_herm, u, -, hu⟩ : IsUnimodular ⊤ (S.latticeMiddle F) := S.isUnimodular_latticeMiddle
   exact ⟨h_herm, u, hu⟩
 ```
-<sub>`frag:23ab12d4` · L527–529 · uses [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`IsUnimodular`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/28-IsUnimodular.md#frag-980f5ac6), [`isUnimodular_latticeMiddle`](22-isUnimodular_latticeMiddle.md#frag-7bec2837)</sub>
+<sub>`frag:23ab12d4` · L527–529 · uses [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsUnimodular`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/28-IsUnimodular.md#frag-980f5ac6), [`isUnimodular_latticeMiddle`](22-isUnimodular_latticeMiddle.md#frag-7bec2837)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 741e2e89c598
 
 **Depends on:**
 - [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`dualVector`, `ceilLogQ₁`](14-ceilLogQ1-and-2-more.md#frag-28a5b286)
@@ -64,7 +65,7 @@ lemma sum_mul_conj_dualVector (σ τ : P.Φ s) :
   simpa [mul_comm, apply_ite conj, eq_comm (a := τ)] using
     congrArg conj (sum_dualVector_mul_conj τ σ)
 ```
-<sub>`frag:4429c77a` · L381–387 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b), [`dualVector`](14-ceilLogQ1-and-2-more.md#frag-28a5b286), [`quadGen`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`ceilLogQ₁`](14-ceilLogQ1-and-2-more.md#frag-b65b8a43), [`sum_dualVector_mul_conj`](17-sum_dualVector_mul_conj.md#frag-1a629179)</sub>
+<sub>`frag:4429c77a` · L381–387 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b), [`dualVector`](14-ceilLogQ1-and-2-more.md#frag-28a5b286), [`quadGen`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`ceilLogQ₁`](14-ceilLogQ1-and-2-more.md#frag-b65b8a43), [`sum_dualVector_mul_conj`](17-sum_dualVector_mul_conj.md#frag-1a629179)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

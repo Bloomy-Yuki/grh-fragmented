@@ -39,6 +39,7 @@ content_hash: 607c18f57d6b
 **Depends on:**
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`deepForms`](../TwistingData.lean/07-defectConditions-and-1-more.md#frag-9813c45f) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`specializeShallow`](10-specializeShallow.md#frag-d15e0c33)
 - [`polyOfCoeffs`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-9b3d2a8e) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`entryFormValue`](19-entryFormValue.md#frag-5dccce95)
@@ -89,7 +90,7 @@ lemma specializeShallow_polyOfCoeffs_mem_vanishingIdeal_pow {n r m τ : ℕ} (hm
     (y : Fin r × Fin (m + 1) → ResidueField W) :
     T.specializeShallow r x (polyOfCoeffs F) ∈ vanishingIdeal L {T.entryFormValue hm x y} ^ τ := by
 ```
-<sub>`frag:3ce45159` · L613–640 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`deepForms`](../TwistingData.lean/07-defectConditions-and-1-more.md#frag-9813c45f), [`specializeShallow`](10-specializeShallow.md#frag-d15e0c33), [`polyOfCoeffs`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-9b3d2a8e), [`entryFormValue`](19-entryFormValue.md#frag-5dccce95)</sub>
+<sub>`frag:3ce45159` · L613–640 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`deepForms`](../TwistingData.lean/07-defectConditions-and-1-more.md#frag-9813c45f), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`specializeShallow`](10-specializeShallow.md#frag-d15e0c33), [`polyOfCoeffs`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-9b3d2a8e), [`entryFormValue`](19-entryFormValue.md#frag-5dccce95)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +117,7 @@ TODO(agent): one line saying what this block is.
   · simp [h_shallow]
   · simp [hg v (h_deep.trans_ne one_ne_zero), h_deep]
 ```
-<sub>`frag:f12e4688` · L642–648 · uses [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3), [`specializeShallow`](10-specializeShallow.md#frag-d15e0c33), [`polyAction`](../TwistingData.lean/05-P-and-9-more.md#frag-40623704), [`entryFormValue`](19-entryFormValue.md#frag-5dccce95), [`exists_specializeShallow_polyAction_X_eq_sub`](21-exists_specializeShallow_polyAction_X_eq_sub.md#frag-79fb0d8e), [`map_polyOfCoeffs_mem_pow_of_mem_deepForms`](09-map_polyOfCoeffs_mem_pow_of_mem_deepForms.md#frag-c418a607), [`deepIndicator_eq_zero_or_eq_one`](02-deepIndicator_eq_zero_or_eq_one.md#frag-69cd4d89)</sub>
+<sub>`frag:f12e4688` · L642–648 · uses [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`specializeShallow`](10-specializeShallow.md#frag-d15e0c33), [`polyAction`](../TwistingData.lean/05-P-and-9-more.md#frag-40623704), [`entryFormValue`](19-entryFormValue.md#frag-5dccce95), [`exists_specializeShallow_polyAction_X_eq_sub`](21-exists_specializeShallow_polyAction_X_eq_sub.md#frag-79fb0d8e), [`map_polyOfCoeffs_mem_pow_of_mem_deepForms`](09-map_polyOfCoeffs_mem_pow_of_mem_deepForms.md#frag-c418a607), [`deepIndicator_eq_zero_or_eq_one`](02-deepIndicator_eq_zero_or_eq_one.md#frag-69cd4d89)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

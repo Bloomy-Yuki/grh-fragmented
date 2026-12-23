@@ -38,7 +38,9 @@ content_hash: d7867303477a
 **Depends on:**
 - [`𝔸`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Space.formAdjoint`](25-Space.formAdjoint.md#frag-27a14e9d)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`gradedGram`](02-gradedBlocks-and-2-more.md#frag-8797489a)
+- [`Grading`](03-Grading.md#frag-8d1e1435)
 - [`stringReversal`](23-stringReversal-and-4-more.md#frag-f92682a2)
 - [`vecMul_J_apply`, `map_gradedGram_mul_apply`](26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-f27b8084)
 - [`J_inv_eq_gradedGram`](27-J_inv_eq_gradedGram.md#frag-61ed3d8d)
@@ -77,7 +79,7 @@ lemma formAdjoint_apply (y : Matrix ι' ι (𝔸 E)) (a : ι) (b : ι') :
   change ((V.J⁻¹.map toAdele * yᴴ) a ᵥ* V'.J.map toAdele) b = _
   simp [Y'.vecMul_J_apply, Y.J_inv_eq_gradedGram, map_gradedGram_mul_apply]
 ```
-<sub>`frag:a194fdcf` · L493–503 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space.formAdjoint`](25-Space.formAdjoint.md#frag-27a14e9d), [`gradedGram`](02-gradedBlocks-and-2-more.md#frag-8797489a), [`stringReversal`](23-stringReversal-and-4-more.md#frag-f92682a2), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`vecMul_J_apply`](26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-f27b8084), [`J_inv_eq_gradedGram`](27-J_inv_eq_gradedGram.md#frag-61ed3d8d), [`map_gradedGram_mul_apply`](26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-a71cbf31)</sub>
+<sub>`frag:a194fdcf` · L493–503 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space.formAdjoint`](25-Space.formAdjoint.md#frag-27a14e9d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`gradedGram`](02-gradedBlocks-and-2-more.md#frag-8797489a), [`Grading`](03-Grading.md#frag-8d1e1435), [`stringReversal`](23-stringReversal-and-4-more.md#frag-f92682a2), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`vecMul_J_apply`](26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-f27b8084) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

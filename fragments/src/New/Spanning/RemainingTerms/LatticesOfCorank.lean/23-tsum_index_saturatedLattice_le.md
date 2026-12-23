@@ -38,6 +38,7 @@ content_hash: 49256b3d181d
 
 **Depends on:**
 - [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -48,6 +49,7 @@ content_hash: 49256b3d181d
 - [`idealZeta_intAdeles_pow_le`](../../../../Lib/SiegelWeil/Mass.lean/19-idealZeta_intAdeles_pow_le.md#frag-5b9a2764) · `src/Lib/SiegelWeil/Mass.lean`
 - [`le_two_of_pow_le_ofReal`](../../../../Lib/SiegelWeil/Mass.lean/10-le_two_of_pow_le_ofReal.md#frag-e9edb7fe) · `src/Lib/SiegelWeil/Mass.lean`
 - [`isLatticeOfRank_saturatedLattice`](../Discriminants.lean/37-saturatedLattice_le-and-2-more.md#frag-9c97b5eb) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
+- [`IsLatticeOfRank.tsum_submoduleIndex_inv_pow_le`](../Discriminants.lean/42-IsLatticeOfRank.tsum_submoduleIndex_inv_pow_le.md#frag-2377b0ea) · `src/New/Spanning/RemainingTerms/Discriminants.lean`
 
 **Used by:**
 - [`sum_tsum_discWeightIfRowVanishes_le`](24-sum_tsum_discWeightIfRowVanishes_le.md#frag-2eb2be56)
@@ -74,7 +76,7 @@ lemma tsum_index_saturatedLattice_le (S : Filling E 𝔰) (u : Gf E 𝔰.κ) (V 
       (submoduleIndex M.val (saturatedLattice u.val.val_inv V) : ℝ≥0∞)⁻¹ ^
         (finrank E V + (2 * 𝔰.ϱ + 4)) ≤ 2 ^ 𝔰.k := by
 ```
-<sub>`frag:90b56baf` · L602–612 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`saturatedLattice`](../Discriminants.lean/36-saturatedLattice.md#frag-2b7ee42c), [`submoduleIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-0cc942e2), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
+<sub>`frag:90b56baf` · L602–612 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`saturatedLattice`](../Discriminants.lean/36-saturatedLattice.md#frag-2b7ee42c), [`submoduleIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-0cc942e2), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +105,7 @@ TODO(agent): one line saying what this block is.
     _ ≤ 2 ^ finrank E V := by gcongr
     _ ≤ 2 ^ 𝔰.k := pow_le_pow_right₀ one_le_two h_rank
 ```
-<sub>`frag:730cd375` · L614–622 · uses [`idealZeta`](../../../../Lib/SiegelWeil/Mass.lean/09-idealZeta.md#frag-286c357b), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`idealZeta_intAdeles_pow_le`](../../../../Lib/SiegelWeil/Mass.lean/19-idealZeta_intAdeles_pow_le.md#frag-5b9a2764), [`le_two_of_pow_le_ofReal`](../../../../Lib/SiegelWeil/Mass.lean/10-le_two_of_pow_le_ofReal.md#frag-e9edb7fe), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`isLatticeOfRank_saturatedLattice`](../Discriminants.lean/37-saturatedLattice_le-and-2-more.md#frag-9c97b5eb)</sub>
+<sub>`frag:730cd375` · L614–622 · uses [`idealZeta`](../../../../Lib/SiegelWeil/Mass.lean/09-idealZeta.md#frag-286c357b), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`idealZeta_intAdeles_pow_le`](../../../../Lib/SiegelWeil/Mass.lean/19-idealZeta_intAdeles_pow_le.md#frag-5b9a2764), [`le_two_of_pow_le_ofReal`](../../../../Lib/SiegelWeil/Mass.lean/10-le_two_of_pow_le_ofReal.md#frag-e9edb7fe), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`isLatticeOfRank_saturatedLattice`](../Discriminants.lean/37-saturatedLattice_le-and-2-more.md#frag-9c97b5eb), [`IsLatticeOfRank.tsum_submoduleIndex_inv_pow_le`](../Discriminants.lean/42-IsLatticeOfRank.tsum_submoduleIndex_inv_pow_le.md#frag-2377b0ea)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

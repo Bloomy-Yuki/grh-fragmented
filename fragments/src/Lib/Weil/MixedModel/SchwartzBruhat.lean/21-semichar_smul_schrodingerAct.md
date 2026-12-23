@@ -36,7 +36,7 @@ content_hash: c5306eada159
 **Source:** [`src/Lib/Weil/MixedModel/SchwartzBruhat.lean` L432–463](../../../../../../src/Lib/Weil/MixedModel/SchwartzBruhat.lean#L432-L463) · **File overview:** [SchwartzBruhat.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`semichar`](../../Construction/FiniteMultiplier.lean/08-semichar.md#frag-26368a4f) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`schrodingerAct`](08-schrodingerAct.md#frag-9dc428d1)
@@ -70,7 +70,7 @@ lemma semichar_smul_schrodingerAct (y : n → 𝔸f E) (Ψ : (n → 𝔸f E) →
       fun x : n → 𝔸f E ↦
         selfDualAddChar E (star y ⬝ᵥ idem S • (x + (traceOneAdele : 𝔸f E) • y)) * Ψ (x + y) := by
 ```
-<sub>`frag:a9049e9b` · L432–440 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`semichar`](../../Construction/FiniteMultiplier.lean/08-semichar.md#frag-26368a4f), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`schrodingerAct`](08-schrodingerAct.md#frag-9dc428d1), [`selfDualAddChar`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12)</sub>
+<sub>`frag:a9049e9b` · L432–440 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`semichar`](../../Construction/FiniteMultiplier.lean/08-semichar.md#frag-26368a4f), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`schrodingerAct`](08-schrodingerAct.md#frag-9dc428d1), [`selfDualAddChar`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +112,7 @@ TODO(agent): one line saying what this block is.
   rw [Pi.smul_apply, schrodingerAct_apply, smul_eq_mul, ← mul_assoc, semichar, ← map_add_eq_mul,
     selfDualAddChar_congr t (zero_mem _) h_exp]
 ```
-<sub>`frag:c03068f8` · L442–463 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`half`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-c3522812), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`idem_conjClosure_eq_add_star`](19-idem_mul_star-and-1-more.md#frag-7ffd3292), [`star_half`](../../Construction/FiniteMultiplier.lean/06-traceOneAdele_mem-and-3-more.md#frag-d6c76316), [`two_mul_half`](../../Construction/FiniteMultiplier.lean/06-traceOneAdele_mem-and-3-more.md#frag-ed617c2a), [`traceOneAdele_add_star`](../../Construction/FiniteMultiplier.lean/06-traceOneAdele_mem-and-3-more.md#frag-b9a79443), [`idem_mul_self`](../../../Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5) +4 more</sub>
+<sub>`frag:c03068f8` · L442–463 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`half`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-c3522812), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`idem_conjClosure_eq_add_star`](19-idem_mul_star-and-1-more.md#frag-7ffd3292), [`star_half`](../../Construction/FiniteMultiplier.lean/06-traceOneAdele_mem-and-3-more.md#frag-d6c76316), [`two_mul_half`](../../Construction/FiniteMultiplier.lean/06-traceOneAdele_mem-and-3-more.md#frag-ed617c2a), [`traceOneAdele_add_star`](../../Construction/FiniteMultiplier.lean/06-traceOneAdele_mem-and-3-more.md#frag-b9a79443) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,13 +36,13 @@ content_hash: 33cac25df533
 **Source:** [`src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean` L337–355](../../../../../../src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean#L337-L355) · **File overview:** [ComponentsAndBlockSums.lean](README.md)
 
 **Depends on:**
-- [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ofSplitPlaces`](17-ofSplitPlaces.md#frag-786fa793)
+- [`Gf.atPlace`](../Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ofSplitPlace`](../Defs.lean/17-ofSplitPlace.md#frag-e556a9c1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`atPlace_ofSplitPlace_of_ne`](15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-1a4dce28)
 - [`atPlace_ofSplitPlace`](../Defs.lean/18-atPlace_ofSplitPlace.md#frag-f97cb341) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`Gf.atPlace`](../Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`SplitTameChar.exists_atPlaces_eq`](../../../ClassField/HeckeCharacter/TameModulus.lean/09-SplitTameChar.exists_atPlaces_eq.md#frag-b9349450) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
@@ -69,7 +69,7 @@ TODO(agent): one line saying what this block is.
 lemma atPlace_ofSplitPlaces (g : (i : S) → GL n (LocField (i : FinPlace E))) (w : S) :
     (ofSplitPlaces (n := n) hS g).atPlace w = g w := by
 ```
-<sub>`frag:6e39ff25` · L337–343 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ofSplitPlaces`](17-ofSplitPlaces.md#frag-786fa793)</sub>
+<sub>`frag:6e39ff25` · L337–343 · uses [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`ofSplitPlaces`](17-ofSplitPlaces.md#frag-786fa793), [`Gf.atPlace`](../Defs.lean/15-Gf.atPlace.md#frag-dea28a66)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

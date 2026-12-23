@@ -52,7 +52,9 @@ content_hash: 367e4d6d8047
 **Used by:**
 - [`inner_virtualChar`](25-inner_virtualChar.md#frag-4302f417)
 - [`orthonormal_virtualChar`](26-orthonormal_virtualChar.md#frag-417da2d2)
+- [`New.Orbital.exists_laurent_orbital_integral`](33-New.Orbital.exists_laurent_orbital_integral.md#frag-8f66faf5)
 - [`virtualChar_mem_span`](27-virtualChar_mem_span.md#frag-e9c88141)
+- [`integrable_dsCoeff_conj`](../FormalDegree.lean/23-integrable_dsCoeff_conj.md#frag-38b968e3) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
 <!-- /frag:links -->
 
 <a id="frag-61090293"></a>
@@ -102,7 +104,7 @@ lemma apply_add_lowerCount (hs : IsStraightening l s ν) (hl : l.Injective) {μ 
   simpa [hs.coeff_alternant hl hμ, ite_eq_iff] using
     alternant_coeff_of_isKDominant hl hμ hμ
 ```
-<sub>`frag:233474de` · L710–715 · uses [`New.Orbital.IsStraightening`](23-New.Orbital.IsStraightening-and-1-more.md#frag-a2f261e6), [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869), [`coeff_alternant`](#frag-61090293), [`alternant_coeff_of_isKDominant`](../WeylCharacterFormula.lean/24-alternant_coeff_of_isKDominant.md#frag-3e874a48)</sub>
+<sub>`frag:233474de` · L710–715 · uses [`New.Orbital.IsStraightening`](23-New.Orbital.IsStraightening-and-1-more.md#frag-a2f261e6), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869), [`coeff_alternant`](#frag-61090293), [`alternant_coeff_of_isKDominant`](../WeylCharacterFormula.lean/24-alternant_coeff_of_isKDominant.md#frag-3e874a48)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +131,7 @@ lemma exists_isWeylFamily (hs : IsStraightening l s ν) (hl : l.Injective) :
     (hs.apply_eq γ)
   exact ⟨Y, by simpa [virtualChar] using hY, alt_eq⟩
 ```
-<sub>`frag:49ce4143` · L718–724 · uses [`New.Orbital.IsStraightening`](23-New.Orbital.IsStraightening-and-1-more.md#frag-a2f261e6), [`New.Orbital.IsWeylFamily`](15-New.Orbital.IsWeylFamily.md#frag-208895e4), [`New.Orbital.virtualChar`](23-New.Orbital.IsStraightening-and-1-more.md#frag-e8729bef), [`New.Orbital.exists_alternant_eq_rootProd_mul`](13-New.Orbital.exists_alternant_eq_rootProd_mul.md#frag-6645ebec)</sub>
+<sub>`frag:49ce4143` · L718–724 · uses [`New.Orbital.IsStraightening`](23-New.Orbital.IsStraightening-and-1-more.md#frag-a2f261e6), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`New.Orbital.IsWeylFamily`](15-New.Orbital.IsWeylFamily.md#frag-208895e4), [`New.Orbital.virtualChar`](23-New.Orbital.IsStraightening-and-1-more.md#frag-e8729bef), [`New.Orbital.exists_alternant_eq_rootProd_mul`](13-New.Orbital.exists_alternant_eq_rootProd_mul.md#frag-6645ebec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

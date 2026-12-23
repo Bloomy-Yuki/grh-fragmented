@@ -39,6 +39,8 @@ content_hash: 82fc6d1acf96
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝒮`](12-S-and-9-more.md#frag-e09bc767)
 - [`isThetaFunctional_rawTheta`](44-isThetaFunctional_rawTheta.md#frag-26cc048f)
 - [`rho_apply`](46-apply_eq_rawTheta-and-6-more.md#frag-1806e3a2)
 
@@ -71,7 +73,7 @@ lemma apply_vecAtPoint_add (γ : n → E) (x : n → 𝔸 E) :
   rw [← rho_apply]
   exact h_inv _ ⟨γ, rfl⟩ _
 ```
-<sub>`frag:c5e5bfbd` · L1126–1136 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`isThetaFunctional_rawTheta`](44-isThetaFunctional_rawTheta.md#frag-26cc048f), [`rho_apply`](46-apply_eq_rawTheta-and-6-more.md#frag-1806e3a2)</sub>
+<sub>`frag:c5e5bfbd` · L1126–1136 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](12-S-and-9-more.md#frag-e09bc767), [`isThetaFunctional_rawTheta`](44-isThetaFunctional_rawTheta.md#frag-26cc048f), [`rho_apply`](46-apply_eq_rawTheta-and-6-more.md#frag-1806e3a2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,10 +37,14 @@ content_hash: fcb804db8db3
 
 **Depends on:**
 - [`triangleBase`](14-triangleBaseLevel-and-1-more.md#frag-9cbc89f7)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`HasLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`triangleNegEquiv`](12-TriangleForm-and-3-more.md#frag-2fac730e)
 - [`triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`triangleRep_triangleNegEquiv_of_mem_triangleBaseLevel`, `levelOfSubgroup_bot_le_triangleBaseLevel`](18-triangleBaseLevel_le_stdLevel-and-2-more.md#frag-f3f8a03b)
+- [`Modulus.levelOfSubgroup`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/14-Modulus.levelOfSubgroup.md#frag-692a6cb3) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 
 **Used by:**
 - [`eq_zero_of_triangleFirstLift_eq_zero`](25-eq_zero_of_triangleFirstLift_eq_zero.md#frag-486a56cc)
@@ -66,7 +70,7 @@ lemma hasLevel_triangleNegEquiv (y : D.triangleBase z) :
 
 end Nodes
 ```
-<sub>`frag:69b6294a` · L340–348 · uses [`triangleBase`](14-triangleBaseLevel-and-1-more.md#frag-9cbc89f7), [`HasLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`triangleNegEquiv`](12-TriangleForm-and-3-more.md#frag-2fac730e), [`triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f), [`triangleRep_triangleNegEquiv_of_mem_triangleBaseLevel`](18-triangleBaseLevel_le_stdLevel-and-2-more.md#frag-f3f8a03b), [`levelOfSubgroup_bot_le_triangleBaseLevel`](18-triangleBaseLevel_le_stdLevel-and-2-more.md#frag-e6c5eafb)</sub>
+<sub>`frag:69b6294a` · L340–348 · uses [`triangleBase`](14-triangleBaseLevel-and-1-more.md#frag-9cbc89f7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`HasLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`triangleNegEquiv`](12-TriangleForm-and-3-more.md#frag-2fac730e), [`triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`triangleRep_triangleNegEquiv_of_mem_triangleBaseLevel`](18-triangleBaseLevel_le_stdLevel-and-2-more.md#frag-f3f8a03b) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -45,6 +45,8 @@ content_hash: 7f74b05bcf3a
 
 **Used by:**
 - [`HasAmplitudeBlocks.hilbertSchmidtNorm_asAlgebraHom_comp_sq_le`](37-HasAmplitudeBlocks.hilbertSchmidtNorm_asAlgebraHom_comp_sq_l.md#frag-e4b82158)
+- [`HasAmplitudeBlocks.hilbertSchmidtNorm_one_sub_piTensorElem_comp_sq_le`](39-HasAmplitudeBlocks.hilbertSchmidtNorm_one_sub_piTensorElem_c.md#frag-f8078fcc)
+- [`HasAmplitudeBlocks.isNearIsometry_piTensorElem_comp`](40-HasAmplitudeBlocks.isNearIsometry_piTensorElem_comp.md#frag-dd00240e)
 <!-- /frag:links -->
 
 <a id="frag-48e2bf61"></a>

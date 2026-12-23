@@ -40,6 +40,8 @@ content_hash: 9a3844718816
 - [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 
 **Used by:**
+- [`Lift.Chart.exists_wittFq_mul_eq_of_eq_mul`](../../Crystalline/FixedRatios.lean/09-Lift.Chart.exists_wittFq_mul_eq_of_eq_mul.md#frag-136bcd02) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
+- [`Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf`](../../Crystalline/FixedRatios.lean/10-Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf.md#frag-afa5839b) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
 - [`ainfToBPlus_mem_bicommutant`](07-mem_bicommutant_iff-and-1-more.md#frag-72576fdb)
 - [`exists_extendToBPlus`](08-exists_extendToBPlus.md#frag-a5495425)
 - [`extendToBPlus_ainfToBPlus`](10-extendToBPlus_ainfToBPlus-and-2-more.md#frag-2e9c1210)

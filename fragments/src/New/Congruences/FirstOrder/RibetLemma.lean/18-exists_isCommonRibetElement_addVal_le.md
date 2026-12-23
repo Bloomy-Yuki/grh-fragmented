@@ -59,10 +59,12 @@ content_hash: fcf950de3958
 - [`CharacterRows`](../RibetMatrices.lean/44-CharacterRows.md#frag-913687e8) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
 - [`nonempty_characterRows`](../RibetMatrices.lean/47-nonempty_characterRows.md#frag-5d6617f5) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
 - [`exists_traceIdeal_multiplier_eq_sum_det`](09-exists_traceIdeal_multiplier_eq_sum_det.md#frag-993bdbf1)
+- [`CharacterRows.sum_prod_coeff_mul_prod_det_tiedMatrix`](12-CharacterRows.sum_prod_coeff_mul_prod_det_tiedMatrix.md#frag-8c347788)
 - [`coeff_mul_prod_of_mem_colon`](../FittingBlock.lean/22-coeff_mul_prod_of_mem_colon.md#frag-8c0d2aee) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
 - [`C_det_linearCombination_mem`](07-C_det_linearCombination_mem.md#frag-7d2736ac)
 - [`det_linearCombination_sub_one_eq_zero`](08-det_linearCombination_sub_one_eq_zero.md#frag-5d79f980)
 - [`addVal_prod`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/12-length_quot_span_eq_addVal-and-1-more.md#frag-676baf35) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
+- [`CharacterRows.addVal_constantCoeff_prod_le`](13-CharacterRows.addVal_constantCoeff_prod_le.md#frag-254df295)
 
 **Used by:**
 - [`ribet_columns`](../RibetElement.lean/10-ribet_columns.md#frag-0b7ca73d) · `src/New/Congruences/FirstOrder/RibetElement.lean`
@@ -262,7 +264,7 @@ end New.Selmer
 
 end RibetFirstOrder
 ```
-<sub>`frag:a9a0e690` · L626–715 · uses [`polyChar`](../RibetMatrices.lean/05-polyChar.md#frag-d46b4779), [`polyAction`](../RibetMatrices.lean/02-polyAction.md#frag-60c39099), [`exists_character_projector`](10-exists_character_projector.md#frag-d87123fc), [`exists_apply_eq_ite_of_prod_dvd`](../FittingBlock.lean/17-exists_apply_eq_ite_of_prod_dvd.md#frag-3a5e03ef), [`polyChar_single`](../RibetMatrices.lean/06-polyChar_single.md#frag-226c908b), [`AreCoordinates`](../RibetMatrices.lean/22-ribetGenerators-and-1-more.md#frag-e694d9ce), [`ribetGenerators`](../RibetMatrices.lean/22-ribetGenerators-and-1-more.md#frag-781d2ae2), [`exists_areCoordinates_ribetGenerators`](11-exists_areCoordinates_ribetGenerators.md#frag-137c8498) +11 more</sub>
+<sub>`frag:a9a0e690` · L626–715 · uses [`polyChar`](../RibetMatrices.lean/05-polyChar.md#frag-d46b4779), [`polyAction`](../RibetMatrices.lean/02-polyAction.md#frag-60c39099), [`exists_character_projector`](10-exists_character_projector.md#frag-d87123fc), [`exists_apply_eq_ite_of_prod_dvd`](../FittingBlock.lean/17-exists_apply_eq_ite_of_prod_dvd.md#frag-3a5e03ef), [`polyChar_single`](../RibetMatrices.lean/06-polyChar_single.md#frag-226c908b), [`AreCoordinates`](../RibetMatrices.lean/22-ribetGenerators-and-1-more.md#frag-e694d9ce), [`ribetGenerators`](../RibetMatrices.lean/22-ribetGenerators-and-1-more.md#frag-781d2ae2), [`exists_areCoordinates_ribetGenerators`](11-exists_areCoordinates_ribetGenerators.md#frag-137c8498) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

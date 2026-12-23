@@ -38,6 +38,7 @@ content_hash: 0b56a301df20
 **Depends on:**
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`apply_vecAtPoint_add`](../../Construction/AdelicRepresentation.lean/48-apply_vecAtPoint_add.md#frag-c5e5bfbd) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
@@ -61,7 +62,7 @@ variable [WeilData E] [Fintype q] {S T}
 lemma apply_vecAtPoint (f : 𝒮 S) (γ : n → E) : f (S.vecAtPoint γ) = f 0 := by
   simp [← S.apply_vecAtPoint_add f γ 0]
 ```
-<sub>`frag:cee6d0a3` · L134–139 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`apply_vecAtPoint_add`](../../Construction/AdelicRepresentation.lean/48-apply_vecAtPoint_add.md#frag-c5e5bfbd)</sub>
+<sub>`frag:cee6d0a3` · L134–139 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`apply_vecAtPoint_add`](../../Construction/AdelicRepresentation.lean/48-apply_vecAtPoint_add.md#frag-c5e5bfbd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,7 @@ content_hash: 26160cb1d77b
 **Depends on:**
 - [`Exponents`, `twoBlock`, `defectThreshold`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`IsEdgePairing`](25-multinomialExponent-and-1-more.md#frag-bbdbc14f)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`allEdgesForms`](23-allEdgesForms.md#frag-8ed8e087)
 - [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0) · `src/Lib/GLn/SchurModule/Basic.lean`
@@ -79,7 +80,7 @@ lemma IsEdgePairing.pow_dvd_pairing_letterRep {b b' : Exponents N k n → O}
     (hβ : defectThreshold k c < (exponentOf β).weight (T.defectWeight i a r)) :
     T.sqrtPrime ^ c ∣ v ⬝ᵥ (b * T.letterRep n g *ᵥ Pi.single β 1) := by
 ```
-<sub>`frag:762e9eeb` · L839–855 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`IsEdgePairing`](25-multinomialExponent-and-1-more.md#frag-bbdbc14f), [`allEdgesForms`](23-allEdgesForms.md#frag-8ed8e087), [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f), [`twoBlock`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3), [`defectThreshold`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-155b85fa), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0), [`defectWeight`](../TwistingData.lean/05-P-and-9-more.md#frag-ebf857df) +1 more</sub>
+<sub>`frag:762e9eeb` · L839–855 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`IsEdgePairing`](25-multinomialExponent-and-1-more.md#frag-bbdbc14f), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`allEdgesForms`](23-allEdgesForms.md#frag-8ed8e087), [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f), [`twoBlock`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3), [`defectThreshold`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-155b85fa), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +115,7 @@ end New
 
 end
 ```
-<sub>`frag:4e21d89d` · L857–871 · uses [`transposeGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f), [`twoBlock`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`IsEdgePairing.dotProduct_letterRep_mulVec`](26-IsEdgePairing.dotProduct_letterRep_mulVec.md#frag-e4f299a9), [`defectThreshold`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-155b85fa), [`three_mul_le_defectThreshold`](../TwistingData.lean/03-three_mul_le_defectThreshold.md#frag-d59d8626), [`pow_dvd_letterRep_mulVec_of_mem_allEdgesForms`](39-pow_dvd_letterRep_mulVec_of_mem_allEdgesForms.md#frag-cb589f66)</sub>
+<sub>`frag:4e21d89d` · L857–871 · uses [`transposeGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f), [`twoBlock`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`IsEdgePairing.dotProduct_letterRep_mulVec`](26-IsEdgePairing.dotProduct_letterRep_mulVec.md#frag-e4f299a9), [`defectThreshold`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-155b85fa), [`three_mul_le_defectThreshold`](../TwistingData.lean/03-three_mul_le_defectThreshold.md#frag-d59d8626) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

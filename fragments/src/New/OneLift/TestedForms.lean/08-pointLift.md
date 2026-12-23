@@ -36,6 +36,7 @@ content_hash: 620aaf4b380f
 **Source:** [`src/New/OneLift/TestedForms.lean` L194–200](../../../../../src/New/OneLift/TestedForms.lean#L194-L200) · **File overview:** [TestedForms.lean](README.md)
 
 **Depends on:**
+- [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`ResField`](../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stdLevel`](../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`exists_isPointLift`](03-exists_isPointLift.md#frag-b40cd2e0)
@@ -66,7 +67,7 @@ noncomputable def pointLift
     (hY : ∀ i : O.ChosenIndex, (Y i).mulVec.Injective) (e : r ↪ n) : stdLevel E n :=
   (exists_isPointLift hY e).choose
 ```
-<sub>`frag:9b570b21` · L194–200 · uses [`ResField`](../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`stdLevel`](../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`exists_isPointLift`](03-exists_isPointLift.md#frag-b40cd2e0)</sub>
+<sub>`frag:9b570b21` · L194–200 · uses [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`ResField`](../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`stdLevel`](../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`exists_isPointLift`](03-exists_isPointLift.md#frag-b40cd2e0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

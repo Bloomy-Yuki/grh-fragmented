@@ -37,7 +37,7 @@ content_hash: 9fd8b869f414
 
 **Depends on:**
 - [`DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
-- [`DiscreteUnits`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`DiscreteUnits`, `IsProGalois`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
 - [`QZChar.exists_eq_cyclicClass_of_resH2_eq_zero`](../../GaloisCohomology/KummerCyclicClasses.lean/22-QZChar.exists_eq_cyclicClass_of_resH2_eq_zero.md#frag-24665466) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
@@ -90,7 +90,7 @@ TODO(agent): one line saying what this block is.
     G.isInvariant.isInvariant _ h_fixed
   exact ⟨mk0 y (by grind [ne_zero]), val_injective (ext hy)⟩
 ```
-<sub>`frag:58398a75` · L141–147 · uses [`DiscreteUnits`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851)</sub>
+<sub>`frag:58398a75` · L141–147 · uses [`DiscreteUnits`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`IsProGalois`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

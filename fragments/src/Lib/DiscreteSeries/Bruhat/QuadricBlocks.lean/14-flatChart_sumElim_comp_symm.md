@@ -39,6 +39,7 @@ content_hash: 8af77fa69f32
 **Depends on:**
 - [`flatChart`](../../../General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-d639825c) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`quadricIndex`](09-quadricIndex.md#frag-6b278f27)
+- [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`coe_quadricIndex`](10-measurable_quadricIndex-and-1-more.md#frag-0a2aedd8)
 
 **Used by:**
@@ -98,7 +99,7 @@ TODO(agent): one line saying what this block is.
   · simp [flatChart]
   · simp [flatChart]
 ```
-<sub>`frag:2fd88a05` · L211–223 · uses [`quadricIndex`](09-quadricIndex.md#frag-6b278f27), [`coe_quadricIndex`](10-measurable_quadricIndex-and-1-more.md#frag-0a2aedd8), [`flatChart`](../../../General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-d639825c)</sub>
+<sub>`frag:2fd88a05` · L211–223 · uses [`quadricIndex`](09-quadricIndex.md#frag-6b278f27), [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028), [`coe_quadricIndex`](10-measurable_quadricIndex-and-1-more.md#frag-0a2aedd8), [`flatChart`](../../../General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-d639825c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

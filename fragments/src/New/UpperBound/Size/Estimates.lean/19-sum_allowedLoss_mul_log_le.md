@@ -37,6 +37,8 @@ content_hash: b00eccb72f43
 
 **Depends on:**
 - [`allowedLoss`](16-allowedLoss.md#frag-2320ce59)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`errorUnit`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d5767f0a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`f`, `x₁`, `b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -67,7 +69,7 @@ every finite set `U` of natural numbers, the sum over `p ∈ U` of the allowed l
 lemma sum_allowedLoss_mul_log_le (U : Finset ℕ) :
     ∑ p ∈ U, D.allowedLoss p * Real.log p ≤ D.errorUnit := by
 ```
-<sub>`frag:69fe8c7c` · L367–372 · uses [`allowedLoss`](16-allowedLoss.md#frag-2320ce59), [`errorUnit`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d5767f0a)</sub>
+<sub>`frag:69fe8c7c` · L367–372 · uses [`allowedLoss`](16-allowedLoss.md#frag-2320ce59), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`errorUnit`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d5767f0a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -143,7 +145,7 @@ end SizeEstimates
 
 end
 ```
-<sub>`frag:73cbe6b0` · L374–429 · uses [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`HasLogBound.pos`](../../../Reduction/Data/Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f), [`allowedLoss`](16-allowedLoss.md#frag-2320ce59), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`IsPlusMinusOneModLifts`](../ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-2697d0e1), [`exists_mul_sub_one_eq_or_mul_add_one_eq`](18-exists_mul_sub_one_eq_or_mul_add_one_eq.md#frag-b5648cb7) +5 more</sub>
+<sub>`frag:73cbe6b0` · L374–429 · uses [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`HasLogBound.pos`](../../../Reduction/Data/Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f), [`allowedLoss`](16-allowedLoss.md#frag-2320ce59), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

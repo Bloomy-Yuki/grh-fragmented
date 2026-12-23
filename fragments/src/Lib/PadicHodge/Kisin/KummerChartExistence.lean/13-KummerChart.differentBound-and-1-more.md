@@ -37,6 +37,7 @@ content_hash: 30b8c9d802a2
 
 **Depends on:**
 - [`KummerChart`](11-KummerChart.md#frag-5bee81e8)
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
 - [`exists_derivative_dvd_p_pow`](../KummerChartDeRham.lean/06-exists_derivative_dvd_p_pow.md#frag-ffdc3f16) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
@@ -131,7 +132,7 @@ variable {Γ} [k : KummerChart Γ]
 /-- The number d = 0 if the ramification index e of the chart is 1, and d = v_p(e) + 1 otherwise. -/
 def KummerChart.differentBound : ℕ := if k.e = 1 then 0 else padicValNat p k.e + 1
 ```
-<sub>`frag:2cc6cf63` · L314–317 · uses [`KummerChart`](11-KummerChart.md#frag-5bee81e8)</sub>
+<sub>`frag:2cc6cf63` · L314–317 · uses [`KummerChart`](11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -155,7 +156,7 @@ condition d = 0 follows from e = 1 by the definition of `New.Lift.KummerChart.di
 recorded for convenience. -/
 def KummerChart.IsUnramified : Prop := k.E = k.z + p ∧ k.e = 1 ∧ k.differentBound = 0
 ```
-<sub>`frag:bdd81895` · L320–323 · uses [`KummerChart.differentBound`](#frag-2cc6cf63)</sub>
+<sub>`frag:bdd81895` · L320–323 · uses [`KummerChart`](11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KummerChart.differentBound`](#frag-2cc6cf63)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

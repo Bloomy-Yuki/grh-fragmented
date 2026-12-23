@@ -41,10 +41,10 @@ content_hash: 83d1f2fa794f
 **Depends on:**
 - [`IsRelAffine`](19-IsRelAffine.md#frag-255da5da)
 - [`zeroPoints`, `baseChangeOf`](../Basic.lean/18-zeroPoints-and-2-more.md#frag-5212a3c5) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`PointFunctor`, `testIncl`, `locConstCoeff`, `TestCohomology.map`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`reprBy`, `H`, `freeAb`, `H.map`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`isRelAffine_ι_of_forall_map_mem_iff`](21-isRelAffine_-_of_forall_map_mem_iff.md#frag-f57608c9)
 - [`baseRingMap`](../Basic.lean/16-baseRingMap.md#frag-fa28cf00) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`PointFunctor`, `testIncl`, `locConstCoeff`, `TestCohomology.map`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`H`, `freeAb`, `H.map`, `reprBy`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
 - [`isZeroLocusFamily_zeroPoints`](../ProperFunctors.lean/14-isZeroLocusFamily_zeroPoints.md#frag-f1a9d4d8) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
@@ -79,7 +79,7 @@ lemma isRelAffine_zeroPoints : IsRelAffine (zeroPoints s I).ι := by
 
 end New.Variety
 ```
-<sub>`frag:93e3a41c` · L714–722 · uses [`IsRelAffine`](19-IsRelAffine.md#frag-255da5da), [`zeroPoints`](../Basic.lean/18-zeroPoints-and-2-more.md#frag-5212a3c5), [`isRelAffine_ι_of_forall_map_mem_iff`](21-isRelAffine_-_of_forall_map_mem_iff.md#frag-f57608c9), [`baseRingMap`](../Basic.lean/16-baseRingMap.md#frag-fa28cf00)</sub>
+<sub>`frag:93e3a41c` · L714–722 · uses [`IsRelAffine`](19-IsRelAffine.md#frag-255da5da), [`zeroPoints`](../Basic.lean/18-zeroPoints-and-2-more.md#frag-5212a3c5), [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`isRelAffine_ι_of_forall_map_mem_iff`](21-isRelAffine_-_of_forall_map_mem_iff.md#frag-f57608c9), [`baseRingMap`](../Basic.lean/16-baseRingMap.md#frag-fa28cf00)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -152,7 +152,7 @@ lemma baseChangeOf.ext {A R : CommRingCat} {s : X ⟶ reprBy R} {φ : R ⟶ A} {
   exact Subtype.ext
     (Prod.ext h_pt (ULift.down_injective (CommRingCat.hom_ext (RingHom.ext h_hom))))
 ```
-<sub>`frag:691a79b0` · L752–759 · uses [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`baseChangeOf`](../Basic.lean/18-zeroPoints-and-2-more.md#frag-7cf0e7fb)</sub>
+<sub>`frag:691a79b0` · L752–759 · uses [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`baseChangeOf`](../Basic.lean/18-zeroPoints-and-2-more.md#frag-7cf0e7fb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

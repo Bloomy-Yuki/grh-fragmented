@@ -39,6 +39,7 @@ content_hash: d7ce5548748e
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`fockSpace`](22-fockSpace-and-4-more.md#frag-847e0d4f)
 - [`realCoordSum`](17-realCoordSum.md#frag-a9794400)
+- [`OrthogonalSum.tmul`](../../Construction/WeilOperators.lean/22-Rep.left-and-2-more.md#frag-e3e39053) · `src/Lib/Weil/Construction/WeilOperators.lean`
 
 **Used by:**
 - [`realBoxProd_realHeisenbergOp_vacVector`](../../../SiegelWeil/Tower/TestVector.lean/14-realBoxProd_realHeisenbergOp_vacVector.md#frag-1fd80c29) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
@@ -89,7 +90,7 @@ Fock vectors c₁, c₂ to their external product x ↦ c₁(x ∘ e ∘ inl) c�
 space of ε. -/
 def realBoxProd : fockSpace ε₁ →L[ℂ] fockSpace ε₂ →L[ℂ] fockSpace ε := (realCoordSum he).tmul
 ```
-<sub>`frag:3e8ce089` · L845–870 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`fockSpace`](22-fockSpace-and-4-more.md#frag-847e0d4f), [`realCoordSum`](17-realCoordSum.md#frag-a9794400)</sub>
+<sub>`frag:3e8ce089` · L845–870 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`fockSpace`](22-fockSpace-and-4-more.md#frag-847e0d4f), [`realCoordSum`](17-realCoordSum.md#frag-a9794400), [`OrthogonalSum.tmul`](../../Construction/WeilOperators.lean/22-Rep.left-and-2-more.md#frag-e3e39053)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,8 +37,10 @@ content_hash: 5f9fcd2cb1aa
 **Source:** [`src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean` L449–489](../../../../../../src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean#L449-L489) · **File overview:** [RallisSeries.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stepWeight`](../VacuumCoefficients.lean/27-stepWeight.md#frag-571159d0) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
 - [`IsUnramifiedOn`](../VacuumCoefficients.lean/05-IsUnramifiedOn.md#frag-27374788) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`G`, `HasLevel`, `stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.supportedOn`, `localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`rallisSeries`](../VacuumCoefficients.lean/10-rallisSeries.md#frag-b169a956) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
@@ -76,7 +78,7 @@ lemma eq_zero_of_rallisSeries_eq_zero_of_tsum_le (h_rank : 2 * card n < card m)
     (hy : HasLevel y (stdLevel E n ⊓ supportedOn n A)) (h_zero : rallisSeries (card m) b A y = 0) :
     y = 0 := by
 ```
-<sub>`frag:1ac4b19c` · L449–461 · uses [`stepWeight`](../VacuumCoefficients.lean/27-stepWeight.md#frag-571159d0), [`IsUnramifiedOn`](../VacuumCoefficients.lean/05-IsUnramifiedOn.md#frag-27374788), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`HasLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`rallisSeries`](../VacuumCoefficients.lean/10-rallisSeries.md#frag-b169a956)</sub>
+<sub>`frag:1ac4b19c` · L449–461 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`stepWeight`](../VacuumCoefficients.lean/27-stepWeight.md#frag-571159d0), [`IsUnramifiedOn`](../VacuumCoefficients.lean/05-IsUnramifiedOn.md#frag-27374788), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`HasLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-ce296bf4), [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +125,7 @@ TODO(agent): one line saying what this block is.
       _ ≤ 2⁻¹ * C := mul_le_mul_of_nonneg_right h_tail ((norm_nonneg _).trans (hC g))
   exact funext fun g ↦ norm_le_zero_iff.1 ((hC g).trans (by linarith [ciSup_le h_half]))
 ```
-<sub>`frag:7afba8b8` · L463–489 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`vacuumCoeff`](../VacuumCoefficients.lean/03-vacuumCoeff-and-1-more.md#frag-063b1d90), [`cosetRep`](../VacuumCoefficients.lean/03-vacuumCoeff-and-1-more.md#frag-84c491a4), [`summable_norm_vacuumCoeff`](03-summable_norm_vacuumCoeff.md#frag-6c1b103c), [`tsum_compl_one_norm_vacuumCoeff_le`](16-tsum_compl_one_norm_vacuumCoeff_le.md#frag-7421ad1b), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`vacuumCoeff_mul_apply_cosetRep`](../VacuumCoefficients.lean/13-vacuumCoeff_mul_apply_cosetRep.md#frag-0b9c14cc) +1 more</sub>
+<sub>`frag:7afba8b8` · L463–489 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`vacuumCoeff`](../VacuumCoefficients.lean/03-vacuumCoeff-and-1-more.md#frag-063b1d90), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`cosetRep`](../VacuumCoefficients.lean/03-vacuumCoeff-and-1-more.md#frag-84c491a4), [`summable_norm_vacuumCoeff`](03-summable_norm_vacuumCoeff.md#frag-6c1b103c), [`tsum_compl_one_norm_vacuumCoeff_le`](16-tsum_compl_one_norm_vacuumCoeff_le.md#frag-7421ad1b) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

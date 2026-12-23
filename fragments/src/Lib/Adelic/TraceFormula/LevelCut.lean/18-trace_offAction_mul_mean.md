@@ -37,11 +37,14 @@ content_hash: 72d5f378c132
 
 **Depends on:**
 - [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e) · `src/Lib/Weil/Unramified/SplitHecke.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`cutLevel`](02-cutLevel-and-1-more.md#frag-a7d63c3d)
 - [`lineStabilizer`](../LineStabiliser.lean/09-lineStabilizer-and-2-more.md#frag-b65d8a78) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`levelAlgebra`](../LevelAlgebra.lean/04-levelAlgebra.md#frag-7c471df5) · `src/Lib/Adelic/TraceFormula/LevelAlgebra.lean`
 - [`offRep`](04-offRep-and-1-more.md#frag-dabfe93c)
+- [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`offAction`](10-offAction.md#frag-9de24d9e)
 - [`lineStabilizer_le_localIntGL`](../LineStabiliser.lean/10-lineStabilizer_le_localIntGL-and-1-more.md#frag-2b1153e4) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
 - [`cutInclusion`](07-cutInclusion.md#frag-b4aa4854)
@@ -76,7 +79,7 @@ lemma trace_offAction_mul_mean (hK : maxCompactAt n w ≤ K) (i : n)
           (cutInclusion w K ρ i ∘ₗ meanAt hw ρ hK i)) =
       trace ℂ (levelSpace ρ K) T := by
 ```
-<sub>`frag:f9ab2138` · L296–308 · uses [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`cutLevel`](02-cutLevel-and-1-more.md#frag-a7d63c3d), [`lineStabilizer`](../LineStabiliser.lean/09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`levelAlgebra`](../LevelAlgebra.lean/04-levelAlgebra.md#frag-7c471df5), [`offRep`](04-offRep-and-1-more.md#frag-dabfe93c), [`offAction`](10-offAction.md#frag-9de24d9e), [`lineStabilizer_le_localIntGL`](../LineStabiliser.lean/10-lineStabilizer_le_localIntGL-and-1-more.md#frag-2b1153e4) +2 more</sub>
+<sub>`frag:f9ab2138` · L296–308 · uses [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`cutLevel`](02-cutLevel-and-1-more.md#frag-a7d63c3d), [`lineStabilizer`](../LineStabiliser.lean/09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`levelAlgebra`](../LevelAlgebra.lean/04-levelAlgebra.md#frag-7c471df5), [`offRep`](04-offRep-and-1-more.md#frag-dabfe93c) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +107,7 @@ TODO(agent): one line saying what this block is.
   rw [End.mul_eq_comp, ← comp_assoc, h_restrict, trace_comp_comm', ← comp_assoc,
     meanAt_comp_cutInclusion, id_comp]
 ```
-<sub>`frag:21d62be8` · L310–317 · uses [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`cutInclusion`](07-cutInclusion.md#frag-b4aa4854), [`offAction`](10-offAction.md#frag-9de24d9e), [`lineStabilizer_le_localIntGL`](../LineStabiliser.lean/10-lineStabilizer_le_localIntGL-and-1-more.md#frag-2b1153e4), [`coe_offAction_apply`](12-coe_offAction_apply-and-1-more.md#frag-b169b6da), [`coe_cutInclusion_apply`](17-coe_raiseAt_apply-and-4-more.md#frag-ce350d98), [`meanAt_comp_cutInclusion`](17-coe_raiseAt_apply-and-4-more.md#frag-870c47b1)</sub>
+<sub>`frag:21d62be8` · L310–317 · uses [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`cutInclusion`](07-cutInclusion.md#frag-b4aa4854), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`offAction`](10-offAction.md#frag-9de24d9e), [`FinPlace.IsSplit`](../../Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`lineStabilizer_le_localIntGL`](../LineStabiliser.lean/10-lineStabilizer_le_localIntGL-and-1-more.md#frag-2b1153e4), [`coe_offAction_apply`](12-coe_offAction_apply-and-1-more.md#frag-b169b6da) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

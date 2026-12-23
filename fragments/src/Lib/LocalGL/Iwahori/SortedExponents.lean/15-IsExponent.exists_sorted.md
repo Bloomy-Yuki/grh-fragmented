@@ -63,7 +63,8 @@ content_hash: ae3e2bf4f9a3
 - [`transvectionGL_mem_proIwahori`](../ParahoricStructure.lean/20-transvectionGL_mem_proIwahori-and-2-more.md#frag-647892f7) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`IsExponent.quadratic_relation_stepTorus`](11-IsExponent.quadratic_relation_stepTorus.md#frag-5dba0587)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_sorted_isIwahoriEigen_of_diagGL_smul`](19-exists_sorted_isIwahoriEigen_of_diagGL_smul.md#frag-1df567ba)
 <!-- /frag:links -->
 
 <a id="frag-6dabf39e"></a>

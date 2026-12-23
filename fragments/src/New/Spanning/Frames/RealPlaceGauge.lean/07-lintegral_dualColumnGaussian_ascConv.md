@@ -37,6 +37,7 @@ content_hash: b87a400d780a
 **Source:** [`src/New/Spanning/Frames/RealPlaceGauge.lean` L172–200](../../../../../../src/New/Spanning/Frames/RealPlaceGauge.lean#L172-L200) · **File overview:** [RealPlaceGauge.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`dualColumnGaussian`](02-dualColumnGaussian.md#frag-3eb501a8)
 - [`ascConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8cb413c4) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
@@ -69,7 +70,7 @@ TODO(agent): one line saying what this block is.
 lemma lintegral_dualColumnGaussian_ascConv {l : ℕ} (hl : l ≤ 𝔰.ϱ) :
     ∫⁻ ν : 𝔰.G₁, dualColumnGaussian l ν ∂ascConv complexPlace.heisenbergMeasure l = 1 := by
 ```
-<sub>`frag:cbea1a09` · L172–175 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`dualColumnGaussian`](02-dualColumnGaussian.md#frag-3eb501a8), [`ascConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8cb413c4), [`complexPlace`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/02-complexPlace.md#frag-0b0e72b3)</sub>
+<sub>`frag:cbea1a09` · L172–175 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`dualColumnGaussian`](02-dualColumnGaussian.md#frag-3eb501a8), [`ascConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8cb413c4), [`complexPlace`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/02-complexPlace.md#frag-0b0e72b3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +114,7 @@ TODO(agent): one line saying what this block is.
         lintegral_lintegral_mul (by fun_prop) (by fun_prop)
       _ = 1 := by rw [lintegral_gaussian_eq_one, ih a.is_lt.le, one_mul]
 ```
-<sub>`frag:cef6608c` · L177–200 · uses [`ascConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8cb413c4), [`dualColumnGaussian`](02-dualColumnGaussian.md#frag-3eb501a8), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`complexPlace`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/02-complexPlace.md#frag-0b0e72b3), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`_root_.New.Floors.TraceOne.heisenbergElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b), [`lintegral_mconv_symm`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/49-lintegral_mconv_dirac-and-4-more.md#frag-c3a0a570) +5 more</sub>
+<sub>`frag:cef6608c` · L177–200 · uses [`ascConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8cb413c4), [`dualColumnGaussian`](02-dualColumnGaussian.md#frag-3eb501a8), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`complexPlace`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/02-complexPlace.md#frag-0b0e72b3), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`_root_.New.Floors.TraceOne.heisenbergElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 5fc3471a9960
 
 **Depends on:**
 - [`FockDualPair.std`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-37829be6) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`shiftedEntry`](02-doubledBlock-and-2-more.md#frag-048fbf34)
 - [`centredParam`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-5de7a723) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 
@@ -62,7 +63,7 @@ lemma centredParam_swap_std (c : n) :
   simp only [shiftedEntry, FockDualPair.centredParam, Pi.neg_apply]
   ring
 ```
-<sub>`frag:0119efbf` · L217–223 · uses [`FockDualPair.std`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-37829be6), [`shiftedEntry`](02-doubledBlock-and-2-more.md#frag-048fbf34), [`centredParam`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-5de7a723)</sub>
+<sub>`frag:0119efbf` · L217–223 · uses [`FockDualPair.std`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-37829be6), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`shiftedEntry`](02-doubledBlock-and-2-more.md#frag-048fbf34), [`centredParam`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-5de7a723)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

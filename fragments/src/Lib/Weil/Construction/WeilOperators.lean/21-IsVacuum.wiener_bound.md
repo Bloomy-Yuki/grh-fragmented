@@ -40,11 +40,13 @@ content_hash: 0ae426bbe7d6
 - [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`OrthogonalSum`](20-OrthogonalSum.md#frag-5e1c7efb)
 - [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`continuous`](../HeisenbergModel.lean/17-continuous.md#frag-fca2e6c7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`heisenbergRep`](../HeisenbergModel.lean/18-heisenbergRep.md#frag-d04fe2e9) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
+- [`summable_modelInner`](../AdelicRepresentation.lean/28-summable_modelInner.md#frag-06655fee) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`exists_tsum_slice_le`](../../MixedModel/ZeroTerm.lean/22-exists_tsum_slice_le.md#frag-e9c5bef2) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 <!-- /frag:links -->
 
@@ -80,7 +82,7 @@ lemma IsVacuum.wiener_bound [LocallyCompactSpace W] [LocallyCompactSpace W₁]
       ∃ M : NNReal, ∀ {I : Type*} [AddGroup I] (φ : I →+ W₁) (v : Model H),
         ∑' i : I, ‖T (heisenbergOp (κ (φ i)) v)‖ₑ ≤ (φ ⁻¹' B).encard * M * ‖v‖ₑ := by
 ```
-<sub>`frag:239e8d4d` · L433–454 · uses [`Rep`](../HeisenbergModel.lean/03-Rep.md#frag-1119c5ba), [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a), [`OrthogonalSum`](20-OrthogonalSum.md#frag-5e1c7efb), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae)</sub>
+<sub>`frag:239e8d4d` · L433–454 · uses [`Rep`](../HeisenbergModel.lean/03-Rep.md#frag-1119c5ba), [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a), [`OrthogonalSum`](20-OrthogonalSum.md#frag-5e1c7efb), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,7 +37,9 @@ content_hash: b67f9df7a253
 **Source:** [`src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean` L239–267](../../../../../../src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean#L239-L267) · **File overview:** [MultiplicativeNorm.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`multiplier`, `normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-dcac8d20) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`averagedPullback`](08-averagedPullback.md#frag-192414c6)
 - [`averagedPullback_mem_thetaSpace`](10-averagedPullback_mem_thetaSpace.md#frag-9b272e98)
 - [`isAppellHumbert`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
@@ -64,7 +66,7 @@ private lemma exists_averagedPullback_eq_smul (hd : star c = d)
     (hc_dual : ∀ a ∈ B.dualLattice, F c a - a ∈ L) (hd_dual : ∀ a ∈ B.dualLattice, F d a - a ∈ L) :
     ∃ μ : ℂ, ∀ t ∈ B.thetaSpace h.multiplier, h.averagedPullback c d t = μ • t := by
 ```
-<sub>`frag:91e6d705` · L239–243 · uses [`multiplier`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-dcac8d20), [`averagedPullback`](08-averagedPullback.md#frag-192414c6)</sub>
+<sub>`frag:91e6d705` · L239–243 · uses [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`multiplier`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-dcac8d20), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`averagedPullback`](08-averagedPullback.md#frag-192414c6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +109,7 @@ TODO(agent): one line saying what this block is.
     rw [hμ, LinearMap.smul_apply, Module.End.one_apply]
   simpa [Q] using congrArg Subtype.val Q_apply
 ```
-<sub>`frag:f933e3b9` · L245–267 · uses [`multiplier`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-dcac8d20), [`averagedPullback`](08-averagedPullback.md#frag-192414c6), [`averagedPullback_mem_thetaSpace`](10-averagedPullback_mem_thetaSpace.md#frag-9b272e98), [`isAppellHumbert`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f), [`normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca), [`ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b), [`averagedPullback_normShift_of_mem_dualLattice`](11-averagedPullback_normShift_of_mem_dualLattice.md#frag-0dc43002), [`isAmpleType`](03-normShift_comm-and-2-more.md#frag-578d184d)</sub>
+<sub>`frag:f933e3b9` · L245–267 · uses [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`multiplier`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-dcac8d20), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`averagedPullback`](08-averagedPullback.md#frag-192414c6), [`averagedPullback_mem_thetaSpace`](10-averagedPullback_mem_thetaSpace.md#frag-9b272e98), [`isAppellHumbert`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f), [`normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca), [`ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

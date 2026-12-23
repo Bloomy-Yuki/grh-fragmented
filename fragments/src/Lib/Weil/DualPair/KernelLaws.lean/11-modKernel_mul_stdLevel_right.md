@@ -38,8 +38,11 @@ content_hash: e58f7745bd37
 **Depends on:**
 - [`stdLevel`, `G`, `GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`modKernel`, `modDatum`](../Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`detFin`](../Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Modulus.reductionGL`](02-Modulus.reductionGL.md#frag-36880f64)
 - [`IsVacuum.Model`](../../Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
@@ -79,7 +82,7 @@ lemma modKernel_mul_stdLevel_right (k : stdLevel E n') (Ψ : Matrix n' n 𝔪.Re
       modKernel S T a b 𝔪 ((a.val (detFin s' k.val) : ℂ) •
         fun y : Matrix n' n 𝔪.ResidueRing ↦ Ψ ((𝔪.reductionGL k)⁻¹.val * y)) P g (x, h) := by
 ```
-<sub>`frag:c9ef8aa9` · L199–208 · uses [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`modKernel`](../Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704), [`detFin`](../Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca), [`Modulus.reductionGL`](02-Modulus.reductionGL.md#frag-36880f64)</sub>
+<sub>`frag:c9ef8aa9` · L199–208 · uses [`stdLevel`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`modKernel`](../Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +110,7 @@ TODO(agent): one line saying what this block is.
   rw [modKernel, modKernel, ← h_act, ← pairTheta_mul]
   simp
 ```
-<sub>`frag:d05947ef` · L210–217 · uses [`IsVacuum.Model`](../../Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`modDatum`](../Defs.lean/14-modDatum-and-1-more.md#frag-431e8323), [`detFin`](../Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca), [`Modulus.reductionGL`](02-Modulus.reductionGL.md#frag-36880f64) +3 more</sub>
+<sub>`frag:d05947ef` · L210–217 · uses [`IsVacuum.Model`](../../Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`modDatum`](../Defs.lean/14-modDatum-and-1-more.md#frag-431e8323) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

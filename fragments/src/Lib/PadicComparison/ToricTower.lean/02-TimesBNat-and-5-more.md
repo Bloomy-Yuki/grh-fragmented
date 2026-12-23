@@ -42,6 +42,7 @@ content_hash: 7e8549fd891d
 **Source:** [`src/Lib/PadicComparison/ToricTower.lean` L78–115](../../../../../src/Lib/PadicComparison/ToricTower.lean#L78-L115) · **File overview:** [ToricTower.lean](README.md)
 
 **Depends on:**
+- [`AbFunctor`](../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`Comparison.IsBijective`](../../Cohomology/Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`freeAbMap`](../../Cohomology/Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b) · `src/Lib/Cohomology/Etale/Basic.lean`
 
@@ -51,7 +52,9 @@ content_hash: 7e8549fd891d
 - [`TimesBNat.shiftEnd_naturality`](05-TimesBNat.shiftEnd_naturality.md#frag-a24da9b8)
 - [`TimesBNat.shortExact_induced`](06-TimesBNat.shortExact_induced.md#frag-fcebdfce)
 - [`TimesBNat.wangSub`, `TimesBNat.wangPow`](07-TimesBNat.wangSub-and-1-more.md#frag-2aa1d1ba)
+- [`TimesBNat.wangSub_comp_wangPow`](08-TimesBNat.wangSub_comp_wangPow.md#frag-11f7fe0f)
 - [`TimesBNat.wangComplex`](09-TimesBNat.wangComplex.md#frag-c17b5016)
+- [`TimesBNat.shortExact_wangComplex`](10-TimesBNat.shortExact_wangComplex.md#frag-4b23d3b5)
 - [`IsLine.of_acyclic`](12-IsLine.of_acyclic.md#frag-cd592827)
 - [`compatibleRoots`](14-compatibleRoots.md#frag-f075e1cc)
 - [`compatibleRootsAreLines_padicTest`](../Crystalline/ComparisonMap.lean/24-compatibleRootsAreLines_padicTest.md#frag-0f4b2b77) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
@@ -175,7 +178,7 @@ of the restriction of Y to C given at A by Y(id_A, k). -/
 def TimesBNat.shiftEnd : AddChar ℕ (End (incl C ⋙ Y)) :=
   toMonoidHomEquiv.invFun ((Y.curryObj.flip.mapEnd _).comp (SingleObj.toEnd _).toMonoidHom)
 ```
-<sub>`frag:37db9578` · L104–107 · uses [`TimesBNat.incl`](#frag-1d317250)</sub>
+<sub>`frag:37db9578` · L104–107 · uses [`TimesBNat.incl`](#frag-1d317250), [`TimesBNat`](#frag-6f34d434)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -201,7 +204,7 @@ variable {Y} (F) in
 that Hⁿ(U, F) → Hⁿ(Y, F) is bijective for all n, the coefficients F being pulled back to C × Bℕ. -/
 abbrev IsLine (a : Y ⟶ TimesBNat.fst C ⋙ U) : Prop := IsBijective (.restrict _ F) (freeAbMap a)
 ```
-<sub>`frag:1f660f40` · L110–115 · uses [`TimesBNat.fst`](#frag-030d1882), [`Comparison.IsBijective`](../../Cohomology/Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048), [`freeAbMap`](../../Cohomology/Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b)</sub>
+<sub>`frag:1f660f40` · L110–115 · uses [`TimesBNat`](#frag-6f34d434), [`AbFunctor`](../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TimesBNat.fst`](#frag-030d1882), [`Comparison.IsBijective`](../../Cohomology/Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048), [`freeAbMap`](../../Cohomology/Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

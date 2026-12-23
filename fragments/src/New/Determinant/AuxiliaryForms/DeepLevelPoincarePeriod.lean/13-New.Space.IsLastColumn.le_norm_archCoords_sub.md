@@ -47,14 +47,17 @@ content_hash: 8afa6f64d302
 - [`move`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`signedSpace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`firstMinimum`, `archCoords`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-1192dd31) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`baseLattice`](../../../../Lib/Adelic/Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`isUnit_algebraMap_finAdele`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/05-reduceGL_surjective-and-1-more.md#frag-85ceaed2) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
+- [`vecAtPoint`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.adeleMatrix_mul`](../../../../Lib/Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`New.Rows.inf_le_firstMinimum_sum`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/42-New.Rows.inf_le_firstMinimum_sum.md#frag-cd452bc8) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`firstMinimum_le_one`, `firstMinimum_le`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/17-firstMinimum_le-and-1-more.md#frag-293ad75e) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`one_le_firstMinimum`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/29-one_le_firstMinimum-and-1-more.md#frag-b0c68cf0) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
-- [`archCoords`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-7ff2699d) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.Exchange.norm_poincare_period_sub_le`](25-New.Exchange.norm_poincare_period_sub_le.md#frag-f9f5fe4c)
 <!-- /frag:links -->
 
 <a id="frag-6c9e67dd"></a>
@@ -82,7 +85,7 @@ lemma New.Space.IsLastColumn.le_norm_archCoords_sub {E n : Type} {s : n → ℤ�
     R * (V.move x).firstMinimum ≤
       ‖((V.sum (signedSpace (n := Unit) E 1)).move (inlLine E s x)).archCoords (y - y')‖ := by
 ```
-<sub>`frag:6c9e67dd` · L370–384 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`New.Space.IsLastColumn`](10-New.Space.IsLastColumn.md#frag-bb7ff28b), [`New.G.inlLine`](08-New.G.inlLine.md#frag-40b9ca3e), [`principalLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`move`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) +2 more</sub>
+<sub>`frag:6c9e67dd` · L370–384 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`New.Space.IsLastColumn`](10-New.Space.IsLastColumn.md#frag-bb7ff28b), [`New.G.inlLine`](08-New.G.inlLine.md#frag-40b9ca3e), [`principalLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`move`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -137,7 +140,7 @@ TODO(agent): one line saying what this block is.
         mul_le_mul_of_nonneg_right (hR_le p.1) (norm_nonneg _)
     _ = ‖Zx.archCoords (y - y')‖ := by rw [hw]
 ```
-<sub>`frag:b160cb39` · L386–420 · uses [`sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`signedSpace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`New.G.inlLine`](08-New.G.inlLine.md#frag-40b9ca3e), [`isUnit_algebraMap_finAdele`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/05-reduceGL_surjective-and-1-more.md#frag-85ceaed2), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`G.adeleMatrix_mul`](../../../../Lib/Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949), [`move`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`New.Rows.inf_le_firstMinimum_sum`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/42-New.Rows.inf_le_firstMinimum_sum.md#frag-cd452bc8) +4 more</sub>
+<sub>`frag:b160cb39` · L386–420 · uses [`sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`signedSpace`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/36-signedSpace.md#frag-4890a3cb), [`New.G.inlLine`](08-New.G.inlLine.md#frag-40b9ca3e), [`baseLattice`](../../../../Lib/Adelic/Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282), [`isUnit_algebraMap_finAdele`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/05-reduceGL_surjective-and-1-more.md#frag-85ceaed2), [`vecAtPoint`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`G.adeleMatrix_mul`](../../../../Lib/Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

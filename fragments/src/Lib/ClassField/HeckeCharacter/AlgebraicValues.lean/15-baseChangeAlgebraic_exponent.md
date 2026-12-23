@@ -38,6 +38,9 @@ content_hash: 9c6ca7e7fbb5
 
 **Depends on:**
 - [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`baseChangeAlgebraic`](14-baseChangeAlgebraic.md#frag-2e874a7f)
 - [`IsHeckeOfType.toAlgebraic`](09-IsHeckeOfType.toAlgebraic.md#frag-af5ebf62)
 
@@ -63,7 +66,7 @@ lemma baseChangeAlgebraic_exponent (h : μ.HasWeight e ψ) (w : InfinitePlace E)
     h.baseChangeAlgebraic.val.snd.toAdd (star (Φ w)) = -e w := by
   simp [baseChangeAlgebraic, IsHeckeOfType.toAlgebraic]
 ```
-<sub>`frag:4fc71aff` · L366–372 · uses [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`baseChangeAlgebraic`](14-baseChangeAlgebraic.md#frag-2e874a7f), [`IsHeckeOfType.toAlgebraic`](09-IsHeckeOfType.toAlgebraic.md#frag-af5ebf62)</sub>
+<sub>`frag:4fc71aff` · L366–372 · uses [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`baseChangeAlgebraic`](14-baseChangeAlgebraic.md#frag-2e874a7f), [`IsHeckeOfType.toAlgebraic`](09-IsHeckeOfType.toAlgebraic.md#frag-af5ebf62)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

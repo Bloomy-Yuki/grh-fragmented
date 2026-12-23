@@ -36,7 +36,7 @@ content_hash: 90e939bda1ba
 **Source:** [`src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean` L303–331](../../../../../../src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean#L303-L331) · **File overview:** [CrystallineRings.lean](README.md)
 
 **Depends on:**
-- [`Ainf`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Ainf`, `FrobGal`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`mu`, `xi`](../Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`Bmax`, `BPlus`, `Amax`](02-Amax-and-3-more.md#frag-1f5533b2)
 - [`frobEnd`](../Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -69,7 +69,7 @@ TODO(agent): one line saying what this block is.
 `m • a = φ^n (g a)` in B = B^+[1/μ] is a unit. -/
 lemma isUnit_smul_of_dvd_mu {a : Ainf} (ha : a ∣ mu) : IsUnit (↑(m • a) : Bmax) := by
 ```
-<sub>`frag:ce4c5904` · L303–305 · uses [`Ainf`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`mu`](../Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9), [`Bmax`](02-Amax-and-3-more.md#frag-1f5533b2)</sub>
+<sub>`frag:ce4c5904` · L303–305 · uses [`Ainf`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`mu`](../Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9), [`FrobGal`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-0bcca950), [`Bmax`](02-Amax-and-3-more.md#frag-1f5533b2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +114,7 @@ TODO(agent): one line saying what this block is.
   simpa [← FrobGal.smul_def, Algebra.cast, ← IsScalarTower.algebraMap_apply, -isUnit_map_iff] using
     h_unit_B
 ```
-<sub>`frag:d4c86d15` · L307–331 · uses [`BPlus`](02-Amax-and-3-more.md#frag-786feb02), [`frobEnd`](../Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f), [`mu`](../Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9), [`frobEnd_tau`](../Ainf.lean/43-frobEnd_bijective-and-6-more.md#frag-98a7b97f), [`smul_frobEnd`](../Ainf.lean/23-smul_frobEnd.md#frag-ff34c960), [`associated_smul_tau`](../Ainf.lean/63-Ainf.prime_xi-and-1-more.md#frag-06032463), [`Amax`](02-Amax-and-3-more.md#frag-b456e51d), [`xi`](../Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd) +5 more</sub>
+<sub>`frag:d4c86d15` · L307–331 · uses [`FrobGal`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-0bcca950), [`BPlus`](02-Amax-and-3-more.md#frag-786feb02), [`frobEnd`](../Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f), [`mu`](../Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9), [`frobEnd_tau`](../Ainf.lean/43-frobEnd_bijective-and-6-more.md#frag-98a7b97f), [`smul_frobEnd`](../Ainf.lean/23-smul_frobEnd.md#frag-ff34c960), [`associated_smul_tau`](../Ainf.lean/63-Ainf.prime_xi-and-1-more.md#frag-06032463), [`Amax`](02-Amax-and-3-more.md#frag-b456e51d) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

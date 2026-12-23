@@ -39,6 +39,7 @@ content_hash: e24fc37fe633
 **Depends on:**
 - [`varpiValuation`](../PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 - [`formalParam`](04-formalParam.md#frag-c7b24b54)
 - [`exists_scaled_formalParam`](09-exists_scaled_formalParam.md#frag-f371b04c)
@@ -76,7 +77,7 @@ integral coefficients (it lies in the range of `seriesToCp`). -/
 lemma rescale_mem_range_seriesToCp {ϖ : ℂ_[p]} (hϖ : ‖ϖ‖ ≤ (p : ℝ) ^ (-varpiValuation d p))
     {g : ℂ_[p]⟦X⟧} (hg : g ∈ C.integralSeriesRing) : rescale ϖ g ∈ seriesToCp.range := by
 ```
-<sub>`frag:95c57117` · L293–299 · uses [`varpiValuation`](../PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a), [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1)</sub>
+<sub>`frag:95c57117` · L293–299 · uses [`varpiValuation`](../PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a), [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +115,7 @@ TODO(agent): one line saying what this block is.
   simp only [coeff_rescale, norm_mul, norm_pow, hϖ₀]
   gcongr
 ```
-<sub>`frag:a5c60edc` · L301–318 · uses [`varpiValuation`](../PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a), [`formalParam`](04-formalParam.md#frag-c7b24b54), [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`exists_scaled_formalParam`](09-exists_scaled_formalParam.md#frag-f371b04c), [`varpiValuation_nonneg`](../PrimeNotation.lean/07-varpiValuation_of_split-and-4-more.md#frag-6e07dcf2), [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`mem_integralSeriesRing_iff_exists_subst_formalParam`](06-constantCoeff_formalParam-and-3-more.md#frag-976cd7ff), [`integralBelow`](../IntegralParameter.lean/26-integralBelow.md#frag-d449dadc) +7 more</sub>
+<sub>`frag:a5c60edc` · L301–318 · uses [`varpiValuation`](../PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a), [`formalParam`](04-formalParam.md#frag-c7b24b54), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`exists_scaled_formalParam`](09-exists_scaled_formalParam.md#frag-f371b04c), [`varpiValuation_nonneg`](../PrimeNotation.lean/07-varpiValuation_of_split-and-4-more.md#frag-6e07dcf2), [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`mem_integralSeriesRing_iff_exists_subst_formalParam`](06-constantCoeff_formalParam-and-3-more.md#frag-976cd7ff) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

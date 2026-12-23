@@ -37,6 +37,8 @@ content_hash: 410945bd6865
 
 **Depends on:**
 - [`lineBasis`, `cupClass`](58-cupClass-and-2-more.md#frag-5c531f3b)
+- [`TorsionCoeff`](../../TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`elementsProj`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`projLineAlong`](24-projLinePow-and-3-more.md#frag-32d127c0)
 
@@ -56,7 +58,7 @@ TODO(agent): one line saying what this block is.
 lemma lineBasis_true :
     M.lineBasis true = Ext.mk₀ (𝟙 (elementsProj (projLineAlong g) ⋙ M.functor)) := rfl
 ```
-<sub>`frag:89eb0f38` · L1148–1149 · uses [`lineBasis`](58-cupClass-and-2-more.md#frag-5c531f3b), [`elementsProj`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f), [`projLineAlong`](24-projLinePow-and-3-more.md#frag-32d127c0)</sub>
+<sub>`frag:89eb0f38` · L1148–1149 · uses [`lineBasis`](58-cupClass-and-2-more.md#frag-5c531f3b), [`TorsionCoeff`](../../TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`elementsProj`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f), [`projLineAlong`](24-projLinePow-and-3-more.md#frag-32d127c0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -77,7 +79,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma lineBasis_false : M.lineBasis false = M.cupClass := rfl
 ```
-<sub>`frag:41c87814` · L1152–1152 · uses [`lineBasis`](58-cupClass-and-2-more.md#frag-5c531f3b), [`cupClass`](58-cupClass-and-2-more.md#frag-06e68764)</sub>
+<sub>`frag:41c87814` · L1152–1152 · uses [`lineBasis`](58-cupClass-and-2-more.md#frag-5c531f3b), [`TorsionCoeff`](../../TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`cupClass`](58-cupClass-and-2-more.md#frag-06e68764)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -50,6 +50,9 @@ content_hash: 5b6177f78f17
 - [`commonLink`, `pairCountScale`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`one_le_tailScale`, `pairCountScale_pos`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-917dbee7) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`boundedDiscNearPairs`](../Count.lean/07-boundedDiscNearPairs.md#frag-12ee57a6) · `src/New/Spanning/RemainingTerms/Count.lean`
+- [`IsNearPairOverAgreeingBlock.corank_le_and_pairDiscriminant_le`](04-IsNearPairOverAgreeingBlock.corank_le_and_pairDiscriminant_l.md#frag-47036f94)
+- [`IsNearPairOverAgreeingBlock.ofReal_termSize_mul_le`](08-IsNearPairOverAgreeingBlock.ofReal_termSize_mul_le.md#frag-55497ef5)
+- [`IsNearPairOverAgreeingBlock.mem_boundedDiscNearPairs`](05-IsNearPairOverAgreeingBlock.mem_boundedDiscNearPairs.md#frag-8b72b860)
 - [`sum_pairDiscriminant_inv_le`](../Count.lean/09-sum_pairDiscriminant_inv_le.md#frag-88d9a4c5) · `src/New/Spanning/RemainingTerms/Count.lean`
 - [`cube_add_one_le_tailScale`](09-cube_add_one_le_tailScale.md#frag-4cfa8f6f)
 
@@ -153,7 +156,7 @@ TODO(agent): one line saying what this block is.
         ofReal_natCast]
     _ ≤ .ofReal (S.tailScale * B) := by grw [S.cube_add_one_le_tailScale]
 ```
-<sub>`frag:054c01fc` · L278–323 · uses [`tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e), [`one_le_tailScale`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-917dbee7), [`pairCountScale`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-f860777a), [`pairCountScale_pos`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-3258e3d6), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`pairDiscriminant`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-726e1345), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) +7 more</sub>
+<sub>`frag:054c01fc` · L278–323 · uses [`tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e), [`one_le_tailScale`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-917dbee7), [`pairCountScale`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-f860777a), [`pairCountScale_pos`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-3258e3d6), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`pairDiscriminant`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-726e1345), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

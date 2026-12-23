@@ -174,7 +174,7 @@ TODO(agent): one line saying what this block is.
 lemma v_algebraMap_eq_intValuation : v (algebraMap K (LocField w) x) = w.intValuation x := by
   simp [valuation_of_algebraMap]
 ```
-<sub>`frag:defb59c2` · L264–266 · uses [`LocField`](04-LocField-and-5-more.md#frag-1be7107f)</sub>
+<sub>`frag:defb59c2` · L264–266 · uses [`LocField`](04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

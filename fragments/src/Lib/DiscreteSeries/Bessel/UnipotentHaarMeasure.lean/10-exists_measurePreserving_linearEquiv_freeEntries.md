@@ -38,6 +38,7 @@ content_hash: bf330bcee74c
 
 **Depends on:**
 - [`UnipotentParams`, `isotropicCols`](../Basic.lean/08-G1-and-9-more.md#frag-7af6305b) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-d4bc1ae8) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`skewOfReal`](../../../General/LinearAlgebra/HermitianMatrices.lean/16-skewOfReal.md#frag-01255770) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
@@ -74,7 +75,7 @@ lemma exists_measurePreserving_linearEquiv_freeEntries :
       ∀ q : 𝔰.UnipotentParams, E q = freeEntries IsFreeEntry₀
         (𝔰.isotropicCols * (q.1 * 𝔰.definiteColsᴴ + skewOfReal q.2 * 𝔰.dualColsᴴ)) := by
 ```
-<sub>`frag:ff56b75a` · L375–387 · uses [`UnipotentParams`](../Basic.lean/08-G1-and-9-more.md#frag-7af6305b), [`IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-d4bc1ae8), [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36), [`isotropicCols`](../Basic.lean/08-G1-and-9-more.md#frag-7bb435d4), [`skewOfReal`](../../../General/LinearAlgebra/HermitianMatrices.lean/16-skewOfReal.md#frag-01255770)</sub>
+<sub>`frag:ff56b75a` · L375–387 · uses [`UnipotentParams`](../Basic.lean/08-G1-and-9-more.md#frag-7af6305b), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-d4bc1ae8), [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36), [`isotropicCols`](../Basic.lean/08-G1-and-9-more.md#frag-7bb435d4), [`skewOfReal`](../../../General/LinearAlgebra/HermitianMatrices.lean/16-skewOfReal.md#frag-01255770)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -135,7 +136,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨E₀.linearEquivOfInjective h_inj h_dim, HasGaussianIntegral.measurePreserving _ h_isometry,
     fun q ↦ rfl⟩
 ```
-<sub>`frag:28615884` · L389–429 · uses [`UnipotentParams`](../Basic.lean/08-G1-and-9-more.md#frag-7af6305b), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`skewOfReal`](../../../General/LinearAlgebra/HermitianMatrices.lean/16-skewOfReal.md#frag-01255770), [`IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-d4bc1ae8), [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36), [`isotropicCols`](../Basic.lean/08-G1-and-9-more.md#frag-7bb435d4), [`Shape.indexX₀`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) +3 more</sub>
+<sub>`frag:28615884` · L389–429 · uses [`UnipotentParams`](../Basic.lean/08-G1-and-9-more.md#frag-7af6305b), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`skewOfReal`](../../../General/LinearAlgebra/HermitianMatrices.lean/16-skewOfReal.md#frag-01255770), [`IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-d4bc1ae8), [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36), [`isotropicCols`](../Basic.lean/08-G1-and-9-more.md#frag-7bb435d4), [`Shape.indexX₀`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

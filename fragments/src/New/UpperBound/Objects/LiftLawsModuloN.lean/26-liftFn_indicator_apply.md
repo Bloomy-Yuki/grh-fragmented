@@ -37,8 +37,10 @@ content_hash: f44b86f679a4
 
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`reduction`](05-diagN-and-2-more.md#frag-b567c921)
+- [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825)
 - [`liftFn`](18-ramified-and-1-more.md#frag-957219e5)
 - [`mem_O_locProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/23-mem_O_locProd.md#frag-df9b73f1) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 
@@ -72,7 +74,7 @@ lemma liftFn_indicator_apply {p : Matrix n' n (P → ZMod N) → Prop} [Decidabl
   · simp [h_int, hQ h_int, fun i j ↦ mem_O_locProd.1 (h_int i j)]
   · rw [dite_eq_right h_int, ite_eq_right fun h ↦ h_int fun i j ↦ mem_O_locProd.2 (h.1 i j)]
 ```
-<sub>`frag:d614d23c` · L384–398 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`reduction`](05-diagN-and-2-more.md#frag-b567c921), [`liftFn`](18-ramified-and-1-more.md#frag-957219e5), [`mem_O_locProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/23-mem_O_locProd.md#frag-df9b73f1)</sub>
+<sub>`frag:d614d23c` · L384–398 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`reduction`](05-diagN-and-2-more.md#frag-b567c921), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`liftFn`](18-ramified-and-1-more.md#frag-957219e5), [`mem_O_locProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/23-mem_O_locProd.md#frag-df9b73f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

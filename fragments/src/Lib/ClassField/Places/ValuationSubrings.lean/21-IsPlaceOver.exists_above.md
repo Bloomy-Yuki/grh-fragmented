@@ -36,17 +36,24 @@ content_hash: bd77b4d87cad
 **Source:** [`src/Lib/ClassField/Places/ValuationSubrings.lean` L359–376](../../../../../../src/Lib/ClassField/Places/ValuationSubrings.lean#L359-L376) · **File overview:** [ValuationSubrings.lean](README.md)
 
 **Depends on:**
-- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_isPlaceOver_of_val_ne_one`](19-exists_isPlaceOver_of_val_ne_one.md#frag-edb6ab54)
+- [`isPlaceOver_below`](08-of_le_centrePrime-and-2-more.md#frag-6215b4ca)
 
 **Used by:**
+- [`New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040`](../../Avatar/LocalGlobalCompatibility.lean/05-New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040.md#frag-1e7446d3) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
 - [`ncard_above_mul_relIndex_eq_finrank`](../../Global/ArtinMap.lean/03-ncard_above_mul_relIndex_eq_finrank.md#frag-b331339c) · `src/Lib/ClassField/Global/ArtinMap.lean`
+- [`SplitPlaces.liftToSubgroup`](../../GreenbergWiles/SelmerLevels.lean/19-SplitPlaces.liftToSubgroup.md#frag-cba3fc81) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`New.GaloisRep.exists_isStepOfLocalChar`](../../Grunwald.lean/27-New.GaloisRep.exists_isStepOfLocalChar.md#frag-f19e2678) · `src/Lib/ClassField/Grunwald.lean`
 - [`IsPlaceOver.exists_smul`](22-IsPlaceOver.exists_smul.md#frag-2a9f5cf3)
+- [`artin_reciprocity_of_mem_component`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/14-artin_reciprocity_of_mem_component.md#frag-f3329d24) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`exists_notMem_placesDividing_isPlaceOver`](../../../Cyclotomic/OddSha.lean/07-exists_notMem_placesDividing_isPlaceOver.md#frag-1754a1c6) · `src/Lib/Cyclotomic/OddSha.lean`
+- [`apply_eq_zero_of_toAlgAut_eq_conj`](../../../Cyclotomic/OddSha.lean/12-apply_eq_zero_of_toAlgAut_eq_conj.md#frag-34af999a) · `src/Lib/Cyclotomic/OddSha.lean`
 - [`New.GaloisRep.sphericalCompat_of_odd`](../../../GaloisRep/Main/OddRank.lean/15-New.GaloisRep.sphericalCompat_of_odd.md#frag-b1e52741) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`inertiaGroup_le_range_toGalPlus`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/12-inertiaGroup_le_range_toGalPlus.md#frag-1c925ea0) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
+- [`ofGalPlus_mem_inertiaAbove`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/13-ofGalPlus_mem_inertiaAbove.md#frag-abd8747e) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 <!-- /frag:links -->
 
 <a id="frag-6847a7b2"></a>
@@ -68,7 +75,7 @@ over some prime `u` of `L` above `v`, for `Ω / L` algebraic. -/
 lemma IsPlaceOver.exists_above [Algebra.IsAlgebraic L Ω] :
     ∃ u : FinPlace L, IsPlaceOver A u ∧ u.below K = v := by
 ```
-<sub>`frag:6847a7b2` · L359–367 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620)</sub>
+<sub>`frag:6847a7b2` · L359–367 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +103,7 @@ TODO(agent): one line saying what this block is.
     exists_isPlaceOver_of_val_ne_one L h_ne h_val.ne
   exact ⟨u, hu, hu.isPlaceOver_below.unique h⟩
 ```
-<sub>`frag:0df489c4` · L369–376 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`exists_isPlaceOver_of_val_ne_one`](19-exists_isPlaceOver_of_val_ne_one.md#frag-edb6ab54)</sub>
+<sub>`frag:0df489c4` · L369–376 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`exists_isPlaceOver_of_val_ne_one`](19-exists_isPlaceOver_of_val_ne_one.md#frag-edb6ab54), [`isPlaceOver_below`](08-of_le_centrePrime-and-2-more.md#frag-6215b4ca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

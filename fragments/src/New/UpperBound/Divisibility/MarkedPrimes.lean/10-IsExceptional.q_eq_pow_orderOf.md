@@ -37,6 +37,8 @@ content_hash: 027bb01257d2
 
 **Depends on:**
 - [`IsExceptional`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-991a1b05) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -67,7 +69,7 @@ lemma IsExceptional.q_eq_pow_orderOf (h : D.IsExceptional p) {w : FinPlace D.E}
   rw [q_eq_pow_lcm_of_inert hw h.chiK_eq_neg_one,
     Nat.lcm_eq_left (D.m_even.two_dvd.trans h.m_dvd_orderOf)]
 ```
-<sub>`frag:05defff1` · L191–197 · uses [`IsExceptional`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-991a1b05), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`q_eq_pow_lcm_of_inert`](../../../Derivatives/Field/PrimeDecomposition.lean/53-q_eq_pow_lcm_of_inert-and-3-more.md#frag-eb3bd038), [`IsExceptional.chiK_eq_neg_one`](06-IsExceptional.chiK_eq_neg_one-and-3-more.md#frag-2b9e1b90), [`m_even`](../../../Reduction/Data/Magnitudes.lean/06-dvd_levelPrime_sub_one-and-2-more.md#frag-1bdd1401) +1 more</sub>
+<sub>`frag:05defff1` · L191–197 · uses [`IsExceptional`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-991a1b05), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`q_eq_pow_lcm_of_inert`](../../../Derivatives/Field/PrimeDecomposition.lean/53-q_eq_pow_lcm_of_inert-and-3-more.md#frag-eb3bd038) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

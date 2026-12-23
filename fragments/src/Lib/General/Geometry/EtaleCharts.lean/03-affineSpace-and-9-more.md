@@ -69,6 +69,9 @@ content_hash: 95744cdff785
 - [`jouanolouRel`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/06-jouanolouRel.md#frag-a2ada371) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`exists_jouanolouRel_of_unimodular`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/07-exists_jouanolouRel_of_unimodular.md#frag-2ed3895d) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`instance : Module c.baseAlg (hodgeCoeff.obj c)`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/08-instance-Module-c.baseAlg-hodgeCoeff.obj-c.md#frag-dad35fb4) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`detCochain`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/09-detCochain.md#frag-72e5ac9a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`detCocycle`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/11-detCocycle.md#frag-c8a37e1a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`pi_comp_detCocycle`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/12-pi_comp_detCocycle.md#frag-32bb4b8e) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`volumeForm`, `symbolClass`, `IsInducedByCoords`, `unimodularLocus`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/13-volumeForm-and-3-more.md#frag-8724c02a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`smul_grothendieckSymbol_eq_fractionClass`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/18-smul_grothendieckSymbol_eq_fractionClass.md#frag-5322a0ce) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`symbolClass_one`](../../../Cohomology/Hodge/GrothendieckSymbol.lean/23-symbolClass_one.md#frag-62ade685) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
@@ -288,7 +291,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 abbrev structureMap : of k k ⟶ A := ofHom (Algebra.ofId k A)
 ```
-<sub>`frag:f9a36040` · L103–105</sub>
+<sub>`frag:f9a36040` · L103–105 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -361,7 +364,7 @@ from s. -/
 def offPoints (s : Set (X.obj (of k k))) : Subfunctor X :=
   fieldLocus (X := X) fun K x ↦ ¬ComesFromPoints s K x
 ```
-<sub>`frag:b7bcdc58` · L121–124 · uses [`fieldLocus`](#frag-a4ba191c), [`ComesFromPoints`](#frag-d02607d4)</sub>
+<sub>`frag:b7bcdc58` · L121–124 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`fieldLocus`](#frag-a4ba191c), [`ComesFromPoints`](#frag-d02607d4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

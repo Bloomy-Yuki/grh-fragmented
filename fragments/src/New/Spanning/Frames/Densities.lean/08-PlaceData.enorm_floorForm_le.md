@@ -37,7 +37,10 @@ content_hash: 7ad963e9244f
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`PlaceData.floorForm`, `PlaceData.headDensity`, `PlaceData.formIntegrandL1Norm`, `PlaceData.formIntegrand`](02-PlaceData.headDensity-and-9-more.md#frag-81fc16b1)
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`groupMeasure`, `partialGroupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f) · `src/New/Spanning/Frames/Levels.lean`
 
 **Used by:**
@@ -45,6 +48,7 @@ content_hash: 7ad963e9244f
 - [`IsCutBessel.norm_floorForm_zero_le`](../RealBandLimits.lean/22-IsCutBessel.norm_floorForm_zero_le.md#frag-1e88ceaa) · `src/New/Spanning/Frames/RealBandLimits.lean`
 - [`floorForm_eq_zero_of_lt`](../RealShells.lean/13-floorForm_eq_zero_of_lt.md#frag-88612d8a) · `src/New/Spanning/Frames/RealShells.lean`
 - [`norm_floorForm_le`](../RealShells.lean/25-norm_floorForm_le.md#frag-c19f8cf1) · `src/New/Spanning/Frames/RealShells.lean`
+- [`IsFillingData.norm_floorForm_div_massRatio_le`](../../MainTerm/FiniteSieveSystem.lean/05-IsFillingData.norm_floorForm_div_massRatio_le.md#frag-0632b992) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
 <!-- /frag:links -->
 
 <a id="frag-65ce3322"></a>
@@ -65,7 +69,7 @@ theorem PlaceData.enorm_floorForm_le (ω : T.G → ℂ) :
     ‖F.floorForm j p q W ω‖ₑ ≤
       F.headDensity j p q * ∫⁻ x : T.G, F.formIntegrandL1Norm j p q W x ω ∂F.groupMeasure := by
 ```
-<sub>`frag:65ce3322` · L210–217 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`PlaceData.floorForm`](02-PlaceData.headDensity-and-9-more.md#frag-81fc16b1), [`PlaceData.headDensity`](02-PlaceData.headDensity-and-9-more.md#frag-bf934ad1), [`PlaceData.formIntegrandL1Norm`](02-PlaceData.headDensity-and-9-more.md#frag-c5c82d4d), [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f)</sub>
+<sub>`frag:65ce3322` · L210–217 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData.floorForm`](02-PlaceData.headDensity-and-9-more.md#frag-81fc16b1), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`PlaceData.headDensity`](02-PlaceData.headDensity-and-9-more.md#frag-bf934ad1), [`PlaceData.formIntegrandL1Norm`](02-PlaceData.headDensity-and-9-more.md#frag-c5c82d4d), [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +98,7 @@ TODO(agent): one line saying what this block is.
   rw [floorForm, enorm_mul]
   exact mul_le_mul' h_density h_integral
 ```
-<sub>`frag:e15c6e17` · L219–227 · uses [`PlaceData.headDensity`](02-PlaceData.headDensity-and-9-more.md#frag-bf934ad1), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`PlaceData.formIntegrand`](02-PlaceData.headDensity-and-9-more.md#frag-a20677fe), [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f), [`partialGroupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-cf4bff32), [`PlaceData.formIntegrandL1Norm`](02-PlaceData.headDensity-and-9-more.md#frag-c5c82d4d), [`PlaceData.floorForm`](02-PlaceData.headDensity-and-9-more.md#frag-81fc16b1)</sub>
+<sub>`frag:e15c6e17` · L219–227 · uses [`PlaceData.headDensity`](02-PlaceData.headDensity-and-9-more.md#frag-bf934ad1), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`PlaceData.formIntegrand`](02-PlaceData.headDensity-and-9-more.md#frag-a20677fe), [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f), [`partialGroupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-cf4bff32) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

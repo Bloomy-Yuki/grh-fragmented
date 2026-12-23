@@ -50,13 +50,16 @@ content_hash: 7bf9dcbd173f
 - [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`quotientPair`](../Moduli.lean/16-quotientPair.md#frag-432aade4) · `src/New/Determinant/Chain/Moduli.lean`
 - [`exists_squareLaw_triangleTransposedLift`](07-exists_squareLaw_triangleTransposedLift.md#frag-7b131f6b)
+- [`CriticalPair.isTameFor_inv_mul_pow`](../Moduli.lean/25-CriticalPair.isTameFor_inv_mul_pow.md#frag-c26d790e) · `src/New/Determinant/Chain/Moduli.lean`
 - [`isRamified_quotientPair`](../Moduli.lean/17-quotientPair_character-and-1-more.md#frag-9d9eea6c) · `src/New/Determinant/Chain/Moduli.lean`
 - [`triangleExponent`, `triangleTwist`, `triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-6b44cb3c) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`triangleLift_eq_triangleDatumLift`, `triangleTransposedLift_eq_sum`](../TriangleLifts.lean/30-triangleLift_eq_triangleDatumLift-and-2-more.md#frag-9828b83d) · `src/New/Determinant/Chain/TriangleLifts.lean`
 - [`lRatioProd`](../Moduli.lean/03-lRatioProd.md#frag-aa5e4413) · `src/New/Determinant/Chain/Moduli.lean`
+- [`CriticalPair.hasAbsUpToNormPower_of_norm_sq_eq_lValueProd`](../Moduli.lean/12-CriticalPair.hasAbsUpToNormPower_of_norm_sq_eq_lValueProd.md#frag-3bef29e8) · `src/New/Determinant/Chain/Moduli.lean`
 - [`lValueProd`](../../../../Lib/SiegelWeil/Tower/FiniteTateIntegral.lean/02-lValueProd-and-2-more.md#frag-579e9da0) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
 - [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543) · `src/New/UpperBound/Objects/Rows.lean`
+- [`SquareLaw.sum_eq_nextDatum`](../SquareLaw.lean/09-SquareLaw.sum_eq_nextDatum.md#frag-55386219) · `src/New/Determinant/Chain/SquareLaw.lean`
 
 **Used by:**
 - [`exists_isTriangle`](19-exists_isTriangle.md#frag-accd21eb)
@@ -148,7 +151,7 @@ TODO(agent): one line saying what this block is.
           hc_norm ϑ
     rw [RCLike.norm_conj, norm_div, div_pow, h_norm, div_mul_eq_mul_div]
 ```
-<sub>`frag:24db30af` · L229–261 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`quotientPair`](../Moduli.lean/16-quotientPair.md#frag-432aade4), [`exists_squareLaw_triangleTransposedLift`](07-exists_squareLaw_triangleTransposedLift.md#frag-7b131f6b), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`isRamified_quotientPair`](../Moduli.lean/17-quotientPair_character-and-1-more.md#frag-9d9eea6c), [`triangleExponent`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-6b44cb3c), [`triangleTwist`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-68f51195) +12 more</sub>
+<sub>`frag:24db30af` · L229–261 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`quotientPair`](../Moduli.lean/16-quotientPair.md#frag-432aade4), [`exists_squareLaw_triangleTransposedLift`](07-exists_squareLaw_triangleTransposedLift.md#frag-7b131f6b), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`CriticalPair.isTameFor_inv_mul_pow`](../Moduli.lean/25-CriticalPair.isTameFor_inv_mul_pow.md#frag-c26d790e), [`isRamified_quotientPair`](../Moduli.lean/17-quotientPair_character-and-1-more.md#frag-9d9eea6c), [`triangleExponent`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-6b44cb3c) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -43,6 +43,7 @@ content_hash: 2a735ca36f94
 - [`_root_.New.Variety.HasProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/36-_root_.New.Variety.HasProjEmbedding.md#frag-53144584) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`hodgeTateMap`](../../../PadicComparison/HodgeTate/Map.lean/16-hodgeTateMap.md#frag-6a86489d) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`pointClass`](../../Hodge/GrothendieckSymbol.lean/43-IsPointSum-and-1-more.md#frag-8f89598a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`New.Variety.exists_map_separating_class`](19-New.Variety.exists_map_separating_class.md#frag-f81e65ec)
 - [`HodgeH.map`](../../Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-38512370) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
     simp [← h_sum, ← hodgeTateMap_map, h_zero]
   exact h_ne ((hodgeTateMap_map ..).trans h_pull)
 ```
-<sub>`frag:08da7e1a` · L667–679 · uses [`New.Variety.exists_map_separating_class`](19-New.Variety.exists_map_separating_class.md#frag-f81e65ec), [`HodgeH.map`](../../Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-38512370), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`pointClass`](../../Hodge/GrothendieckSymbol.lean/43-IsPointSum-and-1-more.md#frag-8f89598a), [`PairH.map`](../../../PadicComparison/HodgeTate/Map.lean/17-PairH.map.md#frag-4f4f19f5), [`hodgeTateMap`](../../../PadicComparison/HodgeTate/Map.lean/16-hodgeTateMap.md#frag-6a86489d), [`hodgeTateMap_map`](../../../PadicComparison/HodgeTate/Map.lean/20-hodgeTateMap_map.md#frag-549c3870)</sub>
+<sub>`frag:08da7e1a` · L667–679 · uses [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf), [`New.Variety.exists_map_separating_class`](19-New.Variety.exists_map_separating_class.md#frag-f81e65ec), [`HodgeH.map`](../../Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-38512370), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`pointClass`](../../Hodge/GrothendieckSymbol.lean/43-IsPointSum-and-1-more.md#frag-8f89598a), [`PairH.map`](../../../PadicComparison/HodgeTate/Map.lean/17-PairH.map.md#frag-4f4f19f5), [`hodgeTateMap`](../../../PadicComparison/HodgeTate/Map.lean/16-hodgeTateMap.md#frag-6a86489d), [`hodgeTateMap_map`](../../../PadicComparison/HodgeTate/Map.lean/20-hodgeTateMap_map.md#frag-549c3870)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

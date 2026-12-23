@@ -48,7 +48,8 @@ content_hash: afc44580cb52
 - [`divStar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/04-divStar.md#frag-514bfe12) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`divStarClass_surjective`](06-divStarClass_surjective.md#frag-a2731ee3)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_groupRingEval_eq_of_isIntegralMeasure`](../LValueSystems.lean/10-exists_groupRingEval_eq_of_isIntegralMeasure.md#frag-eced120c) · `src/New/Congruences/Selmer/LValueSystems.lean`
 <!-- /frag:links -->
 
 <a id="frag-5ded41b1"></a>

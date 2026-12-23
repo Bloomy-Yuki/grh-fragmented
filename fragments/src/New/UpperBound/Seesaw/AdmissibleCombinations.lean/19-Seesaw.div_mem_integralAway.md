@@ -38,6 +38,7 @@ content_hash: b1d4b81825fe
 **Depends on:**
 - [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`integralAway`](04-integralAway.md#frag-8afa2ddf)
+- [`_root_.Nat.Coprime.norm_natCast_eq_one`](../../../../Lib/General/Algebra/AdicCompletion.lean/09-_root_.Nat.Coprime.norm_natCast_eq_one.md#frag-21241522) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
 - [`exists_isIntegralMeasure_norm_sq_detPeriod`](../../../Congruences/Selmer/ClassSums.lean/09-exists_isIntegralMeasure_norm_sq_detPeriod.md#frag-55861ca8) · `src/New/Congruences/Selmer/ClassSums.lean`
@@ -93,7 +94,7 @@ TODO(agent): one line saying what this block is.
     simpa [hl.norm_natCast_eq_one] using congrArg (fun a : ℕ ↦ ‖(a : ℂ_[l])‖) hm
   by_cases hc : c = 0 <;> simp [h_norm, hc, IsUltrametricDist.norm_natCast_le_one]
 ```
-<sub>`frag:147664ac` · L460–466</sub>
+<sub>`frag:147664ac` · L460–466 · uses [`_root_.Nat.Coprime.norm_natCast_eq_one`](../../../../Lib/General/Algebra/AdicCompletion.lean/09-_root_.Nat.Coprime.norm_natCast_eq_one.md#frag-21241522)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

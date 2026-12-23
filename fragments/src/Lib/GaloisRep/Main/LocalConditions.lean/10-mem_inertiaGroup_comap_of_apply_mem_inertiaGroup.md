@@ -37,7 +37,7 @@ content_hash: 86c39847ad9f
 **Source:** [`src/Lib/GaloisRep/Main/LocalConditions.lean` L273–287](../../../../../../src/Lib/GaloisRep/Main/LocalConditions.lean#L273-L287) · **File overview:** [LocalConditions.lean](README.md)
 
 **Depends on:**
-- [`Ω`, `decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`Ω`, `ClosurePlace`, `decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`apply_mem_decompGroup_iff`](09-Matrix.eq_zero_of_mulVec_eq_zero_of_mul_eq_one-and-1-more.md#frag-843ef4d4)
 - [`comap_apply_lt_one_iff`](../../../ClassField/Places/GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-e09b1d08) · `src/Lib/ClassField/Places/GaloisDefs.lean`
@@ -61,7 +61,7 @@ private lemma mem_inertiaGroup_comap_of_apply_mem_inertiaGroup
     (hφ : ∀ (g : Gal(Ω/E')) (x : Ω), φ g (c x) = c (g x)) {g : Gal(Ω/E')}
     (hg : φ g ∈ inertiaGroup Gal(Ω/E) A) : g ∈ inertiaGroup Gal(Ω/E') (A.comap c.toRingHom) := by
 ```
-<sub>`frag:398f8ac5` · L273–277 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8)</sub>
+<sub>`frag:398f8ac5` · L273–277 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +90,7 @@ TODO(agent): one line saying what this block is.
   rw [← h_eq]
   exact hg_small (c x) ((A.valuation_le_one_iff (c x)).mpr hx_mem)
 ```
-<sub>`frag:e4e65d0e` · L279–287 · uses [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`apply_mem_decompGroup_iff`](09-Matrix.eq_zero_of_mulVec_eq_zero_of_mul_eq_one-and-1-more.md#frag-843ef4d4), [`comap_apply_lt_one_iff`](../../../ClassField/Places/GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-e09b1d08)</sub>
+<sub>`frag:e4e65d0e` · L279–287 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`apply_mem_decompGroup_iff`](09-Matrix.eq_zero_of_mulVec_eq_zero_of_mul_eq_one-and-1-more.md#frag-843ef4d4), [`comap_apply_lt_one_iff`](../../../ClassField/Places/GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-e09b1d08)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

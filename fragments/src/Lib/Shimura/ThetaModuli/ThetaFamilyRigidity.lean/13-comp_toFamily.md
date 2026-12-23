@@ -37,13 +37,17 @@ content_hash: 5310c792d087
 **Source:** [`src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean` L257–258](../../../../../../src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean#L257-L258) · **File overview:** [ThetaFamilyRigidity.lean](README.md)
 
 **Depends on:**
-- [`schemeMap`](12-IsPullbackAlong-and-1-more.md#frag-ac16edf1)
-- [`toFamily`](03-ThetaObject-and-2-more.md#frag-285c99f5)
+- [`schemeMap`, `IsPullbackAlong`](12-IsPullbackAlong-and-1-more.md#frag-ac16edf1)
+- [`ThetaObject`, `toFamily`](03-ThetaObject-and-2-more.md#frag-86d716ff)
+- [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8)
 
 **Used by:**
+- [`New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup`](../../CongruenceRelation/HeckeNeighbours.lean/35-New.Variety.UniversalFamily.exists_ne_bot_factorsThrough_sup.md#frag-671612ba) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`drinfeld_lift`](../../Deformation/TangentBound.lean/06-drinfeld_lift.md#frag-b5f56e69) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`eq_zero_of_forall_snd_logarithm_eq_zero`](../../Deformation/TangentBound.lean/19-eq_zero_of_forall_snd_logarithm_eq_zero.md#frag-6491eabe) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`point_surjective`](../../IntegralModel/BallImmersion.lean/11-point_surjective.md#frag-beb3210e) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 - [`isGroupBaseChange`](14-isGroupBaseChange.md#frag-1b2a6899)
 - [`lineBundle_eq_pull`](15-lineBundle_eq_pull-and-1-more.md#frag-b9e3905c)
 - [`levelPoints_eq_pullSection`](16-levelPoints_eq_pullSection.md#frag-973bfa59)
@@ -61,7 +65,7 @@ content_hash: 5310c792d087
 lemma comp_toFamily : h.schemeMap.left ≫ x.toFamily.left = x'.toFamily.left :=
   x.isGroupBaseChange.isPullback.lift_fst _ _ _
 ```
-<sub>`frag:0bcbec01` · L257–258 · uses [`schemeMap`](12-IsPullbackAlong-and-1-more.md#frag-ac16edf1), [`toFamily`](03-ThetaObject-and-2-more.md#frag-285c99f5), [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8)</sub>
+<sub>`frag:0bcbec01` · L257–258 · uses [`schemeMap`](12-IsPullbackAlong-and-1-more.md#frag-ac16edf1), [`IsPullbackAlong`](12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`toFamily`](03-ThetaObject-and-2-more.md#frag-285c99f5), [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

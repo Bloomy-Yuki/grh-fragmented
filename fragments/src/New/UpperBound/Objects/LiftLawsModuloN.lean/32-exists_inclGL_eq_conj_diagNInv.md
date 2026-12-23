@@ -39,7 +39,9 @@ content_hash: 836baa1030b6
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`mirabolic`](16-mirabolic.md#frag-2e5ddc43)
+- [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825)
 - [`reductionGL`, `inclGL`](09-inclGL-and-2-more.md#frag-c55ebe90)
 - [`lastBasisVector`, `diagNInv`](11-diagNInv-and-2-more.md#frag-1a360044)
 - [`lastRowDatum`](20-lastRowDatum-and-5-more.md#frag-3729bd76)
@@ -70,7 +72,7 @@ lemma exists_inclGL_eq_conj_diagNInv {g : GL (n ⊕ Unit) (LocProd P)} (hg : g �
       (Λ.reductionGL k).val (.inr ()) = lastBasisVector ∧
       inclGL k = Λ.diagNInv⁻¹ * g * Λ.diagNInv := by
 ```
-<sub>`frag:471b5dbf` · L483–490 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`mirabolic`](16-mirabolic.md#frag-2e5ddc43), [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90), [`lastBasisVector`](11-diagNInv-and-2-more.md#frag-1a360044), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932), [`diagNInv`](11-diagNInv-and-2-more.md#frag-c23d2649)</sub>
+<sub>`frag:471b5dbf` · L483–490 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`mirabolic`](16-mirabolic.md#frag-2e5ddc43), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90), [`lastBasisVector`](11-diagNInv-and-2-more.md#frag-1a360044), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +102,7 @@ TODO(agent): one line saying what this block is.
     (f := fun T ↦ if T (.inr ()) = lastBasisVector then 1 else 0) (h_conj hg) h_conj_inv
   exact ⟨k, by simpa using hk_row, hk⟩
 ```
-<sub>`frag:dfd158e6` · L492–501 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`mirabolic`](16-mirabolic.md#frag-2e5ddc43), [`lastRowDatum`](20-lastRowDatum-and-5-more.md#frag-3729bd76), [`diagNInv`](11-diagNInv-and-2-more.md#frag-c23d2649), [`lastRowDatum_conj_diagNInv`](29-lastRowDatum_conj_diagNInv.md#frag-5b6a5df1), [`directDatum_ne_zero_of_mem_mirabolic`](31-directDatum_ne_zero_of_mem_mirabolic.md#frag-370d992f), [`exists_inclGL_eq`](30-exists_inclGL_eq.md#frag-d8497f56), [`lastBasisVector`](11-diagNInv-and-2-more.md#frag-1a360044)</sub>
+<sub>`frag:dfd158e6` · L492–501 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`mirabolic`](16-mirabolic.md#frag-2e5ddc43), [`lastRowDatum`](20-lastRowDatum-and-5-more.md#frag-3729bd76), [`diagNInv`](11-diagNInv-and-2-more.md#frag-c23d2649), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`lastRowDatum_conj_diagNInv`](29-lastRowDatum_conj_diagNInv.md#frag-5b6a5df1), [`directDatum_ne_zero_of_mem_mirabolic`](31-directDatum_ne_zero_of_mem_mirabolic.md#frag-370d992f) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,16 +38,18 @@ content_hash: 0d9d91f2076d
 
 **Depends on:**
 - [`IsGoodOver`](02-IsGoodOver.md#frag-c454b926)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177)
 - [`IsGenericParameter`](21-IsGenericParameter.md#frag-5854b76d)
+- [`ThetaClosure`, `complexPoint`](11-ThetaClosure-and-3-more.md#frag-79c1f197)
 - [`New.IsDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-031506d2) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
-- [`complexPoint`](11-ThetaClosure-and-3-more.md#frag-84c36e5d)
 - [`ModuliPoint.exists_finite_analyticFamily_isLevelIso`](../../IntegralModel/BallImmersion.lean/06-ModuliPoint.exists_finite_analyticFamily_isLevelIso.md#frag-c702bd2a) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 - [`exists_generic_member`](../../../General/Geometry/GaloisCovers.lean/10-exists_generic_member.md#frag-befc20cd) · `src/Lib/General/Geometry/GaloisCovers.lean`
 - [`holomorphicAt_complexPoint`](18-holomorphicAt_complexPoint.md#frag-b5c1d358)
 - [`point_eq_of_isLevelIso`](20-point_eq_of_isLevelIso.md#frag-93868f8b)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`nonempty_universalFamily`](24-nonempty_universalFamily.md#frag-176e0748)
 <!-- /frag:links -->
 
 <a id="frag-2c4acfcc"></a>
@@ -66,7 +68,7 @@ lemma exists_finite_isDenseFamily (hR_good : IsGoodOver D R) :
       (∀ i : ι, C.IsGenericParameter (a i).fst (a i).snd) ∧
       IsDenseFamily fun i : ι ↦ C.complexPoint (a i) := by
 ```
-<sub>`frag:2c4acfcc` · L478–483 · uses [`IsGoodOver`](02-IsGoodOver.md#frag-c454b926), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`IsGenericParameter`](21-IsGenericParameter.md#frag-5854b76d), [`New.IsDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-031506d2), [`complexPoint`](11-ThetaClosure-and-3-more.md#frag-84c36e5d)</sub>
+<sub>`frag:2c4acfcc` · L478–483 · uses [`IsGoodOver`](02-IsGoodOver.md#frag-c454b926), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`IsGenericParameter`](21-IsGenericParameter.md#frag-5854b76d), [`ThetaClosure`](11-ThetaClosure-and-3-more.md#frag-79c1f197), [`New.IsDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-031506d2), [`complexPoint`](11-ThetaClosure-and-3-more.md#frag-84c36e5d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +100,7 @@ TODO(agent): one line saying what this block is.
     C.point_eq_of_isLevelIso M hR_good (z := z) ⟨h_iso.mem_level, h_iso.reflection_eq, nofun⟩
   simpa [h_pt] using closure_mono (by simp) (h_generic i _ ha.1).mem_closure
 ```
-<sub>`frag:0458fe0a` · L485–496 · uses [`ModuliPoint.exists_finite_analyticFamily_isLevelIso`](../../IntegralModel/BallImmersion.lean/06-ModuliPoint.exists_finite_analyticFamily_isLevelIso.md#frag-c702bd2a), [`exists_generic_member`](../../../General/Geometry/GaloisCovers.lean/10-exists_generic_member.md#frag-befc20cd), [`holomorphicAt_complexPoint`](18-holomorphicAt_complexPoint.md#frag-b5c1d358), [`point_eq_of_isLevelIso`](20-point_eq_of_isLevelIso.md#frag-93868f8b)</sub>
+<sub>`frag:0458fe0a` · L485–496 · uses [`ModuliPoint.exists_finite_analyticFamily_isLevelIso`](../../IntegralModel/BallImmersion.lean/06-ModuliPoint.exists_finite_analyticFamily_isLevelIso.md#frag-c702bd2a), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`exists_generic_member`](../../../General/Geometry/GaloisCovers.lean/10-exists_generic_member.md#frag-befc20cd), [`ThetaClosure`](11-ThetaClosure-and-3-more.md#frag-79c1f197), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`holomorphicAt_complexPoint`](18-holomorphicAt_complexPoint.md#frag-b5c1d358), [`point_eq_of_isLevelIso`](20-point_eq_of_isLevelIso.md#frag-93868f8b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

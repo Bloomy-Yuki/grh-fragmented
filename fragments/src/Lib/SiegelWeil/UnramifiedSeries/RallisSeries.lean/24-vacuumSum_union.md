@@ -38,6 +38,7 @@ content_hash: ca7d94f42184
 **Depends on:**
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsUnramifiedOn`](../VacuumCoefficients.lean/05-IsUnramifiedOn.md#frag-27374788) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`vacuumSum`](20-vacuumSum.md#frag-c1347779)
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`rallisSeries`](../VacuumCoefficients.lean/10-rallisSeries.md#frag-b169a956) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
@@ -70,7 +71,7 @@ lemma vacuumSum_union {A₁ A₂ : Set (FinPlace E)} (h_rank : 2 * card n < card
     rallisSeries_union h_rank h_disj hb ⟨1, by simp [one]⟩ fun _ _ _ ↦ rfl
   simpa only [one, rallisSeries_const, mul_one] using congrFun h_series 1
 ```
-<sub>`frag:758e5b80` · L595–606 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsUnramifiedOn`](../VacuumCoefficients.lean/05-IsUnramifiedOn.md#frag-27374788), [`vacuumSum`](20-vacuumSum.md#frag-c1347779), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`rallisSeries`](../VacuumCoefficients.lean/10-rallisSeries.md#frag-b169a956), [`rallisSeries_union`](15-rallisSeries_union.md#frag-837d2eac), [`rallisSeries_const`](21-rallisSeries_const-and-2-more.md#frag-55e93fa8)</sub>
+<sub>`frag:758e5b80` · L595–606 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsUnramifiedOn`](../VacuumCoefficients.lean/05-IsUnramifiedOn.md#frag-27374788), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`vacuumSum`](20-vacuumSum.md#frag-c1347779), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`rallisSeries`](../VacuumCoefficients.lean/10-rallisSeries.md#frag-b169a956), [`rallisSeries_union`](15-rallisSeries_union.md#frag-837d2eac), [`rallisSeries_const`](21-rallisSeries_const-and-2-more.md#frag-55e93fa8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

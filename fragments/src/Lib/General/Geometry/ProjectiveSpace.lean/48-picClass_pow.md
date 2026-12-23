@@ -37,11 +37,13 @@ content_hash: 6513f543f3e3
 
 **Depends on:**
 - [`pow`](43-pow.md#frag-336ab386)
+- [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`LineBundle.picClass`](../LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
 - [`picClass_pull_absFrobenius`](../SerreTheorem.lean/06-picClass_pull_absFrobenius.md#frag-33aa8755) · `src/Lib/General/Geometry/SerreTheorem.lean`
 - [`Variety.locallyQuasiFinite_of_pull_picClass`](../../../Shimura/AbelianScheme/Pairings.lean/02-Variety.locallyQuasiFinite_of_pull_picClass.md#frag-ad30aa4d) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
+- [`apply_mem_of_forall_apply_sectionLift_mem`](../../../Shimura/IntegralModel/UniversalFamily.lean/08-apply_mem_of_forall_apply_sectionLift_mem.md#frag-5e793292) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 <!-- /frag:links -->
 
 <a id="frag-582de75d"></a>
@@ -56,7 +58,7 @@ content_hash: 6513f543f3e3
 @[simp]
 lemma picClass_pow : (L.pow m).picClass = m • L.picClass := by simp [pow]
 ```
-<sub>`frag:582de75d` · L933–934 · uses [`pow`](43-pow.md#frag-336ab386), [`LineBundle.picClass`](../LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b)</sub>
+<sub>`frag:582de75d` · L933–934 · uses [`pow`](43-pow.md#frag-336ab386), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`LineBundle.picClass`](../LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

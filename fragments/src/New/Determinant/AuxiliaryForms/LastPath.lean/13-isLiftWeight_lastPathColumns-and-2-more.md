@@ -41,6 +41,8 @@ content_hash: 050ea2f9dbe5
 **Depends on:**
 - [`IsLiftWeight`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/04-IsLiftWeight.md#frag-55b1a6c5) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 - [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`lastPathColumns`, `lastPathDetExp`](12-lastPathColumns-and-1-more.md#frag-95648e61)
 - [`gridWeight`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-c1d07811) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`exists_isLiftWeight_isHCParam`](11-exists_isLiftWeight_isHCParam.md#frag-afa1694f)
@@ -80,7 +82,7 @@ lemma isLiftWeight_lastPathColumns :
   obtain ⟨h_lift, -, -⟩ := (D.exists_isLiftWeight_isHCParam z).choose_spec.choose_spec
   exact h_lift j
 ```
-<sub>`frag:7945d200` · L438–444 · uses [`IsLiftWeight`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/04-IsLiftWeight.md#frag-55b1a6c5), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`lastPathColumns`](12-lastPathColumns-and-1-more.md#frag-95648e61), [`gridWeight`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-c1d07811), [`lastPathDetExp`](12-lastPathColumns-and-1-more.md#frag-890fe484), [`exists_isLiftWeight_isHCParam`](11-exists_isLiftWeight_isHCParam.md#frag-afa1694f)</sub>
+<sub>`frag:7945d200` · L438–444 · uses [`IsLiftWeight`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/04-IsLiftWeight.md#frag-55b1a6c5), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`lastPathColumns`](12-lastPathColumns-and-1-more.md#frag-95648e61), [`gridWeight`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-c1d07811), [`lastPathDetExp`](12-lastPathColumns-and-1-more.md#frag-890fe484), [`exists_isLiftWeight_isHCParam`](11-exists_isLiftWeight_isHCParam.md#frag-afa1694f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +108,7 @@ lemma gridWeight_eq_lastPathDetExp :
   obtain ⟨-, h_next, -⟩ := (D.exists_isLiftWeight_isHCParam z).choose_spec.choose_spec
   exact h_next j
 ```
-<sub>`frag:4711c2f9` · L447–452 · uses [`gridWeight`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-c1d07811), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`lastPathDetExp`](12-lastPathColumns-and-1-more.md#frag-890fe484), [`exists_isLiftWeight_isHCParam`](11-exists_isLiftWeight_isHCParam.md#frag-afa1694f)</sub>
+<sub>`frag:4711c2f9` · L447–452 · uses [`gridWeight`](../../../UpperBound/Objects/Parameters.lean/10-signsY-and-3-more.md#frag-c1d07811), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`lastPathDetExp`](12-lastPathColumns-and-1-more.md#frag-890fe484), [`exists_isLiftWeight_isHCParam`](11-exists_isLiftWeight_isHCParam.md#frag-afa1694f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -132,7 +134,7 @@ lemma isHCParam_lastPathColumns {j : ℕ} (hj : j ≤ D.m) :
   obtain ⟨-, -, h_param⟩ := (D.exists_isLiftWeight_isHCParam z).choose_spec.choose_spec
   exact h_param j hj
 ```
-<sub>`frag:e3b15734` · L455–460 · uses [`IsHCParam`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`lastPathColumns`](12-lastPathColumns-and-1-more.md#frag-95648e61), [`lastPathDetExp`](12-lastPathColumns-and-1-more.md#frag-890fe484), [`gridParam`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-bf5af8b1), [`exists_isLiftWeight_isHCParam`](11-exists_isLiftWeight_isHCParam.md#frag-afa1694f)</sub>
+<sub>`frag:e3b15734` · L455–460 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsHCParam`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`lastPathColumns`](12-lastPathColumns-and-1-more.md#frag-95648e61), [`lastPathDetExp`](12-lastPathColumns-and-1-more.md#frag-890fe484), [`gridParam`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-bf5af8b1), [`exists_isLiftWeight_isHCParam`](11-exists_isLiftWeight_isHCParam.md#frag-afa1694f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

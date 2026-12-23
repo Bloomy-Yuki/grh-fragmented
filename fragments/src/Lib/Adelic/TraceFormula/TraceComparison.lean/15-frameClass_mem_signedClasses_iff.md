@@ -38,6 +38,7 @@ content_hash: 80e7c2f73ae2
 
 **Depends on:**
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsEllipticSimilitude`](../ChangingSigns.lean/04-IsEllipticSimilitude.md#frag-0f95bc1d) · `src/Lib/Adelic/TraceFormula/ChangingSigns.lean`
 - [`frameClass`](../OrbitalUnfolding.lean/03-FrameClass-and-1-more.md#frag-7e8b20a0) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`xFin`](../../Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
@@ -73,7 +74,7 @@ lemma frameClass_mem_signedClasses_iff {γ : U V.J} (hγ : IsEllipticSimilitude 
         (V.J.map (Φ w) * aeval ((γ : GL n E).val.map (Φ w)) (Lagrange.interpolate univ
           (numberedRoots (Φ w) (γ : GL n E).val.charpoly) fun i : n ↦ (ε w i : ℂ))).PosDef := by
 ```
-<sub>`frag:25d0b06e` · L523–531 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`IsEllipticSimilitude`](../ChangingSigns.lean/04-IsEllipticSimilitude.md#frag-0f95bc1d), [`frameClass`](../OrbitalUnfolding.lean/03-FrameClass-and-1-more.md#frag-7e8b20a0), [`xFin`](../../Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`signedClasses`](../OrbitalUnfolding.lean/05-signedClasses-and-3-more.md#frag-fb9f791c), [`numberedRoots`](../../../Shimura/HeckeTower/HeckeData.lean/15-numberedRoots.md#frag-485b1741)</sub>
+<sub>`frag:25d0b06e` · L523–531 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsEllipticSimilitude`](../ChangingSigns.lean/04-IsEllipticSimilitude.md#frag-0f95bc1d), [`frameClass`](../OrbitalUnfolding.lean/03-FrameClass-and-1-more.md#frag-7e8b20a0), [`xFin`](../../Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`signedClasses`](../OrbitalUnfolding.lean/05-signedClasses-and-3-more.md#frag-fb9f791c), [`numberedRoots`](../../../Shimura/HeckeTower/HeckeData.lean/15-numberedRoots.md#frag-485b1741)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +109,7 @@ TODO(agent): one line saying what this block is.
     ← aeval_semiconj h_conj, ← h_poly, ← mul_assoc, ← mul_assoc, ← h_form]
   exact h_pos w
 ```
-<sub>`frag:455b82ca` · L533–547 · uses [`xFin`](../../Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`gram_xFin`](../../../Weil/Periods/Grading.lean/43-gram_xFin.md#frag-ba9c5126), [`toFinGL`](../../../Shimura/Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`frameClass_eq_iff`](../OrbitalUnfolding.lean/04-frameClass_eq_iff.md#frag-1c432401), [`mem_U_one_iff_gram_eq`](../OrbitalUnfolding.lean/06-mem_U_one_iff_gram_eq.md#frag-106f0a6f), [`map_conjTranspose_mul_mul`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-e0ecec14), [`aeval_semiconj`](../../../General/LinearAlgebra/MatrixPolynomials.lean/09-aeval_semiconj-and-1-more.md#frag-a6a5047a)</sub>
+<sub>`frag:455b82ca` · L533–547 · uses [`xFin`](../../Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`gram_xFin`](../../../Weil/Periods/Grading.lean/43-gram_xFin.md#frag-ba9c5126), [`toFinGL`](../../../Shimura/Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`frameClass_eq_iff`](../OrbitalUnfolding.lean/04-frameClass_eq_iff.md#frag-1c432401), [`mem_U_one_iff_gram_eq`](../OrbitalUnfolding.lean/06-mem_U_one_iff_gram_eq.md#frag-106f0a6f), [`map_conjTranspose_mul_mul`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-e0ecec14) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

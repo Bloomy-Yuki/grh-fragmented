@@ -36,10 +36,13 @@ content_hash: 4330539ecfa2
 **Source:** [`src/New/UpperBound/Objects/Parameters.lean` L856–906](../../../../../../src/New/UpperBound/Objects/Parameters.lean#L856-L906) · **File overview:** [Parameters.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`GridIndex`](02-GridIndex.md#frag-8e6efd31)
 - [`gridSigns`, `gridParam`](06-gridSigns-and-1-more.md#frag-761e250e)
 - [`gridCentres`, `gridBlocks`](30-gridCentres-and-1-more.md#frag-e15cb84e)
-- [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`Φ`, `k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`lowering`](../InsertBlock.lean/03-block-and-6-more.md#frag-0661507e) · `src/New/UpperBound/Objects/InsertBlock.lean`
 - [`t`, `halfGap`, `gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`k_add_t_add_one_le_halfGap`](../../../Reduction/Data/Magnitudes.lean/34-k_add_t_add_one_le_halfGap.md#frag-89b74f03) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`gridParam_add_lowering`](34-gridParam_add_lowering.md#frag-fe2fcd2b)
@@ -76,7 +79,7 @@ lemma gridSigns_eq_mul_sign (hj : o + j ≤ D.m) (h_zero : o = 0 ∨ i = 0) (x :
     D.gridSigns z o i j x = (-1) ^ o * (D.gridCentres τ z).sign (gridBlocks o i j)
       (D.gridParam z o i j τ x + (D.gridCentres τ z).lowering (gridBlocks o i j)) := by
 ```
-<sub>`frag:a32baee0` · L856–863 · uses [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`gridSigns`](06-gridSigns-and-1-more.md#frag-761e250e), [`gridCentres`](30-gridCentres-and-1-more.md#frag-e15cb84e), [`gridBlocks`](30-gridCentres-and-1-more.md#frag-db103718), [`gridParam`](06-gridSigns-and-1-more.md#frag-bf5af8b1)</sub>
+<sub>`frag:a32baee0` · L856–863 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`gridSigns`](06-gridSigns-and-1-more.md#frag-761e250e), [`gridCentres`](30-gridCentres-and-1-more.md#frag-e15cb84e), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`gridBlocks`](30-gridCentres-and-1-more.md#frag-db103718), [`gridParam`](06-gridSigns-and-1-more.md#frag-bf5af8b1) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -138,7 +141,7 @@ TODO(agent): one line saying what this block is.
       rw [mem_Ico] at hl'
       omega
 ```
-<sub>`frag:f7fe1177` · L865–906 · uses [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25), [`k_add_t_add_one_le_halfGap`](../../../Reduction/Data/Magnitudes.lean/34-k_add_t_add_one_le_halfGap.md#frag-89b74f03), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`gridParam_add_lowering`](34-gridParam_add_lowering.md#frag-fe2fcd2b), [`gridSigns`](06-gridSigns-and-1-more.md#frag-761e250e), [`gridBlockEquiv`](04-gridNumber-and-1-more.md#frag-7aae2ec4) +11 more</sub>
+<sub>`frag:f7fe1177` · L865–906 · uses [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25), [`k_add_t_add_one_le_halfGap`](../../../Reduction/Data/Magnitudes.lean/34-k_add_t_add_one_le_halfGap.md#frag-89b74f03), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`gridParam_add_lowering`](34-gridParam_add_lowering.md#frag-fe2fcd2b) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

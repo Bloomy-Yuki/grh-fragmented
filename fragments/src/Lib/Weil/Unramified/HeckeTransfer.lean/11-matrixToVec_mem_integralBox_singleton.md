@@ -37,7 +37,7 @@ content_hash: 14972eab12ee
 **Source:** [`src/Lib/Weil/Unramified/HeckeTransfer.lean` L211–216](../../../../../../src/Lib/Weil/Unramified/HeckeTransfer.lean#L211-L216) · **File overview:** [HeckeTransfer.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`matrixToVec`](../../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`integralBox`](../../MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-657d618a) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -66,7 +66,7 @@ lemma matrixToVec_mem_integralBox_singleton (y : Matrix m n (𝔸f E)) :
     matrixToVec y ∈ integralBox (m × n) {w} ↔ ∀ (i : m) (j : n), v (y.map (evalAt w) i j) ≤ 1 := by
   simp [mem_integralBox, idem_mul_mem_Ô, matrixToVec, evalAt_apply]
 ```
-<sub>`frag:ace1b3ab` · L211–216 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`matrixToVec`](../../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`integralBox`](../../MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-657d618a), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`mem_integralBox`](../../MixedModel/SchwartzBruhat.lean/05-boxIndicator_apply-and-2-more.md#frag-155480a7), [`idem_mul_mem_Ô`](../../../Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-e709dba6), [`evalAt_apply`](../../../Adelic/Adeles/Basic.lean/09-evalAt_apply.md#frag-97aeba03)</sub>
+<sub>`frag:ace1b3ab` · L211–216 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`matrixToVec`](../../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`integralBox`](../../MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-657d618a), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`mem_integralBox`](../../MixedModel/SchwartzBruhat.lean/05-boxIndicator_apply-and-2-more.md#frag-155480a7), [`idem_mul_mem_Ô`](../../../Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-e709dba6), [`evalAt_apply`](../../../Adelic/Adeles/Basic.lean/09-evalAt_apply.md#frag-97aeba03)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

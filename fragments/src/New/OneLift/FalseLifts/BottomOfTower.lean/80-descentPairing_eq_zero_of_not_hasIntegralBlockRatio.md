@@ -38,11 +38,15 @@ content_hash: c0c58a72360c
 
 **Depends on:**
 - [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`HyperplaneSumsAnnihilate`, `blockAction`](73-blockAction-and-1-more.md#frag-f4e45f6d)
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HasIntegralBlockRatio`](17-HasIntegralBlockRatio.md#frag-eb46c3d2)
 - [`matrixAt`](36-matrixAt.md#frag-6b1fbfe1)
 - [`descentPairing`](62-descentPairing.md#frag-7017777c)
+- [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
+- [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`cosetIndicator`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-3cc17f35) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`exists_isAnnihilatingRow_of_not_hasIntegralBlockRatio`](22-exists_isAnnihilatingRow_of_not_hasIntegralBlockRatio.md#frag-b547afe1)
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -82,7 +86,7 @@ lemma descentPairing_eq_zero_of_not_hasIntegralBlockRatio {y : O.FormV}
     (hz : ¬HasIntegralBlockRatio O.incl j.isLeft (matrixAt (O.placeAt j) z)) (t : (𝔸f E)ˣ) :
     descentPairing u P g (cosetIndicator O.places t z) y = 0 := by
 ```
-<sub>`frag:79ae7b0d` · L1553–1568 · uses [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`HyperplaneSumsAnnihilate`](73-blockAction-and-1-more.md#frag-f4e45f6d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`HasIntegralBlockRatio`](17-HasIntegralBlockRatio.md#frag-eb46c3d2), [`matrixAt`](36-matrixAt.md#frag-6b1fbfe1), [`descentPairing`](62-descentPairing.md#frag-7017777c), [`cosetIndicator`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-3cc17f35)</sub>
+<sub>`frag:79ae7b0d` · L1553–1568 · uses [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`HyperplaneSumsAnnihilate`](73-blockAction-and-1-more.md#frag-f4e45f6d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`HasIntegralBlockRatio`](17-HasIntegralBlockRatio.md#frag-eb46c3d2), [`matrixAt`](36-matrixAt.md#frag-6b1fbfe1), [`descentPairing`](62-descentPairing.md#frag-7017777c), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +120,7 @@ TODO(agent): one line saying what this block is.
       = ∑ s : hyperplaneGroup l₀, B (O.blockAction (Pi.mulSingle j s.val) y) := by simp [h_term]
     _ = 0 := by rw [← map_sum, sum_blockAction_eq_zero hQ h_sums j hl.residue_ne_zero, map_zero]
 ```
-<sub>`frag:d74da50c` · L1570–1583 · uses [`exists_isAnnihilatingRow_of_not_hasIntegralBlockRatio`](22-exists_isAnnihilatingRow_of_not_hasIntegralBlockRatio.md#frag-b547afe1), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`descentPairing`](62-descentPairing.md#frag-7017777c), [`cosetIndicator`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-3cc17f35), [`hyperplaneGroup`](10-hyperplaneGroup.md#frag-6cb34dbf), [`blockAction`](73-blockAction-and-1-more.md#frag-29d70843), [`exists_leftMul_eq_and_blockAction_eq`](79-exists_leftMul_eq_and_blockAction_eq.md#frag-40f13c30) +3 more</sub>
+<sub>`frag:d74da50c` · L1570–1583 · uses [`exists_isAnnihilatingRow_of_not_hasIntegralBlockRatio`](22-exists_isAnnihilatingRow_of_not_hasIntegralBlockRatio.md#frag-b547afe1), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`descentPairing`](62-descentPairing.md#frag-7017777c), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

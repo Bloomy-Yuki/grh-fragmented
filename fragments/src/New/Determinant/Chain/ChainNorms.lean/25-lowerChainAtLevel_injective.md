@@ -46,6 +46,7 @@ content_hash: 59fcadecf475
 - [`triangleLift`](../TriangleLifts.lean/12-TriangleForm-and-3-more.md#frag-c723c416) · `src/New/Determinant/Chain/TriangleLifts.lean`
 - [`relIndex_ne_zero_of_isLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/24-relIndex_ne_zero_of_isLevel.md#frag-c0fe7594) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`inner_lowerChainAtLevel`](24-inner_lowerChainAtLevel.md#frag-559b1cb2)
+- [`IsTriangle.eq_zero_of_weightedChain_eq_zero`](../TriangleNorms.lean/18-IsTriangle.eq_zero_of_weightedChain_eq_zero.md#frag-e9f75514) · `src/New/Determinant/Chain/TriangleNorms.lean`
 
 **Used by:**
 - [`chainDeterminant_pos`](../NormOfChain.lean/06-chainDeterminant_pos.md#frag-eb112249) · `src/New/Determinant/Chain/NormOfChain.lean`
@@ -100,7 +101,7 @@ end New.Data
 
 end
 ```
-<sub>`frag:c56b15d2` · L836–847 · uses [`exists_isTriangle`](19-exists_isTriangle.md#frag-33956eca), [`lowerChainAtLevel`](../../../UpperBound/Objects/RowChain.lean/22-lowerChainAtLevel-and-1-more.md#frag-c0de42dc), [`weightedChain`](../TriangleNorms.lean/08-weightedChain.md#frag-c6c56620), [`triangleGLCard`](../../AuxiliaryForms/PathData.lean/12-gridTamePart-and-3-more.md#frag-c67e9156), [`triangleLift`](../TriangleLifts.lean/12-TriangleForm-and-3-more.md#frag-c723c416), [`relIndex_ne_zero_of_isLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/24-relIndex_ne_zero_of_isLevel.md#frag-c0fe7594), [`inner_lowerChainAtLevel`](24-inner_lowerChainAtLevel.md#frag-559b1cb2)</sub>
+<sub>`frag:c56b15d2` · L836–847 · uses [`exists_isTriangle`](19-exists_isTriangle.md#frag-33956eca), [`lowerChainAtLevel`](../../../UpperBound/Objects/RowChain.lean/22-lowerChainAtLevel-and-1-more.md#frag-c0de42dc), [`weightedChain`](../TriangleNorms.lean/08-weightedChain.md#frag-c6c56620), [`triangleGLCard`](../../AuxiliaryForms/PathData.lean/12-gridTamePart-and-3-more.md#frag-c67e9156), [`triangleLift`](../TriangleLifts.lean/12-TriangleForm-and-3-more.md#frag-c723c416), [`relIndex_ne_zero_of_isLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/24-relIndex_ne_zero_of_isLevel.md#frag-c0fe7594), [`inner_lowerChainAtLevel`](24-inner_lowerChainAtLevel.md#frag-559b1cb2), [`IsTriangle.eq_zero_of_weightedChain_eq_zero`](../TriangleNorms.lean/18-IsTriangle.eq_zero_of_weightedChain_eq_zero.md#frag-e9f75514)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

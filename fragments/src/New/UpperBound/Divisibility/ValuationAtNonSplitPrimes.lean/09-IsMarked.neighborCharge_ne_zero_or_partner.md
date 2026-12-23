@@ -38,6 +38,8 @@ content_hash: 8b23817c0bdb
 
 **Depends on:**
 - [`IsMarked`](../MarkedPrimes.lean/03-IsMarked.md#frag-2ab13cba) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`, `Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`partnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-38662d6a) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
@@ -74,7 +76,7 @@ lemma IsMarked.neighborCharge_ne_zero_or_partner (hΛ : D.IsMarked Λ) {ι : Typ
     (h_inducing : τ ∈ placesInducing Λ ∨ h = 1 ∧ P.partner D.towerExp p e τ ∈ placesInducing Λ) :
     neighborCharge Λ J τ 1 b ≠ 0 ∨ neighborCharge Λ J (P.partner D.towerExp p e τ) h b ≠ 0 := by
 ```
-<sub>`frag:d580ccfd` · L148–156 · uses [`IsMarked`](../MarkedPrimes.lean/03-IsMarked.md#frag-2ab13cba), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`partnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-38662d6a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`placesInducing`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-de668c79), [`partner`](../../../Derivatives/FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d), [`neighborCharge`](06-neighborCharge.md#frag-d77b5d09)</sub>
+<sub>`frag:d580ccfd` · L148–156 · uses [`IsMarked`](../MarkedPrimes.lean/03-IsMarked.md#frag-2ab13cba), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`partnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-38662d6a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`placesInducing`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-de668c79) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +124,7 @@ TODO(agent): one line saying what this block is.
     · exact .inl (h_marked hτ hb 1)
     · exact .inr (h_unmarked h_partner (by rwa [h_same (.inr hτ)]))
 ```
-<sub>`frag:7eecf8fb` · L158–185 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`partnerExponents_of_inert`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/13-chiK_ne_one_of_mem_partnerExponents-and-3-more.md#frag-85cdb5e8), [`inducedPlace`](../MarkedPrimes.lean/02-inducedPlace.md#frag-d7cab9e8), [`partner`](../../../Derivatives/FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d), [`inducedPlace_neg_pow_mul_of_odd`](../MarkedPrimes.lean/12-IsSmallNonsplit.not_dvd_M_mul_N-and-3-more.md#frag-adf46fd0), [`placesInducing`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-de668c79), [`placesInducingConj`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-6014de8d), [`markedIndices`](04-markedIndices.md#frag-6e121c08) +4 more</sub>
+<sub>`frag:7eecf8fb` · L158–185 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`partnerExponents_of_inert`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/13-chiK_ne_one_of_mem_partnerExponents-and-3-more.md#frag-85cdb5e8), [`inducedPlace`](../MarkedPrimes.lean/02-inducedPlace.md#frag-d7cab9e8), [`partner`](../../../Derivatives/FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`inducedPlace_neg_pow_mul_of_odd`](../MarkedPrimes.lean/12-IsSmallNonsplit.not_dvd_M_mul_N-and-3-more.md#frag-adf46fd0), [`placesInducing`](../MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-de668c79) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

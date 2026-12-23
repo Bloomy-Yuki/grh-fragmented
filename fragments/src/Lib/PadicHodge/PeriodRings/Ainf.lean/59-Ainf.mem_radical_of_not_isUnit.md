@@ -37,11 +37,13 @@ content_hash: 81f358361c97
 **Source:** [`src/Lib/PadicHodge/PeriodRings/Ainf.lean` L1026–1034](../../../../../../src/Lib/PadicHodge/PeriodRings/Ainf.lean#L1026-L1034) · **File overview:** [Ainf.lean](README.md)
 
 **Depends on:**
+- [`Ainf`](03-FrobGal-and-5-more.md#frag-f30299ea)
 - [`Ainf.isUnit_iff_isUnit_constantCoeff`, `Witt.p_dvd_iff`](33-Witt.p_dvd_iff-and-1-more.md#frag-68290c55)
 - [`OFlat.exists_dvd_pow`](50-not_p_dvd_tau-and-4-more.md#frag-601bb6b2)
 - [`Witt.mem_span_pair_iff`](35-Witt.artin_schreier_witt-and-2-more.md#frag-bd2d24b7)
 
 **Used by:**
+- [`exists_maxIdeal_pow_le`](../../Kisin/Charts.lean/26-exists_maxIdeal_pow_le.md#frag-398bb6b3) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`dvd_of_forall_exists_sub_mem_span_pow`](61-dvd_of_forall_exists_sub_mem_span_pow.md#frag-379f026d)
 - [`exists_forall_z_pow_mem_liftIdeal`](../../../../New/Congruences/Lifting/CupProductBound.lean/41-exists_forall_z_pow_mem_liftIdeal.md#frag-f7aef677) · `src/New/Congruences/Lifting/CupProductBound.lean`
 <!-- /frag:links -->
@@ -65,7 +67,7 @@ lemma Ainf.mem_radical_of_not_isUnit (h : ¬IsUnit a) (hδ : ¬↑p ∣ δ) :
   obtain ⟨n, hn⟩ : ∃ n : ℕ, constantCoeff δ ∣ constantCoeff a ^ n := OFlat.exists_dvd_pow h_a0 h_δ0
   exact ⟨n, by rwa [mem_span_pair_iff, map_pow]⟩
 ```
-<sub>`frag:6970afc5` · L1026–1034 · uses [`Ainf.isUnit_iff_isUnit_constantCoeff`](33-Witt.p_dvd_iff-and-1-more.md#frag-68290c55), [`Witt.p_dvd_iff`](33-Witt.p_dvd_iff-and-1-more.md#frag-67fffd72), [`OFlat.exists_dvd_pow`](50-not_p_dvd_tau-and-4-more.md#frag-601bb6b2), [`Witt.mem_span_pair_iff`](35-Witt.artin_schreier_witt-and-2-more.md#frag-bd2d24b7)</sub>
+<sub>`frag:6970afc5` · L1026–1034 · uses [`Ainf`](03-FrobGal-and-5-more.md#frag-f30299ea), [`Ainf.isUnit_iff_isUnit_constantCoeff`](33-Witt.p_dvd_iff-and-1-more.md#frag-68290c55), [`Witt.p_dvd_iff`](33-Witt.p_dvd_iff-and-1-more.md#frag-67fffd72), [`OFlat.exists_dvd_pow`](50-not_p_dvd_tau-and-4-more.md#frag-601bb6b2), [`Witt.mem_span_pair_iff`](35-Witt.artin_schreier_witt-and-2-more.md#frag-bd2d24b7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

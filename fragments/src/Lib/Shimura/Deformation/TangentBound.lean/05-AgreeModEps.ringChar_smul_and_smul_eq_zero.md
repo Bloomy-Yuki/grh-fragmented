@@ -39,7 +39,9 @@ content_hash: d6f0cf64af5c
 **Depends on:**
 - [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`Variety.sqZeroReduction`, `IsSqZeroExt`, `IsInfinitesimal`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-8f93b76a) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
-- [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaObject`, `groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`AgreeModEps`](02-AgreeModEps.md#frag-1f99da12)
 - [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`hom_ext_of_cover`](../../../General/Geometry/LineBundles.lean/11-isOpenCover_preimage-and-4-more.md#frag-89a773a0) · `src/Lib/General/Geometry/LineBundles.lean`
@@ -47,11 +49,15 @@ content_hash: d6f0cf64af5c
 - [`eq_zero_iff_factors_zero_section`](../../AbelianScheme/Basic.lean/21-eq_zero_iff_factors_zero_section.md#frag-e1d5397e) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`natCast_eq_zero_of_over_charP`](../../../General/Geometry/SerreTheorem.lean/02-natCast_eq_zero_of_over_charP.md#frag-8de5c6b6) · `src/Lib/General/Geometry/SerreTheorem.lean`
 - [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
+- [`IsInfinitesimal.nsmul_eq_zero`](../../AbelianScheme/TangentCoordinates.lean/23-IsInfinitesimal.nsmul_eq_zero.md#frag-18169e92) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
 - [`smoothOfRelativeDimension`](../../ThetaModuli/ThetaFamilyRigidity.lean/05-smoothOfRelativeDimension.md#frag-1aadd2ab) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`exists_isTangentLog`](../../ThetaModuli/ThetaFamilyRigidity.lean/23-exists_isTangentLog.md#frag-e8ff6e2e) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`IsInfinitesimal.smul`](../../AbelianScheme/TangentCoordinates.lean/12-IsInfinitesimal.smul-and-1-more.md#frag-25537027) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
 
 **Used by:**
+- [`isLinear_and_pairing_eq_of_reduction`](08-isLinear_and_pairing_eq_of_reduction.md#frag-9a0c2a08)
 - [`eq_of_lift_star_sub`](17-eq_of_lift_star_sub.md#frag-6fc8fe1c)
+- [`eq_zero_of_forall_snd_logarithm_eq_zero`](19-eq_zero_of_forall_snd_logarithm_eq_zero.md#frag-6491eabe)
 <!-- /frag:links -->
 
 <a id="frag-3632efc9"></a>
@@ -77,7 +83,7 @@ lemma AgreeModEps.ringChar_smul_and_smul_eq_zero (hq : IsPullbackAlong (sqZeroRe
       ∀ ⦃b : ℤ⦄ ⦃c : 𝓞 E⦄, x₀.baseHom (D.β - b) = 0 → x₀.baseHom c = 0 →
         ((Star.star D.β - b) * c) • y = 0 := by
 ```
-<sub>`frag:3632efc9` · L128–140 · uses [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`Variety.sqZeroReduction`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-8f93b76a), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`AgreeModEps`](02-AgreeModEps.md#frag-1f99da12), [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b)</sub>
+<sub>`frag:3632efc9` · L128–140 · uses [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`Variety.sqZeroReduction`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-8f93b76a), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`AgreeModEps`](02-AgreeModEps.md#frag-1f99da12), [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +133,7 @@ TODO(agent): one line saying what this block is.
     have h_log : ω (c • (τ ≫ y)) = 0 := by simp [(hω h_tiny).map_smul, hρ, hc]
     simpa [mul_smul] using (hω (h_tiny.smul c)).smul_eq_zero_of_eq_zero h_log
 ```
-<sub>`frag:eef69f2a` · L142–171 · uses [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`IsSqZeroExt`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-f31fe955), [`IsInfinitesimal`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-b5de6580), [`hom_ext_of_cover`](../../../General/Geometry/LineBundles.lean/11-isOpenCover_preimage-and-4-more.md#frag-89a773a0), [`exists_isReductionModEps`](04-exists_isReductionModEps.md#frag-14dac6aa), [`eq_zero_iff_factors_zero_section`](../../AbelianScheme/Basic.lean/21-eq_zero_iff_factors_zero_section.md#frag-e1d5397e), [`natCast_eq_zero_of_over_charP`](../../../General/Geometry/SerreTheorem.lean/02-natCast_eq_zero_of_over_charP.md#frag-8de5c6b6), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744) +2 more</sub>
+<sub>`frag:eef69f2a` · L142–171 · uses [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`IsSqZeroExt`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-f31fe955), [`IsInfinitesimal`](../../AbelianScheme/TangentCoordinates.lean/03-IsSqZeroExt-and-5-more.md#frag-b5de6580), [`hom_ext_of_cover`](../../../General/Geometry/LineBundles.lean/11-isOpenCover_preimage-and-4-more.md#frag-89a773a0), [`exists_isReductionModEps`](04-exists_isReductionModEps.md#frag-14dac6aa) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

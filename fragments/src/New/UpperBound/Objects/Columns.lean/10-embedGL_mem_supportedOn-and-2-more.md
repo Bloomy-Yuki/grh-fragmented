@@ -41,9 +41,11 @@ content_hash: 910982847b93
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`embedGL`](07-Space.vacuumProjFinPart-and-3-more.md#frag-22483165)
 - [`Gf.supportedOn`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ofSplitPlaces_mem_supportedOn`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/19-ofSplitPlaces_mem_supportedOn.md#frag-2c9b4bf7) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
 - [`_root_.Set.IsConjDisjoint`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/05-_root_.Set.IsConjDisjoint.md#frag-9915de0b) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
@@ -75,7 +77,7 @@ omit [WeilData E] [Fact N.Prime] in
 lemma embedGL_mem_supportedOn (g : GL n (LocProd P)) : embedGL g ∈ supportedOn n P :=
   ofSplitPlaces_mem_supportedOn star_notMem _
 ```
-<sub>`frag:0a8bad08` · L186–188 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`embedGL`](07-Space.vacuumProjFinPart-and-3-more.md#frag-22483165), [`Gf.supportedOn`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`ofSplitPlaces_mem_supportedOn`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/19-ofSplitPlaces_mem_supportedOn.md#frag-2c9b4bf7)</sub>
+<sub>`frag:0a8bad08` · L186–188 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`embedGL`](07-Space.vacuumProjFinPart-and-3-more.md#frag-22483165), [`Gf.supportedOn`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`ofSplitPlaces_mem_supportedOn`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/19-ofSplitPlaces_mem_supportedOn.md#frag-2c9b4bf7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ omit [WeilData E] [Fact N.Prime]
 
 lemma isConjDisjoint : Set.IsConjDisjoint (E := E) P := by grind [star_notMem]
 ```
-<sub>`frag:5fee434d` · L191–197 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`_root_.Set.IsConjDisjoint`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/05-_root_.Set.IsConjDisjoint.md#frag-9915de0b)</sub>
+<sub>`frag:5fee434d` · L191–197 · uses [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`_root_.Set.IsConjDisjoint`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/05-_root_.Set.IsConjDisjoint.md#frag-9915de0b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +125,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma natCast_level_mem : ∀ w ∈ P, ↑N ∈ w.1 := fun w hw ↦ (h.natCast_mem_iff w).2 (.inl hw)
 ```
-<sub>`frag:3dcdbe76` · L200–200</sub>
+<sub>`frag:3dcdbe76` · L200–200 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

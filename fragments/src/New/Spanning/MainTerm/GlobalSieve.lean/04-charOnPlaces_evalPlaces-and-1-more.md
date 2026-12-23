@@ -37,9 +37,11 @@ content_hash: d14217a35b0e
 
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`integralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-60a7cd7d) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 - [`charOnPlaces`](03-charOnPlaces.md#frag-ec140176)
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 - [`selfDualChar`](../../Unfolding/Setup.lean/06-selfDualChar.md#frag-407075bb) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`selfDualChar_eq_one_of_mem`](../../Unfolding/BesselLevelStructure.lean/33-selfDualChar_eq_one_of_mem.md#frag-7f648615) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
@@ -74,7 +76,7 @@ lemma charOnPlaces_evalPlaces {x : 𝔸f E} (hx : x ∈ integralOff T) :
   rw [charOnPlaces, AddChar.compAddMonoidHom_apply, ← S.selfDualChar.map_sub_eq_div]
   exact S.selfDualChar_eq_one_of_mem _ ((sub_adeleOfLocal_mem_iff T).2 hx)
 ```
-<sub>`frag:0967a623` · L81–91 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`integralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-60a7cd7d), [`charOnPlaces`](03-charOnPlaces.md#frag-ec140176), [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50), [`selfDualChar`](../../Unfolding/Setup.lean/06-selfDualChar.md#frag-407075bb), [`selfDualChar_eq_one_of_mem`](../../Unfolding/BesselLevelStructure.lean/33-selfDualChar_eq_one_of_mem.md#frag-7f648615), [`sub_adeleOfLocal_mem_iff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/09-mem_integralOff-and-7-more.md#frag-14043688)</sub>
+<sub>`frag:0967a623` · L81–91 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`integralOff`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/08-integralOff-and-2-more.md#frag-60a7cd7d), [`charOnPlaces`](03-charOnPlaces.md#frag-ec140176), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +98,7 @@ TODO(agent): one line saying what this block is.
 lemma continuous_charOnPlaces : Continuous (S.charOnPlaces T) :=
   continuous_ψf.subtype_val.comp ((continuous_adeleOfLocal T).const_mul _)
 ```
-<sub>`frag:26a8af4c` · L94–95 · uses [`charOnPlaces`](03-charOnPlaces.md#frag-ec140176), [`continuous_ψf`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/10-isOfFinOrder_-f-and-4-more.md#frag-7a4f5196), [`continuous_adeleOfLocal`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/06-continuous_adeleOfLocal.md#frag-be5f6b21)</sub>
+<sub>`frag:26a8af4c` · L94–95 · uses [`charOnPlaces`](03-charOnPlaces.md#frag-ec140176), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`continuous_ψf`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/10-isOfFinOrder_-f-and-4-more.md#frag-7a4f5196), [`continuous_adeleOfLocal`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/06-continuous_adeleOfLocal.md#frag-be5f6b21)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

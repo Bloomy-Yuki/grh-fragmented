@@ -37,6 +37,7 @@ content_hash: 2b5e0e6beefa
 **Source:** [`src/Lib/PadicHodge/Characters.lean` L680–693](../../../../../src/Lib/PadicHodge/Characters.lean#L680-L693) · **File overview:** [Characters.lean](README.md)
 
 **Depends on:**
+- [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsWeilPair`](../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Gp`](../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`nearOne`](../Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
@@ -70,7 +71,7 @@ private lemma exists_openSubgroup_trivial_on_inertia_and_norm_sub_lt_one [Topolo
   obtain ⟨U, hU⟩ := NonarchimedeanGroup.is_nonarchimedean _ (mem_comap'.mp h_near)
   exact ⟨U, fun g hg ↦ hU hg rfl⟩
 ```
-<sub>`frag:f05880ae` · L680–693 · uses [`IsWeilPair`](../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`Gp`](../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`nearOne`](../Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`nearOne_eq_nhds_one`](../Crystalline/Basic.lean/18-nearOne_eq_nhds_one.md#frag-d17605c3)</sub>
+<sub>`frag:f05880ae` · L680–693 · uses [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`IsWeilPair`](../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`Gp`](../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`nearOne`](../Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`nearOne_eq_nhds_one`](../Crystalline/Basic.lean/18-nearOne_eq_nhds_one.md#frag-d17605c3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

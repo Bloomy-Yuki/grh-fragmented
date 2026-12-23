@@ -37,7 +37,9 @@ content_hash: 2fdfbbc9f1cb
 
 **Depends on:**
 - [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`linkMetric`](05-linkMetric-and-1-more.md#frag-aec97c2b)
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`linkSource`, `positiveGram`, `linkTarget`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-0c03c2dc) · `src/New/Spanning/Unfolding/Link.lean`
 - [`linkMetric_eq_smul_fromBlocks`](11-linkMetric_eq_smul_fromBlocks.md#frag-ce666df2)
 - [`dotProduct_positiveGram_mulVec_eq_sum_add`](../../Unfolding/Link.lean/21-dotProduct_positiveGram_mulVec_eq_sum_add-and-1-more.md#frag-3213713e) · `src/New/Spanning/Unfolding/Link.lean`
@@ -68,7 +70,7 @@ lemma dotProduct_linkMetric_mulVec (p q : 𝔰.MiddleIndex ⊕ 𝔰.MiddleIndex 
       2⁻¹ * (star (linkSource E 𝔰 p) ⬝ᵥ S.positiveGram *ᵥ linkSource E 𝔰 q +
         star (linkTarget E 𝔰 p) ⬝ᵥ S.positiveGram *ᵥ linkTarget E 𝔰 q) := by
 ```
-<sub>`frag:01308f59` · L267–278 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`linkMetric`](05-linkMetric-and-1-more.md#frag-aec97c2b), [`linkSource`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a), [`linkTarget`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-ea99d361)</sub>
+<sub>`frag:01308f59` · L267–278 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`linkMetric`](05-linkMetric-and-1-more.md#frag-aec97c2b), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`linkSource`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a), [`linkTarget`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-ea99d361)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +97,7 @@ TODO(agent): one line saying what this block is.
   simp [dotProduct_positiveGram_mulVec_eq_sum_add, linkSource, linkTarget]
   ring
 ```
-<sub>`frag:89de507e` · L280–286 · uses [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a), [`linkMetric_eq_smul_fromBlocks`](11-linkMetric_eq_smul_fromBlocks.md#frag-ce666df2), [`dotProduct_positiveGram_mulVec_eq_sum_add`](../../Unfolding/Link.lean/21-dotProduct_positiveGram_mulVec_eq_sum_add-and-1-more.md#frag-3213713e), [`linkSource`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`linkTarget`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-ea99d361)</sub>
+<sub>`frag:89de507e` · L280–286 · uses [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`linkMetric_eq_smul_fromBlocks`](11-linkMetric_eq_smul_fromBlocks.md#frag-ce666df2), [`dotProduct_positiveGram_mulVec_eq_sum_add`](../../Unfolding/Link.lean/21-dotProduct_positiveGram_mulVec_eq_sum_add-and-1-more.md#frag-3213713e), [`linkSource`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`linkTarget`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-ea99d361)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

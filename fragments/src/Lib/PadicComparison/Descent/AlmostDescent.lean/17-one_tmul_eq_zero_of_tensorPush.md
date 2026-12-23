@@ -131,7 +131,7 @@ TODO(agent): one line saying what this block is.
   rw [hx] at h_push
   exact (map_eq_zero_iff _ (h_rel n).injective).mp (h_push.trans (map_zero _))
 ```
-<sub>`frag:034f5b4f` · L406–438 · uses [`AllBijective`](../../../Cohomology/Etale/Basic.lean/11-piAbFunctor-and-2-more.md#frag-492a3178), [`baseChangeMap`](../TestCategory.lean/11-baseChangeMap.md#frag-09a5b542), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`cech`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-4db63bab), [`reprMap`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-2e386cb7), [`tensorWith`](../TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`exists_repr_cech`](15-exists_repr_cech.md#frag-e4c72795), [`Comparison.devissage`](../../../Cohomology/Etale/BijectiveComparisons.lean/20-Comparison.devissage.md#frag-cd85cadb) +8 more</sub>
+<sub>`frag:034f5b4f` · L406–438 · uses [`AllBijective`](../../../Cohomology/Etale/Basic.lean/11-piAbFunctor-and-2-more.md#frag-492a3178), [`baseChangeMap`](../TestCategory.lean/11-baseChangeMap.md#frag-09a5b542), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`cech`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-4db63bab), [`reprMap`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-2e386cb7), [`PerfectAlg`](../../../General/Algebra/PerfectAlgebras.lean/03-PerfectAlg-and-3-more.md#frag-3be37a01), [`tensorWith`](../TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`exists_repr_cech`](15-exists_repr_cech.md#frag-e4c72795) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

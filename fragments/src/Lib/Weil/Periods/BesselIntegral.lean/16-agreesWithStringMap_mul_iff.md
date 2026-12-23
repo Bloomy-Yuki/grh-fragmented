@@ -40,6 +40,8 @@ content_hash: 0b04c05481d8
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`AgreesWithStringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-85bbd887) · `src/Lib/Weil/Periods/Grading.lean`
 - [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6) · `src/Lib/Weil/Periods/Grading.lean`
 - [`hasDegreeGe_zero_of_mem_besselGroup`](../Grading.lean/30-hasDegreeGe_zero_of_mem_besselGroup.md#frag-f08cd2cb) · `src/Lib/Weil/Periods/Grading.lean`
@@ -73,7 +75,7 @@ lemma agreesWithStringMap_mul_iff {w : Matrix ι' ι (𝔸 E)} {γ : G E ε} (h�
     Y.AgreesWithStringMap Y' (V'.ratCoordMatrix δ * (w * V.ratCoordMatrix γ)) ↔ δ ∈
       Y'.besselGroup := by
 ```
-<sub>`frag:0c64c813` · L672–679 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`AgreesWithStringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-85bbd887), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6)</sub>
+<sub>`frag:0c64c813` · L672–679 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AgreesWithStringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-85bbd887), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +117,7 @@ TODO(agent): one line saying what this block is.
       (1 : Matrix ι' ι' (𝔸 E)) * (w * V.ratCoordMatrix γ)) b a = 0
   simp (disch := grind) [hδ b a, agrees b a]
 ```
-<sub>`frag:e8b0f97b` · L681–702 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`AgreesWithStringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-85bbd887), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`hasDegreeGe_zero_of_mem_besselGroup`](../Grading.lean/30-hasDegreeGe_zero_of_mem_besselGroup.md#frag-f08cd2cb), [`hasDegreeGe_zero_mul_stringMap_mul_sub`](../Grading.lean/52-hasDegreeGe_zero_mul_stringMap_mul_sub.md#frag-bfb31baf), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`hasDegreeGe_neg_one_stringMap`](../Grading.lean/51-hasDegreeGe_neg_one_stringMap.md#frag-240e33f4) +5 more</sub>
+<sub>`frag:e8b0f97b` · L681–702 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AgreesWithStringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-85bbd887), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`hasDegreeGe_zero_of_mem_besselGroup`](../Grading.lean/30-hasDegreeGe_zero_of_mem_besselGroup.md#frag-f08cd2cb), [`hasDegreeGe_zero_mul_stringMap_mul_sub`](../Grading.lean/52-hasDegreeGe_zero_mul_stringMap_mul_sub.md#frag-bfb31baf) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

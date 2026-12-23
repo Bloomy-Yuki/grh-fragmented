@@ -159,7 +159,7 @@ TODO(agent): one line saying what this block is.
     simp [b, prod_mul_distrib, -pow_ite, -Prod.mk.injEq, prod_pow_eq_pow_sum, ↓if_mem_support, prod,
       single_apply, mul_pow, ← pow_mul, -C_pow]
 ```
-<sub>`frag:de16963a` · L455–524 · uses [`columnOrder`](02-columnOrder.md#frag-6cf4e744), [`rowExpansion`](08-rowExpansion-and-1-more.md#frag-573f58b8), [`mem_interlacing_iff`](09-mem_interlacing_iff.md#frag-e2fa2c14), [`MatrixPoly`](../Basic.lean/02-borelMul-and-9-more.md#frag-bf23200b), [`borelMul`](../Basic.lean/02-borelMul-and-9-more.md#frag-b1b0bd16)</sub>
+<sub>`frag:de16963a` · L455–524 · uses [`columnOrder`](02-columnOrder.md#frag-6cf4e744), [`rowExpansion`](08-rowExpansion-and-1-more.md#frag-573f58b8), [`MatrixPoly`](../Basic.lean/02-borelMul-and-9-more.md#frag-bf23200b), [`mem_interlacing_iff`](09-mem_interlacing_iff.md#frag-e2fa2c14), [`borelMul`](../Basic.lean/02-borelMul-and-9-more.md#frag-b1b0bd16)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -212,7 +212,7 @@ TODO(agent): one line saying what this block is.
   -- `← map_pow` gathers powers inside `C`, which `C_pow` would undo.
   simp [P, Polynomial.coeff_X_pow_mul', ← map_pow, mul_assoc, -C_pow]
 ```
-<sub>`frag:aae285e4` · L526–558 · uses [`rowExpansion`](08-rowExpansion-and-1-more.md#frag-573f58b8), [`MvPolynomial.aevalTower_apply`](17-MvPolynomial.aevalTower_apply.md#frag-9e374b03), [`columnOrder`](02-columnOrder.md#frag-6cf4e744), [`columnOrder_lt_of_forall_add_ite_eq`](18-columnOrder_lt_of_forall_add_ite_eq.md#frag-0ab19f84), [`mem_nabla`](../Basic.lean/24-mem_nabla.md#frag-d3596730)</sub>
+<sub>`frag:aae285e4` · L526–558 · uses [`MatrixPoly`](../Basic.lean/02-borelMul-and-9-more.md#frag-bf23200b), [`rowExpansion`](08-rowExpansion-and-1-more.md#frag-573f58b8), [`MvPolynomial.aevalTower_apply`](17-MvPolynomial.aevalTower_apply.md#frag-9e374b03), [`columnOrder`](02-columnOrder.md#frag-6cf4e744), [`columnOrder_lt_of_forall_add_ite_eq`](18-columnOrder_lt_of_forall_add_ite_eq.md#frag-0ab19f84), [`mem_nabla`](../Basic.lean/24-mem_nabla.md#frag-d3596730)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

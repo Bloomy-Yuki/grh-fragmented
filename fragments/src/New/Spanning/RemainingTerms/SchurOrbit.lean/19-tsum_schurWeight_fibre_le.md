@@ -36,7 +36,9 @@ content_hash: 749569627b73
 **Source:** [`src/New/Spanning/RemainingTerms/SchurOrbit.lean` L507–560](../../../../../../src/New/Spanning/RemainingTerms/SchurOrbit.lean#L507-L560) · **File overview:** [SchurOrbit.lean](README.md)
 
 **Depends on:**
-- [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`G`, `Classes`, `ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`classUnipotent₀`, `termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`IsLatticeTranslate`](11-IsLatticeTranslate.md#frag-66dcee70)
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -85,7 +87,7 @@ lemma tsum_schurWeight_fibre_le {B : Set (S.G E)}
         ENNReal.ofReal ((volumeRatio (S.ratToInf p v) (y v))⁻¹ ^ (𝔰.k + i)) ≤ C) :
     ∑' p : {p ∈ B | l p = q}, S.schurWeight c' p i y ≤ .ofReal S.tailScale * C := by
 ```
-<sub>`frag:9580c1ea` · L507–521 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`IsLatticeTranslate`](11-IsLatticeTranslate.md#frag-66dcee70), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`volumeRatio`](../OneRealPlace.lean/07-volumeRatio.md#frag-ca537f51), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) +2 more</sub>
+<sub>`frag:9580c1ea` · L507–521 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`IsLatticeTranslate`](11-IsLatticeTranslate.md#frag-66dcee70), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -143,7 +145,7 @@ TODO(agent): one line saying what this block is.
     h_differ).trans ?_
   grw [one_pow, mul_one, ← pow_mul, pow_le_tailScale h_dim]
 ```
-<sub>`frag:2f13a687` · L523–560 · uses [`schurWeight`](../SchurTest.lean/02-boxCutoff-and-3-more.md#frag-f0763d7a), [`classCutoff`](../../Unfolding/Setup.lean/26-classCutoff.md#frag-ba711383), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`boxCutoff`](../SchurTest.lean/02-boxCutoff-and-3-more.md#frag-96fe1ece), [`boxedPoints`](../Box.lean/08-boxedPoints.md#frag-794c8159), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d) +8 more</sub>
+<sub>`frag:2f13a687` · L523–560 · uses [`schurWeight`](../SchurTest.lean/02-boxCutoff-and-3-more.md#frag-f0763d7a), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`classCutoff`](../../Unfolding/Setup.lean/26-classCutoff.md#frag-ba711383), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`boxCutoff`](../SchurTest.lean/02-boxCutoff-and-3-more.md#frag-96fe1ece), [`boxedPoints`](../Box.lean/08-boxedPoints.md#frag-794c8159) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

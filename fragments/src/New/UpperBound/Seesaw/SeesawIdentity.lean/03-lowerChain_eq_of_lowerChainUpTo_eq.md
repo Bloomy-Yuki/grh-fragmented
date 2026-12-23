@@ -37,6 +37,8 @@ content_hash: aa77b7257918
 **Source:** [`src/New/UpperBound/Seesaw/SeesawIdentity.lean` L75–84](../../../../../../src/New/UpperBound/Seesaw/SeesawIdentity.lean#L75-L84) · **File overview:** [SeesawIdentity.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`principalForms`](../../Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a) · `src/New/UpperBound/Objects/Rows.lean`
 - [`spaceY`](../../Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2) · `src/New/UpperBound/Objects/Rows.lean`
@@ -71,7 +73,7 @@ lemma lowerChain_eq_of_lowerChainUpTo_eq (hM : D.m = M) {ϑ : D.TameChar}
   subst hM
   exact (toAlgForm _ D.isHCParam_paramY).eq_symm_apply.1 h_lift
 ```
-<sub>`frag:756a4ed5` · L75–84 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`principalForms`](../../Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../../Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06), [`lowerChainUpTo`](../../Objects/RowChain.lean/14-lastLevel-and-2-more.md#frag-135277fc), [`restrictToFormY`](02-restrictToFormY.md#frag-020b01a4), [`lowerChain`](../../Objects/RowChain.lean/14-lastLevel-and-2-more.md#frag-53848d34), [`restrictToYOfEq`](../../Objects/Columns.lean/50-restrictToYOfEq.md#frag-a0801c35) +2 more</sub>
+<sub>`frag:756a4ed5` · L75–84 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`principalForms`](../../Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../../Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06), [`lowerChainUpTo`](../../Objects/RowChain.lean/14-lastLevel-and-2-more.md#frag-135277fc), [`restrictToFormY`](02-restrictToFormY.md#frag-020b01a4) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

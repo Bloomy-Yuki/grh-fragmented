@@ -45,6 +45,7 @@ content_hash: 9818c99ab653
 
 **Depends on:**
 - [`sqrtNegDInE`, `betaKInE`](07-betaKInE-and-1-more.md#frag-ad30895e)
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`QuadField`, `sqrtNegD`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
@@ -52,7 +53,6 @@ content_hash: 9818c99ab653
 - [`zetaInt`](05-zetaInt.md#frag-fa46a62f)
 - [`sqrtNegDInt_sq`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/19-sqrtNegDInt_sq.md#frag-c3e8acec) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`different_eq_span_and_adjoin_betaK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/20-different_eq_span_and_adjoin_betaK.md#frag-beed974b) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
-- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`betaK_mul_one_sub`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/17-coe_betaK-and-2-more.md#frag-ca369375) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 
 **Used by:**
@@ -89,7 +89,7 @@ lemma coe_sqrtNegDInE :
   change algebraMap P.K (P.E s) (sqrtNegDInt P.d).val = algebraMap P.K (P.E s) (sqrtNegD P.d)
   simp [two_mul]
 ```
-<sub>`frag:b068862f` · L110–116 · uses [`sqrtNegDInE`](07-betaKInE-and-1-more.md#frag-ad30895e), [`QuadField`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`sqrtNegD`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-6d36d963), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`sqrtNegDInt`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/18-sqrtNegDInt.md#frag-c49668f4)</sub>
+<sub>`frag:b068862f` · L110–116 · uses [`sqrtNegDInE`](07-betaKInE-and-1-more.md#frag-ad30895e), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`QuadField`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`sqrtNegD`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-6d36d963), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`sqrtNegDInt`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/18-sqrtNegDInt.md#frag-c49668f4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +111,7 @@ TODO(agent): one line saying what this block is.
 lemma star_sqrtNegDInE : star (P.sqrtNegDInE s) = -P.sqrtNegDInE s :=
   ext (by simp [← map_star_CM])
 ```
-<sub>`frag:0a1ea583` · L119–120 · uses [`sqrtNegDInE`](07-betaKInE-and-1-more.md#frag-ad30895e)</sub>
+<sub>`frag:0a1ea583` · L119–120 · uses [`sqrtNegDInE`](07-betaKInE-and-1-more.md#frag-ad30895e), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -135,7 +135,7 @@ lemma star_zetaInt_pow_mul_zetaInt_pow_eq_one (c : ℕ) :
     star (P.zetaInt s) ^ c * P.zetaInt s ^ c = 1 :=
   ext (by simp [isPrimitiveRoot_zeta.ne_zero, ne])
 ```
-<sub>`frag:9664dd69` · L123–126 · uses [`zetaInt`](05-zetaInt.md#frag-fa46a62f)</sub>
+<sub>`frag:9664dd69` · L123–126 · uses [`zetaInt`](05-zetaInt.md#frag-fa46a62f), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -157,7 +157,7 @@ TODO(agent): one line saying what this block is.
 lemma sqrtNegDInE_sq : P.sqrtNegDInE s ^ 2 = -P.d := by
   rw [sqrtNegDInE, ← map_pow, sqrtNegDInt_sq, map_neg, map_natCast]
 ```
-<sub>`frag:66171330` · L129–130 · uses [`sqrtNegDInE`](07-betaKInE-and-1-more.md#frag-ad30895e), [`sqrtNegDInt_sq`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/19-sqrtNegDInt_sq.md#frag-c3e8acec)</sub>
+<sub>`frag:66171330` · L129–130 · uses [`sqrtNegDInE`](07-betaKInE-and-1-more.md#frag-ad30895e), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`sqrtNegDInt_sq`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/19-sqrtNegDInt_sq.md#frag-c3e8acec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -179,7 +179,7 @@ TODO(agent): one line saying what this block is.
 lemma sqrtNegDInE_dvd_d : P.sqrtNegDInE s ∣ P.d :=
   ⟨-P.sqrtNegDInE s, by rw [mul_neg, ← sq, sqrtNegDInE_sq, neg_neg]⟩
 ```
-<sub>`frag:16f00bd1` · L133–134 · uses [`sqrtNegDInE`](07-betaKInE-and-1-more.md#frag-ad30895e), [`sqrtNegDInE_sq`](#frag-66171330)</sub>
+<sub>`frag:16f00bd1` · L133–134 · uses [`sqrtNegDInE`](07-betaKInE-and-1-more.md#frag-ad30895e), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`sqrtNegDInE_sq`](#frag-66171330)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -203,7 +203,7 @@ lemma map_differentIdeal_eq_span_sqrtNegDInE :
     (differentIdeal ℤ (𝓞 P.K)).map (algebraMap (𝓞 P.K) (𝓞 (P.E s))) = span {P.sqrtNegDInE s} := by
   rw [(different_eq_span_and_adjoin_betaK P.d).1, map_span, Set.image_singleton, sqrtNegDInE]
 ```
-<sub>`frag:851833e7` · L137–140 · uses [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`sqrtNegDInE`](07-betaKInE-and-1-more.md#frag-ad30895e), [`different_eq_span_and_adjoin_betaK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/20-different_eq_span_and_adjoin_betaK.md#frag-beed974b)</sub>
+<sub>`frag:851833e7` · L137–140 · uses [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`sqrtNegDInE`](07-betaKInE-and-1-more.md#frag-ad30895e), [`different_eq_span_and_adjoin_betaK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/20-different_eq_span_and_adjoin_betaK.md#frag-beed974b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: fca050e6e3d9
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`triangleGLCard`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c67e9156) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`levelIndex`](../PathData.lean/14-levelIndex-and-1-more.md#frag-436c4a37) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
@@ -71,7 +72,7 @@ TODO(agent): one line saying what this block is.
 lemma exists_triangleGLCard_eq_mul_levelIndex (D : Data P) (j : ℕ) :
     ∃ C : ℂ, ∀ ϑ : D.MFoldTwist, D.triangleGLCard false ϑ j = C * levelIndex ϑ false 0 j := by
 ```
-<sub>`frag:9ceed219` · L90–95 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`triangleGLCard`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c67e9156), [`levelIndex`](../PathData.lean/14-levelIndex-and-1-more.md#frag-436c4a37)</sub>
+<sub>`frag:9ceed219` · L90–95 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`triangleGLCard`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c67e9156), [`levelIndex`](../PathData.lean/14-levelIndex-and-1-more.md#frag-436c4a37)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

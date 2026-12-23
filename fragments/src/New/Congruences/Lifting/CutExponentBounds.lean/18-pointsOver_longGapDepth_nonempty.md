@@ -38,12 +38,17 @@ content_hash: d71cc5574a53
 
 **Depends on:**
 - [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`FitsWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4) · `src/New/Congruences/Lifting/SidePoints.lean`
+- [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`CutSizes`](08-CutSizes.md#frag-cd5c4787)
 - [`Letter.stepBack`, `stdOrders`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Letter.IsLongGap`](04-Letter.IsLongGap.md#frag-fbf92358)
 - [`pointsOver`, `stopOrders`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-c719f4fb) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`longGapDepth`, `Letter.windowSteps`](10-cutOrders-and-2-more.md#frag-81ad5cdb)
+- [`Letter.IsKillingCut`](07-Letter.IsKillingCut.md#frag-35e69e95)
 - [`KillsCokernel`](../CupProductBound.lean/22-constantAt-and-2-more.md#frag-1312b14b) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`killsCokernel_of_isKillingCut`](14-killsCokernel_of_isKillingCut.md#frag-84f39a70)
 - [`killsCokernel_of_isUnramified`](../CupProductBound.lean/44-killsCokernel_of_isUnramified.md#frag-ff6cbe16) · `src/New/Congruences/Lifting/CupProductBound.lean`
@@ -57,6 +62,7 @@ content_hash: d71cc5574a53
 - [`phi_pow_smul_mem_pointsOver`](../SidePoints.lean/37-phi_pow_smul_mem_pointsOver.md#frag-ef7d0481) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`shiftedOrders`](../HodgeExpansion.lean/05-shiftedOrders-and-2-more.md#frag-f0909268) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`improvedOrders`](../ExponentLattices.lean/54-improvedOrders.md#frag-b63afd70) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`_root_.New.Lift.FitsWindows.le_add`](12-_root_.New.Lift.FitsWindows.le_add.md#frag-44fa00eb)
 
 **Used by:**
 - [`exists_mem_pointsOver_ruleBound_le_of_isLongGap`](20-exists_mem_pointsOver_ruleBound_le_of_isLongGap.md#frag-c5b2ca40)
@@ -92,7 +98,7 @@ lemma pointsOver_longGapDepth_nonempty {ε : k.Letter → ℤˣ} {s β : k.Lette
     (h_up : ∀ a : ℕ, a < l → a ≠ t → ∀ u ∈ S.jumpSet (i.stepBack a), -η ≤ u) (c : S.paramLattice) :
     (S.pointsOver c i (25 * κ) (stopOrders η l) (longGapDepth l t (2 * b))).Nonempty := by
 ```
-<sub>`frag:d6aaeb22` · L396–415 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`FitsWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4), [`CutSizes`](08-CutSizes.md#frag-cd5c4787), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705), [`Letter.IsLongGap`](04-Letter.IsLongGap.md#frag-fbf92358), [`pointsOver`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-c719f4fb), [`stopOrders`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-788eb7d4), [`longGapDepth`](10-cutOrders-and-2-more.md#frag-81ad5cdb)</sub>
+<sub>`frag:d6aaeb22` · L396–415 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`FitsWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`CutSizes`](08-CutSizes.md#frag-cd5c4787), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -159,7 +165,7 @@ TODO(agent): one line saying what this block is.
       JumpLattice.shiftedStdOrders, stdOrders, longGapDepth]
     omega
 ```
-<sub>`frag:8d7d5948` · L417–463 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705), [`KillsCokernel`](../CupProductBound.lean/22-constantAt-and-2-more.md#frag-1312b14b), [`killsCokernel_of_isKillingCut`](14-killsCokernel_of_isKillingCut.md#frag-84f39a70), [`killsCokernel_of_isUnramified`](../CupProductBound.lean/44-killsCokernel_of_isUnramified.md#frag-ff6cbe16), [`jump_le_of_fitsWindows`](../SafeMoves.lean/37-jump_le_of_fitsWindows.md#frag-95800b89), [`low_or_far_of_fitsWindows`](../SafeMoves.lean/36-low_or_far_of_fitsWindows.md#frag-21a36c11), [`pointsOver`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-c719f4fb) +12 more</sub>
+<sub>`frag:8d7d5948` · L417–463 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705), [`KillsCokernel`](../CupProductBound.lean/22-constantAt-and-2-more.md#frag-1312b14b), [`killsCokernel_of_isKillingCut`](14-killsCokernel_of_isKillingCut.md#frag-84f39a70) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

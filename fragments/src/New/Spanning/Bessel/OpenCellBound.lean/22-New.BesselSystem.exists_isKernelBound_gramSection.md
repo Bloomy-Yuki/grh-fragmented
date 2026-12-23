@@ -50,6 +50,7 @@ content_hash: a622c652ba43
 - [`exists_tube`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/36-exists_tube.md#frag-df72fb06) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
 - [`_root_.New.Shape.besselHaar₀`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`New.BesselSystem.lintegral_indicator_mul_enorm_sq_le`](12-New.BesselSystem.lintegral_indicator_mul_enorm_sq_le.md#frag-1aeeb69c)
+- [`IsTube.lintegral_indicator_le`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/35-IsTube.lintegral_indicator_le.md#frag-9c6d40d4) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
 - [`Shape.openCellConst_pos`](../Basic.lean/49-Shape.openCellConst_pos.md#frag-097fbb1b) · `src/New/Spanning/Bessel/Basic.lean`
 - [`New.BesselSystem.isL2Contraction_gramSection`](15-New.BesselSystem.isL2Contraction_gramSection.md#frag-997d4a4f)
 - [`gramDiscReal_div_two_le_and_isBoundedInCell`](04-gramDiscReal_div_two_le_and_isBoundedInCell.md#frag-26e2866b)
@@ -178,7 +179,7 @@ TODO(agent): one line saying what this block is.
       (norm_inv_mul_le_of_besselLength_le hM_eight le_rfl h_disc h_cell.norm_inv_le hs v.prop hz
         hgz)
 ```
-<sub>`frag:a0d96e1b` · L657–719 · uses [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`exists_tube`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/36-exists_tube.md#frag-df72fb06), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`_root_.New.Shape.besselHaar₀`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b), [`New.BesselSystem.lintegral_indicator_mul_enorm_sq_le`](12-New.BesselSystem.lintegral_indicator_mul_enorm_sq_le.md#frag-1aeeb69c), [`Shape.openCellConst`](../Basic.lean/48-linkMatrix-and-2-more.md#frag-8f2308c7) +11 more</sub>
+<sub>`frag:a0d96e1b` · L657–719 · uses [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`exists_tube`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/36-exists_tube.md#frag-df72fb06), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`_root_.New.Shape.besselHaar₀`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b), [`New.BesselSystem.lintegral_indicator_mul_enorm_sq_le`](12-New.BesselSystem.lintegral_indicator_mul_enorm_sq_le.md#frag-1aeeb69c), [`IsTube.lintegral_indicator_le`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/35-IsTube.lintegral_indicator_le.md#frag-9c6d40d4) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

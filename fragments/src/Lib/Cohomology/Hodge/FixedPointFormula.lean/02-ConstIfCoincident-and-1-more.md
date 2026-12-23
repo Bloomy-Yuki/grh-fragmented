@@ -36,9 +36,9 @@ content_hash: 4642fa404a0f
 **Source:** [`src/Lib/Cohomology/Hodge/FixedPointFormula.lean` L94–108](../../../../../../src/Lib/Cohomology/Hodge/FixedPointFormula.lean#L94-L108) · **File overview:** [FixedPointFormula.lean](README.md)
 
 **Depends on:**
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`SqZeroExt.fst`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-07f7c8cb) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-f9a36040) · `src/Lib/General/Geometry/EtaleCharts.lean`
-- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
 - [`exists_isCoincidenceSet`](03-exists_isCoincidenceSet.md#frag-2b06fc85)
@@ -71,7 +71,7 @@ abbrev ConstIfCoincident (u c : W ⟶ X) (x : W.obj (CommAlgCat.of k k[ε])) : P
   c.app (CommAlgCat.of k k[ε]) x = u.app (CommAlgCat.of k k[ε]) x →
     x = W.map (SqZeroExt.fst ≫ structureMap) x
 ```
-<sub>`frag:f4930b38` · L94–98 · uses [`SqZeroExt.fst`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-07f7c8cb), [`structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-f9a36040)</sub>
+<sub>`frag:f4930b38` · L94–98 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`SqZeroExt.fst`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-07f7c8cb), [`structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-f9a36040)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +99,7 @@ def IsCoincidenceSet (u c : W ⟶ X) (s : Finset (W.obj (CommAlgCat.of k k))) : 
   ∀ K : CommAlg k, IsField K → ∀ x : W.obj K, c.app K x = u.app K x →
     ∃ w ∈ s, x = W.map structureMap w
 ```
-<sub>`frag:5b3313ac` · L101–108 · uses [`ConstIfCoincident`](#frag-f4930b38), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-f9a36040)</sub>
+<sub>`frag:5b3313ac` · L101–108 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`ConstIfCoincident`](#frag-f4930b38), [`structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-f9a36040)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

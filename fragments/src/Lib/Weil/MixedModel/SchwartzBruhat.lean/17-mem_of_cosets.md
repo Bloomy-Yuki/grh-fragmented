@@ -36,11 +36,12 @@ content_hash: 7c4bae11703e
 **Source:** [`src/Lib/Weil/MixedModel/SchwartzBruhat.lean` L310–368](../../../../../../src/Lib/Weil/MixedModel/SchwartzBruhat.lean#L310-L368) · **File overview:** [SchwartzBruhat.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`integralBox`](02-integralBox-and-1-more.md#frag-657d618a)
 - [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`cosetIndicator`](04-detOn-and-1-more.md#frag-3cc17f35)
+- [`IsSchwartzBruhat`](03-IsSchwartzBruhat.md#frag-6331077d)
 - [`_root_.New.stdLattice`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`exists_natCast_smul_mem_of_isCompact`](../../../Adelic/Adeles/Basic.lean/51-exists_natCast_smul_mem_of_isCompact.md#frag-acf10239) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isCompact_stdLattice`](../../Construction/FiniteMultiplier.lean/14-isOpen_stdLattice-and-2-more.md#frag-12081fa0) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
@@ -72,7 +73,7 @@ lemma mem_of_cosets (P : Submodule ℂ ((n → 𝔸f E) → ℂ))
         cosetIndicator S t z ∈ P) :
     Ψ ∈ P := by
 ```
-<sub>`frag:7af44df7` · L310–318 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`integralBox`](02-integralBox-and-1-more.md#frag-657d618a), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`cosetIndicator`](04-detOn-and-1-more.md#frag-3cc17f35)</sub>
+<sub>`frag:7af44df7` · L310–318 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`integralBox`](02-integralBox-and-1-more.md#frag-657d618a), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`cosetIndicator`](04-detOn-and-1-more.md#frag-3cc17f35)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -141,7 +142,7 @@ end
 
 end IsSchwartzBruhat
 ```
-<sub>`frag:ee7b8a90` · L320–368 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`_root_.New.stdLattice`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`exists_natCast_smul_mem_of_isCompact`](../../../Adelic/Adeles/Basic.lean/51-exists_natCast_smul_mem_of_isCompact.md#frag-acf10239), [`isCompact_stdLattice`](../../Construction/FiniteMultiplier.lean/14-isOpen_stdLattice-and-2-more.md#frag-12081fa0), [`isUnit_natCast_finAdele`](../../../Adelic/Adeles/Basic.lean/50-algebraMap_mem_O-and-2-more.md#frag-a1e2ef81), [`integralBox`](02-integralBox-and-1-more.md#frag-657d618a), [`cosetIndicator`](04-detOn-and-1-more.md#frag-3cc17f35) +2 more</sub>
+<sub>`frag:ee7b8a90` · L320–368 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsSchwartzBruhat`](03-IsSchwartzBruhat.md#frag-6331077d), [`_root_.New.stdLattice`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`exists_natCast_smul_mem_of_isCompact`](../../../Adelic/Adeles/Basic.lean/51-exists_natCast_smul_mem_of_isCompact.md#frag-acf10239), [`isCompact_stdLattice`](../../Construction/FiniteMultiplier.lean/14-isOpen_stdLattice-and-2-more.md#frag-12081fa0), [`isUnit_natCast_finAdele`](../../../Adelic/Adeles/Basic.lean/50-algebraMap_mem_O-and-2-more.md#frag-a1e2ef81) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

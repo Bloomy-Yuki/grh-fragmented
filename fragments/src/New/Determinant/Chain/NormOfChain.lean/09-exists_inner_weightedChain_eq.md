@@ -37,6 +37,8 @@ content_hash: e1d2ef206925
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`HasAbsUpToNormPower`](../Moduli.lean/07-HasAbsUpToNormPower.md#frag-e4c02c0c) · `src/New/Determinant/Chain/Moduli.lean`
 - [`quotientRatio`](../Moduli.lean/18-quotientRatio.md#frag-f84d8140) · `src/New/Determinant/Chain/Moduli.lean`
 - [`targetForms`, `principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac) · `src/New/UpperBound/Objects/Rows.lean`
@@ -51,6 +53,7 @@ content_hash: e1d2ef206925
 - [`exists_hasSum_inner_triangleFirstLift`](../TriangleLifts.lean/27-exists_hasSum_inner_triangleFirstLift.md#frag-08276fce) · `src/New/Determinant/Chain/TriangleLifts.lean`
 - [`hasSum_inner_rallisOperator`](../../Norms/AdjointThetaLift.lean/39-coe_rallisOperator_apply-and-2-more.md#frag-43aeedcb) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`exists_isTriangle`](../ChainNorms.lean/19-exists_isTriangle.md#frag-33956eca) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`IsTriangle.exists_inner_weightedChain_eq`](../TriangleNorms.lean/22-IsTriangle.exists_inner_weightedChain_eq.md#frag-53ae5e12) · `src/New/Determinant/Chain/TriangleNorms.lean`
 - [`HasAbsUpToNormPower.const`](../Moduli.lean/09-HasAbsUpToNormPower.of_norm_sq_eq_mul_card_zpow-and-3-more.md#frag-1a6a1751) · `src/New/Determinant/Chain/Moduli.lean`
 
 **Used by:**
@@ -90,7 +93,7 @@ lemma exists_inner_weightedChain_eq :
             Fintype.card (D.Y 1 × D.RowIndex → (D.twistModulus ϑ 1).ResidueRing) ^ D.m *
             inner ℂ x (D.rallisProduct ϑ y) := by
 ```
-<sub>`frag:58ddf8bb` · L158–180 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`HasAbsUpToNormPower`](../Moduli.lean/07-HasAbsUpToNormPower.md#frag-e4c02c0c), [`quotientRatio`](../Moduli.lean/18-quotientRatio.md#frag-f84d8140), [`targetForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`weightedChain`](../TriangleNorms.lean/08-weightedChain.md#frag-c6c56620), [`triangleGLCard`](../../AuxiliaryForms/PathData.lean/12-gridTamePart-and-3-more.md#frag-c67e9156), [`triangleLift`](../TriangleLifts.lean/12-TriangleForm-and-3-more.md#frag-c723c416), [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) +3 more</sub>
+<sub>`frag:58ddf8bb` · L158–180 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`HasAbsUpToNormPower`](../Moduli.lean/07-HasAbsUpToNormPower.md#frag-e4c02c0c), [`quotientRatio`](../Moduli.lean/18-quotientRatio.md#frag-f84d8140), [`targetForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`weightedChain`](../TriangleNorms.lean/08-weightedChain.md#frag-c6c56620), [`triangleGLCard`](../../AuxiliaryForms/PathData.lean/12-gridTamePart-and-3-more.md#frag-c67e9156) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -141,7 +144,7 @@ TODO(agent): one line saying what this block is.
     ← inner_smul_right, ← LinearMap.smul_apply, ← h_prod]
   exact h_inner ϑ x.val y
 ```
-<sub>`frag:701e7be5` · L182–212 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`targetForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`rallisOnGood`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/10-rallisOnGood.md#frag-4fdfb8c9), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`exists_hasSum_inner_triangleFirstLift`](../TriangleLifts.lean/27-exists_hasSum_inner_triangleFirstLift.md#frag-08276fce) +8 more</sub>
+<sub>`frag:701e7be5` · L182–212 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`targetForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`rallisOnGood`](../../../Spanning/Multiplicities/EqualMultiplicities.lean/10-rallisOnGood.md#frag-4fdfb8c9) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

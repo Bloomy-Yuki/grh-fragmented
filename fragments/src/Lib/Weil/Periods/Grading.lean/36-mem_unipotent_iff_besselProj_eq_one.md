@@ -38,6 +38,8 @@ content_hash: 934636f91f47
 
 **Depends on:**
 - [`besselGroup`](09-besselGroup.md#frag-1c1be7eb)
+- [`Grading`](03-Grading.md#frag-8d1e1435)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`unipotent`](06-unipotent.md#frag-2b9ea3db)
 - [`besselProj`](34-besselProj.md#frag-b44019a5)
@@ -46,6 +48,7 @@ content_hash: 934636f91f47
 - [`adeleMatrix_besselProj`](35-adeleMatrix_besselProj-and-2-more.md#frag-f661e4e5)
 - [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`HasDegreeGe`](12-HasDegreeGe.md#frag-bb3515fb)
+- [`Space.isEmbedding_ratCoordMatrix`](14-Space.isEmbedding_ratCoordMatrix-and-2-more.md#frag-b9d1ca00)
 
 **Used by:**
 - [`mul_inv_inclX_besselProj_mem_unipotent`](37-mul_inv_inclX_besselProj_mem_unipotent-and-1-more.md#frag-0b392ca4)
@@ -72,7 +75,7 @@ lemma mem_unipotent_iff_besselProj_eq_one (r : Y.besselGroup) :
     Matrix.one_apply,
     sub_eq_zero]
 ```
-<sub>`frag:627b40ab` · L636–645 · uses [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotent`](06-unipotent.md#frag-2b9ea3db), [`besselProj`](34-besselProj.md#frag-b44019a5), [`mem_besselGroup_iff`](29-mem_besselGroup_iff.md#frag-9763ce49), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`adeleMatrix_besselProj`](35-adeleMatrix_besselProj-and-2-more.md#frag-f661e4e5), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) +1 more</sub>
+<sub>`frag:627b40ab` · L636–645 · uses [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotent`](06-unipotent.md#frag-2b9ea3db), [`besselProj`](34-besselProj.md#frag-b44019a5), [`mem_besselGroup_iff`](29-mem_besselGroup_iff.md#frag-9763ce49), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

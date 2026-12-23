@@ -44,6 +44,7 @@ content_hash: 5c825f8655d0
 
 **Used by:**
 - [`IsStationary.gram_pow_mulVec`](17-IsStationary.gram_pow_mulVec.md#frag-f84947ed)
+- [`IsSteep.exists_stationary_point`](../../../Spanning/Bessel/LargeFunction.lean/17-IsSteep.exists_stationary_point.md#frag-e60e78a0) · `src/New/Spanning/Bessel/LargeFunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-3e8c075c"></a>

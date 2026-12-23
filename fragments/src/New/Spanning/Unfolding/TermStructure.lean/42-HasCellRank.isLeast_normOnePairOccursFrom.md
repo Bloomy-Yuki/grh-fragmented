@@ -37,13 +37,15 @@ content_hash: 2345f8939aa2
 **Source:** [`src/New/Spanning/Unfolding/TermStructure.lean` L680–706](../../../../../../src/New/Spanning/Unfolding/TermStructure.lean#L680-L706) · **File overview:** [TermStructure.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HasCellRank`](../Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`G`, `frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`NormOnePairOccursFrom`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`HasCellRank.le_of_termDisc_eq_zero`](25-HasCellRank.le_of_termDisc_eq_zero.md#frag-f64b96dd)
 - [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`frameProducts_mulVec_of_frameImage_eq`](../Terms.lean/10-frameProducts_mulVec_of_frameImage_eq.md#frag-54b674d8) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`leadingMinor_eq_zero_of_mulVec_eq_zero`](41-leadingMinor_eq_zero_of_mulVec_eq_zero.md#frag-e4c255c9)
 
@@ -69,7 +71,7 @@ least index from which a norm-one pair occurs for `γ`, since a smaller index wo
 lemma HasCellRank.isLeast_normOnePairOccursFrom {j : Fin (𝔰.ϱ + 2)} (h_rank : S.HasCellRank j γ)
     (h_disc : S.termDisc γ = 0) : IsLeast {i : ℕ | NormOnePairOccursFrom i γ} j.val := by
 ```
-<sub>`frag:90bdb460` · L680–687 · uses [`HasCellRank`](../Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`NormOnePairOccursFrom`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304)</sub>
+<sub>`frag:90bdb460` · L680–687 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HasCellRank`](../Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`NormOnePairOccursFrom`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +109,7 @@ TODO(agent): one line saying what this block is.
     (h_above b (Fin.lt_def.2 (hij.trans_le hb))).right
   exact h_minor (leadingMinor_eq_zero_of_mulVec_eq_zero hx'_ne h_products hx'_above)
 ```
-<sub>`frag:ff916f23` · L689–706 · uses [`HasCellRank.le_of_termDisc_eq_zero`](25-HasCellRank.le_of_termDisc_eq_zero.md#frag-f64b96dd), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`frameProducts_mulVec_of_frameImage_eq`](../Terms.lean/10-frameProducts_mulVec_of_frameImage_eq.md#frag-54b674d8), [`leadingMinor_eq_zero_of_mulVec_eq_zero`](41-leadingMinor_eq_zero_of_mulVec_eq_zero.md#frag-e4c255c9)</sub>
+<sub>`frag:ff916f23` · L689–706 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HasCellRank.le_of_termDisc_eq_zero`](25-HasCellRank.le_of_termDisc_eq_zero.md#frag-f64b96dd), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`frameProducts_mulVec_of_frameImage_eq`](../Terms.lean/10-frameProducts_mulVec_of_frameImage_eq.md#frag-54b674d8) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

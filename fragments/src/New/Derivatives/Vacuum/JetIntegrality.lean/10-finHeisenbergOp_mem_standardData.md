@@ -39,7 +39,11 @@ content_hash: 4c4182686184
 **Depends on:**
 - [`𝔸f`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`integralAfter`, `standardData`](../IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-ab192b79) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`finHeisenbergOp_finHeisenbergOp`](../../../../Lib/Weil/Construction/VacuumProjections.lean/03-finHeisenbergOp_finHeisenbergOp.md#frag-1ec5f5fb) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`smul_mem_standardData_of_norm_le_one`, `finHeisenbergOp_intVacuum_mem_standardData`](09-integralAfter.stdLattice_le-and-2-more.md#frag-ced40aff)
@@ -67,7 +71,7 @@ lemma finHeisenbergOp_mem_standardData {x : n → 𝔸f (P.E s)}
     (hx : x ∈ integralAfter δ fun w : FinPlace (P.E s) ↦ ↑p ∈ w.asIdeal)
     (hf : f ∈ standardData V δ) : V.finHeisenbergOp x f ∈ standardData V δ := by
 ```
-<sub>`frag:c50b8a82` · L273–279 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`integralAfter`](../IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-ab192b79), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`standardData`](../IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-94ce4047), [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8)</sub>
+<sub>`frag:c50b8a82` · L273–279 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`integralAfter`](../IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-ab192b79), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +101,7 @@ TODO(agent): one line saying what this block is.
   | add f f' _ _ hf hf' => simpa using add_mem hf hf'
   | smul c f _ hf => simpa using smul_mem _ c hf
 ```
-<sub>`frag:3fbd158f` · L281–290 · uses [`finHeisenbergOp_finHeisenbergOp`](../../../../Lib/Weil/Construction/VacuumProjections.lean/03-finHeisenbergOp_finHeisenbergOp.md#frag-1ec5f5fb), [`smul_mem_standardData_of_norm_le_one`](09-integralAfter.stdLattice_le-and-2-more.md#frag-ced40aff), [`norm_map_selfDualAddChar`](../TightFrames.lean/28-cmPeriod_mem_cmCurve_lattice-and-1-more.md#frag-aa43834f), [`finHeisenbergOp_intVacuum_mem_standardData`](09-integralAfter.stdLattice_le-and-2-more.md#frag-8b1129c6)</sub>
+<sub>`frag:3fbd158f` · L281–290 · uses [`finHeisenbergOp_finHeisenbergOp`](../../../../Lib/Weil/Construction/VacuumProjections.lean/03-finHeisenbergOp_finHeisenbergOp.md#frag-1ec5f5fb), [`smul_mem_standardData_of_norm_le_one`](09-integralAfter.stdLattice_le-and-2-more.md#frag-ced40aff), [`norm_map_selfDualAddChar`](../TightFrames.lean/28-cmPeriod_mem_cmCurve_lattice-and-1-more.md#frag-aa43834f), [`finHeisenbergOp_intVacuum_mem_standardData`](09-integralAfter.stdLattice_le-and-2-more.md#frag-8b1129c6), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

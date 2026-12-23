@@ -38,6 +38,8 @@ content_hash: 3261530d6feb
 **Source:** [`src/New/UpperBound/Objects/LiftLawsModuloN.lean` L628–638](../../../../../../src/New/UpperBound/Objects/LiftLawsModuloN.lean#L628-L638) · **File overview:** [LiftLawsModuloN.lean](README.md)
 
 **Depends on:**
+- [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851)
 - [`upOperator`](15-upOperator.md#frag-1ac6c8aa)
 - [`map_mem_ramified`](37-map_mem_ramified.md#frag-4c12cfc6)
@@ -60,7 +62,7 @@ TODO(agent): one line saying what this block is.
 lemma upOperator_mem_ramified (hφ : φ ∈ ramified π) : upOperator π φ ∈ ramified π :=
   map_mem_ramified _ (fun x ψ ↦ LinearMap.congr_fun (scalar_commute_upOperator x).eq ψ) hφ
 ```
-<sub>`frag:7a72597d` · L628–630 · uses [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851), [`upOperator`](15-upOperator.md#frag-1ac6c8aa), [`map_mem_ramified`](37-map_mem_ramified.md#frag-4c12cfc6), [`scalar_commute_upOperator`](36-commute_upOperator-and-1-more.md#frag-852559e8)</sub>
+<sub>`frag:7a72597d` · L628–630 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851), [`upOperator`](15-upOperator.md#frag-1ac6c8aa), [`map_mem_ramified`](37-map_mem_ramified.md#frag-4c12cfc6), [`scalar_commute_upOperator`](36-commute_upOperator-and-1-more.md#frag-852559e8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +88,7 @@ lemma upOperator_pow_mem_ramified (hφ : φ ∈ ramified π) (q : ℕ) :
   | zero => exact hφ
   | succ q ih => simpa [pow_succ'] using upOperator_mem_ramified ih
 ```
-<sub>`frag:ba0a1f94` · L633–638 · uses [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851), [`upOperator`](15-upOperator.md#frag-1ac6c8aa), [`upOperator_mem_ramified`](#frag-7a72597d)</sub>
+<sub>`frag:ba0a1f94` · L633–638 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851), [`upOperator`](15-upOperator.md#frag-1ac6c8aa), [`upOperator_mem_ramified`](#frag-7a72597d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

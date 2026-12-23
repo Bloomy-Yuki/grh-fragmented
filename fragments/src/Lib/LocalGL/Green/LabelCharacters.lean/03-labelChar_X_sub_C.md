@@ -40,6 +40,7 @@ content_hash: 202df1b7034b
 - [`labelChar`](../TauFunctions.lean/07-labelChar.md#frag-98ba994b) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`charName`](../TauFunctions.lean/15-charName.md#frag-94f85ae1) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`detChar`](../TauFunctions.lean/08-IsLabel-and-2-more.md#frag-68dd0f25) · `src/Lib/LocalGL/Green/TauFunctions.lean`
+- [`Hall.rankPart`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`thetaChar`](../TauFunctions.lean/04-thetaChar-and-1-more.md#frag-b9f4b48f) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`greenCuspidal`, `brauerLift`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-63f4668d) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`labelChar_eq_greenTau`, `thetaChar_charName`](../TauFunctions.lean/16-charName_symm_apply-and-3-more.md#frag-94708712) · `src/Lib/LocalGL/Green/TauFunctions.lean`
@@ -114,7 +115,7 @@ A case of Green's identification of his rank-one characters with the multiplicat
 lemma labelChar_X_sub_C (χ : MulChar k ℂ) :
     labelChar T (X - C (charName T χ).val : k[X]) = (detChar χ).rankPart 1 := by
 ```
-<sub>`frag:e556bfa0` · L83–92 · uses [`labelChar`](../TauFunctions.lean/07-labelChar.md#frag-98ba994b), [`charName`](../TauFunctions.lean/15-charName.md#frag-94f85ae1), [`detChar`](../TauFunctions.lean/08-IsLabel-and-2-more.md#frag-68dd0f25)</sub>
+<sub>`frag:e556bfa0` · L83–92 · uses [`labelChar`](../TauFunctions.lean/07-labelChar.md#frag-98ba994b), [`charName`](../TauFunctions.lean/15-charName.md#frag-94f85ae1), [`detChar`](../TauFunctions.lean/08-IsLabel-and-2-more.md#frag-68dd0f25), [`Hall.rankPart`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -159,7 +160,7 @@ TODO(agent): one line saying what this block is.
   -- (`map_neg` and `map_mul` are left out so that `thetaChar_charName` applies to the argument)
   simp [h_rank_one, h_roots, detChar, θ, -map_neg, -map_mul, thetaChar_charName]
 ```
-<sub>`frag:2ff00792` · L94–118 · uses [`thetaChar`](../TauFunctions.lean/04-thetaChar-and-1-more.md#frag-b9f4b48f), [`charName`](../TauFunctions.lean/15-charName.md#frag-94f85ae1), [`labelChar`](../TauFunctions.lean/07-labelChar.md#frag-98ba994b), [`greenCuspidal`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-63f4668d), [`labelChar_eq_greenTau`](../TauFunctions.lean/16-charName_symm_apply-and-3-more.md#frag-94708712), [`greenTau`](../TauFunctions.lean/06-greenTau.md#frag-28e517fb), [`chosenRoot_X_sub_C`](../TauFunctions.lean/05-aeval_chosenRoot-and-1-more.md#frag-99f13dad), [`Hall.ext`](../HallAlgebra.lean/08-simClassOf_eq_of_equiv-and-5-more.md#frag-99ea6f00) +7 more</sub>
+<sub>`frag:2ff00792` · L94–118 · uses [`thetaChar`](../TauFunctions.lean/04-thetaChar-and-1-more.md#frag-b9f4b48f), [`charName`](../TauFunctions.lean/15-charName.md#frag-94f85ae1), [`labelChar`](../TauFunctions.lean/07-labelChar.md#frag-98ba994b), [`greenCuspidal`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-63f4668d), [`labelChar_eq_greenTau`](../TauFunctions.lean/16-charName_symm_apply-and-3-more.md#frag-94708712), [`greenTau`](../TauFunctions.lean/06-greenTau.md#frag-28e517fb), [`chosenRoot_X_sub_C`](../TauFunctions.lean/05-aeval_chosenRoot-and-1-more.md#frag-99f13dad), [`Hall.ext`](../HallAlgebra.lean/08-simClassOf_eq_of_equiv-and-5-more.md#frag-99ea6f00) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

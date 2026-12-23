@@ -37,7 +37,7 @@ content_hash: 64d5d9feba77
 **Source:** [`src/Lib/DiscreteSeries/Character/FormalDegree.lean` L312–318](../../../../../../src/Lib/DiscreteSeries/Character/FormalDegree.lean#L312-L318) · **File overview:** [FormalDegree.lean](README.md)
 
 **Depends on:**
-- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`, `compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 
 **Used by:**
@@ -62,7 +62,7 @@ lemma lowerCount_neg_compactForm_lt {ε : n → ℤˣ} (l : HCParam ε) {i j : n
     (ssubset_iff_of_subset (by grind)).2 ⟨i, by simpa using h_lt, by simp⟩
   simpa [lowerCount] using card_lt_card h_ssubset
 ```
-<sub>`frag:9453f9b7` · L312–318 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869)</sub>
+<sub>`frag:9453f9b7` · L312–318 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869), [`compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-64577e40)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

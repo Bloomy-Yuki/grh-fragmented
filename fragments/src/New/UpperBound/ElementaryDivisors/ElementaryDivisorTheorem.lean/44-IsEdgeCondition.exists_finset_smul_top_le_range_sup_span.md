@@ -53,7 +53,8 @@ content_hash: 4ec7c7214698
 - [`exists_finset_card_le_smul_top_le_sup_span`](07-exists_finset_card_le_smul_top_le_sup_span.md#frag-4e14e0e9)
 - [`sqrtPrime_mem_maximalIdeal`](33-sqrtPrime_mem_maximalIdeal.md#frag-2a0b07c3)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_colengthDvd_range_pairingMap_mul_edgeRestriction`](45-exists_colengthDvd_range_pairingMap_mul_edgeRestriction.md#frag-3b06e852)
 <!-- /frag:links -->
 
 <a id="frag-466fff61"></a>

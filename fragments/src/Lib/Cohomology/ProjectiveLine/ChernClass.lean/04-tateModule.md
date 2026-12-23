@@ -38,6 +38,7 @@ content_hash: b4aadd0ce522
 **Depends on:**
 - [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`kummerSeq`](03-kummerSeq.md#frag-e5164ebb)
+- [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 
 **Used by:**
 - [`instance : HasFlatValues (tateModule g)`](05-instance-HasFlatValues-tateModule-g.md#frag-3ae48c5d)
@@ -85,7 +86,7 @@ Hom(ℚ, G_m) → G_m. A member χ is a compatible system χ(1/n) of n-th roots 
 n ≥ 1, so all primes are included, not only ℓ. -/
 abbrev tateModule : AbFunctor C := (kummerSeq g).X₁
 ```
-<sub>`frag:783af17f` · L89–94 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`kummerSeq`](03-kummerSeq.md#frag-e5164ebb)</sub>
+<sub>`frag:783af17f` · L89–94 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`kummerSeq`](03-kummerSeq.md#frag-e5164ebb), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

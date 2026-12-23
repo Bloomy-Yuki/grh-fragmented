@@ -38,6 +38,7 @@ content_hash: ac2464fe113d
 **Depends on:**
 - [`TameLocalChar`](../../../Adelic/Adeles/LocalFactors.lean/19-TameLocalChar.md#frag-1c59e55b) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`localChar`](10-localChar.md#frag-28dd7ba7)
+- [`SplitTameChar`](08-SplitTameChar.md#frag-65f2d66b)
 - [`residueAt`](13-residueAt-and-3-more.md#frag-057a3447)
 - [`mem_O_locProd`](../../../Adelic/Adeles/LocalFactors.lean/23-mem_O_locProd.md#frag-df9b73f1) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`invOnUnits`](../../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-09d709a7) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
@@ -93,7 +94,7 @@ end New.Exchange
 
 end
 ```
-<sub>`frag:b31147da` · L436–469 · uses [`TameLocalChar`](../../../Adelic/Adeles/LocalFactors.lean/19-TameLocalChar.md#frag-1c59e55b), [`localChar`](10-localChar.md#frag-28dd7ba7), [`residueAt`](13-residueAt-and-3-more.md#frag-057a3447), [`mem_O_locProd`](../../../Adelic/Adeles/LocalFactors.lean/23-mem_O_locProd.md#frag-df9b73f1), [`invOnUnits`](../../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-09d709a7), [`isIntegralUnit_iff_isUnit`](../../../Adelic/Adeles/LocalFactors.lean/20-isIntegralUnit_iff_isUnit.md#frag-b721b66c), [`localChar_apply_of_isUnit`](17-localChar_apply_of_isUnit.md#frag-3ae71b8d)</sub>
+<sub>`frag:b31147da` · L436–469 · uses [`TameLocalChar`](../../../Adelic/Adeles/LocalFactors.lean/19-TameLocalChar.md#frag-1c59e55b), [`localChar`](10-localChar.md#frag-28dd7ba7), [`SplitTameChar`](08-SplitTameChar.md#frag-65f2d66b), [`residueAt`](13-residueAt-and-3-more.md#frag-057a3447), [`mem_O_locProd`](../../../Adelic/Adeles/LocalFactors.lean/23-mem_O_locProd.md#frag-df9b73f1), [`invOnUnits`](../../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-09d709a7), [`isIntegralUnit_iff_isUnit`](../../../Adelic/Adeles/LocalFactors.lean/20-isIntegralUnit_iff_isUnit.md#frag-b721b66c), [`localChar_apply_of_isUnit`](17-localChar_apply_of_isUnit.md#frag-3ae71b8d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

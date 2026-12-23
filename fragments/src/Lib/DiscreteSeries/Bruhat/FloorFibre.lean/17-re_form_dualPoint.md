@@ -36,6 +36,7 @@ content_hash: 81b143a579f5
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean` L288–299](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean#L288-L299) · **File overview:** [FloorFibre.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`dualPoint`](15-dualPoint.md#frag-42c4c370)
@@ -69,7 +70,7 @@ lemma re_form_dualPoint (a : Fin 𝔰.ϱ) (μ : ℂ) (v : {i : 𝔰.BesselIndex 
     simp [dualPoint, mulVec_add, mulVec_smul, inclMatrix_val_mulVec, -mulVec_mulVec]
   linarith
 ```
-<sub>`frag:3c35aa7b` · L288–299 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`dualPoint`](15-dualPoint.md#frag-42c4c370), [`J₁`](../../Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`inclMatrix_val_mulVec`](../FloorGroups.lean/26-splitGram_col-and-4-more.md#frag-9b0b168c)</sub>
+<sub>`frag:3c35aa7b` · L288–299 · uses [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`dualPoint`](15-dualPoint.md#frag-42c4c370), [`J₁`](../../Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`inclMatrix_val_mulVec`](../FloorGroups.lean/26-splitGram_col-and-4-more.md#frag-9b0b168c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

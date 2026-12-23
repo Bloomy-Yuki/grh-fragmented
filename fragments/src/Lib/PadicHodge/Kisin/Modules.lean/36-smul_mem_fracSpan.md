@@ -37,7 +37,12 @@ content_hash: eddffcb3b709
 **Source:** [`src/Lib/PadicHodge/Kisin/Modules.lean` L655–664](../../../../../../src/Lib/PadicHodge/Kisin/Modules.lean#L655-L664) · **File overview:** [Modules.lean](README.md)
 
 **Depends on:**
+- [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4)
+- [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7)
+- [`Coeffs`](06-Coeffs.md#frag-44653798)
 - [`fracSpan`](14-formsOfType-and-3-more.md#frag-e6eeb749)
+- [`FrobGroup`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`frobGroup_smul_smul`](10-frobGroup_smul_smul.md#frag-3b4cd8af)
 - [`smul_mem_ainfLattice`](35-smul_mem_ainfLattice.md#frag-726cfd43)
 
@@ -62,7 +67,7 @@ TODO(agent): one line saying what this block is.
 /-- `L.fracSpan` is stable under ℤ × Γ: if r x lies in the lattice, so does (m r)(m x). -/
 lemma smul_mem_fracSpan : x ∈ L.fracSpan → m • x ∈ L.fracSpan := by
 ```
-<sub>`frag:c96249dc` · L655–656 · uses [`fracSpan`](14-formsOfType-and-3-more.md#frag-e6eeb749)</sub>
+<sub>`frag:c96249dc` · L655–656 · uses [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`fracSpan`](14-formsOfType-and-3-more.md#frag-e6eeb749), [`FrobGroup`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +94,7 @@ TODO(agent): one line saying what this block is.
     rw [← frobGroup_smul_smul]
     exact smul_mem_ainfLattice m hrx
 ```
-<sub>`frag:c9caa3f1` · L658–664 · uses [`frobGroup_smul_smul`](10-frobGroup_smul_smul.md#frag-3b4cd8af), [`smul_mem_ainfLattice`](35-smul_mem_ainfLattice.md#frag-726cfd43)</sub>
+<sub>`frag:c9caa3f1` · L658–664 · uses [`FrobGroup`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`frobGroup_smul_smul`](10-frobGroup_smul_smul.md#frag-3b4cd8af), [`smul_mem_ainfLattice`](35-smul_mem_ainfLattice.md#frag-726cfd43)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -64,6 +64,7 @@ content_hash: dd7418d30879
 - [`projOn_vacElem`](../../../Weil/Construction/VacuumProjections.lean/26-projOn_vacElem-and-2-more.md#frag-a602871a) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`SiegelWeil.maximum_principle`](../../../Weil/Unramified/HeckeTransfer.lean/28-SiegelWeil.maximum_principle.md#frag-72a92d54) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`New.SiegelWeil.sum_norm_transferWeight_lt`](34-New.SiegelWeil.sum_norm_transferWeight_lt.md#frag-3db2b50d)
+- [`finHeisenbergOp`, `projOn`](../../../Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
 **Used by:**
 - [`New.SiegelWeil.siegel_weil`](../WeilRange.lean/16-New.SiegelWeil.siegel_weil.md#frag-b9f90c00) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
@@ -169,7 +170,7 @@ end CuspidalVanishing
 
 end
 ```
-<sub>`frag:9f0e665b` · L980–1032 · uses [`map_eq_zero_of_map_integrated_eq_zero`](../../../Weil/Construction/VacuumProjections.lean/38-map_eq_zero_of_map_integrated_eq_zero.md#frag-80fc0a7b), [`projOn_empty`](../../../Weil/Construction/VacuumProjections.lean/34-projOn_empty.md#frag-a773b2fb), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`polyVector`](../../../Weil/Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`vacElem`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +22 more</sub>
+<sub>`frag:9f0e665b` · L980–1032 · uses [`map_eq_zero_of_map_integrated_eq_zero`](../../../Weil/Construction/VacuumProjections.lean/38-map_eq_zero_of_map_integrated_eq_zero.md#frag-80fc0a7b), [`projOn_empty`](../../../Weil/Construction/VacuumProjections.lean/34-projOn_empty.md#frag-a773b2fb), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`polyVector`](../../../Weil/Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`vacElem`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +24 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

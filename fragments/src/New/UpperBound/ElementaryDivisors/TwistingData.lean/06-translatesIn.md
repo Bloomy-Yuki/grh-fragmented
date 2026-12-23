@@ -39,6 +39,7 @@ content_hash: c7ddb5bfa14c
 - [`Exponents`](02-Exponents-and-2-more.md#frag-67db6330)
 - [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`letterRep`](05-P-and-9-more.md#frag-5b8fb2bb)
+- [`FrobeniusCycle`](04-FrobeniusCycle.md#frag-8206d67e)
 
 **Used by:**
 - [`mem_translatesIn_iff`](../Edges.lean/13-mem_translatesIn_iff.md#frag-b9bc080b) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
@@ -69,7 +70,7 @@ def translatesIn (τ : Fin k → ℕ) (I : Ideal R) (B : Set (Exponents N k n)) 
     smul_mem' c F hF g hg β hβ := by
       simpa [mulVec_smul] using I.mul_mem_left c (hF g hg β hβ) }
 ```
-<sub>`frag:1ec27a7a` · L188–198 · uses [`Exponents`](02-Exponents-and-2-more.md#frag-67db6330), [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f), [`letterRep`](05-P-and-9-more.md#frag-5b8fb2bb)</sub>
+<sub>`frag:1ec27a7a` · L188–198 · uses [`Exponents`](02-Exponents-and-2-more.md#frag-67db6330), [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f), [`letterRep`](05-P-and-9-more.md#frag-5b8fb2bb), [`FrobeniusCycle`](04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

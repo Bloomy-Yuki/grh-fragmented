@@ -37,10 +37,12 @@ content_hash: 5b07f5a0a03b
 **Source:** [`src/Lib/ClassField/LocalDuality/CrystallineDuality.lean` L761–837](../../../../../../src/Lib/ClassField/LocalDuality/CrystallineDuality.lean#L761-L837) · **File overview:** [CrystallineDuality.lean](README.md)
 
 **Depends on:**
+- [`OverGp`](../../../PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsLocalGalois`](../../Places/GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`IsPotentiallyCrystalline`](../../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`GalLattice`](02-GalLattice.md#frag-383770f6)
 - [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`pPowMultiples`](../../../PadicHodge/BlochKato.lean/11-pPowMultiples.md#frag-5ab8d5aa) · `src/Lib/PadicHodge/BlochKato.lean`
@@ -52,10 +54,8 @@ content_hash: 5b07f5a0a03b
 - [`DiscreteModule.evalCup`](../../GaloisCohomology/KummerCyclicClasses.lean/12-DiscreteModule.evalCup.md#frag-c1c0f689) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`exists_openNormalSubgroup_apply_eq`](../../Places/LocalFields.lean/21-exists_openNormalSubgroup_apply_eq.md#frag-5a5d7895) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`exists_open_sylow`](../../../General/Algebra/CartanMap.lean/12-exists_open_sylow.md#frag-47bfb551) · `src/Lib/General/Algebra/CartanMap.lean`
-- [`OverGp`](../../../PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Period.IsPotentiallyCrystalline.exists_twist_jump_pos`](28-Period.IsPotentiallyCrystalline.exists_twist_jump_pos.md#frag-51c96f4c)
 - [`Period.dual_reduction_equivariant`](34-Period.dual_reduction_equivariant.md#frag-4c0bd836)
-- [`GalLattice`](02-GalLattice.md#frag-383770f6)
 - [`restrictTo`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`IsPotentiallyCrystalline.reducedCocycle`](../../../PadicHodge/BlochKato.lean/18-IsPotentiallyCrystalline.reducedCocycle.md#frag-bc614917) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`B2`](../../GaloisCohomology/ContinuousCocycles.lean/06-B2.md#frag-6292d48d) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
@@ -67,6 +67,8 @@ content_hash: 5b07f5a0a03b
 - [`Period.card_quotient_span_localFieldOf`](31-Period.card_quotient_span_localFieldOf.md#frag-b1fe21a4)
 - [`Period.IsPotentiallyCrystalline.card_range_reducedCocycle_mul`](30-Period.IsPotentiallyCrystalline.card_range_reducedCocycle_mu.md#frag-d39bb0c9)
 - [`DiscreteModule.local_duality_card_dvd`](../DualityInequality.lean/08-DiscreteModule.local_duality_card_dvd.md#frag-31811c5e) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
+- [`IsPotentiallyCrystalline.holdsCorestrictions`](../../../PadicHodge/BlochKato.lean/20-IsPotentiallyCrystalline.holdsCorestrictions.md#frag-d8ec10a8) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`FiniteKilledFixedInj`](../../../General/Algebra/CartanMap.lean/06-FiniteKilledFixedInj.md#frag-90fb177f) · `src/Lib/General/Algebra/CartanMap.lean`
 
 **Used by:**
 - [`Period.IsPotentiallyCrystalline.relIndex_dvd_of_orthogonal`](36-Period.IsPotentiallyCrystalline.relIndex_dvd_of_orthogonal.md#frag-e6597bd9)
@@ -104,7 +106,7 @@ lemma Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_card_dvd
     Nat.card (pairingAnnihilator V.evalCup Y) * Nat.card Y ∣
       ((ℓ ^ m) ^ finrank ℤ_[ℓ] L) ^ (2 + 𝒥.toGp.range.index) := by
 ```
-<sub>`frag:0c984b8b` · L761–782 · uses [`IsLocalGalois`](../../Places/GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`IsPotentiallyCrystalline`](../../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`pPowMultiples`](../../../PadicHodge/BlochKato.lean/11-pPowMultiples.md#frag-5ab8d5aa), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) +5 more</sub>
+<sub>`frag:0c984b8b` · L761–782 · uses [`OverGp`](../../../PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`IsLocalGalois`](../../Places/GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`IsPotentiallyCrystalline`](../../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`GalLattice`](02-GalLattice.md#frag-383770f6), [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -178,7 +180,7 @@ TODO(agent): one line saying what this block is.
     _ = ((ℓ ^ m) ^ finrank ℤ_[ℓ] L) ^ (2 + 𝒥.toGp.range.index) :=
         card_range_reducedCocycle_mul (L := ⟨L, σ⟩) (L' := ⟨L', σ'⟩) hj hσ hσ' b hbσ ..
 ```
-<sub>`frag:4bcdf2c3` · L784–837 · uses [`exists_openNormalSubgroup_apply_eq`](../../Places/LocalFields.lean/21-exists_openNormalSubgroup_apply_eq.md#frag-5a5d7895), [`exists_open_sylow`](../../../General/Algebra/CartanMap.lean/12-exists_open_sylow.md#frag-47bfb551), [`OverGp`](../../../PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`Period.IsPotentiallyCrystalline.exists_twist_jump_pos`](28-Period.IsPotentiallyCrystalline.exists_twist_jump_pos.md#frag-51c96f4c), [`DiscreteModule.cartierDual`](../../GaloisCohomology/KummerCyclicClasses.lean/10-DiscreteModule.cartierDual.md#frag-979fb578), [`Period.dual_reduction_equivariant`](34-Period.dual_reduction_equivariant.md#frag-4c0bd836), [`GalLattice`](02-GalLattice.md#frag-383770f6), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5) +13 more</sub>
+<sub>`frag:4bcdf2c3` · L784–837 · uses [`GalLattice`](02-GalLattice.md#frag-383770f6), [`exists_openNormalSubgroup_apply_eq`](../../Places/LocalFields.lean/21-exists_openNormalSubgroup_apply_eq.md#frag-5a5d7895), [`exists_open_sylow`](../../../General/Algebra/CartanMap.lean/12-exists_open_sylow.md#frag-47bfb551), [`OverGp`](../../../PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`Period.IsPotentiallyCrystalline.exists_twist_jump_pos`](28-Period.IsPotentiallyCrystalline.exists_twist_jump_pos.md#frag-51c96f4c), [`DiscreteModule.cartierDual`](../../GaloisCohomology/KummerCyclicClasses.lean/10-DiscreteModule.cartierDual.md#frag-979fb578), [`Period.dual_reduction_equivariant`](34-Period.dual_reduction_equivariant.md#frag-4c0bd836), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

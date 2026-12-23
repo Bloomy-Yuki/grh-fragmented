@@ -38,6 +38,7 @@ content_hash: adfd471c596c
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`NodeFamily`, `EdgeTuple`, `tupleAction`, `edgeCharProd`, `edgeChar`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e6a71a7f) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`GridForm`, `gridKernel`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
@@ -47,8 +48,9 @@ content_hash: adfd471c596c
 - [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`gridSpace`](../PathData.lean/09-gridSpace.md#frag-0b41185d) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`column`](../GridPaths.lean/03-append-and-3-more.md#frag-6d0883c2) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
-- [`column_self`, `column_of_lt`](../GridPaths.lean/04-column_self-and-2-more.md#frag-88f24617) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
+- [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`formMap`, `edges`, `columnEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-f9ca464d) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`column_self`, `column_of_lt`](../GridPaths.lean/04-column_self-and-2-more.md#frag-88f24617) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
 - [`Rows.liftMod`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/12-Rows.liftMod.md#frag-771c1c7a) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`Rows.reductionGL_liftMod`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/13-Rows.reductionGL_liftMod-and-1-more.md#frag-1c731449) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`transposedMove`](../PathData.lean/24-transposedMove-and-1-more.md#frag-bf61719b) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
@@ -56,6 +58,7 @@ content_hash: adfd471c596c
 - [`pairWeil_modDatum_single`](../../../../Lib/Weil/Seesaw.lean/03-pairWeil_modDatum_single.md#frag-79baf6de) · `src/Lib/Weil/Seesaw.lean`
 - [`gridChar_det`](../PathData.lean/25-gridChar_det.md#frag-23f85d72) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`eq_and_le_of_mem_edges`](../PathData.lean/42-eq_and_le_of_mem_edges.md#frag-1ed29603) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`IsEdgeFamily.isArrow_modDatum`](../../../../Lib/Weil/Seesaw.lean/16-IsEdgeFamily.isArrow_modDatum.md#frag-6f1c9ebe) · `src/Lib/Weil/Seesaw.lean`
 
 **Used by:**
 - [`diagonalPeriodForm_tupleAction`](11-diagonalPeriodForm_tupleAction.md#frag-bab14e72)
@@ -86,7 +89,7 @@ lemma formRep_formMap_column_tupleAction {D : Data P} {ϑ : D.MFoldTwist} {g : N
         ((GridPath.column hb).formMap (tupleAction g S) z F) =
       edgeCharProd g ((GridPath.column hb).edges z) • (GridPath.column hb).formMap S z F := by
 ```
-<sub>`frag:7fd5850d` · L278–292 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`NodeFamily`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e6a71a7f), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5) +6 more</sub>
+<sub>`frag:7fd5850d` · L278–292 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`NodeFamily`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e6a71a7f), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -132,7 +135,7 @@ TODO(agent): one line saying what this block is.
     rw [h_edge, ih u hu (ite_eq_left ·), map_smul, smul_smul]
     simp [edgeCharProd, prod_insert he]
 ```
-<sub>`frag:4dedebb1` · L294–319 · uses [`column_self`](../GridPaths.lean/04-column_self-and-2-more.md#frag-88f24617), [`formMap`](../PathData.lean/39-columnEdge-and-3-more.md#frag-f9ca464d), [`edges`](../PathData.lean/39-columnEdge-and-3-more.md#frag-81ae9134), [`edgeCharProd`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-bc13f864), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5), [`Rows.liftMod`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/12-Rows.liftMod.md#frag-771c1c7a) +15 more</sub>
+<sub>`frag:4dedebb1` · L294–319 · uses [`column_self`](../GridPaths.lean/04-column_self-and-2-more.md#frag-88f24617), [`formMap`](../PathData.lean/39-columnEdge-and-3-more.md#frag-f9ca464d), [`edges`](../PathData.lean/39-columnEdge-and-3-more.md#frag-81ae9134), [`edgeCharProd`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-bc13f864), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5), [`Rows.liftMod`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/12-Rows.liftMod.md#frag-771c1c7a) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

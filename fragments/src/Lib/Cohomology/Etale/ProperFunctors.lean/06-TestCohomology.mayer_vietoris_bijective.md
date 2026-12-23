@@ -37,8 +37,8 @@ content_hash: ae0641e1969e
 **Source:** [`src/Lib/Cohomology/Etale/ProperFunctors.lean` L150–170](../../../../../../src/Lib/Cohomology/Etale/ProperFunctors.lean#L150-L170) · **File overview:** [ProperFunctors.lean](README.md)
 
 **Depends on:**
+- [`PointFunctor`, `locConstCoeff`, `testIncl`, `TestCohomology.map`, `TestRing`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`locConstCoeff`, `testIncl`, `TestCohomology.map`, `TestRing`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`mayer_vietoris_shortExact`](../DenseSubfunctors.lean/03-mayer_vietoris_shortExact.md#frag-bd34ac31) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`H`, `freeAb`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`hasPartitions_locConstCoeff`](../DenseSubfunctors.lean/28-hasPartitions_locConstCoeff.md#frag-74af6021) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
@@ -69,7 +69,7 @@ lemma TestCohomology.mayer_vietoris_bijective (hUW : U ≤ W) (hVW : V ≤ W)
     (h_zero : ∀ B : CommRingCat, (U ⊓ V).toFunctor.obj B → (0 : B) = 1) :
     Bijective ((map Λ (homOfLe hUW) n).prod (map Λ (homOfLe hVW) n)) := by
 ```
-<sub>`frag:083826eb` · L150–156 · uses [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`TestCohomology.map`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-090b4823)</sub>
+<sub>`frag:083826eb` · L150–156 · uses [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`IsCohomDense`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`TestCohomology.map`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-090b4823)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +102,7 @@ TODO(agent): one line saying what this block is.
   exact biprodAddEquiv.bijective.comp ((isCohomEquiv_quotient_of_acyclic h_exact h_acyclic n).comp
     (isCohomEquiv_sup_of_isCohomDense h_dense h_le n))
 ```
-<sub>`frag:5a9ce5ab` · L158–170 · uses [`testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`mayer_vietoris_shortExact`](../DenseSubfunctors.lean/03-mayer_vietoris_shortExact.md#frag-bd34ac31), [`H`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`hasPartitions_locConstCoeff`](../DenseSubfunctors.lean/28-hasPartitions_locConstCoeff.md#frag-74af6021), [`TestRing`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d99cc31f), [`TestCohomology.prod_map_homOfLe_eq_comp`](04-TestCohomology.prod_map_homOfLe_eq_comp.md#frag-9ca14b0d) +2 more</sub>
+<sub>`frag:5a9ce5ab` · L158–170 · uses [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`mayer_vietoris_shortExact`](../DenseSubfunctors.lean/03-mayer_vietoris_shortExact.md#frag-bd34ac31), [`H`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`hasPartitions_locConstCoeff`](../DenseSubfunctors.lean/28-hasPartitions_locConstCoeff.md#frag-74af6021), [`TestRing`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d99cc31f) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

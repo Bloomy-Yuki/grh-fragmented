@@ -39,6 +39,8 @@ content_hash: a1c014ead815
 - [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`integralFormsAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/08-integralFormsAt.md#frag-d355b77f) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05) · `src/New/UpperBound/Objects/Columns.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`dualPointN`, `diagPoint`](../SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-dfa52ede) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
 - [`GaugeLe`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-cb2d7021) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -81,7 +83,7 @@ source form `φ` is integral at `d` if the coordinates of `(g * d)⁻¹ φ g` ar
 lemma integralFormsAt_one_le :
     integralFormsAt D.SourceForm 1 ≤ integralFormsAt D.SourceForm (D.dualPointN 0) := by
 ```
-<sub>`frag:932713fc` · L128–134 · uses [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`integralFormsAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/08-integralFormsAt.md#frag-d355b77f), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`dualPointN`](../SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-dfa52ede)</sub>
+<sub>`frag:932713fc` · L128–134 · uses [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`integralFormsAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/08-integralFormsAt.md#frag-d355b77f), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`dualPointN`](../SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-dfa52ede)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +122,7 @@ TODO(agent): one line saying what this block is.
     _ ≤ ‖ξ‖ := Rows.norm_schur_mulVec_le .refl hA ξ
     _ ≤ 1 := h_integral g
 ```
-<sub>`frag:7153f1c4` · L136–154 · uses [`GaugeLe`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-cb2d7021), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`diagPoint`](../SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-e748f705), [`nonInducedPlaces`](../SetupAtLevel.lean/02-nonInducedPlaces.md#frag-dadef0a9), [`piNPlaces`](../../Objects/Columns.lean/28-piNPlaces.md#frag-83b44058), [`dualPointN`](../SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-dfa52ede) +14 more</sub>
+<sub>`frag:7153f1c4` · L136–154 · uses [`GaugeLe`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-cb2d7021), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`diagPoint`](../SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-e748f705), [`nonInducedPlaces`](../SetupAtLevel.lean/02-nonInducedPlaces.md#frag-dadef0a9) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

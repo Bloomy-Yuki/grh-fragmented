@@ -37,6 +37,8 @@ content_hash: 55c114be06a5
 
 **Depends on:**
 - [`dualResolutionFactor`](23-dualResolutionFactor.md#frag-3195a592)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`b`, `q₁`, `Φ`, `f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`HasLogUpper`](../../../Reduction/Data/Magnitudes.lean/07-HasLogUpper-and-1-more.md#frag-fd810c6c) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`ceilLogQ₁`, `dualVector`](14-ceilLogQ1-and-2-more.md#frag-b65b8a43)
@@ -69,7 +71,7 @@ j + conj β ^ j` is at most `b`. This number is the length of the tight frame of
 lemma le_b_of_eq_dualResolutionFactor {h : ℕ}
     (h_length : (h : ℂ) = P.dualResolutionFactor D.towerExp) : (h : ℝ) ≤ D.b := by
 ```
-<sub>`frag:2a876418` · L789–796 · uses [`dualResolutionFactor`](23-dualResolutionFactor.md#frag-3195a592), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049)</sub>
+<sub>`frag:2a876418` · L789–796 · uses [`dualResolutionFactor`](23-dualResolutionFactor.md#frag-3195a592), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +110,7 @@ TODO(agent): one line saying what this block is.
         grw [h_sum, norm_quadGen_le]
     _ ≤ D.b := D.le_of_hasLogBound
 ```
-<sub>`frag:6a720d62` · L798–816 · uses [`HasLogUpper`](../../../Reduction/Data/Magnitudes.lean/07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`ceilLogQ₁`](14-ceilLogQ1-and-2-more.md#frag-b65b8a43), [`hasLogUpper_pow_ceilLogQ₁`](37-hasLogUpper_pow_ceilLogQ1.md#frag-5177f15c), [`dualResolutionFactor`](23-dualResolutionFactor.md#frag-3195a592), [`q₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`dualVector`](14-ceilLogQ1-and-2-more.md#frag-28a5b286), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568) +6 more</sub>
+<sub>`frag:6a720d62` · L798–816 · uses [`HasLogUpper`](../../../Reduction/Data/Magnitudes.lean/07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ceilLogQ₁`](14-ceilLogQ1-and-2-more.md#frag-b65b8a43), [`hasLogUpper_pow_ceilLogQ₁`](37-hasLogUpper_pow_ceilLogQ1.md#frag-5177f15c), [`dualResolutionFactor`](23-dualResolutionFactor.md#frag-3195a592), [`q₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

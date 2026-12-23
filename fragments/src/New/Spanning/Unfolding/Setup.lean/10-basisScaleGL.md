@@ -37,8 +37,10 @@ content_hash: 1721aec0e7fd
 
 **Depends on:**
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`diagGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`basisScale`](04-reduction-and-4-more.md#frag-8deece9e)
+- [`Filling`](02-Filling.md#frag-3ff070d0)
 - [`basisScale_ne_zero`](09-basisScale_besselFrame-and-5-more.md#frag-1658b939)
 
 **Used by:**
@@ -63,7 +65,7 @@ the normalised basis at v. -/
 def basisScaleGL (v : InfinitePlace E) : GL 𝔰.BesselIndex ℂ :=
   diagGL fun i : 𝔰.BesselIndex ↦ Units.mk0 (S.basisScale v i) (S.basisScale_ne_zero v i)
 ```
-<sub>`frag:2742210b` · L345–348 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`diagGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`basisScale`](04-reduction-and-4-more.md#frag-8deece9e), [`basisScale_ne_zero`](09-basisScale_besselFrame-and-5-more.md#frag-1658b939)</sub>
+<sub>`frag:2742210b` · L345–348 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`diagGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`basisScale`](04-reduction-and-4-more.md#frag-8deece9e), [`Filling`](02-Filling.md#frag-3ff070d0), [`basisScale_ne_zero`](09-basisScale_besselFrame-and-5-more.md#frag-1658b939)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

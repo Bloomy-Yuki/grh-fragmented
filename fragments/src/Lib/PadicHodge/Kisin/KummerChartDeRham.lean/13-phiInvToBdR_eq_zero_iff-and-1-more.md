@@ -37,8 +37,11 @@ content_hash: 2705b0551db7
 
 **Depends on:**
 - [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`phiInvToBdR`](12-phiInvToBdR-and-1-more.md#frag-3fcd5eac)
+- [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
+- [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`hodgeFil`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e) · `src/Lib/PadicHodge/TateSen.lean`
 - [`mem_hodgeFil`](../../TateSen.lean/12-mem_hodgeFil-and-3-more.md#frag-b5657278) · `src/Lib/PadicHodge/TateSen.lean`
 - [`smul_tUnit_zpow`](../../TateSen.lean/16-smul_tUnit_zpow.md#frag-15fd6388) · `src/Lib/PadicHodge/TateSen.lean`
@@ -64,7 +67,7 @@ omit [KummerChart Γ] in
 @[simp] lemma phiInvToBdR_eq_zero_iff : phiInvToBdR a r = 0 ↔ r = 0 := by
   simp [phiInvToBdR, inv_smul_eq_iff]
 ```
-<sub>`frag:99a4930c` · L283–287 · uses [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`phiInvToBdR`](12-phiInvToBdR-and-1-more.md#frag-3fcd5eac)</sub>
+<sub>`frag:99a4930c` · L283–287 · uses [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`phiInvToBdR`](12-phiInvToBdR-and-1-more.md#frag-3fcd5eac), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +93,7 @@ lemma smul_mem_hodgeFil (g : Gp p) (hx : x ∈ hodgeFil n) : g • x ∈ hodgeFi
   -- `↓` rewrites `g • tUnit ^ n` by `smul_tUnit_zpow` before `simp` splits the power
   simp [↓smul_mul', ↓smul_tUnit_zpow, smul_of_tower_mem, mem_hodgeFil]
 ```
-<sub>`frag:1e81d4b3` · L290–295 · uses [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`hodgeFil`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e), [`mem_hodgeFil`](../../TateSen.lean/12-mem_hodgeFil-and-3-more.md#frag-b5657278), [`smul_tUnit_zpow`](../../TateSen.lean/16-smul_tUnit_zpow.md#frag-15fd6388)</sub>
+<sub>`frag:1e81d4b3` · L290–295 · uses [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`hodgeFil`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e), [`mem_hodgeFil`](../../TateSen.lean/12-mem_hodgeFil-and-3-more.md#frag-b5657278), [`smul_tUnit_zpow`](../../TateSen.lean/16-smul_tUnit_zpow.md#frag-15fd6388)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

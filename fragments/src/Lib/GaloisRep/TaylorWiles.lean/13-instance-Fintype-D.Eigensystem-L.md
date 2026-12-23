@@ -37,6 +37,10 @@ content_hash: 0a9b35d516b1
 
 **Depends on:**
 - [`Eigensystem`, `formsOfLevel`](07-repOff-and-2-more.md#frag-b6bbb0a4)
+- [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca)
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
+- [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Isotypic`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`Isotypic.iSupIndep_val`](../Main/AllRanks.lean/25-Isotypic.iSupIndep_val.md#frag-5585ca86) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 
@@ -66,7 +70,7 @@ instance : Fintype (D.Eigensystem L) := by
       (Isotypic.iSupIndep_val.linearIndependent _ (fun x ↦ (hf x).1) hf_ne)
   exact h_indep.finite
 ```
-<sub>`frag:6b34f75a` · L298–310 · uses [`Eigensystem`](07-repOff-and-2-more.md#frag-b6bbb0a4), [`Isotypic`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`formsOfLevel`](07-repOff-and-2-more.md#frag-a63a3713), [`Isotypic.iSupIndep_val`](../Main/AllRanks.lean/25-Isotypic.iSupIndep_val.md#frag-5585ca86)</sub>
+<sub>`frag:6b34f75a` · L298–310 · uses [`Eigensystem`](07-repOff-and-2-more.md#frag-b6bbb0a4), [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Isotypic`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`formsOfLevel`](07-repOff-and-2-more.md#frag-a63a3713), [`Isotypic.iSupIndep_val`](../Main/AllRanks.lean/25-Isotypic.iSupIndep_val.md#frag-5585ca86)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

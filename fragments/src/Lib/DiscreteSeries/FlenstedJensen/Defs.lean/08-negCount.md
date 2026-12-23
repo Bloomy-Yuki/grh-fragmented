@@ -77,6 +77,7 @@ content_hash: 4af4a5e78e80
 - [`isAdelicHol_star_goodForms`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/22-isAdelicHol_star_goodForms.md#frag-91884ed5) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`integral_mul_sum_choiceFn_eq_zero`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/23-integral_mul_sum_choiceFn_eq_zero.md#frag-b1a9ee5b) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`polyVector_letterPoly_mem_holomorphicData`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/32-polyVector_letterPoly_mem_holomorphicData.md#frag-2881a2b8) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`LValueData.fitsParams_descentPair`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/26-LValueData.fitsParams_descentPair.md#frag-3537a6a4) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`charW`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-3aa37406) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`FitsParams`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/38-FitsParams.md#frag-021606db) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`_root_.New.realPairWeil_one_polyVector`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/40-_root_.New.realPairWeil_one_polyVector.md#frag-7cb5c857) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`

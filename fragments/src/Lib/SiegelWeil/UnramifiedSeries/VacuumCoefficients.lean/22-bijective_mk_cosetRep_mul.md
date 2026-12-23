@@ -37,6 +37,7 @@ content_hash: 326e4075c018
 
 **Depends on:**
 - [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`cosetRep`](03-vacuumCoeff-and-1-more.md#frag-84c491a4)
@@ -64,7 +65,7 @@ lemma bijective_mk_cosetRep_mul (h_disj : Disjoint A₁.conjClosure A₂) :
     Function.Bijective fun p : (Gf E n ⧸ localLevel n A₁) × (Gf E n ⧸ localLevel n A₂) ↦
       (((cosetRep p.1).val * (cosetRep p.2).val : Gf E n) : Gf E n ⧸ localLevel n (A₁ ∪ A₂)) := by
 ```
-<sub>`frag:3aba0dd0` · L354–359 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`cosetRep`](03-vacuumCoeff-and-1-more.md#frag-84c491a4)</sub>
+<sub>`frag:3aba0dd0` · L354–359 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`cosetRep`](03-vacuumCoeff-and-1-more.md#frag-84c491a4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ TODO(agent): one line saying what this block is.
   induction q using QuotientGroup.induction_on with
   | H g => exact ⟨_, (h_iff _ g).2 rfl⟩
 ```
-<sub>`frag:9c115405` · L361–369 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`cosetRep`](03-vacuumCoeff-and-1-more.md#frag-84c491a4), [`mk_mul_eq_mk_iff`](21-mk_mul_eq_mk_iff.md#frag-08774d0b), [`mk_cosetRep`](04-mk_cosetRep-and-2-more.md#frag-46c6d36e)</sub>
+<sub>`frag:9c115405` · L361–369 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`cosetRep`](03-vacuumCoeff-and-1-more.md#frag-84c491a4), [`mk_mul_eq_mk_iff`](21-mk_mul_eq_mk_iff.md#frag-08774d0b), [`mk_cosetRep`](04-mk_cosetRep-and-2-more.md#frag-46c6d36e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

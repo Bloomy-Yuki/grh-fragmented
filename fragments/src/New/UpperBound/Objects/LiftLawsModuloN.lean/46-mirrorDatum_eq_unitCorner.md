@@ -38,6 +38,8 @@ content_hash: f21cdfaf690f
 
 **Depends on:**
 - [`LiftLaw`](23-LiftLaw.md#frag-5de22410)
+- [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851)
 - [`mirrorDatum`, `charDatum`](20-lastRowDatum-and-5-more.md#frag-53a2d539)
 - [`psiN`](11-diagNInv-and-2-more.md#frag-7b0eb44f)
@@ -68,7 +70,7 @@ lemma mirrorDatum_eq_unitCorner (H : LiftLaw π π' L γ) (hφ : φ ∈ ramified
     L mirrorDatum φ = L (liftFn fun T : Matrix (n' ⊕ Unit) (n ⊕ Unit) (P → ZMod N) ↦
       if IsUnit (T (.inr ()) (.inr ())) then psiN (T (.inr ()) (.inr ())) else 0) φ := by
 ```
-<sub>`frag:1599ebc9` · L761–769 · uses [`LiftLaw`](23-LiftLaw.md#frag-5de22410), [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851), [`mirrorDatum`](20-lastRowDatum-and-5-more.md#frag-53a2d539), [`psiN`](11-diagNInv-and-2-more.md#frag-7b0eb44f)</sub>
+<sub>`frag:1599ebc9` · L761–769 · uses [`LiftLaw`](23-LiftLaw.md#frag-5de22410), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851), [`mirrorDatum`](20-lastRowDatum-and-5-more.md#frag-53a2d539), [`psiN`](11-diagNInv-and-2-more.md#frag-7b0eb44f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +102,7 @@ TODO(agent): one line saying what this block is.
   simpa [funext_iff (α := Unit)] using H.apply_liftFn_indicator_eq_zero hφ
     (fun T _ ↦ T (.inr ()) (.inr ())) (fun _ _ ↦ rfl) (y := fun _ : Unit ↦ t) fun _ ↦ hw
 ```
-<sub>`frag:7bb8c48e` · L771–782 · uses [`mirrorDatum`](20-lastRowDatum-and-5-more.md#frag-53a2d539), [`charDatum`](20-lastRowDatum-and-5-more.md#frag-0ec29bda), [`liftFn_comp_eq_sum_smul`](39-liftFn_comp_eq_sum_smul.md#frag-7c9d6c67), [`psiN`](11-diagNInv-and-2-more.md#frag-7b0eb44f), [`apply_liftFn_indicator_eq_zero`](43-apply_liftFn_indicator_eq_zero.md#frag-145cd08b)</sub>
+<sub>`frag:7bb8c48e` · L771–782 · uses [`mirrorDatum`](20-lastRowDatum-and-5-more.md#frag-53a2d539), [`charDatum`](20-lastRowDatum-and-5-more.md#frag-0ec29bda), [`liftFn_comp_eq_sum_smul`](39-liftFn_comp_eq_sum_smul.md#frag-7c9d6c67), [`psiN`](11-diagNInv-and-2-more.md#frag-7b0eb44f), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`apply_liftFn_indicator_eq_zero`](43-apply_liftFn_indicator_eq_zero.md#frag-145cd08b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

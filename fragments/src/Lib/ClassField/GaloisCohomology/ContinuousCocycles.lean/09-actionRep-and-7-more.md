@@ -140,6 +140,7 @@ content_hash: fc3ce2c4963e
 - [commands](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/01-imports.md#frag-fba64dcf) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 - [`shift_indep_of_distribution`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/10-shift_indep_of_distribution.md#frag-7442eb73) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 - [`derivativeSum`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/11-derivativeSum.md#frag-cea9f94a) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`derivativeSum_empty`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/12-derivativeSum_empty.md#frag-f76f3675) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 - [`derivativeSum_insert`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/13-derivativeSum_insert.md#frag-1e516c2c) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 - [`cyclotomicPowDirichlet_smul_derivativeSum`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/14-cyclotomicPowDirichlet_smul_derivativeSum.md#frag-b8bc1a9e) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 - [`derivativeSum_eq_of_prime`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/15-derivativeSum_eq_of_prime.md#frag-301982ce) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
@@ -189,6 +190,9 @@ content_hash: fc3ce2c4963e
 - [`coe_expUnit_ofAdd_mk`](../../../General/Groups/ProfiniteCharacters.lean/04-coe_expUnit_ofAdd_mk.md#frag-99128bff) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
 - [`ofZMod_apply`](../../../General/Groups/ProfiniteCharacters.lean/08-ofZMod_apply.md#frag-17d54cb6) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
 - [`ofZMod_injective`](../../../General/Groups/ProfiniteCharacters.lean/09-ofZMod_injective.md#frag-0b88ce39) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
+- [`cyclicClass`](15-cyclicClass.md#frag-a0ec8896)
+- [`mk_eq_neg_cyclicClass_ofZModCocycle`](../KummerCyclicClasses.lean/16-mk_eq_neg_cyclicClass_ofZModCocycle.md#frag-9509c4ff) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
+- [`cyclicClass_corestrictH0`](../ShapiroCorestriction.lean/13-cyclicClass_corestrictH0.md#frag-fdb54f19) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
 <!-- /frag:links -->
 
 <a id="frag-133b77e9"></a>

@@ -44,6 +44,7 @@ content_hash: 31e6bd0ca4bf
 - [`𝔸f`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`lastDoubleLift`](../EdgePairEvaluation.lean/53-lastDoubleLift.md#frag-3857ca3d) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`lastScaling`](27-lastScaling.md#frag-ccd61f7a)
+- [`MatchesDenominators`](10-liftVector-and-4-more.md#frag-c7bc5ba8)
 - [`selfOrConj`](../NeighbourLattice.lean/02-selfOrConj.md#frag-7aa67988) · `src/New/UpperBound/Seesaw/NeighbourLattice.lean`
 
 **Used by:**
@@ -76,7 +77,7 @@ lemma matchesDenominators_lastDoubleLift {V : Space E ι ε} {V' : Space E ι' �
     (lastDoubleLift Y Y' Y'' h_string h_card hp hm).MatchesDenominators (lastScaling X X'' δ)
       β := by
 ```
-<sub>`frag:34190d29` · L828–843 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`HasConsecutiveStrings`](../EdgePairEvaluation.lean/42-HasConsecutiveStrings.md#frag-5d321dd4), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`lastDoubleLift`](../EdgePairEvaluation.lean/53-lastDoubleLift.md#frag-3857ca3d), [`lastScaling`](27-lastScaling.md#frag-ccd61f7a)</sub>
+<sub>`frag:34190d29` · L828–843 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`HasConsecutiveStrings`](../EdgePairEvaluation.lean/42-HasConsecutiveStrings.md#frag-5d321dd4), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`lastDoubleLift`](../EdgePairEvaluation.lean/53-lastDoubleLift.md#frag-3857ca3d), [`lastScaling`](27-lastScaling.md#frag-ccd61f7a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

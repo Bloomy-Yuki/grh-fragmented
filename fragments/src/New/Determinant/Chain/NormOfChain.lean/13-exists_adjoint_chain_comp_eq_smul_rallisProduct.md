@@ -38,15 +38,18 @@ content_hash: 77c215959aa1
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`quotientRatio`](../Moduli.lean/18-quotientRatio.md#frag-f84d8140) · `src/New/Determinant/Chain/Moduli.lean`
 - [`Θ`](05-fragment-and-1-more.md#frag-0af0119b)
 - [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
 - [`rallisProduct`](08-rallisProduct.md#frag-e0741b6d)
+- [`DescentPair.twistFactor`](../../Norms/AdjointThetaLift.lean/29-DescentPair.twistFactor-and-1-more.md#frag-7e31f54b) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`exists_inner_chain_eq`](10-exists_inner_chain_eq.md#frag-a67ad24a)
 - [`lowerChainAtLevel_injective`](../ChainNorms.lean/25-lowerChainAtLevel_injective.md#frag-671b19e6) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`targetForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac) · `src/New/UpperBound/Objects/Rows.lean`
 - [`prod_quotientRatio_nonneg`](11-isRamifiedRatio_of_mem_sigma-and-3-more.md#frag-59cd1e01)
+- [`HasAbsUpToNormPower.exists_norm_div_eq_mul_prod_quotientRatio`](12-HasAbsUpToNormPower.exists_norm_div_eq_mul_prod_quotientRati.md#frag-555059d1)
 
 **Used by:**
 - [`exists_chainDeterminant_eq_pow_mul_prod_liftDeterminant`](14-exists_chainDeterminant_eq_pow_mul_prod_liftDeterminant.md#frag-5a432312)
@@ -81,7 +84,7 @@ theorem exists_adjoint_chain_comp_eq_smul_rallisProduct (D : Data P) :
       ∀ ϑ : D.MFoldTwist, (D.Θ ϑ).adjoint ∘ₗ D.Θ ϑ =
         (c ϑ * (D.descentPair ϑ 1).twistFactor ^ D.m) • D.rallisProduct ϑ := by
 ```
-<sub>`frag:a6f6f9c4` · L313–331 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`quotientRatio`](../Moduli.lean/18-quotientRatio.md#frag-f84d8140), [`Θ`](05-fragment-and-1-more.md#frag-0af0119b), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`rallisProduct`](08-rallisProduct.md#frag-e0741b6d)</sub>
+<sub>`frag:a6f6f9c4` · L313–331 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`quotientRatio`](../Moduli.lean/18-quotientRatio.md#frag-f84d8140), [`Θ`](05-fragment-and-1-more.md#frag-0af0119b), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`rallisProduct`](08-rallisProduct.md#frag-e0741b6d), [`DescentPair.twistFactor`](../../Norms/AdjointThetaLift.lean/29-DescentPair.twistFactor-and-1-more.md#frag-7e31f54b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -134,7 +137,7 @@ TODO(agent): one line saying what this block is.
     refine ⟨‖c 1‖, e, c, h_pos, h_norm, fun ϑ ↦ ?_⟩
     exact LinearMap.ext fun y ↦ ext_inner_left ℂ fun x ↦ h_inner ϑ x y
 ```
-<sub>`frag:5afb3ed9` · L333–365 · uses [`exists_inner_chain_eq`](10-exists_inner_chain_eq.md#frag-a67ad24a), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`quotientRatio`](../Moduli.lean/18-quotientRatio.md#frag-f84d8140), [`Θ`](05-fragment-and-1-more.md#frag-0af0119b), [`lowerChainAtLevel_injective`](../ChainNorms.lean/25-lowerChainAtLevel_injective.md#frag-671b19e6), [`targetForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`prod_quotientRatio_nonneg`](11-isRamifiedRatio_of_mem_sigma-and-3-more.md#frag-59cd1e01), [`rallisProduct`](08-rallisProduct.md#frag-e0741b6d) +1 more</sub>
+<sub>`frag:5afb3ed9` · L333–365 · uses [`exists_inner_chain_eq`](10-exists_inner_chain_eq.md#frag-a67ad24a), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`quotientRatio`](../Moduli.lean/18-quotientRatio.md#frag-f84d8140), [`Θ`](05-fragment-and-1-more.md#frag-0af0119b), [`lowerChainAtLevel_injective`](../ChainNorms.lean/25-lowerChainAtLevel_injective.md#frag-671b19e6), [`targetForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`prod_quotientRatio_nonneg`](11-isRamifiedRatio_of_mem_sigma-and-3-more.md#frag-59cd1e01), [`rallisProduct`](08-rallisProduct.md#frag-e0741b6d) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

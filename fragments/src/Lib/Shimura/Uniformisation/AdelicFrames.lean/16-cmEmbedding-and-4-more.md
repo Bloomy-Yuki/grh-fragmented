@@ -245,7 +245,7 @@ def frameTorsionClass : (n → E) →ₗ[𝓞 E] AdelicTorsion E n :=
 
 end
 ```
-<sub>`frag:9628e243` · L369–375 · uses [`AdelicTorsion`](03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1), [`torsionClass`](09-torsionClass-and-6-more.md#frag-92b20bca), [`frameCoords`](#frag-ab0decc8)</sub>
+<sub>`frag:9628e243` · L369–375 · uses [`AdelicTorsion`](03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1), [`torsionClass`](09-torsionClass-and-6-more.md#frag-92b20bca), [`frameCoords`](#frag-ab0decc8), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

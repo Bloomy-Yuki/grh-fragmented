@@ -101,7 +101,7 @@ lemma coprime_q₁_d : (P.q₁ s).Coprime P.d := by
   refine (P.d_prime.coprime_iff_not_dvd.2 fun h_dvd ↦ ?_).symm
   simpa [chiK, ZMod.natCast_self] using P.chiK_eq_one_of_dvd P.d_prime h_dvd
 ```
-<sub>`frag:63d6a497` · L211–214 · uses [`q₁`](07-q1.md#frag-5634b076), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`chiK_eq_one_of_dvd`](11-chiK_eq_one_of_dvd.md#frag-b364e967)</sub>
+<sub>`frag:63d6a497` · L211–214 · uses [`q₁`](07-q1.md#frag-5634b076), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`chiK_eq_one_of_dvd`](11-chiK_eq_one_of_dvd.md#frag-b364e967)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

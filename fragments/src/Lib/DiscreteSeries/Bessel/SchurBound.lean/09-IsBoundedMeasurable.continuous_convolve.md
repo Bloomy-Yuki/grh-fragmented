@@ -43,6 +43,7 @@ content_hash: 7d1fb4b651d2
 
 **Used by:**
 - [`IsBoundedMeasurable.convolve_right`](10-IsBoundedMeasurable.convolve_right.md#frag-e12da925)
+- [`exists_derivative_kernels`](../../../../New/Spanning/Bessel/SchurBound.lean/07-exists_derivative_kernels.md#frag-35bcd227) · `src/New/Spanning/Bessel/SchurBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-ee4b7b83"></a>

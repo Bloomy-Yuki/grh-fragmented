@@ -37,9 +37,12 @@ content_hash: f7a70426e70b
 
 **Depends on:**
 - [`Selmer.IsLatticeIn`](23-Selmer.IsLatticeIn.md#frag-0bf7ed60)
+- [`CoeffRing`](../../../General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 
 **Used by:**
 - [`New.Selmer.IsLatticeIn.span_range_eq_top_of_map_pow_eq_map_conj`](../Pseudorepresentations.lean/07-New.Selmer.IsLatticeIn.span_range_eq_top_of_map_pow_eq_map_c.md#frag-d371e97c) · `src/Lib/GaloisRep/Pseudocharacter/Pseudorepresentations.lean`
+- [`norm_charpoly_coeff_le_one_of_continuous`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/12-norm_charpoly_coeff_le_one_of_continuous.md#frag-21958db2) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`IsTraceIdeal.of_isLatticeIn`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/14-IsTraceIdeal.of_isLatticeIn.md#frag-89a9ae40) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 <!-- /frag:links -->
 
 <a id="frag-f98eaaa0"></a>
@@ -58,7 +61,7 @@ image of that of `u g` under the inclusion `O.val.val` of `O` into `ℚ̄_ℓ`. 
 lemma Selmer.IsLatticeIn.charpoly_eq_map (h_lattice : IsLatticeIn r u) (g : G) :
     (r g).val.charpoly = (u g).charpoly.map O.val.val := by
 ```
-<sub>`frag:f98eaaa0` · L591–596 · uses [`Selmer.IsLatticeIn`](23-Selmer.IsLatticeIn.md#frag-0bf7ed60)</sub>
+<sub>`frag:f98eaaa0` · L591–596 · uses [`Selmer.IsLatticeIn`](23-Selmer.IsLatticeIn.md#frag-0bf7ed60), [`CoeffRing`](../../../General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -85,7 +88,7 @@ TODO(agent): one line saying what this block is.
   rw [← h_conj, hP g]
   simpa using charpoly_map (u g) (O.val.val : O.val →+* PadicAlgCl ℓ)
 ```
-<sub>`frag:9e211d30` · L598–604</sub>
+<sub>`frag:9e211d30` · L598–604 · uses [`CoeffRing`](../../../General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,13 +37,15 @@ content_hash: d1ffc6e1dd42
 
 **Depends on:**
 - [`dataInner`, `𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`map_projOn_eq_const`](20-map_projOn_eq_const.md#frag-d689e3d1)
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`_root_.New.stdLattice`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`dataInner_finHeisenbergOp`](04-dataInner_finHeisenbergOp-and-4-more.md#frag-5e558ce0)
 - [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`finHeisenbergOp_projOn`](21-finHeisenbergOp_projOn.md#frag-77590dcd)
+- [`conj_modelInner`](../HeisenbergModel.lean/24-modelInner_apply-and-1-more.md#frag-8dc8d1ef) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
 - [`weilMatrixCoeff_finHeisenbergOp_eq_zero`](../../../GaloisRep/Main/ThetaLift.lean/05-weilMatrixCoeff_finHeisenbergOp_eq_zero.md#frag-41d2fb92) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
@@ -68,7 +70,7 @@ TODO(agent): one line saying what this block is.
 sesquilinear form `dataInner` ⟨c, c′⟩ = ∫ c̄ c′ over 𝔸^n, that is ⟨P^S f, f′⟩ = ⟨f, P^S f′⟩. -/
 lemma dataInner_projOn : V.dataInner (V.projOn S f) f' = V.dataInner f (V.projOn S f') := by
 ```
-<sub>`frag:619a7001` · L449–453 · uses [`dataInner`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600)</sub>
+<sub>`frag:619a7001` · L449–453 · uses [`dataInner`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +102,7 @@ TODO(agent): one line saying what this block is.
     _ = starRingEnd ℂ (V.dataInner (V.projOn S f') f) := by rw [← h_inner f' f, h_conj]
     _ = V.dataInner f (V.projOn S f') := h_conj _ _
 ```
-<sub>`frag:f7766fa6` · L455–466 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`dataInner`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600), [`map_projOn_eq_const`](20-map_projOn_eq_const.md#frag-d689e3d1), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.stdLattice`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`dataInner_finHeisenbergOp`](04-dataInner_finHeisenbergOp-and-4-more.md#frag-5e558ce0), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) +1 more</sub>
+<sub>`frag:f7766fa6` · L455–466 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`dataInner`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`map_projOn_eq_const`](20-map_projOn_eq_const.md#frag-d689e3d1), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.stdLattice`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

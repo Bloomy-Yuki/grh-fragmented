@@ -37,6 +37,7 @@ content_hash: 7c0fe404e9a3
 
 **Depends on:**
 - [`IsBlockRule`](03-IsBlockRule.md#frag-128da08a)
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -61,7 +62,7 @@ theorem IsBlockRule.symm (h : IsBlockRule γ γ' l l') : IsBlockRule γ' γ l' l
   sign_of_pos r c heq hr := (h.sign_of_pos c r heq.symm (hr.trans_eq heq)).symm
   sign_of_neg r c heq hr := by rw [h.sign_of_neg c r heq.symm (heq.symm.trans_lt hr), neg_neg]
 ```
-<sub>`frag:236241fa` · L278–287 · uses [`IsBlockRule`](03-IsBlockRule.md#frag-128da08a)</sub>
+<sub>`frag:236241fa` · L278–287 · uses [`IsBlockRule`](03-IsBlockRule.md#frag-128da08a), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

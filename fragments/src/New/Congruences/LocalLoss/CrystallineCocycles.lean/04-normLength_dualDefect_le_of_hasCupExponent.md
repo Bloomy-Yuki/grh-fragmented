@@ -39,12 +39,16 @@ content_hash: acf29cac3a4e
 **Depends on:**
 - [`IsPotentiallyCrystalline`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 - [`HasCupExponent`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/11-HasCupExponent.md#frag-05f4021e) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`normLength`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/19-normLength.md#frag-7c24ea4a) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
 - [`dualDefect`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/09-dualDefect.md#frag-b4de9204) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`OverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`crysCocycles`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`crysCocycles.fg`](../../../../Lib/PadicHodge/BlochKato.lean/30-crysCocycles.fg.md#frag-e08ea1f8) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`IsPotentiallyCrystalline.exists_hasJumps`](../../../../Lib/PadicHodge/Crystalline/HodgeTateJumps.lean/14-IsPotentiallyCrystalline.exists_hasJumps.md#frag-6d153f70) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [`overZp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`crysCocycles.finrank_eq`](../../../../Lib/PadicHodge/BlochKato.lean/29-crysCocycles.finrank_eq.md#frag-f460ad4b) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`cupOrthogonal`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/08-cupOrthogonal.md#frag-f3db133b) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`relLength`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-dc015919) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 
@@ -73,7 +77,7 @@ lemma normLength_dualDefect_le_of_hasCupExponent {k : ℕ} (hL : IsPotentiallyCr
     (hy : finrank O L * (2 * k) ≤ y) (h_exp : HasCupExponent 𝒬 L k) :
     O.normLength (dualDefect 𝒬 L) ≤ 𝒥.toGp.range.index * y := by
 ```
-<sub>`frag:37c1cfaa` · L135–144 · uses [`IsPotentiallyCrystalline`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6), [`HasCupExponent`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/11-HasCupExponent.md#frag-05f4021e), [`normLength`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/19-normLength.md#frag-7c24ea4a), [`dualDefect`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/09-dualDefect.md#frag-b4de9204)</sub>
+<sub>`frag:37c1cfaa` · L135–144 · uses [`IsPotentiallyCrystalline`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`HasCupExponent`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/11-HasCupExponent.md#frag-05f4021e), [`normLength`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/19-normLength.md#frag-7c24ea4a), [`dualDefect`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/09-dualDefect.md#frag-b4de9204), [`OverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +128,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Selmer
 ```
-<sub>`frag:7edaac51` · L146–176 · uses [`crysCocycles`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`IsPotentiallyCrystalline.exists_hasJumps`](../../../../Lib/PadicHodge/Crystalline/HodgeTateJumps.lean/14-IsPotentiallyCrystalline.exists_hasJumps.md#frag-6d153f70), [`overZp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`cupOrthogonal`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/08-cupOrthogonal.md#frag-f3db133b), [`normLength`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/19-normLength.md#frag-7c24ea4a), [`dualDefect`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/09-dualDefect.md#frag-b4de9204), [`relLength`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-dc015919)</sub>
+<sub>`frag:7edaac51` · L146–176 · uses [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`crysCocycles`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6), [`crysCocycles.fg`](../../../../Lib/PadicHodge/BlochKato.lean/30-crysCocycles.fg.md#frag-e08ea1f8), [`IsPotentiallyCrystalline.exists_hasJumps`](../../../../Lib/PadicHodge/Crystalline/HodgeTateJumps.lean/14-IsPotentiallyCrystalline.exists_hasJumps.md#frag-6d153f70), [`overZp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`OverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`crysCocycles.finrank_eq`](../../../../Lib/PadicHodge/BlochKato.lean/29-crysCocycles.finrank_eq.md#frag-f460ad4b) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

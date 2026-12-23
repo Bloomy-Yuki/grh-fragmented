@@ -38,7 +38,10 @@ content_hash: "693e80012105"
 
 **Depends on:**
 - [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`FitsWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`CutSizes`](08-CutSizes.md#frag-cd5c4787)
 - [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705) · `src/Lib/PadicHodge/Kisin/Modules.lean`
@@ -47,6 +50,7 @@ content_hash: "693e80012105"
 - [`longGapDepth`, `cutOrders`](10-cutOrders-and-2-more.md#frag-81ad5cdb)
 - [`ruleBound`](../SidePoints.lean/13-ruleBound-and-2-more.md#frag-579adab5) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`shiftedOrders`](../HodgeExpansion.lean/05-shiftedOrders-and-2-more.md#frag-f0909268) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`Letter.IsKillingCut`](07-Letter.IsKillingCut.md#frag-35e69e95)
 - [`pointsOver_longGapDepth_nonempty`](18-pointsOver_longGapDepth_nonempty.md#frag-d6aaeb22)
 - [`neg_le_jump_of_fitsWindows`](../SafeMoves.lean/38-neg_le_jump_of_fitsWindows.md#frag-09ac51f2) · `src/New/Congruences/Lifting/SafeMoves.lean`
 - [`ruleBound_le_inf_add_longGapDepth`](19-ruleBound_le_inf_add_longGapDepth.md#frag-a112b909)
@@ -90,7 +94,7 @@ lemma exists_mem_pointsOver_ruleBound_le_of_isLongGap {ε : k.Letter → ℤˣ} 
         (cutOrders (s i) η l ⊓ JumpLattice.shiftedOrders l 0 (cutOrders 0 η l₀)) a u +
           longGapDepth l t (2 * b) a v := by
 ```
-<sub>`frag:b4cdaf3b` · L482–504 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`FitsWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4), [`CutSizes`](08-CutSizes.md#frag-cd5c4787), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705), [`Letter.IsLongGap`](04-Letter.IsLongGap.md#frag-fbf92358), [`pointsOver`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-c719f4fb), [`stopOrders`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-788eb7d4) +4 more</sub>
+<sub>`frag:b4cdaf3b` · L482–504 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`FitsWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4), [`CutSizes`](08-CutSizes.md#frag-cd5c4787), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

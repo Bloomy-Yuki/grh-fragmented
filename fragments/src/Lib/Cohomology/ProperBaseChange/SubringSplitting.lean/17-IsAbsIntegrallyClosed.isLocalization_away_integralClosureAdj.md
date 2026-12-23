@@ -42,7 +42,8 @@ content_hash: 2657eeaa2001
 - [`IsAbsIntegrallyClosed.isLocalization_away`](11-IsAbsIntegrallyClosed.isLocalization_away.md#frag-baf82bee)
 - [`mem_integralClosureAdjoin`, `integralClosureAdjoin_le_iff`](16-integralClosureAdjoin_le_iff-and-3-more.md#frag-10e5d5d4)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietorisExact`](30-absIntegrallyClosedSubrings.exists_isSplitting_isMayerVietor.md#frag-9badc9a3)
 <!-- /frag:links -->
 
 <a id="frag-879f6b26"></a>

@@ -36,8 +36,8 @@ content_hash: 1bc2e0a44239
 **Source:** [`src/Lib/General/Geometry/EtaleCharts.lean` L631–640](../../../../../../src/Lib/General/Geometry/EtaleCharts.lean#L631-L640) · **File overview:** [EtaleCharts.lean](README.md)
 
 **Depends on:**
-- [`polyEval`](28-polyEval-and-1-more.md#frag-9b5e37db)
 - [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`polyEval`](28-polyEval-and-1-more.md#frag-9b5e37db)
 - [`IsSquareZero`](06-IsSquareZero-and-2-more.md#frag-77c70d27)
 - [`existsUnique_lift_of_etale_polyEval`](31-existsUnique_lift_of_etale_polyEval.md#frag-2117b338)
 - [`etale_polyEval_of_existsUnique_lift`](32-etale_polyEval_of_existsUnique_lift.md#frag-67bc7a92)
@@ -71,7 +71,7 @@ lemma etale_polyEval_iff [FiniteType k R] :
   ⟨fun h_et _ _ _ hπ ζ b hb ↦ existsUnique_lift_of_etale_polyEval h_et hπ ζ b hb,
     etale_polyEval_of_existsUnique_lift⟩
 ```
-<sub>`frag:3ac57bce` · L631–640 · uses [`polyEval`](28-polyEval-and-1-more.md#frag-9b5e37db), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsSquareZero`](06-IsSquareZero-and-2-more.md#frag-77c70d27), [`existsUnique_lift_of_etale_polyEval`](31-existsUnique_lift_of_etale_polyEval.md#frag-2117b338), [`etale_polyEval_of_existsUnique_lift`](32-etale_polyEval_of_existsUnique_lift.md#frag-67bc7a92)</sub>
+<sub>`frag:3ac57bce` · L631–640 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`polyEval`](28-polyEval-and-1-more.md#frag-9b5e37db), [`IsSquareZero`](06-IsSquareZero-and-2-more.md#frag-77c70d27), [`existsUnique_lift_of_etale_polyEval`](31-existsUnique_lift_of_etale_polyEval.md#frag-2117b338), [`etale_polyEval_of_existsUnique_lift`](32-etale_polyEval_of_existsUnique_lift.md#frag-67bc7a92)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

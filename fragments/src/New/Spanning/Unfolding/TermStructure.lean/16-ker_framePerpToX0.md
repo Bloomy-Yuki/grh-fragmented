@@ -37,6 +37,8 @@ content_hash: 4940cfa7fdba
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`framePerpToX₀`, `framePerp`](03-frameSum-and-4-more.md#frag-7cffd27f)
 - [`commonIsotropic`, `isotropicPerp`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b) · `src/New/Spanning/Unfolding/Link.lean`
 - [`mem_framePerp`](10-mem_framePerp.md#frag-f44999ed)
@@ -65,7 +67,7 @@ seen inside `framePerp γ`. -/
 theorem ker_framePerpToX₀ (γ : S.G E) :
     (framePerpToX₀ γ).ker = (commonIsotropic γ).submoduleOf (framePerp γ) := by
 ```
-<sub>`frag:0ad083af` · L275–278 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`framePerpToX₀`](03-frameSum-and-4-more.md#frag-7cffd27f), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`framePerp`](03-frameSum-and-4-more.md#frag-724c3302)</sub>
+<sub>`frag:0ad083af` · L275–278 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`framePerpToX₀`](03-frameSum-and-4-more.md#frag-7cffd27f), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`framePerp`](03-frameSum-and-4-more.md#frag-724c3302)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

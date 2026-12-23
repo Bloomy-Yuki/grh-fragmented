@@ -38,6 +38,8 @@ content_hash: d9526c23cecc
 
 **Depends on:**
 - [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`BdR`](../../../../Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`KummerChart.valueField`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/12-phiInvToBdR-and-1-more.md#frag-c9092447) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`hodgeFil`](../../../../Lib/PadicHodge/TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e) · `src/Lib/PadicHodge/TateSen.lean`
@@ -65,7 +67,7 @@ lemma smul_sub_mem_hodgeFil_one_of_mem_valueField {t : k.galMonoid} {y : BdR}
   -- the case of the one-element family `![1]`
   simpa using smul_sub_mem_hodgeFil_of_valueField t ![1] hy_field hy_int (by simpa using ht)
 ```
-<sub>`frag:44a37b20` · L1137–1144 · uses [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`BdR`](../../../../Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`KummerChart.valueField`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/12-phiInvToBdR-and-1-more.md#frag-c9092447), [`hodgeFil`](../../../../Lib/PadicHodge/TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e), [`smul_sub_mem_hodgeFil_of_valueField`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/25-smul_sub_mem_hodgeFil_of_valueField.md#frag-eb2d9fbb)</sub>
+<sub>`frag:44a37b20` · L1137–1144 · uses [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`BdR`](../../../../Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`KummerChart.valueField`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/12-phiInvToBdR-and-1-more.md#frag-c9092447), [`hodgeFil`](../../../../Lib/PadicHodge/TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e), [`smul_sub_mem_hodgeFil_of_valueField`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/25-smul_sub_mem_hodgeFil_of_valueField.md#frag-eb2d9fbb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

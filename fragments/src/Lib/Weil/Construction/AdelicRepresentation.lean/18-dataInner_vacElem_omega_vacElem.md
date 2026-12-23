@@ -38,6 +38,8 @@ content_hash: 1b5c21ab7c74
 
 **Depends on:**
 - [`dataInner`, `vacElem`, `ω`](12-S-and-9-more.md#frag-9e32be34)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`weilMultiplier`](06-weilMultiplier-and-3-more.md#frag-60659bd4)
 - [`weilRep`](../WeilOperators.lean/12-weilRep.md#frag-8d8dcc3b) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`adelicAction`](09-adelicAction.md#frag-9c3e95d9)
@@ -73,7 +75,7 @@ lemma dataInner_vacElem_omega_vacElem :
   rw [h_eval]
   exact eq_inv_of_mul_eq_one_right (conj_delta_mul_weilRep_vacElem adelicAction g)
 ```
-<sub>`frag:b4c16f73` · L428–439 · uses [`dataInner`](12-S-and-9-more.md#frag-9e32be34), [`vacElem`](12-S-and-9-more.md#frag-d77d55bf), [`ω`](12-S-and-9-more.md#frag-1bd85b2e), [`weilMultiplier`](06-weilMultiplier-and-3-more.md#frag-60659bd4), [`weilRep`](../WeilOperators.lean/12-weilRep.md#frag-8d8dcc3b), [`adelicAction`](09-adelicAction.md#frag-9c3e95d9), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696), [`modelInner_vacElem`](../WeilOperators.lean/04-map_integrated_moveBy-and-1-more.md#frag-8c6f3329) +1 more</sub>
+<sub>`frag:b4c16f73` · L428–439 · uses [`dataInner`](12-S-and-9-more.md#frag-9e32be34), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`vacElem`](12-S-and-9-more.md#frag-d77d55bf), [`ω`](12-S-and-9-more.md#frag-1bd85b2e), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`weilMultiplier`](06-weilMultiplier-and-3-more.md#frag-60659bd4), [`weilRep`](../WeilOperators.lean/12-weilRep.md#frag-8d8dcc3b), [`adelicAction`](09-adelicAction.md#frag-9c3e95d9) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

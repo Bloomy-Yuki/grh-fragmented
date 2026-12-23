@@ -37,10 +37,11 @@ content_hash: 64b8476be096
 
 **Depends on:**
 - [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`, `toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsWeylAntisymm`](../WeylCharacterFormula.lean/06-alternant-and-1-more.md#frag-31861bf5) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
-- [`toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`_root_.New.HCParam.kTypeChar`](../WeylCharacterFormula.lean/28-_root_.New.HCParam.kTypeChar.md#frag-d0daa460) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 
 **Used by:**
 - [`integrable_dsCoeff_conj`](../FormalDegree.lean/23-integrable_dsCoeff_conj.md#frag-38b968e3) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
@@ -71,7 +72,7 @@ structure New.Orbital.IsStraightening (s : (n → ℤ) → ℤ) (ν : (n → ℤ
   apply_eq (γ : n → ℤ) (t : (n → ℤ) → ℂ) (ht : IsWeylAntisymm ε t) :
     t γ = s γ * t (ν γ + l.lowerCount Eq)
 ```
-<sub>`frag:a2f261e6` · L680–687 · uses [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`IsWeylAntisymm`](../WeylCharacterFormula.lean/06-alternant-and-1-more.md#frag-31861bf5), [`_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869)</sub>
+<sub>`frag:a2f261e6` · L680–687 · uses [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsWeylAntisymm`](../WeylCharacterFormula.lean/06-alternant-and-1-more.md#frag-31861bf5), [`_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ noncomputable def New.Orbital.virtualChar (ε : n → ℤˣ) (s : (n → ℤ) �
     (γ : n → ℤ) : C(maxCompactU ε, ℂ) :=
   (s γ : ℂ) • (toHCParam ε (ν γ)).kTypeChar
 ```
-<sub>`frag:e8729bef` · L690–694 · uses [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d)</sub>
+<sub>`frag:e8729bef` · L690–694 · uses [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`_root_.New.HCParam.kTypeChar`](../WeylCharacterFormula.lean/28-_root_.New.HCParam.kTypeChar.md#frag-d0daa460)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

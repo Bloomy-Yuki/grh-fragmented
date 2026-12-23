@@ -39,10 +39,14 @@ content_hash: 5ef1785cfef7
 
 **Depends on:**
 - [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`heisenbergRep`](../HeisenbergModel.lean/18-heisenbergRep.md#frag-d04fe2e9) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`heisenbergOp`, `vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`Rep.map_integrated_eq_integral`](../HeisenbergModel.lean/31-Rep.integrated_apply-and-1-more.md#frag-e0790c01) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`Rep.integrated`](../HeisenbergModel.lean/30-Rep.integrated.md#frag-c69c7eb2) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`modelInner_heisenbergOp_vacElem`](../HeisenbergModel.lean/26-modelInner_heisenbergOp_vacElem.md#frag-6814432f) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
@@ -50,6 +54,8 @@ content_hash: 5ef1785cfef7
 - [`modelInner_weilOp`](10-modelInner_weilOp.md#frag-489e6904)
 - [`dataInner_vacElem_vacElem`](../AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-584f420e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`dataInner_vacElem_omega_vacElem`](../AdelicRepresentation.lean/18-dataInner_vacElem_omega_vacElem.md#frag-b4c16f73) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`norm_cocycle_eq_one`](../FiniteCocycle.lean/10-norm_cocycle_eq_one.md#frag-5f09872f) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
+- [`dataInner_vacElem_smul_vacElem`](../VacuumProjections.lean/16-dataInner_vacElem_smul_vacElem.md#frag-9a27f460) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`integrated_moveBy_vacElem_eq_smul`](05-integrated_moveBy_vacElem_eq_smul.md#frag-27b78588)
 - [`conj_delta_mul_weilRep_vacElem`](16-conj_delta_mul_weilRep_vacElem.md#frag-d369d9a8)
 <!-- /frag:links -->
@@ -72,7 +78,7 @@ lemma map_integrated_moveBy (T : Model H →L[ℂ] ℂ) :
   rw [← (B.measurePreserving g).integral_comp' (f := .smul g)]
   simp [map_integrated_eq_integral]
 ```
-<sub>`frag:e55e0fe8` · L101–108 · uses [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`heisenbergRep`](../HeisenbergModel.lean/18-heisenbergRep.md#frag-d04fe2e9), [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae), [`Rep.map_integrated_eq_integral`](../HeisenbergModel.lean/31-Rep.integrated_apply-and-1-more.md#frag-e0790c01)</sub>
+<sub>`frag:e55e0fe8` · L101–108 · uses [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`heisenbergRep`](../HeisenbergModel.lean/18-heisenbergRep.md#frag-d04fe2e9), [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7), [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae), [`Rep.map_integrated_eq_integral`](../HeisenbergModel.lean/31-Rep.integrated_apply-and-1-more.md#frag-e0790c01), [`Rep.integrated`](../HeisenbergModel.lean/30-Rep.integrated.md#frag-c69c7eb2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +105,7 @@ v(0). -/
 lemma modelInner_vacElem : he.modelInner vacElem v = v 0 := by
   simp [← modelInner_heisenbergOp_vacElem]
 ```
-<sub>`frag:8c6f3329` · L111–117 · uses [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696), [`modelInner_heisenbergOp_vacElem`](../HeisenbergModel.lean/26-modelInner_heisenbergOp_vacElem.md#frag-6814432f)</sub>
+<sub>`frag:8c6f3329` · L111–117 · uses [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad), [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`modelInner_heisenbergOp_vacElem`](../HeisenbergModel.lean/26-modelInner_heisenbergOp_vacElem.md#frag-6814432f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

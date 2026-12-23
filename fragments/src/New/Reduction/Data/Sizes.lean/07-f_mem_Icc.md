@@ -41,6 +41,8 @@ where $m$ is the number of lifts and $q_1$ the order of the root of unity.
 
 **Depends on:**
 - [`f`, `q₁`](../AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`_root_.New.towerDeg`](../FieldsAndPlaces.lean/05-_root_.New.towerDeg.md#frag-7849c389) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`numInfPlaces_E`](../FieldsAndPlaces.lean/24-expand_towerDeg_cyclotomic-and-1-more.md#frag-e62dd53a) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`m_pow_eq_two_pow_towerExp`](06-r_le_two_mul_k-and-2-more.md#frag-fda2ebf4)
@@ -65,7 +67,7 @@ Statement.
 with `l₀` the least power of `3` above `27 s` and `q₀` the fixed modulus of the parameters. -/
 lemma f_mem_Icc : D.f ∈ Icc (D.m ^ 22) D.q₁ := by
 ```
-<sub>`frag:9d2630d3` · L136–140 · uses [`f`](../AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`q₁`](../AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97)</sub>
+<sub>`frag:9d2630d3` · L136–140 · uses [`f`](../AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +91,7 @@ Proof from the formula for $f$.
   · rw [q₁, Parameters.q₁, mul_comm P.q₀]
     exact Nat.mul_le_mul_left _ (Nat.totient_le _)
 ```
-<sub>`frag:37dfa7df` · L142–148 · uses [`f`](../AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`_root_.New.towerDeg`](../FieldsAndPlaces.lean/05-_root_.New.towerDeg.md#frag-7849c389), [`numInfPlaces_E`](../FieldsAndPlaces.lean/24-expand_towerDeg_cyclotomic-and-1-more.md#frag-e62dd53a), [`m_pow_eq_two_pow_towerExp`](06-r_le_two_mul_k-and-2-more.md#frag-fda2ebf4), [`q₁`](../AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97), [`q₁`](../FieldsAndPlaces.lean/07-q1.md#frag-5634b076)</sub>
+<sub>`frag:37dfa7df` · L142–148 · uses [`f`](../AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`_root_.New.towerDeg`](../FieldsAndPlaces.lean/05-_root_.New.towerDeg.md#frag-7849c389), [`numInfPlaces_E`](../FieldsAndPlaces.lean/24-expand_towerDeg_cyclotomic-and-1-more.md#frag-e62dd53a), [`m_pow_eq_two_pow_towerExp`](06-r_le_two_mul_k-and-2-more.md#frag-fda2ebf4), [`q₁`](../AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97), [`q₁`](../FieldsAndPlaces.lean/07-q1.md#frag-5634b076)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

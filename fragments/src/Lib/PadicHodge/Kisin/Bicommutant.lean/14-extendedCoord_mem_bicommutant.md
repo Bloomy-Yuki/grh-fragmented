@@ -38,6 +38,7 @@ content_hash: 3dad25e39a44
 
 **Depends on:**
 - [`adicBasis`](../Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`extendedCoord`](11-extendedCoord.md#frag-81fdb5e9)
 - [`bicommutant`](06-bicommutant.md#frag-ffb2d607)
@@ -73,7 +74,7 @@ lemma extendedCoord_mem_bicommutant (i : c.adicBasis.Index) (y : BPlus) :
   -- The coordinate takes its values in `c.S`.
   exact c.smul_extendToBPlus_mem_bicommutant fun a ↦ by simp
 ```
-<sub>`frag:95212cfb` · L284–293 · uses [`adicBasis`](../Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`extendedCoord`](11-extendedCoord.md#frag-81fdb5e9), [`bicommutant`](06-bicommutant.md#frag-ffb2d607), [`FrobGal`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-0bcca950), [`smul_extendToBPlus_mem_bicommutant`](13-smul_extendToBPlus_mem_bicommutant.md#frag-a7a50db2)</sub>
+<sub>`frag:95212cfb` · L284–293 · uses [`adicBasis`](../Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`extendedCoord`](11-extendedCoord.md#frag-81fdb5e9), [`bicommutant`](06-bicommutant.md#frag-ffb2d607), [`FrobGal`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-0bcca950), [`smul_extendToBPlus_mem_bicommutant`](13-smul_extendToBPlus_mem_bicommutant.md#frag-a7a50db2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

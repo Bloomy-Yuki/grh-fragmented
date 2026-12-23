@@ -53,6 +53,7 @@ content_hash: eb2acb3c46b1
 - [`New.ThetaTori.ThetaTorus.isHermitianAction_smul_add_pullForm`](27-New.ThetaTori.ThetaTorus.isHermitianAction_smul_add_pullForm.md#frag-13519318)
 - [`_root_.New.ThetaTori.hasMultiplicativeNorm_of_expanding`](25-_root_.New.ThetaTori.hasMultiplicativeNorm_of_expanding.md#frag-93150a4c)
 - [`New.ThetaTori.exists_pow_eq_span_inv_lt`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/03-New.ThetaTori.exists_pow_eq_span_inv_lt.md#frag-5881d2cf) · `src/Lib/General/NumberTheory/SUnitsAndClassNumber.lean`
+- [`FinPlace.one_lt_q`](../../../Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-ce6d4d8c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`PeriodMap.intAction`](../../ThetaModuli/PELThetaTori.lean/21-PeriodMap.intAction.md#frag-47a7dcba) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 
 **Used by:**
@@ -178,7 +179,7 @@ TODO(agent): one line saying what this block is.
 
 end ArcReduction
 ```
-<sub>`frag:a1510bb2` · L971–1048 · uses [`HasMultiplicativeNorm`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a5d94773), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`RealComplexForm.dualLattice`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-adf464c1), [`New.ThetaTori.ThetaTorus.riemannForm_smul_add_pullForm`](26-New.ThetaTori.ThetaTorus.riemannForm_smul_add_pullForm.md#frag-b1defd0b), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`New.ThetaTori.ThetaTorus.isHermitianAction_smul_add_pullForm`](27-New.ThetaTori.ThetaTorus.isHermitianAction_smul_add_pullForm.md#frag-13519318), [`_root_.New.ThetaTori.hasMultiplicativeNorm_of_expanding`](25-_root_.New.ThetaTori.hasMultiplicativeNorm_of_expanding.md#frag-93150a4c), [`New.ThetaTori.exists_pow_eq_span_inv_lt`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/03-New.ThetaTori.exists_pow_eq_span_inv_lt.md#frag-5881d2cf) +1 more</sub>
+<sub>`frag:a1510bb2` · L971–1048 · uses [`HasMultiplicativeNorm`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a5d94773), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`RealComplexForm.dualLattice`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-adf464c1), [`New.ThetaTori.ThetaTorus.riemannForm_smul_add_pullForm`](26-New.ThetaTori.ThetaTorus.riemannForm_smul_add_pullForm.md#frag-b1defd0b), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`New.ThetaTori.ThetaTorus.isHermitianAction_smul_add_pullForm`](27-New.ThetaTori.ThetaTorus.isHermitianAction_smul_add_pullForm.md#frag-13519318), [`_root_.New.ThetaTori.hasMultiplicativeNorm_of_expanding`](25-_root_.New.ThetaTori.hasMultiplicativeNorm_of_expanding.md#frag-93150a4c), [`New.ThetaTori.exists_pow_eq_span_inv_lt`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/03-New.ThetaTori.exists_pow_eq_span_inv_lt.md#frag-5881d2cf) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

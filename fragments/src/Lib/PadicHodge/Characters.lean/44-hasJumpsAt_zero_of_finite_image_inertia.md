@@ -37,8 +37,8 @@ content_hash: 4731961d1a86
 **Source:** [`src/Lib/PadicHodge/Characters.lean` L1044–1055](../../../../../src/Lib/PadicHodge/Characters.lean#L1044-L1055) · **File overview:** [Characters.lean](README.md)
 
 **Depends on:**
+- [`Ω`, `ClosurePlace`, `decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaGroup`](../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`Ω`, `decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`HasJumpsAt`](../../GaloisRep/Main/LocalConditions.lean/04-HasJumpsAt-and-1-more.md#frag-b7aa44d1) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`PadicPlaceEmbedding`, `decompRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`jump`](../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
@@ -74,7 +74,7 @@ lemma hasJumpsAt_zero_of_finite_image_inertia [Unique m] (hμ : Continuous μ)
       (eventually_eq_one_of_isWeilPair_zero hμ hfin) (by simp)
   simp [JumpsRelAt, h_jump, hasJumps_of_cyclotomicGp_zpow 0 _ _]
 ```
-<sub>`frag:c36dd39d` · L1044–1055 · uses [`inertiaGroup`](../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`HasJumpsAt`](../../GaloisRep/Main/LocalConditions.lean/04-HasJumpsAt-and-1-more.md#frag-b7aa44d1), [`PadicPlaceEmbedding`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`jump`](../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`decompRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`jump_eq_jump_one_of_unramified_char`](36-jump_eq_jump_one_of_unramified_char.md#frag-3c084fb3) +4 more</sub>
+<sub>`frag:c36dd39d` · L1044–1055 · uses [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaGroup`](../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`HasJumpsAt`](../../GaloisRep/Main/LocalConditions.lean/04-HasJumpsAt-and-1-more.md#frag-b7aa44d1), [`PadicPlaceEmbedding`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`jump`](../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`decompRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

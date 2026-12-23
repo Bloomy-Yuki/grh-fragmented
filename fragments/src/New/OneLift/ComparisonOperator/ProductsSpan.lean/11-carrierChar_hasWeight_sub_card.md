@@ -41,6 +41,7 @@ content_hash: 4a062185b50a
 - [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`New.Data.card_detIndex_add_firstFactorCharExp`](../ExchangeData.lean/13-New.Data.card_detIndex_add_firstFactorCharExp.md#frag-66f480b0) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`carrierChar_hasWeight`](../ExchangeData.lean/10-carrierChar_hasWeight.md#frag-d72b8a2a) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`AutChar.HasWeight`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 
 **Used by:**
 - [`exists_choiceFn_approx`](20-exists_choiceFn_approx.md#frag-c690dd47)
@@ -64,7 +65,7 @@ lemma carrierChar_hasWeight_sub_card :
     grind [card_detIndex_add_firstFactorCharExp j w]
   simpa only [h_weight] using carrierChar_hasWeight j
 ```
-<sub>`frag:ee49b27d` · L368–375 · uses [`carrierChar`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-cd5c1615), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`DetIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-f309a0a9), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`New.Data.card_detIndex_add_firstFactorCharExp`](../ExchangeData.lean/13-New.Data.card_detIndex_add_firstFactorCharExp.md#frag-66f480b0), [`carrierChar_hasWeight`](../ExchangeData.lean/10-carrierChar_hasWeight.md#frag-d72b8a2a)</sub>
+<sub>`frag:ee49b27d` · L368–375 · uses [`carrierChar`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-cd5c1615), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`DetIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-f309a0a9), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`New.Data.card_detIndex_add_firstFactorCharExp`](../ExchangeData.lean/13-New.Data.card_detIndex_add_firstFactorCharExp.md#frag-66f480b0), [`carrierChar_hasWeight`](../ExchangeData.lean/10-carrierChar_hasWeight.md#frag-d72b8a2a), [`AutChar.HasWeight`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

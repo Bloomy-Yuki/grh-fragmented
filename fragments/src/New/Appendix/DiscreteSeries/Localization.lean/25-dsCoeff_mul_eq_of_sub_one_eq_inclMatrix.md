@@ -38,6 +38,7 @@ content_hash: 95bd42481d28
 
 **Depends on:**
 - [`lowestKType`, `dsCoeff`, `flenstedJensen`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`weightMinors`, `blockDiagPart`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
@@ -70,7 +71,7 @@ lemma dsCoeff_mul_eq_of_sub_one_eq_inclMatrix {σ : X → n} (hσ_sign : ∀ i :
     (hg₀ : (g₀ : Matrix n n ℂ) - 1 = inclMatrix ℂ σ * (x * (inclMatrix ℂ σ)ᴴ)) (g : USign ε) :
     l.dsCoeff (g₀ * g : USign ε) = l.dsCoeff g := by
 ```
-<sub>`frag:364dd7bf` · L474–482 · uses [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e)</sub>
+<sub>`frag:364dd7bf` · L474–482 · uses [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
   rw [Subgroup.coe_mul, Units.val_mul, dsCoeff, dsCoeff, h_quot, h_compact]
   simp only [flenstedJensen, mul_assoc (g₀ : Matrix n n ℂ), h_minors]
 ```
-<sub>`frag:37c18f69` · L484–497 · uses [`weightMinors`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`weightMinors_mul_eq_of_zero_weight_block`](19-weightMinors_mul_eq_of_zero_weight_block.md#frag-05c3c46a), [`apply_eq_zero_of_sub_one_eq_inclMatrix`](21-apply_eq_zero_of_sub_one_eq_inclMatrix.md#frag-5a4c8561), [`sub_one_apply_eq_zero_of_weight_ne_zero`](23-sub_one_apply_eq_zero_of_weight_ne_zero.md#frag-c1e97495), [`blockDiagPart`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-5028ba54), [`blockDiagPart_mul_left`](../../../../Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean/12-blockDiagPart_mul_left.md#frag-9f326cfe), [`mem_blockDiagAlg_of_sub_one_eq_inclMatrix`](22-mem_blockDiagAlg_of_sub_one_eq_inclMatrix.md#frag-4afa6fb0) +2 more</sub>
+<sub>`frag:37c18f69` · L484–497 · uses [`weightMinors`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`weightMinors_mul_eq_of_zero_weight_block`](19-weightMinors_mul_eq_of_zero_weight_block.md#frag-05c3c46a), [`apply_eq_zero_of_sub_one_eq_inclMatrix`](21-apply_eq_zero_of_sub_one_eq_inclMatrix.md#frag-5a4c8561), [`sub_one_apply_eq_zero_of_weight_ne_zero`](23-sub_one_apply_eq_zero_of_weight_ne_zero.md#frag-c1e97495), [`blockDiagPart`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-5028ba54), [`blockDiagPart_mul_left`](../../../../Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean/12-blockDiagPart_mul_left.md#frag-9f326cfe) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

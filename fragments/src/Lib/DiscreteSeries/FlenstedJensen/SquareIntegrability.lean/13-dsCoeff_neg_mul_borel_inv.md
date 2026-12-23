@@ -37,9 +37,10 @@ content_hash: 2f00484b76d5
 
 **Depends on:**
 - [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`blockDiagAlg`, `IsBorelMatrix`, `diagChar`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
-- [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`lowestKType`, `dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`blockDiagPart`](../Defs.lean/04-weightMinors-and-9-more.md#frag-5028ba54) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`New.isAccretive_blockDiagPart_inv_mul`](../../../General/LinearAlgebra/PolarDecomposition.lean/10-New.isAccretive_blockDiagPart_inv_mul.md#frag-77bee4a2) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
 - [`weightMinors_neg`](../../../General/LinearAlgebra/MinorProducts.lean/03-weightMinors_neg.md#frag-f7d5525f) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
@@ -68,7 +69,7 @@ theorem dsCoeff_neg_mul_borel_inv (hg : l.HasGap h) (g : USign ε) {x : Matrix n
     (-l).dsCoeff ((g : Matrix n n ℂ) * x)⁻¹ =
       diagChar l.lowestKType x * (-l).dsCoeff (g : Matrix n n ℂ)⁻¹ := by
 ```
-<sub>`frag:f83a6c01` · L364–371 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`IsBorelMatrix`](../Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e), [`diagChar`](../Defs.lean/18-diagChar-and-8-more.md#frag-6892a721), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6)</sub>
+<sub>`frag:f83a6c01` · L364–371 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`IsBorelMatrix`](../Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e), [`diagChar`](../Defs.lean/18-diagChar-and-8-more.md#frag-6892a721), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 1c8244da50ee
 **Depends on:**
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`descentResidueLevel`](05-descentResidueLevel.md#frag-f1337d75)
+- [`DescentPair`](09-DescentPair.md#frag-37e6e5a8)
 - [`stdLevel.reduceFamily`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`firstBlockHom`](03-firstBlockHom.md#frag-d7a131f9)
 - [`pairThetaKernel`, `blockDatum`, `charW`, `charV`](20-fockPoly-and-6-more.md#frag-d5863ff0)
@@ -50,6 +51,7 @@ content_hash: 1c8244da50ee
 - [`modDatum_vacVector`](../../../../Lib/General/Algebra/LevelModulus.lean/13-modDatum_vacVector.md#frag-b781acc6) · `src/Lib/General/Algebra/LevelModulus.lean`
 - [`pairWeil_modDatum_stdLevel`](../../../../Lib/Weil/DualPair/KernelLaws.lean/09-pairWeil_modDatum_stdLevel.md#frag-d7a990b2) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`DescentPair.residueBlockDatum_inv_mul_mul`](34-DescentPair.residueBlockDatum_inv_mul_mul.md#frag-fa3bf670)
+- [`Modulus.reductionGL`](../../../../Lib/Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 
 **Used by:**
 - [`DescentPair.omega_fockDatum_eq_inv_prod_smul`](../../../Determinant/Norms/AdjointThetaLift.lean/02-DescentPair.omega_fockDatum_eq_inv_prod_smul.md#frag-81bb5b93) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
@@ -82,7 +84,7 @@ lemma DescentPair.omega_blockDatum_eq_smul (k : stdLevel E n) (k' : stdLevel E n
         (reduceFamily O.chosenPlace k i).val.det)⁻¹ *
         O.residueLevelChar j) • O.blockDatum := by
 ```
-<sub>`frag:f03cb9e6` · L674–688 · uses [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`descentResidueLevel`](05-descentResidueLevel.md#frag-f1337d75), [`stdLevel.reduceFamily`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`firstBlockHom`](03-firstBlockHom.md#frag-d7a131f9), [`pairThetaKernel`](20-fockPoly-and-6-more.md#frag-d5863ff0), [`blockDatum`](20-fockPoly-and-6-more.md#frag-664f59f6), [`residueLevelChar`](13-residueLevelChar.md#frag-d7cd78e8)</sub>
+<sub>`frag:f03cb9e6` · L674–688 · uses [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`descentResidueLevel`](05-descentResidueLevel.md#frag-f1337d75), [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`stdLevel.reduceFamily`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`firstBlockHom`](03-firstBlockHom.md#frag-d7a131f9), [`pairThetaKernel`](20-fockPoly-and-6-more.md#frag-d5863ff0), [`blockDatum`](20-fockPoly-and-6-more.md#frag-664f59f6), [`residueLevelChar`](13-residueLevelChar.md#frag-d7cd78e8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -140,7 +142,7 @@ end AuxDatumLaw
 
 end New
 ```
-<sub>`frag:947fd746` · L690–727 · uses [`stdLevel.reduceFamily`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`extendGL`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/06-extendGL.md#frag-3c92c39c), [`Rows.levelResidueAt`](../../../../Lib/General/Algebra/LevelModulus.lean/06-Rows.levelResidueAt.md#frag-d2918acb), [`Rows.reductionGL_map_modulusResidue`](../../../../Lib/General/Algebra/LevelModulus.lean/09-Rows.reductionGL_map_modulusResidue.md#frag-754b6287), [`charW`](20-fockPoly-and-6-more.md#frag-3aa37406), [`detFin`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca), [`charV`](20-fockPoly-and-6-more.md#frag-da5efe5a), [`DescentPair.charV_detFin_eq_prod`](31-DescentPair.charV_detFin_eq_prod.md#frag-aa281955) +4 more</sub>
+<sub>`frag:947fd746` · L690–727 · uses [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`stdLevel.reduceFamily`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`extendGL`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/06-extendGL.md#frag-3c92c39c), [`Rows.levelResidueAt`](../../../../Lib/General/Algebra/LevelModulus.lean/06-Rows.levelResidueAt.md#frag-d2918acb), [`Rows.reductionGL_map_modulusResidue`](../../../../Lib/General/Algebra/LevelModulus.lean/09-Rows.reductionGL_map_modulusResidue.md#frag-754b6287), [`charW`](20-fockPoly-and-6-more.md#frag-3aa37406), [`detFin`](../../../../Lib/Weil/DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-4f03fcca), [`charV`](20-fockPoly-and-6-more.md#frag-da5efe5a) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

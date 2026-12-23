@@ -37,6 +37,7 @@ content_hash: cbd2d86d6805
 **Source:** [`src/Lib/GaloisRep/WeightCongruence.lean` L507–582](../../../../../src/Lib/GaloisRep/WeightCongruence.lean#L507-L582) · **File overview:** [WeightCongruence.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`WeylIndex`, `WeylIndexFamily`](../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`Weight`, `HasHeckePolyAt`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
@@ -118,7 +119,7 @@ lemma GaloisRep.exists_padicModel_hecke_contraction (j : ℕ) :
             weylRep κ.1 κ.2 z * M * weylRep κ'.1 κ'.2 z⁻¹ = M) →
           T F = (a * ιℓ (P.coeff j)) • F := by
 ```
-<sub>`frag:daf30c83` · L510–538 · uses [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`WeylIndexFamily`](../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771), [`padicModel`](03-padicModel.md#frag-5a6f6035), [`HasHeckePolyAt`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-83ab1a2d), [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`padicComponents`](02-padicComponents.md#frag-ee6954db) +2 more</sub>
+<sub>`frag:daf30c83` · L510–538 · uses [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`WeylIndexFamily`](../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771), [`padicModel`](03-padicModel.md#frag-5a6f6035), [`HasHeckePolyAt`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-83ab1a2d), [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -181,7 +182,7 @@ TODO(agent): one line saying what this block is.
     have h_coeff : P.coeff j = c * t (N - j) := by rw [hP, coeff_heckePoly, Fintype.card_fin]
     simp [funext_iff, h_hecke, h_coeff, mul_left_comm, mul_assoc]
 ```
-<sub>`frag:06d3f4d9` · L540–582 · uses [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ofSplitPlace`](../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`transposeGL`](../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`basicCosetRep`](../../Weil/Unramified/HeckeGL.lean/21-basicCosetRep.md#frag-5520d580), [`WeylIndex`](../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`New.weylRep`](../../GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152), [`padicComponents`](02-padicComponents.md#frag-ee6954db) +8 more</sub>
+<sub>`frag:06d3f4d9` · L540–582 · uses [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ofSplitPlace`](../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`transposeGL`](../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`basicCosetRep`](../../Weil/Unramified/HeckeGL.lean/21-basicCosetRep.md#frag-5520d580), [`WeylIndex`](../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

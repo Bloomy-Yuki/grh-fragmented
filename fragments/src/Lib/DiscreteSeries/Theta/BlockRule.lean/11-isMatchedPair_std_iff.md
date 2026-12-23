@@ -36,6 +36,7 @@ content_hash: 0ea1bab68b0e
 **Source:** [`src/Lib/DiscreteSeries/Theta/BlockRule.lean` L226–234](../../../../../../src/Lib/DiscreteSeries/Theta/BlockRule.lean#L226-L234) · **File overview:** [BlockRule.lean](README.md)
 
 **Depends on:**
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`shiftedEntry`](02-doubledBlock-and-2-more.md#frag-048fbf34)
 - [`centredParam_swap_std`](10-centredParam_swap_std.md#frag-0119efbf)
 - [`centredParam`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-5de7a723) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
@@ -64,7 +65,7 @@ lemma isMatchedPair_std_iff (r : n') (c : n) :
   rw [IsMatchedPair, centredParam_swap_std, neg_neg]
   simp [FockDualPair.centredParam, pairSign, shiftedEntry]
 ```
-<sub>`frag:cc0613e4` · L226–234 · uses [`shiftedEntry`](02-doubledBlock-and-2-more.md#frag-048fbf34), [`centredParam_swap_std`](10-centredParam_swap_std.md#frag-0119efbf), [`centredParam`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-5de7a723), [`pairSign`](../FockDualPair.lean/06-pairSign.md#frag-e875563b)</sub>
+<sub>`frag:cc0613e4` · L226–234 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`shiftedEntry`](02-doubledBlock-and-2-more.md#frag-048fbf34), [`centredParam_swap_std`](10-centredParam_swap_std.md#frag-0119efbf), [`centredParam`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-5de7a723), [`pairSign`](../FockDualPair.lean/06-pairSign.md#frag-e875563b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

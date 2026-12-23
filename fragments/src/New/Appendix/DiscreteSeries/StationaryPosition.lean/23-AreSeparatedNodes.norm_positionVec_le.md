@@ -43,7 +43,8 @@ content_hash: b671aced4dd9
 - [`positionVec_apply_inr`](19-positionVec_apply_inr.md#frag-518f7d3a)
 - [`abs_polyVec_le`](15-abs_polyVec_le.md#frag-c87a4450)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsSteep.exists_isStationary`](35-IsSteep.exists_isStationary.md#frag-d5c6be1e)
 <!-- /frag:links -->
 
 <a id="frag-65a1765d"></a>

@@ -41,6 +41,7 @@ content_hash: 8931d86de8ae
 - [`varpiValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`θ`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`New.seriesToCp`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 - [`expSubst`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 - [`piPrimeInt`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/20-piPrimeInt.md#frag-fdc0cb97) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
@@ -89,7 +90,7 @@ theorem CMLattice.exists_exponent_tsum (hp : chiK d p ≠ 1) :
         l x.1 x.2 • (X ^ p ^ (x.1 : ℕ) * X) ^ p ^ x.2 ∧
       (chiK d p = -1 → ∀ e : ℕ, Odd e → IsUnit (l e 0)) := by
 ```
-<sub>`frag:a4483a40` · L750–766 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`varpiValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`New.seriesToCp`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`expSubst`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23), [`piPrimeInt`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/20-piPrimeInt.md#frag-fdc0cb97) +1 more</sub>
+<sub>`frag:a4483a40` · L750–766 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`varpiValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`New.seriesToCp`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`expSubst`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -149,7 +150,7 @@ TODO(agent): one line saying what this block is.
 
 end New
 ```
-<sub>`frag:6d2ead36` · L768–807 · uses [`exists_scaled_formalParam`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/09-exists_scaled_formalParam.md#frag-f371b04c), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`New.seriesToCp`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`expSubst`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23), [`exponentSeries`](12-negLogThetaPart-and-1-more.md#frag-389fb242), [`exists_rescale_theta_eq_mul_expSubst`](16-exists_rescale_theta_eq_mul_expSubst.md#frag-c7b14fd4) +14 more</sub>
+<sub>`frag:6d2ead36` · L768–807 · uses [`exists_scaled_formalParam`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/09-exists_scaled_formalParam.md#frag-f371b04c), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`New.seriesToCp`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`expSubst`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23), [`exponentSeries`](12-negLogThetaPart-and-1-more.md#frag-389fb242) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

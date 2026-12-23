@@ -49,7 +49,8 @@ content_hash: a70b2eec5f3d
 - [`isCocompact_ratBessel`](../../../../Lib/Weil/Periods/BesselIntegral.lean/04-isCocompact_ratBessel.md#frag-ec27ace5) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 - [`Γ`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_integral_poincareSeries_eq_period`](../../../Spanning/Unfolding/SeriesPeriod.lean/27-exists_integral_poincareSeries_eq_period.md#frag-ab918dda) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-80ed754f"></a>

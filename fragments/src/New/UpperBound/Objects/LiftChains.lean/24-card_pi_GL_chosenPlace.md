@@ -36,6 +36,8 @@ content_hash: 927a39e9783e
 **Source:** [`src/New/UpperBound/Objects/LiftChains.lean` L485–496](../../../../../../src/New/UpperBound/Objects/LiftChains.lean#L485-L496) · **File overview:** [LiftChains.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`chosenPlace`](../LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-d3217e5a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
@@ -69,7 +71,7 @@ lemma card_pi_GL_chosenPlace (l : ℕ) :
     _ = ∏ i : Fin 2, Nat.card (GL (Fin l) (ZMod (D.levelPrime i))) ^ D.f := by
         simp only [card_GL_resField_eq_card_GL_zmod, prod_const, card_univ, card_chosenPlace]
 ```
-<sub>`frag:37a26de1` · L485–496 · uses [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`chosenPlace`](../LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-d3217e5a), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`card_GL_resField_eq_card_GL_zmod`](23-card_GL_resField_eq_card_GL_zmod.md#frag-2515e381), [`card_chosenPlace`](19-card_chosenPlace-and-3-more.md#frag-324b8d63)</sub>
+<sub>`frag:37a26de1` · L485–496 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`chosenPlace`](../LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-d3217e5a), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`card_GL_resField_eq_card_GL_zmod`](23-card_GL_resField_eq_card_GL_zmod.md#frag-2515e381), [`card_chosenPlace`](19-card_chosenPlace-and-3-more.md#frag-324b8d63)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

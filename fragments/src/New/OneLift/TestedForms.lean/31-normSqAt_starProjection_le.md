@@ -38,6 +38,7 @@ content_hash: 97d85a3f1cc3
 
 **Depends on:**
 - [`FinPlace`](../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`IsCentralProj`](../../../Lib/General/Groups/CharacterTheory.lean/20-IsCentralProj.md#frag-959ae135) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`groupAlgAction`, `IsOrthogonalToFalseLifts`](17-groupAlgAction-and-4-more.md#frag-9ba2df26)
@@ -77,7 +78,7 @@ lemma normSqAt_starProjection_le {w : FinPlace E} (hw : star w ≠ w)
     {y : O.FormV} (hy : O.IsOrthogonalToFalseLifts e₀ Zᗮ y) (σ : ℂ ≃+* ℂ) :
     normSqAt (Z.starProjection y) σ ≤ normSqAt y σ := by
 ```
-<sub>`frag:1f8bf037` · L630–642 · uses [`FinPlace`](../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`IsCentralProj`](../../../Lib/General/Groups/CharacterTheory.lean/20-IsCentralProj.md#frag-959ae135), [`groupAlgAction`](17-groupAlgAction-and-4-more.md#frag-9ba2df26), [`heckePolyOnForms`](../../UpperBound/Objects/AuxiliaryPair.lean/22-heckePolyOnForms.md#frag-ab5ce5ac), [`liftHeckeRoot`](../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-0729d9a6), [`IsOrthogonalToFalseLifts`](17-groupAlgAction-and-4-more.md#frag-943e8f51), [`normSqAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/37-normSqAt.md#frag-76109ed1)</sub>
+<sub>`frag:1f8bf037` · L630–642 · uses [`FinPlace`](../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`IsCentralProj`](../../../Lib/General/Groups/CharacterTheory.lean/20-IsCentralProj.md#frag-959ae135), [`groupAlgAction`](17-groupAlgAction-and-4-more.md#frag-9ba2df26), [`heckePolyOnForms`](../../UpperBound/Objects/AuxiliaryPair.lean/22-heckePolyOnForms.md#frag-ab5ce5ac), [`liftHeckeRoot`](../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-0729d9a6), [`IsOrthogonalToFalseLifts`](17-groupAlgAction-and-4-more.md#frag-943e8f51) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +123,7 @@ end DescentPair
 
 end New
 ```
-<sub>`frag:eb78db4d` · L644–668 · uses [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`heckePolyOnForms`](../../UpperBound/Objects/AuxiliaryPair.lean/22-heckePolyOnForms.md#frag-ab5ce5ac), [`liftHeckeRoot`](../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-0729d9a6), [`groupAlgAction`](17-groupAlgAction-and-4-more.md#frag-9ba2df26), [`mem_sup_ker_sup_range_of_isOrthogonalToFalseLifts`](30-mem_sup_ker_sup_range_of_isOrthogonalToFalseLifts.md#frag-c8369d45), [`LevelForm.innerAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/25-LevelForm.innerAt.md#frag-c09dbd4c), [`innerAt_groupAlgAction`](24-innerAt_groupAlgAction.md#frag-e7d293a4), [`innerAt_heckePolyOnForms_eq_zero`](26-innerAt_heckePolyOnForms_eq_zero.md#frag-9ee89c1c) +1 more</sub>
+<sub>`frag:eb78db4d` · L644–668 · uses [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`heckePolyOnForms`](../../UpperBound/Objects/AuxiliaryPair.lean/22-heckePolyOnForms.md#frag-ab5ce5ac), [`liftHeckeRoot`](../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-0729d9a6), [`groupAlgAction`](17-groupAlgAction-and-4-more.md#frag-9ba2df26), [`mem_sup_ker_sup_range_of_isOrthogonalToFalseLifts`](30-mem_sup_ker_sup_range_of_isOrthogonalToFalseLifts.md#frag-c8369d45), [`LevelForm.innerAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/25-LevelForm.innerAt.md#frag-c09dbd4c), [`innerAt_groupAlgAction`](24-innerAt_groupAlgAction.md#frag-e7d293a4) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

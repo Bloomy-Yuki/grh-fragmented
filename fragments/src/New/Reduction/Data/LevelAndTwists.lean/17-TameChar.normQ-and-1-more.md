@@ -41,12 +41,19 @@ The product of the norms of the places in $Q$ is also named.
 
 **Depends on:**
 - [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`TameChar`](16-TameChar.md#frag-2667d6c8)
 
 **Used by:**
 - [`exists_isIntegralMeasure_norm_sq_detPeriod`](../../../Congruences/Selmer/ClassSums.lean/09-exists_isIntegralMeasure_norm_sq_detPeriod.md#frag-55861ca8) · `src/New/Congruences/Selmer/ClassSums.lean`
+- [`card_stdClasses_lastPathLevel_le`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/09-card_stdClasses_lastPathLevel_le.md#frag-c7924fea) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`card_residueRing_twistModulus`](../../../Determinant/Chain/Moduli.lean/02-card_residueRing_twistModulus.md#frag-be7e678e) · `src/New/Determinant/Chain/Moduli.lean`
 - [`CriticalPair.lValueProd_mul_inv_eq`](../../../Determinant/Chain/Moduli.lean/05-CriticalPair.lValueProd_mul_inv_eq.md#frag-21e31bd6) · `src/New/Determinant/Chain/Moduli.lean`
+- [`HasAbsUpToNormPower.mul`](../../../Determinant/Chain/Moduli.lean/08-HasAbsUpToNormPower.mul.md#frag-5b9c1d0e) · `src/New/Determinant/Chain/Moduli.lean`
+- [`HasSmallRatios.heightLe_inv_rpow_mul_prod`](../../../Determinant/Chain/Moduli.lean/14-HasSmallRatios.heightLe_inv_rpow_mul_prod.md#frag-3c93e4a5) · `src/New/Determinant/Chain/Moduli.lean`
+- [`HasSmallRatios.heightLe_inv_rpow_mul_prod_quotientRatio`](../../../Determinant/Chain/NormOfChain.lean/17-HasSmallRatios.heightLe_inv_rpow_mul_prod_quotientRatio.md#frag-da77fb10) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`HasSmallRatios`](../../../Determinant/Twist/FitTwists.lean/11-HasSmallRatios.md#frag-877357c2) · `src/New/Determinant/Twist/FitTwists.lean`
+- [`HasSmallRatios.heightLe_inv_rpow_mul_prod_turnRatio`](../../../Determinant/Twist/LongForms.lean/04-HasSmallRatios.heightLe_inv_rpow_mul_prod_turnRatio.md#frag-929f3f20) · `src/New/Determinant/Twist/LongForms.lean`
 - [`normQ_mul_M_pow_mem_modulus`](../../../OneLift/ComparisonOperator/FirstFactors.lean/03-normQ_mul_M_pow_mem_modulus.md#frag-bcb682d8) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
 - [`IsIntegralAndSmall`](../../../OneLift/ComparisonOperator/FirstFactors.lean/16-IsIntegralAndSmall.md#frag-9df05faa) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
 - [`exists_isIntegralAndSmall_leftSideSeries`](../../../OneLift/ComparisonOperator/FirstFactors.lean/20-exists_isIntegralAndSmall_leftSideSeries.md#frag-95532724) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
@@ -54,15 +61,21 @@ The product of the norms of the places in $Q$ is also named.
 - [`weylGauge_denomBound_smul_pointKernel_le_one`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/07-weylGauge_denomBound_smul_pointKernel_le_one.md#frag-42e13684) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`denomBound_smul_trivialLift_mem_integralForms`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/08-denomBound_smul_trivialLift_mem_integralForms.md#frag-1c0dc913) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`integralAlgebraicPart_mem_integralAway`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/09-integralAlgebraicPart_mem_integralAway.md#frag-8f1c1096) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
+- [`norm_integralAlgebraicPart_one_le_one`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/10-norm_integralAlgebraicPart_one_le_one.md#frag-7bf4b973) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`mul_kernelPairing_mem_embValRing`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/15-mul_kernelPairing_mem_embValRing.md#frag-1634709b) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`isIntegralMeasure_integralAlgebraicPart`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/16-isIntegralMeasure_integralAlgebraicPart.md#frag-1e562d56) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`algPart`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-ec21ebce) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`exists_norm_sq_trivialLift_eq_mul_L`](../../../OneLift/HeckeValues/TwistedRatio.lean/02-exists_norm_sq_trivialLift_eq_mul_L.md#frag-3f5a7b94) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
 - [`algPart_pos`](../../../OneLift/HeckeValues/TwistedRatio.lean/05-algPart_pos.md#frag-cecc6fe6) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
 - [`exists_ne_zero_algPart_eq_mul_L`](../../../OneLift/HeckeValues/TwistedRatio.lean/06-exists_ne_zero_algPart_eq_mul_L.md#frag-007d90eb) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
+- [`IsRegularFamily.heightLe_of_eq_zpow_mul`](../../../OneLift/HeckeValues/TwistedRatio.lean/17-IsRegularFamily.heightLe_of_eq_zpow_mul.md#frag-053c9f5a) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
 - [`CriticalPair.lValueProd_eq_mul_prod_ratio_sq`](../../../OneLift/HeckeValues/TwistedRatio.lean/21-CriticalPair.lValueProd_eq_mul_prod_ratio_sq.md#frag-e071c5c4) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
 - [`CriticalPair.trivialLiftClassSum`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/06-CriticalPair.trivialLiftClassSum.md#frag-49cd6dd7) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`CriticalPair.trivialLiftClassSum_mem`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/07-CriticalPair.trivialLiftClassSum_mem.md#frag-5f3c755c) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`isTestForm_trivialLiftClassSum_pointForm`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/14-isTestForm_trivialLiftClassSum_pointForm.md#frag-77dbc5ea) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`exists_isTestForm_inner_kernelForm_eq`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/15-exists_isTestForm_inner_kernelForm_eq.md#frag-080db785) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`heightLe_inv_ratio`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/20-heightLe_inv_ratio.md#frag-86fed9ab) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`heightLe_inv_heckeValueProd_div`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/25-heightLe_inv_heckeValueProd_div.md#frag-a5da97d2) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`TameChar.normQ_notMem_of_N_mem`](../../../UpperBound/Divisibility/ChainDatumExpansion.lean/02-TameChar.normQ_notMem_of_N_mem.md#frag-88568d8a) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
 - [`vacuumProjFinPart_translateDatum`](../../../UpperBound/Divisibility/ChainDatumExpansion.lean/03-vacuumProjFinPart_translateDatum.md#frag-24585745) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
 - [`vacuumProjFinPart_gluedDoubleLiftDatum`](../../../UpperBound/Divisibility/ChainDatumExpansion.lean/05-vacuumProjFinPart_gluedDoubleLiftDatum.md#frag-ee78bb1b) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
@@ -109,6 +122,8 @@ The product of the norms of the places in $Q$ is also named.
 - [`New.Selmer.denominatorLe_range_goodLift`](../../../Congruences/FitTwistsExist.lean/17-New.Selmer.denominatorLe_range_goodLift.md#frag-383eb90c) · `src/New/Congruences/FitTwistsExist.lean`
 - [`New.Selmer.denominatorLe_span_trivialLift`](../../../Congruences/FitTwistsExist.lean/18-New.Selmer.denominatorLe_span_trivialLift.md#frag-84caeac5) · `src/New/Congruences/FitTwistsExist.lean`
 - [`isLiftSetting_descentPair`](../../../Congruences/GaloisRepresentations/AttachedRepresentations.lean/03-isLiftSetting_descentPair.md#frag-3432a402) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
+- [`isLiftSetting_mainPair`](../../../Congruences/GaloisRepresentations/AttachedRepresentations.lean/04-isLiftSetting_mainPair.md#frag-651f1451) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
+- [`trivialLift_mem_range_typeProjection`](../../../Congruences/GaloisRepresentations/AttachedRepresentations.lean/05-trivialLift_mem_range_typeProjection.md#frag-0869f86e) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`IsRepOfType.twist_avatar`](../../../Congruences/GaloisRepresentations/AttachedRepresentations.lean/19-IsRepOfType.twist_avatar.md#frag-1a0a9e38) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`isRepOfType_of_hasProductLabel`](../../../Congruences/GaloisRepresentations/AttachedRepresentations.lean/20-isRepOfType_of_hasProductLabel.md#frag-a69098b8) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`chosenGroupOrder_nsmul_typeProjection_mem_ellIntegralForms`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/07-chosenGroupOrder_nsmul_typeProjection_mem_ellIntegralForms.md#frag-1185ebe9) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
@@ -118,9 +133,21 @@ The product of the norms of the places in $Q$ is also named.
 - [`IsFormOfType.isRepOfType_normalisedRep`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/20-IsFormOfType.isRepOfType_normalisedRep.md#frag-3c38ac56) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 - [`exists_baseLevel`](../../../Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/21-exists_baseLevel.md#frag-047c0b8f) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 - [`IsInertiaSpectrum`](../../../Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/05-IsInertiaSpectrum.md#frag-ea170485) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`exists_isInertiaSpectrum_chosenPlace`](../../../Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/07-exists_isInertiaSpectrum_chosenPlace.md#frag-1af16213) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`exists_inertiaGroup_isInertiaSpectrum`](../../../Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/08-exists_inertiaGroup_isInertiaSpectrum.md#frag-c7882382) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`IsRepOfType.exists_map_pow_eq_one_and_ellVal_det_le`](../../../Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/09-IsRepOfType.exists_map_pow_eq_one_and_ellVal_det_le.md#frag-383671e4) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynomial`](../../../Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/11-IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynom.md#frag-43f3ad3b) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`IsLiftSetting.exists_isCommonRootPower_of_eq_X_sub_one`](../../../Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/12-IsLiftSetting.exists_isCommonRootPower_of_eq_X_sub_one.md#frag-1a2fe028) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`IsLiftSetting.exists_isCommonRootPower`](../../../Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/13-IsLiftSetting.exists_isCommonRootPower.md#frag-ff5a8c4a) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`IsRepOfType.exists_inertia_isRoot_charpoly`](../../../Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/14-IsRepOfType.exists_inertia_isRoot_charpoly.md#frag-d0483de0) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`IsRepOfType.isMainSummandLike`](../../../Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/16-IsRepOfType.isMainSummandLike.md#frag-14d230c6) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`invAvatar_eq_of_isTameExponent`](../../../Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/17-invAvatar_eq_of_isTameExponent.md#frag-3e433578) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`natCast_notMem_of_mem_conjClosure`](../../../Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/20-natCast_notMem_of_mem_conjClosure.md#frag-6267eeaa) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](../../../Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-38538784) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`normalisedRep_quadratic_on_inertia`](../../../Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/22-normalisedRep_quadratic_on_inertia.md#frag-0dc01518) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`IsRepOfType.isMainSummandLike_twistByChar`](../../../Congruences/GaloisRepresentations/RowsFromEigensystems.lean/10-IsRepOfType.isMainSummandLike_twistByChar.md#frag-79d5cfd7) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 - [`IsLiftSetting`](../../../Congruences/GaloisRepresentations/SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
-- [`IsLiftSetting.card_le`](../../../Congruences/GaloisRepresentations/SelmerHypotheses.lean/37-IsLiftSetting.card_le-and-2-more.md#frag-6fb7b93e) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`IsLiftSetting.card_le`, `IsLiftSetting.isChosen_chosenPlace`](../../../Congruences/GaloisRepresentations/SelmerHypotheses.lean/37-IsLiftSetting.card_le-and-2-more.md#frag-6fb7b93e) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`IsTwistMeasure`](../../../Congruences/Selmer/ClassSums.lean/02-IsTwistMeasure.md#frag-4324d53a) · `src/New/Congruences/Selmer/ClassSums.lean`
 - [`exists_mul_norm_sq_detPeriod_eq`](../../../Congruences/Selmer/ClassSums.lean/07-exists_mul_norm_sq_detPeriod_eq.md#frag-390bbf54) · `src/New/Congruences/Selmer/ClassSums.lean`
 - [`exists_isTwistMeasure_of_z_eq_one`](../../../Congruences/Selmer/ClassSums.lean/10-exists_isTwistMeasure_of_z_eq_one.md#frag-c77f17dc) · `src/New/Congruences/Selmer/ClassSums.lean`
@@ -137,27 +164,63 @@ The product of the norms of the places in $Q$ is also named.
 - [`isTameFor_of_hasWeight`](../../../OneLift/ComparisonOperator/ExchangeData.lean/32-isTameFor_of_hasWeight.md#frag-9cc94010) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`isTameFor_twistedChiMPow`](../../../OneLift/ComparisonOperator/ExchangeData.lean/33-isTameFor_twistedChiMPow.md#frag-13fcf867) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`hasColumnsBelow_colsPlus`](../../../OneLift/ComparisonOperator/GluingMaps.lean/09-hasColumnsBelow_colsPlus.md#frag-d78a9ebc) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`hasColumnsBelow_colsMinus`](../../../OneLift/ComparisonOperator/GluingMaps.lean/10-hasColumnsBelow_colsMinus.md#frag-e83a7e94) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`splittingV`](../../../OneLift/ComparisonOperator/GluingMaps.lean/11-splittingV.md#frag-d6b1297e) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`gluingLevel`](../../../OneLift/ComparisonOperator/GluingMaps.lean/12-gluingLevel.md#frag-72b3f3b7) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`classAut_gluingLevel_eq_bot`](../../../OneLift/ComparisonOperator/GluingMaps.lean/13-classAut_gluingLevel_eq_bot.md#frag-72072e77) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`glueLattice`](../../../OneLift/ComparisonOperator/GluingMaps.lean/14-glueLattice.md#frag-af6a45a4) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`isGlued_splittingV_of_isGlued`](../../../OneLift/ComparisonOperator/GluingMaps.lean/15-isGlued_splittingV_of_isGlued.md#frag-e83f23b6) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`isGlued_glueLattice`, `weilScalar_glueLattice`](../../../OneLift/ComparisonOperator/GluingMaps.lean/16-isGlued_glueLattice-and-1-more.md#frag-feb54f76) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`firstFactor`, `firstFactorPairing`](../../../OneLift/ComparisonOperator/GluingMaps.lean/19-firstFactor-and-1-more.md#frag-1945fb65) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`firstFactorPairing_eq_mul_thirdExchangeLeftSide`](../../../OneLift/ComparisonOperator/GluingMaps.lean/20-firstFactorPairing_eq_mul_thirdExchangeLeftSide.md#frag-36f7fc7e) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`mul_firstFactorPairing_mem_rapidFunctions`](../../../OneLift/ComparisonOperator/GluingMaps.lean/21-mul_firstFactorPairing_mem_rapidFunctions.md#frag-138f6e0d) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`exists_mul_firstFactorPairing_eq`](../../../OneLift/ComparisonOperator/GluingMaps.lean/22-exists_mul_firstFactorPairing_eq.md#frag-b6b74729) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`twistFactor`](../../../OneLift/ComparisonOperator/GluingMaps.lean/23-twistFactor.md#frag-8b8753ad) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`exists_norm_twistFactor_sq_eq`](../../../OneLift/ComparisonOperator/GluingMaps.lean/24-exists_norm_twistFactor_sq_eq-and-4-more.md#frag-ca23458e) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`exists_norm_twistFactor_sq_eq`, `twistFactor_mul_firstFactorPairing`, `isIntegralAndSmall_firstFactor`, `weylGauge_firstFactor_le_one`](../../../OneLift/ComparisonOperator/GluingMaps.lean/24-exists_norm_twistFactor_sq_eq-and-4-more.md#frag-ca23458e) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`glue`](../../../OneLift/ComparisonOperator/GluingMaps.lean/25-glue.md#frag-de4eadb8) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`inner_adjoint_glue`](../../../OneLift/ComparisonOperator/GluingMaps.lean/26-inner_adjoint_glue.md#frag-4a9053d3) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`firstFactorChar_mul_upsilonU1_zpow`](../../../OneLift/ComparisonOperator/GluingMaps.lean/27-firstFactorChar_mul_upsilonU1_zpow.md#frag-a3391680) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`conj_normalizedDescent_glue`](../../../OneLift/ComparisonOperator/GluingMaps.lean/29-conj_normalizedDescent_glue.md#frag-dc28e439) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`inner_adjoint_glue_goodLift_eq_integral`](../../../OneLift/ComparisonOperator/GluingMaps.lean/30-inner_adjoint_glue_goodLift_eq_integral.md#frag-9cd30606) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`mul_mul_thetaKernelPairing_mem_rapidFunctions`](../../../OneLift/ComparisonOperator/GluingMaps.lean/31-mul_mul_thetaKernelPairing_mem_rapidFunctions.md#frag-6f6136d4) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`inner_adjoint_glue_goodLift_eq_sum_integral`](../../../OneLift/ComparisonOperator/GluingMaps.lean/32-inner_adjoint_glue_goodLift_eq_sum_integral.md#frag-a3a302dc) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`glue_mem_integralForms`](../../../OneLift/ComparisonOperator/GluingMaps.lean/33-glue_mem_integralForms.md#frag-58ac8d8b) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`weylNormSq_evalForm_productForm_le`](../../../OneLift/ComparisonOperator/GluingMaps.lean/41-weylNormSq_evalForm_productForm_le.md#frag-6ad78873) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`piM_sq_mem_placeAt_descentPair_one`](../../../OneLift/ComparisonOperator/GluingMaps.lean/42-piM_sq_mem_placeAt_descentPair_one.md#frag-cefeec0f) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`normSqAt_glue_le`](../../../OneLift/ComparisonOperator/GluingMaps.lean/43-normSqAt_glue_le.md#frag-6e75225f) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`hyperplaneSum_apply_eq_zero`](../../../OneLift/ComparisonOperator/GluingMaps.lean/44-hyperplaneSum_apply_eq_zero.md#frag-2b1b8e92) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`normalizedDescent_eq_zero_of_mem_orthogonal`](../../../OneLift/ComparisonOperator/GluingMaps.lean/45-normalizedDescent_eq_zero_of_mem_orthogonal.md#frag-6863aac2) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`tamePart_twistPlace_ne_one`](../../../OneLift/ComparisonOperator/GluingMaps.lean/46-tamePart_twistPlace_ne_one.md#frag-09568bb2) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`stdClassSum_gramForm_eq_zero_of_mem_falseLiftsAt`](../../../OneLift/ComparisonOperator/GluingMaps.lean/47-stdClassSum_gramForm_eq_zero_of_mem_falseLiftsAt.md#frag-6316c1a6) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`sum_slice_eq_zero_of_mem_falseLiftsAt`](../../../OneLift/ComparisonOperator/GluingMaps.lean/48-sum_slice_eq_zero_of_mem_falseLiftsAt.md#frag-8b638348) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`thetaKernelPairing_adjoint_glue_eq_zero`](../../../OneLift/ComparisonOperator/GluingMaps.lean/49-thetaKernelPairing_adjoint_glue_eq_zero.md#frag-3ace0800) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`twistFactor_mul_inner_adjoint_glue`](../../../OneLift/ComparisonOperator/GluingMaps.lean/52-twistFactor_mul_inner_adjoint_glue.md#frag-a15b9c10) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`periodLift`](../../../OneLift/ComparisonOperator/GluingMaps.lean/53-periodLift.md#frag-d5a86e76) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`twistFactor_smul_adjoint_glue_comp`](../../../OneLift/ComparisonOperator/GluingMaps.lean/54-inner_periodLift-and-1-more.md#frag-a4377a90) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`isOrthogonalToFalseLifts_glue_periodLift`](../../../OneLift/ComparisonOperator/GluingMaps.lean/55-isOrthogonalToFalseLifts_glue_periodLift.md#frag-682f1c64) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`twistFactor_ne_zero`](../../../OneLift/ComparisonOperator/GluingMaps.lean/57-twistFactor_ne_zero.md#frag-9fba7815) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`heckeValueProd`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/05-heckeValueProd.md#frag-e3832ce5) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`carrierChar_inv_div_twistedChiMPow_mul_upsilonU1_pow`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/12-carrierChar_inv_div_twistedChiMPow_mul_upsilonU1_pow.md#frag-ea564278) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`twistedChiMPow_inv_mul_upsilonU1_pow`, `twistedChiMPow_mul_upsilonU1_pow`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/13-twistedChiMPow_inv_mul_upsilonU1_pow-and-1-more.md#frag-2d354a72) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`enlargedSpace`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/14-enlargedSpace-and-1-more.md#frag-b2dbaa55) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`invariantTraceChar`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/17-invariantTraceChar.md#frag-6ae7db5a) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`invariantTraceChar_mul`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/18-invariantTraceChar_mul.md#frag-3468223d) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`twistedChiMod`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/19-twistedChiMod.md#frag-0b95f2d9) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`thirdExchangeKernel`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/20-thirdExchangeKernel.md#frag-eaad09d7) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`thirdExchangeLeftSide`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/21-thirdExchangeLeftSide.md#frag-ab6be91e) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`firstFactorChar_mul_upsilonU1_pow`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/22-firstFactorChar_mul_upsilonU1_pow.md#frag-89e32c10) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`isTameFor_twistedChiMPow_mul_carrierChar`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/23-isTameFor_twistedChiMPow_mul_carrierChar.md#frag-c977d369) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`integral_carrierForm_mul_eq_card_mul_choiceFn`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/25-integral_carrierForm_mul_eq_card_mul_choiceFn.md#frag-775cd889) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`exists_mul_thirdExchangeLeftSide_eq_choiceFn`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/26-exists_mul_thirdExchangeLeftSide_eq_choiceFn.md#frag-51f9dd30) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`productDatum`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/27-productDatum.md#frag-1afdea23) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`stdClassSum_thirdExchangeKernel_productDatum`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/28-stdClassSum_thirdExchangeKernel_productDatum.md#frag-f30d0080) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`stdClassSum_thirdExchangeKernel_eq_productDatum`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/29-stdClassSum_thirdExchangeKernel_eq_productDatum.md#frag-1d962016) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`thirdExchangeLeftSide_eq_kernelClassSum`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/30-thirdExchangeLeftSide_eq_kernelClassSum.md#frag-06ef3576) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`exists_choiceFn_eq_mul_kernelClassSum`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/33-exists_choiceFn_eq_mul_kernelClassSum.md#frag-f68a0b25) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`mul_choiceFn_mem_rapidOfLevel`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/34-mul_choiceFn_mem_rapidOfLevel.md#frag-b0639740) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`testColumn`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/11-testColumn.md#frag-592fc122) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`testColumn_injective`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/12-testColumn_injective.md#frag-70cafab8) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`inner_pointForm_kernelForm`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/13-inner_pointForm_kernelForm.md#frag-1b61e229) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`isTestForm_trivialLiftClassSum_pointForm`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/14-isTestForm_trivialLiftClassSum_pointForm.md#frag-7363a6cf) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`exists_isTestForm_inner_kernelForm_eq`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/15-exists_isTestForm_inner_kernelForm_eq.md#frag-36534bbb) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`exists_isTestForm_le_norm_inner_trivialLift`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/19-exists_isTestForm_le_norm_inner_trivialLift.md#frag-f634f924) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`heckeValueProd_eq_mul_prod_ratio_sq`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/23-heckeValueProd_eq_mul_prod_ratio_sq.md#frag-a8cd68c4) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`exists_heckeValueProd_eq_mul_prod_ratio`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/24-exists_heckeValueProd_eq_mul_prod_ratio.md#frag-6b1cc860) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
@@ -191,16 +254,35 @@ The product of the norms of the places in $Q$ is also named.
 - [`IsChainDatum.isInvariant_plainTensor`](../../../UpperBound/Divisibility/ChainDatumExpansion.lean/23-IsChainDatum.isInvariant_plainTensor.md#frag-a68f0cd1) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
 - [`IsChainDatum.isWeakChainDatum`](../../../UpperBound/Divisibility/ChainDatumExpansion.lean/24-IsChainDatum.isWeakChainDatum.md#frag-3859b222) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
 - [`chainCombination_eq_sum`](../../../UpperBound/Divisibility/ChainValuation.lean/06-chainCombination_eq_sum.md#frag-89b29738) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
+- [`IsWeakChainDatum.translateDatum_mem_standardData`](../../../UpperBound/Divisibility/ChainValuation.lean/07-IsWeakChainDatum.translateDatum_mem_standardData.md#frag-2e69c7cb) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
 - [`gaugeLe_chainCombination`](../../../UpperBound/Divisibility/ChainValuation.lean/08-gaugeLe_chainCombination.md#frag-d9ecf056) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
+- [`IsWeakChainDatum.gaugeLe_chain`](../../../UpperBound/Divisibility/ChainValuation.lean/09-IsWeakChainDatum.gaugeLe_chain.md#frag-40f9ab93) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
 - [`IsWeakChainDatum.gaugeLe_restrictedChain_of_mem_raises`](../../../UpperBound/Divisibility/LocalDivisibility.lean/04-IsWeakChainDatum.gaugeLe_restrictedChain_of_mem_raises.md#frag-f60761d2) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`IsWeakChainDatum.gaugeLe_restrictedChain_one`](../../../UpperBound/Divisibility/LocalDivisibility.lean/05-IsWeakChainDatum.gaugeLe_restrictedChain_one.md#frag-66bf8c66) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`IsWeakChainDatum.gaugeLe_restrictedChain_collisionSum`](../../../UpperBound/Divisibility/LocalDivisibility.lean/06-IsWeakChainDatum.gaugeLe_restrictedChain_collisionSum.md#frag-86f2101d) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`IsWeakChainDatum.gaugeLe_pow_collisionExponent_smul`](../../../UpperBound/Divisibility/LocalDivisibility.lean/07-IsWeakChainDatum.gaugeLe_pow_collisionExponent_smul.md#frag-4a5163b9) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`IsWeakChainDatum.gaugeLe_restrictedChain_of_isFullMark`](../../../UpperBound/Divisibility/LocalDivisibility.lean/08-IsWeakChainDatum.gaugeLe_restrictedChain_of_isFullMark.md#frag-0fd0dab2) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`IsChainDatum.gaugeLe_compositeLift_of_isFullMark`](../../../UpperBound/Divisibility/LocalDivisibility.lean/13-IsChainDatum.gaugeLe_compositeLift_of_isFullMark.md#frag-88b46014) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
 - [`exists_colengthDvd_gaugeLe_compositeLift`](../../../UpperBound/Divisibility/LocalDivisibility.lean/14-exists_colengthDvd_gaugeLe_compositeLift.md#frag-23b077c2) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
 - [`exists_err_gaugeLe_compositeLift`](../../../UpperBound/Divisibility/LocalDivisibility.lean/15-exists_err_gaugeLe_compositeLift.md#frag-0f498d36) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
 - [`gaugeLe_compositeLift_at_N`](../../../UpperBound/Divisibility/ValuationAtLevel.lean/18-gaugeLe_compositeLift_at_N.md#frag-ab17c9cd) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [commands](../../../UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/01-imports.md#frag-9ec9e1a5) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`mem_raises_neg_divisibilityBound`](../../../UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/03-mem_raises_neg_divisibilityBound.md#frag-34ad32ba) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`IsMarked.ω_ofSplitPlaces_mem_raises`](../../../UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/14-IsMarked.-_ofSplitPlaces_mem_raises.md#frag-8635ce71) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
-- [`gluedDoubleLiftDatum`](../../../UpperBound/Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-b94b522b) · `src/New/UpperBound/Objects/Columns.lean`
+- [`IsMarked.notMem_asIdeal`](../../../UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/15-IsMarked.notMem_asIdeal.md#frag-0d46da8e) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsMarked.charUnramifiedAt_rankTwist`](../../../UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/16-IsMarked.charUnramifiedAt_rankTwist.md#frag-a9ed89bf) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsWeakChainDatum.projOn_translateDatum_eq_self`](../../../UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/17-IsWeakChainDatum.projOn_translateDatum_eq_self.md#frag-0d2054f0) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsWeakChainDatum.exists_heckePolyOp_lift`](../../../UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/20-IsWeakChainDatum.exists_heckePolyOp_lift.md#frag-39b05b05) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsWeakChainDatum.exists_sum_heckeSplit_lift_eq_smul`](../../../UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/22-IsWeakChainDatum.exists_sum_heckeSplit_lift_eq_smul.md#frag-11562128) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsWeakChainDatum.exists_sum_heckeSplit_lift_eq_pow_smul`](../../../UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/24-IsWeakChainDatum.exists_sum_heckeSplit_lift_eq_pow_smul.md#frag-3ab34871) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsWeakChainDatum.exists_sum_heckeSplit_chain_eq_pow_smul`](../../../UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/25-IsWeakChainDatum.exists_sum_heckeSplit_chain_eq_pow_smul.md#frag-88754baf) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsWeakChainDatum.liftKernel_omega_translateDatum_of_mem_maxCompactAt`](../../../UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/27-IsWeakChainDatum.liftKernel_omega_translateDatum_of_mem_maxC.md#frag-41b4cc49) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsWeakChainDatum.exists_hecke_transfer`](../../../UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/28-IsWeakChainDatum.exists_hecke_transfer.md#frag-38ea8a00) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator`](../../../UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/33-IsWeakChainDatum.exists_lift_eq_chain_scaledHeckeOperator.md#frag-e8b8a702) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow`](../../../UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/34-IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow.md#frag-760155fd) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
+- [`gluedDoubleLiftDatum`, `IsChainDatum`](../../../UpperBound/Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-b94b522b) · `src/New/UpperBound/Objects/Columns.lean`
 - [`IsChainDatum.mem_admissibleTranslations`](../../../UpperBound/Objects/Columns.lean/49-IsChainDatum.mem_admissibleTranslations.md#frag-75c34637) · `src/New/UpperBound/Objects/Columns.lean`
+- [`IsWeakChainDatum`](../../../UpperBound/Objects/Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76) · `src/New/UpperBound/Objects/Columns.lean`
 - [`seesaw_identity`](../../../UpperBound/Seesaw/SeesawIdentity.lean/23-seesaw_identity.md#frag-d548da35) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`weylNormSq_restrictedChain_le`](../../../UpperBound/Size/ArchimedeanSize.lean/14-weylNormSq_restrictedChain_le.md#frag-0677f356) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 <!-- /frag:links -->
@@ -217,7 +299,7 @@ Norm of the modulus.
 /-- The product of the norms of the places in the finite set Q of the tame character ϑ. -/
 abbrev TameChar.normQ {D : Data P} (ϑ : D.TameChar) : ℕ := ∏ w ∈ ϑ.Q, w.q
 ```
-<sub>`frag:699ca137` · L306–307 · uses [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`TameChar`](16-TameChar.md#frag-2667d6c8)</sub>
+<sub>`frag:699ca137` · L306–307 · uses [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`TameChar`](16-TameChar.md#frag-2667d6c8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -239,7 +321,7 @@ structure Twist extends D.TameChar where
   /-- The tame part is non-trivial at every place of `Q`. -/
   tamePart_ne_one : ∀ w ∈ Q, tamePart w ≠ 1
 ```
-<sub>`frag:1e92173a` · L310–314 · uses [`TameChar`](16-TameChar.md#frag-2667d6c8)</sub>
+<sub>`frag:1e92173a` · L310–314 · uses [`TameChar`](16-TameChar.md#frag-2667d6c8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

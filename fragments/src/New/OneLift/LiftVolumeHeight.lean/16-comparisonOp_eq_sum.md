@@ -37,6 +37,8 @@ content_hash: 17bd74bc0bdb
 
 **Depends on:**
 - [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`TightFrameIndex`](13-TightFrameIndex.md#frag-13201763)
 - [`_root_.New.Data.FormTuples`](../ComparisonOperator/GluingMaps.lean/02-hookNumberMinus-and-5-more.md#frag-38540137) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
@@ -44,6 +46,7 @@ content_hash: 17bd74bc0bdb
 - [`comparisonOp`](08-comparisonOp.md#frag-76ffadc4)
 - [`chosenGroupOrder`](../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`glue`](../ComparisonOperator/GluingMaps.lean/25-glue.md#frag-de4eadb8) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
 - [`comparisonOp_mem_integralForms`](17-comparisonOp_mem_integralForms.md#frag-0c75466a)
@@ -74,7 +77,7 @@ lemma comparisonOp_eq_sum {j : D.LiftIndex} {ϑ : D.Twist} {f : TightFrameIndex 
     simp only [← adjoint_inner_right, ← map_smul, ← map_sum, h_frame]
   simp [comparisonOp, mul_smul, nsmul_eq_mul, ← smul_sum, ← h_sum]
 ```
-<sub>`frag:45107b1c` · L412–425 · uses [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`TightFrameIndex`](13-TightFrameIndex.md#frag-13201763), [`_root_.New.Data.FormTuples`](../ComparisonOperator/GluingMaps.lean/02-hookNumberMinus-and-5-more.md#frag-38540137), [`descentPair`](../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`comparisonOp`](08-comparisonOp.md#frag-76ffadc4), [`chosenGroupOrder`](../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b), [`glue`](../ComparisonOperator/GluingMaps.lean/25-glue.md#frag-de4eadb8)</sub>
+<sub>`frag:45107b1c` · L412–425 · uses [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`TightFrameIndex`](13-TightFrameIndex.md#frag-13201763), [`_root_.New.Data.FormTuples`](../ComparisonOperator/GluingMaps.lean/02-hookNumberMinus-and-5-more.md#frag-38540137), [`descentPair`](../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`comparisonOp`](08-comparisonOp.md#frag-76ffadc4) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

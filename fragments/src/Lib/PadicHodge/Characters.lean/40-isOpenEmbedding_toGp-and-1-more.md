@@ -39,8 +39,8 @@ content_hash: a90b5c648a9c
 
 **Depends on:**
 - [`PadicPlaceEmbedding`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`ClosurePlace`, `Ω`, `decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaGroup`](../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`Ω`, `decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsWeilPair`](../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`eventually_eq_one_of_finite_image_inertia`](39-eventually_eq_one_of_finite_image_inertia.md#frag-cccdd5c2)
 - [`isWeilPair_zero_iff`](../../GaloisRep/Main/LocalConditions.lean/07-isWeilPair_zero_iff.md#frag-fe2fa7a2) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
@@ -66,7 +66,7 @@ private lemma isOpenEmbedding_toGp (L : PadicPlaceEmbedding E A ℓ) :
   obtain ⟨-, h_open, -⟩ := L.inducesPlace
   exact h_open
 ```
-<sub>`frag:b9484b7b` · L971–975 · uses [`PadicPlaceEmbedding`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef)</sub>
+<sub>`frag:b9484b7b` · L971–975 · uses [`PadicPlaceEmbedding`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +94,7 @@ private lemma eventually_eq_one_of_isWeilPair_zero [L : PadicPlaceEmbedding E A 
   (continuousAt_subtype_val.eventually (eventually_eq_one_of_finite_image_inertia hμ hfin)).mono
     fun _ hs h_pair ↦ hs (L.isWeilPair_zero_iff.1 h_pair)
 ```
-<sub>`frag:30f066e8` · L978–985 · uses [`PadicPlaceEmbedding`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`inertiaGroup`](../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`IsWeilPair`](../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`eventually_eq_one_of_finite_image_inertia`](39-eventually_eq_one_of_finite_image_inertia.md#frag-cccdd5c2), [`isWeilPair_zero_iff`](../../GaloisRep/Main/LocalConditions.lean/07-isWeilPair_zero_iff.md#frag-fe2fa7a2)</sub>
+<sub>`frag:30f066e8` · L978–985 · uses [`PadicPlaceEmbedding`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaGroup`](../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`IsWeilPair`](../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`eventually_eq_one_of_finite_image_inertia`](39-eventually_eq_one_of_finite_image_inertia.md#frag-cccdd5c2), [`isWeilPair_zero_iff`](../../GaloisRep/Main/LocalConditions.lean/07-isWeilPair_zero_iff.md#frag-fe2fa7a2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 823f893db5ef
 
 **Depends on:**
 - [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`sectionCoeff`](04-diagLast-and-3-more.md#frag-a3956b9c)
 - [`norm_diagLast_le`](09-differentiableAt_sectionMatrix-and-2-more.md#frag-0a226f53)
 
@@ -59,7 +60,7 @@ TODO(agent): one line saying what this block is.
 lemma norm_sectionCoeff_le {Z W : 𝔰.FrameMatrix} {P : ℝ} (hZ : ‖Z⁻¹‖ ≤ P) (hW : ‖W⁻¹‖ ≤ P) :
     ‖sectionCoeff Z W‖ ≤ 2 + 8 * P ^ 2 := by
 ```
-<sub>`frag:65704fb9` · L238–242 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`sectionCoeff`](04-diagLast-and-3-more.md#frag-a3956b9c)</sub>
+<sub>`frag:65704fb9` · L238–242 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`sectionCoeff`](04-diagLast-and-3-more.md#frag-a3956b9c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ TODO(agent): one line saying what this block is.
         ring
     _ ≤ 2 + 8 * P ^ 2 := by linarith [sq_nonneg P]
 ```
-<sub>`frag:a5ba9d39` · L244–257 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`norm_diagLast_le`](09-differentiableAt_sectionMatrix-and-2-more.md#frag-0a226f53), [`sectionCoeff`](04-diagLast-and-3-more.md#frag-a3956b9c)</sub>
+<sub>`frag:a5ba9d39` · L244–257 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`norm_diagLast_le`](09-differentiableAt_sectionMatrix-and-2-more.md#frag-0a226f53), [`sectionCoeff`](04-diagLast-and-3-more.md#frag-a3956b9c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

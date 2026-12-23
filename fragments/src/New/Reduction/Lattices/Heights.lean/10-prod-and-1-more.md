@@ -92,7 +92,7 @@ at most `n * c`. -/
 lemma pow (hy : HeightLe c y) (n : ℕ) : HeightLe (n * c) (y ^ n) := by
   simpa using prod (s := range n) fun _ _ ↦ hy
 ```
-<sub>`frag:97ca0bcd` · L183–187 · uses [`HeightLe`](03-HeightLe.md#frag-cc0bcb79), [`prod`](#frag-d1a6774e)</sub>
+<sub>`frag:97ca0bcd` · L183–187 · uses [`HeightLe`](03-HeightLe.md#frag-cc0bcb79), [`PrimePadicIso`](02-PrimePadicIso.md#frag-a2b7b351), [`prod`](#frag-d1a6774e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

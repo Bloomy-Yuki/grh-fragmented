@@ -37,7 +37,8 @@ content_hash: 18e07bede7da
 
 **Depends on:**
 - [`QZChar.stepField`](09-QZChar.stepField.md#frag-02e94216)
-- [`ClosurePlace`, `Ω`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`QZChar`](../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`Ω`, `ClosurePlace`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsPlaceOver`](../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaGroup`](../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
@@ -67,7 +68,7 @@ private lemma range_intTrace_stepField_eq_top {p : ℕ} (h_rank : Module.finrank
       inertiaGroup Gal(Ω/E) A ≤ ker (symmetrise χ)) :
     (intTrace (𝓞 E) (𝓞 (stepField χ))).range = ⊤ := by
 ```
-<sub>`frag:d98c6bd0` · L415–421 · uses [`QZChar.stepField`](09-QZChar.stepField.md#frag-02e94216), [`ClosurePlace`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsPlaceOver`](../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`inertiaGroup`](../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QZChar.ker`](../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0), [`QZChar.symmetrise`](06-QZChar.symmetrise-and-1-more.md#frag-7c0d0ada)</sub>
+<sub>`frag:d98c6bd0` · L415–421 · uses [`QZChar.stepField`](09-QZChar.stepField.md#frag-02e94216), [`QZChar`](../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`Ω`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ClosurePlace`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsPlaceOver`](../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`inertiaGroup`](../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`QZChar.ker`](../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +121,7 @@ TODO(agent): one line saying what this block is.
   rw [algebraMap_intTrace (L := stepField χ), hz]
   simp [algebraMap_eq_smul_one]
 ```
-<sub>`frag:1a044e0b` · L423–455 · uses [`QZChar.stepField`](09-QZChar.stepField.md#frag-02e94216), [`FinPlace.comap_surjective`](../../Adelic/Adeles/Basic.lean/80-FinPlace.comap_surjective.md#frag-eb7381a0), [`QZChar.not_dvd_differentIdeal_stepField`](13-QZChar.not_dvd_differentIdeal_stepField.md#frag-33a6d6d4)</sub>
+<sub>`frag:1a044e0b` · L423–455 · uses [`QZChar.stepField`](09-QZChar.stepField.md#frag-02e94216), [`QZChar`](../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`Ω`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace.comap_surjective`](../../Adelic/Adeles/Basic.lean/80-FinPlace.comap_surjective.md#frag-eb7381a0), [`QZChar.not_dvd_differentIdeal_stepField`](13-QZChar.not_dvd_differentIdeal_stepField.md#frag-33a6d6d4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

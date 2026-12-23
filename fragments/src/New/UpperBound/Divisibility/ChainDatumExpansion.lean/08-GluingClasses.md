@@ -37,6 +37,8 @@ content_hash: 01a30d816916
 
 **Depends on:**
 - [`ϱ`, `X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`piNPlaces`](../../Objects/Columns.lean/28-piNPlaces.md#frag-83b44058) · `src/New/UpperBound/Objects/Columns.lean`
 
 **Used by:**
@@ -65,7 +67,7 @@ middle space `X_{2 i + 1}` modulo `N` at each place `w ∣ π`. -/
 abbrev GluingClasses : Type :=
   ∀ i : Fin (D.ϱ + 1), D.X (2 * (i : ℕ) + 1) → D.piNPlaces → ZMod D.N
 ```
-<sub>`frag:6c58808c` · L161–164 · uses [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`piNPlaces`](../../Objects/Columns.lean/28-piNPlaces.md#frag-83b44058)</sub>
+<sub>`frag:6c58808c` · L161–164 · uses [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`piNPlaces`](../../Objects/Columns.lean/28-piNPlaces.md#frag-83b44058)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

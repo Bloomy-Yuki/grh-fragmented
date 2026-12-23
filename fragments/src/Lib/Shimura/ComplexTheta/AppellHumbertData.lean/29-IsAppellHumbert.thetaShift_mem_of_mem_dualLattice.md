@@ -37,7 +37,9 @@ content_hash: 3027ab75c921
 **Source:** [`src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean` L496–510](../../../../../../src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean#L496-L510) · **File overview:** [AppellHumbertData.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)
 - [`IsAppellHumbert.thetaShift_mem`](28-IsAppellHumbert.thetaShift_mem.md#frag-e7f6d768)
+- [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806)
 - [`mem_thetaSpace_iff`, `differentiable_of_mem_thetaSpace`, `apply_add_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-4a32871b)
 - [`riemannForm_swap`](12-differentiable_thetaShift-and-4-more.md#frag-ea340d3f)
 
@@ -63,7 +65,7 @@ lemma IsAppellHumbert.thetaShift_mem_of_mem_dualLattice (ha : a ∈ B.dualLattic
     (hf : f ∈ B.thetaSpace χ) :
     B.thetaShift a f ∈ B.thetaSpace χ := by
 ```
-<sub>`frag:24490cad` · L496–500</sub>
+<sub>`frag:24490cad` · L496–500 · uses [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +94,7 @@ TODO(agent): one line saying what this block is.
   have h_one : B.riemannPhase l a = 1 := by simp [riemannForm_swap a, hk, ← zsmul_eq_mul', exp_neg]
   simpa only [h_one, mul_one] using apply_add_of_mem_thetaSpace h_mem hl z
 ```
-<sub>`frag:a2a0d6be` · L502–510 · uses [`IsAppellHumbert.thetaShift_mem`](28-IsAppellHumbert.thetaShift_mem.md#frag-e7f6d768), [`mem_thetaSpace_iff`](16-mem_thetaSpace_iff-and-4-more.md#frag-4a32871b), [`differentiable_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-afa3dce7), [`riemannForm_swap`](12-differentiable_thetaShift-and-4-more.md#frag-ea340d3f), [`apply_add_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-35667327)</sub>
+<sub>`frag:a2a0d6be` · L502–510 · uses [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert.thetaShift_mem`](28-IsAppellHumbert.thetaShift_mem.md#frag-e7f6d768), [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806), [`mem_thetaSpace_iff`](16-mem_thetaSpace_iff-and-4-more.md#frag-4a32871b), [`differentiable_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-afa3dce7), [`riemannForm_swap`](12-differentiable_thetaShift-and-4-more.md#frag-ea340d3f), [`apply_add_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-35667327)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

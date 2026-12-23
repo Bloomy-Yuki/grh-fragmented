@@ -38,6 +38,8 @@ content_hash: cfed00f95142
 
 **Depends on:**
 - [`normBall`](11-normBall.md#frag-985d1b41)
+- [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsIntegralCoords`](08-IsIntegralCoords.md#frag-0214a456)
 - [`LatticeForm.thetaNorm`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-8384c9a7) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 - [`mem_normBall`](12-mem_normBall.md#frag-f79cb8bf)
@@ -45,7 +47,8 @@ content_hash: cfed00f95142
 - [`thetaShift_mem_normBall`](13-thetaShift_mem_normBall.md#frag-90c21d01)
 - [`mem_of_mem_normBall`](16-mem_of_mem_normBall.md#frag-a69e1f3f)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`isSmallForm_iff_forall_eval_map_eq_zero`](../RiemannRelation.lean/15-isSmallForm_iff_forall_eval_map_eq_zero.md#frag-a5549e24) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 <!-- /frag:links -->
 
 <a id="frag-b00a0fdf"></a>
@@ -69,7 +72,7 @@ lemma thetaNorm_lt_iff_coords (h_range : ballMap.range = G.normBall f) {I : Sort
     (h_scaled : ∀ b : I, IsIntegralCoords (fun w : W ↦ ballMap w (pt b)) (scaled b)) (w₀ : W) :
     B.thetaNorm v (ballMap w₀) < B.thetaNorm v f ↔ ∀ b : I, v (scaled b w₀) < 1 := by
 ```
-<sub>`frag:b00a0fdf` · L671–681 · uses [`normBall`](11-normBall.md#frag-985d1b41), [`IsIntegralCoords`](08-IsIntegralCoords.md#frag-0214a456), [`LatticeForm.thetaNorm`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-8384c9a7)</sub>
+<sub>`frag:b00a0fdf` · L671–681 · uses [`normBall`](11-normBall.md#frag-985d1b41), [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsIntegralCoords`](08-IsIntegralCoords.md#frag-0214a456), [`LatticeForm.thetaNorm`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-8384c9a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -155,7 +158,7 @@ end HasGoodReduction
 
 end New.ThetaTori
 ```
-<sub>`frag:ad73dda4` · L683–748 · uses [`IsIntegralCoords`](08-IsIntegralCoords.md#frag-0214a456), [`normBall`](11-normBall.md#frag-985d1b41), [`mem_normBall`](12-mem_normBall.md#frag-f79cb8bf), [`exists_eq_smul_normBall`](19-exists_eq_smul_normBall.md#frag-475abc37), [`thetaShift_mem_normBall`](13-thetaShift_mem_normBall.md#frag-90c21d01), [`mem_of_mem_normBall`](16-mem_of_mem_normBall.md#frag-a69e1f3f)</sub>
+<sub>`frag:ad73dda4` · L683–748 · uses [`IsIntegralCoords`](08-IsIntegralCoords.md#frag-0214a456), [`normBall`](11-normBall.md#frag-985d1b41), [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`mem_normBall`](12-mem_normBall.md#frag-f79cb8bf), [`exists_eq_smul_normBall`](19-exists_eq_smul_normBall.md#frag-475abc37), [`thetaShift_mem_normBall`](13-thetaShift_mem_normBall.md#frag-90c21d01), [`mem_of_mem_normBall`](16-mem_of_mem_normBall.md#frag-a69e1f3f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

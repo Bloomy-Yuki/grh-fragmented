@@ -37,6 +37,8 @@ content_hash: f8b9dee4b874
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`framePerpToX₀`, `linkedX₀`](03-frameSum-and-4-more.md#frag-7cffd27f)
 - [`mem_linkedX₀`](06-mem_linkedX0-and-1-more.md#frag-1cce275e)
 - [`framePerpToX₀_apply`](04-framePerpToX0_apply-and-3-more.md#frag-97c03541)
@@ -64,7 +66,7 @@ TODO(agent): one line saying what this block is.
 vectors of `X₀` that the link isometry maps into `X₀`. -/
 theorem range_framePerpToX₀ (γ : S.G E) : (framePerpToX₀ γ).range = linkedX₀ γ := by
 ```
-<sub>`frag:05e06507` · L240–244 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`framePerpToX₀`](03-frameSum-and-4-more.md#frag-7cffd27f), [`linkedX₀`](03-frameSum-and-4-more.md#frag-a20f76b9)</sub>
+<sub>`frag:05e06507` · L240–244 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`framePerpToX₀`](03-frameSum-and-4-more.md#frag-7cffd27f), [`linkedX₀`](03-frameSum-and-4-more.md#frag-a20f76b9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

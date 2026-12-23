@@ -61,6 +61,13 @@ content_hash: 4c2c72568d5e
 - [`datumPoint_eq_iff`](../UniversalFamily.lean/26-isPointOf_datumPoint-and-2-more.md#frag-1a8a24d9) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`isGaloisCovering_of_complex_points`](../../../General/Geometry/GaloisCovers.lean/18-isGaloisCovering_of_complex_points.md#frag-7e392d3d) · `src/Lib/General/Geometry/GaloisCovers.lean`
 - [`New.Variety.injective_of_subalgebra_of_charZero`](07-New.Variety.injective_of_subalgebra_of_charZero.md#frag-e0e9fbad)
+- [`UniversalFamily.GraphClosure.exists_deck_towerPairs`](11-UniversalFamily.GraphClosure.exists_deck_towerPairs.md#frag-a44e5f23)
+- [`UniversalFamily.GraphClosure.point_comp_proj_towerPairs`](10-UniversalFamily.GraphClosure.point_comp_proj_towerPairs.md#frag-65c73f67)
+- [`New.Variety.UniversalFamily.GraphClosure.exists_forall_eq_apply_mk_of_translate`](06-New.Variety.UniversalFamily.GraphClosure.exists_forall_eq_ap.md#frag-405e04d2)
+- [`New.Variety.UniversalFamily.GraphClosure.exists_point_act_eq`](05-New.Variety.UniversalFamily.GraphClosure.exists_point_act_eq.md#frag-df61824a)
+- [`UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq`](12-UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq.md#frag-3d840f0c)
+- [`New.Variety.UniversalFamily.GraphClosure.isTangentPoly_localTerm_of_translate`](04-New.Variety.UniversalFamily.GraphClosure.isTangentPoly_local.md#frag-e7f4a83c)
+- [`New.Variety.UniversalFamily.GraphClosure.congruenceRelation`](03-New.Variety.UniversalFamily.GraphClosure.congruenceRelation.md#frag-59a94b8b)
 
 **Used by:**
 - [`New.GaloisRep.exists_padicRep_of_pel`](../../../GaloisRep/Main/SeedRepresentation.lean/15-New.GaloisRep.exists_padicRep_of_pel.md#frag-b6c14f63) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
@@ -193,7 +200,7 @@ TODO(agent): one line saying what this block is.
            congruence w hw i 𝔭 h𝔭 hs l f _ hq :=
              (C i).congruenceRelation hβ pt_u_one hw (hG _ hw) h𝔭 (fun A ↦ (hs A).2) hq }⟩
 ```
-<sub>`frag:857ea4e3` · L415–497 · uses [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`IsNeat.ne_zero`](../../HeckeTower/HeckeData.lean/48-IsNeat.ne_zero.md#frag-adec8a0a), [`smooth_and_isDenseFamily_and_exists_comp_eq_act`](../UniversalFamily.lean/34-smooth_and_isDenseFamily_and_exists_comp_eq_act.md#frag-eafb11f8), [`GraphClosure`](../UniversalFamily.lean/25-GraphClosure.md#frag-a566bbc4), [`towerPairs`](09-towerPairs.md#frag-fc7fd4db), [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`Variety.UniversalFamily.datumPoint`](../UniversalFamily.lean/16-Variety.UniversalFamily.datumPoint.md#frag-937b6d04), [`ModuliPoint.act`](../../Uniformisation/AdelicFrames.lean/19-ModuliPoint.act.md#frag-f325f9e7) +6 more</sub>
+<sub>`frag:857ea4e3` · L415–497 · uses [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`IsNeat.ne_zero`](../../HeckeTower/HeckeData.lean/48-IsNeat.ne_zero.md#frag-adec8a0a), [`smooth_and_isDenseFamily_and_exists_comp_eq_act`](../UniversalFamily.lean/34-smooth_and_isDenseFamily_and_exists_comp_eq_act.md#frag-eafb11f8), [`GraphClosure`](../UniversalFamily.lean/25-GraphClosure.md#frag-a566bbc4), [`towerPairs`](09-towerPairs.md#frag-fc7fd4db), [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`Variety.UniversalFamily.datumPoint`](../UniversalFamily.lean/16-Variety.UniversalFamily.datumPoint.md#frag-937b6d04), [`ModuliPoint.act`](../../Uniformisation/AdelicFrames.lean/19-ModuliPoint.act.md#frag-f325f9e7) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,7 @@ content_hash: d34fdc84ef1a
 - [`FinComplexSpace`](../../ComplexTheta/AppellHumbertData.lean/04-FinComplexSpace.md#frag-1003025b) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`RealComplexForm.thetaSpace`](../../ComplexTheta/AppellHumbertData.lean/06-RealComplexForm.thetaSpace.md#frag-3e28dbfa) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`IsAppellHumbert.eq_exp_of_ne_zero`](../../ComplexTheta/AppellHumbertData.lean/41-IsAppellHumbert.eq_exp_of_ne_zero.md#frag-16c0a8ab) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`New.eq_fderiv_of_double`](../../../General/Analysis/HolomorphicIntegrals.lean/15-New.eq_fderiv_of_double.md#frag-5b994ca0) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
 **Used by:**
@@ -122,7 +123,7 @@ TODO(agent): one line saying what this block is.
     eq_fderiv_of_double P (by fun_prop (disch := simp [W_ne])) P_double
   exact ⟨fderiv ℂ P 0, fun x y ↦ by simpa only [← P_lin] using hP x y⟩
 ```
-<sub>`frag:67d03fb4` · L203–240 · uses [`RealComplexForm.thetaSpace`](../../ComplexTheta/AppellHumbertData.lean/06-RealComplexForm.thetaSpace.md#frag-3e28dbfa), [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`New.eq_fderiv_of_double`](../../../General/Analysis/HolomorphicIntegrals.lean/15-New.eq_fderiv_of_double.md#frag-5b994ca0)</sub>
+<sub>`frag:67d03fb4` · L203–240 · uses [`RealComplexForm.thetaSpace`](../../ComplexTheta/AppellHumbertData.lean/06-RealComplexForm.thetaSpace.md#frag-3e28dbfa), [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`IsAppellHumbert.eq_exp_of_ne_zero`](../../ComplexTheta/AppellHumbertData.lean/41-IsAppellHumbert.eq_exp_of_ne_zero.md#frag-16c0a8ab), [`New.eq_fderiv_of_double`](../../../General/Analysis/HolomorphicIntegrals.lean/15-New.eq_fderiv_of_double.md#frag-5b994ca0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

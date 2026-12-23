@@ -41,6 +41,7 @@ content_hash: ee131a37cd70
 - [`descentPair`](../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
 - [`chosenGroupOrder`](../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`glue`](../ComparisonOperator/GluingMaps.lean/25-glue.md#frag-de4eadb8) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
 - [`inner_goodLift_comparisonOp`](11-inner_goodLift_comparisonOp.md#frag-db08f866)
@@ -69,7 +70,7 @@ noncomputable def comparisonOp (j : D.LiftIndex) (ϑ : D.Twist) : End ℂ (D.des
   (D.chosenGroupOrder * hookNumberMinus j ^ 2 : ℂ) •
     glue j ϑ ∘ₗ (glue j ϑ).adjoint
 ```
-<sub>`frag:76ffadc4` · L210–216 · uses [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`descentPair`](../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`chosenGroupOrder`](../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b), [`glue`](../ComparisonOperator/GluingMaps.lean/25-glue.md#frag-de4eadb8)</sub>
+<sub>`frag:76ffadc4` · L210–216 · uses [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`descentPair`](../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`chosenGroupOrder`](../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b), [`glue`](../ComparisonOperator/GluingMaps.lean/25-glue.md#frag-de4eadb8), [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: ea71e2f3cb90
 **Depends on:**
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_generator`](17-exists_generator.md#frag-e4fde767)
+- [`Modulus`](11-Modulus.md#frag-3acaf0aa)
 
 **Used by:**
 - [`exists_rho_finVec_vacElem_eq_sum_modDatum`](../../../General/Algebra/LevelModulus.lean/14-exists_rho_finVec_vacElem_eq_sum_modDatum.md#frag-8c6cf82f) · `src/Lib/General/Algebra/LevelModulus.lean`
@@ -59,6 +60,8 @@ content_hash: ea71e2f3cb90
 - [`chosenIdele`](../../../../New/UpperBound/Objects/Rows.lean/08-chosenIdele.md#frag-f3545908) · `src/New/UpperBound/Objects/Rows.lean`
 - [`star_idem_smul_mem_translations`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/36-star_idem_smul_mem_translations.md#frag-40143395) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`isAdmissibleCombination_schrodingerOp_of_reduction`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/37-isAdmissibleCombination_schrodingerOp_of_reduction.md#frag-552cf96c) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
+- [`valued_twistIdele`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/33-valued_twistIdele.md#frag-bca9ca75) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`finHeisenbergOp_generator_smul_pointDatumY`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/34-finHeisenbergOp_generator_smul_pointDatumY.md#frag-36326601) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-c5fea6a4"></a>
@@ -76,7 +79,7 @@ multiples of `t` in `Ô E`. See `generator_mem`, `generator_apply_of_notMem`,
 `reduction_eq_zero_iff_generator_inv_mul_mem` and `valued_generator`. -/
 noncomputable def generator : (𝔸f E)ˣ := 𝔪.exists_generator.choose
 ```
-<sub>`frag:c5fea6a4` · L364–368 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`exists_generator`](17-exists_generator.md#frag-e4fde767)</sub>
+<sub>`frag:c5fea6a4` · L364–368 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`exists_generator`](17-exists_generator.md#frag-e4fde767), [`Modulus`](11-Modulus.md#frag-3acaf0aa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,13 +41,14 @@ content_hash: 77806f3f1d22
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`QZChar.stepField`](../../../ClassField/Grunwald.lean/09-QZChar.stepField.md#frag-02e94216) · `src/Lib/ClassField/Grunwald.lean`
+- [`QZChar`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`Ω`, `ClosurePlace`, `decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`New.Weight.baseChange`](../../BaseChange/TwistedTraceIdentity.lean/09-New.Weight.baseChange.md#frag-8f915444) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
 - [`IsWeakBaseChange`](../../BaseChange/PrimeDegreeTransfer.lean/02-IsWeakBaseChange.md#frag-e273af60) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`QZChar.ideleChar`](../../../ClassField/Grunwald.lean/06-QZChar.symmetrise-and-1-more.md#frag-0871e535) · `src/Lib/ClassField/Grunwald.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Attached`](../AttachedRepresentations.lean/02-Attached.md#frag-75db6800) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 - [`_root_.New.GalRep`](../LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
-- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`ClosurePlace`, `Ω`, `decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsPlaceOver`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`QZChar.stepKer`](02-QZChar.stepKer.md#frag-7fdfcf97)
@@ -58,7 +59,8 @@ content_hash: 77806f3f1d22
 - [`isGoodAt_iff`](../../../PadicHodge/Characters.lean/09-isGoodAt_iff.md#frag-a03f0fd4) · `src/Lib/PadicHodge/Characters.lean`
 - [`IsWeakBaseChange.hasHeckePolyAt_of_decompGroup_le`](07-IsWeakBaseChange.hasHeckePolyAt_of_decompGroup_le.md#frag-44dad832)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.GaloisRep.sphericalCompat_of_odd`](15-New.GaloisRep.sphericalCompat_of_odd.md#frag-bc2367c8)
 <!-- /frag:links -->
 
 <a id="frag-d71eb481"></a>
@@ -86,7 +88,7 @@ lemma IsWeakBaseChange.isCompatibleAt_of_attached {κ : Weight E} {a : ℕ}
     (h_below : u.below E = w) (h_compat : IsCompatibleAt f' a u r' A) :
     IsCompatibleAt f a w r A := by
 ```
-<sub>`frag:d71eb481` · L250–264 · uses [`Weight`](../Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`QZChar.stepField`](../../../ClassField/Grunwald.lean/09-QZChar.stepField.md#frag-02e94216), [`New.Weight.baseChange`](../../BaseChange/TwistedTraceIdentity.lean/09-New.Weight.baseChange.md#frag-8f915444), [`IsWeakBaseChange`](../../BaseChange/PrimeDegreeTransfer.lean/02-IsWeakBaseChange.md#frag-e273af60), [`QZChar.ideleChar`](../../../ClassField/Grunwald.lean/06-QZChar.symmetrise-and-1-more.md#frag-0871e535), [`Attached`](../AttachedRepresentations.lean/02-Attached.md#frag-75db6800) +12 more</sub>
+<sub>`frag:d71eb481` · L250–264 · uses [`Weight`](../Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`QZChar.stepField`](../../../ClassField/Grunwald.lean/09-QZChar.stepField.md#frag-02e94216), [`QZChar`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`New.Weight.baseChange`](../../BaseChange/TwistedTraceIdentity.lean/09-New.Weight.baseChange.md#frag-8f915444), [`IsWeakBaseChange`](../../BaseChange/PrimeDegreeTransfer.lean/02-IsWeakBaseChange.md#frag-e273af60) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

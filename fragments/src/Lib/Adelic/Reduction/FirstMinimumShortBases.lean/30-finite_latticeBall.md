@@ -36,6 +36,7 @@ content_hash: 84f3f8f5a448
 **Source:** [`src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean` L663–675](../../../../../../src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean#L663-L675) · **File overview:** [FirstMinimumShortBases.lean](README.md)
 
 **Depends on:**
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`latticeBall`, `archCoords`](08-archCoords-and-4-more.md#frag-0719ed8a)
 - [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -60,7 +61,7 @@ variable (V) in
 /-- The lattice of `V` is discrete: only finitely many of its vectors have length at most `r`. -/
 lemma finite_latticeBall (r : ℝ) : (V.latticeBall r).Finite := by
 ```
-<sub>`frag:696824f2` · L663–665 · uses [`latticeBall`](08-archCoords-and-4-more.md#frag-0719ed8a)</sub>
+<sub>`frag:696824f2` · L663–665 · uses [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`latticeBall`](08-archCoords-and-4-more.md#frag-0719ed8a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +90,7 @@ TODO(agent): one line saying what this block is.
   rw [mem_closedBall_zero_iff, pi_norm_le_iff_of_nonempty]
   exact fun w ↦ (PiLp.norm_apply_le (V.archCoords y) (w, i)).trans h_le
 ```
-<sub>`frag:32e51e02` · L667–675 · uses [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Ô`](../../Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`isCompact_Ô`](../../Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-3b5e70ed), [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`isCovolOneLattice_ratVectors.finite_preimage`](../../Adeles/AdditiveCharacter.lean/25-finite_setOf_toAdele_mem-and-2-more.md#frag-09a542b9), [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d)</sub>
+<sub>`frag:32e51e02` · L667–675 · uses [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Ô`](../../Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`isCompact_Ô`](../../Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-3b5e70ed), [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`isCovolOneLattice_ratVectors.finite_preimage`](../../Adeles/AdditiveCharacter.lean/25-finite_setOf_toAdele_mem-and-2-more.md#frag-09a542b9), [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

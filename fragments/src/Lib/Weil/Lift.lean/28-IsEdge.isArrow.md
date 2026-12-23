@@ -44,27 +44,32 @@ content_hash: ac5d91ff16e1
 - [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`𝒮`](../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsEdge`](16-IsEdge.md#frag-257b496c)
 - [`realPairWeil`](../DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`GInf`, `G`, `HasLevel`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`AutChar.HasWeight`](../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`IsArrow`](26-formLift-and-2-more.md#frag-cf42fbab)
 - [`pairThetaKer`](../DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`integrated`](../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`finitePart`](../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`pairWeil`](../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`exists_level_pairWeil`](../DualPair/WeilAction.lean/36-exists_level_pairWeil.md#frag-1faffcc1) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`ThetaKernel`](../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
-- [`pairWeil_integrated`](../DualPair/WeilAction.lean/32-pairWeil_integrated.md#frag-2c62897f) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`ThetaKernel.HasRealPart`](13-ThetaKernel.HasRealPart.md#frag-e9e951cf)
-- [`G`, `HasLevel`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`pairWeil_integrated`](../DualPair/WeilAction.lean/32-pairWeil_integrated.md#frag-2c62897f) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`swap`](../DualPair/ThetaLiftConvergence.lean/11-swap.md#frag-88fc0532) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`Space.lift`](../DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`lift_mul_right`](../DualPair/ThetaLiftConvergence.lean/10-lift_mul_right.md#frag-7b8a2add) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 
 **Used by:**
+- [`exists_theta_lift_heckePoly`](../../GaloisRep/Main/ThetaLift.lean/13-exists_theta_lift_heckePoly.md#frag-a1da43b4) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
 - [`exists_petersson_formLift_eq_rallisSeries`](../../SiegelWeil/RallisInner/SharpData.lean/13-exists_petersson_formLift_eq_rallisSeries.md#frag-810867fa) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`IsEdge.isForm_star_lift_swap`](29-IsEdge.isForm_star_lift_swap.md#frag-ddc1304e)
 - [`IsEdge.exists_petersson_lift_eq_mul`](30-IsEdge.exists_petersson_lift_eq_mul.md#frag-db19c7cd)
+- [`IsPairEdge.isArrow`](../Seesaw.lean/10-IsPairEdge.isArrow.md#frag-0885c1ce) · `src/Lib/Weil/Seesaw.lean`
 <!-- /frag:links -->
 
 <a id="frag-a9bcae73"></a>
@@ -92,7 +97,7 @@ lemma IsEdge.isArrow [WeilData E] {γ γ' : NumberField.InfinitePlace E → ℤ}
     IsArrow (pairThetaKer S T a b) e e' (integrated (S.hom T) Φ f) ∧
       IsArrow (pairThetaKer S T a b).swap (star e') (star e) (integrated (S.hom T) Φ f) := by
 ```
-<sub>`frag:a9bcae73` · L837–851 · uses [`WeilData`](../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`fockSpace`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`𝒮`](../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) +7 more</sub>
+<sub>`frag:a9bcae73` · L837–851 · uses [`WeilData`](../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`fockSpace`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`𝒮`](../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +134,7 @@ TODO(agent): one line saying what this block is.
   · exact fun y ↦ ⟨y.prop.mem_rapidFunctions hΦ.swapped.isCuspKernel_source,
       hΦ.swapped.isForm_lift Θ.swap h_real_swap y.prop U (h_level_swap y)⟩
 ```
-<sub>`frag:b36c767e` · L853–869 · uses [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`pairWeil`](../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`exists_level_pairWeil`](../DualPair/WeilAction.lean/36-exists_level_pairWeil.md#frag-1faffcc1), [`ThetaKernel`](../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`𝒮`](../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`pairThetaKer`](../DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`realPairWeil`](../DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323) +7 more</sub>
+<sub>`frag:b36c767e` · L853–869 · uses [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`pairWeil`](../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`exists_level_pairWeil`](../DualPair/WeilAction.lean/36-exists_level_pairWeil.md#frag-1faffcc1), [`ThetaKernel`](../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`𝒮`](../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`pairThetaKer`](../DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

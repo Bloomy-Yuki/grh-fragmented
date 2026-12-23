@@ -38,6 +38,7 @@ content_hash: 467802ebf1ed
 
 **Depends on:**
 - [`sections`, `θ`](../Basic.lean/40-fragment-and-7-more.md#frag-e0298840) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`monomialSection`, `monomialDeg`](36-monomialDeg-and-1-more.md#frag-bfa79fac)
 - [`spanningExponents`](45-spanningExponents.md#frag-7d3e384c)
 - [`sections_zero_le_const`](40-sections_zero_le_const.md#frag-51343948)
@@ -79,7 +80,7 @@ variable and for the lattice of `C` only, as spanning by explicit monomials. -/
 lemma sections_le_span_monomialSection (m : ℕ) :
     C.sections m ≤ span ℂ (C.monomialSection '' spanningExponents m) := by
 ```
-<sub>`frag:03df1a75` · L860–874 · uses [`sections`](../Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`monomialSection`](36-monomialDeg-and-1-more.md#frag-bfa79fac), [`spanningExponents`](45-spanningExponents.md#frag-7d3e384c)</sub>
+<sub>`frag:03df1a75` · L860–874 · uses [`sections`](../Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`monomialSection`](36-monomialDeg-and-1-more.md#frag-bfa79fac), [`spanningExponents`](45-spanningExponents.md#frag-7d3e384c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +129,7 @@ TODO(agent): one line saying what this block is.
     exact add_mem (C.mul_theta_mem_span_monomialSection hq_span)
       (smul_mem _ c (subset_span ⟨e₀, ⟨by lia, e₀_deg⟩, rfl⟩))
 ```
-<sub>`frag:c994e679` · L876–904 · uses [`sections_zero_le_const`](40-sections_zero_le_const.md#frag-51343948), [`sections`](../Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`IsAppellHumbert.finrank_thetaSpace_nsmul`](../Basic.lean/12-IsAppellHumbert.finrank_thetaSpace_nsmul.md#frag-6a0167b2), [`theta_mem`](03-theta_mem-and-3-more.md#frag-9c34ae63), [`monomialDeg`](36-monomialDeg-and-1-more.md#frag-a6c6cec3), [`monomialSection`](36-monomialDeg-and-1-more.md#frag-bfa79fac), [`monomialSection_neg_t_ne_zero`](44-monomialSection_neg_t_ne_zero.md#frag-b33daa69), [`monomialSection_mem`](39-monomialSection_mem.md#frag-80287632) +6 more</sub>
+<sub>`frag:c994e679` · L876–904 · uses [`sections_zero_le_const`](40-sections_zero_le_const.md#frag-51343948), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`sections`](../Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`IsAppellHumbert.finrank_thetaSpace_nsmul`](../Basic.lean/12-IsAppellHumbert.finrank_thetaSpace_nsmul.md#frag-6a0167b2), [`theta_mem`](03-theta_mem-and-3-more.md#frag-9c34ae63), [`monomialDeg`](36-monomialDeg-and-1-more.md#frag-a6c6cec3), [`monomialSection`](36-monomialDeg-and-1-more.md#frag-bfa79fac), [`monomialSection_neg_t_ne_zero`](44-monomialSection_neg_t_ne_zero.md#frag-b33daa69) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

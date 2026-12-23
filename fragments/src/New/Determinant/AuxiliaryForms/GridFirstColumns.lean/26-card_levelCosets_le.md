@@ -37,6 +37,8 @@ content_hash: e5aceaac9710
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`LevelCosets`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-de050567)
 - [`edgeMatrixCountBound`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-45578c8d) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
@@ -62,7 +64,7 @@ nodes of index at most `D.m`. -/
 lemma card_levelCosets_le {ϑ : D.MFoldTwist} :
     card (LevelCosets ϑ) ≤ edgeMatrixCountBound ϑ ^ (2 * D.m) := by
 ```
-<sub>`frag:d1c1b397` · L720–724 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`LevelCosets`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-de050567), [`edgeMatrixCountBound`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-45578c8d)</sub>
+<sub>`frag:d1c1b397` · L720–724 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LevelCosets`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-de050567), [`edgeMatrixCountBound`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-45578c8d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +91,7 @@ TODO(agent): one line saying what this block is.
         card_le_of_injective _ Units.val_injective
     _ ≤ edgeMatrixCountBound ϑ := card_matrix_le_edgeMatrixCountBound (by simp) (by simp)
 ```
-<sub>`frag:f340f6aa` · L726–732 · uses [`edgeMatrixCountBound`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-45578c8d), [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`card_matrix_le_edgeMatrixCountBound`](../PathData.lean/37-card_matrix_le_edgeMatrixCountBound.md#frag-25e6c0b8)</sub>
+<sub>`frag:f340f6aa` · L726–732 · uses [`edgeMatrixCountBound`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-45578c8d), [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`card_matrix_le_edgeMatrixCountBound`](../PathData.lean/37-card_matrix_le_edgeMatrixCountBound.md#frag-25e6c0b8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

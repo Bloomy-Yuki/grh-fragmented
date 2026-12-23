@@ -64,7 +64,8 @@ content_hash: b50b8a319a2c
 - [`New.Heisenberg`](../../../../Lib/Weil/Construction/HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`New.Parameters.norm_omega_vac_le`](14-New.Parameters.norm_omega_vac_le.md#frag-3d2cd981)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`Parameters.norm_jet_translate_le`](23-Parameters.norm_jet_translate_le.md#frag-de53b7b8)
 <!-- /frag:links -->
 
 <a id="frag-fb13c34f"></a>

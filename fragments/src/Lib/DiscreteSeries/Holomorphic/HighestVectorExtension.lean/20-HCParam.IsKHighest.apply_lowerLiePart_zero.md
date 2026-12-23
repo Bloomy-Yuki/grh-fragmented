@@ -40,11 +40,14 @@ content_hash: 291d563843a1
 - [`GlModule`](../../Rigidity/RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`lowerLiePart`, `lowerMask`](04-lowerMask-and-1-more.md#frag-fca9556d)
+- [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`blockDiagAlg`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`mem_blockDiagAlg`](../MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-af570852) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
+- [`HCParam.IsKHighest.apply_triangular`](16-HCParam.IsKHighest.apply_triangular.md#frag-b7e417c9)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`HCParam.IsKHighest.differentiableAt_coeffMap_expU`](22-HCParam.IsKHighest.differentiableAt_coeffMap_expU.md#frag-3159d387)
 <!-- /frag:links -->
 
 <a id="frag-556dd721"></a>
@@ -63,7 +66,7 @@ lemma HCParam.IsKHighest.apply_lowerLiePart_zero (ho : o.Injective) {ρ : GlModu
     {u : n → ℤ} {x : M} (hx : (toHCParam ε' (-o)).IsKHighest ρ u x) (Y : Matrix n n ℂ) :
     ρ (lowerLiePart ε ε' o 0 Y) x = ρ (lowerMask ε' o Y) x := by
 ```
-<sub>`frag:556dd721` · L428–433 · uses [`GlModule`](../../Rigidity/RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`lowerLiePart`](04-lowerMask-and-1-more.md#frag-fca9556d), [`lowerMask`](04-lowerMask-and-1-more.md#frag-c7fbb2dd)</sub>
+<sub>`frag:556dd721` · L428–433 · uses [`GlModule`](../../Rigidity/RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`lowerLiePart`](04-lowerMask-and-1-more.md#frag-fca9556d), [`lowerMask`](04-lowerMask-and-1-more.md#frag-c7fbb2dd), [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +95,7 @@ TODO(agent): one line saying what this block is.
   have U_apply : ρ U x = 0 := by simp [hx.apply_triangular ho U U_block U_tri, U_diag]
   rw [eq_lower_sub, map_sub, LinearMap.sub_apply, U_apply, sub_zero]
 ```
-<sub>`frag:ef8310f8` · L435–443 · uses [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`lowerMask`](04-lowerMask-and-1-more.md#frag-c7fbb2dd), [`lowerLiePart`](04-lowerMask-and-1-more.md#frag-fca9556d), [`blockDiagAlg`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`mem_blockDiagAlg`](../MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-af570852)</sub>
+<sub>`frag:ef8310f8` · L435–443 · uses [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`lowerMask`](04-lowerMask-and-1-more.md#frag-c7fbb2dd), [`lowerLiePart`](04-lowerMask-and-1-more.md#frag-fca9556d), [`blockDiagAlg`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`mem_blockDiagAlg`](../MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-af570852), [`HCParam.IsKHighest.apply_triangular`](16-HCParam.IsKHighest.apply_triangular.md#frag-b7e417c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

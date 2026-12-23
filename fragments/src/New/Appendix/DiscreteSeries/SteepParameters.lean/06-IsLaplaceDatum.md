@@ -37,8 +37,10 @@ content_hash: 2b004215c073
 
 **Depends on:**
 - [`IsSteep`](04-IsSteep.md#frag-3e37e1ae)
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`_root_.New.HCParam.phase`](03-_root_.New.HCParam.phase.md#frag-3183250d)
 - [`subOnePair`](05-subOnePair-and-1-more.md#frag-c20c7535)
+- [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
@@ -104,7 +106,7 @@ end Localization
 
 end
 ```
-<sub>`frag:3aaecc7a` · L106–137 · uses [`IsSteep`](04-IsSteep.md#frag-3e37e1ae), [`_root_.New.HCParam.phase`](03-_root_.New.HCParam.phase.md#frag-3183250d), [`subOnePair`](05-subOnePair-and-1-more.md#frag-c20c7535), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
+<sub>`frag:3aaecc7a` · L106–137 · uses [`IsSteep`](04-IsSteep.md#frag-3e37e1ae), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`_root_.New.HCParam.phase`](03-_root_.New.HCParam.phase.md#frag-3183250d), [`subOnePair`](05-subOnePair-and-1-more.md#frag-c20c7535), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

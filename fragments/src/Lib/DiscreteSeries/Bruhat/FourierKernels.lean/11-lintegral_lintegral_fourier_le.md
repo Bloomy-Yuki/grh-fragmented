@@ -37,6 +37,7 @@ content_hash: 348a5dacf541
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean` L181–196](../../../../../../src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean#L181-L196) · **File overview:** [FourierKernels.lean](README.md)
 
 **Depends on:**
+- [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`Place.plancherel_inequality`](../FloorMeasures.lean/64-Place.plancherel_inequality.md#frag-44b7e262) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 
 **Used by:**
@@ -60,7 +61,7 @@ lemma lintegral_lintegral_fourier_le [DecidableEq ι] {Y : Type} [MeasurableSpac
     ∫⁻ w' : ι → A, ∫⁻ y : Y, ‖∫ w : ι → A, P.ψ (ξ * star w' ⬝ᵥ w) * g (y, w)‖ₑ ^ 2 ∂μ ≤
       (P.kernelBound / P.modulus ξ) ^ card ι * ∫⁻ q : Y × (ι → A), ‖g q‖ₑ ^ 2 ∂μ.prod volume := by
 ```
-<sub>`frag:df429b08` · L181–187</sub>
+<sub>`frag:df429b08` · L181–187 · uses [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +89,7 @@ TODO(agent): one line saying what this block is.
   refine lintegral_mono_ae (hg_int.prod_right_ae.mono fun y hy ↦ ?_)
   exact plancherel_inequality ξ hy (by fun_prop)
 ```
-<sub>`frag:f2c78261` · L189–196 · uses [`Place.plancherel_inequality`](../FloorMeasures.lean/64-Place.plancherel_inequality.md#frag-44b7e262)</sub>
+<sub>`frag:f2c78261` · L189–196 · uses [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028), [`Place.plancherel_inequality`](../FloorMeasures.lean/64-Place.plancherel_inequality.md#frag-44b7e262)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

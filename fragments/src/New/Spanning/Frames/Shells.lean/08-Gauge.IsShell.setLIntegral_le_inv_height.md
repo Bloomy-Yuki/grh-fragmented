@@ -38,12 +38,15 @@ content_hash: 19ca184baa4b
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Gauge.IsShell`](03-Gauge.IsShell.md#frag-9c2f9fa5)
+- [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`PlaceData.IsCut`, `PlaceData.formMajorant`, `PlaceData.headDensity`](../Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-e97cb293) · `src/New/Spanning/Frames/Densities.lean`
 - [`FloorMassLe`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-a0d142b8) · `src/New/Spanning/Frames/Correlations.lean`
 - [`volumeExponent`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b78ea115) · `src/New/Spanning/Frames/Levels.lean`
 - [`Gauge.weightedSquareProduct`](../Densities.lean/03-Gauge.weightedSquareProduct.md#frag-023135c5) · `src/New/Spanning/Frames/Densities.lean`
-- [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f) · `src/New/Spanning/Frames/Levels.lean`
 - [`PlaceData.shellNormalization`](02-PlaceData.shellNormalization.md#frag-cd76e236)
 - [`Gauge.IsShell.inv_height_mul_height`](05-Gauge.IsShell.inv_height_mul_height.md#frag-d97933fe)
@@ -51,7 +54,8 @@ content_hash: 19ca184baa4b
 - [`Gauge.IsShell.setLIntegral_le`](06-Gauge.IsShell.setLIntegral_le.md#frag-c9ae8057)
 - [`Gauge.IsShell.setLIntegral_formMajorant_le`](07-Gauge.IsShell.setLIntegral_formMajorant_le.md#frag-44c42bdc)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`Gauge.lintegral_le_of_shells`](09-Gauge.lintegral_le_of_shells.md#frag-36e9da35)
 <!-- /frag:links -->
 
 <a id="frag-37278a3d"></a>
@@ -80,7 +84,7 @@ theorem Gauge.IsShell.setLIntegral_le_inv_height {S : Set T.G} {height : ℝ≥0
     F.headDensity j p q * ∫⁻ x in S, f x ∂F.groupMeasure ≤
       height⁻¹ * (V * e ^ r * Γ.loss ^ (3 * 10 ^ 8 * 𝔰.n ^ 4) * F.shellNormalization W) := by
 ```
-<sub>`frag:37278a3d` · L178–193 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Gauge.IsShell`](03-Gauge.IsShell.md#frag-9c2f9fa5), [`PlaceData.IsCut`](../Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-e97cb293), [`FloorMassLe`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-a0d142b8), [`PlaceData.formMajorant`](../Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-7e10b1a0), [`volumeExponent`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b78ea115), [`Gauge.weightedSquareProduct`](../Densities.lean/03-Gauge.weightedSquareProduct.md#frag-023135c5), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) +3 more</sub>
+<sub>`frag:37278a3d` · L178–193 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Gauge.IsShell`](03-Gauge.IsShell.md#frag-9c2f9fa5), [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`PlaceData.IsCut`](../Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-e97cb293), [`FloorMassLe`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-a0d142b8) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -151,7 +155,7 @@ TODO(agent): one line saying what this block is.
     · grw [min_eq_right h_le, lintegral_mono hf]
       exact hS.setLIntegral_formMajorant_le hW hj hp hq h_mass hV h_remote hτ
 ```
-<sub>`frag:e1776aa4` · L195–245 · uses [`Gauge.IsShell.inv_height_mul_height`](05-Gauge.IsShell.inv_height_mul_height.md#frag-d97933fe), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`PlaceData.headDensity`](../Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-bf934ad1), [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f), [`volumeExponent`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b78ea115), [`PlaceData.shellNormalization`](02-PlaceData.shellNormalization.md#frag-cd76e236), [`Gauge.one_le_loss`](../Correlations.lean/06-Gauge.one_le_loss.md#frag-424cb138), [`Gauge.IsShell.setLIntegral_le`](06-Gauge.IsShell.setLIntegral_le.md#frag-c9ae8057) +1 more</sub>
+<sub>`frag:e1776aa4` · L195–245 · uses [`Gauge.IsShell.inv_height_mul_height`](05-Gauge.IsShell.inv_height_mul_height.md#frag-d97933fe), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData.headDensity`](../Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-bf934ad1), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

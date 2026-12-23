@@ -40,6 +40,8 @@ content_hash: 8c3e591f2e41
 - [`IsIwahoriEigen`](../../../LocalGL/Iwahori/ParahoricStructure.lean/13-IsIwahoriEigen.md#frag-34fe0f44) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`Patching.localFormRep`](../LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`torusChar`, `normAbsChar`](../../../LocalGL/Iwahori/ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`LocField`, `FinPlace.q`, `ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`residue_eq_iff_valuation_sub_lt_one`](../../../Adelic/Adeles/Basic.lean/41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-df301f81) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -70,7 +72,7 @@ lemma IsIwahoriEigen.char_pow_q_sub_one_eq_one
     (y : (LocField w)ˣ) (hy : v y.val = 1) :
     normAbsChar.prod (MonoidHom.pi ξ) (y ^ (w.q - 1)) = 1 := by
 ```
-<sub>`frag:99e8cb15` · L95–101 · uses [`IsIwahoriEigen`](../../../LocalGL/Iwahori/ParahoricStructure.lean/13-IsIwahoriEigen.md#frag-34fe0f44), [`Patching.localFormRep`](../LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`torusChar`](../../../LocalGL/Iwahori/ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`normAbsChar`](../../../LocalGL/Iwahori/ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-ef33c99f), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52)</sub>
+<sub>`frag:99e8cb15` · L95–101 · uses [`IsIwahoriEigen`](../../../LocalGL/Iwahori/ParahoricStructure.lean/13-IsIwahoriEigen.md#frag-34fe0f44), [`Patching.localFormRep`](../LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`torusChar`](../../../LocalGL/Iwahori/ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`normAbsChar`](../../../LocalGL/Iwahori/ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-ef33c99f) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +100,7 @@ TODO(agent): one line saying what this block is.
     exact algebraMap_pow_card_pred_eq_one a
   exact hf_iwahori.apply_eq_one_of_principal_unit (residue_eq_iff_valuation_sub_lt_one.1 h_pow)
 ```
-<sub>`frag:783c32b1` · L103–110 · uses [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`residue_eq_iff_valuation_sub_lt_one`](../../../Adelic/Adeles/Basic.lean/41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-df301f81), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`card_ResField`](../../../Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793), [`algebraMap_pow_card_pred_eq_one`](../../../General/NumberTheory/FrobeniusOrbits.lean/09-pow_pred_eq_one_iff-and-2-more.md#frag-a231769a), [`IsIwahoriEigen.apply_eq_one_of_principal_unit`](02-IsIwahoriEigen.apply_eq_one_of_principal_unit.md#frag-3e17bd98)</sub>
+<sub>`frag:783c32b1` · L103–110 · uses [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`residue_eq_iff_valuation_sub_lt_one`](../../../Adelic/Adeles/Basic.lean/41-residue_eq_iff_valuation_sub_lt_one-and-2-more.md#frag-df301f81), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`card_ResField`](../../../Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793), [`algebraMap_pow_card_pred_eq_one`](../../../General/NumberTheory/FrobeniusOrbits.lean/09-pow_pred_eq_one_iff-and-2-more.md#frag-a231769a), [`IsIwahoriEigen.apply_eq_one_of_principal_unit`](02-IsIwahoriEigen.apply_eq_one_of_principal_unit.md#frag-3e17bd98)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

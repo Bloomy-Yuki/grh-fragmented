@@ -38,6 +38,8 @@ content_hash: 4d43b9b3562b
 
 **Depends on:**
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`Data.singleLift`](10-Data.singleLift.md#frag-24e61d66)
 - [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
@@ -45,6 +47,7 @@ content_hash: 4d43b9b3562b
 - [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b) · `src/New/UpperBound/Objects/Rows.lean`
 - [`exists_hasSum_inner_singleLift`](46-exists_hasSum_inner_singleLift.md#frag-d50187c2)
 - [`hasSum_inner_rallisOperator`](39-coe_rallisOperator_apply-and-2-more.md#frag-43aeedcb)
+- [`DescentPair.twistFactor`](29-DescentPair.twistFactor-and-1-more.md#frag-7e31f54b)
 
 **Used by:**
 - [`exists_normDet_goodLift_sq_eq`](../../Chain/NormOfChain.lean/07-exists_normDet_goodLift_sq_eq.md#frag-ab88fa32) · `src/New/Determinant/Chain/NormOfChain.lean`
@@ -72,7 +75,7 @@ theorem exists_adjoint_singleLift_comp_eq (j : D.LiftIndex) :
   rw [LinearMap.comp_apply, LinearMap.adjoint_inner_right, LinearMap.smul_apply, inner_smul_right]
   exact (h_gram ϑ x y).unique ((D.hasSum_inner_rallisOperator ϑ j (D.spaceW j) x y).mul_left _)
 ```
-<sub>`frag:0052a6f7` · L1089–1100 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`Data.singleLift`](10-Data.singleLift.md#frag-24e61d66), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`rallisOperator`](38-rallisOperator.md#frag-c798e34c), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`exists_hasSum_inner_singleLift`](46-exists_hasSum_inner_singleLift.md#frag-d50187c2), [`hasSum_inner_rallisOperator`](39-coe_rallisOperator_apply-and-2-more.md#frag-43aeedcb)</sub>
+<sub>`frag:0052a6f7` · L1089–1100 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`Data.singleLift`](10-Data.singleLift.md#frag-24e61d66), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`rallisOperator`](38-rallisOperator.md#frag-c798e34c), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

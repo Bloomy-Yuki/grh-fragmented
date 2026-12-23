@@ -47,6 +47,7 @@ content_hash: 7079e0a56210
 - [`commute_coeffEnd_linearFrob`](19-commute_coeffEnd_linearFrob.md#frag-d1f01edd)
 
 **Used by:**
+- [`PolyKillsAt.isKilledBy_of_roots`](../../Characters.lean/07-PolyKillsAt.isKilledBy_of_roots.md#frag-e75fe0e6) · `src/Lib/PadicHodge/Characters.lean`
 - [`TameChart.linearFrob_eq_one`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/19-TameChart.linearFrob_eq_one.md#frag-d8c505fe) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
 <!-- /frag:links -->
 

@@ -36,6 +36,7 @@ content_hash: 6c68b4adc7c1
 **Source:** [`src/Lib/General/NumberTheory/FrobeniusOrbits.lean` L113–136](../../../../../../src/Lib/General/NumberTheory/FrobeniusOrbits.lean#L113-L136) · **File overview:** [FrobeniusOrbits.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`mem_star_place`](../../../Adelic/Adeles/Basic.lean/31-mem_star_place.md#frag-726c9f20) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`starRingOfInvolution`](../../../Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-30bcd300) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -62,7 +63,7 @@ lemma New.exists_sq_eq_q_of_star_eq {i β : 𝓞 E} (hi_sq : i * i = -1) (hi_sta
     (hβ : β + star β = 1) (h_even : 2 ∣ β * star β) (hw : star w = w) :
     ∃ r : ℕ, r ^ 2 = w.q ∧ r % 4 = 3 := by
 ```
-<sub>`frag:129eb6e4` · L113–118 · uses [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52)</sub>
+<sub>`frag:129eb6e4` · L113–118 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
 
 end
 ```
-<sub>`frag:17a6a638` · L120–136 · uses [`mem_star_place`](../../../Adelic/Adeles/Basic.lean/31-mem_star_place.md#frag-726c9f20), [`starRingOfInvolution`](../../../Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-30bcd300), [`New.two_notMem_of_star_eq`](04-New.two_notMem_of_star_eq.md#frag-377202ad), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`New.card_selfAdjoint`](03-New.card_selfAdjoint.md#frag-b03f0d5f)</sub>
+<sub>`frag:17a6a638` · L120–136 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`mem_star_place`](../../../Adelic/Adeles/Basic.lean/31-mem_star_place.md#frag-726c9f20), [`starRingOfInvolution`](../../../Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-30bcd300), [`New.two_notMem_of_star_eq`](04-New.two_notMem_of_star_eq.md#frag-377202ad), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`New.card_selfAdjoint`](03-New.card_selfAdjoint.md#frag-b03f0d5f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

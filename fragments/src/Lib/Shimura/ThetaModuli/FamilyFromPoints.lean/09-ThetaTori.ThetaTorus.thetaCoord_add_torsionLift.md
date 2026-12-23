@@ -37,13 +37,18 @@ content_hash: 2edf748288e7
 **Source:** [`src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean` L381–394](../../../../../../src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean#L381-L394) · **File overview:** [FamilyFromPoints.lean](README.md)
 
 **Depends on:**
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`ThetaTorus`](../PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`torsionLift_mem_latticeOver`](../PELThetaTori.lean/36-sub_mem_periodLattice_iff-and-1-more.md#frag-f8374d3d) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`ratLift`](../PELThetaTori.lean/19-PEL.rTorsion-and-1-more.md#frag-df734ee5) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
-- [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`frameTorsionClass_ratLift`](../PELThetaTori.lean/20-frameTorsionClass_ratLift.md#frag-1c20fd81) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`Variety.exists_isRegularOn_bicharacter`](16-Variety.exists_isRegularOn_bicharacter.md#frag-6c1f31a3)
+- [`Variety.exists_isThetaStructure`](22-Variety.exists_isThetaStructure.md#frag-02aee4d4)
 <!-- /frag:links -->
 
 <a id="frag-4e586d18"></a>
@@ -70,7 +75,7 @@ lemma ThetaTori.ThetaTorus.thetaCoord_add_torsionLift (l k : D.dualTorsion) (z :
   simpa [thetaShift_apply, ← eq_inv_mul_iff_mul_eq₀, h_lift, ← Complex.exp_neg] using
     congrFun (x.thetaShift_thetaCoord (frameTorsionClass_ratLift (l : AdelicTorsion E D.Index)) k) z
 ```
-<sub>`frag:4e586d18` · L381–394 · uses [`torsionLift_mem_latticeOver`](../PELThetaTori.lean/36-sub_mem_periodLattice_iff-and-1-more.md#frag-f8374d3d), [`ratLift`](../PELThetaTori.lean/19-PEL.rTorsion-and-1-more.md#frag-df734ee5), [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`frameTorsionClass_ratLift`](../PELThetaTori.lean/20-frameTorsionClass_ratLift.md#frag-1c20fd81)</sub>
+<sub>`frag:4e586d18` · L381–394 · uses [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`ThetaTorus`](../PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`torsionLift_mem_latticeOver`](../PELThetaTori.lean/36-sub_mem_periodLattice_iff-and-1-more.md#frag-f8374d3d), [`ratLift`](../PELThetaTori.lean/19-PEL.rTorsion-and-1-more.md#frag-df734ee5), [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1), [`frameTorsionClass_ratLift`](../PELThetaTori.lean/20-frameTorsionClass_ratLift.md#frag-1c20fd81)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 73b885940b68
 
 **Depends on:**
 - [`PadicPlace`](../../../General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`mem_valRingCp_iff_norm_le_one`](02-mem_valRingCp_iff_norm_le_one.md#frag-fc16f3c3)
 - [`norm_disc_eq_one`](../../GoodReduction.lean/41-norm_disc_eq_one.md#frag-7810ed17) · `src/Lib/CM/GoodReduction.lean`
@@ -72,7 +73,7 @@ lemma norm_a₁_le_one [PadicPlace p] : ‖ιₚ C.a₁‖ ≤ 1 := by
 
 end New.CMLattice
 ```
-<sub>`frag:0f32a041` · L69–78 · uses [`PadicPlace`](../../../General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`mem_valRingCp_iff_norm_le_one`](02-mem_valRingCp_iff_norm_le_one.md#frag-fc16f3c3), [`norm_disc_eq_one`](../../GoodReduction.lean/41-norm_disc_eq_one.md#frag-7810ed17)</sub>
+<sub>`frag:0f32a041` · L69–78 · uses [`PadicPlace`](../../../General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`mem_valRingCp_iff_norm_le_one`](02-mem_valRingCp_iff_norm_le_one.md#frag-fc16f3c3), [`norm_disc_eq_one`](../../GoodReduction.lean/41-norm_disc_eq_one.md#frag-7810ed17)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,7 +37,9 @@ content_hash: b9acb4d9e234
 **Source:** [`src/Lib/Shimura/ThetaNormality/NormalGeneration.lean` L346–351](../../../../../../src/Lib/Shimura/ThetaNormality/NormalGeneration.lean#L346-L351) · **File overview:** [NormalGeneration.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`normBall`](11-normBall.md#frag-985d1b41)
+- [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 
 **Used by:**
 - [`exists_smul_thetaNorm_eq`](15-exists_smul_thetaNorm_eq.md#frag-7854ec3b)
@@ -62,7 +64,7 @@ lemma thetaShift_mem_normBall (hu : u ∈ B.dualLattice) (hf : f ∈ G.normBall 
     B.thetaShift u f ∈ G.normBall g := by
       grind [G.thetaNorm_thetaShift, G.thetaShift_mem_of_mem_dualLattice]
 ```
-<sub>`frag:90c21d01` · L346–351 · uses [`normBall`](11-normBall.md#frag-985d1b41)</sub>
+<sub>`frag:90c21d01` · L346–351 · uses [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`normBall`](11-normBall.md#frag-985d1b41), [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -54,6 +54,7 @@ content_hash: 6aa22d02af59
 - [`ofSplitPlaces_mem_supportedOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/19-ofSplitPlaces_mem_supportedOn.md#frag-2c9b4bf7) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`atPlace_ofSplitPlaces`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/18-atPlace_ofSplitPlaces.md#frag-6e39ff25) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`reduction_congr`](../../../Weil/DualPair/Defs.lean/22-reduction_congr.md#frag-ae74f5fc) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`Rows.liftMod`](12-Rows.liftMod.md#frag-771c1c7a)
@@ -166,7 +167,7 @@ TODO(agent): one line saying what this block is.
   rw [← hM]
   exact reduction_congr 𝔪 (h_comp i j)
 ```
-<sub>`frag:7dc1eb3f` · L233–266 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduction`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-39eeed39), [`reduction_surjective`](../../../Weil/DualPair/Defs.lean/19-isGenerator_generator-and-3-more.md#frag-0fd6a855), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`places`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`isConjDisjoint_places`](../../../Weil/DualPair/Defs.lean/19-isGenerator_generator-and-3-more.md#frag-e3975637), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`mem_Ô`](../../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4) +10 more</sub>
+<sub>`frag:7dc1eb3f` · L233–266 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduction`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-39eeed39), [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`reduction_surjective`](../../../Weil/DualPair/Defs.lean/19-isGenerator_generator-and-3-more.md#frag-0fd6a855), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`places`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`isConjDisjoint_places`](../../../Weil/DualPair/Defs.lean/19-isGenerator_generator-and-3-more.md#frag-e3975637) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

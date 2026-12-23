@@ -39,6 +39,7 @@ content_hash: 266b0a852888
 **Depends on:**
 - [`UpperEntries`, `unitriangularMatrix`](12-actOnCols-and-2-more.md#frag-0864a458)
 - [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameMatrix`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`liftUnitriangular`](20-liftUnitriangular.md#frag-72214c26)
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -65,7 +66,7 @@ theorem frameMatrix_liftUnitriangular (x : UpperEntries 𝔰.n) :
   simp [h_last, frameMatrix, inclMatrix, unitriangularMatrix, ← ext_iff, Matrix.mul_apply,
     Matrix.one_apply, forall_fin_succ', Fin.ne_of_gt]
 ```
-<sub>`frag:40da4603` · L546–554 · uses [`UpperEntries`](12-actOnCols-and-2-more.md#frag-0864a458), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`frameMatrix`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711), [`liftUnitriangular`](20-liftUnitriangular.md#frag-72214c26), [`unitriangularMatrix`](12-actOnCols-and-2-more.md#frag-811bd6f8), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
+<sub>`frag:40da4603` · L546–554 · uses [`UpperEntries`](12-actOnCols-and-2-more.md#frag-0864a458), [`Shape.n`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameMatrix`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711), [`liftUnitriangular`](20-liftUnitriangular.md#frag-72214c26), [`unitriangularMatrix`](12-actOnCols-and-2-more.md#frag-811bd6f8), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

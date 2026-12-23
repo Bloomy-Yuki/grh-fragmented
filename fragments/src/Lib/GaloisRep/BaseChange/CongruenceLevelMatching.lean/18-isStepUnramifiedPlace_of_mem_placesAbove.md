@@ -37,12 +37,13 @@ content_hash: 1983d24e1012
 **Source:** [`src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean` L537–545](../../../../../../src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean#L537-L545) · **File overview:** [CongruenceLevelMatching.lean](README.md)
 
 **Depends on:**
-- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsStepUnramifiedAt`](12-IsStepUnramifiedAt.md#frag-50051b02)
 - [`placesAbove`](../CommutingHeckeFamilies.lean/06-placesAbove.md#frag-8addae60) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
 - [`IsStepUnramifiedPlace`](11-IsStepUnramifiedPlace.md#frag-80229012)
 - [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`below_star`](../../../Adelic/Adeles/Basic.lean/82-adeleMap_mem_O-and-4-more.md#frag-d2714c2d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`IsStepUnramifiedPlace.of_star`](15-IsStepUnramifiedPlace.of_star.md#frag-40cd63f1)
 
 **Used by:**
 - [`exists_isBaseChangeLevel`](35-exists_isBaseChangeLevel.md#frag-b8ff369d)
@@ -67,7 +68,7 @@ lemma isStepUnramifiedPlace_of_mem_placesAbove {T : Set (FinPlace E)}
   · exact hT (u.below E) h_below u rfl
   · exact (hT (star (u.below E)) h_star_below (star u) (below_star u)).of_star
 ```
-<sub>`frag:2ea87b95` · L537–545 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsStepUnramifiedAt`](12-IsStepUnramifiedAt.md#frag-50051b02), [`placesAbove`](../CommutingHeckeFamilies.lean/06-placesAbove.md#frag-8addae60), [`IsStepUnramifiedPlace`](11-IsStepUnramifiedPlace.md#frag-80229012), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`below_star`](../../../Adelic/Adeles/Basic.lean/82-adeleMap_mem_O-and-4-more.md#frag-d2714c2d)</sub>
+<sub>`frag:2ea87b95` · L537–545 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsStepUnramifiedAt`](12-IsStepUnramifiedAt.md#frag-50051b02), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`placesAbove`](../CommutingHeckeFamilies.lean/06-placesAbove.md#frag-8addae60), [`IsStepUnramifiedPlace`](11-IsStepUnramifiedPlace.md#frag-80229012), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`below_star`](../../../Adelic/Adeles/Basic.lean/82-adeleMap_mem_O-and-4-more.md#frag-d2714c2d), [`IsStepUnramifiedPlace.of_star`](15-IsStepUnramifiedPlace.of_star.md#frag-40cd63f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

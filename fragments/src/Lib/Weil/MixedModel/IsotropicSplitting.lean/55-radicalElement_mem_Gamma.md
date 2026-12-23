@@ -40,12 +40,15 @@ content_hash: 8a2535b01aed
 - [`𝔸`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`radicalElement`](37-radicalElement.md#frag-06870528)
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`map_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-43c04ff2) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
 - [`iAdelic`, `kAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed)
 - [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`lCoord`, `iCoord`](21-kCoord-and-2-more.md#frag-c1841de0)
 - [`mem_Gamma_iff_range`](../../../Adelic/Unitary/RationalPoints.lean/07-mem_Gamma_iff_range.md#frag-8db04251) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
+- [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`radicalCentre_mem`](../../../Adelic/Witt/IwasawaDecomposition.lean/16-radicalCentre_mem.md#frag-613cab0c) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
@@ -69,7 +72,7 @@ group `Γ` of `V`. -/
 lemma radicalElement_mem_Gamma (c : Matrix n₀ p E) {b : Matrix p p (𝔸 E)}
     (hb : b ∈ ratMatrices E p p) : D.radicalElement (V₀.x⁻¹.val * c.map toAdele) b ∈ V.Γ := by
 ```
-<sub>`frag:be7fb4b6` · L1065–1069 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`radicalElement`](37-radicalElement.md#frag-06870528), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc)</sub>
+<sub>`frag:be7fb4b6` · L1065–1069 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`radicalElement`](37-radicalElement.md#frag-06870528), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +103,7 @@ TODO(agent): one line saying what this block is.
       Matrix.add_mul, Matrix.mul_sub, Matrix.sub_mul]
   exact V.mem_Gamma_iff_range.mpr fun i j ↦ ⟨_, (congrFun₂ h_rat i j).symm⟩
 ```
-<sub>`frag:330505ae` · L1071–1081 · uses [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`radicalElement`](37-radicalElement.md#frag-06870528), [`map_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-43c04ff2), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef), [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2) +1 more</sub>
+<sub>`frag:330505ae` · L1071–1081 · uses [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`radicalElement`](37-radicalElement.md#frag-06870528), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`map_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-43c04ff2), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef), [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

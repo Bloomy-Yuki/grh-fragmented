@@ -41,6 +41,7 @@ content_hash: 3e74d7fe1e5b
 - [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`mapThenComp`](../Hodge/CupProduct.lean/15-mapThenComp.md#frag-e4e0cfdb) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`lerayHirsch`](02-lerayHirsch-and-1-more.md#frag-7e081fa4)
+- [`_root_.CategoryTheory.Abelian.Ext.toTotalH`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-24bbc14a) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
 - [`lerayHirsch_mapRange_comp`](05-lerayHirsch_mapRange_comp.md#frag-5aa57e88)
@@ -72,7 +73,7 @@ lemma lerayHirsch_naturality {A' C' : Type 1} [Category A'] [Category C']
     lerayHirsch θ' T (w.mapRange r r.map_zero) = r' (lerayHirsch θ S w) := by
   simp_all [lerayHirsch, sum_mapRange_index, map_finsuppSum]
 ```
-<sub>`frag:03bc58a5` · L72–82 · uses [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`mapThenComp`](../Hodge/CupProduct.lean/15-mapThenComp.md#frag-e4e0cfdb), [`lerayHirsch`](02-lerayHirsch-and-1-more.md#frag-7e081fa4)</sub>
+<sub>`frag:03bc58a5` · L72–82 · uses [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`TotalH`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`mapThenComp`](../Hodge/CupProduct.lean/15-mapThenComp.md#frag-e4e0cfdb), [`lerayHirsch`](02-lerayHirsch-and-1-more.md#frag-7e081fa4), [`_root_.CategoryTheory.Abelian.Ext.toTotalH`](../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-24bbc14a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

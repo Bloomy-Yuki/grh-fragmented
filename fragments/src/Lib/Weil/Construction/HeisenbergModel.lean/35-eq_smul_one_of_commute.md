@@ -38,8 +38,10 @@ content_hash: 17aa0a377f95
 
 **Depends on:**
 - [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)
+- [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
 - [`heisenbergOp`, `vacElem`](19-heisenbergOp-and-2-more.md#frag-34239bae)
 - [`heisenbergRep`](18-heisenbergRep.md#frag-d04fe2e9)
+- [`IsVacuum`](04-IsVacuum.md#frag-81357a6a)
 - [`integrated_vacElem`, `Rep.map_integrated`](33-Rep.map_integrated-and-4-more.md#frag-054127e4)
 - [`integrated_eq_smul`](34-integrated_eq_smul.md#frag-0033baa3)
 
@@ -67,7 +69,7 @@ lemma eq_smul_one_of_commute (T : Model H →L[ℂ] Model H)
       Rep.map_integrated _ T v vacElem fun y f ↦ DFunLike.congr_fun (hT y).eq f
     _ = T vacElem 0 • v := integrated_eq_smul v (T vacElem)
 ```
-<sub>`frag:8ed90631` · L722–731 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`heisenbergOp`](19-heisenbergOp-and-2-more.md#frag-34239bae), [`vacElem`](19-heisenbergOp-and-2-more.md#frag-f1961696), [`heisenbergRep`](18-heisenbergRep.md#frag-d04fe2e9), [`integrated_vacElem`](33-Rep.map_integrated-and-4-more.md#frag-054127e4), [`Rep.map_integrated`](33-Rep.map_integrated-and-4-more.md#frag-1ca3d092), [`integrated_eq_smul`](34-integrated_eq_smul.md#frag-0033baa3)</sub>
+<sub>`frag:8ed90631` · L722–731 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`heisenbergOp`](19-heisenbergOp-and-2-more.md#frag-34239bae), [`vacElem`](19-heisenbergOp-and-2-more.md#frag-f1961696), [`heisenbergRep`](18-heisenbergRep.md#frag-d04fe2e9), [`IsVacuum`](04-IsVacuum.md#frag-81357a6a), [`integrated_vacElem`](33-Rep.map_integrated-and-4-more.md#frag-054127e4), [`Rep.map_integrated`](33-Rep.map_integrated-and-4-more.md#frag-1ca3d092) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

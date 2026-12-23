@@ -38,6 +38,8 @@ content_hash: 2a3b56a1fe5f
 
 **Depends on:**
 - [`Frame`](08-Frame.md#frag-c5f5b98d)
+- [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`n_mem_kisinAinf`](17-n_mem_kisinAinf.md#frag-eea2c2a7)
@@ -51,6 +53,7 @@ content_hash: 2a3b56a1fe5f
 - [`span_phi_pow_smul_n_eq_valueFieldPoints`](26-span_phi_pow_smul_n_eq_valueFieldPoints.md#frag-19c4b14a)
 - [`mem_smul_kisinAinf_of_forall_crysForms`](30-mem_smul_kisinAinf_of_forall_crysForms.md#frag-5a0ae8be)
 - [`tau_pow_smul_mem_ainfLattice_of_mem_kisinAinf`, `tau_pow_smul_mem_kisinAinf_of_mem_ainfLattice`](31-tau_pow_smul_mem_ainfLattice_of_mem_kisinAinf-and-1-more.md#frag-ca457686)
+- [`frame_theorem`](34-frame_theorem.md#frag-f6df5822)
 <!-- /frag:links -->
 
 <a id="frag-390c86c3"></a>
@@ -65,7 +68,7 @@ TODO(agent): one line saying what this block is.
 /-- The frame vectors `F.n i` span `L.kisinAinf` over `Ainf`. -/
 private lemma span_n_eq_kisinAinf (F : Frame L) : span Ainf (Set.range F.n) = L.kisinAinf := by
 ```
-<sub>`frag:390c86c3` · L545–546 · uses [`Frame`](08-Frame.md#frag-c5f5b98d), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45)</sub>
+<sub>`frag:390c86c3` · L545–546 · uses [`Frame`](08-Frame.md#frag-c5f5b98d), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +97,7 @@ TODO(agent): one line saying what this block is.
   simpa [mem_span_range_iff_exists_fun, comb, Fintype.linearCombination_apply] using
     F.exists_comb_eq_of_exists_comb_eq_tau_pow_smul hx (L.jumpBound + N) h_comb
 ```
-<sub>`frag:fb28bee6` · L548–556 · uses [`kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45), [`n_mem_kisinAinf`](17-n_mem_kisinAinf.md#frag-eea2c2a7), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`comb`](10-comb.md#frag-cb481266), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a), [`exists_comb_eq_tau_pow_smul_of_mem_ainfLattice`](20-exists_comb_eq_tau_pow_smul_of_mem_ainfLattice.md#frag-69f6ba08), [`exists_comb_eq_of_exists_comb_eq_tau_pow_smul`](24-exists_comb_eq_of_exists_comb_eq_tau_pow_smul.md#frag-f39f9643)</sub>
+<sub>`frag:fb28bee6` · L548–556 · uses [`kisinAinf`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-58d43f45), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`n_mem_kisinAinf`](17-n_mem_kisinAinf.md#frag-eea2c2a7), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`comb`](10-comb.md#frag-cb481266), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

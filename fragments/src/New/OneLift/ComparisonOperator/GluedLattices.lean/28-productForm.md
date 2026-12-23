@@ -37,6 +37,7 @@ content_hash: d160c9933440
 
 **Depends on:**
 - [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6)
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`DividedLattice`](16-DividedLattice.md#frag-3ebcc43a)
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
@@ -48,7 +49,11 @@ content_hash: d160c9933440
 **Used by:**
 - [`normalizedDescent_productForm`](../GluedForms.lean/09-normalizedDescent_productForm.md#frag-2bf6a369) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`normalizedDescent_stdClassSum_productForm`](../GluedForms.lean/10-normalizedDescent_stdClassSum_productForm.md#frag-40cc59b1) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`glue`](../GluingMaps.lean/25-glue.md#frag-de4eadb8) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`inner_adjoint_glue`](../GluingMaps.lean/26-inner_adjoint_glue.md#frag-468fdbe6) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`conj_normalizedDescent_glue`](../GluingMaps.lean/29-conj_normalizedDescent_glue.md#frag-dd13aa6a) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`weylNormSq_evalForm_productForm_le`](../GluingMaps.lean/41-weylNormSq_evalForm_productForm_le.md#frag-a58c9670) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`normSqAt_glue_le`](../GluingMaps.lean/43-normSqAt_glue_le.md#frag-0acd3f44) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`sum_slice_eq_zero_of_mem_falseLiftsAt`](../GluingMaps.lean/48-sum_slice_eq_zero_of_mem_falseLiftsAt.md#frag-2be2719d) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`DividedSplitting.stdClassSum_inner_productForm_eq_zero`](../../FalseLifts/PeriodsOfFalseLifts.lean/15-DividedSplitting.stdClassSum_inner_productForm_eq_zero.md#frag-399b7956) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 <!-- /frag:links -->
@@ -74,7 +79,7 @@ def productForm (V : DividedSplitting N m a O z) (L : DividedLattice O) (h : Gf 
     (WeylIndex m O.colsMinus → ℂ) →ₗ[ℂ] O.FormV :=
   classForm O (U.block V.ε h * L.point) ∘ₗ cartanProduct V.ε 1 y
 ```
-<sub>`frag:5bd8c007` · L583–593 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`DividedLattice`](16-DividedLattice.md#frag-3ebcc43a), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`classForm`](../../TestedForms.lean/04-classForm.md#frag-7ef00652), [`U.block`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-5aa2980e), [`cartanProduct`](../../../../Lib/GLn/Dual.lean/29-cartanProduct.md#frag-581653ca)</sub>
+<sub>`frag:5bd8c007` · L583–593 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`DividedLattice`](16-DividedLattice.md#frag-3ebcc43a), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`classForm`](../../TestedForms.lean/04-classForm.md#frag-7ef00652), [`U.block`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-5aa2980e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

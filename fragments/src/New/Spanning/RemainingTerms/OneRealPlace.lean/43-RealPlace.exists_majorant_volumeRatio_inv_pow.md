@@ -37,10 +37,11 @@ content_hash: a8837df482d4
 **Source:** [`src/New/Spanning/RemainingTerms/OneRealPlace.lean` L1000–1089](../../../../../../src/New/Spanning/RemainingTerms/OneRealPlace.lean#L1000-L1089) · **File overview:** [OneRealPlace.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G₁`, `FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`frameBox`](../../Bessel/Basic.lean/04-frameBox.md#frag-2379eef2) · `src/New/Spanning/Bessel/Basic.lean`
 - [`besselLength`](../../Bessel/Basic.lean/02-besselLength.md#frag-39c24e8b) · `src/New/Spanning/Bessel/Basic.lean`
 - [`Shape.n`, `Shape.k`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`NormOnePairOccursFrom`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`RealPlace.subframeBlock`](21-RealPlace.subframeCols-and-1-more.md#frag-dfa8dba3)
@@ -52,7 +53,11 @@ content_hash: a8837df482d4
 - [`RealPlace.exists_isTriangularBasis`](27-RealPlace.exists_isTriangularBasis.md#frag-79087de3)
 - [`RealPlace.differenceX₀`](34-RealPlace.imageBasis-and-1-more.md#frag-d51c2e8a)
 - [`New.measurable_det_add_conjTranspose_mul`](../../../../Lib/General/Analysis/HolomorphicIntegrals.lean/29-New.measurable_det_add_conjTranspose_mul.md#frag-9412e7c7) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
+- [`norm_det_eq_mul_norm_last`](33-norm_det_eq_mul_norm_last.md#frag-1d603440)
+- [`norm_last_sq_le`](42-norm_last_sq_le.md#frag-6b7dbd9b)
 - [`New.lintegral_norm_det_add_inv_pow_le`](../../../../Lib/General/Analysis/HolomorphicIntegrals.lean/30-New.lintegral_norm_det_add_inv_pow_le.md#frag-91a869f6) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
+- [`norm_det_le`](32-norm_det_le.md#frag-4a8713c3)
+- [`norm_det_mul_le_volumeRatio`](36-norm_det_mul_le_volumeRatio.md#frag-417ee92c)
 - [`RealPlace.differenceX₀_eq_add`](37-RealPlace.differenceX0_eq_add.md#frag-21357c66)
 - [`volumeRatio_pos`](08-volumeRatio_pos-and-3-more.md#frag-d4d852a8)
 
@@ -91,7 +96,7 @@ theorem RealPlace.exists_majorant_volumeRatio_inv_pow (hi_le : i ≤ 𝔰.ϱ) {�
             (of A)ᴴ * (subframeBlock hi_le Z).submatrix castSucc id →
         ENNReal.ofReal ((volumeRatio γ y)⁻¹ ^ (𝔰.k + i)) ≤ φ A := by
 ```
-<sub>`frag:8510b8d3` · L1000–1020 · uses [`frameBox`](../../Bessel/Basic.lean/04-frameBox.md#frag-2379eef2), [`besselLength`](../../Bessel/Basic.lean/02-besselLength.md#frag-39c24e8b), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`NormOnePairOccursFrom`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6518e304), [`RealPlace.subframeBlock`](21-RealPlace.subframeCols-and-1-more.md#frag-dfa8dba3) +4 more</sub>
+<sub>`frag:8510b8d3` · L1000–1020 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`frameBox`](../../Bessel/Basic.lean/04-frameBox.md#frag-2379eef2), [`besselLength`](../../Bessel/Basic.lean/02-besselLength.md#frag-39c24e8b), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -179,7 +184,7 @@ TODO(agent): one line saying what this block is.
 
 end LastColumn
 ```
-<sub>`frag:396890c7` · L1022–1089 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`RealPlace.IsTriangularBasis`](26-RealPlace.IsTriangularBasis.md#frag-5e012748), [`RealPlace.exists_isTriangularBasis`](27-RealPlace.exists_isTriangularBasis.md#frag-79087de3), [`RealPlace.differenceX₀`](34-RealPlace.imageBasis-and-1-more.md#frag-d51c2e8a), [`RealPlace.subframeBlock`](21-RealPlace.subframeCols-and-1-more.md#frag-dfa8dba3), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`New.measurable_det_add_conjTranspose_mul`](../../../../Lib/General/Analysis/HolomorphicIntegrals.lean/29-New.measurable_det_add_conjTranspose_mul.md#frag-9412e7c7), [`New.lintegral_norm_det_add_inv_pow_le`](../../../../Lib/General/Analysis/HolomorphicIntegrals.lean/30-New.lintegral_norm_det_add_inv_pow_le.md#frag-91a869f6) +3 more</sub>
+<sub>`frag:396890c7` · L1022–1089 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`RealPlace.IsTriangularBasis`](26-RealPlace.IsTriangularBasis.md#frag-5e012748), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`RealPlace.exists_isTriangularBasis`](27-RealPlace.exists_isTriangularBasis.md#frag-79087de3), [`RealPlace.differenceX₀`](34-RealPlace.imageBasis-and-1-more.md#frag-d51c2e8a), [`RealPlace.subframeBlock`](21-RealPlace.subframeCols-and-1-more.md#frag-dfa8dba3) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

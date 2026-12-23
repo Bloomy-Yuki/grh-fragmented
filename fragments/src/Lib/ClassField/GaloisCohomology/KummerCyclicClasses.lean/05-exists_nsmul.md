@@ -50,6 +50,8 @@ content_hash: 089d54b30b66
 - [`IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_valuation`](../../GreenbergWiles/SplitPrimeReciprocity.lean/27-IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_v.md#frag-e40dfe21) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`eq_zero_of_evalCup_eq_zero_of_trivialOn`](../../LocalDuality/DualityInequality.lean/05-eq_zero_of_evalCup_eq_zero_of_trivialOn.md#frag-a516dbb0) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 - [`card_kummer_cocycles`](../../LocalDuality/KummerFiniteness.lean/08-card_kummer_cocycles.md#frag-b522362b) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
+- [`exists_isKolyvaginSystem`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/39-exists_isKolyvaginSystem.md#frag-cd350c0c) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`reciprocity_mod_ell`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/17-reciprocity_mod_ell.md#frag-b983ef6f) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-76664a9e"></a>

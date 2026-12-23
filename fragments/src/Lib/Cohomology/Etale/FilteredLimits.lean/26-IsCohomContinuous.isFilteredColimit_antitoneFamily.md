@@ -37,6 +37,7 @@ content_hash: bf1e247c6352
 **Source:** [`src/Lib/Cohomology/Etale/FilteredLimits.lean` L815–836](../../../../../../src/Lib/Cohomology/Etale/FilteredLimits.lean#L815-L836) · **File overview:** [FilteredLimits.lean](README.md)
 
 **Depends on:**
+- [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCohomContinuous`](23-pullbackOver-and-2-more.md#frag-1f9a7111)
 - [`IsRelAffine`](19-IsRelAffine.md#frag-255da5da)
 - [`IsFilteredColimit`](02-IsFilteredColimit-and-2-more.md#frag-e3abdea3)
@@ -46,6 +47,8 @@ content_hash: bf1e247c6352
 
 **Used by:**
 - [`IsTestCohomEquiv.of_connected`](../ProperFunctors.lean/17-IsTestCohomEquiv.of_connected.md#frag-8e03dff0) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn`](../../ProperBaseChange/Theorem.lean/13-New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn.md#frag-260c5eaa) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`exists_notMem_map_unitPoints_ι_eq_zero_of_map_residue_eq_zero`](../../ProperBaseChange/Theorem.lean/24-exists_notMem_map_unitPoints_-_eq_zero_of_map_residue_eq_zer.md#frag-973e6988) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-102b2087"></a>
@@ -67,7 +70,7 @@ lemma IsCohomContinuous.isFilteredColimit_antitoneFamily (hV : Antitone V) {J : 
     (h_inter : ∀ {A : CommRingCat} {x : Y.obj A}, (∀ j : J, x ∈ V (D j) A) → x ∈ V m.pt A) {n : ℕ} :
     IsFilteredColimit ((TestCohomology.antitoneFamily hV Λ n).mapCocone m) := by
 ```
-<sub>`frag:102b2087` · L815–823 · uses [`IsCohomContinuous`](23-pullbackOver-and-2-more.md#frag-1f9a7111), [`IsRelAffine`](19-IsRelAffine.md#frag-255da5da), [`IsFilteredColimit`](02-IsFilteredColimit-and-2-more.md#frag-e3abdea3), [`TestCohomology.antitoneFamily`](25-TestCohomology.antitoneFamily.md#frag-0e52ad4a)</sub>
+<sub>`frag:102b2087` · L815–823 · uses [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`IsCohomContinuous`](23-pullbackOver-and-2-more.md#frag-1f9a7111), [`IsRelAffine`](19-IsRelAffine.md#frag-255da5da), [`IsFilteredColimit`](02-IsFilteredColimit-and-2-more.md#frag-e3abdea3), [`TestCohomology.antitoneFamily`](25-TestCohomology.antitoneFamily.md#frag-0e52ad4a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +102,7 @@ TODO(agent): one line saying what this block is.
   exact isFilteredColimit_iff_bijective.mpr
     (allBijective_iff_forall_bijectiveUpTo.mpr (h h_lim fun j ↦ h_rep (D.obj j.unop)) n)
 ```
-<sub>`frag:167a07af` · L825–836 · uses [`isFilteredColimit_iff_bijective`](03-isFilteredColimit_iff_bijective.md#frag-3f00326f), [`allBijective_iff_forall_bijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/08-BijectiveUpTo.injective-and-2-more.md#frag-5c694ca6)</sub>
+<sub>`frag:167a07af` · L825–836 · uses [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`isFilteredColimit_iff_bijective`](03-isFilteredColimit_iff_bijective.md#frag-3f00326f), [`allBijective_iff_forall_bijectiveUpTo`](../../../General/Algebra/LongExactSequences.lean/08-BijectiveUpTo.injective-and-2-more.md#frag-5c694ca6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

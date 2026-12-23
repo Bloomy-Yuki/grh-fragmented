@@ -38,6 +38,7 @@ content_hash: ee43c3ba8c8f
 **Depends on:**
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`isUnit_geom_sum`](03-isUnit_geom_sum.md#frag-587135f9)
+- [`Ainf.isAdicComplete_span_singleton`](../../PeriodRings/Ainf.lean/66-Ainf.isAdicComplete_span_singleton.md#frag-83a2a794) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`isUnit_of_dvd_sub`](../../../General/Algebra/AdicCompletion.lean/11-smodEq_span_pow_iff_dvd-and-2-more.md#frag-ef06137c) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
   rw [h_eq]
   exact (h_unit.map f).mul_right_dvd.mpr dvd_rfl
 ```
-<sub>`frag:34abc5b2` · L91–110 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`isUnit_geom_sum`](03-isUnit_geom_sum.md#frag-587135f9), [`isUnit_of_dvd_sub`](../../../General/Algebra/AdicCompletion.lean/11-smodEq_span_pow_iff_dvd-and-2-more.md#frag-ef06137c)</sub>
+<sub>`frag:34abc5b2` · L91–110 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`isUnit_geom_sum`](03-isUnit_geom_sum.md#frag-587135f9), [`Ainf.isAdicComplete_span_singleton`](../../PeriodRings/Ainf.lean/66-Ainf.isAdicComplete_span_singleton.md#frag-83a2a794), [`isUnit_of_dvd_sub`](../../../General/Algebra/AdicCompletion.lean/11-smodEq_span_pow_iff_dvd-and-2-more.md#frag-ef06137c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

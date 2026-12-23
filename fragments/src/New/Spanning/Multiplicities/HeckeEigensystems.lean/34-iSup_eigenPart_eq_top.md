@@ -37,6 +37,7 @@ content_hash: 18aa345c08c4
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -50,6 +51,7 @@ content_hash: 18aa345c08c4
 - [`IsUnitary`](../../../../Lib/Adelic/Hecke/ClassSums.lean/29-IsUnitary.md#frag-ed12ff7c) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`inner_formRep`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/23-inner_formRep-and-1-more.md#frag-51b81b11) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`heckeSplit`](../../../../Lib/Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008) · `src/Lib/Weil/Unramified/SplitHecke.lean`
+- [`IsUnitary.le_span_hecke_eigenvectors`](../../../../Lib/Weil/Unramified/SplitHecke.lean/18-IsUnitary.le_span_hecke_eigenvectors.md#frag-404e9099) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`principalForms_le_sphericalAt`, `heckeSplit_mem_principalForms`](09-principalForms_le_sphericalAt-and-1-more.md#frag-0c357218)
 - [`exists_mem_eigenPart_of_heckeSplit_eq_smul`](33-exists_mem_eigenPart_of_heckeSplit_eq_smul.md#frag-936df3dc)
 
@@ -77,7 +79,7 @@ lemma iSup_eigenPart_eq_top (D : Data P) {s : D.RowIndex → ℤˣ} (V : Space D
     [Module.Finite ℂ (D.principalForms V)] :
     ⨆ p : FinPlace D.E × ℕ → ℂ, D.eigenPart V p = ⊤ := by
 ```
-<sub>`frag:1455bc7b` · L508–515 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`eigenPart`](21-eigenPart.md#frag-672d1110)</sub>
+<sub>`frag:1455bc7b` · L508–515 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`eigenPart`](21-eigenPart.md#frag-672d1110)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +123,7 @@ end New
 
 end
 ```
-<sub>`frag:57eb89d6` · L517–540 · uses [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsSplitOffLevel`](05-IsSplitOffLevel.md#frag-e2d81b5e), [`IsUnitary`](../../../../Lib/Adelic/Hecke/ClassSums.lean/29-IsUnitary.md#frag-ed12ff7c), [`inner_formRep`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/23-inner_formRep-and-1-more.md#frag-51b81b11) +5 more</sub>
+<sub>`frag:57eb89d6` · L517–540 · uses [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsSplitOffLevel`](05-IsSplitOffLevel.md#frag-e2d81b5e), [`IsUnitary`](../../../../Lib/Adelic/Hecke/ClassSums.lean/29-IsUnitary.md#frag-ed12ff7c), [`inner_formRep`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/23-inner_formRep-and-1-more.md#frag-51b81b11) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

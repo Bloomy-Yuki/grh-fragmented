@@ -38,7 +38,9 @@ content_hash: dc073a01bed1
 **Depends on:**
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`, `ω`, `dataInner`, `vacElem`, `finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`projOn`, `projReal`, `integrated`, `finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`finMultiplier`](../FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`map_eq_zero_of_map_integrated_eq_zero`](38-map_eq_zero_of_map_integrated_eq_zero.md#frag-80fc0a7b)
@@ -82,7 +84,7 @@ invertible matrix. -/
     (hf_fix : V.projOn S f = f) :
     V.projOn S (V.ω g f) = (finMultiplier g⁻¹)⁻¹ • f := by
 ```
-<sub>`frag:2793d33c` · L726–733 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600), [`ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`finMultiplier`](../FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841)</sub>
+<sub>`frag:2793d33c` · L726–733 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600), [`ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`finMultiplier`](../FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -137,7 +139,7 @@ TODO(agent): one line saying what this block is.
         (V.finHeisenbergOp y (V.projOn S (V.ω (1, g) V.vacElem)))
   simp_all [finHeisenbergOp, realVac, finVec]
 ```
-<sub>`frag:e4ce8864` · L735–769 · uses [`map_eq_zero_of_map_integrated_eq_zero`](38-map_eq_zero_of_map_integrated_eq_zero.md#frag-80fc0a7b), [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600), [`ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`finMultiplier`](../FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`evalAt_apply`](../../../Adelic/Adeles/Basic.lean/09-evalAt_apply.md#frag-97aeba03), [`dataInner`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34) +18 more</sub>
+<sub>`frag:e4ce8864` · L735–769 · uses [`map_eq_zero_of_map_integrated_eq_zero`](38-map_eq_zero_of_map_integrated_eq_zero.md#frag-80fc0a7b), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`finMultiplier`](../FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) +20 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

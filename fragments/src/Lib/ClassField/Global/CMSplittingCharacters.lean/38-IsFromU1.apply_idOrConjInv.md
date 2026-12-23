@@ -45,7 +45,10 @@ content_hash: 6afc56d273ec
 - [`idOrConjInv_false`, `idOrConjInv_true`](32-idOrConjInv_true-and-5-more.md#frag-ca14282f)
 - [`artinMap_star`](33-artinMap_star.md#frag-b4678491)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_tame_relations`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/30-exists_tame_relations.md#frag-7c3d1274) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`exists_mem_inertiaAbove_twist_eq`](../../../../New/Congruences/Selmer/GeneralTheorem.lean/09-exists_mem_inertiaAbove_twist_eq.md#frag-16c566b3) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
+- [`IsTiedPrimes.universalChar_eq_one_add_X`](../../../../New/Congruences/Selmer/OneSystem.lean/05-IsTiedPrimes.universalChar_eq_one_add_X.md#frag-a4e458d3) · `src/New/Congruences/Selmer/OneSystem.lean`
 <!-- /frag:links -->
 
 <a id="frag-14ca1e71"></a>

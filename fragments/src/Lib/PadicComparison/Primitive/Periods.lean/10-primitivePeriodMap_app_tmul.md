@@ -40,7 +40,9 @@ content_hash: 0e51bc3cda1f
 - [`wittLocConst`](04-wittLocConst.md#frag-0dd5adb7)
 - [`genericTest`](../../HodgeTate/GenericFibre.lean/22-genericTest.md#frag-618015bf) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`primitivePeriodMap`, `wittToPeriodAlg`](09-wittToPeriodAlg-and-1-more.md#frag-3dba3cb7)
+- [`asModules`, `tensorWith`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`periodAlg`](../../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-92b22a1b) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`locConstToTilt`](../PeriodCoefficients.lean/18-locConstToTilt.md#frag-919855b2) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`adicMap_algebraMap`](../../../General/Algebra/AdicCompletion.lean/18-evala_adicMap-and-1-more.md#frag-a36fde86) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -70,7 +72,7 @@ lemma primitivePeriodMap_app_tmul (c : PadicTest) (a : K)
   refine congrArg (fun y ↦ θ.hom.app c (a ⊗ₜ y)) ((adicMap_algebraMap ..).trans (congrArg _ ?_))
   exact congrArg₂ (tmul _) (mul_one 1) (ext fun _ ↦ one_smul OFlat _)
 ```
-<sub>`frag:28aec163` · L161–171 · uses [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`wittLocConst`](04-wittLocConst.md#frag-0dd5adb7), [`genericTest`](../../HodgeTate/GenericFibre.lean/22-genericTest.md#frag-618015bf), [`primitivePeriodMap`](09-wittToPeriodAlg-and-1-more.md#frag-3dba3cb7), [`wittToPeriodAlg`](09-wittToPeriodAlg-and-1-more.md#frag-0e950cb1), [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f), [`locConstToTilt`](../PeriodCoefficients.lean/18-locConstToTilt.md#frag-919855b2), [`adicMap_algebraMap`](../../../General/Algebra/AdicCompletion.lean/18-evala_adicMap-and-1-more.md#frag-a36fde86) +1 more</sub>
+<sub>`frag:28aec163` · L161–171 · uses [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`wittLocConst`](04-wittLocConst.md#frag-0dd5adb7), [`genericTest`](../../HodgeTate/GenericFibre.lean/22-genericTest.md#frag-618015bf), [`primitivePeriodMap`](09-wittToPeriodAlg-and-1-more.md#frag-3dba3cb7), [`asModules`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da), [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f), [`periodAlg`](../../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-92b22a1b), [`tensorWith`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

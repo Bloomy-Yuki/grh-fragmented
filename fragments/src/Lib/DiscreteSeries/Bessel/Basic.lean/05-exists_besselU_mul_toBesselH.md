@@ -39,6 +39,7 @@ content_hash: a72936b96a27
 - [`TraceOne`](../../../General/Measure/QuadricDisintegration.lean/02-TraceOne-and-1-more.md#frag-e9f2eb3b) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`toBesselH`](02-toBesselH.md#frag-2923d17c)
 - [`_root_.New.mem_besselS`](../../Bruhat/FloorMeasures.lean/13-_root_.New.mem_besselS.md#frag-26efae7c) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
@@ -79,7 +80,7 @@ lemma exists_besselU_mul_toBesselH [TraceOne A] [IsHermitianUnit (𝔰.middleGra
   obtain ⟨g, rfl⟩ := exists_eq_toBesselH hh hN
   exact ⟨u, hu, g, rfl⟩
 ```
-<sub>`frag:8887ec03` · L117–128 · uses [`TraceOne`](../../../General/Measure/QuadricDisintegration.lean/02-TraceOne-and-1-more.md#frag-e9f2eb3b), [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`toBesselH`](02-toBesselH.md#frag-2923d17c), [`_root_.New.mem_besselS`](../../Bruhat/FloorMeasures.lean/13-_root_.New.mem_besselS.md#frag-26efae7c), [`exists_eq_toBesselH`](04-exists_eq_toBesselH.md#frag-2b10304c)</sub>
+<sub>`frag:8887ec03` · L117–128 · uses [`TraceOne`](../../../General/Measure/QuadricDisintegration.lean/02-TraceOne-and-1-more.md#frag-e9f2eb3b), [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`toBesselH`](02-toBesselH.md#frag-2923d17c), [`_root_.New.mem_besselS`](../../Bruhat/FloorMeasures.lean/13-_root_.New.mem_besselS.md#frag-26efae7c), [`exists_eq_toBesselH`](04-exists_eq_toBesselH.md#frag-2b10304c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

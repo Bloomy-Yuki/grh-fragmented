@@ -40,6 +40,7 @@ content_hash: 8d3aeb999392
 - [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`exists_isPlaceOver_of_val_ne_one`](../../Places/ValuationSubrings.lean/19-exists_isPlaceOver_of_val_ne_one.md#frag-edb6ab54) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
+- [`ordRat_smul`](../../Places/DecompositionCompletion.lean/32-ordRat_smul.md#frag-70621e6a) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 
 **Used by:**
 - [`IsLargeLevel.dirichlet_fixedSUnits`](26-IsLargeLevel.dirichlet_fixedSUnits.md#frag-b3fdac25)
@@ -63,7 +64,7 @@ lemma ordRat_inv_smul {B : ValuationSubring Ω} (hB : B.valuation N < 1) (g : G)
   obtain ⟨v, hv⟩ := exists_isPlaceOver_of_val_ne_one K out hB.ne
   simp [← hv.ordRat_smul g]
 ```
-<sub>`frag:380fed9a` · L605–612 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`exists_isPlaceOver_of_val_ne_one`](../../Places/ValuationSubrings.lean/19-exists_isPlaceOver_of_val_ne_one.md#frag-edb6ab54)</sub>
+<sub>`frag:380fed9a` · L605–612 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`exists_isPlaceOver_of_val_ne_one`](../../Places/ValuationSubrings.lean/19-exists_isPlaceOver_of_val_ne_one.md#frag-edb6ab54), [`ordRat_smul`](../../Places/DecompositionCompletion.lean/32-ordRat_smul.md#frag-70621e6a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

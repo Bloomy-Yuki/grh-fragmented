@@ -41,6 +41,7 @@ content_hash: 7d8bf05f3eca
 - [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`eventually_tensorAction_eq`](03-eventually_tensorAction_eq.md#frag-30026729)
 - [`le_of_fixed_mem_of_saturated`](09-le_of_fixed_mem_of_saturated.md#frag-0297f288)
+- [`IsAdmissible.exists_basis`](10-IsAdmissible.exists_basis.md#frag-13a5cd61)
 
 **Used by:**
 - [`IsAdmissible.of_pairing`](27-IsAdmissible.of_pairing.md#frag-f3835dc8)
@@ -126,7 +127,7 @@ TODO(agent): one line saying what this block is.
     le_of_fixed_mem_of_saturated hF h_sat h_stable h_fixed
   exact top_unique ((map_le_map_iff_of_injective Θ_inj ⊤ _).mp h_le)
 ```
-<sub>`frag:c18e68da` · L275–311 · uses [`fixedPeriods`](../Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-2faa8575), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`tensorAction`](../Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-d801845b), [`eventually_tensorAction_eq`](03-eventually_tensorAction_eq.md#frag-30026729), [`le_of_fixed_mem_of_saturated`](09-le_of_fixed_mem_of_saturated.md#frag-0297f288)</sub>
+<sub>`frag:c18e68da` · L275–311 · uses [`fixedPeriods`](../Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-2faa8575), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`tensorAction`](../Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-d801845b), [`eventually_tensorAction_eq`](03-eventually_tensorAction_eq.md#frag-30026729), [`le_of_fixed_mem_of_saturated`](09-le_of_fixed_mem_of_saturated.md#frag-0297f288), [`IsAdmissible.exists_basis`](10-IsAdmissible.exists_basis.md#frag-13a5cd61)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

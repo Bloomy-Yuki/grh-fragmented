@@ -38,6 +38,9 @@ content_hash: de4ec408c9b2
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`boxSet_eq`](21-boxSet_eq-and-3-more.md#frag-f2699727)
 
 **Used by:**
@@ -60,7 +63,7 @@ lemma mul_le_mconv_boxSet (σ θ : Measure T.G) [SFinite θ] :
   grw [← prod_prod, mconv, ← le_map_apply (by fun_prop), boxSet_eq]
   exact measure_mono fun z ⟨hz₁, hz₂⟩ ↦ mul_mem hz₁ hz₂
 ```
-<sub>`frag:243abaf4` · L983–988 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`boxSet_eq`](21-boxSet_eq-and-3-more.md#frag-f2699727)</sub>
+<sub>`frag:243abaf4` · L983–988 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`boxSet_eq`](21-boxSet_eq-and-3-more.md#frag-f2699727)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

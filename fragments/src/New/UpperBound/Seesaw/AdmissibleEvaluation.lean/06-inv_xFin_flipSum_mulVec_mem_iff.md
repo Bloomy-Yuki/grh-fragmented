@@ -37,6 +37,7 @@ content_hash: e91571e9d4b4
 **Source:** [`src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean` L153–162](../../../../../../src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean#L153-L162) · **File overview:** [AdmissibleEvaluation.lean](README.md)
 
 **Depends on:**
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`_root_.New.stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
@@ -70,7 +71,7 @@ lemma inv_xFin_flipSum_mulVec_mem_iff (y : ι ⊕ ι'' → 𝔸f E) :
   simp only [inv_xFin_flipSum, fromBlocks_mulVec, mem_stdLattice, Sum.forall, Sum.elim_inl,
     Sum.elim_inr, zero_mulVec, add_zero, zero_add, smul_mulVec, mulVec_smul]
 ```
-<sub>`frag:48ca45d8` · L153–162 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`_root_.New.stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`xFin`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`flipScale`](03-flipScale.md#frag-250e7f7f), [`inv_xFin_flipSum`](05-inv_xFin_flipSum.md#frag-d80f48ed), [`mem_stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/14-isOpen_stdLattice-and-2-more.md#frag-9a8bb12b)</sub>
+<sub>`frag:48ca45d8` · L153–162 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`_root_.New.stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`xFin`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`flipScale`](03-flipScale.md#frag-250e7f7f), [`inv_xFin_flipSum`](05-inv_xFin_flipSum.md#frag-d80f48ed), [`mem_stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/14-isOpen_stdLattice-and-2-more.md#frag-9a8bb12b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

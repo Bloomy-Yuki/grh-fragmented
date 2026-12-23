@@ -37,8 +37,8 @@ content_hash: d93a5fbfb5a9
 
 **Depends on:**
 - [`IsChar`, `finMean`](02-finMean-and-5-more.md#frag-630a779a)
-- [`IsChar.comp`](09-isChar_zero-and-6-more.md#frag-a3b8b159)
-- [`isChar_monoidHom`](07-IsChar.mul-and-1-more.md#frag-c7f52091)
+- [`IsChar.comp`, `IsChar.exists_finMean_eq_natCast`](09-isChar_zero-and-6-more.md#frag-a3b8b159)
+- [`isChar_monoidHom`, `IsChar.mul`](07-IsChar.mul-and-1-more.md#frag-c7f52091)
 - [`finMean_equiv`](05-finMean_eq-and-6-more.md#frag-5b0faccb)
 - [`sum_finMean_mul_addChar`](10-sum_finMean_mul_addChar.md#frag-f2e6d2dc)
 
@@ -101,7 +101,7 @@ TODO(agent): one line saying what this block is.
         finMean (fun x ↦ χ x.toMul * l (-x)) * l (.ofMul ⟨u, hu⟩) := by simp [hm]
     _ = χ u := sum_finMean_mul_addChar (fun x : Additive (zpowers g) ↦ χ x.toMul) (.ofMul ⟨u, hu⟩)
 ```
-<sub>`frag:585ac130` · L288–305 · uses [`finMean`](02-finMean-and-5-more.md#frag-a5112aef), [`IsChar`](02-finMean-and-5-more.md#frag-630a779a), [`IsChar.comp`](09-isChar_zero-and-6-more.md#frag-a3b8b159), [`isChar_monoidHom`](07-IsChar.mul-and-1-more.md#frag-c7f52091), [`finMean_equiv`](05-finMean_eq-and-6-more.md#frag-5b0faccb), [`sum_finMean_mul_addChar`](10-sum_finMean_mul_addChar.md#frag-f2e6d2dc)</sub>
+<sub>`frag:585ac130` · L288–305 · uses [`finMean`](02-finMean-and-5-more.md#frag-a5112aef), [`IsChar`](02-finMean-and-5-more.md#frag-630a779a), [`IsChar.comp`](09-isChar_zero-and-6-more.md#frag-a3b8b159), [`isChar_monoidHom`](07-IsChar.mul-and-1-more.md#frag-c7f52091), [`IsChar.mul`](07-IsChar.mul-and-1-more.md#frag-9faebf1a), [`finMean_equiv`](05-finMean_eq-and-6-more.md#frag-5b0faccb), [`sum_finMean_mul_addChar`](10-sum_finMean_mul_addChar.md#frag-f2e6d2dc), [`IsChar.exists_finMean_eq_natCast`](09-isChar_zero-and-6-more.md#frag-afaf9986)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

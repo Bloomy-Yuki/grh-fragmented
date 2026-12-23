@@ -39,6 +39,8 @@ content_hash: 42d349c35700
 **Depends on:**
 - [`IsCentralProj`](../../../../Lib/General/Groups/CharacterTheory.lean/20-IsCentralProj.md#frag-959ae135) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`goodIdempotentAbove`](11-goodIdempotentAbove.md#frag-1505a918)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`isCentralProj_sum_tupleIdem`](../../../../Lib/LocalGL/Green/LabelCharacters.lean/19-isCentralProj_tupleIdem-and-2-more.md#frag-d9c56365) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 
 **Used by:**
@@ -60,7 +62,7 @@ lemma isCentralProj_goodIdempotentAbove (i : Fin 2) : IsCentralProj (D.goodIdemp
   classical
   exact isCentralProj_sum_tupleIdem
 ```
-<sub>`frag:ce3455b0` · L207–211 · uses [`IsCentralProj`](../../../../Lib/General/Groups/CharacterTheory.lean/20-IsCentralProj.md#frag-959ae135), [`goodIdempotentAbove`](11-goodIdempotentAbove.md#frag-1505a918), [`isCentralProj_sum_tupleIdem`](../../../../Lib/LocalGL/Green/LabelCharacters.lean/19-isCentralProj_tupleIdem-and-2-more.md#frag-d9c56365)</sub>
+<sub>`frag:ce3455b0` · L207–211 · uses [`IsCentralProj`](../../../../Lib/General/Groups/CharacterTheory.lean/20-IsCentralProj.md#frag-959ae135), [`goodIdempotentAbove`](11-goodIdempotentAbove.md#frag-1505a918), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`isCentralProj_sum_tupleIdem`](../../../../Lib/LocalGL/Green/LabelCharacters.lean/19-isCentralProj_tupleIdem-and-2-more.md#frag-d9c56365)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

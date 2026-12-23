@@ -38,6 +38,7 @@ content_hash: ae6e9849c6ca
 
 **Depends on:**
 - [`stringReversal`, `mapDegree`, `nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
 - [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -49,11 +50,14 @@ content_hash: ae6e9849c6ca
 - [`vecToMatrix`, `matrixToVec`](../../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
 - [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb) · `src/Lib/Weil/Periods/Grading.lean`
+- [`gram_kl`](../../MixedModel/IsotropicSplitting.lean/18-gram_kl-and-1-more.md#frag-8b0e636f) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`homAtPoint`](../../DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-e2263a63) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`lAdelic`](../../MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`New.Seesaw.x_inv_mulVec_matrixToVec`](02-New.Seesaw.x_inv_mulVec_matrixToVec-and-1-more.md#frag-16b5d7c8)
 - [`constTerm_out`](19-constTerm_out.md#frag-30ebfa50)
 - [`constTerm_eq_theta_zeroTerm`](16-constTerm_eq_theta_zeroTerm.md#frag-6aac0ed5)
 - [`homHeisenbergOp`](../../DualPair/WeilAction.lean/39-homHeisenbergOp.md#frag-f7046f21) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`slice`](../../MixedModel/ZeroTerm.lean/06-slice.md#frag-90eda251) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 
 **Used by:**
 - [`hasSum_constTerm_out`](23-hasSum_constTerm_out.md#frag-ca0cbd4d)
@@ -85,7 +89,7 @@ lemma exists_equiv_constTerm_eq_theta_slice (hd : ∀ b : ι', d (Y'.stringRever
       ∀ (f : 𝒮 (V.hom V')) (a : {r // 0 < Y.mapDegree d r} → E),
         Y.constTerm d f (e a).out = U.θ (D.slice (toAdele ∘ a) f) := by
 ```
-<sub>`frag:e647a590` · L520–534 · uses [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) +2 more</sub>
+<sub>`frag:e647a590` · L520–534 · uses [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -142,7 +146,7 @@ TODO(agent): one line saying what this block is.
       rw [constTerm_eq_theta_zeroTerm D hD, homHeisenbergOp, h_point, slice,
         ContinuousLinearMap.comp_apply]
 ```
-<sub>`frag:841024fe` · L536–572 · uses [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6), [`J_inv_mul_k_mul_eq_diagonal`](15-J_inv_mul_k_mul_eq_diagonal.md#frag-347f54ee), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`vecToMatrix`](../../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb) +8 more</sub>
+<sub>`frag:841024fe` · L536–572 · uses [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`J_inv_mul_k_mul_eq_diagonal`](15-J_inv_mul_k_mul_eq_diagonal.md#frag-347f54ee), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`vecToMatrix`](../../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,6 +40,8 @@ content_hash: b20d6cf07e2f
 - [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`_root_.New.GalRep`, `IsFiniteTypeAt`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ClosurePlace`, `Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
@@ -52,6 +54,8 @@ content_hash: b20d6cf07e2f
 - [`exists_isFrob`](../../../../Lib/ClassField/Places/DecompositionCompletion.lean/28-exists_isFrob.md#frag-0cf15049) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`tame_inertia`](../../../../Lib/ClassField/Local/ArtinMap.lean/36-tame_inertia.md#frag-db46ab2a) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`CoeffRing.eventually_mem`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/15-CoeffRing.eventually_mem.md#frag-5ea97897) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
+- [`New.Selmer.IsLatticeIn.span_range_eq_top_of_map_pow_eq_map_conj`](../../../../Lib/GaloisRep/Pseudocharacter/Pseudorepresentations.lean/07-New.Selmer.IsLatticeIn.span_range_eq_top_of_map_pow_eq_map_c.md#frag-c54b1cb8) · `src/Lib/GaloisRep/Pseudocharacter/Pseudorepresentations.lean`
+- [`IsFrob.cyclotomicChar_eq`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/15-IsFrob.cyclotomicChar_eq.md#frag-1073615c) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`q_eq_levelPrime`](../../../Derivatives/Field/ChosenPlaces.lean/05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-c0e96e76) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 
 **Used by:**
@@ -88,7 +92,7 @@ lemma eventually_span_eq_top_and_exists_scalar_of_tame_pair {R : GalRep ℓ D.E 
       ∃ (g : AbsGal D) (m : Fin 2) (α : ↑𝒪),
         (cyclotomicChar Ω ℓ g).val = D.levelPrime m ^ card r ∧ u g = α • 1 := by
 ```
-<sub>`frag:b5335384` · L527–546 · uses [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`IsFiniteTypeAt`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-0467cd5e), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) +6 more</sub>
+<sub>`frag:b5335384` · L527–546 · uses [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../../../../Lib/ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +123,7 @@ TODO(agent): one line saying what this block is.
   refine ⟨h_span, φ ^ card r, l, α, ?_, by rwa [inv_inv] at hα⟩
   simp [hφ.cyclotomicChar_eq ℓ h_val, D.q_eq_levelPrime hlw]
 ```
-<sub>`frag:f2d4b329` · L548–558 · uses [`exists_isFrob`](../../../../Lib/ClassField/Places/DecompositionCompletion.lean/28-exists_isFrob.md#frag-0cf15049), [`AbsGal`](../SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`tame_inertia`](../../../../Lib/ClassField/Local/ArtinMap.lean/36-tame_inertia.md#frag-db46ab2a), [`CoeffRing.eventually_mem`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/15-CoeffRing.eventually_mem.md#frag-5ea97897), [`q_eq_levelPrime`](../../../Derivatives/Field/ChosenPlaces.lean/05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-c0e96e76)</sub>
+<sub>`frag:f2d4b329` · L548–558 · uses [`exists_isFrob`](../../../../Lib/ClassField/Places/DecompositionCompletion.lean/28-exists_isFrob.md#frag-0cf15049), [`AbsGal`](../SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`tame_inertia`](../../../../Lib/ClassField/Local/ArtinMap.lean/36-tame_inertia.md#frag-db46ab2a), [`CoeffRing.eventually_mem`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/15-CoeffRing.eventually_mem.md#frag-5ea97897), [`New.Selmer.IsLatticeIn.span_range_eq_top_of_map_pow_eq_map_conj`](../../../../Lib/GaloisRep/Pseudocharacter/Pseudorepresentations.lean/07-New.Selmer.IsLatticeIn.span_range_eq_top_of_map_pow_eq_map_c.md#frag-c54b1cb8) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

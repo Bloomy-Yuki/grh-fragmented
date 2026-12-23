@@ -36,15 +36,18 @@ content_hash: 80ed31f9cae7
 **Source:** [`src/Lib/Weil/MixedModel/TargetZeroTerm.lean` L70–91](../../../../../../src/Lib/Weil/MixedModel/TargetZeroTerm.lean#L70-L91) · **File overview:** [TargetZeroTerm.lean](README.md)
 
 **Depends on:**
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`homTarget`](../../DualPair/MixedModel.lean/05-homTarget.md#frag-f0a1b357) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`adaptedTargetBasis`](02-adaptedTargetBasis.md#frag-e4f49095)
 - [`lAdelic`, `kAdelic`, `iAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`frameAt`](../IsotropicSplitting.lean/50-frameAt.md#frag-769a164e) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`New.map_kronecker`](../../DualPair/Kronecker.lean/04-New.map_kronecker.md#frag-3637ba3f) · `src/Lib/Weil/DualPair/Kronecker.lean`
 - [`dualFrame`](../../DualPair/MixedModel.lean/02-dualFrame.md#frag-70a121db) · `src/Lib/Weil/DualPair/MixedModel.lean`
-- [`frameAt`](../IsotropicSplitting.lean/50-frameAt.md#frag-769a164e) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`homTarget_kAdelic`, `homTarget_iAdelic`](../../DualPair/MixedModel.lean/08-homSource_kAdelic-and-4-more.md#frag-cb06baa2) · `src/Lib/Weil/DualPair/MixedModel.lean`
 
 **Used by:**
 - [`isAdapted_homTarget`](04-isAdapted_homTarget.md#frag-bfda45fe)
@@ -68,7 +71,7 @@ lemma frameAt_homTarget :
     (X.homTarget W).frameAt 1 (adaptedTargetBasis W) =
       ((X.lAdelic ⊗ₖ stdForm E s).fromCols (X.kAdelic ⊗ₖ 1)).fromCols (X.iAdelic ⊗ₖ 1) := by
 ```
-<sub>`frag:3e1f5b2a` · L70–77 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`homTarget`](../../DualPair/MixedModel.lean/05-homTarget.md#frag-f0a1b357), [`adaptedTargetBasis`](02-adaptedTargetBasis.md#frag-e4f49095), [`lAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`kAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`iAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed)</sub>
+<sub>`frag:3e1f5b2a` · L70–77 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`homTarget`](../../DualPair/MixedModel.lean/05-homTarget.md#frag-f0a1b357), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`adaptedTargetBasis`](02-adaptedTargetBasis.md#frag-e4f49095), [`lAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`kAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +104,7 @@ TODO(agent): one line saying what this block is.
     Units.inv_mul]
   simp
 ```
-<sub>`frag:c695a8fa` · L79–91 · uses [`homTarget`](../../DualPair/MixedModel.lean/05-homTarget.md#frag-f0a1b357), [`lAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`New.map_kronecker`](../../DualPair/Kronecker.lean/04-New.map_kronecker.md#frag-3637ba3f), [`adaptedTargetBasis`](02-adaptedTargetBasis.md#frag-e4f49095), [`dualFrame`](../../DualPair/MixedModel.lean/02-dualFrame.md#frag-70a121db), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`frameAt`](../IsotropicSplitting.lean/50-frameAt.md#frag-769a164e)</sub>
+<sub>`frag:c695a8fa` · L79–91 · uses [`homTarget`](../../DualPair/MixedModel.lean/05-homTarget.md#frag-f0a1b357), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`lAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`New.map_kronecker`](../../DualPair/Kronecker.lean/04-New.map_kronecker.md#frag-3637ba3f), [`adaptedTargetBasis`](02-adaptedTargetBasis.md#frag-e4f49095), [`dualFrame`](../../DualPair/MixedModel.lean/02-dualFrame.md#frag-70a121db) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

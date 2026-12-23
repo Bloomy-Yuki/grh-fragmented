@@ -51,6 +51,7 @@ content_hash: b4a82621c309
 - [`isCompact_Ô`](../../Adelic/Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-3b5e70ed) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`volume_Ô`](../../Adelic/Adeles/AdditiveCharacter.lean/10-volume_O.md#frag-94d25858) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`coe_stdLattice`](12-coe_stdLattice.md#frag-a8b99b7e)
+- [`IsCompact.integrableOn`](../../General/Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-e86fd25b) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
 - [`lintegral_gauss_sum_le_idealZeta`](18-lintegral_gauss_sum_le_idealZeta.md#frag-ed7217ef)
@@ -144,7 +145,7 @@ TODO(agent): one line saying what this block is.
       _ = _ := by simp [Kn, L, coe_stdLattice, ← pi_inter_distrib, volume_pi_pi, mul_pow]
   grw [h_sq, ← mul_pow, ← mul_assoc, vol_K, ← sq, pow_right_comm]
 ```
-<sub>`frag:77e0223a` · L337–384 · uses [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`characterKernel`](13-characterKernel.md#frag-75133028), [`isOpen_characterKernel`](14-isOpen_characterKernel.md#frag-3e0b9923), [`continuous_ψf`](../../Adelic/Adeles/StrongApproximation.lean/10-isOfFinOrder_-f-and-4-more.md#frag-7a4f5196), [`ψf_inv_two_mul_add_star`](../../Adelic/Adeles/StrongApproximation.lean/20-f_inv_two_mul_add_star-and-1-more.md#frag-8de53107), [`setIntegral_add_left_eq_self_of_mem`](../../General/Measure/HaarNormalisation.lean/03-setIntegral_add_left_eq_self_of_mem.md#frag-d802b39e), [`smul_mem_stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/16-_root_.New.latticeMeasure_stdLattice-and-3-more.md#frag-99db5864), [`star_mem_Ô`](../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2) +8 more</sub>
+<sub>`frag:77e0223a` · L337–384 · uses [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`characterKernel`](13-characterKernel.md#frag-75133028), [`isOpen_characterKernel`](14-isOpen_characterKernel.md#frag-3e0b9923), [`continuous_ψf`](../../Adelic/Adeles/StrongApproximation.lean/10-isOfFinOrder_-f-and-4-more.md#frag-7a4f5196), [`ψf_inv_two_mul_add_star`](../../Adelic/Adeles/StrongApproximation.lean/20-f_inv_two_mul_add_star-and-1-more.md#frag-8de53107), [`setIntegral_add_left_eq_self_of_mem`](../../General/Measure/HaarNormalisation.lean/03-setIntegral_add_left_eq_self_of_mem.md#frag-d802b39e), [`smul_mem_stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/16-_root_.New.latticeMeasure_stdLattice-and-3-more.md#frag-99db5864), [`star_mem_Ô`](../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

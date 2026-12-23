@@ -40,6 +40,7 @@ content_hash: a0eaca38b145
 - [`valRingBelow`](../../Places/GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`localFieldOf`](../../../PadicHodge/Crystalline/Basic.lean/19-localFieldOf.md#frag-662c297b) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
+- [`OverGp`](../../../PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsLocalGalois.of_finite`](../../Places/LocalFields.lean/19-IsLocalGalois.of_finite-and-1-more.md#frag-0fde9505) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`isUniformiser_ell`](../../Places/TameInertia.lean/16-isUniformiser_ell-and-2-more.md#frag-ece24975) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`isLocalGalois_padic`](../../Places/DecompositionCompletion.lean/05-isLocalGalois_padic.md#frag-612e3d0a) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
@@ -68,7 +69,7 @@ lemma Period.card_quotient_span_localFieldOf :
   simp [(of_finite ⟨𝒥.toGp.range, 𝒥.isOpen_range.out⟩).card_quotient,
     isUniformiser_ell.card_quotient_span_eq_pow isLocalGalois_padic 1, residueCard_padic]
 ```
-<sub>`frag:b1fe21a4` · L713–721 · uses [`valRingBelow`](../../Places/GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1), [`localFieldOf`](../../../PadicHodge/Crystalline/Basic.lean/19-localFieldOf.md#frag-662c297b), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`IsLocalGalois.of_finite`](../../Places/LocalFields.lean/19-IsLocalGalois.of_finite-and-1-more.md#frag-0fde9505), [`isUniformiser_ell`](../../Places/TameInertia.lean/16-isUniformiser_ell-and-2-more.md#frag-ece24975), [`isLocalGalois_padic`](../../Places/DecompositionCompletion.lean/05-isLocalGalois_padic.md#frag-612e3d0a), [`Selmer.residueCard_padic`](../../Places/DecompositionCompletion.lean/04-Selmer.residueCard_padic.md#frag-6c828208)</sub>
+<sub>`frag:b1fe21a4` · L713–721 · uses [`valRingBelow`](../../Places/GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1), [`localFieldOf`](../../../PadicHodge/Crystalline/Basic.lean/19-localFieldOf.md#frag-662c297b), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`OverGp`](../../../PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`IsLocalGalois.of_finite`](../../Places/LocalFields.lean/19-IsLocalGalois.of_finite-and-1-more.md#frag-0fde9505), [`isUniformiser_ell`](../../Places/TameInertia.lean/16-isUniformiser_ell-and-2-more.md#frag-ece24975), [`isLocalGalois_padic`](../../Places/DecompositionCompletion.lean/05-isLocalGalois_padic.md#frag-612e3d0a), [`Selmer.residueCard_padic`](../../Places/DecompositionCompletion.lean/04-Selmer.residueCard_padic.md#frag-6c828208)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

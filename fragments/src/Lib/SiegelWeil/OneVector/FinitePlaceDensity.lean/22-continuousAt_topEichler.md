@@ -37,8 +37,9 @@ content_hash: f92dab9002c0
 **Source:** [`src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean` L423–432](../../../../../../src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean#L423-L432) · **File overview:** [FinitePlaceDensity.lean](README.md)
 
 **Depends on:**
-- [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.BesselIndex`, `Shape.top`, `Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.besselFrame`, `Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`topEichler`](18-topEichler.md#frag-365e0f57)
 - [`isClosedEmbedding_unitary_coe`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/40-isClosedEmbedding_unitary_coe-and-1-more.md#frag-64d63d6c) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`coe_topEichler`](19-coe_topEichler-and-1-more.md#frag-24ebf359)
@@ -68,7 +69,7 @@ lemma continuousAt_topEichler (h_inv : ContinuousAt inverse (e (𝔰.besselFrame
 
 end Eichler
 ```
-<sub>`frag:92124f13` · L423–432 · uses [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`topEichler`](18-topEichler.md#frag-365e0f57), [`isClosedEmbedding_unitary_coe`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/40-isClosedEmbedding_unitary_coe-and-1-more.md#frag-64d63d6c), [`coe_topEichler`](19-coe_topEichler-and-1-more.md#frag-24ebf359), [`topEichlerMatrix`](16-topEichlerMatrix.md#frag-92845f0b)</sub>
+<sub>`frag:92124f13` · L423–432 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`topEichler`](18-topEichler.md#frag-365e0f57), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`isClosedEmbedding_unitary_coe`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/40-isClosedEmbedding_unitary_coe-and-1-more.md#frag-64d63d6c) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

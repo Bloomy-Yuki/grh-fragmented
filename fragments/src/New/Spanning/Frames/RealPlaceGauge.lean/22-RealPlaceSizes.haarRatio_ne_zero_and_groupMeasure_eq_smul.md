@@ -38,6 +38,7 @@ content_hash: 158aa0d44d6a
 
 **Depends on:**
 - [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`RealPlaceSizes.haarRatio`](14-RealPlaceSizes.haarRatio.md#frag-fca3c605)
 - [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d)
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -80,7 +81,7 @@ lemma RealPlaceSizes.haarRatio_ne_zero_and_groupMeasure_eq_smul (hF : RealPlaceS
         hF.haarRatio * ∫⁻ g : 𝔰.G₁, f g ∂besselQuotMeasure) ∧
     ENNReal.ofReal (volU 𝔰.k / volU 𝔰.r) * hF.haarRatio ≤ 1 := by
 ```
-<sub>`frag:d6eae4b3` · L586–599 · uses [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b), [`RealPlaceSizes.haarRatio`](14-RealPlaceSizes.haarRatio.md#frag-fca3c605), [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005), [`volU`](../../../../Lib/DiscreteSeries/Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-19d58a2e), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) +1 more</sub>
+<sub>`frag:d6eae4b3` · L586–599 · uses [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`RealPlaceSizes.haarRatio`](14-RealPlaceSizes.haarRatio.md#frag-fca3c605), [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005), [`volU`](../../../../Lib/DiscreteSeries/Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-19d58a2e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +115,7 @@ TODO(agent): one line saying what this block is.
         rw [← ofReal_mul (div_pos hk hr).le, div_mul_div_cancel₀ hr.ne', div_self hk.ne',
           ofReal_one]
 ```
-<sub>`frag:153c5db7` · L601–614 · uses [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d), [`RealPlaceSizes.haarRatio`](14-RealPlaceSizes.haarRatio.md#frag-fca3c605), [`RealPlaceSizes.groupMeasure_eq_haarRatio_smul`](19-RealPlaceSizes.groupMeasure_eq_haarRatio_smul.md#frag-7e34a64f), [`partialGroupMeasure_ne_zero`](../Levels.lean/27-partialGroupMeasure_ne_zero.md#frag-c2d3539d), [`RealPlaceSizes.haarRatio_le`](20-RealPlaceSizes.haarRatio_le.md#frag-a8be5198), [`RealPlaceSizes.lintegral_quotientMeasureFrom_eq_haarRatio_mul`](21-RealPlaceSizes.lintegral_quotientMeasureFrom_eq_haarRatio_mu.md#frag-8482f578), [`volU`](../../../../Lib/DiscreteSeries/Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-19d58a2e), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) +2 more</sub>
+<sub>`frag:153c5db7` · L601–614 · uses [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d), [`RealPlaceSizes.haarRatio`](14-RealPlaceSizes.haarRatio.md#frag-fca3c605), [`RealPlaceSizes.groupMeasure_eq_haarRatio_smul`](19-RealPlaceSizes.groupMeasure_eq_haarRatio_smul.md#frag-7e34a64f), [`partialGroupMeasure_ne_zero`](../Levels.lean/27-partialGroupMeasure_ne_zero.md#frag-c2d3539d), [`RealPlaceSizes.haarRatio_le`](20-RealPlaceSizes.haarRatio_le.md#frag-a8be5198), [`RealPlaceSizes.lintegral_quotientMeasureFrom_eq_haarRatio_mul`](21-RealPlaceSizes.lintegral_quotientMeasureFrom_eq_haarRatio_mu.md#frag-8482f578), [`volU`](../../../../Lib/DiscreteSeries/Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-19d58a2e), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

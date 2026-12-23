@@ -45,6 +45,7 @@ content_hash: 2a11fb691e8f
 - [`isAppellHumbert_realLattice`](38-isAppellHumbert_realLattice.md#frag-101f667a)
 - [`IsPosRiemann`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`isPosRiemann_fockForm`](04-isPosRiemann_fockForm.md#frag-b71a867b)
+- [`IsAppellHumbert.finrank_sq_eq_relIndex`](../../../Shimura/ComplexTheta/DimensionFormula.lean/21-IsAppellHumbert.finrank_thetaSpace_sq-and-1-more.md#frag-950a0165) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`dualLattice_fockForm_le_realLattice`](39-dualLattice_fockForm_le_realLattice.md#frag-364c359a)
 
 **Used by:**
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
     h_sq.trans (AddSubgroup.relIndex_eq_one.2 (dualLattice_fockForm_le_realLattice h_AH))
   exact (pow_eq_one_iff.1 h_one).resolve_right two_ne_zero
 ```
-<sub>`frag:8d6c1eba` · L659–666 · uses [`ThetaTori.LatticeForm`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`realLattice`](29-realLattice.md#frag-35e72033), [`fockForm`](02-fockForm.md#frag-a3428fec), [`IsAppellHumbert`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`ThetaTori.canonicalMultiplier`](../../../Shimura/ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b), [`isAppellHumbert_realLattice`](38-isAppellHumbert_realLattice.md#frag-101f667a), [`IsPosRiemann`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`isPosRiemann_fockForm`](04-isPosRiemann_fockForm.md#frag-b71a867b) +1 more</sub>
+<sub>`frag:8d6c1eba` · L659–666 · uses [`ThetaTori.LatticeForm`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`realLattice`](29-realLattice.md#frag-35e72033), [`fockForm`](02-fockForm.md#frag-a3428fec), [`IsAppellHumbert`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`ThetaTori.canonicalMultiplier`](../../../Shimura/ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b), [`isAppellHumbert_realLattice`](38-isAppellHumbert_realLattice.md#frag-101f667a), [`IsPosRiemann`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`isPosRiemann_fockForm`](04-isPosRiemann_fockForm.md#frag-b71a867b) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

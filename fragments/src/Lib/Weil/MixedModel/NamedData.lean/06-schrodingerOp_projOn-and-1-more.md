@@ -37,7 +37,9 @@ content_hash: e797afd0e2a2
 
 **Depends on:**
 - [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`schrodingerOp`, `heisenbergCombination`](02-heisenbergCombination-and-1-more.md#frag-2e06c340)
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`projOn`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`projOn_union`](../../Construction/VacuumProjections.lean/35-projOn_union.md#frag-c852f5c8) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 
@@ -71,7 +73,7 @@ lemma schrodingerOp_projOn (f : 𝒮 V) :
     V.schrodingerOp S Ψ (V.projOn S f) = V.schrodingerOp S Ψ f := by
   simp [schrodingerOp, ← projOn_union, heisenbergCombination, Finsupp.sum]
 ```
-<sub>`frag:de82b352` · L142–146 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`projOn`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600), [`projOn_union`](../../Construction/VacuumProjections.lean/35-projOn_union.md#frag-c852f5c8), [`heisenbergCombination`](02-heisenbergCombination-and-1-more.md#frag-0e50733e)</sub>
+<sub>`frag:de82b352` · L142–146 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`projOn`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600), [`projOn_union`](../../Construction/VacuumProjections.lean/35-projOn_union.md#frag-c852f5c8), [`heisenbergCombination`](02-heisenbergCombination-and-1-more.md#frag-0e50733e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +95,7 @@ TODO(agent): one line saying what this block is.
 lemma smul_schrodingerOp (c : ℂ) (f : 𝒮 V) :
   c • V.schrodingerOp S Ψ f = V.schrodingerOp S (c • Ψ) f := by simp
 ```
-<sub>`frag:ae835a24` · L149–150 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340)</sub>
+<sub>`frag:ae835a24` · L149–150 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

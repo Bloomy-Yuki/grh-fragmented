@@ -39,6 +39,7 @@ content_hash: bd884b00f85c
 **Depends on:**
 - [`IsBaseAdapted`, `removePlanes`](04-IsBaseAdapted-and-1-more.md#frag-5d74f69c)
 - [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Exchange.hyperbolicSum`](../IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`comp`](../IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`Matrix.submatrix_conjTranspose_mul_mul`](02-Matrix.submatrix_conjTranspose_mul_mul.md#frag-7d5bb293)
@@ -81,7 +82,7 @@ lemma exists_isBaseAdapted_comp_removePlanes [hD : IsBaseAdapted D] (e : n₁ �
       (A₁.comp (removePlanes q V)).k = D.k.submatrix id e ∧
       (A₁.comp (removePlanes q V)).i = D.i := by
 ```
-<sub>`frag:8632ff05` · L298–310 · uses [`IsBaseAdapted`](04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Exchange.hyperbolicSum`](../IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49), [`comp`](../IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5), [`removePlanes`](04-IsBaseAdapted-and-1-more.md#frag-57662bf2)</sub>
+<sub>`frag:8632ff05` · L298–310 · uses [`IsBaseAdapted`](04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Exchange.hyperbolicSum`](../IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49), [`comp`](../IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5), [`removePlanes`](04-IsBaseAdapted-and-1-more.md#frag-57662bf2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +130,7 @@ TODO(agent): one line saying what this block is.
   simp [← ext_iff, Matrix.mul_apply, ε, A₁, M, removePlanes, splittingOfGram, toCols₁, toCols₂,
     Splitting.comp, Matrix.one_apply]
 ```
-<sub>`frag:86e636a3` · L312–339 · uses [`Exchange.hyperbolicSum`](../IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49), [`Matrix.submatrix_conjTranspose_mul_mul`](02-Matrix.submatrix_conjTranspose_mul_mul.md#frag-7d5bb293), [`gram_eq_hyperbolicSum`](../IsotropicSplitting.lean/36-gram_eq_hyperbolicSum.md#frag-c78683ab), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Exchange.splittingOfGram`](../IsotropicSplitting.lean/16-Exchange.splittingOfGram.md#frag-773c5a14), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`hyperbolicSpace`](../IsotropicSplitting.lean/03-hyperbolicSpace.md#frag-6295ae0f) +8 more</sub>
+<sub>`frag:86e636a3` · L312–339 · uses [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Exchange.hyperbolicSum`](../IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49), [`Matrix.submatrix_conjTranspose_mul_mul`](02-Matrix.submatrix_conjTranspose_mul_mul.md#frag-7d5bb293), [`gram_eq_hyperbolicSum`](../IsotropicSplitting.lean/36-gram_eq_hyperbolicSum.md#frag-c78683ab), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`Exchange.splittingOfGram`](../IsotropicSplitting.lean/16-Exchange.splittingOfGram.md#frag-773c5a14), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

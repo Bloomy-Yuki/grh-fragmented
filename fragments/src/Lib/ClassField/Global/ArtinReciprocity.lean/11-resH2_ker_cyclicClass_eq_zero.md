@@ -49,14 +49,19 @@ content_hash: 8bed71dc9ae1
 - [`ideleAt`, `principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-7f56aaff) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`QZChar.ker`, `QZChar.toHom`, `fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`isOpen_ker`](../../../General/Groups/ProfiniteCharacters.lean/17-abelianLift_mk-and-2-more.md#frag-01786f32) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
+- [`resH2`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`QZ`](../../GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`albert_brauer_hasse_noether`](../AlbertBrauerHasseNoether.lean/29-albert_brauer_hasse_noether.md#frag-69a9d770) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`New.subgroupIncl`](../../GaloisCohomology/ContinuousCocycles.lean/29-New.subgroupIncl.md#frag-659d5a61) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`resH2_subgroupOf_eq_zero_symm`](../../GaloisCohomology/ShapiroCorestriction.lean/18-resH2_subgroupOf_eq_zero_symm.md#frag-616788f5) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
+- [`isPlaceOver_below`](../../Places/ValuationSubrings.lean/08-of_le_centrePrime-and-2-more.md#frag-6215b4ca) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`New.QZChar.comap`](../../GaloisCohomology/ShapiroCorestriction.lean/02-New.QZChar.comap.md#frag-3afa2435) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
+- [`range_abelianLift_comp_artinAt`](../ArtinMap.lean/05-range_abelianLift_comp_artinAt.md#frag-62b6f4f6) · `src/Lib/ClassField/Global/ArtinMap.lean`
 - [`FinPlace.isPlaceOver_placeOver`](../../Places/ValuationSubrings.lean/11-FinPlace.isPlaceOver_placeOver.md#frag-a058cfc1) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`_root_.dvd_of_addOrderOf_dvd_of_forall_nsmul_ne_zero`](10-_root_.dvd_of_addOrderOf_dvd_of_forall_nsmul_ne_zero.md#frag-b2da707e)
 - [`Cohomology.classOfInvariant`](../../GaloisCohomology/ContinuousCocycles.lean/21-Cohomology.classOfInvariant.md#frag-d13affe3) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`isLocalGalois_and_residueCard_eq_and_isUniformiser`](../../Places/DecompositionCompletion.lean/24-isLocalGalois_and_residueCard_eq_and_isUniformiser.md#frag-15e14453) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`abelianLift_artinAt_principal`](../../Local/ArtinMap.lean/27-abelianLift_artinAt_principal.md#frag-31792331) · `src/Lib/ClassField/Local/ArtinMap.lean`
 
 **Used by:**
 - [`artin_reciprocity`](14-artin_reciprocity.md#frag-ea25fec6)
@@ -89,7 +94,7 @@ lemma resH2_ker_cyclicClass_eq_zero {ξ χ : QZChar Γ} {x : Kˣ} (U : OpenSubgr
     (unitsModule Γ).resH2 (⟨ker χ, isOpen_ker χ⟩ : OpenSubgroup Γ)
       (cyclicClass (unitsModule Γ).ρ ξ (DiscreteUnits.ofBase Γ Ω (.ofMul x))) = 0 := by
 ```
-<sub>`frag:864d26c4` · L382–398 · uses [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`IsComplexConj`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-e2dbdbf4), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`cyclicClass`](../../GaloisCohomology/ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896), [`DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) +8 more</sub>
+<sub>`frag:864d26c4` · L382–398 · uses [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`IsComplexConj`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-e2dbdbf4), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`cyclicClass`](../../GaloisCohomology/ContinuousCocycles.lean/15-cyclicClass.md#frag-a0ec8896), [`DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -139,7 +144,7 @@ TODO(agent): one line saying what this block is.
   erw [hv.abelianLift_artinAt_principal, _root_.map_neg, neg_eq_zero] at h_cls
   exact (unitsModule ..).resH2_subgroupOf_eq_zero_symm (V := decompGroup ..) h_cls
 ```
-<sub>`frag:b7a57dd3` · L400–429 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`QZ`](../../GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0), [`artinAt`](../../Local/ArtinMap.lean/05-artinAt.md#frag-f09a1377), [`ideleAt`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-7f56aaff), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`albert_brauer_hasse_noether`](../AlbertBrauerHasseNoether.lean/29-albert_brauer_hasse_noether.md#frag-69a9d770), [`New.subgroupIncl`](../../GaloisCohomology/ContinuousCocycles.lean/29-New.subgroupIncl.md#frag-659d5a61) +11 more</sub>
+<sub>`frag:b7a57dd3` · L400–429 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`QZ`](../../GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0), [`artinAt`](../../Local/ArtinMap.lean/05-artinAt.md#frag-f09a1377), [`ideleAt`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-7f56aaff), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`albert_brauer_hasse_noether`](../AlbertBrauerHasseNoether.lean/29-albert_brauer_hasse_noether.md#frag-69a9d770), [`New.subgroupIncl`](../../GaloisCohomology/ContinuousCocycles.lean/29-New.subgroupIncl.md#frag-659d5a61) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

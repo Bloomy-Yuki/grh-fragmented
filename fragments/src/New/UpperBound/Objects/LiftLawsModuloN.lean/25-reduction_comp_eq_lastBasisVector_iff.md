@@ -39,7 +39,9 @@ content_hash: 184c28ef55cd
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`reduction`](05-diagN-and-2-more.md#frag-b567c921)
+- [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825)
 - [`lastBasisVector`](11-diagNInv-and-2-more.md#frag-1a360044)
 - [`reduction_eq_zero_iff`, `reduction_eq_one_iff`](24-reduction_eq_zero_iff-and-1-more.md#frag-d99e2ac8)
 
@@ -67,7 +69,7 @@ lemma reduction_comp_eq_lastBasisVector_iff {x : n ⊕ Unit → O (F := LocProd 
   simp [funext_iff (α := n ⊕ Unit), reduction_eq_zero_iff, reduction_eq_one_iff,
     Unique.forall_iff]
 ```
-<sub>`frag:d4dc2584` · L373–381 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`reduction`](05-diagN-and-2-more.md#frag-b567c921), [`lastBasisVector`](11-diagNInv-and-2-more.md#frag-1a360044), [`reduction_eq_zero_iff`](24-reduction_eq_zero_iff-and-1-more.md#frag-d99e2ac8), [`reduction_eq_one_iff`](24-reduction_eq_zero_iff-and-1-more.md#frag-83ba5b5f)</sub>
+<sub>`frag:d4dc2584` · L373–381 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reduction`](05-diagN-and-2-more.md#frag-b567c921), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`lastBasisVector`](11-diagNInv-and-2-more.md#frag-1a360044), [`reduction_eq_zero_iff`](24-reduction_eq_zero_iff-and-1-more.md#frag-d99e2ac8), [`reduction_eq_one_iff`](24-reduction_eq_zero_iff-and-1-more.md#frag-83ba5b5f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

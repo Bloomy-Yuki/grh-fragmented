@@ -37,14 +37,17 @@ content_hash: 99fd49556731
 **Source:** [`src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean` L854–916](../../../../../../src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean#L854-L916) · **File overview:** [MultiplicativeNorm.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`HasMultiplicativeNorm`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a5d94773) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 - [`hasMultiplicativeNorm_of_frequently_hasShiftBound`](24-hasMultiplicativeNorm_of_frequently_hasShiftBound.md#frag-3ad984be)
-- [`IsPosRiemann`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`IsPosRiemann`, `RealComplexForm.dualLattice`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`isAmpleType`](03-normShift_comm-and-2-more.md#frag-578d184d)
 - [`Ideal.mk_span_eq_iff_dvd_sub`](../../../General/Topology.lean/03-IsCompact.eventually_forall_mem-and-1-more.md#frag-1ace0b11) · `src/Lib/General/Topology.lean`
 - [`ThetaTori.mem_dualLattice_nsmul`](../../ComplexTheta/AppellHumbertData.lean/16-mem_thetaSpace_iff-and-4-more.md#frag-9faf2eba) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`action_comm`](../GaussSums.lean/04-action_comm.md#frag-bb75ce6f) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`nsmul`](../GaussSums.lean/13-nsmul.md#frag-f47a85d6) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`hasShiftBound_one_of_ker`](20-hasShiftBound_one_of_ker.md#frag-ef538bee)
 
 **Used by:**
 - [`New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_one`](28-New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_on.md#frag-a1510bb2)
@@ -74,7 +77,7 @@ lemma _root_.New.ThetaTori.hasMultiplicativeNorm_of_expanding [CharZero R] {n p 
       v (F (star c)).det = 1) :
     HasMultiplicativeNorm v L := by
 ```
-<sub>`frag:93150a4c` · L854–867 · uses [`HasMultiplicativeNorm`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a5d94773)</sub>
+<sub>`frag:93150a4c` · L854–867 · uses [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`HasMultiplicativeNorm`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a5d94773)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -142,7 +145,7 @@ TODO(agent): one line saying what this block is.
 
 end New.ThetaTori.IsHermitianAction
 ```
-<sub>`frag:ede4b46a` · L869–916 · uses [`hasMultiplicativeNorm_of_frequently_hasShiftBound`](24-hasMultiplicativeNorm_of_frequently_hasShiftBound.md#frag-3ad984be), [`IsPosRiemann`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`isAmpleType`](03-normShift_comm-and-2-more.md#frag-578d184d), [`Ideal.mk_span_eq_iff_dvd_sub`](../../../General/Topology.lean/03-IsCompact.eventually_forall_mem-and-1-more.md#frag-1ace0b11), [`ThetaTori.mem_dualLattice_nsmul`](../../ComplexTheta/AppellHumbertData.lean/16-mem_thetaSpace_iff-and-4-more.md#frag-9faf2eba), [`action_comm`](../GaussSums.lean/04-action_comm.md#frag-bb75ce6f), [`nsmul`](../GaussSums.lean/13-nsmul.md#frag-f47a85d6)</sub>
+<sub>`frag:ede4b46a` · L869–916 · uses [`hasMultiplicativeNorm_of_frequently_hasShiftBound`](24-hasMultiplicativeNorm_of_frequently_hasShiftBound.md#frag-3ad984be), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsPosRiemann`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`isAmpleType`](03-normShift_comm-and-2-more.md#frag-578d184d), [`Ideal.mk_span_eq_iff_dvd_sub`](../../../General/Topology.lean/03-IsCompact.eventually_forall_mem-and-1-more.md#frag-1ace0b11), [`ThetaTori.mem_dualLattice_nsmul`](../../ComplexTheta/AppellHumbertData.lean/16-mem_thetaSpace_iff-and-4-more.md#frag-9faf2eba), [`action_comm`](../GaussSums.lean/04-action_comm.md#frag-bb75ce6f) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

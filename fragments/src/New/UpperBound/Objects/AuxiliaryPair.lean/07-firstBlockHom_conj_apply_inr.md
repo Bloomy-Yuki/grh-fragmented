@@ -37,6 +37,7 @@ content_hash: 47005bd0444b
 
 **Depends on:**
 - [`LevelPlaces.ChosenGL`](02-LevelPlaces.ChosenGL.md#frag-51464399)
+- [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`firstBlockHom`](03-firstBlockHom.md#frag-d7a131f9)
@@ -63,7 +64,7 @@ lemma firstBlockHom_conj_apply_inr (s : S.ChosenGL r)
     ((firstBlockHom S u s)⁻¹ * x * firstBlockHom S u s) (inr i) = x (inr i) := by
   rw [Pi.mul_apply, Pi.mul_apply, Pi.inv_apply, firstBlockHom_apply_inr, inv_one, one_mul, mul_one]
 ```
-<sub>`frag:c6c9db2f` · L143–148 · uses [`LevelPlaces.ChosenGL`](02-LevelPlaces.ChosenGL.md#frag-51464399), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`firstBlockHom`](03-firstBlockHom.md#frag-d7a131f9), [`firstBlockHom_apply_inr`](04-firstBlockHom_apply_inl-and-1-more.md#frag-4002677a)</sub>
+<sub>`frag:c6c9db2f` · L143–148 · uses [`LevelPlaces.ChosenGL`](02-LevelPlaces.ChosenGL.md#frag-51464399), [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`firstBlockHom`](03-firstBlockHom.md#frag-d7a131f9), [`firstBlockHom_apply_inr`](04-firstBlockHom_apply_inl-and-1-more.md#frag-4002677a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

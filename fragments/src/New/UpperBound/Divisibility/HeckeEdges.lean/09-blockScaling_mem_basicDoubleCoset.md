@@ -37,6 +37,7 @@ content_hash: fcdae1c40480
 **Source:** [`src/New/UpperBound/Divisibility/HeckeEdges.lean` L136–150](../../../../../../src/New/UpperBound/Divisibility/HeckeEdges.lean#L136-L150) · **File overview:** [HeckeEdges.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localGL`](02-valuationRingAt-and-1-more.md#frag-0a431e22)
 - [`blockScaling`](07-blockScaling.md#frag-6481b863)
 - [`basicDoubleCoset`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -68,7 +69,7 @@ the completion at `l` in the double coset `basicDoubleCoset n l r` of the Hecke 
 lemma blockScaling_mem_basicDoubleCoset (q : n ≃ Fin k) (hp : l.valuation E p = exp (-1))
     (hr : r < k) : localGL l (blockScaling E q p r) ∈ basicDoubleCoset n l r := by
 ```
-<sub>`frag:b202a7a6` · L136–141 · uses [`localGL`](02-valuationRingAt-and-1-more.md#frag-0a431e22), [`blockScaling`](07-blockScaling.md#frag-6481b863), [`basicDoubleCoset`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da)</sub>
+<sub>`frag:b202a7a6` · L136–141 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localGL`](02-valuationRingAt-and-1-more.md#frag-0a431e22), [`blockScaling`](07-blockScaling.md#frag-6481b863), [`basicDoubleCoset`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ TODO(agent): one line saying what this block is.
   simpa [h_diag, s] using
     (diagGL_mem_basicDoubleCoset (ϖ := ϖ) ((v_algebraMap_eq_valuation (p : E)).trans hp) s).1
 ```
-<sub>`frag:28bc22a2` · L143–150 · uses [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`localGL`](02-valuationRingAt-and-1-more.md#frag-0a431e22), [`blockScaling`](07-blockScaling.md#frag-6481b863), [`diagGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`Gf.ext`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b), [`coe_blockScaling`](08-coe_blockScaling-and-1-more.md#frag-37172b5f), [`diagGL_mem_basicDoubleCoset`](../../../../Lib/Weil/Unramified/HeckeGL.lean/14-finrank_residueKer_diagGL-and-1-more.md#frag-4c2f51f1), [`v_algebraMap_eq_valuation`](../../../../Lib/Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-0e3c9ab2)</sub>
+<sub>`frag:28bc22a2` · L143–150 · uses [`LocField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localGL`](02-valuationRingAt-and-1-more.md#frag-0a431e22), [`blockScaling`](07-blockScaling.md#frag-6481b863), [`diagGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`Gf.ext`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b), [`coe_blockScaling`](08-coe_blockScaling-and-1-more.md#frag-37172b5f), [`diagGL_mem_basicDoubleCoset`](../../../../Lib/Weil/Unramified/HeckeGL.lean/14-finrank_residueKer_diagGL-and-1-more.md#frag-4c2f51f1) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,9 @@ content_hash: 9d3d240a37d1
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean` L436–448](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean#L436-L448) · **File overview:** [FloorGroups.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorUnipotent`](11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9)
 - [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`besselFrame_injective`](../../../Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-af1a4b55) · `src/Lib/Adelic/Witt/WittTheorem.lean`
@@ -60,7 +63,7 @@ diagonal at the frame vectors `(a, a + 1)` vanishes. -/
 lemma floorUnipotent_superdiag_eq_zero (a : Fin 𝔰.ϱ) (hs : s ∈ floorUnipotent l) (hl : l ≠ a) :
     s.val (𝔰.besselFrame a.castSucc) (𝔰.besselFrame a.succ) = 0 := by
 ```
-<sub>`frag:3cacc52f` · L436–439 · uses [`floorUnipotent`](11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b)</sub>
+<sub>`frag:3cacc52f` · L436–439 · uses [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`floorUnipotent`](11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9), [`Shape.besselFrame`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,8 +38,11 @@ content_hash: 6e0fe9754599
 
 **Depends on:**
 - [`LiftLaw`](23-LiftLaw.md#frag-5de22410)
+- [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ramified`, `liftFn`](18-ramified-and-1-more.md#frag-6f5ef851)
 - [`diagNInv`, `lastBasisVector`, `psiN`](11-diagNInv-and-2-more.md#frag-c23d2649)
+- [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825)
 - [`mirrorDatum`, `directDatum`, `lastRowDatum`](20-lastRowDatum-and-5-more.md#frag-53a2d539)
 - [`upOperator`](15-upOperator.md#frag-1ac6c8aa)
 - [`inclGL`, `reductionGL`](09-inclGL-and-2-more.md#frag-2c661932)
@@ -72,7 +75,7 @@ from `w`. Then the lift of `φ` by `mirrorDatum`, moved by `D`, is `γ` times th
 lemma mirror_eq_direct_upOperator (H : LiftLaw π π' L γ) (hφ : φ ∈ ramified π) :
     π'.ρ Λ.diagNInv (L mirrorDatum φ) = γ • L directDatum (upOperator π φ) := by
 ```
-<sub>`frag:87b77595` · L808–816 · uses [`LiftLaw`](23-LiftLaw.md#frag-5de22410), [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851), [`diagNInv`](11-diagNInv-and-2-more.md#frag-c23d2649), [`mirrorDatum`](20-lastRowDatum-and-5-more.md#frag-53a2d539), [`directDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57), [`upOperator`](15-upOperator.md#frag-1ac6c8aa)</sub>
+<sub>`frag:87b77595` · L808–816 · uses [`LiftLaw`](23-LiftLaw.md#frag-5de22410), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851), [`diagNInv`](11-diagNInv-and-2-more.md#frag-c23d2649), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`mirrorDatum`](20-lastRowDatum-and-5-more.md#frag-53a2d539), [`directDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +116,7 @@ TODO(agent): one line saying what this block is.
     map_sum, map_smul]
   exact sum_congr rfl fun y hy ↦ by rw [h_term y (mem_filter.1 hy).2]
 ```
-<sub>`frag:b4927e32` · L818–838 · uses [`liftFn`](18-ramified-and-1-more.md#frag-957219e5), [`lastRowDatum`](20-lastRowDatum-and-5-more.md#frag-3729bd76), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932), [`lastRowColGL`](13-lastRowColGL.md#frag-94b15bfe), [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90), [`lastBasisVector`](11-diagNInv-and-2-more.md#frag-1a360044), [`lastBasisVector_vecMul_lastRowColGL`](14-lastRowColGL_col_and_row-and-2-more.md#frag-82270bc9), [`mirrorDatum`](20-lastRowDatum-and-5-more.md#frag-53a2d539) +4 more</sub>
+<sub>`frag:b4927e32` · L818–838 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`liftFn`](18-ramified-and-1-more.md#frag-957219e5), [`lastRowDatum`](20-lastRowDatum-and-5-more.md#frag-3729bd76), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932), [`lastRowColGL`](13-lastRowColGL.md#frag-94b15bfe), [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90), [`lastBasisVector`](11-diagNInv-and-2-more.md#frag-1a360044) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

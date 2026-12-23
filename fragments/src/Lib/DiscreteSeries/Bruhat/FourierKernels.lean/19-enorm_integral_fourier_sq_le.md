@@ -37,6 +37,7 @@ content_hash: 68300d8f681a
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean` L296–322](../../../../../../src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean#L296-L322) · **File overview:** [FourierKernels.lean](README.md)
 
 **Depends on:**
+- [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`enorm_integral_prod_compProd_sq_le`](06-enorm_integral_prod_compProd_sq_le.md#frag-1c650d31)
 - [`enorm_psi_mul`](10-enorm_psi_mul.md#frag-f9691714)
 
@@ -70,7 +71,7 @@ lemma enorm_integral_fourier_sq_le {Y Z : Type} [MeasurableSpace Y] [MeasurableS
       μ S * ∫⁻ y : Y, ‖∫ w : ι → A, P.ψ (ξ * star w' ⬝ᵥ w) *
         ∫ z : Z, P.ψ (ξ * a ((y, w), z)) * φ (x ((y, w), z)) ∂ζ (y, w)‖ₑ ^ 2 ∂μ := by
 ```
-<sub>`frag:bbb32d9a` · L296–311</sub>
+<sub>`frag:bbb32d9a` · L296–311 · uses [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
   simp only [term, h_phase, mul_add, AddChar.map_add_eq_mul, mul_assoc, integral_const_mul,
     enorm_psi_mul, le_refl]
 ```
-<sub>`frag:ec9874c8` · L313–322 · uses [`enorm_integral_prod_compProd_sq_le`](06-enorm_integral_prod_compProd_sq_le.md#frag-1c650d31), [`enorm_psi_mul`](10-enorm_psi_mul.md#frag-f9691714)</sub>
+<sub>`frag:ec9874c8` · L313–322 · uses [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028), [`enorm_integral_prod_compProd_sq_le`](06-enorm_integral_prod_compProd_sq_le.md#frag-1c650d31), [`enorm_psi_mul`](10-enorm_psi_mul.md#frag-f9691714)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

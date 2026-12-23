@@ -58,6 +58,7 @@ content_hash: ad2a8f84a85a
 **Depends on:**
 - [`FrobeniusCycle.RootAt`](11-FrobeniusCycle.RootAt.md#frag-bcf0679e)
 - [`rootVar`, `q`, `P`](../TwistingData.lean/05-P-and-9-more.md#frag-16b1d41b) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
 - [`varX_snd`, `varX_ne_varY`, `varY_ne_varX`, `swapVar_varX`, `swapVar_varY` …](14-cast_card_pos-and-9-more.md#frag-f72089ef)
@@ -102,7 +103,7 @@ variable {T} (D : T.RootAt k) {s : ZMod N} {z : Fin k × ZMod N}
 /-- The variable `X_s`: index `a` at even and `a'` at odd letters `s`. -/
 def varX (s : ZMod N) : Fin k × ZMod N := T.rootVar D.snd D.fst s
 ```
-<sub>`frag:3c1281da` · L242–247 · uses [`FrobeniusCycle.RootAt`](11-FrobeniusCycle.RootAt.md#frag-bcf0679e), [`rootVar`](../TwistingData.lean/05-P-and-9-more.md#frag-16b1d41b)</sub>
+<sub>`frag:3c1281da` · L242–247 · uses [`FrobeniusCycle.RootAt`](11-FrobeniusCycle.RootAt.md#frag-bcf0679e), [`rootVar`](../TwistingData.lean/05-P-and-9-more.md#frag-16b1d41b), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +125,7 @@ TODO(agent): one line saying what this block is.
 /-- The variable `Y_s`: index `a'` at even and `a` at odd letters `s`. -/
 def varY (s : ZMod N) : Fin k × ZMod N := T.rootVar D.fst D.snd s
 ```
-<sub>`frag:60edfc28` · L250–251 · uses [`rootVar`](../TwistingData.lean/05-P-and-9-more.md#frag-16b1d41b)</sub>
+<sub>`frag:60edfc28` · L250–251 · uses [`rootVar`](../TwistingData.lean/05-P-and-9-more.md#frag-16b1d41b), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`FrobeniusCycle.RootAt`](11-FrobeniusCycle.RootAt.md#frag-bcf0679e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -146,7 +147,7 @@ TODO(agent): one line saying what this block is.
 /-- The variables whose index is neither `a` nor `a'`. -/
 def IsFixed (z : Fin k × ZMod N) : Prop := z.1 ≠ D.fst ∧ z.1 ≠ D.snd
 ```
-<sub>`frag:1e4b03ed` · L254–255</sub>
+<sub>`frag:1e4b03ed` · L254–255 · uses [`FrobeniusCycle.RootAt`](11-FrobeniusCycle.RootAt.md#frag-bcf0679e), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -168,7 +169,7 @@ TODO(agent): one line saying what this block is.
 /-- The permutation of the variables that swaps `X_s` and `Y_s` in each letter. -/
 def swapVar (z : Fin k × ZMod N) : Fin k × ZMod N := (Equiv.swap D.fst D.snd z.1, z.2)
 ```
-<sub>`frag:d4b3896b` · L258–259</sub>
+<sub>`frag:d4b3896b` · L258–259 · uses [`FrobeniusCycle.RootAt`](11-FrobeniusCycle.RootAt.md#frag-bcf0679e), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -191,7 +192,7 @@ TODO(agent): one line saying what this block is.
 def merge (z : Fin k × ZMod N) : Fin k × ZMod N :=
   if z = D.varY D.letter then D.varX D.letter else z
 ```
-<sub>`frag:57b1c3fb` · L262–264 · uses [`varY`](#frag-60edfc28), [`varX`](#frag-3c1281da)</sub>
+<sub>`frag:57b1c3fb` · L262–264 · uses [`varY`](#frag-60edfc28), [`FrobeniusCycle.RootAt`](11-FrobeniusCycle.RootAt.md#frag-bcf0679e), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`varX`](#frag-3c1281da)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -216,7 +217,7 @@ alternates from `s` to `s + 1`. -/
 def sign (z : Fin k × ZMod N) : ℤ :=
   if z = D.varY z.2 then if T.isEven z.2 = T.isEven D.letter then -1 else 1 else 0
 ```
-<sub>`frag:0464364e` · L267–271 · uses [`varY`](#frag-60edfc28)</sub>
+<sub>`frag:0464364e` · L267–271 · uses [`varY`](#frag-60edfc28), [`FrobeniusCycle.RootAt`](11-FrobeniusCycle.RootAt.md#frag-bcf0679e), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -238,7 +239,7 @@ TODO(agent): one line saying what this block is.
 /-- The number `q = P ^ N` of residue classes of `W`, as a constant whose casts `simp` keeps. -/
 def card (_ : T.RootAt k) : ℕ := T.q
 ```
-<sub>`frag:d8633a46` · L274–275 · uses [`FrobeniusCycle.RootAt`](11-FrobeniusCycle.RootAt.md#frag-bcf0679e), [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c)</sub>
+<sub>`frag:d8633a46` · L274–275 · uses [`FrobeniusCycle.RootAt`](11-FrobeniusCycle.RootAt.md#frag-bcf0679e), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -260,7 +261,7 @@ TODO(agent): one line saying what this block is.
 /-- The power `P_s = P ^ (s - i)`, with `s - i` read in `[0, N)`. -/
 def frobPower (s : ZMod N) : ℕ := T.P ^ (s - D.letter).val
 ```
-<sub>`frag:43ec9ebe` · L278–279 · uses [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac)</sub>
+<sub>`frag:43ec9ebe` · L278–279 · uses [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`FrobeniusCycle.RootAt`](11-FrobeniusCycle.RootAt.md#frag-bcf0679e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -285,7 +286,7 @@ the weight of the exponent `α` bounds the degree in `t` of the auxiliary polyno
 `D.mergedCoeff α` after the substitution `D.mainSubst - D.crossSubst`, modulo `w ^ (l + 1)`. -/
 def poleOrder (z : Fin k × ZMod N) : ℕ := if z = D.varX z.2 then D.card * D.frobPower z.2 else 0
 ```
-<sub>`frag:1b5b40ea` · L282–286 · uses [`varX`](#frag-3c1281da), [`card`](#frag-d8633a46), [`frobPower`](#frag-43ec9ebe)</sub>
+<sub>`frag:1b5b40ea` · L282–286 · uses [`varX`](#frag-3c1281da), [`FrobeniusCycle.RootAt`](11-FrobeniusCycle.RootAt.md#frag-bcf0679e), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`card`](#frag-d8633a46), [`frobPower`](#frag-43ec9ebe)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -312,7 +313,7 @@ below the order of vanishing of the auxiliary polynomial (see `poleOrder`) at th
 def zeroOrder (z : Fin k × ZMod N) : ℕ :=
   if z = D.varY z.2 then if z.2 = D.letter then D.card else D.frobPower z.2 else 0
 ```
-<sub>`frag:6e5f9a42` · L289–295 · uses [`varY`](#frag-60edfc28), [`card`](#frag-d8633a46), [`frobPower`](#frag-43ec9ebe)</sub>
+<sub>`frag:6e5f9a42` · L289–295 · uses [`varY`](#frag-60edfc28), [`FrobeniusCycle.RootAt`](11-FrobeniusCycle.RootAt.md#frag-bcf0679e), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`card`](#frag-d8633a46), [`frobPower`](#frag-43ec9ebe)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

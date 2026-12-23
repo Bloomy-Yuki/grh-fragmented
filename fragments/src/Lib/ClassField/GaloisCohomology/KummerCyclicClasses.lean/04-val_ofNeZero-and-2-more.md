@@ -82,7 +82,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma val_unitsRep (g : Γ) : (unitsRep g x).toMul.val = g • x.toMul := rfl
 ```
-<sub>`frag:1eff1ae7` · L91–92 · uses [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba)</sub>
+<sub>`frag:1eff1ae7` · L91–92 · uses [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

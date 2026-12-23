@@ -37,9 +37,9 @@ content_hash: a8a5ed49fb7e
 
 **Depends on:**
 - [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`EmbeddedNumberField`](13-EmbeddedNumberField-and-1-more.md#frag-49eb8922)
-- [`IsProGalois`, `Ω`, `decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `IsProGalois`, `Ω`, `decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`EmbeddedNumberField`](13-EmbeddedNumberField-and-1-more.md#frag-49eb8922)
 - [`ramification_in_tower`](34-ramification_in_tower.md#frag-6e679e04)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -65,7 +65,7 @@ lemma relIndex_decompGroup_eq (h : IsPlaceOver A v) (U : Subgroup Γ) [Fact U.Is
   obtain ⟨-, -, h_index⟩ := h.ramification_in_tower U hw
   exact h_index
 ```
-<sub>`frag:b73ddc78` · L863–872 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`EmbeddedNumberField`](13-EmbeddedNumberField-and-1-more.md#frag-49eb8922), [`IsProGalois`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1), [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`ramification_in_tower`](34-ramification_in_tower.md#frag-6e679e04)</sub>
+<sub>`frag:b73ddc78` · L863–872 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`EmbeddedNumberField`](13-EmbeddedNumberField-and-1-more.md#frag-49eb8922), [`IsProGalois`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1), [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`ramification_in_tower`](34-ramification_in_tower.md#frag-6e679e04)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

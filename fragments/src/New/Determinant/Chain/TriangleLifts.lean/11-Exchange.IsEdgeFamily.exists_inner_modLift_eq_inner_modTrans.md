@@ -45,6 +45,7 @@ content_hash: 001aa90f2441
 - [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`neg`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`formNegEquiv`](03-formNegEquiv.md#frag-8a482b7f)
@@ -65,8 +66,10 @@ content_hash: 001aa90f2441
 - [`petersson`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`conj_petersson`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/23-inner_formRep-and-1-more.md#frag-d554c8cf) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`inner_eq_petersson`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/21-inner_eq_petersson.md#frag-f8b839b2) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`coe_formLift`](../../../../Lib/Weil/Lift.lean/32-coe_formLift-and-3-more.md#frag-067a29e7) · `src/Lib/Weil/Lift.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_isTriangle`](../ChainNorms.lean/19-exists_isTriangle.md#frag-accd21eb) · `src/New/Determinant/Chain/ChainNorms.lean`
 <!-- /frag:links -->
 
 <a id="frag-122e3153"></a>
@@ -96,7 +99,7 @@ theorem Exchange.IsEdgeFamily.exists_inner_modLift_eq_inner_modTransposedLift
         ⟪modTransposedLift S.neg T (oppositeChar (a j)) Φ' Ψ' (k' false) (typeKernel l (-s)) x,
           formNegEquiv S l y⟫ := by
 ```
-<sub>`frag:122e3153` · L174–190 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`IsEdgeFamily`](../../../../Lib/Weil/Seesaw.lean/04-IsConjKernelPair-and-1-more.md#frag-29573692), [`kernelPair`](../../../../Lib/Weil/Seesaw.lean/02-kernelPair-and-2-more.md#frag-c07c7890), [`oppositeChar`](10-oppositeChar.md#frag-c7a020fc), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) +5 more</sub>
+<sub>`frag:122e3153` · L174–190 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`IsEdgeFamily`](../../../../Lib/Weil/Seesaw.lean/04-IsConjKernelPair-and-1-more.md#frag-29573692), [`kernelPair`](../../../../Lib/Weil/Seesaw.lean/02-kernelPair-and-2-more.md#frag-c07c7890), [`oppositeChar`](10-oppositeChar.md#frag-c7a020fc), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Form`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -147,7 +150,7 @@ TODO(agent): one line saying what this block is.
         rw [h_trade, inner_smul_left, map_mul, conj_conj, mul_assoc]
     _ = _ := by simp [b, y', modTransposedLift, modDatum, Pi.smul_comp, smul_smul]
 ```
-<sub>`frag:e2789735` · L192–222 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`oppositeChar`](10-oppositeChar.md#frag-c7a020fc), [`exists_conj_modKernel_eq_mul_modKernel_neg`](../../../../Lib/Weil/DualPair/KernelLaws.lean/21-exists_conj_modKernel_eq_mul_modKernel_neg.md#frag-58a2f11f), [`IsEdgeFamily.petersson_lift_eq_mul_inner_modTransposedLift`](../../../../Lib/Weil/Seesaw.lean/18-IsEdgeFamily.petersson_lift_eq_mul_inner_modTransposedLift.md#frag-0e31e95a), [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus.normNegOne`](../../../../Lib/Weil/DualPair/KernelLaws.lean/19-Modulus.normNegOne.md#frag-dc206deb), [`neg`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) +19 more</sub>
+<sub>`frag:e2789735` · L192–222 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`oppositeChar`](10-oppositeChar.md#frag-c7a020fc), [`exists_conj_modKernel_eq_mul_modKernel_neg`](../../../../Lib/Weil/DualPair/KernelLaws.lean/21-exists_conj_modKernel_eq_mul_modKernel_neg.md#frag-58a2f11f), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsEdgeFamily.petersson_lift_eq_mul_inner_modTransposedLift`](../../../../Lib/Weil/Seesaw.lean/18-IsEdgeFamily.petersson_lift_eq_mul_inner_modTransposedLift.md#frag-0e31e95a), [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus.normNegOne`](../../../../Lib/Weil/DualPair/KernelLaws.lean/19-Modulus.normNegOne.md#frag-dc206deb), [`neg`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e) +21 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

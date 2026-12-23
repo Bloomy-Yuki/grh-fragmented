@@ -37,10 +37,14 @@ content_hash: e206b55d2b75
 
 **Depends on:**
 - [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d) · `src/New/UpperBound/Objects/Columns.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`LiftLaw`](../../Objects/LiftLawsModuloN.lean/23-LiftLaw.md#frag-5de22410) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
 - [`formRepAtN`, `conjEmbedGL`](../SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-1c800936) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
 - [`liftAtN`](08-schrodingerOpAtN-and-2-more.md#frag-8b65b73b)
+- [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`upCommutationFactor`](10-upCommutationFactor.md#frag-aa322dcd)
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`b`, `f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`liftCharAtN`](06-liftCharAtN.md#frag-66b1feb8)
@@ -80,7 +84,7 @@ lemma liftLaw_liftAtN (j : ℕ) (v : (D.homX j).finitePart) :
     LiftLaw (D.formRepAtN j) (D.formRepAtN (j + 1)) (D.liftAtN ϑ j v)
       (D.upCommutationFactor ϑ j) where
 ```
-<sub>`frag:2c6119fe` · L314–325 · uses [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`LiftLaw`](../../Objects/LiftLawsModuloN.lean/23-LiftLaw.md#frag-5de22410), [`formRepAtN`](../SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-1c800936), [`liftAtN`](08-schrodingerOpAtN-and-2-more.md#frag-8b65b73b), [`upCommutationFactor`](10-upCommutationFactor.md#frag-aa322dcd)</sub>
+<sub>`frag:2c6119fe` · L314–325 · uses [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LiftLaw`](../../Objects/LiftLawsModuloN.lean/23-LiftLaw.md#frag-5de22410), [`formRepAtN`](../SetupAtLevel.lean/05-diagPoint-and-4-more.md#frag-1c800936), [`liftAtN`](08-schrodingerOpAtN-and-2-more.md#frag-8b65b73b), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`upCommutationFactor`](10-upCommutationFactor.md#frag-aa322dcd) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +118,7 @@ TODO(agent): one line saying what this block is.
     simp only [lastRowDatum, D.lift_schrodingerOpAt_comp]
     simp [upCommutationFactor, conjEmbedGL, Units.smul_def, smul_smul, div_mul_eq_mul_div]
 ```
-<sub>`frag:9cc686a5` · L327–340 · uses [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`liftCharAtN`](06-liftCharAtN.md#frag-66b1feb8), [`inclGL`](../../Objects/LiftLawsModuloN.lean/09-inclGL-and-2-more.md#frag-2c661932), [`spaceChar_rankTwist`](../../Objects/CharactersAtLevel.lean/03-spaceChar_rankTwist.md#frag-f66c03fd), [`detCharAt_inclGL`](../../Objects/Columns.lean/18-detCharAt_inclGL.md#frag-90cf4065), [`charUnramifiedAt_rankTwist_of_N_mem`](../../Objects/CharactersAtLevel.lean/02-charUnramifiedAt_rankTwist_of_N_mem.md#frag-7d33114a) +7 more</sub>
+<sub>`frag:9cc686a5` · L327–340 · uses [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`liftCharAtN`](06-liftCharAtN.md#frag-66b1feb8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`inclGL`](../../Objects/LiftLawsModuloN.lean/09-inclGL-and-2-more.md#frag-2c661932) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

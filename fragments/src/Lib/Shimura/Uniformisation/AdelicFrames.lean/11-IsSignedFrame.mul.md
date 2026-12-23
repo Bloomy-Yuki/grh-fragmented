@@ -41,6 +41,7 @@ content_hash: 0b5249515ac8
 - [`GU`](06-GU.md#frag-bf85dc1f)
 - [`IsFrameFor`](03-AdelicTorsion-and-2-more.md#frag-a7f08d46)
 - [`IsFrameFor.conj_iff`](10-IsReflection.conj-and-1-more.md#frag-137c4ba0)
+- [`IsFrameFor.mul_iff`](04-IsFrameFor.mul_iff.md#frag-7b5b6d94)
 - [`map_conjTranspose_mul_mul`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-e0ecec14) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
@@ -104,7 +105,7 @@ end New.Variety
 
 end Frames
 ```
-<sub>`frag:fc5b3bf4` · L220–239 · uses [`IsFrameFor`](03-AdelicTorsion-and-2-more.md#frag-a7f08d46), [`toFinGL`](09-torsionClass-and-6-more.md#frag-dd876cc9), [`IsFrameFor.conj_iff`](10-IsReflection.conj-and-1-more.md#frag-137c4ba0), [`ratConj`](09-torsionClass-and-6-more.md#frag-d967a0a8), [`map_conjTranspose_mul_mul`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-e0ecec14)</sub>
+<sub>`frag:fc5b3bf4` · L220–239 · uses [`IsFrameFor`](03-AdelicTorsion-and-2-more.md#frag-a7f08d46), [`toFinGL`](09-torsionClass-and-6-more.md#frag-dd876cc9), [`IsFrameFor.conj_iff`](10-IsReflection.conj-and-1-more.md#frag-137c4ba0), [`IsFrameFor.mul_iff`](04-IsFrameFor.mul_iff.md#frag-7b5b6d94), [`ratConj`](09-torsionClass-and-6-more.md#frag-d967a0a8), [`map_conjTranspose_mul_mul`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-e0ecec14)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

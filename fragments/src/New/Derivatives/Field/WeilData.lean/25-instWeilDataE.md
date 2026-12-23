@@ -38,6 +38,7 @@ content_hash: 226ccbdd0fe3
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`SplittingChar`](../../../../Lib/Weil/Construction/WeilData.lean/02-SplittingChar.md#frag-7676be4f) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`New.nonempty_splittingChar`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/29-New.nonempty_splittingChar.md#frag-561514ee) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`exists_unit_prod_phi_eq_one_and_mul_star_eq`](23-exists_unit_prod_phi_eq_one_and_mul_star_eq.md#frag-dee14681)
@@ -72,7 +73,7 @@ noncomputable instance instWeilDataE : WeilData (P.E s) :=
     isIntegral_traceOne := by simp [sqrtNegDInE, map_ofNat, isIntegral_coe]
     υ_inert := Cohomology.upsilon_atUniformizer_eq_neg_one }
 ```
-<sub>`frag:b3df33a2` · L457–468 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`SplittingChar`](../../../../Lib/Weil/Construction/WeilData.lean/02-SplittingChar.md#frag-7676be4f), [`New.nonempty_splittingChar`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/29-New.nonempty_splittingChar.md#frag-561514ee), [`exists_unit_prod_phi_eq_one_and_mul_star_eq`](23-exists_unit_prod_phi_eq_one_and_mul_star_eq.md#frag-dee14681), [`sqrtNegDInE`](../PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-ad30895e), [`map_star_CM`](../../../../Lib/Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-0d27e464), [`α`](13-fragment.md#frag-ada03329) +2 more</sub>
+<sub>`frag:b3df33a2` · L457–468 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`SplittingChar`](../../../../Lib/Weil/Construction/WeilData.lean/02-SplittingChar.md#frag-7676be4f), [`New.nonempty_splittingChar`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/29-New.nonempty_splittingChar.md#frag-561514ee), [`exists_unit_prod_phi_eq_one_and_mul_star_eq`](23-exists_unit_prod_phi_eq_one_and_mul_star_eq.md#frag-dee14681), [`sqrtNegDInE`](../PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-ad30895e), [`map_star_CM`](../../../../Lib/Adelic/Adeles/Basic.lean/29-coe_star_ringOfIntegers-and-2-more.md#frag-0d27e464) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

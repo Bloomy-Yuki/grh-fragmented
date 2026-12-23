@@ -36,10 +36,10 @@ content_hash: bf13f5400d67
 **Source:** [`src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean` L396–420](../../../../../../src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean#L396-L420) · **File overview:** [GrothendieckSymbol.lean](README.md)
 
 **Depends on:**
+- [`reprBy`, `H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`unimodularLocus`](13-volumeForm-and-3-more.md#frag-f459ab78)
 - [`fractionClass`](17-formOfExteriorPower-and-1-more.md#frag-b9ae5d21)
-- [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
-- [`reprBy`, `H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`projSpace.span_eq_top_of_isUnit`](../../../General/Geometry/EtaleCharts.lean/07-EtaleChart.mem_locus_iff-and-2-more.md#frag-8e5ddaa6) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`map`](../../Etale/RelativeChains.lean/15-map.md#frag-239ea9df) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
@@ -68,7 +68,7 @@ lemma fractionClass_smul_eq_zero (hf : U ≤ unimodularLocus f) {r : c.baseAlg}
     (hr : r ∈ span (Set.range (fst ∘ f))) (m : Fin d → c.Index → c.baseAlg) :
     fractionClass hf (r • ιMulti c.baseAlg d m) = 0 := by
 ```
-<sub>`frag:df4ad335` · L396–399 · uses [`unimodularLocus`](13-volumeForm-and-3-more.md#frag-f459ab78), [`fractionClass`](17-formOfExteriorPower-and-1-more.md#frag-b9ae5d21)</sub>
+<sub>`frag:df4ad335` · L396–399 · uses [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`unimodularLocus`](13-volumeForm-and-3-more.md#frag-f459ab78), [`fractionClass`](17-formOfExteriorPower-and-1-more.md#frag-b9ae5d21)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +108,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨t, rfl⟩ := mem_span_range_iff_exists_fun.1 hr
   simp [sum_smul, h_gen]
 ```
-<sub>`frag:addfe09b` · L401–420 · uses [`fractionClass`](17-formOfExteriorPower-and-1-more.md#frag-b9ae5d21), [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`unimodularLocus`](13-volumeForm-and-3-more.md#frag-f459ab78), [`projSpace.span_eq_top_of_isUnit`](../../../General/Geometry/EtaleCharts.lean/07-EtaleChart.mem_locus_iff-and-2-more.md#frag-8e5ddaa6), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`map`](../../Etale/RelativeChains.lean/15-map.md#frag-239ea9df), [`unimodular`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d23aed11) +6 more</sub>
+<sub>`frag:addfe09b` · L401–420 · uses [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`fractionClass`](17-formOfExteriorPower-and-1-more.md#frag-b9ae5d21), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`unimodularLocus`](13-volumeForm-and-3-more.md#frag-f459ab78), [`projSpace.span_eq_top_of_isUnit`](../../../General/Geometry/EtaleCharts.lean/07-EtaleChart.mem_locus_iff-and-2-more.md#frag-8e5ddaa6), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`map`](../../Etale/RelativeChains.lean/15-map.md#frag-239ea9df), [`unimodular`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d23aed11) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

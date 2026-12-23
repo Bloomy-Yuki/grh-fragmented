@@ -36,8 +36,8 @@ content_hash: 15a49085ff27
 **Source:** [`src/Lib/LocalGL/Green/HallAlgebra.lean` L390–403](../../../../../../src/Lib/LocalGL/Green/HallAlgebra.lean#L390-L403) · **File overview:** [HallAlgebra.lean](README.md)
 
 **Depends on:**
-- [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc)
-- [`StableSubspace`](04-StableSubspace-and-3-more.md#frag-3000f6fc)
+- [`Hall`, `simClassOf`](02-SimClass-and-2-more.md#frag-875e0b31)
+- [`StableSubspace`, `StableSubspace.endOnSub`, `StableSubspace.endOnQuot`](04-StableSubspace-and-3-more.md#frag-3000f6fc)
 - [`exists_equiv_simClassOf_out`, `Hall.mul_apply`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-2c50f64b)
 - [`StableSubspace.sum_comap`](16-StableSubspace.sum_comap.md#frag-74b968de)
 
@@ -85,7 +85,7 @@ lemma Hall.mul_simClassOf :
   simpa using
     sum_comap e.toLinearMap he fun W ↦ f (simClassOf W.endOnSub) * h (simClassOf W.endOnQuot)
 ```
-<sub>`frag:3cbbfef6` · L390–403 · uses [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc), [`StableSubspace`](04-StableSubspace-and-3-more.md#frag-3000f6fc), [`exists_equiv_simClassOf_out`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-2c50f64b), [`Hall.mul_apply`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-d0263fda), [`StableSubspace.sum_comap`](16-StableSubspace.sum_comap.md#frag-74b968de)</sub>
+<sub>`frag:3cbbfef6` · L390–403 · uses [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31), [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc), [`StableSubspace`](04-StableSubspace-and-3-more.md#frag-3000f6fc), [`StableSubspace.endOnSub`](04-StableSubspace-and-3-more.md#frag-f362731e), [`StableSubspace.endOnQuot`](04-StableSubspace-and-3-more.md#frag-238654b1), [`exists_equiv_simClassOf_out`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-2c50f64b), [`Hall.mul_apply`](08-simClassOf_eq_of_equiv-and-5-more.md#frag-d0263fda), [`StableSubspace.sum_comap`](16-StableSubspace.sum_comap.md#frag-74b968de)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,6 +36,7 @@ content_hash: 5934d9c59e9a
 **Source:** [`src/Lib/Cohomology/ProperBaseChange/Theorem.lean` L1085–1091](../../../../../../src/Lib/Cohomology/ProperBaseChange/Theorem.lean#L1085-L1091) · **File overview:** [Theorem.lean](README.md)
 
 **Depends on:**
+- [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`isTest_of_preValuationRing`](../../Etale/Basic.lean/22-isTest_of_preValuationRing.md#frag-13209773) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`CommAlg.homOfRingHom`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-28d0a24e) · `src/Lib/Cohomology/Etale/Basic.lean`
 
@@ -65,7 +66,7 @@ def residueTest (P : PrimeSpectrum c.1) : Under c :=
   Under.mk (Y := ⟨CommAlgCat.of A P.1.ResidueField, isTest_of_preValuationRing⟩)
     ⟨CommAlg.homOfRingHom (algebraMap ..) (by tauto)⟩
 ```
-<sub>`frag:ad36d21c` · L1085–1091 · uses [`isTest_of_preValuationRing`](../../Etale/Basic.lean/22-isTest_of_preValuationRing.md#frag-13209773), [`CommAlg.homOfRingHom`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-28d0a24e)</sub>
+<sub>`frag:ad36d21c` · L1085–1091 · uses [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`isTest_of_preValuationRing`](../../Etale/Basic.lean/22-isTest_of_preValuationRing.md#frag-13209773), [`CommAlg.homOfRingHom`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-28d0a24e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

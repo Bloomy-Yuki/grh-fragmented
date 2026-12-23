@@ -38,12 +38,14 @@ content_hash: 301958d4b4af
 
 **Depends on:**
 - [`G`, `Classes`, `frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`leadingMinor`, `frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`sharedVectors`](../FrameCount.lean/12-sharedVectors.md#frag-503a8f72) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
 - [`framePartX₀`](../FrameParts.lean/10-framePartX0.md#frag-ddd059eb) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`frameModulus`](../FrameCount.lean/21-frameModulus.md#frag-ae8b0939) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
 - [`translateByClassReps`, `classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`intVectors`, `IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -84,7 +86,7 @@ private lemma exists_frameImage_mul_eq_of_sub_mem {γ γ' : S.G E} {c' c'' : S.C
         (Fin 𝔰.n)) :
     ∃ u ∈ S.classUnipotent₀ c, frameImage (u * γ).val.val = frameImage γ'.val.val := by
 ```
-<sub>`frag:4cea36fa` · L243–258 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`sharedVectors`](../FrameCount.lean/12-sharedVectors.md#frag-503a8f72), [`framePartX₀`](../FrameParts.lean/10-framePartX0.md#frag-ddd059eb), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`frameModulus`](../FrameCount.lean/21-frameModulus.md#frag-ae8b0939) +6 more</sub>
+<sub>`frag:4cea36fa` · L243–258 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`leadingMinor`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`sharedVectors`](../FrameCount.lean/12-sharedVectors.md#frag-503a8f72), [`framePartX₀`](../FrameParts.lean/10-framePartX0.md#frag-ddd059eb), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +130,7 @@ TODO(agent): one line saying what this block is.
   exact exists_mem_classUnipotent₀_frameImage_mul_eq c hγ' hZ_int h_minor h_shared
     (apply_inr_besselFrame_eq hγ' h_part) hξ (smul_inv_smul₀ hd_ne ξ).symm
 ```
-<sub>`frag:c309b2be` · L260–283 · uses [`frameModulus`](../FrameCount.lean/21-frameModulus.md#frag-ae8b0939), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`frameModulus_ne_zero`](../FrameCount.lean/22-isStarStable_comap_O-and-2-more.md#frag-1ed70e92), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad), [`frameImage_translateByClassReps`](../../Unfolding/Terms.lean/26-frameImage_translateByClassReps.md#frag-b9d468df) +7 more</sub>
+<sub>`frag:c309b2be` · L260–283 · uses [`frameModulus`](../FrameCount.lean/21-frameModulus.md#frag-ae8b0939), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`frameModulus_ne_zero`](../FrameCount.lean/22-isStarStable_comap_O-and-2-more.md#frag-1ed70e92), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

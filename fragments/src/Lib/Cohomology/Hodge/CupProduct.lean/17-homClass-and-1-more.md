@@ -36,6 +36,7 @@ content_hash: f2ed108e8d01
 **Source:** [`src/Lib/Cohomology/Hodge/CupProduct.lean` L225–231](../../../../../../src/Lib/Cohomology/Hodge/CupProduct.lean#L225-L231) · **File overview:** [CupProduct.lean](README.md)
 
 **Depends on:**
+- [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2)
 - [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8)
@@ -125,7 +126,7 @@ TODO(agent): one line saying what this block is.
 /-- A morphism f: N → F as a degree-zero element of total Ext(N,F). -/
 abbrev homClass (f : N ⟶ F) : TotalH N F := DirectSum.of (H N F) 0 (mk₀ f)
 ```
-<sub>`frag:a1bcd739` · L225–226 · uses [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b)</sub>
+<sub>`frag:a1bcd739` · L225–226 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -148,7 +149,7 @@ TODO(agent): one line saying what this block is.
 with f. -/
 abbrev pullbackAlong (f : N ⟶ F) : TotalH F G →+ TotalH N G := comp (homClass f)
 ```
-<sub>`frag:e49404c1` · L229–231 · uses [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2), [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8), [`homClass`](#frag-a1bcd739)</sub>
+<sub>`frag:e49404c1` · L229–231 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2), [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8), [`homClass`](#frag-a1bcd739)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

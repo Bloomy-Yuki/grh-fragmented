@@ -36,11 +36,13 @@ content_hash: 752f65294242
 **Source:** [`src/Lib/PadicHodge/Crystalline/Regularity.lean` L485–509](../../../../../../src/Lib/PadicHodge/Crystalline/Regularity.lean#L485-L509) · **File overview:** [Regularity.lean](README.md)
 
 **Depends on:**
+- [`IsPotentiallyCrystalline`, `Dpcris`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`IsWeilPair`](../Basic.lean/06-IsWeilPair.md#frag-2704684d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`OverGp`](../Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`χ`](../Basic.lean/08-fragment-and-1-more.md#frag-37003112) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`linearFrob`](../Basic.lean/12-jump-and-2-more.md#frag-070596fe) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`exists_tate_twist_unit`](../Basic.lean/34-exists_tate_twist_unit.md#frag-61ca678f) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
-- [`Dpcris`](../Basic.lean/10-Dpcris-and-3-more.md#frag-80d044e5) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`tensorAction_gp_eq_tensorAction_frobGal`](12-IsAdmissible.of_jointly_injective-and-1-more.md#frag-3947c71d)
 - [`Bmax.pUnit`](../Basic.lean/32-Bmax.pUnit.md#frag-0110e56e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`tensorAction`](../Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-d801845b) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
@@ -69,7 +71,7 @@ lemma linearFrob_twist_cyclotomicGp (d : ℕ)
     (hσ : ∀ (g : Γ) (x : T), σ g x = ((χ g ^ (-d : ℤ) : ℤ_[p]ˣ) : ℤ_[p]) • ρ g x) :
     linearFrob σ s m = (p : Bmax) ^ (m * d) • linearFrob ρ s m := by
 ```
-<sub>`frag:01c3508c` · L485–491 · uses [`χ`](../Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`linearFrob`](../Basic.lean/12-jump-and-2-more.md#frag-070596fe), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2)</sub>
+<sub>`frag:01c3508c` · L485–491 · uses [`IsPotentiallyCrystalline`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`IsWeilPair`](../Basic.lean/06-IsWeilPair.md#frag-2704684d), [`OverGp`](../Basic.lean/02-OverGp.md#frag-ff0646e8), [`χ`](../Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`linearFrob`](../Basic.lean/12-jump-and-2-more.md#frag-070596fe), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +108,7 @@ TODO(agent): one line saying what this block is.
 
 end
 ```
-<sub>`frag:57f4a90e` · L493–509 · uses [`exists_tate_twist_unit`](../Basic.lean/34-exists_tate_twist_unit.md#frag-61ca678f), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`Dpcris`](../Basic.lean/10-Dpcris-and-3-more.md#frag-80d044e5), [`tensorAction_gp_eq_tensorAction_frobGal`](12-IsAdmissible.of_jointly_injective-and-1-more.md#frag-3947c71d), [`linearFrob`](../Basic.lean/12-jump-and-2-more.md#frag-070596fe), [`Bmax.pUnit`](../Basic.lean/32-Bmax.pUnit.md#frag-0110e56e), [`tensorAction`](../Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-d801845b), [`linearFrob_apply`](14-linearFrob_apply.md#frag-71c9419c) +1 more</sub>
+<sub>`frag:57f4a90e` · L493–509 · uses [`exists_tate_twist_unit`](../Basic.lean/34-exists_tate_twist_unit.md#frag-61ca678f), [`IsPotentiallyCrystalline`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`Dpcris`](../Basic.lean/10-Dpcris-and-3-more.md#frag-80d044e5), [`tensorAction_gp_eq_tensorAction_frobGal`](12-IsAdmissible.of_jointly_injective-and-1-more.md#frag-3947c71d), [`linearFrob`](../Basic.lean/12-jump-and-2-more.md#frag-070596fe), [`Bmax.pUnit`](../Basic.lean/32-Bmax.pUnit.md#frag-0110e56e), [`tensorAction`](../Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-d801845b) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

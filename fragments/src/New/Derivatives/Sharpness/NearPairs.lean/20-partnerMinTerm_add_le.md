@@ -37,6 +37,7 @@ content_hash: cbe9b2c01730
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`, `b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`partnerMinTerm`](16-partnerMinTerm-and-1-more.md#frag-4dc9bdcb)
 - [`partnerMinTerm_le_div`](17-partnerMinTerm_nonneg-and-2-more.md#frag-b3935c62)
@@ -67,7 +68,7 @@ lemma partnerMinTerm_add_le (D : Data P) {p : ℕ} [hp : Fact p.Prime] (τ : D.�
         grw [D.weight_le_b τ, pow_add, ← pow_le_pow_left₀ zero_le_two hp2 e]
     _ = 2 * D.b / p ^ n / 2 / 2 ^ e := by field
 ```
-<sub>`frag:6f58be9a` · L409–418 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`partnerMinTerm`](16-partnerMinTerm-and-1-more.md#frag-4dc9bdcb), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`partnerMinTerm_le_div`](17-partnerMinTerm_nonneg-and-2-more.md#frag-b3935c62), [`weight_le_b`](../../../Reduction/Data/LevelAndTwists.lean/04-weight_le_b-and-2-more.md#frag-0fc68d34)</sub>
+<sub>`frag:6f58be9a` · L409–418 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`partnerMinTerm`](16-partnerMinTerm-and-1-more.md#frag-4dc9bdcb), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`partnerMinTerm_le_div`](17-partnerMinTerm_nonneg-and-2-more.md#frag-b3935c62), [`weight_le_b`](../../../Reduction/Data/LevelAndTwists.lean/04-weight_le_b-and-2-more.md#frag-0fc68d34)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

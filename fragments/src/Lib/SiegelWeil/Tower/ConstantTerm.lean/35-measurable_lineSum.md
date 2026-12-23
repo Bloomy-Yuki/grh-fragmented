@@ -37,6 +37,12 @@ content_hash: a766d085f012
 
 **Depends on:**
 - [`lineSum`](32-lineSum.md#frag-5dac7a25)
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`constTermAt_eq_integral`](05-constTermAt_eq_integral.md#frag-f7d5ab9a)
 - [`thetaTerm`](../../../Weil/DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-cc943f5b) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
 
@@ -60,7 +66,7 @@ lemma measurable_lineSum (y : Submodule E (r' → E)) : Measurable (lineSum A a 
   refine StronglyMeasurable.measurable (.integral_prod_left (Continuous.stronglyMeasurable ?_))
   fun_prop [Splitting.thetaTerm]
 ```
-<sub>`frag:899c7ffe` · L668–673 · uses [`lineSum`](32-lineSum.md#frag-5dac7a25), [`constTermAt_eq_integral`](05-constTermAt_eq_integral.md#frag-f7d5ab9a), [`thetaTerm`](../../../Weil/DualPair/ThetaIntegrals.lean/02-thetaTerm-and-1-more.md#frag-cc943f5b)</sub>
+<sub>`frag:899c7ffe` · L668–673 · uses [`lineSum`](32-lineSum.md#frag-5dac7a25), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`constTermAt_eq_integral`](05-constTermAt_eq_integral.md#frag-f7d5ab9a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

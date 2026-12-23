@@ -39,6 +39,7 @@ content_hash: 8bf221458280
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`fockSpace`](../Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f) · `src/Lib/Weil/Fock/Basic.lean`
 - [`_root_.New.OscillatorRep`](20-_root_.New.OscillatorRep.md#frag-26218bcc)
+- [`FockDualPair`](../../../DiscreteSeries/Theta/FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`swap`](../../../DiscreteSeries/Theta/FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 
 **Used by:**
@@ -78,7 +79,7 @@ structure _root_.New.OscillatorPair (π' : USign ε' →* fockSpace η →L[ℂ]
   /-- π and π' commute. -/
   commute (g : USign ε) (h : USign ε') : Commute (π g) (π' h)
 ```
-<sub>`frag:277684b2` · L521–530 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`fockSpace`](../Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`_root_.New.OscillatorRep`](20-_root_.New.OscillatorRep.md#frag-26218bcc), [`swap`](../../../DiscreteSeries/Theta/FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720)</sub>
+<sub>`frag:277684b2` · L521–530 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`fockSpace`](../Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`_root_.New.OscillatorRep`](20-_root_.New.OscillatorRep.md#frag-26218bcc), [`FockDualPair`](../../../DiscreteSeries/Theta/FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`swap`](../../../DiscreteSeries/Theta/FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

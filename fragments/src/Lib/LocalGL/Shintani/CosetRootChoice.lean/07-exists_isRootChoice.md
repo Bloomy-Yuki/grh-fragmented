@@ -39,6 +39,7 @@ content_hash: 9d7277b54c98
 - [`IsRootChoice`](03-IsRootChoice.md#frag-409a52a0)
 - [`IsTameAtLevel`](../../../GaloisRep/BaseChange/Defs.lean/04-IsTameAtLevel-and-2-more.md#frag-61374f17) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 - [`isTameAtLevel_gal`](../../../GaloisRep/Hilbert90/TameActions.lean/05-isTameAtLevel_gal.md#frag-9ea86d4b) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
+- [`IsTameAtLevel.exists_prod_range_pow_apply_eq`](../../../GaloisRep/Hilbert90/TameActions.lean/29-IsTameAtLevel.exists_prod_range_pow_apply_eq.md#frag-96063062) · `src/Lib/GaloisRep/Hilbert90/TameActions.lean`
 
 **Used by:**
 - [`exists_isRootChoice_GL`](../CosetDescent.lean/08-exists_isRootChoice_GL.md#frag-3d6459fb) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
@@ -149,7 +150,7 @@ TODO(agent): one line saying what this block is.
     exact ⟨a, congrArg inl ha⟩
   · simp [ev, lift_apply, Finsupp.sum, sum_mem, B.smul_mem, pow_mem hγ]
 ```
-<sub>`frag:c8b8fad7` · L197–253 · uses [`IsTameAtLevel`](../../../GaloisRep/BaseChange/Defs.lean/04-IsTameAtLevel-and-2-more.md#frag-61374f17), [`isTameAtLevel_gal`](../../../GaloisRep/Hilbert90/TameActions.lean/05-isTameAtLevel_gal.md#frag-9ea86d4b)</sub>
+<sub>`frag:c8b8fad7` · L197–253 · uses [`IsTameAtLevel`](../../../GaloisRep/BaseChange/Defs.lean/04-IsTameAtLevel-and-2-more.md#frag-61374f17), [`isTameAtLevel_gal`](../../../GaloisRep/Hilbert90/TameActions.lean/05-isTameAtLevel_gal.md#frag-9ea86d4b), [`IsTameAtLevel.exists_prod_range_pow_apply_eq`](../../../GaloisRep/Hilbert90/TameActions.lean/29-IsTameAtLevel.exists_prod_range_pow_apply_eq.md#frag-96063062)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

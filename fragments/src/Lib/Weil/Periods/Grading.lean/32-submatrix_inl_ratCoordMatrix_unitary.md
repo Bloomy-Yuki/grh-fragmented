@@ -39,6 +39,8 @@ content_hash: f204527658e8
 **Depends on:**
 - [`G`, `stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`besselGroup`](09-besselGroup.md#frag-1c1be7eb)
+- [`Grading`](03-Grading.md#frag-8d1e1435)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.ratCoordMatrix`, `gradedGram`](02-gradedBlocks-and-2-more.md#frag-b8c820a6)
 - [`mem_besselGroup_iff`](29-mem_besselGroup_iff.md#frag-9763ce49)
 - [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -67,7 +69,7 @@ lemma submatrix_inl_ratCoordMatrix_unitary {g : G E ε} (hg : g ∈ Y.besselGrou
         (V.ratCoordMatrix g).submatrix (Y.indexEquiv ∘ Sum.inl) (Y.indexEquiv ∘ Sum.inl) =
       stdForm E (1 : X → ℤˣ) := by
 ```
-<sub>`frag:7dc7e474` · L561–567 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a)</sub>
+<sub>`frag:7dc7e474` · L561–567 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +103,7 @@ TODO(agent): one line saying what this block is.
       rw [show (V.ratCoordMatrix g)ᴴ * V.J.map toAdele * V.ratCoordMatrix g = V.J.map toAdele from
         (V.toRatCoords g).2, Y.submatrix_inl_map_J]
 ```
-<sub>`frag:6439eb2a` · L569–582 · uses [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`mem_besselGroup_iff`](29-mem_besselGroup_iff.md#frag-9763ce49), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`gradedGram`](02-gradedBlocks-and-2-more.md#frag-8797489a), [`toRatCoords`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-239b4619), [`submatrix_inl_map_J`](31-submatrix_inl_map_J.md#frag-63b70c25)</sub>
+<sub>`frag:6439eb2a` · L569–582 · uses [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Grading`](03-Grading.md#frag-8d1e1435), [`mem_besselGroup_iff`](29-mem_besselGroup_iff.md#frag-9763ce49), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`gradedGram`](02-gradedBlocks-and-2-more.md#frag-8797489a), [`toRatCoords`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-239b4619) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

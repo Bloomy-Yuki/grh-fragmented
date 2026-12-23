@@ -48,7 +48,12 @@ content_hash: eba7e698a64d
 - [`artinAt`](../../Local/ArtinMap.lean/05-artinAt.md#frag-f09a1377) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`placeOver`](../../GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`FinPlace.isPlaceOver_placeOver`](../../Places/ValuationSubrings.lean/11-FinPlace.isPlaceOver_placeOver.md#frag-a058cfc1) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
+- [`exists_ordRat_eq_intCast`](../../Places/DecompositionCompletion.lean/33-exists_ordRat_eq_intCast.md#frag-d119158f) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`exists_isFrob`](../../Places/DecompositionCompletion.lean/28-exists_isFrob.md#frag-0cf15049) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`ordRat_eq_zero_iff`](../../Places/DecompositionCompletion.lean/29-ordRat_eq_zero_iff.md#frag-57ea2876) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`ordRat_ofBase`](../../Places/DecompositionCompletion.lean/31-ordRat_ofBase.md#frag-6c99f8f7) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`abelianLift_artinAt_of_inertiaGroup_le_ker`](../ArtinMap.lean/08-abelianLift_artinAt_of_inertiaGroup_le_ker.md#frag-f5e2ca26) · `src/Lib/ClassField/Global/ArtinMap.lean`
 - [`abelianLift_artinMap_eq_finprod`](../ArtinMap.lean/10-abelianLift_artinMap_eq_finprod.md#frag-3dff3dfa) · `src/Lib/ClassField/Global/ArtinMap.lean`
 
 **Used by:**
@@ -142,7 +147,7 @@ TODO(agent): one line saying what this block is.
     simpa [h_factor] using h_art
   simpa only [neg_smul, Finset.sum_neg_distrib, neg_eq_zero, ← ofAdd_sum, ofAdd_eq_one] using h_prod
 ```
-<sub>`frag:37904347` · L280–316 · uses [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0), [`artinAt`](../../Local/ArtinMap.lean/05-artinAt.md#frag-f09a1377), [`ideleAt`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-7f56aaff), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`placeOver`](../../GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289) +7 more</sub>
+<sub>`frag:37904347` · L280–316 · uses [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0), [`artinAt`](../../Local/ArtinMap.lean/05-artinAt.md#frag-f09a1377), [`ideleAt`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-7f56aaff), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`placeOver`](../../GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

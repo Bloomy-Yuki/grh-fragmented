@@ -59,6 +59,7 @@ content_hash: 4305e77dba06
 - [`New.Variety.projSpace`](../ProjectiveSpace.lean/02-New.Variety.projSpace.md#frag-c2b4a387) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
 - [`HasFlatValues`](../../Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`cup`](../../Hodge/CupProduct.lean/29-cup.md#frag-ff232eb4) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`_root_.CategoryTheory.Functor.mulPairing`](../../Hodge/Site.lean/12-hodgeCoeff-and-2-more.md#frag-3711217f) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`abTensor`](../../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`TotalH.comp`](../../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`map`, `_root_.CategoryTheory.Abelian.Ext.toTotalH`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
@@ -108,7 +109,7 @@ private lemma eq_zero_of_cup_eq_zero_of_isTodaCancellation {B K : AbFunctor Padi
       0) :
     x = 0 := by
 ```
-<sub>`frag:288c8bd1` · L622–643 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`PadicTest`](../../../PadicComparison/Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`twoDiscs`](../../ProjectiveLine/PerfectLine.lean/05-tiltPointsSum-and-1-more.md#frag-b04fbd1d), [`genericOver`](../../../PadicComparison/HodgeTate/GenericFibre.lean/25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`unimodular`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d23aed11), [`onePointFunctor`](../../TorsionTheories.lean/02-onePointFunctor.md#frag-7a2e18ec) +16 more</sub>
+<sub>`frag:288c8bd1` · L622–643 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`PadicTest`](../../../PadicComparison/Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`twoDiscs`](../../ProjectiveLine/PerfectLine.lean/05-tiltPointsSum-and-1-more.md#frag-b04fbd1d), [`genericOver`](../../../PadicComparison/HodgeTate/GenericFibre.lean/25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`unimodular`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d23aed11), [`onePointFunctor`](../../TorsionTheories.lean/02-onePointFunctor.md#frag-7a2e18ec) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -158,7 +159,7 @@ TODO(agent): one line saying what this block is.
   rw [pullbackAlong_tensorPoint_comp_eq_self x.toTotalH h_unit] at h_vanish
   exact DirectSum.of_injective n (h_vanish.trans (map_zero _).symm)
 ```
-<sub>`frag:25ea226e` · L645–674 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`PadicTest`](../../../PadicComparison/Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`abTensor`](../../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054), [`genericCoeff`](../../../PadicComparison/HodgeTate/GenericFibre.lean/23-genericCoeff.md#frag-abf4cf87), [`genericAlg`](../../../PadicComparison/HodgeTate/GenericFibre.lean/21-genericAlg.md#frag-281dd77c), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`TotalH.comp`](../../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) +15 more</sub>
+<sub>`frag:25ea226e` · L645–674 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`PadicTest`](../../../PadicComparison/Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`abTensor`](../../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054), [`genericCoeff`](../../../PadicComparison/HodgeTate/GenericFibre.lean/23-genericCoeff.md#frag-abf4cf87), [`genericAlg`](../../../PadicComparison/HodgeTate/GenericFibre.lean/21-genericAlg.md#frag-281dd77c), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`TotalH.comp`](../../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

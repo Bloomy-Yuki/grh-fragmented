@@ -38,6 +38,7 @@ content_hash: 9918a93ca092
 
 **Depends on:**
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`, `E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`dualVector`, `ceilLogQ₁`](14-ceilLogQ1-and-2-more.md#frag-28a5b286)
 - [`quadGen`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb) · `src/Lib/CM/Sigma/Basic.lean`
@@ -45,6 +46,7 @@ content_hash: 9918a93ca092
 - [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`orbit`](12-orbit.md#frag-bc37d955)
 - [`isTightFrame_sumElim_inv_pow_orbit`](24-isTightFrame_sumElim_inv_pow_orbit.md#frag-cbf7c47c)
+- [`IsTightFrame.replace_pairs`](04-IsTightFrame.replace_pairs.md#frag-05b1ce68)
 - [`sum_dualVector_mul_conj`](17-sum_dualVector_mul_conj.md#frag-1a629179)
 - [`sum_mul_conj_dualVector`](18-sum_mul_conj_dualVector.md#frag-4429c77a)
 - [`one_lt_q₁`](22-exists_pow_add_conj_pow_eq_intCast-and-1-more.md#frag-5db22977)
@@ -77,7 +79,7 @@ lemma exists_isTightFrame_factor_eq_add {ν : Fin (P.q₁ s).totient → ℕ}
       (h : ℤ) = P.q₁ s * (1 + ∑ i : Fin (P.q₁ s).totient, ν i : ℕ) + t ∧
       ∃ i : I, v i = P.ζ s * P.dualVector s ((P.q₁ s).totient - 1) := by
 ```
-<sub>`frag:0919f0d3` · L505–518 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`dualVector`](14-ceilLogQ1-and-2-more.md#frag-28a5b286), [`quadGen`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`ceilLogQ₁`](14-ceilLogQ1-and-2-more.md#frag-b65b8a43), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b)</sub>
+<sub>`frag:0919f0d3` · L505–518 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`dualVector`](14-ceilLogQ1-and-2-more.md#frag-28a5b286), [`quadGen`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`ceilLogQ₁`](14-ceilLogQ1-and-2-more.md#frag-b65b8a43), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +124,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨h, ↥(univ.map pair)ᶜ ⊕ Fin (P.q₁ s).totient, inferInstance, _, h_frame,
     by rw [h_length, Nat.cast_mul (P.q₁ s)], .inl ⟨i₀, hi₀_mem⟩, hi₀⟩
 ```
-<sub>`frag:6211016b` · L520–544 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b), [`orbit`](12-orbit.md#frag-bc37d955), [`dualVector`](14-ceilLogQ1-and-2-more.md#frag-28a5b286), [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7), [`isTightFrame_sumElim_inv_pow_orbit`](24-isTightFrame_sumElim_inv_pow_orbit.md#frag-cbf7c47c) +3 more</sub>
+<sub>`frag:6211016b` · L520–544 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b), [`orbit`](12-orbit.md#frag-bc37d955), [`dualVector`](14-ceilLogQ1-and-2-more.md#frag-28a5b286), [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

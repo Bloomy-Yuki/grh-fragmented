@@ -37,9 +37,11 @@ content_hash: ea2e39f310ef
 **Source:** [`src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean` L385–410](../../../../../../src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean#L385-L410) · **File overview:** [VacuumCoefficients.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`localLevel`, `Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`vacuumCoeff`, `cosetRep`](03-vacuumCoeff-and-1-more.md#frag-063b1d90)
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`bijective_mk_cosetRep_mul`](22-bijective_mk_cosetRep_mul.md#frag-3aba0dd0)
 - [`Gf.supportedOn_mono`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-2c9104f5) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`vacuumCoeff_mul_of_disjoint`](23-vacuumCoeff_mul_of_disjoint.md#frag-012c0406)
@@ -89,7 +91,7 @@ lemma summable_norm_vacuumCoeff_union (h_disj : Disjoint A₁.conjClosure A₂) 
     (h₂ : Summable fun q : Gf E n ⧸ localLevel n A₂ ↦ ‖vacuumCoeff M b (cosetRep q).val‖) :
     Summable fun q : Gf E n ⧸ localLevel n (A₁ ∪ A₂) ↦ ‖vacuumCoeff M b (cosetRep q).val‖ := by
 ```
-<sub>`frag:485a1b2d` · L388–394 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`vacuumCoeff`](03-vacuumCoeff-and-1-more.md#frag-063b1d90), [`cosetRep`](03-vacuumCoeff-and-1-more.md#frag-84c491a4)</sub>
+<sub>`frag:485a1b2d` · L388–394 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`vacuumCoeff`](03-vacuumCoeff-and-1-more.md#frag-063b1d90), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`cosetRep`](03-vacuumCoeff-and-1-more.md#frag-84c491a4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +126,7 @@ TODO(agent): one line saying what this block is.
 
 end Union
 ```
-<sub>`frag:bcdb4766` · L396–410 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`vacuumCoeff`](03-vacuumCoeff-and-1-more.md#frag-063b1d90), [`cosetRep`](03-vacuumCoeff-and-1-more.md#frag-84c491a4), [`bijective_mk_cosetRep_mul`](22-bijective_mk_cosetRep_mul.md#frag-3aba0dd0), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`Gf.supportedOn_mono`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-2c9104f5), [`vacuumCoeff_mul_of_disjoint`](23-vacuumCoeff_mul_of_disjoint.md#frag-012c0406) +2 more</sub>
+<sub>`frag:bcdb4766` · L396–410 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localLevel`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-9e3736dc), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`vacuumCoeff`](03-vacuumCoeff-and-1-more.md#frag-063b1d90), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`cosetRep`](03-vacuumCoeff-and-1-more.md#frag-84c491a4), [`bijective_mk_cosetRep_mul`](22-bijective_mk_cosetRep_mul.md#frag-3aba0dd0), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

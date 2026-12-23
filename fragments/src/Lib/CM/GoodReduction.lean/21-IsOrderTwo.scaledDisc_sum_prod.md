@@ -38,7 +38,8 @@ content_hash: 4b1a655210ba
 
 **Depends on:** nothing else in this project.
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`scaledDisc_sum_prod`](31-scaledDisc_sum_prod.md#frag-5a294f4c)
 <!-- /frag:links -->
 
 <a id="frag-5e31f02a"></a>

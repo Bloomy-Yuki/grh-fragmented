@@ -38,6 +38,8 @@ content_hash: d597f50616f2
 **Depends on:**
 - [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`exists_char_hasWeight`](14-exists_char_hasWeight.md#frag-945ada89)
 
 **Used by:**
@@ -65,7 +67,7 @@ TODO(agent): one line saying what this block is.
 at j = 0) and trivial tame part. -/
 def chiZero : AutChar D.E := (D.exists_char_hasWeight 1 0).choose
 ```
-<sub>`frag:7278d9d3` · L284–286 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`exists_char_hasWeight`](14-exists_char_hasWeight.md#frag-945ada89)</sub>
+<sub>`frag:7278d9d3` · L284–286 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`exists_char_hasWeight`](14-exists_char_hasWeight.md#frag-945ada89)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +90,7 @@ TODO(agent): one line saying what this block is.
 (`New.Data.chiMLocal`). -/
 def chiM : AutChar D.E := (D.exists_char_hasWeight 0 1).choose
 ```
-<sub>`frag:1e251fbd` · L289–291 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`exists_char_hasWeight`](14-exists_char_hasWeight.md#frag-945ada89)</sub>
+<sub>`frag:1e251fbd` · L289–291 · uses [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`exists_char_hasWeight`](14-exists_char_hasWeight.md#frag-945ada89)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

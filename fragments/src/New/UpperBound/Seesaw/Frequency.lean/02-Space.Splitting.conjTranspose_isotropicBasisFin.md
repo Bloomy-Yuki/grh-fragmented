@@ -38,6 +38,7 @@ content_hash: fab9b1e1c252
 
 **Depends on:**
 - [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`xFin`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`_root_.New.Space.Splitting.isotropicBasisFin`](../EdgePairEvaluation.lean/10-_root_.New.Space.Splitting.iFin-and-1-more.md#frag-d8c0dde1) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
@@ -45,7 +46,8 @@ content_hash: fab9b1e1c252
 - [`gram_xFin`](../../../../Lib/Weil/Periods/Grading.lean/43-gram_xFin.md#frag-ba9c5126) · `src/Lib/Weil/Periods/Grading.lean`
 - [`star_algebraMap_finAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-c32ffb4d) · `src/Lib/Adelic/Adeles/Basic.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_mapsTo_lattice_hasDegreeGe_sub_smul_stringMap`](09-exists_mapsTo_lattice_hasDegreeGe_sub_smul_stringMap.md#frag-47e5dfc5)
 <!-- /frag:links -->
 
 <a id="frag-b5f519bf"></a>
@@ -65,7 +67,7 @@ lemma Space.Splitting.conjTranspose_isotropicBasisFin {p : Type} [Fintype p] [De
     (D : V.Splitting V' p) : D.isotropicBasisFinᴴ = (D.kᴴ * V.J).map (algebraMap E (𝔸f E)) *
       V.xFin.val := by
 ```
-<sub>`frag:b5f519bf` · L54–60 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`xFin`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e)</sub>
+<sub>`frag:b5f519bf` · L54–60 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`xFin`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +95,7 @@ TODO(agent): one line saying what this block is.
   rw [h_frame, conjTranspose_mul, h_dual, Matrix.map_mul, Matrix.mul_assoc,
     conjTranspose_map _ fun a ↦ (star_algebraMap_finAdele a).symm]
 ```
-<sub>`frag:72e388e3` · L62–69 · uses [`_root_.New.Space.Splitting.isotropicBasisFin`](../EdgePairEvaluation.lean/10-_root_.New.Space.Splitting.iFin-and-1-more.md#frag-d8c0dde1), [`xFin`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`gram_inv_of_gram_eq`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-9e132d70), [`gram_xFin`](../../../../Lib/Weil/Periods/Grading.lean/43-gram_xFin.md#frag-ba9c5126), [`star_algebraMap_finAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-c32ffb4d)</sub>
+<sub>`frag:72e388e3` · L62–69 · uses [`_root_.New.Space.Splitting.isotropicBasisFin`](../EdgePairEvaluation.lean/10-_root_.New.Space.Splitting.iFin-and-1-more.md#frag-d8c0dde1), [`xFin`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`gram_inv_of_gram_eq`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-9e132d70), [`gram_xFin`](../../../../Lib/Weil/Periods/Grading.lean/43-gram_xFin.md#frag-ba9c5126), [`star_algebraMap_finAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-c32ffb4d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,13 @@ content_hash: 9a727eff857c
 
 **Depends on:**
 - [`Fits`](../PoincareSeries.lean/02-Fits.md#frag-0d753256) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Shape.besselGraph`](../../Bessel/Average.lean/03-Shape.besselGraph.md#frag-60b751c4) · `src/New/Spanning/Bessel/Average.lean`
 - [`Shape.besselGraphMeasure`](../../Bessel/Average.lean/07-Shape.besselGraphMeasure-and-2-more.md#frag-dd773935) · `src/New/Spanning/Bessel/Average.lean`
 - [`besselReal`](../../../../Lib/Weil/Periods/Equivariant.lean/29-besselReal-and-1-more.md#frag-a7c7bea0) · `src/Lib/Weil/Periods/Equivariant.lean`
@@ -68,7 +75,7 @@ lemma exists_integral_pi_eq (h : S.Fits V l kw Y η) :
           ∂(Measure.pi fun _ : InfinitePlace E ↦ 𝔰.besselGraphMeasure) =
         c * ∫ s : Y.besselReal, F (h.besselRealToPi s) ∂haar := by
 ```
-<sub>`frag:4a7d8a11` · L250–260 · uses [`Fits`](../PoincareSeries.lean/02-Fits.md#frag-0d753256), [`Shape.besselGraph`](../../Bessel/Average.lean/03-Shape.besselGraph.md#frag-60b751c4), [`Shape.besselGraphMeasure`](../../Bessel/Average.lean/07-Shape.besselGraphMeasure-and-2-more.md#frag-dd773935), [`besselReal`](../../../../Lib/Weil/Periods/Equivariant.lean/29-besselReal-and-1-more.md#frag-a7c7bea0), [`besselRealToPi`](11-besselRealToPi.md#frag-9a41567c)</sub>
+<sub>`frag:4a7d8a11` · L250–260 · uses [`Fits`](../PoincareSeries.lean/02-Fits.md#frag-0d753256), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +107,7 @@ TODO(agent): one line saying what this block is.
   calc _ = ∫ q, F q ∂(haarScalarFactor μ ν • ν) := by rw [← isMulLeftInvariant_eq_smul μ ν]
     _ = _ := by rw [integral_smul_nnreal_measure, h_map, NNReal.smul_def, Complex.real_smul]
 ```
-<sub>`frag:44a51e08` · L262–273 · uses [`Shape.besselGraph`](../../Bessel/Average.lean/03-Shape.besselGraph.md#frag-60b751c4), [`Shape.besselGraphMeasure`](../../Bessel/Average.lean/07-Shape.besselGraphMeasure-and-2-more.md#frag-dd773935), [`besselRealEquiv`](15-besselRealEquiv.md#frag-30133bd1), [`besselReal`](../../../../Lib/Weil/Periods/Equivariant.lean/29-besselReal-and-1-more.md#frag-a7c7bea0), [`besselRealToPi`](11-besselRealToPi.md#frag-9a41567c)</sub>
+<sub>`frag:44a51e08` · L262–273 · uses [`Shape.besselGraph`](../../Bessel/Average.lean/03-Shape.besselGraph.md#frag-60b751c4), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.besselGraphMeasure`](../../Bessel/Average.lean/07-Shape.besselGraphMeasure-and-2-more.md#frag-dd773935), [`besselRealEquiv`](15-besselRealEquiv.md#frag-30133bd1), [`besselReal`](../../../../Lib/Weil/Periods/Equivariant.lean/29-besselReal-and-1-more.md#frag-a7c7bea0), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

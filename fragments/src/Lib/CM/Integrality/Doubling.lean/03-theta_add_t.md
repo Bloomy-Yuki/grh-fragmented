@@ -37,6 +37,7 @@ content_hash: 82f80bc41fed
 
 **Depends on:**
 - [`twistedTranslate`, `θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`twistedTranslate_t_sigma_zero_ne_zero`](02-isIsogeny_two-and-2-more.md#frag-22eb0124)
 - [`thetaShift_apply_apply`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/12-differentiable_thetaShift-and-4-more.md#frag-dba9816a) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`sigma_add_two_t`](../../Sigma/ThetaSections.lean/09-sigma_add_two_t.md#frag-895a713b) · `src/Lib/CM/Sigma/ThetaSections.lean`
@@ -60,7 +61,7 @@ lemma theta_add_t (z : ℂ) :
     C.twistedTranslate 1 C.t C.σ 0 * C.θ (z + C.t) =
       -exp (C.hermitianForm C.t z + C.hermitianForm C.t C.t / 2) * C.σ z := by
 ```
-<sub>`frag:7396ac4c` · L82–86 · uses [`twistedTranslate`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
+<sub>`frag:7396ac4c` · L82–86 · uses [`twistedTranslate`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +90,7 @@ TODO(agent): one line saying what this block is.
   simp only [exp_add]
   ring
 ```
-<sub>`frag:b709456d` · L88–96 · uses [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`twistedTranslate_t_sigma_zero_ne_zero`](02-isIsogeny_two-and-2-more.md#frag-22eb0124), [`twistedTranslate`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`thetaShift_apply_apply`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/12-differentiable_thetaShift-and-4-more.md#frag-dba9816a), [`sigma_add_two_t`](../../Sigma/ThetaSections.lean/09-sigma_add_two_t.md#frag-895a713b)</sub>
+<sub>`frag:b709456d` · L88–96 · uses [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`twistedTranslate_t_sigma_zero_ne_zero`](02-isIsogeny_two-and-2-more.md#frag-22eb0124), [`twistedTranslate`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`thetaShift_apply_apply`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/12-differentiable_thetaShift-and-4-more.md#frag-dba9816a), [`sigma_add_two_t`](../../Sigma/ThetaSections.lean/09-sigma_add_two_t.md#frag-895a713b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

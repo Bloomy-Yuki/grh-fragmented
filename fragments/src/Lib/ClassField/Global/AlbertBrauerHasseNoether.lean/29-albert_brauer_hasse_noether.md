@@ -40,9 +40,11 @@ content_hash: a860ea0e2c54
 - [`ClosurePlace`, `decompGroup`, `IsComplexConj`, `Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsPlaceOver`, `unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`resH2`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`pairMapH2`](../../GaloisCohomology/ContinuousCocycles.lean/08-pairMapH2.md#frag-4b399738) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`mem_of_prime_step`](../../GaloisCohomology/ShapiroCorestriction.lean/19-mem_of_prime_step.md#frag-0008da12) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
 - [`resH2_subgroupOf_eq_zero_symm`](../../GaloisCohomology/ShapiroCorestriction.lean/18-resH2_subgroupOf_eq_zero_symm.md#frag-616788f5) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
+- [`isPlaceOver_below`](../../Places/ValuationSubrings.lean/08-of_le_centrePrime-and-2-more.md#frag-6215b4ca) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`QZChar.ker`, `fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`New.QZChar.exists_ker_eq_of_isCyclic`](../../GaloisCohomology/ShapiroCorestriction.lean/04-New.QZChar.exists_ker_eq_of_isCyclic.md#frag-7fb321ef) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
@@ -82,7 +84,7 @@ lemma albert_brauer_hasse_noether (α : (unitsModule Γ).H2)
     (h_res : (unitsModule Γ).resH2 U α = 0) :
     α = 0 := by
 ```
-<sub>`frag:69a9d770` · L739–749 · uses [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`IsComplexConj`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-e2dbdbf4)</sub>
+<sub>`frag:69a9d770` · L739–749 · uses [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`IsComplexConj`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-e2dbdbf4), [`resH2`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -145,7 +147,7 @@ TODO(agent): one line saying what this block is.
 
 end New
 ```
-<sub>`frag:4861916a` · L751–793 · uses [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`pairMapH2`](../../GaloisCohomology/ContinuousCocycles.lean/08-pairMapH2.md#frag-4b399738), [`mem_of_prime_step`](../../GaloisCohomology/ShapiroCorestriction.lean/19-mem_of_prime_step.md#frag-0008da12), [`resH2_subgroupOf_eq_zero_symm`](../../GaloisCohomology/ShapiroCorestriction.lean/18-resH2_subgroupOf_eq_zero_symm.md#frag-616788f5), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`QZChar.ker`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0), [`New.QZChar.exists_ker_eq_of_isCyclic`](../../GaloisCohomology/ShapiroCorestriction.lean/04-New.QZChar.exists_ker_eq_of_isCyclic.md#frag-7fb321ef) +15 more</sub>
+<sub>`frag:4861916a` · L751–793 · uses [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`pairMapH2`](../../GaloisCohomology/ContinuousCocycles.lean/08-pairMapH2.md#frag-4b399738), [`mem_of_prime_step`](../../GaloisCohomology/ShapiroCorestriction.lean/19-mem_of_prime_step.md#frag-0008da12), [`resH2_subgroupOf_eq_zero_symm`](../../GaloisCohomology/ShapiroCorestriction.lean/18-resH2_subgroupOf_eq_zero_symm.md#frag-616788f5), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`isPlaceOver_below`](../../Places/ValuationSubrings.lean/08-of_le_centrePrime-and-2-more.md#frag-6215b4ca), [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`QZChar.ker`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

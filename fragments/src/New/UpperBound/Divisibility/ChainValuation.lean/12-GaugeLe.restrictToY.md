@@ -36,6 +36,8 @@ content_hash: 307d5ef51e30
 **Source:** [`src/New/UpperBound/Divisibility/ChainValuation.lean` L367–373](../../../../../../src/New/UpperBound/Divisibility/ChainValuation.lean#L367-L373) · **File overview:** [ChainValuation.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06) · `src/New/UpperBound/Objects/Columns.lean`
 - [`GaugeLe`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-cb2d7021) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`restrictToY`](../../Objects/Columns.lean/42-restrictToY.md#frag-7b0d9475) · `src/New/UpperBound/Objects/Columns.lean`
@@ -65,7 +67,7 @@ lemma GaugeLe.restrictToY (hp : p ≠ D.N) {c : ℝ} {φ : D.FormX D.m} (hφ : G
     (by simp [D.natCast_notMem_and_star_notMem_piNPlaces_of_ne hp, p_mem_inducedPlace,
       Units.ext_iff]) hφ
 ```
-<sub>`frag:0a67f5ec` · L367–373 · uses [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06), [`GaugeLe`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-cb2d7021), [`restrictToY`](../../Objects/Columns.lean/42-restrictToY.md#frag-7b0d9475), [`GaugeLe.restrictToY_of_diag`](11-GaugeLe.restrictToY_of_diag.md#frag-26927144), [`natCast_notMem_and_star_notMem_piNPlaces_of_ne`](02-natCast_notMem_and_star_notMem_piNPlaces_of_ne.md#frag-1f167741), [`p_mem_inducedPlace`](../MarkedPrimes.lean/12-IsSmallNonsplit.not_dvd_M_mul_N-and-3-more.md#frag-1fc03042)</sub>
+<sub>`frag:0a67f5ec` · L367–373 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06), [`GaugeLe`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-cb2d7021), [`restrictToY`](../../Objects/Columns.lean/42-restrictToY.md#frag-7b0d9475), [`GaugeLe.restrictToY_of_diag`](11-GaugeLe.restrictToY_of_diag.md#frag-26927144), [`natCast_notMem_and_star_notMem_piNPlaces_of_ne`](02-natCast_notMem_and_star_notMem_piNPlaces_of_ne.md#frag-1f167741), [`p_mem_inducedPlace`](../MarkedPrimes.lean/12-IsSmallNonsplit.not_dvd_M_mul_N-and-3-more.md#frag-1fc03042)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

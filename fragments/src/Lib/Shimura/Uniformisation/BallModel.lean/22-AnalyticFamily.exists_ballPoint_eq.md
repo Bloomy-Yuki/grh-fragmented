@@ -38,12 +38,14 @@ content_hash: 6c97881fd934
 
 **Depends on:**
 - [`AnalyticFamily`](03-AnalyticFamily.md#frag-65703540)
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`IsSignedFrameFor`](../AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-95f54f34) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`positiveBall`, `formReflection`](07-positiveBall-and-1-more.md#frag-032484e8)
 - [`ModuliPoint`](../AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`AnalyticFamily.ballPoint`](20-AnalyticFamily.ballPoint.md#frag-6fce54f3)
+- [`IsSignedFrameFor.conjTranspose_mul_mul_eq_smul`](../../HeckeTower/HeckeData.lean/39-IsSignedFrameFor.conjTranspose_mul_mul_eq_smul.md#frag-f39acf0f) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`exists_eq_formReflection`](08-exists_eq_formReflection.md#frag-d47b7599)
 
 **Used by:**
@@ -74,7 +76,7 @@ lemma AnalyticFamily.exists_ballPoint_eq {ν : ℕ} (f : AnalyticFamily D)
     (a : ModuliPoint E D.Index ν) (ha : a.frame = f.frame) :
     ∃ p ∈ f.domain.carrier ×ˢ .univ, f.ballPoint 0 p = a := by
 ```
-<sub>`frag:ff32bde9` · L805–818 · uses [`AnalyticFamily`](03-AnalyticFamily.md#frag-65703540), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`IsSignedFrameFor`](../AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-95f54f34), [`positiveBall`](07-positiveBall-and-1-more.md#frag-032484e8), [`formReflection`](07-positiveBall-and-1-more.md#frag-1fc50b28), [`ModuliPoint`](../AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`AnalyticFamily.ballPoint`](20-AnalyticFamily.ballPoint.md#frag-6fce54f3)</sub>
+<sub>`frag:ff32bde9` · L805–818 · uses [`AnalyticFamily`](03-AnalyticFamily.md#frag-65703540), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`IsSignedFrameFor`](../AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-95f54f34), [`positiveBall`](07-positiveBall-and-1-more.md#frag-032484e8), [`formReflection`](07-positiveBall-and-1-more.md#frag-1fc50b28), [`ModuliPoint`](../AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +118,7 @@ TODO(agent): one line saying what this block is.
   simp [hℓ b hbU, hbU, hb, formReflection, ext_iff_mulVec, funext_iff, field, mulVec_smul,
     smul_mulVec, vecMulVec_mulVec, ← dotProduct_mulVec]
 ```
-<sub>`frag:5de5e72c` · L820–841 · uses [`exists_eq_formReflection`](08-exists_eq_formReflection.md#frag-d47b7599), [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`positiveBall`](07-positiveBall-and-1-more.md#frag-032484e8), [`formReflection`](07-positiveBall-and-1-more.md#frag-1fc50b28)</sub>
+<sub>`frag:5de5e72c` · L820–841 · uses [`IsSignedFrameFor.conjTranspose_mul_mul_eq_smul`](../../HeckeTower/HeckeData.lean/39-IsSignedFrameFor.conjTranspose_mul_mul_eq_smul.md#frag-f39acf0f), [`exists_eq_formReflection`](08-exists_eq_formReflection.md#frag-d47b7599), [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`positiveBall`](07-positiveBall-and-1-more.md#frag-032484e8), [`formReflection`](07-positiveBall-and-1-more.md#frag-1fc50b28)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

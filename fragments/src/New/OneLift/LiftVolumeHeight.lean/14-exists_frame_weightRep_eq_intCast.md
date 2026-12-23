@@ -38,6 +38,8 @@ content_hash: c5fe95f93555
 
 **Depends on:**
 - [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`U`](../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`stdSpace`](../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -47,6 +49,7 @@ content_hash: c5fe95f93555
 - [`WeylIndex`](../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`gramForm`](../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`weylNormSq`](../../../Lib/GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`Space.weightRep`](../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`exists_tightFrame`](../../../Lib/GLn/SchurModule/GramMatrix.lean/20-exists_tightFrame.md#frag-8b2b0692) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 - [`gramForm_map_weightRep`](../../../Lib/GLn/SchurModule/SchurNorm.lean/15-gramForm_map_weightRep.md#frag-9ffefb21) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
 - [`coe_weylNormSq`](../../../Lib/GLn/SchurModule/GramMatrix.lean/17-coe_weylNormSq.md#frag-87326120) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
@@ -90,7 +93,7 @@ lemma exists_frame_weightRep_eq_intCast (j : D.LiftIndex)
         (σ : ℂ ≃+* ℂ),
         weylNormSq (σ ∘ η T) ≤ (hookNumberMinus j : ℝ) ^ 2 := by
 ```
-<sub>`frag:14eed0e3` · L301–325 · uses [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`U`](../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`E`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`SecondFactorIndex`](../ComparisonOperator/ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74), [`ColumnFilling`](../../../Lib/GLn/SchurModule/TensorModel.lean/05-ColumnFilling-and-2-more.md#frag-b4725972), [`untwistedDescentPair`](../ComparisonOperator/ExchangeData.lean/09-PadIndex-and-9-more.md#frag-4e1ec647), [`WeylIndex`](../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) +2 more</sub>
+<sub>`frag:14eed0e3` · L301–325 · uses [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`U`](../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`E`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`SecondFactorIndex`](../ComparisonOperator/ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74), [`ColumnFilling`](../../../Lib/GLn/SchurModule/TensorModel.lean/05-ColumnFilling-and-2-more.md#frag-b4725972) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -146,7 +149,7 @@ TODO(agent): one line saying what this block is.
     rw [star_star, h_fix] at h_value
     exact (Complex.ofReal_injective h_value).le.trans (h_norm T)
 ```
-<sub>`frag:daa28673` · L327–362 · uses [`WeylIndex`](../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`SecondFactorIndex`](../ComparisonOperator/ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74), [`untwistedDescentPair`](../ComparisonOperator/ExchangeData.lean/09-PadIndex-and-9-more.md#frag-4e1ec647), [`ColumnFilling`](../../../Lib/GLn/SchurModule/TensorModel.lean/05-ColumnFilling-and-2-more.md#frag-b4725972), [`gramForm`](../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`weylNormSq`](../../../Lib/GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e), [`exists_tightFrame`](../../../Lib/GLn/SchurModule/GramMatrix.lean/20-exists_tightFrame.md#frag-8b2b0692), [`U`](../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) +4 more</sub>
+<sub>`frag:daa28673` · L327–362 · uses [`WeylIndex`](../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`SecondFactorIndex`](../ComparisonOperator/ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74), [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`untwistedDescentPair`](../ComparisonOperator/ExchangeData.lean/09-PadIndex-and-9-more.md#frag-4e1ec647), [`ColumnFilling`](../../../Lib/GLn/SchurModule/TensorModel.lean/05-ColumnFilling-and-2-more.md#frag-b4725972), [`gramForm`](../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`weylNormSq`](../../../Lib/GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

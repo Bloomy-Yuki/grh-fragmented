@@ -37,6 +37,9 @@ content_hash: a7082692d8b9
 **Source:** [`src/New/Spanning/RemainingTerms/Gain.lean` L748–791](../../../../../../src/New/Spanning/RemainingTerms/Gain.lean#L748-L791) · **File overview:** [Gain.lean](README.md)
 
 **Depends on:**
+- [`G`, `Classes`, `ResidueGL`, `latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`termsOver`, `translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`submoduleIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-0cc942e2) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`pairLattice`, `commonPart`, `termLattice`, `classLatticeX₀`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-b52f5cef) · `src/New/Spanning/RemainingTerms/Data.lean`
@@ -54,8 +57,7 @@ content_hash: a7082692d8b9
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
-- [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba) · `src/New/Spanning/Unfolding/Setup.lean`
-- [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`frameImage`, `Shape.Form.frameGram`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`isotropicFramePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-9d469b50) · `src/New/Spanning/Bessel/Basic.lean`
 - [`col_mem_colLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/40-single_mem_intVectors-and-1-more.md#frag-58aa7cb7) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`mem_U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/20-mem_U.md#frag-a5e5dfa5) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -85,7 +87,7 @@ lemma submoduleIndex_pairLattice_dvd_torsionIndex (h_over : γ ∈ S.termsOver c
     submoduleIndex (S.pairLattice c c' γ γ') (S.commonPart c c' γ γ') ∣
       S.torsionIndex (S.translateByClassReps c c' γ') := by
 ```
-<sub>`frag:21ff724a` · L748–757 · uses [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`submoduleIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-0cc942e2), [`pairLattice`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-b52f5cef), [`commonPart`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-33f826c6), [`torsionIndex`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-01d87d9a), [`translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f)</sub>
+<sub>`frag:21ff724a` · L748–757 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`submoduleIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-0cc942e2), [`pairLattice`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-b52f5cef) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -138,7 +140,7 @@ TODO(agent): one line saying what this block is.
       LinearMap.restrictScalars_apply, mulVecLin_apply, h_zero, smul_zero]
     exact zero_mem _
 ```
-<sub>`frag:b8aefef5` · L759–791 · uses [`commonPart`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-33f826c6), [`preimageLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-c1c9903e), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`classCoordX₀`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ee659e8a), [`saturatedLattice_le`](../Discriminants.lean/37-saturatedLattice_le-and-2-more.md#frag-82af6b32), [`pairLattice_eq_commonPart_inf`](25-pairLattice_eq_commonPart_inf.md#frag-df041a32), [`submoduleIndex_inf_of_le`](../LinkLattice.lean/20-submoduleIndex_inf-and-1-more.md#frag-7cc2c974), [`termLattice`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-2ec4693d) +15 more</sub>
+<sub>`frag:b8aefef5` · L759–791 · uses [`commonPart`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-33f826c6), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`preimageLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-c1c9903e), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`classCoordX₀`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ee659e8a) +20 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

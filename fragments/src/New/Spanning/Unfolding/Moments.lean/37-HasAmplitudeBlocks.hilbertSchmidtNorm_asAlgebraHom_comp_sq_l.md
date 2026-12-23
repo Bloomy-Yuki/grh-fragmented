@@ -192,7 +192,7 @@ TODO(agent): one line saying what this block is.
       _ = ((S.b ^ 4)⁻¹ * S.sourceDim) ^ 2 := by ring
   linarith
 ```
-<sub>`frag:e4b82158` · L1178–1220 · uses [`_root_.New.IsCentralProj.isSymmetricProjection`](02-_root_.New.IsCentralProj.isSymmetricProjection.md#frag-48e2bf61), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`besselTranslate`](06-besselTranslate.md#frag-be111de8), [`hilbertSchmidtNorm`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-cfb0da43), [`asAlgebraHom_eq_sum`](../../../../Lib/General/Groups/CharacterTheory.lean/19-IsClassFunction.commute-and-1-more.md#frag-498893a3), [`hilbertSchmidtNorm_sq_eq_trace`](../../SecondMoment/FewTranslates.lean/03-hilbertSchmidtNorm_nonneg-and-5-more.md#frag-ff77a506), [`sourceDim`](../Setup.lean/17-besselFn-and-3-more.md#frag-85538693) +5 more</sub>
+<sub>`frag:e4b82158` · L1178–1220 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`_root_.New.IsCentralProj.isSymmetricProjection`](02-_root_.New.IsCentralProj.isSymmetricProjection.md#frag-48e2bf61), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`besselTranslate`](06-besselTranslate.md#frag-be111de8), [`hilbertSchmidtNorm`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-cfb0da43) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

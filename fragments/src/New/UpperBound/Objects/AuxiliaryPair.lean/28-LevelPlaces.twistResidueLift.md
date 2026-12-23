@@ -37,10 +37,14 @@ content_hash: f86fa3269e7a
 
 **Depends on:**
 - [`LevelPlaces.TwistGL`, `LevelPlaces.twistResidue`](26-LevelPlaces.TwistGL-and-2-more.md#frag-d1d75e3e)
+- [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`liftResidue`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/39-liftResidue.md#frag-5c7cc126) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 
 **Used by:**
+- [`smul_kernelForm_apply`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/05-smul_kernelForm_apply.md#frag-140057c6) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
+- [`trivialLift_apply`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/06-trivialLift_apply.md#frag-531a9cd7) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
+- [`liftPoint`](../../../OneLift/HeckeValues/AlgebraicPartIntegrality.lean/11-TrivialLiftIndex-and-1-more.md#frag-829b68cc) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`LevelPlaces.reduceFamily_twistResidueLift`, `LevelPlaces.reduceAt_twistResidueLift_inl`, `LevelPlaces.reduceAt_twistResidueLift_inr`](29-LevelPlaces.reduceFamily_twistResidueLift-and-2-more.md#frag-ec40c017)
 <!-- /frag:links -->
 
@@ -57,7 +61,7 @@ content_hash: f86fa3269e7a
 places in Q and to 1 at those in M. -/
 def LevelPlaces.twistResidueLift (A : TwistGL S n) : stdLevel E n := liftResidue (S.twistResidue A)
 ```
-<sub>`frag:84535cc9` · L517–519 · uses [`LevelPlaces.TwistGL`](26-LevelPlaces.TwistGL-and-2-more.md#frag-d1d75e3e), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`liftResidue`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/39-liftResidue.md#frag-5c7cc126), [`LevelPlaces.twistResidue`](26-LevelPlaces.TwistGL-and-2-more.md#frag-23db5078)</sub>
+<sub>`frag:84535cc9` · L517–519 · uses [`LevelPlaces.TwistGL`](26-LevelPlaces.TwistGL-and-2-more.md#frag-d1d75e3e), [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`liftResidue`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/39-liftResidue.md#frag-5c7cc126), [`LevelPlaces.twistResidue`](26-LevelPlaces.TwistGL-and-2-more.md#frag-23db5078)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

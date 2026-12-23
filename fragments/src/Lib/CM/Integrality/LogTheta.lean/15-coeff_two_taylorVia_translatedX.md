@@ -39,6 +39,7 @@ content_hash: d15fc78f3f22
 **Depends on:**
 - [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`X_sq_dvd_taylorVia_translatedX`](14-X_sq_dvd_taylorVia_translatedX.md#frag-970bd304)
 - [`isSeriesGenerator_translatedY`](../../FormalGroup/IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 - [`derivative_taylorVia_translatedX`](../../Sigma/ThetaSections.lean/52-derivative_taylorVia_translatedX.md#frag-8e7d4008) · `src/Lib/CM/Sigma/ThetaSections.lean`
@@ -60,7 +61,7 @@ TODO(agent): one line saying what this block is.
 /-- The coefficient of `z²` in the series of `x = translatedX` in `ℂ_p` is `1`. -/
 lemma coeff_two_taylorVia_translatedX : coeff 2 (taylorVia ιₚ C.translatedX) = 1 := by
 ```
-<sub>`frag:9791d0b4` · L288–289 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad)</sub>
+<sub>`frag:9791d0b4` · L288–289 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +89,7 @@ TODO(agent): one line saying what this block is.
       congrArg (coeff 1) (C.derivative_taylorVia_translatedX ιₚ)
   exact mul_right_cancel₀ two_ne_zero h_two
 ```
-<sub>`frag:7f64b0fe` · L291–298 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`X_sq_dvd_taylorVia_translatedX`](14-X_sq_dvd_taylorVia_translatedX.md#frag-970bd304), [`isSeriesGenerator_translatedY`](../../FormalGroup/IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b), [`derivative_taylorVia_translatedX`](../../Sigma/ThetaSections.lean/52-derivative_taylorVia_translatedX.md#frag-8e7d4008)</sub>
+<sub>`frag:7f64b0fe` · L291–298 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`X_sq_dvd_taylorVia_translatedX`](14-X_sq_dvd_taylorVia_translatedX.md#frag-970bd304), [`isSeriesGenerator_translatedY`](../../FormalGroup/IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b), [`derivative_taylorVia_translatedX`](../../Sigma/ThetaSections.lean/52-derivative_taylorVia_translatedX.md#frag-8e7d4008)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

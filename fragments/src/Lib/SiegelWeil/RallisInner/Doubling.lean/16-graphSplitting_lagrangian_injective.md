@@ -38,6 +38,7 @@ content_hash: 427b903c2241
 
 **Depends on:**
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`graphSplitting`](05-graphSplitting.md#frag-ce141748)
 - [`New.Filling.exists_mul_eq_of_col_mem_range`](../../../General/LinearAlgebra/IntegralLattices.lean/03-New.Filling.exists_mul_eq_of_col_mem_range.md#frag-0d1f07ba) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
@@ -66,7 +67,7 @@ lemma graphSplitting_lagrangian_injective :
   -- `-coe_units_inv` keeps the inverse of a unit from turning into a matrix inverse.
   simpa [fromRows_ext_iff, ← Units.ext_iff, -coe_units_inv] using h_frames
 ```
-<sub>`frag:47e5bfe9` · L373–382 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`graphSplitting`](05-graphSplitting.md#frag-ce141748), [`New.Filling.exists_mul_eq_of_col_mem_range`](../../../General/LinearAlgebra/IntegralLattices.lean/03-New.Filling.exists_mul_eq_of_col_mem_range.md#frag-0d1f07ba)</sub>
+<sub>`frag:47e5bfe9` · L373–382 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`graphSplitting`](05-graphSplitting.md#frag-ce141748), [`New.Filling.exists_mul_eq_of_col_mem_range`](../../../General/LinearAlgebra/IntegralLattices.lean/03-New.Filling.exists_mul_eq_of_col_mem_range.md#frag-0d1f07ba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

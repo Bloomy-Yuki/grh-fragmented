@@ -37,6 +37,7 @@ content_hash: edc6ef59e6d3
 **Source:** [`src/New/OneLift/FalseLifts/BottomOfTower.lean` L1462–1471](../../../../../../src/New/OneLift/FalseLifts/BottomOfTower.lean#L1462-L1471) · **File overview:** [BottomOfTower.lean](README.md)
 
 **Depends on:**
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`blockAction`](73-blockAction-and-1-more.md#frag-29d70843)
@@ -66,7 +67,7 @@ lemma blockAction_mulSingle_inr [DecidableEq O.TwistIndex] (i : O.TwistIndex)
     funext fun _ ↦ Pi.mulSingle_eq_of_ne Sum.inl_ne_inr _
   rw [blockAction_mulSingle, h_one, map_one, Module.End.one_apply]
 ```
-<sub>`frag:46b518ea` · L1462–1471 · uses [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`blockAction`](73-blockAction-and-1-more.md#frag-29d70843), [`blockAction_mulSingle`](75-blockAction_mulSingle.md#frag-d298843e)</sub>
+<sub>`frag:46b518ea` · L1462–1471 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`blockAction`](73-blockAction-and-1-more.md#frag-29d70843), [`blockAction_mulSingle`](75-blockAction_mulSingle.md#frag-d298843e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

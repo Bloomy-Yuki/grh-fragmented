@@ -36,6 +36,8 @@ content_hash: 132afd3f7fd1
 **Source:** [`src/Lib/Weil/Unramified/HeckeGL.lean` L458–473](../../../../../../src/Lib/Weil/Unramified/HeckeGL.lean#L458-L473) · **File overview:** [HeckeGL.lean](README.md)
 
 **Depends on:**
+- [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`basicDoubleCoset`, `localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`exists_residueKer_eq_and_inv_mul_mem_localIntGL`](18-exists_residueKer_eq_and_inv_mul_mem_localIntGL.md#frag-260a1bd6)
 - [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500)
@@ -64,7 +66,7 @@ g GL_n(O_w). -/
 lemma basicDoubleCoset_eq (hg : g ∈ basicDoubleCoset n w j) :
     basicDoubleCoset n w j = doubleCoset g (localIntGL n w) (localIntGL n w) := by
 ```
-<sub>`frag:ea1c08ba` · L458–461 · uses [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9)</sub>
+<sub>`frag:ea1c08ba` · L458–461 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +97,7 @@ TODO(agent): one line saying what this block is.
   · rintro ⟨k, hk, k', hk', rfl⟩
     exact mul_mul_mem_basicDoubleCoset hg hk hk'
 ```
-<sub>`frag:8d54a4b2` · L463–473 · uses [`exists_residueKer_eq_and_inv_mul_mem_localIntGL`](18-exists_residueKer_eq_and_inv_mul_mem_localIntGL.md#frag-260a1bd6), [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500), [`finrank_residueKer`](23-finrank_residueKer.md#frag-f4b33c59), [`mul_inv_mem_localIntGL_iff`](17-mul_inv_mem_localIntGL_iff.md#frag-e672f076), [`mul_mul_mem_basicDoubleCoset`](15-mul_mul_mem_basicDoubleCoset.md#frag-fb05d67d)</sub>
+<sub>`frag:8d54a4b2` · L463–473 · uses [`exists_residueKer_eq_and_inv_mul_mem_localIntGL`](18-exists_residueKer_eq_and_inv_mul_mem_localIntGL.md#frag-260a1bd6), [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`finrank_residueKer`](23-finrank_residueKer.md#frag-f4b33c59), [`mul_inv_mem_localIntGL_iff`](17-mul_inv_mem_localIntGL_iff.md#frag-e672f076), [`mul_mul_mem_basicDoubleCoset`](15-mul_mul_mem_basicDoubleCoset.md#frag-fb05d67d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

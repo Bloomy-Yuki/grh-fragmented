@@ -55,6 +55,7 @@ content_hash: 7393e92af04d
 - [`diagOp`](../../../../Lib/GaloisRep/TaylorWiles.lean/17-diagOp.md#frag-59ca37da) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`IsLiftSetting.typeProjection_eq_self_of_mem_range`](../../GaloisRepresentations/SelmerHypotheses.lean/38-IsLiftSetting.typeProjection_eq_self_of_mem_range.md#frag-4157861b) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`diagOp_apply`](../../../../Lib/GaloisRep/TaylorWiles.lean/18-diagOp_apply.md#frag-15e19048) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`LevelForm.toSmoothForm`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/24-LevelForm.toSmoothForm.md#frag-38880072) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 
 **Used by:**
 - [`diagOp_typeProjection_eq_zero_of_mem_span`](32-diagOp_typeProjection_eq_zero_of_mem_span.md#frag-32e09be8)
@@ -84,7 +85,7 @@ lemma diagOp_toSmoothForm_typeProjection {P : Parameters} {D : Data P} {ℓ : �
   rw [typeProjection_eq_self_of_mem_range hv]
   exact B.diagOp_apply s' x hx.mem
 ```
-<sub>`frag:21fd62a6` · L1029–1041 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`BaseLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/04-BaseLevel.md#frag-3be4c7ca), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +12 more</sub>
+<sub>`frag:21fd62a6` · L1029–1041 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`ThePrime`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`BaseLevel`](../../../../Lib/GaloisRep/TaylorWiles.lean/04-BaseLevel.md#frag-3be4c7ca), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

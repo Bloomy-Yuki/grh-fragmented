@@ -38,6 +38,7 @@ content_hash: 457f70a6e530
 
 **Depends on:**
 - [`sections`, `Λ`, `twistedTranslate`, `multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-e0298840) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`thetaShift_of_mem`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/26-thetaShift_of_mem.md#frag-5ea013f8) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
@@ -62,7 +63,7 @@ lemma mem_sections_iff_twistedTranslate {n : ℕ} {F : ℂ → ℂ} :
       Differentiable ℂ F ∧
       ∀ l ∈ C.Λ, C.twistedTranslate n l F = C.multiplier l ^ n • F := by
 ```
-<sub>`frag:08af1ec8` · L124–130 · uses [`sections`](../Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`twistedTranslate`](../Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede)</sub>
+<sub>`frag:08af1ec8` · L124–130 · uses [`sections`](../Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`twistedTranslate`](../Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +90,7 @@ TODO(agent): one line saying what this block is.
   rw [exp_neg, inv_mul_eq_iff_eq_mul₀ (exp_ne_zero _)] at h_value
   rw [h_value, Pi.pow_apply, mul_left_comm, mul_assoc]
 ```
-<sub>`frag:0033c1c4` · L132–138 · uses [`thetaShift_of_mem`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/26-thetaShift_of_mem.md#frag-5ea013f8), [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede)</sub>
+<sub>`frag:0033c1c4` · L132–138 · uses [`thetaShift_of_mem`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/26-thetaShift_of_mem.md#frag-5ea013f8), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

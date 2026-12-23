@@ -40,6 +40,8 @@ content_hash: 5fd0487d92d2
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`FrameClass`, `frameClass`](03-FrameClass-and-1-more.md#frag-842f5688)
 - [`classIntegral`](05-signedClasses-and-3-more.md#frag-1b1ac133)
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`xFin`](../../Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`kernelTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-3491d5b0) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
@@ -70,7 +72,7 @@ lemma exists_frameClass_eq_of_classIntegral_ne_zero {φ : Gf E n → ℂ} {R : E
   have h_ne : γ.1.1.1.charpoly ∉ ({R} : Set E[X]) := fun h ↦ h_none ⟨γ.1, h, γ.2⟩
   simp only [kernelTerm, Set.indicator_of_notMem h_ne, zero_mul, integral_zero]
 ```
-<sub>`frag:6ee4e207` · L245–255 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`FrameClass`](03-FrameClass-and-1-more.md#frag-842f5688), [`classIntegral`](05-signedClasses-and-3-more.md#frag-1b1ac133), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`frameClass`](03-FrameClass-and-1-more.md#frag-7e8b20a0), [`xFin`](../../Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`kernelTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-3491d5b0)</sub>
+<sub>`frag:6ee4e207` · L245–255 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`FrameClass`](03-FrameClass-and-1-more.md#frag-842f5688), [`classIntegral`](05-signedClasses-and-3-more.md#frag-1b1ac133), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`frameClass`](03-FrameClass-and-1-more.md#frag-7e8b20a0), [`xFin`](../../Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

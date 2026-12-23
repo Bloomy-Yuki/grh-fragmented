@@ -36,6 +36,7 @@ content_hash: fac2d93d897b
 **Source:** [`src/Lib/CM/Sigma/ThetaSections.lean` L368–370](../../../../../../src/Lib/CM/Sigma/ThetaSections.lean#L368-L370) · **File overview:** [ThetaSections.lean](README.md)
 
 **Depends on:**
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
@@ -57,7 +58,7 @@ content_hash: fac2d93d897b
 lemma isOpen_setOf_add_t_notMem : IsOpen {w : ℂ | w + C.t ∉ C.Λ} :=
   C.isClosed_lattice.isOpen_compl.preimage_of_continuous
 ```
-<sub>`frag:c96adb28` · L368–370 · uses [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80)</sub>
+<sub>`frag:c96adb28` · L368–370 · uses [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

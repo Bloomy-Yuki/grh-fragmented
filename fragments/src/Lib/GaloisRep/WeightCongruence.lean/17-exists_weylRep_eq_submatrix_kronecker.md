@@ -41,6 +41,7 @@ content_hash: 9ba0fe419208
 - [`WeylIndex`](../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`New.weylRep`](../../GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 - [`schur_apply_eq_prod`](../../GLn/SchurModule/SchurMatrix.lean/27-schur_apply_eq_prod.md#frag-207186ed) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
+- [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 
 **Used by:**
 - [`padicModel_mem_uniformClosure`](20-padicModel_mem_uniformClosure.md#frag-c5055112)
@@ -77,7 +78,7 @@ lemma exists_weylRep_eq_submatrix_kronecker (T : Set (InfinitePlace E))
     ← Fintype.prod_subtype_mul_prod_subtype (fun τ ↦ τ ∈ T), mul_smul_mul_comm]
   tauto
 ```
-<sub>`frag:fd2325ac` · L605–625 · uses [`PadicIso`](../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`WeylIndex`](../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`New.weylRep`](../../GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152), [`schur_apply_eq_prod`](../../GLn/SchurModule/SchurMatrix.lean/27-schur_apply_eq_prod.md#frag-207186ed)</sub>
+<sub>`frag:fd2325ac` · L605–625 · uses [`PadicIso`](../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`WeylIndex`](../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`New.weylRep`](../../GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152), [`schur_apply_eq_prod`](../../GLn/SchurModule/SchurMatrix.lean/27-schur_apply_eq_prod.md#frag-207186ed), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

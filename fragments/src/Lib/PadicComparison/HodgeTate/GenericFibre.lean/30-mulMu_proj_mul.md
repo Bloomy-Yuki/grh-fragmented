@@ -38,6 +38,7 @@ content_hash: 87c9879e8e9f
 
 **Depends on:**
 - [`thickeningOver`](26-thickeningOver.md#frag-efd750b9)
+- [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`genericOver`](25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6)
 - [`mulMu`, `proj`](28-proj-and-1-more.md#frag-47675fff)
 - [`thickeningProj_surjective_and_ker_thetaGeneric`](12-thickeningProj_surjective_and_ker_thetaGeneric-and-1-more.md#frag-b01802df)
@@ -68,7 +69,7 @@ lemma mulMu_proj_mul (b : thickeningOver.obj c) :
   erw [← map_mul, mulMu_thickeningProj, mulMu_thickeningProj, mul_left_comm]
   rfl
 ```
-<sub>`frag:6d5eb426` · L443–450 · uses [`thickeningOver`](26-thickeningOver.md#frag-efd750b9), [`genericOver`](25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6), [`mulMu`](28-proj-and-1-more.md#frag-47675fff), [`proj`](28-proj-and-1-more.md#frag-c87a9873), [`thickeningProj_surjective_and_ker_thetaGeneric`](12-thickeningProj_surjective_and_ker_thetaGeneric-and-1-more.md#frag-b01802df), [`mulMu_thickeningProj`](29-mulMu_thickeningProj-and-1-more.md#frag-6f60e315)</sub>
+<sub>`frag:6d5eb426` · L443–450 · uses [`thickeningOver`](26-thickeningOver.md#frag-efd750b9), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`genericOver`](25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6), [`mulMu`](28-proj-and-1-more.md#frag-47675fff), [`proj`](28-proj-and-1-more.md#frag-c87a9873), [`thickeningProj_surjective_and_ker_thetaGeneric`](12-thickeningProj_surjective_and_ker_thetaGeneric-and-1-more.md#frag-b01802df), [`mulMu_thickeningProj`](29-mulMu_thickeningProj-and-1-more.md#frag-6f60e315)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

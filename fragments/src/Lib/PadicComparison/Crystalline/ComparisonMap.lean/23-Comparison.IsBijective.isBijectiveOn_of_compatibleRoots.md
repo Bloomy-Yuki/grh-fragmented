@@ -53,6 +53,9 @@ content_hash: 62d0168f6ba4
 - [`isBijective_of_fibres`](../../../Cohomology/Etale/BijectiveComparisons.lean/41-isBijective_of_fibres.md#frag-02087eb1) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`isPullback_fibreProd`](../../../Cohomology/Etale/BijectiveComparisons.lean/28-isPullback_fibreProd.md#frag-efdf03e0) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`freeAb.hom_ext`](../../../Cohomology/Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`IsClosedClass.freeAb_of_bijective`](../../../Cohomology/Etale/DenseSubfunctors.lean/10-IsClosedClass.freeAb_of_bijective.md#frag-34871a8a) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
+- [`IsClosedClass.of_prod_nat`](22-IsClosedClass.of_prod_nat.md#frag-2b5dcbf0)
+- [`IsBijective.trans_iff`](../../../Cohomology/Etale/BijectiveComparisons.lean/36-IsBijective.trans_iff-and-3-more.md#frag-00c4a44d) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -155,7 +158,7 @@ TODO(agent): one line saying what this block is.
     refine ((h_line h_lines').trans_iff ?_).1 ((h_line h_lines).trans hY' rfl)
     exact freeAb.hom_ext fun _ _ ↦ rfl
 ```
-<sub>`frag:ba8a763c` · L804–844 · uses [`AllBijective`](../../../Cohomology/Etale/Basic.lean/11-piAbFunctor-and-2-more.md#frag-492a3178), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`pointMap`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`Comparison.isClosedClass`](../../../General/Geometry/EtaleCharts.lean/56-Comparison.isClosedClass.md#frag-20e3f767), [`TimesBNat`](../../ToricTower.lean/02-TimesBNat-and-5-more.md#frag-6f34d434), [`fibreProd`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-1c1ac80b), [`compatibleRoots.atOne`](../../ToricTower.lean/15-compatibleRoots.atOne.md#frag-899531fc) +12 more</sub>
+<sub>`frag:ba8a763c` · L804–844 · uses [`AllBijective`](../../../Cohomology/Etale/Basic.lean/11-piAbFunctor-and-2-more.md#frag-492a3178), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`pointMap`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`Comparison.isClosedClass`](../../../General/Geometry/EtaleCharts.lean/56-Comparison.isClosedClass.md#frag-20e3f767), [`Comparison`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TimesBNat`](../../ToricTower.lean/02-TimesBNat-and-5-more.md#frag-6f34d434) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

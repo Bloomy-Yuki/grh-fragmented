@@ -38,9 +38,12 @@ content_hash: 1af43fbfeeaa
 **Depends on:**
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`integralAbove`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`𝒮`, `ω`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`standardData`](../IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-94ce4047) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
-- [`ω`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`finMultiplier`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`Parameters.norm_finMultiplier_eq_one`](../../../UpperBound/Seesaw/AdmissibleCombinations.lean/21-Parameters.norm_finMultiplier_eq_one.md#frag-1bf52f1b) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`omega_finHeisenbergOp_intVacuum`](12-omega_finHeisenbergOp_intVacuum.md#frag-785f3538)
@@ -66,7 +69,7 @@ point `g` in `integralAbove n p`. -/
 lemma omega_mem_standardData {g : Gf (P.E s) n} (hg : g ∈ integralAbove n p)
     (hf : f ∈ standardData V δ) : V.ω (1, g) f ∈ standardData V δ := by
 ```
-<sub>`frag:215a4076` · L331–334 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`integralAbove`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60), [`standardData`](../IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-94ce4047), [`ω`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e)</sub>
+<sub>`frag:215a4076` · L331–334 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`integralAbove`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-10d7af60), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`standardData`](../IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-94ce4047), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +107,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Parameters
 ```
-<sub>`frag:5593e36c` · L336–353 · uses [`finMultiplier`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841), [`Parameters.norm_finMultiplier_eq_one`](../../../UpperBound/Seesaw/AdmissibleCombinations.lean/21-Parameters.norm_finMultiplier_eq_one.md#frag-1bf52f1b), [`omega_finHeisenbergOp_intVacuum`](12-omega_finHeisenbergOp_intVacuum.md#frag-785f3538), [`smul_mem_standardData_of_norm_le_one`](09-integralAfter.stdLattice_le-and-2-more.md#frag-ced40aff), [`finHeisenbergOp_mem_standardData`](10-finHeisenbergOp_mem_standardData.md#frag-c50b8a82), [`mulVec_mem_integralAfter`](11-mulVec_mem_integralAfter.md#frag-b06d0be1), [`standardData`](../IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-94ce4047), [`finHeisenbergOp_intVacuum_mem_standardData`](09-integralAfter.stdLattice_le-and-2-more.md#frag-8b1129c6) +1 more</sub>
+<sub>`frag:5593e36c` · L336–353 · uses [`finMultiplier`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841), [`Parameters.norm_finMultiplier_eq_one`](../../../UpperBound/Seesaw/AdmissibleCombinations.lean/21-Parameters.norm_finMultiplier_eq_one.md#frag-1bf52f1b), [`omega_finHeisenbergOp_intVacuum`](12-omega_finHeisenbergOp_intVacuum.md#frag-785f3538), [`smul_mem_standardData_of_norm_le_one`](09-integralAfter.stdLattice_le-and-2-more.md#frag-ced40aff), [`finHeisenbergOp_mem_standardData`](10-finHeisenbergOp_mem_standardData.md#frag-c50b8a82), [`mulVec_mem_integralAfter`](11-mulVec_mem_integralAfter.md#frag-b06d0be1), [`standardData`](../IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-94ce4047), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

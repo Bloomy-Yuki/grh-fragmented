@@ -38,7 +38,10 @@ content_hash: 29445d755ef5
 **Depends on:**
 - [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`ThetaTori.LatticeForm`](../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`thetaChart`](05-thetaChart.md#frag-5f2d8743)
+- [`exists_ne_zero`](../../General/Geometry/ProjectiveSpace.lean/21-mul-and-2-more.md#frag-1578e616) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 
 **Used by:**
 - [`thetaEval_eq_iff`](08-thetaEval_eq_iff.md#frag-30f9a518)
@@ -59,7 +62,7 @@ private lemma apply_thetaChart_ne_zero (h : HasThetaCoords Λ (atGeneric s) L B 
     θ z (thetaChart h z) ≠ 0 :=
   (h.hasFieldCoords z).exists_ne_zero.choose_spec
 ```
-<sub>`frag:c102c26a` · L154–157 · uses [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582), [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`thetaChart`](05-thetaChart.md#frag-5f2d8743)</sub>
+<sub>`frag:c102c26a` · L154–157 · uses [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582), [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`ThetaTori.LatticeForm`](../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`thetaChart`](05-thetaChart.md#frag-5f2d8743), [`exists_ne_zero`](../../General/Geometry/ProjectiveSpace.lean/21-mul-and-2-more.md#frag-1578e616)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

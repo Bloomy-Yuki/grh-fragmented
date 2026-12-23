@@ -39,14 +39,19 @@ content_hash: d917ca3f7828
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`HasAmplitudeBlocks`](03-HasAmplitudeBlocks.md#frag-5e50768d)
-- [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`ResidueGL`, `Classes`, `BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`IsCentralProj`](../../../../Lib/General/Groups/CharacterTheory.lean/20-IsCentralProj.md#frag-959ae135) · `src/Lib/General/Groups/CharacterTheory.lean`
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`hilbertSchmidtNorm`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-cfb0da43) · `src/New/Spanning/SecondMoment/FewTranslates.lean`
 - [`piTensorElem`](../../../../Lib/General/Groups/CharacterTheory.lean/22-piTensorElem.md#frag-53c74758) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`sourceDim`](../Setup.lean/17-besselFn-and-3-more.md#frag-85538693) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`asAlgebraHom_piTensorElem_mulSingle`](../../../../Lib/General/Groups/CharacterTheory.lean/23-asAlgebraHom_piTensorElem_mulSingle.md#frag-015a2834) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`HasAmplitudeBlocks.hilbertSchmidtNorm_asAlgebraHom_comp_sq_le`](37-HasAmplitudeBlocks.hilbertSchmidtNorm_asAlgebraHom_comp_sq_l.md#frag-2c12c36e)
 - [`hilbertSchmidtNorm_one_sub_mul_comp_sq_le`](../../SecondMoment/FewTranslates.lean/15-hilbertSchmidtNorm_one_sub_mul_comp_sq_le.md#frag-22fc9fd1) · `src/New/Spanning/SecondMoment/FewTranslates.lean`
+- [`_root_.New.IsCentralProj.isSymmetricProjection`](02-_root_.New.IsCentralProj.isSymmetricProjection.md#frag-48e2bf61)
 
 **Used by:**
 - [`HasAmplitudeBlocks.isNearIsometry_piTensorElem_comp`](40-HasAmplitudeBlocks.isNearIsometry_piTensorElem_comp.md#frag-dd00240e)
@@ -86,7 +91,7 @@ theorem HasAmplitudeBlocks.hilbertSchmidtNorm_one_sub_piTensorElem_comp_sq_le [W
     hilbertSchmidtNorm ((1 - ρ.asAlgebraHom (piTensorElem g)) ∘ₗ P) ^ 2 ≤
       4 * (S.b ^ 4)⁻¹ * S.sourceDim := by
 ```
-<sub>`frag:26446017` · L1233–1256 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`HasAmplitudeBlocks`](03-HasAmplitudeBlocks.md#frag-5e50768d), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`IsCentralProj`](../../../../Lib/General/Groups/CharacterTheory.lean/20-IsCentralProj.md#frag-959ae135), [`hilbertSchmidtNorm`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-cfb0da43), [`piTensorElem`](../../../../Lib/General/Groups/CharacterTheory.lean/22-piTensorElem.md#frag-53c74758), [`sourceDim`](../Setup.lean/17-besselFn-and-3-more.md#frag-85538693)</sub>
+<sub>`frag:26446017` · L1233–1256 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`HasAmplitudeBlocks`](03-HasAmplitudeBlocks.md#frag-5e50768d), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`IsCentralProj`](../../../../Lib/General/Groups/CharacterTheory.lean/20-IsCentralProj.md#frag-959ae135) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +128,7 @@ TODO(agent): one line saying what this block is.
         hilbertSchmidtNorm_one_sub_mul_comp_sq_le h_proj (e 1) P
     _ ≤ 4 * (S.b ^ 4)⁻¹ * S.sourceDim := by linarith [h_prime 0, h_prime 1]
 ```
-<sub>`frag:f8078fcc` · L1258–1274 · uses [`piTensorElem`](../../../../Lib/General/Groups/CharacterTheory.lean/22-piTensorElem.md#frag-53c74758), [`asAlgebraHom_piTensorElem_mulSingle`](../../../../Lib/General/Groups/CharacterTheory.lean/23-asAlgebraHom_piTensorElem_mulSingle.md#frag-015a2834), [`hilbertSchmidtNorm`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-cfb0da43), [`sourceDim`](../Setup.lean/17-besselFn-and-3-more.md#frag-85538693), [`HasAmplitudeBlocks.hilbertSchmidtNorm_asAlgebraHom_comp_sq_le`](37-HasAmplitudeBlocks.hilbertSchmidtNorm_asAlgebraHom_comp_sq_l.md#frag-2c12c36e), [`hilbertSchmidtNorm_one_sub_mul_comp_sq_le`](../../SecondMoment/FewTranslates.lean/15-hilbertSchmidtNorm_one_sub_mul_comp_sq_le.md#frag-22fc9fd1)</sub>
+<sub>`frag:f8078fcc` · L1258–1274 · uses [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`piTensorElem`](../../../../Lib/General/Groups/CharacterTheory.lean/22-piTensorElem.md#frag-53c74758), [`asAlgebraHom_piTensorElem_mulSingle`](../../../../Lib/General/Groups/CharacterTheory.lean/23-asAlgebraHom_piTensorElem_mulSingle.md#frag-015a2834), [`hilbertSchmidtNorm`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-cfb0da43) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

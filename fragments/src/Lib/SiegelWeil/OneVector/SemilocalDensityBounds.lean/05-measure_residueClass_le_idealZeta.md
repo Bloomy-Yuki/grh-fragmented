@@ -37,6 +37,7 @@ content_hash: 8f96cf4b9c97
 **Source:** [`src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean` L168–182](../../../../../../src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean#L168-L182) · **File overview:** [SemilocalDensityBounds.lean](README.md)
 
 **Depends on:**
+- [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`IsUnimodular`](../../../General/LinearAlgebra/IntegralLattices.lean/28-IsUnimodular.md#frag-980f5ac6) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`idealZeta`](../../Mass.lean/09-idealZeta.md#frag-286c357b) · `src/Lib/SiegelWeil/Mass.lean`
@@ -74,7 +75,7 @@ theorem measure_residueClass_le_idealZeta (h : P.IsDisintegration volume J l)
   grw [measure_residueClass_le_lintegral h hJ_herm hψ,
     lintegral_enorm_classGaussSum_le_idealZeta hJ hψ hμ h_rank, volume_residueClass, mul_assoc]
 ```
-<sub>`frag:a57c877c` · L168–182 · uses [`IsUnimodular`](../../../General/LinearAlgebra/IntegralLattices.lean/28-IsUnimodular.md#frag-980f5ac6), [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`idealZeta`](../../Mass.lean/09-idealZeta.md#frag-286c357b), [`residueClass`](../ResidueClasses.lean/04-residueClass.md#frag-230831c7), [`measure_residueClass_le_lintegral`](../ClassGaussSums.lean/10-measure_residueClass_le_lintegral.md#frag-7a589297), [`lintegral_enorm_classGaussSum_le_idealZeta`](04-lintegral_enorm_classGaussSum_le_idealZeta.md#frag-ddbcc2fc), [`volume_residueClass`](../ResidueClasses.lean/06-volume_residueClass.md#frag-62fab3d1)</sub>
+<sub>`frag:a57c877c` · L168–182 · uses [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`IsUnimodular`](../../../General/LinearAlgebra/IntegralLattices.lean/28-IsUnimodular.md#frag-980f5ac6), [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`idealZeta`](../../Mass.lean/09-idealZeta.md#frag-286c357b), [`residueClass`](../ResidueClasses.lean/04-residueClass.md#frag-230831c7), [`measure_residueClass_le_lintegral`](../ClassGaussSums.lean/10-measure_residueClass_le_lintegral.md#frag-7a589297), [`lintegral_enorm_classGaussSum_le_idealZeta`](04-lintegral_enorm_classGaussSum_le_idealZeta.md#frag-ddbcc2fc), [`volume_residueClass`](../ResidueClasses.lean/06-volume_residueClass.md#frag-62fab3d1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

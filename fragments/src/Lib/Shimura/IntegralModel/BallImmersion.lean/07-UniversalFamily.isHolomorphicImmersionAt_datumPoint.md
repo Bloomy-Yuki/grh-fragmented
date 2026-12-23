@@ -38,11 +38,13 @@ content_hash: 8ea89c64d63f
 
 **Depends on:**
 - [`AnalyticFamily`](../../Uniformisation/BallModel.lean/03-AnalyticFamily.md#frag-65703540) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`RealVectors`](../../Uniformisation/AdelicFrames.lean/14-RealVectors.md#frag-be57213a) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`BallBase`, `BallFibre`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`IsHolomorphicImmersionAt`, `HolomorphicAt`, `IsFirstOrderConst`](../../Uniformisation/HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-5693ca66) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`Variety.UniversalFamily.datumPoint`](../UniversalFamily.lean/16-Variety.UniversalFamily.datumPoint.md#frag-937b6d04) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`Variety.UniversalFamily`](../UniversalFamily.lean/11-Variety.UniversalFamily.md#frag-c3a3f954) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`AnalyticFamily.ballPoint`](../../Uniformisation/BallModel.lean/20-AnalyticFamily.ballPoint.md#frag-6fce54f3) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [`AnalyticFamily.isHolomorphicImmersionAt_of_holomorphicAt`](05-AnalyticFamily.isHolomorphicImmersionAt_of_holomorphicAt.md#frag-a8bfb8ce)
 - [`atGeneric`](../../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
@@ -51,6 +53,7 @@ content_hash: 8ea89c64d63f
 - [`of_jointly_mono`](../../Uniformisation/HolomorphicFamilies.lean/16-of_jointly_mono.md#frag-133fd0d2) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`toRealVectors`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-561fa202) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`ratLift`](../../ThetaModuli/PELThetaTori.lean/19-PEL.rTorsion-and-1-more.md#frag-df734ee5) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`π`](../../Uniformisation/TorusModel.lean/05-fragment.md#frag-052511df) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`isJet_comp_iff`](../../Uniformisation/HolomorphicFamilies.lean/25-isJet_comp_iff.md#frag-4b7d06a5) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`isGroupBaseChange`](../../ThetaModuli/ThetaFamilyRigidity.lean/04-isGroupBaseChange.md#frag-5a5662c8) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 
@@ -77,7 +80,7 @@ lemma UniversalFamily.isHolomorphicImmersionAt_datumPoint {f : AnalyticFamily D}
     (p : BallBase D.Index × (Fin ν → BallFibre E D.Index)) (hp : p.1 ∈ f.domain) :
     IsHolomorphicImmersionAt (fun q ↦ (U.datumPoint 𝔪 (f.ballPoint P q)).left) p := by
 ```
-<sub>`frag:14420723` · L244–251 · uses [`AnalyticFamily`](../../Uniformisation/BallModel.lean/03-AnalyticFamily.md#frag-65703540), [`RealVectors`](../../Uniformisation/AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`BallBase`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`BallFibre`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`IsHolomorphicImmersionAt`](../../Uniformisation/HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-5693ca66), [`Variety.UniversalFamily.datumPoint`](../UniversalFamily.lean/16-Variety.UniversalFamily.datumPoint.md#frag-937b6d04), [`AnalyticFamily.ballPoint`](../../Uniformisation/BallModel.lean/20-AnalyticFamily.ballPoint.md#frag-6fce54f3)</sub>
+<sub>`frag:14420723` · L244–251 · uses [`AnalyticFamily`](../../Uniformisation/BallModel.lean/03-AnalyticFamily.md#frag-65703540), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`RealVectors`](../../Uniformisation/AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`BallBase`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`BallFibre`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`IsHolomorphicImmersionAt`](../../Uniformisation/HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-5693ca66), [`Variety.UniversalFamily.datumPoint`](../UniversalFamily.lean/16-Variety.UniversalFamily.datumPoint.md#frag-937b6d04) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -149,7 +152,7 @@ TODO(agent): one line saying what this block is.
     ((hasFDerivAt_apply (𝕜 := ℂ) i p.2).add_const _) h_fibre_hol).mp ?_)
   simpa [π] using h_fibre
 ```
-<sub>`frag:b99d9269` · L253–304 · uses [`IsHolomorphicImmersionAt`](../../Uniformisation/HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-5693ca66), [`AnalyticFamily.isHolomorphicImmersionAt_of_holomorphicAt`](05-AnalyticFamily.isHolomorphicImmersionAt_of_holomorphicAt.md#frag-a8bfb8ce), [`RealVectors`](../../Uniformisation/AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`BallBase`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`BallFibre`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`HolomorphicAt`](../../Uniformisation/HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-56783a19), [`atGeneric`](../../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b) +10 more</sub>
+<sub>`frag:b99d9269` · L253–304 · uses [`IsHolomorphicImmersionAt`](../../Uniformisation/HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-5693ca66), [`Variety.UniversalFamily`](../UniversalFamily.lean/11-Variety.UniversalFamily.md#frag-c3a3f954), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`AnalyticFamily.isHolomorphicImmersionAt_of_holomorphicAt`](05-AnalyticFamily.isHolomorphicImmersionAt_of_holomorphicAt.md#frag-a8bfb8ce), [`RealVectors`](../../Uniformisation/AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`BallBase`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`BallFibre`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,18 +38,25 @@ content_hash: 00c850b22c1a
 
 **Depends on:**
 - [`HasLargeGap`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`New.Orbital.IsOrbitalLaurent`](31-New.Orbital.IsOrbitalLaurent.md#frag-6cd7d782)
-- [`_root_.New.HCParam.lowerCount`, `_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`_root_.New.HCParam.rootProd`, `_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`New.Orbital.IsStraightening`, `New.Orbital.virtualChar`](23-New.Orbital.IsStraightening-and-1-more.md#frag-a2f261e6)
 - [`maxCompactU`, `haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`exists_isWeylFamily`, `apply_add_lowerCount`, `coeff_alternant`](24-coeff_alternant-and-2-more.md#frag-49ce4143)
 - [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`New.Orbital.exists_classFun_orbital_integral`](32-New.Orbital.exists_classFun_orbital_integral.md#frag-8d8645e6)
 - [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`New.Orbital.exists_int_rootProd_pow`](30-New.Orbital.exists_int_rootProd_pow.md#frag-d4179a12)
+- [`orthonormal_virtualChar`](26-orthonormal_virtualChar.md#frag-417da2d2)
 - [`New.Orbital.finite_support_inner_of_int`](11-New.Orbital.finite_support_inner_of_int.md#frag-b2a1cfb2)
+- [`eq_linearCombination`](21-eq_linearCombination.md#frag-b4bb4d61)
+- [`virtualChar_mem_span`](27-virtualChar_mem_span.md#frag-e9c88141)
 - [`alternant`, `IsWeylAntisymm`](../WeylCharacterFormula.lean/06-alternant-and-1-more.md#frag-c5a3ed4e) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`isWeylAntisymm_alternant`](../WeylCharacterFormula.lean/20-isWeylAntisymm_alternant.md#frag-334ce1c2) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
 - [`torusEval`](../WeylCharacterFormula.lean/02-torusEval.md#frag-4c4c6189) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`torusEval_linearCombination_alternant`](22-torusEval_linearCombination_alternant.md#frag-2c04e967)
+- [`inner_virtualChar`](25-inner_virtualChar.md#frag-f21edad4)
 
 **Used by:**
 - [`formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent`](../FormalDegree.lean/21-formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent.md#frag-f78c6e52) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
@@ -79,7 +86,7 @@ lemma New.Orbital.exists_laurent_orbital_integral [Nonempty n]
     (hg : l.HasLargeGap (10 * card n ^ 5)) :
     ∃ P : ℂ[n → ℤ], IsOrbitalLaurent l ((-l).rootProd Ne ^ (4 * card n ^ 2 + 1)) P := by
 ```
-<sub>`frag:e7c3cff5` · L886–899 · uses [`HasLargeGap`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`New.Orbital.IsOrbitalLaurent`](31-New.Orbital.IsOrbitalLaurent.md#frag-6cd7d782)</sub>
+<sub>`frag:e7c3cff5` · L886–899 · uses [`HasLargeGap`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`New.Orbital.IsOrbitalLaurent`](31-New.Orbital.IsOrbitalLaurent.md#frag-6cd7d782), [`_root_.New.HCParam.rootProd`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-8d9ca155)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -157,7 +164,7 @@ TODO(agent): one line saying what this block is.
 
 end OrbitalLaurent
 ```
-<sub>`frag:8f66faf5` · L901–958 · uses [`_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869), [`New.Orbital.IsOrbitalLaurent`](31-New.Orbital.IsOrbitalLaurent.md#frag-6cd7d782), [`New.Orbital.IsStraightening`](23-New.Orbital.IsStraightening-and-1-more.md#frag-a2f261e6), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`New.Orbital.virtualChar`](23-New.Orbital.IsStraightening-and-1-more.md#frag-e8729bef), [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`New.Orbital.exists_classFun_orbital_integral`](32-New.Orbital.exists_classFun_orbital_integral.md#frag-8d8645e6) +8 more</sub>
+<sub>`frag:8f66faf5` · L901–958 · uses [`_root_.New.HCParam.lowerCount`](../WeylCharacterFormula.lean/10-_root_.New.HCParam.rootProd-and-1-more.md#frag-38f55869), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`New.Orbital.IsOrbitalLaurent`](31-New.Orbital.IsOrbitalLaurent.md#frag-6cd7d782), [`New.Orbital.IsStraightening`](23-New.Orbital.IsStraightening-and-1-more.md#frag-a2f261e6), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`New.Orbital.virtualChar`](23-New.Orbital.IsStraightening-and-1-more.md#frag-e8729bef), [`exists_isWeylFamily`](24-coeff_alternant-and-2-more.md#frag-49ce4143), [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

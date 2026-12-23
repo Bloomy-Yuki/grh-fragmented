@@ -38,6 +38,7 @@ content_hash: 47749f01a09c
 
 **Depends on:**
 - [`FitsParams`](../../../UpperBound/Objects/AuxiliaryPair.lean/38-FitsParams.md#frag-021606db) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`HyperplaneSumsAnnihilate`](../BottomOfTower.lean/73-blockAction-and-1-more.md#frag-f4e45f6d) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`normalizedDescent`](../../../UpperBound/Objects/AuxiliaryPair.lean/21-normalizedDescent.md#frag-a4acd2ba) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
@@ -80,6 +81,7 @@ content_hash: 47749f01a09c
 - [`integral_blockEmb_eq_zero_of_descentsVanish`](../../../../Lib/Weil/Periods/DescentVanishing.lean/39-integral_blockEmb_eq_zero_of_descentsVanish.md#frag-3b13fdbc) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 - [`G.adeleMatrix`](../../../../Lib/Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`pairWeil_boxProd_target`](../../../../Lib/Weil/DualPair/FiniteAction.lean/18-pairWeil_boxProd_target.md#frag-1fe58e9c) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`IsAutomorphic`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 
 **Used by:**
 - [`stdClassSum_gramForm_eq_zero`](06-stdClassSum_gramForm_eq_zero.md#frag-9bb7998f)
@@ -119,7 +121,7 @@ theorem integral_conj_pairTheta_mul_algFormCoeff_eq_zero (hO_fits : O.FitsParams
       algFormCoeff 1 (gramForm ζ) Ξ.val (blockEmb (e := ε) elim_one_one.symm (h₁, h₂) * (1, γ))
       ∂(stdSpace E l).quotMeasure = 0 := by
 ```
-<sub>`frag:77627366` · L220–243 · uses [`FitsParams`](../../../UpperBound/Objects/AuxiliaryPair.lean/38-FitsParams.md#frag-021606db), [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`HyperplaneSumsAnnihilate`](../BottomOfTower.lean/73-blockAction-and-1-more.md#frag-f4e45f6d), [`normalizedDescent`](../../../UpperBound/Objects/AuxiliaryPair.lean/21-normalizedDescent.md#frag-a4acd2ba), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`heckePolyOnForms`](../../../UpperBound/Objects/AuxiliaryPair.lean/22-heckePolyOnForms.md#frag-ab5ce5ac), [`liftHeckeRoot`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-0729d9a6), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) +13 more</sub>
+<sub>`frag:77627366` · L220–243 · uses [`FitsParams`](../../../UpperBound/Objects/AuxiliaryPair.lean/38-FitsParams.md#frag-021606db), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`HyperplaneSumsAnnihilate`](../BottomOfTower.lean/73-blockAction-and-1-more.md#frag-f4e45f6d), [`normalizedDescent`](../../../UpperBound/Objects/AuxiliaryPair.lean/21-normalizedDescent.md#frag-a4acd2ba), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`heckePolyOnForms`](../../../UpperBound/Objects/AuxiliaryPair.lean/22-heckePolyOnForms.md#frag-ab5ce5ac), [`liftHeckeRoot`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-0729d9a6) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -213,7 +215,7 @@ TODO(agent): one line saying what this block is.
   rw [← star_eq_zero, ← starRingEnd_apply, ← integral_conj, ← h_period]
   simp [y₁, y, diag]
 ```
-<sub>`frag:9c3b3df5` · L245–318 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.blockEmb`](../../../../Lib/Weil/Construction/ProductsAndTransport.lean/02-G.blockEmb.md#frag-16ea2710), [`algFormCoeff`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-977d2b45), [`gramForm`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`isAutomorphic_star_algFormCoeff`](../BottomOfTower.lean/61-isAutomorphic_star_algFormCoeff.md#frag-4a79ef11), [`DescentsVanish`](../../../../Lib/Weil/Periods/DescentVanishing.lean/02-DescentsVanish.md#frag-82655855) +36 more</sub>
+<sub>`frag:9c3b3df5` · L245–318 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.blockEmb`](../../../../Lib/Weil/Construction/ProductsAndTransport.lean/02-G.blockEmb.md#frag-16ea2710), [`algFormCoeff`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-977d2b45), [`gramForm`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`isAutomorphic_star_algFormCoeff`](../BottomOfTower.lean/61-isAutomorphic_star_algFormCoeff.md#frag-4a79ef11) +38 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: 659235db92f8
 
 **Depends on:**
 - [`IsExceptional`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-991a1b05) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`HasExceptionalOrbits`](15-HasExceptionalOrbits.md#frag-a2549a1f)
 - [`IsExceptional.odd_o₀`, `ceilLogLifts_le_l₀`, `IsExceptional.chiK_eq_neg_one`](06-IsExceptional.chiK_eq_neg_one-and-3-more.md#frag-7981040d)
 - [`IsExceptional.m_dvd_orderOf`](09-IsExceptional.m_dvd_orderOf.md#frag-7ed5d163)
@@ -68,7 +70,7 @@ that induce `w_τ` or its conjugate are the `(-p) ^ i τ`. -/
 theorem IsExceptional.hasExceptionalOrbits (h : D.IsExceptional p) :
     D.HasExceptionalOrbits p where
 ```
-<sub>`frag:554cc910` · L323–331 · uses [`IsExceptional`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-991a1b05), [`HasExceptionalOrbits`](15-HasExceptionalOrbits.md#frag-a2549a1f)</sub>
+<sub>`frag:554cc910` · L323–331 · uses [`IsExceptional`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-991a1b05), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`HasExceptionalOrbits`](15-HasExceptionalOrbits.md#frag-a2549a1f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +98,7 @@ TODO(agent): one line saying what this block is.
   star_ne τ := h.star_ne (D.p_mem_inducedPlace τ)
   eq_or_star_iff := inducedPlace_eq_or_star_iff h.chiK_eq_neg_one
 ```
-<sub>`frag:422780e4` · L333–340 · uses [`IsExceptional.odd_o₀`](06-IsExceptional.chiK_eq_neg_one-and-3-more.md#frag-7981040d), [`IsExceptional`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-991a1b05), [`ceilLogLifts_le_l₀`](06-IsExceptional.chiK_eq_neg_one-and-3-more.md#frag-ba4a52de), [`IsExceptional.m_dvd_orderOf`](09-IsExceptional.m_dvd_orderOf.md#frag-7ed5d163), [`IsExceptional.q_eq_pow_orderOf`](10-IsExceptional.q_eq_pow_orderOf.md#frag-05defff1), [`p_mem_inducedPlace`](12-IsSmallNonsplit.not_dvd_M_mul_N-and-3-more.md#frag-1fc03042), [`inducedPlace_neg_pow_mul_of_odd`](12-IsSmallNonsplit.not_dvd_M_mul_N-and-3-more.md#frag-adf46fd0), [`IsExceptional.chiK_eq_neg_one`](06-IsExceptional.chiK_eq_neg_one-and-3-more.md#frag-2b9e1b90) +2 more</sub>
+<sub>`frag:422780e4` · L333–340 · uses [`IsExceptional.odd_o₀`](06-IsExceptional.chiK_eq_neg_one-and-3-more.md#frag-7981040d), [`IsExceptional`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-991a1b05), [`ceilLogLifts_le_l₀`](06-IsExceptional.chiK_eq_neg_one-and-3-more.md#frag-ba4a52de), [`IsExceptional.m_dvd_orderOf`](09-IsExceptional.m_dvd_orderOf.md#frag-7ed5d163), [`IsExceptional.q_eq_pow_orderOf`](10-IsExceptional.q_eq_pow_orderOf.md#frag-05defff1), [`p_mem_inducedPlace`](12-IsSmallNonsplit.not_dvd_M_mul_N-and-3-more.md#frag-1fc03042), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,8 @@ content_hash: eaa303ec5693
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Classes`, `M`, `latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.MiddleIndex`, `Shape.BesselIndex`, `SplitIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -54,6 +56,7 @@ content_hash: eaa303ec5693
 - [`classCoord_conj_splitGram`](../Terms.lean/25-classCoord_conj_splitGram.md#frag-a68e1812) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`finAdeleMatrix_conjTranspose`](../../RemainingTerms/SiegelLemma.lean/03-finAdeleMatrix_conjTranspose-and-3-more.md#frag-dd4ca03f) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 - [`map_splitGram_ratMiddle`](../Setup.lean/05-map_splitGram_ratMiddle.md#frag-148b04ef) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`IsIntMatrix.mul`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-12b7b623) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`coe_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/50-algebraMap_mem_O-and-2-more.md#frag-384dc9d2) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_mem_classUnipotent_eq_one_add_smul`](05-exists_mem_classUnipotent_eq_one_add_smul.md#frag-0f13b042)
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -94,7 +97,7 @@ lemma exists_eichler_classUnipotent [HasPrimitiveRoot5040 E] (c : S.Classes) (a 
         (if Sum.inl b = j then 1 else 0) +
           S.M * if b = a then l j + (if j = eStar a then (s.val : E) else 0) else 0 := by
 ```
-<sub>`frag:bbdb2c21` · L211–230 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`classBasis`](../BesselLevelStructure.lean/09-classBasis.md#frag-9f8e2876), [`intVectors`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90) +5 more</sub>
+<sub>`frag:bbdb2c21` · L211–230 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -155,7 +158,7 @@ TODO(agent): one line saying what this block is.
     simp [h_dual, h_X₀, h_z, h_isotropic]
     aesop
 ```
-<sub>`frag:a8d16093` · L232–272 · uses [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`finAdeleMatrix`](../../RemainingTerms/SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad), [`classBasis`](../BesselLevelStructure.lean/09-classBasis.md#frag-9f8e2876), [`classCoord`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6a845f93), [`isUnimodular_latticeMiddle`](../BesselLevelStructure.lean/22-isUnimodular_latticeMiddle.md#frag-7bec2837) +9 more</sub>
+<sub>`frag:a8d16093` · L232–272 · uses [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`finAdeleMatrix`](../../RemainingTerms/SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad), [`classBasis`](../BesselLevelStructure.lean/09-classBasis.md#frag-9f8e2876) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

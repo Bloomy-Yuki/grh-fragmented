@@ -35,14 +35,34 @@ content_hash: 4560d13e53be
 <!-- frag:links -->
 **Source:** [`src/Lib/Weil/Construction/HeisenbergModel.lean` L104–128](../../../../../../src/Lib/Weil/Construction/HeisenbergModel.lean#L104-L128) · **File overview:** [HeisenbergModel.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
 
 **Used by:**
+- [`adelicAction`](../AdelicRepresentation.lean/09-adelicAction.md#frag-9c3e95d9) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`finProjAction`](../FiniteCocycle.lean/02-finProjAction.md#frag-e6d35339) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
+- [`_root_.New.finAction`](../FiniteCocycle.lean/15-_root_.New.finAction.md#frag-b0d5146c) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
 - [`moveBy`](09-moveBy.md#frag-0216a8d2)
+- [`moveBy_one`](10-moveBy_one-and-1-more.md#frag-de511718)
 - [commands](../WeilOperators.lean/01-imports.md#frag-48cb9318) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`weilOp`](../WeilOperators.lean/02-weilOp.md#frag-fe7061a9) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`integrated_moveBy_integrated`](../WeilOperators.lean/03-integrated_moveBy_integrated.md#frag-32b458fe) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`map_integrated_moveBy`](../WeilOperators.lean/04-map_integrated_moveBy-and-1-more.md#frag-e55e0fe8) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`integrated_moveBy_vacElem_eq_smul`](../WeilOperators.lean/05-integrated_moveBy_vacElem_eq_smul.md#frag-1f393aa1) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`weilOp_inv_mul_weilOp_mul_weilOp`](../WeilOperators.lean/06-weilOp_inv_mul_weilOp_mul_weilOp.md#frag-de41677d) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`weilOp_one`](../WeilOperators.lean/08-weilOp_one.md#frag-3b7accce) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`modelInner_weilOp`](../WeilOperators.lean/10-modelInner_weilOp.md#frag-489e6904) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`weilOp_mul`](../WeilOperators.lean/09-weilOp_mul.md#frag-3039019b) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`modelInner_weilOp`](../WeilOperators.lean/10-modelInner_weilOp.md#frag-8a410531) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`cocycleRadical`](../WeilOperators.lean/11-cocycleRadical.md#frag-04241fbd) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`weilRep`](../WeilOperators.lean/12-weilRep.md#frag-8d8dcc3b) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`modelInner_weilRep`](../WeilOperators.lean/13-modelInner_weilRep.md#frag-c1a32771) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`weilRep_heisenbergOp`, `weilRep_eq_integral`, `weilRep_apply_eq_integral`](../WeilOperators.lean/14-weilRep_heisenbergOp-and-2-more.md#frag-9089e016) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`weilRep_apply_of_vacuum_smul`](../WeilOperators.lean/15-weilRep_apply_of_vacuum_smul.md#frag-c5e6c5b9) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`conj_delta_mul_weilRep_vacElem`](../WeilOperators.lean/16-conj_delta_mul_weilRep_vacElem.md#frag-83e403f6) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`norm_weilRep_le`](../WeilOperators.lean/17-norm_weilRep_le.md#frag-3f8703ce) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`continuous_weilRep`](../WeilOperators.lean/18-continuous_weilRep.md#frag-f27b0ff6) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`OrthogonalSum.weilRep_tmul`](../WeilOperators.lean/28-OrthogonalSum.weilRep_tmul.md#frag-73d0f347) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`realAction`](../../Fock/Basic.lean/21-realAction.md#frag-c33e927c) · `src/Lib/Weil/Fock/Basic.lean`
 <!-- /frag:links -->
 
 <a id="frag-a2300dd7"></a>
@@ -80,7 +100,7 @@ end New.Heisenberg
 
 end Heisenberg
 ```
-<sub>`frag:a2300dd7` · L104–128</sub>
+<sub>`frag:a2300dd7` · L104–128 · uses [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 2c76425deb8c
 
 **Depends on:**
 - [`skewPart`, `hermitianMul`](04-skewPart-and-4-more.md#frag-68df0977)
+- [`Place`](03-Place.md#frag-afd32028)
 - [`map_skewMeasure_hermitianMul`](19-map_skewMeasure_hermitianMul.md#frag-f43e0e14)
 
 **Used by:**
@@ -60,7 +61,7 @@ lemma map_skewMeasure_mul_unit (hu : star u.val = u) :
     skewMeasure.map (fun β : skewAdjoint A ↦ skewPart (P.element * u * β.val)) =
       (P.modulus u ^ (2⁻¹ : ℝ))⁻¹ • skewMeasure := by
 ```
-<sub>`frag:53f2a679` · L389–394 · uses [`skewPart`](04-skewPart-and-4-more.md#frag-68df0977)</sub>
+<sub>`frag:53f2a679` · L389–394 · uses [`skewPart`](04-skewPart-and-4-more.md#frag-68df0977), [`Place`](03-Place.md#frag-afd32028)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +90,7 @@ TODO(agent): one line saying what this block is.
       _ = u * β.val := by rw [element_add_star, one_mul]
   rw [funext h_skewPart, map_skewMeasure_hermitianMul u hu, rpow_neg, one_div]
 ```
-<sub>`frag:7842e3a4` · L396–404 · uses [`skewPart`](04-skewPart-and-4-more.md#frag-68df0977), [`hermitianMul`](04-skewPart-and-4-more.md#frag-9bd6ba61), [`map_skewMeasure_hermitianMul`](19-map_skewMeasure_hermitianMul.md#frag-f43e0e14)</sub>
+<sub>`frag:7842e3a4` · L396–404 · uses [`skewPart`](04-skewPart-and-4-more.md#frag-68df0977), [`Place`](03-Place.md#frag-afd32028), [`hermitianMul`](04-skewPart-and-4-more.md#frag-9bd6ba61), [`map_skewMeasure_hermitianMul`](19-map_skewMeasure_hermitianMul.md#frag-f43e0e14)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

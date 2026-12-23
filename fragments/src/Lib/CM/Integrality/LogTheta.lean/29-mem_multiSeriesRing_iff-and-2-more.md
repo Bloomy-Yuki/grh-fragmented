@@ -40,6 +40,7 @@ content_hash: 111563f03447
 
 **Depends on:**
 - [`multiSeriesRing`](28-multiSeriesRing.md#frag-4926773d)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 - [`taylorVia`, `linearSeries`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
@@ -75,7 +76,7 @@ lemma mem_multiSeriesRing_iff : H ∈ C.multiSeriesRing μ ↔ ∃ G : MvPowerSe
   simp only [multiSeriesRing, RingHom.mem_range, RingHom.comp_apply, AlgHom.toRingHom_eq_coe,
     RingHom.coe_coe, coe_substAlgHom, Function.comp_def]
 ```
-<sub>`frag:a1949c45` · L561–568 · uses [`multiSeriesRing`](28-multiSeriesRing.md#frag-4926773d), [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`linearSeries`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b)</sub>
+<sub>`frag:a1949c45` · L561–568 · uses [`multiSeriesRing`](28-multiSeriesRing.md#frag-4926773d), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`valRingCp`](../../../General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`linearSeries`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +99,7 @@ lemma C_mem_multiSeriesRing {c : ℂ_[p]} (hc : ‖c‖ ≤ 1) : MvPowerSeries.C
   C.mem_multiSeriesRing_iff.2 ⟨MvPowerSeries.C ⟨c, hc⟩, by
     rw [map_C, subst_C, Subring.subtype_apply]⟩
 ```
-<sub>`frag:f624fbb2` · L571–573 · uses [`multiSeriesRing`](28-multiSeriesRing.md#frag-4926773d), [`mem_multiSeriesRing_iff`](#frag-a1949c45)</sub>
+<sub>`frag:f624fbb2` · L571–573 · uses [`multiSeriesRing`](28-multiSeriesRing.md#frag-4926773d), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`mem_multiSeriesRing_iff`](#frag-a1949c45)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +123,7 @@ lemma smul_mem_multiSeriesRing {c : ℂ_[p]} (hc : ‖c‖ ≤ 1) (hH : H ∈ C.
   rw [smul_eq_C_mul]
   exact mul_mem (C.C_mem_multiSeriesRing hc) hH
 ```
-<sub>`frag:a2e12fe8` · L576–579 · uses [`multiSeriesRing`](28-multiSeriesRing.md#frag-4926773d), [`C_mem_multiSeriesRing`](#frag-f624fbb2)</sub>
+<sub>`frag:a2e12fe8` · L576–579 · uses [`multiSeriesRing`](28-multiSeriesRing.md#frag-4926773d), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`C_mem_multiSeriesRing`](#frag-f624fbb2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

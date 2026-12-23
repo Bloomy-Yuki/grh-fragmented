@@ -36,6 +36,8 @@ content_hash: 582a40ce7876
 **Source:** [`src/Lib/Adelic/TraceFormula/LineStabiliser.lean` L398–406](../../../../../../src/Lib/Adelic/TraceFormula/LineStabiliser.lean#L398-L406) · **File overview:** [LineStabiliser.lean](README.md)
 
 **Depends on:**
+- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`raiseCosetRep`](17-raiseCosetRep-and-1-more.md#frag-de0fe070)
 - [`lineElement`, `lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5)
 - [`liftMatrix`](15-liftMatrix.md#frag-6d963114)
@@ -67,7 +69,7 @@ lemma raiseCosetRep_mem_doubleCoset (hξ : ξ i = 1) :
       simp [reduceGL_liftMatrix_updateRow hξ, hj]
   exact mem_doubleCoset.2 ⟨_, inv_mem h_mem, 1, one_mem _, by rw [mul_one, raiseCosetRep]⟩
 ```
-<sub>`frag:a2755da9` · L398–406 · uses [`raiseCosetRep`](17-raiseCosetRep-and-1-more.md#frag-de0fe070), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`liftMatrix`](15-liftMatrix.md#frag-6d963114), [`coe_mem_lineStabilizer`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-ab946316), [`mem_parabolic_ne`](../LineCount.lean/02-prop_lt_iff_not_and-and-3-more.md#frag-d4ab3be3), [`reduceGL_liftMatrix_updateRow`](18-reduceGL_liftMatrix_updateRow-and-2-more.md#frag-650f7da2)</sub>
+<sub>`frag:a2755da9` · L398–406 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`raiseCosetRep`](17-raiseCosetRep-and-1-more.md#frag-de0fe070), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`liftMatrix`](15-liftMatrix.md#frag-6d963114), [`coe_mem_lineStabilizer`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-ab946316), [`mem_parabolic_ne`](../LineCount.lean/02-prop_lt_iff_not_and-and-3-more.md#frag-d4ab3be3) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: 9b4795e90472
 
 **Depends on:**
 - [`IsBaseAdapted`](../AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`GInf`, `G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`PairFock`](../../DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c) · `src/Lib/Weil/DualPair/WeilAction.lean`
@@ -58,6 +60,7 @@ content_hash: 9b4795e90472
 - [`homSlice_integrated_of_real`](06-homSlice_integrated_of_real.md#frag-0395eb8a)
 - [`pairWeil_integrated_right`](../../DualPair/WeilAction.lean/34-pairWeil_integrated_right.md#frag-6435aa08) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`realPairWeil_target_eq_smul`](09-realPairWeil_target_eq_smul.md#frag-26ec73e2)
+- [`AutChar.HasWeight`](../../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 
 **Used by:**
 - [`exists_coneIntegrand_eq_smul`](../../../../New/Determinant/Exchange/ConeImage.lean/16-exists_coneIntegrand_eq_smul.md#frag-1b070acf) · `src/New/Determinant/Exchange/ConeImage.lean`
@@ -80,7 +83,7 @@ lemma realSlice_realPairWeil [IsBaseAdapted A] (γ : InfinitePlace E → ℤ) (h
     realSlice A V' x (realPairWeil (fun w : InfinitePlace E ↦ γ w + 1) 0 (1, h) v) =
       realPairWeil γ 0 (1, h) (realSlice A V' (G.adeleMatrix ((h, 1) : G E t')⁻¹ * x) v) := by
 ```
-<sub>`frag:ce803b15` · L242–248 · uses [`IsBaseAdapted`](../AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`PairFock`](../../DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`New.Exchange.realSlice`](../Slices.lean/11-New.Exchange.realSlice.md#frag-eb97021e), [`realPairWeil`](../../DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba)</sub>
+<sub>`frag:ce803b15` · L242–248 · uses [`IsBaseAdapted`](../AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`PairFock`](../../DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`New.Exchange.realSlice`](../Slices.lean/11-New.Exchange.realSlice.md#frag-eb97021e), [`realPairWeil`](../../DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +127,7 @@ TODO(agent): one line saying what this block is.
     realPairWeil_target_eq_smul γ 0, map_smul, h_real, h_slice, h_one]
   simp only [Pi.one_apply, Pi.zero_apply, add_sub_cancel_right, sub_zero]
 ```
-<sub>`frag:566f9568` · L250–273 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`New.Exchange.realSlice`](../Slices.lean/11-New.Exchange.realSlice.md#frag-eb97021e), [`matrixToVec`](../../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`realPairWeil`](../../DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323), [`eq_of_integrated_zeroTerm_eq`](../Slices.lean/05-eq_of_integrated_zeroTerm_eq.md#frag-3adf951e), [`isAdapted_homSource`](../AdaptedSplitting.lean/09-isAdapted_homSource.md#frag-5096a77c) +12 more</sub>
+<sub>`frag:566f9568` · L250–273 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`New.Exchange.realSlice`](../Slices.lean/11-New.Exchange.realSlice.md#frag-eb97021e), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`matrixToVec`](../../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`realPairWeil`](../../DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

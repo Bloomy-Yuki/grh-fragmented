@@ -45,6 +45,7 @@ content_hash: ddfb438a582c
 - [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`universalChar`](03-universalChar.md#frag-c545f587)
 - [`idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`IsFromU1.apply_idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/38-IsFromU1.apply_idOrConjInv.md#frag-14ca1e71) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 
 **Used by:**
 - [`IsTiedPrimes.universalChar_frob`](06-IsTiedPrimes.universalChar_frob.md#frag-d7d8bfce)
@@ -105,7 +106,7 @@ TODO(agent): one line saying what this block is.
   · intro w _ hw
     simp [h_val, hg w w.property, Subtype.coe_ne_coe.2 hw]
 ```
-<sub>`frag:a4e458d3` · L109–116 · uses [`idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24), [`universalChar`](03-universalChar.md#frag-c545f587)</sub>
+<sub>`frag:a4e458d3` · L109–116 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24), [`universalChar`](03-universalChar.md#frag-c545f587), [`IsFromU1.apply_idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/38-IsFromU1.apply_idOrConjInv.md#frag-14ca1e71)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

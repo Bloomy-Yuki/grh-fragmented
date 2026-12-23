@@ -38,9 +38,12 @@ content_hash: 92e21caabd17
 
 **Depends on:**
 - [`pPowMultiples`](11-pPowMultiples.md#frag-5ab8d5aa)
+- [`New.DiscreteModule`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`crysCocycles`](../Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Z1`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`crysCocycles.continuous_comp`](16-crysCocycles.continuous_comp.md#frag-390fa783)
+- [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`IsPotentiallyCrystalline`](../Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`apply_mul`](04-apply_mul.md#frag-c6c4e400)
 
 **Used by:**
@@ -66,7 +69,7 @@ open embedding (`hj`) and `T` is potentially crystalline (`h`). -/
 lemma IsPotentiallyCrystalline.comp_mem_Z1 {c : Γ → T} (hc : c ∈ crysCocycles ρ) :
     q ∘ c ∈ Z1 V.ρ := by
 ```
-<sub>`frag:31b15e9a` · L452–460 · uses [`pPowMultiples`](11-pPowMultiples.md#frag-5ab8d5aa), [`crysCocycles`](../Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`Z1`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5)</sub>
+<sub>`frag:31b15e9a` · L452–460 · uses [`pPowMultiples`](11-pPowMultiples.md#frag-5ab8d5aa), [`New.DiscreteModule`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`crysCocycles`](../Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`Z1`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +96,7 @@ TODO(agent): one line saying what this block is.
   intro g g'
   simp [apply_mul hc, e]
 ```
-<sub>`frag:5551865d` · L462–468 · uses [`crysCocycles.continuous_comp`](16-crysCocycles.continuous_comp.md#frag-390fa783), [`apply_mul`](04-apply_mul.md#frag-c6c4e400)</sub>
+<sub>`frag:5551865d` · L462–468 · uses [`New.DiscreteModule`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`pPowMultiples`](11-pPowMultiples.md#frag-5ab8d5aa), [`crysCocycles.continuous_comp`](16-crysCocycles.continuous_comp.md#frag-390fa783), [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`IsPotentiallyCrystalline`](../Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`apply_mul`](04-apply_mul.md#frag-c6c4e400)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

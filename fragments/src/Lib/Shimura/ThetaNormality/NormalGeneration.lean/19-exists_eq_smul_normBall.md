@@ -37,13 +37,16 @@ content_hash: 058532afb6ce
 **Source:** [`src/Lib/Shimura/ThetaNormality/NormalGeneration.lean` L568–585](../../../../../../src/Lib/Shimura/ThetaNormality/NormalGeneration.lean#L568-L585) · **File overview:** [NormalGeneration.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`normBall`](11-normBall.md#frag-985d1b41)
+- [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 - [`LatticeForm.thetaNorm`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-8384c9a7) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 - [`exists_smul_thetaNorm_eq`](15-exists_smul_thetaNorm_eq.md#frag-21149ac1)
 - [`thetaShift_mem_normBall`](13-thetaShift_mem_normBall.md#frag-90c21d01)
 - [`mem_normBall`](12-mem_normBall.md#frag-f79cb8bf)
 
 **Used by:**
+- [`thetaCoord_vector_ne_zero`](../../ThetaModuli/PELThetaTori.lean/56-thetaCoord_vector_ne_zero.md#frag-f66532cb) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`finrank_reduction_eq`](20-finrank_reduction_eq.md#frag-ebc8f664)
 - [`thetaNorm_lt_iff_coords`](21-thetaNorm_lt_iff_coords.md#frag-ad73dda4)
 <!-- /frag:links -->
@@ -76,7 +79,7 @@ lemma exists_eq_smul_normBall (hg : g ∈ B.thetaSpace χ) :
   exact G.exists_smul_thetaNorm_eq hf hf_ne le_rfl G.isAppellHumbert hf hg fun u hu ↦
     G.thetaShift_mem_normBall hu (G.mem_normBall.mpr ⟨hf, le_rfl⟩)
 ```
-<sub>`frag:475abc37` · L568–585 · uses [`normBall`](11-normBall.md#frag-985d1b41), [`LatticeForm.thetaNorm`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-8384c9a7), [`exists_smul_thetaNorm_eq`](15-exists_smul_thetaNorm_eq.md#frag-21149ac1), [`thetaShift_mem_normBall`](13-thetaShift_mem_normBall.md#frag-90c21d01), [`mem_normBall`](12-mem_normBall.md#frag-f79cb8bf)</sub>
+<sub>`frag:475abc37` · L568–585 · uses [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`normBall`](11-normBall.md#frag-985d1b41), [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94), [`LatticeForm.thetaNorm`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-8384c9a7), [`exists_smul_thetaNorm_eq`](15-exists_smul_thetaNorm_eq.md#frag-21149ac1), [`thetaShift_mem_normBall`](13-thetaShift_mem_normBall.md#frag-90c21d01), [`mem_normBall`](12-mem_normBall.md#frag-f79cb8bf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

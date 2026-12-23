@@ -40,6 +40,7 @@ content_hash: cbb6ab46dab4
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`AutChar.HasWeight`](../../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`IsUnramifiedOn`](05-IsUnramifiedOn.md#frag-27374788)
 - [`apply_det_eq_one_of_supportedOn`](../../../ClassField/HeckeCharacter/TameModulus.lean/04-apply_det_eq_one_of_supportedOn.md#frag-7f8f45ce) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 
@@ -64,7 +65,7 @@ lemma _root_.New.AutChar.HasWeight.isUnramifiedOn {γ : InfinitePlace E → ℤ}
     (hψ : ∀ w ∈ A.conjClosure, ψ w = 1) : IsUnramifiedOn b n A :=
   fun _k hk ↦ hb.apply_det_eq_one_of_supportedOn hψ hk
 ```
-<sub>`frag:3e5d03d6` · L118–125 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`AutChar.HasWeight`](../../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`IsUnramifiedOn`](05-IsUnramifiedOn.md#frag-27374788), [`apply_det_eq_one_of_supportedOn`](../../../ClassField/HeckeCharacter/TameModulus.lean/04-apply_det_eq_one_of_supportedOn.md#frag-7f8f45ce)</sub>
+<sub>`frag:3e5d03d6` · L118–125 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`AutChar.HasWeight`](../../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`IsUnramifiedOn`](05-IsUnramifiedOn.md#frag-27374788), [`apply_det_eq_one_of_supportedOn`](../../../ClassField/HeckeCharacter/TameModulus.lean/04-apply_det_eq_one_of_supportedOn.md#frag-7f8f45ce)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

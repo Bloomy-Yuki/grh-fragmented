@@ -36,8 +36,8 @@ content_hash: 6316aac9a4db
 **Source:** [`src/Lib/Cohomology/Etale/FilteredLimits.lean` L287–299](../../../../../../src/Lib/Cohomology/Etale/FilteredLimits.lean#L287-L299) · **File overview:** [FilteredLimits.lean](README.md)
 
 **Depends on:**
-- [`locConstSpec`, `locConstCoeff`, `testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-2f1fbf2e) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`H`, `freeAb`, `liftCoeff`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`locConstSpec`, `TestRing`, `locConstCoeff`, `testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-2f1fbf2e) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`H`, `freeAb`, `liftCoeff`, `reprBy`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`homOfValue`](../BijectiveComparisons.lean/35-homOfValue.md#frag-1a727daf) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 
 **Used by:**
@@ -68,7 +68,7 @@ noncomputable def locConstClass : ∀ n : ℕ, locConstSpec Λ B →+ H (freeAb 
         (AddMonoidHom.mk' up (by tauto)))
   | _ => 0
 ```
-<sub>`frag:547fd957` · L287–293 · uses [`locConstSpec`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-2f1fbf2e), [`H`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`homOfValue`](../BijectiveComparisons.lean/35-homOfValue.md#frag-1a727daf), [`testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`liftCoeff`](../Basic.lean/03-H-and-9-more.md#frag-ea139dfe)</sub>
+<sub>`frag:547fd957` · L287–293 · uses [`locConstSpec`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-2f1fbf2e), [`H`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`TestRing`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d99cc31f), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`homOfValue`](../BijectiveComparisons.lean/35-homOfValue.md#frag-1a727daf), [`testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`liftCoeff`](../Basic.lean/03-H-and-9-more.md#frag-ea139dfe) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +92,7 @@ bijection onto H⁰(T, Λ), and Hⁿ(T, Λ) = 0 for n > 0 (there `locConstClass`
 def IsAcyclicOver (Λ : Ab) : Prop :=
   Function.Injective (locConstClass (Λ := Λ) q 0) ∧ ∀ n : ℕ, Surjective (locConstClass (Λ := Λ) q n)
 ```
-<sub>`frag:8232ecb0` · L296–299 · uses [`locConstClass`](#frag-547fd957)</sub>
+<sub>`frag:8232ecb0` · L296–299 · uses [`locConstClass`](#frag-547fd957), [`TestRing`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d99cc31f), [`testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`reprBy`](../Basic.lean/03-H-and-9-more.md#frag-cc596e93)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

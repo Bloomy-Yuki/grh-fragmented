@@ -50,10 +50,14 @@ content_hash: 25773079c39d
 - [`PointFn`, `LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`LineBundle.exists_isFrame_of_picClass_eq_zero`](../../../General/Geometry/LineBundles.lean/47-LineBundle.picClass_mul-and-3-more.md#frag-26029812) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`PointFn.ofSection`](../../../General/Geometry/LineBundles.lean/05-PointFn.ofSection.md#frag-5b0b8458) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`IsFrame.exists_eq_mul`](../../../General/Geometry/LineBundles.lean/39-IsFrame.exists_eq_mul.md#frag-c25f70da) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`ofSection_appTop`](../../../General/Geometry/LineBundles.lean/23-ofSection_appTop-and-2-more.md#frag-27eb4a61) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`landsIn_preimage`](../../../General/Geometry/LineBundles.lean/03-landsIn_inf-and-3-more.md#frag-7e530292) · `src/Lib/General/Geometry/LineBundles.lean`
-- [`PointFn.pull`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-17893a75) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`PointFn.pull`, `IsFrame`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-17893a75) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`IsLinearSystem`](../../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`IsLinearSystem.isSection`](../../../General/Geometry/ProjectiveSpace.lean/15-IsLinearSystem.isSection.md#frag-8412c71b) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`IsLinearSystem.ext_of_transition_eq_mul`](../../../General/Geometry/ProjectiveSpace.lean/14-IsLinearSystem.ext_of_transition_eq_mul.md#frag-f7b77d19) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 
 **Used by:**
 - [`exists_isTwistedReduction_isIsogeny`](../../CongruenceRelation/HeckeNeighbours.lean/28-exists_isTwistedReduction_isIsogeny.md#frag-b8a41217) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
@@ -153,7 +157,7 @@ TODO(agent): one line saying what this block is.
   -- A closed immersion followed by the structure map of affine space is affine.
   infer_instance
 ```
-<sub>`frag:ad30aa4d` · L60–114 · uses [`pow`](../../../General/Geometry/ProjectiveSpace.lean/43-pow.md#frag-336ab386), [`IsProjEmbedding.pow`](../../../General/Geometry/ProjectiveSpace.lean/49-IsProjEmbedding.pow.md#frag-315911f3), [`pull_comp`](../../../General/Geometry/LineBundles.lean/49-pull_picClass-and-2-more.md#frag-3487761b), [`picClass_pow`](../../../General/Geometry/ProjectiveSpace.lean/48-picClass_pow.md#frag-582de75d), [`eq_zero_of_isLocalRing`](../../../General/Geometry/LineBundles.lean/50-eq_zero_of_isLocalRing.md#frag-820627f8), [`pull`](../../../General/Geometry/LineBundles.lean/48-pull.md#frag-5bdba080), [`PointFn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`LineBundle.exists_isFrame_of_picClass_eq_zero`](../../../General/Geometry/LineBundles.lean/47-LineBundle.picClass_mul-and-3-more.md#frag-26029812) +6 more</sub>
+<sub>`frag:ad30aa4d` · L60–114 · uses [`pow`](../../../General/Geometry/ProjectiveSpace.lean/43-pow.md#frag-336ab386), [`IsProjEmbedding.pow`](../../../General/Geometry/ProjectiveSpace.lean/49-IsProjEmbedding.pow.md#frag-315911f3), [`pull_comp`](../../../General/Geometry/LineBundles.lean/49-pull_picClass-and-2-more.md#frag-3487761b), [`picClass_pow`](../../../General/Geometry/ProjectiveSpace.lean/48-picClass_pow.md#frag-582de75d), [`eq_zero_of_isLocalRing`](../../../General/Geometry/LineBundles.lean/50-eq_zero_of_isLocalRing.md#frag-820627f8), [`pull`](../../../General/Geometry/LineBundles.lean/48-pull.md#frag-5bdba080), [`PointFn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`LineBundle.exists_isFrame_of_picClass_eq_zero`](../../../General/Geometry/LineBundles.lean/47-LineBundle.picClass_mul-and-3-more.md#frag-26029812) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

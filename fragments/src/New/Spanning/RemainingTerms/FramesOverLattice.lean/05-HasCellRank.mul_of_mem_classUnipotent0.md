@@ -37,11 +37,15 @@ content_hash: c645bc9d140b
 **Source:** [`src/New/Spanning/RemainingTerms/FramesOverLattice.lean` L101–110](../../../../../../src/New/Spanning/RemainingTerms/FramesOverLattice.lean#L101-L110) · **File overview:** [FramesOverLattice.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`G`, `Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Filling.isStable_hasCellRank`](../../Unfolding/Link.lean/13-Filling.isStable_hasCellRank.md#frag-e2d26b82) · `src/New/Spanning/Unfolding/Link.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsFrameSet.encard_le_of_conjTranspose_mul_eq`](15-IsFrameSet.encard_le_of_conjTranspose_mul_eq.md#frag-fe722f7a)
 <!-- /frag:links -->
 
 <a id="frag-ca6fb21a"></a>
@@ -64,7 +68,7 @@ private lemma HasCellRank.mul_of_mem_classUnipotent₀ {j : Fin (𝔰.ϱ + 2)}
 
 end Moves
 ```
-<sub>`frag:ca6fb21a` · L101–110 · uses [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`Filling.isStable_hasCellRank`](../../Unfolding/Link.lean/13-Filling.isStable_hasCellRank.md#frag-e2d26b82)</sub>
+<sub>`frag:ca6fb21a` · L101–110 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling.isStable_hasCellRank`](../../Unfolding/Link.lean/13-Filling.isStable_hasCellRank.md#frag-e2d26b82)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

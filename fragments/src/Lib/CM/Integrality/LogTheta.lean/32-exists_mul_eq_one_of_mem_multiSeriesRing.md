@@ -38,6 +38,7 @@ content_hash: 439c9bdc7db5
 
 **Depends on:**
 - [`multiSeriesRing`](28-multiSeriesRing.md#frag-4926773d)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`mem_multiSeriesRing_iff`](29-mem_multiSeriesRing_iff-and-2-more.md#frag-a1949c45)
 - [`constantCoeff_subst_translatedY_subst`](30-constantCoeff_subst_translatedY_subst.md#frag-2ea626c9)
 - [`isUnit_integer_iff_norm_eq_one`](../../../General/Algebra/IntegralPowerSeries.lean/05-map_pderiv-and-1-more.md#frag-11fe5770) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
@@ -60,7 +61,7 @@ TODO(agent): one line saying what this block is.
 lemma exists_mul_eq_one_of_mem_multiSeriesRing (hH : H ∈ C.multiSeriesRing μ)
     (h_unit : ‖constantCoeff H‖ = 1) : ∃ K ∈ C.multiSeriesRing μ, H * K = 1 := by
 ```
-<sub>`frag:0ce5bfd9` · L604–606 · uses [`multiSeriesRing`](28-multiSeriesRing.md#frag-4926773d)</sub>
+<sub>`frag:0ce5bfd9` · L604–606 · uses [`multiSeriesRing`](28-multiSeriesRing.md#frag-4926773d), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +88,7 @@ TODO(agent): one line saying what this block is.
   rw [← coe_substAlgHom (C.hasSubst_translatedY_subst μ), ← map_mul, ← map_mul, hG', map_one,
     map_one]
 ```
-<sub>`frag:5b722361` · L608–614 · uses [`mem_multiSeriesRing_iff`](29-mem_multiSeriesRing_iff-and-2-more.md#frag-a1949c45), [`constantCoeff_subst_translatedY_subst`](30-constantCoeff_subst_translatedY_subst.md#frag-2ea626c9), [`isUnit_integer_iff_norm_eq_one`](../../../General/Algebra/IntegralPowerSeries.lean/05-map_pderiv-and-1-more.md#frag-11fe5770), [`hasSubst_translatedY_subst`](27-constantCoeff_translatedY_subst_linearSeries-and-1-more.md#frag-701178df)</sub>
+<sub>`frag:5b722361` · L608–614 · uses [`mem_multiSeriesRing_iff`](29-mem_multiSeriesRing_iff-and-2-more.md#frag-a1949c45), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`constantCoeff_subst_translatedY_subst`](30-constantCoeff_subst_translatedY_subst.md#frag-2ea626c9), [`isUnit_integer_iff_norm_eq_one`](../../../General/Algebra/IntegralPowerSeries.lean/05-map_pderiv-and-1-more.md#frag-11fe5770), [`hasSubst_translatedY_subst`](27-constantCoeff_translatedY_subst_linearSeries-and-1-more.md#frag-701178df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

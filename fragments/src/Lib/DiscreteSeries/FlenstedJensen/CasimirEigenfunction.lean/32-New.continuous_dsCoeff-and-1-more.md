@@ -38,6 +38,7 @@ content_hash: 2687c0f12914
 **Depends on:**
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`SmoothU.continuous`](../RightDerivatives.lean/15-rightDeriv_restrictU-and-1-more.md#frag-a9fe1c6b) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
 - [`New.HCParam.dsCoeffSmooth`](31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2)
 
@@ -66,7 +67,7 @@ lemma New.continuous_dsCoeff {X : Type*} [TopologicalSpace X] {f : X → USign �
 
 end PsiSmooth
 ```
-<sub>`frag:19fd6ecd` · L729–737 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`SmoothU.continuous`](../RightDerivatives.lean/15-rightDeriv_restrictU-and-1-more.md#frag-a9fe1c6b), [`New.HCParam.dsCoeffSmooth`](31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2)</sub>
+<sub>`frag:19fd6ecd` · L729–737 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`SmoothU.continuous`](../RightDerivatives.lean/15-rightDeriv_restrictU-and-1-more.md#frag-a9fe1c6b), [`New.HCParam.dsCoeffSmooth`](31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -35,7 +35,8 @@ content_hash: 225ad8622c16
 <!-- frag:links -->
 **Source:** [`src/Lib/Cohomology/Hodge/Site.lean` L242–252](../../../../../../src/Lib/Cohomology/Hodge/Site.lean#L242-L252) · **File overview:** [Site.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
 
 **Used by:**
 - [`map_constMap_eq_of_forall_affine_eq`](../FixedPointFormula.lean/23-map_constMap_eq_of_forall_affine_eq.md#frag-dbc13143) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
@@ -69,7 +70,7 @@ lemma HodgeTest.hom_ext {f g : P ⟶ Q} (h_ring : f.1 = g.1)
   obtain rfl : m = m' := (basisFun P.baseAlg P.Index).ext fun i ↦ by simpa using h_basis i
   rfl
 ```
-<sub>`frag:022e9c53` · L242–252</sub>
+<sub>`frag:022e9c53` · L242–252 · uses [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,8 @@ content_hash: 70bf790ebbd2
 **Depends on:**
 - [`IsRelAffine`](../../Etale/FilteredLimits.lean/19-IsRelAffine.md#frag-255da5da) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`killingPlaces`](18-killingPlaces-and-1-more.md#frag-52a01d1e)
+- [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04)
+- [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`isRelAffine_ι_of_forall_map_mem_iff`](../../Etale/FilteredLimits.lean/21-isRelAffine_-_of_forall_map_mem_iff.md#frag-f57608c9) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`numerator`](08-denominator-and-1-more.md#frag-c691d6ed)
 - [`mem_fractionGraph`](12-mem_fractionGraph.md#frag-6002022a)
@@ -67,7 +69,7 @@ lemma isRelAffine_killingPlaces (I : Ideal P) : IsRelAffine (killingPlaces z I).
   exact ⟨f '' (numerator '' I), ∅, fun C' k ↦
     (forall₂_congr fun t _ ↦ mem_fractionGraph).trans (by simp)⟩
 ```
-<sub>`frag:32d800f6` · L325–332 · uses [`IsRelAffine`](../../Etale/FilteredLimits.lean/19-IsRelAffine.md#frag-255da5da), [`killingPlaces`](18-killingPlaces-and-1-more.md#frag-52a01d1e), [`isRelAffine_ι_of_forall_map_mem_iff`](../../Etale/FilteredLimits.lean/21-isRelAffine_-_of_forall_map_mem_iff.md#frag-f57608c9), [`numerator`](08-denominator-and-1-more.md#frag-c691d6ed), [`mem_fractionGraph`](12-mem_fractionGraph.md#frag-6002022a)</sub>
+<sub>`frag:32d800f6` · L325–332 · uses [`IsRelAffine`](../../Etale/FilteredLimits.lean/19-IsRelAffine.md#frag-255da5da), [`killingPlaces`](18-killingPlaces-and-1-more.md#frag-52a01d1e), [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`isRelAffine_ι_of_forall_map_mem_iff`](../../Etale/FilteredLimits.lean/21-isRelAffine_-_of_forall_map_mem_iff.md#frag-f57608c9), [`numerator`](08-denominator-and-1-more.md#frag-c691d6ed), [`mem_fractionGraph`](12-mem_fractionGraph.md#frag-6002022a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

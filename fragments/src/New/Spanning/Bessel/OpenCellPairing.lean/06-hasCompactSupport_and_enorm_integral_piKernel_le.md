@@ -38,6 +38,7 @@ content_hash: d153115e42ce
 
 **Depends on:**
 - [`BesselSystem`](../Basic.lean/59-BesselSystem.md#frag-8107fc94) · `src/New/Spanning/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`RealPlace.gramDiscReal`, `pairingBoundSq`, `InCut`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b) · `src/New/Spanning/Bessel/Basic.lean`
 - [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -85,7 +86,7 @@ lemma hasCompactSupport_and_enorm_integral_piKernel_le (X : ι → BesselSystem 
       .ofReal √(∏ v : ι, pairingBoundSq (γ v) (X v).deg (ρ v) (card (X v).Index)) +
         ∫⁻ z : ι → 𝔰.G₁, ‖φ z‖ₑ * ‖piKernel X .full γ z - piKernel X .cut γ z‖ₑ := by
 ```
-<sub>`frag:ca4f75d4` · L167–187 · uses [`BesselSystem`](../Basic.lean/59-BesselSystem.md#frag-8107fc94), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`frameBox`](../Basic.lean/04-frameBox.md#frag-2379eef2), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`piKernel`](02-piKernel.md#frag-76a6ed11), [`pairingBoundSq`](../Basic.lean/52-InCut-and-4-more.md#frag-5f910d2a)</sub>
+<sub>`frag:ca4f75d4` · L167–187 · uses [`BesselSystem`](../Basic.lean/59-BesselSystem.md#frag-8107fc94), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`frameBox`](../Basic.lean/04-frameBox.md#frag-2379eef2), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`piKernel`](02-piKernel.md#frag-76a6ed11) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +137,7 @@ TODO(agent): one line saying what this block is.
         rw [h_translate, integral_sub (h_int .full) (h_int .cut), _root_.sub_sub_cancel]
       _ ≤ _ := enorm_sub_le.trans (add_le_add h_full h_diff)
 ```
-<sub>`frag:22c6e064` · L189–219 · uses [`exists_isCompact_enorm_integral_piKernel_le`](05-exists_isCompact_enorm_integral_piKernel_le.md#frag-628be9a9), [`FullOrCut`](../Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`piKernel`](02-piKernel.md#frag-76a6ed11), [`frameVector_mul_of_mem_besselFixer`](../Basic.lean/06-frameVector_mul_of_mem_besselFixer.md#frag-aee55356), [`InCut`](../Basic.lean/52-InCut-and-4-more.md#frag-60ce504a), [`inCut_of_piKernel_ne_zero`](03-continuous_piKernel-and-2-more.md#frag-26fdeb7c), [`integrableOn_smul_piKernel`](04-integrableOn_smul_piKernel.md#frag-5950695f)</sub>
+<sub>`frag:22c6e064` · L189–219 · uses [`exists_isCompact_enorm_integral_piKernel_le`](05-exists_isCompact_enorm_integral_piKernel_le.md#frag-628be9a9), [`FullOrCut`](../Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`piKernel`](02-piKernel.md#frag-76a6ed11), [`frameVector_mul_of_mem_besselFixer`](../Basic.lean/06-frameVector_mul_of_mem_besselFixer.md#frag-aee55356), [`InCut`](../Basic.lean/52-InCut-and-4-more.md#frag-60ce504a), [`inCut_of_piKernel_ne_zero`](03-continuous_piKernel-and-2-more.md#frag-26fdeb7c) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

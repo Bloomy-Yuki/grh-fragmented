@@ -36,6 +36,8 @@ content_hash: 337d458503f9
 **Source:** [`src/New/Spanning/Bessel/Basic.lean` L97–106](../../../../../../src/New/Spanning/Bessel/Basic.lean#L97-L106) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
+- [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`frameMatrix`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -70,7 +72,7 @@ lemma frameVector_eq_sum (hs : s ∈ besselU) :
   ext i
   simpa [frameVector, mul_apply, mul_comm] using congrFun₂ h_cols i a
 ```
-<sub>`frag:a3c03269` · L97–106 · uses [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d), [`frameMatrix`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`submatrix_mul_besselFrame`](../../../../Lib/Adelic/Witt/WittTheorem.lean/29-submatrix_mul_besselFrame.md#frag-a3234454)</sub>
+<sub>`frag:a3c03269` · L97–106 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d), [`frameMatrix`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-d9f5d711), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`submatrix_mul_besselFrame`](../../../../Lib/Adelic/Witt/WittTheorem.lean/29-submatrix_mul_besselFrame.md#frag-a3234454)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,6 +41,7 @@ content_hash: 39bb185f7e46
 
 **Depends on:**
 - [`θ`, `sections`, `multiplier`, `twistedTranslate`, `Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`IsAppellHumbert.thetaShift_mem`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/28-IsAppellHumbert.thetaShift_mem.md#frag-e7f6d768) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`sigma_mem_thetaSpace`](../Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-7c78afee) · `src/Lib/CM/Sigma/Basic.lean`
 
@@ -92,7 +93,7 @@ lemma theta_mem : C.θ ∈ C.sections 1 := by
     IsAppellHumbert.thetaShift_mem sigma_mem_thetaSpace _
   exact ⟨by fun_prop [θ], fun l hl z ↦ by simp [θ, twistedTranslate, h_shift.2 l hl, field]⟩
 ```
-<sub>`frag:9c34ae63` · L73–80 · uses [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`sections`](../Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede), [`IsAppellHumbert.thetaShift_mem`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/28-IsAppellHumbert.thetaShift_mem.md#frag-e7f6d768), [`sigma_mem_thetaSpace`](../Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-7c78afee), [`twistedTranslate`](../Basic.lean/40-fragment-and-7-more.md#frag-01840604)</sub>
+<sub>`frag:9c34ae63` · L73–80 · uses [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`sections`](../Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede), [`IsAppellHumbert.thetaShift_mem`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/28-IsAppellHumbert.thetaShift_mem.md#frag-e7f6d768), [`sigma_mem_thetaSpace`](../Basic.lean/30-sigma_mem_thetaSpace-and-9-more.md#frag-7c78afee), [`twistedTranslate`](../Basic.lean/40-fragment-and-7-more.md#frag-01840604)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +115,7 @@ TODO(agent): one line saying what this block is.
 @[fun_prop]
 lemma differentiable_theta : Differentiable ℂ C.θ := C.theta_mem.1
 ```
-<sub>`frag:4534b900` · L83–84 · uses [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`theta_mem`](#frag-9c34ae63)</sub>
+<sub>`frag:4534b900` · L83–84 · uses [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`theta_mem`](#frag-9c34ae63)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +137,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma theta_zero : C.θ 0 = 1 := by simp [θ, thetaShift_apply, t_notMem]
 ```
-<sub>`frag:78e1a34a` · L87–88 · uses [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
+<sub>`frag:78e1a34a` · L87–88 · uses [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -161,7 +162,7 @@ translate `−t + Λ`. -/
 @[simp]
 lemma theta_eq_zero_iff : C.θ z = 0 ↔ z + C.t ∈ C.Λ := by simp [θ, thetaShift_apply, t_notMem]
 ```
-<sub>`frag:89dca075` · L91–95 · uses [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80)</sub>
+<sub>`frag:89dca075` · L91–95 · uses [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

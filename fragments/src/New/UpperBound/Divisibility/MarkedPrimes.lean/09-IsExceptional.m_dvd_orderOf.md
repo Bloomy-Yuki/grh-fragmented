@@ -37,6 +37,8 @@ content_hash: 03a6f99a8ffe
 
 **Depends on:**
 - [`IsExceptional`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-991a1b05) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`IsPlusMinusOneModLifts`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-2697d0e1) · `src/New/UpperBound/Size/ShortColumns.lean`
@@ -70,7 +72,7 @@ the least `r` with `m ≤ p ^ r`. Then the power of two `m` divides the order of
 the class of `-p` in the group `Gal(E/K) = (ℤ/q₁)ˣ` of infinite places of `E = K(ζ_{q₁})`. -/
 lemma IsExceptional.m_dvd_orderOf (h : D.IsExceptional p) : D.m ∣ orderOf (D.placeOfInt (-p)) := by
 ```
-<sub>`frag:7ed5d163` · L163–167 · uses [`IsExceptional`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-991a1b05), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35)</sub>
+<sub>`frag:7ed5d163` · L163–167 · uses [`IsExceptional`](../../Size/ShortColumns.lean/03-IsExceptional-and-1-more.md#frag-991a1b05), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +112,7 @@ TODO(agent): one line saying what this block is.
   · rw [show ((-p : ℤ) + 1).natAbs = p - 1 by lia] at h_dvd
     exact two_pow_dvd_right_of_dvd_mul (by lia) h_dvd h_sub
 ```
-<sub>`frag:e89ca058` · L169–188 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`IsPlusMinusOneModLifts`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-2697d0e1), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`not_dvd_q₁_mul_d_of_inert`](../../../Derivatives/Field/PrimeDecomposition.lean/47-not_dvd_q1_mul_d_of_inert.md#frag-d9c62291), [`placeClass_placeOfInt`](../../../Reduction/Data/FieldsAndPlaces.lean/28-placeClass_placeOfInt.md#frag-700efa93), [`two_pow_dvd_q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-d7e5d4da), [`isCoprime_q₀_of_not_dvd`](../../../Derivatives/Field/PrimeDecomposition.lean/34-ne_two_of_not_dvd_q1-and-1-more.md#frag-62d6402d) +2 more</sub>
+<sub>`frag:e89ca058` · L169–188 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`IsPlusMinusOneModLifts`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-2697d0e1), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`not_dvd_q₁_mul_d_of_inert`](../../../Derivatives/Field/PrimeDecomposition.lean/47-not_dvd_q1_mul_d_of_inert.md#frag-d9c62291), [`placeClass_placeOfInt`](../../../Reduction/Data/FieldsAndPlaces.lean/28-placeClass_placeOfInt.md#frag-700efa93) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

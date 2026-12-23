@@ -38,6 +38,8 @@ content_hash: 6adb583b3c7d
 
 **Depends on:**
 - [`divLattice`](07-multiplier-and-3-more.md#frag-29eba787)
+- [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0)
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`exp_eq_of_mem_lattice`](18-exp_eq_of_mem_lattice.md#frag-491bcdb6)
 - [`action_comm`](04-action_comm.md#frag-bb75ce6f)
 
@@ -67,7 +69,7 @@ private lemma exp_mul_sub_eq_of_sub_mem {c κ : R} (hκ : κ = c - star c) (x : 
   simp [hκ, h.adjoint, action_comm, h.star_eq_one_sub]
   ring
 ```
-<sub>`frag:461f322d` · L380–390 · uses [`divLattice`](07-multiplier-and-3-more.md#frag-29eba787), [`exp_eq_of_mem_lattice`](18-exp_eq_of_mem_lattice.md#frag-491bcdb6), [`action_comm`](04-action_comm.md#frag-bb75ce6f)</sub>
+<sub>`frag:461f322d` · L380–390 · uses [`divLattice`](07-multiplier-and-3-more.md#frag-29eba787), [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`exp_eq_of_mem_lattice`](18-exp_eq_of_mem_lattice.md#frag-491bcdb6), [`action_comm`](04-action_comm.md#frag-bb75ce6f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

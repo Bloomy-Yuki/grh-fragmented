@@ -37,6 +37,7 @@ content_hash: 43109544c4cf
 
 **Depends on:**
 - [`FormV`](16-levelChar-and-1-more.md#frag-54a8c574)
+- [`DescentPair`](09-DescentPair.md#frag-37e6e5a8)
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdClassSum`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-c04c0024) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`levelGroup`](10-levelGroup.md#frag-3a7ec2bd)
@@ -49,11 +50,18 @@ content_hash: 43109544c4cf
 - [`DescentPair.inner_thetaLift`](../../../Determinant/Norms/AdjointThetaLift.lean/12-DescentPair.inner_thetaLift.md#frag-cb008c41) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`DescentPair.isForm_normalizedDescent`](../../../Determinant/Norms/AdjointThetaLift.lean/13-DescentPair.isForm_normalizedDescent.md#frag-53849389) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`DescentPair.integrable_smul_vectorKernelForm`](../../../Determinant/Norms/AdjointThetaLift.lean/14-DescentPair.integrable_smul_vectorKernelForm.md#frag-85b00045) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`inner_singleLift`](../../../Determinant/Norms/AdjointThetaLift.lean/39-coe_rallisOperator_apply-and-2-more.md#frag-51d70d53) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`coe_adjoint_singleLift`](../../../Determinant/Norms/AdjointThetaLift.lean/40-coe_adjoint_singleLift.md#frag-d003164a) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`normalizedDescent_eq_zero_iff`](../../../Determinant/Norms/AdjointThetaLift.lean/42-normalizedDescent_eq_zero_iff.md#frag-3a16e78b) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`normalizedDescent_apply`](../../../Determinant/Norms/VectorKernel.lean/02-conjKernel_apply-and-1-more.md#frag-7bb05207) · `src/New/Determinant/Norms/VectorKernel.lean`
 - [`normalizedDescent_eq_inner_vectorKernelForm`](../../../Determinant/Norms/VectorKernel.lean/10-normalizedDescent_eq_inner_vectorKernelForm.md#frag-f2a2e25c) · `src/New/Determinant/Norms/VectorKernel.lean`
 - [`normalizedDescent_classForm_mul`](../../../OneLift/ComparisonOperator/GluedForms.lean/07-normalizedDescent_classForm_mul.md#frag-81c621e5) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`normalizedDescent_productForm`](../../../OneLift/ComparisonOperator/GluedForms.lean/09-normalizedDescent_productForm.md#frag-2bf6a369) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`normalizedDescent_stdClassSum_productForm`](../../../OneLift/ComparisonOperator/GluedForms.lean/10-normalizedDescent_stdClassSum_productForm.md#frag-40cc59b1) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`conj_normalizedDescent_glue`](../../../OneLift/ComparisonOperator/GluingMaps.lean/29-conj_normalizedDescent_glue.md#frag-dc28e439) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`inner_adjoint_glue_goodLift_eq_integral`](../../../OneLift/ComparisonOperator/GluingMaps.lean/30-inner_adjoint_glue_goodLift_eq_integral.md#frag-9cd30606) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`inner_adjoint_glue_goodLift_eq_sum_integral`](../../../OneLift/ComparisonOperator/GluingMaps.lean/32-inner_adjoint_glue_goodLift_eq_sum_integral.md#frag-0c3ce757) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`normalizedDescent_eq_zero_of_mem_orthogonal`](../../../OneLift/ComparisonOperator/GluingMaps.lean/45-normalizedDescent_eq_zero_of_mem_orthogonal.md#frag-6863aac2) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`isAdelicHol_star_goodForms`](../../../OneLift/ComparisonOperator/ProductsSpan.lean/22-isAdelicHol_star_goodForms.md#frag-91884ed5) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`lift_polyVector_blockDatum_eq_zero`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/02-lift_polyVector_blockDatum_eq_zero.md#frag-5fcd459e) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`descentsVanish_hyperbolicSum`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/03-descentsVanish_hyperbolicSum.md#frag-d71752ff) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
@@ -89,7 +97,7 @@ def normalizedDescent : O.FormV →ₗ[ℂ] G E O.signs → ℂ where
   map_smul' c Ξ := funext fun g ↦ by
     simp [apply_eq_evalForm, classSum, ↓ finsum_eq_sum_of_fintype, Finset.mul_sum]
 ```
-<sub>`frag:a4acd2ba` · L403–412 · uses [`FormV`](16-levelChar-and-1-more.md#frag-54a8c574), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`stdClassSum`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-c04c0024), [`levelGroup`](10-levelGroup.md#frag-3a7ec2bd), [`conjKernel`](20-fockPoly-and-6-more.md#frag-ebf2556c), [`_root_.New.Rows.apply_eq_evalForm`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/23-_root_.New.Rows.apply_eq_evalForm.md#frag-6ac8ca4c), [`classSum`](../../../../Lib/Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789)</sub>
+<sub>`frag:a4acd2ba` · L403–412 · uses [`FormV`](16-levelChar-and-1-more.md#frag-54a8c574), [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`stdClassSum`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-c04c0024), [`levelGroup`](10-levelGroup.md#frag-3a7ec2bd), [`conjKernel`](20-fockPoly-and-6-more.md#frag-ebf2556c), [`_root_.New.Rows.apply_eq_evalForm`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/23-_root_.New.Rows.apply_eq_evalForm.md#frag-6ac8ca4c), [`classSum`](../../../../Lib/Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

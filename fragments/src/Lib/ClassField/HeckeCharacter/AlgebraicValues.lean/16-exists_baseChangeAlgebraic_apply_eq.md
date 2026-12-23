@@ -38,14 +38,15 @@ content_hash: c72ce51c2915
 
 **Depends on:**
 - [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
-- [`𝔸`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`AutChar`, `HeckeChar.finPart`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`FinPlace`, `𝔸`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`baseChangeAlgebraic`](14-baseChangeAlgebraic.md#frag-2e874a7f)
 - [`exists_snd_div_divStar_finIdeleIncl_eq_one`](../Basic.lean/14-exists_snd_div_divStar_finIdeleIncl_eq_one.md#frag-4d4159bc) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`divStar`](../Basic.lean/04-divStar.md#frag-514bfe12) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`finIdeleIncl`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-e4197d0a) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`coe_divStar`](../Basic.lean/05-coe_divStar-and-1-more.md#frag-cedb6ee1) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`IsHeckeOfType.toAlgebraic`](09-IsHeckeOfType.toAlgebraic.md#frag-af5ebf62)
-- [`HeckeChar.finPart`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-327d6cb8) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 
 **Used by:**
 - [`norm_map_eq_one`](17-norm_map_eq_one.md#frag-34c35923)
@@ -70,7 +71,7 @@ lemma exists_baseChangeAlgebraic_apply_eq (h : μ.HasWeight e ψ) (u : unitary (
       (u : 𝔸 E).snd = y.val * star (y⁻¹).val ∧
       (h.baseChangeAlgebraic.val.fst y : ℂ) = μ.val u := by
 ```
-<sub>`frag:27dc9c60` · L375–382 · uses [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`baseChangeAlgebraic`](14-baseChangeAlgebraic.md#frag-2e874a7f)</sub>
+<sub>`frag:27dc9c60` · L375–382 · uses [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`baseChangeAlgebraic`](14-baseChangeAlgebraic.md#frag-2e874a7f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

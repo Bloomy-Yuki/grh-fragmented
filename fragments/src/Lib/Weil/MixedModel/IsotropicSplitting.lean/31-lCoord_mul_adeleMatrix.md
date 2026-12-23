@@ -39,10 +39,12 @@ content_hash: 9ad657de6bea
 **Depends on:**
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ActsOnFrame`](30-ActsOnFrame.md#frag-59ad676f)
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G`, `stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0)
 - [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679)
-- [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleMatrix`](13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-7bdb3ae4)
 
 **Used by:**
@@ -65,7 +67,7 @@ TODO(agent): one line saying what this block is.
 lemma lCoord_mul_adeleMatrix {a : GL p (𝔸 E)} (hk : D.ActsOnFrame g a.val) :
     D.lCoord * g.adeleMatrix = a⁻¹.valᴴ * D.lCoord := by
 ```
-<sub>`frag:e38c0c91` · L652–655 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ActsOnFrame`](30-ActsOnFrame.md#frag-59ad676f), [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b)</sub>
+<sub>`frag:e38c0c91` · L652–655 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`ActsOnFrame`](30-ActsOnFrame.md#frag-59ad676f), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +97,7 @@ TODO(agent): one line saying what this block is.
     _ = a⁻¹.valᴴ * D.lCoord := by
       rw [g.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleMatrix, lCoord, Matrix.mul_assoc]
 ```
-<sub>`frag:cdcea550` · L657–666 · uses [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleMatrix`](13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-7bdb3ae4)</sub>
+<sub>`frag:cdcea550` · L657–666 · uses [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleMatrix`](13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-7bdb3ae4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

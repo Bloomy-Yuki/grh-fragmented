@@ -115,7 +115,7 @@ TODO(agent): one line saying what this block is.
   have root : x.ofPow y hn hy ^ n = x := ext hy
   simpa [root] using h_pow (x.ofPow y hn hy)
 ```
-<sub>`frag:8e4f44dc` · L231–239 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`continuous_val`](../../../General/Groups/ProfiniteCharacters.lean/15-continuous_val.md#frag-1e3daee8)</sub>
+<sub>`frag:8e4f44dc` · L231–239 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`continuous_val`](../../../General/Groups/ProfiniteCharacters.lean/15-continuous_val.md#frag-1e3daee8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

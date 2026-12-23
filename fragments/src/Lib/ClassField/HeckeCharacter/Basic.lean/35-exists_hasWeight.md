@@ -38,6 +38,7 @@ content_hash: 02b0a8ff37fd
 **Depends on:**
 - [`𝔸`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`rationalU1`](09-rationalU1.md#frag-b7ddfb71)
+- [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`reduceAt`](../../../Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`AutChar`, `charsTrivialOnPrincipal`](03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73)
@@ -74,7 +75,7 @@ lemma exists_hasWeight (χ : unitary (𝔸 E) →* ℂ) (h_rat : rationalU1 ≤ 
           ∏ᶠ w : FinPlace E, ψ w (reduceAt w ⟨(u : 𝔸 E).snd, hu⟩)) :
     ∃ μ : AutChar E, HasWeight μ e ψ ∧ ∀ u : unitary (𝔸 E), μ.val u = χ u := by
 ```
-<sub>`frag:d7d603d4` · L610–620 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`rationalU1`](09-rationalU1.md#frag-b7ddfb71), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduceAt`](../../../Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1), [`AutChar`](03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`AutChar.HasWeight`](08-AutChar.HasWeight.md#frag-fff010f2)</sub>
+<sub>`frag:d7d603d4` · L610–620 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`rationalU1`](09-rationalU1.md#frag-b7ddfb71), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduceAt`](../../../Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1), [`AutChar`](03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`AutChar.HasWeight`](08-AutChar.HasWeight.md#frag-fff010f2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +122,7 @@ TODO(agent): one line saying what this block is.
     S.finite_toSet.subset fun w hw ↦ by_contra fun h_notMem ↦ hw (hS w h_notMem)
   exact ⟨⟨χ', h_trivial⟩, ⟨h_finite, hχ⟩, fun _ ↦ rfl⟩
 ```
-<sub>`frag:fe8fcd18` · L622–648 · uses [`integralU1`](10-integralU1.md#frag-a74fce16), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`eq_of_mem_integralU1`](30-eq_of_mem_integralU1.md#frag-a58eabc3), [`rationalU1`](09-rationalU1.md#frag-b7ddfb71), [`AdelicU1ClassGroup`](22-AdelicU1ClassGroup.md#frag-7ef324da), [`isOpen_integralU1`](12-isOpen_integralU1.md#frag-851ab540), [`charsTrivialOnPrincipal`](03-charsTrivialOnPrincipal-and-4-more.md#frag-e750bfae), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
+<sub>`frag:fe8fcd18` · L622–648 · uses [`integralU1`](10-integralU1.md#frag-a74fce16), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`eq_of_mem_integralU1`](30-eq_of_mem_integralU1.md#frag-a58eabc3), [`rationalU1`](09-rationalU1.md#frag-b7ddfb71), [`AdelicU1ClassGroup`](22-AdelicU1ClassGroup.md#frag-7ef324da), [`isOpen_integralU1`](12-isOpen_integralU1.md#frag-851ab540), [`charsTrivialOnPrincipal`](03-charsTrivialOnPrincipal-and-4-more.md#frag-e750bfae) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

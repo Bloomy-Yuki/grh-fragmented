@@ -39,6 +39,7 @@ $$|\varphi(\cdot)|=|\psi(\cdot)|\implies\varphi=\psi .$$
 
 **Depends on:**
 - [`E`](15-E-and-3-more.md#frag-0b2fd2c5)
+- [`New.Parameters`](02-New.Parameters.md#frag-672c2ade)
 - [`K`](13-K-and-1-more.md#frag-ae0a4037)
 
 **Used by:**
@@ -67,7 +68,7 @@ lemma algHom_eq_of_mk_eq {φ ψ : P.E s →ₐ[P.K] ℂ}
       simpa using RingHom.congr_fun h_conj (algebraMap P.K (P.E s) x)
     exact absurd h_real (IsTotallyComplex.complexEmbedding_not_isReal _)
 ```
-<sub>`frag:30a8f8d5` · L284–294 · uses [`E`](15-E-and-3-more.md#frag-0b2fd2c5), [`K`](13-K-and-1-more.md#frag-ae0a4037)</sub>
+<sub>`frag:30a8f8d5` · L284–294 · uses [`E`](15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`K`](13-K-and-1-more.md#frag-ae0a4037)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

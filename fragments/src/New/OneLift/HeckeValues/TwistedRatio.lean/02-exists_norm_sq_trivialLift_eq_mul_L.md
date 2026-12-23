@@ -38,6 +38,9 @@ content_hash: a5e7657fd2b2
 
 **Depends on:**
 - [`HasLiftRank`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-ea839c44) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -53,6 +56,7 @@ content_hash: a5e7657fd2b2
 - [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelPlaces`](../../../UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849) · `src/New/UpperBound/Objects/Rows.lean`
 - [`range_chosenPlace`](../../../UpperBound/Objects/LiftChains.lean/28-range_chosenPlace-and-1-more.md#frag-fed88939) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`LValueData.inner_trivialLift_self_eq_L`](../CharacterLiftNorm.lean/25-LValueData.inner_trivialLift_self_eq_L.md#frag-8e056643) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 
 **Used by:**
 - [`trivialLift_ne_zero`](04-trivialLift_ne_zero.md#frag-a7f6ba59)
@@ -79,7 +83,7 @@ lemma exists_norm_sq_trivialLift_eq_mul_L (H : p.HasLiftRank n) :
         C * (p.character * ϑ.toAutChar)⁻¹.L ({w : FinPlace D.E | D.IsChosen w} ∪ ϑ.Q) p.z *
           ϑ.normQ ^ (card n - 1) := by
 ```
-<sub>`frag:3f5a7b94` · L70–79 · uses [`HasLiftRank`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-ea839c44), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137)</sub>
+<sub>`frag:3f5a7b94` · L70–79 · uses [`HasLiftRank`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-ea839c44), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +125,7 @@ TODO(agent): one line saying what this block is.
   rw [← h_places, TameChar.normQ, ← ϑ.Q.prod_coe_sort]
   exact (inner_self_eq_norm_sq_to_K _).symm.trans h_inner
 ```
-<sub>`frag:afcac1bd` · L81–102 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`eulerProd`](../../../../Lib/ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`placeSign`](../../../../Lib/SiegelWeil/RallisInner/SharpData.lean/26-placeSign.md#frag-112f59b6), [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7), [`chosenPlace`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-d3217e5a), [`hookNumber`](../../../../Lib/GLn/SchurModule/Basic.lean/07-hookNumber-and-7-more.md#frag-cdc7abd6) +7 more</sub>
+<sub>`frag:afcac1bd` · L81–102 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`eulerProd`](../../../../Lib/ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`placeSign`](../../../../Lib/SiegelWeil/RallisInner/SharpData.lean/26-placeSign.md#frag-112f59b6) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

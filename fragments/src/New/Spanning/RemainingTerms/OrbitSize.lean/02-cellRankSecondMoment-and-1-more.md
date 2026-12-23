@@ -36,7 +36,9 @@ content_hash: 0eca9c01c94b
 **Source:** [`src/New/Spanning/RemainingTerms/OrbitSize.lean` L50–64](../../../../../../src/New/Spanning/RemainingTerms/OrbitSize.lean#L50-L64) · **File overview:** [OrbitSize.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`mainSecondMoment`, `identitySecondMoment`, `tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`pairCountScale`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-f860777a) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -75,7 +77,7 @@ it, where `τ` is `tailScale`. -/
 noncomputable def cellRankSecondMoment (j : Fin (𝔰.ϱ + 2)) : ℝ :=
   if 𝔰.ϱ < j then S.mainSecondMoment else S.identitySecondMoment / S.tailScale ^ 16
 ```
-<sub>`frag:5d6269f1` · L50–54 · uses [`mainSecondMoment`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55), [`identitySecondMoment`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-bad32240), [`tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e)</sub>
+<sub>`frag:5d6269f1` · L50–54 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`mainSecondMoment`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`identitySecondMoment`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-bad32240), [`tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +105,7 @@ noncomputable def orbitBound (j : Fin (𝔰.ϱ + 2)) (x : ℝ) : ℝ :=
   S.tailScale ^ 2 * √(S.cellRankSecondMoment j /
     (S.pairCountScale * (S.M ^ (2 * min 𝔰.ϱ j * numInfPlaces E) * x) ^ 𝔰.k))
 ```
-<sub>`frag:a0d36886` · L57–64 · uses [`tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e), [`cellRankSecondMoment`](#frag-5d6269f1), [`pairCountScale`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-f860777a), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
+<sub>`frag:a0d36886` · L57–64 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`cellRankSecondMoment`](#frag-5d6269f1), [`pairCountScale`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-f860777a), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

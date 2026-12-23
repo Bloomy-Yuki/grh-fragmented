@@ -38,10 +38,14 @@ content_hash: d7294767346f
 **Depends on:**
 - [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`chosenLevel`](../../../UpperBound/Objects/LiftChains.lean/25-chosenLevel.md#frag-8c43dd59) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`LevelPlaces.TwistGL`](../../../UpperBound/Objects/AuxiliaryPair.lean/26-LevelPlaces.TwistGL-and-2-more.md#frag-d1d75e3e) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`levelPlaces`](../../../UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849) · `src/New/UpperBound/Objects/Rows.lean`
+- [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`LevelPlaces.twistResidueLift`](../../../UpperBound/Objects/AuxiliaryPair.lean/28-LevelPlaces.twistResidueLift.md#frag-84535cc9) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
 - [`trivialLift_apply_eq_sum_smul`](12-trivialLift_apply_eq_sum_smul.md#frag-19306de6)
@@ -67,7 +71,7 @@ level at the chosen places and a family of units of the residue fields at the mo
 abbrev TrivialLiftIndex : Type :=
   StdClasses (n := Unit) D.chosenLevel × TwistGL (D.levelPlaces ϑ) Unit
 ```
-<sub>`frag:36251e73` · L282–287 · uses [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`chosenLevel`](../../../UpperBound/Objects/LiftChains.lean/25-chosenLevel.md#frag-8c43dd59), [`LevelPlaces.TwistGL`](../../../UpperBound/Objects/AuxiliaryPair.lean/26-LevelPlaces.TwistGL-and-2-more.md#frag-d1d75e3e), [`levelPlaces`](../../../UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849)</sub>
+<sub>`frag:36251e73` · L282–287 · uses [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`chosenLevel`](../../../UpperBound/Objects/LiftChains.lean/25-chosenLevel.md#frag-8c43dd59), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LevelPlaces.TwistGL`](../../../UpperBound/Objects/AuxiliaryPair.lean/26-LevelPlaces.TwistGL-and-2-more.md#frag-d1d75e3e), [`levelPlaces`](../../../UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +95,7 @@ TODO(agent): one line saying what this block is.
 abbrev liftPoint (a : TrivialLiftIndex ϑ) : Gf D.E Unit :=
   a.1.out * (D.levelPlaces ϑ).twistResidueLift a.2
 ```
-<sub>`frag:829b68cc` · L290–293 · uses [`TrivialLiftIndex`](#frag-36251e73), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`levelPlaces`](../../../UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849)</sub>
+<sub>`frag:829b68cc` · L290–293 · uses [`TrivialLiftIndex`](#frag-36251e73), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`levelPlaces`](../../../UpperBound/Objects/Rows.lean/05-levelPlaces.md#frag-13404849), [`LevelPlaces.twistResidueLift`](../../../UpperBound/Objects/AuxiliaryPair.lean/28-LevelPlaces.twistResidueLift.md#frag-84535cc9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

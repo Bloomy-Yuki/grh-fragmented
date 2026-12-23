@@ -39,7 +39,10 @@ content_hash: 2257339afe7c
 - [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`onePointFunctor`](../../TorsionTheories.lean/02-onePointFunctor.md#frag-7a2e18ec) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`projLineAlong`](24-projLinePow-and-3-more.md#frag-32d127c0)
+- [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`TorsionCoeff`](../../TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`TotalH.comp`](../../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`etaAt`](51-etaAt.md#frag-a6a3628d)
 - [`pullbackAlong`, `homClass`](../../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
@@ -49,7 +52,7 @@ content_hash: 2257339afe7c
 - [`abTensor`](../../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`tateModule`](04-tateModule.md#frag-783af17f)
 - [`TorsionCoeff.tateAction`](14-TorsionCoeff.tateAction.md#frag-5d62c9c2)
-- [`map`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`_root_.CategoryTheory.Abelian.Ext.toTotalH`, `map`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-24bbc14a) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`map_id`, `naturality`](../../Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-cf772063) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`toTotalH_etaAt`](52-toTotalH_etaAt.md#frag-489e3c82)
 - [`comp_assoc_of_sq`](../../Hodge/CupProduct.lean/21-smul_eq_comp-and-6-more.md#frag-b424ec33) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
@@ -77,7 +80,7 @@ lemma comp_etaAt (b : freeAb (onePointFunctor C) ⟶ freeAb (projLineAlong g))
       (comp (etaTensorClass g S).toTotalH
         (mapThenComp (abTensor.flip (tateModule g)) M.tateAction.toTotalH y)) := by
 ```
-<sub>`frag:22c8bb7d` · L1018–1024 · uses [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`onePointFunctor`](../../TorsionTheories.lean/02-onePointFunctor.md#frag-7a2e18ec), [`projLineAlong`](24-projLinePow-and-3-more.md#frag-32d127c0), [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`TotalH.comp`](../../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`etaAt`](51-etaAt.md#frag-a6a3628d), [`pullbackAlong`](../../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1), [`tensorPoint`](../../TorsionTheories.lean/03-tensorPoint.md#frag-7dea7f1f) +5 more</sub>
+<sub>`frag:22c8bb7d` · L1018–1024 · uses [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`onePointFunctor`](../../TorsionTheories.lean/02-onePointFunctor.md#frag-7a2e18ec), [`projLineAlong`](24-projLinePow-and-3-more.md#frag-32d127c0), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TorsionCoeff`](../../TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4), [`TotalH.comp`](../../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +116,7 @@ TODO(agent): one line saying what this block is.
         congrArg (comp (homClass (tensorPoint b S)))
           (TotalH.comp_assoc_of_sq (etaTensorClass_naturality y) _)
 ```
-<sub>`frag:9580504b` · L1026–1041 · uses [`TotalH.comp`](../../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`homClass`](../../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-a1bcd739), [`tensorPoint`](../../TorsionTheories.lean/03-tensorPoint.md#frag-7dea7f1f), [`pullbackAlong`](../../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1), [`map`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`abTensor`](../../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`projLineAlong`](24-projLinePow-and-3-more.md#frag-32d127c0) +9 more</sub>
+<sub>`frag:9580504b` · L1026–1041 · uses [`TotalH.comp`](../../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`homClass`](../../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-a1bcd739), [`tensorPoint`](../../TorsionTheories.lean/03-tensorPoint.md#frag-7dea7f1f), [`TorsionCoeff`](../../TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`pullbackAlong`](../../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`map`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

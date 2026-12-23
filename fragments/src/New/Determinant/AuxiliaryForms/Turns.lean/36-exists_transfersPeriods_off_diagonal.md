@@ -37,6 +37,8 @@ content_hash: fefa97c4fff4
 **Source:** [`src/New/Determinant/AuxiliaryForms/Turns.lean` L1017–1082](../../../../../../src/New/Determinant/AuxiliaryForms/Turns.lean#L1017-L1082) · **File overview:** [Turns.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`HasAbsUpToNormPower`](../../Chain/Moduli.lean/07-HasAbsUpToNormPower.md#frag-e4c02c0c) · `src/New/Determinant/Chain/Moduli.lean`
 - [`turnRatio`](22-turnRatio.md#frag-9fca7f7c)
@@ -45,23 +47,28 @@ content_hash: fefa97c4fff4
 - [`TransfersPeriods`](29-TransfersPeriods.md#frag-54443c2a)
 - [`exists_squareLaw_grid_hasAbsUpToNormPower`](28-exists_squareLaw_grid_hasAbsUpToNormPower.md#frag-27b4f146)
 - [`GridNode`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
-- [`edges`](../PathData.lean/39-columnEdge-and-3-more.md#frag-81ae9134) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`edges`, `formMap`](../PathData.lean/39-columnEdge-and-3-more.md#frag-81ae9134) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`Corner`](02-Corner.md#frag-3a539caa)
 - [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`innerCorner`](32-innerCorner.md#frag-962b5e71)
 - [`TwoGridPath.edges`](../PathData.lean/44-TwoGridPath.edges.md#frag-3f5690c2) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`oldEdges`, `newEdges`, `char`](03-oldEdges-and-2-more.md#frag-e05b220a)
 - [`edges_eq_oldEdges_innerCorner`, `edges_update_eq_newEdges_innerCorner`](34-edges_eq_oldEdges_innerCorner-and-1-more.md#frag-562f7b21)
 - [`eq_and_le_of_mem_edges`](../PathData.lean/42-eq_and_le_of_mem_edges.md#frag-1ed29603) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`IsTurn`](04-IsTurn.md#frag-327aac28)
 - [`isTurn_innerCorner`](33-isTurn_innerCorner.md#frag-3d4a4b1f)
 - [`EdgeTuple`, `tuplesOn`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`AreMatched`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/04-AreMatched.md#frag-4dfb19db) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
+- [`newTuple`, `columnFourier`](05-oldMatrix-and-9-more.md#frag-e3a557de)
 - [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`sum_formMap_eq_of_squareLaw`](35-sum_formMap_eq_of_squareLaw.md#frag-0d50c1c5)
 - [`PeriodTriple`, `gridPeriod`](../PathData.lean/47-PeriodTriple-and-1-more.md#frag-45afe882) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`diagonalPeriodForm`](../PathData.lean/46-diagonalPeriodForm.md#frag-5e1232ad) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`diagonalIndex_le`](../GridPaths.lean/11-mem_squares-and-1-more.md#frag-66829c74) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
+- [`exists_isPathDatum`](20-exists_isPathDatum.md#frag-e60dfb8e)
+- [`formMap_congr`](../PathData.lean/41-formMap_congr.md#frag-677fd96e) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 
 **Used by:**
 - [`exists_transfersPeriods_of_turn`](../DiagonalTurns.lean/28-exists_transfersPeriods_of_turn.md#frag-d01b254e) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
@@ -91,7 +98,7 @@ lemma exists_transfersPeriods_off_diagonal (z : Bool) (hab : a < b) (hb : b < D.
         Γ'.half z = q.down.right.append r →
         TransfersPeriods Γ' ⟨Γ'.diagonalIndex, update Γ'.half z (q.right.down.append r)⟩ 1 c := by
 ```
-<sub>`frag:e7a86eb4` · L1017–1030 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`HasAbsUpToNormPower`](../../Chain/Moduli.lean/07-HasAbsUpToNormPower.md#frag-e4c02c0c), [`turnRatio`](22-turnRatio.md#frag-9fca7f7c), [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca), [`TransfersPeriods`](29-TransfersPeriods.md#frag-54443c2a)</sub>
+<sub>`frag:e7a86eb4` · L1017–1030 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`HasAbsUpToNormPower`](../../Chain/Moduli.lean/07-HasAbsUpToNormPower.md#frag-e4c02c0c), [`turnRatio`](22-turnRatio.md#frag-9fca7f7c), [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca), [`TransfersPeriods`](29-TransfersPeriods.md#frag-54443c2a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -162,7 +169,7 @@ end New.Data
 
 end
 ```
-<sub>`frag:1d587efe` · L1032–1082 · uses [`exists_squareLaw_grid_hasAbsUpToNormPower`](28-exists_squareLaw_grid_hasAbsUpToNormPower.md#frag-27b4f146), [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`GridNode`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9), [`edges`](../PathData.lean/39-columnEdge-and-3-more.md#frag-81ae9134), [`Corner`](02-Corner.md#frag-3a539caa), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`innerCorner`](32-innerCorner.md#frag-962b5e71), [`TwoGridPath.edges`](../PathData.lean/44-TwoGridPath.edges.md#frag-3f5690c2) +16 more</sub>
+<sub>`frag:1d587efe` · L1032–1082 · uses [`exists_squareLaw_grid_hasAbsUpToNormPower`](28-exists_squareLaw_grid_hasAbsUpToNormPower.md#frag-27b4f146), [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GridNode`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9), [`edges`](../PathData.lean/39-columnEdge-and-3-more.md#frag-81ae9134), [`Corner`](02-Corner.md#frag-3a539caa), [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31) +27 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

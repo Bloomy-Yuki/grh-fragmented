@@ -37,6 +37,8 @@ content_hash: 0ce7195a78a8
 
 **Depends on:**
 - [`placeSpace`](13-placeSpace.md#frag-fabe6882)
+- [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04)
+- [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
 - [`exists_valuativeLift_hasCohomDenseImage`](../../Etale/ProperFunctors.lean/25-exists_valuativeLift_hasCohomDenseImage.md#frag-241f3761) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
@@ -64,7 +66,7 @@ def placeSpaceMap : placeSpace z ⟶ Z where
     ext ⟨⟨f⟩⟩
     apply Z.map_comp_apply
 ```
-<sub>`frag:573fb4cd` · L239–244 · uses [`placeSpace`](13-placeSpace.md#frag-fabe6882)</sub>
+<sub>`frag:573fb4cd` · L239–244 · uses [`placeSpace`](13-placeSpace.md#frag-fabe6882), [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

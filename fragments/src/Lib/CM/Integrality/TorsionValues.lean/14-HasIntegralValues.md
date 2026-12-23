@@ -37,6 +37,7 @@ content_hash: 8112a566da79
 
 **Depends on:**
 - [`IsTorsion`, `torsionValue`](05-IsTorsion-and-1-more.md#frag-77d875d3)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
 - [`exists_rescale_sigma_sq_eq`](../../FormalGroup/InseparableDegree.lean/17-exists_rescale_sigma_sq_eq.md#frag-d7893eb6) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
@@ -69,7 +70,7 @@ point `u`, the image of `G[u]` under `ιₚ` has norm at most `1`. -/
 def HasIntegralValues (n : ℕ) (G : ℂ → ℂ) : Prop :=
   ∀ u : ℂ, C.IsTorsion u → ‖ιₚ (C.torsionValue n G u)‖ ≤ 1
 ```
-<sub>`frag:1414eebd` · L228–231 · uses [`IsTorsion`](05-IsTorsion-and-1-more.md#frag-77d875d3), [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c)</sub>
+<sub>`frag:1414eebd` · L228–231 · uses [`IsTorsion`](05-IsTorsion-and-1-more.md#frag-77d875d3), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

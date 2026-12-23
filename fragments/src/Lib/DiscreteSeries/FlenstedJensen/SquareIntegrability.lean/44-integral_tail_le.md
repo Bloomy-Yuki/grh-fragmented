@@ -37,6 +37,7 @@ content_hash: 988eacd967a2
 
 **Depends on:**
 - [`HasLargeGap`, `formalDegree`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`integrable_formalDegree_mul_two_div_norm_pow`](42-integrable_formalDegree_mul_two_div_norm_pow.md#frag-f328ebc2)
 - [`integral_formalDegree_mul_two_div_norm_pow_le`](43-integral_formalDegree_mul_two_div_norm_pow_le.md#frag-0eaa7a8f)
@@ -71,7 +72,7 @@ end New
 
 end
 ```
-<sub>`frag:27aeddb0` · L1019–1032 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`formalDegree`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`integrable_formalDegree_mul_two_div_norm_pow`](42-integrable_formalDegree_mul_two_div_norm_pow.md#frag-f328ebc2), [`integral_formalDegree_mul_two_div_norm_pow_le`](43-integral_formalDegree_mul_two_div_norm_pow_le.md#frag-0eaa7a8f)</sub>
+<sub>`frag:27aeddb0` · L1019–1032 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`formalDegree`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`integrable_formalDegree_mul_two_div_norm_pow`](42-integrable_formalDegree_mul_two_div_norm_pow.md#frag-f328ebc2), [`integral_formalDegree_mul_two_div_norm_pow_le`](43-integral_formalDegree_mul_two_div_norm_pow_le.md#frag-0eaa7a8f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

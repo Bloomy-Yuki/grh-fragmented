@@ -38,7 +38,11 @@ content_hash: b4b06799ff9d
 **Depends on:**
 - [`TwistPolynomials`](../Line.lean/19-TwistPolynomials.md#frag-de78c382) · `src/New/Congruences/Selmer/Line.lean`
 - [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
+- [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
+- [`StickelbergerSystem`](../StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
 - [`pointChar`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-d0740b0a) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 
 **Used by:**
@@ -71,7 +75,7 @@ abbrev twist (hζ : ∀ v : X.auxPrimes, (ζ v : PadicAlgCl ℓ) ^ ℓ ^ N = 1) 
     Gal(Ω/E) →* PadicAlgCl ℓ :=
   pointChar X.primeChar (fun v ↦ (ζ v : PadicAlgCl ℓ)) hζ
 ```
-<sub>`frag:7eda752a` · L156–167 · uses [`TwistPolynomials`](../Line.lean/19-TwistPolynomials.md#frag-de78c382), [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`pointChar`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-d0740b0a)</sub>
+<sub>`frag:7eda752a` · L156–167 · uses [`TwistPolynomials`](../Line.lean/19-TwistPolynomials.md#frag-de78c382), [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`StickelbergerSystem`](../StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2), [`pointChar`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-d0740b0a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

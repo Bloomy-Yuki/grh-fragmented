@@ -39,10 +39,10 @@ content_hash: faa427ff3be4
 - [`HeckeChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-0215137d) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`localChar`](../SplitTameCharacters.lean/10-localChar.md#frag-28dd7ba7) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
+- [`FinPlace`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`_root_.New.atPlaces`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/10-componentsAt-and-1-more.md#frag-9ff66780) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`detOn`](../../../Weil/MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-abe72652) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
-- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`locFullIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-1f95a2e4) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ideleAbs_locFullIdele`](../../../Weil/Construction/FiniteMultiplier.lean/24-IsSaturating.inv_mul_mem-and-9-more.md#frag-b0c8f7a2) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
@@ -69,7 +69,7 @@ lemma localChar_det (ξ : HeckeChar E) (k : ℤ) (g : Gf E n) :
     localChar P ξ k (atPlaces P g).val.det =
       ξ.val (detOn P g.val) * √(ideleAbs (detOn P g.val)) ^ k := by
 ```
-<sub>`frag:e8c13fcc` · L157–163 · uses [`HeckeChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-0215137d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localChar`](../SplitTameCharacters.lean/10-localChar.md#frag-28dd7ba7), [`_root_.New.atPlaces`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/10-componentsAt-and-1-more.md#frag-9ff66780), [`detOn`](../../../Weil/MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-abe72652), [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40)</sub>
+<sub>`frag:e8c13fcc` · L157–163 · uses [`HeckeChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-0215137d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`localChar`](../SplitTameCharacters.lean/10-localChar.md#frag-28dd7ba7), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`_root_.New.atPlaces`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/10-componentsAt-and-1-more.md#frag-9ff66780), [`detOn`](../../../Weil/MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-abe72652), [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +105,7 @@ TODO(agent): one line saying what this block is.
       simp [t, h_coe, Real.sqrt_prod, ideleAbs_locFullIdele, prod_zpow, prod_mul_distrib]
     _ = _ := by rw [detOn_eq_prod, ← P.prod_coe_sort]
 ```
-<sub>`frag:b2a1cbd8` · L165–180 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`locFullIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-1f95a2e4), [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`localChar`](../SplitTameCharacters.lean/10-localChar.md#frag-28dd7ba7), [`_root_.New.atPlaces`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/10-componentsAt-and-1-more.md#frag-9ff66780), [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`ideleAbs_locFullIdele`](../../../Weil/Construction/FiniteMultiplier.lean/24-IsSaturating.inv_mul_mem-and-9-more.md#frag-b0c8f7a2), [`detOn_eq_prod`](../../../Weil/MixedModel/SchwartzBruhat.lean/07-detOn_eq_prod.md#frag-15d27228)</sub>
+<sub>`frag:b2a1cbd8` · L165–180 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`locFullIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-1f95a2e4), [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`localChar`](../SplitTameCharacters.lean/10-localChar.md#frag-28dd7ba7), [`_root_.New.atPlaces`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/10-componentsAt-and-1-more.md#frag-9ff66780), [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`ideleAbs_locFullIdele`](../../../Weil/Construction/FiniteMultiplier.lean/24-IsSaturating.inv_mul_mem-and-9-more.md#frag-b0c8f7a2) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

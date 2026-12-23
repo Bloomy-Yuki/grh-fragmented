@@ -38,6 +38,8 @@ content_hash: 7d0c18e3dba4
 
 **Depends on:**
 - [`LiftIndex`, `liftTamePart`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`RowChoice`, `FlatIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-1a88803d) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`E`, `Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -50,7 +52,10 @@ content_hash: 7d0c18e3dba4
 - [`constantRows`](../LineCoordinates.lean/14-constantRows.md#frag-12b882cb) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 - [`modKernelBilin`](../../../../Lib/Weil/DualPair/KernelLaws.lean/05-modKernelBilin.md#frag-4f873c2d) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`firstFactorChar`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-5ad06eda) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`stackedDetProdCoords`](../LineCoordinates.lean/15-stackedDetProdCoords-and-1-more.md#frag-ada1905a) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
+- [`Space.weightRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`embFin`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`posRank`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-1ff8cdda) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`twoSidedSubst`, `stackedDetProd`](../DeterminantProducts.lean/03-twoSidedSubst-and-2-more.md#frag-f04fb1d0) · `src/New/OneLift/ComparisonOperator/DeterminantProducts.lean`
@@ -63,6 +68,7 @@ content_hash: 7d0c18e3dba4
 - [`New.Data.card_detIndex_add_firstFactorCharExp`](../ExchangeData.lean/13-New.Data.card_detIndex_add_firstFactorCharExp.md#frag-66f480b0) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`map_weightRep`](../../../../Lib/GLn/SchurModule/SchurNorm.lean/14-map_weightRep.md#frag-e1e193c0) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
 - [`New.weylRep`](../../../../Lib/GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
+- [`AutChar.HasWeight`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 
 **Used by:**
 - [`weylGauge_modKernelBilin_stackedDetProdCoords_le_one`](08-weylGauge_modKernelBilin_stackedDetProdCoords_le_one.md#frag-73a78585)
@@ -101,7 +107,7 @@ lemma modKernelBilin_stackedDetProdCoords_equivariant (j : D.LiftIndex) (i : D.R
         (firstFactorChar ϑ j) (firstFactorChar ϑ j) 𝔪 (1, g) (1, h) Ψ ∘
           (H • stackedDetProdCoords j i Y)) := by
 ```
-<sub>`frag:a1fcebd2` · L202–224 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`RowChoice`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-1a88803d), [`FlatIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-63cd4156), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`AddedIndex`](../LineCoordinates.lean/13-RowChoice.classRep-and-6-more.md#frag-9f253293), [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) +10 more</sub>
+<sub>`frag:a1fcebd2` · L202–224 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`RowChoice`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-1a88803d), [`FlatIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-63cd4156), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -183,7 +189,7 @@ TODO(agent): one line saying what this block is.
     simp only [Function.comp_apply, Pi.smul_apply, map_zsmul]
   rw [h_rep, h_smul, h_smul, mulVec_smul, mulVec_smul, h_coords]
 ```
-<sub>`frag:670d964c` · L226–287 · uses [`firstFactorChar`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-5ad06eda), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`firstFactorCharExp`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-02961f79), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`liftTamePart`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-01ee6540), [`FirstFactorIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-2ede0061), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`AddedIndex`](../LineCoordinates.lean/13-RowChoice.classRep-and-6-more.md#frag-9f253293) +20 more</sub>
+<sub>`frag:670d964c` · L226–287 · uses [`firstFactorChar`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-5ad06eda), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`firstFactorCharExp`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-02961f79), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`liftTamePart`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-01ee6540) +26 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

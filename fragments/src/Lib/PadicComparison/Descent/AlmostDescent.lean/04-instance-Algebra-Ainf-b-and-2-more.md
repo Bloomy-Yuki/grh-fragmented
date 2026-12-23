@@ -91,7 +91,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 instance : IsScalarTower Ainf OFlat b := .of_compHom ..
 ```
-<sub>`frag:c189a1ee` · L111–111 · uses [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d)</sub>
+<sub>`frag:c189a1ee` · L111–111 · uses [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +115,7 @@ coefficient. -/
 noncomputable def wittConstCoeff : wittFunctor.obj b →ₗ[Ainf] b :=
   AlgHom.toLinearMap { toRingHom := constantCoeff, commutes' _ := rfl }
 ```
-<sub>`frag:c34f58a4` · L114–117 · uses [`wittFunctor`](../TestCategory.lean/20-wittFunctor.md#frag-2174245b), [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea)</sub>
+<sub>`frag:c34f58a4` · L114–117 · uses [`wittFunctor`](../TestCategory.lean/20-wittFunctor.md#frag-2174245b), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

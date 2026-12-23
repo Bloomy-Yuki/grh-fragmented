@@ -39,7 +39,9 @@ content_hash: 2a6bd3816120
 - [`ColengthDvd`](../../../Reduction/Lattices/Colength.lean/02-ColengthDvd.md#frag-2d07059e) · `src/New/Reduction/Lattices/Colength.lean`
 - [`colengthDvd_top_smul_top`](../../../Reduction/Lattices/Colength.lean/12-colengthDvd_top_smul_top.md#frag-9cd3bde9) · `src/New/Reduction/Lattices/Colength.lean`
 - [`ColengthDvd.of_le`](../../../Reduction/Lattices/Colength.lean/03-ColengthDvd.of_le-and-1-more.md#frag-aca88abf) · `src/New/Reduction/Lattices/Colength.lean`
+- [`ColengthDvd.trans`](../../../Reduction/Lattices/Colength.lean/04-ColengthDvd.trans.md#frag-59eaa7f8) · `src/New/Reduction/Lattices/Colength.lean`
 - [`colengthDvd_sup_span`](../../../Reduction/Lattices/Colength.lean/13-colengthDvd_sup_span.md#frag-d0b70a92) · `src/New/Reduction/Lattices/Colength.lean`
+- [`ColengthDvd.map`](../../../Reduction/Lattices/Colength.lean/06-ColengthDvd.map.md#frag-db8a10ea) · `src/New/Reduction/Lattices/Colength.lean`
 
 **Used by:**
 - [`exists_colengthDvd_range_pairingMap_mul_edgeRestriction`](45-exists_colengthDvd_range_pairingMap_mul_edgeRestriction.md#frag-3b06e852)
@@ -98,7 +100,7 @@ TODO(agent): one line saying what this block is.
 
 end LinearAlgebra
 ```
-<sub>`frag:85a5f817` · L250–265 · uses [`ColengthDvd`](../../../Reduction/Lattices/Colength.lean/02-ColengthDvd.md#frag-2d07059e), [`colengthDvd_top_smul_top`](../../../Reduction/Lattices/Colength.lean/12-colengthDvd_top_smul_top.md#frag-9cd3bde9), [`ColengthDvd.of_le`](../../../Reduction/Lattices/Colength.lean/03-ColengthDvd.of_le-and-1-more.md#frag-aca88abf), [`colengthDvd_sup_span`](../../../Reduction/Lattices/Colength.lean/13-colengthDvd_sup_span.md#frag-d0b70a92)</sub>
+<sub>`frag:85a5f817` · L250–265 · uses [`ColengthDvd`](../../../Reduction/Lattices/Colength.lean/02-ColengthDvd.md#frag-2d07059e), [`colengthDvd_top_smul_top`](../../../Reduction/Lattices/Colength.lean/12-colengthDvd_top_smul_top.md#frag-9cd3bde9), [`ColengthDvd.of_le`](../../../Reduction/Lattices/Colength.lean/03-ColengthDvd.of_le-and-1-more.md#frag-aca88abf), [`ColengthDvd.trans`](../../../Reduction/Lattices/Colength.lean/04-ColengthDvd.trans.md#frag-59eaa7f8), [`colengthDvd_sup_span`](../../../Reduction/Lattices/Colength.lean/13-colengthDvd_sup_span.md#frag-d0b70a92), [`ColengthDvd.map`](../../../Reduction/Lattices/Colength.lean/06-ColengthDvd.map.md#frag-db8a10ea)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

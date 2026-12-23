@@ -38,7 +38,7 @@ content_hash: 730e56e0d3db
 
 **Depends on:**
 - [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
-- [`𝔸f`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`reduction`, `residueEquiv`](../LiftLawsModuloN.lean/05-diagN-and-2-more.md#frag-b567c921) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
@@ -77,7 +77,7 @@ lemma exists_embedGL_scalar_eq_scalarFin [h : IsSplitLevel P N] {ν : unitary (�
     ∃ x : (O (F := LocProd P))ˣ, (∀ v : P, v ≠ w → h.reduction x v = 1) ∧
       h.embedGL (inclGL (scalar n x)) = scalarFin n ν := by
 ```
-<sub>`frag:023e819d` · L231–240 · uses [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`reduction`](../LiftLawsModuloN.lean/05-diagN-and-2-more.md#frag-b567c921), [`embedGL`](07-Space.vacuumProjFinPart-and-3-more.md#frag-22483165), [`inclGL`](../LiftLawsModuloN.lean/09-inclGL-and-2-more.md#frag-2c661932) +1 more</sub>
+<sub>`frag:023e819d` · L231–240 · uses [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`reduction`](../LiftLawsModuloN.lean/05-diagN-and-2-more.md#frag-b567c921), [`embedGL`](07-Space.vacuumProjFinPart-and-3-more.md#frag-22483165), [`inclGL`](../LiftLawsModuloN.lean/09-inclGL-and-2-more.md#frag-2c661932) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +111,7 @@ TODO(agent): one line saying what this block is.
   · simp +contextual (disch := grind) [Units.ext_iff, h_supp]
   · simp [x, Subtype.forall', embedGL, Units.ext_iff]
 ```
-<sub>`frag:9f8d68e8` · L242–255 · uses [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`evalPlaces_mem_O`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/14-evalPlaces_mem_O-and-2-more.md#frag-1ce80dbe), [`star_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2), [`Gf.eq_of_supportedOn`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/09-Gf.eq_of_supportedOn.md#frag-47253793), [`embedGL_mem_supportedOn`](10-embedGL_mem_supportedOn-and-2-more.md#frag-0a8bad08), [`residueAt`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-057a3447), [`LocInt`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8) +2 more</sub>
+<sub>`frag:9f8d68e8` · L242–255 · uses [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`evalPlaces_mem_O`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/14-evalPlaces_mem_O-and-2-more.md#frag-1ce80dbe), [`star_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2), [`Gf.eq_of_supportedOn`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/09-Gf.eq_of_supportedOn.md#frag-47253793), [`embedGL_mem_supportedOn`](10-embedGL_mem_supportedOn-and-2-more.md#frag-0a8bad08), [`residueAt`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-057a3447) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

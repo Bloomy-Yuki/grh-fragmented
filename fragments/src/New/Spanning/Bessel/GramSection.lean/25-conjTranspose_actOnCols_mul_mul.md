@@ -38,6 +38,7 @@ content_hash: cfbfa96b1826
 
 **Depends on:**
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`actOnCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/12-actOnCols-and-2-more.md#frag-1ddee29d) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`mul_mul_eq_of_mul_eq`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-aa7c0f1c) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
@@ -64,7 +65,7 @@ theorem conjTranspose_actOnCols_mul_mul {m : Type} [Fintype m] [DecidableEq m]
   simp [actOnCols, mul_mul_eq_of_mul_eq hC, Matrix.mul_assoc, Matrix.mul_add, Matrix.mul_sub,
     Matrix.add_mul, Matrix.sub_mul]
 ```
-<sub>`frag:fee56846` · L575–583 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`actOnCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/12-actOnCols-and-2-more.md#frag-1ddee29d), [`mul_mul_eq_of_mul_eq`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-aa7c0f1c)</sub>
+<sub>`frag:fee56846` · L575–583 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`actOnCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/12-actOnCols-and-2-more.md#frag-1ddee29d), [`mul_mul_eq_of_mul_eq`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-aa7c0f1c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

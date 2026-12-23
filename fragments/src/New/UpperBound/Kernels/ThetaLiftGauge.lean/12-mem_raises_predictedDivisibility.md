@@ -39,6 +39,7 @@ content_hash: d6f51956bc51
 **Depends on:**
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -53,6 +54,8 @@ content_hash: d6f51956bc51
 - [`predictedDivisibility`](../../../Derivatives/Divisibility/Count.lean/21-predictedDivisibility.md#frag-ad04f1be) · `src/New/Derivatives/Divisibility/Count.lean`
 - [`partner`](../../../Derivatives/FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 - [`boxes`](../../../../Lib/Weil/Construction/ThetaJets.lean/04-boxes.md#frag-10bbc520) · `src/Lib/Weil/Construction/ThetaJets.lean`
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`New.Kernel.raises`](03-New.Kernel.raises.md#frag-c1093caf)
 - [`omega_mem_raises_of_jet_minorProd_le`](10-omega_mem_raises_of_jet_minorProd_le.md#frag-20579e26)
 - [`New.diagonalWeight_one`](07-New.diagonalWeight_nonneg-and-1-more.md#frag-7831e43a)
 - [`norm_jet_minorProd_jetSeries_le`](../../../Derivatives/Vacuum/Divisibility.lean/06-norm_jet_minorProd_jetSeries_le.md#frag-60d2063a) · `src/New/Derivatives/Vacuum/Divisibility.lean`
@@ -90,7 +93,7 @@ lemma mem_raises_predictedDivisibility {c : ℂ} {K : Subgroup (Gf (P.E s) n)}
       (p ^ (-(predictedDivisibility P.d p (P.partner s p) κ N -
         card (P.Φ s) * N ^ 3 * (1 + Real.logb p (max (boxes κ N) 1 : ℕ))) : ℝ)) := by
 ```
-<sub>`frag:b134312c` · L346–364 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`AutChar.HasWeight`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`IsLiftWeight`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/04-IsLiftWeight.md#frag-55b1a6c5) +9 more</sub>
+<sub>`frag:b134312c` · L346–364 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`AutChar.HasWeight`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +122,7 @@ TODO(agent): one line saying what this block is.
     fun f hf i' w ↦ ?_
   simpa [N, diagonalWeight_one] using norm_jet_minorProd_jetSeries_le hp hf hc i' w
 ```
-<sub>`frag:b3cad74b` · L366–374 · uses [`thetaKernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/19-thetaKernel.md#frag-7199e005), [`jetScale`](../../../Derivatives/Vacuum/TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75), [`omega_mem_raises_of_jet_minorProd_le`](10-omega_mem_raises_of_jet_minorProd_le.md#frag-20579e26), [`New.diagonalWeight_one`](07-New.diagonalWeight_nonneg-and-1-more.md#frag-7831e43a), [`norm_jet_minorProd_jetSeries_le`](../../../Derivatives/Vacuum/Divisibility.lean/06-norm_jet_minorProd_jetSeries_le.md#frag-60d2063a)</sub>
+<sub>`frag:b3cad74b` · L366–374 · uses [`thetaKernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/19-thetaKernel.md#frag-7199e005), [`jetScale`](../../../Derivatives/Vacuum/TightFrames.lean/06-areaScale-and-2-more.md#frag-dea2dd75), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`omega_mem_raises_of_jet_minorProd_le`](10-omega_mem_raises_of_jet_minorProd_le.md#frag-20579e26), [`New.diagonalWeight_one`](07-New.diagonalWeight_nonneg-and-1-more.md#frag-7831e43a), [`norm_jet_minorProd_jetSeries_le`](../../../Derivatives/Vacuum/Divisibility.lean/06-norm_jet_minorProd_jetSeries_le.md#frag-60d2063a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

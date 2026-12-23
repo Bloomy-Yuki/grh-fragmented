@@ -37,6 +37,7 @@ content_hash: 6a587561d54b
 
 **Depends on:**
 - [`Λ`, `θ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`theta_neg`](10-theta_neg.md#frag-a9ab2ba3)
 - [`sigma_add_mul_sigma_sub`](../Basic.lean/32-sigma_add_mul_sigma_sub.md#frag-688669e2) · `src/Lib/CM/Sigma/Basic.lean`
 
@@ -59,7 +60,7 @@ point of order two of C and θ the twisted translate of σ by t with θ(0) = 1. 
 lemma theta_sq (hz : z ∉ C.Λ) : C.θ z ^ 2 = (℘[C.periodPair] z - ℘[C.periodPair] C.t) * C.σ z ^
   2 := by
 ```
-<sub>`frag:7ffb989f` · L205–208 · uses [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
+<sub>`frag:7ffb989f` · L205–208 · uses [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +87,7 @@ TODO(agent): one line saying what this block is.
   rw [neg_add_eq_sub, add_comm z]
   linear_combination sigma_add_mul_sigma_sub C.t_notMem hz
 ```
-<sub>`frag:a50333d7` · L210–216 · uses [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`theta_neg`](10-theta_neg.md#frag-a9ab2ba3), [`sigma_add_mul_sigma_sub`](../Basic.lean/32-sigma_add_mul_sigma_sub.md#frag-688669e2)</sub>
+<sub>`frag:a50333d7` · L210–216 · uses [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`theta_neg`](10-theta_neg.md#frag-a9ab2ba3), [`sigma_add_mul_sigma_sub`](../Basic.lean/32-sigma_add_mul_sigma_sub.md#frag-688669e2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

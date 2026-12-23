@@ -47,7 +47,11 @@ content_hash: 6188ad2c74bc
 - [`ofSection_fromSpecStalk`](../../../General/Geometry/LineBundles.lean/21-ofSection_fromSpecStalk.md#frag-13169e74) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
+- [`New.Variety.eq_zero_of_fderiv_ofSection_eq_zero`](../../../General/Geometry/SmoothnessCriterion.lean/12-New.Variety.eq_zero_of_fderiv_ofSection_eq_zero.md#frag-58c6c12d) · `src/Lib/General/Geometry/SmoothnessCriterion.lean`
+- [`New.Variety.UniversalFamily.GraphClosure.isTangentPoly_localTerm_of_translate`](../../IntegralModel/TowerExistence.lean/04-New.Variety.UniversalFamily.GraphClosure.isTangentPoly_local.md#frag-4082c9dd) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`Uniformisation.isHolomorphicImmersionAt_of_isPullback`](27-Uniformisation.isHolomorphicImmersionAt_of_isPullback.md#frag-92adf543)
 - [`HolomorphicAt.isFirstOrderConst_of_nsmul`](28-HolomorphicAt.isFirstOrderConst_of_nsmul.md#frag-0d3f2f5b)
+- [`Uniformisation.hasSignature_iff`](29-Uniformisation.hasSignature_iff.md#frag-84412e20)
 <!-- /frag:links -->
 
 <a id="frag-4f7c412f"></a>

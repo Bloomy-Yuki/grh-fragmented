@@ -38,8 +38,12 @@ content_hash: 075b62f5afb1
 
 **Depends on:**
 - [`Frame`](08-Frame.md#frag-c5f5b98d)
+- [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Functional`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-c484559e) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`comb`](10-comb.md#frag-cb481266)
 - [`basisValues`](../Modules.lean/29-basisValues.md#frag-6774cb58) · `src/Lib/PadicHodge/Kisin/Modules.lean`
@@ -80,7 +84,7 @@ private lemma frobE_pow_smul_apply_comb (F : Frame L) (μ : L.Functional) (m : �
       basisValues μ ᵥ* (frobPowToBdR m).mapMatrix F.M ⬝ᵥ
         (↑) ∘ (F.Z.map frobEnd^[m] *ᵥ ainfToBPlus ∘ t) := by
 ```
-<sub>`frag:692a693f` · L315–322 · uses [`Frame`](08-Frame.md#frag-c5f5b98d), [`Functional`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-c484559e), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a), [`comb`](10-comb.md#frag-cb481266), [`basisValues`](../Modules.lean/29-basisValues.md#frag-6774cb58), [`frobPowToBdR`](07-frobPowToBdR.md#frag-9733f800), [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f) +1 more</sub>
+<sub>`frag:692a693f` · L315–322 · uses [`Frame`](08-Frame.md#frag-c5f5b98d), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`Functional`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-c484559e), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +124,7 @@ TODO(agent): one line saying what this block is.
       basisValues, vecMul, sub_eq_zero]
     ring_nf)) h_cmp
 ```
-<sub>`frag:d927bdd5` · L324–343 · uses [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a), [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`comb`](10-comb.md#frag-cb481266), [`basisValues`](../Modules.lean/29-basisValues.md#frag-6774cb58), [`frobPowToBdR`](07-frobPowToBdR.md#frag-9733f800), [`latticeVec`](05-instance-IsTorsionFree-Ainf-L.Ambient-and-1-more.md#frag-3576022b), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) +6 more</sub>
+<sub>`frag:d927bdd5` · L324–343 · uses [`jumpBound`](../Modules.lean/14-formsOfType-and-3-more.md#frag-efddd55a), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`comb`](10-comb.md#frag-cb481266) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

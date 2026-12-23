@@ -37,14 +37,15 @@ content_hash: d52cdfdafed1
 
 **Depends on:**
 - [`IsHeckeOfType`, `eulerProd`, `heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_hasPrimeDensity_neg_natCast`](29-exists_hasPrimeDensity_neg_natCast.md#frag-562213d1)
 - [`pow`](10-norm_heckeCoeff_le-and-1-more.md#frag-24e45277)
-- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HasPrimeDensity`](../EulerProduct.lean/03-HasPrimeDensity.md#frag-ce90bead) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`norm_eq_one`](09-norm_eq_one.md#frag-e7f283fb)
 - [`hasPrimeDensity_const`](../EulerProduct.lean/20-hasPrimeDensity_const.md#frag-54fe3e4f) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
+- [`HasPrimeDensity.re_le_re`](../EulerProduct.lean/19-HasPrimeDensity.re_le_re.md#frag-8c91f493) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -68,7 +69,7 @@ assumed even for s > 1. -/
 lemma eulerProd_ne_zero (h : IsHeckeOfType ψ n) (hS : S.Finite) (hψ_sq : ψ ^ 2 ≠ 1) {s : ℝ}
     (hs : 1 ≤ s) : eulerProd (heckeCoeff ψ S) s ≠ 0 := by
 ```
-<sub>`frag:2d924e3b` · L971–979 · uses [`IsHeckeOfType`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e), [`eulerProd`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7)</sub>
+<sub>`frag:2d924e3b` · L971–979 · uses [`IsHeckeOfType`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`eulerProd`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +122,7 @@ end HeckeContinuation
 
 end
 ```
-<sub>`frag:7f3671d7` · L981–1013 · uses [`exists_hasPrimeDensity_neg_natCast`](29-exists_hasPrimeDensity_neg_natCast.md#frag-562213d1), [`pow`](10-norm_heckeCoeff_le-and-1-more.md#frag-24e45277), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7), [`HasPrimeDensity`](../EulerProduct.lean/03-HasPrimeDensity.md#frag-ce90bead), [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`norm_eq_one`](09-norm_eq_one.md#frag-e7f283fb) +1 more</sub>
+<sub>`frag:7f3671d7` · L981–1013 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`exists_hasPrimeDensity_neg_natCast`](29-exists_hasPrimeDensity_neg_natCast.md#frag-562213d1), [`pow`](10-norm_heckeCoeff_le-and-1-more.md#frag-24e45277), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7), [`HasPrimeDensity`](../EulerProduct.lean/03-HasPrimeDensity.md#frag-ce90bead), [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

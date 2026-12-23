@@ -38,7 +38,10 @@ content_hash: efe8b1e8f815
 
 **Depends on:**
 - [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf)
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Letter`, `letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`liftIdeal`](22-constantAt-and-2-more.md#frag-d4056902)
 - [`exists_forall_z_pow_mem_liftIdeal`](41-exists_forall_z_pow_mem_liftIdeal.md#frag-9e9d68a1)
 - [`mul_add_pow_mem_of_mul_pow_mem`](21-mul_add_pow_mem_of_mul_pow_mem.md#frag-b316fd3d)
@@ -50,6 +53,7 @@ content_hash: efe8b1e8f815
 - [`killsCokernel_zero_zero_of_small_jumps`](43-killsCokernel_zero_zero_of_small_jumps.md#frag-82193ac1)
 - [`killsCokernel_of_isUnramified`](44-killsCokernel_of_isUnramified.md#frag-7cd15851)
 - [`killsCokernel_zero_of_jumps_le`](46-killsCokernel_zero_of_jumps_le.md#frag-d8677312)
+- [`killsCokernel_of_isKilledBy`](../TameCharts.lean/09-killsCokernel_of_isKilledBy.md#frag-b2be7524) · `src/New/Congruences/Lifting/TameCharts.lean`
 <!-- /frag:links -->
 
 <a id="frag-d764aa0b"></a>
@@ -70,7 +74,7 @@ lemma exists_z_pow_mem_liftIdeal {S : PairingSide O} {ω : ℕ}
     ∃ a : ℕ, (∀ i : Letter, k.z.val ^ a ∈ S.liftIdeal (p ^ (κ + 1)) 0 i) ∧
       (p - 1) * a ≤ k.e * (ω + κ) := by
 ```
-<sub>`frag:d764aa0b` · L1165–1172 · uses [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`liftIdeal`](22-constantAt-and-2-more.md#frag-d4056902)</sub>
+<sub>`frag:d764aa0b` · L1165–1172 · uses [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`liftIdeal`](22-constantAt-and-2-more.md#frag-d4056902)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +118,7 @@ TODO(agent): one line saying what this block is.
   rw [Nat.sub_one_mul, Nat.mul_comm p a]
   omega
 ```
-<sub>`frag:416c8050` · L1174–1197 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`liftIdeal`](22-constantAt-and-2-more.md#frag-d4056902), [`exists_forall_z_pow_mem_liftIdeal`](41-exists_forall_z_pow_mem_liftIdeal.md#frag-9e9d68a1), [`letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-880bf157), [`mul_add_pow_mem_of_mul_pow_mem`](21-mul_add_pow_mem_of_mul_pow_mem.md#frag-b316fd3d), [`mul_E_pow_mem_liftIdeal_one`](24-mul_E_pow_mem_liftIdeal_one.md#frag-44e6ba07), [`p_pow_mem_liftIdeal_self`](23-mem_liftIdeal_iff-and-2-more.md#frag-e2b197ca), [`mem_liftIdeal_zero_of_mem_liftIdeal_one_letterFrob`](36-mem_liftIdeal_zero_of_mem_liftIdeal_one_letterFrob.md#frag-3b470ef8)</sub>
+<sub>`frag:416c8050` · L1174–1197 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`liftIdeal`](22-constantAt-and-2-more.md#frag-d4056902), [`exists_forall_z_pow_mem_liftIdeal`](41-exists_forall_z_pow_mem_liftIdeal.md#frag-9e9d68a1), [`letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-880bf157), [`mul_add_pow_mem_of_mul_pow_mem`](21-mul_add_pow_mem_of_mul_pow_mem.md#frag-b316fd3d), [`mul_E_pow_mem_liftIdeal_one`](24-mul_E_pow_mem_liftIdeal_one.md#frag-44e6ba07) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

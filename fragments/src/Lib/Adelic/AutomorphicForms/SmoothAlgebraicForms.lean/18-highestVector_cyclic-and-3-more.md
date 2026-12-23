@@ -40,6 +40,7 @@ content_hash: 603280e0a4e4
 **Source:** [`src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean` L426–465](../../../../../../src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean#L426-L465) · **File overview:** [SmoothAlgebraicForms.lean](README.md)
 
 **Depends on:**
+- [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`conjWeylRep`, `highestVector`, `gramForm`, `decreasingPosition`, `IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-f9dcede3) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`span_translate_highestVector_eq_top`](16-span_translate_highestVector_eq_top.md#frag-1fa67788)
@@ -53,6 +54,7 @@ content_hash: 603280e0a4e4
 - [`IsHCParam.lowestKType_eq`](23-IsHCParam.lowestKType_eq.md#frag-f020f4b3)
 - [`IsHCParam.gramForm_conjWeylRep_eq_dsCoeff`](24-IsHCParam.gramForm_conjWeylRep_eq_dsCoeff.md#frag-5f0fc4dd)
 - [`IsHCParam.prod_formalDegree`](25-IsHCParam.prod_formalDegree.md#frag-77d466d0)
+- [`isThetaLift_thetaKernel`](../../../Weil/CompactLift/DefiniteThetaLift.lean/07-isThetaLift_thetaKernel.md#frag-614e688c) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
 <!-- /frag:links -->
 
 <a id="frag-fce0d1ff"></a>
@@ -76,7 +78,7 @@ lemma highestVector_cyclic [DecidableEq n] (hl : ∀ w : Φ, (l w).Injective) (e
       gramForm (highestVector κ l) ∘ₗ conjWeylRep κ e x) = ⊤ :=
   ⟨span_translate_highestVector_eq_top hl e, span_gramForm_highestVector_comp_eq_top hl e⟩
 ```
-<sub>`frag:fce0d1ff` · L426–436 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`conjWeylRep`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-f9dcede3), [`highestVector`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-32a53e4a), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`span_translate_highestVector_eq_top`](16-span_translate_highestVector_eq_top.md#frag-1fa67788), [`span_gramForm_highestVector_comp_eq_top`](17-span_gramForm_highestVector_comp_eq_top.md#frag-983c5ae4)</sub>
+<sub>`frag:fce0d1ff` · L426–436 · uses [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`conjWeylRep`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-f9dcede3), [`highestVector`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-32a53e4a), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`span_translate_highestVector_eq_top`](16-span_translate_highestVector_eq_top.md#frag-1fa67788), [`span_gramForm_highestVector_comp_eq_top`](17-span_gramForm_highestVector_comp_eq_top.md#frag-983c5ae4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -159,7 +161,7 @@ omit [DecidableEq Φ]
 
 lemma IsHCParam.injective (h : IsHCParam κ e l) (w : Φ) : (l w).Injective := (h w).1
 ```
-<sub>`frag:f23c6d95` · L459–465 · uses [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a)</sub>
+<sub>`frag:f23c6d95` · L459–465 · uses [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

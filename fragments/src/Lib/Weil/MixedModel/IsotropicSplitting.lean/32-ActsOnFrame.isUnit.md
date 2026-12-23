@@ -37,6 +37,10 @@ content_hash: f4ead64d5322
 
 **Depends on:**
 - [`ActsOnFrame`](30-ActsOnFrame.md#frag-59ad676f)
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78)
 - [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679)
@@ -67,7 +71,7 @@ lemma ActsOnFrame.isUnit (hk : D.ActsOnFrame g a) : IsUnit a := by
 
 end
 ```
-<sub>`frag:fb4edca5` · L669–678 · uses [`ActsOnFrame`](30-ActsOnFrame.md#frag-59ad676f), [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`coord_mul_frame`](23-coord_mul_frame.md#frag-07cf9efc)</sub>
+<sub>`frag:fb4edca5` · L669–678 · uses [`ActsOnFrame`](30-ActsOnFrame.md#frag-59ad676f), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,8 +38,9 @@ content_hash: d95fce198b03
 
 **Depends on:**
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.n`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`PlaceData`](02-PlaceData.md#frag-bd9f0c39)
-- [`Shape.n`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`orbitPoint`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357)
 - [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -49,6 +50,7 @@ content_hash: d95fce198b03
 - [`inclMatrix_mulVec_floor_block`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/27-inclMatrix_mulVec_floor_block.md#frag-d382cbb2) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsDisintegration`](../../../../Lib/General/Measure/QuadricDisintegration.lean/13-IsDisintegration.md#frag-233cecf4) · `src/Lib/General/Measure/QuadricDisintegration.lean`
+- [`IsDisintegration.unique`](../../../../Lib/General/Measure/QuadricDisintegration.lean/26-IsDisintegration.unique.md#frag-778b0748) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`measurePreserving_orbitPoint`](13-measurePreserving_orbitPoint.md#frag-b6efc1a3)
 
 **Used by:**
@@ -73,7 +75,7 @@ lemma measurePreserving_mulVec_orbitPoint {s : T.G} {F : PlaceData ι T m} (b : 
     (hs : s ∈ floorGroup b) :
     MeasurePreserving (s *ᵥ orbitPoint b ·) (F.floorMeasure b) (F.floorQuadricMeasure b) := by
 ```
-<sub>`frag:166cafee` · L484–489 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`orbitPoint`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c), [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357)</sub>
+<sub>`frag:166cafee` · L484–489 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`orbitPoint`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c), [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +117,7 @@ TODO(agent): one line saying what this block is.
     { measurable := h_vol.measurable, map_eq := h_image.unique h_same }
   exact h_quadric.comp (measurePreserving_orbitPoint b)
 ```
-<sub>`frag:cfb8b30a` · L491–512 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`FloorGroups.floorVolume`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/24-FloorGroups.floorVolume.md#frag-280ea19e), [`measurePreserving_floor_block_mulVec`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/44-measurePreserving_floor_block_mulVec.md#frag-c6247d55), [`inclMatrix_mulVec_floor_block`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/27-inclMatrix_mulVec_floor_block.md#frag-d382cbb2), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`IsDisintegration`](../../../../Lib/General/Measure/QuadricDisintegration.lean/13-IsDisintegration.md#frag-233cecf4) +1 more</sub>
+<sub>`frag:cfb8b30a` · L491–512 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`FloorGroups.floorVolume`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/24-FloorGroups.floorVolume.md#frag-280ea19e), [`measurePreserving_floor_block_mulVec`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/44-measurePreserving_floor_block_mulVec.md#frag-c6247d55), [`inclMatrix_mulVec_floor_block`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/27-inclMatrix_mulVec_floor_block.md#frag-d382cbb2), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

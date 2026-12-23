@@ -38,6 +38,8 @@ content_hash: aa5c88d3f258
 
 **Depends on:**
 - [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`_root_.New.HCParam.laplaceIntegrand`, `subOnePair`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
 - [`noncompactPart`](../Localization.lean/02-noncompactPart.md#frag-c0bb9c9e) · `src/New/Appendix/DiscreteSeries/Localization.lean`
@@ -73,7 +75,7 @@ lemma IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add (h_datum : IsLaplaceDat
     (hT : T = (card n + card m : ℝ) ^ 2 * β.log) (hh : 10 ^ 30 * T ^ 3 ≤ h) (s : S) :
     ‖l.laplaceIntegrand k j φ s‖ ≤ 2 * (l.laplaceIntegrand k j φ s).re + 12 * rexp (-100 * T) := by
 ```
-<sub>`frag:84cb18ed` · L336–349 · uses [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a), [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`_root_.New.HCParam.laplaceIntegrand`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4)</sub>
+<sub>`frag:84cb18ed` · L336–349 · uses [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`_root_.New.HCParam.laplaceIntegrand`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +118,7 @@ TODO(agent): one line saying what this block is.
 
 end Cone
 ```
-<sub>`frag:a0ffdd97` · L351–373 · uses [`noncompactPart`](../Localization.lean/02-noncompactPart.md#frag-c0bb9c9e), [`_root_.New.HCParam.laplaceIntegrand`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4), [`subOnePair`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535), [`IsLaplaceDatum.exists_laplaceIntegrand_eq_and_norm_subOnePair_le`](../Localization.lean/35-IsLaplaceDatum.exists_laplaceIntegrand_eq_and_norm_subOnePai.md#frag-b771044e), [`IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add_of_near`](13-IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add_of_near.md#frag-6ce339fc), [`IsLaplaceDatum.norm_laplaceIntegrand_le_of_far`](07-IsLaplaceDatum.norm_laplaceIntegrand_le_of_far.md#frag-295d3d90)</sub>
+<sub>`frag:a0ffdd97` · L351–373 · uses [`noncompactPart`](../Localization.lean/02-noncompactPart.md#frag-c0bb9c9e), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`_root_.New.HCParam.laplaceIntegrand`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`subOnePair`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535), [`IsLaplaceDatum.exists_laplaceIntegrand_eq_and_norm_subOnePair_le`](../Localization.lean/35-IsLaplaceDatum.exists_laplaceIntegrand_eq_and_norm_subOnePai.md#frag-b771044e), [`IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add_of_near`](13-IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add_of_near.md#frag-6ce339fc), [`IsLaplaceDatum.norm_laplaceIntegrand_le_of_far`](07-IsLaplaceDatum.norm_laplaceIntegrand_le_of_far.md#frag-295d3d90)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

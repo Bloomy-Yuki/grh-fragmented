@@ -38,7 +38,10 @@ content_hash: 171ea6a780f5
 
 **Depends on:**
 - [`PairOccursAt`, `ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ab954c27) · `src/New/Spanning/Unfolding/Terms.lean`
-- [`Shape.top`, `Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.top`, `Shape.BesselIndex`, `Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`isotropicPerp`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ae4f6dfb) · `src/New/Spanning/Unfolding/Link.lean`
 - [`mem_isotropicPerp`](../Link.lean/23-mem_isotropicPerp-and-6-more.md#frag-5d0084eb) · `src/New/Spanning/Unfolding/Link.lean`
 - [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -64,7 +67,7 @@ coefficient `1` at `γ z_N`. Then `λ = ζ̄ λ'` for every `y` orthogonal to `A
 lemma inv_mulVec_z_eq_of_pairOccursAt {ζ : E} (h_pair : PairOccursAt γ ζ 1 𝔰.top)
     (hy : y ∈ isotropicPerp γ) : (γ⁻¹.val.val *ᵥ y) 𝔰.z = star ζ * y 𝔰.z := by
 ```
-<sub>`frag:7c3d132e` · L422–427 · uses [`PairOccursAt`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ab954c27), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`isotropicPerp`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ae4f6dfb), [`Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783)</sub>
+<sub>`frag:7c3d132e` · L422–427 · uses [`PairOccursAt`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-ab954c27), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`isotropicPerp`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ae4f6dfb), [`Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +95,7 @@ TODO(agent): one line saying what this block is.
   simp only [form_frameImage_one, h_dual, hγ_dual, hx, hx'] at h_form
   simpa [S.N_prime.ne_zero] using h_form.symm
 ```
-<sub>`frag:bb1a8b6e` · L429–436 · uses [`mem_isotropicPerp`](../Link.lean/23-mem_isotropicPerp-and-6-more.md#frag-5d0084eb), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`form_frameImage_coe`](08-form_frameImage_one-and-1-more.md#frag-748d601e), [`form_frameImage_one`](08-form_frameImage_one-and-1-more.md#frag-9f46b163)</sub>
+<sub>`frag:bb1a8b6e` · L429–436 · uses [`mem_isotropicPerp`](../Link.lean/23-mem_isotropicPerp-and-6-more.md#frag-5d0084eb), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`ratGram`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`form_frameImage_coe`](08-form_frameImage_one-and-1-more.md#frag-748d601e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

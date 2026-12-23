@@ -42,22 +42,24 @@ content_hash: 8d985e851c25
 - [`LatticeForm.HasShiftBound`](../TorsionSizes.lean/04-LatticeForm.HasShiftBound.md#frag-e63fb9b8) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 - [`IsPosRiemann`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`torsionAction`](02-torsionAction.md#frag-eda86673)
-- [`MulKernel`, `normShift`, `multiplier`, `divLattice`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-6a4caa9c) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`MulKernel`, `normShift`, `multiplier`, `divLattice`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-6a4caa9c) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`isHermitianAction_pullForm`](21-isHermitianAction_pullForm.md#frag-51e3bdc7)
+- [`isAmpleType`, `multiplier_sq`](03-normShift_comm-and-2-more.md#frag-578d184d)
 - [`ThetaTori.mem_thetaSpace_iff_normalizedShift`](../../ComplexTheta/DimensionFormula.lean/29-ThetaTori.mem_thetaSpace_iff_normalizedShift.md#frag-42d5647c) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`action_comm`](../GaussSums.lean/04-action_comm.md#frag-bb75ce6f) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`isAppellHumbert`, `out_mem_iff_eq_zero`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
-- [`multiplier_sq`, `isAmpleType`](03-normShift_comm-and-2-more.md#frag-75fb706c)
 - [`normShift_sum_eq_char_smul`](../GaussSums.lean/16-normShift_sum_eq_char_smul.md#frag-d48fddf0) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`sizeAt_eq_normShift`, `mem_torsionPoints`](05-sizeAt_eq_normShift-and-1-more.md#frag-b0cc46db)
 - [`mul_le_iSup_of_hasShiftBound`](../TorsionSizes.lean/17-mul_le_iSup_of_hasShiftBound.md#frag-d3180382) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`sizeAt_add`](04-sizeAt_add.md#frag-d4246b29)
 - [`valuation_eq_one_of_pow_eq_one`](../TorsionSizes.lean/05-sizeAt_mul-and-2-more.md#frag-86bbdfa8) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 - [`torsionAction_surjective`](06-torsionAction_surjective.md#frag-f61d95e9)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`hasMultiplicativeNorm_of_frequently_hasShiftBound`](24-hasMultiplicativeNorm_of_frequently_hasShiftBound.md#frag-c2774eef)
 <!-- /frag:links -->
 
 <a id="frag-f210ea4f"></a>
@@ -82,7 +84,7 @@ lemma hasShiftBound_of_torsionAction
     (h_cw : B.HasShiftBound v (h.torsionAction c w) D) :
     A.HasShiftBound v w (D * (v (Nat.card (h.MulKernel c)))⁻¹ ^ 2) := by
 ```
-<sub>`frag:f210ea4f` · L620–631 · uses [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`torsionPoints`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66), [`LatticeForm.HasShiftBound`](../TorsionSizes.lean/04-LatticeForm.HasShiftBound.md#frag-e63fb9b8), [`IsPosRiemann`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`torsionAction`](02-torsionAction.md#frag-eda86673), [`MulKernel`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-6a4caa9c)</sub>
+<sub>`frag:f210ea4f` · L620–631 · uses [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`torsionPoints`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66), [`LatticeForm.HasShiftBound`](../TorsionSizes.lean/04-LatticeForm.HasShiftBound.md#frag-e63fb9b8), [`IsPosRiemann`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`torsionAction`](02-torsionAction.md#frag-eda86673), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`MulKernel`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-6a4caa9c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -175,7 +177,7 @@ TODO(agent): one line saying what this block is.
       grw [← h.sizeAt_eq_normShift, le_sqrt_iff_sq_le, h_cw _ (hs_mem ξ),
         ← (h.torsionAction_surjective c).iSup_comp, ciSup_le' (hs_le ξ)]
 ```
-<sub>`frag:59c15d0c` · L633–705 · uses [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`isHermitianAction_pullForm`](21-isHermitianAction_pullForm.md#frag-51e3bdc7), [`ThetaTori.mem_thetaSpace_iff_normalizedShift`](../../ComplexTheta/DimensionFormula.lean/29-ThetaTori.mem_thetaSpace_iff_normalizedShift.md#frag-42d5647c), [`torsionPoints`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66), [`LatticeForm.sizeAt`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-d7b2e9ec), [`LatticeForm.sizes`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-c66c26ef), [`normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca), [`action_comm`](../GaussSums.lean/04-action_comm.md#frag-bb75ce6f) +18 more</sub>
+<sub>`frag:59c15d0c` · L633–705 · uses [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`isHermitianAction_pullForm`](21-isHermitianAction_pullForm.md#frag-51e3bdc7), [`isAmpleType`](03-normShift_comm-and-2-more.md#frag-578d184d), [`ThetaTori.mem_thetaSpace_iff_normalizedShift`](../../ComplexTheta/DimensionFormula.lean/29-ThetaTori.mem_thetaSpace_iff_normalizedShift.md#frag-42d5647c), [`torsionPoints`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66), [`LatticeForm.sizeAt`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-d7b2e9ec), [`LatticeForm.sizes`](../TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-c66c26ef) +20 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

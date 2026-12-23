@@ -38,6 +38,7 @@ content_hash: eeba40b53184
 
 **Depends on:**
 - [`baseLattice`](../../Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`archCoords`, `firstMinimum`](08-archCoords-and-4-more.md#frag-7ff2699d)
 - [`𝔸`, `toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`inner_archCoords_two_div_smul`](34-inner_archCoords_two_div_smul.md#frag-cf4b1694)
@@ -77,7 +78,7 @@ lemma firstMinimum_le_norm_of_inner_int {d : 𝓞 E} (hd : d ≠ 0)
       ∃ k : ℤ, ⟪x, V.archCoords ((2 / d.val) • ξ)⟫ = k) :
     V.firstMinimum ≤ ‖x‖ := by
 ```
-<sub>`frag:1ceb25a8` · L784–795 · uses [`baseLattice`](../../Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282), [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d), [`firstMinimum`](08-archCoords-and-4-more.md#frag-1192dd31)</sub>
+<sub>`frag:1ceb25a8` · L784–795 · uses [`baseLattice`](../../Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d), [`firstMinimum`](08-archCoords-and-4-more.md#frag-1192dd31)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -144,7 +145,7 @@ TODO(agent): one line saying what this block is.
     _ = ⟪x, V.archCoords ((2 / d.val) • ξ)⟫ := by simp [h_pair, hc, dotProduct, fst_sum]
     _ = k := hk
 ```
-<sub>`frag:580648d2` · L797–843 · uses [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`inner_archCoords_two_div_smul`](34-inner_archCoords_two_div_smul.md#frag-cf4b1694), [`star_mulVec_dotProduct`](../../../Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d), [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`exists_smul_mem_baseLattice`](15-norm_archCoords_move_ratEmbed_mul_mulVec-and-1-more.md#frag-8cef05e5), [`exists_eq_Φ_of_forall_sum_re_rat`](../../Adeles/StrongApproximation.lean/17-exists_eq_-_of_forall_sum_re_rat.md#frag-0ab1672d) +6 more</sub>
+<sub>`frag:580648d2` · L797–843 · uses [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`inner_archCoords_two_div_smul`](34-inner_archCoords_two_div_smul.md#frag-cf4b1694), [`star_mulVec_dotProduct`](../../../Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d), [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`exists_smul_mem_baseLattice`](15-norm_archCoords_move_ratEmbed_mul_mulVec-and-1-more.md#frag-8cef05e5) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

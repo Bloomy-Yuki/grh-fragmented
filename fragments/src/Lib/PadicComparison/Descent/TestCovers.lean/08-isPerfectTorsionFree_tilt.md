@@ -39,6 +39,7 @@ content_hash: b239309b8ab7
 **Depends on:**
 - [`IsPerfectTorsionFree`, `pFlat`](../TestCategory.lean/26-perfectRing_locConstAlg-and-3-more.md#frag-6ffefe3e) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`tilt`](../TestCategory.lean/17-tilt.md#frag-cedda30f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`PadicTest`](../TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`TiltRing`](../TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`xi`](../../../PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -51,6 +52,7 @@ content_hash: b239309b8ab7
 **Used by:**
 - [`perfectRing_tensorLeft_tilt`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/15-perfectRing_tensorLeft_tilt.md#frag-d07f11ab) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
 - [`isCohomEquiv_gluing_generic`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/24-isCohomEquiv_gluing_generic.md#frag-29f78887) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
+- [`PadicTest.perfectTilt`](../../../General/Algebra/PerfectAlgebras.lean/03-PerfectAlg-and-3-more.md#frag-6e284209) · `src/Lib/General/Algebra/PerfectAlgebras.lean`
 - [`crysThickening`](../../Crystalline/ComparisonMap.lean/06-crysThickening.md#frag-4d52c2d1) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`hasCrysComparison_of_witt`](../../Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`compatibleRootsAreLines_padicTest`](../../Crystalline/ComparisonMap.lean/24-compatibleRootsAreLines_padicTest.md#frag-0f4b2b77) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
@@ -72,7 +74,7 @@ TODO(agent): one line saying what this block is.
 `New.Variety.IsPerfectTorsionFree`. -/
 lemma isPerfectTorsionFree_tilt : IsPerfectTorsionFree (tilt c) := by
 ```
-<sub>`frag:817f6dde` · L127–129 · uses [`IsPerfectTorsionFree`](../TestCategory.lean/26-perfectRing_locConstAlg-and-3-more.md#frag-6ffefe3e), [`tilt`](../TestCategory.lean/17-tilt.md#frag-cedda30f)</sub>
+<sub>`frag:817f6dde` · L127–129 · uses [`IsPerfectTorsionFree`](../TestCategory.lean/26-perfectRing_locConstAlg-and-3-more.md#frag-6ffefe3e), [`tilt`](../TestCategory.lean/17-tilt.md#frag-cedda30f), [`PadicTest`](../TestCategory.lean/13-PadicTest.md#frag-23861aed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +106,7 @@ TODO(agent): one line saying what this block is.
   have h_untilt : (0 : c.TiltRing).untilt = y.untilt := c.isLeftRegular_p (by simp [h_mul, hy])
   exact zero_dvd_iff.mp (c.dvd_of_untilt_dvd h_untilt.dvd)
 ```
-<sub>`frag:4328941c` · L131–142 · uses [`IsPerfectTorsionFree`](../TestCategory.lean/26-perfectRing_locConstAlg-and-3-more.md#frag-6ffefe3e), [`TiltRing`](../TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`xi`](../../../PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`untilt_constantCoeff_xi_dvd_p`](../../../PadicHodge/PeriodRings/Ainf.lean/48-untilt_constantCoeff_xi_dvd_p.md#frag-76b8fa1d), [`ProdRing`](../TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654), [`pFlat`](../TestCategory.lean/26-perfectRing_locConstAlg-and-3-more.md#frag-271f07b8), [`untilt_tiltMap`](../../../PadicHodge/PeriodRings/AxTheorem.lean/05-untilt_tiltMap.md#frag-2c5e9a15) +2 more</sub>
+<sub>`frag:4328941c` · L131–142 · uses [`IsPerfectTorsionFree`](../TestCategory.lean/26-perfectRing_locConstAlg-and-3-more.md#frag-6ffefe3e), [`TiltRing`](../TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`PadicTest`](../TestCategory.lean/13-PadicTest.md#frag-23861aed), [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`xi`](../../../PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`untilt_constantCoeff_xi_dvd_p`](../../../PadicHodge/PeriodRings/Ainf.lean/48-untilt_constantCoeff_xi_dvd_p.md#frag-76b8fa1d), [`ProdRing`](../TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654), [`pFlat`](../TestCategory.lean/26-perfectRing_locConstAlg-and-3-more.md#frag-271f07b8) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

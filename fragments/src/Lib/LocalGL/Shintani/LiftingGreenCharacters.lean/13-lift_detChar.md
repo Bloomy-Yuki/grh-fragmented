@@ -45,6 +45,7 @@ content_hash: 875a012f8d08
 - [`thetaChar_charName`](../../Green/TauFunctions.lean/16-charName_symm_apply-and-3-more.md#frag-a25cc3de) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`thetaChar_eq_apply_norm_pow`](../../Green/TauFunctions.lean/13-thetaChar_eq_apply_norm_pow.md#frag-f1c3860d) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`algebraMap_pow_card_pred_eq_one`](../../../General/NumberTheory/FrobeniusOrbits.lean/09-pow_pred_eq_one_iff-and-2-more.md#frag-a231769a) · `src/Lib/General/NumberTheory/FrobeniusOrbits.lean`
+- [`Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 
 **Used by:**
 - [`New.Lift.mul_prod_rankPart_detChar`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/13-New.Lift.mul_prod_rankPart_detChar.md#frag-db2fc08e) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
@@ -119,7 +120,7 @@ TODO(agent): one line saying what this block is.
       _ = (detChar χ').evalGL g := by
         simp [← thetaChar_charName T χ', h_name, ← IsScalarTower.algebraMap_apply, x, z]
 ```
-<sub>`frag:2c1e6120` · L547–573 · uses [`thetaChar`](../../Green/TauFunctions.lean/04-thetaChar-and-1-more.md#frag-b9f4b48f), [`exists_norm_char_semidirect`](../CosetDescent.lean/20-exists_norm_char_semidirect.md#frag-48c114f4), [`galActionGL`](../CosetDescent.lean/02-galActionGL-and-5-more.md#frag-2147a41a), [`DescendsTo.iff_comp_inl_eq_evalGL`](../CosetDescent.lean/09-DescendsTo.iff_comp_inl_eq_evalGL.md#frag-9475a5c3), [`DescendsOnCoset`](../CosetRootChoice.lean/02-DescendsOnCoset-and-2-more.md#frag-fa9b6b7a), [`thetaChar_charName`](../../Green/TauFunctions.lean/16-charName_symm_apply-and-3-more.md#frag-a25cc3de), [`thetaChar_eq_apply_norm_pow`](../../Green/TauFunctions.lean/13-thetaChar_eq_apply_norm_pow.md#frag-f1c3860d), [`algebraMap_pow_card_pred_eq_one`](../../../General/NumberTheory/FrobeniusOrbits.lean/09-pow_pred_eq_one_iff-and-2-more.md#frag-a231769a) +1 more</sub>
+<sub>`frag:2c1e6120` · L547–573 · uses [`thetaChar`](../../Green/TauFunctions.lean/04-thetaChar-and-1-more.md#frag-b9f4b48f), [`exists_norm_char_semidirect`](../CosetDescent.lean/20-exists_norm_char_semidirect.md#frag-48c114f4), [`galActionGL`](../CosetDescent.lean/02-galActionGL-and-5-more.md#frag-2147a41a), [`DescendsTo.iff_comp_inl_eq_evalGL`](../CosetDescent.lean/09-DescendsTo.iff_comp_inl_eq_evalGL.md#frag-9475a5c3), [`DescendsOnCoset`](../CosetRootChoice.lean/02-DescendsOnCoset-and-2-more.md#frag-fa9b6b7a), [`thetaChar_charName`](../../Green/TauFunctions.lean/16-charName_symm_apply-and-3-more.md#frag-a25cc3de), [`thetaChar_eq_apply_norm_pow`](../../Green/TauFunctions.lean/13-thetaChar_eq_apply_norm_pow.md#frag-f1c3860d), [`algebraMap_pow_card_pred_eq_one`](../../../General/NumberTheory/FrobeniusOrbits.lean/09-pow_pred_eq_one_iff-and-2-more.md#frag-a231769a) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

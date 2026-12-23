@@ -38,8 +38,8 @@ content_hash: 8d994fb50691
 
 **Depends on:**
 - [`IsProperOver`](../PlaceSpace.lean/02-IsProperOver.md#frag-db11591f) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
+- [`reprBy`, `H`, `freeAb`, `reprMap`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`TestRing`, `testIncl`, `locConstCoeff`, `TestCohomology.map`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d99cc31f) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`H`, `freeAb`, `reprMap`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`baseChangeOf`, `unitPoints`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-7cf0e7fb) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`baseChangeTransition`](../../Etale/FilteredLimits.lean/27-baseChangeFunctor-and-1-more.md#frag-14e02f11) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`unitVanishingIdeal`](23-unitVanishingIdeal.md#frag-effd8e6d)
@@ -47,7 +47,8 @@ content_hash: 8d994fb50691
 - [`TestCohomology.map_eq_zero_of_factors`, `TestCohomology.map_id_apply`](18-TestCohomology.map_eq_zero_of_factors-and-1-more.md#frag-c6a646f4)
 - [`fibreProd.snd`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4) · `src/Lib/Cohomology/Etale/Basic.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IdealFamily.isDetectedAtPoints_of_proper`](32-IdealFamily.isDetectedAtPoints_of_proper.md#frag-bf682a54)
 <!-- /frag:links -->
 
 <a id="frag-590df3ed"></a>
@@ -73,7 +74,7 @@ lemma IsProperOver.isOpen_zero_set_and_eq_zero (hs : IsProperOver s) (hℓ : IsU
         x = 0}
     IsOpen z ∧ (z = univ → x = 0) := by
 ```
-<sub>`frag:590df3ed` · L996–1008 · uses [`IsProperOver`](../PlaceSpace.lean/02-IsProperOver.md#frag-db11591f), [`TestRing`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d99cc31f), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`testIncl`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`baseChangeOf`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-7cf0e7fb), [`locConstCoeff`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`TestCohomology.map`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-090b4823) +1 more</sub>
+<sub>`frag:590df3ed` · L996–1008 · uses [`IsProperOver`](../PlaceSpace.lean/02-IsProperOver.md#frag-db11591f), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`TestRing`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d99cc31f), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`testIncl`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`baseChangeOf`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-7cf0e7fb), [`locConstCoeff`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +124,7 @@ TODO(agent): one line saying what this block is.
 
 end FieldExtension
 ```
-<sub>`frag:049c407d` · L1010–1039 · uses [`unitVanishingIdeal`](23-unitVanishingIdeal.md#frag-effd8e6d), [`exists_notMem_map_unitPoints_ι_eq_zero_of_map_residue_eq_zero`](24-exists_notMem_map_unitPoints_-_eq_zero_of_map_residue_eq_zer.md#frag-c4bfad3b), [`TestCohomology.map_eq_zero_of_factors`](18-TestCohomology.map_eq_zero_of_factors-and-1-more.md#frag-c6a646f4), [`TestCohomology.map`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-090b4823), [`unitPoints`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-53f53c1c), [`fibreProd.snd`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4), [`reprMap`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-2e386cb7), [`TestCohomology.map_id_apply`](18-TestCohomology.map_eq_zero_of_factors-and-1-more.md#frag-5b0137ba)</sub>
+<sub>`frag:049c407d` · L1010–1039 · uses [`unitVanishingIdeal`](23-unitVanishingIdeal.md#frag-effd8e6d), [`exists_notMem_map_unitPoints_ι_eq_zero_of_map_residue_eq_zero`](24-exists_notMem_map_unitPoints_-_eq_zero_of_map_residue_eq_zer.md#frag-c4bfad3b), [`TestCohomology.map_eq_zero_of_factors`](18-TestCohomology.map_eq_zero_of_factors-and-1-more.md#frag-c6a646f4), [`TestCohomology.map`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-090b4823), [`unitPoints`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-53f53c1c), [`fibreProd.snd`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`reprMap`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-2e386cb7) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: ee2fbece0cd4
 **Depends on:**
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`U1ClassGroup`](05-U1ClassGroup-and-1-more.md#frag-19a30688)
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`groupRingEval`](09-groupRingEval.md#frag-677fc6da)
 - [`galoisLift`](07-galoisLift.md#frag-cb25a03f)
 
@@ -65,7 +66,7 @@ lemma map_groupRingEval (L : R →ₗ[O] R') (f : Gal(Ω/E) → R)
     L (groupRingEval f a) = groupRingEval (fun g : Gal(Ω/E) ↦ L (f g)) a :=
   Finsupp.apply_linearCombination O L _ a.coeff
 ```
-<sub>`frag:aada5d84` · L192–197 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`U1ClassGroup`](05-U1ClassGroup-and-1-more.md#frag-19a30688), [`groupRingEval`](09-groupRingEval.md#frag-677fc6da)</sub>
+<sub>`frag:aada5d84` · L192–197 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`U1ClassGroup`](05-U1ClassGroup-and-1-more.md#frag-19a30688), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`groupRingEval`](09-groupRingEval.md#frag-677fc6da)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ lemma groupRingEval_sum_single {α : Type*} (s : Finset α) (f : Gal(Ω/E) → R
 
 end ClassGroup
 ```
-<sub>`frag:76b6ecd9` · L200–207 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`U1ClassGroup`](05-U1ClassGroup-and-1-more.md#frag-19a30688), [`groupRingEval`](09-groupRingEval.md#frag-677fc6da), [`galoisLift`](07-galoisLift.md#frag-cb25a03f)</sub>
+<sub>`frag:76b6ecd9` · L200–207 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`U1ClassGroup`](05-U1ClassGroup-and-1-more.md#frag-19a30688), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`groupRingEval`](09-groupRingEval.md#frag-677fc6da), [`galoisLift`](07-galoisLift.md#frag-cb25a03f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

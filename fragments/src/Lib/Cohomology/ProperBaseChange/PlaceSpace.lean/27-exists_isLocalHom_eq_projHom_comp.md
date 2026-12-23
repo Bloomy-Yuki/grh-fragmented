@@ -46,6 +46,7 @@ content_hash: a0ee2c273088
 - [`IsTest`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-ee27562d) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsTest.pi`](../../Etale/Basic.lean/23-IsTest.pi.md#frag-ca824f12) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`isTest_of_preValuationRing`](../../Etale/Basic.lean/22-isTest_of_preValuationRing.md#frag-13209773) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`IsTest.exists_valuationSubring_atPrime`](../../Etale/Basic.lean/26-IsTest.exists_valuationSubring_atPrime.md#frag-5787b44e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`exists_algebraMap_residueField_comp_eq`](15-exists_algebraMap_residueField_comp_eq.md#frag-1ba118eb)
 - [`numerator`, `denominator`](08-denominator-and-1-more.md#frag-c691d6ed)
 
@@ -177,7 +178,7 @@ TODO(agent): one line saying what this block is.
     congrArg ULift.up (Quot.sound ⟨h_point, h_value⟩)
   exact congrArg ((placeSpace z).map ψ) h_class
 ```
-<sub>`frag:594e7945` · L432–503 · uses [`IsTest`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-ee27562d), [`prodValuationRing`](06-prodValuationRing-and-3-more.md#frag-1f8121d6), [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`IsTest.pi`](../../Etale/Basic.lean/23-IsTest.pi.md#frag-ca824f12), [`isTest_of_preValuationRing`](../../Etale/Basic.lean/22-isTest_of_preValuationRing.md#frag-13209773), [`ResiduePlace`](05-ResiduePlace.md#frag-fcf48e6c), [`PlaceField`](06-prodValuationRing-and-3-more.md#frag-049d3479), [`toFieldProd`](06-prodValuationRing-and-3-more.md#frag-6bc29c41) +5 more</sub>
+<sub>`frag:594e7945` · L432–503 · uses [`IsTest`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-ee27562d), [`prodValuationRing`](06-prodValuationRing-and-3-more.md#frag-1f8121d6), [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`IsTest.pi`](../../Etale/Basic.lean/23-IsTest.pi.md#frag-ca824f12), [`isTest_of_preValuationRing`](../../Etale/Basic.lean/22-isTest_of_preValuationRing.md#frag-13209773), [`IsTest.exists_valuationSubring_atPrime`](../../Etale/Basic.lean/26-IsTest.exists_valuationSubring_atPrime.md#frag-5787b44e), [`ResiduePlace`](05-ResiduePlace.md#frag-fcf48e6c), [`PlaceField`](06-prodValuationRing-and-3-more.md#frag-049d3479) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

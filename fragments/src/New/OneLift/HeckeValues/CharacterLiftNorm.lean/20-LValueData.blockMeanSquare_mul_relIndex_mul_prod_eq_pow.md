@@ -38,6 +38,7 @@ content_hash: 2a1f5ff10e80
 
 **Depends on:**
 - [`LValueData.blockMeanSquare`](17-LValueData.blockMeanSquare.md#frag-4d319a59)
+- [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`descentResidueLevel`](../../../UpperBound/Objects/AuxiliaryPair.lean/05-descentResidueLevel.md#frag-f1337d75) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
@@ -78,7 +79,7 @@ lemma LValueData.blockMeanSquare_mul_relIndex_mul_prod_eq_pow :
         ∏ i : X.ChosenIndex ⊕ X.TwistIndex, (1 - (((X.placeAt i).q : ℂ) ^ Fintype.card n)⁻¹)⁻¹ =
       (∏ i : X.TwistIndex, (X.twistPlace i).q : ℕ) ^ (Fintype.card n - 1) := by
 ```
-<sub>`frag:f24357b7` · L415–431 · uses [`LValueData.blockMeanSquare`](17-LValueData.blockMeanSquare.md#frag-4d319a59), [`levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`descentResidueLevel`](../../../UpperBound/Objects/AuxiliaryPair.lean/05-descentResidueLevel.md#frag-f1337d75), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1)</sub>
+<sub>`frag:f24357b7` · L415–431 · uses [`LValueData.blockMeanSquare`](17-LValueData.blockMeanSquare.md#frag-4d319a59), [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e), [`levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`descentResidueLevel`](../../../UpperBound/Objects/AuxiliaryPair.lean/05-descentResidueLevel.md#frag-f1337d75), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +119,7 @@ TODO(agent): one line saying what this block is.
         ring
     _ = _ := by simp [h_chosen, h_twist, prod_pow]
 ```
-<sub>`frag:efb1b95c` · L433–452 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace.one_lt_q`](../../../../Lib/Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-ce6d4d8c), [`LValueData.blockMeanSquare`](17-LValueData.blockMeanSquare.md#frag-4d319a59), [`LValueData.relIndex_descentResidueLevel`](16-LValueData.relIndex_descentResidueLevel.md#frag-f3623388)</sub>
+<sub>`frag:efb1b95c` · L433–452 · uses [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace.one_lt_q`](../../../../Lib/Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-ce6d4d8c), [`LValueData.blockMeanSquare`](17-LValueData.blockMeanSquare.md#frag-4d319a59), [`LValueData.relIndex_descentResidueLevel`](16-LValueData.relIndex_descentResidueLevel.md#frag-f3623388)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

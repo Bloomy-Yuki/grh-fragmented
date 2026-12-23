@@ -38,6 +38,7 @@ content_hash: 061a531427d6
 **Depends on:**
 - [`glMultiplier`](36-glMultiplier.md#frag-56117ab7)
 - [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_eq_mul_diagGL_mul`](26-IsSaturating.mul_of_mem_intGL-and-1-more.md#frag-00813773)
 - [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`glMultiplier_mul_diagGL_mul`, `IsSaturating.glMultiplier_eq`](37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-bd4f6cab)
@@ -48,6 +49,7 @@ content_hash: 061a531427d6
 
 **Used by:**
 - [`glMultiplier_star`](43-glMultiplier_star.md#frag-8f84091a)
+- [`finMultiplier_onHom_left`](../../DualPair/FiniteAction.lean/08-finMultiplier_onHom_left.md#frag-f9085e83) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 - [`flipCoords_map_omega`](../../DualPair/Flip.lean/05-flipCoords_map_omega.md#frag-3f12cc95) · `src/Lib/Weil/DualPair/Flip.lean`
 <!-- /frag:links -->
 
@@ -69,7 +71,7 @@ lemma glMultiplier_transposeGL : glMultiplier (transposeGL g) = glMultiplier g :
   rw [h_transpose, glMultiplier_mul_diagGL_mul hk hk', glMultiplier_mul_diagGL_mul
     ((transposeGL_mem_intGL_iff k').2 hk') ((transposeGL_mem_intGL_iff k).2 hk)]
 ```
-<sub>`frag:365b9343` · L849–856 · uses [`glMultiplier`](36-glMultiplier.md#frag-56117ab7), [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`exists_eq_mul_diagGL_mul`](26-IsSaturating.mul_of_mem_intGL-and-1-more.md#frag-00813773), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`glMultiplier_mul_diagGL_mul`](37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-bd4f6cab), [`transposeGL_mem_intGL_iff`](../../../General/LinearAlgebra/IntegralLattices.lean/16-transposeGL_mem_intGL_iff-and-2-more.md#frag-d1313714)</sub>
+<sub>`frag:365b9343` · L849–856 · uses [`glMultiplier`](36-glMultiplier.md#frag-56117ab7), [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`exists_eq_mul_diagGL_mul`](26-IsSaturating.mul_of_mem_intGL-and-1-more.md#frag-00813773), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`glMultiplier_mul_diagGL_mul`](37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-bd4f6cab), [`transposeGL_mem_intGL_iff`](../../../General/LinearAlgebra/IntegralLattices.lean/16-transposeGL_mem_intGL_iff-and-2-more.md#frag-d1313714)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ lemma IsSaturating.glMultiplier_transpose (h : IsSaturating (Ô E).matrix b u)
   have hb' : b' = transposeGL b := Units.ext h_transpose
   rw [hb', glMultiplier_transposeGL, h.glMultiplier_eq]
 ```
-<sub>`frag:c67e7705` · L859–863 · uses [`IsSaturating`](23-IsSaturating.md#frag-782e735a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`glMultiplier`](36-glMultiplier.md#frag-56117ab7), [`chiFin`](34-chiAdelic-and-1-more.md#frag-48de798e), [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`glMultiplier_transposeGL`](#frag-365b9343), [`IsSaturating.glMultiplier_eq`](37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-4ef64422)</sub>
+<sub>`frag:c67e7705` · L859–863 · uses [`IsSaturating`](23-IsSaturating.md#frag-782e735a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`glMultiplier`](36-glMultiplier.md#frag-56117ab7), [`chiFin`](34-chiAdelic-and-1-more.md#frag-48de798e), [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`glMultiplier_transposeGL`](#frag-365b9343), [`IsSaturating.glMultiplier_eq`](37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-4ef64422)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,10 +36,11 @@ content_hash: 6fe994db319b
 **Source:** [`src/Lib/LocalGL/Iwahori/HeckeDegrees.lean` L619–665](../../../../../../src/Lib/LocalGL/Iwahori/HeckeDegrees.lean#L619-L665) · **File overview:** [HeckeDegrees.lean](README.md)
 
 **Depends on:**
+- [`LocField`, `FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64) · `src/Lib/Adelic/Hecke/ClassSums.lean`
-- [`LocField`, `FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsExponent`](../ParahoricStructure.lean/12-IsExponent.md#frag-06a92fb5) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`torusChar`](../ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`partialHecke`](11-partialCosets-and-1-more.md#frag-1b183e3b)
@@ -53,7 +54,8 @@ content_hash: 6fe994db319b
 - [`partialHecke_hyperplane_count_of_invariant`](24-partialHecke_hyperplane_count_of_invariant.md#frag-2b90f491)
 - [`IsExponent.apply_proIwahori`](../QuadraticRelation.lean/14-IsExponent.apply_compactMean-and-1-more.md#frag-2ec1fc1a) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsIwahoriEigen.exists_hasHeckePolyAt`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/05-IsIwahoriEigen.exists_hasHeckePolyAt.md#frag-c1fb0bae) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 <!-- /frag:links -->
 
 <a id="frag-822e5f37"></a>
@@ -79,7 +81,7 @@ lemma IsExponent.apply_partialHecke (hϖ : v ϖ.val = exp (-1)) {x : V}
     ∀ j : ℕ, l (partialHecke ρ r j x) =
       esymm ((List.ofFn fun i : Fin N ↦ (θ i ϖ).val).drop r) j / w.q ^ j.choose 2 * l x := by
 ```
-<sub>`frag:822e5f37` · L619–631 · uses [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`IsExponent`](../ParahoricStructure.lean/12-IsExponent.md#frag-06a92fb5), [`torusChar`](../ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b), [`partialHecke`](11-partialCosets-and-1-more.md#frag-1b183e3b), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52)</sub>
+<sub>`frag:822e5f37` · L619–631 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`IsExponent`](../ParahoricStructure.lean/12-IsExponent.md#frag-06a92fb5), [`torusChar`](../ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b), [`partialHecke`](11-partialCosets-and-1-more.md#frag-1b183e3b) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -132,7 +134,7 @@ TODO(agent): one line saying what this block is.
     -- `e_{j+1}(y_r ::ₘ s) = e_{j+1}(s) + y_r e_j(s)` and `(j + 1).choose 2 = j.choose 2 + j`
     simp [esymm, sum_map_mul_left, Nat.choose, ← cons_coe, pow_add, field]
 ```
-<sub>`frag:9ca155bd` · L633–665 · uses [`partialHecke_zero_right`](22-partialHecke_zero_right.md#frag-98ff4313), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace.q_bounds`](../../../Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-44827621), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`partialHecke`](11-partialCosets-and-1-more.md#frag-1b183e3b), [`coe_normAbsChar_locField`](09-coe_normAbsChar_locField.md#frag-3b1948fd), [`norm_locField_eq_q_zpow`](../../../Adelic/Adeles/IdeleModulus.lean/08-v_uniformizer_inv_mul_le_one_iff-and-1-more.md#frag-cbc0da02) +4 more</sub>
+<sub>`frag:9ca155bd` · L633–665 · uses [`partialHecke_zero_right`](22-partialHecke_zero_right.md#frag-98ff4313), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace.q_bounds`](../../../Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-44827621), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`partialHecke`](11-partialCosets-and-1-more.md#frag-1b183e3b), [`coe_normAbsChar_locField`](09-coe_normAbsChar_locField.md#frag-3b1948fd) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

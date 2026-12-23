@@ -38,8 +38,12 @@ content_hash: f011fa3ed42d
 
 **Depends on:**
 - [`firstFactorChar`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-5ad06eda) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
+- [`charV`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-da5efe5a) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`m_eq_two_mul_varrho_add_two`](../../../UpperBound/Objects/Columns.lean/47-m_eq_two_mul_varrho_add_two.md#frag-52959a74) · `src/New/UpperBound/Objects/Columns.lean`
 - [`r_add_one`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-7f5f3d10) · `src/New/Reduction/Data/Magnitudes.lean`
@@ -68,7 +72,7 @@ TODO(agent): one line saying what this block is.
 lemma firstFactorChar_mul_upsilonU1_zpow :
     firstFactorChar ϑ j * upsilonU1 ^ (D.m / 2 - j : ℤ) = (D.descentPair ϑ j).charV := by
 ```
-<sub>`frag:a3391680` · L431–435 · uses [`firstFactorChar`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-5ad06eda), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573)</sub>
+<sub>`frag:a3391680` · L431–435 · uses [`firstFactorChar`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-5ad06eda), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`charV`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-da5efe5a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

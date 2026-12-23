@@ -37,6 +37,8 @@ content_hash: 2d614a70b2bb
 
 **Depends on:**
 - [`Φ`, `f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`n`, `a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610) · `src/New/UpperBound/Objects/Weights.lean`
 - [`predictedDivisibility`](../../../Derivatives/Divisibility/Count.lean/21-predictedDivisibility.md#frag-ad04f1be) · `src/New/Derivatives/Divisibility/Count.lean`
@@ -87,7 +89,7 @@ TODO(agent): one line saying what this block is.
 def lowColumns (j : ℕ) (τ : D.Φ) : ℕ := ∑ h ∈ range (D.n (j + 1)),
   if h = 1 then 0 else D.columnCount τ h
 ```
-<sub>`frag:0d0f4c48` · L44–47 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610)</sub>
+<sub>`frag:0d0f4c48` · L44–47 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +113,7 @@ h·`columnCount τ h` over h < n_{j+1}, h ≠ 1. -/
 def lowBoxes (j : ℕ) (τ : D.Φ) : ℕ := ∑ h ∈ range (D.n (j + 1)),
   h * if h = 1 then 0 else D.columnCount τ h
 ```
-<sub>`frag:542ee1f4` · L50–53 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610)</sub>
+<sub>`frag:542ee1f4` · L50–53 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -142,7 +144,7 @@ noncomputable def divisibilityBound (p j : ℕ) (ev : Finset D.Φ) : ℝ :=
       (D.n (j + 1))) -
     D.f * D.n (j + 1) ^ 3 * (1 + logb p (max (boxes D.columnCount (D.n (j + 1))) 1 : ℕ))
 ```
-<sub>`frag:d7a13817` · L56–66 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`predictedDivisibility`](../../../Derivatives/Divisibility/Count.lean/21-predictedDivisibility.md#frag-ad04f1be), [`partner`](../../../Derivatives/FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d), [`eraseHeightOne`](../../../Derivatives/Divisibility/Count.lean/20-heightOneColumns-and-3-more.md#frag-9fe25b3c), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`gammaPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/08-gammaPrime.md#frag-6d364285), [`boxes`](../../../../Lib/Weil/Construction/ThetaJets.lean/04-boxes.md#frag-10bbc520) +1 more</sub>
+<sub>`frag:d7a13817` · L56–66 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`predictedDivisibility`](../../../Derivatives/Divisibility/Count.lean/21-predictedDivisibility.md#frag-ad04f1be), [`partner`](../../../Derivatives/FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d), [`eraseHeightOne`](../../../Derivatives/Divisibility/Count.lean/20-heightOneColumns-and-3-more.md#frag-9fe25b3c), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -165,7 +167,7 @@ TODO(agent): one line saying what this block is.
 the long rows at the places of `ev`. -/
 noncomputable def longRow (ev : Finset D.Φ) (τ : D.Φ) : ℝ := if τ ∈ D.aPlaces \ ev then D.a else 0
 ```
-<sub>`frag:233ba259` · L69–71 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a)</sub>
+<sub>`frag:233ba259` · L69–71 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

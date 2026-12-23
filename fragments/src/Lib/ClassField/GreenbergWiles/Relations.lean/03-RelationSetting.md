@@ -46,10 +46,33 @@ content_hash: 24766c2ba3fc
 - [`restrictTo`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
-- [`cocycles`](04-cocycles-and-1-more.md#frag-823ec41b)
+- [`cocycles`, `localCocycles`](04-cocycles-and-1-more.md#frag-823ec41b)
+- [`relations`](06-relations.md#frag-68488549)
+- [`mem_relations`](07-mem_relations.md#frag-aa2cb9c4)
+- [`finite_relations`](08-finite_relations.md#frag-7f6df0ff)
+- [`cocycles_mono`, `val_one_nsmul`](09-cocycles_mono-and-1-more.md#frag-b90d712a)
+- [`apply_eq_zero_of_notMem`](10-apply_eq_zero_of_notMem.md#frag-8ced89c7)
+- [`exists_cocycle_three_values`](11-exists_cocycle_three_values.md#frag-04a31598)
+- [`form_eq_add`](12-form_eq_add.md#frag-34cf9cda)
+- [`form_one_eq_zero`](13-form_one_eq_zero.md#frag-ac4b5eb1)
+- [`form_eq_zero_of_mem_inertiaGroup`](14-form_eq_zero_of_mem_inertiaGroup.md#frag-4f58e79c)
+- [`form_sum_eq_zero`](15-form_sum_eq_zero.md#frag-52a1102a)
+- [`isRelation_ite_form`](16-isRelation_ite_form.md#frag-eee83392)
+- [`form_frobenius_eq`](17-form_frobenius_eq.md#frag-50b33cd3)
+- [`Avoids`](18-Avoids.md#frag-cea3398c)
+- [`avoids_one`](19-avoids_one.md#frag-aa834ba3)
+- [`exists_splitPlaces_forall_exists_mem_relations`](20-exists_splitPlaces_forall_exists_mem_relations.md#frag-1250c8f2)
 - [`exists_card_cocycles_le`](21-exists_card_cocycles_le.md#frag-0b7593da)
-- [`reductions`](../RelationsModL.lean/03-reductions-and-1-more.md#frag-1f6e0647) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
+- [`reductions`, `finite_reductions`](../RelationsModL.lean/03-reductions-and-1-more.md#frag-1f6e0647) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
+- [`pow_le_card_reductions_mul`](../RelationsModL.lean/05-pow_le_card_reductions_mul.md#frag-571a85d7) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
 - [`torsionAction`](../RelationsModL.lean/08-DiscreteModule.torsion-and-1-more.md#frag-2213c0a3) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
+- [`le_ker_torsionAction`](../RelationsModL.lean/09-cyclotomicCharMod_eq_one_of_mem_ker_torsionAction-and-2-more.md#frag-1b47f59e) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
+- [`allowedTorsion`](../RelationsModL.lean/11-allowedTorsion.md#frag-b35d49ad) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
+- [`card_torsionBy_cocycles_le`](../RelationsModL.lean/12-card_torsionBy_cocycles_le.md#frag-e5d1170c) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
+- [`card_allowedTorsion_le`](../RelationsModL.lean/14-card_allowedTorsion_le.md#frag-675c94f0) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
+- [`exists_hasFewCocycles_torsion`](../RelationsModL.lean/15-exists_hasFewCocycles_torsion.md#frag-a5df670e) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
+- [`card_torsionBy_cocycles_mul_pow_le`](../RelationsModL.lean/16-card_torsionBy_cocycles_mul_pow_le.md#frag-7c207d24) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
+- [`exists_pow_le_card_reductions`](../RelationsModL.lean/17-exists_pow_le_card_reductions.md#frag-0a7abb6b) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
 - [`kummerSetting`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/27-kummerSetting.md#frag-1e38cfa9) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 - [`tiedSetting`](../../../../New/Congruences/Selmer/Count.lean/10-tiedSetting.md#frag-798b5c1b) · `src/New/Congruences/Selmer/Count.lean`
 - [`exists_length_cocycles_le`](../../../../New/Congruences/Selmer/Count.lean/16-exists_length_cocycles_le.md#frag-06c84d5c) · `src/New/Congruences/Selmer/Count.lean`

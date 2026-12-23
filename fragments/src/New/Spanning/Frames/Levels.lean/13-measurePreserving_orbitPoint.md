@@ -38,7 +38,8 @@ content_hash: 67fccc7591e0
 
 **Depends on:**
 - [`PlaceData`](02-PlaceData.md#frag-bd9f0c39)
-- [`Shape.n`, `Shape.BesselIndex`, `Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.n`, `Shape.BesselIndex`, `Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`orbitPoint`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357)
 - [`map_orbitPoint_topFloorMeasure`](03-ae_topFloorMeasure_mem_floorGroup-and-4-more.md#frag-a13c7d15)
@@ -48,6 +49,7 @@ content_hash: 67fccc7591e0
 - [`flatChart`](../../../../Lib/General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-d639825c) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`_root_.New.Floors.TraceOne.heisenbergElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`floorQuadricMeasure_castSucc_eq_map`](11-floorQuadricMeasure_castSucc_eq_map.md#frag-7cd84976)
 - [`lintegral_congr_of_ae_imp`, `lintegral_eq_mul_lintegral_map`](../../../../Lib/General/Measure/QuadricDisintegration.lean/05-measurableEmbedding_units_val-and-5-more.md#frag-e58dabeb) · `src/Lib/General/Measure/QuadricDisintegration.lean`
@@ -82,7 +84,7 @@ in the span of the other basis vectors. -/
 lemma measurePreserving_orbitPoint {F : PlaceData ι T m} (b : Fin 𝔰.n) :
     MeasurePreserving (orbitPoint b) (F.floorMeasure b) (F.floorQuadricMeasure b) := by
 ```
-<sub>`frag:b6efc1a3` · L425–430 · uses [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`orbitPoint`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c), [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357)</sub>
+<sub>`frag:b6efc1a3` · L425–430 · uses [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`orbitPoint`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/03-orbitPoint.md#frag-fcd4bf3c), [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -152,7 +154,7 @@ TODO(agent): one line saying what this block is.
       rw [eq_comm, lintegral_eq_mul_lintegral_map h_scale (by simp) (by simp),
         lintegral_map (by fun_prop) (by fun_prop)]
 ```
-<sub>`frag:8635b000` · L432–481 · uses [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357), [`map_orbitPoint_topFloorMeasure`](03-ae_topFloorMeasure_mem_floorGroup-and-4-more.md#frag-a13c7d15), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`floorIndexEnum`](07-floorModulus-and-2-more.md#frag-c8119e45), [`flatChart`](../../../../Lib/General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-d639825c), [`upperGram`](07-floorModulus-and-2-more.md#frag-32147c7e) +13 more</sub>
+<sub>`frag:8635b000` · L432–481 · uses [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357), [`map_orbitPoint_topFloorMeasure`](03-ae_topFloorMeasure_mem_floorGroup-and-4-more.md#frag-a13c7d15), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`floorIndexEnum`](07-floorModulus-and-2-more.md#frag-c8119e45), [`flatChart`](../../../../Lib/General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-d639825c) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

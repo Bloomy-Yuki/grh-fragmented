@@ -94,7 +94,7 @@ TODO(agent): one line saying what this block is.
       (h_conj (inr i) (inl j)).symm⟩
   simp_all
 ```
-<sub>`frag:e7b6b0eb` · L127–133</sub>
+<sub>`frag:e7b6b0eb` · L127–133 · uses [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

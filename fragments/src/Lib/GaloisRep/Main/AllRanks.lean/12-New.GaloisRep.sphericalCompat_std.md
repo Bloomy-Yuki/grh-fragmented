@@ -57,6 +57,10 @@ content_hash: a257c74378c8
 - [`New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040`](../../../ClassField/Avatar/LocalGlobalCompatibility.lean/05-New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040.md#frag-97df2669) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
 - [`_root_.New.GalRep`, `PolyKillsAt`](../LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`New.GaloisRep.isGoodAt_hasJumpsAt_of_trace_eq_sub`](04-New.GaloisRep.isGoodAt_hasJumpsAt_of_trace_eq_sub.md#frag-a90e7198)
+- [`avatar`](../../../PadicHodge/Characters.lean/03-avatar.md#frag-4f2d6ca8) · `src/Lib/PadicHodge/Characters.lean`
+- [`AvatarCompatAt.isSphericalAbove_of_unramified`](../../../PadicHodge/Characters.lean/50-AvatarCompatAt.isSphericalAbove_of_unramified.md#frag-9dba32c4) · `src/Lib/PadicHodge/Characters.lean`
+- [`charUnramifiedAt_toAlgebraic`](../../../ClassField/Avatar/HeckeBaseChange.lean/10-charUnramifiedAt_toAlgebraic.md#frag-d3f6aad4) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
+- [`New.GaloisRep.PolyKillsAt.of_mul_of_isCoprime`](06-New.GaloisRep.PolyKillsAt.of_mul_of_isCoprime.md#frag-737438d2)
 
 **Used by:**
 - [`GaloisRep.Attached.local_global_of_eigencharacter_of_unramified`](../../LocalGlobal/IwahoriCompatibility.lean/12-GaloisRep.Attached.local_global_of_eigencharacter_of_unramif.md#frag-c5e4acc0) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
@@ -176,7 +180,7 @@ TODO(agent): one line saying what this block is.
 
 end SphericalAllRanks
 ```
-<sub>`frag:bb84a44b` · L490–553 · uses [`New.AutChar.exists_pair_heckeCoeff_ne`](03-New.AutChar.exists_pair_heckeCoeff_ne.md#frag-1cfeb866), [`AlgHeckeChar`](../../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`heckeCoeff`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7), [`New.GaloisRep.exists_attached_mul_prod_X_sub_C`](11-New.GaloisRep.exists_attached_mul_prod_X_sub_C.md#frag-d1852d3c), [`FrobeniusDatum`](../Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6), [`mostFrobenii`](../Defs.lean/08-mostFrobenii.md#frag-14315735) +10 more</sub>
+<sub>`frag:bb84a44b` · L490–553 · uses [`New.AutChar.exists_pair_heckeCoeff_ne`](03-New.AutChar.exists_pair_heckeCoeff_ne.md#frag-1cfeb866), [`AlgHeckeChar`](../../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`heckeCoeff`](../../../ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7), [`New.GaloisRep.exists_attached_mul_prod_X_sub_C`](11-New.GaloisRep.exists_attached_mul_prod_X_sub_C.md#frag-d1852d3c), [`FrobeniusDatum`](../Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6), [`mostFrobenii`](../Defs.lean/08-mostFrobenii.md#frag-14315735) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,14 +40,15 @@ content_hash: 5b20fe5785c2
 - [`IsIwahoriEigen`](../../../LocalGL/Iwahori/ParahoricStructure.lean/13-IsIwahoriEigen.md#frag-34fe0f44) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`Patching.localFormRep`](../LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`, `IsEigenform`, `HasHeckePolyAt`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`torusChar`](../../../LocalGL/Iwahori/ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`LocField`, `FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`EmbeddedNumberField`](../../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`_root_.New.GalRep`, `IsFiniteTypeAt`, `PolyKillsAt`](../../Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`ClosurePlace`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`IsEigenform`, `HasHeckePolyAt`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7013507b) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`Attached`](../../Main/AttachedRepresentations.lean/02-Attached.md#frag-75db6800) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 - [`IsPlaceOver`, `IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`FinPlace.q`, `LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HasJumpsAt`](../../Main/LocalConditions.lean/04-HasJumpsAt-and-1-more.md#frag-b7aa44d1) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`jumps`](../../Main/Defs.lean/03-jumps.md#frag-8d232b8e) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`IsIwahoriEigen.exists_hasHeckePolyAt`](05-IsIwahoriEigen.exists_hasHeckePolyAt.md#frag-2283c312)
@@ -87,7 +88,7 @@ lemma GaloisRep.Attached.local_global_of_eigencharacter_of_unramified
     HasJumpsAt r A (jumps κ (card n)) ∧
     PolyKillsAt r A s (∏ i : Fin (card n), (X - C (ιℓ (ξ i ϖ)))) := by
 ```
-<sub>`frag:a64fe39f` · L341–358 · uses [`IsIwahoriEigen`](../../../LocalGL/Iwahori/ParahoricStructure.lean/13-IsIwahoriEigen.md#frag-34fe0f44), [`Patching.localFormRep`](../LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`torusChar`](../../../LocalGL/Iwahori/ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b), [`EmbeddedNumberField`](../../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922), [`_root_.New.GalRep`](../../Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsEigenform`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7013507b) +10 more</sub>
+<sub>`frag:a64fe39f` · L341–358 · uses [`IsIwahoriEigen`](../../../LocalGL/Iwahori/ParahoricStructure.lean/13-IsIwahoriEigen.md#frag-34fe0f44), [`Patching.localFormRep`](../LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`torusChar`](../../../LocalGL/Iwahori/ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`EmbeddedNumberField`](../../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +117,7 @@ TODO(agent): one line saying what this block is.
   refine ⟨(isGoodAt_iff.1 hgood).1, hjump, ?_⟩
   simpa [Polynomial.map_prod] using hpoly hw _ hgw s hs_frob
 ```
-<sub>`frag:c5e4acc0` · L360–368 · uses [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`IsEigenform`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7013507b), [`HasHeckePolyAt`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-83ab1a2d), [`IsIwahoriEigen.exists_hasHeckePolyAt`](05-IsIwahoriEigen.exists_hasHeckePolyAt.md#frag-2283c312), [`IsCompatibleAt`](../../Main/AttachedRepresentations.lean/03-IsCompatibleAt.md#frag-74defb55), [`New.GaloisRep.sphericalCompat_std`](../../Main/AllRanks.lean/12-New.GaloisRep.sphericalCompat_std.md#frag-f5c011d5), [`isGoodAt_iff`](../../../PadicHodge/Characters.lean/09-isGoodAt_iff.md#frag-a03f0fd4)</sub>
+<sub>`frag:c5e4acc0` · L360–368 · uses [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`IsEigenform`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7013507b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`HasHeckePolyAt`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-83ab1a2d), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`IsIwahoriEigen.exists_hasHeckePolyAt`](05-IsIwahoriEigen.exists_hasHeckePolyAt.md#frag-2283c312), [`IsCompatibleAt`](../../Main/AttachedRepresentations.lean/03-IsCompatibleAt.md#frag-74defb55) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

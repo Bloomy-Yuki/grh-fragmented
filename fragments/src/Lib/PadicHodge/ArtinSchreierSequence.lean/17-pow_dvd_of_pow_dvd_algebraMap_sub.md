@@ -37,6 +37,7 @@ content_hash: 7b7c7088ee8b
 **Source:** [`src/Lib/PadicHodge/ArtinSchreierSequence.lean` L400–418](../../../../../src/Lib/PadicHodge/ArtinSchreierSequence.lean#L400-L418) · **File overview:** [ArtinSchreierSequence.lean](README.md)
 
 **Depends on:**
+- [`GroupOverGp`](../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Ainf`, `WittCFlat`, `CFlat`, `OFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`wittOfMaxIdeal`](02-wittOfMaxIdeal.md#frag-2270f8bf)
 - [`wittVector_map_algebraMap`](../PeriodRings/Ainf.lean/26-wittVector_map_algebraMap.md#frag-f69af9c2) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -62,7 +63,7 @@ lemma pow_dvd_of_pow_dvd_algebraMap_sub {m : ℕ} (c : ℤ_[p]) {a : Ainf} (ha :
     (h_dvd : (p : WittCFlat) ^ m ∣ algebraMap ℤ_[p] WittCFlat c - algebraMap Ainf WittCFlat a) :
     (p : ℤ_[p]) ^ m ∣ c := by
 ```
-<sub>`frag:e83fc491` · L400–404 · uses [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`wittOfMaxIdeal`](02-wittOfMaxIdeal.md#frag-2270f8bf), [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0)</sub>
+<sub>`frag:e83fc491` · L400–404 · uses [`GroupOverGp`](../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`wittOfMaxIdeal`](02-wittOfMaxIdeal.md#frag-2270f8bf), [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: b8b33bfc49b0
 
 **Depends on:**
 - [`IsJointHarmonic`](../FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`HCParam.IsKHighest`, `HCParam.rootCone`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
@@ -88,7 +90,7 @@ theorem New.IsJointHarmonic.howe_argument [DecidableEq C] [DecidableEq R] {Φ : 
       T.oscRows.E a a P - (l.lowestKType a : ℂ) • P ∈ G) :
     G = ⊤ := by
 ```
-<sub>`frag:1d2d8432` · L558–579 · uses [`IsJointHarmonic`](../FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c), [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam.rootCone`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0fc7589d)</sub>
+<sub>`frag:1d2d8432` · L558–579 · uses [`IsJointHarmonic`](../FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam.rootCone`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0fc7589d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -158,7 +160,7 @@ TODO(agent): one line saying what this block is.
 
 end HoweArgument
 ```
-<sub>`frag:4a94f972` · L581–630 · uses [`polyDegreeLE`](../FockDualPair.lean/35-polyDegreeLE-and-1-more.md#frag-b34b9ab4), [`HCParam.exists_highest_vector`](../../Rigidity/HighestVectorsAndFiltration.lean/04-HCParam.exists_highest_vector.md#frag-6d22d349), [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`perpInDegree`](../FockDualPair.lean/38-perpInDegree.md#frag-71ff5bb5), [`New.Fischer.perpInDegree_ne_bot`](17-New.Fischer.perpInDegree_ne_bot.md#frag-69a69b86), [`mapsTo_perpInDegree`](../FockDualPair.lean/42-mapsTo_perpInDegree.md#frag-f423826b), [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) +7 more</sub>
+<sub>`frag:4a94f972` · L581–630 · uses [`polyDegreeLE`](../FockDualPair.lean/35-polyDegreeLE-and-1-more.md#frag-b34b9ab4), [`HCParam.exists_highest_vector`](../../Rigidity/HighestVectorsAndFiltration.lean/04-HCParam.exists_highest_vector.md#frag-6d22d349), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`perpInDegree`](../FockDualPair.lean/38-perpInDegree.md#frag-71ff5bb5), [`New.Fischer.perpInDegree_ne_bot`](17-New.Fischer.perpInDegree_ne_bot.md#frag-69a69b86), [`mapsTo_perpInDegree`](../FockDualPair.lean/42-mapsTo_perpInDegree.md#frag-f423826b) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

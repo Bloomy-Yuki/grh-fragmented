@@ -37,6 +37,7 @@ content_hash: da170d1b5df7
 
 **Depends on:**
 - [`H`, `H.push`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`baseChangeMap`](../../../PadicComparison/Descent/TestCategory.lean/11-baseChangeMap.md#frag-09a5b542) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`tensorWith.mk`](../../../PadicComparison/Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-2a555359) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
@@ -61,7 +62,7 @@ lemma baseChangeMap_tmul (m : M) (x : H N (moduleCoeff Φ) n) :
     baseChangeMap T M N Φ n (m ⊗ₜ x) = push N (tensorWith.mk T m Φ) n x :=
   (rfl)
 ```
-<sub>`frag:3076a6fe` · L62–67 · uses [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`baseChangeMap`](../../../PadicComparison/Descent/TestCategory.lean/11-baseChangeMap.md#frag-09a5b542), [`H.push`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-ff6e04ec), [`tensorWith.mk`](../../../PadicComparison/Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-2a555359)</sub>
+<sub>`frag:3076a6fe` · L62–67 · uses [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`baseChangeMap`](../../../PadicComparison/Descent/TestCategory.lean/11-baseChangeMap.md#frag-09a5b542), [`H.push`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-ff6e04ec), [`tensorWith.mk`](../../../PadicComparison/Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-2a555359)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

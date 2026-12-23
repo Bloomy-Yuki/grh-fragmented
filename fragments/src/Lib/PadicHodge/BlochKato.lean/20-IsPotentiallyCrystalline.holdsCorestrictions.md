@@ -37,10 +37,13 @@ content_hash: 2da2e801ed19
 **Source:** [`src/Lib/PadicHodge/BlochKato.lean` L502–557](../../../../../src/Lib/PadicHodge/BlochKato.lean#L502-L557) · **File overview:** [BlochKato.lean](README.md)
 
 **Depends on:**
+- [`New.DiscreteModule`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`pPowMultiples`](11-pPowMultiples.md#frag-5ab8d5aa)
 - [`HoldsCorestrictions`](../../ClassField/GaloisCohomology/ShapiroCorestriction.lean/17-HoldsCorestrictions.md#frag-a00f36c5) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
 - [`IsPotentiallyCrystalline.reducedCocycle`](18-IsPotentiallyCrystalline.reducedCocycle.md#frag-bc614917)
+- [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsPotentiallyCrystalline.comp`](../Crystalline/Basic.lean/41-IsPotentiallyCrystalline.comp.md#frag-02aef8ea) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`IsPotentiallyCrystalline`](../Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`exists_coset_section`](../../ClassField/GaloisCohomology/ShapiroCorestriction.lean/07-exists_coset_section.md#frag-bd9d13c9) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
 - [`coboundary`, `restrictTo`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-713ebdd2) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`coboundary_mem`](03-coboundary_mem.md#frag-65554889)
@@ -49,7 +52,8 @@ content_hash: 2da2e801ed19
 - [`Bmax`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`tensorAction_tensorAction`](../Crystalline/Basic.lean/29-tensorAction_tensorAction-and-1-more.md#frag-83a7d2bd) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_card_dvd`](../../ClassField/LocalDuality/CrystallineDuality.lean/35-Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_.md#frag-4bcdf2c3) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 <!-- /frag:links -->
 
 <a id="frag-d8ec10a8"></a>
@@ -74,7 +78,7 @@ lemma IsPotentiallyCrystalline.holdsCorestrictions
         (fun g : (U : Subgroup Γ) ↦ q_equivariant g) q_ker).range
       (h.reducedCocycle hj q_equivariant q_ker).range := by
 ```
-<sub>`frag:d8ec10a8` · L502–513 · uses [`pPowMultiples`](11-pPowMultiples.md#frag-5ab8d5aa), [`HoldsCorestrictions`](../../ClassField/GaloisCohomology/ShapiroCorestriction.lean/17-HoldsCorestrictions.md#frag-a00f36c5), [`IsPotentiallyCrystalline.reducedCocycle`](18-IsPotentiallyCrystalline.reducedCocycle.md#frag-bc614917), [`IsPotentiallyCrystalline.comp`](../Crystalline/Basic.lean/41-IsPotentiallyCrystalline.comp.md#frag-02aef8ea)</sub>
+<sub>`frag:d8ec10a8` · L502–513 · uses [`New.DiscreteModule`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`pPowMultiples`](11-pPowMultiples.md#frag-5ab8d5aa), [`HoldsCorestrictions`](../../ClassField/GaloisCohomology/ShapiroCorestriction.lean/17-HoldsCorestrictions.md#frag-a00f36c5), [`IsPotentiallyCrystalline.reducedCocycle`](18-IsPotentiallyCrystalline.reducedCocycle.md#frag-bc614917), [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`IsPotentiallyCrystalline.comp`](../Crystalline/Basic.lean/41-IsPotentiallyCrystalline.comp.md#frag-02aef8ea), [`IsPotentiallyCrystalline`](../Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -137,7 +141,7 @@ end CocycleReduction
 
 end New.Period
 ```
-<sub>`frag:e155c430` · L515–557 · uses [`exists_coset_section`](../../ClassField/GaloisCohomology/ShapiroCorestriction.lean/07-exists_coset_section.md#frag-bd9d13c9), [`coboundary`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-713ebdd2), [`IsPotentiallyCrystalline.reducedCocycle`](18-IsPotentiallyCrystalline.reducedCocycle.md#frag-bc614917), [`coboundary_mem`](03-coboundary_mem.md#frag-65554889), [`tensorAction`](../Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-d801845b), [`restrictTo`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`New.subgroupIncl`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/29-New.subgroupIncl.md#frag-659d5a61), [`Bmax`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2) +1 more</sub>
+<sub>`frag:e155c430` · L515–557 · uses [`exists_coset_section`](../../ClassField/GaloisCohomology/ShapiroCorestriction.lean/07-exists_coset_section.md#frag-bd9d13c9), [`coboundary`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-713ebdd2), [`New.DiscreteModule`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`IsPotentiallyCrystalline.reducedCocycle`](18-IsPotentiallyCrystalline.reducedCocycle.md#frag-bc614917), [`IsPotentiallyCrystalline`](../Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`coboundary_mem`](03-coboundary_mem.md#frag-65554889), [`tensorAction`](../Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-d801845b) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

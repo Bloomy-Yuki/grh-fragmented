@@ -38,6 +38,7 @@ content_hash: bf758bcc7be1
 **Depends on:**
 - [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`squarePair`](17-squarePair.md#frag-898cc3d9)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`doublingForms`](../Doubling.lean/08-doublingForms.md#frag-c5df0817) · `src/Lib/CM/Integrality/Doubling.lean`
 - [`torsionValue_theta_two_mul`](20-torsionValue_two_mul-and-1-more.md#frag-2cf4a20c)
 - [`torsionValue_sigma_two_mul_sq`](21-torsionValue_sigma_two_mul_sq.md#frag-b2f2fcaa)
@@ -66,7 +67,7 @@ lemma squarePair_two_mul [PrimeSevenModEight d] (u : ℂ) :
   · simpa only [squarePair, doublingForms, map_mul, map_add, map_pow, map_ofNat, ← pow_mul]
       using congrArg ιₚ (C.torsionValue_sigma_two_mul_sq u)
 ```
-<sub>`frag:f3d3d6c8` · L348–356 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`squarePair`](17-squarePair.md#frag-898cc3d9), [`doublingForms`](../Doubling.lean/08-doublingForms.md#frag-c5df0817), [`torsionValue_theta_two_mul`](20-torsionValue_two_mul-and-1-more.md#frag-2cf4a20c), [`torsionValue_sigma_two_mul_sq`](21-torsionValue_sigma_two_mul_sq.md#frag-b2f2fcaa)</sub>
+<sub>`frag:f3d3d6c8` · L348–356 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`squarePair`](17-squarePair.md#frag-898cc3d9), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`doublingForms`](../Doubling.lean/08-doublingForms.md#frag-c5df0817), [`torsionValue_theta_two_mul`](20-torsionValue_two_mul-and-1-more.md#frag-2cf4a20c), [`torsionValue_sigma_two_mul_sq`](21-torsionValue_sigma_two_mul_sq.md#frag-b2f2fcaa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

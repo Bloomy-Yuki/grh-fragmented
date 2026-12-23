@@ -38,7 +38,11 @@ content_hash: 43237ed26b2b
 
 **Depends on:**
 - [`Frame`](08-Frame.md#frag-c5f5b98d)
+- [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`valueFieldPoints`](../Modules.lean/12-valueFieldPoints.md#frag-ee0a8f78) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`fracSpan`](../Modules.lean/14-formsOfType-and-3-more.md#frag-e6eeb749) · `src/Lib/PadicHodge/Kisin/Modules.lean`
@@ -54,6 +58,7 @@ content_hash: 43237ed26b2b
 
 **Used by:**
 - [`span_phi_pow_smul_n_eq_valueFieldPoints`](26-span_phi_pow_smul_n_eq_valueFieldPoints.md#frag-19c4b14a)
+- [`frame_theorem`](34-frame_theorem.md#frag-f6df5822)
 <!-- /frag:links -->
 
 <a id="frag-18287325"></a>
@@ -72,7 +77,7 @@ private lemma sum_map_smul_eq_zero_of_sum_smul_eq_zero (F : Frame L) (f : Ainf �
     (hv : ∀ i : ι, v i ∈ L.valueFieldPoints L.fracSpan) (hc : ∑ i : ι, c i • v i = 0) :
     ∑ i : ι, f (c i) • v i = 0 := by
 ```
-<sub>`frag:18287325` · L451–456 · uses [`Frame`](08-Frame.md#frag-c5f5b98d), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`valueFieldPoints`](../Modules.lean/12-valueFieldPoints.md#frag-ee0a8f78), [`fracSpan`](../Modules.lean/14-formsOfType-and-3-more.md#frag-e6eeb749)</sub>
+<sub>`frag:18287325` · L451–456 · uses [`Frame`](08-Frame.md#frag-c5f5b98d), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Ambient`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`valueFieldPoints`](../Modules.lean/12-valueFieldPoints.md#frag-ee0a8f78) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +116,7 @@ TODO(agent): one line saying what this block is.
     Fintype.linearCombination_apply] using
     ht.symm
 ```
-<sub>`frag:b33bbd42` · L458–476 · uses [`fracSpan`](../Modules.lean/14-formsOfType-and-3-more.md#frag-e6eeb749), [`exists_comb_eq_tau_pow_smul_of_mem_ainfLattice`](20-exists_comb_eq_tau_pow_smul_of_mem_ainfLattice.md#frag-69f6ba08), [`crysForms`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-52db4fd3), [`comb`](10-comb.md#frag-cb481266), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`phiInvToBdR`](../KummerChartDeRham.lean/12-phiInvToBdR-and-1-more.md#frag-3fcd5eac), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) +3 more</sub>
+<sub>`frag:b33bbd42` · L458–476 · uses [`fracSpan`](../Modules.lean/14-formsOfType-and-3-more.md#frag-e6eeb749), [`exists_comb_eq_tau_pow_smul_of_mem_ainfLattice`](20-exists_comb_eq_tau_pow_smul_of_mem_ainfLattice.md#frag-69f6ba08), [`crysForms`](../Modules.lean/11-semilinearAct-and-2-more.md#frag-52db4fd3), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`comb`](10-comb.md#frag-cb481266), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

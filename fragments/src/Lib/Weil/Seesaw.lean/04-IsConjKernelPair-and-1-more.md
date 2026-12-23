@@ -37,13 +37,16 @@ content_hash: 29dff9623512
 
 **Depends on:**
 - [`IsCuspKernel`](../../Adelic/AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`IsEdge`](../Lift.lean/16-IsEdge.md#frag-257b496c) · `src/Lib/Weil/Lift.lean`
 - [`realPairWeil`](../DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`polyVector`](../Fock/Basic.lean/26-polyVector.md#frag-5dc10160) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`homSigns`](../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`AutChar.HasWeight`](../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 
 **Used by:**
 - [`isConjKernelPair_kernelPair`](05-isConjKernelPair_kernelPair.md#frag-84fda2c9)
@@ -87,7 +90,7 @@ TODO(agent): one line saying what this block is.
 satisfies `New.IsCuspKernel` of order 0. -/
 def IsConjKernelPair : Prop := ∀ d : Bool, IsCuspKernel 0 (k d) ∧ k (!d) = star (k d)
 ```
-<sub>`frag:2fb1d4bc` · L134–136 · uses [`IsCuspKernel`](../../Adelic/AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a)</sub>
+<sub>`frag:2fb1d4bc` · L134–136 · uses [`IsCuspKernel`](../../Adelic/AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +120,7 @@ def IsEdgeFamily (d : Bool) (Φ : MvPolynomial (InfinitePlace E × n' × n) ℂ)
     (∀ i : I, (a i n).HasWeight γ (ψ i)) ∧ (∀ i : I, (a i n').HasWeight γ' (ψ i)) ∧
     New.IsEdge (realPairWeil γ γ') (k d) (k' d) (polyVector (realSigns E (homSigns s s')) Φ)
 ```
-<sub>`frag:29573692` · L139–148 · uses [`IsConjKernelPair`](#frag-2fb1d4bc), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`IsEdge`](../Lift.lean/16-IsEdge.md#frag-257b496c), [`realPairWeil`](../DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323), [`polyVector`](../Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3)</sub>
+<sub>`frag:29573692` · L139–148 · uses [`IsConjKernelPair`](#frag-2fb1d4bc), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`IsEdge`](../Lift.lean/16-IsEdge.md#frag-257b496c), [`realPairWeil`](../DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323), [`polyVector`](../Fock/Basic.lean/26-polyVector.md#frag-5dc10160) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

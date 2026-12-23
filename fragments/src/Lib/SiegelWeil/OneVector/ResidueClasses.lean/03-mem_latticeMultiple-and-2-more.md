@@ -41,6 +41,7 @@ content_hash: 1f6da82d893a
 **Depends on:**
 - [`latticeMultiple`](02-latticeMultiple.md#frag-912412f3)
 - [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 
 **Used by:**
 - [`smul_mem_intVectors_of_psi_eq_one`](../ClassGaussSums.lean/05-smul_mem_intVectors_of_psi_eq_one.md#frag-bc401c9a) · `src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`
@@ -67,7 +68,7 @@ lemma mem_latticeMultiple {g : Aˣ} {y : κ → A} :
     y ∈ latticeMultiple κ g ↔ ∀ i : κ, g⁻¹.val * y i ∈ P.integers := by
   simp [latticeMultiple, AddSubgroup.mem_pi]
 ```
-<sub>`frag:ac7f0fc0` · L34–38 · uses [`latticeMultiple`](02-latticeMultiple.md#frag-912412f3), [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c)</sub>
+<sub>`frag:ac7f0fc0` · L34–38 · uses [`latticeMultiple`](02-latticeMultiple.md#frag-912412f3), [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ lemma coe_latticeMultiple (g : Aˣ) :
     (latticeMultiple κ g : Set (κ → A)) = univ.pi fun _ : κ ↦ {x : A | g⁻¹.val * x ∈ P.integers} :=
   rfl
 ```
-<sub>`frag:cedef3c2` · L41–45 · uses [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c)</sub>
+<sub>`frag:cedef3c2` · L41–45 · uses [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

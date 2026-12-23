@@ -37,6 +37,8 @@ content_hash: b7f761a37acd
 
 **Depends on:**
 - [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`mulEquivOfKerEq`](03-mulEquivOfKerEq.md#frag-eef07846)
@@ -66,7 +68,7 @@ def reducedImageBesselHEquiv : S.reducedImage besselH ≃*
   mulEquivOfKerEq S.toReducedImageBesselH_surjective S.reduceLatticeStabilizerH_surjective
     S.ker_toReducedImageBesselH
 ```
-<sub>`frag:60e62b46` · L548–555 · uses [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`mulEquivOfKerEq`](03-mulEquivOfKerEq.md#frag-eef07846), [`toReducedImageBesselH_surjective`](27-toReducedImageBesselH_surjective.md#frag-d65ddc26), [`reduceLatticeStabilizerH_surjective`](29-reduceLatticeStabilizerH_surjective-and-1-more.md#frag-7705c16e), [`ker_toReducedImageBesselH`](29-reduceLatticeStabilizerH_surjective-and-1-more.md#frag-d2e9a7ae)</sub>
+<sub>`frag:60e62b46` · L548–555 · uses [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`mulEquivOfKerEq`](03-mulEquivOfKerEq.md#frag-eef07846), [`toReducedImageBesselH_surjective`](27-toReducedImageBesselH_surjective.md#frag-d65ddc26), [`reduceLatticeStabilizerH_surjective`](29-reduceLatticeStabilizerH_surjective-and-1-more.md#frag-7705c16e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

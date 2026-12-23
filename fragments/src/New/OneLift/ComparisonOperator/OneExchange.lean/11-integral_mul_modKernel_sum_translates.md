@@ -55,9 +55,11 @@ content_hash: f35198fbfc5d
 - [`AutChar.HasWeight.apply_det_eq_charOfTamePart`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/20-AutChar.HasWeight.apply_det_eq_charOfTamePart.md#frag-d41fc52b) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`modKernel_mul_stdLevel_left`](../../../../Lib/Weil/DualPair/KernelLaws.lean/10-modKernel_mul_stdLevel_left.md#frag-20da2cc7) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`IsRapid.integrable`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/28-IsRapid.integrable.md#frag-ede8c664) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`integral_comp_mul_right`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/20-integral_comp_mul_right.md#frag-f193cfe9) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`modKernel_factor`](../../../../Lib/Weil/DualPair/KernelLaws.lean/24-modKernel_factor.md#frag-d093b3c1) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`modKernelBilin_apply`](../../../../Lib/Weil/DualPair/KernelLaws.lean/06-modKernelBilin_apply.md#frag-ff2c7a96) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`theta_rat_mul`](../../../../Lib/Weil/DualPair/ThetaLiftConvergence.lean/12-theta_rat_mul.md#frag-52bf4755) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 
 **Used by:**
 - [`integral_carrierForm_mul_eq_card_mul_choiceFn`](../ThreeExchanges.lean/25-integral_carrierForm_mul_eq_card_mul_choiceFn.md#frag-696b318a) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
@@ -136,7 +138,7 @@ TODO(agent): one line saying what this block is.
         simp [I, ← modKernel_factor h_le, ← Finset.sum_fn, ← modKernelBilin_apply, mul_sum]
     _ = _ := by simp [integral_finsetSum, h_same, I]
 ```
-<sub>`frag:d44ba19d` · L343–367 · uses [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`modKernel`](../../../../Lib/Weil/DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704), [`Γ`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`pairThetaKer`](../../../../Lib/Weil/DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`IsRapid`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/09-IsRapid.md#frag-a293c3ff), [`pairTheta`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0), [`Rows.liftMod`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/12-Rows.liftMod.md#frag-771c1c7a) +8 more</sub>
+<sub>`frag:d44ba19d` · L343–367 · uses [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`modKernel`](../../../../Lib/Weil/DualPair/Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704), [`Γ`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`pairThetaKer`](../../../../Lib/Weil/DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`IsRapid`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/09-IsRapid.md#frag-a293c3ff), [`pairTheta`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0), [`Rows.liftMod`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/12-Rows.liftMod.md#frag-771c1c7a) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -56,9 +56,9 @@ content_hash: febb6b349e77
 **Source:** [`src/New/Spanning/Frames/Lengths.lean` L215–284](../../../../../../src/New/Spanning/Frames/Lengths.lean#L215-L284) · **File overview:** [Lengths.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`BesselIndex.level`, `eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`CongrBelow`, `IsOrthogonalBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b)
 - [`partialUnitriangularGroup_mulVec_eStar`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/42-partialUnitriangularGroup_mulVec_eStar.md#frag-67f27ecc) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
@@ -70,6 +70,8 @@ content_hash: febb6b349e77
 - [`CongrBelow.sub_smul`](13-CongrBelow.sub_smul.md#frag-42e3e1fb)
 - [`form_sub_form_heisenbergElem_inv_mulVec`](../Depth.lean/20-form_sub_form_heisenbergElem_inv_mulVec.md#frag-2fb9aebe) · `src/New/Spanning/Frames/Depth.lean`
 - [`CongrBelow.form_sub_form`](14-CongrBelow.form_sub_form.md#frag-a79c9207)
+- [`realDepth_lt_iff`](../RealPlaceGauge.lean/49-realDepth_lt_iff.md#frag-f6257462) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`isBalanced_of_isNear`](../Correlations.lean/18-isBalanced_of_isNear.md#frag-32fccd8a) · `src/New/Spanning/Frames/Correlations.lean`
 <!-- /frag:links -->
 
 <a id="frag-134ac3eb"></a>
@@ -86,7 +88,7 @@ lemma le_level_eStar (b : Fin 𝔰.ϱ) : 𝔰.ϱ ≤ level (eStar b : 𝔰.Besse
   change 𝔰.ϱ ≤ 2 * 𝔰.ϱ - b
   lia
 ```
-<sub>`frag:134ac3eb` · L215–218 · uses [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
+<sub>`frag:134ac3eb` · L215–218 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +115,7 @@ lemma exists_eq_inl_of_level_lt {k : 𝔰.BesselIndex} (hk : level k < l) (hl : 
   · simpa [level] using hk.trans_le hl
   · exact absurd (hk.trans_le hl) (le_level_eStar b).not_gt
 ```
-<sub>`frag:afe30cff` · L221–227 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`le_level_eStar`](#frag-134ac3eb)</sub>
+<sub>`frag:afe30cff` · L221–227 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`le_level_eStar`](#frag-134ac3eb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -314,7 +316,7 @@ lemma IsOrthogonalBelow.mulVec (hω : IsOrthogonalBelow l ω) (hs : s ∈ partia
   have h_below (b' : Fin 𝔰.ϱ) (hb' : b' < b) : ω (eStar b') = 0 := hω b' (Nat.lt_trans hb' hb)
   rw [partialUnitriangularGroup_mulVec_eStar hs (hb.trans_le hl) h_below, hω b hb]
 ```
-<sub>`frag:4f9f6a32` · L276–284 · uses [`IsOrthogonalBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`partialUnitriangularGroup_mulVec_eStar`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/42-partialUnitriangularGroup_mulVec_eStar.md#frag-67f27ecc)</sub>
+<sub>`frag:4f9f6a32` · L276–284 · uses [`IsOrthogonalBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`partialUnitriangularGroup_mulVec_eStar`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/42-partialUnitriangularGroup_mulVec_eStar.md#frag-67f27ecc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: 4eb6e90be24c
 
 **Depends on:**
 - [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114) · `src/Lib/Weil/Periods/Grading.lean`
@@ -67,7 +69,7 @@ private lemma isMulRightInvariant_haar_comap_Gamma {pr : Y.besselGroup →* G E 
     (pr_rat : ∀ r : Y.besselGroup, (r : G E ε) ∈ Y.ratBessel → pr r ∈ (stdSpace E X).Γ) :
     (haar : Measure ((stdSpace E X).Γ.comap pr)).IsMulRightInvariant := by
 ```
-<sub>`frag:07da3d2d` · L387–393 · uses [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114)</sub>
+<sub>`frag:07da3d2d` · L387–393 · uses [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨γ, γ_rat, hγ⟩ := cover g
   exact ⟨⟨γ, pr_rat γ γ_rat⟩, γ_rat, hγ⟩
 ```
-<sub>`frag:4a45e866` · L395–404 · uses [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114), [`isCocompact_ratBessel`](04-isCocompact_ratBessel.md#frag-ec27ace5), [`isMulRightInvariant_of_finite_covolume`](../../../Adelic/QuotientMeasure/Basic.lean/29-isMulRightInvariant_of_finite_covolume.md#frag-1a456765), [`isFiniteMeasure_quotMeasure_of_cocompact`](../../../Adelic/QuotientMeasure/Basic.lean/32-isFiniteMeasure_quotMeasure_of_cocompact.md#frag-14198ccf), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9)</sub>
+<sub>`frag:4a45e866` · L395–404 · uses [`besselGroup`](../Grading.lean/09-besselGroup.md#frag-1c1be7eb), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114), [`isCocompact_ratBessel`](04-isCocompact_ratBessel.md#frag-ec27ace5), [`isMulRightInvariant_of_finite_covolume`](../../../Adelic/QuotientMeasure/Basic.lean/29-isMulRightInvariant_of_finite_covolume.md#frag-1a456765), [`isFiniteMeasure_quotMeasure_of_cocompact`](../../../Adelic/QuotientMeasure/Basic.lean/32-isFiniteMeasure_quotMeasure_of_cocompact.md#frag-14198ccf), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

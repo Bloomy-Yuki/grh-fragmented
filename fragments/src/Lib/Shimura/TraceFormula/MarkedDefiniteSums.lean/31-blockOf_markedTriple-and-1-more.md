@@ -36,9 +36,10 @@ content_hash: 524b2ef4f2e4
 **Source:** [`src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean` L510–519](../../../../../../src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean#L510-L519) · **File overview:** [MarkedDefiniteSums.lean](README.md)
 
 **Depends on:**
-- [`GU`](../../Uniformisation/AdelicFrames.lean/06-GU.md#frag-bf85dc1f) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`GU`](../../Uniformisation/AdelicFrames.lean/06-GU.md#frag-bf85dc1f) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`blockOf`](30-blockOf.md#frag-59af05b5)
+- [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`markedTriple`](20-markedTriple.md#frag-2d9c4665)
 - [`tripleBlock`](25-tripleBlock.md#frag-d5721ab8)
 - [`tripleBlock_mul_of_mem`](27-tripleBlock_mul_of_mem.md#frag-26fa79b5)
@@ -67,7 +68,7 @@ lemma blockOf_markedTriple (hK : K ≤ GU E n) (x : GL n (𝔸f E)) (y : GL n E)
   change tripleBlock K w₀ (x : GL n (𝔸f E) ⧸ K).out y μ = tripleBlock K w₀ x y μ
   rw [hk, tripleBlock_mul_of_mem w₀ hK x y μ k.2]
 ```
-<sub>`frag:4bdaff08` · L510–515 · uses [`GU`](../../Uniformisation/AdelicFrames.lean/06-GU.md#frag-bf85dc1f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`blockOf`](30-blockOf.md#frag-59af05b5), [`markedTriple`](20-markedTriple.md#frag-2d9c4665), [`tripleBlock`](25-tripleBlock.md#frag-d5721ab8), [`tripleBlock_mul_of_mem`](27-tripleBlock_mul_of_mem.md#frag-26fa79b5)</sub>
+<sub>`frag:4bdaff08` · L510–515 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`GU`](../../Uniformisation/AdelicFrames.lean/06-GU.md#frag-bf85dc1f), [`blockOf`](30-blockOf.md#frag-59af05b5), [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`markedTriple`](20-markedTriple.md#frag-2d9c4665), [`tripleBlock`](25-tripleBlock.md#frag-d5721ab8), [`tripleBlock_mul_of_mem`](27-tripleBlock_mul_of_mem.md#frag-26fa79b5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +90,7 @@ TODO(agent): one line saying what this block is.
 lemma mem_blockOf_self (p : MarkedTriple K n) : p ∈ blockOf w₀ p :=
   (mem_tripleBlock w₀).2 ⟨1, one_mem _, by rw [map_one, mul_one, markedTriple_out]⟩
 ```
-<sub>`frag:b4b9e8e9` · L518–519 · uses [`MarkedTriple`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504), [`blockOf`](30-blockOf.md#frag-59af05b5), [`mem_tripleBlock`](26-mem_tripleBlock.md#frag-177bab76), [`markedTriple_out`](21-markedTriple_out-and-4-more.md#frag-b0fdfc16)</sub>
+<sub>`frag:b4b9e8e9` · L518–519 · uses [`MarkedTriple`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`blockOf`](30-blockOf.md#frag-59af05b5), [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`mem_tripleBlock`](26-mem_tripleBlock.md#frag-177bab76), [`markedTriple_out`](21-markedTriple_out-and-4-more.md#frag-b0fdfc16)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

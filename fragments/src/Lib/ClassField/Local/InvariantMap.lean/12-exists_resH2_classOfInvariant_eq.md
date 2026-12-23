@@ -43,6 +43,7 @@ content_hash: 68f754ebe6e2
 - [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`IsLocalGalois.of_finite`](../../Places/LocalFields.lean/19-IsLocalGalois.of_finite-and-1-more.md#frag-0fde9505) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`_root_.New.Cohomology.resH2_classOfInvariant`](09-_root_.New.Cohomology.resH2_classOfInvariant.md#frag-beeeb718)
+- [`restrictTo`, `resH2`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
 - [`DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le`](../../LocalDuality/DualityInequality.lean/03-DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le.md#frag-79971350) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
@@ -70,7 +71,7 @@ lemma exists_resH2_classOfInvariant_eq (y : ((unitsModule Γ).restrictTo V).H2) 
 
 end New.IsLocalGalois
 ```
-<sub>`frag:90d9eec1` · L359–370 · uses [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`QZ`](../../GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`Cohomology.classOfInvariant`](../../GaloisCohomology/ContinuousCocycles.lean/21-Cohomology.classOfInvariant.md#frag-d13affe3), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`IsLocalGalois.of_finite`](../../Places/LocalFields.lean/19-IsLocalGalois.of_finite-and-1-more.md#frag-0fde9505), [`_root_.New.Cohomology.resH2_classOfInvariant`](09-_root_.New.Cohomology.resH2_classOfInvariant.md#frag-beeeb718)</sub>
+<sub>`frag:90d9eec1` · L359–370 · uses [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`QZ`](../../GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`Cohomology.classOfInvariant`](../../GaloisCohomology/ContinuousCocycles.lean/21-Cohomology.classOfInvariant.md#frag-d13affe3), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`IsLocalGalois.of_finite`](../../Places/LocalFields.lean/19-IsLocalGalois.of_finite-and-1-more.md#frag-0fde9505), [`_root_.New.Cohomology.resH2_classOfInvariant`](09-_root_.New.Cohomology.resH2_classOfInvariant.md#frag-beeeb718), [`restrictTo`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`resH2`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

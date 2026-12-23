@@ -39,6 +39,7 @@ content_hash: c00d12e50fe5
 - [`χ`](../Basic.lean/08-fragment-and-1-more.md#frag-37003112) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`HasJumps`](../Basic.lean/12-jump-and-2-more.md#frag-9101e40a) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`hasJumps_of_rows`](11-hasJumps_of_rows.md#frag-d40550c3)
+- [`intGL.toMatrix`](../../../General/Groups/CongruenceSubgroups.lean/13-intGL.toMatrix.md#frag-7eb650cc) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
 - [`InClass.of_cyclotomic_pow`](../../../ClassField/LocalDuality/CrystallineDuality.lean/17-InClass.of_cyclotomic_pow-and-1-more.md#frag-cf88894f) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
@@ -93,7 +94,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨h_jumps, -⟩ := hasJumps_of_rows e 1 (fun _ ↦ -c) (.of_forall h_rows)
   simpa using h_jumps
 ```
-<sub>`frag:b13de93c` · L668–677 · uses [`χ`](../Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`hasJumps_of_rows`](11-hasJumps_of_rows.md#frag-d40550c3)</sub>
+<sub>`frag:b13de93c` · L668–677 · uses [`χ`](../Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`hasJumps_of_rows`](11-hasJumps_of_rows.md#frag-d40550c3), [`intGL.toMatrix`](../../../General/Groups/CongruenceSubgroups.lean/13-intGL.toMatrix.md#frag-7eb650cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

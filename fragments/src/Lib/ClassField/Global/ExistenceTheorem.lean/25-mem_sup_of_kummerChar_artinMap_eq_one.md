@@ -51,6 +51,7 @@ content_hash: ba87b6675d38
 - [`index_sup_idelesPowAt_le`](12-index_sup_idelesPowAt_le.md#frag-1844309a)
 - [`dvd_natCard_ker_powMonoidHom_of_cyclotomicCharMod_eq_one`](22-dvd_natCard_ker_powMonoidHom_of_cyclotomicCharMod_eq_one.md#frag-8bfa556e)
 - [`QZChar.sup_le_ker_abelianLift_artinMap`](08-QZChar.sup_le_ker_abelianLift_artinMap.md#frag-4cd2a4da)
+- [`IsComplexConj.false_of_isTotallyComplex`](../AlbertBrauerHasseNoether.lean/07-IsComplexConj.false_of_isTotallyComplex.md#frag-a57c8e47) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`kummerChar_ofBase_apply_eq_zero_of_mem_inertiaGroup`](20-kummerChar_ofBase_apply_eq_zero_of_mem_inertiaGroup.md#frag-985b6de9)
 - [`QZ`](../../GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`mem_range_powMonoidHom_of_kummerChar_eq_zero`](23-mem_range_powMonoidHom_of_kummerChar_eq_zero.md#frag-462eaf3c)
@@ -154,7 +155,7 @@ TODO(agent): one line saying what this block is.
     hf_surj.forall.mpr fun q ↦ ha q.out
   exact (eq_one_iff a).mp (eq_zero_of_forall_hom_eq_zero h_all)
 ```
-<sub>`frag:947b035b` · L635–678 · uses [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`kummerChar`](15-kummerChar.md#frag-da0c2c3e), [`DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`idelesPowAt`](03-idelesPowAt.md#frag-1d3f56b6), [`idelesUnitOff`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1) +14 more</sub>
+<sub>`frag:947b035b` · L635–678 · uses [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`kummerChar`](15-kummerChar.md#frag-da0c2c3e), [`DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`idelesPowAt`](03-idelesPowAt.md#frag-1d3f56b6), [`idelesUnitOff`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

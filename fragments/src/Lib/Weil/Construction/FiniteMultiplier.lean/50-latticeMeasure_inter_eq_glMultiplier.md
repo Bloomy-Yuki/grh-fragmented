@@ -41,6 +41,8 @@ content_hash: c4eda6895f33
 - [`_root_.New.stdLattice`](03-_root_.New.stdLattice-and-3-more.md#frag-87c85281)
 - [`glMultiplier`](36-glMultiplier.md#frag-56117ab7)
 - [`IsSaturating.exists_isSaturating`](31-IsSaturating.exists_isSaturating.md#frag-d87f4cdf)
+- [`IsSaturating.setOf_mulVec_mem_stdLattice`](49-IsSaturating.setOf_mulVec_mem_stdLattice.md#frag-266aec3a)
+- [`IsSaturating.glMultiplier_eq`](37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-4ef64422)
 - [`isOpen_stdLattice`](14-isOpen_stdLattice-and-2-more.md#frag-c497f194)
 - [`map_mulVec_haar_finAdele`](../../../Adelic/Adeles/IdeleModulus.lean/16-map_mulVec_haar_finAdele.md#frag-07b4c879) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`chiFin`](34-chiAdelic-and-1-more.md#frag-48de798e)
@@ -75,7 +77,7 @@ lemma latticeMeasure_inter_eq_glMultiplier :
   -- Both sides are `|det u|`: the modulus of `χ_f` is `|·|^(-1/2)`.
   simp [chiFin, finIdeleAbs, Circle.norm_coe]
 ```
-<sub>`frag:8b94a3c4` · L1015–1026 · uses [`_root_.New.latticeMeasure`](15-_root_.New.latticeMeasure.md#frag-04b68ee5), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.stdLattice`](03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`glMultiplier`](36-glMultiplier.md#frag-56117ab7), [`IsSaturating.exists_isSaturating`](31-IsSaturating.exists_isSaturating.md#frag-d87f4cdf), [`isOpen_stdLattice`](14-isOpen_stdLattice-and-2-more.md#frag-c497f194), [`map_mulVec_haar_finAdele`](../../../Adelic/Adeles/IdeleModulus.lean/16-map_mulVec_haar_finAdele.md#frag-07b4c879), [`chiFin`](34-chiAdelic-and-1-more.md#frag-48de798e) +1 more</sub>
+<sub>`frag:8b94a3c4` · L1015–1026 · uses [`_root_.New.latticeMeasure`](15-_root_.New.latticeMeasure.md#frag-04b68ee5), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.stdLattice`](03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`glMultiplier`](36-glMultiplier.md#frag-56117ab7), [`IsSaturating.exists_isSaturating`](31-IsSaturating.exists_isSaturating.md#frag-d87f4cdf), [`IsSaturating.setOf_mulVec_mem_stdLattice`](49-IsSaturating.setOf_mulVec_mem_stdLattice.md#frag-266aec3a), [`IsSaturating.glMultiplier_eq`](37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-4ef64422), [`isOpen_stdLattice`](14-isOpen_stdLattice-and-2-more.md#frag-c497f194) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

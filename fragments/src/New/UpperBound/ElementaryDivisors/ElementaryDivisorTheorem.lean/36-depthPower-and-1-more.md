@@ -40,6 +40,7 @@ content_hash: 7dc0d3783a24
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`depth`, `letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-c61c75f9) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`EdgeCoordinates`](16-EdgeCoordinates.md#frag-a5e01c5a)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
 - [`kroneckerPi_symPowMatrix_eq_letterRep`](../../Divisibility/HeckeEdges.lean/28-kroneckerPi_symPowMatrix_eq_letterRep.md#frag-c76672fe) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
@@ -106,7 +107,7 @@ def edgeHeckeOperator (n : ℕ) (J : I ≃ Exponents N k n × H) (𝓔 : EdgeCoo
         T.letterRep n (𝓔.terminusBasisChange b))ᵀ ⊗ₖ
       (𝓔.transition (x, b)).val).submatrix J J).mulVecLin ∘ₗ LinearMap.proj (𝓔.origin (x, b))
 ```
-<sub>`frag:532c306a` · L800–812 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`EdgeCoordinates`](16-EdgeCoordinates.md#frag-a5e01c5a), [`ParahoricCosets`](../Edges.lean/02-ParahoricCosets.md#frag-775f9a6c), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`depthPower`](#frag-b5f21ab8)</sub>
+<sub>`frag:532c306a` · L800–812 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`EdgeCoordinates`](16-EdgeCoordinates.md#frag-a5e01c5a), [`ParahoricCosets`](../Edges.lean/02-ParahoricCosets.md#frag-775f9a6c), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`depthPower`](#frag-b5f21ab8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

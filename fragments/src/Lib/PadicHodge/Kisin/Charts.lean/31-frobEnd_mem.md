@@ -37,10 +37,13 @@ content_hash: 6fb2f42b36e7
 
 **Depends on:**
 - [`S`, `z`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1)
+- [`Chart`](05-Chart.md#frag-d6ef49e9)
 - [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791)
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Ainf.isAdicComplete_span_singleton`](../../PeriodRings/Ainf.lean/66-Ainf.isAdicComplete_span_singleton.md#frag-83a2a794) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`exists_eq_const_add_z_mul`](22-exists_eq_const_add_z_mul.md#frag-5fb34f62)
+- [`WittFq.exists_smul_algebraMap_eq`](09-WittFq.exists_smul_algebraMap_eq.md#frag-e89c774f)
 - [`mem_range_of_approx`](../../../General/Algebra/AdicCompletion.lean/43-mem_range_of_approx.md#frag-0c2600b8) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
@@ -61,7 +64,7 @@ TODO(agent): one line saying what this block is.
 /-- The Frobenius φ of A_inf maps the ring S of a chart into itself. -/
 lemma frobEnd_mem (s : c.S) : frobEnd s.val ∈ c.S := by
 ```
-<sub>`frag:1d72d23c` · L538–541 · uses [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f)</sub>
+<sub>`frag:1d72d23c` · L538–541 · uses [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](05-Chart.md#frag-d6ef49e9), [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +101,7 @@ TODO(agent): one line saying what this block is.
     (fun s : c.S ↦ frobEnd s.val) step s
   exact ⟨expand p out G, hG⟩
 ```
-<sub>`frag:d3a7131a` · L543–559 · uses [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f), [`exists_eq_const_add_z_mul`](22-exists_eq_const_add_z_mul.md#frag-5fb34f62), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`mem_range_of_approx`](../../../General/Algebra/AdicCompletion.lean/43-mem_range_of_approx.md#frag-0c2600b8)</sub>
+<sub>`frag:d3a7131a` · L543–559 · uses [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`Chart`](05-Chart.md#frag-d6ef49e9), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Ainf.isAdicComplete_span_singleton`](../../PeriodRings/Ainf.lean/66-Ainf.isAdicComplete_span_singleton.md#frag-83a2a794), [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f), [`exists_eq_const_add_z_mul`](22-exists_eq_const_add_z_mul.md#frag-5fb34f62), [`WittFq.exists_smul_algebraMap_eq`](09-WittFq.exists_smul_algebraMap_eq.md#frag-e89c774f) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

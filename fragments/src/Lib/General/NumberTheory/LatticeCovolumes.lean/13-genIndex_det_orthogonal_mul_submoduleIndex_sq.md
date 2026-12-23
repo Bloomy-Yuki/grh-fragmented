@@ -43,9 +43,11 @@ content_hash: a896d8ad3e53
 - [`genIndex`](../../Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`preimageLattice`](../../LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-c1c9903e) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`exists_preimageLattice_eq_colLattice`](09-exists_preimageLattice_eq_colLattice.md#frag-6cb8b1fa)
+- [`_root_.Membership.mem.isIntMatrix_inv`](../../LinearAlgebra/IntegralLattices.lean/30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-0d83d5d1) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`fromRows_mul_fromCols_eq_one`](04-fromRows_mul_fromCols_eq_one.md#frag-356e2941)
 - [`one_add_fromRows_mul_fromCols_eq`](12-one_add_fromRows_mul_fromCols_eq.md#frag-df916ab3)
 - [`genIndex_det_eq_one`](../../Measure/HaarModulus.lean/17-genIndex_det_eq_one.md#frag-3cecdb72) · `src/Lib/General/Measure/HaarModulus.lean`
+- [`IsAdelic`](../../LinearAlgebra/IntegralLattices.lean/25-IsAdelic.md#frag-70545a74) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`genIndex_det_conj_of_isIntMatrix`](07-genIndex_det_conj_of_isIntMatrix.md#frag-50ca88e0)
 - [`submoduleIndex_intVectors_mul_genIndex_det`](11-submoduleIndex_intVectors_mul_genIndex_det.md#frag-f490a8fa)
 
@@ -148,7 +150,7 @@ TODO(agent): one line saying what this block is.
         rw [submoduleIndex_intVectors_mul_genIndex_det hF h_sat, ← map_mul]
         simp
 ```
-<sub>`frag:85a9fd2c` · L285–333 · uses [`exists_preimageLattice_eq_colLattice`](09-exists_preimageLattice_eq_colLattice.md#frag-6cb8b1fa), [`IsIntMatrix`](../../LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`fromRows_mul_fromCols_eq_one`](04-fromRows_mul_fromCols_eq_one.md#frag-356e2941), [`one_add_fromRows_mul_fromCols_eq`](12-one_add_fromRows_mul_fromCols_eq.md#frag-df916ab3), [`genIndex`](../../Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`genIndex_det_eq_one`](../../Measure/HaarModulus.lean/17-genIndex_det_eq_one.md#frag-3cecdb72), [`submoduleIndex`](../../LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-0cc942e2), [`intVectors`](../../LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90) +3 more</sub>
+<sub>`frag:85a9fd2c` · L285–333 · uses [`exists_preimageLattice_eq_colLattice`](09-exists_preimageLattice_eq_colLattice.md#frag-6cb8b1fa), [`IsIntMatrix`](../../LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`_root_.Membership.mem.isIntMatrix_inv`](../../LinearAlgebra/IntegralLattices.lean/30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-0d83d5d1), [`fromRows_mul_fromCols_eq_one`](04-fromRows_mul_fromCols_eq_one.md#frag-356e2941), [`one_add_fromRows_mul_fromCols_eq`](12-one_add_fromRows_mul_fromCols_eq.md#frag-df916ab3), [`genIndex`](../../Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`genIndex_det_eq_one`](../../Measure/HaarModulus.lean/17-genIndex_det_eq_one.md#frag-3cecdb72), [`IsAdelic`](../../LinearAlgebra/IntegralLattices.lean/25-IsAdelic.md#frag-70545a74) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

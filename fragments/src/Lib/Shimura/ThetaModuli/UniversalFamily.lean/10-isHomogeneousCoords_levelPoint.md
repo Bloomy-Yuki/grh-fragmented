@@ -38,10 +38,12 @@ content_hash: e52ca1177260
 
 **Depends on:**
 - [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`FamilyParameter`, `FamilyParameter.levelCoords`](07-FamilyParameter-and-2-more.md#frag-d6fa3177)
 - [`ProjSpace.hyperplaneBundle`](../../../General/Geometry/ProjectiveSpace.lean/07-ProjSpace.hyperplaneBundle.md#frag-787d2054) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`levelPoint`](09-levelPoint.md#frag-bf945938)
 - [`exists_isHomogeneousCoords_levelCoords`](08-exists_isHomogeneousCoords_levelCoords.md#frag-f5b5d33f)
+- [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 
 **Used by:**
 - [`isHomogeneousCoords_complexPoint`](12-isLinearSystem_coordBundle-and-1-more.md#frag-76928bc3)
@@ -63,7 +65,7 @@ lemma isHomogeneousCoords_levelPoint (ω : D.levelTorsion) (a : FamilyParameter 
       (a.levelCoords ω) :=
   (exists_isHomogeneousCoords_levelCoords R ω a).choose_spec.2
 ```
-<sub>`frag:299a8ff3` · L238–243 · uses [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`ProjSpace.hyperplaneBundle`](../../../General/Geometry/ProjectiveSpace.lean/07-ProjSpace.hyperplaneBundle.md#frag-787d2054), [`levelPoint`](09-levelPoint.md#frag-bf945938), [`FamilyParameter.levelCoords`](07-FamilyParameter-and-2-more.md#frag-e2a3844b), [`exists_isHomogeneousCoords_levelCoords`](08-exists_isHomogeneousCoords_levelCoords.md#frag-f5b5d33f)</sub>
+<sub>`frag:299a8ff3` · L238–243 · uses [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`ProjSpace.hyperplaneBundle`](../../../General/Geometry/ProjectiveSpace.lean/07-ProjSpace.hyperplaneBundle.md#frag-787d2054), [`levelPoint`](09-levelPoint.md#frag-bf945938), [`FamilyParameter.levelCoords`](07-FamilyParameter-and-2-more.md#frag-e2a3844b), [`exists_isHomogeneousCoords_levelCoords`](08-exists_isHomogeneousCoords_levelCoords.md#frag-f5b5d33f), [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

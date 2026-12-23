@@ -36,11 +36,13 @@ content_hash: 386e9fb8a260
 **Source:** [`src/Lib/ClassField/LocalDuality/CrystallineDuality.lean` L602–610](../../../../../../src/Lib/ClassField/LocalDuality/CrystallineDuality.lean#L602-L610) · **File overview:** [CrystallineDuality.lean](README.md)
 
 **Depends on:**
+- [`GalLattice`](02-GalLattice.md#frag-383770f6)
 - [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`Period.cupModPow`](26-Period.cupModPow.md#frag-cfebddf0)
 - [`B2`](../../GaloisCohomology/ContinuousCocycles.lean/06-B2.md#frag-6292d48d) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`OverGp`](../../../PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
 - [`Period.IsPotentiallyCrystalline.relIndex_dvd_of_orthogonal`](36-Period.IsPotentiallyCrystalline.relIndex_dvd_of_orthogonal.md#frag-cd068dc0)
@@ -66,7 +68,7 @@ structure Period.IsCupOrthogonal (b : L' ≃ₗ[ℤ_[ℓ]] Dual ℤ_[ℓ] L) (m 
   /-- The cup products of some lift of `s` with the elements of `H` are 2-coboundaries. -/
   exists_lift : ∃ a : Γ → L, q ∘ a = s ∧ ∀ c ∈ H, cupModPow b m a c ∈ B2 (unitsRep.comp 𝒥.toGp)
 ```
-<sub>`frag:9c574570` · L602–610 · uses [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`Period.cupModPow`](26-Period.cupModPow.md#frag-cfebddf0), [`B2`](../../GaloisCohomology/ContinuousCocycles.lean/06-B2.md#frag-6292d48d), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba)</sub>
+<sub>`frag:9c574570` · L602–610 · uses [`GalLattice`](02-GalLattice.md#frag-383770f6), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`Period.cupModPow`](26-Period.cupModPow.md#frag-cfebddf0), [`B2`](../../GaloisCohomology/ContinuousCocycles.lean/06-B2.md#frag-6292d48d), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`OverGp`](../../../PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

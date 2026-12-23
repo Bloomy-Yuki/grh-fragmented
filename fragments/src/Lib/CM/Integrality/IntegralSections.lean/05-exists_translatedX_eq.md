@@ -36,6 +36,7 @@ content_hash: 3225e39cbb86
 **Source:** [`src/Lib/CM/Integrality/IntegralSections.lean` L116–121](../../../../../../src/Lib/CM/Integrality/IntegralSections.lean#L116-L121) · **File overview:** [IntegralSections.lean](README.md)
 
 **Depends on:**
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`Λ`, `translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
@@ -58,7 +59,7 @@ lemma exists_translatedX_eq (c : ℂ) : ∃ z : ℂ, z + C.t ∉ C.Λ ∧ C.tran
   obtain ⟨w, hw, hw_eq, -⟩ := C.exists_weierstrassP_eq_of_cubic a b hb
   exact ⟨w - C.t, by simpa using hw, by simp [translatedX, hw_eq, a]⟩
 ```
-<sub>`frag:dddd5651` · L116–121 · uses [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad)</sub>
+<sub>`frag:dddd5651` · L116–121 · uses [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

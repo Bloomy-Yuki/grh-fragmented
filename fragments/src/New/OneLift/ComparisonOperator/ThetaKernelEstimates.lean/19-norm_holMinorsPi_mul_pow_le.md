@@ -37,6 +37,8 @@ content_hash: 2d2f1bdd82e0
 
 **Depends on:**
 - [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsPosFirstOrder`, `IsKDominant`, `HasHolGap`, `holMinorsPi`, `holMinors`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`Φ`, `E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`nStar`](../ExchangeData.lean/14-nStar.md#frag-dc0edc26) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
@@ -45,6 +47,7 @@ content_hash: 2d2f1bdd82e0
 - [`U.one_le_norm`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/20-U.one_le_norm.md#frag-68018655) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 - [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`twoRho`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-a30e80a4) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HasLargeGap`, `dsCoeff`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`hasLargeGap_and_dsCoeff_eq_holMinors`](17-hasLargeGap_and_dsCoeff_eq_holMinors.md#frag-03fea61b)
 - [`DiscreteSeries.norm_dsCoeff_le_pow`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/11-DiscreteSeries.norm_dsCoeff_le_pow.md#frag-5af1def7) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
@@ -75,7 +78,7 @@ lemma norm_holMinorsPi_mul_pow_le (h_rank : card n ≤ D.t) (ho : IsPosFirstOrde
     ‖holMinorsPi s u' h‖ * maxOpNorm h ^ (6 * nStar D) ≤
       2 ^ (6 * nStar D) * ∏ τ : D.Φ, (2 / ‖(h τ : Matrix n n ℂ)‖) ^ (10 * card n ^ 3) := by
 ```
-<sub>`frag:dfa71791` · L757–767 · uses [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`IsPosFirstOrder`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsKDominant`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`HasHolGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-0608c149), [`nStar`](../ExchangeData.lean/14-nStar.md#frag-dc0edc26), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +2 more</sub>
+<sub>`frag:dfa71791` · L757–767 · uses [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsPosFirstOrder`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-119108e2), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`IsKDominant`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`HasHolGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-0608c149), [`nStar`](../ExchangeData.lean/14-nStar.md#frag-dc0edc26) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +118,7 @@ TODO(agent): one line saying what this block is.
           mul_assoc]
     _ = _ := by rw [div_mul_cancel₀ _ ha_ne, mul_comm]
 ```
-<sub>`frag:fadebf89` · L769–788 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`maxOpNorm`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/06-maxOpNorm.md#frag-e345ea0c), [`U.one_le_norm`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/20-U.one_le_norm.md#frag-68018655), [`holMinors`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-65939c26), [`nStar`](../ExchangeData.lean/14-nStar.md#frag-dc0edc26), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`twoRho`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-a30e80a4), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) +3 more</sub>
+<sub>`frag:fadebf89` · L769–788 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`maxOpNorm`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/06-maxOpNorm.md#frag-e345ea0c), [`U.one_le_norm`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/20-U.one_le_norm.md#frag-68018655), [`holMinors`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-65939c26), [`nStar`](../ExchangeData.lean/14-nStar.md#frag-dc0edc26), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

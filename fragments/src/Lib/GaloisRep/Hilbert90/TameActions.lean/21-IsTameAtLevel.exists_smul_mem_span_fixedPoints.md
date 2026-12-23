@@ -42,6 +42,7 @@ content_hash: ca2d20b1ef5d
 
 **Used by:**
 - [`IsTameAtLevel.exists_fixed_det_notMem`](23-IsTameAtLevel.exists_fixed_det_notMem.md#frag-a6d3bb9a)
+- [`hilbert90_finite_idele`](../UnitaryGroups.lean/16-hilbert90_finite_idele.md#frag-02f0ffdf) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
 <!-- /frag:links -->
 
 <a id="frag-45677264"></a>

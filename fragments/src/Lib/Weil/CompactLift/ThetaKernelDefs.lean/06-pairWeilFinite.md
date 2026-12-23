@@ -38,7 +38,9 @@ content_hash: 4289a6e15c9b
 **Depends on:**
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`pairWeil`](../../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`G.onHom_fin`](../../DualPair/WeilAction.lean/06-G.adeleMatrix_onHom-and-9-more.md#frag-b42679f9) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`omega_mem_finitePart`](../../Construction/VacuumProjections.lean/53-omega_mem_finitePart.md#frag-657b8325) · `src/Lib/Weil/Construction/VacuumProjections.lean`
@@ -82,7 +84,7 @@ def pairWeilFinite : Gf E n × Gf E n' →* Module.End ℂ (V.hom T).finitePart 
     change _ = pairWeil V T a b _ (pairWeil V T a b _ f)
     simp [rep_apply_apply]
 ```
-<sub>`frag:5695e3fd` · L119–135 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`pairWeil`](../../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`G.onHom_fin`](../../DualPair/WeilAction.lean/06-G.adeleMatrix_onHom-and-9-more.md#frag-b42679f9), [`omega_mem_finitePart`](../../Construction/VacuumProjections.lean/53-omega_mem_finitePart.md#frag-657b8325), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8)</sub>
+<sub>`frag:5695e3fd` · L119–135 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`pairWeil`](../../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`G.onHom_fin`](../../DualPair/WeilAction.lean/06-G.adeleMatrix_onHom-and-9-more.md#frag-b42679f9), [`omega_mem_finitePart`](../../Construction/VacuumProjections.lean/53-omega_mem_finitePart.md#frag-657b8325) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

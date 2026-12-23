@@ -37,7 +37,7 @@ content_hash: 393972e443d9
 
 **Depends on:**
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsMatchingPair`](../Defs.lean/10-IsMatchingPair.md#frag-aa37290e) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 - [`adeleMap_star`](../../../Adelic/Adeles/Basic.lean/82-adeleMap_mem_O-and-4-more.md#frag-68cd9bd4) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -75,7 +75,7 @@ abbrev IsMatchingPairAbove :
   IsMatchingPair (adeleMap_star σ) (finrank E E') (idem (placesAbove E' S)) (kerCompNorm E' μ)
     (baseChangeGf : Gf E n → Gf E' n)
 ```
-<sub>`frag:179b61d5` · L150–157 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsMatchingPair`](../Defs.lean/10-IsMatchingPair.md#frag-aa37290e), [`adeleMap_star`](../../../Adelic/Adeles/Basic.lean/82-adeleMap_mem_O-and-4-more.md#frag-68cd9bd4), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`placesAbove`](06-placesAbove.md#frag-8addae60), [`kerCompNorm`](04-kerCompNorm.md#frag-63595b73)</sub>
+<sub>`frag:179b61d5` · L150–157 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsMatchingPair`](../Defs.lean/10-IsMatchingPair.md#frag-aa37290e), [`adeleMap_star`](../../../Adelic/Adeles/Basic.lean/82-adeleMap_mem_O-and-4-more.md#frag-68cd9bd4), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`placesAbove`](06-placesAbove.md#frag-8addae60), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

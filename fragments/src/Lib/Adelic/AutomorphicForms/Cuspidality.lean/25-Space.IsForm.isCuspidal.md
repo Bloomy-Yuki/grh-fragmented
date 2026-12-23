@@ -37,13 +37,17 @@ content_hash: 17f3c87446f5
 
 **Depends on:**
 - [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`GInf`, `G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsCuspKernel`](../RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`Space.IsCuspidal`](23-Space.IsCuspidal.md#frag-98431921)
 - [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
-- [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.fixesLeft_move`](24-Space.fixesLeft_move.md#frag-7d79a532)
 - [`isFiniteMeasure_quotMeasure_of_cocompact`](../../QuotientMeasure/Basic.lean/32-isFiniteMeasure_quotMeasure_of_cocompact.md#frag-14198ccf) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`adelicCoords_gram_eq_zero`, `adelicCoords_evalInf_ne_zero`](06-adelicCoords_gram-and-5-more.md#frag-7c90ad01)
+- [`Subgroup.FixesLeft`](../../QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-94190c4e) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
+- [`Space.isCocompact_radical`](19-Space.isCocompact_radical.md#frag-41114191)
+- [`integral_unipotentRadical_eq_zero`](../UnipotentRadical.lean/12-integral_unipotentRadical_eq_zero.md#frag-7164d0ed) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
 
 **Used by:**
 - [`Space.IsForm.norm_le_of_firstMinimum_lt`](27-Space.IsForm.norm_le_of_firstMinimum_lt.md#frag-e981458b)
@@ -65,7 +69,7 @@ a form of type `e` for `V`, that is, a bounded automorphic function fixed by rig
 isotropic subspaces vanish. -/
 theorem Space.IsForm.isCuspidal (hF : V.IsForm e F) (he : IsCuspKernel B e) : V.IsCuspidal F := by
 ```
-<sub>`frag:73581fa7` · L657–662 · uses [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`IsCuspKernel`](../RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`Space.IsCuspidal`](23-Space.IsCuspidal.md#frag-98431921)</sub>
+<sub>`frag:73581fa7` · L657–662 · uses [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsCuspKernel`](../RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`Space.IsCuspidal`](23-Space.IsCuspidal.md#frag-98431921)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +101,7 @@ TODO(agent): one line saying what this block is.
     (Space.adelicCoords_gram_eq_zero (W := V.move g) hX) (Space.adelicCoords_evalInf_ne_zero hX_ne)
     h_fin hF.continuous hT (hF.realConv_eq he.integrable) h_inv 1
 ```
-<sub>`frag:08978fb0` · L664–675 · uses [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.fixesLeft_move`](24-Space.fixesLeft_move.md#frag-7d79a532), [`isFiniteMeasure_quotMeasure_of_cocompact`](../../QuotientMeasure/Basic.lean/32-isFiniteMeasure_quotMeasure_of_cocompact.md#frag-14198ccf), [`adelicCoords_gram_eq_zero`](06-adelicCoords_gram-and-5-more.md#frag-7c90ad01), [`adelicCoords_evalInf_ne_zero`](06-adelicCoords_gram-and-5-more.md#frag-4c869f00)</sub>
+<sub>`frag:08978fb0` · L664–675 · uses [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.fixesLeft_move`](24-Space.fixesLeft_move.md#frag-7d79a532), [`isFiniteMeasure_quotMeasure_of_cocompact`](../../QuotientMeasure/Basic.lean/32-isFiniteMeasure_quotMeasure_of_cocompact.md#frag-14198ccf), [`adelicCoords_gram_eq_zero`](06-adelicCoords_gram-and-5-more.md#frag-7c90ad01), [`adelicCoords_evalInf_ne_zero`](06-adelicCoords_gram-and-5-more.md#frag-4c869f00), [`Subgroup.FixesLeft`](../../QuotientMeasure/Basic.lean/02-Subgroup.IsCocompact-and-5-more.md#frag-94190c4e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

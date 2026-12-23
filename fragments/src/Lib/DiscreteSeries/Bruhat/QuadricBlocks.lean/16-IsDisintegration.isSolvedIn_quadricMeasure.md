@@ -51,8 +51,11 @@ content_hash: e10472b7f446
 - [`planeSumGram`](../../../General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`isDisintegration_quadricMeasure`](../../../General/Measure/QuadricDisintegration.lean/32-isDisintegration_quadricMeasure.md#frag-f0604219) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`measurePreserving_join_coordinates`](15-measurePreserving_join_coordinates.md#frag-6ff076ae)
+- [`IsDisintegration.lintegral_lintegral_comm`](12-IsDisintegration.lintegral_lintegral_comm.md#frag-2be4f942)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_isSolvedIn`](../../../../New/Spanning/Frames/QuadricVolumes.lean/04-exists_isSolvedIn.md#frag-aca344ae) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`groupMeasure_boxSet_le`](../../../../New/Spanning/Frames/StandardLevel.lean/33-groupMeasure_boxSet_le.md#frag-e5f48a67) · `src/New/Spanning/Frames/StandardLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-eaa52072"></a>
@@ -151,7 +154,7 @@ end Place
 
 end New.Floors
 ```
-<sub>`frag:553353fb` · L253–304 · uses [`exists_equiv_comp_inr_eq`](04-exists_equiv_comp_inr_eq.md#frag-a70f190d), [`submatrix_eq_fromBlocks_one_of_orthonormal`](13-submatrix_eq_fromBlocks_one_of_orthonormal.md#frag-9d406124), [`measurePreserving_sumElim_comp_symm`](06-measurePreserving_sumElim_comp_symm.md#frag-4443f258), [`flatChart`](../../../General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-d639825c), [`quadricIndex`](09-quadricIndex.md#frag-6b278f27), [`flatChart_sumElim_comp_symm`](14-flatChart_sumElim_comp_symm.md#frag-2f6adde8), [`quadricMeasure`](../../../General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-145da81f), [`exists_kernel_eq_map`](05-exists_kernel_eq_map.md#frag-56f9c4fe) +5 more</sub>
+<sub>`frag:553353fb` · L253–304 · uses [`exists_equiv_comp_inr_eq`](04-exists_equiv_comp_inr_eq.md#frag-a70f190d), [`submatrix_eq_fromBlocks_one_of_orthonormal`](13-submatrix_eq_fromBlocks_one_of_orthonormal.md#frag-9d406124), [`measurePreserving_sumElim_comp_symm`](06-measurePreserving_sumElim_comp_symm.md#frag-4443f258), [`flatChart`](../../../General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-d639825c), [`quadricIndex`](09-quadricIndex.md#frag-6b278f27), [`flatChart_sumElim_comp_symm`](14-flatChart_sumElim_comp_symm.md#frag-2f6adde8), [`quadricMeasure`](../../../General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-145da81f), [`exists_kernel_eq_map`](05-exists_kernel_eq_map.md#frag-56f9c4fe) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

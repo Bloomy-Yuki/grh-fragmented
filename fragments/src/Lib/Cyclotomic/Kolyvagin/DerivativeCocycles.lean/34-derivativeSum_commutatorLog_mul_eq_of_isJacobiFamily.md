@@ -38,9 +38,9 @@ content_hash: 9fa8cb06d739
 
 **Depends on:**
 - [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2) · `src/Lib/Cyclotomic/Stickelberger.lean`
-- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a)
+- [`ClosurePlace`, `DiscreteUnits`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a)
 - [`commutatorLog`](19-commutatorLog.md#frag-f59639f1)
 - [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`Selmer.nsmul_quot_eq_zero`](../../../General/Algebra/FittingIdealsAndLengths.lean/06-relLength_bot-and-6-more.md#frag-1ccba349) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
@@ -80,7 +80,7 @@ private lemma derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily
         (cyclotomicPowDirichlet l (e + 1) ψ g).val •
           derivativeSum e ψ L I 0 (fun x : QZ ↦ commutatorLog (l ^ n) γ (y x) g') := by
 ```
-<sub>`frag:d776d689` · L812–823 · uses [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`commutatorLog`](19-commutatorLog.md#frag-f59639f1)</sub>
+<sub>`frag:d776d689` · L812–823 · uses [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a), [`commutatorLog`](19-commutatorLog.md#frag-f59639f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +129,7 @@ TODO(agent): one line saying what this block is.
   rw [h_scalar, h_equiv, map_sub, h_shift, h_shift]
   abel
 ```
-<sub>`frag:1bd0b674` · L825–853 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`commutatorLog`](19-commutatorLog.md#frag-f59639f1), [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a), [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`Selmer.nsmul_quot_eq_zero`](../../../General/Algebra/FittingIdealsAndLengths.lean/06-relLength_bot-and-6-more.md#frag-1ccba349), [`cyclotomicCharMod`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`zmod_eq_natCast_val`](../../../ClassField/Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-a86a136e) +7 more</sub>
+<sub>`frag:1bd0b674` · L825–853 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`commutatorLog`](19-commutatorLog.md#frag-f59639f1), [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a), [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`Selmer.nsmul_quot_eq_zero`](../../../General/Algebra/FittingIdealsAndLengths.lean/06-relLength_bot-and-6-more.md#frag-1ccba349), [`cyclotomicCharMod`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

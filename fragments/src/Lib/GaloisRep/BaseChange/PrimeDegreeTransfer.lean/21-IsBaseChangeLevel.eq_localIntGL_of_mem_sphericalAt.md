@@ -39,7 +39,7 @@ content_hash: 9fdab84ac015
 **Depends on:**
 - [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsBaseChangeLevel`](../CongruenceLevelMatching.lean/14-IsBaseChangeLevel.md#frag-54317900) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
 - [`rightStabilizer`](../../../Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51) · `src/Lib/Adelic/Hecke/ClassSums.lean`
@@ -48,8 +48,10 @@ content_hash: 9fdab84ac015
 - [`placesAbove`](../CommutingHeckeFamilies.lean/06-placesAbove.md#frag-8addae60) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
 - [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`mem_levelSpace_formTranslation_iff`](19-mem_levelSpace_formTranslation_iff.md#frag-31e11a2d)
+- [`Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_isTransferLevel`](23-exists_isTransferLevel.md#frag-25ffd2a2)
 <!-- /frag:links -->
 
 <a id="frag-99eb5cee"></a>
@@ -73,7 +75,7 @@ private lemma IsBaseChangeLevel.eq_localIntGL_of_mem_sphericalAt {σ : Gal(E'/E)
   refine hm.eq_localIntGL w hw_unram ?_
   simpa [LE.le, funext_iff] using mem_levelSpace_formTranslation_iff.mp hf
 ```
-<sub>`frag:99eb5cee` · L470–480 · uses [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`IsBaseChangeLevel`](../CongruenceLevelMatching.lean/14-IsBaseChangeLevel.md#frag-54317900), [`rightStabilizer`](../../../Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51), [`IsStepUnramifiedAt`](../CongruenceLevelMatching.lean/12-IsStepUnramifiedAt.md#frag-50051b02), [`sphericalAt`](../../../Weil/Unramified/SplitHecke.lean/04-sphericalAt.md#frag-c4595a11) +3 more</sub>
+<sub>`frag:99eb5cee` · L470–480 · uses [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`IsBaseChangeLevel`](../CongruenceLevelMatching.lean/14-IsBaseChangeLevel.md#frag-54317900), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`rightStabilizer`](../../../Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51), [`IsStepUnramifiedAt`](../CongruenceLevelMatching.lean/12-IsStepUnramifiedAt.md#frag-50051b02) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

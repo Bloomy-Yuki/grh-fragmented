@@ -37,6 +37,7 @@ content_hash: 64be09f1b8c5
 
 **Depends on:**
 - [`𝒮`, `ϱ`, `finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`entireTheta`](../../MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`finiteImage`](../../../General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
@@ -74,7 +75,7 @@ lemma Space.entireTheta_finHeisenbergOp (γ : n → E) (φ : 𝒮 V) :
       map_smul]
   rw [h_smul, V.entireTheta_rho, signedShift_apply, map_neg, semichar_neg]
 ```
-<sub>`frag:5df2862a` · L555–567 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`entireTheta`](../../MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`finiteImage`](../../../General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0), [`signedShift`](18-signedShift.md#frag-076a498f), [`semichar`](../FiniteMultiplier.lean/08-semichar.md#frag-26368a4f), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c) +4 more</sub>
+<sub>`frag:5df2862a` · L555–567 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`entireTheta`](../../MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`finiteImage`](../../../General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0), [`signedShift`](18-signedShift.md#frag-076a498f), [`semichar`](../FiniteMultiplier.lean/08-semichar.md#frag-26368a4f), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,7 +36,7 @@ content_hash: def3411cd7f7
 **Source:** [`src/Lib/LocalGL/Green/TauFunctions.lean` L738–746](../../../../../../src/Lib/LocalGL/Green/TauFunctions.lean#L738-L746) · **File overview:** [TauFunctions.lean](README.md)
 
 **Depends on:**
-- [`greenCuspidal`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-63f4668d) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
+- [`greenCuspidal`, `mulMoebius`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-63f4668d) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`mulMoebius_greenCuspidal_lsmul`](../CuspidalFunctions.lean/18-mulMoebius_greenCuspidal_lsmul.md#frag-c5f22733) · `src/Lib/LocalGL/Green/CuspidalFunctions.lean`
 - [`powerBasisOne`](30-powerBasisOne-and-1-more.md#frag-5afd099d)
@@ -64,7 +64,7 @@ private lemma mulMoebius_greenCuspidal_one_mul (d : ℕ) [NeZero d] (η : K → 
   simp [minpoly.eq_X_sub_C'] at h
   simpa [powerBasisOne, Nat.card_fun, ← Nat.card_congr (generalLinearEquiv ..).1] using h
 ```
-<sub>`frag:dd20eb36` · L738–746 · uses [`greenCuspidal`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-63f4668d), [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc), [`mulMoebius_greenCuspidal_lsmul`](../CuspidalFunctions.lean/18-mulMoebius_greenCuspidal_lsmul.md#frag-c5f22733), [`powerBasisOne`](30-powerBasisOne-and-1-more.md#frag-5afd099d)</sub>
+<sub>`frag:dd20eb36` · L738–746 · uses [`greenCuspidal`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-63f4668d), [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc), [`mulMoebius_greenCuspidal_lsmul`](../CuspidalFunctions.lean/18-mulMoebius_greenCuspidal_lsmul.md#frag-c5f22733), [`powerBasisOne`](30-powerBasisOne-and-1-more.md#frag-5afd099d), [`mulMoebius`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-7d6b01c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

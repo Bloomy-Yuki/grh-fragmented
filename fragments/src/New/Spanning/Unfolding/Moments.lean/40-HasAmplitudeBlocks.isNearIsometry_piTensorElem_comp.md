@@ -39,8 +39,12 @@ content_hash: 9703bfe69b49
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`HasAmplitudeBlocks`](03-HasAmplitudeBlocks.md#frag-5e50768d)
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`ResidueGL`, `Classes`, `BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`IsCentralProj`](../../../../Lib/General/Groups/CharacterTheory.lean/20-IsCentralProj.md#frag-959ae135) · `src/Lib/General/Groups/CharacterTheory.lean`
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsNearIsometry`](../../SecondMoment/FewTranslates.lean/10-IsNearIsometry.md#frag-e8266ab2) · `src/New/Spanning/SecondMoment/FewTranslates.lean`
 - [`piTensorElem`](../../../../Lib/General/Groups/CharacterTheory.lean/22-piTensorElem.md#frag-53c74758) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`isNearIsometry_of_hilbertSchmidtNorm_le`](../../SecondMoment/FewTranslates.lean/11-isNearIsometry_of_hilbertSchmidtNorm_le.md#frag-c3110889) · `src/New/Spanning/SecondMoment/FewTranslates.lean`
@@ -49,6 +53,8 @@ content_hash: 9703bfe69b49
 - [`hilbertSchmidtNorm`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-cfb0da43) · `src/New/Spanning/SecondMoment/FewTranslates.lean`
 - [`HasAmplitudeBlocks.hilbertSchmidtNorm_one_sub_piTensorElem_comp_sq_le`](39-HasAmplitudeBlocks.hilbertSchmidtNorm_one_sub_piTensorElem_c.md#frag-26446017)
 - [`piTensorElem`](../../../../Lib/General/Groups/CharacterTheory.lean/26-piTensorElem.md#frag-b2dd8ff6) · `src/Lib/General/Groups/CharacterTheory.lean`
+- [`IsNearIsometry.proj_comp`](../../SecondMoment/FewTranslates.lean/16-IsNearIsometry.proj_comp.md#frag-5dd4a726) · `src/New/Spanning/SecondMoment/FewTranslates.lean`
+- [`_root_.New.IsCentralProj.isSymmetricProjection`](02-_root_.New.IsCentralProj.isSymmetricProjection.md#frag-48e2bf61)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -87,7 +93,7 @@ theorem HasAmplitudeBlocks.isNearIsometry_piTensorElem_comp [WeilData E]
     (hg_small : ∀ i : Fin 2, ((1 - g i).coeff 1).re ≤ (S.b ^ 8)⁻¹ / 2) :
     IsNearIsometry (ρ.asAlgebraHom (piTensorElem g) ∘ₗ P) (5 * (S.b ^ 4)⁻¹) := by
 ```
-<sub>`frag:e235d8ec` · L1277–1300 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`HasAmplitudeBlocks`](03-HasAmplitudeBlocks.md#frag-5e50768d), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`IsCentralProj`](../../../../Lib/General/Groups/CharacterTheory.lean/20-IsCentralProj.md#frag-959ae135), [`IsNearIsometry`](../../SecondMoment/FewTranslates.lean/10-IsNearIsometry.md#frag-e8266ab2), [`piTensorElem`](../../../../Lib/General/Groups/CharacterTheory.lean/22-piTensorElem.md#frag-53c74758)</sub>
+<sub>`frag:e235d8ec` · L1277–1300 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`HasAmplitudeBlocks`](03-HasAmplitudeBlocks.md#frag-5e50768d), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`IsCentralProj`](../../../../Lib/General/Groups/CharacterTheory.lean/20-IsCentralProj.md#frag-959ae135) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +131,7 @@ end GoodForms
 
 end New.Filling
 ```
-<sub>`frag:dd00240e` · L1302–1319 · uses [`IsNearIsometry`](../../SecondMoment/FewTranslates.lean/10-IsNearIsometry.md#frag-e8266ab2), [`isNearIsometry_of_hilbertSchmidtNorm_le`](../../SecondMoment/FewTranslates.lean/11-isNearIsometry_of_hilbertSchmidtNorm_le.md#frag-c3110889), [`HasAmplitudeBlocks.hilbertSchmidtNorm_sub_one_sq_le`](21-HasAmplitudeBlocks.hilbertSchmidtNorm_sub_one_sq_le.md#frag-534c132b), [`finrank_source_eq_sourceDim`](38-finrank_source_eq_sourceDim.md#frag-dcc84c82), [`hilbertSchmidtNorm`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-cfb0da43), [`piTensorElem`](../../../../Lib/General/Groups/CharacterTheory.lean/22-piTensorElem.md#frag-53c74758), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9) +2 more</sub>
+<sub>`frag:dd00240e` · L1302–1319 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsNearIsometry`](../../SecondMoment/FewTranslates.lean/10-IsNearIsometry.md#frag-e8266ab2), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`isNearIsometry_of_hilbertSchmidtNorm_le`](../../SecondMoment/FewTranslates.lean/11-isNearIsometry_of_hilbertSchmidtNorm_le.md#frag-c3110889), [`HasAmplitudeBlocks.hilbertSchmidtNorm_sub_one_sq_le`](21-HasAmplitudeBlocks.hilbertSchmidtNorm_sub_one_sq_le.md#frag-534c132b), [`finrank_source_eq_sourceDim`](38-finrank_source_eq_sourceDim.md#frag-dcc84c82) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

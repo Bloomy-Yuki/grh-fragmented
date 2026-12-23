@@ -76,7 +76,7 @@ lemma gridParam_add_lowering (τ : D.Φ) (x : D.GridIndex z i j) :
           fun (l, b) ↦ (2 * D.liftWeight (l + 1) τ + (D.t + z.toNat : ℕ) - 1 - 2 * b : ℤ))
         fun (l, b) ↦ (2 * -D.liftWeight (o + l + 1) τ + (D.t - z.toNat : ℕ) - 1 - 2 * b : ℤ) := by
 ```
-<sub>`frag:fe2fcd2b` · L682–693 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`gridParam`](06-gridSigns-and-1-more.md#frag-bf5af8b1), [`gridCentres`](30-gridCentres-and-1-more.md#frag-e15cb84e), [`gridBlocks`](30-gridCentres-and-1-more.md#frag-db103718), [`gridBlockEquiv`](04-gridNumber-and-1-more.md#frag-7aae2ec4), [`targetParameter`](../../../Reduction/Data/LevelAndTwists.lean/10-targetParameter.md#frag-81a1782a), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) +1 more</sub>
+<sub>`frag:fe2fcd2b` · L682–693 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`gridParam`](06-gridSigns-and-1-more.md#frag-bf5af8b1), [`gridCentres`](30-gridCentres-and-1-more.md#frag-e15cb84e), [`gridBlocks`](30-gridCentres-and-1-more.md#frag-db103718), [`gridBlockEquiv`](04-gridNumber-and-1-more.md#frag-7aae2ec4), [`targetParameter`](../../../Reduction/Data/LevelAndTwists.lean/10-targetParameter.md#frag-81a1782a), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

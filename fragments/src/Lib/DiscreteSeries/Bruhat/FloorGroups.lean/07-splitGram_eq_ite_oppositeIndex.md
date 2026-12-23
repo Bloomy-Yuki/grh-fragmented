@@ -37,12 +37,15 @@ content_hash: 1cd6fc079fa1
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean` L133–141](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean#L133-L141) · **File overview:** [FloorGroups.lean](README.md)
 
 **Depends on:**
-- [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.BesselIndex`, `Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorOf`, `oppositeIndex`](02-floorOf-and-1-more.md#frag-ca51c894)
 - [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
+- [`heisenbergElem_mem_intGL`](../BigCell.lean/07-heisenbergElem_mem_intGL.md#frag-5f1e8638) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 - [`weylOn`](08-weylOn.md#frag-80ae30c5)
+- [`New.map_heisenbergElem_finAdele`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/39-New.map_heisenbergElem_finAdele.md#frag-b9cc8e2a) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 <!-- /frag:links -->
 
 <a id="frag-3f3f3394"></a>
@@ -64,7 +67,7 @@ lemma splitGram_eq_ite_oppositeIndex (i j : 𝔰.BesselIndex)
   revert i j
   simp [splitGram, Matrix.one_apply]
 ```
-<sub>`frag:3f3f3394` · L133–141 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`oppositeIndex`](02-floorOf-and-1-more.md#frag-6f2210bf)</sub>
+<sub>`frag:3f3f3394` · L133–141 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`oppositeIndex`](02-floorOf-and-1-more.md#frag-6f2210bf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

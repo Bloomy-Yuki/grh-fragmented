@@ -38,6 +38,8 @@ content_hash: 6e9e495df4d1
 **Depends on:**
 - [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`baseChangeOf`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-7cf0e7fb) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`IdealFamily`](../../TorsionTheories.lean/21-IdealFamily-and-1-more.md#frag-75bdbdb9) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`elementsProj`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`IdealFamily.botLocus`](../../TorsionTheories.lean/23-IdealFamily.whisker-and-2-more.md#frag-ace728f3) · `src/Lib/Cohomology/TorsionTheories.lean`
 
 **Used by:**
@@ -63,7 +65,7 @@ private def botLocusBaseChange (p : X ⟶ reprBy (CommRingCat.of ℤ)) :
     fun {C C'} f x ↦ @I.botLocus.map (Functor.elementsMk _ C x.1)
       (Functor.elementsMk _ C' ((baseChangeOf p (zIsInitial.to (of A))).map f x).1) ⟨f, rfl⟩ ⟨⟩⟩
 ```
-<sub>`frag:02a7eb41` · L1123–1130 · uses [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`baseChangeOf`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-7cf0e7fb), [`IdealFamily.botLocus`](../../TorsionTheories.lean/23-IdealFamily.whisker-and-2-more.md#frag-ace728f3)</sub>
+<sub>`frag:02a7eb41` · L1123–1130 · uses [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`baseChangeOf`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-7cf0e7fb), [`IdealFamily`](../../TorsionTheories.lean/21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`elementsProj`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f), [`IdealFamily.botLocus`](../../TorsionTheories.lean/23-IdealFamily.whisker-and-2-more.md#frag-ace728f3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

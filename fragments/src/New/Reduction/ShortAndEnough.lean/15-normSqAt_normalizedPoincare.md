@@ -39,6 +39,8 @@ $$\lVert\Theta_1(s\mathfrak{p}\varphi)\rVert_\sigma^2=e^{2\log c_B}\,\lVert\Thet
 
 **Depends on:**
 - [`chosenGL`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ramifiedSourceForms`](../../UpperBound/Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`Θ`](../../Determinant/Chain/NormOfChain.lean/05-fragment-and-1-more.md#frag-0af0119b) · `src/New/Determinant/Chain/NormOfChain.lean`
 - [`normalizedPoincare`, `projectedPoincare`](11-seesawConst-and-3-more.md#frag-2e504d55)
@@ -74,7 +76,7 @@ lemma normSqAt_normalizedPoincare (s : D.chosenGL) (φ : D.ramifiedSourceForms) 
   simp only [normalizedPoincare, LinearMap.smul_apply, map_smul, normSqAt, mul_classSum, ← h_norm]
   exact congrArg _ (funext fun g ↦ weylNormSq_comp_smul _ σ _)
 ```
-<sub>`frag:21c8367a` · L253–264 · uses [`chosenGL`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`ramifiedSourceForms`](../../UpperBound/Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7), [`Θ`](../../Determinant/Chain/NormOfChain.lean/05-fragment-and-1-more.md#frag-0af0119b), [`normalizedPoincare`](11-seesawConst-and-3-more.md#frag-2e504d55), [`invGainFactor`](05-gainExponent-and-1-more.md#frag-9591e106), [`projectedPoincare`](11-seesawConst-and-3-more.md#frag-87ddc623), [`invGainFactor_pos`](07-invGainFactor_pos.md#frag-3bbe9a49), [`normSqAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/37-normSqAt.md#frag-76109ed1) +2 more</sub>
+<sub>`frag:21c8367a` · L253–264 · uses [`chosenGL`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ramifiedSourceForms`](../../UpperBound/Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7), [`Θ`](../../Determinant/Chain/NormOfChain.lean/05-fragment-and-1-more.md#frag-0af0119b), [`normalizedPoincare`](11-seesawConst-and-3-more.md#frag-2e504d55), [`invGainFactor`](05-gainExponent-and-1-more.md#frag-9591e106), [`projectedPoincare`](11-seesawConst-and-3-more.md#frag-87ddc623) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

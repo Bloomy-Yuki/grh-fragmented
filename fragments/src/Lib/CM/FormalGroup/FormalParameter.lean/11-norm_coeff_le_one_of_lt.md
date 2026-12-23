@@ -37,6 +37,7 @@ content_hash: cabda1ce79f3
 
 **Depends on:**
 - [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`primeNorm`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`mem_integralSeriesRing_iff_exists_subst_formalParam`, `constantCoeff_formalParam`, `coeff_one_formalParam`](06-constantCoeff_formalParam-and-3-more.md#frag-976cd7ff)
 - [`formalParam`](04-formalParam.md#frag-c7b24b54)
@@ -66,7 +67,7 @@ integral. -/
 lemma norm_coeff_le_one_of_lt {g : ℂ_[p]⟦X⟧} (hg : g ∈ C.integralSeriesRing) {n : ℕ}
     (hn : n < primeNorm d p) : ‖coeff n g‖ ≤ 1 := by
 ```
-<sub>`frag:1534faaf` · L321–325 · uses [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`primeNorm`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208)</sub>
+<sub>`frag:1534faaf` · L321–325 · uses [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`primeNorm`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +104,7 @@ end CMLattice
 
 end New
 ```
-<sub>`frag:516e998d` · L327–343 · uses [`mem_integralSeriesRing_iff_exists_subst_formalParam`](06-constantCoeff_formalParam-and-3-more.md#frag-976cd7ff), [`formalParam`](04-formalParam.md#frag-c7b24b54), [`integralBelow`](../IntegralParameter.lean/26-integralBelow.md#frag-d449dadc), [`primeNorm`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`mem_integralBelow`](../IntegralParameter.lean/27-mem_integralBelow-and-4-more.md#frag-3c955898), [`constantCoeff_formalParam`](06-constantCoeff_formalParam-and-3-more.md#frag-8b0ba9e8), [`coeff_one_formalParam`](06-constantCoeff_formalParam-and-3-more.md#frag-b5d0d580), [`coeff_congruencePart`](../IntegralParameter.lean/22-coeff_congruencePart-and-3-more.md#frag-c56ecf65) +1 more</sub>
+<sub>`frag:516e998d` · L327–343 · uses [`mem_integralSeriesRing_iff_exists_subst_formalParam`](06-constantCoeff_formalParam-and-3-more.md#frag-976cd7ff), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`formalParam`](04-formalParam.md#frag-c7b24b54), [`integralBelow`](../IntegralParameter.lean/26-integralBelow.md#frag-d449dadc), [`primeNorm`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`mem_integralBelow`](../IntegralParameter.lean/27-mem_integralBelow-and-4-more.md#frag-3c955898), [`constantCoeff_formalParam`](06-constantCoeff_formalParam-and-3-more.md#frag-8b0ba9e8), [`coeff_one_formalParam`](06-constantCoeff_formalParam-and-3-more.md#frag-b5d0d580) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

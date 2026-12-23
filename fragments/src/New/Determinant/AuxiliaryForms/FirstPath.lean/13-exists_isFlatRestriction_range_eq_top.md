@@ -39,6 +39,8 @@ content_hash: 13d446476448
 **Depends on:**
 - [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`gridLevelForms`](../PathData.lean/14-levelIndex-and-1-more.md#frag-d20fb086) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a) · `src/New/UpperBound/Objects/Rows.lean`
@@ -52,6 +54,7 @@ content_hash: 13d446476448
 - [`transposedChain`](../PathData.lean/22-transposedChain.md#frag-3664d12a) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`levelSpace_anti`](../../../../Lib/Adelic/Hecke/Basic.lean/14-heckeFun_eq_sum_toFinset-and-2-more.md#frag-0edd7c92) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`levelY_le_chosenLevel`](../../../UpperBound/Objects/Rows.lean/22-levelY_le_chosenLevel.md#frag-a4b85742) · `src/New/UpperBound/Objects/Rows.lean`
+- [`petersson`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 
 **Used by:**
 - [`exists_isPathDatum_first`](16-exists_isPathDatum_first.md#frag-56141574)
@@ -76,7 +79,7 @@ lemma exists_isFlatRestriction_range_eq_top :
       (r : D.gridLevelForms D.m →ₗ[ℂ] D.principalForms (D.spaceY 0)),
       IsFlatRestriction g r ∧ r.range = ⊤ := by
 ```
-<sub>`frag:7d1a4561` · L368–376 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e), [`gridLevelForms`](../PathData.lean/14-levelIndex-and-1-more.md#frag-d20fb086), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`IsFlatRestriction`](11-IsFlatRestriction.md#frag-4fe4c903)</sub>
+<sub>`frag:7d1a4561` · L368–376 · uses [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e), [`gridLevelForms`](../PathData.lean/14-levelIndex-and-1-more.md#frag-d20fb086), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +113,7 @@ TODO(agent): one line saying what this block is.
     hr ⟨φ, hφ⟩ 1 _ (levelSpace_anti (levelY_le_chosenLevel ..) y.2)
   exact h_ne (h_pairing.symm.trans h_orthogonal)
 ```
-<sub>`frag:910988bf` · L378–391 · uses [`exists_forall_diagonalPeriodForm_ne_zero`](10-exists_forall_diagonalPeriodForm_ne_zero.md#frag-87051928), [`exists_isFlatRestriction`](12-exists_isFlatRestriction.md#frag-3867b39c), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`diagonalPeriodForm`](../PathData.lean/46-diagonalPeriodForm.md#frag-5e1232ad), [`conjForm`](../../../../Lib/Weil/Lift.lean/26-formLift-and-2-more.md#frag-cb00a0d0), [`gridKernel_zero_true_eq_star`](../GridFirstColumns.lean/08-gridKernel_zero_true_eq_star.md#frag-11145338), [`transposedChain`](../PathData.lean/22-transposedChain.md#frag-3664d12a), [`levelSpace_anti`](../../../../Lib/Adelic/Hecke/Basic.lean/14-heckeFun_eq_sum_toFinset-and-2-more.md#frag-0edd7c92) +1 more</sub>
+<sub>`frag:910988bf` · L378–391 · uses [`exists_forall_diagonalPeriodForm_ne_zero`](10-exists_forall_diagonalPeriodForm_ne_zero.md#frag-87051928), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`exists_isFlatRestriction`](12-exists_isFlatRestriction.md#frag-3867b39c), [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`diagonalPeriodForm`](../PathData.lean/46-diagonalPeriodForm.md#frag-5e1232ad), [`conjForm`](../../../../Lib/Weil/Lift.lean/26-formLift-and-2-more.md#frag-cb00a0d0), [`gridKernel_zero_true_eq_star`](../GridFirstColumns.lean/08-gridKernel_zero_true_eq_star.md#frag-11145338) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

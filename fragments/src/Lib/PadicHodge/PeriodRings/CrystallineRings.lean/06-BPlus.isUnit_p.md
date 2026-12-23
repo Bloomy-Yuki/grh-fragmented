@@ -40,13 +40,20 @@ content_hash: b4a4de8600b7
 
 **Used by:**
 - [`Bmax.pUnit`](../../Crystalline/Basic.lean/32-Bmax.pUnit.md#frag-0110e56e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`Lift.Chart.exists_wittFq_mul_eq_of_eq_mul`](../../Crystalline/FixedRatios.lean/09-Lift.Chart.exists_wittFq_mul_eq_of_eq_mul.md#frag-e2d8f89a) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
 - [`fontaine_regularity`](../../Crystalline/Regularity.lean/08-fontaine_regularity.md#frag-02571739) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`eq_zero_of_map_ainfToBPlus_eq_zero`](../../Kisin/Bicommutant.lean/12-eq_zero_of_map_ainfToBPlus_eq_zero.md#frag-5ecf385e) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
+- [`smul_extendToBPlus_mem_bicommutant`](../../Kisin/Bicommutant.lean/13-smul_extendToBPlus_mem_bicommutant.md#frag-7b0abd07) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
+- [`exists_bicommutant_mul_p_eq_one`](../../Kisin/Bicommutant.lean/16-exists_bicommutant_mul_p_eq_one.md#frag-8e7fb336) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`adjoinEDivP_le_bicommutant`](../../Kisin/Bicommutant.lean/19-adjoinEDivP_le_bicommutant.md#frag-584acbf1) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`adjoinEDivPClosure_eq_bicommutant`](../../Kisin/Bicommutant.lean/22-adjoinEDivPClosure_eq_bicommutant.md#frag-71f2f3db) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
+- [`exists_bicommutant_mul_phi_E_eq_one`](../../Kisin/Bicommutant.lean/25-exists_bicommutant_mul_phi_E_eq_one.md#frag-5e58bfd3) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`amaxImage.p_pow_mul_mem_of_dvd_mu`](32-amaxImage.p_pow_mul_mem_of_dvd_mu.md#frag-b4b168b7)
 - [`BPlus.dvd_of_thetaBPlus_frobEnd_eq_zero`](35-BPlus.dvd_of_thetaBPlus_frobEnd_eq_zero.md#frag-f98122db)
 - [`BPlus.eq_zero_of_forall_pow_dvd`](37-BPlus.eq_zero_of_forall_pow_dvd.md#frag-929f375a)
 - [`Bmax.exists_frobEnd_sub_eq_and_coe_eq`](../DeRhamPeriods.lean/24-Bmax.exists_frobEnd_sub_eq_and_coe_eq.md#frag-347be1bb) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
+- [`extendedCoord_oneIndex_ev`](../../RadiusLemma.lean/11-extendedCoord_oneIndex_ev.md#frag-ab823ec2) · `src/Lib/PadicHodge/RadiusLemma.lean`
+- [`radius_lemma`](../../RadiusLemma.lean/20-radius_lemma.md#frag-c8c981a9) · `src/Lib/PadicHodge/RadiusLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-50e6e314"></a>

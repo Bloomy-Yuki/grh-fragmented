@@ -38,6 +38,8 @@ content_hash: 430facc3f195
 
 **Depends on:**
 - [`PlaceData`](02-PlaceData.md#frag-bd9f0c39)
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`partialGroupMeasure`, `floorMeasure`](04-floorMeasure-and-9-more.md#frag-cf4bff32)
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorMeasure_ne_zero`](26-floorMeasure_ne_zero.md#frag-4871bbb3)
@@ -66,7 +68,7 @@ Floor a < ϱ is the hyperbolic pair e_a, e*_a, floor ϱ is z, and floor ϱ + 1 h
 vectors. -/
 lemma partialGroupMeasure_ne_zero {F : PlaceData ι T m} : F.partialGroupMeasure l i ≠ 0 := by
 ```
-<sub>`frag:c2d3539d` · L807–811 · uses [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`partialGroupMeasure`](04-floorMeasure-and-9-more.md#frag-cf4bff32)</sub>
+<sub>`frag:c2d3539d` · L807–811 · uses [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`partialGroupMeasure`](04-floorMeasure-and-9-more.md#frag-cf4bff32)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +111,7 @@ TODO(agent): one line saying what this block is.
     refine mul_ne_zero ih ?_
     simp [h_heis, floorMeasure_ne_zero]
 ```
-<sub>`frag:9599f684` · L813–835 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`floorMeasure_ne_zero`](26-floorMeasure_ne_zero.md#frag-4871bbb3), [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357), [`heisenbergMeasure_eq_dirac_one`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/38-measurableSet_floorGroup-and-2-more.md#frag-865ed001), [`mconv_apply_eq_lintegral`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/49-lintegral_mconv_dirac-and-4-more.md#frag-e6ad0dea), [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999), [`partialGroupMeasure`](04-floorMeasure-and-9-more.md#frag-cf4bff32)</sub>
+<sub>`frag:9599f684` · L813–835 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorMeasure_ne_zero`](26-floorMeasure_ne_zero.md#frag-4871bbb3), [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357), [`heisenbergMeasure_eq_dirac_one`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/38-measurableSet_floorGroup-and-2-more.md#frag-865ed001), [`mconv_apply_eq_lintegral`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/49-lintegral_mconv_dirac-and-4-more.md#frag-e6ad0dea), [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

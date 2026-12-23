@@ -37,6 +37,7 @@ content_hash: f0de81a85c1d
 
 **Depends on:**
 - [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791)
+- [`Chart`](05-Chart.md#frag-d6ef49e9)
 - [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1)
 - [`seriesMap_injective`](17-seriesMap_injective.md#frag-8529fd8c)
 
@@ -64,7 +65,7 @@ injective. -/
 def seriesEquiv : (WittFq c.f)⟦X⟧ ≃ₐ[WittFq c.f] c.S :=
   AlgEquiv.ofInjective c.seriesMap c.seriesMap_injective
 ```
-<sub>`frag:321fea95` · L351–354 · uses [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`seriesMap_injective`](17-seriesMap_injective.md#frag-8529fd8c)</sub>
+<sub>`frag:321fea95` · L351–354 · uses [`WittFq`](04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`Chart`](05-Chart.md#frag-d6ef49e9), [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`seriesMap_injective`](17-seriesMap_injective.md#frag-8529fd8c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

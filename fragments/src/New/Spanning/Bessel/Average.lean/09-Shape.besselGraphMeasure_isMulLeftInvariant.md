@@ -38,12 +38,14 @@ content_hash: ce1fa263567f
 
 **Depends on:**
 - [`Shape.besselGraphMeasure`](07-Shape.besselGraphMeasure-and-2-more.md#frag-dd773935)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.besselGraphChart`](06-Shape.besselGraphChart.md#frag-d2ebbc08)
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`Shape.embedH_conj_mem_besselU_iff`](02-Shape.embedH_mem_besselS-and-1-more.md#frag-90979619)
 - [`_root_.New.Shape.besselHaar`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -76,7 +78,7 @@ instance Shape.besselGraphMeasure_isMulLeftInvariant :
     (Measure.measurePreserving_swap.comp (h_skew.comp Measure.measurePreserving_swap)) h_semiconj
     (by fun_prop)).map_eq
 ```
-<sub>`frag:79d9b352` · L118–135 · uses [`Shape.besselGraphMeasure`](07-Shape.besselGraphMeasure-and-2-more.md#frag-dd773935), [`Shape.besselGraphChart`](06-Shape.besselGraphChart.md#frag-d2ebbc08), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`Shape.embedH_conj_mem_besselU_iff`](02-Shape.embedH_mem_besselS-and-1-more.md#frag-90979619), [`_root_.New.Shape.besselHaar`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768)</sub>
+<sub>`frag:79d9b352` · L118–135 · uses [`Shape.besselGraphMeasure`](07-Shape.besselGraphMeasure-and-2-more.md#frag-dd773935), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.besselGraphChart`](06-Shape.besselGraphChart.md#frag-d2ebbc08), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`Shape.embedH_conj_mem_besselU_iff`](02-Shape.embedH_mem_besselS-and-1-more.md#frag-90979619), [`_root_.New.Shape.besselHaar`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

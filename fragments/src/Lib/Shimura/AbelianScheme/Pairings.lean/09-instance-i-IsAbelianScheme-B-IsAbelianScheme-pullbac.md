@@ -38,6 +38,7 @@ content_hash: de9bd9583ed9
 **Depends on:**
 - [`IsAbelianScheme`](../Basic.lean/04-IsAbelianScheme.md#frag-0f66705a) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`isGroupBaseChange_counit`](06-isGroupBaseChange_counit.md#frag-220c984b)
+- [`nsmul_id_comp`](../Basic.lean/16-pullSection_comp-and-3-more.md#frag-c10c460c) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -62,7 +63,7 @@ noncomputable instance [i : IsAbelianScheme B] : IsAbelianScheme (pullback b B) 
       of_isPullback (.of_bot (by simp_rw [w, h.isPullback]) (h.nsmul_id_comp m).symm h.isPullback)
         (i.nsmul_surjective m hm)
 ```
-<sub>`frag:3eae524d` · L195–204 · uses [`IsAbelianScheme`](../Basic.lean/04-IsAbelianScheme.md#frag-0f66705a), [`isGroupBaseChange_counit`](06-isGroupBaseChange_counit.md#frag-220c984b)</sub>
+<sub>`frag:3eae524d` · L195–204 · uses [`IsAbelianScheme`](../Basic.lean/04-IsAbelianScheme.md#frag-0f66705a), [`isGroupBaseChange_counit`](06-isGroupBaseChange_counit.md#frag-220c984b), [`nsmul_id_comp`](../Basic.lean/16-pullSection_comp-and-3-more.md#frag-c10c460c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,8 +36,11 @@ content_hash: 0580b96747e5
 **Source:** [`src/New/Spanning/MainTerm/GlobalSieve.lean` L1009–1012](../../../../../../src/New/Spanning/MainTerm/GlobalSieve.lean#L1009-L1012) · **File overview:** [GlobalSieve.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`GlobalHead`](22-GlobalHead-and-6-more.md#frag-ca9f1c34)
 - [`globalWeight`](43-globalWeight.md#frag-045ebe9b)
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`headWeight`](../SieveSystem.lean/02-dampedPower-and-1-more.md#frag-c3e4e534) · `src/New/Spanning/MainTerm/SieveSystem.lean`
 - [`finHeadWeight`](../../Unfolding/BesselLevelStructure.lean/18-finHeadWeight.md#frag-2f042f1c) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 
@@ -60,7 +63,7 @@ lemma globalWeight_nonneg (i : ℕ) (p : GlobalHead T) : 0 ≤ S.globalWeight T 
   unfold globalWeight headWeight finHeadWeight
   positivity
 ```
-<sub>`frag:dad608a3` · L1009–1012 · uses [`GlobalHead`](22-GlobalHead-and-6-more.md#frag-ca9f1c34), [`globalWeight`](43-globalWeight.md#frag-045ebe9b), [`headWeight`](../SieveSystem.lean/02-dampedPower-and-1-more.md#frag-c3e4e534), [`finHeadWeight`](../../Unfolding/BesselLevelStructure.lean/18-finHeadWeight.md#frag-2f042f1c)</sub>
+<sub>`frag:dad608a3` · L1009–1012 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`GlobalHead`](22-GlobalHead-and-6-more.md#frag-ca9f1c34), [`globalWeight`](43-globalWeight.md#frag-045ebe9b), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`headWeight`](../SieveSystem.lean/02-dampedPower-and-1-more.md#frag-c3e4e534), [`finHeadWeight`](../../Unfolding/BesselLevelStructure.lean/18-finHeadWeight.md#frag-2f042f1c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

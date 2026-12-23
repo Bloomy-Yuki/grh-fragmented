@@ -42,6 +42,8 @@ The product runs over the primes $l\lt x_1$ that do not split in $K$, and $l=N$.
 
 **Depends on:**
 - [`gain`](../../UpperBound/Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-5b3c562a) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`divisibilityError`](02-divisibilityError.md#frag-e9398bc7)
 - [`smallNonsplitPrimes`](../../UpperBound/Size/Estimates.lean/02-smallNonsplitPrimes.md#frag-4d37fcfa) · `src/New/UpperBound/Size/Estimates.lean`
 
@@ -69,7 +71,7 @@ The exponent $g_l$.
 below `x₁` or `l = N`. -/
 def gainExponent (l : ℕ) : ℤ := ⌊D.gain l - D.divisibilityError l⌋
 ```
-<sub>`frag:824f6625` · L93–97 · uses [`gain`](../../UpperBound/Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-5b3c562a), [`divisibilityError`](02-divisibilityError.md#frag-e9398bc7)</sub>
+<sub>`frag:824f6625` · L93–97 · uses [`gain`](../../UpperBound/Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-5b3c562a), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`divisibilityError`](02-divisibilityError.md#frag-e9398bc7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +91,7 @@ The factor $c_B$.
 below `x₁` and the level `N`. -/
 def invGainFactor : ℚ := ∏ l ∈ D.smallNonsplitPrimes ∪ {D.N}, (l : ℚ) ^ (-D.gainExponent l)
 ```
-<sub>`frag:9591e106` · L100–102 · uses [`smallNonsplitPrimes`](../../UpperBound/Size/Estimates.lean/02-smallNonsplitPrimes.md#frag-4d37fcfa), [`gainExponent`](#frag-824f6625)</sub>
+<sub>`frag:9591e106` · L100–102 · uses [`smallNonsplitPrimes`](../../UpperBound/Size/Estimates.lean/02-smallNonsplitPrimes.md#frag-4d37fcfa), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gainExponent`](#frag-824f6625)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

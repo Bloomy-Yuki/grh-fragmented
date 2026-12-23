@@ -42,6 +42,7 @@ content_hash: 7999b12749ee
 - [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`reductionKerInfConj`](05-reductionKerInfConj.md#frag-0cb21b08)
+- [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`mem_reductionKerInfConj_of_mem_inertiaGroup`](07-mem_reductionKerInfConj_of_mem_inertiaGroup.md#frag-a0d31d7f)
 
 **Used by:**
@@ -71,7 +72,7 @@ lemma γ₀_mem_reductionKerInfConj (hp : IsTiedPrimes ℓ S₀ V W N P₀ J x) 
   exact T.mem_reductionKerInfConj_of_mem_inertiaGroup hP₀ hP₀_star hP₀_data.isPlaceOver
     hP₀_data.tame_gen.1
 ```
-<sub>`frag:5cf2e9b1` · L139–150 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d), [`reductionKerInfConj`](05-reductionKerInfConj.md#frag-0cb21b08), [`mem_reductionKerInfConj_of_mem_inertiaGroup`](07-mem_reductionKerInfConj_of_mem_inertiaGroup.md#frag-a0d31d7f)</sub>
+<sub>`frag:5cf2e9b1` · L139–150 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`IsTiedPrimes`](../AuxiliaryPrimes.lean/12-IsTiedPrimes.md#frag-8348508d), [`reductionKerInfConj`](05-reductionKerInfConj.md#frag-0cb21b08), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`mem_reductionKerInfConj_of_mem_inertiaGroup`](07-mem_reductionKerInfConj_of_mem_inertiaGroup.md#frag-a0d31d7f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

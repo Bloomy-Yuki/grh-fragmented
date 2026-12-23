@@ -52,6 +52,7 @@ content_hash: 8fbe86de024a
 - [`targetDim_eq_finrank_goodForms_spaceW`](../../Multiplicities/EqualMultiplicities.lean/16-targetDim_eq_finrank_goodForms_spaceW.md#frag-c23bb9f7) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
 - [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`finrank_principalForms_spaceW`](03-finrank_principalForms_spaceW.md#frag-b9c2e2a3)
+- [`formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
 - [`targetDim_mul_sum_hilbertSchmidtNorm_sq_le`](18-targetDim_mul_sum_hilbertSchmidtNorm_sq_le.md#frag-6deeb352)
@@ -106,7 +107,7 @@ TODO(agent): one line saying what this block is.
 
 end TargetDimension
 ```
-<sub>`frag:48a71e31` · L102–116 · uses [`exists_isHCParam_of_hasGap`](../../../Determinant/AuxiliaryForms/RegularParameters.lean/07-exists_isHCParam_of_hasGap.md#frag-3a01f2e8), [`hasGap_signsY_paramW`](../../../UpperBound/Objects/Rows.lean/25-instance-D.spaceW-D.m-.IsStd-and-1-more.md#frag-21c09565), [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564), [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`besselDegree`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-d3272cd0), [`filling_fits`](../../Unfolding/FillingAdmissible.lean/02-filling_fits.md#frag-4a38336f), [`harish_chandra_degree_and_orbital`](../../../../Lib/DiscreteSeries/Character/FormalDegree.lean/25-harish_chandra_degree_and_orbital.md#frag-21832b82) +10 more</sub>
+<sub>`frag:48a71e31` · L102–116 · uses [`exists_isHCParam_of_hasGap`](../../../Determinant/AuxiliaryForms/RegularParameters.lean/07-exists_isHCParam_of_hasGap.md#frag-3a01f2e8), [`hasGap_signsY_paramW`](../../../UpperBound/Objects/Rows.lean/25-instance-D.spaceW-D.m-.IsStd-and-1-more.md#frag-21c09565), [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564), [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`besselDegree`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-d3272cd0), [`filling_fits`](../../Unfolding/FillingAdmissible.lean/02-filling_fits.md#frag-4a38336f), [`harish_chandra_degree_and_orbital`](../../../../Lib/DiscreteSeries/Character/FormalDegree.lean/25-harish_chandra_degree_and_orbital.md#frag-21832b82) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

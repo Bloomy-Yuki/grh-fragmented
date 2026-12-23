@@ -37,6 +37,8 @@ content_hash: 5b8dcb1f41f1
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`LevelReductionsY`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-4acf30de) · `src/New/UpperBound/Objects/Rows.lean`
 - [`lastResidueLevel`](11-lastResidueLevel.md#frag-3da28ce9)
 - [`levelPlaces`](../Rows.lean/05-levelPlaces.md#frag-13404849) · `src/New/UpperBound/Objects/Rows.lean`
@@ -67,7 +69,7 @@ lemma mem_lastResidueLevel (ϑ : D.TameChar) {g : LevelReductionsY ϑ D.m} :
   simp only [lastResidueLevel, Subgroup.mem_pi, Set.mem_univ, forall_const, Sum.forall,
     Subgroup.mem_bot]
 ```
-<sub>`frag:7dd219dd` · L152–159 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`LevelReductionsY`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-4acf30de), [`lastResidueLevel`](11-lastResidueLevel.md#frag-3da28ce9), [`levelPlaces`](../Rows.lean/05-levelPlaces.md#frag-13404849), [`parabolic`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`New.blockNumber`](02-New.blockNumber.md#frag-2191d953)</sub>
+<sub>`frag:7dd219dd` · L152–159 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LevelReductionsY`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-4acf30de), [`lastResidueLevel`](11-lastResidueLevel.md#frag-3da28ce9), [`levelPlaces`](../Rows.lean/05-levelPlaces.md#frag-13404849), [`parabolic`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`New.blockNumber`](02-New.blockNumber.md#frag-2191d953)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +94,7 @@ lemma eq_one_of_mem_lastResidueLevel (ϑ : D.TameChar) {g : LevelReductionsY ϑ 
     g (Sum.inl x) = 1 :=
   ((mem_lastResidueLevel ϑ).mp hg).left x
 ```
-<sub>`frag:52c70af5` · L162–166 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`LevelReductionsY`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-4acf30de), [`lastResidueLevel`](11-lastResidueLevel.md#frag-3da28ce9), [`levelPlaces`](../Rows.lean/05-levelPlaces.md#frag-13404849), [`mem_lastResidueLevel`](#frag-7dd219dd)</sub>
+<sub>`frag:52c70af5` · L162–166 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LevelReductionsY`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-4acf30de), [`lastResidueLevel`](11-lastResidueLevel.md#frag-3da28ce9), [`levelPlaces`](../Rows.lean/05-levelPlaces.md#frag-13404849), [`mem_lastResidueLevel`](#frag-7dd219dd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

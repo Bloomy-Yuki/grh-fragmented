@@ -42,6 +42,7 @@ content_hash: ad40694cfcbe
 - [`locIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`IsLocalMatching`](../PrimeDegreeTransfer.lean/03-IsLocalMatching.md#frag-d92ba5f9) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`Patching.embedAtSplit`](../../LocalGlobal/LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-7f4e6ebd) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
+- [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`proIwahori`](../../../LocalGL/Iwahori/ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`dominantTorus`](../../../LocalGL/Iwahori/ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`iwahoriDoubleCoset`](../../../LocalGL/Iwahori/ParahoricStructure.lean/31-smoothVectors-and-3-more.md#frag-9a95b5bd) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
@@ -53,6 +54,7 @@ content_hash: ad40694cfcbe
 - [`IsLocalRetraction`](../CommutingHeckeFamilies.lean/16-IsLocalRetraction-and-1-more.md#frag-4448a006) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
 - [`placesAbove`](../CommutingHeckeFamilies.lean/06-placesAbove.md#frag-8addae60) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
 - [`IsStep.exists_gal_ne_one`](../CommutingHeckeFamilies.lean/11-baseChangeGf_mem_stdLevel-and-6-more.md#frag-1409dae5) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
+- [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
 - [`below_comap`](../Defs.lean/12-below_comap.md#frag-dbfc5795) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 - [`galoisGf`, `baseChangeGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-986e42fa) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 - [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -96,7 +98,7 @@ lemma isLocalMatching_proIwahori
       (fun t : dominantTorus ↦ (iwahoriDoubleCoset (localNorm E u ∘ t)).indicator 1)
       fun t : dominantTorus ↦ (iwahoriDoubleCoset t.val).indicator 1 := by
 ```
-<sub>`frag:02f0278d` · L703–714 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`locIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`IsLocalMatching`](../PrimeDegreeTransfer.lean/03-IsLocalMatching.md#frag-d92ba5f9), [`Patching.embedAtSplit`](../../LocalGlobal/LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-7f4e6ebd), [`proIwahori`](../../../LocalGL/Iwahori/ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`dominantTorus`](../../../LocalGL/Iwahori/ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a) +2 more</sub>
+<sub>`frag:02f0278d` · L703–714 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`locIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`IsLocalMatching`](../PrimeDegreeTransfer.lean/03-IsLocalMatching.md#frag-d92ba5f9), [`Patching.embedAtSplit`](../../LocalGlobal/LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-7f4e6ebd), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -169,7 +171,7 @@ TODO(agent): one line saying what this block is.
       isMatchingPairAbove_proIwahori h_unique hμ_loc hw hτ hs hρ_gal (fun _ ↦ rfl) hρ_charpoly
         hρ_baseChange ht⟩
 ```
-<sub>`frag:482253d0` · L716–768 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`reindexGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-4107d7fd), [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`isLocalRetraction_ofSplitPlace`](../CommutingHeckeFamilies.lean/23-isLocalRetraction_ofSplitPlace.md#frag-ef9ed939), [`IsLocalRetraction`](../CommutingHeckeFamilies.lean/16-IsLocalRetraction-and-1-more.md#frag-4448a006), [`Patching.embedAtSplit`](../../LocalGlobal/LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-7f4e6ebd) +22 more</sub>
+<sub>`frag:482253d0` · L716–768 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reindexGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-4107d7fd), [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`isLocalRetraction_ofSplitPlace`](../CommutingHeckeFamilies.lean/23-isLocalRetraction_ofSplitPlace.md#frag-ef9ed939), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) +25 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

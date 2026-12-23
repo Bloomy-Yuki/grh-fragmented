@@ -37,11 +37,15 @@ content_hash: e396a067753e
 
 **Depends on:**
 - [`weilOp`](02-weilOp.md#frag-fe7061a9)
+- [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`weilOp_mul`](09-weilOp_mul.md#frag-3039019b)
+- [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`mem_cocycleRadical`](../FiniteCocycle.lean/14-mem_cocycleRadical.md#frag-0312fbe1) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
 <!-- /frag:links -->
 
 <a id="frag-04241fbd"></a>
@@ -67,7 +71,7 @@ def cocycleRadical (h1 : ∀ g : G, c g 1 = 1) : Subgroup G :=
     mul_mem' {s t} hs ht g := by simpa [hs g, ht _] using (h_cocycle g s t).symm
     inv_mem' {s} hs g := by simpa [hs _, h1] using h_cocycle g s⁻¹ s }
 ```
-<sub>`frag:04241fbd` · L247–259 · uses [`weilOp`](02-weilOp.md#frag-fe7061a9), [`weilOp_mul`](09-weilOp_mul.md#frag-3039019b), [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696)</sub>
+<sub>`frag:04241fbd` · L247–259 · uses [`weilOp`](02-weilOp.md#frag-fe7061a9), [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`weilOp_mul`](09-weilOp_mul.md#frag-3039019b), [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a), [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

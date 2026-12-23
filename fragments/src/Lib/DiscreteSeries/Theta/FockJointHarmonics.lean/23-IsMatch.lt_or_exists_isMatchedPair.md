@@ -37,6 +37,8 @@ content_hash: b4f6c8ce225e
 
 **Depends on:**
 - [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`varSign`, `centredParam`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
@@ -66,7 +68,7 @@ theorem IsMatch.lt_or_exists_isMatchedPair (hm : IsMatch T l l') (r : R) (c : C)
       (∃ d : C, ε' d = ε' c ∧ s * l' d < s * l' c ∧ T.IsMatchedPair l l' r d) ∨
       ∃ a : R, ε a = ε r ∧ s * l r < s * l a ∧ T.IsMatchedPair l l' a c := by
 ```
-<sub>`frag:2526d0ff` · L542–552 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c), [`centredParam`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-5de7a723), [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61)</sub>
+<sub>`frag:2526d0ff` · L542–552 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c), [`centredParam`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-5de7a723), [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +108,7 @@ TODO(agent): one line saying what this block is.
     have block_a : ε a = ε r := mul_left_cancel (mul_right_cancel (sign_ac.trans hs.symm))
     exact .inr (.inr ⟨a, block_a, a_above, hac⟩)
 ```
-<sub>`frag:83abf574` · L554–573 · uses [`centredParam`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-5de7a723), [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61), [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c), [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720)</sub>
+<sub>`frag:83abf574` · L554–573 · uses [`centredParam`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-5de7a723), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61), [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c), [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

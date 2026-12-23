@@ -73,6 +73,11 @@ content_hash: 8f4a63f4e6c3
 - [`IsPotentiallyCrystalline.exists_hodge_basis`](../../BlochKato.lean/06-IsPotentiallyCrystalline.exists_hodge_basis.md#frag-c3e83966) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`crysCocycles.eventually_eq_pow_smul`](../../BlochKato.lean/10-crysCocycles.eventually_eq_pow_smul.md#frag-6fbd4a15) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`nsmul_zmodPowToUnits`](../../BlochKato.lean/15-nsmul_zmodPowToUnits.md#frag-94dc992d) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`crysCocycles.continuous_comp`](../../BlochKato.lean/16-crysCocycles.continuous_comp.md#frag-390fa783) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`IsPotentiallyCrystalline.comp_mem_Z1`](../../BlochKato.lean/17-IsPotentiallyCrystalline.comp_mem_Z1.md#frag-5551865d) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`IsPotentiallyCrystalline.reducedCocycle`](../../BlochKato.lean/18-IsPotentiallyCrystalline.reducedCocycle.md#frag-bc614917) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`IsPotentiallyCrystalline.ker_reducedCocycle`](../../BlochKato.lean/19-IsPotentiallyCrystalline.ker_reducedCocycle.md#frag-c729920a) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`IsPotentiallyCrystalline.holdsCorestrictions`](../../BlochKato.lean/20-IsPotentiallyCrystalline.holdsCorestrictions.md#frag-d8ec10a8) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`crysCocycles.finrank_eq`](../../BlochKato.lean/29-crysCocycles.finrank_eq.md#frag-f460ad4b) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`crysCocycles.fg`](../../BlochKato.lean/30-crysCocycles.fg.md#frag-e08ea1f8) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`IsPotentiallyCrystalline.exists_coboundary_eq_smul`](../../BlochKato.lean/31-IsPotentiallyCrystalline.exists_coboundary_eq_smul.md#frag-3b2f64df) · `src/Lib/PadicHodge/BlochKato.lean`
@@ -89,8 +94,11 @@ content_hash: 8f4a63f4e6c3
 - [`IsPotentiallyCrystalline.exists_hasJumps`](../HodgeTateJumps.lean/14-IsPotentiallyCrystalline.exists_hasJumps.md#frag-6d153f70) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [`jump_eq_of_pairing`](../HodgeTateJumps.lean/20-jump_eq_of_pairing.md#frag-1d2eb0ef) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [commands](../HodgeTateJumps.lean/23-commands.md#frag-16ac6734) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`exists_jump_of_linearIndependent`](../HodgeTateJumps.lean/25-exists_jump_of_linearIndependent.md#frag-19232501) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`exists_jump_of_jointly_injective`](../HodgeTateJumps.lean/26-exists_jump_of_jointly_injective.md#frag-1825299d) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [`IsPotentiallyCrystalline.sum_jump_eq_jump_overZp`](../HodgeTateJumps.lean/30-IsPotentiallyCrystalline.sum_jump_eq_jump_overZp.md#frag-0a3f74bb) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [commands](../Regularity.lean/02-commands.md#frag-55d93894) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`linearFrob_pow`](../Regularity.lean/17-linearFrob_pow.md#frag-90c4df31) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`baseChange_linearFrob`](../Regularity.lean/18-baseChange_linearFrob.md#frag-9243f7e0) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`IsKilledBy.of_jointly_injective`](../Regularity.lean/21-IsKilledBy.of_jointly_injective.md#frag-c61724c4) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`linearFrob_baseChangePairing`](../Regularity.lean/26-linearFrob_baseChangePairing.md#frag-6ccc9c8a) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`

@@ -37,12 +37,15 @@ content_hash: b8f7ff51a631
 
 **Depends on:**
 - [`torsionPoints`, `LatticeForm.sizes`](02-torsionPoints-and-5-more.md#frag-a7d03d66)
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
 - [`hasShiftBound_one_of_ker`](../MultiplicativeNorm.lean/20-hasShiftBound_one_of_ker.md#frag-ef538bee) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`hasShiftBound_of_torsionAction`](../MultiplicativeNorm.lean/22-hasShiftBound_of_torsionAction.md#frag-f210ea4f) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`eventually_hasShiftBound`](../MultiplicativeNorm.lean/23-eventually_hasShiftBound.md#frag-660a181d) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`hasMultiplicativeNorm_of_frequently_hasShiftBound`](../MultiplicativeNorm.lean/24-hasMultiplicativeNorm_of_frequently_hasShiftBound.md#frag-3ad984be) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`LatticeForm.HasShiftBound.of_doubling`](14-LatticeForm.HasShiftBound.of_doubling.md#frag-a4a5ce1c)
+- [`mul_le_iSup_of_hasShiftBound`](17-mul_le_iSup_of_hasShiftBound.md#frag-d3180382)
 - [`LatticeForm.HasShiftBound.of_isPosRiemann_sub`](19-LatticeForm.HasShiftBound.of_isPosRiemann_sub.md#frag-7bf032bd)
 <!-- /frag:links -->
 
@@ -61,7 +64,7 @@ def LatticeForm.HasShiftBound (w : ↥(torsionPoints L)) (C : ℝ≥0) : Prop :=
   ∀ φ ∈ B.sizes v, ∀ y : ↥(torsionPoints L),
     φ y ^ 2 ≤ C * ⨆ x : ↥(torsionPoints L), φ x * φ (x + w)
 ```
-<sub>`frag:e63fb9b8` · L110–114 · uses [`torsionPoints`](02-torsionPoints-and-5-more.md#frag-a7d03d66), [`LatticeForm.sizes`](02-torsionPoints-and-5-more.md#frag-c66c26ef)</sub>
+<sub>`frag:e63fb9b8` · L110–114 · uses [`torsionPoints`](02-torsionPoints-and-5-more.md#frag-a7d03d66), [`LatticeForm.sizes`](02-torsionPoints-and-5-more.md#frag-c66c26ef), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

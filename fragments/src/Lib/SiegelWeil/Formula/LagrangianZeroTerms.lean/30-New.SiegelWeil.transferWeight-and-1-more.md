@@ -104,7 +104,7 @@ def New.SiegelWeil.transferPoint (s : n → ℤˣ) (hw : w.IsSplit)
     (U : Submodule (ResField w) (n → ResField w)) : G E s :=
   (1, ofSplitPlace hw (basicCosetRep U)⁻¹)
 ```
-<sub>`frag:71aead22` · L723–728 · uses [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`basicCosetRep`](../../../Weil/Unramified/HeckeGL.lean/21-basicCosetRep.md#frag-5520d580)</sub>
+<sub>`frag:71aead22` · L723–728 · uses [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ofSplitPlace`](../../../Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`basicCosetRep`](../../../Weil/Unramified/HeckeGL.lean/21-basicCosetRep.md#frag-5520d580)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

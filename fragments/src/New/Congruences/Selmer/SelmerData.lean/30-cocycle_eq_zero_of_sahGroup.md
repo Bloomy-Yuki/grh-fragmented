@@ -38,6 +38,8 @@ content_hash: 40705f78f4d0
 
 **Depends on:**
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c)
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`sahGroup`](22-sahGroup.md#frag-60a48b98)
 - [`cocycle_commutator_γ`](29-cocycle_commutator_.md#frag-1d4a0619)
 - [`commutator_γ_mem`](23-commutator_-_mem-and-2-more.md#frag-2cfcaa58)
@@ -68,7 +70,7 @@ lemma cocycle_eq_zero_of_sahGroup {z : Gal(Ω/E) → n → B}
 
 end Cocycles
 ```
-<sub>`frag:b0c7947f` · L614–624 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`sahGroup`](22-sahGroup.md#frag-60a48b98), [`cocycle_commutator_γ`](29-cocycle_commutator_.md#frag-1d4a0619), [`commutator_γ_mem`](23-commutator_-_mem-and-2-more.md#frag-2cfcaa58), [`isUnit_ζ_sub_one`](06-_ne_top-and-1-more.md#frag-86fb9c79)</sub>
+<sub>`frag:b0c7947f` · L614–624 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`sahGroup`](22-sahGroup.md#frag-60a48b98), [`cocycle_commutator_γ`](29-cocycle_commutator_.md#frag-1d4a0619), [`commutator_γ_mem`](23-commutator_-_mem-and-2-more.md#frag-2cfcaa58), [`isUnit_ζ_sub_one`](06-_ne_top-and-1-more.md#frag-86fb9c79)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

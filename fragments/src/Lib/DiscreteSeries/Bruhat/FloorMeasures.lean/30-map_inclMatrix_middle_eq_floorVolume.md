@@ -39,6 +39,7 @@ content_hash: 24d64d20f6a7
 **Depends on:**
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Shape.MiddleIndex`, `Shape.BesselIndex`, `Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FloorGroups.floorVolume`](24-FloorGroups.floorVolume.md#frag-280ea19e)
 - [`map_inclMatrix_eq_floorVolume`](29-map_inclMatrix_eq_floorVolume.md#frag-050a3cd3)
 
@@ -61,7 +62,7 @@ lemma map_inclMatrix_middle_eq_floorVolume :
       floorVolume 𝔰.top :=
   map_inclMatrix_eq_floorVolume _ (inr_injective.comp inl_injective) (by simp)
 ```
-<sub>`frag:8d82985a` · L619–623 · uses [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`Shape.MiddleIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`FloorGroups.floorVolume`](24-FloorGroups.floorVolume.md#frag-280ea19e), [`Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`map_inclMatrix_eq_floorVolume`](29-map_inclMatrix_eq_floorVolume.md#frag-050a3cd3)</sub>
+<sub>`frag:8d82985a` · L619–623 · uses [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`Shape.MiddleIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`FloorGroups.floorVolume`](24-FloorGroups.floorVolume.md#frag-280ea19e), [`Shape.top`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`map_inclMatrix_eq_floorVolume`](29-map_inclMatrix_eq_floorVolume.md#frag-050a3cd3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

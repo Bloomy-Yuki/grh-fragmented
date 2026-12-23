@@ -37,8 +37,13 @@ content_hash: 2ee4cc010833
 
 **Depends on:**
 - [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`constTermAtStringMap`, `Space.ratParabolic`, `constTerm`](11-Space.ratParabolic-and-4-more.md#frag-ea15db20)
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
 - [`hasDegreeGe_zero_of_mem_besselGroup`](../Grading.lean/30-hasDegreeGe_zero_of_mem_besselGroup.md#frag-f08cd2cb) · `src/Lib/Weil/Periods/Grading.lean`
 - [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
@@ -73,7 +78,7 @@ invariant under the rational points of both Bessel subgroups. -/
 lemma constTermAtStringMap_rat_mul (γ : Y.ratBessel) (δ : Y'.ratBessel) (g : G E ε) (h : G E ε') :
     Y.constTermAtStringMap Y' α f (γ * g) (δ * h) = Y.constTermAtStringMap Y' α f g h := by
 ```
-<sub>`frag:d785f414` · L882–887 · uses [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`constTermAtStringMap`](11-Space.ratParabolic-and-4-more.md#frag-ea15db20)</sub>
+<sub>`frag:d785f414` · L882–887 · uses [`ratBessel`](../Grading.lean/11-ratBessel.md#frag-a9be8114), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`constTermAtStringMap`](11-Space.ratParabolic-and-4-more.md#frag-ea15db20), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +112,7 @@ TODO(agent): one line saying what this block is.
       constTerm_mul_of_mem_ratBessel Y'.gradeOf_stringReversal ⟨hγ_rat, hγ_bessel⟩ δ_parab g h _
     _ = _ := Y.constTerm_congr_rat Y'.gradeOf_stringReversal T' T same_class
 ```
-<sub>`frag:31132dde` · L889–902 · uses [`Space.ratParabolic`](11-Space.ratParabolic-and-4-more.md#frag-8fe972f7), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`hasDegreeGe_zero_of_mem_besselGroup`](../Grading.lean/30-hasDegreeGe_zero_of_mem_besselGroup.md#frag-f08cd2cb), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`stringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`Space.mul_mem_ratMatrices`](10-Space.mul_mem_ratMatrices.md#frag-1c8e86cb), [`nonnegMaps`](../Grading.lean/23-stringReversal-and-4-more.md#frag-1a9d1200) +6 more</sub>
+<sub>`frag:31132dde` · L889–902 · uses [`Space.ratParabolic`](11-Space.ratParabolic-and-4-more.md#frag-8fe972f7), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`hasDegreeGe_zero_of_mem_besselGroup`](../Grading.lean/30-hasDegreeGe_zero_of_mem_besselGroup.md#frag-f08cd2cb), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`stringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,7 +37,9 @@ content_hash: 287505e4e19f
 **Source:** [`src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean` L405–463](../../../../../../src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean#L405-L463) · **File overview:** [MultiplicativeNorm.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`multiplier`, `MulKernel`, `normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-dcac8d20) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`exists_sum_normShift_eq_smul`](13-exists_sum_normShift_eq_smul.md#frag-717f9a24)
 - [`isAppellHumbert`, `out_mem_iff_eq_zero`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
@@ -75,7 +77,7 @@ lemma exists_theta_identity (hd : star c = d)
       ∀ t ∈ B.thetaSpace h.multiplier,
         (∑ z : h.MulKernel d, h.normShift (F d z.out)) (t ∘ F c ∘ (F d).inverse) = μ • t := by
 ```
-<sub>`frag:a4b6a7cc` · L405–416 · uses [`multiplier`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-dcac8d20), [`MulKernel`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-6a4caa9c), [`normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca)</sub>
+<sub>`frag:a4b6a7cc` · L405–416 · uses [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`multiplier`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-dcac8d20), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`MulKernel`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-6a4caa9c), [`normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -141,7 +143,7 @@ TODO(agent): one line saying what this block is.
       ring
     _ = δ ^ 8 := by rw [a_mul_conj, one_pow, mul_one]
 ```
-<sub>`frag:4f7675a6` · L418–463 · uses [`exists_sum_normShift_eq_smul`](13-exists_sum_normShift_eq_smul.md#frag-717f9a24), [`isAppellHumbert`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f), [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`MulKernel`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-6a4caa9c), [`poincareSeries_eq_conj_poincareSeries_star`](15-poincareSeries_eq_conj_poincareSeries_star.md#frag-9a093857), [`card_mulKernel`](../GaussSums.lean/14-card_mulKernel.md#frag-3f9aa9af), [`multiplier`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-dcac8d20), [`isAmpleType`](03-normShift_comm-and-2-more.md#frag-578d184d) +6 more</sub>
+<sub>`frag:4f7675a6` · L418–463 · uses [`exists_sum_normShift_eq_smul`](13-exists_sum_normShift_eq_smul.md#frag-717f9a24), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`isAppellHumbert`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f), [`quotMean`](../../../Adelic/QuotientMeasure/Basic.lean/34-IsContPeriodic-and-4-more.md#frag-24aa6ac4), [`MulKernel`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-6a4caa9c), [`poincareSeries_eq_conj_poincareSeries_star`](15-poincareSeries_eq_conj_poincareSeries_star.md#frag-9a093857), [`card_mulKernel`](../GaussSums.lean/14-card_mulKernel.md#frag-3f9aa9af) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

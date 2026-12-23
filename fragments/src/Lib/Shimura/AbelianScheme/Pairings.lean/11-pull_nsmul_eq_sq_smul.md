@@ -37,6 +37,7 @@ content_hash: 668be1572d15
 
 **Depends on:**
 - [`ParallelogramLaw`](../Basic.lean/12-ParallelogramLaw.md#frag-bba27ab5) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
+- [`Pic`](../../../General/Geometry/LineBundles.lean/41-Pic.md#frag-1d6203b7) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`pull`](../../../General/Geometry/LineBundles.lean/48-pull.md#frag-5bdba080) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`atPoint`, `pairing`](../Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-acd2b02e) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`Pic.ParallelogramLaw.pairing_nsmul_left`](04-Pic.ParallelogramLaw.pairing_nsmul_left.md#frag-497e59fb)
@@ -44,6 +45,7 @@ content_hash: 668be1572d15
 **Used by:**
 - [`exists_hom_of_hasThetaCoords`](../../ArcExtension.lean/21-exists_hom_of_hasThetaCoords.md#frag-d16ddadc) · `src/Lib/Shimura/ArcExtension.lean`
 - [`ThetaObject.isIsogeny_smul_id`](../../HeckeTower/Model.lean/31-ThetaObject.isIsogeny_smul_id.md#frag-ac23d9f8) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`apply_mem_of_forall_apply_sectionLift_mem`](../../IntegralModel/UniversalFamily.lean/08-apply_mem_of_forall_apply_sectionLift_mem.md#frag-5e793292) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 <!-- /frag:links -->
 
 <a id="frag-f3f7f19e"></a>
@@ -61,7 +63,7 @@ multiplication by a natural number `m` is `m² c`. -/
 lemma pull_nsmul_eq_sq_smul (hc : c.ParallelogramLaw) (m : ℕ) :
     Pic.pull (m • 𝟙 A).left c = m ^ 2 • c := by
 ```
-<sub>`frag:f3f7f19e` · L223–227 · uses [`ParallelogramLaw`](../Basic.lean/12-ParallelogramLaw.md#frag-bba27ab5), [`pull`](../../../General/Geometry/LineBundles.lean/48-pull.md#frag-5bdba080)</sub>
+<sub>`frag:f3f7f19e` · L223–227 · uses [`ParallelogramLaw`](../Basic.lean/12-ParallelogramLaw.md#frag-bba27ab5), [`Pic`](../../../General/Geometry/LineBundles.lean/41-Pic.md#frag-1d6203b7), [`pull`](../../../General/Geometry/LineBundles.lean/48-pull.md#frag-5bdba080)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ end Variety
 
 end New
 ```
-<sub>`frag:89a158a9` · L229–244 · uses [`atPoint`](../Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-acd2b02e), [`pairing`](../Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc), [`Pic.ParallelogramLaw.pairing_nsmul_left`](04-Pic.ParallelogramLaw.pairing_nsmul_left.md#frag-497e59fb)</sub>
+<sub>`frag:89a158a9` · L229–244 · uses [`atPoint`](../Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-acd2b02e), [`Pic`](../../../General/Geometry/LineBundles.lean/41-Pic.md#frag-1d6203b7), [`pairing`](../Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-924e37dc), [`Pic.ParallelogramLaw.pairing_nsmul_left`](04-Pic.ParallelogramLaw.pairing_nsmul_left.md#frag-497e59fb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

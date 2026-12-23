@@ -39,13 +39,18 @@ content_hash: 8146bac64ea9
 **Depends on:**
 - [`IsOrthogonalBelow`, `CongrBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa)
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorOf_level_cases`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/04-floorOf_level_cases-and-2-more.md#frag-fac7bdd5) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`unipotentBelow_mulVec_apply`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/40-unipotentBelow_mulVec_apply.md#frag-7d7709b3) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
+- [`congrBelow_sub_one_mulVec`](../Correlations.lean/15-congrBelow_sub_one_mulVec.md#frag-fa577154) · `src/New/Spanning/Frames/Correlations.lean`
+- [`stableProducts_unipotentBelow_mul`](../Depth.lean/05-stableProducts_unipotentBelow_mul.md#frag-63ea002a) · `src/New/Spanning/Frames/Depth.lean`
+- [`gaugesDifferLe_last_quotient_of_close`](../Depth.lean/31-gaugesDifferLe_last_quotient_of_close.md#frag-ff66040d) · `src/New/Spanning/Frames/Depth.lean`
 - [`congrBelow_sectionPoint_orbitPoint`](../QuadricVolumes.lean/20-congrBelow_sectionPoint_orbitPoint.md#frag-f76b9e38) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`hasMatrixSize_inv_of_mem_unipotentBelow`](../TwoGauges.lean/11-hasMatrixSize_inv_of_mem_unipotentBelow.md#frag-e3af8ba4) · `src/New/Spanning/Frames/TwoGauges.lean`
 <!-- /frag:links -->
 
 <a id="frag-fe3d60d3"></a>
@@ -66,7 +71,7 @@ lemma IsOrthogonalBelow.congrBelow_mulVec (hω : IsOrthogonalBelow l ω) (hu : u
   have hk_kept : l ≤ floorOf k ∨ 𝔰.ϱ < level k := by grind [floorOf_level_cases k]
   exact unipotentBelow_mulVec_apply hu hω k hk_kept
 ```
-<sub>`frag:fe3d60d3` · L310–317 · uses [`IsOrthogonalBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa), [`CongrBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`floorOf_level_cases`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/04-floorOf_level_cases-and-2-more.md#frag-fac7bdd5), [`unipotentBelow_mulVec_apply`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/40-unipotentBelow_mulVec_apply.md#frag-7d7709b3)</sub>
+<sub>`frag:fe3d60d3` · L310–317 · uses [`IsOrthogonalBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`CongrBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b), [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`floorOf_level_cases`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/04-floorOf_level_cases-and-2-more.md#frag-fac7bdd5), [`unipotentBelow_mulVec_apply`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/40-unipotentBelow_mulVec_apply.md#frag-7d7709b3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

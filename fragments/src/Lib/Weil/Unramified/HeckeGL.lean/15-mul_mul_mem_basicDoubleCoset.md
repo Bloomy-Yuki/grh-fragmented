@@ -36,8 +36,9 @@ content_hash: e6895c21b3af
 **Source:** [`src/Lib/Weil/Unramified/HeckeGL.lean` L283–292](../../../../../../src/Lib/Weil/Unramified/HeckeGL.lean#L283-L292) · **File overview:** [HeckeGL.lean](README.md)
 
 **Depends on:**
-- [`basicDoubleCoset`, `localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`basicDoubleCoset`, `localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`New.v_matrix_mul_le`](../../../General/LinearAlgebra/HermiteForm.lean/09-New.v_matrix_mul_le.md#frag-5f60e1f1) · `src/Lib/General/LinearAlgebra/HermiteForm.lean`
 - [`New.mem_intGL_iff_det`](../../../General/LinearAlgebra/HermiteForm.lean/10-New.mem_intGL_iff_det.md#frag-0974f838) · `src/Lib/General/LinearAlgebra/HermiteForm.lean`
 
@@ -67,7 +68,7 @@ lemma mul_mul_mem_basicDoubleCoset (hg : g ∈ basicDoubleCoset n w j) {k k' : G
   -- The determinants of `k` and `k'` have valuation `1`.
   simp [(mem_intGL_iff_det.mp hk).right, (mem_intGL_iff_det.mp hk').right, hg_det]
 ```
-<sub>`frag:fb05d67d` · L283–292 · uses [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`New.v_matrix_mul_le`](../../../General/LinearAlgebra/HermiteForm.lean/09-New.v_matrix_mul_le.md#frag-5f60e1f1), [`New.mem_intGL_iff_det`](../../../General/LinearAlgebra/HermiteForm.lean/10-New.mem_intGL_iff_det.md#frag-0974f838)</sub>
+<sub>`frag:fb05d67d` · L283–292 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`New.v_matrix_mul_le`](../../../General/LinearAlgebra/HermiteForm.lean/09-New.v_matrix_mul_le.md#frag-5f60e1f1), [`New.mem_intGL_iff_det`](../../../General/LinearAlgebra/HermiteForm.lean/10-New.mem_intGL_iff_det.md#frag-0974f838)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

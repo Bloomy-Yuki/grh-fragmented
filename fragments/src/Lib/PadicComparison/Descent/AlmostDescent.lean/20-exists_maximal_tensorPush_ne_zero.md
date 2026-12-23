@@ -37,7 +37,12 @@ content_hash: cf63e10e408a
 **Source:** [`src/Lib/PadicComparison/Descent/AlmostDescent.lean` L513–541](../../../../../../src/Lib/PadicComparison/Descent/AlmostDescent.lean#L513-L541) · **File overview:** [AlmostDescent.lean](README.md)
 
 **Depends on:**
+- [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`relFreeAbOfHom`](16-relFreeAbOfHom.md#frag-a60fdcda)
 - [`PerfectAlg`](../../../General/Algebra/PerfectAlgebras.lean/03-PerfectAlg-and-3-more.md#frag-3be37a01) · `src/Lib/General/Algebra/PerfectAlgebras.lean`
+- [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`perfectAlmostCoeff`](18-instance-priority-and-2-more.md#frag-3b6121a8)
+- [`tensorWith`](../TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`tensorPush`](10-tensorPush.md#frag-848bdd72)
 - [`exists_tensorPush_ne_zero_of_isChain`](19-exists_tensorPush_ne_zero_of_isChain.md#frag-b9816f77)
 - [`tensorPush_apply`, `tensorCoeffMap_id`](13-tensorCoeffMap_comp-and-3-more.md#frag-154a4995)
@@ -69,7 +74,7 @@ lemma exists_maximal_tensorPush_ne_zero (hz : z ≠ 0) :
             tensorPush ψ.toLinearMap z ≠ 0 ∧ s = fun x y : a.obj ↦ ψ x ∣ ψ y)
         m := by
 ```
-<sub>`frag:f3d59549` · L513–524 · uses [`PerfectAlg`](../../../General/Algebra/PerfectAlgebras.lean/03-PerfectAlg-and-3-more.md#frag-3be37a01), [`tensorPush`](10-tensorPush.md#frag-848bdd72)</sub>
+<sub>`frag:f3d59549` · L513–524 · uses [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`relFreeAbOfHom`](16-relFreeAbOfHom.md#frag-a60fdcda), [`PerfectAlg`](../../../General/Algebra/PerfectAlgebras.lean/03-PerfectAlg-and-3-more.md#frag-3be37a01), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`perfectAlmostCoeff`](18-instance-priority-and-2-more.md#frag-3b6121a8), [`tensorWith`](../TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`tensorPush`](10-tensorPush.md#frag-848bdd72)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +110,7 @@ TODO(agent): one line saying what this block is.
     zorn_le_nonempty₀ good h_chain _ ⟨a, AlgHom.id S a.obj, h_id.trans_ne hz, rfl⟩
   exact ⟨m, h_max⟩
 ```
-<sub>`frag:30d0b8ea` · L526–541 · uses [`PerfectAlg`](../../../General/Algebra/PerfectAlgebras.lean/03-PerfectAlg-and-3-more.md#frag-3be37a01), [`tensorPush`](10-tensorPush.md#frag-848bdd72), [`exists_tensorPush_ne_zero_of_isChain`](19-exists_tensorPush_ne_zero_of_isChain.md#frag-b9816f77), [`tensorPush_apply`](13-tensorCoeffMap_comp-and-3-more.md#frag-154a4995), [`tensorCoeffMap_id`](13-tensorCoeffMap_comp-and-3-more.md#frag-b0403ce7), [`coeffMap_id`](11-coeffMap_comp-and-1-more.md#frag-8b660c37)</sub>
+<sub>`frag:30d0b8ea` · L526–541 · uses [`PerfectAlg`](../../../General/Algebra/PerfectAlgebras.lean/03-PerfectAlg-and-3-more.md#frag-3be37a01), [`tensorPush`](10-tensorPush.md#frag-848bdd72), [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`relFreeAbOfHom`](16-relFreeAbOfHom.md#frag-a60fdcda), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`perfectAlmostCoeff`](18-instance-priority-and-2-more.md#frag-3b6121a8), [`tensorWith`](../TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`exists_tensorPush_ne_zero_of_isChain`](19-exists_tensorPush_ne_zero_of_isChain.md#frag-b9816f77) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

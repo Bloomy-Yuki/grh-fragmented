@@ -38,7 +38,12 @@ content_hash: 2bac1b371aad
 
 **Depends on:**
 - [`ThetaObject.TorusModel`](../../Uniformisation/TorusModel.lean/02-ThetaObject.TorusModel.md#frag-8b62c300) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaObject`, `groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`_root_.New.ThetaTori.PeriodMap`](../../ThetaModuli/PELThetaTori.lean/13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`lineBundle`](../../ThetaModuli/ThetaFamilyRigidity.lean/06-lineBundle.md#frag-37052a5c) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`atGeneric`](../../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`pullSections`](../../ThetaGroup.lean/07-pullSections.md#frag-adb85bcd) · `src/Lib/Shimura/ThetaGroup.lean`
@@ -47,6 +52,7 @@ content_hash: 2bac1b371aad
 - [`New.IsSeparatingFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-87297b4b) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
 - [`isSeparatingFamily_atGeneric_of_surjective`](../../ArcExtension.lean/03-isSeparatingFamily_atGeneric_of_surjective.md#frag-5cf8c1e4) · `src/Lib/Shimura/ArcExtension.lean`
 - [`H0_ext`](../../ThetaGroup.lean/05-H0_ext.md#frag-108ec4b9) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`pointFn_ext`](../../../General/Geometry/DenseComplexPoints.lean/06-pointFn_ext.md#frag-12fc77cc) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
 - [`H0_smul`](../../ThetaGroup.lean/06-H0_smul-and-1-more.md#frag-4ad33df7) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`ValuativeArc`](../../Uniformisation/HolomorphicFamilies.lean/02-ValuativeArc.md#frag-b89c4b85) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 
@@ -80,7 +86,7 @@ lemma New.ThetaObject.TorusModel.pullSections_eq_smul_of_theta (a : y.TorusModel
     (pullSections (RingHom.id O) (by simp) rfl :
       y.lineBundle.H0 O →ₗ[O] (y.lineBundle.pull (c • 𝟙 y.groupScheme).left).H0 O) w = β • ω := by
 ```
-<sub>`frag:051dfb6b` · L222–237 · uses [`ThetaObject.TorusModel`](../../Uniformisation/TorusModel.lean/02-ThetaObject.TorusModel.md#frag-8b62c300), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`lineBundle`](../../ThetaModuli/ThetaFamilyRigidity.lean/06-lineBundle.md#frag-37052a5c), [`atGeneric`](../../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`pullSections`](../../ThetaGroup.lean/07-pullSections.md#frag-adb85bcd)</sub>
+<sub>`frag:051dfb6b` · L222–237 · uses [`ThetaObject.TorusModel`](../../Uniformisation/TorusModel.lean/02-ThetaObject.TorusModel.md#frag-8b62c300), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`_root_.New.ThetaTori.PeriodMap`](../../ThetaModuli/PELThetaTori.lean/13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +126,7 @@ TODO(agent): one line saying what this block is.
     _ = (β • ω).val i (CommRingCat.of ℂ) (atGeneric v z) := by
         simp [H0_smul, atGeneric, ValuativeArc.genericPt_eq]
 ```
-<sub>`frag:30b7a78e` · L239–258 · uses [`HasThetaCoords`](../../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582), [`atGeneric`](../../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`lineBundle`](../../ThetaModuli/ThetaFamilyRigidity.lean/06-lineBundle.md#frag-37052a5c), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`atGeneric_comp_nsmul`](03-atGeneric_comp_nsmul.md#frag-6a167a1c), [`New.IsSeparatingFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-87297b4b), [`isSeparatingFamily_atGeneric_of_surjective`](../../ArcExtension.lean/03-isSeparatingFamily_atGeneric_of_surjective.md#frag-5cf8c1e4), [`H0_ext`](../../ThetaGroup.lean/05-H0_ext.md#frag-108ec4b9) +3 more</sub>
+<sub>`frag:30b7a78e` · L239–258 · uses [`HasThetaCoords`](../../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582), [`atGeneric`](../../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`lineBundle`](../../ThetaModuli/ThetaFamilyRigidity.lean/06-lineBundle.md#frag-37052a5c), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`_root_.New.ThetaTori.PeriodMap`](../../ThetaModuli/PELThetaTori.lean/13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

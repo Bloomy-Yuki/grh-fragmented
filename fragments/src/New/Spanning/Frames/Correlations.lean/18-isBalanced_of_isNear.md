@@ -37,12 +37,17 @@ content_hash: 08ec0ba1c6f6
 
 **Depends on:**
 - [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658) · `src/New/Spanning/Frames/Levels.lean`
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Gauge`](05-Gauge.md#frag-cc8dcc5e)
 - [`IsOrthogonalBelow`, `CongrBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa) · `src/New/Spanning/Frames/Lengths.lean`
 - [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`isOrthogonalBelow_single_eStar`](14-isOrthogonalBelow_single_eStar.md#frag-b7e430b1)
 - [`mem_partialUnitriangularGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-60ef0879) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`partialUnitriangularGroup_mulVec_eStar`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/42-partialUnitriangularGroup_mulVec_eStar.md#frag-67f27ecc) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
+- [`IsOrthogonalBelow.mulVec`](../Lengths.lean/08-le_level_eStar-and-9-more.md#frag-4f9f6a32) · `src/New/Spanning/Frames/Lengths.lean`
 
 **Used by:**
 - [`hasMatrixSize_sub_one_of_forall_stableProducts`](../Depth.lean/32-hasMatrixSize_sub_one_of_forall_stableProducts.md#frag-15a8d767) · `src/New/Spanning/Frames/Depth.lean`
@@ -62,7 +67,7 @@ a < j is balanced at g for the gauge `Γ` of `F` with exponent 5: some lift of e
 e_a are moved by g⁻¹ to vectors of size 5. -/
 lemma isBalanced_of_isNear (h_near : F.IsNear j g) (ha : a < j) : Γ.IsBalanced g a 5 := by
 ```
-<sub>`frag:5550e869` · L406–409 · uses [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658)</sub>
+<sub>`frag:5550e869` · L406–409 · uses [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Gauge`](05-Gauge.md#frag-cc8dcc5e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +104,7 @@ TODO(agent): one line saying what this block is.
     simpa using partialUnitriangularGroup_mulVec_eStar (inv_mem hξ) ha h_orth
   exact ⟨⟨_, h_lift, h_col (inl a)⟩, _, h_orth.mulVec (inv_mem hξ) ha.le, h_dual, h_col (eStar a)⟩
 ```
-<sub>`frag:32fccd8a` · L411–427 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsOrthogonalBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`isOrthogonalBelow_single_eStar`](14-isOrthogonalBelow_single_eStar.md#frag-b7e430b1), [`CongrBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b), [`mem_partialUnitriangularGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-60ef0879), [`partialUnitriangularGroup_mulVec_eStar`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/42-partialUnitriangularGroup_mulVec_eStar.md#frag-67f27ecc)</sub>
+<sub>`frag:32fccd8a` · L411–427 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Gauge`](05-Gauge.md#frag-cc8dcc5e), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsOrthogonalBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

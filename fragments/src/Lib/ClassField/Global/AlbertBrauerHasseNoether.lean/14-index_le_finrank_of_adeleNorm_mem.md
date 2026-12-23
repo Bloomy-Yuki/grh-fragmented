@@ -39,6 +39,8 @@ content_hash: 4bed2bb87747
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`finiteIndex_idele_subgroup_of_isOpen`](../../Places/Ideles.lean/16-finiteIndex_idele_subgroup_of_isOpen.md#frag-f5ba8211) · `src/Lib/ClassField/Places/Ideles.lean`
+- [`IsTotallyPositive`](../../Places/Ideles.lean/09-IsTotallyPositive.md#frag-77c50120) · `src/Lib/ClassField/Places/Ideles.lean`
+- [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`index_re_le_sum_of_hasPrimeDensity`](12-index_re_le_sum_of_hasPrimeDensity.md#frag-16d758fc)
 - [`hasPrimeDensity_addChar_uniformizer_of_adeleNorm_mem`](13-hasPrimeDensity_addChar_uniformizer_of_adeleNorm_mem.md#frag-96b20d10)
 
@@ -66,7 +68,7 @@ private lemma index_le_finrank_of_adeleNorm_mem
   simpa using index_re_le_sum_of_hasPrimeDensity L hW_open h_norm _
     (hasPrimeDensity_addChar_uniformizer_of_adeleNorm_mem L hW_open hW_pos h_norm)
 ```
-<sub>`frag:0f25cdc5` · L335–343 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a), [`finiteIndex_idele_subgroup_of_isOpen`](../../Places/Ideles.lean/16-finiteIndex_idele_subgroup_of_isOpen.md#frag-f5ba8211), [`index_re_le_sum_of_hasPrimeDensity`](12-index_re_le_sum_of_hasPrimeDensity.md#frag-16d758fc), [`hasPrimeDensity_addChar_uniformizer_of_adeleNorm_mem`](13-hasPrimeDensity_addChar_uniformizer_of_adeleNorm_mem.md#frag-96b20d10)</sub>
+<sub>`frag:0f25cdc5` · L335–343 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a), [`finiteIndex_idele_subgroup_of_isOpen`](../../Places/Ideles.lean/16-finiteIndex_idele_subgroup_of_isOpen.md#frag-f5ba8211), [`IsTotallyPositive`](../../Places/Ideles.lean/09-IsTotallyPositive.md#frag-77c50120), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`index_re_le_sum_of_hasPrimeDensity`](12-index_re_le_sum_of_hasPrimeDensity.md#frag-16d758fc), [`hasPrimeDensity_addChar_uniformizer_of_adeleNorm_mem`](13-hasPrimeDensity_addChar_uniformizer_of_adeleNorm_mem.md#frag-96b20d10)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

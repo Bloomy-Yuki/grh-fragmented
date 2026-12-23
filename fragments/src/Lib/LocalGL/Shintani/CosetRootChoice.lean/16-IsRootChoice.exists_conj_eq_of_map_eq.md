@@ -40,7 +40,8 @@ content_hash: 7e02b23d856c
 - [`IsRootChoice`](03-IsRootChoice.md#frag-409a52a0)
 - [`IsRootChoice.bijective_conjRoot`](15-IsRootChoice.bijective_conjRoot.md#frag-ddeb0444)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsRootChoice.descendsOnCoset_comp`](19-IsRootChoice.descendsOnCoset_comp.md#frag-1df4d4e4)
 <!-- /frag:links -->
 
 <a id="frag-b85a7386"></a>

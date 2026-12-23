@@ -41,8 +41,11 @@ content_hash: 8da04f261414
 **Source:** [`src/New/Determinant/AuxiliaryForms/Turns.lean` L687–718](../../../../../../src/New/Determinant/AuxiliaryForms/Turns.lean#L687-L718) · **File overview:** [Turns.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`squarePair`](23-squarePair.md#frag-611c0c83)
 - [`chiMLocal_zpow_ne_one_iff_isChosen`](../../../UpperBound/Objects/LiftChains.lean/33-chiMLocal_zpow_ne_one_iff_isChosen.md#frag-77e658e6) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`CriticalPair.IsRamified`](../../Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-5b128f09) · `src/New/Determinant/Twist/FitTwists.lean`
 - [`IsRamifiedRatio`](../../Chain/Moduli.lean/13-IsRamifiedRatio.md#frag-3fe065e2) · `src/New/Determinant/Chain/Moduli.lean`
 - [`turnRatio`](22-turnRatio.md#frag-9fca7f7c)
 - [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31) · `src/New/UpperBound/Objects/Parameters.lean`
@@ -52,6 +55,7 @@ content_hash: 8da04f261414
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`Modulus.charOfTamePart`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/18-Modulus.charOfTamePart.md#frag-9ef1e76d) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 
 **Used by:**
 - [`exists_squareLaw_grid_hasAbsUpToNormPower`](28-exists_squareLaw_grid_hasAbsUpToNormPower.md#frag-2502717f)
@@ -74,7 +78,7 @@ exactly at the chosen places. -/
 lemma isRamified_squarePair (ha : a < D.m) (hb : b < D.m) : (squarePair ha hb).IsRamified :=
   D.chiMLocal_zpow_ne_one_iff_isChosen (a + 1 + (b + 1)) (by omega) (by omega)
 ```
-<sub>`frag:576618fc` · L687–690 · uses [`squarePair`](23-squarePair.md#frag-611c0c83), [`chiMLocal_zpow_ne_one_iff_isChosen`](../../../UpperBound/Objects/LiftChains.lean/33-chiMLocal_zpow_ne_one_iff_isChosen.md#frag-77e658e6)</sub>
+<sub>`frag:576618fc` · L687–690 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`squarePair`](23-squarePair.md#frag-611c0c83), [`chiMLocal_zpow_ne_one_iff_isChosen`](../../../UpperBound/Objects/LiftChains.lean/33-chiMLocal_zpow_ne_one_iff_isChosen.md#frag-77e658e6), [`CriticalPair.IsRamified`](../../Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-5b128f09)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +103,7 @@ lemma isRamifiedRatio_turnRatio {i j : ℕ} (hi : i < D.m) (hj : j < D.m) :
     D.IsRamifiedRatio (D.turnRatio i j) :=
   ⟨squarePair hi hj, ⟨j + 1, by omega, by omega⟩, isRamified_squarePair hi hj, fun _ ↦ rfl⟩
 ```
-<sub>`frag:39bb692a` · L693–697 · uses [`IsRamifiedRatio`](../../Chain/Moduli.lean/13-IsRamifiedRatio.md#frag-3fe065e2), [`turnRatio`](22-turnRatio.md#frag-9fca7f7c), [`squarePair`](23-squarePair.md#frag-611c0c83), [`isRamified_squarePair`](#frag-576618fc)</sub>
+<sub>`frag:39bb692a` · L693–697 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsRamifiedRatio`](../../Chain/Moduli.lean/13-IsRamifiedRatio.md#frag-3fe065e2), [`turnRatio`](22-turnRatio.md#frag-9fca7f7c), [`squarePair`](23-squarePair.md#frag-611c0c83), [`isRamified_squarePair`](#frag-576618fc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +126,7 @@ lemma isRamifiedRatio_turnRatio_of_mem (s : ℕ × ℕ)
     (hs : s ∈ Finset.range D.m ×ˢ Finset.range D.m) : D.IsRamifiedRatio (D.turnRatio s.1 s.2) :=
   isRamifiedRatio_turnRatio (by grind) (by grind)
 ```
-<sub>`frag:c015ae2d` · L700–702 · uses [`IsRamifiedRatio`](../../Chain/Moduli.lean/13-IsRamifiedRatio.md#frag-3fe065e2), [`turnRatio`](22-turnRatio.md#frag-9fca7f7c), [`isRamifiedRatio_turnRatio`](#frag-39bb692a)</sub>
+<sub>`frag:c015ae2d` · L700–702 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsRamifiedRatio`](../../Chain/Moduli.lean/13-IsRamifiedRatio.md#frag-3fe065e2), [`turnRatio`](22-turnRatio.md#frag-9fca7f7c), [`isRamifiedRatio_turnRatio`](#frag-39bb692a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -147,7 +151,7 @@ lemma card_gridIndex_square (z : Bool) (a b : ℕ) :
       card (D.GridIndex z a (b + 1) ⊕ D.GridIndex z (a + 1) b) := by
   cases z <;> simp [card_gridIndex] <;> grind
 ```
-<sub>`frag:1730dc04` · L705–709 · uses [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`card_gridIndex`](../../../UpperBound/Objects/Parameters.lean/11-card_gridIndex-and-1-more.md#frag-0956a170)</sub>
+<sub>`frag:1730dc04` · L705–709 · uses [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`card_gridIndex`](../../../UpperBound/Objects/Parameters.lean/11-card_gridIndex-and-1-more.md#frag-0956a170)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -174,7 +178,7 @@ lemma charOfTamePart_gridModulus_mul {ϑ : D.MFoldTwist}
   ext
   apply finprod_mul_distrib <;> toFinite_tac
 ```
-<sub>`frag:8ecde0ee` · L712–718 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be)</sub>
+<sub>`frag:8ecde0ee` · L712–718 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`Modulus.charOfTamePart`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/18-Modulus.charOfTamePart.md#frag-9ef1e76d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

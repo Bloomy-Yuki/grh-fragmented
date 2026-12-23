@@ -133,7 +133,7 @@ TODO(agent): one line saying what this block is.
 lemma ofSplitPlace_mem_supportedOn :
     ofSplitPlace hw g ∈ supportedOn n ({w} : Set (FinPlace E)) := by aesop
 ```
-<sub>`frag:22391ddb` · L290–292 · uses [`ofSplitPlace`](../Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`Gf.supportedOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
+<sub>`frag:22391ddb` · L290–292 · uses [`ofSplitPlace`](../Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`Gf.supportedOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -161,7 +161,7 @@ lemma range_ofSplitPlace : (ofSplitPlace hw).range = supportedOn n ({w} : Set (F
   -- an element supported on `w` and its conjugate is determined by its component at `w`
   exact eq_of_supportedOn (ofSplitPlace_mem_supportedOn hw (k.atPlace w)) hk (by simp)
 ```
-<sub>`frag:088f9904` · L295–302 · uses [`ofSplitPlace`](../Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`Gf.supportedOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.eq_of_supportedOn`](09-Gf.eq_of_supportedOn.md#frag-47253793), [`ofSplitPlace_mem_supportedOn`](#frag-22391ddb)</sub>
+<sub>`frag:088f9904` · L295–302 · uses [`ofSplitPlace`](../Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf.supportedOn`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`Gf.atPlace`](../Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`Gf.eq_of_supportedOn`](09-Gf.eq_of_supportedOn.md#frag-47253793), [`ofSplitPlace_mem_supportedOn`](#frag-22391ddb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -186,7 +186,7 @@ TODO(agent): one line saying what this block is.
 lemma ofSplitPlace_mem_stdLevel : ofSplitPlace hw g ∈ stdLevel E n ↔ g ∈ localIntGL n w := by
   simp [mem_stdLevel_iff_of_supportedOn (ofSplitPlace_mem_supportedOn hw g)]
 ```
-<sub>`frag:04a262d4` · L305–309 · uses [`ofSplitPlace`](../Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`localIntGL`](../Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`Gf.mem_stdLevel_iff_of_supportedOn`](10-Gf.mem_stdLevel_iff_of_supportedOn-and-1-more.md#frag-183378ed), [`ofSplitPlace_mem_supportedOn`](#frag-22391ddb)</sub>
+<sub>`frag:04a262d4` · L305–309 · uses [`ofSplitPlace`](../Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`localIntGL`](../Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`Gf.mem_stdLevel_iff_of_supportedOn`](10-Gf.mem_stdLevel_iff_of_supportedOn-and-1-more.md#frag-183378ed), [`ofSplitPlace_mem_supportedOn`](#frag-22391ddb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

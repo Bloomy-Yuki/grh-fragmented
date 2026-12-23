@@ -54,8 +54,8 @@ for every Dirichlet character $\chi$ of every modulus $N\geq 1$, except at $s=1$
 - [`riemannZeta_eq_zero_re`, `LFunction_ne_zero_of_half_lt_re`, `LFunction_eq_zero_re`, `LFunction_eq_zero_re_of_isPrimitive`](../Main.lean/02-riemannHypothesis-and-4-more.md#frag-2855c7cd) · `src/Main.lean`
 - [`New.zeta_zeros_on_line`](../New/Main.lean/03-New.zeta_zeros_on_line.md#frag-9de3cb4f) · `src/New/Main.lean`
 - [commands](../New/Main.lean/01-imports.md#frag-822ba60c) · `src/New/Main.lean`
+- [`New.zeros_on_line`](../New/Main.lean/02-New.zeros_on_line.md#frag-58fabc6a) · `src/New/Main.lean`
 - [`grh`](../New/Reduction/OneSidedBound.lean/10-grh.md#frag-4313bec0) · `src/New/Reduction/OneSidedBound.lean`
-- [`New.zeros_on_line`](../New/Main.lean/02-New.zeros_on_line.md#frag-6f8ef276) · `src/New/Main.lean`
 <!-- /frag:links -->
 
 <a id="frag-5721c05f"></a>

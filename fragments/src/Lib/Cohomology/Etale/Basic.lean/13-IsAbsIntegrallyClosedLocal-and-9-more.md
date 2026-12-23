@@ -108,10 +108,11 @@ content_hash: 65f479b3264b
 - [`finite_H_ellAdicCoeff`](../EllAdicCohomology.lean/10-finite_H_ellAdicCoeff.md#frag-c171c42f) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
 - [`IsCohomEquiv.bijective_ellAdicPull`](../EllAdicCohomology.lean/11-IsCohomEquiv.bijective_ellAdicPull.md#frag-8c00ba11) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
 - [`isFilteredColimit_locConstSpec`](../FilteredLimits.lean/05-isFilteredColimit_locConstSpec.md#frag-ce37e015) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`locConstClass`, `IsAcyclicOver`](../FilteredLimits.lean/06-locConstClass-and-1-more.md#frag-547fd957) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`map_locConstClass`](../FilteredLimits.lean/07-map_locConstClass.md#frag-19eeb415) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
-- [`IsAcyclicOver.isCohomEquiv`](../FilteredLimits.lean/09-IsAcyclicOver.isCohomEquiv.md#frag-f8106f9b) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`IsAcyclicOver.isCohomEquiv`](../FilteredLimits.lean/09-IsAcyclicOver.isCohomEquiv.md#frag-790b0c83) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`onTests`](../FilteredLimits.lean/12-onTests.md#frag-4b462c19) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
-- [`map_biprod_lift_neg_biprodAddEquiv_symm`](../ProperFunctors.lean/02-IsRelAffine.preimage-and-1-more.md#frag-6ade7fb4) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`map_biprod_lift_neg_biprodAddEquiv_symm`, `IsRelAffine.preimage`](../ProperFunctors.lean/02-IsRelAffine.preimage-and-1-more.md#frag-6ade7fb4) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`TestCohomology.mayer_vietoris_bijective`](../ProperFunctors.lean/06-TestCohomology.mayer_vietoris_bijective.md#frag-5a9ce5ab) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`New.Variety.IsProperOver.isCohomDense_of_coincidences`](../ProperFunctors.lean/27-New.Variety.IsProperOver.isCohomDense_of_coincidences.md#frag-1241008a) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`map_unitPoints_ι_add_eq_zero`](../../ProperBaseChange/Theorem.lean/22-map_unitPoints_-_add_eq_zero.md#frag-c21a94f4) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
@@ -129,8 +130,7 @@ content_hash: 65f479b3264b
 - [`exists_primitive_period_comparison`](../../../PadicComparison/Primitive/Periods.lean/14-exists_primitive_period_comparison.md#frag-22f839d7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 - [`hasPartitions_locConstCoeff`](../DenseSubfunctors.lean/28-hasPartitions_locConstCoeff.md#frag-74af6021) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`ellAdicCohom`](../EllAdicCohomology.lean/05-ellAdicCohom.md#frag-72dc8191) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
-- [`locConstClass`](../FilteredLimits.lean/06-locConstClass-and-1-more.md#frag-547fd957) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
-- [`TestCohomology.map_comp`](../FilteredLimits.lean/22-isRelAffine_zeroPoints-and-2-more.md#frag-f9d61cec) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`TestCohomology.map_comp`, `isRelAffine_zeroPoints`, `baseChangeOf.ext`](../FilteredLimits.lean/22-isRelAffine_zeroPoints-and-2-more.md#frag-f9d61cec) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`TestCohomology.isCohomEquiv_sup_of_isCohomDense`](../ProperFunctors.lean/03-TestCohomology.isCohomEquiv_sup_of_isCohomDense.md#frag-b2589103) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`TestCohomology.prod_map_homOfLe_eq_comp`](../ProperFunctors.lean/04-TestCohomology.prod_map_homOfLe_eq_comp.md#frag-9ca14b0d) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`TestCohomology.mayer_vietoris_injective_of_sub_surjective`](../ProperFunctors.lean/05-TestCohomology.mayer_vietoris_injective_of_sub_surjective.md#frag-5343d921) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
@@ -155,39 +155,58 @@ content_hash: 65f479b3264b
 - [`locConstToTilt`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/18-locConstToTilt.md#frag-919855b2) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`ellAdicPull_frobEnd`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/04-ellAdicPull_frobEnd.md#frag-d14c29e4) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
 - [`congruence_relation`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-4c58c314) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
+- [`HasCohomDenseImage`](14-HasCohomDenseImage.md#frag-77c743a1)
+- [`baseRingMap`](16-baseRingMap.md#frag-fa28cf00)
+- [`baseRingMap_map`](17-reprBy_map_down-and-1-more.md#frag-352dbd34)
+- [`zeroPoints`, `unitPoints`, `baseChangeOf`](18-zeroPoints-and-2-more.md#frag-5212a3c5)
 - [`geomPoints`](../EllAdicCohomology.lean/04-geomPoints.md#frag-40e2ced2) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
 - [`IsRelAffine`](../FilteredLimits.lean/19-IsRelAffine.md#frag-255da5da) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
-- [`IsCohomContinuous`](../FilteredLimits.lean/23-pullbackOver-and-2-more.md#frag-1f9a7111) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
-- [`baseChangeFunctor`](../FilteredLimits.lean/27-baseChangeFunctor-and-1-more.md#frag-6c90ab60) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`IsRelAffine.baseChange`, `IsRelAffine.comp`](../FilteredLimits.lean/20-IsRelAffine.baseChange-and-2-more.md#frag-0cc89cba) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`isRelAffine_ι_of_forall_map_mem_iff`](../FilteredLimits.lean/21-isRelAffine_-_of_forall_map_mem_iff.md#frag-f57608c9) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`pullbackOver`, `instance : (pullbackOver s).IsRightAdjoint`, `IsCohomContinuous`](../FilteredLimits.lean/23-pullbackOver-and-2-more.md#frag-3fcfcd86) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`IsCohomContinuous.of_isRelAffine`](../FilteredLimits.lean/24-IsCohomContinuous.of_isRelAffine.md#frag-b3d752aa) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`TestCohomology.antitoneFamily`](../FilteredLimits.lean/25-TestCohomology.antitoneFamily.md#frag-0e52ad4a) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`IsCohomContinuous.isFilteredColimit_antitoneFamily`](../FilteredLimits.lean/26-IsCohomContinuous.isFilteredColimit_antitoneFamily.md#frag-102b2087) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`baseChangeFunctor`, `baseChangeTransition`](../FilteredLimits.lean/27-baseChangeFunctor-and-1-more.md#frag-6c90ab60) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`IsCohomContinuous.isFilteredColimit_adjoin`](../FilteredLimits.lean/28-IsCohomContinuous.isFilteredColimit_adjoin.md#frag-d0a3f0d0) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`IsCohomContinuous.of_hasCohomDenseImage`](../FilteredLimits.lean/30-IsCohomContinuous.of_hasCohomDenseImage.md#frag-e5f74e6d) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [commands](../ProperFunctors.lean/01-imports.md#frag-f8048bda) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`antitone_preimage`](../ProperFunctors.lean/12-mem_bot-and-3-more.md#frag-64d32e28) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`IsZeroLocusFamily`](../ProperFunctors.lean/11-IsZeroLocusFamily.md#frag-96df41e5) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`mem_bot`, `mem_sup_iff`, `antitone`, `antitone_preimage`](../ProperFunctors.lean/12-mem_bot-and-3-more.md#frag-c312bd6c) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`subsingleton_of_mem_span_of_mem_span_one_sub`](../ProperFunctors.lean/13-subsingleton_of_mem_span_of_mem_span_one_sub.md#frag-ff9090ea) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`isZeroLocusFamily_zeroPoints`](../ProperFunctors.lean/14-isZeroLocusFamily_zeroPoints.md#frag-51f07951) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`isRelAffine_pointMap`](../ProperFunctors.lean/20-isRelAffine_pointMap.md#frag-8e713605) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`of_isPullback`](../ProperFunctors.lean/21-of_isPullback.md#frag-c4f6868a) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`baseChange`](../ProperFunctors.lean/23-baseChange.md#frag-3ba3fe52) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`hasCohomDenseImage_of_surjective`](../ProperFunctors.lean/24-hasCohomDenseImage_of_surjective.md#frag-736518dd) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`exists_valuativeLift_hasCohomDenseImage`](../ProperFunctors.lean/25-exists_valuativeLift_hasCohomDenseImage.md#frag-241f3761) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`isCohomContinuous`](../ProperFunctors.lean/26-isCohomContinuous.md#frag-ece3a949) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`projLine`](../../ProjectiveLine/ChernClass.lean/23-projLine.md#frag-8aee368c) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`projLinePow`](../../ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-03a4d2e8) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`placeSpace`](../../ProperBaseChange/PlaceSpace.lean/13-placeSpace.md#frag-fabe6882) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 - [`New.Variety.ResiduePlace.residueValue`](../../ProperBaseChange/Theorem.lean/03-New.Variety.ResiduePlace.residueValue.md#frag-d8f0cfee) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.ResiduePlace.residueValue_apply`](../../ProperBaseChange/Theorem.lean/04-New.Variety.ResiduePlace.residueValue_apply.md#frag-ae9d4348) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.ResiduePlace.extendedIdeal_le_ker_residueValue_comp`](../../ProperBaseChange/Theorem.lean/05-New.Variety.ResiduePlace.extendedIdeal_le_ker_residueValue_c.md#frag-975d39a6) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`New.Variety.ResiduePlace.valueMap`](../../ProperBaseChange/Theorem.lean/06-New.Variety.ResiduePlace.valueMap.md#frag-96fe71b6) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`New.Variety.ResiduePlace.baseRingMap_valueMap_mk`](../../ProperBaseChange/Theorem.lean/07-New.Variety.ResiduePlace.baseRingMap_valueMap_mk.md#frag-e1478956) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem`](../../ProperBaseChange/Theorem.lean/08-New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem.md#frag-6b5dccf5) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`New.Variety.ResiduePlace.antitoneFamily_map_locConstClass_eq_of_baseRingMap_eq`](../../ProperBaseChange/Theorem.lean/09-New.Variety.ResiduePlace.antitoneFamily_map_locConstClass_eq.md#frag-844a4472) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.ResiduePlace.placesFiniteOn_eq_inf_of_isSplitting`](../../ProperBaseChange/Theorem.lean/10-New.Variety.ResiduePlace.placesFiniteOn_eq_inf_of_isSplittin.md#frag-f2046105) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.ResiduePlace.exists_locConstClass_eq_of_isSplitting`](../../ProperBaseChange/Theorem.lean/12-New.Variety.ResiduePlace.exists_locConstClass_eq_of_isSplitt.md#frag-d9fc25d6) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`New.Variety.ResiduePlace.isZeroLocusFamily_killingPlaces`](../../ProperBaseChange/Theorem.lean/15-New.Variety.ResiduePlace.isZeroLocusFamily_killingPlaces.md#frag-3af18974) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [commands](../../../Shimura/CongruenceRelation/EichlerShimura.lean/01-imports.md#frag-9ca05354) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
+- [`frobEnd`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/02-frobEnd.md#frag-74b59075) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
+- [`frobEnd_app`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/03-frobEnd_app.md#frag-241cc603) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
 - [`exists_locallyConstant_eq_sub_of_pow_eq_mul`](../../ProperBaseChange/LineCharts.lean/14-exists_locallyConstant_eq_sub_of_pow_eq_mul.md#frag-e1efe454) · `src/Lib/Cohomology/ProperBaseChange/LineCharts.lean`
 - [`absIntegrallyClosedSubrings.IsSplitting.eq_zero_of_map_eq_zero`](../../ProperBaseChange/SubringSplitting.lean/28-absIntegrallyClosedSubrings.IsSplitting.eq_zero_of_map_eq_ze.md#frag-d3fc59d7) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
 - [`absIntegrallyClosedSubrings.IsSplitting.exists_map_eq_and_map_eq`](../../ProperBaseChange/SubringSplitting.lean/29-absIntegrallyClosedSubrings.IsSplitting.exists_map_eq_and_ma.md#frag-6672bd02) · `src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean`
 - [`New.Variety.absIntegrallyClosedSubrings.exists_cocone_iSup`](../../ProperBaseChange/Theorem.lean/02-New.Variety.absIntegrallyClosedSubrings.exists_cocone_iSup.md#frag-3382a28b) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`New.Variety.ResiduePlace.exists_locConstClass_eq_of_isSplitting`](../../ProperBaseChange/Theorem.lean/12-New.Variety.ResiduePlace.exists_locConstClass_eq_of_isSplitt.md#frag-d9fc25d6) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`HasCohomDenseImage`](14-HasCohomDenseImage.md#frag-77c743a1)
-- [`TestCohomology.antitoneFamily`](../FilteredLimits.lean/25-TestCohomology.antitoneFamily.md#frag-0e52ad4a) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
-- [`IsCohomContinuous.isFilteredColimit_adjoin`](../FilteredLimits.lean/28-IsCohomContinuous.isFilteredColimit_adjoin.md#frag-d0a3f0d0) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`New.Variety.IsGaloisCovering.isCohomDense_permutedPairs`](../ProperFunctors.lean/29-New.Variety.IsGaloisCovering.isCohomDense_permutedPairs.md#frag-ada1b900) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`hasUniversalPoints_structurePt`](../../ProjectiveLine/ConstantLineFormula.lean/09-hasUniversalPoints_structurePt.md#frag-fd05d393) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
 - [commands](../../ProjectiveLine/ConstantLineFormula.lean/12-lerayHirsch_lineBasis_single_false_eq_zero_of_etaOneClass_eq.md#frag-c224b555) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
 - [commands](../../ProjectiveLine/ConstantLineFormula.lean/14-hasLineFormula_of_lerayHirsch_ne_zero.md#frag-357d9f90) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
 - [`isTestCohomEquiv_baseChangeTransition`](../../SmoothBaseChange.lean/07-isTestCohomEquiv_baseChangeTransition.md#frag-c686dcaa) · `src/Lib/Cohomology/SmoothBaseChange.lean`
 - [`ellAdicCohom.galoisAction`](../EllAdicCohomology.lean/06-ellAdicCohom.galoisAction.md#frag-af582656) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
-- [`IsCohomContinuous.of_hasCohomDenseImage`](../FilteredLimits.lean/30-IsCohomContinuous.of_hasCohomDenseImage.md#frag-2ad1a2a8) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`IsProperOver.isTestCohomEquiv_field_extension`](../../ProperBaseChange/Theorem.lean/20-IsProperOver.isTestCohomEquiv_field_extension.md#frag-4025c804) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 <!-- /frag:links -->
 
@@ -395,7 +414,7 @@ TODO(agent): one line saying what this block is.
 test rings. -/
 abbrev mapOnTests : testIncl ⋙ X ⟶ testIncl ⋙ Y := testIncl.whiskerLeft u
 ```
-<sub>`frag:57b43318` · L457–459 · uses [`testIncl`](#frag-af3cbbd1)</sub>
+<sub>`frag:57b43318` · L457–459 · uses [`testIncl`](#frag-af3cbbd1), [`PointFunctor`](#frag-5dd0847e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -422,7 +441,7 @@ abbrev TestCohomology.map :
       H (freeAb.obj (testIncl ⋙ X)) (locConstCoeff Λ) n :=
   H.map (locConstCoeff Λ) (freeAb.map (mapOnTests u))
 ```
-<sub>`frag:090b4823` · L462–468 · uses [`H`](03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](03-H-and-9-more.md#frag-c9e99bdd), [`testIncl`](#frag-af3cbbd1), [`locConstCoeff`](#frag-d580017e), [`H.map`](03-H-and-9-more.md#frag-e6fcd0ac), [`mapOnTests`](#frag-57b43318)</sub>
+<sub>`frag:090b4823` · L462–468 · uses [`H`](03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](03-H-and-9-more.md#frag-c9e99bdd), [`testIncl`](#frag-af3cbbd1), [`PointFunctor`](#frag-5dd0847e), [`locConstCoeff`](#frag-d580017e), [`H.map`](03-H-and-9-more.md#frag-e6fcd0ac), [`mapOnTests`](#frag-57b43318)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -445,7 +464,7 @@ TODO(agent): one line saying what this block is.
 for cohomology computed on test rings with locally constant coefficients. -/
 abbrev IsTestCohomEquiv : Prop := IsCohomEquiv (locConstCoeff Λ) (freeAb.map (mapOnTests u))
 ```
-<sub>`frag:11f697bb` · L471–473 · uses [`IsCohomEquiv`](04-CoeffAction-and-9-more.md#frag-404690ff), [`locConstCoeff`](#frag-d580017e), [`freeAb`](03-H-and-9-more.md#frag-c9e99bdd), [`mapOnTests`](#frag-57b43318)</sub>
+<sub>`frag:11f697bb` · L471–473 · uses [`IsCohomEquiv`](04-CoeffAction-and-9-more.md#frag-404690ff), [`locConstCoeff`](#frag-d580017e), [`freeAb`](03-H-and-9-more.md#frag-c9e99bdd), [`mapOnTests`](#frag-57b43318), [`PointFunctor`](#frag-5dd0847e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

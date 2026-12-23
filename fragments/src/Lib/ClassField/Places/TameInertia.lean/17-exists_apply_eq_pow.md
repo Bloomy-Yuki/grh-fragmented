@@ -41,6 +41,7 @@ content_hash: 837d4a34aa49
 - [`IsFrob`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`Selmer.residueCard_padic`](../DecompositionCompletion.lean/04-Selmer.residueCard_padic.md#frag-6c828208) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`apply_eq_pow_of_isFrob`](16-isUniformiser_ell-and-2-more.md#frag-c652e741)
+- [`New.IsLocalGalois.frobenius_spec`](../LocalFields.lean/04-New.IsLocalGalois.frobenius_spec.md#frag-407601ca) · `src/Lib/ClassField/Places/LocalFields.lean`
 
 **Used by:**
 - [`natDegree_minpoly_le_of_pow_eq_one`](../../../General/NumberTheory/LargeResidueField.lean/04-natDegree_minpoly_le_of_pow_eq_one.md#frag-ef576c03) · `src/Lib/General/NumberTheory/LargeResidueField.lean`
@@ -94,7 +95,7 @@ TODO(agent): one line saying what this block is.
 
 end FrobeniusOnRoots
 ```
-<sub>`frag:fb3bd950` · L427–437 · uses [`isLocalGalois_padic`](../DecompositionCompletion.lean/05-isLocalGalois_padic.md#frag-612e3d0a), [`IsFrob`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`Selmer.residueCard_padic`](../DecompositionCompletion.lean/04-Selmer.residueCard_padic.md#frag-6c828208), [`apply_eq_pow_of_isFrob`](16-isUniformiser_ell-and-2-more.md#frag-c652e741)</sub>
+<sub>`frag:fb3bd950` · L427–437 · uses [`isLocalGalois_padic`](../DecompositionCompletion.lean/05-isLocalGalois_padic.md#frag-612e3d0a), [`IsFrob`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`Selmer.residueCard_padic`](../DecompositionCompletion.lean/04-Selmer.residueCard_padic.md#frag-6c828208), [`apply_eq_pow_of_isFrob`](16-isUniformiser_ell-and-2-more.md#frag-c652e741), [`New.IsLocalGalois.frobenius_spec`](../LocalFields.lean/04-New.IsLocalGalois.frobenius_spec.md#frag-407601ca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: 68d477b295fc
 
 **Depends on:**
 - [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`linkSourceEquiv`](../../Unfolding/Link.lean/35-linkSourceEquiv-and-1-more.md#frag-cb395364) · `src/New/Spanning/Unfolding/Link.lean`
 - [`linkVectors`](02-linkVectors-and-1-more.md#frag-375aa790)
@@ -65,7 +67,7 @@ def linkVectorPairs (γ : S.G E) : Matrix (𝔰.MiddleIndex ⊕ 𝔰.MiddleIndex
   (of fun a : Unit ⊕ Unit ↦
     ((linkSourceEquiv γ).symm (-(linkVectors γ).col (zFormIndex a))).val)ᵀ
 ```
-<sub>`frag:8330a042` · L440–444 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`linkSourceEquiv`](../../Unfolding/Link.lean/35-linkSourceEquiv-and-1-more.md#frag-cb395364), [`linkVectors`](02-linkVectors-and-1-more.md#frag-375aa790), [`zFormIndex`](20-zFormIndex.md#frag-01eb2521)</sub>
+<sub>`frag:8330a042` · L440–444 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`linkSourceEquiv`](../../Unfolding/Link.lean/35-linkSourceEquiv-and-1-more.md#frag-cb395364), [`linkVectors`](02-linkVectors-and-1-more.md#frag-375aa790), [`zFormIndex`](20-zFormIndex.md#frag-01eb2521)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

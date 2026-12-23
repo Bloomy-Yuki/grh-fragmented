@@ -40,7 +40,14 @@ content_hash: a21f24558441
 - [`IsHeckeFunction`](13-HasFiniteCosets-and-1-more.md#frag-a4b8d268)
 - [`heckeFun_mem_levelSpace`](22-heckeFun_mem_levelSpace.md#frag-dafa085a)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`lineRaise_mem`, `lineLower_mem`](../../TraceFormula/LineStabiliser.lean/25-asAlgebraHom_lineHecke-and-4-more.md#frag-255a5bf5) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`isCommutingHeckeFamily_of_isLocalRetraction`](../../../GaloisRep/BaseChange/CommutingHeckeFamilies.lean/21-isCommutingHeckeFamily_of_isLocalRetraction.md#frag-48c7d831) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
+- [`IsIwahoriEigen.exists_hasHeckePolyAt`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/05-IsIwahoriEigen.exists_hasHeckePolyAt.md#frag-c1fb0bae) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`exists_localOperators_aeval_hecke`](../../../GaloisRep/TaylorWiles.lean/33-exists_localOperators_aeval_hecke.md#frag-a720f3ac) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`heckeFun_iwahoriDoubleCoset_eq_card_smul`](../../../LocalGL/Iwahori/HeckeDegrees.lean/04-heckeFun_iwahoriDoubleCoset_eq_card_smul.md#frag-a6fa66da) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`heckeSum_mem_heckeAlgebra`](../../../Shimura/HeckeTower/Model.lean/22-heckeSum_mem_heckeAlgebra.md#frag-b8bd6bf6) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`heckeSplit_comm_of_atPlace_mem`](../../../Weil/Unramified/SplitHecke.lean/11-heckeSplit_comm_of_atPlace_mem.md#frag-c06d6b67) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 <!-- /frag:links -->
 
 <a id="frag-76d28c55"></a>

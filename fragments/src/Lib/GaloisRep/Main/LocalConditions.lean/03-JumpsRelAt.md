@@ -36,9 +36,9 @@ content_hash: cd378809723d
 **Source:** [`src/Lib/GaloisRep/Main/LocalConditions.lean` L123–139](../../../../../../src/Lib/GaloisRep/Main/LocalConditions.lean#L123-L139) · **File overview:** [LocalConditions.lean](README.md)
 
 **Depends on:**
-- [`PadicPlaceEmbedding`, `decompRep`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef)
+- [`PadicPlaceEmbedding`, `decompRep`, `_root_.New.GalRep`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef)
+- [`ClosurePlace`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`Gp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
-- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`jump`](../../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
@@ -86,7 +86,7 @@ def JumpsRelAt : Prop :=
         (RingHom.comp ↑g⁻¹ (L.e.comp (algebraMap E Ω)) : E →+* PadicAlgCl ℓ))).count u)
       (jump (decompRep r A) γ u)
 ```
-<sub>`frag:dcd27ca1` · L123–139 · uses [`PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`Gp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`jump`](../../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`decompRep`](02-_root_.New.GalRep-and-5-more.md#frag-28036318)</sub>
+<sub>`frag:dcd27ca1` · L123–139 · uses [`PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Gp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`jump`](../../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`decompRep`](02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`_root_.New.GalRep`](02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

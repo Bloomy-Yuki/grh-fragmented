@@ -53,6 +53,7 @@ content_hash: 2921771d89e3
 - [`LevelPlaces.levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/03-LevelPlaces.levelModulus.md#frag-5af2a258) · `src/Lib/General/Algebra/LevelModulus.lean`
 - [`rowStabilizer`](../OneExchange.lean/03-rowStabilizer.md#frag-d97c92d6) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
 - [`reduceToChosenModulusSq`](05-reduceToChosenModulusSq.md#frag-cf5edfd3)
+- [`Modulus.levelOfSubgroup`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/14-Modulus.levelOfSubgroup.md#frag-692a6cb3) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 
 **Used by:**
 - [`sum_slice_eq_zero_of_mem_falseLiftsAt`](../GluingMaps.lean/48-sum_slice_eq_zero_of_mem_falseLiftsAt.md#frag-8b638348) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
@@ -136,7 +137,7 @@ abbrev rowFixingLevel {c : Type} (S : LevelPlaces E) (w : Matrix c m S.chosenMod
     (e : r ↪ m) : Subgroup (Gf E m) :=
   (S.levelModulus 2).levelOfSubgroup (rowStabilizer reduceToChosenModulusSq w e)
 ```
-<sub>`frag:ef045309` · L279–285 · uses [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1), [`_root_.New.LevelPlaces.chosenModulusSq`](02-_root_.New.LevelPlaces.chosenModulusSq.md#frag-e5af91b1), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`LevelPlaces.levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/03-LevelPlaces.levelModulus.md#frag-5af2a258), [`rowStabilizer`](../OneExchange.lean/03-rowStabilizer.md#frag-d97c92d6), [`reduceToChosenModulusSq`](05-reduceToChosenModulusSq.md#frag-cf5edfd3)</sub>
+<sub>`frag:ef045309` · L279–285 · uses [`LevelPlaces`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/16-LevelPlaces.md#frag-eaf50fb1), [`_root_.New.LevelPlaces.chosenModulusSq`](02-_root_.New.LevelPlaces.chosenModulusSq.md#frag-e5af91b1), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`LevelPlaces.levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/03-LevelPlaces.levelModulus.md#frag-5af2a258), [`rowStabilizer`](../OneExchange.lean/03-rowStabilizer.md#frag-d97c92d6), [`reduceToChosenModulusSq`](05-reduceToChosenModulusSq.md#frag-cf5edfd3), [`Modulus.levelOfSubgroup`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/14-Modulus.levelOfSubgroup.md#frag-692a6cb3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

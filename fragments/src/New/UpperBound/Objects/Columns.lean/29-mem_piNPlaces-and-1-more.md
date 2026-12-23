@@ -36,6 +36,10 @@ content_hash: e7e03f179f60
 **Source:** [`src/New/UpperBound/Objects/Columns.lean` L642–650](../../../../../../src/New/UpperBound/Objects/Columns.lean#L642-L650) · **File overview:** [Columns.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`piNPlaces`](28-piNPlaces.md#frag-83b44058)
 - [`mem_star_place`](../../../../Lib/Adelic/Adeles/Basic.lean/31-mem_star_place.md#frag-726c9f20) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`star_mem_iff_notMem`](../../../Derivatives/Field/WeilData.lean/03-star_mem_iff_notMem.md#frag-329b160d) · `src/New/Derivatives/Field/WeilData.lean`
@@ -60,7 +64,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma mem_piNPlaces : w ∈ D.piNPlaces ↔ D.piN ∈ w.asIdeal := by simp [piNPlaces]
 ```
-<sub>`frag:5f2b93e0` · L642–642 · uses [`piNPlaces`](28-piNPlaces.md#frag-83b44058)</sub>
+<sub>`frag:5f2b93e0` · L642–642 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`piNPlaces`](28-piNPlaces.md#frag-83b44058)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +90,7 @@ lemma star_mem_piNPlaces_iff (hN_mem : ↑D.N ∈ w.asIdeal) :
   rw [mem_piNPlaces, mem_piNPlaces, mem_star_place]
   exact P.star_mem_iff_notMem D.N_modEq_one hN_mem D.piN_mul_star_eq_N_mul_one D.N.coprime_one_right
 ```
-<sub>`frag:b7b32c5d` · L645–650 · uses [`piNPlaces`](28-piNPlaces.md#frag-83b44058), [`mem_piNPlaces`](#frag-5f2b93e0), [`mem_star_place`](../../../../Lib/Adelic/Adeles/Basic.lean/31-mem_star_place.md#frag-726c9f20), [`star_mem_iff_notMem`](../../../Derivatives/Field/WeilData.lean/03-star_mem_iff_notMem.md#frag-329b160d), [`N_modEq_one`](../../../Reduction/Data/LevelAndTwists.lean/14-logLevelTarget_eq_logLevelMin-and-4-more.md#frag-0e8ab02f), [`piN_mul_star_eq_N_mul_one`](../LiftChains.lean/19-card_chosenPlace-and-3-more.md#frag-f2c2e2be)</sub>
+<sub>`frag:b7b32c5d` · L645–650 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`piNPlaces`](28-piNPlaces.md#frag-83b44058), [`mem_piNPlaces`](#frag-5f2b93e0), [`mem_star_place`](../../../../Lib/Adelic/Adeles/Basic.lean/31-mem_star_place.md#frag-726c9f20), [`star_mem_iff_notMem`](../../../Derivatives/Field/WeilData.lean/03-star_mem_iff_notMem.md#frag-329b160d) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

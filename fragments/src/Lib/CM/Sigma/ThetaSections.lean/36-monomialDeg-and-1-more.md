@@ -37,6 +37,7 @@ content_hash: 933b9d54a85b
 
 **Depends on:**
 - [`θ`, `translatedYThetaCube`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
 - [`taylorAtZero_monomialSection`](../../ConjugateCurve.lean/04-taylorAtZero_monomialSection.md#frag-161b0f0e) · `src/Lib/CM/ConjugateCurve.lean`
@@ -112,7 +113,7 @@ entire function equal to yθ³ off t + Λ. The factors θ, σ², G are sections 
 noncomputable def monomialSection (x : ℕ × ℕ × ℕ) : ℂ → ℂ :=
   C.θ ^ x.1 * ((C.σ ^ 2) ^ x.2.1 * C.translatedYThetaCube ^ x.2.2)
 ```
-<sub>`frag:bfa79fac` · L691–696 · uses [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedYThetaCube`](../Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3)</sub>
+<sub>`frag:bfa79fac` · L691–696 · uses [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`translatedYThetaCube`](../Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

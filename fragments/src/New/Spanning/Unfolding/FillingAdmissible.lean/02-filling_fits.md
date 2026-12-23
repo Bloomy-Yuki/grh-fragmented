@@ -58,6 +58,7 @@ content_hash: 6705251f51f3
 - [`isDiscreteSeriesBessel_filling_besselSystem`](../../Bessel/FillingData.lean/18-isDiscreteSeriesBessel_filling_besselSystem.md#frag-a1bcf249) · `src/New/Spanning/Bessel/FillingData.lean`
 - [`isCuspKernel_typeKernel_paramW`](../../../UpperBound/Objects/Rows.lean/27-isCuspKernel_typeKernel_paramW.md#frag-ce1d13af) · `src/New/UpperBound/Objects/Rows.lean`
 - [`Seesaw.commute_scalarFin`](../../../../Lib/Weil/DualPair/FiniteAction.lean/04-Seesaw.commute_scalarFin.md#frag-8b4f633b) · `src/Lib/Weil/DualPair/FiniteAction.lean`
+- [`xFin`](../../../../Lib/Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 
 **Used by:**
 - [`targetDim_le_card_mul_besselDegree_mul_mass`](../../SecondMoment/SpanningTheorem.lean/04-targetDim_le_card_mul_besselDegree_mul_mass.md#frag-48a71e31) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
@@ -150,7 +151,7 @@ TODO(agent): one line saying what this block is.
       exists_point_eq := ⟨γ, fun i w ↦ hγ_red ⟨i, w⟩, toUnits (D.latticeScale 0), ext hγ⟩
       central a := (Seesaw.commute_scalarFin a).inv_left }
 ```
-<sub>`frag:2ab1c3ad` · L65–106 · uses [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`gradedLatticeBasis`](../../../UpperBound/Seesaw/AdmissibleCombinations.lean/02-gradedLatticeBasis.md#frag-6372767b), [`shape`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-e406cbec), [`ideleA`](../../../UpperBound/Objects/Rows.lean/10-ideleA-and-1-more.md#frag-a914e09a), [`piNIdele`](../../../UpperBound/Objects/Rows.lean/10-ideleA-and-1-more.md#frag-d9f09d02), [`latticeScale`](../../../UpperBound/Objects/Rows.lean/12-latticeScale-and-1-more.md#frag-76c8572d), [`exists_spaceY_xFin_eq`](../../../UpperBound/Objects/Rows.lean/16-exists_spaceY_xFin_eq.md#frag-90bc5b0b), [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c) +12 more</sub>
+<sub>`frag:2ab1c3ad` · L65–106 · uses [`spaceY`](../../../UpperBound/Objects/Rows.lean/14-spaceY.md#frag-48fc5aa2), [`gradedLatticeBasis`](../../../UpperBound/Seesaw/AdmissibleCombinations.lean/02-gradedLatticeBasis.md#frag-6372767b), [`shape`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-e406cbec), [`ideleA`](../../../UpperBound/Objects/Rows.lean/10-ideleA-and-1-more.md#frag-a914e09a), [`piNIdele`](../../../UpperBound/Objects/Rows.lean/10-ideleA-and-1-more.md#frag-d9f09d02), [`latticeScale`](../../../UpperBound/Objects/Rows.lean/12-latticeScale-and-1-more.md#frag-76c8572d), [`exists_spaceY_xFin_eq`](../../../UpperBound/Objects/Rows.lean/16-exists_spaceY_xFin_eq.md#frag-90bc5b0b), [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

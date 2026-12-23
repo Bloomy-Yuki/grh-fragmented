@@ -38,6 +38,8 @@ content_hash: 5be79ebb079e
 
 **Depends on:**
 - [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Translations`, `translateDatum`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66) · `src/New/UpperBound/Objects/Columns.lean`
 - [`plainTensor`, `ChainTensor`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-0da5a6fc) · `src/New/UpperBound/Objects/Columns.lean`
 - [`IsJointlyInvariant`](../../Objects/LiftChains.lean/08-IsJointlyInvariant-and-1-more.md#frag-70e2620f) · `src/New/UpperBound/Objects/LiftChains.lean`
@@ -52,6 +54,7 @@ content_hash: 5be79ebb079e
 - [`m_eq_two_mul_varrho_add_two`](../../Objects/Columns.lean/47-m_eq_two_mul_varrho_add_two.md#frag-52959a74) · `src/New/UpperBound/Objects/Columns.lean`
 - [`map`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/11-map.md#frag-443be78f) · `src/Lib/General/LinearAlgebra/TensorChains.lean`
 - [`twoKernelAction`](../../Objects/LiftChains.lean/06-doubleLiftChain-and-1-more.md#frag-e3b2d189) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 
 **Used by:**
 - [`IsChainDatum.exists_isWeakChainDatum_compositeLift_eq`](22-IsChainDatum.exists_isWeakChainDatum_compositeLift_eq.md#frag-2d55b6f4)
@@ -79,7 +82,7 @@ lemma isJointlyInvariant_of_plainTensor {ϑ : D.Twist} {Ψ : D.Translations →�
     IsJointlyInvariant (D.liftKernel ϑ) D.m Ψ.support
       (fun x : D.Translations ↦ Ψ x • LinearMap.id) D.translateDatum := by
 ```
-<sub>`frag:06541ce4` · L315–325 · uses [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`plainTensor`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-0da5a6fc), [`IsJointlyInvariant`](../../Objects/LiftChains.lean/08-IsJointlyInvariant-and-1-more.md#frag-70e2620f), [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f), [`translateDatum`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-a161c661)</sub>
+<sub>`frag:06541ce4` · L315–325 · uses [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`plainTensor`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-0da5a6fc), [`IsJointlyInvariant`](../../Objects/LiftChains.lean/08-IsJointlyInvariant-and-1-more.md#frag-70e2620f), [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f), [`translateDatum`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-a161c661)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +116,7 @@ TODO(agent): one line saying what this block is.
     rw [h_plain b (hb _ le_rfl)]
   simpa [plainTensor, twoKernelAction, ← hT, Finsupp.sum] using h_inv
 ```
-<sub>`frag:a6a604c2` · L327–340 · uses [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`ChainTensor`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-5801fb3a), [`New.TensorChain`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-3f6c5cae), [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`lift`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/08-liftInPairs-and-1-more.md#frag-74efb551), [`liftInPairs`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/08-liftInPairs-and-1-more.md#frag-861422f2), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`pure`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-53f5f5de) +7 more</sub>
+<sub>`frag:a6a604c2` · L327–340 · uses [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ChainTensor`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-5801fb3a), [`New.TensorChain`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-3f6c5cae), [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`lift`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/08-liftInPairs-and-1-more.md#frag-74efb551), [`liftInPairs`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/08-liftInPairs-and-1-more.md#frag-861422f2) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

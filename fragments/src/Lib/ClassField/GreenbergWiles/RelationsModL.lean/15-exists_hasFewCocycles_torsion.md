@@ -38,10 +38,13 @@ content_hash: be50e7c0291e
 
 **Depends on:**
 - [`Ω`, `DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`RelationSetting`](../Relations.lean/03-RelationSetting.md#frag-4b97ca99) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
 - [`DiscreteModule.torsion`, `torsionAction`](08-DiscreteModule.torsion-and-1-more.md#frag-a35edb9c)
 - [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`SplitPlaces.FrobeniiDetectRoots`](../SelmerLevels.lean/16-SplitPlaces.FrobeniiDetectRoots.md#frag-36f95808) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`PlaceAboveLevel`](../SelmerLevels.lean/04-PlaceAboveLevel-and-1-more.md#frag-8a9a96dd) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`HasFewCocycles`](../SplitPrimeReciprocity.lean/04-HasFewCocycles.md#frag-520639d9) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`le_ker_torsionAction`, `cyclotomicCharMod_eq_one_of_mem_ker_torsionAction`, `trivialOn_ker_torsionAction`](09-cyclotomicCharMod_eq_one_of_mem_ker_torsionAction-and-2-more.md#frag-1b47f59e)
 - [`exists_generator_mod_ker`](13-exists_generator_mod_ker.md#frag-fd5c0304)
 - [`exists_add_two_primes`](06-exists_add_two_primes.md#frag-c0784ecf)
@@ -49,7 +52,9 @@ content_hash: be50e7c0291e
 - [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`le_stabilizer`](07-le_stabilizer.md#frag-2f8b1b85)
 - [`New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanProjective`](../CocycleCounts.lean/12-New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanPro.md#frag-4d39e35a) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`FiniteKilledFixedInj.isHigmanProjective_of_coprime`](../../../General/Algebra/CartanMap.lean/10-FiniteKilledFixedInj.isHigmanProjective_of_coprime.md#frag-681e176b) · `src/Lib/General/Algebra/CartanMap.lean`
 - [`coprime_index_ker_torsionAction`](10-coprime_index_ker_torsionAction.md#frag-6fe5787a)
+- [`FiniteKilledFixedInj`](../../../General/Algebra/CartanMap.lean/06-FiniteKilledFixedInj.md#frag-90fb177f) · `src/Lib/General/Algebra/CartanMap.lean`
 
 **Used by:**
 - [`card_torsionBy_cocycles_mul_pow_le`](16-card_torsionBy_cocycles_mul_pow_le.md#frag-c4539684)
@@ -81,7 +86,7 @@ lemma exists_hasFewCocycles_torsion (hκ : Continuous κ)
       (s' : SplitPlaces (K := K) ℓ q I' O (ι ⊕ Bool)), Set.range s.v ⊆ Set.range s'.v ∧
       (M.torsion ℓ).HasFewCocycles (PlaceAboveLevel q) I' (card ι + 3) := by
 ```
-<sub>`frag:a5df670e` · L354–369 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DiscreteModule.torsion`](08-DiscreteModule.torsion-and-1-more.md#frag-a35edb9c), [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`SplitPlaces.FrobeniiDetectRoots`](../SelmerLevels.lean/16-SplitPlaces.FrobeniiDetectRoots.md#frag-36f95808), [`PlaceAboveLevel`](../SelmerLevels.lean/04-PlaceAboveLevel-and-1-more.md#frag-8a9a96dd)</sub>
+<sub>`frag:a5df670e` · L354–369 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`RelationSetting`](../Relations.lean/03-RelationSetting.md#frag-4b97ca99), [`DiscreteModule.torsion`](08-DiscreteModule.torsion-and-1-more.md#frag-a35edb9c), [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`SplitPlaces.FrobeniiDetectRoots`](../SelmerLevels.lean/16-SplitPlaces.FrobeniiDetectRoots.md#frag-36f95808), [`PlaceAboveLevel`](../SelmerLevels.lean/04-PlaceAboveLevel-and-1-more.md#frag-8a9a96dd), [`HasFewCocycles`](../SplitPrimeReciprocity.lean/04-HasFewCocycles.md#frag-520639d9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -138,7 +143,7 @@ TODO(agent): one line saying what this block is.
   -- The family `s'` has `#ι + 2` primes and the bound has one further factor `#M[ℓ]`.
   simpa using h_few
 ```
-<sub>`frag:8e6f2d62` · L371–407 · uses [`torsionAction`](08-DiscreteModule.torsion-and-1-more.md#frag-2213c0a3), [`le_ker_torsionAction`](09-cyclotomicCharMod_eq_one_of_mem_ker_torsionAction-and-2-more.md#frag-1b47f59e), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`exists_generator_mod_ker`](13-exists_generator_mod_ker.md#frag-fd5c0304), [`exists_add_two_primes`](06-exists_add_two_primes.md#frag-c0784ecf), [`cyclotomicCharMod_eq_one_of_mem_ker_torsionAction`](09-cyclotomicCharMod_eq_one_of_mem_ker_torsionAction-and-2-more.md#frag-3e0b05d0), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44) +6 more</sub>
+<sub>`frag:8e6f2d62` · L371–407 · uses [`RelationSetting`](../Relations.lean/03-RelationSetting.md#frag-4b97ca99), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`torsionAction`](08-DiscreteModule.torsion-and-1-more.md#frag-2213c0a3), [`le_ker_torsionAction`](09-cyclotomicCharMod_eq_one_of_mem_ker_torsionAction-and-2-more.md#frag-1b47f59e), [`exists_generator_mod_ker`](13-exists_generator_mod_ker.md#frag-fd5c0304), [`exists_add_two_primes`](06-exists_add_two_primes.md#frag-c0784ecf), [`cyclotomicCharMod_eq_one_of_mem_ker_torsionAction`](09-cyclotomicCharMod_eq_one_of_mem_ker_torsionAction-and-2-more.md#frag-3e0b05d0) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

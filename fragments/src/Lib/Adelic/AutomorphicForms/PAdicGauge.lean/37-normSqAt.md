@@ -41,21 +41,27 @@ content_hash: 12a22e5e8788
 - [`classSum`](../../Hecke/Basic.lean/06-classSum.md#frag-aeec5789) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`stdRatPoints`](../../Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
+- [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1)
+- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`weylNormSq`](../../../GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 
 **Used by:**
 - [`norm_map_inner_le`](38-norm_map_inner_le.md#frag-5b7d3603)
 - [`normSqAt_eq_re_valueCoord`](49-normSqAt_eq_re_valueCoord.md#frag-ebf7853e)
-- [`normSqAt_glue_le`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/43-normSqAt_glue_le.md#frag-0acd3f44) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`normSqAt_glue_le`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/43-normSqAt_glue_le.md#frag-6e75225f) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`New.Data.CriticalPair.normSqAt_trivialLift_le`](../../../../New/OneLift/HeckeValues/AlgebraicPartSize.lean/03-New.Data.CriticalPair.normSqAt_trivialLift_le.md#frag-5d86a0c2) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
+- [`New.Data.CriticalPair.norm_map_integralAlgebraicPart_le`](../../../../New/OneLift/HeckeValues/AlgebraicPartSize.lean/05-New.Data.CriticalPair.norm_map_integralAlgebraicPart_le.md#frag-6f7e660c) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 - [`_root_.New.LevelPlaces.LevelForm.normSqAt_smul`, `_root_.New.LevelPlaces.LevelForm.normSqAt_nonneg`](../../../../New/OneLift/LiftVolumeHeight.lean/04-_root_.New.LevelPlaces.LevelForm.normSqAt_smul-and-1-more.md#frag-a3a62406) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`IsComparisonOperator`](../../../../New/OneLift/LiftVolumeHeight.lean/07-IsComparisonOperator.md#frag-db1f5f3b) · `src/New/OneLift/LiftVolumeHeight.lean`
+- [`normSqAt_comparisonOp_le`](../../../../New/OneLift/LiftVolumeHeight.lean/19-normSqAt_comparisonOp_le.md#frag-5b28362d) · `src/New/OneLift/LiftVolumeHeight.lean`
 - [`normSqAt_starProjection_range_goodLift_le`](../../../../New/OneLift/LiftVolumeHeight.lean/23-normSqAt_starProjection_range_goodLift_le.md#frag-cf5c2b79) · `src/New/OneLift/LiftVolumeHeight.lean`
 - [`IsComparisonOperator.norm_map_det_liftCompression_le`](../../../../New/OneLift/LiftVolumeHeight.lean/27-IsComparisonOperator.norm_map_det_liftCompression_le.md#frag-c929bd04) · `src/New/OneLift/LiftVolumeHeight.lean`
 - [`normSqAt_eq_re_innerAt`](../../../../New/OneLift/TestedForms.lean/28-normSqAt_eq_re_innerAt.md#frag-e2518969) · `src/New/OneLift/TestedForms.lean`
 - [`normSqAt_le_add_of_innerAt_eq_zero`](../../../../New/OneLift/TestedForms.lean/29-normSqAt_le_add_of_innerAt_eq_zero.md#frag-83d4233f) · `src/New/OneLift/TestedForms.lean`
 - [`normSqAt_starProjection_le`](../../../../New/OneLift/TestedForms.lean/31-normSqAt_starProjection_le.md#frag-1f8bf037) · `src/New/OneLift/TestedForms.lean`
 - [`normSqAt_normalizedPoincare`](../../../../New/Reduction/ShortAndEnough.lean/15-normSqAt_normalizedPoincare.md#frag-21c8367a) · `src/New/Reduction/ShortAndEnough.lean`
-- [`normSqAt_goodProjTranslate_le`](../../../../New/UpperBound/Size/ArchimedeanSize.lean/19-normSqAt_goodProjTranslate_le.md#frag-2e1a30c1) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`normSqAt_goodProjTranslate_le`](../../../../New/UpperBound/Size/ArchimedeanSize.lean/19-normSqAt_goodProjTranslate_le.md#frag-9eb49961) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 <!-- /frag:links -->
 
 <a id="frag-76109ed1"></a>
@@ -80,7 +86,7 @@ variable (φ φ' : S.LevelForm H χ κ e) (σ : ℂ ≃+* ℂ) {l : ℕ} [Fact l
 def normSqAt : ℝ :=
   classSum stdRatPoints (levelOf S.placeAt H) fun g : Gf E n ↦ weylNormSq (σ ∘ φ g)
 ```
-<sub>`frag:76109ed1` · L716–727 · uses [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`PadicPlace`](../../../General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`classSum`](../../Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`stdRatPoints`](../../Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`weylNormSq`](../../../GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e)</sub>
+<sub>`frag:76109ed1` · L716–727 · uses [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`PadicPlace`](../../../General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`classSum`](../../Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`stdRatPoints`](../../Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

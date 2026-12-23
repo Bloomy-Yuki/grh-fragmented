@@ -37,8 +37,10 @@ content_hash: 7e1af3674c2b
 
 **Depends on:**
 - [`quadGen`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`isOrderTwo_mul_t`](30-isOrderTwo_mul_t.md#frag-10ba493e)
 - [`one_sub_eq_quadGen_or_conj`, `isOrderTwo_t`](29-isOrderTwo_t-and-3-more.md#frag-9918c6cb)
+- [`IsOrderTwo.scaledDisc_sum_prod`](21-IsOrderTwo.scaledDisc_sum_prod.md#frag-5e31f02a)
 
 **Used by:**
 - [`scaledDisc_two_isogeny`](34-scaledDisc_two_isogeny.md#frag-d6f471ef)
@@ -63,7 +65,7 @@ lemma scaledDisc_sum_prod (hb : b = quadGen d ∨ b = conj (quadGen d)) :
     (C.isOrderTwo_mul_t (one_sub_eq_quadGen_or_conj hb)) C.isOrderTwo_t
     (by simpa only [← add_mul, add_sub_cancel, one_mul] using C.two_t_mem)
 ```
-<sub>`frag:5a294f4c` · L627–635 · uses [`quadGen`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`isOrderTwo_mul_t`](30-isOrderTwo_mul_t.md#frag-10ba493e), [`one_sub_eq_quadGen_or_conj`](29-isOrderTwo_t-and-3-more.md#frag-9918c6cb), [`isOrderTwo_t`](29-isOrderTwo_t-and-3-more.md#frag-fac762d6)</sub>
+<sub>`frag:5a294f4c` · L627–635 · uses [`quadGen`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`isOrderTwo_mul_t`](30-isOrderTwo_mul_t.md#frag-10ba493e), [`one_sub_eq_quadGen_or_conj`](29-isOrderTwo_t-and-3-more.md#frag-9918c6cb), [`isOrderTwo_t`](29-isOrderTwo_t-and-3-more.md#frag-fac762d6), [`IsOrderTwo.scaledDisc_sum_prod`](21-IsOrderTwo.scaledDisc_sum_prod.md#frag-5e31f02a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

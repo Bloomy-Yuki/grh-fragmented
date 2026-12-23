@@ -38,6 +38,7 @@ content_hash: 2941896e3e8f
 
 **Depends on:**
 - [`scaledIndexWeight`](02-frobGenericMatrix-and-9-more.md#frag-f6b0fae9)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`abs_indexWeight_le`](16-abs_indexWeight_le.md#frag-bb5f9da9)
 - [`one_lt_q`, `one_lt_P`](../TwistingData.lean/08-one_lt_P-and-1-more.md#frag-4617ac25) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
@@ -65,7 +66,7 @@ lemma abs_scaledIndexWeight_le {m : ℕ} (hm : m ≤ N) (b : Fin k) :
   rw [abs_of_nonneg (by positivity), div_le_one (zero_lt_one.trans T.one_lt_q), cast_pow T.P N]
   exact pow_le_pow_right₀ T.one_lt_P.le hm
 ```
-<sub>`frag:82eea410` · L647–653 · uses [`scaledIndexWeight`](02-frobGenericMatrix-and-9-more.md#frag-f6b0fae9), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`abs_indexWeight_le`](16-abs_indexWeight_le.md#frag-bb5f9da9), [`one_lt_q`](../TwistingData.lean/08-one_lt_P-and-1-more.md#frag-4617ac25), [`one_lt_P`](../TwistingData.lean/08-one_lt_P-and-1-more.md#frag-16ca8c15)</sub>
+<sub>`frag:82eea410` · L647–653 · uses [`scaledIndexWeight`](02-frobGenericMatrix-and-9-more.md#frag-f6b0fae9), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`abs_indexWeight_le`](16-abs_indexWeight_le.md#frag-bb5f9da9), [`one_lt_q`](../TwistingData.lean/08-one_lt_P-and-1-more.md#frag-4617ac25), [`one_lt_P`](../TwistingData.lean/08-one_lt_P-and-1-more.md#frag-16ca8c15)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

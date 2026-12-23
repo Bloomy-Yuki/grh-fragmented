@@ -36,6 +36,8 @@ content_hash: 611800b8b78d
 **Source:** [`src/New/Spanning/Unfolding/Climbing.lean` L160–173](../../../../../../src/New/Spanning/Unfolding/Climbing.lean#L160-L173) · **File overview:** [Climbing.lean](README.md)
 
 **Depends on:**
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FrameVector`, `vectorFixer`, `actionAt`](05-actionAt-and-2-more.md#frag-a9c44441)
 - [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -64,7 +66,7 @@ lemma mem_vectorFixer {i : Fin 2} {w : S.chosenPlaces i} {d : S.FrameVector w} {
       S.actionAt s (⟨i, w⟩, d.1) *ᵥ frameImage 1 *ᵥ d.2.val = frameImage 1 *ᵥ d.2.val :=
   .rfl
 ```
-<sub>`frag:6693f9c3` · L160–165 · uses [`FrameVector`](05-actionAt-and-2-more.md#frag-a9c44441), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`vectorFixer`](05-actionAt-and-2-more.md#frag-d7a5d1a5), [`actionAt`](05-actionAt-and-2-more.md#frag-6a6dd005), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d)</sub>
+<sub>`frag:6693f9c3` · L160–165 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FrameVector`](05-actionAt-and-2-more.md#frag-a9c44441), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`vectorFixer`](05-actionAt-and-2-more.md#frag-d7a5d1a5), [`actionAt`](05-actionAt-and-2-more.md#frag-6a6dd005), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +92,7 @@ lemma mem_vectorFixer_false {i : Fin 2} {w : S.chosenPlaces i}
       (s i w).val *ᵥ frameImage 1 *ᵥ v.val = frameImage 1 *ᵥ v.val :=
   .rfl
 ```
-<sub>`frag:b07e5b61` · L168–173 · uses [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`vectorFixer`](05-actionAt-and-2-more.md#frag-d7a5d1a5), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d)</sub>
+<sub>`frag:b07e5b61` · L168–173 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`vectorFixer`](05-actionAt-and-2-more.md#frag-d7a5d1a5), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

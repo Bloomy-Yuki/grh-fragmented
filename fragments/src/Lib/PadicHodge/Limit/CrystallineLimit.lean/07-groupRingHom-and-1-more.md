@@ -123,7 +123,7 @@ representation of Δ sending g to σ(w(g)), σ extended linearly. -/
 noncomputable abbrev viaGroupRing : Representation (PadicAlgCl p) Δ (σ.Index → PadicAlgCl p) :=
   matrixRep ((groupRingHom σ).toMonoidHom.comp w).toHomUnits
 ```
-<sub>`frag:d356e651` · L238–241 · uses [`matrixRep`](../../Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-98428bc9), [`groupRingHom`](#frag-c0454a84)</sub>
+<sub>`frag:d356e651` · L238–241 · uses [`PadicRep`](04-PadicRep.md#frag-7e2ffede), [`matrixRep`](../../Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-98428bc9), [`groupRingHom`](#frag-c0454a84)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

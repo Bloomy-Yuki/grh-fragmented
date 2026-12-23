@@ -115,7 +115,7 @@ TODO(agent): one line saying what this block is.
 lemma rank_insert (hcB : c ∉ B) : X.rank (insert c B) = X.rank B + X.length c := by
   rw [rank, rank, sum_insert hcB, add_comm (X.length c), add_assoc]
 ```
-<sub>`frag:91b94341` · L136–137 · uses [`rank`](03-block-and-6-more.md#frag-f331cfa5)</sub>
+<sub>`frag:91b94341` · L136–137 · uses [`rank`](03-block-and-6-more.md#frag-f331cfa5), [`CentreSystem`](02-CentreSystem.md#frag-9f0f3b5f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

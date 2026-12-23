@@ -37,6 +37,7 @@ content_hash: a19c2e1c14d7
 
 **Depends on:**
 - [`PrimeSevenModEight`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 - [`isSeriesGenerator_translatedY`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 - [`derivative_mem_integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/19-derivative_mem_integralSeriesRing.md#frag-d85575ea) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
@@ -63,7 +64,7 @@ differentiation. -/
 lemma norm_deriv_le_one {g : ℂ_[p]⟦X⟧} (hg : g ∈ C.integralSeriesRing) (n : ℕ) :
     ‖n ! * coeff n g‖ ≤ 1 := by
 ```
-<sub>`frag:403c4102` · L214–221 · uses [`PrimeSevenModEight`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673)</sub>
+<sub>`frag:403c4102` · L214–221 · uses [`PrimeSevenModEight`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +92,7 @@ TODO(agent): one line saying what this block is.
       simp [coeff_derivative, factorial_succ, mul_assoc, mul_comm]
     simpa [h_deriv] using ih (C.derivative_mem_integralSeriesRing hg)
 ```
-<sub>`frag:0a40251a` · L223–230 · uses [`isSeriesGenerator_translatedY`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b), [`derivative_mem_integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/19-derivative_mem_integralSeriesRing.md#frag-d85575ea)</sub>
+<sub>`frag:0a40251a` · L223–230 · uses [`isSeriesGenerator_translatedY`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/16-mem_integralSeriesRing-and-1-more.md#frag-c189330b), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`derivative_mem_integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/19-derivative_mem_integralSeriesRing.md#frag-d85575ea)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,8 +36,10 @@ content_hash: 82b56801058e
 **Source:** [`src/Lib/Weil/Construction/VacuumProjections.lean` L929–931](../../../../../../src/Lib/Weil/Construction/VacuumProjections.lean#L929-L931) · **File overview:** [VacuumProjections.lean](README.md)
 
 **Depends on:**
+- [`𝒮`, `ϱ`, `finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finitePart`](45-finitePart.md#frag-ed11d073)
-- [`ϱ`, `finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`semichar_ne_zero`](04-dataInner_finHeisenbergOp-and-4-more.md#frag-dfcc1a3f)
 - [`finHeisenbergOp_mem_finitePart`](47-finHeisenbergOp_mem_finitePart.md#frag-2d0b6a93)
 
@@ -65,7 +67,7 @@ content_hash: 82b56801058e
 lemma rho_finVec_mem_finitePart (hf : f ∈ V.finitePart) : V.ϱ (finVec x) f ∈ V.finitePart :=
   (smul_mem_iff _ (semichar_ne_zero _)).mp (finHeisenbergOp_mem_finitePart x hf)
 ```
-<sub>`frag:f5adb0a6` · L929–931 · uses [`finitePart`](45-finitePart.md#frag-ed11d073), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`semichar_ne_zero`](04-dataInner_finHeisenbergOp-and-4-more.md#frag-dfcc1a3f), [`finHeisenbergOp_mem_finitePart`](47-finHeisenbergOp_mem_finitePart.md#frag-2d0b6a93)</sub>
+<sub>`frag:f5adb0a6` · L929–931 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`finitePart`](45-finitePart.md#frag-ed11d073), [`ϱ`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finVec`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`semichar_ne_zero`](04-dataInner_finHeisenbergOp-and-4-more.md#frag-dfcc1a3f), [`finHeisenbergOp_mem_finitePart`](47-finHeisenbergOp_mem_finitePart.md#frag-2d0b6a93)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

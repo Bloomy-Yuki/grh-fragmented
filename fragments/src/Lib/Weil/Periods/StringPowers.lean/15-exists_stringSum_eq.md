@@ -38,6 +38,8 @@ content_hash: 1401df19b880
 **Depends on:**
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stringProj`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-25531d22) · `src/Lib/Weil/Periods/PointLattice.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stringSum`](13-stringSum.md#frag-deefe9ac)
 - [`powerCoeff`](02-powerCoeff-and-1-more.md#frag-8c62c8c0)
 - [`stringProj_eq_self_iff`](../PointLattice.lean/13-stringProj_apply_inl-and-9-more.md#frag-0e38f7e3) · `src/Lib/Weil/Periods/PointLattice.lean`
@@ -62,7 +64,7 @@ the projection `Y.stringProj` to the span of the string is a sum `∑ t i • �
 lemma exists_stringSum_eq [Fintype X] {y : ι → 𝔸f E} (hy : Y.stringProj y = y) :
     ∃ t : ℕ → 𝔸f E, Y.stringSum t = y := by
 ```
-<sub>`frag:63240261` · L287–290 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringProj`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-25531d22), [`stringSum`](13-stringSum.md#frag-deefe9ac)</sub>
+<sub>`frag:63240261` · L287–290 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringProj`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-25531d22), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stringSum`](13-stringSum.md#frag-deefe9ac)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +92,7 @@ TODO(agent): one line saying what this block is.
     rw [stringProj_eq_self_iff.1 (stringProj_stringSum t) a, stringProj_eq_self_iff.1 hy a]
   · simp [stringSum_apply_inr, t, ← mul_assoc, ← map_mul, Y.powerCoeff_ne_zero b]
 ```
-<sub>`frag:5468d8a0` · L292–299 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`powerCoeff`](02-powerCoeff-and-1-more.md#frag-8c62c8c0), [`stringProj_eq_self_iff`](../PointLattice.lean/13-stringProj_apply_inl-and-9-more.md#frag-0e38f7e3), [`stringProj_stringSum`](14-stringProj_stringSum-and-1-more.md#frag-40463ab6), [`stringSum_apply_inr`](14-stringProj_stringSum-and-1-more.md#frag-f11030ff), [`powerCoeff_ne_zero`](03-powerCoeff_of_lt-and-4-more.md#frag-f8c34438)</sub>
+<sub>`frag:5468d8a0` · L292–299 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`powerCoeff`](02-powerCoeff-and-1-more.md#frag-8c62c8c0), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stringProj_eq_self_iff`](../PointLattice.lean/13-stringProj_apply_inl-and-9-more.md#frag-0e38f7e3), [`stringProj_stringSum`](14-stringProj_stringSum-and-1-more.md#frag-40463ab6), [`stringSum_apply_inr`](14-stringProj_stringSum-and-1-more.md#frag-f11030ff), [`powerCoeff_ne_zero`](03-powerCoeff_of_lt-and-4-more.md#frag-f8c34438)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

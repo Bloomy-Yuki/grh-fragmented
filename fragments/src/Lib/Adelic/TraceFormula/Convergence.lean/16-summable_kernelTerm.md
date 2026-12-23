@@ -40,6 +40,7 @@ content_hash: a40571160942
 - [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`kernelTerm`](03-kernelTerm-and-2-more.md#frag-3491d5b0)
 - [`exists_tsum_enorm_kernelTerm_le_height`](15-exists_tsum_enorm_kernelTerm_le_height.md#frag-c04ada32)
 - [`eight_mul_sq_lt_of_thirteen_mul_cube_le`](02-norm_tsum_le_of_tsum_enorm_le-and-2-more.md#frag-10154d29)
@@ -71,7 +72,7 @@ theorem summable_kernelTerm {B : ℕ} {k : GInf E s → ℂ} (hB : 13 * card n ^
     (eight_mul_sq_lt_of_thirteen_mul_cube_le card_pos hB) φ hk
   exact Summable.of_enorm ((h_bound Z g x).trans_lt ENNReal.ofReal_lt_top).ne
 ```
-<sub>`frag:fcdd684e` · L299–309 · uses [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`kernelTerm`](03-kernelTerm-and-2-more.md#frag-3491d5b0), [`exists_tsum_enorm_kernelTerm_le_height`](15-exists_tsum_enorm_kernelTerm_le_height.md#frag-c04ada32), [`eight_mul_sq_lt_of_thirteen_mul_cube_le`](02-norm_tsum_le_of_tsum_enorm_le-and-2-more.md#frag-10154d29)</sub>
+<sub>`frag:fcdd684e` · L299–309 · uses [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`kernelTerm`](03-kernelTerm-and-2-more.md#frag-3491d5b0), [`exists_tsum_enorm_kernelTerm_le_height`](15-exists_tsum_enorm_kernelTerm_le_height.md#frag-c04ada32) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 3ac532c76853
 
 **Depends on:**
 - [`LongExactSeq.Hom`](03-LongExactSeq.Hom.md#frag-4e90818a)
+- [`LongExactSeq`](02-LongExactSeq.md#frag-d375fc5c)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -57,7 +58,7 @@ killed by c and by the connecting map δ is zero. -/
 lemma eq_zero_of_delta_eq_zero (h : LongExactSeq.Hom L L' a b c) (ha : Surjective (a n))
     (hb : Function.Injective (b n)) (x : L.C n) (hc : c n x = 0) (hδ : L.δ n x = 0) : x = 0 := by
 ```
-<sub>`frag:8454c538` · L253–257 · uses [`LongExactSeq.Hom`](03-LongExactSeq.Hom.md#frag-4e90818a)</sub>
+<sub>`frag:8454c538` · L253–257 · uses [`LongExactSeq.Hom`](03-LongExactSeq.Hom.md#frag-4e90818a), [`LongExactSeq`](02-LongExactSeq.md#frag-d375fc5c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -84,7 +85,7 @@ TODO(agent): one line saying what this block is.
   have hzw : L.f n w = z := hb (by rw [h.comm_f, hw'])
   rw [← hzw, (L.exact_f_g n).apply_apply_eq_zero]
 ```
-<sub>`frag:6c6a8267` · L259–265</sub>
+<sub>`frag:6c6a8267` · L259–265 · uses [`LongExactSeq`](02-LongExactSeq.md#frag-d375fc5c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 8c0b5e20d697
 **Depends on:**
 - [`quadInt`, `taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95) · `src/Lib/CM/Sigma/Basic.lean`
 - [`insepDegree`](11-insepDegree.md#frag-e99d4e55)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`exists_rescale_sigma_sq_eq`](17-exists_rescale_sigma_sq_eq.md#frag-9a3097a7)
 - [`exists_rescale_theta_eq_pow_mul_of_mem_quadInt`](19-exists_rescale_theta_eq_pow_mul_of_mem_quadInt.md#frag-901bc5a1)
 - [`translatedX`, `θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad) · `src/Lib/CM/Sigma/Basic.lean`
@@ -78,7 +79,7 @@ of `C.translatedY`. -/
 lemma insepDegree_le {α : ℂ} (hα : α ∈ quadInt d) (hα₀ : α ≠ 0) {ν : ℕ} (hν : α * conj α = ν) :
     C.insepDegree (p := p) α ≤ ν := by
 ```
-<sub>`frag:cc09ba83` · L359–367 · uses [`quadInt`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`insepDegree`](11-insepDegree.md#frag-e99d4e55)</sub>
+<sub>`frag:cc09ba83` · L359–367 · uses [`quadInt`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`insepDegree`](11-insepDegree.md#frag-e99d4e55), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +125,7 @@ TODO(agent): one line saying what this block is.
     _ ≤ 2 * ν := by gcongr
   exact (ENat.mul_le_mul_left_iff two_ne_zero (ENat.ofNat_ne_top 2)).1 h_two
 ```
-<sub>`frag:ca7b9e3c` · L369–394 · uses [`exists_rescale_sigma_sq_eq`](17-exists_rescale_sigma_sq_eq.md#frag-9a3097a7), [`exists_rescale_theta_eq_pow_mul_of_mem_quadInt`](19-exists_rescale_theta_eq_pow_mul_of_mem_quadInt.md#frag-901bc5a1), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`taylorVia_translatedX_mem_integralSeriesRing`](../IntegralParameter.lean/18-taylorVia_translatedX_mem_integralSeriesRing.md#frag-3e94fcb6), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`constantCoeff_taylorVia`](../../Sigma/ThetaSections.lean/50-constantCoeff_taylorVia-and-3-more.md#frag-45069004) +11 more</sub>
+<sub>`frag:ca7b9e3c` · L369–394 · uses [`exists_rescale_sigma_sq_eq`](17-exists_rescale_sigma_sq_eq.md#frag-9a3097a7), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`exists_rescale_theta_eq_pow_mul_of_mem_quadInt`](19-exists_rescale_theta_eq_pow_mul_of_mem_quadInt.md#frag-901bc5a1), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`integralSeriesRing`](../IntegralParameter.lean/15-integralSeriesRing.md#frag-4febd673), [`taylorVia_translatedX_mem_integralSeriesRing`](../IntegralParameter.lean/18-taylorVia_translatedX_mem_integralSeriesRing.md#frag-3e94fcb6), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

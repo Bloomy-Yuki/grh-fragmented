@@ -36,7 +36,9 @@ content_hash: 591bbe25a320
 **Source:** [`src/Lib/Weil/Periods/Grading.lean` L552–558](../../../../../../src/Lib/Weil/Periods/Grading.lean#L552-L558) · **File overview:** [Grading.lean](README.md)
 
 **Depends on:**
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Grading`](03-Grading.md#frag-8d1e1435)
 - [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`gradedGram`](02-gradedBlocks-and-2-more.md#frag-8797489a)
 
@@ -61,7 +63,7 @@ lemma submatrix_inl_map_J :
       stdForm E (1 : X → ℤˣ) := by
   simp [← ext_iff, Y.gram_eq, gradedGram, Matrix.one_apply]
 ```
-<sub>`frag:63b70c25` · L552–558 · uses [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`gradedGram`](02-gradedBlocks-and-2-more.md#frag-8797489a)</sub>
+<sub>`frag:63b70c25` · L552–558 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`Grading`](03-Grading.md#frag-8d1e1435), [`stdForm`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-bfbd2a9a), [`gradedGram`](02-gradedBlocks-and-2-more.md#frag-8797489a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,7 +36,7 @@ content_hash: 585992a5b3cc
 **Source:** [`src/Lib/Weil/MixedModel/SchwartzBruhat.lean` L233–242](../../../../../../src/Lib/Weil/MixedModel/SchwartzBruhat.lean#L233-L242) · **File overview:** [SchwartzBruhat.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsSchwartzBruhat`](03-IsSchwartzBruhat.md#frag-6331077d)
 - [`comp`](13-comp.md#frag-29665f91)
 
@@ -45,6 +45,9 @@ content_hash: 585992a5b3cc
 - [`eventually_const`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/34-eventually_const.md#frag-29bc9b05) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`New.SiegelWeil.exists_zeroTerm_omega_schrodingerOp_eq_smul`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/35-New.SiegelWeil.exists_zeroTerm_omega_schrodingerOp_eq_smul.md#frag-284cd305) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`omega_schrodingerOp`](../NamedData.lean/23-omega_schrodingerOp.md#frag-a2ec0192) · `src/Lib/Weil/MixedModel/NamedData.lean`
+- [`instance (t : (𝔸f E)ˣ) (z : n → 𝔸f E) : IsSchwartzBruhat S…`](18-instance-t-Af-E-x-z-n-Af-E-IsSchwartzBruhat-S.md#frag-dba99500)
+- [`instance (A : Gf E r) : IsSchwartzBruhat O.places (O.transl…`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/48-instance-A-Gf-E-r-IsSchwartzBruhat-O.places-O.transl.md#frag-842bdd67) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`isSchwartzBruhat_liftFn_mul`](../../../../New/UpperBound/Objects/Columns.lean/16-isSchwartzBruhat_liftFn_mul.md#frag-3223923f) · `src/New/UpperBound/Objects/Columns.lean`
 <!-- /frag:links -->
 
 <a id="frag-ca6a77ba"></a>
@@ -60,7 +63,7 @@ TODO(agent): one line saying what this block is.
 instance comp_add (y : n → 𝔸f E) : IsSchwartzBruhat S fun x : n → 𝔸f E ↦ Ψ (x + y) := by
   simpa using comp (A := diagonal 1) 1 (by simp) y
 ```
-<sub>`frag:ca6a77ba` · L233–235 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsSchwartzBruhat`](03-IsSchwartzBruhat.md#frag-6331077d), [`comp`](13-comp.md#frag-29665f91)</sub>
+<sub>`frag:ca6a77ba` · L233–235 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsSchwartzBruhat`](03-IsSchwartzBruhat.md#frag-6331077d), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`comp`](13-comp.md#frag-29665f91)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -85,7 +88,7 @@ instance comp_mulVec (g : GL n (𝔸f E)) :
     IsSchwartzBruhat S fun x : n → 𝔸f E ↦ Ψ (g.val *ᵥ x) := by
   simpa using comp g.inv (by simp) 0
 ```
-<sub>`frag:ef4a6634` · L238–242 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsSchwartzBruhat`](03-IsSchwartzBruhat.md#frag-6331077d), [`comp`](13-comp.md#frag-29665f91)</sub>
+<sub>`frag:ef4a6634` · L238–242 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsSchwartzBruhat`](03-IsSchwartzBruhat.md#frag-6331077d), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`comp`](13-comp.md#frag-29665f91)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

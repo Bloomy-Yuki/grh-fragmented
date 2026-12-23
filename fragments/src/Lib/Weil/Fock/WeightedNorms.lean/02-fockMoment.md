@@ -36,6 +36,7 @@ content_hash: b2547721664c
 **Source:** [`src/Lib/Weil/Fock/WeightedNorms.lean` L62–67](../../../../../../src/Lib/Weil/Fock/WeightedNorms.lean#L62-L67) · **File overview:** [WeightedNorms.lean](README.md)
 
 **Depends on:**
+- [`fockSpace`](../Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f) · `src/Lib/Weil/Fock/Basic.lean`
 - [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 
 **Used by:**
@@ -97,7 +98,7 @@ Lebesgue measure divided by π^|ι|. -/
 noncomputable def fockMoment : ENNReal := ∫⁻ y : ι → ℂ,
   (1 + ‖y‖ₑ) ^ N * ‖v y‖ₑ ∂normalizedVolume ι
 ```
-<sub>`frag:6dab8915` · L62–67 · uses [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342)</sub>
+<sub>`frag:6dab8915` · L62–67 · uses [`fockSpace`](../Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

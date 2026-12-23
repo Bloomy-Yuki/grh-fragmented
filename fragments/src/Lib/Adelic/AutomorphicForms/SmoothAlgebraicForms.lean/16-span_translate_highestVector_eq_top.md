@@ -36,6 +36,7 @@ content_hash: 1a23847227ed
 **Source:** [`src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean` L397–408](../../../../../../src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean#L397-L408) · **File overview:** [SmoothAlgebraicForms.lean](README.md)
 
 **Depends on:**
+- [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`conjWeylRep`, `highestVector`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-f9dcede3) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`eq_zero_of_forall_map_translate_highestVector_eq_zero`](15-eq_zero_of_forall_gramForm_translate_eq_zero-and-1-more.md#frag-54dfdf7e)
@@ -67,7 +68,7 @@ lemma span_translate_highestVector_eq_top [DecidableEq n]
   exact hf_ne <| eq_zero_of_forall_map_translate_highestVector_eq_zero hl e f
     fun x ↦ hf_ker (Submodule.subset_span ⟨x, rfl⟩)
 ```
-<sub>`frag:1fa67788` · L397–408 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`conjWeylRep`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-f9dcede3), [`highestVector`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-32a53e4a), [`eq_zero_of_forall_map_translate_highestVector_eq_zero`](15-eq_zero_of_forall_gramForm_translate_eq_zero-and-1-more.md#frag-54dfdf7e)</sub>
+<sub>`frag:1fa67788` · L397–408 · uses [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`conjWeylRep`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-f9dcede3), [`highestVector`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-32a53e4a), [`eq_zero_of_forall_map_translate_highestVector_eq_zero`](15-eq_zero_of_forall_gramForm_translate_eq_zero-and-1-more.md#frag-54dfdf7e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

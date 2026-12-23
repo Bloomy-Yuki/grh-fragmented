@@ -39,10 +39,10 @@ content_hash: b23d19770390
 
 **Depends on:**
 - [`IsRelAffine`](../FilteredLimits.lean/19-IsRelAffine.md#frag-255da5da) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`PointFunctor`, `TestRing`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsRelAffine.baseChange`](../FilteredLimits.lean/20-IsRelAffine.baseChange-and-2-more.md#frag-0cc89cba) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`isPullback_iff`](../BijectiveComparisons.lean/27-isPullback_iff.md#frag-2edaca94) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`TestRing`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d99cc31f) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`H`, `H.map`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
@@ -67,7 +67,7 @@ lemma IsRelAffine.preimage (h : IsRelAffine U.ι) (f : X ⟶ Y) : IsRelAffine (U
   rw [isPullback_iff]
   aesop (add simp [ExistsUnique, toFunctor])
 ```
-<sub>`frag:17054a65` · L73–80 · uses [`IsRelAffine`](../FilteredLimits.lean/19-IsRelAffine.md#frag-255da5da), [`IsRelAffine.baseChange`](../FilteredLimits.lean/20-IsRelAffine.baseChange-and-2-more.md#frag-0cc89cba), [`isPullback_iff`](../BijectiveComparisons.lean/27-isPullback_iff.md#frag-2edaca94)</sub>
+<sub>`frag:17054a65` · L73–80 · uses [`IsRelAffine`](../FilteredLimits.lean/19-IsRelAffine.md#frag-255da5da), [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`IsRelAffine.baseChange`](../FilteredLimits.lean/20-IsRelAffine.baseChange-and-2-more.md#frag-0cc89cba), [`isPullback_iff`](../BijectiveComparisons.lean/27-isPullback_iff.md#frag-2edaca94)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

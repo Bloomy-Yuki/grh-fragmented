@@ -36,7 +36,9 @@ content_hash: 97b8507d3a04
 **Source:** [`src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean` L99–105](../../../../../../src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean#L99-L105) · **File overview:** [TameSelmerCocycles.lean](README.md)
 
 **Depends on:**
+- [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`selmerModule`](../../../GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`mem_selmerModule_of_eq_zero_on_inertiaAbove`](03-mem_selmerModule_of_eq_zero_on_inertiaAbove.md#frag-9f4d0b87)
 
 **Used by:**
@@ -67,7 +69,7 @@ lemma mem_selmerModule_of_subset (hc : c ∈ selmerModule ρ S L B) (hKL : K ⊆
 
 end SelmerMembership
 ```
-<sub>`frag:a6b04799` · L99–105 · uses [`selmerModule`](../../../GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`mem_selmerModule_of_eq_zero_on_inertiaAbove`](03-mem_selmerModule_of_eq_zero_on_inertiaAbove.md#frag-9f4d0b87)</sub>
+<sub>`frag:a6b04799` · L99–105 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`selmerModule`](../../../GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`mem_selmerModule_of_eq_zero_on_inertiaAbove`](03-mem_selmerModule_of_eq_zero_on_inertiaAbove.md#frag-9f4d0b87)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

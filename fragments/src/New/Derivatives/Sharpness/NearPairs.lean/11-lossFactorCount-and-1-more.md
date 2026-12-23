@@ -96,7 +96,7 @@ TODO(agent): one line saying what this block is.
 noncomputable def lossProduct (D : Data P) (l : ℕ) : ℕ :=
   (l - D.lossFactorCount + 1).ascFactorial D.lossFactorCount
 ```
-<sub>`frag:f6ab38e8` · L258–261 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`lossFactorCount`](#frag-32ebcbde)</sub>
+<sub>`frag:f6ab38e8` · L258–261 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`lossFactorCount`](#frag-32ebcbde)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

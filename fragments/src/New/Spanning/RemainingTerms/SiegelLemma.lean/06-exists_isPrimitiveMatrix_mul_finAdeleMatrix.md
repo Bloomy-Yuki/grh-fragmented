@@ -99,7 +99,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨a, -, ha⟩ := exists_preimageLattice_eq_colLattice ⟨finAdeleMatrix l * L, h_left⟩
   exact ⟨y, a, ⟨l, hl⟩, hy, by rwa [← H.mul_assoc]⟩
 ```
-<sub>`frag:4d9a839f` · L158–164 · uses [`Filling.exists_hasLeftInv_colSpan_eq`](../../../../Lib/Adelic/Witt/WittTheorem.lean/08-Filling.exists_hasLeftInv_colSpan_eq.md#frag-ca475b1f), [`finAdeleMatrix`](02-finAdeleMatrix.md#frag-44a30aad), [`exists_preimageLattice_eq_colLattice`](../../../../Lib/General/NumberTheory/LatticeCovolumes.lean/09-exists_preimageLattice_eq_colLattice.md#frag-6cb8b1fa)</sub>
+<sub>`frag:4d9a839f` · L158–164 · uses [`Filling.exists_hasLeftInv_colSpan_eq`](../../../../Lib/Adelic/Witt/WittTheorem.lean/08-Filling.exists_hasLeftInv_colSpan_eq.md#frag-ca475b1f), [`finAdeleMatrix`](02-finAdeleMatrix.md#frag-44a30aad), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`exists_preimageLattice_eq_colLattice`](../../../../Lib/General/NumberTheory/LatticeCovolumes.lean/09-exists_preimageLattice_eq_colLattice.md#frag-6cb8b1fa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

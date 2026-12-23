@@ -40,6 +40,7 @@ content_hash: 32b260dce040
 - [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HodgeH`, `HodgeH.map`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`map_comp`](../../Etale/Basic.lean/33-map_id-and-2-more.md#frag-e1588403) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`mapHom`](../../Etale/Basic.lean/34-mapHom.md#frag-b503f562) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
@@ -89,7 +90,7 @@ TODO(agent): one line saying what this block is.
 lemma HodgeH.map_zero {N : AbFunctor (CommAlg k)} : ξ.map (N' := N) 0 = 0 :=
   ((H.mapHom ..).flip ξ).map_zero
 ```
-<sub>`frag:c6d28db6` · L967–969 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HodgeH.map`](../Site.lean/19-HodgeH-and-1-more.md#frag-38512370), [`mapHom`](../../Etale/Basic.lean/34-mapHom.md#frag-b503f562)</sub>
+<sub>`frag:c6d28db6` · L967–969 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HodgeH.map`](../Site.lean/19-HodgeH-and-1-more.md#frag-38512370), [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`mapHom`](../../Etale/Basic.lean/34-mapHom.md#frag-b503f562)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

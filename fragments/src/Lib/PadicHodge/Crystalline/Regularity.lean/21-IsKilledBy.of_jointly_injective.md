@@ -37,6 +37,8 @@ content_hash: 07bf374c039b
 **Source:** [`src/Lib/PadicHodge/Crystalline/Regularity.lean` L512–550](../../../../../../src/Lib/PadicHodge/Crystalline/Regularity.lean#L512-L550) · **File overview:** [Regularity.lean](README.md)
 
 **Depends on:**
+- [`IsWeilPair`](../Basic.lean/06-IsWeilPair.md#frag-2704684d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`OverGp`](../Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`nearOne`](../Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsKilledBy`, `coeffEnd`](../Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsPotentiallyCrystalline`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
@@ -71,7 +73,7 @@ lemma IsKilledBy.of_jointly_injective (h_le : nearOne Γ ⊔ pure s ≤ F)
     (hP : Polynomial.map φ Q = P) (hφ : ∀ (i : κ) (a : R') (x : T'), f i (a • x) = φ a • f i x) :
     IsKilledBy ρ' s m Q := by
 ```
-<sub>`frag:a0f7892f` · L512–523 · uses [`nearOne`](../Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`IsKilledBy`](../Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68)</sub>
+<sub>`frag:a0f7892f` · L512–523 · uses [`IsWeilPair`](../Basic.lean/06-IsWeilPair.md#frag-2704684d), [`OverGp`](../Basic.lean/02-OverGp.md#frag-ff0646e8), [`nearOne`](../Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`IsKilledBy`](../Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +119,7 @@ TODO(agent): one line saying what this block is.
   refine ⟨h_pcr, ext fun x ↦ hΨ.injective ?_⟩
   simp [h_comm, hP, h_zero]
 ```
-<sub>`frag:c61724c4` · L525–550 · uses [`IsPotentiallyCrystalline`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`coeffEnd`](../Basic.lean/15-coeffEnd-and-1-more.md#frag-118977e3), [`linearFrob`](../Basic.lean/12-jump-and-2-more.md#frag-070596fe), [`IsAdmissible.of_jointly_injective`](12-IsAdmissible.of_jointly_injective-and-1-more.md#frag-15cad375), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`baseChange_linearFrob`](18-baseChange_linearFrob.md#frag-9243f7e0), [`exists_leftInverse_baseChange`](07-exists_leftInverse_baseChange.md#frag-82af922c)</sub>
+<sub>`frag:c61724c4` · L525–550 · uses [`IsPotentiallyCrystalline`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`coeffEnd`](../Basic.lean/15-coeffEnd-and-1-more.md#frag-118977e3), [`linearFrob`](../Basic.lean/12-jump-and-2-more.md#frag-070596fe), [`IsAdmissible.of_jointly_injective`](12-IsAdmissible.of_jointly_injective-and-1-more.md#frag-15cad375), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`baseChange_linearFrob`](18-baseChange_linearFrob.md#frag-9243f7e0), [`IsWeilPair`](../Basic.lean/06-IsWeilPair.md#frag-2704684d), [`OverGp`](../Basic.lean/02-OverGp.md#frag-ff0646e8) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

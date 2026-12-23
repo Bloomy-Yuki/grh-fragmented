@@ -37,6 +37,7 @@ content_hash: 88b5f50541bb
 **Source:** [`src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean` L155–191](../../../../../../src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean#L155-L191) · **File overview:** [SplitPrimeReciprocity.lean](README.md)
 
 **Depends on:**
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4)
 - [`mem_trivialisedCocycles`](03-mem_trivialisedCocycles.md#frag-19caef3d)
@@ -64,7 +65,7 @@ lemma exists_mem_of_orbit_reps {κ : Sort*} {x : κ → X}
     (h_stab : ∀ (i : κ) (g : G), g • x i = x i → z g = V.ρ g (m i) - m i) :
     ∃ f : X → V, (f, z) ∈ V.trivialisedCocycles X I ∧ ∀ i : κ, f (x i) = m i := by
 ```
-<sub>`frag:fa0d352c` · L155–162 · uses [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4)</sub>
+<sub>`frag:fa0d352c` · L155–162 · uses [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`trivialisedCocycles`](02-trivialisedCocycles.md#frag-8f9c06e4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +113,7 @@ TODO(agent): one line saying what this block is.
     have h_fix : s (x j) • x j = x j := by simpa only [← h_index] using hs (x j)
     simp only [← h_index, h_stab j _ h_fix, sub_sub_cancel]
 ```
-<sub>`frag:e40eb16f` · L164–191 · uses [`mem_trivialisedCocycles`](03-mem_trivialisedCocycles.md#frag-19caef3d)</sub>
+<sub>`frag:e40eb16f` · L164–191 · uses [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`mem_trivialisedCocycles`](03-mem_trivialisedCocycles.md#frag-19caef3d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

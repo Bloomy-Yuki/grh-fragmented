@@ -38,6 +38,7 @@ content_hash: a0836f4fd87a
 **Depends on:**
 - [`IsHermitianInvolution`](../../../General/LinearAlgebra/HermitianMatrices.lean/14-IsHermitianInvolution-and-2-more.md#frag-1992e3b3) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 - [`J₁`](08-G1-and-9-more.md#frag-086b4b97)
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`exists_besselSystem`](../../../../New/Spanning/Bessel/FillingData.lean/14-exists_besselSystem.md#frag-c65938ee) · `src/New/Spanning/Bessel/FillingData.lean`
@@ -57,7 +58,7 @@ instance isHermitianInvolution_J₁ : IsHermitianInvolution 𝔰.J₁ where
   isHermitian := ext <| by simp [eq_comm, splitGram, middleGram, Matrix.one_apply]
   mul_self := ext <| by simp [eq_comm, splitGram, middleGram, mul_apply, Matrix.one_apply]
 ```
-<sub>`frag:3dc64480` · L369–372 · uses [`IsHermitianInvolution`](../../../General/LinearAlgebra/HermitianMatrices.lean/14-IsHermitianInvolution-and-2-more.md#frag-1992e3b3), [`J₁`](08-G1-and-9-more.md#frag-086b4b97)</sub>
+<sub>`frag:3dc64480` · L369–372 · uses [`IsHermitianInvolution`](../../../General/LinearAlgebra/HermitianMatrices.lean/14-IsHermitianInvolution-and-2-more.md#frag-1992e3b3), [`J₁`](08-G1-and-9-more.md#frag-086b4b97), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

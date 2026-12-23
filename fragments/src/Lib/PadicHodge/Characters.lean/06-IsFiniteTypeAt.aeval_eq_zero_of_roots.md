@@ -44,7 +44,11 @@ content_hash: abfe213c3419
 - [`inertiaGroup`](../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`map_eq_zero_of_roots`](../Crystalline/Regularity.lean/05-map_eq_zero_of_roots.md#frag-347b652b) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`isParahoricCompatible_galRep`](../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/16-isParahoricCompatible_galRep.md#frag-13f1df8c) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`pow_chosenGroupOrder_eq_one_of_mem_inertiaAbove`](../../../New/Congruences/FirstOrder/TraceRelations.lean/29-pow_chosenGroupOrder_eq_one_of_mem_inertiaAbove.md#frag-25a8f56a) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`IsRepOfType.exists_inertia_isRoot_charpoly`](../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/14-IsRepOfType.exists_inertia_isRoot_charpoly.md#frag-7d8f09e6) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-40e05e59) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 <!-- /frag:links -->
 
 <a id="frag-1d2d7c26"></a>

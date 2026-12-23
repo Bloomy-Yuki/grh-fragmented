@@ -38,6 +38,7 @@ content_hash: 1813fda09648
 
 **Depends on:**
 - [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6)
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`DividedSplitting.stackOverGenScalar`](20-DividedSplitting.stackOverGenScalar.md#frag-66a06a9c)
 
@@ -70,7 +71,7 @@ def IsBlockNormalised (V : DividedSplitting N m a O z)
     V.stackOverGenScalar s * x.submatrix (V.ε ∘ inl) id =
       V.stackOverGenScalar s * inclMatrix O.chosenModulusSq.ResidueRing V.fixedEmb
 ```
-<sub>`frag:c1a855ec` · L523–532 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`DividedSplitting.stackOverGenScalar`](20-DividedSplitting.stackOverGenScalar.md#frag-66a06a9c)</sub>
+<sub>`frag:c1a855ec` · L523–532 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`DividedSplitting.stackOverGenScalar`](20-DividedSplitting.stackOverGenScalar.md#frag-66a06a9c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

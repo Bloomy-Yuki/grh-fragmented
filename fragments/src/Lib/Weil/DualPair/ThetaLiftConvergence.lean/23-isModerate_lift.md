@@ -36,10 +36,12 @@ content_hash: 4a59a2acf48b
 **Source:** [`src/Lib/Weil/DualPair/ThetaLiftConvergence.lean` L501–515](../../../../../../src/Lib/Weil/DualPair/ThetaLiftConvergence.lean#L501-L515) · **File overview:** [ThetaLiftConvergence.lean](README.md)
 
 **Depends on:**
+- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsModerate`, `height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-4d16fb57) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`Space.lift`](08-Space.lift.md#frag-2088a68b)
-- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`exists_norm_theta_mul_le`](18-exists_norm_theta_mul_le.md#frag-8731c3e2)
 - [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 
@@ -60,7 +62,7 @@ TODO(agent): one line saying what this block is.
 group of `T`: its norm is at most a constant times a power of the height. -/
 lemma isModerate_lift (hy : y ∈ S.rapidFunctions) : T.IsModerate (lift K φ y) := by
 ```
-<sub>`frag:1fa2b3b4` · L501–503 · uses [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59), [`IsModerate`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-4d16fb57), [`Space.lift`](08-Space.lift.md#frag-2088a68b)</sub>
+<sub>`frag:1fa2b3b4` · L501–503 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsModerate`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-4d16fb57), [`Space.lift`](08-Space.lift.md#frag-2088a68b), [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +93,7 @@ TODO(agent): one line saying what this block is.
         norm_integral_le_of_norm_le_const (.of_forall fun g ↦ h_bound φ g h)
     _ = S.quotMeasure.real Set.univ * |C| * ‖φ‖ * T.height h ^ A := by ring
 ```
-<sub>`frag:848f1b91` · L505–515 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`exists_norm_theta_mul_le`](18-exists_norm_theta_mul_le.md#frag-8731c3e2), [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`Space.lift`](08-Space.lift.md#frag-2088a68b)</sub>
+<sub>`frag:848f1b91` · L505–515 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`exists_norm_theta_mul_le`](18-exists_norm_theta_mul_le.md#frag-8731c3e2), [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`Space.lift`](08-Space.lift.md#frag-2088a68b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

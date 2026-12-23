@@ -39,6 +39,8 @@ content_hash: b8fbd4a7b576
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Classes`, `G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`besselKernel`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-3b23b64f) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`reducedIndicator`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-0c8326b5) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -51,6 +53,7 @@ content_hash: b8fbd4a7b576
 - [`exists_classUnipotent_mul_mem_boxedPoints`](../../Unfolding/Packing.lean/17-exists_classUnipotent_mul_mem_boxedPoints.md#frag-910c495d) · `src/New/Spanning/Unfolding/Packing.lean`
 - [`IsNear`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-c81775c9) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`mem_boxedPoints_of_reducedIndicator_ne_zero`](../Box.lean/09-inCut_of_mem_boxedPoints-and-1-more.md#frag-a317ec94) · `src/New/Spanning/RemainingTerms/Box.lean`
+- [`IsNear.mul_of_mem_besselU0`](../../Unfolding/Terms.lean/28-IsNear.mul_of_mem_besselU0.md#frag-ae09a3b8) · `src/New/Spanning/Unfolding/Terms.lean`
 
 **Used by:**
 - [`toReal_smul_besselKernel_eq_zero`](15-toReal_smul_besselKernel_eq_zero.md#frag-ca52dc8e)
@@ -79,7 +82,7 @@ lemma exists_isNearRepresentative_of_besselKernel_ne_zero [HasPrimitiveRoot5040 
       DoubleCoset.mk (S.classUnipotent₀ c) (S.classUnipotent c') δ =
         DoubleCoset.mk (S.classUnipotent₀ c) (S.classUnipotent c') γ := by
 ```
-<sub>`frag:83f420ae` · L400–412 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselKernel`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-3b23b64f), [`reducedIndicator`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-0c8326b5), [`IsNearRepresentative`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-7e0802c6), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee) +1 more</sub>
+<sub>`frag:83f420ae` · L400–412 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselKernel`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-3b23b64f), [`reducedIndicator`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-0c8326b5) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +120,7 @@ TODO(agent): one line saying what this block is.
     ⟨h_near.mul_of_mem_besselU0 ha.2 hb_fix, by simp [← out_eq]⟩, ?_⟩
   exact ((DoubleCoset.eq ..).2 ⟨a, ha, u⁻¹ * b, mul_mem (inv_mem hu) hb_unip, by group⟩).symm
 ```
-<sub>`frag:ce8a3cd7` · L414–431 · uses [`InCut`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-60ce504a), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`inCut_of_besselKernel_ne_zero`](../SchurTest.lean/03-inCut_of_besselKernel_ne_zero.md#frag-ed3653e4), [`classUnipotent`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`boxedPoints`](../Box.lean/08-boxedPoints.md#frag-794c8159), [`exists_classUnipotent_mul_mem_boxedPoints`](../../Unfolding/Packing.lean/17-exists_classUnipotent_mul_mem_boxedPoints.md#frag-910c495d), [`IsNear`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-c81775c9), [`mem_boxedPoints_of_reducedIndicator_ne_zero`](../Box.lean/09-inCut_of_mem_boxedPoints-and-1-more.md#frag-a317ec94) +1 more</sub>
+<sub>`frag:ce8a3cd7` · L414–431 · uses [`InCut`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-60ce504a), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`inCut_of_besselKernel_ne_zero`](../SchurTest.lean/03-inCut_of_besselKernel_ne_zero.md#frag-ed3653e4), [`classUnipotent`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`boxedPoints`](../Box.lean/08-boxedPoints.md#frag-794c8159), [`exists_classUnipotent_mul_mem_boxedPoints`](../../Unfolding/Packing.lean/17-exists_classUnipotent_mul_mem_boxedPoints.md#frag-910c495d) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

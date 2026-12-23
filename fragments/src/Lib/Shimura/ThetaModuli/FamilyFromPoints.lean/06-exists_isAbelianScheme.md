@@ -44,6 +44,7 @@ content_hash: 0d7420311f64
 - [`hom_ext`](../../../General/Geometry/DenseComplexPoints.lean/07-hom_ext.md#frag-8bd6a23d) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
 - [`IsAdditive`](../../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-6cb39543) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`isAdditive_of_universal`](../../AbelianScheme/Basic.lean/08-isAdditive_of_universal.md#frag-40807f7f) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
+- [`IsDenseFamily.surjective`](../../../General/Geometry/DenseComplexPoints.lean/05-IsDenseFamily.surjective.md#frag-af6bfa73) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
 - [`smooth_of_allSpecializeTo_isReduced`](05-smooth_of_allSpecializeTo_isReduced.md#frag-a4f086af)
 
 **Used by:**
@@ -153,7 +154,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨{ toSmooth := smooth_of_allSpecializeTo_isReduced h_reduced, nsmul_surjective := h_onto },
     moduleObj, fun i ↦ .mk' (e i) (hm i), rfl, hf⟩
 ```
-<sub>`frag:7b59fd15` · L277–329 · uses [`New.IsSeparatingFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-87297b4b), [`IsSeparatingFamily.prod`](../../../General/Geometry/GeometricPoints.lean/21-IsSeparatingFamily.prod.md#frag-e1cb84b6), [`hom_ext`](../../../General/Geometry/DenseComplexPoints.lean/07-hom_ext.md#frag-8bd6a23d), [`IsAdditive`](../../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-6cb39543), [`isAdditive_of_universal`](../../AbelianScheme/Basic.lean/08-isAdditive_of_universal.md#frag-40807f7f), [`ModuleObj`](../../AbelianScheme/Basic.lean/03-ModuleObj.md#frag-97bb3d1b), [`New.IsDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-031506d2), [`smooth_of_allSpecializeTo_isReduced`](05-smooth_of_allSpecializeTo_isReduced.md#frag-a4f086af)</sub>
+<sub>`frag:7b59fd15` · L277–329 · uses [`New.IsSeparatingFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-87297b4b), [`IsSeparatingFamily.prod`](../../../General/Geometry/GeometricPoints.lean/21-IsSeparatingFamily.prod.md#frag-e1cb84b6), [`hom_ext`](../../../General/Geometry/DenseComplexPoints.lean/07-hom_ext.md#frag-8bd6a23d), [`IsAdditive`](../../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-6cb39543), [`isAdditive_of_universal`](../../AbelianScheme/Basic.lean/08-isAdditive_of_universal.md#frag-40807f7f), [`ModuleObj`](../../AbelianScheme/Basic.lean/03-ModuleObj.md#frag-97bb3d1b), [`New.IsDenseFamily`](../../../General/Geometry/DenseComplexPoints.lean/03-New.IsDenseFamily-and-1-more.md#frag-031506d2), [`IsDenseFamily.surjective`](../../../General/Geometry/DenseComplexPoints.lean/05-IsDenseFamily.surjective.md#frag-af6bfa73) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

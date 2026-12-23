@@ -36,8 +36,11 @@ content_hash: ecb270007bf3
 **Source:** [`src/New/Spanning/Unfolding/CutoffIntegral.lean` L90–99](../../../../../../src/New/Spanning/Unfolding/CutoffIntegral.lean#L90-L99) · **File overview:** [CutoffIntegral.lean](README.md)
 
 **Depends on:**
-- [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Classes`, `G`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`amplitude`, `amplitudeMajorant`](../Setup.lean/28-amplitude-and-2-more.md#frag-98704a8b) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76) · `src/New/Spanning/Bessel/Basic.lean`
 - [`enorm_toReal_smul_le`](../../../../Lib/General/Measure/IntegralOperators.lean/12-enorm_toReal_smul_le-and-2-more.md#frag-1d29da73) · `src/Lib/General/Measure/IntegralOperators.lean`
 
 **Used by:**
@@ -65,7 +68,7 @@ end New.Filling
 
 end AmplitudeBounds
 ```
-<sub>`frag:b551edca` · L90–99 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`amplitude`](../Setup.lean/28-amplitude-and-2-more.md#frag-98704a8b), [`amplitudeMajorant`](../Setup.lean/28-amplitude-and-2-more.md#frag-c32711a0), [`enorm_toReal_smul_le`](../../../../Lib/General/Measure/IntegralOperators.lean/12-enorm_toReal_smul_le-and-2-more.md#frag-1d29da73)</sub>
+<sub>`frag:b551edca` · L90–99 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`amplitude`](../Setup.lean/28-amplitude-and-2-more.md#frag-98704a8b), [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`amplitudeMajorant`](../Setup.lean/28-amplitude-and-2-more.md#frag-c32711a0), [`enorm_toReal_smul_le`](../../../../Lib/General/Measure/IntegralOperators.lean/12-enorm_toReal_smul_le-and-2-more.md#frag-1d29da73)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: 7a28452666a1
 
 **Depends on:**
 - [`LatticeStabilizerCoset`](08-LatticeStabilizerCoset.md#frag-8995ea2c)
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -89,7 +91,7 @@ lemma sum_tsum_discWeightIfRowVanishes_le [Fintype S.LatticeStabilizerCoset] (u 
         (ENNReal.ofReal ((200 * (numInfPlaces E * 𝔰.k) * rootDiscr E) ^
           (numInfPlaces E * (𝔰.k + 1) * l)) * 2 ^ 𝔰.k) := by
 ```
-<sub>`frag:09d0acae` · L625–645 · uses [`LatticeStabilizerCoset`](08-LatticeStabilizerCoset.md#frag-8995ea2c), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`BoundedDiscSublattice`](05-BoundedDiscSublattice-and-1-more.md#frag-cbf4c4b0), [`unimodularLattice`](05-BoundedDiscSublattice-and-1-more.md#frag-db547ee4), [`discWeightIfRowVanishes`](07-discWeightIfRowVanishes.md#frag-3ffef861), [`discriminantBound`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-e39cf498)</sub>
+<sub>`frag:09d0acae` · L625–645 · uses [`LatticeStabilizerCoset`](08-LatticeStabilizerCoset.md#frag-8995ea2c), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`BoundedDiscSublattice`](05-BoundedDiscSublattice-and-1-more.md#frag-cbf4c4b0), [`unimodularLattice`](05-BoundedDiscSublattice-and-1-more.md#frag-db547ee4) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -159,7 +161,7 @@ TODO(agent): one line saying what this block is.
 
 end Forms
 ```
-<sub>`frag:2eb2be56` · L647–696 · uses [`discriminantBound`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-e39cf498), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`saturatedLattice`](../Discriminants.lean/36-saturatedLattice.md#frag-2b7ee42c), [`submoduleIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-0cc942e2), [`BoundedDiscSublattice`](05-BoundedDiscSublattice-and-1-more.md#frag-cbf4c4b0), [`unimodularLattice`](05-BoundedDiscSublattice-and-1-more.md#frag-db547ee4), [`LatticeStabilizerCoset`](08-LatticeStabilizerCoset.md#frag-8995ea2c) +7 more</sub>
+<sub>`frag:2eb2be56` · L647–696 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`discriminantBound`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-e39cf498), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`saturatedLattice`](../Discriminants.lean/36-saturatedLattice.md#frag-2b7ee42c), [`submoduleIndex`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-0cc942e2), [`BoundedDiscSublattice`](05-BoundedDiscSublattice-and-1-more.md#frag-cbf4c4b0) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

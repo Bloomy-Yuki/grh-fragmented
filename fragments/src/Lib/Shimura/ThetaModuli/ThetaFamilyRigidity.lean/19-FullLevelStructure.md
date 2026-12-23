@@ -38,7 +38,9 @@ content_hash: ba6e733f8b16
 **Depends on:**
 - [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Index`, `levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`groupScheme`, `ThetaObject`](03-ThetaObject-and-2-more.md#frag-0ea4cb80)
+- [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3)
 - [`levelPoints`](08-levelPoints.md#frag-2f50dd9c)
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -48,10 +50,14 @@ content_hash: ba6e733f8b16
 - [`Variety.xiForm`](../PELThetaTori.lean/02-Variety.xiForm-and-1-more.md#frag-943600a4) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`lineBundle`](06-lineBundle.md#frag-37052a5c)
 - [`IsTranslationLift`, `coordSection`](../../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-3a766c7c) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`H0`](../../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`IsLinearSystem`](../../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 
 **Used by:**
 - [`comp_nsmul_id_eq_zero_of_torsionPoint`](../../CongruenceRelation/HeckeNeighbours.lean/13-comp_nsmul_id_eq_zero_of_torsionPoint.md#frag-4455073a) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`torsionPoint_comp_eq_of_mem_levelTorsion`](../../CongruenceRelation/HeckeNeighbours.lean/14-torsionPoint_comp_eq_of_mem_levelTorsion.md#frag-8722cfcb) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`nsmul_eq_zero_of_torsionPoint_comp_eq_zero`](../../CongruenceRelation/HeckeNeighbours.lean/15-nsmul_eq_zero_of_torsionPoint_comp_eq_zero.md#frag-219a8d65) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`mem_torsionBySet_of_pow_smul_eq_zero_of_torsionPoint_comp_eq_zero`](../../CongruenceRelation/HeckeNeighbours.lean/16-mem_torsionBySet_of_pow_smul_eq_zero_of_torsionPoint_comp_eq.md#frag-c7168a3c) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`torsionPoint_comp_of_heckeIsogeny`](../../CongruenceRelation/HeckeNeighbours.lean/17-torsionPoint_comp_of_heckeIsogeny.md#frag-3233c3a2) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`torsionPoint_comp_eq_zero_iff_mem`](../../CongruenceRelation/HeckeNeighbours.lean/18-torsionPoint_comp_eq_zero_iff_mem.md#frag-b004d0e1) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`IsTwistedReduction.exists_comp_eq_smul`](../../CongruenceRelation/HeckeNeighbours.lean/29-IsTwistedReduction.exists_comp_eq_smul.md#frag-a49f5a9f) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
@@ -60,6 +66,12 @@ content_hash: ba6e733f8b16
 - [`pow_mul_sectionCount_eq_of_sup_span_eq`](../../CongruenceRelation/HeckeNeighbours.lean/33-pow_mul_sectionCount_eq_of_sup_span_eq.md#frag-8f2a6cd9) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`exists_comp_eq_and_eq_of_sectionCount_eq`](../../CongruenceRelation/HeckeNeighbours.lean/34-exists_comp_eq_and_eq_of_sectionCount_eq.md#frag-e77fe6e7) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`placeTorsion`](../../CongruenceRelation/KernelReduction.lean/06-placeTorsion-and-1-more.md#frag-2535d930) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`ker_factors_of_torsionPoint`](../../CongruenceRelation/KernelReduction.lean/08-ker_factors_of_torsionPoint.md#frag-68d08e9d) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`sectionCount`](../../CongruenceRelation/KernelReduction.lean/15-sectionCount.md#frag-2c11f029) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`IsLocalEquation`](../../CongruenceRelation/KernelReduction.lean/16-IsLocalEquation.md#frag-f52535be) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`map_eq_zero_of_vanishesAlong_of_sections`](../../CongruenceRelation/KernelReduction.lean/19-map_eq_zero_of_vanishesAlong_of_sections.md#frag-1ff356d2) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`exists_spec_map_comp_eq_torsionPoint_of_smul_eq_zero`](../../CongruenceRelation/KernelReduction.lean/20-exists_spec_map_comp_eq_torsionPoint_of_smul_eq_zero.md#frag-56eb4507) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`vanishesAlong_of_map_pow_card_eq_zero`](../../CongruenceRelation/KernelReduction.lean/21-vanishesAlong_of_map_pow_card_eq_zero.md#frag-5317c832) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
 - [`exists_isLocalEquation_pow_sectionCount`](../../CongruenceRelation/KernelReduction.lean/22-exists_isLocalEquation_pow_sectionCount.md#frag-aac93a98) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
 - [`torsionReduction`](../../CongruenceRelation/KernelReduction.lean/23-torsionReduction.md#frag-db3cc971) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
 - [`torsionReduction_eq_iff`](../../CongruenceRelation/KernelReduction.lean/24-torsionReduction_eq_iff.md#frag-af9ecf72) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
@@ -70,6 +82,12 @@ content_hash: ba6e733f8b16
 - [`FullLevelStructure.exists_isTranslationLift`](25-FullLevelStructure.exists_isTranslationLift.md#frag-67ebecbd)
 - [`FullLevelStructure.exists_pullback`](26-FullLevelStructure.exists_pullback.md#frag-9f47828e)
 - [commands](../../Uniformisation/ModelExists.lean/01-imports.md#frag-68cdc885) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
+- [`exists_fourierChar_riemannForm_eq_ψf_xiForm`](../../Uniformisation/ModelExists.lean/02-exists_fourierChar_riemannForm_eq_-f_xiForm.md#frag-45b7d39d) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
+- [`exists_torusModel_of_isPeriodMap`](../../Uniformisation/ModelExists.lean/04-exists_torusModel_of_isPeriodMap.md#frag-6b912161) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
+- [`lattice_subset_range_of_expMap_eq_torsionPoint`](../../Uniformisation/ModelExists.lean/05-lattice_subset_range_of_expMap_eq_torsionPoint.md#frag-62231512) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
+- [`exists_matrix_torsionPoint_eq_expMap`](../../Uniformisation/ModelExists.lean/07-exists_matrix_torsionPoint_eq_expMap.md#frag-27801c16) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
+- [`expMap_apply_toRealVectors_eq_torsionPoint_of_two_smul_mem_ker`](../../Uniformisation/ModelExists.lean/08-expMap_apply_toRealVectors_eq_torsionPoint_of_two_smul_mem_k.md#frag-859502e9) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
+- [`exists_torusModel`](../../Uniformisation/ModelExists.lean/11-exists_torusModel.md#frag-55712098) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
 - [`fullStructure`](../../Uniformisation/TorusModel.lean/08-fullStructure.md#frag-e59c72f5) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 <!-- /frag:links -->
 
@@ -106,7 +124,7 @@ structure FullLevelStructure where
       ∀ (h : (y.lineBundle.pow m).IsLinearSystem) (i : Fin m → D.dualTorsion),
         Φ (Ψ (coordSection h i)) = c • Ψ (Φ (coordSection h i))
 ```
-<sub>`frag:07368d3f` · L313–335 · uses [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`levelPoints`](08-levelPoints.md#frag-2f50dd9c), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`torsionClass`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-92b20bca) +6 more</sub>
+<sub>`frag:07368d3f` · L313–335 · uses [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3), [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`levelPoints`](08-levelPoints.md#frag-2f50dd9c) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

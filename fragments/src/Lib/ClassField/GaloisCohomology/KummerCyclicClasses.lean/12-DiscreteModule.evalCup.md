@@ -36,6 +36,7 @@ content_hash: 5b91f33e0b77
 **Source:** [`src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean` L247–251](../../../../../../src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean#L247-L251) · **File overview:** [KummerCyclicClasses.lean](README.md)
 
 **Depends on:**
+- [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`Z1`](../ContinuousCocycles.lean/03-Z1.md#frag-57b184f5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`DiscreteModule.cartierDual`](10-DiscreteModule.cartierDual.md#frag-979fb578)
 - [`unitsModule`](06-unitsModule-and-3-more.md#frag-ad41d816)
@@ -65,7 +66,7 @@ abbrev DiscreteModule.evalCup [Finite M] :
     ↥(Z1 M.cartierDual.ρ) →+ ↥(Z1 M.ρ) →+ (unitsModule Γ).H2 :=
   cupProduct (unitsModule Γ) M.cartierDual M (AddMonoidHom.id M.cartierDual.V) (by simp)
 ```
-<sub>`frag:c1c0f689` · L247–251 · uses [`Z1`](../ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`DiscreteModule.cartierDual`](10-DiscreteModule.cartierDual.md#frag-979fb578), [`unitsModule`](06-unitsModule-and-3-more.md#frag-ad41d816), [`cupProduct`](11-cupProduct.md#frag-4057b29f)</sub>
+<sub>`frag:c1c0f689` · L247–251 · uses [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Z1`](../ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`DiscreteModule.cartierDual`](10-DiscreteModule.cartierDual.md#frag-979fb578), [`unitsModule`](06-unitsModule-and-3-more.md#frag-ad41d816), [`cupProduct`](11-cupProduct.md#frag-4057b29f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

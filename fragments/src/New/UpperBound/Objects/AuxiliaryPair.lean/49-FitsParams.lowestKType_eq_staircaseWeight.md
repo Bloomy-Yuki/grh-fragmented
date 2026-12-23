@@ -41,15 +41,20 @@ content_hash: b52dcbde62a2
 - [`FitsParams`](38-FitsParams.md#frag-021606db)
 - [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`New.staircaseWeight`](../../../../Lib/Weil/Lift.lean/02-New.staircaseWeight-and-1-more.md#frag-c5b68b45) · `src/Lib/Weil/Lift.lean`
+- [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`FockDualPair`](../../../../Lib/DiscreteSeries/Theta/FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
-- [`FockDualPair.std`](../../../../Lib/DiscreteSeries/Theta/FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-37829be6) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`FockDualPair.std`, `swap`](../../../../Lib/DiscreteSeries/Theta/FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-37829be6) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsJointHarmonic`](../../../../Lib/DiscreteSeries/Theta/FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`paramV`](36-paramV.md#frag-01c13f1b)
+- [`IsJointHighest`](../../../../Lib/DiscreteSeries/Theta/FockDualPair.lean/22-IsJointHighest.md#frag-b5ca0ab5) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`productOfMinors`](45-productOfMinors.md#frag-ca0e519f)
 - [`FitsParams.isJointHighest_productOfMinors`](48-FitsParams.isJointHighest_productOfMinors.md#frag-11b881d0)
+- [`IsJointHarmonic.exists_eq_smul_of_row_weight`](../../../../Lib/DiscreteSeries/Theta/FockJointHarmonics.lean/28-IsJointHarmonic.exists_eq_smul_of_row_weight.md#frag-1b8d2f76) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
+- [`IsMatch.exists_isJointHarmonic`](../../../../Lib/DiscreteSeries/Theta/LocalCorrespondence.lean/14-IsMatch.exists_isJointHarmonic.md#frag-75d8ec8e) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 
 **Used by:**
+- [`conjHolomorphicWeight_eq_add_kernelWeight`](../../../OneLift/ComparisonOperator/ExchangeData.lean/19-conjHolomorphicWeight_eq_add_kernelWeight.md#frag-6ab19ace) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`FitsParams.isJointHarmonic_productOfMinors`](50-FitsParams.isJointHarmonic_productOfMinors.md#frag-791f3a1d)
 - [`FitsParams.exists_isJointHarmonic`](51-FitsParams.exists_isJointHarmonic.md#frag-0e8e2965)
 <!-- /frag:links -->
@@ -74,7 +79,7 @@ lemma FitsParams.lowestKType_eq_staircaseWeight {O : DescentPair E r n}
         (fun η : ℤˣ ↦ if η = 1 then O.colsPlus w else O.colsMinus w)
         (-((Fintype.card n / 2 : ℕ) + O.weight w)) c := by
 ```
-<sub>`frag:27cbd4ef` · L988–997 · uses [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`FitsParams`](38-FitsParams.md#frag-021606db), [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`New.staircaseWeight`](../../../../Lib/Weil/Lift.lean/02-New.staircaseWeight-and-1-more.md#frag-c5b68b45)</sub>
+<sub>`frag:27cbd4ef` · L988–997 · uses [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`FitsParams`](38-FitsParams.md#frag-021606db), [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`New.staircaseWeight`](../../../../Lib/Weil/Lift.lean/02-New.staircaseWeight-and-1-more.md#frag-c5b68b45), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +122,7 @@ TODO(agent): one line saying what this block is.
     (smul_left_inj h_ne).1 (h_eigen.symm.trans (h_torus c))
   exact Int.cast_injective h_cast
 ```
-<sub>`frag:1cd222d2` · L999–1021 · uses [`FockDualPair`](../../../../Lib/DiscreteSeries/Theta/FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`FockDualPair.std`](../../../../Lib/DiscreteSeries/Theta/FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-37829be6), [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2), [`New.staircaseWeight`](../../../../Lib/Weil/Lift.lean/02-New.staircaseWeight-and-1-more.md#frag-c5b68b45), [`IsJointHarmonic`](../../../../Lib/DiscreteSeries/Theta/FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c), [`paramV`](36-paramV.md#frag-01c13f1b), [`productOfMinors`](45-productOfMinors.md#frag-ca0e519f), [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d) +1 more</sub>
+<sub>`frag:1cd222d2` · L999–1021 · uses [`FockDualPair`](../../../../Lib/DiscreteSeries/Theta/FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`FockDualPair.std`](../../../../Lib/DiscreteSeries/Theta/FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-37829be6), [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2), [`New.staircaseWeight`](../../../../Lib/Weil/Lift.lean/02-New.staircaseWeight-and-1-more.md#frag-c5b68b45), [`IsJointHarmonic`](../../../../Lib/DiscreteSeries/Theta/FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c), [`paramV`](36-paramV.md#frag-01c13f1b), [`IsJointHighest`](../../../../Lib/DiscreteSeries/Theta/FockDualPair.lean/22-IsJointHighest.md#frag-b5ca0ab5), [`productOfMinors`](45-productOfMinors.md#frag-ca0e519f) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

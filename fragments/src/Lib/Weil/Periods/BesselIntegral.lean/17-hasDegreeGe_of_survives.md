@@ -38,6 +38,8 @@ content_hash: 57d5c6deae9b
 **Depends on:**
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`AgreesWithStringMap`, `stringMap`, `stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-85bbd887) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Survives`](13-Survives.md#frag-a31ae112)
 - [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
 - [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb) · `src/Lib/Weil/Periods/Grading.lean`
@@ -74,7 +76,7 @@ lemma hasDegreeGe_of_survives {w : Matrix ι' ι (𝔸 E)} (hw : Y.AgreesWithStr
     (survives : Y.Survives Y' Y'.gradeOf w) :
     HasDegreeGe Y'.gradeOf Y.gradeOf 0 (w - Y.stringMap Y') := by
 ```
-<sub>`frag:98d817a2` · L705–715 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`AgreesWithStringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-85bbd887), [`Survives`](13-Survives.md#frag-a31ae112), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`stringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68)</sub>
+<sub>`frag:98d817a2` · L705–715 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`AgreesWithStringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-85bbd887), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Survives`](13-Survives.md#frag-a31ae112), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`stringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +131,7 @@ TODO(agent): one line saying what this block is.
   rw [← V.formAdjoint_formAdjoint _ w, Y'.formAdjoint_apply Y, ← adj_eq, ← formAdjoint_apply,
     formAdjoint_formAdjoint]
 ```
-<sub>`frag:5c0ff02a` · L717–751 · uses [`Finite.int_weight_induction`](../../../General/Groups/CongruenceSubgroups.lean/02-Finite.int_weight_induction-and-4-more.md#frag-f2f90e40), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`stringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68), [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`gradeOf_stringReversal`](../Grading.lean/26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-bed42484), [`exists_gradeOf_succ_isUnit_stringMap`](15-exists_gradeOf_succ_isUnit_stringMap.md#frag-57ff88d8), [`Space.formAdjoint`](../Grading.lean/25-Space.formAdjoint.md#frag-27a14e9d), [`formAdjoint_mul_self_mulVec_apply_eq_of_survives`](14-formAdjoint_mul_self_mulVec_apply_eq_of_survives.md#frag-c18f5d53) +4 more</sub>
+<sub>`frag:5c0ff02a` · L717–751 · uses [`Finite.int_weight_induction`](../../../General/Groups/CongruenceSubgroups.lean/02-Finite.int_weight_induction-and-4-more.md#frag-f2f90e40), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stringMap`](../Grading.lean/23-stringReversal-and-4-more.md#frag-33425e68), [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`gradeOf_stringReversal`](../Grading.lean/26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-bed42484), [`exists_gradeOf_succ_isUnit_stringMap`](15-exists_gradeOf_succ_isUnit_stringMap.md#frag-57ff88d8) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

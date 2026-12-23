@@ -43,6 +43,8 @@ Lift $j$ of a chain then uses the character $\mu_j^0\vartheta^j$.
 
 **Depends on:**
 - [`Twist`](17-TameChar.normQ-and-1-more.md#frag-1e92173a)
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`LiftIndex`, `liftChar`](21-liftChar-and-3-more.md#frag-11f6cba7)
 - [`TameChar`](16-TameChar.md#frag-2667d6c8)
 - [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
@@ -108,22 +110,50 @@ Lift $j$ of a chain then uses the character $\mu_j^0\vartheta^j$.
 - [`exists_isPathDatum_diagonalPeriodForm_eq`](../../../Determinant/AuxiliaryForms/GridFirstColumns.lean/31-exists_isPathDatum_diagonalPeriodForm_eq.md#frag-4acde41c) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`lastPathLevel`](../../../Determinant/AuxiliaryForms/LastPath.lean/24-lastPathLevel.md#frag-38fec8f9) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`lastPathLevel_le_principalLevel`](../../../Determinant/AuxiliaryForms/LastPath.lean/25-lastPathLevel_le_principalLevel.md#frag-682c1479) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`lastPathEdgeDatum`](../../../Determinant/AuxiliaryForms/LastPath.lean/27-lastPathKernel-and-4-more.md#frag-a388cb94) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`gridChar_hasWeight_lastPathDetExp`](../../../Determinant/AuxiliaryForms/LastPath.lean/26-gridChar_hasWeight_lastPathDetExp.md#frag-083e0905) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`lastPathKernel`, `lastPathBlockPoint`, `FixedByOuterLevels`, `lastPathEdgeDatum`, `lastPathChain`](../../../Determinant/AuxiliaryForms/LastPath.lean/27-lastPathKernel-and-4-more.md#frag-b43f6e87) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`lastPathPeriod`](../../../Determinant/AuxiliaryForms/LastPath.lean/28-lastPathPeriod.md#frag-1866b89d) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`edges_last`](../../../Determinant/AuxiliaryForms/LastPath.lean/29-edges_last.md#frag-55bb4832) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`edgeCharProd_last`](../../../Determinant/AuxiliaryForms/LastPath.lean/30-edgeCharProd_last.md#frag-c9e8a196) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`lastPathKernel_omega_lastPathEdgeDatum`](../../../Determinant/AuxiliaryForms/LastPath.lean/31-lastPathKernel_omega_lastPathEdgeDatum.md#frag-12f98832) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`IsPathDatum.sum_lastPathPairing_omega_invariant`](../../../Determinant/AuxiliaryForms/LastPath.lean/32-IsPathDatum.sum_lastPathPairing_omega_invariant.md#frag-cb2535f2) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`lastPathPairing_lastPathChain_mem_smoothInvariants`](../../../Determinant/AuxiliaryForms/LastPath.lean/33-lastPathPairing_lastPathChain_mem_smoothInvariants.md#frag-a26f8e5e) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`IsPathDatum.sum_lastPathPairing_mul_level`](../../../Determinant/AuxiliaryForms/LastPath.lean/34-IsPathDatum.sum_lastPathPairing_mul_level.md#frag-6a8ef583) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`exists_lastPathPeriod_mem_smul_norm_le`](../../../Determinant/AuxiliaryForms/LastPath.lean/35-exists_lastPathPeriod_mem_smul_norm_le.md#frag-fb801df6) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain`](../../../Determinant/AuxiliaryForms/LastPath.lean/36-exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain.md#frag-fc929b26) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`isProportional_lastPathPeriod`](../../../Determinant/AuxiliaryForms/LastPath.lean/37-isProportional_lastPathPeriod.md#frag-7e5014da) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [commands](../../../Determinant/AuxiliaryForms/PathData.lean/01-imports.md#frag-10a9d9c1) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`gridModulus`](../../../Determinant/AuxiliaryForms/PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`triangleTwist`, `triangleModulus`](../../../Determinant/AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-68f51195) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`triangleModulus_false`, `triangleModulus_true`](../../../Determinant/AuxiliaryForms/PathData.lean/05-triangleModulus_false-and-1-more.md#frag-107e34da) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`gridModulus_ideal_le_triangleModulus_ideal`](../../../Determinant/AuxiliaryForms/PathData.lean/06-gridModulus_ideal_le_triangleModulus_ideal.md#frag-46efab0f) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`reduceToTriangle`](../../../Determinant/AuxiliaryForms/PathData.lean/07-reduceToTriangle.md#frag-39bb4177) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`gridSpace`](../../../Determinant/AuxiliaryForms/PathData.lean/09-gridSpace.md#frag-0b41185d) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
-- [`triangleGLCard`](../../../Determinant/AuxiliaryForms/PathData.lean/12-gridTamePart-and-3-more.md#frag-c67e9156) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`gridChar`](../../../Determinant/AuxiliaryForms/PathData.lean/10-gridKernel-and-2-more.md#frag-9fddc4d7) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`gridChar_true`, `gridChar_false`](../../../Determinant/AuxiliaryForms/PathData.lean/11-gridChar_true-and-1-more.md#frag-0a3cf518) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`gridTamePart`, `triangleGLCard`](../../../Determinant/AuxiliaryForms/PathData.lean/12-gridTamePart-and-3-more.md#frag-61759184) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`nodeLevel`](../../../Determinant/AuxiliaryForms/PathData.lean/13-nodeLevel.md#frag-6f8103f8) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`levelIndex`](../../../Determinant/AuxiliaryForms/PathData.lean/14-levelIndex-and-1-more.md#frag-436c4a37) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`gridChar_hasWeight`](../../../Determinant/AuxiliaryForms/PathData.lean/16-gridChar_hasWeight.md#frag-1ded8c49) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`isEdgeFamily_grid_succ_left`](../../../Determinant/AuxiliaryForms/PathData.lean/17-isEdgeFamily_grid_succ_left.md#frag-7f62d0a1) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`isEdgeFamily_grid_succ_right`](../../../Determinant/AuxiliaryForms/PathData.lean/18-isEdgeFamily_grid_succ_right.md#frag-2862d1e6) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`transposedChain`](../../../Determinant/AuxiliaryForms/PathData.lean/22-transposedChain.md#frag-3664d12a) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`transposedChain_of_lt`, `transposedChain_self`](../../../Determinant/AuxiliaryForms/PathData.lean/23-transposedChain_of_lt-and-1-more.md#frag-ebb28dfe) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`transposedMove`, `liftMove`](../../../Determinant/AuxiliaryForms/PathData.lean/24-transposedMove-and-1-more.md#frag-bf61719b) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`gridChar_det`](../../../Determinant/AuxiliaryForms/PathData.lean/25-gridChar_det.md#frag-23f85d72) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`levelIndex_eq_card_GL_untwisted`](../../../Determinant/AuxiliaryForms/PathData.lean/26-levelIndex_eq_card_GL_untwisted.md#frag-8b3af6b9) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
-- [`EdgeTuple`](../../../Determinant/AuxiliaryForms/PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
-- [`edges`](../../../Determinant/AuxiliaryForms/PathData.lean/39-columnEdge-and-3-more.md#frag-81ae9134) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`EdgeTuple`, `NodeFamily`, `edgeChar`, `tuplesOn`, `edgeMatrixCountBound` …](../../../Determinant/AuxiliaryForms/PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`IsPathDatum`](../../../Determinant/AuxiliaryForms/PathData.lean/32-IsPathDatum.md#frag-82b3fd71) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`IsPathDatum.mono`, `edgeCharProd_mul`, `isOfFinOrder_edgeCharProd`, `tupleAction_mul`, `tupleAction_one` …](../../../Determinant/AuxiliaryForms/PathData.lean/33-IsPathDatum.mono-and-6-more.md#frag-39ceb87d) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`sum_tuplesOn_insert`](../../../Determinant/AuxiliaryForms/PathData.lean/34-sum_tuplesOn_insert.md#frag-ab8b59d1) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`sum_tuplesOn_tupleAction`](../../../Determinant/AuxiliaryForms/PathData.lean/35-sum_tuplesOn_tupleAction.md#frag-45638906) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`IsPathDatum.sum_tupleAction`](../../../Determinant/AuxiliaryForms/PathData.lean/36-IsPathDatum.sum_tupleAction.md#frag-0b759eb9) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`card_matrix_le_edgeMatrixCountBound`](../../../Determinant/AuxiliaryForms/PathData.lean/37-card_matrix_le_edgeMatrixCountBound.md#frag-25e6c0b8) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`card_tuplesOn_le`](../../../Determinant/AuxiliaryForms/PathData.lean/38-card_tuplesOn_le.md#frag-87241a66) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`edges`, `formMap`](../../../Determinant/AuxiliaryForms/PathData.lean/39-columnEdge-and-3-more.md#frag-81ae9134) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`formMap_append`](../../../Determinant/AuxiliaryForms/PathData.lean/40-edges_append-and-1-more.md#frag-86c2754e) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`formMap_congr`](../../../Determinant/AuxiliaryForms/PathData.lean/41-formMap_congr.md#frag-677fd96e) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`card_tuplesOn_edges_le`](../../../Determinant/AuxiliaryForms/PathData.lean/45-card_tuplesOn_edges_le.md#frag-dd41f3df) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`diagonalPeriodForm`](../../../Determinant/AuxiliaryForms/PathData.lean/46-diagonalPeriodForm.md#frag-5e1232ad) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`PeriodTriple`, `gridPeriod`](../../../Determinant/AuxiliaryForms/PathData.lean/47-PeriodTriple-and-1-more.md#frag-45afe882) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`IsProportional`](../../../Determinant/AuxiliaryForms/PathData.lean/48-IsProportional.md#frag-8cc42427) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
@@ -137,13 +167,34 @@ Lift $j$ of a chain then uses the character $\mu_j^0\vartheta^j$.
 - [`sqrt_weylNormSq_lastPathKernel_le`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/10-sqrt_weylNormSq_lastPathKernel_le.md#frag-22d35de1) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`norm_lastPathPeriod_le`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/11-norm_lastPathPeriod_le.md#frag-46d085ca) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`exists_integral_lowerChainUpTo_eq_lastPathPeriod`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/12-exists_integral_lowerChainUpTo_eq_lastPathPeriod.md#frag-7a9b83cb) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`lastPathDelta`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/19-lastPathDelta-and-1-more.md#frag-66559ec2) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`lastPathDelta`, `lastPathConjDelta`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/19-lastPathDelta-and-1-more.md#frag-66559ec2) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`lastPathToAlgForm_lastPathConjDelta`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/20-lastPathToAlgForm_lastPathConjDelta.md#frag-173f4c7c) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`fixedByOuterLevels_lastPathConjDelta`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/21-fixedByOuterLevels_lastPathConjDelta.md#frag-ec516b1c) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`integral_lastPathConjDelta_mul`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/22-integral_lastPathConjDelta_mul.md#frag-1f4ba954) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`weylGauge_lastPathConjDelta_le_one`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/23-weylGauge_lastPathConjDelta_le_one.md#frag-e24304ef) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`weylNormSq_lastPathConjDelta_le`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/24-weylNormSq_lastPathConjDelta_le.md#frag-73242c4e) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`exists_dualPairing_eq_mul_lastPathPeriod`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/25-exists_dualPairing_eq_mul_lastPathPeriod.md#frag-f53e87a6) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`exists_lowerChain_integral_and_weylNormSq_le`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/26-exists_lowerChain_integral_and_weylNormSq_le.md#frag-496907cf) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`exists_span_short_lifts_eq_top`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/28-exists_span_short_lifts_eq_top.md#frag-71d38b2a) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`oldEdges`, `char`](../../../Determinant/AuxiliaryForms/Turns.lean/03-oldEdges-and-2-more.md#frag-e05b220a) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`IsTurn`](../../../Determinant/AuxiliaryForms/Turns.lean/04-IsTurn.md#frag-327aac28) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`oldColumn_oldTuple`](../../../Determinant/AuxiliaryForms/Turns.lean/06-oldColumn_oldTuple-and-9-more.md#frag-14ba63d1) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`oldMatrix`, `oldColumn`, `newMatrix`, `newRow`, `oldTuple` …](../../../Determinant/AuxiliaryForms/Turns.lean/05-oldMatrix-and-9-more.md#frag-b91dbe54) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`oldColumn_oldTuple`, `newRow_newTuple`, `low_notMem`, `lowExt_notMem`, `high_notMem` …](../../../Determinant/AuxiliaryForms/Turns.lean/06-oldColumn_oldTuple-and-9-more.md#frag-14ba63d1) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`oldMatrix_oldTuple`, `newMatrix_newTuple`](../../../Determinant/AuxiliaryForms/Turns.lean/07-oldMatrix_oldTuple-and-1-more.md#frag-5d2fed2d) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`sum_tuplesOn_oldEdges`](../../../Determinant/AuxiliaryForms/Turns.lean/08-sum_tuplesOn_oldEdges.md#frag-3d4b9986) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`sum_tuplesOn_newEdges`](../../../Determinant/AuxiliaryForms/Turns.lean/09-sum_tuplesOn_newEdges.md#frag-1dac81a2) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`columnFourier_congr`](../../../Determinant/AuxiliaryForms/Turns.lean/10-columnFourier_congr.md#frag-3e79bd23) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`columnFourier_tupleAction`](../../../Determinant/AuxiliaryForms/Turns.lean/11-columnFourier_tupleAction.md#frag-83af1242) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`hasLeftInv_of_columnFourier_ne_zero`](../../../Determinant/AuxiliaryForms/Turns.lean/12-hasLeftInv_of_columnFourier_ne_zero.md#frag-b9e601bf) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`newRow_tupleAction`](../../../Determinant/AuxiliaryForms/Turns.lean/13-newRow_tupleAction.md#frag-90d1902d) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`newMatrix_tupleAction`](../../../Determinant/AuxiliaryForms/Turns.lean/14-newMatrix_tupleAction.md#frag-6b68685d) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`areMatched_columnFourier`](../../../Determinant/AuxiliaryForms/Turns.lean/15-areMatched_columnFourier.md#frag-b19774b0) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`turned_tupleAction`](../../../Determinant/AuxiliaryForms/Turns.lean/16-turned_tupleAction.md#frag-d131b50b) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`exists_turned_eq`](../../../Determinant/AuxiliaryForms/Turns.lean/17-exists_turned_eq.md#frag-40b60d23) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`hasLeftInv_of_turned_ne_zero`](../../../Determinant/AuxiliaryForms/Turns.lean/18-hasLeftInv_of_turned_ne_zero.md#frag-7083ec85) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`isSumOfRootsOfUnity_turned`](../../../Determinant/AuxiliaryForms/Turns.lean/19-isSumOfRootsOfUnity_turned.md#frag-1b2d2dae) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`exists_isPathDatum`](../../../Determinant/AuxiliaryForms/Turns.lean/20-exists_isPathDatum.md#frag-e60dfb8e) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`sum_eq_of_squareLaw`](../../../Determinant/AuxiliaryForms/Turns.lean/21-sum_eq_of_squareLaw.md#frag-82346da3) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`turnRatio`](../../../Determinant/AuxiliaryForms/Turns.lean/22-turnRatio.md#frag-9fca7f7c) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`charOfTamePart_gridModulus_mul`](../../../Determinant/AuxiliaryForms/Turns.lean/24-isRamified_squarePair-and-4-more.md#frag-8ecde0ee) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`edgeChar_columnEdge_mul_rowEdge`](../../../Determinant/AuxiliaryForms/Turns.lean/25-edgeChar_columnEdge_mul_rowEdge.md#frag-d5011777) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
@@ -178,7 +229,8 @@ Lift $j$ of a chain then uses the character $\mu_j^0\vartheta^j$.
 - [`lRatioProd`](../../../Determinant/Chain/Moduli.lean/03-lRatioProd.md#frag-aa5e4413) · `src/New/Determinant/Chain/Moduli.lean`
 - [`CriticalPair.lRatioProd_one_pow`](../../../Determinant/Chain/Moduli.lean/06-CriticalPair.lRatioProd_one_pow.md#frag-6c0c05eb) · `src/New/Determinant/Chain/Moduli.lean`
 - [`HasAbsUpToNormPower`](../../../Determinant/Chain/Moduli.lean/07-HasAbsUpToNormPower.md#frag-e4c02c0c) · `src/New/Determinant/Chain/Moduli.lean`
-- [`HasAbsUpToNormPower.of_norm_sq_eq_mul_card_zpow`, `HasAbsUpToNormPower.const`](../../../Determinant/Chain/Moduli.lean/09-HasAbsUpToNormPower.of_norm_sq_eq_mul_card_zpow-and-3-more.md#frag-2f874828) · `src/New/Determinant/Chain/Moduli.lean`
+- [`HasAbsUpToNormPower.mul`](../../../Determinant/Chain/Moduli.lean/08-HasAbsUpToNormPower.mul.md#frag-adce862c) · `src/New/Determinant/Chain/Moduli.lean`
+- [`HasAbsUpToNormPower.of_norm_sq_eq_mul_card_zpow`, `HasAbsUpToNormPower.const`, `HasAbsUpToNormPower.inv`](../../../Determinant/Chain/Moduli.lean/09-HasAbsUpToNormPower.of_norm_sq_eq_mul_card_zpow-and-3-more.md#frag-2f874828) · `src/New/Determinant/Chain/Moduli.lean`
 - [`HasAbsUpToNormPower.prod`](../../../Determinant/Chain/Moduli.lean/10-HasAbsUpToNormPower.prod.md#frag-d508bb84) · `src/New/Determinant/Chain/Moduli.lean`
 - [`HasAbsUpToNormPower.exists_norm_div_eq`](../../../Determinant/Chain/Moduli.lean/11-HasAbsUpToNormPower.exists_norm_div_eq.md#frag-ebe75b66) · `src/New/Determinant/Chain/Moduli.lean`
 - [`CriticalPair.hasAbsUpToNormPower_of_norm_sq_eq_lValueProd`](../../../Determinant/Chain/Moduli.lean/12-CriticalPair.hasAbsUpToNormPower_of_norm_sq_eq_lValueProd.md#frag-3bef29e8) · `src/New/Determinant/Chain/Moduli.lean`
@@ -202,7 +254,9 @@ Lift $j$ of a chain then uses the character $\mu_j^0\vartheta^j$.
 - [`exists_div_chainDeterminant_one_eq`](../../../Determinant/Chain/NormOfChain.lean/15-exists_div_chainDeterminant_one_eq.md#frag-696fe7b5) · `src/New/Determinant/Chain/NormOfChain.lean`
 - [`exists_chainDeterminant_pos_and_div_chainDeterminant_one_eq`](../../../Determinant/Chain/NormOfChain.lean/16-exists_chainDeterminant_pos_and_div_chainDeterminant_one_eq.md#frag-9d907874) · `src/New/Determinant/Chain/NormOfChain.lean`
 - [`HasSmallRatios.heightLe_inv_rpow_mul_prod_quotientRatio`](../../../Determinant/Chain/NormOfChain.lean/17-HasSmallRatios.heightLe_inv_rpow_mul_prod_quotientRatio.md#frag-da77fb10) · `src/New/Determinant/Chain/NormOfChain.lean`
-- [`TriangleForm`](../../../Determinant/Chain/TriangleLifts.lean/12-TriangleForm-and-3-more.md#frag-c69b9dc3) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`TriangleForm`, `triangleLift`](../../../Determinant/Chain/TriangleLifts.lean/12-TriangleForm-and-3-more.md#frag-c69b9dc3) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`levelOfSubgroup_bot_le_triangleBaseLevel`](../../../Determinant/Chain/TriangleLifts.lean/18-triangleBaseLevel_le_stdLevel-and-2-more.md#frag-e6c5eafb) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`hasLevel_triangleNegEquiv`](../../../Determinant/Chain/TriangleLifts.lean/19-hasLevel_triangleNegEquiv.md#frag-69b6294a) · `src/New/Determinant/Chain/TriangleLifts.lean`
 - [`exists_triangleRep_triangleLift_eq_smul`](../../../Determinant/Chain/TriangleLifts.lean/20-exists_triangleRep_triangleLift_eq_smul.md#frag-e70ed7ec) · `src/New/Determinant/Chain/TriangleLifts.lean`
 - [`isSharp_pointDatum`](../../../Determinant/Chain/TriangleLifts.lean/21-isSharp_pointDatum.md#frag-dc085273) · `src/New/Determinant/Chain/TriangleLifts.lean`
 - [`triangleFirstLift`, `TriangleCoset`, `triangleRallisTerm`](../../../Determinant/Chain/TriangleLifts.lean/22-triangleFirstLift-and-2-more.md#frag-b6515518) · `src/New/Determinant/Chain/TriangleLifts.lean`
@@ -210,7 +264,9 @@ Lift $j$ of a chain then uses the character $\mu_j^0\vartheta^j$.
 - [`eq_zero_of_triangleFirstLift_eq_zero`](../../../Determinant/Chain/TriangleLifts.lean/25-eq_zero_of_triangleFirstLift_eq_zero.md#frag-7737eece) · `src/New/Determinant/Chain/TriangleLifts.lean`
 - [`exists_hasSum_triangleRallisTerm`](../../../Determinant/Chain/TriangleLifts.lean/26-exists_hasSum_triangleRallisTerm.md#frag-19f7aaf2) · `src/New/Determinant/Chain/TriangleLifts.lean`
 - [`exists_hasSum_inner_triangleFirstLift`](../../../Determinant/Chain/TriangleLifts.lean/27-exists_hasSum_inner_triangleFirstLift.md#frag-08276fce) · `src/New/Determinant/Chain/TriangleLifts.lean`
-- [`triangleKernel`, `IsLeftPair`, `IsReversedPair`](../../../Determinant/Chain/TriangleLifts.lean/29-triangleKernel-and-8-more.md#frag-6eb42b8b) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`triangleKernel`, `leftPairChar`, `EdgeDatum`, `IsLeftPair`, `IsReversedPair` …](../../../Determinant/Chain/TriangleLifts.lean/29-triangleKernel-and-8-more.md#frag-6eb42b8b) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`triangleLift_eq_triangleDatumLift`, `triangleTransposedLift_eq_sum`, `triangleReversedLift_eq_sum`](../../../Determinant/Chain/TriangleLifts.lean/30-triangleLift_eq_triangleDatumLift-and-2-more.md#frag-9828b83d) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`fourierDatum`](../../../Determinant/Chain/TriangleLifts.lean/31-fourierDatum.md#frag-81c002cb) · `src/New/Determinant/Chain/TriangleLifts.lean`
 - [`isEdgeFamily_triangleKernel`](../../../Determinant/Chain/TriangleLifts.lean/32-isEdgeFamily_triangleKernel-and-1-more.md#frag-18b31996) · `src/New/Determinant/Chain/TriangleLifts.lean`
 - [`MFoldTwist.toTwist_one`, `toAutChar_one_and_toTwist_one_and_Q_one`](../../../Determinant/Twist/FitTwists.lean/02-Twist.toAutChar_one-and-3-more.md#frag-4380a3a4) · `src/New/Determinant/Twist/FitTwists.lean`
 - [`IsDenominatorBound`](../../../Determinant/Twist/FitTwists.lean/09-IsDenominatorBound.md#frag-5a8166df) · `src/New/Determinant/Twist/FitTwists.lean`
@@ -277,7 +333,7 @@ structure MFoldTwist extends D.Twist where
   /-- For `1 ≤ n ≤ m` the `n`-th power of the tame part is non-trivial at every place of `Q`. -/
   pow_ne_one : ∀ n ∈ D.LiftIndex, ∀ w ∈ Q, tamePart w ^ n ≠ 1
 ```
-<sub>`frag:4960baf9` · L413–417 · uses [`Twist`](17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`LiftIndex`](21-liftChar-and-3-more.md#frag-11f6cba7)</sub>
+<sub>`frag:4960baf9` · L413–417 · uses [`Twist`](17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LiftIndex`](21-liftChar-and-3-more.md#frag-11f6cba7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -297,7 +353,7 @@ Character of lift j in a chain.
 lift j of a chain. -/
 abbrev chainChar (ϑ : D.TameChar) (j : ℕ) : AutChar D.E := D.liftChar (ϑ.pow j) j
 ```
-<sub>`frag:0ce4a4e6` · L420–422 · uses [`TameChar`](16-TameChar.md#frag-2667d6c8), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`E`](../AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`liftChar`](21-liftChar-and-3-more.md#frag-88c5ea09), [`TameChar.pow`](22-TameChar.pow.md#frag-a92f2139)</sub>
+<sub>`frag:0ce4a4e6` · L420–422 · uses [`TameChar`](16-TameChar.md#frag-2667d6c8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`E`](../AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`liftChar`](21-liftChar-and-3-more.md#frag-88c5ea09), [`TameChar.pow`](22-TameChar.pow.md#frag-a92f2139)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -316,7 +372,7 @@ The trivial m-fold twist.
 /-- The trivial twist is an m-fold twist, since its set Q is empty. -/
 instance : One D.MFoldTwist := ⟨⟨1, fun _ _ w hw ↦ absurd hw (Finset.notMem_empty w)⟩⟩
 ```
-<sub>`frag:8f1ba627` · L425–426 · uses [`MFoldTwist`](#frag-4960baf9)</sub>
+<sub>`frag:8f1ba627` · L425–426 · uses [`MFoldTwist`](#frag-4960baf9), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -335,7 +391,7 @@ Coercion to twists.
 /-- An m-fold twist is read as its underlying twist. -/
 instance : Coe D.MFoldTwist D.Twist := ⟨MFoldTwist.toTwist⟩
 ```
-<sub>`frag:cc3cdcf2` · L429–430 · uses [`MFoldTwist`](#frag-4960baf9), [`Twist`](17-TameChar.normQ-and-1-more.md#frag-1e92173a)</sub>
+<sub>`frag:cc3cdcf2` · L429–430 · uses [`MFoldTwist`](#frag-4960baf9), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Twist`](17-TameChar.normQ-and-1-more.md#frag-1e92173a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

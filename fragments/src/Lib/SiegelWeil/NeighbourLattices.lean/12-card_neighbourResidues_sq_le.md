@@ -39,9 +39,9 @@ content_hash: dc9c96d3de12
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`neighbourResidues`, `polarResidue`](05-polarResidue-and-1-more.md#frag-95819e39)
+- [`FinPlace`, `𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.q`, `LocInt`, `ResField`, `LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HasPrimitiveRoot5040.exists_isUnit_sub_star`](../../Adelic/Adeles/Basic.lean/37-HasPrimitiveRoot5040.exists_isUnit_sub_star.md#frag-308bd7f7) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`𝔸f`, `FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`algebraMap_mem_Ô`](../../Adelic/Adeles/Basic.lean/50-algebraMap_mem_O-and-2-more.md#frag-0246a550) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`mem_Ô`](../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -69,7 +69,7 @@ field at `w`. -/
 lemma card_neighbourResidues_sq_le [HasPrimitiveRoot5040 E] :
     Nat.card (neighbourResidues w) ^ 2 ≤ w.q := by
 ```
-<sub>`frag:4db4e84c` · L252–257 · uses [`HasPrimitiveRoot5040`](../../Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`neighbourResidues`](05-polarResidue-and-1-more.md#frag-95819e39), [`FinPlace.q`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52)</sub>
+<sub>`frag:4db4e84c` · L252–257 · uses [`HasPrimitiveRoot5040`](../../Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`neighbourResidues`](05-polarResidue-and-1-more.md#frag-95819e39), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.q`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +114,7 @@ TODO(agent): one line saying what this block is.
   have ha : (a : ResField w) = a' := by simpa [hb] using h_eq
   exact Prod.ext (Subtype.ext ha) (Subtype.ext hb)
 ```
-<sub>`frag:76ce4fa9` · L259–283 · uses [`HasPrimitiveRoot5040.exists_isUnit_sub_star`](../../Adelic/Adeles/Basic.lean/37-HasPrimitiveRoot5040.exists_isUnit_sub_star.md#frag-308bd7f7), [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`algebraMap_mem_Ô`](../../Adelic/Adeles/Basic.lean/50-algebraMap_mem_O-and-2-more.md#frag-0246a550), [`LocInt`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`mem_Ô`](../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4), [`neighbourResidues`](05-polarResidue-and-1-more.md#frag-95819e39), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +6 more</sub>
+<sub>`frag:76ce4fa9` · L259–283 · uses [`HasPrimitiveRoot5040.exists_isUnit_sub_star`](../../Adelic/Adeles/Basic.lean/37-HasPrimitiveRoot5040.exists_isUnit_sub_star.md#frag-308bd7f7), [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`algebraMap_mem_Ô`](../../Adelic/Adeles/Basic.lean/50-algebraMap_mem_O-and-2-more.md#frag-0246a550), [`LocInt`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`mem_Ô`](../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4), [`neighbourResidues`](05-polarResidue-and-1-more.md#frag-95819e39) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

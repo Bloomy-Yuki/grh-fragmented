@@ -52,6 +52,7 @@ content_hash: fc561da39f21
 **Used by:**
 - [`LValueData.normalizedCentralOp_trivialLift`](../CentralAction.lean/06-LValueData.normalizedCentralOp_trivialLift.md#frag-e9f47aad) · `src/New/OneLift/HeckeValues/CentralAction.lean`
 - [`inner_trivialLift`](22-inner_trivialLift.md#frag-ae5d3fb9)
+- [`LValueData.map_trivialLift`](32-LValueData.map_trivialLift.md#frag-17a8b108)
 - [`exists_isTestForm_le_norm_inner_trivialLift`](../TwistedValueHeights.lean/19-exists_isTestForm_le_norm_inner_trivialLift.md#frag-0bf1f6c6) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 <!-- /frag:links -->
 

@@ -37,6 +37,7 @@ content_hash: 6d9546309209
 
 **Depends on:**
 - [`positionBall`](03-positionBall.md#frag-43c1b119)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`IsCutBessel.norm_floorForm_zero_le`](../RealBandLimits.lean/22-IsCutBessel.norm_floorForm_zero_le.md#frag-1e88ceaa) · `src/New/Spanning/Frames/RealBandLimits.lean`
@@ -56,7 +57,7 @@ lemma measurableSet_positionBall (T : ℝ) : MeasurableSet (positionBall 𝔰 T)
   simp only [positionBall, Set.ofPred_forall]
   exact .iInter fun a ↦ .iInter fun c ↦ measurableSet_le (by fun_prop) measurable_const
 ```
-<sub>`frag:5bb81b4e` · L89–91 · uses [`positionBall`](03-positionBall.md#frag-43c1b119)</sub>
+<sub>`frag:5bb81b4e` · L89–91 · uses [`positionBall`](03-positionBall.md#frag-43c1b119), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

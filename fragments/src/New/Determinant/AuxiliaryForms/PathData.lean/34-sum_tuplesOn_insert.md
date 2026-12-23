@@ -38,6 +38,9 @@ content_hash: 676d738057da
 **Depends on:**
 - [`GridNode`, `NodeIndex`](12-gridTamePart-and-3-more.md#frag-c1b70db9)
 - [`EdgeTuple`, `tuplesOn`](31-EdgeTuple-and-9-more.md#frag-4bf9962c)
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be)
 - [`mem_tuplesOn`](33-IsPathDatum.mono-and-6-more.md#frag-36d6acc7)
 
@@ -66,7 +69,7 @@ lemma sum_tuplesOn_insert {edges : Finset (GridNode × GridNode)} {e : GridNode 
         ∑ y : Matrix (D.NodeIndex e.2) (D.NodeIndex e.1) (gridModulus ϑ).ResidueRing,
           F (update S e y) := by
 ```
-<sub>`frag:ab8b59d1` · L655–663 · uses [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9), [`EdgeTuple`](31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`tuplesOn`](31-EdgeTuple-and-9-more.md#frag-7e697bf2), [`NodeIndex`](12-gridTamePart-and-3-more.md#frag-adb17fd5), [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be)</sub>
+<sub>`frag:ab8b59d1` · L655–663 · uses [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9), [`EdgeTuple`](31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`tuplesOn`](31-EdgeTuple-and-9-more.md#frag-7e697bf2), [`NodeIndex`](12-gridTamePart-and-3-more.md#frag-adb17fd5), [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

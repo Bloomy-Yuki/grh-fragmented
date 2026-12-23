@@ -36,6 +36,8 @@ content_hash: 4b90b0fe13e9
 **Source:** [`src/New/Spanning/Unfolding/Climbing.lean` L259–264](../../../../../../src/New/Spanning/Unfolding/Climbing.lean#L259-L264) · **File overview:** [Climbing.lean](README.md)
 
 **Depends on:**
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FrameVector`, `vectorFixer`](05-actionAt-and-2-more.md#frag-a9c44441)
 - [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
 
@@ -70,7 +72,7 @@ def fixer (places : Finset (S.chosenPlaces 0))
     (vectors : ∀ w : S.chosenPlaces 0, S.FrameVector w) : Subgroup S.ResidueGL :=
   ⨅ w ∈ places, S.vectorFixer w (vectors w)
 ```
-<sub>`frag:777935b8` · L259–264 · uses [`FrameVector`](05-actionAt-and-2-more.md#frag-a9c44441), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`vectorFixer`](05-actionAt-and-2-more.md#frag-d7a5d1a5)</sub>
+<sub>`frag:777935b8` · L259–264 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FrameVector`](05-actionAt-and-2-more.md#frag-a9c44441), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`vectorFixer`](05-actionAt-and-2-more.md#frag-d7a5d1a5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

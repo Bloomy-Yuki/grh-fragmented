@@ -101,7 +101,7 @@ lemma _root_.New.stdSpace_embFin (γ : U (stdSpace E n).J) :
     ((stdSpace E n).embFin γ).val = GeneralLinearGroup.map (algebraMap E (𝔸f E)) γ := by
   simp [coe_embFin]
 ```
-<sub>`frag:ae936056` · L101–106 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`coe_embFin`](#frag-e9e9be6f)</sub>
+<sub>`frag:ae936056` · L101–106 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`coe_embFin`](#frag-e9e9be6f), [`embFin`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

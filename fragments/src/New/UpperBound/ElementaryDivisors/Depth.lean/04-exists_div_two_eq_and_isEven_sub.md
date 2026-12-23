@@ -36,7 +36,8 @@ content_hash: e9026dd0e660
 <!-- frag:links -->
 **Source:** [`src/New/UpperBound/ElementaryDivisors/Depth.lean` L81–89](../../../../../../src/New/UpperBound/ElementaryDivisors/Depth.lean#L81-L89) · **File overview:** [Depth.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
 - [`single_mem_lowPowerForms_of_ne_zero`](16-single_mem_lowPowerForms_of_ne_zero.md#frag-a0375796)
@@ -61,7 +62,7 @@ theorem exists_div_two_eq_and_isEven_sub (i : ZMod N) (b : ℕ) :
   · exact ⟨2 * b + 1, by lia, by rwa [h_even, eq_comm, Bool.not_eq_false'] at h_succ⟩
   · exact ⟨2 * b, by lia, h_even⟩
 ```
-<sub>`frag:1887968a` · L81–89</sub>
+<sub>`frag:1887968a` · L81–89 · uses [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

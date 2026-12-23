@@ -109,12 +109,14 @@ content_hash: 6aa0bb1bd6bf
 - [`snocRel.split`](../../Hodge/GrothendieckSymbol.lean/31-snocRel.split.md#frag-686ca244) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`snocRel.reindexWitness_comp_split`](../../Hodge/GrothendieckSymbol.lean/32-snocRel.reindexWitness_comp_split.md#frag-0fb45353) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [commands](../../Hodge/GrothendieckSymbol.lean/37-EtaleChart.exists_section_isCohomEquiv.md#frag-a88738eb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`HodgeH.map_zero`](../../Hodge/GrothendieckSymbol.lean/40-HodgeH.map_comp-and-1-more.md#frag-c6d28db6) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`IsLocalSymbol`](../../Hodge/GrothendieckSymbol.lean/41-IsLocalSymbol.md#frag-69558345) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`IsLocalSymbol.map`](../../Hodge/GrothendieckSymbol.lean/42-IsLocalSymbol.map.md#frag-842140e5) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`IsPointSum`, `pointClass`](../../Hodge/GrothendieckSymbol.lean/43-IsPointSum-and-1-more.md#frag-433e076d) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`EtaleChart.exists_isLocalSymbol`](../../Hodge/GrothendieckSymbol.lean/45-EtaleChart.exists_isLocalSymbol.md#frag-85a97e4a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`IsPointSum.map_eq_smul_pointClass`](../../Hodge/GrothendieckSymbol.lean/46-IsPointSum.map_eq_smul_pointClass.md#frag-b5069bb5) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`IsPointSum.map_eq_pointClass`](../../Hodge/GrothendieckSymbol.lean/47-IsPointSum.map_eq_pointClass.md#frag-649b1203) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`IsPointSum.map_eq_sum_pointClass`](../../Hodge/GrothendieckSymbol.lean/48-IsPointSum.map_eq_sum_pointClass.md#frag-c829e8c8) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`IsPointSum.map_eq_sum_pointClass`](../../Hodge/GrothendieckSymbol.lean/48-IsPointSum.map_eq_sum_pointClass.md#frag-2954ed13) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`pairRestrictBijective_relFreeAb_of_isOpenSubfunctor`](../../PointClass/ProjectiveNonvanishing.lean/09-pairRestrictBijective_relFreeAb_of_isOpenSubfunctor.md#frag-f1791300) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`projSpace.exists_relative_point_class`](../../PointClass/ProjectiveNonvanishing.lean/12-projSpace.exists_relative_point_class.md#frag-0d5ec070) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`unitsExtClass`](../../PointClass/ProjectiveNonvanishing.lean/19-unitsExtClass.md#frag-baebca98) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`

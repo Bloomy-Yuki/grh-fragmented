@@ -36,6 +36,8 @@ content_hash: 427d391102be
 **Source:** [`src/Lib/Adelic/AutomorphicForms/Basic.lean` L277–287](../../../../../../src/Lib/Adelic/AutomorphicForms/Basic.lean#L277-L287) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Form`](15-formSubmodule-and-2-more.md#frag-191f786d)
 - [`petersson`](06-petersson-and-1-more.md#frag-05ea89a0)
 - [`Form.toL2`](17-Form.toL2.md#frag-61511414)
@@ -67,7 +69,7 @@ lemma Form.petersson_eq_inner_toL2 (F F' : V.Form e) :
   filter_upwards [hF, hF'] with g hg hg'
   rw [hg, hg', RCLike.inner_apply']
 ```
-<sub>`frag:d94340a8` · L277–287 · uses [`Form`](15-formSubmodule-and-2-more.md#frag-191f786d), [`petersson`](06-petersson-and-1-more.md#frag-05ea89a0), [`Form.toL2`](17-Form.toL2.md#frag-61511414), [`Space.quotMeasure`](../../Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`Form.isForm`](16-Form.isForm.md#frag-9e7b3348)</sub>
+<sub>`frag:d94340a8` · L277–287 · uses [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Form`](15-formSubmodule-and-2-more.md#frag-191f786d), [`petersson`](06-petersson-and-1-more.md#frag-05ea89a0), [`Form.toL2`](17-Form.toL2.md#frag-61511414), [`Space.quotMeasure`](../../Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`Form.isForm`](16-Form.isForm.md#frag-9e7b3348)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

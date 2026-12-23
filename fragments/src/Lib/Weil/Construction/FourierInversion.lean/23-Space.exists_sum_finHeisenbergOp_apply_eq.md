@@ -48,6 +48,7 @@ content_hash: 377fad08a673
 
 **Used by:**
 - [`Space.norm_mul_vacElem_le_one_of_eq_sum`](24-Space.norm_mul_vacElem_le_one_of_eq_sum.md#frag-e7b92cd8)
+- [`exists_mul_vacElem_integral_bounded`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/13-exists_mul_vacElem_integral_bounded.md#frag-7aaba4f1) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 <!-- /frag:links -->
 
 <a id="frag-d2990473"></a>

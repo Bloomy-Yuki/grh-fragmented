@@ -40,6 +40,8 @@ $$x^{-13}\le\Omega\le 1.$$
 
 **Depends on:**
 - [`HasLogBound`](../Magnitudes.lean/02-HasLogBound.md#frag-4ff461f8) · `src/New/Reduction/Data/Magnitudes.lean`
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`bigOmega`](../FieldsAndPlaces.lean/15-E-and-3-more.md#frag-85c1d2ed) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`chowlaSelbergConst`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-6306059c) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`New.Parameters.constantBound`](../AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md#frag-e0ec810e) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -69,7 +71,7 @@ instance {u : Bool} : D.HasLogBound u (P.bigOmega D.towerExp) (if u then 0 else 
   unfold bigOmega
   exact .of_lower_of_upper (by grind)
 ```
-<sub>`frag:8eb5608a` · L199–209 · uses [`HasLogBound`](../Magnitudes.lean/02-HasLogBound.md#frag-4ff461f8), [`bigOmega`](../FieldsAndPlaces.lean/15-E-and-3-more.md#frag-85c1d2ed), [`chowlaSelbergConst`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-6306059c), [`New.Parameters.constantBound`](../AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md#frag-e0ec810e), [`scale_inequalities`](../Magnitudes.lean/04-scale_inequalities.md#frag-04d5c15c)</sub>
+<sub>`frag:8eb5608a` · L199–209 · uses [`HasLogBound`](../Magnitudes.lean/02-HasLogBound.md#frag-4ff461f8), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`bigOmega`](../FieldsAndPlaces.lean/15-E-and-3-more.md#frag-85c1d2ed), [`chowlaSelbergConst`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-6306059c), [`New.Parameters.constantBound`](../AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md#frag-e0ec810e), [`scale_inequalities`](../Magnitudes.lean/04-scale_inequalities.md#frag-04d5c15c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

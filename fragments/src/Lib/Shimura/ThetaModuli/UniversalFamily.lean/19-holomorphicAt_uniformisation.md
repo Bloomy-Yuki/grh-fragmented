@@ -38,7 +38,8 @@ content_hash: 7c5b1201f76b
 
 **Depends on:**
 - [`ThetaFamily`](../ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
-- [`toIntegers`, `complexPoint`](11-ThetaClosure-and-3-more.md#frag-a8d8ad36)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`ThetaClosure`, `toIntegers`, `complexPoint`](11-ThetaClosure-and-3-more.md#frag-79c1f197)
 - [`FamilyParameter`, `FamilyParameter.torus`](07-FamilyParameter-and-2-more.md#frag-d6fa3177)
 - [`ThetaObject.TorusModel`](../../Uniformisation/TorusModel.lean/02-ThetaObject.TorusModel.md#frag-8b62c300) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 - [`BallFibre`, `BallBase`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
@@ -56,6 +57,7 @@ content_hash: 7c5b1201f76b
 
 **Used by:**
 - [`exists_smooth_near_arc`](23-exists_smooth_near_arc.md#frag-1d4e4305)
+- [`nonempty_universalFamily`](24-nonempty_universalFamily.md#frag-176e0748)
 <!-- /frag:links -->
 
 <a id="frag-c9801a45"></a>
@@ -80,7 +82,7 @@ lemma holomorphicAt_uniformisation {X : ThetaFamily D C.scheme.left C.toIntegers
       atGeneric (m (F, q.1)).uniformisation.expMap q.2 ≫
         (ThetaObject.toFamily (X := X) (C.complexPoint (F, q.1))).left) (b, z) := by
 ```
-<sub>`frag:c9801a45` · L409–420 · uses [`ThetaFamily`](../ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`toIntegers`](11-ThetaClosure-and-3-more.md#frag-a8d8ad36), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`ThetaObject.TorusModel`](../../Uniformisation/TorusModel.lean/02-ThetaObject.TorusModel.md#frag-8b62c300), [`complexPoint`](11-ThetaClosure-and-3-more.md#frag-84c36e5d), [`FamilyParameter.torus`](07-FamilyParameter-and-2-more.md#frag-cdd90942), [`BallFibre`](../../Uniformisation/AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) +5 more</sub>
+<sub>`frag:c9801a45` · L409–420 · uses [`ThetaFamily`](../ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`ThetaClosure`](11-ThetaClosure-and-3-more.md#frag-79c1f197), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`toIntegers`](11-ThetaClosure-and-3-more.md#frag-a8d8ad36), [`ThetaObject.TorusModel`](../../Uniformisation/TorusModel.lean/02-ThetaObject.TorusModel.md#frag-8b62c300), [`complexPoint`](11-ThetaClosure-and-3-more.md#frag-84c36e5d), [`FamilyParameter.torus`](07-FamilyParameter-and-2-more.md#frag-cdd90942) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +116,7 @@ TODO(agent): one line saying what this block is.
       ((m _).hasThetaCoords.hasFieldCoords _).smul h_unit
   · simpa [IsHomogeneousCoords.pull_iff] using h_base
 ```
-<sub>`frag:3f2dd963` · L422–435 · uses [`AnalyticFamily.exists_analytic_thetaCoord`](../../Uniformisation/BallModel.lean/05-AnalyticFamily.exists_analytic_thetaCoord.md#frag-5a4affa1), [`holomorphicAt_complexPoint`](18-holomorphicAt_complexPoint.md#frag-b5c1d358), [`isProjEmbedding_pi_coordBundle`](14-isProjEmbedding_pi_coordBundle.md#frag-84934007), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744), [`complexPoint`](11-ThetaClosure-and-3-more.md#frag-84c36e5d), [`lineBundle`](../ThetaFamilyRigidity.lean/06-lineBundle.md#frag-37052a5c), [`pull_iff`](../../../General/Geometry/ProjectiveSpace.lean/19-pull_iff-and-1-more.md#frag-90a011fe)</sub>
+<sub>`frag:3f2dd963` · L422–435 · uses [`AnalyticFamily.exists_analytic_thetaCoord`](../../Uniformisation/BallModel.lean/05-AnalyticFamily.exists_analytic_thetaCoord.md#frag-5a4affa1), [`holomorphicAt_complexPoint`](18-holomorphicAt_complexPoint.md#frag-b5c1d358), [`ThetaClosure`](11-ThetaClosure-and-3-more.md#frag-79c1f197), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`isProjEmbedding_pi_coordBundle`](14-isProjEmbedding_pi_coordBundle.md#frag-84934007), [`specOver`](../../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-1f747744), [`complexPoint`](11-ThetaClosure-and-3-more.md#frag-84c36e5d) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

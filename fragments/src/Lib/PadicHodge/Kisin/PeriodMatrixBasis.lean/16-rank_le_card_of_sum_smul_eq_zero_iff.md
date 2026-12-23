@@ -38,6 +38,7 @@ content_hash: dd88ab443ac8
 
 **Depends on:**
 - [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`adicBasis`](../Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69) · `src/Lib/PadicHodge/Kisin/Charts.lean`
@@ -68,7 +69,7 @@ lemma rank_le_card_of_sum_smul_eq_zero_iff {P : Submodule c.S (d → Ainf)}
       ∑ j : b, a j • Subtype.val ∘ y j = 0 ↔ ∑ j : b, a j • ((j : P) : d → Ainf) = 0) :
     Module.rank c.S P ≤ card d := by
 ```
-<sub>`frag:65694532` · L321–330 · uses [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607)</sub>
+<sub>`frag:65694532` · L321–330 · uses [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
   rw [← card_coe, ← Module.finrank_fintype_fun_eq_card Ainf (η := d)]
   exact hb'.fintype_card_le_finrank
 ```
-<sub>`frag:668bdb55` · L332–343 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`adicBasis`](../Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69), [`extendToBPlus_mul`](../Bicommutant.lean/10-extendToBPlus_ainfToBPlus-and-2-more.md#frag-2b232ba1), [`extendToBPlus_ainfToBPlus`](../Bicommutant.lean/10-extendToBPlus_ainfToBPlus-and-2-more.md#frag-2e9c1210), [`extendedCoord`](../Bicommutant.lean/11-extendedCoord.md#frag-81fdb5e9)</sub>
+<sub>`frag:668bdb55` · L332–343 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`adicBasis`](../Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`extendToBPlus_mul`](../Bicommutant.lean/10-extendToBPlus_ainfToBPlus-and-2-more.md#frag-2b232ba1), [`extendToBPlus_ainfToBPlus`](../Bicommutant.lean/10-extendToBPlus_ainfToBPlus-and-2-more.md#frag-2e9c1210), [`extendedCoord`](../Bicommutant.lean/11-extendedCoord.md#frag-81fdb5e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

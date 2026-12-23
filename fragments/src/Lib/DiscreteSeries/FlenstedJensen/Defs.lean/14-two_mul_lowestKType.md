@@ -37,6 +37,7 @@ content_hash: 984374e7d3a5
 
 **Depends on:**
 - [`HasGap`](06-HasGap.md#frag-7c793ca7)
+- [`HCParam`](05-HCParam-and-3-more.md#frag-52a433a9)
 - [`lowestKType`](07-HasLargeGap-and-6-more.md#frag-803237b6)
 - [`twoRho`](04-weightMinors-and-9-more.md#frag-a30e80a4)
 - [`two_mul_paramAddRho`](13-two_mul_paramAddRho.md#frag-13548a7e)
@@ -73,7 +74,7 @@ theorem two_mul_lowestKType (hg : l.HasGap h) (i : n) :
     2 * l.lowestKType i =
       l i + twoRho l (fun a b : n ↦ ε a ≠ ε b) i - twoRho l (fun a b : n ↦ ε a = ε b) i := by
 ```
-<sub>`frag:bc38a68d` · L345–353 · uses [`HasGap`](06-HasGap.md#frag-7c793ca7), [`lowestKType`](07-HasLargeGap-and-6-more.md#frag-803237b6), [`twoRho`](04-weightMinors-and-9-more.md#frag-a30e80a4)</sub>
+<sub>`frag:bc38a68d` · L345–353 · uses [`HasGap`](06-HasGap.md#frag-7c793ca7), [`HCParam`](05-HCParam-and-3-more.md#frag-52a433a9), [`lowestKType`](07-HasLargeGap-and-6-more.md#frag-803237b6), [`twoRho`](04-weightMinors-and-9-more.md#frag-a30e80a4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +106,7 @@ TODO(agent): one line saying what this block is.
   rw [lowestKType, mul_sub, two_mul_paramAddRho hg, h_split]
   ring
 ```
-<sub>`frag:205b85d3` · L355–366 · uses [`twoRho`](04-weightMinors-and-9-more.md#frag-a30e80a4), [`two_mul_paramAddRho`](13-two_mul_paramAddRho.md#frag-13548a7e)</sub>
+<sub>`frag:205b85d3` · L355–366 · uses [`twoRho`](04-weightMinors-and-9-more.md#frag-a30e80a4), [`HCParam`](05-HCParam-and-3-more.md#frag-52a433a9), [`two_mul_paramAddRho`](13-two_mul_paramAddRho.md#frag-13548a7e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

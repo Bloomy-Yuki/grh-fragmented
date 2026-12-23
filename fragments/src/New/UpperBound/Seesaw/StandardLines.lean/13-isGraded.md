@@ -37,6 +37,9 @@ content_hash: 10fb6276bdc6
 
 **Depends on:**
 - [`Grading.SpansLattice`](../AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsGraded`, `gradeProj`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-aa4923b3) · `src/Lib/Weil/Periods/PointLattice.lean`
 - [`lattice`](../../../../Lib/Weil/Periods/PointLattice.lean/04-lattice-and-1-more.md#frag-35cc3b43) · `src/Lib/Weil/Periods/PointLattice.lean`
 - [`gradeOf`](../../../../Lib/Weil/Periods/Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
@@ -64,7 +67,7 @@ odd `s` the last vector of `X ⊕ Unit` is combined with the middle string vecto
 the part in each grade of each of its vectors, since both combined vectors have grade `0`. -/
 lemma isGraded (hL : Y.SpansLattice a π u) : Y.IsGraded (V.lattice 1) := by
 ```
-<sub>`frag:6fcc2205` · L282–287 · uses [`Grading.SpansLattice`](../AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333), [`IsGraded`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-aa4923b3), [`lattice`](../../../../Lib/Weil/Periods/PointLattice.lean/04-lattice-and-1-more.md#frag-35cc3b43)</sub>
+<sub>`frag:6fcc2205` · L282–287 · uses [`Grading.SpansLattice`](../AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsGraded`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-aa4923b3), [`lattice`](../../../../Lib/Weil/Periods/PointLattice.lean/04-lattice-and-1-more.md#frag-35cc3b43)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +105,7 @@ TODO(agent): one line saying what this block is.
     · rw [ite_eq_right hb, sub_zero] at h_line ⊢
       simp [mul_ite, ite_mem, h_line]
 ```
-<sub>`frag:7d04e36f` · L289–306 · uses [`gradeProj`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-50912653), [`gradeOf`](../../../../Lib/Weil/Periods/Grading.lean/04-gradeOf.md#frag-87d30951), [`mem_lattice_iff`](12-mem_lattice_iff.md#frag-c065abd2), [`gradeOf_inl`](../../../../Lib/Weil/Periods/Grading.lean/05-gradeOf_inl-and-1-more.md#frag-008f11f6), [`gradeOf_inr`](../../../../Lib/Weil/Periods/Grading.lean/05-gradeOf_inl-and-1-more.md#frag-e5b47a96), [`eq_rev_iff`](05-eq_rev_iff-and-2-more.md#frag-dbcce9e9)</sub>
+<sub>`frag:7d04e36f` · L289–306 · uses [`gradeProj`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-50912653), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`gradeOf`](../../../../Lib/Weil/Periods/Grading.lean/04-gradeOf.md#frag-87d30951), [`mem_lattice_iff`](12-mem_lattice_iff.md#frag-c065abd2), [`gradeOf_inl`](../../../../Lib/Weil/Periods/Grading.lean/05-gradeOf_inl-and-1-more.md#frag-008f11f6), [`gradeOf_inr`](../../../../Lib/Weil/Periods/Grading.lean/05-gradeOf_inl-and-1-more.md#frag-e5b47a96), [`eq_rev_iff`](05-eq_rev_iff-and-2-more.md#frag-dbcce9e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

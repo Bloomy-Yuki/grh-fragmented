@@ -37,6 +37,7 @@ content_hash: fc6fa4ecb133
 
 **Depends on:**
 - [`TameLocalChar`](19-TameLocalChar.md#frag-1c59e55b)
+- [`SemilocalField`](17-SemilocalField.md#frag-53353504)
 - [`IsIntegralUnit`](18-IsIntegralUnit-and-1-more.md#frag-9d5f0150)
 
 **Used by:**
@@ -83,7 +84,7 @@ TODO(agent): one line saying what this block is.
 lemma isIntegralUnit_iff_isUnit {u : V.O} : IsIntegralUnit u.val ↔ IsUnit u := by
   simp [isUnit_iff_exists_inv', Subtype.ext_iff]
 ```
-<sub>`frag:b721b66c` · L437–438 · uses [`IsIntegralUnit`](18-IsIntegralUnit-and-1-more.md#frag-9d5f0150)</sub>
+<sub>`frag:b721b66c` · L437–438 · uses [`SemilocalField`](17-SemilocalField.md#frag-53353504), [`IsIntegralUnit`](18-IsIntegralUnit-and-1-more.md#frag-9d5f0150)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

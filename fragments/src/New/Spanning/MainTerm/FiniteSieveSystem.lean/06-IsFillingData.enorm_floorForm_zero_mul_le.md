@@ -53,6 +53,9 @@ content_hash: c5833a150f96
 - [`PlaceData.IntermediateGroup.besselVector`](../../Frames/BesselVector.lean/13-PlaceData.IntermediateGroup.massRatio-and-1-more.md#frag-d26ebb79) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`partialCorrelation`](../../Frames/Correlations.lean/02-FloorMassLe-and-1-more.md#frag-530ae8c5) · `src/New/Spanning/Frames/Correlations.lean`
 - [`groupMeasure`](../../Frames/Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f) · `src/New/Spanning/Frames/Levels.lean`
+- [`PlaceData.floorForm_zero_eq_integral`](../../Frames/Densities.lean/19-PlaceData.floorForm_zero_eq_integral.md#frag-6f98e2c4) · `src/New/Spanning/Frames/Densities.lean`
+- [`isCut_besselVector`](../../Frames/BesselVector.lean/23-isCut_besselVector.md#frag-46fa10fc) · `src/New/Spanning/Frames/BesselVector.lean`
+- [`enorm_integral_extendedBesselChar_eq_enorm_mul`](../../Frames/BesselVector.lean/33-enorm_integral_extendedBesselChar_eq_enorm_mul.md#frag-26da6d9c) · `src/New/Spanning/Frames/BesselVector.lean`
 
 **Used by:**
 - [`IsFillingData.norm_floorForm_zero_div_massRatio_le`](07-IsFillingData.norm_floorForm_zero_div_massRatio_le.md#frag-17766715)
@@ -110,7 +113,7 @@ TODO(agent): one line saying what this block is.
     simp only [massIntegral, enorm_integral_extendedBesselChar_eq_enorm_mul, mul_pow, k₀]
   grw [h_form, h_floorZeroForm_eq, lintegral_mul_const_le]
 ```
-<sub>`frag:478e602d` · L165–174 · uses [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`partialCorrelation`](../../Frames/Correlations.lean/02-FloorMassLe-and-1-more.md#frag-530ae8c5), [`frameCorrelation`](../../Frames/Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-644edf7a), [`PlaceData.IntermediateGroup.besselVector`](../../Frames/BesselVector.lean/13-PlaceData.IntermediateGroup.massRatio-and-1-more.md#frag-d26ebb79), [`PlaceData.floorForm`](../../Frames/Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-81fc16b1), [`groupMeasure`](../../Frames/Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f), [`PlaceData.massIntegral`](../../Frames/BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-d167e6a4) +1 more</sub>
+<sub>`frag:478e602d` · L165–174 · uses [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`partialCorrelation`](../../Frames/Correlations.lean/02-FloorMassLe-and-1-more.md#frag-530ae8c5), [`frameCorrelation`](../../Frames/Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-644edf7a), [`PlaceData.IntermediateGroup.besselVector`](../../Frames/BesselVector.lean/13-PlaceData.IntermediateGroup.massRatio-and-1-more.md#frag-d26ebb79), [`PlaceData.floorForm`](../../Frames/Densities.lean/02-PlaceData.headDensity-and-9-more.md#frag-81fc16b1), [`groupMeasure`](../../Frames/Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f), [`PlaceData.floorForm_zero_eq_integral`](../../Frames/Densities.lean/19-PlaceData.floorForm_zero_eq_integral.md#frag-6f98e2c4) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

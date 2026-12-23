@@ -43,6 +43,7 @@ content_hash: a81645533581
 - [`blockDiagPart_of_mem`](../MaximalCompactMinors.lean/11-blockDiagPart_of_mem.md#frag-8083f1be) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`eventually_exists_eq_lower_mul_borel`](15-eventually_exists_eq_lower_mul_borel.md#frag-db666cc6)
 - [`mem_blockDiagAlg_one`, `blockDiagPart_mem`](../MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-f39561f9) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
+- [`IsInCornerBlock.mul_mul`](11-IsInCornerBlock.mul_mul.md#frag-bbe720ea)
 - [`blockDiagAlg.inv_mem`](../MaximalCompactMinors.lean/14-blockDiagAlg.inv_mem.md#frag-5eecdf5c) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 
 **Used by:**
@@ -118,7 +119,7 @@ TODO(agent): one line saying what this block is.
   rw [h_sub]
   exact h_upper.mul_mul (blockDiagAlg.inv_mem ha_mem) (one_mem _)
 ```
-<sub>`frag:5fde0b5c` · L439–466 · uses [`blockDiagPart`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-5028ba54), [`blockDiagPart_of_mem`](../MaximalCompactMinors.lean/11-blockDiagPart_of_mem.md#frag-8083f1be), [`eventually_exists_eq_lower_mul_borel`](15-eventually_exists_eq_lower_mul_borel.md#frag-db666cc6), [`mem_blockDiagAlg_one`](../MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-f39561f9), [`blockDiagAlg`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`blockDiagPart_mem`](../MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-0059616a), [`IsInCornerBlock`](10-IsInCornerBlock.md#frag-b8b39225), [`blockDiagAlg.inv_mem`](../MaximalCompactMinors.lean/14-blockDiagAlg.inv_mem.md#frag-5eecdf5c)</sub>
+<sub>`frag:5fde0b5c` · L439–466 · uses [`blockDiagPart`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-5028ba54), [`blockDiagPart_of_mem`](../MaximalCompactMinors.lean/11-blockDiagPart_of_mem.md#frag-8083f1be), [`eventually_exists_eq_lower_mul_borel`](15-eventually_exists_eq_lower_mul_borel.md#frag-db666cc6), [`mem_blockDiagAlg_one`](../MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-f39561f9), [`blockDiagAlg`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`blockDiagPart_mem`](../MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-0059616a), [`IsInCornerBlock`](10-IsInCornerBlock.md#frag-b8b39225), [`IsInCornerBlock.mul_mul`](11-IsInCornerBlock.mul_mul.md#frag-bbe720ea) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

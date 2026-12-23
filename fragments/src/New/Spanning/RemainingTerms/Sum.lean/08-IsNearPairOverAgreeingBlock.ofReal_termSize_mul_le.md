@@ -53,7 +53,8 @@ content_hash: 039308a4eb93
 - [`IsNearPairOverAgreeingBlock.one_le_pairDiscriminant`](02-eq_of_mem_termsOver-and-1-more.md#frag-4a397568)
 - [`IsNearPairOverAgreeingBlock.termSize_mul_le`](07-IsNearPairOverAgreeingBlock.termSize_mul_le.md#frag-50fd6bed)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`sum_termSize_mul_le`](10-sum_termSize_mul_le.md#frag-054c01fc)
 <!-- /frag:links -->
 
 <a id="frag-55497ef5"></a>

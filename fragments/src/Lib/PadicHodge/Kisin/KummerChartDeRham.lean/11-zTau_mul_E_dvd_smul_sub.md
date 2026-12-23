@@ -37,7 +37,9 @@ content_hash: 355f3de9f009
 **Source:** [`src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean` L220–257](../../../../../../src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean#L220-L257) · **File overview:** [KummerChartDeRham.lean](README.md)
 
 **Depends on:**
-- [`zTau`](02-galMonoid-and-1-more.md#frag-466f4ff3)
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`zTau`, `galMonoid`](02-galMonoid-and-1-more.md#frag-466f4ff3)
 - [`FixesLambda`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-680346fe) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`theta`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`theta_smul`, `smul_teichmuller`](../../PeriodRings/Ainf.lean/37-frobEnd_eq_frobenius-and-9-more.md#frag-c807838a) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -72,7 +74,7 @@ every s ∈ S, the element zτ·E divides gs − s in A_inf, where zτ = `zTau` 
 the chart. -/
 lemma zTau_mul_E_dvd_smul_sub (s : k.S) : k.zTau * k.E ∣ g • s - s := by
 ```
-<sub>`frag:84f0fc7f` · L220–226 · uses [`zTau`](02-galMonoid-and-1-more.md#frag-466f4ff3)</sub>
+<sub>`frag:84f0fc7f` · L220–226 · uses [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`zTau`](02-galMonoid-and-1-more.md#frag-466f4ff3), [`galMonoid`](02-galMonoid-and-1-more.md#frag-5e6724ad)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +124,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Lift.KummerChart
 ```
-<sub>`frag:265a4def` · L228–257 · uses [`FixesLambda`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-680346fe), [`theta`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`zTau`](02-galMonoid-and-1-more.md#frag-466f4ff3), [`theta_smul`](../../PeriodRings/Ainf.lean/37-frobEnd_eq_frobenius-and-9-more.md#frag-c807838a), [`smul_teichmuller`](../../PeriodRings/Ainf.lean/37-frobEnd_eq_frobenius-and-9-more.md#frag-6944c4ec), [`mu`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9), [`untilt_dvd_iff`](../../PeriodRings/AxTheorem.lean/07-untilt_dvd_iff.md#frag-0ae50fcb), [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f) +1 more</sub>
+<sub>`frag:265a4def` · L228–257 · uses [`galMonoid`](02-galMonoid-and-1-more.md#frag-5e6724ad), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`FixesLambda`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-680346fe), [`theta`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`zTau`](02-galMonoid-and-1-more.md#frag-466f4ff3), [`theta_smul`](../../PeriodRings/Ainf.lean/37-frobEnd_eq_frobenius-and-9-more.md#frag-c807838a), [`smul_teichmuller`](../../PeriodRings/Ainf.lean/37-frobEnd_eq_frobenius-and-9-more.md#frag-6944c4ec) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

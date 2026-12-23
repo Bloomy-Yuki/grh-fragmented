@@ -43,6 +43,7 @@ content_hash: 6438e1d2b510
 - [`toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`congruenceGL`](../../../General/Groups/CongruenceSubgroups.lean/17-congruenceGL.md#frag-b2f99b50) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`dvd_iff_Ô`](../../../Adelic/Unitary/CongruenceLevels.lean/32-dvd_iff_O.md#frag-9a572890) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
+- [`IsSignedFrameFor.eq_one_of_congr_large_norm`](46-IsSignedFrameFor.eq_one_of_congr_large_norm.md#frag-dfe95d6e)
 - [`levelGU.isScalarFrame_inv_one`](37-levelGU.isScalarFrame_inv_one.md#frag-e094a165)
 
 **Used by:**
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
   exact hx.eq_one_of_congr_large_norm J (levelGU.isScalarFrame_inv_one h_level) h_cong hℓ hw_large
     hJI
 ```
-<sub>`frag:eb07c2c9` · L995–1014 · uses [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9), [`congruenceGL`](../../../General/Groups/CongruenceSubgroups.lean/17-congruenceGL.md#frag-b2f99b50), [`dvd_iff_Ô`](../../../Adelic/Unitary/CongruenceLevels.lean/32-dvd_iff_O.md#frag-9a572890), [`levelGU.isScalarFrame_inv_one`](37-levelGU.isScalarFrame_inv_one.md#frag-e094a165)</sub>
+<sub>`frag:eb07c2c9` · L995–1014 · uses [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9), [`congruenceGL`](../../../General/Groups/CongruenceSubgroups.lean/17-congruenceGL.md#frag-b2f99b50), [`dvd_iff_Ô`](../../../Adelic/Unitary/CongruenceLevels.lean/32-dvd_iff_O.md#frag-9a572890), [`IsSignedFrameFor.eq_one_of_congr_large_norm`](46-IsSignedFrameFor.eq_one_of_congr_large_norm.md#frag-dfe95d6e), [`levelGU.isScalarFrame_inv_one`](37-levelGU.isScalarFrame_inv_one.md#frag-e094a165)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

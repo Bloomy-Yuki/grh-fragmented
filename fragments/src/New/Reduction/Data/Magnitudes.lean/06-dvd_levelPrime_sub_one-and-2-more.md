@@ -37,6 +37,8 @@ Divisibility and parity facts: $q_2^2\mid p_i-1$ for the two level primes, with 
 
 **Depends on:**
 - [`q₂`](../FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
 - [`IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynomial`](../../../Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/11-IsLiftSetting.exists_isCommonRootPower_of_isPrimitivePolynom.md#frag-79e698f6) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
@@ -76,7 +78,7 @@ divides `p₀ - 1` and `p₁ - 1`, where `p₀`, `p₁` are the primes `D.levelP
 lemma dvd_levelPrime_sub_one (i : Fin 2) : P.q₂ D.towerExp ^ 2 ∣ D.levelPrime i - 1 :=
   (Nat.modEq_iff_dvd' (D.levelPrime_prime i).one_le).1 (D.levelPrime_modEq_one_q₂_sq i).symm
 ```
-<sub>`frag:9d98c48b` · L164–167 · uses [`q₂`](../FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567)</sub>
+<sub>`frag:9d98c48b` · L164–167 · uses [`q₂`](../FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +100,7 @@ lemma r_odd : Odd D.r := by
   rw [hr]
   exact Odd.pow (by decide)
 ```
-<sub>`frag:9f1abee4` · L170–174</sub>
+<sub>`frag:9f1abee4` · L170–174 · uses [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +122,7 @@ lemma m_even : Even D.m := by
     D.exists_m_eq_two_pow
   simp [hm, parity_simps]
 ```
-<sub>`frag:1bdd1401` · L177–181</sub>
+<sub>`frag:1bdd1401` · L177–181 · uses [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

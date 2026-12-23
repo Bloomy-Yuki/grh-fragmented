@@ -57,6 +57,7 @@ content_hash: e5a5ea7a0187
 - [`torsionPoint_frameTorsionClass`](09-fullStructure_torsionPoint_apply-and-1-more.md#frag-6864cdc4)
 
 **Used by:**
+- [`point_surjective`](../../IntegralModel/BallImmersion.lean/11-point_surjective.md#frag-beb3210e) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 - [`IsIsogenyOfMatrix`](17-IsIsogenyOfMatrix.md#frag-e9fa1e39)
 - [`exists_isIsogenyOfMatrix`](18-exists_isIsogenyOfMatrix.md#frag-ad53b8c4)
 <!-- /frag:links -->
@@ -127,7 +128,7 @@ TODO(agent): one line saying what this block is.
   · simpa [← torsionPoint_frameTorsionClass, frameTorsionClass_apply, frameCoords,
       LinearMap.compLeft, comp_def, RingHom.map_mulVec, π] using h_periods (toRealVectors w)
 ```
-<sub>`frag:82e3692b` · L574–581 · uses [`denseRange_frameCoords`](../AdelicFrames.lean/21-ker_frameTorsionClass_one-and-6-more.md#frag-44defbbe), [`isOpen_preimage_torsionClass`](../AdelicFrames.lean/12-torsionClass_eq_iff-and-4-more.md#frag-5f901729), [`fullStructure`](08-fullStructure.md#frag-e59c72f5), [`torsionPoint_frameTorsionClass`](09-fullStructure_torsionPoint_apply-and-1-more.md#frag-6864cdc4), [`frameCoords`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-ab0decc8), [`π`](05-fragment.md#frag-052511df), [`toRealVectors`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-561fa202)</sub>
+<sub>`frag:82e3692b` · L574–581 · uses [`denseRange_frameCoords`](../AdelicFrames.lean/21-ker_frameTorsionClass_one-and-6-more.md#frag-44defbbe), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`isOpen_preimage_torsionClass`](../AdelicFrames.lean/12-torsionClass_eq_iff-and-4-more.md#frag-5f901729), [`fullStructure`](08-fullStructure.md#frag-e59c72f5), [`torsionPoint_frameTorsionClass`](09-fullStructure_torsionPoint_apply-and-1-more.md#frag-6864cdc4), [`frameCoords`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-ab0decc8) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

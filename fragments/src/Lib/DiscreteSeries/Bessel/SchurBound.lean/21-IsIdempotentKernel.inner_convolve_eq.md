@@ -39,6 +39,7 @@ content_hash: 1c7b1733c7b9
 - [`IsIdempotentKernel`](../../../General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1) · `src/Lib/General/Measure/IdempotentKernel.lean`
 - [`convolve`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-6351cfe1) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`IsIdempotentKernel.isBoundedMeasurable_of_inner_eq`](20-IsIdempotentKernel.isBoundedMeasurable_of_inner_eq.md#frag-4c079cbf)
+- [`IsBoundedMeasurable.inner_convolve`](17-IsBoundedMeasurable.integral_smul_convolve-and-1-more.md#frag-8728fa84)
 
 **Used by:**
 - [`IsIdempotentKernel.norm_convolve_sq`](22-IsIdempotentKernel.norm_convolve_sq.md#frag-c7112b56)
@@ -69,7 +70,7 @@ theorem IsIdempotentKernel.inner_convolve_eq (hx : Integrable x) (hψ : IsIdempo
       simp [hw, convolve, ← integral_const_mul, div_eq_mul_inv, mul_assoc, mul_left_comm, mul_comm]
     _ = q / d * x (a⁻¹ * g) := by rw [hx_conv]
 ```
-<sub>`frag:3696b8f7` · L412–424 · uses [`IsIdempotentKernel`](../../../General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1), [`convolve`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-6351cfe1), [`IsIdempotentKernel.isBoundedMeasurable_of_inner_eq`](20-IsIdempotentKernel.isBoundedMeasurable_of_inner_eq.md#frag-4c079cbf)</sub>
+<sub>`frag:3696b8f7` · L412–424 · uses [`IsIdempotentKernel`](../../../General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1), [`convolve`](../Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-6351cfe1), [`IsIdempotentKernel.isBoundedMeasurable_of_inner_eq`](20-IsIdempotentKernel.isBoundedMeasurable_of_inner_eq.md#frag-4c079cbf), [`IsBoundedMeasurable.inner_convolve`](17-IsBoundedMeasurable.integral_smul_convolve-and-1-more.md#frag-8728fa84)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

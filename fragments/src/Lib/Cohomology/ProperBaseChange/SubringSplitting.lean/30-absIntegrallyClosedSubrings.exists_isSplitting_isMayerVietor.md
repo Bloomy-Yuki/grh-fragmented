@@ -47,9 +47,13 @@ content_hash: 125cf5a3f8af
 - [`absIntegrallyClosedSubrings.isAbsIntegrallyClosed`, `absIntegrallyClosedSubrings.range_le`](03-absIntegrallyClosedSubrings.range_le-and-1-more.md#frag-cf33b484)
 - [`IsLineChartCase`](../LineCharts.lean/15-IsLineChartCase.md#frag-cdf17034) · `src/Lib/Cohomology/ProperBaseChange/LineCharts.lean`
 - [`absIntegrallyClosedSubrings.extendedIdeal`](04-absIntegrallyClosedSubrings.toRingHom-and-1-more.md#frag-4de3a45d)
+- [`IsAbsIntegrallyClosed.exists_notMem_and_inv_notMem`](14-IsAbsIntegrallyClosed.exists_notMem_and_inv_notMem.md#frag-79f406b2)
 - [`integralClosureAdjoin`](15-integralClosureAdjoin.md#frag-28f44f32)
 - [`mem_integralClosureAdjoin`, `isAbsIntegrallyClosed_integralClosureAdjoin`, `le_integralClosureAdjoin`, `integralClosureAdjoin_le_iff`](16-integralClosureAdjoin_le_iff-and-3-more.md#frag-10e5d5d4)
+- [`IsAbsIntegrallyClosed.isLocalization_away`](11-IsAbsIntegrallyClosed.isLocalization_away.md#frag-baf82bee)
+- [`of_isLocalization`](../../../General/Algebra/AbsIntegrallyClosed.lean/09-of_isLocalization.md#frag-252c3cd9) · `src/Lib/General/Algebra/AbsIntegrallyClosed.lean`
 - [`absIntegrallyClosedSubrings.isSplitting_of_integralClosureAdjoin`](27-absIntegrallyClosedSubrings.isSplitting_of_integralClosureAd.md#frag-988fecac)
+- [`IsAbsIntegrallyClosed.isLocalization_away_integralClosureAdjoin`](17-IsAbsIntegrallyClosed.isLocalization_away_integralClosureAdj.md#frag-879f6b26)
 - [`absIntegrallyClosedSubrings.map_extendedIdeal`](07-absIntegrallyClosedSubrings.quotientFunctor_map_mk-and-1-more.md#frag-3f2edc94)
 - [`isIntegral_adjoin_pair_of_le_sup`](18-isIntegral_adjoin_pair_of_le_sup.md#frag-cca93dfe)
 - [`mem_range_algebraMap_prod_of_inf_eq`](19-mem_range_algebraMap_prod_of_inf_eq.md#frag-8e7eba1c)
@@ -197,7 +201,7 @@ end New.Variety
 
 end SubringSplitting
 ```
-<sub>`frag:9badc9a3` · L512–599 · uses [`IsAbsIntegrallyClosed`](../../../General/Algebra/AbsIntegrallyClosed.lean/02-frobPow-and-2-more.md#frag-bc7e9f28), [`absIntegrallyClosedSubrings.isAbsIntegrallyClosed`](03-absIntegrallyClosedSubrings.range_le-and-1-more.md#frag-cf33b484), [`IsLineChartCase`](../LineCharts.lean/15-IsLineChartCase.md#frag-cdf17034), [`absIntegrallyClosedSubrings.extendedIdeal`](04-absIntegrallyClosedSubrings.toRingHom-and-1-more.md#frag-4de3a45d), [`IsAbsIntegrallyClosedLocal`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-e649ff64), [`integralClosureAdjoin`](15-integralClosureAdjoin.md#frag-28f44f32), [`mem_integralClosureAdjoin`](16-integralClosureAdjoin_le_iff-and-3-more.md#frag-10e5d5d4), [`isAbsIntegrallyClosed_integralClosureAdjoin`](16-integralClosureAdjoin_le_iff-and-3-more.md#frag-a4732034) +17 more</sub>
+<sub>`frag:9badc9a3` · L512–599 · uses [`IsAbsIntegrallyClosed`](../../../General/Algebra/AbsIntegrallyClosed.lean/02-frobPow-and-2-more.md#frag-bc7e9f28), [`absIntegrallyClosedSubrings.isAbsIntegrallyClosed`](03-absIntegrallyClosedSubrings.range_le-and-1-more.md#frag-cf33b484), [`IsLineChartCase`](../LineCharts.lean/15-IsLineChartCase.md#frag-cdf17034), [`absIntegrallyClosedSubrings.extendedIdeal`](04-absIntegrallyClosedSubrings.toRingHom-and-1-more.md#frag-4de3a45d), [`IsAbsIntegrallyClosedLocal`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-e649ff64), [`IsAbsIntegrallyClosed.exists_notMem_and_inv_notMem`](14-IsAbsIntegrallyClosed.exists_notMem_and_inv_notMem.md#frag-79f406b2), [`integralClosureAdjoin`](15-integralClosureAdjoin.md#frag-28f44f32), [`mem_integralClosureAdjoin`](16-integralClosureAdjoin_le_iff-and-3-more.md#frag-10e5d5d4) +21 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

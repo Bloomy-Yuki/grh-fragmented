@@ -37,6 +37,8 @@ content_hash: ae4b594ac820
 
 **Depends on:**
 - [`Φ`, `k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`sortedParamY`](22-sortedParamY.md#frag-798b2bb7)
 - [`paramX`](07-firstRowExcess-and-1-more.md#frag-32220c03)
 - [`keptColumns`, `twiceBlockEntry`](04-lastEntry-and-3-more.md#frag-1eb78309)
@@ -65,7 +67,7 @@ the weight on `X_m` that keep their height under branching to `Y_m`; both sides 
 lemma sortedParamY_sub_paramX (τ : D.Φ) (p : ℕ) :
     D.sortedParamY τ p - D.paramX τ (p + 1) - 1 = 2 * D.keptColumns (p + 1) := by
 ```
-<sub>`frag:e1486f07` · L497–502 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`sortedParamY`](22-sortedParamY.md#frag-798b2bb7), [`paramX`](07-firstRowExcess-and-1-more.md#frag-32220c03), [`keptColumns`](04-lastEntry-and-3-more.md#frag-1eb78309)</sub>
+<sub>`frag:e1486f07` · L497–502 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`sortedParamY`](22-sortedParamY.md#frag-798b2bb7), [`paramX`](07-firstRowExcess-and-1-more.md#frag-32220c03), [`keptColumns`](04-lastEntry-and-3-more.md#frag-1eb78309)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +105,7 @@ TODO(agent): one line saying what this block is.
     simp only [ite_eq_right h_head, h_dvd, and_false, ite_false, twiceBlockEntry]
     omega
 ```
-<sub>`frag:c5cec054` · L504–521 · uses [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`t_odd`](../../../Reduction/Data/Magnitudes.lean/32-t_odd.md#frag-e4ab4bb3), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25), [`k_add_t_add_one_le_halfGap`](../../../Reduction/Data/Magnitudes.lean/34-k_add_t_add_one_le_halfGap.md#frag-89b74f03), [`sortedParamY`](22-sortedParamY.md#frag-798b2bb7), [`paramX`](07-firstRowExcess-and-1-more.md#frag-32220c03), [`keptColumns`](04-lastEntry-and-3-more.md#frag-1eb78309) +4 more</sub>
+<sub>`frag:c5cec054` · L504–521 · uses [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`t_odd`](../../../Reduction/Data/Magnitudes.lean/32-t_odd.md#frag-e4ab4bb3), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25), [`k_add_t_add_one_le_halfGap`](../../../Reduction/Data/Magnitudes.lean/34-k_add_t_add_one_le_halfGap.md#frag-89b74f03), [`sortedParamY`](22-sortedParamY.md#frag-798b2bb7) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

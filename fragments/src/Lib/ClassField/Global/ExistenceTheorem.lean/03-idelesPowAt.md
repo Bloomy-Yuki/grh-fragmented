@@ -36,7 +36,7 @@ content_hash: 7235d3a7696d
 **Source:** [`src/Lib/ClassField/Global/ExistenceTheorem.lean` L62–65](../../../../../../src/Lib/ClassField/Global/ExistenceTheorem.lean#L62-L65) · **File overview:** [ExistenceTheorem.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ideleAt`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-7f56aaff) · `src/Lib/ClassField/Places/Ideles.lean`
 
 **Used by:**
@@ -70,7 +70,7 @@ all places of `S` are `n`-th powers. -/
 noncomputable abbrev idelesPowAt (n : ℕ) : Subgroup (𝔸f K)ˣ :=
   ⨅ v : S, (powMonoidHom n).range.comap (ideleAt v.val)
 ```
-<sub>`frag:1d3f56b6` · L62–65 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ideleAt`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-7f56aaff)</sub>
+<sub>`frag:1d3f56b6` · L62–65 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ideleAt`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-7f56aaff)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

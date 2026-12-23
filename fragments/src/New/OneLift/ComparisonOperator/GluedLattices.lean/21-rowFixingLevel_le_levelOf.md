@@ -37,6 +37,7 @@ content_hash: 06a5b7a9573d
 
 **Depends on:**
 - [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6)
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`rowFixingLevel`](14-kernelVector-and-1-more.md#frag-ef045309)
 - [`DividedSplitting.stackOverGenScalar`](20-DividedSplitting.stackOverGenScalar.md#frag-66a06a9c)
 - [`levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
@@ -47,6 +48,7 @@ content_hash: 06a5b7a9573d
 - [`Gf.ext`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`Rows.reductionGL_map_modulusResidue`](../../../../Lib/General/Algebra/LevelModulus.lean/09-Rows.reductionGL_map_modulusResidue.md#frag-754b6287) · `src/Lib/General/Algebra/LevelModulus.lean`
 - [`genResidue_smul_eq_inclMatrix_iff`](13-genResidue_smul_eq_inclMatrix_iff.md#frag-c1dbb131)
+- [`Modulus.reductionGL`](../../../../Lib/Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 
 **Used by:**
 - [`classAut_gluingLevel_eq_bot`](../GluingMaps.lean/13-classAut_gluingLevel_eq_bot.md#frag-72072e77) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
@@ -72,7 +74,7 @@ lemma rowFixingLevel_le_levelOf (V : DividedSplitting N m a O z)
     rowFixingLevel O.toLevelPlaces (V.stackOverGenScalar s) V.fixedEmb ≤
       levelOf O.chosenPlace ⊥ := by
 ```
-<sub>`frag:a12f47ca` · L458–467 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`rowFixingLevel`](14-kernelVector-and-1-more.md#frag-ef045309), [`DividedSplitting.stackOverGenScalar`](20-DividedSplitting.stackOverGenScalar.md#frag-66a06a9c), [`levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329)</sub>
+<sub>`frag:a12f47ca` · L458–467 · uses [`DividedSplitting`](08-DividedSplitting.md#frag-85c0d5e6), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`rowFixingLevel`](14-kernelVector-and-1-more.md#frag-ef045309), [`DividedSplitting.stackOverGenScalar`](20-DividedSplitting.stackOverGenScalar.md#frag-66a06a9c), [`levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +108,7 @@ TODO(agent): one line saying what this block is.
 
 end
 ```
-<sub>`frag:0bb8f8c7` · L469–482 · uses [`genResidue`](12-genResidue.md#frag-e006f3f8), [`reduceToChosenModulusSq`](05-reduceToChosenModulusSq.md#frag-cf5edfd3), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`DividedSplitting.stackOverGenScalar`](20-DividedSplitting.stackOverGenScalar.md#frag-66a06a9c), [`Modulus.factor_reductionGL`](../../../../Lib/Weil/DualPair/KernelLaws.lean/03-Modulus.factor_reductionGL.md#frag-c95cb9b6), [`Gf.ext`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b), [`Rows.reductionGL_map_modulusResidue`](../../../../Lib/General/Algebra/LevelModulus.lean/09-Rows.reductionGL_map_modulusResidue.md#frag-754b6287), [`genResidue_smul_eq_inclMatrix_iff`](13-genResidue_smul_eq_inclMatrix_iff.md#frag-c1dbb131)</sub>
+<sub>`frag:0bb8f8c7` · L469–482 · uses [`genResidue`](12-genResidue.md#frag-e006f3f8), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`reduceToChosenModulusSq`](05-reduceToChosenModulusSq.md#frag-cf5edfd3), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`DividedSplitting.stackOverGenScalar`](20-DividedSplitting.stackOverGenScalar.md#frag-66a06a9c), [`Modulus.factor_reductionGL`](../../../../Lib/Weil/DualPair/KernelLaws.lean/03-Modulus.factor_reductionGL.md#frag-c95cb9b6), [`Gf.ext`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-65ef246b), [`Rows.reductionGL_map_modulusResidue`](../../../../Lib/General/Algebra/LevelModulus.lean/09-Rows.reductionGL_map_modulusResidue.md#frag-754b6287) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

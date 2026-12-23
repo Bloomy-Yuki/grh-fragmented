@@ -38,6 +38,8 @@ content_hash: 5a8fa29c608f
 
 **Depends on:**
 - [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`unipotent`](../../../../Lib/Weil/Periods/Grading.lean/06-unipotent.md#frag-2b9ea3db) · `src/Lib/Weil/Periods/Grading.lean`
 - [`gradeOf`](../../../../Lib/Weil/Periods/Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
@@ -49,11 +51,14 @@ content_hash: 5a8fa29c608f
 - [`Space.ratCoordMatrix`](../../../../Lib/Weil/Periods/Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6) · `src/Lib/Weil/Periods/Grading.lean`
 - [`homAtPoint`](../../../../Lib/Weil/DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-e2263a63) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`stackedStringMap`](../EdgePairEvaluation.lean/40-stackedStringMap-and-1-more.md#frag-d489a311) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`homTarget`](../../../../Lib/Weil/DualPair/MixedModel.lean/05-homTarget.md#frag-f0a1b357) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`kAdelic`, `iAdelic`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`matrixToVec`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Exchange.hyperbolicSum`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`HasDegreeGe`](../../../../Lib/Weil/Periods/Grading.lean/12-HasDegreeGe.md#frag-bb3515fb) · `src/Lib/Weil/Periods/Grading.lean`
 - [`formAdjoint_apply`](../../../../Lib/Weil/Periods/Grading.lean/28-formAdjoint_apply.md#frag-a194fdcf) · `src/Lib/Weil/Periods/Grading.lean`
 - [`hasDegreeGe_neg_one_stringMap`](../../../../Lib/Weil/Periods/Grading.lean/51-hasDegreeGe_neg_one_stringMap.md#frag-240e33f4) · `src/Lib/Weil/Periods/Grading.lean`
+- [`HasDegreeGe.mul`](../../../../Lib/Weil/Periods/Grading.lean/13-HasDegreeGe.mul.md#frag-16a67854) · `src/Lib/Weil/Periods/Grading.lean`
 - [`mem_unipotent`](../../../../Lib/Weil/Periods/Grading.lean/15-mem_unipotent.md#frag-3a78f48a) · `src/Lib/Weil/Periods/Grading.lean`
 - [`GradeZeroPart.splitting`](../EdgePairEvaluation.lean/38-GradeZeroPart.splitting.md#frag-1b04d482) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`GradeZeroPart.hom`](../EdgePairEvaluation.lean/39-GradeZeroPart.hom.md#frag-381093f0) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
@@ -95,7 +100,7 @@ lemma DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap (D : DoubleLiftDa
               (Y'.indexEquiv (Sum.inl p.2))) =
         V'.homAtPoint (flipSum V V'') (stackedStringMap Y Y' Y'' * (V'.ratCoordMatrix n - 1)) := by
 ```
-<sub>`frag:0b4ab8c2` · L309–326 · uses [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotent`](../../../../Lib/Weil/Periods/Grading.lean/06-unipotent.md#frag-2b9ea3db), [`gradeOf`](../../../../Lib/Weil/Periods/Grading.lean/04-gradeOf.md#frag-87d30951), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`homZeroPart`](../EdgePairEvaluation.lean/46-homZeroPart-and-1-more.md#frag-31fc680b), [`removePlanes`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-57662bf2), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424) +4 more</sub>
+<sub>`frag:0b4ab8c2` · L309–326 · uses [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotent`](../../../../Lib/Weil/Periods/Grading.lean/06-unipotent.md#frag-2b9ea3db), [`gradeOf`](../../../../Lib/Weil/Periods/Grading.lean/04-gradeOf.md#frag-87d30951), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`homZeroPart`](../EdgePairEvaluation.lean/46-homZeroPart-and-1-more.md#frag-31fc680b) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -150,7 +155,7 @@ TODO(agent): one line saying what this block is.
     kAdelic_mulVec σ rfl hu, iAdelic, Space.ratMap, Matrix.mul_assoc, ← mulVec_mulVec, ← mulVec_add,
     sub_add_cancel, x_inv_mulVec_matrixToVec]
 ```
-<sub>`frag:49b7d948` · L328–362 · uses [`homZeroPart`](../EdgePairEvaluation.lean/46-homZeroPart-and-1-more.md#frag-31fc680b), [`removePlanes`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-57662bf2), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`matrixToVec`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`stackedStringMap`](../EdgePairEvaluation.lean/40-stackedStringMap-and-1-more.md#frag-d489a311), [`Space.ratCoordMatrix`](../../../../Lib/Weil/Periods/Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6) +14 more</sub>
+<sub>`frag:49b7d948` · L328–362 · uses [`homZeroPart`](../EdgePairEvaluation.lean/46-homZeroPart-and-1-more.md#frag-31fc680b), [`removePlanes`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-57662bf2), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`𝔸`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`matrixToVec`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`stackedStringMap`](../EdgePairEvaluation.lean/40-stackedStringMap-and-1-more.md#frag-d489a311), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) +20 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

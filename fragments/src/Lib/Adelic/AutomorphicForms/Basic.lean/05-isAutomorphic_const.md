@@ -37,6 +37,7 @@ content_hash: ed1ab16f0530
 
 **Depends on:**
 - [`IsAutomorphic`](04-IsAutomorphic.md#frag-3f6b5d41)
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
@@ -46,6 +47,7 @@ content_hash: ed1ab16f0530
 - [`exists_clm_eq_thetaIntegral_modDatum`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/19-exists_clm_eq_thetaIntegral_modDatum.md#frag-fbb585c9) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
 - [`eq_mul_of_integral_pairTheta`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/17-eq_mul_of_integral_pairTheta.md#frag-d73ddc51) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`carrierForm_ne_zero`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/11-carrierForm_ne_zero.md#frag-6e2b93cd) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`LValueData.inner_thetaLift_constForm_self`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/22-LValueData.inner_thetaLift_constForm_self.md#frag-a838e3ce) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 <!-- /frag:links -->
 
 <a id="frag-8cee2deb"></a>
@@ -62,7 +64,7 @@ lemma isAutomorphic_const (c : ℂ) : V.IsAutomorphic fun _ : G E s ↦ c where
   rat_mul _ _ _ := rfl
   exists_level := ⟨⊤, fun _ _ _ ↦ rfl⟩
 ```
-<sub>`frag:8cee2deb` · L121–124 · uses [`IsAutomorphic`](04-IsAutomorphic.md#frag-3f6b5d41), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba)</sub>
+<sub>`frag:8cee2deb` · L121–124 · uses [`IsAutomorphic`](04-IsAutomorphic.md#frag-3f6b5d41), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

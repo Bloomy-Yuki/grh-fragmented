@@ -37,6 +37,8 @@ content_hash: bc4e3a2602b6
 
 **Depends on:**
 - [`Form`](15-formSubmodule-and-2-more.md#frag-191f786d)
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`GInf`, `G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.quotMeasure`](../../Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 
 **Used by:**
@@ -59,7 +61,7 @@ def Form.toL2 : V.Form e →ₗ[ℂ] Lp ℂ 2 V.quotMeasure where
   map_add' F F' := F.isForm.memLp.toLp_add F'.isForm.memLp
   map_smul' c F := F.isForm.memLp.toLp_const_smul c
 ```
-<sub>`frag:61511414` · L269–274 · uses [`Form`](15-formSubmodule-and-2-more.md#frag-191f786d), [`Space.quotMeasure`](../../Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595)</sub>
+<sub>`frag:61511414` · L269–274 · uses [`Form`](15-formSubmodule-and-2-more.md#frag-191f786d), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Space.quotMeasure`](../../Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

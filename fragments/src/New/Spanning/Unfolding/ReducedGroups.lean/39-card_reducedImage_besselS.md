@@ -37,6 +37,8 @@ content_hash: 226c46d7fe8e
 
 **Depends on:**
 - [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`unipotentOrder`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-89818237) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`mem_reducedImage_besselS`](37-mem_reducedImage_besselS.md#frag-7bc3da2d)
 - [`disjoint_reducedImage_besselU_besselH`](36-disjoint_reducedImage_besselU_besselH.md#frag-23d7d543)
@@ -62,7 +64,7 @@ outside `X₀`) and `besselS`. Then `|R̄| = |H̄| |Ū|`, where `|Ū| = S.unipot
 theorem card_reducedImage_besselS :
     Nat.card (S.reducedImage besselS) = Nat.card (S.reducedImage besselH) * S.unipotentOrder := by
 ```
-<sub>`frag:e9c2621b` · L670–673 · uses [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`unipotentOrder`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-89818237)</sub>
+<sub>`frag:e9c2621b` · L670–673 · uses [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`unipotentOrder`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-89818237)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +100,7 @@ end New
 
 end
 ```
-<sub>`frag:804ae136` · L675–690 · uses [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`mem_reducedImage_besselS`](37-mem_reducedImage_besselS.md#frag-7bc3da2d), [`disjoint_reducedImage_besselU_besselH`](36-disjoint_reducedImage_besselU_besselH.md#frag-23d7d543), [`card_reducedImage_besselU`](19-card_reducedImage_besselU.md#frag-33c91e0f)</sub>
+<sub>`frag:804ae136` · L675–690 · uses [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`mem_reducedImage_besselS`](37-mem_reducedImage_besselS.md#frag-7bc3da2d), [`disjoint_reducedImage_besselU_besselH`](36-disjoint_reducedImage_besselU_besselH.md#frag-23d7d543), [`card_reducedImage_besselU`](19-card_reducedImage_besselU.md#frag-33c91e0f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

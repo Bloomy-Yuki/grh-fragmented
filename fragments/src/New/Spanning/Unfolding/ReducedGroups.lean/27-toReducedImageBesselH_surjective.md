@@ -38,6 +38,8 @@ content_hash: 0fcca0db4099
 
 **Depends on:**
 - [`toReducedImageBesselH`](26-toReducedImageBesselH.md#frag-f4c60f73)
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`range_inclHFin`](../BesselLevelStructure.lean/07-range_inclHFin.md#frag-bb2bb92d) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`inclHFin_mem_latticeStabilizer_iff`](../Climbing.lean/27-inclHFin_mem_latticeStabilizer_iff.md#frag-9e55ddf0) · `src/New/Spanning/Unfolding/Climbing.lean`
@@ -63,7 +65,7 @@ lemma toReducedImageBesselH_surjective : Function.Surjective S.toReducedImageBes
   obtain ⟨k, rfl⟩ : x ∈ S.inclHFin.range := range_inclHFin.ge hx_mem
   exact ⟨⟨⟨k, (S.inclHFin_mem_latticeStabilizer_iff.1 hx).1⟩, hx⟩, rfl⟩
 ```
-<sub>`frag:d65ddc26` · L514–519 · uses [`toReducedImageBesselH`](26-toReducedImageBesselH.md#frag-f4c60f73), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`range_inclHFin`](../BesselLevelStructure.lean/07-range_inclHFin.md#frag-bb2bb92d), [`inclHFin_mem_latticeStabilizer_iff`](../Climbing.lean/27-inclHFin_mem_latticeStabilizer_iff.md#frag-9e55ddf0)</sub>
+<sub>`frag:d65ddc26` · L514–519 · uses [`toReducedImageBesselH`](26-toReducedImageBesselH.md#frag-f4c60f73), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`range_inclHFin`](../BesselLevelStructure.lean/07-range_inclHFin.md#frag-bb2bb92d), [`inclHFin_mem_latticeStabilizer_iff`](../Climbing.lean/27-inclHFin_mem_latticeStabilizer_iff.md#frag-9e55ddf0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

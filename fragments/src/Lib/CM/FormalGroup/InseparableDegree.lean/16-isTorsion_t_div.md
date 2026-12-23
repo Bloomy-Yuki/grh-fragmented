@@ -38,6 +38,7 @@ content_hash: 90dcd37ace02
 **Depends on:**
 - [`quadInt`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95) · `src/Lib/CM/Sigma/Basic.lean`
 - [`IsTorsion`](../../Integrality/TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-77d875d3) · `src/Lib/CM/Integrality/TorsionValues.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`conj_mem_quadInt`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-313466e9) · `src/Lib/General/NumberTheory/SUnitsAndClassNumber.lean`
 
 **Used by:**
@@ -63,7 +64,7 @@ lemma isTorsion_t_div {α : ℂ} (hα : α ∈ quadInt d) (hα₀ : α ≠ 0) {�
   exact ⟨2 * ν, mul_ne_zero two_ne_zero fun hν_zero ↦ by simp [hν_zero, hα₀] at hν,
     by simpa only [h_eq] using C.mul_mem_of_quadInt (conj_mem_quadInt hα) C.two_t_mem⟩
 ```
-<sub>`frag:66b1aa45` · L249–257 · uses [`quadInt`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`IsTorsion`](../../Integrality/TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-77d875d3), [`conj_mem_quadInt`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-313466e9)</sub>
+<sub>`frag:66b1aa45` · L249–257 · uses [`quadInt`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`IsTorsion`](../../Integrality/TorsionValues.lean/05-IsTorsion-and-1-more.md#frag-77d875d3), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`conj_mem_quadInt`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/04-conj_quadGen-and-2-more.md#frag-313466e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

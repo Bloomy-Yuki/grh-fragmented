@@ -37,6 +37,8 @@ content_hash: ed1400895f91
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`isotropicPerp`, `linkSource`](19-isotropicSpan-and-5-more.md#frag-ae4f6dfb)
 - [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-44245809) · `src/New/Spanning/Bessel/Basic.lean`
@@ -67,7 +69,7 @@ content_hash: ed1400895f91
 def perpToPositive (γ : S.G E) : isotropicPerp γ →ₗ[E] (𝔰.MiddleIndex → E) :=
   (linkSource E 𝔰 ∘ₗ (linkMatrix γ).mulVecLin).domRestrict (isotropicPerp γ)
 ```
-<sub>`frag:38b2065e` · L756–759 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`isotropicPerp`](19-isotropicSpan-and-5-more.md#frag-ae4f6dfb), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`linkSource`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-44245809)</sub>
+<sub>`frag:38b2065e` · L756–759 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`isotropicPerp`](19-isotropicSpan-and-5-more.md#frag-ae4f6dfb), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`linkSource`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`linkMatrix`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-44245809)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

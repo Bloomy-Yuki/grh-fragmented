@@ -47,6 +47,8 @@ content_hash: 2edb99027ebc
 - [`heckePoly`](../../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-637e9040) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`IsHeckeOfType.toAlgebraic`](../../HeckeCharacter/AlgebraicValues.lean/09-IsHeckeOfType.toAlgebraic.md#frag-af5ebf62) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
+- [`avatar`](../../../PadicHodge/Characters.lean/03-avatar.md#frag-4f2d6ca8) · `src/Lib/PadicHodge/Characters.lean`
 - [`cyclotomicCharIn`](../../Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-0ad049d1) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`New.twistByChar`](../../../GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/20-New.twistByChar.md#frag-ce4104f1) · `src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`
 - [`FinPlace.q`, `LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -58,10 +60,10 @@ content_hash: 2edb99027ebc
 - [`avatarCompatAt_of_type_eq_zero`](../../../PadicHodge/Characters.lean/49-avatarCompatAt_of_type_eq_zero.md#frag-8790d446) · `src/Lib/PadicHodge/Characters.lean`
 - [`isGoodAt_scalarRep_cyclotomicCharIn_pow_mul`](17-isGoodAt_scalarRep_cyclotomicCharIn_pow_mul.md#frag-62d2c8e8)
 - [`hasJumpsAt_scalarRep_cyclotomicCharIn_pow_mul`](18-hasJumpsAt_scalarRep_cyclotomicCharIn_pow_mul.md#frag-aa444a5e)
-- [`IsHeckeOfType.toAlgebraic`](../../HeckeCharacter/AlgebraicValues.lean/09-IsHeckeOfType.toAlgebraic.md#frag-af5ebf62) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
 - [`polyKillsAt_scalarRep_cyclotomicCharIn_pow_mul`](19-polyKillsAt_scalarRep_cyclotomicCharIn_pow_mul.md#frag-8739d054)
 - [`FinPlace.one_lt_q`](../../../Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-ce6d4d8c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`New.coeff_heckePoly`](../../../GaloisRep/Main/Defs.lean/04-New.coeff_heckePoly.md#frag-baabd3e4) · `src/Lib/GaloisRep/Main/Defs.lean`
+- [`AvatarCompatAt.isSphericalAbove_of_unramified`](../../../PadicHodge/Characters.lean/50-AvatarCompatAt.isSphericalAbove_of_unramified.md#frag-9dba32c4) · `src/Lib/PadicHodge/Characters.lean`
 
 **Used by:**
 - [`New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding`](../../../GaloisRep/Main/SeedRepresentation.lean/21-New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding.md#frag-ad418236) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
@@ -166,7 +168,7 @@ end New
 
 end
 ```
-<sub>`frag:61a0fb7a` · L435–480 · uses [`IsHeckeOfType`](../../HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e), [`AlgHeckeChar`](../../Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cyclotomicCharIn`](../../Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-0ad049d1), [`New.twistByChar`](../../../GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/20-New.twistByChar.md#frag-ce4104f1), [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`heckeCoeff`](../../HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7) +15 more</sub>
+<sub>`frag:61a0fb7a` · L435–480 · uses [`IsHeckeOfType`](../../HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e), [`AlgHeckeChar`](../../Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0), [`IsHeckeOfType.toAlgebraic`](../../HeckeCharacter/AlgebraicValues.lean/09-IsHeckeOfType.toAlgebraic.md#frag-af5ebf62), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`avatar`](../../../PadicHodge/Characters.lean/03-avatar.md#frag-4f2d6ca8), [`cyclotomicCharIn`](../../Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-0ad049d1), [`New.twistByChar`](../../../GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/20-New.twistByChar.md#frag-ce4104f1), [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

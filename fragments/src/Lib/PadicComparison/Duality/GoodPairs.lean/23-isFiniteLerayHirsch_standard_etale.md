@@ -38,11 +38,13 @@ content_hash: 129c1c9bcd7b
 
 **Depends on:**
 - [`IsFiniteLerayHirsch`](../LineIntegration.lean/24-IsFiniteLerayHirsch.md#frag-4dd12d51) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`ComparedTheory`](../LineIntegration.lean/18-ComparedTheory.md#frag-f80e9b25) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
+- [`TestOver`, `ringOf`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`relFreeAb`, `relFreeAb.mk`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IdealFamily.ofMaximalIdeal`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/02-IdealFamily.ofMaximalIdeal.md#frag-8934a9cd) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`offClosedFibre`](10-offClosedFibre-and-1-more.md#frag-61dcf097)
 - [`testUnitLocus`, `testSpec`, `testSpec.asAlgHom`](04-testSpec-and-2-more.md#frag-89991f9d)
-- [`TestOver`, `ringOf`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`IdealFamily.topLocus`](../../../Cohomology/TorsionTheories.lean/23-IdealFamily.whisker-and-2-more.md#frag-4556a985) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`projLineAlong`](../../../Cohomology/ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-32d127c0) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`affineChart`](../../../Cohomology/ProjectiveLine/ChernClass.lean/35-affineChart-and-1-more.md#frag-bf63716f) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`rootPairs`](15-rootPairs.md#frag-8bf903f0)
@@ -84,7 +86,7 @@ lemma isFiniteLerayHirsch_standard_etale
     D.IsFiniteLerayHirsch (relFreeAb (offClosedFibre
       (testUnitLocus (AdjoinRoot.mk P.f P.g)).toFunctor)) := by
 ```
-<sub>`frag:6d64c1a4` · L692–703 · uses [`IsFiniteLerayHirsch`](../LineIntegration.lean/24-IsFiniteLerayHirsch.md#frag-4dd12d51), [`relFreeAb`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`IdealFamily.ofMaximalIdeal`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/02-IdealFamily.ofMaximalIdeal.md#frag-8934a9cd), [`offClosedFibre`](10-offClosedFibre-and-1-more.md#frag-61dcf097), [`testUnitLocus`](04-testSpec-and-2-more.md#frag-89991f9d)</sub>
+<sub>`frag:6d64c1a4` · L692–703 · uses [`IsFiniteLerayHirsch`](../LineIntegration.lean/24-IsFiniteLerayHirsch.md#frag-4dd12d51), [`ComparedTheory`](../LineIntegration.lean/18-ComparedTheory.md#frag-f80e9b25), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`relFreeAb`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`IdealFamily.ofMaximalIdeal`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/02-IdealFamily.ofMaximalIdeal.md#frag-8934a9cd), [`offClosedFibre`](10-offClosedFibre-and-1-more.md#frag-61dcf097), [`testUnitLocus`](04-testSpec-and-2-more.md#frag-89991f9d), [`IdealFamily.topLocus`](../../../Cohomology/TorsionTheories.lean/23-IdealFamily.whisker-and-2-more.md#frag-4556a985)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -172,7 +174,7 @@ end New.Variety
 
 end
 ```
-<sub>`frag:e61d713a` · L705–772 · uses [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`testUnitLocus`](04-testSpec-and-2-more.md#frag-89991f9d), [`testSpec`](04-testSpec-and-2-more.md#frag-3c911151), [`offClosedFibre`](10-offClosedFibre-and-1-more.md#frag-61dcf097), [`projLineAlong`](../../../Cohomology/ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-32d127c0), [`affineChart`](../../../Cohomology/ProjectiveLine/ChernClass.lean/35-affineChart-and-1-more.md#frag-bf63716f), [`ringOf`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`rootPairs`](15-rootPairs.md#frag-8bf903f0) +15 more</sub>
+<sub>`frag:e61d713a` · L705–772 · uses [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`testUnitLocus`](04-testSpec-and-2-more.md#frag-89991f9d), [`testSpec`](04-testSpec-and-2-more.md#frag-3c911151), [`offClosedFibre`](10-offClosedFibre-and-1-more.md#frag-61dcf097), [`projLineAlong`](../../../Cohomology/ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-32d127c0), [`affineChart`](../../../Cohomology/ProjectiveLine/ChernClass.lean/35-affineChart-and-1-more.md#frag-bf63716f), [`ringOf`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`rootPairs`](15-rootPairs.md#frag-8bf903f0) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,9 +37,9 @@ content_hash: f750b39a8cda
 
 **Depends on:**
 - [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`EmbeddedNumberField`](13-EmbeddedNumberField-and-1-more.md#frag-49eb8922)
-- [`IsProGalois`, `decompGroup`, `DiscreteUnits`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `IsProGalois`, `decompGroup`, `DiscreteUnits`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`EmbeddedNumberField`](13-EmbeddedNumberField-and-1-more.md#frag-49eb8922)
 - [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ordRat`, `DiscreteUnits.ofBase`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
@@ -55,8 +55,12 @@ content_hash: f750b39a8cda
 
 **Used by:**
 - [`ncard_above_mul_relIndex_eq_finrank`](../../Global/ArtinMap.lean/03-ncard_above_mul_relIndex_eq_finrank.md#frag-b331339c) · `src/Lib/ClassField/Global/ArtinMap.lean`
+- [`SplitPlaces.liftToSubgroup`](../../GreenbergWiles/SelmerLevels.lean/19-SplitPlaces.liftToSubgroup.md#frag-cba3fc81) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`IsTameGeneratorFor.kummer_apply_conj`](../../GreenbergWiles/SplitPrimeReciprocity.lean/16-IsTameGeneratorFor.kummer_apply_conj.md#frag-0769eaec) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
+- [`QZChar.not_dvd_differentIdeal_stepField`](../../Grunwald.lean/13-QZChar.not_dvd_differentIdeal_stepField.md#frag-843f5443) · `src/Lib/ClassField/Grunwald.lean`
 - [`ramificationIdx_eq_one_of_inertiaGroup_le`](35-ramificationIdx_eq_one_of_inertiaGroup_le.md#frag-56544b5f)
 - [`relIndex_decompGroup_eq`](36-relIndex_decompGroup_eq.md#frag-b73ddc78)
+- [`artin_reciprocity_of_mem_component`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/14-artin_reciprocity_of_mem_component.md#frag-f3329d24) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`New.GaloisRep.exists_isStepOfLocalChar_inert`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/12-New.GaloisRep.exists_isStepOfLocalChar_inert.md#frag-089e5eb7) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 <!-- /frag:links -->
 
@@ -86,7 +90,7 @@ lemma ramification_in_tower (h : IsPlaceOver A v) (U : Subgroup Γ) [hU_open : F
     (inertiaGroup Γ A ≤ U → e = 1) ∧
     U.relIndex (decompGroup Γ A) = e * w.asIdeal.inertiaDeg (𝓞 K) := by
 ```
-<sub>`frag:6e679e04` · L786–801 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`EmbeddedNumberField`](13-EmbeddedNumberField-and-1-more.md#frag-49eb8922), [`IsProGalois`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`inertiaGroup`](../GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8)</sub>
+<sub>`frag:6e679e04` · L786–801 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`EmbeddedNumberField`](13-EmbeddedNumberField-and-1-more.md#frag-49eb8922), [`IsProGalois`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1), [`decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -154,7 +158,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨h_e, h_f⟩ := mul_eq_one.mp (h_ef.trans (U.relIndex_eq_one.mpr hU))
   simp [h_q, h_ord_L, h_e, h_f]
 ```
-<sub>`frag:c2b42346` · L803–850 · uses [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`unique`](../ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-13de4dac), [`isPlaceOver_below`](../ValuationSubrings.lean/08-of_le_centrePrime-and-2-more.md#frag-6215b4ca), [`exists_uniformiser`](26-exists_uniformiser.md#frag-cf2d4c44), [`decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`isLocalGalois_decompGroup`](25-isLocalGalois_decompGroup-and-2-more.md#frag-37966a40), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) +7 more</sub>
+<sub>`frag:c2b42346` · L803–850 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`unique`](../ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-13de4dac), [`isPlaceOver_below`](../ValuationSubrings.lean/08-of_le_centrePrime-and-2-more.md#frag-6215b4ca), [`exists_uniformiser`](26-exists_uniformiser.md#frag-cf2d4c44), [`decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`ClosurePlace`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`isLocalGalois_decompGroup`](25-isLocalGalois_decompGroup-and-2-more.md#frag-37966a40) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

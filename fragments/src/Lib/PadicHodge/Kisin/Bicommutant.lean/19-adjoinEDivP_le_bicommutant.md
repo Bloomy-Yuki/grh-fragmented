@@ -38,6 +38,7 @@ content_hash: de551051f356
 
 **Depends on:**
 - [`adjoinEDivP`](18-adjoinEDivP.md#frag-eca1b8da)
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`bicommutant`](06-bicommutant.md#frag-ffb2d607)
 - [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877)
@@ -66,7 +67,7 @@ theorem adjoinEDivP_le_bicommutant : c.adjoinEDivP ≤ c.bicommutant := by
   rw [hx]
   exact ainfToBPlus_mem_bicommutant c.E
 ```
-<sub>`frag:584acbf1` · L344–348 · uses [`adjoinEDivP`](18-adjoinEDivP.md#frag-eca1b8da), [`bicommutant`](06-bicommutant.md#frag-ffb2d607), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`mem_bicommutant_of_mul`](15-mem_bicommutant_of_mul.md#frag-f576f161), [`BPlus.isUnit_p`](../../PeriodRings/CrystallineRings.lean/06-BPlus.isUnit_p.md#frag-50e6e314), [`ainfToBPlus_mem_bicommutant`](07-mem_bicommutant_iff-and-1-more.md#frag-72576fdb)</sub>
+<sub>`frag:584acbf1` · L344–348 · uses [`adjoinEDivP`](18-adjoinEDivP.md#frag-eca1b8da), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`bicommutant`](06-bicommutant.md#frag-ffb2d607), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`mem_bicommutant_of_mul`](15-mem_bicommutant_of_mul.md#frag-f576f161), [`BPlus.isUnit_p`](../../PeriodRings/CrystallineRings.lean/06-BPlus.isUnit_p.md#frag-50e6e314) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

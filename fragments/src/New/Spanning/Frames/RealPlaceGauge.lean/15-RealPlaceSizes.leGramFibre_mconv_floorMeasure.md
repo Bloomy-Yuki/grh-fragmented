@@ -38,6 +38,7 @@ content_hash: f60b79e6084a
 
 **Depends on:**
 - [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.n`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`, `J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -50,6 +51,7 @@ content_hash: f60b79e6084a
 - [`LeGramFibre.insert`](../../../../Lib/DiscreteSeries/Haar/GramFibre.lean/16-LeGramFibre.insert.md#frag-9ec050fb) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
 - [`floorOf_besselFrame`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-857f6589) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`leFibreMeasure_frameVector`](../../../../Lib/DiscreteSeries/Bruhat/FloorFibre.lean/14-leFibreMeasure_frameVector.md#frag-9b8796c4) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
+- [`HyperbolicBasis.floorQuadricMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/55-HyperbolicBasis.floorQuadricMeasure.md#frag-57fadeda) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 
 **Used by:**
 - [`RealPlaceSizes.leGramFibre_partialGroupMeasure`](17-RealPlaceSizes.leGramFibre_partialGroupMeasure.md#frag-94409deb)
@@ -80,7 +82,7 @@ lemma RealPlaceSizes.leGramFibre_mconv_floorMeasure (hF : RealPlaceSizes 𝔰 ρ
     LeGramFibre 𝔰.J₁ (inclMatrix ℂ (Subtype.val : Subtype q → 𝔰.BesselIndex))
       (m ∗ₘ ((2⁻¹ : ℝ≥0∞) • (hF.complexData.floorMeasure l).inv)) := by
 ```
-<sub>`frag:de78dfe5` · L391–404 · uses [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`LeGramFibre`](../../../../Lib/DiscreteSeries/Haar/GramFibre.lean/02-LeGramFibre.md#frag-002ebfb6), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97) +2 more</sub>
+<sub>`frag:de78dfe5` · L391–404 · uses [`RealPlaceSizes`](11-RealPlaceSizes.md#frag-d65dd66b), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`LeGramFibre`](../../../../Lib/DiscreteSeries/Haar/GramFibre.lean/02-LeGramFibre.md#frag-002ebfb6) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +113,7 @@ TODO(agent): one line saying what this block is.
   simp (disch := fun_prop) only [Measure.map_smul, h_law]
   exact leFibreMeasure_frameVector l
 ```
-<sub>`frag:33040ff6` · L406–416 · uses [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`complexBasis`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/03-complexBasis.md#frag-90e63c62), [`measurableSet_floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/38-measurableSet_floorGroup-and-2-more.md#frag-464b56f5), [`LeGramFibre.insert`](../../../../Lib/DiscreteSeries/Haar/GramFibre.lean/16-LeGramFibre.insert.md#frag-9ec050fb), [`floorOf_besselFrame`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-857f6589), [`leFibreMeasure_frameVector`](../../../../Lib/DiscreteSeries/Bruhat/FloorFibre.lean/14-leFibreMeasure_frameVector.md#frag-9b8796c4)</sub>
+<sub>`frag:33040ff6` · L406–416 · uses [`RealPlaceSizes.complexData`](13-RealPlaceSizes.complexData.md#frag-5f37bb3d), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`complexBasis`](../../../../Lib/DiscreteSeries/Bruhat/ComplexPlace.lean/03-complexBasis.md#frag-90e63c62), [`measurableSet_floorGroup`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/38-measurableSet_floorGroup-and-2-more.md#frag-464b56f5), [`LeGramFibre.insert`](../../../../Lib/DiscreteSeries/Haar/GramFibre.lean/16-LeGramFibre.insert.md#frag-9ec050fb), [`floorOf_besselFrame`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-857f6589) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

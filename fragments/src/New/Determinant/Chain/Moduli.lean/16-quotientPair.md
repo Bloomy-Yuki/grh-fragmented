@@ -46,6 +46,7 @@ content_hash: 66f7ac1502f7
 - [`hasWeight_upsilonU1_zpow`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/06-upsilonU1_hasWeight-and-4-more.md#frag-0cc945ed) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`chiM_hasWeight`](../../../Derivatives/Field/ChosenPlaces.lean/16-chiZero_hasWeight-and-1-more.md#frag-7d4830a3) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`nat_le_of_hasLogBound`, `le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c) · `src/New/Reduction/Data/Magnitudes.lean`
+- [`HasWeight.zpow`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/34-HasWeight.zpow.md#frag-717d648c) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 
 **Used by:**
 - [`card_gridIndex_le_quotientPair_negWeight`](../ChainNorms.lean/05-card_gridIndex_le_quotientPair_negWeight.md#frag-ef23e517) · `src/New/Determinant/Chain/ChainNorms.lean`
@@ -89,7 +90,7 @@ noncomputable def quotientPair (n : D.LiftIndex) : D.CriticalPair where
     grw [(Set.mem_Icc.1 n.2).2]
     exact D.le_of_hasLogBound
 ```
-<sub>`frag:432aade4` · L296–315 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`chiM`](../../../Derivatives/Field/ChosenPlaces.lean/15-chiZero-and-1-more.md#frag-1e251fbd), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`chiMLocal`](../../../Derivatives/Field/ChosenPlaces.lean/09-chiMLocal.md#frag-04eedf07), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) +4 more</sub>
+<sub>`frag:432aade4` · L296–315 · uses [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`chiM`](../../../Derivatives/Field/ChosenPlaces.lean/15-chiZero-and-1-more.md#frag-1e251fbd), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`chiMLocal`](../../../Derivatives/Field/ChosenPlaces.lean/09-chiMLocal.md#frag-04eedf07), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

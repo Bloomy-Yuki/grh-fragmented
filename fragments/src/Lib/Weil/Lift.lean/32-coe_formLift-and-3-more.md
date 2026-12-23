@@ -41,6 +41,9 @@ content_hash: bb9353c689e2
 
 **Depends on:**
 - [`formLift`, `IsArrow`](26-formLift-and-2-more.md#frag-f13ab5cd)
+- [`ThetaKernel`](../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`GInf`, `G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`Space.lift`](../DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`eq_formLift_of_coe_eq`](31-eq_formLift_of_coe_eq.md#frag-50a66e3e)
@@ -48,15 +51,33 @@ content_hash: bb9353c689e2
 - [`formRep`](../../Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`Space.formRep_apply`](../../Adelic/AutomorphicForms/RealConvolution.lean/08-Space.formRep_apply-and-2-more.md#frag-938d45eb) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`lift_equivariant`](../DualPair/ThetaLiftConvergence.lean/16-lift_equivariant.md#frag-f36dc7d4) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
-- [`GInf`, `G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`swap`](../DualPair/ThetaLiftConvergence.lean/11-swap.md#frag-88fc0532) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`Space.quotMeasure`](../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`integral_mul_lift_eq_integral_mul_lift_swap`](../DualPair/ThetaLiftConvergence.lean/26-integral_mul_lift_eq_integral_mul_lift_swap.md#frag-61ca5ca9) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 
 **Used by:**
+- [`exists_petersson_formLift_eq_rallisSeries`](../../SiegelWeil/RallisInner/SharpData.lean/13-exists_petersson_formLift_eq_rallisSeries.md#frag-810867fa) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`inner_formLift_adjoint`](33-inner_formLift_adjoint.md#frag-448870f7)
+- [`IsPairEdge.exists_lift_eq_realConv`](../Seesaw.lean/12-IsPairEdge.exists_lift_eq_realConv.md#frag-1bede62b) · `src/Lib/Weil/Seesaw.lean`
+- [`IsEdgeFamily.petersson_lift_eq_mul_inner_modTransposedLift`](../Seesaw.lean/18-IsEdgeFamily.petersson_lift_eq_mul_inner_modTransposedLift.md#frag-38ca316a) · `src/Lib/Weil/Seesaw.lean`
+- [`Exchange.seesaw_periods`](../Seesaw.lean/28-Exchange.seesaw_periods.md#frag-0cf3dc1c) · `src/Lib/Weil/Seesaw.lean`
+- [`Exchange.IsEdgeFamily.modTransposedLift_apply`](../../../New/Determinant/Chain/TriangleLifts.lean/07-Exchange.IsEdgeFamily.modTransposedLift_apply.md#frag-f54fffa0) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`Exchange.IsEdgeFamily.modTransposedLift_formRep_inv_apply`](../../../New/Determinant/Chain/TriangleLifts.lean/08-Exchange.IsEdgeFamily.modTransposedLift_formRep_inv_apply.md#frag-9b551210) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`Exchange.IsEdgeFamily.exists_inner_modLift_eq_inner_modTransposedLift`](../../../New/Determinant/Chain/TriangleLifts.lean/11-Exchange.IsEdgeFamily.exists_inner_modLift_eq_inner_modTrans.md#frag-e2789735) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`integral_transposedLift_mul_transposedLift`](../../../New/Determinant/Exchange/OneSquare.lean/24-integral_transposedLift_mul_transposedLift.md#frag-54fa38ab) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`transposedLiftY_apply`](../../../New/UpperBound/Seesaw/SeesawIdentity.lean/06-transposedLiftY_apply.md#frag-606b1c5c) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`exists_theta_lift_heckePoly`](../../GaloisRep/Main/ThetaLift.lean/13-exists_theta_lift_heckePoly.md#frag-a1da43b4) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
 - [`hasHeckePolynomial_formLift`](../Unramified/HeckeTransfer.lean/25-hasHeckePolynomial_formLift.md#frag-dca9387b) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`formRep_liftY`](../../../New/UpperBound/Objects/RowChain.lean/17-formRep_liftY.md#frag-e2c28cb8) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`formRep_transposedChain_eq_self`](../../../New/Determinant/AuxiliaryForms/FirstPath.lean/04-formRep_transposedChain_eq_self.md#frag-3d17f0e8) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`triangleRep_weightedChain_eq_self`](../../../New/Determinant/AuxiliaryForms/FirstPath.lean/05-triangleRep_weightedChain_eq_self.md#frag-0585169c) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`exists_triangleLift_reversalScalar_eq`](../../../New/Determinant/Chain/ChainNorms.lean/16-exists_triangleLift_reversalScalar_eq.md#frag-5badd9fb) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_triangleRep_triangleLift_eq_smul`](../../../New/Determinant/Chain/TriangleLifts.lean/20-exists_triangleRep_triangleLift_eq_smul.md#frag-958b4e6b) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`pairTransposedLift_comp_pairLift_mul`](../../../New/Determinant/Exchange/OneSquare.lean/22-pairTransposedLift_comp_pairLift_mul.md#frag-3265fbdc) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`pairLift_comp_pairTransposedLift_mul`](../../../New/Determinant/Exchange/OneSquare.lean/23-pairLift_comp_pairTransposedLift_mul.md#frag-c91d8792) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`integral_transposedChain_mul_weightedChain`](../../../New/Determinant/AuxiliaryForms/FirstPath.lean/06-integral_transposedChain_mul_weightedChain.md#frag-ed05dd8f) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`exists_integral_upIntegrand_eq_mul_integral_lift`](../../../New/Determinant/Exchange/OneSquare.lean/21-exists_integral_upIntegrand_eq_mul_integral_lift.md#frag-8b10c658) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`integral_mul_liftY`](../../../New/UpperBound/Seesaw/SeesawIdentity.lean/07-integral_mul_liftY.md#frag-74ae7b31) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-d680de72"></a>
@@ -94,7 +115,7 @@ of type e'), then the function underlying `formLift K e e' φ y` is the theta li
 lemma coe_formLift (hφ : IsArrow K e e' φ) (y : S.Form e) : formLift K e e' φ y = lift K φ y :=
   congrArg Subtype.val (hφ.eq_formLift_of_coe_eq ⟨lift K φ y, (hφ y).right⟩ rfl).symm
 ```
-<sub>`frag:067a29e7` · L980–983 · uses [`IsArrow`](26-formLift-and-2-more.md#frag-cf42fbab), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`formLift`](26-formLift-and-2-more.md#frag-f13ab5cd), [`Space.lift`](../DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b), [`eq_formLift_of_coe_eq`](31-eq_formLift_of_coe_eq.md#frag-50a66e3e)</sub>
+<sub>`frag:067a29e7` · L980–983 · uses [`IsArrow`](26-formLift-and-2-more.md#frag-cf42fbab), [`ThetaKernel`](../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`formLift`](26-formLift-and-2-more.md#frag-f13ab5cd), [`Space.lift`](../DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b), [`eq_formLift_of_coe_eq`](31-eq_formLift_of_coe_eq.md#frag-50a66e3e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +144,7 @@ lemma formRep_formLift (hφ : IsArrow K e e' φ) (k : Gf E n) (k' : Gf E n') (y 
   rw [formRep_apply, hφ.coe_formLift]
   exact K.lift_equivariant y.prop.toIsAutomorphic φ (1, k) (1, k') g
 ```
-<sub>`frag:25166935` · L986–994 · uses [`IsArrow`](26-formLift-and-2-more.md#frag-cf42fbab), [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`formRep`](../../Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b), [`formLift`](26-formLift-and-2-more.md#frag-f13ab5cd), [`eq_formLift_of_coe_eq`](31-eq_formLift_of_coe_eq.md#frag-50a66e3e), [`Space.formRep_apply`](../../Adelic/AutomorphicForms/RealConvolution.lean/08-Space.formRep_apply-and-2-more.md#frag-938d45eb), [`coe_formLift`](#frag-067a29e7) +1 more</sub>
+<sub>`frag:25166935` · L986–994 · uses [`IsArrow`](26-formLift-and-2-more.md#frag-cf42fbab), [`ThetaKernel`](../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`formRep`](../../Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b), [`formLift`](26-formLift-and-2-more.md#frag-f13ab5cd) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -149,7 +170,7 @@ lemma formRep_formLift_of_eq_smul (hφ : IsArrow K e e' φ) {k : Gf E n} {k' : G
     T.formRep e' k' (formLift K e e' φ y) = c • formLift K e e' φ' (S.formRep e k y) := by
   simp [hφ.formRep_formLift k, hω]
 ```
-<sub>`frag:dfa9d19f` · L997–1002 · uses [`IsArrow`](26-formLift-and-2-more.md#frag-cf42fbab), [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`formRep`](../../Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b), [`formLift`](26-formLift-and-2-more.md#frag-f13ab5cd), [`formRep_formLift`](#frag-25166935)</sub>
+<sub>`frag:dfa9d19f` · L997–1002 · uses [`IsArrow`](26-formLift-and-2-more.md#frag-cf42fbab), [`ThetaKernel`](../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`formRep`](../../Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b), [`formLift`](26-formLift-and-2-more.md#frag-f13ab5cd) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -178,7 +199,7 @@ lemma integral_mul_formLift_swap (hφ : IsArrow K e e' φ) {ε : GInf E s → �
   simpa only [hφ.coe_formLift, h_swap.coe_formLift] using
     K.integral_mul_lift_eq_integral_mul_lift_swap (hφ y).left (h_swap z).left
 ```
-<sub>`frag:ff1fccca` · L1005–1013 · uses [`IsArrow`](26-formLift-and-2-more.md#frag-cf42fbab), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`swap`](../DualPair/ThetaLiftConvergence.lean/11-swap.md#frag-88fc0532), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`formLift`](26-formLift-and-2-more.md#frag-f13ab5cd), [`Space.quotMeasure`](../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`coe_formLift`](#frag-067a29e7) +1 more</sub>
+<sub>`frag:ff1fccca` · L1005–1013 · uses [`IsArrow`](26-formLift-and-2-more.md#frag-cf42fbab), [`ThetaKernel`](../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`swap`](../DualPair/ThetaLiftConvergence.lean/11-swap.md#frag-88fc0532), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`formLift`](26-formLift-and-2-more.md#frag-f13ab5cd) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

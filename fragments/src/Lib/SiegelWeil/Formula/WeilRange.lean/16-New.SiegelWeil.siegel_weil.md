@@ -37,6 +37,7 @@ content_hash: 022d27be19fd
 
 **Depends on:**
 - [`CompleteSplitting`, `Lagrangian`, `splitWeil`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-fc89c7d8) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Lagrangian.zeroTerm`](../LagrangianZeroTerms.lean/11-Lagrangian.zeroTerm.md#frag-096c5f7b) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -57,6 +58,7 @@ content_hash: 022d27be19fd
 - [`New.Space.exists_splitting`](../../../Adelic/Witt/IwasawaDecomposition.lean/08-New.Space.exists_splitting.md#frag-1d91f2a9) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`HasLeftInv.of_ne_zero`](../../../Adelic/Witt/WittTheorem.lean/06-HasLeftInv.injective_mulVec-and-2-more.md#frag-af4878d6) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`New.SiegelWeil.exists_lagrangian_equiv_col_mem`](13-New.SiegelWeil.exists_lagrangian_equiv_col_mem.md#frag-2349212a)
+- [`Lagrangian.numPlanes`, `Lagrangian.chosenSplitting`](../LagrangianZeroTerms.lean/09-Lagrangian.completeSplitting-and-2-more.md#frag-b80000df) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`New.SiegelWeil.tendsto_tsum_zeroTerm_sub_integral_theta`](14-New.SiegelWeil.tendsto_tsum_zeroTerm_sub_integral_theta.md#frag-a4bfb0f9)
 - [`mixedValue_splitWeil`](../LagrangianZeroTerms.lean/20-mixedValue_splitWeil-and-1-more.md#frag-1576c611) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`thetaIntegral_pairWeil`](../../../Weil/DualPair/ThetaIntegrals.lean/18-thetaIntegral_pairWeil.md#frag-777a1c0f) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
@@ -70,6 +72,7 @@ content_hash: 022d27be19fd
 - [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 - [`New.SiegelWeil.eq_zero_of_le_tsum_zeroTerm`](../LagrangianZeroTerms.lean/38-New.SiegelWeil.eq_zero_of_le_tsum_zeroTerm.md#frag-d8528536) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm`](12-New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm.md#frag-40cbc559)
+- [`theta_rat_mul`](../../../Weil/DualPair/ThetaLiftConvergence.lean/12-theta_rat_mul.md#frag-52bf4755) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 
 **Used by:**
 - [`New.SiegelWeil.siegel_weil_one_vector`](../../OneVector/SiegelClassSum.lean/05-New.SiegelWeil.siegel_weil_one_vector.md#frag-0bc9744e) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
@@ -106,7 +109,7 @@ theorem New.SiegelWeil.siegel_weil (P : SiegelWeil.CompleteSplitting S p)
       ∫ h : G E t, θ (S.hom T) (splitWeil S T (1, h) f) ∂T.quotMeasure =
         T.quotMeasure.real univ * ∑' L : Lagrangian S, Lagrangian.zeroTerm T L f := by
 ```
-<sub>`frag:2b61a4d2` · L773–791 · uses [`CompleteSplitting`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`Lagrangian`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-b1d7922b), [`Lagrangian.zeroTerm`](../LagrangianZeroTerms.lean/11-Lagrangian.zeroTerm.md#frag-096c5f7b), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`θ`](../../../Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`splitWeil`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-87677bbc) +1 more</sub>
+<sub>`frag:2b61a4d2` · L773–791 · uses [`CompleteSplitting`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Lagrangian`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-b1d7922b), [`Lagrangian.zeroTerm`](../LagrangianZeroTerms.lean/11-Lagrangian.zeroTerm.md#frag-096c5f7b), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`θ`](../../../Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -189,7 +192,7 @@ TODO(agent): one line saying what this block is.
 
 end SiegelWeilFormula
 ```
-<sub>`frag:b9f90c00` · L793–855 · uses [`exists_summable_zeroTerm_bound`](08-exists_summable_zeroTerm_bound.md#frag-71dbf15f), [`New.SiegelWeil.integrable_theta_splitWeil`](15-New.SiegelWeil.integrable_theta_splitWeil.md#frag-efda9851), [`Lagrangian`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-b1d7922b), [`Lagrangian.zeroTerm`](../LagrangianZeroTerms.lean/11-Lagrangian.zeroTerm.md#frag-096c5f7b), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`New.strongIntegral`](../../../General/Analysis/HolomorphicIntegrals.lean/02-New.strongIntegral.md#frag-42e0ccae) +29 more</sub>
+<sub>`frag:b9f90c00` · L793–855 · uses [`exists_summable_zeroTerm_bound`](08-exists_summable_zeroTerm_bound.md#frag-71dbf15f), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`New.SiegelWeil.integrable_theta_splitWeil`](15-New.SiegelWeil.integrable_theta_splitWeil.md#frag-efda9851), [`Lagrangian`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-b1d7922b), [`Lagrangian.zeroTerm`](../LagrangianZeroTerms.lean/11-Lagrangian.zeroTerm.md#frag-096c5f7b), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) +33 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

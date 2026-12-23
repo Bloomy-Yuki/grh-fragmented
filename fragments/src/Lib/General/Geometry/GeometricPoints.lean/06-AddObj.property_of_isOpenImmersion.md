@@ -39,7 +39,9 @@ content_hash: 0e7bf06928ba
 - [`exists_point_mem`](03-exists_point_mem.md#frag-25106dc1)
 - [`translation`](../../../Shimura/AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-0e6ec9b5) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`AddObj.smoothOfRelativeDimension_of_fibres`](09-AddObj.smoothOfRelativeDimension_of_fibres.md#frag-d6fae8f3)
+- [`smooth_of_allSpecializeTo_isReduced`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/05-smooth_of_allSpecializeTo_isReduced.md#frag-d873422d) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-0449b2ac"></a>

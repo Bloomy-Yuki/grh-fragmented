@@ -41,7 +41,8 @@ content_hash: 4d6ad000d754
 - [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`signMatrix_sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/22-signMatrix_sum-and-1-more.md#frag-aff7456e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsSteep.exists_volume_le_mul_norm_integral_dsCoeff`](29-IsSteep.exists_volume_le_mul_norm_integral_dsCoeff.md#frag-402e2b59)
 <!-- /frag:links -->
 
 <a id="frag-5fde1f92"></a>

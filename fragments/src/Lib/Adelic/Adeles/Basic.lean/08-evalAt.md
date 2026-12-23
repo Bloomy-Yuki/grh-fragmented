@@ -36,7 +36,7 @@ content_hash: 4339f65a1321
 **Source:** [`src/Lib/Adelic/Adeles/Basic.lean` L186–187](../../../../../../src/Lib/Adelic/Adeles/Basic.lean#L186-L187) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9)
+- [`𝔸f`, `FinPlace`](03-instance-priority-and-9-more.md#frag-920b21c9)
 - [`LocField`](04-LocField-and-5-more.md#frag-1be7107f)
 
 **Used by:**
@@ -151,7 +151,7 @@ content_hash: 4339f65a1321
 /-- The ring homomorphism sending a finite adele to its component in E_w. -/
 def evalAt : 𝔸f E →+* LocField w := evalRingHom (fun v ↦ LocField v) w
 ```
-<sub>`frag:f93e6d91` · L186–187 · uses [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9), [`LocField`](04-LocField-and-5-more.md#frag-1be7107f)</sub>
+<sub>`frag:f93e6d91` · L186–187 · uses [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9), [`LocField`](04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

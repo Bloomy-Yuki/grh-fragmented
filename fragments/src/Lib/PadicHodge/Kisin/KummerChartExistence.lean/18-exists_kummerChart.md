@@ -42,10 +42,11 @@ content_hash: a967aad8d2e8
 - [`IsLocalGalois.of_finite`](../../../ClassField/Places/LocalFields.lean/19-IsLocalGalois.of_finite-and-1-more.md#frag-0fde9505) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`intQpBar`, `Gp`, `OC`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`Selmer.residueCard_padic`](../../../ClassField/Places/DecompositionCompletion.lean/04-Selmer.residueCard_padic.md#frag-6c828208) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`New.IsLocalGalois.frobenius_spec`](../../../ClassField/Places/LocalFields.lean/04-New.IsLocalGalois.frobenius_spec.md#frag-407601ca) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`valRingBelow`](../../../ClassField/Places/GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`localFieldOf`](../../Crystalline/Basic.lean/19-localFieldOf.md#frag-662c297b) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`associated_pow_neg_of_irreducible`](16-associated_pow_neg_of_irreducible.md#frag-d70e6a41)
-- [`FixesLambda`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-680346fe) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`FixesLambda`, `FixesThetaZ`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-680346fe) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`fixes_roots_iff_fixesLambda`](09-fixes_roots_iff_fixesLambda.md#frag-da36e37b)
 - [`isClosed_setOf_smul`](../../../ClassField/Places/ProfiniteGalois.lean/03-isLocallyConstant_smul-and-1-more.md#frag-dcaee4d3) · `src/Lib/ClassField/Places/ProfiniteGalois.lean`
 - [`apply_eq_pow_of_isFrob`](../../../ClassField/Places/TameInertia.lean/16-isUniformiser_ell-and-2-more.md#frag-c652e741) · `src/Lib/ClassField/Places/TameInertia.lean`
@@ -60,10 +61,14 @@ content_hash: a967aad8d2e8
 - [`theta`, `Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`exists_flatFq_teichmuller_eq`](08-exists_flatFq_teichmuller_eq.md#frag-faf9fd6f)
 - [`mem_range_of_approx`](../../../General/Algebra/AdicCompletion.lean/43-mem_range_of_approx.md#frag-0c2600b8) · `src/Lib/General/Algebra/AdicCompletion.lean`
+- [`z_eq_teichmuller`](../Charts.lean/14-z_eq_teichmuller.md#frag-00bf65c7) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`mem_localFieldOf`](../../Crystalline/Basic.lean/20-mem_localFieldOf.md#frag-913fbb48) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`fixingSubgroup_fixedFieldOf`](../../../ClassField/Places/ProfiniteGalois.lean/14-fixedFieldOf_fixingSubgroup-and-3-more.md#frag-e78b4ff8) · `src/Lib/ClassField/Places/ProfiniteGalois.lean`
+- [`smul_theta_of_fixesThetaZ`](../Charts.lean/37-smul_theta_of_fixesThetaZ.md#frag-db091436) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`IsLocalGalois.exists_inertia_smul_eq_of_pow_eq`](../../../ClassField/Places/TameInertia.lean/08-IsLocalGalois.exists_inertia_smul_eq_of_pow_eq.md#frag-41a12986) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`isUniformiser_iff_irreducible`](../../../ClassField/Places/LocalFields.lean/07-isUniformiser_iff_irreducible.md#frag-bea70c9e) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`epsTilt`](../../PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Chart.exists_smul_z_eq_of_transitive`](15-Chart.exists_smul_z_eq_of_transitive.md#frag-901c1d29)
 - [`IsChartOf`](../Charts.lean/13-IsChartOf.md#frag-03e8c09a) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`KummerChart.IsUnramified`, `KummerChart.differentBound`](13-KummerChart.differentBound-and-1-more.md#frag-bdd81895)
 - [`E`](../Charts.lean/20-E.md#frag-8b1e2845) · `src/Lib/PadicHodge/Kisin/Charts.lean`
@@ -188,7 +193,7 @@ TODO(agent): one line saying what this block is.
     refine ⟨h_fix ⟨𝒥.toGp g, g, rfl⟩, ?_⟩
     simp [hu, c.z_eq_teichmuller, κ, ← coe_eq, mem_localFieldOf.mp, Subtype.ext_iff]
 ```
-<sub>`frag:22e0d18c` · L393–466 · uses [`IsLocalGalois.of_finite`](../../../ClassField/Places/LocalFields.lean/19-IsLocalGalois.of_finite-and-1-more.md#frag-0fde9505), [`intQpBar`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`Selmer.residueCard_padic`](../../../ClassField/Places/DecompositionCompletion.lean/04-Selmer.residueCard_padic.md#frag-6c828208), [`valRingBelow`](../../../ClassField/Places/GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1), [`localFieldOf`](../../Crystalline/Basic.lean/19-localFieldOf.md#frag-662c297b), [`associated_pow_neg_of_irreducible`](16-associated_pow_neg_of_irreducible.md#frag-d70e6a41), [`FixesLambda`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-680346fe), [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) +17 more</sub>
+<sub>`frag:22e0d18c` · L393–466 · uses [`IsLocalGalois.of_finite`](../../../ClassField/Places/LocalFields.lean/19-IsLocalGalois.of_finite-and-1-more.md#frag-0fde9505), [`intQpBar`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`Selmer.residueCard_padic`](../../../ClassField/Places/DecompositionCompletion.lean/04-Selmer.residueCard_padic.md#frag-6c828208), [`New.IsLocalGalois.frobenius_spec`](../../../ClassField/Places/LocalFields.lean/04-New.IsLocalGalois.frobenius_spec.md#frag-407601ca), [`valRingBelow`](../../../ClassField/Places/GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1), [`localFieldOf`](../../Crystalline/Basic.lean/19-localFieldOf.md#frag-662c297b), [`associated_pow_neg_of_irreducible`](16-associated_pow_neg_of_irreducible.md#frag-d70e6a41), [`FixesLambda`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-680346fe) +20 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -236,7 +241,7 @@ end New.Lift
 
 end
 ```
-<sub>`frag:8e613668` · L468–495 · uses [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`fixingSubgroup_fixedFieldOf`](../../../ClassField/Places/ProfiniteGalois.lean/14-fixedFieldOf_fixingSubgroup-and-3-more.md#frag-e78b4ff8), [`valRingBelow`](../../../ClassField/Places/GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1), [`localFieldOf`](../../Crystalline/Basic.lean/19-localFieldOf.md#frag-662c297b), [`intQpBar`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`isUniformiser_iff_irreducible`](../../../ClassField/Places/LocalFields.lean/07-isUniformiser_iff_irreducible.md#frag-bea70c9e), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`epsTilt`](../../PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401) +4 more</sub>
+<sub>`frag:8e613668` · L468–495 · uses [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`FixesThetaZ`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-762add4d), [`fixingSubgroup_fixedFieldOf`](../../../ClassField/Places/ProfiniteGalois.lean/14-fixedFieldOf_fixingSubgroup-and-3-more.md#frag-e78b4ff8), [`valRingBelow`](../../../ClassField/Places/GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1), [`localFieldOf`](../../Crystalline/Basic.lean/19-localFieldOf.md#frag-662c297b), [`intQpBar`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`smul_theta_of_fixesThetaZ`](../Charts.lean/37-smul_theta_of_fixesThetaZ.md#frag-db091436), [`IsLocalGalois.exists_inertia_smul_eq_of_pow_eq`](../../../ClassField/Places/TameInertia.lean/08-IsLocalGalois.exists_inertia_smul_eq_of_pow_eq.md#frag-41a12986) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

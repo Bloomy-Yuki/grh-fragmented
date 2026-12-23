@@ -43,6 +43,7 @@ content_hash: dd0c908ed276
 - [`mkAdelicGL`](../../../Adelic/Unitary/Defs.lean/22-mkAdelicGL.md#frag-a7c54706) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`isCompact_closedBall_prod_integral`](../../../Adelic/Reduction/MinkowskiTheorems.lean/09-isCompact_closedBall_prod_integral.md#frag-27e633ec) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
 - [`New.Variety.exists_star_mul_mul_mem_unitary`](05-New.Variety.exists_star_mul_mul_mem_unitary.md#frag-7eb0d8bb)
+- [`IsFrameFor.isHermitian_map`](../../HeckeTower/HeckeData.lean/33-IsFrameFor.isHermitian_map.md#frag-98d37d2a) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`finAdeleIncl`](../../../Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-2fe2293e) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
@@ -116,7 +117,7 @@ TODO(agent): one line saying what this block is.
   simp [box, matrix, ← map_inv, entry_norm_bound_of_unitary, ha, ite_mem,
     pi_norm_le_iff_of_nonneg, smul_def, Matrix.one_apply]
 ```
-<sub>`frag:1e1c3934` · L234–261 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`isCompact_closedBall_prod_integral`](../../../Adelic/Reduction/MinkowskiTheorems.lean/09-isCompact_closedBall_prod_integral.md#frag-27e633ec), [`New.Variety.exists_star_mul_mul_mem_unitary`](05-New.Variety.exists_star_mul_mul_mem_unitary.md#frag-7eb0d8bb), [`finAdeleIncl`](../../../Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-2fe2293e), [`mkAdelicGL`](../../../Adelic/Unitary/Defs.lean/22-mkAdelicGL.md#frag-a7c54706), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
+<sub>`frag:1e1c3934` · L234–261 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`isCompact_closedBall_prod_integral`](../../../Adelic/Reduction/MinkowskiTheorems.lean/09-isCompact_closedBall_prod_integral.md#frag-27e633ec), [`New.Variety.exists_star_mul_mul_mem_unitary`](05-New.Variety.exists_star_mul_mul_mem_unitary.md#frag-7eb0d8bb), [`IsFrameFor.isHermitian_map`](../../HeckeTower/HeckeData.lean/33-IsFrameFor.isHermitian_map.md#frag-98d37d2a), [`finAdeleIncl`](../../../Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-2fe2293e), [`mkAdelicGL`](../../../Adelic/Unitary/Defs.lean/22-mkAdelicGL.md#frag-a7c54706), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

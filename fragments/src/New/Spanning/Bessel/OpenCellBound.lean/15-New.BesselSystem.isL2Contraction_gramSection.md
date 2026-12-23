@@ -49,6 +49,7 @@ content_hash: 8f28e64bb0e3
 - [`IsL2Contraction`](../../../../Lib/General/Measure/IntegralOperators.lean/13-IsL2Contraction.md#frag-44dc5cc8) · `src/Lib/General/Measure/IntegralOperators.lean`
 - [`gramSection`](../GramSection.lean/27-gramSection.md#frag-9584201d) · `src/New/Spanning/Bessel/GramSection.lean`
 - [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape.Form.besselU0`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`New.Shape.mem_fixerBall`](../SobolevBound.lean/05-New.Shape.mem_fixerBall-and-1-more.md#frag-e8356fa8) · `src/New/Spanning/Bessel/SobolevBound.lean`
 - [`New.RealPlace.lintegral_gramSection_integral_le`](../SobolevBound.lean/19-New.RealPlace.lintegral_gramSection_integral_le.md#frag-bcee8353) · `src/New/Spanning/Bessel/SobolevBound.lean`
 - [`New.isL2Contraction_of_columns`](13-New.isL2Contraction_of_columns.md#frag-731a820c)
@@ -101,7 +102,7 @@ lemma New.BesselSystem.isL2Contraction_gramSection {𝔰 : Shape} {B P c : ℝ} 
         X.besselFn .full (s * (gramSection Z * (x.2 * embedH x.1)⁻¹) * y) i.1 *
           conj (X.besselFn .full (t x * y) i.2) := by
 ```
-<sub>`frag:997d4a4f` · L449–482 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`BesselSystem`](../Basic.lean/59-BesselSystem.md#frag-8107fc94), [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b), [`IsBoundedInCell`](../GramSection.lean/03-IsBoundedInCell.md#frag-2bdd94a2), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) +7 more</sub>
+<sub>`frag:997d4a4f` · L449–482 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`BesselSystem`](../Basic.lean/59-BesselSystem.md#frag-8107fc94), [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b), [`IsBoundedInCell`](../GramSection.lean/03-IsBoundedInCell.md#frag-2bdd94a2), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

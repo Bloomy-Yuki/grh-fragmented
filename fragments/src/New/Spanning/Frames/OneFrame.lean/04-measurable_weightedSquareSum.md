@@ -38,6 +38,9 @@ content_hash: 0e7b44770255
 
 **Depends on:**
 - [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d) · `src/New/Spanning/Frames/Correlations.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`weightedSquareSum`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-961f3ef6) · `src/New/Spanning/Frames/Correlations.lean`
 
@@ -63,7 +66,7 @@ squares over the floors from `l` on is jointly measurable in the points `x` and 
 lemma measurable_weightedSquareSum (hk : F.IsPairingKernel j k d) :
     Measurable ↿(fun x g : T.G ↦ F.weightedSquareSum k x l g) := by
 ```
-<sub>`frag:97595e41` · L88–96 · uses [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`weightedSquareSum`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-961f3ef6)</sub>
+<sub>`frag:97595e41` · L88–96 · uses [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`weightedSquareSum`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-961f3ef6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +97,7 @@ TODO(agent): one line saying what this block is.
     simp only [weightedSquareSum.eq_1 _ _ _ l, hl, ite_false]
     fun_prop
 ```
-<sub>`frag:02b23aeb` · L98–108 · uses [`weightedSquareSum`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-961f3ef6), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4)</sub>
+<sub>`frag:02b23aeb` · L98–108 · uses [`weightedSquareSum`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-961f3ef6), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

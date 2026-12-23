@@ -37,6 +37,7 @@ content_hash: 52972cd8edaf
 
 **Depends on:**
 - [`inducedPrime`](../../ClassField/Places/ValuationSubrings.lean/26-complexToCp-and-1-more.md#frag-de2086d0) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
+- [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`InducesPlacePair`](11-InducesPlacePair.md#frag-645291b9)
 - [`Φ_mk_eq_or_star_eq`](../../Adelic/Adeles/AdditiveCharacter.lean/14-_mk_eq_or_star_eq.md#frag-f2d61d3c) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`placeOfEmb`](../../ClassField/Places/ValuationSubrings.lean/24-placeOfEmb.md#frag-0567ebc1) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
@@ -62,7 +63,7 @@ conjugate. -/
 lemma inducesPlacePair_mk (σ : E →+* ℂ) (h : inducedPrime σ = w) :
     InducesPlacePair w (InfinitePlace.mk σ) := by
 ```
-<sub>`frag:d73ea9a3` · L450–453 · uses [`inducedPrime`](../../ClassField/Places/ValuationSubrings.lean/26-complexToCp-and-1-more.md#frag-de2086d0), [`InducesPlacePair`](11-InducesPlacePair.md#frag-645291b9)</sub>
+<sub>`frag:d73ea9a3` · L450–453 · uses [`inducedPrime`](../../ClassField/Places/ValuationSubrings.lean/26-complexToCp-and-1-more.md#frag-de2086d0), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`InducesPlacePair`](11-InducesPlacePair.md#frag-645291b9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
     erw [weightEmbedding, comp_assoc, ← isConj_complexConj]
     exact (congrArg inducedPrime hσ).trans h
 ```
-<sub>`frag:33d75e3d` · L455–467 · uses [`Φ_mk_eq_or_star_eq`](../../Adelic/Adeles/AdditiveCharacter.lean/14-_mk_eq_or_star_eq.md#frag-f2d61d3c), [`placeOfEmb`](../../ClassField/Places/ValuationSubrings.lean/24-placeOfEmb.md#frag-0567ebc1), [`weightEmbedding`](../../ClassField/Places/ValuationSubrings.lean/36-weightEmbedding.md#frag-477d6024), [`placeOfEmb_comp_star`](../../ClassField/Places/ValuationSubrings.lean/34-placeOfEmb_comp_star.md#frag-d461bd03), [`inducedPrime`](../../ClassField/Places/ValuationSubrings.lean/26-complexToCp-and-1-more.md#frag-de2086d0)</sub>
+<sub>`frag:33d75e3d` · L455–467 · uses [`Φ_mk_eq_or_star_eq`](../../Adelic/Adeles/AdditiveCharacter.lean/14-_mk_eq_or_star_eq.md#frag-f2d61d3c), [`placeOfEmb`](../../ClassField/Places/ValuationSubrings.lean/24-placeOfEmb.md#frag-0567ebc1), [`weightEmbedding`](../../ClassField/Places/ValuationSubrings.lean/36-weightEmbedding.md#frag-477d6024), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`placeOfEmb_comp_star`](../../ClassField/Places/ValuationSubrings.lean/34-placeOfEmb_comp_star.md#frag-d461bd03), [`inducedPrime`](../../ClassField/Places/ValuationSubrings.lean/26-complexToCp-and-1-more.md#frag-de2086d0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

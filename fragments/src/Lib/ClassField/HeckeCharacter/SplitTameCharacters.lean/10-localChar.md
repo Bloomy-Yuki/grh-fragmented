@@ -37,6 +37,7 @@ content_hash: 9d77b9172247
 
 **Depends on:**
 - [`HeckeChar`, `HeckeChar.finPart`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-0215137d) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) · `src/Lib/ClassField/Places/Ideles.lean`
 
@@ -76,7 +77,7 @@ def localChar (ξ : HeckeChar E) (k : ℤ) : MulChar (∀ i : P, LocField i.1) �
               map_one' := by simp
               map_mul' := by simp } ^ k).comp (Units.map (evalMonoidHom _ i))
 ```
-<sub>`frag:28dd7ba7` · L270–279 · uses [`HeckeChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-0215137d), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`HeckeChar.finPart`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-327d6cb8), [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23)</sub>
+<sub>`frag:28dd7ba7` · L270–279 · uses [`HeckeChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-0215137d), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`HeckeChar.finPart`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-327d6cb8), [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: b273b5bc3fce
 
 **Depends on:**
 - [`UnipotentParams`](08-G1-and-9-more.md#frag-7af6305b)
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`unipotentOf`](17-unipotentOf.md#frag-43e8e383)
 - [`mem_besselU0_iff`](../../../Adelic/Witt/WittTheorem.lean/26-mem_besselU0_iff.md#frag-6b227406) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`mem_besselU`](../../../General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-aff91f5c) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
@@ -67,7 +68,7 @@ TODO(agent): one line saying what this block is.
 for the levels `New.BesselIndex.level` and fixes the frame e_0, …, e_{ϱ-1}, z. -/
 lemma unipotentOf_mem_besselU0 (q : 𝔰.UnipotentParams) : unipotentOf q ∈ besselU0 := by
 ```
-<sub>`frag:c373db73` · L525–527 · uses [`UnipotentParams`](08-G1-and-9-more.md#frag-7af6305b), [`unipotentOf`](17-unipotentOf.md#frag-43e8e383)</sub>
+<sub>`frag:c373db73` · L525–527 · uses [`UnipotentParams`](08-G1-and-9-more.md#frag-7af6305b), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`unipotentOf`](17-unipotentOf.md#frag-43e8e383)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 10d4cf8c6dc4
 **Depends on:**
 - [`GlModule`](../../Rigidity/RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`oscRowsUnit`](13-oscRowsUnit.md#frag-41c6c5e3)
+- [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7)
 - [`oscRowsUnit_commutator`](16-oscRowsUnit_commutator.md#frag-8f2ff4be)
 - [`_root_.New.single_mul_single_sub_single_mul_single`](17-_root_.New.single_mul_single_sub_single_mul_single.md#frag-310b9892)
 
@@ -65,7 +66,9 @@ content_hash: 10d4cf8c6dc4
 - [`integratedRep_integratedRep_eq_self`](../LocalCorrespondence.lean/24-integratedRep_integratedRep_eq_self.md#frag-9a584939) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 - [`integratedRep_oscRows_eq_zero`](../LocalCorrespondence.lean/25-integratedRep_oscRows_eq_zero.md#frag-343e6b2a) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 - [`exists_bump_integratedRep_eq`](../LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-485d01dc) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`prod_mem_holomorphicData`](../../../Weil/DualPair/HolomorphicData.lean/03-prod_mem_holomorphicData.md#frag-64ea4518) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
 - [`_root_.New.OscillatorRep`](../../../Weil/Fock/OscillatorPair.lean/20-_root_.New.OscillatorRep.md#frag-26218bcc) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`oscillatorRep_detTwist_inr`](../../../Weil/Fock/OscillatorPair.lean/23-oscillatorRep_detTwist_inr.md#frag-07101007) · `src/Lib/Weil/Fock/OscillatorPair.lean`
 <!-- /frag:links -->
 
 <a id="frag-c3940438"></a>
@@ -103,7 +106,7 @@ def oscRows : GlModule R (MvPolynomial ι ℂ) where
           apply_ite (liftLinear ℂ _)]
         simpa using h_commutator.symm
 ```
-<sub>`frag:c3940438` · L304–328 · uses [`GlModule`](../../Rigidity/RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`oscRowsUnit`](13-oscRowsUnit.md#frag-41c6c5e3), [`oscRowsUnit_commutator`](16-oscRowsUnit_commutator.md#frag-8f2ff4be), [`_root_.New.single_mul_single_sub_single_mul_single`](17-_root_.New.single_mul_single_sub_single_mul_single.md#frag-310b9892)</sub>
+<sub>`frag:c3940438` · L304–328 · uses [`GlModule`](../../Rigidity/RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`oscRowsUnit`](13-oscRowsUnit.md#frag-41c6c5e3), [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7), [`oscRowsUnit_commutator`](16-oscRowsUnit_commutator.md#frag-8f2ff4be), [`_root_.New.single_mul_single_sub_single_mul_single`](17-_root_.New.single_mul_single_sub_single_mul_single.md#frag-310b9892)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

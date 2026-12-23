@@ -38,8 +38,10 @@ content_hash: "226813902165"
 **Depends on:**
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`𝒮`, `ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`adelicHeisenberg`](../../Construction/WeilData.lean/08-adelicHeisenberg.md#frag-1af19378) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`lCoord`, `kCoord`, `iCoord`](21-kCoord-and-2-more.md#frag-c1841de0)
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
 
 **Used by:**
 - [`IsMixedLaw.apply_rho_lAdelic_mulVec`](49-IsMixedLaw.apply_rho_lAdelic_mulVec.md#frag-913daa30)
@@ -80,7 +82,7 @@ abbrev IsMixedLaw (T : (p → 𝔸 E) → 𝒮 V →L[ℂ] 𝒮 V₀) : Prop :=
       (adelicHeisenberg E 1).β (x + (x + D.lCoord *ᵥ y)) (D.kCoord *ᵥ y) •
         V₀.ϱ (D.iCoord *ᵥ y) (T (x + D.lCoord *ᵥ y) f)
 ```
-<sub>`frag:52d6c4cf` · L934–947 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`adelicHeisenberg`](../../Construction/WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0), [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78), [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2)</sub>
+<sub>`frag:52d6c4cf` · L934–947 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`adelicHeisenberg`](../../Construction/WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`lCoord`](21-kCoord-and-2-more.md#frag-c1841de0), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

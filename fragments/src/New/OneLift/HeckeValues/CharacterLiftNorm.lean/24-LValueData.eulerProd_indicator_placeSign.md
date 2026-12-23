@@ -38,6 +38,7 @@ content_hash: f2b40a8fd04e
 
 **Depends on:**
 - [`eulerProd`](../../../../Lib/ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
+- [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`placeSign`](../../../../Lib/SiegelWeil/RallisInner/SharpData.lean/26-placeSign.md#frag-112f59b6) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
@@ -71,7 +72,7 @@ lemma LValueData.eulerProd_indicator_placeSign {k : ℕ} (h_rank : 2 * k = card 
       eulerProd (K := E) placeSign k *
         ∏ i : X.ChosenIndex ⊕ X.TwistIndex, (1 - (((X.placeAt i).q : ℂ) ^ Fintype.card n)⁻¹) := by
 ```
-<sub>`frag:ac231248` · L563–574 · uses [`eulerProd`](../../../../Lib/ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`placeSign`](../../../../Lib/SiegelWeil/RallisInner/SharpData.lean/26-placeSign.md#frag-112f59b6)</sub>
+<sub>`frag:ac231248` · L563–574 · uses [`eulerProd`](../../../../Lib/ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e), [`placeSign`](../../../../Lib/SiegelWeil/RallisInner/SharpData.lean/26-placeSign.md#frag-112f59b6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +110,7 @@ TODO(agent): one line saying what this block is.
   refine congrArg _ (Finset.prod_congr rfl fun i _ ↦ ?_)
   simp [cpow_neg, placeSign_factor_mul (X.apart.star_ne i i), ← pow_mul', h_rank]
 ```
-<sub>`frag:9133d536` · L576–593 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`eulerProd`](../../../../Lib/ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`placeSign`](../../../../Lib/SiegelWeil/RallisInner/SharpData.lean/26-placeSign.md#frag-112f59b6), [`eulerProd_erase`](../../../../Lib/ClassField/HeckeL/EulerProduct.lean/14-eulerProd_erase.md#frag-9b04cf73), [`norm_placeSign_le`](../../../../Lib/SiegelWeil/RallisInner/SharpData.lean/27-norm_placeSign_le.md#frag-dc55d2a4), [`placeSign_factor_mul`](../../../../Lib/SiegelWeil/RallisInner/SharpData.lean/28-placeSign_factor_mul.md#frag-2aae9c08)</sub>
+<sub>`frag:9133d536` · L576–593 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e), [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`eulerProd`](../../../../Lib/ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`placeSign`](../../../../Lib/SiegelWeil/RallisInner/SharpData.lean/26-placeSign.md#frag-112f59b6), [`eulerProd_erase`](../../../../Lib/ClassField/HeckeL/EulerProduct.lean/14-eulerProd_erase.md#frag-9b04cf73), [`norm_placeSign_le`](../../../../Lib/SiegelWeil/RallisInner/SharpData.lean/27-norm_placeSign_le.md#frag-dc55d2a4), [`placeSign_factor_mul`](../../../../Lib/SiegelWeil/RallisInner/SharpData.lean/28-placeSign_factor_mul.md#frag-2aae9c08)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,7 +39,9 @@ content_hash: e479e7314c30
 
 **Depends on:**
 - [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`positiveGram`](19-isotropicSpan-and-5-more.md#frag-77d7213a)
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
 
@@ -73,7 +75,7 @@ lemma dotProduct_positiveGram_mulVec_eq_sum_add (a b : 𝔰.MiddleIndex → E) :
       ∑ j : 𝔰.κ, star (a (inl j)) * b (inl j) + S.N * (star (a (inr ())) * b (inr ())) := by
   simp [positiveGram, dotProduct, mulVec_diagonal, mul_left_comm]
 ```
-<sub>`frag:3213713e` · L452–457 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`positiveGram`](19-isotropicSpan-and-5-more.md#frag-77d7213a)</sub>
+<sub>`frag:3213713e` · L452–457 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`positiveGram`](19-isotropicSpan-and-5-more.md#frag-77d7213a), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +102,7 @@ lemma dotProduct_ratMiddle_mulVec_eq_sum_sub (a b : 𝔰.MiddleIndex → E) :
   simp [Shape.middleGram, dotProduct, mulVec, mul_left_comm, sub_eq_add_neg,
     Matrix.one_apply]
 ```
-<sub>`frag:fa9b51c1` · L460–466 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e)</sub>
+<sub>`frag:fa9b51c1` · L460–466 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

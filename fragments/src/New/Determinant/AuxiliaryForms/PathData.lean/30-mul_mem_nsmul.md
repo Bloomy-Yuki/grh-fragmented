@@ -38,7 +38,8 @@ content_hash: ed4982fc81ac
 **Depends on:**
 - [`IsSumOfRootsOfUnity`](27-IsSumOfRootsOfUnity.md#frag-f6b7d0d6)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_lastPathPeriod_mem_smul_norm_le`](../LastPath.lean/35-exists_lastPathPeriod_mem_smul_norm_le.md#frag-d4816b52) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 <!-- /frag:links -->
 
 <a id="frag-c7c752b1"></a>

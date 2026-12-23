@@ -37,6 +37,7 @@ content_hash: 1ae8dd8be7da
 
 **Depends on:**
 - [`descentResidueLevel`](05-descentResidueLevel.md#frag-f1337d75)
+- [`DescentPair`](09-DescentPair.md#frag-37e6e5a8)
 - [`mem_descentResidueLevel_iff`](06-mem_descentResidueLevel_iff.md#frag-ecb40e63)
 - [`submatrix_mul_of_mem_rangeParabolic`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/13-submatrix_mul_of_mem_rangeParabolic.md#frag-51f149fc) · `src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`
 
@@ -77,7 +78,7 @@ def residueLevelChar : descentResidueLevel O.toLevelPlaces O.incl →* ℂ where
     obtain ⟨-, h_parabolic⟩ := (mem_descentResidueLevel_iff O.toLevelPlaces O.incl).1 g.prop
     simp [submatrix_mul_of_mem_rangeParabolic _ (h_parabolic _), Finset.prod_mul_distrib, -elim_inr]
 ```
-<sub>`frag:d7cd78e8` · L250–262 · uses [`descentResidueLevel`](05-descentResidueLevel.md#frag-f1337d75), [`mem_descentResidueLevel_iff`](06-mem_descentResidueLevel_iff.md#frag-ecb40e63), [`submatrix_mul_of_mem_rangeParabolic`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/13-submatrix_mul_of_mem_rangeParabolic.md#frag-51f149fc)</sub>
+<sub>`frag:d7cd78e8` · L250–262 · uses [`descentResidueLevel`](05-descentResidueLevel.md#frag-f1337d75), [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`mem_descentResidueLevel_iff`](06-mem_descentResidueLevel_iff.md#frag-ecb40e63), [`submatrix_mul_of_mem_rangeParabolic`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/13-submatrix_mul_of_mem_rangeParabolic.md#frag-51f149fc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

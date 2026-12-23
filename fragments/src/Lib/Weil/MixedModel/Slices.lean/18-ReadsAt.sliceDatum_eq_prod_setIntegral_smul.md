@@ -38,9 +38,12 @@ content_hash: b095c4166b6e
 
 **Depends on:**
 - [`ReadsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/09-ReadsAt.md#frag-51a62771) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
+- [`FinPlace`, `𝔸f`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
-- [`𝔸`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`vecToMatrix`, `matrixToVec`](../../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`frameAt`](../IsotropicSplitting.lean/50-frameAt.md#frag-769a164e) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`sliceDatum`, `finFrameVector`](../ZeroTerm.lean/11-finFrameVector-and-1-more.md#frag-a7d8da92) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`ReadsAt.ψ`](14-ReadsAt.md#frag-3ce72ff0)
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`ReadsAt.hasIntegralConductor_psi`](16-ReadsAt.hasIntegralConductor_psi.md#frag-531a24c1)
@@ -78,7 +81,7 @@ lemma ReadsAt.sliceDatum_eq_prod_setIntegral_smul (h : ReadsAt S π)
       (∏ i : p, ∫ t : F in V.O, h.ψ (π (Star.star (x i).2) * t) * f i t) •
         fun y : r × n → 𝔸f E ↦ Ψ ((vecToMatrix y).map π) := by
 ```
-<sub>`frag:25e557ad` · L380–395 · uses [`ReadsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/09-ReadsAt.md#frag-51a62771), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`vecToMatrix`](../../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`matrixToVec`](../../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ReadsAt.ψ`](14-ReadsAt.md#frag-3ce72ff0)</sub>
+<sub>`frag:25e557ad` · L380–395 · uses [`ReadsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/09-ReadsAt.md#frag-51a62771), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`vecToMatrix`](../../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`frameAt`](../IsotropicSplitting.lean/50-frameAt.md#frag-769a164e) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +125,7 @@ TODO(agent): one line saying what this block is.
       simp only [h_factor, integral_mul_const, integral_fintype_prod_volume_eq_prod,
         integral_indicator isCompact_O.measurableSet]
 ```
-<sub>`frag:9bfb9122` · L397–420 · uses [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`ReadsAt.ψ`](14-ReadsAt.md#frag-3ce72ff0), [`vecToMatrix`](../../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`matrixToVec`](../../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`ReadsAt.hasIntegralConductor_psi`](16-ReadsAt.hasIntegralConductor_psi.md#frag-531a24c1), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.latticeMeasure`](../../Construction/FiniteMultiplier.lean/15-_root_.New.latticeMeasure.md#frag-04b68ee5) +2 more</sub>
+<sub>`frag:9bfb9122` · L397–420 · uses [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ReadsAt.ψ`](14-ReadsAt.md#frag-3ce72ff0), [`vecToMatrix`](../../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`frameAt`](../IsotropicSplitting.lean/50-frameAt.md#frag-769a164e), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`matrixToVec`](../../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`ReadsAt.hasIntegralConductor_psi`](16-ReadsAt.hasIntegralConductor_psi.md#frag-531a24c1) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

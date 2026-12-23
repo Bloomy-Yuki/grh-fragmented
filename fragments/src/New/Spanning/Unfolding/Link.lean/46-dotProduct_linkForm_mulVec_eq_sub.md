@@ -38,6 +38,7 @@ content_hash: d2493d61ec3c
 
 **Depends on:**
 - [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`linkForm`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-9a79c88e) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`linkSource`, `positiveGram`, `linkTarget`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc)
@@ -67,7 +68,7 @@ lemma dotProduct_linkForm_mulVec_eq_sub (S : Filling E 𝔰)
       star (linkSource E 𝔰 p) ⬝ᵥ S.positiveGram *ᵥ linkSource E 𝔰 q -
         star (linkTarget E 𝔰 p) ⬝ᵥ S.positiveGram *ᵥ linkTarget E 𝔰 q := by
 ```
-<sub>`frag:1e663cbd` · L840–847 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`linkForm`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-9a79c88e), [`linkSource`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`positiveGram`](19-isotropicSpan-and-5-more.md#frag-77d7213a), [`linkTarget`](19-isotropicSpan-and-5-more.md#frag-ea99d361)</sub>
+<sub>`frag:1e663cbd` · L840–847 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`linkForm`](../Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-9a79c88e), [`linkSource`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`positiveGram`](19-isotropicSpan-and-5-more.md#frag-77d7213a), [`linkTarget`](19-isotropicSpan-and-5-more.md#frag-ea99d361)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

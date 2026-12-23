@@ -39,6 +39,7 @@ content_hash: 038228d4a54f
 
 **Depends on:**
 - [`pull`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0)
 - [`IsHomogeneousCoords.landsIn_iff_isUnit`, `IsHomogeneousCoords.transition_eq_mul_inverse`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-ad34876a)
 
@@ -71,7 +72,7 @@ gives homogeneous coordinates of t ≫ p for L. -/
 lemma pull_iff {t : Spec A ⟶ Y} :
     (L.pull p).IsHomogeneousCoords t v ↔ L.IsHomogeneousCoords (t ≫ p) v := .rfl
 ```
-<sub>`frag:90a011fe` · L312–317 · uses [`pull`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0)</sub>
+<sub>`frag:90a011fe` · L312–317 · uses [`pull`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +98,7 @@ lemma smul (hv : L.IsHomogeneousCoords t v) {u : A} (hu : IsUnit u) :
   simp only [Pi.smul_apply, smul_eq_mul, hv.transition_eq_mul_inverse hj, mul_inverse_rev]
   linear_combination (-(v k * (v j)⁻¹ʳ)) * Ring.mul_inverse_cancel u hu
 ```
-<sub>`frag:cf41f82d` · L320–325 · uses [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0), [`IsHomogeneousCoords.landsIn_iff_isUnit`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-ad34876a), [`IsHomogeneousCoords.transition_eq_mul_inverse`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-8cccb936)</sub>
+<sub>`frag:cf41f82d` · L320–325 · uses [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsHomogeneousCoords.landsIn_iff_isUnit`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-ad34876a), [`IsHomogeneousCoords.transition_eq_mul_inverse`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-8cccb936)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

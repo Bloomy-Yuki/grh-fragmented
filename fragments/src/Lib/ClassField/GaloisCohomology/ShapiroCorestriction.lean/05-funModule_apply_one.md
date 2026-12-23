@@ -37,6 +37,7 @@ content_hash: 9e55b309e1ff
 
 **Depends on:**
 - [`funModule`](../ContinuousCocycles.lean/36-funModule-and-1-more.md#frag-a18df1c0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`restrictTo`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
@@ -66,7 +67,7 @@ lemma funModule_apply_one (u : U.toSubgroup) (F : (M.funModule U).V) :
   refine congrArg (_ ∘ F) ?_
   simp [QuotientGroup.eq]
 ```
-<sub>`frag:7520b901` · L98–108 · uses [`funModule`](../ContinuousCocycles.lean/36-funModule-and-1-more.md#frag-a18df1c0), [`restrictTo`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f)</sub>
+<sub>`frag:7520b901` · L98–108 · uses [`funModule`](../ContinuousCocycles.lean/36-funModule-and-1-more.md#frag-a18df1c0), [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`restrictTo`](../ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

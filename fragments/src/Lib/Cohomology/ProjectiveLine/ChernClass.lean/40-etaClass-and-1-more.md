@@ -38,10 +38,11 @@ content_hash: ca9e6be38a8f
 **Depends on:**
 - [`H`, `freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`projLineAlong`](24-projLinePow-and-3-more.md#frag-32d127c0)
+- [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`tateModule`](04-tateModule.md#frag-783af17f)
 - [`cocycle`](36-cocycle.md#frag-3f90edcb)
 - [`shortExact_kummerSeq`](06-shortExact_kummerSeq.md#frag-480f5962)
-- [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`shortExact_extension`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/11-shortExact_extension.md#frag-19acfe12) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
 - [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`abTensor`](../../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`exists_isTensorClass`](../../TorsionTheories.lean/06-exists_isTensorClass.md#frag-4308316d) · `src/Lib/Cohomology/TorsionTheories.lean`
@@ -84,7 +85,7 @@ of the cocycle of `O(1)` and the extension class of the Kummer sequence. -/
 def etaClass : H (freeAb (projLineAlong g)) (tateModule g) 2 :=
   (cocycle g).shortExact_extension.extClass.comp (shortExact_kummerSeq g).extClass rfl
 ```
-<sub>`frag:20ad7154` · L804–812 · uses [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`projLineAlong`](24-projLinePow-and-3-more.md#frag-32d127c0), [`tateModule`](04-tateModule.md#frag-783af17f), [`cocycle`](36-cocycle.md#frag-3f90edcb), [`shortExact_kummerSeq`](06-shortExact_kummerSeq.md#frag-480f5962)</sub>
+<sub>`frag:20ad7154` · L804–812 · uses [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`projLineAlong`](24-projLinePow-and-3-more.md#frag-32d127c0), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`tateModule`](04-tateModule.md#frag-783af17f), [`cocycle`](36-cocycle.md#frag-3f90edcb), [`shortExact_kummerSeq`](06-shortExact_kummerSeq.md#frag-480f5962), [`shortExact_extension`](../../../PadicComparison/HodgeTate/ExtCocycles.lean/11-shortExact_extension.md#frag-19acfe12)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

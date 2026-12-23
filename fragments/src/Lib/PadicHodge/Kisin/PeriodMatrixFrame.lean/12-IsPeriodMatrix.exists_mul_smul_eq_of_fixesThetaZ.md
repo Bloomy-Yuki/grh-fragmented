@@ -40,6 +40,7 @@ content_hash: 44be091791c0
 - [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`Ainf`, `FrobGal`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`IsPeriodMatrix`](../PeriodMatrixBasis.lean/10-IsPeriodMatrix.md#frag-ec41f219) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`E`](../Charts.lean/20-E.md#frag-8b1e2845) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
@@ -71,7 +72,7 @@ lemma IsPeriodMatrix.exists_mul_smul_eq_of_fixesThetaZ {U Z : Matrix d d BPlus}
     ∃ ρ : Matrix d d Ainf,
       U * g • Z = c.E.val ^ h • (ρ * ((1, g) : FrobGal) • Q).map ainfToBPlus := by
 ```
-<sub>`frag:85c801dc` · L370–378 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`IsPeriodMatrix`](../PeriodMatrixBasis.lean/10-IsPeriodMatrix.md#frag-ec41f219), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`FixesThetaZ`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-762add4d), [`FrobGal`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-0bcca950)</sub>
+<sub>`frag:85c801dc` · L370–378 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`IsPeriodMatrix`](../PeriodMatrixBasis.lean/10-IsPeriodMatrix.md#frag-ec41f219), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`FixesThetaZ`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-762add4d) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +103,7 @@ TODO(agent): one line saying what this block is.
       (hρ.trans (mul_one U).symm) ((one_mul _).trans (congrArg ainfToBPlus hr.symm))
   exact ⟨(r : Ainf) ^ h • ρ, hact⟩
 ```
-<sub>`frag:dc7c8521` · L380–390 · uses [`associated_smul_E`](../PeriodMatrixBasis.lean/06-associated_E_mul_tau_mu-and-1-more.md#frag-f291ef93), [`FrobGal`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-0bcca950), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`mul_smul_mul_smul_eq_smul_map_of_mul_eq`](08-mul_smul_mul_smul_eq_smul_map_of_mul_eq.md#frag-4df0b71e)</sub>
+<sub>`frag:dc7c8521` · L380–390 · uses [`associated_smul_E`](../PeriodMatrixBasis.lean/06-associated_E_mul_tau_mu-and-1-more.md#frag-f291ef93), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`FrobGal`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-0bcca950), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`mul_smul_mul_smul_eq_smul_map_of_mul_eq`](08-mul_smul_mul_smul_eq_smul_map_of_mul_eq.md#frag-4df0b71e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

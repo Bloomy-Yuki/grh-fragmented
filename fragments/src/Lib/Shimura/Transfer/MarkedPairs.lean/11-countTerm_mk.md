@@ -37,6 +37,8 @@ content_hash: 27a0c949ebc3
 
 **Depends on:**
 - [`countTerm`, `heckeCosetFn`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-e6ec51c1) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`heckeAlgebra`](../../HeckeTower/HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsSignedFrame`, `toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-ad5764ff) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`eigenReflection`](../../HeckeTower/HeckeData.lean/17-eigenReflection.md#frag-f446773c) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`invAutInFrame`, `MarkedTriple`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-dc550b89) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
@@ -73,7 +75,7 @@ lemma countTerm_mk {ε : Prop} {μ : n} {w : E[X] → n → ℂ} :
         heckeCosetFn f (invAutInFrame y x) * w y.val.charpoly μ
       else 0 := by
 ```
-<sub>`frag:c513f16c` · L223–232 · uses [`countTerm`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-e6ec51c1), [`IsSignedFrame`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-ad5764ff), [`eigenReflection`](../../HeckeTower/HeckeData.lean/17-eigenReflection.md#frag-f446773c), [`heckeCosetFn`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-da297562), [`invAutInFrame`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-dc550b89)</sub>
+<sub>`frag:c513f16c` · L223–232 · uses [`countTerm`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-e6ec51c1), [`heckeAlgebra`](../../HeckeTower/HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsSignedFrame`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-ad5764ff), [`eigenReflection`](../../HeckeTower/HeckeData.lean/17-eigenReflection.md#frag-f446773c), [`heckeCosetFn`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-da297562), [`invAutInFrame`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-dc550b89)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +112,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Variety
 ```
-<sub>`frag:cf7f57c2` · L234–250 · uses [`toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9), [`MarkedTriple`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`invAutInFrame`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-dc550b89), [`heckeAlgebra.heckeCosetFn_conj`](09-heckeAlgebra.heckeCosetFn_conj.md#frag-11c61b94), [`countTerm`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-e6ec51c1), [`ratConj_eigenReflection`](02-ratConj_eigenReflection-and-1-more.md#frag-e39a8230), [`isSignedFrame_mul_iff`](02-ratConj_eigenReflection-and-1-more.md#frag-1600bd2a)</sub>
+<sub>`frag:cf7f57c2` · L234–250 · uses [`toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`MarkedTriple`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-e8735504), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`invAutInFrame`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-dc550b89), [`heckeAlgebra.heckeCosetFn_conj`](09-heckeAlgebra.heckeCosetFn_conj.md#frag-11c61b94), [`countTerm`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-e6ec51c1), [`ratConj_eigenReflection`](02-ratConj_eigenReflection-and-1-more.md#frag-e39a8230) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

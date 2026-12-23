@@ -38,6 +38,7 @@ content_hash: 9501a9713a91
 
 **Depends on:**
 - [`DividedLattice`](16-DividedLattice.md#frag-3ebcc43a)
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdLevel.reduceAt`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`_root_.New.DescentPair.genIdele`, `_root_.New.DescentPair.genIntAdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-d2d25b2f)
@@ -78,7 +79,7 @@ lemma DividedLattice.reduceAt_conj_eq_one (L : DividedLattice O) (j : stdLevel E
     ∃ h : L.point⁻¹ * j.val * L.point ∈ stdLevel E n, ∀ i : O.ChosenIndex,
       stdLevel.reduceAt (O.chosenPlace i) ⟨L.point⁻¹ * j.val * L.point, h⟩ = 1 := by
 ```
-<sub>`frag:2e7cd47e` · L343–352 · uses [`DividedLattice`](16-DividedLattice.md#frag-3ebcc43a), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`stdLevel.reduceAt`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f)</sub>
+<sub>`frag:2e7cd47e` · L343–352 · uses [`DividedLattice`](16-DividedLattice.md#frag-3ebcc43a), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`stdLevel.reduceAt`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -146,7 +147,7 @@ TODO(agent): one line saying what this block is.
     rw [← modulusResidue_reduction (O.levelModulus 1 _) (places_levelModulus_false.ge ⟨i, rfl⟩),
       reduction_levelModulus_eq_zero_iff.2 (by simpa using h_div_conj a b), map_zero]
 ```
-<sub>`frag:e642b99f` · L354–401 · uses [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`_root_.New.DescentPair.genIdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-d2d25b2f), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduction_levelModulus_eq_zero_iff`](11-reduction_levelModulus_eq_zero_iff.md#frag-8c2b5fb1), [`stdLevel.map_eq_one`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/07-stdLevel.map_apply-and-1-more.md#frag-e79fe9f6), [`_root_.New.DescentPair.genIntAdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-0146f2fd), [`inv_val_eq_conjTranspose`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-86297c24), [`star_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2) +7 more</sub>
+<sub>`frag:e642b99f` · L354–401 · uses [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`_root_.New.DescentPair.genIdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-d2d25b2f), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`reduction_levelModulus_eq_zero_iff`](11-reduction_levelModulus_eq_zero_iff.md#frag-8c2b5fb1), [`stdLevel.map_eq_one`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/07-stdLevel.map_apply-and-1-more.md#frag-e79fe9f6), [`_root_.New.DescentPair.genIntAdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-0146f2fd), [`inv_val_eq_conjTranspose`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-86297c24) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

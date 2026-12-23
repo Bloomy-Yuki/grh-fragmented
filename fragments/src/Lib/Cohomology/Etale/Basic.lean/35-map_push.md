@@ -36,7 +36,8 @@ content_hash: 2267e15535f9
 **Source:** [`src/Lib/Cohomology/Etale/Basic.lean` L874–874](../../../../../../src/Lib/Cohomology/Etale/Basic.lean#L874-L874) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
-- [`H.map`, `H.push`](03-H-and-9-more.md#frag-e6fcd0ac)
+- [`H.map`, `H.push`, `H`](03-H-and-9-more.md#frag-e6fcd0ac)
+- [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)
 
 **Used by:**
 - [`mapₗ`](36-mapl.md#frag-f1a4bac8)
@@ -59,7 +60,7 @@ content_hash: 2267e15535f9
 ```lean4
 lemma map_push : map G α n (push N β n x) = push M β n (map F α n x) := by simp [map, H.push]
 ```
-<sub>`frag:d89afde6` · L874–874 · uses [`H.map`](03-H-and-9-more.md#frag-e6fcd0ac), [`H.push`](03-H-and-9-more.md#frag-ff6e04ec)</sub>
+<sub>`frag:d89afde6` · L874–874 · uses [`H.map`](03-H-and-9-more.md#frag-e6fcd0ac), [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H.push`](03-H-and-9-more.md#frag-ff6e04ec), [`H`](03-H-and-9-more.md#frag-9f2eca1b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

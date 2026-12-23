@@ -36,7 +36,10 @@ content_hash: 77b4cde86f3c
 **Source:** [`src/New/Determinant/AuxiliaryForms/PathData.lean` L366–372](../../../../../../src/New/Determinant/AuxiliaryForms/PathData.lean#L366-L372) · **File overview:** [PathData.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`transposedChain`](22-transposedChain.md#frag-3664d12a)
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`pointTransposedLift`](21-pointTransposedLift.md#frag-6a81d46d)
 
 **Used by:**
@@ -61,7 +64,7 @@ lemma transposedChain_of_lt (hb : b < D.m) :
     transposedChain ϑ z b = pointTransposedLift ϑ z b ∘ₗ transposedChain ϑ z (b + 1) := by
   rw [transposedChain, ite_eq_left hb]
 ```
-<sub>`frag:ebb28dfe` · L366–368 · uses [`transposedChain`](22-transposedChain.md#frag-3664d12a), [`pointTransposedLift`](21-pointTransposedLift.md#frag-6a81d46d)</sub>
+<sub>`frag:ebb28dfe` · L366–368 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`transposedChain`](22-transposedChain.md#frag-3664d12a), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`pointTransposedLift`](21-pointTransposedLift.md#frag-6a81d46d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -83,7 +86,7 @@ TODO(agent): one line saying what this block is.
 lemma transposedChain_self : transposedChain ϑ z D.m = LinearMap.id := by
   rw [transposedChain, ite_eq_right (lt_irrefl _), dite_eq_left rfl]
 ```
-<sub>`frag:7df6a251` · L371–372 · uses [`transposedChain`](22-transposedChain.md#frag-3664d12a)</sub>
+<sub>`frag:7df6a251` · L371–372 · uses [`transposedChain`](22-transposedChain.md#frag-3664d12a), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

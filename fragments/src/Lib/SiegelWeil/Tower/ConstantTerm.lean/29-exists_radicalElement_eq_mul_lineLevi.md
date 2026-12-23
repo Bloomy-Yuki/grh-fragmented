@@ -39,6 +39,8 @@ content_hash: d3e5d980dc57
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`lineStabilizer`](23-splittingLine-and-1-more.md#frag-0be22865)
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`principalAdeleUnits`](../PrincipalIdeles.lean/02-principalAdeleUnits.md#frag-fae45d7a) · `src/Lib/SiegelWeil/Tower/PrincipalIdeles.lean`
 - [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -46,6 +48,9 @@ content_hash: d3e5d980dc57
 - [`lineLevi`](../LineTerms.lean/02-lineRadical-and-2-more.md#frag-d9c6f79f) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`mem_lineStabilizer_iff`](24-mem_lineStabilizer_iff.md#frag-b673f92c)
 - [`exists_eq_radicalElement_mul_levi`](../../../Weil/MixedModel/IsotropicSplitting.lean/46-exists_eq_radicalElement_mul_levi.md#frag-e67201ac) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`iCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-4e96bff2) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`adeleMatrix_ratEmbed`](../../../Adelic/Adeles/StrongApproximation.lean/03-adeleMatrix_ratEmbed.md#frag-52db25eb) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`map_J`, `conjTranspose_map_toAdele`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-43c04ff2) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
 - [`map_J_inv`](../../../Adelic/Unitary/GramMatrix.lean/05-map_J_inv.md#frag-20ee0a53) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
@@ -73,7 +78,7 @@ lemma exists_radicalElement_eq_mul_lineLevi {g : G E t'} (hg : g ∈ lineStabili
       ∃ (c : Matrix r Unit (𝔸 E)) (b : Matrix Unit Unit (𝔸 E)),
         X.radicalElement c b = g * lineLevi X (u, g₀) := by
 ```
-<sub>`frag:2c5518fd` · L532–537 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`lineStabilizer`](23-splittingLine-and-1-more.md#frag-0be22865), [`principalAdeleUnits`](../PrincipalIdeles.lean/02-principalAdeleUnits.md#frag-fae45d7a), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`lineLevi`](../LineTerms.lean/02-lineRadical-and-2-more.md#frag-d9c6f79f)</sub>
+<sub>`frag:2c5518fd` · L532–537 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`lineStabilizer`](23-splittingLine-and-1-more.md#frag-0be22865), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`principalAdeleUnits`](../PrincipalIdeles.lean/02-principalAdeleUnits.md#frag-fae45d7a), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +111,7 @@ TODO(agent): one line saying what this block is.
   refine ⟨_, ⟨ξ, rfl⟩, g₀⁻¹, inv_mem hg₀_rat, c, b, ?_⟩
   simp [lineLevi, ← Prod.inv_mk, h_eq]
 ```
-<sub>`frag:c064b58e` · L539–551 · uses [`mem_lineStabilizer_iff`](24-mem_lineStabilizer_iff.md#frag-b673f92c), [`exists_eq_radicalElement_mul_levi`](../../../Weil/MixedModel/IsotropicSplitting.lean/46-exists_eq_radicalElement_mul_levi.md#frag-e67201ac), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`adeleMatrix_ratEmbed`](../../../Adelic/Adeles/StrongApproximation.lean/03-adeleMatrix_ratEmbed.md#frag-52db25eb), [`map_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-43c04ff2), [`map_J_inv`](../../../Adelic/Unitary/GramMatrix.lean/05-map_J_inv.md#frag-20ee0a53), [`ratMap`](../../../Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef) +4 more</sub>
+<sub>`frag:c064b58e` · L539–551 · uses [`mem_lineStabilizer_iff`](24-mem_lineStabilizer_iff.md#frag-b673f92c), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`exists_eq_radicalElement_mul_levi`](../../../Weil/MixedModel/IsotropicSplitting.lean/46-exists_eq_radicalElement_mul_levi.md#frag-e67201ac), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`iCoord`](../../../Weil/MixedModel/IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-4e96bff2) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

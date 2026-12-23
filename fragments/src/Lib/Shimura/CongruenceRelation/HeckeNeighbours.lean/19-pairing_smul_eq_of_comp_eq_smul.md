@@ -39,6 +39,8 @@ content_hash: 138cbec625cc
 **Depends on:**
 - [`ThetaObject`, `groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`IsLinear`](../../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-2ba19d7d) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`pull`](../../../General/Geometry/LineBundles.lean/48-pull.md#frag-5bdba080) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`lineBundle`](../../ThetaModuli/ThetaFamilyRigidity.lean/06-lineBundle.md#frag-37052a5c) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`New.Variety.pairing_eq_of_fpqc_cover`](../../AbelianScheme/Pairings.lean/16-New.Variety.pairing_eq_of_fpqc_cover.md#frag-19854194) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
@@ -81,7 +83,7 @@ lemma pairing_smul_eq_of_comp_eq_smul
   refine pairing_eq_of_fpqc_cover (.id_horiz _) g (c • 𝟙 x.groupScheme) g j g' ?_ u v
   simp [hj, hg, hg', ← IsLinear.smul_comp, ← pairing_comp]
 ```
-<sub>`frag:15ae65f8` · L469–489 · uses [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`IsLinear`](../../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-2ba19d7d), [`pull`](../../../General/Geometry/LineBundles.lean/48-pull.md#frag-5bdba080), [`lineBundle`](../../ThetaModuli/ThetaFamilyRigidity.lean/06-lineBundle.md#frag-37052a5c), [`New.Variety.pairing_eq_of_fpqc_cover`](../../AbelianScheme/Pairings.lean/16-New.Variety.pairing_eq_of_fpqc_cover.md#frag-19854194), [`IsLinear.smul_comp`](../../AbelianScheme/Basic.lean/07-IsLinear.smul_comp.md#frag-56204551), [`pairing_comp`](../../AbelianScheme/Pairings.lean/07-pairing_comm-and-1-more.md#frag-3afa07bd)</sub>
+<sub>`frag:15ae65f8` · L469–489 · uses [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`IsLinear`](../../AbelianScheme/Basic.lean/06-IsAdditive-and-2-more.md#frag-2ba19d7d), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`pull`](../../../General/Geometry/LineBundles.lean/48-pull.md#frag-5bdba080), [`lineBundle`](../../ThetaModuli/ThetaFamilyRigidity.lean/06-lineBundle.md#frag-37052a5c), [`New.Variety.pairing_eq_of_fpqc_cover`](../../AbelianScheme/Pairings.lean/16-New.Variety.pairing_eq_of_fpqc_cover.md#frag-19854194) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

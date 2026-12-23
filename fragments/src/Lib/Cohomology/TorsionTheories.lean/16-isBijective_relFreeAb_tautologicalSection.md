@@ -40,6 +40,7 @@ content_hash: 81f6a730f19d
 - [`Comparison.IsBijective`](../Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`Comparison.restrict`](../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`elementsProj`](10-sectionLift-and-2-more.md#frag-ba599a0f)
+- [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`relFreeAb`](../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`map`](../Etale/RelativeChains.lean/15-map.md#frag-239ea9df) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 - [`tautologicalSection`](14-tautologicalSection.md#frag-2c8cbad4)
@@ -48,6 +49,7 @@ content_hash: 81f6a730f19d
 - [`freeAbMap`](../Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`freeAb.hom_ext`](../Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`hasUniversalPoints_elements`](15-hasUniversalPoints_elements.md#frag-5f37b608)
+- [`five_lemma`](../../General/Algebra/LongExactSequences.lean/19-five_lemma.md#frag-3888e9ce) · `src/Lib/General/Algebra/LongExactSequences.lean`
 
 **Used by:**
 - [`isFiniteLerayHirsch_of_integrate_params`](../../PadicComparison/Duality/LineIntegration.lean/29-isFiniteLerayHirsch_of_integrate_params.md#frag-60a7b414) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
@@ -74,7 +76,7 @@ lemma isBijective_relFreeAb_tautologicalSection (U : Subfunctor X) :
         tautologicalSection
         le_rfl) := by
 ```
-<sub>`frag:960423fe` · L414–423 · uses [`Comparison.IsBijective`](../Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048), [`Comparison.restrict`](../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`elementsProj`](10-sectionLift-and-2-more.md#frag-ba599a0f), [`relFreeAb`](../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`map`](../Etale/RelativeChains.lean/15-map.md#frag-239ea9df), [`tautologicalSection`](14-tautologicalSection.md#frag-2c8cbad4)</sub>
+<sub>`frag:960423fe` · L414–423 · uses [`Comparison.IsBijective`](../Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048), [`Comparison.restrict`](../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`elementsProj`](10-sectionLift-and-2-more.md#frag-ba599a0f), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`relFreeAb`](../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`map`](../Etale/RelativeChains.lean/15-map.md#frag-239ea9df), [`tautologicalSection`](14-tautologicalSection.md#frag-2c8cbad4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +109,7 @@ TODO(agent): one line saying what this block is.
       (hasUniversalPoints_elements.isBijective_subfunctor U)).mp
         hasUniversalPoints_elements.isBijective
 ```
-<sub>`frag:9ad2d5e6` · L425–437 · uses [`Comparison.restrict`](../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`elementsProj`](10-sectionLift-and-2-more.md#frag-ba599a0f), [`Comparison.pull_hom_contravariant`](../../General/Algebra/LongExactSequences.lean/22-Comparison.pull_hom_contravariant.md#frag-1259dd5a), [`relFreeAb.shortExact`](../Etale/RelativeChains.lean/02-relFreeAb.shortExact-and-2-more.md#frag-b2a037b4), [`freeAbMap`](../Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`tautologicalSection`](14-tautologicalSection.md#frag-2c8cbad4), [`map`](../Etale/RelativeChains.lean/15-map.md#frag-239ea9df), [`freeAb.hom_ext`](../Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e) +1 more</sub>
+<sub>`frag:9ad2d5e6` · L425–437 · uses [`Comparison.restrict`](../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`elementsProj`](10-sectionLift-and-2-more.md#frag-ba599a0f), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`Comparison.pull_hom_contravariant`](../../General/Algebra/LongExactSequences.lean/22-Comparison.pull_hom_contravariant.md#frag-1259dd5a), [`relFreeAb.shortExact`](../Etale/RelativeChains.lean/02-relFreeAb.shortExact-and-2-more.md#frag-b2a037b4), [`freeAbMap`](../Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`tautologicalSection`](14-tautologicalSection.md#frag-2c8cbad4), [`map`](../Etale/RelativeChains.lean/15-map.md#frag-239ea9df) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

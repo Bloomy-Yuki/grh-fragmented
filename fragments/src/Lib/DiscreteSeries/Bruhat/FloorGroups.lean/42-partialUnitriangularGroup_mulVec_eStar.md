@@ -37,8 +37,10 @@ content_hash: 48e0171a6bca
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean` L868–879](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean#L868-L879) · **File overview:** [FloorGroups.lean](README.md)
 
 **Depends on:**
+- [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) · `src/Lib/General/Groups/BesselGroups.lean`
-- [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`partialUnitriangularGroup_apply_eStar`](41-partialUnitriangularGroup_apply_eStar.md#frag-70613b21)
 
 **Used by:**
@@ -70,7 +72,7 @@ lemma partialUnitriangularGroup_mulVec_eStar (hs : s ∈ partialUnitriangularGro
 
 end New.Floors.FloorGroups
 ```
-<sub>`frag:67f27ecc` · L868–879 · uses [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`partialUnitriangularGroup_apply_eStar`](41-partialUnitriangularGroup_apply_eStar.md#frag-70613b21)</sub>
+<sub>`frag:67f27ecc` · L868–879 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`partialUnitriangularGroup_apply_eStar`](41-partialUnitriangularGroup_apply_eStar.md#frag-70613b21)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

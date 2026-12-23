@@ -39,10 +39,14 @@ content_hash: 5e1e2ba67e0b
 **Depends on:**
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`latticeBall`, `archCoords`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-0719ed8a) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`exists_forall_mul_mem_Ô`](../../../Adelic/Adeles/Basic.lean/53-exists_forall_mul_mem_O.md#frag-149567a6) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Space.coordMatrix`](../ShortIsotropicVectors.lean/02-Space.coordMatrix.md#frag-7f08aaad) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
 - [`vecAtPoint_move`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/12-vecAtPoint_move.md#frag-b4d3eff7) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`exists_tsum_thetaTerm_schrodingerOp_le`](10-exists_tsum_thetaTerm_schrodingerOp_le.md#frag-56c04f4a)
@@ -64,7 +68,7 @@ at the finite places and of norm ≤ Z at the infinite places. -/
 lemma _root_.New.Space.exists_smul_col_mem_latticeBall {q : Type} [Fintype q] (c : Matrix n q E) :
     ∃ (d : ℕ) (Z : ℝ), d ≠ 0 ∧ ∀ j : q, ((d : E) • c).col j ∈ (S.move g).latticeBall Z := by
 ```
-<sub>`frag:03d92f8e` · L201–206 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67)</sub>
+<sub>`frag:03d92f8e` · L201–206 · uses [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`latticeBall`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-0719ed8a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +99,7 @@ TODO(agent): one line saying what this block is.
   rw [h_entry]
   exact h_int (i, j)
 ```
-<sub>`frag:48adb66a` · L208–218 · uses [`exists_forall_mul_mem_Ô`](../../../Adelic/Adeles/Basic.lean/53-exists_forall_mul_mem_O.md#frag-149567a6), [`Space.coordMatrix`](../ShortIsotropicVectors.lean/02-Space.coordMatrix.md#frag-7f08aaad), [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`vecAtPoint_move`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/12-vecAtPoint_move.md#frag-b4d3eff7), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214)</sub>
+<sub>`frag:48adb66a` · L208–218 · uses [`exists_forall_mul_mem_Ô`](../../../Adelic/Adeles/Basic.lean/53-exists_forall_mul_mem_O.md#frag-149567a6), [`Space.coordMatrix`](../ShortIsotropicVectors.lean/02-Space.coordMatrix.md#frag-7f08aaad), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`move`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`vecAtPoint_move`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/12-vecAtPoint_move.md#frag-b4d3eff7), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`archCoords`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-7ff2699d) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

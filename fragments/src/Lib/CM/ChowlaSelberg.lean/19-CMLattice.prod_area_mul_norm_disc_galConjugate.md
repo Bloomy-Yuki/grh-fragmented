@@ -42,10 +42,12 @@ content_hash: 748fcfb4c3b3
 - [`QuadField.scaledIdeal`](../GoodReduction.lean/03-QuadField.scaledIdeal.md#frag-333f8d6b) · `src/Lib/CM/GoodReduction.lean`
 - [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20) · `src/Lib/CM/GoodReduction.lean`
 - [`galConjugate`](../ConjugateCurve.lean/15-galConjugate.md#frag-288d0a40) · `src/Lib/CM/ConjugateCurve.lean`
+- [`PeriodPair.area`](../Sigma/Basic.lean/03-PeriodPair.area-and-2-more.md#frag-2a588ca5) · `src/Lib/CM/Sigma/Basic.lean`
 - [`area_pos`](../Sigma/Basic.lean/04-area_pos.md#frag-e129ebc3) · `src/Lib/CM/Sigma/Basic.lean`
 - [`CMLattice.latticeModule_galConjugate_eq_mul`](15-CMLattice.latticeModule_galConjugate_eq_mul.md#frag-77556591)
 - [`QuadField.area_eq_of_eq_scaledIdeal`](../GoodReduction.lean/15-QuadField.area_eq_of_eq_scaledIdeal.md#frag-b3078424) · `src/Lib/CM/GoodReduction.lean`
 - [`galConjugate_a₁`](../ConjugateCurve.lean/16-galConjugate_a1.md#frag-57395dab) · `src/Lib/CM/ConjugateCurve.lean`
+- [`CMLattice.exists_latticeModule_eq_scaledIdeal`](../GoodReduction.lean/12-CMLattice.exists_latticeModule_eq_scaledIdeal.md#frag-d02ee383) · `src/Lib/CM/GoodReduction.lean`
 
 **Used by:**
 - [`CMLattice.chowla_selberg`](20-CMLattice.chowla_selberg.md#frag-dd2c77fa)
@@ -78,7 +80,7 @@ lemma CMLattice.prod_area_mul_norm_disc_galConjugate (σ : Gal(ℂ/QuadField d))
         ((D 𝒞).galConjugate σ).area * ‖((D 𝒞).galConjugate σ).a₁ ^ 4 - 64‖ ^ (6⁻¹ : ℝ) =
       ((C.galConjugate σ).area * ‖σ u‖ ^ 2) ^ classNumber (QuadField d) := by
 ```
-<sub>`frag:6adf6815` · L677–693 · uses [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField.scaledIdeal`](../GoodReduction.lean/03-QuadField.scaledIdeal.md#frag-333f8d6b), [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20), [`galConjugate`](../ConjugateCurve.lean/15-galConjugate.md#frag-288d0a40)</sub>
+<sub>`frag:6adf6815` · L677–693 · uses [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField.scaledIdeal`](../GoodReduction.lean/03-QuadField.scaledIdeal.md#frag-333f8d6b), [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20), [`galConjugate`](../ConjugateCurve.lean/15-galConjugate.md#frag-288d0a40), [`PeriodPair.area`](../Sigma/Basic.lean/03-PeriodPair.area-and-2-more.md#frag-2a588ca5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +130,7 @@ TODO(agent): one line saying what this block is.
         simp [classNumber]
     _ = ((A * ‖σ u‖ ^ 2) ^ classNumber (QuadField d)) ^ 6 := by ring
 ```
-<sub>`frag:f24f7256` · L695–724 · uses [`galConjugate`](../ConjugateCurve.lean/15-galConjugate.md#frag-288d0a40), [`area_pos`](../Sigma/Basic.lean/04-area_pos.md#frag-e129ebc3), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`QuadField.scaledIdeal`](../GoodReduction.lean/03-QuadField.scaledIdeal.md#frag-333f8d6b), [`CMLattice.latticeModule_galConjugate_eq_mul`](15-CMLattice.latticeModule_galConjugate_eq_mul.md#frag-77556591), [`QuadField.area_eq_of_eq_scaledIdeal`](../GoodReduction.lean/15-QuadField.area_eq_of_eq_scaledIdeal.md#frag-b3078424), [`galConjugate_a₁`](../ConjugateCurve.lean/16-galConjugate_a1.md#frag-57395dab)</sub>
+<sub>`frag:f24f7256` · L695–724 · uses [`galConjugate`](../ConjugateCurve.lean/15-galConjugate.md#frag-288d0a40), [`area_pos`](../Sigma/Basic.lean/04-area_pos.md#frag-e129ebc3), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`QuadField.scaledIdeal`](../GoodReduction.lean/03-QuadField.scaledIdeal.md#frag-333f8d6b), [`CMLattice.latticeModule_galConjugate_eq_mul`](15-CMLattice.latticeModule_galConjugate_eq_mul.md#frag-77556591), [`QuadField.area_eq_of_eq_scaledIdeal`](../GoodReduction.lean/15-QuadField.area_eq_of_eq_scaledIdeal.md#frag-b3078424), [`galConjugate_a₁`](../ConjugateCurve.lean/16-galConjugate_a1.md#frag-57395dab), [`CMLattice.exists_latticeModule_eq_scaledIdeal`](../GoodReduction.lean/12-CMLattice.exists_latticeModule_eq_scaledIdeal.md#frag-d02ee383) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

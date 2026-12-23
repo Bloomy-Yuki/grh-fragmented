@@ -37,6 +37,7 @@ content_hash: f878212220df
 
 **Depends on:**
 - [`IsStationary`](05-IsStationary.md#frag-08fc5029)
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`LowersFlag`, `InducesOn`](04-LowersFlag-and-1-more.md#frag-8ecf344a)
 - [`formAdjoint`](02-formAdjoint-and-1-more.md#frag-994a93c8)
 - [`_root_.New.HCParam.phase`](../SteepParameters.lean/03-_root_.New.HCParam.phase.md#frag-3183250d) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
@@ -68,7 +69,7 @@ lemma IsStationary.phase_eq (hP : IsStationary l k e e' d v i₀) {Y : Matrix n 
     {Y' : Matrix m m ℂ} {σ σ' : ℂ} (hY : LowersFlag d v Y σ) (hY' : InducesOn d v i₀ Y Y')
     (hYadj : LowersFlag d v (formAdjoint ε ε Y) σ') : l.phase k (Y, Y') = σ + conj σ' := by
 ```
-<sub>`frag:0c7e1222` · L491–499 · uses [`IsStationary`](05-IsStationary.md#frag-08fc5029), [`LowersFlag`](04-LowersFlag-and-1-more.md#frag-8ecf344a), [`InducesOn`](04-LowersFlag-and-1-more.md#frag-b5606ba1), [`formAdjoint`](02-formAdjoint-and-1-more.md#frag-994a93c8), [`_root_.New.HCParam.phase`](../SteepParameters.lean/03-_root_.New.HCParam.phase.md#frag-3183250d)</sub>
+<sub>`frag:0c7e1222` · L491–499 · uses [`IsStationary`](05-IsStationary.md#frag-08fc5029), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`LowersFlag`](04-LowersFlag-and-1-more.md#frag-8ecf344a), [`InducesOn`](04-LowersFlag-and-1-more.md#frag-b5606ba1), [`formAdjoint`](02-formAdjoint-and-1-more.md#frag-994a93c8), [`_root_.New.HCParam.phase`](../SteepParameters.lean/03-_root_.New.HCParam.phase.md#frag-3183250d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +99,7 @@ TODO(agent): one line saying what this block is.
   rw [HCParam.phase, h_split, hP.adjoint_weight_mul_eq, hσ, hσ']
   ring
 ```
-<sub>`frag:3eb09540` · L501–510 · uses [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`formAdjoint`](02-formAdjoint-and-1-more.md#frag-994a93c8), [`formAdjoint_intDiagonal`](06-formAdjoint_mul-and-8-more.md#frag-df9aea82), [`_root_.New.HCParam.phase`](../SteepParameters.lean/03-_root_.New.HCParam.phase.md#frag-3183250d)</sub>
+<sub>`frag:3eb09540` · L501–510 · uses [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`formAdjoint`](02-formAdjoint-and-1-more.md#frag-994a93c8), [`formAdjoint_intDiagonal`](06-formAdjoint_mul-and-8-more.md#frag-df9aea82), [`_root_.New.HCParam.phase`](../SteepParameters.lean/03-_root_.New.HCParam.phase.md#frag-3183250d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

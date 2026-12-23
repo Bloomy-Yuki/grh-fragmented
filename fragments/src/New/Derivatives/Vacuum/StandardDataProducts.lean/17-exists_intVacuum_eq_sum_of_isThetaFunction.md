@@ -38,9 +38,11 @@ content_hash: 09c052a0101f
 
 **Depends on:**
 - [`𝒮`, `ϱ`, `finVec`, `vacElem`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`IsThetaFunction`](../../../../Lib/Weil/Construction/ThetaDictionary.lean/22-IsThetaFunction.md#frag-5e89986a) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
-- [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`idealLattice`](../../../../Lib/Weil/Construction/ThetaDictionary.lean/08-idealLattice.md#frag-0d187586) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
 - [`entireTheta`](../../../../Lib/Weil/MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -84,7 +86,7 @@ lemma exists_intVacuum_eq_sum_of_isThetaFunction {b : ℕ} (hb : p.Coprime b) {F
       (∀ j : J, b • y j ∈ stdLattice (P.E s) n) ∧
       intVacuum V = ∑ j : J, a j • V.ϱ (finVec (y j)) F := by
 ```
-<sub>`frag:c30bf499` · L340–352 · uses [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`IsThetaFunction`](../../../../Lib/Weil/Construction/ThetaDictionary.lean/22-IsThetaFunction.md#frag-5e89986a), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`idealLattice`](../../../../Lib/Weil/Construction/ThetaDictionary.lean/08-idealLattice.md#frag-0d187586), [`entireTheta`](../../../../Lib/Weil/MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`embValRing`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a) +4 more</sub>
+<sub>`frag:c30bf499` · L340–352 · uses [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`IsThetaFunction`](../../../../Lib/Weil/Construction/ThetaDictionary.lean/22-IsThetaFunction.md#frag-5e89986a), [`idealLattice`](../../../../Lib/Weil/Construction/ThetaDictionary.lean/08-idealLattice.md#frag-0d187586), [`entireTheta`](../../../../Lib/Weil/MixedModel/RealTheta.lean/05-entireTheta.md#frag-a7516955) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +138,7 @@ TODO(agent): one line saying what this block is.
 
 end VacuumExpansion
 ```
-<sub>`frag:9563f0cf` · L354–385 · uses [`ne_zero_of_prime_coprime`](07-ne_zero_of_prime_coprime.md#frag-1d23eb5d), [`Space.exists_fourier_coefficients`](../../../../Lib/Weil/Construction/FourierInversion.lean/22-Space.exists_fourier_coefficients.md#frag-d74b0149), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`vacElem`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`finVec`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`finiteImage`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0), [`theta_rho`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/50-theta_rho-and-1-more.md#frag-e0459b52), [`θ`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) +8 more</sub>
+<sub>`frag:9563f0cf` · L354–385 · uses [`ne_zero_of_prime_coprime`](07-ne_zero_of_prime_coprime.md#frag-1d23eb5d), [`Space.exists_fourier_coefficients`](../../../../Lib/Weil/Construction/FourierInversion.lean/22-Space.exists_fourier_coefficients.md#frag-d74b0149), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`vacElem`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`finVec`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`finiteImage`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

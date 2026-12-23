@@ -71,7 +71,7 @@ lemma finite_setOf_toAdele_mem {K : Set (𝔸 E)} (hK : IsCompact K) :
     {x : E | toAdele x ∈ K}.Finite :=
   (isCovolOneLattice_ratAdeles (E := E)).finite_preimage (toAdele (E := E)).injective hK
 ```
-<sub>`frag:7626c85c` · L516–520 · uses [`𝔸`](../Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`toAdele`](../Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`isCovolOneLattice_ratAdeles`](22-isCovolOneLattice_ratAdeles-and-2-more.md#frag-658773e0)</sub>
+<sub>`frag:7626c85c` · L516–520 · uses [`𝔸`](../Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`toAdele`](../Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`isCovolOneLattice_ratAdeles`](22-isCovolOneLattice_ratAdeles-and-2-more.md#frag-658773e0), [`IsCovolOneLattice.finite_preimage`](24-IsCovolOneLattice.finite_preimage.md#frag-d1018d8e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

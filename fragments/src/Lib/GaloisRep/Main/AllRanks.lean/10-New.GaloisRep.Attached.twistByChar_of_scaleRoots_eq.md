@@ -49,7 +49,8 @@ content_hash: 681ddc73a83c
 - [`norm_eq_one_of_continuous`](../AttachedRepresentations.lean/10-norm_eq_one_of_continuous.md#frag-4dc13a9a) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 - [`charpoly_smul_coeff`](../../../General/LinearAlgebra/Eigenvalues.lean/27-charpoly_smul_coeff.md#frag-9d5b606a) · `src/Lib/General/LinearAlgebra/Eigenvalues.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.GaloisRep.exists_attached_mul_prod_X_sub_C`](11-New.GaloisRep.exists_attached_mul_prod_X_sub_C.md#frag-83e3c50a)
 <!-- /frag:links -->
 
 <a id="frag-2200cac7"></a>

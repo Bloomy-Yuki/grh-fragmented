@@ -37,6 +37,8 @@ content_hash: e5b9bb292428
 
 **Depends on:**
 - [`G`, `frameProducts`](03-M-and-9-more.md#frag-60ce0a29)
+- [`Filling`](02-Filling.md#frag-3ff070d0)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`ratToInf`](12-latticeBasis-and-9-more.md#frag-eca86254)
 - [`realM`, `basisScale`](04-reduction-and-4-more.md#frag-d33f8059)
@@ -67,7 +69,7 @@ lemma realFrameGram_ratToInf (γ : S.G E) (v : InfinitePlace E) :
   simp [frameGram, mul_apply, basisScale, ← ofReal_pow, splitGram, middleGram, Nat.Prime.ne_zero,
     forall_fin_succ', Matrix.one_apply, fieldEq]
 ```
-<sub>`frag:c85491e1` · L776–785 · uses [`G`](03-M-and-9-more.md#frag-60ce0a29), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`ratToInf`](12-latticeBasis-and-9-more.md#frag-eca86254), [`realM`](04-reduction-and-4-more.md#frag-d33f8059), [`frameProducts`](03-M-and-9-more.md#frag-be6bc851), [`basisScale`](04-reduction-and-4-more.md#frag-8deece9e)</sub>
+<sub>`frag:c85491e1` · L776–785 · uses [`G`](03-M-and-9-more.md#frag-60ce0a29), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`realFrameGram`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-854c6c48), [`ratToInf`](12-latticeBasis-and-9-more.md#frag-eca86254), [`realM`](04-reduction-and-4-more.md#frag-d33f8059), [`frameProducts`](03-M-and-9-more.md#frag-be6bc851), [`basisScale`](04-reduction-and-4-more.md#frag-8deece9e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

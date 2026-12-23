@@ -39,6 +39,7 @@ content_hash: d54d9ef45058
 **Depends on:**
 - [`PadicIntegerRing`, `DVR`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-0e44eed7) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`BoundsSelmer`](07-BoundsSelmer-and-1-more.md#frag-4c4055c1)
 - [`unionWithConj`, `pointChar`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-74498ee6) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
@@ -77,7 +78,7 @@ lemma divisibleLength_pointChar_le {O : Type} [CommRing O] [PadicIntegerRing O �
     T.divisibleLength J e (pointChar lam ζ hζ) ≤
       addVal O' (P.eval₂ e fun v : σ ↦ ζ v - 1) := by
 ```
-<sub>`frag:88941198` · L370–385 · uses [`PadicIntegerRing`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-0e44eed7), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`DVR`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-7c4b175a), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`BoundsSelmer`](07-BoundsSelmer-and-1-more.md#frag-4c4055c1), [`unionWithConj`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-74498ee6), [`classRelations`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-4f3d22bd), [`divisibleLength`](04-twistedSelmer-and-3-more.md#frag-67d57638) +1 more</sub>
+<sub>`frag:88941198` · L370–385 · uses [`PadicIntegerRing`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-0e44eed7), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DVR`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-7c4b175a), [`BoundsSelmer`](07-BoundsSelmer-and-1-more.md#frag-4c4055c1), [`unionWithConj`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-74498ee6), [`classRelations`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-4f3d22bd) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
   exact (length_selmerModule_divisibleQuot_le _ _ _ (NeZero.ne _)
     (h_level.trans_lt h_lt)).trans h_level
 ```
-<sub>`frag:379cbe37` · L387–393 · uses [`twistedSelmer`](04-twistedSelmer-and-3-more.md#frag-84240a23), [`pointChar`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-d0740b0a), [`coe_twistRep_pointChar`](10-coe_twistRep_pointChar.md#frag-94f36259), [`length_selmerModule_divisibleQuot_le`](03-length_selmerModule_divisibleQuot_le.md#frag-7594b0d6)</sub>
+<sub>`frag:379cbe37` · L387–393 · uses [`twistedSelmer`](04-twistedSelmer-and-3-more.md#frag-84240a23), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`pointChar`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-d0740b0a), [`coe_twistRep_pointChar`](10-coe_twistRep_pointChar.md#frag-94f36259), [`length_selmerModule_divisibleQuot_le`](03-length_selmerModule_divisibleQuot_le.md#frag-7594b0d6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

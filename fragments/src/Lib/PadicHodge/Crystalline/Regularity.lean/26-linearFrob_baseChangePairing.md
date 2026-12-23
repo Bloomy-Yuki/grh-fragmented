@@ -37,6 +37,8 @@ content_hash: 587f8f71e5f6
 
 **Depends on:**
 - [`IsPotentiallyCrystalline`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`IsWeilPair`](../Basic.lean/06-IsWeilPair.md#frag-2704684d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`OverGp`](../Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`baseChangePairing`](../Basic.lean/23-instance-LinearOrder-Ideal-OFlat-and-1-more.md#frag-5ba4620a) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`linearFrob`](../Basic.lean/12-jump-and-2-more.md#frag-070596fe) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`linearFrob_apply`](14-linearFrob_apply.md#frag-71c9419c)
@@ -70,7 +72,7 @@ lemma linearFrob_baseChangePairing (hρ' : IsPotentiallyCrystalline ρ') :
     (baseChangePairing B).compl₁₂ (linearFrob σ s m) (linearFrob ρ s m) =
       (baseChangePairing B).compr₂ (linearFrob ρ' s m) := by
 ```
-<sub>`frag:6ccc9c8a` · L651–661 · uses [`IsPotentiallyCrystalline`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`baseChangePairing`](../Basic.lean/23-instance-LinearOrder-Ideal-OFlat-and-1-more.md#frag-5ba4620a), [`linearFrob`](../Basic.lean/12-jump-and-2-more.md#frag-070596fe)</sub>
+<sub>`frag:6ccc9c8a` · L651–661 · uses [`IsPotentiallyCrystalline`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`IsWeilPair`](../Basic.lean/06-IsWeilPair.md#frag-2704684d), [`OverGp`](../Basic.lean/02-OverGp.md#frag-ff0646e8), [`baseChangePairing`](../Basic.lean/23-instance-LinearOrder-Ideal-OFlat-and-1-more.md#frag-5ba4620a), [`linearFrob`](../Basic.lean/12-jump-and-2-more.md#frag-070596fe)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ TODO(agent): one line saying what this block is.
     linearFrob_apply hρ' hs (baseChangePairing_mem_fixedPeriods B hB_equiv hx hy)]
   exact baseChangePairing_map B (hB_equiv s) x y (smul_mul' (ofAdd m, toGp s))
 ```
-<sub>`frag:93a146f6` · L663–669 · uses [`linearFrob_apply`](14-linearFrob_apply.md#frag-71c9419c), [`baseChangePairing_mem_fixedPeriods`](24-baseChangePairing_mem_fixedPeriods.md#frag-4944f7b5), [`baseChangePairing_map`](../Basic.lean/25-baseChangePairing_map.md#frag-812e9dbf)</sub>
+<sub>`frag:93a146f6` · L663–669 · uses [`IsPotentiallyCrystalline`](../Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`linearFrob_apply`](14-linearFrob_apply.md#frag-71c9419c), [`IsWeilPair`](../Basic.lean/06-IsWeilPair.md#frag-2704684d), [`OverGp`](../Basic.lean/02-OverGp.md#frag-ff0646e8), [`baseChangePairing_mem_fixedPeriods`](24-baseChangePairing_mem_fixedPeriods.md#frag-4944f7b5), [`baseChangePairing_map`](../Basic.lean/25-baseChangePairing_map.md#frag-812e9dbf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

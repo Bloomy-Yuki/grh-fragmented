@@ -39,13 +39,17 @@ content_hash: e23ffbaeefec
 - [`PointFunctor`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`prodValuationRing`](06-prodValuationRing-and-3-more.md#frag-1f8121d6)
 - [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04)
 - [`numerator`, `denominator`](08-denominator-and-1-more.md#frag-c691d6ed)
 
 **Used by:**
 - [`placeSpaceMap`](14-placeSpaceMap.md#frag-573fb4cd)
 - [`exists_algebraMap_residueField_comp_eq`](15-exists_algebraMap_residueField_comp_eq.md#frag-1ba118eb)
+- [`placeGraph`](16-placeGraph.md#frag-718cb161)
 - [`placeGraph_map`](17-placeGraph_map.md#frag-e290dc8c)
 - [`killingPlaces`](18-killingPlaces-and-1-more.md#frag-52a01d1e)
+- [`placeGraph_unique`](20-placeGraph_unique.md#frag-de07dc2e)
 - [`baseRingMap_mem_placeGraph`](26-baseRingMap_mem_placeGraph.md#frag-8576050a)
 - [`exists_isLocalHom_eq_projHom_comp`](27-exists_isLocalHom_eq_projHom_comp.md#frag-c79ca62f)
 - [`exists_valuationSubring_eq_finiteValueSubring`](29-exists_valuationSubring_eq_finiteValueSubring.md#frag-c50ae303)
@@ -84,7 +88,7 @@ def placeSpace : PointFunctor where
     ext ⟨⟨f⟩⟩
     rfl
 ```
-<sub>`frag:fabe6882` · L216–236 · uses [`PointFunctor`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`prodValuationRing`](06-prodValuationRing-and-3-more.md#frag-1f8121d6), [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`numerator`](08-denominator-and-1-more.md#frag-c691d6ed), [`denominator`](08-denominator-and-1-more.md#frag-a7bc9f5c)</sub>
+<sub>`frag:fabe6882` · L216–236 · uses [`PointFunctor`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`prodValuationRing`](06-prodValuationRing-and-3-more.md#frag-1f8121d6), [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04), [`numerator`](08-denominator-and-1-more.md#frag-c691d6ed), [`denominator`](08-denominator-and-1-more.md#frag-a7bc9f5c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

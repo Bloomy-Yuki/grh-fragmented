@@ -48,6 +48,8 @@ content_hash: fffbf7b3f894
 - [`map_id`](../../Etale/Basic.lean/33-map_id-and-2-more.md#frag-d4746a98) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
+- [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../../PointClass/ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`New.Variety.map_scaledGraph_baseChange_cross`](../../WoodsHole.lean/03-New.Variety.map_scaledGraph_baseChange_cross.md#frag-63ac566c) · `src/Lib/Cohomology/WoodsHole.lean`
 - [`hodgeTateMap_cup`](../../../PadicComparison/HodgeTate/Map.lean/28-hodgeTateMap_cup.md#frag-b79007e3) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 

@@ -38,14 +38,15 @@ content_hash: 7d8fd7a17639
 
 **Depends on:**
 - [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`FinPlace`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ResField`, `LocField`, `LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`LocField`, `LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`AutChar.baseChange`](../Basic.lean/06-AutChar.baseChange.md#frag-9990e820) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`locIdele`, `locFullIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`AutChar.HasWeight.exists_baseChange_finPart_locIdele`](03-AutChar.HasWeight.exists_baseChange_finPart_locIdele.md#frag-eebdda8d)
 - [`reduceAt`](../../../Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`divStar`](../Basic.lean/04-divStar.md#frag-514bfe12) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
-- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`coe_divStar`](../Basic.lean/05-coe_divStar-and-1-more.md#frag-cedb6ee1) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`star_singleAdele`](../../../Adelic/Adeles/Basic.lean/78-star_singleAdele.md#frag-abcfd64b) · `src/Lib/Adelic/Adeles/Basic.lean`
 
@@ -69,7 +70,7 @@ lemma AutChar.HasWeight.baseChange_finPart_locIdele (hμ : μ.HasWeight e ψ) (h
     (hψ : ψ (star w) = 1) {x : (LocField w)ˣ} (hx : v x.val = 1) :
     μ.baseChange.finPart (locIdele w x) = ψ w (IsLocalRing.residue (LocInt w) ⟨x, hx.le⟩) := by
 ```
-<sub>`frag:f624eb65` · L113–118 · uses [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`AutChar.baseChange`](../Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8)</sub>
+<sub>`frag:f624eb65` · L113–118 · uses [`AutChar.HasWeight`](../Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`AutChar.baseChange`](../Basic.lean/06-AutChar.baseChange.md#frag-9990e820), [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ TODO(agent): one line saying what this block is.
       star_singleAdele]
   rw [h_eq, h_comp]
 ```
-<sub>`frag:92fd25e7` · L120–126 · uses [`AutChar.HasWeight.exists_baseChange_finPart_locIdele`](03-AutChar.HasWeight.exists_baseChange_finPart_locIdele.md#frag-eebdda8d), [`reduceAt`](../../../Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1), [`divStar`](../Basic.lean/04-divStar.md#frag-514bfe12), [`locFullIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-1f95a2e4), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`coe_divStar`](../Basic.lean/05-coe_divStar-and-1-more.md#frag-cedb6ee1), [`star_singleAdele`](../../../Adelic/Adeles/Basic.lean/78-star_singleAdele.md#frag-abcfd64b)</sub>
+<sub>`frag:92fd25e7` · L120–126 · uses [`AutChar.HasWeight.exists_baseChange_finPart_locIdele`](03-AutChar.HasWeight.exists_baseChange_finPart_locIdele.md#frag-eebdda8d), [`reduceAt`](../../../Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`divStar`](../Basic.lean/04-divStar.md#frag-514bfe12), [`locFullIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-1f95a2e4), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`coe_divStar`](../Basic.lean/05-coe_divStar-and-1-more.md#frag-cedb6ee1) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

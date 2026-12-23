@@ -56,6 +56,7 @@ content_hash: a6b211fba656
 - [`New.GaloisRep.disjoint_iInf_primeCompl_iff`](09-New.GaloisRep.disjoint_iInf_primeCompl_iff.md#frag-58f9583a)
 - [`New.Variety.exists_model`](../../../Shimura/IntegralModel/TowerExistence.lean/13-New.Variety.exists_model.md#frag-4a348aab) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`nonempty_universalFamily`](../../../Shimura/ThetaModuli/UniversalFamily.lean/24-nonempty_universalFamily.md#frag-a40026e2) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
+- [`New.Variety.Model.exists_galois_rep`](../../../Shimura/Eigenspace.lean/12-New.Variety.Model.exists_galois_rep.md#frag-060a722a) · `src/Lib/Shimura/Eigenspace.lean`
 
 **Used by:**
 - [`New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding`](21-New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding.md#frag-ad418236)
@@ -130,7 +131,7 @@ TODO(agent): one line saying what this block is.
     exists_model (ThetaNull.nonempty_universalFamily hM_le hR).some h_neat hD_β hD_good ν.succ
   exact X.exists_galois_rep h_neat M iInf₂_le θ J hJ_nonneg hJ_occurs
 ```
-<sub>`frag:b6c14f63` · L554–570 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsSafe`](../../../Shimura/HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-86d1b7a2), [`New.GaloisRep.disjoint_iInf_primeCompl_iff`](09-New.GaloisRep.disjoint_iInf_primeCompl_iff.md#frag-58f9583a), [`IsGoodAt`](../../../Shimura/ThetaModuli/PELThetaTori.lean/08-IsGoodAt.md#frag-5b7f7773), [`New.Variety.exists_model`](../../../Shimura/IntegralModel/TowerExistence.lean/13-New.Variety.exists_model.md#frag-4a348aab), [`nonempty_universalFamily`](../../../Shimura/ThetaModuli/UniversalFamily.lean/24-nonempty_universalFamily.md#frag-a40026e2)</sub>
+<sub>`frag:b6c14f63` · L554–570 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsSafe`](../../../Shimura/HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-86d1b7a2), [`New.GaloisRep.disjoint_iInf_primeCompl_iff`](09-New.GaloisRep.disjoint_iInf_primeCompl_iff.md#frag-58f9583a), [`IsGoodAt`](../../../Shimura/ThetaModuli/PELThetaTori.lean/08-IsGoodAt.md#frag-5b7f7773), [`New.Variety.exists_model`](../../../Shimura/IntegralModel/TowerExistence.lean/13-New.Variety.exists_model.md#frag-4a348aab), [`nonempty_universalFamily`](../../../Shimura/ThetaModuli/UniversalFamily.lean/24-nonempty_universalFamily.md#frag-a40026e2), [`New.Variety.Model.exists_galois_rep`](../../../Shimura/Eigenspace.lean/12-New.Variety.Model.exists_galois_rep.md#frag-060a722a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

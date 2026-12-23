@@ -41,10 +41,12 @@ content_hash: 3b85746ea1f4
 - [`pdIdeal`](../../Descent/TestCategory.lean/02-pdIdeal.md#frag-84ed1747) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`IsCompleteTorsionFree.p_mem_pdIdeal`](03-IsCompleteTorsionFree.p_mem_pdIdeal.md#frag-8414b58d)
 - [`frobModPd`](02-frobModPd.md#frag-337b4f51)
+- [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`IsCompleteTorsionFree.monoidHom_lift_bijective`](05-IsCompleteTorsionFree.monoidHom_lift_bijective.md#frag-6a149e19)
 - [`wittVector_ringHom_ext_of_teichmuller`](../../../PadicHodge/PeriodRings/AxTheorem.lean/04-wittVector_ringHom_ext_of_teichmuller.md#frag-9986ff46) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](../../CrystallineFrobenius.lean/18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md#frag-923c4a1d) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 <!-- /frag:links -->
 
 <a id="frag-79bd89d5"></a>
@@ -114,7 +116,7 @@ TODO(agent): one line saying what this block is.
       h.monoidHom_lift_bijective.injective (by ext; simp [hg, hg'])
     exact wittVector_ringHom_ext_of_teichmuller fun x ↦ DFunLike.congr_fun h_teich x
 ```
-<sub>`frag:4201e260` · L136–166 · uses [`pdIdeal`](../../Descent/TestCategory.lean/02-pdIdeal.md#frag-84ed1747), [`IsCompleteTorsionFree.p_mem_pdIdeal`](03-IsCompleteTorsionFree.p_mem_pdIdeal.md#frag-8414b58d), [`frobModPd`](02-frobModPd.md#frag-337b4f51), [`pdQuotientMk`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-026bebcd), [`IsCompleteTorsionFree.monoidHom_lift_bijective`](05-IsCompleteTorsionFree.monoidHom_lift_bijective.md#frag-6a149e19), [`wittVector_ringHom_ext_of_teichmuller`](../../../PadicHodge/PeriodRings/AxTheorem.lean/04-wittVector_ringHom_ext_of_teichmuller.md#frag-9986ff46)</sub>
+<sub>`frag:4201e260` · L136–166 · uses [`pdIdeal`](../../Descent/TestCategory.lean/02-pdIdeal.md#frag-84ed1747), [`IsCompleteTorsionFree.p_mem_pdIdeal`](03-IsCompleteTorsionFree.p_mem_pdIdeal.md#frag-8414b58d), [`frobModPd`](02-frobModPd.md#frag-337b4f51), [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`pdQuotientMk`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-026bebcd), [`IsCompleteTorsionFree.monoidHom_lift_bijective`](05-IsCompleteTorsionFree.monoidHom_lift_bijective.md#frag-6a149e19), [`wittVector_ringHom_ext_of_teichmuller`](../../../PadicHodge/PeriodRings/AxTheorem.lean/04-wittVector_ringHom_ext_of_teichmuller.md#frag-9986ff46)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

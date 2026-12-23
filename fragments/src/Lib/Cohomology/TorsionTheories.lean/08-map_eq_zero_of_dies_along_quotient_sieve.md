@@ -39,10 +39,12 @@ content_hash: 4660e7dfa826
 **Depends on:**
 - [`reprBy`](../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsAcyclicAt`](../../General/Algebra/CohomologyBaseChange.lean/15-IsAcyclicAt-and-1-more.md#frag-d8b3a003) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
+- [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`Comparison.restrict`](../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`isBijective_reprBy_iff`](../Etale/BijectiveComparisons.lean/37-isBijective_reprBy_iff.md#frag-32a93106) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`freeAb.hom_ext`](../Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`homOfValue_app`](../Etale/BijectiveComparisons.lean/36-IsBijective.trans_iff-and-3-more.md#frag-e360cf25) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`homOfValue`](../Etale/BijectiveComparisons.lean/35-homOfValue.md#frag-1a727daf) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 
 **Used by:**
 - [`surjective_and_map_eq_zero_of_quotient_sieve`](09-surjective_and_map_eq_zero_of_quotient_sieve.md#frag-4ececc0a)
@@ -68,7 +70,7 @@ lemma map_eq_zero_of_dies_along_quotient_sieve {A : C'} {R : Subfunctor (reprBy 
     (h_dies : ∀ (d : C') (f : A ⟶ d), ⟨f⟩ ∈ R d → (φ ⋙ F).map f x = 0) :
     F.map q x = 0 := by
 ```
-<sub>`frag:7a385ebc` · L274–283 · uses [`reprBy`](../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`IsAcyclicAt`](../../General/Algebra/CohomologyBaseChange.lean/15-IsAcyclicAt-and-1-more.md#frag-d8b3a003)</sub>
+<sub>`frag:7a385ebc` · L274–283 · uses [`reprBy`](../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`IsAcyclicAt`](../../General/Algebra/CohomologyBaseChange.lean/15-IsAcyclicAt-and-1-more.md#frag-d8b3a003), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +100,7 @@ TODO(agent): one line saying what this block is.
     h_dies d _ (h_mem _ g.down (φ.map_preimage _).symm)
   simpa using h_zero
 ```
-<sub>`frag:fc8aa2e5` · L285–294 · uses [`Comparison.restrict`](../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`reprBy`](../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`isBijective_reprBy_iff`](../Etale/BijectiveComparisons.lean/37-isBijective_reprBy_iff.md#frag-32a93106), [`freeAb.hom_ext`](../Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e), [`homOfValue_app`](../Etale/BijectiveComparisons.lean/36-IsBijective.trans_iff-and-3-more.md#frag-e360cf25)</sub>
+<sub>`frag:fc8aa2e5` · L285–294 · uses [`Comparison.restrict`](../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`reprBy`](../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`isBijective_reprBy_iff`](../Etale/BijectiveComparisons.lean/37-isBijective_reprBy_iff.md#frag-32a93106), [`freeAb.hom_ext`](../Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e), [`homOfValue_app`](../Etale/BijectiveComparisons.lean/36-IsBijective.trans_iff-and-3-more.md#frag-e360cf25), [`homOfValue`](../Etale/BijectiveComparisons.lean/35-homOfValue.md#frag-1a727daf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

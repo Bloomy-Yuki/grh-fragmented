@@ -37,9 +37,13 @@ content_hash: 39275c7b6c2d
 **Source:** [`src/New/Spanning/Frames/FiniteDepth.lean` L155–172](../../../../../../src/New/Spanning/Frames/FiniteDepth.lean#L155-L172) · **File overview:** [FiniteDepth.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658) · `src/New/Spanning/Frames/Levels.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`stableProducts`, `depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-749643e9) · `src/New/Spanning/Frames/Levels.lean`
 - [`exists_stableProducts_eq_unit_mul_integers`](03-exists_stableProducts_eq_unit_mul_integers.md#frag-f98f6f8c)
 - [`stableProducts_subset`](04-stableProducts_subset.md#frag-f9ebc639)
@@ -67,7 +71,7 @@ theorem exists_ideal_depth_eq {a : Fin 𝔰.ϱ} (h_near : F.IsNear (a + 1) x) (y
     ∃ I : Ideal P.integers,
       (∀ t : P.integers, t ∈ I ↔ ↑t ∈ F.stableProducts a x y) ∧ F.depth a x y = I.cardQuot := by
 ```
-<sub>`frag:d262f607` · L155–161 · uses [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`stableProducts`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-749643e9), [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206)</sub>
+<sub>`frag:d262f607` · L155–161 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsNear`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-51541658), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`stableProducts`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-749643e9) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +101,7 @@ TODO(agent): one line saying what this block is.
     exact integers.subtype_injective.mem_set_image.symm
   · rw [depth, hc, volume_setOf_mul_mem, modulus_inv, inv_inv, hI_card]
 ```
-<sub>`frag:ac209348` · L163–172 · uses [`stableProducts`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-749643e9), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`exists_stableProducts_eq_unit_mul_integers`](03-exists_stableProducts_eq_unit_mul_integers.md#frag-f98f6f8c), [`stableProducts_subset`](04-stableProducts_subset.md#frag-f9ebc639), [`exists_ideal_cardQuot_eq`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/06-exists_ideal_cardQuot_eq.md#frag-ee58c4a8), [`depth`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-b53cd206), [`volume_setOf_mul_mem`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/05-volume_setOf_mul_mem.md#frag-14c923a9), [`modulus_inv`](../../../../Lib/General/Measure/QuadricDisintegration.lean/16-modulus_inv-and-3-more.md#frag-817ffb30)</sub>
+<sub>`frag:ac209348` · L163–172 · uses [`stableProducts`](../Levels.lean/05-IsShortFrom-and-7-more.md#frag-749643e9), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`exists_stableProducts_eq_unit_mul_integers`](03-exists_stableProducts_eq_unit_mul_integers.md#frag-f98f6f8c), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

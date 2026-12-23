@@ -37,6 +37,8 @@ content_hash: b9525d4a6923
 **Source:** [`src/New/UpperBound/Divisibility/ChainDatumExpansion.lean` L194–210](../../../../../../src/New/UpperBound/Divisibility/ChainDatumExpansion.lean#L194-L210) · **File overview:** [ChainDatumExpansion.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`GluingClasses`](08-GluingClasses.md#frag-6c58808c)
 - [`gluingTuple`](09-gluingTuple.md#frag-9d4b03a5)
 - [`supportedTranslations`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-092ab999) · `src/New/UpperBound/Objects/Columns.lean`
@@ -68,7 +70,7 @@ variable {D} in
 lemma gluingTuple_mem_supportedTranslations (y : D.GluingClasses) :
     gluingTuple y ∈ D.supportedTranslations D.N := by
 ```
-<sub>`frag:c293feee` · L194–198 · uses [`GluingClasses`](08-GluingClasses.md#frag-6c58808c), [`gluingTuple`](09-gluingTuple.md#frag-9d4b03a5), [`supportedTranslations`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-092ab999)</sub>
+<sub>`frag:c293feee` · L194–198 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GluingClasses`](08-GluingClasses.md#frag-6c58808c), [`gluingTuple`](09-gluingTuple.md#frag-9d4b03a5), [`supportedTranslations`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-092ab999)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ TODO(agent): one line saying what this block is.
   simp [h_single _ _ fun k' ↦ poleColumn_apply_eq_zero (y i) k' w hw_notMem,
     h_single _ _ fun k' ↦ poleRow_apply_eq_zero (y i) k' w hw_star]
 ```
-<sub>`frag:a4d17219` · L200–210 · uses [`piNPlaces`](../../Objects/Columns.lean/28-piNPlaces.md#frag-83b44058), [`isSplitLevel_piNPlaces`](../../Objects/Columns.lean/30-isSplitLevel_piNPlaces.md#frag-bd5febb1), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`Seesaw.poleColumn_apply_eq_zero`](../../Objects/Columns.lean/05-Seesaw.poleColumn_apply_eq_zero-and-1-more.md#frag-237bf03c), [`Seesaw.poleRow_apply_eq_zero`](../../Objects/Columns.lean/05-Seesaw.poleColumn_apply_eq_zero-and-1-more.md#frag-3d8a41b9)</sub>
+<sub>`frag:a4d17219` · L200–210 · uses [`piNPlaces`](../../Objects/Columns.lean/28-piNPlaces.md#frag-83b44058), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`isSplitLevel_piNPlaces`](../../Objects/Columns.lean/30-isSplitLevel_piNPlaces.md#frag-bd5febb1), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

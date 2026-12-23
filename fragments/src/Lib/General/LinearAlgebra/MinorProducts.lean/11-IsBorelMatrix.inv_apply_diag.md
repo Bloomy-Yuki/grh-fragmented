@@ -42,6 +42,8 @@ content_hash: a30c72692a5b
 **Used by:**
 - [`abs_det_lowerLiePart`](../../../DiscreteSeries/FlenstedJensen/FlagDensities.lean/08-abs_det_lowerLiePart.md#frag-074fe95d) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
 - [`IsBorelMatrix.exists_eq_diagonal_exp`](../../../DiscreteSeries/Holomorphic/HighestVectorExtension.lean/15-IsBorelMatrix.exists_eq_diagonal_exp.md#frag-6d46556a) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`circle_mean_of_isCircleFactorization`](../../../DiscreteSeries/Holomorphic/HighestVectorExtension.lean/28-circle_mean_of_isCircleFactorization.md#frag-ff2054a3) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`New.Rows.exists_unitary_mul_triangular_of_pos`](../../../DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean/05-New.Rows.exists_unitary_mul_triangular_of_pos.md#frag-d69e0831) · `src/Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean`
 <!-- /frag:links -->
 
 <a id="frag-f22bb881"></a>

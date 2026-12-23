@@ -36,6 +36,10 @@ content_hash: d02f5c59d9a0
 **Source:** [`src/New/UpperBound/Divisibility/MarkedPrimes.lean` L102–111](../../../../../../src/New/UpperBound/Divisibility/MarkedPrimes.lean#L102-L111) · **File overview:** [MarkedPrimes.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`heckeScalingExponent`, `placesInducing`](04-IsFullMark-and-4-more.md#frag-8010ccbd)
 - [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -66,7 +70,7 @@ lemma sum_heckeScalingExponent : ∑ l ∈ Λ,
 
 end MarkedDefs
 ```
-<sub>`frag:6ef94082` · L102–111 · uses [`heckeScalingExponent`](04-IsFullMark-and-4-more.md#frag-8010ccbd), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`placesInducing`](04-IsFullMark-and-4-more.md#frag-de668c79), [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8)</sub>
+<sub>`frag:6ef94082` · L102–111 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`heckeScalingExponent`](04-IsFullMark-and-4-more.md#frag-8010ccbd), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`placesInducing`](04-IsFullMark-and-4-more.md#frag-de668c79) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

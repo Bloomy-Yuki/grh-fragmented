@@ -38,14 +38,16 @@ content_hash: 7aa3cedc2685
 
 **Depends on:**
 - [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`, `compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`maxCompactU`, `weightMinors`, `haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
-- [`compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-64577e40) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`isKDominant_neg_compactForm_lowestKType`](09-isKDominant_neg_compactForm_lowestKType.md#frag-55dfb649)
 - [`IsHolOfWeight`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-cafff014) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`isHolOfWeight_weightMinors`](../../Holomorphic/HighestVectorExtension.lean/14-isHolOfWeight_weightMinors.md#frag-339ffdc3) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
 - [`weightMinors_unitary_inv`](../../FlenstedJensen/PsiKTypes.lean/02-weightMinors_unitary_inv.md#frag-3bd33fb4) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`weightMinors_neg`](../../../General/LinearAlgebra/MinorProducts.lean/03-weightMinors_neg.md#frag-f7d5525f) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
+- [`IsHolOfWeight.integral_mul_conj_weightMinors`](../../Holomorphic/HighestVectorExtension.lean/30-IsHolOfWeight.integral_mul_conj_weightMinors.md#frag-005791af) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`IsHolOfWeight.continuous`](../../Holomorphic/HighestVectorExtension.lean/12-IsHolOfWeight.continuous.md#frag-56b45fe6) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
 
 **Used by:**
 - [`kTypeNormSq_mul_kTypeChar_eq_integral`](12-kTypeNormSq_mul_kTypeChar_eq_integral.md#frag-b6313843)
@@ -71,7 +73,7 @@ lemma integral_weightMinors_inv_mul_mul_weightMinors (hg : l.HasGap h) (a : Matr
           weightMinors l.compactForm.lowestKType (u : Matrix n n ℂ) ∂haarK 1 =
       l.compactForm.lowestKType.kTypeNormSq * weightMinors l.compactForm.lowestKType a := by
 ```
-<sub>`frag:9e7d01f9` · L291–300 · uses [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-64577e40), [`haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736)</sub>
+<sub>`frag:9e7d01f9` · L291–300 · uses [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`maxCompactU`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-64577e40), [`haarK`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ TODO(agent): one line saying what this block is.
     GeneralLinearGroup.det_ne_zero, Matrix.mul_inv_rev] using
     h_hol.integral_mul_conj_weightMinors hg.injective dom h_hol.continuous
 ```
-<sub>`frag:2ed8518b` · L302–309 · uses [`isKDominant_neg_compactForm_lowestKType`](09-isKDominant_neg_compactForm_lowestKType.md#frag-55dfb649), [`IsHolOfWeight`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-cafff014), [`compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-64577e40), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`isHolOfWeight_weightMinors`](../../Holomorphic/HighestVectorExtension.lean/14-isHolOfWeight_weightMinors.md#frag-339ffdc3), [`weightMinors_unitary_inv`](../../FlenstedJensen/PsiKTypes.lean/02-weightMinors_unitary_inv.md#frag-3bd33fb4), [`weightMinors_neg`](../../../General/LinearAlgebra/MinorProducts.lean/03-weightMinors_neg.md#frag-f7d5525f)</sub>
+<sub>`frag:2ed8518b` · L302–309 · uses [`isKDominant_neg_compactForm_lowestKType`](09-isKDominant_neg_compactForm_lowestKType.md#frag-55dfb649), [`IsHolOfWeight`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-cafff014), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-64577e40), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`isHolOfWeight_weightMinors`](../../Holomorphic/HighestVectorExtension.lean/14-isHolOfWeight_weightMinors.md#frag-339ffdc3), [`weightMinors_unitary_inv`](../../FlenstedJensen/PsiKTypes.lean/02-weightMinors_unitary_inv.md#frag-3bd33fb4) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

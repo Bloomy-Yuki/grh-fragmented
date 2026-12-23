@@ -38,6 +38,8 @@ content_hash: d1667d42af67
 
 **Depends on:**
 - [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`linkCorank`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-c33559b8) · `src/New/Spanning/RemainingTerms/Data.lean`
 - [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) · `src/New/Spanning/Bessel/Basic.lean`
@@ -68,7 +70,7 @@ lemma HasCellRank.finrank_link_inf_eq_add_two {γ γ' : S.G E} {j : Fin (𝔰.ϱ
     (h_cell : S.HasCellRank j γ) (h_top : 𝔰.ϱ < j) (h_corank : S.linkCorank γ γ' = 0) :
     finrank E ↥(link γ ⊓ link γ') = finrank E (commonLink γ γ') + 2 := by
 ```
-<sub>`frag:38dc90d0` · L522–527 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`linkCorank`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-c33559b8), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`commonLink`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9)</sub>
+<sub>`frag:38dc90d0` · L522–527 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`linkCorank`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-c33559b8), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`commonLink`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +98,7 @@ TODO(agent): one line saying what this block is.
   rw [linkCorank] at h_corank
   omega
 ```
-<sub>`frag:0894c512` · L529–536 · uses [`linkedX₀`](../../Unfolding/TermStructure.lean/03-frameSum-and-4-more.md#frag-a20f76b9), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`HasCellRank.finrank_linkedX₀_add_sub`](../../Unfolding/TermStructure.lean/32-HasCellRank.finrank_linkedX0_add_sub.md#frag-2638bc86), [`commonLink`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9), [`commonLink_le_linkedX₀_inf`](../../Unfolding/TermStructure.lean/21-commonLink_self-and-1-more.md#frag-38f14eb5), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`HasCellRank.finrank_link_inf_le`](14-HasCellRank.finrank_link_inf_le.md#frag-dc43401f), [`linkCorank`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-c33559b8)</sub>
+<sub>`frag:0894c512` · L529–536 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`linkedX₀`](../../Unfolding/TermStructure.lean/03-frameSum-and-4-more.md#frag-a20f76b9), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`HasCellRank.finrank_linkedX₀_add_sub`](../../Unfolding/TermStructure.lean/32-HasCellRank.finrank_linkedX0_add_sub.md#frag-2638bc86), [`commonLink`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-386c0ca9), [`commonLink_le_linkedX₀_inf`](../../Unfolding/TermStructure.lean/21-commonLink_self-and-1-more.md#frag-38f14eb5), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`HasCellRank.finrank_link_inf_le`](14-HasCellRank.finrank_link_inf_le.md#frag-dc43401f) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

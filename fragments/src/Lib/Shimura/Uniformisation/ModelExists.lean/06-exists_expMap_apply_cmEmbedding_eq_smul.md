@@ -38,7 +38,9 @@ content_hash: accdd965ffd8
 
 **Depends on:**
 - [`Uniformisation`](../HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
-- [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`groupScheme`, `ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`abelianDim`](../AdelicFrames.lean/05-abelianDim.md#frag-30740bc4) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`cmEmbedding`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-a447bf97) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
@@ -70,7 +72,7 @@ lemma exists_expMap_apply_cmEmbedding_eq_smul
       ∀ (c : 𝓞 E) (z : Fin (abelianDim E D.Index) → ℂ),
         u.expMap (G (cmEmbedding c) z) = c • u.expMap z := by
 ```
-<sub>`frag:12bfea4a` · L258–269 · uses [`Uniformisation`](../HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`abelianDim`](../AdelicFrames.lean/05-abelianDim.md#frag-30740bc4), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`cmEmbedding`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-a447bf97)</sub>
+<sub>`frag:12bfea4a` · L258–269 · uses [`Uniformisation`](../HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`abelianDim`](../AdelicFrames.lean/05-abelianDim.md#frag-30740bc4), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`cmEmbedding`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-a447bf97)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +109,7 @@ TODO(agent): one line saying what this block is.
   -- `d.constr` sends to `F i`; with plain `sum_smul` the coefficients become products `↑r * d i`
   simp [← hd, hF, ↓sum_smul, -zsmul_eq_mul, ↓map_sum]
 ```
-<sub>`frag:48fbb760` · L271–287 · uses [`abelianDim`](../AdelicFrames.lean/05-abelianDim.md#frag-30740bc4), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`atGeneric_eq`](../HolomorphicFamilies.lean/07-atGeneric_eq.md#frag-f52da819)</sub>
+<sub>`frag:48fbb760` · L271–287 · uses [`abelianDim`](../AdelicFrames.lean/05-abelianDim.md#frag-30740bc4), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`atGeneric_eq`](../HolomorphicFamilies.lean/07-atGeneric_eq.md#frag-f52da819)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

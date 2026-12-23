@@ -38,15 +38,17 @@ content_hash: fa879eb30658
 **Depends on:**
 - [`IsSaturating`](23-IsSaturating.md#frag-782e735a)
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`IsSaturating.mul_of_mem`](24-IsSaturating.inv_mul_mem-and-9-more.md#frag-20b0c26c)
 - [`mem_intGL`](../../../General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`isValuationPair_Ô`](../../../Adelic/Adeles/IdeleModulus.lean/10-isValuationPair_O.md#frag-22134edc) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 
 **Used by:**
+- [`IsSaturating.v_det_eq_prod`](30-IsSaturating.v_det_eq_prod.md#frag-94c671ab)
 - [`IsSaturating.exists_isSaturating`](31-IsSaturating.exists_isSaturating.md#frag-d87f4cdf)
+- [`glMultiplier_mul_of_mem`](37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-d90ec73e)
 - [`glMultiplier_inv`](40-glMultiplier_inv.md#frag-0304390b)
 - [`glMultiplier_transposeGL`](41-glMultiplier_transposeGL-and-1-more.md#frag-365b9343)
 - [`glMultiplier_map_star`](42-glMultiplier_map_star.md#frag-0344d130)
@@ -69,7 +71,7 @@ lemma IsSaturating.mul_of_mem_intGL (h : IsSaturating (Ô E).matrix b u) (hk : k
     (hk' : k' ∈ intGL ι (Ô E)) : IsSaturating (Ô E).matrix (k * b * k') (k'⁻¹ * u) :=
   h.mul_of_mem (mem_intGL.1 hk).1 (mem_intGL.1 hk).2 (mem_intGL.1 hk').1 (mem_intGL.1 hk').2
 ```
-<sub>`frag:c4081a2e` · L612–616 · uses [`IsSaturating`](23-IsSaturating.md#frag-782e735a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`IsSaturating.mul_of_mem`](24-IsSaturating.inv_mul_mem-and-9-more.md#frag-20b0c26c), [`mem_intGL`](../../../General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4)</sub>
+<sub>`frag:c4081a2e` · L612–616 · uses [`IsSaturating`](23-IsSaturating.md#frag-782e735a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`IsSaturating.mul_of_mem`](24-IsSaturating.inv_mul_mem-and-9-more.md#frag-20b0c26c), [`mem_intGL`](../../../General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

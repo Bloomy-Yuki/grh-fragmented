@@ -36,9 +36,11 @@ content_hash: 48680b484029
 **Source:** [`src/New/UpperBound/Objects/Columns.lean` L122–131](../../../../../../src/New/UpperBound/Objects/Columns.lean#L122-L131) · **File overview:** [Columns.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.heisenbergFinPart`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/05-schurCoeffPoly-and-1-more.md#frag-f2c0cb83) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 - [`Seesaw.poleColumn`, `Seesaw.poleRow`](04-Seesaw.poleColumn-and-1-more.md#frag-5def1ecb)
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 
 **Used by:**
 - [`vacuumProjFinPart_gluedDoubleLiftDatum`](../../Divisibility/ChainDatumExpansion.lean/05-vacuumProjFinPart_gluedDoubleLiftDatum.md#frag-eee71051) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
@@ -69,7 +71,7 @@ def Seesaw.doubleLiftGluing : Module.End ℂ
   ∑ y : n' → P → ZMod N,
     TensorProduct.map (heisenbergFinPart _ (poleColumn n y)) (heisenbergFinPart _ (poleRow m y))
 ```
-<sub>`frag:8542a171` · L122–131 · uses [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Space.heisenbergFinPart`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/05-schurCoeffPoly-and-1-more.md#frag-f2c0cb83), [`Seesaw.poleColumn`](04-Seesaw.poleColumn-and-1-more.md#frag-5def1ecb), [`Seesaw.poleRow`](04-Seesaw.poleColumn-and-1-more.md#frag-36d675ae)</sub>
+<sub>`frag:8542a171` · L122–131 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Space.heisenbergFinPart`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/05-schurCoeffPoly-and-1-more.md#frag-f2c0cb83), [`Seesaw.poleColumn`](04-Seesaw.poleColumn-and-1-more.md#frag-5def1ecb), [`Seesaw.poleRow`](04-Seesaw.poleColumn-and-1-more.md#frag-36d675ae), [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

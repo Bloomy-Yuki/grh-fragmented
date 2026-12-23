@@ -37,33 +37,50 @@ content_hash: 38f77e9253ff
 
 **Depends on:**
 - [`IsAdapted`](../IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝔸`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`MixedModel`](../FockSections.lean/02-MixedModel.md#frag-14b49c51) · `src/Lib/Weil/MixedModel/FockSections.lean`
 - [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`IsAdapted.exists_apply_zero_omega_integrated_eq`](../RealTheta.lean/18-IsAdapted.exists_apply_zero_omega_integrated_eq.md#frag-3153ab01) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`isMixedLaw_slice`](../ZeroTerm.lean/07-slice_zero-and-5-more.md#frag-5ade4038) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`realMatrix`](../RealTheta.lean/10-realMatrix.md#frag-03b5c7a0) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`lAdelic`, `kAdelic`, `iAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`realHeisenbergOp`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-3aeb96c5) · `src/Lib/Weil/Fock/Basic.lean`
 - [`lCoord`, `iCoord`, `kCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`eq_of_integrated_zeroTerm_eq`](05-eq_of_integrated_zeroTerm_eq.md#frag-3adf951e)
 - [`realVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-6bd055e9) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`sum_frame_mul_coord_eq_one`](../IsotropicSplitting.lean/29-sum_frame_mul_coord_eq_one.md#frag-4b92c539) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`realVec_realMatrix_mulVec`](../RealTheta.lean/12-realVec_realMatrix_mulVec.md#frag-f2af15ad) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`stdAddChar`](../../../Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
-- [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef) · `src/Lib/Weil/Fock/Basic.lean`
 - [`adelicHeisenberg`](../../Construction/WeilData.lean/08-adelicHeisenberg.md#frag-1af19378) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`adelicSum`](../../Construction/AdelicRepresentation.lean/04-adelicSum.md#frag-6dd420eb) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`integrated_realHeisenbergOp`](../../Construction/VacuumProjections.lean/06-integrated_realHeisenbergOp.md#frag-8ee6f6b6) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`star_mulVec_dotProduct`](../../../Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d) · `src/Lib/Base.lean`
-- [`isMixedLaw_slice`](../ZeroTerm.lean/07-slice_zero-and-5-more.md#frag-5ade4038) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`IsAdapted.omega_projReal_of_isMixedLaw`](../RealTheta.lean/17-IsAdapted.omega_projReal_of_isMixedLaw.md#frag-e28f182c) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 
 **Used by:**
+- [`exists_fockMoment_lineTermReal_le`](../../../SiegelWeil/Tower/RealConeIntegral.lean/07-exists_fockMoment_lineTermReal_le.md#frag-f0230253) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
 - [`continuous_coneIntegrand`](../../../SiegelWeil/Tower/RealConeIntegral.lean/10-continuous_coneIntegrand.md#frag-faa12318) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
 - [`framePoint`](../../../SiegelWeil/Tower/TestVector.lean/05-framePoint.md#frag-079e6685) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`framePoint_eq_mulVec`](../../../SiegelWeil/Tower/TestVector.lean/06-framePoint_eq_mulVec.md#frag-4439b392) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
 - [`exists_framePoint_eq_of_posProj_eq`](../../../SiegelWeil/Tower/TestVector.lean/12-exists_framePoint_eq_of_posProj_eq.md#frag-8ef55360) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
 - [`slice_realHeisenbergOp_vacElem_apply`](../../../SiegelWeil/Tower/TestVector.lean/13-slice_realHeisenbergOp_vacElem_apply.md#frag-aa52fe28) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
 - [`slice_polyVector_apply`](../../../SiegelWeil/Tower/TestVector.lean/15-slice_polyVector_apply.md#frag-02059018) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
 - [`zeroTerm_integrated`](07-zeroTerm_integrated.md#frag-b6afc2a0)
 - [`slice_integrated`](08-slice_integrated.md#frag-280ad750)
+- [`lineTermReal`](10-lineTermReal.md#frag-25f5f9b8)
+- [`New.Exchange.realSlice`](11-New.Exchange.realSlice.md#frag-eb97021e)
+- [`ReadsAt.homSlice_localDatum`](26-ReadsAt.homSlice_localDatum.md#frag-1428af14)
+- [`realTargetZeroTerm`](../TargetZeroTerm.lean/05-realTargetZeroTerm.md#frag-fd7c7559) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
+- [`exists_realTargetZeroTerm_eq`](../TargetZeroTerm.lean/08-exists_realTargetZeroTerm_eq.md#frag-003fd976) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
+- [`realSlice_eq_slice_conePoint`](../../../../New/Determinant/Exchange/ConeImage.lean/09-realSlice_eq_slice_conePoint.md#frag-036f4a9c) · `src/New/Determinant/Exchange/ConeImage.lean`
+- [`exists_slice_eq_smul_realPairWeil`](../../../../New/Determinant/Exchange/ConeImage.lean/15-exists_slice_eq_smul_realPairWeil.md#frag-d7ae34a2) · `src/New/Determinant/Exchange/ConeImage.lean`
+- [`exists_isSchwartzVector_realSlice_eq`](../../../../New/Determinant/Exchange/RealVectors.lean/02-exists_isSchwartzVector_realSlice_eq.md#frag-6ef51237) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`realSlice_eq_slice_placeMatrices_symm`](../../../../New/Determinant/Exchange/RealVectors.lean/13-realSlice_eq_slice_placeMatrices_symm.md#frag-81eb72d2) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`exists_isSchwartzVector_exchangeSection`](../../../../New/Determinant/Exchange/RealVectors.lean/17-exists_isSchwartzVector_exchangeSection.md#frag-53ce74ec) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`realSlice_zero_congr`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/09-realSlice_zero_congr.md#frag-d61c21f8) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 <!-- /frag:links -->
 
 <a id="frag-3ea8a5b3"></a>
@@ -121,7 +138,7 @@ noncomputable def _root_.New.Space.Splitting.IsAdapted.mixedModel (h : D.IsAdapt
     simpa [← hT, ↓ integrated_realHeisenbergOp, ↓ realVec_realMatrix_mulVec, ↓ Splitting.slice]
       using h.omega_projReal_of_isMixedLaw isMixedLaw_slice _
 ```
-<sub>`frag:3ea8a5b3` · L116–160 · uses [`IsAdapted`](../IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`MixedModel`](../FockSections.lean/02-MixedModel.md#frag-14b49c51), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`IsAdapted.exists_apply_zero_omega_integrated_eq`](../RealTheta.lean/18-IsAdapted.exists_apply_zero_omega_integrated_eq.md#frag-3153ab01), [`lAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0), [`kAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`iAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`realHeisenbergOp`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-3aeb96c5) +15 more</sub>
+<sub>`frag:3ea8a5b3` · L116–160 · uses [`IsAdapted`](../IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`MixedModel`](../FockSections.lean/02-MixedModel.md#frag-14b49c51), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`IsAdapted.exists_apply_zero_omega_integrated_eq`](../RealTheta.lean/18-IsAdapted.exists_apply_zero_omega_integrated_eq.md#frag-3153ab01), [`isMixedLaw_slice`](../ZeroTerm.lean/07-slice_zero-and-5-more.md#frag-5ade4038) +20 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

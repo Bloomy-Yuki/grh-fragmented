@@ -38,6 +38,8 @@ content_hash: 20653839adc0
 
 **Depends on:**
 - [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Translations`, `restrictedChain`, `chainCombination`, `translateDatum`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66) · `src/New/UpperBound/Objects/Columns.lean`
 - [`IsChainDatum`, `admissibleTranslations`, `supportedTranslations`, `gluedTensor`, `plainTensor`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-ec824cd1) · `src/New/UpperBound/Objects/Columns.lean`
 - [`IsWeakChainDatum`](../../Objects/Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76) · `src/New/UpperBound/Objects/Columns.lean`
@@ -52,6 +54,7 @@ content_hash: 20653839adc0
 - [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`IsChainDatum.gluedTensor_eq_sum_translates`](21-IsChainDatum.gluedTensor_eq_sum_translates.md#frag-e2ae0f59)
 - [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd) · `src/New/Reduction/Data/Magnitudes.lean`
+- [`bind`](../../Seesaw/AdmissibleCombinations.lean/26-bind.md#frag-f6a8ac64) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`isAdmissibleCombination_sum_ungluedVacuum`](18-isAdmissibleCombination_sum_ungluedVacuum.md#frag-935cb310)
 - [`plainTensor_eq_sum_ungluedVacuum`](15-plainTensor_eq_sum_ungluedVacuum.md#frag-b459e942)
 - [`isJointlyInvariant_of_plainTensor`](19-isJointlyInvariant_of_plainTensor.md#frag-06541ce4)
@@ -62,6 +65,7 @@ content_hash: 20653839adc0
 
 **Used by:**
 - [`IsChainDatum.gaugeLe_compositeLift_of_isFullMark`](../LocalDivisibility.lean/13-IsChainDatum.gaugeLe_compositeLift_of_isFullMark.md#frag-b1f5d8ab) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`exists_colengthDvd_gaugeLe_compositeLift`](../LocalDivisibility.lean/14-exists_colengthDvd_gaugeLe_compositeLift.md#frag-a7e06bf3) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
 - [`weylNormSq_compositeLift_le`](../../Size/ArchimedeanSize.lean/15-weylNormSq_compositeLift_le.md#frag-86bf4644) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 <!-- /frag:links -->
 
@@ -84,7 +88,7 @@ lemma IsChainDatum.exists_isWeakChainDatum_compositeLift_eq {ϑ : D.Twist}
     ∃ Ψ' : D.Translations →₀ ℂ, IsWeakChainDatum ϑ Ψ' ∧
       ∀ φ : D.SourceForm, compositeLift ϑ Ψ φ = restrictedChain ϑ Ψ' φ := by
 ```
-<sub>`frag:22a259b6` · L384–392 · uses [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`IsChainDatum`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-ec824cd1), [`IsWeakChainDatum`](../../Objects/Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`compositeLift`](../../Objects/Columns.lean/52-chainOfTensor-and-1-more.md#frag-80b3181a), [`restrictedChain`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-e57b764e)</sub>
+<sub>`frag:22a259b6` · L384–392 · uses [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`IsChainDatum`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-ec824cd1), [`IsWeakChainDatum`](../../Objects/Columns.lean/53-IsWeakChainDatum.md#frag-04ebfc76), [`SourceForm`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`compositeLift`](../../Objects/Columns.lean/52-chainOfTensor-and-1-more.md#frag-80b3181a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +131,7 @@ TODO(agent): one line saying what this block is.
   rw [compositeLift, h_eq, h_chain]
   exact restrictToYOfEq_apply _ fun j ↦ chainCombination ϑ Ψ' D.translateDatum j φ
 ```
-<sub>`frag:2d55b6f4` · L394–416 · uses [`New.Seesaw.IsAdmissibleCombination`](../../Seesaw/AdmissibleCombinations.lean/23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`GluingClasses`](08-GluingClasses.md#frag-6c58808c), [`ungluedVacuum`](14-ungluedVacuum.md#frag-8108b333), [`gluingTuple`](09-gluingTuple.md#frag-9d4b03a5), [`admissibleTranslations`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-752a5b11), [`supportedTranslations`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-092ab999), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) +18 more</sub>
+<sub>`frag:2d55b6f4` · L394–416 · uses [`New.Seesaw.IsAdmissibleCombination`](../../Seesaw/AdmissibleCombinations.lean/23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GluingClasses`](08-GluingClasses.md#frag-6c58808c), [`ungluedVacuum`](14-ungluedVacuum.md#frag-8108b333), [`gluingTuple`](09-gluingTuple.md#frag-9d4b03a5), [`admissibleTranslations`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-752a5b11) +21 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

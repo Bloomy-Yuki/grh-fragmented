@@ -38,7 +38,7 @@ content_hash: 2b01e6aaab18
 
 **Depends on:**
 - [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc)
-- [`𝔸f`, `FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`_root_.New.stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`mem_Ô`](../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -69,7 +69,7 @@ lemma IsNeighbourVector.exists_mul_add_eq_one (hx : IsNeighbourVector w x) {k : 
     (h_inv : ∀ u : FinPlace E, u ≠ w → t' u * t u = 1) :
     ∃ c ∈ Ô E, c * (x k + t) = 1 ∧ c • x ∈ stdLattice E n := by
 ```
-<sub>`frag:25108766` · L368–376 · uses [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc), [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`_root_.New.stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281)</sub>
+<sub>`frag:25108766` · L368–376 · uses [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`_root_.New.stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +110,7 @@ TODO(agent): one line saying what this block is.
 
 end NeighbourVector
 ```
-<sub>`frag:2e24695c` · L378–398 · uses [`mem_Ô`](../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4), [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`singleAdele`](../../Adelic/Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab), [`Ô`](../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`singleAdele_mem_Ô`](02-mem_O-_of_eq_zero_of_ne-and-4-more.md#frag-377403c5), [`mem_Ô_of_eq_zero_of_ne`](02-mem_O-_of_eq_zero_of_ne-and-4-more.md#frag-e1566513), [`singleAdele_of_ne`](../../Adelic/Adeles/Basic.lean/11-singleAdele_same-and-1-more.md#frag-105967fc)</sub>
+<sub>`frag:2e24695c` · L378–398 · uses [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`mem_Ô`](../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4), [`singleAdele`](../../Adelic/Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab), [`Ô`](../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`singleAdele_mem_Ô`](02-mem_O-_of_eq_zero_of_ne-and-4-more.md#frag-377403c5), [`mem_Ô_of_eq_zero_of_ne`](02-mem_O-_of_eq_zero_of_ne-and-4-more.md#frag-e1566513), [`singleAdele_of_ne`](../../Adelic/Adeles/Basic.lean/11-singleAdele_same-and-1-more.md#frag-105967fc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

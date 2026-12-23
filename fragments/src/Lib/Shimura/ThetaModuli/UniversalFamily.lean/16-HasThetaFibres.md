@@ -38,7 +38,9 @@ content_hash: cefab822e043
 
 **Depends on:**
 - [`ThetaFamily`](../ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
-- [`toIntegers`, `complexPoint`](11-ThetaClosure-and-3-more.md#frag-a8d8ad36)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`ThetaClosure`, `toIntegers`, `complexPoint`](11-ThetaClosure-and-3-more.md#frag-79c1f197)
+- [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177)
 - [`ThetaFamily.IsModelledOn`](../FamilyFromPoints.lean/07-Variety.ThetaNull.IsNonvanishingIndex-and-1-more.md#frag-2d8a4214) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 
 **Used by:**
@@ -60,7 +62,7 @@ of the fibre on the torus at `y b` whose theta coordinates are those of the toru
 def HasThetaFibres (X : ThetaFamily D C.scheme.left C.toIntegers) : Prop :=
   ∀ b : B, X.IsModelledOn (C.complexPoint b) (y b).torus
 ```
-<sub>`frag:f3ba05bd` · L330–333 · uses [`ThetaFamily`](../ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`toIntegers`](11-ThetaClosure-and-3-more.md#frag-a8d8ad36), [`ThetaFamily.IsModelledOn`](../FamilyFromPoints.lean/07-Variety.ThetaNull.IsNonvanishingIndex-and-1-more.md#frag-2d8a4214), [`complexPoint`](11-ThetaClosure-and-3-more.md#frag-84c36e5d)</sub>
+<sub>`frag:f3ba05bd` · L330–333 · uses [`ThetaFamily`](../ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`ThetaClosure`](11-ThetaClosure-and-3-more.md#frag-79c1f197), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`toIntegers`](11-ThetaClosure-and-3-more.md#frag-a8d8ad36), [`ThetaFamily.IsModelledOn`](../FamilyFromPoints.lean/07-Variety.ThetaNull.IsNonvanishingIndex-and-1-more.md#frag-2d8a4214), [`complexPoint`](11-ThetaClosure-and-3-more.md#frag-84c36e5d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: 831136d3d8f3
 
 **Depends on:**
 - [`killingPlaces`, `finiteValueSubring`](18-killingPlaces-and-1-more.md#frag-52a01d1e)
+- [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04)
+- [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`zeroPoints`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-5212a3c5) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`placeSpaceMap`](14-placeSpaceMap.md#frag-573fb4cd)
 - [`placeGraph_map`](17-placeGraph_map.md#frag-e290dc8c)
@@ -73,7 +75,7 @@ def placesFiniteOn : Subfunctor (killingPlaces z q).toFunctor :=
         obtain ⟨⟨⟨t, c⟩, htc⟩, ht⟩ := hy hb
         exact ⟨⟨(t, k c), placeGraph_map htc⟩, ht⟩ }
 ```
-<sub>`frag:2e4e7c49` · L300–308 · uses [`killingPlaces`](18-killingPlaces-and-1-more.md#frag-52a01d1e), [`zeroPoints`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-5212a3c5), [`placeSpaceMap`](14-placeSpaceMap.md#frag-573fb4cd), [`finiteValueSubring`](18-killingPlaces-and-1-more.md#frag-c989277f), [`placeGraph_map`](17-placeGraph_map.md#frag-e290dc8c)</sub>
+<sub>`frag:2e4e7c49` · L300–308 · uses [`killingPlaces`](18-killingPlaces-and-1-more.md#frag-52a01d1e), [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`zeroPoints`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-5212a3c5), [`placeSpaceMap`](14-placeSpaceMap.md#frag-573fb4cd), [`finiteValueSubring`](18-killingPlaces-and-1-more.md#frag-c989277f), [`placeGraph_map`](17-placeGraph_map.md#frag-e290dc8c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

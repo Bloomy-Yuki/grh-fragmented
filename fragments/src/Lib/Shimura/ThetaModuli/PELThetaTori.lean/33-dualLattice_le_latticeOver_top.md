@@ -37,7 +37,12 @@ content_hash: 468724ba5b6d
 **Source:** [`src/Lib/Shimura/ThetaModuli/PELThetaTori.lean` L673–684](../../../../../../src/Lib/Shimura/ThetaModuli/PELThetaTori.lean#L673-L684) · **File overview:** [PELThetaTori.lean](README.md)
 
 **Depends on:**
+- [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e)
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
+- [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`latticeOver`, `periodLattice`](23-latticeOver-and-4-more.md#frag-e472a704)
+- [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`isAppellHumbert_periodLattice`](32-isAppellHumbert_periodLattice-and-1-more.md#frag-964eec76)
 - [`latticeOver_mono`](24-torsionLift_zero-and-2-more.md#frag-5a956c3e)
 - [`nsmul_mem_latticeOver`](27-nsmul_mem_latticeOver.md#frag-ebb557fb)
@@ -61,7 +66,7 @@ rational: it lies in the lattice over `⊤`. -/
 lemma dualLattice_le_latticeOver_top :
     x.automorphyForm.dualLattice (L := x.latticeOver S) ≤ x.latticeOver ⊤ := by
 ```
-<sub>`frag:bb8241fe` · L673–676 · uses [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704)</sub>
+<sub>`frag:bb8241fe` · L673–676 · uses [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +93,7 @@ TODO(agent): one line saying what this block is.
     fun l hl ↦ hu l (x.latticeOver_mono bot_le hl)
   exact x.latticeOver_mono le_top ((x.nsmul_mem_latticeOver hN).1 (h_mul u h_dual))
 ```
-<sub>`frag:fe480d9b` · L678–684 · uses [`isAppellHumbert_periodLattice`](32-isAppellHumbert_periodLattice-and-1-more.md#frag-964eec76), [`periodLattice`](23-latticeOver-and-4-more.md#frag-7ad7feb2), [`latticeOver_mono`](24-torsionLift_zero-and-2-more.md#frag-5a956c3e), [`nsmul_mem_latticeOver`](27-nsmul_mem_latticeOver.md#frag-ebb557fb)</sub>
+<sub>`frag:fe480d9b` · L678–684 · uses [`isAppellHumbert_periodLattice`](32-isAppellHumbert_periodLattice-and-1-more.md#frag-964eec76), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`periodLattice`](23-latticeOver-and-4-more.md#frag-7ad7feb2), [`latticeOver_mono`](24-torsionLift_zero-and-2-more.md#frag-5a956c3e), [`nsmul_mem_latticeOver`](27-nsmul_mem_latticeOver.md#frag-ebb557fb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

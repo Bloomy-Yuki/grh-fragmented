@@ -46,6 +46,7 @@ content_hash: c136c0d8e5a4
 - [`mainSecondMoment_nonneg`](../Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dc83ac6b) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`secondMoment_nonneg`](../../RemainingTerms/Size.lean/05-secondMoment_nonneg.md#frag-4ad906dc) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FrameVector`, `vectorFixer`](../Climbing.lean/05-actionAt-and-2-more.md#frag-a9c44441) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`fixer`](../Climbing.lean/14-fixer.md#frag-777935b8) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`mem_fixer`](../Climbing.lean/15-mem_fixer-and-1-more.md#frag-1664941f) · `src/New/Spanning/Unfolding/Climbing.lean`
@@ -174,7 +175,7 @@ end Filling
 
 end New
 ```
-<sub>`frag:7e7e494d` · L478–546 · uses [`mainSecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55), [`mainSecondMoment_nonneg`](../Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dc83ac6b), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`secondMoment`](../../RemainingTerms/Size.lean/02-secondMoment.md#frag-7ee428ce), [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`secondMoment_nonneg`](../../RemainingTerms/Size.lean/05-secondMoment_nonneg.md#frag-4ad906dc), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`FrameVector`](../Climbing.lean/05-actionAt-and-2-more.md#frag-a9c44441) +12 more</sub>
+<sub>`frag:7e7e494d` · L478–546 · uses [`mainSecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55), [`mainSecondMoment_nonneg`](../Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dc83ac6b), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`secondMoment`](../../RemainingTerms/Size.lean/02-secondMoment.md#frag-7ee428ce), [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`secondMoment_nonneg`](../../RemainingTerms/Size.lean/05-secondMoment_nonneg.md#frag-4ad906dc), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

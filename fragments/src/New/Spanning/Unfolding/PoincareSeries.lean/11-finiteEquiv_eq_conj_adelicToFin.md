@@ -38,6 +38,15 @@ content_hash: 6edf0227eb61
 
 **Depends on:**
 - [`finiteEquiv`](10-finiteEquiv.md#frag-16ea3d9f)
+- [`Fits`](02-Fits.md#frag-0d753256)
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`inclHFin`, `adelicToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`adelicEquiv`](05-ratEquiv-and-1-more.md#frag-2330e45a)
 - [`ratCoordMatrixFin`](../../../../Lib/Weil/Periods/Grading.lean/40-ratCoordMatrixFin.md#frag-48fe2e54) · `src/Lib/Weil/Periods/Grading.lean`
@@ -68,7 +77,7 @@ conjugated by the inverse of `S.inclHFin η`. -/
 theorem finiteEquiv_eq_conj_adelicToFin :
     X.finiteEquiv g.2 = (S.inclHFin η)⁻¹ * S.adelicToFin (X.adelicEquiv g) * S.inclHFin η := by
 ```
-<sub>`frag:5b5d707d` · L202–205 · uses [`finiteEquiv`](10-finiteEquiv.md#frag-16ea3d9f), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`adelicToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-17f7710c), [`adelicEquiv`](05-ratEquiv-and-1-more.md#frag-2330e45a)</sub>
+<sub>`frag:5b5d707d` · L202–205 · uses [`finiteEquiv`](10-finiteEquiv.md#frag-16ea3d9f), [`Fits`](02-Fits.md#frag-0d753256), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +104,7 @@ TODO(agent): one line saying what this block is.
   show V.ratCoordMatrixFin g.2 = (V.ratCoordMatrix g).map Prod.snd
   exact V.ratCoordMatrixFin_snd g
 ```
-<sub>`frag:b6998d9b` · L207–213 · uses [`finiteEquiv`](10-finiteEquiv.md#frag-16ea3d9f), [`adelicToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-17f7710c), [`ratCoordMatrixFin`](../../../../Lib/Weil/Periods/Grading.lean/40-ratCoordMatrixFin.md#frag-48fe2e54), [`Space.ratCoordMatrix`](../../../../Lib/Weil/Periods/Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`ratCoordMatrixFin_snd`](../../../../Lib/Weil/Periods/Grading.lean/41-ratCoordMatrix_eq-and-1-more.md#frag-3e1a3dd7)</sub>
+<sub>`frag:b6998d9b` · L207–213 · uses [`finiteEquiv`](10-finiteEquiv.md#frag-16ea3d9f), [`adelicToFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-17f7710c), [`ratCoordMatrixFin`](../../../../Lib/Weil/Periods/Grading.lean/40-ratCoordMatrixFin.md#frag-48fe2e54), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.ratCoordMatrix`](../../../../Lib/Weil/Periods/Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

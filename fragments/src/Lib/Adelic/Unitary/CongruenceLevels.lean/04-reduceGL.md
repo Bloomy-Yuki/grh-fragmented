@@ -38,6 +38,7 @@ content_hash: 3fc9b6240b67
 **Depends on:**
 - [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`LocField`, `ResField`, `LocInt`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`intGL.map`](../../../General/Groups/CongruenceSubgroups.lean/15-intGL.map.md#frag-4d385437) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
@@ -104,7 +105,7 @@ content_hash: 3fc9b6240b67
 def reduceGL : intGL n (Valued.v (R := LocField w)).integer →* GL n (ResField w) :=
   intGL.map (n := n) (O := v.integer) (S := ResField w) (residue (LocInt w))
 ```
-<sub>`frag:c9a9dd7f` · L105–107 · uses [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`intGL.map`](../../../General/Groups/CongruenceSubgroups.lean/15-intGL.map.md#frag-4d385437), [`LocInt`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8)</sub>
+<sub>`frag:c9a9dd7f` · L105–107 · uses [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`intGL.map`](../../../General/Groups/CongruenceSubgroups.lean/15-intGL.map.md#frag-4d385437), [`LocInt`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

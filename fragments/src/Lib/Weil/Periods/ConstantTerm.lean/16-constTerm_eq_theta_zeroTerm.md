@@ -37,19 +37,25 @@ content_hash: a9020b11b922
 
 **Depends on:**
 - [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`constTerm`](11-Space.ratParabolic-and-4-more.md#frag-a3054d9a)
 - [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`zeroTerm`](../../MixedModel/ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`homHeisenbergOp`](../../DualPair/WeilAction.lean/39-homHeisenbergOp.md#frag-f7046f21) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`kAdelic`](../../MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`homAtPoint`](../../DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-e2263a63) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`vecToMatrix`](../../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`New.Seesaw.x_inv_mulVec_matrixToVec`](02-New.Seesaw.x_inv_mulVec_matrixToVec-and-1-more.md#frag-16b5d7c8)
 - [`kAdelic_mulVec`](06-kAdelic_mulVec.md#frag-830c3c1b)
+- [`zeroTerm_apply`](../../MixedModel/ZeroTerm.lean/05-zeroTerm_apply-and-2-more.md#frag-63a78822) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`quotMean_comp`](../../../Adelic/QuotientMeasure/Basic.lean/40-quotMean_comp.md#frag-9b712ecf) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`ratVectors`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-87d6e1b8) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
+- [`isContPeriodic_along_k`](../../MixedModel/ZeroTerm.lean/02-isContPeriodic_along_k.md#frag-d7a18b22) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`mem_ratVectors`](../../../Adelic/Adeles/AdditiveCharacter.lean/16-mem_ratVectors-and-3-more.md#frag-6ec90ff1) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 
 **Used by:**
@@ -81,7 +87,7 @@ lemma constTerm_eq_theta_zeroTerm (D : (V.hom V').Splitting U {r // 0 < Y.mapDeg
     (hD : D.k = inclMatrix E val) (f : 𝒮 (V.hom V')) (w : Matrix ι' ι (𝔸 E)) :
     Y.constTerm d f w = U.θ (D.zeroTerm (homHeisenbergOp w f)) := by
 ```
-<sub>`frag:6aac0ed5` · L396–404 · uses [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`constTerm`](11-Space.ratParabolic-and-4-more.md#frag-a3054d9a), [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`homHeisenbergOp`](../../DualPair/WeilAction.lean/39-homHeisenbergOp.md#frag-f7046f21)</sub>
+<sub>`frag:6aac0ed5` · L396–404 · uses [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`constTerm`](11-Space.ratParabolic-and-4-more.md#frag-a3054d9a) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +125,7 @@ TODO(agent): one line saying what this block is.
 
 end Splitting
 ```
-<sub>`frag:6f40e80a` · L406–423 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6), [`homAtPoint`](../../DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-e2263a63), [`vecToMatrix`](../../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`New.Seesaw.x_inv_mulVec_matrixToVec`](02-New.Seesaw.x_inv_mulVec_matrixToVec-and-1-more.md#frag-16b5d7c8), [`kAdelic_mulVec`](06-kAdelic_mulVec.md#frag-830c3c1b), [`homHeisenbergOp`](../../DualPair/WeilAction.lean/39-homHeisenbergOp.md#frag-f7046f21), [`quotMean_comp`](../../../Adelic/QuotientMeasure/Basic.lean/40-quotMean_comp.md#frag-9b712ecf) +3 more</sub>
+<sub>`frag:6f40e80a` · L406–423 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`kAdelic`](../../MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`homAtPoint`](../../DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-e2263a63), [`vecToMatrix`](../../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`New.Seesaw.x_inv_mulVec_matrixToVec`](02-New.Seesaw.x_inv_mulVec_matrixToVec-and-1-more.md#frag-16b5d7c8) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

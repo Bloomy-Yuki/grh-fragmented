@@ -38,6 +38,7 @@ content_hash: a1ef4d4cdea1
 
 **Depends on:**
 - [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`, `Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`M`](../Setup.lean/03-M-and-9-more.md#frag-0472cb5f) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -78,7 +79,7 @@ lemma prod_norm_basisScale_sq_div_eq (S : Filling E 𝔰) (a : Fin 𝔰.ϱ) :
     pow_right_comm _ _ 2, prod_ite]
   field [prod_eq_zero_iff, Nat.Prime.ne_zero]
 ```
-<sub>`frag:8a58b239` · L418–436 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`M`](../Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`basisScale`](../Setup.lean/04-reduction-and-4-more.md#frag-8deece9e), [`volÔ`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/04-volO.md#frag-a69b8f5b), [`frameScaleSq`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
+<sub>`frag:8a58b239` · L418–436 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IsFreeEntry`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-ebc620d2), [`M`](../Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`basisScale`](../Setup.lean/04-reduction-and-4-more.md#frag-8deece9e), [`volÔ`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/04-volO.md#frag-a69b8f5b), [`frameScaleSq`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

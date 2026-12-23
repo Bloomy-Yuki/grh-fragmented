@@ -37,6 +37,8 @@ content_hash: cd8b86408ead
 
 **Depends on:**
 - [`linkMetric`](05-linkMetric-and-1-more.md#frag-aec97c2b)
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`linkMetric_eq_smul_fromBlocks`](11-linkMetric_eq_smul_fromBlocks.md#frag-ce666df2)
 - [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a) · `src/New/Spanning/Unfolding/Link.lean`
 
@@ -61,7 +63,7 @@ lemma linkMetric_posDef (w : NumberField.InfinitePlace E) : (S.linkMetric.map (�
     diagonal_map (map_zero _), posDef_diagonal_iff]
   rintro ((i | i) | (i | i)) <;> simp [map_ofNat, S.N_prime.pos]
 ```
-<sub>`frag:4ae660e6` · L259–264 · uses [`linkMetric`](05-linkMetric-and-1-more.md#frag-aec97c2b), [`linkMetric_eq_smul_fromBlocks`](11-linkMetric_eq_smul_fromBlocks.md#frag-ce666df2), [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a)</sub>
+<sub>`frag:4ae660e6` · L259–264 · uses [`linkMetric`](05-linkMetric-and-1-more.md#frag-aec97c2b), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`linkMetric_eq_smul_fromBlocks`](11-linkMetric_eq_smul_fromBlocks.md#frag-ce666df2), [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

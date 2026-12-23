@@ -43,6 +43,16 @@ content_hash: 794b2444f249
 - [`intGL.toMatrix_apply`](14-intGL.toMatrix_apply.md#frag-2947dc23)
 - [`intGL.map`](15-intGL.map.md#frag-4d385437)
 - [`intGL.map_apply`, `intGL.map_eq_one`](16-intGL.map_apply-and-2-more.md#frag-37f10607)
+- [`hasJumps_of_rows`](../../../PadicHodge/Crystalline/HodgeTateJumps.lean/11-hasJumps_of_rows.md#frag-d40550c3) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`IsPotentiallyCrystalline.top_le_span_fixed`](../../../PadicHodge/Crystalline/HodgeTateJumps.lean/12-IsPotentiallyCrystalline.top_le_span_fixed.md#frag-45fbd15b) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`IsPotentiallyCrystalline.exists_isHodgeTateFrame`](../../../PadicHodge/Crystalline/HodgeTateJumps.lean/13-IsPotentiallyCrystalline.exists_isHodgeTateFrame.md#frag-8ff0385f) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`jump_eq_of_pairing`](../../../PadicHodge/Crystalline/HodgeTateJumps.lean/20-jump_eq_of_pairing.md#frag-fcc3ebea) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`hasJumps_of_cyclotomicGp_zpow`](../../../PadicHodge/Crystalline/HodgeTateJumps.lean/21-hasJumps_of_cyclotomicGp_zpow.md#frag-b13de93c) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`_root_.New.Period.IsCrystalline.exists_hasInvariantColumns`](../../../PadicHodge/Kisin/PeriodMatrixBasis.lean/30-_root_.New.Period.IsCrystalline.exists_hasInvariantColumns.md#frag-89c3f5b1) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`New.Lift.uniform_period_bound`](../../../PadicHodge/Limit/CrystallineLimit.lean/06-New.Lift.uniform_period_bound.md#frag-fc8d2d58) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
+- [`New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame`](../../../PadicHodge/Limit/TraceLimit.lean/04-New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame.md#frag-ba7aff12) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`New.Period.map_mulVec_apply_eq_smul_of_isHodgeFrame`](../../../PadicHodge/Limit/TraceLimit.lean/05-New.Period.map_mulVec_apply_eq_smul_of_isHodgeFrame.md#frag-22892023) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`isSelfAdjoint_quotMean_pow`](../../../Shimura/GoodReduction/GaussSums.lean/23-isSelfAdjoint_quotMean_pow.md#frag-7dd9efb0) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`eq_one_of_reduceAt_eq_one`](../../../Shimura/HeckeTower/HeckeData.lean/51-eq_one_of_reduceAt_eq_one.md#frag-2c6ac158) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`reduction_eq_one_iff`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/35-reduction_eq_one_iff.md#frag-7463fed2) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 <!-- /frag:links -->

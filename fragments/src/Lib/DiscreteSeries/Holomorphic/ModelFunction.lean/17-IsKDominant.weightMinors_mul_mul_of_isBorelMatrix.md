@@ -43,7 +43,9 @@ content_hash: ae3ac000afd7
 - [`mem_blockDiagAlg_one`](../MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-f39561f9) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`IsKDominant.weightMinors_oppBorel_mul`](../MaximalCompactMinors.lean/18-IsKDominant.weightMinors_oppBorel_mul.md#frag-f5530bb6) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`holMinors_oppBorel_mul_mul_borel`](18-holMinors_oppBorel_mul_mul_borel.md#frag-60485062)
+- [`flenstedJensen_corner_mul_mul_corner`](22-flenstedJensen_corner_mul_mul_corner.md#frag-b3d69858)
 <!-- /frag:links -->
 
 <a id="frag-d4ec49a5"></a>

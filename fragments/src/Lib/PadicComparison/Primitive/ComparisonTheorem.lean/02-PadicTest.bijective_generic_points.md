@@ -44,8 +44,10 @@ content_hash: a39f416083bf
 - [`eq_zero_of_algebraMap_genericRing`](../../HodgeTate/GenericFibre.lean/03-eq_zero_of_algebraMap_genericRing.md#frag-0f710823) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`IsCell`](../../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-bd342d32) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`exists_associated_localization`](../../../Cohomology/Etale/Basic.lean/25-IsComparableRing.id-and-3-more.md#frag-9e7dd489) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`IsProperOver.ext_of_jointly_injective`](../../../Cohomology/ProperBaseChange/PlaceSpace.lean/03-IsProperOver.ext_of_jointly_injective.md#frag-41fb5df9) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.Variety.exists_hasHodgeTateWeight`](../../HodgeTate/PeriodMap.lean/06-New.Variety.exists_hasHodgeTateWeight.md#frag-f01d5b29) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-39983de2"></a>
@@ -153,7 +155,7 @@ TODO(agent): one line saying what this block is.
       Spec.map (ofHom (φ i)) ≫ z.down.left
     rw [(sq i).w_assoc, hx_eq, hl_left]
 ```
-<sub>`frag:ab4ba887` · L77–137 · uses [`New.Variety.isProperOver_pointsToBase`](../../../General/Geometry/PointsOfProperSchemes.lean/08-New.Variety.isProperOver_pointsToBase.md#frag-29f89807), [`ProdRing`](../../Descent/TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654), [`GenericRing`](../../HodgeTate/GenericFibre.lean/02-GenericRing.md#frag-0114f308), [`eq_zero_of_algebraMap_genericRing`](../../HodgeTate/GenericFibre.lean/03-eq_zero_of_algebraMap_genericRing.md#frag-0f710823), [`IsCell`](../../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-bd342d32), [`exists_associated_localization`](../../../Cohomology/Etale/Basic.lean/25-IsComparableRing.id-and-3-more.md#frag-9e7dd489)</sub>
+<sub>`frag:ab4ba887` · L77–137 · uses [`New.Variety.isProperOver_pointsToBase`](../../../General/Geometry/PointsOfProperSchemes.lean/08-New.Variety.isProperOver_pointsToBase.md#frag-29f89807), [`ProdRing`](../../Descent/TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654), [`GenericRing`](../../HodgeTate/GenericFibre.lean/02-GenericRing.md#frag-0114f308), [`eq_zero_of_algebraMap_genericRing`](../../HodgeTate/GenericFibre.lean/03-eq_zero_of_algebraMap_genericRing.md#frag-0f710823), [`IsCell`](../../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-bd342d32), [`exists_associated_localization`](../../../Cohomology/Etale/Basic.lean/25-IsComparableRing.id-and-3-more.md#frag-9e7dd489), [`IsProperOver.ext_of_jointly_injective`](../../../Cohomology/ProperBaseChange/PlaceSpace.lean/03-IsProperOver.ext_of_jointly_injective.md#frag-41fb5df9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

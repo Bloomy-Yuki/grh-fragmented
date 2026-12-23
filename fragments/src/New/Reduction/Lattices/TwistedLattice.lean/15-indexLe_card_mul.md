@@ -41,6 +41,8 @@ The bound does not depend on the length of $y$.
 
 **Depends on:**
 - [`IndexLe`](10-IndexLe.md#frag-7586ec63)
+- [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d)
+- [`IndexLe.sumElim`](14-IndexLe.sumElim.md#frag-99274a89)
 
 **Used by:**
 - [`indexLe_normalizedPoincare`](../../ShortAndEnough.lean/20-indexLe_normalizedPoincare.md#frag-935cf12a) · `src/New/Reduction/ShortAndEnough.lean`
@@ -63,7 +65,7 @@ lemma indexLe_card_mul {y : S → V} {δ : ℝ} {κ : Type} {A : κ → Set V} (
     (hy : ∀ i : S, ∃ s ∈ t, y i ∈ A s) :
     L.IndexLe y (#t * δ) := by
 ```
-<sub>`frag:2ca3ecbd` · L241–247 · uses [`IndexLe`](10-IndexLe.md#frag-7586ec63)</sub>
+<sub>`frag:2ca3ecbd` · L241–247 · uses [`IndexLe`](10-IndexLe.md#frag-7586ec63), [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +102,7 @@ Proof by induction on $t$.
 
 end Index
 ```
-<sub>`frag:c2b61f03` · L249–268 · uses [`IndexLe`](10-IndexLe.md#frag-7586ec63)</sub>
+<sub>`frag:c2b61f03` · L249–268 · uses [`IndexLe`](10-IndexLe.md#frag-7586ec63), [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d), [`IndexLe.sumElim`](14-IndexLe.sumElim.md#frag-99274a89)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

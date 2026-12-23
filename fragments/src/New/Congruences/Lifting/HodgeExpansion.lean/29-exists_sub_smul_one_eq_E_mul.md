@@ -38,6 +38,8 @@ content_hash: b7013766f5a1
 
 **Depends on:**
 - [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`WittFq`](../../../../Lib/PadicHodge/Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`frobE`](../../../../Lib/PadicHodge/Kisin/Charts.lean/32-fragment-and-1-more.md#frag-55da642f) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 
@@ -63,7 +65,7 @@ lemma exists_sub_smul_one_eq_E_mul (h_unram : k.IsUnramified) (r : k.S) :
     k.exists_dvd_sub_sum_z_pow 0 (by simp [h_e]) r
   exact ⟨w 0, y, by simpa [Chart.frobE] using hy⟩
 ```
-<sub>`frag:f08fd072` · L741–748 · uses [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895), [`WittFq`](../../../../Lib/PadicHodge/Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`frobE`](../../../../Lib/PadicHodge/Kisin/Charts.lean/32-fragment-and-1-more.md#frag-55da642f)</sub>
+<sub>`frag:f08fd072` · L741–748 · uses [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`WittFq`](../../../../Lib/PadicHodge/Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`frobE`](../../../../Lib/PadicHodge/Kisin/Charts.lean/32-fragment-and-1-more.md#frag-55da642f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

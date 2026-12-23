@@ -37,6 +37,7 @@ content_hash: 7922fd807f6b
 
 **Depends on:**
 - [`fixedFieldOf`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`OverGp`](02-OverGp.md#frag-ff0646e8)
 
 **Used by:**
 - [`Period.card_quotient_span_localFieldOf`](../../../ClassField/LocalDuality/CrystallineDuality.lean/31-Period.card_quotient_span_localFieldOf.md#frag-b1fe21a4) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
@@ -79,7 +80,7 @@ variable (Γ) in
 noncomputable abbrev localFieldOf : IntermediateField ℚ_[p] (PadicAlgCl p) :=
   fixedFieldOf 𝒥.toGp.range
 ```
-<sub>`frag:662c297b` · L338–341 · uses [`fixedFieldOf`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d)</sub>
+<sub>`frag:662c297b` · L338–341 · uses [`fixedFieldOf`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`OverGp`](02-OverGp.md#frag-ff0646e8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

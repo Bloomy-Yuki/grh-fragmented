@@ -37,6 +37,8 @@ content_hash: 34da2b69d769
 
 **Depends on:**
 - [`gradeOf`](04-gradeOf.md#frag-87d30951)
+- [`Grading`](03-Grading.md#frag-8d1e1435)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`exists_continuous_unipotent_besselRow_mul`](../BesselIntegral.lean/09-exists_continuous_unipotent_besselRow_mul.md#frag-20097df0) · `src/Lib/Weil/Periods/BesselIntegral.lean`
@@ -58,7 +60,7 @@ omit [Fintype X] in
 @[simp]
 lemma gradeOf_inl (a : X) : Y.gradeOf (Y.indexEquiv (Sum.inl a)) = 0 := by simp
 ```
-<sub>`frag:008f11f6` · L129–131 · uses [`gradeOf`](04-gradeOf.md#frag-87d30951)</sub>
+<sub>`frag:008f11f6` · L129–131 · uses [`gradeOf`](04-gradeOf.md#frag-87d30951), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -84,7 +86,7 @@ vectors, the `a`-th string vector (the basis index `Y.indexEquiv (Sum.inr a)`) h
 @[simp]
 lemma gradeOf_inr (a : Fin s) : Y.gradeOf (Y.indexEquiv (Sum.inr a)) = s - 1 - 2 * a := by simp
 ```
-<sub>`frag:e5b47a96` · L134–139 · uses [`gradeOf`](04-gradeOf.md#frag-87d30951)</sub>
+<sub>`frag:e5b47a96` · L134–139 · uses [`gradeOf`](04-gradeOf.md#frag-87d30951), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

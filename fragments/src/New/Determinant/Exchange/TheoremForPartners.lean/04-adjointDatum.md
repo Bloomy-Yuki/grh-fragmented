@@ -38,6 +38,7 @@ content_hash: 5d3afc8bf41b
 **Depends on:**
 - [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`adjointCoords`](02-adjointCoords.md#frag-09462ecb)
+- [`realMap`](../../../../Lib/Weil/Construction/ProductsAndTransport.lean/19-realMap.md#frag-0f13ae9f) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 
 **Used by:**
 - [`IsSchwartzVector.adjointDatum`](05-IsSchwartzVector.adjointDatum.md#frag-efb24a25)
@@ -59,7 +60,7 @@ content_hash: 5d3afc8bf41b
 of `y` under the real part of `adjointCoords`. -/
 def adjointDatum (y : PairFock E u s) : PairFock E s (-u) := (adjointCoords E s u).realMap y
 ```
-<sub>`frag:54302688` · L101–103 · uses [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`adjointCoords`](02-adjointCoords.md#frag-09462ecb)</sub>
+<sub>`frag:54302688` · L101–103 · uses [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`adjointCoords`](02-adjointCoords.md#frag-09462ecb), [`realMap`](../../../../Lib/Weil/Construction/ProductsAndTransport.lean/19-realMap.md#frag-0f13ae9f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

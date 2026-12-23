@@ -52,6 +52,7 @@ content_hash: 9fc99846fb1d
 - [`New.Data.abs_targetParameter_sub_lowestKType_le_and_eq`](02-New.Data.abs_targetParameter_sub_lowestKType_le_and_eq.md#frag-6c4c11c6)
 - [`entrySign_eq_ite`](../../../UpperBound/Objects/Parameters.lean/05-entrySign_eq_ite.md#frag-9743bb1f) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`targetParameter_eq`](../../../Reduction/Data/LevelAndTwists.lean/11-targetParameter_eq.md#frag-cb3e895b) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
 - [`New.Data.exists_eq_zero_of_orthogonal_gridLevelForms`](../DeepLevelVanishing.lean/20-New.Data.exists_eq_zero_of_orthogonal_gridLevelForms.md#frag-698bc3f9) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
@@ -140,7 +141,7 @@ TODO(agent): one line saying what this block is.
 
 end SteepParameters
 ```
-<sub>`frag:1ac43a8c` · L121–160 · uses [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`gridNumber`](../../../UpperBound/Objects/Parameters.lean/04-gridNumber-and-1-more.md#frag-761cd520), [`InitIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-1941a717), [`ϱ`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e), [`entrySign`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-29f10488), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a) +8 more</sub>
+<sub>`frag:1ac43a8c` · L121–160 · uses [`GridIndex`](../../../UpperBound/Objects/Parameters.lean/02-GridIndex.md#frag-8e6efd31), [`gridNumber`](../../../UpperBound/Objects/Parameters.lean/04-gridNumber-and-1-more.md#frag-761cd520), [`InitIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-1941a717), [`ϱ`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e), [`entrySign`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-29f10488), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

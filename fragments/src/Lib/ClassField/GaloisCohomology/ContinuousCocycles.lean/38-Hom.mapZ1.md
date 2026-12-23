@@ -43,6 +43,9 @@ content_hash: 80b405ef38e8
 
 **Used by:**
 - [`Hom.card_eq_card_comap_mul_card_map`](42-Hom.card_eq_card_comap_mul_card_map.md#frag-8f751423)
+- [`HoldsCorestrictions`](../ShapiroCorestriction.lean/17-HoldsCorestrictions.md#frag-a00f36c5) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
+- [`DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le`](../../LocalDuality/DualityInequality.lean/03-DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le.md#frag-79971350) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
+- [`card_mul_card_le_of_le_pairingAnnihilator`](../../LocalDuality/DualityInequality.lean/06-card_mul_card_le_of_le_pairingAnnihilator.md#frag-ad1bed37) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 <!-- /frag:links -->
 
 <a id="frag-6976854a"></a>

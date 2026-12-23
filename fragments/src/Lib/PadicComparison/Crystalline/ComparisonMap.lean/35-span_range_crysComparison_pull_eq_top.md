@@ -38,22 +38,25 @@ content_hash: 77467a6f2545
 
 **Depends on:**
 - [`addCommGroupH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-2211ed45) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`pdReduction`](../../Descent/TestCategory.lean/05-pdReduction.md#frag-9cd689ae) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`integersToPdQuotient`](03-integersToPdQuotient.md#frag-8886e53e)
+- [`restrictAlg`, `CommAlg`, `moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
+- [`CrysTest.restrictScalars`](../../Descent/TestCategory.lean/06-CrysTest.restrictScalars.md#frag-8b151e01) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`pdIdeal`](../../Descent/TestCategory.lean/02-pdIdeal.md#frag-84ed1747) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`IsCompleteTorsionFree`, `CrysTest`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-2dc9d7b4) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`IsCharting`](../../../General/Geometry/EtaleCharts.lean/52-IsCharting.md#frag-fff605ba) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`Bmax`, `Amax`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`H`, `freeAb`, `restrictAlong`, `H.push`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`algFunctor`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f2fa9ef6) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
-- [`restrictAlg`, `moduleCoeff`, `CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`asModules`, `tensorWith`, `tensorWith.mk`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`crysThickening`](06-crysThickening.md#frag-4d52c2d1)
 - [`crysComparison`](30-crysComparison.md#frag-bd159d8b)
 - [`freeAbMap`](../../../Cohomology/Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`toCrysPoints`](31-toCrysPoints.md#frag-033f9d65)
 - [`isTorsionFree_of_dvd_pow`](../../Descent/TestCategory.lean/37-isTorsionFree_of_dvd_pow.md#frag-e4eb7ccc) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
-- [`pdReduction`](../../Descent/TestCategory.lean/05-pdReduction.md#frag-9cd689ae) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`CrysPeriodAlgebra`](02-instance-Module.Flat-Amax-Bmax-and-2-more.md#frag-8a8b660a)
 - [`crysBaseChange`, `toCrysBaseChange`](32-crysBaseChange-and-1-more.md#frag-912c6a7c)
-- [`CrysTest.restrictScalars`](../../Descent/TestCategory.lean/06-CrysTest.restrictScalars.md#frag-8b151e01) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`crysBaseChangeAdj`](33-crysBaseChangeAdj.md#frag-7017ef5f)
 - [`HasFlatBaseChange`, `Comparison.restrict`, `Comparison.ofModuleHom`, `coeffMap`](../../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-d72eab46) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`hasFlatBaseChange_freeAb_pdReduction_of_isCharting`](27-hasFlatBaseChange_freeAb_pdReduction_of_isCharting.md#frag-f4e7fada)
@@ -67,6 +70,8 @@ content_hash: 77467a6f2545
 - [`bijective_pullₗ_toCrysBaseChange`](34-bijective_pulll_toCrysBaseChange.md#frag-80535b54)
 - [`push_comp`](../../../Cohomology/Etale/Basic.lean/33-map_id-and-2-more.md#frag-c1ab1c93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`pull_id_eq_push`](../../../Cohomology/Etale/Basic.lean/39-IsCohomEquiv.comp_iff-and-1-more.md#frag-755c2824) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`isBijective_congr`](../../../Cohomology/Etale/BijectiveComparisons.lean/49-isBijective_congr.md#frag-6f68a472) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`Comparison.pull`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-afb04ac7) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
 - [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](../../CrystallineFrobenius.lean/18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md#frag-c0fb78ce) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
@@ -121,7 +126,7 @@ lemma span_range_crysComparison_pull_eq_top (hi_iso : IsIso i) [IsDomain S]
     Submodule.span Bmax
       (Set.range (crysComparison.pull (freeAbMap (toCrysPoints V i)) n)) = ⊤ := by
 ```
-<sub>`frag:f7600505` · L1243–1260 · uses [`IsCompleteTorsionFree`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-2dc9d7b4), [`IsCharting`](../../../General/Geometry/EtaleCharts.lean/52-IsCharting.md#frag-fff605ba), [`Bmax`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`algFunctor`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f2fa9ef6), [`restrictAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc), [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc) +7 more</sub>
+<sub>`frag:f7600505` · L1243–1260 · uses [`pdReduction`](../../Descent/TestCategory.lean/05-pdReduction.md#frag-9cd689ae), [`integersToPdQuotient`](03-integersToPdQuotient.md#frag-8886e53e), [`restrictAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc), [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`CrysTest.restrictScalars`](../../Descent/TestCategory.lean/06-CrysTest.restrictScalars.md#frag-8b151e01), [`pdIdeal`](../../Descent/TestCategory.lean/02-pdIdeal.md#frag-84ed1747), [`IsCompleteTorsionFree`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-2dc9d7b4), [`IsCharting`](../../../General/Geometry/EtaleCharts.lean/52-IsCharting.md#frag-fff605ba) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -221,7 +226,7 @@ end New.Variety
 
 end
 ```
-<sub>`frag:28192f31` · L1262–1341 · uses [`Amax`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`isTorsionFree_of_dvd_pow`](../../Descent/TestCategory.lean/37-isTorsionFree_of_dvd_pow.md#frag-e4eb7ccc), [`Bmax`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`CrysTest`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-4223b912), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`pdReduction`](../../Descent/TestCategory.lean/05-pdReduction.md#frag-9cd689ae), [`crysBaseChange`](32-crysBaseChange-and-1-more.md#frag-912c6a7c), [`CrysTest.restrictScalars`](../../Descent/TestCategory.lean/06-CrysTest.restrictScalars.md#frag-8b151e01) +32 more</sub>
+<sub>`frag:28192f31` · L1262–1341 · uses [`Amax`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`isTorsionFree_of_dvd_pow`](../../Descent/TestCategory.lean/37-isTorsionFree_of_dvd_pow.md#frag-e4eb7ccc), [`CrysPeriodAlgebra`](02-instance-Module.Flat-Amax-Bmax-and-2-more.md#frag-8a8b660a), [`pdIdeal`](../../Descent/TestCategory.lean/02-pdIdeal.md#frag-84ed1747), [`Bmax`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`CrysTest`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-4223b912), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`pdReduction`](../../Descent/TestCategory.lean/05-pdReduction.md#frag-9cd689ae) +37 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

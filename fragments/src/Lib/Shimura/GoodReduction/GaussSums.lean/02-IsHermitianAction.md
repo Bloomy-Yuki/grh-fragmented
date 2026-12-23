@@ -35,23 +35,53 @@ content_hash: f2b002e5928b
 <!-- frag:links -->
 **Source:** [`src/Lib/Shimura/GoodReduction/GaussSums.lean` L58–75](../../../../../../src/Lib/Shimura/GoodReduction/GaussSums.lean#L58-L75) · **File overview:** [GaussSums.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
 - [`instance : NeZero (star a)`](03-instance-NeZero-star-a.md#frag-68f8dd8f)
-- [`multiplier`, `normShift`, `divLattice`](07-multiplier-and-3-more.md#frag-dcac8d20)
-- [`riemannForm_apply_beta_eq_sub`, `isAppellHumbert`](08-map_divLattice_mem-and-3-more.md#frag-9de389fd)
+- [`multiplier`, `normShift`, `divLattice`, `MulKernel`](07-multiplier-and-3-more.md#frag-dcac8d20)
+- [`map_divLattice_mem`, `out_mem_iff_eq_zero`, `riemannForm_apply_beta_eq_sub`, `isAppellHumbert`](08-map_divLattice_mem-and-3-more.md#frag-0fb84531)
 - [`riemannPhase_eq_one`](09-riemannPhase_eq_one.md#frag-ab0a6946)
 - [`normShift_normShift_of_mem`](10-normShift_normShift_of_mem.md#frag-66eb297e)
 - [`normShift_map_out`](11-normShift_map_out.md#frag-56ccc27b)
 - [`multiplier_eq_exp`](12-multiplier_eq_exp.md#frag-f7a3ad19)
 - [`nsmul`](13-nsmul.md#frag-f47a85d6)
+- [`card_mulKernel`](14-card_mulKernel.md#frag-3f9aa9af)
+- [`instance : Fintype (h.MulKernel a)`](15-instance-Fintype-h.MulKernel-a.md#frag-bc4a621e)
+- [`normShift_sum_eq_char_smul`](16-normShift_sum_eq_char_smul.md#frag-d48fddf0)
 - [`sum_conj_pow_four_eq_sum_pow_four`](17-sum_conj_pow_four_eq_sum_pow_four.md#frag-04423894)
+- [`exp_eq_of_mem_lattice`](18-exp_eq_of_mem_lattice.md#frag-491bcdb6)
+- [`poincareSeries_add`](19-poincareSeries_add.md#frag-8cd11a84)
+- [`isContPeriodic_poincareSeries`](20-isContPeriodic_poincareSeries.md#frag-d0917a6e)
+- [`exp_mul_sub_eq_of_sub_mem`](21-exp_mul_sub_eq_of_sub_mem.md#frag-461f322d)
+- [`hasSum_poincareSeries_mulKernel`](22-hasSum_poincareSeries_mulKernel.md#frag-095cad26)
+- [`isSelfAdjoint_quotMean_pow`](23-isSelfAdjoint_quotMean_pow.md#frag-93ea1014)
 - [commands](../MultiplicativeNorm.lean/01-imports.md#frag-8060ba69) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`torsionAction`](../MultiplicativeNorm.lean/02-torsionAction.md#frag-eda86673) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`normShift_comm`, `multiplier_sq`, `isAmpleType`](../MultiplicativeNorm.lean/03-normShift_comm-and-2-more.md#frag-70b50a27) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`sizeAt_add`](../MultiplicativeNorm.lean/04-sizeAt_add.md#frag-d4246b29) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`sizeAt_eq_normShift`, `mem_torsionPoints`](../MultiplicativeNorm.lean/05-sizeAt_eq_normShift-and-1-more.md#frag-b0cc46db) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`torsionAction_surjective`](../MultiplicativeNorm.lean/06-torsionAction_surjective.md#frag-f61d95e9) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`normShift_comp_inverse_eq`](../MultiplicativeNorm.lean/07-normShift_comp_inverse_eq.md#frag-3cea2a2f) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`averagedPullback`](../MultiplicativeNorm.lean/08-averagedPullback.md#frag-192414c6) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`averagedPullback_apply`](../MultiplicativeNorm.lean/09-averagedPullback_apply.md#frag-1ebfbad1) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`averagedPullback_mem_thetaSpace`](../MultiplicativeNorm.lean/10-averagedPullback_mem_thetaSpace.md#frag-9b272e98) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`averagedPullback_normShift_of_mem_dualLattice`](../MultiplicativeNorm.lean/11-averagedPullback_normShift_of_mem_dualLattice.md#frag-0dc43002) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`exists_averagedPullback_eq_smul`](../MultiplicativeNorm.lean/12-exists_averagedPullback_eq_smul.md#frag-91e6d705) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`exists_sum_normShift_eq_smul`](../MultiplicativeNorm.lean/13-exists_sum_normShift_eq_smul.md#frag-717f9a24) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`sum_normShift_eq_zero`](../MultiplicativeNorm.lean/14-sum_normShift_eq_zero.md#frag-13239410) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`poincareSeries_eq_conj_poincareSeries_star`](../MultiplicativeNorm.lean/15-poincareSeries_eq_conj_poincareSeries_star.md#frag-9a093857) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`exists_theta_identity`](../MultiplicativeNorm.lean/16-exists_theta_identity.md#frag-a4b6a7cc) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`_root_.Valuation.map_sub_one_pow_le_of_pow_eq_one`](../MultiplicativeNorm.lean/17-_root_.Valuation.map_sub_one_pow_le_of_pow_eq_one.md#frag-fbdc6d12) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`_root_.NNReal.sq_le_of_le_max_sqrt_mul`](../MultiplicativeNorm.lean/18-_root_.NNReal.sq_le_of_le_max_sqrt_mul.md#frag-2b750712) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`mul_normShift_eq_mul_normShift_sub_sum`](../MultiplicativeNorm.lean/19-mul_normShift_eq_mul_normShift_sub_sum.md#frag-468825df) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`hasShiftBound_one_of_ker`](../MultiplicativeNorm.lean/20-hasShiftBound_one_of_ker.md#frag-1e82d6cb) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`isHermitianAction_pullForm`](../MultiplicativeNorm.lean/21-isHermitianAction_pullForm.md#frag-51e3bdc7) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`hasShiftBound_of_torsionAction`](../MultiplicativeNorm.lean/22-hasShiftBound_of_torsionAction.md#frag-59c15d0c) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`hasShiftBound_of_torsionAction`](../MultiplicativeNorm.lean/22-hasShiftBound_of_torsionAction.md#frag-f210ea4f) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`eventually_hasShiftBound`](../MultiplicativeNorm.lean/23-eventually_hasShiftBound.md#frag-62b0adbe) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`hasMultiplicativeNorm_of_frequently_hasShiftBound`](../MultiplicativeNorm.lean/24-hasMultiplicativeNorm_of_frequently_hasShiftBound.md#frag-c2774eef) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`_root_.New.ThetaTori.hasMultiplicativeNorm_of_expanding`](../MultiplicativeNorm.lean/25-_root_.New.ThetaTori.hasMultiplicativeNorm_of_expanding.md#frag-ede4b46a) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`New.ThetaTori.ThetaTorus.isHermitianAction_smul_add_pullForm`](../MultiplicativeNorm.lean/27-New.ThetaTori.ThetaTorus.isHermitianAction_smul_add_pullForm.md#frag-13519318) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_one`](../MultiplicativeNorm.lean/28-New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_on.md#frag-a1510bb2) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 <!-- /frag:links -->
@@ -84,7 +114,7 @@ structure IsHermitianAction where
   /-- The element `β` and its conjugate add up to `1`. -/
   star_eq_one_sub : star β = 1 - β
 ```
-<sub>`frag:7e0849a0` · L58–75</sub>
+<sub>`frag:7e0849a0` · L58–75 · uses [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

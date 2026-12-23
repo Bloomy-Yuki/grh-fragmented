@@ -44,6 +44,7 @@ content_hash: fc37a20a8ba0
 - [`HCParam.splitCoeff`](23-HCParam.splitCoeff.md#frag-af5c7abf)
 - [`splitCoeff_eq_flenstedJensen`](24-splitCoeff_eq_flenstedJensen.md#frag-d326c3d5)
 - [`splitCoeff_triangular_mul_mul_triangular`](29-splitCoeff_triangular_mul_mul_triangular.md#frag-8741896a)
+- [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 
 **Used by:**
 - [`eventually_flenstedJensen_eq_holMinors_of_mem_blockDiagAlg`](../../Holomorphic/ModelFunction.lean/23-eventually_flenstedJensen_eq_holMinors_of_mem_blockDiagAlg.md#frag-f1bcafe5) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
@@ -79,7 +80,7 @@ theorem flenstedJensen_triangular_mul_mul_triangular {l : HCParam ε} (hl : l.Ha
 
 end New.DiscreteSeries
 ```
-<sub>`frag:9ce3f76e` · L682–700 · uses [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`IsBorelMatrix`](../Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e), [`flenstedJensen`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-f313e81e), [`diagChar`](../Defs.lean/18-diagChar-and-8-more.md#frag-6892a721), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam.splitCoeff`](23-HCParam.splitCoeff.md#frag-af5c7abf) +2 more</sub>
+<sub>`frag:9ce3f76e` · L682–700 · uses [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`IsBorelMatrix`](../Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e), [`flenstedJensen`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-f313e81e), [`diagChar`](../Defs.lean/18-diagChar-and-8-more.md#frag-6892a721), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam.splitCoeff`](23-HCParam.splitCoeff.md#frag-af5c7abf) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

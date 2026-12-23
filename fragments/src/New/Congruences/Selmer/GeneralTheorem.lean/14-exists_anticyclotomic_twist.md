@@ -37,12 +37,15 @@ content_hash: a7f879002676
 
 **Depends on:**
 - [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
-- [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`IsTorsionLevel`](../Line.lean/18-IsTorsionLevel.md#frag-b12a65eb) · `src/New/Congruences/Selmer/Line.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`IsTorsionLevel`](../Line.lean/18-IsTorsionLevel.md#frag-b12a65eb) · `src/New/Congruences/Selmer/Line.lean`
+- [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 - [`IsAuxiliary`](../AuxiliaryPrimes.lean/04-IsAuxiliary.md#frag-6107d4fa) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`IsSmallTwist`](02-IsSmallTwist.md#frag-df387def)
+- [`StickelbergerSystem`](../StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
 - [`TwistPolynomials`](../Line.lean/19-TwistPolynomials.md#frag-de78c382) · `src/New/Congruences/Selmer/Line.lean`
 - [`exists_twistPolynomials`](../Line.lean/21-exists_twistPolynomials.md#frag-1bfcc579) · `src/New/Congruences/Selmer/Line.lean`
 - [`exists_nnrat_mul_le`, `normLength_ne_top`](06-eval_aeval-and-2-more.md#frag-5fb3a8a9)
@@ -51,6 +54,8 @@ content_hash: a7f879002676
 - [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`ellVal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`ellVal_pow_sub_one_le`](../../../../Lib/General/NumberTheory/GaussValuation.lean/27-ellVal_pow_sub_one_le.md#frag-8cf0d967) · `src/Lib/General/NumberTheory/GaussValuation.lean`
+- [`twist_pow`](08-twist_apply-and-4-more.md#frag-aa293731)
+- [`isSmallTwist_twist`](12-isSmallTwist_twist.md#frag-51fba7f5)
 
 **Used by:**
 - [`exists_mFoldTwist_hasDivisibleSelmerLengthLe`](../TwistingTheorem.lean/12-exists_mFoldTwist_hasDivisibleSelmerLengthLe.md#frag-2b94ecbc) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
@@ -96,7 +101,7 @@ theorem exists_anticyclotomic_twist [Finite ι] [Finite κ] (hS₀ : placesDivid
     ∃ (Q : Finset (FinPlace E)) (ψ : Gal(Ω/E) →* PadicAlgCl ℓ),
       IsAuxiliary S₀ Q ∧ ∀ j ∈ Set.Icc 1 m, IsSmallTwist T Y ε Q (ψ ^ j) := by
 ```
-<sub>`frag:795533e1` · L394–423 · uses [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`IsTorsionLevel`](../Line.lean/18-IsTorsionLevel.md#frag-b12a65eb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsAuxiliary`](../AuxiliaryPrimes.lean/04-IsAuxiliary.md#frag-6107d4fa), [`IsSmallTwist`](02-IsSmallTwist.md#frag-df387def)</sub>
+<sub>`frag:795533e1` · L394–423 · uses [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`IsTorsionLevel`](../Line.lean/18-IsTorsionLevel.md#frag-b12a65eb), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`IsAuxiliary`](../AuxiliaryPrimes.lean/04-IsAuxiliary.md#frag-6107d4fa) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -176,7 +181,7 @@ end New.Selmer
 
 end
 ```
-<sub>`frag:8f9414fb` · L425–484 · uses [`TwistPolynomials`](../Line.lean/19-TwistPolynomials.md#frag-de78c382), [`exists_twistPolynomials`](../Line.lean/21-exists_twistPolynomials.md#frag-1bfcc579), [`exists_nnrat_mul_le`](06-eval_aeval-and-2-more.md#frag-5fb3a8a9), [`normLength`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/19-normLength.md#frag-7c24ea4a), [`normLength_ne_top`](06-eval_aeval-and-2-more.md#frag-bf9c4b1a), [`exists_rootsOfUnity_ellVal_eval_le`](13-exists_rootsOfUnity_ellVal_eval_le.md#frag-adca4cfb), [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`ellVal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476) +1 more</sub>
+<sub>`frag:8f9414fb` · L425–484 · uses [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`StickelbergerSystem`](../StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2), [`TwistPolynomials`](../Line.lean/19-TwistPolynomials.md#frag-de78c382), [`exists_twistPolynomials`](../Line.lean/21-exists_twistPolynomials.md#frag-1bfcc579), [`exists_nnrat_mul_le`](06-eval_aeval-and-2-more.md#frag-5fb3a8a9) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

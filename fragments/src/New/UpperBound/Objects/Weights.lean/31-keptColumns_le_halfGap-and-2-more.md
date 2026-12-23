@@ -40,6 +40,8 @@ content_hash: d43184036706
 
 **Depends on:**
 - [`keptColumns`, `columnsY`](04-lastEntry-and-3-more.md#frag-1eb78309)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`halfGap`, `reducedHalfGap`, `gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`Φ`, `k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`columnCount`](02-columnCount.md#frag-1fc6d610)
@@ -62,7 +64,7 @@ TODO(agent): one line saying what this block is.
 lemma keptColumns_le_halfGap (u : ℕ) : D.keptColumns u ≤ D.halfGap := by
   grind [keptColumns, reducedHalfGap]
 ```
-<sub>`frag:e3fdf2c7` · L608–610 · uses [`keptColumns`](04-lastEntry-and-3-more.md#frag-1eb78309), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25), [`reducedHalfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-9e1a3e5e)</sub>
+<sub>`frag:e3fdf2c7` · L608–610 · uses [`keptColumns`](04-lastEntry-and-3-more.md#frag-1eb78309), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25), [`reducedHalfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-9e1a3e5e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +88,7 @@ lemma columnCount_sub_keptColumns_le_halfGap (τ : D.Φ) {u : ℕ} (hu : D.k < u
     D.columnCount τ u - D.keptColumns u ≤ D.halfGap := by
   grind [keptColumns, columnCount, reducedHalfGap, Data.gap, D.one_lt_k]
 ```
-<sub>`frag:5b2cb036` · L613–616 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`columnCount`](02-columnCount.md#frag-1fc6d610), [`keptColumns`](04-lastEntry-and-3-more.md#frag-1eb78309), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25), [`reducedHalfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-9e1a3e5e), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`one_lt_k`](13-liftDiagram_zero-and-4-more.md#frag-b463f0ce)</sub>
+<sub>`frag:5b2cb036` · L613–616 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`columnCount`](02-columnCount.md#frag-1fc6d610), [`keptColumns`](04-lastEntry-and-3-more.md#frag-1eb78309), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25), [`reducedHalfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-9e1a3e5e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +113,7 @@ lemma columnsY_le (τ : D.Φ) {u : ℕ} (hu : D.k ≤ u) : D.columnsY τ u ≤ D
   exact add_le_add (D.keptColumns_le_halfGap u)
     (D.columnCount_sub_keptColumns_le_halfGap τ (Nat.lt_succ_of_le hu))
 ```
-<sub>`frag:225d30ba` · L619–623 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`columnsY`](04-lastEntry-and-3-more.md#frag-e263315d), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`keptColumns_le_halfGap`](#frag-e3fdf2c7), [`columnCount_sub_keptColumns_le_halfGap`](#frag-5b2cb036)</sub>
+<sub>`frag:225d30ba` · L619–623 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`columnsY`](04-lastEntry-and-3-more.md#frag-e263315d), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`keptColumns_le_halfGap`](#frag-e3fdf2c7), [`columnCount_sub_keptColumns_le_halfGap`](#frag-5b2cb036)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

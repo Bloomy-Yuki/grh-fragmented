@@ -39,6 +39,7 @@ content_hash: 772ff0b87f05
 **Depends on:**
 - [`IsUnimodular`](../../../General/LinearAlgebra/IntegralLattices.lean/28-IsUnimodular.md#frag-980f5ac6) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`idealZeta`](../../Mass.lean/09-idealZeta.md#frag-286c357b) · `src/Lib/SiegelWeil/Mass.lean`
 - [`classGaussSum`](../ClassGaussSums.lean/02-classGaussSum.md#frag-a42189d9) · `src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`
 - [`lintegral_le_idealZeta_mul`](../../Mass.lean/11-lintegral_le_idealZeta_mul.md#frag-442158da) · `src/Lib/SiegelWeil/Mass.lean`
@@ -77,7 +78,7 @@ lemma lintegral_enorm_classGaussSum_le_idealZeta (hJ : IsUnimodular P.integers J
     ∫⁻ b : skewAdjoint A, ‖classGaussSum J g x₀ α b‖ₑ ∂P.skewMeasure ≤
       idealZeta P.integers μ * ((P.modulus g)⁻¹ * P.modulus g ^ card κ) := by
 ```
-<sub>`frag:ddbcc2fc` · L101–114 · uses [`IsUnimodular`](../../../General/LinearAlgebra/IntegralLattices.lean/28-IsUnimodular.md#frag-980f5ac6), [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`idealZeta`](../../Mass.lean/09-idealZeta.md#frag-286c357b), [`classGaussSum`](../ClassGaussSums.lean/02-classGaussSum.md#frag-a42189d9)</sub>
+<sub>`frag:ddbcc2fc` · L101–114 · uses [`IsUnimodular`](../../../General/LinearAlgebra/IntegralLattices.lean/28-IsUnimodular.md#frag-980f5ac6), [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`idealZeta`](../../Mass.lean/09-idealZeta.md#frag-286c357b), [`classGaussSum`](../ClassGaussSums.lean/02-classGaussSum.md#frag-a42189d9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -147,7 +148,7 @@ TODO(agent): one line saying what this block is.
       have hw_le : P.modulus w ≤ 1 := modulus_le_one w hw_int
       grw [hw_mul, hw_le, one_pow, one_pow, mul_one, mul_one]
 ```
-<sub>`frag:bb9d19a2` · L116–165 · uses [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`lintegral_le_idealZeta_mul`](../../Mass.lean/11-lintegral_le_idealZeta_mul.md#frag-442158da), [`classGaussSum`](../ClassGaussSums.lean/02-classGaussSum.md#frag-a42189d9), [`exists_unit_sub_mem`](03-exists_unit_sub_mem.md#frag-0673565b), [`exists_ideal_cardQuot_eq`](../FinitePlaceDensity.lean/06-exists_ideal_cardQuot_eq.md#frag-ee58c4a8), [`enorm_classGaussSum_sq_le`](../ClassGaussSums.lean/07-enorm_classGaussSum_sq_le.md#frag-43b2eddf), [`skewMeasure_setOf_mul_mem_sq_le`](02-skewMeasure_setOf_mul_mem_sq_le.md#frag-60454908), [`modulus_le_one`](../FinitePlaceDensity.lean/09-modulus_le_volume-and-1-more.md#frag-c52ab941)</sub>
+<sub>`frag:bb9d19a2` · L116–165 · uses [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`lintegral_le_idealZeta_mul`](../../Mass.lean/11-lintegral_le_idealZeta_mul.md#frag-442158da), [`classGaussSum`](../ClassGaussSums.lean/02-classGaussSum.md#frag-a42189d9), [`exists_unit_sub_mem`](03-exists_unit_sub_mem.md#frag-0673565b), [`exists_ideal_cardQuot_eq`](../FinitePlaceDensity.lean/06-exists_ideal_cardQuot_eq.md#frag-ee58c4a8), [`enorm_classGaussSum_sq_le`](../ClassGaussSums.lean/07-enorm_classGaussSum_sq_le.md#frag-43b2eddf), [`skewMeasure_setOf_mul_mem_sq_le`](02-skewMeasure_setOf_mul_mem_sq_le.md#frag-60454908) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

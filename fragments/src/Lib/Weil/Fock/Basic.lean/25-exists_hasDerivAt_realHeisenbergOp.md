@@ -38,15 +38,20 @@ content_hash: 4f21f0fa97da
 
 **Depends on:**
 - [`holomorphicCoord`, `realVac`](03-realVac-and-2-more.md#frag-e56cd1f8)
+- [`IsVacuum.modelSubmodule`](../../Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-49423749) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`realHeisenberg`](02-realHeisenberg.md#frag-3a63bbef)
 - [`heisenbergDeriv`](05-raiseOp-and-4-more.md#frag-e53e6949)
 - [`realHeisenbergOp`, `fockSpace`](22-fockSpace-and-4-more.md#frag-3aeb96c5)
+- [`heisenbergOp_apply`](../../Construction/HeisenbergModel.lean/22-valueAt_apply-and-2-more.md#frag-1d8c8658) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`beta_mul_realVac`](11-beta_mul_realVac.md#frag-21d1fc8f)
 - [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 - [`Rep.integrated_apply`](../../Construction/HeisenbergModel.lean/31-Rep.integrated_apply-and-1-more.md#frag-251b1cc0) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`integrated_vacElem`](../../Construction/HeisenbergModel.lean/33-Rep.map_integrated-and-4-more.md#frag-054127e4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`differentiableAt_integral_smul_realHeisenbergOp`](23-differentiableAt_integral_smul_realHeisenbergOp.md#frag-0805948e)
 - [`hasFDerivAt_mvPolynomial_eval`](../../../General/Analysis/HolomorphicIntegrals.lean/14-hasFDerivAt_mvPolynomial_eval.md#frag-5a4c39ca) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 - [`eval_heisenbergDeriv`](24-eval_heisenbergDeriv.md#frag-bd8b083f)
+- [`HasDerivAt.map_clm`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-d942b259) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
+- [`valueAt`](../../Construction/HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-6a847983) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
 - [`polyVector`](26-polyVector.md#frag-5dc10160)
@@ -79,7 +84,7 @@ lemma exists_hasDerivAt_realHeisenbergOp {P : MvPolynomial ι ℂ} (v : ι → �
           fockSpace ε)
         0 := by
 ```
-<sub>`frag:68a2149c` · L691–706 · uses [`holomorphicCoord`](03-realVac-and-2-more.md#frag-e56cd1f8), [`realVac`](03-realVac-and-2-more.md#frag-2d111554), [`realHeisenberg`](02-realHeisenberg.md#frag-3a63bbef), [`heisenbergDeriv`](05-raiseOp-and-4-more.md#frag-e53e6949), [`realHeisenbergOp`](22-fockSpace-and-4-more.md#frag-3aeb96c5), [`fockSpace`](22-fockSpace-and-4-more.md#frag-847e0d4f)</sub>
+<sub>`frag:68a2149c` · L691–706 · uses [`holomorphicCoord`](03-realVac-and-2-more.md#frag-e56cd1f8), [`realVac`](03-realVac-and-2-more.md#frag-2d111554), [`IsVacuum.modelSubmodule`](../../Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-49423749), [`realHeisenberg`](02-realHeisenberg.md#frag-3a63bbef), [`heisenbergDeriv`](05-raiseOp-and-4-more.md#frag-e53e6949), [`realHeisenbergOp`](22-fockSpace-and-4-more.md#frag-3aeb96c5), [`fockSpace`](22-fockSpace-and-4-more.md#frag-847e0d4f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -162,7 +167,7 @@ TODO(agent): one line saying what this block is.
     exact (hD.map_clm (valueAt w)).unique h_deriv
   exact ⟨h_mem, hD⟩
 ```
-<sub>`frag:4bdecd60` · L708–770 · uses [`fockSpace`](22-fockSpace-and-4-more.md#frag-847e0d4f), [`holomorphicCoord`](03-realVac-and-2-more.md#frag-e56cd1f8), [`realVac`](03-realVac-and-2-more.md#frag-2d111554), [`realHeisenbergOp`](22-fockSpace-and-4-more.md#frag-3aeb96c5), [`beta_mul_realVac`](11-beta_mul_realVac.md#frag-21d1fc8f), [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342), [`Rep.integrated_apply`](../../Construction/HeisenbergModel.lean/31-Rep.integrated_apply-and-1-more.md#frag-251b1cc0), [`differentiableAt_integral_smul_realHeisenbergOp`](23-differentiableAt_integral_smul_realHeisenbergOp.md#frag-0805948e) +3 more</sub>
+<sub>`frag:4bdecd60` · L708–770 · uses [`fockSpace`](22-fockSpace-and-4-more.md#frag-847e0d4f), [`holomorphicCoord`](03-realVac-and-2-more.md#frag-e56cd1f8), [`realVac`](03-realVac-and-2-more.md#frag-2d111554), [`realHeisenbergOp`](22-fockSpace-and-4-more.md#frag-3aeb96c5), [`heisenbergOp_apply`](../../Construction/HeisenbergModel.lean/22-valueAt_apply-and-2-more.md#frag-1d8c8658), [`beta_mul_realVac`](11-beta_mul_realVac.md#frag-21d1fc8f), [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342), [`Rep.integrated_apply`](../../Construction/HeisenbergModel.lean/31-Rep.integrated_apply-and-1-more.md#frag-251b1cc0) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

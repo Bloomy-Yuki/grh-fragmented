@@ -39,6 +39,7 @@ content_hash: 76008149d4ce
 **Depends on:**
 - [`primeNorm`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`formalParam`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/04-formalParam.md#frag-c7b24b54) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`varpiValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`exists_scaled_formalParam`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/09-exists_scaled_formalParam.md#frag-f371b04c) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
 - [`piPrimeInt`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/20-piPrimeInt.md#frag-fdc0cb97) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
@@ -65,7 +66,7 @@ TODO(agent): one line saying what this block is.
 lemma norm_coeff_formalParam_of_eq_primeNorm_pow {n j : ℕ} (hn : n + 1 = primeNorm d p ^ j) :
     ‖coeff (n + 1) C.formalParam‖ = ((p : ℝ) ^ varpiValuation d p) ^ n := by
 ```
-<sub>`frag:7b421a0d` · L319–323 · uses [`primeNorm`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`formalParam`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/04-formalParam.md#frag-c7b24b54), [`varpiValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a)</sub>
+<sub>`frag:7b421a0d` · L319–323 · uses [`primeNorm`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`formalParam`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/04-formalParam.md#frag-c7b24b54), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`varpiValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
         (mul_left_cancel₀ (hϖ.trans_ne (Real.rpow_pos_of_pos hp _).ne') h_norm)
     _ = ((p : ℝ) ^ varpiValuation d p) ^ n := by rw [hϖ, Real.rpow_neg hp.le, inv_pow, inv_inv]
 ```
-<sub>`frag:ede0cc7f` · L325–338 · uses [`exists_scaled_formalParam`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/09-exists_scaled_formalParam.md#frag-f371b04c), [`piPrimeInt`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/20-piPrimeInt.md#frag-fdc0cb97), [`primeNorm`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`formalParam`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/04-formalParam.md#frag-c7b24b54), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`coeff_seriesToCp`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/02-seriesToCp_eq_map-and-3-more.md#frag-ea5bbd54), [`norm_eq_one_of_piPrimeInt_dvd_sub_one`](17-norm_eq_one_of_piPrimeInt_dvd_sub_one.md#frag-ed66d0c6), [`varpiValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a)</sub>
+<sub>`frag:ede0cc7f` · L325–338 · uses [`exists_scaled_formalParam`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/09-exists_scaled_formalParam.md#frag-f371b04c), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`piPrimeInt`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/20-piPrimeInt.md#frag-fdc0cb97), [`primeNorm`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`formalParam`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/04-formalParam.md#frag-c7b24b54), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`coeff_seriesToCp`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/02-seriesToCp_eq_map-and-3-more.md#frag-ea5bbd54), [`norm_eq_one_of_piPrimeInt_dvd_sub_one`](17-norm_eq_one_of_piPrimeInt_dvd_sub_one.md#frag-ed66d0c6) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

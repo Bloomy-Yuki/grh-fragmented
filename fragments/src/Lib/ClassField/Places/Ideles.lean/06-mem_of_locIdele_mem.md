@@ -107,7 +107,7 @@ TODO(agent): one line saying what this block is.
   have h_one : ideleAt v (a⁻¹ * b) = 1 := by simp [hb_at, hT', hv]
   exact hv_ne h_one
 ```
-<sub>`frag:b5d798df` · L183–205 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`idelesUnitOff`](02-principalIdele-and-5-more.md#frag-d21bb2d1), [`ideleAt`](02-principalIdele-and-5-more.md#frag-7f56aaff), [`exists_finset_cover_mulSupport_ideleAt`](05-exists_finset_cover_mulSupport_ideleAt.md#frag-eaf25530), [`finite_setOf_valued_val_ne_one`](03-locIdele_apply_self-and-9-more.md#frag-4eb6f86a), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`locIdele`](02-principalIdele-and-5-more.md#frag-ca187e23), [`ideleAt_locIdele_of_ne`](03-locIdele_apply_self-and-9-more.md#frag-f1bdb0bc)</sub>
+<sub>`frag:b5d798df` · L183–205 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`idelesUnitOff`](02-principalIdele-and-5-more.md#frag-d21bb2d1), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ideleAt`](02-principalIdele-and-5-more.md#frag-7f56aaff), [`exists_finset_cover_mulSupport_ideleAt`](05-exists_finset_cover_mulSupport_ideleAt.md#frag-eaf25530), [`finite_setOf_valued_val_ne_one`](03-locIdele_apply_self-and-9-more.md#frag-4eb6f86a), [`locIdele`](02-principalIdele-and-5-more.md#frag-ca187e23), [`ideleAt_locIdele_of_ne`](03-locIdele_apply_self-and-9-more.md#frag-f1bdb0bc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

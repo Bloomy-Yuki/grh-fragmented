@@ -44,6 +44,7 @@ content_hash: e16666ba8e57
 - [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsThetaLift`](../../DualPair/WeilAction.lean/40-IsThetaLift.md#frag-4fa61146) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`thetaKernel`](../ThetaKernelDefs.lean/19-thetaKernel.md#frag-7199e005) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
+- [`AutChar.HasWeight`](../../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`hcParameter`, `IsHCParam`, `gramForm`, `highestVector`, `conjWeylRep`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-077bf9b3) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`isHCParam_hcParameter`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/12-hcParameter_strictAnti-and-1-more.md#frag-914b8547) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
@@ -51,8 +52,10 @@ content_hash: e16666ba8e57
 - [`realPairWeil`](../../DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`typeKernel`, `realConv`](../../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`jointHarmonic`](../../Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-714f6241) · `src/Lib/Weil/Lift.lean`
+- [`New.IsHCParam.paramsCorrespond_iff`](03-New.IsHCParam.paramsCorrespond_iff.md#frag-eda5c460)
 - [`New.exists_lift_ofAlgForm_eq_smul`](05-New.exists_lift_ofAlgForm_eq_smul.md#frag-34d677bf)
 - [`span_gramForm_highestVector_comp_eq_top`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/17-span_gramForm_highestVector_comp_eq_top.md#frag-983c5ae4) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`IsHCParam.injective`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/18-highestVector_cyclic-and-3-more.md#frag-f23c6d95) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`polyVector`](../../Fock/Basic.lean/26-polyVector.md#frag-5dc10160) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realPairWeil_polyVector`](../../DualPair/WeilAction.lean/29-realPairWeil_polyVector.md#frag-fff549bb) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`GInf`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -71,6 +74,7 @@ content_hash: e16666ba8e57
 - [`New.DiscreteSeries.integrable_of_compactSpace`](../../../General/Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-215396b9) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`New.strongIntegral_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/05-New.strongIntegral_apply-and-1-more.md#frag-2e294b7b) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 - [`integral_theta_mul_algFormCoeff_add`](06-integral_theta_mul_algFormCoeff_add.md#frag-a3b91b87)
+- [`ParamsCorrespond.isEdge_jointHarmonic`](../../Lift.lean/25-ParamsCorrespond.isEdge_jointHarmonic.md#frag-09e5f250) · `src/Lib/Weil/Lift.lean`
 
 **Used by:**
 - [`exists_unfoldStage_eq_algFormCoeff_of_sourceFn`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/24-exists_unfoldStage_eq_algFormCoeff_of_sourceFn.md#frag-71fd4f26) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
@@ -103,7 +107,7 @@ lemma isThetaLift_thetaKernel [Nonempty n] [Nonempty n'] [DecidableEq n'] [Decid
     {ha : ∀ o : O, (a o n).HasWeight ea (ψ o)} {hb : ∀ o : O, (a o n').HasWeight eb (ψ' o)} :
     IsThetaLift κ e ea a fun o : O ↦ (thetaKernel hκ c (ha o) (hb o) K).lift := by
 ```
-<sub>`frag:95fe47cb` · L284–300 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsLevel`](../../../Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`IsLiftWeight`](../ThetaKernelDefs.lean/04-IsLiftWeight.md#frag-55b1a6c5), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`IsThetaLift`](../../DualPair/WeilAction.lean/40-IsThetaLift.md#frag-4fa61146), [`thetaKernel`](../ThetaKernelDefs.lean/19-thetaKernel.md#frag-7199e005)</sub>
+<sub>`frag:95fe47cb` · L284–300 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsLevel`](../../../Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`IsLiftWeight`](../ThetaKernelDefs.lean/04-IsLiftWeight.md#frag-55b1a6c5), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`IsThetaLift`](../../DualPair/WeilAction.lean/40-IsThetaLift.md#frag-4fa61146), [`thetaKernel`](../ThetaKernelDefs.lean/19-thetaKernel.md#frag-7199e005) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -185,7 +189,7 @@ TODO(agent): one line saying what this block is.
 
 end New
 ```
-<sub>`frag:614e688c` · L302–363 · uses [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`hcParameter`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-077bf9b3), [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`isHCParam_hcParameter`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/12-hcParameter_strictAnti-and-1-more.md#frag-914b8547), [`IsEdge`](../../Lift.lean/16-IsEdge.md#frag-257b496c), [`realPairWeil`](../../DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323), [`typeKernel`](../../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`jointHarmonic`](../../Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-714f6241) +26 more</sub>
+<sub>`frag:614e688c` · L302–363 · uses [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`hcParameter`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-077bf9b3), [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`isHCParam_hcParameter`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/12-hcParameter_strictAnti-and-1-more.md#frag-914b8547), [`IsEdge`](../../Lift.lean/16-IsEdge.md#frag-257b496c), [`realPairWeil`](../../DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323), [`typeKernel`](../../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`jointHarmonic`](../../Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-714f6241) +29 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

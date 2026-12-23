@@ -36,7 +36,10 @@ content_hash: 8ce61db218a8
 **Source:** [`src/New/Spanning/MainTerm/GlobalSieve.lean` L876–927](../../../../../../src/New/Spanning/MainTerm/GlobalSieve.lean#L876-L927) · **File overview:** [GlobalSieve.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`BoundsDecay`](22-GlobalHead-and-6-more.md#frag-b929e84f)
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`Shape.scaledVolumeRatio`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8) · `src/New/Spanning/Bessel/Basic.lean`
@@ -83,7 +86,7 @@ lemma boundsDecay_prod [S.IsAdmissible] :
           dampedPower (𝔰.k - 𝔰.n ^ 7) ‖ξ.1 v‖⁻¹) * S.frequencyDecay T ξ.2)
       (S.decayConst * S.b ^ (2002 * 𝔰.n ^ 9 * numInfPlaces E)) := by
 ```
-<sub>`frag:7ad0ba41` · L876–890 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`BoundsDecay`](22-GlobalHead-and-6-more.md#frag-b929e84f), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`Shape.scaledVolumeRatio`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`dampedPower`](../SieveSystem.lean/02-dampedPower-and-1-more.md#frag-138fd9dc), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`frequencyDecay`](07-frequencyDecay-and-1-more.md#frag-7ecb2aa4) +1 more</sub>
+<sub>`frag:7ad0ba41` · L876–890 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`BoundsDecay`](22-GlobalHead-and-6-more.md#frag-b929e84f), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`Shape.scaledVolumeRatio`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -139,7 +142,7 @@ TODO(agent): one line saying what this block is.
 
 end
 ```
-<sub>`frag:08212198` · L892–927 · uses [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`Shape.scaledVolumeRatio`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8), [`realM`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-d33f8059), [`frameScaleSq`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013), [`frameScaleSq_pos`](../../Unfolding/Setup.lean/09-basisScale_besselFrame-and-5-more.md#frag-610ef8e4), [`frameScaleSq_le_realM_pow`](33-frameScaleSq_le_realM_pow.md#frag-23be1c98), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`dampedPower`](../SieveSystem.lean/02-dampedPower-and-1-more.md#frag-138fd9dc) +8 more</sub>
+<sub>`frag:08212198` · L892–927 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`Shape.scaledVolumeRatio`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8), [`realM`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-d33f8059), [`frameScaleSq`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013), [`frameScaleSq_pos`](../../Unfolding/Setup.lean/09-basisScale_besselFrame-and-5-more.md#frag-610ef8e4), [`frameScaleSq_le_realM_pow`](33-frameScaleSq_le_realM_pow.md#frag-23be1c98) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

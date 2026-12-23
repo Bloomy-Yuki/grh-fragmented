@@ -37,7 +37,10 @@ content_hash: 07fcbe02961d
 
 **Depends on:**
 - [`IsMarked`](03-IsMarked.md#frag-2ab13cba)
-- [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`E`, `Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8)
 - [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -65,7 +68,7 @@ a-place, and `p` is exceptional, so it is inert in `K` and `-p` has odd order mo
 lemma IsMarked.notMem_bPlaces (h : D.IsMarked Λ) (σ : D.Φ)
     (hσ : inducedPlace σ ∈ Λ ∨ star (inducedPlace σ) ∈ Λ) : σ ∉ D.bPlaces := by
 ```
-<sub>`frag:36c32b72` · L381–385 · uses [`IsMarked`](03-IsMarked.md#frag-2ab13cba), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8)</sub>
+<sub>`frag:36c32b72` · L381–385 · uses [`IsMarked`](03-IsMarked.md#frag-2ab13cba), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +107,7 @@ TODO(agent): one line saying what this block is.
       _ = -1 := by rw [h_order, one_pow]
   exact P.d_pow_ne_neg_one 0 (by simpa using congrArg Units.val h_eq)
 ```
-<sub>`frag:f4bcff7e` · L387–405 · uses [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`inducedPlace_eq_or_star_iff`](14-inducedPlace_eq_or_star_iff.md#frag-ed869e24), [`placeClass`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-a4d33d85), [`o₀`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-57665719), [`d_pow_ne_neg_one`](../../../Reduction/Data/FieldsAndPlaces.lean/30-d_pow_ne_neg_one.md#frag-b3ef0bcb)</sub>
+<sub>`frag:f4bcff7e` · L387–405 · uses [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`inducedPlace_eq_or_star_iff`](14-inducedPlace_eq_or_star_iff.md#frag-ed869e24), [`placeClass`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-a4d33d85), [`o₀`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-57665719) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

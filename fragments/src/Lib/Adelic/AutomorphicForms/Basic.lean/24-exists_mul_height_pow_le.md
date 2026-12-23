@@ -38,6 +38,7 @@ content_hash: ee98bf953902
 **Depends on:**
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`exists_height_le_mul`](23-exists_height_le_mul.md#frag-46bcb77d)
 - [`height_pos`](22-one_le_height-and-1-more.md#frag-9393128f)
@@ -69,7 +70,7 @@ theorem exists_mul_height_pow_le (hK : IsCompact K) (C : ℝ) :
   have h_nonneg : 0 ≤ V.height g := (height_pos g).le
   grw [le_abs_self C, h_ht]
 ```
-<sub>`frag:c6d175d9` · L381–391 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`exists_height_le_mul`](23-exists_height_le_mul.md#frag-46bcb77d), [`height_pos`](22-one_le_height-and-1-more.md#frag-9393128f)</sub>
+<sub>`frag:c6d175d9` · L381–391 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`height`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`exists_height_le_mul`](23-exists_height_le_mul.md#frag-46bcb77d), [`height_pos`](22-one_le_height-and-1-more.md#frag-9393128f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

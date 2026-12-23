@@ -38,6 +38,8 @@ content_hash: 11488db6126b
 
 **Depends on:**
 - [`IsParam`](05-IsParam.md#frag-cf21d840)
+- [`CentreSystem`](02-CentreSystem.md#frag-9f0f3b5f)
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsSeparated`](04-IsSeparated.md#frag-367a3af9)
 - [`IsBlockRule`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/03-IsBlockRule.md#frag-128da08a) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
 - [`IsParam.image_eq_union_and_sign_ne_iff`](18-IsParam.image_eq_union_and_sign_ne_iff.md#frag-95e745d4)
@@ -46,7 +48,10 @@ content_hash: 11488db6126b
 - [`IsParam.hasGap`](15-IsParam.hasGap.md#frag-a5f33c57)
 - [`CountsFor`](03-block-and-6-more.md#frag-a5ca7bcc)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`paramsCorrespond_grid_succ_right`](../Parameters.lean/46-paramsCorrespond_grid_succ_right.md#frag-5b003d31) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`paramsCorrespond_neg_gridParam_insert_first`](../Parameters.lean/48-paramsCorrespond_neg_gridParam_insert_first.md#frag-16657d43) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`paramsCorrespond_descentPair`](../Rows.lean/42-paramsCorrespond_descentPair.md#frag-1a3530b3) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
 <a id="frag-e36ff0eb"></a>
@@ -69,7 +74,7 @@ theorem IsParam.isBlockRule_insert_of_down {B' : Finset ι} (hl : X.IsParam B σ
     (h_gap : 500 * (card n + card n') ^ 3 ≤ h) (h_down : X.isUp c = false) :
     IsBlockRule (X.centre c + (card n : ℤ) / 2) (X.centre c + (card n' : ℤ) / 2) l l' := by
 ```
-<sub>`frag:e36ff0eb` · L320–329 · uses [`IsParam`](05-IsParam.md#frag-cf21d840), [`IsSeparated`](04-IsSeparated.md#frag-367a3af9), [`IsBlockRule`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/03-IsBlockRule.md#frag-128da08a)</sub>
+<sub>`frag:e36ff0eb` · L320–329 · uses [`IsParam`](05-IsParam.md#frag-cf21d840), [`CentreSystem`](02-CentreSystem.md#frag-9f0f3b5f), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsSeparated`](04-IsSeparated.md#frag-367a3af9), [`IsBlockRule`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/03-IsBlockRule.md#frag-128da08a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

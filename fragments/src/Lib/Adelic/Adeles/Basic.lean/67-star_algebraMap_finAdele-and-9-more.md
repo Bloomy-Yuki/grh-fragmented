@@ -295,7 +295,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma finAdele_sub_apply : (x - y) w = x w - y w := rfl
 ```
-<sub>`frag:ca09c093` · L991–992</sub>
+<sub>`frag:ca09c093` · L991–992 · uses [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -317,7 +317,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma finAdele_neg_apply : (-x) w = -x w := rfl
 ```
-<sub>`frag:e8cdffdf` · L995–996</sub>
+<sub>`frag:e8cdffdf` · L995–996 · uses [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -339,7 +339,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma finAdele_one_apply : (1 : 𝔸f E) w = 1 := rfl
 ```
-<sub>`frag:cb739ba4` · L999–1000 · uses [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
+<sub>`frag:cb739ba4` · L999–1000 · uses [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -361,7 +361,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma finAdele_pow_apply (k : ℕ) : (x ^ k) w = x w ^ k := rfl
 ```
-<sub>`frag:ef2f1416` · L1003–1004</sub>
+<sub>`frag:ef2f1416` · L1003–1004 · uses [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -383,7 +383,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma finAdele_natCast_apply (k : ℕ) : (k : 𝔸f E) w = k := rfl
 ```
-<sub>`frag:47d765eb` · L1007–1008 · uses [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
+<sub>`frag:47d765eb` · L1007–1008 · uses [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -405,7 +405,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma finAdele_zero_apply : (0 : 𝔸f E) w = 0 := rfl
 ```
-<sub>`frag:76dae42c` · L1011–1012 · uses [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
+<sub>`frag:76dae42c` · L1011–1012 · uses [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

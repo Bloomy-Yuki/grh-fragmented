@@ -38,7 +38,10 @@ content_hash: 793fd4dece59
 
 **Depends on:**
 - [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`heckeValueProd`](../ThreeExchanges.lean/05-heckeValueProd.md#frag-e3832ce5) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -74,7 +77,7 @@ lemma exists_mul_firstFactorPairing_eq : ∃ (C : ℂ) (c : D.Twist → ℂ), �
     ∀ (i : ChoiceIndex j) (g : G D.E (D.signsW j)),
       c ϑ * firstFactorPairing j ϑ i g = firstFactorScale j * choiceFn j i g := by
 ```
-<sub>`frag:b6b74729` · L324–332 · uses [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`heckeValueProd`](../ThreeExchanges.lean/05-heckeValueProd.md#frag-e3832ce5), [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`firstFactorPairing`](19-firstFactor-and-1-more.md#frag-b7b67ff2), [`firstFactorScale`](17-firstFactorScale.md#frag-be822ea9) +1 more</sub>
+<sub>`frag:b6b74729` · L324–332 · uses [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`heckeValueProd`](../ThreeExchanges.lean/05-heckeValueProd.md#frag-e3832ce5), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +105,7 @@ TODO(agent): one line saying what this block is.
         rw [firstFactorPairing_eq_mul_thirdExchangeLeftSide, mul_left_comm]
     _ = firstFactorScale j * choiceFn j i g := by rw [h_eq]
 ```
-<sub>`frag:3c37914b` · L334–341 · uses [`exists_mul_thirdExchangeLeftSide_eq_choiceFn`](../ThreeExchanges.lean/26-exists_mul_thirdExchangeLeftSide_eq_choiceFn.md#frag-51f9dd30), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`firstFactorPairing`](19-firstFactor-and-1-more.md#frag-b7b67ff2), [`firstFactorScale`](17-firstFactorScale.md#frag-be822ea9), [`thirdExchangeLeftSide`](../ThreeExchanges.lean/21-thirdExchangeLeftSide.md#frag-ab6be91e), [`firstFactorPairing_eq_mul_thirdExchangeLeftSide`](20-firstFactorPairing_eq_mul_thirdExchangeLeftSide.md#frag-36f7fc7e), [`choiceFn`](../ExchangeData.lean/12-choiceFn.md#frag-1e4e8eaa)</sub>
+<sub>`frag:3c37914b` · L334–341 · uses [`exists_mul_thirdExchangeLeftSide_eq_choiceFn`](../ThreeExchanges.lean/26-exists_mul_thirdExchangeLeftSide_eq_choiceFn.md#frag-51f9dd30), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`firstFactorPairing`](19-firstFactor-and-1-more.md#frag-b7b67ff2), [`firstFactorScale`](17-firstFactorScale.md#frag-be822ea9), [`thirdExchangeLeftSide`](../ThreeExchanges.lean/21-thirdExchangeLeftSide.md#frag-ab6be91e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

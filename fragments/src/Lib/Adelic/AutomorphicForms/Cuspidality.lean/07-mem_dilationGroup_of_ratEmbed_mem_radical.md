@@ -38,6 +38,7 @@ content_hash: b39dfbc58905
 
 **Depends on:**
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`radical`, `adelicCoords`](04-adelicCoords-and-2-more.md#frag-25247116)
 - [`dilationGroup`](../../Reduction/FirstMinimumShortBases.lean/07-dilationGroup.md#frag-e3afd580) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
@@ -46,6 +47,7 @@ content_hash: b39dfbc58905
 - [`mk_one_mem_dilationGroup_iff`](../UnipotentRadical.lean/02-mk_one_mem_dilationGroup_iff.md#frag-b60cba13) · `src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`
 - [`adelicCoords_injective`, `adelicCoords_gram`, `adelicCoords_gram_eq_zero`](06-adelicCoords_gram-and-5-more.md#frag-c68a6c39)
 - [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`G.adeleMatrix`](../../Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`Space.norm_le_of_oscillation`](22-Space.norm_le_of_oscillation.md#frag-e81ea1b3)
@@ -65,7 +67,7 @@ of `X`, it fixes `A` and `A^⊥ / A` pointwise over `E`. -/
 lemma mem_dilationGroup_of_ratEmbed_mem_radical {ν : U W.J} (hν : W.ratEmbed ν ∈ W.radical X) :
     (ν, 1) ∈ dilationGroup (m := n) X := by
 ```
-<sub>`frag:170bf43b` · L196–199 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`radical`](04-adelicCoords-and-2-more.md#frag-25247116), [`dilationGroup`](../../Reduction/FirstMinimumShortBases.lean/07-dilationGroup.md#frag-e3afd580)</sub>
+<sub>`frag:170bf43b` · L196–199 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`radical`](04-adelicCoords-and-2-more.md#frag-25247116), [`dilationGroup`](../../Reduction/FirstMinimumShortBases.lean/07-dilationGroup.md#frag-e3afd580)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ TODO(agent): one line saying what this block is.
 
 end Space
 ```
-<sub>`frag:893e60e2` · L201–212 · uses [`mem_unipotentRadical_iff`](../UnipotentRadical.lean/05-mem_unipotentRadical_iff.md#frag-45e33957), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`adelicCoords`](04-adelicCoords-and-2-more.md#frag-8078a44a), [`adeleMatrix_ratEmbed`](../../Adeles/StrongApproximation.lean/03-adeleMatrix_ratEmbed.md#frag-52db25eb), [`mk_one_mem_dilationGroup_iff`](../UnipotentRadical.lean/02-mk_one_mem_dilationGroup_iff.md#frag-b60cba13), [`adelicCoords_injective`](06-adelicCoords_gram-and-5-more.md#frag-c68a6c39), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`adelicCoords_gram`](06-adelicCoords_gram-and-5-more.md#frag-83539528) +1 more</sub>
+<sub>`frag:893e60e2` · L201–212 · uses [`mem_unipotentRadical_iff`](../UnipotentRadical.lean/05-mem_unipotentRadical_iff.md#frag-45e33957), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`adelicCoords`](04-adelicCoords-and-2-more.md#frag-8078a44a), [`adeleMatrix_ratEmbed`](../../Adeles/StrongApproximation.lean/03-adeleMatrix_ratEmbed.md#frag-52db25eb), [`mk_one_mem_dilationGroup_iff`](../UnipotentRadical.lean/02-mk_one_mem_dilationGroup_iff.md#frag-b60cba13), [`adelicCoords_injective`](06-adelicCoords_gram-and-5-more.md#frag-c68a6c39), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

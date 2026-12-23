@@ -37,7 +37,9 @@ content_hash: 29cc8b1081a5
 
 **Depends on:**
 - [`IsCuspKernel`](../RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`GInf`, `G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`rapidFunctions`](../Basic.lean/30-rapidFunctions.md#frag-837c4d59) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`exists_norm_mul_height_pow_le`](33-exists_norm_mul_height_pow_le.md#frag-26896852)
 
@@ -69,7 +71,7 @@ theorem IsForm.mem_rapidFunctions (he : IsCuspKernel B e) (hF : V.IsForm e F) :
   obtain ⟨R, h_decay⟩ := V.exists_norm_mul_height_pow_le he K A
   exact ⟨c * R, h_decay hF h_level hc⟩
 ```
-<sub>`frag:f8ee25e3` · L920–932 · uses [`IsCuspKernel`](../RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`rapidFunctions`](../Basic.lean/30-rapidFunctions.md#frag-837c4d59), [`exists_norm_mul_height_pow_le`](33-exists_norm_mul_height_pow_le.md#frag-26896852)</sub>
+<sub>`frag:f8ee25e3` · L920–932 · uses [`IsCuspKernel`](../RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`rapidFunctions`](../Basic.lean/30-rapidFunctions.md#frag-837c4d59), [`exists_norm_mul_height_pow_le`](33-exists_norm_mul_height_pow_le.md#frag-26896852)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: d5f44fe7aff2
 
 **Depends on:**
 - [`LiftLaw`](23-LiftLaw.md#frag-5de22410)
+- [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851)
 - [`New.compUpTo`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/02-New.compUpTo.md#frag-53fc5ade) · `src/Lib/General/LinearAlgebra/TensorChains.lean`
 - [`gluedLift`](54-gluedLift.md#frag-12ca14bb)
@@ -47,6 +49,7 @@ content_hash: d5f44fe7aff2
 - [`compUpTo_direct_mem_ramified`](52-compUpTo_direct_mem_ramified.md#frag-716eb9d1)
 - [`upOperator_pow_mem_ramified`](38-upOperator_mem_ramified-and-1-more.md#frag-ba0a1f94)
 - [`upOperator_compUpTo_direct`](53-upOperator_compUpTo_direct.md#frag-47eaf534)
+- [`glued_eq_direct_direct_upOperator`](51-glued_eq_direct_direct_upOperator.md#frag-895a3aec)
 
 **Used by:**
 - [`doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain`](../../Divisibility/ValuationAtLevel.lean/15-doubleLiftChain_gluedDoubleLiftDatum_eq_smul_chain.md#frag-4f5f822f) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
@@ -79,7 +82,7 @@ lemma compUpTo_gluedLift_eq_smul (law : ∀ j : ℕ, LiftLaw (π j) (π (j + 1))
         ∏ l ∈ range (2 * i + 2), γ l) •
       compUpTo (fun l : ℕ ↦ L l directDatum) (2 * p) ((upOperator (π 0) ^ p) φ) := by
 ```
-<sub>`frag:1d122a91` · L972–988 · uses [`LiftLaw`](23-LiftLaw.md#frag-5de22410), [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851), [`New.compUpTo`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/02-New.compUpTo.md#frag-53fc5ade), [`gluedLift`](54-gluedLift.md#frag-12ca14bb), [`primitiveVectors`](22-primitiveVectors.md#frag-6e2f937a), [`directDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57), [`upOperator`](15-upOperator.md#frag-1ac6c8aa)</sub>
+<sub>`frag:1d122a91` · L972–988 · uses [`LiftLaw`](23-LiftLaw.md#frag-5de22410), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851), [`New.compUpTo`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/02-New.compUpTo.md#frag-53fc5ade), [`gluedLift`](54-gluedLift.md#frag-12ca14bb), [`primitiveVectors`](22-primitiveVectors.md#frag-6e2f937a), [`directDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -135,7 +138,7 @@ end New
 
 end
 ```
-<sub>`frag:2e60f189` · L990–1025 · uses [`New.compUpTo`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/02-New.compUpTo.md#frag-53fc5ade), [`directDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57), [`upOperator`](15-upOperator.md#frag-1ac6c8aa), [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851), [`compUpTo_direct_mem_ramified`](52-compUpTo_direct_mem_ramified.md#frag-716eb9d1), [`upOperator_pow_mem_ramified`](38-upOperator_mem_ramified-and-1-more.md#frag-ba0a1f94), [`upOperator_compUpTo_direct`](53-upOperator_compUpTo_direct.md#frag-47eaf534), [`primitiveVectors`](22-primitiveVectors.md#frag-6e2f937a) +1 more</sub>
+<sub>`frag:2e60f189` · L990–1025 · uses [`New.compUpTo`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/02-New.compUpTo.md#frag-53fc5ade), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`directDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57), [`upOperator`](15-upOperator.md#frag-1ac6c8aa), [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851), [`compUpTo_direct_mem_ramified`](52-compUpTo_direct_mem_ramified.md#frag-716eb9d1), [`upOperator_pow_mem_ramified`](38-upOperator_mem_ramified-and-1-more.md#frag-ba0a1f94) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

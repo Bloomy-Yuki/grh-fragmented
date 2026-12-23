@@ -37,6 +37,7 @@ content_hash: 7907a1530f6d
 
 **Depends on:**
 - [`LocField`](04-LocField-and-5-more.md#frag-1be7107f)
+- [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -52,7 +53,7 @@ content_hash: 7907a1530f6d
 ```lean4
 instance : CharZero (LocField w) := algebraRat.charZero _
 ```
-<sub>`frag:b43ca9e0` · L683–683 · uses [`LocField`](04-LocField-and-5-more.md#frag-1be7107f)</sub>
+<sub>`frag:b43ca9e0` · L683–683 · uses [`LocField`](04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

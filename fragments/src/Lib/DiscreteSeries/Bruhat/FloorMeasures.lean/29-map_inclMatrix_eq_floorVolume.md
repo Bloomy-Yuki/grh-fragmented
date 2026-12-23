@@ -37,6 +37,7 @@ content_hash: a22b7183f2c8
 
 **Depends on:**
 - [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`FloorGroups.floorVolume`](24-FloorGroups.floorVolume.md#frag-280ea19e)
@@ -66,7 +67,7 @@ lemma map_inclMatrix_eq_floorVolume (f : n → 𝔰.BesselIndex)
     (hf_range : ∀ i : 𝔰.BesselIndex, i ∈ Set.range f ↔ l ≤ floorOf i := by simp) :
     volume.map (inclMatrix A f *ᵥ ·) = floorVolume l := by
 ```
-<sub>`frag:050a3cd3` · L603–608 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`FloorGroups.floorVolume`](24-FloorGroups.floorVolume.md#frag-280ea19e)</sub>
+<sub>`frag:050a3cd3` · L603–608 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`FloorGroups.floorVolume`](24-FloorGroups.floorVolume.md#frag-280ea19e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ TODO(agent): one line saying what this block is.
   rw [floorVolume, ← (measurePreserving_inclMatrix e).map_eq]
   simp (disch := fun_prop) [Measure.map_map, comp_def, h_incl]
 ```
-<sub>`frag:9b485559` · L610–616 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`mul_inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/08-signMatrix_one-and-3-more.md#frag-aa24ced3), [`FloorGroups.floorVolume`](24-FloorGroups.floorVolume.md#frag-280ea19e), [`measurePreserving_inclMatrix`](27-measurePreserving_inclMatrix.md#frag-59752bc4)</sub>
+<sub>`frag:9b485559` · L610–616 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`mul_inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/08-signMatrix_one-and-3-more.md#frag-aa24ced3), [`FloorGroups.floorVolume`](24-FloorGroups.floorVolume.md#frag-280ea19e), [`measurePreserving_inclMatrix`](27-measurePreserving_inclMatrix.md#frag-59752bc4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

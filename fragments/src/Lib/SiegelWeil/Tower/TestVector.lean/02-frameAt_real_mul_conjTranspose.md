@@ -39,6 +39,9 @@ content_hash: 02fa6d8c5dd6
 **Depends on:**
 - [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`IsAdapted`](../../../Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`atRealPlace`](../../SingularForms/CentreCoefficients.lean/12-atRealPlace-and-1-more.md#frag-900f21a3) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`frameAt`](../../../Weil/MixedModel/IsotropicSplitting.lean/50-frameAt.md#frag-769a164e) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`Exchange.IsOrthoIntegral`](../../../Weil/MixedModel/IsotropicSplitting.lean/05-Exchange.IsOrthoIntegral.md#frag-44975a09) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
@@ -66,7 +69,7 @@ lemma frameAt_real_mul_conjTranspose (h : D.IsAdapted 1 b) (w : InfinitePlace E)
   exact (mul_eq_one_comm_of_card_eq ((r ⊕ r) ⊕ n') n ℂ (by simp +arith [D.card_eq])).1
     (h_orthonormal w)
 ```
-<sub>`frag:9f74a846` · L56–64 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsAdapted`](../../../Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`atRealPlace`](../../SingularForms/CentreCoefficients.lean/12-atRealPlace-and-1-more.md#frag-900f21a3), [`frameAt`](../../../Weil/MixedModel/IsotropicSplitting.lean/50-frameAt.md#frag-769a164e), [`Exchange.IsOrthoIntegral`](../../../Weil/MixedModel/IsotropicSplitting.lean/05-Exchange.IsOrthoIntegral.md#frag-44975a09)</sub>
+<sub>`frag:9f74a846` · L56–64 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsAdapted`](../../../Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`atRealPlace`](../../SingularForms/CentreCoefficients.lean/12-atRealPlace-and-1-more.md#frag-900f21a3), [`frameAt`](../../../Weil/MixedModel/IsotropicSplitting.lean/50-frameAt.md#frag-769a164e), [`Exchange.IsOrthoIntegral`](../../../Weil/MixedModel/IsotropicSplitting.lean/05-Exchange.IsOrthoIntegral.md#frag-44975a09)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

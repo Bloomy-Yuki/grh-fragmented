@@ -39,7 +39,10 @@ content_hash: 1afd5739b2fb
 **Depends on:**
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`LValueData.centralRep`](02-LValueData.centralRep-and-1-more.md#frag-8edf714b)
 - [`range_groupAlgAction_mem_invtSubmodule`](../../TestedForms.lean/22-range_groupAlgAction_mem_invtSubmodule.md#frag-a95b9964) · `src/New/OneLift/TestedForms.lean`
 - [`LValueData.coe_centralRep_apply`](03-LValueData.coe_centralRep_apply-and-1-more.md#frag-afec9155)
@@ -72,7 +75,7 @@ lemma LValueData.centralRep_mem_range_groupAlgAction (z : Gf D.E Unit)
     DescentPair.coe_formAction, coe_centralRep_apply, map_smul,
     algFormRep_scalarFin_apply_comm]
 ```
-<sub>`frag:12c16cc3` · L144–155 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`LValueData.centralRep`](02-LValueData.centralRep-and-1-more.md#frag-8edf714b), [`range_groupAlgAction_mem_invtSubmodule`](../../TestedForms.lean/22-range_groupAlgAction_mem_invtSubmodule.md#frag-a95b9964), [`LValueData.coe_centralRep_apply`](03-LValueData.coe_centralRep_apply-and-1-more.md#frag-afec9155), [`DescentPair.coe_formAction`](../../../Determinant/Norms/AdjointThetaLift.lean/03-DescentPair.coe_formAction.md#frag-76d32471), [`LValueData.algFormRep_scalarFin_apply_comm`](08-LValueData.algFormRep_scalarFin_apply_comm.md#frag-bd3dceda)</sub>
+<sub>`frag:12c16cc3` · L144–155 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e), [`LValueData.centralRep`](02-LValueData.centralRep-and-1-more.md#frag-8edf714b), [`range_groupAlgAction_mem_invtSubmodule`](../../TestedForms.lean/22-range_groupAlgAction_mem_invtSubmodule.md#frag-a95b9964) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

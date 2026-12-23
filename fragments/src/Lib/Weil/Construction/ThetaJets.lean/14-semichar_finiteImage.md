@@ -36,6 +36,7 @@ content_hash: 1669be4672df
 **Source:** [`src/Lib/Weil/Construction/ThetaJets.lean` L271–318](../../../../../../src/Lib/Weil/Construction/ThetaJets.lean#L271-L318) · **File overview:** [ThetaJets.lean](README.md)
 
 **Depends on:**
+- [`traceOne`](../WeilData.lean/04-scaleIdele-and-1-more.md#frag-27d076a0) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`RealComplexForm`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`semichar`](../FiniteMultiplier.lean/08-semichar.md#frag-26368a4f) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`finiteImage`](../../../General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
@@ -79,7 +80,7 @@ lemma semichar_finiteImage {b : (InfinitePlace E × n → ℂ) →L[ℂ] Infinit
     (hB : ∀ l z : InfinitePlace E × n → ℂ, B l z = star l ⬝ᵥ z) :
     semichar (finiteImage γ) = (canonicalMultiplier B b (-realImage γ))⁻¹ := by
 ```
-<sub>`frag:6bb3f3f6` · L271–281 · uses [`RealComplexForm`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a), [`semichar`](../FiniteMultiplier.lean/08-semichar.md#frag-26368a4f), [`finiteImage`](../../../General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0), [`ThetaTori.canonicalMultiplier`](../../../Shimura/ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b), [`realImage`](08-realImage.md#frag-45726507)</sub>
+<sub>`frag:6bb3f3f6` · L271–281 · uses [`traceOne`](../WeilData.lean/04-scaleIdele-and-1-more.md#frag-27d076a0), [`RealComplexForm`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a), [`semichar`](../FiniteMultiplier.lean/08-semichar.md#frag-26368a4f), [`finiteImage`](../../../General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0), [`ThetaTori.canonicalMultiplier`](../../../Shimura/ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b), [`realImage`](08-realImage.md#frag-45726507)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

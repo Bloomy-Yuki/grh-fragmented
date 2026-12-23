@@ -37,6 +37,7 @@ content_hash: e738c753d09c
 
 **Depends on:**
 - [`IsDisintegration`](../../../../Lib/General/Measure/QuadricDisintegration.lean/13-IsDisintegration.md#frag-233cecf4) · `src/Lib/General/Measure/QuadricDisintegration.lean`
+- [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`skewUnitMul`](../../../../Lib/General/Measure/QuadricDisintegration.lean/22-skewUnitMul.md#frag-3b5afcc8) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 
 **Used by:**
@@ -75,7 +76,7 @@ def Place.normFiberMeasure [DecidableEq κ] : skewAdjoint A → Measure (κ → 
   Classical.epsilon fun l : skewAdjoint A → Measure (κ → A) ↦
     P.IsDisintegration volume (1 : Matrix κ κ A) l
 ```
-<sub>`frag:8597169b` · L81–89 · uses [`IsDisintegration`](../../../../Lib/General/Measure/QuadricDisintegration.lean/13-IsDisintegration.md#frag-233cecf4)</sub>
+<sub>`frag:8597169b` · L81–89 · uses [`IsDisintegration`](../../../../Lib/General/Measure/QuadricDisintegration.lean/13-IsDisintegration.md#frag-233cecf4), [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +103,7 @@ def lastEntrySphereIndex (π : Aˣ) (t : A) : skewAdjoint A :=
   P.skewUnitMul (↑(π * star π)⁻¹ * t * star t - π * star (π : A)) <| by
     simp [mul_comm, mul_left_comm, mul_assoc]
 ```
-<sub>`frag:cde87387` · L92–98 · uses [`skewUnitMul`](../../../../Lib/General/Measure/QuadricDisintegration.lean/22-skewUnitMul.md#frag-3b5afcc8)</sub>
+<sub>`frag:cde87387` · L92–98 · uses [`skewUnitMul`](../../../../Lib/General/Measure/QuadricDisintegration.lean/22-skewUnitMul.md#frag-3b5afcc8), [`Place`](../../../../Lib/General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,6 +36,7 @@ content_hash: 2643255ac210
 **Source:** [`src/Lib/Cohomology/Etale/RelativeChains.lean` L198–231](../../../../../../src/Lib/Cohomology/Etale/RelativeChains.lean#L198-L231) · **File overview:** [RelativeChains.lean](README.md)
 
 **Depends on:**
+- [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`locallyZero`](09-zeroSection-and-1-more.md#frag-f09e9e41)
 - [`abCoker.π`, `abCoker`](../Basic.lean/57-abCoker-and-5-more.md#frag-6fc9bfaa) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -45,6 +46,7 @@ content_hash: 2643255ac210
 - [`isCohomEquiv_quotient_of_acyclic`](../../../General/Algebra/LongExactSequences.lean/25-isCohomEquiv_quotient_of_acyclic.md#frag-0e870ede) · `src/Lib/General/Algebra/LongExactSequences.lean`
 - [`kerComplex_shortExact`](../../../General/Algebra/LongExactSequences.lean/28-kerComplex_shortExact.md#frag-dd8df129) · `src/Lib/General/Algebra/LongExactSequences.lean`
 - [`isCohomEquiv_iff_subsingleton`](../../../General/Algebra/LongExactSequences.lean/24-isCohomEquiv_iff_subsingleton.md#frag-5cddf0b9) · `src/Lib/General/Algebra/LongExactSequences.lean`
+- [`IsCohomEquiv.comp_iff`](../Basic.lean/39-IsCohomEquiv.comp_iff-and-1-more.md#frag-daadb43d) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
 - [`LocalIso.isCohomEquiv`](12-LocalIso.isCohomEquiv.md#frag-6878cb30)
@@ -71,7 +73,7 @@ lemma isCohomEquiv_of_locallyZero
     (h_coker : ∀ (c : C) (t : N.obj c), abCoker.π α c t ∈ locallyZero F (abCoker α) c) :
     IsCohomEquiv F α := by
 ```
-<sub>`frag:6fc7abd8` · L198–207 · uses [`locallyZero`](09-zeroSection-and-1-more.md#frag-f09e9e41), [`abCoker.π`](../Basic.lean/57-abCoker-and-5-more.md#frag-6fc9bfaa), [`abCoker`](../Basic.lean/57-abCoker-and-5-more.md#frag-4927a93c), [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff)</sub>
+<sub>`frag:6fc7abd8` · L198–207 · uses [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`locallyZero`](09-zeroSection-and-1-more.md#frag-f09e9e41), [`abCoker.π`](../Basic.lean/57-abCoker-and-5-more.md#frag-6fc9bfaa), [`abCoker`](../Basic.lean/57-abCoker-and-5-more.md#frag-4927a93c), [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +116,7 @@ TODO(agent): one line saying what this block is.
       (kerComplex_shortExact (α := abCoker.π α) fun _ ↦ mk_surjective)).2 cok_acyclic
   exact (eqv_onto.comp_iff.2 eqv_incl : IsCohomEquiv F (onto ≫ (kerComplex (abCoker.π α)).f))
 ```
-<sub>`frag:4a1df8e6` · L209–231 · uses [`kerComplex`](../../../General/Algebra/LongExactSequences.lean/27-kerComplex.md#frag-c4b48cbe), [`abCoker.π`](../Basic.lean/57-abCoker-and-5-more.md#frag-6fc9bfaa), [`H`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`cohomology_eq_zero_of_locallyZero`](10-cohomology_eq_zero_of_locallyZero.md#frag-ca81503f), [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`isCohomEquiv_quotient_of_acyclic`](../../../General/Algebra/LongExactSequences.lean/25-isCohomEquiv_quotient_of_acyclic.md#frag-0e870ede), [`kerComplex_shortExact`](../../../General/Algebra/LongExactSequences.lean/28-kerComplex_shortExact.md#frag-dd8df129), [`abCoker`](../Basic.lean/57-abCoker-and-5-more.md#frag-4927a93c) +1 more</sub>
+<sub>`frag:4a1df8e6` · L209–231 · uses [`kerComplex`](../../../General/Algebra/LongExactSequences.lean/27-kerComplex.md#frag-c4b48cbe), [`abCoker.π`](../Basic.lean/57-abCoker-and-5-more.md#frag-6fc9bfaa), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`cohomology_eq_zero_of_locallyZero`](10-cohomology_eq_zero_of_locallyZero.md#frag-ca81503f), [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`isCohomEquiv_quotient_of_acyclic`](../../../General/Algebra/LongExactSequences.lean/25-isCohomEquiv_quotient_of_acyclic.md#frag-0e870ede), [`kerComplex_shortExact`](../../../General/Algebra/LongExactSequences.lean/28-kerComplex_shortExact.md#frag-dd8df129) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

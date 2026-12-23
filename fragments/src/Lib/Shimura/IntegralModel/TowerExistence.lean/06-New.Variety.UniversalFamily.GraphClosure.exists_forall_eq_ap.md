@@ -53,7 +53,8 @@ content_hash: 6b0dce730241
 - [`datumPoint_eq_iff`](../UniversalFamily.lean/26-isPointOf_datumPoint-and-2-more.md#frag-1a8a24d9) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`ratConj`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-d967a0a8) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.Variety.exists_model`](13-New.Variety.exists_model.md#frag-857ea4e3)
 <!-- /frag:links -->
 
 <a id="frag-405e04d2"></a>

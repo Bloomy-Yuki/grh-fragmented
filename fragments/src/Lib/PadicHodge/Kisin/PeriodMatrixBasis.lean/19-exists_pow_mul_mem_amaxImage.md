@@ -38,8 +38,9 @@ content_hash: 24956c4e36ce
 
 **Depends on:**
 - [`IsPeriodMatrix`](10-IsPeriodMatrix.md#frag-ec41f219)
-- [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`E`](../Charts.lean/20-E.md#frag-8b1e2845) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
@@ -74,7 +75,7 @@ lemma exists_pow_mul_mem_amaxImage (hU : c.IsPeriodMatrix U h v) :
       U *ᵥ c.extendToBPlus f ∘ y = c.E.val ^ h • w →
       ∀ i : d, p ^ m * w i ∈ amaxImage := by
 ```
-<sub>`frag:bb4e20ae` · L386–393 · uses [`IsPeriodMatrix`](10-IsPeriodMatrix.md#frag-ec41f219), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`extendToBPlus`](../Bicommutant.lean/09-extendToBPlus.md#frag-ff22ca14), [`amaxImage`](../../PeriodRings/CrystallineRings.lean/03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3)</sub>
+<sub>`frag:bb4e20ae` · L386–393 · uses [`IsPeriodMatrix`](10-IsPeriodMatrix.md#frag-ec41f219), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`extendToBPlus`](../Bicommutant.lean/09-extendToBPlus.md#frag-ff22ca14) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +114,7 @@ TODO(agent): one line saying what this block is.
     simpa [map_p_pow_mul] using c.extendToBPlus_mem_amaxImage f _ (hn hWU hUy_int j)
   simpa [pow_add, mul_assoc] using hk h_eq h_hat_int i
 ```
-<sub>`frag:3cc7de45` · L395–413 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`exists_mulVec_mulVec_eq_smul`](18-mulVec_injective-and-1-more.md#frag-ff5d6da7), [`amaxImage`](../../PeriodRings/CrystallineRings.lean/03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3), [`exists_p_pow_mul_mem_amaxImage`](14-exists_p_pow_mul_mem_amaxImage.md#frag-b8595341), [`associated_E_mul_tau_mu`](06-associated_E_mul_tau_mu-and-1-more.md#frag-53718aa4), [`mulVec_injective`](18-mulVec_injective-and-1-more.md#frag-72e683e4) +3 more</sub>
+<sub>`frag:3cc7de45` · L395–413 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`exists_mulVec_mulVec_eq_smul`](18-mulVec_injective-and-1-more.md#frag-ff5d6da7), [`amaxImage`](../../PeriodRings/CrystallineRings.lean/03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3), [`exists_p_pow_mul_mem_amaxImage`](14-exists_p_pow_mul_mem_amaxImage.md#frag-b8595341), [`associated_E_mul_tau_mu`](06-associated_E_mul_tau_mu-and-1-more.md#frag-53718aa4) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

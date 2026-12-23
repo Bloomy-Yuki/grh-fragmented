@@ -38,6 +38,7 @@ content_hash: ca7b703f18dc
 
 **Depends on:**
 - [`twistedTranslate`, `θ`](../Basic.lean/40-fragment-and-7-more.md#frag-01840604) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`RealComplexForm`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`theta_eq_zero_iff`](03-theta_mem-and-3-more.md#frag-89dca075)
 - [`deriv_θ_ne_zero`](04-deriv_-_ne_zero.md#frag-0f771dd6)
@@ -61,7 +62,7 @@ lemma deriv_twistedTranslate_theta_comp_mul_ne_zero (u : ℂ) {a z : ℂ} (ha : 
     (hz : C.twistedTranslate 1 u C.θ (a * z) = 0) :
     deriv (fun w : ℂ ↦ C.twistedTranslate 1 u C.θ (a * w)) z ≠ 0 := by
 ```
-<sub>`frag:b6d29225` · L748–752 · uses [`twistedTranslate`](../Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
+<sub>`frag:b6d29225` · L748–752 · uses [`twistedTranslate`](../Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +90,7 @@ TODO(agent): one line saying what this block is.
     deriv_comp_add_const]
   exact smul_ne_zero ha (mul_ne_zero (exp_ne_zero _) (C.deriv_θ_ne_zero (C.theta_eq_zero_iff.1 hθ)))
 ```
-<sub>`frag:c1f61e78` · L754–761 · uses [`twistedTranslate`](../Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`RealComplexForm`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a), [`theta_eq_zero_iff`](03-theta_mem-and-3-more.md#frag-89dca075), [`deriv_θ_ne_zero`](04-deriv_-_ne_zero.md#frag-0f771dd6)</sub>
+<sub>`frag:c1f61e78` · L754–761 · uses [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`twistedTranslate`](../Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`RealComplexForm`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a), [`theta_eq_zero_iff`](03-theta_mem-and-3-more.md#frag-89dca075), [`deriv_θ_ne_zero`](04-deriv_-_ne_zero.md#frag-0f771dd6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

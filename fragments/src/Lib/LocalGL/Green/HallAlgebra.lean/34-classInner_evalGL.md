@@ -39,6 +39,7 @@ content_hash: 27b239ed3c44
 - [`classInner`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-87677f1e) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Hall.evalGL`](06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1)
+- [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31)
 - [`rankInner`](25-blockAverage-and-7-more.md#frag-ee12d5ec)
 - [`rankInner_eq_classInner_simClassOf`](33-rankInner_eq_classInner_simClassOf.md#frag-7617a2d2)
 - [`finMean_equiv`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-5b0faccb) · `src/Lib/General/Groups/CharacterTheory.lean`
@@ -70,7 +71,7 @@ lemma classInner_evalGL [DecidableEq ι] :
     finMean_equiv Matrix.GeneralLinearGroup.toLin.1]
   rfl
 ```
-<sub>`frag:29a43d31` · L868–874 · uses [`classInner`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-87677f1e), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Hall.evalGL`](06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1), [`rankInner`](25-blockAverage-and-7-more.md#frag-ee12d5ec), [`rankInner_eq_classInner_simClassOf`](33-rankInner_eq_classInner_simClassOf.md#frag-7617a2d2), [`finMean_equiv`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-5b0faccb)</sub>
+<sub>`frag:29a43d31` · L868–874 · uses [`classInner`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-87677f1e), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Hall.evalGL`](06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1), [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31), [`rankInner`](25-blockAverage-and-7-more.md#frag-ee12d5ec), [`rankInner_eq_classInner_simClassOf`](33-rankInner_eq_classInner_simClassOf.md#frag-7617a2d2), [`finMean_equiv`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-5b0faccb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

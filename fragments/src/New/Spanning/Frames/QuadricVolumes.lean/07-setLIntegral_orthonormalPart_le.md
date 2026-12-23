@@ -37,9 +37,12 @@ content_hash: 6f8c820d50f2
 **Source:** [`src/New/Spanning/Frames/QuadricVolumes.lean` L174–213](../../../../../../src/New/Spanning/Frames/QuadricVolumes.lean#L174-L213) · **File overview:** [QuadricVolumes.lean](README.md)
 
 **Depends on:**
-- [`Shape.BesselIndex`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.BesselIndex`, `Shape.Form`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FreeIndex`, `orthonormalPart`, `freeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c) · `src/New/Spanning/Frames/Levels.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`FloorGroups.floorVolume`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/24-FloorGroups.floorVolume.md#frag-280ea19e) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
 - [`Shape.Form.splitGram`, `Floors.hyperbolicGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HyperbolicBasis.floorBasis`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/32-HyperbolicBasis.floorBasis.md#frag-46a38783) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -49,6 +52,7 @@ content_hash: 6f8c820d50f2
 - [`exists_blocks`](03-exists_blocks.md#frag-d1ae9889)
 - [`setLIntegral_map_floorBasis_le`](06-setLIntegral_map_floorBasis_le.md#frag-9ebeaaec)
 - [`volume_pow_mul_le`](05-volume_pow_mul_le.md#frag-d8b8b1ba)
+- [`IsSolvedIn.setLIntegral_le`](../../../../Lib/DiscreteSeries/Bruhat/FourierKernels.lean/23-IsSolvedIn.setLIntegral_le.md#frag-3353f3fe) · `src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean`
 
 **Used by:**
 - [`floorMassLe_depth_pow`](../Depth.lean/12-floorMassLe_depth_pow.md#frag-d7f171e1) · `src/New/Spanning/Frames/Depth.lean`
@@ -80,7 +84,7 @@ lemma setLIntegral_orthonormalPart_le {ρ : Measure (𝔰.BesselIndex → A)}
     ∫⁻ y : 𝔰.BesselIndex → A in Γ.vecsOfSize j,
       φ (F.orthonormalPartᴴ *ᵥ T.splitGram *ᵥ y) ∂ρ ≤ Γ.loss ^ (99 * 𝔰.n * (j + 6)) * B := by
 ```
-<sub>`frag:098c089a` · L174–186 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`FreeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c), [`FloorGroups.floorVolume`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/24-FloorGroups.floorVolume.md#frag-280ea19e), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
+<sub>`frag:098c089a` · L174–186 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FreeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-d143947c), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`FloorGroups.floorVolume`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/24-FloorGroups.floorVolume.md#frag-280ea19e), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +130,7 @@ TODO(agent): one line saying what this block is.
   simpa only [Function.comp_assoc, comp_elim] using
     inr_injective.comp (inr_injective.comp (inl_injective.comp h_disjoint))
 ```
-<sub>`frag:73e6bcc6` · L188–213 · uses [`orthonormalPart`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-52a5555e), [`freeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-a92174d5), [`HyperbolicBasis.floorBasis`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/32-HyperbolicBasis.floorBasis.md#frag-46a38783), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`FloorPairs`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/31-FloorPairs-and-1-more.md#frag-39c8b824), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`planeSumGram`](../../../../Lib/General/Measure/QuadricDisintegration.lean/10-planeSumGram-and-1-more.md#frag-d76865b4), [`Floors.hyperbolicGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-ba0b4a82) +4 more</sub>
+<sub>`frag:73e6bcc6` · L188–213 · uses [`orthonormalPart`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-52a5555e), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`freeIndex`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-a92174d5), [`HyperbolicBasis.floorBasis`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/32-HyperbolicBasis.floorBasis.md#frag-46a38783), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

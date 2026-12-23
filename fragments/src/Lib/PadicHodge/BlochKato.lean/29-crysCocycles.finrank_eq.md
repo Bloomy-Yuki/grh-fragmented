@@ -40,6 +40,7 @@ content_hash: 0c508a430d4f
 - [`HasJumps`](../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-9101e40a) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`overZp`](../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`crysCocycles`](../Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`crysCocycles.finite_and_finrank_eq_of_rank_eq`](24-crysCocycles.finite_and_finrank_eq_of_rank_eq.md#frag-743f2048)
 - [`IsPotentiallyCrystalline.exists_hodge_basis`](06-IsPotentiallyCrystalline.exists_hodge_basis.md#frag-c3e83966)
 - [`BdR`](../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
@@ -64,6 +65,8 @@ content_hash: 0c508a430d4f
 - [`Period.IsPotentiallyCrystalline.index_mul_index_dual`](../../ClassField/LocalDuality/CrystallineDuality.lean/23-Period.IsPotentiallyCrystalline.index_mul_index_dual.md#frag-fa7a4d3b) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`crysCocycles.fg`](30-crysCocycles.fg.md#frag-e08ea1f8)
 - [`IsPotentiallyCrystalline.exists_coboundary_eq_smul`](31-IsPotentiallyCrystalline.exists_coboundary_eq_smul.md#frag-28aac951)
+- [`finrank_crysCocycles_eq_add_neg_jumps`](../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/03-finrank_crysCocycles_eq_add_neg_jumps.md#frag-5b3935e7) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
+- [`normLength_dualDefect_le_of_hasCupExponent`](../../../New/Congruences/LocalLoss/CrystallineCocycles.lean/04-normLength_dualDefect_le_of_hasCupExponent.md#frag-7edaac51) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
 <!-- /frag:links -->
 
 <a id="frag-f460ad4b"></a>
@@ -84,7 +87,7 @@ lemma crysCocycles.finrank_eq (h : IsPotentiallyCrystalline ρ) {J : Multiset �
     Module.Finite ℤ_[p] (crysCocycles ρ) ∧
       finrank ℤ_[p] (crysCocycles ρ) = finrank ℤ_[p] T + 𝒥.toGp.range.index * J.countP (· < 0) := by
 ```
-<sub>`frag:f460ad4b` · L742–749 · uses [`IsPotentiallyCrystalline`](../Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`HasJumps`](../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-9101e40a), [`overZp`](../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`crysCocycles`](../Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2)</sub>
+<sub>`frag:f460ad4b` · L742–749 · uses [`IsPotentiallyCrystalline`](../Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`HasJumps`](../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-9101e40a), [`overZp`](../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`crysCocycles`](../Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

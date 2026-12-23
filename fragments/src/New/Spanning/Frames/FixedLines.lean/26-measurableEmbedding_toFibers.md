@@ -45,6 +45,7 @@ content_hash: a5aca6abdaf1
 - [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`placeFiber`, `evalFiber`](17-placeFiber-and-1-more.md#frag-3635648f)
+- [`_root_.Finset.StarStable`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/18-_root_.Finset.StarStable.md#frag-0d6c967f) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 - [`toFibers`](20-toFibers.md#frag-bb827fa6)
 - [`continuous_map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/27-continuous_map.md#frag-fce38e29) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`map_splitGram_latticeMiddle`](../../Unfolding/BesselLevelStructure.lean/02-map_splitGram_latticeMiddle-and-2-more.md#frag-60168097) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
@@ -76,7 +77,7 @@ variable {E : Type} {𝔰 : Shape} [Field E] [CMType E] {S : Filling E 𝔰}
 the unitary groups over the fibres of `blk` is a measurable embedding. -/
 lemma measurableEmbedding_toFibers : MeasurableEmbedding (S.toFibers T blk) := by
 ```
-<sub>`frag:2667b951` · L660–670 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) +3 more</sub>
+<sub>`frag:2667b951` · L660–670 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
   refine (eq_iff_evalFiber_eq blk).2 fun i ↦ ?_
   rw [← toFibers_apply, ← toFibers_apply, hxy]
 ```
-<sub>`frag:f70ed5f3` · L672–679 · uses [`toFibers`](20-toFibers.md#frag-bb827fa6), [`continuous_map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/27-continuous_map.md#frag-fce38e29), [`map_splitGram_latticeMiddle`](../../Unfolding/BesselLevelStructure.lean/02-map_splitGram_latticeMiddle-and-2-more.md#frag-60168097), [`evalFiber`](17-placeFiber-and-1-more.md#frag-855bd2e7), [`eq_iff_evalFiber_eq`](18-evalFiber_apply-and-3-more.md#frag-76bc96c6), [`toFibers_apply`](21-toFibers_apply-and-1-more.md#frag-8ab8e6a6)</sub>
+<sub>`frag:f70ed5f3` · L672–679 · uses [`toFibers`](20-toFibers.md#frag-bb827fa6), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`continuous_map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/27-continuous_map.md#frag-fce38e29), [`map_splitGram_latticeMiddle`](../../Unfolding/BesselLevelStructure.lean/02-map_splitGram_latticeMiddle-and-2-more.md#frag-60168097), [`evalFiber`](17-placeFiber-and-1-more.md#frag-855bd2e7), [`eq_iff_evalFiber_eq`](18-evalFiber_apply-and-3-more.md#frag-76bc96c6) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

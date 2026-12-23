@@ -37,6 +37,7 @@ content_hash: 73374b4612f7
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`, `k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`IsNearPair`](05-IsNearPair.md#frag-2dd4716a)
@@ -45,7 +46,8 @@ content_hash: 73374b4612f7
 - [`IsNearPair.partner_eq`, `IsNearPair.pow_mul_mem`, `IsNearPair.pos`](06-IsNearPair.ne_d-and-6-more.md#frag-faaafdc2)
 - [`notMem_bPlaces_of_two_partners`](04-notMem_bPlaces_of_two_partners.md#frag-e299e428)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`powerDegree_add_partnerDegree_le_of_isNearPair`](../Cases.lean/23-powerDegree_add_partnerDegree_le_of_isNearPair.md#frag-9dcfb550) · `src/New/Derivatives/Sharpness/Cases.lean`
 <!-- /frag:links -->
 
 <a id="frag-4d283ccc"></a>
@@ -63,7 +65,7 @@ lemma IsNearPair.end_ne_start {D : Data P} {p : ℕ} {τ τ' : D.Φ} {e e' : ℕ
     (h_nonsplit : chiK P.d p ≠ 1) (hk : p ≤ D.k) (h : D.IsNearPair p τ e)
     (h' : D.IsNearPair p τ' e') : P.partner D.towerExp p e τ ≠ τ' := by
 ```
-<sub>`frag:4d283ccc` · L207–211 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`IsNearPair`](05-IsNearPair.md#frag-2dd4716a), [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d)</sub>
+<sub>`frag:4d283ccc` · L207–211 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`IsNearPair`](05-IsNearPair.md#frag-2dd4716a), [`partner`](../../FormalGroup/ThetaProducts.lean/05-partner.md#frag-76920a7d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

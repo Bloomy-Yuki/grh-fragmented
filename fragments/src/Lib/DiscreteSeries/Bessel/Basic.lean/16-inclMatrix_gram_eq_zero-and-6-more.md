@@ -264,7 +264,7 @@ theorem J₁_eq :
         𝔰.definiteCols * 𝔰.definiteColsᴴ - 𝔰.zCol * 𝔰.zColᴴ := by
   aesop (add simp [inclMatrix, Matrix.mul_apply, Matrix.one_apply])
 ```
-<sub>`frag:756fe51b` · L452–457 · uses [`J₁`](08-G1-and-9-more.md#frag-086b4b97), [`isotropicCols`](08-G1-and-9-more.md#frag-7bb435d4), [`dualCols`](08-G1-and-9-more.md#frag-ada6e5f7), [`definiteCols`](08-G1-and-9-more.md#frag-0816a14b), [`zCol`](08-G1-and-9-more.md#frag-3c6200fa), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
+<sub>`frag:756fe51b` · L452–457 · uses [`J₁`](08-G1-and-9-more.md#frag-086b4b97), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`isotropicCols`](08-G1-and-9-more.md#frag-7bb435d4), [`dualCols`](08-G1-and-9-more.md#frag-ada6e5f7), [`definiteCols`](08-G1-and-9-more.md#frag-0816a14b), [`zCol`](08-G1-and-9-more.md#frag-3c6200fa), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

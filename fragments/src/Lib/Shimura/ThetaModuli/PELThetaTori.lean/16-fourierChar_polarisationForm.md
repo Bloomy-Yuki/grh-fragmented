@@ -38,6 +38,7 @@ content_hash: 40e28312deaa
 **Depends on:**
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
 - [`polarisationForm`](12-polarisationForm.md#frag-dc12a978)
 - [`toRealVectors`, `frameCoords`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-561fa202) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`ψf`](../../../Adelic/Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
@@ -69,7 +70,7 @@ lemma fourierChar_polarisationForm {a : 𝔸f E}
     𝐞 (polarisationForm D β (toRealVectors y) (toRealVectors z)) =
       ψf E (a * xiForm D.ξ (frameCoords g y) (frameCoords g z)) := by
 ```
-<sub>`frag:944e8a41` · L336–342 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`polarisationForm`](12-polarisationForm.md#frag-dc12a978), [`toRealVectors`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-561fa202), [`ψf`](../../../Adelic/Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d), [`Variety.xiForm`](02-Variety.xiForm-and-1-more.md#frag-943600a4), [`frameCoords`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-ab0decc8)</sub>
+<sub>`frag:944e8a41` · L336–342 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](03-PEL.md#frag-2cefcf8f), [`polarisationForm`](12-polarisationForm.md#frag-dc12a978), [`toRealVectors`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-561fa202), [`ψf`](../../../Adelic/Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d), [`Variety.xiForm`](02-Variety.xiForm-and-1-more.md#frag-943600a4), [`frameCoords`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-ab0decc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +111,7 @@ end New.Variety
 
 end RiemannFormAdelic
 ```
-<sub>`frag:d1541e5a` · L344–364 · uses [`polarisationForm_toRealVectors`](15-polarisationForm_toRealVectors-and-1-more.md#frag-d6fd2c3e), [`ψf_coe`](../../../Adelic/Adeles/AdditiveCharacter.lean/11-f_coe-and-1-more.md#frag-bbeb867d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`gram_inv_of_gram_eq`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-9e132d70), [`Variety.xiForm`](02-Variety.xiForm-and-1-more.md#frag-943600a4), [`frameCoords`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-ab0decc8), [`frameCoords_eq_mulVec`](15-polarisationForm_toRealVectors-and-1-more.md#frag-55199db6), [`star_mulVec_dotProduct`](../../../Base.lean/02-star_mulVec_dotProduct.md#frag-82ece36d)</sub>
+<sub>`frag:d1541e5a` · L344–364 · uses [`polarisationForm_toRealVectors`](15-polarisationForm_toRealVectors-and-1-more.md#frag-d6fd2c3e), [`ψf_coe`](../../../Adelic/Adeles/AdditiveCharacter.lean/11-f_coe-and-1-more.md#frag-bbeb867d), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](03-PEL.md#frag-2cefcf8f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`gram_inv_of_gram_eq`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-9e132d70), [`Variety.xiForm`](02-Variety.xiForm-and-1-more.md#frag-943600a4), [`frameCoords`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-ab0decc8) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

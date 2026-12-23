@@ -39,11 +39,14 @@ content_hash: 0e912205449b
 
 **Depends on:**
 - [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
 - [`TwoGridPath.edges`](../PathData.lean/44-TwoGridPath.edges.md#frag-3f5690c2) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`innerCorner`](32-innerCorner.md#frag-962b5e71)
 - [`edges`](../PathData.lean/39-columnEdge-and-3-more.md#frag-81ae9134) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`edges_append`](../PathData.lean/40-edges_append-and-1-more.md#frag-bc6ce3e7) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`oldEdges`, `newEdges`](03-oldEdges-and-2-more.md#frag-e05b220a)
 
 **Used by:**
 - [`exists_transfersPeriods_off_diagonal`](36-exists_transfersPeriods_off_diagonal.md#frag-1d587efe)
@@ -66,7 +69,7 @@ lemma edges_eq_oldEdges_innerCorner {z : Bool} (Γ' : TwoGridPath D.m)
     Γ'.edges = (D.innerCorner z a b).oldEdges (q.edges z ∪ r.edges z ∪ (Γ'.half !z).edges !z) := by
   cases z <;> simp [TwoGridPath.edges, hΓ', GridPath.edges_append, GridPath.edges]; grind
 ```
-<sub>`frag:562f7b21` · L946–952 · uses [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca), [`TwoGridPath.edges`](../PathData.lean/44-TwoGridPath.edges.md#frag-3f5690c2), [`innerCorner`](32-innerCorner.md#frag-962b5e71), [`edges`](../PathData.lean/39-columnEdge-and-3-more.md#frag-81ae9134), [`edges_append`](../PathData.lean/40-edges_append-and-1-more.md#frag-bc6ce3e7)</sub>
+<sub>`frag:562f7b21` · L946–952 · uses [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca), [`TwoGridPath.edges`](../PathData.lean/44-TwoGridPath.edges.md#frag-3f5690c2), [`innerCorner`](32-innerCorner.md#frag-962b5e71), [`edges`](../PathData.lean/39-columnEdge-and-3-more.md#frag-81ae9134), [`edges_append`](../PathData.lean/40-edges_append-and-1-more.md#frag-bc6ce3e7) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +96,7 @@ lemma edges_update_eq_newEdges_innerCorner (z : Bool) (Γ' : TwoGridPath D.m)
       (D.innerCorner z a b).newEdges (q.edges z ∪ r.edges z ∪ (Γ'.half !z).edges !z) := by
   cases z <;> simp [TwoGridPath.edges, GridPath.edges_append, GridPath.edges]; grind
 ```
-<sub>`frag:a30067c0` · L955–961 · uses [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca), [`innerCorner`](32-innerCorner.md#frag-962b5e71), [`edges`](../PathData.lean/39-columnEdge-and-3-more.md#frag-81ae9134), [`TwoGridPath.edges`](../PathData.lean/44-TwoGridPath.edges.md#frag-3f5690c2), [`edges_append`](../PathData.lean/40-edges_append-and-1-more.md#frag-bc6ce3e7)</sub>
+<sub>`frag:a30067c0` · L955–961 · uses [`TwoGridPath`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca), [`innerCorner`](32-innerCorner.md#frag-962b5e71), [`edges`](../PathData.lean/39-columnEdge-and-3-more.md#frag-81ae9134), [`TwoGridPath.edges`](../PathData.lean/44-TwoGridPath.edges.md#frag-3f5690c2), [`edges_append`](../PathData.lean/40-edges_append-and-1-more.md#frag-bc6ce3e7) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

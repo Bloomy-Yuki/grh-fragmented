@@ -51,6 +51,7 @@ content_hash: 93a205f065e0
 - [`Lagrangian.zeroTerm`](../../Formula/LagrangianZeroTerms.lean/11-Lagrangian.zeroTerm.md#frag-096c5f7b) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`New.SiegelWeil.eq_lagrangian_of_notMem_range_shear`](03-New.SiegelWeil.eq_lagrangian_of_notMem_range_shear.md#frag-18040a4f)
 - [`zeroTerm_lagrangian_eq_theta`](../../Formula/LagrangianZeroTerms.lean/12-zeroTerm_lagrangian_eq_theta.md#frag-1e63eca7) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`homSlice`](../../../Weil/DualPair/MixedModel.lean/09-homSlice.md#frag-ca6d01d2) · `src/Lib/Weil/DualPair/MixedModel.lean`
 
 **Used by:**
 - [`New.SiegelWeil.siegel_weil_fourierCoeff`](11-New.SiegelWeil.siegel_weil_fourierCoeff.md#frag-ad87365f)
@@ -131,7 +132,7 @@ TODO(agent): one line saying what this block is.
   rw [(hSW f).2, h_terms.tsum_eq_add_tsum_ite (lagrangian D), h_zero, ← h_inj.tsum_eq h_support]
   simp only [Function.comp_apply, h_ne, ite_false]
 ```
-<sub>`frag:0bc9744e` · L189–214 · uses [`hyperbolicSpace`](../../../Weil/MixedModel/IsotropicSplitting.lean/03-hyperbolicSpace.md#frag-6295ae0f), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`New.hyperbolicSplitting`](../../../Weil/MixedModel/AdaptedSplitting.lean/03-New.hyperbolicSplitting.md#frag-4d9545e2), [`New.SiegelWeil.siegel_weil`](../../Formula/WeilRange.lean/16-New.SiegelWeil.siegel_weil.md#frag-2b61a4d2), [`CompleteSplitting.lagrangian`](../../Formula/LagrangianZeroTerms.lean/06-mixedValue-and-1-more.md#frag-91d88c16), [`New.SiegelWeil.shearSplitting`](02-New.SiegelWeil.shearSplitting.md#frag-102fba1c), [`j_ne_zero`](../../../Weil/Construction/WeilData.lean/05-j_ne_zero.md#frag-d541df32), [`Lagrangian`](../../Formula/LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-b1d7922b) +4 more</sub>
+<sub>`frag:0bc9744e` · L189–214 · uses [`hyperbolicSpace`](../../../Weil/MixedModel/IsotropicSplitting.lean/03-hyperbolicSpace.md#frag-6295ae0f), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`New.hyperbolicSplitting`](../../../Weil/MixedModel/AdaptedSplitting.lean/03-New.hyperbolicSplitting.md#frag-4d9545e2), [`New.SiegelWeil.siegel_weil`](../../Formula/WeilRange.lean/16-New.SiegelWeil.siegel_weil.md#frag-2b61a4d2), [`CompleteSplitting.lagrangian`](../../Formula/LagrangianZeroTerms.lean/06-mixedValue-and-1-more.md#frag-91d88c16), [`New.SiegelWeil.shearSplitting`](02-New.SiegelWeil.shearSplitting.md#frag-102fba1c), [`j_ne_zero`](../../../Weil/Construction/WeilData.lean/05-j_ne_zero.md#frag-d541df32), [`Lagrangian`](../../Formula/LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-b1d7922b) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

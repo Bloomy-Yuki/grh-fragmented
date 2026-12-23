@@ -48,6 +48,8 @@ content_hash: 807f0aab8188
 - [`n`, `gap`, `t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`weightX`](09-weightX.md#frag-6673a386)
 - [`n_zero`, `n_succ`, `liftWeight_succ`, `halfGap_le_liftWeight`](06-n_zero-and-7-more.md#frag-fae61712)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`weightX_succ`](12-weightX_succ.md#frag-46ac3191)
 - [`columnCount`](02-columnCount.md#frag-1fc6d610)
 - [`ten_thousand_le_m`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-b29474d1) · `src/New/Reduction/Data/Magnitudes.lean`
@@ -110,7 +112,7 @@ lemma liftDiagram_succ (j : ℕ) (τ : D.Φ) {p : ℕ} (hp : p < D.n (j + 1)) :
   -- Halving `n_j + 2 (t + 1)` gives `n_j / 2 + (t + 1)`.
   omega
 ```
-<sub>`frag:018710fd` · L245–252 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`liftDiagram`](11-liftDiagram.md#frag-f88fc49a), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`n_succ`](06-n_zero-and-7-more.md#frag-c9a5f5e6), [`weightX_succ`](12-weightX_succ.md#frag-46ac3191), [`liftWeight_succ`](06-n_zero-and-7-more.md#frag-8a3cfc26)</sub>
+<sub>`frag:018710fd` · L245–252 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`liftDiagram`](11-liftDiagram.md#frag-f88fc49a), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`n_succ`](06-n_zero-and-7-more.md#frag-c9a5f5e6) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -134,7 +136,7 @@ TODO(agent): one line saying what this block is.
 lemma columnCount_one (τ : D.Φ) : D.columnCount τ 1 = D.firstRowExcess τ := by
   simp [columnCount, firstRowExcess]
 ```
-<sub>`frag:3f547047` · L255–258 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`columnCount`](02-columnCount.md#frag-1fc6d610), [`firstRowExcess`](07-firstRowExcess-and-1-more.md#frag-a33dc8ec)</sub>
+<sub>`frag:3f547047` · L255–258 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`columnCount`](02-columnCount.md#frag-1fc6d610), [`firstRowExcess`](07-firstRowExcess-and-1-more.md#frag-a33dc8ec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -155,7 +157,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma one_lt_k : 1 < D.k := by grind [D.ten_thousand_le_m, D.hundred_mul_m_le_k]
 ```
-<sub>`frag:b463f0ce` · L261–261 · uses [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`ten_thousand_le_m`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-b29474d1), [`hundred_mul_m_le_k`](../../../Reduction/Data/Magnitudes.lean/31-hundred_mul_m_le_k-and-3-more.md#frag-92d6a3b6)</sub>
+<sub>`frag:b463f0ce` · L261–261 · uses [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ten_thousand_le_m`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-b29474d1), [`hundred_mul_m_le_k`](../../../Reduction/Data/Magnitudes.lean/31-hundred_mul_m_le_k-and-3-more.md#frag-92d6a3b6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -61,8 +61,10 @@ content_hash: c5f6b9c0e045
 - [`genericCoeff`](../../HodgeTate/GenericFibre.lean/23-genericCoeff.md#frag-abf4cf87) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`exists_periodAlg_iso_genericAlg`](../../HodgeTate/GenericFibre.lean/24-exists_periodAlg_iso_genericAlg.md#frag-ca5422ea) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [commands](../../HodgeTate/PeriodMap.lean/01-imports.md#frag-11a8c072) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`periodTmul`, `ActsAsOnFrobeniusFixed`](../../HodgeTate/PeriodMap.lean/02-toTwistAlg-and-4-more.md#frag-525b014a) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`IsPadicPeriodMap`](../../HodgeTate/PeriodMap.lean/03-IsPadicPeriodMap.md#frag-fc0f1a30) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
 - [`coeffHom_eq_coeffHom_trans_of_actsAsOnFrobeniusFixed`](../../HodgeTate/PeriodMap.lean/04-coeffHom_eq_coeffHom_trans_of_actsAsOnFrobeniusFixed.md#frag-c764669c) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
-- [`exists_period_map`](../../HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`exists_period_map`](../../HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-bacf0860) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
 - [`finite_and_primitive_comparison`](../../Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-27fb3d60) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 - [`bijective_prod_tilt`](../../Primitive/PeriodCoefficients.lean/03-bijective_prod_tilt.md#frag-f040b7ab) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`hasPartitions_periodAlg`](../../Primitive/PeriodCoefficients.lean/06-hasPartitions_periodAlg.md#frag-ab288656) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
@@ -73,6 +75,7 @@ content_hash: c5f6b9c0e045
 - [`wittLocConstToPeriodAlg`](../../Primitive/Periods.lean/07-wittLocConstToPeriodAlg.md#frag-8fbe32a2) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 - [`wittLocConstCancelIso`](../../Primitive/Periods.lean/08-wittLocConstCancelIso.md#frag-1074f3cc) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 - [`primitivePeriodMap`](../../Primitive/Periods.lean/09-wittToPeriodAlg-and-1-more.md#frag-3dba3cb7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
+- [`primitivePeriodMap_app_tmul`](../../Primitive/Periods.lean/10-primitivePeriodMap_app_tmul.md#frag-28aec163) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 - [`primitivePeriodMap_isBijective`](../../Primitive/Periods.lean/13-primitivePeriodMap_isBijective.md#frag-d0be4651) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 - [`exists_primitive_period_comparison`](../../Primitive/Periods.lean/14-exists_primitive_period_comparison.md#frag-22f839d7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 - [`tensorWith.whiskerLeft_mk_comp_coeffHom`](../../../General/Algebra/CohomologyBaseChange.lean/04-Comparison.pulll_apply-and-1-more.md#frag-65c774d9) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
@@ -83,10 +86,12 @@ content_hash: c5f6b9c0e045
 - [commands](../AlmostDescent.lean/06-commands.md#frag-73203913) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`tensorPush`](../AlmostDescent.lean/10-tensorPush.md#frag-848bdd72) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`tensorCoeffMap`](../AlmostDescent.lean/12-tensorCoeffMap.md#frag-be87eaa3) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`tensorCoeffMap_id`, `tensorPush_apply`](../AlmostDescent.lean/13-tensorCoeffMap_comp-and-3-more.md#frag-b0403ce7) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`tensorCoeffMap_id`, `tensorPush_apply`, `tensorPush_comp`](../AlmostDescent.lean/13-tensorCoeffMap_comp-and-3-more.md#frag-b0403ce7) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`eq_of_tensorPush_eq`](../AlmostDescent.lean/14-eq_of_tensorPush_eq.md#frag-b0e8daee) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`one_tmul_eq_zero_of_tensorPush`](../AlmostDescent.lean/17-one_tmul_eq_zero_of_tensorPush.md#frag-c96534dc) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`exists_tensorPush_ne_zero_of_isChain`](../AlmostDescent.lean/19-exists_tensorPush_ne_zero_of_isChain.md#frag-b9816f77) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`exists_maximal_tensorPush_ne_zero`](../AlmostDescent.lean/20-exists_maximal_tensorPush_ne_zero.md#frag-f3d59549) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`tensorPush_quotient_ne_zero`](../AlmostDescent.lean/22-tensorPush_quotient_ne_zero.md#frag-92ead70e) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`faithfullyFlat_descent`](../AlmostDescent.lean/23-faithfullyFlat_descent.md#frag-565cf2a5) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`exists_tensorPush_ne_zero_and_dvd_total`](../AlmostDescent.lean/25-exists_tensorPush_ne_zero_and_dvd_total.md#frag-2d844634) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`isCover_reprMap_of_forall_subsingleton`](../AlmostDescent.lean/26-isCover_reprMap_of_forall_subsingleton.md#frag-3e23e50a) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`

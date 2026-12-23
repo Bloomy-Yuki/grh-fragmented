@@ -60,6 +60,7 @@ content_hash: c0bb692a60af
 - [`Comparison.restrict`](../../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`toTest`](../../../PadicComparison/HodgeTate/Map.lean/04-testMap-and-6-more.md#frag-0e2d4425) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`genericCoeff`](../../../PadicComparison/HodgeTate/GenericFibre.lean/23-genericCoeff.md#frag-abf4cf87) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`Comparison.pull_cup`](../../Hodge/CupProduct.lean/34-Comparison.pull_cup.md#frag-12c2b611) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`toGeneric`](../../../PadicComparison/HodgeTate/Map.lean/09-toSqZero-and-4-more.md#frag-c588687c) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`abTensor_hom_ext`](../../Hodge/CupProduct.lean/05-abTensor_hom_ext.md#frag-babb4b55) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`_root_.CategoryTheory.Abelian.Ext.toTotalH`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-24bbc14a) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
@@ -72,6 +73,10 @@ content_hash: c0bb692a60af
 - [`HodgeH.map_comp`](../../Hodge/GrothendieckSymbol.lean/40-HodgeH.map_comp-and-1-more.md#frag-3983a937) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`map_id`](../../Etale/Basic.lean/33-map_id-and-2-more.md#frag-d4746a98) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`PadicTest`](../../../PadicComparison/Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`ProdRing`](../../../PadicComparison/Descent/TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`GenericRing`](../../../PadicComparison/HodgeTate/GenericFibre.lean/02-GenericRing.md#frag-0114f308) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`eq_zero_of_algebraMap_genericRing`](../../../PadicComparison/HodgeTate/GenericFibre.lean/03-eq_zero_of_algebraMap_genericRing.md#frag-0f710823) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`_root_.CategoryTheory.Functor.mulPairing`](../../Hodge/Site.lean/12-hodgeCoeff-and-2-more.md#frag-3711217f) · `src/Lib/Cohomology/Hodge/Site.lean`
 
 **Used by:**
 - [`New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet`](../LinearIndependence.lean/17-New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet.md#frag-9f2d6803) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
@@ -214,7 +219,7 @@ end ProjectivePointClass
 
 end
 ```
-<sub>`frag:574eca1c` · L920–998 · uses [`projSpace.exists_hodgeTateMap_pointClass_line`](23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-6815950f), [`New.Variety.projSpace`](../ProjectiveSpace.lean/02-New.Variety.projSpace.md#frag-c2b4a387), [`hodgeTateMap`](../../../PadicComparison/HodgeTate/Map.lean/16-hodgeTateMap.md#frag-6a86489d), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`lineProductMap`](../ProjectiveSpace.lean/17-lineProductMap.md#frag-c0e8e9fa), [`pointClass`](../../Hodge/GrothendieckSymbol.lean/43-IsPointSum-and-1-more.md#frag-8f89598a), [`affinePoint`](../ProjectiveSpace.lean/07-affinePoint.md#frag-692f8d9f), [`restrictToPairs`](../../../PadicComparison/HodgeTate/Map.lean/18-restrictToPairs.md#frag-951ec312) +26 more</sub>
+<sub>`frag:574eca1c` · L920–998 · uses [`projSpace.exists_hodgeTateMap_pointClass_line`](23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-6815950f), [`New.Variety.projSpace`](../ProjectiveSpace.lean/02-New.Variety.projSpace.md#frag-c2b4a387), [`hodgeTateMap`](../../../PadicComparison/HodgeTate/Map.lean/16-hodgeTateMap.md#frag-6a86489d), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`lineProductMap`](../ProjectiveSpace.lean/17-lineProductMap.md#frag-c0e8e9fa), [`pointClass`](../../Hodge/GrothendieckSymbol.lean/43-IsPointSum-and-1-more.md#frag-8f89598a), [`affinePoint`](../ProjectiveSpace.lean/07-affinePoint.md#frag-692f8d9f), [`restrictToPairs`](../../../PadicComparison/HodgeTate/Map.lean/18-restrictToPairs.md#frag-951ec312) +31 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

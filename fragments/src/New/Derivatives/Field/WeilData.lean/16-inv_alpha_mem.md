@@ -37,6 +37,7 @@ content_hash: 206b5b572949
 
 **Depends on:**
 - [`α`](13-fragment.md#frag-ada03329)
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -63,7 +64,7 @@ lemma inv_alpha_mem : (P.α s)⁻¹.val ∈ Ô (P.E s) := by
   rw [inv_alpha_apply]
   split_ifs <;> simp [valuation_le_one]
 ```
-<sub>`frag:bb03d6ce` · L299–303 · uses [`α`](13-fragment.md#frag-ada03329), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4), [`inv_alpha_apply`](15-inv_alpha_apply.md#frag-67edd312)</sub>
+<sub>`frag:bb03d6ce` · L299–303 · uses [`α`](13-fragment.md#frag-ada03329), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4), [`inv_alpha_apply`](15-inv_alpha_apply.md#frag-67edd312)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

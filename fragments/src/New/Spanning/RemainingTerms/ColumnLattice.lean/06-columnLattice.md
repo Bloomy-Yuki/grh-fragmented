@@ -37,6 +37,7 @@ content_hash: cd730b00e2a4
 
 **Depends on:**
 - [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`integralColumns`](05-integralColumns.md#frag-25ed9023)
 - [`conjColumnsAtInfinity`](02-conjColumnsAtInfinity.md#frag-e4a2e7f0)
@@ -66,7 +67,7 @@ def columnLattice (S : Filling E 𝔰) (c : S.Classes) :
     AddSubgroup (InfinitePlace E → ι → 𝔰.κ → ℂ) :=
   (S.integralColumns ι c).map (conjColumnsAtInfinity E 𝔰 ι)
 ```
-<sub>`frag:695ad440` · L90–94 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`integralColumns`](05-integralColumns.md#frag-25ed9023), [`conjColumnsAtInfinity`](02-conjColumnsAtInfinity.md#frag-e4a2e7f0)</sub>
+<sub>`frag:695ad440` · L90–94 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`integralColumns`](05-integralColumns.md#frag-25ed9023), [`conjColumnsAtInfinity`](02-conjColumnsAtInfinity.md#frag-e4a2e7f0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

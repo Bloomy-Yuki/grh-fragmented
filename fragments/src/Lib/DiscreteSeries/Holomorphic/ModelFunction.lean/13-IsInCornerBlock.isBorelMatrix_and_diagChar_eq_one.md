@@ -42,6 +42,7 @@ content_hash: 37093bb45e9e
 - [`DiscreteSeries.det_eq_prod_diag_of_blockTriangular`](../../../General/LinearAlgebra/MinorProducts.lean/10-weightMinors_one-and-6-more.md#frag-06815329) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
 
 **Used by:**
+- [`flenstedJensen_corner_mul_mul_corner`](22-flenstedJensen_corner_mul_mul_corner.md#frag-b3d69858)
 - [`dsCoeff_eq_holMinors_lowestKType`](24-dsCoeff_eq_holMinors_lowestKType.md#frag-f1267663)
 <!-- /frag:links -->
 

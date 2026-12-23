@@ -38,10 +38,12 @@ content_hash: 647fe05e9bc1
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Γ`, `ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`G.onHom`](../Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`G.onHom_mem_Gamma`](10-G.onHom_mem_Gamma.md#frag-6311f3d6)
 - [`pairWeil_apply`](11-pairChar_apply-and-2-more.md#frag-fe02d217)
@@ -74,7 +76,7 @@ lemma pairWeil_of_mem_Gamma {g : G E s} {h : G E s'} (hg : g ∈ S.Γ) (hh : h �
     (f : 𝒮 (S.hom T)) (x : n' × n → 𝔸 E) :
     pairWeil S T a b (g, h) f x = f (h⁻¹.adeleMatrix ⊗ₖ g.adeleMatrixᵀ *ᵥ x) := by
 ```
-<sub>`frag:158ffae8` · L294–300 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470)</sub>
+<sub>`frag:158ffae8` · L294–300 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ TODO(agent): one line saying what this block is.
   -- the character `pairChar` is trivial at rational points
   simp
 ```
-<sub>`frag:a83c0ff5` · L302–309 · uses [`G.onHom`](../Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551), [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`G.onHom_mem_Gamma`](10-G.onHom_mem_Gamma.md#frag-6311f3d6), [`pairWeil_apply`](11-pairChar_apply-and-2-more.md#frag-fe02d217), [`smul_apply`](../../Construction/AdelicRepresentation.lean/46-apply_eq_rawTheta-and-6-more.md#frag-db94908b), [`omega_ratEmbed_apply`](../../MixedModel/ThetaInvariance.lean/23-omega_ratEmbed_apply.md#frag-d23bf073)</sub>
+<sub>`frag:a83c0ff5` · L302–309 · uses [`G.onHom`](../Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551), [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`G.onHom_mem_Gamma`](10-G.onHom_mem_Gamma.md#frag-6311f3d6), [`pairWeil_apply`](11-pairChar_apply-and-2-more.md#frag-fe02d217), [`smul_apply`](../../Construction/AdelicRepresentation.lean/46-apply_eq_rawTheta-and-6-more.md#frag-db94908b), [`omega_ratEmbed_apply`](../../MixedModel/ThetaInvariance.lean/23-omega_ratEmbed_apply.md#frag-d23bf073)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

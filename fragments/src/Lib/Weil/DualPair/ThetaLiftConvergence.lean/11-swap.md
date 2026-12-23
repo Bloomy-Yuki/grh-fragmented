@@ -37,6 +37,7 @@ content_hash: 48b41af038dd
 
 **Depends on:**
 - [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
@@ -45,6 +46,7 @@ content_hash: 48b41af038dd
 - [`isModerate`](15-isModerate-and-1-more.md#frag-f8149f01)
 - [`integral_mul_lift_eq_integral_mul_lift_swap`](26-integral_mul_lift_eq_integral_mul_lift_swap.md#frag-61ca5ca9)
 - [`petersson_lift_eq_petersson_descent`](27-petersson_lift_eq_petersson_descent.md#frag-20f0eb72)
+- [`IsEdge.isArrow`](../../Lift.lean/28-IsEdge.isArrow.md#frag-b36c767e) · `src/Lib/Weil/Lift.lean`
 - [`IsEdge.exists_petersson_lift_eq_mul`](../../Lift.lean/30-IsEdge.exists_petersson_lift_eq_mul.md#frag-602870c5) · `src/Lib/Weil/Lift.lean`
 - [`integral_mul_formLift_swap`](../../Lift.lean/32-coe_formLift-and-3-more.md#frag-ff1fccca) · `src/Lib/Weil/Lift.lean`
 - [`inner_formLift_adjoint`](../../Lift.lean/33-inner_formLift_adjoint.md#frag-448870f7) · `src/Lib/Weil/Lift.lean`
@@ -73,7 +75,7 @@ abbrev swap : ThetaKernel X T S where
     fun_prop
   rat_mul := by simp_all [K.rat_mul]
 ```
-<sub>`frag:88fc0532` · L334–346 · uses [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81)</sub>
+<sub>`frag:88fc0532` · L334–346 · uses [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

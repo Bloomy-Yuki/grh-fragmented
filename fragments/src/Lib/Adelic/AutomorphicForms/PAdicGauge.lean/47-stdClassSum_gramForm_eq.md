@@ -42,6 +42,8 @@ content_hash: b1bddbe205e9
 - [`stdRatPoints`](../../Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`placeAt`, `LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51)
+- [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1)
+- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stdClassSum`](18-fockLetters-and-2-more.md#frag-c04c0024)
 - [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`valueCoord`, `valueMetric`](44-ValueIndex-and-2-more.md#frag-317485e1)
@@ -71,7 +73,7 @@ lemma stdClassSum_gramForm_eq
     (stdClassSum (levelOf S.placeAt H) fun g : Gf E n ↦ gramForm (σ ∘ φ g) (σ ∘ φ' g)) =
       star (σ ∘ valueCoord φ) ⬝ᵥ (valueMetric H κ).map (↑) *ᵥ (σ ∘ valueCoord φ') := by
 ```
-<sub>`frag:261d00e1` · L865–871 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`classAut`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c), [`stdRatPoints`](../../Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`stdClassSum`](18-fockLetters-and-2-more.md#frag-c04c0024), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4) +2 more</sub>
+<sub>`frag:261d00e1` · L865–871 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`classAut`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c), [`stdRatPoints`](../../Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +100,7 @@ TODO(agent): one line saying what this block is.
   have h_apply (ψ : S.LevelForm H χ κ e) (i) : valueCoord ψ (c, i) = ψ c.out i := rfl
   simp [h_free, Fintype.sum_prod_type, h_apply, one_apply, gramForm_apply, dotProduct, mulVec]
 ```
-<sub>`frag:3c21f6c3` · L873–879 · uses [`map_valueMetric`](45-map_valueMetric.md#frag-8e508cc8), [`stdClassSum`](18-fockLetters-and-2-more.md#frag-c04c0024), [`classSum`](../../Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`valueCoord`](44-ValueIndex-and-2-more.md#frag-317485e1), [`gramForm_apply`](../../../GLn/SchurModule/SchurOrthogonality.lean/03-gramForm_apply.md#frag-398246f7)</sub>
+<sub>`frag:3c21f6c3` · L873–879 · uses [`map_valueMetric`](45-map_valueMetric.md#frag-8e508cc8), [`stdClassSum`](18-fockLetters-and-2-more.md#frag-c04c0024), [`classSum`](../../Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`valueCoord`](44-ValueIndex-and-2-more.md#frag-317485e1) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

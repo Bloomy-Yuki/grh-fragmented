@@ -36,7 +36,8 @@ content_hash: 265d334df0f5
 **Source:** [`src/Lib/Weil/Periods/Grading.lean` L856–875](../../../../../../src/Lib/Weil/Periods/Grading.lean#L856-L875) · **File overview:** [Grading.lean](README.md)
 
 **Depends on:**
-- [`HasLargeGap`, `formalDegree`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HasLargeGap`, `formalDegree`, `dsKernel`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsIdempotentKernel`](../../../General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1) · `src/Lib/General/Measure/IdempotentKernel.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`HCParam.dsCoeffInFrame`, `DiscreteSeries.frameEquiv`](48-DiscreteSeries.SignFrame-and-2-more.md#frag-65b8abbd)
@@ -72,7 +73,7 @@ under convolution. -/
 theorem isIdempotentKernel_dsCoeffInFrame [Nonempty n] (hl_gap : l.HasLargeGap A) :
     IsIdempotentKernel fun g : U J ↦ l.formalDegree * l.dsCoeffInFrame g := by
 ```
-<sub>`frag:c9af657d` · L856–861 · uses [`HasLargeGap`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`IsIdempotentKernel`](../../../General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`formalDegree`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`HCParam.dsCoeffInFrame`](48-DiscreteSeries.SignFrame-and-2-more.md#frag-65b8abbd)</sub>
+<sub>`frag:c9af657d` · L856–861 · uses [`HasLargeGap`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsIdempotentKernel`](../../../General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`formalDegree`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`HCParam.dsCoeffInFrame`](48-DiscreteSeries.SignFrame-and-2-more.md#frag-65b8abbd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +106,7 @@ TODO(agent): one line saying what this block is.
 
 end New
 ```
-<sub>`frag:5262d207` · L863–875 · uses [`IsIdempotentKernel`](../../../General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1), [`HCParam.HasLargeGap.isIdempotentKernel_dsKernel`](../../../DiscreteSeries/Rigidity/KernelFixes.lean/08-HCParam.HasLargeGap.isIdempotentKernel_dsKernel.md#frag-d9952a78), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`DiscreteSeries.frameEquiv`](48-DiscreteSeries.SignFrame-and-2-more.md#frag-cc231da6), [`DiscreteSeries.measurePreserving_frameEquiv`](49-continuous_dsCoeffInFrame-and-2-more.md#frag-f0358ab3), [`DiscreteSeries.integral_comp_frameEquiv`](49-continuous_dsCoeffInFrame-and-2-more.md#frag-c6ae8ddf), [`formalDegree`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`HCParam.dsCoeffInFrame`](48-DiscreteSeries.SignFrame-and-2-more.md#frag-65b8abbd)</sub>
+<sub>`frag:5262d207` · L863–875 · uses [`IsIdempotentKernel`](../../../General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1), [`HCParam`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HCParam.HasLargeGap.isIdempotentKernel_dsKernel`](../../../DiscreteSeries/Rigidity/KernelFixes.lean/08-HCParam.HasLargeGap.isIdempotentKernel_dsKernel.md#frag-d9952a78), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`DiscreteSeries.frameEquiv`](48-DiscreteSeries.SignFrame-and-2-more.md#frag-cc231da6), [`DiscreteSeries.measurePreserving_frameEquiv`](49-continuous_dsCoeffInFrame-and-2-more.md#frag-f0358ab3), [`DiscreteSeries.integral_comp_frameEquiv`](49-continuous_dsCoeffInFrame-and-2-more.md#frag-c6ae8ddf), [`formalDegree`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,8 +37,11 @@ content_hash: 9cf02c14feb3
 
 **Depends on:**
 - [`G`, `Classes`, `ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`amplitude`](../Setup.lean/28-amplitude-and-2-more.md#frag-98704a8b) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76) · `src/New/Spanning/Bessel/Basic.lean`
 - [`enorm_amplitude_le`](../CutoffIntegral.lean/04-enorm_amplitude_le.md#frag-b551edca) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
 - [`tsum_amplitudeMajorant_lt_top`](25-tsum_amplitudeMajorant_lt_top.md#frag-8d3eea65)
 
@@ -65,7 +68,7 @@ lemma summable_amplitude (T : Set (S.G E)) (c : S.Classes) (s : S.ResidueGL) (c'
   grw [enorm_amplitude_le]
   exact (ENNReal.le_tsum c').trans_lt (tsum_amplitudeMajorant_lt_top T c s)
 ```
-<sub>`frag:f5ccfdeb` · L674–679 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`amplitude`](../Setup.lean/28-amplitude-and-2-more.md#frag-98704a8b), [`enorm_amplitude_le`](../CutoffIntegral.lean/04-enorm_amplitude_le.md#frag-b551edca), [`tsum_amplitudeMajorant_lt_top`](25-tsum_amplitudeMajorant_lt_top.md#frag-8d3eea65)</sub>
+<sub>`frag:f5ccfdeb` · L674–679 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`amplitude`](../Setup.lean/28-amplitude-and-2-more.md#frag-98704a8b), [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -46,6 +46,7 @@ content_hash: f55cf725af42
 - [`dvd_iff_valuationVia_le`](../../../ClassField/Places/LocalFields.lean/06-IsUniformiser.valuationVia_lt_one-and-1-more.md#frag-248c3aee) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`isUniformiser_ell`](../../../ClassField/Places/TameInertia.lean/16-isUniformiser_ell-and-2-more.md#frag-ece24975) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`isLocalGalois_padic`](../../../ClassField/Places/DecompositionCompletion.lean/05-isLocalGalois_padic.md#frag-612e3d0a) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`IsUniformiser.ordRat_eq_one`](../../../ClassField/Places/LocalFields.lean/12-IsUniformiser.valuation_pow_eq_zpow_iff_mul_ordRat-and-3-more.md#frag-e6181736) · `src/Lib/ClassField/Places/LocalFields.lean`
 
 **Used by:**
 - [`exists_kummerChart`](18-exists_kummerChart.md#frag-22e0d18c)
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
     (isUniformiser_ell.valuation_pow_eq_zpow_iff_mul_ordRat_eq isLocalGalois_padic _ 1).mpr
       (by simpa [h_ord] using h_one)
 ```
-<sub>`frag:f6e52bc6` · L359–367 · uses [`isUniformiser_iff_irreducible`](../../../ClassField/Places/LocalFields.lean/07-isUniformiser_iff_irreducible.md#frag-bea70c9e), [`dvd_iff_valuationVia_le`](../../../ClassField/Places/LocalFields.lean/06-IsUniformiser.valuationVia_lt_one-and-1-more.md#frag-248c3aee), [`valuationVia`](../../../ClassField/Places/GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206), [`isUniformiser_ell`](../../../ClassField/Places/TameInertia.lean/16-isUniformiser_ell-and-2-more.md#frag-ece24975), [`isLocalGalois_padic`](../../../ClassField/Places/DecompositionCompletion.lean/05-isLocalGalois_padic.md#frag-612e3d0a)</sub>
+<sub>`frag:f6e52bc6` · L359–367 · uses [`isUniformiser_iff_irreducible`](../../../ClassField/Places/LocalFields.lean/07-isUniformiser_iff_irreducible.md#frag-bea70c9e), [`dvd_iff_valuationVia_le`](../../../ClassField/Places/LocalFields.lean/06-IsUniformiser.valuationVia_lt_one-and-1-more.md#frag-248c3aee), [`valuationVia`](../../../ClassField/Places/GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206), [`isUniformiser_ell`](../../../ClassField/Places/TameInertia.lean/16-isUniformiser_ell-and-2-more.md#frag-ece24975), [`isLocalGalois_padic`](../../../ClassField/Places/DecompositionCompletion.lean/05-isLocalGalois_padic.md#frag-612e3d0a), [`IsUniformiser.ordRat_eq_one`](../../../ClassField/Places/LocalFields.lean/12-IsUniformiser.valuation_pow_eq_zpow_iff_mul_ordRat-and-3-more.md#frag-e6181736)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

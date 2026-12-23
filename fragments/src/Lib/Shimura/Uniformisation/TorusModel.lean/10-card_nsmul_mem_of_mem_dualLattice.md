@@ -37,6 +37,13 @@ content_hash: ab7531412b00
 **Source:** [`src/Lib/Shimura/Uniformisation/TorusModel.lean` L440–450](../../../../../../src/Lib/Shimura/Uniformisation/TorusModel.lean#L440-L450) · **File overview:** [TorusModel.lean](README.md)
 
 **Depends on:**
+- [`_root_.New.ThetaTori.PeriodMap`](../../ThetaModuli/PELThetaTori.lean/13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ThetaObject.TorusModel`](02-ThetaObject.TorusModel.md#frag-8b62c300)
+- [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`dualLattice_periodLattice`](../../ThetaModuli/PELThetaTori.lean/34-dualLattice_periodLattice.md#frag-7966289a) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`card_nsmul_mem_periodLattice`](../../ThetaModuli/PELThetaTori.lean/28-toAddSubgroup_latticeOver-and-2-more.md#frag-47f05265) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 
@@ -65,7 +72,7 @@ lemma card_nsmul_mem_of_mem_dualLattice :
   rw [m.lattice_eq, Y.dualLattice_periodLattice]
   exact fun b hb ↦ Y.card_nsmul_mem_periodLattice hb
 ```
-<sub>`frag:e5c6c0d0` · L440–450 · uses [`dualLattice_periodLattice`](../../ThetaModuli/PELThetaTori.lean/34-dualLattice_periodLattice.md#frag-7966289a), [`card_nsmul_mem_periodLattice`](../../ThetaModuli/PELThetaTori.lean/28-toAddSubgroup_latticeOver-and-2-more.md#frag-47f05265)</sub>
+<sub>`frag:e5c6c0d0` · L440–450 · uses [`_root_.New.ThetaTori.PeriodMap`](../../ThetaModuli/PELThetaTori.lean/13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ThetaObject.TorusModel`](02-ThetaObject.TorusModel.md#frag-8b62c300), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`dualLattice_periodLattice`](../../ThetaModuli/PELThetaTori.lean/34-dualLattice_periodLattice.md#frag-7966289a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

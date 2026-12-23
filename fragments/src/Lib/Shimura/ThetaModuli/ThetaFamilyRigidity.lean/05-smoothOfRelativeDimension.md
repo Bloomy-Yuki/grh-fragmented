@@ -39,13 +39,16 @@ content_hash: 669e0af73998
 **Depends on:**
 - [`abelianDim`](../../Uniformisation/AdelicFrames.lean/05-abelianDim.md#frag-30740bc4) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`groupScheme`, `ThetaObject`](03-ThetaObject-and-2-more.md#frag-0ea4cb80)
+- [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3)
 
 **Used by:**
 - [`AgreeModEps.ringChar_smul_and_smul_eq_zero`](../../Deformation/TangentBound.lean/05-AgreeModEps.ringChar_smul_and_smul_eq_zero.md#frag-eef69f2a) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`exists_point_lift`](../../Deformation/TangentBound.lean/13-exists_point_lift.md#frag-c3e3a0ad) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`ThetaObject.exists_apply_eq_of_torsion`](../../HeckeTower/Model.lean/32-ThetaObject.exists_apply_eq_of_torsion.md#frag-2dd68a4f) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`FullLevelStructure.exists_pullback`](26-FullLevelStructure.exists_pullback.md#frag-92c3fcda)
+- [`eq_zero_of_pairing_eq_zero`](29-eq_zero_of_pairing_eq_zero.md#frag-193b9ee6)
 - [`exists_torusModel`](../../Uniformisation/ModelExists.lean/11-exists_torusModel.md#frag-6ec621c1) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
 <!-- /frag:links -->
 
@@ -66,7 +69,7 @@ instance smoothOfRelativeDimension :
   simp [groupScheme]
   infer_instance
 ```
-<sub>`frag:1aadd2ab` · L142–148 · uses [`abelianDim`](../../Uniformisation/AdelicFrames.lean/05-abelianDim.md#frag-30740bc4), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80)</sub>
+<sub>`frag:1aadd2ab` · L142–148 · uses [`abelianDim`](../../Uniformisation/AdelicFrames.lean/05-abelianDim.md#frag-30740bc4), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

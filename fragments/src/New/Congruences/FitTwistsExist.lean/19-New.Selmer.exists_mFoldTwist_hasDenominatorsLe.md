@@ -73,6 +73,7 @@ content_hash: "46433e633065"
 - [`stdRatPoints`](../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`classAut_eq_bot_of_le_chosenLevel`](../../UpperBound/Objects/LiftChains.lean/30-classAut_eq_bot_of_le_chosenLevel.md#frag-c084df43) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`New.Selmer.denominatorLe_span_trivialLift`](18-New.Selmer.denominatorLe_span_trivialLift.md#frag-84caeac5)
+- [`Selmer.DenominatorLe.norm_inner_starProjection_le`](../../OneLift/HeckeValues/CentralAction.lean/15-Selmer.DenominatorLe.norm_inner_starProjection_le.md#frag-a7753198) · `src/New/OneLift/HeckeValues/CentralAction.lean`
 
 **Used by:**
 - [`New.exists_isRegularFamily`](20-New.exists_isRegularFamily.md#frag-cd182b5e)
@@ -155,7 +156,7 @@ TODO(agent): one line saying what this block is.
       (h_selmer₁ j ⟨(p, j), hp⟩)
     exact h_line.norm_inner_starProjection_le _ h_free hΞ hΞ'
 ```
-<sub>`frag:5b69adbd` · L519–549 · uses [`FinPlace`](../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`goodForms`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9), [`spaceW`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`eigenPart`](../../Spanning/Multiplicities/HeckeEigensystems.lean/21-eigenPart.md#frag-672d1110), [`finite_setOf_inf_eigenPart_ne_bot`](../../Spanning/Multiplicities/HeckeEigensystems.lean/32-coe_heckeOnGood_apply-and-3-more.md#frag-aceff308), [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`_root_.New.GalRep`](../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) +20 more</sub>
+<sub>`frag:5b69adbd` · L519–549 · uses [`FinPlace`](../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`goodForms`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9), [`spaceW`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`eigenPart`](../../Spanning/Multiplicities/HeckeEigensystems.lean/21-eigenPart.md#frag-672d1110), [`finite_setOf_inf_eigenPart_ne_bot`](../../Spanning/Multiplicities/HeckeEigensystems.lean/32-coe_heckeOnGood_apply-and-3-more.md#frag-aceff308), [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`_root_.New.GalRep`](../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) +21 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

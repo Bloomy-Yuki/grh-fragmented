@@ -38,8 +38,10 @@ content_hash: a77eec5a069d
 
 **Depends on:**
 - [`IsStable`, `Agrees`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8a125326) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`, `Classes`, `ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`remainingTerms`](../../Unfolding/TermStructure.lean/55-remainingTerms.md#frag-ae04468b) · `src/New/Spanning/Unfolding/TermStructure.lean`
-- [`Classes`, `ResidueGL`, `G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`amplitudeSum`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-343e4044) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`nearRepresentativesOver`, `termSize`](../Data.lean/03-IsNearPairOverAgreeingBlock-and-2-more.md#frag-c62ae643) · `src/New/Spanning/RemainingTerms/Data.lean`
 - [`unipotentCovolume`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -80,7 +82,7 @@ theorem enorm_amplitudeSum_le_tsum_termSize (hT : S.IsStable T) (h_sub : T ⊆ S
       ∑' γ : S.nearRepresentativesOver T c s c',
         .ofReal (S.unipotentCovolume * S.termSize c c' γ) := by
 ```
-<sub>`frag:e5cc0be1` · L775–788 · uses [`IsStable`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8a125326), [`remainingTerms`](../../Unfolding/TermStructure.lean/55-remainingTerms.md#frag-ae04468b), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`amplitudeSum`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`nearRepresentativesOver`](../Data.lean/03-IsNearPairOverAgreeingBlock-and-2-more.md#frag-c62ae643), [`unipotentCovolume`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91), [`termSize`](../Data.lean/03-IsNearPairOverAgreeingBlock-and-2-more.md#frag-cd93737b)</sub>
+<sub>`frag:e5cc0be1` · L775–788 · uses [`IsStable`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8a125326), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`remainingTerms`](../../Unfolding/TermStructure.lean/55-remainingTerms.md#frag-ae04468b), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`amplitudeSum`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-343e4044) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -139,7 +141,7 @@ end New.Filling
 
 end SizeOfBlocks
 ```
-<sub>`frag:87cb955a` · L790–828 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`unipotentCovolume`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91), [`termSize`](../Data.lean/03-IsNearPairOverAgreeingBlock-and-2-more.md#frag-cd93737b), [`enorm_amplitudeSum_le_tsum_fibre`](22-enorm_amplitudeSum_le_tsum_fibre.md#frag-cb5da765), [`cellRank`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-cb40dac6), [`nearRepresentativesOver`](../Data.lean/03-IsNearPairOverAgreeingBlock-and-2-more.md#frag-c62ae643), [`IsStable`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8a125326), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) +6 more</sub>
+<sub>`frag:87cb955a` · L790–828 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`unipotentCovolume`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91), [`termSize`](../Data.lean/03-IsNearPairOverAgreeingBlock-and-2-more.md#frag-cd93737b), [`enorm_amplitudeSum_le_tsum_fibre`](22-enorm_amplitudeSum_le_tsum_fibre.md#frag-cb5da765), [`cellRank`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-cb40dac6), [`nearRepresentativesOver`](../Data.lean/03-IsNearPairOverAgreeingBlock-and-2-more.md#frag-c62ae643) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

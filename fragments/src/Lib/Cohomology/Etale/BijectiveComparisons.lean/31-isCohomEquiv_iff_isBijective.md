@@ -36,6 +36,7 @@ content_hash: 6c7f462159f8
 **Source:** [`src/Lib/Cohomology/Etale/BijectiveComparisons.lean` L638–642](../../../../../../src/Lib/Cohomology/Etale/BijectiveComparisons.lean#L638-L642) · **File overview:** [BijectiveComparisons.lean](README.md)
 
 **Depends on:**
+- [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCohomEquiv`, `Comparison.id`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048)
 
@@ -59,7 +60,7 @@ lemma isCohomEquiv_iff_isBijective {α : N ⟶ G} :
     IsCohomEquiv F α ↔ (Comparison.id F).IsBijective α := by
   simp [IsCohomEquiv, Comparison.IsBijective]
 ```
-<sub>`frag:f1f6751a` · L638–642 · uses [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`Comparison.id`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-ea07a652), [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048)</sub>
+<sub>`frag:f1f6751a` · L638–642 · uses [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`IsCohomEquiv`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`Comparison.id`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-ea07a652), [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

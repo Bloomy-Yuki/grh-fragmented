@@ -45,6 +45,7 @@ content_hash: 99af6f0fa7f1
 - [`holomorphicCoord`](03-realVac-and-2-more.md#frag-e56cd1f8)
 - [`beta_mul_realVac`](11-beta_mul_realVac.md#frag-21d1fc8f)
 - [`integral_exp_holomorphicCoord`](13-integral_exp_holomorphicCoord.md#frag-baf89eb0)
+- [`IsVacuum`](../../Construction/HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
 - [`map_negSource_modDatum`](../../DualPair/KernelLaws.lean/20-map_negSource_modDatum.md#frag-58801846) · `src/Lib/Weil/DualPair/KernelLaws.lean`
@@ -105,7 +106,7 @@ instance isVacuum_realVac : (realHeisenberg ε).IsVacuum (normalizedVolume ι) r
   simp_rw [h_integrand, integral_const_mul, integral_exp_holomorphicCoord, mul_assoc, ← exp_add,
     neg_dotProduct, add_neg_cancel, exp_zero, mul_one]
 ```
-<sub>`frag:b2b56be4` · L329–369 · uses [`realHeisenberg`](02-realHeisenberg.md#frag-3a63bbef), [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342), [`star_dotProduct_self_eq_sum`](../../../General/Analysis/GaussianIntegral.lean/10-star_dotProduct_self_eq_sum-and-2-more.md#frag-d822b3e6), [`integrable_exp_mul_realVac`](12-integrable_exp_mul_realVac.md#frag-dd648f02), [`New.Heisenberg`](../../Construction/HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`beta_neg_right`](../../Construction/HeisenbergModel.lean/06-beta_ne_zero-and-7-more.md#frag-c64b0a54), [`holomorphicCoord`](03-realVac-and-2-more.md#frag-e56cd1f8), [`beta_mul_realVac`](11-beta_mul_realVac.md#frag-21d1fc8f) +1 more</sub>
+<sub>`frag:b2b56be4` · L329–369 · uses [`realHeisenberg`](02-realHeisenberg.md#frag-3a63bbef), [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342), [`star_dotProduct_self_eq_sum`](../../../General/Analysis/GaussianIntegral.lean/10-star_dotProduct_self_eq_sum-and-2-more.md#frag-d822b3e6), [`integrable_exp_mul_realVac`](12-integrable_exp_mul_realVac.md#frag-dd648f02), [`New.Heisenberg`](../../Construction/HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`beta_neg_right`](../../Construction/HeisenbergModel.lean/06-beta_ne_zero-and-7-more.md#frag-c64b0a54), [`holomorphicCoord`](03-realVac-and-2-more.md#frag-e56cd1f8), [`beta_mul_realVac`](11-beta_mul_realVac.md#frag-21d1fc8f) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

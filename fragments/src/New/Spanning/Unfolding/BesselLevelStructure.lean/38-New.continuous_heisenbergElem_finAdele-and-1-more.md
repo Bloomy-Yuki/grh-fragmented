@@ -37,9 +37,11 @@ content_hash: e0208c574c8d
 
 **Depends on:**
 - [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`_root_.New.Floors.TraceOne.heisenbergElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`U.isClosedEmbedding_coe`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/31-U.isClosedEmbedding_coe.md#frag-a4151b5e) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`eichlerMap`](../../../../Lib/Adelic/Witt/WittTheorem.lean/32-eichlerMap.md#frag-49db2034) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`denseRange_algebraMap_finAdele`](../../../../Lib/Adelic/Adeles/Basic.lean/61-denseRange_algebraMap_finAdele.md#frag-d8bbcf1c) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -65,7 +67,7 @@ lemma New.continuous_heisenbergElem_finAdele {T : 𝔰.Form (𝔸f E)} [IsHermit
   simp [comp_def, heisenbergElem, eichlerMap]
   fun_prop
 ```
-<sub>`frag:276fa620` · L732–738 · uses [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`U.isClosedEmbedding_coe`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/31-U.isClosedEmbedding_coe.md#frag-a4151b5e), [`eichlerMap`](../../../../Lib/Adelic/Witt/WittTheorem.lean/32-eichlerMap.md#frag-49db2034)</sub>
+<sub>`frag:276fa620` · L732–738 · uses [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`_root_.New.Floors.TraceOne.heisenbergElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b), [`U.isClosedEmbedding_coe`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/31-U.isClosedEmbedding_coe.md#frag-a4151b5e), [`eichlerMap`](../../../../Lib/Adelic/Witt/WittTheorem.lean/32-eichlerMap.md#frag-49db2034)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

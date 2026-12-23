@@ -41,6 +41,7 @@ content_hash: ec283ed71f2b
 - [`smul`](27-bind_one-and-2-more.md#frag-19f82d7e)
 
 **Used by:**
+- [`of_eq_isOfFinOrder_smul`](29-of_eq_isOfFinOrder_smul.md#frag-c413a6db)
 - [`isAdmissibleEval_finEval`](../AdmissibleEvaluation.lean/24-isAdmissibleEval_finEval.md#frag-f1a1e662) · `src/New/UpperBound/Seesaw/AdmissibleEvaluation.lean`
 <!-- /frag:links -->
 

@@ -49,10 +49,13 @@ content_hash: 622857d7bed7
 - [`IsCutOutAt`](../FlatClosure.lean/18-IsCutOutAt.md#frag-2f67d902) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
 - [`thetaRanks`](../FlatClosure.lean/02-instance-Fintype-degree-1-d-Set-J-0-N-and-2-more.md#frag-2926e1a9) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
 - [`HasPeakCharts`](04-HasPeakCharts.md#frag-b2cd7928)
+- [`IsLinearSystem`](../../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_one`](../../GoodReduction/MultiplicativeNorm.lean/28-New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_on.md#frag-6d5542aa) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`IsIntegralCoords`](../../ThetaNormality/NormalGeneration.lean/08-IsIntegralCoords.md#frag-0214a456) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 - [`isCutOutAt_reduction`](../../ThetaNormality/RiemannRelation.lean/17-isCutOutAt_reduction.md#frag-9be58f45) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 - [`hasPeakCharts_of_hasGoodReduction`](05-hasPeakCharts_of_hasGoodReduction.md#frag-d4faf784)
+- [`LineBundle.exists_landsIn`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-9f45fb45) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
 - [`exists_hasThetaFibres`](17-exists_hasThetaFibres.md#frag-a78ee850)
@@ -89,7 +92,7 @@ lemma exists_isCutOutAt_and_hasPeakCharts {E V : Type} [Field E] [CMBase E] [Fin
         (specMap (residue v.valuationSubring) ≫ α) Z) ∧
     HasPeakCharts c (specMap (residue v.valuationSubring) ≫ α) := by
 ```
-<sub>`frag:6123756c` · L135–155 · uses [`CMBase`](../../Uniformisation/AdelicFrames.lean/02-CMBase.md#frag-92afa7d9), [`FinComplexSpace`](../../ComplexTheta/AppellHumbertData.lean/04-FinComplexSpace.md#frag-1003025b), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ThetaTorus`](../PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`IsGoodAt`](../PELThetaTori.lean/08-IsGoodAt.md#frag-5b7f7773), [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff) +5 more</sub>
+<sub>`frag:6123756c` · L135–155 · uses [`CMBase`](../../Uniformisation/AdelicFrames.lean/02-CMBase.md#frag-92afa7d9), [`FinComplexSpace`](../../ComplexTheta/AppellHumbertData.lean/04-FinComplexSpace.md#frag-1003025b), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ThetaTorus`](../PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`IsGoodAt`](../PELThetaTori.lean/08-IsGoodAt.md#frag-5b7f7773), [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -151,7 +154,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨⟨_, x.isCutOutAt_reduction residue_surjective h_good hq hp_integral h_red⟩,
     hasPeakCharts_of_hasGoodReduction x h_good hvT i p h_ne hp h_red⟩
 ```
-<sub>`frag:2df241e5` · L157–198 · uses [`New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_one`](../../GoodReduction/MultiplicativeNorm.lean/28-New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_on.md#frag-6d5542aa), [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`IsIntegralCoords`](../../ThetaNormality/NormalGeneration.lean/08-IsIntegralCoords.md#frag-0214a456), [`isCutOutAt_reduction`](../../ThetaNormality/RiemannRelation.lean/17-isCutOutAt_reduction.md#frag-9be58f45), [`hasPeakCharts_of_hasGoodReduction`](05-hasPeakCharts_of_hasGoodReduction.md#frag-d4faf784)</sub>
+<sub>`frag:2df241e5` · L157–198 · uses [`New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_one`](../../GoodReduction/MultiplicativeNorm.lean/28-New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_on.md#frag-6d5542aa), [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`IsIntegralCoords`](../../ThetaNormality/NormalGeneration.lean/08-IsIntegralCoords.md#frag-0214a456), [`isCutOutAt_reduction`](../../ThetaNormality/RiemannRelation.lean/17-isCutOutAt_reduction.md#frag-9be58f45), [`hasPeakCharts_of_hasGoodReduction`](05-hasPeakCharts_of_hasGoodReduction.md#frag-d4faf784), [`LineBundle.exists_landsIn`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-9f45fb45), [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,12 +37,18 @@ content_hash: 8f890d466f89
 
 **Depends on:**
 - [`dataInner`, `𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`integrated`, `projReal`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`fockInner`, `fockSpace`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46) · `src/Lib/Weil/Fock/Basic.lean`
-- [`adelicSum`](../../Construction/AdelicRepresentation.lean/04-adelicSum.md#frag-6dd420eb) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`IsVacuum.Model`](../../Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`fockInner`, `fockSpace`, `vacVector`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46) · `src/Lib/Weil/Fock/Basic.lean`
+- [`adelicSum`](../../Construction/AdelicRepresentation.lean/04-adelicSum.md#frag-6dd420eb) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`modelInner`](../../Construction/HeisenbergModel.lean/21-modelInner.md#frag-90af4dad) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`realVac`](../../Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554) · `src/Lib/Weil/Fock/Basic.lean`
+- [`OrthogonalSum.exists_restriction`](../../Construction/WeilOperators.lean/32-OrthogonalSum.exists_restriction.md#frag-cd9b3ff9) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`OrthogonalSum.tmul`](../../Construction/WeilOperators.lean/22-Rep.left-and-2-more.md#frag-e3e39053) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`OrthogonalSum.modelInner_tmul`](../../Construction/WeilOperators.lean/26-OrthogonalSum.modelInner_tmul.md#frag-c017a811) · `src/Lib/Weil/Construction/WeilOperators.lean`
 
 **Used by:**
 - [`weilMatrixCoeff_integrated`](../../../SiegelWeil/RallisInner/SharpData.lean/05-weilMatrixCoeff_integrated.md#frag-f4f0f772) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
@@ -66,7 +72,7 @@ lemma dataInner_integrated :
     V.dataInner (V.integrated v f) (V.integrated w f') =
       fockInner v w * V.dataInner (V.projReal f) (V.projReal f') := by
 ```
-<sub>`frag:b54fe6cf` · L68–72 · uses [`dataInner`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`integrated`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819), [`fockInner`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46), [`projReal`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-b046fec5)</sub>
+<sub>`frag:b54fe6cf` · L68–72 · uses [`dataInner`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`integrated`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819), [`IsVacuum.Model`](../../Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`fockInner`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +109,7 @@ TODO(agent): one line saying what this block is.
     (h_product Fock.vacVector Fock.vacVector).trans (by rw [h_vac, one_mul])
   rw [h_product, h_proj]
 ```
-<sub>`frag:795261ad` · L74–90 · uses [`adelicSum`](../../Construction/AdelicRepresentation.lean/04-adelicSum.md#frag-6dd420eb), [`fockSpace`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`integrated`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819), [`dataInner`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`fockInner`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46), [`modelInner`](../../Construction/HeisenbergModel.lean/21-modelInner.md#frag-90af4dad) +2 more</sub>
+<sub>`frag:795261ad` · L74–90 · uses [`adelicSum`](../../Construction/AdelicRepresentation.lean/04-adelicSum.md#frag-6dd420eb), [`fockSpace`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`integrated`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819), [`dataInner`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`fockInner`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

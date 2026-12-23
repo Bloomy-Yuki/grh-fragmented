@@ -36,6 +36,8 @@ content_hash: 1238c86e86a0
 **Source:** [`src/New/Spanning/Unfolding/Setup.lean` L268–270](../../../../../../src/New/Spanning/Unfolding/Setup.lean#L268-L270) · **File overview:** [Setup.lean](README.md)
 
 **Depends on:**
+- [`Filling`](02-Filling.md#frag-3ff070d0)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`ne_zero_of_differentIdeal_eq_span`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/03-ne_zero_of_differentIdeal_eq_span-and-1-more.md#frag-438301e4) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 
 **Used by:**
@@ -56,7 +58,7 @@ content_hash: 1238c86e86a0
 @[simp high]
 lemma deltaE_ne_zero : S.deltaE.val ≠ 0 := mod_cast ne_zero_of_differentIdeal_eq_span S.span_deltaE
 ```
-<sub>`frag:201f8bfe` · L268–270 · uses [`ne_zero_of_differentIdeal_eq_span`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/03-ne_zero_of_differentIdeal_eq_span-and-1-more.md#frag-438301e4)</sub>
+<sub>`frag:201f8bfe` · L268–270 · uses [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ne_zero_of_differentIdeal_eq_span`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/03-ne_zero_of_differentIdeal_eq_span-and-1-more.md#frag-438301e4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

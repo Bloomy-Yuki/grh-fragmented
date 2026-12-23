@@ -42,27 +42,36 @@ content_hash: f847863a9804
 
 **Depends on:**
 - [`Rep`](03-Rep.md#frag-1119c5ba)
+- [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
 - [`Rep.integrated`](30-Rep.integrated.md#frag-c69c7eb2)
-- [`Rep.map_integrated_eq_integral`, `Rep.integrated_apply`](31-Rep.integrated_apply-and-1-more.md#frag-e0790c01)
 - [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)
+- [`Rep.map_integrated_eq_integral`, `Rep.integrated_apply`](31-Rep.integrated_apply-and-1-more.md#frag-e0790c01)
 - [`valueAt`, `vacElem`, `heisenbergOp`](19-heisenbergOp-and-2-more.md#frag-6a847983)
 - [`heisenbergRep`](18-heisenbergRep.md#frag-d04fe2e9)
+- [`IsVacuum`](04-IsVacuum.md#frag-81357a6a)
 - [`ext`, `Model.integral_mul_beta_mul_eq`](15-add_apply-and-6-more.md#frag-433397df)
 - [`heisenbergOp_apply`, `vacElem_apply`](22-valueAt_apply-and-2-more.md#frag-1d8c8658)
 
 **Used by:**
 - [`eq_smul_one_of_commute`](35-eq_smul_one_of_commute.md#frag-8ed90631)
+- [`boxProd_integrated`](../ProductsAndTransport.lean/08-boxProd_integrated.md#frag-32f293b6) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
+- [`rho_integrated`](../VacuumProjections.lean/05-rho_integrated.md#frag-c8cee2e8) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`projOn_integrated`](../VacuumProjections.lean/13-projOn_integrated.md#frag-5f249ab3) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`integrated_moveBy_integrated`](../WeilOperators.lean/03-integrated_moveBy_integrated.md#frag-32b458fe) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`integrated_moveBy_vacElem_eq_smul`](../WeilOperators.lean/05-integrated_moveBy_vacElem_eq_smul.md#frag-27b78588) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`OrthogonalSum.exists_restriction`](../WeilOperators.lean/32-OrthogonalSum.exists_restriction.md#frag-6e578590) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`integrated_eq_smul`](34-integrated_eq_smul.md#frag-af608f49)
+- [`map_omega`](../ProductsAndTransport.lean/18-map_omega.md#frag-9070c3be) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 - [`weilRep_apply_eq_integral`](../WeilOperators.lean/14-weilRep_heisenbergOp-and-2-more.md#frag-9d195e48) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`realWeil_piTensor`](../../Fock/Basic.lean/39-realWeil_piTensor.md#frag-5cb639ae) · `src/Lib/Weil/Fock/Basic.lean`
+- [`exists_hasDerivAt_realHeisenbergOp`](../../Fock/Basic.lean/25-exists_hasDerivAt_realHeisenbergOp.md#frag-4bdecd60) · `src/Lib/Weil/Fock/Basic.lean`
 - [`map_eq_integral_dataInner`](../AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-d58ca480) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`exists_lift`](36-exists_lift.md#frag-1794f8e2)
 - [`integral_form_eq_mul_modelInner`](37-integral_form_eq_mul_modelInner.md#frag-41977d54)
 - [`enorm_le_mul_fockMoment`](../../Fock/WeightedNorms.lean/06-enorm_le_mul_fockMoment.md#frag-e0aa68ca) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`exists_tendsto_fockMoment`](../../Fock/WeightedNorms.lean/17-exists_tendsto_fockMoment.md#frag-22221df9) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`integral_thetaOnRealData_eq_zero`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/13-integral_thetaOnRealData_eq_zero.md#frag-4d22b69d) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`slice_polyVector_apply`](../../../SiegelWeil/Tower/TestVector.lean/15-slice_polyVector_apply.md#frag-b77cfe1f) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
 - [`weilOp_one`](../WeilOperators.lean/08-weilOp_one.md#frag-3b7accce) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`denseRange_polyVector`](../../Fock/PolynomialVectors.lean/12-denseRange_polyVector.md#frag-263e9a6d) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
 <!-- /frag:links -->
@@ -83,7 +92,7 @@ lemma Rep.map_integrated {R' : H.Rep Y} (hT : ∀ (y : W) (f : X), T (R.ρ y f) 
     T (R.integrated v f) = R'.integrated v (T f) := by
   simp_rw [map_integrated_eq_integral, hT, integrated_apply]
 ```
-<sub>`frag:1ca3d092` · L657–662 · uses [`Rep`](03-Rep.md#frag-1119c5ba), [`Rep.integrated`](30-Rep.integrated.md#frag-c69c7eb2), [`Rep.map_integrated_eq_integral`](31-Rep.integrated_apply-and-1-more.md#frag-e0790c01), [`Rep.integrated_apply`](31-Rep.integrated_apply-and-1-more.md#frag-251b1cc0)</sub>
+<sub>`frag:1ca3d092` · L657–662 · uses [`Rep`](03-Rep.md#frag-1119c5ba), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`Rep.integrated`](30-Rep.integrated.md#frag-c69c7eb2), [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`Rep.map_integrated_eq_integral`](31-Rep.integrated_apply-and-1-more.md#frag-e0790c01), [`Rep.integrated_apply`](31-Rep.integrated_apply-and-1-more.md#frag-251b1cc0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +122,7 @@ lemma integrated_apply_eq_integral (R : H.Rep (Model H)) :
     R.integrated v w x = ∫ y : W, v y * R.ρ y w x ∂μ :=
   R.map_integrated_eq_integral (valueAt x) v w
 ```
-<sub>`frag:300403b1` · L665–674 · uses [`Rep`](03-Rep.md#frag-1119c5ba), [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`Rep.integrated`](30-Rep.integrated.md#frag-c69c7eb2), [`Rep.map_integrated_eq_integral`](31-Rep.integrated_apply-and-1-more.md#frag-e0790c01), [`valueAt`](19-heisenbergOp-and-2-more.md#frag-6a847983)</sub>
+<sub>`frag:300403b1` · L665–674 · uses [`Rep`](03-Rep.md#frag-1119c5ba), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`Rep.integrated`](30-Rep.integrated.md#frag-c69c7eb2), [`Rep.map_integrated_eq_integral`](31-Rep.integrated_apply-and-1-more.md#frag-e0790c01), [`valueAt`](19-heisenbergOp-and-2-more.md#frag-6a847983)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -141,7 +150,7 @@ lemma integrated_vacElem : he.heisenbergRep.integrated v vacElem = v := by
   simp only [heisenbergOp_apply, vacElem_apply]
   exact v.integral_mul_beta_mul_eq x
 ```
-<sub>`frag:054127e4` · L677–684 · uses [`heisenbergRep`](18-heisenbergRep.md#frag-d04fe2e9), [`vacElem`](19-heisenbergOp-and-2-more.md#frag-f1961696), [`ext`](15-add_apply-and-6-more.md#frag-433397df), [`integrated_apply_eq_integral`](#frag-300403b1), [`heisenbergOp`](19-heisenbergOp-and-2-more.md#frag-34239bae), [`heisenbergOp_apply`](22-valueAt_apply-and-2-more.md#frag-1d8c8658), [`vacElem_apply`](22-valueAt_apply-and-2-more.md#frag-54358e97), [`Model.integral_mul_beta_mul_eq`](15-add_apply-and-6-more.md#frag-a7cefe0c)</sub>
+<sub>`frag:054127e4` · L677–684 · uses [`heisenbergRep`](18-heisenbergRep.md#frag-d04fe2e9), [`IsVacuum`](04-IsVacuum.md#frag-81357a6a), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`vacElem`](19-heisenbergOp-and-2-more.md#frag-f1961696), [`ext`](15-add_apply-and-6-more.md#frag-433397df), [`integrated_apply_eq_integral`](#frag-300403b1), [`heisenbergOp`](19-heisenbergOp-and-2-more.md#frag-34239bae) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -166,7 +175,7 @@ lemma map_eq_integral (T : Model H →L[ℂ] Y) :
     T v = ∫ y : W, v y • T (heisenbergOp y vacElem) ∂μ := by
   rw [← Rep.map_integrated_eq_integral, integrated_vacElem]
 ```
-<sub>`frag:aedcd91c` · L687–691 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`heisenbergOp`](19-heisenbergOp-and-2-more.md#frag-34239bae), [`vacElem`](19-heisenbergOp-and-2-more.md#frag-f1961696), [`Rep.map_integrated_eq_integral`](31-Rep.integrated_apply-and-1-more.md#frag-e0790c01), [`integrated_vacElem`](#frag-054127e4)</sub>
+<sub>`frag:aedcd91c` · L687–691 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`heisenbergOp`](19-heisenbergOp-and-2-more.md#frag-34239bae), [`vacElem`](19-heisenbergOp-and-2-more.md#frag-f1961696), [`Rep.map_integrated_eq_integral`](31-Rep.integrated_apply-and-1-more.md#frag-e0790c01), [`integrated_vacElem`](#frag-054127e4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -192,7 +201,7 @@ lemma hom_ext {L L' : Model H →L[ℂ] Y}
   ext v
   simp_rw [map_eq_integral v, h]
 ```
-<sub>`frag:a0940cee` · L694–699 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`heisenbergOp`](19-heisenbergOp-and-2-more.md#frag-34239bae), [`vacElem`](19-heisenbergOp-and-2-more.md#frag-f1961696), [`ext`](15-add_apply-and-6-more.md#frag-433397df), [`map_eq_integral`](#frag-aedcd91c)</sub>
+<sub>`frag:a0940cee` · L694–699 · uses [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`heisenbergOp`](19-heisenbergOp-and-2-more.md#frag-34239bae), [`vacElem`](19-heisenbergOp-and-2-more.md#frag-f1961696), [`ext`](15-add_apply-and-6-more.md#frag-433397df), [`map_eq_integral`](#frag-aedcd91c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

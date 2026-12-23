@@ -38,6 +38,8 @@ content_hash: 5d4173d97e52
 
 **Depends on:**
 - [`IsChartOf`](../../Kisin/Charts.lean/13-IsChartOf.md#frag-03e8c09a) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`OverGp`](../Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`localFieldOf`](../Basic.lean/19-localFieldOf.md#frag-662c297b) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
@@ -70,7 +72,7 @@ lemma Lift.Chart.IsChartOf.extendedCoord_eq_mul_of_eq_mul (hc : c.IsChartOf 𝒥
     algebraMap BPlus BdR (c.extendedCoord i B) =
       algebraMap (PadicAlgCl p) BdR a * algebraMap BPlus BdR (c.extendedCoord i C) := by
 ```
-<sub>`frag:dfea5378` · L251–259 · uses [`IsChartOf`](../../Kisin/Charts.lean/13-IsChartOf.md#frag-03e8c09a), [`localFieldOf`](../Basic.lean/19-localFieldOf.md#frag-662c297b), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`adicBasis`](../../Kisin/Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69), [`extendedCoord`](../../Kisin/Bicommutant.lean/11-extendedCoord.md#frag-81fdb5e9)</sub>
+<sub>`frag:dfea5378` · L251–259 · uses [`IsChartOf`](../../Kisin/Charts.lean/13-IsChartOf.md#frag-03e8c09a), [`Chart`](../../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9), [`OverGp`](../Basic.lean/02-OverGp.md#frag-ff0646e8), [`localFieldOf`](../Basic.lean/19-localFieldOf.md#frag-662c297b), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`adicBasis`](../../Kisin/Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69), [`extendedCoord`](../../Kisin/Bicommutant.lean/11-extendedCoord.md#frag-81fdb5e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +100,7 @@ TODO(agent): one line saying what this block is.
     simpa [← coe_inj _ BdR, ← IsScalarTower.algebraMap_apply, sub_eq_add_neg] using h_coord
   rwa [hBC, sub_self, zero_mul, sub_eq_zero] at h_coord_BdR
 ```
-<sub>`frag:a8bf373c` · L261–268 · uses [`Lift.Chart.IsChartOf.dvd_extendToBPlus`](05-Lift.Chart.IsChartOf.dvd_extendToBPlus.md#frag-b0f135e8), [`S`](../../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`adicBasis`](../../Kisin/Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`extendedCoord`](../../Kisin/Bicommutant.lean/11-extendedCoord.md#frag-81fdb5e9)</sub>
+<sub>`frag:a8bf373c` · L261–268 · uses [`Lift.Chart.IsChartOf.dvd_extendToBPlus`](05-Lift.Chart.IsChartOf.dvd_extendToBPlus.md#frag-b0f135e8), [`S`](../../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](../../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`adicBasis`](../../Kisin/Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`extendedCoord`](../../Kisin/Bicommutant.lean/11-extendedCoord.md#frag-81fdb5e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

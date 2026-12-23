@@ -44,6 +44,7 @@ content_hash: 8aa217987799
 - [`PointsIn`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCoordsWithUnit`](../NoetherNormalization.lean/22-IsCoordsWithUnit.md#frag-3d3c7db6) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
 - [`New.Variety.CutsOutLocus.exists_geometric_point_near_prime`](18-New.Variety.CutsOutLocus.exists_geometric_point_near_prime.md#frag-04b60788)
+- [`IsCoordsWithUnit.map_unit_smul`](../NoetherNormalization.lean/25-IsCoordsWithUnit.map_unit_smul.md#frag-c4705ee7) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
 
 **Used by:**
 - [`New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_injective`](25-New.Variety.CutsOutLocus.IsNoetherNormalization.pullback_inj.md#frag-34ce53f5)
@@ -119,7 +120,7 @@ TODO(agent): one line saying what this block is.
   rw [← h_coord]
   exact (hy₁ ρ).comp ψ
 ```
-<sub>`frag:57bc58a6` · L531–552 · uses [`New.Variety.CutsOutLocus.exists_geometric_point_near_prime`](18-New.Variety.CutsOutLocus.exists_geometric_point_near_prime.md#frag-04b60788)</sub>
+<sub>`frag:57bc58a6` · L531–552 · uses [`New.Variety.CutsOutLocus.exists_geometric_point_near_prime`](18-New.Variety.CutsOutLocus.exists_geometric_point_near_prime.md#frag-04b60788), [`IsCoordsWithUnit.map_unit_smul`](../NoetherNormalization.lean/25-IsCoordsWithUnit.map_unit_smul.md#frag-c4705ee7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

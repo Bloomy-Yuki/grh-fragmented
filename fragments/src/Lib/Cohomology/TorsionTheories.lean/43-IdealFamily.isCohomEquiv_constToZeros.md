@@ -37,10 +37,13 @@ content_hash: d556d1f3ec40
 **Source:** [`src/Lib/Cohomology/TorsionTheories.lean` L976–1028](../../../../../src/Lib/Cohomology/TorsionTheories.lean#L976-L1028) · **File overview:** [TorsionTheories.lean](README.md)
 
 **Depends on:**
-- [`locConstAlong`, `ringOf`](19-InvertsPrime-and-4-more.md#frag-e376fe5f)
+- [`Theory`](22-Theory.md#frag-faff0a9f)
+- [`TestOver`, `locConstAlong`, `ringOf`](19-InvertsPrime-and-4-more.md#frag-42ca373d)
 - [`HasZariskiDescent`, `IsZariskiLocallyTop`](../Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-33a9aa63) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCohomEquiv`](../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IdealFamily.constToZeros`](41-IdealFamily.constToZeros.md#frag-c6a3dfbe)
+- [`IdealFamily`](21-IdealFamily-and-1-more.md#frag-75bdbdb9)
 - [`LocalIso.isCohomEquiv`](../Etale/RelativeChains.lean/12-LocalIso.isCohomEquiv.md#frag-6878cb30) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 - [`relFreeAb.mk`, `relFreeAb`, `abCoker`](../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-782f5bec) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IdealFamily.topLocus`](23-IdealFamily.whisker-and-2-more.md#frag-4556a985)
@@ -50,12 +53,15 @@ content_hash: d556d1f3ec40
 - [`IdealFamily.toZerosCoeff`](26-IdealFamily.toZerosCoeff.md#frag-9efb4890)
 - [`Theory.isZariskiLocallyTop_ker_toZerosCoeff`](35-Theory.isZariskiLocallyTop_ker_toZerosCoeff.md#frag-6a458d73)
 - [`IdealFamily.constToZeros_zsmul_mk`](42-IdealFamily.constToZeros_zsmul_mk.md#frag-ecf9c4ea)
+- [`IsZariskiLocallyTop.whisker`](../Etale/Basic.lean/08-IsZariskiLocallyTop.whisker.md#frag-9d1ec821) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`pointMap`](../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`relFreeAb.mk_eq_zero`](../Etale/RelativeChains.lean/02-relFreeAb.shortExact-and-2-more.md#frag-49c298c3) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 - [`exists_locConst_eq_const`](30-exists_locConst_eq_const.md#frag-61905323)
+- [`of_preimage_le`](../Etale/DenseSubfunctors.lean/08-mono-and-1-more.md#frag-f106eeb4) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 
 **Used by:**
 - [`TorsionCoeff.pullbackAlong_oneLocConst_surjective`](44-TorsionCoeff.pullbackAlong_oneLocConst_surjective.md#frag-42f3a2cd)
+- [`isFiniteLerayHirsch_principal_open`](../../PadicComparison/Duality/GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-5823de57) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`zerosEquiv`](../../PadicComparison/Duality/LineIntegration.lean/03-zerosEquiv.md#frag-9f510dae) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 <!-- /frag:links -->
 
@@ -78,7 +84,7 @@ lemma IdealFamily.isCohomEquiv_constToZeros (hΘ : Θ.functor = locConstAlong g)
     (hF : HasZariskiDescent (ringOf (φ ⋙ g)) F') :
     IsCohomEquiv F' (φ.whiskerLeft I.constToZeros) := by
 ```
-<sub>`frag:0e7ccd3d` · L976–984 · uses [`locConstAlong`](19-InvertsPrime-and-4-more.md#frag-e376fe5f), [`HasZariskiDescent`](../Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-33a9aa63), [`ringOf`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`IsCohomEquiv`](../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`IdealFamily.constToZeros`](41-IdealFamily.constToZeros.md#frag-c6a3dfbe)</sub>
+<sub>`frag:0e7ccd3d` · L976–984 · uses [`Theory`](22-Theory.md#frag-faff0a9f), [`TestOver`](19-InvertsPrime-and-4-more.md#frag-42ca373d), [`locConstAlong`](19-InvertsPrime-and-4-more.md#frag-e376fe5f), [`HasZariskiDescent`](../Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-33a9aa63), [`ringOf`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`IsCohomEquiv`](../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`IdealFamily.constToZeros`](41-IdealFamily.constToZeros.md#frag-c6a3dfbe) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -141,7 +147,7 @@ TODO(agent): one line saying what this block is.
       exact congrArg _ (h_const B f hf).symm
     exact (hF (h_loc.whisker φ)).preimage _
 ```
-<sub>`frag:b4143e4a` · L986–1028 · uses [`LocalIso.isCohomEquiv`](../Etale/RelativeChains.lean/12-LocalIso.isCohomEquiv.md#frag-6878cb30), [`relFreeAb.mk`](../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-782f5bec), [`IdealFamily.topLocus`](23-IdealFamily.whisker-and-2-more.md#frag-4556a985), [`relFreeAb.mem_of_mk_mem`](../Etale/RelativeChains.lean/04-relFreeAb.mem_of_mk_mem.md#frag-b9a80142), [`IsZariskiLocallyTop`](../Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-d97d6bbd), [`ringOf`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`zeroSection`](../Etale/RelativeChains.lean/09-zeroSection-and-1-more.md#frag-d268abcf), [`kerComplex`](../../General/Algebra/LongExactSequences.lean/27-kerComplex.md#frag-c4b48cbe) +10 more</sub>
+<sub>`frag:b4143e4a` · L986–1028 · uses [`LocalIso.isCohomEquiv`](../Etale/RelativeChains.lean/12-LocalIso.isCohomEquiv.md#frag-6878cb30), [`relFreeAb.mk`](../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-782f5bec), [`IdealFamily.topLocus`](23-IdealFamily.whisker-and-2-more.md#frag-4556a985), [`IdealFamily`](21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`ringOf`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`TestOver`](19-InvertsPrime-and-4-more.md#frag-42ca373d), [`relFreeAb.mem_of_mk_mem`](../Etale/RelativeChains.lean/04-relFreeAb.mem_of_mk_mem.md#frag-b9a80142), [`IsZariskiLocallyTop`](../Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-d97d6bbd) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

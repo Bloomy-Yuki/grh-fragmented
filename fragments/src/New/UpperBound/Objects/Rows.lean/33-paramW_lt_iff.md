@@ -37,6 +37,8 @@ content_hash: c7019a90bc5b
 
 **Depends on:**
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`paramW`, `basisNumber`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`targetParameter_strictAnti`](../Parameters.lean/26-targetParameter_strictAnti-and-3-more.md#frag-b63a552b) · `src/New/UpperBound/Objects/Parameters.lean`
@@ -63,7 +65,7 @@ lemma paramW_lt_iff (τ : D.Φ) {a b : D.RowIndex} :
     D.paramW τ a < D.paramW τ b ↔ D.basisNumber b < D.basisNumber a := by
   simp [paramW, (D.targetParameter_strictAnti τ).lt_iff_gt]
 ```
-<sub>`frag:37990e36` · L647–651 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`paramW`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564), [`basisNumber`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-be35be71), [`targetParameter_strictAnti`](../Parameters.lean/26-targetParameter_strictAnti-and-3-more.md#frag-b63a552b)</sub>
+<sub>`frag:37990e36` · L647–651 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`paramW`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564), [`basisNumber`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-be35be71), [`targetParameter_strictAnti`](../Parameters.lean/26-targetParameter_strictAnti-and-3-more.md#frag-b63a552b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

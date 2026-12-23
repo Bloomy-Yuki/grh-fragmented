@@ -140,7 +140,7 @@ exp(πi E(bx, x)). -/
 def ThetaTori.normalizedShift (x : V) : (V → ℂ) →ₗ[ℂ] V → ℂ :=
   (canonicalMultiplier B b x)⁻¹ • B.thetaShift x
 ```
-<sub>`frag:fbb173c6` · L760–763 · uses [`ThetaTori.canonicalMultiplier`](#frag-38fb572b), [`RealComplexForm.thetaShift`](../AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-9f8027c5)</sub>
+<sub>`frag:fbb173c6` · L760–763 · uses [`ThetaTori.canonicalMultiplier`](#frag-38fb572b), [`RealComplexForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a), [`RealComplexForm.thetaShift`](../AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-9f8027c5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

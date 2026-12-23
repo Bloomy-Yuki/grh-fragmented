@@ -39,6 +39,7 @@ content_hash: 865533ae1892
 **Depends on:**
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Space.IsStd`, `Space.jetSeries`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0) · `src/Lib/Weil/Construction/ThetaJets.lean`
 - [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
@@ -97,7 +98,7 @@ theorem exists_hasNormalForm_jetSeries [Fintype n] [DecidableEq n] {ε : n → �
       HasNormalForm (partnerExponents P.d p) (P.partner s p) ϖ l
         ((V.jetSeries (c * P.jetScale s) f).map ιₚ) := by
 ```
-<sub>`frag:6ff6e55c` · L165–184 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`Space.IsStd`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`standardData`](../IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-94ce4047), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) +6 more</sub>
+<sub>`frag:6ff6e55c` · L165–184 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Space.IsStd`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`standardData`](../IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-94ce4047) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -135,7 +136,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨ϖ, _, hϖ,
     (h_normalForm_thetaProd u m h_resolution h_integral H hH).rescale ⟨_, h_scale⟩⟩
 ```
-<sub>`frag:af352d42` · L186–203 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`chiK_eq_one_of_dvd`](../../../Reduction/Data/FieldsAndPlaces.lean/11-chiK_eq_one_of_dvd.md#frag-b364e967), [`exists_hasNormalForm`](../../FormalGroup/ThetaProducts.lean/16-exists_hasNormalForm.md#frag-644edccf), [`exists_jetSeries_map_eq_thetaProd_pow_mul`](../StandardDataProducts.lean/22-exists_jetSeries_map_eq_thetaProd_pow_mul.md#frag-f6da8c8c), [`IsIntegralAbove`](../../FormalGroup/Resolution.lean/04-IsIntegralAbove.md#frag-90e3c004), [`isIntegralAbove_of_finiteImage_mem`](04-isIntegralAbove_of_finiteImage_mem.md#frag-6e83741a), [`Space.jetSeries`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-b39ef381), [`areaScale`](../TightFrames.lean/06-areaScale-and-2-more.md#frag-ef0e12ae) +8 more</sub>
+<sub>`frag:af352d42` · L186–203 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`chiK_eq_one_of_dvd`](../../../Reduction/Data/FieldsAndPlaces.lean/11-chiK_eq_one_of_dvd.md#frag-b364e967), [`exists_hasNormalForm`](../../FormalGroup/ThetaProducts.lean/16-exists_hasNormalForm.md#frag-644edccf), [`exists_jetSeries_map_eq_thetaProd_pow_mul`](../StandardDataProducts.lean/22-exists_jetSeries_map_eq_thetaProd_pow_mul.md#frag-f6da8c8c), [`IsIntegralAbove`](../../FormalGroup/Resolution.lean/04-IsIntegralAbove.md#frag-90e3c004), [`isIntegralAbove_of_finiteImage_mem`](04-isIntegralAbove_of_finiteImage_mem.md#frag-6e83741a), [`Space.jetSeries`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-b39ef381) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

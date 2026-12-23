@@ -37,6 +37,8 @@ content_hash: 8e451c70e44e
 
 **Depends on:**
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsResidueDomain`](../../Unfolding/Setup.lean/14-IsResidueDomain.md#frag-61caf3cc) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`reducedPoints`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-e9a7750f) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -50,6 +52,7 @@ content_hash: 8e451c70e44e
 - [`frameVector_eq_sum_orthoFrame`](../../Bessel/Basic.lean/23-inner_orthoFrame_eq_zero_of_ne-and-1-more.md#frag-5c18d6e0) · `src/New/Spanning/Bessel/Basic.lean`
 
 **Used by:**
+- [`mem_frameBox_of_mem_boxedPoints`](16-mem_frameBox_of_mem_boxedPoints.md#frag-6e13dc8b)
 - [`IsResidueDomain.isBoxPartitionOfUnity`](../../Unfolding/ReducedPoints.lean/17-IsResidueDomain.isBoxPartitionOfUnity.md#frag-02087dc0) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
 <!-- /frag:links -->
 
@@ -71,7 +74,7 @@ lemma IsResidueDomain.mem_frameBox [S.IsAdmissible] (hD : S.IsResidueDomain D)
     {y : InfinitePlace E → 𝔰.G₁} (hy : y ∈ S.reducedPoints D) (v : InfinitePlace E) :
     y v ∈ frameBox (S.b ^ 27 * besselLength (y v)) := by
 ```
-<sub>`frag:8c9b8262` · L308–315 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`IsResidueDomain`](../../Unfolding/Setup.lean/14-IsResidueDomain.md#frag-61caf3cc), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`reducedPoints`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-e9a7750f), [`frameBox`](../../Bessel/Basic.lean/04-frameBox.md#frag-2379eef2), [`besselLength`](../../Bessel/Basic.lean/02-besselLength.md#frag-39c24e8b)</sub>
+<sub>`frag:8c9b8262` · L308–315 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsResidueDomain`](../../Unfolding/Setup.lean/14-IsResidueDomain.md#frag-61caf3cc), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`reducedPoints`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-e9a7750f), [`frameBox`](../../Bessel/Basic.lean/04-frameBox.md#frag-2379eef2), [`besselLength`](../../Bessel/Basic.lean/02-besselLength.md#frag-39c24e8b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +113,7 @@ TODO(agent): one line saying what this block is.
     _ ≤ S.b * (S.b ^ 26 * besselLength (y v)) := by grw [S.succ_le_b]
     _ = S.b ^ 27 * besselLength (y v) := by ring
 ```
-<sub>`frag:81d22e1d` · L317–335 · uses [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d), [`besselLength`](../../Bessel/Basic.lean/02-besselLength.md#frag-39c24e8b), [`besselLength_nonneg`](../../Bessel/Basic.lean/03-besselLength_nonneg.md#frag-b5316721), [`gramSchmidtMatrix`](../../Bessel/Basic.lean/22-orthoFrame-and-1-more.md#frag-9745fe26), [`orthoFrame`](../../Bessel/Basic.lean/22-orthoFrame-and-1-more.md#frag-ce55e98e), [`norm_orthoFrame_mem_Icc`](../../Bessel/Basic.lean/29-norm_orthoFrame_mem_Icc.md#frag-40539e33), [`IsResidueDomain.norm_gramSchmidtMatrix_le`](14-IsResidueDomain.norm_gramSchmidtMatrix_le.md#frag-2dcc0eaf), [`frameVector_eq_sum_orthoFrame`](../../Bessel/Basic.lean/23-inner_orthoFrame_eq_zero_of_ne-and-1-more.md#frag-5c18d6e0)</sub>
+<sub>`frag:81d22e1d` · L317–335 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`besselLength`](../../Bessel/Basic.lean/02-besselLength.md#frag-39c24e8b), [`besselLength_nonneg`](../../Bessel/Basic.lean/03-besselLength_nonneg.md#frag-b5316721), [`gramSchmidtMatrix`](../../Bessel/Basic.lean/22-orthoFrame-and-1-more.md#frag-9745fe26), [`orthoFrame`](../../Bessel/Basic.lean/22-orthoFrame-and-1-more.md#frag-ce55e98e), [`norm_orthoFrame_mem_Icc`](../../Bessel/Basic.lean/29-norm_orthoFrame_mem_Icc.md#frag-40539e33) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

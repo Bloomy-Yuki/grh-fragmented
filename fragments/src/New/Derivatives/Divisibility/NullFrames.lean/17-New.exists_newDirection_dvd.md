@@ -41,7 +41,7 @@ content_hash: 114feea7fc3c
 - [`New.newDirection`](16-New.newDirection.md#frag-0b5af5e9)
 - [`of_isIntegrallyClosedIn`](../../../../Lib/General/Algebra/AbsIntegrallyClosed.lean/04-of_isIntegrallyClosedIn.md#frag-d63b95ea) · `src/Lib/General/Algebra/AbsIntegrallyClosed.lean`
 - [`New.CongruenceChoice`](07-New.CongruenceChoice.md#frag-750d2ba8)
-- [`cost`, `Covers`](10-sourceCount-and-4-more.md#frag-64ef600b)
+- [`cost`, `Covers`, `imposes`](10-sourceCount-and-4-more.md#frag-64ef600b)
 - [`New.exists_congruenceChoice_cost_eq_and_covers`](13-New.exists_congruenceChoice_cost_eq_and_covers.md#frag-878f451a)
 - [`New.PairingSide`, `place`, `rootExponent`](08-New.PairingSide-and-3-more.md#frag-5f53f85c)
 - [`New.congruenceModulus`](14-New.congruenceModulus.md#frag-2de73af5)
@@ -50,6 +50,7 @@ content_hash: 114feea7fc3c
 - [`New.dvd_sum_pow_mul_of_root_dvd`](04-New.dvd_sum_pow_mul_of_root_dvd.md#frag-d29964f3)
 - [`New.norm_rpow_sum_cost_eq_prod_congruenceModulus`](15-New.norm_rpow_sum_cost_eq_prod_congruenceModulus.md#frag-d41c52bc)
 - [`dvd_iff_norm_le`](../../../../Lib/General/Algebra/SeriesCongruences.lean/21-dvd_iff_norm_le.md#frag-176ed9e7) · `src/Lib/General/Algebra/SeriesCongruences.lean`
+- [`exists_pow_eq`](../../../../Lib/General/Algebra/AbsIntegrallyClosed.lean/06-exists_pow_eq.md#frag-21a745a1) · `src/Lib/General/Algebra/AbsIntegrallyClosed.lean`
 
 **Used by:**
 - [`norm_jet_minorProd_le_of_isChargeExponent`](../Count.lean/31-norm_jet_minorProd_le_of_isChargeExponent.md#frag-a6bc1a94) · `src/New/Derivatives/Divisibility/Count.lean`
@@ -180,7 +181,7 @@ TODO(agent): one line saying what this block is.
 
 end NullFrames
 ```
-<sub>`frag:bb51d22d` · L401–478 · uses [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`of_isIntegrallyClosedIn`](../../../../Lib/General/Algebra/AbsIntegrallyClosed.lean/04-of_isIntegrallyClosedIn.md#frag-d63b95ea), [`New.CongruenceChoice`](07-New.CongruenceChoice.md#frag-750d2ba8), [`cost`](10-sourceCount-and-4-more.md#frag-64ef600b), [`New.deductionTerm`](06-New.deductionTerm-and-1-more.md#frag-ee5e247b), [`New.IsExemptPair`](06-New.deductionTerm-and-1-more.md#frag-492f3104), [`Covers`](10-sourceCount-and-4-more.md#frag-e9ce8008), [`New.exists_congruenceChoice_cost_eq_and_covers`](13-New.exists_congruenceChoice_cost_eq_and_covers.md#frag-878f451a) +10 more</sub>
+<sub>`frag:bb51d22d` · L401–478 · uses [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`of_isIntegrallyClosedIn`](../../../../Lib/General/Algebra/AbsIntegrallyClosed.lean/04-of_isIntegrallyClosedIn.md#frag-d63b95ea), [`New.CongruenceChoice`](07-New.CongruenceChoice.md#frag-750d2ba8), [`cost`](10-sourceCount-and-4-more.md#frag-64ef600b), [`New.deductionTerm`](06-New.deductionTerm-and-1-more.md#frag-ee5e247b), [`New.IsExemptPair`](06-New.deductionTerm-and-1-more.md#frag-492f3104), [`Covers`](10-sourceCount-and-4-more.md#frag-e9ce8008), [`New.exists_congruenceChoice_cost_eq_and_covers`](13-New.exists_congruenceChoice_cost_eq_and_covers.md#frag-878f451a) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,7 @@ content_hash: db620cd0117d
 
 **Depends on:**
 - [`HasLargeGap`, `formalDegree`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HCParam.DsModule`, `HCParam.dsGenerator`](12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f)
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`toL2`](23-toL2.md#frag-3ea926e1)
@@ -73,7 +74,7 @@ theorem inner_toL2_rightRegularL2 (hg : l.HasLargeGap A) (y z : l.DsModule) (x :
   simp [toL2, inner_smul_left_eq_smul, inner_toLp_rightRegularL2_toLp, smul_smul, ← real_smul,
     inner_smul_right_eq_smul, le_of_lt]
 ```
-<sub>`frag:070ce3a3` · L642–648 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam.DsModule`](12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`toL2`](23-toL2.md#frag-3ea926e1), [`New.rightRegularL2`](02-New.rightRegularL2.md#frag-92c9286a), [`formalDegree`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`_root_.New.inner_toLp_rightRegularL2_toLp`](24-_root_.New.inner_toLp_rightRegularL2_toLp.md#frag-1afd8e2a)</sub>
+<sub>`frag:070ce3a3` · L642–648 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HCParam.DsModule`](12-HCParam.DsModule-and-2-more.md#frag-4aa2fb5f), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`toL2`](23-toL2.md#frag-3ea926e1), [`New.rightRegularL2`](02-New.rightRegularL2.md#frag-92c9286a), [`formalDegree`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e), [`_root_.New.inner_toLp_rightRegularL2_toLp`](24-_root_.New.inner_toLp_rightRegularL2_toLp.md#frag-1afd8e2a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +99,7 @@ theorem continuous_rightRegularL2_toL2_dsGenerator (hg : l.HasLargeGap A) :
     Continuous fun g : USign ε ↦ rightRegularL2 g (hg.toL2 l.dsGenerator) :=
   isUnitaryRep_rightRegularL2.continuous _
 ```
-<sub>`frag:af263894` · L651–655 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`New.rightRegularL2`](02-New.rightRegularL2.md#frag-92c9286a), [`toL2`](23-toL2.md#frag-3ea926e1), [`HCParam.dsGenerator`](12-HCParam.DsModule-and-2-more.md#frag-28ebd08e), [`New.isUnitaryRep_rightRegularL2`](03-New.isUnitaryRep_rightRegularL2.md#frag-22d74342)</sub>
+<sub>`frag:af263894` · L651–655 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`New.rightRegularL2`](02-New.rightRegularL2.md#frag-92c9286a), [`toL2`](23-toL2.md#frag-3ea926e1), [`HCParam.dsGenerator`](12-HCParam.DsModule-and-2-more.md#frag-28ebd08e), [`New.isUnitaryRep_rightRegularL2`](03-New.isUnitaryRep_rightRegularL2.md#frag-22d74342)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

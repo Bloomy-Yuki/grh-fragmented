@@ -37,6 +37,8 @@ content_hash: 6483bdb4fb34
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsArrow`](../../../../Lib/Weil/Lift.lean/26-formLift-and-2-more.md#frag-cf42fbab) · `src/Lib/Weil/Lift.lean`
 - [`thetaKernelY`, `LevelReductionsY`, `chainTamePart`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-9f52c575) · `src/New/UpperBound/Objects/Rows.lean`
 - [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
@@ -53,6 +55,8 @@ content_hash: 6483bdb4fb34
 - [`FormY`](04-instance-j-N-Nonempty-D.Y-j-and-1-more.md#frag-276a9ad9)
 - [`spaceY`](../Rows.lean/14-spaceY.md#frag-48fc5aa2) · `src/New/UpperBound/Objects/Rows.lean`
 - [`liftY`](10-liftY.md#frag-c1beda91)
+- [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`pairWeil_integrated_fin`](../../../../Lib/Weil/DualPair/WeilAction.lean/33-pairWeil_integrated_fin.md#frag-a3c9e4ea) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`thetaKernelY_omega_pointDatumY_eq_smul`](../Rows.lean/24-thetaKernelY_omega_pointDatumY_eq_smul.md#frag-36019bf1) · `src/New/UpperBound/Objects/Rows.lean`
 - [`formRep_formLift`](../../../../Lib/Weil/Lift.lean/32-coe_formLift-and-3-more.md#frag-25166935) · `src/Lib/Weil/Lift.lean`
@@ -94,7 +98,7 @@ lemma formRep_liftY (ϑ : D.TameChar) (j : ℕ)
             chainTamePart ϑ j ((D.levelPlaces ϑ).placeAt x) (g' x).val.det) •
         liftY ϑ j ((D.spaceY j).formRep (typeKernel (D.paramY j) (D.signsY j)) k'.val z) := by
 ```
-<sub>`frag:a48deedd` · L226–248 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`IsArrow`](../../../../Lib/Weil/Lift.lean/26-formLift-and-2-more.md#frag-cf42fbab), [`thetaKernelY`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-9f52c575), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`paramY`](../Parameters.lean/10-signsY-and-3-more.md#frag-52b6087d), [`signsY`](../Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d), [`datumY`](06-datumY.md#frag-c38f9e9e), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) +12 more</sub>
+<sub>`frag:a48deedd` · L226–248 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsArrow`](../../../../Lib/Weil/Lift.lean/26-formLift-and-2-more.md#frag-cf42fbab), [`thetaKernelY`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-9f52c575), [`typeKernel`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`paramY`](../Parameters.lean/10-signsY-and-3-more.md#frag-52b6087d), [`signsY`](../Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +127,7 @@ TODO(agent): one line saying what this block is.
   simp only [liftY, LinearMap.smul_apply, map_smul, h_arr.formRep_formLift k'.val k.val, h_datum]
   exact smul_comm _ _ _
 ```
-<sub>`frag:e2c28cb8` · L250–258 · uses [`levelPlaces`](../Rows.lean/05-levelPlaces.md#frag-13404849), [`chainTamePart`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-6d6b76db), [`thetaKernelY`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-9f52c575), [`datumY`](06-datumY.md#frag-c38f9e9e), [`pairWeil_integrated_fin`](../../../../Lib/Weil/DualPair/WeilAction.lean/33-pairWeil_integrated_fin.md#frag-a3c9e4ea), [`thetaKernelY_omega_pointDatumY_eq_smul`](../Rows.lean/24-thetaKernelY_omega_pointDatumY_eq_smul.md#frag-36019bf1), [`liftY`](10-liftY.md#frag-c1beda91), [`formRep_formLift`](../../../../Lib/Weil/Lift.lean/32-coe_formLift-and-3-more.md#frag-25166935)</sub>
+<sub>`frag:e2c28cb8` · L250–258 · uses [`levelPlaces`](../Rows.lean/05-levelPlaces.md#frag-13404849), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`chainTamePart`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-6d6b76db), [`thetaKernelY`](../Rows.lean/23-LevelReductionsY-and-3-more.md#frag-9f52c575), [`datumY`](06-datumY.md#frag-c38f9e9e), [`pairWeil_integrated_fin`](../../../../Lib/Weil/DualPair/WeilAction.lean/33-pairWeil_integrated_fin.md#frag-a3c9e4ea), [`thetaKernelY_omega_pointDatumY_eq_smul`](../Rows.lean/24-thetaKernelY_omega_pointDatumY_eq_smul.md#frag-36019bf1) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

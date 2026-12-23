@@ -57,6 +57,7 @@ content_hash: 546dcd001dc8
 
 **Depends on:**
 - [`P`, `deepIndicator`, `q`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`kroneckerPi`](../../../../Lib/General/Groups/BesselGroups.lean/03-kroneckerPi.md#frag-73849197) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`symPowMatrix`](../../../../Lib/GLn/SchurModule/Basic.lean/21-symPowMatrix.md#frag-e7a9082a) · `src/Lib/GLn/SchurModule/Basic.lean`
@@ -81,7 +82,8 @@ content_hash: 546dcd001dc8
 - [`substitutionOperator_conj_mem_gaussFiltration`](28-substitutionOperator_conj_mem_gaussFiltration.md#frag-6b4a09f4)
 - [`abs_defect_sub_copyWeight_le`](30-abs_defect_sub_copyWeight_le.md#frag-73926961)
 - [`p_dvd_letterConj_pow_sub`](19-p_dvd_letterConj_pow_sub.md#frag-47fb8e63)
-- [`letterConj_mem_gaussFiltration`](22-letterConj_mem_gaussFiltration.md#frag-8c01eeaf)
+- [`conjFrobGenericMatrix`](20-conjFrobGenericMatrix.md#frag-64db96b0)
+- [`letterConj_mem_gaussFiltration`](22-letterConj_mem_gaussFiltration.md#frag-0231929e)
 - [`lt_weight_and_lt_defect_of_not_dvd_coeff_contractOtherCopies`](../AveragingMap.lean/20-lt_weight_and_lt_defect_of_not_dvd_coeff_contractOtherCopies.md#frag-f6875209) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
 - [`partialAverage_univ_mulVec_mem_defectConditions`](../AveragingMap.lean/23-partialAverage_univ_mulVec_mem_defectConditions.md#frag-fe47ae08) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
 - [`pow_dvd_pairing_partialAverage_insert_sub`](../AveragingMap.lean/24-pow_dvd_pairing_partialAverage_insert_sub.md#frag-33b98940) · `src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`
@@ -111,7 +113,7 @@ abbrev frobGenericMatrix (s : ZMod N) (d : ℕ) :
     Matrix (Fin k) (Fin k) (MvPolynomial (ZMod N × Fin k × Fin k) O) :=
   of fun b c : Fin k ↦ X (s - d, b, c) ^ T.P ^ d
 ```
-<sub>`frag:b91b3e2c` · L68–74 · uses [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac)</sub>
+<sub>`frag:b91b3e2c` · L68–74 · uses [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -134,7 +136,7 @@ TODO(agent): one line saying what this block is.
 def parityCofactor (s : ZMod N) (M : Matrix (Fin k) (Fin k) R) : Matrix (Fin k) (Fin k) R :=
   if T.isEven s then M else M.adjugateᵀ
 ```
-<sub>`frag:3f4918f6` · L77–79</sub>
+<sub>`frag:3f4918f6` · L77–79 · uses [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -161,7 +163,7 @@ def substitutionLetterMatrix (r ℓ : ℕ) (ψ : ZMod N → ℕ → Matrix (Fin 
   of fun b c : Fin k ↦
     T.parityCofactor s ((range (ℓ + T.deepIndicator r (b, s))).map (ψ s)).reverse.prod b c
 ```
-<sub>`frag:4b1ffafb` · L82–88 · uses [`parityCofactor`](#frag-3f4918f6), [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3)</sub>
+<sub>`frag:4b1ffafb` · L82–88 · uses [`parityCofactor`](#frag-3f4918f6), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -188,7 +190,7 @@ def substitutionOperator (r ℓ n : ℕ) (ψ : ZMod N → ℕ → Matrix (Fin k)
     Matrix (Exponents N k n) (Exponents N k n) R :=
   kroneckerPi fun s : ZMod N ↦ symPowMatrix n (T.substitutionLetterMatrix r ℓ ψ s)
 ```
-<sub>`frag:5371a428` · L91–97 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`kroneckerPi`](../../../../Lib/General/Groups/BesselGroups.lean/03-kroneckerPi.md#frag-73849197), [`symPowMatrix`](../../../../Lib/GLn/SchurModule/Basic.lean/21-symPowMatrix.md#frag-e7a9082a), [`substitutionLetterMatrix`](#frag-4b1ffafb)</sub>
+<sub>`frag:5371a428` · L91–97 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`kroneckerPi`](../../../../Lib/General/Groups/BesselGroups.lean/03-kroneckerPi.md#frag-73849197), [`symPowMatrix`](../../../../Lib/GLn/SchurModule/Basic.lean/21-symPowMatrix.md#frag-e7a9082a), [`substitutionLetterMatrix`](#frag-4b1ffafb), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -214,7 +216,7 @@ def letterConj (h : GL (Fin k) W) (s : ZMod N) :
   map_one' := by simp
   map_mul' := by simp [mul_assoc, ← (h.val⁻¹.map _).mul_assoc]
 ```
-<sub>`frag:e3643281` · L100–105</sub>
+<sub>`frag:e3643281` · L100–105 · uses [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -293,7 +295,7 @@ def copyWeight (ℓ : ℕ) (a a' : Fin k) (i : ZMod N) (ν : ZMod N × Fin k × 
       ((weight (fun v : Fin k × Fin k ↦ rootVector a a' v.1) (ν.curry j) : ℤ) -
         (weight (fun v : Fin k × Fin k ↦ rootVector a a' v.2) (ν.curry j) : ℤ))) / T.P ^ ℓ
 ```
-<sub>`frag:28c1d3e9` · L121–130 · uses [`_root_.New.rootVector`](#frag-d2d25f18), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c)</sub>
+<sub>`frag:28c1d3e9` · L121–130 · uses [`_root_.New.rootVector`](#frag-d2d25f18), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -317,7 +319,7 @@ TODO(agent): one line saying what this block is.
 def scaledIndexWeight (ℓ : ℕ) (a a' : Fin k) (m : ℕ) (b : Fin k) : ℝ :=
   T.indexWeight ℓ a a' b * (T.P ^ m / T.q)
 ```
-<sub>`frag:f6b0fae9` · L133–136 · uses [`indexWeight`](#frag-d07617b4), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c)</sub>
+<sub>`frag:f6b0fae9` · L133–136 · uses [`indexWeight`](#frag-d07617b4), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -344,7 +346,7 @@ def entryWeight (ℓ : ℕ) (a a' : Fin k) (i : ZMod N) (v : ZMod N × Fin k × 
   else T.scaledIndexWeight ℓ a a' (v.1 - i).val v.2.1 - T.scaledIndexWeight ℓ a a' (v.1 - i).val
     v.2.2
 ```
-<sub>`frag:208b472f` · L139–145 · uses [`indexWeight`](#frag-d07617b4), [`scaledIndexWeight`](#frag-f6b0fae9)</sub>
+<sub>`frag:208b472f` · L139–145 · uses [`indexWeight`](#frag-d07617b4), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`scaledIndexWeight`](#frag-f6b0fae9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

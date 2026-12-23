@@ -37,7 +37,7 @@ content_hash: 378bf7b9f047
 
 **Depends on:**
 - [`HeckeChar.IsSplitting`](05-HeckeChar.IsSplitting.md#frag-310937a6)
-- [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`HeckeChar`, `AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-0215137d) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`AutChar.spaceChar`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`spaceChar_eq_iff`](06-spaceChar_eq_iff.md#frag-75bfd8ac)
@@ -63,7 +63,7 @@ TODO(agent): one line saying what this block is.
 theorem _root_.New.HeckeChar.isSplitting_iff :
     χ.IsSplitting k ↔ ∃! ν : AutChar E, ν.spaceChar k = χ := by
 ```
-<sub>`frag:4cc37c0e` · L112–115 · uses [`HeckeChar.IsSplitting`](05-HeckeChar.IsSplitting.md#frag-310937a6), [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`AutChar.spaceChar`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9)</sub>
+<sub>`frag:4cc37c0e` · L112–115 · uses [`HeckeChar.IsSplitting`](05-HeckeChar.IsSplitting.md#frag-310937a6), [`HeckeChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-0215137d), [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`AutChar.spaceChar`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +95,7 @@ TODO(agent): one line saying what this block is.
   show χ.val x = υ.val x ^ k ↔ χ.val x * (υ.val ^ k) x = 1
   rw [ContinuousMonoidHom.pow_apply, mul_eq_one_iff_eq_inv, ← inv_pow, h_υ_inv x hx]
 ```
-<sub>`frag:f26d64a5` · L117–128 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`AutChar.spaceChar`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9), [`spaceChar_eq_iff`](06-spaceChar_eq_iff.md#frag-75bfd8ac), [`AutChar.baseChange_injective`](../Basic.lean/18-AutChar.baseChange_injective.md#frag-68ce5b70), [`HeckeChar.exists_baseChange_iff`](04-HeckeChar.exists_baseChange_iff.md#frag-cabc9f60), [`HeckeChar.IsSplitting`](05-HeckeChar.IsSplitting.md#frag-310937a6)</sub>
+<sub>`frag:f26d64a5` · L117–128 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`AutChar.spaceChar`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9), [`HeckeChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-0215137d), [`spaceChar_eq_iff`](06-spaceChar_eq_iff.md#frag-75bfd8ac), [`AutChar.baseChange_injective`](../Basic.lean/18-AutChar.baseChange_injective.md#frag-68ce5b70), [`HeckeChar.exists_baseChange_iff`](04-HeckeChar.exists_baseChange_iff.md#frag-cabc9f60), [`HeckeChar.IsSplitting`](05-HeckeChar.IsSplitting.md#frag-310937a6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

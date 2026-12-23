@@ -36,6 +36,7 @@ content_hash: 2e8b0ba13891
 **Source:** [`src/Lib/Shimura/Uniformisation/AdelicFrames.lean` L418–433](../../../../../../src/Lib/Shimura/Uniformisation/AdelicFrames.lean#L418-L433) · **File overview:** [AdelicFrames.lean](README.md)
 
 **Depends on:**
+- [`ModuliPoint`](15-ModuliPoint.md#frag-53eeadff)
 - [`toFinGL`, `ratConj`](09-torsionClass-and-6-more.md#frag-dd876cc9)
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`realVecAction`](16-cmEmbedding-and-4-more.md#frag-99437a9c)
@@ -43,13 +44,19 @@ content_hash: 2e8b0ba13891
 
 **Used by:**
 - [`New.Variety.Model`](../../HeckeTower/Model.lean/02-New.Variety.Model.md#frag-fbf5c99a) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`ModuliPoint.isLevelIso_act_of_inv_eq`](../../IntegralModel/BallImmersion.lean/04-ModuliPoint.isLevelIso_act_of_inv_eq.md#frag-2fe24d22) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 - [`ModuliPoint.exists_finite_analyticFamily_isLevelIso`](../../IntegralModel/BallImmersion.lean/06-ModuliPoint.exists_finite_analyticFamily_isLevelIso.md#frag-c702bd2a) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
+- [`New.Variety.UniversalFamily.GraphClosure.isTangentPoly_localTerm_of_translate`](../../IntegralModel/TowerExistence.lean/04-New.Variety.UniversalFamily.GraphClosure.isTangentPoly_local.md#frag-e7f4a83c) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`ThetaFamily.IsPointOf.eq_iff`](../../IntegralModel/UniversalFamily.lean/24-ThetaFamily.IsPointOf.eq_iff.md#frag-4709a66c) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`IsPointOf.eq_datumPoint`, `datumPoint_eq_iff`](../../IntegralModel/UniversalFamily.lean/26-isPointOf_datumPoint-and-2-more.md#frag-33dfadf1) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`GraphClosure.exists_level_point_eq`](../../IntegralModel/UniversalFamily.lean/28-GraphClosure.exists_level_point_eq.md#frag-aad29be2) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`point_eq_of_isLevelIso`](../../ThetaModuli/UniversalFamily.lean/20-point_eq_of_isLevelIso.md#frag-93868f8b) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 - [`triple_class_eq_iff`](../../Transfer/Lefschetz.lean/06-triple_class_eq_iff.md#frag-ad48810a) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
 - [`IsFixedPair.conj`](../../Transfer/Lefschetz.lean/11-IsFixedPair.conj.md#frag-7399cf2c) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`isLevelIso_act_iff`](../../Transfer/Lefschetz.lean/14-isLevelIso_act_iff.md#frag-6e1756cd) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
 - [`Model.point_mem_range_of_class_eq`](../../Transfer/Lefschetz.lean/19-Model.point_mem_range_of_class_eq.md#frag-630eab68) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`Model.isTangentPoly_localTerm`](../../Transfer/Lefschetz.lean/23-Model.isTangentPoly_localTerm.md#frag-b9ce5ccf) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
+- [`IsBallFamily`](../BallModel.lean/26-IsBallFamily.md#frag-7099d777) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-60c7ce2b"></a>
@@ -78,7 +85,7 @@ end New.Variety
 
 end ModuliPoint
 ```
-<sub>`frag:60c7ce2b` · L418–433 · uses [`toFinGL`](09-torsionClass-and-6-more.md#frag-dd876cc9), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ratConj`](09-torsionClass-and-6-more.md#frag-d967a0a8), [`realVecAction`](16-cmEmbedding-and-4-more.md#frag-99437a9c), [`frameLattice`](18-frameLattice-and-1-more.md#frag-ad6da5cf)</sub>
+<sub>`frag:60c7ce2b` · L418–433 · uses [`ModuliPoint`](15-ModuliPoint.md#frag-53eeadff), [`toFinGL`](09-torsionClass-and-6-more.md#frag-dd876cc9), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ratConj`](09-torsionClass-and-6-more.md#frag-d967a0a8), [`realVecAction`](16-cmEmbedding-and-4-more.md#frag-99437a9c), [`frameLattice`](18-frameLattice-and-1-more.md#frag-ad6da5cf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

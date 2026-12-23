@@ -38,6 +38,8 @@ content_hash: b95c0529c399
 **Depends on:**
 - [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -56,7 +58,7 @@ instance : Floors.IsHermitianUnit (S.ratMiddle E) where
   conjTranspose_eq := by aesop (add simp fromBlocks_conjTranspose)
   isUnit := by simp [isUnit_iff_isUnit_det, middleGram, Nat.Prime.ne_zero]
 ```
-<sub>`frag:c62fd77e` · L100–103 · uses [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96)</sub>
+<sub>`frag:c62fd77e` · L100–103 · uses [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

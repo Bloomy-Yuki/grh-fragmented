@@ -40,6 +40,8 @@ content_hash: b9532584db1b
 - [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`z`, `FixesLambda`, `S`](11-FixesLambda-and-4-more.md#frag-0af11d6a)
+- [`Chart`](05-Chart.md#frag-d6ef49e9)
+- [`Ainf.isAdicComplete_span_singleton`](../../PeriodRings/Ainf.lean/66-Ainf.isAdicComplete_span_singleton.md#frag-83a2a794) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`exists_eq_const_add_z_mul`](22-exists_eq_const_add_z_mul.md#frag-5fb34f62)
 - [`mem_range_of_approx`](../../../General/Algebra/AdicCompletion.lean/43-mem_range_of_approx.md#frag-0c2600b8) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
@@ -62,7 +64,7 @@ lemma dvd_smul_sub_of_fixesLambda {g : Gp p} {d : Ainf} (hz : d ∣ g • c.z.va
     (hg : FixesLambda c.f g) (s : c.S) :
     d ∣ g • s - s := by
 ```
-<sub>`frag:133b540e` · L600–604 · uses [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`FixesLambda`](11-FixesLambda-and-4-more.md#frag-680346fe), [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1)</sub>
+<sub>`frag:133b540e` · L600–604 · uses [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`Chart`](05-Chart.md#frag-d6ef49e9), [`FixesLambda`](11-FixesLambda-and-4-more.md#frag-680346fe), [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +97,7 @@ TODO(agent): one line saying what this block is.
       (fun s : c.S ↦ g • s.val - s) step s
   exact Dvd.intro n hn
 ```
-<sub>`frag:30e1e69f` · L606–618 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`exists_eq_const_add_z_mul`](22-exists_eq_const_add_z_mul.md#frag-5fb34f62), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`mem_range_of_approx`](../../../General/Algebra/AdicCompletion.lean/43-mem_range_of_approx.md#frag-0c2600b8)</sub>
+<sub>`frag:30e1e69f` · L606–618 · uses [`Chart`](05-Chart.md#frag-d6ef49e9), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`Ainf.isAdicComplete_span_singleton`](../../PeriodRings/Ainf.lean/66-Ainf.isAdicComplete_span_singleton.md#frag-83a2a794), [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`exists_eq_const_add_z_mul`](22-exists_eq_const_add_z_mul.md#frag-5fb34f62), [`z`](11-FixesLambda-and-4-more.md#frag-0af11d6a), [`mem_range_of_approx`](../../../General/Algebra/AdicCompletion.lean/43-mem_range_of_approx.md#frag-0c2600b8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

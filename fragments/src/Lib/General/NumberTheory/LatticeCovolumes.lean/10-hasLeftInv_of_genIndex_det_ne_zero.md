@@ -36,6 +36,7 @@ content_hash: 0d12116436ab
 **Source:** [`src/Lib/General/NumberTheory/LatticeCovolumes.lean` L192–209](../../../../../../src/Lib/General/NumberTheory/LatticeCovolumes.lean#L192-L209) · **File overview:** [LatticeCovolumes.lean](README.md)
 
 **Depends on:**
+- [`IsAdelic`](../../LinearAlgebra/IntegralLattices.lean/25-IsAdelic.md#frag-70545a74) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`genIndex`](../../Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`HasLeftInv`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
@@ -61,7 +62,7 @@ lemma hasLeftInv_of_genIndex_det_ne_zero [DecidableEq ρ] {N : Matrix (σ ⊕ ρ
     (hN : N = (fromCols F p)ᴴ * J * fromCols F p + fromBlocks 0 0 0 (c • 1))
     (h_det : genIndex N.det ≠ 0) : HasLeftInv F := by
 ```
-<sub>`frag:25a73012` · L192–199 · uses [`genIndex`](../../Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`HasLeftInv`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d)</sub>
+<sub>`frag:25a73012` · L192–199 · uses [`IsAdelic`](../../LinearAlgebra/IntegralLattices.lean/25-IsAdelic.md#frag-70545a74), [`genIndex`](../../Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`HasLeftInv`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

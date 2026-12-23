@@ -40,11 +40,14 @@ content_hash: 77457137d74c
 - [`New.Lift.DiagTensor`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 - [`charRep`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-cec49b61) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`nearOne`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`FrobGroup.inr`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fda255ae) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`smallPart`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/13-smallPart.md#frag-a2ed6434) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 - [`IsAdmissible`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-8a04798e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`isAdmissible_of_cyclotomicGp_zpow`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/39-IsCrystalline.isPotentiallyCrystalline-and-2-more.md#frag-d9cb0395) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`crysCocycles.eventually_eq_pow_smul`](../../../../Lib/PadicHodge/BlochKato.lean/10-crysCocycles.eventually_eq_pow_smul.md#frag-6fbd4a15) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`coboundary_mem`](../../../../Lib/PadicHodge/BlochKato.lean/03-coboundary_mem.md#frag-65554889) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`TateTwist.eventually_map_smul_sub_mem_smallPart`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/25-TateTwist.eventually_map_smul_sub_mem_smallPart.md#frag-b81b7fcf) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 
 **Used by:**
@@ -66,7 +69,7 @@ lemma eventually_smul_sub_mem_smallPart {m : ℕ}
     (y : DiagTensor (Rep.of (charRep (QuotSpan ((p : ℤ_[p]) ^ m)) χ))) :
     ∀ᶠ g : Γ in nearOne Γ, inr g • y - y ∈ smallPart m := by
 ```
-<sub>`frag:3464d2bb` · L304–308 · uses [`New.Lift.DiagTensor`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c), [`charRep`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-cec49b61), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`nearOne`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`FrobGroup.inr`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fda255ae), [`smallPart`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/13-smallPart.md#frag-a2ed6434)</sub>
+<sub>`frag:3464d2bb` · L304–308 · uses [`New.Lift.DiagTensor`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c), [`charRep`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-cec49b61), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`nearOne`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`FrobGroup.inr`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fda255ae), [`smallPart`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/13-smallPart.md#frag-a2ed6434)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +99,7 @@ TODO(agent): one line saying what this block is.
     exact ⟨Ideal.Quotient.mk _ w, congrArg (Ideal.Quotient.mk _) hw⟩
   exact TateTwist.eventually_map_smul_sub_mem_smallPart h_mod LinearMap.id y
 ```
-<sub>`frag:37f87821` · L310–319 · uses [`IsAdmissible`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-8a04798e), [`charRep`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-cec49b61), [`nearOne`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`isAdmissible_of_cyclotomicGp_zpow`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/39-IsCrystalline.isPotentiallyCrystalline-and-2-more.md#frag-d9cb0395), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`TateTwist.eventually_map_smul_sub_mem_smallPart`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/25-TateTwist.eventually_map_smul_sub_mem_smallPart.md#frag-b81b7fcf)</sub>
+<sub>`frag:37f87821` · L310–319 · uses [`IsAdmissible`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-8a04798e), [`charRep`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-cec49b61), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`nearOne`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`isAdmissible_of_cyclotomicGp_zpow`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/39-IsCrystalline.isPotentiallyCrystalline-and-2-more.md#frag-d9cb0395), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`crysCocycles.eventually_eq_pow_smul`](../../../../Lib/PadicHodge/BlochKato.lean/10-crysCocycles.eventually_eq_pow_smul.md#frag-6fbd4a15), [`coboundary_mem`](../../../../Lib/PadicHodge/BlochKato.lean/03-coboundary_mem.md#frag-65554889) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

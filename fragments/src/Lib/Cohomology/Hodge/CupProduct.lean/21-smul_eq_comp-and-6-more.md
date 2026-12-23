@@ -43,14 +43,14 @@ content_hash: 2d770e203581
 **Source:** [`src/Lib/Cohomology/Hodge/CupProduct.lean` L326–376](../../../../../../src/Lib/Cohomology/Hodge/CupProduct.lean#L326-L376) · **File overview:** [CupProduct.lean](README.md)
 
 **Depends on:**
+- [`TotalH`, `H.add`](09-H.add-and-2-more.md#frag-77e5d8a2)
+- [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8)
 - [`homClass`, `pullbackAlong`](17-homClass-and-1-more.md#frag-a1bcd739)
 - [`CoeffAction`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-faee7206) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`H.add`, `TotalH`](09-H.add-and-2-more.md#frag-96489a94)
 - [`H.smul_eq_push`](../../Etale/Basic.lean/28-H.smul_eq_push.md#frag-b3261c7d) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`H.push`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-ff6e04ec) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`comp_assoc`](16-comp_assoc.md#frag-e615fa6d)
-- [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`map`](13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0)
 - [`map_comp`](19-map_comp.md#frag-8349222d)
 - [`mapThenComp`](15-mapThenComp.md#frag-e4e0cfdb)
@@ -120,7 +120,7 @@ lemma smul_eq_comp : r • y = comp y (homClass (End.asHom (CoeffAction.act r)))
   | add y y' hy hy' => simp_all
   | of a y => simp [← of_smul, smul_eq_push, push]
 ```
-<sub>`frag:827fe300` · L326–332 · uses [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8), [`homClass`](17-homClass-and-1-more.md#frag-a1bcd739), [`CoeffAction`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-faee7206), [`H.add`](09-H.add-and-2-more.md#frag-96489a94), [`H.smul_eq_push`](../../Etale/Basic.lean/28-H.smul_eq_push.md#frag-b3261c7d), [`H.push`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-ff6e04ec)</sub>
+<sub>`frag:827fe300` · L326–332 · uses [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8), [`homClass`](17-homClass-and-1-more.md#frag-a1bcd739), [`CoeffAction`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-faee7206), [`H.add`](09-H.add-and-2-more.md#frag-96489a94), [`H.smul_eq_push`](../../Etale/Basic.lean/28-H.smul_eq_push.md#frag-b3261c7d), [`H.push`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-ff6e04ec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -142,7 +142,7 @@ TODO(agent): one line saying what this block is.
 /-- The Yoneda product is linear in the second factor over the scalars acting on `F`. -/
 lemma comp_smul : comp x (r • y) = r • comp x y := by simp [smul_eq_comp, comp_assoc]
 ```
-<sub>`frag:155f2110` · L335–336 · uses [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8), [`smul_eq_comp`](#frag-827fe300), [`comp_assoc`](16-comp_assoc.md#frag-e615fa6d)</sub>
+<sub>`frag:155f2110` · L335–336 · uses [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8), [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`smul_eq_comp`](#frag-827fe300), [`comp_assoc`](16-comp_assoc.md#frag-e615fa6d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -170,7 +170,7 @@ lemma comp_assoc_of_eq {z : TotalH M F} (h : comp x y = z) (u : TotalH F G) :
     comp x (comp y u) = comp (F := G) z u := by
   rw [← h, comp_assoc]
 ```
-<sub>`frag:0bf2fdad` · L339–346 · uses [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2), [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8), [`comp_assoc`](16-comp_assoc.md#frag-e615fa6d)</sub>
+<sub>`frag:0bf2fdad` · L339–346 · uses [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8), [`comp_assoc`](16-comp_assoc.md#frag-e615fa6d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -194,7 +194,7 @@ lemma pullbackAlong_pullbackAlong (g : F ⟶ G) (u : TotalH G G') :
     pullbackAlong f (pullbackAlong g u) = pullbackAlong (f ≫ g) u := by
   simp [comp_assoc_of_eq]
 ```
-<sub>`frag:657f6f0f` · L349–352 · uses [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2), [`pullbackAlong`](17-homClass-and-1-more.md#frag-e49404c1), [`comp_assoc_of_eq`](#frag-0bf2fdad)</sub>
+<sub>`frag:657f6f0f` · L349–352 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2), [`pullbackAlong`](17-homClass-and-1-more.md#frag-e49404c1), [`comp_assoc_of_eq`](#frag-0bf2fdad)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -272,7 +272,7 @@ lemma comp_assoc_of_sq {z : TotalH M N'} {w : TotalH N' F} (h : comp x y = comp 
     comp x (comp y u) = comp z (comp w u) := by
   simp [comp_assoc_of_eq, h]
 ```
-<sub>`frag:b424ec33` · L372–376 · uses [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2), [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8), [`comp_assoc_of_eq`](#frag-0bf2fdad)</sub>
+<sub>`frag:b424ec33` · L372–376 · uses [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8), [`comp_assoc_of_eq`](#frag-0bf2fdad)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

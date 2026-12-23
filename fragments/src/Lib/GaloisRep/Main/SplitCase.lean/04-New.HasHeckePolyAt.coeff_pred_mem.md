@@ -46,7 +46,8 @@ content_hash: f0b7f8631b57
 - [`mem_sphericalAt_iff`](../../../Weil/Unramified/SplitHecke.lean/07-mem_sphericalAt_iff-and-1-more.md#frag-c2fb98c6) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`New.coeff_heckePoly`](../Defs.lean/04-New.coeff_heckePoly.md#frag-baabd3e4) · `src/Lib/GaloisRep/Main/Defs.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.GaloisRep.exists_attached_of_coeff_mem`](16-New.GaloisRep.exists_attached_of_coeff_mem.md#frag-72594e46)
 <!-- /frag:links -->
 
 <a id="frag-4f658840"></a>

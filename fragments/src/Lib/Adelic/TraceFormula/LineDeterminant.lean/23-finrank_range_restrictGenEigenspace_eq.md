@@ -44,6 +44,7 @@ content_hash: 48f9f05a591a
 - [`restrict_maxGenEigenspace`](19-restrict_maxGenEigenspace.md#frag-5e9abb7b)
 - [`restrictGenEigenspace_pow`](03-restrictGenEigenspace_pow.md#frag-ff3bc2dc)
 - [`trace_restrictGenEigenspace_eq_of_ne_zero`](10-trace_restrictGenEigenspace_eq_of_ne_zero.md#frag-17e67d7f)
+- [`finrank_range_eq_of_charpoly_eq`](22-finrank_range_eq_of_charpoly_eq.md#frag-ff5f014d)
 
 **Used by:**
 - [`trace_mul_mean_eq`](24-trace_mul_mean_eq.md#frag-5473c9d4)
@@ -101,7 +102,7 @@ TODO(agent): one line saying what this block is.
   exact (h.restrict_maxGenEigenspace α).finrank_range_eq_of_charpoly_eq
     (h'.restrict_maxGenEigenspace α) h_charpoly
 ```
-<sub>`frag:51cb3406` · L363–372 · uses [`restrictGenEigenspace`](02-restrictGenEigenspace.md#frag-204dc49b), [`charpoly_eq_of_trace_pow_succ_eq`](14-charpoly_eq_of_trace_pow_succ_eq.md#frag-bd074cab), [`restrict_maxGenEigenspace`](19-restrict_maxGenEigenspace.md#frag-5e9abb7b), [`restrictGenEigenspace_pow`](03-restrictGenEigenspace_pow.md#frag-ff3bc2dc), [`trace_restrictGenEigenspace_eq_of_ne_zero`](10-trace_restrictGenEigenspace_eq_of_ne_zero.md#frag-17e67d7f)</sub>
+<sub>`frag:51cb3406` · L363–372 · uses [`restrictGenEigenspace`](02-restrictGenEigenspace.md#frag-204dc49b), [`charpoly_eq_of_trace_pow_succ_eq`](14-charpoly_eq_of_trace_pow_succ_eq.md#frag-bd074cab), [`restrict_maxGenEigenspace`](19-restrict_maxGenEigenspace.md#frag-5e9abb7b), [`restrictGenEigenspace_pow`](03-restrictGenEigenspace_pow.md#frag-ff3bc2dc), [`trace_restrictGenEigenspace_eq_of_ne_zero`](10-trace_restrictGenEigenspace_eq_of_ne_zero.md#frag-17e67d7f), [`finrank_range_eq_of_charpoly_eq`](22-finrank_range_eq_of_charpoly_eq.md#frag-ff5f014d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

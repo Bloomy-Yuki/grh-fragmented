@@ -37,7 +37,7 @@ content_hash: 35f3b4fadcff
 
 **Depends on:**
 - [`LocField`, `LocInt`](04-LocField-and-5-more.md#frag-1be7107f)
-- [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9)
+- [`FinPlace`, `𝔸f`](03-instance-priority-and-9-more.md#frag-05eff02d)
 
 **Used by:**
 - [`singleAdele_same`, `singleAdele_of_ne`](11-singleAdele_same-and-1-more.md#frag-0567b0e0)
@@ -89,7 +89,7 @@ def singleAdele : LocField w →ₙ+* 𝔸f E where
   map_zero' := single_zero LocInt w
   map_add' := single_add LocInt w
 ```
-<sub>`frag:93d587ab` · L193–200 · uses [`LocField`](04-LocField-and-5-more.md#frag-1be7107f), [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9), [`LocInt`](04-LocField-and-5-more.md#frag-185d96c8)</sub>
+<sub>`frag:93d587ab` · L193–200 · uses [`LocField`](04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9), [`LocInt`](04-LocField-and-5-more.md#frag-185d96c8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

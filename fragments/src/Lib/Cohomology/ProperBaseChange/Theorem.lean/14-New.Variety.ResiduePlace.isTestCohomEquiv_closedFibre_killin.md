@@ -55,6 +55,7 @@ content_hash: 0630569249b3
 - [`isCohomEquiv_iff_range`](../../Etale/DenseSubfunctors.lean/04-isCohomEquiv_iff_range.md#frag-931f616f) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`mono_of_app_injective`](../../Etale/DenseSubfunctors.lean/02-mono_of_app_injective.md#frag-aabc7bd4) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`IsCohomEquiv.comp_iff`](../../Etale/Basic.lean/39-IsCohomEquiv.comp_iff-and-1-more.md#frag-daadb43d) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
 - [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre`](16-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre.md#frag-726f0be1)
@@ -140,7 +141,7 @@ TODO(agent): one line saying what this block is.
     rw [← homOfLe_ι h_le, Functor.map_comp]
     exact h_eqv.comp_iff.mpr h_top
 ```
-<sub>`frag:572099a9` · L551–586 · uses [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`absIntegrallyClosedSubrings`](../SubringSplitting.lean/02-absIntegrallyClosedSubrings.md#frag-7bad13d0), [`placesFiniteOn`](../PlaceSpace.lean/19-placesFiniteOn.md#frag-2e4e7c49), [`testIncl`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`killingPlaces`](../PlaceSpace.lean/18-killingPlaces-and-1-more.md#frag-52a01d1e), [`zeroPoints`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-5212a3c5), [`baseRingMap_mem_placeGraph`](../PlaceSpace.lean/26-baseRingMap_mem_placeGraph.md#frag-8576050a), [`New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn`](13-New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn.md#frag-83696c19) +8 more</sub>
+<sub>`frag:572099a9` · L551–586 · uses [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00), [`absIntegrallyClosedSubrings`](../SubringSplitting.lean/02-absIntegrallyClosedSubrings.md#frag-7bad13d0), [`placesFiniteOn`](../PlaceSpace.lean/19-placesFiniteOn.md#frag-2e4e7c49), [`testIncl`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`killingPlaces`](../PlaceSpace.lean/18-killingPlaces-and-1-more.md#frag-52a01d1e), [`zeroPoints`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-5212a3c5), [`baseRingMap_mem_placeGraph`](../PlaceSpace.lean/26-baseRingMap_mem_placeGraph.md#frag-8576050a), [`New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn`](13-New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn.md#frag-83696c19) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 331096f21966
 
 **Depends on:**
 - [`FrameMatrix`, `G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`of`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`IsHermitianInvolution.isUnit`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/18-IsHermitianInvolution.isUnit-and-2-more.md#frag-20bfb4dd) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 - [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39)
@@ -81,7 +82,7 @@ noncomputable def gramSection (Z : 𝔰.FrameMatrix) : 𝔰.G₁ :=
     · exact sectionMatrix_isometry hZ
     · simp
 ```
-<sub>`frag:9584201d` · L636–643 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`of`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00), [`IsHermitianInvolution.isUnit`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/18-IsHermitianInvolution.isUnit-and-2-more.md#frag-20bfb4dd), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5), [`sectionMatrix_isometry`](26-sectionMatrix_isometry.md#frag-99d263ec)</sub>
+<sub>`frag:9584201d` · L636–643 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`of`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00), [`IsHermitianInvolution.isUnit`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/18-IsHermitianInvolution.isUnit-and-2-more.md#frag-20bfb4dd), [`_root_.New.Shape.openCell`](02-invCorner-and-2-more.md#frag-17050a39), [`sectionMatrix`](04-diagLast-and-3-more.md#frag-116be9a5), [`sectionMatrix_isometry`](26-sectionMatrix_isometry.md#frag-99d263ec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,15 +39,16 @@ content_hash: 0ead30926abe
 **Source:** [`src/Lib/GaloisRep/Main/AllRanks.lean` L697–717](../../../../../../src/Lib/GaloisRep/Main/AllRanks.lean#L697-L717) · **File overview:** [AllRanks.lean](README.md)
 
 **Depends on:**
-- [`eigenformsAt`](16-localGroupAlgebra-and-2-more.md#frag-b82aa66e)
+- [`Space.forms`, `Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`, `HasHeckePolyAt`, `heckePoly`](../Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
+- [`eigenformsAt`, `Isotypic`](16-localGroupAlgebra-and-2-more.md#frag-b82aa66e)
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`sphericalAt`](../../../Weil/Unramified/SplitHecke.lean/04-sphericalAt.md#frag-c4595a11) · `src/Lib/Weil/Unramified/SplitHecke.lean`
-- [`Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`heckeSplit`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008) · `src/Lib/Weil/Unramified/SplitHecke.lean`
-- [`HasHeckePolyAt`, `heckePoly`](../Defs.lean/02-Weight-and-5-more.md#frag-83ab1a2d) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`hasHeckePolyAt_iff`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/29-hasHeckePolyAt_iff.md#frag-cb39aa3a) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
-- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Isotypic.heckeEigenvalues`](18-Isotypic.heckeEigenvalues-and-2-more.md#frag-2ce308d8)
 - [`Isotypic.exists_heckeEigenvalues`](17-Isotypic.exists_heckeEigenvalues.md#frag-764bee65)
 
@@ -76,7 +77,7 @@ private lemma mem_eigenformsAt_iff : f ∈ eigenformsAt V κ w t ↔ ∀ hw : w.
   simp only [eigenformsAt, Submodule.mem_iInf, Submodule.mem_inf, LinearMap.mem_eqLocus,
     LinearMap.smul_apply, LinearMap.id_apply]
 ```
-<sub>`frag:96f87917` · L697–701 · uses [`eigenformsAt`](16-localGroupAlgebra-and-2-more.md#frag-b82aa66e), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`sphericalAt`](../../../Weil/Unramified/SplitHecke.lean/04-sphericalAt.md#frag-c4595a11), [`Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098), [`heckeSplit`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008)</sub>
+<sub>`frag:96f87917` · L697–701 · uses [`Space.forms`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`eigenformsAt`](16-localGroupAlgebra-and-2-more.md#frag-b82aa66e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`sphericalAt`](../../../Weil/Unramified/SplitHecke.lean/04-sphericalAt.md#frag-c4595a11), [`Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +104,7 @@ lemma hasHeckePolyAt_of_mem_eigenformsAt (hf_mem : f ∈ eigenformsAt V κ w t) 
   obtain ⟨hf_sph, hf_eig⟩ := mem_eigenformsAt_iff.mp hf_mem hw
   exact (hasHeckePolyAt_iff hw).mpr ⟨hf_sph, t, rfl, hf_eig⟩
 ```
-<sub>`frag:a046d74e` · L704–710 · uses [`eigenformsAt`](16-localGroupAlgebra-and-2-more.md#frag-b82aa66e), [`HasHeckePolyAt`](../Defs.lean/02-Weight-and-5-more.md#frag-83ab1a2d), [`heckePoly`](../Defs.lean/02-Weight-and-5-more.md#frag-637e9040), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`mem_eigenformsAt_iff`](#frag-96f87917), [`hasHeckePolyAt_iff`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/29-hasHeckePolyAt_iff.md#frag-cb39aa3a)</sub>
+<sub>`frag:a046d74e` · L704–710 · uses [`Space.forms`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`eigenformsAt`](16-localGroupAlgebra-and-2-more.md#frag-b82aa66e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`HasHeckePolyAt`](../Defs.lean/02-Weight-and-5-more.md#frag-83ab1a2d), [`heckePoly`](../Defs.lean/02-Weight-and-5-more.md#frag-637e9040), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +129,7 @@ lemma Isotypic.mem_iff_eventually :
     f ∈ x.val ↔ ∀ᶠ w : FinPlace E in cofinite, f ∈ eigenformsAt V κ w (x.heckeEigenvalues w) :=
   x.exists_heckeEigenvalues.choose_spec f
 ```
-<sub>`frag:8a8981b7` · L713–717 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`eigenformsAt`](16-localGroupAlgebra-and-2-more.md#frag-b82aa66e), [`Isotypic.heckeEigenvalues`](18-Isotypic.heckeEigenvalues-and-2-more.md#frag-2ce308d8), [`Isotypic.exists_heckeEigenvalues`](17-Isotypic.exists_heckeEigenvalues.md#frag-764bee65)</sub>
+<sub>`frag:8a8981b7` · L713–717 · uses [`Space.forms`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`Isotypic`](16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`eigenformsAt`](16-localGroupAlgebra-and-2-more.md#frag-b82aa66e), [`Isotypic.heckeEigenvalues`](18-Isotypic.heckeEigenvalues-and-2-more.md#frag-2ce308d8), [`Isotypic.exists_heckeEigenvalues`](17-Isotypic.exists_heckeEigenvalues.md#frag-764bee65)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

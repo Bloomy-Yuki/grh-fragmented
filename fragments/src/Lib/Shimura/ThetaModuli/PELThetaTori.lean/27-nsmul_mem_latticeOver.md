@@ -38,6 +38,11 @@ content_hash: 164e789b956d
 
 **Depends on:**
 - [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704)
+- [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e)
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
+- [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`mem_classLattice`](../../Uniformisation/AdelicFrames.lean/21-ker_frameTorsionClass_one-and-6-more.md#frag-a7a46de9) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 
 **Used by:**
@@ -61,7 +66,7 @@ classes that multiplication by `m` sends into `S`. -/
 lemma nsmul_mem_latticeOver {m : ℕ} (hm : m ≠ 0) :
     m • u ∈ x.latticeOver S ↔ u ∈ x.latticeOver (S.comap (nsmulAddMonoidHom m)) := by
 ```
-<sub>`frag:ebb557fb` · L563–566 · uses [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704)</sub>
+<sub>`frag:ebb557fb` · L563–566 · uses [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

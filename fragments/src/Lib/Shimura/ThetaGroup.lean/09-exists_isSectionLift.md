@@ -37,12 +37,14 @@ content_hash: 67b95cf2d1b2
 
 **Depends on:**
 - [`LineBundle.picClass`](../../General/Geometry/LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsSectionLift`](03-IsSectionLift-and-2-more.md#frag-8dead5ab)
 - [`LineBundle.picClass_eq_iff`](../../General/Geometry/LineBundles.lean/43-LineBundle.picClass_eq_iff.md#frag-007ac90a) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`exists_isPullbackVia`](08-exists_isPullbackVia.md#frag-12eabcc8)
 
 **Used by:**
+- [`apply_mem_of_forall_apply_sectionLift_mem`](../IntegralModel/UniversalFamily.lean/08-apply_mem_of_forall_apply_sectionLift_mem.md#frag-5e793292) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`exists_isTranslationLift_iff`](19-exists_isTranslationLift_iff.md#frag-e6c5d5e1)
 - [`IsThetaStructure.pull_eq_of_picClass_eq`](22-IsThetaStructure.pull_eq_of_picClass_eq.md#frag-663f2a70)
 <!-- /frag:links -->
@@ -65,7 +67,7 @@ lemma exists_isSectionLift (h_cls : N.picClass = L.picClass.pull F.left) :
   obtain ⟨Φ, hΦ⟩ := exists_isPullbackVia F u hu
   exact ⟨Φ, u, hΦ⟩
 ```
-<sub>`frag:9a36d89e` · L178–185 · uses [`LineBundle.picClass`](../../General/Geometry/LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b), [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`IsSectionLift`](03-IsSectionLift-and-2-more.md#frag-8dead5ab), [`LineBundle.picClass_eq_iff`](../../General/Geometry/LineBundles.lean/43-LineBundle.picClass_eq_iff.md#frag-007ac90a), [`exists_isPullbackVia`](08-exists_isPullbackVia.md#frag-12eabcc8)</sub>
+<sub>`frag:9a36d89e` · L178–185 · uses [`LineBundle.picClass`](../../General/Geometry/LineBundles.lean/42-LineBundle.picClass.md#frag-2d22769b), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`IsSectionLift`](03-IsSectionLift-and-2-more.md#frag-8dead5ab), [`LineBundle.picClass_eq_iff`](../../General/Geometry/LineBundles.lean/43-LineBundle.picClass_eq_iff.md#frag-007ac90a), [`exists_isPullbackVia`](08-exists_isPullbackVia.md#frag-12eabcc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

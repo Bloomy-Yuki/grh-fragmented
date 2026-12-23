@@ -41,7 +41,8 @@ content_hash: 80e860b7df3a
 - [`boxes`](../../../../Lib/Weil/Construction/ThetaJets.lean/04-boxes.md#frag-10bbc520) · `src/Lib/Weil/Construction/ThetaJets.lean`
 - [`diagramWeight_apply`](../../../../Lib/GLn/SchurModule/Basic.lean/32-diagramWeight_apply-and-4-more.md#frag-ffa56f9e) · `src/Lib/GLn/SchurModule/Basic.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`boxes_le_boxes_of_interlace`](../../../Determinant/AuxiliaryForms/LastPath.lean/04-boxes_le_boxes_of_interlace.md#frag-b3a831a6) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 <!-- /frag:links -->
 
 <a id="frag-874b8ee3"></a>

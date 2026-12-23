@@ -38,14 +38,17 @@ content_hash: af082a4f96f1
 
 **Depends on:**
 - [`IsOrthogonalLift`](../OrthogonalLifts.lean/03-IsOrthogonalLift.md#frag-096cec27) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`, `latticeMiddle`, `Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape.MiddleIndex`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`IndexNotBelow`, `lastPair`](../OrthogonalLifts.lean/02-IndexNotBelow-and-2-more.md#frag-7503c273) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
 - [`IsQuotientBasis`](../../../../Lib/General/NumberTheory/LatticeCovolumes.lean/16-IsQuotientBasis.md#frag-972e6139) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`classCoord`, `ratGram`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6a845f93) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 - [`classOf`](03-classOf.md#frag-95881d72)
-- [`lastPair`](../OrthogonalLifts.lean/02-IndexNotBelow-and-2-more.md#frag-d274294f) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
 - [`principalIdele`](../../../../Lib/ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`linkMetric`](../BorderedDeterminant.lean/05-linkMetric-and-1-more.md#frag-aec97c2b) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`IsOrthogonalLift.toCols₁_mul_toCols₂`, `IsOrthogonalLift.toCols₁_mul_lastPair`](06-IsOrthogonalLift.toCols1_mul_toCols2-and-3-more.md#frag-34afffd4)
@@ -83,7 +86,7 @@ lemma IsOrthogonalLift.gram_classOf_add_border (hu : IsOrthogonalLift j γ v u)
         (J₀ * p * pᴴ * J₀)) * classOf c q u.toCols₂ =
       finAdeleMatrix (vᴴ * S.linkMetric * v) := by
 ```
-<sub>`frag:a3cf5e5b` · L221–235 · uses [`IsOrthogonalLift`](../OrthogonalLifts.lean/03-IsOrthogonalLift.md#frag-096cec27), [`IsQuotientBasis`](../../../../Lib/General/NumberTheory/LatticeCovolumes.lean/16-IsQuotientBasis.md#frag-972e6139), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`classCoord`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6a845f93), [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad), [`classOf`](03-classOf.md#frag-95881d72) +3 more</sub>
+<sub>`frag:a3cf5e5b` · L221–235 · uses [`IsOrthogonalLift`](../OrthogonalLifts.lean/03-IsOrthogonalLift.md#frag-096cec27), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IndexNotBelow`](../OrthogonalLifts.lean/02-IndexNotBelow-and-2-more.md#frag-7503c273), [`IsQuotientBasis`](../../../../Lib/General/NumberTheory/LatticeCovolumes.lean/16-IsQuotientBasis.md#frag-972e6139) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +117,7 @@ TODO(agent): one line saying what this block is.
   simp [Matrix.map_add, Units.smul_def, Matrix.mul_assoc, finAdeleMatrix_conjTranspose,
     Floors.IsHermitianUnit.conjTranspose_eq]
 ```
-<sub>`frag:58d080c1` · L237–247 · uses [`ratGram`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`IsOrthogonalLift.toCols₁_mul_toCols₂`](06-IsOrthogonalLift.toCols1_mul_toCols2-and-3-more.md#frag-34afffd4), [`lastPair`](../OrthogonalLifts.lean/02-IndexNotBelow-and-2-more.md#frag-d274294f), [`IsOrthogonalLift.toCols₁_mul_lastPair`](06-IsOrthogonalLift.toCols1_mul_toCols2-and-3-more.md#frag-aa1f4e40), [`classOf`](03-classOf.md#frag-95881d72), [`gram_classOf`](05-gram_classOf.md#frag-21f1e326), [`IsOrthogonalLift.gram_add_border`](../OrthogonalLifts.lean/12-IsOrthogonalLift.gram_add_border.md#frag-005757ab), [`finAdeleMatrix_conjTranspose`](../SiegelLemma.lean/03-finAdeleMatrix_conjTranspose-and-3-more.md#frag-dd4ca03f) +1 more</sub>
+<sub>`frag:58d080c1` · L237–247 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IndexNotBelow`](../OrthogonalLifts.lean/02-IndexNotBelow-and-2-more.md#frag-7503c273), [`ratGram`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`IsOrthogonalLift.toCols₁_mul_toCols₂`](06-IsOrthogonalLift.toCols1_mul_toCols2-and-3-more.md#frag-34afffd4), [`lastPair`](../OrthogonalLifts.lean/02-IndexNotBelow-and-2-more.md#frag-d274294f), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

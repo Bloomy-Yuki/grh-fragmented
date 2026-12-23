@@ -38,6 +38,8 @@ content_hash: 5326109aa1a2
 
 **Depends on:**
 - [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsResidueDomain`](../Setup.lean/14-IsResidueDomain.md#frag-61caf3cc) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -71,7 +73,7 @@ theorem IsResidueDomain.isBoxPartitionOfUnity [S.IsAdmissible] [HasPrimitiveRoot
     (hD : S.IsResidueDomain D) (c : S.Classes) :
     S.IsBoxPartitionOfUnity c ((S.reducedPoints D).indicator 1) where
 ```
-<sub>`frag:356e094f` · L663–669 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsResidueDomain`](../Setup.lean/14-IsResidueDomain.md#frag-61caf3cc), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`IsBoxPartitionOfUnity`](../Setup.lean/16-IsBoxPartitionOfUnity.md#frag-c72b28c9), [`reducedPoints`](../Setup.lean/15-ratTriangle-and-2-more.md#frag-e9a7750f)</sub>
+<sub>`frag:356e094f` · L663–669 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsResidueDomain`](../Setup.lean/14-IsResidueDomain.md#frag-61caf3cc), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`IsBoxPartitionOfUnity`](../Setup.lean/16-IsBoxPartitionOfUnity.md#frag-c72b28c9), [`reducedPoints`](../Setup.lean/15-ratTriangle-and-2-more.md#frag-e9a7750f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +124,7 @@ end New.Filling
 
 end ReducedPoints
 ```
-<sub>`frag:02087dc0` · L671–701 · uses [`IsResidueDomain.measurableSet_reducedPoints`](../../RemainingTerms/Box.lean/12-IsResidueDomain.measurableSet_reducedPoints.md#frag-a0d58f74), [`IsResidueDomain.mem_frameBox`](../../RemainingTerms/Box.lean/15-IsResidueDomain.mem_frameBox.md#frag-8c9b8262), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`reducedPoints`](../Setup.lean/15-ratTriangle-and-2-more.md#frag-e9a7750f), [`classUnipotent₀`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset`](16-IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset.md#frag-a48c315c), [`mul_mem_reducedPoints_iff`](../../RemainingTerms/Box.lean/07-mul_mem_reducedPoints_iff.md#frag-8bcb024a)</sub>
+<sub>`frag:02087dc0` · L671–701 · uses [`IsResidueDomain.measurableSet_reducedPoints`](../../RemainingTerms/Box.lean/12-IsResidueDomain.measurableSet_reducedPoints.md#frag-a0d58f74), [`IsResidueDomain.mem_frameBox`](../../RemainingTerms/Box.lean/15-IsResidueDomain.mem_frameBox.md#frag-8c9b8262), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`reducedPoints`](../Setup.lean/15-ratTriangle-and-2-more.md#frag-e9a7750f), [`classUnipotent₀`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 3304bcfc3dbb
 **Depends on:**
 - [`IsAbelianScheme`](../../AbelianScheme/Basic.lean/04-IsAbelianScheme.md#frag-0f66705a) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`ComplexPoint`](../HolomorphicFamilies.lean/03-instance-ValuativeArc-C-and-2-more.md#frag-2445b47b) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`continuousAt_complexPoint_iff`](13-continuousAt_complexPoint_iff.md#frag-2bcc3a95)
 - [`lift`](../HolomorphicFamilies.lean/17-lift.md#frag-e6f4a272) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
@@ -60,7 +61,7 @@ are continuous: they are morphisms of schemes. -/
 private lemma isTopologicalAddGroup_complexPoint [IsAbelianScheme A]
     (hN : N.IsProjEmbedding A.hom) : IsTopologicalAddGroup (ComplexPoint A) := by
 ```
-<sub>`frag:00d3e27c` · L721–724 · uses [`IsAbelianScheme`](../../AbelianScheme/Basic.lean/04-IsAbelianScheme.md#frag-0f66705a), [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf), [`ComplexPoint`](../HolomorphicFamilies.lean/03-instance-ValuativeArc-C-and-2-more.md#frag-2445b47b)</sub>
+<sub>`frag:00d3e27c` · L721–724 · uses [`IsAbelianScheme`](../../AbelianScheme/Basic.lean/04-IsAbelianScheme.md#frag-0f66705a), [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`ComplexPoint`](../HolomorphicFamilies.lean/03-instance-ValuativeArc-C-and-2-more.md#frag-2445b47b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

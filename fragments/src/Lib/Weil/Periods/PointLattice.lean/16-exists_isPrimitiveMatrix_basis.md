@@ -37,6 +37,9 @@ content_hash: b4043123f599
 **Source:** [`src/Lib/Weil/Periods/PointLattice.lean` L340–367](../../../../../../src/Lib/Weil/Periods/PointLattice.lean#L340-L367) · **File overview:** [PointLattice.lean](README.md)
 
 **Depends on:**
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsPrimitiveMatrix`, `HasLeftInv`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6f82884e) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -68,7 +71,7 @@ lemma exists_isPrimitiveMatrix_basis :
     ∃ B : Matrix ι (Fin s) (𝔸f E), IsPrimitiveMatrix (Ô E) ((V.xFin * x.val)⁻¹.val * B) ∧
       ∀ y : ι → 𝔸f E, Y.stringProj y = y ↔ ∃ c : Fin s → 𝔸f E, B *ᵥ c = y := by
 ```
-<sub>`frag:bbacd761` · L340–346 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsPrimitiveMatrix`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6f82884e), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22)</sub>
+<sub>`frag:bbacd761` · L340–346 · uses [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsPrimitiveMatrix`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6f82884e), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +111,7 @@ TODO(agent): one line saying what this block is.
   · rintro ⟨c, rfl⟩
     simp [← Matrix.mul_assoc, h_left, Matrix.mul_assoc S]
 ```
-<sub>`frag:8200a016` · L348–367 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22), [`stringProj_apply_inl`](13-stringProj_apply_inl-and-9-more.md#frag-71efacec), [`stringProj_apply_inr`](13-stringProj_apply_inl-and-9-more.md#frag-46f5dafc), [`HasLeftInv`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d), [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`isValuationPair_Ô`](../../../Adelic/Adeles/IdeleModulus.lean/10-isValuationPair_O.md#frag-22134edc)</sub>
+<sub>`frag:8200a016` · L348–367 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22), [`stringProj_apply_inl`](13-stringProj_apply_inl-and-9-more.md#frag-71efacec), [`stringProj_apply_inr`](13-stringProj_apply_inl-and-9-more.md#frag-46f5dafc), [`HasLeftInv`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

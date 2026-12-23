@@ -38,6 +38,9 @@ content_hash: 1e20a5dc5010
 
 **Depends on:**
 - [`valueMetric`, `ValueIndex`](44-ValueIndex-and-2-more.md#frag-528fdc65)
+- [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1)
+- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51)
 - [`map_valueMetric`](45-map_valueMetric.md#frag-8e508cc8)
 - [`weylGramOver_posDef`](../../../GLn/SchurModule/WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 
@@ -59,7 +62,7 @@ lemma posDef_valueMetric :
   classical
   simpa [map_valueMetric] using PosDef.one.kronecker weylGramOver_posDef
 ```
-<sub>`frag:3a09e88e` · L859–862 · uses [`valueMetric`](44-ValueIndex-and-2-more.md#frag-528fdc65), [`ValueIndex`](44-ValueIndex-and-2-more.md#frag-de4a1d3a), [`map_valueMetric`](45-map_valueMetric.md#frag-8e508cc8), [`weylGramOver_posDef`](../../../GLn/SchurModule/WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1)</sub>
+<sub>`frag:3a09e88e` · L859–862 · uses [`valueMetric`](44-ValueIndex-and-2-more.md#frag-528fdc65), [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`ValueIndex`](44-ValueIndex-and-2-more.md#frag-de4a1d3a), [`map_valueMetric`](45-map_valueMetric.md#frag-8e508cc8), [`weylGramOver_posDef`](../../../GLn/SchurModule/WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

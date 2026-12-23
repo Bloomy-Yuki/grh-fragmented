@@ -37,6 +37,7 @@ content_hash: 822b2ba8d31b
 **Source:** [`src/Lib/Cohomology/Etale/FilteredLimits.lean` L672–711](../../../../../../src/Lib/Cohomology/Etale/FilteredLimits.lean#L672-L711) · **File overview:** [FilteredLimits.lean](README.md)
 
 **Depends on:**
+- [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsRelAffine`](19-IsRelAffine.md#frag-255da5da)
 - [`pointMap`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`isPullback_iff`](../BijectiveComparisons.lean/27-isPullback_iff.md#frag-2edaca94) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
@@ -68,7 +69,7 @@ lemma isRelAffine_ι_of_forall_map_mem_iff {U : Subfunctor Y}
       Y.map f y ∈ U B ↔ (∀ a ∈ A, f a = 0) ∧ ∀ a ∈ N, IsUnit (f a)) :
     IsRelAffine (Subfunctor.ι U) := by
 ```
-<sub>`frag:f57608c9` · L672–678 · uses [`IsRelAffine`](19-IsRelAffine.md#frag-255da5da)</sub>
+<sub>`frag:f57608c9` · L672–678 · uses [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`IsRelAffine`](19-IsRelAffine.md#frag-255da5da)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +121,7 @@ TODO(agent): one line saying what this block is.
       (congrArg (fun x ↦ CommRingCat.Hom.hom x.down) hg)
   exact congrArg ULift.up (hom_ext (Ideal.Quotient.ringHom_ext h_on_L))
 ```
-<sub>`frag:1048fcb5` · L680–711 · uses [`pointMap`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`isPullback_iff`](../BijectiveComparisons.lean/27-isPullback_iff.md#frag-2edaca94), [`unitPoints_le_range_reprMap`](20-IsRelAffine.baseChange-and-2-more.md#frag-5f665a15)</sub>
+<sub>`frag:1048fcb5` · L680–711 · uses [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`pointMap`](../Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`isPullback_iff`](../BijectiveComparisons.lean/27-isPullback_iff.md#frag-2edaca94), [`unitPoints_le_range_reprMap`](20-IsRelAffine.baseChange-and-2-more.md#frag-5f665a15)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,12 +38,15 @@ content_hash: 5df3d62e7e46
 
 **Depends on:**
 - [`pullbackAlong`](../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`TorsionCoeff`](20-TorsionCoeff.md#frag-56bc14a4)
+- [`TestOver`, `ringOf`](19-InvertsPrime-and-4-more.md#frag-42ca373d)
 - [`oneLocConst`](32-oneLocConst.md#frag-48d7d632)
 - [`IdealFamily`](21-IdealFamily-and-1-more.md#frag-75bdbdb9)
-- [`ringOf`, `TestOver`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb)
 - [`IsCohomDense`](../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`IdealFamily.whisker`](23-IdealFamily.whisker-and-2-more.md#frag-314d4a41)
+- [`IdealFamily.whisker`, `IdealFamily.topLocus`](23-IdealFamily.whisker-and-2-more.md#frag-314d4a41)
 - [`H`, `freeAb`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`isCohomEquiv`](../Etale/DenseSubfunctors.lean/05-isCohomEquiv.md#frag-5c54ce0d) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`H.subsingleton_of_id_eq_zero`](../Etale/BijectiveComparisons.lean/18-IsClosedClass.iff_of_isIso-and-1-more.md#frag-32150de6) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`freeAb.hom_ext`](../Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`relFreeAb.shortExact`](../Etale/RelativeChains.lean/02-relFreeAb.shortExact-and-2-more.md#frag-b2a037b4) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
@@ -51,6 +54,7 @@ content_hash: 5df3d62e7e46
 - [`relFreeAb.π`](../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-9e832946) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IdealFamily.constToZeros`](41-IdealFamily.constToZeros.md#frag-c6a3dfbe)
 - [`IdealFamily.isCohomEquiv_constToZeros`](43-IdealFamily.isCohomEquiv_constToZeros.md#frag-0e7ccd3d)
+- [`IsCohomEquiv.bijective_pullbackAlong`](../Hodge/CupProduct.lean/26-IsCohomEquiv.bijective_pullbackAlong.md#frag-296dad98) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`TorsionCoeff.pullbackAlong_abCoker_pi_surjective`](40-TorsionCoeff.pullbackAlong_abCoker_pi_surjective.md#frag-898798ca)
 - [`IdealFamily.toZerosCoeff`](26-IdealFamily.toZerosCoeff.md#frag-9efb4890)
 - [`pullbackAlong_pullbackAlong`](../Hodge/CupProduct.lean/21-smul_eq_comp-and-6-more.md#frag-657f6f0f) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
@@ -76,7 +80,7 @@ M.functor) to total Ext(ℤ, M.functor), is surjective. -/
 lemma TorsionCoeff.pullbackAlong_oneLocConst_surjective :
     Surjective (pullbackAlong (G := M.functor) (oneLocConst (g := g))) := by
 ```
-<sub>`frag:146ba2d1` · L1031–1036 · uses [`pullbackAlong`](../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1), [`oneLocConst`](32-oneLocConst.md#frag-48d7d632)</sub>
+<sub>`frag:146ba2d1` · L1031–1036 · uses [`pullbackAlong`](../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TorsionCoeff`](20-TorsionCoeff.md#frag-56bc14a4), [`TestOver`](19-InvertsPrime-and-4-more.md#frag-42ca373d), [`oneLocConst`](32-oneLocConst.md#frag-48d7d632)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -130,7 +134,7 @@ end New.Variety
 
 end
 ```
-<sub>`frag:42f3a2cd` · L1038–1071 · uses [`IdealFamily`](21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`ringOf`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`TestOver`](19-InvertsPrime-and-4-more.md#frag-42ca373d), [`IsCohomDense`](../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`IdealFamily.whisker`](23-IdealFamily.whisker-and-2-more.md#frag-314d4a41), [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`H.subsingleton_of_id_eq_zero`](../Etale/BijectiveComparisons.lean/18-IsClosedClass.iff_of_isIso-and-1-more.md#frag-32150de6) +10 more</sub>
+<sub>`frag:42f3a2cd` · L1038–1071 · uses [`IdealFamily`](21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`ringOf`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`TestOver`](19-InvertsPrime-and-4-more.md#frag-42ca373d), [`IsCohomDense`](../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`TorsionCoeff`](20-TorsionCoeff.md#frag-56bc14a4), [`IdealFamily.whisker`](23-IdealFamily.whisker-and-2-more.md#frag-314d4a41), [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`freeAb`](../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

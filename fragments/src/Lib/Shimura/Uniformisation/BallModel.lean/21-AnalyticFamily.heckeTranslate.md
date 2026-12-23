@@ -38,6 +38,7 @@ content_hash: eae4d808d5c9
 
 **Depends on:**
 - [`AnalyticFamily`](03-AnalyticFamily.md#frag-65703540)
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`GUPlus`](../AdelicFrames.lean/07-GUPlus.md#frag-01d21776) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`IsFrameFor`](../AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-a7f08d46) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
@@ -121,7 +122,7 @@ def AnalyticFamily.heckeTranslate (f : AnalyticFamily D) (γ : GUPlus E D.Index)
       form_const := by simp [f.form_const 0]
       re_pos := by simpa [hc, Prod.ext_iff] using f.re_pos }
 ```
-<sub>`frag:fef8af8c` · L767–802 · uses [`AnalyticFamily`](03-AnalyticFamily.md#frag-65703540), [`GUPlus`](../AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`IsFrameFor`](../AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-a7f08d46), [`mem_GUPlus_iff`](../AdelicFrames.lean/08-mem_GUPlus_iff.md#frag-b24662ff), [`ThetaTorus`](../../ThetaModuli/PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`polarisationForm`](../../ThetaModuli/PELThetaTori.lean/12-polarisationForm.md#frag-dc12a978) +3 more</sub>
+<sub>`frag:fef8af8c` · L767–802 · uses [`AnalyticFamily`](03-AnalyticFamily.md#frag-65703540), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`GUPlus`](../AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`IsFrameFor`](../AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-a7f08d46), [`mem_GUPlus_iff`](../AdelicFrames.lean/08-mem_GUPlus_iff.md#frag-b24662ff), [`ThetaTorus`](../../ThetaModuli/PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

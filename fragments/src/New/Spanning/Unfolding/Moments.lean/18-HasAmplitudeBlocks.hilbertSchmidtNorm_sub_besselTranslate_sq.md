@@ -39,7 +39,9 @@ content_hash: bca91259f269
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HasAmplitudeBlocks`](03-HasAmplitudeBlocks.md#frag-5e50768d)
-- [`ResidueGL`, `ratMiddle`, `Classes`, `BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`ResidueGL`, `Classes`, `BesselCoord`, `ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`hilbertSchmidtNorm`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-cfb0da43) · `src/New/Spanning/SecondMoment/FewTranslates.lean`
 - [`besselTranslate`](06-besselTranslate.md#frag-be111de8)
 - [`secondMoment`](../../RemainingTerms/Size.lean/02-secondMoment.md#frag-7ee428ce) · `src/New/Spanning/RemainingTerms/Size.lean`
@@ -47,6 +49,7 @@ content_hash: bca91259f269
 - [`unipotentCovolume`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`amplitudeSum_eq_inter_compl_add_inter`](../../RemainingTerms/Size.lean/04-amplitudeSum_eq_inter_compl_add_inter.md#frag-2331cfe7) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [`hilbertSchmidtNorm_sq_eq_sum_entries`](../../SecondMoment/FewTranslates.lean/03-hilbertSchmidtNorm_nonneg-and-5-more.md#frag-dd3946b9) · `src/New/Spanning/SecondMoment/FewTranslates.lean`
+- [`Shape.Form.besselS`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/43-Shape.Form.besselH-and-1-more.md#frag-6c3f0a52) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
 - [`HasAmplitudeBlocks.sum_hilbertSchmidtNorm_sub_besselTranslate_sq_le`](19-HasAmplitudeBlocks.sum_hilbertSchmidtNorm_sub_besselTranslat.md#frag-80be0429)
@@ -76,7 +79,7 @@ lemma HasAmplitudeBlocks.hilbertSchmidtNorm_sub_besselTranslate_sq [HasPrimitive
     hilbertSchmidtNorm (P.adjoint ∘ₗ ρ s ∘ₗ P - S.besselTranslate s) ^ 2 =
       secondMoment (S.amplitudeSum .full (S.ratMiddle E).besselSᶜ) {s} := by
 ```
-<sub>`frag:1ad47d01` · L418–431 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`HasAmplitudeBlocks`](03-HasAmplitudeBlocks.md#frag-5e50768d), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`hilbertSchmidtNorm`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-cfb0da43), [`besselTranslate`](06-besselTranslate.md#frag-be111de8), [`secondMoment`](../../RemainingTerms/Size.lean/02-secondMoment.md#frag-7ee428ce), [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96)</sub>
+<sub>`frag:1ad47d01` · L418–431 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`HasAmplitudeBlocks`](03-HasAmplitudeBlocks.md#frag-5e50768d), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`hilbertSchmidtNorm`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-cfb0da43) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +118,7 @@ TODO(agent): one line saying what this block is.
       simp [secondMoment, sum_filter, norm_sq_eq, sum_prod_type, sum_div, div_pow,
         sum_comm (α := S.Classes) (γ := S.BesselCoord)]
 ```
-<sub>`frag:6c0716f4` · L433–451 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`besselTranslate`](06-besselTranslate.md#frag-be111de8), [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`unipotentCovolume`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91), [`amplitudeSum_eq_inter_compl_add_inter`](../../RemainingTerms/Size.lean/04-amplitudeSum_eq_inter_compl_add_inter.md#frag-2331cfe7), [`hilbertSchmidtNorm`](../../SecondMoment/FewTranslates.lean/02-IsSpread-and-2-more.md#frag-cfb0da43) +2 more</sub>
+<sub>`frag:6c0716f4` · L433–451 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`besselTranslate`](06-besselTranslate.md#frag-be111de8), [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

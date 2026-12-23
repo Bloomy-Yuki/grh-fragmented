@@ -38,6 +38,7 @@ content_hash: 9f07a8612b98
 
 **Depends on:**
 - [`IsZeroLocusFamily`](11-IsZeroLocusFamily.md#frag-96df41e5)
+- [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`mem_sup_iff`](12-mem_bot-and-3-more.md#frag-517bfb29)
 
 **Used by:**
@@ -64,7 +65,7 @@ lemma subsingleton_of_mem_span_of_mem_span_one_sub (hU : IsZeroLocusFamily U) {e
 
 end IsZeroLocusFamily
 ```
-<sub>`frag:ff9090ea` · L354–363 · uses [`IsZeroLocusFamily`](11-IsZeroLocusFamily.md#frag-96df41e5), [`mem_sup_iff`](12-mem_bot-and-3-more.md#frag-517bfb29)</sub>
+<sub>`frag:ff9090ea` · L354–363 · uses [`IsZeroLocusFamily`](11-IsZeroLocusFamily.md#frag-96df41e5), [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`mem_sup_iff`](12-mem_bot-and-3-more.md#frag-517bfb29)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

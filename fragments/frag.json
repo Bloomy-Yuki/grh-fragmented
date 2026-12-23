@@ -14,6 +14,7 @@
       "lean"
     ],
     "all_langs": false,
-    "exclude": []
+    "exclude": [],
+    "graph": true
   }
 }

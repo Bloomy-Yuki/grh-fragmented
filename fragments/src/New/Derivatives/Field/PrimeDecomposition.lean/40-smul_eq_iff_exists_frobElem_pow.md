@@ -38,7 +38,9 @@ content_hash: 2b297a69346b
 
 **Depends on:**
 - [`IsIdOrConjWithSign`, `frobElem`](31-frobElem-and-1-more.md#frag-20dea63b)
-- [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`charP_quotient`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/21-exists_natCast_mem-and-3-more.md#frag-148ab7bf) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`galOfPlaceInt`](27-galOfPlaceInt.md#frag-bb392815)
@@ -68,7 +70,7 @@ lemma smul_eq_iff_exists_frobElem_pow (h_sign : IsIdOrConjWithSign c e)
     (hp_mem : (p : 𝓞 (P.E s)) ∈ w.asIdeal) (hp_not_dvd : ¬p ∣ P.q₁ s * P.d) :
     v • w = HeightOneSpectrum.comap c c.surjective w ↔ ∃ n : ℕ, (v, e) = P.frobElem s p ^ n := by
 ```
-<sub>`frag:e93dd9fc` · L689–697 · uses [`IsIdOrConjWithSign`](31-frobElem-and-1-more.md#frag-20dea63b), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`frobElem`](31-frobElem-and-1-more.md#frag-939df9b3)</sub>
+<sub>`frag:e93dd9fc` · L689–697 · uses [`IsIdOrConjWithSign`](31-frobElem-and-1-more.md#frag-20dea63b), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`frobElem`](31-frobElem-and-1-more.md#frag-939df9b3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ TODO(agent): one line saying what this block is.
   change galOfPlaceInt v x ∈ w.asIdeal ↔ c x ∈ w.asIdeal
   rw [← eq_zero_iff_mem, ← eq_zero_iff_mem, h_frob, pow_eq_zero_iff (pow_ne_zero n hp.out.ne_zero)]
 ```
-<sub>`frag:4cce57f0` · L699–709 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`charP_quotient`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/21-exists_natCast_mem-and-3-more.md#frag-148ab7bf), [`frobElem`](31-frobElem-and-1-more.md#frag-939df9b3), [`galOfPlaceInt`](27-galOfPlaceInt.md#frag-bb392815), [`map_galOfPlaceInt_eq_pow_iff_eq_frobElem_pow`](38-map_galOfPlaceInt_eq_pow_iff_eq_frobElem_pow.md#frag-14a1dceb), [`exists_mk_galOfPlaceInt_eq_pow_of_smul_eq`](39-exists_mk_galOfPlaceInt_eq_pow_of_smul_eq.md#frag-b8542672)</sub>
+<sub>`frag:4cce57f0` · L699–709 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`charP_quotient`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/21-exists_natCast_mem-and-3-more.md#frag-148ab7bf), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`frobElem`](31-frobElem-and-1-more.md#frag-939df9b3), [`galOfPlaceInt`](27-galOfPlaceInt.md#frag-bb392815), [`map_galOfPlaceInt_eq_pow_iff_eq_frobElem_pow`](38-map_galOfPlaceInt_eq_pow_iff_eq_frobElem_pow.md#frag-14a1dceb) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

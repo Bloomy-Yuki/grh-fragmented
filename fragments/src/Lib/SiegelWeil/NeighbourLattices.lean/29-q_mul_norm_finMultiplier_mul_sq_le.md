@@ -38,7 +38,7 @@ content_hash: fb977c78ddd0
 
 **Depends on:**
 - [`WeilData`](../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
-- [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`_root_.New.stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc)
 - [`MapsNeighbour`](04-MapsNeighbour.md#frag-3d48d2b6)
@@ -76,7 +76,7 @@ theorem q_mul_norm_finMultiplier_mul_sq_le [WeilData E] {z : n → 𝔸f E} (hz 
     (hρ : MapsNeighbour ρ ((γ : Matrix n n (𝔸f E)) *ᵥ z)) :
     w.q * ‖finMultiplier (ρ * γ)‖ ^ 2 ≤ ‖finMultiplier γ‖ ^ 2 := by
 ```
-<sub>`frag:b953e2fa` · L692–701 · uses [`WeilData`](../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc), [`MapsNeighbour`](04-MapsNeighbour.md#frag-3d48d2b6), [`FinPlace.q`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`finMultiplier`](../../Weil/Construction/FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841)</sub>
+<sub>`frag:b953e2fa` · L692–701 · uses [`WeilData`](../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`MapsNeighbour`](04-MapsNeighbour.md#frag-3d48d2b6), [`FinPlace.q`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`finMultiplier`](../../Weil/Construction/FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -144,7 +144,7 @@ end Reflection
 
 end New.SiegelWeil
 ```
-<sub>`frag:2b062cd5` · L703–750 · uses [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`finMultiplier`](../../Weil/Construction/FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841), [`norm_finMultiplier_sq`](../../Weil/Construction/FiniteMultiplier.lean/55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-b6a0afbc), [`star_mulVec_dotProduct_mulVec`](../../Weil/Construction/FiniteMultiplier.lean/16-_root_.New.latticeMeasure_stdLattice-and-3-more.md#frag-32671010), [`star_dotProduct_mem`](../../Weil/Construction/FiniteMultiplier.lean/16-_root_.New.latticeMeasure_stdLattice-and-3-more.md#frag-0d81b029), [`finMultiplier_ne_zero`](../../Weil/Construction/FiniteMultiplier.lean/55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-bd922f22) +9 more</sub>
+<sub>`frag:2b062cd5` · L703–750 · uses [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`finMultiplier`](../../Weil/Construction/FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841), [`norm_finMultiplier_sq`](../../Weil/Construction/FiniteMultiplier.lean/55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-b6a0afbc), [`star_mulVec_dotProduct_mulVec`](../../Weil/Construction/FiniteMultiplier.lean/16-_root_.New.latticeMeasure_stdLattice-and-3-more.md#frag-32671010), [`star_dotProduct_mem`](../../Weil/Construction/FiniteMultiplier.lean/16-_root_.New.latticeMeasure_stdLattice-and-3-more.md#frag-0d81b029), [`finMultiplier_ne_zero`](../../Weil/Construction/FiniteMultiplier.lean/55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-bd922f22) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

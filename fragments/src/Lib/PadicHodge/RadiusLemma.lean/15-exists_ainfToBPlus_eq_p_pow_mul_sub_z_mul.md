@@ -38,6 +38,7 @@ content_hash: 473c9b1763d0
 
 **Depends on:**
 - [`FixesThetaZ`, `z`, `S`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-762add4d) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Gp`](../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`epsTilt`](../PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`BPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
@@ -85,7 +86,7 @@ lemma exists_ainfToBPlus_eq_p_pow_mul_sub_z_mul (ht_fixes : c.FixesThetaZ t)
     ∃ s : c.S, ∃ W' ∈ c.bicommutant,
       ainfToBPlus s = p ^ (padicValNat p (n + 1) + 1) * W j - ainfToBPlus c.z * W' := by
 ```
-<sub>`frag:17669fb2` · L313–326 · uses [`FixesThetaZ`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-762add4d), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`epsTilt`](../PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401), [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`BPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`tau`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`bicommutant`](../Kisin/Bicommutant.lean/06-bicommutant.md#frag-ffb2d607) +1 more</sub>
+<sub>`frag:17669fb2` · L313–326 · uses [`FixesThetaZ`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-762add4d), [`Gp`](../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`epsTilt`](../PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401), [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`BPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`tau`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -147,7 +148,7 @@ TODO(agent): one line saying what this block is.
   simpa [extendToBPlus_ainfToBPlus, map_p_pow_mul, hW, extendedCoord_oneIndex_eq_self,
     extendToBPlus_mul] using h_proj
 ```
-<sub>`frag:fd6f7cf7` · L328–369 · uses [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`tau`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`E`](../Kisin/Charts.lean/20-E.md#frag-8b1e2845), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`epsTilt`](../PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401), [`exists_tau_mul_E_eq_mul_epsTilt_pow_sub_one`](../Kisin/PeriodMatrixBasis.lean/09-exists_tau_mul_E_eq_mul_epsTilt_pow_sub_one.md#frag-a14c8d6e), [`z_dvd_E_sub_p`](../Kisin/Charts.lean/21-associated_E_xi-and-6-more.md#frag-88eb8704), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) +15 more</sub>
+<sub>`frag:fd6f7cf7` · L328–369 · uses [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`tau`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`E`](../Kisin/Charts.lean/20-E.md#frag-8b1e2845), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`epsTilt`](../PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401), [`exists_tau_mul_E_eq_mul_epsTilt_pow_sub_one`](../Kisin/PeriodMatrixBasis.lean/09-exists_tau_mul_E_eq_mul_epsTilt_pow_sub_one.md#frag-a14c8d6e), [`z_dvd_E_sub_p`](../Kisin/Charts.lean/21-associated_E_xi-and-6-more.md#frag-88eb8704), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

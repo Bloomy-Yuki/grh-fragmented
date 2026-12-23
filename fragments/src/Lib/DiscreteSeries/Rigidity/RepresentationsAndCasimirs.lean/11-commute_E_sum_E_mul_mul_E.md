@@ -37,6 +37,7 @@ content_hash: 1fc3309cbf00
 
 **Depends on:**
 - [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)
+- [`GlModule`](02-GlModule.md#frag-00f53042)
 - [`map_single_mul_single`](10-map_single_mul_single-and-3-more.md#frag-e51eab82)
 
 **Used by:**
@@ -59,7 +60,7 @@ theorem commute_E_sum_E_mul_mul_E (f : ℤˣ → ℤˣ → ℂ) {D : End ℂ M} 
     (hD : Commute (ρ.E a b) D) :
     Commute (ρ.E a b) (∑ c : n, ∑ d : n, f (ε c) (ε d) • (ρ.E c d * D * ρ.E d c)) := by
 ```
-<sub>`frag:0c1c5bbf` · L248–252 · uses [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)</sub>
+<sub>`frag:0c1c5bbf` · L248–252 · uses [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`GlModule`](02-GlModule.md#frag-00f53042)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
   rw [commute_iff_eq, ← sub_eq_zero, ← h_cancel]
   simp only [mul_sum, sum_mul, mul_smul_comm, smul_mul_assoc, ← sum_sub_distrib, ← smul_sub, h_term]
 ```
-<sub>`frag:0e28b306` · L254–266 · uses [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`map_single_mul_single`](10-map_single_mul_single-and-3-more.md#frag-e51eab82)</sub>
+<sub>`frag:0e28b306` · L254–266 · uses [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`GlModule`](02-GlModule.md#frag-00f53042), [`map_single_mul_single`](10-map_single_mul_single-and-3-more.md#frag-e51eab82)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

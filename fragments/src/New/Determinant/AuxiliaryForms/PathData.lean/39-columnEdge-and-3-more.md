@@ -67,13 +67,22 @@ content_hash: dc004740a958
 - [`exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain`](../LastPath.lean/36-exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain.md#frag-25f1e4a0) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`sqrt_weylNormSq_lastPathKernel_le`](../SpanningForms.lean/10-sqrt_weylNormSq_lastPathKernel_le.md#frag-b1516396) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`edges_downPath`, `edges_rightPath`](../DiagonalTurns.lean/13-edges_downPath-and-1-more.md#frag-68744bc5) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`diagonalPeriodForm_tupleAction`](../GridFirstColumns.lean/11-diagonalPeriodForm_tupleAction.md#frag-bab14e72) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`edges_append`, `formMap_append`](40-edges_append-and-1-more.md#frag-bc6ce3e7)
 - [`formMap_congr`](41-formMap_congr.md#frag-677fd96e)
 - [`eq_and_le_of_mem_edges`](42-eq_and_le_of_mem_edges.md#frag-1ed29603)
 - [`card_edges_le`](43-card_edges_le.md#frag-39ad020f)
+- [`TwoGridPath.edges`](44-TwoGridPath.edges.md#frag-3f5690c2)
 - [`edges_eq_oldEdges_innerCorner`, `edges_update_eq_newEdges_innerCorner`](../Turns.lean/34-edges_eq_oldEdges_innerCorner-and-1-more.md#frag-562f7b21) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`sum_formMap_eq_of_squareLaw`](../Turns.lean/35-sum_formMap_eq_of_squareLaw.md#frag-0d50c1c5) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`exists_transfersPeriods_off_diagonal`](../Turns.lean/36-exists_transfersPeriods_off_diagonal.md#frag-1d587efe) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`columnPeriod`](../DiagonalTurns.lean/14-columnPeriod.md#frag-a737d22b) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`rowPeriod`](../DiagonalTurns.lean/15-rowPeriod.md#frag-e0591bfb) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`columnPeriod_eq_mul_rowPeriod`](../DiagonalTurns.lean/26-columnPeriod_eq_mul_rowPeriod.md#frag-eb988b30) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`sum_firstPathDatum_mul`](../GridFirstColumns.lean/28-sum_firstPathDatum_mul.md#frag-46ed0cd7) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`exists_diagonalPeriodForm_transposedChain_eq`](../GridFirstColumns.lean/30-exists_diagonalPeriodForm_transposedChain_eq.md#frag-6490664b) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`isProportional_lastPathPeriod`](../LastPath.lean/37-isProportional_lastPathPeriod.md#frag-55abd114) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`gridPeriod`](47-PeriodTriple-and-1-more.md#frag-9d10aee8)
 <!-- /frag:links -->
 
 <a id="frag-92bbd00a"></a>
@@ -176,7 +185,7 @@ def formMap (S : EdgeTuple ϑ) (z : Bool) :
   | a, b, down p => transposedMove (S (columnEdge z a b)) ∘ₗ p.formMap S z
   | _, b, right (a := a) p => liftMove (S (rowEdge z a b)) ∘ₗ p.formMap S z
 ```
-<sub>`frag:f9ca464d` · L759–766 · uses [`EdgeTuple`](31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca), [`GridForm`](10-gridKernel-and-2-more.md#frag-0677beb8), [`transposedMove`](24-transposedMove-and-1-more.md#frag-bf61719b), [`columnEdge`](#frag-92bbd00a), [`liftMove`](24-transposedMove-and-1-more.md#frag-8d066140), [`rowEdge`](#frag-5918b066)</sub>
+<sub>`frag:f9ca464d` · L759–766 · uses [`EdgeTuple`](31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca), [`GridForm`](10-gridKernel-and-2-more.md#frag-0677beb8), [`transposedMove`](24-transposedMove-and-1-more.md#frag-bf61719b), [`columnEdge`](#frag-92bbd00a) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,7 @@ content_hash: 7d5d87a30320
 **Depends on:**
 - [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`doubleDatum`](04-doubleDatum.md#frag-c5322794)
 - [`matrixToVec`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -75,7 +76,7 @@ lemma doubleDatum_apply_fromCols (f f' : 𝒮 (S.hom T)) (X Y : Matrix m n (𝔸
   rw [doubleDatum_apply, ← theta_rho, rho_fromCols_boxProd, theta_boxProd_source, map_smul,
     ← CoordChange.map_rho, theta_negSourceFactor_smul, theta_rho, theta_rho, h_neg]
 ```
-<sub>`frag:0bed7925` · L189–199 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`doubleDatum`](04-doubleDatum.md#frag-c5322794), [`matrixToVec`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`normNegOneIdele`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/35-normNegOneIdele.md#frag-56f81938), [`negSource`](../../../Weil/DualPair/FiniteAction.lean/20-negSource.md#frag-570f7310), [`doubleDatum_apply`](08-doubleDatum_apply-and-2-more.md#frag-85c811aa) +5 more</sub>
+<sub>`frag:0bed7925` · L189–199 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`doubleDatum`](04-doubleDatum.md#frag-c5322794), [`matrixToVec`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`normNegOneIdele`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/35-normNegOneIdele.md#frag-56f81938), [`negSource`](../../../Weil/DualPair/FiniteAction.lean/20-negSource.md#frag-570f7310) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

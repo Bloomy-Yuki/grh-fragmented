@@ -37,6 +37,7 @@ content_hash: c4ac21f125ba
 
 **Depends on:**
 - [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`exteriorMap`](02-exteriorMap.md#frag-df497ba8)
 - [`exteriorMap_smul`](04-exteriorMap_smul.md#frag-73b95629)
 - [`HodgeTest.id_fst`, `HodgeTest.id_snd_apply`, `HodgeTest.comp_fst`, `HodgeTest.comp_snd_apply`](07-HodgeTest.id_fst-and-3-more.md#frag-dafd1a2a)
@@ -86,7 +87,7 @@ def exteriorAlg : HodgeTest k ⥤ AlgCat k where
     | mul x y hx hy => rw [map_mul, map_mul, hx, hy]
     | add x y hx hy => rw [_root_.map_add, _root_.map_add, hx, hy]
 ```
-<sub>`frag:65548870` · L146–165 · uses [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`exteriorMap`](02-exteriorMap.md#frag-df497ba8), [`exteriorMap_smul`](04-exteriorMap_smul.md#frag-73b95629), [`HodgeTest.id_fst`](07-HodgeTest.id_fst-and-3-more.md#frag-dafd1a2a), [`HodgeTest.id_snd_apply`](07-HodgeTest.id_fst-and-3-more.md#frag-afcaadee), [`HodgeTest.comp_fst`](07-HodgeTest.id_fst-and-3-more.md#frag-7cdc5b8a), [`HodgeTest.comp_snd_apply`](07-HodgeTest.id_fst-and-3-more.md#frag-88c8c879)</sub>
+<sub>`frag:65548870` · L146–165 · uses [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`exteriorMap`](02-exteriorMap.md#frag-df497ba8), [`exteriorMap_smul`](04-exteriorMap_smul.md#frag-73b95629), [`HodgeTest.id_fst`](07-HodgeTest.id_fst-and-3-more.md#frag-dafd1a2a), [`HodgeTest.id_snd_apply`](07-HodgeTest.id_fst-and-3-more.md#frag-afcaadee), [`HodgeTest.comp_fst`](07-HodgeTest.id_fst-and-3-more.md#frag-7cdc5b8a), [`HodgeTest.comp_snd_apply`](07-HodgeTest.id_fst-and-3-more.md#frag-88c8c879)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

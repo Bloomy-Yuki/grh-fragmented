@@ -42,6 +42,7 @@ content_hash: 9e7c3b715007
 - [`classBasis`](../BesselLevelStructure.lean/09-classBasis.md#frag-9f8e2876) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`gram_mul_of_gram_eq`, `gram_inv_of_gram_eq`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-b3803452) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`gram_besselLatticeBasis`](../../Bessel/Basic.lean/42-gram_besselLatticeBasis.md#frag-39292cb7) · `src/New/Spanning/Bessel/Basic.lean`
 
 **Used by:**
@@ -74,7 +75,7 @@ lemma classCoord_conj_splitGram (c : S.Classes) :
       (gram_besselLatticeBasis _ _ S.piN_mul_star)
   exact gram_inv_of_gram_eq h_basis
 ```
-<sub>`frag:a68e1812` · L470–480 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`classCoord`](02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6a845f93), [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`classBasis`](../BesselLevelStructure.lean/09-classBasis.md#frag-9f8e2876), [`gram_mul_of_gram_eq`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-b3803452), [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c) +2 more</sub>
+<sub>`frag:a68e1812` · L470–480 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`classCoord`](02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6a845f93), [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`classBasis`](../BesselLevelStructure.lean/09-classBasis.md#frag-9f8e2876), [`gram_mul_of_gram_eq`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-b3803452), [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

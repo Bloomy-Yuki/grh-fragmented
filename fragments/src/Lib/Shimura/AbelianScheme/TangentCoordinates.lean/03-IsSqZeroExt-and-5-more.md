@@ -85,11 +85,12 @@ content_hash: 14c5432152d2
 - [commands](../../Deformation/TangentBound.lean/01-imports.md#frag-2b5e5be2) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`AgreeModEps`](../../Deformation/TangentBound.lean/02-AgreeModEps.md#frag-1f99da12) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [commands](../../Deformation/TangentBound.lean/07-instance-Module.Finite-k-k.md#frag-a671ebf4) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`isLinear_and_pairing_eq_of_reduction`](../../Deformation/TangentBound.lean/08-isLinear_and_pairing_eq_of_reduction.md#frag-9a0c2a08) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`isLinear_and_pairing_eq_of_reduction`](../../Deformation/TangentBound.lean/08-isLinear_and_pairing_eq_of_reduction.md#frag-d44363c6) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`exists_isAdditive_schemeMap_comp_eq_smul`](../../Deformation/TangentBound.lean/09-exists_isAdditive_schemeMap_comp_eq_smul.md#frag-25c1fee2) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`instance : CommRing (TrivSqZeroExt C (M →ₗ[k] C))`](../../Deformation/TangentBound.lean/10-instance-CommRing-TrivSqZeroExt-C-M-l-k-C-and-1-more.md#frag-1f6d7e31) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`toSqZeroSpec`](../../Deformation/TangentBound.lean/12-toSqZeroSpec.md#frag-11c207d5) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`exists_point_lift`](../../Deformation/TangentBound.lean/13-exists_point_lift.md#frag-c3e3a0ad) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`exists_point_lift`](../../Deformation/TangentBound.lean/13-exists_point_lift.md#frag-2bafc2af) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`sqZeroSpecMap_point_lift`](../../Deformation/TangentBound.lean/15-sqZeroSpecMap_point_lift.md#frag-0e8574de) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`eq_of_lift_star_sub`](../../Deformation/TangentBound.lean/17-eq_of_lift_star_sub.md#frag-6370dcd3) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 <!-- /frag:links -->
 

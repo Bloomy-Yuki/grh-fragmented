@@ -38,6 +38,7 @@ content_hash: 5b92df7465d9
 
 **Depends on:**
 - [`IsSteep`](../SteepParameters.lean/04-IsSteep.md#frag-3e37e1ae) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
@@ -65,7 +66,7 @@ lemma IsSteep.conjTranspose_mul_signMatrix_mul_apply {α β : Type} (hl : IsStee
   rw [mul_apply, ← e.sum_comp, Fintype.sum_sum_type]
   simp [signMatrix, hl.sign_inl, hl.sign_inr, mul_comm, mul_left_comm]
 ```
-<sub>`frag:28553273` · L522–531 · uses [`IsSteep`](../SteepParameters.lean/04-IsSteep.md#frag-3e37e1ae), [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639)</sub>
+<sub>`frag:28553273` · L522–531 · uses [`IsSteep`](../SteepParameters.lean/04-IsSteep.md#frag-3e37e1ae), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`signMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

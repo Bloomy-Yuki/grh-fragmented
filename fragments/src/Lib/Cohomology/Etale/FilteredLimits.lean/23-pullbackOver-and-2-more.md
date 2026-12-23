@@ -36,9 +36,9 @@ content_hash: c5913ec59cbc
 **Source:** [`src/Lib/Cohomology/Etale/FilteredLimits.lean` L762–791](../../../../../../src/Lib/Cohomology/Etale/FilteredLimits.lean#L762-L791) · **File overview:** [FilteredLimits.lean](README.md)
 
 **Depends on:**
+- [`PointFunctor`, `locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`fibreProd.fst`, `fibreProd`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-39828360) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`isPullback_fibreProd`](../BijectiveComparisons.lean/28-isPullback_fibreProd.md#frag-efdf03e0) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
-- [`PointFunctor`, `locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsRelAffine`](19-IsRelAffine.md#frag-255da5da)
 - [`ContinuousUpTo`](02-IsFilteredColimit-and-2-more.md#frag-4f6d6d4d)
 - [`onTests`](12-onTests.md#frag-4b462c19)
@@ -74,7 +74,7 @@ def pullbackOver : Over Y ⥤ Over X where
       { app B := ↾fun x ↦ ⟨(x.1.1, f.left.app B x.1.2), congr(($f.w) B _) ▸ x.2⟩
         naturality := by aesop_cat (add simp fibreProd) }
 ```
-<sub>`frag:3fcfcd86` · L762–771 · uses [`fibreProd.fst`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-39828360), [`fibreProd`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-1c1ac80b)</sub>
+<sub>`frag:3fcfcd86` · L762–771 · uses [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`fibreProd.fst`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-39828360), [`fibreProd`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-1c1ac80b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +100,7 @@ instance : (pullbackOver s).IsRightAdjoint where
         (NatIso.ofComponents (fun _ ↦ isoMk isPullback_fibreProd.isoPullback)
           fun f ↦ OverMorphism.ext (by cat_disch)).symm⟩⟩
 ```
-<sub>`frag:188c9f5a` · L774–779 · uses [`pullbackOver`](#frag-3fcfcd86), [`isPullback_fibreProd`](../BijectiveComparisons.lean/28-isPullback_fibreProd.md#frag-efdf03e0)</sub>
+<sub>`frag:188c9f5a` · L774–779 · uses [`pullbackOver`](#frag-3fcfcd86), [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`isPullback_fibreProd`](../BijectiveComparisons.lean/28-isPullback_fibreProd.md#frag-efdf03e0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,7 +37,11 @@ content_hash: 4198e84cd01d
 
 **Depends on:**
 - [`SiegelWeil.IsSharpFn`](15-SiegelWeil.IsSharpFn.md#frag-f4234bb5)
-- [`places`, `ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`ResidueRing`, `places`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`IsSharp`](../Doubling.lean/07-IsSharp.md#frag-8d23a03e) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`vacuumDatum`](../../../Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-f51f19f1) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`stdLevelIndex`](../../../Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -55,7 +59,8 @@ content_hash: 4198e84cd01d
 - [`integrated_schrodingerOp`](../../../Weil/MixedModel/NamedData.lean/04-integrated_schrodingerOp.md#frag-9b41af4f) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`SiegelWeil.IsSharpFn.isPrimitiveMatrix`](16-SiegelWeil.IsSharpFn.isPrimitiveMatrix.md#frag-af5bba3d)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`SiegelWeil.isSharp_vacuumDatum_of_mul_eq_one`](23-SiegelWeil.isSharp_vacuumDatum_of_mul_eq_one.md#frag-e6f5ab7f)
 <!-- /frag:links -->
 
 <a id="frag-978b7e02"></a>
@@ -79,7 +84,7 @@ lemma SiegelWeil.IsSharpFn.isSharp (hΨ : IsSharpFn S T b 𝔪 J Ψ)
     IsSharp b 𝔪.places.conjClosure (vacuumDatum S T 𝔪 Ψ).1 J
       (star Ψ ⬝ᵥ Ψ / card (m × n → 𝔪.ResidueRing) / stdLevelIndex J) := by
 ```
-<sub>`frag:978b7e02` · L613–623 · uses [`SiegelWeil.IsSharpFn`](15-SiegelWeil.IsSharpFn.md#frag-f4234bb5), [`places`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`IsSharp`](../Doubling.lean/07-IsSharp.md#frag-8d23a03e), [`vacuumDatum`](../../../Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-f51f19f1), [`ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`stdLevelIndex`](../../../Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae)</sub>
+<sub>`frag:978b7e02` · L613–623 · uses [`SiegelWeil.IsSharpFn`](15-SiegelWeil.IsSharpFn.md#frag-f4234bb5), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`places`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`IsSharp`](../Doubling.lean/07-IsSharp.md#frag-8d23a03e) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +132,7 @@ TODO(agent): one line saying what this block is.
 
 end IsSharpFn
 ```
-<sub>`frag:df36d049` · L625–652 · uses [`vecToMatrix`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`dataInner`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`vacuumDatum`](../../../Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-f51f19f1), [`isConjDisjoint_places`](../../../Weil/DualPair/Defs.lean/19-isGenerator_generator-and-3-more.md#frag-e3975637), [`dataInner_schrodingerOp`](../../../Weil/MixedModel/NamedData.lean/15-dataInner_schrodingerOp.md#frag-3f80dab7), [`localInner_liftFn`](../../../Weil/DualPair/Defs.lean/29-localInner_liftFn.md#frag-eeef113f) +8 more</sub>
+<sub>`frag:df36d049` · L625–652 · uses [`ResidueRing`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`vecToMatrix`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`dataInner`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`vacuumDatum`](../../../Weil/DualPair/KernelLaws.lean/04-modKernelStdSpace-and-2-more.md#frag-f51f19f1), [`isConjDisjoint_places`](../../../Weil/DualPair/Defs.lean/19-isGenerator_generator-and-3-more.md#frag-e3975637) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,12 +41,14 @@ content_hash: 21d33662f1cc
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`tiedSelmer`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-0370a5f0) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`evalConjPair`](../SelmerData.lean/13-evalConjPair.md#frag-124017aa) · `src/New/Congruences/Selmer/SelmerData.lean`
 
 **Used by:**
 - [`exists_length_tiedSelmer_insert_le`](../Descent.lean/14-exists_length_tiedSelmer_insert_le.md#frag-9abf57c3) · `src/New/Congruences/Selmer/Descent.lean`
 - [`length_tiedSelmer_le_of_isUnit`](../Descent.lean/15-length_tiedSelmer_le_of_isUnit.md#frag-4ebcc89b) · `src/New/Congruences/Selmer/Descent.lean`
 - [`length_tiedSelmer_pow_le`](../Descent.lean/16-length_tiedSelmer_pow_le.md#frag-321ab7fb) · `src/New/Congruences/Selmer/Descent.lean`
+- [`exists_slope_totalTiedLength_lt`](../Descent.lean/18-exists_slope_totalTiedLength_lt.md#frag-2af16512) · `src/New/Congruences/Selmer/Descent.lean`
 - [`mirrorForm_self_eq_zero`](18-mirrorForm_self_eq_zero.md#frag-2496caad)
 - [`mirrorForm_add_swap_eq_zero`](19-mirrorForm_add_swap_eq_zero.md#frag-4cf599e4)
 - [`mirrorForm_eq_zero`](22-mirrorForm_eq_zero.md#frag-849402de)
@@ -74,7 +76,7 @@ abbrev frobInTameImage (J : Finset (FinPlace E))
   ((T.tiedSelmer (insert P J) J x i a).map (evalConjPair l.tameGenerator)).comap
     (evalConjPair l.frob)
 ```
-<sub>`frag:27ae1871` · L285–294 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`tiedSelmer`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-0370a5f0), [`evalConjPair`](../SelmerData.lean/13-evalConjPair.md#frag-124017aa)</sub>
+<sub>`frag:27ae1871` · L285–294 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Selmer.AuxPrimeData`](../AuxiliaryPrimes.lean/02-Selmer.AuxPrimeData.md#frag-9ef6bd32), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`tiedSelmer`](../SelmerData.lean/11-classRelations-and-1-more.md#frag-0370a5f0), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`evalConjPair`](../SelmerData.lean/13-evalConjPair.md#frag-124017aa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -61,6 +61,9 @@ content_hash: bffbcdc5c07c
 - [`Variety.UniversalFamily.exists_isPointOf`](../../IntegralModel/UniversalFamily.lean/15-Variety.UniversalFamily.exists_isPointOf.md#frag-87edee38) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`Variety.UniversalFamily.datumPoint`](../../IntegralModel/UniversalFamily.lean/16-Variety.UniversalFamily.datumPoint.md#frag-937b6d04) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`ThetaFamily.IsPointOf.of_generic`](../../IntegralModel/UniversalFamily.lean/18-ThetaFamily.IsPointOf.of_generic.md#frag-c2895b82) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`ThetaObject.TorusModel.eq_and_comp_toFamily_eq_of_mem_levelGU`](../../IntegralModel/UniversalFamily.lean/23-ThetaObject.TorusModel.eq_and_comp_toFamily_eq_of_mem_levelG.md#frag-16282138) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`ThetaFamily.IsPointOf.eq_iff`](../../IntegralModel/UniversalFamily.lean/24-ThetaFamily.IsPointOf.eq_iff.md#frag-4709a66c) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`isPointOf_datumPoint`, `IsPointOf.eq_datumPoint`, `datumPoint_eq_iff`](../../IntegralModel/UniversalFamily.lean/26-isPointOf_datumPoint-and-2-more.md#frag-f7d39410) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`GraphClosure.exists_level_point_eq`](../../IntegralModel/UniversalFamily.lean/28-GraphClosure.exists_level_point_eq.md#frag-aad29be2) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`isDenseFamily_datumPoint`](../../IntegralModel/UniversalFamily.lean/32-isDenseFamily_datumPoint.md#frag-313f3802) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`exists_comp_datumPoint_act`](../../IntegralModel/UniversalFamily.lean/33-exists_comp_datumPoint_act.md#frag-0e54f6ac) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
@@ -85,6 +88,7 @@ content_hash: bffbcdc5c07c
 - [`Model.bijOn_points_setOf_class_eq`](../../Transfer/Lefschetz.lean/24-Model.bijOn_points_setOf_class_eq.md#frag-e17a16f8) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
 - [`cmEmbedding`](16-cmEmbedding-and-4-more.md#frag-a447bf97)
 - [`ModuliPoint.act`](19-ModuliPoint.act.md#frag-f325f9e7)
+- [`ModuliPoint.IsLevelIso`](20-ModuliPoint.IsLevelIso.md#frag-60c7ce2b)
 - [`AnalyticFamily.ballPoint`](../BallModel.lean/20-AnalyticFamily.ballPoint.md#frag-6fce54f3) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [`AnalyticFamily.exists_ballPoint_eq`](../BallModel.lean/22-AnalyticFamily.exists_ballPoint_eq.md#frag-ff32bde9) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [`IsBallFamily`](../BallModel.lean/26-IsBallFamily.md#frag-7099d777) · `src/Lib/Shimura/Uniformisation/BallModel.lean`

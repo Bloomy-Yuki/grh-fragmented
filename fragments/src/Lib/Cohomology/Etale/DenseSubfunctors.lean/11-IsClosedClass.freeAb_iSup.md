@@ -37,8 +37,8 @@ content_hash: aade873d3561
 
 **Depends on:**
 - [`IsClosedClass`](../BijectiveComparisons.lean/17-IsClosedClass.md#frag-6e6c6265) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
-- [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`freeAb.hom_ext`](../Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`mayer_vietoris_shortExact`](03-mayer_vietoris_shortExact.md#frag-bd34ac31)
 
@@ -65,7 +65,7 @@ lemma IsClosedClass.freeAb_iSup (hP : IsClosedClass P) (S : Set (Subfunctor Y))
     [Finite ι] {U : ι → Subfunctor Y} (hU : ∀ i : ι, U i ∈ S) :
     P (freeAb (iSup U).toFunctor) := by
 ```
-<sub>`frag:f4e679e9` · L201–207 · uses [`IsClosedClass`](../BijectiveComparisons.lean/17-IsClosedClass.md#frag-6e6c6265), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd)</sub>
+<sub>`frag:f4e679e9` · L201–207 · uses [`IsClosedClass`](../BijectiveComparisons.lean/17-IsClosedClass.md#frag-6e6c6265), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

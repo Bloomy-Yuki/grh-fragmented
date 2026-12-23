@@ -39,6 +39,7 @@ content_hash: 32640b7f8408
 
 **Depends on:**
 - [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsKDominant`](../Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
@@ -72,7 +73,7 @@ theorem HCParam.HasGap.paramAddRho_lt_iff {h : ℕ} (hl : l.HasGap h) {i j : n} 
     paramAddRho l i < paramAddRho l j ↔ l i < l j := by
   grind [paramAddRho, HasGap]
 ```
-<sub>`frag:b9a9322b` · L174–184 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685)</sub>
+<sub>`frag:b9a9322b` · L174–184 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +98,7 @@ theorem HCParam.HasGap.isKDominant_neg_paramAddRho {h : ℕ} (hl : l.HasGap h) :
     IsKDominant 1 l (-paramAddRho l) := by
   simp_all [IsKDominant, hl.paramAddRho_lt_iff, le_of_lt]
 ```
-<sub>`frag:6dd71c65` · L187–191 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`IsKDominant`](../Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`HCParam.HasGap.paramAddRho_lt_iff`](#frag-b9a9322b)</sub>
+<sub>`frag:6dd71c65` · L187–191 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsKDominant`](../Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`HCParam.HasGap.paramAddRho_lt_iff`](#frag-b9a9322b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,12 +38,16 @@ content_hash: a1c8fc582d3c
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`remainingTerms`](../../Unfolding/TermStructure.lean/55-remainingTerms.md#frag-ae04468b) · `src/New/Spanning/Unfolding/TermStructure.lean`
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`cellRank`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-cb40dac6) · `src/New/Spanning/RemainingTerms/Data.lean`
 - [`mem_remainingTerms_iff`](../../Unfolding/TermStructure.lean/56-mem_remainingTerms_iff-and-2-more.md#frag-c740846a) · `src/New/Spanning/Unfolding/TermStructure.lean`
 - [`hasCellRank_last`](../../Unfolding/Terms.lean/18-hasCellRank_last.md#frag-95af2401) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`CharsAgree.exists_hasCellRank`](../../Unfolding/Climbing.lean/60-CharsAgree.exists_hasCellRank.md#frag-64a81d8f) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`HasCellRank.hasCellRank_cellRank`](../Data.lean/04-HasCellRank.hasCellRank_cellRank.md#frag-c61d8d41) · `src/New/Spanning/RemainingTerms/Data.lean`
 
 **Used by:**
 - [`enorm_amplitudeSum_le_tsum_termSize`](24-enorm_amplitudeSum_le_tsum_termSize.md#frag-87cb955a)
@@ -67,7 +71,7 @@ lemma hasCellRank_cellRank_of_mem {γ : S.G E} (hγ : γ ∈ S.remainingTerms) :
   · obtain ⟨j, hj⟩ := h_agree.exists_hasCellRank h_disc
     exact hj.hasCellRank_cellRank
 ```
-<sub>`frag:ab6cecda` · L765–772 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`remainingTerms`](../../Unfolding/TermStructure.lean/55-remainingTerms.md#frag-ae04468b), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`cellRank`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-cb40dac6), [`mem_remainingTerms_iff`](../../Unfolding/TermStructure.lean/56-mem_remainingTerms_iff-and-2-more.md#frag-c740846a), [`hasCellRank_last`](../../Unfolding/Terms.lean/18-hasCellRank_last.md#frag-95af2401)</sub>
+<sub>`frag:ab6cecda` · L765–772 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`remainingTerms`](../../Unfolding/TermStructure.lean/55-remainingTerms.md#frag-ae04468b), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`cellRank`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-cb40dac6) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

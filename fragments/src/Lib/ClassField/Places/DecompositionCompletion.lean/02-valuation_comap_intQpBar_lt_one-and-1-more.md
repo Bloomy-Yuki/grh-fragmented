@@ -37,6 +37,7 @@ content_hash: 07d9b8fe3e43
 
 **Depends on:**
 - [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
+- [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`comap_apply_lt_one_iff`](../GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-e09b1d08) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`norm_p_lt_one`](../../../General/Algebra/AdicCompletion.lean/05-norm_p_eq_inv-and-1-more.md#frag-976462ee) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`valRingBelow`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1) · `src/Lib/ClassField/Places/GaloisDefs.lean`
@@ -65,7 +66,7 @@ TODO(agent): one line saying what this block is.
 lemma valuation_comap_intQpBar_lt_one : ((intQpBar p).comap ι) p < 1 := by
   simp [comap_apply_lt_one_iff, norm_p_lt_one]
 ```
-<sub>`frag:d4311a19` · L67–71 · uses [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`comap_apply_lt_one_iff`](../GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-e09b1d08), [`norm_p_lt_one`](../../../General/Algebra/AdicCompletion.lean/05-norm_p_eq_inv-and-1-more.md#frag-976462ee)</sub>
+<sub>`frag:d4311a19` · L67–71 · uses [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`comap_apply_lt_one_iff`](../GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-e09b1d08), [`norm_p_lt_one`](../../../General/Algebra/AdicCompletion.lean/05-norm_p_eq_inv-and-1-more.md#frag-976462ee)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

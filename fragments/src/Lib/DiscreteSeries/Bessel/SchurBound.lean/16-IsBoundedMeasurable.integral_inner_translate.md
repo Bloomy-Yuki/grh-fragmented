@@ -47,6 +47,7 @@ content_hash: 663432b163f3
 - [`integral_conv`](../../../General/Measure/IdempotentKernel.lean/14-integral_conv.md#frag-776354c7) · `src/Lib/General/Measure/IdempotentKernel.lean`
 
 **Used by:**
+- [`IsIdempotentKernel.integral_mul_conj_translate`](19-IsIdempotentKernel.integral_mul_conj_translate.md#frag-8f19793f)
 - [`IsBoundedMeasurable.lintegral_sq_convolve_convolve_le`](29-IsBoundedMeasurable.lintegral_sq_convolve_convolve_le.md#frag-7b9a2df6)
 <!-- /frag:links -->
 

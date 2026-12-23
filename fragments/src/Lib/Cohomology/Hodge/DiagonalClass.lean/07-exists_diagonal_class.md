@@ -37,15 +37,17 @@ content_hash: f3b423dd0c61
 
 **Depends on:**
 - [`HasAtlas`](../../../General/Geometry/EtaleCharts.lean/22-HasAtlas.md#frag-4cd52700) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`offDiagonal`](../../../General/Geometry/EtaleCharts.lean/04-offDiagonal.md#frag-445835a1) · `src/Lib/General/Geometry/EtaleCharts.lean`
-- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`IsOpenSubfunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-58e5d8aa) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`IsDiagonalSymbolOn`](04-IsDiagonalSymbolOn.md#frag-76ed3d5f)
 - [`exists_isLocalSymbol_of_charts_near_diagonal`](06-exists_isLocalSymbol_of_charts_near_diagonal.md#frag-5cb24637)
 - [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`EtaleChart.exists_chart_near_diagonal`](05-EtaleChart.exists_chart_near_diagonal.md#frag-5a1a2cb8)
+- [`EtaleChart.locus`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-06a2a87b) · `src/Lib/General/Geometry/EtaleCharts.lean`
 
 **Used by:**
 - [`exists_diagonal_local_terms`](../FixedPointFormula.lean/19-exists_diagonal_local_terms.md#frag-fa4036e3) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
@@ -72,7 +74,7 @@ lemma exists_diagonal_class [CharZero k] (hX : HasAtlas d X) :
           (z, z) ∈ O.obj K ∧
           IsDiagonalSymbolOn δ a O := by
 ```
-<sub>`frag:b7bd1a5f` · L253–263 · uses [`HasAtlas`](../../../General/Geometry/EtaleCharts.lean/22-HasAtlas.md#frag-4cd52700), [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`offDiagonal`](../../../General/Geometry/EtaleCharts.lean/04-offDiagonal.md#frag-445835a1), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`IsOpenSubfunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-58e5d8aa), [`IsDiagonalSymbolOn`](04-IsDiagonalSymbolOn.md#frag-76ed3d5f)</sub>
+<sub>`frag:b7bd1a5f` · L253–263 · uses [`HasAtlas`](../../../General/Geometry/EtaleCharts.lean/22-HasAtlas.md#frag-4cd52700), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`offDiagonal`](../../../General/Geometry/EtaleCharts.lean/04-offDiagonal.md#frag-445835a1), [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`IsOpenSubfunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-58e5d8aa), [`IsDiagonalSymbolOn`](04-IsDiagonalSymbolOn.md#frag-76ed3d5f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +125,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Variety
 ```
-<sub>`frag:6c7adf4a` · L265–295 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`exists_isLocalSymbol_of_charts_near_diagonal`](06-exists_isLocalSymbol_of_charts_near_diagonal.md#frag-5cb24637), [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9)</sub>
+<sub>`frag:6c7adf4a` · L265–295 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`exists_isLocalSymbol_of_charts_near_diagonal`](06-exists_isLocalSymbol_of_charts_near_diagonal.md#frag-5cb24637), [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`EtaleChart.exists_chart_near_diagonal`](05-EtaleChart.exists_chart_near_diagonal.md#frag-5a1a2cb8), [`EtaleChart.locus`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-06a2a87b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: edd77d3b35fb
 **Depends on:**
 - [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`translatedX`, `θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad) · `src/Lib/CM/Sigma/Basic.lean`
 - [`taylorAtZero_congr`](../../Sigma/ThetaSections.lean/50-constantCoeff_taylorVia-and-3-more.md#frag-463de27f) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`sigma_sq_eq_translatedX_mul_theta_sq`](../../Sigma/ThetaSections.lean/21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8) · `src/Lib/CM/Sigma/ThetaSections.lean`
@@ -66,7 +67,7 @@ lemma taylorVia_sigma_sq :
       fun z hz ↦ C.sigma_sq_eq_translatedX_mul_theta_sq hz,
     taylorAtZero_mul (by fun_prop) (by fun_prop), taylorAtZero_pow (by fun_prop), map_mul, map_pow]
 ```
-<sub>`frag:7bb6d4cf` · L313–320 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`taylorAtZero_congr`](../../Sigma/ThetaSections.lean/50-constantCoeff_taylorVia-and-3-more.md#frag-463de27f), [`sigma_sq_eq_translatedX_mul_theta_sq`](../../Sigma/ThetaSections.lean/21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8), [`taylorAtZero_mul`](../../../General/Analysis/MeanValueAndTaylor.lean/08-taylorAtZero_mul.md#frag-9c9a1588), [`taylorAtZero_pow`](../../../General/Analysis/MeanValueAndTaylor.lean/10-taylorAtZero_pow.md#frag-fa89b826)</sub>
+<sub>`frag:7bb6d4cf` · L313–320 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`taylorAtZero_congr`](../../Sigma/ThetaSections.lean/50-constantCoeff_taylorVia-and-3-more.md#frag-463de27f), [`sigma_sq_eq_translatedX_mul_theta_sq`](../../Sigma/ThetaSections.lean/21-sigma_sq_eq_translatedX_mul_theta_sq.md#frag-d463b7a8), [`taylorAtZero_mul`](../../../General/Analysis/MeanValueAndTaylor.lean/08-taylorAtZero_mul.md#frag-9c9a1588) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

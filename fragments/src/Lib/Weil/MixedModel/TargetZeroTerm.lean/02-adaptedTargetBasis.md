@@ -36,6 +36,7 @@ content_hash: c7861d74aeee
 **Source:** [`src/Lib/Weil/MixedModel/TargetZeroTerm.lean` L64–67](../../../../../../src/Lib/Weil/MixedModel/TargetZeroTerm.lean#L64-L67) · **File overview:** [TargetZeroTerm.lean](README.md)
 
 **Depends on:**
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`New.kroneckerGL`](../../DualPair/Kronecker.lean/02-New.kroneckerGL.md#frag-d00f61e5) · `src/Lib/Weil/DualPair/Kronecker.lean`
 - [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -60,7 +61,7 @@ variable (W) in
 def adaptedTargetBasis : GL (Unit × n) (𝔸 E) :=
   kroneckerGL 1 (transposeGL W.dualFrame⁻¹)
 ```
-<sub>`frag:e4f49095` · L64–67 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`New.kroneckerGL`](../../DualPair/Kronecker.lean/02-New.kroneckerGL.md#frag-d00f61e5), [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`dualFrame`](../../DualPair/MixedModel.lean/02-dualFrame.md#frag-70a121db)</sub>
+<sub>`frag:e4f49095` · L64–67 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`New.kroneckerGL`](../../DualPair/Kronecker.lean/02-New.kroneckerGL.md#frag-d00f61e5), [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`dualFrame`](../../DualPair/MixedModel.lean/02-dualFrame.md#frag-70a121db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,10 @@ content_hash: 1915fbb82805
 
 **Depends on:**
 - [`PlaceData.IntermediateGroup.massRatio`](13-PlaceData.IntermediateGroup.massRatio-and-1-more.md#frag-e0ea40f6)
+- [`PlaceData.IntermediateGroup`](09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9)
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f) · `src/New/Spanning/Frames/Levels.lean`
 - [`PlaceData.IntermediateGroup.isOpen`](16-PlaceData.IntermediateGroup.isOpen.md#frag-1ed81f49)
 - [`PlaceData.congruenceSubgroup`](../StandardLevel.lean/05-PlaceData.congruenceSubgroup-and-1-more.md#frag-6cc0295b) · `src/New/Spanning/Frames/StandardLevel.lean`
@@ -48,6 +52,7 @@ content_hash: 1915fbb82805
 
 **Used by:**
 - [`lintegral_formMajorant_ne_top`](../FiniteShells.lean/11-lintegral_formMajorant_ne_top.md#frag-add7d8a3) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntryDensity`](../../MainTerm/SiegelTopBound.lean/24-IsFillingData.sum_mul_norm_sum_cosetAmplitude_sq_le_lastEntr.md#frag-94b6f31e) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-e2831e51"></a>
@@ -63,7 +68,7 @@ TODO(agent): one line saying what this block is.
 with fl = `F.unipotentMass`, is positive and finite. -/
 theorem massRatio_ne_zero_and_ne_top : Z.massRatio ≠ 0 ∧ Z.massRatio ≠ ∞ := by
 ```
-<sub>`frag:e2831e51` · L382–384 · uses [`PlaceData.IntermediateGroup.massRatio`](13-PlaceData.IntermediateGroup.massRatio-and-1-more.md#frag-e0ea40f6)</sub>
+<sub>`frag:e2831e51` · L382–384 · uses [`PlaceData.IntermediateGroup.massRatio`](13-PlaceData.IntermediateGroup.massRatio-and-1-more.md#frag-e0ea40f6), [`PlaceData.IntermediateGroup`](09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +96,7 @@ TODO(agent): one line saying what this block is.
     groupMeasure_ne_top unitaryLevel_le_unitaryLevel_one
   simp [IntermediateGroup.massRatio, hZ_pos, hK_pos, hZ_fin, hK_fin, div_eq_top, mul_eq_top]
 ```
-<sub>`frag:e66d2b5e` · L386–393 · uses [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f), [`PlaceData.IntermediateGroup.isOpen`](16-PlaceData.IntermediateGroup.isOpen.md#frag-1ed81f49), [`PlaceData.congruenceSubgroup`](../StandardLevel.lean/05-PlaceData.congruenceSubgroup-and-1-more.md#frag-6cc0295b), [`unitaryLevel_open_compact`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/10-unitaryLevel_open_compact.md#frag-36a33136), [`groupMeasure_ne_top`](20-box_eq-and-1-more.md#frag-43474bbe), [`PlaceData.IntermediateGroup.le_unitaryLevel_one`](10-PlaceData.IntermediateGroup.le_unitaryLevel_one.md#frag-e9c1c6a4), [`IntegralPlace.unitaryLevel_le_unitaryLevel_one`](08-IntegralPlace.unitaryLevel_le_unitaryLevel_one.md#frag-352ee51c), [`PlaceData.IntermediateGroup.massRatio`](13-PlaceData.IntermediateGroup.massRatio-and-1-more.md#frag-e0ea40f6)</sub>
+<sub>`frag:e66d2b5e` · L386–393 · uses [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData.IntermediateGroup`](09-PlaceData.IntermediateGroup-and-2-more.md#frag-9adb88e9), [`PlaceData.IntermediateGroup.isOpen`](16-PlaceData.IntermediateGroup.isOpen.md#frag-1ed81f49), [`PlaceData.congruenceSubgroup`](../StandardLevel.lean/05-PlaceData.congruenceSubgroup-and-1-more.md#frag-6cc0295b), [`unitaryLevel_open_compact`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/10-unitaryLevel_open_compact.md#frag-36a33136) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

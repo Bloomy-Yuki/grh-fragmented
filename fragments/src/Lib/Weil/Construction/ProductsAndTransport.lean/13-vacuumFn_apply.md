@@ -38,6 +38,7 @@ content_hash: 1d2a0e6f9aef
 **Depends on:**
 - [`𝔸`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`vacuumFn`](../WeilData.lean/06-vacuumFn.md#frag-8520e30c) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`CoordChange`](11-CoordChange.md#frag-1c7d38de)
 - [`finVac`](../FiniteMultiplier.lean/11-finVac.md#frag-4cae930d) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`isVacuum_finVac`](../FiniteMultiplier.lean/22-isVacuum_finVac.md#frag-8009b44b) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -63,7 +64,7 @@ omit [RingHomIsometric σ] in
 /-- A change of coordinates keeps the vacuum function: e(φx) = e(x) for e = `New.vacuumFn`. -/
 lemma vacuumFn_apply : ∀ x : n → 𝔸 E, vacuumFn (D.φ x) = vacuumFn x := by
 ```
-<sub>`frag:87c8ff6c` · L349–351 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`vacuumFn`](../WeilData.lean/06-vacuumFn.md#frag-8520e30c)</sub>
+<sub>`frag:87c8ff6c` · L349–351 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`vacuumFn`](../WeilData.lean/06-vacuumFn.md#frag-8520e30c), [`CoordChange`](11-CoordChange.md#frag-1c7d38de)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +92,7 @@ TODO(agent): one line saying what this block is.
   simp [reindex_equiv (adelicSum E s).equiv, OrthogonalSum.vac_equiv, apply_adelicSum,
     vac_realEquiv, h_fin]
 ```
-<sub>`frag:601bb1d3` · L353–360 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finVac`](../FiniteMultiplier.lean/11-finVac.md#frag-4cae930d), [`isVacuum_finVac`](../FiniteMultiplier.lean/22-isVacuum_finVac.md#frag-8009b44b), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`adelicSum`](../AdelicRepresentation.lean/04-adelicSum.md#frag-6dd420eb), [`OrthogonalSum`](../WeilOperators.lean/20-OrthogonalSum.md#frag-5e1c7efb)</sub>
+<sub>`frag:601bb1d3` · L353–360 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finVac`](../FiniteMultiplier.lean/11-finVac.md#frag-4cae930d), [`CoordChange`](11-CoordChange.md#frag-1c7d38de), [`isVacuum_finVac`](../FiniteMultiplier.lean/22-isVacuum_finVac.md#frag-8009b44b), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`adelicSum`](../AdelicRepresentation.lean/04-adelicSum.md#frag-6dd420eb), [`OrthogonalSum`](../WeilOperators.lean/20-OrthogonalSum.md#frag-5e1c7efb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

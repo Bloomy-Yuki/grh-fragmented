@@ -37,6 +37,7 @@ content_hash: 3490fd766a77
 
 **Depends on:**
 - [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`hermitianForm_apply`](../../Sigma/Basic.lean/06-sigmaSign_neg-and-5-more.md#frag-ae06c921) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
@@ -71,7 +72,7 @@ lemma torsionValue_eq (n : ℕ) (G : ℂ → ℂ) (u : ℂ) :
   simp only [torsionValue, thetaShift_apply, zero_add, neg_zero, add_zero, map_zero, ← exp_nat_mul,
     ← h_exponent, mul_comm (G u)]
 ```
-<sub>`frag:a1b448d4` · L143–151 · uses [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c), [`hermitianForm_apply`](../../Sigma/Basic.lean/06-sigmaSign_neg-and-5-more.md#frag-ae06c921)</sub>
+<sub>`frag:a1b448d4` · L143–151 · uses [`torsionValue`](05-IsTorsion-and-1-more.md#frag-142fc74c), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`hermitianForm_apply`](../../Sigma/Basic.lean/06-sigmaSign_neg-and-5-more.md#frag-ae06c921)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

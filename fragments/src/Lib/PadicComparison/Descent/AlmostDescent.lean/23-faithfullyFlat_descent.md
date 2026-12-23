@@ -36,13 +36,13 @@ content_hash: 871885847cea
 **Source:** [`src/Lib/PadicComparison/Descent/AlmostDescent.lean` L657–703](../../../../../../src/Lib/PadicComparison/Descent/AlmostDescent.lean#L657-L703) · **File overview:** [AlmostDescent.lean](README.md)
 
 **Depends on:**
+- [`PerfectAlg`, `MaxIdealFlat`](../../../General/Algebra/PerfectAlgebras.lean/03-PerfectAlg-and-3-more.md#frag-3be37a01) · `src/Lib/General/Algebra/PerfectAlgebras.lean`
 - [`H`, `H.push`, `H.map`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`relFreeAbOfHom`](16-relFreeAbOfHom.md#frag-a60fdcda)
 - [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`perfectAlmostCoeff`](18-instance-priority-and-2-more.md#frag-3b6121a8)
 - [`tensorWith`](../TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`one_tmul_eq_zero_of_tensorPush`](17-one_tmul_eq_zero_of_tensorPush.md#frag-c96534dc)
-- [`PerfectAlg`, `MaxIdealFlat`](../../../General/Algebra/PerfectAlgebras.lean/03-PerfectAlg-and-3-more.md#frag-3be37a01) · `src/Lib/General/Algebra/PerfectAlgebras.lean`
 - [`perfectRing_tensor`](../../../General/Algebra/PerfectAlgebras.lean/12-perfectRing_tensor.md#frag-9d52e459) · `src/Lib/General/Algebra/PerfectAlgebras.lean`
 - [`natCast_eq_zero_of_algebra_oFlat`](../../../General/Algebra/PerfectAlgebras.lean/04-natCast_eq_zero_of_algebra_oFlat-and-3-more.md#frag-9bab54d4) · `src/Lib/General/Algebra/PerfectAlgebras.lean`
 - [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -76,7 +76,7 @@ lemma faithfullyFlat_descent [hS : PerfectRing S p] [Algebra S V] (ρ : V →ₐ
     (x : H (relFreeAbOfHom i) (moduleCoeff (perfectAlmostCoeff N ⋙ tensorWith V V)) n) :
     x = 0 := by
 ```
-<sub>`frag:565cf2a5` · L657–664 · uses [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`relFreeAbOfHom`](16-relFreeAbOfHom.md#frag-a60fdcda), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`perfectAlmostCoeff`](18-instance-priority-and-2-more.md#frag-3b6121a8), [`tensorWith`](../TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af)</sub>
+<sub>`frag:565cf2a5` · L657–664 · uses [`PerfectAlg`](../../../General/Algebra/PerfectAlgebras.lean/03-PerfectAlg-and-3-more.md#frag-3be37a01), [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`relFreeAbOfHom`](16-relFreeAbOfHom.md#frag-a60fdcda), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`perfectAlmostCoeff`](18-instance-priority-and-2-more.md#frag-3b6121a8), [`tensorWith`](../TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

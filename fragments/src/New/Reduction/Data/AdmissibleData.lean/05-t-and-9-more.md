@@ -61,6 +61,8 @@ Here $\Delta$ is the gap between weights of consecutive lifts, $a$ the length of
 **Source:** [`src/New/Reduction/Data/AdmissibleData.lean` L220–259](../../../../../../src/New/Reduction/Data/AdmissibleData.lean#L220-L259) · **File overview:** [AdmissibleData.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](03-New.Data.md#frag-19156a9a)
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`, `k`](04-x-and-9-more.md#frag-d9fe85ed)
 - [`placeOfInt`](../FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-df31554b) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
@@ -551,7 +553,7 @@ The number $t$.
 /-- The number `t = 5 r`; consecutive ranks `n j` differ by `t + 1`. -/
 def t : ℕ := 5 * D.r
 ```
-<sub>`frag:167ad2dc` · L220–221</sub>
+<sub>`frag:167ad2dc` · L220–221 · uses [`New.Data`](03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -570,7 +572,7 @@ Half the gap.
 /-- Half the gap, `Δ / 2 = r ^ 8`. -/
 def halfGap : ℕ := D.r ^ 8
 ```
-<sub>`frag:2f96ba25` · L224–225</sub>
+<sub>`frag:2f96ba25` · L224–225 · uses [`New.Data`](03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -589,7 +591,7 @@ The gap.
 /-- The gap `Δ = 2 r ^ 8` between the weights `D.liftWeight j σ` of consecutive lifts. -/
 def gap : ℕ := 2 * D.halfGap
 ```
-<sub>`frag:4baf78e6` · L228–229 · uses [`halfGap`](#frag-2f96ba25)</sub>
+<sub>`frag:4baf78e6` · L228–229 · uses [`halfGap`](#frag-2f96ba25), [`New.Data`](03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -608,7 +610,7 @@ The reduced half gap.
 /-- The number `Δ / 2 - (t + 1) / 2`, where `Δ / 2 = D.halfGap`; note that `t` is odd. -/
 def reducedHalfGap : ℕ := D.halfGap - (D.t + 1) / 2
 ```
-<sub>`frag:9e1a3e5e` · L232–233 · uses [`halfGap`](#frag-2f96ba25), [`t`](#frag-167ad2dc)</sub>
+<sub>`frag:9e1a3e5e` · L232–233 · uses [`halfGap`](#frag-2f96ba25), [`New.Data`](03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`t`](#frag-167ad2dc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -627,7 +629,7 @@ The long order.
 /-- The number `a = x b`, called the long order; the sum `D.primeSum` runs over `1 ≤ ν ≤ a`. -/
 def a : ℕ := D.natX * D.natB
 ```
-<sub>`frag:cede176a` · L236–237</sub>
+<sub>`frag:cede176a` · L236–237 · uses [`New.Data`](03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -646,7 +648,7 @@ The weight off the $b$-places.
 /-- The weight `a / x₁` at the places outside the set `D.bPlaces` of `b`-places. -/
 def offWeight : ℕ := D.a / D.natX₁
 ```
-<sub>`frag:07dedb3b` · L240–241 · uses [`a`](#frag-cede176a)</sub>
+<sub>`frag:07dedb3b` · L240–241 · uses [`a`](#frag-cede176a), [`New.Data`](03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -666,7 +668,7 @@ The place attached to an integer.
 identity place otherwise. -/
 abbrev placeOfInt (j : ℤ) : D.Φ := P.placeOfInt D.towerExp j
 ```
-<sub>`frag:6addbd35` · L244–246 · uses [`Φ`](04-x-and-9-more.md#frag-d9fe85ed), [`placeOfInt`](../FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-df31554b)</sub>
+<sub>`frag:6addbd35` · L244–246 · uses [`Φ`](04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`placeOfInt`](../FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-df31554b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -685,7 +687,7 @@ The ranks $n_j$.
 /-- The ranks `n_j = k + j (t + 1)`. -/
 def n (j : ℕ) : ℕ := D.k + j * (D.t + 1)
 ```
-<sub>`frag:2497c610` · L249–250 · uses [`k`](04-x-and-9-more.md#frag-1491f83a), [`t`](#frag-167ad2dc)</sub>
+<sub>`frag:2497c610` · L249–250 · uses [`k`](04-x-and-9-more.md#frag-1491f83a), [`New.Data`](03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`t`](#frag-167ad2dc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -706,7 +708,7 @@ number of plus signs of the diagonal hermitian space `W_j = New.Data.spaceW` of 
 whose signs are `New.Data.signsW`. -/
 abbrev posRank (j : ℕ) : ℕ := D.k + j - 1
 ```
-<sub>`frag:1ff8cdda` · L253–256 · uses [`k`](04-x-and-9-more.md#frag-1491f83a)</sub>
+<sub>`frag:1ff8cdda` · L253–256 · uses [`k`](04-x-and-9-more.md#frag-1491f83a), [`New.Data`](03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -724,7 +726,7 @@ Primality instance.
 ```lean4
 instance (j : Fin 2) : Fact (D.levelPrime j).Prime := ⟨D.levelPrime_prime j⟩
 ```
-<sub>`frag:8d4dc2f0` · L259–259</sub>
+<sub>`frag:8d4dc2f0` · L259–259 · uses [`New.Data`](03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,6 +41,7 @@ content_hash: 86596e57d72e
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`profileBases`](../MinkowskiTheorems.lean/08-dyadicDiag-and-1-more.md#frag-009a69af) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
 - [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.quotMeasure`](12-Space.quotMeasure.md#frag-9f1a0595)
 - [`Space.exists_isCompact_gram_entry_mem`](19-Space.exists_isCompact_gram_entry_mem.md#frag-3fa32792)
 - [`twoAtInfinity`](../MinkowskiTheorems.lean/06-twoAtInfinity.md#frag-b3d301d0) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
@@ -51,6 +52,7 @@ content_hash: 86596e57d72e
 - [`Space.encard_profileBases_mul_le_lintegral`](22-Space.encard_profileBases_mul_le_lintegral.md#frag-60ceaf91)
 - [`conjTranspose_J`](../../Unitary/GramMatrix.lean/06-isHermitian_J-and-1-more.md#frag-51c50bc2) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
 - [`lintegral_orbitMeasure_lintegral`](../../QuotientMeasure/Basic.lean/14-lintegral_orbitMeasure_lintegral.md#frag-90e570f6) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
+- [`IsCompact.image_of_continuous`](../../../General/Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-243c521d) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
 - [`Space.lintegral_encard_ne_top`](25-Space.lintegral_encard_ne_top.md#frag-83e4e697)
@@ -82,7 +84,7 @@ lemma Space.lintegral_ne_top_of_le_encard_profileBases {N : Set (GL n (𝔸 E))}
     (hf : ∀ g : G E s, ∃ x : n → ℤ, f g ≤ (profileBases N x (V.move g).x).encard * ω x) :
     ∫⁻ g : G E s, f g ∂V.quotMeasure ≠ ∞ := by
 ```
-<sub>`frag:a0466da1` · L654–669 · uses [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`profileBases`](../MinkowskiTheorems.lean/08-dyadicDiag-and-1-more.md#frag-009a69af), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`Space.quotMeasure`](12-Space.quotMeasure.md#frag-9f1a0595)</sub>
+<sub>`frag:a0466da1` · L654–669 · uses [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`profileBases`](../MinkowskiTheorems.lean/08-dyadicDiag-and-1-more.md#frag-009a69af), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.quotMeasure`](12-Space.quotMeasure.md#frag-9f1a0595)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -147,7 +149,7 @@ TODO(agent): one line saying what this block is.
       grw [card_gram]
       simp [mul_assoc, ENNReal.tsum_mul_left]
 ```
-<sub>`frag:e6a76e45` · L671–715 · uses [`Space.exists_isCompact_gram_entry_mem`](19-Space.exists_isCompact_gram_entry_mem.md#frag-3fa32792), [`twoAtInfinity`](../MinkowskiTheorems.lean/06-twoAtInfinity.md#frag-b3d301d0), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`Core.encard_hermitian_le`](14-Core.encard_hermitian_le.md#frag-fc8f0af9), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`profileBases`](../MinkowskiTheorems.lean/08-dyadicDiag-and-1-more.md#frag-009a69af), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`G.adeleMatrix`](../../Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) +6 more</sub>
+<sub>`frag:e6a76e45` · L671–715 · uses [`Space.exists_isCompact_gram_entry_mem`](19-Space.exists_isCompact_gram_entry_mem.md#frag-3fa32792), [`twoAtInfinity`](../MinkowskiTheorems.lean/06-twoAtInfinity.md#frag-b3d301d0), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`Core.encard_hermitian_le`](14-Core.encard_hermitian_le.md#frag-fc8f0af9), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`profileBases`](../MinkowskiTheorems.lean/08-dyadicDiag-and-1-more.md#frag-009a69af), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

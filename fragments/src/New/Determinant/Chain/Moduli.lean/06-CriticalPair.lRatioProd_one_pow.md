@@ -37,6 +37,8 @@ content_hash: b05f773a391d
 
 **Depends on:**
 - [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`lRatioProd`](03-lRatioProd.md#frag-aa5e4413)
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -47,7 +49,8 @@ content_hash: b05f773a391d
 - [`TameChar.pow`](../../../Reduction/Data/LevelAndTwists.lean/22-TameChar.pow.md#frag-a92f2139) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`toAutChar_one_and_toTwist_one_and_Q_one`](../../Twist/FitTwists.lean/02-Twist.toAutChar_one-and-3-more.md#frag-c31547c7) · `src/New/Determinant/Twist/FitTwists.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsRamifiedRatio.apply_one`](15-IsRamifiedRatio.nonneg-and-1-more.md#frag-162634b7)
 <!-- /frag:links -->
 
 <a id="frag-6c0c05eb"></a>
@@ -63,7 +66,7 @@ TODO(agent): one line saying what this block is.
 lemma CriticalPair.lRatioProd_one_pow (p : D.CriticalPair) (n : ℕ) :
     D.lRatioProd p.character p.z ((1 : D.MFoldTwist).pow n) = 1 := by
 ```
-<sub>`frag:6c0c05eb` · L131–133 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`lRatioProd`](03-lRatioProd.md#frag-aa5e4413), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9)</sub>
+<sub>`frag:6c0c05eb` · L131–133 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`lRatioProd`](03-lRatioProd.md#frag-aa5e4413), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +93,7 @@ TODO(agent): one line saying what this block is.
       using (p.lowerPoint z).ratio_ne_zero ((1 : D.MFoldTwist).pow n) 1
   simp [TameChar.pow, toAutChar_one_and_toTwist_one_and_Q_one, h_ne]
 ```
-<sub>`frag:2ca30fb0` · L135–141 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`CriticalPair.ratio`](../../Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-ed86623c), [`CriticalPair.lowerPoint`](../../../OneLift/HeckeValues/TwistedRatio.lean/18-CriticalPair.lowerPoint.md#frag-30c349aa), [`TameChar.pow`](../../../Reduction/Data/LevelAndTwists.lean/22-TameChar.pow.md#frag-a92f2139), [`toAutChar_one_and_toTwist_one_and_Q_one`](../../Twist/FitTwists.lean/02-Twist.toAutChar_one-and-3-more.md#frag-c31547c7), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9)</sub>
+<sub>`frag:2ca30fb0` · L135–141 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`CriticalPair.ratio`](../../Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-ed86623c), [`CriticalPair.lowerPoint`](../../../OneLift/HeckeValues/TwistedRatio.lean/18-CriticalPair.lowerPoint.md#frag-30c349aa), [`TameChar.pow`](../../../Reduction/Data/LevelAndTwists.lean/22-TameChar.pow.md#frag-a92f2139) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

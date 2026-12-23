@@ -39,9 +39,13 @@ content_hash: 7291906e2aa3
 **Depends on:**
 - [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4)
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Shape.k`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`formConst`](08-formConst.md#frag-88fe4abc)
 - [`Shape.scaledVolumeRatio`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8) · `src/New/Spanning/Bessel/Basic.lean`
+- [`IsHead`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-fcbad233) · `src/New/Spanning/Frames/Lengths.lean`
+- [`Gauge.weightedSquareProduct`](../Densities.lean/03-Gauge.weightedSquareProduct.md#frag-023135c5) · `src/New/Spanning/Frames/Densities.lean`
 - [`mul_pow_four_le_s`, `volumeExponent_eq`, `isCut_complexData`](09-isCut_complexData-and-7-more.md#frag-a8d6d550)
 - [`dyadicShell`](05-dyadicShell.md#frag-205bf484)
 - [`exists_mem_dyadicShell`](06-exists_mem_dyadicShell.md#frag-c07d57fe)
@@ -54,6 +58,7 @@ content_hash: 7291906e2aa3
 - [`blockRank`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-f156b292) · `src/New/Spanning/Frames/Levels.lean`
 - [`RealPlaceSizes.gauge`](../RealPlaceGauge.lean/44-RealPlaceSizes.gauge.md#frag-05586070) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`volU`](../../../../Lib/DiscreteSeries/Haar/CayleyChart.lean/18-cayleyDensity-and-4-more.md#frag-19d58a2e) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
+- [`Gauge.lintegral_le_of_shells`](../Shells.lean/09-Gauge.lintegral_le_of_shells.md#frag-dec39db7) · `src/New/Spanning/Frames/Shells.lean`
 
 **Used by:**
 - [`formConst_mul_setLIntegral_compl_positionBall_le`](21-formConst_mul_setLIntegral_compl_positionBall_le.md#frag-5a4f2df4)
@@ -89,7 +94,7 @@ lemma formConst_mul_lintegral_le [Nonempty I]
       .ofReal (𝔰.scaledVolumeRatio * L ^ (10 ^ 9 * 𝔰.n ^ 4) * ρ ^ (24 * 𝔰.k) *
         t ^ (10 ^ 8 * 𝔰.n ^ 4) / t ^ s) := by
 ```
-<sub>`frag:d17d93eb` · L504–521 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`formConst`](08-formConst.md#frag-88fe4abc), [`Shape.scaledVolumeRatio`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8)</sub>
+<sub>`frag:d17d93eb` · L504–521 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`formConst`](08-formConst.md#frag-88fe4abc), [`Shape.scaledVolumeRatio`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -159,7 +164,7 @@ TODO(agent): one line saying what this block is.
       have n_le : 𝔰.n ≤ 𝔰.n ^ 4 := Nat.le_self_pow four_ne_zero 𝔰.n
       lia
 ```
-<sub>`frag:c766e231` · L523–572 · uses [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`mul_pow_four_le_s`](09-isCut_complexData-and-7-more.md#frag-a8d6d550), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`dyadicShell`](05-dyadicShell.md#frag-205bf484), [`exists_mem_dyadicShell`](06-exists_mem_dyadicShell.md#frag-c07d57fe), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`volumeExponent_eq`](09-isCut_complexData-and-7-more.md#frag-56dfaf93), [`isShell_dyadicShell`](19-isShell_dyadicShell.md#frag-bf5417e1) +10 more</sub>
+<sub>`frag:c766e231` · L523–572 · uses [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`mul_pow_four_le_s`](09-isCut_complexData-and-7-more.md#frag-a8d6d550), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`dyadicShell`](05-dyadicShell.md#frag-205bf484), [`exists_mem_dyadicShell`](06-exists_mem_dyadicShell.md#frag-c07d57fe), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`volumeExponent_eq`](09-isCut_complexData-and-7-more.md#frag-56dfaf93) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

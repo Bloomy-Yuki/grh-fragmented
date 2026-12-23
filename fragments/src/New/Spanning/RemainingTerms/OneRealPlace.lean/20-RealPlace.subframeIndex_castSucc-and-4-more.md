@@ -42,6 +42,7 @@ content_hash: b6d5a5657b58
 
 **Depends on:**
 - [`RealPlace.subframeIndex`](19-RealPlace.subframeIndex.md#frag-076b2876)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
@@ -64,7 +65,7 @@ lemma RealPlace.subframeIndex_castSucc (l : Fin i) :
     subframeIndex hi l.castSucc = (castLE hi l).castSucc :=
   lastCases_castSucc l
 ```
-<sub>`frag:e9b2dfc3` · L365–368 · uses [`RealPlace.subframeIndex`](19-RealPlace.subframeIndex.md#frag-076b2876)</sub>
+<sub>`frag:e9b2dfc3` · L365–368 · uses [`RealPlace.subframeIndex`](19-RealPlace.subframeIndex.md#frag-076b2876), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +87,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma RealPlace.subframeIndex_last : subframeIndex hi (last i) = 𝔰.top := lastCases_last
 ```
-<sub>`frag:24248344` · L371–372 · uses [`RealPlace.subframeIndex`](19-RealPlace.subframeIndex.md#frag-076b2876), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb)</sub>
+<sub>`frag:24248344` · L371–372 · uses [`RealPlace.subframeIndex`](19-RealPlace.subframeIndex.md#frag-076b2876), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +110,7 @@ lemma RealPlace.subframeIndex_injective : (subframeIndex hi).Injective := by
   intro l l' h
   cases l using lastCases <;> cases l' using lastCases <;> simp_all [Fin.ext_iff] <;> lia
 ```
-<sub>`frag:9e7d4e6d` · L375–377 · uses [`RealPlace.subframeIndex`](19-RealPlace.subframeIndex.md#frag-076b2876)</sub>
+<sub>`frag:9e7d4e6d` · L375–377 · uses [`RealPlace.subframeIndex`](19-RealPlace.subframeIndex.md#frag-076b2876), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -132,7 +133,7 @@ TODO(agent): one line saying what this block is.
 lemma RealPlace.subframeIndex_self (b : Fin (𝔰.ϱ + 1)) : subframeIndex le_rfl b = b := by
   cases b using lastCases <;> simp
 ```
-<sub>`frag:bbc9712b` · L380–382 · uses [`RealPlace.subframeIndex`](19-RealPlace.subframeIndex.md#frag-076b2876)</sub>
+<sub>`frag:bbc9712b` · L380–382 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`RealPlace.subframeIndex`](19-RealPlace.subframeIndex.md#frag-076b2876)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -158,7 +159,7 @@ lemma RealPlace.le_and_ne_top_of_notMem_range {b : Fin (𝔰.ϱ + 1)}
   ⟨not_lt.1 fun h ↦ hb ⟨castSucc ⟨b, h⟩, subframeIndex_castSucc hi _⟩,
     fun h ↦ hb ⟨last i, (subframeIndex_last hi).trans h.symm⟩⟩
 ```
-<sub>`frag:3780cad7` · L385–390 · uses [`RealPlace.subframeIndex`](19-RealPlace.subframeIndex.md#frag-076b2876), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`RealPlace.subframeIndex_castSucc`](#frag-e9b2dfc3), [`RealPlace.subframeIndex_last`](#frag-24248344)</sub>
+<sub>`frag:3780cad7` · L385–390 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`RealPlace.subframeIndex`](19-RealPlace.subframeIndex.md#frag-076b2876), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`RealPlace.subframeIndex_castSucc`](#frag-e9b2dfc3), [`RealPlace.subframeIndex_last`](#frag-24248344)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

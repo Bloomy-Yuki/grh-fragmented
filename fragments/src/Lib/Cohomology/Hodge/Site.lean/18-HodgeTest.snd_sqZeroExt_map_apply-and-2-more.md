@@ -39,8 +39,8 @@ content_hash: 59f15a23a8e8
 **Source:** [`src/Lib/Cohomology/Hodge/Site.lean` L255–264](../../../../../../src/Lib/Cohomology/Hodge/Site.lean#L255-L264) · **File overview:** [Site.lean](README.md)
 
 **Depends on:**
-- [`HodgeTest.sqZeroExt`](10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f)
 - [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`HodgeTest.sqZeroExt`](10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f)
 - [`HodgeTest.baseProj`](16-HodgeTest.baseProj.md#frag-e44eb019)
 
 **Used by:**
@@ -59,7 +59,7 @@ TODO(agent): one line saying what this block is.
 private lemma HodgeTest.snd_sqZeroExt_map_apply (f : P ⟶ Q) (x : sqZeroExt.obj P) :
     (sqZeroExt.map f x).snd = f.2 x.snd := rfl
 ```
-<sub>`frag:abe610d1` · L255–256 · uses [`HodgeTest.sqZeroExt`](10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f)</sub>
+<sub>`frag:abe610d1` · L255–256 · uses [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`HodgeTest.sqZeroExt`](10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +103,7 @@ TODO(agent): one line saying what this block is.
 private lemma HodgeTest.sqZeroExt_map_comp_baseProj (f : P ⟶ Q) :
     sqZeroExt.map f ≫ Q.baseProj = P.baseProj ≫ f.1 := rfl
 ```
-<sub>`frag:fc193827` · L263–264 · uses [`HodgeTest.sqZeroExt`](10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`HodgeTest.baseProj`](16-HodgeTest.baseProj.md#frag-e44eb019)</sub>
+<sub>`frag:fc193827` · L263–264 · uses [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`HodgeTest.sqZeroExt`](10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`HodgeTest.baseProj`](16-HodgeTest.baseProj.md#frag-e44eb019)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

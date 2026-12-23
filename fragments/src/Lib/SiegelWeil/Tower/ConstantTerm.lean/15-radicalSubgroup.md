@@ -38,6 +38,10 @@ content_hash: cf954ac32102
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`radicalPoint`](10-RadicalCoord-and-2-more.md#frag-0459ca82)
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`radicalElement_inv`](../../../Weil/MixedModel/IsotropicSplitting.lean/41-radicalElement_inv.md#frag-c0ba7f12) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`radicalElement_mul`](../../../Weil/MixedModel/IsotropicSplitting.lean/40-radicalElement_mul.md#frag-d77c6334) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`radicalPoint_hermitianPart`](12-radicalPoint_hermitianPart.md#frag-21d2103b)
 
 **Used by:**
@@ -67,7 +71,7 @@ def radicalSubgroup : Subgroup (G E t') :=
     rw [radicalPoint, radicalPoint, radicalElement_inv, radicalElement_mul]
     exact ⟨_, radicalPoint_hermitianPart X _ _⟩
 ```
-<sub>`frag:78d0b786` · L298–304 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`radicalPoint`](10-RadicalCoord-and-2-more.md#frag-0459ca82), [`radicalPoint_hermitianPart`](12-radicalPoint_hermitianPart.md#frag-21d2103b)</sub>
+<sub>`frag:78d0b786` · L298–304 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`radicalPoint`](10-RadicalCoord-and-2-more.md#frag-0459ca82), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`radicalElement_inv`](../../../Weil/MixedModel/IsotropicSplitting.lean/41-radicalElement_inv.md#frag-c0ba7f12), [`radicalElement_mul`](../../../Weil/MixedModel/IsotropicSplitting.lean/40-radicalElement_mul.md#frag-d77c6334), [`radicalPoint_hermitianPart`](12-radicalPoint_hermitianPart.md#frag-21d2103b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

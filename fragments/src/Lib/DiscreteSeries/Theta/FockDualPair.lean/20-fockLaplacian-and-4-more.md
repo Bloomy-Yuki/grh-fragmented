@@ -43,6 +43,8 @@ content_hash: 8f3c2b8e3445
 **Depends on:**
 - [`varSign`, `indexSign`, `centredParam`](10-varSign-and-4-more.md#frag-77e4231c)
 - [`glOp`](../../../Weil/Fock/Basic.lean/05-raiseOp-and-4-more.md#frag-0c813813) · `src/Lib/Weil/Fock/Basic.lean`
+- [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7)
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720)
 
 **Used by:**
@@ -147,7 +149,7 @@ abbrev IsMatchedPair (r : R) (c : C) : Prop :=
   T.centredParam l r = -T.swap.centredParam l' c ∧
     |(Fintype.card R - Fintype.card C : ℤ)| < T.varSign (r, c) * T.centredParam l r
 ```
-<sub>`frag:dd318c61` · L357–363 · uses [`centredParam`](10-varSign-and-4-more.md#frag-5de7a723), [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`varSign`](10-varSign-and-4-more.md#frag-77e4231c)</sub>
+<sub>`frag:dd318c61` · L357–363 · uses [`centredParam`](10-varSign-and-4-more.md#frag-5de7a723), [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`varSign`](10-varSign-and-4-more.md#frag-77e4231c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -171,7 +173,7 @@ variables of one column `c` from rows of opposite signs. -/
 def IsTermwiseHarmonic : Prop :=
   ∀ (a b : R) (c : C), ε a ≠ ε b → pderiv (T.varEquiv (a, c)) (pderiv (T.varEquiv (b, c)) Φ) = 0
 ```
-<sub>`frag:076d19cd` · L366–369</sub>
+<sub>`frag:076d19cd` · L366–369 · uses [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -194,7 +196,7 @@ TODO(agent): one line saying what this block is.
 over the columns `c` where the variable `(a, c)` has sign `-1` is zero. -/
 def IsLaplaceHarmonic : Prop := ∀ a b : R, ε a ≠ ε b → T.fockLaplacian a b Φ = 0
 ```
-<sub>`frag:d04c8a00` · L372–374 · uses [`fockLaplacian`](#frag-328b6dd1)</sub>
+<sub>`frag:d04c8a00` · L372–374 · uses [`fockLaplacian`](#frag-328b6dd1), [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

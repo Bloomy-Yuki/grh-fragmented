@@ -39,6 +39,8 @@ content_hash: 0603dfae7068
 **Depends on:**
 - [`IsCutBessel`](../RealShells.lean/02-IsCutBessel.md#frag-1f93f1a4) · `src/New/Spanning/Frames/RealShells.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`quotientPairing`](09-quotientPairing.md#frag-d6cc9f20)
 - [`Shape.scaledVolumeRatio`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8) · `src/New/Spanning/Bessel/Basic.lean`
 - [`Shape.r`, `Shape.BesselIndex`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -86,7 +88,7 @@ lemma IsCutBessel.norm_floorForm_zero_le (hF : IsCutBessel F rep ρ s b W f) {de
     (h_degree : 4000 * 𝔰.n ≤ f) (p q : ℕ → ℂˣ) :
     ‖hF.formConst * hF.complexData.floorForm 0 p q F 1‖ ≤ (1 + b⁻¹ ^ 10) / deg := by
 ```
-<sub>`frag:e6a90638` · L617–631 · uses [`IsCutBessel`](../RealShells.lean/02-IsCutBessel.md#frag-1f93f1a4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`quotientPairing`](09-quotientPairing.md#frag-d6cc9f20), [`Shape.scaledVolumeRatio`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`formConst`](../RealShells.lean/08-formConst.md#frag-88fe4abc)</sub>
+<sub>`frag:e6a90638` · L617–631 · uses [`IsCutBessel`](../RealShells.lean/02-IsCutBessel.md#frag-1f93f1a4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`quotientPairing`](09-quotientPairing.md#frag-d6cc9f20), [`Shape.scaledVolumeRatio`](../../Bessel/Basic.lean/50-Shape.scaledVolumeRatio-and-1-more.md#frag-a656f6d8), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -153,7 +155,7 @@ TODO(agent): one line saying what this block is.
       grw [← ofReal_add (by positivity) (by positivity), ← add_div,
         one_add_inv_pow_twelve_sq_add_le hb]
 ```
-<sub>`frag:1e88ceaa` · L633–679 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`positionBall`](../RealShells.lean/03-positionBall.md#frag-43c1b119), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`formConst`](../RealShells.lean/08-formConst.md#frag-88fe4abc), [`quotientPairing`](09-quotientPairing.md#frag-d6cc9f20), [`IsCutBessel.formIntegrandL1Norm_zero_eq`](13-IsCutBessel.formIntegrandL1Norm_zero_eq.md#frag-2fe7897e), [`IsCutBessel.setLIntegral_quotientPairing_sq_le`](18-IsCutBessel.setLIntegral_quotientPairing_sq_le.md#frag-8b1443cf) +10 more</sub>
+<sub>`frag:1e88ceaa` · L633–679 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`positionBall`](../RealShells.lean/03-positionBall.md#frag-43c1b119), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`formConst`](../RealShells.lean/08-formConst.md#frag-88fe4abc), [`quotientPairing`](09-quotientPairing.md#frag-d6cc9f20), [`IsCutBessel.formIntegrandL1Norm_zero_eq`](13-IsCutBessel.formIntegrandL1Norm_zero_eq.md#frag-2fe7897e) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

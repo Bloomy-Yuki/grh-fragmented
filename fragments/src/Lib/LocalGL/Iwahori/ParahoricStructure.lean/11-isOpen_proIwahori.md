@@ -37,6 +37,7 @@ content_hash: 88343467b1fa
 
 **Depends on:**
 - [`residuePreimage`](07-residuePreimage.md#frag-af9025e6)
+- [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2) · `src/Lib/General/Topology.lean`
 
 **Used by:**
 - [`isMatchingPairAbove_proIwahori`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/20-isMatchingPairAbove_proIwahori.md#frag-bda5e7ef) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
@@ -60,7 +61,7 @@ content_hash: 88343467b1fa
 omit [CompactSpace 𝒪[F]] in
 lemma isOpen_proIwahori : (proIwahori : Subgroup (GL n F)).IsOpen := (residuePreimage ..).isOpen
 ```
-<sub>`frag:835c013c` · L193–194 · uses [`residuePreimage`](07-residuePreimage.md#frag-af9025e6)</sub>
+<sub>`frag:835c013c` · L193–194 · uses [`residuePreimage`](07-residuePreimage.md#frag-af9025e6), [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

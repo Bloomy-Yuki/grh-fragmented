@@ -37,12 +37,14 @@ content_hash: bafa96c6c2b8
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`gridSpace`](../PathData.lean/09-gridSpace.md#frag-0b41185d) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`ϱ`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`m_eq_two_mul_varrho_add_two`](../../../UpperBound/Objects/Columns.lean/47-m_eq_two_mul_varrho_add_two.md#frag-52959a74) · `src/New/UpperBound/Objects/Columns.lean`
 - [`isStd_spaceY_last`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c1ad65fa) · `src/New/UpperBound/Objects/Rows.lean`
 - [`isStd_signedSpace`](../../../../Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/02-isStd_signedSpace.md#frag-1c02835a) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
 - [`gridSigns_eq_one`](../../../UpperBound/Objects/Parameters.lean/19-gridSigns_eq_one.md#frag-47ead65f) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`Space.IsStd`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0) · `src/Lib/Weil/Construction/ThetaJets.lean`
 
 **Used by:**
 - [`exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain`](36-exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain.md#frag-25f1e4a0)
@@ -69,7 +71,7 @@ instance isStd_gridSpace_last {D : Data P} {z : Bool} {i : ℕ} :
     · rw [hm]; exact isStd_signedSpace (D.gridSigns_eq_one hm.le)
   · rw [hm]; cases z <;> exact isStd_signedSpace (D.gridSigns_eq_one hm.le)
 ```
-<sub>`frag:8ff72a6d` · L572–582 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`gridSpace`](../PathData.lean/09-gridSpace.md#frag-0b41185d), [`ϱ`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`m_eq_two_mul_varrho_add_two`](../../../UpperBound/Objects/Columns.lean/47-m_eq_two_mul_varrho_add_two.md#frag-52959a74), [`isStd_spaceY_last`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c1ad65fa), [`isStd_signedSpace`](../../../../Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/02-isStd_signedSpace.md#frag-1c02835a), [`gridSigns_eq_one`](../../../UpperBound/Objects/Parameters.lean/19-gridSigns_eq_one.md#frag-47ead65f)</sub>
+<sub>`frag:8ff72a6d` · L572–582 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridSpace`](../PathData.lean/09-gridSpace.md#frag-0b41185d), [`ϱ`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`m_eq_two_mul_varrho_add_two`](../../../UpperBound/Objects/Columns.lean/47-m_eq_two_mul_varrho_add_two.md#frag-52959a74), [`isStd_spaceY_last`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c1ad65fa), [`isStd_signedSpace`](../../../../Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/02-isStd_signedSpace.md#frag-1c02835a), [`gridSigns_eq_one`](../../../UpperBound/Objects/Parameters.lean/19-gridSigns_eq_one.md#frag-47ead65f) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: e1ab2cc24f3d
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ResidueGL`, `BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`besselTranslate`](06-besselTranslate.md#frag-be111de8)
 - [`exists_besselS_mem_termsOver`](../BesselLevelStructure.lean/49-exists_besselS_mem_termsOver.md#frag-65a7541e) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
@@ -70,7 +72,7 @@ lemma besselTranslate_mul [HasPrimitiveRoot5040 E] {s t : S.ResidueGL}
     (hs : s ∈ S.reducedImage besselS) (ht : t ∈ S.reducedImage besselS) :
     S.besselTranslate (s * t) = S.besselTranslate s * S.besselTranslate t := by
 ```
-<sub>`frag:5f40d060` · L215–221 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`besselTranslate`](06-besselTranslate.md#frag-be111de8)</sub>
+<sub>`frag:5f40d060` · L215–221 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`besselTranslate`](06-besselTranslate.md#frag-be111de8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +108,7 @@ TODO(agent): one line saying what this block is.
     mul_sum, mul_assoc]
   exact sum_comm
 ```
-<sub>`frag:b4e60e4b` · L223–238 · uses [`exists_besselS_mem_termsOver`](../BesselLevelStructure.lean/49-exists_besselS_mem_termsOver.md#frag-65a7541e), [`exists_unitary_besselFn_mul`](../SquareExpansion.lean/28-exists_unitary_besselFn_mul.md#frag-45047f8a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselFn`](../Setup.lean/17-besselFn-and-3-more.md#frag-74a11c68), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`besselTranslate`](06-besselTranslate.md#frag-be111de8), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`besselTranslate_apply`](08-besselTranslate_apply.md#frag-d47d9670) +1 more</sub>
+<sub>`frag:b4e60e4b` · L223–238 · uses [`exists_besselS_mem_termsOver`](../BesselLevelStructure.lean/49-exists_besselS_mem_termsOver.md#frag-65a7541e), [`exists_unitary_besselFn_mul`](../SquareExpansion.lean/28-exists_unitary_besselFn_mul.md#frag-45047f8a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`besselFn`](../Setup.lean/17-besselFn-and-3-more.md#frag-74a11c68), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`besselTranslate`](06-besselTranslate.md#frag-be111de8) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

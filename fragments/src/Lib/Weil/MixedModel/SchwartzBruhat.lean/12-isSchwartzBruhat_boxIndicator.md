@@ -37,6 +37,7 @@ content_hash: 954f41d9979d
 
 **Depends on:**
 - [`IsSchwartzBruhat`](03-IsSchwartzBruhat.md#frag-6331077d)
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`boxIndicator`, `integralBox`](02-integralBox-and-1-more.md#frag-90153bda)
 - [`idem_mul_self`](../../../Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isOpen_integralBox`](05-boxIndicator_apply-and-2-more.md#frag-5de58e6f)
@@ -68,7 +69,7 @@ instance isSchwartzBruhat_boxIndicator : IsSchwartzBruhat S (boxIndicator n S) w
   -- Where the box function is not zero, the part at `S` lies in the lattice.
   compact_support := ⟨stdLattice E n, isCompact_stdLattice, by simp [integralBox]⟩
 ```
-<sub>`frag:1ebe1078` · L192–200 · uses [`IsSchwartzBruhat`](03-IsSchwartzBruhat.md#frag-6331077d), [`boxIndicator`](02-integralBox-and-1-more.md#frag-90153bda), [`integralBox`](02-integralBox-and-1-more.md#frag-657d618a), [`idem_mul_self`](../../../Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5), [`isOpen_integralBox`](05-boxIndicator_apply-and-2-more.md#frag-5de58e6f), [`_root_.New.stdLattice`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`isCompact_stdLattice`](../../Construction/FiniteMultiplier.lean/14-isOpen_stdLattice-and-2-more.md#frag-12081fa0)</sub>
+<sub>`frag:1ebe1078` · L192–200 · uses [`IsSchwartzBruhat`](03-IsSchwartzBruhat.md#frag-6331077d), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`boxIndicator`](02-integralBox-and-1-more.md#frag-90153bda), [`integralBox`](02-integralBox-and-1-more.md#frag-657d618a), [`idem_mul_self`](../../../Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5), [`isOpen_integralBox`](05-boxIndicator_apply-and-2-more.md#frag-5de58e6f), [`_root_.New.stdLattice`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`isCompact_stdLattice`](../../Construction/FiniteMultiplier.lean/14-isOpen_stdLattice-and-2-more.md#frag-12081fa0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

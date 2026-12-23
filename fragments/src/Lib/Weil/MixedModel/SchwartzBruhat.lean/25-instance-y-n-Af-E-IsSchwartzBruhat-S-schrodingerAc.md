@@ -36,7 +36,7 @@ content_hash: 0179281d5504
 **Source:** [`src/Lib/Weil/MixedModel/SchwartzBruhat.lean` L551–568](../../../../../../src/Lib/Weil/MixedModel/SchwartzBruhat.lean#L551-L568) · **File overview:** [SchwartzBruhat.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsSchwartzBruhat`](03-IsSchwartzBruhat.md#frag-6331077d)
 - [`schrodingerAct`](08-schrodingerAct.md#frag-9dc428d1)
 - [`comp_add`](14-comp_add-and-1-more.md#frag-ca6a77ba)
@@ -76,7 +76,7 @@ instance (y : n → 𝔸f E) : IsSchwartzBruhat S (schrodingerAct S y Ψ) := by
     obtain ⟨C, hC, h_supp⟩ := h_add.compact_support
     exact ⟨C, hC, fun x hx ↦ h_supp x (right_ne_zero_of_mul hx)⟩
 ```
-<sub>`frag:03a7ac8e` · L551–568 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsSchwartzBruhat`](03-IsSchwartzBruhat.md#frag-6331077d), [`schrodingerAct`](08-schrodingerAct.md#frag-9dc428d1), [`comp_add`](14-comp_add-and-1-more.md#frag-ca6a77ba), [`isLocallyConstant_selfDualAddChar`](11-integralBox_compl_inter-and-1-more.md#frag-08f0a755), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`idem_mul_self`](../../../Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5), [`schrodingerAct_apply`](09-schrodingerAct_apply.md#frag-69e012ee)</sub>
+<sub>`frag:03a7ac8e` · L551–568 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsSchwartzBruhat`](03-IsSchwartzBruhat.md#frag-6331077d), [`schrodingerAct`](08-schrodingerAct.md#frag-9dc428d1), [`comp_add`](14-comp_add-and-1-more.md#frag-ca6a77ba), [`isLocallyConstant_selfDualAddChar`](11-integralBox_compl_inter-and-1-more.md#frag-08f0a755), [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`idem_mul_self`](../../../Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

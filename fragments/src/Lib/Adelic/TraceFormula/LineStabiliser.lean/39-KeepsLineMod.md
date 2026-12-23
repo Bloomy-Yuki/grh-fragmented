@@ -37,6 +37,7 @@ content_hash: 0c4ee96e0614
 
 **Depends on:**
 - [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`KeepsLine`](../LineCount.lean/14-KeepsLine.md#frag-a2fd4bb7) · `src/Lib/Adelic/TraceFormula/LineCount.lean`
 - [`residueOrZero`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 
@@ -68,7 +69,7 @@ structure KeepsLineMod (i : n) (g : GL n (LocField w)) : Prop where
   /-- The reduction has the block shape `(∗ ∗; 0 g')` with `g'` invertible. -/
   keepsLine : KeepsLine i (g.1.map residueOrZero)
 ```
-<sub>`frag:3b08a411` · L836–846 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`KeepsLine`](../LineCount.lean/14-KeepsLine.md#frag-a2fd4bb7), [`residueOrZero`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0)</sub>
+<sub>`frag:3b08a411` · L836–846 · uses [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`KeepsLine`](../LineCount.lean/14-KeepsLine.md#frag-a2fd4bb7), [`residueOrZero`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

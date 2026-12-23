@@ -39,6 +39,8 @@ $$\sum_{\tau\in\Phi_a}s_{\rm fin}(a,\tau)=a\cdot\text{(remainders)}+a\cdot\text{
 
 **Depends on:**
 - [`aPlaces`, `primeSum`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`a`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`primeRemainder`, `logDerivMean`](../Zeros/PrimeError.lean/02-lambdaKResidueClass-and-3-more.md#frag-815c7f21) · `src/New/Reduction/Zeros/PrimeError.lean`
 - [`x`, `x₁`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -69,7 +71,7 @@ lemma sum_aPlaces_primeSum :
         D.a * (#D.aPlaces * (D.logX₁ + (logDerivMean P.d 1 1).re) +
           #D.bPlaces * ((D.logX - D.logX₁) / P.q₀.totient)) := by
 ```
-<sub>`frag:4b2396ce` · L146–154 · uses [`aPlaces`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`primeSum`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-0ff7f584), [`a`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`primeRemainder`](../Zeros/PrimeError.lean/02-lambdaKResidueClass-and-3-more.md#frag-815c7f21), [`x`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`x₁`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`logDerivMean`](../Zeros/PrimeError.lean/02-lambdaKResidueClass-and-3-more.md#frag-95a60dd3)</sub>
+<sub>`frag:4b2396ce` · L146–154 · uses [`aPlaces`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`primeSum`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-0ff7f584), [`a`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`primeRemainder`](../Zeros/PrimeError.lean/02-lambdaKResidueClass-and-3-more.md#frag-815c7f21), [`x`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`x₁`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +98,7 @@ Proof by exchanging the sums.
     log_exp D.logX, log_exp D.logX₁, Nat.totient_one, Nat.cast_one]
   ring
 ```
-<sub>`frag:35512966` · L156–163 · uses [`primeSum`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-0ff7f584), [`sum_aPlaces_lambdaKResidueClass_mul_posPart`](08-sum_aPlaces_lambdaKResidueClass_mul_posPart.md#frag-43c07623), [`sum_lambdaKResidueClass_mul_posPart`](03-sum_lambdaKResidueClass_mul_posPart.md#frag-5cae10cd), [`a`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`le_of_hasLogBound`](../Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd)</sub>
+<sub>`frag:35512966` · L156–163 · uses [`primeSum`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-0ff7f584), [`sum_aPlaces_lambdaKResidueClass_mul_posPart`](08-sum_aPlaces_lambdaKResidueClass_mul_posPart.md#frag-43c07623), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`sum_lambdaKResidueClass_mul_posPart`](03-sum_lambdaKResidueClass_mul_posPart.md#frag-5cae10cd), [`a`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`le_of_hasLogBound`](../Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

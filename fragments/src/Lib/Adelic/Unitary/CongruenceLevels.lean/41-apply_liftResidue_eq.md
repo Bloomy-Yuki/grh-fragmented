@@ -37,10 +37,12 @@ content_hash: f947b56f4a3a
 
 **Depends on:**
 - [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`Gf`](../Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levelOf`, `stdLevel.reduceFamily`](18-IsConjApart-and-2-more.md#frag-84196329)
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelOf.reduction`](20-levelOf.reduction.md#frag-8de71884)
 - [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelSpace_levelOf_apply`](38-levelSpace_levelOf_apply.md#frag-9c95639b)
 
 **Used by:**
@@ -69,7 +71,7 @@ lemma apply_liftResidue_eq (v : levelSpace π (levelOf w H) (χ.comp (levelOf.re
     simpa using levelSpace_levelOf_apply v.2 (k⁻¹ * liftResidue s) 1 (by simp [hk])
   simpa using congr_arg (π k.val) h_fix
 ```
-<sub>`frag:ac3c582e` · L576–584 · uses [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`levelOf`](18-IsConjApart-and-2-more.md#frag-84196329), [`levelOf.reduction`](20-levelOf.reduction.md#frag-8de71884), [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`stdLevel.reduceFamily`](18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`levelSpace_levelOf_apply`](38-levelSpace_levelOf_apply.md#frag-9c95639b)</sub>
+<sub>`frag:ac3c582e` · L576–584 · uses [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`Gf`](../Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`levelOf`](18-IsConjApart-and-2-more.md#frag-84196329), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`levelOf.reduction`](20-levelOf.reduction.md#frag-8de71884), [`stdLevel`](../Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`stdLevel.reduceFamily`](18-IsConjApart-and-2-more.md#frag-8e17e3c1) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

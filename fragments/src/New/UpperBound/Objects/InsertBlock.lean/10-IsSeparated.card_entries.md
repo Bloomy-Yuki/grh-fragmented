@@ -38,6 +38,7 @@ content_hash: 103996029ab7
 
 **Depends on:**
 - [`IsSeparated`](04-IsSeparated.md#frag-367a3af9)
+- [`CentreSystem`](02-CentreSystem.md#frag-9f0f3b5f)
 - [`entries`, `rank`, `block`](03-block-and-6-more.md#frag-4fdc01e9)
 - [`entries_insert`, `rank_insert`](06-IsSeparated.subset-and-2-more.md#frag-07a82c54)
 - [`IsSeparated.disjoint_entries_block`](09-IsSeparated.disjoint_entries_block.md#frag-5eca5397)
@@ -67,7 +68,7 @@ lemma IsSeparated.card_entries (hX : X.IsSeparated h) (hB : B ⊆ X.centres) :
     rw [entries_insert, card_union_of_disjoint (hX.disjoint_entries_block hB hc hcB), ih hB,
       rank_insert hcB, block, card_centredBlock]
 ```
-<sub>`frag:b2dec08f` · L177–186 · uses [`IsSeparated`](04-IsSeparated.md#frag-367a3af9), [`entries`](03-block-and-6-more.md#frag-4fdc01e9), [`rank`](03-block-and-6-more.md#frag-f331cfa5), [`entries_insert`](06-IsSeparated.subset-and-2-more.md#frag-07a82c54), [`IsSeparated.disjoint_entries_block`](09-IsSeparated.disjoint_entries_block.md#frag-5eca5397), [`rank_insert`](06-IsSeparated.subset-and-2-more.md#frag-91b94341), [`block`](03-block-and-6-more.md#frag-cb428f69), [`card_centredBlock`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/04-mem_doubledBlock-and-3-more.md#frag-f975ae52)</sub>
+<sub>`frag:b2dec08f` · L177–186 · uses [`IsSeparated`](04-IsSeparated.md#frag-367a3af9), [`CentreSystem`](02-CentreSystem.md#frag-9f0f3b5f), [`entries`](03-block-and-6-more.md#frag-4fdc01e9), [`rank`](03-block-and-6-more.md#frag-f331cfa5), [`entries_insert`](06-IsSeparated.subset-and-2-more.md#frag-07a82c54), [`IsSeparated.disjoint_entries_block`](09-IsSeparated.disjoint_entries_block.md#frag-5eca5397), [`rank_insert`](06-IsSeparated.subset-and-2-more.md#frag-91b94341), [`block`](03-block-and-6-more.md#frag-cb428f69) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

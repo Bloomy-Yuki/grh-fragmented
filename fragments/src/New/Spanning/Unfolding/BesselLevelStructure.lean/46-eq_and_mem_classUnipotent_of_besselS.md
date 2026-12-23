@@ -42,6 +42,7 @@ content_hash: fd68b0a84979
 - [`translateByClassReps`, `classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`principalLevel`](../Setup.lean/04-reduction-and-4-more.md#frag-4cb72b7b) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`exists_besselU_mul_toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/05-exists_besselU_mul_toBesselH.md#frag-8887ec03) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`isUnit_natCast_N`](02-map_splitGram_latticeMiddle-and-2-more.md#frag-ce80191e)
@@ -50,6 +51,7 @@ content_hash: fd68b0a84979
 - [`ratToFin_toBesselH`](08-ratToFin_toBesselH.md#frag-2771d4dc)
 - [`principalLevel_eq_unitaryLevel`](36-principalLevel_eq_unitaryLevel.md#frag-b022bc32)
 - [`mem_unitaryLevel_of_besselU_mul`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/54-mem_unitaryLevel_of_besselU_mul.md#frag-e5638059) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
+- [`_root_.Membership.mem.translateByClassReps_mem_besselU`](10-classBasis_eq_latticeBasis_mul_classRep-and-5-more.md#frag-eb401de5)
 - [`inclHFin_mem_besselH`](06-inclHFin_mem_besselH.md#frag-1b918c8c)
 - [`eq_and_eq_one_of_doubleCoset_rep`](../../../../Lib/Adelic/Hecke/Basic.lean/05-eq_and_eq_one_of_doubleCoset_rep.md#frag-26adfe8e) · `src/Lib/Adelic/Hecke/Basic.lean`
 
@@ -119,7 +121,7 @@ TODO(agent): one line saying what this block is.
     eq_and_eq_one_of_doubleCoset_rep Quotient.out_eq h_free η h_level
   exact ⟨rfl, by simpa using hu, by simpa [translateByClassReps] using hγ_level⟩
 ```
-<sub>`frag:8116b4fe` · L916–934 · uses [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c), [`exists_besselU_mul_toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/05-exists_besselU_mul_toBesselH.md#frag-8887ec03), [`isUnit_natCast_N`](02-map_splitGram_latticeMiddle-and-2-more.md#frag-ce80191e), [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`stdEmbFin`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-81629e7b), [`ratToFin_toBesselH`](08-ratToFin_toBesselH.md#frag-2771d4dc) +5 more</sub>
+<sub>`frag:8116b4fe` · L916–934 · uses [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c), [`exists_besselU_mul_toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/05-exists_besselU_mul_toBesselH.md#frag-8887ec03), [`isUnit_natCast_N`](02-map_splitGram_latticeMiddle-and-2-more.md#frag-ce80191e), [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`stdEmbFin`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-81629e7b) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

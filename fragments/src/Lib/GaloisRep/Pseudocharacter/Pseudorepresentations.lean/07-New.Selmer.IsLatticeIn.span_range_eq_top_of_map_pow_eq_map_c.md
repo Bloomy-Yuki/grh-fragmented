@@ -47,7 +47,8 @@ content_hash: d647ddfbe26b
 - [`commute_map_pow_mul_pow_map_inv_pow`](04-commute_map_pow_mul_pow_map_inv_pow.md#frag-f497b51c)
 - [`Matrix.exists_eq_smul_one_of_commute_of_span_eq_top`](06-Matrix.exists_eq_smul_one_of_commute_of_span_eq_top.md#frag-fa1db02b)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`eventually_span_eq_top_and_exists_scalar_of_tame_pair`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/15-eventually_span_eq_top_and_exists_scalar_of_tame_pair.md#frag-f2d4b329) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 <!-- /frag:links -->
 
 <a id="frag-c54b1cb8"></a>

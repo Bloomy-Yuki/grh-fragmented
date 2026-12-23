@@ -36,6 +36,7 @@ content_hash: 73d82dd9dec9
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean` L436–449](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean#L436-L449) · **File overview:** [FloorFibre.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`LeFibreMeasure`](../../../General/Measure/FibreMeasure.lean/04-LeFibreMeasure.md#frag-6ec2c5a8) · `src/Lib/General/Measure/FibreMeasure.lean`
 - [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -73,7 +74,7 @@ lemma leFibreMeasure_dualVector (a : Fin 𝔰.ϱ) :
         fun u : 𝔰.G₁ ↦ (u : Matrix 𝔰.BesselIndex 𝔰.BesselIndex ℂ) *ᵥ Pi.single (eStar a) 1) :=
   (leFibreMeasure_dualPoint a).trans (leFibreMeasure_heisenbergMeasure a) (by fun_prop)
 ```
-<sub>`frag:db7b4c0f` · L436–449 · uses [`LeFibreMeasure`](../../../General/Measure/FibreMeasure.lean/04-LeFibreMeasure.md#frag-6ec2c5a8), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`J₁`](../../Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`complexPlace`](../ComplexPlace.lean/02-complexPlace.md#frag-0b0e72b3), [`G₁`](../../Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`leFibreMeasure_dualPoint`](18-leFibreMeasure_dualPoint.md#frag-32e6fd89) +1 more</sub>
+<sub>`frag:db7b4c0f` · L436–449 · uses [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`LeFibreMeasure`](../../../General/Measure/FibreMeasure.lean/04-LeFibreMeasure.md#frag-6ec2c5a8), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`J₁`](../../Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`eStar`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`complexPlace`](../ComplexPlace.lean/02-complexPlace.md#frag-0b0e72b3), [`G₁`](../../Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

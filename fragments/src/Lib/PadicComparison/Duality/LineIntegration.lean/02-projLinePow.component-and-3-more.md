@@ -57,6 +57,7 @@ content_hash: 6a803d1316db
 - [`isFiniteLerayHirsch_of_prod_projLine`](../GoodPairs.lean/14-isFiniteLerayHirsch_of_prod_projLine.md#frag-7a12cca2) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`isFiniteLerayHirsch_of_integrate_params`](29-isFiniteLerayHirsch_of_integrate_params.md#frag-0b5a60f9)
 - [`isFiniteLerayHirsch_topPoints_of_surjective`](30-isFiniteLerayHirsch_topPoints_of_surjective.md#frag-e4e6b198)
+- [`isFiniteLerayHirsch_principal_open`](../GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-ff996b0c) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 - [`extendToZeros`](04-extendToZeros.md#frag-ebc07f1c)
 - [`zerosEquiv_extendToZeros`](05-zerosEquiv_extendToZeros.md#frag-a7731e0c)
 - [`extendToZeros_naturality`](06-extendToZeros_naturality.md#frag-c48d12ff)
@@ -78,7 +79,7 @@ def projLinePow.component {ι : Type} (q : (ringOf g ⋙ projLinePow ι).section
     (projLineAlong g).sections :=
   ⟨fun c ↦ q.val c i, fun f ↦ congrFun (q.property f) i⟩
 ```
-<sub>`frag:ff7bda32` · L70–73 · uses [`ringOf`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`projLinePow`](../../../Cohomology/ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-03a4d2e8), [`projLineAlong`](../../../Cohomology/ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-32d127c0)</sub>
+<sub>`frag:ff7bda32` · L70–73 · uses [`ringOf`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`projLinePow`](../../../Cohomology/ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-03a4d2e8), [`projLineAlong`](../../../Cohomology/ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-32d127c0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +137,7 @@ are the loci where I and its pull-back along q are the unit ideal. -/
 def atSection : relFreeAb (I.whisker (sectionLift g q)).topLocus ⟶ g ⋙ relFreeAb I.topPoints :=
   relFreeAb.map (U := I.topPoints.whisker g) (sectionMap q) le_rfl
 ```
-<sub>`frag:239be6ba` · L92–95 · uses [`relFreeAb`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`IdealFamily.whisker`](../../../Cohomology/TorsionTheories.lean/23-IdealFamily.whisker-and-2-more.md#frag-314d4a41), [`sectionLift`](../../../Cohomology/TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-6c2699c3), [`topPoints`](#frag-6119e1c7), [`map`](../../../Cohomology/Etale/RelativeChains.lean/15-map.md#frag-239ea9df), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`sectionMap`](../../../Cohomology/TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-0731ca77)</sub>
+<sub>`frag:239be6ba` · L92–95 · uses [`relFreeAb`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`IdealFamily.whisker`](../../../Cohomology/TorsionTheories.lean/23-IdealFamily.whisker-and-2-more.md#frag-314d4a41), [`IdealFamily`](../../../Cohomology/TorsionTheories.lean/21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`ringOf`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`elementsProj`](../../../Cohomology/TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`sectionLift`](../../../Cohomology/TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-6c2699c3), [`topPoints`](#frag-6119e1c7) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -164,7 +165,7 @@ def atSectionMod :
   abCoker.desc (I.atSection q ≫ abCoker.π (ℓ • 𝟙 (g ⋙ relFreeAb I.topPoints)))
     (by simpa using I.atSection q ≫= shortExact_nsmul_abCoker.1)
 ```
-<sub>`frag:a16b7205` · L98–105 · uses [`abCoker`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-4927a93c), [`relFreeAb`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`IdealFamily.whisker`](../../../Cohomology/TorsionTheories.lean/23-IdealFamily.whisker-and-2-more.md#frag-314d4a41), [`sectionLift`](../../../Cohomology/TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-6c2699c3), [`topPoints`](#frag-6119e1c7), [`abCoker.desc`](../../../Cohomology/Etale/Basic.lean/60-abCoker.desc.md#frag-bc75c168), [`atSection`](#frag-239be6ba), [`abCoker.π`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-6fc9bfaa) +1 more</sub>
+<sub>`frag:a16b7205` · L98–105 · uses [`abCoker`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-4927a93c), [`relFreeAb`](../../../Cohomology/Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`IdealFamily.whisker`](../../../Cohomology/TorsionTheories.lean/23-IdealFamily.whisker-and-2-more.md#frag-314d4a41), [`IdealFamily`](../../../Cohomology/TorsionTheories.lean/21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`ringOf`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`elementsProj`](../../../Cohomology/TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`sectionLift`](../../../Cohomology/TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-6c2699c3) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

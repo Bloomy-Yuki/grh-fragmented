@@ -37,6 +37,7 @@ content_hash: 0e9128b87357
 
 **Depends on:**
 - [`ResidueRing`, `reduction`, `places`](12-ResidueRing-and-5-more.md#frag-f4a26c32)
+- [`Modulus`](11-Modulus.md#frag-3acaf0aa)
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`liftFn`](13-liftFn.md#frag-62711b29)
@@ -63,7 +64,7 @@ lemma liftFn_reduction_add (F : (n → 𝔪.ResidueRing) → ℂ) (z : n → Ô 
     𝔪.liftFn (fun v : n → 𝔪.ResidueRing ↦ F (𝔪.reduction ∘ z + v)) x =
       𝔪.liftFn F ((fun i : n ↦ (z i : 𝔸f E)) + x) := by
 ```
-<sub>`frag:78042f56` · L509–513 · uses [`ResidueRing`](12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`liftFn`](13-liftFn.md#frag-62711b29), [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39)</sub>
+<sub>`frag:78042f56` · L509–513 · uses [`ResidueRing`](12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`liftFn`](13-liftFn.md#frag-62711b29), [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ TODO(agent): one line saying what this block is.
 
 end
 ```
-<sub>`frag:86854b9e` · L515–527 · uses [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`places`](12-ResidueRing-and-5-more.md#frag-06262d03), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`idem_mem_Ô`](../../../Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-3de53e6b), [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39), [`reduction_idem_mul`](23-reduction_idem_mul-and-1-more.md#frag-fdd2e222)</sub>
+<sub>`frag:86854b9e` · L515–527 · uses [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`places`](12-ResidueRing-and-5-more.md#frag-06262d03), [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`idem_mem_Ô`](../../../Adelic/Adeles/Basic.lean/70-reduceAt_algebraMap-and-2-more.md#frag-3de53e6b), [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39), [`reduction_idem_mul`](23-reduction_idem_mul-and-1-more.md#frag-fdd2e222)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

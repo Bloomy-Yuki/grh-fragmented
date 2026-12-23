@@ -37,6 +37,8 @@ content_hash: 82fea9e286b7
 
 **Depends on:**
 - [`JumpsRelAt`](03-JumpsRelAt.md#frag-dcd27ca1)
+- [`_root_.New.GalRep`](02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc)
+- [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
 - [`hasJumpsAt_scalarRep_cyclotomicCharIn_pow_mul`](../../../ClassField/Avatar/HeckeBaseChange.lean/18-hasJumpsAt_scalarRep_cyclotomicCharIn_pow_mul.md#frag-aa444a5e) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
@@ -87,7 +89,7 @@ TODO(agent): one line saying what this block is.
 jumps of `r` at `g`, with multiplicity, are `J` at the embedding `ιℓ⁻¹ ∘ g⁻¹ ∘ e` of `E` in `ℂ`. -/
 abbrev HasJumpsAt : Prop := JumpsRelAt r A Eq J
 ```
-<sub>`frag:b7aa44d1` · L142–144 · uses [`JumpsRelAt`](03-JumpsRelAt.md#frag-dcd27ca1)</sub>
+<sub>`frag:b7aa44d1` · L142–144 · uses [`JumpsRelAt`](03-JumpsRelAt.md#frag-dcd27ca1), [`_root_.New.GalRep`](02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

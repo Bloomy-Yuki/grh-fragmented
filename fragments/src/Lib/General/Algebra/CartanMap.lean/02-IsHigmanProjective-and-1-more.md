@@ -48,10 +48,13 @@ content_hash: 7b89b118300b
 - [`TrivialOn.isHigmanProjective_iff`](04-TrivialOn.isHigmanProjective_iff.md#frag-f7a0caf4)
 - [`isHigmanProjective_of_coprime_index`](09-isHigmanProjective_of_coprime_index.md#frag-37f67a06)
 - [`FiniteKilledFixedInj.isHigmanProjective_of_coprime`](10-FiniteKilledFixedInj.isHigmanProjective_of_coprime.md#frag-681e176b)
+- [`isHigmanProjective_diagonalPermModule`](16-isHigmanProjective_diagonalPermModule.md#frag-f2609dc5)
+- [`exists_diagonalPermModule_isHigmanProjective`](17-exists_diagonalPermModule_isHigmanProjective.md#frag-7c62df94)
 - [`apply_eq_of_equiv`](28-apply_eq_of_equiv.md#frag-5e51f518)
 - [`apply_restrictAlong_eq_of_inv_mul_mem`](29-apply_restrictAlong_eq_of_inv_mul_mem.md#frag-53c3ad3e)
 - [`apply_diagonalPermModule_eq_of_affine`](30-apply_diagonalPermModule_eq_of_affine.md#frag-9a141b2a)
 - [`IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective`](31-IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective.md#frag-e302d54f)
+- [`trivialOn_ker_torsionAction`](../../../ClassField/GreenbergWiles/RelationsModL.lean/09-cyclotomicCharMod_eq_one_of_mem_ker_torsionAction-and-2-more.md#frag-44c4e929) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
 - [`exists_three_values`](../../../ClassField/GreenbergWiles/SelmerRelations.lean/08-exists_three_values.md#frag-c4746306) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
 - [`IsLargeLevel.SplitPlaces.apply_inertia_eq_zero`](../../../ClassField/GreenbergWiles/SplitPrimeReciprocity.lean/14-IsLargeLevel.SplitPlaces.apply_inertia_eq_zero.md#frag-a07c3922) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`snd_trivialisedCocycles_eq_zero_of_smul_eq`](../../../ClassField/GreenbergWiles/SplitPrimeReciprocity.lean/21-snd_trivialisedCocycles_eq_zero_of_smul_eq.md#frag-089f97a9) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`

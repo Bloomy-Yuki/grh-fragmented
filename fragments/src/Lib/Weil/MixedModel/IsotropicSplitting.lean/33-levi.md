@@ -40,6 +40,8 @@ content_hash: 509bfdca68e5
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.ofMatrix`](../../../Adelic/Unitary/GramMatrix.lean/08-G.ofMatrix.md#frag-ab73b109) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
 - [`kAdelic`, `iAdelic`, `lAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679)
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`kCoord`, `iCoord`, `lCoord`](21-kCoord-and-2-more.md#frag-e257ff78)
 - [`G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleMatrix`](13-G.conjTranspose_adeleMatrix_mul_stdForm_mul_adeleM-and-6-more.md#frag-7bdb3ae4)
 - [`sum_frame_mul_coord_eq_one`](29-sum_frame_mul_coord_eq_one.md#frag-4b92c539)
@@ -128,7 +130,7 @@ def levi : GL p (𝔸 E) × G E s₀ →* G E s :=
     fun x y ↦ ext_adeleMatrix <| by
       simp [Matrix.mul_assoc, conjTranspose_nonsing_inv, Matrix.mul_add, Matrix.add_mul]
 ```
-<sub>`frag:58054cbb` · L681–698 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.ofMatrix`](../../../Adelic/Unitary/GramMatrix.lean/08-G.ofMatrix.md#frag-ab73b109), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed), [`iCoord`](21-kCoord-and-2-more.md#frag-4e96bff2), [`lAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0) +4 more</sub>
+<sub>`frag:58054cbb` · L681–698 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.ofMatrix`](../../../Adelic/Unitary/GramMatrix.lean/08-G.ofMatrix.md#frag-ab73b109), [`kAdelic`](17-kAdelic-and-2-more.md#frag-a8fa7679), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`kCoord`](21-kCoord-and-2-more.md#frag-e257ff78), [`iAdelic`](17-kAdelic-and-2-more.md#frag-7e7df3ed) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

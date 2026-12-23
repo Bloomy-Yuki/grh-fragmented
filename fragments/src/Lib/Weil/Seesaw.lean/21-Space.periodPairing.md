@@ -40,6 +40,7 @@ content_hash: a9dbf9a1ef02
 - [`GInf`, `G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsConjKernelPair`](04-IsConjKernelPair-and-1-more.md#frag-2fb1d4bc)
 - [`Space.ModerateWeight`](../DualPair/ThetaLiftConvergence.lean/09-Space.ModerateWeight.md#frag-6ee2a14c) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`Space.quotMeasure`](../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`Space.integrable_moderate_mul_forms`](20-Space.integrable_moderate_mul_forms.md#frag-e67cb7ac)
@@ -90,7 +91,7 @@ noncomputable def Space.periodPairing {k : Bool → GInf E s → ℂ} {d : Bool}
     (fun c f y ↦ by
       simp [show (c • y).val = c • y.val from rfl, ← integral_const_mul, mul_left_comm])
 ```
-<sub>`frag:10f7126c` · L507–526 · uses [`WeilData`](../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`IsConjKernelPair`](04-IsConjKernelPair-and-1-more.md#frag-2fb1d4bc), [`Space.ModerateWeight`](../DualPair/ThetaLiftConvergence.lean/09-Space.ModerateWeight.md#frag-6ee2a14c), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.quotMeasure`](../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`Space.integrable_moderate_mul_forms`](20-Space.integrable_moderate_mul_forms.md#frag-e67cb7ac)</sub>
+<sub>`frag:10f7126c` · L507–526 · uses [`WeilData`](../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`IsConjKernelPair`](04-IsConjKernelPair-and-1-more.md#frag-2fb1d4bc), [`Space.ModerateWeight`](../DualPair/ThetaLiftConvergence.lean/09-Space.ModerateWeight.md#frag-6ee2a14c), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.quotMeasure`](../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

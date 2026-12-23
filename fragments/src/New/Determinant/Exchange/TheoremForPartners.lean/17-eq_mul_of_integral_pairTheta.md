@@ -48,6 +48,7 @@ content_hash: 73f1a158e9ec
 - [`isAutomorphic_const`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/05-isAutomorphic_const.md#frag-8cee2deb) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`Space.lift`](../../../../Lib/Weil/DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`pairThetaKer`](../../../../Lib/Weil/DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`integral_mul_lift_eq_integral_mul_lift_swap`](../../../../Lib/Weil/DualPair/ThetaLiftConvergence.lean/26-integral_mul_lift_eq_integral_mul_lift_swap.md#frag-61ca5ca9) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 
 **Used by:**
 - [`exists_equalRankThetaRatio_sq_eq`](20-exists_equalRankThetaRatio_sq_eq.md#frag-75057ae0)
@@ -107,7 +108,7 @@ TODO(agent): one line saying what this block is.
   exact mul_left_cancel₀ (Complex.ofReal_ne_zero.2 measureReal_univ_ne_zero)
     (by linear_combination h_mean)
 ```
-<sub>`frag:d73ddc51` · L602–616 · uses [`pairTheta`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0), [`Space.quotMeasure`](../../../../Lib/Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`rapidFunctions`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59), [`isAutomorphic_const`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/05-isAutomorphic_const.md#frag-8cee2deb), [`Space.lift`](../../../../Lib/Weil/DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b), [`pairThetaKer`](../../../../Lib/Weil/DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e)</sub>
+<sub>`frag:d73ddc51` · L602–616 · uses [`pairTheta`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0), [`Space.quotMeasure`](../../../../Lib/Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`rapidFunctions`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59), [`isAutomorphic_const`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/05-isAutomorphic_const.md#frag-8cee2deb), [`Space.lift`](../../../../Lib/Weil/DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b), [`pairThetaKer`](../../../../Lib/Weil/DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`integral_mul_lift_eq_integral_mul_lift_swap`](../../../../Lib/Weil/DualPair/ThetaLiftConvergence.lean/26-integral_mul_lift_eq_integral_mul_lift_swap.md#frag-61ca5ca9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

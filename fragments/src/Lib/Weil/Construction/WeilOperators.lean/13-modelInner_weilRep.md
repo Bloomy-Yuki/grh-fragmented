@@ -39,6 +39,9 @@ content_hash: eb24cdde44b1
 **Depends on:**
 - [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`weilRep`](12-weilRep.md#frag-8d8dcc3b)
+- [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
 - [`realConv_holMinorsPi_eq_zero_of_lift_eq_zero`](../../../SiegelWeil/Reproduction.lean/08-realConv_holMinorsPi_eq_zero_of_lift_eq_zero.md#frag-db9a637a) · `src/Lib/SiegelWeil/Reproduction.lean`
@@ -64,7 +67,7 @@ preserves the pairing `modelInner` (v, w) = ∫ conj(v) w dμ. -/
 lemma modelInner_weilRep : modelInner (weilRep A g v) (weilRep A g w) = modelInner v w := by
   simp [weilRep]
 ```
-<sub>`frag:c1a32771` · L271–276 · uses [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad), [`weilRep`](12-weilRep.md#frag-8d8dcc3b)</sub>
+<sub>`frag:c1a32771` · L271–276 · uses [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad), [`weilRep`](12-weilRep.md#frag-8d8dcc3b), [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: f06dc3e74197
 
 **Depends on:**
 - [`weylNormSq`](14-weylNormSq.md#frag-8c23c94e)
+- [`WeylIndexFamily`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`weylGramOver`](../Basic.lean/16-weylGramOver-and-3-more.md#frag-d5fe0dc8) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`weylGramOver_posDef`](../WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 
@@ -62,7 +63,7 @@ is zero because G is positive semidefinite. -/
 lemma coe_weylNormSq : weylNormSq ξ = star ξ ⬝ᵥ weylGramOver *ᵥ ξ :=
   (eq_re_of_ofReal_le (weylGramOver_posDef.posSemidef.dotProduct_mulVec_nonneg ξ)).symm
 ```
-<sub>`frag:87326120` · L441–444 · uses [`weylNormSq`](14-weylNormSq.md#frag-8c23c94e), [`weylGramOver`](../Basic.lean/16-weylGramOver-and-3-more.md#frag-d5fe0dc8), [`weylGramOver_posDef`](../WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1)</sub>
+<sub>`frag:87326120` · L441–444 · uses [`weylNormSq`](14-weylNormSq.md#frag-8c23c94e), [`WeylIndexFamily`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771), [`weylGramOver`](../Basic.lean/16-weylGramOver-and-3-more.md#frag-d5fe0dc8), [`weylGramOver_posDef`](../WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

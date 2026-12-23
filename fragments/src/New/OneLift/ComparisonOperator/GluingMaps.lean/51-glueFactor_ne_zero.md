@@ -37,6 +37,9 @@ content_hash: b3796b69dde3
 
 **Depends on:**
 - [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`glueFactor`](50-glueFactor.md#frag-6a0179f0)
 - [`DividedLattice.weilScalar`](../GluedLattices.lean/17-DividedLattice.reducedInverse-and-1-more.md#frag-371fea57) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`firstFactorScale_ne_zero`](18-firstFactorScale_ne_zero.md#frag-4bd8466b)
@@ -57,7 +60,7 @@ content_hash: b3796b69dde3
 lemma glueFactor_ne_zero (i : ChoiceIndex j) : glueFactor j i ≠ 0 := by
   simp [glueFactor, DividedLattice.weilScalar, NeZero.ne, firstFactorScale_ne_zero]
 ```
-<sub>`frag:bf2dfed0` · L1093–1094 · uses [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`glueFactor`](50-glueFactor.md#frag-6a0179f0), [`DividedLattice.weilScalar`](../GluedLattices.lean/17-DividedLattice.reducedInverse-and-1-more.md#frag-371fea57), [`firstFactorScale_ne_zero`](18-firstFactorScale_ne_zero.md#frag-4bd8466b)</sub>
+<sub>`frag:bf2dfed0` · L1093–1094 · uses [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`glueFactor`](50-glueFactor.md#frag-6a0179f0), [`DividedLattice.weilScalar`](../GluedLattices.lean/17-DividedLattice.reducedInverse-and-1-more.md#frag-371fea57), [`firstFactorScale_ne_zero`](18-firstFactorScale_ne_zero.md#frag-4bd8466b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

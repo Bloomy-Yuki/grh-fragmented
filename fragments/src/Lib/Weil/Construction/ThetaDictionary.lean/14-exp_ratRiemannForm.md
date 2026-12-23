@@ -45,6 +45,7 @@ content_hash: 4ef1621f4b0e
 - [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`signMatrix_one`](../../../General/Groups/CongruenceSubgroups.lean/08-signMatrix_one-and-3-more.md#frag-be3289ef) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`realHeisenberg_beta_mul_selfDualAddChar_eq_one`](13-realHeisenberg_beta_mul_selfDualAddChar_eq_one.md#frag-7ae5d0f1)
+- [`RealComplexForm.riemannForm`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
 - [`ratPhase_eq`](15-ratPhase_eq-and-3-more.md#frag-dba32969)
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
     linear_combination (-1 / 2 : ℂ) * h_sub
   exact left_inv_eq_right_inv h_real (realHeisenberg_beta_mul_selfDualAddChar_eq_one γ γ')
 ```
-<sub>`frag:7a4f7f39` · L220–231 · uses [`realImage`](../ThetaJets.lean/08-realImage.md#frag-45726507), [`ratRiemannForm`](10-ratShift-and-2-more.md#frag-35df2dc7), [`fockForm`](02-fockForm.md#frag-a3428fec), [`isAppellHumbert_fockForm`](03-fockForm_apply-and-2-more.md#frag-1c79b102), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`signMatrix_one`](../../../General/Groups/CongruenceSubgroups.lean/08-signMatrix_one-and-3-more.md#frag-be3289ef), [`realHeisenberg_beta_mul_selfDualAddChar_eq_one`](13-realHeisenberg_beta_mul_selfDualAddChar_eq_one.md#frag-7ae5d0f1)</sub>
+<sub>`frag:7a4f7f39` · L220–231 · uses [`realImage`](../ThetaJets.lean/08-realImage.md#frag-45726507), [`ratRiemannForm`](10-ratShift-and-2-more.md#frag-35df2dc7), [`fockForm`](02-fockForm.md#frag-a3428fec), [`isAppellHumbert_fockForm`](03-fockForm_apply-and-2-more.md#frag-1c79b102), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`signMatrix_one`](../../../General/Groups/CongruenceSubgroups.lean/08-signMatrix_one-and-3-more.md#frag-be3289ef), [`realHeisenberg_beta_mul_selfDualAddChar_eq_one`](13-realHeisenberg_beta_mul_selfDualAddChar_eq_one.md#frag-7ae5d0f1), [`RealComplexForm.riemannForm`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

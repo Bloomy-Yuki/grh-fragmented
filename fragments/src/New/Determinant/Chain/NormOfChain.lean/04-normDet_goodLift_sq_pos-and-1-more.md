@@ -37,6 +37,8 @@ content_hash: 207a20fcdedb
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`goodLift`](../../Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a) · `src/New/Determinant/Twist/FitTwists.lean`
 - [`singleLift_injective`](../../Norms/AdjointThetaLift.lean/44-singleLift_injective.md#frag-5907ddf5) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
@@ -64,7 +66,7 @@ theorem normDet_goodLift_sq_pos (ϑ : D.TameChar) (j : D.LiftIndex) :
   rw [sq_pos_iff, Ne, normDet_eq_zero_iff_ker_ne_bot, not_not, ker_eq_bot]
   exact (D.singleLift_injective ϑ).comp (Submodule.injective_subtype _)
 ```
-<sub>`frag:f9f42625` · L80–86 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`goodLift`](../../Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a), [`singleLift_injective`](../../Norms/AdjointThetaLift.lean/44-singleLift_injective.md#frag-5907ddf5)</sub>
+<sub>`frag:f9f42625` · L80–86 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`goodLift`](../../Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a), [`singleLift_injective`](../../Norms/AdjointThetaLift.lean/44-singleLift_injective.md#frag-5907ddf5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +92,7 @@ theorem liftDeterminant_pos (ϑ : D.MFoldTwist) (j : D.LiftIndex) : 0 < D.liftDe
   rw [liftDeterminant]
   exact_mod_cast D.normDet_goodLift_sq_pos (ϑ.pow j) j
 ```
-<sub>`frag:e110ec91` · L89–94 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`liftDeterminant`](03-liftDeterminant.md#frag-658b1da2), [`normDet_goodLift_sq_pos`](#frag-f9f42625)</sub>
+<sub>`frag:e110ec91` · L89–94 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`liftDeterminant`](03-liftDeterminant.md#frag-658b1da2), [`normDet_goodLift_sq_pos`](#frag-f9f42625)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

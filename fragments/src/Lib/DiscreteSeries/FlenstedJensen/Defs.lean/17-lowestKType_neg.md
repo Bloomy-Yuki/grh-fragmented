@@ -37,6 +37,7 @@ content_hash: 89ca1367d504
 
 **Depends on:**
 - [`HasGap`](06-HasGap.md#frag-7c793ca7)
+- [`HCParam`](05-HCParam-and-3-more.md#frag-52a433a9)
 - [`lowestKType`](07-HasLargeGap-and-6-more.md#frag-803237b6)
 - [`two_mul_lowestKType`](14-two_mul_lowestKType.md#frag-bc38a68d)
 - [`HCParam.HasGap.neg`](16-HCParam.HasGap.mono-and-2-more.md#frag-bb35acd0)
@@ -65,7 +66,7 @@ end New
 
 end RhoArithmetic
 ```
-<sub>`frag:c4d4b32a` · L401–409 · uses [`HasGap`](06-HasGap.md#frag-7c793ca7), [`lowestKType`](07-HasLargeGap-and-6-more.md#frag-803237b6), [`two_mul_lowestKType`](14-two_mul_lowestKType.md#frag-bc38a68d), [`HCParam.HasGap.neg`](16-HCParam.HasGap.mono-and-2-more.md#frag-bb35acd0), [`twoRho_neg`](11-abs_twoRho_le-and-1-more.md#frag-df538362)</sub>
+<sub>`frag:c4d4b32a` · L401–409 · uses [`HasGap`](06-HasGap.md#frag-7c793ca7), [`HCParam`](05-HCParam-and-3-more.md#frag-52a433a9), [`lowestKType`](07-HasLargeGap-and-6-more.md#frag-803237b6), [`two_mul_lowestKType`](14-two_mul_lowestKType.md#frag-bc38a68d), [`HCParam.HasGap.neg`](16-HCParam.HasGap.mono-and-2-more.md#frag-bb35acd0), [`twoRho_neg`](11-abs_twoRho_le-and-1-more.md#frag-df538362)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

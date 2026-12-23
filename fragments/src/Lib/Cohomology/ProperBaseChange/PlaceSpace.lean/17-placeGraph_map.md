@@ -37,6 +37,8 @@ content_hash: efb781c480ed
 
 **Depends on:**
 - [`placeSpace`](13-placeSpace.md#frag-fabe6882)
+- [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04)
+- [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`placeGraph`](16-placeGraph.md#frag-718cb161)
 - [`fractionGraph`](10-fractionGraph.md#frag-a4f7a0b3)
 - [`mem_fractionGraph`](12-mem_fractionGraph.md#frag-6002022a)
@@ -66,7 +68,7 @@ lemma placeGraph_map {k : C ⟶ C'} {c : C} :
   change (t, k c) ∈ fractionGraph (f ≫ k)
   simp [mem_fractionGraph, mem_fractionGraph.mp h_mem]
 ```
-<sub>`frag:e290dc8c` · L273–281 · uses [`placeSpace`](13-placeSpace.md#frag-fabe6882), [`placeGraph`](16-placeGraph.md#frag-718cb161), [`fractionGraph`](10-fractionGraph.md#frag-a4f7a0b3), [`mem_fractionGraph`](12-mem_fractionGraph.md#frag-6002022a)</sub>
+<sub>`frag:e290dc8c` · L273–281 · uses [`placeSpace`](13-placeSpace.md#frag-fabe6882), [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`placeGraph`](16-placeGraph.md#frag-718cb161), [`fractionGraph`](10-fractionGraph.md#frag-a4f7a0b3), [`mem_fractionGraph`](12-mem_fractionGraph.md#frag-6002022a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

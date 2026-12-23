@@ -38,13 +38,18 @@ content_hash: 201b367dc343
 **Depends on:**
 - [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Shape.Form.splitGram`, `eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11) · `src/New/Spanning/Frames/Lengths.lean`
 - [`InducedLengthLe`, `HasShortDual`, `GaugesDifferLe`, `LengthLeAt`, `AgreesModulo` …](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-af92d3da) · `src/New/Spanning/Frames/Lengths.lean`
 - [`CongrBelow`, `IsOrthogonalBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b) · `src/New/Spanning/Frames/Lengths.lean`
 - [`form_mulVec_mulVec`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-0b32633e) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`CongrBelow.form_eq_left`](../Lengths.lean/11-CongrBelow.form_eq_left.md#frag-64383e14) · `src/New/Spanning/Frames/Lengths.lean`
 - [`form_mem_ofSize`, `sub_mem_vecsOfSize`, `mem_vecsOfSize_mono`, `smul_mem_vecsOfSize`](../Lengths.lean/20-HasMatrixSize.mulVec-and-8-more.md#frag-11296e65) · `src/New/Spanning/Frames/Lengths.lean`
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`CongrBelow.form_sub_form`](../Lengths.lean/14-CongrBelow.form_sub_form.md#frag-455eb2f1) · `src/New/Spanning/Frames/Lengths.lean`
 - [`form_sub_form_mem_ofSize`](../Lengths.lean/21-form_sub_form_mem_ofSize.md#frag-a9bf3e58) · `src/New/Spanning/Frames/Lengths.lean`
+- [`CongrBelow.sub_smul`](../Lengths.lean/13-CongrBelow.sub_smul.md#frag-06914867) · `src/New/Spanning/Frames/Lengths.lean`
 - [`neg_mem_ofSize`](../Lengths.lean/16-IsHead.star_head-and-4-more.md#frag-c805c173) · `src/New/Spanning/Frames/Lengths.lean`
 
 **Used by:**
@@ -73,7 +78,7 @@ lemma GaugesDifferLe.of_succ {g' : T.G} {t : ℕ} (hr_star : star r.val = r)
     (hg' : S.InducedLengthLe g' a c (Pi.single (inl a) 1)) (h_dual : S.HasShortDual r g g' a c)
     (h : S.GaugesDifferLe r g g' (a + 1) t) : S.GaugesDifferLe r g g' a (t + (4 * c + 12)) := by
 ```
-<sub>`frag:5ae0263c` · L96–107 · uses [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`InducedLengthLe`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-af92d3da), [`HasShortDual`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-5a6e21ac), [`GaugesDifferLe`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-4067baf5)</sub>
+<sub>`frag:5ae0263c` · L96–107 · uses [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11), [`InducedLengthLe`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-af92d3da), [`HasShortDual`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-5a6e21ac) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -144,7 +149,7 @@ TODO(agent): one line saying what this block is.
     exact mem_vecsOfSize_mono (sub_mem_vecsOfSize (mem_vecsOfSize_mono hω₀_agree)
       (sub_mem_vecsOfSize (mem_vecsOfSize_mono h_dual_term) h_frame_term))
 ```
-<sub>`frag:ba7a111a` · L109–159 · uses [`CongrBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b), [`LengthLeAt`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-20890cf7), [`IsOrthogonalBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`AgreesModulo`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-8bbf2139), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`form_mulVec_mulVec`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-0b32633e), [`form_mem_ofSize`](../Lengths.lean/20-HasMatrixSize.mulVec-and-8-more.md#frag-11296e65) +7 more</sub>
+<sub>`frag:ba7a111a` · L109–159 · uses [`CongrBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`LengthLeAt`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-20890cf7), [`Size`](../Lengths.lean/02-Size.md#frag-22ef7d11), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`IsOrthogonalBelow`](../Lengths.lean/07-IsOrthogonalBelow-and-1-more.md#frag-f6c184fa), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

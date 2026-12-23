@@ -37,6 +37,7 @@ content_hash: 0abc62881aed
 
 **Depends on:**
 - [`embedH`](../../Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -57,7 +58,7 @@ end New.Floors
 
 end
 ```
-<sub>`frag:a0caa946` · L472–477 · uses [`embedH`](../../Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4)</sub>
+<sub>`frag:a0caa946` · L472–477 · uses [`embedH`](../../Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

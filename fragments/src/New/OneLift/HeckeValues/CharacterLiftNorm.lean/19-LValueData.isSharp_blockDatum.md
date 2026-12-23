@@ -39,6 +39,7 @@ content_hash: 25e04e00e534
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`IsSharp`](../../../../Lib/SiegelWeil/RallisInner/Doubling.lean/07-IsSharp.md#frag-8d23a03e) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`chosenLevel`](../CharacterLift.lean/13-chosenLevel-and-1-more.md#frag-da6b2bc1) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`LValueData.blockMeanSquare`](17-LValueData.blockMeanSquare.md#frag-4d319a59)
 - [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -72,7 +73,7 @@ lemma LValueData.isSharp_blockDatum [WeilData E] :
   rw [← X.blockMass_eq_blockMeanSquare_div, ← h_places]
   exact X.descentPair.isSharp_blockDatum (.inl fun _ _ ↦ rfl)
 ```
-<sub>`frag:3c8ee485` · L400–412 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsSharp`](../../../../Lib/SiegelWeil/RallisInner/Doubling.lean/07-IsSharp.md#frag-8d23a03e), [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`chosenLevel`](../CharacterLift.lean/13-chosenLevel-and-1-more.md#frag-da6b2bc1), [`LValueData.blockMeanSquare`](17-LValueData.blockMeanSquare.md#frag-4d319a59), [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae), [`Rows.places_levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/05-Rows.places_levelModulus.md#frag-f925f74f), [`LValueData.blockMass_eq_blockMeanSquare_div`](18-LValueData.blockMass_eq_blockMeanSquare_div.md#frag-e197cd46)</sub>
+<sub>`frag:3c8ee485` · L400–412 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsSharp`](../../../../Lib/SiegelWeil/RallisInner/Doubling.lean/07-IsSharp.md#frag-8d23a03e), [`descentPair`](../CharacterLift.lean/06-descentPair.md#frag-47fa366d), [`LValueData`](../CharacterLift.lean/05-LValueData.md#frag-4684ae8e), [`chosenLevel`](../CharacterLift.lean/13-chosenLevel-and-1-more.md#frag-da6b2bc1), [`LValueData.blockMeanSquare`](17-LValueData.blockMeanSquare.md#frag-4d319a59), [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae), [`Rows.places_levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/05-Rows.places_levelModulus.md#frag-f925f74f) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 6854e9867c92
 
 **Depends on:**
 - [`oppositeIndex`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-6f2210bf) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`oppositeIndex_oppositeIndex`](../FloorGroups.lean/04-floorOf_level_cases-and-2-more.md#frag-03dfa5c6) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
@@ -57,7 +58,7 @@ content_hash: 6854e9867c92
 lemma involutive_oppositeIndex : (oppositeIndex (𝔰 := 𝔰)).Involutive :=
   oppositeIndex_oppositeIndex
 ```
-<sub>`frag:3673c6a0` · L89–90 · uses [`oppositeIndex`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-6f2210bf), [`oppositeIndex_oppositeIndex`](../FloorGroups.lean/04-floorOf_level_cases-and-2-more.md#frag-03dfa5c6)</sub>
+<sub>`frag:3673c6a0` · L89–90 · uses [`oppositeIndex`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-6f2210bf), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`oppositeIndex_oppositeIndex`](../FloorGroups.lean/04-floorOf_level_cases-and-2-more.md#frag-03dfa5c6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

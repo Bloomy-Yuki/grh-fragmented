@@ -37,9 +37,11 @@ content_hash: 80fbdb1a2aa9
 
 **Depends on:**
 - [`IsRootQuotient`](../Defs.lean/09-IsRootQuotient-and-1-more.md#frag-019a5fcf) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
+- [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`commute_conjTranspose_aeval`](../../../General/LinearAlgebra/MatrixPolynomials.lean/09-aeval_semiconj-and-1-more.md#frag-bf6aa7f3) · `src/Lib/General/LinearAlgebra/MatrixPolynomials.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.exists_isRootQuotient_of_isNormRoot`](../TwistedTraceIdentity.lean/13-New.exists_isRootQuotient_of_isNormRoot.md#frag-65c25ef6) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-47d5fcaf"></a>
@@ -60,7 +62,7 @@ lemma IsRootQuotient.mul (hx : IsRootQuotient γ z x) (hy : IsRootQuotient γ w 
     (commute_conjTranspose_aeval γ.val.val).eq
   grind [conjTranspose_mul]
 ```
-<sub>`frag:47d5fcaf` · L314–321 · uses [`IsRootQuotient`](../Defs.lean/09-IsRootQuotient-and-1-more.md#frag-019a5fcf), [`commute_conjTranspose_aeval`](../../../General/LinearAlgebra/MatrixPolynomials.lean/09-aeval_semiconj-and-1-more.md#frag-bf6aa7f3)</sub>
+<sub>`frag:47d5fcaf` · L314–321 · uses [`IsRootQuotient`](../Defs.lean/09-IsRootQuotient-and-1-more.md#frag-019a5fcf), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`commute_conjTranspose_aeval`](../../../General/LinearAlgebra/MatrixPolynomials.lean/09-aeval_semiconj-and-1-more.md#frag-bf6aa7f3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

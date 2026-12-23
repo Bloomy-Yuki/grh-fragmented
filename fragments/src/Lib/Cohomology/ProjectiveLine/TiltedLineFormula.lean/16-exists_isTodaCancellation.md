@@ -41,7 +41,7 @@ content_hash: 9a77b4f19826
 - [`IsTodaCancellation`](13-IsTodaCancellation.md#frag-4492070f)
 - [`H.map`, `H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`TotalH.comp`](../../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
-- [`map`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`map`, `_root_.CategoryTheory.Abelian.Ext.toTotalH`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`pullbackAlong`, `homClass`](../../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`isCohomEquiv_pushout_desc`](15-isCohomEquiv_pushout_desc.md#frag-251e7378)
@@ -51,6 +51,7 @@ content_hash: 9a77b4f19826
 - [`TotalH.comp_of`](../../Hodge/CupProduct.lean/12-TotalH.comp_of.md#frag-3a0fa2cc) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`map_comp`](../../Hodge/CupProduct.lean/19-map_comp.md#frag-8349222d) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`map_homClass`](../../Hodge/CupProduct.lean/18-map_of-and-1-more.md#frag-2c6df2ef) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`IsCohomEquiv.bijective_pullbackAlong`](../../Hodge/CupProduct.lean/26-IsCohomEquiv.bijective_pullbackAlong.md#frag-296dad98) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
 - [`projSpace.exists_hodgeTateMap_pointClass_line`](../../PointClass/ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-39783fd5) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
@@ -195,7 +196,7 @@ TODO(agent): one line saying what this block is.
     rw [← hs_eq, pullbackAlong_pullbackAlong, ← Φ.map_comp, hyu]
   · exact fun Φ _ _ h_acyclic ↦ (h_bij Φ h_acyclic).2
 ```
-<sub>`frag:cb094efe` · L537–608 · uses [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`TotalH.comp`](../../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`map`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`pullbackAlong`](../../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`isCohomEquiv_pushout_desc`](15-isCohomEquiv_pushout_desc.md#frag-251e7378) +9 more</sub>
+<sub>`frag:cb094efe` · L537–608 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`TotalH.comp`](../../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`map`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`pullbackAlong`](../../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`isCohomEquiv_pushout_desc`](15-isCohomEquiv_pushout_desc.md#frag-251e7378) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

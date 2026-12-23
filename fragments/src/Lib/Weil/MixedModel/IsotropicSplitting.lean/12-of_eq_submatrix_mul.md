@@ -41,7 +41,11 @@ content_hash: ba36649406a6
 - [`Exchange.IsOrthoIntegral`](05-Exchange.IsOrthoIntegral.md#frag-44975a09)
 - [`of_eq_submatrix_mul_of_injective`](11-of_eq_submatrix_mul_of_injective.md#frag-3ab1ea0a)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`instance : IsBaseAdapted (removePlanes p V)`](../AdaptedSplitting.lean/05-instance-IsBaseAdapted-removePlanes-p-V.md#frag-53a62833) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
+- [`isAdapted_homSource`](../AdaptedSplitting.lean/09-isAdapted_homSource.md#frag-b8c2e9cf) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
+- [`instance [hD : IsBaseAdapted D] {r : n₁ → ℤˣ} {W : Space E…`](../AdaptedSplitting.lean/14-instance-hD-IsBaseAdapted-D-r-n1-Zx-W-Space-E.md#frag-f483378f) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
+- [`isAdapted_homTarget`](../TargetZeroTerm.lean/04-isAdapted_homTarget.md#frag-bfda45fe) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-89667111"></a>

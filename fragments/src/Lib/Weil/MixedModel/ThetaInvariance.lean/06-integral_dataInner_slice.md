@@ -38,8 +38,10 @@ content_hash: d89261b9bdc8
 
 **Depends on:**
 - [`𝒮`, `dataInner`, `ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`slice`](../ZeroTerm.lean/06-slice.md#frag-90eda251) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`lCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`integral_form_eq_mul_modelInner`](../../Construction/HeisenbergModel.lean/37-integral_form_eq_mul_modelInner.md#frag-c2f72a24) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`integrable_dataInner_slice`](05-integrable_dataInner_slice.md#frag-829efa33)
@@ -64,7 +66,7 @@ lemma integral_dataInner_slice :
     ∃ C : ℂ, ∀ f f' : 𝒮 V,
       ∫ x : p → 𝔸 E, V₀.dataInner (D.slice x f) (D.slice x f') = C * V.dataInner f f' := by
 ```
-<sub>`frag:a3519fd8` · L217–222 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`dataInner`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`slice`](../ZeroTerm.lean/06-slice.md#frag-90eda251)</sub>
+<sub>`frag:a3519fd8` · L217–222 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`dataInner`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`slice`](../ZeroTerm.lean/06-slice.md#frag-90eda251), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +98,7 @@ TODO(agent): one line saying what this block is.
     (fun x ↦ V₀.dataInner.bilinearComp (D.slice x) (D.slice x))
     D.integrable_dataInner_slice h_inv⟩
 ```
-<sub>`frag:b3d3e816` · L224–235 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`dataInner`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`slice`](../ZeroTerm.lean/06-slice.md#frag-90eda251), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`lCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0), [`integral_form_eq_mul_modelInner`](../../Construction/HeisenbergModel.lean/37-integral_form_eq_mul_modelInner.md#frag-c2f72a24), [`integrable_dataInner_slice`](05-integrable_dataInner_slice.md#frag-829efa33)</sub>
+<sub>`frag:b3d3e816` · L224–235 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`dataInner`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`slice`](../ZeroTerm.lean/06-slice.md#frag-90eda251), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`lCoord`](../IsotropicSplitting.lean/21-kCoord-and-2-more.md#frag-c1841de0) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,6 +41,7 @@ content_hash: dc913e7168e4
 - [`DiscreteUnits.ofBase_bijective`](../../Places/ProfiniteGalois.lean/06-DiscreteUnits.ofBase_bijective.md#frag-5d68df92) · `src/Lib/ClassField/Places/ProfiniteGalois.lean`
 - [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`New.Tate.index_formula`](11-New.Tate.index_formula.md#frag-86465ad0)
+- [`quotient`](../ContinuousCocycles.lean/34-quotient.md#frag-e2fea1b9) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
 - [`relIndex_norm_unit_pow`](../../Global/AlbertBrauerHasseNoether.lean/23-relIndex_norm_unit_pow.md#frag-8f48bdcc) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
@@ -165,7 +166,7 @@ TODO(agent): one line saying what this block is.
 
 end TateNormIndex
 ```
-<sub>`frag:d1b562ac` · L419–487 · uses [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`DiscreteUnits.ofBase_bijective`](../../Places/ProfiniteGalois.lean/06-DiscreteUnits.ofBase_bijective.md#frag-5d68df92), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`New.Tate.index_formula`](11-New.Tate.index_formula.md#frag-86465ad0)</sub>
+<sub>`frag:d1b562ac` · L419–487 · uses [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`DiscreteUnits.ofBase_bijective`](../../Places/ProfiniteGalois.lean/06-DiscreteUnits.ofBase_bijective.md#frag-5d68df92), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`New.Tate.index_formula`](11-New.Tate.index_formula.md#frag-86465ad0), [`quotient`](../ContinuousCocycles.lean/34-quotient.md#frag-e2fea1b9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

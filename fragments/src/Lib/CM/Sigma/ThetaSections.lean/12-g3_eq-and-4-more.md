@@ -41,8 +41,8 @@ content_hash: 8716cd40a697
 **Source:** [`src/Lib/CM/Sigma/ThetaSections.lean` L219–250](../../../../../../src/Lib/CM/Sigma/ThetaSections.lean#L219-L250) · **File overview:** [ThetaSections.lean](README.md)
 
 **Depends on:**
-- [`New.derivWeierstrassP_eq_zero_iff`](../Basic.lean/36-New.derivWeierstrassP_eq_zero_iff.md#frag-a7aa7c57) · `src/Lib/CM/Sigma/Basic.lean`
 - [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
+- [`New.derivWeierstrassP_eq_zero_iff`](../Basic.lean/36-New.derivWeierstrassP_eq_zero_iff.md#frag-a7aa7c57) · `src/Lib/CM/Sigma/Basic.lean`
 - [`Λ`, `translatedX`, `translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
@@ -77,7 +77,7 @@ lemma g₃_eq : C.g₃ = 4 * ℘[C.periodPair] C.t ^ 3 - C.g₂ * ℘[C.periodPa
   have h_zero : ℘'[C.periodPair] C.t = 0 := by grind [derivWeierstrassP_eq_zero_iff, CMLattice]
   linear_combination C.derivWeierstrassP_sq C.t C.t_notMem - ℘'[C.periodPair] C.t * h_zero
 ```
-<sub>`frag:7ef3081d` · L219–225 · uses [`New.derivWeierstrassP_eq_zero_iff`](../Basic.lean/36-New.derivWeierstrassP_eq_zero_iff.md#frag-a7aa7c57), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
+<sub>`frag:7ef3081d` · L219–225 · uses [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`New.derivWeierstrassP_eq_zero_iff`](../Basic.lean/36-New.derivWeierstrassP_eq_zero_iff.md#frag-a7aa7c57)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +101,7 @@ TODO(agent): one line saying what this block is.
 `Λ` equals a₁⁴ − 64. -/
 lemma disc_eq : C.g₂ ^ 3 - 27 * C.g₃ ^ 2 = C.a₁ ^ 4 - 64 := by grind [g₃_eq, a₁_sq, g₂_eq]
 ```
-<sub>`frag:c5e3cc81` · L228–231 · uses [`g₃_eq`](#frag-7ef3081d)</sub>
+<sub>`frag:c5e3cc81` · L228–231 · uses [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`g₃_eq`](#frag-7ef3081d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +124,7 @@ lemma translatedX_add_of_mem (z : ℂ) {l : ℂ} (hl : l ∈ C.Λ) :
     C.translatedX (z + l) = C.translatedX z := by
   rw [translatedX, translatedX, add_right_comm, C.weierstrassP_add_coe (z + C.t) ⟨l, hl⟩]
 ```
-<sub>`frag:971db394` · L234–236 · uses [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad)</sub>
+<sub>`frag:971db394` · L234–236 · uses [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -148,7 +148,7 @@ lemma translatedX_neg (z : ℂ) : C.translatedX (-z) = C.translatedX z := by
   rw [translatedX, translatedX, show -z + C.t = -(z + C.t) + (C.t + C.t) by ring,
     C.weierstrassP_add_coe _ ⟨C.t + C.t, C.two_t_mem⟩, weierstrassP_neg]
 ```
-<sub>`frag:bafef972` · L239–242 · uses [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad)</sub>
+<sub>`frag:bafef972` · L239–242 · uses [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -174,7 +174,7 @@ lemma deriv_translatedX (z : ℂ) :
     deriv C.translatedX z = 2 * C.translatedY z + C.a₁ * C.translatedX z := by
   simp [translatedX.eq_unfold, translatedY, deriv_comp_add_const, fieldEq]
 ```
-<sub>`frag:1873aba3` · L245–250 · uses [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce)</sub>
+<sub>`frag:1873aba3` · L245–250 · uses [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`translatedY`](../Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

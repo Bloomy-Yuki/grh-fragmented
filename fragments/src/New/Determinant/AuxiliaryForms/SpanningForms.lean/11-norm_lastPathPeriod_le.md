@@ -38,6 +38,8 @@ content_hash: 832b252b13e6
 **Depends on:**
 - [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`lastPathBound`](02-lastPathBound.md#frag-f15033b1)
@@ -89,7 +91,7 @@ lemma norm_lastPathPeriod_le {Ψ : EdgeTuple (1 : D.MFoldTwist) → ℂ}
       weylNormSq (σ ∘ (D.lastPathToAlgForm z (y z)).val g) ≤ B z) :
     ‖σ (lastPathPeriod Ψ y)‖ ≤ exp (D.x ^ 200 * D.b ^ 2) * √(B false) * √(B true) := by
 ```
-<sub>`frag:46d085ca` · L340–351 · uses [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8), [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71), [`lastPathBound`](02-lastPathBound.md#frag-f15033b1), [`last`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-30a3e58d), [`FixedByOuterLevels`](../LastPath.lean/27-lastPathKernel-and-4-more.md#frag-48cc2137), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +7 more</sub>
+<sub>`frag:46d085ca` · L340–351 · uses [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8), [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71), [`lastPathBound`](02-lastPathBound.md#frag-f15033b1), [`last`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-30a3e58d) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -162,7 +164,7 @@ TODO(agent): one line saying what this block is.
     _ = n * (C * G ^ D.m * G ^ D.m) * √(B false) * √(B true) := by ring
     _ ≤ exp (D.x ^ 200 * D.b ^ 2) * √(B false) * √(B true) := by grw [hn_le, h_const]
 ```
-<sub>`frag:7a62836a` · L353–405 · uses [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`LastPathVector`](../LastPath.lean/14-LastPathVector-and-3-more.md#frag-75770549), [`weylNormSq`](../../../../Lib/GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +16 more</sub>
+<sub>`frag:7a62836a` · L353–405 · uses [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`LastPathVector`](../LastPath.lean/14-LastPathVector-and-3-more.md#frag-75770549), [`weylNormSq`](../../../../Lib/GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: dc2af7203931
 
 **Depends on:**
 - [`FrameMatrix`, `G₁`, `J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`RealPlace.subframeBlock`](21-RealPlace.subframeCols-and-1-more.md#frag-dfa8dba3)
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`RealPlace.IsTriangularBasis`](26-RealPlace.IsTriangularBasis.md#frag-5e012748)
@@ -79,7 +80,7 @@ lemma RealPlace.exists_isTriangularBasis {i : ℕ} {Z : 𝔰.FrameMatrix} (hi_le
     ∃ (ω : Matrix 𝔰.BesselIndex (Fin (i + 1)) ℂ) (L : Matrix (Fin (i + 1)) (Fin (i + 1)) ℂ),
       IsTriangularBasis hi_le y Z ω L := by
 ```
-<sub>`frag:79087de3` · L521–531 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`RealPlace.subframeBlock`](21-RealPlace.subframeCols-and-1-more.md#frag-dfa8dba3), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`RealPlace.IsTriangularBasis`](26-RealPlace.IsTriangularBasis.md#frag-5e012748)</sub>
+<sub>`frag:79087de3` · L521–531 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`RealPlace.subframeBlock`](21-RealPlace.subframeCols-and-1-more.md#frag-dfa8dba3), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`RealPlace.IsTriangularBasis`](26-RealPlace.IsTriangularBasis.md#frag-5e012748)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +128,7 @@ TODO(agent): one line saying what this block is.
   · simp [← Matrix.mul_assoc, h_products]
   · simpa [h_zero] using congrArg det hL
 ```
-<sub>`frag:3bfd3d42` · L533–560 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`RealPlace.frameLeftInverse`](11-RealPlace.frameLeftInverse.md#frag-bfe58368), [`RealPlace.dualProducts`](24-RealPlace.dualProducts.md#frag-33c8e085), [`RealPlace.J₁_mul_frameLeftInverse_conjTranspose`](15-RealPlace.J1_mul_frameLeftInverse_conjTranspose.md#frag-2d6bbbcf), [`RealPlace.J₁_mul_one_sub_J₁_mul`](14-RealPlace.J1_mul_coe-and-2-more.md#frag-aa50cec7), [`mul_mul_eq_of_mul_eq`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-aa7c0f1c), [`RealPlace.frameLeftInverse_mul_frameCols`](12-RealPlace.frameLeftInverse_mul_frameCols-and-3-more.md#frag-f3aa2002) +7 more</sub>
+<sub>`frag:3bfd3d42` · L533–560 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`RealPlace.frameLeftInverse`](11-RealPlace.frameLeftInverse.md#frag-bfe58368), [`RealPlace.dualProducts`](24-RealPlace.dualProducts.md#frag-33c8e085), [`RealPlace.J₁_mul_frameLeftInverse_conjTranspose`](15-RealPlace.J1_mul_frameLeftInverse_conjTranspose.md#frag-2d6bbbcf), [`RealPlace.J₁_mul_one_sub_J₁_mul`](14-RealPlace.J1_mul_coe-and-2-more.md#frag-aa50cec7), [`mul_mul_eq_of_mul_eq`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/16-inclMatrix_gram_eq_zero-and-6-more.md#frag-aa7c0f1c) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,7 @@ content_hash: 9f1293346057
 **Depends on:**
 - [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`sqrtNegDInE`](../PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-ad30895e) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 - [`α`](13-fragment.md#frag-ada03329)
 - [`relDifferentGen`](../PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
@@ -69,7 +70,7 @@ lemma v_neg_inv_sqrtNegDInE_mul_alpha_mul_star (w : FinPlace (P.E s)) :
         star (P.α s).val) w) =
       WithZero.exp (multiplicity w.asIdeal (differentIdeal ℤ (𝓞 (P.E s))) : ℤ) := by
 ```
-<sub>`frag:5ab3e585` · L432–439 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`sqrtNegDInE`](../PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-ad30895e), [`α`](13-fragment.md#frag-ada03329)</sub>
+<sub>`frag:5ab3e585` · L432–439 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`sqrtNegDInE`](../PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-ad30895e), [`α`](13-fragment.md#frag-ada03329)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +104,7 @@ TODO(agent): one line saying what this block is.
   rw [finAdele_mul_apply, finAdele_mul_apply, map_mul, map_mul, h_sqrt, mul_assoc, h_unit,
     ← mul_inv, mul_comm, h_different, WithZero.exp_neg, inv_inv]
 ```
-<sub>`frag:53bb82e9` · L441–454 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`relDifferentGen`](../PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282), [`sqrtNegDInE`](../PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-ad30895e), [`differentIdeal_eq_span_relDifferentGen_mul`](../PrimeDecomposition.lean/17-relDifferentGen_dvd_q1-and-5-more.md#frag-f9cbed7d), [`ne_zero_of_differentIdeal_eq_span`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/03-ne_zero_of_differentIdeal_eq_span-and-1-more.md#frag-438301e4), [`α`](13-fragment.md#frag-ada03329), [`v_alpha_mul_star_mul_relDifferentGen`](19-v_alpha_mul_star_mul_relDifferentGen.md#frag-e57186be), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +1 more</sub>
+<sub>`frag:53bb82e9` · L441–454 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`relDifferentGen`](../PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282), [`sqrtNegDInE`](../PrimeDecomposition.lean/07-betaKInE-and-1-more.md#frag-ad30895e), [`differentIdeal_eq_span_relDifferentGen_mul`](../PrimeDecomposition.lean/17-relDifferentGen_dvd_q1-and-5-more.md#frag-f9cbed7d), [`ne_zero_of_differentIdeal_eq_span`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/03-ne_zero_of_differentIdeal_eq_span-and-1-more.md#frag-438301e4), [`α`](13-fragment.md#frag-ada03329), [`v_alpha_mul_star_mul_relDifferentGen`](19-v_alpha_mul_star_mul_relDifferentGen.md#frag-e57186be) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

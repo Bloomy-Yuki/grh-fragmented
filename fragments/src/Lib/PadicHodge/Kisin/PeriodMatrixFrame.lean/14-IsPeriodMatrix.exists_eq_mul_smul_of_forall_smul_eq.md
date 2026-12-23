@@ -40,6 +40,7 @@ content_hash: a149701031cc
 - [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`Ainf`, `FrobGal`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`IsPeriodMatrix`](../PeriodMatrixBasis.lean/10-IsPeriodMatrix.md#frag-ec41f219) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`E`](../Charts.lean/20-E.md#frag-8b1e2845) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
@@ -71,7 +72,7 @@ lemma IsPeriodMatrix.exists_eq_mul_smul_of_forall_smul_eq {U Z : Matrix d d BPlu
     (g : Gp p) (hg : ∀ s : c.S, g • s.val = s) :
     ∃ ρ : Matrix d d Ainf, Q = ρ * ((1, g) : FrobGal) • Q := by
 ```
-<sub>`frag:0f3530a0` · L422–429 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`IsPeriodMatrix`](../PeriodMatrixBasis.lean/10-IsPeriodMatrix.md#frag-ec41f219), [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1) +1 more</sub>
+<sub>`frag:0f3530a0` · L422–429 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`IsPeriodMatrix`](../PeriodMatrixBasis.lean/10-IsPeriodMatrix.md#frag-ec41f219), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +109,7 @@ TODO(agent): one line saying what this block is.
   refine ⟨ρ, Matrix.ext fun i j ↦ ?_⟩
   simpa [smul_def, c.E_ne_zero, -Matrix.map_mul] using congrFun (congrFun hact i) j
 ```
-<sub>`frag:41f02377` · L431–447 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`FixesThetaZ`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-762add4d), [`theta_smul`](../../PeriodRings/Ainf.lean/37-frobEnd_eq_frobenius-and-9-more.md#frag-c807838a), [`FixesLambda`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-680346fe), [`IsPeriodMatrix.exists_mul_smul_eq_of_fixesThetaZ`](12-IsPeriodMatrix.exists_mul_smul_eq_of_fixesThetaZ.md#frag-85c801dc), [`E_ne_zero`](../PeriodMatrixBasis.lean/11-E_ne_zero-and-1-more.md#frag-9bbdcc3d)</sub>
+<sub>`frag:41f02377` · L431–447 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`FixesThetaZ`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-762add4d), [`theta_smul`](../../PeriodRings/Ainf.lean/37-frobEnd_eq_frobenius-and-9-more.md#frag-c807838a), [`FixesLambda`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-680346fe), [`IsPeriodMatrix.exists_mul_smul_eq_of_fixesThetaZ`](12-IsPeriodMatrix.exists_mul_smul_eq_of_fixesThetaZ.md#frag-85c801dc), [`E_ne_zero`](../PeriodMatrixBasis.lean/11-E_ne_zero-and-1-more.md#frag-9bbdcc3d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

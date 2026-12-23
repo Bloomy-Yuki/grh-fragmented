@@ -38,6 +38,7 @@ content_hash: 66b8585d8257
 
 **Depends on:**
 - [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2) · `src/Lib/General/Topology.lean`
 - [`New.Selmer.exists_procyclic_generator`](../../../General/Topology.lean/06-New.Selmer.exists_procyclic_generator.md#frag-3c2f1fbd) · `src/Lib/General/Topology.lean`
 
 **Used by:**
@@ -67,7 +68,7 @@ lemma exists_generator_mod_ker (hκ : Continuous κ) (hκ_four : ∀ g : Gal(Ω/
   Selmer.exists_procyclic_generator (κ.domRestrict H) hκ.continuousOn.domRestrict
     fun g ↦ hκ_four g
 ```
-<sub>`frag:fd5c0304` · L310–321 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`New.Selmer.exists_procyclic_generator`](../../../General/Topology.lean/06-New.Selmer.exists_procyclic_generator.md#frag-3c2f1fbd)</sub>
+<sub>`frag:fd5c0304` · L310–321 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2), [`New.Selmer.exists_procyclic_generator`](../../../General/Topology.lean/06-New.Selmer.exists_procyclic_generator.md#frag-3c2f1fbd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

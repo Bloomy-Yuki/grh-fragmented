@@ -38,8 +38,8 @@ content_hash: 1bf17f03143c
 **Source:** [`src/Lib/GaloisRep/Main/LocalConditions.lean` L340–358](../../../../../../src/Lib/GaloisRep/Main/LocalConditions.lean#L340-L358) · **File overview:** [LocalConditions.lean](README.md)
 
 **Depends on:**
-- [`PadicPlaceEmbedding`, `decompRep`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef)
-- [`Ω`, `decompGroup`, `ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`PadicPlaceEmbedding`, `_root_.New.GalRep`, `decompRep`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef)
+- [`ClosurePlace`, `Ω`, `decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`nearOne`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`PadicPlaceEmbedding.comap`](14-PadicPlaceEmbedding.comap.md#frag-47202dc8)
 - [`decompComap`](11-decompComap.md#frag-c1154537)
@@ -70,7 +70,7 @@ private lemma PadicPlaceEmbedding.map_nearOne_comap (L : PadicPlaceEmbedding E A
   obtain ⟨-, h_open, -⟩ := L.inducesPlace
   exact map_nearOne (decompComap c hφ) h_open.injective _
 ```
-<sub>`frag:cf45adc3` · L340–347 · uses [`PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`nearOne`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`PadicPlaceEmbedding.comap`](14-PadicPlaceEmbedding.comap.md#frag-47202dc8), [`decompComap`](11-decompComap.md#frag-c1154537), [`map_nearOne`](../../../PadicHodge/Crystalline/Basic.lean/40-map_nearOne.md#frag-c31dec7d)</sub>
+<sub>`frag:cf45adc3` · L340–347 · uses [`PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`nearOne`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`PadicPlaceEmbedding.comap`](14-PadicPlaceEmbedding.comap.md#frag-47202dc8), [`decompComap`](11-decompComap.md#frag-c1154537), [`map_nearOne`](../../../PadicHodge/Crystalline/Basic.lean/40-map_nearOne.md#frag-c31dec7d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +99,7 @@ private lemma toLin'_decompRep_comp_of_mem
       decompRep r' B g (P.toLin'.restrictScalars ℤ_[ℓ] x) := by
   simp [mulVec_mulVec, h_comm g hg]
 ```
-<sub>`frag:268ee1d1` · L350–358 · uses [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompRep`](02-_root_.New.GalRep-and-5-more.md#frag-28036318)</sub>
+<sub>`frag:268ee1d1` · L350–358 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`_root_.New.GalRep`](02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`decompRep`](02-_root_.New.GalRep-and-5-more.md#frag-28036318)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

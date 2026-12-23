@@ -37,8 +37,9 @@ content_hash: 0cd3d0e24577
 
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`QZChar`](../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`Ω`, `ClosurePlace`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`QZChar.symmetrise`, `QZChar.ideleChar`](06-QZChar.symmetrise-and-1-more.md#frag-7c0d0ada)
-- [`ClosurePlace`, `Ω`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsPlaceOver`](../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaGroup`](../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
@@ -90,7 +91,7 @@ lemma isStep_stepField [HasPrimitiveRoot5040 E] {p : ℕ} (hp : Nat.Prime p) (h�
       inertiaGroup Gal(Ω/E) A ≤ ker (symmetrise χ)) :
     IsStep (stepField χ) (ideleChar χ) ∧ Module.finrank E (stepField χ) = p := by
 ```
-<sub>`frag:54c0a896` · L458–471 · uses [`HasPrimitiveRoot5040`](../../Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`QZChar.symmetrise`](06-QZChar.symmetrise-and-1-more.md#frag-7c0d0ada), [`ClosurePlace`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsPlaceOver`](../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`inertiaGroup`](../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QZChar.ker`](../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0) +3 more</sub>
+<sub>`frag:54c0a896` · L458–471 · uses [`HasPrimitiveRoot5040`](../../Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`QZChar`](../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`Ω`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QZChar.symmetrise`](06-QZChar.symmetrise-and-1-more.md#frag-7c0d0ada), [`ClosurePlace`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsPlaceOver`](../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`inertiaGroup`](../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -158,7 +159,7 @@ end StepField
 
 end New
 ```
-<sub>`frag:42c9851a` · L473–520 · uses [`QZChar.stepField`](09-QZChar.stepField.md#frag-02e94216), [`Ω`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QZChar.toHom`](../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4978f937), [`QZChar.symmetrise`](06-QZChar.symmetrise-and-1-more.md#frag-7c0d0ada), [`ofZMod`](../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b), [`exists_ofZMod`](../../General/Groups/ProfiniteCharacters.lean/10-exists_ofZMod.md#frag-f673e55c), [`conjGal`](../../GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0), [`finrank_fixedFieldOf`](../Places/ProfiniteGalois.lean/14-fixedFieldOf_fixingSubgroup-and-3-more.md#frag-51dd5ddf) +12 more</sub>
+<sub>`frag:42c9851a` · L473–520 · uses [`QZChar.stepField`](09-QZChar.stepField.md#frag-02e94216), [`QZChar`](../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`Ω`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`QZChar.toHom`](../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4978f937), [`QZChar.symmetrise`](06-QZChar.symmetrise-and-1-more.md#frag-7c0d0ada), [`ofZMod`](../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b), [`exists_ofZMod`](../../General/Groups/ProfiniteCharacters.lean/10-exists_ofZMod.md#frag-f673e55c), [`conjGal`](../../GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

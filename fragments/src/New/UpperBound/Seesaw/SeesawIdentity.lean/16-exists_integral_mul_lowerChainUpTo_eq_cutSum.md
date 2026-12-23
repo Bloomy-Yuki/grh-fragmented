@@ -39,6 +39,8 @@ content_hash: 96e8d4229b03
 **Depends on:**
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`X`, `ϱ`, `Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610) · `src/New/UpperBound/Objects/Weights.lean`
 - [`GInf`, `G`, `stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -61,17 +63,23 @@ content_hash: 96e8d4229b03
 - [`mk_mem_cutPoints_zero`](../Cut.lean/09-mk_mem_cutPoints_zero-and-3-more.md#frag-91f5456f) · `src/New/UpperBound/Seesaw/Cut.lean`
 - [`integral_mul_liftY_poincareAt`](15-integral_mul_liftY_poincareAt.md#frag-821eb76b)
 - [`gradingY`](../EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`_root_.New.Grading.exists_integral_eq_sum_over_cut`](../IntegralAsCosetSum.lean/14-_root_.New.Grading.exists_integral_eq_sum_over_cut.md#frag-f53d3ee1) · `src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean`
 - [`integral_mul_liftY`](07-integral_mul_liftY.md#frag-483d85c3)
 - [`lt_m_of_le`](../Cut.lean/02-lt_m_of_le.md#frag-7cd3c510) · `src/New/UpperBound/Seesaw/Cut.lean`
 - [`unfoldStage`](../UnfoldingStages.lean/18-unfoldStageOn-and-1-more.md#frag-998f3963) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`IsStageCut`](../Cut.lean/04-IsStageCut.md#frag-ded3de8c) · `src/New/UpperBound/Seesaw/Cut.lean`
 - [`isStageCut_cutPoints`](../Cut.lean/07-isStageCut_cutPoints.md#frag-79b232fd) · `src/New/UpperBound/Seesaw/Cut.lean`
+- [`ratBessel`](../../../../Lib/Weil/Periods/Grading.lean/11-ratBessel.md#frag-a9be8114) · `src/Lib/Weil/Periods/Grading.lean`
 - [`fixesLeft_ratBessel_unfoldStage`, `unfoldStage_update`, `continuous_unfoldStage`](../UnfoldingStages.lean/21-unfoldStage_update-and-3-more.md#frag-a5a53394) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`coverMultiplicity`](../IntegralAsCosetSum.lean/02-coverMultiplicity.md#frag-3d6dbcf8) · `src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean`
+- [`besselFin`](../../../../Lib/Weil/Periods/Grading.lean/44-besselFin-and-1-more.md#frag-c4d1fa20) · `src/Lib/Weil/Periods/Grading.lean`
 - [`hasLatticeBounds_of_unfoldStage_ne_zero`](../UnfoldingStages.lean/39-hasLatticeBounds_of_unfoldStage_ne_zero.md#frag-5997472d) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`besselGroup`](../../../../Lib/Weil/Periods/Grading.lean/09-besselGroup.md#frag-1c1be7eb) · `src/Lib/Weil/Periods/Grading.lean`
+- [`besselMeasure`](../../../../Lib/Weil/Periods/BesselIntegral.lean/06-besselMeasure-and-3-more.md#frag-039abc3e) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 - [`integral_unfoldStageOn_mul_transposedLiftY`](13-integral_unfoldStageOn_mul_transposedLiftY.md#frag-4a6673e1)
 - [`unfoldStageOn_succ`](../UnfoldingStages.lean/19-unfoldStageOn_zero-and-1-more.md#frag-32eed14c) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`integrable_unfoldStage_mul`](12-integrable_unfoldStage_mul.md#frag-39be2bd8)
+- [`IsAutomorphic`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 
 **Used by:**
 - [`exists_lowerChainUpTo_poincareAt_eq`](21-exists_lowerChainUpTo_poincareAt_eq.md#frag-7ff744f0)
@@ -112,7 +120,7 @@ lemma exists_integral_mul_lowerChainUpTo_eq_cutSum
         z h * lowerChainUpTo ϑ (k + 1) (D.poincareAt g t φ) h ∂(D.spaceY (k + 1)).quotMeasure =
         c * cutSum ϑ (k + 1) (Nat.succ_le_succ hk) S := by
 ```
-<sub>`frag:f6e22836` · L424–448 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`signsY`](../../Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d), [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) +13 more</sub>
+<sub>`frag:f6e22836` · L424–448 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`columnCount`](../../Objects/Weights.lean/02-columnCount.md#frag-1fc6d610), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`signsY`](../../Objects/Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -192,7 +200,7 @@ TODO(agent): one line saying what this block is.
       (integrable_unfoldStage_mul ϑ t φ ξ y _ Y₀ z') h_cut.mem_iff_smul_mem h_cover_ne_zero
       fun x _ ↦ h_step x
 ```
-<sub>`frag:a0b56ab6` · L450–509 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af), [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae), [`chosenLevel`](../../Objects/LiftChains.lean/25-chosenLevel.md#frag-8c43dd59), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) +30 more</sub>
+<sub>`frag:a0b56ab6` · L450–509 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`levelY`](../../Objects/Rows.lean/21-levelY.md#frag-3dee62af), [`stdLevelIndex`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-4009a7ae) +38 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

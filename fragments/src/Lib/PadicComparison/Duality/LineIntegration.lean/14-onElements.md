@@ -38,6 +38,8 @@ content_hash: 495fb19859d8
 
 **Depends on:**
 - [`HasLineFormula`](../../../Cohomology/ProjectiveLine/ChernClass.lean/60-HasLineFormula.md#frag-73841b01) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`TorsionCoeff`](../../../Cohomology/TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`TorsionCoeff.onElements`](../../../Cohomology/TorsionTheories.lean/33-TorsionCoeff.onElements.md#frag-f4f6080a) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`isLerayHirschBasis_of_reprBy`](../../../Cohomology/LerayHirsch.lean/16-isLerayHirschBasis_of_reprBy.md#frag-1496d82e) · `src/Lib/Cohomology/LerayHirsch.lean`
 - [`bijective_iff_of_hasUniversalPoints`](13-bijective_iff_of_hasUniversalPoints.md#frag-54db2b01)
@@ -64,7 +66,7 @@ protected lemma onElements (h : M.HasLineFormula) {X : C ⥤ Type 1} :
   exact isLerayHirschBasis_of_reprBy fun c ↦
     (bijective_iff_of_hasUniversalPoints _ (hasUniversalPoints_reprBy_elements c)).mp (h _)
 ```
-<sub>`frag:a0734e6d` · L466–473 · uses [`HasLineFormula`](../../../Cohomology/ProjectiveLine/ChernClass.lean/60-HasLineFormula.md#frag-73841b01), [`TorsionCoeff.onElements`](../../../Cohomology/TorsionTheories.lean/33-TorsionCoeff.onElements.md#frag-f4f6080a), [`isLerayHirschBasis_of_reprBy`](../../../Cohomology/LerayHirsch.lean/16-isLerayHirschBasis_of_reprBy.md#frag-1496d82e), [`bijective_iff_of_hasUniversalPoints`](13-bijective_iff_of_hasUniversalPoints.md#frag-54db2b01), [`hasUniversalPoints_reprBy_elements`](../../../Cohomology/TorsionTheories.lean/13-hasUniversalPoints_reprBy_elements.md#frag-2d2b47c4)</sub>
+<sub>`frag:a0734e6d` · L466–473 · uses [`HasLineFormula`](../../../Cohomology/ProjectiveLine/ChernClass.lean/60-HasLineFormula.md#frag-73841b01), [`TorsionCoeff`](../../../Cohomology/TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`TorsionCoeff.onElements`](../../../Cohomology/TorsionTheories.lean/33-TorsionCoeff.onElements.md#frag-f4f6080a), [`isLerayHirschBasis_of_reprBy`](../../../Cohomology/LerayHirsch.lean/16-isLerayHirschBasis_of_reprBy.md#frag-1496d82e), [`bijective_iff_of_hasUniversalPoints`](13-bijective_iff_of_hasUniversalPoints.md#frag-54db2b01), [`hasUniversalPoints_reprBy_elements`](../../../Cohomology/TorsionTheories.lean/13-hasUniversalPoints_reprBy_elements.md#frag-2d2b47c4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ $$\sigma\langle\Theta_1v,\Theta_1w\rangle=\langle\sigma'\Theta_1v,\ \sigma\Theta
 **Source:** [`src/New/Reduction/Lattices/TwistedLattice.lean` L309–317](../../../../../../src/New/Reduction/Lattices/TwistedLattice.lean#L309-L317) · **File overview:** [TwistedLattice.lean](README.md)
 
 **Depends on:**
+- [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d)
 - [`conjCoord`](17-conjCoord-and-2-more.md#frag-2c191892)
 - [`conjAut`](06-conjAut.md#frag-7022e28e)
 
@@ -64,7 +65,7 @@ lemma map_inner_lift_one (σ : ℂ ≃+* ℂ) (v w : V) :
       star (L.conjCoord (conjAut σ) v) ⬝ᵥ L.gramMatrix.map (↑) *ᵥ L.conjCoord σ w := by
   simp [conjCoord, inner_eq, dotProduct, mulVec]
 ```
-<sub>`frag:c518ebd0` · L309–317 · uses [`conjCoord`](17-conjCoord-and-2-more.md#frag-2c191892), [`conjAut`](06-conjAut.md#frag-7022e28e)</sub>
+<sub>`frag:c518ebd0` · L309–317 · uses [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d), [`conjCoord`](17-conjCoord-and-2-more.md#frag-2c191892), [`conjAut`](06-conjAut.md#frag-7022e28e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

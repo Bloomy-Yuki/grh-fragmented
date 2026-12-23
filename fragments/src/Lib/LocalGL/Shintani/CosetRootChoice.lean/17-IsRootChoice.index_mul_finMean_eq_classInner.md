@@ -47,6 +47,7 @@ content_hash: 3fb760250c03
 
 **Used by:**
 - [`DescendsOnCoset.induce`](21-DescendsOnCoset.induce.md#frag-d95d41cf)
+- [`DescendsTo.card_mul_classInner`](../LiftingGreenCharacters.lean/18-DescendsTo.card_mul_classInner.md#frag-2aa37add) · `src/Lib/LocalGL/Shintani/LiftingGreenCharacters.lean`
 <!-- /frag:links -->
 
 <a id="frag-a7239945"></a>

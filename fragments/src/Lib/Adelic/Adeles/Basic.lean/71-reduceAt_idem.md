@@ -37,6 +37,7 @@ content_hash: ad23e0bca4bd
 
 **Depends on:**
 - [`reduceAt`](14-reduceAt-and-5-more.md#frag-489e4de1)
+- [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)
 - [`idem`](69-idem.md#frag-2ebffc9e)
 - [`idem_mem_Ô`](70-reduceAt_algebraMap-and-2-more.md#frag-3de53e6b)
 - [`LocInt`](04-LocField-and-5-more.md#frag-185d96c8)
@@ -67,7 +68,7 @@ lemma reduceAt_idem : reduceAt w ⟨idem S, idem_mem_Ô S⟩ = if w ∈ S then 1
     Subtype.ext (by simp [apply_ite Subtype.val])
   rw [h_comp, apply_ite (IsLocalRing.residue (LocInt w)), map_one, map_zero]
 ```
-<sub>`frag:154aaee7` · L1045–1054 · uses [`reduceAt`](14-reduceAt-and-5-more.md#frag-489e4de1), [`idem`](69-idem.md#frag-2ebffc9e), [`idem_mem_Ô`](70-reduceAt_algebraMap-and-2-more.md#frag-3de53e6b), [`LocInt`](04-LocField-and-5-more.md#frag-185d96c8), [`mem_Ô`](13-mem_O.md#frag-f5d1a4c4)</sub>
+<sub>`frag:154aaee7` · L1045–1054 · uses [`reduceAt`](14-reduceAt-and-5-more.md#frag-489e4de1), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d), [`idem`](69-idem.md#frag-2ebffc9e), [`idem_mem_Ô`](70-reduceAt_algebraMap-and-2-more.md#frag-3de53e6b), [`LocInt`](04-LocField-and-5-more.md#frag-185d96c8), [`mem_Ô`](13-mem_O.md#frag-f5d1a4c4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

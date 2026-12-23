@@ -38,6 +38,7 @@ content_hash: 5e6b0cb29655
 
 **Depends on:**
 - [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc)
+- [`FinPlace`, `𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsNeighbourVector.line`](14-IsNeighbourVector.line.md#frag-de877639)
 - [`LocField`, `ResField`, `LocInt`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`singleAdele`](../../Adelic/Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -65,7 +66,7 @@ lemma IsNeighbourVector.exists_smul_sub_mem (hb : IsNeighbourVector w b)
     (hx : IsNeighbourVector w x) (h_line : hb.line = hx.line) :
     ∃ c : LocField w, v c = 1 ∧ singleAdele w c • x - b ∈ stdLattice E n := by
 ```
-<sub>`frag:8e5a78f7` · L316–320 · uses [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc), [`IsNeighbourVector.line`](14-IsNeighbourVector.line.md#frag-de877639), [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`singleAdele`](../../Adelic/Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab), [`_root_.New.stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281)</sub>
+<sub>`frag:8e5a78f7` · L316–320 · uses [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsNeighbourVector.line`](14-IsNeighbourVector.line.md#frag-de877639), [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`singleAdele`](../../Adelic/Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab), [`_root_.New.stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
   simpa [Valuation.map_sub_swap v (b j w)] using
     (polarResidue_eq_mul_iff (hb.v_le j) (hx.v_le j) c).1 h_res
 ```
-<sub>`frag:5d3c6c81` · L322–333 · uses [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`polarResidue`](05-polarResidue-and-1-more.md#frag-7f905c55), [`LocInt`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`residue_eq_zero_iff_v_ne_one`](08-v_add_mul_le-and-4-more.md#frag-041ebccd), [`mem_Ô_of_eq_zero_of_ne`](02-mem_O-_of_eq_zero_of_ne-and-4-more.md#frag-e1566513), [`polarResidue_eq_mul_iff`](08-v_add_mul_le-and-4-more.md#frag-38239ed7)</sub>
+<sub>`frag:5d3c6c81` · L322–333 · uses [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`polarResidue`](05-polarResidue-and-1-more.md#frag-7f905c55), [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`LocInt`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`LocField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`residue_eq_zero_iff_v_ne_one`](08-v_add_mul_le-and-4-more.md#frag-041ebccd), [`mem_Ô_of_eq_zero_of_ne`](02-mem_O-_of_eq_zero_of_ne-and-4-more.md#frag-e1566513) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

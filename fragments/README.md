@@ -47,6 +47,8 @@ These are the first 15 of 113. The rest move up as you review.
 
 ## Map
 
+[`frag-graph.html`](frag-graph.html) shows all pages and their links as a 3D graph. Open it in a browser from a local copy; GitHub only shows its source.
+
 - [`scripts/`](scripts/README.md) · 1 fragment, 0 reviewed
   - [`PrintAxioms.lean`](scripts/PrintAxioms.lean/README.md) · 1 fragment, 0 reviewed
 - [`src/`](src/README.md) · 19656 fragments, 0 reviewed

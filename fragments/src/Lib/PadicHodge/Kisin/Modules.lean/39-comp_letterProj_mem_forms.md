@@ -37,8 +37,11 @@ content_hash: bd30ad3c6a09
 **Source:** [`src/Lib/PadicHodge/Kisin/Modules.lean` L694–701](../../../../../../src/Lib/PadicHodge/Kisin/Modules.lean#L694-L701) · **File overview:** [Modules.lean](README.md)
 
 **Depends on:**
-- [`forms`](09-Letter.stepBack-and-6-more.md#frag-dfd51aea)
+- [`Functional`, `forms`](09-Letter.stepBack-and-6-more.md#frag-c484559e)
+- [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7)
+- [`Coeffs`](06-Coeffs.md#frag-44653798)
 - [`letterProj`](13-kisinModule-and-9-more.md#frag-8951ef17)
+- [`Letter`](05-Letter-and-5-more.md#frag-4adbc929)
 - [`form_gal_smul`](34-form_gal_smul.md#frag-b8271dca)
 - [`mem_saturateBy_of_mem`](03-mem_saturateBy_of_mem-and-1-more.md#frag-97ece71c)
 - [`letterProj_mk_mem_ainfLattice`](38-mk_one_mem_ainfLattice-and-1-more.md#frag-0f39a876)
@@ -69,7 +72,7 @@ lemma comp_letterProj_mem_forms (h : μ ∈ L.forms) : μ ∘ₗ L.letterProj i 
     gal_smul_letterProj]
   simp
 ```
-<sub>`frag:f17892bd` · L694–701 · uses [`forms`](09-Letter.stepBack-and-6-more.md#frag-dfd51aea), [`letterProj`](13-kisinModule-and-9-more.md#frag-8951ef17), [`form_gal_smul`](34-form_gal_smul.md#frag-b8271dca), [`mem_saturateBy_of_mem`](03-mem_saturateBy_of_mem-and-1-more.md#frag-97ece71c), [`letterProj_mk_mem_ainfLattice`](38-mk_one_mem_ainfLattice-and-1-more.md#frag-0f39a876), [`gal_smul_letterProj`](22-gal_smul_letterProj.md#frag-59350947)</sub>
+<sub>`frag:f17892bd` · L694–701 · uses [`Functional`](09-Letter.stepBack-and-6-more.md#frag-c484559e), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`forms`](09-Letter.stepBack-and-6-more.md#frag-dfd51aea), [`letterProj`](13-kisinModule-and-9-more.md#frag-8951ef17), [`Letter`](05-Letter-and-5-more.md#frag-4adbc929), [`form_gal_smul`](34-form_gal_smul.md#frag-b8271dca), [`mem_saturateBy_of_mem`](03-mem_saturateBy_of_mem-and-1-more.md#frag-97ece71c) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

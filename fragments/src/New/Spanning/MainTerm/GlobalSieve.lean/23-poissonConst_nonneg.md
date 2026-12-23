@@ -38,6 +38,8 @@ content_hash: 8a148a3f602d
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`poissonConst`](22-GlobalHead-and-6-more.md#frag-b018be9f)
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`densitySum_succ_le_mul_densitySum_add`](31-densitySum_succ_le_mul_densitySum_add.md#frag-5c4c6330)
@@ -59,7 +61,7 @@ omit [WeilData E] in
 lemma poissonConst_nonneg (a : ℕ) : 0 ≤ S.poissonConst a :=
   div_nonneg (by positivity) (by positivity)
 ```
-<sub>`frag:af49aae7` · L579–581 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`poissonConst`](22-GlobalHead-and-6-more.md#frag-b018be9f)</sub>
+<sub>`frag:af49aae7` · L579–581 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`poissonConst`](22-GlobalHead-and-6-more.md#frag-b018be9f), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

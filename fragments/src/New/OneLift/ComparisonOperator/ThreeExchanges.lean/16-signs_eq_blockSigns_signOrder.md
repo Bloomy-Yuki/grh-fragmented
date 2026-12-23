@@ -37,7 +37,10 @@ content_hash: 148ab6be5139
 
 **Depends on:**
 - [`CarrierIndex`, `rowIndexOfNumber`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`padSigns`, `negIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-c6adba04) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`blockSigns`](../../../Determinant/Exchange/ExplicitMatching.lean/02-blockSigns-and-1-more.md#frag-fdb55e55) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
 - [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -66,7 +69,7 @@ negative basis vectors. -/
 lemma signs_eq_blockSigns_signOrder :
     (1 : D.CarrierIndex → ℤˣ) ⊕ᵥ (padSigns j ⊕ᵥ 1) = blockSigns (signOrder j) := by
 ```
-<sub>`frag:3c75c8f8` · L612–619 · uses [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`padSigns`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-c6adba04), [`blockSigns`](../../../Determinant/Exchange/ExplicitMatching.lean/02-blockSigns-and-1-more.md#frag-fdb55e55)</sub>
+<sub>`frag:3c75c8f8` · L612–619 · uses [`CarrierIndex`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-83b48789), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`padSigns`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-c6adba04), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`blockSigns`](../../../Determinant/Exchange/ExplicitMatching.lean/02-blockSigns-and-1-more.md#frag-fdb55e55)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +98,7 @@ TODO(agent): one line saying what this block is.
     simp [signOrder, signsW, rowIndexOfNumber, negIndex, apply_dite (padSigns j)]
     grind
 ```
-<sub>`frag:aab2132c` · L621–629 · uses [`blockSigns`](../../../Determinant/Exchange/ExplicitMatching.lean/02-blockSigns-and-1-more.md#frag-fdb55e55), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`rowIndexOfNumber`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-c30238aa), [`negIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-4a220a24), [`padSigns`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-c6adba04)</sub>
+<sub>`frag:aab2132c` · L621–629 · uses [`blockSigns`](../../../Determinant/Exchange/ExplicitMatching.lean/02-blockSigns-and-1-more.md#frag-fdb55e55), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`rowIndexOfNumber`](../ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-c30238aa), [`negIndex`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-4a220a24), [`padSigns`](../ExchangeData.lean/09-PadIndex-and-9-more.md#frag-c6adba04), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

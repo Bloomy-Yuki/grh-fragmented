@@ -38,7 +38,9 @@ content_hash: 25ee201dc273
 **Source:** [`src/New/Congruences/Lifting/CupOrthogonalityBounds.lean` L110–123](../../../../../../src/New/Congruences/Lifting/CupOrthogonalityBounds.lean#L110-L123) · **File overview:** [CupOrthogonalityBounds.lean](README.md)
 
 **Depends on:**
-- [`Letter`, `letterTeich`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Letter`, `LetterRoot`, `letterTeich`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`KummerChart.letterJumps`](02-IsTameType-and-1-more.md#frag-1bb8c9a4)
 - [`theta`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`FitsWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4) · `src/New/Congruences/Lifting/SidePoints.lean`
@@ -63,7 +65,7 @@ lemma KummerChart.mem_letterJumps {i : k.Letter} {u : ℤ} :
       u = 0 ∨ ∃ g : O →ₐ[ℤ_[p]] ℂ_[p], g ζ = (theta (k.letterTeich i) : ℂ_[p]) ∧ u ∈ U g := by
   simp [letterJumps]
 ```
-<sub>`frag:5685b425` · L110–115 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart.letterJumps`](02-IsTameType-and-1-more.md#frag-1bb8c9a4), [`theta`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`letterTeich`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-2b634752)</sub>
+<sub>`frag:5685b425` · L110–115 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KummerChart.letterJumps`](02-IsTameType-and-1-more.md#frag-1bb8c9a4), [`LetterRoot`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-9920853a), [`theta`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`letterTeich`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-2b634752)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +91,7 @@ lemma KummerChart.fitsWindows_letterJumps {η b W : ℕ} {ε : ℤˣ}
     FitsWindows η ε b W (k.letterJumps ζ U i) := by
   grind [mem_letterJumps]
 ```
-<sub>`frag:aa09e312` · L118–123 · uses [`FitsWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart.letterJumps`](02-IsTameType-and-1-more.md#frag-1bb8c9a4), [`KummerChart.mem_letterJumps`](#frag-5685b425)</sub>
+<sub>`frag:aa09e312` · L118–123 · uses [`FitsWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-aa2060a4), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KummerChart.letterJumps`](02-IsTameType-and-1-more.md#frag-1bb8c9a4), [`LetterRoot`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-9920853a), [`KummerChart.mem_letterJumps`](#frag-5685b425)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

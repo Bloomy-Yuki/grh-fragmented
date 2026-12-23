@@ -37,7 +37,10 @@ content_hash: 077b424ae3fe
 
 **Depends on:**
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`WeylIndex`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`New.weylRep`](../SchurMatrix.lean/29-New.weylRep.md#frag-01e75152) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
+- [`Space.weightRep`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 
 **Used by:**
 - [`New.exists_trace_mul_weightRep_eq_of_twistedNorm_eq`](../../../GaloisRep/BaseChange/TwistedTraceIdentity.lean/10-New.exists_trace_mul_weightRep_eq_of_twistedNorm_eq.md#frag-4011d192) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
@@ -68,7 +71,7 @@ lemma stdSpace_weightRep_apply :
   ext
   simp [stdSpace_ratEmbed_apply, starRingEnd_apply (R := E)]
 ```
-<sub>`frag:315dcef6` · L336–344 · uses [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`New.weylRep`](../SchurMatrix.lean/29-New.weylRep.md#frag-01e75152)</sub>
+<sub>`frag:315dcef6` · L336–344 · uses [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`WeylIndex`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`New.weylRep`](../SchurMatrix.lean/29-New.weylRep.md#frag-01e75152), [`Space.weightRep`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: 5f4319ccdb69
 
 **Depends on:**
 - [`placeSpace`](13-placeSpace.md#frag-fabe6882)
+- [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04)
+- [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`killingPlaces`, `finiteValueSubring`](18-killingPlaces-and-1-more.md#frag-52a01d1e)
 - [`exists_valuationSubring_eq_finiteValueSubring`](29-exists_valuationSubring_eq_finiteValueSubring.md#frag-c50ae303)
 
@@ -62,7 +64,7 @@ lemma finiteValueSubring_mem_or_inv_mem {x : placeSpace z ⟨R⟩}
   obtain ⟨V, -, -, h_eq, -⟩ := exists_valuationSubring_eq_finiteValueSubring hq
   simpa [h_eq] using V.mem_or_inv_mem t
 ```
-<sub>`frag:23314bc3` · L594–600 · uses [`placeSpace`](13-placeSpace.md#frag-fabe6882), [`killingPlaces`](18-killingPlaces-and-1-more.md#frag-52a01d1e), [`finiteValueSubring`](18-killingPlaces-and-1-more.md#frag-c989277f), [`exists_valuationSubring_eq_finiteValueSubring`](29-exists_valuationSubring_eq_finiteValueSubring.md#frag-c50ae303)</sub>
+<sub>`frag:23314bc3` · L594–600 · uses [`placeSpace`](13-placeSpace.md#frag-fabe6882), [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`killingPlaces`](18-killingPlaces-and-1-more.md#frag-52a01d1e), [`finiteValueSubring`](18-killingPlaces-and-1-more.md#frag-c989277f), [`exists_valuationSubring_eq_finiteValueSubring`](29-exists_valuationSubring_eq_finiteValueSubring.md#frag-c50ae303)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

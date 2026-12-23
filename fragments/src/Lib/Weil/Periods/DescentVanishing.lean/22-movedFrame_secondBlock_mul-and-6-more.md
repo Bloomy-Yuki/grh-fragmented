@@ -47,6 +47,7 @@ content_hash: 2a06f160738e
 - [`movedFrame`, `secondBlock`, `firstFrame`, `frameChar`, `frameWeight`](19-firstFrame-and-5-more.md#frag-c478fa7c)
 - [`mem_range_secondBlock`](21-mem_range_secondBlock.md#frag-53d0c837)
 - [`G.adeleMatrix_mul`](../../../Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`G.blockEmb`](../../Construction/ProductsAndTransport.lean/02-G.blockEmb.md#frag-16ea2710) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
@@ -79,7 +80,7 @@ lemma movedFrame_secondBlock_mul (v : G E (1 : n₂ → ℤˣ)) (h : G E (1 : n 
   rw [movedFrame, _root_.mul_inv_rev, adeleMatrix_mul, Matrix.mul_assoc, ← map_inv, h_fix,
     movedFrame]
 ```
-<sub>`frag:c3f0dd6a` · L478–484 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`movedFrame`](19-firstFrame-and-5-more.md#frag-c478fa7c), [`secondBlock`](19-firstFrame-and-5-more.md#frag-ed8b303e), [`firstFrame`](19-firstFrame-and-5-more.md#frag-6064eafe), [`mem_range_secondBlock`](21-mem_range_secondBlock.md#frag-53d0c837), [`G.adeleMatrix_mul`](../../../Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949)</sub>
+<sub>`frag:c3f0dd6a` · L478–484 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`movedFrame`](19-firstFrame-and-5-more.md#frag-c478fa7c), [`secondBlock`](19-firstFrame-and-5-more.md#frag-ed8b303e), [`firstFrame`](19-firstFrame-and-5-more.md#frag-6064eafe), [`mem_range_secondBlock`](21-mem_range_secondBlock.md#frag-53d0c837), [`G.adeleMatrix_mul`](../../../Adelic/Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

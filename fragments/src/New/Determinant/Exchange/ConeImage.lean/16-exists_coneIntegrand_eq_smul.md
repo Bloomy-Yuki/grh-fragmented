@@ -38,6 +38,8 @@ content_hash: 9799742a7595
 
 **Depends on:**
 - [`IsBaseAdapted`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
+- [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`New.maxCompact`](../../../../Lib/Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`HasPosMellinTransform`](11-HasPosMellinTransform.md#frag-6b39c7db)
 - [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c) · `src/Lib/Weil/DualPair/WeilAction.lean`
@@ -50,6 +52,7 @@ content_hash: 9799742a7595
 - [`targetWeight`](../../../../Lib/Weil/MixedModel/Slices.lean/09-targetWeight.md#frag-41edd5d6) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`exists_hasPosMellinTransform_mulVec_eq_smul`](14-exists_hasPosMellinTransform_mulVec_eq_smul.md#frag-81968a78)
 - [`conePoint`, `maxCompactInf`](04-maxCompactInf-and-1-more.md#frag-25d1d2d5)
+- [`HasPosMellinTransform.mul_sqrt_pow`](12-HasPosMellinTransform.mul_sqrt_pow.md#frag-ee7bd19b)
 - [`exists_realTargetZeroTerm_eq`](../../../../Lib/Weil/MixedModel/TargetZeroTerm.lean/08-exists_realTargetZeroTerm_eq.md#frag-32cb57a2) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
 - [`exists_slice_eq_smul_realPairWeil`](15-exists_slice_eq_smul_realPairWeil.md#frag-d7ae34a2)
 - [`lineTermReal`](../../../../Lib/Weil/MixedModel/Slices.lean/10-lineTermReal.md#frag-25f5f9b8) · `src/Lib/Weil/MixedModel/Slices.lean`
@@ -90,7 +93,7 @@ theorem exists_coneIntegrand_eq_smul [IsBaseAdapted A] [IsBaseAdapted X] (μ : I
             (ρ (κ, a) * ideleAbs (realIdele a) ^ z) •
               realPairWeil (targetWeight n μ) 0 (1, h) v := by
 ```
-<sub>`frag:cbc310a6` · L349–363 · uses [`IsBaseAdapted`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`New.maxCompact`](../../../../Lib/Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`HasPosMellinTransform`](11-HasPosMellinTransform.md#frag-6b39c7db), [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`_root_.New.Exchange.IsSchwartzVector`](../../../../Lib/Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`coneIntegrand`](../../../../Lib/SiegelWeil/Tower/RealConeIntegral.lean/04-coneIntegrand-and-2-more.md#frag-0faa9994), [`ideleAbs`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40) +3 more</sub>
+<sub>`frag:cbc310a6` · L349–363 · uses [`IsBaseAdapted`](../../../../Lib/Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`New.maxCompact`](../../../../Lib/Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`HasPosMellinTransform`](11-HasPosMellinTransform.md#frag-6b39c7db), [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`_root_.New.Exchange.IsSchwartzVector`](../../../../Lib/Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -148,7 +151,7 @@ TODO(agent): one line saying what this block is.
     linear_combination (N ^ z : ℝ) * β x * √N ^ card n * h_phase
   exact ⟨h, by rw [h_levi, ← Complex.coe_smul, ← Complex.coe_smul, smul_smul, smul_smul, h_scalar]⟩
 ```
-<sub>`frag:1b070acf` · L365–402 · uses [`targetWeight`](../../../../Lib/Weil/MixedModel/Slices.lean/09-targetWeight.md#frag-41edd5d6), [`exists_hasPosMellinTransform_mulVec_eq_smul`](14-exists_hasPosMellinTransform_mulVec_eq_smul.md#frag-81968a78), [`conePoint`](04-maxCompactInf-and-1-more.md#frag-25d1d2d5), [`ideleAbs`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`realIdele`](../../../../Lib/SiegelWeil/Tower/RealConeIntegral.lean/02-realIdele.md#frag-6910d636), [`exists_realTargetZeroTerm_eq`](../../../../Lib/Weil/MixedModel/TargetZeroTerm.lean/08-exists_realTargetZeroTerm_eq.md#frag-32cb57a2), [`exists_slice_eq_smul_realPairWeil`](15-exists_slice_eq_smul_realPairWeil.md#frag-d7ae34a2), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) +12 more</sub>
+<sub>`frag:1b070acf` · L365–402 · uses [`targetWeight`](../../../../Lib/Weil/MixedModel/Slices.lean/09-targetWeight.md#frag-41edd5d6), [`exists_hasPosMellinTransform_mulVec_eq_smul`](14-exists_hasPosMellinTransform_mulVec_eq_smul.md#frag-81968a78), [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`conePoint`](04-maxCompactInf-and-1-more.md#frag-25d1d2d5), [`ideleAbs`](../../../../Lib/Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40), [`realIdele`](../../../../Lib/SiegelWeil/Tower/RealConeIntegral.lean/02-realIdele.md#frag-6910d636), [`HasPosMellinTransform.mul_sqrt_pow`](12-HasPosMellinTransform.mul_sqrt_pow.md#frag-ee7bd19b) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

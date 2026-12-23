@@ -38,6 +38,8 @@ content_hash: 9b267754d6a1
 
 **Depends on:**
 - [`stringReversal`, `mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db) · `src/Lib/Weil/Periods/Grading.lean`
 - [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb) · `src/Lib/Weil/Periods/Grading.lean`
@@ -45,12 +47,16 @@ content_hash: 9b267754d6a1
 - [`𝔸`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`constTerm`](11-Space.ratParabolic-and-4-more.md#frag-a3054d9a)
 - [`twistedPairWeil`](../../DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-68058b4d) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`exists_splitting_k_eq_inclMatrix`](14-exists_splitting_k_eq_inclMatrix.md#frag-07fc02b8)
 - [`constTerm_mul_of_zeroTerm_eq`](28-constTerm_mul_of_zeroTerm_eq.md#frag-a02baad1)
-- [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`G.onHom`](../../DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`hasDegreeGe_ratCoordMatrix_onHom_sub_one`](30-hasDegreeGe_ratCoordMatrix_onHom_sub_one.md#frag-5c90c9d1)
 - [`J_inv_mul_k_mul_eq_diagonal`](15-J_inv_mul_k_mul_eq_diagonal.md#frag-347f54ee)
+- [`HasDegreeGe.mul`](../Grading.lean/13-HasDegreeGe.mul.md#frag-16a67854) · `src/Lib/Weil/Periods/Grading.lean`
+- [`zeroTerm`](../../MixedModel/ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`det_eq_one_of_hasDegreeGe_one`, `det_ratCoordMatrix`](04-det_ratCoordMatrix-and-2-more.md#frag-3e1a47ad)
 - [`zeroTerm_omega_of_inclMatrix`](08-zeroTerm_omega_of_inclMatrix.md#frag-ace32376)
 - [`pairWeil_apply`](../../DualPair/WeilAction.lean/11-pairChar_apply-and-2-more.md#frag-fe02d217) · `src/Lib/Weil/DualPair/WeilAction.lean`
@@ -83,7 +89,7 @@ lemma constTerm_mul_of_mem_unipotent (hd : ∀ b : ι', d (Y'.stringReversal b) 
       Y.constTerm d (twistedPairWeil α (g, h) f)
         (V'.ratCoordMatrix δ⁻¹ * (w * V.ratCoordMatrix γ)) := by
 ```
-<sub>`frag:92d5f898` · L795–805 · uses [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`constTerm`](11-Space.ratParabolic-and-4-more.md#frag-a3054d9a), [`twistedPairWeil`](../../DualPair/WeilAction.lean/37-homAtPoint-and-2-more.md#frag-68058b4d)</sub>
+<sub>`frag:92d5f898` · L795–805 · uses [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`unipotent`](../Grading.lean/06-unipotent.md#frag-2b9ea3db), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +132,7 @@ TODO(agent): one line saying what this block is.
   simp [pairWeil_apply, det_eq_one_of_hasDegreeGe_one hδ,
     det_eq_one_of_hasDegreeGe_one (Y.mem_unipotent.1 hγ), h_omega]
 ```
-<sub>`frag:9a8092dc` · L807–829 · uses [`exists_splitting_k_eq_inclMatrix`](14-exists_splitting_k_eq_inclMatrix.md#frag-07fc02b8), [`constTerm_mul_of_zeroTerm_eq`](28-constTerm_mul_of_zeroTerm_eq.md#frag-a02baad1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`G.onHom`](../../DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6), [`hasDegreeGe_ratCoordMatrix_onHom_sub_one`](30-hasDegreeGe_ratCoordMatrix_onHom_sub_one.md#frag-5c90c9d1) +7 more</sub>
+<sub>`frag:9a8092dc` · L807–829 · uses [`exists_splitting_k_eq_inclMatrix`](14-exists_splitting_k_eq_inclMatrix.md#frag-07fc02b8), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`constTerm_mul_of_zeroTerm_eq`](28-constTerm_mul_of_zeroTerm_eq.md#frag-a02baad1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`G.onHom`](../../DualPair/Defs.lean/04-G.onHom-and-2-more.md#frag-971b9551), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

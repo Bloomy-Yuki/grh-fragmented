@@ -37,8 +37,8 @@ content_hash: a0624191397c
 
 **Depends on:**
 - [`IsHeckeOfType`, `eulerProd`, `heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_analyticAt_one_eulerProd`](27-exists_analyticAt_one_eulerProd.md#frag-3b7d5105)
-- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`eulerProd_eq_exp`](../EulerProduct.lean/11-eulerProd_eq_exp.md#frag-02902aee) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`norm_heckeCoeff_le`](10-norm_heckeCoeff_le-and-1-more.md#frag-6904d211)
 
@@ -64,7 +64,7 @@ is the limit of the product as `s' → s` with `s' > 1`. This function is contin
 lemma continuousOn_eulerProd (h : IsHeckeOfType ψ n) (hS : S.Finite) (hψ_ne : ψ ≠ 1) :
     ContinuousOn (eulerProd (heckeCoeff ψ S)) (Set.Ici 1) := by
 ```
-<sub>`frag:a26322c7` · L886–892 · uses [`IsHeckeOfType`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e), [`eulerProd`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7)</sub>
+<sub>`frag:a26322c7` · L886–892 · uses [`IsHeckeOfType`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`eulerProd`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +101,7 @@ TODO(agent): one line saying what this block is.
   · exact ⟨F 1, hE_lim⟩
   · exact ⟨E s, (hE_cont hs).continuousWithinAt⟩
 ```
-<sub>`frag:fd56efbf` · L894–910 · uses [`exists_analyticAt_one_eulerProd`](27-exists_analyticAt_one_eulerProd.md#frag-3b7d5105), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7), [`eulerProd`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`eulerProd_eq_exp`](../EulerProduct.lean/11-eulerProd_eq_exp.md#frag-02902aee), [`norm_heckeCoeff_le`](10-norm_heckeCoeff_le-and-1-more.md#frag-6904d211)</sub>
+<sub>`frag:fd56efbf` · L894–910 · uses [`exists_analyticAt_one_eulerProd`](27-exists_analyticAt_one_eulerProd.md#frag-3b7d5105), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`eulerProd`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`eulerProd_eq_exp`](../EulerProduct.lean/11-eulerProd_eq_exp.md#frag-02902aee), [`norm_heckeCoeff_le`](10-norm_heckeCoeff_le-and-1-more.md#frag-6904d211)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

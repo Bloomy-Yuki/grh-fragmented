@@ -39,11 +39,14 @@ content_hash: ad52c75a4d3e
 - [`GlModule`](../../Rigidity/RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`blockDiagAlg`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`GlModule.E`](../../Rigidity/RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`mem_blockDiagAlg`](../MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-af570852) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 - [`apply_eq_sum`](../../Rigidity/RepresentationsAndCasimirs.lean/10-map_single_mul_single-and-3-more.md#frag-df21f9c9) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`HCParam.IsKHighest.coef_mul_triangular`](17-HCParam.IsKHighest.coef_mul_triangular.md#frag-d95470ee)
+- [`HCParam.IsKHighest.apply_lowerLiePart_zero`](20-HCParam.IsKHighest.apply_lowerLiePart_zero.md#frag-ef8310f8)
 <!-- /frag:links -->
 
 <a id="frag-b7e417c9"></a>
@@ -64,7 +67,7 @@ theorem HCParam.IsKHighest.apply_triangular (ho : o.Injective) {ρ : GlModule n 
     (hY_block : Y ∈ blockDiagAlg ε') (hY_tri : Y.BlockTriangular o) :
     ρ Y x = (∑ a : n, u a * Y a a) • x := by
 ```
-<sub>`frag:b7e417c9` · L346–353 · uses [`GlModule`](../../Rigidity/RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`blockDiagAlg`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07)</sub>
+<sub>`frag:b7e417c9` · L346–353 · uses [`GlModule`](../../Rigidity/RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`toHCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`blockDiagAlg`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`HCParam.IsKHighest`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

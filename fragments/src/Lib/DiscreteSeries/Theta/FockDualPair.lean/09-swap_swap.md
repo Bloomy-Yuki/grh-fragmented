@@ -37,6 +37,7 @@ content_hash: 40d77cccf77f
 
 **Depends on:**
 - [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720)
+- [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7)
 
 **Used by:**
 - [`IsMatch.three_mul_sum_sq_sub`](../CasimirComparison.lean/10-IsMatch.three_mul_sum_sq_sub.md#frag-0261deae) · `src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`
@@ -62,7 +63,7 @@ theorem swap_swap : T.swap.swap = T := by
   simp only [swap, neg_neg]
   rfl
 ```
-<sub>`frag:23995e44` · L157–160 · uses [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720)</sub>
+<sub>`frag:23995e44` · L157–160 · uses [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

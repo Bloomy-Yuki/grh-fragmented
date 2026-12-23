@@ -41,6 +41,7 @@ where $\Phi_{q_1}$ is the cyclotomic polynomial. This is what identifies $\opera
 
 **Depends on:**
 - [`q₁`](07-q1.md#frag-5634b076)
+- [`New.Parameters`](02-New.Parameters.md#frag-672c2ade)
 - [`K`](13-K-and-1-more.md#frag-ae0a4037)
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`cycloField`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-2cc8bc67) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
@@ -71,7 +72,7 @@ number. For `P.q₁ s = q₀ * towerDeg s`, the cyclotomic polynomial of order `
 over the quadratic field `P.K = ℚ(√-d)`. -/
 lemma irreducible_cyclotomic : Irreducible (cyclotomic (P.q₁ s) P.K) := by
 ```
-<sub>`frag:c1a07eef` · L236–239 · uses [`q₁`](07-q1.md#frag-5634b076), [`K`](13-K-and-1-more.md#frag-ae0a4037)</sub>
+<sub>`frag:c1a07eef` · L236–239 · uses [`q₁`](07-q1.md#frag-5634b076), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`K`](13-K-and-1-more.md#frag-ae0a4037)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +110,7 @@ Proof by a degree count over $\mathbb Q(\zeta_d)$.
     (QuadField.embOfPrimitiveRoot P.d (zeta_spec P.d ℚ M)).toRingHom (cyclotomic (P.q₁ s) P.K) ?_
   simpa using h_assoc.irreducible (minpoly.irreducible (.of_finite M _))
 ```
-<sub>`frag:275315bb` · L241–261 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cycloField`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-2cc8bc67), [`q₁`](07-q1.md#frag-5634b076), [`totient_mul_totient_le_finrank`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/05-totient_mul_totient_le_finrank.md#frag-e3e1042d), [`coprime_q₁_d`](14-q1_mul_d_dvd_q2-and-1-more.md#frag-63d6a497), [`K`](13-K-and-1-more.md#frag-ae0a4037), [`embOfPrimitiveRoot`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/11-embOfPrimitiveRoot.md#frag-84c271a9)</sub>
+<sub>`frag:275315bb` · L241–261 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cycloField`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/23-cycloGalGroup-and-1-more.md#frag-2cc8bc67), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`q₁`](07-q1.md#frag-5634b076), [`totient_mul_totient_le_finrank`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/05-totient_mul_totient_le_finrank.md#frag-e3e1042d), [`coprime_q₁_d`](14-q1_mul_d_dvd_q2-and-1-more.md#frag-63d6a497), [`K`](13-K-and-1-more.md#frag-ae0a4037), [`embOfPrimitiveRoot`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/11-embOfPrimitiveRoot.md#frag-84c271a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

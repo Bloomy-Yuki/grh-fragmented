@@ -40,6 +40,7 @@ content_hash: 4feec0a9b42a
 - [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`galOfPlaceInt`](27-galOfPlaceInt.md#frag-bb392815)
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`zetaInt`](05-zetaInt.md#frag-fa46a62f)
 - [`isPrimitiveRoot_zetaInt`](06-coe_zetaInt-and-1-more.md#frag-aef9ba3b)
 - [`placeMulEquiv`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-d177cec8) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
@@ -68,7 +69,7 @@ lemma map_galOfPlaceInt_zetaInt_inj [IsDomain R] (φ : 𝓞 (P.E s) →+* R) (hp
     (u : P.Φ s) :
     φ (galOfPlaceInt v (P.zetaInt s)) = φ (galOfPlaceInt u (P.zetaInt s)) ↔ v = u := by
 ```
-<sub>`frag:d980b5a8` · L607–614 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`galOfPlaceInt`](27-galOfPlaceInt.md#frag-bb392815), [`zetaInt`](05-zetaInt.md#frag-fa46a62f)</sub>
+<sub>`frag:d980b5a8` · L607–614 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`galOfPlaceInt`](27-galOfPlaceInt.md#frag-bb392815), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`zetaInt`](05-zetaInt.md#frag-fa46a62f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

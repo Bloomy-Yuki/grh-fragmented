@@ -37,8 +37,8 @@ content_hash: 9633a9e52de5
 
 **Depends on:**
 - [`map`](13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0)
-- [`TotalH`, `H.add`](09-H.add-and-2-more.md#frag-77e5d8a2)
 - [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`TotalH`, `H.add`](09-H.add-and-2-more.md#frag-77e5d8a2)
 - [`mapExactFunctor_mapExactFunctor`](../../Etale/Basic.lean/31-mapExactFunctor_mapExactFunctor.md#frag-ce9a3a00) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
@@ -67,7 +67,7 @@ lemma map_def :
   unfold map
   exact exists_eq.choose_spec
 ```
-<sub>`frag:c0fc2302` · L187–193 · uses [`map`](13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2)</sub>
+<sub>`frag:c0fc2302` · L187–193 · uses [`map`](13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

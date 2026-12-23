@@ -38,6 +38,7 @@ content_hash: 8c403b096d64
 **Depends on:**
 - [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`squarePair`](17-squarePair.md#frag-898cc3d9)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`doublingForms`](../Doubling.lean/08-doublingForms.md#frag-c5df0817) · `src/Lib/CM/Integrality/Doubling.lean`
 - [`squarePair_two_mul`](22-squarePair_two_mul.md#frag-f3d3d6c8)
 
@@ -63,7 +64,7 @@ lemma squarePair_two_pow_mul [PrimeSevenModEight d] (u : ℂ) (j : ℕ) :
   | zero => simp
   | succ j ih => rw [Function.iterate_succ_apply', ← ih, ← squarePair_two_mul, pow_succ', mul_assoc]
 ```
-<sub>`frag:223fb4b1` · L359–366 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`squarePair`](17-squarePair.md#frag-898cc3d9), [`doublingForms`](../Doubling.lean/08-doublingForms.md#frag-c5df0817), [`squarePair_two_mul`](22-squarePair_two_mul.md#frag-f3d3d6c8)</sub>
+<sub>`frag:223fb4b1` · L359–366 · uses [`PrimeSevenModEight`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`squarePair`](17-squarePair.md#frag-898cc3d9), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`doublingForms`](../Doubling.lean/08-doublingForms.md#frag-c5df0817), [`squarePair_two_mul`](22-squarePair_two_mul.md#frag-f3d3d6c8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

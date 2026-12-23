@@ -38,11 +38,15 @@ content_hash: 93cc6e7f47a7
 
 **Depends on:**
 - [`IsRiemannTuple`](03-IsRiemannTuple.md#frag-99bcdecf)
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`ThetaTorus`](../../ThetaModuli/PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`thetaProduct`](05-doubledCoeffs-and-1-more.md#frag-0fab3b6b)
+- [`RealComplexForm.thetaShift`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-9f8027c5) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`frameTorsionClass`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`ratLift`](../../ThetaModuli/PELThetaTori.lean/19-PEL.rTorsion-and-1-more.md#frag-df734ee5) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
-- [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`PeriodMap.intAction`](../../ThetaModuli/PELThetaTori.lean/21-PeriodMap.intAction.md#frag-47a7dcba) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`toRealVectors_smul`](../../Uniformisation/AdelicFrames.lean/21-ker_frameTorsionClass_one-and-6-more.md#frag-fcb50efb) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`torsionLift`, `periodPoint`](../../ThetaModuli/PELThetaTori.lean/23-latticeOver-and-4-more.md#frag-c34e8c85) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
@@ -81,7 +85,7 @@ lemma thetaShift_thetaProduct {p : K → 𝓞 E × 𝓞 E} (hp : IsRiemannTuple 
       x.multiplier u ^ D.paddedNorm * x.automorphyForm.riemannPhase y (x.torsionLift t) *
         x.thetaProduct p μ' w z := by
 ```
-<sub>`frag:3633e2bb` · L121–136 · uses [`IsRiemannTuple`](03-IsRiemannTuple.md#frag-99bcdecf), [`thetaProduct`](05-doubledCoeffs-and-1-more.md#frag-0fab3b6b)</sub>
+<sub>`frag:3633e2bb` · L121–136 · uses [`IsRiemannTuple`](03-IsRiemannTuple.md#frag-99bcdecf), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`ThetaTorus`](../../ThetaModuli/PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`thetaProduct`](05-doubledCoeffs-and-1-more.md#frag-0fab3b6b), [`RealComplexForm.thetaShift`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-9f8027c5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -167,7 +171,7 @@ TODO(agent): one line saying what this block is.
   rw [h_translate, prod_congr rfl fun k _ ↦ congrFun (h_shift k) _]
   simp only [Pi.smul_apply, smul_eq_mul, thetaProduct, ← h_multiplier, ← h_phase, prod_mul_distrib]
 ```
-<sub>`frag:2afd412b` · L138–203 · uses [`frameTorsionClass`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243), [`ratLift`](../../ThetaModuli/PELThetaTori.lean/19-PEL.rTorsion-and-1-more.md#frag-df734ee5), [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PeriodMap.intAction`](../../ThetaModuli/PELThetaTori.lean/21-PeriodMap.intAction.md#frag-47a7dcba), [`toRealVectors_smul`](../../Uniformisation/AdelicFrames.lean/21-ker_frameTorsionClass_one-and-6-more.md#frag-fcb50efb), [`torsionLift`](../../ThetaModuli/PELThetaTori.lean/23-latticeOver-and-4-more.md#frag-c34e8c85), [`PEL.rescaledBeta`](../../ThetaModuli/PELThetaTori.lean/17-PEL.rescaledBeta.md#frag-b2663af6) +4 more</sub>
+<sub>`frag:2afd412b` · L138–203 · uses [`frameTorsionClass`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ratLift`](../../ThetaModuli/PELThetaTori.lean/19-PEL.rTorsion-and-1-more.md#frag-df734ee5), [`AdelicTorsion`](../../Uniformisation/AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-b1cf3bb1), [`ThetaTorus`](../../ThetaModuli/PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`PeriodMap.intAction`](../../ThetaModuli/PELThetaTori.lean/21-PeriodMap.intAction.md#frag-47a7dcba) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

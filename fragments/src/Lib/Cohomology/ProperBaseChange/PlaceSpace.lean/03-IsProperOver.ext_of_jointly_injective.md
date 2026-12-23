@@ -38,10 +38,13 @@ content_hash: d51fa4ae4fc6
 
 **Depends on:**
 - [`IsProperOver`](02-IsProperOver.md#frag-db11591f)
+- [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
 - [`exists_valuativeLift_hasCohomDenseImage`](../../Etale/ProperFunctors.lean/25-exists_valuativeLift_hasCohomDenseImage.md#frag-86aa2e96) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`IsProperOver.injective_map_valuationSubring`](04-IsProperOver.injective_map_valuationSubring.md#frag-bc0b9e0b)
+- [`New.Variety.cancels_quotient_of_congruenceRelation`](../../../PadicComparison/CrystallineFrobenius.lean/04-New.Variety.cancels_quotient_of_congruenceRelation.md#frag-78bce03d) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`PadicTest.bijective_generic_points`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/02-PadicTest.bijective_generic_points.md#frag-ab4ba887) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-41fb5df9"></a>
@@ -66,7 +69,7 @@ lemma IsProperOver.ext_of_jointly_injective (hs : IsProperOver s) {J : Sort*} {K
     hπ c fun j ↦ (hI (K j) (π j)).mp (h_eq j) hc
   simpa using (hI C (𝟙 C)).mpr h_le
 ```
-<sub>`frag:41fb5df9` · L63–74 · uses [`IsProperOver`](02-IsProperOver.md#frag-db11591f)</sub>
+<sub>`frag:41fb5df9` · L63–74 · uses [`IsProperOver`](02-IsProperOver.md#frag-db11591f), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

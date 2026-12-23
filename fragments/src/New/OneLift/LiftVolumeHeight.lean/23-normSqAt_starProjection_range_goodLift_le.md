@@ -38,6 +38,8 @@ content_hash: 9deb3f77087b
 
 **Depends on:**
 - [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`descentPair`](../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
 - [`e₀`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/25-e0.md#frag-41323edd) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
@@ -47,6 +49,7 @@ content_hash: 9deb3f77087b
 - [`normSqAt_starProjection_le`](../TestedForms.lean/31-normSqAt_starProjection_le.md#frag-1f8bf037) · `src/New/OneLift/TestedForms.lean`
 - [`isCentralProj_e₀`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/26-isCentralProj_e0.md#frag-d335cf28) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`range_goodLift_le_range_inf_ker`](22-range_goodLift_le_range_inf_ker.md#frag-da473c81)
+- [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
 - [`IsComparisonOperator.norm_map_det_liftCompression_le`](27-IsComparisonOperator.norm_map_det_liftCompression_le.md#frag-c929bd04)
@@ -72,7 +75,7 @@ lemma normSqAt_starProjection_range_goodLift_le {j : D.LiftIndex} {ϑ : D.Twist}
   exact normSqAt_starProjection_le _ hw hw_off D.isCentralProj_e₀
     (range_goodLift_le_range_inf_ker hw hw_off) hy σ
 ```
-<sub>`frag:cf5c2b79` · L634–643 · uses [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`descentPair`](../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`e₀`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/25-e0.md#frag-41323edd), [`goodLift`](../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a), [`normSqAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/37-normSqAt.md#frag-76109ed1), [`frequently_isSplit_notMem_places`](../../Congruences/GaloisRepresentations/SelmerHypotheses.lean/40-frequently_isSplit_notMem_places.md#frag-bdd7783e), [`normSqAt_starProjection_le`](../TestedForms.lean/31-normSqAt_starProjection_le.md#frag-1f8bf037) +2 more</sub>
+<sub>`frag:cf5c2b79` · L634–643 · uses [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`descentPair`](../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`e₀`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/25-e0.md#frag-41323edd), [`goodLift`](../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a), [`normSqAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/37-normSqAt.md#frag-76109ed1) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

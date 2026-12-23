@@ -38,6 +38,7 @@ content_hash: ebff29e9ba01
 
 **Depends on:**
 - [`IsLargeDegree`](17-IsLargeDegree.md#frag-6bab0fef)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`two_le_card_letters`](18-card_isEven_add_self-and-1-more.md#frag-508c7f5f)
 - [`two_le_rank`, `four_le_mul`](22-congruencePrecision_le_mul_log-and-3-more.md#frag-71d96d4b)
@@ -64,7 +65,7 @@ has `q = P ^ N` elements. Let the degree `n` be large: `0 < r ≤ k / 2`, `0 < �
 lemma mul_degree_add_lt_P_pow (h_large : T.IsLargeDegree k n r θ) {ℓ : ℕ} (hℓ : ℓ + ℓ = N) :
     N * k * (ℓ + 2) * n + n + k < T.P ^ ℓ := by
 ```
-<sub>`frag:cfdf3ee8` · L532–538 · uses [`IsLargeDegree`](17-IsLargeDegree.md#frag-6bab0fef), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac)</sub>
+<sub>`frag:cfdf3ee8` · L532–538 · uses [`IsLargeDegree`](17-IsLargeDegree.md#frag-6bab0fef), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +102,7 @@ TODO(agent): one line saying what this block is.
     _ ≤ n ^ 2 := by grw [h_sq, sq n]
     _ ≤ T.P ^ ℓ := h_sqrt
 ```
-<sub>`frag:8c1ebec7` · L540–556 · uses [`two_le_card_letters`](18-card_isEven_add_self-and-1-more.md#frag-508c7f5f), [`two_le_rank`](22-congruencePrecision_le_mul_log-and-3-more.md#frag-71d96d4b), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`four_le_mul`](22-congruencePrecision_le_mul_log-and-3-more.md#frag-9c865080), [`mul_pow_le_degree`](23-mul_pow_le_degree.md#frag-793035b6)</sub>
+<sub>`frag:8c1ebec7` · L540–556 · uses [`two_le_card_letters`](18-card_isEven_add_self-and-1-more.md#frag-508c7f5f), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`two_le_rank`](22-congruencePrecision_le_mul_log-and-3-more.md#frag-71d96d4b), [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac), [`four_le_mul`](22-congruencePrecision_le_mul_log-and-3-more.md#frag-9c865080), [`mul_pow_le_degree`](23-mul_pow_le_degree.md#frag-793035b6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

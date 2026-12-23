@@ -39,7 +39,15 @@ content_hash: 7e2f654bf12e
 - [`PadicField`](02-ThePrime-and-2-more.md#frag-78f2e812)
 
 **Used by:**
+- [`isSeriesGenerator_formalParam`](../../../CM/FormalGroup/FormalParameter.lean/05-isSeriesGenerator_formalParam.md#frag-79a5a0b2) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
+- [`norm_piPrime_le_norm_mul_succ`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/07-norm_piPrime_le_norm_mul_succ.md#frag-ace1aefe) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
 - [`norm_piPrime_mul_coeff_negLogTheta_le_one`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/09-norm_piPrime_mul_coeff_negLogTheta_le_one.md#frag-7dde77bf) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
+- [`norm_conj_pow_sub_partner_le`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/08-norm_conj_pow_sub_partner_le.md#frag-8cd050b3) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`norm_taylorScale_eq_one_of_not_dvd`](../../../../New/Derivatives/Sharpness/Cases.lean/10-norm_taylorScale_eq_one_of_not_dvd.md#frag-a81b7552) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`integralAlgebraicPart_mem_integralAway`](../../../../New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean/09-integralAlgebraicPart_mem_integralAway.md#frag-c66bf193) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
+- [`rpow_mul`](../../../../New/Reduction/Lattices/Heights.lean/06-rpow_mul.md#frag-2610b4c1) · `src/New/Reduction/Lattices/Heights.lean`
+- [`IsWeakChainDatum.gaugeLe_restrictedChain_one`](../../../../New/UpperBound/Divisibility/LocalDivisibility.lean/05-IsWeakChainDatum.gaugeLe_restrictedChain_one.md#frag-849dd27e) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
+- [`Seesaw.div_mem_integralAway`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/19-Seesaw.div_mem_integralAway.md#frag-147664ac) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 <!-- /frag:links -->
 
 <a id="frag-21241522"></a>

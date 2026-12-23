@@ -45,6 +45,7 @@ content_hash: 487e73e4f350
 - [`ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
 - [`ofZMod_apply`](../../../General/Groups/ProfiniteCharacters.lean/08-ofZMod_apply.md#frag-17d54cb6) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
 - [`QZ.fracRep_mk`](../ContinuousCocycles.lean/10-QZ.mk_fracRep-and-3-more.md#frag-fd66f39f) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`QZ.carry`](../ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-2036b46e) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
 - [`valuation_smul_div_sub_lt_one`](../../Local/ArtinMap.lean/29-valuation_smul_div_sub_lt_one.md#frag-f1528acf) · `src/Lib/ClassField/Local/ArtinMap.lean`
@@ -108,7 +109,7 @@ TODO(agent): one line saying what this block is.
     simpa [hz, ofZModCocycle, hξ_cocycle, ← ha] using h_coeff
   linear_combination (norm := module) carry_eq (ξ.val g) (ξ.val h) • a
 ```
-<sub>`frag:9509c4ff` · L389–405 · uses [`ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b), [`ofZMod_apply`](../../../General/Groups/ProfiniteCharacters.lean/08-ofZMod_apply.md#frag-17d54cb6), [`QZ.fracRep_mk`](../ContinuousCocycles.lean/10-QZ.mk_fracRep-and-3-more.md#frag-fd66f39f), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`ofZModCocycle`](../../../General/Groups/ProfiniteCharacters.lean/14-ofZModCocycle.md#frag-7318334d)</sub>
+<sub>`frag:9509c4ff` · L389–405 · uses [`ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b), [`ofZMod_apply`](../../../General/Groups/ProfiniteCharacters.lean/08-ofZMod_apply.md#frag-17d54cb6), [`QZ.fracRep_mk`](../ContinuousCocycles.lean/10-QZ.mk_fracRep-and-3-more.md#frag-fd66f39f), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`ofZModCocycle`](../../../General/Groups/ProfiniteCharacters.lean/14-ofZModCocycle.md#frag-7318334d), [`QZ.carry`](../ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-2036b46e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: 687f21cab1a2
 **Source:** [`src/Lib/Weil/Construction/HeisenbergModel.lean` L292–298](../../../../../../src/Lib/Weil/Construction/HeisenbergModel.lean#L292-L298) · **File overview:** [HeisenbergModel.lean](README.md)
 
 **Depends on:**
+- [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
+- [`IsVacuum`](04-IsVacuum.md#frag-81357a6a)
 - [`IsVacuum.norm_beta_mul_le_one`](10-moveBy_one-and-1-more.md#frag-1e0d8cbe)
 
 **Used by:**
@@ -63,7 +65,7 @@ lemma IsVacuum.norm_mul_beta_mul_le (x y : W) (a : ℂ) : ‖a * (H.β y x * e (
   rw [norm_mul]
   exact mul_le_of_le_one_right (norm_nonneg a) (norm_beta_mul_le_one x y)
 ```
-<sub>`frag:909a97a8` · L292–298 · uses [`IsVacuum.norm_beta_mul_le_one`](10-moveBy_one-and-1-more.md#frag-1e0d8cbe)</sub>
+<sub>`frag:909a97a8` · L292–298 · uses [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4), [`IsVacuum`](04-IsVacuum.md#frag-81357a6a), [`IsVacuum.norm_beta_mul_le_one`](10-moveBy_one-and-1-more.md#frag-1e0d8cbe)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

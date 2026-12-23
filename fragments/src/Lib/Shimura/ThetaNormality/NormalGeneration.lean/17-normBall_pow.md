@@ -38,6 +38,7 @@ content_hash: 0e0dcfc2e157
 
 **Depends on:**
 - [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 - [`normBall`](11-normBall.md#frag-985d1b41)
 - [`thetaNorm_pow`, `dualLattice_nsmul_le`](09-thetaNorm_smul-and-3-more.md#frag-e1182724)
@@ -51,8 +52,13 @@ content_hash: 0e0dcfc2e157
 - [`IsAppellHumbert.thetaShift_mem`](../../ComplexTheta/AppellHumbertData.lean/28-IsAppellHumbert.thetaShift_mem.md#frag-e7f6d768) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`LatticeForm.thetaNorm`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-8384c9a7) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 - [`sizeAt_mul`](../../GoodReduction/TorsionSizes.lean/05-sizeAt_mul-and-2-more.md#frag-8a6f367a) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`IsAppellHumbert.mul_riemannPhase`](../../ComplexTheta/AppellHumbertData.lean/20-IsAppellHumbert.mul_riemannPhase.md#frag-db6d9d2b) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`RealComplexForm.thetaSpace`](../../ComplexTheta/AppellHumbertData.lean/06-RealComplexForm.thetaSpace.md#frag-3e28dbfa) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`RealComplexForm.riemannPhase`](../../ComplexTheta/AppellHumbertData.lean/07-RealComplexForm.riemannForm-and-1-more.md#frag-88c21fe8) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`RealComplexForm.dualLattice`, `RealComplexForm.thetaShift`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-adf464c1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`normBall_pow_pow`](18-normBall_pow_pow.md#frag-67bae84c)
 <!-- /frag:links -->
 
 <a id="frag-6a93abf8"></a>
@@ -77,7 +83,7 @@ lemma normBall_pow [IsFullRankLattice L₀] (hAH : IsAppellHumbert (L := L₀) B
     (h_div : ∀ u : V, r • u ∈ L → u ∈ L₀) (G_nsmul : HasGoodReduction (r • B) (χ ^ r) v r) :
     G.normBall f ^ r = G_nsmul.normBall (f ^ r) := by
 ```
-<sub>`frag:6a93abf8` · L461–472 · uses [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94), [`normBall`](11-normBall.md#frag-985d1b41)</sub>
+<sub>`frag:6a93abf8` · L461–472 · uses [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94), [`normBall`](11-normBall.md#frag-985d1b41)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -168,7 +174,7 @@ TODO(agent): one line saying what this block is.
     (hAH_pow.thetaShift_mem (thetaSpace.pow hf_L₀ _) b) h_shift_t
     (G_nsmul.mem_normBall.mpr ⟨G_nsmul.thetaShift_mem_of_mem_dualLattice hb hf_pow, h_norm_le⟩)
 ```
-<sub>`frag:a54f86c3` · L474–544 · uses [`normBall`](11-normBall.md#frag-985d1b41), [`thetaNorm_pow`](09-thetaNorm_smul-and-3-more.md#frag-e1182724), [`thetaSpace.mul`](../../ComplexTheta/AppellHumbertData.lean/31-thetaSpace.mul.md#frag-17abc6f4), [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`IsAppellHumbert.nsmul`](../../ComplexTheta/AppellHumbertData.lean/19-IsAppellHumbert.nsmul.md#frag-de5da256), [`mem_normBall`](12-mem_normBall.md#frag-f79cb8bf), [`thetaSpace.pow`](../../ComplexTheta/AppellHumbertData.lean/32-thetaSpace.pow.md#frag-94332a8a), [`mem_of_mem_normBall`](16-mem_of_mem_normBall.md#frag-a69e1f3f) +6 more</sub>
+<sub>`frag:a54f86c3` · L474–544 · uses [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`normBall`](11-normBall.md#frag-985d1b41), [`thetaNorm_pow`](09-thetaNorm_smul-and-3-more.md#frag-e1182724), [`thetaSpace.mul`](../../ComplexTheta/AppellHumbertData.lean/31-thetaSpace.mul.md#frag-17abc6f4), [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`IsAppellHumbert.nsmul`](../../ComplexTheta/AppellHumbertData.lean/19-IsAppellHumbert.nsmul.md#frag-de5da256), [`mem_normBall`](12-mem_normBall.md#frag-f79cb8bf) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

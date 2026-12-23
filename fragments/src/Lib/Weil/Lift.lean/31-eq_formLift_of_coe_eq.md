@@ -37,9 +37,11 @@ content_hash: e11fab5f571d
 
 **Depends on:**
 - [`IsArrow`, `formLift`](26-formLift-and-2-more.md#frag-cf42fbab)
+- [`ThetaKernel`](../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`GInf`, `G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`Space.lift`](../DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
-- [`G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`rapidFunctions`](../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`liftBilin`](../DualPair/ThetaLiftConvergence.lean/20-liftBilin.md#frag-dc480673) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 
@@ -63,7 +65,7 @@ function is the lift of y by φ' is the value of `New.formLift` at φ' and y. -/
 lemma eq_formLift_of_coe_eq (hφ : IsArrow K e e' φ) {y : S.Form e} (z : T.Form e')
     (hz : z.val = lift K φ' y.val) : z = formLift K e e' φ' y := by
 ```
-<sub>`frag:50a66e3e` · L961–966 · uses [`IsArrow`](26-formLift-and-2-more.md#frag-cf42fbab), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`Space.lift`](../DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b), [`formLift`](26-formLift-and-2-more.md#frag-f13ab5cd)</sub>
+<sub>`frag:50a66e3e` · L961–966 · uses [`IsArrow`](26-formLift-and-2-more.md#frag-cf42fbab), [`ThetaKernel`](../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`Space.lift`](../DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b), [`formLift`](26-formLift-and-2-more.md#frag-f13ab5cd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +92,7 @@ TODO(agent): one line saying what this block is.
   have h_lift : z.val = K.liftBilin φ' (R.subtype.leftInverse y.val) := by rwa [h_rapid]
   exact (leftInverse_apply_of_inj (ker_subtype _) z).symm.trans (congrArg _ h_lift)
 ```
-<sub>`frag:4872009b` · L968–974 · uses [`G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`rapidFunctions`](../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59), [`liftBilin`](../DualPair/ThetaLiftConvergence.lean/20-liftBilin.md#frag-dc480673)</sub>
+<sub>`frag:4872009b` · L968–974 · uses [`G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`rapidFunctions`](../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`liftBilin`](../DualPair/ThetaLiftConvergence.lean/20-liftBilin.md#frag-dc480673), [`ThetaKernel`](../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,8 +36,9 @@ content_hash: 42562bd577ff
 **Source:** [`src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean` L139–146](../../../../../../src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean#L139-L146) · **File overview:** [KernelFixes.lean](README.md)
 
 **Depends on:**
-- [`integratedRep`](03-integratedRep.md#frag-492dffd6)
+- [`IsUnitaryRep`](../RepresentationsAndCasimirs.lean/03-IsUnitaryRep.md#frag-4e9e3ec5) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`integratedRep`](03-integratedRep.md#frag-492dffd6)
 - [`integrable_smul_rep`](06-integrable_smul_rep.md#frag-a86c2296)
 - [`New.strongIntegral_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/05-New.strongIntegral_apply-and-1-more.md#frag-2e294b7b) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
@@ -68,7 +69,7 @@ theorem map_integratedRep (T : X →L[ℂ] Y) (x : X) :
     T (integratedRep π f x) = ∫ g : USign ε, f g • T (π g x) := by
   simp [integratedRep, ← T.integral_comp_comm, integrable_smul_rep hu hf, strongIntegral_apply]
 ```
-<sub>`frag:395f039a` · L139–146 · uses [`integratedRep`](03-integratedRep.md#frag-492dffd6), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`integrable_smul_rep`](06-integrable_smul_rep.md#frag-a86c2296), [`New.strongIntegral_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/05-New.strongIntegral_apply-and-1-more.md#frag-2e294b7b)</sub>
+<sub>`frag:395f039a` · L139–146 · uses [`IsUnitaryRep`](../RepresentationsAndCasimirs.lean/03-IsUnitaryRep.md#frag-4e9e3ec5), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`integratedRep`](03-integratedRep.md#frag-492dffd6), [`integrable_smul_rep`](06-integrable_smul_rep.md#frag-a86c2296), [`New.strongIntegral_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/05-New.strongIntegral_apply-and-1-more.md#frag-2e294b7b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

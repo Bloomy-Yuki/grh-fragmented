@@ -36,7 +36,8 @@ content_hash: 82f8b871718e
 **Source:** [`src/New/Spanning/RemainingTerms/OneRealPlace.lean` L49–57](../../../../../../src/New/Spanning/RemainingTerms/OneRealPlace.lean#L49-L57) · **File overview:** [OneRealPlace.lean](README.md)
 
 **Depends on:**
-- [`J₁`, `frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`J₁`, `frameCols`, `G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`frameVolume_pos`](04-frameVolume_pos.md#frag-fb40649b)
@@ -65,7 +66,7 @@ TODO(agent): one line saying what this block is.
 of the frame with the basis `γ (1 - J₁) frameCols` of `γ V₋`. -/
 def frameVolume : ℝ := ‖(((1 - 𝔰.J₁) * 𝔰.frameCols)ᴴ * γ⁻¹.val.val * 𝔰.frameCols).det‖
 ```
-<sub>`frag:374125cc` · L49–52 · uses [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf)</sub>
+<sub>`frag:374125cc` · L49–52 · uses [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +89,7 @@ TODO(agent): one line saying what this block is.
 def RealPlace.frameX₀Part : Matrix 𝔰.κ (Fin (𝔰.ϱ + 1)) ℂ :=
   𝔰.definiteColsᴴ * γ.val.val * 𝔰.frameCols
 ```
-<sub>`frag:da8f85e6` · L55–57 · uses [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf)</sub>
+<sub>`frag:da8f85e6` · L55–57 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

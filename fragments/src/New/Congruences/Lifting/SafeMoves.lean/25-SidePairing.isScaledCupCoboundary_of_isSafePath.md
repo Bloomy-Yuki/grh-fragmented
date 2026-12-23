@@ -37,6 +37,10 @@ content_hash: dfffe766d192
 **Source:** [`src/New/Congruences/Lifting/SafeMoves.lean` L553–598](../../../../../../src/New/Congruences/Lifting/SafeMoves.lean#L553-L598) · **File overview:** [SafeMoves.lean](README.md)
 
 **Depends on:**
+- [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`SidePairing`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-53fe6f49) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d) · `src/New/Congruences/Lifting/CupProductBound.lean`
@@ -83,7 +87,7 @@ lemma SidePairing.isScaledCupCoboundary_of_isSafePath {c' : S'.paramLattice} {P 
     (h_path : ∀ i : k.Letter, P.IsSafePath κ (y i) (w i) (x i) (y' i) (w' i) (x' i))
     (hN : e + e' + κ ≤ N) : P.IsScaledCupCoboundary N c c' := by
 ```
-<sub>`frag:4cf5914f` · L553–573 · uses [`SidePairing`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-53fe6f49), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`LiesOver`](../SidePoints.lean/14-LiesOver.md#frag-0056a1a0), [`FrobGroup.φ`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad)</sub>
+<sub>`frag:4cf5914f` · L553–573 · uses [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`SidePairing`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-53fe6f49), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`LiesOver`](../SidePoints.lean/14-LiesOver.md#frag-0056a1a0) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +131,7 @@ TODO(agent): one line saying what this block is.
     (projTrivial_sum_of_liesOver hx') (projTrivial_sum_of_liesOver hw')
     h_cocycle_sum h_path_sum
 ```
-<sub>`frag:8b6b7bab` · L575–598 · uses [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`isSafeMoveSnd_sum`](24-isSafeMoveSnd_sum.md#frag-382e56ba), [`smul_sub_mem_letterPart`](22-isSafePath_refl-and-1-more.md#frag-23a34a08), [`isSafeMoveFst_sum`](23-isSafeMoveFst_sum.md#frag-3b93568b), [`projTrivial_sum_of_liesOver`](10-liesOver_of_mem_pointsOver-and-2-more.md#frag-c1b42951)</sub>
+<sub>`frag:8b6b7bab` · L575–598 · uses [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`isSafeMoveSnd_sum`](24-isSafeMoveSnd_sum.md#frag-382e56ba), [`smul_sub_mem_letterPart`](22-isSafePath_refl-and-1-more.md#frag-23a34a08), [`isSafeMoveFst_sum`](23-isSafeMoveFst_sum.md#frag-3b93568b), [`projTrivial_sum_of_liesOver`](10-liesOver_of_mem_pointsOver-and-2-more.md#frag-c1b42951)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

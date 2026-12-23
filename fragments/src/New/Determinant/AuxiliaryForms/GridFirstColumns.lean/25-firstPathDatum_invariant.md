@@ -37,6 +37,8 @@ content_hash: 09358dab328c
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`NodeFamily`, `IsAdmissibleFamily`, `EdgeTuple`, `edgeCharProd`, `tupleAction`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e6a71a7f) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`first`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-42265a57) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
 - [`firstPathDatum`, `LevelCosets`, `LevelCosets.out`, `LevelCosets.family`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-7729e0cc)
@@ -72,7 +74,7 @@ lemma firstPathDatum_invariant {ϑ : D.MFoldTwist} {g : NodeFamily ϑ} (hg : IsA
     edgeCharProd g (TwoGridPath.first D.m).edges * firstPathDatum ϑ (tupleAction g S) =
       firstPathDatum ϑ S := by
 ```
-<sub>`frag:b4bddb14` · L683–692 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`NodeFamily`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e6a71a7f), [`IsAdmissibleFamily`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-02ffff30), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`edgeCharProd`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-bc13f864), [`first`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-42265a57), [`firstPathDatum`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-7729e0cc), [`tupleAction`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-5254e150)</sub>
+<sub>`frag:b4bddb14` · L683–692 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`NodeFamily`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e6a71a7f), [`IsAdmissibleFamily`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-02ffff30), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`edgeCharProd`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-bc13f864), [`first`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-42265a57) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +118,7 @@ TODO(agent): one line saying what this block is.
   rw [← firstPointDatum_invariant h_level (tupleAction (σ x).family S)]
   simp only [← mul_assoc, ← edgeCharProd_mul, ← tupleAction_mul, mul_inv_cancel, one_mul]
 ```
-<sub>`frag:cce6e8a2` · L694–717 · uses [`nodeLevel`](../PathData.lean/13-nodeLevel.md#frag-6f8103f8), [`blockInlGL`](../../Chain/SquareLaw.lean/10-blockInlGL.md#frag-020b8bd2), [`gridDiagEquiv`](../../../UpperBound/Objects/Parameters.lean/15-gridDiagEquiv.md#frag-ca8d00d5), [`LevelCosets`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-de050567), [`firstPathDatum`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-7729e0cc), [`firstPointDatum`](14-edgePointDatum-and-2-more.md#frag-4b65adf9), [`tupleAction`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-5254e150), [`LevelCosets.out`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-1ed5f45f) +5 more</sub>
+<sub>`frag:cce6e8a2` · L694–717 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`nodeLevel`](../PathData.lean/13-nodeLevel.md#frag-6f8103f8), [`blockInlGL`](../../Chain/SquareLaw.lean/10-blockInlGL.md#frag-020b8bd2), [`gridDiagEquiv`](../../../UpperBound/Objects/Parameters.lean/15-gridDiagEquiv.md#frag-ca8d00d5), [`LevelCosets`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-de050567), [`firstPathDatum`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-7729e0cc), [`firstPointDatum`](14-edgePointDatum-and-2-more.md#frag-4b65adf9) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

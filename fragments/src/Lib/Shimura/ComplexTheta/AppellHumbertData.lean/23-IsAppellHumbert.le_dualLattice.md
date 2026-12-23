@@ -36,13 +36,17 @@ content_hash: ad6a50ff2e15
 **Source:** [`src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean` L383–398](../../../../../../src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean#L383-L398) · **File overview:** [AppellHumbertData.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)
 - [`IsAppellHumbert.ne_zero`](22-IsAppellHumbert.ne_zero.md#frag-6f4495ae)
+- [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806)
 - [`riemannForm_swap`](12-differentiable_thetaShift-and-4-more.md#frag-ea340d3f)
 
 **Used by:**
 - [`IsAppellHumbert.exp_riemannForm_pow_eq_one`](24-IsAppellHumbert.exp_riemannForm_pow_eq_one.md#frag-3e280e36)
 - [`IsAppellHumbert.poincareSeries_mem_thetaSpace_and_quotMean`](../DimensionFormula.lean/03-IsAppellHumbert.poincareSeries_mem_thetaSpace_and_quotMean.md#frag-76b20e4a) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`IsAppellHumbert.finite_dualLattice_quotient`](../DimensionFormula.lean/06-IsAppellHumbert.finite_dualLattice_quotient.md#frag-cecec5ea) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`nsmul`](../../GoodReduction/GaussSums.lean/13-nsmul.md#frag-0c3fa4b4) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`LatticeForm.HasShiftBound.of_isPosRiemann_sub`](../../GoodReduction/TorsionSizes.lean/19-LatticeForm.HasShiftBound.of_isPosRiemann_sub.md#frag-1798a74f) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 <!-- /frag:links -->
 
 <a id="frag-3ff687e4"></a>
@@ -57,7 +61,7 @@ TODO(agent): one line saying what this block is.
 /-- For Appell–Humbert data, L lies in its dual lattice: the Riemann form is integral on L. -/
 lemma IsAppellHumbert.le_dualLattice : L ≤ B.dualLattice := by
 ```
-<sub>`frag:3ff687e4` · L383–384</sub>
+<sub>`frag:3ff687e4` · L383–384 · uses [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +94,7 @@ TODO(agent): one line saying what this block is.
   push_cast at hk ⊢
   linear_combination hk
 ```
-<sub>`frag:daa592a7` · L386–398 · uses [`IsAppellHumbert.ne_zero`](22-IsAppellHumbert.ne_zero.md#frag-6f4495ae), [`riemannForm_swap`](12-differentiable_thetaShift-and-4-more.md#frag-ea340d3f)</sub>
+<sub>`frag:daa592a7` · L386–398 · uses [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert.ne_zero`](22-IsAppellHumbert.ne_zero.md#frag-6f4495ae), [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806), [`riemannForm_swap`](12-differentiable_thetaShift-and-4-more.md#frag-ea340d3f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

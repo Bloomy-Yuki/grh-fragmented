@@ -37,6 +37,7 @@ content_hash: fab338f921df
 
 **Depends on:**
 - [`Shape.Form`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Size`](02-Size.md#frag-22ef7d11)
@@ -69,7 +70,7 @@ lemma adjoint_apply_mem_ofSize {T : 𝔰.Form A} {i : ℕ} [IsHermitianUnit T.sp
     (hY : ∀ n : 𝔰.BesselIndex, T.splitGram n b ≠ 0 → Y n ∈ S.vecsOfSize i) :
     X a b ∈ S.ofSize (i + 4) := by
 ```
-<sub>`frag:c299896f` · L674–682 · uses [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Size`](02-Size.md#frag-22ef7d11), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`vecsOfSize`](15-vecsOfSize-and-8-more.md#frag-363f80a1)</sub>
+<sub>`frag:c299896f` · L674–682 · uses [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Size`](02-Size.md#frag-22ef7d11), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`vecsOfSize`](15-vecsOfSize-and-8-more.md#frag-363f80a1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
   rw [hX, mul_apply']
   exact mem_ofSize_mono (dotProduct_mem_ofSize (fun n _ ↦ h_gram_inv a n) h_col)
 ```
-<sub>`frag:51cf2235` · L684–694 · uses [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`dotProduct_mem_ofSize`](19-dotProduct_mem_ofSize.md#frag-598d279e), [`star_mem_ofSize`](16-IsHead.star_head-and-4-more.md#frag-55a5e255), [`hasMatrixSize_splitGram`](18-sub_mem_ofSize-and-4-more.md#frag-efaa9942), [`HasMatrixSize`](15-vecsOfSize-and-8-more.md#frag-3c0c0ae6), [`mem_ofSize_mono`](16-IsHead.star_head-and-4-more.md#frag-579ea20b)</sub>
+<sub>`frag:51cf2235` · L684–694 · uses [`Shape.Form.splitGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Floors.IsHermitianUnit`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`dotProduct_mem_ofSize`](19-dotProduct_mem_ofSize.md#frag-598d279e), [`star_mem_ofSize`](16-IsHead.star_head-and-4-more.md#frag-55a5e255), [`hasMatrixSize_splitGram`](18-sub_mem_ofSize-and-4-more.md#frag-efaa9942), [`HasMatrixSize`](15-vecsOfSize-and-8-more.md#frag-3c0c0ae6) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

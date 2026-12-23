@@ -38,6 +38,7 @@ content_hash: a15610e53421
 
 **Depends on:**
 - [`Shape.besselGraph`](03-Shape.besselGraph.md#frag-60b751c4)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -93,7 +94,7 @@ lemma besselGraph_fst_mem_besselS (s : 𝔰.besselGraph) :
   have h_unipotent : g * (embedH h)⁻¹ ∈ besselU := Shape.mem_besselGraph_iff_mul_inv_mem.1 h_mem
   exact mem_besselS.2 ⟨g * (embedH h)⁻¹, h_unipotent, embedH h, toBesselH_mem h, by simp⟩
 ```
-<sub>`frag:c446f948` · L148–155 · uses [`Shape.besselGraph`](03-Shape.besselGraph.md#frag-60b751c4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`Shape.mem_besselGraph_iff_mul_inv_mem`](04-Shape.mem_besselGraph-and-1-more.md#frag-08e3e33f), [`_root_.New.mem_besselS`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/13-_root_.New.mem_besselS.md#frag-26efae7c), [`toBesselH_mem`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/03-toBesselH_mem.md#frag-07072f5c)</sub>
+<sub>`frag:c446f948` · L148–155 · uses [`Shape.besselGraph`](03-Shape.besselGraph.md#frag-60b751c4), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`Shape.mem_besselGraph_iff_mul_inv_mem`](04-Shape.mem_besselGraph-and-1-more.md#frag-08e3e33f), [`_root_.New.mem_besselS`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/13-_root_.New.mem_besselS.md#frag-26efae7c), [`toBesselH_mem`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/03-toBesselH_mem.md#frag-07072f5c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

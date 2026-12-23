@@ -37,7 +37,10 @@ content_hash: 63ff675c7b62
 
 **Depends on:**
 - [`GlobalHead`, `scaledHead`, `unitOrOneAtPlaces`, `scaledEntry`](22-GlobalHead-and-6-more.md#frag-ca9f1c34)
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`entryDensity_scaledEntry`](25-entryDensity_scaledEntry.md#frag-89b4f279)
@@ -67,7 +70,7 @@ noncomputable def entryDensity (A : Finset Eˣ) (J : ℕ → GlobalHead T → Gl
     (Function.update (S.scaledHead T p 1) i (unitOrOneAtPlaces T x))
     (Function.update (S.scaledHead T q 1) i (unitOrOneAtPlaces T x))
 ```
-<sub>`frag:cad1f332` · L584–590 · uses [`GlobalHead`](22-GlobalHead-and-6-more.md#frag-ca9f1c34), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`scaledHead`](22-GlobalHead-and-6-more.md#frag-de5f7606), [`unitOrOneAtPlaces`](22-GlobalHead-and-6-more.md#frag-6ee44530)</sub>
+<sub>`frag:cad1f332` · L584–590 · uses [`GlobalHead`](22-GlobalHead-and-6-more.md#frag-ca9f1c34), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`scaledHead`](22-GlobalHead-and-6-more.md#frag-de5f7606), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`unitOrOneAtPlaces`](22-GlobalHead-and-6-more.md#frag-6ee44530)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +96,7 @@ noncomputable def densitySum (A : Finset Eˣ) (J : ℕ → GlobalHead T → Glob
   | 0 => (J 0 (S.scaledHead T (A := A) ![] 1) (S.scaledHead T (A := A) ![] 1)).re
   | i + 1 => ∑ t ∈ A, (S.entryDensity T A J i (S.scaledEntry T i t)).re
 ```
-<sub>`frag:0adf1eb6` · L593–598 · uses [`GlobalHead`](22-GlobalHead-and-6-more.md#frag-ca9f1c34), [`scaledHead`](22-GlobalHead-and-6-more.md#frag-de5f7606), [`entryDensity`](#frag-cad1f332), [`scaledEntry`](22-GlobalHead-and-6-more.md#frag-e4c942c4)</sub>
+<sub>`frag:0adf1eb6` · L593–598 · uses [`GlobalHead`](22-GlobalHead-and-6-more.md#frag-ca9f1c34), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`scaledHead`](22-GlobalHead-and-6-more.md#frag-de5f7606), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`entryDensity`](#frag-cad1f332), [`scaledEntry`](22-GlobalHead-and-6-more.md#frag-e4c942c4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

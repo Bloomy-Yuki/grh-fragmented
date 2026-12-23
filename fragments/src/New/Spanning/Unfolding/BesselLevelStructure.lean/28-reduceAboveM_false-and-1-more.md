@@ -36,6 +36,8 @@ content_hash: d375311021ee
 **Source:** [`src/New/Spanning/Unfolding/BesselLevelStructure.lean` L567–572](../../../../../../src/New/Spanning/Unfolding/BesselLevelStructure.lean#L567-L572) · **File overview:** [BesselLevelStructure.lean](README.md)
 
 **Depends on:**
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`reduceAboveM`](27-reduceAboveM.md#frag-b7b63557)
 - [`reduceAt`](../../../../Lib/Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -59,7 +61,7 @@ TODO(agent): one line saying what this block is.
 lemma reduceAboveM_false (p : Σ i : Fin 2, S.chosenPlaces i) :
     S.reduceAboveM (p, false) = reduceAt (p.snd : FinPlace E) := rfl
 ```
-<sub>`frag:6c1df04d` · L567–568 · uses [`reduceAboveM`](27-reduceAboveM.md#frag-b7b63557), [`reduceAt`](../../../../Lib/Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
+<sub>`frag:6c1df04d` · L567–568 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`reduceAboveM`](27-reduceAboveM.md#frag-b7b63557), [`reduceAt`](../../../../Lib/Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -81,7 +83,7 @@ TODO(agent): one line saying what this block is.
 lemma reduceAboveM_true (p : Σ i : Fin 2, S.chosenPlaces i) :
     S.reduceAboveM (p, true) = (reduceAt (p.snd : FinPlace E)).comp (starRingEnd (Ô E)) := rfl
 ```
-<sub>`frag:8969dfdc` · L571–572 · uses [`reduceAboveM`](27-reduceAboveM.md#frag-b7b63557), [`reduceAt`](../../../../Lib/Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214)</sub>
+<sub>`frag:8969dfdc` · L571–572 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`reduceAboveM`](27-reduceAboveM.md#frag-b7b63557), [`reduceAt`](../../../../Lib/Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

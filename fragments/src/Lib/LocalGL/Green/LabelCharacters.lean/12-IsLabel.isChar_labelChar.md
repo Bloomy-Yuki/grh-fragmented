@@ -39,9 +39,9 @@ content_hash: 4eb925086624
 - [`IsLabel`](../TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`IsChar`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-630a779a) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`labelChar`](../TauFunctions.lean/07-labelChar.md#frag-98ba994b) · `src/Lib/LocalGL/Green/TauFunctions.lean`
+- [`Hall.evalGL`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`IsLabel.isIrreducibleChar_labelChar`](11-IsLabel.isIrreducibleChar_labelChar.md#frag-615359e8)
 - [`rankPart_labelChar`](07-rankPart_labelChar.md#frag-a47a12d6)
-- [`Hall.evalGL`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`isChar_of_mem_virtualChars`](../../../General/Groups/CharacterTheory.lean/09-isChar_zero-and-6-more.md#frag-2d85b9df) · `src/Lib/General/Groups/CharacterTheory.lean`
 
 **Used by:**
@@ -60,7 +60,7 @@ TODO(agent): one line saying what this block is.
 /-- Green's function with label `c` is a character of `GL n k` for every `n`. -/
 lemma IsLabel.isChar_labelChar (hc : IsLabel r c) : IsChar ((labelChar T c).evalGL (n := n)) := by
 ```
-<sub>`frag:19308b2c` · L325–326 · uses [`IsLabel`](../TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3), [`IsChar`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-630a779a), [`labelChar`](../TauFunctions.lean/07-labelChar.md#frag-98ba994b)</sub>
+<sub>`frag:19308b2c` · L325–326 · uses [`IsLabel`](../TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3), [`IsChar`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-630a779a), [`labelChar`](../TauFunctions.lean/07-labelChar.md#frag-98ba994b), [`Hall.evalGL`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

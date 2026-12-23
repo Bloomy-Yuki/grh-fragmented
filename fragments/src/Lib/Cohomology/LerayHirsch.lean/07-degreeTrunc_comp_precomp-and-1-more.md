@@ -37,11 +37,11 @@ content_hash: 0a421b2baa54
 
 **Depends on:**
 - [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`TotalH.comp`](../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`degreeTrunc`](06-degreeTrunc.md#frag-b4335ecd)
 - [`H.add`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-96489a94) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`TotalH.comp_of`](../Hodge/CupProduct.lean/12-TotalH.comp_of.md#frag-3a0fa2cc) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
-- [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`lerayHirsch`](02-lerayHirsch-and-1-more.md#frag-7e081fa4)
 - [`mapThenComp`](../Hodge/CupProduct.lean/15-mapThenComp.md#frag-e4e0cfdb) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
@@ -71,7 +71,7 @@ lemma degreeTrunc_comp_precomp (ξ : H (C := C) M N e) :
     φ ∘ₗ degreeTrunc d n = degreeTrunc d (n + e) ∘ₗ φ := by
   aesop (add simp [lof_eq_of, comp_of]) (add safe (by omega))
 ```
-<sub>`frag:b1bd9661` · L113–119 · uses [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`TotalH.comp`](../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`degreeTrunc`](06-degreeTrunc.md#frag-b4335ecd), [`H.add`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-96489a94), [`TotalH.comp_of`](../Hodge/CupProduct.lean/12-TotalH.comp_of.md#frag-3a0fa2cc)</sub>
+<sub>`frag:b1bd9661` · L113–119 · uses [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TotalH.comp`](../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`degreeTrunc`](06-degreeTrunc.md#frag-b4335ecd), [`H.add`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-96489a94), [`TotalH.comp_of`](../Hodge/CupProduct.lean/12-TotalH.comp_of.md#frag-3a0fa2cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +98,7 @@ lemma degreeTrunc_comp_lerayHirsch (S : AbFunctor A) (n : ℕ) :
     φ ∘ₗ degreeTrunc d n = degreeTrunc 0 n ∘ₗ φ := by
   aesop (add simp lerayHirsch) (add simp [mapThenComp, lof_eq_of, comp_of])
 ```
-<sub>`frag:2469ee69` · L122–128 · uses [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`lerayHirsch`](02-lerayHirsch-and-1-more.md#frag-7e081fa4), [`degreeTrunc`](06-degreeTrunc.md#frag-b4335ecd), [`H.add`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-96489a94), [`mapThenComp`](../Hodge/CupProduct.lean/15-mapThenComp.md#frag-e4e0cfdb), [`TotalH.comp_of`](../Hodge/CupProduct.lean/12-TotalH.comp_of.md#frag-3a0fa2cc)</sub>
+<sub>`frag:2469ee69` · L122–128 · uses [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`lerayHirsch`](02-lerayHirsch-and-1-more.md#frag-7e081fa4), [`H`](../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`degreeTrunc`](06-degreeTrunc.md#frag-b4335ecd), [`H.add`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-96489a94), [`mapThenComp`](../Hodge/CupProduct.lean/15-mapThenComp.md#frag-e4e0cfdb), [`TotalH.comp_of`](../Hodge/CupProduct.lean/12-TotalH.comp_of.md#frag-3a0fa2cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

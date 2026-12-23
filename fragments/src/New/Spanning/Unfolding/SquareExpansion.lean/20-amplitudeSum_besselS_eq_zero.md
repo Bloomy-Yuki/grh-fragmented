@@ -38,8 +38,11 @@ content_hash: 3bed0615722d
 **Depends on:**
 - [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76) · `src/New/Spanning/Bessel/Basic.lean`
 - [`ResidueGL`, `Classes`, `ratMiddle`, `G`, `GFin`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape.Form.besselS`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/43-Shape.Form.besselH-and-1-more.md#frag-6c3f0a52) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`translateByClassReps_mem_besselS`](11-translateByClassReps_mem_besselS.md#frag-44f5fddb)
 
@@ -63,7 +66,7 @@ lemma amplitudeSum_besselS_eq_zero {side : FullOrCut} {s : S.ResidueGL}
     (hs : s ∉ S.reducedImage besselS)
     (c c' : S.Classes) : S.amplitudeSum side (S.ratMiddle E).besselS c s c' = 0 := by
 ```
-<sub>`frag:36fc493b` · L315–319 · uses [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96)</sub>
+<sub>`frag:36fc493b` · L315–319 · uses [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +93,7 @@ TODO(agent): one line saying what this block is.
     exact hs ⟨k, hk_mem, rfl⟩
   rw [amplitudeSum, tsum_empty]
 ```
-<sub>`frag:2b26f317` · L321–327 · uses [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`translateByClassReps_mem_besselS`](11-translateByClassReps_mem_besselS.md#frag-44f5fddb), [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044)</sub>
+<sub>`frag:2b26f317` · L321–327 · uses [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`translateByClassReps_mem_besselS`](11-translateByClassReps_mem_besselS.md#frag-44f5fddb), [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

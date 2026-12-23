@@ -38,6 +38,7 @@ content_hash: 9790d6edde98
 **Depends on:**
 - [`blockDiagonalGroup`](02-blockDiagonalGroup.md#frag-126e28ca)
 - [`LocField`, `LocInt`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`iwasawaSet`](07-iwasawaSet.md#frag-56eff167)
 - [`isIdempotentElem_coordProjector`](../TestFunction.lean/11-isIdempotentElem_coordProjector.md#frag-f2a443e9) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -71,7 +72,7 @@ lemma integral_indicator_iwasawaSet_mul (T : Finset n)
           (g * h) ∂ν =
       ν.real ((localIntGL n w).subgroupOf (blockDiagonalGroup (coordProjector T))) • c := by
 ```
-<sub>`frag:c09432ff` · L653–663 · uses [`blockDiagonalGroup`](02-blockDiagonalGroup.md#frag-126e28ca), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`iwasawaSet`](07-iwasawaSet.md#frag-56eff167), [`isIdempotentElem_coordProjector`](../TestFunction.lean/11-isIdempotentElem_coordProjector.md#frag-f2a443e9), [`LocInt`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9)</sub>
+<sub>`frag:c09432ff` · L653–663 · uses [`blockDiagonalGroup`](02-blockDiagonalGroup.md#frag-126e28ca), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`iwasawaSet`](07-iwasawaSet.md#frag-56eff167), [`isIdempotentElem_coordProjector`](../TestFunction.lean/11-isIdempotentElem_coordProjector.md#frag-f2a443e9), [`LocInt`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`localIntGL`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +103,7 @@ TODO(agent): one line saying what this block is.
   simp [Set.indicator_apply, ← mul_assoc, mul_mem_iwasawaSet_iff _ h_int hg h.2,
     Subgroup.mem_subgroupOf]
 ```
-<sub>`frag:071acf00` · L665–675 · uses [`exists_mul_mem_iwasawaSet`](21-exists_mul_mem_iwasawaSet.md#frag-6f5b511a), [`isValuationPair_valuationSubring`](../../../General/LinearAlgebra/IntegralLattices.lean/06-isValuationPair_valuationSubring.md#frag-01984b1a), [`LocInt`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`blockDiagonalGroup`](02-blockDiagonalGroup.md#frag-126e28ca), [`isOpen_localIntGL`](../../Unitary/ComponentsAndBlockSums.lean/02-map_evalAt_cutGL-and-3-more.md#frag-696754f0), [`mul_mem_iwasawaSet_iff`](09-mul_mem_iwasawaSet_iff.md#frag-9a250dee)</sub>
+<sub>`frag:071acf00` · L665–675 · uses [`exists_mul_mem_iwasawaSet`](21-exists_mul_mem_iwasawaSet.md#frag-6f5b511a), [`isValuationPair_valuationSubring`](../../../General/LinearAlgebra/IntegralLattices.lean/06-isValuationPair_valuationSubring.md#frag-01984b1a), [`LocInt`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`blockDiagonalGroup`](02-blockDiagonalGroup.md#frag-126e28ca), [`isOpen_localIntGL`](../../Unitary/ComponentsAndBlockSums.lean/02-map_evalAt_cutGL-and-3-more.md#frag-696754f0), [`mul_mem_iwasawaSet_iff`](09-mul_mem_iwasawaSet_iff.md#frag-9a250dee)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

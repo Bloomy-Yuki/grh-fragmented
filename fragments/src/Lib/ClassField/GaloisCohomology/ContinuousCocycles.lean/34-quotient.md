@@ -41,6 +41,7 @@ content_hash: 6573f83d7c02
 
 **Used by:**
 - [`isShortExact_submodule`](35-isShortExact_submodule.md#frag-7d924a26)
+- [`New.tate_index_formula_norm`](../TateIndexFormula.lean/12-New.tate_index_formula_norm.md#frag-d1b562ac) · `src/Lib/ClassField/GaloisCohomology/TateIndexFormula.lean`
 <!-- /frag:links -->
 
 <a id="frag-e2fea1b9"></a>

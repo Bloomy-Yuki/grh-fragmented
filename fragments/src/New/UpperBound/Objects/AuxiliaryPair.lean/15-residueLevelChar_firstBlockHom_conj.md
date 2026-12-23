@@ -38,6 +38,7 @@ content_hash: f9eb675f310a
 
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`DescentPair`](09-DescentPair.md#frag-37e6e5a8)
 - [`descentResidueLevel`](05-descentResidueLevel.md#frag-f1337d75)
 - [`residueLevelChar`](13-residueLevelChar.md#frag-d7cd78e8)
 - [`firstBlockHom`](03-firstBlockHom.md#frag-d7a131f9)
@@ -69,7 +70,7 @@ lemma residueLevelChar_firstBlockHom_conj (s : O.ChosenGL r)
       O.residueLevelChar x := by
   simp only [residueLevelChar_apply, firstBlockHom_conj_apply_inr]
 ```
-<sub>`frag:f427096d` · L274–283 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`descentResidueLevel`](05-descentResidueLevel.md#frag-f1337d75), [`residueLevelChar`](13-residueLevelChar.md#frag-d7cd78e8), [`firstBlockHom`](03-firstBlockHom.md#frag-d7a131f9), [`firstBlockHom_conj_mem_descentResidueLevel`](08-firstBlockHom_conj_mem_descentResidueLevel.md#frag-1161388d), [`residueLevelChar_apply`](14-residueLevelChar_apply.md#frag-8dd98a12), [`firstBlockHom_conj_apply_inr`](07-firstBlockHom_conj_apply_inr.md#frag-c6c9db2f)</sub>
+<sub>`frag:f427096d` · L274–283 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`DescentPair`](09-DescentPair.md#frag-37e6e5a8), [`descentResidueLevel`](05-descentResidueLevel.md#frag-f1337d75), [`residueLevelChar`](13-residueLevelChar.md#frag-d7cd78e8), [`firstBlockHom`](03-firstBlockHom.md#frag-d7a131f9), [`firstBlockHom_conj_mem_descentResidueLevel`](08-firstBlockHom_conj_mem_descentResidueLevel.md#frag-1161388d), [`residueLevelChar_apply`](14-residueLevelChar_apply.md#frag-8dd98a12), [`firstBlockHom_conj_apply_inr`](07-firstBlockHom_conj_apply_inr.md#frag-c6c9db2f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

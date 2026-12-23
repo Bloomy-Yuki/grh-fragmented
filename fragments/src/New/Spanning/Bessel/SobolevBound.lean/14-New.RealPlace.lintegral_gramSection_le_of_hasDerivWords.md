@@ -49,6 +49,7 @@ content_hash: 6c238d2a06c1
 - [`New.Shape.fixerBall`, `New.Shape.fixerMeasure`, `New.Shape.FrameCoord`](04-New.Shape.FrameCoord-and-4-more.md#frag-eddcc924)
 - [`gramSection`](../GramSection.lean/27-gramSection.md#frag-9584201d) · `src/New/Spanning/Bessel/GramSection.lean`
 - [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape.Form.besselU0`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`New.RealPlace.exists_real_coordinates_mapsTo_ball`](13-New.RealPlace.exists_real_coordinates_mapsTo_ball.md#frag-e42f25e1)
 - [`norm_embedH_mul`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/19-norm_embedH_mul.md#frag-5096fbb0) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`U.norm_inv`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/19-U.norm_inv.md#frag-325a1472) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
@@ -95,7 +96,7 @@ theorem New.RealPlace.lintegral_gramSection_le_of_hasDerivWords {𝔰 : Shape} {
         ‖V [] (gramSection Z * ((ω.2 : 𝔰.G₁) * embedH ω.1)⁻¹)‖ₑ ^ 2 ∂𝔰.fixerMeasure c ≤
       ENNReal.ofReal (P ^ (550 * 𝔰.n ^ 2)) * K := by
 ```
-<sub>`frag:d81a0e3e` · L413–435 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b), [`IsBoundedInCell`](../GramSection.lean/03-IsBoundedInCell.md#frag-2bdd94a2), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`New.RealPlace.HasDerivWords`](10-New.RealPlace.HasDerivWords.md#frag-b8d9d5ca), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) +7 more</sub>
+<sub>`frag:d81a0e3e` · L413–435 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b), [`IsBoundedInCell`](../GramSection.lean/03-IsBoundedInCell.md#frag-2bdd94a2), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`New.RealPlace.HasDerivWords`](10-New.RealPlace.HasDerivWords.md#frag-b8d9d5ca), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -169,7 +170,7 @@ TODO(agent): one line saying what this block is.
     _ ≤ .ofReal ((P ^ 275) ^ (2 * 𝔰.n ^ 2)) * K := by gcongr
     _ = _ := by norm_num [← pow_mul, ← mul_assoc]
 ```
-<sub>`frag:ab9fb01c` · L437–490 · uses [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`New.Shape.FrameCoord`](04-New.Shape.FrameCoord-and-4-more.md#frag-66333312), [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`New.RealPlace.exists_real_coordinates_mapsTo_ball`](13-New.RealPlace.exists_real_coordinates_mapsTo_ball.md#frag-e42f25e1), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4) +14 more</sub>
+<sub>`frag:ab9fb01c` · L437–490 · uses [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`New.Shape.FrameCoord`](04-New.Shape.FrameCoord-and-4-more.md#frag-66333312), [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`New.RealPlace.exists_real_coordinates_mapsTo_ball`](13-New.RealPlace.exists_real_coordinates_mapsTo_ball.md#frag-e42f25e1), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

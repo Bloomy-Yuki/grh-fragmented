@@ -36,6 +36,8 @@ content_hash: a9ddb1c76550
 **Source:** [`src/New/UpperBound/Objects/Columns.lean` L1069–1073](../../../../../../src/New/UpperBound/Objects/Columns.lean#L1069-L1073) · **File overview:** [Columns.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FormX`](41-SourceForm-and-2-more.md#frag-03c14f06)
 - [`restrictToYOfEq`](50-restrictToYOfEq.md#frag-a0801c35)
 - [`restrictToY`](42-restrictToY.md#frag-7b0d9475)
@@ -60,7 +62,7 @@ lemma restrictToYOfEq_apply {l : ℕ} (hl : D.m = l) (F : ∀ j : ℕ, D.FormX j
   subst hl
   rfl
 ```
-<sub>`frag:ffb7a74d` · L1069–1073 · uses [`FormX`](41-SourceForm-and-2-more.md#frag-03c14f06), [`restrictToYOfEq`](50-restrictToYOfEq.md#frag-a0801c35), [`restrictToY`](42-restrictToY.md#frag-7b0d9475)</sub>
+<sub>`frag:ffb7a74d` · L1069–1073 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FormX`](41-SourceForm-and-2-more.md#frag-03c14f06), [`restrictToYOfEq`](50-restrictToYOfEq.md#frag-a0801c35), [`restrictToY`](42-restrictToY.md#frag-7b0d9475)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,8 +38,10 @@ content_hash: 1f5250e70930
 
 **Depends on:**
 - [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4)
-- [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`isCut_complexData`](09-isCut_complexData-and-7-more.md#frag-2a8eae77)
 - [`formMajorant_eq_zero_of_lt`](12-formMajorant_eq_zero_of_lt.md#frag-a9b93b78)
 - [`PlaceData.enorm_floorForm_le`](../Densities.lean/08-PlaceData.enorm_floorForm_le.md#frag-65ce3322) · `src/New/Spanning/Frames/Densities.lean`
@@ -66,7 +68,7 @@ lemma floorForm_eq_zero_of_lt (hF : IsCutBessel F rep ρ s b F₀ f) (hj : j ≤
       ρ ^ (9 * 𝔰.n) < ‖(∏ a ∈ range l, q a).val‖) {ω : 𝔰.G₁ → ℂ} (hω : ∀ x : 𝔰.G₁, ‖ω x‖ ≤ 1) :
     hF.complexData.floorForm j p q F ω = 0 := by
 ```
-<sub>`frag:67d57677` · L313–320 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22)</sub>
+<sub>`frag:67d57677` · L313–320 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +95,7 @@ TODO(agent): one line saying what this block is.
     enorm_floorForm_le ω
   simpa [h_modulus] using h_le
 ```
-<sub>`frag:88612d8a` · L322–328 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`isCut_complexData`](09-isCut_complexData-and-7-more.md#frag-2a8eae77), [`formMajorant_eq_zero_of_lt`](12-formMajorant_eq_zero_of_lt.md#frag-a9b93b78), [`PlaceData.enorm_floorForm_le`](../Densities.lean/08-PlaceData.enorm_floorForm_le.md#frag-65ce3322)</sub>
+<sub>`frag:88612d8a` · L322–328 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`isCut_complexData`](09-isCut_complexData-and-7-more.md#frag-2a8eae77), [`formMajorant_eq_zero_of_lt`](12-formMajorant_eq_zero_of_lt.md#frag-a9b93b78), [`PlaceData.enorm_floorForm_le`](../Densities.lean/08-PlaceData.enorm_floorForm_le.md#frag-65ce3322)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

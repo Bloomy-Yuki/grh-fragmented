@@ -37,6 +37,9 @@ content_hash: e27d6d62cf10
 
 **Depends on:**
 - [`triangleModulus`](04-triangleTwist-and-3-more.md#frag-0410643f)
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543) · `src/New/UpperBound/Objects/Rows.lean`
 - [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be)
 
@@ -54,7 +57,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma triangleModulus_false : triangleModulus false ϑ = D.twistModulus ϑ 1 := rfl
 ```
-<sub>`frag:107e34da` · L108–108 · uses [`triangleModulus`](04-triangleTwist-and-3-more.md#frag-0410643f), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543)</sub>
+<sub>`frag:107e34da` · L108–108 · uses [`triangleModulus`](04-triangleTwist-and-3-more.md#frag-0410643f), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -75,7 +78,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma triangleModulus_true : triangleModulus true ϑ = D.gridModulus 1 := rfl
 ```
-<sub>`frag:183ae7ef` · L111–111 · uses [`triangleModulus`](04-triangleTwist-and-3-more.md#frag-0410643f), [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be)</sub>
+<sub>`frag:183ae7ef` · L111–111 · uses [`triangleModulus`](04-triangleTwist-and-3-more.md#frag-0410643f), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

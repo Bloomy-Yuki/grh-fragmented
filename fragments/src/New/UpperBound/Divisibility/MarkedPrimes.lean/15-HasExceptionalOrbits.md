@@ -37,6 +37,7 @@ content_hash: 889f7a61b3ec
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`o₀`, `ceilLogLifts`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-57665719) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`ceilLogLifts_le_l₀`](06-IsExceptional.chiK_eq_neg_one-and-3-more.md#frag-ba4a52de)
@@ -85,7 +86,7 @@ structure HasExceptionalOrbits (D : Data P) (p : ℕ) [Fact p.Prime] [PadicPlace
     D.inducedPlace σ = D.inducedPlace τ ∨ D.inducedPlace σ = star (D.inducedPlace τ) ↔
       ∃ i : ℕ, σ = D.placeOfInt (-p) ^ i * τ
 ```
-<sub>`frag:a2549a1f` · L296–320 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`o₀`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-57665719), [`ceilLogLifts`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-ac035ab5), [`ceilLogLifts_le_l₀`](06-IsExceptional.chiK_eq_neg_one-and-3-more.md#frag-ba4a52de), [`_root_.New.l₀`](../../../Reduction/Data/FieldsAndPlaces.lean/03-instance-NeZero-P.q0-and-2-more.md#frag-b8bff493), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) +1 more</sub>
+<sub>`frag:a2549a1f` · L296–320 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`o₀`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-57665719), [`ceilLogLifts`](../../Size/ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-ac035ab5), [`ceilLogLifts_le_l₀`](06-IsExceptional.chiK_eq_neg_one-and-3-more.md#frag-ba4a52de), [`_root_.New.l₀`](../../../Reduction/Data/FieldsAndPlaces.lean/03-instance-NeZero-P.q0-and-2-more.md#frag-b8bff493), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

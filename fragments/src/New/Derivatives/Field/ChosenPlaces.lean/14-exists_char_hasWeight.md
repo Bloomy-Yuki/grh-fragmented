@@ -45,6 +45,7 @@ content_hash: 4b6d4213fd7e
 - [`finite_isChosen`](05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-96ac03f4)
 - [`chiMLocal_eq_one_of_not_isChosen`](10-chiMLocal_of_isChosen-and-2-more.md#frag-1949b51a)
 - [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`exists_zeta_pow_eq_of_isIntegral`](12-chiMLocal_zpow_mul_pow_eq_one-and-1-more.md#frag-e1df4769)
 - [`algebraMap_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/50-algebraMap_mem_O-and-2-more.md#frag-0246a550) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isPrimitiveRoot_zeta`](../../../Reduction/Data/FieldsAndPlaces.lean/26-isPrimitiveRoot_zeta-and-5-more.md#frag-50336869) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
@@ -117,7 +118,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨u, hu⟩ : IsUnit x := .of_pow_eq_one hx (NeZero.ne _)
   rw [← hu, Pi.pow_apply, pow_apply_coe, hu, D.chiMLocal_apply_eq_one_of_pow_q₁_eq_one hx, one_pow]
 ```
-<sub>`frag:29ee8101` · L263–281 · uses [`exists_hasWeight_of_prod_eq_one`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/36-exists_hasWeight_of_prod_eq_one.md#frag-7a5359f4), [`finite_isChosen`](05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-96ac03f4), [`chiMLocal_eq_one_of_not_isChosen`](10-chiMLocal_of_isChosen-and-2-more.md#frag-1949b51a), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b), [`exists_zeta_pow_eq_of_isIntegral`](12-chiMLocal_zpow_mul_pow_eq_one-and-1-more.md#frag-e1df4769), [`algebraMap_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/50-algebraMap_mem_O-and-2-more.md#frag-0246a550), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`q₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97) +8 more</sub>
+<sub>`frag:29ee8101` · L263–281 · uses [`exists_hasWeight_of_prod_eq_one`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/36-exists_hasWeight_of_prod_eq_one.md#frag-7a5359f4), [`finite_isChosen`](05-exists_levelPrime_mem_of_isChosen-and-3-more.md#frag-96ac03f4), [`chiMLocal_eq_one_of_not_isChosen`](10-chiMLocal_of_isChosen-and-2-more.md#frag-1949b51a), [`ζ`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-1ad7130b), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`exists_zeta_pow_eq_of_isIntegral`](12-chiMLocal_zpow_mul_pow_eq_one-and-1-more.md#frag-e1df4769), [`algebraMap_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/50-algebraMap_mem_O-and-2-more.md#frag-0246a550), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

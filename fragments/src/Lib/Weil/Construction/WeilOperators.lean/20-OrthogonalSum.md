@@ -40,6 +40,7 @@ content_hash: 81ea1c8e1af1
 - [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
+- [`adelicSum`](../AdelicRepresentation.lean/04-adelicSum.md#frag-6dd420eb) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`adelicAction`](../AdelicRepresentation.lean/09-adelicAction.md#frag-9c3e95d9) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`beta_phi`](../ProductsAndTransport.lean/12-beta_phi.md#frag-1f097f78) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 - [`vacuumFn_apply`](../ProductsAndTransport.lean/13-vacuumFn_apply.md#frag-601bb1d3) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
@@ -47,8 +48,19 @@ content_hash: 81ea1c8e1af1
 - [`entireTheta_translate_finiteImage`](../ThetaJets.lean/12-entireTheta_translate_finiteImage.md#frag-ea4c022e) · `src/Lib/Weil/Construction/ThetaJets.lean`
 - [`semichar_finiteImage`](../ThetaJets.lean/14-semichar_finiteImage.md#frag-f56c6df1) · `src/Lib/Weil/Construction/ThetaJets.lean`
 - [`IsVacuum.wiener_bound`](21-IsVacuum.wiener_bound.md#frag-239e8d4d)
-- [`Rep.left`, `Rep.right`](22-Rep.left-and-2-more.md#frag-44cf7cde)
-- [`Rep.integrated_tmul`](29-Rep.integrated_tmul.md#frag-8af9624b)
+- [`Rep.left`, `Rep.right`, `OrthogonalSum.tmul`](22-Rep.left-and-2-more.md#frag-44cf7cde)
+- [`OrthogonalSum.isVacuum`](23-OrthogonalSum.isVacuum.md#frag-54d30e44)
+- [`OrthogonalSum.measurePreserving_equiv`, `OrthogonalSum.integral_eq_integral_prod`](24-OrthogonalSum.measurePreserving_equiv-and-1-more.md#frag-65534f6b)
+- [`OrthogonalSum.tmul_apply`](25-OrthogonalSum.tmul_apply.md#frag-3ce41453)
+- [`OrthogonalSum.modelInner_tmul`](26-OrthogonalSum.modelInner_tmul.md#frag-c017a811)
+- [`OrthogonalSum.norm_tmul`](27-OrthogonalSum.norm_tmul.md#frag-6990ae07)
+- [`OrthogonalSum.weilRep_tmul`](28-OrthogonalSum.weilRep_tmul.md#frag-73d0f347)
+- [`Rep.integrated_tmul`](29-Rep.integrated_tmul.md#frag-185ce396)
+- [`OrthogonalSum.tmul_vacElem`](30-OrthogonalSum.tmul_vacElem.md#frag-a6e87acd)
+- [`OrthogonalSum.heisenbergOp_tmul`, `OrthogonalSum.heisenbergOp_equiv_vacElem`](31-OrthogonalSum.heisenbergOp_tmul-and-1-more.md#frag-a206826a)
+- [`OrthogonalSum.exists_restriction`](32-OrthogonalSum.exists_restriction.md#frag-cd9b3ff9)
+- [`realCoordSum`](../../Fock/Basic.lean/17-realCoordSum.md#frag-a9794400) · `src/Lib/Weil/Fock/Basic.lean`
+- [`realMultiplier_mul_integral_eq_one`](../../Fock/Basic.lean/20-realMultiplier_mul_integral_eq_one.md#frag-6fb48806) · `src/Lib/Weil/Fock/Basic.lean`
 - [`IsAdapted.omega_projReal_of_isMixedLaw`](../../MixedModel/RealTheta.lean/17-IsAdapted.omega_projReal_of_isMixedLaw.md#frag-bb37be17) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 <!-- /frag:links -->
 

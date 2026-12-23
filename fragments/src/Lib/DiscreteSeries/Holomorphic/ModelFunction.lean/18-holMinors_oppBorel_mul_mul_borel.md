@@ -40,6 +40,7 @@ content_hash: ebaf8acde6b3
 - [`IsPosFirstOrder.isKDominant_shift`](05-IsPosFirstOrder.isKDominant_shift.md#frag-91142ac5)
 - [`IsBorelMatrix.diag_ne_zero`](../../../General/LinearAlgebra/MinorProducts.lean/10-weightMinors_one-and-6-more.md#frag-75db2c06) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
 - [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`IsKDominant.weightMinors_mul_mul_of_isBorelMatrix`](17-IsKDominant.weightMinors_mul_mul_of_isBorelMatrix.md#frag-d4ec49a5)
 
 **Used by:**
 - [`eventually_flenstedJensen_eq_holMinors_of_mem_blockDiagAlg`](23-eventually_flenstedJensen_eq_holMinors_of_mem_blockDiagAlg.md#frag-f1bcafe5)
@@ -102,7 +103,7 @@ TODO(agent): one line saying what this block is.
     h_den.weightMinors_mul_mul_of_isBorelMatrix ho.1 hb' hy hb, h_add hb'_diag, h_add hb_diag]
   field_simp [h_ne hb'_diag, h_ne hb_diag]
 ```
-<sub>`frag:60485062` · L493–508 · uses [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`IsPosFirstOrder.isKDominant_shift`](05-IsPosFirstOrder.isKDominant_shift.md#frag-91142ac5), [`diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-6892a721), [`IsBorelMatrix.diag_ne_zero`](../../../General/LinearAlgebra/MinorProducts.lean/10-weightMinors_one-and-6-more.md#frag-75db2c06), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1)</sub>
+<sub>`frag:60485062` · L493–508 · uses [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`IsPosFirstOrder.isKDominant_shift`](05-IsPosFirstOrder.isKDominant_shift.md#frag-91142ac5), [`diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-6892a721), [`IsBorelMatrix.diag_ne_zero`](../../../General/LinearAlgebra/MinorProducts.lean/10-weightMinors_one-and-6-more.md#frag-75db2c06), [`weightMinors`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`IsKDominant.weightMinors_mul_mul_of_isBorelMatrix`](17-IsKDominant.weightMinors_mul_mul_of_isBorelMatrix.md#frag-d4ec49a5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

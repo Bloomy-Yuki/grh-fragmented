@@ -40,7 +40,9 @@ content_hash: fea1dd23ba17
 - [`IsHomogeneousSolution`](02-IsHomogeneousSolution-and-1-more.md#frag-e4ac928a)
 - [`aeval_smul_of_isHomogeneous`](03-aeval_smul_of_isHomogeneous.md#frag-34aead80)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`ker_aeval_le_ker_aeval_smul_of_transcendental`](16-ker_aeval_le_ker_aeval_smul_of_transcendental.md#frag-9a8f0e3e)
+- [`IsNoetherNormalization.nonempty_galoisClosure`](20-IsNoetherNormalization.nonempty_galoisClosure.md#frag-5fd652c7)
 <!-- /frag:links -->
 
 <a id="frag-eb20fd1b"></a>

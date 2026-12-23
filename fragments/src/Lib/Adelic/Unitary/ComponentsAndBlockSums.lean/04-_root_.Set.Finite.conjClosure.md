@@ -35,7 +35,8 @@ content_hash: 0123ada3f86a
 <!-- frag:links -->
 **Source:** [`src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean` L88–88](../../../../../../src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean#L88-L88) · **File overview:** [ComponentsAndBlockSums.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -51,7 +52,7 @@ content_hash: 0123ada3f86a
 ```lean4
 lemma _root_.Set.Finite.conjClosure (hS : S.Finite) : S.conjClosure.Finite := hS.union hS.star
 ```
-<sub>`frag:49f4e81c` · L88–88</sub>
+<sub>`frag:49f4e81c` · L88–88 · uses [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

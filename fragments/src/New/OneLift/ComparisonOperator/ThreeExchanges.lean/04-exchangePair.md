@@ -37,6 +37,8 @@ content_hash: 36349e838aeb
 
 **Depends on:**
 - [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`mainPairPoint`, `signPoint`](02-signPoint-and-1-more.md#frag-55f1c652)
@@ -47,8 +49,9 @@ content_hash: 36349e838aeb
 - [`chiMLocal`](../../../Derivatives/Field/ChosenPlaces.lean/09-chiMLocal.md#frag-04eedf07) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`untwistedLiftChar_hasWeight`](../../../Reduction/Data/LevelAndTwists.lean/20-untwistedLiftChar_hasWeight.md#frag-c331f1da) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`chiM`](../../../Derivatives/Field/ChosenPlaces.lean/15-chiZero-and-1-more.md#frag-1e251fbd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
-- [`hasWeight_upsilonU1_pow`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/06-upsilonU1_hasWeight-and-4-more.md#frag-806fa46b) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
+- [`hasWeight_upsilonU1_pow`, `_root_.New.AutChar.HasWeight.mul_upsilonU1_pow`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/06-upsilonU1_hasWeight-and-4-more.md#frag-806fa46b) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`chiM_hasWeight`](../../../Derivatives/Field/ChosenPlaces.lean/16-chiZero_hasWeight-and-1-more.md#frag-7d4830a3) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`AutChar.HasWeight.of_weight_eq`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/02-AutChar.HasWeight.of_weight_eq.md#frag-e51a441d) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 
 **Used by:**
 - [`heckeValueProd`](05-heckeValueProd.md#frag-e3832ce5)
@@ -109,7 +112,7 @@ noncomputable def exchangePair : Option ℤˣ → D.CriticalPair
                   grind [D.signPoint_mem_Icc s, D.k_add_t_add_one_le_liftWeight j v]
                 exact (Nat.mono_cast h_le).trans (liftWeight_le_four_mul_b j v) }
 ```
-<sub>`frag:0a7d3e1b` · L146–185 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`mainPairPoint`](02-signPoint-and-1-more.md#frag-55f1c652), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`exponent_add_mainPairPoint_le_liftWeight`](03-k_add_six_le_t-and-6-more.md#frag-809a7288), [`untwistedLiftChar`](../../../Reduction/Data/LevelAndTwists.lean/19-instance-Coe-D.Twist-D.TameChar-and-2-more.md#frag-9380a914), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0) +11 more</sub>
+<sub>`frag:0a7d3e1b` · L146–185 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`mainPairPoint`](02-signPoint-and-1-more.md#frag-55f1c652), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`exponent_add_mainPairPoint_le_liftWeight`](03-k_add_six_le_t-and-6-more.md#frag-809a7288) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

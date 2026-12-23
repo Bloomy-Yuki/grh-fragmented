@@ -47,6 +47,7 @@ content_hash: 0534e461c3dc
 - [`DoubleCosets`, `classAut`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-6c28be37) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`classSum`](../../Hecke/Basic.lean/06-classSum.md#frag-aeec5789) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`Γf`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`norm_map_inner_le`](38-norm_map_inner_le.md#frag-5b7d3603)
@@ -120,7 +121,7 @@ TODO(agent): one line saying what this block is.
 
 end
 ```
-<sub>`frag:2e036800` · L441–468 · uses [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`gramForm_apply`](../../../GLn/SchurModule/SchurOrthogonality.lean/03-gramForm_apply.md#frag-398246f7), [`weylNormSq`](../../../GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e), [`posDef_cauchy_schwarz`](../../../GLn/SchurModule/GramMatrix.lean/16-posDef_cauchy_schwarz.md#frag-697b6cb8), [`weylGramOver_posDef`](../../../GLn/SchurModule/WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1), [`DoubleCosets`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-6c28be37), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +2 more</sub>
+<sub>`frag:2e036800` · L441–468 · uses [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`gramForm_apply`](../../../GLn/SchurModule/SchurOrthogonality.lean/03-gramForm_apply.md#frag-398246f7), [`weylNormSq`](../../../GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e), [`posDef_cauchy_schwarz`](../../../GLn/SchurModule/GramMatrix.lean/16-posDef_cauchy_schwarz.md#frag-697b6cb8), [`weylGramOver_posDef`](../../../GLn/SchurModule/WeylKernel.lean/24-weylGramOver_posDef.md#frag-39b058f1), [`DoubleCosets`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-6c28be37), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

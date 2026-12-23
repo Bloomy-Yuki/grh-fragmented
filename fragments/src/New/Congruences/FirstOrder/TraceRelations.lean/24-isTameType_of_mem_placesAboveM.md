@@ -51,6 +51,7 @@ content_hash: d26e37a13901
 - [`placeOver`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`IsWeilPair`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsTameType`](../../Lifting/CupOrthogonalityBounds.lean/02-IsTameType-and-1-more.md#frag-6a860a11) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
+- [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 - [`_root_.New.GalRep`, `decompRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`IsRepOfType`](../../GaloisRepresentations/SelmerHypotheses.lean/36-IsRepOfType.md#frag-5ba53108) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`scaledTypePoly`](../../GaloisRepresentations/SelmerHypotheses.lean/32-normalisedRep-and-1-more.md#frag-52c2c0eb) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
@@ -58,6 +59,7 @@ content_hash: d26e37a13901
 - [`exists_inertiaGroup_isInertiaSpectrum`](../../GaloisRepresentations/RowsAndColumnsFromLabels.lean/08-exists_inertiaGroup_isInertiaSpectrum.md#frag-c7882382) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`localChart`](../../LocalLoss/Basic.lean/17-localChart.md#frag-59340148) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`isTameType_of_roots`](../../LocalLoss/LocalLattices.lean/02-isTameType_of_roots.md#frag-76eeccdd) · `src/New/Congruences/LocalLoss/LocalLattices.lean`
+- [`PolyKillsAt.isKilledBy_of_roots`](../../../../Lib/PadicHodge/Characters.lean/07-PolyKillsAt.isKilledBy_of_roots.md#frag-34eb4063) · `src/Lib/PadicHodge/Characters.lean`
 
 **Used by:**
 - [`eventually_exists_inClass_sum_dualDefect_le`](28-eventually_exists_inClass_sum_dualDefect_le.md#frag-3cb4d27f)
@@ -98,7 +100,7 @@ lemma isTameType_of_mem_placesAboveM {V : DescentPair D.E r n}
           IsRepOfType V t J (fun i : V.ChosenIndex ↦ scaledTypePoly V c i * (X - 1) ^ t) S R →
           IsKilledBy (decompRep R (placeOver v.1)) s 0 (Q.map O.1.val) := by
 ```
-<sub>`frag:7ce878c1` · L665–689 · uses [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`IsLiftSetting`](../../GaloisRepresentations/SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +12 more</sub>
+<sub>`frag:7ce878c1` · L665–689 · uses [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`IsLiftSetting`](../../GaloisRepresentations/SelmerHypotheses.lean/33-IsLiftSetting.md#frag-8369310e), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +131,7 @@ TODO(agent): one line saying what this block is.
   exact (hμ.polyKillsAt hR).isKilledBy_of_roots hs
     (by simpa [eval_multiset_prod, eval_map, sub_eq_zero] using! hQ)
 ```
-<sub>`frag:8c0d5bae` · L691–701 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`exists_inertiaGroup_isInertiaSpectrum`](../../GaloisRepresentations/RowsAndColumnsFromLabels.lean/08-exists_inertiaGroup_isInertiaSpectrum.md#frag-c7882382), [`localChart`](../../LocalLoss/Basic.lean/17-localChart.md#frag-59340148), [`isTameType_of_roots`](../../LocalLoss/LocalLattices.lean/02-isTameType_of_roots.md#frag-76eeccdd)</sub>
+<sub>`frag:8c0d5bae` · L691–701 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`exists_inertiaGroup_isInertiaSpectrum`](../../GaloisRepresentations/RowsAndColumnsFromLabels.lean/08-exists_inertiaGroup_isInertiaSpectrum.md#frag-c7882382), [`localChart`](../../LocalLoss/Basic.lean/17-localChart.md#frag-59340148), [`isTameType_of_roots`](../../LocalLoss/LocalLattices.lean/02-isTameType_of_roots.md#frag-76eeccdd), [`PolyKillsAt.isKilledBy_of_roots`](../../../../Lib/PadicHodge/Characters.lean/07-PolyKillsAt.isKilledBy_of_roots.md#frag-34eb4063)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -70,11 +70,16 @@ content_hash: 4404c934eb1c
 - [commands](../Regularity.lean/02-commands.md#frag-55d93894) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`IsWeilPair.inv`](../Regularity.lean/06-IsWeilPair.inv.md#frag-932ecf79) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`IsWeilPair.smul_eq_of_fixed_nearOne`](../Regularity.lean/13-IsWeilPair.smul_eq_of_fixed_nearOne.md#frag-ea0b2ed0) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`linearFrob_apply`](../Regularity.lean/14-linearFrob_apply.md#frag-71c9419c) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`linearFrob_zero_apply`](../Regularity.lean/15-linearFrob_zero_apply.md#frag-2bb577c8) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`linearFrob_mul`](../Regularity.lean/16-linearFrob_mul.md#frag-fb337b60) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
-- [`linearFrob_pow`](../Regularity.lean/17-linearFrob_pow.md#frag-847409fa) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`linearFrob_pow`](../Regularity.lean/17-linearFrob_pow.md#frag-90c4df31) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`baseChange_linearFrob`](../Regularity.lean/18-baseChange_linearFrob.md#frag-9243f7e0) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`linearFrob_twist_cyclotomicGp`](../Regularity.lean/20-linearFrob_twist_cyclotomicGp.md#frag-01c3508c) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`IsKilledBy.of_jointly_injective`](../Regularity.lean/21-IsKilledBy.of_jointly_injective.md#frag-a0f7892f) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`IsCrystalline.linearFrob_eq_one`](../Regularity.lean/22-IsCrystalline.linearFrob_eq_one.md#frag-34847d14) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`IsPotentiallyCrystalline.eventually_linearFrob_eq_one`](../Regularity.lean/23-IsPotentiallyCrystalline.eventually_linearFrob_eq_one.md#frag-bfd56efc) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`linearFrob_baseChangePairing`](../Regularity.lean/26-linearFrob_baseChangePairing.md#frag-6ccc9c8a) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`IsAdmissible.of_pairing`](../Regularity.lean/27-IsAdmissible.of_pairing.md#frag-65f1c553) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia_fixes`](../Regularity.lean/28-New.Period.IsPotentiallyCrystalline.isCrystalline_of_inertia.md#frag-04b99024) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`New.GaloisRep.exists_periodTensorMap_eq_linearFrob`](../../Limit/TraceLimit.lean/09-New.GaloisRep.exists_periodTensorMap_eq_linearFrob.md#frag-a58d759b) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`

@@ -42,6 +42,7 @@ content_hash: 1ff2dae6283e
 - [`_root_.New.stdLattice`](03-_root_.New.stdLattice-and-3-more.md#frag-87c85281)
 - [`isOpen_intVectors`](../../../General/LinearAlgebra/IntegralLattices.lean/36-liftIntegralFn_map_subtype-and-2-more.md#frag-07321f0c) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`isOpen_Ô`, `isCompact_Ô`](../../../Adelic/Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-306540e6) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2) · `src/Lib/General/Topology.lean`
 - [`CMType`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 
@@ -114,7 +115,7 @@ lemma isOpen_stdLattice [Fintype ι] : (stdLattice E ι).IsOpen := isOpen_intVec
 
 end
 ```
-<sub>`frag:c497f194` · L313–334 · uses [`_root_.New.stdLattice`](03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`isOpen_intVectors`](../../../General/LinearAlgebra/IntegralLattices.lean/36-liftIntegralFn_map_subtype-and-2-more.md#frag-07321f0c), [`isOpen_Ô`](../../../Adelic/Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-306540e6)</sub>
+<sub>`frag:c497f194` · L313–334 · uses [`_root_.New.stdLattice`](03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`isOpen_intVectors`](../../../General/LinearAlgebra/IntegralLattices.lean/36-liftIntegralFn_map_subtype-and-2-more.md#frag-07321f0c), [`isOpen_Ô`](../../../Adelic/Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-306540e6), [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,8 +37,9 @@ content_hash: 4625596c6ca1
 **Source:** [`src/New/Congruences/Selmer/OneSystem.lean` L469–486](../../../../../../src/New/Congruences/Selmer/OneSystem.lean#L469-L486) · **File overview:** [OneSystem.lean](README.md)
 
 **Depends on:**
-- [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`DVR`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-7c4b175a) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`selmerAtPoint`](21-selmerAtPoint.md#frag-c29df41b)
 - [`exists_matrix_selmerAtPoint_equiv`](22-exists_matrix_selmerAtPoint_equiv.md#frag-6e426f6b)
@@ -77,7 +78,7 @@ theorem exists_isLeast_length_selmerAtPoint (h_char_const : ∀ j : σ, IsLocall
   rw [φ.length_eq, ← show eval₂Hom e x (ℓ ^ M : MvPolynomial σ O) = ℓ ^ M by simp]
   exact isLeast_length_matrixKernel A (ℓ ^ M) (eval₂Hom e x) (by simp [NeZero.ne])
 ```
-<sub>`frag:18e631fb` · L469–486 · uses [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DVR`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-7c4b175a), [`selmerAtPoint`](21-selmerAtPoint.md#frag-c29df41b), [`exists_matrix_selmerAtPoint_equiv`](22-exists_matrix_selmerAtPoint_equiv.md#frag-6e426f6b), [`maximalMinors`](../../../../Lib/General/Algebra/SharpMinors.lean/02-maximalMinors-and-2-more.md#frag-a88d1509), [`isLeast_length_matrixKernel`](../../../../Lib/General/Algebra/SharpMinors.lean/12-isLeast_length_matrixKernel.md#frag-32e1c992)</sub>
+<sub>`frag:18e631fb` · L469–486 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`reduceModPow`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-9f57f194), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`DVR`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-7c4b175a), [`selmerAtPoint`](21-selmerAtPoint.md#frag-c29df41b), [`exists_matrix_selmerAtPoint_equiv`](22-exists_matrix_selmerAtPoint_equiv.md#frag-6e426f6b), [`maximalMinors`](../../../../Lib/General/Algebra/SharpMinors.lean/02-maximalMinors-and-2-more.md#frag-a88d1509), [`isLeast_length_matrixKernel`](../../../../Lib/General/Algebra/SharpMinors.lean/12-isLeast_length_matrixKernel.md#frag-32e1c992)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

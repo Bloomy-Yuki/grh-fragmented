@@ -107,7 +107,7 @@ TODO(agent): one line saying what this block is.
   -- The right side is now the definition of the space of theta functions for `(n H, χ ^ n)`.
   exact Iff.rfl
 ```
-<sub>`frag:f599fdf8` · L659–665 · uses [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede)</sub>
+<sub>`frag:f599fdf8` · L659–665 · uses [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

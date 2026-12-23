@@ -39,6 +39,7 @@ content_hash: cf421bd754b4
 **Depends on:**
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Space.IsStd`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0) · `src/Lib/Weil/Construction/ThetaJets.lean`
 - [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
@@ -63,6 +64,7 @@ content_hash: cf421bd754b4
 - [`resolutionLinearForm_realImage`](31-resolutionLinearForm_realImage.md#frag-193fcac4)
 - [`mul_sum_mul_conj_mem_lattice`](32-mul_sum_mul_conj_mem_lattice.md#frag-b228110b)
 - [`fockForm`](../../../../Lib/Weil/Construction/ThetaDictionary.lean/02-fockForm.md#frag-a3428fec) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`traceOne`](../../../../Lib/Weil/Construction/WeilData.lean/04-scaleIdele-and-1-more.md#frag-27d076a0) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`quadGen`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb) · `src/Lib/CM/Sigma/Basic.lean`
 - [`traceOne_eq_betaKInE`](../../Field/WeilData.lean/26-weilData_j_eq-and-2-more.md#frag-edac8f0c) · `src/New/Derivatives/Field/WeilData.lean`
 - [`phi_algebraMap`](../../../Reduction/Data/FieldsAndPlaces.lean/22-phi_algebraMap.md#frag-fc3d6126) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
@@ -74,6 +76,7 @@ content_hash: cf421bd754b4
 - [`differentiable_monomialSection`](../../../../Lib/CM/Sigma/ThetaSections.lean/37-differentiable_monomialSection.md#frag-530a9af0) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`entireTheta_translate_finiteImage`](../../../../Lib/Weil/Construction/ThetaJets.lean/12-entireTheta_translate_finiteImage.md#frag-6a9c8b6d) · `src/Lib/Weil/Construction/ThetaJets.lean`
 - [`thetaShift_prod`](../../../../Lib/Shimura/ComplexTheta/DimensionFormula.lean/28-thetaShift_prod.md#frag-5a44ced8) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`IsResolutionProduct.norm_iota_apply_le_one`](36-IsResolutionProduct.norm_iota_apply_le_one.md#frag-e772b426)
 
 **Used by:**
 - [`exists_integral_isThetaFunction_twelveTaylor_eq`](../../Sharpness/BoundAttained.lean/10-exists_integral_isThetaFunction_twelveTaylor_eq.md#frag-8dac9625) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
@@ -115,7 +118,7 @@ lemma exists_isResolutionProduct_of_isTightFrame (V : Space (P.E s) n ε) [hV : 
       IsThetaFunction (star (algebraMap P.K (P.E s) δ) • idealLattice (P.E s) n)
         (entireTheta F) := by
 ```
-<sub>`frag:5aab8b7c` · L913–936 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`Space.IsStd`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7), [`monomialDeg`](../../../../Lib/CM/Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-a6c6cec3), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) +9 more</sub>
+<sub>`frag:5aab8b7c` · L913–936 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Space.IsStd`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7), [`monomialDeg`](../../../../Lib/CM/Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-a6c6cec3), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -199,7 +202,7 @@ end New.Parameters
 
 end
 ```
-<sub>`frag:dc04d8f7` · L938–1001 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`resolutionLinearForm`](29-resolutionShift-and-2-more.md#frag-c9db5edd), [`areaScale`](06-areaScale-and-2-more.md#frag-ef0e12ae), [`RealComplexForm`](../../../../Lib/Shimura/ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a), [`sum_pullForm_resolutionLinearForm_apply`](37-sum_pullForm_resolutionLinearForm_apply.md#frag-71f260f7), [`monomialSection`](../../../../Lib/CM/Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac), [`Λ`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`twistedTranslate`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604) +29 more</sub>
+<sub>`frag:dc04d8f7` · L938–1001 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`resolutionLinearForm`](29-resolutionShift-and-2-more.md#frag-c9db5edd), [`areaScale`](06-areaScale-and-2-more.md#frag-ef0e12ae), [`RealComplexForm`](../../../../Lib/Shimura/ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a), [`sum_pullForm_resolutionLinearForm_apply`](37-sum_pullForm_resolutionLinearForm_apply.md#frag-71f260f7), [`monomialSection`](../../../../Lib/CM/Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac), [`Λ`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) +32 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

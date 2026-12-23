@@ -38,6 +38,8 @@ content_hash: 2c5856f25973
 
 **Depends on:**
 - [`IsPreJointHarmonic`](../FockDualPair.lean/21-IsPreJointHarmonic.md#frag-c69b3405) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
 - [`IsMatch.unique`](27-IsMatch.unique.md#frag-c32a0aa8)
@@ -60,7 +62,7 @@ theorem FockDualPair.IsPreJointHarmonic.sub_smul [DecidableEq R] [DecidableEq C]
     (hP : T.IsPreJointHarmonic l l' P) (hQ : T.IsPreJointHarmonic l l' Q) (h_ne : P ≠ c • Q) :
     T.IsPreJointHarmonic l l' (P - c • Q) := by
 ```
-<sub>`frag:6dc46465` · L423–429 · uses [`IsPreJointHarmonic`](../FockDualPair.lean/21-IsPreJointHarmonic.md#frag-c69b3405)</sub>
+<sub>`frag:6dc46465` · L423–429 · uses [`IsPreJointHarmonic`](../FockDualPair.lean/21-IsPreJointHarmonic.md#frag-c69b3405), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

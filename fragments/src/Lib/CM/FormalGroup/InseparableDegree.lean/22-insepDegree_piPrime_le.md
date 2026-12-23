@@ -37,6 +37,7 @@ content_hash: 94dd6ecfb5ba
 
 **Depends on:**
 - [`insepDegree`](11-insepDegree.md#frag-e99d4e55)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`piPrime`](../PrimeNotation.lean/02-piPrime.md#frag-68d7abc5) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`primeNorm`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`chiK`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
@@ -68,7 +69,7 @@ for `p = d` and `p` otherwise, and `q_p = primeNorm d p` is the norm of a prime 
 split primes and at most two at the others. -/
 lemma insepDegree_piPrime_le : C.insepDegree (p := p) (piPrime d p) ≤ primeNorm d p := by
 ```
-<sub>`frag:12f1fbd9` · L397–402 · uses [`insepDegree`](11-insepDegree.md#frag-e99d4e55), [`piPrime`](../PrimeNotation.lean/02-piPrime.md#frag-68d7abc5), [`primeNorm`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208)</sub>
+<sub>`frag:12f1fbd9` · L397–402 · uses [`insepDegree`](11-insepDegree.md#frag-e99d4e55), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`piPrime`](../PrimeNotation.lean/02-piPrime.md#frag-68d7abc5), [`primeNorm`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +110,7 @@ end CMLattice
 
 end New
 ```
-<sub>`frag:143a5dce` · L404–424 · uses [`chiK`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`insepDegree_le`](21-insepDegree_le.md#frag-cc09ba83), [`piPrime_mem_quadInt`](../PrimeNotation.lean/16-hasSum_div_pow_positivePartnerExponents-and-3-more.md#frag-ba1c6b2a), [`piPrime_ne_zero`](../PrimeNotation.lean/16-hasSum_div_pow_positivePartnerExponents-and-3-more.md#frag-abf50926), [`piPrime_mul_conj`](../PrimeNotation.lean/16-hasSum_div_pow_positivePartnerExponents-and-3-more.md#frag-1508ddfb), [`quadInt`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`exists_mul_conj_eq_pow`](../PrimeNotation.lean/24-exists_mul_conj_eq_pow.md#frag-8f982bac), [`insepDegree`](11-insepDegree.md#frag-e99d4e55) +7 more</sub>
+<sub>`frag:143a5dce` · L404–424 · uses [`chiK`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`insepDegree_le`](21-insepDegree_le.md#frag-cc09ba83), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`piPrime_mem_quadInt`](../PrimeNotation.lean/16-hasSum_div_pow_positivePartnerExponents-and-3-more.md#frag-ba1c6b2a), [`piPrime_ne_zero`](../PrimeNotation.lean/16-hasSum_div_pow_positivePartnerExponents-and-3-more.md#frag-abf50926), [`piPrime_mul_conj`](../PrimeNotation.lean/16-hasSum_div_pow_positivePartnerExponents-and-3-more.md#frag-1508ddfb), [`quadInt`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e99a2d95), [`exists_mul_conj_eq_pow`](../PrimeNotation.lean/24-exists_mul_conj_eq_pow.md#frag-8f982bac) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

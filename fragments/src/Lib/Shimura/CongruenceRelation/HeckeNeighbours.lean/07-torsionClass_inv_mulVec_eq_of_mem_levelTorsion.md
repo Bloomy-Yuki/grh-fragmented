@@ -38,7 +38,9 @@ content_hash: 1275d72858f4
 
 **Depends on:**
 - [`ResField`, `LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`Index`, `levelTorsion`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsSafe`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-86d1b7a2) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`torsionClass`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-92b20bca) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
@@ -71,7 +73,7 @@ lemma torsionClass_inv_mulVec_eq_of_mem_levelTorsion
     (hw : IsSafe D.level w) (hv : torsionClass v ∈ D.levelTorsion) :
     torsionClass ((invHeckeIsogeny w C)⁻¹.val *ᵥ v) = torsionClass v := by
 ```
-<sub>`frag:6211a083` · L183–188 · uses [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsSafe`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-86d1b7a2), [`torsionClass`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-92b20bca), [`levelTorsion`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`invHeckeIsogeny`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-537e568d)</sub>
+<sub>`frag:6211a083` · L183–188 · uses [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsSafe`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-86d1b7a2), [`torsionClass`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-92b20bca), [`levelTorsion`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +111,7 @@ TODO(agent): one line saying what this block is.
     obtain ⟨-, h_inv_int⟩ := invHeckeIsogeny_mem_GUPlus w C
     exact sum_mem fun j _ ↦ mul_mem (mem_Ô.mp (h_inv_int i j) u) (hv_int j)
 ```
-<sub>`frag:f7e76b77` · L190–207 · uses [`levelTorsion`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`smul_torsionClass_eq_zero_iff`](03-smul_torsionClass_eq_zero_iff.md#frag-88572e33), [`torsionClass_eq_iff`](../../Uniformisation/AdelicFrames.lean/12-torsionClass_eq_iff-and-4-more.md#frag-c6ecbc7d), [`IsSafe`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-86d1b7a2), [`QuadField`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`invHeckeIsogeny_inv_mulVec_of_ne`](05-invHeckeIsogeny_inv_mulVec_of_ne.md#frag-99a4ec40), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8) +3 more</sub>
+<sub>`frag:f7e76b77` · L190–207 · uses [`levelTorsion`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`smul_torsionClass_eq_zero_iff`](03-smul_torsionClass_eq_zero_iff.md#frag-88572e33), [`torsionClass_eq_iff`](../../Uniformisation/AdelicFrames.lean/12-torsionClass_eq_iff-and-4-more.md#frag-c6ecbc7d), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`IsSafe`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-86d1b7a2), [`QuadField`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`invHeckeIsogeny_inv_mulVec_of_ne`](05-invHeckeIsogeny_inv_mulVec_of_ne.md#frag-99a4ec40) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

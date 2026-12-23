@@ -38,6 +38,7 @@ content_hash: 52b089bb8658
 
 **Depends on:**
 - [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf)
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Letter`, `letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`liftIdeal`](22-constantAt-and-2-more.md#frag-d4056902)
@@ -68,7 +69,7 @@ lemma p_pow_mul_z_pow_mem_liftIdeal_iff {S : PairingSide O} {r : ℕ} {i : Lette
     simp [↓phi_pow_smul_z, ↓smul_mul', ↓smul_pow', pow_mul]
   rw [← h_frob, ← phi_pow_smul_mem_liftIdeal_iff 1, pow_one k.letterFrob]
 ```
-<sub>`frag:bc254383` · L773–781 · uses [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`liftIdeal`](22-constantAt-and-2-more.md#frag-d4056902), [`letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-880bf157), [`FrobGroup.φ`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`phi_pow_smul_z`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/10-smul_phi_pow_comm-and-3-more.md#frag-79c41281), [`phi_pow_smul_mem_liftIdeal_iff`](28-phi_pow_smul_mem_liftIdeal_iff.md#frag-cfe86a15)</sub>
+<sub>`frag:bc254383` · L773–781 · uses [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`liftIdeal`](22-constantAt-and-2-more.md#frag-d4056902), [`letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-880bf157), [`FrobGroup.φ`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`phi_pow_smul_z`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/10-smul_phi_pow_comm-and-3-more.md#frag-79c41281) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

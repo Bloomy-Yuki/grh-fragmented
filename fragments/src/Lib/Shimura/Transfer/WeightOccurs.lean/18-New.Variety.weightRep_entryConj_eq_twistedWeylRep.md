@@ -43,6 +43,7 @@ content_hash: 949e72c35387
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`entryConj`](../../HeckeTower/Model.lean/03-entryConj.md#frag-df20acc2) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`New.Variety.twistedWeylRep`, `New.Variety.twistedWeylMatrix`](17-New.Variety.twistedWeylMatrix-and-1-more.md#frag-4c7959d8)
+- [`Space.weightRep`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`New.Variety.extendedEmbedding`](16-New.Variety.extendedEmbedding.md#frag-d2abae02)
 - [`invTransposeGL`](../../../General/LinearAlgebra/IntegralLattices.lean/15-invTransposeGL.md#frag-19edd59d) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -67,7 +68,7 @@ lemma New.Variety.weightRep_entryConj_eq_twistedWeylRep {E : Type} [Field E] [CM
     (κ : Weight E) (p : InfinitePlace E → Prop) (m : ℕ) (y : U (1 : Matrix (Fin a) (Fin a) E)) :
     (stdSpace E (Fin a)).weightRep κ.1 κ.2 (entryConj y) = twistedWeylRep κ p m y.val := by
 ```
-<sub>`frag:36514177` · L551–554 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Weight`](../../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`entryConj`](../../HeckeTower/Model.lean/03-entryConj.md#frag-df20acc2), [`New.Variety.twistedWeylRep`](17-New.Variety.twistedWeylMatrix-and-1-more.md#frag-4c7959d8)</sub>
+<sub>`frag:36514177` · L551–554 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Weight`](../../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`entryConj`](../../HeckeTower/Model.lean/03-entryConj.md#frag-df20acc2), [`New.Variety.twistedWeylRep`](17-New.Variety.twistedWeylMatrix-and-1-more.md#frag-4c7959d8), [`Space.weightRep`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

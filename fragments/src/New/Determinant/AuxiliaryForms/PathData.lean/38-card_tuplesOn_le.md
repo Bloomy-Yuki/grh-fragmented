@@ -37,7 +37,10 @@ content_hash: 6bbf85ba4c9c
 
 **Depends on:**
 - [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`tuplesOn`, `edgeMatrixCountBound`](31-EdgeTuple-and-9-more.md#frag-7e697bf2)
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`card_matrix_le_edgeMatrixCountBound`](37-card_matrix_le_edgeMatrixCountBound.md#frag-25e6c0b8)
 
 **Used by:**
@@ -59,7 +62,7 @@ lemma card_tuplesOn_le
     (hw : ∀ p q : GridNode, (p, q) ∈ w → p.2 ≤ (D.m, D.m) ∧ q.2 ≤ (D.m, D.m)) :
     #(tuplesOn ϑ w) ≤ edgeMatrixCountBound ϑ ^ #w := by
 ```
-<sub>`frag:87241a66` · L716–720 · uses [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9), [`tuplesOn`](31-EdgeTuple-and-9-more.md#frag-7e697bf2), [`edgeMatrixCountBound`](31-EdgeTuple-and-9-more.md#frag-45578c8d)</sub>
+<sub>`frag:87241a66` · L716–720 · uses [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`tuplesOn`](31-EdgeTuple-and-9-more.md#frag-7e697bf2), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`edgeMatrixCountBound`](31-EdgeTuple-and-9-more.md#frag-45578c8d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +89,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨hp, hq⟩ := hw p q hpq
   exact card_matrix_le_edgeMatrixCountBound hq hp
 ```
-<sub>`frag:6c7c8fbc` · L722–728 · uses [`card_matrix_le_edgeMatrixCountBound`](37-card_matrix_le_edgeMatrixCountBound.md#frag-25e6c0b8)</sub>
+<sub>`frag:6c7c8fbc` · L722–728 · uses [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9), [`card_matrix_le_edgeMatrixCountBound`](37-card_matrix_le_edgeMatrixCountBound.md#frag-25e6c0b8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

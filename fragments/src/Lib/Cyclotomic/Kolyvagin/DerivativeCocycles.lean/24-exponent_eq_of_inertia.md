@@ -36,7 +36,7 @@ content_hash: 1b4fb7373c30
 **Source:** [`src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean` L500–531](../../../../../../src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean#L500-L531) · **File overview:** [DerivativeCocycles.lean](README.md)
 
 **Depends on:**
-- [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`DiscreteUnits`, `ClosurePlace`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`galUnitsRep`, `principalUnits`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`rootPowHom`](../../../ClassField/Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
@@ -72,7 +72,7 @@ lemma exponent_eq_of_inertia {γ : Gal(Ω/ℚ)} {y y' r : DiscreteUnits Ω} {b t
     (ht : (rootPowHom Ω m).val t = galUnitsRep γ y - galUnitsRep (g * γ * g⁻¹) y) :
     a • (s * b) - t = s' * b := by
 ```
-<sub>`frag:5ce6afbd` · L500–511 · uses [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff), [`rootPowHom`](../../../ClassField/Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf)</sub>
+<sub>`frag:5ce6afbd` · L500–511 · uses [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff), [`rootPowHom`](../../../ClassField/Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +111,7 @@ TODO(agent): one line saying what this block is.
 
 end CommutatorLog
 ```
-<sub>`frag:cf3223d1` · L513–531 · uses [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff), [`cyclotomicCharMod_eq_iff_unitsRep`](../../../ClassField/Places/DecompositionCyclotomic.lean/10-cyclotomicCharMod_eq_iff_unitsRep.md#frag-3569614b), [`IsFrob.cyclotomicCharMod_eq`](../../../ClassField/Places/DecompositionCyclotomic.lean/12-IsFrob.cyclotomicCharMod_eq.md#frag-9676c5c1), [`principalUnits`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-388c6151), [`_root_.New.IsFrob.sub_nsmul_mem_principalUnits`](03-_root_.New.IsFrob.sub_nsmul_mem_principalUnits.md#frag-697c2fed), [`rootPowHom`](../../../ClassField/Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf), [`galUnitsRep_conj_of_nsmul_eq_zero`](09-galUnitsRep_conj_of_nsmul_eq_zero.md#frag-f3de78be), [`eq_of_mem_principalUnits`](04-eq_of_mem_principalUnits.md#frag-bda558bc)</sub>
+<sub>`frag:cf3223d1` · L513–531 · uses [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cyclotomicCharMod_eq_iff_unitsRep`](../../../ClassField/Places/DecompositionCyclotomic.lean/10-cyclotomicCharMod_eq_iff_unitsRep.md#frag-3569614b), [`IsFrob.cyclotomicCharMod_eq`](../../../ClassField/Places/DecompositionCyclotomic.lean/12-IsFrob.cyclotomicCharMod_eq.md#frag-9676c5c1), [`principalUnits`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-388c6151), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`_root_.New.IsFrob.sub_nsmul_mem_principalUnits`](03-_root_.New.IsFrob.sub_nsmul_mem_principalUnits.md#frag-697c2fed), [`rootPowHom`](../../../ClassField/Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

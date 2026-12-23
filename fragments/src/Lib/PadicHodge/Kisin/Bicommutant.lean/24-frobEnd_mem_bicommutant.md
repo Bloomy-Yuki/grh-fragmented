@@ -38,6 +38,7 @@ content_hash: d0fc28f342ba
 **Depends on:**
 - [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`bicommutant`](06-bicommutant.md#frag-ffb2d607)
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`extendedCoord_oneIndex_eq_self`](17-extendedCoord_oneIndex_eq_self.md#frag-e1403f17)
 - [`smul_extendToBPlus_mem_bicommutant`](13-smul_extendToBPlus_mem_bicommutant.md#frag-a7a50db2)
@@ -68,7 +69,7 @@ lemma frobEnd_mem_bicommutant {y : BPlus} (hy : y ∈ c.bicommutant) :
   exact c.smul_extendToBPlus_mem_bicommutant fun a ↦
     (c.φ (c.adicBasis.coord c.oneIndex a)).property
 ```
-<sub>`frag:6358c709` · L484–491 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`bicommutant`](06-bicommutant.md#frag-ffb2d607), [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f), [`extendedCoord_oneIndex_eq_self`](17-extendedCoord_oneIndex_eq_self.md#frag-e1403f17), [`smul_extendToBPlus_mem_bicommutant`](13-smul_extendToBPlus_mem_bicommutant.md#frag-a7a50db2), [`φ`](../Charts.lean/32-fragment-and-1-more.md#frag-ad1c3e46), [`adicBasis`](../Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69), [`oneIndex`](../Charts.lean/29-adicBasis-and-2-more.md#frag-863ba660)</sub>
+<sub>`frag:6358c709` · L484–491 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`bicommutant`](06-bicommutant.md#frag-ffb2d607), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f), [`extendedCoord_oneIndex_eq_self`](17-extendedCoord_oneIndex_eq_self.md#frag-e1403f17), [`smul_extendToBPlus_mem_bicommutant`](13-smul_extendToBPlus_mem_bicommutant.md#frag-a7a50db2), [`φ`](../Charts.lean/32-fragment-and-1-more.md#frag-ad1c3e46), [`adicBasis`](../Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -47,11 +47,17 @@ content_hash: 13d7398840dd
 - [`New.hyperbolicSplitting`](../../../Weil/MixedModel/AdaptedSplitting.lean/03-New.hyperbolicSplitting.md#frag-4d9545e2) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`cosetIndicator`](../../../Weil/MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-3cc17f35) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`mem_of_cosets`](../../../Weil/MixedModel/SchwartzBruhat.lean/17-mem_of_cosets.md#frag-7af44df7) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
+- [`exists_isAdapted_and_frame_eq`](../../../Weil/MixedModel/IsotropicSplitting.lean/53-exists_isAdapted_and_frame_eq.md#frag-d5591d9d) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`slice`](../../../Weil/MixedModel/ZeroTerm.lean/06-slice.md#frag-90eda251) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`vacuumFn`](../../../Weil/Construction/WeilData.lean/06-vacuumFn.md#frag-8520e30c) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`IsAdapted.slice_omega_vacElem`](../../../Weil/MixedModel/ZeroTerm.lean/27-IsAdapted.slice_omega_vacElem.md#frag-a2a8d092) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`lAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`matrixToVec`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`vacElem_apply_eq_prod_lineTheta`](../../../Weil/Construction/CanonicalTheta.lean/09-vacElem_apply_eq_prod_lineTheta.md#frag-463f6ead) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
 - [`mem_integralBox`](../../../Weil/MixedModel/SchwartzBruhat.lean/05-boxIndicator_apply-and-2-more.md#frag-155480a7) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
+- [`homSource`](../../../Weil/DualPair/MixedModel.lean/04-homSource.md#frag-d5fe1809) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`homSlice`](../../../Weil/DualPair/MixedModel.lean/09-homSlice.md#frag-ca6d01d2) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`homSlice_eq_slice`](../../../Weil/DualPair/MixedModel.lean/10-homSlice_eq_slice-and-1-more.md#frag-a2437b5a) · `src/Lib/Weil/DualPair/MixedModel.lean`
 
 **Used by:**
 - [`New.classSum_eq_mul_normDensity`](18-New.classSum_eq_mul_normDensity.md#frag-494ffd36)
@@ -143,7 +149,7 @@ TODO(agent): one line saying what this block is.
   · simp [univ_eq_empty]
   · simp
 ```
-<sub>`frag:72814e36` · L522–566 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`mixedValue`](../../Formula/LagrangianZeroTerms.lean/06-mixedValue-and-1-more.md#frag-ed9c390e), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`New.hyperbolicSplitting`](../../../Weil/MixedModel/AdaptedSplitting.lean/03-New.hyperbolicSplitting.md#frag-4d9545e2), [`cosetIndicator`](../../../Weil/MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-3cc17f35), [`mem_of_cosets`](../../../Weil/MixedModel/SchwartzBruhat.lean/17-mem_of_cosets.md#frag-7af44df7), [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) +9 more</sub>
+<sub>`frag:72814e36` · L522–566 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`mixedValue`](../../Formula/LagrangianZeroTerms.lean/06-mixedValue-and-1-more.md#frag-ed9c390e), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`New.hyperbolicSplitting`](../../../Weil/MixedModel/AdaptedSplitting.lean/03-New.hyperbolicSplitting.md#frag-4d9545e2), [`cosetIndicator`](../../../Weil/MixedModel/SchwartzBruhat.lean/04-detOn-and-1-more.md#frag-3cc17f35), [`mem_of_cosets`](../../../Weil/MixedModel/SchwartzBruhat.lean/17-mem_of_cosets.md#frag-7af44df7), [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

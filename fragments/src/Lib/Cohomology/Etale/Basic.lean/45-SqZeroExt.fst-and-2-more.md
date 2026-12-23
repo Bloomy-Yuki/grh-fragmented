@@ -60,11 +60,15 @@ content_hash: 3f2badd6099f
 - [`New.Variety.pointClass_eq_of_isHomogeneousSolution`](../../PointClass/LinearIndependence.lean/09-New.Variety.pointClass_eq_of_isHomogeneousSolution.md#frag-893c1fe1) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`New.Variety.mem_offPoints_of_isHomogeneousSolution`](../../PointClass/LinearIndependence.lean/13-New.Variety.mem_offPoints_of_isHomogeneousSolution.md#frag-5c801ba1) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`IsCoordsWithUnit`](../../PointClass/NoetherNormalization.lean/22-IsCoordsWithUnit.md#frag-3d3c7db6) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
-- [`IsCoordsWithUnit.exists_chart_coords`](../../PointClass/NoetherNormalization.lean/23-IsCoordsWithUnit.exists_chart_coords.md#frag-5a2f17be) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
+- [`IsCoordsWithUnit.exists_chart_coords`](../../PointClass/NoetherNormalization.lean/23-IsCoordsWithUnit.exists_chart_coords.md#frag-051ad335) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
 - [`IsCoordsWithUnit.exists_unit_smul_eq`](../../PointClass/NoetherNormalization.lean/24-IsCoordsWithUnit.exists_unit_smul_eq.md#frag-5fb2ed51) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
+- [`IsCoordsWithUnit.map_unit_smul`](../../PointClass/NoetherNormalization.lean/25-IsCoordsWithUnit.map_unit_smul.md#frag-c4705ee7) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
+- [`IsCoordsWithUnit.comp`](../../PointClass/NoetherNormalization.lean/26-IsCoordsWithUnit.comp.md#frag-03fd0ea5) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
+- [`IsCoordsWithUnit.ext`](../../PointClass/NoetherNormalization.lean/27-IsCoordsWithUnit.ext.md#frag-3910690c) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
 - [`IsCoordsWithUnit.exists_descend_of_injective`](../../PointClass/NoetherNormalization.lean/28-IsCoordsWithUnit.exists_descend_of_injective.md#frag-755aac36) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
 - [`IsCoordsWithUnit.exists_universal_chart`](../../PointClass/NoetherNormalization.lean/29-IsCoordsWithUnit.exists_universal_chart.md#frag-6b0849c2) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
 - [`IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSolution`](../../PointClass/NoetherNormalization.lean/30-IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSo.md#frag-c412ffe7) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
+- [`IsCoordsWithUnit.exists_mem_open_of_isUnit`](../../PointClass/NoetherNormalization.lean/31-IsCoordsWithUnit.exists_mem_open_of_isUnit.md#frag-a8018db3) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
 - [`New.Variety.CutsOutLocus.exists_point_of_isUnit_coord`](../../PointClass/ProjectiveSpace.lean/20-New.Variety.CutsOutLocus.exists_point_of_isUnit_coord.md#frag-71c3b378) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
 - [`New.Variety.CutsOutLocus.galoisCover`](../../PointClass/ProjectiveSpace.lean/21-New.Variety.CutsOutLocus.galoisCover.md#frag-c8726d08) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
 - [`New.Variety.CutsOutLocus.exists_cover_point_near_prime`](../../PointClass/ProjectiveSpace.lean/22-New.Variety.CutsOutLocus.exists_cover_point_near_prime.md#frag-d74d08ea) · `src/Lib/Cohomology/PointClass/ProjectiveSpace.lean`
@@ -79,8 +83,6 @@ content_hash: 3f2badd6099f
 - [`Model.bijOn_points_setOf_class_eq`](../../../Shimura/Transfer/Lefschetz.lean/24-Model.bijOn_points_setOf_class_eq.md#frag-e17a16f8) · `src/Lib/Shimura/Transfer/Lefschetz.lean`
 - [`New.Variety.EtaleChart.apply_mem_of_coords_mem`](../../PointClass/LinearIndependence.lean/06-New.Variety.EtaleChart.apply_mem_of_coords_mem.md#frag-7bba6259) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`New.Variety.exists_etale_projection`](../../PointClass/LinearIndependence.lean/08-New.Variety.exists_etale_projection.md#frag-b2539fd0) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
-- [`IsCoordsWithUnit.map_unit_smul`](../../PointClass/NoetherNormalization.lean/25-IsCoordsWithUnit.map_unit_smul.md#frag-c4705ee7) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
-- [`IsCoordsWithUnit.comp`](../../PointClass/NoetherNormalization.lean/26-IsCoordsWithUnit.comp.md#frag-03fd0ea5) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
 <!-- /frag:links -->
 
 <a id="frag-07f7c8cb"></a>
@@ -143,7 +145,7 @@ composing y with Spec φ. -/
 noncomputable abbrev PointsIn.map (φ : A ⟶ B) : PointsIn W A → PointsIn W B :=
   (algPointsOf k R W).map φ
 ```
-<sub>`frag:7068a910` · L1104–1107 · uses [`PointsIn`](#frag-9c7cc29c), [`algPointsOf`](43-moduleCoeff-and-7-more.md#frag-2661f6b5)</sub>
+<sub>`frag:7068a910` · L1104–1107 · uses [`CommAlg`](43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`PointsIn`](#frag-9c7cc29c), [`algPointsOf`](43-moduleCoeff-and-7-more.md#frag-2661f6b5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

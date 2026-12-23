@@ -37,11 +37,15 @@ content_hash: b10fff9b0eb3
 
 **Depends on:**
 - [`HasEmptyRow`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-5a2bf998) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`CriticalPair.IsMainPair`](../../../Determinant/Twist/FitTwists.lean/04-CriticalPair.IsMainPair.md#frag-fbcc8af4) · `src/New/Determinant/Twist/FitTwists.lean`
 - [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`testColumn`](11-testColumn.md#frag-592fc122)
 - [`inclMatrix_mulVecLin_injective`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/02-inclMatrix_mulVecLin_injective.md#frag-925ce455) · `src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`
+- [`LevelPlaces.levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/03-LevelPlaces.levelModulus.md#frag-5af2a258) · `src/Lib/General/Algebra/LevelModulus.lean`
 
 **Used by:**
 - [`inner_pointForm_kernelForm`](13-inner_pointForm_kernelForm.md#frag-1b61e229)
@@ -69,7 +73,7 @@ lemma testColumn_injective (hq : q.HasEmptyRow (Fin (2 * p.z - 20))) {j : ℕ} (
   simp only [testColumn, fromRows_mulVec] at h_eq
   exact inclMatrix_mulVecLin_injective _ _ (funext fun k ↦ congrFun h_eq (.inr k))
 ```
-<sub>`frag:70cafab8` · L344–353 · uses [`HasEmptyRow`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-5a2bf998), [`CriticalPair.IsMainPair`](../../../Determinant/Twist/FitTwists.lean/04-CriticalPair.IsMainPair.md#frag-fbcc8af4), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82), [`testColumn`](11-testColumn.md#frag-592fc122), [`inclMatrix_mulVecLin_injective`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/02-inclMatrix_mulVecLin_injective.md#frag-925ce455)</sub>
+<sub>`frag:70cafab8` · L344–353 · uses [`HasEmptyRow`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-5a2bf998), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`CriticalPair.IsMainPair`](../../../Determinant/Twist/FitTwists.lean/04-CriticalPair.IsMainPair.md#frag-fbcc8af4), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`lValueData`](../CharacterLiftNorm.lean/03-lValueData.md#frag-67700b82), [`testColumn`](11-testColumn.md#frag-592fc122) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

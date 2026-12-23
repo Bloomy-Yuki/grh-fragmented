@@ -48,6 +48,7 @@ content_hash: 28315eb49bb5
 - [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](05-Space.hom.md#frag-d242545d)
 - [`liftFn`](13-liftFn.md#frag-62711b29)
+- [`schrodingerOp`](../../MixedModel/NamedData.lean/02-heisenbergCombination-and-1-more.md#frag-2e06c340) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`pairTheta`](10-pairChar-and-2-more.md#frag-103e9fa0)
@@ -197,7 +198,7 @@ def modDatum (𝔪 : Modulus E) (Ψ : Matrix n' n 𝔪.ResidueRing → ℂ)
   (S.hom T).integrated v
     ((S.hom T).schrodingerOp (Modulus.places 𝔪) (𝔪.liftFn (Ψ ∘ vecToMatrix)) (S.hom T).vacElem)
 ```
-<sub>`frag:431e8323` · L286–297 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](12-ResidueRing-and-5-more.md#frag-f4a26c32), [`IsVacuum.Model`](../../Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) +6 more</sub>
+<sub>`frag:431e8323` · L286–297 · uses [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](12-ResidueRing-and-5-more.md#frag-f4a26c32), [`IsVacuum.Model`](../../Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -225,7 +226,7 @@ def modKernel (a b : AutChar E) (𝔪 : Modulus E) (Ψ : Matrix n' n 𝔪.Residu
   fun g h ↦
     pairTheta S T a b (modDatum S T 𝔪 Ψ (Fock.polyVector (realSigns E (homSigns s s')) P)) (g, h)
 ```
-<sub>`frag:2ee74704` · L300–307 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](12-ResidueRing-and-5-more.md#frag-f4a26c32), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`pairTheta`](10-pairChar-and-2-more.md#frag-103e9fa0), [`modDatum`](#frag-431e8323), [`polyVector`](../../Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) +1 more</sub>
+<sub>`frag:2ee74704` · L300–307 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`ResidueRing`](12-ResidueRing-and-5-more.md#frag-f4a26c32), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`pairTheta`](10-pairChar-and-2-more.md#frag-103e9fa0), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`modDatum`](#frag-431e8323), [`polyVector`](../../Fock/Basic.lean/26-polyVector.md#frag-5dc10160) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

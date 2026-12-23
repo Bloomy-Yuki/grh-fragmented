@@ -37,6 +37,7 @@ content_hash: 4115479fef54
 
 **Depends on:**
 - [`EtaleChart`](05-EtaleChart.md#frag-02e7344c)
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`pointMap`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`tensorInl`, `tensorInr`](39-tensorInl-and-1-more.md#frag-272fb0c8)
 - [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b)
@@ -68,7 +69,7 @@ lemma range_pointMap_prod (a : EtaleChart d X) (b : EtaleChart n Y) :
       a.locus.preimage (SemiCartesianMonoidalCategory.fst X Y) ⊓
         b.locus.preimage (SemiCartesianMonoidalCategory.snd X Y) := by
 ```
-<sub>`frag:2e0ac04b` · L763–770 · uses [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`pointMap`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`tensorInl`](39-tensorInl-and-1-more.md#frag-272fb0c8), [`tensorInr`](39-tensorInl-and-1-more.md#frag-56fa5ba4), [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b)</sub>
+<sub>`frag:2e0ac04b` · L763–770 · uses [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`pointMap`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`tensorInl`](39-tensorInl-and-1-more.md#frag-272fb0c8), [`tensorInr`](39-tensorInl-and-1-more.md#frag-56fa5ba4), [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
     obtain ⟨χ, rfl, rfl⟩ := (existsUnique_tensor_desc φ ψ).exists
     exact ⟨.up χ, Prod.ext (X.map_comp_apply ..).symm (Y.map_comp_apply ..).symm⟩
 ```
-<sub>`frag:deb0807b` · L772–782 · uses [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b), [`EtaleChart.mem_locus_iff`](07-EtaleChart.mem_locus_iff-and-2-more.md#frag-4ce62c48), [`tensorInl`](39-tensorInl-and-1-more.md#frag-272fb0c8), [`tensorInr`](39-tensorInl-and-1-more.md#frag-56fa5ba4), [`existsUnique_tensor_desc`](40-existsUnique_tensor_desc.md#frag-46e92472)</sub>
+<sub>`frag:deb0807b` · L772–782 · uses [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b), [`EtaleChart.mem_locus_iff`](07-EtaleChart.mem_locus_iff-and-2-more.md#frag-4ce62c48), [`tensorInl`](39-tensorInl-and-1-more.md#frag-272fb0c8), [`tensorInr`](39-tensorInl-and-1-more.md#frag-56fa5ba4), [`existsUnique_tensor_desc`](40-existsUnique_tensor_desc.md#frag-46e92472), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

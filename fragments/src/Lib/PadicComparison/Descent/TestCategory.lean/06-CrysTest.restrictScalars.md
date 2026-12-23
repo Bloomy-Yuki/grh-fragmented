@@ -43,7 +43,7 @@ content_hash: ca7f44acf862
 - [`crysComparison`](../../Crystalline/ComparisonMap.lean/30-crysComparison.md#frag-bd159d8b) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`toCrysPoints`](../../Crystalline/ComparisonMap.lean/31-toCrysPoints.md#frag-033f9d65) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`crysBaseChangeAdj`](../../Crystalline/ComparisonMap.lean/33-crysBaseChangeAdj.md#frag-7017ef5f) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`span_range_crysComparison_pull_eq_top`](../../Crystalline/ComparisonMap.lean/35-span_range_crysComparison_pull_eq_top.md#frag-28192f31) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`span_range_crysComparison_pull_eq_top`](../../Crystalline/ComparisonMap.lean/35-span_range_crysComparison_pull_eq_top.md#frag-f7600505) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`frobPowHom`](../../CrystallineFrobenius.lean/13-frobPowHom.md#frag-0ff74cc5) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 <!-- /frag:links -->
 

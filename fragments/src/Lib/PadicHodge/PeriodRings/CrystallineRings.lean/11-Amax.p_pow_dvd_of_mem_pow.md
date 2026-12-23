@@ -42,6 +42,9 @@ content_hash: 3a5adeebb4d8
 - [`p_mul_X`](08-p_mul_X.md#frag-80f22181)
 
 **Used by:**
+- [`exists_crysPeriodAlgebra`](../../../PadicComparison/Crystalline/ComparisonMap.lean/05-exists_crysPeriodAlgebra.md#frag-78e4a43a) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`exists_extendToBPlus`](../../Kisin/Bicommutant.lean/08-exists_extendToBPlus.md#frag-b4bc34a2) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
+- [`eventually_approx_sum_extendedCoord`](../../Kisin/Bicommutant.lean/23-eventually_approx_sum_extendedCoord.md#frag-96eff7c8) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`actAmax`](14-actAmax.md#frag-8671f329)
 - [`associated_p_frobEnd_xi`](16-associated_p_frobEnd_xi.md#frag-c941c83c)
 - [`New.Period.exists_Ainf_eq_of_contraction`](53-New.Period.exists_Ainf_eq_of_contraction.md#frag-8b9a52b8)

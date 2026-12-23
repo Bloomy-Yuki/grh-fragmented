@@ -37,10 +37,14 @@ content_hash: 7e9776546c49
 
 **Depends on:**
 - [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsTurn`](04-IsTurn.md#frag-327aac28)
+- [`Corner`](02-Corner.md#frag-3a539caa)
+- [`GridNode`, `NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`oldEdges`, `char`](03-oldEdges-and-2-more.md#frag-e05b220a)
-- [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`turned`, `newMatrix`, `columnFourier`, `newRow`](05-oldMatrix-and-9-more.md#frag-ea091f88)
 - [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`invLastRows`, `firstCols`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/03-invLastRows-and-1-more.md#frag-d5302fd5) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
@@ -79,7 +83,7 @@ lemma exists_turned_eq {S : EdgeTuple ϑ} (hc : c.IsTurn ϑ w)
   obtain ⟨γ, hγ, hx⟩ := h_match.supp_left _ hS
   exact ⟨γ, hx, by rw [turned, hx, h_match.apply_eq γ hγ]⟩
 ```
-<sub>`frag:40b60d23` · L494–511 · uses [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`IsTurn`](04-IsTurn.md#frag-327aac28), [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71), [`oldEdges`](03-oldEdges-and-2-more.md#frag-e05b220a), [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5), [`turned`](05-oldMatrix-and-9-more.md#frag-ea091f88), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`newMatrix`](05-oldMatrix-and-9-more.md#frag-6d2de6b5) +6 more</sub>
+<sub>`frag:40b60d23` · L494–511 · uses [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsTurn`](04-IsTurn.md#frag-327aac28), [`Corner`](02-Corner.md#frag-3a539caa), [`GridNode`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9), [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

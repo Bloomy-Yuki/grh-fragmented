@@ -40,6 +40,8 @@ content_hash: e6fd9acb38b9
 - [`NoMultipleNear`](../SidePoints.lean/04-NoMultipleNear.md#frag-e15c0308) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`twoWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-1890969d) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`cost`](../ExponentLattices.lean/02-cost.md#frag-8bbcb41f) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`KummerChart.differentBound`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-2cc6cf63) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`NoMultipleNear.eq_zero_of_dvd`](../SidePoints.lean/05-NoMultipleNear.eq_zero_of_dvd.md#frag-593e2c91) · `src/New/Congruences/Lifting/SidePoints.lean`
 
@@ -63,7 +65,7 @@ the integers within `n` of `0`, `b` or `-b` add up to at most `(8 n + 4) k.diffe
 lemma sum_cost_le_of_noMultipleNear {n : ℕ} {b : ℤ} (hb_gap : NoMultipleNear p n b) :
     ∑ y ∈ twoWindows n b ∪ twoWindows n (-b), k.cost 0 y ≤ (8 * n + 4) * k.differentBound := by
 ```
-<sub>`frag:7db8c517` · L69–73 · uses [`NoMultipleNear`](../SidePoints.lean/04-NoMultipleNear.md#frag-e15c0308), [`twoWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-1890969d), [`cost`](../ExponentLattices.lean/02-cost.md#frag-8bbcb41f), [`KummerChart.differentBound`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-2cc6cf63)</sub>
+<sub>`frag:7db8c517` · L69–73 · uses [`NoMultipleNear`](../SidePoints.lean/04-NoMultipleNear.md#frag-e15c0308), [`twoWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-1890969d), [`cost`](../ExponentLattices.lean/02-cost.md#frag-8bbcb41f), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KummerChart.differentBound`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-2cc6cf63)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ TODO(agent): one line saying what this block is.
     simp [cost, h_val]
   grw [sum_le_card_nsmul _ _ _ h_step, h_card, smul_eq_mul]
 ```
-<sub>`frag:a5d47f7c` · L75–85 · uses [`twoWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-1890969d), [`cost`](../ExponentLattices.lean/02-cost.md#frag-8bbcb41f), [`KummerChart.differentBound`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-2cc6cf63), [`NoMultipleNear.eq_zero_of_dvd`](../SidePoints.lean/05-NoMultipleNear.eq_zero_of_dvd.md#frag-593e2c91)</sub>
+<sub>`frag:a5d47f7c` · L75–85 · uses [`twoWindows`](../SidePoints.lean/02-FitsWindows-and-2-more.md#frag-1890969d), [`cost`](../ExponentLattices.lean/02-cost.md#frag-8bbcb41f), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KummerChart.differentBound`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-2cc6cf63), [`NoMultipleNear.eq_zero_of_dvd`](../SidePoints.lean/05-NoMultipleNear.eq_zero_of_dvd.md#frag-593e2c91)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

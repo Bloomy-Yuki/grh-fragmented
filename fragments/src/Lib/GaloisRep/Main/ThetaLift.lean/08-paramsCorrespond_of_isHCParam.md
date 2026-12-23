@@ -41,6 +41,7 @@ content_hash: 15218fe3ec16
 - [`ParamsCorrespond`](../../../Weil/Lift.lean/10-ParamsCorrespond-and-2-more.md#frag-28f6232c) · `src/Lib/Weil/Lift.lean`
 - [`diagramWeight_apply`](../../../GLn/SchurModule/Basic.lean/32-diagramWeight_apply-and-4-more.md#frag-ffa56f9e) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`IsLiftWeight`](../../../Weil/CompactLift/ThetaKernelDefs.lean/04-IsLiftWeight.md#frag-55b1a6c5) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
+- [`New.IsHCParam.paramsCorrespond_iff`](../../../Weil/CompactLift/DefiniteThetaLift.lean/03-New.IsHCParam.paramsCorrespond_iff.md#frag-eda5c460) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
 
 **Used by:**
 - [`exists_theta_lift_heckePoly`](13-exists_theta_lift_heckePoly.md#frag-a1da43b4)
@@ -102,7 +103,7 @@ TODO(agent): one line saying what this block is.
     ⟨by grind [card_fin], by simp [hs.pos], rfl⟩
   exact (hl_weight.paramsCorrespond_iff h_lift_weight).mpr hl'
 ```
-<sub>`frag:f4623851` · L324–337 · uses [`hcParameter`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-077bf9b3), [`diagramWeight_apply`](../../../GLn/SchurModule/Basic.lean/32-diagramWeight_apply-and-4-more.md#frag-ffa56f9e), [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`IsLiftWeight`](../../../Weil/CompactLift/ThetaKernelDefs.lean/04-IsLiftWeight.md#frag-55b1a6c5)</sub>
+<sub>`frag:f4623851` · L324–337 · uses [`hcParameter`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-077bf9b3), [`diagramWeight_apply`](../../../GLn/SchurModule/Basic.lean/32-diagramWeight_apply-and-4-more.md#frag-ffa56f9e), [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`IsLiftWeight`](../../../Weil/CompactLift/ThetaKernelDefs.lean/04-IsLiftWeight.md#frag-55b1a6c5), [`New.IsHCParam.paramsCorrespond_iff`](../../../Weil/CompactLift/DefiniteThetaLift.lean/03-New.IsHCParam.paramsCorrespond_iff.md#frag-eda5c460)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

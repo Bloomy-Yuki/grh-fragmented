@@ -37,6 +37,8 @@ content_hash: 825a828a6396
 
 **Depends on:**
 - [`latticeStabilizerH`](24-latticeStabilizerH.md#frag-921ed83b)
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`reducedImage`, `reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -66,7 +68,7 @@ def toReducedImageBesselH : S.latticeStabilizerH →* S.reducedImage besselH :=
   (S.reduction.comp incl).codRestrict (S.reducedImage besselH)
     fun k ↦ S.reduction_inclHFin_mem_reducedImage_besselH k.2
 ```
-<sub>`frag:f4c60f73` · L504–511 · uses [`latticeStabilizerH`](24-latticeStabilizerH.md#frag-921ed83b), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`reduction_inclHFin_mem_reducedImage_besselH`](25-reduction_inclHFin_mem_reducedImage_besselH.md#frag-746a9225)</sub>
+<sub>`frag:f4c60f73` · L504–511 · uses [`latticeStabilizerH`](24-latticeStabilizerH.md#frag-921ed83b), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`reducedImage`](../Setup.lean/04-reduction-and-4-more.md#frag-09660af1), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`inclHFin`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-3771e9a6), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

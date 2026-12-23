@@ -37,6 +37,7 @@ content_hash: 2a6405ea3a13
 
 **Depends on:**
 - [`WeylIndex`, `WeylIndexFamily`](../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
+- [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`New.weylRep`](../../GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 - [`padicComponents`](02-padicComponents.md#frag-ee6954db)
@@ -92,7 +93,7 @@ def padicModel (M : Matrix (WeylIndex n κ.1) (WeylIndexFamily (fun _ ↦ n) κ'
     rw [h_smul, mulVec_smul, mulVec_smul]
     rfl
 ```
-<sub>`frag:5a6f6035` · L99–111 · uses [`WeylIndex`](../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`WeylIndexFamily`](../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771), [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`New.weylRep`](../../GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152), [`padicComponents`](02-padicComponents.md#frag-ee6954db)</sub>
+<sub>`frag:5a6f6035` · L99–111 · uses [`WeylIndex`](../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`WeylIndexFamily`](../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771), [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`New.weylRep`](../../GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152), [`padicComponents`](02-padicComponents.md#frag-ee6954db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

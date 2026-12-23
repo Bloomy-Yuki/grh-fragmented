@@ -37,6 +37,8 @@ content_hash: 0b7a4f06883a
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`NodeFamily`, `EdgeTuple`, `edgeCharProd`, `tupleAction`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e6a71a7f) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`nodeLevel`](../PathData.lean/13-nodeLevel.md#frag-6f8103f8) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`first`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-42265a57) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
@@ -70,7 +72,7 @@ lemma firstPointDatum_invariant {ϑ : D.MFoldTwist} {g : NodeFamily ϑ}
     edgeCharProd g (TwoGridPath.first D.m).edges * firstPointDatum (tupleAction g S) =
       firstPointDatum S := by
 ```
-<sub>`frag:496ee684` · L624–633 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`NodeFamily`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e6a71a7f), [`nodeLevel`](../PathData.lean/13-nodeLevel.md#frag-6f8103f8), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`edgeCharProd`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-bc13f864), [`first`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-42265a57), [`firstPointDatum`](14-edgePointDatum-and-2-more.md#frag-4b65adf9), [`tupleAction`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-5254e150)</sub>
+<sub>`frag:496ee684` · L624–633 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`NodeFamily`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-e6a71a7f), [`nodeLevel`](../PathData.lean/13-nodeLevel.md#frag-6f8103f8), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`edgeCharProd`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-bc13f864), [`first`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-42265a57) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +105,7 @@ TODO(agent): one line saying what this block is.
       ← GeneralLinearGroup.val_map_apply, h_red z i hi.le, h_red z (i + 1) hi]
   simp [h_char, firstPointDatum, h_column]
 ```
-<sub>`frag:ea4e3c4c` · L635–647 · uses [`edgeCharProd`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-bc13f864), [`first`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-42265a57), [`mem_edges_first`](13-edges_column-and-1-more.md#frag-d5440262), [`map_eq_one_and_edgeChar_eq_one_of_mem_nodeLevel`](22-map_eq_one_and_edgeChar_eq_one_of_mem_nodeLevel.md#frag-30ee0a39), [`reduceToTriangle`](../PathData.lean/07-reduceToTriangle.md#frag-39bb4177), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`columnPointDatum`](14-edgePointDatum-and-2-more.md#frag-d46970d6), [`tupleAction`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-5254e150) +2 more</sub>
+<sub>`frag:ea4e3c4c` · L635–647 · uses [`edgeCharProd`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-bc13f864), [`first`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-42265a57), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`mem_edges_first`](13-edges_column-and-1-more.md#frag-d5440262), [`map_eq_one_and_edgeChar_eq_one_of_mem_nodeLevel`](22-map_eq_one_and_edgeChar_eq_one_of_mem_nodeLevel.md#frag-30ee0a39), [`reduceToTriangle`](../PathData.lean/07-reduceToTriangle.md#frag-39bb4177), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

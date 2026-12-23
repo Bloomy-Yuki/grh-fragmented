@@ -43,11 +43,12 @@ content_hash: 74eaa7e19c90
 - [`isUnit_det_and_isIntMatrix_inv`, `isIntMatrix`](32-mem_besselU-and-6-more.md#frag-970a5755)
 - [`IsIntMatrix.smul`](23-IsIntMatrix.add-and-7-more.md#frag-b6098d03)
 - [`form_mul_inv_eq`](../../Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-79991397) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
-- [`mem_unitaryLevel_def`](30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-6b425b81)
+- [`mem_unitaryLevel_def`, `IsIntMatrix.conjTranspose`](30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-6b425b81)
 - [`mem_intGL`](../../Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
 - [`mem_intGL_of_isIntMatrix`](../../../DiscreteSeries/Bruhat/BigCell.lean/06-weylElem_congr-and-1-more.md#frag-c4cbc5e8) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
+- [`hasDeepVector_of_notMem_congruenceSubgroup`](../../../../New/Spanning/Frames/FiniteShells.lean/20-hasDeepVector_of_notMem_congruenceSubgroup.md#frag-37a03cb9) · `src/New/Spanning/Frames/FiniteShells.lean`
 - [`IntegralPlace.topEichler_mem_unitaryLevel_one`](../../../../New/Spanning/Frames/StandardLevel.lean/16-IntegralPlace.topEichler_mem_unitaryLevel_one.md#frag-39bd0604) · `src/New/Spanning/Frames/StandardLevel.lean`
 <!-- /frag:links -->
 
@@ -96,7 +97,7 @@ TODO(agent): one line saying what this block is.
   rw [hx_inv_eq]
   exact hJ_inv.mul (hx_int.conjTranspose.mul hJ.isIntMatrix)
 ```
-<sub>`frag:14685279` · L743–751 · uses [`isUnit_det_and_isIntMatrix_inv`](32-mem_besselU-and-6-more.md#frag-970a5755), [`IsIntMatrix`](22-intVectors-and-2-more.md#frag-c8700334), [`IsIntMatrix.smul`](23-IsIntMatrix.add-and-7-more.md#frag-b6098d03), [`form_mul_inv_eq`](../../Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-79991397), [`mem_unitaryLevel_def`](30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-6b425b81), [`mem_intGL`](../../Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4), [`isIntMatrix`](32-mem_besselU-and-6-more.md#frag-09f014f7)</sub>
+<sub>`frag:14685279` · L743–751 · uses [`isUnit_det_and_isIntMatrix_inv`](32-mem_besselU-and-6-more.md#frag-970a5755), [`IsIntMatrix`](22-intVectors-and-2-more.md#frag-c8700334), [`IsIntMatrix.smul`](23-IsIntMatrix.add-and-7-more.md#frag-b6098d03), [`form_mul_inv_eq`](../../Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-79991397), [`mem_unitaryLevel_def`](30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-6b425b81), [`mem_intGL`](../../Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4), [`IsIntMatrix.conjTranspose`](30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-faf51d96), [`isIntMatrix`](32-mem_besselU-and-6-more.md#frag-09f014f7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

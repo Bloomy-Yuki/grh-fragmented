@@ -37,7 +37,10 @@ content_hash: 50ac2607f3d1
 
 **Depends on:**
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be)
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`triangleModulus`](04-triangleTwist-and-3-more.md#frag-0410643f)
 - [`gridModulus_ideal_le_triangleModulus_ideal`](06-gridModulus_ideal_le_triangleModulus_ideal.md#frag-46efab0f)
 
@@ -69,7 +72,7 @@ abbrev reduceToTriangle (z : Bool) :
       NumberField.RingOfIntegers D.E ⧸ (triangleModulus z ϑ).ideal :=
   factor (gridModulus_ideal_le_triangleModulus_ideal ϑ z)
 ```
-<sub>`frag:39bb4177` · L135–140 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`triangleModulus`](04-triangleTwist-and-3-more.md#frag-0410643f), [`gridModulus_ideal_le_triangleModulus_ideal`](06-gridModulus_ideal_le_triangleModulus_ideal.md#frag-46efab0f)</sub>
+<sub>`frag:39bb4177` · L135–140 · uses [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`triangleModulus`](04-triangleTwist-and-3-more.md#frag-0410643f), [`gridModulus_ideal_le_triangleModulus_ideal`](06-gridModulus_ideal_le_triangleModulus_ideal.md#frag-46efab0f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

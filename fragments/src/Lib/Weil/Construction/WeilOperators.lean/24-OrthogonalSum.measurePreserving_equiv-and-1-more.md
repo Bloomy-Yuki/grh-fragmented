@@ -38,15 +38,21 @@ content_hash: 961e3612c091
 **Source:** [`src/Lib/Weil/Construction/WeilOperators.lean` L596–609](../../../../../../src/Lib/Weil/Construction/WeilOperators.lean#L596-L609) · **File overview:** [WeilOperators.lean](README.md)
 
 **Depends on:**
+- [`OrthogonalSum`](20-OrthogonalSum.md#frag-5e1c7efb)
+- [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`New.addHaar_eq_of_integral_eq_one`](../../../General/Measure/HaarNormalisation.lean/02-New.addHaar_eq_of_integral_eq_one.md#frag-c7a1200a) · `src/Lib/General/Measure/HaarNormalisation.lean`
 - [`IsVacuum.integral_norm_sq_eq_one`](../HeisenbergModel.lean/07-IsVacuum.integral_norm_sq_eq_one.md#frag-84af331a) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`OrthogonalSum.isVacuum`](23-OrthogonalSum.isVacuum.md#frag-54d30e44)
 
 **Used by:**
 - [`OrthogonalSum.norm_tmul`](27-OrthogonalSum.norm_tmul.md#frag-a01432c6)
+- [`adelicAction`](../AdelicRepresentation.lean/09-adelicAction.md#frag-9c3e95d9) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`OrthogonalSum.modelInner_tmul`](26-OrthogonalSum.modelInner_tmul.md#frag-cf4bfb8f)
 - [`OrthogonalSum.weilRep_tmul`](28-OrthogonalSum.weilRep_tmul.md#frag-de411b70)
 - [`Rep.integrated_tmul`](29-Rep.integrated_tmul.md#frag-8af9624b)
+- [`realMultiplier_mul_integral_eq_one`](../../Fock/Basic.lean/20-realMultiplier_mul_integral_eq_one.md#frag-6fb48806) · `src/Lib/Weil/Fock/Basic.lean`
+- [`exists_isSchwartzVector_realSlice_eq`](../../../../New/Determinant/Exchange/RealVectors.lean/02-exists_isSchwartzVector_realSlice_eq.md#frag-b25d31ad) · `src/New/Determinant/Exchange/RealVectors.lean`
 <!-- /frag:links -->
 
 <a id="frag-65534f6b"></a>
@@ -65,7 +71,7 @@ lemma OrthogonalSum.measurePreserving_equiv [LocallyCompactSpace W] [LocallyComp
   map_eq :=
     addHaar_eq_of_integral_eq_one he.integral_norm_sq_eq_one S.isVacuum.integral_norm_sq_eq_one
 ```
-<sub>`frag:65534f6b` · L596–601 · uses [`New.addHaar_eq_of_integral_eq_one`](../../../General/Measure/HaarNormalisation.lean/02-New.addHaar_eq_of_integral_eq_one.md#frag-c7a1200a), [`IsVacuum.integral_norm_sq_eq_one`](../HeisenbergModel.lean/07-IsVacuum.integral_norm_sq_eq_one.md#frag-84af331a), [`OrthogonalSum.isVacuum`](23-OrthogonalSum.isVacuum.md#frag-54d30e44)</sub>
+<sub>`frag:65534f6b` · L596–601 · uses [`OrthogonalSum`](20-OrthogonalSum.md#frag-5e1c7efb), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`New.addHaar_eq_of_integral_eq_one`](../../../General/Measure/HaarNormalisation.lean/02-New.addHaar_eq_of_integral_eq_one.md#frag-c7a1200a), [`IsVacuum.integral_norm_sq_eq_one`](../HeisenbergModel.lean/07-IsVacuum.integral_norm_sq_eq_one.md#frag-84af331a), [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a), [`OrthogonalSum.isVacuum`](23-OrthogonalSum.isVacuum.md#frag-54d30e44)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +97,7 @@ lemma OrthogonalSum.integral_eq_integral_prod [LocallyCompactSpace W] [LocallyCo
   rw [← S.measurePreserving_equiv.map_eq]
   exact S.equiv.isClosedEmbedding.integral_map f
 ```
-<sub>`frag:0a80055f` · L604–609 · uses [`OrthogonalSum.measurePreserving_equiv`](#frag-65534f6b)</sub>
+<sub>`frag:0a80055f` · L604–609 · uses [`OrthogonalSum`](20-OrthogonalSum.md#frag-5e1c7efb), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`OrthogonalSum.measurePreserving_equiv`](#frag-65534f6b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

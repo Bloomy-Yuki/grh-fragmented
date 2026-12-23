@@ -38,6 +38,7 @@ content_hash: 59f5e8fe4323
 
 **Depends on:**
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`BallBase`, `BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`ballPeriod`](06-ballPeriod.md#frag-588d4eb2)
@@ -71,7 +72,7 @@ private lemma isPeriodMap_formReflection_of_apply_eq_ballPeriod
     ← dotProduct_mulVec, smul_smul, mulVec_sub]
   grind [smul_eq_mul]
 ```
-<sub>`frag:04b90447` · L576–588 · uses [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`ballPeriod`](06-ballPeriod.md#frag-588d4eb2), [`IsPeriodMap`](../AdelicFrames.lean/18-frameLattice-and-1-more.md#frag-b5a21ee9), [`formReflection`](07-positiveBall-and-1-more.md#frag-1fc50b28)</sub>
+<sub>`frag:04b90447` · L576–588 · uses [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f), [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`BallFibre`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-0f7d98aa), [`ballPeriod`](06-ballPeriod.md#frag-588d4eb2), [`IsPeriodMap`](../AdelicFrames.lean/18-frameLattice-and-1-more.md#frag-b5a21ee9), [`formReflection`](07-positiveBall-and-1-more.md#frag-1fc50b28)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

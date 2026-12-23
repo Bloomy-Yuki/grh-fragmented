@@ -38,16 +38,17 @@ content_hash: 5319864c981b
 
 **Depends on:**
 - [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
+- [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Seesaw.doubleLiftGluing`](06-Seesaw.doubleLiftGluing.md#frag-8542a171)
 - [`Space.vacuumProjFinPart`, `schrodingerOpAt`](07-Space.vacuumProjFinPart-and-3-more.md#frag-94bba48c)
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`lastColDatum`, `charDatum`](../LiftLawsModuloN.lean/20-lastRowDatum-and-5-more.md#frag-3501817f) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
 - [`diagN`](../LiftLawsModuloN.lean/05-diagN-and-2-more.md#frag-de206628) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`schrodingerAct`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/08-schrodingerAct.md#frag-9dc428d1) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`Seesaw.poleColumn`, `Seesaw.poleRow`](04-Seesaw.poleColumn-and-1-more.md#frag-5def1ecb)
 - [`boxIndicator`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`vecToMatrix`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 - [`New.tensor_eq_zero_of_separating`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/21-New.tensor_eq_zero_of_separating.md#frag-00ff36a2) · `src/Lib/General/LinearAlgebra/TensorChains.lean`
@@ -102,7 +103,7 @@ lemma doubleLiftGluing_eq_sum_schrodingerOpAt [hP : IsSplitLevel P N] (hS : IsSp
           hP.schrodingerOpAt (fun R : Matrix (m ⊕ Unit) n' (LocProd P) ↦
             hP.charDatum z ((hP.diagN m (P \ S)).val * R)) v' := by
 ```
-<sub>`frag:4006f9ee` · L551–574 · uses [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Seesaw.doubleLiftGluing`](06-Seesaw.doubleLiftGluing.md#frag-8542a171), [`Space.vacuumProjFinPart`](07-Space.vacuumProjFinPart-and-3-more.md#frag-94bba48c), [`schrodingerOpAt`](07-Space.vacuumProjFinPart-and-3-more.md#frag-70f0f82e), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`lastColDatum`](../LiftLawsModuloN.lean/20-lastRowDatum-and-5-more.md#frag-3501817f), [`diagN`](../LiftLawsModuloN.lean/05-diagN-and-2-more.md#frag-de206628) +1 more</sub>
+<sub>`frag:4006f9ee` · L551–574 · uses [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Seesaw.doubleLiftGluing`](06-Seesaw.doubleLiftGluing.md#frag-8542a171), [`Space.vacuumProjFinPart`](07-Space.vacuumProjFinPart-and-3-more.md#frag-94bba48c), [`schrodingerOpAt`](07-Space.vacuumProjFinPart-and-3-more.md#frag-70f0f82e), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`lastColDatum`](../LiftLawsModuloN.lean/20-lastRowDatum-and-5-more.md#frag-3501817f) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -157,7 +158,7 @@ end IsSplitLevel
 
 end New
 ```
-<sub>`frag:be15aa99` · L576–610 · uses [`schrodingerAct`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/08-schrodingerAct.md#frag-9dc428d1), [`Seesaw.poleColumn`](04-Seesaw.poleColumn-and-1-more.md#frag-5def1ecb), [`boxIndicator`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`Seesaw.poleRow`](04-Seesaw.poleColumn-and-1-more.md#frag-36d675ae), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`lastColDatum`](../LiftLawsModuloN.lean/20-lastRowDatum-and-5-more.md#frag-3501817f), [`vecToMatrix`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`evalPlaces`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/03-evalPlaces.md#frag-a4aeee50) +20 more</sub>
+<sub>`frag:be15aa99` · L576–610 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`schrodingerAct`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/08-schrodingerAct.md#frag-9dc428d1), [`Seesaw.poleColumn`](04-Seesaw.poleColumn-and-1-more.md#frag-5def1ecb), [`boxIndicator`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`Seesaw.poleRow`](04-Seesaw.poleColumn-and-1-more.md#frag-36d675ae), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`lastColDatum`](../LiftLawsModuloN.lean/20-lastRowDatum-and-5-more.md#frag-3501817f), [`vecToMatrix`](../../../../Lib/Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970) +21 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

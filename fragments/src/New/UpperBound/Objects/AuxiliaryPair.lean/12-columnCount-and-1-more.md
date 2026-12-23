@@ -37,6 +37,7 @@ content_hash: 452b83306d54
 
 **Depends on:**
 - [`mixedWeight`](../../../../Lib/GLn/Dual.lean/19-mixedWeight-and-1-more.md#frag-35dbd596) · `src/Lib/GLn/Dual.lean`
+- [`DescentPair`](09-DescentPair.md#frag-37e6e5a8)
 
 **Used by:**
 - [`IsWeakLift`](../../../Congruences/FirstOrder/DenominatorBound.lean/05-IsWeakLift.md#frag-8a3d8a77) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
@@ -93,6 +94,8 @@ content_hash: 452b83306d54
 - [`DescentPair.isForm_normalizedDescent`](../../../Determinant/Norms/AdjointThetaLift.lean/13-DescentPair.isForm_normalizedDescent.md#frag-2750cd5d) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`DescentPair.ofAlgForm_vectorKernelForm`](../../../Determinant/Norms/AdjointThetaLift.lean/15-DescentPair.ofAlgForm_vectorKernelForm.md#frag-9e36b1d6) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`DescentPair.thetaLift_eq_integral`](../../../Determinant/Norms/AdjointThetaLift.lean/16-DescentPair.thetaLift_eq_integral.md#frag-6402cd93) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`singleLift_injective`](../../../Determinant/Norms/AdjointThetaLift.lean/44-singleLift_injective.md#frag-640b8939) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`exists_hasSum_rallisTerm_inner_singleLift`](../../../Determinant/Norms/AdjointThetaLift.lean/45-exists_hasSum_rallisTerm_inner_singleLift.md#frag-a06304be) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`conjKernel_apply`](../../../Determinant/Norms/VectorKernel.lean/02-conjKernel_apply-and-1-more.md#frag-e92efdae) · `src/New/Determinant/Norms/VectorKernel.lean`
 - [`vectorKernel`](../../../Determinant/Norms/VectorKernel.lean/03-vectorKernel.md#frag-a993023f) · `src/New/Determinant/Norms/VectorKernel.lean`
 - [`gramForm_vectorKernel`](../../../Determinant/Norms/VectorKernel.lean/04-gramForm_vectorKernel.md#frag-f3e29d53) · `src/New/Determinant/Norms/VectorKernel.lean`
@@ -104,11 +107,15 @@ content_hash: 452b83306d54
 - [`weylGauge_cartanProduct_le`](../../../OneLift/ComparisonOperator/GluedForms.lean/14-weylGauge_cartanProduct_le.md#frag-6ef99819) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`isAutomorphic_star_algFormCoeff`](../../../OneLift/FalseLifts/BottomOfTower.lean/61-isAutomorphic_star_algFormCoeff.md#frag-4a79ef11) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`descentPairing`](../../../OneLift/FalseLifts/BottomOfTower.lean/62-descentPairing.md#frag-7017777c) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`descentPairing_apply`](../../../OneLift/FalseLifts/BottomOfTower.lean/63-descentPairing_apply.md#frag-dc7d470a) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`BlockDescentVanishes`](../../../OneLift/FalseLifts/BottomOfTower.lean/64-BlockDescentVanishes.md#frag-b6b60536) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`descentPairing_translate`](../../../OneLift/FalseLifts/BottomOfTower.lean/66-descentPairing_translate.md#frag-f4bf540a) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`descentPairing_levelTranslate`](../../../OneLift/FalseLifts/BottomOfTower.lean/67-descentPairing_levelTranslate.md#frag-81c78be7) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`descentPairing_levelTranslate`](../../../OneLift/FalseLifts/BottomOfTower.lean/67-descentPairing_levelTranslate.md#frag-787be0cc) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`descentPairing_translatedBlockFn_eq_zero`](../../../OneLift/FalseLifts/BottomOfTower.lean/70-descentPairing_translatedBlockFn_eq_zero.md#frag-7ab9c3e6) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio`](../../../OneLift/FalseLifts/BottomOfTower.lean/72-eventually_descentPairing_eq_zero_of_hasIntegralBlockRatio.md#frag-bf911697) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`exists_leftMul_eq_and_blockAction_eq`](../../../OneLift/FalseLifts/BottomOfTower.lean/79-exists_leftMul_eq_and_blockAction_eq.md#frag-40f13c30) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`descentPairing_eq_zero_of_not_hasIntegralBlockRatio`](../../../OneLift/FalseLifts/BottomOfTower.lean/80-descentPairing_eq_zero_of_not_hasIntegralBlockRatio.md#frag-79ae7b0d) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
+- [`descentsVanish_of_hyperplaneSumsAnnihilate`](../../../OneLift/FalseLifts/BottomOfTower.lean/81-descentsVanish_of_hyperplaneSumsAnnihilate.md#frag-58e267d5) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`lift_polyVector_blockDatum_eq_zero`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/02-lift_polyVector_blockDatum_eq_zero.md#frag-5fcd459e) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`descentsVanish_hyperbolicSum`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/03-descentsVanish_hyperbolicSum.md#frag-d71752ff) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`integral_conj_pairTheta_mul_algFormCoeff_eq_zero`](../../../OneLift/FalseLifts/PeriodsOfFalseLifts.lean/05-integral_conj_pairTheta_mul_algFormCoeff_eq_zero.md#frag-77627366) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
@@ -126,6 +133,7 @@ content_hash: 452b83306d54
 - [`kernelForm_of_rowLength_eq_zero`](../../../OneLift/HeckeValues/CharacterLift.lean/19-kernelForm_of_rowLength_eq_zero.md#frag-70ef61ad) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`hookNumber_eq_prod_factorial`](../../../OneLift/HeckeValues/CharacterLift.lean/23-hookNumber_eq_prod_factorial.md#frag-a4ea9b88) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`schurJet_jetSeries_eq_kernelForm`](../../../OneLift/HeckeValues/CharacterLift.lean/24-schurJet_jetSeries_eq_kernelForm.md#frag-2bd07a9a) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
+- [`LValueData.inner_thetaLift_constForm_self`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/22-LValueData.inner_thetaLift_constForm_self.md#frag-a838e3ce) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`pointForm_mem_integralForms`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/05-pointForm_mem_integralForms.md#frag-926acee1) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`_root_.New.DescentPair.exists_smul_mem_integralForms_maximal`](../../../OneLift/LiftVolumeHeight.lean/06-_root_.New.DescentPair.exists_smul_mem_integralForms_maximal.md#frag-9b7cf8af) · `src/New/OneLift/LiftVolumeHeight.lean`
 - [`classForm`](../../../OneLift/TestedForms.lean/04-classForm.md#frag-7ef00652) · `src/New/OneLift/TestedForms.lean`
@@ -151,9 +159,12 @@ content_hash: 452b83306d54
 - [`omega_fockDatum_star`](53-omega_fockDatum_star.md#frag-3fe23cd5)
 - [`conjKernel_equivariant`](54-conjKernel_equivariant.md#frag-bc7b695b)
 - [`normalizedDescent_eq_smul_star_lift_swap`](55-normalizedDescent_eq_smul_star_lift_swap.md#frag-8d3de23a)
+- [`stdClassSum_gramForm_eq_zero_of_mem_falseLiftsAt`](../../../OneLift/ComparisonOperator/GluingMaps.lean/47-stdClassSum_gramForm_eq_zero_of_mem_falseLiftsAt.md#frag-6316c1a6) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`LValueData.fitsParams_descentPair`](../../../OneLift/HeckeValues/CharacterLift.lean/26-LValueData.fitsParams_descentPair.md#frag-3537a6a4) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`FitsParams.isJointHighest_productOfMinors`](48-FitsParams.isJointHighest_productOfMinors.md#frag-aa738415)
-- [`hcParameter_descentPair`](../Rows.lean/36-hcParameter_descentPair.md#frag-8b403a57) · `src/New/UpperBound/Objects/Rows.lean`
+- [`hcParameter_descentPair`](../Rows.lean/36-hcParameter_descentPair.md#frag-b64faa50) · `src/New/UpperBound/Objects/Rows.lean`
+- [`hcParameter_descentPair_sub`](../Rows.lean/40-hcParameter_descentPair_sub.md#frag-7a1588ff) · `src/New/UpperBound/Objects/Rows.lean`
+- [`isParam_paramV`](../Rows.lean/41-isParam_paramV.md#frag-3f9b03df) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
 <a id="frag-b1f04adc"></a>
@@ -169,7 +180,7 @@ TODO(agent): one line saying what this block is.
 V = I_n, with n the rank of V. -/
 abbrev columnCount : InfinitePlace E → ℕ → ℕ := mixedWeight n O.colsPlus O.colsMinus
 ```
-<sub>`frag:b1f04adc` · L240–242 · uses [`mixedWeight`](../../../../Lib/GLn/Dual.lean/19-mixedWeight-and-1-more.md#frag-35dbd596)</sub>
+<sub>`frag:b1f04adc` · L240–242 · uses [`mixedWeight`](../../../../Lib/GLn/Dual.lean/19-mixedWeight-and-1-more.md#frag-35dbd596), [`DescentPair`](09-DescentPair.md#frag-37e6e5a8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -192,7 +203,7 @@ TODO(agent): one line saying what this block is.
 the highest weight of the forms on V. -/
 abbrev detExp (τ : InfinitePlace E) : ℤ := -((∑ i ∈ Finset.Ico 1 (card n), O.colsMinus τ i :) : ℤ)
 ```
-<sub>`frag:e88664d9` · L245–247</sub>
+<sub>`frag:e88664d9` · L245–247 · uses [`DescentPair`](09-DescentPair.md#frag-37e6e5a8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

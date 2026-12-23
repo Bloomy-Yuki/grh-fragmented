@@ -38,6 +38,7 @@ content_hash: 2a4e21557520
 
 **Depends on:**
 - [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsBoundedInCell`](03-IsBoundedInCell.md#frag-2bdd94a2)
 - [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b) · `src/New/Spanning/Bessel/Basic.lean`
@@ -49,7 +50,8 @@ content_hash: 2a4e21557520
 - [`gramDiscReal_eq_norm_det_sq_mul`](06-gramDiscReal_eq_norm_det_sq_mul.md#frag-8a561999)
 - [`mem_openCell`](05-mem_openCell-and-2-more.md#frag-9e22e8bd)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`gramDiscReal_div_two_le_and_isBoundedInCell`](../OpenCellBound.lean/04-gramDiscReal_div_two_le_and_isBoundedInCell.md#frag-35431f1b) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-13217618"></a>
@@ -70,7 +72,7 @@ lemma IsBoundedInCell.gramDiscReal_div_two_le {Z : 𝔰.FrameMatrix} {T : ℝ} {
     (hZ : IsBoundedInCell Z T) (hT : 8 ≤ T) (hn : 𝔰.n ≤ T) (hY : Y ∈ ball Z (T ^ 6)⁻¹) :
     gramDiscReal Z / 2 ≤ gramDiscReal Y := by
 ```
-<sub>`frag:13217618` · L455–462 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`IsBoundedInCell`](03-IsBoundedInCell.md#frag-2bdd94a2), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b)</sub>
+<sub>`frag:13217618` · L455–462 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsBoundedInCell`](03-IsBoundedInCell.md#frag-2bdd94a2), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +122,7 @@ TODO(agent): one line saying what this block is.
 
 end Perturbation
 ```
-<sub>`frag:f6325ba0` · L464–493 · uses [`IsBoundedInCell.isUnit_det_and_norm_inv_le`](17-IsBoundedInCell.isUnit_det_and_norm_inv_le.md#frag-728e6847), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`norm_det_le_norm_pow`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/13-U.principalMinor_compl-and-1-more.md#frag-7e5b4af2), [`oneSubNormSqInvCorner`](02-invCorner-and-2-more.md#frag-1de74ea5), [`oneSubNormSqInvCorner_pos`](07-mem_openCell_iff-and-6-more.md#frag-e5f261ba), [`IsBoundedInCell.mul_oneSubNormSqInvCorner_le`](19-IsBoundedInCell.mul_oneSubNormSqInvCorner_le.md#frag-46b22e26), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b), [`gramDiscReal_eq_norm_det_sq_mul`](06-gramDiscReal_eq_norm_det_sq_mul.md#frag-8a561999) +1 more</sub>
+<sub>`frag:f6325ba0` · L464–493 · uses [`IsBoundedInCell.isUnit_det_and_norm_inv_le`](17-IsBoundedInCell.isUnit_det_and_norm_inv_le.md#frag-728e6847), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`norm_det_le_norm_pow`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/13-U.principalMinor_compl-and-1-more.md#frag-7e5b4af2), [`oneSubNormSqInvCorner`](02-invCorner-and-2-more.md#frag-1de74ea5), [`oneSubNormSqInvCorner_pos`](07-mem_openCell_iff-and-6-more.md#frag-e5f261ba), [`IsBoundedInCell.mul_oneSubNormSqInvCorner_le`](19-IsBoundedInCell.mul_oneSubNormSqInvCorner_le.md#frag-46b22e26), [`RealPlace.gramDiscReal`](../Basic.lean/52-InCut-and-4-more.md#frag-22d8cb8b) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

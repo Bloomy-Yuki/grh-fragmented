@@ -37,12 +37,14 @@ content_hash: f729ff2a1724
 
 **Depends on:**
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`CongrBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b)
 - [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`exists_eq_inl_of_level_lt`](08-le_level_eStar-and-9-more.md#frag-afe30cff)
 
 **Used by:**
 - [`CongrBelow.form_sub_form`](14-CongrBelow.form_sub_form.md#frag-a79c9207)
+- [`GaugesDifferLe.of_succ`](../TwoGauges.lean/03-GaugesDifferLe.of_succ.md#frag-ba7a111a) · `src/New/Spanning/Frames/TwoGauges.lean`
 <!-- /frag:links -->
 
 <a id="frag-06914867"></a>
@@ -63,7 +65,7 @@ lemma CongrBelow.sub_smul {f : 𝔰.BesselIndex → A} (h : CongrBelow (a + 1) �
     (hf : CongrBelow a (Pi.single (inl a) 1) f) :
     CongrBelow a ω (ω' - (ω' (inl a) - ω (inl a)) • f) := by
 ```
-<sub>`frag:06914867` · L350–357 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`CongrBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b)</sub>
+<sub>`frag:06914867` · L350–357 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`CongrBelow`](07-IsOrthogonalBelow-and-1-more.md#frag-2282b24b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +98,7 @@ TODO(agent): one line saying what this block is.
     have hf_zero : f k = 0 := by simp [hf k hk, h_ne]
     simp [hf_zero, h k h_level]
 ```
-<sub>`frag:42e3e1fb` · L359–371 · uses [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`exists_eq_inl_of_level_lt`](08-le_level_eStar-and-9-more.md#frag-afe30cff)</sub>
+<sub>`frag:42e3e1fb` · L359–371 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`exists_eq_inl_of_level_lt`](08-le_level_eStar-and-9-more.md#frag-afe30cff)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

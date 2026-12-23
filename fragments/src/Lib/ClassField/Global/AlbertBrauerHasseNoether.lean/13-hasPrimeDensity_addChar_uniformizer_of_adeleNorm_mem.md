@@ -40,9 +40,10 @@ content_hash: ce1c11821755
 - [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`HasPrimeDensity`](../../HeckeL/EulerProduct.lean/03-HasPrimeDensity.md#frag-ce90bead) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
-- [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) · `src/Lib/ClassField/Places/Ideles.lean`
+- [`locIdele`, `principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`finiteIndex_idele_subgroup_of_isOpen`](../../Places/Ideles.lean/16-finiteIndex_idele_subgroup_of_isOpen.md#frag-f5ba8211) · `src/Lib/ClassField/Places/Ideles.lean`
+- [`IsTotallyPositive`](../../Places/Ideles.lean/09-IsTotallyPositive.md#frag-77c50120) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`index_re_le_sum_of_hasPrimeDensity`](12-index_re_le_sum_of_hasPrimeDensity.md#frag-16d758fc)
 
 **Used by:**
@@ -102,7 +103,7 @@ TODO(agent): one line saying what this block is.
     simp_all [← Nat.cast_sum, ← mul_sum, finrank_pos]
   simpa [hm0 f] using hm f
 ```
-<sub>`frag:fd1373db` · L320–332 · uses [`finiteIndex_idele_subgroup_of_isOpen`](../../Places/Ideles.lean/16-finiteIndex_idele_subgroup_of_isOpen.md#frag-f5ba8211), [`index_re_le_sum_of_hasPrimeDensity`](12-index_re_le_sum_of_hasPrimeDensity.md#frag-16d758fc), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
+<sub>`frag:fd1373db` · L320–332 · uses [`finiteIndex_idele_subgroup_of_isOpen`](../../Places/Ideles.lean/16-finiteIndex_idele_subgroup_of_isOpen.md#frag-f5ba8211), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsTotallyPositive`](../../Places/Ideles.lean/09-IsTotallyPositive.md#frag-77c50120), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`index_re_le_sum_of_hasPrimeDensity`](12-index_re_le_sum_of_hasPrimeDensity.md#frag-16d758fc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

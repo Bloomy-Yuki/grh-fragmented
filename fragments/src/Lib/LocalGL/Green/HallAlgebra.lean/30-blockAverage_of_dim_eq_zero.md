@@ -36,7 +36,7 @@ content_hash: 471b274daf00
 **Source:** [`src/Lib/LocalGL/Green/HallAlgebra.lean` L792–805](../../../../../../src/Lib/LocalGL/Green/HallAlgebra.lean#L792-L805) · **File overview:** [HallAlgebra.lean](README.md)
 
 **Depends on:**
-- [`SimClass`, `simClassOf`](02-SimClass-and-2-more.md#frag-e4ad9800)
+- [`SimClass`, `Hall`, `simClassOf`](02-SimClass-and-2-more.md#frag-e4ad9800)
 - [`SimClass.dim`](04-StableSubspace-and-3-more.md#frag-8c83ee64)
 - [`blockAverage`](25-blockAverage-and-7-more.md#frag-6b99b793)
 - [`blockTriangularEnd`](11-blockTriangularEnd-and-2-more.md#frag-bbfa9756)
@@ -63,7 +63,7 @@ TODO(agent): one line saying what this block is.
 lemma blockAverage_of_dim_eq_zero {o : SimClass k} (h_dim : o.dim = 0) (a : SimClass k) :
     F.blockAverage o a = F a ∧ F.blockAverage a o = F a := by
 ```
-<sub>`frag:00dea874` · L792–795 · uses [`SimClass`](02-SimClass-and-2-more.md#frag-e4ad9800), [`SimClass.dim`](04-StableSubspace-and-3-more.md#frag-8c83ee64), [`blockAverage`](25-blockAverage-and-7-more.md#frag-6b99b793)</sub>
+<sub>`frag:00dea874` · L792–795 · uses [`SimClass`](02-SimClass-and-2-more.md#frag-e4ad9800), [`SimClass.dim`](04-StableSubspace-and-3-more.md#frag-8c83ee64), [`blockAverage`](25-blockAverage-and-7-more.md#frag-6b99b793), [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

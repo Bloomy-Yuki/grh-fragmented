@@ -38,8 +38,10 @@ content_hash: 8e5fb89abd9a
 
 **Depends on:**
 - [`Space.IsStd`, `Space.jetSeries`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0) · `src/Lib/Weil/Construction/ThetaJets.lean`
-- [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`cmCurve`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-fb041714) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`taylorAtZero`, `linearSeries`, `taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098) · `src/Lib/CM/Sigma/Basic.lean`
@@ -81,7 +83,7 @@ lemma mem_thetaMultiples_of_jetSeries_eq_prod {δ : 𝓞 P.K} {N : ℕ} (hδ_ne 
       (P.cmCurve.thetaProd (daggerForms (resolutionVectors w (b * k))) (fun _ : I × n ↦ k * k) ^
         N) := by
 ```
-<sub>`frag:e1e5e1fd` · L476–491 · uses [`Space.IsStd`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`cmCurve`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-fb041714), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.jetSeries`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-b39ef381), [`taylorAtZero`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-a6e73098), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b) +4 more</sub>
+<sub>`frag:e1e5e1fd` · L476–491 · uses [`Space.IsStd`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`cmCurve`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-fb041714), [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.jetSeries`](../../../../Lib/Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-b39ef381) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +119,7 @@ TODO(agent): one line saying what this block is.
   rw [PowerSeries.map_subst (hasSubst_linearSeries _),
     map_linearSeries_smul_dagger_resolutionVectors w b hk]
 ```
-<sub>`frag:d6249cf4` · L493–508 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`daggerForms`](../../FormalGroup/Resolution.lean/07-daggerForms.md#frag-d839a180), [`resolutionVectors`](02-resolutionVectors.md#frag-544bc199), [`cmCurve`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-fb041714), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`CMLattice.thetaProd`](../../FormalGroup/Resolution.lean/09-CMLattice.thetaProd.md#frag-ed2c8c31), [`hasSubst_linearSeries`](../../../../Lib/CM/Integrality/LogTheta.lean/22-mvPowerSeries_constantCoeff_eq-and-3-more.md#frag-39732471) +1 more</sub>
+<sub>`frag:d6249cf4` · L493–508 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`daggerForms`](../../FormalGroup/Resolution.lean/07-daggerForms.md#frag-d839a180), [`resolutionVectors`](02-resolutionVectors.md#frag-544bc199), [`cmCurve`](../TightFrames.lean/02-cmCurve-and-1-more.md#frag-fb041714), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`linearSeries`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`CMLattice.thetaProd`](../../FormalGroup/Resolution.lean/09-CMLattice.thetaProd.md#frag-ed2c8c31) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

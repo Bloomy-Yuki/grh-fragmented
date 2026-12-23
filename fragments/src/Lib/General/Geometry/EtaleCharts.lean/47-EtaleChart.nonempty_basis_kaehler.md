@@ -38,6 +38,7 @@ content_hash: 88ccb76d8349
 
 **Depends on:**
 - [`EtaleChart`](05-EtaleChart.md#frag-02e7344c)
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
 - [`New.Variety.exists_etale_projection`](../../../Cohomology/PointClass/LinearIndependence.lean/08-New.Variety.exists_etale_projection.md#frag-b2539fd0) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
@@ -67,7 +68,7 @@ lemma EtaleChart.nonempty_basis_kaehler (a : EtaleChart d X) :
   exact ⟨(isBaseChange_of_formallyEtale k (MvPolynomial (Fin d) k) a.coordRing).basis
     (mvPolynomialBasis k (Fin d))⟩
 ```
-<sub>`frag:c68a471a` · L899–912 · uses [`EtaleChart`](05-EtaleChart.md#frag-02e7344c)</sub>
+<sub>`frag:c68a471a` · L899–912 · uses [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

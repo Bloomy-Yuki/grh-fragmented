@@ -129,7 +129,7 @@ theorem hodgeTateMap_galois_twist
         H (genericOver ⋙ restrictAlg E k ⋙ N) genericCoeff n) =
       restrictToPairs (t ^ h • ξ) := by
 ```
-<sub>`frag:6b082012` · L171–205 · uses [`EmbeddedInQpBar`](../GenericFibre.lean/04-EmbeddedInQpBar-and-2-more.md#frag-ab4d2bf5), [`Gp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HodgeH`](../../../Cohomology/Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`genericOver`](../GenericFibre.lean/25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6), [`restrictAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc) +12 more</sub>
+<sub>`frag:6b082012` · L171–205 · uses [`EmbeddedInQpBar`](../GenericFibre.lean/04-EmbeddedInQpBar-and-2-more.md#frag-ab4d2bf5), [`Gp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HodgeH`](../../../Cohomology/Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`genericOver`](../GenericFibre.lean/25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6), [`restrictAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -230,7 +230,7 @@ end New.Variety
 
 end
 ```
-<sub>`frag:e64c1fe3` · L207–287 · uses [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`HodgeTest.baseComparison`](../../../Cohomology/Hodge/Site.lean/23-HodgeTest.baseComparison-and-1-more.md#frag-117285cc), [`toHodgeTest`](../Map.lean/04-testMap-and-6-more.md#frag-551ddaa1), [`HodgeTatePair.galTwist`](05-twistGenericCoeff-and-2-more.md#frag-0051fcdd), [`HodgeTest.scaleModule`](../../../Cohomology/Hodge/Site.lean/20-HodgeTest.scaleModule.md#frag-9f3f719e), [`HodgeTatePair`](../Map.lean/02-HodgeTatePair-and-1-more.md#frag-6f042b04), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HodgeTest.sqZeroExt`](../../../Cohomology/Hodge/Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f) +39 more</sub>
+<sub>`frag:e64c1fe3` · L207–287 · uses [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64), [`HodgeTest.baseComparison`](../../../Cohomology/Hodge/Site.lean/23-HodgeTest.baseComparison-and-1-more.md#frag-117285cc), [`toHodgeTest`](../Map.lean/04-testMap-and-6-more.md#frag-551ddaa1), [`HodgeTatePair.galTwist`](05-twistGenericCoeff-and-2-more.md#frag-0051fcdd), [`Gp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`HodgeTest.scaleModule`](../../../Cohomology/Hodge/Site.lean/20-HodgeTest.scaleModule.md#frag-9f3f719e), [`HodgeTatePair`](../Map.lean/02-HodgeTatePair-and-1-more.md#frag-6f042b04), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) +40 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

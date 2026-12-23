@@ -40,6 +40,7 @@ content_hash: 2ec8050fe3ec
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`HasFiniteType`](../../../Adelic/Hecke/ClassSums.lean/05-HasFiniteType.md#frag-33e1af72) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`Γf`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`classAut`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`classSum`](../../../Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789) · `src/Lib/Adelic/Hecke/Basic.lean`
@@ -75,7 +76,7 @@ private lemma New.Space.sum_inv_card_classAut_mul_card_eq_relIndex {L J : Subgro
     ∑ i : DoubleCoset.Quotient V.Γf L,
       (((Nat.card (classAut V.Γf L i.out) : ℚ)⁻¹ : ℚ) : ℂ) * #(S x i.out) = L.relIndex J := by
 ```
-<sub>`frag:48d7969c` · L180–193 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`HasFiniteType`](../../../Adelic/Hecke/ClassSums.lean/05-HasFiniteType.md#frag-33e1af72), [`Γf`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`classAut`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c)</sub>
+<sub>`frag:48d7969c` · L180–193 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`HasFiniteType`](../../../Adelic/Hecke/ClassSums.lean/05-HasFiniteType.md#frag-33e1af72), [`Γf`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`classAut`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +110,7 @@ TODO(agent): one line saying what this block is.
   rw [h_sum, h_one]
   simp
 ```
-<sub>`frag:0b9ad40c` · L195–208 · uses [`classSum`](../../../Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`Γf`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c), [`classSum_eq_relIndex_smul`](../../../Adelic/Hecke/ClassSums.lean/18-classSum_eq_relIndex_smul.md#frag-80fb38c8), [`classAut`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c), [`card_classAut_out`](../../../Adelic/Hecke/ClassSums.lean/09-card_classAut_out.md#frag-a949d45e), [`mem_classAut`](../../../Adelic/Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-622e754f)</sub>
+<sub>`frag:0b9ad40c` · L195–208 · uses [`classSum`](../../../Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789), [`Γf`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`classSum_eq_relIndex_smul`](../../../Adelic/Hecke/ClassSums.lean/18-classSum_eq_relIndex_smul.md#frag-80fb38c8), [`classAut`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c), [`card_classAut_out`](../../../Adelic/Hecke/ClassSums.lean/09-card_classAut_out.md#frag-a949d45e), [`mem_classAut`](../../../Adelic/Hecke/Basic.lean/03-mem_levelSpace-and-2-more.md#frag-622e754f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

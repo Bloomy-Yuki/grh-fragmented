@@ -37,10 +37,12 @@ content_hash: b7a2a11462f6
 
 **Depends on:**
 - [`IsAmpleType`, `LatticeForm.thetaNorm`, `torsionPoints`, `LatticeForm.sizeAt`](02-torsionPoints-and-5-more.md#frag-7bd6e9a9)
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`eq_zero_of_torsionPoints`](13-eq_zero_of_torsionPoints.md#frag-5ef23740)
 - [`bddAbove_of_mem_sizes`](15-bddAbove_of_mem_sizes.md#frag-7012737d)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`LatticeForm.HasShiftBound.of_isPosRiemann_sub`](19-LatticeForm.HasShiftBound.of_isPosRiemann_sub.md#frag-1798a74f)
 <!-- /frag:links -->
 
 <a id="frag-db196449"></a>
@@ -58,7 +60,7 @@ lemma IsAmpleType.nsmul (h_ample : IsAmpleType B χ) (hn : n ≠ 0) : IsAmpleTyp
   exact ⟨h_ample.isAppellHumbert.nsmul n, h_ample.isPosRiemann.nsmul hn, m, hm,
     fun l hl ↦ by rw [Pi.pow_apply, pow_right_comm, hχm l hl, one_pow]⟩
 ```
-<sub>`frag:db196449` · L418–422 · uses [`IsAmpleType`](02-torsionPoints-and-5-more.md#frag-7bd6e9a9)</sub>
+<sub>`frag:db196449` · L418–422 · uses [`IsAmpleType`](02-torsionPoints-and-5-more.md#frag-7bd6e9a9), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -85,7 +87,7 @@ lemma IsAmpleType.thetaNorm_pos (h_ample : IsAmpleType B χ) (hf : f ∈ B.theta
   simpa [sizeAt, thetaShift, lt_ciSup_iff (bddAbove_of_mem_sizes ⟨h_ample, hf⟩), v.pos_iff]
     using h_not_zero
 ```
-<sub>`frag:d217bf78` · L425–431 · uses [`IsAmpleType`](02-torsionPoints-and-5-more.md#frag-7bd6e9a9), [`LatticeForm.thetaNorm`](02-torsionPoints-and-5-more.md#frag-8384c9a7), [`torsionPoints`](02-torsionPoints-and-5-more.md#frag-a7d03d66), [`eq_zero_of_torsionPoints`](13-eq_zero_of_torsionPoints.md#frag-5ef23740), [`LatticeForm.sizeAt`](02-torsionPoints-and-5-more.md#frag-d7b2e9ec), [`bddAbove_of_mem_sizes`](15-bddAbove_of_mem_sizes.md#frag-7012737d)</sub>
+<sub>`frag:d217bf78` · L425–431 · uses [`IsAmpleType`](02-torsionPoints-and-5-more.md#frag-7bd6e9a9), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`LatticeForm.thetaNorm`](02-torsionPoints-and-5-more.md#frag-8384c9a7), [`torsionPoints`](02-torsionPoints-and-5-more.md#frag-a7d03d66), [`eq_zero_of_torsionPoints`](13-eq_zero_of_torsionPoints.md#frag-5ef23740), [`LatticeForm.sizeAt`](02-torsionPoints-and-5-more.md#frag-d7b2e9ec), [`bddAbove_of_mem_sizes`](15-bddAbove_of_mem_sizes.md#frag-7012737d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

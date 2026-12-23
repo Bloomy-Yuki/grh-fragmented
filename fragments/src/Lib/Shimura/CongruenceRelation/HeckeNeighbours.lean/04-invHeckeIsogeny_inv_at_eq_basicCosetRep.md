@@ -38,9 +38,12 @@ content_hash: 54621b78576b
 
 **Depends on:**
 - [`IsSafe`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-86d1b7a2) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`invHeckeIsogeny`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-537e568d) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`basicCosetRep`](../../../Weil/Unramified/HeckeGL.lean/21-basicCosetRep.md#frag-5520d580) · `src/Lib/Weil/Unramified/HeckeGL.lean`
+- [`New.GaloisRep.IsSplitPrimeToDisc.isSplit_and_prime_q`](../../HeckeTower/HeckeData.lean/11-New.GaloisRep.IsSplitPrimeToDisc.isSplit_and_prime_q.md#frag-0cb1f236) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`evalAt_centralScalar_of_ne`](../../HeckeTower/Model.lean/17-evalAt_centralScalar_of_ne.md#frag-c518a2b4) · `src/Lib/Shimura/HeckeTower/Model.lean`
 - [`invTransposeGL`](../../../General/LinearAlgebra/IntegralLattices.lean/15-invTransposeGL.md#frag-19edd59d) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -64,7 +67,7 @@ the matrix `basicCosetRep C`. -/
 lemma invHeckeIsogeny_inv_at_eq_basicCosetRep {I : 𝓞 E} (hw : IsSafe I w.val) :
     (invHeckeIsogeny w C)⁻¹.val.map (evalAt w.val) = (basicCosetRep C).val := by
 ```
-<sub>`frag:552531b7` · L128–131 · uses [`IsSafe`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-86d1b7a2), [`invHeckeIsogeny`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-537e568d), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`basicCosetRep`](../../../Weil/Unramified/HeckeGL.lean/21-basicCosetRep.md#frag-5520d580)</sub>
+<sub>`frag:552531b7` · L128–131 · uses [`IsSafe`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-86d1b7a2), [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`invHeckeIsogeny`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-537e568d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`basicCosetRep`](../../../Weil/Unramified/HeckeGL.lean/21-basicCosetRep.md#frag-5520d580)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +94,7 @@ TODO(agent): one line saying what this block is.
     evalAt_centralScalar_of_ne h_isSplit.symm]
   simp [invTransposeGL, transposeGL]
 ```
-<sub>`frag:85de9781` · L133–139 · uses [`invHeckeIsogeny`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-537e568d), [`evalAt_centralScalar_of_ne`](../../HeckeTower/Model.lean/17-evalAt_centralScalar_of_ne.md#frag-c518a2b4), [`invTransposeGL`](../../../General/LinearAlgebra/IntegralLattices.lean/15-invTransposeGL.md#frag-19edd59d), [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264)</sub>
+<sub>`frag:85de9781` · L133–139 · uses [`New.GaloisRep.IsSplitPrimeToDisc.isSplit_and_prime_q`](../../HeckeTower/HeckeData.lean/11-New.GaloisRep.IsSplitPrimeToDisc.isSplit_and_prime_q.md#frag-0cb1f236), [`invHeckeIsogeny`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-537e568d), [`evalAt_centralScalar_of_ne`](../../HeckeTower/Model.lean/17-evalAt_centralScalar_of_ne.md#frag-c518a2b4), [`invTransposeGL`](../../../General/LinearAlgebra/IntegralLattices.lean/15-invTransposeGL.md#frag-19edd59d), [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

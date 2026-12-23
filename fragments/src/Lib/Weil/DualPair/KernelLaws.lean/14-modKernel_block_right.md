@@ -41,6 +41,7 @@ content_hash: 4e375a13d9b5
 - [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`modKernel`, `modDatum`](../Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`renameRowsCols`](04-modKernelStdSpace-and-2-more.md#frag-8564cd82)
 - [`boxProd`](../../Construction/ProductsAndTransport.lean/06-boxProd.md#frag-fde710aa) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
@@ -86,7 +87,7 @@ lemma modKernel_block_right {e : n₁ ⊕ n₂ ≃ n'} (hs : s' ∘ e = s₁ ⊕
         (renameRowsCols (e ∘ Sum.inl) id P₁ * renameRowsCols (e ∘ Sum.inr) id P₂) g h =
       modKernel S V₁ a b 𝔪 Ψ₁ P₁ g h₁ * modKernel S V₂ a b' 𝔪 Ψ₂ P₂ g h₂ := by
 ```
-<sub>`frag:d542e46a` · L262–278 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`modKernel`](../Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704), [`renameRowsCols`](04-modKernelStdSpace-and-2-more.md#frag-8564cd82)</sub>
+<sub>`frag:d542e46a` · L262–278 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa), [`modKernel`](../Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704), [`renameRowsCols`](04-modKernelStdSpace-and-2-more.md#frag-8564cd82)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +120,7 @@ TODO(agent): one line saying what this block is.
   simp only [modKernel, pairTheta]
   rw [← h_datum, pairWeil_boxProd_target hs S a b b' h_group, theta_boxProd_target hs S h_point]
 ```
-<sub>`frag:26db230f` · L280–292 · uses [`boxProd`](../../Construction/ProductsAndTransport.lean/06-boxProd.md#frag-fde710aa), [`homSigns_sum_target`](../FiniteAction.lean/15-homSigns_sum_target.md#frag-16b4889c), [`modDatum`](../Defs.lean/14-modDatum-and-1-more.md#frag-431e8323), [`polyVector`](../../Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`renameRowsCols`](04-modKernelStdSpace-and-2-more.md#frag-8564cd82) +7 more</sub>
+<sub>`frag:26db230f` · L280–292 · uses [`boxProd`](../../Construction/ProductsAndTransport.lean/06-boxProd.md#frag-fde710aa), [`homSigns_sum_target`](../FiniteAction.lean/15-homSigns_sum_target.md#frag-16b4889c), [`modDatum`](../Defs.lean/14-modDatum-and-1-more.md#frag-431e8323), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa), [`polyVector`](../../Fock/Basic.lean/26-polyVector.md#frag-5dc10160), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

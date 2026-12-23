@@ -37,6 +37,8 @@ content_hash: 648f74cec2ce
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`pointDatum`](../../Chain/SquareLaw.lean/03-pointDatum-and-2-more.md#frag-da3b0a74) · `src/New/Determinant/Chain/SquareLaw.lean`
@@ -79,7 +81,7 @@ def edgePointDatum {ϑ : D.MFoldTwist} (z : Bool) (b : ℕ)
     ℂ :=
   pointDatum (triangleModulus z ϑ).ResidueRing (y.map (reduceToTriangle ϑ z))
 ```
-<sub>`frag:d9bcc2ab` · L417–425 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`pointDatum`](../../Chain/SquareLaw.lean/03-pointDatum-and-2-more.md#frag-da3b0a74), [`triangleModulus`](../PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f), [`reduceToTriangle`](../PathData.lean/07-reduceToTriangle.md#frag-39bb4177)</sub>
+<sub>`frag:d9bcc2ab` · L417–425 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`NodeIndex`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-adb17fd5), [`gridModulus`](../PathData.lean/02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`pointDatum`](../../Chain/SquareLaw.lean/03-pointDatum-and-2-more.md#frag-da3b0a74), [`triangleModulus`](../PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f), [`reduceToTriangle`](../PathData.lean/07-reduceToTriangle.md#frag-39bb4177)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +106,7 @@ inclusion modulo `triangleModulus z ϑ`. -/
 def columnPointDatum {ϑ : D.MFoldTwist} (z : Bool) (b : ℕ) (S : EdgeTuple ϑ) : ℂ :=
   ∏ i ∈ Ico b D.m, edgePointDatum z i (S (columnEdge z 0 i))
 ```
-<sub>`frag:d46970d6` · L428–432 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`edgePointDatum`](#frag-d9bcc2ab), [`columnEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-92bbd00a)</sub>
+<sub>`frag:d46970d6` · L428–432 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`edgePointDatum`](#frag-d9bcc2ab), [`columnEdge`](../PathData.lean/39-columnEdge-and-3-more.md#frag-92bbd00a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +129,7 @@ TODO(agent): one line saying what this block is.
 def firstPointDatum {ϑ : D.MFoldTwist} (S : EdgeTuple ϑ) : ℂ :=
   columnPointDatum false 0 S * columnPointDatum true 0 S
 ```
-<sub>`frag:4b65adf9` · L435–437 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`columnPointDatum`](#frag-d46970d6)</sub>
+<sub>`frag:4b65adf9` · L435–437 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`columnPointDatum`](#frag-d46970d6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

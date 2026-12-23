@@ -38,6 +38,7 @@ content_hash: b7bf2a209748
 
 **Depends on:**
 - [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`DiscreteSeries.IsEigenDirection`](19-DiscreteSeries.IsEigenDirection.md#frag-2c9feb1f)
@@ -72,7 +73,7 @@ theorem IsMatch.isEigenDirection_of_swap_polarisation (hm : IsMatch T l l') {F :
   exact ⟨R, _, fun a ↦ T.varEquiv (a, d), fun a ↦ T.varEquiv (a, c), r, μ, by simp, rfl, only_r,
     field⟩
 ```
-<sub>`frag:d0b3effb` · L592–604 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61), [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`DiscreteSeries.IsEigenDirection`](19-DiscreteSeries.IsEigenDirection.md#frag-2c9feb1f), [`FockDualPair.matchingPoint`](17-FockDualPair.matchingPoint.md#frag-a51e14e1), [`FockDualPair.matchingPoint_ne_zero_iff`](18-FockDualPair.matchingPoint_ne_zero_iff.md#frag-7a8560dc), [`IsMatch.row_eq_of_isMatchedPair`](05-IsMatch.col_eq_of_isMatchedPair-and-1-more.md#frag-15184d30)</sub>
+<sub>`frag:d0b3effb` · L592–604 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61), [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`DiscreteSeries.IsEigenDirection`](19-DiscreteSeries.IsEigenDirection.md#frag-2c9feb1f), [`FockDualPair.matchingPoint`](17-FockDualPair.matchingPoint.md#frag-a51e14e1), [`FockDualPair.matchingPoint_ne_zero_iff`](18-FockDualPair.matchingPoint_ne_zero_iff.md#frag-7a8560dc), [`IsMatch.row_eq_of_isMatchedPair`](05-IsMatch.col_eq_of_isMatchedPair-and-1-more.md#frag-15184d30)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

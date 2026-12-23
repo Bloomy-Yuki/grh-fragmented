@@ -39,6 +39,7 @@ content_hash: 98355640b401
 **Depends on:**
 - [`Exponents`, `twoBlock`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`allEdgesForms`](23-allEdgesForms.md#frag-8ed8e087)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`defectWeight`, `letterRep`, `depth`](../TwistingData.lean/05-P-and-9-more.md#frag-ebf857df) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
@@ -77,7 +78,7 @@ lemma pow_dvd_letterRep_mulVec_of_mem_allEdgesForms (ha : a < r) {v : Exponents 
     (hβ : 3 * j ≤ (exponentOf β).weight (T.defectWeight i a r)) :
     T.sqrtPrime ^ j ∣ (T.letterRep n g *ᵥ v) β := by
 ```
-<sub>`frag:cb589f66` · L795–808 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`allEdgesForms`](23-allEdgesForms.md#frag-8ed8e087), [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f), [`twoBlock`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0), [`defectWeight`](../TwistingData.lean/05-P-and-9-more.md#frag-ebf857df), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb)</sub>
+<sub>`frag:cb589f66` · L795–808 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`allEdgesForms`](23-allEdgesForms.md#frag-8ed8e087), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f), [`twoBlock`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0), [`defectWeight`](../TwistingData.lean/05-P-and-9-more.md#frag-ebf857df), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +111,7 @@ TODO(agent): one line saying what this block is.
   rw [← mul_dvd_mul_iff_left (pow_ne_zero m T.sqrtPrime_ne_zero), ← pow_add, h_translate]
   exact T.pow_add_dvd_of_le_defect i ha h_normalized hβ
 ```
-<sub>`frag:8629f59a` · L810–822 · uses [`depthScaling`](18-depthScaling.md#frag-28725bf0), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`depth`](../TwistingData.lean/05-P-and-9-more.md#frag-c61c75f9), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`depthScaling_mulVec_apply`](19-depthScaling_mulVec_apply-and-1-more.md#frag-2e23535b), [`commute_depthScaling_letterRep`](22-commute_depthScaling_letterRep.md#frag-14288a8e), [`sqrtPrime_ne_zero`](../TwistingData.lean/10-sqrtPrime_ne_zero-and-1-more.md#frag-4d127c26), [`pow_add_dvd_of_le_defect`](38-pow_add_dvd_of_le_defect.md#frag-f0d1bdd0)</sub>
+<sub>`frag:8629f59a` · L810–822 · uses [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`depthScaling`](18-depthScaling.md#frag-28725bf0), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`depth`](../TwistingData.lean/05-P-and-9-more.md#frag-c61c75f9), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`depthScaling_mulVec_apply`](19-depthScaling_mulVec_apply-and-1-more.md#frag-2e23535b), [`commute_depthScaling_letterRep`](22-commute_depthScaling_letterRep.md#frag-14288a8e), [`sqrtPrime_ne_zero`](../TwistingData.lean/10-sqrtPrime_ne_zero-and-1-more.md#frag-4d127c26) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

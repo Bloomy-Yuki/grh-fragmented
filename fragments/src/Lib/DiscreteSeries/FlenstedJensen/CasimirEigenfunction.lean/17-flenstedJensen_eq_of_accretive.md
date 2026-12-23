@@ -42,6 +42,7 @@ content_hash: 61e4ec92961a
 - [`flenstedJensen`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-f313e81e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 - [`HCParam.splittingIntegral`](09-HCParam.splittingIntegrand-and-1-more.md#frag-0ae8dab1)
+- [`Matrix.IsAccretive.det_ne_zero_and_inv_mul`](../../../General/LinearAlgebra/PolarDecomposition.lean/09-Matrix.IsAccretive.det_ne_zero_and_inv_mul.md#frag-c5b5024e) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
 - [`analyticAt_splittingIntegral`](14-analyticAt_splittingIntegral.md#frag-7b4340c7)
 - [`fderiv_splittingIntegral_eq_zero`](16-fderiv_splittingIntegral_eq_zero.md#frag-7dc255d0)
 - [`flenstedJensen_eq_splittingIntegral`](10-flenstedJensen_eq_splittingIntegral.md#frag-b0c620fe)
@@ -73,7 +74,7 @@ theorem flenstedJensen_eq_of_accretive {l : HCParam ε} {h : ℕ} (hl : l.HasGap
     (hb : b ∈ blockDiagAlg ε) (hb_acc : (b⁻¹ * g).IsAccretive) :
     l.flenstedJensen b (b⁻¹ * g) = l.flenstedJensen a (a⁻¹ * g) := by
 ```
-<sub>`frag:74a6771f` · L409–419 · uses [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`flenstedJensen`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-f313e81e)</sub>
+<sub>`frag:74a6771f` · L409–419 · uses [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`flenstedJensen`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-f313e81e), [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +116,7 @@ TODO(agent): one line saying what this block is.
       (fun t ht ↦ (h_deriv t (Set.Ico_subset_Icc_self ht)).hasDerivWithinAt) 1 (by simp)
   simp [flenstedJensen_eq_splittingIntegral, ha_acc, hb_acc, h_const]
 ```
-<sub>`frag:0f887125` · L421–442 · uses [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929), [`HCParam.splittingIntegral`](09-HCParam.splittingIntegrand-and-1-more.md#frag-0ae8dab1), [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`analyticAt_splittingIntegral`](14-analyticAt_splittingIntegral.md#frag-7b4340c7), [`fderiv_splittingIntegral_eq_zero`](16-fderiv_splittingIntegral_eq_zero.md#frag-7dc255d0), [`flenstedJensen_eq_splittingIntegral`](10-flenstedJensen_eq_splittingIntegral.md#frag-b0c620fe)</sub>
+<sub>`frag:0f887125` · L421–442 · uses [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929), [`HCParam.splittingIntegral`](09-HCParam.splittingIntegrand-and-1-more.md#frag-0ae8dab1), [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`Matrix.IsAccretive.det_ne_zero_and_inv_mul`](../../../General/LinearAlgebra/PolarDecomposition.lean/09-Matrix.IsAccretive.det_ne_zero_and_inv_mul.md#frag-c5b5024e), [`analyticAt_splittingIntegral`](14-analyticAt_splittingIntegral.md#frag-7b4340c7), [`fderiv_splittingIntegral_eq_zero`](16-fderiv_splittingIntegral_eq_zero.md#frag-7dc255d0), [`flenstedJensen_eq_splittingIntegral`](10-flenstedJensen_eq_splittingIntegral.md#frag-b0c620fe)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

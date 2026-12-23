@@ -50,6 +50,7 @@ content_hash: 9f0b50e9d922
 - [`PlaceAboveLevel`](../SelmerLevels.lean/04-PlaceAboveLevel-and-1-more.md#frag-8a9a96dd) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`trivialisedCocycles`](../SplitPrimeReciprocity.lean/02-trivialisedCocycles.md#frag-8f9c06e4) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
+- [`H0`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2734ad78) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`IsLargeLevel.dirichlet_fixedSUnits`](../SelmerLevels.lean/26-IsLargeLevel.dirichlet_fixedSUnits.md#frag-fa54d84c) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`exists_isTameGeneratorFor`](../SelmerLevels.lean/03-exists_isTameGeneratorFor.md#frag-a859fbd6) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`IsLargeLevel.SplitPlaces.power_residue_reciprocity`](../SplitPrimeReciprocity.lean/31-IsLargeLevel.SplitPlaces.power_residue_reciprocity.md#frag-e5a5cfce) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
@@ -67,6 +68,7 @@ content_hash: 9f0b50e9d922
 **Used by:**
 - [`New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_isHigmanProjective`](13-New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_isHigmanProje.md#frag-6f58a421)
 - [`New.IsLargeLevel.SplitPlaces.card_trivialisedCocycles_eq_of_isHigmanProjective`](14-New.IsLargeLevel.SplitPlaces.card_trivialisedCocycles_eq_of_.md#frag-f30321f3)
+- [`New.IsLargeLevel.SplitPlaces.card_trivialised_restrict_of_isHigmanProjective`](16-New.IsLargeLevel.SplitPlaces.card_trivialised_restrict_of_is.md#frag-a685c8bf)
 - [`exists_hasFewCocycles_torsion`](../RelationsModL.lean/15-exists_hasFewCocycles_torsion.md#frag-8e6f2d62) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
 <!-- /frag:links -->
 
@@ -102,7 +104,7 @@ lemma New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanProjective {G K R
       Nat.card (V.trivialisedCocycles (PlaceAboveLevel N) I) =
         Nat.card V ^ (Fintype.card ι + 1)) := by
 ```
-<sub>`frag:4d39e35a` · L351–372 · uses [`EmbeddedNumberField`](../../Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsProGalois`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`FiniteKilledFixedInj`](../../../General/Algebra/CartanMap.lean/06-FiniteKilledFixedInj.md#frag-90fb177f), [`IsHigmanProjective`](../../../General/Algebra/CartanMap.lean/02-IsHigmanProjective-and-1-more.md#frag-dcd9792a), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) +7 more</sub>
+<sub>`frag:4d39e35a` · L351–372 · uses [`EmbeddedNumberField`](../../Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsProGalois`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55), [`FiniteKilledFixedInj`](../../../General/Algebra/CartanMap.lean/06-FiniteKilledFixedInj.md#frag-90fb177f), [`IsHigmanProjective`](../../../General/Algebra/CartanMap.lean/02-IsHigmanProjective-and-1-more.md#frag-dcd9792a), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,10 @@ content_hash: e2b4e0af73de
 
 **Depends on:**
 - [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`ThetaTorus`](../../ThetaModuli/PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsIntegralCoords`](../NormalGeneration.lean/08-IsIntegralCoords.md#frag-0214a456) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 - [`IsSmallForm`](13-IsSmallForm.md#frag-fefd4a87)
 - [`pow`](../NormalGeneration.lean/14-pow.md#frag-f656ad22) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
@@ -47,6 +51,7 @@ content_hash: e2b4e0af73de
 - [`sizeAt_mul`](../../GoodReduction/TorsionSizes.lean/05-sizeAt_mul-and-2-more.md#frag-8a6f367a) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 - [`thetaSpace.pow`](../../ComplexTheta/AppellHumbertData.lean/32-thetaSpace.pow.md#frag-94332a8a) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`isSmallForm_iff_forall_eval_map_eq_zero`](15-isSmallForm_iff_forall_eval_map_eq_zero.md#frag-3202544a)
+- [`normBall`](../NormalGeneration.lean/11-normBall.md#frag-985d1b41) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 
 **Used by:**
 - [`isCutOutAt_reduction`](17-isCutOutAt_reduction.md#frag-7b5c1387)
@@ -74,7 +79,7 @@ private lemma isSmallForm_iff_forall_eval_map_eq_zero_of_ne_zero [Field k]
     (f : homogeneousSubmodule D.dualTorsion v.valuationSubring (D.paddedNorm ^ j)) :
     x.IsSmallForm c j f ↔ ∀ z : V, φ (q z c) ≠ 0 → (f.val.map φ).eval (φ ∘ q z) = 0 := by
 ```
-<sub>`frag:62c4d9cb` · L599–610 · uses [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94), [`IsIntegralCoords`](../NormalGeneration.lean/08-IsIntegralCoords.md#frag-0214a456), [`IsSmallForm`](13-IsSmallForm.md#frag-fefd4a87)</sub>
+<sub>`frag:62c4d9cb` · L599–610 · uses [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94), [`ThetaTorus`](../../ThetaModuli/PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsIntegralCoords`](../NormalGeneration.lean/08-IsIntegralCoords.md#frag-0214a456), [`IsSmallForm`](13-IsSmallForm.md#frag-fefd4a87)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +127,7 @@ TODO(agent): one line saying what this block is.
     (fun u ↦ ⟨(u : V), by simp⟩) hq f']
   simp [f', he_pos.ne', or_iff_not_imp_right]
 ```
-<sub>`frag:d39a085f` · L612–639 · uses [`pow`](../NormalGeneration.lean/14-pow.md#frag-f656ad22), [`range_aeval_thetaCoord_eq_normBall`](14-range_aeval_thetaCoord_eq_normBall.md#frag-2c57165f), [`thetaNorm_pow`](../NormalGeneration.lean/09-thetaNorm_smul-and-3-more.md#frag-e1182724), [`LatticeForm.thetaNorm`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-8384c9a7), [`sizeAt_mul`](../../GoodReduction/TorsionSizes.lean/05-sizeAt_mul-and-2-more.md#frag-8a6f367a), [`thetaSpace.pow`](../../ComplexTheta/AppellHumbertData.lean/32-thetaSpace.pow.md#frag-94332a8a), [`IsSmallForm`](13-IsSmallForm.md#frag-fefd4a87), [`isSmallForm_iff_forall_eval_map_eq_zero`](15-isSmallForm_iff_forall_eval_map_eq_zero.md#frag-3202544a)</sub>
+<sub>`frag:d39a085f` · L612–639 · uses [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`ThetaTorus`](../../ThetaModuli/PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`pow`](../NormalGeneration.lean/14-pow.md#frag-f656ad22), [`range_aeval_thetaCoord_eq_normBall`](14-range_aeval_thetaCoord_eq_normBall.md#frag-2c57165f), [`thetaNorm_pow`](../NormalGeneration.lean/09-thetaNorm_smul-and-3-more.md#frag-e1182724), [`LatticeForm.thetaNorm`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-8384c9a7) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

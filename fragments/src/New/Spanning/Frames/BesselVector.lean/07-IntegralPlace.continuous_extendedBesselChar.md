@@ -38,6 +38,8 @@ content_hash: 552fb5eead31
 
 **Depends on:**
 - [`IntegralPlace.extendedBesselChar`](02-IntegralPlace.extendedBesselChar.md#frag-9e182106)
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`unitaryLevel_open_compact`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/10-unitaryLevel_open_compact.md#frag-36a33136) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`IntegralPlace.extendedBesselChar_mul_of_mem_unitaryLevel`](06-IntegralPlace.extendedBesselChar_mul_of_mem_unitar-and-1-more.md#frag-3efe31fa)
@@ -61,7 +63,7 @@ outside it, is continuous. -/
 theorem IntegralPlace.continuous_extendedBesselChar {g : Aˣ} :
     Continuous (extendedBesselChar (T := T) g) := by
 ```
-<sub>`frag:249b70ad` · L170–174 · uses [`IntegralPlace.extendedBesselChar`](02-IntegralPlace.extendedBesselChar.md#frag-9e182106)</sub>
+<sub>`frag:249b70ad` · L170–174 · uses [`IntegralPlace.extendedBesselChar`](02-IntegralPlace.extendedBesselChar.md#frag-9e182106), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +90,7 @@ TODO(agent): one line saying what this block is.
     exact extendedBesselChar_mul_of_mem_unitaryLevel hk
   exact (isLocallyConstant_of_eventually_mul h_fix).continuous
 ```
-<sub>`frag:3677b896` · L176–182 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`IntegralPlace.extendedBesselChar`](02-IntegralPlace.extendedBesselChar.md#frag-9e182106), [`unitaryLevel_open_compact`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/10-unitaryLevel_open_compact.md#frag-36a33136), [`IntegralPlace.extendedBesselChar_mul_of_mem_unitaryLevel`](06-IntegralPlace.extendedBesselChar_mul_of_mem_unitar-and-1-more.md#frag-3efe31fa), [`isLocallyConstant_of_eventually_mul`](../../../../Lib/Adelic/Hecke/Basic.lean/09-isLocallyConstant_of_eventually_mul.md#frag-06a73a11)</sub>
+<sub>`frag:3677b896` · L176–182 · uses [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IntegralPlace.extendedBesselChar`](02-IntegralPlace.extendedBesselChar.md#frag-9e182106), [`unitaryLevel_open_compact`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/10-unitaryLevel_open_compact.md#frag-36a33136), [`IntegralPlace.extendedBesselChar_mul_of_mem_unitaryLevel`](06-IntegralPlace.extendedBesselChar_mul_of_mem_unitar-and-1-more.md#frag-3efe31fa), [`isLocallyConstant_of_eventually_mul`](../../../../Lib/Adelic/Hecke/Basic.lean/09-isLocallyConstant_of_eventually_mul.md#frag-06a73a11)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -81,6 +81,7 @@ content_hash: 0e7b8daab72e
 - [`modKernelBilin_apply`](../../../../Lib/Weil/DualPair/KernelLaws.lean/06-modKernelBilin_apply.md#frag-ff2c7a96) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`integral_mul_sum_const_mul`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/08-integral_mul_sum_const_mul.md#frag-64b0d84f) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
 - [`mul_modKernel_mem_rapidOfLevel`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/11-mul_modKernel_mem_rapidOfLevel.md#frag-5fc926cc) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
+- [`FitsParams`](../../../UpperBound/Objects/AuxiliaryPair.lean/38-FitsParams.md#frag-021606db) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
 - [`eq_zero_of_integral_choiceFn_thetaKernelPairing`](24-eq_zero_of_integral_choiceFn_thetaKernelPairing.md#frag-fbfa1b9f)
@@ -213,7 +214,7 @@ TODO(agent): one line saying what this block is.
         (prod_level i) ..
     _ = 0 := by simp only [h_pair, mul_zero, sum_const_zero]
 ```
-<sub>`frag:b1a9ee5b` · L827–881 · uses [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564), [`fitsParams_descentPair`](../../../UpperBound/Objects/Rows.lean/43-fitsParams_descentPair.md#frag-15e2d549), [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`choiceFn`](../ExchangeData.lean/12-choiceFn.md#frag-1e4e8eaa), [`rapidOfLevel`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-bfc3b732), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22) +38 more</sub>
+<sub>`frag:b1a9ee5b` · L827–881 · uses [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`paramW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564), [`fitsParams_descentPair`](../../../UpperBound/Objects/Rows.lean/43-fitsParams_descentPair.md#frag-15e2d549), [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`choiceFn`](../ExchangeData.lean/12-choiceFn.md#frag-1e4e8eaa), [`rapidOfLevel`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-bfc3b732), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22) +39 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

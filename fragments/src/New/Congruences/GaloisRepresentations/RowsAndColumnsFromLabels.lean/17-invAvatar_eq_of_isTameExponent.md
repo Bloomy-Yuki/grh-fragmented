@@ -39,6 +39,9 @@ content_hash: 399e01d7a40c
 **Depends on:**
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`AbsGal`](../SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`IsTameExponent`](../../../../Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean/03-IsTameExponent.md#frag-0c42e5f4) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
@@ -47,6 +50,7 @@ content_hash: 399e01d7a40c
 - [`charName`](../../../../Lib/LocalGL/Green/TauFunctions.lean/15-charName.md#frag-94f85ae1) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`isLabelledAt_avatar`](../SelmerHypotheses.lean/12-isLabelledAt_avatar.md#frag-4814da36) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`_root_.New.Data.TameChar.invAvatar`](../SelmerHypotheses.lean/09-_root_.New.Data.TameChar.invAvatar.md#frag-c9f30245) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`avatar`](../../../../Lib/PadicHodge/Characters.lean/03-avatar.md#frag-4f2d6ca8) · `src/Lib/PadicHodge/Characters.lean`
 
 **Used by:**
 - [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-40e05e59)
@@ -78,7 +82,7 @@ lemma invAvatar_eq_of_isTameExponent {w : FinPlace D.E} (hw : w ∈ ϑ.Q) (h_spl
       (algebraMap (ResField w) (AlgebraicClosure (ResField w))
         (charName (faithfulChar (ResField w)) (ϑ.tamePart w)).val)⁻¹) := by
 ```
-<sub>`frag:3e433578` · L639–654 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`AbsGal`](../SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`IsTameExponent`](../../../../Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean/03-IsTameExponent.md#frag-0c42e5f4), [`faithfulChar`](../../../../Lib/LocalGL/Green/TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-25054dd5), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`charName`](../../../../Lib/LocalGL/Green/TauFunctions.lean/15-charName.md#frag-94f85ae1)</sub>
+<sub>`frag:3e433578` · L639–654 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`AbsGal`](../SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`IsTameExponent`](../../../../Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean/03-IsTameExponent.md#frag-0c42e5f4) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +113,7 @@ TODO(agent): one line saying what this block is.
   -- on `1 × 1` scalar matrices this says that the avatar takes the value `ιℓ ((T ^ a) x⁻¹)`
   simpa [algebraMap_eq_diagonal, funext_iff, Data.TameChar.invAvatar, sub_eq_zero] using h_kill
 ```
-<sub>`frag:3ed187a8` · L656–666 · uses [`charName`](../../../../Lib/LocalGL/Green/TauFunctions.lean/15-charName.md#frag-94f85ae1), [`faithfulChar`](../../../../Lib/LocalGL/Green/TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-25054dd5), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`isLabelledAt_avatar`](../SelmerHypotheses.lean/12-isLabelledAt_avatar.md#frag-4814da36), [`_root_.New.Data.TameChar.invAvatar`](../SelmerHypotheses.lean/09-_root_.New.Data.TameChar.invAvatar.md#frag-c9f30245)</sub>
+<sub>`frag:3ed187a8` · L656–666 · uses [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`charName`](../../../../Lib/LocalGL/Green/TauFunctions.lean/15-charName.md#frag-94f85ae1), [`faithfulChar`](../../../../Lib/LocalGL/Green/TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-25054dd5), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`isLabelledAt_avatar`](../SelmerHypotheses.lean/12-isLabelledAt_avatar.md#frag-4814da36), [`_root_.New.Data.TameChar.invAvatar`](../SelmerHypotheses.lean/09-_root_.New.Data.TameChar.invAvatar.md#frag-c9f30245) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

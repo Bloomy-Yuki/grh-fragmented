@@ -40,8 +40,10 @@ content_hash: 35da28aee6ad
 - [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`numberedRoots`](../../../Shimura/HeckeTower/HeckeData.lean/15-numberedRoots.md#frag-485b1741) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`geometricSide`](../ReduciblePolynomials.lean/06-geometricSide.md#frag-145e3151) · `src/Lib/Adelic/TraceFormula/ReduciblePolynomials.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`FrameClass`](../OrbitalUnfolding.lean/03-FrameClass-and-1-more.md#frag-842f5688) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`classIntegral`](../OrbitalUnfolding.lean/05-signedClasses-and-3-more.md#frag-1b1ac133) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`exists_frameClass_eq_of_classIntegral_ne_zero`](../OrbitalUnfolding.lean/10-exists_frameClass_eq_of_classIntegral_ne_zero.md#frag-6ee4e207) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
@@ -71,7 +73,7 @@ theorem geometricSide_singleton_eq_zero_of_norm_ne_one [Nonempty n] (hB : 13 * c
     {w : InfinitePlace E} {i : n} (h_root : ‖numberedRoots (Φ w) R i‖ ≠ 1) :
     V.geometricSide hB he {R} φ = 0 := by
 ```
-<sub>`frag:f788978a` · L232–239 · uses [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`numberedRoots`](../../../Shimura/HeckeTower/HeckeData.lean/15-numberedRoots.md#frag-485b1741), [`geometricSide`](../ReduciblePolynomials.lean/06-geometricSide.md#frag-145e3151)</sub>
+<sub>`frag:f788978a` · L232–239 · uses [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsCuspKernel`](../../AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`numberedRoots`](../../../Shimura/HeckeTower/HeckeData.lean/15-numberedRoots.md#frag-485b1741), [`geometricSide`](../ReduciblePolynomials.lean/06-geometricSide.md#frag-145e3151), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +101,7 @@ TODO(agent): one line saying what this block is.
   rw [_root_.funext h_class]
   exact hasSum_zero
 ```
-<sub>`frag:95ebc042` · L241–248 · uses [`FrameClass`](../OrbitalUnfolding.lean/03-FrameClass-and-1-more.md#frag-842f5688), [`classIntegral`](../OrbitalUnfolding.lean/05-signedClasses-and-3-more.md#frag-1b1ac133), [`exists_frameClass_eq_of_classIntegral_ne_zero`](../OrbitalUnfolding.lean/10-exists_frameClass_eq_of_classIntegral_ne_zero.md#frag-6ee4e207), [`orbitalIntegral_unfold`](../OrbitalUnfolding.lean/17-orbitalIntegral_unfold.md#frag-8f2c0ef8), [`orbitalIntegral_eq_zero`](04-orbitalIntegral_eq_zero.md#frag-4598a29e), [`hasSum_classIntegral`](../OrbitalUnfolding.lean/16-hasSum_classIntegral.md#frag-976088db)</sub>
+<sub>`frag:95ebc042` · L241–248 · uses [`FrameClass`](../OrbitalUnfolding.lean/03-FrameClass-and-1-more.md#frag-842f5688), [`classIntegral`](../OrbitalUnfolding.lean/05-signedClasses-and-3-more.md#frag-1b1ac133), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`exists_frameClass_eq_of_classIntegral_ne_zero`](../OrbitalUnfolding.lean/10-exists_frameClass_eq_of_classIntegral_ne_zero.md#frag-6ee4e207), [`orbitalIntegral_unfold`](../OrbitalUnfolding.lean/17-orbitalIntegral_unfold.md#frag-8f2c0ef8), [`orbitalIntegral_eq_zero`](04-orbitalIntegral_eq_zero.md#frag-4598a29e), [`hasSum_classIntegral`](../OrbitalUnfolding.lean/16-hasSum_classIntegral.md#frag-976088db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

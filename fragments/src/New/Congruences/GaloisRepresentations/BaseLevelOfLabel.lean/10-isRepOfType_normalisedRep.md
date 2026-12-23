@@ -59,6 +59,7 @@ content_hash: 88752d41525c
 - [`jumps`](../../../../Lib/GaloisRep/Main/Defs.lean/03-jumps.md#frag-8d232b8e) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`isRepOfType_of_hasProductLabel`](../AttachedRepresentations.lean/20-isRepOfType_of_hasProductLabel.md#frag-a69098b8) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`normalizingAvatar`](../SelmerHypotheses.lean/30-normalizingAvatar.md#frag-64b00f7f) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`IsRepOfType.twist_avatar`](../AttachedRepresentations.lean/19-IsRepOfType.twist_avatar.md#frag-1a0a9e38) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`charW`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-3aa37406) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
@@ -131,7 +132,7 @@ TODO(agent): one line saying what this block is.
 
 end
 ```
-<sub>`frag:d204b6d7` · L300–311 · uses [`IsRepOfType`](../SelmerHypotheses.lean/36-IsRepOfType.md#frag-5ba53108), [`jumps`](../../../../Lib/GaloisRep/Main/Defs.lean/03-jumps.md#frag-8d232b8e), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`detExp`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-e88664d9), [`scaledTypePoly`](../SelmerHypotheses.lean/32-normalisedRep-and-1-more.md#frag-52c2c0eb), [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a), [`isRepOfType_of_hasProductLabel`](../AttachedRepresentations.lean/20-isRepOfType_of_hasProductLabel.md#frag-a69098b8), [`normalisedJumps`](09-normalisedJumps.md#frag-acdd6228) +3 more</sub>
+<sub>`frag:d204b6d7` · L300–311 · uses [`IsRepOfType`](../SelmerHypotheses.lean/36-IsRepOfType.md#frag-5ba53108), [`jumps`](../../../../Lib/GaloisRep/Main/Defs.lean/03-jumps.md#frag-8d232b8e), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`detExp`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-e88664d9), [`scaledTypePoly`](../SelmerHypotheses.lean/32-normalisedRep-and-1-more.md#frag-52c2c0eb), [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a), [`isRepOfType_of_hasProductLabel`](../AttachedRepresentations.lean/20-isRepOfType_of_hasProductLabel.md#frag-a69098b8), [`normalisedJumps`](09-normalisedJumps.md#frag-acdd6228) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

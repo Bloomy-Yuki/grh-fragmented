@@ -37,9 +37,11 @@ content_hash: cf8c1ad712d2
 
 **Depends on:**
 - [`AreMatched`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/04-AreMatched.md#frag-4dfb19db) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
+- [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`mem_sameSectionPairs_iff`](../MatchingPartners.lean/13-mem_sameSectionPairs_iff.md#frag-d5691183) · `src/New/Determinant/Exchange/MatchingPartners.lean`
 - [`mem_sameSectionPairs`](../MatchingPartners.lean/26-mem_sameSectionPairs.md#frag-26551937) · `src/New/Determinant/Exchange/MatchingPartners.lean`
+- [`TameLocalChar`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/19-TameLocalChar.md#frag-1c59e55b) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`schwartzBruhat.isLocallyConstant_curry`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/15-schwartzBruhat.isLocallyConstant_curry.md#frag-68b3e92f) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 
 **Used by:**
@@ -64,7 +66,7 @@ lemma exists_pow_smul_add_eq (hΨ : IsLocallyConstant Ψ) (hΦΨ : AreMatched V.
     ∃ c : ℕ, ∀ t : Matrix n b F, IsIntMatrix O t →
       ∀ y : Matrix n b F, Ψ (V.ϖ ^ c • t + y) = Ψ y := by
 ```
-<sub>`frag:d07d806c` · L85–92 · uses [`AreMatched`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/04-AreMatched.md#frag-4dfb19db), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334)</sub>
+<sub>`frag:d07d806c` · L85–92 · uses [`AreMatched`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/04-AreMatched.md#frag-4dfb19db), [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +97,7 @@ TODO(agent): one line saying what this block is.
       isCompact_O.matrix (h_translate.isOpen_fiber Ψ) (by simp_intro _ _)
   exact h_maps.exists.imp fun c hc t ht ↦ congrFun (hc ht)
 ```
-<sub>`frag:d81dfbae` · L94–104 · uses [`mem_sameSectionPairs_iff`](../MatchingPartners.lean/13-mem_sameSectionPairs_iff.md#frag-d5691183), [`mem_sameSectionPairs`](../MatchingPartners.lean/26-mem_sameSectionPairs.md#frag-26551937), [`schwartzBruhat.isLocallyConstant_curry`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/15-schwartzBruhat.isLocallyConstant_curry.md#frag-68b3e92f)</sub>
+<sub>`frag:d81dfbae` · L94–104 · uses [`mem_sameSectionPairs_iff`](../MatchingPartners.lean/13-mem_sameSectionPairs_iff.md#frag-d5691183), [`mem_sameSectionPairs`](../MatchingPartners.lean/26-mem_sameSectionPairs.md#frag-26551937), [`TameLocalChar`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/19-TameLocalChar.md#frag-1c59e55b), [`schwartzBruhat.isLocallyConstant_curry`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/15-schwartzBruhat.isLocallyConstant_curry.md#frag-68b3e92f), [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

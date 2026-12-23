@@ -39,6 +39,7 @@ content_hash: f25a0a703d33
 **Depends on:**
 - [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`levelSpace`, `heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
@@ -49,6 +50,7 @@ content_hash: f25a0a703d33
 - [`isOpen_proIwahori`](../ParahoricStructure.lean/11-isOpen_proIwahori.md#frag-835c013c) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`heckeFun_eq_sum`](../../../Adelic/Hecke/Basic.lean/16-heckeFun_eq_sum.md#frag-9a838135) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`compactMean_eq_self`](../../../Adelic/Hecke/ClassSums.lean/37-compactMean_mem_levelSpace-and-1-more.md#frag-3c0d57f8) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`IsHeckeFunction.heckeFun_mem`](../../../Adelic/Hecke/Basic.lean/23-IsHeckeFunction.heckeFun_mem.md#frag-76d28c55) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`compactMean_apply`](../../../Adelic/Hecke/ClassSums.lean/34-map_compactMean-and-2-more.md#frag-1e12cb27) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
@@ -74,7 +76,7 @@ private lemma heckeFun_iwahoriDoubleCoset_eq_card_smul [IsSmoothRep ρ] {t : Fin
     heckeFun ρ proIwahori ((iwahoriDoubleCoset t).indicator 1) x =
       (Fintype.card C : ℂ) • compactMean ρ proIwahori (ρ (diagGL t) x) := by
 ```
-<sub>`frag:7f6f6834` · L91–99 · uses [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-47388c06), [`iwahoriDoubleCoset`](../ParahoricStructure.lean/31-smoothVectors-and-3-more.md#frag-9a95b5bd), [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274)</sub>
+<sub>`frag:7f6f6834` · L91–99 · uses [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-47388c06), [`iwahoriDoubleCoset`](../ParahoricStructure.lean/31-smoothVectors-and-3-more.md#frag-9a95b5bd) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +123,7 @@ TODO(agent): one line saying what this block is.
     _ = (Fintype.card C : ℂ) • compactMean ρ proIwahori (ρ (diagGL t) x) := by
         simp [Nat.cast_smul_eq_nsmul]
 ```
-<sub>`frag:a6fa66da` · L101–127 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`iwahoriDoubleCoset`](../ParahoricStructure.lean/31-smoothVectors-and-3-more.md#frag-9a95b5bd), [`IsHeckeFunction`](../../../Adelic/Hecke/Basic.lean/13-HasFiniteCosets-and-1-more.md#frag-a4b8d268), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`isHeckeFunction_doubleCoset`](../../../Adelic/Hecke/Basic.lean/15-isHeckeFunction_doubleCoset.md#frag-bd2a1df9), [`isOpen_proIwahori`](../ParahoricStructure.lean/11-isOpen_proIwahori.md#frag-835c013c), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`heckeFun`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-47388c06) +4 more</sub>
+<sub>`frag:a6fa66da` · L101–127 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`iwahoriDoubleCoset`](../ParahoricStructure.lean/31-smoothVectors-and-3-more.md#frag-9a95b5bd), [`IsHeckeFunction`](../../../Adelic/Hecke/Basic.lean/13-HasFiniteCosets-and-1-more.md#frag-a4b8d268), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`isHeckeFunction_doubleCoset`](../../../Adelic/Hecke/Basic.lean/15-isHeckeFunction_doubleCoset.md#frag-bd2a1df9), [`isOpen_proIwahori`](../ParahoricStructure.lean/11-isOpen_proIwahori.md#frag-835c013c), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

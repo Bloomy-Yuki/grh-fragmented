@@ -38,6 +38,7 @@ content_hash: a499f6fdf2f1
 
 **Depends on:**
 - [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Hom`, `kisinLocAinf`, `Hom.wittMap`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-4805e9ab) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Hom.wittMap_mem_kisinAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/17-Hom.wittMap_mem_kisinAinf.md#frag-d0c5b5a9) · `src/Lib/PadicHodge/Kisin/Modules.lean`
@@ -63,7 +64,7 @@ lemma Hom.wittMap_mem_kisinLocAinf {L' : JumpLattice O} {x : L.Ambient} (F : L.H
   let ⟨s, hs, hsx⟩ := hx
   ⟨s, hs, by simpa using F.wittMap_mem_kisinAinf hsx⟩
 ```
-<sub>`frag:8c487916` · L421–427 · uses [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`Hom`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-4805e9ab), [`kisinLocAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-fbaed7a1), [`Hom.wittMap`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-3dd3297f), [`Hom.wittMap_mem_kisinAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/17-Hom.wittMap_mem_kisinAinf.md#frag-d0c5b5a9)</sub>
+<sub>`frag:8c487916` · L421–427 · uses [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`Hom`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-4805e9ab), [`kisinLocAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-fbaed7a1), [`Hom.wittMap`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-3dd3297f), [`Hom.wittMap_mem_kisinAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/17-Hom.wittMap_mem_kisinAinf.md#frag-d0c5b5a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -45,6 +45,7 @@ content_hash: b1390dd005b9
 
 **Used by:**
 - [`exists_isHodgeFrame`](../../Crystalline/HodgeTateJumps.lean/09-exists_isHodgeFrame.md#frag-5bcd8a08) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`phiInvToBdR_frobE_zpow_mem_hodgeFil`](../../Kisin/KummerChartDeRham.lean/17-phiInvToBdR_frobE_zpow_mem_hodgeFil.md#frag-ce80b6b3) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`prime_tPeriod`](../../TateSen.lean/10-prime_tPeriod.md#frag-3013d8ae) · `src/Lib/PadicHodge/TateSen.lean`
 - [`algebraMap_mem_hodgeFil_iff_xi_pow_dvd`](../../TateSen.lean/13-algebraMap_mem_hodgeFil_iff_xi_pow_dvd.md#frag-8814520b) · `src/Lib/PadicHodge/TateSen.lean`
 <!-- /frag:links -->

@@ -38,8 +38,8 @@ content_hash: b2f643c13019
 
 **Depends on:**
 - [`rankInner`](25-blockAverage-and-7-more.md#frag-ee12d5ec)
+- [`Hall`, `simClassOf`](02-SimClass-and-2-more.md#frag-875e0b31)
 - [`classInner`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-87677f1e) · `src/Lib/General/Groups/CharacterTheory.lean`
-- [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc)
 - [`finMean_equiv`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-5b0faccb) · `src/Lib/General/Groups/CharacterTheory.lean`
 
 **Used by:**
@@ -69,7 +69,7 @@ lemma rankInner_eq_classInner_simClassOf :
   congr!
   all_goals exact (Quot.sound ⟨_, rfl⟩).symm
 ```
-<sub>`frag:7617a2d2` · L857–865 · uses [`rankInner`](25-blockAverage-and-7-more.md#frag-ee12d5ec), [`classInner`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-87677f1e), [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc), [`finMean_equiv`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-5b0faccb)</sub>
+<sub>`frag:7617a2d2` · L857–865 · uses [`rankInner`](25-blockAverage-and-7-more.md#frag-ee12d5ec), [`Hall`](02-SimClass-and-2-more.md#frag-875e0b31), [`classInner`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-87677f1e), [`simClassOf`](02-SimClass-and-2-more.md#frag-233d4ecc), [`finMean_equiv`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-5b0faccb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -43,7 +43,11 @@ content_hash: 3a4f3b7220e4
 - [`IsTameAtLevel.exists_algHom_semiconj_quotientNatMap`](20-IsTameAtLevel.exists_algHom_semiconj_quotientNatMap.md#frag-245f4557)
 - [`quotientNatMap_mk`](16-quotientNatMap_mk.md#frag-68c79c16)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_local_norm_eq`](../../BaseChange/IwahoriEigenforms.lean/14-exists_local_norm_eq.md#frag-2f865d60) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`exists_fixed_isUnit_pow_mul_one_add_mul_eq_pow`](../UnitaryGroups.lean/09-exists_fixed_isUnit_pow_mul_one_add_mul_eq_pow.md#frag-2a548d21) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
+- [`exists_isTwistedRoot_of_charpoly_eq`](../UnitaryGroups.lean/11-exists_isTwistedRoot_of_charpoly_eq.md#frag-188ef24c) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
+- [`exists_isRootChoice`](../../../LocalGL/Shintani/CosetRootChoice.lean/07-exists_isRootChoice.md#frag-c8b8fad7) · `src/Lib/LocalGL/Shintani/CosetRootChoice.lean`
 <!-- /frag:links -->
 
 <a id="frag-96063062"></a>

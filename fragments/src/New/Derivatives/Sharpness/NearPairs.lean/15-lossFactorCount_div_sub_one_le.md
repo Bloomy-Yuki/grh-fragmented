@@ -37,6 +37,7 @@ content_hash: 70ed6814963b
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`lossFactorCount`, `lossProduct`](11-lossFactorCount-and-1-more.md#frag-32ebcbde)
 - [`div_sub_one_le_padicValNat_factorial`](10-padicValNat_mono_of_dvd-and-2-more.md#frag-fba27d2d)
 - [`padicValNat_factorial_lossFactorCount_le`](12-lossProduct_ne_zero-and-3-more.md#frag-7e7f73a5)
@@ -60,7 +61,7 @@ lemma lossFactorCount_div_sub_one_le (D : Data P) {p : ℕ} [Fact p.Prime] (l : 
     (D.lossFactorCount / p - 1 : ℝ) ≤ padicValNat p (D.lossProduct l) := by
   grw [div_sub_one_le_padicValNat_factorial, D.padicValNat_factorial_lossFactorCount_le l]
 ```
-<sub>`frag:1ecc0357` · L331–335 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`lossFactorCount`](11-lossFactorCount-and-1-more.md#frag-32ebcbde), [`lossProduct`](11-lossFactorCount-and-1-more.md#frag-f6ab38e8), [`div_sub_one_le_padicValNat_factorial`](10-padicValNat_mono_of_dvd-and-2-more.md#frag-fba27d2d), [`padicValNat_factorial_lossFactorCount_le`](12-lossProduct_ne_zero-and-3-more.md#frag-7e7f73a5)</sub>
+<sub>`frag:1ecc0357` · L331–335 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`lossFactorCount`](11-lossFactorCount-and-1-more.md#frag-32ebcbde), [`lossProduct`](11-lossFactorCount-and-1-more.md#frag-f6ab38e8), [`div_sub_one_le_padicValNat_factorial`](10-padicValNat_mono_of_dvd-and-2-more.md#frag-fba27d2d), [`padicValNat_factorial_lossFactorCount_le`](12-lossProduct_ne_zero-and-3-more.md#frag-7e7f73a5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

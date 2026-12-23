@@ -42,11 +42,13 @@ content_hash: 156b98f75639
 - [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`saturatingElem`](32-saturatingElem.md#frag-6c2104cf)
 - [`evalAt_apply`](../../../Adelic/Adeles/Basic.lean/09-evalAt_apply.md#frag-97aeba03) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`IsSaturating.v_det_eq`](25-IsSaturating.v_det_eq.md#frag-03fa555f)
 
 **Used by:**
+- [`IsSaturating.glMultiplier_eq`](37-IsSaturating.glMultiplier_eq-and-3-more.md#frag-4ef64422)
+- [`glMultiplier_mul_of_map_evalAt_eq_one`](44-glMultiplier_mul_of_map_evalAt_eq_one.md#frag-db68d88c)
 - [`glMultiplier_eq_pow_of_local`](48-glMultiplier_eq_pow_of_local.md#frag-3e5c3150)
 - [`Parameters.norm_finMultiplier_eq_one`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/21-Parameters.norm_finMultiplier_eq_one.md#frag-4c240180) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
-- [`glMultiplier_mul_of_map_evalAt_eq_one`](44-glMultiplier_mul_of_map_evalAt_eq_one.md#frag-db68d88c)
 <!-- /frag:links -->
 
 <a id="frag-1f4d6ec3"></a>
@@ -67,7 +69,7 @@ lemma IsSaturating.v_det_saturatingElem {b : GL ι (𝔸f E)} {w : FinPlace E} {
   simpa [← evalAt_apply, RingHom.map_det] using
     ((saturatingElem b).property.map_evalAt w).v_det_eq h
 ```
-<sub>`frag:1f4d6ec3` · L711–718 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`IsSaturating`](23-IsSaturating.md#frag-782e735a), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`saturatingElem`](32-saturatingElem.md#frag-6c2104cf), [`evalAt_apply`](../../../Adelic/Adeles/Basic.lean/09-evalAt_apply.md#frag-97aeba03)</sub>
+<sub>`frag:1f4d6ec3` · L711–718 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`IsSaturating`](23-IsSaturating.md#frag-782e735a), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`saturatingElem`](32-saturatingElem.md#frag-6c2104cf), [`evalAt_apply`](../../../Adelic/Adeles/Basic.lean/09-evalAt_apply.md#frag-97aeba03) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +97,7 @@ lemma v_det_saturatingElem_eq_one (hb : b.map (evalAt w) = 1) :
 
 end
 ```
-<sub>`frag:ee34b247` · L721–728 · uses [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`saturatingElem`](32-saturatingElem.md#frag-6c2104cf), [`IsSaturating`](23-IsSaturating.md#frag-782e735a), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8)</sub>
+<sub>`frag:ee34b247` · L721–728 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`saturatingElem`](32-saturatingElem.md#frag-6c2104cf), [`IsSaturating`](23-IsSaturating.md#frag-782e735a), [`LocInt`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`IsSaturating.v_det_saturatingElem`](#frag-1f4d6ec3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

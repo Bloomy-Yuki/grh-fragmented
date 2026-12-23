@@ -37,6 +37,8 @@ content_hash: 6d4f1b1c03e4
 
 **Depends on:**
 - [`Φ`, `k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`n`, `halfGap`, `t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`sortedParamY`](22-sortedParamY.md#frag-798b2bb7)
 - [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -69,7 +71,7 @@ lemma sum_sortedParamY (j : ℕ) (τ : D.Φ) :
       -2 * ∑ i ∈ range j, (D.liftWeight (i + 1) τ - D.halfGap : ℤ) -
         2 * D.t * ∑ i ∈ range j, (D.liftWeight (i + 1) τ : ℤ) := by
 ```
-<sub>`frag:801d7d32` · L656–663 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`sortedParamY`](22-sortedParamY.md#frag-798b2bb7), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc)</sub>
+<sub>`frag:801d7d32` · L656–663 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`sortedParamY`](22-sortedParamY.md#frag-798b2bb7), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +111,7 @@ TODO(agent): one line saying what this block is.
       h_block, sum_range_succ, sum_range_succ]
     ring
 ```
-<sub>`frag:7e8c302b` · L665–684 · uses [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`sortedParamY`](22-sortedParamY.md#frag-798b2bb7), [`twiceBlockEntry`](04-lastEntry-and-3-more.md#frag-5bd39699), [`two_mul_targetParameter_of_lt`](21-two_mul_targetParameter_of_lt-and-1-more.md#frag-ba8a3873), [`n_zero`](06-n_zero-and-7-more.md#frag-fae61712), [`sum_twiceBlockEntry`](05-sum_twiceBlockEntry.md#frag-fc4f094c), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) +6 more</sub>
+<sub>`frag:7e8c302b` · L665–684 · uses [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`sortedParamY`](22-sortedParamY.md#frag-798b2bb7), [`twiceBlockEntry`](04-lastEntry-and-3-more.md#frag-5bd39699), [`two_mul_targetParameter_of_lt`](21-two_mul_targetParameter_of_lt-and-1-more.md#frag-ba8a3873), [`n_zero`](06-n_zero-and-7-more.md#frag-fae61712), [`sum_twiceBlockEntry`](05-sum_twiceBlockEntry.md#frag-fc4f094c) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

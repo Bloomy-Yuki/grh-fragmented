@@ -46,6 +46,9 @@ content_hash: 7b3c3e9e91cc
 
 **Used by:**
 - [commands](../GluedForms.lean/01-imports.md#frag-27710c65) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`idem_mul_mem_of_inv_mul_mem`](../GluedForms.lean/05-idem_mul_mem_of_inv_mul_mem.md#frag-1a97a6fa) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`liftFn_datum_point_inv_mul`](../GluedForms.lean/06-liftFn_datum_point_inv_mul.md#frag-ed67dc14) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`normalizedDescent_classForm_mul`](../GluedForms.lean/07-normalizedDescent_classForm_mul.md#frag-81c621e5) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`norm_schur_inv_cols_le_weylGauge`](../GluedForms.lean/13-norm_schur_inv_cols_le_weylGauge.md#frag-1d198d9d) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`weylGauge_cartanProduct_le`](../GluedForms.lean/14-weylGauge_cartanProduct_le.md#frag-6ef99819) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
 - [`DividedLattice.reducedInverse`, `DividedLattice.weilScalar`](17-DividedLattice.reducedInverse-and-1-more.md#frag-85d55352)

@@ -38,6 +38,7 @@ content_hash: 36d5b3d1204e
 **Depends on:**
 - [`IsRealFiltration`](../RootLemma.lean/03-IsRealFiltration-and-1-more.md#frag-2fd6c7cd) · `src/New/UpperBound/ElementaryDivisors/RootLemma.lean`
 - [`parityCofactor`](02-frobGenericMatrix-and-9-more.md#frag-3f4918f6)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`_root_.New.adjugate_transpose_mem`](11-_root_.New.adjugate_transpose_mem.md#frag-85c66896)
 
 **Used by:**
@@ -68,7 +69,7 @@ lemma parityCofactor_mem (G : ℝ → AddSubgroup R) [IsRealFiltration G]
     exact antitone (by nlinarith) (hM b c)
   · simpa only [neg_one_mul] using adjugate_transpose_mem G hv hx_sum hM b c
 ```
-<sub>`frag:a0699aa7` · L357–370 · uses [`IsRealFiltration`](../RootLemma.lean/03-IsRealFiltration-and-1-more.md#frag-2fd6c7cd), [`parityCofactor`](02-frobGenericMatrix-and-9-more.md#frag-3f4918f6), [`_root_.New.adjugate_transpose_mem`](11-_root_.New.adjugate_transpose_mem.md#frag-85c66896)</sub>
+<sub>`frag:a0699aa7` · L357–370 · uses [`IsRealFiltration`](../RootLemma.lean/03-IsRealFiltration-and-1-more.md#frag-2fd6c7cd), [`parityCofactor`](02-frobGenericMatrix-and-9-more.md#frag-3f4918f6), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`_root_.New.adjugate_transpose_mem`](11-_root_.New.adjugate_transpose_mem.md#frag-85c66896)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

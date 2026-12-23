@@ -39,6 +39,7 @@ content_hash: c66ad5eb3ac7
 **Depends on:**
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`specializeShallow`](10-specializeShallow.md#frag-d15e0c33)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`polyOfCoeffs`, `exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-9b3d2a8e) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`specializeShallow_injective`](11-specializeShallow_injective.md#frag-1d7811e3)
 
@@ -65,7 +66,7 @@ theorem specializeShallow_polyOfCoeffs_ne_zero {L : Type} [CommRing L] {n : ℕ}
   rw [map_ne_zero_iff _ (T.specializeShallow_injective r hx), MvPolynomial.ne_zero_iff]
   exact ⟨exponentOf β, h_coeff.trans_ne hβ⟩
 ```
-<sub>`frag:1b3ef128` · L193–201 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`specializeShallow`](10-specializeShallow.md#frag-d15e0c33), [`polyOfCoeffs`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-9b3d2a8e), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0), [`specializeShallow_injective`](11-specializeShallow_injective.md#frag-1d7811e3)</sub>
+<sub>`frag:1b3ef128` · L193–201 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`specializeShallow`](10-specializeShallow.md#frag-d15e0c33), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`polyOfCoeffs`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-9b3d2a8e), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0), [`specializeShallow_injective`](11-specializeShallow_injective.md#frag-1d7811e3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

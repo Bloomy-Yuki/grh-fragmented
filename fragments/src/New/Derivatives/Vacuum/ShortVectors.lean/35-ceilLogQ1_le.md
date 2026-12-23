@@ -37,6 +37,7 @@ content_hash: 40c650d9f6b7
 
 **Depends on:**
 - [`ceilLogQ₁`](14-ceilLogQ1-and-2-more.md#frag-b65b8a43)
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
@@ -56,7 +57,7 @@ TODO(agent): one line saying what this block is.
 modulus of the parameters and `q₁ = q₀ * 3 ^ (log₃ s + 5) * 2 ^ s`. -/
 lemma ceilLogQ₁_le : P.ceilLogQ₁ s ≤ P.q₀ + 3 * s + 10 := by
 ```
-<sub>`frag:916a544f` · L736–738 · uses [`ceilLogQ₁`](14-ceilLogQ1-and-2-more.md#frag-b65b8a43)</sub>
+<sub>`frag:916a544f` · L736–738 · uses [`ceilLogQ₁`](14-ceilLogQ1-and-2-more.md#frag-b65b8a43), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +89,7 @@ TODO(agent): one line saying what this block is.
 
 end Parameters
 ```
-<sub>`frag:4f721c17` · L740–751 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076)</sub>
+<sub>`frag:4f721c17` · L740–751 · uses [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

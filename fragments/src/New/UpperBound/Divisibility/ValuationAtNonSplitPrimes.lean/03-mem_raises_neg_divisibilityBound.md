@@ -38,6 +38,7 @@ content_hash: 18daa0bb8fa2
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d) · `src/New/UpperBound/Objects/Columns.lean`
@@ -54,6 +55,8 @@ content_hash: 18daa0bb8fa2
 - [`card_X`](../../Objects/Columns.lean/35-card_X-and-2-more.md#frag-d0312750) · `src/New/UpperBound/Objects/Columns.lean`
 - [`mem_raises_predictedDivisibility`](../../Kernels/ThetaLiftGauge.lean/12-mem_raises_predictedDivisibility.md#frag-b134312c) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`norm_star_piMBar_le_one`](../ChainValuation.lean/10-norm_star_piMBar_le_one.md#frag-c18fdd53) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`New.Kernel.raises`](../../Kernels/ThetaLiftGauge.lean/03-New.Kernel.raises.md#frag-c1093caf) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 
 **Used by:**
 - [`IsWeakChainDatum.gaugeLe_restrictedChain_collisionSum`](../LocalDivisibility.lean/06-IsWeakChainDatum.gaugeLe_restrictedChain_collisionSum.md#frag-00232a70) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
@@ -82,7 +85,7 @@ lemma mem_raises_neg_divisibilityBound (D : Data P) (hp_nonsplit : chiK P.d p �
   simp_rw [h_exponent, ← card_X]
   exact mem_raises_predictedDivisibility hp_nonsplit norm_star_piMBar_le_one hφ
 ```
-<sub>`frag:34ad32ba` · L66–78 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`standardData`](../../../Derivatives/Vacuum/IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-94ce4047), [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f), [`divisibilityBound`](../JetExponent.lean/02-lowColumns-and-3-more.md#frag-d7a13817), [`predictedDivisibility`](../../../Derivatives/Divisibility/Count.lean/21-predictedDivisibility.md#frag-ad04f1be) +9 more</sub>
+<sub>`frag:34ad32ba` · L66–78 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`homX`](../../Objects/Columns.lean/44-homX.md#frag-61c1e79d), [`standardData`](../../../Derivatives/Vacuum/IntegralVacuum.lean/18-intVacuum-and-2-more.md#frag-94ce4047), [`liftKernel`](../../Objects/Columns.lean/45-liftKernel.md#frag-b607e60f), [`divisibilityBound`](../JetExponent.lean/02-lowColumns-and-3-more.md#frag-d7a13817) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

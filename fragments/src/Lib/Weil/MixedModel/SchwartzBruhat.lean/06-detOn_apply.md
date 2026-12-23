@@ -37,6 +37,8 @@ content_hash: 8b8aae03a37a
 
 **Depends on:**
 - [`detOn`](04-detOn-and-1-more.md#frag-abe72652)
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`evalAt_apply`](../../../Adelic/Adeles/Basic.lean/09-evalAt_apply.md#frag-97aeba03) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`cutGL`](../../../General/LinearAlgebra/IntegralLattices.lean/08-cutGL.md#frag-ed70c3ae) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
@@ -67,7 +69,7 @@ lemma detOn_apply (w : IsDedekindDomain.HeightOneSpectrum (𝓞 E)) :
   · simp [hw, evalAt_apply, Gf.atPlace]
   · simp [hw, evalAt_apply]
 ```
-<sub>`frag:184c09eb` · L107–118 · uses [`detOn`](04-detOn-and-1-more.md#frag-abe72652), [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`evalAt_apply`](../../../Adelic/Adeles/Basic.lean/09-evalAt_apply.md#frag-97aeba03), [`cutGL`](../../../General/LinearAlgebra/IntegralLattices.lean/08-cutGL.md#frag-ed70c3ae)</sub>
+<sub>`frag:184c09eb` · L107–118 · uses [`detOn`](04-detOn-and-1-more.md#frag-abe72652), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66), [`evalAt_apply`](../../../Adelic/Adeles/Basic.lean/09-evalAt_apply.md#frag-97aeba03), [`cutGL`](../../../General/LinearAlgebra/IntegralLattices.lean/08-cutGL.md#frag-ed70c3ae)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

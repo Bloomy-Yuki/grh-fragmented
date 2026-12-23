@@ -41,7 +41,8 @@ content_hash: 5f08db6dda70
 - [`CharacterRows`](../RibetMatrices.lean/44-CharacterRows.md#frag-913687e8) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
 - [`polyChar`](../RibetMatrices.lean/05-polyChar.md#frag-d46b4779) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_isCommonRibetElement_addVal_le`](18-exists_isCommonRibetElement_addVal_le.md#frag-a9a0e690)
 <!-- /frag:links -->
 
 <a id="frag-8c347788"></a>

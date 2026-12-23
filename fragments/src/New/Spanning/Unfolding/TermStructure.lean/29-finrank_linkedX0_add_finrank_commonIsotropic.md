@@ -38,6 +38,8 @@ content_hash: 1462e95b4cc5
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`linkedX₀`, `framePerp`, `framePerpToX₀`](03-frameSum-and-4-more.md#frag-a20f76b9)
 - [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b) · `src/New/Spanning/Unfolding/Link.lean`
 - [`range_framePerpToX₀`](13-range_framePerpToX0.md#frag-05e06507)
@@ -64,7 +66,7 @@ lemma finrank_linkedX₀_add_finrank_commonIsotropic (γ : S.G E) :
   rw [← (framePerpToX₀ γ).finrank_range_add_finrank_ker, range_framePerpToX₀, ker_framePerpToX₀,
     (Submodule.submoduleOfEquivOfLe (commonIsotropic_le_framePerp γ)).finrank_eq]
 ```
-<sub>`frag:df005541` · L504–509 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`linkedX₀`](03-frameSum-and-4-more.md#frag-a20f76b9), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`framePerp`](03-frameSum-and-4-more.md#frag-724c3302), [`framePerpToX₀`](03-frameSum-and-4-more.md#frag-7cffd27f), [`range_framePerpToX₀`](13-range_framePerpToX0.md#frag-05e06507), [`ker_framePerpToX₀`](16-ker_framePerpToX0.md#frag-0ad083af), [`commonIsotropic_le_framePerp`](15-commonIsotropic_le_framePerp.md#frag-5a2aa250)</sub>
+<sub>`frag:df005541` · L504–509 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`linkedX₀`](03-frameSum-and-4-more.md#frag-a20f76b9), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`framePerp`](03-frameSum-and-4-more.md#frag-724c3302), [`framePerpToX₀`](03-frameSum-and-4-more.md#frag-7cffd27f), [`range_framePerpToX₀`](13-range_framePerpToX0.md#frag-05e06507) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

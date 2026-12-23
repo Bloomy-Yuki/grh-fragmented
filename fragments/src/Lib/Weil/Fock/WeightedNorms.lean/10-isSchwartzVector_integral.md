@@ -36,6 +36,7 @@ content_hash: 310d5821c82b
 **Source:** [`src/Lib/Weil/Fock/WeightedNorms.lean` L205–213](../../../../../../src/Lib/Weil/Fock/WeightedNorms.lean#L205-L213) · **File overview:** [WeightedNorms.lean](README.md)
 
 **Depends on:**
+- [`fockSpace`](../Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f) · `src/Lib/Weil/Fock/Basic.lean`
 - [`fockMoment`](02-fockMoment.md#frag-6dab8915)
 - [`_root_.New.Exchange.IsSchwartzVector`](05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d)
 - [`fockMoment_zero`](03-integrable_fockVector-and-4-more.md#frag-9572b37a)
@@ -66,7 +67,7 @@ lemma isSchwartzVector_integral (hF_meas : AEStronglyMeasurable F ν)
     ⟨hF_meas, hasFiniteIntegral_iff_enorm.mpr (by simpa [fockMoment_zero] using (h_fin 0).lt_top)⟩
   exact ⟨h_int, fun N ↦ ne_top_of_le_ne_top (h_fin N) (fockMoment_integral_le N)⟩
 ```
-<sub>`frag:d51a5964` · L205–213 · uses [`fockMoment`](02-fockMoment.md#frag-6dab8915), [`_root_.New.Exchange.IsSchwartzVector`](05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`fockMoment_zero`](03-integrable_fockVector-and-4-more.md#frag-9572b37a), [`fockMoment_integral_le`](09-fockMoment_integral_le.md#frag-283cea84)</sub>
+<sub>`frag:d51a5964` · L205–213 · uses [`fockSpace`](../Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`fockMoment`](02-fockMoment.md#frag-6dab8915), [`_root_.New.Exchange.IsSchwartzVector`](05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`fockMoment_zero`](03-integrable_fockVector-and-4-more.md#frag-9572b37a), [`fockMoment_integral_le`](09-fockMoment_integral_le.md#frag-283cea84)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

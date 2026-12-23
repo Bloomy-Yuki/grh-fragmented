@@ -45,6 +45,7 @@ content_hash: d2e287d657ae
 - [`intVectors`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ψf`](../../../Adelic/Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
+- [`traceOne`](../WeilData.lean/04-scaleIdele-and-1-more.md#frag-27d076a0) · `src/Lib/Weil/Construction/WeilData.lean`
 
 **Used by:**
 - [`exists_rho_finVec_vacElem_eq_sum_modDatum`](../../../General/Algebra/LevelModulus.lean/14-exists_rho_finVec_vacElem_eq_sum_modDatum.md#frag-8c6cf82f) · `src/Lib/General/Algebra/LevelModulus.lean`
@@ -318,7 +319,7 @@ variable {E ι}
 /-- The integer c₀ of the Weil data (c₀ + c̄₀ = 1), viewed as a finite adele of E. -/
 def traceOneAdele : 𝔸f E := (WeilData.traceOne : E)
 ```
-<sub>`frag:6b0c5390` · L158–161 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
+<sub>`frag:6b0c5390` · L158–161 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`traceOne`](../WeilData.lean/04-scaleIdele-and-1-more.md#frag-27d076a0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

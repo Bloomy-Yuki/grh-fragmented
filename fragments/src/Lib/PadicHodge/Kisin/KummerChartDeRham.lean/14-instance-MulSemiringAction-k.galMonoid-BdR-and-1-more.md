@@ -37,6 +37,8 @@ content_hash: 1f2447591166
 
 **Depends on:**
 - [`galMonoid`](02-galMonoid-and-1-more.md#frag-5e6724ad)
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`FrobGroup.snd`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-354fa0c4) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -60,7 +62,7 @@ variable (g : k.galMonoid)
 /-- The Galois monoid acts on B_dR through the Galois group G_p. -/
 instance : MulSemiringAction k.galMonoid BdR := .compHom _ ((toGp.comp snd).domRestrict _)
 ```
-<sub>`frag:7cc3633b` · L298–303 · uses [`galMonoid`](02-galMonoid-and-1-more.md#frag-5e6724ad), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`FrobGroup.snd`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-354fa0c4)</sub>
+<sub>`frag:7cc3633b` · L298–303 · uses [`galMonoid`](02-galMonoid-and-1-more.md#frag-5e6724ad), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`FrobGroup.snd`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-354fa0c4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -82,7 +84,7 @@ TODO(agent): one line saying what this block is.
 /-- The action of the Galois monoid on B_dR is compatible with its action on A_inf. -/
 instance : SMulDistribClass k.galMonoid Ainf BdR := ⟨fun ⟨_, γ, rfl⟩ ↦ smul_distrib_smul (toGp γ)⟩
 ```
-<sub>`frag:43e1ddb5` · L306–307 · uses [`galMonoid`](02-galMonoid-and-1-more.md#frag-5e6724ad), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93)</sub>
+<sub>`frag:43e1ddb5` · L306–307 · uses [`galMonoid`](02-galMonoid-and-1-more.md#frag-5e6724ad), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

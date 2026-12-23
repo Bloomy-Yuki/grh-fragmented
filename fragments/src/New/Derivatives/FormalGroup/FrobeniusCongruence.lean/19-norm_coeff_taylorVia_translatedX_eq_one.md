@@ -40,6 +40,7 @@ content_hash: 2e0f28c75e3d
 - [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`translatedX`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`ne_two_of_chiK_ne_one`, `lt_primeNorm_of_chiK_eq_neg_one`](02-ne_two_of_chiK_ne_one-and-2-more.md#frag-ca6a1f2d)
 - [`norm_coeff_le_one_of_lt`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/11-norm_coeff_le_one_of_lt.md#frag-1534faaf) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
 - [`taylorVia_translatedX_mem_integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/18-taylorVia_translatedX_mem_integralSeriesRing.md#frag-3e94fcb6) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
@@ -65,7 +66,7 @@ TODO(agent): one line saying what this block is.
 lemma norm_coeff_taylorVia_translatedX_eq_one (hp : chiK d p = -1) :
     ‖coeff (p - 1) (taylorVia ιₚ C.translatedX)‖ = 1 := by
 ```
-<sub>`frag:2b2ac034` · L447–451 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad)</sub>
+<sub>`frag:2b2ac034` · L447–451 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +100,7 @@ end New.CMLattice
 
 end SupersingularCoeff
 ```
-<sub>`frag:d2e00d0d` · L453–466 · uses [`ne_two_of_chiK_ne_one`](02-ne_two_of_chiK_ne_one-and-2-more.md#frag-ca6a1f2d), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`norm_coeff_le_one_of_lt`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/11-norm_coeff_le_one_of_lt.md#frag-1534faaf), [`taylorVia_translatedX_mem_integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/18-taylorVia_translatedX_mem_integralSeriesRing.md#frag-3e94fcb6), [`lt_primeNorm_of_chiK_eq_neg_one`](02-ne_two_of_chiK_ne_one-and-2-more.md#frag-b79ebdc4), [`norm_coeff_pow_taylorVia_translatedX_lt_one`](18-norm_coeff_pow_taylorVia_translatedX_lt_one.md#frag-d77427ff) +1 more</sub>
+<sub>`frag:d2e00d0d` · L453–466 · uses [`ne_two_of_chiK_ne_one`](02-ne_two_of_chiK_ne_one-and-2-more.md#frag-ca6a1f2d), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`taylorVia`](../../../../Lib/CM/Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedX`](../../../../Lib/CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`norm_coeff_le_one_of_lt`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/11-norm_coeff_le_one_of_lt.md#frag-1534faaf), [`taylorVia_translatedX_mem_integralSeriesRing`](../../../../Lib/CM/FormalGroup/IntegralParameter.lean/18-taylorVia_translatedX_mem_integralSeriesRing.md#frag-3e94fcb6), [`lt_primeNorm_of_chiK_eq_neg_one`](02-ne_two_of_chiK_ne_one-and-2-more.md#frag-b79ebdc4) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

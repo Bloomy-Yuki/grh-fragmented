@@ -38,7 +38,9 @@ content_hash: 00f99fbbddb7
 
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`tailScale`, `identitySecondMoment`, `mainSecondMoment`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`cellRankSecondMoment`](../OrbitSize.lean/02-cellRankSecondMoment-and-1-more.md#frag-5d6269f1) · `src/New/Spanning/RemainingTerms/OrbitSize.lean`
 - [`two_le_tailScale`, `identitySecondMoment_nonneg`, `tailScale_pow_mul_identitySecondMoment_le`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-ff596025) · `src/New/Spanning/Unfolding/Terms.lean`
 
@@ -65,7 +67,7 @@ lemma div_tailScale_pow_mul_identitySecondMoment_le_cellRankSecondMoment (hj : j
     S.tailScale ^ 8 / (S.tailScale ^ 32) ^ min 𝔰.ϱ j * S.identitySecondMoment ≤
       S.cellRankSecondMoment j := by
 ```
-<sub>`frag:deaa5ef4` · L966–974 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e), [`identitySecondMoment`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-bad32240), [`cellRankSecondMoment`](../OrbitSize.lean/02-cellRankSecondMoment-and-1-more.md#frag-5d6269f1)</sub>
+<sub>`frag:deaa5ef4` · L966–974 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`identitySecondMoment`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-bad32240), [`cellRankSecondMoment`](../OrbitSize.lean/02-cellRankSecondMoment-and-1-more.md#frag-5d6269f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +108,7 @@ TODO(agent): one line saying what this block is.
           gcongr
           lia
 ```
-<sub>`frag:4141707c` · L976–996 · uses [`tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e), [`two_le_tailScale`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-ff596025), [`identitySecondMoment`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-bad32240), [`identitySecondMoment_nonneg`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dff6883d), [`cellRankSecondMoment`](../OrbitSize.lean/02-cellRankSecondMoment-and-1-more.md#frag-5d6269f1), [`mainSecondMoment`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55), [`tailScale_pow_mul_identitySecondMoment_le`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-e2d4dff5)</sub>
+<sub>`frag:4141707c` · L976–996 · uses [`tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`two_le_tailScale`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-ff596025), [`identitySecondMoment`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-bad32240), [`identitySecondMoment_nonneg`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dff6883d), [`cellRankSecondMoment`](../OrbitSize.lean/02-cellRankSecondMoment-and-1-more.md#frag-5d6269f1), [`mainSecondMoment`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: b2c0d1f45767
 **Depends on:**
 - [`HasLeftInv`, `IsPrimitiveMatrix`](../../../Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-cc00981d) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`preimageLattice`, `colLattice`](../../LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-c1c9903e) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
+- [`IsAdelic`](../../LinearAlgebra/IntegralLattices.lean/25-IsAdelic.md#frag-70545a74) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`colLattice_le`](../../LinearAlgebra/IntegralLattices.lean/37-colLattice_le.md#frag-a9b72644) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`intVectors`](../../LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
@@ -90,7 +91,7 @@ TODO(agent): one line saying what this block is.
   have h_inv : a.val * (l * m) = 1 := mul_eq_one_comm.1 (by rw [Matrix.mul_assoc, hl])
   exact ⟨l *ᵥ m *ᵥ v, hl_int.mulVec hv, by simp [h_inv]⟩
 ```
-<sub>`frag:e214c98f` · L183–189 · uses [`colLattice_le`](../../LinearAlgebra/IntegralLattices.lean/37-colLattice_le.md#frag-a9b72644), [`intVectors`](../../LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90)</sub>
+<sub>`frag:e214c98f` · L183–189 · uses [`IsAdelic`](../../LinearAlgebra/IntegralLattices.lean/25-IsAdelic.md#frag-70545a74), [`colLattice_le`](../../LinearAlgebra/IntegralLattices.lean/37-colLattice_le.md#frag-a9b72644), [`intVectors`](../../LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

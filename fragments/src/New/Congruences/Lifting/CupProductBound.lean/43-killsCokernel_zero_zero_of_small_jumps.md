@@ -38,7 +38,10 @@ content_hash: 0199d74bef58
 
 **Depends on:**
 - [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf)
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`KillsCokernel`](22-constantAt-and-2-more.md#frag-1312b14b)
 - [`exists_z_pow_mem_liftIdeal`](42-exists_z_pow_mem_liftIdeal.md#frag-d764aa0b)
 - [`killsCokernel_of_p_pow_mem_liftIdeal`](26-killsCokernel_of_p_pow_mem_liftIdeal.md#frag-124e29a0)
@@ -72,7 +75,7 @@ lemma killsCokernel_zero_zero_of_small_jumps {S : PairingSide O} {ω : ℕ}
   -- Nakayama's lemma drops the modulus `p`.
   exact killsCokernel_of_p_pow_mem_liftIdeal (by simpa using h_mem i)
 ```
-<sub>`frag:82193ac1` · L1200–1214 · uses [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KillsCokernel`](22-constantAt-and-2-more.md#frag-1312b14b), [`exists_z_pow_mem_liftIdeal`](42-exists_z_pow_mem_liftIdeal.md#frag-d764aa0b), [`killsCokernel_of_p_pow_mem_liftIdeal`](26-killsCokernel_of_p_pow_mem_liftIdeal.md#frag-124e29a0)</sub>
+<sub>`frag:82193ac1` · L1200–1214 · uses [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KillsCokernel`](22-constantAt-and-2-more.md#frag-1312b14b), [`exists_z_pow_mem_liftIdeal`](42-exists_z_pow_mem_liftIdeal.md#frag-d764aa0b), [`killsCokernel_of_p_pow_mem_liftIdeal`](26-killsCokernel_of_p_pow_mem_liftIdeal.md#frag-124e29a0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

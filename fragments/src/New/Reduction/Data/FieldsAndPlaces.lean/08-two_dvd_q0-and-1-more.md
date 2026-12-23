@@ -35,7 +35,8 @@ Two small divisibility facts for later use: $2\mid q_0$ and $3\mid q_0$, so that
 <!-- frag:links -->
 **Source:** [`src/New/Reduction/Data/FieldsAndPlaces.lean` L124–127](../../../../../../src/New/Reduction/Data/FieldsAndPlaces.lean#L124-L127) · **File overview:** [FieldsAndPlaces.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`New.Parameters`](02-New.Parameters.md#frag-672c2ade)
 
 **Used by:**
 - [`dvd_d_add_one_div_four_of_dvd_q₁`](09-dvd_d_add_one_div_four_of_dvd_q1.md#frag-d47cd8dd)
@@ -56,7 +57,7 @@ $2$ divides $q_0$.
 ```lean4
 lemma two_dvd_q₀ : 2 ∣ P.q₀ := (by norm_num : 2 ∣ 18480).trans P.dvd_q₀
 ```
-<sub>`frag:59fcd4c4` · L124–124</sub>
+<sub>`frag:59fcd4c4` · L124–124 · uses [`New.Parameters`](02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -74,7 +75,7 @@ $3$ divides $q_0$.
 ```lean4
 lemma three_dvd_q₀ : 3 ∣ P.q₀ := (by norm_num : 3 ∣ 18480).trans P.dvd_q₀
 ```
-<sub>`frag:6e55e031` · L127–127</sub>
+<sub>`frag:6e55e031` · L127–127 · uses [`New.Parameters`](02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

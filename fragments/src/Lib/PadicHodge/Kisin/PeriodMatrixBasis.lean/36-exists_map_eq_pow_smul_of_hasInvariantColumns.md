@@ -49,6 +49,8 @@ content_hash: ff34cd1a0868
 - [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`_root_.New.Period.frobTwist`](29-_root_.New.Period.matrixAction-and-1-more.md#frag-a45de88e)
 - [`hodgeMatrix`](../../Crystalline/HodgeTateJumps.lean/02-hodgeMatrix-and-1-more.md#frag-7b630657) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`_root_.New.Period.HasInvariantColumns.exists_hodge_frame`](32-_root_.New.Period.HasInvariantColumns.exists_hodge_frame.md#frag-cd499dbc)
+- [`_root_.New.Period.HasInvariantColumns.jump_ne_zero`](33-_root_.New.Period.HasInvariantColumns.jump_ne_zero.md#frag-5ea9a2d6)
 
 **Used by:**
 - [`IsChartOf.exists_isPeriodMatrixOf`](40-IsChartOf.exists_isPeriodMatrixOf.md#frag-222f40f5)
@@ -107,7 +109,7 @@ TODO(agent): one line saying what this block is.
       show (N : Matrix ι ι BdR) * _ = hodgeMatrix (W n).val (k n) from h_hodge n]
     simp [zpow_ne_zero, hodgeMatrix, mul_assoc]
 ```
-<sub>`frag:35750575` · L867–882 · uses [`_root_.New.Period.HasInvariantColumns.frobTwist`](31-_root_.New.Period.HasInvariantColumns.frobTwist.md#frag-364e9690), [`exists_map_eq_pow_smul`](35-exists_map_eq_pow_smul.md#frag-5a26e113), [`_root_.New.Period.mem_hodgeFil_of_mul_eq_hodgeMatrix`](34-_root_.New.Period.mem_hodgeFil_of_mul_eq_hodgeMatrix.md#frag-e4495dc6), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`_root_.New.Period.frobTwist`](29-_root_.New.Period.matrixAction-and-1-more.md#frag-a45de88e), [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`hodgeMatrix`](../../Crystalline/HodgeTateJumps.lean/02-hodgeMatrix-and-1-more.md#frag-7b630657)</sub>
+<sub>`frag:35750575` · L867–882 · uses [`_root_.New.Period.HasInvariantColumns.frobTwist`](31-_root_.New.Period.HasInvariantColumns.frobTwist.md#frag-364e9690), [`exists_map_eq_pow_smul`](35-exists_map_eq_pow_smul.md#frag-5a26e113), [`_root_.New.Period.mem_hodgeFil_of_mul_eq_hodgeMatrix`](34-_root_.New.Period.mem_hodgeFil_of_mul_eq_hodgeMatrix.md#frag-e4495dc6), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`_root_.New.Period.frobTwist`](29-_root_.New.Period.matrixAction-and-1-more.md#frag-a45de88e), [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`hodgeMatrix`](../../Crystalline/HodgeTateJumps.lean/02-hodgeMatrix-and-1-more.md#frag-7b630657) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

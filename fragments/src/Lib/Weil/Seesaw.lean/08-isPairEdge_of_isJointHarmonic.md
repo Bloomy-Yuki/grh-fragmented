@@ -45,6 +45,7 @@ content_hash: 951d39a3b941
 - [`IsPairEdge`](07-pairLift-and-2-more.md#frag-91a482f8)
 - [`typeKernel`](../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`isEdge_of_isJointHarmonic`](../Lift.lean/24-isEdge_of_isJointHarmonic.md#frag-220057c9) · `src/Lib/Weil/Lift.lean`
+- [`AutChar.HasWeight`](../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -74,7 +75,7 @@ lemma isPairEdge_of_isJointHarmonic [Nonempty n] [Nonempty n'] {γ γ' : Infinit
       (∏ w : InfinitePlace E, MvPolynomial.rename (fun p : n' × n ↦ (w, p)) (Φ w)) :=
   ⟨γ, γ', ha, hb, isEdge_of_isJointHarmonic hΦ⟩
 ```
-<sub>`frag:9e637287` · L231–245 · uses [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`IsJointHarmonic`](../../DiscreteSeries/Theta/FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c), [`IsPairEdge`](07-pairLift-and-2-more.md#frag-91a482f8), [`typeKernel`](../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`isEdge_of_isJointHarmonic`](../Lift.lean/24-isEdge_of_isJointHarmonic.md#frag-220057c9)</sub>
+<sub>`frag:9e637287` · L231–245 · uses [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`IsJointHarmonic`](../../DiscreteSeries/Theta/FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c), [`IsPairEdge`](07-pairLift-and-2-more.md#frag-91a482f8), [`typeKernel`](../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`isEdge_of_isJointHarmonic`](../Lift.lean/24-isEdge_of_isJointHarmonic.md#frag-220057c9) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

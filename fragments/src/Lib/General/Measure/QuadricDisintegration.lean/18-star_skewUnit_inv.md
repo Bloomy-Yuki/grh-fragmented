@@ -35,7 +35,8 @@ content_hash: e0fc6d596d25
 <!-- frag:links -->
 **Source:** [`src/Lib/General/Measure/QuadricDisintegration.lean` L344–347](../../../../../../src/Lib/General/Measure/QuadricDisintegration.lean#L344-L347) · **File overview:** [QuadricDisintegration.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`Place`](03-Place.md#frag-afd32028)
 
 **Used by:**
 - [`map_skewMeasure_hermitianMul`](19-map_skewMeasure_hermitianMul.md#frag-f0dc0e77)
@@ -55,7 +56,7 @@ lemma star_skewUnit_inv : star P.skewUnit⁻¹.val = -P.skewUnit⁻¹.val := by
   have h_star : star P.skewUnit = -P.skewUnit := Units.ext star_skewUnit
   rw [← coe_star_inv, h_star, _root_.inv_neg, Units.val_neg]
 ```
-<sub>`frag:d7831ae3` · L344–347</sub>
+<sub>`frag:d7831ae3` · L344–347 · uses [`Place`](03-Place.md#frag-afd32028)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

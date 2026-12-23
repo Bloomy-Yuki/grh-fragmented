@@ -37,8 +37,9 @@ content_hash: 57f4a8a70eb9
 **Source:** [`src/Lib/Weil/Unramified/HeckeGL.lean` L356–387](../../../../../../src/Lib/Weil/Unramified/HeckeGL.lean#L356-L387) · **File overview:** [HeckeGL.lean](README.md)
 
 **Depends on:**
+- [`LocField`, `ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`basicDoubleCoset`, `localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`ResField`, `LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`residueKer`, `residueOrZero`](08-residueOrZero-and-1-more.md#frag-e4c1f500)
 - [`reduceGL`](../../../Adelic/Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`reduceGL_surjective`](../../../Adelic/Unitary/CongruenceLevels.lean/05-reduceGL_surjective-and-1-more.md#frag-f03df962) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
@@ -66,7 +67,7 @@ lemma exists_residueKer_eq_and_inv_mul_mem_localIntGL (hg : g ∈ basicDoubleCos
     (h_finrank : finrank (ResField w) (residueKer g.val) = finrank (ResField w) U) :
     ∃ k ∈ basicDoubleCoset n w j, residueKer k.val = U ∧ k⁻¹ * g ∈ localIntGL n w := by
 ```
-<sub>`frag:260a1bd6` · L356–360 · uses [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9)</sub>
+<sub>`frag:260a1bd6` · L356–360 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +113,7 @@ TODO(agent): one line saying what this block is.
   rw [residueKer, Units.val_mul, map_residueOrZero_mul hg_int l.property.isIntMatrix, mulVecLin_mul,
     h_red, h_comap, LinearMap.ker_comp]
 ```
-<sub>`frag:bf748c03` · L362–387 · uses [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`reduceGL`](../../../Adelic/Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`reduceGL_surjective`](../../../Adelic/Unitary/CongruenceLevels.lean/05-reduceGL_surjective-and-1-more.md#frag-f03df962), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`residueOrZero`](08-residueOrZero-and-1-more.md#frag-cb87abc0), [`residueOrZero_coe`](09-residueOrZero_coe-and-2-more.md#frag-a0ed9592) +3 more</sub>
+<sub>`frag:bf748c03` · L362–387 · uses [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`residueKer`](08-residueOrZero-and-1-more.md#frag-e4c1f500), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`localIntGL`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`reduceGL`](../../../Adelic/Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f), [`reduceGL_surjective`](../../../Adelic/Unitary/CongruenceLevels.lean/05-reduceGL_surjective-and-1-more.md#frag-f03df962), [`residueOrZero`](08-residueOrZero-and-1-more.md#frag-cb87abc0) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

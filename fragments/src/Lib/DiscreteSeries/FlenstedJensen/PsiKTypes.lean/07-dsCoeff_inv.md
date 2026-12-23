@@ -37,6 +37,7 @@ content_hash: a59497c2e656
 
 **Depends on:**
 - [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`dsCoeff`, `lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`conj`](../../../General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -71,7 +72,7 @@ TODO(agent): one line saying what this block is.
 /-- For a parameter λ of gap h and g in U(diag ε), c_λ(g⁻¹) is the complex conjugate of c_λ(g). -/
 theorem dsCoeff_inv (hg : l.HasGap h) (g : USign ε) : l.dsCoeff ↑g⁻¹ = conj (l.dsCoeff g) := by
 ```
-<sub>`frag:413c5ba0` · L113–114 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`conj`](../../../General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72)</sub>
+<sub>`frag:413c5ba0` · L113–114 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`conj`](../../../General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +109,7 @@ TODO(agent): one line saying what this block is.
       dsCoeff_polar hg 1 k (z := z⁻¹) (by simpa using hz)
   rw [h_inv, h_self, integral_conj, map_div₀, Complex.conj_ofReal]
 ```
-<sub>`frag:90988ca1` · L116–132 · uses [`New.exists_polar`](../../../General/LinearAlgebra/PolarDecomposition.lean/05-New.exists_polar.md#frag-e583c842), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`conj`](../../../General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72), [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`weightMinors_unitary_inv`](02-weightMinors_unitary_inv.md#frag-3bd33fb4), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) +4 more</sub>
+<sub>`frag:90988ca1` · L116–132 · uses [`New.exists_polar`](../../../General/LinearAlgebra/PolarDecomposition.lean/05-New.exists_polar.md#frag-e583c842), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`conj`](../../../General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72), [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`weightMinors_unitary_inv`](02-weightMinors_unitary_inv.md#frag-3bd33fb4) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

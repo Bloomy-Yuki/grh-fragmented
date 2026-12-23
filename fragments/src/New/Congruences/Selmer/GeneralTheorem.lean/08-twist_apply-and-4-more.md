@@ -41,7 +41,12 @@ content_hash: 506eaa930f57
 **Source:** [`src/New/Congruences/Selmer/GeneralTheorem.lean` L170–204](../../../../../../src/New/Congruences/Selmer/GeneralTheorem.lean#L170-L204) · **File overview:** [GeneralTheorem.lean](README.md)
 
 **Depends on:**
+- [`TwistPolynomials`](../Line.lean/19-TwistPolynomials.md#frag-de78c382) · `src/New/Congruences/Selmer/Line.lean`
+- [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
+- [`StickelbergerSystem`](../StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
 - [`twist`](07-twist.md#frag-7eda752a)
 - [`IsFromU1`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/08-IsFromU1.md#frag-3661f793) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
@@ -49,6 +54,7 @@ content_hash: 506eaa930f57
 
 **Used by:**
 - [`exists_mem_inertiaAbove_twist_eq`](09-exists_mem_inertiaAbove_twist_eq.md#frag-16c566b3)
+- [`exists_anticyclotomic_twist`](14-exists_anticyclotomic_twist.md#frag-8f9414fb)
 - [`ellVal_twist_tameGenerator_sub_one_le`](10-ellVal_twist_tameGenerator_sub_one_le.md#frag-6277cc12)
 - [`isSmallTwist_twist`](12-isSmallTwist_twist.md#frag-198c65e4)
 <!-- /frag:links -->
@@ -67,7 +73,7 @@ lemma twist_apply (hζ : ∀ v : X.auxPrimes, (ζ v : PadicAlgCl ℓ) ^ ℓ ^ N 
     X.twist hζ g = ∏ v : X.auxPrimes, (ζ v : PadicAlgCl ℓ) ^ (X.primeChar v g).toAdd.val :=
   rfl
 ```
-<sub>`frag:d24c8173` · L170–173 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`twist`](07-twist.md#frag-7eda752a)</sub>
+<sub>`frag:d24c8173` · L170–173 · uses [`TwistPolynomials`](../Line.lean/19-TwistPolynomials.md#frag-de78c382), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`StickelbergerSystem`](../StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2), [`twist`](07-twist.md#frag-7eda752a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +97,7 @@ lemma coe_pow_apply_pow_eq_one (hζ : ∀ v : X.auxPrimes, (ζ v : PadicAlgCl �
     (v : X.auxPrimes) : ((ζ ^ j) v : PadicAlgCl ℓ) ^ ℓ ^ N = 1 := by
   rw [Pi.pow_apply, SubmonoidClass.coe_pow, pow_right_comm, hζ v, one_pow]
 ```
-<sub>`frag:2144b9c4` · L176–179</sub>
+<sub>`frag:2144b9c4` · L176–179 · uses [`TwistPolynomials`](../Line.lean/19-TwistPolynomials.md#frag-de78c382), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`StickelbergerSystem`](../StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +123,7 @@ lemma twist_pow (hζ : ∀ v : X.auxPrimes, (ζ v : PadicAlgCl ℓ) ^ ℓ ^ N = 
   ext g
   simp [← prod_pow, pow_right_comm]
 ```
-<sub>`frag:aa293731` · L182–187 · uses [`twist`](07-twist.md#frag-7eda752a), [`coe_pow_apply_pow_eq_one`](#frag-2144b9c4)</sub>
+<sub>`frag:aa293731` · L182–187 · uses [`TwistPolynomials`](../Line.lean/19-TwistPolynomials.md#frag-de78c382), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`StickelbergerSystem`](../StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2), [`twist`](07-twist.md#frag-7eda752a), [`coe_pow_apply_pow_eq_one`](#frag-2144b9c4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -142,7 +148,7 @@ lemma twist_pow_eq_one (hζ : ∀ v : X.auxPrimes, (ζ v : PadicAlgCl ℓ) ^ ℓ
   ext g
   simp [← prod_pow, pow_right_comm, hζ]
 ```
-<sub>`frag:772e46e7` · L190–194 · uses [`twist`](07-twist.md#frag-7eda752a)</sub>
+<sub>`frag:772e46e7` · L190–194 · uses [`TwistPolynomials`](../Line.lean/19-TwistPolynomials.md#frag-de78c382), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`StickelbergerSystem`](../StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2), [`twist`](07-twist.md#frag-7eda752a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -170,7 +176,7 @@ lemma isFromU1_twist (hζ : ∀ v : X.auxPrimes, (ζ v : PadicAlgCl ℓ) ^ ℓ ^
     IsFromU1 (placesDividing E ℓ) X.auxPrimes (X.twist hζ) :=
   isFromU1_pointChar hζ fun v _ ↦ (X.isFromU1_primeChar v).mono (by simp)
 ```
-<sub>`frag:dc911645` · L197–204 · uses [`IsFromU1`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/08-IsFromU1.md#frag-3661f793), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`twist`](07-twist.md#frag-7eda752a), [`isFromU1_pointChar`](../StickelbergerLine.lean/02-isFromU1_pointChar.md#frag-b23d6ba9)</sub>
+<sub>`frag:dc911645` · L197–204 · uses [`TwistPolynomials`](../Line.lean/19-TwistPolynomials.md#frag-de78c382), [`SelmerDatum`](../SelmerData.lean/04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`CoeffRing`](../../../../Lib/General/NumberTheory/CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`StickelbergerSystem`](../StickelbergerSystems.lean/13-StickelbergerSystem.md#frag-6c0788f2), [`IsFromU1`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/08-IsFromU1.md#frag-3661f793), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

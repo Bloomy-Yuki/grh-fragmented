@@ -37,7 +37,8 @@ content_hash: 9f63d8d1e88c
 
 **Depends on:**
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`height`](../FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`height`, `archCoords`](../FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Γ`, `toRatCoords`, `ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`exists_short_basis_matrix`](02-exists_short_basis_matrix.md#frag-a1908a7d)
 - [`𝔸`, `toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -70,7 +71,7 @@ Here `V.height g = 1/λ`, where `λ` is the first minimum of the moved space `V.
 lemma mahler_criterion (R : ℝ) :
     ∃ C : Set (G E s), IsCompact C ∧ ∀ g : G E s, V.height g ≤ R → ∃ γ ∈ V.Γ, γ * g ∈ C := by
 ```
-<sub>`frag:f0aa4f53` · L121–128 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`height`](../FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc)</sub>
+<sub>`frag:f0aa4f53` · L121–128 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`height`](../FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +111,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨γ, hγ, -⟩ := h_frame g ⟨Y, Subgroup.mem_top Y⟩ ⟨_, h_box, h_frame_eq⟩
   exact ⟨V.ratEmbed γ, ⟨γ, rfl⟩, hγ⟩
 ```
-<sub>`frag:bedf707c` · L130–149 · uses [`exists_short_basis_matrix`](02-exists_short_basis_matrix.md#frag-a1908a7d), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Ô`](../../Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`exists_isCompact_of_bounded_frame`](03-exists_isCompact_of_bounded_frame.md#frag-51b9e494), [`isCompact_closedBall_prod_integral`](../MinkowskiTheorems.lean/09-isCompact_closedBall_prod_integral.md#frag-27e633ec), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`toRatCoords`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-239b4619) +1 more</sub>
+<sub>`frag:bedf707c` · L130–149 · uses [`exists_short_basis_matrix`](02-exists_short_basis_matrix.md#frag-a1908a7d), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Ô`](../../Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`exists_isCompact_of_bounded_frame`](03-exists_isCompact_of_bounded_frame.md#frag-51b9e494), [`isCompact_closedBall_prod_integral`](../MinkowskiTheorems.lean/09-isCompact_closedBall_prod_integral.md#frag-27e633ec), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`toAdele`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

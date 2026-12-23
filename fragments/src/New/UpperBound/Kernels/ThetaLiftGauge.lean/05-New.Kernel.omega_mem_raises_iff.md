@@ -38,6 +38,7 @@ content_hash: 903127c5fe00
 **Depends on:**
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`Kernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/07-Kernel.md#frag-62f79daf) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 - [`New.Kernel.raises`](03-New.Kernel.raises.md#frag-c1093caf)
@@ -71,7 +72,7 @@ lemma New.Kernel.omega_mem_raises_iff {K : Subgroup (Gf (P.E s) n)}
 
 end Raises
 ```
-<sub>`frag:6f73b55f` · L109–122 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`Kernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/07-Kernel.md#frag-62f79daf), [`New.Kernel.raises`](03-New.Kernel.raises.md#frag-c1093caf), [`Kernel.omega_omega`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/08-Kernel.omega_omega.md#frag-76184eff)</sub>
+<sub>`frag:6f73b55f` · L109–122 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`Kernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/07-Kernel.md#frag-62f79daf), [`New.Kernel.raises`](03-New.Kernel.raises.md#frag-c1093caf), [`Kernel.omega_omega`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/08-Kernel.omega_omega.md#frag-76184eff)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

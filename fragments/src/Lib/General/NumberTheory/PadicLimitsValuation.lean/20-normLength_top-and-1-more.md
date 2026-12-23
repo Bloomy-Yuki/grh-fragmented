@@ -37,6 +37,7 @@ content_hash: 60bb243b3d7a
 
 **Depends on:**
 - [`normLength`](19-normLength.md#frag-7c24ea4a)
+- [`CoeffRing`](../CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 - [`uniformizer`](17-uniformizer.md#frag-2a8c661c)
 
 **Used by:**
@@ -55,7 +56,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma normLength_top : O.normLength ⊤ = ∞ := rfl
 ```
-<sub>`frag:f9671c02` · L340–340 · uses [`normLength`](19-normLength.md#frag-7c24ea4a)</sub>
+<sub>`frag:f9671c02` · L340–340 · uses [`normLength`](19-normLength.md#frag-7c24ea4a), [`CoeffRing`](../CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -78,7 +79,7 @@ TODO(agent): one line saying what this block is.
 lemma normLength_natCast (n : ℕ) :
     O.normLength n = n * ENNReal.ofReal (-logb ℓ ‖O.uniformizer.val‖) := rfl
 ```
-<sub>`frag:8a10f2ab` · L343–345 · uses [`normLength`](19-normLength.md#frag-7c24ea4a), [`uniformizer`](17-uniformizer.md#frag-2a8c661c)</sub>
+<sub>`frag:8a10f2ab` · L343–345 · uses [`normLength`](19-normLength.md#frag-7c24ea4a), [`CoeffRing`](../CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`uniformizer`](17-uniformizer.md#frag-2a8c661c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

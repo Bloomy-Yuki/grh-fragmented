@@ -37,6 +37,7 @@ content_hash: a9e916cb6810
 
 **Depends on:**
 - [`Φ`, `E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`embValRing`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`vacuumRoot`](../../Field/WeilData.lean/28-vacuumRoot.md#frag-f28019c9) · `src/New/Derivatives/Field/WeilData.lean`
 - [`α`](../../Field/WeilData.lean/13-fragment.md#frag-ada03329) · `src/New/Derivatives/Field/WeilData.lean`
@@ -67,7 +68,7 @@ lemma span_vacuumRoot_eq (τ : P.Φ s) :
       Submodule.span embValRing
         {conj (Φ τ y) | (y : P.E s) (_ : (P.α s).val * y ∈ Ô (P.E s))} := by
 ```
-<sub>`frag:188254fd` · L315–320 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`embValRing`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a), [`vacuumRoot`](../../Field/WeilData.lean/28-vacuumRoot.md#frag-f28019c9), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`α`](../../Field/WeilData.lean/13-fragment.md#frag-ada03329), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214)</sub>
+<sub>`frag:188254fd` · L315–320 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`embValRing`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/07-GaugeLe-and-1-more.md#frag-6126151a), [`vacuumRoot`](../../Field/WeilData.lean/28-vacuumRoot.md#frag-f28019c9), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`α`](../../Field/WeilData.lean/13-fragment.md#frag-ada03329), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +111,7 @@ TODO(agent): one line saying what this block is.
       (h_ratio y).trans_le (norm_adeleExtension_le_one φ hy)
     exact Submodule.mem_span_singleton.2 ⟨⟨_, h_mem⟩, div_mul_cancel₀ (conj (Φ τ y)) h_root⟩
 ```
-<sub>`frag:525391e0` · L322–344 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`weightEmbedding`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/36-weightEmbedding.md#frag-477d6024), [`adeleExtension`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/32-adeleExtension.md#frag-f7d76440), [`α`](../../Field/WeilData.lean/13-fragment.md#frag-ada03329), [`vacuumRoot`](../../Field/WeilData.lean/28-vacuumRoot.md#frag-f28019c9), [`norm_iota_vacuumRoot`](13-norm_iota_vacuumRoot.md#frag-5fb1a4ec), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`exists_norm_adeleExtension_alpha_mul_eq_one`](08-exists_norm_adeleExtension_alpha_mul_eq_one.md#frag-7e5410c0) +2 more</sub>
+<sub>`frag:525391e0` · L322–344 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`weightEmbedding`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/36-weightEmbedding.md#frag-477d6024), [`adeleExtension`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/32-adeleExtension.md#frag-f7d76440), [`α`](../../Field/WeilData.lean/13-fragment.md#frag-ada03329), [`vacuumRoot`](../../Field/WeilData.lean/28-vacuumRoot.md#frag-f28019c9), [`norm_iota_vacuumRoot`](13-norm_iota_vacuumRoot.md#frag-5fb1a4ec), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

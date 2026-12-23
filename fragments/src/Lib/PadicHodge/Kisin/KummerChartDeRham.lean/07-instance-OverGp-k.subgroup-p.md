@@ -37,6 +37,8 @@ content_hash: 6f126d0b0bb9
 
 **Depends on:**
 - [`OverGp`](../../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`nhds_one_le_map_nearOne`](../../Crystalline/Basic.lean/22-nhds_one_le_map_nearOne.md#frag-dd4636ca) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -58,7 +60,7 @@ instance : OverGp k.subgroup p where
   isOpen_range :=
     ⟨Subgroup.isOpen_of_mem_nhds _ (nhds_one_le_map_nearOne Γ (nearOne_le fun g ↦ ⟨g, rfl⟩))⟩
 ```
-<sub>`frag:8c703e7c` · L162–167 · uses [`OverGp`](../../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`nhds_one_le_map_nearOne`](../../Crystalline/Basic.lean/22-nhds_one_le_map_nearOne.md#frag-dd4636ca)</sub>
+<sub>`frag:8c703e7c` · L162–167 · uses [`OverGp`](../../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`nhds_one_le_map_nearOne`](../../Crystalline/Basic.lean/22-nhds_one_le_map_nearOne.md#frag-dd4636ca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

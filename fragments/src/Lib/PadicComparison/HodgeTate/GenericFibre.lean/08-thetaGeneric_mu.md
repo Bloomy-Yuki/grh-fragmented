@@ -37,12 +37,14 @@ content_hash: 603ee7afa03d
 
 **Depends on:**
 - [`thetaGeneric`](06-instance-IsScalarTower-OC-C_-p-c.GenericRing-and-1-more.md#frag-3c6229a4)
+- [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`mu`](../../../PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`thetaGeneric_algebraMap_ainf`](07-thetaGeneric_algebraMap_ainf.md#frag-28e3999e)
 
 **Used by:**
+- [`thickeningOver.mulMu_twist`](../GaloisWeight.lean/04-thickeningOver.mulMu_twist.md#frag-82300ef1) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
 - [`mulMu`](28-proj-and-1-more.md#frag-47675fff)
 - [`proj_mulMu`](29-mulMu_thickeningProj-and-1-more.md#frag-79d6af4e)
 <!-- /frag:links -->
@@ -61,7 +63,7 @@ lemma thetaGeneric_mu :
     c.thetaGeneric (algebraMap Ainf (Localization.Away (p : WittVector p c.TiltRing)) mu) = 0 := by
   simp [thetaGeneric_algebraMap_ainf, mu]
 ```
-<sub>`frag:c3b3791f` · L124–127 · uses [`thetaGeneric`](06-instance-IsScalarTower-OC-C_-p-c.GenericRing-and-1-more.md#frag-3c6229a4), [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`mu`](../../../PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9), [`thetaGeneric_algebraMap_ainf`](07-thetaGeneric_algebraMap_ainf.md#frag-28e3999e)</sub>
+<sub>`frag:c3b3791f` · L124–127 · uses [`thetaGeneric`](06-instance-IsScalarTower-OC-C_-p-c.GenericRing-and-1-more.md#frag-3c6229a4), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`mu`](../../../PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9), [`thetaGeneric_algebraMap_ainf`](07-thetaGeneric_algebraMap_ainf.md#frag-28e3999e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

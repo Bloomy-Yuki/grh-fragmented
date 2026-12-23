@@ -40,6 +40,8 @@ content_hash: 9f8dc1367809
 
 **Depends on:**
 - [`besselGroup`](09-besselGroup.md#frag-1c1be7eb)
+- [`Grading`](03-Grading.md#frag-8d1e1435)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`besselProj`](34-besselProj.md#frag-b44019a5)
 - [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6)
 - [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -49,6 +51,7 @@ content_hash: 9f8dc1367809
 - [`inclX_mem_besselGroup`](18-inclX_mem_besselGroup.md#frag-0b643693)
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratCoordMatrix_inclX`](08-ratCoordMatrix_inclX.md#frag-07a2f4e0)
+- [`Space.isEmbedding_ratCoordMatrix`](14-Space.isEmbedding_ratCoordMatrix-and-2-more.md#frag-b9d1ca00)
 
 **Used by:**
 - [`mem_unipotent_iff_besselProj_eq_one`](36-mem_unipotent_iff_besselProj_eq_one.md#frag-627b40ab)
@@ -71,7 +74,7 @@ lemma adeleMatrix_besselProj (r : Y.besselGroup) :
       (V.ratCoordMatrix r).submatrix (Y.indexEquiv ∘ Sum.inl) (Y.indexEquiv ∘ Sum.inl) := by
   simp [besselProj, G.adeleMatrix]
 ```
-<sub>`frag:f661e4e5` · L617–621 · uses [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`besselProj`](34-besselProj.md#frag-b44019a5), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b)</sub>
+<sub>`frag:f661e4e5` · L617–621 · uses [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`besselProj`](34-besselProj.md#frag-b44019a5), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +98,7 @@ lemma continuous_besselProj : Continuous Y.besselProj := by
   simp only [G.continuous_iff, Function.comp_def, adeleMatrix_besselProj]
   fun_prop
 ```
-<sub>`frag:9b1bf1ca` · L624–627 · uses [`besselProj`](34-besselProj.md#frag-b44019a5), [`G.continuous_iff`](../../../Adelic/Unitary/WeakApproximation.lean/03-G.ext_adeleMatrix-and-1-more.md#frag-1fa92f3b), [`adeleMatrix_besselProj`](#frag-f661e4e5)</sub>
+<sub>`frag:9b1bf1ca` · L624–627 · uses [`besselProj`](34-besselProj.md#frag-b44019a5), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G.continuous_iff`](../../../Adelic/Unitary/WeakApproximation.lean/03-G.ext_adeleMatrix-and-1-more.md#frag-1fa92f3b), [`adeleMatrix_besselProj`](#frag-f661e4e5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +122,7 @@ lemma besselProj_inclX (a : G E (1 : X → ℤˣ)) :
   (stdSpace E X).isEmbedding_ratCoordMatrix.injective <| by
     simp [adeleMatrix_besselProj, ← ext_iff, ratCoordMatrix_inclX]
 ```
-<sub>`frag:1069a869` · L630–633 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselProj`](34-besselProj.md#frag-b44019a5), [`inclX`](07-inclX.md#frag-f731f0c0), [`inclX_mem_besselGroup`](18-inclX_mem_besselGroup.md#frag-0b643693), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`adeleMatrix_besselProj`](#frag-f661e4e5), [`ratCoordMatrix_inclX`](08-ratCoordMatrix_inclX.md#frag-07a2f4e0)</sub>
+<sub>`frag:1069a869` · L630–633 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselProj`](34-besselProj.md#frag-b44019a5), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`inclX`](07-inclX.md#frag-f731f0c0), [`inclX_mem_besselGroup`](18-inclX_mem_besselGroup.md#frag-0b643693), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`adeleMatrix_besselProj`](#frag-f661e4e5) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

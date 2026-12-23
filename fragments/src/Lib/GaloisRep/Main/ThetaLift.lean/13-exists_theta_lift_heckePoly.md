@@ -59,10 +59,12 @@ content_hash: 60f936a7da00
 - [`IsArrow`, `formLift`](../../../Weil/Lift.lean/26-formLift-and-2-more.md#frag-cf42fbab) · `src/Lib/Weil/Lift.lean`
 - [`pairThetaKer`](../../../Weil/DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`integrated`, `projOn`](../../../Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`IsEdge.isArrow`](../../../Weil/Lift.lean/28-IsEdge.isArrow.md#frag-a9bcae73) · `src/Lib/Weil/Lift.lean`
 - [`toAlgForm`](../../../Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/11-toAlgForm.md#frag-54106751) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
 - [`toAlgForm_formLift_ne_zero`](11-toAlgForm_formLift_ne_zero.md#frag-329c1c9f)
 - [`maxCompactAt`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`toAlgForm_formRep`](../../../Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/13-toAlgForm_formRep.md#frag-1dc1f5e7) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
+- [`formRep_formLift`](../../../Weil/Lift.lean/32-coe_formLift-and-3-more.md#frag-25166935) · `src/Lib/Weil/Lift.lean`
 - [`pairWeil_eq_smul_of_projOn_eq`](../../../Weil/DualPair/FiniteAction.lean/09-pairWeil_eq_smul_of_projOn_eq.md#frag-5d4dc75c) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 - [`HasHeckePolynomial`, `heckePolyEval`](../../../Weil/Unramified/SplitHecke.lean/19-heckePolyEval-and-2-more.md#frag-3faf007e) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`_root_.New.hasHeckePolynomial_toAlgForm_iff`](../../../Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/15-_root_.New.hasHeckePolynomial_toAlgForm_iff.md#frag-03ddfa7b) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
@@ -73,6 +75,8 @@ content_hash: 60f936a7da00
 - [`hasHeckePolynomial_formLift`](../../../Weil/Unramified/HeckeTransfer.lean/25-hasHeckePolynomial_formLift.md#frag-dca9387b) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`charUnramifiedAt`](../../../ClassField/Avatar/HeckeBaseChange.lean/06-charUnramifiedAt.md#frag-7ebb432f) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
 - [`exists_hasHeckePolyAt_scaleRoots_eq`](12-exists_hasHeckePolyAt_scaleRoots_eq.md#frag-c8ebc24a)
+- [`ParamsCorrespond.isEdge_jointHarmonic`](../../../Weil/Lift.lean/25-ParamsCorrespond.isEdge_jointHarmonic.md#frag-09e5f250) · `src/Lib/Weil/Lift.lean`
+- [`formRep`](../../../Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 
 **Used by:**
 - [`New.GaloisRep.exists_attached_mul_prod_X_sub_C`](../AllRanks.lean/11-New.GaloisRep.exists_attached_mul_prod_X_sub_C.md#frag-83e3c50a) · `src/Lib/GaloisRep/Main/AllRanks.lean`
@@ -198,7 +202,7 @@ TODO(agent): one line saying what this block is.
 
 end New
 ```
-<sub>`frag:a1da43b4` · L473–534 · uses [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`isHCParam_hcParameter`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/12-hcParameter_strictAnti-and-1-more.md#frag-914b8547), [`IsEdge`](../../../Weil/Lift.lean/16-IsEdge.md#frag-257b496c), [`realPairWeil`](../../../Weil/DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323), [`typeKernel`](../../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`paramsCorrespond_of_isHCParam`](08-paramsCorrespond_of_isHCParam.md#frag-a6b9fd3a), [`exists_isSharp_of_two_mul_card_le`](06-exists_isSharp_of_two_mul_card_le.md#frag-63f619a4), [`rightStabilizer`](../../../Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51) +25 more</sub>
+<sub>`frag:a1da43b4` · L473–534 · uses [`IsHCParam`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`isHCParam_hcParameter`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/12-hcParameter_strictAnti-and-1-more.md#frag-914b8547), [`IsEdge`](../../../Weil/Lift.lean/16-IsEdge.md#frag-257b496c), [`realPairWeil`](../../../Weil/DualPair/WeilAction.lean/18-realPairWeil.md#frag-68263323), [`typeKernel`](../../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`paramsCorrespond_of_isHCParam`](08-paramsCorrespond_of_isHCParam.md#frag-a6b9fd3a), [`exists_isSharp_of_two_mul_card_le`](06-exists_isSharp_of_two_mul_card_le.md#frag-63f619a4), [`rightStabilizer`](../../../Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51) +29 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

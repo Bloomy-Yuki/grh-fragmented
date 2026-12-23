@@ -39,10 +39,14 @@ content_hash: ceb2dbaf09c3
 - [`HasDegreeGe`](12-HasDegreeGe.md#frag-bb3515fb)
 
 **Used by:**
+- [`constTerm_mul_of_mem_unipotent`](../ConstantTerm.lean/31-constTerm_mul_of_mem_unipotent.md#frag-9a8092dc) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`degreePart_two_ratCoordMatrix_mul`](../Equivariant.lean/12-degreePart_two_ratCoordMatrix_mul.md#frag-1fe4675d) · `src/Lib/Weil/Periods/Equivariant.lean`
+- [`hasDegreeGe_conj`](../Equivariant.lean/16-hasDegreeGe_conj.md#frag-46ce7340) · `src/Lib/Weil/Periods/Equivariant.lean`
 - [`exists_gram_mul_eq_gram_degreeZeroPart`](../GradedLattice.lean/11-exists_gram_mul_eq_gram_degreeZeroPart.md#frag-204c4863) · `src/Lib/Weil/Periods/GradedLattice.lean`
+- [`hasDegreeGe_zero_mul_stringMap_mul_sub`](52-hasDegreeGe_zero_mul_stringMap_mul_sub.md#frag-a4e0b7be)
 - [`nonnegMaps_le_comap_ratSubst`](../Unfolding.lean/04-nonnegMaps_le_comap_ratSubst.md#frag-a1cb82f4) · `src/Lib/Weil/Periods/Unfolding.lean`
 - [`hasDegreeGe_zero_mul_mul_sub`](../../../../New/UpperBound/Seesaw/Frequency.lean/06-hasDegreeGe_zero_mul_mul_sub.md#frag-b5a46e3c) · `src/New/UpperBound/Seesaw/Frequency.lean`
+- [`DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/07-DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap.md#frag-49b7d948) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-16a67854"></a>

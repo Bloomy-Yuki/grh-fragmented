@@ -43,13 +43,13 @@ content_hash: 1d06b80fff50
 
 **Depends on:**
 - [`relDifferentGen`](16-relDifferentGen.md#frag-055f2282)
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`eval_derivative_cyclotomic_dvd_q₁`](10-eval_derivative_cyclotomic_dvd_q1.md#frag-a9a5b5fe)
 - [`isPrimitiveRoot_zetaInt`](06-coe_zetaInt-and-1-more.md#frag-aef9ba3b)
 - [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`differentIdeal_eq_span_derivative_cyclotomic`](14-differentIdeal_eq_span_derivative_cyclotomic-and-2-more.md#frag-278af56f)
-- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`sqrtNegDInE`](07-betaKInE-and-1-more.md#frag-ad30895e)
 - [`map_differentIdeal_eq_span_sqrtNegDInE`, `sqrtNegDInE_dvd_d`](08-coe_sqrtNegDInE-and-7-more.md#frag-851833e7)
 - [`zetaInt`](05-zetaInt.md#frag-fa46a62f)
@@ -90,7 +90,7 @@ TODO(agent): one line saying what this block is.
 lemma relDifferentGen_dvd_q₁ : P.relDifferentGen s ∣ P.q₁ s :=
   eval_derivative_cyclotomic_dvd_q₁ isPrimitiveRoot_zetaInt
 ```
-<sub>`frag:d7133f5c` · L291–292 · uses [`relDifferentGen`](16-relDifferentGen.md#frag-055f2282), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`eval_derivative_cyclotomic_dvd_q₁`](10-eval_derivative_cyclotomic_dvd_q1.md#frag-a9a5b5fe), [`isPrimitiveRoot_zetaInt`](06-coe_zetaInt-and-1-more.md#frag-aef9ba3b)</sub>
+<sub>`frag:d7133f5c` · L291–292 · uses [`relDifferentGen`](16-relDifferentGen.md#frag-055f2282), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`eval_derivative_cyclotomic_dvd_q₁`](10-eval_derivative_cyclotomic_dvd_q1.md#frag-a9a5b5fe), [`isPrimitiveRoot_zetaInt`](06-coe_zetaInt-and-1-more.md#frag-aef9ba3b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +113,7 @@ lemma differentIdeal_eq_span_relDifferentGen :
     differentIdeal (𝓞 P.K) (𝓞 (P.E s)) = span {P.relDifferentGen s} :=
   differentIdeal_eq_span_derivative_cyclotomic isPrimitiveRoot_zetaInt
 ```
-<sub>`frag:e7491d23` · L295–297 · uses [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`relDifferentGen`](16-relDifferentGen.md#frag-055f2282), [`differentIdeal_eq_span_derivative_cyclotomic`](14-differentIdeal_eq_span_derivative_cyclotomic-and-2-more.md#frag-278af56f), [`isPrimitiveRoot_zetaInt`](06-coe_zetaInt-and-1-more.md#frag-aef9ba3b)</sub>
+<sub>`frag:e7491d23` · L295–297 · uses [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`relDifferentGen`](16-relDifferentGen.md#frag-055f2282), [`differentIdeal_eq_span_derivative_cyclotomic`](14-differentIdeal_eq_span_derivative_cyclotomic-and-2-more.md#frag-278af56f), [`isPrimitiveRoot_zetaInt`](06-coe_zetaInt-and-1-more.md#frag-aef9ba3b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -164,7 +164,7 @@ lemma differentIdeal_eq_span_relDifferentGen_mul :
     differentIdeal_eq_span_relDifferentGen, map_differentIdeal_eq_span_sqrtNegDInE,
     span_singleton_mul_span_singleton]
 ```
-<sub>`frag:f9cbed7d` · L305–312 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`relDifferentGen`](16-relDifferentGen.md#frag-055f2282), [`sqrtNegDInE`](07-betaKInE-and-1-more.md#frag-ad30895e), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`differentIdeal_eq_span_relDifferentGen`](#frag-e7491d23), [`map_differentIdeal_eq_span_sqrtNegDInE`](08-coe_sqrtNegDInE-and-7-more.md#frag-851833e7)</sub>
+<sub>`frag:f9cbed7d` · L305–312 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`relDifferentGen`](16-relDifferentGen.md#frag-055f2282), [`sqrtNegDInE`](07-betaKInE-and-1-more.md#frag-ad30895e), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`differentIdeal_eq_span_relDifferentGen`](#frag-e7491d23), [`map_differentIdeal_eq_span_sqrtNegDInE`](08-coe_sqrtNegDInE-and-7-more.md#frag-851833e7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -219,7 +219,7 @@ lemma relDifferentGen_eq_prod_sub [DecidableEq (𝓞 (P.E s))] :
     ← mul_prod_erase _ _ ((mem_primitiveRoots (pos _)).2 isPrimitiveRoot_zetaInt)]
   simp [eval_prod]
 ```
-<sub>`frag:796aa27c` · L321–331 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`relDifferentGen`](16-relDifferentGen.md#frag-055f2282), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`zetaInt`](05-zetaInt.md#frag-fa46a62f), [`isPrimitiveRoot_zetaInt`](06-coe_zetaInt-and-1-more.md#frag-aef9ba3b)</sub>
+<sub>`frag:796aa27c` · L321–331 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`relDifferentGen`](16-relDifferentGen.md#frag-055f2282), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`zetaInt`](05-zetaInt.md#frag-fa46a62f), [`isPrimitiveRoot_zetaInt`](06-coe_zetaInt-and-1-more.md#frag-aef9ba3b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

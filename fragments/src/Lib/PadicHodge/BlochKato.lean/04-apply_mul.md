@@ -46,6 +46,9 @@ content_hash: 3ef4c863799b
 - [`extensionRep`](07-extensionRep.md#frag-41c6e83d)
 - [`crysCocycles.continuous_comp`](16-crysCocycles.continuous_comp.md#frag-390fa783)
 - [`IsPotentiallyCrystalline.comp_mem_Z1`](17-IsPotentiallyCrystalline.comp_mem_Z1.md#frag-5551865d)
+- [`Pairing.isCupCoboundary_of_eq_coboundary`](../../../New/Congruences/Lifting/CupProductBound.lean/12-Pairing.isCupCoboundary_of_eq_coboundary.md#frag-385038be) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Pairing.nsmul_modPairing_eq_coboundary`](../../../New/Congruences/Lifting/CupProductBound.lean/16-Pairing.nsmul_modPairing_eq_coboundary.md#frag-b0be593a) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`New.Selmer.relLength_le_of_comesFromClass`](../../../New/Congruences/LocalLoss/TateDualBound.lean/05-New.Selmer.relLength_le_of_comesFromClass.md#frag-d272cbbc) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
 - [`IsMainSummandLike.eventually_exists_selmerDatum`](../../../New/Congruences/Selmer/MainSummands.lean/15-IsMainSummandLike.eventually_exists_selmerDatum.md#frag-c81b418e) · `src/New/Congruences/Selmer/MainSummands.lean`
 <!-- /frag:links -->
 

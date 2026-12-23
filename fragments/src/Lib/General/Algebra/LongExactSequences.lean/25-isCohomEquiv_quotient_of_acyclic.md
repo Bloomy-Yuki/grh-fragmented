@@ -37,9 +37,11 @@ content_hash: 9f9ed5da5b25
 **Source:** [`src/Lib/General/Algebra/LongExactSequences.lean` L453–464](../../../../../../src/Lib/General/Algebra/LongExactSequences.lean#L453-L464) · **File overview:** [LongExactSequences.lean](README.md)
 
 **Depends on:**
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCohomEquiv`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`contravariant`](11-contravariant.md#frag-751c2904)
+- [`LongExactSeq.f_injective_of_g_surjective`](20-LongExactSeq.f_injective_of_g_surjective.md#frag-40c5d14a)
 
 **Used by:**
 - [`HasPartitions.isCohomDense_partition`](../../../Cohomology/Etale/DenseSubfunctors.lean/23-HasPartitions.isCohomDense_partition.md#frag-1bf1ea91) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
@@ -71,7 +73,7 @@ lemma isCohomEquiv_quotient_of_acyclic (hS : S.ShortExact)
 
 end New.Variety
 ```
-<sub>`frag:0e870ede` · L453–464 · uses [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`IsCohomEquiv`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`contravariant`](11-contravariant.md#frag-751c2904)</sub>
+<sub>`frag:0e870ede` · L453–464 · uses [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`IsCohomEquiv`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-404690ff), [`contravariant`](11-contravariant.md#frag-751c2904), [`LongExactSeq.f_injective_of_g_surjective`](20-LongExactSeq.f_injective_of_g_surjective.md#frag-40c5d14a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

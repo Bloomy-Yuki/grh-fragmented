@@ -37,11 +37,14 @@ content_hash: db4e977b1a80
 
 **Depends on:**
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`descentCentres`](37-descentCentres.md#frag-bd6bc47d)
 - [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`signsW`](../LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`paramW`, `basisNumber`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`IsParam`](../InsertBlock.lean/05-IsParam.md#frag-cf21d840) · `src/New/UpperBound/Objects/InsertBlock.lean`
 - [`lowering`, `rank`, `entries`, `CountsFor`](../InsertBlock.lean/03-block-and-6-more.md#frag-0661507e) · `src/New/UpperBound/Objects/InsertBlock.lean`
 - [`card_rowIndex`](../LabelsAndIndexTypes.lean/19-card_rowIndex.md#frag-36f3a5f8) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`card_stem_gridCentres`](../Parameters.lean/31-gridBlocks_succ_left-and-4-more.md#frag-6eab991f) · `src/New/UpperBound/Objects/Parameters.lean`
@@ -74,7 +77,7 @@ below −2w_j, with w_j = `D.liftWeight j τ`. -/
 lemma isParam_paramW (τ : D.Φ) (j : D.LiftIndex) :
     (D.descentCentres τ j).IsParam ∅ 1 (toHCParam (D.signsW j) (D.paramW τ)) := by
 ```
-<sub>`frag:17e8fbc3` · L776–781 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`descentCentres`](37-descentCentres.md#frag-bd6bc47d), [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`signsW`](../LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`paramW`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564)</sub>
+<sub>`frag:17e8fbc3` · L776–781 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`descentCentres`](37-descentCentres.md#frag-bd6bc47d), [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`signsW`](../LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`paramW`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +119,7 @@ TODO(agent): one line saying what this block is.
         sign_descentCentres]
     exact if_congr h_counts.symm rfl rfl
 ```
-<sub>`frag:c9c28273` · L783–804 · uses [`descentCentres`](37-descentCentres.md#frag-bd6bc47d), [`lowering`](../InsertBlock.lean/03-block-and-6-more.md#frag-0661507e), [`card_rowIndex`](../LabelsAndIndexTypes.lean/19-card_rowIndex.md#frag-36f3a5f8), [`rank`](../InsertBlock.lean/03-block-and-6-more.md#frag-f331cfa5), [`card_stem_gridCentres`](../Parameters.lean/31-gridBlocks_succ_left-and-4-more.md#frag-6eab991f), [`entries`](../InsertBlock.lean/03-block-and-6-more.md#frag-4fdc01e9), [`gridCentres`](../Parameters.lean/30-gridCentres-and-1-more.md#frag-e15cb84e), [`paramW`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564) +12 more</sub>
+<sub>`frag:c9c28273` · L783–804 · uses [`descentCentres`](37-descentCentres.md#frag-bd6bc47d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`lowering`](../InsertBlock.lean/03-block-and-6-more.md#frag-0661507e), [`card_rowIndex`](../LabelsAndIndexTypes.lean/19-card_rowIndex.md#frag-36f3a5f8), [`rank`](../InsertBlock.lean/03-block-and-6-more.md#frag-f331cfa5), [`card_stem_gridCentres`](../Parameters.lean/31-gridBlocks_succ_left-and-4-more.md#frag-6eab991f), [`entries`](../InsertBlock.lean/03-block-and-6-more.md#frag-4fdc01e9) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

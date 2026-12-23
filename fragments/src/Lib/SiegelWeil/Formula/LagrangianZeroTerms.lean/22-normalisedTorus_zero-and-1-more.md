@@ -39,6 +39,8 @@ content_hash: f37507f1910f
 
 **Depends on:**
 - [`normalisedTorus`](21-normalisedTorus.md#frag-bd677ef8)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`CompleteSplitting`](02-CompleteSplitting-and-2-more.md#frag-fc89c7d8)
 - [`dyadicDiag`](../../../Adelic/Reduction/MinkowskiTheorems.lean/08-dyadicDiag-and-1-more.md#frag-9adb6295) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -67,7 +69,7 @@ the function space of `Hom(S, T)` is the identity at `x = 0`. -/
 lemma normalisedTorus_zero : normalisedTorus T P 0 = 1 := by
   simp [normalisedTorus, dyadicDiag, ← Pi.one_def, Prod.mk_one_one]
 ```
-<sub>`frag:b31aa82a` · L388–392 · uses [`normalisedTorus`](21-normalisedTorus.md#frag-bd677ef8), [`dyadicDiag`](../../../Adelic/Reduction/MinkowskiTheorems.lean/08-dyadicDiag-and-1-more.md#frag-9adb6295)</sub>
+<sub>`frag:b31aa82a` · L388–392 · uses [`normalisedTorus`](21-normalisedTorus.md#frag-bd677ef8), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`CompleteSplitting`](02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`dyadicDiag`](../../../Adelic/Reduction/MinkowskiTheorems.lean/08-dyadicDiag-and-1-more.md#frag-9adb6295)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ lemma norm_mixedValue_normalisedTorus (y : Matrix m p (𝔸 E)) (f : 𝒮 (S.hom
   simp [normalisedTorus, mixedValue_splitWeil_levi, ideleAbs_det_dyadicDiag_natCast,
     Real.sqrt_sq_eq_abs, Circle.norm_coe, field]
 ```
-<sub>`frag:aac60202` · L395–401 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`mixedValue`](06-mixedValue-and-1-more.md#frag-ed9c390e), [`normalisedTorus`](21-normalisedTorus.md#frag-bd677ef8), [`mixedValue_splitWeil_levi`](19-mixedValue_splitWeil_levi.md#frag-5a5cb7fc), [`ideleAbs_det_dyadicDiag_natCast`](../../../Adelic/Reduction/MinkowskiTheorems.lean/11-ideleAbs_det_dyadicDiag_natCast-and-3-more.md#frag-365c6fc5)</sub>
+<sub>`frag:aac60202` · L395–401 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`mixedValue`](06-mixedValue-and-1-more.md#frag-ed9c390e), [`CompleteSplitting`](02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`normalisedTorus`](21-normalisedTorus.md#frag-bd677ef8), [`mixedValue_splitWeil_levi`](19-mixedValue_splitWeil_levi.md#frag-5a5cb7fc) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

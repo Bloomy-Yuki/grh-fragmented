@@ -37,6 +37,7 @@ content_hash: 5bbc94cc5df3
 
 **Depends on:**
 - [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`conj`](../../../General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`dsCoeff`, `lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
@@ -71,7 +72,7 @@ c_λ(g). -/
 @[simp]
 theorem dsCoeff_neg (hg : l.HasGap h) (g : USign ε) : (-l).dsCoeff g = conj (l.dsCoeff g) := by
 ```
-<sub>`frag:a223b31b` · L135–141 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`conj`](../../../General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e)</sub>
+<sub>`frag:a223b31b` · L135–141 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`conj`](../../../General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +113,7 @@ TODO(agent): one line saying what this block is.
       weightMinors_unitary_neg] using dsCoeff_polar hg.neg k 1 hz
   rw [h_neg, h_pos, integral_conj, map_div₀, Complex.conj_ofReal]
 ```
-<sub>`frag:0790ac3d` · L143–163 · uses [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`two_mul_paramAddRho`](../Defs.lean/13-two_mul_paramAddRho.md#frag-13548a7e), [`HCParam.HasGap.neg`](../Defs.lean/16-HCParam.HasGap.mono-and-2-more.md#frag-bb35acd0), [`twoRho_neg`](../Defs.lean/11-abs_twoRho_le-and-1-more.md#frag-df538362), [`New.exists_polar`](../../../General/LinearAlgebra/PolarDecomposition.lean/05-New.exists_polar.md#frag-e583c842), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) +7 more</sub>
+<sub>`frag:0790ac3d` · L143–163 · uses [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`two_mul_paramAddRho`](../Defs.lean/13-two_mul_paramAddRho.md#frag-13548a7e), [`HCParam.HasGap.neg`](../Defs.lean/16-HCParam.HasGap.mono-and-2-more.md#frag-bb35acd0), [`twoRho_neg`](../Defs.lean/11-abs_twoRho_le-and-1-more.md#frag-df538362), [`New.exists_polar`](../../../General/LinearAlgebra/PolarDecomposition.lean/05-New.exists_polar.md#frag-e583c842), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

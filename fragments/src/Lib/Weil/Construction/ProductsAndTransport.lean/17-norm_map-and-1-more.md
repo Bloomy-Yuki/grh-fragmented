@@ -37,9 +37,13 @@ content_hash: 94ab5d920d20
 
 **Depends on:**
 - [`𝒮`, `vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`map`](15-map.md#frag-0ebb22f8)
+- [`CoordChange`](11-CoordChange.md#frag-1c7d38de)
+- [`norm_transport`](../WeilOperators.lean/39-norm_transport.md#frag-1ff898fc) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`beta_phi`](12-beta_phi.md#frag-1f097f78)
 - [`vacuumFn_apply`](13-vacuumFn_apply.md#frag-87c8ff6c)
+- [`ext`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-433397df) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
 - [`_root_.New.CoordChange.exists_theta_omega_map`](../CanonicalTheta.lean/02-_root_.New.CoordChange.exists_theta_omega_map.md#frag-dcf571a9) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
@@ -62,7 +66,7 @@ D preserves norms. -/
 lemma norm_map (f : 𝒮 V₁) : ‖D.map (V := V) f‖ = ‖f‖ :=
   norm_transport D.beta_phi D.vacuumFn_apply f
 ```
-<sub>`frag:d551513b` · L395–399 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`map`](15-map.md#frag-0ebb22f8), [`beta_phi`](12-beta_phi.md#frag-1f097f78), [`vacuumFn_apply`](13-vacuumFn_apply.md#frag-87c8ff6c)</sub>
+<sub>`frag:d551513b` · L395–399 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`map`](15-map.md#frag-0ebb22f8), [`CoordChange`](11-CoordChange.md#frag-1c7d38de), [`norm_transport`](../WeilOperators.lean/39-norm_transport.md#frag-1ff898fc), [`beta_phi`](12-beta_phi.md#frag-1f097f78), [`vacuumFn_apply`](13-vacuumFn_apply.md#frag-87c8ff6c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +94,7 @@ indicator. -/
 lemma map_vacElem : D.map V₁.vacElem = V.vacElem :=
   ext (map_integral_and_map_vacuum D.beta_phi D.vacuumFn_apply).2
 ```
-<sub>`frag:ad50280c` · L402–409 · uses [`map`](15-map.md#frag-0ebb22f8), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`beta_phi`](12-beta_phi.md#frag-1f097f78), [`vacuumFn_apply`](13-vacuumFn_apply.md#frag-87c8ff6c)</sub>
+<sub>`frag:ad50280c` · L402–409 · uses [`map`](15-map.md#frag-0ebb22f8), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ext`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-433397df), [`beta_phi`](12-beta_phi.md#frag-1f097f78), [`vacuumFn_apply`](13-vacuumFn_apply.md#frag-87c8ff6c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

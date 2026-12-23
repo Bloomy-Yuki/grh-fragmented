@@ -38,9 +38,12 @@ content_hash: 9a2b0794d1e8
 
 **Depends on:**
 - [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`heisenbergOp`, `vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`heisenbergRep`](../HeisenbergModel.lean/18-heisenbergRep.md#frag-d04fe2e9) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`Rep.integrated`](../HeisenbergModel.lean/30-Rep.integrated.md#frag-c69c7eb2) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`modelInner_vacElem`](04-map_integrated_moveBy-and-1-more.md#frag-8c6f3329)
 - [`conj_modelInner`](../HeisenbergModel.lean/24-modelInner_apply-and-1-more.md#frag-8dc8d1ef) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`Rep.map_integrated`](../HeisenbergModel.lean/33-Rep.map_integrated-and-4-more.md#frag-1ca3d092) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
@@ -70,7 +73,7 @@ lemma integrated_moveBy_vacElem_eq_smul (T : Model H →L[ℂ] Model H)
     (hT_heis : ∀ (y : W) (w : Model H), T (heisenbergOp y w) = heisenbergOp (g • y) (T w)) :
     (heisenbergRep.moveBy B g).integrated v vacElem = starRingEnd ℂ (T vacElem 0) • T v := by
 ```
-<sub>`frag:1f393aa1` · L120–129 · uses [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad), [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae), [`heisenbergRep`](../HeisenbergModel.lean/18-heisenbergRep.md#frag-d04fe2e9), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696)</sub>
+<sub>`frag:1f393aa1` · L120–129 · uses [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad), [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae), [`heisenbergRep`](../HeisenbergModel.lean/18-heisenbergRep.md#frag-d04fe2e9), [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696), [`Rep.integrated`](../HeisenbergModel.lean/30-Rep.integrated.md#frag-c69c7eb2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +103,7 @@ TODO(agent): one line saying what this block is.
     _ = T (heisenbergRep.integrated v u) := (map_integrated heisenbergRep T v u hT_heis).symm
     _ = starRingEnd ℂ (T vacElem 0) • T v := by rw [integrated_eq_smul, map_smul, h_overlap]
 ```
-<sub>`frag:27b78588` · L131–140 · uses [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696), [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad), [`modelInner_vacElem`](04-map_integrated_moveBy-and-1-more.md#frag-8c6f3329), [`conj_modelInner`](../HeisenbergModel.lean/24-modelInner_apply-and-1-more.md#frag-8dc8d1ef), [`heisenbergRep`](../HeisenbergModel.lean/18-heisenbergRep.md#frag-d04fe2e9), [`Rep.map_integrated`](../HeisenbergModel.lean/33-Rep.map_integrated-and-4-more.md#frag-1ca3d092), [`integrated_eq_smul`](../HeisenbergModel.lean/34-integrated_eq_smul.md#frag-0033baa3)</sub>
+<sub>`frag:27b78588` · L131–140 · uses [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696), [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad), [`modelInner_vacElem`](04-map_integrated_moveBy-and-1-more.md#frag-8c6f3329), [`conj_modelInner`](../HeisenbergModel.lean/24-modelInner_apply-and-1-more.md#frag-8dc8d1ef), [`heisenbergRep`](../HeisenbergModel.lean/18-heisenbergRep.md#frag-d04fe2e9), [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

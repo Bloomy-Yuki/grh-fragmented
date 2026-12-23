@@ -38,15 +38,20 @@ content_hash: 5a5e8c4969f3
 
 **Depends on:**
 - [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`comp`](../../MixedModel/IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`homSource`](04-homSource.md#frag-d5fe1809)
+- [`zeroTerm`](../../MixedModel/ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`zeroTerm_congr`](../../MixedModel/ZeroTerm.lean/10-zeroTerm_congr.md#frag-f9457b32) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`conjTranspose_J`](../../../Adelic/Unitary/GramMatrix.lean/06-isHermitian_J-and-1-more.md#frag-51c50bc2) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
 - [`zeroTerm_comp`](../../MixedModel/ZeroTerm.lean/08-zeroTerm_comp.md#frag-d01fbe1c) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`zeroTerm_lagrangian_isometrySplitting_comp`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/15-zeroTerm_lagrangian_isometrySplitting_comp.md#frag-35878cea) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`exists_lagrangian_equiv_containing`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/18-exists_lagrangian_equiv_containing.md#frag-8e3a79c9) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`realSlice_zero_comp`](../../../../New/Determinant/Exchange/RemovingPlanes.lean/10-realSlice_zero_comp.md#frag-3e77b38d) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 <!-- /frag:links -->
 
 <a id="frag-7ce6250b"></a>
@@ -65,7 +70,7 @@ lemma zeroTerm_homSource_comp (D' : V₀.Splitting V₁ q) (f : 𝒮 (V.hom T)) 
     ((D.comp D').homSource T).zeroTerm f =
       (D'.homSource T).zeroTerm ((D.homSource T).zeroTerm f) := by
 ```
-<sub>`frag:7ce6250b` · L141–146 · uses [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`comp`](../../MixedModel/IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5), [`homSource`](04-homSource.md#frag-d5fe1809)</sub>
+<sub>`frag:7ce6250b` · L141–146 · uses [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`comp`](../../MixedModel/IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5), [`homSource`](04-homSource.md#frag-d5fe1809), [`zeroTerm`](../../MixedModel/ZeroTerm.lean/04-zeroTerm.md#frag-340f2b24)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +103,7 @@ TODO(agent): one line saying what this block is.
         conjTranspose_fromCols_eq_fromRows_conjTranspose]
   rw [h_zeroTerm_eq, zeroTerm_comp]
 ```
-<sub>`frag:61681181` · L148–160 · uses [`comp`](../../MixedModel/IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5), [`homSource`](04-homSource.md#frag-d5fe1809), [`zeroTerm_congr`](../../MixedModel/ZeroTerm.lean/10-zeroTerm_congr.md#frag-f9457b32), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`conjTranspose_J`](../../../Adelic/Unitary/GramMatrix.lean/06-isHermitian_J-and-1-more.md#frag-51c50bc2), [`zeroTerm_comp`](../../MixedModel/ZeroTerm.lean/08-zeroTerm_comp.md#frag-d01fbe1c)</sub>
+<sub>`frag:61681181` · L148–160 · uses [`comp`](../../MixedModel/IsotropicSplitting.lean/35-comp.md#frag-74fc5ba5), [`Space.Splitting`](../../MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`homSource`](04-homSource.md#frag-d5fe1809), [`zeroTerm_congr`](../../MixedModel/ZeroTerm.lean/10-zeroTerm_congr.md#frag-f9457b32), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`conjTranspose_J`](../../../Adelic/Unitary/GramMatrix.lean/06-isHermitian_J-and-1-more.md#frag-51c50bc2), [`zeroTerm_comp`](../../MixedModel/ZeroTerm.lean/08-zeroTerm_comp.md#frag-d01fbe1c) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

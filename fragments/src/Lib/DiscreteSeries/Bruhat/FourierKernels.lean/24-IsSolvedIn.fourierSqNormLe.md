@@ -40,6 +40,7 @@ content_hash: 16f6ab7f7f80
 - [`IsSolvedIn`](../QuadricBlocks.lean/07-IsSolvedIn.md#frag-2b5b16e2) · `src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`
 - [`FourierSqNormLe`](07-FourierSqNormLe.md#frag-e0aa6c91)
 - [`coordinateBox`](../QuadricBlocks.lean/02-coordinateBox.md#frag-24fe522c) · `src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean`
+- [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`IsSolvedIn.exists_blockChart`](22-IsSolvedIn.exists_blockChart.md#frag-2a27df81)
 - [`exists_inl_inl_eq_of_injective`](20-exists_inl_inl_eq_of_injective.md#frag-31310391)
 - [`blockChart`](13-blockChart.md#frag-c45fed75)
@@ -84,7 +85,7 @@ theorem IsSolvedIn.fourierSqNormLe [DecidableEq ι] [DecidableEq κ] (h' : IsSol
       (volume R' ^ (card κ - card ι - card B') * M' * (volume R ^ (card κ - card ι - card B) * M) *
         (P.kernelBound / P.modulus ξ) ^ card ι) := by
 ```
-<sub>`frag:ce1e77fd` · L459–474 · uses [`IsSolvedIn`](../QuadricBlocks.lean/07-IsSolvedIn.md#frag-2b5b16e2), [`FourierSqNormLe`](07-FourierSqNormLe.md#frag-e0aa6c91), [`coordinateBox`](../QuadricBlocks.lean/02-coordinateBox.md#frag-24fe522c)</sub>
+<sub>`frag:ce1e77fd` · L459–474 · uses [`IsSolvedIn`](../QuadricBlocks.lean/07-IsSolvedIn.md#frag-2b5b16e2), [`FourierSqNormLe`](07-FourierSqNormLe.md#frag-e0aa6c91), [`coordinateBox`](../QuadricBlocks.lean/02-coordinateBox.md#frag-24fe522c), [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -180,7 +181,7 @@ end Place
 
 end New.Floors
 ```
-<sub>`frag:b35f0533` · L476–551 · uses [`IsSolvedIn.exists_blockChart`](22-IsSolvedIn.exists_blockChart.md#frag-2a27df81), [`exists_inl_inl_eq_of_injective`](20-exists_inl_inl_eq_of_injective.md#frag-31310391), [`blockChart`](13-blockChart.md#frag-c45fed75), [`coordinateBox`](../QuadricBlocks.lean/02-coordinateBox.md#frag-24fe522c), [`preimage_blockChart_coordinateBox`](14-preimage_blockChart_coordinateBox.md#frag-7314df9f), [`measurable_lintegral_fourier_integral_kernel`](18-measurable_lintegral_fourier_integral_kernel.md#frag-4fe5591b), [`enorm_integral_fourier_sq_le`](19-enorm_integral_fourier_sq_le.md#frag-bbb32d9a), [`star_blockChart_dotProduct_mulVec`](21-star_blockChart_dotProduct_mulVec.md#frag-791898d6) +6 more</sub>
+<sub>`frag:b35f0533` · L476–551 · uses [`IsSolvedIn.exists_blockChart`](22-IsSolvedIn.exists_blockChart.md#frag-2a27df81), [`exists_inl_inl_eq_of_injective`](20-exists_inl_inl_eq_of_injective.md#frag-31310391), [`blockChart`](13-blockChart.md#frag-c45fed75), [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028), [`coordinateBox`](../QuadricBlocks.lean/02-coordinateBox.md#frag-24fe522c), [`preimage_blockChart_coordinateBox`](14-preimage_blockChart_coordinateBox.md#frag-7314df9f), [`measurable_lintegral_fourier_integral_kernel`](18-measurable_lintegral_fourier_integral_kernel.md#frag-4fe5591b), [`enorm_integral_fourier_sq_le`](19-enorm_integral_fourier_sq_le.md#frag-bbb32d9a) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

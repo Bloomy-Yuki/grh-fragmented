@@ -37,6 +37,7 @@ content_hash: db388b37fea2
 
 **Depends on:**
 - [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1)
+- [`Chart`](05-Chart.md#frag-d6ef49e9)
 - [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`frobEnd_mem`](31-frobEnd_mem.md#frag-1d72d23c)
 - [`E`](20-E.md#frag-8b1e2845)
@@ -90,7 +91,7 @@ TODO(agent): one line saying what this block is.
 /-- For a chart, the ring endomorphism of S obtained by restricting the Frobenius φ of A_inf. -/
 def φ : c.S →+* c.S := (frobEnd.comp c.S.val.1).codRestrict c.S c.frobEnd_mem
 ```
-<sub>`frag:ad1c3e46` · L562–563 · uses [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f), [`frobEnd_mem`](31-frobEnd_mem.md#frag-1d72d23c)</sub>
+<sub>`frag:ad1c3e46` · L562–563 · uses [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](05-Chart.md#frag-d6ef49e9), [`frobEnd`](../../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f), [`frobEnd_mem`](31-frobEnd_mem.md#frag-1d72d23c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +114,7 @@ TODO(agent): one line saying what this block is.
 X^e A + p and φ = `c.φ` is the Frobenius of S. -/
 def frobE (n : ℕ) : c.S := (c.φ ^ n) c.E
 ```
-<sub>`frag:55da642f` · L566–568 · uses [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`φ`](#frag-ad1c3e46), [`E`](20-E.md#frag-8b1e2845)</sub>
+<sub>`frag:55da642f` · L566–568 · uses [`S`](11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](05-Chart.md#frag-d6ef49e9), [`φ`](#frag-ad1c3e46), [`E`](20-E.md#frag-8b1e2845)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

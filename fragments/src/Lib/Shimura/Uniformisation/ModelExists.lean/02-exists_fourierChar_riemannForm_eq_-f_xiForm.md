@@ -39,10 +39,13 @@ content_hash: fd6675099818
 **Depends on:**
 - [`FinComplexSpace`](../../ComplexTheta/AppellHumbertData.lean/04-FinComplexSpace.md#frag-1003025b) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Uniformisation`](../HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
-- [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`groupScheme`, `ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`FullLevelStructure`](../../ThetaModuli/ThetaFamilyRigidity.lean/19-FullLevelStructure.md#frag-07368d3f) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`torsionClass`](../AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-92b20bca) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`frameCoords`, `toRealVectors`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-ab0decc8) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
@@ -90,7 +93,7 @@ lemma exists_fourierChar_riemannForm_eq_ψf_xiForm {V : Type} [FinComplexSpace V
           (toRealVectors z)) =
         ψf E (xiForm D.ξ ((finAdeleIncl ℚ E ε • mᴴ * m) *ᵥ frameCoords 1 y) (frameCoords 1 z)) := by
 ```
-<sub>`frag:45b7d39d` · L48–64 · uses [`FinComplexSpace`](../../ComplexTheta/AppellHumbertData.lean/04-FinComplexSpace.md#frag-1003025b), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Uniformisation`](../HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`torsionClass`](../AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-92b20bca), [`frameCoords`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-ab0decc8) +9 more</sub>
+<sub>`frag:45b7d39d` · L48–64 · uses [`FinComplexSpace`](../../ComplexTheta/AppellHumbertData.lean/04-FinComplexSpace.md#frag-1003025b), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Uniformisation`](../HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -145,7 +148,7 @@ TODO(agent): one line saying what this block is.
         simp [star_trivial, xiForm, star_mulVec_dotProduct, ← nsmul_eq_mul, mul_left_comm,
           mulVec_smul, smul_mulVec]
 ```
-<sub>`frag:d45b0b98` · L66–100 · uses [`exists_forall_mul_mem_Ô`](../../../Adelic/Adeles/Basic.lean/53-exists_forall_mul_mem_O.md#frag-149567a6), [`frameCoords`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-ab0decc8), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`torsionClass`](../AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-92b20bca), [`torsionClass_eq_zero`](../AdelicFrames.lean/12-torsionClass_eq_iff-and-4-more.md#frag-0930050b), [`FullLevelStructure.exists_isTranslationLift`](../../ThetaModuli/ThetaFamilyRigidity.lean/25-FullLevelStructure.exists_isTranslationLift.md#frag-67ebecbd), [`ψf`](../../../Adelic/Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d), [`finAdeleIncl`](../../../Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-2fe2293e) +4 more</sub>
+<sub>`frag:d45b0b98` · L66–100 · uses [`FullLevelStructure`](../../ThetaModuli/ThetaFamilyRigidity.lean/19-FullLevelStructure.md#frag-07368d3f), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`exists_forall_mul_mem_Ô`](../../../Adelic/Adeles/Basic.lean/53-exists_forall_mul_mem_O.md#frag-149567a6), [`frameCoords`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-ab0decc8), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`torsionClass`](../AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-92b20bca) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

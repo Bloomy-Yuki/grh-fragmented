@@ -38,6 +38,8 @@ content_hash: 532bbc732ec2
 
 **Depends on:**
 - [`Ambient`, `ainfLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`wittPairing`](02-wittPairing-and-1-more.md#frag-35113145)
 - [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`mk_one_mem_ainfLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/38-mk_one_mem_ainfLattice-and-1-more.md#frag-e1f4becf) · `src/Lib/PadicHodge/Kisin/Modules.lean`
@@ -64,7 +66,7 @@ lemma wittPairing_mem_ainfLattice {x : L.Ambient}
   LinearMap.BilinMap.apply_apply_mem_of_mem_span C.ainfLattice _ _
     ((wittPairing b).restrictScalars₁₂ Ainf Ainf) (by simp [mk_one_mem_ainfLattice]) y x hy hx
 ```
-<sub>`frag:a06d4dee` · L542–549 · uses [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`ainfLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-ebcc57bb), [`wittPairing`](02-wittPairing-and-1-more.md#frag-35113145), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`mk_one_mem_ainfLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/38-mk_one_mem_ainfLattice-and-1-more.md#frag-e1f4becf)</sub>
+<sub>`frag:a06d4dee` · L542–549 · uses [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`ainfLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-ebcc57bb), [`wittPairing`](02-wittPairing-and-1-more.md#frag-35113145), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`mk_one_mem_ainfLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/38-mk_one_mem_ainfLattice-and-1-more.md#frag-e1f4becf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

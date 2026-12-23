@@ -38,18 +38,25 @@ content_hash: 50a0231a017c
 
 **Depends on:**
 - [`IsFillingData`](../../MainTerm/FillingLevel.lean/05-IsFillingData.md#frag-5a8c8e4c) · `src/New/Spanning/MainTerm/FillingLevel.lean`
-- [`placeFiber`](17-placeFiber-and-1-more.md#frag-3635648f)
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`placeFiber`](17-placeFiber-and-1-more.md#frag-3635648f)
 - [`PlaceData.massIntegral`](../BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-d167e6a4) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`toFibers`](20-toFibers.md#frag-bb827fa6)
 - [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f) · `src/New/Spanning/Frames/Levels.lean`
 - [`measurableEmbedding_toFibers`](26-measurableEmbedding_toFibers.md#frag-2667b951)
 - [`toFibers_surjective`](22-toFibers_surjective.md#frag-255bbef0)
 - [`exists_eq_smul_haar`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/33-exists_eq_smul_haar.md#frag-b86095a5) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
+- [`IntegralPlace.extendedBesselChar`](../BesselVector.lean/02-IntegralPlace.extendedBesselChar.md#frag-9e182106) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`extendedBesselChar_eq_prod_toFibers`](27-extendedBesselChar_eq_prod_toFibers.md#frag-ca9a12bb)
 - [`IsFillingData.levelUnit_eq_map_evalFiber`](28-IsFillingData.levelUnit_eq_map_evalFiber.md#frag-af82bd79)
 - [`lintegral_pi_prod`](../../../../Lib/General/Measure/IntegralOperators.lean/11-lintegral_pi_prod.md#frag-7af62d43) · `src/Lib/General/Measure/IntegralOperators.lean`
+- [`isHaarMeasure_groupMeasure`](../StandardLevel.lean/37-isHaarMeasure_groupMeasure.md#frag-04698272) · `src/New/Spanning/Frames/StandardLevel.lean`
 
 **Used by:**
 - [`IsFillingData.massIntegral_pi_mul_le`](30-IsFillingData.massIntegral_pi_mul_le.md#frag-0db973ad)
@@ -81,7 +88,7 @@ lemma IsFillingData.exists_massIntegral_pi_eq (h : S.IsFillingData T F)
       F.groupMeasure ((Subgroup.pi .univ Y).comap (S.toFibers T blk)) =
         t * ∏ i : ι, (F' i).groupMeasure (Y i) := by
 ```
-<sub>`frag:7d8ea7d2` · L739–754 · uses [`IsFillingData`](../../MainTerm/FillingLevel.lean/05-IsFillingData.md#frag-5a8c8e4c), [`placeFiber`](17-placeFiber-and-1-more.md#frag-3635648f), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`PlaceData.massIntegral`](../BesselVector.lean/09-PlaceData.IntermediateGroup-and-2-more.md#frag-d167e6a4), [`toFibers`](20-toFibers.md#frag-bb827fa6), [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f)</sub>
+<sub>`frag:7d8ea7d2` · L739–754 · uses [`IsFillingData`](../../MainTerm/FillingLevel.lean/05-IsFillingData.md#frag-5a8c8e4c), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -147,7 +154,7 @@ TODO(agent): one line saying what this block is.
         simp only [PlaceData.massIntegral, f]
   · rw [coe_comap, coe_pi, ← h_emb.map_apply, ht, Measure.smul_apply, Measure.pi_pi, smul_eq_mul]
 ```
-<sub>`frag:a9a2fce8` · L756–801 · uses [`toFibers`](20-toFibers.md#frag-bb827fa6), [`measurableEmbedding_toFibers`](26-measurableEmbedding_toFibers.md#frag-2667b951), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`placeFiber`](17-placeFiber-and-1-more.md#frag-3635648f), [`groupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-fff6d33f), [`toFibers_surjective`](22-toFibers_surjective.md#frag-255bbef0), [`exists_eq_smul_haar`](../../../../Lib/Adelic/QuotientMeasure/Basic.lean/33-exists_eq_smul_haar.md#frag-b86095a5) +4 more</sub>
+<sub>`frag:a9a2fce8` · L756–801 · uses [`toFibers`](20-toFibers.md#frag-bb827fa6), [`measurableEmbedding_toFibers`](26-measurableEmbedding_toFibers.md#frag-2667b951), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`latticeMiddle`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: c191f3f11991
 **Depends on:**
 - [`Exponents`, `twoBlock`](02-Exponents-and-2-more.md#frag-67db6330)
 - [`translatesIn`](06-translatesIn.md#frag-1ec27a7a)
+- [`FrobeniusCycle`](04-FrobeniusCycle.md#frag-8206d67e)
 - [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`defectWeight`, `depth`](05-P-and-9-more.md#frag-ebf857df)
 
@@ -56,6 +57,8 @@ content_hash: c191f3f11991
 - [`specializeShallow_polyOfCoeffs_mem_vanishingIdeal_pow`](../Depth.lean/26-specializeShallow_polyOfCoeffs_mem_vanishingIdeal_pow.md#frag-3ce45159) · `src/New/UpperBound/ElementaryDivisors/Depth.lean`
 - [`exists_le_weight_of_mem_deepForms`](../Depth.lean/27-exists_le_weight_of_mem_deepForms.md#frag-cb0ac562) · `src/New/UpperBound/ElementaryDivisors/Depth.lean`
 - [`New.FrobeniusCycle.sum_finrank_deepForms_le`](../Depth.lean/33-New.FrobeniusCycle.sum_finrank_deepForms_le.md#frag-cb6472ca) · `src/New/UpperBound/ElementaryDivisors/Depth.lean`
+- [`exists_originFunctions_factorization_det_dvd`](../Edges.lean/36-exists_originFunctions_factorization_det_dvd.md#frag-a759e476) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`IsLargeDegree.exists_basis_det_dvd`](../ElementaryDivisorTheorem.lean/41-IsLargeDegree.exists_basis_det_dvd.md#frag-c387b5eb) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-df02f376"></a>
@@ -74,7 +77,7 @@ abbrev defectConditions (I : Ideal R) (h : ℝ) : Submodule R (Exponents N k n �
   T.translatesIn n (twoBlock k a') I
     {β : Exponents N k n | ∃ i : ZMod N, h < (exponentOf β).weight (T.defectWeight i a a')}
 ```
-<sub>`frag:df02f376` · L201–206 · uses [`Exponents`](02-Exponents-and-2-more.md#frag-67db6330), [`translatesIn`](06-translatesIn.md#frag-1ec27a7a), [`twoBlock`](02-Exponents-and-2-more.md#frag-c344fdf3), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0), [`defectWeight`](05-P-and-9-more.md#frag-ebf857df)</sub>
+<sub>`frag:df02f376` · L201–206 · uses [`Exponents`](02-Exponents-and-2-more.md#frag-67db6330), [`translatesIn`](06-translatesIn.md#frag-1ec27a7a), [`FrobeniusCycle`](04-FrobeniusCycle.md#frag-8206d67e), [`twoBlock`](02-Exponents-and-2-more.md#frag-c344fdf3), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0), [`defectWeight`](05-P-and-9-more.md#frag-ebf857df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +101,7 @@ all monomials of ρ(g)F have depth (`New.FrobeniusCycle.depth`, for r) at least 
 abbrev deepForms (k n r d : ℕ) : Submodule R (Exponents N k n → R) :=
   T.translatesIn n 0 ⊥ {β : Exponents N k n | T.depth k n r β < d}
 ```
-<sub>`frag:9813c45f` · L209–212 · uses [`Exponents`](02-Exponents-and-2-more.md#frag-67db6330), [`translatesIn`](06-translatesIn.md#frag-1ec27a7a), [`depth`](05-P-and-9-more.md#frag-c61c75f9)</sub>
+<sub>`frag:9813c45f` · L209–212 · uses [`Exponents`](02-Exponents-and-2-more.md#frag-67db6330), [`translatesIn`](06-translatesIn.md#frag-1ec27a7a), [`FrobeniusCycle`](04-FrobeniusCycle.md#frag-8206d67e), [`depth`](05-P-and-9-more.md#frag-c61c75f9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 662d32f07a34
 **Source:** [`src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean` L354–371](../../../../../../src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean#L354-L371) · **File overview:** [ImaginaryQuadraticField.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`charP_quotient`, `q_eq_pow_inertiaDeg`](21-exists_natCast_mem-and-3-more.md#frag-148ab7bf)
 - [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 
@@ -61,7 +62,7 @@ lemma inertiaDeg_dvd_iff_forall_pow_eq (hw : (p : 𝓞 F) ∈ w.asIdeal) (n : �
     w.asIdeal.inertiaDeg ℤ ∣ n ↔
       ∀ x : 𝓞 F, Ideal.Quotient.mk w.asIdeal x ^ p ^ n = Ideal.Quotient.mk w.asIdeal x := by
 ```
-<sub>`frag:e9979411` · L354–359</sub>
+<sub>`frag:e9979411` · L354–359 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
     _ ↔ ∀ x : 𝓞 F, Ideal.Quotient.mk w.asIdeal x ^ p ^ n = Ideal.Quotient.mk w.asIdeal x := by
       simp [AlgHom.ext_iff, mk_surjective.forall, coe_frobeniusAlgHom]
 ```
-<sub>`frag:577f76ad` · L361–371 · uses [`charP_quotient`](21-exists_natCast_mem-and-3-more.md#frag-148ab7bf), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`q_eq_pow_inertiaDeg`](21-exists_natCast_mem-and-3-more.md#frag-73af03ea)</sub>
+<sub>`frag:577f76ad` · L361–371 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`charP_quotient`](21-exists_natCast_mem-and-3-more.md#frag-148ab7bf), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`q_eq_pow_inertiaDeg`](21-exists_natCast_mem-and-3-more.md#frag-73af03ea)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

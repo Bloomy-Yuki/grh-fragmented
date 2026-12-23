@@ -41,8 +41,9 @@ content_hash: ec353d87d364
 - [`H.add`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-96489a94) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`HasPartitions.hasZariskiDescent`](../Etale/DenseSubfunctors.lean/24-HasPartitions.hasZariskiDescent.md#frag-4c519938) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`hasPartitions_locConstCoeff`](../Etale/DenseSubfunctors.lean/28-hasPartitions_locConstCoeff.md#frag-74af6021) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
-- [`killingMaps`](21-IdealFamily-and-1-more.md#frag-8647e036)
+- [`killingMaps`, `IdealFamily`](21-IdealFamily-and-1-more.md#frag-8647e036)
 - [`surjective_restrict_of_quotient_sieve`](07-surjective_restrict_of_quotient_sieve.md#frag-39c71f7f)
+- [`AbFunctor`](../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCohomEquiv.of_isIso`](../Etale/Basic.lean/37-mapExactFunctor_restrictAlong_id-and-3-more.md#frag-ce7dc077) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`comapAddMonoidHom_surjective_of_isComparableRing`](../../PadicComparison/Descent/TestCategory.lean/24-comapAddMonoidHom_surjective_of_isComparableRing.md#frag-1031bec9) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`exists_locConst_eq_const`](30-exists_locConst_eq_const.md#frag-61905323)
@@ -110,7 +111,7 @@ def Theory.locallyConstant : Theory (𝟭 (TestOver A)) where
     refine ⟨a, fun h ↦ ha (mk_ker.ge h), fun d f hf ↦ (h_const d f hf).trans ?_⟩
     exact congr(⟨.const _ (($h_zero).1.1 _)⟩)
 ```
-<sub>`frag:2195e6c8` · L732–767 · uses [`Theory`](22-Theory.md#frag-faff0a9f), [`TestOver`](19-InvertsPrime-and-4-more.md#frag-42ca373d), [`locConstAlong`](19-InvertsPrime-and-4-more.md#frag-e376fe5f), [`H.add`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-96489a94), [`HasPartitions.hasZariskiDescent`](../Etale/DenseSubfunctors.lean/24-HasPartitions.hasZariskiDescent.md#frag-4c519938), [`hasPartitions_locConstCoeff`](../Etale/DenseSubfunctors.lean/28-hasPartitions_locConstCoeff.md#frag-74af6021), [`killingMaps`](21-IdealFamily-and-1-more.md#frag-8647e036), [`surjective_restrict_of_quotient_sieve`](07-surjective_restrict_of_quotient_sieve.md#frag-39c71f7f) +3 more</sub>
+<sub>`frag:2195e6c8` · L732–767 · uses [`Theory`](22-Theory.md#frag-faff0a9f), [`TestOver`](19-InvertsPrime-and-4-more.md#frag-42ca373d), [`locConstAlong`](19-InvertsPrime-and-4-more.md#frag-e376fe5f), [`H.add`](../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-96489a94), [`HasPartitions.hasZariskiDescent`](../Etale/DenseSubfunctors.lean/24-HasPartitions.hasZariskiDescent.md#frag-4c519938), [`hasPartitions_locConstCoeff`](../Etale/DenseSubfunctors.lean/28-hasPartitions_locConstCoeff.md#frag-74af6021), [`killingMaps`](21-IdealFamily-and-1-more.md#frag-8647e036), [`IdealFamily`](21-IdealFamily-and-1-more.md#frag-75bdbdb9) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

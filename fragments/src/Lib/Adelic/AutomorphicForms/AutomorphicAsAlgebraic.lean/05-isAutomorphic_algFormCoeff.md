@@ -36,18 +36,23 @@ content_hash: bfb7d87a8bcd
 **Source:** [`src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean` L93–113](../../../../../../src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean#L93-L113) · **File overview:** [AutomorphicAsAlgebraic.lean](README.md)
 
 **Depends on:**
+- [`AlgForm`, `algFormCoeff`, `Space.weightRep`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`Space.IsStd`](../../../Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0) · `src/Lib/Weil/Construction/ThetaJets.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`IsAutomorphic`](../Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
-- [`algFormCoeff`, `Space.weightRep`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-977d2b45) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`rightStabilizer`](../../Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`isLocallyConstant_of_eventually_mul`](../../Hecke/Basic.lean/09-isLocallyConstant_of_eventually_mul.md#frag-06a73a11) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`continuous_conjWeylMatrix`](03-continuous_conjWeylMatrix.md#frag-e7bfe324)
 - [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
+- [`toAlgFormFun_ofAlgForm`](09-toAlgFormFun_ofAlgForm.md#frag-537a61e5)
+- [`isForm_ofAlgForm`](10-isForm_ofAlgForm.md#frag-3d79af55)
 - [`integral_mul_eq_classIntegral`](18-integral_mul_eq_classIntegral.md#frag-b233fba0)
+- [`isAutomorphic_algFormCoeff_blockEmb`](../BlockPeriods.lean/04-isAutomorphic_algFormCoeff_blockEmb.md#frag-b8d43944) · `src/Lib/Adelic/AutomorphicForms/BlockPeriods.lean`
 - [`integral_theta_mul_algFormCoeff_add`](../../../Weil/CompactLift/DefiniteThetaLift.lean/06-integral_theta_mul_algFormCoeff_add.md#frag-a3b91b87) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
 - [`isThetaLift_thetaKernel`](../../../Weil/CompactLift/DefiniteThetaLift.lean/07-isThetaLift_thetaKernel.md#frag-614e688c) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
 - [`isEquivariant_sourceFn`](../../../Weil/Periods/Equivariant.lean/27-isEquivariant_sourceFn.md#frag-6b3453ed) · `src/Lib/Weil/Periods/Equivariant.lean`
@@ -56,6 +61,7 @@ content_hash: bfb7d87a8bcd
 - [`DescentPair.normalizedDescent_mul_eq_normalizedDescent_formAction`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/04-DescentPair.normalizedDescent_mul_eq_normalizedDescent_formA.md#frag-ec473cd1) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
 - [`isAutomorphic_star_algFormCoeff`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/61-isAutomorphic_star_algFormCoeff.md#frag-4a79ef11) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`stdClassSum_gramForm_eq_zero`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/06-stdClassSum_gramForm_eq_zero.md#frag-9bb7998f) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`integrable_algFormCoeff_mul_theta_tripleWeil`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/02-integrable_algFormCoeff_mul_theta_tripleWeil.md#frag-b6d71e54) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-b4d46207"></a>
@@ -74,7 +80,7 @@ translation is open). For every linear functional L, the function g ↦ L(ρ(g_�
 lemma isAutomorphic_algFormCoeff [hV : V.IsStd] {L : (WeylIndex n κ → ℂ) →ₗ[ℂ] ℂ} :
     V.IsAutomorphic (algFormCoeff s L φ) := by
 ```
-<sub>`frag:b4d46207` · L93–98 · uses [`Space.IsStd`](../../../Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`IsAutomorphic`](../Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41), [`algFormCoeff`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-977d2b45)</sub>
+<sub>`frag:b4d46207` · L93–98 · uses [`AlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`Space.IsStd`](../../../Weil/Construction/ThetaJets.lean/02-Space.IsStd-and-3-more.md#frag-8e3bb6d0), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`IsAutomorphic`](../Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41), [`algFormCoeff`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-977d2b45)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +114,7 @@ TODO(agent): one line saying what this block is.
         weightRep κ e (stdSpace E n) γ (φ.val g.2) := φ_rat γ g.2
     simp [algFormCoeff_apply, weightRep, h_rat]
 ```
-<sub>`frag:f6680e5e` · L100–113 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`rightStabilizer`](../../Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51), [`isLocallyConstant_of_eventually_mul`](../../Hecke/Basic.lean/09-isLocallyConstant_of_eventually_mul.md#frag-06a73a11), [`continuous_conjWeylMatrix`](03-continuous_conjWeylMatrix.md#frag-e7bfe324), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Space.weightRep`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca)</sub>
+<sub>`frag:f6680e5e` · L100–113 · uses [`AlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`rightStabilizer`](../../Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51), [`isLocallyConstant_of_eventually_mul`](../../Hecke/Basic.lean/09-isLocallyConstant_of_eventually_mul.md#frag-06a73a11), [`continuous_conjWeylMatrix`](03-continuous_conjWeylMatrix.md#frag-e7bfe324), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Space.weightRep`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-20ed14ca), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

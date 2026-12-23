@@ -38,6 +38,7 @@ content_hash: 9e9d441e8dd2
 **Depends on:**
 - [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`boxProd`](../../../Weil/Construction/ProductsAndTransport.lean/06-boxProd.md#frag-fde710aa) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
@@ -75,7 +76,7 @@ def doubleDatum : 𝒮 (S.hom T) →L⋆[ℂ] 𝒮 (S.hom T) →L[ℂ] 𝒮 ((S.
   (Space.boxProd homSigns_sum_source).flip.comp
     (negSourceFactor S T • negSource.map (V := S.neg.hom T))
 ```
-<sub>`frag:c5322794` · L79–84 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e), [`boxProd`](../../../Weil/Construction/ProductsAndTransport.lean/06-boxProd.md#frag-fde710aa), [`homSigns_sum_source`](../../../Weil/DualPair/FiniteAction.lean/16-homSigns_sum_source-and-2-more.md#frag-3f2b5332), [`negSourceFactor`](02-negSourceFactor.md#frag-15801a04), [`negSource`](../../../Weil/DualPair/FiniteAction.lean/20-negSource.md#frag-570f7310)</sub>
+<sub>`frag:c5322794` · L79–84 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/38-neg.md#frag-df78407e), [`boxProd`](../../../Weil/Construction/ProductsAndTransport.lean/06-boxProd.md#frag-fde710aa), [`homSigns_sum_source`](../../../Weil/DualPair/FiniteAction.lean/16-homSigns_sum_source-and-2-more.md#frag-3f2b5332), [`negSourceFactor`](02-negSourceFactor.md#frag-15801a04) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

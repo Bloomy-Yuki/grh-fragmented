@@ -39,17 +39,20 @@ content_hash: 3544a3dacf41
 **Depends on:**
 - [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`weilOp`](02-weilOp.md#frag-fe7061a9)
+- [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`weilOp_one`](08-weilOp_one.md#frag-3b7accce)
 - [`weilOp_inv_mul_weilOp_mul_weilOp`](06-weilOp_inv_mul_weilOp_mul_weilOp.md#frag-de41677d)
-- [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`heisenbergOp`, `vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`conj_modelInner`](../HeisenbergModel.lean/24-modelInner_apply-and-1-more.md#frag-8dc8d1ef) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`modelInner_heisenbergOp_vacElem`](../HeisenbergModel.lean/26-modelInner_heisenbergOp_vacElem.md#frag-6814432f) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`map_integrated_moveBy`](04-map_integrated_moveBy-and-1-more.md#frag-e55e0fe8)
 - [`Rep.map_integrated_eq_integral`](../HeisenbergModel.lean/31-Rep.integrated_apply-and-1-more.md#frag-e0790c01) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
-- [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`norm_cocycle_eq_one`](../FiniteCocycle.lean/10-norm_cocycle_eq_one.md#frag-5f09872f) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
 <!-- /frag:links -->
 
 <a id="frag-8a410531"></a>
@@ -67,7 +70,7 @@ TODO(agent): one line saying what this block is.
 lemma modelInner_weilOp (hc_one : c g 1 = 1) :
     modelInner (weilOp B g v) (weilOp B g w) = modelInner v w := by
 ```
-<sub>`frag:8a410531` · L223–227 · uses [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad), [`weilOp`](02-weilOp.md#frag-fe7061a9)</sub>
+<sub>`frag:8a410531` · L223–227 · uses [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad), [`weilOp`](02-weilOp.md#frag-fe7061a9), [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +106,7 @@ TODO(agent): one line saying what this block is.
           MultiplierAction.Δ_inv]
   rw [h_adjoint, h_inv, conj_modelInner]
 ```
-<sub>`frag:489e6904` · L229–244 · uses [`weilOp`](02-weilOp.md#frag-fe7061a9), [`weilOp_one`](08-weilOp_one.md#frag-3b7accce), [`weilOp_inv_mul_weilOp_mul_weilOp`](06-weilOp_inv_mul_weilOp_mul_weilOp.md#frag-de41677d), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad), [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696), [`conj_modelInner`](../HeisenbergModel.lean/24-modelInner_apply-and-1-more.md#frag-8dc8d1ef) +4 more</sub>
+<sub>`frag:489e6904` · L229–244 · uses [`weilOp`](02-weilOp.md#frag-fe7061a9), [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`weilOp_one`](08-weilOp_one.md#frag-3b7accce), [`weilOp_inv_mul_weilOp_mul_weilOp`](06-weilOp_inv_mul_weilOp_mul_weilOp.md#frag-de41677d), [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a), [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

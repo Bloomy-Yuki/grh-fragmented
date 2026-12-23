@@ -42,12 +42,12 @@ content_hash: 4216ad7f2cf1
 
 **Depends on:**
 - [`HeckeChar.IsSplitting`](05-HeckeChar.IsSplitting.md#frag-310937a6)
+- [`HeckeChar`, `AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-0215137d) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`_root_.New.HeckeChar.IsSplitting.autChar`](08-_root_.New.HeckeChar.IsSplitting.autChar.md#frag-202f25fb)
 - [`_root_.New.HeckeChar.isSplitting_iff`](07-_root_.New.HeckeChar.isSplitting_iff.md#frag-4cc37c0e)
 - [`AutChar.spaceChar`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`WeilData.upsilonU1`](../../../Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`baseChange_upsilonU1`](../SplitTameCharacters.lean/07-baseChange_upsilonU1.md#frag-b31744e0) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
-- [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`negCount`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`negCount_neg_add`](../../../DiscreteSeries/FlenstedJensen/Defs.lean/09-negCount_neg_add-and-4-more.md#frag-30ce076b) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
@@ -68,7 +68,7 @@ TODO(agent): one line saying what this block is.
 lemma spaceChar_autChar (h_split : χ.IsSplitting k) : h_split.autChar.spaceChar k = χ :=
   (HeckeChar.isSplitting_iff.mp h_split).choose_spec.left
 ```
-<sub>`frag:6e5f1d9b` · L138–139 · uses [`HeckeChar.IsSplitting`](05-HeckeChar.IsSplitting.md#frag-310937a6), [`_root_.New.HeckeChar.IsSplitting.autChar`](08-_root_.New.HeckeChar.IsSplitting.autChar.md#frag-202f25fb), [`_root_.New.HeckeChar.isSplitting_iff`](07-_root_.New.HeckeChar.isSplitting_iff.md#frag-4cc37c0e)</sub>
+<sub>`frag:6e5f1d9b` · L138–139 · uses [`HeckeChar.IsSplitting`](05-HeckeChar.IsSplitting.md#frag-310937a6), [`HeckeChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-0215137d), [`_root_.New.HeckeChar.IsSplitting.autChar`](08-_root_.New.HeckeChar.IsSplitting.autChar.md#frag-202f25fb), [`_root_.New.HeckeChar.isSplitting_iff`](07-_root_.New.HeckeChar.isSplitting_iff.md#frag-4cc37c0e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +92,7 @@ and of `ν'` at rank `l`, as for an orthogonal sum of spaces. -/
 lemma spaceChar_mul : (ν * ν').spaceChar (k + l) = ν.spaceChar k * ν'.spaceChar l := by
   rw [spaceChar, map_mul, pow_add, mul_mul_mul_comm, spaceChar, spaceChar]
 ```
-<sub>`frag:6b7359aa` · L142–145 · uses [`AutChar.spaceChar`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9)</sub>
+<sub>`frag:6b7359aa` · L142–145 · uses [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`AutChar.spaceChar`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +119,7 @@ lemma spaceChar_inv_mul_upsilonU1_pow : (ν⁻¹ * upsilonU1 ^ k).spaceChar k = 
   simp only [spaceChar, map_mul, map_inv, map_pow, baseChange_upsilonU1, mul_inv]
   group
 ```
-<sub>`frag:2c02bc54` · L148–154 · uses [`WeilData.upsilonU1`](../../../Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`AutChar.spaceChar`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9), [`baseChange_upsilonU1`](../SplitTameCharacters.lean/07-baseChange_upsilonU1.md#frag-b31744e0)</sub>
+<sub>`frag:2c02bc54` · L148–154 · uses [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`WeilData.upsilonU1`](../../../Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`AutChar.spaceChar`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9), [`baseChange_upsilonU1`](../SplitTameCharacters.lean/07-baseChange_upsilonU1.md#frag-b31744e0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -146,7 +146,7 @@ lemma spaceChar_add_two_mul : (ν * upsilonU1 ^ l).spaceChar (k + 2 * l) = ν.sp
   simp only [spaceChar, map_mul, map_pow, baseChange_upsilonU1]
   group
 ```
-<sub>`frag:4109fe46` · L157–163 · uses [`WeilData.upsilonU1`](../../../Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`AutChar.spaceChar`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9), [`baseChange_upsilonU1`](../SplitTameCharacters.lean/07-baseChange_upsilonU1.md#frag-b31744e0)</sub>
+<sub>`frag:4109fe46` · L157–163 · uses [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`WeilData.upsilonU1`](../../../Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`AutChar.spaceChar`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-4ba936b9), [`baseChange_upsilonU1`](../SplitTameCharacters.lean/07-baseChange_upsilonU1.md#frag-b31744e0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

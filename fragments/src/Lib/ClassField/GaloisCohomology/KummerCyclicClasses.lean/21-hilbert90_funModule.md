@@ -40,6 +40,8 @@ content_hash: 80bee2ae1294
 - [`unitsModule`](06-unitsModule-and-3-more.md#frag-ad41d816)
 - [`hilbert90_unitsRep`](17-hilbert90_unitsRep.md#frag-42be7166)
 - [`shapiro_H1`](../ShapiroCorestriction.lean/09-shapiro_H1.md#frag-69db1363) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
+- [`funModule`](../ContinuousCocycles.lean/36-funModule-and-1-more.md#frag-a18df1c0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`shapiroZ1`](../ShapiroCorestriction.lean/06-shapiroZ1-and-2-more.md#frag-1aaf7035) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
 
 **Used by:**
 - [`QZChar.exists_eq_cyclicClass_of_resH2_eq_zero`](22-QZChar.exists_eq_cyclicClass_of_resH2_eq_zero.md#frag-24665466)
@@ -65,7 +67,7 @@ private lemma hilbert90_funModule (U : OpenSubgroup Γ)
       ∀ g : Γ, F.val g = ((unitsModule Γ).funModule U.toSubgroup).ρ g n - n :=
   (hilbert90_unitsRep ((unitsModule Γ).shapiroZ1 U F)).elim (shapiro_H1 U F)
 ```
-<sub>`frag:1702a38a` · L553–561 · uses [`Z1`](../ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`unitsModule`](06-unitsModule-and-3-more.md#frag-ad41d816), [`hilbert90_unitsRep`](17-hilbert90_unitsRep.md#frag-42be7166), [`shapiro_H1`](../ShapiroCorestriction.lean/09-shapiro_H1.md#frag-69db1363)</sub>
+<sub>`frag:1702a38a` · L553–561 · uses [`Z1`](../ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`unitsModule`](06-unitsModule-and-3-more.md#frag-ad41d816), [`hilbert90_unitsRep`](17-hilbert90_unitsRep.md#frag-42be7166), [`shapiro_H1`](../ShapiroCorestriction.lean/09-shapiro_H1.md#frag-69db1363), [`funModule`](../ContinuousCocycles.lean/36-funModule-and-1-more.md#frag-a18df1c0), [`shapiroZ1`](../ShapiroCorestriction.lean/06-shapiroZ1-and-2-more.md#frag-1aaf7035)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

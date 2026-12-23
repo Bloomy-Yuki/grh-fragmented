@@ -37,6 +37,8 @@ content_hash: 09dbcf6f924a
 
 **Depends on:**
 - [`middlePower`](07-middlePower.md#frag-be2e7c67)
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`powerCoeff`](02-powerCoeff-and-1-more.md#frag-8c62c8c0)
 - [`powerCoeff_of_lt`, `stringPower_eq_single`](03-powerCoeff_of_lt-and-4-more.md#frag-d40a566f)
 
@@ -61,7 +63,7 @@ lemma middlePower_eq_single (n : Fin s) (hn : 2 * n.val + 1 = s) :
     Y.powerCoeff_of_lt (by omega) (by omega)
   rw [middlePower, show s / 2 = n by omega, stringPower_eq_single, h_coeff, zpow_zero]
 ```
-<sub>`frag:4b6ed850` · L183–189 · uses [`middlePower`](07-middlePower.md#frag-be2e7c67), [`powerCoeff`](02-powerCoeff-and-1-more.md#frag-8c62c8c0), [`powerCoeff_of_lt`](03-powerCoeff_of_lt-and-4-more.md#frag-d40a566f), [`stringPower_eq_single`](03-powerCoeff_of_lt-and-4-more.md#frag-f8fb3a8c)</sub>
+<sub>`frag:4b6ed850` · L183–189 · uses [`middlePower`](07-middlePower.md#frag-be2e7c67), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`powerCoeff`](02-powerCoeff-and-1-more.md#frag-8c62c8c0), [`powerCoeff_of_lt`](03-powerCoeff_of_lt-and-4-more.md#frag-d40a566f), [`stringPower_eq_single`](03-powerCoeff_of_lt-and-4-more.md#frag-f8fb3a8c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: ddf4679923a6
 
 **Depends on:**
 - [`lineStabilizer`](23-splittingLine-and-1-more.md#frag-0be22865)
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`mem_lineStabilizer_iff`](24-mem_lineStabilizer_iff.md#frag-b673f92c)
 
@@ -57,7 +59,7 @@ instance : DiscreteTopology (lineStabilizer X) :=
   DiscreteTopology.of_subset (inferInstance : DiscreteTopology V'.Γ)
     fun g hg ↦ ((mem_lineStabilizer_iff X g).1 hg).1
 ```
-<sub>`frag:3ab597a5` · L482–485 · uses [`lineStabilizer`](23-splittingLine-and-1-more.md#frag-0be22865), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`mem_lineStabilizer_iff`](24-mem_lineStabilizer_iff.md#frag-b673f92c)</sub>
+<sub>`frag:3ab597a5` · L482–485 · uses [`lineStabilizer`](23-splittingLine-and-1-more.md#frag-0be22865), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`mem_lineStabilizer_iff`](24-mem_lineStabilizer_iff.md#frag-b673f92c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

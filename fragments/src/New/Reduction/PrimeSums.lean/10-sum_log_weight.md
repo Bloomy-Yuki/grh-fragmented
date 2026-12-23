@@ -39,6 +39,8 @@ $$\sum_\tau\log\kappa(\tau)=f\,(\log a-\log x_1)-\#\Phi_b\,(\log x-\log x_1).$$
 
 **Depends on:**
 - [`Φ`, `f`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`a`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`cast_weight`](../Data/Magnitudes.lean/05-cast_a-and-9-more.md#frag-b060c48e) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`HasLogBound.pos`](../Data/Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f) · `src/New/Reduction/Data/Magnitudes.lean`
@@ -67,7 +69,7 @@ lemma sum_log_weight :
     split_ifs <;> simp [log_div, (HasLogBound.pos D).ne']
   simp [h_log, sum_sub_distrib, mul_sub]
 ```
-<sub>`frag:d9fc04b3` · L166–175 · uses [`Φ`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`f`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`a`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`cast_weight`](../Data/Magnitudes.lean/05-cast_a-and-9-more.md#frag-b060c48e), [`HasLogBound.pos`](../Data/Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f)</sub>
+<sub>`frag:d9fc04b3` · L166–175 · uses [`Φ`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`f`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`a`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`cast_weight`](../Data/Magnitudes.lean/05-cast_a-and-9-more.md#frag-b060c48e), [`HasLogBound.pos`](../Data/Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

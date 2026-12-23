@@ -53,7 +53,8 @@ $$(\log b)^{100}\le x,\qquad x^{10^6}\le x_1,\qquad x_1^{10^6}\le b .$$
 - [`q₁`](../FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`log_floor_exp_mem_Icc`](18-log_floor_exp_mem_Icc.md#frag-f08724b5)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`eventually_exists_data_of_isAdmissibleData`](32-eventually_exists_data_of_isAdmissibleData.md#frag-330d1568)
 <!-- /frag:links -->
 
 <a id="frag-c600bdd3"></a>

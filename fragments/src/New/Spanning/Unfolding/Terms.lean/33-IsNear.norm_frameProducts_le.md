@@ -37,8 +37,10 @@ content_hash: 746d66d5c056
 
 **Depends on:**
 - [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsNear`](04-termDiscNorm-and-1-more.md#frag-c81775c9)
-- [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`G`, `frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`frameBoxRadius`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-31b8cd92) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -50,6 +52,7 @@ content_hash: 746d66d5c056
 
 **Used by:**
 - [`IsNear.norm_adjugate_paddedLeading_le`](../../RemainingTerms/FrameCount.lean/11-IsNear.norm_adjugate_paddedLeading_le.md#frag-55e09d74) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
+- [`IsFrameSet.encard_range_frameProducts_le`](../../RemainingTerms/FramesOverLattice.lean/08-IsFrameSet.encard_range_frameProducts_le.md#frag-7308cc45) · `src/New/Spanning/RemainingTerms/FramesOverLattice.lean`
 - [`IsNear.norm_map_leadingMinor_sq_le`](34-IsNear.norm_map_leadingMinor_sq_le.md#frag-e8ac34e8)
 <!-- /frag:links -->
 
@@ -70,7 +73,7 @@ lemma IsNear.norm_frameProducts_le [S.IsAdmissible] (w : InfinitePlace E)
     (i j : Fin (𝔰.ϱ + 1)) (h_near : S.IsNear γ) :
     ‖Φ w (S.frameProducts γ i j)‖ ≤ S.b ^ (134 * 𝔰.n) := by
 ```
-<sub>`frag:7676d091` · L599–605 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`IsNear`](04-termDiscNorm-and-1-more.md#frag-c81775c9), [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
+<sub>`frag:7676d091` · L599–605 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsNear`](04-termDiscNorm-and-1-more.md#frag-c81775c9), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +109,7 @@ TODO(agent): one line saying what this block is.
     ← pow_add, ← pow_add] at h_entry
   exact h_entry.trans_eq (by ring)
 ```
-<sub>`frag:db1c09c0` · L607–622 · uses [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d), [`frameBoxRadius`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-31b8cd92), [`mem_frameBox_of_mem_boxedPoints`](../../RemainingTerms/Box.lean/16-mem_frameBox_of_mem_boxedPoints.md#frag-08516cfb), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`b_pos`](31-tailScale_pow_four-and-9-more.md#frag-9c6ea7b9), [`realM`](../Setup.lean/04-reduction-and-4-more.md#frag-d33f8059), [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`norm_realFrameGram_le_mul`](../../Bessel/Basic.lean/20-realFrameGram_eq_frameMatrix_mul-and-1-more.md#frag-351fb368)</sub>
+<sub>`frag:db1c09c0` · L607–622 · uses [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d), [`frameBoxRadius`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-31b8cd92), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`mem_frameBox_of_mem_boxedPoints`](../../RemainingTerms/Box.lean/16-mem_frameBox_of_mem_boxedPoints.md#frag-08516cfb), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`b_pos`](31-tailScale_pow_four-and-9-more.md#frag-9c6ea7b9) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

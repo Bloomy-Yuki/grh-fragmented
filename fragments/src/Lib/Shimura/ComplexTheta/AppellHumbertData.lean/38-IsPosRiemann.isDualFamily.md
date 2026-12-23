@@ -37,13 +37,15 @@ content_hash: a9145d120650
 
 **Depends on:**
 - [`IsDualFamily`](../../../General/Analysis/FourierTransforms.lean/02-IsDualFamily.md#frag-c8fd4b2c) · `src/Lib/General/Analysis/FourierTransforms.lean`
+- [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)
 - [`riemannForm_swap`](12-differentiable_thetaShift-and-4-more.md#frag-ea340d3f)
 - [`IsPosRiemann.nondegenerate`](35-IsPosRiemann.nondegenerate.md#frag-62fc4d14)
-- [`RealComplexForm.dualLattice`](10-IsPosRiemann-and-2-more.md#frag-adf464c1)
+- [`IsPosRiemann`, `RealComplexForm.dualLattice`](10-IsPosRiemann-and-2-more.md#frag-98ceb4fc)
 - [`fourierChar_eq_one_iff`](../../../Adelic/Adeles/AdditiveCharacter.lean/03-fourierChar_eq_one_iff.md#frag-a0f96483) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`eq_zero_of_forall_fourierChar_eq_one`](13-eq_zero_of_forall_fourierChar_eq_one.md#frag-c186950f)
 
 **Used by:**
+- [`IsAppellHumbert.poincareSeries_mem_thetaSpace_and_quotMean`](../DimensionFormula.lean/03-IsAppellHumbert.poincareSeries_mem_thetaSpace_and_quotMean.md#frag-76b20e4a) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`IsAppellHumbert.exists_injective_to_dual_quotient`](../DimensionFormula.lean/15-IsAppellHumbert.exists_injective_to_dual_quotient.md#frag-041e1f4d) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`IsAppellHumbert.linearIndependent_thetaShiftEnd_out`](../DimensionFormula.lean/18-IsAppellHumbert.linearIndependent_thetaShiftEnd_out.md#frag-8d28f98e) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 <!-- /frag:links -->
@@ -63,7 +65,7 @@ dual lattice in the unitary characters of `V ⧸ L`, and these characters separa
 lemma IsPosRiemann.isDualFamily :
     IsDualFamily L.toAddSubgroup fun (a : B.dualLattice) (x : V) ↦ 𝐞 (B.riemannForm x a) where
 ```
-<sub>`frag:3dc85d88` · L684–688 · uses [`IsDualFamily`](../../../General/Analysis/FourierTransforms.lean/02-IsDualFamily.md#frag-c8fd4b2c)</sub>
+<sub>`frag:3dc85d88` · L684–688 · uses [`IsDualFamily`](../../../General/Analysis/FourierTransforms.lean/02-IsDualFamily.md#frag-c8fd4b2c), [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +112,7 @@ TODO(agent): one line saying what this block is.
     have h_form_zero : B.riemannForm.flip (a : V) = 0 := eq_zero_of_forall_fourierChar_eq_one _ ha
     simpa using LinearMap.ker_eq_bot'.mp hp.nondegenerate.flip.ker_eq_bot _ h_form_zero
 ```
-<sub>`frag:8ef14380` · L690–716 · uses [`riemannForm_swap`](12-differentiable_thetaShift-and-4-more.md#frag-ea340d3f), [`IsPosRiemann.nondegenerate`](35-IsPosRiemann.nondegenerate.md#frag-62fc4d14), [`RealComplexForm.dualLattice`](10-IsPosRiemann-and-2-more.md#frag-adf464c1), [`fourierChar_eq_one_iff`](../../../Adelic/Adeles/AdditiveCharacter.lean/03-fourierChar_eq_one_iff.md#frag-a0f96483), [`eq_zero_of_forall_fourierChar_eq_one`](13-eq_zero_of_forall_fourierChar_eq_one.md#frag-c186950f)</sub>
+<sub>`frag:8ef14380` · L690–716 · uses [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`riemannForm_swap`](12-differentiable_thetaShift-and-4-more.md#frag-ea340d3f), [`IsPosRiemann.nondegenerate`](35-IsPosRiemann.nondegenerate.md#frag-62fc4d14), [`IsPosRiemann`](10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`RealComplexForm.dualLattice`](10-IsPosRiemann-and-2-more.md#frag-adf464c1), [`fourierChar_eq_one_iff`](../../../Adelic/Adeles/AdditiveCharacter.lean/03-fourierChar_eq_one_iff.md#frag-a0f96483), [`eq_zero_of_forall_fourierChar_eq_one`](13-eq_zero_of_forall_fourierChar_eq_one.md#frag-c186950f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

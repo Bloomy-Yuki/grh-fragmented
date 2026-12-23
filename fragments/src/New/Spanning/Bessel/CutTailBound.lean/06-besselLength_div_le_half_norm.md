@@ -37,6 +37,7 @@ content_hash: df6de6956063
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`besselLength`](../Basic.lean/02-besselLength.md#frag-39c24e8b) · `src/New/Spanning/Bessel/Basic.lean`
 - [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.besselGraph`](../Average.lean/03-Shape.besselGraph.md#frag-60b751c4) · `src/New/Spanning/Bessel/Average.lean`
@@ -64,7 +65,7 @@ lemma besselLength_div_le_half_norm {b : ℝ} {x : 𝔰.G₁} (hb : 2 ≤ b)
     (hx : besselLength x ≤ b ^ (5 * 𝔰.n)) (s : 𝔰.besselGraph) (y : 𝔰.G₁) :
     besselLength y / b ^ (6 * 𝔰.n) ≤ ‖(x⁻¹ * (s.val.fst * y)).val.val‖ / 2 := by
 ```
-<sub>`frag:e053872c` · L147–152 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselLength`](../Basic.lean/02-besselLength.md#frag-39c24e8b), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.besselGraph`](../Average.lean/03-Shape.besselGraph.md#frag-60b751c4)</sub>
+<sub>`frag:e053872c` · L147–152 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`besselLength`](../Basic.lean/02-besselLength.md#frag-39c24e8b), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.besselGraph`](../Average.lean/03-Shape.besselGraph.md#frag-60b751c4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
       grw [besselLength_le_norm_inv_mul_mul_besselLength x, hx, hb]
     _ ≤ ‖g.val.val‖ * b ^ (6 * 𝔰.n) := by grw [mul_assoc, ← pow_succ, h_pow]
 ```
-<sub>`frag:c9257753` · L154–161 · uses [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselLength`](../Basic.lean/02-besselLength.md#frag-39c24e8b), [`besselLength_besselS_mul`](../Basic.lean/12-besselLength_besselS_mul.md#frag-9759d125), [`besselGraph_fst_mem_besselS`](../Average.lean/11-besselGraph_fst_mem_besselS.md#frag-c446f948), [`besselLength_le_norm_inv_mul_mul_besselLength`](../Basic.lean/13-besselLength_le_norm_inv_mul_mul_besselLength.md#frag-c3df2119)</sub>
+<sub>`frag:c9257753` · L154–161 · uses [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselLength`](../Basic.lean/02-besselLength.md#frag-39c24e8b), [`besselLength_besselS_mul`](../Basic.lean/12-besselLength_besselS_mul.md#frag-9759d125), [`besselGraph_fst_mem_besselS`](../Average.lean/11-besselGraph_fst_mem_besselS.md#frag-c446f948), [`besselLength_le_norm_inv_mul_mul_besselLength`](../Basic.lean/13-besselLength_le_norm_inv_mul_mul_besselLength.md#frag-c3df2119)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

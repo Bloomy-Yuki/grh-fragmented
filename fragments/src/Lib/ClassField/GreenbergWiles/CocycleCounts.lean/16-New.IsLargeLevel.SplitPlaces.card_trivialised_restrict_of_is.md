@@ -50,8 +50,10 @@ content_hash: e2f6b0559887
 - [`PlaceAboveLevel`](../SelmerLevels.lean/04-PlaceAboveLevel-and-1-more.md#frag-8a9a96dd) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`trivialisedCocycles`](../SplitPrimeReciprocity.lean/02-trivialisedCocycles.md#frag-8f9c06e4) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`SplitPlaces.liftToSubgroup`](../SelmerLevels.lean/19-SplitPlaces.liftToSubgroup.md#frag-cba3fc81) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanProjective`](12-New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanPro.md#frag-4d39e35a)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central`](22-New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central.md#frag-0682f6ea)
 <!-- /frag:links -->
 
 <a id="frag-9ffa47ae"></a>
@@ -117,7 +119,7 @@ TODO(agent): one line saying what this block is.
   have hx_U : l • x ∈ fixedSUnits N U := ⟨hx.1, fun u ↦ hx.2 ⟨⟨u, hUB u.2⟩, hUQ u.2⟩⟩
   exact hfix x hx_U hφ_S g (hx.2 g)
 ```
-<sub>`frag:a685c8bf` · L573–582 · uses [`SplitPlaces.liftToSubgroup`](../SelmerLevels.lean/19-SplitPlaces.liftToSubgroup.md#frag-cba3fc81), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44)</sub>
+<sub>`frag:a685c8bf` · L573–582 · uses [`SplitPlaces.liftToSubgroup`](../SelmerLevels.lean/19-SplitPlaces.liftToSubgroup.md#frag-cba3fc81), [`New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanProjective`](12-New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanPro.md#frag-4d39e35a), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

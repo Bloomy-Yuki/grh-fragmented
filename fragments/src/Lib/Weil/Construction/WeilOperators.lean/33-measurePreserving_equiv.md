@@ -46,6 +46,7 @@ content_hash: 1dff4b375ea1
 - [`map_integral_eq_integral_comp_equiv`](34-map_integral_eq_integral_comp_equiv.md#frag-2d34b210)
 - [`transport`](37-transport.md#frag-fa5b0fec)
 - [`norm_transport`](39-norm_transport.md#frag-1ff898fc)
+- [`IsAdapted.omega_projReal_of_isMixedLaw`](../../MixedModel/RealTheta.lean/17-IsAdapted.omega_projReal_of_isMixedLaw.md#frag-bb37be17) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`IsSchwartzVector.adjointDatum`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/05-IsSchwartzVector.adjointDatum.md#frag-a42c874b) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 
@@ -109,7 +110,7 @@ variable (H H') in
 `φ : W' ≃ W` with `e ∘ φ = e'` carries `μ'` to `μ`. -/
 lemma measurePreserving_equiv (hφ : ∀ x : W', e (φ x) = e' x) : MeasurePreserving φ μ' μ := by
 ```
-<sub>`frag:d066f2e5` · L854–857</sub>
+<sub>`frag:d066f2e5` · L854–857 · uses [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -137,7 +138,7 @@ TODO(agent): one line saying what this block is.
   have h_map : map φ μ' = μ := addHaar_eq_of_integral_eq_one he.integral_norm_sq_eq_one h_one
   exact ⟨by fun_prop, h_map⟩
 ```
-<sub>`frag:9160734b` · L859–866 · uses [`IsVacuum.integral_norm_sq_eq_one`](../HeisenbergModel.lean/07-IsVacuum.integral_norm_sq_eq_one.md#frag-84af331a), [`New.addHaar_eq_of_integral_eq_one`](../../../General/Measure/HaarNormalisation.lean/02-New.addHaar_eq_of_integral_eq_one.md#frag-c7a1200a)</sub>
+<sub>`frag:9160734b` · L859–866 · uses [`IsVacuum.integral_norm_sq_eq_one`](../HeisenbergModel.lean/07-IsVacuum.integral_norm_sq_eq_one.md#frag-84af331a), [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`New.addHaar_eq_of_integral_eq_one`](../../../General/Measure/HaarNormalisation.lean/02-New.addHaar_eq_of_integral_eq_one.md#frag-c7a1200a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

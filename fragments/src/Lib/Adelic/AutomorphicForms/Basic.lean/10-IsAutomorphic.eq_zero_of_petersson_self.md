@@ -38,12 +38,14 @@ content_hash: ff2ca1d3bcc8
 
 **Depends on:**
 - [`IsAutomorphic`](04-IsAutomorphic.md#frag-3f6b5d41)
+- [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.quotMeasure`](../../Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
 - [`petersson`](06-petersson-and-1-more.md#frag-05ea89a0)
 - [`dense_of_ae_orbitMeasure`](../../QuotientMeasure/Basic.lean/13-dense_of_ae_orbitMeasure.md#frag-7fd9531e) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 - [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`realConv_eq_zero_of_lift_eq_zero`](../../../SiegelWeil/RallisInner/SharpData.lean/12-realConv_eq_zero_of_lift_eq_zero.md#frag-7171c42d) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 <!-- /frag:links -->
 
 <a id="frag-b5a5c260"></a>
@@ -61,7 +63,7 @@ lemma IsAutomorphic.eq_zero_of_petersson_self (h : V.IsAutomorphic F)
     (hF : MemLp F 2 V.quotMeasure) (h_pet : V.petersson F F = 0) :
     F = 0 := by
 ```
-<sub>`frag:b5a5c260` · L180–184 · uses [`IsAutomorphic`](04-IsAutomorphic.md#frag-3f6b5d41), [`Space.quotMeasure`](../../Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`petersson`](06-petersson-and-1-more.md#frag-05ea89a0)</sub>
+<sub>`frag:b5a5c260` · L180–184 · uses [`IsAutomorphic`](04-IsAutomorphic.md#frag-3f6b5d41), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.quotMeasure`](../../Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`petersson`](06-petersson-and-1-more.md#frag-05ea89a0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +93,7 @@ TODO(agent): one line saying what this block is.
     dense_of_ae_orbitMeasure (fun (γ : V.Γ) g hg ↦ (h.rat_mul γ γ.2 g).trans hg) h_ae
   exact h.continuous.ext_on h_dense continuous_zero fun _ hg ↦ hg
 ```
-<sub>`frag:f5bb4445` · L186–195 · uses [`Space.quotMeasure`](../../Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`petersson`](06-petersson-and-1-more.md#frag-05ea89a0), [`dense_of_ae_orbitMeasure`](../../QuotientMeasure/Basic.lean/13-dense_of_ae_orbitMeasure.md#frag-7fd9531e), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc)</sub>
+<sub>`frag:f5bb4445` · L186–195 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.quotMeasure`](../../Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595), [`petersson`](06-petersson-and-1-more.md#frag-05ea89a0), [`dense_of_ae_orbitMeasure`](../../QuotientMeasure/Basic.lean/13-dense_of_ae_orbitMeasure.md#frag-7fd9531e), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

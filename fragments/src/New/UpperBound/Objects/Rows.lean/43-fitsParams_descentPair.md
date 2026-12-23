@@ -37,9 +37,12 @@ content_hash: 9addfc04f04e
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`descentPair`](18-descentPair.md#frag-4422e573)
 - [`paramW`, `basisNumber`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`FitsParams`](../AuxiliaryPair.lean/38-FitsParams.md#frag-021606db) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`posRank`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-1ff8cdda) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`paramsCorrespond_descentPair`](42-paramsCorrespond_descentPair.md#frag-7f4a0e0b)
 - [`signsW`](../LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
@@ -86,7 +89,7 @@ TODO(agent): one line saying what this block is.
 lemma fitsParams_descentPair (ϑ : D.TameChar) (j : D.LiftIndex) :
     (D.descentPair ϑ j).FitsParams D.paramW := by
 ```
-<sub>`frag:15e2d549` · L908–915 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`descentPair`](18-descentPair.md#frag-4422e573), [`paramW`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564)</sub>
+<sub>`frag:15e2d549` · L908–915 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`descentPair`](18-descentPair.md#frag-4422e573), [`paramW`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-2cedd564), [`FitsParams`](../AuxiliaryPair.lean/38-FitsParams.md#frag-021606db)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -138,7 +141,7 @@ end New.Data
 
 end
 ```
-<sub>`frag:7e81b391` · L917–948 · uses [`posRank`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-1ff8cdda), [`paramsCorrespond_descentPair`](42-paramsCorrespond_descentPair.md#frag-7f4a0e0b), [`descentPair`](18-descentPair.md#frag-4422e573), [`signsW`](../LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`basisNumber`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-be35be71), [`card_filter_basisNumber`](32-card_filter_basisNumber.md#frag-30793170), [`paramW_lt_iff`](33-paramW_lt_iff.md#frag-37990e36) +1 more</sub>
+<sub>`frag:7e81b391` · L917–948 · uses [`posRank`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-1ff8cdda), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`paramsCorrespond_descentPair`](42-paramsCorrespond_descentPair.md#frag-7f4a0e0b), [`descentPair`](18-descentPair.md#frag-4422e573), [`signsW`](../LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`basisNumber`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-be35be71) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

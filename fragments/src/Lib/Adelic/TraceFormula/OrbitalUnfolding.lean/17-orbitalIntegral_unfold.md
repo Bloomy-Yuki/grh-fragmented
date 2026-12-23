@@ -40,6 +40,7 @@ content_hash: eaa83629eeee
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`GInf`, `G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`orbitalIntegrand`, `classIntegral`, `orbitalIntegral`](05-signedClasses-and-3-more.md#frag-5664bb0a)
 - [`ratEmbed`, `Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`frameClass`](03-FrameClass-and-1-more.md#frag-7e8b20a0)
@@ -80,7 +81,7 @@ theorem orbitalIntegral_unfold [Nonempty n] (hB : 13 * card n ^ 3 ≤ B) (φ : T
     V.classIntegral k φ (γ : Matrix n n E).charpoly (frameClass (V.xFin, (γ : GL n E))) =
       V.orbitalIntegral k φ γ := by
 ```
-<sub>`frag:8f2c0ef8` · L429–441 · uses [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`orbitalIntegrand`](05-signedClasses-and-3-more.md#frag-5664bb0a), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`classIntegral`](05-signedClasses-and-3-more.md#frag-1b1ac133), [`frameClass`](03-FrameClass-and-1-more.md#frag-7e8b20a0) +2 more</sub>
+<sub>`frag:8f2c0ef8` · L429–441 · uses [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`orbitalIntegrand`](05-signedClasses-and-3-more.md#frag-5664bb0a), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`classIntegral`](05-signedClasses-and-3-more.md#frag-1b1ac133) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +118,7 @@ TODO(agent): one line saying what this block is.
   -- `h_sum` says this, with the fibre of `frameClass` written as a set of rational points.
   exact h_sum
 ```
-<sub>`frag:105aac3c` · L443–459 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`polyTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-8be26b9c), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`kernelTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-3491d5b0), [`New.integral_tsum_orbit_of_lt_top_or_integrable`](../../QuotientMeasure/IwasawaUnfolding.lean/14-New.integral_tsum_orbit_of_lt_top_or_integrable.md#frag-46c44a9f), [`Γ`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc), [`frameClass`](03-FrameClass-and-1-more.md#frag-7e8b20a0) +7 more</sub>
+<sub>`frag:105aac3c` · L443–459 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`polyTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-8be26b9c), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`kernelTerm`](../Convergence.lean/03-kernelTerm-and-2-more.md#frag-3491d5b0), [`New.integral_tsum_orbit_of_lt_top_or_integrable`](../../QuotientMeasure/IwasawaUnfolding.lean/14-New.integral_tsum_orbit_of_lt_top_or_integrable.md#frag-46c44a9f) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

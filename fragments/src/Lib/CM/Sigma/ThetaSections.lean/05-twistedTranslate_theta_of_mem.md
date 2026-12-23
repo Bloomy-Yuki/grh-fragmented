@@ -38,6 +38,7 @@ content_hash: 02da699c1a5f
 
 **Depends on:**
 - [`Λ`, `twistedTranslate`, `θ`, `multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`thetaShift_of_mem`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/26-thetaShift_of_mem.md#frag-5ea013f8) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`theta_mem`](03-theta_mem-and-3-more.md#frag-9c34ae63)
 
@@ -64,7 +65,7 @@ lemma twistedTranslate_theta_of_mem {l : ℂ} (hl : l ∈ C.Λ) :
     C.twistedTranslate 1 l C.θ = C.multiplier l • C.θ := by
   rw [twistedTranslate, thetaShift_of_mem C.theta_mem hl, pow_one]
 ```
-<sub>`frag:eec136b7` · L117–121 · uses [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`twistedTranslate`](../Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede), [`thetaShift_of_mem`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/26-thetaShift_of_mem.md#frag-5ea013f8), [`theta_mem`](03-theta_mem-and-3-more.md#frag-9c34ae63)</sub>
+<sub>`frag:eec136b7` · L117–121 · uses [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`twistedTranslate`](../Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede), [`thetaShift_of_mem`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/26-thetaShift_of_mem.md#frag-5ea013f8), [`theta_mem`](03-theta_mem-and-3-more.md#frag-9c34ae63)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

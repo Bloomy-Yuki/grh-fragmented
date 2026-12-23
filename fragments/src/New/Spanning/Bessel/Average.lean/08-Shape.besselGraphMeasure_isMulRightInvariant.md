@@ -38,6 +38,7 @@ content_hash: 54b351c44a15
 
 **Depends on:**
 - [`Shape.besselGraphMeasure`](07-Shape.besselGraphMeasure-and-2-more.md#frag-dd773935)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.besselGraphChart`](06-Shape.besselGraphChart.md#frag-d2ebbc08)
 - [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -46,6 +47,7 @@ content_hash: 54b351c44a15
 - [`measurePreserving_conj_bessel`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/05-measurePreserving_conj_bessel.md#frag-9c687384) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
 - [`mem_besselU`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-aff91f5c) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`besselS_le_normalizer_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/48-besselS_le_normalizer_besselU.md#frag-b2d0df2d) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
+- [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`IsSteep.exists_stationary_point`](../LargeFunction.lean/17-IsSteep.exists_stationary_point.md#frag-e60e78a0) · `src/New/Spanning/Bessel/LargeFunction.lean`
@@ -78,7 +80,7 @@ instance Shape.besselGraphMeasure_isMulRightInvariant :
     ((h_conj.mul_right _ u').prod (measurePreserving_mul_right volume h')) h_semiconj
     (by fun_prop)).map_eq
 ```
-<sub>`frag:bfc8c5ba` · L99–115 · uses [`Shape.besselGraphMeasure`](07-Shape.besselGraphMeasure-and-2-more.md#frag-dd773935), [`Shape.besselGraphChart`](06-Shape.besselGraphChart.md#frag-d2ebbc08), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`Shape.embedH_conj_mem_besselU_iff`](02-Shape.embedH_mem_besselS-and-1-more.md#frag-90979619), [`_root_.New.Shape.besselHaar`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768), [`measurePreserving_conj_bessel`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/05-measurePreserving_conj_bessel.md#frag-9c687384), [`mem_besselU`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-aff91f5c) +2 more</sub>
+<sub>`frag:bfc8c5ba` · L99–115 · uses [`Shape.besselGraphMeasure`](07-Shape.besselGraphMeasure-and-2-more.md#frag-dd773935), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.besselGraphChart`](06-Shape.besselGraphChart.md#frag-d2ebbc08), [`Shape.middleGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`embedH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/18-embedH.md#frag-b2b28ba4), [`Shape.embedH_conj_mem_besselU_iff`](02-Shape.embedH_mem_besselS-and-1-more.md#frag-90979619), [`_root_.New.Shape.besselHaar`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-0dbe9768), [`measurePreserving_conj_bessel`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/05-measurePreserving_conj_bessel.md#frag-9c687384) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

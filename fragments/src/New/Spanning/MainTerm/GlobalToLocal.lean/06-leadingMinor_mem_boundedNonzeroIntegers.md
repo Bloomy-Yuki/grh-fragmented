@@ -39,6 +39,8 @@ content_hash: cb10379f3b86
 **Depends on:**
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Classes`, `ResidueGL`, `G`, `frameProducts`, `BesselCoord`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`termsOver`, `classUnipotent`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`amplitude`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-98704a8b) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -54,6 +56,7 @@ content_hash: cb10379f3b86
 - [`exists_classUnipotent_mul_mem_boxedPoints`](../../Unfolding/Packing.lean/17-exists_classUnipotent_mul_mem_boxedPoints.md#frag-910c495d) · `src/New/Spanning/Unfolding/Packing.lean`
 - [`IsNear`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-c81775c9) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`_root_.New.Filling.leadingMinor_frameGram_besselU_mul`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/37-_root_.New.Filling.leadingMinor_frameGram_besselU_mul.md#frag-e0c8a09c) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
+- [`IsNear.norm_map_leadingMinor_sq_le`](../../Unfolding/Terms.lean/34-IsNear.norm_map_leadingMinor_sq_le.md#frag-109164ea) · `src/New/Spanning/Unfolding/Terms.lean`
 
 **Used by:**
 - [`entry_mem_entrySet`](07-entry_mem_entrySet.md#frag-92dd8d29)
@@ -81,7 +84,7 @@ lemma leadingMinor_mem_boundedNonzeroIntegers [WeilData E]
     (h_ne : leadingMinor (S.frameProducts γ) l ≠ 0) :
     leadingMinor (S.frameProducts γ) l ∈ S.boundedNonzeroIntegers := by
 ```
-<sub>`frag:edcaf161` · L177–188 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`amplitude`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-98704a8b), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) +3 more</sub>
+<sub>`frag:edcaf161` · L177–188 · uses [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +126,7 @@ TODO(agent): one line saying what this block is.
   rw [← leadingMinor_frameGram_besselU_mul (inv_mem hu.1) (inv_mem hu'.1), inv_inv]
   exact h_near.norm_map_leadingMinor_sq_le _ _
 ```
-<sub>`frag:c2d06db3` · L190–211 · uses [`isIntegral_frameProducts`](../../Unfolding/Terms.lean/37-isIntegral_frameProducts.md#frag-4ac60188), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselKernel`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-3b23b64f), [`amplitude`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-98704a8b), [`BesselCoord`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`besselFn`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-74a11c68), [`InCut`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-60ce504a), [`classUnipotent`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89) +5 more</sub>
+<sub>`frag:c2d06db3` · L190–211 · uses [`isIntegral_frameProducts`](../../Unfolding/Terms.lean/37-isIntegral_frameProducts.md#frag-4ac60188), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`besselKernel`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-3b23b64f), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`amplitude`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-98704a8b), [`BesselCoord`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`besselFn`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-74a11c68) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

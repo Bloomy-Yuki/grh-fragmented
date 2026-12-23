@@ -38,10 +38,12 @@ content_hash: d3efcd554ee7
 
 **Depends on:**
 - [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806)
+- [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)
 - [`IsAppellHumbert.sub_eq_riemannForm`, `mem_thetaSpace_iff`, `differentiable_of_mem_thetaSpace`, `apply_add_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-75897da9)
 - [`differentiable_of_symm`](11-differentiable_of_symm.md#frag-cfaaa9d7)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsAppellHumbert.exists_mem_thetaSpace_ne_zero`](../DimensionFormula.lean/05-IsAppellHumbert.exists_mem_thetaSpace_ne_zero.md#frag-277d3fd5) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 <!-- /frag:links -->
 
 <a id="frag-fb3b291d"></a>
@@ -60,7 +62,7 @@ lemma IsAppellHumbert.exp_mul_mem_thetaSpace (hB' : IsAppellHumbert B' χ')
     (h_riem : B.riemannForm = B'.riemannForm) (hχ : ∀ l ∈ L, χ l = χ' l) (hf : f ∈ B.thetaSpace χ) :
     (fun z : V ↦ Complex.exp ((B' z z - B z z) / 2) * f z) ∈ B'.thetaSpace χ' := by
 ```
-<sub>`frag:fb3b291d` · L418–423 · uses [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806)</sub>
+<sub>`frag:fb3b291d` · L418–423 · uses [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806), [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +109,7 @@ TODO(agent): one line saying what this block is.
       rw [h_exponent, hχ l hl, exp_add]
       ring
 ```
-<sub>`frag:30d7329a` · L425–451 · uses [`IsAppellHumbert.sub_eq_riemannForm`](16-mem_thetaSpace_iff-and-4-more.md#frag-75897da9), [`differentiable_of_symm`](11-differentiable_of_symm.md#frag-cfaaa9d7), [`mem_thetaSpace_iff`](16-mem_thetaSpace_iff-and-4-more.md#frag-4a32871b), [`differentiable_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-afa3dce7), [`apply_add_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-35667327)</sub>
+<sub>`frag:30d7329a` · L425–451 · uses [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert.sub_eq_riemannForm`](16-mem_thetaSpace_iff-and-4-more.md#frag-75897da9), [`IsAppellHumbert`](09-IsAppellHumbert.md#frag-851e2806), [`differentiable_of_symm`](11-differentiable_of_symm.md#frag-cfaaa9d7), [`mem_thetaSpace_iff`](16-mem_thetaSpace_iff-and-4-more.md#frag-4a32871b), [`differentiable_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-afa3dce7), [`apply_add_of_mem_thetaSpace`](16-mem_thetaSpace_iff-and-4-more.md#frag-35667327)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

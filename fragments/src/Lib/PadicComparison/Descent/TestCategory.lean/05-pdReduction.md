@@ -49,7 +49,7 @@ content_hash: 62f15ccfce19
 - [`hasFlatBaseChange_freeAb_pdReduction_of_isCharting`](../../Crystalline/ComparisonMap.lean/27-hasFlatBaseChange_freeAb_pdReduction_of_isCharting.md#frag-f4e7fada) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`crysComparison`](../../Crystalline/ComparisonMap.lean/30-crysComparison.md#frag-bd159d8b) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`toCrysPoints`](../../Crystalline/ComparisonMap.lean/31-toCrysPoints.md#frag-033f9d65) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`span_range_crysComparison_pull_eq_top`](../../Crystalline/ComparisonMap.lean/35-span_range_crysComparison_pull_eq_top.md#frag-28192f31) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`span_range_crysComparison_pull_eq_top`](../../Crystalline/ComparisonMap.lean/35-span_range_crysComparison_pull_eq_top.md#frag-f7600505) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`crysClasses`](../../CrystallineFrobenius.lean/12-teichReduction-and-2-more.md#frag-51209797) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`frobPowHom`](../../CrystallineFrobenius.lean/13-frobPowHom.md#frag-0ff74cc5) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`map_J_tensorAction_eq_pull`](../../CrystallineFrobenius.lean/16-map_J_tensorAction_eq_pull.md#frag-d7f2a486) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`

@@ -37,11 +37,13 @@ content_hash: 25c06bbb4a98
 
 **Depends on:**
 - [`AutChar.HasWeight`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ResField`, `FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`places`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`detPeriod`, `detKernel`](02-detKernel-and-1-more.md#frag-dcdc2e09)
 - [`New.SiegelWeil.qPochhammer`, `New.heckePolyCoeff`](../../../../Lib/General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-4461dc29) · `src/Lib/General/Combinatorics.lean`
-- [`FinPlace.q`, `ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`New.AutChar.frobValue`](../../../../Lib/Weil/Unramified/HeckeTransfer.lean/02-New.AutChar.frobValue.md#frag-a50bdd67) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`FinPlace.IsSplit`](../../../../Lib/Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isConjDisjoint_places`](../../../../Lib/Weil/DualPair/Defs.lean/19-isGenerator_generator-and-3-more.md#frag-e3975637) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -67,6 +69,7 @@ content_hash: 25c06bbb4a98
 - [`classIntegral_sum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/22-classIntegral_sum.md#frag-168773f2) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`card_ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`New.q_binomial_submodule`](../../../../Lib/General/Combinatorics.lean/06-New.q_binomial_submodule.md#frag-1c295373) · `src/Lib/General/Combinatorics.lean`
+- [`Γf`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-f3dedb7c) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`detPeriod_mul_upsilonU1_insert`](../../../Congruences/Selmer/ClassSums.lean/08-detPeriod_mul_upsilonU1_insert.md#frag-2c472b0a) · `src/New/Congruences/Selmer/ClassSums.lean`
@@ -95,7 +98,7 @@ lemma detPeriod_insert [h : α.HasWeight (fun τ : NumberField.InfinitePlace E �
     detPeriod n α c 𝔪' ψ =
       qPochhammer v.q (Fintype.card n) (α.frobValue n v)⁻¹ * detPeriod n α c 𝔪 ψ := by
 ```
-<sub>`frag:5c70b0be` · L274–286 · uses [`AutChar.HasWeight`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`places`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`detPeriod`](02-detKernel-and-1-more.md#frag-dcdc2e09), [`New.SiegelWeil.qPochhammer`](../../../../Lib/General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-4461dc29), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`New.AutChar.frobValue`](../../../../Lib/Weil/Unramified/HeckeTransfer.lean/02-New.AutChar.frobValue.md#frag-a50bdd67)</sub>
+<sub>`frag:5c70b0be` · L274–286 · uses [`AutChar.HasWeight`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`places`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`detPeriod`](02-detKernel-and-1-more.md#frag-dcdc2e09), [`New.SiegelWeil.qPochhammer`](../../../../Lib/General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-4461dc29) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -147,7 +150,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Rows
 ```
-<sub>`frag:35fdc629` · L288–319 · uses [`FinPlace.IsSplit`](../../../../Lib/Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`isConjDisjoint_places`](../../../../Lib/Weil/DualPair/Defs.lean/19-isGenerator_generator-and-3-more.md#frag-e3975637), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ofSplitPlace`](../../../../Lib/Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`transposeGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`basicCosetRep`](../../../../Lib/Weil/Unramified/HeckeGL.lean/21-basicCosetRep.md#frag-5520d580), [`New.AutChar.frobValue`](../../../../Lib/Weil/Unramified/HeckeTransfer.lean/02-New.AutChar.frobValue.md#frag-a50bdd67) +23 more</sub>
+<sub>`frag:35fdc629` · L288–319 · uses [`FinPlace.IsSplit`](../../../../Lib/Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`isConjDisjoint_places`](../../../../Lib/Weil/DualPair/Defs.lean/19-isGenerator_generator-and-3-more.md#frag-e3975637), [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ofSplitPlace`](../../../../Lib/Adelic/Unitary/Defs.lean/17-ofSplitPlace.md#frag-e556a9c1), [`transposeGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`basicCosetRep`](../../../../Lib/Weil/Unramified/HeckeGL.lean/21-basicCosetRep.md#frag-5520d580) +27 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

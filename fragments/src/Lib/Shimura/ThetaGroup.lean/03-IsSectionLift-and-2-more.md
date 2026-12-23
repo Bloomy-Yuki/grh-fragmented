@@ -38,11 +38,14 @@ content_hash: 48aa2b27e3f0
 **Depends on:**
 - [`PointFn`](../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsPullbackVia`](02-IsPullbackVia.md#frag-9b960a77)
+- [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`translation`](../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-0e6ec9b5) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`IsLinearSystem.isSection`](../../General/Geometry/ProjectiveSpace.lean/15-IsLinearSystem.isSection.md#frag-8412c71b) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`IsLinearSystem`](../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 
 **Used by:**
+- [`apply_mem_of_forall_apply_sectionLift_mem`](../IntegralModel/UniversalFamily.lean/08-apply_mem_of_forall_apply_sectionLift_mem.md#frag-9a089dc5) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPullbackAlong`](../IntegralModel/UniversalFamily.lean/09-New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPul.md#frag-3851083f) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`IsSectionLift.picClass_eq`](06-H0_smul-and-1-more.md#frag-79ab0ea9)
 - [`exists_isSectionLift`](09-exists_isSectionLift.md#frag-9a36d89e)
@@ -62,6 +65,10 @@ content_hash: 48aa2b27e3f0
 - [`exists_sections_of_translation_stable`](../ArcExtension.lean/14-exists_sections_of_translation_stable.md#frag-9cd91841) · `src/Lib/Shimura/ArcExtension.lean`
 - [commands](../ArcExtension.lean/15-commands.md#frag-3c7c5b8a) · `src/Lib/Shimura/ArcExtension.lean`
 - [`exists_isTranslationLift_top_of_dualLattice`](../ArcExtension.lean/16-exists_isTranslationLift_top_of_dualLattice.md#frag-23af3ff9) · `src/Lib/Shimura/ArcExtension.lean`
+- [`translation_comp_eq_of_nsmul_mem`](../ArcExtension.lean/17-translation_comp_eq_of_nsmul_mem.md#frag-32e2e8d7) · `src/Lib/Shimura/ArcExtension.lean`
+- [`atGeneric_comp_translation`](../ArcExtension.lean/18-atGeneric_comp_translation.md#frag-86303d21) · `src/Lib/Shimura/ArcExtension.lean`
+- [`comp_translation_eq_translation_comp`](../ArcExtension.lean/19-comp_translation_eq_translation_comp.md#frag-f41a9cfb) · `src/Lib/Shimura/ArcExtension.lean`
+- [`exists_section_of_hasThetaCoords`](../ArcExtension.lean/20-exists_section_of_hasThetaCoords.md#frag-9b02c241) · `src/Lib/Shimura/ArcExtension.lean`
 - [`exists_hom_of_hasThetaCoords`](../ArcExtension.lean/21-exists_hom_of_hasThetaCoords.md#frag-d16ddadc) · `src/Lib/Shimura/ArcExtension.lean`
 - [`IsTranslationLift.mul`](17-IsTranslationLift.mul.md#frag-751b55f3)
 - [`IsTranslationLift.pow`](18-IsTranslationLift.pow.md#frag-07e8e453)
@@ -95,7 +102,7 @@ TODO(agent): one line saying what this block is.
 isomorphism f^*L ≅ L'. -/
 def IsSectionLift : Prop := ∃ u : κ × ι → PointFn X'.left, IsPullbackVia L' L f Φ u
 ```
-<sub>`frag:8dead5ab` · L80–82 · uses [`PointFn`](../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`IsPullbackVia`](02-IsPullbackVia.md#frag-9b960a77)</sub>
+<sub>`frag:8dead5ab` · L80–82 · uses [`PointFn`](../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`IsPullbackVia`](02-IsPullbackVia.md#frag-9b960a77), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +128,7 @@ abbrev IsTranslationLift [AddObj X]
     (Φ : Module.End R (L.H0 R)) : Prop :=
   IsSectionLift L L (translation z).left Φ
 ```
-<sub>`frag:3a766c7c` · L85–90 · uses [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`IsSectionLift`](#frag-8dead5ab), [`translation`](../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-0e6ec9b5)</sub>
+<sub>`frag:3a766c7c` · L85–90 · uses [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsSectionLift`](#frag-8dead5ab), [`translation`](../AbelianScheme/Basic.lean/11-instance-IsIso-f-IsIso-f.left-and-7-more.md#frag-0e6ec9b5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -147,7 +154,7 @@ the R-module H⁰(L) of global sections. -/
 def coordSection (j : ι) : L.H0 R :=
   ⟨fun i ↦ L.transition i j, h.isSection j, fun _ _ _ ht ↦ h.transition_eq_zero j ht⟩
 ```
-<sub>`frag:c866a1c5` · L93–98 · uses [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`IsLinearSystem.isSection`](../../General/Geometry/ProjectiveSpace.lean/15-IsLinearSystem.isSection.md#frag-8412c71b)</sub>
+<sub>`frag:c866a1c5` · L93–98 · uses [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsLinearSystem.isSection`](../../General/Geometry/ProjectiveSpace.lean/15-IsLinearSystem.isSection.md#frag-8412c71b), [`IsLinearSystem`](../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

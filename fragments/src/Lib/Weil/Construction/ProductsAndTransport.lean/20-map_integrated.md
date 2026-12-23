@@ -36,12 +36,20 @@ content_hash: eeef16e35ce6
 **Source:** [`src/Lib/Weil/Construction/ProductsAndTransport.lean` L441–456](../../../../../../src/Lib/Weil/Construction/ProductsAndTransport.lean#L441-L456) · **File overview:** [ProductsAndTransport.lean](README.md)
 
 **Depends on:**
+- [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realSigns`](../AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`map`](15-map.md#frag-0ebb22f8)
+- [`CoordChange`](11-CoordChange.md#frag-1c7d38de)
 - [`integrated`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`realMap`](19-realMap.md#frag-0f13ae9f)
+- [`ext`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-433397df) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`transport_apply`](../WeilOperators.lean/38-transport_apply.md#frag-44564cb6) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`valueAt_apply`](../HeisenbergModel.lean/22-valueAt_apply-and-2-more.md#frag-f6f7f656) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`Rep.map_integrated_eq_integral`](../HeisenbergModel.lean/31-Rep.integrated_apply-and-1-more.md#frag-e0790c01) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`map_integral_and_map_vacuum`](../WeilOperators.lean/36-map_integral_and_map_vacuum.md#frag-e98db155) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`map_rho`](16-map_rho.md#frag-720def31)
 
 **Used by:**
@@ -66,7 +74,7 @@ Fock vector `D.realMap v` inserted into the transport of f. -/
 lemma map_integrated (v : Model (realHeisenberg (realSigns E s₁))) (f : 𝒮 V₁) :
     D.map (V₁.integrated v f) = V.integrated (D.realMap v) (D.map f) := by
 ```
-<sub>`frag:1f3e1cd2` · L441–444 · uses [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`map`](15-map.md#frag-0ebb22f8), [`integrated`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819), [`realMap`](19-realMap.md#frag-0f13ae9f)</sub>
+<sub>`frag:1f3e1cd2` · L441–444 · uses [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`map`](15-map.md#frag-0ebb22f8), [`CoordChange`](11-CoordChange.md#frag-1c7d38de), [`integrated`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +105,7 @@ TODO(agent): one line saying what this block is.
   -- both sides are `σ (v (A y))` times `σ` of the value of `ϱ(A y) f` at `D.φ x`
   aesop
 ```
-<sub>`frag:944f5afe` · L446–456 · uses [`map_rho`](16-map_rho.md#frag-720def31)</sub>
+<sub>`frag:944f5afe` · L446–456 · uses [`ext`](../HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-433397df), [`transport_apply`](../WeilOperators.lean/38-transport_apply.md#frag-44564cb6), [`valueAt_apply`](../HeisenbergModel.lean/22-valueAt_apply-and-2-more.md#frag-f6f7f656), [`Rep.map_integrated_eq_integral`](../HeisenbergModel.lean/31-Rep.integrated_apply-and-1-more.md#frag-e0790c01), [`map_integral_and_map_vacuum`](../WeilOperators.lean/36-map_integral_and_map_vacuum.md#frag-e98db155), [`CoordChange`](11-CoordChange.md#frag-1c7d38de), [`map_rho`](16-map_rho.md#frag-720def31)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

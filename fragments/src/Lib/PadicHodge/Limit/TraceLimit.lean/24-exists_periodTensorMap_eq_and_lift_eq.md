@@ -39,7 +39,7 @@ content_hash: 576d432aaa4e
 **Depends on:**
 - [`PadicIso`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`PadicPlaceEmbedding`, `decompRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
-- [`Ω`, `decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `Ω`, `decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsWeilPair`](../../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`IsCrystallineUpTo`](../CrystallineLimit.lean/03-IsCrystallineUpTo.md#frag-f8d31525) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
@@ -98,7 +98,7 @@ private lemma exists_periodTensorMap_eq_and_lift_eq [L : PadicPlaceEmbedding E A
   · choose G hG using fun N ↦ (Y N).exists_finset
     simp [← hu, hy, hG, sum_mulVec, smul_mulVec, smul_sum, smul_comm (Q.coeff _)]
 ```
-<sub>`frag:3c4fdf39` · L781–811 · uses [`PadicIso`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`PadicPlaceEmbedding`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`IsWeilPair`](../../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede), [`IsCrystallineUpTo`](../CrystallineLimit.lean/03-IsCrystallineUpTo.md#frag-f8d31525), [`viaGroupRing`](../CrystallineLimit.lean/07-groupRingHom-and-1-more.md#frag-d356e651) +11 more</sub>
+<sub>`frag:3c4fdf39` · L781–811 · uses [`PadicIso`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`PadicPlaceEmbedding`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`IsWeilPair`](../../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede), [`IsCrystallineUpTo`](../CrystallineLimit.lean/03-IsCrystallineUpTo.md#frag-f8d31525) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

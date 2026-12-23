@@ -38,6 +38,8 @@ Collects the source forms used in Theorems A and B: ramified source forms $\varp
 
 **Depends on:**
 - [`ramifiedSourceForms`](../../UpperBound/Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`PrimePadicIso`](../Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351) · `src/New/Reduction/Lattices/Heights.lean`
 - [`place`](../Lattices/TwistedLattice.lean/02-conj-and-2-more.md#frag-82d431e5) · `src/New/Reduction/Lattices/TwistedLattice.lean`
 - [`SourceForm`](../../UpperBound/Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05) · `src/New/UpperBound/Objects/Columns.lean`
@@ -65,7 +67,7 @@ def integralRamified : Set D.ramifiedSourceForms :=
   {φ : D.ramifiedSourceForms |
     ∀ ι : PrimePadicIso, letI := ι.place; (φ : D.SourceForm) ∈ D.integralSourceForms}
 ```
-<sub>`frag:3ab339a1` · L230–234 · uses [`ramifiedSourceForms`](../../UpperBound/Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7), [`PrimePadicIso`](../Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`place`](../Lattices/TwistedLattice.lean/02-conj-and-2-more.md#frag-82d431e5), [`SourceForm`](../../UpperBound/Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`integralSourceForms`](../../UpperBound/Divisibility/MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-79dcc2fb)</sub>
+<sub>`frag:3ab339a1` · L230–234 · uses [`ramifiedSourceForms`](../../UpperBound/Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`PrimePadicIso`](../Lattices/Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`place`](../Lattices/TwistedLattice.lean/02-conj-and-2-more.md#frag-82d431e5), [`SourceForm`](../../UpperBound/Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-75ae7b05), [`integralSourceForms`](../../UpperBound/Divisibility/MarkedPrimes.lean/04-IsFullMark-and-4-more.md#frag-79dcc2fb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

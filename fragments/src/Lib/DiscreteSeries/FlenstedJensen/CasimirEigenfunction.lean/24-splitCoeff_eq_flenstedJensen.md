@@ -37,11 +37,13 @@ content_hash: "557294722440"
 
 **Depends on:**
 - [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HCParam.splitCoeff`](23-HCParam.splitCoeff.md#frag-af5c7abf)
 - [`flenstedJensen`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-f313e81e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`splittable`](20-splittable.md#frag-1c1479e7)
 - [`flenstedJensen_eq_of_accretive`](17-flenstedJensen_eq_of_accretive.md#frag-74a6771f)
+- [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 
 **Used by:**
 - [`splitCoeff_mul_mul_conjTranspose`](25-splitCoeff_mul_mul_conjTranspose.md#frag-f0912120)
@@ -69,7 +71,7 @@ theorem splitCoeff_eq_flenstedJensen {h : ℕ} (hl : l.HasGap h) {g a : Matrix n
   obtain ⟨hb, hb_acc⟩ := h_mem.choose_spec
   exact flenstedJensen_eq_of_accretive hl ha ha_acc hb hb_acc
 ```
-<sub>`frag:d326c3d5` · L552–560 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`HCParam.splitCoeff`](23-HCParam.splitCoeff.md#frag-af5c7abf), [`flenstedJensen`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-f313e81e), [`splittable`](20-splittable.md#frag-1c1479e7), [`flenstedJensen_eq_of_accretive`](17-flenstedJensen_eq_of_accretive.md#frag-74a6771f)</sub>
+<sub>`frag:d326c3d5` · L552–560 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07), [`HCParam.splitCoeff`](23-HCParam.splitCoeff.md#frag-af5c7abf), [`flenstedJensen`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-f313e81e), [`splittable`](20-splittable.md#frag-1c1479e7), [`flenstedJensen_eq_of_accretive`](17-flenstedJensen_eq_of_accretive.md#frag-74a6771f), [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

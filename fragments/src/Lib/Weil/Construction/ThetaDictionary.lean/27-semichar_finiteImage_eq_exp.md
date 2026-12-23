@@ -45,6 +45,7 @@ content_hash: e2c3a947228a
 - [`im_traceOne_mul_normSq_realImage`](26-im_traceOne_mul_normSq_realImage.md#frag-0a61368c)
 - [`ThetaTori.canonicalMultiplier`](../../../Shimura/ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`canonicalMultiplier_realImage`](24-canonicalMultiplier_realImage.md#frag-97ae8987)
+- [`RealComplexForm.riemannForm`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
 - [`exists_semichar_finiteImage_eq_neg_one_zpow`](28-exists_semichar_finiteImage_eq_neg_one_zpow.md#frag-45c4f249)
@@ -103,7 +104,7 @@ TODO(agent): one line saying what this block is.
     simp only [h_sum, im_traceOne_mul_normSq_realImage, mul_div_cancel_left₀ _ Real.pi_ne_zero]
   rw [exp_neg, ← h_form, ← canonicalMultiplier, canonicalMultiplier_realImage hb, inv_inv]
 ```
-<sub>`frag:1f260580` · L406–423 · uses [`fockForm`](02-fockForm.md#frag-a3428fec), [`realImage`](../ThetaJets.lean/08-realImage.md#frag-45726507), [`riemannForm_def`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/08-riemannForm_def.md#frag-fc5d4edb), [`fockForm_apply`](03-fockForm_apply-and-2-more.md#frag-7826874e), [`im_traceOne_mul_normSq_realImage`](26-im_traceOne_mul_normSq_realImage.md#frag-0a61368c), [`ThetaTori.canonicalMultiplier`](../../../Shimura/ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b), [`canonicalMultiplier_realImage`](24-canonicalMultiplier_realImage.md#frag-97ae8987)</sub>
+<sub>`frag:1f260580` · L406–423 · uses [`fockForm`](02-fockForm.md#frag-a3428fec), [`realImage`](../ThetaJets.lean/08-realImage.md#frag-45726507), [`riemannForm_def`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/08-riemannForm_def.md#frag-fc5d4edb), [`fockForm_apply`](03-fockForm_apply-and-2-more.md#frag-7826874e), [`im_traceOne_mul_normSq_realImage`](26-im_traceOne_mul_normSq_realImage.md#frag-0a61368c), [`ThetaTori.canonicalMultiplier`](../../../Shimura/ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b), [`canonicalMultiplier_realImage`](24-canonicalMultiplier_realImage.md#frag-97ae8987), [`RealComplexForm.riemannForm`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

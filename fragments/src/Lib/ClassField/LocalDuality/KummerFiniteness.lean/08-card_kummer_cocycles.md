@@ -48,6 +48,7 @@ content_hash: 12be518a8b9c
 - [`DiscreteUnits.ofBase_bijective`](../../Places/ProfiniteGalois.lean/06-DiscreteUnits.ofBase_bijective.md#frag-5d68df92) · `src/Lib/ClassField/Places/ProfiniteGalois.lean`
 - [`cokerKerIndex_mul_of_exact`](../../GaloisCohomology/TateIndexFormula.lean/04-cokerKerIndex_mul_of_exact.md#frag-5c6da7ed) · `src/Lib/ClassField/GaloisCohomology/TateIndexFormula.lean`
 - [`exists_nsmul`](../../GaloisCohomology/KummerCyclicClasses.lean/05-exists_nsmul.md#frag-76664a9e) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
+- [`coboundary`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-713ebdd2) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
 - [`finite_ker_natCast_Z1_unitsModule`, `card_ker_natCast_Z1_unitsModule`](09-finite_ker_natCast_Z1_unitsModule-and-1-more.md#frag-c766135c)
@@ -148,7 +149,7 @@ TODO(agent): one line saying what this block is.
   qify
   grind
 ```
-<sub>`frag:b522362b` · L310–341 · uses [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`hilbert90_unitsRep`](../../GaloisCohomology/KummerCyclicClasses.lean/17-hilbert90_unitsRep.md#frag-42be7166), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`cokerKerIndex`](../../GaloisCohomology/TateIndexFormula.lean/02-cokerKerIndex.md#frag-f3f5230d), [`valRingBelow`](../../Places/GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1), [`New.cokerKerIndex_local_units`](07-New.cokerKerIndex_local_units.md#frag-b0b29eba), [`DiscreteUnits.ofBase_bijective`](../../Places/ProfiniteGalois.lean/06-DiscreteUnits.ofBase_bijective.md#frag-5d68df92) +3 more</sub>
+<sub>`frag:b522362b` · L310–341 · uses [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`hilbert90_unitsRep`](../../GaloisCohomology/KummerCyclicClasses.lean/17-hilbert90_unitsRep.md#frag-42be7166), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba), [`cokerKerIndex`](../../GaloisCohomology/TateIndexFormula.lean/02-cokerKerIndex.md#frag-f3f5230d), [`valRingBelow`](../../Places/GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-370b37a1), [`New.cokerKerIndex_local_units`](07-New.cokerKerIndex_local_units.md#frag-b0b29eba), [`DiscreteUnits.ofBase_bijective`](../../Places/ProfiniteGalois.lean/06-DiscreteUnits.ofBase_bijective.md#frag-5d68df92) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

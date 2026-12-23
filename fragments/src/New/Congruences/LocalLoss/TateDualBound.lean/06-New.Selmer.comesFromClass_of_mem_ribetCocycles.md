@@ -48,6 +48,7 @@ content_hash: a4e309c525a2
 - [`ribetCocycles.exists_graph_subrepresentation`](../Basic.lean/15-ribetCocycles.exists_graph_subrepresentation.md#frag-e665657b) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`mem_of_smul_mem`](../../../../Lib/PadicHodge/BlochKato.lean/05-mem_of_smul_mem.md#frag-aeda8222) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`coboundary_mem`](../../../../Lib/PadicHodge/BlochKato.lean/03-coboundary_mem.md#frag-65554889) · `src/Lib/PadicHodge/BlochKato.lean`
 
 **Used by:**
 - [`New.Selmer.relLength_ribetCocycles_le`](07-New.Selmer.relLength_ribetCocycles_le.md#frag-20e50362)
@@ -133,7 +134,7 @@ TODO(agent): one line saying what this block is.
     rw [← cob_eq]
     exact coboundary_mem y₀
 ```
-<sub>`frag:d3a80231` · L210–241 · uses [`actionRep`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-133b77e9), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`ribetCocycles.exists_graph_subrepresentation`](../Basic.lean/15-ribetCocycles.exists_graph_subrepresentation.md#frag-e665657b), [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6), [`matrixLattice`](../CrystallineCocycles.lean/02-matrixLattice.md#frag-4ebcf6ab), [`mem_of_smul_mem`](../../../../Lib/PadicHodge/BlochKato.lean/05-mem_of_smul_mem.md#frag-aeda8222)</sub>
+<sub>`frag:d3a80231` · L210–241 · uses [`actionRep`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-133b77e9), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`ribetCocycles.exists_graph_subrepresentation`](../Basic.lean/15-ribetCocycles.exists_graph_subrepresentation.md#frag-e665657b), [`GalLattice`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/02-GalLattice.md#frag-383770f6), [`matrixLattice`](../CrystallineCocycles.lean/02-matrixLattice.md#frag-4ebcf6ab), [`mem_of_smul_mem`](../../../../Lib/PadicHodge/BlochKato.lean/05-mem_of_smul_mem.md#frag-aeda8222), [`coboundary_mem`](../../../../Lib/PadicHodge/BlochKato.lean/03-coboundary_mem.md#frag-65554889)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

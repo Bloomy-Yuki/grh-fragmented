@@ -39,8 +39,9 @@ content_hash: d1a770dbc6fa
 **Depends on:**
 - [`𝒮`, `vacElem`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
-- [`splitWeil`, `Lagrangian`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-87677bbc) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`splitWeil`, `CompleteSplitting`, `Lagrangian`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-87677bbc) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`normalisedTorus`](../LagrangianZeroTerms.lean/21-normalisedTorus.md#frag-bd677ef8) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`Lagrangian.zeroTerm`](../LagrangianZeroTerms.lean/11-Lagrangian.zeroTerm.md#frag-096c5f7b) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
@@ -56,6 +57,7 @@ content_hash: d1a770dbc6fa
 - [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 - [`zeroTerm_isometrySplitting`](../LagrangianZeroTerms.lean/14-zeroTerm_isometrySplitting.md#frag-9536154d) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`norm_zeroTerm_parabolic_mul`](../LagrangianZeroTerms.lean/24-norm_zeroTerm_parabolic_mul.md#frag-a185390c) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`actsOnFrame_levi`](../../../Weil/MixedModel/IsotropicSplitting.lean/34-levi_mul_lAdelic-and-2-more.md#frag-f455f09f) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`ideleAbs_det_dyadicDiag_natCast`](../../../Adelic/Reduction/MinkowskiTheorems.lean/11-ideleAbs_det_dyadicDiag_natCast-and-3-more.md#frag-365c6fc5) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
 
 **Used by:**
@@ -93,7 +95,7 @@ lemma New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm {ℓ : 𝒮 (S.hom T) 
           ∑' L : Lagrangian S,
             ‖Lagrangian.zeroTerm T L (splitWeil S T (g, 1) (vacElem (S.hom T)))‖) := by
 ```
-<sub>`frag:40cbc559` · L609–629 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`splitWeil`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-87677bbc), [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`normalisedTorus`](../LagrangianZeroTerms.lean/21-normalisedTorus.md#frag-bd677ef8), [`Lagrangian`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-b1d7922b), [`Lagrangian.zeroTerm`](../LagrangianZeroTerms.lean/11-Lagrangian.zeroTerm.md#frag-096c5f7b) +2 more</sub>
+<sub>`frag:40cbc559` · L609–629 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`splitWeil`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-87677bbc), [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`normalisedTorus`](../LagrangianZeroTerms.lean/21-normalisedTorus.md#frag-bd677ef8), [`CompleteSplitting`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-fc89c7d8) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -164,7 +166,7 @@ TODO(agent): one line saying what this block is.
   exact (h_term.trans ((h_summable v).le_tsum _ fun L _ ↦ norm_nonneg _)).trans
     (le_add_of_nonneg_right hB₀.le)
 ```
-<sub>`frag:e96b43e4` · L631–681 · uses [`exists_siegel_set`](04-exists_siegel_set.md#frag-469276f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`CompleteSplitting.lagrangian`](../LagrangianZeroTerms.lean/06-mixedValue-and-1-more.md#frag-91d88c16), [`splitWeil`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-87677bbc), [`vacElem`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`norm_zeroTerm_vacElem_pos`](../LagrangianZeroTerms.lean/26-norm_zeroTerm_vacElem_pos.md#frag-b3921505) +13 more</sub>
+<sub>`frag:e96b43e4` · L631–681 · uses [`exists_siegel_set`](04-exists_siegel_set.md#frag-469276f1), [`CompleteSplitting`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`CompleteSplitting.lagrangian`](../LagrangianZeroTerms.lean/06-mixedValue-and-1-more.md#frag-91d88c16), [`splitWeil`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-87677bbc), [`vacElem`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

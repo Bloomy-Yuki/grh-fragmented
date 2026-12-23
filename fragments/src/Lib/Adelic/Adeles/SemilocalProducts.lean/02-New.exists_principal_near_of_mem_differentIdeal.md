@@ -44,7 +44,9 @@ content_hash: 5827534240ed
 - [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`one_le_firstMinimum`](../../Reduction/FirstMinimumShortBases.lean/29-one_le_firstMinimum-and-1-more.md#frag-b0c68cf0) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
-- [`archCoords`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-7ff2699d) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`archCoords`, `firstMinimum`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-7ff2699d) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
+- [`baseLattice`](../../Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`exists_norm_sub_archCoords_le`](../../Reduction/FirstMinimumShortBases.lean/36-exists_norm_sub_archCoords_le.md#frag-ad077ccf) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 
 **Used by:**
 - [`exists_isIntBounded_sub_map`](../../AutomorphicForms/Cuspidality.lean/14-exists_isIntBounded_sub_map.md#frag-930bddd7) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
@@ -110,7 +112,7 @@ TODO(agent): one line saying what this block is.
 
 end RationalNear
 ```
-<sub>`frag:82146b40` · L63–81 · uses [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../Basic.lean/12-O.md#frag-dfbdf214), [`exists_sub_mem_Ô`](../Basic.lean/62-exists_sub_mem_O.md#frag-765bbde5), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`one_le_firstMinimum`](../../Reduction/FirstMinimumShortBases.lean/29-one_le_firstMinimum-and-1-more.md#frag-b0c68cf0), [`archCoords`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-7ff2699d)</sub>
+<sub>`frag:82146b40` · L63–81 · uses [`𝔸f`](../Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../Basic.lean/12-O.md#frag-dfbdf214), [`exists_sub_mem_Ô`](../Basic.lean/62-exists_sub_mem_O.md#frag-765bbde5), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d), [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`one_le_firstMinimum`](../../Reduction/FirstMinimumShortBases.lean/29-one_le_firstMinimum-and-1-more.md#frag-b0c68cf0), [`archCoords`](../../Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-7ff2699d) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

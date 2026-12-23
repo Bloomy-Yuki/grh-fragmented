@@ -38,6 +38,7 @@ content_hash: d462c2d8b62b
 
 **Depends on:**
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`zetaInt`](05-zetaInt.md#frag-fa46a62f)
 - [`betaKInE`](07-betaKInE-and-1-more.md#frag-1d134102)
 - [`adjoin_betaKInE_zetaInt_eq_top`](14-differentIdeal_eq_span_derivative_cyclotomic-and-2-more.md#frag-1a72b140)
@@ -66,7 +67,7 @@ lemma ringHom_ext_zetaInt_betaKInE {R : Type*} [CommRing R] {f g : 𝓞 (P.E s) 
   rintro x (rfl | rfl)
   exacts [h_beta, h_zeta]
 ```
-<sub>`frag:3def1e7c` · L531–540 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`zetaInt`](05-zetaInt.md#frag-fa46a62f), [`betaKInE`](07-betaKInE-and-1-more.md#frag-1d134102), [`adjoin_betaKInE_zetaInt_eq_top`](14-differentIdeal_eq_span_derivative_cyclotomic-and-2-more.md#frag-1a72b140)</sub>
+<sub>`frag:3def1e7c` · L531–540 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`zetaInt`](05-zetaInt.md#frag-fa46a62f), [`betaKInE`](07-betaKInE-and-1-more.md#frag-1d134102), [`adjoin_betaKInE_zetaInt_eq_top`](14-differentIdeal_eq_span_derivative_cyclotomic-and-2-more.md#frag-1a72b140)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

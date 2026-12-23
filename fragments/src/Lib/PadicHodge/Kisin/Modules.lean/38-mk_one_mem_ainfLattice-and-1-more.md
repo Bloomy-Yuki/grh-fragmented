@@ -39,8 +39,11 @@ content_hash: 5ecc1d16c58a
 
 **Depends on:**
 - [`overZp`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7)
+- [`Coeffs`](06-Coeffs.md#frag-44653798)
 - [`ainfLattice`](09-Letter.stepBack-and-6-more.md#frag-ebcc57bb)
 - [`letterProj`](13-kisinModule-and-9-more.md#frag-8951ef17)
+- [`Letter`](05-Letter-and-5-more.md#frag-4adbc929)
 - [`mk`](../../ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 
 **Used by:**
@@ -65,7 +68,7 @@ TODO(agent): one line saying what this block is.
 lemma mk_one_mem_ainfLattice (t : Rep.of (overZp L.ρ)) : no_index (.mk 1 t) ∈ L.ainfLattice :=
   subset_span ⟨t, rfl⟩
 ```
-<sub>`frag:e1f4becf` · L684–685 · uses [`overZp`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`ainfLattice`](09-Letter.stepBack-and-6-more.md#frag-ebcc57bb)</sub>
+<sub>`frag:e1f4becf` · L684–685 · uses [`overZp`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`ainfLattice`](09-Letter.stepBack-and-6-more.md#frag-ebcc57bb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +92,7 @@ lemma letterProj_mk_mem_ainfLattice (t : Rep.of (overZp L.ρ)) :
     L.letterProj i (DiagTensor.mk 1 t) ∈ L.ainfLattice := by
   simp (maxDischargeDepth := 4) [letterProj, sum_mem, smul_of_tower_mem, mk_one_mem_ainfLattice]
 ```
-<sub>`frag:0f39a876` · L688–691 · uses [`overZp`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`letterProj`](13-kisinModule-and-9-more.md#frag-8951ef17), [`mk`](../../ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d), [`ainfLattice`](09-Letter.stepBack-and-6-more.md#frag-ebcc57bb), [`mk_one_mem_ainfLattice`](#frag-e1f4becf)</sub>
+<sub>`frag:0f39a876` · L688–691 · uses [`overZp`](../../Crystalline/Basic.lean/26-overZp-and-2-more.md#frag-2f0f8500), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`letterProj`](13-kisinModule-and-9-more.md#frag-8951ef17), [`Letter`](05-Letter-and-5-more.md#frag-4adbc929), [`mk`](../../ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d), [`ainfLattice`](09-Letter.stepBack-and-6-more.md#frag-ebcc57bb), [`mk_one_mem_ainfLattice`](#frag-e1f4becf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

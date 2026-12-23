@@ -47,9 +47,11 @@ content_hash: 719a6f7b05a2
 - [`New.GaloisRep.exists_padicRep_of_pel`](../../../GaloisRep/Main/SeedRepresentation.lean/15-New.GaloisRep.exists_padicRep_of_pel.md#frag-20611e7c) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
 - [`New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding`](../../../GaloisRep/Main/SeedRepresentation.lean/21-New.GaloisRep.exists_padicRep_of_cuspidal_type_at_embedding.md#frag-59573c49) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
 - [commands](05-applyVec.md#frag-18951a99)
-- [`groupRingHom`](07-groupRingHom-and-1-more.md#frag-c0454a84)
+- [`groupRingHom`, `viaGroupRing`](07-groupRingHom-and-1-more.md#frag-c0454a84)
 - [`IsFiniteGroupRingQuotient`](08-IsFiniteGroupRingQuotient.md#frag-47d3cc54)
 - [`exists_finite_groupRing_quotient`](09-exists_finite_groupRing_quotient.md#frag-5f9744d5)
+- [`exists_pos_mem_pow_of_norm_trace_le`](10-exists_pos_mem_pow_of_norm_trace_le.md#frag-10f15cdc)
+- [`linearIndependent_of_mem_fixedPeriods`](11-linearIndependent_of_mem_fixedPeriods.md#frag-3af8f722)
 - [`baseChange_mem_nsmulRange_and_eq_zero_of_eq_zero`](17-baseChange_mem_nsmulRange_and_eq_zero_of_eq_zero.md#frag-a4c871a1)
 - [`isCrystalline_of_trace_limit`](18-isCrystalline_of_trace_limit.md#frag-731acb55)
 - [`New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame`](../TraceLimit.lean/04-New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame.md#frag-ba7aff12) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
@@ -60,11 +62,18 @@ content_hash: 719a6f7b05a2
 - [`finite_setOf_jump_ne_zero`](../TraceLimit.lean/12-finite_setOf_jump_ne_zero.md#frag-d8d402cd) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`isCrystallineUpTo_tateTwistHom`](../TraceLimit.lean/13-isCrystallineUpTo_tateTwistHom.md#frag-bb97b82b) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`IsTraceLimit`](../TraceLimit.lean/14-IsTraceLimit.md#frag-65ef39b6) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`_root_.New.Period.nonempty_adicBasis_span_natCast`](../TraceLimit.lean/15-_root_.New.Period.nonempty_adicBasis_span_natCast-and-1-more.md#frag-5b6a5579) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`tendsto_jump`](../TraceLimit.lean/20-tendsto_jump.md#frag-63a6123f) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`_root_.New.Period.nonempty_adicBasis_span_natCast`, `eventually_norm_trace_sub_le`](../TraceLimit.lean/15-_root_.New.Period.nonempty_adicBasis_span_natCast-and-1-more.md#frag-5b6a5579) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`finite_setOf_jump_approx_ne_zero`](../TraceLimit.lean/16-finite_setOf_jump_approx_ne_zero.md#frag-b0a42758) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`exists_isCrystallineUpTo_tateTwistHom`](../TraceLimit.lean/17-exists_isCrystallineUpTo_tateTwistHom.md#frag-b9d9eb02) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`isCrystalline`](../TraceLimit.lean/18-isCrystalline.md#frag-d6c89dfa) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`isGoodAt`](../TraceLimit.lean/19-isGoodAt.md#frag-71493e2e) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`tendsto_jump`](../TraceLimit.lean/20-tendsto_jump.md#frag-56f9b205) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`jumpsRelAt`](../TraceLimit.lean/21-jumpsRelAt.md#frag-e085e74b) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`eq_zero_of_relation`](../TraceLimit.lean/22-eq_zero_of_relation.md#frag-0c8a4e42) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`periodTensorMap_sum_lTensor_eq`](../TraceLimit.lean/23-periodTensorMap_sum_lTensor_eq.md#frag-adcde6d2) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`exists_periodTensorMap_eq_and_lift_eq`](../TraceLimit.lean/24-exists_periodTensorMap_eq_and_lift_eq.md#frag-3c4fdf39) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`isKilledBy`](../TraceLimit.lean/25-isKilledBy.md#frag-89ffec65) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`isKilledBy`](../TraceLimit.lean/25-isKilledBy.md#frag-8c3fe63a) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`polyKillsAt`](../TraceLimit.lean/26-polyKillsAt.md#frag-64d91794) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`local_clauses_of_trace_limit`](../TraceLimit.lean/27-local_clauses_of_trace_limit.md#frag-d69ea8fb) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`New.Variety.Model.exists_galois_rep`](../../../Shimura/Eigenspace.lean/12-New.Variety.Model.exists_galois_rep.md#frag-060a722a) · `src/Lib/Shimura/Eigenspace.lean`
 <!-- /frag:links -->

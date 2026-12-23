@@ -37,6 +37,7 @@ content_hash: 8a310c5df577
 
 **Depends on:**
 - [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`GenericRing`](../../HodgeTate/GenericFibre.lean/02-GenericRing.md#frag-0114f308) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`mapGeneric`](../../HodgeTate/GenericFibre.lean/16-mapGeneric.md#frag-9c4caab2) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 
 **Used by:**
@@ -70,7 +71,7 @@ def PadicTest.nearZeros [Module S X] (κ : ∀ {d : PadicTest}, (c ⟶ d) → Su
     exact add_mem (hx d f hf.1) (hy d f hf.2)
   smul_mem' s y := fun ⟨a, ha, hy⟩ ↦ ⟨a, ha, fun d f hf ↦ (κ f).smul_mem s (hy d f hf)⟩
 ```
-<sub>`frag:345a5636` · L474–488 · uses [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`mapGeneric`](../../HodgeTate/GenericFibre.lean/16-mapGeneric.md#frag-9c4caab2)</sub>
+<sub>`frag:345a5636` · L474–488 · uses [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`GenericRing`](../../HodgeTate/GenericFibre.lean/02-GenericRing.md#frag-0114f308), [`mapGeneric`](../../HodgeTate/GenericFibre.lean/16-mapGeneric.md#frag-9c4caab2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

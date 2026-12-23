@@ -37,6 +37,7 @@ content_hash: 4d05c5ab31b3
 
 **Depends on:**
 - [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`GroupOverGp`](../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`pair`, `mk`](08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-fc54f9a4)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -60,7 +61,7 @@ end New.Lift.DiagTensor
 
 end DiagonalTensor
 ```
-<sub>`frag:258d0729` · L307–314 · uses [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`pair`](08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-fc54f9a4), [`mk`](08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d)</sub>
+<sub>`frag:258d0729` · L307–314 · uses [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`GroupOverGp`](../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`pair`](08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-fc54f9a4), [`mk`](08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

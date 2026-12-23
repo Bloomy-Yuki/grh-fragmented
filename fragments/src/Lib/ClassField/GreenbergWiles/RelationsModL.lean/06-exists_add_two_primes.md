@@ -128,7 +128,7 @@ TODO(agent): one line saying what this block is.
         s.principal_sup_idelesUnitOff F fun y hy g ↦ h hy (inclusion hUO g) }
   exact ⟨_, s', fun i ↦ rfl, fun i ↦ rfl, hφU⟩
 ```
-<sub>`frag:436a7b58` · L173–205 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`New.chebotarev`](../../Global/Chebotarev.lean/02-New.chebotarev.md#frag-4ac437f3), [`finite_natCast_mem`](../../../Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-6cf6bcdc), [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55)</sub>
+<sub>`frag:436a7b58` · L173–205 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`New.chebotarev`](../../Global/Chebotarev.lean/02-New.chebotarev.md#frag-4ac437f3), [`finite_natCast_mem`](../../../Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-6cf6bcdc), [`SplitPlaces`](../SelmerLevels.lean/14-SplitPlaces.md#frag-bdcf4c55)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

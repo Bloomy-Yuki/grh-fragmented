@@ -63,6 +63,7 @@ content_hash: a9e2825ddedc
 - [`IsEigenQuotient.isKilledBy`](05-IsEigenQuotient.isKilledBy.md#frag-5e895c04)
 - [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](../../PadicComparison/CrystallineFrobenius.lean/18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md#frag-39048671) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`pow`](../../ClassField/Places/TameInertia.lean/20-mul-and-1-more.md#frag-c58838d1) · `src/Lib/ClassField/Places/TameInertia.lean`
+- [`IsGaloisCovering.smoothOfRelativeDimension_baseChange`](../../General/Geometry/GaloisCovers.lean/31-IsGaloisCovering.smoothOfRelativeDimension_baseChange.md#frag-ac6d4acf) · `src/Lib/General/Geometry/GaloisCovers.lean`
 
 **Used by:**
 - [`New.Variety.Model.exists_galois_rep`](12-New.Variety.Model.exists_galois_rep.md#frag-e984c15f)
@@ -170,7 +171,7 @@ TODO(agent): one line saying what this block is.
   simpa [← baseChange_eq_lTensor, hT_pull_cris, sum_filter, sum_comm, (finrank_le _).trans_eq,
     ↓LinearMap.sum_apply, smul_sum] using! LinearMap.congr_fun h_rel y
 ```
-<sub>`frag:a3498b16` · L672–701 · uses [`IsCharted`](../../General/Geometry/EtaleCharts.lean/58-IsCharted.md#frag-38af2cd7), [`hasAtlas_algPointsOf`](../../General/Geometry/PointsOfProperSchemes.lean/15-hasAtlas_algPointsOf.md#frag-f9a9d01b), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`valuation_natCast_lt_one_iff`](../../ClassField/Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-1f937cd3), [`eq_pow_of_isFrob`](../../ClassField/Places/TameInertia.lean/21-eq_pow_of_isFrob.md#frag-0a4052d6), [`isFrob_iff`](../../GaloisRep/Main/LocalConditions.lean/06-isFrob_iff.md#frag-2f5e6bfd), [`IsEigenQuotient.isKilledBy`](05-IsEigenQuotient.isKilledBy.md#frag-5e895c04), [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](../../PadicComparison/CrystallineFrobenius.lean/18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md#frag-39048671) +2 more</sub>
+<sub>`frag:a3498b16` · L672–701 · uses [`IsCharted`](../../General/Geometry/EtaleCharts.lean/58-IsCharted.md#frag-38af2cd7), [`hasAtlas_algPointsOf`](../../General/Geometry/PointsOfProperSchemes.lean/15-hasAtlas_algPointsOf.md#frag-f9a9d01b), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`valuation_natCast_lt_one_iff`](../../ClassField/Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-1f937cd3), [`eq_pow_of_isFrob`](../../ClassField/Places/TameInertia.lean/21-eq_pow_of_isFrob.md#frag-0a4052d6), [`isFrob_iff`](../../GaloisRep/Main/LocalConditions.lean/06-isFrob_iff.md#frag-2f5e6bfd), [`IsEigenQuotient.isKilledBy`](05-IsEigenQuotient.isKilledBy.md#frag-5e895c04), [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](../../PadicComparison/CrystallineFrobenius.lean/18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md#frag-39048671) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

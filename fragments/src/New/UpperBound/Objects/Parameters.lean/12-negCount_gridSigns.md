@@ -38,6 +38,8 @@ content_hash: ee3fe44a14d5
 **Depends on:**
 - [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`gridSigns`](06-gridSigns-and-1-more.md#frag-761e250e)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`entrySign`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-29f10488) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`entrySign_eq_ite`](05-entrySign_eq_ite.md#frag-9743bb1f)
@@ -66,7 +68,7 @@ TODO(agent): one line saying what this block is.
 lemma negCount_gridSigns (z : Bool) (i j : ℕ) :
     negCount (D.gridSigns z 0 i j) = (D.m - j + z.toNat) / 2 := by
 ```
-<sub>`frag:843745f6` · L205–208 · uses [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2), [`gridSigns`](06-gridSigns-and-1-more.md#frag-761e250e)</sub>
+<sub>`frag:843745f6` · L205–208 · uses [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2), [`gridSigns`](06-gridSigns-and-1-more.md#frag-761e250e), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ TODO(agent): one line saying what this block is.
   rw [negCount_gridSigns_eq_sum, h_count]
   grind [Bool, D.r_add_one]
 ```
-<sub>`frag:1f2a23fa` · L210–217 · uses [`entrySign`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-29f10488), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`entrySign_eq_ite`](05-entrySign_eq_ite.md#frag-9743bb1f), [`negCount_gridSigns_eq_sum`](11-card_gridIndex-and-1-more.md#frag-d9ab50c2), [`r_add_one`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-7f5f3d10)</sub>
+<sub>`frag:1f2a23fa` · L210–217 · uses [`entrySign`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-29f10488), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`entrySign_eq_ite`](05-entrySign_eq_ite.md#frag-9743bb1f), [`negCount_gridSigns_eq_sum`](11-card_gridIndex-and-1-more.md#frag-d9ab50c2), [`r_add_one`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-7f5f3d10)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

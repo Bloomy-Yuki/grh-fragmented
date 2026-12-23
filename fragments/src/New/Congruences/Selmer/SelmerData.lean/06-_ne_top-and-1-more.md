@@ -37,6 +37,9 @@ content_hash: cb0be118a79e
 
 **Depends on:**
 - [`β`](05-globalTerm-and-4-more.md#frag-315d0bef)
+- [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c)
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
 - [`bijective_γ_smul_sub`](28-bijective_-_smul_sub-and-1-more.md#frag-03ad975f)
@@ -55,7 +58,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma β_ne_top : T.β ≠ ⊤ := WithTop.add_ne_top.2 ⟨T.congruenceTerm_ne_top, T.localTerms_ne_top⟩
 ```
-<sub>`frag:8eebfff2` · L193–193 · uses [`β`](05-globalTerm-and-4-more.md#frag-315d0bef)</sub>
+<sub>`frag:8eebfff2` · L193–193 · uses [`β`](05-globalTerm-and-4-more.md#frag-315d0bef), [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -78,7 +81,7 @@ lemma isUnit_ζ_sub_one : IsUnit (T.ζ - 1) :=
   isUnit_of_mul_isUnit_right (x := T.ζ + 1)
     (by simpa [sq, mul_self_sub_one] using T.isUnit_sq_sub_one)
 ```
-<sub>`frag:86fb9c79` · L196–198</sub>
+<sub>`frag:86fb9c79` · L196–198 · uses [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

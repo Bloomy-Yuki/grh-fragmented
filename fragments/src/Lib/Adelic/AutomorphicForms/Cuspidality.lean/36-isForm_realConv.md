@@ -37,8 +37,9 @@ content_hash: bab83a501fd5
 
 **Depends on:**
 - [`IsCuspKernel`](../RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
-- [`IsAutomorphic`](../Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`GInf`, `G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`IsAutomorphic`](../Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
@@ -47,7 +48,8 @@ content_hash: bab83a501fd5
 - [`finite_levelSpace`](35-finite_levelSpace.md#frag-aeadde18)
 - [`Space.exists_form_eq_realConv`](../RealConvolution.lean/19-Space.exists_form_eq_realConv.md#frag-00b74bc0) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`isHalfEdge_of_oscillatorPair`](../../../Weil/Lift.lean/23-isHalfEdge_of_oscillatorPair.md#frag-5dd51ee9) · `src/Lib/Weil/Lift.lean`
 <!-- /frag:links -->
 
 <a id="frag-c39623ee"></a>
@@ -69,7 +71,7 @@ theorem isForm_realConv (he : IsCuspKernel B e) (hF : V.IsAutomorphic F)
     (h_int : ∀ g : GInf E s × Gf E n, Integrable fun x : GInf E s ↦ e x * F (g * (x, 1))) :
     V.IsForm e (realConv e F) := by
 ```
-<sub>`frag:c39623ee` · L975–983 · uses [`IsCuspKernel`](../RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`IsAutomorphic`](../Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde)</sub>
+<sub>`frag:c39623ee` · L975–983 · uses [`IsCuspKernel`](../RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`IsAutomorphic`](../Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +121,7 @@ end New.Space
 
 end FiniteDimension
 ```
-<sub>`frag:f69eaa89` · L985–1014 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`formRep`](../Basic.lean/21-formRep.md#frag-67b3dc7b), [`finite_levelSpace`](35-finite_levelSpace.md#frag-aeadde18), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`Space.exists_form_eq_realConv`](../RealConvolution.lean/19-Space.exists_form_eq_realConv.md#frag-00b74bc0), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a)</sub>
+<sub>`frag:f69eaa89` · L985–1014 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`levelSpace`](../../Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`formRep`](../Basic.lean/21-formRep.md#frag-67b3dc7b), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`finite_levelSpace`](35-finite_levelSpace.md#frag-aeadde18), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`Space.exists_form_eq_realConv`](../RealConvolution.lean/19-Space.exists_form_eq_realConv.md#frag-00b74bc0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

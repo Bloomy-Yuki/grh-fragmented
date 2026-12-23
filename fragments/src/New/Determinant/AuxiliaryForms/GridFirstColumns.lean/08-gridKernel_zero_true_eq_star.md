@@ -37,6 +37,7 @@ content_hash: 3a5791f1e155
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`gridKernel`](../PathData.lean/10-gridKernel-and-2-more.md#frag-511795e9) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`isConjKernelPair_gridKernel`](../PathData.lean/15-isConjKernelPair_gridKernel.md#frag-b9420410) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 
@@ -63,7 +64,7 @@ lemma gridKernel_zero_true_eq_star (D : Data P) :
     D.gridKernel false 0 0 true = star (D.gridKernel false 0 0 false) :=
   (isConjKernelPair_gridKernel ⟨D.m.zero_le, D.m.zero_le⟩ false).right
 ```
-<sub>`frag:11145338` · L189–194 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`gridKernel`](../PathData.lean/10-gridKernel-and-2-more.md#frag-511795e9), [`isConjKernelPair_gridKernel`](../PathData.lean/15-isConjKernelPair_gridKernel.md#frag-b9420410)</sub>
+<sub>`frag:11145338` · L189–194 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridKernel`](../PathData.lean/10-gridKernel-and-2-more.md#frag-511795e9), [`isConjKernelPair_gridKernel`](../PathData.lean/15-isConjKernelPair_gridKernel.md#frag-b9420410)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

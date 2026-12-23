@@ -38,6 +38,8 @@ Upper bounds for $|F|$ and $F-G$: the first keeps the exponent of $F$, the secon
 
 **Depends on:**
 - [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c)
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)
 - [`hasLogUpper_of_abs_le`](18-hasLogUpper_of_abs_le-and-1-more.md#frag-0214d6a4)
 
@@ -56,7 +58,7 @@ Absolute value.
 /-- An upper exponent of `F` is one of `|F|`. -/
 instance [D.HasLogUpper F l] : D.HasLogUpper |F| l := by grind [HasLogBound]
 ```
-<sub>`frag:43279730` · L399–400 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)</sub>
+<sub>`frag:43279730` · L399–400 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`HasLogBound`](02-HasLogBound.md#frag-4ff461f8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -76,7 +78,7 @@ Differences.
 instance [D.HasLogUpper F l] [D.HasLogUpper G l'] : D.HasLogUpper (F - G) (max l l' + 1) :=
   hasLogUpper_of_abs_le (abs_sub F G)
 ```
-<sub>`frag:71d4d1e6` · L403–405 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`hasLogUpper_of_abs_le`](18-hasLogUpper_of_abs_le-and-1-more.md#frag-0214d6a4)</sub>
+<sub>`frag:71d4d1e6` · L403–405 · uses [`HasLogUpper`](07-HasLogUpper-and-1-more.md#frag-fd810c6c), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`hasLogUpper_of_abs_le`](18-hasLogUpper_of_abs_le-and-1-more.md#frag-0214d6a4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

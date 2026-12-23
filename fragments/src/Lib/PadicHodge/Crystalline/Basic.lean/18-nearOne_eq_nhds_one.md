@@ -36,6 +36,7 @@ content_hash: 1b22398a1383
 **Source:** [`src/Lib/PadicHodge/Crystalline/Basic.lean` L332–335](../../../../../../src/Lib/PadicHodge/Crystalline/Basic.lean#L332-L335) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
+- [`OverGp`](02-OverGp.md#frag-ff0646e8)
 - [`nearOne`](08-fragment-and-1-more.md#frag-eb0b93f2)
 
 **Used by:**
@@ -61,7 +62,7 @@ filter of neighbourhoods of `1`. -/
 lemma nearOne_eq_nhds_one [TopologicalSpace Γ] (hj : IsOpenEmbedding 𝒥.toGp) :
     nearOne Γ = 𝓝 1 := by simp [nearOne, hj.nhds_eq_comap]
 ```
-<sub>`frag:d17605c3` · L332–335 · uses [`nearOne`](08-fragment-and-1-more.md#frag-eb0b93f2)</sub>
+<sub>`frag:d17605c3` · L332–335 · uses [`OverGp`](02-OverGp.md#frag-ff0646e8), [`nearOne`](08-fragment-and-1-more.md#frag-eb0b93f2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

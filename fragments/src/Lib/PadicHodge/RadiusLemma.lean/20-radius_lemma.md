@@ -37,6 +37,8 @@ content_hash: 0158b02e9af3
 
 **Depends on:**
 - [`FixesThetaZ`, `z`, `S`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-762add4d) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Gp`](../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`epsTilt`](../PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`BPlus`, `Amax`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`bicommutant`](../Kisin/Bicommutant.lean/06-bicommutant.md#frag-ffb2d607) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
@@ -45,6 +47,7 @@ content_hash: 0158b02e9af3
 - [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`IsRadiusFactorization`](19-IsRadiusFactorization.md#frag-4cd9e964)
 - [`exists_algHom_z_pow_eq_p_pow_two_mul`](17-exists_algHom_z_pow_eq_p_pow_two_mul.md#frag-c070928b)
+- [`BPlus.isUnit_p`](../PeriodRings/CrystallineRings.lean/06-BPlus.isUnit_p.md#frag-50e6e314) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`z_dvd_E_sub_p`](../Kisin/Charts.lean/21-associated_E_xi-and-6-more.md#frag-88eb8704) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`exists_mul_eq_one_add_z_smul`](18-exists_mul_eq_one_add_z_smul.md#frag-64e0117a)
 - [`tau`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -55,11 +58,11 @@ content_hash: 0158b02e9af3
 - [`frobEnd`](../PeriodRings/Ainf.lean/18-frobEnd-and-2-more.md#frag-db79c17f) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`frobEnd_pow_ainfToBPlus`](07-frobEnd_pow_ainfToBPlus-and-1-more.md#frag-f87d6655)
 - [`pow_smul_mem_span_of_unit`](14-pow_smul_mem_span_of_unit.md#frag-63d4217c)
-- [`Gp`](../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`smul_frobEnd`](../PeriodRings/Ainf.lean/23-smul_frobEnd.md#frag-ff34c960) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
 - [`pow_smul_mem_span_of_mem_valueFieldPoints`](../Kisin/FrameTheorem.lean/28-pow_smul_mem_span_of_mem_valueFieldPoints.md#frag-b6e79942) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`New.Lift.uniform_period_bound`](../Limit/CrystallineLimit.lean/06-New.Lift.uniform_period_bound.md#frag-27ff3246) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 <!-- /frag:links -->
 
 <a id="frag-b3947036"></a>
@@ -84,7 +87,7 @@ lemma radius_lemma (ht_fixes : c.FixesThetaZ t)
     (b : ℕ) :
     ∃ (V : (Matrix d d Amax)ˣ) (C : Matrix d d BPlus), IsRadiusFactorization c Z l b V C := by
 ```
-<sub>`frag:b3947036` · L507–518 · uses [`FixesThetaZ`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-762add4d), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`epsTilt`](../PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401), [`BPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`bicommutant`](../Kisin/Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`E`](../Kisin/Charts.lean/20-E.md#frag-8b1e2845), [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) +2 more</sub>
+<sub>`frag:b3947036` · L507–518 · uses [`FixesThetaZ`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-762add4d), [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9), [`Gp`](../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`epsTilt`](../PeriodRings/Ainf.lean/10-epsRoot-and-1-more.md#frag-e35aa401), [`BPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`bicommutant`](../Kisin/Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`E`](../Kisin/Charts.lean/20-E.md#frag-8b1e2845) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -164,7 +167,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Lift.Chart
 ```
-<sub>`frag:c8c981a9` · L520–579 · uses [`exists_algHom_z_pow_eq_p_pow_two_mul`](17-exists_algHom_z_pow_eq_p_pow_two_mul.md#frag-c070928b), [`S`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`BPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`z_dvd_E_sub_p`](../Kisin/Charts.lean/21-associated_E_xi-and-6-more.md#frag-88eb8704), [`exists_mul_eq_one_add_z_smul`](18-exists_mul_eq_one_add_z_smul.md#frag-64e0117a), [`tau`](../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) +10 more</sub>
+<sub>`frag:c8c981a9` · L520–579 · uses [`exists_algHom_z_pow_eq_p_pow_two_mul`](17-exists_algHom_z_pow_eq_p_pow_two_mul.md#frag-c070928b), [`S`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`Chart`](../Kisin/Charts.lean/05-Chart.md#frag-d6ef49e9), [`BPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`ainfToBPlus`](../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`z`](../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`BPlus.isUnit_p`](../PeriodRings/CrystallineRings.lean/06-BPlus.isUnit_p.md#frag-50e6e314), [`z_dvd_E_sub_p`](../Kisin/Charts.lean/21-associated_E_xi-and-6-more.md#frag-88eb8704) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

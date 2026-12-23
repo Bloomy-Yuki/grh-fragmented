@@ -39,10 +39,12 @@ content_hash: f92a7d28582e
 **Depends on:**
 - [`schwartzBruhat`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/12-schwartzBruhat.md#frag-5b2db5bb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`AreMatched`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/04-AreMatched.md#frag-4dfb19db) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
+- [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`IntegralFrame`](../../../../Lib/Weil/TameGaussSum.lean/05-IntegralFrame.md#frag-9ef58a8b) · `src/Lib/Weil/TameGaussSum.lean`
 - [`HasIntegralConductor`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-fa167498) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-aa8be911) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
 - [`IsPrimitiveMatrix`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6f82884e) · `src/Lib/Adelic/Witt/WittTheorem.lean`
+- [`TameLocalChar`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/19-TameLocalChar.md#frag-1c59e55b) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`IntegralFrame.blockRelations`](../../../../Lib/Weil/TameGaussSum.lean/10-IntegralFrame.blockRelations.md#frag-e9977ffe) · `src/Lib/Weil/TameGaussSum.lean`
 - [`exists_primitive_residue_addChar`](../../../../Lib/General/Analysis/FiniteFourier.lean/04-exists_primitive_residue_addChar.md#frag-51cf2b04) · `src/Lib/General/Analysis/FiniteFourier.lean`
 - [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
@@ -54,7 +56,8 @@ content_hash: f92a7d28582e
 - [`IntegralFrame.stdColDatum_mul_sub_smul`](09-IntegralFrame.stdColDatum_mul_sub_smul.md#frag-7a5a6e81)
 - [`match_mem_of_stdColDatum`](05-match_mem_of_stdColDatum.md#frag-e238c6fb)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_eq_zero`](11-New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_.md#frag-35004703)
 <!-- /frag:links -->
 
 <a id="frag-d98895cf"></a>
@@ -89,7 +92,7 @@ lemma IntegralFrame.match_mem_of_isPrimitiveMatrix_vanishing
       (IsPrimitiveMatrix O T → Λ (stdColDatum χ A.dualK) = 0) → Λ f = 0) → f ∈ P) :
     Ψ ∈ P := by
 ```
-<sub>`frag:d98895cf` · L311–332 · uses [`schwartzBruhat`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/12-schwartzBruhat.md#frag-5b2db5bb), [`AreMatched`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/04-AreMatched.md#frag-4dfb19db), [`IntegralFrame`](../../../../Lib/Weil/TameGaussSum.lean/05-IntegralFrame.md#frag-9ef58a8b), [`HasIntegralConductor`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-fa167498), [`stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-aa8be911), [`IsPrimitiveMatrix`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6f82884e)</sub>
+<sub>`frag:d98895cf` · L311–332 · uses [`schwartzBruhat`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/12-schwartzBruhat.md#frag-5b2db5bb), [`AreMatched`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/04-AreMatched.md#frag-4dfb19db), [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504), [`IntegralFrame`](../../../../Lib/Weil/TameGaussSum.lean/05-IntegralFrame.md#frag-9ef58a8b), [`HasIntegralConductor`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-fa167498), [`stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-aa8be911), [`IsPrimitiveMatrix`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6f82884e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -182,7 +185,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Exchange
 ```
-<sub>`frag:141a6d82` · L334–406 · uses [`stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-aa8be911), [`IntegralFrame.blockRelations`](../../../../Lib/Weil/TameGaussSum.lean/10-IntegralFrame.blockRelations.md#frag-e9977ffe), [`exists_primitive_residue_addChar`](../../../../Lib/General/Analysis/FiniteFourier.lean/04-exists_primitive_residue_addChar.md#frag-51cf2b04), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`IntegralFrame.stdColDatum_shear_of_isIntMatrix`](06-IntegralFrame.stdColDatum_shear_of_isIntMatrix.md#frag-75a9a79b), [`invOnUnits_det_eq_resChar_det`](08-invOnUnits_det_eq_resChar_det.md#frag-f363045a), [`invOnUnits`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-09d709a7), [`isPrimitiveMatrix_iff_int_and_unit_det`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/03-isPrimitiveMatrix_iff_int_and_unit_det.md#frag-6e92a773) +3 more</sub>
+<sub>`frag:141a6d82` · L334–406 · uses [`stdColDatum`](../../../../Lib/SiegelWeil/Tower/LineGaussSums.lean/02-stdColDatum-and-1-more.md#frag-aa8be911), [`TameLocalChar`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/19-TameLocalChar.md#frag-1c59e55b), [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504), [`IntegralFrame.blockRelations`](../../../../Lib/Weil/TameGaussSum.lean/10-IntegralFrame.blockRelations.md#frag-e9977ffe), [`exists_primitive_residue_addChar`](../../../../Lib/General/Analysis/FiniteFourier.lean/04-exists_primitive_residue_addChar.md#frag-51cf2b04), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`IntegralFrame.stdColDatum_shear_of_isIntMatrix`](06-IntegralFrame.stdColDatum_shear_of_isIntMatrix.md#frag-75a9a79b), [`invOnUnits_det_eq_resChar_det`](08-invOnUnits_det_eq_resChar_det.md#frag-f363045a) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

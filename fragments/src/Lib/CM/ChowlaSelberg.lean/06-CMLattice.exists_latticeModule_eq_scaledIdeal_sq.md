@@ -45,7 +45,8 @@ content_hash: 27b04d57c8b9
 - [`classGroup_sq_bijective`](03-classGroup_sq_bijective.md#frag-8c405e21)
 - [`QuadField.exists_eq_scaledIdeal_mul_of_mk_eq_one`](../GoodReduction.lean/11-QuadField.exists_eq_scaledIdeal_mul_of_mk_eq_one.md#frag-afea1acf) · `src/Lib/CM/GoodReduction.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`CMLattice.complex_multiplication_theta`](09-CMLattice.complex_multiplication_theta.md#frag-451127b7)
 <!-- /frag:links -->
 
 <a id="frag-5bf53b0b"></a>

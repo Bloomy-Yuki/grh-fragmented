@@ -39,9 +39,14 @@ content_hash: b95462cd4202
 **Depends on:**
 - [`PointsIn`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCoordsWithUnit`](22-IsCoordsWithUnit.md#frag-3d3c7db6)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.Variety.exists_generic_chart`](../LinearIndependence.lean/03-New.Variety.exists_generic_chart.md#frag-a96c2688) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.isChartCovered_graph_projection`](../LinearIndependence.lean/11-New.Variety.isChartCovered_graph_projection.md#frag-cdbd5dec) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.exists_map_separating_class`](../LinearIndependence.lean/19-New.Variety.exists_map_separating_class.md#frag-f5030ddd) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 <!-- /frag:links -->
 
 <a id="frag-5fb2ed51"></a>
@@ -61,7 +66,7 @@ lemma IsCoordsWithUnit.exists_unit_smul_eq {w : ι → A} (hv : IsCoordsWithUnit
     (hw : IsCoordsWithUnit L x w) :
     ∃ u : Aˣ, u • v = w := by
 ```
-<sub>`frag:5fb2ed51` · L635–641 · uses [`PointsIn`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c), [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf), [`IsCoordsWithUnit`](22-IsCoordsWithUnit.md#frag-3d3c7db6)</sub>
+<sub>`frag:5fb2ed51` · L635–641 · uses [`PointsIn`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c), [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsCoordsWithUnit`](22-IsCoordsWithUnit.md#frag-3d3c7db6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +98,7 @@ TODO(agent): one line saying what this block is.
   calc Ring.inverse (v i) * w i * v j = v j * Ring.inverse (v i) * w i := by ring
     _ = w j := by rw [h_chart, Ring.inverse_mul_cancel_right _ _ hwi]
 ```
-<sub>`frag:e34a0b78` · L643–654</sub>
+<sub>`frag:e34a0b78` · L643–654 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

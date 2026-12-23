@@ -37,6 +37,7 @@ content_hash: c21e64d427ea
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameVolume`](02-frameVolume-and-1-more.md#frag-374125cc)
 
 **Used by:**
@@ -67,7 +68,7 @@ frame to the negative space `y V₋`. Vectors shared by the two flags cancel in 
 (`New.RealPlace.IsNegativeBasis.volumeRatio_eq`). -/
 def volumeRatio (y : 𝔰.G₁) : ℝ := frameVolume (γ⁻¹ * y) / frameVolume y
 ```
-<sub>`frag:ca537f51` · L121–124 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`frameVolume`](02-frameVolume-and-1-more.md#frag-374125cc)</sub>
+<sub>`frag:ca537f51` · L121–124 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameVolume`](02-frameVolume-and-1-more.md#frag-374125cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

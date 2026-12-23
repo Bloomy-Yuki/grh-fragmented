@@ -36,6 +36,7 @@ content_hash: 4ece134b3cda
 **Source:** [`src/Lib/General/Geometry/EtaleCharts.lean` L755–760](../../../../../../src/Lib/General/Geometry/EtaleCharts.lean#L755-L760) · **File overview:** [EtaleCharts.lean](README.md)
 
 **Depends on:**
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`tensorInl`, `tensorInr`](39-tensorInl-and-1-more.md#frag-272fb0c8)
 
 **Used by:**
@@ -60,7 +61,7 @@ lemma existsUnique_tensor_desc (φ : A ⟶ R) (ψ : B ⟶ R) :
     ∃! χ : CommAlgCat.of k (A ⊗[k] B) ⟶ R, tensorInl ≫ χ = φ ∧ tensorInr ≫ χ = ψ :=
   ⟨ofHom (productMap φ.hom' ψ.hom'), by aesop⟩
 ```
-<sub>`frag:46e92472` · L755–760 · uses [`tensorInl`](39-tensorInl-and-1-more.md#frag-272fb0c8), [`tensorInr`](39-tensorInl-and-1-more.md#frag-56fa5ba4)</sub>
+<sub>`frag:46e92472` · L755–760 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`tensorInl`](39-tensorInl-and-1-more.md#frag-272fb0c8), [`tensorInr`](39-tensorInl-and-1-more.md#frag-56fa5ba4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

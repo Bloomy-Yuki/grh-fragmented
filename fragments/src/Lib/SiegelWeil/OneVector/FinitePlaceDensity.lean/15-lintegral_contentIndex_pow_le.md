@@ -39,6 +39,7 @@ content_hash: 7dc472fe5c96
 **Depends on:**
 - [`idealZeta`](../../Mass.lean/09-idealZeta.md#frag-286c357b) · `src/Lib/SiegelWeil/Mass.lean`
 - [`integers`](03-integers.md#frag-6a44d18c)
+- [`IntegralPlace`](02-IntegralPlace.md#frag-6b7ab891)
 - [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`contentIndex`](13-contentIndex.md#frag-001f4955)
 - [`modulus_det_eq_one`](11-modulus_det_eq_one.md#frag-96650366)
@@ -74,7 +75,7 @@ theorem lintegral_contentIndex_pow_le {s μ : ℕ} (hμ : idealZeta P.integers �
         contentIndex i (fun j : κ ↦ (V.valᴴ *ᵥ w) (σ (inr j))) ^ s ≤
       idealZeta P.integers μ * (P.modulus β)⁻¹ ^ d := by
 ```
-<sub>`frag:91e77541` · L257–267 · uses [`idealZeta`](../../Mass.lean/09-idealZeta.md#frag-286c357b), [`integers`](03-integers.md#frag-6a44d18c), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`contentIndex`](13-contentIndex.md#frag-001f4955)</sub>
+<sub>`frag:91e77541` · L257–267 · uses [`idealZeta`](../../Mass.lean/09-idealZeta.md#frag-286c357b), [`integers`](03-integers.md#frag-6a44d18c), [`IntegralPlace`](02-IntegralPlace.md#frag-6b7ab891), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`contentIndex`](13-contentIndex.md#frag-001f4955)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -135,7 +136,7 @@ end IntegralPlace
 
 end Local
 ```
-<sub>`frag:50bc9609` · L269–309 · uses [`modulus_det_eq_one`](11-modulus_det_eq_one.md#frag-96650366), [`integers`](03-integers.md#frag-6a44d18c), [`lintegral_le_idealZeta_mul`](../../Mass.lean/11-lintegral_le_idealZeta_mul.md#frag-442158da), [`exists_content`](12-exists_content.md#frag-8be14aea), [`exists_ideal_cardQuot_eq`](06-exists_ideal_cardQuot_eq.md#frag-ee58c4a8), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`contentIndex`](13-contentIndex.md#frag-001f4955), [`volume_setOf_mul_mem`](05-volume_setOf_mul_mem.md#frag-14c923a9) +1 more</sub>
+<sub>`frag:50bc9609` · L269–309 · uses [`IntegralPlace`](02-IntegralPlace.md#frag-6b7ab891), [`modulus_det_eq_one`](11-modulus_det_eq_one.md#frag-96650366), [`integers`](03-integers.md#frag-6a44d18c), [`lintegral_le_idealZeta_mul`](../../Mass.lean/11-lintegral_le_idealZeta_mul.md#frag-442158da), [`exists_content`](12-exists_content.md#frag-8be14aea), [`exists_ideal_cardQuot_eq`](06-exists_ideal_cardQuot_eq.md#frag-ee58c4a8), [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2), [`contentIndex`](13-contentIndex.md#frag-001f4955) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

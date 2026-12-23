@@ -38,6 +38,7 @@ content_hash: 5e74d7abdb72
 
 **Depends on:**
 - [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`_root_.New.Space.Splitting.iFin`, `_root_.New.Space.Splitting.isotropicBasisFin`](10-_root_.New.Space.Splitting.iFin-and-1-more.md#frag-db0e3ae5)
 - [`exists_eq_finFrameVector`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/14-exists_eq_finFrameVector.md#frag-740b0fa2) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
@@ -72,7 +73,7 @@ lemma exists_eq_iFin_add_isotropicBasisFin_of_mulVec_eq_zero (D : V.Splitting V�
 
 end
 ```
-<sub>`frag:6626586d` · L323–335 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.Space.Splitting.iFin`](10-_root_.New.Space.Splitting.iFin-and-1-more.md#frag-db0e3ae5), [`_root_.New.Space.Splitting.isotropicBasisFin`](10-_root_.New.Space.Splitting.iFin-and-1-more.md#frag-d8c0dde1), [`exists_eq_finFrameVector`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/14-exists_eq_finFrameVector.md#frag-740b0fa2), [`finFrameVector`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/11-finFrameVector-and-1-more.md#frag-e76b5816), [`conjTranspose_isotropicBasisFin_iFin_mulVec_finFrameVector`](13-conjTranspose_isotropicBasisFin_iFin_mulVec_finFrameVector.md#frag-dca233b5), [`finFrameVector_zero`](12-finFrameVector_zero.md#frag-9bec8ab8)</sub>
+<sub>`frag:6626586d` · L323–335 · uses [`Space.Splitting`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.Space.Splitting.iFin`](10-_root_.New.Space.Splitting.iFin-and-1-more.md#frag-db0e3ae5), [`_root_.New.Space.Splitting.isotropicBasisFin`](10-_root_.New.Space.Splitting.iFin-and-1-more.md#frag-d8c0dde1), [`exists_eq_finFrameVector`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/14-exists_eq_finFrameVector.md#frag-740b0fa2), [`finFrameVector`](../../../../Lib/Weil/MixedModel/ZeroTerm.lean/11-finFrameVector-and-1-more.md#frag-e76b5816), [`conjTranspose_isotropicBasisFin_iFin_mulVec_finFrameVector`](13-conjTranspose_isotropicBasisFin_iFin_mulVec_finFrameVector.md#frag-dca233b5) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

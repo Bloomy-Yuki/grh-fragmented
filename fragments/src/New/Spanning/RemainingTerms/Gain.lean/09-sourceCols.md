@@ -37,6 +37,7 @@ content_hash: f6ce1fca181e
 
 **Depends on:**
 - [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`linkSource`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-0c03c2dc) · `src/New/Spanning/Unfolding/Link.lean`
 
 **Used by:**
@@ -60,7 +61,7 @@ def sourceCols {σ : Type} (y : Matrix (𝔰.MiddleIndex ⊕ 𝔰.MiddleIndex) �
     Matrix 𝔰.MiddleIndex σ E :=
   (of fun a : σ ↦ linkSource E 𝔰 (y.col a))ᵀ
 ```
-<sub>`frag:14530b0c` · L174–178 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`linkSource`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-0c03c2dc)</sub>
+<sub>`frag:14530b0c` · L174–178 · uses [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`linkSource`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-0c03c2dc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

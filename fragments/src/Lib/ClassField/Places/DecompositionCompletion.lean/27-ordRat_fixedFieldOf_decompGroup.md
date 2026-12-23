@@ -38,12 +38,14 @@ content_hash: 5a5f37ebdebe
 
 **Depends on:**
 - [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
-- [`decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`exists_uniformiser`](26-exists_uniformiser.md#frag-cf2d4c44)
 - [`isUniformiser_map_fixedFieldOf_decompGroup`](25-isLocalGalois_decompGroup-and-2-more.md#frag-d447010a)
 - [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`IsUniformiser.valuationVia_lt_one`](../LocalFields.lean/06-IsUniformiser.valuationVia_lt_one-and-1-more.md#frag-12ee03bd) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`isUniformiser_iff`](../ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-99a3e41d) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 
 **Used by:**
@@ -68,7 +70,7 @@ agrees with the order normalised on K. -/
 lemma ordRat_fixedFieldOf_decompGroup (h : IsPlaceOver A v) :
     ordRat (fixedFieldOf (decompGroup Γ A)) A = ordRat K A := by
 ```
-<sub>`frag:0756dbc4` · L660–663 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5)</sub>
+<sub>`frag:0756dbc4` · L660–663 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +103,7 @@ TODO(agent): one line saying what this block is.
     rw [← h_val]
     exact hf π₀ (h.isUniformiser_iff.mpr hπ₀_val)
 ```
-<sub>`frag:0ecc1659` · L665–677 · uses [`exists_uniformiser`](26-exists_uniformiser.md#frag-cf2d4c44), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`isUniformiser_map_fixedFieldOf_decompGroup`](25-isLocalGalois_decompGroup-and-2-more.md#frag-d447010a), [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`isUniformiser_iff`](../ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-99a3e41d)</sub>
+<sub>`frag:0ecc1659` · L665–677 · uses [`exists_uniformiser`](26-exists_uniformiser.md#frag-cf2d4c44), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`isUniformiser_map_fixedFieldOf_decompGroup`](25-isLocalGalois_decompGroup-and-2-more.md#frag-d447010a), [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206), [`ClosurePlace`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`fixedFieldOf`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-682beb3d), [`decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`IsUniformiser.valuationVia_lt_one`](../LocalFields.lean/06-IsUniformiser.valuationVia_lt_one-and-1-more.md#frag-12ee03bd) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

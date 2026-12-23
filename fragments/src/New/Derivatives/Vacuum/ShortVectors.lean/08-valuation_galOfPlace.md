@@ -37,6 +37,7 @@ content_hash: 21a37aac4e8e
 
 **Depends on:**
 - [`Φ`, `E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`galOfPlace`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-80f7bc01) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FinPlace.comap`](../../../../Lib/Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -67,7 +68,7 @@ lemma valuation_galOfPlace (τ : P.Φ s) (w : FinPlace (P.E s)) (y : P.E s) :
     ← v_locMap_eq_of_surjective g h_place (P.galOfPlace s τ).surjective, locMap_algebraMap,
     RingHom.coe_coe]
 ```
-<sub>`frag:7dff9bd1` · L193–201 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`galOfPlace`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-80f7bc01), [`FinPlace.comap`](../../../../Lib/Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4), [`v_algebraMap_eq_valuation`](../../../../Lib/Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-0e3c9ab2), [`v_locMap_eq_of_surjective`](../../../../Lib/Adelic/Adeles/Basic.lean/24-v_locMap_eq_of_surjective.md#frag-372fe9f2), [`locMap_algebraMap`](../../../../Lib/Adelic/Adeles/Basic.lean/20-locMap_algebraMap.md#frag-fee5ee67)</sub>
+<sub>`frag:7dff9bd1` · L193–201 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`galOfPlace`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-80f7bc01), [`FinPlace.comap`](../../../../Lib/Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4), [`v_algebraMap_eq_valuation`](../../../../Lib/Adelic/Adeles/Basic.lean/15-v_algebraMap_eq_valuation-and-5-more.md#frag-0e3c9ab2), [`v_locMap_eq_of_surjective`](../../../../Lib/Adelic/Adeles/Basic.lean/24-v_locMap_eq_of_surjective.md#frag-372fe9f2) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

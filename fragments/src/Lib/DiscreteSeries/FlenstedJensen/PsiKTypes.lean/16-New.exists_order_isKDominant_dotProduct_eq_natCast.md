@@ -38,6 +38,7 @@ content_hash: 47c94c44a67e
 
 **Depends on:**
 - [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsKDominant`](../Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`HCParam.rootCone`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0fc7589d) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
@@ -69,7 +70,7 @@ private theorem New.exists_order_isKDominant_dotProduct_eq_natCast (hg : l.HasGa
       IsKDominant 1 (-o) (-paramAddRho l) ∧ (N : ℤ) = o ⬝ᵥ (ν - l.lowestKType) ∧
       (N = 0 ↔ ν = l.lowestKType) := by
 ```
-<sub>`frag:fdb2a371` · L372–380 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`IsKDominant`](../Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam.rootCone`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0fc7589d), [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685)</sub>
+<sub>`frag:fdb2a371` · L372–380 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsKDominant`](../Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam.rootCone`](../../Rigidity/RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0fc7589d), [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +99,7 @@ TODO(agent): one line saying what this block is.
     hg.isKDominant_neg_paramAddRho i j h_sign (h_order j i (neg_lt_neg_iff.1 hij))
   exact ⟨o, N, ho_inj, hν_dom, hμ_dom, hN, by simpa [sub_eq_zero] using hN_zero⟩
 ```
-<sub>`frag:b181f3a7` · L382–390 · uses [`New.exists_order_dotProduct_eq_natCast`](11-New.exists_order_dotProduct_eq_natCast.md#frag-e8584200), [`New.injective_and_lt_of_reverses_order`](12-New.injective_and_lt_of_reverses_order.md#frag-dccd79d4), [`IsKDominant`](../Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`HCParam.HasGap.isKDominant_neg_paramAddRho`](../CasimirEigenfunction.lean/07-HCParam.HasGap.paramAddRho_lt_iff-and-1-more.md#frag-6dd71c65)</sub>
+<sub>`frag:b181f3a7` · L382–390 · uses [`New.exists_order_dotProduct_eq_natCast`](11-New.exists_order_dotProduct_eq_natCast.md#frag-e8584200), [`New.injective_and_lt_of_reverses_order`](12-New.injective_and_lt_of_reverses_order.md#frag-dccd79d4), [`IsKDominant`](../Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`HCParam.HasGap.isKDominant_neg_paramAddRho`](../CasimirEigenfunction.lean/07-HCParam.HasGap.paramAddRho_lt_iff-and-1-more.md#frag-6dd71c65)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

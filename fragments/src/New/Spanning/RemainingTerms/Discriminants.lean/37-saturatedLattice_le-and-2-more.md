@@ -39,6 +39,7 @@ content_hash: 0f9bd9691a08
 **Source:** [`src/New/Spanning/RemainingTerms/Discriminants.lean` L667–687](../../../../../../src/New/Spanning/RemainingTerms/Discriminants.lean#L667-L687) · **File overview:** [Discriminants.lean](README.md)
 
 **Depends on:**
+- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`saturatedLattice`](36-saturatedLattice.md#frag-2b7ee42c)
 - [`preimageLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-c1c9903e) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -74,7 +75,7 @@ lemma saturatedLattice_le (h_left_inv : H' * H = 1) (V : Submodule E (κ → E))
     saturatedLattice h_left_inv V ≤ preimageLattice (Ô E) H :=
   colLattice_le_preimageLattice_iff.2 (isPrimitiveMatrix_mul_sublatticeBasis h_left_inv V).left
 ```
-<sub>`frag:82af6b32` · L667–671 · uses [`saturatedLattice`](36-saturatedLattice.md#frag-2b7ee42c), [`preimageLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-c1c9903e), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`colLattice_le_preimageLattice_iff`](31-colLattice_le_preimageLattice_iff.md#frag-aa5492a0), [`isPrimitiveMatrix_mul_sublatticeBasis`](../SiegelLemma.lean/08-isPrimitiveMatrix_mul_sublatticeBasis-and-1-more.md#frag-a7b692ef)</sub>
+<sub>`frag:82af6b32` · L667–671 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`saturatedLattice`](36-saturatedLattice.md#frag-2b7ee42c), [`preimageLattice`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/26-denomIndex-and-2-more.md#frag-c1c9903e), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`colLattice_le_preimageLattice_iff`](31-colLattice_le_preimageLattice_iff.md#frag-aa5492a0), [`isPrimitiveMatrix_mul_sublatticeBasis`](../SiegelLemma.lean/08-isPrimitiveMatrix_mul_sublatticeBasis-and-1-more.md#frag-a7b692ef)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +100,7 @@ lemma isLatticeOfRank_saturatedLattice (h_left_inv : H' * H = 1) (V : Submodule 
   obtain ⟨y, a, hy_inv, -, h_basis⟩ := exists_sublatticeBasis_eq_finAdeleMatrix_mul h_left_inv V
   exact ⟨y, a, hy_inv, by rw [saturatedLattice, h_basis]⟩
 ```
-<sub>`frag:9c97b5eb` · L674–678 · uses [`IsLatticeOfRank`](17-IsLatticeOfRank.md#frag-d0845573), [`saturatedLattice`](36-saturatedLattice.md#frag-2b7ee42c), [`exists_sublatticeBasis_eq_finAdeleMatrix_mul`](../SiegelLemma.lean/08-isPrimitiveMatrix_mul_sublatticeBasis-and-1-more.md#frag-86dc56ba)</sub>
+<sub>`frag:9c97b5eb` · L674–678 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsLatticeOfRank`](17-IsLatticeOfRank.md#frag-d0845573), [`saturatedLattice`](36-saturatedLattice.md#frag-2b7ee42c), [`exists_sublatticeBasis_eq_finAdeleMatrix_mul`](../SiegelLemma.lean/08-isPrimitiveMatrix_mul_sublatticeBasis-and-1-more.md#frag-86dc56ba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +127,7 @@ lemma discriminant_saturatedLattice (h_left_inv : H' * H = 1) (V : Submodule E (
   obtain ⟨y, a, hy_inv, -, h_basis⟩ := exists_sublatticeBasis_eq_finAdeleMatrix_mul h_left_inv V
   rw [saturatedLattice, sublatticeDiscriminant, h_basis, discriminant_colLattice hy_inv]
 ```
-<sub>`frag:ae930faf` · L681–687 · uses [`discriminant`](18-discriminant.md#frag-9e2f6d2d), [`saturatedLattice`](36-saturatedLattice.md#frag-2b7ee42c), [`sublatticeDiscriminant`](../SiegelLemma.lean/09-sublatticeDiscriminant-and-1-more.md#frag-49316d17), [`exists_sublatticeBasis_eq_finAdeleMatrix_mul`](../SiegelLemma.lean/08-isPrimitiveMatrix_mul_sublatticeBasis-and-1-more.md#frag-86dc56ba), [`discriminant_colLattice`](21-discriminant_colLattice.md#frag-8046a652)</sub>
+<sub>`frag:ae930faf` · L681–687 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`discriminant`](18-discriminant.md#frag-9e2f6d2d), [`saturatedLattice`](36-saturatedLattice.md#frag-2b7ee42c), [`sublatticeDiscriminant`](../SiegelLemma.lean/09-sublatticeDiscriminant-and-1-more.md#frag-49316d17), [`exists_sublatticeBasis_eq_finAdeleMatrix_mul`](../SiegelLemma.lean/08-isPrimitiveMatrix_mul_sublatticeBasis-and-1-more.md#frag-86dc56ba), [`discriminant_colLattice`](21-discriminant_colLattice.md#frag-8046a652)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,10 +36,11 @@ content_hash: d6d6cd8bc4ca
 **Source:** [`src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean` L507–515](../../../../../../src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean#L507-L515) · **File overview:** [IwahoriEigenforms.lean](README.md)
 
 **Depends on:**
+- [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.comap`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`iterate_adeleMap_apply`](13-iterate_adeleMap_apply.md#frag-3ede781c)
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`singleAdele`](../../../Adelic/Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`adeleMap_pow_finrank_eq_one`](../CommutingHeckeFamilies.lean/12-adeleMap_pow_finrank_eq_one.md#frag-34b0cff3) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
 
@@ -67,7 +68,7 @@ private lemma locMap_pow_finrank_eq_one {τ : Gal(E'/E)} (hs : u.comap τ = u) :
   simpa [iterate_adeleMap_apply hs] using congrArg
     (fun φ : 𝔸f E' →+* 𝔸f E' ↦ φ (singleAdele u x) u) (adeleMap_pow_finrank_eq_one (σ := τ))
 ```
-<sub>`frag:e71b33a6` · L507–515 · uses [`FinPlace.comap`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4), [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b), [`iterate_adeleMap_apply`](13-iterate_adeleMap_apply.md#frag-3ede781c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`singleAdele`](../../../Adelic/Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab), [`adeleMap_pow_finrank_eq_one`](../CommutingHeckeFamilies.lean/12-adeleMap_pow_finrank_eq_one.md#frag-34b0cff3)</sub>
+<sub>`frag:e71b33a6` · L507–515 · uses [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace.comap`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b), [`iterate_adeleMap_apply`](13-iterate_adeleMap_apply.md#frag-3ede781c), [`singleAdele`](../../../Adelic/Adeles/Basic.lean/10-singleAdele.md#frag-93d587ab), [`adeleMap_pow_finrank_eq_one`](../CommutingHeckeFamilies.lean/12-adeleMap_pow_finrank_eq_one.md#frag-34b0cff3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

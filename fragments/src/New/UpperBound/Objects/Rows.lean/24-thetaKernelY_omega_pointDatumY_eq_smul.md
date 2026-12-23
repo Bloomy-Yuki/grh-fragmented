@@ -46,8 +46,11 @@ content_hash: 4e28ff02d145
 - [`inclY`](19-inclY.md#frag-80b623a2)
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`twistModulus`](06-twistModulus.md#frag-ec760543)
+- [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Modulus.reductionGL`](../../../../Lib/Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`Modulus.matrix_eq_iff_map_modulusResidue_eq`](../../../../Lib/General/Algebra/LevelModulus.lean/08-Modulus.matrix_eq_iff_map_modulusResidue_eq.md#frag-4d408d75) · `src/Lib/General/Algebra/LevelModulus.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stdLevel.reduceAt`](../../../../Lib/Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-c707075f) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -66,6 +69,7 @@ content_hash: 4e28ff02d145
 - [`signsY`](../Parameters.lean/10-signsY-and-3-more.md#frag-1a53158d) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`hasWeight_liftChar`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-5465bcc9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`pairWeil_modDatum_single`](../../../../Lib/Weil/Seesaw.lean/03-pairWeil_modDatum_single.md#frag-79baf6de) · `src/Lib/Weil/Seesaw.lean`
+- [`LevelPlaces.ideal_levelModulus_one`](../../../../Lib/General/Algebra/LevelModulus.lean/04-LevelPlaces.ideal_levelModulus_one-and-1-more.md#frag-e7c1278b) · `src/Lib/General/Algebra/LevelModulus.lean`
 
 **Used by:**
 - [`formRep_liftY`](../RowChain.lean/17-formRep_liftY.md#frag-e2c28cb8) · `src/New/UpperBound/Objects/RowChain.lean`
@@ -101,7 +105,7 @@ lemma thetaKernelY_omega_pointDatumY_eq_smul {k : stdLevel D.E (D.Y j)}
             chainTamePart ϑ j ((D.levelPlaces ϑ).placeAt x) (g x).val.det) •
         pointDatumY ϑ j := by
 ```
-<sub>`frag:36019bf1` · L436–453 · uses [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`LevelReductionsY`](23-LevelReductionsY-and-3-more.md#frag-4acf30de), [`stdLevel.reduceFamily`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`levelPlaces`](05-levelPlaces.md#frag-13404849), [`inclY`](19-inclY.md#frag-80b623a2), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) +3 more</sub>
+<sub>`frag:36019bf1` · L436–453 · uses [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`LevelReductionsY`](23-LevelReductionsY-and-3-more.md#frag-4acf30de), [`stdLevel.reduceFamily`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`levelPlaces`](05-levelPlaces.md#frag-13404849), [`inclY`](19-inclY.md#frag-80b623a2), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -165,7 +169,7 @@ TODO(agent): one line saying what this block is.
 
 end ChainData
 ```
-<sub>`frag:2cdeeb95` · L455–498 · uses [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`twistModulus`](06-twistModulus.md#frag-ec760543), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`inclY`](19-inclY.md#frag-80b623a2), [`Modulus.matrix_eq_iff_map_modulusResidue_eq`](../../../../Lib/General/Algebra/LevelModulus.lean/08-Modulus.matrix_eq_iff_map_modulusResidue_eq.md#frag-4d408d75), [`levelPlaces`](05-levelPlaces.md#frag-13404849), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +21 more</sub>
+<sub>`frag:2cdeeb95` · L455–498 · uses [`Modulus`](../../../../Lib/Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`twistModulus`](06-twistModulus.md#frag-ec760543), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`ResidueRing`](../../../../Lib/Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`inclY`](19-inclY.md#frag-80b623a2), [`Modulus.reductionGL`](../../../../Lib/Weil/DualPair/KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64), [`Modulus.matrix_eq_iff_map_modulusResidue_eq`](../../../../Lib/General/Algebra/LevelModulus.lean/08-Modulus.matrix_eq_iff_map_modulusResidue_eq.md#frag-4d408d75) +25 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

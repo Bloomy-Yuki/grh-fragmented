@@ -38,8 +38,11 @@ content_hash: fe3c503d980f
 **Depends on:**
 - [`H`, `H.map`, `H.push`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`genericOver`](../GenericFibre.lean/25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`genericCoeff`](../GenericFibre.lean/23-genericCoeff.md#frag-abf4cf87) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`PairH`](15-PairH.md#frag-da28c46b)
+- [`_root_.CategoryTheory.Abelian.Ext.toTotalH`](../../../Cohomology/Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-24bbc14a) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`Comparison.restrict`](../../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`toTest`](04-testMap-and-6-more.md#frag-0e2d4425)
 - [`toGeneric`](09-toSqZero-and-4-more.md#frag-c588687c)
@@ -82,7 +85,7 @@ def restrictToPairs {n : ℕ} : H (genericOver ⋙ N) genericCoeff n →ₗ[k] P
       H.smul_eq_push, Ext.mapExactFunctor_comp, Ext.mapExactFunctor_mk₀]
     rfl
 ```
-<sub>`frag:951ec312` · L446–457 · uses [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`genericOver`](../GenericFibre.lean/25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6), [`genericCoeff`](../GenericFibre.lean/23-genericCoeff.md#frag-abf4cf87), [`PairH`](15-PairH.md#frag-da28c46b), [`Comparison.restrict`](../../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`toTest`](04-testMap-and-6-more.md#frag-0e2d4425), [`toGeneric`](09-toSqZero-and-4-more.md#frag-c588687c), [`smul_eq_comp`](../../../Cohomology/Hodge/CupProduct.lean/21-smul_eq_comp-and-6-more.md#frag-827fe300) +5 more</sub>
+<sub>`frag:951ec312` · L446–457 · uses [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`genericOver`](../GenericFibre.lean/25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`genericCoeff`](../GenericFibre.lean/23-genericCoeff.md#frag-abf4cf87), [`PairH`](15-PairH.md#frag-da28c46b), [`_root_.CategoryTheory.Abelian.Ext.toTotalH`](../../../Cohomology/Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-24bbc14a), [`Comparison.restrict`](../../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

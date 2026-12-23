@@ -41,8 +41,9 @@ content_hash: 921cbcbf133b
 - [`asModules`, `tensorWith`, `tensorWith.mk`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`wittLocConst`](../../Primitive/Periods.lean/04-wittLocConst.md#frag-0dd5adb7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 - [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
-- [`wittToPeriodAlg`](../../Primitive/Periods.lean/09-wittToPeriodAlg-and-1-more.md#frag-0e950cb1) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 - [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`periodAlg`](../../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-92b22a1b) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`wittToPeriodAlg`](../../Primitive/Periods.lean/09-wittToPeriodAlg-and-1-more.md#frag-0e950cb1) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 - [`locConstToTilt`](../../Primitive/PeriodCoefficients.lean/18-locConstToTilt.md#frag-919855b2) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`Gp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`twist`, `TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-04e57725) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
@@ -84,7 +85,7 @@ private lemma coeffHom_eq_coeffHom_trans_of_actsAsOnFrobeniusFixed
       ⟨genericTest, whiskerLeft genericTest (tensorWith.mk K b _) ≫ coeffMap γ⟩
     (cmp (σ a)).coeffHom = ((cmp a).trans (Comparison.of (PadicTest.twist g) β)).coeffHom := by
 ```
-<sub>`frag:c764669c` · L139–156 · uses [`genericTest`](../GenericFibre.lean/22-genericTest.md#frag-618015bf), [`asModules`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da), [`wittLocConst`](../../Primitive/Periods.lean/04-wittLocConst.md#frag-0dd5adb7), [`tensorWith`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`wittToPeriodAlg`](../../Primitive/Periods.lean/09-wittToPeriodAlg-and-1-more.md#frag-0e950cb1), [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f), [`locConstToTilt`](../../Primitive/PeriodCoefficients.lean/18-locConstToTilt.md#frag-919855b2) +8 more</sub>
+<sub>`frag:c764669c` · L139–156 · uses [`genericTest`](../GenericFibre.lean/22-genericTest.md#frag-618015bf), [`asModules`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da), [`wittLocConst`](../../Primitive/Periods.lean/04-wittLocConst.md#frag-0dd5adb7), [`tensorWith`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f), [`periodAlg`](../../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-92b22a1b), [`wittToPeriodAlg`](../../Primitive/Periods.lean/09-wittToPeriodAlg-and-1-more.md#frag-0e950cb1) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +119,7 @@ TODO(agent): one line saying what this block is.
     congrArg (β.app c) (congrArg ULift.up (hγ (PadicTest.twist g c) a w))
   exact h_lhs.trans (h_rhs.trans h_acts).symm
 ```
-<sub>`frag:9f227d75` · L158–171 · uses [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`locConstToTilt`](../../Primitive/PeriodCoefficients.lean/18-locConstToTilt.md#frag-919855b2), [`periodTmul`](02-toTwistAlg-and-4-more.md#frag-525b014a), [`twist`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-04e57725), [`Comparison`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add)</sub>
+<sub>`frag:9f227d75` · L158–171 · uses [`TiltRing`](../../Descent/TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`locConstToTilt`](../../Primitive/PeriodCoefficients.lean/18-locConstToTilt.md#frag-919855b2), [`periodTmul`](02-toTwistAlg-and-4-more.md#frag-525b014a), [`asModules`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da), [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f), [`periodAlg`](../../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-92b22a1b), [`tensorWith`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

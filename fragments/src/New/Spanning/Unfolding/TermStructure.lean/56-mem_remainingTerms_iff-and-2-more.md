@@ -40,6 +40,8 @@ content_hash: 15c5e10672d3
 
 **Depends on:**
 - [`remainingTerms`](55-remainingTerms.md#frag-ae04468b)
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`isotropicSpan`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ec4cff1e) · `src/New/Spanning/Unfolding/Link.lean`
@@ -76,7 +78,7 @@ lemma mem_remainingTerms_iff :
       isotropicSpan 1 ≠ isotropicSpan (γ : Matrix 𝔰.BesselIndex 𝔰.BesselIndex E) :=
   Iff.rfl
 ```
-<sub>`frag:c740846a` · L933–938 · uses [`remainingTerms`](55-remainingTerms.md#frag-ae04468b), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`isotropicSpan`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ec4cff1e), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
+<sub>`frag:c740846a` · L933–938 · uses [`remainingTerms`](55-remainingTerms.md#frag-ae04468b), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`isotropicSpan`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-ec4cff1e), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +106,7 @@ lemma isStable_remainingTerms : S.IsStable S.remainingTerms := by
       charsAgree_mul_mul_iff_of_mem_besselU (inv_mem hu) hu',
     finrank_commonIsotropic_besselU_mul (inv_mem hu) hu']
 ```
-<sub>`frag:da45cbe6` · L941–948 · uses [`IsStable`](../Setup.lean/33-ideleM-and-4-more.md#frag-8a125326), [`remainingTerms`](55-remainingTerms.md#frag-ae04468b), [`mem_remainingTerms_iff`](#frag-c740846a), [`isotropicSpan_eq_iff_finrank`](54-isotropicSpan_eq_iff_finrank.md#frag-e1aa11e0), [`Filling.frameDisc_frameGram_inv_mul_mul_of_mem_besselU`](../Link.lean/12-Filling.frameDisc_frameGram_inv_mul_mul_of_mem_besselU.md#frag-d60cdac2), [`charsAgree_mul_mul_iff_of_mem_besselU`](53-charsAgree_mul_mul_iff_of_mem_besselU.md#frag-3373cc84), [`finrank_commonIsotropic_besselU_mul`](50-finrank_commonIsotropic_besselU_mul.md#frag-dd29411e)</sub>
+<sub>`frag:da45cbe6` · L941–948 · uses [`IsStable`](../Setup.lean/33-ideleM-and-4-more.md#frag-8a125326), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`remainingTerms`](55-remainingTerms.md#frag-ae04468b), [`mem_remainingTerms_iff`](#frag-c740846a), [`isotropicSpan_eq_iff_finrank`](54-isotropicSpan_eq_iff_finrank.md#frag-e1aa11e0), [`Filling.frameDisc_frameGram_inv_mul_mul_of_mem_besselU`](../Link.lean/12-Filling.frameDisc_frameGram_inv_mul_mul_of_mem_besselU.md#frag-d60cdac2), [`charsAgree_mul_mul_iff_of_mem_besselU`](53-charsAgree_mul_mul_iff_of_mem_besselU.md#frag-3373cc84) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +131,7 @@ lemma flagSpan_zero (M : Matrix 𝔰.BesselIndex 𝔰.BesselIndex E) : flagSpan 
   obtain ⟨x, hx, rfl⟩ := mem_flagSpan.1 hy
   rw [show x = 0 from funext fun a ↦ hx a (Nat.zero_le a), mulVec_zero]
 ```
-<sub>`frag:ccf89d9d` · L951–955 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`flagSpan`](33-flagSpan.md#frag-e41917e1), [`mem_flagSpan`](34-mem_flagSpan.md#frag-8182ffb0)</sub>
+<sub>`frag:ccf89d9d` · L951–955 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`flagSpan`](33-flagSpan.md#frag-e41917e1), [`mem_flagSpan`](34-mem_flagSpan.md#frag-8182ffb0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

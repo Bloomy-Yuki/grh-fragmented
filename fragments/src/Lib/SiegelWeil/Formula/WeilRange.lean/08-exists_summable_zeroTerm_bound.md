@@ -37,7 +37,8 @@ content_hash: 2f0c777c24a1
 **Source:** [`src/Lib/SiegelWeil/Formula/WeilRange.lean` L295–411](../../../../../../src/Lib/SiegelWeil/Formula/WeilRange.lean#L295-L411) · **File overview:** [WeilRange.lean](README.md)
 
 **Depends on:**
-- [`Lagrangian`, `splitWeil`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-b1d7922b) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`Lagrangian`, `CompleteSplitting`, `splitWeil`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-b1d7922b) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Lagrangian.zeroTerm`](../LagrangianZeroTerms.lean/11-Lagrangian.zeroTerm.md#frag-096c5f7b) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`normalisedTorus`](../LagrangianZeroTerms.lean/21-normalisedTorus.md#frag-bd677ef8) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`exists_compact_parabolic_normal_form`](03-exists_compact_parabolic_normal_form.md#frag-fa69631c)
@@ -45,9 +46,13 @@ content_hash: 2f0c777c24a1
 - [`exists_isometry_orthogonal`](../LagrangianZeroTerms.lean/16-exists_isometry_orthogonal.md#frag-3cf94423) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`Lagrangian.chosenSplitting`](../LagrangianZeroTerms.lean/09-Lagrangian.completeSplitting-and-2-more.md#frag-79fee6d0) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`𝔸`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`IsCompact.image_of_continuous`](../../../General/Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-243c521d) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`exists_mul_k_apply_ne_zero`](06-exists_mul_k_apply_ne_zero.md#frag-dd00b2b8)
 - [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`adeleMatrix_ratEmbed`](../../../Adelic/Adeles/StrongApproximation.lean/03-adeleMatrix_ratEmbed.md#frag-52db25eb) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
+- [`actsOnFrame_levi`](../../../Weil/MixedModel/IsotropicSplitting.lean/34-levi_mul_lAdelic-and-2-more.md#frag-f455f09f) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`actsOnFrame_radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/39-actsOnFrame_radicalElement-and-1-more.md#frag-e433c192) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`exists_zeroTerm_normalisedTorus_le`](../LagrangianZeroTerms.lean/28-exists_zeroTerm_normalisedTorus_le.md#frag-26ecb231) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -55,11 +60,13 @@ content_hash: 2f0c777c24a1
 - [`discreteTopology_Gamma`](../../../Adelic/Adeles/StrongApproximation.lean/08-discreteTopology_Gamma.md#frag-99211153) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`coe_diagGL`](../../../General/Groups/CongruenceSubgroups.lean/10-coe_diagGL.md#frag-f74dc321) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`radicalElement_zero_mul`](../../../Weil/MixedModel/IsotropicSplitting.lean/44-radicalElement_zero_mul.md#frag-02aa8541) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`CompleteSplitting.lagrangian`](../LagrangianZeroTerms.lean/06-mixedValue-and-1-more.md#frag-91d88c16) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`isometrySplitting`](../LagrangianZeroTerms.lean/13-isometrySplitting.md#frag-8e884832) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`lagrangian_isometrySplitting_comp_eq`](07-lagrangian_isometrySplitting_comp_eq.md#frag-91cb8921)
 - [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 - [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
+- [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`tsum_div_two_pow_lt_top`](05-tsum_div_two_pow_lt_top.md#frag-a6e62868)
 - [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
@@ -96,7 +103,7 @@ lemma exists_summable_zeroTerm_bound (hm : 2 * Fintype.card p < Fintype.card m) 
       ∀ (x : p → ℕ) (L : Lagrangian S),
         ‖Lagrangian.zeroTerm T L ∘L normalisedTorus T P x‖ ≤ c L := by
 ```
-<sub>`frag:71dbf15f` · L295–308 · uses [`Lagrangian`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-b1d7922b), [`Lagrangian.zeroTerm`](../LagrangianZeroTerms.lean/11-Lagrangian.zeroTerm.md#frag-096c5f7b), [`normalisedTorus`](../LagrangianZeroTerms.lean/21-normalisedTorus.md#frag-bd677ef8)</sub>
+<sub>`frag:71dbf15f` · L295–308 · uses [`Lagrangian`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-b1d7922b), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Lagrangian.zeroTerm`](../LagrangianZeroTerms.lean/11-Lagrangian.zeroTerm.md#frag-096c5f7b), [`normalisedTorus`](../LagrangianZeroTerms.lean/21-normalisedTorus.md#frag-bd677ef8), [`CompleteSplitting`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-fc89c7d8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -196,7 +203,7 @@ TODO(agent): one line saying what this block is.
   refine ⟨fun L ↦ (bound L).toReal, summable_toReal h_finite.ne,
     fun x L ↦ (_ ∘L _).opNorm_le_bound toReal_nonneg fun f ↦ ?_⟩
 ```
-<sub>`frag:0e932094` · L310–389 · uses [`exists_compact_parabolic_normal_form`](03-exists_compact_parabolic_normal_form.md#frag-fa69631c), [`IsCovolOneLattice`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-562033a3), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`Lagrangian`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-b1d7922b), [`exists_isometry_orthogonal`](../LagrangianZeroTerms.lean/16-exists_isometry_orthogonal.md#frag-3cf94423), [`Lagrangian.chosenSplitting`](../LagrangianZeroTerms.lean/09-Lagrangian.completeSplitting-and-2-more.md#frag-79fee6d0), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`exists_mul_k_apply_ne_zero`](06-exists_mul_k_apply_ne_zero.md#frag-dd00b2b8) +16 more</sub>
+<sub>`frag:0e932094` · L310–389 · uses [`exists_compact_parabolic_normal_form`](03-exists_compact_parabolic_normal_form.md#frag-fa69631c), [`CompleteSplitting`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsCovolOneLattice`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-562033a3), [`ratMatrices`](../../../Adelic/Adeles/AdditiveCharacter.lean/15-ratAdeles-and-4-more.md#frag-dcf7fa56), [`Lagrangian`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-b1d7922b), [`exists_isometry_orthogonal`](../LagrangianZeroTerms.lean/16-exists_isometry_orthogonal.md#frag-3cf94423), [`Lagrangian.chosenSplitting`](../LagrangianZeroTerms.lean/09-Lagrangian.completeSplitting-and-2-more.md#frag-79fee6d0) +24 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -237,7 +244,7 @@ end New.SiegelWeil
 
 end SiegelSets
 ```
-<sub>`frag:40493978` · L391–411 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Lagrangian.zeroTerm`](../LagrangianZeroTerms.lean/11-Lagrangian.zeroTerm.md#frag-096c5f7b), [`CompleteSplitting.lagrangian`](../LagrangianZeroTerms.lean/06-mixedValue-and-1-more.md#frag-91d88c16), [`splitWeil`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-87677bbc), [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`zeroTerm_lagrangian_isometrySplitting_comp`](../LagrangianZeroTerms.lean/15-zeroTerm_lagrangian_isometrySplitting_comp.md#frag-35878cea), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) +3 more</sub>
+<sub>`frag:40493978` · L391–411 · uses [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Lagrangian.zeroTerm`](../LagrangianZeroTerms.lean/11-Lagrangian.zeroTerm.md#frag-096c5f7b), [`CompleteSplitting.lagrangian`](../LagrangianZeroTerms.lean/06-mixedValue-and-1-more.md#frag-91d88c16), [`CompleteSplitting`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`splitWeil`](../LagrangianZeroTerms.lean/02-CompleteSplitting-and-2-more.md#frag-87677bbc), [`ratEmbed`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

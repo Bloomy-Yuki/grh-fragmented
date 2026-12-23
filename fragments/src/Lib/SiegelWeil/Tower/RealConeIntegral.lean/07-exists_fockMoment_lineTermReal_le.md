@@ -40,8 +40,11 @@ content_hash: a56c2f2ce7a1
 - [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`fockMoment`](../../../Weil/Fock/WeightedNorms.lean/02-fockMoment.md#frag-6dab8915) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`lineTermReal`](../../../Weil/MixedModel/Slices.lean/10-lineTermReal.md#frag-25f5f9b8) · `src/Lib/Weil/MixedModel/Slices.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`LineIndex`](../LineTerms.lean/07-LineIndex-and-1-more.md#frag-521ed842) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`isAdapted_lineTermSplitting`](../LineTerms.lean/16-isAdapted_lineTermSplitting.md#frag-282c17d4) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
+- [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../../../Weil/MixedModel/Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3) · `src/Lib/Weil/MixedModel/Slices.lean`
 
 **Used by:**
 - [`exists_integrable_fockMoment_coneIntegrand_le`](09-exists_integrable_fockMoment_coneIntegrand_le.md#frag-445aa353)
@@ -64,7 +67,7 @@ lemma exists_fockMoment_lineTermReal_le (β : Bool) (N M : ℕ) :
     ∃ C : ℝ≥0∞, C ≠ ⊤ ∧ ∀ (a : InfinitePlace E → ℂ) (v : PairFock E s' t'),
       (1 + ‖a‖ₑ) ^ M * fockMoment N (lineTermReal A X β a v) ≤ C * fockMoment (N + M) v := by
 ```
-<sub>`frag:7b426b07` · L138–144 · uses [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`fockMoment`](../../../Weil/Fock/WeightedNorms.lean/02-fockMoment.md#frag-6dab8915), [`lineTermReal`](../../../Weil/MixedModel/Slices.lean/10-lineTermReal.md#frag-25f5f9b8)</sub>
+<sub>`frag:7b426b07` · L138–144 · uses [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`fockMoment`](../../../Weil/Fock/WeightedNorms.lean/02-fockMoment.md#frag-6dab8915), [`lineTermReal`](../../../Weil/MixedModel/Slices.lean/10-lineTermReal.md#frag-25f5f9b8), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +104,7 @@ TODO(agent): one line saying what this block is.
         rw [lineTermReal]
         exact h_slice y v
 ```
-<sub>`frag:f0230253` · L146–162 · uses [`LineIndex`](../LineTerms.lean/07-LineIndex-and-1-more.md#frag-521ed842), [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`fockMoment`](../../../Weil/Fock/WeightedNorms.lean/02-fockMoment.md#frag-6dab8915), [`isAdapted_lineTermSplitting`](../LineTerms.lean/16-isAdapted_lineTermSplitting.md#frag-282c17d4), [`lineTermReal`](../../../Weil/MixedModel/Slices.lean/10-lineTermReal.md#frag-25f5f9b8)</sub>
+<sub>`frag:f0230253` · L146–162 · uses [`LineIndex`](../LineTerms.lean/07-LineIndex-and-1-more.md#frag-521ed842), [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`fockMoment`](../../../Weil/Fock/WeightedNorms.lean/02-fockMoment.md#frag-6dab8915), [`isAdapted_lineTermSplitting`](../LineTerms.lean/16-isAdapted_lineTermSplitting.md#frag-282c17d4), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`lineTermReal`](../../../Weil/MixedModel/Slices.lean/10-lineTermReal.md#frag-25f5f9b8), [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../../../Weil/MixedModel/Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

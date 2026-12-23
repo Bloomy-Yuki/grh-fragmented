@@ -40,6 +40,7 @@ content_hash: c0fecc7a1882
 - [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`varpiValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`formalParam`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/04-formalParam.md#frag-c7b24b54) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`New.seriesToCp`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 - [`piPrimeInt`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/20-piPrimeInt.md#frag-fdc0cb97) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`exponentSeries`](12-negLogThetaPart-and-1-more.md#frag-389fb242)
@@ -80,7 +81,7 @@ lemma exists_seriesToCp_eq_exponentSeries_of_ramified {ϖ : ℂ_[p]} {Y : (valRi
       seriesToCp Ξ = C.exponentSeries ϖ ∧
       PowerSeries.C (piPrimeInt d) ∣ Ξ - l • (Y ^ 2 - half • X ^ 2) := by
 ```
-<sub>`frag:cdf82c0b` · L480–491 · uses [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`varpiValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a), [`formalParam`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/04-formalParam.md#frag-c7b24b54), [`New.seriesToCp`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`piPrimeInt`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/20-piPrimeInt.md#frag-fdc0cb97), [`exponentSeries`](12-negLogThetaPart-and-1-more.md#frag-389fb242)</sub>
+<sub>`frag:cdf82c0b` · L480–491 · uses [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`varpiValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/06-varpiValuation.md#frag-cfa63d3a), [`formalParam`](../../../../Lib/CM/FormalGroup/FormalParameter.lean/04-formalParam.md#frag-c7b24b54), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`New.seriesToCp`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`piPrimeInt`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/20-piPrimeInt.md#frag-fdc0cb97), [`exponentSeries`](12-negLogThetaPart-and-1-more.md#frag-389fb242)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -137,7 +138,7 @@ TODO(agent): one line saying what this block is.
 
 end CMLattice
 ```
-<sub>`frag:3eff87c2` · L493–529 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`chiK_eq_zero_of_ramified`](07-chiK_eq_zero_of_ramified-and-2-more.md#frag-728c80a7), [`primeNorm`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`leastFlatDegree`](02-leastFlatDegree.md#frag-ecece023), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`piPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/02-piPrime.md#frag-68d7abc5), [`exponentSeries`](12-negLogThetaPart-and-1-more.md#frag-389fb242), [`exists_functional_equation_exponentSeries`](20-exists_functional_equation_exponentSeries.md#frag-46405b1a) +5 more</sub>
+<sub>`frag:3eff87c2` · L493–529 · uses [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`chiK_eq_zero_of_ramified`](07-chiK_eq_zero_of_ramified-and-2-more.md#frag-728c80a7), [`primeNorm`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/30-primeNorm.md#frag-eea23208), [`leastFlatDegree`](02-leastFlatDegree.md#frag-ecece023), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`piPrime`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/02-piPrime.md#frag-68d7abc5), [`exponentSeries`](12-negLogThetaPart-and-1-more.md#frag-389fb242), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

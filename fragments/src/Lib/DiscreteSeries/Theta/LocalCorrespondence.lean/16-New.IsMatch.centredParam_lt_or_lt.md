@@ -37,6 +37,8 @@ content_hash: ff38780ac12a
 
 **Depends on:**
 - [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`centredParam`, `varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-5de7a723) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`DiscreteSeries.int_unit_val_eq_one_or_neg_one`](../FockJointHarmonics.lean/02-DiscreteSeries.int_unit_val_eq_one_or_neg_one.md#frag-139265bd) · `src/Lib/DiscreteSeries/Theta/FockJointHarmonics.lean`
 
@@ -59,7 +61,7 @@ theorem New.IsMatch.centredParam_lt_or_lt (hm : IsMatch T l l') {a b : R} (h_le 
     (Fintype.card C - Fintype.card R : ℤ) < -T.centredParam l b ∨
       (Fintype.card C - Fintype.card R : ℤ) < T.centredParam l a := by
 ```
-<sub>`frag:3d9699e9` · L513–518 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`centredParam`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-5de7a723)</sub>
+<sub>`frag:3d9699e9` · L513–518 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`centredParam`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-5de7a723)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +90,7 @@ TODO(agent): one line saying what this block is.
     · exact .inl (by linarith)
   · exact .inr (by linarith [(abs_lt.1 h_free).1])
 ```
-<sub>`frag:5e82be9b` · L520–528 · uses [`centredParam`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-5de7a723), [`DiscreteSeries.int_unit_val_eq_one_or_neg_one`](../FockJointHarmonics.lean/02-DiscreteSeries.int_unit_val_eq_one_or_neg_one.md#frag-139265bd), [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c)</sub>
+<sub>`frag:5e82be9b` · L520–528 · uses [`centredParam`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-5de7a723), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`DiscreteSeries.int_unit_val_eq_one_or_neg_one`](../FockJointHarmonics.lean/02-DiscreteSeries.int_unit_val_eq_one_or_neg_one.md#frag-139265bd), [`varSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-77e4231c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,7 +37,9 @@ content_hash: 828c8e915c96
 **Source:** [`src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean` L194–236](../../../../../../src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean#L194-L236) · **File overview:** [MultiplicativeNorm.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`multiplier`, `normShift`, `MulKernel`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-dcac8d20) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
 - [`averagedPullback`](08-averagedPullback.md#frag-192414c6)
 - [`ThetaTori.mem_thetaSpace_iff_normalizedShift`](../../ComplexTheta/DimensionFormula.lean/29-ThetaTori.mem_thetaSpace_iff_normalizedShift.md#frag-42d5647c) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`riemannPhase_eq_one`](../GaussSums.lean/09-riemannPhase_eq_one.md#frag-ab0a6946) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
@@ -69,7 +71,7 @@ private lemma averagedPullback_normShift_of_mem_dualLattice (hd : star c = d)
     {a : V} (ha : a ∈ B.dualLattice) {t : V → ℂ} (ht : t ∈ B.thetaSpace h.multiplier) :
     h.averagedPullback c d (h.normShift a t) = h.normShift a (h.averagedPullback c d t) := by
 ```
-<sub>`frag:0dc43002` · L194–201 · uses [`multiplier`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-dcac8d20), [`averagedPullback`](08-averagedPullback.md#frag-192414c6), [`normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca)</sub>
+<sub>`frag:0dc43002` · L194–201 · uses [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`multiplier`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-dcac8d20), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`averagedPullback`](08-averagedPullback.md#frag-192414c6), [`normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +125,7 @@ TODO(agent): one line saying what this block is.
     _ = h.normShift a (h.averagedPullback c d t) :=
       shift_eq _ (hd_dual a ha) (h.averagedPullback_mem_thetaSpace hd ht)
 ```
-<sub>`frag:55fbd8d1` · L203–236 · uses [`multiplier`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-dcac8d20), [`normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca), [`ThetaTori.mem_thetaSpace_iff_normalizedShift`](../../ComplexTheta/DimensionFormula.lean/29-ThetaTori.mem_thetaSpace_iff_normalizedShift.md#frag-42d5647c), [`riemannPhase_eq_one`](../GaussSums.lean/09-riemannPhase_eq_one.md#frag-ab0a6946), [`isAppellHumbert`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f), [`riemannForm_apply_beta_eq_sub`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-9de389fd), [`MulKernel`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-6a4caa9c), [`map_divLattice_mem`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-0fb84531) +5 more</sub>
+<sub>`frag:55fbd8d1` · L203–236 · uses [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`multiplier`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-dcac8d20), [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`normShift`](../GaussSums.lean/07-multiplier-and-3-more.md#frag-cbb905ca), [`ThetaTori.mem_thetaSpace_iff_normalizedShift`](../../ComplexTheta/DimensionFormula.lean/29-ThetaTori.mem_thetaSpace_iff_normalizedShift.md#frag-42d5647c), [`riemannPhase_eq_one`](../GaussSums.lean/09-riemannPhase_eq_one.md#frag-ab0a6946), [`isAppellHumbert`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-4430c89f), [`riemannForm_apply_beta_eq_sub`](../GaussSums.lean/08-map_divLattice_mem-and-3-more.md#frag-9de389fd) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,7 +36,7 @@ content_hash: c28f041c2c3f
 **Source:** [`src/Lib/Cohomology/ProjectiveLine/ChernClass.lean` L197–202](../../../../../../src/Lib/Cohomology/ProjectiveLine/ChernClass.lean#L197-L202) · **File overview:** [ChernClass.lean](README.md)
 
 **Depends on:**
-- [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`ringOf`, `TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`tateModule`](04-tateModule.md#frag-783af17f)
 - [`tateModule_apply_inv_mem_rootsOfUnity`](10-tateModule_apply_inv_mem_rootsOfUnity.md#frag-ffc3d97e)
 
@@ -61,7 +61,7 @@ private def tateRoot {c : C} {K : Type} [CommRing K] (ψ : (ringOf g).obj c →+
   (restrictRootsOfUnity ψ ℓ).toAdditive.comp
     (.mk' (fun t ↦ ⟨(t.val (1 / ℓ)).down, tateModule_apply_inv_mem_rootsOfUnity t⟩) fun _ _ ↦ rfl)
 ```
-<sub>`frag:9dbde17a` · L197–202 · uses [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`tateModule`](04-tateModule.md#frag-783af17f), [`tateModule_apply_inv_mem_rootsOfUnity`](10-tateModule_apply_inv_mem_rootsOfUnity.md#frag-ffc3d97e)</sub>
+<sub>`frag:9dbde17a` · L197–202 · uses [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`tateModule`](04-tateModule.md#frag-783af17f), [`tateModule_apply_inv_mem_rootsOfUnity`](10-tateModule_apply_inv_mem_rootsOfUnity.md#frag-ffc3d97e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

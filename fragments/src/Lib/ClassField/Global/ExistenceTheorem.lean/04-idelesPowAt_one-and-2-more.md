@@ -40,8 +40,8 @@ content_hash: b5cb019885a3
 
 **Depends on:**
 - [`idelesPowAt`](03-idelesPowAt.md#frag-1d3f56b6)
-- [`ideleAt`, `principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-7f56aaff) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ideleAt`, `principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-7f56aaff) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`cokerKerIndex`](../../GaloisCohomology/TateIndexFormula.lean/02-cokerKerIndex.md#frag-f3f5230d) · `src/Lib/ClassField/GaloisCohomology/TateIndexFormula.lean`
 
@@ -63,7 +63,7 @@ TODO(agent): one line saying what this block is.
 lemma idelesPowAt_one : idelesPowAt S 1 = ⊤ :=
   eq_top_iff.2 fun x _ ↦ mem_iInf.2 fun v ↦ ⟨ideleAt v.val x, pow_one _⟩
 ```
-<sub>`frag:0876cab7` · L68–69 · uses [`idelesPowAt`](03-idelesPowAt.md#frag-1d3f56b6), [`ideleAt`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-7f56aaff)</sub>
+<sub>`frag:0876cab7` · L68–69 · uses [`idelesPowAt`](03-idelesPowAt.md#frag-1d3f56b6), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ideleAt`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-7f56aaff)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

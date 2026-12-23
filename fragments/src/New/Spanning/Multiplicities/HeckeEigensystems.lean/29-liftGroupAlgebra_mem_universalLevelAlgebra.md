@@ -38,6 +38,8 @@ content_hash: 8412b17dbcb4
 
 **Depends on:**
 - [`chosenGL`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`liftGroupAlgebra`](25-liftGroupAlgebra.md#frag-4e745b03)
 - [`universalLevelAlgebra`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/08-universalLevelAlgebra.md#frag-d5989ffc) · `src/Lib/Adelic/TraceFormula/LevelAlgebra.lean`
 - [`chosenLevel`](../../../UpperBound/Objects/LiftChains.lean/25-chosenLevel.md#frag-8c43dd59) · `src/New/UpperBound/Objects/LiftChains.lean`
@@ -70,7 +72,7 @@ lemma liftGroupAlgebra_mem_universalLevelAlgebra (x : ℂ[D.chosenGL]) :
     refine mem_universalLevelAlgebra.2 fun M _ _ ρ ↦ mem_levelAlgebra.2 fun y hy ↦ ?_
     simpa [liftGroupAlgebra] using smul_mem _ c (D.liftResidue_apply_mem_levelSpace g hy)
 ```
-<sub>`frag:39cd84dc` · L413–422 · uses [`chosenGL`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`liftGroupAlgebra`](25-liftGroupAlgebra.md#frag-4e745b03), [`universalLevelAlgebra`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/08-universalLevelAlgebra.md#frag-d5989ffc), [`chosenLevel`](../../../UpperBound/Objects/LiftChains.lean/25-chosenLevel.md#frag-8c43dd59), [`liftGroupAlgebra_add`](26-liftGroupAlgebra_add.md#frag-501977cb), [`mem_universalLevelAlgebra`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/09-mem_universalLevelAlgebra.md#frag-cc750e69), [`mem_levelAlgebra`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/05-mem_levelAlgebra.md#frag-bbe5dd1c), [`liftResidue_apply_mem_levelSpace`](28-liftResidue_apply_mem_levelSpace.md#frag-8ff11acd)</sub>
+<sub>`frag:39cd84dc` · L413–422 · uses [`chosenGL`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`liftGroupAlgebra`](25-liftGroupAlgebra.md#frag-4e745b03), [`universalLevelAlgebra`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/08-universalLevelAlgebra.md#frag-d5989ffc), [`chosenLevel`](../../../UpperBound/Objects/LiftChains.lean/25-chosenLevel.md#frag-8c43dd59), [`liftGroupAlgebra_add`](26-liftGroupAlgebra_add.md#frag-501977cb), [`mem_universalLevelAlgebra`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/09-mem_universalLevelAlgebra.md#frag-cc750e69) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

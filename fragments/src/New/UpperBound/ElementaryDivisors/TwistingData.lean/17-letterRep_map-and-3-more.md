@@ -41,6 +41,7 @@ content_hash: 5223e661323e
 
 **Depends on:**
 - [`map`, `letterRep`, `letterMatrix`, `P`, `q`](05-P-and-9-more.md#frag-c91125d3)
+- [`FrobeniusCycle`](04-FrobeniusCycle.md#frag-8206d67e)
 - [`kroneckerPi`](../../../../Lib/General/Groups/BesselGroups.lean/03-kroneckerPi.md#frag-73849197) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`symPowMatrix`](../../../../Lib/GLn/SchurModule/Basic.lean/21-symPowMatrix.md#frag-e7a9082a) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`linSubst`](../../../../Lib/GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-a4ccc598) · `src/Lib/GLn/SchurModule/Basic.lean`
@@ -98,7 +99,7 @@ lemma letterRep_map : (T.map φ).letterRep n g = (T.letterRep n g).map φ := by
   simp [h_letterMatrix_map, letterRep, kroneckerPi, symPowMatrix, linSubst, smul_eq_C_mul,
     map_bind₁, ← coeff_map]
 ```
-<sub>`frag:8ebe016c` · L378–385 · uses [`map`](05-P-and-9-more.md#frag-c91125d3), [`letterRep`](05-P-and-9-more.md#frag-5b8fb2bb), [`letterMatrix`](05-P-and-9-more.md#frag-cbd262de), [`kroneckerPi`](../../../../Lib/General/Groups/BesselGroups.lean/03-kroneckerPi.md#frag-73849197), [`symPowMatrix`](../../../../Lib/GLn/SchurModule/Basic.lean/21-symPowMatrix.md#frag-e7a9082a), [`linSubst`](../../../../Lib/GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-a4ccc598)</sub>
+<sub>`frag:8ebe016c` · L378–385 · uses [`map`](05-P-and-9-more.md#frag-c91125d3), [`FrobeniusCycle`](04-FrobeniusCycle.md#frag-8206d67e), [`letterRep`](05-P-and-9-more.md#frag-5b8fb2bb), [`letterMatrix`](05-P-and-9-more.md#frag-cbd262de), [`kroneckerPi`](../../../../Lib/General/Groups/BesselGroups.lean/03-kroneckerPi.md#frag-73849197), [`symPowMatrix`](../../../../Lib/GLn/SchurModule/Basic.lean/21-symPowMatrix.md#frag-e7a9082a), [`linSubst`](../../../../Lib/GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-a4ccc598)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -150,7 +151,7 @@ lemma five_mul_P_pow_le_q : 5 * T.P ^ s.val ≤ T.q :=
   calc 5 * T.P ^ s.val ≤ T.P ^ (s.val + 1) := by grw [pow_succ', T.five_le_P]
     _ ≤ T.P ^ N := Nat.pow_le_pow_right (pow_pos T.prime.pos T.frobExp) s.val_lt
 ```
-<sub>`frag:4fd6a951` · L394–401 · uses [`P`](05-P-and-9-more.md#frag-5dc3fdac), [`q`](05-P-and-9-more.md#frag-0a548f0c)</sub>
+<sub>`frag:4fd6a951` · L394–401 · uses [`P`](05-P-and-9-more.md#frag-5dc3fdac), [`FrobeniusCycle`](04-FrobeniusCycle.md#frag-8206d67e), [`q`](05-P-and-9-more.md#frag-0a548f0c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -171,7 +172,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma five_le_q : (5 : ℝ) ≤ T.q := mod_cast T.five_le_P.trans (Nat.le_self_pow (NeZero.ne N) T.P)
 ```
-<sub>`frag:91de38ae` · L404–404 · uses [`q`](05-P-and-9-more.md#frag-0a548f0c), [`P`](05-P-and-9-more.md#frag-5dc3fdac)</sub>
+<sub>`frag:91de38ae` · L404–404 · uses [`q`](05-P-and-9-more.md#frag-0a548f0c), [`FrobeniusCycle`](04-FrobeniusCycle.md#frag-8206d67e), [`P`](05-P-and-9-more.md#frag-5dc3fdac)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,13 +38,15 @@ content_hash: e2798fa2434e
 
 **Depends on:**
 - [`Cocycle`](09-Cocycle.md#frag-b2d5131a)
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`cohomClass`](12-cohomClass.md#frag-0b3a12a8)
 - [`homClass`, `pullbackAlong`](../../../Cohomology/Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-a1bcd739) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`extension`](10-extension.md#frag-233ae1f8)
 - [`cohomClass_comp_eq_extClass`](13-cohomClass_comp_eq_extClass.md#frag-66da64d0)
 - [`shortExact_extension`](11-shortExact_extension.md#frag-19acfe12)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`pull_mk₀_comp_contractionPow_one_eq_pull_extClass_oneSubMu`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/06-pull_mk0_comp_contractionPow_one_eq_pull_extClass_oneSubMu.md#frag-a5e7d597) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 <!-- /frag:links -->
 
 <a id="frag-7ebb5941"></a>
@@ -62,7 +64,7 @@ lemma cohomClass_naturality (D' : Cocycle F' G') (α : F ⟶ F') (β : G ⟶ G')
     (h_comm : ∀ (c d : C) (f : c ⟶ d), α.app c ≫ D'.component f = D.component f ≫ β.app d) :
     D.cohomClass.comp (TotalH.homClass β) = pullbackAlong α D'.cohomClass := by
 ```
-<sub>`frag:7ebb5941` · L275–279 · uses [`Cocycle`](09-Cocycle.md#frag-b2d5131a), [`cohomClass`](12-cohomClass.md#frag-0b3a12a8), [`homClass`](../../../Cohomology/Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-a1bcd739), [`pullbackAlong`](../../../Cohomology/Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1)</sub>
+<sub>`frag:7ebb5941` · L275–279 · uses [`Cocycle`](09-Cocycle.md#frag-b2d5131a), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`cohomClass`](12-cohomClass.md#frag-0b3a12a8), [`homClass`](../../../Cohomology/Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-a1bcd739), [`pullbackAlong`](../../../Cohomology/Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +91,7 @@ TODO(agent): one line saying what this block is.
     AddCommGrpCat.ext_iff.mp (h_comm c d f) x
   simp [σ, AddCommGrpCat.ext_iff, h_cd]
 ```
-<sub>`frag:8a74ca88` · L281–287 · uses [`extension`](10-extension.md#frag-233ae1f8), [`cohomClass_comp_eq_extClass`](13-cohomClass_comp_eq_extClass.md#frag-66da64d0), [`shortExact_extension`](11-shortExact_extension.md#frag-19acfe12)</sub>
+<sub>`frag:8a74ca88` · L281–287 · uses [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`extension`](10-extension.md#frag-233ae1f8), [`cohomClass_comp_eq_extClass`](13-cohomClass_comp_eq_extClass.md#frag-66da64d0), [`Cocycle`](09-Cocycle.md#frag-b2d5131a), [`shortExact_extension`](11-shortExact_extension.md#frag-19acfe12)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -53,6 +53,8 @@ content_hash: 900242af7eca
 - [`map_constMap_eq_of_forall_affine_eq`](../FixedPointFormula.lean/23-map_constMap_eq_of_forall_affine_eq.md#frag-ce3f2744) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`jouanolouRel`](../GrothendieckSymbol.lean/06-jouanolouRel.md#frag-a2ada371) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`exists_jouanolouRel_of_unimodular`](../GrothendieckSymbol.lean/07-exists_jouanolouRel_of_unimodular.md#frag-2ed3895d) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`detCocycle`](../GrothendieckSymbol.lean/11-detCocycle.md#frag-c8a37e1a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`pi_comp_detCocycle`](../GrothendieckSymbol.lean/12-pi_comp_detCocycle.md#frag-32bb4b8e) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`volumeForm`, `symbolClass`, `IsInducedByCoords`, `unimodularLocus`](../GrothendieckSymbol.lean/13-volumeForm-and-3-more.md#frag-8724c02a) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`someUnitLocus_le_unimodularLocus`](../GrothendieckSymbol.lean/14-someUnitLocus_le_unimodularLocus.md#frag-a997d83c) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`grothendieckSymbol`](../GrothendieckSymbol.lean/15-grothendieckSymbol.md#frag-e5444f64) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`

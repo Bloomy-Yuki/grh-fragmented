@@ -38,6 +38,11 @@ content_hash: c1ce3979b6af
 
 **Depends on:**
 - [`KillsCokernel`, `constantAt`](../CupProductBound.lean/22-constantAt-and-2-more.md#frag-1312b14b) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`pointsOver`](12-inclKer-and-9-more.md#frag-c719f4fb)
 - [`raisedOrdersAtZero`](02-FitsWindows-and-2-more.md#frag-b6ac66cd)
 - [`exists_lift_of_mem_liftIdeal`](../CupProductBound.lean/30-exists_lift_of_mem_liftIdeal.md#frag-ada439a2) · `src/New/Congruences/Lifting/CupProductBound.lean`
@@ -81,7 +86,7 @@ both `raisedOrdersAtZero (-s)`. -/
 lemma pointsOver_nonempty_of_killsCokernel (h_kill : S.KillsCokernel i κ s) (c : S.paramLattice) :
     (S.pointsOver c i κ (raisedOrdersAtZero (-s)) (raisedOrdersAtZero (-s))).Nonempty := by
 ```
-<sub>`frag:5a9d3b71` · L626–633 · uses [`KillsCokernel`](../CupProductBound.lean/22-constantAt-and-2-more.md#frag-1312b14b), [`pointsOver`](12-inclKer-and-9-more.md#frag-c719f4fb), [`raisedOrdersAtZero`](02-FitsWindows-and-2-more.md#frag-b6ac66cd)</sub>
+<sub>`frag:5a9d3b71` · L626–633 · uses [`KillsCokernel`](../CupProductBound.lean/22-constantAt-and-2-more.md#frag-1312b14b), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`pointsOver`](12-inclKer-and-9-more.md#frag-c719f4fb), [`raisedOrdersAtZero`](02-FitsWindows-and-2-more.md#frag-b6ac66cd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +121,7 @@ TODO(agent): one line saying what this block is.
     simpa [pr_x, inv_smul_eq_iff, frobEUnit_pow_smul, val_frobE] using h
   module
 ```
-<sub>`frag:7455b439` · L635–649 · uses [`exists_lift_of_mem_liftIdeal`](../CupProductBound.lean/30-exists_lift_of_mem_liftIdeal.md#frag-ada439a2), [`constantAt`](../CupProductBound.lean/22-constantAt-and-2-more.md#frag-03c16b50), [`constantAt_mem_stdOrdersPart`](../CupProductBound.lean/27-constantAt_mem_stdOrdersPart.md#frag-360a4e2c), [`raisedOrdersAtZero`](02-FitsWindows-and-2-more.md#frag-b6ac66cd), [`stdOrders`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-4e016f40), [`frobEUnit`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-c6fd02d0), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`frobEUnit_zpow_smul_mem_withOrders`](../ExponentLattices.lean/29-frobEUnit_zpow_smul_mem_withOrders.md#frag-29de14d2) +5 more</sub>
+<sub>`frag:7455b439` · L635–649 · uses [`exists_lift_of_mem_liftIdeal`](../CupProductBound.lean/30-exists_lift_of_mem_liftIdeal.md#frag-ada439a2), [`constantAt`](../CupProductBound.lean/22-constantAt-and-2-more.md#frag-03c16b50), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`constantAt_mem_stdOrdersPart`](../CupProductBound.lean/27-constantAt_mem_stdOrdersPart.md#frag-360a4e2c) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,7 +36,10 @@ content_hash: 786d45f63f8c
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/BigCell.lean` L394–404](../../../../../../src/Lib/DiscreteSeries/Bruhat/BigCell.lean#L394-L404) · **File overview:** [BigCell.lean](README.md)
 
 **Depends on:**
-- [`Shape.Form.besselU`, `Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form.G`, `Shape.Form.besselU`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`weylElem`](../FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`big_cell_factors_unique`](14-big_cell_factors_unique.md#frag-36a333ad)
 
 **Used by:**
@@ -65,7 +68,7 @@ theorem big_cell_unique (hσ : σ ∈ floorGroup 𝔰.ϱ) {v w : T.besselU × T.
     (inv_mem v.2.prop) (inv_mem w.1.prop) (inv_mem w.2.prop) (by simpa only [inv_inv] using h_eq)
   exact ⟨h_pq, Prod.ext (by simpa using h_left) (by simpa using h_right)⟩
 ```
-<sub>`frag:540407b7` · L394–404 · uses [`Shape.Form.besselU`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`big_cell_factors_unique`](14-big_cell_factors_unique.md#frag-36a333ad)</sub>
+<sub>`frag:540407b7` · L394–404 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.besselU`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5), [`weylElem`](../FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221), [`big_cell_factors_unique`](14-big_cell_factors_unique.md#frag-36a333ad)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

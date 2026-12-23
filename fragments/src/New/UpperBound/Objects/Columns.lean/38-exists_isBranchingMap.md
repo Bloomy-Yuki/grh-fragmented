@@ -38,6 +38,8 @@ content_hash: c41b1021e7dd
 **Depends on:**
 - [`WeylIndex`, `rankAt`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`Y`, `X`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`columnsY`, `keptColumns`, `lastEntry`](../Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d) · `src/New/UpperBound/Objects/Weights.lean`
 - [`columnCount`](../Weights.lean/02-columnCount.md#frag-1fc6d610) · `src/New/UpperBound/Objects/Weights.lean`
 - [`IsBranchingMap`](36-IsBranchingMap.md#frag-3cb53005)
@@ -76,7 +78,7 @@ lemma exists_isBranchingMap :
     ∃ br : Matrix (WeylIndex (D.Y D.m) D.columnsY) (WeylIndex (D.X D.m) D.columnCount) ℤ,
       D.IsBranchingMap br := by
 ```
-<sub>`frag:d46e8cde` · L776–784 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`columnsY`](../Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d), [`X`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`columnCount`](../Weights.lean/02-columnCount.md#frag-1fc6d610), [`IsBranchingMap`](36-IsBranchingMap.md#frag-3cb53005)</sub>
+<sub>`frag:d46e8cde` · L776–784 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`columnsY`](../Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d), [`X`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`columnCount`](../Weights.lean/02-columnCount.md#frag-1fc6d610), [`IsBranchingMap`](36-IsBranchingMap.md#frag-3cb53005)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +116,7 @@ TODO(agent): one line saying what this block is.
   · obtain ⟨l, h_boxes, h_exp⟩ := D.exists_sum_columnsY_le_and_pow_le_exp
     exact (h_norm l h_boxes ξ).trans (mul_le_mul_of_nonneg_right h_exp (weylNormSq_nonneg ξ))
 ```
-<sub>`frag:b307d413` · L786–803 · uses [`columnCount`](../Weights.lean/02-columnCount.md#frag-1fc6d610), [`keptColumns`](../Weights.lean/04-lastEntry-and-3-more.md#frag-1eb78309), [`keptColumns_le_columnCount`](../Weights.lean/27-twiceBlockEntry_n_sub_one-and-4-more.md#frag-4327c566), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`lastEntry`](../Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d), [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`card_Y_m`](35-card_X-and-2-more.md#frag-e27b6fd2), [`keptColumns_n_sub_one`](../Weights.lean/28-keptColumns_n_sub_one.md#frag-0443bc21) +11 more</sub>
+<sub>`frag:b307d413` · L786–803 · uses [`columnCount`](../Weights.lean/02-columnCount.md#frag-1fc6d610), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`keptColumns`](../Weights.lean/04-lastEntry-and-3-more.md#frag-1eb78309), [`keptColumns_le_columnCount`](../Weights.lean/27-twiceBlockEntry_n_sub_one-and-4-more.md#frag-4327c566), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`lastEntry`](../Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d), [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

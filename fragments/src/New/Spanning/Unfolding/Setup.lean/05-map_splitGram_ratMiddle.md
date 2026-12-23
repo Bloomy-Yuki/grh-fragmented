@@ -37,6 +37,8 @@ content_hash: 2f84e78c0a75
 
 **Depends on:**
 - [`ratMiddle`](03-M-and-9-more.md#frag-ec4adb96)
+- [`Filling`](02-Filling.md#frag-3ff070d0)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Floors.hyperbolicGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-ba0b4a82) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
@@ -68,7 +70,7 @@ lemma map_splitGram_ratMiddle (R : Type) [CommRing R] {R' : Type} [CommRing R'] 
   simp [splitGram, Floors.hyperbolicGram, middleGram, fromBlocks_map, fromCols_map, fromRows_map,
     ← Matrix.ext_iff]
 ```
-<sub>`frag:148b04ef` · L253–259 · uses [`ratMiddle`](03-M-and-9-more.md#frag-ec4adb96), [`Floors.hyperbolicGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-ba0b4a82)</sub>
+<sub>`frag:148b04ef` · L253–259 · uses [`ratMiddle`](03-M-and-9-more.md#frag-ec4adb96), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Floors.hyperbolicGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-ba0b4a82)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

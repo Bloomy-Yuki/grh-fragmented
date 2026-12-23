@@ -37,6 +37,8 @@ content_hash: b8a2b8348f92
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`toLatticeBasis`, `latticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-87570e10) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -62,7 +64,7 @@ TODO(agent): one line saying what this block is.
 in the lattice basis; `S.toLatticeBasis` is the change to the lattice basis. -/
 lemma toLatticeBasis_mem_besselU {x : S.G (𝔸f E)} : S.toLatticeBasis x ∈ besselU ↔ x ∈ besselU := by
 ```
-<sub>`frag:37b8a309` · L106–108 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`toLatticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-87570e10)</sub>
+<sub>`frag:37b8a309` · L106–108 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`toLatticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-87570e10)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +94,7 @@ TODO(agent): one line saying what this block is.
   rw [Shape.Form.besselU, Subgroup.mem_subgroupOf, ← h_eq]
   exact conj_mem_unitriangular h_inv_tri hx.out
 ```
-<sub>`frag:6348f023` · L110–119 · uses [`latticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-0b46cfef), [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`conj_mem_unitriangular`](../../../../Lib/General/Groups/BesselGroups.lean/13-conj_mem_unitriangular.md#frag-49dd2a07), [`toLatticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-87570e10), [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5)</sub>
+<sub>`frag:6348f023` · L110–119 · uses [`latticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-0b46cfef), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`BesselIndex.level`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd), [`conj_mem_unitriangular`](../../../../Lib/General/Groups/BesselGroups.lean/13-conj_mem_unitriangular.md#frag-49dd2a07), [`toLatticeBasis`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-87570e10), [`Shape.Form.besselU`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -42,6 +42,8 @@ content_hash: a671faefaee0
 - [`ellAdicCoeff`](02-ellAdicCoeff-and-1-more.md#frag-3b92a486)
 - [`exists_ellAdicCoeff_modShortExact`](09-exists_ellAdicCoeff_modShortExact.md#frag-4db9ccb1)
 - [`IsDerivedComplete`](../../../PadicComparison/Completion.lean/02-IsDerivedComplete.md#frag-550e191e) · `src/Lib/PadicComparison/Completion.lean`
+- [`IsDerivedComplete.pi`, `IsDerivedComplete.exists_apply_eq_of_approx`](../../../PadicComparison/Completion.lean/03-IsDerivedComplete.of_isAdicComplete-and-2-more.md#frag-160bce04) · `src/Lib/PadicComparison/Completion.lean`
+- [`ModShortExact.exists_smul_eq_of_push_eq_zero`](../../../PadicComparison/Completion.lean/11-modShortExact_of_isReductionMod-and-1-more.md#frag-93a7ba54) · `src/Lib/PadicComparison/Completion.lean`
 
 **Used by:**
 - [`finite_padic_cohomology`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/10-finite_padic_cohomology.md#frag-73d2d76a) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
@@ -99,7 +101,7 @@ TODO(agent): one line saying what this block is.
   have h_approx : y = f (b (q y)) + (ℓ : ℤ_[ℓ]) • z := by simp [f, hz]
   exact ⟨b (q y), z, h_approx⟩
 ```
-<sub>`frag:dedf90e9` · L184–201 · uses [`exists_ellAdicCoeff_modShortExact`](09-exists_ellAdicCoeff_modShortExact.md#frag-4db9ccb1), [`H`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`ellAdicCoeff`](02-ellAdicCoeff-and-1-more.md#frag-3b92a486), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`H.push`](../Basic.lean/03-H-and-9-more.md#frag-ff6e04ec), [`IsDerivedComplete`](../../../PadicComparison/Completion.lean/02-IsDerivedComplete.md#frag-550e191e)</sub>
+<sub>`frag:dedf90e9` · L184–201 · uses [`exists_ellAdicCoeff_modShortExact`](09-exists_ellAdicCoeff_modShortExact.md#frag-4db9ccb1), [`H`](../Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`ellAdicCoeff`](02-ellAdicCoeff-and-1-more.md#frag-3b92a486), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`H.push`](../Basic.lean/03-H-and-9-more.md#frag-ff6e04ec), [`IsDerivedComplete`](../../../PadicComparison/Completion.lean/02-IsDerivedComplete.md#frag-550e191e), [`IsDerivedComplete.pi`](../../../PadicComparison/Completion.lean/03-IsDerivedComplete.of_isAdicComplete-and-2-more.md#frag-160bce04), [`ModShortExact.exists_smul_eq_of_push_eq_zero`](../../../PadicComparison/Completion.lean/11-modShortExact_of_isReductionMod-and-1-more.md#frag-93a7ba54) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

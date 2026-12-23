@@ -38,8 +38,13 @@ content_hash: cfb8309bc59f
 
 **Depends on:**
 - [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`IsOperatorOfCost`, `deepElements`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-09699f7f) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`cost`](../ExponentLattices.lean/02-cost.md#frag-8bbcb41f) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`raiseOrder`](../HodgeExpansion.lean/25-raiseOrder-and-1-more.md#frag-b344f00b) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`exists_isOperatorOfCost_and_mem_deepElements`](../SidePoints.lean/34-exists_isOperatorOfCost_and_mem_deepElements.md#frag-30932757) · `src/New/Congruences/Lifting/SidePoints.lean`
 
@@ -69,7 +74,7 @@ lemma exists_isOperatorOfCost_mem_deepElements_raiseOrder (a : ℕ) (u : ℤ) :
   obtain ⟨rfl, rfl, rfl⟩ : l = a ∧ v = u ∧ n = c l v := by grind [raiseOrder]
   exact mem_singleton_self _
 ```
-<sub>`frag:75fc9862` · L221–232 · uses [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`IsOperatorOfCost`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-09699f7f), [`cost`](../ExponentLattices.lean/02-cost.md#frag-8bbcb41f), [`deepElements`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-285b8c41), [`raiseOrder`](../HodgeExpansion.lean/25-raiseOrder-and-1-more.md#frag-b344f00b), [`exists_isOperatorOfCost_and_mem_deepElements`](../SidePoints.lean/34-exists_isOperatorOfCost_and_mem_deepElements.md#frag-30932757)</sub>
+<sub>`frag:75fc9862` · L221–232 · uses [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`IsOperatorOfCost`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-09699f7f), [`cost`](../ExponentLattices.lean/02-cost.md#frag-8bbcb41f), [`deepElements`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-285b8c41) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

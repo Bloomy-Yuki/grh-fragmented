@@ -37,6 +37,7 @@ content_hash: ebeb560f867c
 **Source:** [`src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean` L223–226](../../../../../../src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean#L223-L226) · **File overview:** [ShapiroCorestriction.lean](README.md)
 
 **Depends on:**
+- [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`sum`](../ContinuousCocycles.lean/37-sum.md#frag-2b420b8d) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
@@ -58,7 +59,7 @@ content_hash: ebeb560f867c
 lemma index_smul_eq_sum_const (m : M.V) : U.index • m = M.sum U fun _ : Γ ⧸ U.toSubgroup ↦ m := by
   simp [sum, card_eq_nat_card, Subgroup.index_eq_card]
 ```
-<sub>`frag:97ae4594` · L223–226 · uses [`sum`](../ContinuousCocycles.lean/37-sum.md#frag-2b420b8d)</sub>
+<sub>`frag:97ae4594` · L223–226 · uses [`New.DiscreteModule`](../ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`sum`](../ContinuousCocycles.lean/37-sum.md#frag-2b420b8d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

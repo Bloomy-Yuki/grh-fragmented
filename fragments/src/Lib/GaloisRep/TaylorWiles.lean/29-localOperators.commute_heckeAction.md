@@ -39,7 +39,11 @@ content_hash: e7a330751c35
 **Depends on:**
 - [`integralEnd`](10-FormEnd-and-1-more.md#frag-88d23ded)
 - [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212)
+- [`TaylorWilesPlaces`](02-TaylorWilesPlaces.md#frag-89eab70b)
 - [`localOperators`](25-localOperators.md#frag-d128e847)
+- [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca)
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`heckeAlgebra`, `heckeAction`](22-heckeAlgebra-and-1-more.md#frag-20d91a3c)
 - [`formEnd_ext`](20-formEnd_ext.md#frag-38d6e2bb)
 - [`Isotypic`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080) · `src/Lib/GaloisRep/Main/AllRanks.lean`
@@ -74,7 +78,7 @@ lemma localOperators.commute_heckeAction {a : integralEnd Q.place} (ha : a ∈ D
   have hby : b.val y ∈ (x : Isotypic V κ).val := Isotypic.map_mem b.prop hy
   simp [BaseLevel.heckeAction, systemAction, diagOp_apply _ x, hb, hy, hby]
 ```
-<sub>`frag:dbf00f94` · L626–635 · uses [`integralEnd`](10-FormEnd-and-1-more.md#frag-88d23ded), [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`localOperators`](25-localOperators.md#frag-d128e847), [`heckeAlgebra`](22-heckeAlgebra-and-1-more.md#frag-20d91a3c), [`heckeAction`](22-heckeAlgebra-and-1-more.md#frag-ee7dcf0c), [`formEnd_ext`](20-formEnd_ext.md#frag-38d6e2bb), [`Isotypic`](../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`Isotypic.map_mem`](../Main/AllRanks.lean/22-Isotypic.map_mem.md#frag-2926ad3d) +2 more</sub>
+<sub>`frag:dbf00f94` · L626–635 · uses [`integralEnd`](10-FormEnd-and-1-more.md#frag-88d23ded), [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`TaylorWilesPlaces`](02-TaylorWilesPlaces.md#frag-89eab70b), [`localOperators`](25-localOperators.md#frag-d128e847), [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`heckeAlgebra`](22-heckeAlgebra-and-1-more.md#frag-20d91a3c) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -45,6 +45,7 @@ content_hash: e44176141ee2
 - [`beta_vecAtPoint_eq_one`](../AdelicRepresentation.lean/24-beta_vecAtPoint_eq_one.md#frag-18164e5e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`vecAtPoint_eq_adelicSum`](../ThetaJets.lean/11-vecAtPoint_eq_adelicSum.md#frag-67062f80) · `src/Lib/Weil/Construction/ThetaJets.lean`
 - [`OrthogonalSum`](../WeilOperators.lean/20-OrthogonalSum.md#frag-5e1c7efb) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`exp_ratRiemannForm`](14-exp_ratRiemannForm.md#frag-7a4f7f39)
@@ -74,7 +75,7 @@ lemma realHeisenberg_beta_mul_selfDualAddChar_eq_one (γ γ' : n → E) :
   simp only [vecAtPoint_eq_adelicSum, Heisenberg.OrthogonalSum.beta_equiv] at h_adelic
   exact h_adelic
 ```
-<sub>`frag:7ae5d0f1` · L197–210 · uses [`realImage`](../ThetaJets.lean/08-realImage.md#frag-45726507), [`selfDualAddChar`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12), [`half`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-c3522812), [`finiteImage`](../../../General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`beta_vecAtPoint_eq_one`](../AdelicRepresentation.lean/24-beta_vecAtPoint_eq_one.md#frag-18164e5e), [`vecAtPoint_eq_adelicSum`](../ThetaJets.lean/11-vecAtPoint_eq_adelicSum.md#frag-67062f80) +1 more</sub>
+<sub>`frag:7ae5d0f1` · L197–210 · uses [`realImage`](../ThetaJets.lean/08-realImage.md#frag-45726507), [`selfDualAddChar`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12), [`half`](../FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-c3522812), [`finiteImage`](../../../General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0), [`adelicHeisenberg`](../WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`beta_vecAtPoint_eq_one`](../AdelicRepresentation.lean/24-beta_vecAtPoint_eq_one.md#frag-18164e5e), [`vecAtPoint_eq_adelicSum`](../ThetaJets.lean/11-vecAtPoint_eq_adelicSum.md#frag-67062f80) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

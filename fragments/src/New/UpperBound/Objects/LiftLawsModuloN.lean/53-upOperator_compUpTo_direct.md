@@ -38,11 +38,14 @@ content_hash: abb182582637
 
 **Depends on:**
 - [`LiftLaw`](23-LiftLaw.md#frag-5de22410)
+- [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851)
 - [`upOperator`](15-upOperator.md#frag-1ac6c8aa)
 - [`New.compUpTo`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/02-New.compUpTo.md#frag-53fc5ade) · `src/Lib/General/LinearAlgebra/TensorChains.lean`
 - [`directDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57)
 - [`compUpTo_direct_mem_ramified`](52-compUpTo_direct_mem_ramified.md#frag-716eb9d1)
+- [`upOperator_direct`](49-upOperator_direct.md#frag-53cc3bf3)
 
 **Used by:**
 - [`compUpTo_gluedLift_eq_smul`](55-compUpTo_gluedLift_eq_smul.md#frag-2e60f189)
@@ -72,7 +75,7 @@ lemma upOperator_compUpTo_direct (law : ∀ j : ℕ, LiftLaw (π j) (π (j + 1))
     rw [(law j).upOperator_direct (compUpTo_direct_mem_ramified π law hφ j), ih, map_smul,
       smul_smul, prod_range_succ_comm]
 ```
-<sub>`frag:47eaf534` · L943–956 · uses [`LiftLaw`](23-LiftLaw.md#frag-5de22410), [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851), [`upOperator`](15-upOperator.md#frag-1ac6c8aa), [`New.compUpTo`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/02-New.compUpTo.md#frag-53fc5ade), [`directDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57), [`compUpTo_direct_mem_ramified`](52-compUpTo_direct_mem_ramified.md#frag-716eb9d1)</sub>
+<sub>`frag:47eaf534` · L943–956 · uses [`LiftLaw`](23-LiftLaw.md#frag-5de22410), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851), [`upOperator`](15-upOperator.md#frag-1ac6c8aa), [`New.compUpTo`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/02-New.compUpTo.md#frag-53fc5ade), [`directDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57), [`compUpTo_direct_mem_ramified`](52-compUpTo_direct_mem_ramified.md#frag-716eb9d1) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

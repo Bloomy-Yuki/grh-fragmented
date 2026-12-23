@@ -37,6 +37,8 @@ content_hash: 70fdf81a57ad
 
 **Depends on:**
 - [`eichlerShift`](10-initialIsotropicIndex-and-3-more.md#frag-eeedb049)
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`unipotentOf_mem_besselU0`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/22-unipotentOf_mem_besselU0.md#frag-c373db73) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
 **Used by:**
@@ -59,7 +61,7 @@ lemma measurable_eichlerShift : Measurable (S.eichlerShift j) := by
   unfold eichlerShift
   exact Continuous.measurable (by fun_prop)
 ```
-<sub>`frag:3362d895` · L251–255 · uses [`eichlerShift`](10-initialIsotropicIndex-and-3-more.md#frag-eeedb049)</sub>
+<sub>`frag:3362d895` · L251–255 · uses [`eichlerShift`](10-initialIsotropicIndex-and-3-more.md#frag-eeedb049), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -83,7 +85,7 @@ lemma eichlerShift_mem (x : InfinitePlace E → Fin (min 𝔰.ϱ j) → 𝔰.κ 
     S.eichlerShift j x v ∈ besselU0 :=
   unipotentOf_mem_besselU0 _
 ```
-<sub>`frag:6bf730eb` · L258–261 · uses [`eichlerShift`](10-initialIsotropicIndex-and-3-more.md#frag-eeedb049), [`unipotentOf_mem_besselU0`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/22-unipotentOf_mem_besselU0.md#frag-c373db73)</sub>
+<sub>`frag:6bf730eb` · L258–261 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`eichlerShift`](10-initialIsotropicIndex-and-3-more.md#frag-eeedb049), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`unipotentOf_mem_besselU0`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/22-unipotentOf_mem_besselU0.md#frag-c373db73)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

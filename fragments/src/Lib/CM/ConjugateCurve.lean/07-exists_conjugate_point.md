@@ -36,6 +36,7 @@ content_hash: 14eb9d664c5f
 **Source:** [`src/Lib/CM/ConjugateCurve.lean` L203–219](../../../../../src/Lib/CM/ConjugateCurve.lean#L203-L219) · **File overview:** [ConjugateCurve.lean](README.md)
 
 **Depends on:**
+- [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`θ`, `translatedYThetaCube`, `Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
 - [`exists_conjugate_factor_of_mem`](05-exists_conjugate_factor_of_mem.md#frag-7d8b1102)
 - [`exists_conjugate_point_of_notMem`](06-exists_conjugate_point_of_notMem.md#frag-05bb8734)
@@ -72,7 +73,7 @@ lemma exists_conjugate_point (ha₁ : C'.a₁ = σ C.a₁) (z : ℂ) :
   · obtain ⟨u, μ, hμ, h_values⟩ := exists_conjugate_point_of_notMem σ ha₁ hz
     exact ⟨u, μ, hμ, fun hθ ↦ absurd (C'.theta_eq_zero_iff.1 hθ) hz, h_values⟩
 ```
-<sub>`frag:8f37f237` · L203–219 · uses [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedYThetaCube`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`exists_conjugate_factor_of_mem`](05-exists_conjugate_factor_of_mem.md#frag-7d8b1102), [`exists_conjugate_point_of_notMem`](06-exists_conjugate_point_of_notMem.md#frag-05bb8734), [`theta_eq_zero_iff`](../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-89dca075)</sub>
+<sub>`frag:8f37f237` · L203–219 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedYThetaCube`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`exists_conjugate_factor_of_mem`](05-exists_conjugate_factor_of_mem.md#frag-7d8b1102), [`exists_conjugate_point_of_notMem`](06-exists_conjugate_point_of_notMem.md#frag-05bb8734), [`theta_eq_zero_iff`](../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-89dca075)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

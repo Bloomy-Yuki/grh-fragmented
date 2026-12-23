@@ -40,6 +40,8 @@ content_hash: b51bbea13b76
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22)
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratCoordMatrixFin`](../Grading.lean/40-ratCoordMatrixFin.md#frag-48fe2e54) · `src/Lib/Weil/Periods/Grading.lean`
 - [`inclXFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-ae386f95) · `src/Lib/Weil/Periods/Grading.lean`
 - [`stringProj_eq_of_formFin_eq`](15-stringProj_eq_of_formFin_eq.md#frag-d152b3ec)
@@ -70,7 +72,7 @@ lemma exists_inclXFin_eq_of_mulVec_eq {g : Gf E ι}
     (hg : ∀ y : ι → 𝔸f E, Y.stringProj y = y → V.ratCoordMatrixFin g *ᵥ y = y) :
     ∃ a : Gf E X, Y.inclXFin a = g := by
 ```
-<sub>`frag:bdb574d2` · L435–440 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22), [`ratCoordMatrixFin`](../Grading.lean/40-ratCoordMatrixFin.md#frag-48fe2e54), [`inclXFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-ae386f95)</sub>
+<sub>`frag:bdb574d2` · L435–440 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ratCoordMatrixFin`](../Grading.lean/40-ratCoordMatrixFin.md#frag-48fe2e54), [`inclXFin`](../Grading.lean/44-besselFin-and-1-more.md#frag-ae386f95)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +126,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨a, Subtype.ext (mul_left_cancel (mul_right_cancel (b := V.xFin⁻¹) (Units.ext
     ((Y.ratCoordMatrixFin_inclXFin a).trans h_blocks.symm))))⟩
 ```
-<sub>`frag:4ec5446d` · L442–475 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ratCoordMatrixFin`](../Grading.lean/40-ratCoordMatrixFin.md#frag-48fe2e54), [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22), [`stringProj_eq_of_formFin_eq`](15-stringProj_eq_of_formFin_eq.md#frag-d152b3ec), [`formFin`](04-lattice-and-1-more.md#frag-8d986ee6), [`ratCoordMatrixFin_isometry`](11-ratCoordMatrixFin_isometry.md#frag-3da78b38), [`stringProj_apply_inr`](13-stringProj_apply_inl-and-9-more.md#frag-46f5dafc), [`stringProj_eq_self_iff`](13-stringProj_apply_inl-and-9-more.md#frag-0e38f7e3) +5 more</sub>
+<sub>`frag:4ec5446d` · L442–475 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ratCoordMatrixFin`](../Grading.lean/40-ratCoordMatrixFin.md#frag-48fe2e54), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`stringProj_eq_of_formFin_eq`](15-stringProj_eq_of_formFin_eq.md#frag-d152b3ec), [`formFin`](04-lattice-and-1-more.md#frag-8d986ee6), [`ratCoordMatrixFin_isometry`](11-ratCoordMatrixFin_isometry.md#frag-3da78b38) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

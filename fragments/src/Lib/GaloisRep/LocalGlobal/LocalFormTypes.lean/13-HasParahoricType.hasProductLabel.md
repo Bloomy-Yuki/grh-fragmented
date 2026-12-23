@@ -38,6 +38,7 @@ content_hash: 42f289875e64
 **Depends on:**
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`labelIdem`](../../../LocalGL/Green/TauFunctions.lean/09-labelIdem.md#frag-a6a5e337) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`HasParahoricType`](09-HasParahoricType.md#frag-46f2e918)
@@ -45,6 +46,7 @@ content_hash: 42f289875e64
 - [`charName`](../../../LocalGL/Green/TauFunctions.lean/15-charName.md#frag-94f85ae1) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`HasProductLabel`](10-HasProductLabel.md#frag-7e8606a0)
 - [`IsLabel`, `detChar`](../../../LocalGL/Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3) · `src/Lib/LocalGL/Green/TauFunctions.lean`
+- [`IsLabel.scaleRoots`](../../../LocalGL/Green/LabelCharacters.lean/21-IsLabel.scaleRoots.md#frag-ce36956b) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 - [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`reindexGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-4107d7fd) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`blockHom`](../../../General/Groups/BesselGroups.lean/09-blockHom.md#frag-8b60c436) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -66,9 +68,11 @@ content_hash: 42f289875e64
 - [`finMean_comp_surjective`](../../../General/Groups/CharacterTheory.lean/06-finMean_comp_surjective.md#frag-5b120083) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`surjective_reindexGL_comp_blockHom_zero`](11-surjective_reindexGL_comp_blockHom_zero.md#frag-57d336e3)
 - [`asAlgebraHom_eq_sum`](../../../General/Groups/CharacterTheory.lean/19-IsClassFunction.commute-and-1-more.md#frag-498893a3) · `src/Lib/General/Groups/CharacterTheory.lean`
+- [`Hall.rankPart`, `Hall.evalGL`](../../../LocalGL/Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-65071ffd) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 
 **Used by:**
 - [`hasProductLabel_of_tupleIdem_apply_ne_zero`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/14-hasProductLabel_of_tupleIdem_apply_ne_zero.md#frag-5a5a19d3) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-40e05e59) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`exists_isMainSummand_descentPair`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/16-exists_isMainSummand_descentPair.md#frag-e14de469) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 <!-- /frag:links -->
 
@@ -104,7 +108,7 @@ lemma HasParahoricType.hasProductLabel {f : Gf E n → M → ℂ} {hw : w.IsSpli
     HasProductLabel f hw T (Fintype.card ρ) a χ fun l : Fin s ↦
       Fintype.card {i // b i = l.succ} := by
 ```
-<sub>`frag:74230fe1` · L292–313 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`labelIdem`](../../../LocalGL/Green/TauFunctions.lean/09-labelIdem.md#frag-a6a5e337), [`HasParahoricType`](09-HasParahoricType.md#frag-46f2e918), [`faithfulChar`](../../../LocalGL/Green/TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-25054dd5), [`charName`](../../../LocalGL/Green/TauFunctions.lean/15-charName.md#frag-94f85ae1), [`HasProductLabel`](10-HasProductLabel.md#frag-7e8606a0)</sub>
+<sub>`frag:74230fe1` · L292–313 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`labelIdem`](../../../LocalGL/Green/TauFunctions.lean/09-labelIdem.md#frag-a6a5e337), [`HasParahoricType`](09-HasParahoricType.md#frag-46f2e918), [`faithfulChar`](../../../LocalGL/Green/TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-25054dd5), [`charName`](../../../LocalGL/Green/TauFunctions.lean/15-charName.md#frag-94f85ae1) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -210,7 +214,7 @@ end ParahoricTypeLabel
 
 end New
 ```
-<sub>`frag:f724eb0f` · L315–400 · uses [`IsLabel`](../../../LocalGL/Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3), [`labelIdem`](../../../LocalGL/Green/TauFunctions.lean/09-labelIdem.md#frag-a6a5e337), [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`reindexGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-4107d7fd), [`blockHom`](../../../General/Groups/BesselGroups.lean/09-blockHom.md#frag-8b60c436), [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`reduceGL`](../../../Adelic/Unitary/CongruenceLevels.lean/04-reduceGL.md#frag-c9a9dd7f) +19 more</sub>
+<sub>`frag:f724eb0f` · L315–400 · uses [`IsLabel`](../../../LocalGL/Green/TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3), [`labelIdem`](../../../LocalGL/Green/TauFunctions.lean/09-labelIdem.md#frag-a6a5e337), [`IsLabel.scaleRoots`](../../../LocalGL/Green/LabelCharacters.lean/21-IsLabel.scaleRoots.md#frag-ce36956b), [`parabolic`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-78670901), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reindexGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-4107d7fd), [`blockHom`](../../../General/Groups/BesselGroups.lean/09-blockHom.md#frag-8b60c436) +23 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

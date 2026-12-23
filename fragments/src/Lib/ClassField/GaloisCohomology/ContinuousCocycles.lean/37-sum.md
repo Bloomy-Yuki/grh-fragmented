@@ -37,6 +37,7 @@ content_hash: 9c929309ac89
 
 **Depends on:**
 - [`funModule`](36-funModule-and-1-more.md#frag-a18df1c0)
+- [`New.DiscreteModule`](28-New.DiscreteModule.md#frag-67c35618)
 
 **Used by:**
 - [`QZChar.exists_eq_cyclicClass_of_resH2_eq_zero`](../KummerCyclicClasses.lean/22-QZChar.exists_eq_cyclicClass_of_resH2_eq_zero.md#frag-24665466) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
@@ -70,7 +71,7 @@ def sum : (A.funModule U).Hom A :=
 
 end New.DiscreteModule
 ```
-<sub>`frag:2b420b8d` · L689–698 · uses [`funModule`](36-funModule-and-1-more.md#frag-a18df1c0)</sub>
+<sub>`frag:2b420b8d` · L689–698 · uses [`funModule`](36-funModule-and-1-more.md#frag-a18df1c0), [`New.DiscreteModule`](28-New.DiscreteModule.md#frag-67c35618)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

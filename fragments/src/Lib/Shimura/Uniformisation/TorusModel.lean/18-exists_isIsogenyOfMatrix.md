@@ -38,16 +38,18 @@ content_hash: 54853d9c506b
 
 **Depends on:**
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`ratConj`, `toFinGL`](../AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-d967a0a8) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`ThetaObject.TorusModel`](02-ThetaObject.TorusModel.md#frag-8b62c300)
+- [`ThetaObject`, `groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`_root_.New.ThetaTori.PeriodMap`](../../ThetaModuli/PELThetaTori.lean/13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsScalarFrame`](../AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-f4b3b7c6) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
-- [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`IsIsogenyOfMatrix`](17-IsIsogenyOfMatrix.md#frag-e9fa1e39)
 - [`realVecAction`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-99437a9c) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`smul_eq_re_smul_add_im_smul`](../AdelicFrames.lean/27-smul_eq_re_smul_add_im_smul.md#frag-1f49c547) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
-- [`_root_.New.ThetaTori.PeriodMap`](../../ThetaModuli/PELThetaTori.lean/13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`frameLattice`](../AdelicFrames.lean/18-frameLattice-and-1-more.md#frag-ad6da5cf) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`mem_classLattice`](../AdelicFrames.lean/21-ker_frameTorsionClass_one-and-6-more.md#frag-a7a46de9) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`realVecAction_mem_frameLattice`](../AdelicFrames.lean/22-realVecAction_mem_frameLattice.md#frag-0aea0b30) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
@@ -101,7 +103,7 @@ lemma exists_isIsogenyOfMatrix (z : GL D.Index E) (hz : ratConj z ℓ = ℓ')
     (hμ : IsScalarFrame k⁻¹ μ) :
     ∃ ψ : x.groupScheme ⟶ x'.groupScheme, IsIsogenyOfMatrix m m' z k μ ψ := by
 ```
-<sub>`frag:a1d87910` · L708–718 · uses [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`ratConj`](../AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-d967a0a8), [`ThetaObject.TorusModel`](02-ThetaObject.TorusModel.md#frag-8b62c300), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`toFinGL`](../AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`IsScalarFrame`](../AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-f4b3b7c6), [`groupScheme`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-0ea4cb80) +1 more</sub>
+<sub>`frag:a1d87910` · L708–718 · uses [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`ratConj`](../AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-d967a0a8), [`ThetaObject.TorusModel`](02-ThetaObject.TorusModel.md#frag-8b62c300), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`_root_.New.ThetaTori.PeriodMap`](../../ThetaModuli/PELThetaTori.lean/13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -207,7 +209,7 @@ TODO(agent): one line saying what this block is.
     simp [← assoc (m.uniformisation.expMap _), ← equivariant, F, hψ]
   exact ⟨ψ, h_isog, h_lin, h_cls, m.torsionPoint_comp m' hψ_π, hψ_π⟩
 ```
-<sub>`frag:ad53b8c4` · L720–805 · uses [`realVecAction`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-99437a9c), [`smul_eq_re_smul_add_im_smul`](../AdelicFrames.lean/27-smul_eq_re_smul_add_im_smul.md#frag-1f49c547), [`_root_.New.ThetaTori.PeriodMap`](../../ThetaModuli/PELThetaTori.lean/13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`frameLattice`](../AdelicFrames.lean/18-frameLattice-and-1-more.md#frag-ad6da5cf), [`mem_classLattice`](../AdelicFrames.lean/21-ker_frameTorsionClass_one-and-6-more.md#frag-a7a46de9), [`realVecAction_mem_frameLattice`](../AdelicFrames.lean/22-realVecAction_mem_frameLattice.md#frag-0aea0b30), [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) +25 more</sub>
+<sub>`frag:ad53b8c4` · L720–805 · uses [`_root_.New.ThetaTori.PeriodMap`](../../ThetaModuli/PELThetaTori.lean/13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`realVecAction`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-99437a9c), [`smul_eq_re_smul_add_im_smul`](../AdelicFrames.lean/27-smul_eq_re_smul_add_im_smul.md#frag-1f49c547), [`frameLattice`](../AdelicFrames.lean/18-frameLattice-and-1-more.md#frag-ad6da5cf), [`mem_classLattice`](../AdelicFrames.lean/21-ker_frameTorsionClass_one-and-6-more.md#frag-a7a46de9) +29 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

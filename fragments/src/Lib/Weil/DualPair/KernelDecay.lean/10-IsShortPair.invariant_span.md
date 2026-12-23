@@ -38,14 +38,18 @@ content_hash: fc35cb5f2269
 **Depends on:**
 - [`𝒮`, `ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsShortPair`](03-IsShortPair.md#frag-80cbfd41)
+- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.rankOneMaps`](02-Space.rankOneMaps.md#frag-1c0b442b)
 - [`kronecker_mulVec_eq_matrixToVec`](../WeilAction.lean/05-kronecker_mulVec_eq_matrixToVec.md#frag-51f9e559) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`Space.vecAtPoint_hom`](../WeilAction.lean/09-Space.vecAtPoint_hom.md#frag-0e12b056) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`vecToMatrix`](../Defs.lean/02-homSigns-and-2-more.md#frag-1761b970) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_norm_schrodingerOp_le_of_isShortPair`](11-exists_norm_schrodingerOp_le_of_isShortPair.md#frag-11f36ef3)
 <!-- /frag:links -->
 
 <a id="frag-569584c8"></a>
@@ -70,7 +74,7 @@ lemma IsShortPair.invariant_span {ℓ : 𝒮 (S.hom T) →L[ℂ] ℂ} {Ψ : (n' 
 
 end ShortPair
 ```
-<sub>`frag:569584c8` · L247–258 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsShortPair`](03-IsShortPair.md#frag-80cbfd41), [`Space.rankOneMaps`](02-Space.rankOneMaps.md#frag-1c0b442b), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`kronecker_mulVec_eq_matrixToVec`](../WeilAction.lean/05-kronecker_mulVec_eq_matrixToVec.md#frag-51f9e559), [`Space.vecAtPoint_hom`](../WeilAction.lean/09-Space.vecAtPoint_hom.md#frag-0e12b056) +1 more</sub>
+<sub>`frag:569584c8` · L247–258 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsShortPair`](03-IsShortPair.md#frag-80cbfd41), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.rankOneMaps`](02-Space.rankOneMaps.md#frag-1c0b442b), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

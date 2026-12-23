@@ -47,6 +47,7 @@ content_hash: 0184fe2d7078
 - [`gluingTuple`](09-gluingTuple.md#frag-9d4b03a5)
 - [`card_gluingClasses_le`](13-card_gluingClasses_le.md#frag-7c36fde9)
 - [`of_sum`](../../Seesaw/AdmissibleCombinations.lean/24-of_sum.md#frag-c2361bea) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
+- [`bind`](../../Seesaw/AdmissibleCombinations.lean/26-bind.md#frag-f6a8ac64) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`add_mem_admissibleTranslations_mul_N`](17-add_mem_admissibleTranslations_mul_N.md#frag-d7fbbe34)
 - [`gluingTuple_mem_supportedTranslations`](12-gluingTuple_mem_supportedTranslations.md#frag-c293feee)
 
@@ -115,7 +116,7 @@ TODO(agent): one line saying what this block is.
     (add_mem_admissibleTranslations_mul_N ht (gluingTuple_mem_supportedTranslations y)))
     (by simp) (by simp)
 ```
-<sub>`frag:0cef5b2e` · L299–312 · uses [`GluingClasses`](08-GluingClasses.md#frag-6c58808c), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`card_gluingClasses_le`](13-card_gluingClasses_le.md#frag-7c36fde9), [`New.Seesaw.IsAdmissibleCombination`](../../Seesaw/AdmissibleCombinations.lean/23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f), [`ungluedVacuum`](14-ungluedVacuum.md#frag-8108b333), [`gluingTuple`](09-gluingTuple.md#frag-9d4b03a5), [`of_sum`](../../Seesaw/AdmissibleCombinations.lean/24-of_sum.md#frag-c2361bea) +2 more</sub>
+<sub>`frag:0cef5b2e` · L299–312 · uses [`GluingClasses`](08-GluingClasses.md#frag-6c58808c), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`card_gluingClasses_le`](13-card_gluingClasses_le.md#frag-7c36fde9), [`New.Seesaw.IsAdmissibleCombination`](../../Seesaw/AdmissibleCombinations.lean/23-New.Seesaw.IsAdmissibleCombination.md#frag-b6874e9f), [`ungluedVacuum`](14-ungluedVacuum.md#frag-8108b333), [`gluingTuple`](09-gluingTuple.md#frag-9d4b03a5), [`of_sum`](../../Seesaw/AdmissibleCombinations.lean/24-of_sum.md#frag-c2361bea) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

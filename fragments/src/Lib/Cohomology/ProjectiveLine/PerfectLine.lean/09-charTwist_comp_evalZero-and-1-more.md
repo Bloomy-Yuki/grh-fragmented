@@ -38,7 +38,9 @@ content_hash: 3ca3511cdf8f
 **Source:** [`src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean` L159–171](../../../../../../src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean#L159-L171) · **File overview:** [PerfectLine.lean](README.md)
 
 **Depends on:**
+- [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`evalZero`, `discToTorus`](03-monoidAlg-and-4-more.md#frag-ebdc1ecd)
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -57,7 +59,7 @@ lemma charTwist_comp_evalZero : charTwist χ g ≫ evalZero b = evalZero b := by
   ext
   simp_all [charTwist]
 ```
-<sub>`frag:a1702ffc` · L159–162 · uses [`evalZero`](03-monoidAlg-and-4-more.md#frag-ebdc1ecd)</sub>
+<sub>`frag:a1702ffc` · L159–162 · uses [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`evalZero`](03-monoidAlg-and-4-more.md#frag-ebdc1ecd), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -84,7 +86,7 @@ lemma charTwist_comp_discToTorus :
   ext
   simp [charTwist]
 ```
-<sub>`frag:3b5a65c7` · L165–171 · uses [`discToTorus`](03-monoidAlg-and-4-more.md#frag-20c61ac6)</sub>
+<sub>`frag:3b5a65c7` · L165–171 · uses [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`discToTorus`](03-monoidAlg-and-4-more.md#frag-20c61ac6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

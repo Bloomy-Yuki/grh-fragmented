@@ -36,6 +36,7 @@ content_hash: 56e441b9184b
 **Source:** [`src/Lib/General/Geometry/LineBundles.lean` L224–235](../../../../../../src/Lib/General/Geometry/LineBundles.lean#L224-L235) · **File overview:** [LineBundles.lean](README.md)
 
 **Depends on:**
+- [`LineBundle`](06-LineBundle.md#frag-b1f0541f)
 - [`PointFn`, `LandsIn`](02-specMap-and-2-more.md#frag-53689701)
 - [`H0`](08-H0.md#frag-1141e97e)
 - [`IsSection`](07-PointFn.pull-and-8-more.md#frag-1788bbf2)
@@ -65,7 +66,7 @@ end New
 
 end LineBundles
 ```
-<sub>`frag:8b5f1547` · L224–235 · uses [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`H0`](08-H0.md#frag-1141e97e), [`IsSection`](07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca)</sub>
+<sub>`frag:8b5f1547` · L224–235 · uses [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`H0`](08-H0.md#frag-1141e97e), [`IsSection`](07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

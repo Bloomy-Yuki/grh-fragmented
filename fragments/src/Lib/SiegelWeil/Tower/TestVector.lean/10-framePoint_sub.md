@@ -37,6 +37,9 @@ content_hash: a09788a0df78
 
 **Depends on:**
 - [`IsAdapted`](../../../Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`framePoint`](05-framePoint.md#frag-079e6685)
 
 **Used by:**
@@ -60,7 +63,7 @@ lemma framePoint_sub (h : D.IsAdapted 1 b) (a a' c c' : InfinitePlace E × r →
   simp only [framePoint, mulVec_sub]
   abel
 ```
-<sub>`frag:0df6d357` · L162–168 · uses [`IsAdapted`](../../../Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`framePoint`](05-framePoint.md#frag-079e6685)</sub>
+<sub>`frag:0df6d357` · L162–168 · uses [`IsAdapted`](../../../Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`framePoint`](05-framePoint.md#frag-079e6685)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

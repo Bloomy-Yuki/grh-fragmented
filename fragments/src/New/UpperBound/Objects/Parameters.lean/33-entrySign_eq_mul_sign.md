@@ -107,7 +107,7 @@ TODO(agent): one line saying what this block is.
   rw [CentreSystem.sign, h_set, card_map, entrySign_eq_neg_one_pow, ← pow_add]
   exact neg_one_pow_congr (by grind)
 ```
-<sub>`frag:d0a5b88b` · L665–679 · uses [`gridCentres`](30-gridCentres-and-1-more.md#frag-e15cb84e), [`gridBlocks`](30-gridCentres-and-1-more.md#frag-db103718), [`CountsFor`](../InsertBlock.lean/03-block-and-6-more.md#frag-a5ca7bcc), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`sign`](../InsertBlock.lean/03-block-and-6-more.md#frag-fc7c0408), [`entrySign_eq_neg_one_pow`](../LabelsAndIndexTypes.lean/21-entrySign_eq_neg_one_pow.md#frag-40dad382)</sub>
+<sub>`frag:d0a5b88b` · L665–679 · uses [`gridCentres`](30-gridCentres-and-1-more.md#frag-e15cb84e), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`gridBlocks`](30-gridCentres-and-1-more.md#frag-db103718), [`CountsFor`](../InsertBlock.lean/03-block-and-6-more.md#frag-a5ca7bcc), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`sign`](../InsertBlock.lean/03-block-and-6-more.md#frag-fc7c0408) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

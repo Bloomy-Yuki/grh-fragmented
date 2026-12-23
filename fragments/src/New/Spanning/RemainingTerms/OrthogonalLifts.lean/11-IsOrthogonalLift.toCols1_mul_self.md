@@ -38,8 +38,12 @@ content_hash: e2dffad2c6fb
 
 **Depends on:**
 - [`IsOrthogonalLift`](03-IsOrthogonalLift.md#frag-096cec27)
-- [`ratGram`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape.MiddleIndex`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IndexNotBelow`](02-IndexNotBelow-and-2-more.md#frag-7503c273)
+- [`ratGram`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`IsOrthogonalLift.toCols₁_eq_fromRows`](08-IsOrthogonalLift.toCols1_eq_fromRows.md#frag-743aa79c)
 
 **Used by:**
@@ -66,7 +70,7 @@ lemma IsOrthogonalLift.toCols₁_mul_self (hu : IsOrthogonalLift j γ v u) :
   ext a b
   simp [Matrix.mul_apply, Matrix.one_apply, splitGram, h_row]
 ```
-<sub>`frag:57ca9a0e` · L240–248 · uses [`IsOrthogonalLift`](03-IsOrthogonalLift.md#frag-096cec27), [`ratGram`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7), [`IndexNotBelow`](02-IndexNotBelow-and-2-more.md#frag-7503c273), [`IsOrthogonalLift.toCols₁_eq_fromRows`](08-IsOrthogonalLift.toCols1_eq_fromRows.md#frag-743aa79c)</sub>
+<sub>`frag:57ca9a0e` · L240–248 · uses [`IsOrthogonalLift`](03-IsOrthogonalLift.md#frag-096cec27), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`IndexNotBelow`](02-IndexNotBelow-and-2-more.md#frag-7503c273), [`ratGram`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-0774a7d7) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

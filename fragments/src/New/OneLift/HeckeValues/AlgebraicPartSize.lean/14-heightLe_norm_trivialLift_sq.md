@@ -47,14 +47,15 @@ content_hash: 24afe72feade
 - [`TameChar.one`](../../../Reduction/Data/LevelAndTwists.lean/19-instance-Coe-D.Twist-D.TameChar-and-2-more.md#frag-ba4e0e8a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`RankOneIndex`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-8dab1ef6) · `src/New/Determinant/Twist/FitTwists.lean`
 - [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`HasEmptyRow`, `denomBound`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-5a2bf998) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`exists_hasEmptyRow`](11-exists_hasEmptyRow.md#frag-289a4751)
 - [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.Data.CriticalPair.exists_log_norm_map_norm_sq_trivialLift_eq_add_sum_jetSize`](10-New.Data.CriticalPair.exists_log_norm_map_norm_sq_trivialLif.md#frag-185ce67b)
 - [`CriticalPair.IsMainPair.negWeight_sub_z_mem_Icc`](13-CriticalPair.IsMainPair.negWeight_sub_z_mem_Icc.md#frag-121d5a4f)
 - [`jetSize_le_add`](../../../UpperBound/Size/Estimates.lean/13-jetSize_le_add.md#frag-500f7a20) · `src/New/UpperBound/Size/Estimates.lean`
 - [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`toAutChar_one_and_toTwist_one_and_Q_one`](../../../Determinant/Twist/FitTwists.lean/02-Twist.toAutChar_one-and-3-more.md#frag-c31547c7) · `src/New/Determinant/Twist/FitTwists.lean`
-- [`denomBound`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-512c9098) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`New.Data.CriticalPair.chosenGroupOrder_mul_denomBound_sq_le`](04-New.Data.CriticalPair.chosenGroupOrder_mul_denomBound_sq_le.md#frag-5a7133ce)
 - [`le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-e8535dcd) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`exists_algEquiv_norm_eq`](../../../Derivatives/Vacuum/IntegralVacuum.lean/20-exists_algEquiv_norm_eq.md#frag-a53705de) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
@@ -159,7 +160,7 @@ end New.Data
 
 end
 ```
-<sub>`frag:7e71753b` · L497–550 · uses [`RankOneIndex`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-8dab1ef6), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`exists_hasEmptyRow`](11-exists_hasEmptyRow.md#frag-289a4751), [`trivialLift`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-5fb6ca57), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`denominatorBudget`](../../../Determinant/Twist/FitTwists.lean/06-denominatorBudget.md#frag-ff45326d), [`jetSize`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-1545fcc8), [`New.Data.CriticalPair.exists_log_norm_map_norm_sq_trivialLift_eq_add_sum_jetSize`](10-New.Data.CriticalPair.exists_log_norm_map_norm_sq_trivialLif.md#frag-185ce67b) +13 more</sub>
+<sub>`frag:7e71753b` · L497–550 · uses [`RankOneIndex`](../../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-8dab1ef6), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`HasEmptyRow`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-5a2bf998), [`exists_hasEmptyRow`](11-exists_hasEmptyRow.md#frag-289a4751), [`trivialLift`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-5fb6ca57), [`integralAlgebraicPart`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-3e7273a6), [`K`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-ae0a4037), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

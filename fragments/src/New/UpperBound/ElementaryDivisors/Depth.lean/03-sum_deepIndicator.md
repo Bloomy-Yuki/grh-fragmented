@@ -37,6 +37,7 @@ content_hash: 9cd0a9149f3c
 
 **Depends on:**
 - [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
 - [`prod_deepOrder_le`](07-prod_deepOrder_le.md#frag-0f354ead)
@@ -58,7 +59,7 @@ is even and `r ≤ b`, or `s` is odd and `b < r`, and `0` otherwise. -/
 theorem sum_deepIndicator [NeZero N]
     (r : ℕ) (b : Fin k) : ∑ s : ZMod N, T.deepIndicator r (b, s) = N / 2 := by
 ```
-<sub>`frag:07a58253` · L63–67 · uses [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3)</sub>
+<sub>`frag:07a58253` · L63–67 · uses [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +89,7 @@ TODO(agent): one line saying what this block is.
   simp only [sum_add_distrib, h_shift] at h_twice
   lia
 ```
-<sub>`frag:619a1e30` · L69–78 · uses [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3)</sub>
+<sub>`frag:619a1e30` · L69–78 · uses [`deepIndicator`](../TwistingData.lean/05-P-and-9-more.md#frag-abaa5dc3), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

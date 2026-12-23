@@ -44,12 +44,13 @@ content_hash: 491ef39a3192
 - [`HodgeTatePair.galTwist`](../GaloisWeight.lean/05-twistGenericCoeff-and-2-more.md#frag-0051fcdd) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
 - [`hodgeTateMap_galois_twist`](../GaloisWeight.lean/07-hodgeTateMap_galois_twist.md#frag-e64c1fe3) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
 - [`instance : Category HodgeTatePair`](03-instance-Category-HodgeTatePair.md#frag-1548a8b0)
-- [`testMap`, `moduleMap`, `toTest`, `toHodgeTest`, `PairRing.base` …](04-testMap-and-6-more.md#frag-202011d5)
+- [`testMap`, `moduleMap`, `toTest`, `toHodgeTest`, `PairRing` …](04-testMap-and-6-more.md#frag-202011d5)
 - [`proj_map_fst`](05-proj_map_fst.md#frag-63aa00fa)
 - [`map_base_add_mulMu_mul`](06-map_base_add_mulMu_mul.md#frag-95f6c668)
 - [`map_fst_add_mulMu_add`](07-map_fst_add_mulMu_add.md#frag-21a12efc)
 - [`pairAlg`](08-pairAlg.md#frag-a1174d6e)
 - [`formCoeff`, `scalarCoeff`](09-toSqZero-and-4-more.md#frag-5c97757e)
+- [`contractionPow`](11-contractionPow.md#frag-979713fa)
 - [`act_comp_contractionPow`](13-act_comp_contractionPow.md#frag-f1da59bd)
 - [`scaleModule_comp_contractionPow`](14-scaleModule_comp_contractionPow.md#frag-b9e579d8)
 - [`HodgeTatePair.cross`](22-HodgeTatePair.cross.md#frag-586db465)
@@ -60,7 +61,6 @@ content_hash: 491ef39a3192
 - [`HodgeTatePair.existsUnique_hom`](33-HodgeTatePair.existsUnique_hom.md#frag-241f2cb7)
 - [`HodgeTatePair.isSquareZero_toGeneric`](34-HodgeTatePair.isSquareZero_toGeneric.md#frag-0e2a71bc)
 - [`IsChartCovered.pairRestrictBijective`](37-IsChartCovered.pairRestrictBijective.md#frag-5ec6442a)
-- [`contractionPow`](11-contractionPow.md#frag-979713fa)
 <!-- /frag:links -->
 
 <a id="frag-6f042b04"></a>

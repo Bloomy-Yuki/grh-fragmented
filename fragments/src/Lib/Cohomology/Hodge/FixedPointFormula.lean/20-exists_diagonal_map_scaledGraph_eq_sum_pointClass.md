@@ -38,9 +38,9 @@ content_hash: d971d7bde256
 
 **Depends on:**
 - [`HasAtlas`](../../../General/Geometry/EtaleCharts.lean/22-HasAtlas.md#frag-4cd52700) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`CommAlg`, `restrictAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`freeAb`, `H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`CommAlg`, `restrictAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsSeparatedFunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-2d0b07d1) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`IsChartCovered`](../../../General/Geometry/EtaleCharts.lean/21-IsChartCovered.md#frag-2cd4a9e0) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`IsCoincidenceSet`](02-ConstIfCoincident-and-1-more.md#frag-5b3313ac)
@@ -79,7 +79,7 @@ lemma exists_diagonal_map_scaledGraph_eq_sum_pointClass (hX : HasAtlas d X) :
   obtain ⟨δ, hδ⟩ := exists_diagonal_local_terms hX
   exact ⟨δ, fun u c s t n hs hJ ↦ (hδ u c s t n hs hJ).2⟩
 ```
-<sub>`frag:d7e46406` · L812–825 · uses [`HasAtlas`](../../../General/Geometry/EtaleCharts.lean/22-HasAtlas.md#frag-4cd52700), [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsSeparatedFunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-2d0b07d1), [`IsChartCovered`](../../../General/Geometry/EtaleCharts.lean/21-IsChartCovered.md#frag-2cd4a9e0), [`restrictAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc), [`IsCoincidenceSet`](02-ConstIfCoincident-and-1-more.md#frag-5b3313ac) +7 more</sub>
+<sub>`frag:d7e46406` · L812–825 · uses [`HasAtlas`](../../../General/Geometry/EtaleCharts.lean/22-HasAtlas.md#frag-4cd52700), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`HodgeH`](../Site.lean/19-HodgeH-and-1-more.md#frag-666c807b), [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`IsSeparatedFunctor`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-2d0b07d1), [`IsChartCovered`](../../../General/Geometry/EtaleCharts.lean/21-IsChartCovered.md#frag-2cd4a9e0), [`restrictAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-37daa7bc), [`IsCoincidenceSet`](02-ConstIfCoincident-and-1-more.md#frag-5b3313ac) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

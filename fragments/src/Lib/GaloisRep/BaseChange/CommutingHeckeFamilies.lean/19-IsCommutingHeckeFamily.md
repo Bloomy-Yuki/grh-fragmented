@@ -36,7 +36,9 @@ content_hash: 920e2fa34a52
 **Source:** [`src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean` L364–382](../../../../../../src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean#L364-L382) · **File overview:** [CommutingHeckeFamilies.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Gf.trivialOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`heckeSplit`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`heckeFamily`](18-IsHeckeProduct-and-1-more.md#frag-875cf702)
@@ -77,7 +79,7 @@ structure IsCommutingHeckeFamily : Prop where
     Commute ((heckeFamily π a L₀ F hu i).restrict (heckeFamily_mem i))
       ((heckeFamily π a L₀ F hu j).restrict (heckeFamily_mem j))
 ```
-<sub>`frag:e1c1b1a2` · L364–382 · uses [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`Gf.trivialOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`heckeSplit`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008), [`heckeFamily`](18-IsHeckeProduct-and-1-more.md#frag-875cf702)</sub>
+<sub>`frag:e1c1b1a2` · L364–382 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Gf.trivialOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-dbca8a57), [`heckeSplit`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008), [`heckeFamily`](18-IsHeckeProduct-and-1-more.md#frag-875cf702)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

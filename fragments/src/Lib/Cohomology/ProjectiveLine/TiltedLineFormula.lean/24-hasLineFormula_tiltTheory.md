@@ -41,6 +41,7 @@ content_hash: 609efda8236b
 - [`moduleCoeff`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`tensorCoeff`](../../../PadicComparison/Descent/AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-69f64407) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`tiltTheory`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/23-tiltTheory.md#frag-b101fe2c) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`HasLineFormula`](../ChernClass.lean/60-HasLineFormula.md#frag-73841b01) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`exists_isTodaCancellation_etaClass`](23-exists_isTodaCancellation_etaClass.md#frag-dae84570)
 - [`Theory`](../../TorsionTheories.lean/22-Theory.md#frag-faff0a9f) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`genericTestOver`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/17-genericTestOver-and-1-more.md#frag-825a29b7) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
@@ -80,7 +81,7 @@ lemma hasLineFormula_tiltTheory (M : ModuleCat OFlat) [Algebra A ℂ_[ℓ]]
     (h_acyclic_perfect : IsAcyclicOnPerfect (moduleCoeff (tensorCoeff M))) :
     (tiltTheory A M h_acyclic_perfect).HasLineFormula := by
 ```
-<sub>`frag:9a3c7f40` · L1077–1087 · uses [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`IsAcyclicOnPerfect`](../../../PadicComparison/Descent/AlmostDescent.lean/29-IsAcyclicOnPerfect.md#frag-a0b6a122), [`moduleCoeff`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`tensorCoeff`](../../../PadicComparison/Descent/AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-69f64407), [`tiltTheory`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/23-tiltTheory.md#frag-b101fe2c)</sub>
+<sub>`frag:9a3c7f40` · L1077–1087 · uses [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`IsAcyclicOnPerfect`](../../../PadicComparison/Descent/AlmostDescent.lean/29-IsAcyclicOnPerfect.md#frag-a0b6a122), [`moduleCoeff`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`tensorCoeff`](../../../PadicComparison/Descent/AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-69f64407), [`tiltTheory`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/23-tiltTheory.md#frag-b101fe2c), [`HasLineFormula`](../ChernClass.lean/60-HasLineFormula.md#frag-73841b01)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 78757fabd7c5
 
 **Depends on:**
 - [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`columnLattice`](06-columnLattice.md#frag-695ad440)
 
@@ -58,7 +59,7 @@ instance {S : Filling E 𝔰} {c : S.Classes} : Countable (S.columnLattice ι c)
   have : Countable (Matrix 𝔰.κ ι E) := inferInstanceAs (Countable (𝔰.κ → ι → E))
   exact ((Set.to_countable _).image _).to_subtype
 ```
-<sub>`frag:ddcd13f1` · L105–109 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`columnLattice`](06-columnLattice.md#frag-695ad440)</sub>
+<sub>`frag:ddcd13f1` · L105–109 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`columnLattice`](06-columnLattice.md#frag-695ad440)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -106,7 +106,7 @@ abbrev CoeffCompBijective {Ψ' : C' ⥤ D} (β : φ ⋙ Ψ ⟶ Ψ') (α : N' ⟶
     Prop :=
   (ofModuleHom (S := S) φ (Φ := Ψ ⋙ F) (whiskerRight β F)).IsBijective α
 ```
-<sub>`frag:6c17b2e1` · L240–247 · uses [`Comparison.ofModuleHom`](../../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-4c7e4093)</sub>
+<sub>`frag:6c17b2e1` · L240–247 · uses [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`Comparison.ofModuleHom`](../../../PadicComparison/Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-4c7e4093), [`Comparison.IsBijective`](../../../Cohomology/Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

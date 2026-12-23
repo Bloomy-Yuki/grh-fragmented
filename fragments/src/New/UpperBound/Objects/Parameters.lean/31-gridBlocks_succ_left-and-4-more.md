@@ -42,6 +42,9 @@ content_hash: 70a27d4a9282
 
 **Depends on:**
 - [`gridBlocks`, `gridCentres`](30-gridCentres-and-1-more.md#frag-db103718)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`targetParameter`](../../../Reduction/Data/LevelAndTwists.lean/10-targetParameter.md#frag-81a1782a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`targetParameter_strictAnti`](26-targetParameter_strictAnti-and-3-more.md#frag-b63a552b)
 
@@ -143,7 +146,7 @@ lemma card_stem_gridCentres (z : Bool) : #(D.gridCentres τ z).stem = D.r + z.to
     fun a b hab ↦ (D.targetParameter_strictAnti τ).injective (by simpa using hab)
   rw [gridCentres, card_image_of_injective _ h_inj, card_range]
 ```
-<sub>`frag:6eab991f` · L588–591 · uses [`gridCentres`](30-gridCentres-and-1-more.md#frag-e15cb84e), [`targetParameter`](../../../Reduction/Data/LevelAndTwists.lean/10-targetParameter.md#frag-81a1782a), [`targetParameter_strictAnti`](26-targetParameter_strictAnti-and-3-more.md#frag-b63a552b)</sub>
+<sub>`frag:6eab991f` · L588–591 · uses [`gridCentres`](30-gridCentres-and-1-more.md#frag-e15cb84e), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`targetParameter`](../../../Reduction/Data/LevelAndTwists.lean/10-targetParameter.md#frag-81a1782a), [`targetParameter_strictAnti`](26-targetParameter_strictAnti-and-3-more.md#frag-b63a552b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -170,7 +173,7 @@ lemma gridBlocks_subset (z : Bool) (hi : i ≤ D.m) (hj : o + j ≤ D.m) :
 
 end Nodes
 ```
-<sub>`frag:884d4415` · L594–600 · uses [`gridBlocks`](30-gridCentres-and-1-more.md#frag-db103718), [`gridCentres`](30-gridCentres-and-1-more.md#frag-e15cb84e)</sub>
+<sub>`frag:884d4415` · L594–600 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridBlocks`](30-gridCentres-and-1-more.md#frag-db103718), [`gridCentres`](30-gridCentres-and-1-more.md#frag-e15cb84e), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

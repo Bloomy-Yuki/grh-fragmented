@@ -37,9 +37,9 @@ content_hash: 61eeb32e991a
 
 **Depends on:**
 - [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
-- [`decompGroup`, `Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`decompGroup`, `Ω`, `ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`_root_.New.GalRep`, `decompRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`jump`](../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
-- [`decompRep`, `_root_.New.GalRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`hodgeTateMaps`](../Crystalline/Basic.lean/11-hodgeTateMaps.md#frag-2b075868) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`nearOne`, `χ`](../Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`jump_twist_of_period`](../Crystalline/HodgeTateJumps.lean/17-jump_twist_of_period.md#frag-8bdee6c2) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
@@ -67,7 +67,7 @@ lemma jump_twist [OverGp (decompGroup Gal(Ω/E) A) ℓ] {γ : PadicAlgCl ℓ →
     (hμ : jump (decompRep ((GeneralLinearGroup.scalar (Fin 1)).comp μ) A) γ u = 1) (w : ℤ) :
     jump (decompRep r' A) γ (w + u) = jump (decompRep r A) γ w := by
 ```
-<sub>`frag:96afad5b` · L415–423 · uses [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`jump`](../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`decompRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318)</sub>
+<sub>`frag:96afad5b` · L415–423 · uses [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`_root_.New.GalRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`jump`](../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`decompRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +101,7 @@ TODO(agent): one line saying what this block is.
     rwa [h_scalar, map_smulₛₗ] at ht
   exact jump_twist_of_period _ hx h_period (by simp [h_twist])
 ```
-<sub>`frag:e7163aa1` · L425–438 · uses [`_root_.New.GalRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`hodgeTateMaps`](../Crystalline/Basic.lean/11-hodgeTateMaps.md#frag-2b075868), [`decompRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`nearOne`](../Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`χ`](../Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`jump_twist_of_period`](../Crystalline/HodgeTateJumps.lean/17-jump_twist_of_period.md#frag-8bdee6c2)</sub>
+<sub>`frag:e7163aa1` · L425–438 · uses [`_root_.New.GalRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`hodgeTateMaps`](../Crystalline/Basic.lean/11-hodgeTateMaps.md#frag-2b075868), [`decompRep`](../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`nearOne`](../Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`χ`](../Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

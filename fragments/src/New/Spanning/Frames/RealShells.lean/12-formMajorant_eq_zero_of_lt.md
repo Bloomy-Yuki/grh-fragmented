@@ -38,13 +38,16 @@ content_hash: c2b20fa0d9c4
 
 **Depends on:**
 - [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4)
-- [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`isCut_complexData`, `mem_ofSize_gauge`, `volumeExponent_eq`](09-isCut_complexData-and-7-more.md#frag-2a8eae77)
 - [`exists_gauge_isHead`](10-exists_gauge_isHead.md#frag-145b8a6d)
 - [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`head_products_mem_ofSize`](../TwoGauges.lean/07-head_products_mem_ofSize.md#frag-a2d1b366) · `src/New/Spanning/Frames/TwoGauges.lean`
 - [`Gauge.formMajorant_sq_le`](../Gains.lean/11-Gauge.formMajorant_sq_le.md#frag-24d2d8df) · `src/New/Spanning/Frames/Gains.lean`
+- [`Gauge.weightedSquareProduct`](../Densities.lean/03-Gauge.weightedSquareProduct.md#frag-023135c5) · `src/New/Spanning/Frames/Densities.lean`
 
 **Used by:**
 - [`floorForm_eq_zero_of_lt`](13-floorForm_eq_zero_of_lt.md#frag-88612d8a)
@@ -70,7 +73,7 @@ lemma formMajorant_eq_zero_of_lt (hF : IsCutBessel F rep ρ s b F₀ f) (hj : j 
       ρ ^ (9 * 𝔰.n) < ‖(∏ a ∈ range l, q a).val‖) (x : 𝔰.G₁) :
     hF.complexData.formMajorant j p q F x = 0 := by
 ```
-<sub>`frag:a9b93b78` · L280–289 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22)</sub>
+<sub>`frag:a9b93b78` · L280–289 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +113,7 @@ TODO(agent): one line saying what this block is.
       fun _ y h_active ↦ (no_active y h_active).elim
   simpa [hF.volumeExponent_eq, hF.mul_cube_lt_s.ne_zero] using h_sq
 ```
-<sub>`frag:dcf8555e` · L291–310 · uses [`isCut_complexData`](09-isCut_complexData-and-7-more.md#frag-2a8eae77), [`exists_gauge_isHead`](10-exists_gauge_isHead.md#frag-145b8a6d), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`mem_ofSize_gauge`](09-isCut_complexData-and-7-more.md#frag-127b3285), [`head_products_mem_ofSize`](../TwoGauges.lean/07-head_products_mem_ofSize.md#frag-a2d1b366), [`Gauge.formMajorant_sq_le`](../Gains.lean/11-Gauge.formMajorant_sq_le.md#frag-24d2d8df) +1 more</sub>
+<sub>`frag:dcf8555e` · L291–310 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`isCut_complexData`](09-isCut_complexData-and-7-more.md#frag-2a8eae77), [`exists_gauge_isHead`](10-exists_gauge_isHead.md#frag-145b8a6d), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`mem_ofSize_gauge`](09-isCut_complexData-and-7-more.md#frag-127b3285), [`head_products_mem_ofSize`](../TwoGauges.lean/07-head_products_mem_ofSize.md#frag-a2d1b366) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,9 @@ content_hash: f1bb981b3539
 
 **Depends on:**
 - [`IsAdapted`](../../../Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`posProj`](../../../Weil/Fock/Basic.lean/03-realVac-and-2-more.md#frag-c4bbd79c) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realSigns`](../../../Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`framePoint`](05-framePoint.md#frag-079e6685)
@@ -71,7 +74,7 @@ lemma posProj_mulVec_framePoint (h : D.IsAdapted 1 b) (a : InfinitePlace E × r 
     posProj (realSigns E s) *ᵥ framePoint h a z c =
       framePoint h (midpoint ℂ a c) (posProj (realSigns E s') *ᵥ z) (midpoint ℂ a c) := by
 ```
-<sub>`frag:9e4a2ce4` · L122–128 · uses [`IsAdapted`](../../../Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`posProj`](../../../Weil/Fock/Basic.lean/03-realVac-and-2-more.md#frag-c4bbd79c), [`realSigns`](../../../Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`framePoint`](05-framePoint.md#frag-079e6685)</sub>
+<sub>`frag:9e4a2ce4` · L122–128 · uses [`IsAdapted`](../../../Weil/MixedModel/IsotropicSplitting.lean/52-IsAdapted.md#frag-e6d632d5), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`posProj`](../../../Weil/Fock/Basic.lean/03-realVac-and-2-more.md#frag-c4bbd79c), [`realSigns`](../../../Weil/Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`framePoint`](05-framePoint.md#frag-079e6685)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +112,7 @@ TODO(agent): one line saying what this block is.
     _ = framePoint h (midpoint ℂ a c) (posProj (realSigns E s') *ᵥ z) (midpoint ℂ a c) (w, l) := by
         rw [h_mul, ← mulVec_mulVec, h_half, framePoint_apply h]
 ```
-<sub>`frag:6a9eef93` · L130–147 · uses [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`vecToMatrix`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`posProj`](../../../Weil/Fock/Basic.lean/03-realVac-and-2-more.md#frag-c4bbd79c), [`atRealPlace`](../../SingularForms/CentreCoefficients.lean/12-atRealPlace-and-1-more.md#frag-900f21a3), [`frameAt`](../../../Weil/MixedModel/IsotropicSplitting.lean/50-frameAt.md#frag-769a164e), [`posProj_eq`](04-posProj_eq.md#frag-79f776c8), [`signMatrix_mul_frameAt_real`](03-signMatrix_mul_frameAt_real.md#frag-8d6438bf) +3 more</sub>
+<sub>`frag:6a9eef93` · L130–147 · uses [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`vecToMatrix`](../../../Weil/DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-1761b970), [`posProj`](../../../Weil/Fock/Basic.lean/03-realVac-and-2-more.md#frag-c4bbd79c), [`atRealPlace`](../../SingularForms/CentreCoefficients.lean/12-atRealPlace-and-1-more.md#frag-900f21a3), [`frameAt`](../../../Weil/MixedModel/IsotropicSplitting.lean/50-frameAt.md#frag-769a164e), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

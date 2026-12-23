@@ -37,10 +37,14 @@ content_hash: a2f463b72f32
 
 **Depends on:**
 - [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`descentPair`](../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
 - [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`comparisonOp`](08-comparisonOp.md#frag-76ffadc4)
 - [`f`, `b`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`normSqAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/37-normSqAt.md#frag-76109ed1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
+- [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`TightFrameIndex`](13-TightFrameIndex.md#frag-13201763)
 - [`_root_.New.Data.FormTuples`](../ComparisonOperator/GluingMaps.lean/02-hookNumberMinus-and-5-more.md#frag-38540137) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`formTupleNormSq`](../ComparisonOperator/GluingMaps.lean/04-formTupleNormSq.md#frag-dfd7e8ef) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
@@ -48,6 +52,7 @@ content_hash: a2f463b72f32
 - [`chosenGroupOrder`](../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`glue`](../ComparisonOperator/GluingMaps.lean/25-glue.md#frag-de4eadb8) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`hookNumber_pos`](../../../Lib/GLn/SchurModule/WeylKernel.lean/02-hookNumber_pos.md#frag-70c316bd) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`_root_.New.LevelPlaces.LevelForm.normSqAt_nonneg`](04-_root_.New.LevelPlaces.LevelForm.normSqAt_smul-and-1-more.md#frag-96b4b16e)
 - [`norm_map_inner_le`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/38-norm_map_inner_le.md#frag-5b7d3603) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`normSqAt_glue_le`](../ComparisonOperator/GluingMaps.lean/43-normSqAt_glue_le.md#frag-6e75225f) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`ChoiceIndex`](../ComparisonOperator/ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
@@ -82,7 +87,7 @@ lemma normSqAt_comparisonOp_le (j : D.LiftIndex) (φ : (D.descentPair (1 : D.Twi
     (comparisonOp j 1 φ).normSqAt σ ≤
       exp (3 * (D.f * D.m * D.b * D.logB ^ 2)) ^ 2 * φ.normSqAt σ := by
 ```
-<sub>`frag:5b28362d` · L510–519 · uses [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`descentPair`](../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`comparisonOp`](08-comparisonOp.md#frag-76ffadc4), [`f`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`b`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049)</sub>
+<sub>`frag:5b28362d` · L510–519 · uses [`LiftIndex`](../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`descentPair`](../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`Twist`](../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`comparisonOp`](08-comparisonOp.md#frag-76ffadc4), [`f`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`b`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -156,7 +161,7 @@ TODO(agent): one line saying what this block is.
       simp only [S, ← exp_nat_mul, ← mul_assoc, ← exp_add]
       ring_nf
 ```
-<sub>`frag:38a272d8` · L521–574 · uses [`f`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`b`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`TightFrameIndex`](13-TightFrameIndex.md#frag-13201763), [`_root_.New.Data.FormTuples`](../ComparisonOperator/GluingMaps.lean/02-hookNumberMinus-and-5-more.md#frag-38540137), [`formTupleNormSq`](../ComparisonOperator/GluingMaps.lean/04-formTupleNormSq.md#frag-dfd7e8ef), [`exists_tight_frame_formTuples`](15-exists_tight_frame_formTuples.md#frag-c1158f42), [`chosenGroupOrder`](../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b), [`glue`](../ComparisonOperator/GluingMaps.lean/25-glue.md#frag-de4eadb8) +11 more</sub>
+<sub>`frag:38a272d8` · L521–574 · uses [`f`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`New.Data`](../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`b`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`TightFrameIndex`](13-TightFrameIndex.md#frag-13201763), [`_root_.New.Data.FormTuples`](../ComparisonOperator/GluingMaps.lean/02-hookNumberMinus-and-5-more.md#frag-38540137), [`formTupleNormSq`](../ComparisonOperator/GluingMaps.lean/04-formTupleNormSq.md#frag-dfd7e8ef), [`exists_tight_frame_formTuples`](15-exists_tight_frame_formTuples.md#frag-c1158f42) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

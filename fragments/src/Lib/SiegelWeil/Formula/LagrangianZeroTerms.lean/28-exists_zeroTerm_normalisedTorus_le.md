@@ -39,22 +39,28 @@ content_hash: ee1e19265fd2
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`CompleteSplitting`, `splitWeil`](02-CompleteSplitting-and-2-more.md#frag-fc89c7d8)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`CompleteSplitting.lagrangian`](06-mixedValue-and-1-more.md#frag-91d88c16)
-- [`splitWeil`](02-CompleteSplitting-and-2-more.md#frag-87677bbc)
 - [`normalisedTorus`](21-normalisedTorus.md#frag-bd677ef8)
+- [`Core.numInfPlaces`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isCompact_closedBall_prod_integral`](../../../Adelic/Reduction/MinkowskiTheorems.lean/09-isCompact_closedBall_prod_integral.md#frag-27e633ec) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
 - [`exists_ideleAbs_le_of_isCompact`](27-exists_ideleAbs_le_of_isCompact.md#frag-eacebb4a)
 - [`New.isCompact_maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/03-New.isCompact_maxCompact.md#frag-bf193208) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`pairThetaKer`](../../../Weil/DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`levi`](../../../Weil/MixedModel/IsotropicSplitting.lean/33-levi.md#frag-58054cbb) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`dyadicDiag_inv_mem`, `ideleAbs_det_dyadicDiag_natCast`](../../../Adelic/Reduction/MinkowskiTheorems.lean/11-ideleAbs_det_dyadicDiag_natCast-and-3-more.md#frag-1b1e04c0) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
 - [`ideleAbs`](../../../Adelic/Adeles/IdeleModulus.lean/02-ideleAbs.md#frag-0f7eea40) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`ideleAbs_nonneg_and_ne_zero`](../../../Adelic/Adeles/IdeleModulus.lean/03-ideleAbs_apply-and-4-more.md#frag-f9166684) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 - [`norm_zeroTerm_parabolic_mul`](24-norm_zeroTerm_parabolic_mul.md#frag-a185390c)
+- [`IsCompact.image_of_continuous`](../../../General/Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-243c521d) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`exists_norm_le_of_isCompact`](../../../Weil/DualPair/ThetaLiftConvergence.lean/02-exists_norm_le_of_isCompact.md#frag-f8bbd3dd) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 
 **Used by:**
 - [`exists_summable_zeroTerm_bound`](../WeilRange.lean/08-exists_summable_zeroTerm_bound.md#frag-0e932094) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
@@ -89,7 +95,7 @@ lemma exists_zeroTerm_normalisedTorus_le {K : Set (G E s)} (Z : Matrix r n (𝔸
         ‖P'.lagrangian.zeroTerm T (splitWeil S T (g, 1) (normalisedTorus T P x f))‖ ≤
           R * ‖f‖ * ((2 ^ Core.numInfPlaces E) ^ (∑ i : p, u i - ∑ i : p, x i : ℤ)) ^ card m := by
 ```
-<sub>`frag:26ecb231` · L593–610 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`CompleteSplitting.lagrangian`](06-mixedValue-and-1-more.md#frag-91d88c16), [`splitWeil`](02-CompleteSplitting-and-2-more.md#frag-87677bbc), [`normalisedTorus`](21-normalisedTorus.md#frag-bd677ef8)</sub>
+<sub>`frag:26ecb231` · L593–610 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`CompleteSplitting`](02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`CompleteSplitting.lagrangian`](06-mixedValue-and-1-more.md#frag-91d88c16) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -159,7 +165,7 @@ TODO(agent): one line saying what this block is.
 
 end New.SiegelWeil
 ```
-<sub>`frag:fdc354bc` · L612–661 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`isCompact_closedBall_prod_integral`](../../../Adelic/Reduction/MinkowskiTheorems.lean/09-isCompact_closedBall_prod_integral.md#frag-27e633ec), [`exists_ideleAbs_le_of_isCompact`](27-exists_ideleAbs_le_of_isCompact.md#frag-eacebb4a), [`New.isCompact_maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/03-New.isCompact_maxCompact.md#frag-bf193208), [`splitWeil`](02-CompleteSplitting-and-2-more.md#frag-87677bbc), [`pairThetaKer`](../../../Weil/DualPair/WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e) +9 more</sub>
+<sub>`frag:fdc354bc` · L612–661 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`CompleteSplitting`](02-CompleteSplitting-and-2-more.md#frag-fc89c7d8), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`isCompact_closedBall_prod_integral`](../../../Adelic/Reduction/MinkowskiTheorems.lean/09-isCompact_closedBall_prod_integral.md#frag-27e633ec), [`exists_ideleAbs_le_of_isCompact`](27-exists_ideleAbs_le_of_isCompact.md#frag-eacebb4a) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

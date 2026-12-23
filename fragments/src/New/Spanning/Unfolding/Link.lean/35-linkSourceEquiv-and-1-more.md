@@ -37,6 +37,8 @@ content_hash: f4a293e3200a
 
 **Depends on:**
 - [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d) · `src/New/Spanning/Bessel/Basic.lean`
 - [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`linkSource`, `linkTarget`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc)
@@ -66,7 +68,7 @@ def linkSourceEquiv (γ : S.G E) : link γ ≃ₗ[E] (𝔰.MiddleIndex → E) :=
     (bijective_domRestrict_link fun _ hp h ↦
       eq_zero_of_linkSource_or_linkTarget_eq_zero hp (.inl h))
 ```
-<sub>`frag:cb395364` · L701–705 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`linkSource`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`bijective_domRestrict_link`](34-bijective_domRestrict_link.md#frag-319f8952), [`eq_zero_of_linkSource_or_linkTarget_eq_zero`](25-eq_zero_of_linkSource_or_linkTarget_eq_zero.md#frag-b109f1cb)</sub>
+<sub>`frag:cb395364` · L701–705 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`linkSource`](19-isotropicSpan-and-5-more.md#frag-0c03c2dc), [`bijective_domRestrict_link`](34-bijective_domRestrict_link.md#frag-319f8952), [`eq_zero_of_linkSource_or_linkTarget_eq_zero`](25-eq_zero_of_linkSource_or_linkTarget_eq_zero.md#frag-b109f1cb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +93,7 @@ def linkTargetEquiv (γ : S.G E) : link γ ≃ₗ[E] (𝔰.MiddleIndex → E) :=
     (bijective_domRestrict_link fun _ hp h ↦
       eq_zero_of_linkSource_or_linkTarget_eq_zero hp (.inr h))
 ```
-<sub>`frag:745b1b2d` · L708–712 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`linkTarget`](19-isotropicSpan-and-5-more.md#frag-ea99d361), [`bijective_domRestrict_link`](34-bijective_domRestrict_link.md#frag-319f8952), [`eq_zero_of_linkSource_or_linkTarget_eq_zero`](25-eq_zero_of_linkSource_or_linkTarget_eq_zero.md#frag-b109f1cb)</sub>
+<sub>`frag:745b1b2d` · L708–712 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`link`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-6833494d), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`linkTarget`](19-isotropicSpan-and-5-more.md#frag-ea99d361), [`bijective_domRestrict_link`](34-bijective_domRestrict_link.md#frag-319f8952), [`eq_zero_of_linkSource_or_linkTarget_eq_zero`](25-eq_zero_of_linkSource_or_linkTarget_eq_zero.md#frag-b109f1cb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

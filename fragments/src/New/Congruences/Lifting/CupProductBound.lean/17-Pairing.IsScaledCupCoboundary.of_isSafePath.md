@@ -37,14 +37,19 @@ content_hash: acf13836a150
 **Source:** [`src/New/Congruences/Lifting/CupProductBound.lean` L432–502](../../../../../../src/New/Congruences/Lifting/CupProductBound.lean#L432-L502) · **File overview:** [CupProductBound.lean](README.md)
 
 **Depends on:**
+- [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf)
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`mk`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 - [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Pairing.IsSafeMoveSnd`, `Pairing.wittPairing`](07-Pairing.wittPairing-and-3-more.md#frag-b60bcf5c)
+- [`Pairing`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/06-Pairing.md#frag-dfce91c8) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`Pairing.IsSafePath`](08-Pairing.IsSafePath.md#frag-5ca8d91e)
 - [`FrobGroup.φ`, `FrobGroup`, `FrobGroup.inr`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`Pairing.IsScaledCupCoboundary`](09-Pairing.IsScaledCupCoboundary.md#frag-d587cb70)
-- [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf)
 - [`crysCocycles`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`crysCocycles.eventually_eq_pow_smul`](../../../../Lib/PadicHodge/BlochKato.lean/10-crysCocycles.eventually_eq_pow_smul.md#frag-6fbd4a15) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`TateTwist.exists_eq_phi_smul_sub`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/22-TateTwist.exists_eq_phi_smul_sub.md#frag-df09f490) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 - [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`smallPart`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/13-smallPart.md#frag-a2ed6434) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
@@ -55,6 +60,7 @@ content_hash: acf13836a150
 - [`χ`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Pairing.nsmul_modPairing_eq_coboundary`](16-Pairing.nsmul_modPairing_eq_coboundary.md#frag-2a1e59da)
 - [`TateTwist.eventually_map_smul_sub_mem_smallPart`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/25-TateTwist.eventually_map_smul_sub_mem_smallPart.md#frag-b81b7fcf) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
+- [`coboundary_mem`](../../../../Lib/PadicHodge/BlochKato.lean/03-coboundary_mem.md#frag-65554889) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`nearOne_eq_nhds_one`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/18-nearOne_eq_nhds_one.md#frag-d17605c3) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`eventually_smul_sub_mem_smallPart`](14-eventually_smul_sub_mem_smallPart.md#frag-3464d2bb)
 - [`smul_smul_frobGroup_comm`](13-smul_smul_frobGroup_comm.md#frag-5f472b3d)
@@ -95,7 +101,7 @@ lemma Pairing.IsScaledCupCoboundary.of_isSafePath {e₁ e₂ e₃ : ℕ} {c : S.
     (h_path : P.IsSafePath e₃ (φ • x) w x (φ • x') w' x') :
     P.IsScaledCupCoboundary e c c' := by
 ```
-<sub>`frag:a36af96d` · L432–448 · uses [`mk`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d), [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`Pairing.IsSafeMoveSnd`](07-Pairing.wittPairing-and-3-more.md#frag-b60bcf5c), [`Pairing.IsSafePath`](08-Pairing.IsSafePath.md#frag-5ca8d91e), [`FrobGroup.φ`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`Pairing.IsScaledCupCoboundary`](09-Pairing.IsScaledCupCoboundary.md#frag-d587cb70)</sub>
+<sub>`frag:a36af96d` · L432–448 · uses [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`mk`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d), [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Pairing.IsSafeMoveSnd`](07-Pairing.wittPairing-and-3-more.md#frag-b60bcf5c), [`Pairing`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/06-Pairing.md#frag-dfce91c8) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -168,7 +174,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Lift
 ```
-<sub>`frag:aa8da93c` · L450–502 · uses [`Pairing.wittPairing`](07-Pairing.wittPairing-and-3-more.md#frag-921a711a), [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`crysCocycles`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`FrobGroup.φ`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`TateTwist.exists_eq_phi_smul_sub`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/22-TateTwist.exists_eq_phi_smul_sub.md#frag-df09f490), [`FrobGroup`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3), [`QuotSpan`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`FrobGroup.inr`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fda255ae) +18 more</sub>
+<sub>`frag:aa8da93c` · L450–502 · uses [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`Pairing.wittPairing`](07-Pairing.wittPairing-and-3-more.md#frag-921a711a), [`Pairing`](../../../../Lib/ClassField/LocalDuality/CrystallineDuality.lean/06-Pairing.md#frag-dfce91c8), [`crysCocycles`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`crysCocycles.eventually_eq_pow_smul`](../../../../Lib/PadicHodge/BlochKato.lean/10-crysCocycles.eventually_eq_pow_smul.md#frag-6fbd4a15), [`FrobGroup.φ`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`TateTwist.exists_eq_phi_smul_sub`](../../../../Lib/PadicHodge/ArtinSchreierSequence.lean/22-TateTwist.exists_eq_phi_smul_sub.md#frag-df09f490) +24 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

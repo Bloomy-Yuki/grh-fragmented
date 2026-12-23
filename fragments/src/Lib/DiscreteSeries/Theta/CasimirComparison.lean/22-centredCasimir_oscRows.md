@@ -37,6 +37,7 @@ content_hash: 6cd1bf605224
 
 **Depends on:**
 - [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`centre`, `quarticOp`, `quadraticOp`, `lower`, `raise`](15-centre-and-4-more.md#frag-595a93eb)
 - [`lower_mul_raise`](16-lower_mul_raise.md#frag-3ff9c966)
 - [`GlModule.centredCasimir`](13-GlModule.centredCasimir.md#frag-9e467b4b)
@@ -64,7 +65,7 @@ theorem centredCasimir_oscRows : T.oscRows.centredCasimir T.centre =
     T.quarticOp + (card R + card C : ℂ) • T.quadraticOp +
       (card R * card C ^ 2 / 4 : ℂ) • 1 := by
 ```
-<sub>`frag:6dd1840c` · L411–416 · uses [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438), [`centre`](15-centre-and-4-more.md#frag-595a93eb), [`quarticOp`](15-centre-and-4-more.md#frag-967b03d9), [`quadraticOp`](15-centre-and-4-more.md#frag-87a9fb16)</sub>
+<sub>`frag:6dd1840c` · L411–416 · uses [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`centre`](15-centre-and-4-more.md#frag-595a93eb), [`quarticOp`](15-centre-and-4-more.md#frag-967b03d9), [`quadraticOp`](15-centre-and-4-more.md#frag-87a9fb16)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ TODO(agent): one line saying what this block is.
       one_smul]
   rw [h_unsigned, sum_mul_eq_normal_order T.raise T.lower h_comm, quarticOp, quadraticOp]
 ```
-<sub>`frag:8bce72f4` · L418–426 · uses [`lower`](15-centre-and-4-more.md#frag-74f6e16b), [`raise`](15-centre-and-4-more.md#frag-1ac97ba7), [`lower_mul_raise`](16-lower_mul_raise.md#frag-3ff9c966), [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438), [`centre`](15-centre-and-4-more.md#frag-595a93eb), [`GlModule.centredCasimir`](13-GlModule.centredCasimir.md#frag-9e467b4b), [`oscRows_E_sub_centre`](20-oscRows_E_sub_centre.md#frag-e4eddd81), [`sign_mul_sign`](19-sign_mul_sign.md#frag-654d1944) +3 more</sub>
+<sub>`frag:8bce72f4` · L418–426 · uses [`lower`](15-centre-and-4-more.md#frag-74f6e16b), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`raise`](15-centre-and-4-more.md#frag-1ac97ba7), [`lower_mul_raise`](16-lower_mul_raise.md#frag-3ff9c966), [`oscRows`](../FockDualPair.lean/18-oscRows.md#frag-c3940438), [`centre`](15-centre-and-4-more.md#frag-595a93eb), [`GlModule.centredCasimir`](13-GlModule.centredCasimir.md#frag-9e467b4b), [`oscRows_E_sub_centre`](20-oscRows_E_sub_centre.md#frag-e4eddd81) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

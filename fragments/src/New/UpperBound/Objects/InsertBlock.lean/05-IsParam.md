@@ -38,6 +38,7 @@ content_hash: 89ba122f5196
 **Depends on:**
 - [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`rank`, `lowering`, `entries`, `sign`](03-block-and-6-more.md#frag-f331cfa5)
+- [`CentreSystem`](02-CentreSystem.md#frag-9f0f3b5f)
 
 **Used by:**
 - [`IsParam.add_lowering_mem`, `IsParam.neg_signs`](13-IsParam.add_lowering_mem-and-1-more.md#frag-a5be741b)
@@ -47,6 +48,12 @@ content_hash: 89ba122f5196
 - [`IsParam.image_eq_union_and_sign_ne_iff`](18-IsParam.image_eq_union_and_sign_ne_iff.md#frag-95e745d4)
 - [`IsParam.isBlockRule_insert_of_down`](19-IsParam.isBlockRule_insert_of_down.md#frag-e36ff0eb)
 - [`IsParam.isBlockRule_neg_insert_of_up`](20-IsParam.isBlockRule_neg_insert_of_up.md#frag-9dad74c3)
+- [`isParam_gridParam`](../Parameters.lean/42-isParam_gridParam.md#frag-5cd10dcc) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`paramsCorrespond_grid_succ_left`](../Parameters.lean/44-paramsCorrespond_grid_succ_left.md#frag-53f8d096) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`paramsCorrespond_grid_succ_right`](../Parameters.lean/46-paramsCorrespond_grid_succ_right.md#frag-5b003d31) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`paramsCorrespond_neg_gridParam_insert_first`](../Parameters.lean/48-paramsCorrespond_neg_gridParam_insert_first.md#frag-16657d43) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`isParam_paramW`](../Rows.lean/39-isParam_paramW.md#frag-17e8fbc3) · `src/New/UpperBound/Objects/Rows.lean`
+- [`isParam_paramV`](../Rows.lean/41-isParam_paramV.md#frag-53414763) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
 <a id="frag-cf21d840"></a>
@@ -71,7 +78,7 @@ structure IsParam (B : Finset ι) (σ : ℤˣ) {n : Type} [Fintype n] {s : n →
 
 end Definitions
 ```
-<sub>`frag:cf21d840` · L106–117 · uses [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`rank`](03-block-and-6-more.md#frag-f331cfa5), [`lowering`](03-block-and-6-more.md#frag-0661507e), [`entries`](03-block-and-6-more.md#frag-4fdc01e9), [`sign`](03-block-and-6-more.md#frag-fc7c0408)</sub>
+<sub>`frag:cf21d840` · L106–117 · uses [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`rank`](03-block-and-6-more.md#frag-f331cfa5), [`CentreSystem`](02-CentreSystem.md#frag-9f0f3b5f), [`lowering`](03-block-and-6-more.md#frag-0661507e), [`entries`](03-block-and-6-more.md#frag-4fdc01e9), [`sign`](03-block-and-6-more.md#frag-fc7c0408)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

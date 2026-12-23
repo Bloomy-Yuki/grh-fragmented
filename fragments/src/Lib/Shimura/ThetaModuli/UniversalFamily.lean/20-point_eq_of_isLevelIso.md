@@ -38,11 +38,14 @@ content_hash: 7906a2bce781
 
 **Depends on:**
 - [`IsGoodOver`](02-IsGoodOver.md#frag-c454b926)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177)
 - [`Index`, `levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`ThetaClosure`](11-ThetaClosure-and-3-more.md#frag-79c1f197)
+- [`ThetaClosure`, `complexPoint`](11-ThetaClosure-and-3-more.md#frag-79c1f197)
+- [`ModuliPoint.IsLevelIso`](../../Uniformisation/AdelicFrames.lean/20-ModuliPoint.IsLevelIso.md#frag-60c7ce2b) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`exists_hasThetaFibres`](17-exists_hasThetaFibres.md#frag-e3ac118a)
 - [`ThetaObject.pointOf`](../../IntegralModel/UniversalFamily.lean/12-instance-S-Scheme-F-Discrete-Over-S-HasLimit-F-and-3-more.md#frag-02d6c94b) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`ThetaFamily.IsPointOf.eq_iff`](../../IntegralModel/UniversalFamily.lean/24-ThetaFamily.IsPointOf.eq_iff.md#frag-4709a66c) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`levelGU_inf_one`](../../HeckeTower/Model.lean/33-levelGU_inf_one.md#frag-86e7a999) · `src/Lib/Shimura/HeckeTower/Model.lean`
@@ -74,7 +77,7 @@ lemma point_eq_of_isLevelIso (hR_good : IsGoodOver D R) {x x' : FamilyParameter 
       (levelGU D.Index D.level) z (x'.fst.ballPoint 0 (x'.snd, 0))) :
     C.point x = C.point x' := by
 ```
-<sub>`frag:93868f8b` · L438–449 · uses [`IsGoodOver`](02-IsGoodOver.md#frag-c454b926), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba)</sub>
+<sub>`frag:93868f8b` · L438–449 · uses [`IsGoodOver`](02-IsGoodOver.md#frag-c454b926), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`Index`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`ModuliPoint`](../../Uniformisation/AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`ThetaClosure`](11-ThetaClosure-and-3-more.md#frag-79c1f197), [`ModuliPoint.IsLevelIso`](../../Uniformisation/AdelicFrames.lean/20-ModuliPoint.IsLevelIso.md#frag-60c7ce2b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +115,7 @@ TODO(agent): one line saying what this block is.
     simpa using h_eq =≫ C'.proj ω
   exact C.hom_ext h_proj
 ```
-<sub>`frag:f74fb5a4` · L451–468 · uses [`ThetaClosure`](11-ThetaClosure-and-3-more.md#frag-79c1f197), [`ThetaObject.pointOf`](../../IntegralModel/UniversalFamily.lean/12-instance-S-Scheme-F-Discrete-Over-S-HasLimit-F-and-3-more.md#frag-02d6c94b), [`ThetaFamily.IsPointOf.eq_iff`](../../IntegralModel/UniversalFamily.lean/24-ThetaFamily.IsPointOf.eq_iff.md#frag-4709a66c), [`levelGU_inf_one`](../../HeckeTower/Model.lean/33-levelGU_inf_one.md#frag-86e7a999), [`ThetaObject.pointOf_hom`](../../IntegralModel/UniversalFamily.lean/14-ThetaObject.pointOf_hom-and-1-more.md#frag-a83a0128), [`levelTorsion`](../PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff)</sub>
+<sub>`frag:f74fb5a4` · L451–468 · uses [`ThetaClosure`](11-ThetaClosure-and-3-more.md#frag-79c1f197), [`exists_hasThetaFibres`](17-exists_hasThetaFibres.md#frag-e3ac118a), [`FamilyParameter`](07-FamilyParameter-and-2-more.md#frag-d6fa3177), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`ThetaObject.pointOf`](../../IntegralModel/UniversalFamily.lean/12-instance-S-Scheme-F-Discrete-Over-S-HasLimit-F-and-3-more.md#frag-02d6c94b), [`ThetaFamily.IsPointOf.eq_iff`](../../IntegralModel/UniversalFamily.lean/24-ThetaFamily.IsPointOf.eq_iff.md#frag-4709a66c), [`levelGU_inf_one`](../../HeckeTower/Model.lean/33-levelGU_inf_one.md#frag-86e7a999), [`complexPoint`](11-ThetaClosure-and-3-more.md#frag-84c36e5d) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: c3bad6ab90bc
 **Depends on:**
 - [`expSubst`](../../../General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 - [`negLogTheta`](08-negLogTheta.md#frag-39b5834e)
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
 - [`constantCoeff_negLogTheta`, `taylorVia_theta_eq_expSubst`](09-constantCoeff_taylorVia_theta-and-5-more.md#frag-77a3ba83)
@@ -65,7 +66,7 @@ lemma expSubst_sub_rescale_eq (δ s : ℂ_[p]) :
     expSubst (s • C.negLogTheta - rescale δ C.negLogTheta) =
       expSubst (s • C.negLogTheta) * rescale δ (taylorVia ιₚ C.θ) := by
 ```
-<sub>`frag:a5fb9fb1` · L247–251 · uses [`expSubst`](../../../General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23), [`negLogTheta`](08-negLogTheta.md#frag-39b5834e), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
+<sub>`frag:a5fb9fb1` · L247–251 · uses [`expSubst`](../../../General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23), [`negLogTheta`](08-negLogTheta.md#frag-39b5834e), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
   rw [C.taylorVia_theta_eq_expSubst, rescale_subst h_neg, sub_eq_add_neg, ← map_neg]
   exact expSubst_add _ h_smul h_rescale
 ```
-<sub>`frag:3fec045b` · L253–259 · uses [`negLogTheta`](08-negLogTheta.md#frag-39b5834e), [`constantCoeff_negLogTheta`](09-constantCoeff_taylorVia_theta-and-5-more.md#frag-77a3ba83), [`constantCoeff_rescale`](../../FormalGroup/IntegralParameter.lean/04-constantCoeff_rescale-and-2-more.md#frag-6dc18a04), [`taylorVia_theta_eq_expSubst`](09-constantCoeff_taylorVia_theta-and-5-more.md#frag-7ecd7521), [`rescale_subst`](../../FormalGroup/IntegralParameter.lean/06-rescale_subst-and-1-more.md#frag-7282accc), [`expSubst_add`](../../../General/Algebra/IntegralPowerSeries.lean/12-expSubst_add.md#frag-2cb94f33)</sub>
+<sub>`frag:3fec045b` · L253–259 · uses [`negLogTheta`](08-negLogTheta.md#frag-39b5834e), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`constantCoeff_negLogTheta`](09-constantCoeff_taylorVia_theta-and-5-more.md#frag-77a3ba83), [`constantCoeff_rescale`](../../FormalGroup/IntegralParameter.lean/04-constantCoeff_rescale-and-2-more.md#frag-6dc18a04), [`taylorVia_theta_eq_expSubst`](09-constantCoeff_taylorVia_theta-and-5-more.md#frag-7ecd7521), [`rescale_subst`](../../FormalGroup/IntegralParameter.lean/06-rescale_subst-and-1-more.md#frag-7282accc), [`expSubst_add`](../../../General/Algebra/IntegralPowerSeries.lean/12-expSubst_add.md#frag-2cb94f33)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

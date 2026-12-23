@@ -39,6 +39,7 @@ content_hash: 8891c116cb18
 **Depends on:**
 - [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`toRealVectors`, `frameCoords`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-561fa202) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`ψf`](../../../Adelic/Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
@@ -76,7 +77,7 @@ lemma exists_map_eq_and_eq_polarisationForm_of_fourierChar_eq
         ψf E (xiForm D.ξ (M *ᵥ frameCoords 1 y) (frameCoords 1 z))) :
     ∃ β : D.Index → D.Index → E, (of β).map (↑) = M ∧ R = polarisationForm D (of β) := by
 ```
-<sub>`frag:6051ceaf` · L103–113 · uses [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`toRealVectors`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-561fa202), [`ψf`](../../../Adelic/Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d), [`Variety.xiForm`](../../ThetaModuli/PELThetaTori.lean/02-Variety.xiForm-and-1-more.md#frag-943600a4), [`frameCoords`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-ab0decc8), [`polarisationForm`](../../ThetaModuli/PELThetaTori.lean/12-polarisationForm.md#frag-dc12a978)</sub>
+<sub>`frag:6051ceaf` · L103–113 · uses [`RealVectors`](../AdelicFrames.lean/14-RealVectors.md#frag-be57213a), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`toRealVectors`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-561fa202), [`ψf`](../../../Adelic/Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d), [`Variety.xiForm`](../../ThetaModuli/PELThetaTori.lean/02-Variety.xiForm-and-1-more.md#frag-943600a4), [`frameCoords`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-ab0decc8) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -133,7 +134,7 @@ TODO(agent): one line saying what this block is.
     simp [h_weil, ← hβ, 𝐞.map_sub_eq_div, ← ψf_coe, xiForm, frameCoords, dotProduct, mulVec]
   exact ⟨β, hβ, hR⟩
 ```
-<sub>`frag:fc464181` · L115–151 · uses [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`toRealVectors`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-561fa202), [`fourierChar_eq_one_iff`](../../../Adelic/Adeles/AdditiveCharacter.lean/03-fourierChar_eq_one_iff.md#frag-a0f96483), [`xi_im_pos_and_re_eq_zero`](../../ThetaModuli/PELThetaTori.lean/04-xi_im_pos_and_re_eq_zero.md#frag-b7fbd713), [`ψf`](../../../Adelic/Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ψf_coe`](../../../Adelic/Adeles/AdditiveCharacter.lean/11-f_coe-and-1-more.md#frag-bbeb867d), [`Variety.xiForm`](../../ThetaModuli/PELThetaTori.lean/02-Variety.xiForm-and-1-more.md#frag-943600a4) +5 more</sub>
+<sub>`frag:fc464181` · L115–151 · uses [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`toRealVectors`](../AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-561fa202), [`fourierChar_eq_one_iff`](../../../Adelic/Adeles/AdditiveCharacter.lean/03-fourierChar_eq_one_iff.md#frag-a0f96483), [`xi_im_pos_and_re_eq_zero`](../../ThetaModuli/PELThetaTori.lean/04-xi_im_pos_and_re_eq_zero.md#frag-b7fbd713), [`ψf`](../../../Adelic/Adeles/AdditiveCharacter.lean/06-f.md#frag-1c31161d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ψf_coe`](../../../Adelic/Adeles/AdditiveCharacter.lean/11-f_coe-and-1-more.md#frag-bbeb867d) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,7 +38,10 @@ content_hash: 715de2823c05
 
 **Depends on:**
 - [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf)
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 - [`KummerChart.PairingSide.trivialLattice`, `KummerChart.PairingSide.projTrivial`](04-KummerChart.PairingSide.trivialLattice-and-2-more.md#frag-0cfba20d)
@@ -81,7 +84,7 @@ lemma mem_liftIdeal_of_mul_eq_mul_smul_sub {S : PairingSide O} {r l : ℕ} {i : 
     (hf : (f : Ainf) ∈ S.liftIdeal r l i) (h_eq : d * s = α * (g • f - f)) :
     s ∈ S.liftIdeal r l i := by
 ```
-<sub>`frag:e93ed416` · L855–869 · uses [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`KummerChart.PairingSide.trivialLattice`](04-KummerChart.PairingSide.trivialLattice-and-2-more.md#frag-0cfba20d), [`KummerChart.PairingSide.extensionLattice`](03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`stdOrders`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-4e016f40), [`liftIdeal`](22-constantAt-and-2-more.md#frag-d4056902)</sub>
+<sub>`frag:e93ed416` · L855–869 · uses [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`galMonoid`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-5e6724ad), [`KummerChart.PairingSide.trivialLattice`](04-KummerChart.PairingSide.trivialLattice-and-2-more.md#frag-0cfba20d) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +128,7 @@ TODO(agent): one line saying what this block is.
     _ = d • (s - r • (α * v)) • S.constantAt i c := by
       rw [hy, h_diff, smul_smul, h_scalar, mul_smul]
 ```
-<sub>`frag:3dae2fee` · L871–894 · uses [`KummerChart.PairingSide.trivialLattice`](04-KummerChart.PairingSide.trivialLattice-and-2-more.md#frag-0cfba20d), [`KummerChart.PairingSide.extensionLattice`](03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`KummerChart.PairingSide.projTrivial`](04-KummerChart.PairingSide.trivialLattice-and-2-more.md#frag-63a21335), [`exists_lift_of_mem_liftIdeal`](30-exists_lift_of_mem_liftIdeal.md#frag-ada439a2), [`mem_liftIdeal_iff`](23-mem_liftIdeal_iff-and-2-more.md#frag-e3eeecf5), [`constantAt`](22-constantAt-and-2-more.md#frag-03c16b50), [`constantAt_mem_stdOrdersPart`](27-constantAt_mem_stdOrdersPart.md#frag-360a4e2c), [`Ainf`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) +3 more</sub>
+<sub>`frag:3dae2fee` · L871–894 · uses [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KummerChart.PairingSide.trivialLattice`](04-KummerChart.PairingSide.trivialLattice-and-2-more.md#frag-0cfba20d), [`KummerChart.PairingSide.extensionLattice`](03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`KummerChart.PairingSide.projTrivial`](04-KummerChart.PairingSide.trivialLattice-and-2-more.md#frag-63a21335), [`exists_lift_of_mem_liftIdeal`](30-exists_lift_of_mem_liftIdeal.md#frag-ada439a2), [`mem_liftIdeal_iff`](23-mem_liftIdeal_iff-and-2-more.md#frag-e3eeecf5), [`constantAt`](22-constantAt-and-2-more.md#frag-03c16b50) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,11 +41,14 @@ content_hash: c722065c781b
 
 **Used by:**
 - [`Bmax.exists_padic_eq_of_frobEnd_fixed`](../../Crystalline/FixedRatios.lean/03-Bmax.exists_padic_eq_of_frobEnd_fixed.md#frag-767ddb96) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
+- [`smul_extendToBPlus_mem_bicommutant`](../../Kisin/Bicommutant.lean/13-smul_extendToBPlus_mem_bicommutant.md#frag-7b0abd07) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
+- [`adjoinEDivPClosure_eq_bicommutant`](../../Kisin/Bicommutant.lean/22-adjoinEDivPClosure_eq_bicommutant.md#frag-71f2f3db) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`eventually_exists_pow_mul_eq_add_z_mul`](../../Kisin/Bicommutant.lean/27-eventually_exists_pow_mul_eq_add_z_mul.md#frag-9aa8634d) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`dvd_of_algebraMap_BPlus_dvd`](31-dvd_of_algebraMap_BPlus_dvd.md#frag-7a3fe29e)
 - [`amaxImage.p_pow_mul_mem_of_dvd_mu`](32-amaxImage.p_pow_mul_mem_of_dvd_mu.md#frag-b4b168b7)
 - [`BPlus.exists_Ainf_approx`](33-BPlus.exists_Ainf_approx.md#frag-24a62f0c)
 - [`BPlus.eq_zero_of_forall_pow_dvd`](37-BPlus.eq_zero_of_forall_pow_dvd.md#frag-929f375a)
+- [`tau_mul_z_dvd_smul_sub`](../../RadiusLemma.lean/08-tau_mul_z_dvd_smul_sub.md#frag-46ea0f34) · `src/Lib/PadicHodge/RadiusLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-e0b4cfe8"></a>

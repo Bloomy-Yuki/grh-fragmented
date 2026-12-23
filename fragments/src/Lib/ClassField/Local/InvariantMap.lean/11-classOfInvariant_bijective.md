@@ -46,8 +46,10 @@ content_hash: 3d774008b26e
 - [`resH2_classOfInvariant_eq_zero`](10-resH2_classOfInvariant_eq_zero.md#frag-14c3c398)
 - [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`mem_zmultiples_of_resH2_eq_zero`](04-mem_zmultiples_of_resH2_eq_zero.md#frag-deaccc0f)
+- [`resH2`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-eda709a0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
+- [`isLocalArtin_comp_unitsMap`](../ArtinMap.lean/12-isLocalArtin_comp_unitsMap.md#frag-a142560f) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`card_mul_card_le_of_le_pairingAnnihilator`](../../LocalDuality/DualityInequality.lean/06-card_mul_card_le_of_le_pairingAnnihilator.md#frag-ad1bed37) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 - [`DiscreteModule.local_duality_card_dvd`](../../LocalDuality/DualityInequality.lean/08-DiscreteModule.local_duality_card_dvd.md#frag-680ee79e) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 <!-- /frag:links -->
@@ -114,7 +116,7 @@ TODO(agent): one line saying what this block is.
     mem_zmultiples_of_resH2_eq_zero W.toOpenSubgroup r_split r_order x_split
   exact ⟨n • r, (map_zsmul _ n r).trans hn⟩
 ```
-<sub>`frag:81c2d9f7` · L334–356 · uses [`isClassOfInvariant_classOfInvariant`](06-isClassOfInvariant_classOfInvariant.md#frag-a70f2b84), [`exists_openNormalSubgroup_apply_eq`](../../Places/LocalFields.lean/21-exists_openNormalSubgroup_apply_eq.md#frag-5a5d7895), [`QZ`](../../GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`Cohomology.classOfInvariant`](../../GaloisCohomology/ContinuousCocycles.lean/21-Cohomology.classOfInvariant.md#frag-d13affe3), [`resH2_classOfInvariant_eq_zero`](10-resH2_classOfInvariant_eq_zero.md#frag-14c3c398), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) +1 more</sub>
+<sub>`frag:81c2d9f7` · L334–356 · uses [`isClassOfInvariant_classOfInvariant`](06-isClassOfInvariant_classOfInvariant.md#frag-a70f2b84), [`exists_openNormalSubgroup_apply_eq`](../../Places/LocalFields.lean/21-exists_openNormalSubgroup_apply_eq.md#frag-5a5d7895), [`QZ`](../../GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`ofZMod`](../../../General/Groups/ProfiniteCharacters.lean/07-ofZMod.md#frag-92b4288b), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`Cohomology.classOfInvariant`](../../GaloisCohomology/ContinuousCocycles.lean/21-Cohomology.classOfInvariant.md#frag-d13affe3), [`resH2_classOfInvariant_eq_zero`](10-resH2_classOfInvariant_eq_zero.md#frag-14c3c398), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -54,6 +54,7 @@ content_hash: 53db9c1eeef0
 - [`primitiveMap`, `oFlatLocConst`](../PeriodCoefficients.lean/19-oFlatLocConst-and-1-more.md#frag-9970f707) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`almostCoeff`](../../Descent/AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-6ce15659) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`primitivePeriodMap`](09-wittToPeriodAlg-and-1-more.md#frag-3dba3cb7)
+- [`Comparison.IsBijective`](../../../Cohomology/Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`isTorsionFree_of_dvd_pow`](../../Descent/TestCategory.lean/37-isTorsionFree_of_dvd_pow.md#frag-e4eb7ccc) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`IsCompleteTorsionFree`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-2dc9d7b4) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`wittLocConst`](04-wittLocConst.md#frag-0dd5adb7)
@@ -66,11 +67,13 @@ content_hash: 53db9c1eeef0
 - [`wittLocConstToPeriodAlg`](07-wittLocConstToPeriodAlg.md#frag-8fbe32a2)
 - [`IsReductionMod.comp_algebraMap`](../../Completion.lean/20-IsReductionMod.comp_algebraMap.md#frag-48fe2a7e) · `src/Lib/PadicComparison/Completion.lean`
 - [`HasFlatBaseChange.isBijective_of_isReductionMod`](../../Completion.lean/21-HasFlatBaseChange.isBijective_of_isReductionMod.md#frag-4cbbd94a) · `src/Lib/PadicComparison/Completion.lean`
+- [`Comparison.IsBijective.baseChangeMap_bijective_iff`](../../../General/Algebra/CohomologyBaseChange.lean/16-Comparison.IsBijective.baseChangeMap_bijective_iff.md#frag-c4a29450) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
 - [`CoeffCompBijective.periodAlg_of_almostCoeff`](../PeriodCoefficients.lean/13-CoeffCompBijective.periodAlg_of_almostCoeff.md#frag-bad35617) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`isPerfectTorsionFree_tilt`](../../Descent/TestCovers.lean/08-isPerfectTorsionFree_tilt.md#frag-817f6dde) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`isBijective_iff_of_coeff_iso`](../../../Cohomology/Etale/BijectiveComparisons.lean/36-IsBijective.trans_iff-and-3-more.md#frag-2f2e9be5) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`wittLocConstCancelIso`](08-wittLocConstCancelIso.md#frag-1074f3cc)
 - [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`IsReductionMod.comp_wittLocConstBaseChange`](12-IsReductionMod.comp_wittLocConstBaseChange.md#frag-9fe3eebb)
 
 **Used by:**
 - [`exists_primitive_period_comparison`](14-exists_primitive_period_comparison.md#frag-22f839d7)
@@ -104,7 +107,7 @@ lemma primitivePeriodMap_isBijective {p : ℕ} [ThePrime p] {S : Type} [CommRing
     (h_primitive : CoeffCompBijective primitiveMap α (almostCoeff (OFlat ⊗[Ainf] S))) :
     (ofModuleHom genericTest (primitivePeriodMap K θ)).IsBijective α := by
 ```
-<sub>`frag:d0be4651` · L244–261 · uses [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`asModules`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da), [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f), [`periodAlg`](../../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-92b22a1b), [`tensorWith`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`IsPeriodRingPair`](../PeriodCoefficients.lean/04-IsPeriodRingPair.md#frag-1c875f4d) +12 more</sub>
+<sub>`frag:d0be4651` · L244–261 · uses [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`Ainf`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`asModules`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da), [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f), [`periodAlg`](../../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-92b22a1b), [`tensorWith`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`IsPeriodRingPair`](../PeriodCoefficients.lean/04-IsPeriodRingPair.md#frag-1c875f4d) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -178,7 +181,7 @@ TODO(agent): one line saying what this block is.
     (isoWhiskerRight θ (moduleCoeff (𝟭 (ModuleCat K)))).inv ?_).mpr h_composite
   exact (isoWhiskerRight θ (moduleCoeff (𝟭 (ModuleCat K)))).eq_comp_inv.mpr rfl
 ```
-<sub>`frag:345cf9a7` · L263–316 · uses [`isTorsionFree_of_dvd_pow`](../../Descent/TestCategory.lean/37-isTorsionFree_of_dvd_pow.md#frag-e4eb7ccc), [`IsCompleteTorsionFree`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-2dc9d7b4), [`TestRing`](../../../Cohomology/Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d99cc31f), [`wittLocConst`](04-wittLocConst.md#frag-0dd5adb7), [`isCompleteTorsionFree_wittVector`](../../Descent/TestCategory.lean/29-isCompleteTorsionFree_wittVector.md#frag-dc29f4ac), [`locConstAlg`](../../Descent/TestCategory.lean/25-locConstAlg-and-1-more.md#frag-e2a6d5a8), [`oFlatLocConst`](../PeriodCoefficients.lean/19-oFlatLocConst-and-1-more.md#frag-6a4f2be3), [`periodAlg`](../../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-92b22a1b) +21 more</sub>
+<sub>`frag:345cf9a7` · L263–316 · uses [`isTorsionFree_of_dvd_pow`](../../Descent/TestCategory.lean/37-isTorsionFree_of_dvd_pow.md#frag-e4eb7ccc), [`IsCompleteTorsionFree`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-2dc9d7b4), [`TestRing`](../../../Cohomology/Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d99cc31f), [`wittLocConst`](04-wittLocConst.md#frag-0dd5adb7), [`isCompleteTorsionFree_wittVector`](../../Descent/TestCategory.lean/29-isCompleteTorsionFree_wittVector.md#frag-dc29f4ac), [`locConstAlg`](../../Descent/TestCategory.lean/25-locConstAlg-and-1-more.md#frag-e2a6d5a8), [`oFlatLocConst`](../PeriodCoefficients.lean/19-oFlatLocConst-and-1-more.md#frag-6a4f2be3), [`periodAlg`](../../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-92b22a1b) +24 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

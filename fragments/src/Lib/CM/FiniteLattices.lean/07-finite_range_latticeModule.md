@@ -40,9 +40,11 @@ content_hash: 175d8659837c
 - [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20) · `src/Lib/CM/GoodReduction.lean`
 - [`QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal`](../GoodReduction.lean/10-QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal.md#frag-96b1e3bd) · `src/Lib/CM/GoodReduction.lean`
 - [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
+- [`exists_forall_isInClass`](../GoodReduction.lean/36-exists_forall_isInClass.md#frag-221eb562) · `src/Lib/CM/GoodReduction.lean`
 - [`QuadField.scaledIdeal`](../GoodReduction.lean/03-QuadField.scaledIdeal.md#frag-333f8d6b) · `src/Lib/CM/GoodReduction.lean`
 - [`CMLattice.exists_latticeModule_eq_scaledIdeal`](../GoodReduction.lean/12-CMLattice.exists_latticeModule_eq_scaledIdeal.md#frag-d02ee383) · `src/Lib/CM/GoodReduction.lean`
 - [`IsInClass.exists_pow_four_eq_one_and_eq_scaledIdeal_mul`](06-IsInClass.exists_pow_four_eq_one_and_eq_scaledIdeal_mul.md#frag-77eeb38c)
+- [`IsInClass`](../GoodReduction.lean/35-IsInClass.md#frag-76672bc9) · `src/Lib/CM/GoodReduction.lean`
 
 **Used by:**
 - [`exists_norm_twistedTranslate_theta_le`](10-exists_norm_twistedTranslate_theta_le.md#frag-fa8e8b75)
@@ -100,7 +102,7 @@ TODO(agent): one line saying what this block is.
     IsInClass.exists_pow_four_eq_one_and_eq_scaledIdeal_mul ⟨u, 𝔟, rfl, hC⟩ (hB _)
   exact ⟨c, hc_pow, _, Set.mem_univ _, hc.symm⟩
 ```
-<sub>`frag:ab1993e9` · L133–150 · uses [`QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal`](../GoodReduction.lean/10-QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal.md#frag-96b1e3bd), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`QuadField.scaledIdeal`](../GoodReduction.lean/03-QuadField.scaledIdeal.md#frag-333f8d6b), [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20), [`CMLattice.exists_latticeModule_eq_scaledIdeal`](../GoodReduction.lean/12-CMLattice.exists_latticeModule_eq_scaledIdeal.md#frag-d02ee383), [`IsInClass.exists_pow_four_eq_one_and_eq_scaledIdeal_mul`](06-IsInClass.exists_pow_four_eq_one_and_eq_scaledIdeal_mul.md#frag-77eeb38c)</sub>
+<sub>`frag:ab1993e9` · L133–150 · uses [`QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal`](../GoodReduction.lean/10-QuadField.exists_cmLattice_latticeModule_eq_scaledIdeal.md#frag-96b1e3bd), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`exists_forall_isInClass`](../GoodReduction.lean/36-exists_forall_isInClass.md#frag-221eb562), [`QuadField.scaledIdeal`](../GoodReduction.lean/03-QuadField.scaledIdeal.md#frag-333f8d6b), [`CMLattice.latticeModule`](../GoodReduction.lean/02-CMLattice.latticeModule.md#frag-6a5fcd20), [`CMLattice.exists_latticeModule_eq_scaledIdeal`](../GoodReduction.lean/12-CMLattice.exists_latticeModule_eq_scaledIdeal.md#frag-d02ee383), [`IsInClass.exists_pow_four_eq_one_and_eq_scaledIdeal_mul`](06-IsInClass.exists_pow_four_eq_one_and_eq_scaledIdeal_mul.md#frag-77eeb38c), [`IsInClass`](../GoodReduction.lean/35-IsInClass.md#frag-76672bc9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

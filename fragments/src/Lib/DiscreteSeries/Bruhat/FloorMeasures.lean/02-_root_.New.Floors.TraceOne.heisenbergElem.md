@@ -38,10 +38,12 @@ content_hash: 4df76feb7082
 **Depends on:**
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
-- [`eichlerMap`](../../../Adelic/Witt/WittTheorem.lean/32-eichlerMap.md#frag-49db2034) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
+- [`eichlerMap`](../../../Adelic/Witt/WittTheorem.lean/32-eichlerMap.md#frag-49db2034) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`star_dotProduct_mulVec_comm`](../../../Adelic/Witt/WittTheorem.lean/03-star_dotProduct_mulVec_comm.md#frag-b2039605) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`exists_unitary_eq_eichlerMap`](../../../Adelic/Witt/WittTheorem.lean/34-exists_unitary_eq_eichlerMap.md#frag-c90602bc) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`inclMatrix_val_mulVec`](../FloorGroups.lean/26-splitGram_col-and-4-more.md#frag-9b0b168c) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
@@ -81,6 +83,9 @@ content_hash: 4df76feb7082
 - [`lintegral_heisenbergMeasure_complex`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/06-lintegral_heisenbergMeasure_complex.md#frag-67e87fef) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`lintegral_dualColumnGaussian_ascConv`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/07-lintegral_dualColumnGaussian_ascConv.md#frag-cef6608c) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`exists_mul_heisenbergElem_mem_unitaryLevel_iff`](../../../../New/Spanning/Frames/StandardLevel.lean/29-exists_mul_heisenbergElem_mem_unitaryLevel_iff.md#frag-c9ba464b) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`New.continuous_heisenbergElem_finAdele`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/38-New.continuous_heisenbergElem_finAdele-and-1-more.md#frag-276fa620) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`New.map_heisenbergElem_finAdele`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/39-New.map_heisenbergElem_finAdele.md#frag-b9cc8e2a) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`New.besselU_dense`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/40-New.besselU_dense.md#frag-c7ebc1bb) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 <!-- /frag:links -->
 
 <a id="frag-97692b3b"></a>
@@ -115,7 +120,7 @@ def _root_.New.Floors.TraceOne.heisenbergElem : U T.splitGram :=
     rw [← he]
     exact e.2
 ```
-<sub>`frag:97692b3b` · L68–89 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00), [`eichlerMap`](../../../Adelic/Witt/WittTheorem.lean/32-eichlerMap.md#frag-49db2034), [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`star_dotProduct_mulVec_comm`](../../../Adelic/Witt/WittTheorem.lean/03-star_dotProduct_mulVec_comm.md#frag-b2039605), [`exists_unitary_eq_eichlerMap`](../../../Adelic/Witt/WittTheorem.lean/34-exists_unitary_eq_eichlerMap.md#frag-c90602bc) +1 more</sub>
+<sub>`frag:97692b3b` · L68–89 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape.Form.splitGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-5e75278c), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00), [`Floors.IsHermitianUnit`](../../../General/LinearAlgebra/IntegralLattices.lean/29-Floors.IsHermitianUnit.md#frag-11169a40), [`eichlerMap`](../../../Adelic/Witt/WittTheorem.lean/32-eichlerMap.md#frag-49db2034) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

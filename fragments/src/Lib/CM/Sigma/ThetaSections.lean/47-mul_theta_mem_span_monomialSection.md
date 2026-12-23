@@ -38,6 +38,7 @@ content_hash: d6b3ecf41afa
 
 **Depends on:**
 - [`monomialSection`](36-monomialDeg-and-1-more.md#frag-bfa79fac)
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`spanningExponents`](45-spanningExponents.md#frag-7d3e384c)
 - [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
 - [`mk_mem_spanningExponents`](46-mk_mem_spanningExponents.md#frag-7d1644ab)
@@ -65,7 +66,7 @@ lemma mul_theta_mem_span_monomialSection {m : ℕ} {q : ℂ → ℂ}
   exact subset_span ⟨(a + 1, b, c), by grind [mk_mem_spanningExponents],
     by simp [pow_succ, mul_right_comm]⟩
 ```
-<sub>`frag:df3bacd6` · L849–857 · uses [`monomialSection`](36-monomialDeg-and-1-more.md#frag-bfa79fac), [`spanningExponents`](45-spanningExponents.md#frag-7d3e384c), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`mk_mem_spanningExponents`](46-mk_mem_spanningExponents.md#frag-7d1644ab)</sub>
+<sub>`frag:df3bacd6` · L849–857 · uses [`monomialSection`](36-monomialDeg-and-1-more.md#frag-bfa79fac), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`spanningExponents`](45-spanningExponents.md#frag-7d3e384c), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`mk_mem_spanningExponents`](46-mk_mem_spanningExponents.md#frag-7d1644ab)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

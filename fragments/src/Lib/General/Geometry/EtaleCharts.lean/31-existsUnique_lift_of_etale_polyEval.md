@@ -38,6 +38,7 @@ content_hash: 1f50154b6eb3
 
 **Depends on:**
 - [`polyEval`](28-polyEval-and-1-more.md#frag-9b5e37db)
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsSquareZero`](06-IsSquareZero-and-2-more.md#frag-77c70d27)
 - [`map_aeval_of_forall_eq`](30-map_aeval_of_forall_eq.md#frag-a3eadd45)
 
@@ -64,7 +65,7 @@ lemma existsUnique_lift_of_etale_polyEval (h_et : (polyEval x).Etale) {π : B �
     (hπ : IsSquareZero π) (ζ : R ⟶ A) (b : Fin d → B) (hb : ∀ i : Fin d, π (b i) = ζ (x i)) :
     ∃! s : R ⟶ B, s ≫ π = ζ ∧ ∀ i : Fin d, s (x i) = b i := by
 ```
-<sub>`frag:2117b338` · L562–570 · uses [`polyEval`](28-polyEval-and-1-more.md#frag-9b5e37db), [`IsSquareZero`](06-IsSquareZero-and-2-more.md#frag-77c70d27)</sub>
+<sub>`frag:2117b338` · L562–570 · uses [`polyEval`](28-polyEval-and-1-more.md#frag-9b5e37db), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsSquareZero`](06-IsSquareZero-and-2-more.md#frag-77c70d27)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +102,7 @@ TODO(agent): one line saying what this block is.
     have h_eq : t' = s := h_et.formallyUnramified.ext' π.hom.toRingHom ⟨2, h_sq⟩ t' s (by aesop)
     exact hom_ext (ext fun r ↦ DFunLike.congr_fun h_eq r)
 ```
-<sub>`frag:bb266065` · L572–588 · uses [`polyEval`](28-polyEval-and-1-more.md#frag-9b5e37db), [`map_aeval_of_forall_eq`](30-map_aeval_of_forall_eq.md#frag-a3eadd45)</sub>
+<sub>`frag:bb266065` · L572–588 · uses [`polyEval`](28-polyEval-and-1-more.md#frag-9b5e37db), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`map_aeval_of_forall_eq`](30-map_aeval_of_forall_eq.md#frag-a3eadd45)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

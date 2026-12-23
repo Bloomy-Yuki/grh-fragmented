@@ -44,6 +44,7 @@ content_hash: 9c92ec37415c
 - [`exists_isHodgeFrame`](../../Crystalline/HodgeTateJumps.lean/09-exists_isHodgeFrame.md#frag-dffd8677) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 
 **Used by:**
+- [`exists_map_eq_pow_smul_of_hasInvariantColumns`](36-exists_map_eq_pow_smul_of_hasInvariantColumns.md#frag-35750575)
 - [`IsChartOf.exists_mulVec_extendToBPlus_eq_smul`](39-IsChartOf.exists_mulVec_extendToBPlus_eq_smul.md#frag-0cc9e27e)
 <!-- /frag:links -->
 

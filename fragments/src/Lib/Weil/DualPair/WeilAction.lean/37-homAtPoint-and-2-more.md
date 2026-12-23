@@ -159,7 +159,7 @@ abbrev homBicharacter : ℂ :=
 
 end HomAtPoint
 ```
-<sub>`frag:791c3c51` · L817–822 · uses [`adelicHeisenberg`](../../Construction/WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`homAtPoint`](#frag-e2263a63)</sub>
+<sub>`frag:791c3c51` · L817–822 · uses [`adelicHeisenberg`](../../Construction/WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`homSigns`](../Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`homAtPoint`](#frag-e2263a63), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

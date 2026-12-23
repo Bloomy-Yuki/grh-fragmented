@@ -37,7 +37,7 @@ content_hash: 77683b1633a8
 
 **Depends on:**
 - [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`Ω`, `decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `Ω`, `decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`galUnitsRep`, `principalUnits`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`mem_principalUnits_iff`](02-mem_principalUnits_iff-and-1-more.md#frag-95e371d1)
 
@@ -62,7 +62,7 @@ lemma _root_.New.IsFrob.sub_nsmul_mem_principalUnits (hg : IsFrob B a g)
     (hu : B.valuation ((m • u).toMul : Ω) = 1) :
     galUnitsRep g u - a • u ∈ principalUnits B := by
 ```
-<sub>`frag:697c2fed` · L71–76 · uses [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff), [`principalUnits`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-388c6151)</sub>
+<sub>`frag:697c2fed` · L71–76 · uses [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff), [`principalUnits`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-388c6151)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +89,7 @@ TODO(agent): one line saying what this block is.
   rw [mem_principalUnits_iff]
   simpa [div_sub_one, h_unit] using h_cong
 ```
-<sub>`frag:fc63f6ff` · L78–84 · uses [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`mem_principalUnits_iff`](02-mem_principalUnits_iff-and-1-more.md#frag-95e371d1)</sub>
+<sub>`frag:fc63f6ff` · L78–84 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`mem_principalUnits_iff`](02-mem_principalUnits_iff-and-1-more.md#frag-95e371d1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

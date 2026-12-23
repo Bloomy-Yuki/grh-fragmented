@@ -38,8 +38,10 @@ content_hash: 1860b5ce94bd
 **Depends on:**
 - [`LocField`, `FinPlace.q`, `LocInt`, `ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsTameUnit`](37-IsTameUnit.md#frag-2af580aa)
+- [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `decompGroup`, `Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`valuation_q_lt_one`](../../Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-2f940d39) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
-- [`decompGroup`, `Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`tameGenerator`](33-tameGenerator.md#frag-349ce553)
 - [`localArtin`](../../GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`exists_localArtin_eq_of_mem_inertiaGroup`](24-exists_localArtin_eq_of_mem_inertiaGroup-and-2-more.md#frag-987ba4ce)
@@ -73,7 +75,7 @@ formula (Serre, Local Fields, XIV), which determines the residue of such a unit;
 shown to be a generator. -/
 lemma exists_isTameUnit : ∃ u : (LocField w)ˣ, h.IsTameUnit u := by
 ```
-<sub>`frag:fe582754` · L1136–1144 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`IsTameUnit`](37-IsTameUnit.md#frag-2af580aa)</sub>
+<sub>`frag:fe582754` · L1136–1144 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`IsTameUnit`](37-IsTameUnit.md#frag-2af580aa), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +128,7 @@ end New
 
 end
 ```
-<sub>`frag:546a88f7` · L1146–1178 · uses [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`valuation_q_lt_one`](../../Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-2f940d39), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`tameGenerator`](33-tameGenerator.md#frag-349ce553), [`localArtin`](../../GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9), [`exists_localArtin_eq_of_mem_inertiaGroup`](24-exists_localArtin_eq_of_mem_inertiaGroup-and-2-more.md#frag-987ba4ce), [`exists_isPrimitiveRoot_tameGenerator_smul_div`](34-exists_isPrimitiveRoot_tameGenerator_smul_div-and-1-more.md#frag-a484f7aa) +8 more</sub>
+<sub>`frag:546a88f7` · L1146–1178 · uses [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`valuation_q_lt_one`](../../Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-2f940d39), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`tameGenerator`](33-tameGenerator.md#frag-349ce553) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

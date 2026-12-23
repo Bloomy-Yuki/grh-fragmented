@@ -118,7 +118,7 @@ finite ideles of `E`. -/
 noncomputable abbrev QZChar.ideleChar : (𝔸f E)ˣ →* ℂˣ :=
   expUnit.comp ((abelianLift χ).comp (artinMap Gal(Ω/E)))
 ```
-<sub>`frag:0871e535` · L287–290 · uses [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`expUnit`](../../General/Groups/ProfiniteCharacters.lean/03-expUnit.md#frag-8e957f45), [`QZChar.abelianLift`](../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0), [`artinMap`](../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21), [`Ω`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e)</sub>
+<sub>`frag:0871e535` · L287–290 · uses [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`expUnit`](../../General/Groups/ProfiniteCharacters.lean/03-expUnit.md#frag-8e957f45), [`QZChar.abelianLift`](../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0), [`QZChar`](../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`Ω`](../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`artinMap`](../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

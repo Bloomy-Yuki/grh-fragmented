@@ -41,6 +41,7 @@ content_hash: 8fb2b36e5d6e
 - [`realVac`](../../Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554) · `src/Lib/Weil/Fock/Basic.lean`
 - [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 - [`integral_gauss`](../../../General/Analysis/GaussianIntegral.lean/13-integral_gauss.md#frag-cc67c45e) · `src/Lib/General/Analysis/GaussianIntegral.lean`
+- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 - [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
@@ -105,7 +106,7 @@ TODO(agent): one line saying what this block is.
     ring
   simp_rw [h_square, integral_const_mul, h_gauss, h_parallelogram, mul_assoc]
 ```
-<sub>`frag:9575f1d5` · L368–388 · uses [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342), [`integral_gauss`](../../../General/Analysis/GaussianIntegral.lean/13-integral_gauss.md#frag-cc67c45e), [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929), [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realVac`](../../Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639)</sub>
+<sub>`frag:9575f1d5` · L368–388 · uses [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342), [`integral_gauss`](../../../General/Analysis/GaussianIntegral.lean/13-integral_gauss.md#frag-cc67c45e), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Matrix.IsAccretive`](../../../General/Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929), [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realVac`](../../Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

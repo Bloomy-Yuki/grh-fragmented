@@ -43,6 +43,7 @@ content_hash: 340be53ac372
 - [`ordRat`, `DiscreteUnits.ofBase`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`ofNeZero`](../../../ClassField/GaloisCohomology/KummerCyclicClasses.lean/03-ofNeZero.md#frag-3e30d616) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`exists_rat_place_of_prime`](../../../ClassField/Places/ValuationSubrings.lean/17-exists_rat_place_of_prime.md#frag-642d6fe0) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
+- [`ordRat_ofBase`](../../../ClassField/Places/DecompositionCompletion.lean/31-ordRat_ofBase.md#frag-6c99f8f7) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 
 **Used by:**
 - [`cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiFamily`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/33-cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiF.md#frag-cbb4e35b) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
   rw [h_ofBase, (hv_over B hq_nonunit).ordRat_ofBase, Units.val_mk0, hv_unif, WithZero.log_exp]
   norm_num
 ```
-<sub>`frag:3f14575e` · L315–322 · uses [`exists_rat_place_of_prime`](../../../ClassField/Places/ValuationSubrings.lean/17-exists_rat_place_of_prime.md#frag-642d6fe0), [`ofNeZero`](../../../ClassField/GaloisCohomology/KummerCyclicClasses.lean/03-ofNeZero.md#frag-3e30d616), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DiscreteUnits.ofBase`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5)</sub>
+<sub>`frag:3f14575e` · L315–322 · uses [`exists_rat_place_of_prime`](../../../ClassField/Places/ValuationSubrings.lean/17-exists_rat_place_of_prime.md#frag-642d6fe0), [`ofNeZero`](../../../ClassField/GaloisCohomology/KummerCyclicClasses.lean/03-ofNeZero.md#frag-3e30d616), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`DiscreteUnits.ofBase`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d0cf12b5), [`ordRat_ofBase`](../../../ClassField/Places/DecompositionCompletion.lean/31-ordRat_ofBase.md#frag-6c99f8f7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

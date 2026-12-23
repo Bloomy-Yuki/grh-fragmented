@@ -37,6 +37,8 @@ content_hash: ac0bea931987
 **Source:** [`src/New/UpperBound/Objects/Parameters.lean` L928–937](../../../../../../src/New/UpperBound/Objects/Parameters.lean#L928-L937) · **File overview:** [Parameters.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`BlockIndex.card`](../LabelsAndIndexTypes.lean/17-BlockIndex.card.md#frag-4869377e) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`GridIndex`](02-GridIndex.md#frag-8e6efd31)
 - [`gap`, `t`, `n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -69,7 +71,7 @@ lemma mul_card_gridIndex_add_pow_three_le {i' j' : ℕ} (hi : i ≤ D.m) (hj : j
   grw [D.card_gridIndex_le hi hj, D.card_gridIndex_le hi' hj']
   omega
 ```
-<sub>`frag:0ae2c9fd` · L928–937 · uses [`BlockIndex.card`](../LabelsAndIndexTypes.lean/17-BlockIndex.card.md#frag-4869377e), [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c), [`card_gridIndex_le`](24-card_gridIndex_le.md#frag-3aa64cae)</sub>
+<sub>`frag:0ae2c9fd` · L928–937 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`BlockIndex.card`](../LabelsAndIndexTypes.lean/17-BlockIndex.card.md#frag-4869377e), [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`gap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

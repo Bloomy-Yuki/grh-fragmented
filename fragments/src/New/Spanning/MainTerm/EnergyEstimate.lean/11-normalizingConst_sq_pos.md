@@ -37,6 +37,8 @@ content_hash: 504db91454d5
 
 **Depends on:**
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`normalizingConst`](07-normalizingConst.md#frag-cf78b537)
 - [`Shape.openCellConst`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-8f2308c7) · `src/New/Spanning/Bessel/Basic.lean`
 - [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -67,7 +69,7 @@ lemma normalizingConst_sq_pos [S.IsAdmissible] (kPred : ℕ) :
   unfold normalizingConst
   positivity
 ```
-<sub>`frag:3308a101` · L366–374 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`normalizingConst`](07-normalizingConst.md#frag-cf78b537), [`Shape.openCellConst`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-8f2308c7), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`frameScaleSq`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013), [`Shape.openCellConst_pos`](../../Bessel/Basic.lean/49-Shape.openCellConst_pos.md#frag-097fbb1b), [`frameScaleSq_pos`](../../Unfolding/Setup.lean/09-basisScale_besselFrame-and-5-more.md#frag-610ef8e4)</sub>
+<sub>`frag:3308a101` · L366–374 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`normalizingConst`](07-normalizingConst.md#frag-cf78b537), [`Shape.openCellConst`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-8f2308c7), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`frameScaleSq`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013), [`Shape.openCellConst_pos`](../../Bessel/Basic.lean/49-Shape.openCellConst_pos.md#frag-097fbb1b) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

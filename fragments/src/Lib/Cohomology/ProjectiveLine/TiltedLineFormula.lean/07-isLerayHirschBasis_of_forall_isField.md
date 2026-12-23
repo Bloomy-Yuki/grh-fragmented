@@ -37,7 +37,7 @@ content_hash: b1190c18c65a
 **Source:** [`src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean` L121–217](../../../../../../src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean#L121-L217) · **File overview:** [TiltedLineFormula.lean](README.md)
 
 **Depends on:**
-- [`InvertsPrime`, `locConstAlong`, `TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`InvertsPrime`, `TestOver`, `locConstAlong`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsDetectedAtPoints`](../../ProperBaseChange/Theorem.lean/28-IsDetectedAtPoints.md#frag-810d0351) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`H`, `restrictAlong`, `freeAb`, `reprBy`, `reprMap` …](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -86,7 +86,7 @@ lemma isLerayHirschBasis_of_forall_isField [InvertsPrime A ℓ] {F : AbFunctor D
       IsLerayHirschBasis θ (freeAb (reprBy k))) :
     IsLerayHirschBasis θ (freeAb (reprBy c)) := by
 ```
-<sub>`frag:ce310c7d` · L121–136 · uses [`InvertsPrime`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`IsDetectedAtPoints`](../../ProperBaseChange/Theorem.lean/28-IsDetectedAtPoints.md#frag-810d0351), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`restrictAlong`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`locConstAlong`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-e376fe5f), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`IsLerayHirschBasis`](../../LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-6416372b) +2 more</sub>
+<sub>`frag:ce310c7d` · L121–136 · uses [`InvertsPrime`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`IsDetectedAtPoints`](../../ProperBaseChange/Theorem.lean/28-IsDetectedAtPoints.md#frag-810d0351), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`restrictAlong`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`locConstAlong`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-e376fe5f), [`IsLerayHirschBasis`](../../LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-6416372b) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -43,6 +43,7 @@ content_hash: 552d915fa2ca
 - [`exists_mul_eq_invLastRows_iff`](14-exists_mul_eq_invLastRows_iff.md#frag-24001fd8)
 
 **Used by:**
+- [`turned_tupleAction`](../../../../New/Determinant/AuxiliaryForms/Turns.lean/16-turned_tupleAction.md#frag-48d9e66b) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`integral_modKernel_stackedDetProd`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/21-integral_modKernel_stackedDetProd.md#frag-5d42a59d) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
 <!-- /frag:links -->
 

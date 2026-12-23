@@ -38,6 +38,8 @@ content_hash: a20913d1e63a
 **Depends on:**
 - [`IsHCParam`, `hcParameter`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 - [`columnsY`, `lastEntry`, `twiceBlockEntry`](../Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d) · `src/New/UpperBound/Objects/Weights.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`paramY`](../Parameters.lean/10-signsY-and-3-more.md#frag-52b6087d) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`n`, `t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`sortedParamY`](../Weights.lean/22-sortedParamY.md#frag-798b2bb7) · `src/New/UpperBound/Objects/Weights.lean`
@@ -86,7 +88,7 @@ Harish-Chandra parameter λ + ρ of the weight λ with column numbers `D.columns
 exponent `D.lastEntry D.m`. -/
 lemma isHCParam_paramY : IsHCParam D.columnsY (D.lastEntry D.m) (D.paramY D.m) := by
 ```
-<sub>`frag:ebb8131d` · L587–590 · uses [`IsHCParam`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`columnsY`](../Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d), [`lastEntry`](../Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d), [`paramY`](../Parameters.lean/10-signsY-and-3-more.md#frag-52b6087d)</sub>
+<sub>`frag:ebb8131d` · L587–590 · uses [`IsHCParam`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-3901351a), [`columnsY`](../Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`lastEntry`](../Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d), [`paramY`](../Parameters.lean/10-signsY-and-3-more.md#frag-52b6087d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -143,7 +145,7 @@ TODO(agent): one line saying what this block is.
       ring
     rw [h_entry, D.sortedParamY_block l τ b.isLt]
 ```
-<sub>`frag:7d6dfb8d` · L592–628 · uses [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`sortedParamY`](../Weights.lean/22-sortedParamY.md#frag-798b2bb7), [`hcParameter`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-077bf9b3), [`columnsY`](../Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d), [`lastEntry`](../Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d), [`weightY`](../Weights.lean/25-weightY.md#frag-f3030c70), [`twiceBlockEntry`](../Weights.lean/04-lastEntry-and-3-more.md#frag-5bd39699), [`two_mul_weightY`](../Weights.lean/27-twiceBlockEntry_n_sub_one-and-4-more.md#frag-408fba74) +21 more</sub>
+<sub>`frag:7d6dfb8d` · L592–628 · uses [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`sortedParamY`](../Weights.lean/22-sortedParamY.md#frag-798b2bb7), [`hcParameter`](../../../../Lib/GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-077bf9b3), [`columnsY`](../Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d), [`lastEntry`](../Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d), [`weightY`](../Weights.lean/25-weightY.md#frag-f3030c70) +23 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

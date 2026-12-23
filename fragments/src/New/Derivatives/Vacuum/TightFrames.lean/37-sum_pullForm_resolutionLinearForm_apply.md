@@ -40,6 +40,7 @@ content_hash: e4ef38e769e2
 - [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`resolutionLinearForm`](29-resolutionShift-and-2-more.md#frag-c9db5edd)
 - [`areaScale`](06-areaScale-and-2-more.md#frag-ef0e12ae)
 - [`area_pos`](../../../../Lib/CM/Sigma/Basic.lean/04-area_pos.md#frag-e129ebc3) · `src/Lib/CM/Sigma/Basic.lean`
@@ -72,7 +73,7 @@ lemma sum_pullForm_resolutionLinearForm_apply {M : ℕ} (hw : IsTightFrame w m M
       v =
       star u ⬝ᵥ v := by
 ```
-<sub>`frag:71f260f7` · L849–862 · uses [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7), [`resolutionLinearForm`](29-resolutionShift-and-2-more.md#frag-c9db5edd), [`areaScale`](06-areaScale-and-2-more.md#frag-ef0e12ae)</sub>
+<sub>`frag:71f260f7` · L849–862 · uses [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`IsTightFrame`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-263c68c7), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`resolutionLinearForm`](29-resolutionShift-and-2-more.md#frag-c9db5edd), [`areaScale`](06-areaScale-and-2-more.md#frag-ef0e12ae)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +110,7 @@ TODO(agent): one line saying what this block is.
       simp [sum_prod_type_right, h_term, mul_sum, sum_comm (s := (univ : Finset I))]
     _ = star u ⬝ᵥ v := by simp [hw.sum_mul_conj, hM, dotProduct, sum_prod_type_right]
 ```
-<sub>`frag:34f57a33` · L864–880 · uses [`area_pos`](../../../../Lib/CM/Sigma/Basic.lean/04-area_pos.md#frag-e129ebc3), [`areaScale`](06-areaScale-and-2-more.md#frag-ef0e12ae), [`resolutionLinearForm`](29-resolutionShift-and-2-more.md#frag-c9db5edd), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec)</sub>
+<sub>`frag:34f57a33` · L864–880 · uses [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`area_pos`](../../../../Lib/CM/Sigma/Basic.lean/04-area_pos.md#frag-e129ebc3), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`areaScale`](06-areaScale-and-2-more.md#frag-ef0e12ae), [`resolutionLinearForm`](29-resolutionShift-and-2-more.md#frag-c9db5edd), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

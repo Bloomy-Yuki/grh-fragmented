@@ -39,6 +39,7 @@ content_hash: cdfe8952b070
 - [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsClean`, `weilMatrixCoeff`](06-cosetTerm-and-2-more.md#frag-a1e092f3)
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
@@ -55,6 +56,7 @@ content_hash: cdfe8952b070
 - [`Γ`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-9e19ecdc) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`enorm_mul_height_pow_le`](23-enorm_mul_height_pow_le.md#frag-0bf5dff6)
 - [`integral_conj_theta_mul_theta`](19-integral_conj_theta_mul_theta.md#frag-1fa438cc)
+- [`_root_.MeasureTheory.MeasurePreserving.fubini`](../../../General/Measure/IdempotentKernel.lean/07-_root_.MeasureTheory.MeasurePreserving.fubini.md#frag-8a266f8f) · `src/Lib/General/Measure/IdempotentKernel.lean`
 - [`integral_count_eq_tsum`](../../../Adelic/QuotientMeasure/Basic.lean/15-measurePreserving_count-and-1-more.md#frag-46b6b6cc) · `src/Lib/Adelic/QuotientMeasure/Basic.lean`
 
 **Used by:**
@@ -87,7 +89,7 @@ theorem inner_product_formula (h_rank : 2 * card n < card m) (a b : AutChar E)
     T.petersson (lift (pairThetaKer S T a b) f' y') (lift (pairThetaKer S T a b) f y) =
       T.quotMeasure.real Set.univ * ∫ g : G E s, k g := by
 ```
-<sub>`frag:d106c661` · L558–573 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`IsClean`](06-cosetTerm-and-2-more.md#frag-a1e092f3), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59), [`weilMatrixCoeff`](06-cosetTerm-and-2-more.md#frag-cd72de87), [`petersson`](../../../Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0) +4 more</sub>
+<sub>`frag:d106c661` · L558–573 · uses [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../../Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsClean`](06-cosetTerm-and-2-more.md#frag-a1e092f3), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59), [`weilMatrixCoeff`](06-cosetTerm-and-2-more.md#frag-cd72de87) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -166,7 +168,7 @@ TODO(agent): one line saying what this block is.
         rw [integral_const_mul, ← integral_prod_symm _ hΦ, ← (h_unfold.fubini hΦ).2]
         simp_rw [integral_count_eq_tsum]
 ```
-<sub>`frag:4338b91c` · L575–633 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`θ`](../../../Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`pairWeil`](../../../Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`weilMatrixCoeff`](06-cosetTerm-and-2-more.md#frag-cd72de87), [`exists_doubling_le_height`](21-exists_doubling_le_height.md#frag-311daa06), [`height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c), [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) +8 more</sub>
+<sub>`frag:4338b91c` · L575–633 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`θ`](../../../Weil/Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`Space.hom`](../../../Weil/DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`pairWeil`](../../../Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`weilMatrixCoeff`](06-cosetTerm-and-2-more.md#frag-cd72de87), [`exists_doubling_le_height`](21-exists_doubling_le_height.md#frag-311daa06), [`height`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/08-archCoords-and-4-more.md#frag-82ab918c) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

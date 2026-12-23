@@ -36,11 +36,14 @@ content_hash: e49546527a59
 **Source:** [`src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean` L561–599](../../../../../../src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean#L561-L599) · **File overview:** [IwahoriEigenforms.lean](README.md)
 
 **Depends on:**
+- [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.comap`, `FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsLocalRetraction`](../CommutingHeckeFamilies.lean/16-IsLocalRetraction-and-1-more.md#frag-4448a006) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
 - [`Patching.embedAtSplit`](../../LocalGlobal/LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-7f4e6ebd) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
+- [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`placesAbove`](../CommutingHeckeFamilies.lean/06-placesAbove.md#frag-8addae60) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
 - [`galoisGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-986e42fa) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 - [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -52,7 +55,6 @@ content_hash: e49546527a59
 - [`iterate_adeleMap_apply`](13-iterate_adeleMap_apply.md#frag-3ede781c)
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`twistedNorm`](../Defs.lean/02-twistedNorm.md#frag-36398821) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 - [`map_twistedNorm`](../Defs.lean/07-map_twistedNorm.md#frag-3da732c4) · `src/Lib/GaloisRep/BaseChange/Defs.lean`
 - [`exists_coboundary_proIwahori`](03-exists_coboundary_proIwahori.md#frag-591e8871)
@@ -89,7 +91,7 @@ private lemma cocyclesSplit_comap_proIwahori {τ : Gal(E'/E)} (hτ : τ ≠ 1) (
     CocyclesSplit (Module.finrank E E') (idem (placesAbove E' {u.below E})) (proIwahori.comap ρ)
       (galoisGf τ) := by
 ```
-<sub>`frag:12b36722` · L561–572 · uses [`FinPlace.comap`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`IsLocalRetraction`](../CommutingHeckeFamilies.lean/16-IsLocalRetraction-and-1-more.md#frag-4448a006), [`Patching.embedAtSplit`](../../LocalGlobal/LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-7f4e6ebd), [`placesAbove`](../CommutingHeckeFamilies.lean/06-placesAbove.md#frag-8addae60), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`galoisGf`](../Defs.lean/14-baseChangeGf-and-1-more.md#frag-986e42fa) +4 more</sub>
+<sub>`frag:12b36722` · L561–572 · uses [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace.comap`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-62d65ec4), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`IsLocalRetraction`](../CommutingHeckeFamilies.lean/16-IsLocalRetraction-and-1-more.md#frag-4448a006), [`Patching.embedAtSplit`](../../LocalGlobal/LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-7f4e6ebd) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -135,7 +137,7 @@ TODO(agent): one line saying what this block is.
     rw [idem_smul_eq_iff_mem_trivialOn, ← h_ker, MonoidHom.mem_ker, map_mul, map_mul, map_inv,
       hρ_gal, h_retract, mul_assoc, ht_eq, inv_mul_cancel]
 ```
-<sub>`frag:316c1828` · L574–599 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b), [`exists_isTameAtLevel_intAdeleMap`](../CongruenceLevelMatching.lean/34-exists_isTameAtLevel_intAdeleMap.md#frag-5ae3a93f), [`intAdeleMap`](../CongruenceLevelMatching.lean/26-intAdeleMap.md#frag-b37b1b07), [`iterate_adeleMap_apply`](13-iterate_adeleMap_apply.md#frag-3ede781c), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) +12 more</sub>
+<sub>`frag:316c1828` · L574–599 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b), [`exists_isTameAtLevel_intAdeleMap`](../CongruenceLevelMatching.lean/34-exists_isTameAtLevel_intAdeleMap.md#frag-5ae3a93f), [`intAdeleMap`](../CongruenceLevelMatching.lean/26-intAdeleMap.md#frag-b37b1b07), [`iterate_adeleMap_apply`](13-iterate_adeleMap_apply.md#frag-3ede781c), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91) +14 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

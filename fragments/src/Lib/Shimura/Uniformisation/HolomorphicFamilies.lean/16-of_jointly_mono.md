@@ -42,8 +42,10 @@ content_hash: df4c26c1e102
 - [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`of_isHomogeneousCoords`](15-of_isHomogeneousCoords.md#frag-574e1f5a)
 - [`isProjEmbedding_pi`](../../../General/Geometry/ProjectiveSpace.lean/47-isProjEmbedding_pi.md#frag-ea0157de) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`GermClass`](11-GermClass-and-1-more.md#frag-ac325cf5)
 - [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`landsIn_iInf`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-64588072) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 
 **Used by:**
 - [`UniversalFamily.isHolomorphicImmersionAt_datumPoint`](../../IntegralModel/BallImmersion.lean/07-UniversalFamily.isHolomorphicImmersionAt_datumPoint.md#frag-b99d9269) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
@@ -116,7 +118,7 @@ TODO(agent): one line saying what this block is.
         (lifts_w l (j l)).right (k l) (IsUnit.prod_univ_iff.mp prod_unit l)
       simp [transition_eq, Finset.prod_mul_distrib]
 ```
-<sub>`frag:2cf8c154` · L394–420 · uses [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf), [`of_isHomogeneousCoords`](15-of_isHomogeneousCoords.md#frag-574e1f5a), [`isProjEmbedding_pi`](../../../General/Geometry/ProjectiveSpace.lean/47-isProjEmbedding_pi.md#frag-ea0157de), [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`landsIn_iInf`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-64588072)</sub>
+<sub>`frag:2cf8c154` · L394–420 · uses [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`IsProjEmbedding`](../../../General/Geometry/ProjectiveSpace.lean/24-IsProjEmbedding.md#frag-c0e04fbf), [`of_isHomogeneousCoords`](15-of_isHomogeneousCoords.md#frag-574e1f5a), [`isProjEmbedding_pi`](../../../General/Geometry/ProjectiveSpace.lean/47-isProjEmbedding_pi.md#frag-ea0157de), [`GermClass`](11-GermClass-and-1-more.md#frag-ac325cf5), [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`landsIn_iInf`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-64588072), [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

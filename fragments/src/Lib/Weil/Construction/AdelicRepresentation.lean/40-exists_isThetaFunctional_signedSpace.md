@@ -36,13 +36,18 @@ content_hash: 73473bcb55ba
 **Source:** [`src/Lib/Weil/Construction/AdelicRepresentation.lean` L888–959](../../../../../../src/Lib/Weil/Construction/AdelicRepresentation.lean#L888-L959) · **File overview:** [AdelicRepresentation.lean](README.md)
 
 **Depends on:**
+- [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`heisenbergOp`, `vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`lineTheta`](39-lineTheta.md#frag-d8377db7)
+- [`IsThetaFunctional`](25-IsRatInvariant-and-1-more.md#frag-0e4aa9a1)
+- [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`hasSum_modelInner`](31-hasSum_modelInner.md#frag-c7141ac4)
 - [`adelicHeisenberg_beta_eq_prod`](15-adelicHeisenberg_beta_eq_prod.md#frag-da37210e)
 - [`vacuumFn_eq_prod`](16-vacuumFn_eq_prod.md#frag-02630258)
 - [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Rep`](../HeisenbergModel.lean/03-Rep.md#frag-1119c5ba) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`exists_isThetaFunctional`](35-exists_isThetaFunctional.md#frag-15c689c1)
 
 **Used by:**
 - [`rawTheta`](42-rawTheta-and-1-more.md#frag-75ebf9b8)
@@ -71,7 +76,7 @@ lemma exists_isThetaFunctional_signedSpace :
       (signedSpace E s).IsThetaFunctional θ ∧
       ∀ x : n → 𝔸 E, θ (heisenbergOp x IsVacuum.vacElem) = ∏ i : n, lineTheta (s i) (x i) := by
 ```
-<sub>`frag:fd8c7fd9` · L888–897 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696), [`lineTheta`](39-lineTheta.md#frag-d8377db7)</sub>
+<sub>`frag:fd8c7fd9` · L888–897 · uses [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696), [`lineTheta`](39-lineTheta.md#frag-d8377db7), [`IsThetaFunctional`](25-IsRatInvariant-and-1-more.md#frag-0e4aa9a1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -152,7 +157,7 @@ TODO(agent): one line saying what this block is.
     rw [star_mul', mul_mul_mul_comm, hc_norm, one_mul]
   exact (congrArg _ (funext h_norm)).trans h_mean
 ```
-<sub>`frag:c62b714d` · L899–959 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696), [`lineTheta`](39-lineTheta.md#frag-d8377db7), [`adelicHeisenberg_beta_eq_prod`](15-adelicHeisenberg_beta_eq_prod.md#frag-da37210e), [`vacuumFn_eq_prod`](16-vacuumFn_eq_prod.md#frag-02630258), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`Rep`](../HeisenbergModel.lean/03-Rep.md#frag-1119c5ba)</sub>
+<sub>`frag:c62b714d` · L899–959 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`heisenbergOp`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-34239bae), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696), [`IsVacuum.Model`](../HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`modelInner`](../HeisenbergModel.lean/21-modelInner.md#frag-90af4dad), [`lineTheta`](39-lineTheta.md#frag-d8377db7), [`hasSum_modelInner`](31-hasSum_modelInner.md#frag-c7141ac4), [`adelicHeisenberg_beta_eq_prod`](15-adelicHeisenberg_beta_eq_prod.md#frag-da37210e) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

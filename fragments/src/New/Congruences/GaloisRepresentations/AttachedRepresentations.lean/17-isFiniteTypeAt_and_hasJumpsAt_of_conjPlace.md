@@ -39,6 +39,8 @@ content_hash: bf9d015a4224
 **Depends on:**
 - [`_root_.New.GalRep`, `IsFiniteTypeAt`, `PolyKillsAt`, `PadicPlaceEmbedding`, `decompRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ClosurePlace`, `Ω`, `decompGroup`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsConjSelfDual`](../SelmerHypotheses.lean/15-IsConjSelfDual.md#frag-83412e9c) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`conjPlace`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/34-conjPlace.md#frag-76b9f220) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
@@ -54,6 +56,8 @@ content_hash: bf9d015a4224
 - [`isTraceNondeg_transpose_inv`](15-isTraceNondeg_transpose_inv.md#frag-a7b6d76d)
 - [`AbsGal`](../SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`conjGal_conjGal`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/32-idOrConjInv_true-and-5-more.md#frag-d445d8c1) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
+- [`IsTraceNondeg.exists_conj_of_trace_eq`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/18-IsTraceNondeg.exists_conj_of_trace_eq.md#frag-8d8d3554) · `src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`
+- [`IsTraceNondeg.hasSemiprimeSpan`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/16-IsTraceNondeg.hasSemiprimeSpan.md#frag-fbba72ab) · `src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`
 - [`cyclotomicInv`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-9ab393c2) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`JumpsRelAt`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/03-JumpsRelAt.md#frag-dcd27ca1) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`New.GaloisRep.local_clauses_of_retract`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/24-New.GaloisRep.local_clauses_of_retract.md#frag-847cc4aa) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
@@ -67,6 +71,7 @@ content_hash: bf9d015a4224
 - [`IsKilledBy`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`cyclotomicChar_eq_one_of_mem_inertiaGroup`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/16-cyclotomicChar_eq_one_of_mem_inertiaGroup.md#frag-83cb4205) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`count_jumps_comp_star`](16-count_jumps_comp_star.md#frag-46e5b04f)
+- [`eq_pow_of_isFrob`](../../../../Lib/ClassField/Places/TameInertia.lean/21-eq_pow_of_isFrob.md#frag-0a4052d6) · `src/Lib/ClassField/Places/TameInertia.lean`
 - [`isWeilPair_zero_iff`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/07-isWeilPair_zero_iff.md#frag-fe2fa7a2) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 
 **Used by:**
@@ -101,7 +106,7 @@ theorem isFiniteTypeAt_and_hasJumpsAt_of_conjPlace {R : GalRep ℓ D.E m} {k : �
     ∀ s ∈ inertiaGroup Gal(Ω/D.E) (conjPlace A), ∀ Q : (PadicAlgCl ℓ)[X],
       PolyKillsAt R (conjPlace A) s Q → PolyKillsAt R A (conjGal s⁻¹) Q := by
 ```
-<sub>`frag:07952081` · L485–500 · uses [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsConjSelfDual`](../SelmerHypotheses.lean/15-IsConjSelfDual.md#frag-83412e9c), [`IsFiniteTypeAt`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-0467cd5e), [`conjPlace`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/34-conjPlace.md#frag-76b9f220), [`Weight`](../../../../Lib/GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`HasJumpsAt`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/04-HasJumpsAt-and-1-more.md#frag-b7aa44d1) +5 more</sub>
+<sub>`frag:07952081` · L485–500 · uses [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ClosurePlace`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsConjSelfDual`](../SelmerHypotheses.lean/15-IsConjSelfDual.md#frag-83412e9c), [`IsFiniteTypeAt`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-0467cd5e), [`conjPlace`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/34-conjPlace.md#frag-76b9f220) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -181,7 +186,7 @@ TODO(agent): one line saying what this block is.
         (hn.eq_pow_of_isFrob (H.isWeilPair_zero_iff.2 (inv_mem hs)))
       apply (h_adm H).2 hn.inv (@h.2 H _ _ hn.inv)
 ```
-<sub>`frag:4c6134ec` · L502–561 · uses [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`transposeGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`New.twistByChar`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/20-New.twistByChar.md#frag-ce4104f1), [`cyclotomicCharIn`](../../../../Lib/ClassField/Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-0ad049d1), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`New.IsTraceNondeg`](../../../../Lib/General/LinearAlgebra/MatrixPolynomials.lean/04-New.IsTraceNondeg-and-1-more.md#frag-b1a96be8), [`isTraceNondeg_transpose_inv`](15-isTraceNondeg_transpose_inv.md#frag-a7b6d76d) +23 more</sub>
+<sub>`frag:4c6134ec` · L502–561 · uses [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`transposeGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`New.twistByChar`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/20-New.twistByChar.md#frag-ce4104f1), [`cyclotomicCharIn`](../../../../Lib/ClassField/Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-0ad049d1), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) +28 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

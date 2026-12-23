@@ -37,6 +37,7 @@ content_hash: 388d2e5e66e9
 
 **Depends on:**
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`besselLength_le_norm_inv_mul_mul_besselLength`](13-besselLength_le_norm_inv_mul_mul_besselLength.md#frag-c3df2119)
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -56,7 +57,7 @@ subgroup `besselS`, is a continuous function of `y` in the unitary group `𝔰.G
 @[fun_prop]
 lemma continuous_besselLength : Continuous (besselLength : 𝔰.G₁ → ℝ) := by
 ```
-<sub>`frag:3b71ee9d` · L174–177 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22)</sub>
+<sub>`frag:3b71ee9d` · L174–177 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +91,7 @@ end New
 
 end SizeFunction
 ```
-<sub>`frag:e82712e8` · L179–192 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselLength_le_norm_inv_mul_mul_besselLength`](13-besselLength_le_norm_inv_mul_mul_besselLength.md#frag-c3df2119)</sub>
+<sub>`frag:e82712e8` · L179–192 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`besselLength_le_norm_inv_mul_mul_besselLength`](13-besselLength_le_norm_inv_mul_mul_besselLength.md#frag-c3df2119)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

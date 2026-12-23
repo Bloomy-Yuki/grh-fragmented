@@ -35,7 +35,9 @@ content_hash: 0fbfa55878f9
 <!-- frag:links -->
 **Source:** [`src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean` L485–491](../../../../../../src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean#L485-L491) · **File overview:** [MultiplicativeNorm.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0) · `src/Lib/Shimura/GoodReduction/GaussSums.lean`
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
 - [`hasShiftBound_one_of_ker`](20-hasShiftBound_one_of_ker.md#frag-1e82d6cb)
@@ -58,7 +60,7 @@ theorem _root_.NNReal.sq_le_of_le_max_sqrt_mul {S T ρ : ℝ≥0} (hρ : ρ < 1)
   intro h_lt
   exact (max_lt h_lt (mul_lt_of_lt_one_left (pos_of_gt h_lt) hρ)).not_ge h_le
 ```
-<sub>`frag:2b750712` · L485–491</sub>
+<sub>`frag:2b750712` · L485–491 · uses [`IsHermitianAction`](../GaussSums.lean/02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,9 +37,12 @@ content_hash: cc4b9e00bc1a
 **Source:** [`src/New/Spanning/Unfolding/AmplitudeSums.lean` L922–935](../../../../../../src/New/Spanning/Unfolding/AmplitudeSums.lean#L922-L935) · **File overview:** [AmplitudeSums.lean](README.md)
 
 **Depends on:**
-- [`Classes`, `ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Classes`, `ResidueGL`, `G`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsStable`, `Agrees`](../Setup.lean/33-ideleM-and-4-more.md#frag-8a125326) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76) · `src/New/Spanning/Bessel/Basic.lean`
 - [`amplitudeSum_besselU_mul`](35-amplitudeSum_besselU_mul.md#frag-45ca6a43)
 
 **Used by:**
@@ -70,7 +73,7 @@ lemma amplitudeSum_eq_zero_of_not_agrees (c : S.Classes) (s : S.ResidueGL) (c' :
 
 end GeneralBlocks
 ```
-<sub>`frag:baa70dfc` · L922–935 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`IsStable`](../Setup.lean/33-ideleM-and-4-more.md#frag-8a125326), [`Agrees`](../Setup.lean/33-ideleM-and-4-more.md#frag-42b11419), [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`amplitudeSum_besselU_mul`](35-amplitudeSum_besselU_mul.md#frag-45ca6a43)</sub>
+<sub>`frag:baa70dfc` · L922–935 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`IsStable`](../Setup.lean/33-ideleM-and-4-more.md#frag-8a125326), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Agrees`](../Setup.lean/33-ideleM-and-4-more.md#frag-42b11419), [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

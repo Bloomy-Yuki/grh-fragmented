@@ -43,7 +43,9 @@ content_hash: 576d173cc176
 - [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.blockEmb`](../../../Weil/Construction/ProductsAndTransport.lean/02-G.blockEmb.md#frag-16ea2710) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
+- [`IsAutomorphic`](../Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`fst_blockEmb_one_one`](03-fst_blockEmb_one_one-and-2-more.md#frag-df31d2a4)
+- [`isAutomorphic_algFormCoeff`](../AutomorphicAsAlgebraic.lean/05-isAutomorphic_algFormCoeff.md#frag-b4d46207) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
 
 **Used by:**
 - [`integral_algFormCoeff_blockEmb`](06-integral_algFormCoeff_blockEmb.md#frag-b823f997)
@@ -71,7 +73,7 @@ lemma isAutomorphic_algFormCoeff_blockEmb {σ : ι ⊕ Unit ≃ X}
     (stdSpace E ι).IsAutomorphic
       fun h : G E (1 : ι → ℤˣ) ↦ algFormCoeff 1 t ψ (G.blockEmb hσ (h, 1, u)) := by
 ```
-<sub>`frag:71e7f1b2` · L80–91 · uses [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`AlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`algFormCoeff`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-977d2b45), [`G.blockEmb`](../../../Weil/Construction/ProductsAndTransport.lean/02-G.blockEmb.md#frag-16ea2710)</sub>
+<sub>`frag:71e7f1b2` · L80–91 · uses [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`AlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`algFormCoeff`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-977d2b45), [`G.blockEmb`](../../../Weil/Construction/ProductsAndTransport.lean/02-G.blockEmb.md#frag-16ea2710), [`IsAutomorphic`](../Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +110,7 @@ TODO(agent): one line saying what this block is.
       _ = algFormCoeff 1 t ψ (j (g, 1, u) * (1, jf k)) := by simp [← j_fin, ← map_mul]
       _ = algFormCoeff 1 t ψ (j (g, 1, u)) := h_level (jf k) hk _
 ```
-<sub>`frag:b8d43944` · L93–109 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.blockEmb`](../../../Weil/Construction/ProductsAndTransport.lean/02-G.blockEmb.md#frag-16ea2710), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`fst_blockEmb_one_one`](03-fst_blockEmb_one_one-and-2-more.md#frag-df31d2a4), [`algFormCoeff`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-977d2b45)</sub>
+<sub>`frag:b8d43944` · L93–109 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.blockEmb`](../../../Weil/Construction/ProductsAndTransport.lean/02-G.blockEmb.md#frag-16ea2710), [`stdSpace`](../../Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`fst_blockEmb_one_one`](03-fst_blockEmb_one_one-and-2-more.md#frag-df31d2a4), [`algFormCoeff`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-977d2b45), [`isAutomorphic_algFormCoeff`](../AutomorphicAsAlgebraic.lean/05-isAutomorphic_algFormCoeff.md#frag-b4d46207)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

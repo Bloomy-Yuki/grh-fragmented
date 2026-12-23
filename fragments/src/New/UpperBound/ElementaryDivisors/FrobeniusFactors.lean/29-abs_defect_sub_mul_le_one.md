@@ -39,9 +39,11 @@ content_hash: f6f43cc9842f
 **Depends on:**
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`q`, `defectWeight`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`one_lt_q`](../TwistingData.lean/08-one_lt_P-and-1-more.md#frag-4617ac25) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`abs_weight_defectWeight_le`](../TwistingData.lean/20-abs_weight_defectWeight_le.md#frag-b12ff6f3) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`Monomials.degree_eq`](../../../../Lib/GLn/SchurModule/Basic.lean/20-linSubst_eq_bind1-and-6-more.md#frag-2c9e0a25) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
 - [`abs_defect_sub_copyWeight_le`](30-abs_defect_sub_copyWeight_le.md#frag-466632cc)
@@ -69,7 +71,7 @@ lemma abs_defect_sub_mul_le_one (i : ZMod N) (β : Exponents N k n) (hn : 2 * n 
   rw [show Δ - (1 - 1 / T.q) * Δ = Δ / T.q by ring, abs_div, abs_of_pos hq, div_le_one hq]
   exact h_size.trans (by exact_mod_cast hn)
 ```
-<sub>`frag:345728cb` · L758–769 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c), [`defectWeight`](../TwistingData.lean/05-P-and-9-more.md#frag-ebf857df), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0), [`one_lt_q`](../TwistingData.lean/08-one_lt_P-and-1-more.md#frag-4617ac25), [`abs_weight_defectWeight_le`](../TwistingData.lean/20-abs_weight_defectWeight_le.md#frag-b12ff6f3)</sub>
+<sub>`frag:345728cb` · L758–769 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`q`](../TwistingData.lean/05-P-and-9-more.md#frag-0a548f0c), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`defectWeight`](../TwistingData.lean/05-P-and-9-more.md#frag-ebf857df), [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0), [`one_lt_q`](../TwistingData.lean/08-one_lt_P-and-1-more.md#frag-4617ac25), [`abs_weight_defectWeight_le`](../TwistingData.lean/20-abs_weight_defectWeight_le.md#frag-b12ff6f3), [`Monomials.degree_eq`](../../../../Lib/GLn/SchurModule/Basic.lean/20-linSubst_eq_bind1-and-6-more.md#frag-2c9e0a25)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

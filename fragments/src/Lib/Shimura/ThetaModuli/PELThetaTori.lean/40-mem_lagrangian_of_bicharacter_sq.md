@@ -37,7 +37,11 @@ content_hash: 8fc05f22e1b8
 **Source:** [`src/Lib/Shimura/ThetaModuli/PELThetaTori.lean` L783–831](../../../../../../src/Lib/Shimura/ThetaModuli/PELThetaTori.lean#L783-L831) · **File overview:** [PELThetaTori.lean](README.md)
 
 **Depends on:**
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
 - [`bicharacter`](38-bicharacter.md#frag-a492f247)
+- [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e)
+- [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`torsionLift_mem_latticeOver`](36-sub_mem_periodLattice_iff-and-1-more.md#frag-f8374d3d)
 - [`torsionLift`, `latticeOver`](23-latticeOver-and-4-more.md#frag-c34e8c85)
 - [`dualLattice_inf_latticeOver_top`](25-dualLattice_inf_latticeOver_top.md#frag-81a8d4fe)
@@ -71,7 +75,7 @@ lemma mem_lagrangian_of_bicharacter_sq
       x.bicharacter (x.torsionLift_mem_latticeOver s) l ^ 2 = 1) :
     ↑s ∈ D.lagrangian := by
 ```
-<sub>`frag:cdc36a4a` · L783–789 · uses [`bicharacter`](38-bicharacter.md#frag-a492f247), [`torsionLift_mem_latticeOver`](36-sub_mem_periodLattice_iff-and-1-more.md#frag-f8374d3d)</sub>
+<sub>`frag:cdc36a4a` · L783–789 · uses [`PEL`](03-PEL.md#frag-2cefcf8f), [`bicharacter`](38-bicharacter.md#frag-a492f247), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`torsionLift_mem_latticeOver`](36-sub_mem_periodLattice_iff-and-1-more.md#frag-f8374d3d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -132,7 +136,7 @@ TODO(agent): one line saying what this block is.
   push_cast
   linarith
 ```
-<sub>`frag:05f11103` · L791–831 · uses [`torsionLift`](23-latticeOver-and-4-more.md#frag-c34e8c85), [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`dualLattice_inf_latticeOver_top`](25-dualLattice_inf_latticeOver_top.md#frag-81a8d4fe), [`frameTorsionClass`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243), [`PEL.lagrangian_le_dualTorsion`](18-PEL.lagrangian_le_dualTorsion.md#frag-20224d10), [`dualLattice_periodLattice`](34-dualLattice_periodLattice.md#frag-7966289a), [`card_nsmul_mem_periodLattice`](28-toAddSubgroup_latticeOver-and-2-more.md#frag-47f05265), [`torsionLift_mem_latticeOver`](36-sub_mem_periodLattice_iff-and-1-more.md#frag-f8374d3d) +6 more</sub>
+<sub>`frag:05f11103` · L791–831 · uses [`torsionLift`](23-latticeOver-and-4-more.md#frag-c34e8c85), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`dualLattice_inf_latticeOver_top`](25-dualLattice_inf_latticeOver_top.md#frag-81a8d4fe), [`frameTorsionClass`](../../Uniformisation/AdelicFrames.lean/16-cmEmbedding-and-4-more.md#frag-9628e243) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

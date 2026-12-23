@@ -40,6 +40,9 @@ content_hash: 6f52711746f4
 
 **Depends on:**
 - [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`pointsOver`, `standardDepth`, `stopOrders`](12-inclKer-and-9-more.md#frag-c719f4fb)
@@ -107,7 +110,7 @@ def standardPoints (S : PairingSide O) (c : S.paramLattice) (i : k.Letter) (e t 
     Set S.extensionLattice.Ambient :=
   S.pointsOver c i e (raisedOrdersAtZero (-η)) (standardDepth t η l)
 ```
-<sub>`frag:188ba744` · L312–316 · uses [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`pointsOver`](12-inclKer-and-9-more.md#frag-c719f4fb), [`raisedOrdersAtZero`](02-FitsWindows-and-2-more.md#frag-b6ac66cd), [`standardDepth`](12-inclKer-and-9-more.md#frag-0bcb30c2)</sub>
+<sub>`frag:188ba744` · L312–316 · uses [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`pointsOver`](12-inclKer-and-9-more.md#frag-c719f4fb), [`raisedOrdersAtZero`](02-FitsWindows-and-2-more.md#frag-b6ac66cd) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -132,7 +135,7 @@ def stopPoints (S : PairingSide O) (c : S.paramLattice) (i : k.Letter) (e η l :
     Set S.extensionLattice.Ambient :=
   S.pointsOver c i e (stopOrders η l) (stopOrders η l)
 ```
-<sub>`frag:f31b7ae6` · L319–323 · uses [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`pointsOver`](12-inclKer-and-9-more.md#frag-c719f4fb), [`stopOrders`](12-inclKer-and-9-more.md#frag-788eb7d4)</sub>
+<sub>`frag:f31b7ae6` · L319–323 · uses [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`pointsOver`](12-inclKer-and-9-more.md#frag-c719f4fb), [`stopOrders`](12-inclKer-and-9-more.md#frag-788eb7d4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

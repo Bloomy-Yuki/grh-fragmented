@@ -37,6 +37,7 @@ content_hash: 7c353e2bd083
 **Source:** [`src/Lib/PadicHodge/Characters.lean` L897–915](../../../../../src/Lib/PadicHodge/Characters.lean#L897-L915) · **File overview:** [Characters.lean](README.md)
 
 **Depends on:**
+- [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsWeilPair`](../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsKilledBy`, `coeffEnd`](../Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsPotentiallyCrystalline`](../Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
@@ -71,7 +72,7 @@ lemma isKilledBy_X_sub_C_of_unramified_char (h_emb : IsOpenEmbedding 𝒥.toGp) 
     (hρ : ∀ (g : Γ) (x : T), ρ g x = (ν g).val • x) {s : Γ} {k : ℕ} (hs : IsWeilPair (toGp s) k) :
     IsKilledBy ρ s k (X - C (ν s).val) := by
 ```
-<sub>`frag:9d14804d` · L897–904 · uses [`IsWeilPair`](../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`IsKilledBy`](../Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68)</sub>
+<sub>`frag:9d14804d` · L897–904 · uses [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`IsWeilPair`](../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`IsKilledBy`](../Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

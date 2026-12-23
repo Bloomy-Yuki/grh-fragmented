@@ -37,13 +37,22 @@ content_hash: baed1752b41a
 **Source:** [`src/Lib/Shimura/ArcExtension.lean` L260–295](../../../../../src/Lib/Shimura/ArcExtension.lean#L260-L295) · **File overview:** [ArcExtension.lean](README.md)
 
 **Depends on:**
+- [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`Uniformisation`](../Uniformisation/HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`ThetaTori.LatticeForm`](../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`pow`](../../General/Geometry/ProjectiveSpace.lean/43-pow.md#frag-336ab386) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`IsTranslationLift`, `coordSection`](../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-3a766c7c) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`IsLinearSystem`](../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`RealComplexForm.riemannPhase`](../ComplexTheta/AppellHumbertData.lean/07-RealComplexForm.riemannForm-and-1-more.md#frag-88c21fe8) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`thetaEval`](07-thetaEval.md#frag-357482b5)
 - [`pow`](../Uniformisation/HolomorphicFamilies.lean/35-pow.md#frag-0145a273) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`thetaEval_injective`](10-thetaEval_injective.md#frag-2d9d708d)
 - [`exists_thetaEval_eq_smul_thetaShift`](11-exists_thetaEval_eq_smul_thetaShift.md#frag-14e34086)
 - [`thetaEval_coordSection`](09-thetaEval_coordSection.md#frag-2100faf3)
+- [`RealComplexForm.thetaShift`](../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-9f8027c5) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`exists_ne_zero`](../../General/Geometry/ProjectiveSpace.lean/21-mul-and-2-more.md#frag-1578e616) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 
 **Used by:**
 - [`exists_fourierChar_riemannForm_eq_ψf_xiForm`](../Uniformisation/ModelExists.lean/02-exists_fourierChar_riemannForm_eq_-f_xiForm.md#frag-d45b0b98) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
@@ -72,7 +81,7 @@ lemma lift_commutator_iff_weil_pairing {m : ℕ} {a b : V} {c : O}
         Φ (Ψ (coordSection l i)) = c • Ψ (Φ (coordSection l i))) ↔
       algebraMap O ℂ c = (m • B).riemannPhase a b := by
 ```
-<sub>`frag:778d20a9` · L260–271 · uses [`pow`](../../General/Geometry/ProjectiveSpace.lean/43-pow.md#frag-336ab386), [`IsTranslationLift`](../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-3a766c7c), [`coordSection`](../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-c866a1c5)</sub>
+<sub>`frag:778d20a9` · L260–271 · uses [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582), [`Uniformisation`](../Uniformisation/HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311), [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`ThetaTori.LatticeForm`](../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`pow`](../../General/Geometry/ProjectiveSpace.lean/43-pow.md#frag-336ab386), [`IsTranslationLift`](../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-3a766c7c), [`coordSection`](../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-c866a1c5) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +124,7 @@ TODO(agent): one line saying what this block is.
     intro hc
     simp [← hT_inj.eq_iff, h_comm_T, ← hc]
 ```
-<sub>`frag:4ae61a55` · L273–295 · uses [`pow`](../../General/Geometry/ProjectiveSpace.lean/43-pow.md#frag-336ab386), [`thetaEval`](07-thetaEval.md#frag-357482b5), [`pow`](../Uniformisation/HolomorphicFamilies.lean/35-pow.md#frag-0145a273), [`thetaEval_injective`](10-thetaEval_injective.md#frag-2d9d708d), [`exists_thetaEval_eq_smul_thetaShift`](11-exists_thetaEval_eq_smul_thetaShift.md#frag-14e34086), [`coordSection`](../ThetaGroup.lean/03-IsSectionLift-and-2-more.md#frag-c866a1c5), [`thetaEval_coordSection`](09-thetaEval_coordSection.md#frag-2100faf3)</sub>
+<sub>`frag:4ae61a55` · L273–295 · uses [`pow`](../../General/Geometry/ProjectiveSpace.lean/43-pow.md#frag-336ab386), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`thetaEval`](07-thetaEval.md#frag-357482b5), [`pow`](../Uniformisation/HolomorphicFamilies.lean/35-pow.md#frag-0145a273), [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582), [`Uniformisation`](../Uniformisation/HolomorphicFamilies.lean/09-Uniformisation.md#frag-84139311), [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`ThetaTori.LatticeForm`](../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

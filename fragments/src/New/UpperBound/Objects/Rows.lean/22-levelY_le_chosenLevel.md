@@ -37,6 +37,9 @@ content_hash: 9796b262816b
 
 **Depends on:**
 - [`levelY`](21-levelY.md#frag-3dee62af)
+- [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`chosenLevel`](../LiftChains.lean/25-chosenLevel.md#frag-8c43dd59) · `src/New/UpperBound/Objects/LiftChains.lean`
 
 **Used by:**
@@ -61,7 +64,7 @@ chosen places. -/
 lemma levelY_le_chosenLevel : levelY ϑ j ≤ D.chosenLevel :=
   Subgroup.map_mono fun _ hk ↦ funext fun i ↦ congrFun hk (.inl i)
 ```
-<sub>`frag:a4b85742` · L399–402 · uses [`levelY`](21-levelY.md#frag-3dee62af), [`chosenLevel`](../LiftChains.lean/25-chosenLevel.md#frag-8c43dd59)</sub>
+<sub>`frag:a4b85742` · L399–402 · uses [`levelY`](21-levelY.md#frag-3dee62af), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`chosenLevel`](../LiftChains.lean/25-chosenLevel.md#frag-8c43dd59)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

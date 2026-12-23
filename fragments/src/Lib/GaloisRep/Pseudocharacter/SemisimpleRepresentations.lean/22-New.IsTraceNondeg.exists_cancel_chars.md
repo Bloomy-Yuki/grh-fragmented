@@ -44,6 +44,7 @@ content_hash: 90b859c1337e
 - [`isIdempotentElem_map_piMatrixUnit`](08-isIdempotentElem_map_piMatrixUnit.md#frag-6899181c)
 - [`trace_of_idempotent`](07-eq_zero_iff_trace_eq_zero_of_isIdempotentElem-and-1-more.md#frag-8fbbc24a)
 - [`exists_rep_of_trace`](10-exists_rep_of_trace.md#frag-68c01274)
+- [`IsTraceNondeg.hasSemiprimeSpan`](16-IsTraceNondeg.hasSemiprimeSpan.md#frag-fbba72ab)
 
 **Used by:**
 - [`New.GaloisRep.Attached.exists_attached_of_mul_prod`](../../Main/AllRanks.lean/09-New.GaloisRep.Attached.exists_attached_of_mul_prod.md#frag-fd2e9470) · `src/Lib/GaloisRep/Main/AllRanks.lean`
@@ -151,7 +152,7 @@ TODO(agent): one line saying what this block is.
 
 end CharacterCancellation
 ```
-<sub>`frag:8896b72e` · L503–564 · uses [`HasSemiprimeSpan`](14-HasSemiprimeSpan.md#frag-97ac6bcc), [`PiMatrix`](02-PiMatrix.md#frag-584dfbd8), [`piMatrixUnit`](04-piMatrixUnit.md#frag-4753d62f), [`exists_wedderburn`](15-exists_wedderburn.md#frag-fffd8927), [`isIdempotentElem_map_piMatrixUnit`](08-isIdempotentElem_map_piMatrixUnit.md#frag-6899181c), [`trace_of_idempotent`](07-eq_zero_iff_trace_eq_zero_of_isIdempotentElem-and-1-more.md#frag-8fbbc24a), [`exists_rep_of_trace`](10-exists_rep_of_trace.md#frag-68c01274)</sub>
+<sub>`frag:8896b72e` · L503–564 · uses [`HasSemiprimeSpan`](14-HasSemiprimeSpan.md#frag-97ac6bcc), [`PiMatrix`](02-PiMatrix.md#frag-584dfbd8), [`piMatrixUnit`](04-piMatrixUnit.md#frag-4753d62f), [`exists_wedderburn`](15-exists_wedderburn.md#frag-fffd8927), [`isIdempotentElem_map_piMatrixUnit`](08-isIdempotentElem_map_piMatrixUnit.md#frag-6899181c), [`trace_of_idempotent`](07-eq_zero_iff_trace_eq_zero_of_isIdempotentElem-and-1-more.md#frag-8fbbc24a), [`exists_rep_of_trace`](10-exists_rep_of_trace.md#frag-68c01274), [`IsTraceNondeg.hasSemiprimeSpan`](16-IsTraceNondeg.hasSemiprimeSpan.md#frag-fbba72ab)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

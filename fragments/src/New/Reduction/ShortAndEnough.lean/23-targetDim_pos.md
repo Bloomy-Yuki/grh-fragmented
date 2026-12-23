@@ -37,6 +37,8 @@ The target is not zero: $\dim(\text{target forms})\gt 0$. This is needed because
 
 **Depends on:**
 - [`targetDim`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c55362ea) · `src/New/UpperBound/Objects/Rows.lean`
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`finrank_targetForms_ne_zero`](../../Spanning/SecondMoment/SpanningTheorem.lean/19-finrank_targetForms_ne_zero.md#frag-0456148f) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
 
 **Used by:**
@@ -55,7 +57,7 @@ The target is nonzero.
 ```lean4
 lemma targetDim_pos : 0 < D.targetDim := D.finrank_targetForms_ne_zero.pos
 ```
-<sub>`frag:21a42569` · L441–441 · uses [`targetDim`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c55362ea), [`finrank_targetForms_ne_zero`](../../Spanning/SecondMoment/SpanningTheorem.lean/19-finrank_targetForms_ne_zero.md#frag-0456148f)</sub>
+<sub>`frag:21a42569` · L441–441 · uses [`targetDim`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c55362ea), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`finrank_targetForms_ne_zero`](../../Spanning/SecondMoment/SpanningTheorem.lean/19-finrank_targetForms_ne_zero.md#frag-0456148f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

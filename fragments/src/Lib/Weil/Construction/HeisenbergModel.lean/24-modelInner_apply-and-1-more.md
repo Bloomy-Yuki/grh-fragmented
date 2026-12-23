@@ -37,15 +37,21 @@ content_hash: 86d3447699c0
 
 **Depends on:**
 - [`modelInner`](21-modelInner.md#frag-90af4dad)
+- [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3)
+- [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)
 
 **Used by:**
 - [`modelInner_heisenbergOp`](25-modelInner_heisenbergOp.md#frag-7c5541f8)
 - [`modelInner_heisenbergOp_vacElem`](26-modelInner_heisenbergOp_vacElem.md#frag-6814432f)
 - [`modelInner_self`](27-modelInner_self.md#frag-4f82929c)
 - [`OrthogonalSum.modelInner_tmul`](../WeilOperators.lean/26-OrthogonalSum.modelInner_tmul.md#frag-cf4bfb8f) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`fockInner_piTensor`](../../Fock/Basic.lean/34-piTensor_apply-and-2-more.md#frag-ba641a15) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realConv_holMinorsPi_eq_zero_of_lift_eq_zero`](../../../SiegelWeil/Reproduction.lean/08-realConv_holMinorsPi_eq_zero_of_lift_eq_zero.md#frag-db9a637a) · `src/Lib/SiegelWeil/Reproduction.lean`
 - [`dataInner_vacElem_rho_vacElem`](../AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-c8273ecb) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`summable_modelInner`](../AdelicRepresentation.lean/28-summable_modelInner.md#frag-06655fee) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`integral_form_eq_mul_modelInner`](37-integral_form_eq_mul_modelInner.md#frag-41977d54)
+- [`dataInner_projOn`](../VacuumProjections.lean/22-dataInner_projOn.md#frag-f7766fa6) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`finHeisenbergOp_vacElem`](../VacuumProjections.lean/25-finHeisenbergOp_vacElem.md#frag-4abf3e7d) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`integrated_moveBy_vacElem_eq_smul`](../WeilOperators.lean/05-integrated_moveBy_vacElem_eq_smul.md#frag-27b78588) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`modelInner_weilOp`](../WeilOperators.lean/10-modelInner_weilOp.md#frag-489e6904) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`fockMatrixCoeff_one_left`](../../Fock/OscillatorPair.lean/10-fockMatrixCoeff_one_left.md#frag-f377d4e1) · `src/Lib/Weil/Fock/OscillatorPair.lean`
@@ -54,6 +60,7 @@ content_hash: 86d3447699c0
 - [`fockMatrixCoeff_raiseOp`](../../Fock/PolynomialVectors.lean/06-fockMatrixCoeff_raiseOp.md#frag-5032925e) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
 - [`fockMatrixCoeff_lowerOp`](../../Fock/PolynomialVectors.lean/07-fockMatrixCoeff_lowerOp.md#frag-c9993cfc) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
 - [`smul_one_sub_partialKernelOp_apply`](../../Fock/WeightedNorms.lean/15-smul_one_sub_partialKernelOp_apply.md#frag-cf57c1d6) · `src/Lib/Weil/Fock/WeightedNorms.lean`
+- [`New.Fock.norm_fockInner_realHeisenbergOp_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/03-New.Fock.norm_fockInner_realHeisenbergOp_le.md#frag-f73a6a1a) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 <!-- /frag:links -->
 
 <a id="frag-4737a955"></a>
@@ -69,7 +76,7 @@ omit [μ.IsAddHaarMeasure] in
 @[local simp]
 lemma modelInner_apply : modelInner v w = ∫ x : W, conj (v x) * w x ∂μ := rfl
 ```
-<sub>`frag:4737a955` · L533–535 · uses [`modelInner`](21-modelInner.md#frag-90af4dad)</sub>
+<sub>`frag:4737a955` · L533–535 · uses [`modelInner`](21-modelInner.md#frag-90af4dad), [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +100,7 @@ omit [μ.IsAddHaarMeasure] in
 lemma conj_modelInner : conj (modelInner v w) = modelInner w v := by
   simp [← integral_conj, mul_comm]
 ```
-<sub>`frag:8dc8d1ef` · L538–541 · uses [`modelInner`](21-modelInner.md#frag-90af4dad)</sub>
+<sub>`frag:8dc8d1ef` · L538–541 · uses [`modelInner`](21-modelInner.md#frag-90af4dad), [`IsVacuum.Model`](13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`New.Heisenberg`](02-New.Heisenberg.md#frag-338007b4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

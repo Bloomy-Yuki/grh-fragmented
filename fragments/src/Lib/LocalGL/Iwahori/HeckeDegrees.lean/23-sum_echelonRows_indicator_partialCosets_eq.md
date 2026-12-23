@@ -37,7 +37,8 @@ content_hash: c2abfd11d5dc
 **Source:** [`src/Lib/LocalGL/Iwahori/HeckeDegrees.lean` L486–522](../../../../../../src/Lib/LocalGL/Iwahori/HeckeDegrees.lean#L486-L522) · **File overview:** [HeckeDegrees.lean](README.md)
 
 **Depends on:**
-- [`ResField`, `LocField`, `FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`LocField`, `ResField`, `FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`echelonRows`](17-echelonRows.md#frag-e315942f)
 - [`residueOrZero`, `residueKer`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0) · `src/Lib/Weil/Unramified/HeckeGL.lean`
@@ -79,7 +80,7 @@ private lemma sum_echelonRows_indicator_partialCosets_eq (hϖ : v ϖ.val = exp (
       (w.q ^ j : ℂ) * ((partialCosets r (j + 1)).indicator 1 g -
         (partialCosets (r + 1) (j + 1)).indicator 1 g) := by
 ```
-<sub>`frag:a80ed378` · L486–499 · uses [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`echelonRows`](17-echelonRows.md#frag-e315942f), [`residueOrZero`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0), [`partialCosets`](11-partialCosets-and-1-more.md#frag-eef684e7), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52)</sub>
+<sub>`frag:a80ed378` · L486–499 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`echelonRows`](17-echelonRows.md#frag-e315942f), [`residueOrZero`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0), [`partialCosets`](11-partialCosets-and-1-more.md#frag-eef684e7), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +122,7 @@ TODO(agent): one line saying what this block is.
       hg ⟨h_basic, fun c a hc ↦ h_cols c a (hc.trans (Nat.lt_succ_self r))⟩
     simp [mul_assoc, h_shift, hn_fix, hg, hg_succ]
 ```
-<sub>`frag:8e59f32d` · L501–522 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`partialCosets`](11-partialCosets-and-1-more.md#frag-eef684e7), [`residueOrZero`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0), [`inv_mul_mem_partialCosets_iff`](15-inv_mul_mem_partialCosets_iff.md#frag-b1c8e633), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`mul_mem_partialCosets_iff`](12-mul_mem_partialCosets_iff.md#frag-e71a4a3d), [`proIwahori_le_blockParahoric`](../QuadraticRelation.lean/07-proIwahori_le_blockParahoric.md#frag-5203584b) +6 more</sub>
+<sub>`frag:8e59f32d` · L501–522 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`partialCosets`](11-partialCosets-and-1-more.md#frag-eef684e7), [`residueOrZero`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0), [`inv_mul_mem_partialCosets_iff`](15-inv_mul_mem_partialCosets_iff.md#frag-b1c8e633), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`mul_mem_partialCosets_iff`](12-mul_mem_partialCosets_iff.md#frag-e71a4a3d) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,8 @@ content_hash: f9d27e9ab121
 
 **Depends on:**
 - [`HasUniversalPoints`](43-HasUniversalPoints.md#frag-3f5593a0)
+- [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048)
 - [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HasUniversalPoints.isBijective_of_isPullback`](44-HasUniversalPoints.isBijective_of_isPullback.md#frag-9fca59b6)
@@ -50,6 +52,8 @@ content_hash: f9d27e9ab121
 - [`H.push_bijective_of_points`](../DenseSubfunctors.lean/16-H.push_bijective_of_points.md#frag-f33d059c) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`IdealFamily.isDetectedAtPoints_of_proper`](../../ProperBaseChange/Theorem.lean/32-IdealFamily.isDetectedAtPoints_of_proper.md#frag-bf682a54) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`isBijective_algToBaseChange`](../../SmoothBaseChange.lean/03-isBijective_algToBaseChange.md#frag-23cc4270) · `src/Lib/Cohomology/SmoothBaseChange.lean`
+- [`Theory.onElements`](../../TorsionTheories.lean/34-Theory.onElements.md#frag-e8a6de4e) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`bijective_iff_of_hasUniversalPoints`](../../../PadicComparison/Duality/LineIntegration.lean/13-bijective_iff_of_hasUniversalPoints.md#frag-b223f9ab) · `src/Lib/PadicComparison/Duality/LineIntegration.lean`
 - [`IsChartCovered.pairRestrictBijective`](../../../PadicComparison/HodgeTate/Map.lean/37-IsChartCovered.pairRestrictBijective.md#frag-5ec6442a) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 - [`TimesBNat.isLine_fst`](../../../PadicComparison/ToricTower.lean/03-TimesBNat.isLine_fst.md#frag-01f8b5ab) · `src/Lib/PadicComparison/ToricTower.lean`
 <!-- /frag:links -->
@@ -69,7 +73,7 @@ lemma HasUniversalPoints.isBijective (h_points : c.HasUniversalPoints u) :
     c.IsBijective (freeAbMap u) :=
   h_points.isBijective_of_isPullback _ (𝟙 _) .of_id_snd
 ```
-<sub>`frag:11ddb013` · L950–954 · uses [`HasUniversalPoints`](43-HasUniversalPoints.md#frag-3f5593a0), [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048), [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`HasUniversalPoints.isBijective_of_isPullback`](44-HasUniversalPoints.isBijective_of_isPullback.md#frag-9fca59b6)</sub>
+<sub>`frag:11ddb013` · L950–954 · uses [`HasUniversalPoints`](43-HasUniversalPoints.md#frag-3f5593a0), [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048), [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`HasUniversalPoints.isBijective_of_isPullback`](44-HasUniversalPoints.isBijective_of_isPullback.md#frag-9fca59b6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +102,7 @@ lemma HasUniversalPoints.isBijective_subfunctor (h_points : c.HasUniversalPoints
   refine h_points.isBijective_of_isPullback (Subfunctor.ι _) U.ι (isPullback_iff.mpr ?_)
   aesop (add simp [ExistsUnique, toFunctor])
 ```
-<sub>`frag:2fddba90` · L957–965 · uses [`HasUniversalPoints`](43-HasUniversalPoints.md#frag-3f5593a0), [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048), [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`HasUniversalPoints.isBijective_of_isPullback`](44-HasUniversalPoints.isBijective_of_isPullback.md#frag-9fca59b6), [`isPullback_iff`](27-isPullback_iff.md#frag-2edaca94)</sub>
+<sub>`frag:2fddba90` · L957–965 · uses [`HasUniversalPoints`](43-HasUniversalPoints.md#frag-3f5593a0), [`Comparison`](../Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](../Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`Comparison.IsBijective`](30-Comparison.IsBijective.md#frag-40b28048), [`freeAbMap`](../Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b), [`HasUniversalPoints.isBijective_of_isPullback`](44-HasUniversalPoints.isBijective_of_isPullback.md#frag-9fca59b6), [`isPullback_iff`](27-isPullback_iff.md#frag-2edaca94)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

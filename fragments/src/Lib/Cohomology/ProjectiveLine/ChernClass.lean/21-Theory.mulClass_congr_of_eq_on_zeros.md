@@ -38,9 +38,10 @@ content_hash: 8f85362d1965
 
 **Depends on:**
 - [`HasFlatValues`](../../Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`Theory`](../../TorsionTheories.lean/22-Theory.md#frag-faff0a9f) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`TestOver`, `ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`IdealFamily`](../../TorsionTheories.lean/21-IdealFamily-and-1-more.md#frag-75bdbdb9) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IdealFamily.topLocus`](../../TorsionTheories.lean/23-IdealFamily.whisker-and-2-more.md#frag-4556a985) · `src/Lib/Cohomology/TorsionTheories.lean`
@@ -48,11 +49,10 @@ content_hash: 8f85362d1965
 - [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`pullbackAlong`, `homClass`](../../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`abTensor`](../../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
-- [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`TotalH.comp`](../../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`TotalH.cup`](../../Hodge/CupProduct.lean/27-TotalH.cup.md#frag-9dc12ac0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`exists_isTensorClass`](../../TorsionTheories.lean/06-exists_isTensorClass.md#frag-4308316d) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`map`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`map`, `_root_.CategoryTheory.Abelian.Ext.toTotalH`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`map_id`, `homClass_comp`](../../Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-cf772063) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`kerComplex`](../../../General/Algebra/LongExactSequences.lean/27-kerComplex.md#frag-c4b48cbe) · `src/Lib/General/Algebra/LongExactSequences.lean`
 - [`IdealFamily.toZerosCoeff`](../../TorsionTheories.lean/26-IdealFamily.toZerosCoeff.md#frag-9efb4890) · `src/Lib/Cohomology/TorsionTheories.lean`
@@ -66,10 +66,13 @@ content_hash: 8f85362d1965
 - [`kerComplex_shortExact`](../../../General/Algebra/LongExactSequences.lean/28-kerComplex_shortExact.md#frag-dd8df129) · `src/Lib/General/Algebra/LongExactSequences.lean`
 - [`cohomology_eq_zero_of_locallyZero`](../../Etale/RelativeChains.lean/10-cohomology_eq_zero_of_locallyZero.md#frag-ca81503f) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 - [`IdealFamily.zerosCoeff`](../../TorsionTheories.lean/25-IdealFamily.zerosCoeff.md#frag-4abaee7f) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`IsCohomEquiv.bijective_pullbackAlong`](../../Hodge/CupProduct.lean/26-IsCohomEquiv.bijective_pullbackAlong.md#frag-296dad98) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`map_comp_assoc`, `comp_assoc_of_sq`](../../Hodge/CupProduct.lean/21-smul_eq_comp-and-6-more.md#frag-9330fed4) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`map_homClass`](../../Hodge/CupProduct.lean/18-map_of-and-1-more.md#frag-2c6df2ef) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`Theory.isCohomDense_botLocus`](../../TorsionTheories.lean/36-Theory.isCohomDense_botLocus.md#frag-86db49e9) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`comp_assoc`](../../Hodge/CupProduct.lean/16-comp_assoc.md#frag-e615fa6d) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`of_preimage_le`](../../Etale/DenseSubfunctors.lean/08-mono-and-1-more.md#frag-f106eeb4) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
+- [`IsCohomDense.isCohomEquiv_of_bijective_on`](../../TorsionTheories.lean/28-IsCohomDense.isCohomEquiv_of_bijective_on.md#frag-e8e4a8ff) · `src/Lib/Cohomology/TorsionTheories.lean`
 
 **Used by:**
 - [`etaAt_swap`](../TiltedLineFormula.lean/18-etaAt_swap.md#frag-01f4732c) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
@@ -97,7 +100,7 @@ lemma Theory.mulClass_congr_of_eq_on_zeros [HasFlatValues S] [HasFlatValues S'] 
     Θ.mulClass ξ.toTotalH (pullbackAlong a y) =
       pullbackAlong (abTensor.map a' (relFreeAb J.topLocus)) (Θ.mulClass ξ.toTotalH y) := by
 ```
-<sub>`frag:357fe474` · L441–451 · uses [`HasFlatValues`](../../Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1), [`Theory`](../../TorsionTheories.lean/22-Theory.md#frag-faff0a9f), [`IdealFamily`](../../TorsionTheories.lean/21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`IdealFamily.topLocus`](../../TorsionTheories.lean/23-IdealFamily.whisker-and-2-more.md#frag-4556a985), [`tateModule`](04-tateModule.md#frag-783af17f) +3 more</sub>
+<sub>`frag:357fe474` · L441–451 · uses [`HasFlatValues`](../../Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`Theory`](../../TorsionTheories.lean/22-Theory.md#frag-faff0a9f), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`IdealFamily`](../../TorsionTheories.lean/21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -196,7 +199,7 @@ TODO(agent): one line saying what this block is.
 
 end TateAction
 ```
-<sub>`frag:85a15042` · L453–531 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`abTensor`](../../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`IdealFamily.topLocus`](../../TorsionTheories.lean/23-IdealFamily.whisker-and-2-more.md#frag-4556a985), [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`tateModule`](04-tateModule.md#frag-783af17f), [`HasFlatValues`](../../Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1), [`TotalH.comp`](../../Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) +24 more</sub>
+<sub>`frag:85a15042` · L453–531 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`abTensor`](../../Hodge/CupProduct.lean/04-abTensor.md#frag-4cb1b054), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`IdealFamily.topLocus`](../../TorsionTheories.lean/23-IdealFamily.whisker-and-2-more.md#frag-4556a985), [`TotalH`](../../Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`tateModule`](04-tateModule.md#frag-783af17f), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`HasFlatValues`](../../Hodge/CupProduct.lean/06-HasFlatValues-and-3-more.md#frag-6d6781a1) +29 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

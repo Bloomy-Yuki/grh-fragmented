@@ -39,6 +39,8 @@ content_hash: e497096a83f0
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`besselGroup`](09-besselGroup.md#frag-1c1be7eb)
+- [`Grading`](03-Grading.md#frag-8d1e1435)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`HasDegreeGe`](12-HasDegreeGe.md#frag-bb3515fb)
 - [`gradeOf`](04-gradeOf.md#frag-87d30951)
 - [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6)
@@ -73,7 +75,7 @@ lemma hasDegreeGe_zero_of_mem_besselGroup {g : G E ε} (hg : g ∈ Y.besselGroup
     cases hi : Y.indexEquiv.symm i <;> cases hk : Y.indexEquiv.symm k <;> simp_all [gradeOf]
   rw [Y.mem_besselGroup_iff.1 hg i k (by omega) h_string, Matrix.one_apply_ne (by grind)]
 ```
-<sub>`frag:f08cd2cb` · L541–549 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`HasDegreeGe`](12-HasDegreeGe.md#frag-bb3515fb), [`gradeOf`](04-gradeOf.md#frag-87d30951), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`mem_besselGroup_iff`](29-mem_besselGroup_iff.md#frag-9763ce49)</sub>
+<sub>`frag:f08cd2cb` · L541–549 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`HasDegreeGe`](12-HasDegreeGe.md#frag-bb3515fb), [`gradeOf`](04-gradeOf.md#frag-87d30951), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`mem_besselGroup_iff`](29-mem_besselGroup_iff.md#frag-9763ce49)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

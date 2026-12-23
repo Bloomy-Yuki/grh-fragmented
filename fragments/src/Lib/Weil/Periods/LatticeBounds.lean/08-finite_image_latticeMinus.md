@@ -37,6 +37,7 @@ content_hash: e1748456d9eb
 
 **Depends on:**
 - [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`latticeMinus`, `HasLatticeBounds`, `stringProj`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-99b3d72f) · `src/Lib/Weil/Periods/PointLattice.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -71,7 +72,7 @@ lattice with `X^⊥`. Here `Λ⁻` is the intersection for `x = 1`. -/
 lemma finite_image_latticeMinus (q : (𝔸f E)ˣ) (k : ℕ) :
     (Y.latticeMinus '' {x : Gf E ι | Y.HasLatticeBounds q.val k x}).Finite := by
 ```
-<sub>`frag:a6ec7ec7` · L118–127 · uses [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`latticeMinus`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-99b3d72f), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`HasLatticeBounds`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-be975181)</sub>
+<sub>`frag:a6ec7ec7` · L118–127 · uses [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`latticeMinus`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-99b3d72f), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`HasLatticeBounds`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-be975181)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +120,7 @@ TODO(agent): one line saying what this block is.
       SetLike.coe_injective h_image
     rw [← h_recover hx, h_map, h_recover hx']
 ```
-<sub>`frag:71587301` · L129–156 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`lattice`](../PointLattice.lean/04-lattice-and-1-more.md#frag-35cc3b43), [`isOpen_lattice`](02-isOpen_lattice.md#frag-b6876cb7), [`isCompact_lattice`](03-isCompact_lattice.md#frag-0435c1e0), [`stringProj`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-25531d22), [`latticeMinus`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-99b3d72f), [`mem_latticeMinus`](../PointLattice.lean/13-stringProj_apply_inl-and-9-more.md#frag-acce06fa) +5 more</sub>
+<sub>`frag:71587301` · L129–156 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`lattice`](../PointLattice.lean/04-lattice-and-1-more.md#frag-35cc3b43), [`isOpen_lattice`](02-isOpen_lattice.md#frag-b6876cb7), [`isCompact_lattice`](03-isCompact_lattice.md#frag-0435c1e0), [`stringProj`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-25531d22), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

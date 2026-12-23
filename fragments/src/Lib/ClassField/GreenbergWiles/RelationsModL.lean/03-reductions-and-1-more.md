@@ -47,6 +47,8 @@ content_hash: 77ddd38988dc
 **Used by:**
 - [`pow_le_card_reductions_mul`](05-pow_le_card_reductions_mul.md#frag-571a85d7)
 - [`exists_pow_le_card_reductions`](17-exists_pow_le_card_reductions.md#frag-0a7abb6b)
+- [`card_reductions_le`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/44-card_reductions_le.md#frag-f3f2407a) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
+- [`exists_card_lt_finrank_kummerReductions`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/45-exists_card_lt_finrank_kummerReductions.md#frag-5b5752e4) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 <!-- /frag:links -->
 
 <a id="frag-1f6e0647"></a>
@@ -93,7 +95,7 @@ instance finite_reductions [Finite M] (ℓ : ℕ) (T : Finset (FinPlace K)) :
     Finite (D.reductions ℓ T) :=
   Set.Finite.image _ (D.finite_relations T)
 ```
-<sub>`frag:67806667` · L70–74 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reductions`](#frag-1f6e0647), [`finite_relations`](../Relations.lean/08-finite_relations.md#frag-7f6df0ff)</sub>
+<sub>`frag:67806667` · L70–74 · uses [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reductions`](#frag-1f6e0647), [`RelationSetting`](../Relations.lean/03-RelationSetting.md#frag-4b97ca99), [`finite_relations`](../Relations.lean/08-finite_relations.md#frag-7f6df0ff)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

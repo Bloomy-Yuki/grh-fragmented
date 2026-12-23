@@ -107,7 +107,7 @@ TODO(agent): one line saying what this block is.
     h.ramification_in_tower U hu
   rw [h_index, u.ncard_mul_ramificationIdx_mul_inertiaDeg]
 ```
-<sub>`frag:b331339c` · L74–80 · uses [`IsPlaceOver.exists_above`](../../Places/ValuationSubrings.lean/21-IsPlaceOver.exists_above.md#frag-6847a7b2), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`ramification_in_tower`](../../Places/DecompositionCompletion.lean/34-ramification_in_tower.md#frag-6e679e04), [`New.FinPlace.ncard_mul_ramificationIdx_mul_inertiaDeg`](../../Places/ValuationSubrings.lean/38-New.FinPlace.ncard_mul_ramificationIdx_mul_inertiaDeg.md#frag-dd6f0ab7)</sub>
+<sub>`frag:b331339c` · L74–80 · uses [`IsPlaceOver.exists_above`](../../Places/ValuationSubrings.lean/21-IsPlaceOver.exists_above.md#frag-6847a7b2), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`ramification_in_tower`](../../Places/DecompositionCompletion.lean/34-ramification_in_tower.md#frag-6e679e04), [`New.FinPlace.ncard_mul_ramificationIdx_mul_inertiaDeg`](../../Places/ValuationSubrings.lean/38-New.FinPlace.ncard_mul_ramificationIdx_mul_inertiaDeg.md#frag-dd6f0ab7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

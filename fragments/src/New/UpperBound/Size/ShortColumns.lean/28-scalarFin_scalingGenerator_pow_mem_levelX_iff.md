@@ -51,6 +51,7 @@ content_hash: 1a5c2b93a0e3
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`scalarFin_atPlace`](../../Objects/Columns.lean/02-scalarFin_atPlace.md#frag-7ebb161c) · `src/New/UpperBound/Objects/Columns.lean`
 - [`isSplitLevel_piNPlaces`](../../Objects/Columns.lean/30-isSplitLevel_piNPlaces.md#frag-bd5febb1) · `src/New/UpperBound/Objects/Columns.lean`
+- [`Gf.atPlace`](../../../../Lib/Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`algFormCentralRep_scalingGenerator_pow`](31-algFormCentralRep_scalingGenerator_pow.md#frag-723fad76)
@@ -114,7 +115,7 @@ TODO(agent): one line saying what this block is.
       D.isSplitLevel_piNPlaces.star_notMem u hu (by simpa only [h_eq] using w.property)
     simp [(D.isScalingAt_scalingGenerator w).2 u hne h_star]
 ```
-<sub>`frag:794d3082` · L737–754 · uses [`valuation_scalingGenerator_pow_sub_one_lt_one_iff`](25-isScalingAt_scalingGenerator-and-1-more.md#frag-591f5bd1), [`mem_levelX`](20-mem_levelX.md#frag-010d1e9f), [`scalarFin_scalingGenerator_mem_chosenLevel`](27-scalarFin_scalingGenerator_mem_maxCompactAt-and-1-more.md#frag-017c0b2a), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`scalarFin`](../../../../Lib/Weil/DualPair/FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`scalingGenerator`](24-scalingGenerator.md#frag-28088f95) +3 more</sub>
+<sub>`frag:794d3082` · L737–754 · uses [`valuation_scalingGenerator_pow_sub_one_lt_one_iff`](25-isScalingAt_scalingGenerator-and-1-more.md#frag-591f5bd1), [`mem_levelX`](20-mem_levelX.md#frag-010d1e9f), [`scalarFin_scalingGenerator_mem_chosenLevel`](27-scalarFin_scalingGenerator_mem_maxCompactAt-and-1-more.md#frag-017c0b2a), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`scalarFin`](../../../../Lib/Weil/DualPair/FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`scalingGenerator`](24-scalingGenerator.md#frag-28088f95) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

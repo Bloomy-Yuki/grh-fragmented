@@ -37,7 +37,11 @@ content_hash: 07718b8e8314
 
 **Depends on:**
 - [`EdgeTuple`, `NodeFamily`, `IsAdmissibleFamily`, `tuplesOn`, `tupleAction` …](31-EdgeTuple-and-9-more.md#frag-4bf9962c)
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsPathDatum`](32-IsPathDatum.md#frag-82b3fd71)
+- [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9)
 - [`sum_tuplesOn_tupleAction`](35-sum_tuplesOn_tupleAction.md#frag-45638906)
 
 **Used by:**
@@ -62,7 +66,7 @@ lemma IsPathDatum.sum_tupleAction {N : ℕ} {Ψ : EdgeTuple ϑ → ℂ} (hΨ : I
       edgeCharProd g w * ∑ S ∈ tuplesOn ϑ w, Ψ S * f S := by
   simp_rw [← sum_tuplesOn_tupleAction g fun S ↦ Ψ S * f S, mul_sum, ← mul_assoc, hΨ.invariant g hg]
 ```
-<sub>`frag:0b759eb9` · L692–699 · uses [`EdgeTuple`](31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`IsPathDatum`](32-IsPathDatum.md#frag-82b3fd71), [`NodeFamily`](31-EdgeTuple-and-9-more.md#frag-e6a71a7f), [`IsAdmissibleFamily`](31-EdgeTuple-and-9-more.md#frag-02ffff30), [`tuplesOn`](31-EdgeTuple-and-9-more.md#frag-7e697bf2), [`tupleAction`](31-EdgeTuple-and-9-more.md#frag-5254e150), [`edgeCharProd`](31-EdgeTuple-and-9-more.md#frag-bc13f864), [`sum_tuplesOn_tupleAction`](35-sum_tuplesOn_tupleAction.md#frag-45638906)</sub>
+<sub>`frag:0b759eb9` · L692–699 · uses [`EdgeTuple`](31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsPathDatum`](32-IsPathDatum.md#frag-82b3fd71), [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9), [`NodeFamily`](31-EdgeTuple-and-9-more.md#frag-e6a71a7f), [`IsAdmissibleFamily`](31-EdgeTuple-and-9-more.md#frag-02ffff30) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: b53dc81fb0a7
 
 **Depends on:**
 - [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`linkVectors`](02-linkVectors-and-1-more.md#frag-375aa790)
 - [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a) · `src/New/Spanning/Unfolding/Link.lean`
@@ -65,7 +67,7 @@ exactly the image under `inclPositive E 𝔰` of `X₀^γ = X₀ ∩ Υ_γ⁻¹ 
 theorem linkVectors_mulVec_eq_zero_iff (γ : S.G E) (a : 𝔰.MiddleIndex → E) :
     ((linkVectors γ)ᴴ * S.positiveGram) *ᵥ a = 0 ↔ a ∈ (linkedX₀ γ).map (inclPositive E 𝔰) := by
 ```
-<sub>`frag:a6590257` · L82–85 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`linkVectors`](02-linkVectors-and-1-more.md#frag-375aa790), [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a), [`linkedX₀`](../../Unfolding/TermStructure.lean/03-frameSum-and-4-more.md#frag-a20f76b9), [`inclPositive`](../../Unfolding/TermStructure.lean/03-frameSum-and-4-more.md#frag-8931009c)</sub>
+<sub>`frag:a6590257` · L82–85 · uses [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`linkVectors`](02-linkVectors-and-1-more.md#frag-375aa790), [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a), [`linkedX₀`](../../Unfolding/TermStructure.lean/03-frameSum-and-4-more.md#frag-a20f76b9), [`inclPositive`](../../Unfolding/TermStructure.lean/03-frameSum-and-4-more.md#frag-8931009c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ TODO(agent): one line saying what this block is.
   · rintro ⟨v, hv, rfl⟩
     exact ⟨⟨v, rfl⟩, mem_linkedX₀.1 hv⟩
 ```
-<sub>`frag:8c7377e5` · L87–95 · uses [`linkVectors`](02-linkVectors-and-1-more.md#frag-375aa790), [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a), [`linkIsometry`](../../Unfolding/Link.lean/37-linkIsometry.md#frag-b2e98c85), [`linkVectors_mulVec`](03-linkVectors_mulVec.md#frag-506ee334), [`mem_range_inclPositive`](../../Unfolding/TermStructure.lean/05-mem_range_inclPositive.md#frag-27f9e391), [`mem_linkedX₀`](../../Unfolding/TermStructure.lean/06-mem_linkedX0-and-1-more.md#frag-1cce275e)</sub>
+<sub>`frag:8c7377e5` · L87–95 · uses [`linkVectors`](02-linkVectors-and-1-more.md#frag-375aa790), [`positiveGram`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-77d7213a), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`linkIsometry`](../../Unfolding/Link.lean/37-linkIsometry.md#frag-b2e98c85), [`linkVectors_mulVec`](03-linkVectors_mulVec.md#frag-506ee334), [`mem_range_inclPositive`](../../Unfolding/TermStructure.lean/05-mem_range_inclPositive.md#frag-27f9e391), [`mem_linkedX₀`](../../Unfolding/TermStructure.lean/06-mem_linkedX0-and-1-more.md#frag-1cce275e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

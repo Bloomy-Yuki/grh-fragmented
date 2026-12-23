@@ -59,6 +59,9 @@ content_hash: abd1bcbdabc3
 - [`selfDualAddChar_eq_one_of_mem`](../../../Weil/Construction/FiniteMultiplier.lean/07-selfDualAddChar_eq_one_of_mem-and-1-more.md#frag-cc661e54) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`mem_closureIntegers_iff`](05-mem_closureIntegers_iff-and-3-more.md#frag-7ecee18b)
 - [`lineShift`](../CentreCoefficients.lean/17-lineShift.md#frag-551b01e5) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`shiftedMean_symm_lineShift_mul`](../CentreCoefficients.lean/29-shiftedMean_symm_lineShift_mul.md#frag-76d3975f) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`shiftedMean_symm_eq_smul`](../CentreCoefficients.lean/32-shiftedMean_symm_eq_smul.md#frag-9b275bd0) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`shiftedMean_lineShift_mul`](../CentreCoefficients.lean/28-shiftedMean_lineShift_mul.md#frag-3472c09a) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 
 **Used by:**
 - [`isIntMatrix_inv_siegelBracket`](38-isIntMatrix_inv_siegelBracket.md#frag-ebf52bf6)
@@ -148,7 +151,7 @@ TODO(agent): one line saying what this block is.
         (shiftedMean_lineShift_mul a y P.point).symm
     _ = A.shiftedMean B D T f P.point y := by rw [h_plus, one_smul]
 ```
-<sub>`frag:0d51e570` · L793–819 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Exchange.idemAdele`](../../../Adelic/Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24), [`symm`](../../../Weil/MixedModel/IsotropicSplitting.lean/19-symm.md#frag-aab982fe), [`stdAddChar`](../../../Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`siegelBracket`](10-siegelBracket.md#frag-8bfb2b66), [`closureIntegers`](04-closureIntegers-and-1-more.md#frag-27409e89), [`invDifferentIdele`](08-invDifferentIdele.md#frag-fa6af458) +7 more</sub>
+<sub>`frag:0d51e570` · L793–819 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Exchange.idemAdele`](../../../Adelic/Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24), [`symm`](../../../Weil/MixedModel/IsotropicSplitting.lean/19-symm.md#frag-aab982fe), [`stdAddChar`](../../../Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`siegelBracket`](10-siegelBracket.md#frag-8bfb2b66), [`closureIntegers`](04-closureIntegers-and-1-more.md#frag-27409e89), [`invDifferentIdele`](08-invDifferentIdele.md#frag-fa6af458) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

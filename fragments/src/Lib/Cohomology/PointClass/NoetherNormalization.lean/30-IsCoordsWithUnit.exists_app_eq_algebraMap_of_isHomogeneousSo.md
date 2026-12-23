@@ -38,9 +38,10 @@ content_hash: e4342ed1ab4d
 
 **Depends on:**
 - [`IsCoordsWithUnit`](22-IsCoordsWithUnit.md#frag-3d3c7db6)
+- [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`PointsIn`, `PointsIn.map`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`algPointsOf`, `CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-2661f6b5) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`affineSpace`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-123aff76) · `src/Lib/General/Geometry/EtaleCharts.lean`
-- [`PointsIn`, `PointsIn.map`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsHomogeneousSolution`](02-IsHomogeneousSolution-and-1-more.md#frag-e4ac928a)
 - [`isIntegralElem_of_valuationSubring`](08-isIntegralElem_of_valuationSubring.md#frag-1b794616)
 - [`IsCoordsWithUnit.exists_descend_of_injective`](28-IsCoordsWithUnit.exists_descend_of_injective.md#frag-755aac36)
@@ -72,7 +73,7 @@ lemma IsCoordsWithUnit.exists_app_eq_algebraMap_of_isHomogeneousSolution
       IsCoordsWithUnit L x v →
       CutsOutLocus.IsHomogeneousSolution k g v → (f A x).down 0 = algebraMap k A c := by
 ```
-<sub>`frag:c412ffe7` · L796–806 · uses [`IsCoordsWithUnit`](22-IsCoordsWithUnit.md#frag-3d3c7db6), [`algPointsOf`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-2661f6b5), [`affineSpace`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-123aff76), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`PointsIn`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c), [`IsHomogeneousSolution`](02-IsHomogeneousSolution-and-1-more.md#frag-e4ac928a)</sub>
+<sub>`frag:c412ffe7` · L796–806 · uses [`IsCoordsWithUnit`](22-IsCoordsWithUnit.md#frag-3d3c7db6), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`PointsIn`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c), [`algPointsOf`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-2661f6b5), [`affineSpace`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-123aff76), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsHomogeneousSolution`](02-IsHomogeneousSolution-and-1-more.md#frag-e4ac928a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -41,6 +41,7 @@ content_hash: 56a79ba8c6ee
 - [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`exists_isAffineOpen_landsIn`](../../AbelianScheme/TangentCoordinates.lean/02-exists_isAffineOpen_landsIn.md#frag-d166fc19) · `src/Lib/Shimura/AbelianScheme/TangentCoordinates.lean`
 - [`landsIn_iff_mem`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-deb58cd8) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`AddObj.property_of_isOpenImmersion`](../../../General/Geometry/GeometricPoints.lean/06-AddObj.property_of_isOpenImmersion.md#frag-0449b2ac) · `src/Lib/General/Geometry/GeometricPoints.lean`
 
 **Used by:**
 - [`exists_isAbelianScheme`](06-exists_isAbelianScheme.md#frag-7b59fd15)
@@ -140,7 +141,7 @@ TODO(agent): one line saying what this block is.
           (Spec.map (π.appLE U W hWU) _))) h_fibre))
   exact h_alg_smooth.formallySmooth
 ```
-<sub>`frag:d873422d` · L198–253 · uses [`pullbackAddObj`](../../AbelianScheme/Basic.lean/09-instance-priority-and-2-more.md#frag-ab4d98d4), [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`exists_isAffineOpen_landsIn`](../../AbelianScheme/TangentCoordinates.lean/02-exists_isAffineOpen_landsIn.md#frag-d166fc19), [`landsIn_iff_mem`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-deb58cd8)</sub>
+<sub>`frag:d873422d` · L198–253 · uses [`pullbackAddObj`](../../AbelianScheme/Basic.lean/09-instance-priority-and-2-more.md#frag-ab4d98d4), [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`exists_isAffineOpen_landsIn`](../../AbelianScheme/TangentCoordinates.lean/02-exists_isAffineOpen_landsIn.md#frag-d166fc19), [`landsIn_iff_mem`](../../../General/Geometry/LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-deb58cd8), [`AddObj.property_of_isOpenImmersion`](../../../General/Geometry/GeometricPoints.lean/06-AddObj.property_of_isOpenImmersion.md#frag-0449b2ac)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

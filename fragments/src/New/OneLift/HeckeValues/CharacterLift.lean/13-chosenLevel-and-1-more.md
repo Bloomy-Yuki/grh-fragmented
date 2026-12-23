@@ -38,6 +38,7 @@ content_hash: f427e109ff9b
 **Depends on:**
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
+- [`LValueData`](05-LValueData.md#frag-4684ae8e)
 - [`descentPair`](06-descentPair.md#frag-47fa366d)
 - [`stdClassSum`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-c04c0024) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`kernelForm`](12-kernelForm.md#frag-ade70b39)
@@ -60,8 +61,11 @@ content_hash: f427e109ff9b
 - [`LValueData.isSharp_blockDatum`](../CharacterLiftNorm.lean/19-LValueData.isSharp_blockDatum.md#frag-3c8ee485) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`LValueData.inner_thetaLift_constForm_self`](../CharacterLiftNorm.lean/22-LValueData.inner_thetaLift_constForm_self.md#frag-9ee465f1) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`LValueData.inner_trivialLift_self_eq_L`](../CharacterLiftNorm.lean/25-LValueData.inner_trivialLift_self_eq_L.md#frag-c1e0c6cd) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`CriticalPair.smul_apply_trivialLiftClassSum`](../TwistedValueHeights.lean/08-CriticalPair.smul_apply_trivialLiftClassSum.md#frag-6445269f) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`exists_isTestForm_inner_kernelForm_eq`](../TwistedValueHeights.lean/15-exists_isTestForm_inner_kernelForm_eq.md#frag-36534bbb) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`New.Data.CriticalPair.exists_norm_map_inner_trivialLift_eq_mul`](../AlgebraicPartSize.lean/08-New.Data.CriticalPair.exists_norm_map_inner_trivialLift_eq_m.md#frag-3f6d82fe) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 - [`New.Data.exists_log_norm_inner_trivialLift_eq`](../AlgebraicPartSize.lean/09-New.Data.exists_log_norm_inner_trivialLift_eq.md#frag-8bec5e02) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
+- [`trivialLift`](../CharacterLiftNorm.lean/04-trivialLift-and-2-more.md#frag-5fb6ca57) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`LValueData.formAction_trivialLift`](../TwistedRatio.lean/14-LValueData.formAction_trivialLift.md#frag-af63b5c7) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
 - [`isTestForm_trivialLiftClassSum_pointForm`](../TwistedValueHeights.lean/14-isTestForm_trivialLiftClassSum_pointForm.md#frag-77dbc5ea) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 <!-- /frag:links -->
@@ -79,7 +83,7 @@ TODO(agent): one line saying what this block is.
 that reduce to 1 at each of these places. -/
 abbrev chosenLevel : Subgroup (Gf E Unit) := levelOf (n := Unit) X.chosenPlace ⊥
 ```
-<sub>`frag:da6b2bc1` · L258–260 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329)</sub>
+<sub>`frag:da6b2bc1` · L258–260 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`levelOf`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`LValueData`](05-LValueData.md#frag-4684ae8e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +109,7 @@ def trivialLift : X.descentPair.FormV := stdClassSum X.chosenLevel X.kernelForm
 
 end Definitions
 ```
-<sub>`frag:b03d1e40` · L263–268 · uses [`descentPair`](06-descentPair.md#frag-47fa366d), [`stdClassSum`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-c04c0024), [`chosenLevel`](#frag-da6b2bc1), [`kernelForm`](12-kernelForm.md#frag-ade70b39)</sub>
+<sub>`frag:b03d1e40` · L263–268 · uses [`descentPair`](06-descentPair.md#frag-47fa366d), [`LValueData`](05-LValueData.md#frag-4684ae8e), [`stdClassSum`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-c04c0024), [`chosenLevel`](#frag-da6b2bc1), [`kernelForm`](12-kernelForm.md#frag-ade70b39)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

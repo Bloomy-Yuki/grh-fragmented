@@ -43,7 +43,8 @@ content_hash: 3b97e9e79819
 - [`zeroOrder`, `poleOrder`, `card`, `varY`, `varX` …](12-varX-and-9-more.md#frag-6e5f9a42)
 - [`one_add_val_sub_one_sub`](../TwistingData.lean/17-letterRep_map-and-3-more.md#frag-3ee4bf72) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`FrobeniusCycle.defect_nonpos_of_extreme_term`](44-FrobeniusCycle.defect_nonpos_of_extreme_term.md#frag-6f14dbcc)
 <!-- /frag:links -->
 
 <a id="frag-b29e0fa7"></a>

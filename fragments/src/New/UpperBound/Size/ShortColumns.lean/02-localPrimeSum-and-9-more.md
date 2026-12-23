@@ -57,6 +57,8 @@ content_hash: b25638cea018
 
 **Depends on:**
 - [`Φ`, `k`, `x₁`, `f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`piPrimeValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/04-instance-d-p-N-Fact-d.Prime-Fact-p.Prime-NeZero-and-1-more.md#frag-f9f5146b) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-3469fc96) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 - [`placeOfInt`, `a`, `n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -158,7 +160,7 @@ def localPrimeSum (y : ℝ) (σ : D.Φ) : ℝ := piPrimeValuation P.d p *
   ∑' e : ℕ, if e ∈ positivePartnerExponents P.d p then
     (y / p ^ e - D.weight (D.placeOfInt (-p ^ e) * σ))⁺ else 0
 ```
-<sub>`frag:1746dfae` · L69–77 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`piPrimeValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/04-instance-d-p-N-Fact-d.Prime-Fact-p.Prime-NeZero-and-1-more.md#frag-f9f5146b), [`positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-3469fc96), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35)</sub>
+<sub>`frag:1746dfae` · L69–77 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`piPrimeValuation`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/04-instance-d-p-N-Fact-d.Prime-Fact-p.Prime-NeZero-and-1-more.md#frag-f9f5146b), [`positivePartnerExponents`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/10-partnerExponents-and-1-more.md#frag-3469fc96), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -181,7 +183,7 @@ TODO(agent): one line saying what this block is.
 infinite places σ, with w = `New.Data.weight`. -/
 def localPrimeSumTotal : ℝ := ∑ σ : D.Φ, D.localPrimeSum p (D.weight σ) σ
 ```
-<sub>`frag:df32fe7a` · L80–82 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`localPrimeSum`](#frag-1746dfae)</sub>
+<sub>`frag:df32fe7a` · L80–82 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`localPrimeSum`](#frag-1746dfae)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -205,7 +207,7 @@ sum runs over the a-places τ (`New.Data.aPlaces`, the infinite places of class 
 `New.Data.localPrimeSum` p and F(p) is `New.Data.localPrimeSumTotal` p. -/
 def gain : ℝ := D.m * (∑ τ ∈ D.aPlaces, D.localPrimeSum p D.a τ + D.k * D.localPrimeSumTotal p)
 ```
-<sub>`frag:5b3c562a` · L85–88 · uses [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`localPrimeSum`](#frag-1746dfae), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`localPrimeSumTotal`](#frag-df32fe7a)</sub>
+<sub>`frag:5b3c562a` · L85–88 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`aPlaces`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`localPrimeSum`](#frag-1746dfae), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`localPrimeSumTotal`](#frag-df32fe7a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -228,7 +230,7 @@ TODO(agent): one line saying what this block is.
 x₁ and inert or ramified in the quadratic field of the character χ_K = `New.chiK`. -/
 abbrev IsSmallNonsplit : Prop := p < D.x₁ ∧ chiK P.d p ≠ 1
 ```
-<sub>`frag:dc8fde8f` · L91–93 · uses [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036)</sub>
+<sub>`frag:dc8fde8f` · L91–93 · uses [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -251,7 +253,7 @@ TODO(agent): one line saying what this block is.
 p ≡ ±1 modulo m. -/
 def IsPlusMinusOneModLifts : Prop := D.m ∣ p - 1 ∨ D.m ∣ p + 1
 ```
-<sub>`frag:2697d0e1` · L96–98</sub>
+<sub>`frag:2697d0e1` · L96–98 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -275,7 +277,7 @@ open scoped Classical in
 m. -/
 def loss : ℝ := D.f * D.logB ^ 2 * (D.a / p * (if D.IsPlusMinusOneModLifts p then D.m else 1))
 ```
-<sub>`frag:b7a5e2ce` · L101–104 · uses [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`IsPlusMinusOneModLifts`](#frag-2697d0e1)</sub>
+<sub>`frag:b7a5e2ce` · L101–104 · uses [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`IsPlusMinusOneModLifts`](#frag-2697d0e1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -297,7 +299,7 @@ TODO(agent): one line saying what this block is.
 /-- The least natural number 𝔯 with m ≤ p^𝔯 (for p > 1). -/
 def ceilLogLifts : ℕ := p.clog D.m
 ```
-<sub>`frag:ac035ab5` · L107–108</sub>
+<sub>`frag:ac035ab5` · L107–108 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -321,7 +323,7 @@ infinite places of E. Here n_j = k + j(t + 1) (`New.Data.n`) is the rank of the 
 j, and m is the number of lifts. -/
 def transferExponent : ℕ := D.ceilLogLifts p * D.f * (D.n D.m + D.ceilLogLifts p)
 ```
-<sub>`frag:d18d58d7` · L111–114 · uses [`ceilLogLifts`](#frag-ac035ab5), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610)</sub>
+<sub>`frag:d18d58d7` · L111–114 · uses [`ceilLogLifts`](#frag-ac035ab5), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -343,7 +345,7 @@ TODO(agent): one line saying what this block is.
 /-- The natural number j_p = ⌈2mfa/p⌉, with f the number of infinite places of E. -/
 def collisionExponent : ℕ := ⌈(D.m * (2 * D.f * D.a / p) : ℝ)⌉₊
 ```
-<sub>`frag:8204ef33` · L117–118 · uses [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a)</sub>
+<sub>`frag:8204ef33` · L117–118 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -368,7 +370,7 @@ s = `D.towerExp`, and `New.Parameters.placeClass` reduces modulo the divisor q�
 to q₀, o₀ is the order of −p in (ℤ/q₀)^×. -/
 def o₀ : ℕ := orderOf (P.placeClass ⟨towerDeg D.towerExp, rfl⟩ (D.placeOfInt (-p)))
 ```
-<sub>`frag:57665719` · L121–125 · uses [`placeClass`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-a4d33d85), [`_root_.New.towerDeg`](../../../Reduction/Data/FieldsAndPlaces.lean/05-_root_.New.towerDeg.md#frag-7849c389), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35)</sub>
+<sub>`frag:57665719` · L121–125 · uses [`placeClass`](../../../Reduction/Data/FieldsAndPlaces.lean/21-galOfPlace-and-5-more.md#frag-a4d33d85), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`_root_.New.towerDeg`](../../../Reduction/Data/FieldsAndPlaces.lean/05-_root_.New.towerDeg.md#frag-7849c389), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`placeOfInt`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,9 @@ content_hash: b8dd8fa47054
 - [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`EllAdicIntegers`](../Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`Eigensystem`](07-repOff-and-2-more.md#frag-b6bbb0a4)
+- [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca)
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`integralEnd`](10-FormEnd-and-1-more.md#frag-88d23ded)
 - [`systemAction`](21-systemAction.md#frag-4c736746)
 
@@ -88,7 +91,7 @@ def heckeAlgebra (L : J → FinPlace E) :
     Subalgebra EllAdicIntegers (Eigensystem (m := c) (D := D) L → PadicAlgCl ℓ) :=
   (D.integralEnd (J := J) L).comap systemAction
 ```
-<sub>`frag:20d91a3c` · L486–493 · uses [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`EllAdicIntegers`](../Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af), [`Eigensystem`](07-repOff-and-2-more.md#frag-b6bbb0a4), [`integralEnd`](10-FormEnd-and-1-more.md#frag-88d23ded), [`systemAction`](21-systemAction.md#frag-4c736746)</sub>
+<sub>`frag:20d91a3c` · L486–493 · uses [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`EllAdicIntegers`](../Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af), [`Eigensystem`](07-repOff-and-2-more.md#frag-b6bbb0a4), [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`integralEnd`](10-FormEnd-and-1-more.md#frag-88d23ded), [`systemAction`](21-systemAction.md#frag-4c736746)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +116,7 @@ integral forms. -/
 def heckeAction : D.heckeAlgebra L →ₐ[EllAdicIntegers] D.integralEnd L :=
   (systemAction.comp (heckeAlgebra L).val).codRestrict (D.integralEnd L) fun t ↦ t.2
 ```
-<sub>`frag:ee7dcf0c` · L496–500 · uses [`heckeAlgebra`](#frag-20d91a3c), [`EllAdicIntegers`](../Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af), [`integralEnd`](10-FormEnd-and-1-more.md#frag-88d23ded), [`systemAction`](21-systemAction.md#frag-4c736746)</sub>
+<sub>`frag:ee7dcf0c` · L496–500 · uses [`heckeAlgebra`](#frag-20d91a3c), [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`EllAdicIntegers`](../Main/AllRanks.lean/13-EllAdicIntegers-and-1-more.md#frag-8bfed0af), [`integralEnd`](10-FormEnd-and-1-more.md#frag-88d23ded), [`systemAction`](21-systemAction.md#frag-4c736746)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

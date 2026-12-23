@@ -36,8 +36,8 @@ content_hash: dc6ff63baa9c
 **Source:** [`src/Lib/PadicHodge/PeriodRings/Ainf.lean` L1082–1101](../../../../../../src/Lib/PadicHodge/PeriodRings/Ainf.lean#L1082-L1101) · **File overview:** [Ainf.lean](README.md)
 
 **Depends on:**
-- [`shiftDiff`](../../../General/Algebra/AdicCompletion.lean/13-shiftDiff.md#frag-55be49b8) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`Ainf`, `OFlat`](03-FrobGal-and-5-more.md#frag-f30299ea)
+- [`shiftDiff`](../../../General/Algebra/AdicCompletion.lean/13-shiftDiff.md#frag-55be49b8) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`OFlat.shiftDiff_surjective_of_not_isUnit`](54-OFlat.shiftDiff_surjective_of_not_isUnit.md#frag-806691f0)
 - [`Ainf.isUnit_iff_isUnit_constantCoeff`](33-Witt.p_dvd_iff-and-1-more.md#frag-68290c55)
 - [`Witt.exists_map_sub_mul_map_eq`](34-Witt.exists_map_sub_mul_map_eq.md#frag-8f923894)
@@ -58,7 +58,7 @@ TODO(agent): one line saying what this block is.
 /-- For a non-unit `a`, the map `(x j) ↦ (x j - a * x (j + 1))` on sequences in `A_inf` is onto. -/
 lemma Ainf.shiftDiff_surjective (h : ¬IsUnit a) : Surjective (shiftDiff Ainf a) := by
 ```
-<sub>`frag:783612bb` · L1082–1083 · uses [`shiftDiff`](../../../General/Algebra/AdicCompletion.lean/13-shiftDiff.md#frag-55be49b8), [`Ainf`](03-FrobGal-and-5-more.md#frag-f30299ea)</sub>
+<sub>`frag:783612bb` · L1082–1083 · uses [`Ainf`](03-FrobGal-and-5-more.md#frag-f30299ea), [`shiftDiff`](../../../General/Algebra/AdicCompletion.lean/13-shiftDiff.md#frag-55be49b8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +95,7 @@ TODO(agent): one line saying what this block is.
   -- agree only after unfolding `WittVector.map` coordinatewise, hence `using!`
   simpa [B] using! congrArg (WittVector.map (evalRingHom _ n)) hy
 ```
-<sub>`frag:c27b0121` · L1085–1101 · uses [`OFlat`](03-FrobGal-and-5-more.md#frag-ad08605d), [`shiftDiff`](../../../General/Algebra/AdicCompletion.lean/13-shiftDiff.md#frag-55be49b8), [`OFlat.shiftDiff_surjective_of_not_isUnit`](54-OFlat.shiftDiff_surjective_of_not_isUnit.md#frag-806691f0), [`Ainf.isUnit_iff_isUnit_constantCoeff`](33-Witt.p_dvd_iff-and-1-more.md#frag-68290c55), [`Witt.exists_map_sub_mul_map_eq`](34-Witt.exists_map_sub_mul_map_eq.md#frag-8f923894), [`Ainf`](03-FrobGal-and-5-more.md#frag-f30299ea)</sub>
+<sub>`frag:c27b0121` · L1085–1101 · uses [`OFlat`](03-FrobGal-and-5-more.md#frag-ad08605d), [`shiftDiff`](../../../General/Algebra/AdicCompletion.lean/13-shiftDiff.md#frag-55be49b8), [`Ainf`](03-FrobGal-and-5-more.md#frag-f30299ea), [`OFlat.shiftDiff_surjective_of_not_isUnit`](54-OFlat.shiftDiff_surjective_of_not_isUnit.md#frag-806691f0), [`Ainf.isUnit_iff_isUnit_constantCoeff`](33-Witt.p_dvd_iff-and-1-more.md#frag-68290c55), [`Witt.exists_map_sub_mul_map_eq`](34-Witt.exists_map_sub_mul_map_eq.md#frag-8f923894)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

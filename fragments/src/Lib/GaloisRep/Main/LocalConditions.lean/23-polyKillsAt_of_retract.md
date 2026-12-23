@@ -36,12 +36,13 @@ content_hash: 3c44b192ddde
 **Source:** [`src/Lib/GaloisRep/Main/LocalConditions.lean` L512–535](../../../../../../src/Lib/GaloisRep/Main/LocalConditions.lean#L512-L535) · **File overview:** [LocalConditions.lean](README.md)
 
 **Depends on:**
-- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`PolyKillsAt`, `PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4)
+- [`Ω`, `ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`_root_.New.GalRep`, `PolyKillsAt`, `PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc)
 - [`aeval_semiconj`](../../../General/LinearAlgebra/MatrixPolynomials.lean/09-aeval_semiconj-and-1-more.md#frag-a6a5047a) · `src/Lib/General/LinearAlgebra/MatrixPolynomials.lean`
 - [`valuation_comap_eq_one`](20-valuation_comap_eq_one.md#frag-1975693c)
 - [`IsWeilPair`](../../../PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`apply_mem_decompGroup_iff`](09-Matrix.eq_zero_of_mulVec_eq_zero_of_mul_eq_one-and-1-more.md#frag-843ef4d4)
+- [`PadicPlaceEmbedding.isKilledBy_decompRep_of_comap`](18-PadicPlaceEmbedding.isKilledBy_decompRep_of_comap.md#frag-4f8c44b1)
 
 **Used by:**
 - [`New.GaloisRep.local_clauses_of_retract`](24-New.GaloisRep.local_clauses_of_retract.md#frag-847cc4aa)
@@ -64,7 +65,7 @@ lemma polyKillsAt_of_retract (hφ : ∀ (g : Gal(Ω/E')) (x : Ω), φ g (c x) = 
     {s : Gal(Ω/E')} (hs : s ∈ S) {Q : Polynomial (PadicAlgCl ℓ)}
     (h_kills : PolyKillsAt r' (A.comap ↑c) s Q) : PolyKillsAt r A (φ s) Q := by
 ```
-<sub>`frag:b49f2ebf` · L512–518 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`PolyKillsAt`](02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4)</sub>
+<sub>`frag:b49f2ebf` · L512–518 · uses [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`_root_.New.GalRep`](02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`PolyKillsAt`](02-_root_.New.GalRep-and-5-more.md#frag-babcc7e4), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
 
 end New.GaloisRep
 ```
-<sub>`frag:6e66b2c5` · L520–535 · uses [`aeval_semiconj`](../../../General/LinearAlgebra/MatrixPolynomials.lean/09-aeval_semiconj-and-1-more.md#frag-a6a5047a), [`valuation_comap_eq_one`](20-valuation_comap_eq_one.md#frag-1975693c), [`PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`IsWeilPair`](../../../PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`apply_mem_decompGroup_iff`](09-Matrix.eq_zero_of_mulVec_eq_zero_of_mul_eq_one-and-1-more.md#frag-843ef4d4)</sub>
+<sub>`frag:6e66b2c5` · L520–535 · uses [`_root_.New.GalRep`](02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`aeval_semiconj`](../../../General/LinearAlgebra/MatrixPolynomials.lean/09-aeval_semiconj-and-1-more.md#frag-a6a5047a), [`valuation_comap_eq_one`](20-valuation_comap_eq_one.md#frag-1975693c), [`PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`IsWeilPair`](../../../PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`apply_mem_decompGroup_iff`](09-Matrix.eq_zero_of_mulVec_eq_zero_of_mul_eq_one-and-1-more.md#frag-843ef4d4) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

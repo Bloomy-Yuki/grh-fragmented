@@ -68,6 +68,8 @@ content_hash: 0db7d8e2f409
 - [`isLocallyConstant_rho_finVec`](../VacuumProjections.lean/51-isLocallyConstant_rho_finVec.md#frag-425565d3) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`eventually_omega_eq_self`](../VacuumProjections.lean/55-eventually_omega_eq_self.md#frag-e23beb3f) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`map_finHeisenbergOp`](../../DualPair/GaloisLaw.lean/11-map_finHeisenbergOp.md#frag-2a469c20) · `src/Lib/Weil/DualPair/GaloisLaw.lean`
+- [`finHeisenbergOp_arrowProduct`](../../DualPair/TwoEdges.lean/08-finHeisenbergOp_arrowProduct.md#frag-7fafbe7d) · `src/Lib/Weil/DualPair/TwoEdges.lean`
+- [`range_arrowTensor`](../../DualPair/TwoEdges.lean/14-range_arrowTensor.md#frag-23ead44f) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`dataInner_heisenbergCombination`](../../MixedModel/NamedData.lean/11-dataInner_heisenbergCombination.md#frag-19da9132) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`omega_schrodingerOp`](../../MixedModel/NamedData.lean/23-omega_schrodingerOp.md#frag-a2ec0192) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`semichar_smul_schrodingerAct`](../../MixedModel/SchwartzBruhat.lean/21-semichar_smul_schrodingerAct.md#frag-a9049e9b) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`

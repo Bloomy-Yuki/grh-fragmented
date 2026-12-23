@@ -37,6 +37,7 @@ content_hash: 1dfe966f2ca0
 
 **Depends on:**
 - [`lowPowerForms`](15-entryRow-and-3-more.md#frag-4fcd0fac)
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`single_zero_mem_lowPowerForms`](17-single_zero_mem_lowPowerForms.md#frag-855a3f1a)
 - [`single_mem_lowPowerForms_of_ne_zero`](16-single_mem_lowPowerForms_of_ne_zero.md#frag-0e7e698e)
 
@@ -64,7 +65,7 @@ lemma mem_lowPowerForms {r m : ℕ} (hm : 2 * r + m = k) {L : Type} [Field L]
   exacts [T.single_zero_mem_lowPowerForms hm hx i b,
     T.single_mem_lowPowerForms_of_ne_zero hm hx i b hl]
 ```
-<sub>`frag:68abcc2c` · L387–396 · uses [`lowPowerForms`](15-entryRow-and-3-more.md#frag-4fcd0fac), [`single_zero_mem_lowPowerForms`](17-single_zero_mem_lowPowerForms.md#frag-855a3f1a), [`single_mem_lowPowerForms_of_ne_zero`](16-single_mem_lowPowerForms_of_ne_zero.md#frag-0e7e698e)</sub>
+<sub>`frag:68abcc2c` · L387–396 · uses [`lowPowerForms`](15-entryRow-and-3-more.md#frag-4fcd0fac), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`single_zero_mem_lowPowerForms`](17-single_zero_mem_lowPowerForms.md#frag-855a3f1a), [`single_mem_lowPowerForms_of_ne_zero`](16-single_mem_lowPowerForms_of_ne_zero.md#frag-0e7e698e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

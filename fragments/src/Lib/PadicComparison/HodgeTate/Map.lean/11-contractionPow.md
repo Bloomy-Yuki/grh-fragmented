@@ -39,8 +39,8 @@ content_hash: 9813cd891952
 - [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`formCoeff`, `scalarCoeff`](09-toSqZero-and-4-more.md#frag-5c97757e)
 - [`homClass`](../../../Cohomology/Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-a1bcd739) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`HodgeTatePair`, `GenericRing`](02-HodgeTatePair-and-1-more.md#frag-6f042b04)
 - [`toHodgeTest`](04-testMap-and-6-more.md#frag-551ddaa1)
-- [`GenericRing`](02-HodgeTatePair-and-1-more.md#frag-7369c591)
 - [`naturality`](../../../Cohomology/Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-cb4a4814) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`algebraMapInv_exteriorMap`](../ExtCocycles.lean/16-algebraMapInv_exteriorMap.md#frag-955a2a15) · `src/Lib/PadicComparison/HodgeTate/ExtCocycles.lean`
 - [`TotalH.comp`](../../../Cohomology/Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
@@ -81,7 +81,7 @@ def contractionPow : ℕ → TotalH formCoeff scalarCoeff
           congrArg ULift.up (algebraMapInv_exteriorMap (toHodgeTest.map f).2 x.down) }
   | h + 1 => TotalH.comp contractionCocycle.cohomClass (contractionPow h)
 ```
-<sub>`frag:979713fa` · L298–309 · uses [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`formCoeff`](09-toSqZero-and-4-more.md#frag-5c97757e), [`scalarCoeff`](09-toSqZero-and-4-more.md#frag-79401dfe), [`homClass`](../../../Cohomology/Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-a1bcd739), [`toHodgeTest`](04-testMap-and-6-more.md#frag-551ddaa1), [`GenericRing`](02-HodgeTatePair-and-1-more.md#frag-7369c591), [`naturality`](../../../Cohomology/Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-cb4a4814), [`algebraMapInv_exteriorMap`](../ExtCocycles.lean/16-algebraMapInv_exteriorMap.md#frag-955a2a15) +2 more</sub>
+<sub>`frag:979713fa` · L298–309 · uses [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`formCoeff`](09-toSqZero-and-4-more.md#frag-5c97757e), [`scalarCoeff`](09-toSqZero-and-4-more.md#frag-79401dfe), [`homClass`](../../../Cohomology/Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-a1bcd739), [`HodgeTatePair`](02-HodgeTatePair-and-1-more.md#frag-6f042b04), [`toHodgeTest`](04-testMap-and-6-more.md#frag-551ddaa1), [`GenericRing`](02-HodgeTatePair-and-1-more.md#frag-7369c591), [`naturality`](../../../Cohomology/Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-cb4a4814) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

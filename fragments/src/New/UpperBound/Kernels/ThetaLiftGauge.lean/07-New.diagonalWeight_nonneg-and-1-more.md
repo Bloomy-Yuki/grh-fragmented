@@ -37,6 +37,7 @@ content_hash: d76547e57516
 
 **Depends on:**
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`New.diagonalWeight`](06-New.diagonalWeight.md#frag-eab5acd5)
 
@@ -62,7 +63,7 @@ lemma New.diagonalWeight_nonneg {p : ℕ} [Fact p.Prime]
   unfold diagonalWeight
   positivity
 ```
-<sub>`frag:34dc5117` · L136–141 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`New.diagonalWeight`](06-New.diagonalWeight.md#frag-eab5acd5)</sub>
+<sub>`frag:34dc5117` · L136–141 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`New.diagonalWeight`](06-New.diagonalWeight.md#frag-eab5acd5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +87,7 @@ lemma New.diagonalWeight_one {p : ℕ} [Fact p.Prime]
     diagonalWeight e (1 : NumberField.InfinitePlace (P.E s) → n → ℂ_[p]) i = 1 := by
   simp [diagonalWeight]
 ```
-<sub>`frag:7831e43a` · L144–147 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`New.diagonalWeight`](06-New.diagonalWeight.md#frag-eab5acd5)</sub>
+<sub>`frag:7831e43a` · L144–147 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`New.diagonalWeight`](06-New.diagonalWeight.md#frag-eab5acd5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,10 @@ content_hash: 0f4f97b90914
 
 **Depends on:**
 - [`thetaCoord`](44-thetaCoord.md#frag-668b7754)
+- [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e)
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
+- [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`latticeOver`, `multiplier`, `torsionLift`](23-latticeOver-and-4-more.md#frag-e472a704)
 - [`IsAppellHumbert.thetaShift_mem`](../../ComplexTheta/AppellHumbertData.lean/28-IsAppellHumbert.thetaShift_mem.md#frag-e7f6d768) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`lagrangianTheta_mem_thetaSpace_lagrangian`, `lagrangianTheta_ne_zero`](43-lagrangianTheta_mem_thetaSpace_lagrangian-and-2-more.md#frag-f1810b7a)
@@ -68,7 +72,7 @@ lemma thetaCoord_mem_thetaSpace_lagrangian :
       fun l : V ↦ x.multiplier l * x.automorphyForm.riemannPhase l (x.torsionLift t) :=
   smul_mem _ _ (thetaShift_mem x.lagrangianTheta_mem_thetaSpace_lagrangian (x.torsionLift t))
 ```
-<sub>`frag:9c9e8f7c` · L900–906 · uses [`thetaCoord`](44-thetaCoord.md#frag-668b7754), [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e), [`torsionLift`](23-latticeOver-and-4-more.md#frag-c34e8c85), [`IsAppellHumbert.thetaShift_mem`](../../ComplexTheta/AppellHumbertData.lean/28-IsAppellHumbert.thetaShift_mem.md#frag-e7f6d768), [`lagrangianTheta_mem_thetaSpace_lagrangian`](43-lagrangianTheta_mem_thetaSpace_lagrangian-and-2-more.md#frag-f1810b7a)</sub>
+<sub>`frag:9c9e8f7c` · L900–906 · uses [`thetaCoord`](44-thetaCoord.md#frag-668b7754), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e), [`torsionLift`](23-latticeOver-and-4-more.md#frag-c34e8c85) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +97,7 @@ lemma thetaCoord_ne_zero : x.thetaCoord t ≠ 0 := by
   simp [thetaCoord, normalizedShift, x.isAppellHumbert_periodLattice.thetaShift_thetaShift,
     x.lagrangianTheta_ne_zero, canonicalMultiplier]
 ```
-<sub>`frag:756aff24` · L909–913 · uses [`thetaCoord`](44-thetaCoord.md#frag-668b7754), [`torsionLift`](23-latticeOver-and-4-more.md#frag-c34e8c85), [`ThetaTori.normalizedShift`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6), [`isAppellHumbert_periodLattice`](32-isAppellHumbert_periodLattice-and-1-more.md#frag-964eec76), [`lagrangianTheta_ne_zero`](43-lagrangianTheta_mem_thetaSpace_lagrangian-and-2-more.md#frag-087ee75b), [`ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b)</sub>
+<sub>`frag:756aff24` · L909–913 · uses [`thetaCoord`](44-thetaCoord.md#frag-668b7754), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`torsionLift`](23-latticeOver-and-4-more.md#frag-c34e8c85), [`ThetaTori.normalizedShift`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6), [`isAppellHumbert_periodLattice`](32-isAppellHumbert_periodLattice-and-1-more.md#frag-964eec76) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

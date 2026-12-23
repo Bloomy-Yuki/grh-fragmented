@@ -37,6 +37,7 @@ content_hash: f4a2dc618ddf
 
 **Depends on:**
 - [`IsSeparatedFunctor`, `IsOpenSubfunctor`, `offPoints`, `structureMap`, `ComesFromPoints`](03-affineSpace-and-9-more.md#frag-2d0b07d1)
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`isOpenSubfunctor_fieldLocus`](11-isOpenSubfunctor_fieldLocus.md#frag-e3121c08)
 
 **Used by:**
@@ -63,7 +64,7 @@ subfunctor of points none of whose values in fields comes from `s`, is open. -/
 lemma isOpenSubfunctor_offPoints [IsSeparatedFunctor X] {s : Set (X.obj (of k k))} [Finite s] :
     IsOpenSubfunctor (offPoints s) := by
 ```
-<sub>`frag:d2b6b9c7` · L349–354 · uses [`IsSeparatedFunctor`](03-affineSpace-and-9-more.md#frag-2d0b07d1), [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa), [`offPoints`](03-affineSpace-and-9-more.md#frag-b7bcdc58)</sub>
+<sub>`frag:d2b6b9c7` · L349–354 · uses [`IsSeparatedFunctor`](03-affineSpace-and-9-more.md#frag-2d0b07d1), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa), [`offPoints`](03-affineSpace-and-9-more.md#frag-b7bcdc58)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
     _ ↔ ∃ z ∈ s.toFinite.toFinset, J z ≤ ker φ.hom := by simp [ComesFromPoints, ← hJ]
     _ ↔ s.toFinite.toFinset.inf J ≤ ker φ.hom := (ker_isPrime φ.hom).inf_le'.symm
 ```
-<sub>`frag:9a0417e0` · L356–367 · uses [`isOpenSubfunctor_fieldLocus`](11-isOpenSubfunctor_fieldLocus.md#frag-e3121c08), [`IsSeparatedFunctor`](03-affineSpace-and-9-more.md#frag-2d0b07d1), [`structureMap`](03-affineSpace-and-9-more.md#frag-f9a36040), [`ComesFromPoints`](03-affineSpace-and-9-more.md#frag-d02607d4)</sub>
+<sub>`frag:9a0417e0` · L356–367 · uses [`isOpenSubfunctor_fieldLocus`](11-isOpenSubfunctor_fieldLocus.md#frag-e3121c08), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsSeparatedFunctor`](03-affineSpace-and-9-more.md#frag-2d0b07d1), [`structureMap`](03-affineSpace-and-9-more.md#frag-f9a36040), [`ComesFromPoints`](03-affineSpace-and-9-more.md#frag-d02607d4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

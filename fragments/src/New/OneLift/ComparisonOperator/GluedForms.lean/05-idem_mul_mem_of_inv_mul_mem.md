@@ -39,6 +39,8 @@ content_hash: e347e5d6ce61
 **Depends on:**
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`DividedLattice`](../GluedLattices.lean/16-DividedLattice.md#frag-3ebcc43a) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`idem_mul_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-e709dba6) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`_root_.New.DescentPair.genIdele`](../GluedLattices.lean/09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-d2d25b2f) · `src/New/OneLift/ComparisonOperator/GluedLattices.lean`
@@ -73,7 +75,7 @@ lemma idem_mul_mem_of_inv_mul_mem (x : Matrix n r (𝔸f E))
       idem (O.levelModulus 2).places * (L.point⁻¹.val.val * x) k j ∈ Ô E) (i : n) (j : r) :
     idem (O.levelModulus 2).places * x i j ∈ Ô E := by
 ```
-<sub>`frag:1a97a6fa` · L149–158 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214)</sub>
+<sub>`frag:1a97a6fa` · L149–158 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`DividedLattice`](../GluedLattices.lean/16-DividedLattice.md#frag-3ebcc43a), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +109,7 @@ TODO(agent): one line saying what this block is.
   simpa [mul_assoc, mul_left_comm _ (idem _), ← mul_sum, ← mul_apply,
     ← Matrix.mul_assoc, hw, hπ] using mem_Ô.1 h_sum w
 ```
-<sub>`frag:1f0eabee` · L160–173 · uses [`idem_mul_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-e709dba6), [`_root_.New.DescentPair.genIdele`](../GluedLattices.lean/09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-d2d25b2f), [`genIdele_apply_of_notMem`](../GluedLattices.lean/10-genIdele_apply_of_notMem.md#frag-e56b97b9), [`isConjDisjoint_places`](../../../../Lib/Weil/DualPair/Defs.lean/19-isGenerator_generator-and-3-more.md#frag-e3975637), [`Rows.places_levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/05-Rows.places_levelModulus.md#frag-f925f74f), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`inv_val_eq_conjTranspose`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-86297c24), [`star_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2) +2 more</sub>
+<sub>`frag:1f0eabee` · L160–173 · uses [`idem_mul_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-e709dba6), [`_root_.New.DescentPair.genIdele`](../GluedLattices.lean/09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-d2d25b2f), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`genIdele_apply_of_notMem`](../GluedLattices.lean/10-genIdele_apply_of_notMem.md#frag-e56b97b9), [`isConjDisjoint_places`](../../../../Lib/Weil/DualPair/Defs.lean/19-isGenerator_generator-and-3-more.md#frag-e3975637), [`Rows.places_levelModulus`](../../../../Lib/General/Algebra/LevelModulus.lean/05-Rows.places_levelModulus.md#frag-f925f74f), [`DividedLattice`](../GluedLattices.lean/16-DividedLattice.md#frag-3ebcc43a), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

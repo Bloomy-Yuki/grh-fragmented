@@ -40,6 +40,9 @@ content_hash: ec84a0c1603d
 **Source:** [`src/New/OneLift/HeckeValues/CharacterLiftNorm.lean` L66–83](../../../../../../src/New/OneLift/HeckeValues/CharacterLiftNorm.lean#L66-L83) · **File overview:** [CharacterLiftNorm.lean](README.md)
 
 **Depends on:**
+- [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`, `f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) · `src/New/Reduction/Data/AdmissibleData.lean`
 
@@ -50,6 +53,7 @@ content_hash: ec84a0c1603d
 - [`exists_isTwistMeasure`](../../../Congruences/Selmer/ClassSums.lean/11-exists_isTwistMeasure.md#frag-557ab84b) · `src/New/Congruences/Selmer/ClassSums.lean`
 - [`CriticalPair.IsMainPair`](../../../Determinant/Twist/FitTwists.lean/04-CriticalPair.IsMainPair.md#frag-fbcc8af4) · `src/New/Determinant/Twist/FitTwists.lean`
 - [commands](../AlgebraicPartIntegrality.lean/01-imports.md#frag-7024b3d4) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
+- [`pointDatum`, `pointKernel`](../AlgebraicPartIntegrality.lean/04-instance-l-R-D.HasLogUpper-D.t-l-D.HasLogUpper-p.z-and-2-more.md#frag-41f41511) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`smul_kernelForm_apply`](../AlgebraicPartIntegrality.lean/05-smul_kernelForm_apply.md#frag-140057c6) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`trivialLift_apply`](../AlgebraicPartIntegrality.lean/06-trivialLift_apply.md#frag-531a9cd7) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`weylGauge_denomBound_smul_pointKernel_le_one`](../AlgebraicPartIntegrality.lean/07-weylGauge_denomBound_smul_pointKernel_le_one.md#frag-42e13684) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
@@ -57,6 +61,7 @@ content_hash: ec84a0c1603d
 - [`integralAlgebraicPart_mem_integralAway`](../AlgebraicPartIntegrality.lean/09-integralAlgebraicPart_mem_integralAway.md#frag-8f1c1096) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`norm_integralAlgebraicPart_one_le_one`](../AlgebraicPartIntegrality.lean/10-norm_integralAlgebraicPart_one_le_one.md#frag-257d29ad) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`trivialLift_apply_eq_sum_smul`](../AlgebraicPartIntegrality.lean/12-trivialLift_apply_eq_sum_smul.md#frag-19306de6) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
+- [`kernelPairing`](../AlgebraicPartIntegrality.lean/13-kernelPairing.md#frag-9f5ca392) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`norm_sq_trivialLift_eq_sum`](../AlgebraicPartIntegrality.lean/14-norm_sq_trivialLift_eq_sum.md#frag-1665c189) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`mul_kernelPairing_mem_embValRing`](../AlgebraicPartIntegrality.lean/15-mul_kernelPairing_mem_embValRing.md#frag-1634709b) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`isIntegralMeasure_integralAlgebraicPart`](../AlgebraicPartIntegrality.lean/16-isIntegralMeasure_integralAlgebraicPart.md#frag-af4ff881) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
@@ -67,6 +72,7 @@ content_hash: ec84a0c1603d
 - [`exists_hasEmptyRow`](../AlgebraicPartSize.lean/11-exists_hasEmptyRow.md#frag-357cc894) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 - [`CriticalPair.HasEmptyRow.hasLiftRank`](../AlgebraicPartSize.lean/12-CriticalPair.HasEmptyRow.hasLiftRank.md#frag-6ea67573) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 - [`lValueData`](03-lValueData.md#frag-67700b82)
+- [`trivialLift`, `algPart`, `integralAlgebraicPart`](04-trivialLift-and-2-more.md#frag-5fb6ca57)
 - [`exists_norm_sq_trivialLift_eq_mul_L`](../TwistedRatio.lean/02-exists_norm_sq_trivialLift_eq_mul_L.md#frag-3f5a7b94) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
 - [`trivialLift_ne_zero`](../TwistedRatio.lean/04-trivialLift_ne_zero.md#frag-06ddc72c) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
 - [`algPart_pos`](../TwistedRatio.lean/05-algPart_pos.md#frag-cecc6fe6) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
@@ -82,6 +88,7 @@ content_hash: ec84a0c1603d
 - [`New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le`](../AlgebraicPartSize.lean/02-New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le.md#frag-201e92a3) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 - [`New.Data.CriticalPair.chosenGroupOrder_mul_denomBound_sq_le`](../AlgebraicPartSize.lean/04-New.Data.CriticalPair.chosenGroupOrder_mul_denomBound_sq_le.md#frag-5a7133ce) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 - [`New.Data.CriticalPair.norm_map_integralAlgebraicPart_le`](../AlgebraicPartSize.lean/05-New.Data.CriticalPair.norm_map_integralAlgebraicPart_le.md#frag-f8b0b5e7) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
+- [`heightLe_norm_trivialLift_sq`](../AlgebraicPartSize.lean/14-heightLe_norm_trivialLift_sq.md#frag-7e71753b) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 - [`CriticalPair.trivialLiftClassSum`](../TwistedValueHeights.lean/06-CriticalPair.trivialLiftClassSum.md#frag-49cd6dd7) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`CriticalPair.trivialLiftClassSum_mem`](../TwistedValueHeights.lean/07-CriticalPair.trivialLiftClassSum_mem.md#frag-5f3c755c) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`CriticalPair.smul_apply_trivialLiftClassSum`](../TwistedValueHeights.lean/08-CriticalPair.smul_apply_trivialLiftClassSum.md#frag-a36dc2d4) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
@@ -91,10 +98,9 @@ content_hash: ec84a0c1603d
 - [`inner_pointForm_kernelForm`](../TwistedValueHeights.lean/13-inner_pointForm_kernelForm.md#frag-1b61e229) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`isTestForm_trivialLiftClassSum_pointForm`](../TwistedValueHeights.lean/14-isTestForm_trivialLiftClassSum_pointForm.md#frag-7363a6cf) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`exists_isTestForm_inner_kernelForm_eq`](../TwistedValueHeights.lean/15-exists_isTestForm_inner_kernelForm_eq.md#frag-36534bbb) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`exists_root_prod_integralAlgebraicPart`](../TwistedValueHeights.lean/18-exists_root_prod_integralAlgebraicPart.md#frag-ed873be5) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`exists_isTestForm_le_norm_inner_trivialLift`](../TwistedValueHeights.lean/19-exists_isTestForm_le_norm_inner_trivialLift.md#frag-f634f924) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`trivialLift`, `integralAlgebraicPart`](04-trivialLift-and-2-more.md#frag-5fb6ca57)
 - [`vacuumScale_pow_mul_pow_rowLengthSum_ne_zero`, `cast_chosenGroupOrder_mul_denomBound_sq_ne_zero`](../TwistedRatio.lean/03-cast_chosenGroupOrder_mul_denomBound_sq_ne_zero-and-5-more.md#frag-94e2ce02) · `src/New/OneLift/HeckeValues/TwistedRatio.lean`
-- [`heightLe_norm_trivialLift_sq`](../AlgebraicPartSize.lean/14-heightLe_norm_trivialLift_sq.md#frag-7e71753b) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 <!-- /frag:links -->
 
 <a id="frag-ea839c44"></a>
@@ -109,7 +115,7 @@ TODO(agent): one line saying what this block is.
 /-- For the pair `p = (ν, z)`, the index set `n` has `2 z` elements, and `z ≥ 2`. -/
 abbrev HasLiftRank : Prop := card n = 2 * p.z ∧ 2 ≤ p.z
 ```
-<sub>`frag:ea839c44` · L66–67</sub>
+<sub>`frag:ea839c44` · L66–67 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -132,7 +138,7 @@ TODO(agent): one line saying what this block is.
 `τ`. Moreover the index set `n` has `2 z` elements, and `z ≥ 2`. -/
 abbrev HasEmptyRow : Prop := (∀ τ : D.Φ, p.negWeight τ = p.z) ∧ p.HasLiftRank n
 ```
-<sub>`frag:5a2bf998` · L70–72 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`HasLiftRank`](#frag-ea839c44)</sub>
+<sub>`frag:5a2bf998` · L70–72 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`HasLiftRank`](#frag-ea839c44)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -155,7 +161,7 @@ TODO(agent): one line saying what this block is.
 is the total order of the derivatives in the lift. -/
 @[simp] abbrev rowLengthSum : ℕ := ∑ τ : D.Φ, (p.negWeight τ - p.z)
 ```
-<sub>`frag:78055fc9` · L75–77 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed)</sub>
+<sub>`frag:78055fc9` · L75–77 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -179,7 +185,7 @@ TODO(agent): one line saying what this block is.
 sum of the row lengths. -/
 def denomBound : ℕ := D.M ^ (2 * D.f * (2 * p.z)) * (D.M * P.d) ^ p.rowLengthSum
 ```
-<sub>`frag:512c9098` · L80–83 · uses [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`rowLengthSum`](#frag-78055fc9)</sub>
+<sub>`frag:512c9098` · L80–83 · uses [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`rowLengthSum`](#frag-78055fc9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,10 +37,12 @@ content_hash: b8fa8b39afa3
 
 **Depends on:**
 - [`IsHeckeOfType`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`apply_principalIdele_mul_prod_eq_one`](08-isOpen_ker-and-1-more.md#frag-fac7b989)
 - [`denseRange_Φ`](../../../Adelic/Adeles/StrongApproximation.lean/26-denseRange_.md#frag-bbf7ba28) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`continuousOn_L`](../../../SiegelWeil/Tower/FiniteTateIntegral.lean/15-continuousOn_L.md#frag-87a87af6) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
 <!-- /frag:links -->
 
 <a id="frag-718a75c0"></a>
@@ -55,7 +57,7 @@ TODO(agent): one line saying what this block is.
 /-- Over a CM field, a Hecke character of nonzero type `n` is nontrivial. -/
 lemma ne_one (hψ : IsHeckeOfType ψ n) [IsCMField K] (hn : n ≠ 0) : ψ ≠ 1 := by
 ```
-<sub>`frag:718a75c0` · L245–246 · uses [`IsHeckeOfType`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e)</sub>
+<sub>`frag:718a75c0` · L245–246 · uses [`IsHeckeOfType`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -102,7 +102,7 @@ lemma sizeAt_pow : (n • B).sizeAt v (f ^ n) = B.sizeAt v f ^ n := by
   ext
   simp [sizeAt]
 ```
-<sub>`frag:c43fc7a2` · L130–132 · uses [`LatticeForm.sizeAt`](02-torsionPoints-and-5-more.md#frag-d7b2e9ec)</sub>
+<sub>`frag:c43fc7a2` · L130–132 · uses [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`LatticeForm.sizeAt`](02-torsionPoints-and-5-more.md#frag-d7b2e9ec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -46,6 +46,7 @@ content_hash: 23645c661e02
 - [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543) · `src/New/UpperBound/Objects/Rows.lean`
 - [`New.SiegelWeil.qPochhammer`](../../../../Lib/General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-4461dc29) · `src/Lib/General/Combinatorics.lean`
 - [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`New.AutChar.frobValue`](../../../../Lib/Weil/Unramified/HeckeTransfer.lean/02-New.AutChar.frobValue.md#frag-a50bdd67) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`tamePart_mul_tamePart_apply_eq_one_of_notMem`](03-tamePart_mul_tamePart_apply_eq_one_of_notMem.md#frag-f48a1ed3)
 - [`places_twistModulus`](../../../OneLift/ComparisonOperator/ExchangeData.lean/31-places_twistModulus.md#frag-9d1f8097) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13) · `src/New/Derivatives/Field/ChosenPlaces.lean`
@@ -88,7 +89,7 @@ lemma detPeriod_mul_upsilonU1_insert {p : D.CriticalPair} {ϑ ϑ' : D.TameChar} 
           (fun τ : D.Φ ↦ p.negWeight τ - 1)
           (D.twistModulus ϑ 2) (p.tamePart * ϑ.tamePart) := by
 ```
-<sub>`frag:b3733292` · L206–225 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`detPeriod`](../../../OneLift/HeckeValues/PeriodAtOne.lean/02-detKernel-and-1-more.md#frag-dcdc2e09), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543) +2 more</sub>
+<sub>`frag:b3733292` · L206–225 · uses [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`detPeriod`](../../../OneLift/HeckeValues/PeriodAtOne.lean/02-detKernel-and-1-more.md#frag-dcdc2e09), [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

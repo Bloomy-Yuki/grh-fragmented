@@ -37,7 +37,7 @@ content_hash: e0a72fd9acd8
 
 **Depends on:**
 - [`HeckeChar.IsSplitting`](05-HeckeChar.IsSplitting.md#frag-310937a6)
-- [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`HeckeChar`, `AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-0215137d) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`_root_.New.HeckeChar.isSplitting_iff`](07-_root_.New.HeckeChar.isSplitting_iff.md#frag-4cc37c0e)
 
 **Used by:**
@@ -59,7 +59,7 @@ rank `k`. The Weil representation `ω_{χ_S, χ_T}` is `pairWeil` at these chara
 def _root_.New.HeckeChar.IsSplitting.autChar (h : χ.IsSplitting k) : AutChar E :=
   (HeckeChar.isSplitting_iff.mp h).choose
 ```
-<sub>`frag:202f25fb` · L131–135 · uses [`HeckeChar.IsSplitting`](05-HeckeChar.IsSplitting.md#frag-310937a6), [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`_root_.New.HeckeChar.isSplitting_iff`](07-_root_.New.HeckeChar.isSplitting_iff.md#frag-4cc37c0e)</sub>
+<sub>`frag:202f25fb` · L131–135 · uses [`HeckeChar.IsSplitting`](05-HeckeChar.IsSplitting.md#frag-310937a6), [`HeckeChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-0215137d), [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`_root_.New.HeckeChar.isSplitting_iff`](07-_root_.New.HeckeChar.isSplitting_iff.md#frag-4cc37c0e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 6f77c0029f6c
 
 **Depends on:**
 - [`integers`](03-integers.md#frag-6a44d18c)
+- [`IntegralPlace`](02-IntegralPlace.md#frag-6b7ab891)
 - [`genIndex`](../../../General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`genIndex_eq_card`](../../../General/Measure/HaarModulus.lean/16-genIndex_eq_card.md#frag-948204c9) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`genIndex_pos`](../../../General/Measure/HaarModulus.lean/15-genIndex_eq_inv_distribHaarChar-and-2-more.md#frag-6f3d92a5) · `src/Lib/General/Measure/HaarModulus.lean`
@@ -67,7 +68,7 @@ theorem exists_ideal_cardQuot_eq (c : Aˣ) (hc_mem : ↑c ∈ P.integers) :
       integers.subtype '' I = {x : A | c⁻¹.val * x ∈ integers} ∧
       I.cardQuot = (P.modulus c)⁻¹ := by
 ```
-<sub>`frag:ee58c4a8` · L124–130 · uses [`integers`](03-integers.md#frag-6a44d18c)</sub>
+<sub>`frag:ee58c4a8` · L124–130 · uses [`integers`](03-integers.md#frag-6a44d18c), [`IntegralPlace`](02-IntegralPlace.md#frag-6b7ab891)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
       mul_comm]
   · rw [modulus_eq_inv_genIndex, inv_inv, ← h_index, ofReal_natCast]
 ```
-<sub>`frag:80d16eb7` · L132–139 · uses [`integers`](03-integers.md#frag-6a44d18c), [`genIndex`](../../../General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`genIndex_eq_card`](../../../General/Measure/HaarModulus.lean/16-genIndex_eq_card.md#frag-948204c9), [`genIndex_pos`](../../../General/Measure/HaarModulus.lean/15-genIndex_eq_inv_distribHaarChar-and-2-more.md#frag-6f3d92a5)</sub>
+<sub>`frag:80d16eb7` · L132–139 · uses [`integers`](03-integers.md#frag-6a44d18c), [`IntegralPlace`](02-IntegralPlace.md#frag-6b7ab891), [`genIndex`](../../../General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577), [`genIndex_eq_card`](../../../General/Measure/HaarModulus.lean/16-genIndex_eq_card.md#frag-948204c9), [`genIndex_pos`](../../../General/Measure/HaarModulus.lean/15-genIndex_eq_inv_distribHaarChar-and-2-more.md#frag-6f3d92a5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

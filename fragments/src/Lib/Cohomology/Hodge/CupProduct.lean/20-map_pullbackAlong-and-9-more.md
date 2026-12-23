@@ -56,13 +56,13 @@ content_hash: 38879c0e30a7
 **Source:** [`src/Lib/Cohomology/Hodge/CupProduct.lean` L258–323](../../../../../../src/Lib/Cohomology/Hodge/CupProduct.lean#L258-L323) · **File overview:** [CupProduct.lean](README.md)
 
 **Depends on:**
-- [`map`](13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0)
+- [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`map`, `_root_.CategoryTheory.Abelian.Ext.toTotalH`](13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0)
 - [`pullbackAlong`, `homClass`](17-homClass-and-1-more.md#frag-e49404c1)
+- [`TotalH`, `H.add`](09-H.add-and-2-more.md#frag-77e5d8a2)
 - [`map_comp`](19-map_comp.md#frag-8349222d)
 - [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8)
 - [`TotalH.comp_of`](12-TotalH.comp_of.md#frag-3a0fa2cc)
-- [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`H.add`, `TotalH`](09-H.add-and-2-more.md#frag-96489a94)
 - [`H`, `H.map`, `H.push`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`mapExactFunctor_restrictAlong_id`](../../Etale/Basic.lean/37-mapExactFunctor_restrictAlong_id-and-3-more.md#frag-04bc1c0d) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`mapExactFunctor_naturality`](../../Etale/Basic.lean/32-mapExactFunctor_naturality.md#frag-13c5267f) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -151,7 +151,7 @@ lemma map_pullbackAlong {f : G ⟶ M} :
   -- `↓`: `map_comp` has to apply before the simp lemma `map_def` unfolds it.
   simp [↓map_comp, mapExactFunctor_mk₀]
 ```
-<sub>`frag:1ce84f66` · L258–262 · uses [`map`](13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`pullbackAlong`](17-homClass-and-1-more.md#frag-e49404c1), [`map_comp`](19-map_comp.md#frag-8349222d)</sub>
+<sub>`frag:1ce84f66` · L258–262 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`map`](13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`pullbackAlong`](17-homClass-and-1-more.md#frag-e49404c1), [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2), [`map_comp`](19-map_comp.md#frag-8349222d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -174,7 +174,7 @@ TODO(agent): one line saying what this block is.
 lemma homClass_comp (g : F ⟶ G) : homClass (f ≫ g) = comp (F := G) (homClass f) (homClass g) := by
   simp [comp_of]
 ```
-<sub>`frag:724bccf2` · L265–267 · uses [`homClass`](17-homClass-and-1-more.md#frag-a1bcd739), [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8), [`TotalH.comp_of`](12-TotalH.comp_of.md#frag-3a0fa2cc)</sub>
+<sub>`frag:724bccf2` · L265–267 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`homClass`](17-homClass-and-1-more.md#frag-a1bcd739), [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8), [`TotalH.comp_of`](12-TotalH.comp_of.md#frag-3a0fa2cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -223,7 +223,7 @@ lemma pullbackAlong_of (x : H F G n) :
     pullbackAlong f (DirectSum.of (H F G) n x) = DirectSum.of (H N G) n (H.map G f n x) := by
   simp [H.map]
 ```
-<sub>`frag:a42fda3c` · L277–280 · uses [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`pullbackAlong`](17-homClass-and-1-more.md#frag-e49404c1), [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac)</sub>
+<sub>`frag:a42fda3c` · L277–280 · uses [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`pullbackAlong`](17-homClass-and-1-more.md#frag-e49404c1), [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -248,7 +248,7 @@ lemma of_comp_homClass (x : H M N n) :
     comp (DirectSum.of (H M N) n x) (homClass f) = DirectSum.of (H M F) n (push M f n x) := by
   simp [push]
 ```
-<sub>`frag:452e1823` · L283–287 · uses [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8), [`homClass`](17-homClass-and-1-more.md#frag-a1bcd739), [`H.push`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-ff6e04ec)</sub>
+<sub>`frag:452e1823` · L283–287 · uses [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8), [`homClass`](17-homClass-and-1-more.md#frag-a1bcd739), [`H.push`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-ff6e04ec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -274,7 +274,7 @@ lemma comp_id : comp x (homClass (𝟙 N)) = x := by
   | add x x' hx hx' => simp_all
   | of a x => simp
 ```
-<sub>`frag:047304dc` · L290–295 · uses [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8), [`homClass`](17-homClass-and-1-more.md#frag-a1bcd739), [`H.add`](09-H.add-and-2-more.md#frag-96489a94)</sub>
+<sub>`frag:047304dc` · L290–295 · uses [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8), [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`homClass`](17-homClass-and-1-more.md#frag-a1bcd739), [`H.add`](09-H.add-and-2-more.md#frag-96489a94)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -297,7 +297,7 @@ TODO(agent): one line saying what this block is.
 lemma pullbackAlong_eq_map : pullbackAlong f = DirectSum.map (H.map G f) := by
   aesop (add simp comp_of)
 ```
-<sub>`frag:1e44603a` · L298–300 · uses [`pullbackAlong`](17-homClass-and-1-more.md#frag-e49404c1), [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`H.add`](09-H.add-and-2-more.md#frag-96489a94), [`TotalH.comp_of`](12-TotalH.comp_of.md#frag-3a0fa2cc)</sub>
+<sub>`frag:1e44603a` · L298–300 · uses [`pullbackAlong`](17-homClass-and-1-more.md#frag-e49404c1), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`H.add`](09-H.add-and-2-more.md#frag-96489a94), [`TotalH.comp_of`](12-TotalH.comp_of.md#frag-3a0fa2cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -320,7 +320,7 @@ lemma pullbackAlong_id : pullbackAlong (𝟙 M) x = x := by
   ext
   simp [pullbackAlong_eq_map]
 ```
-<sub>`frag:8595dce9` · L303–305 · uses [`pullbackAlong`](17-homClass-and-1-more.md#frag-e49404c1)</sub>
+<sub>`frag:8595dce9` · L303–305 · uses [`pullbackAlong`](17-homClass-and-1-more.md#frag-e49404c1), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -346,7 +346,7 @@ lemma map_id : map (𝟭 (AbFunctor C)) x = x := by
     mapExactFunctor_restrictAlong_id (x n)
   simpa using h_id
 ```
-<sub>`frag:cf772063` · L308–313 · uses [`map`](13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`mapExactFunctor_restrictAlong_id`](../../Etale/Basic.lean/37-mapExactFunctor_restrictAlong_id-and-3-more.md#frag-04bc1c0d)</sub>
+<sub>`frag:cf772063` · L308–313 · uses [`map`](13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2), [`mapExactFunctor_restrictAlong_id`](../../Etale/Basic.lean/37-mapExactFunctor_restrictAlong_id-and-3-more.md#frag-04bc1c0d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -374,7 +374,7 @@ lemma naturality (η : Φ ⟶ Ψ) (x : TotalH N F) :
   | of n x => simpa [H.push, H.map] using congrArg toTotalH (mapExactFunctor_naturality η x)
   | add x y hx hy => simp_all
 ```
-<sub>`frag:cb4a4814` · L316–323 · uses [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2), [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8), [`map`](13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`homClass`](17-homClass-and-1-more.md#frag-a1bcd739), [`pullbackAlong`](17-homClass-and-1-more.md#frag-e49404c1), [`H.push`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-ff6e04ec), [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`mapExactFunctor_naturality`](../../Etale/Basic.lean/32-mapExactFunctor_naturality.md#frag-13c5267f) +1 more</sub>
+<sub>`frag:cb4a4814` · L316–323 · uses [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TotalH`](09-H.add-and-2-more.md#frag-77e5d8a2), [`TotalH.comp`](10-TotalH.comp.md#frag-0855caa8), [`map`](13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`homClass`](17-homClass-and-1-more.md#frag-a1bcd739), [`pullbackAlong`](17-homClass-and-1-more.md#frag-e49404c1), [`H.push`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-ff6e04ec), [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

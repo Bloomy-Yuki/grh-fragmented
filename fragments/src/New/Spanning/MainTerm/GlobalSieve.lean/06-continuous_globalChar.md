@@ -37,6 +37,9 @@ content_hash: 1e87a4041c05
 
 **Depends on:**
 - [`globalChar`](05-globalChar.md#frag-8a68dbdf)
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`wave`](../../../../Lib/General/Groups/BesselGroups.lean/05-wave.md#frag-4e47bdb4) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`continuous_charOnPlaces`](04-charOnPlaces_evalPlaces-and-1-more.md#frag-26a8af4c)
 
@@ -56,7 +59,7 @@ content_hash: 1e87a4041c05
 lemma continuous_globalChar : Continuous (S.globalChar T) :=
   .mul (by fun_prop [wave]) ((S.continuous_charOnPlaces T).comp continuous_snd)
 ```
-<sub>`frag:b892bb8b` · L104–105 · uses [`globalChar`](05-globalChar.md#frag-8a68dbdf), [`wave`](../../../../Lib/General/Groups/BesselGroups.lean/05-wave.md#frag-4e47bdb4), [`continuous_charOnPlaces`](04-charOnPlaces_evalPlaces-and-1-more.md#frag-26a8af4c)</sub>
+<sub>`frag:b892bb8b` · L104–105 · uses [`globalChar`](05-globalChar.md#frag-8a68dbdf), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`wave`](../../../../Lib/General/Groups/BesselGroups.lean/05-wave.md#frag-4e47bdb4), [`continuous_charOnPlaces`](04-charOnPlaces_evalPlaces-and-1-more.md#frag-26a8af4c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

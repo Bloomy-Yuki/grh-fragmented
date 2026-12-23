@@ -37,8 +37,9 @@ content_hash: 1ace3e394672
 
 **Depends on:**
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
-- [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`G₁`, `J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`besselLength`](02-besselLength.md#frag-39c24e8b)
 - [`besselLength_le_of_norm_orthoFrame`](34-besselLength_le_of_norm_orthoFrame.md#frag-1b8fc0ff)
 - [`exists_frameVector_mul_eq_orthoFrame`](24-exists_frameVector_mul_eq_orthoFrame.md#frag-bef925f5)
@@ -74,7 +75,7 @@ theorem besselLength_le_of_dual (hM : 1 ≤ M) (V : ℕ → EuclideanSpace ℂ �
       ⟪V a, toEuclideanLin 𝔰.J₁ (V b)⟫_ℂ = if a + b = 2 * 𝔰.ϱ then -1 else 0) :
     besselLength y ≤ 8 * (𝔰.ϱ + 1) * M := by
 ```
-<sub>`frag:b0a25744` · L601–612 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`besselLength`](02-besselLength.md#frag-39c24e8b)</sub>
+<sub>`frag:b0a25744` · L601–612 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameVector`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/09-frameVector-and-1-more.md#frag-3bb66d4d), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`besselLength`](02-besselLength.md#frag-39c24e8b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +117,7 @@ TODO(agent): one line saying what this block is.
 
 end New
 ```
-<sub>`frag:cce82366` · L614–635 · uses [`besselLength_le_of_norm_orthoFrame`](34-besselLength_le_of_norm_orthoFrame.md#frag-1b8fc0ff), [`exists_frameVector_mul_eq_orthoFrame`](24-exists_frameVector_mul_eq_orthoFrame.md#frag-bef925f5), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`orthoFrame`](22-orthoFrame-and-1-more.md#frag-ce55e98e), [`frameVector_eq_sum`](07-frameVector_eq_sum.md#frag-a3c03269), [`frameMatrix_unitriangular`](../../../../Lib/Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-8983bf34), [`norm_inner_J₁_le`](17-norm_inner_J1_le.md#frag-2f868719), [`norm_orthoFrame_le`](26-norm_orthoFrame_le.md#frag-15993535)</sub>
+<sub>`frag:cce82366` · L614–635 · uses [`besselLength_le_of_norm_orthoFrame`](34-besselLength_le_of_norm_orthoFrame.md#frag-1b8fc0ff), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`exists_frameVector_mul_eq_orthoFrame`](24-exists_frameVector_mul_eq_orthoFrame.md#frag-bef925f5), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`orthoFrame`](22-orthoFrame-and-1-more.md#frag-ce55e98e), [`frameVector_eq_sum`](07-frameVector_eq_sum.md#frag-a3c03269), [`frameMatrix_unitriangular`](../../../../Lib/Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-8983bf34) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

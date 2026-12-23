@@ -41,6 +41,7 @@ content_hash: d77df39d51f3
 - [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`CMLattice.thetaProd`](../../FormalGroup/Resolution.lean/09-CMLattice.thetaProd.md#frag-ed2c8c31) · `src/New/Derivatives/FormalGroup/Resolution.lean`
+- [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`New.seriesToCp`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 - [`expSubst`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 - [`constantCoeff_thetaProd`](../LeastValuation.lean/18-constantCoeff_thetaProd-and-3-more.md#frag-6516accd) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
@@ -75,7 +76,7 @@ lemma isUnit_of_rescale_thetaProd_eq [PadicPlace p] {J X : Type} [Fintype J] [Fi
       (congrArg (coeff 0) hW).symm
   rw [isUnit_iff_constantCoeff, isUnit_integer_iff_norm_eq_one, h_const, norm_one]
 ```
-<sub>`frag:9c10361e` · L489–502 · uses [`PrimeSevenModEight`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`CMLattice.thetaProd`](../../FormalGroup/Resolution.lean/09-CMLattice.thetaProd.md#frag-ed2c8c31), [`New.seriesToCp`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`expSubst`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23), [`constantCoeff_thetaProd`](../LeastValuation.lean/18-constantCoeff_thetaProd-and-3-more.md#frag-6516accd), [`constantCoeff_subst_of_constantCoeff_eq_zero`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/11-constantCoeff_subst_of_constantCoeff_eq_zero.md#frag-8e8477c7) +1 more</sub>
+<sub>`frag:9c10361e` · L489–502 · uses [`PrimeSevenModEight`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-de516c44), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31), [`CMLattice.thetaProd`](../../FormalGroup/Resolution.lean/09-CMLattice.thetaProd.md#frag-ed2c8c31), [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`New.seriesToCp`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1), [`expSubst`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23), [`constantCoeff_thetaProd`](../LeastValuation.lean/18-constantCoeff_thetaProd-and-3-more.md#frag-6516accd) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

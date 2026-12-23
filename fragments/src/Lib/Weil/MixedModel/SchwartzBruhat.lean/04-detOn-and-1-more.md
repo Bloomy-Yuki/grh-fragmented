@@ -36,7 +36,7 @@ content_hash: 752d0a572a5c
 **Source:** [`src/Lib/Weil/MixedModel/SchwartzBruhat.lean` L77–86](../../../../../../src/Lib/Weil/MixedModel/SchwartzBruhat.lean#L77-L86) · **File overview:** [SchwartzBruhat.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `𝔸`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`finIdeleIncl`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-e4197d0a) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`cutGL`](../../../General/LinearAlgebra/IntegralLattices.lean/08-cutGL.md#frag-ed70c3ae) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`idem_mul_self`](../../../Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -91,7 +91,7 @@ places of S and 1 elsewhere. -/
 def detOn : GL n (𝔸f E) →* (𝔸 E)ˣ :=
   finIdeleIncl.comp (GeneralLinearGroup.det.comp (cutGL (idem_mul_self S)))
 ```
-<sub>`frag:abe72652` · L77–81 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`finIdeleIncl`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-e4197d0a), [`cutGL`](../../../General/LinearAlgebra/IntegralLattices.lean/08-cutGL.md#frag-ed70c3ae), [`idem_mul_self`](../../../Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5)</sub>
+<sub>`frag:abe72652` · L77–81 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`finIdeleIncl`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-e4197d0a), [`cutGL`](../../../General/LinearAlgebra/IntegralLattices.lean/08-cutGL.md#frag-ed70c3ae), [`idem_mul_self`](../../../Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -114,7 +114,7 @@ TODO(agent): one line saying what this block is.
 every place of S. -/
 abbrev cosetIndicator (t : (𝔸f E)ˣ) (z x : n → 𝔸f E) : ℂ := boxIndicator n S (t⁻¹.val • (x - z))
 ```
-<sub>`frag:3cc17f35` · L84–86 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`boxIndicator`](02-integralBox-and-1-more.md#frag-90153bda)</sub>
+<sub>`frag:3cc17f35` · L84–86 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`boxIndicator`](02-integralBox-and-1-more.md#frag-90153bda), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

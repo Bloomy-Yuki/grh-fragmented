@@ -39,6 +39,7 @@ content_hash: 98aaaec26720
 **Depends on:**
 - [`oneSub`](08-origin-and-2-more.md#frag-97a1b8fa)
 - [`pointOrTorusTwist`, `discTwist`](10-pointOrTorusTwist-and-1-more.md#frag-996db0c3)
+- [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`gluing`](06-gluing.md#frag-bb541792)
 - [`freeAb.hom_ext`](../../Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`evalZero_comp`](07-evalZero_comp.md#frag-229f7f22)
@@ -63,7 +64,7 @@ torus and on the two discs, and the identity on the point. -/
 lemma oneSub_comp_gluing :
     oneSub (pointOrTorusTwist χ) ≫ gluing = gluing ≫ oneSub (discTwist χ) := by
 ```
-<sub>`frag:56f97721` · L193–196 · uses [`oneSub`](08-origin-and-2-more.md#frag-97a1b8fa), [`pointOrTorusTwist`](10-pointOrTorusTwist-and-1-more.md#frag-996db0c3), [`gluing`](06-gluing.md#frag-bb541792), [`discTwist`](10-pointOrTorusTwist-and-1-more.md#frag-a0d937a4)</sub>
+<sub>`frag:56f97721` · L193–196 · uses [`oneSub`](08-origin-and-2-more.md#frag-97a1b8fa), [`pointOrTorusTwist`](10-pointOrTorusTwist-and-1-more.md#frag-996db0c3), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`gluing`](06-gluing.md#frag-bb541792), [`discTwist`](10-pointOrTorusTwist-and-1-more.md#frag-a0d937a4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

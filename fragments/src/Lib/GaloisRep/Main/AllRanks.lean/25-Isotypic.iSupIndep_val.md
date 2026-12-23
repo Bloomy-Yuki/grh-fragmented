@@ -37,6 +37,8 @@ content_hash: d7415b737b85
 
 **Depends on:**
 - [`Isotypic`, `eigenformsAt`](16-localGroupAlgebra-and-2-more.md#frag-9964b080)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Isotypic.mem_iff_eventually`, `mem_eigenformsAt_iff`](21-mem_eigenformsAt_iff-and-2-more.md#frag-8a8981b7)
 - [`Space.forms`, `Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
@@ -64,7 +66,7 @@ with those eigenvalues at all but finitely many places. Then these subspaces are
 their sum is direct. -/
 lemma Isotypic.iSupIndep_val {s : Set (Isotypic V κ)} : iSupIndep fun x : s ↦ x.val.val := by
 ```
-<sub>`frag:5585ca86` · L774–780 · uses [`Isotypic`](16-localGroupAlgebra-and-2-more.md#frag-9964b080)</sub>
+<sub>`frag:5585ca86` · L774–780 · uses [`Isotypic`](16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +121,7 @@ TODO(agent): one line saying what this block is.
   rintro ⟨w, hw_split, hw_good⟩
   exact (mem_eigenformsAt_iff.mp (hw_good x hx) hw_split).right
 ```
-<sub>`frag:b4a8b0c7` · L782–816 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`eigenformsAt`](16-localGroupAlgebra-and-2-more.md#frag-b82aa66e), [`Isotypic.mem_iff_eventually`](21-mem_eigenformsAt_iff-and-2-more.md#frag-8a8981b7), [`Space.forms`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`heckeSplit`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008), [`Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098), [`mem_eigenformsAt_iff`](21-mem_eigenformsAt_iff-and-2-more.md#frag-96f87917)</sub>
+<sub>`frag:b4a8b0c7` · L782–816 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`eigenformsAt`](16-localGroupAlgebra-and-2-more.md#frag-b82aa66e), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`Isotypic.mem_iff_eventually`](21-mem_eigenformsAt_iff-and-2-more.md#frag-8a8981b7), [`Space.forms`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`heckeSplit`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008), [`Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

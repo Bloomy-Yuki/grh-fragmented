@@ -37,6 +37,7 @@ content_hash: 532b876c9622
 
 **Depends on:**
 - [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
+- [`FinPlace`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7)
 - [`of`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -73,7 +74,7 @@ def neighbourUnitary [DecidableEq X] [DecidableEq X'']
     exact conjTranspose_mul_one_add_smul_vecMulVec (star_neighbourAxis_dotProduct_self hπ)
       (star_one_add_neighbourScale_mul hπ)
 ```
-<sub>`frag:5bb61096` · L540–548 · uses [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`of`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00), [`neighbourMatrix`](09-neighbourAxis-and-4-more.md#frag-bb89b1db), [`conjTranspose_mul_one_add_smul_vecMulVec`](10-conjTranspose_mul_one_add_smul_vecMulVec.md#frag-43f84866), [`star_neighbourAxis_dotProduct_self`](22-star_neighbourAxis_dotProduct-and-1-more.md#frag-fcaa0d31), [`star_one_add_neighbourScale_mul`](15-star_one_add_neighbourScale_mul.md#frag-d929c314)</sub>
+<sub>`frag:5bb61096` · L540–548 · uses [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`PairIndex`](06-PairIndex-and-2-more.md#frag-904a81c7), [`of`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00), [`neighbourMatrix`](09-neighbourAxis-and-4-more.md#frag-bb89b1db), [`conjTranspose_mul_one_add_smul_vecMulVec`](10-conjTranspose_mul_one_add_smul_vecMulVec.md#frag-43f84866) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

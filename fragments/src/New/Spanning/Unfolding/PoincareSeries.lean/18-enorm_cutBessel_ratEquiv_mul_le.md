@@ -37,9 +37,18 @@ content_hash: 14b08b3272be
 **Source:** [`src/New/Spanning/Unfolding/PoincareSeries.lean` L308–329](../../../../../../src/New/Spanning/Unfolding/PoincareSeries.lean#L308-L329) · **File overview:** [PoincareSeries.lean](README.md)
 
 **Depends on:**
-- [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`G`, `Classes`, `BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`cutBessel`](16-cutBessel.md#frag-0d25475c)
+- [`Fits`](02-Fits.md#frag-0d753256)
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ratEquiv`](05-ratEquiv-and-1-more.md#frag-632e195a)
+- [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`classCutoff`](../Setup.lean/26-classCutoff.md#frag-ba711383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`realHomeomorph`](08-realHomeomorph.md#frag-a5fa7383)
@@ -70,7 +79,7 @@ theorem enorm_cutBessel_ratEquiv_mul_le (γ : S.G E) :
         ∏ v : NumberField.InfinitePlace E,
           ‖(S.besselSystem v).besselFn .full ((S.ratToInf γ * X.realHomeomorph g.1) v)‖ₑ := by
 ```
-<sub>`frag:2382aeed` · L308–315 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`cutBessel`](16-cutBessel.md#frag-0d25475c), [`ratEquiv`](05-ratEquiv-and-1-more.md#frag-632e195a), [`classCutoff`](../Setup.lean/26-classCutoff.md#frag-ba711383), [`ratToInf`](../Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`realHomeomorph`](08-realHomeomorph.md#frag-a5fa7383)</sub>
+<sub>`frag:2382aeed` · L308–315 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`cutBessel`](16-cutBessel.md#frag-0d25475c), [`Fits`](02-Fits.md#frag-0d753256), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +112,7 @@ TODO(agent): one line saying what this block is.
 
 end
 ```
-<sub>`frag:5e796e67` · L317–329 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`besselFn`](../Setup.lean/17-besselFn-and-3-more.md#frag-74a11c68), [`cutBessel_ratEquiv_mul`](17-cutBessel_ratEquiv_mul.md#frag-e828b8c5), [`enorm_toReal_smul_le`](../../../../Lib/General/Measure/IntegralOperators.lean/12-enorm_toReal_smul_le-and-2-more.md#frag-1d29da73)</sub>
+<sub>`frag:5e796e67` · L317–329 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`besselFn`](../Setup.lean/17-besselFn-and-3-more.md#frag-74a11c68), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`BesselCoord`](../Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`cutBessel_ratEquiv_mul`](17-cutBessel_ratEquiv_mul.md#frag-e828b8c5), [`enorm_toReal_smul_le`](../../../../Lib/General/Measure/IntegralOperators.lean/12-enorm_toReal_smul_le-and-2-more.md#frag-1d29da73)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

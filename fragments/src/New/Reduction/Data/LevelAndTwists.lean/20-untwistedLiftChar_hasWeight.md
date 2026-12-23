@@ -44,12 +44,14 @@ for $u$ with integral finite part.
 - [`E`](../AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`liftWeight`](../AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`chiMLocal`](../../../Derivatives/Field/ChosenPlaces.lean/09-chiMLocal.md#frag-04eedf07) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`AutChar.HasWeight`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`gap`](../AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`chiM`](../../../Derivatives/Field/ChosenPlaces.lean/15-chiZero-and-1-more.md#frag-1e251fbd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`hasWeight_upsilonU1_zpow`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/06-upsilonU1_hasWeight-and-4-more.md#frag-0cc945ed) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`chiM_hasWeight`, `chiZero_hasWeight`](../../../Derivatives/Field/ChosenPlaces.lean/16-chiZero_hasWeight-and-1-more.md#frag-7d4830a3) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`liftWeight_eq`](../Magnitudes.lean/05-cast_a-and-9-more.md#frag-7abb7ccf) · `src/New/Reduction/Data/Magnitudes.lean`
+- [`HasWeight.zpow`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/34-HasWeight.zpow.md#frag-717d648c) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 
 **Used by:**
 - [`squarePair`](../../../Determinant/AuxiliaryForms/Turns.lean/23-squarePair.md#frag-611c0c83) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
@@ -78,7 +80,7 @@ lemma untwistedLiftChar_hasWeight (j : ℕ) :
     (D.untwistedLiftChar j).HasWeight (fun v : InfinitePlace D.E ↦ -D.liftWeight j v)
       (D.chiMLocal ^ (j : ℤ)) := by
 ```
-<sub>`frag:c331f1da` · L346–356 · uses [`untwistedLiftChar`](19-instance-Coe-D.Twist-D.TameChar-and-2-more.md#frag-9380a914), [`E`](../AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`liftWeight`](../AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`chiMLocal`](../../../Derivatives/Field/ChosenPlaces.lean/09-chiMLocal.md#frag-04eedf07)</sub>
+<sub>`frag:c331f1da` · L346–356 · uses [`untwistedLiftChar`](19-instance-Coe-D.Twist-D.TameChar-and-2-more.md#frag-9380a914), [`E`](../AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`liftWeight`](../AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`chiMLocal`](../../../Derivatives/Field/ChosenPlaces.lean/09-chiMLocal.md#frag-04eedf07), [`AutChar.HasWeight`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +106,7 @@ Proof: weights add, tame parts multiply.
   rw [h_weight, untwistedLiftChar, ← zpow_natCast]
   simpa only [one_mul] using D.chiZero_hasWeight.mul (h_step.zpow j)
 ```
-<sub>`frag:215e7ae0` · L358–366 · uses [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`gap`](../AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`chiM`](../../../Derivatives/Field/ChosenPlaces.lean/15-chiZero-and-1-more.md#frag-1e251fbd), [`chiMLocal`](../../../Derivatives/Field/ChosenPlaces.lean/09-chiMLocal.md#frag-04eedf07), [`hasWeight_upsilonU1_zpow`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/06-upsilonU1_hasWeight-and-4-more.md#frag-0cc945ed), [`chiM_hasWeight`](../../../Derivatives/Field/ChosenPlaces.lean/16-chiZero_hasWeight-and-1-more.md#frag-7d4830a3), [`E`](../AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`liftWeight`](../AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) +3 more</sub>
+<sub>`frag:215e7ae0` · L358–366 · uses [`WeilData.upsilonU1`](../../../../Lib/Weil/DualPair/Defs.lean/06-WeilData.upsilonU1.md#frag-87747ed0), [`gap`](../AdmissibleData.lean/05-t-and-9-more.md#frag-4baf78e6), [`chiM`](../../../Derivatives/Field/ChosenPlaces.lean/15-chiZero-and-1-more.md#frag-1e251fbd), [`chiMLocal`](../../../Derivatives/Field/ChosenPlaces.lean/09-chiMLocal.md#frag-04eedf07), [`hasWeight_upsilonU1_zpow`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/06-upsilonU1_hasWeight-and-4-more.md#frag-0cc945ed), [`chiM_hasWeight`](../../../Derivatives/Field/ChosenPlaces.lean/16-chiZero_hasWeight-and-1-more.md#frag-7d4830a3), [`E`](../AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`liftWeight`](../AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,6 +36,7 @@ content_hash: 01265d8e88ef
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean` L360–379](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean#L360-L379) · **File overview:** [FloorFibre.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`dualPoint`](15-dualPoint.md#frag-42c4c370)
@@ -65,7 +66,7 @@ lemma lintegral_map_dualPoint (a : Fin 𝔰.ϱ)
         ∫⁻ p : ℝ × skewAdjoint ℂ, K (dualPoint a (p.1 / 2 + p.2 - q v, v))
         ∂((2 : ENNReal)⁻¹ • volume).prod complexPlace.skewMeasure := by
 ```
-<sub>`frag:e6f0ac86` · L360–368 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`dualPoint`](15-dualPoint.md#frag-42c4c370), [`complexPlace`](../ComplexPlace.lean/02-complexPlace.md#frag-0b0e72b3)</sub>
+<sub>`frag:e6f0ac86` · L360–368 · uses [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`dualPoint`](15-dualPoint.md#frag-42c4c370), [`complexPlace`](../ComplexPlace.lean/02-complexPlace.md#frag-0b0e72b3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

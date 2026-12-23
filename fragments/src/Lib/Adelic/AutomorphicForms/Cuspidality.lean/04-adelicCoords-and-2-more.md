@@ -52,6 +52,10 @@ content_hash: 1e21f6ccd36a
 - [`Space.isCocompact_radical`](19-Space.isCocompact_radical.md#frag-8a70766b)
 - [`Space.CuspFrame.radicalCovered`](20-Space.CuspFrame.radicalCovered.md#frag-13eea91d)
 - [`Space.exists_cuspFrame`](21-Space.exists_cuspFrame.md#frag-c7acf2e5)
+- [`Space.norm_le_of_oscillation`](22-Space.norm_le_of_oscillation.md#frag-a24bdc2e)
+- [`exists_norm_le_of_radicalCovered`](31-exists_norm_le_of_radicalCovered.md#frag-e919fee7)
+- [`exists_cuspFrame_of_height`](32-exists_cuspFrame_of_height.md#frag-9198d8a0)
+- [`exists_norm_partialKernel_spanStabilizer_le`](../../TraceFormula/Convergence.lean/20-exists_norm_partialKernel_spanStabilizer_le.md#frag-01053e3b) · `src/Lib/Adelic/TraceFormula/Convergence.lean`
 <!-- /frag:links -->
 
 <a id="frag-8078a44a"></a>

@@ -37,6 +37,8 @@ content_hash: ccf120a4f6e2
 
 **Depends on:**
 - [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`MeetsAt`, `meetNorm`](10-MeetsAt-and-1-more.md#frag-e236684f)
 
 **Used by:**
@@ -62,7 +64,7 @@ lemma prod_le_meetNorm {s : S.ResidueGL} {A : Finset ((Σ i : Fin 2, S.chosenPla
   prod_le_prod_of_subset_of_one_le (fun p hp ↦ mem_filter.2 ⟨mem_univ p, hA p hp⟩)
     fun p _ _ ↦ (S.levelPrime_prime_and_ne p.1.fst).1.one_le
 ```
-<sub>`frag:ff46203f` · L245–251 · uses [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`MeetsAt`](10-MeetsAt-and-1-more.md#frag-e236684f), [`meetNorm`](10-MeetsAt-and-1-more.md#frag-f983a917)</sub>
+<sub>`frag:ff46203f` · L245–251 · uses [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`MeetsAt`](10-MeetsAt-and-1-more.md#frag-e236684f), [`meetNorm`](10-MeetsAt-and-1-more.md#frag-f983a917)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

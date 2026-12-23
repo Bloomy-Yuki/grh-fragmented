@@ -37,8 +37,8 @@ content_hash: 6703d87c0abb
 
 **Depends on:**
 - [`glMultiplier`](36-glMultiplier.md#frag-56117ab7)
-- [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`glMultiplier_transposeGL`](41-glMultiplier_transposeGL-and-1-more.md#frag-365b9343)
 - [`glMultiplier_map_star`](42-glMultiplier_map_star.md#frag-1bd6d600)
 
@@ -65,7 +65,7 @@ lemma glMultiplier_star : glMultiplier (star b) = conj (glMultiplier b) := by
   have h_star : star b = transposeGL (b.map (starRingEnd (𝔸f E))) := Units.ext rfl
   rw [h_star, glMultiplier_transposeGL, glMultiplier_map_star]
 ```
-<sub>`frag:8f84091a` · L884–890 · uses [`glMultiplier`](36-glMultiplier.md#frag-56117ab7), [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`glMultiplier_transposeGL`](41-glMultiplier_transposeGL-and-1-more.md#frag-365b9343), [`glMultiplier_map_star`](42-glMultiplier_map_star.md#frag-1bd6d600)</sub>
+<sub>`frag:8f84091a` · L884–890 · uses [`glMultiplier`](36-glMultiplier.md#frag-56117ab7), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`glMultiplier_transposeGL`](41-glMultiplier_transposeGL-and-1-more.md#frag-365b9343), [`glMultiplier_map_star`](42-glMultiplier_map_star.md#frag-1bd6d600)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

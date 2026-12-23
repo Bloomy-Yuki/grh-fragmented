@@ -48,9 +48,12 @@ content_hash: 09e9bd4efce2
 - [`Comparison.pullₗ`](../../../General/Algebra/CohomologyBaseChange.lean/03-Comparison.pulll.md#frag-1d11f307) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
 - [`Amax.nonempty_adicBasis`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/51-Amax.nonempty_adicBasis.md#frag-66cb43ca) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`Comparison.id`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-ea07a652) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`eq_zero_of_coord`](../../../General/Algebra/AdicCompletion.lean/40-mem_of_coord-and-1-more.md#frag-89b33c89) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`IsDerivedComplete.cohomology`](../../Completion.lean/08-IsDerivedComplete.cohomology.md#frag-abf5542d) · `src/Lib/PadicComparison/Completion.lean`
 - [`IsCompleteTorsionFree.isDerivedComplete`](../../Completion.lean/15-IsCompleteTorsionFree.isDerivedComplete-and-1-more.md#frag-989b934d) · `src/Lib/PadicComparison/Completion.lean`
 - [`HasFlatBaseChange.isBijective_of_isReductionMod`](../../Completion.lean/21-HasFlatBaseChange.isBijective_of_isReductionMod.md#frag-4cbbd94a) · `src/Lib/PadicComparison/Completion.lean`
+- [`CrysPeriodAlgebra`](02-instance-Module.Flat-Amax-Bmax-and-2-more.md#frag-8a8b660a)
+- [`IsDerivedComplete.exists_apply_eq_of_approx`](../../Completion.lean/03-IsDerivedComplete.of_isAdicComplete-and-2-more.md#frag-71e56a5b) · `src/Lib/PadicComparison/Completion.lean`
 
 **Used by:**
 - [`span_range_crysComparison_pull_eq_top`](35-span_range_crysComparison_pull_eq_top.md#frag-28192f31)
@@ -183,7 +186,7 @@ TODO(agent): one line saying what this block is.
   exact hs_rank.ge.trans_lt
     (linearIndependent_one_tmul (S := Bmax) (h_indep m h_div s hs)).lt_aleph0_of_finite
 ```
-<sub>`frag:a86d6d70` · L1178–1238 · uses [`Amax.nonempty_adicBasis`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/51-Amax.nonempty_adicBasis.md#frag-66cb43ca), [`Amax`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`asModules`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da), [`tensorWith`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`CrysTest`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-4223b912), [`crysBaseChange`](32-crysBaseChange-and-1-more.md#frag-912c6a7c) +8 more</sub>
+<sub>`frag:a86d6d70` · L1178–1238 · uses [`Amax.nonempty_adicBasis`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/51-Amax.nonempty_adicBasis.md#frag-66cb43ca), [`Amax`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`H`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`moduleCoeff`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`asModules`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da), [`tensorWith`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-23d077af), [`CrysTest`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-4223b912), [`crysBaseChange`](32-crysBaseChange-and-1-more.md#frag-912c6a7c) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

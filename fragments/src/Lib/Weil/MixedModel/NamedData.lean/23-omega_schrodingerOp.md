@@ -36,10 +36,11 @@ content_hash: bc78f79d3ca0
 **Source:** [`src/Lib/Weil/MixedModel/NamedData.lean` L561–607](../../../../../../src/Lib/Weil/MixedModel/NamedData.lean#L561-L607) · **File overview:** [NamedData.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`, `ω`, `ϱ`, `finVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340)
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`boxIndicator`](../SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`projOn`, `finHeisenbergOp`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`schrodingerAct`](../SchwartzBruhat.lean/08-schrodingerAct.md#frag-9dc428d1) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
@@ -57,6 +58,7 @@ content_hash: bc78f79d3ca0
 - [`schrodingerCombination`](../SchwartzBruhat.lean/10-schrodingerCombination-and-1-more.md#frag-40efe9e7) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`_root_.New.Space.mem_range_schrodingerCombination`](../SchwartzBruhat.lean/26-_root_.New.Space.mem_range_schrodingerCombination.md#frag-ca237ee8) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`comp_mulVec`](../SchwartzBruhat.lean/14-comp_add-and-1-more.md#frag-ef4a6634) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
+- [`IsSchwartzBruhat`](../SchwartzBruhat.lean/03-IsSchwartzBruhat.md#frag-6331077d) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`schrodingerOp_schrodingerAct_boxIndicator`](13-schrodingerOp_schrodingerAct_boxIndicator-and-1-more.md#frag-02be2fb2)
 
 **Used by:**
@@ -87,7 +89,7 @@ lemma omega_schrodingerOp (g : G E s) (f : 𝒮 V) :
     V.projOn S u = u ∧
     V.ω g (V.schrodingerOp S Ψ f) = V.schrodingerOp S (fun x : n → 𝔸f E ↦ Ψ (↑g.snd⁻¹ *ᵥ x)) u := by
 ```
-<sub>`frag:5a27710f` · L561–571 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`boxIndicator`](../SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`projOn`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600)</sub>
+<sub>`frag:5a27710f` · L561–571 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`boxIndicator`](../SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -142,7 +144,7 @@ TODO(agent): one line saying what this block is.
       rw [← hc]
       simp [T_schrodingerAct, h_fixed, schrodingerOp_schrodingerAct_boxIndicator hS, Finsupp.sum]
 ```
-<sub>`frag:a2ec0192` · L573–607 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`schrodingerAct`](../SchwartzBruhat.lean/08-schrodingerAct.md#frag-9dc428d1), [`boxIndicator`](../SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda), [`ϱ`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-7b9909aa), [`finVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c) +17 more</sub>
+<sub>`frag:a2ec0192` · L573–607 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`schrodingerAct`](../SchwartzBruhat.lean/08-schrodingerAct.md#frag-9dc428d1), [`boxIndicator`](../SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-90153bda) +20 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

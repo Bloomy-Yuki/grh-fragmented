@@ -37,6 +37,7 @@ content_hash: 41a7cfa5be1a
 
 **Depends on:**
 - [`IsAmpleType`, `HasMultiplicativeNorm`](02-torsionPoints-and-5-more.md#frag-7bd6e9a9)
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
 - [`New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_one`](../MultiplicativeNorm.lean/28-New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_on.md#frag-6d5542aa) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
@@ -45,9 +46,15 @@ content_hash: 41a7cfa5be1a
 - [`hasPeakCharts_of_hasGoodReduction`](../../ThetaModuli/UniversalFamily.lean/05-hasPeakCharts_of_hasGoodReduction.md#frag-d4faf784) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 - [`normBall`](../../ThetaNormality/NormalGeneration.lean/11-normBall.md#frag-985d1b41) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 - [`mem_normBall`](../../ThetaNormality/NormalGeneration.lean/12-mem_normBall.md#frag-f79cb8bf) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`thetaShift_mem_normBall`](../../ThetaNormality/NormalGeneration.lean/13-thetaShift_mem_normBall.md#frag-90c21d01) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 - [`pow`](../../ThetaNormality/NormalGeneration.lean/14-pow.md#frag-f656ad22) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`exists_smul_thetaNorm_eq`](../../ThetaNormality/NormalGeneration.lean/15-exists_smul_thetaNorm_eq.md#frag-21149ac1) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`mem_of_mem_normBall`](../../ThetaNormality/NormalGeneration.lean/16-mem_of_mem_normBall.md#frag-a69e1f3f) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 - [`normBall_pow`](../../ThetaNormality/NormalGeneration.lean/17-normBall_pow.md#frag-6a93abf8) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`normBall_pow_pow`](../../ThetaNormality/NormalGeneration.lean/18-normBall_pow_pow.md#frag-92d6bdb7) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`exists_eq_smul_normBall`](../../ThetaNormality/NormalGeneration.lean/19-exists_eq_smul_normBall.md#frag-475abc37) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 - [`finrank_reduction_eq`](../../ThetaNormality/NormalGeneration.lean/20-finrank_reduction_eq.md#frag-b73a6926) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`thetaNorm_lt_iff_coords`](../../ThetaNormality/NormalGeneration.lean/21-thetaNorm_lt_iff_coords.md#frag-b00a0fdf) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 - [`exists_forall_valuation_thetaCoord_zero_le`](../../ThetaNormality/RiemannRelation.lean/11-exists_forall_valuation_thetaCoord_zero_le.md#frag-7e3c5fc4) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 - [`range_aeval_thetaCoord_eq_normBall`](../../ThetaNormality/RiemannRelation.lean/14-range_aeval_thetaCoord_eq_normBall.md#frag-2c57165f) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 - [`isSmallForm_iff_forall_eval_map_eq_zero`](../../ThetaNormality/RiemannRelation.lean/15-isSmallForm_iff_forall_eval_map_eq_zero.md#frag-3202544a) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
@@ -77,7 +84,7 @@ structure HasGoodReduction (χ : V → ℂ) (v : Valuation ℂ ℝ≥0) (r : ℕ
   /-- The sup norm of theta functions on the torsion points is multiplicative. -/
   hasMultiplicativeNorm : HasMultiplicativeNorm v L
 ```
-<sub>`frag:548bfe94` · L96–107 · uses [`IsAmpleType`](02-torsionPoints-and-5-more.md#frag-7bd6e9a9), [`HasMultiplicativeNorm`](02-torsionPoints-and-5-more.md#frag-a5d94773)</sub>
+<sub>`frag:548bfe94` · L96–107 · uses [`IsAmpleType`](02-torsionPoints-and-5-more.md#frag-7bd6e9a9), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`HasMultiplicativeNorm`](02-torsionPoints-and-5-more.md#frag-a5d94773)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

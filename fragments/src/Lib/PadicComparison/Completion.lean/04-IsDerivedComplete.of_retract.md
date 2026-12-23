@@ -41,6 +41,7 @@ content_hash: 0fd854710532
 
 **Used by:**
 - [`IsDerivedComplete.congr`](05-IsDerivedComplete.congr.md#frag-e1e5c3f2)
+- [`IsDerivedComplete.baseChange`](07-IsDerivedComplete.baseChange.md#frag-2e2193c8)
 <!-- /frag:links -->
 
 <a id="frag-ea06d4d7"></a>

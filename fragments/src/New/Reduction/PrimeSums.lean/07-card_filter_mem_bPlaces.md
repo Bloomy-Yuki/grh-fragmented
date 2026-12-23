@@ -39,6 +39,8 @@ $$\#\lbrace\tau\in\Phi_a : -n\tau\in\Phi_b\rbrace=\begin{cases}\#\Phi_b & n\equi
 
 **Depends on:**
 - [`aPlaces`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`placeOfInt`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`mem_aPlaces_iff_of_mul_mem_bPlaces`](06-mem_aPlaces_iff_of_mul_mem_bPlaces.md#frag-6b04241b)
 
@@ -66,7 +68,7 @@ lemma card_filter_mem_bPlaces (n : ℕ) :
   · simpa [filter_eq_empty_iff] using
       fun τ hτa hτb ↦ hn ((D.mem_aPlaces_iff_of_mul_mem_bPlaces (τ := τ) hτb).1 hτa)
 ```
-<sub>`frag:63201c4f` · L110–119 · uses [`aPlaces`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`placeOfInt`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`mem_aPlaces_iff_of_mul_mem_bPlaces`](06-mem_aPlaces_iff_of_mul_mem_bPlaces.md#frag-6b04241b)</sub>
+<sub>`frag:63201c4f` · L110–119 · uses [`aPlaces`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d386d25b), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`placeOfInt`](../Data/AdmissibleData.lean/05-t-and-9-more.md#frag-6addbd35), [`mem_aPlaces_iff_of_mul_mem_bPlaces`](06-mem_aPlaces_iff_of_mul_mem_bPlaces.md#frag-6b04241b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

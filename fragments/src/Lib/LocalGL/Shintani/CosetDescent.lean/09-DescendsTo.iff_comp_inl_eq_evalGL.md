@@ -36,7 +36,8 @@ content_hash: 175820fdcb03
 **Source:** [`src/Lib/LocalGL/Shintani/CosetDescent.lean` L239–258](../../../../../../src/Lib/LocalGL/Shintani/CosetDescent.lean#L239-L258) · **File overview:** [CosetDescent.lean](README.md)
 
 **Depends on:**
-- [`DescendsTo`, `HasFixedField`](02-galActionGL-and-5-more.md#frag-74c0cf67)
+- [`DescendsTo`, `GalSemidirect`, `HasFixedField`](02-galActionGL-and-5-more.md#frag-74c0cf67)
+- [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`Hall.ext`](../../Green/HallAlgebra.lean/08-simClassOf_eq_of_equiv-and-5-more.md#frag-99ea6f00) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 
@@ -64,7 +65,7 @@ GL_n(k'). -/
 lemma DescendsTo.iff_comp_inl_eq_evalGL :
     DescendsTo Φ F' ↔ (fun g : GL n k' ↦ Φ (inl g)) = F'.evalGL := by
 ```
-<sub>`frag:9475a5c3` · L239–243 · uses [`DescendsTo`](02-galActionGL-and-5-more.md#frag-74c0cf67), [`Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1)</sub>
+<sub>`frag:9475a5c3` · L239–243 · uses [`DescendsTo`](02-galActionGL-and-5-more.md#frag-74c0cf67), [`GalSemidirect`](02-galActionGL-and-5-more.md#frag-cae79d18), [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31), [`Hall.evalGL`](../../Green/HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

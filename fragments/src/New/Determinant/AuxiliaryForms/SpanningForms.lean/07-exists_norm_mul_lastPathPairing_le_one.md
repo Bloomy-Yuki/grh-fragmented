@@ -38,6 +38,8 @@ content_hash: d8cc4b1f595c
 
 **Depends on:**
 - [`x`, `b`, `E`, `Φ`, `q₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -62,6 +64,7 @@ content_hash: d8cc4b1f595c
 - [`U.block`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-5aa2980e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`gridDiagEquiv`](../../../UpperBound/Objects/Parameters.lean/15-gridDiagEquiv.md#frag-ca8d00d5) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`norm_mul_det_flipScalar_zpow_le_one`](06-norm_mul_det_flipScalar_zpow_le_one.md#frag-503f65c8)
+- [`Modulus.flipScalar`](../../../../Lib/Weil/DualPair/Flip.lean/13-Modulus.flipScalar-and-1-more.md#frag-8c06e3d6) · `src/Lib/Weil/DualPair/Flip.lean`
 
 **Used by:**
 - [`exists_mul_lastPathPeriod_mem_embValRing`](08-exists_mul_lastPathPeriod_mem_embValRing.md#frag-37bb4397)
@@ -114,7 +117,7 @@ lemma exists_norm_mul_lastPathPairing_le_one : ∃ N ≠ (0 : ℕ),
           1 →
         ‖ιₚ (N * D.lastPathPairing v' v)‖ ≤ 1 := by
 ```
-<sub>`frag:f3612ffe` · L170–184 · uses [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`LastPathIndex`](../LastPath.lean/10-LastPathIndex.md#frag-5ffc4c38), [`LastPathVector`](../LastPath.lean/14-LastPathVector-and-3-more.md#frag-75770549) +5 more</sub>
+<sub>`frag:f3612ffe` · L170–184 · uses [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`PadicPlace`](../../../../Lib/General/Algebra/AdicCompletion.lean/03-PadicPlace.md#frag-93ccfe57), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -177,7 +180,7 @@ TODO(agent): one line saying what this block is.
         (prod_le_one₀ (fun _ _ ↦ norm_nonneg _) fun τ _ ↦
       norm_mul_det_flipScalar_zpow_le_one hp τ (L τ))).trans h_int
 ```
-<sub>`frag:9faecc94` · L186–228 · uses [`exists_lastPathBranching_equivariant`](../LastPath.lean/17-exists_lastPathBranching_equivariant.md#frag-5991e57f), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`boxes_lastPathColumns_le_natB_mul`](../LastPath.lean/23-boxes_lastPathColumns_le_natB_mul.md#frag-06612040), [`natAbs_lastPathDetExp_le`](../LastPath.lean/22-card_lastPathIndex_le-and-1-more.md#frag-bcd070f3), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda), [`q₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-2b24be97), [`x`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d) +20 more</sub>
+<sub>`frag:9faecc94` · L186–228 · uses [`exists_lastPathBranching_equivariant`](../LastPath.lean/17-exists_lastPathBranching_equivariant.md#frag-5991e57f), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`b`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`boxes_lastPathColumns_le_natB_mul`](../LastPath.lean/23-boxes_lastPathColumns_le_natB_mul.md#frag-06612040), [`natAbs_lastPathDetExp_le`](../LastPath.lean/22-card_lastPathIndex_le-and-1-more.md#frag-bcd070f3), [`M`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-09380bda) +23 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

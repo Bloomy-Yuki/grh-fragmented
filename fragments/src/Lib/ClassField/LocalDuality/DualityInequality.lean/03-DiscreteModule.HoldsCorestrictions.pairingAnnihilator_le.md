@@ -38,7 +38,8 @@ content_hash: 70d0046610c7
 
 **Depends on:**
 - [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
-- [`restrictTo`, `coboundary`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`restrictTo`, `coboundary`, `Hom.mapH2`, `resH2`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`HoldsCorestrictions`](../../GaloisCohomology/ShapiroCorestriction.lean/17-HoldsCorestrictions.md#frag-a00f36c5) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
 - [`unitsModule`, `pairingAnnihilator`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`cupProduct`](../../GaloisCohomology/KummerCyclicClasses.lean/11-cupProduct.md#frag-4057b29f) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
@@ -57,6 +58,7 @@ content_hash: 70d0046610c7
 - [`shapiro_H1`](../../GaloisCohomology/ShapiroCorestriction.lean/09-shapiro_H1.md#frag-69db1363) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
 - [`ext`](../../GaloisCohomology/KummerCyclicClasses.lean/02-ext.md#frag-330b9a07) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 - [`index_smul_eq_sum_const`](../../GaloisCohomology/ShapiroCorestriction.lean/11-index_smul_eq_sum_const.md#frag-97ae4594) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
+- [`Hom.mapZ1`](../../GaloisCohomology/ContinuousCocycles.lean/38-Hom.mapZ1.md#frag-6976854a) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 
 **Used by:**
 - [`DiscreteModule.local_duality_card_dvd`](08-DiscreteModule.local_duality_card_dvd.md#frag-680ee79e)
@@ -90,7 +92,7 @@ lemma DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le {U : OpenSubgroup
         Y' ≤ X') :
     pairingAnnihilator (cupProduct (unitsModule Γ) M N b h_equivariant).flip Y ≤ X := by
 ```
-<sub>`frag:c6791ae6` · L67–84 · uses [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`restrictTo`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`HoldsCorestrictions`](../../GaloisCohomology/ShapiroCorestriction.lean/17-HoldsCorestrictions.md#frag-a00f36c5), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`pairingAnnihilator`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-676d3b9c), [`cupProduct`](../../GaloisCohomology/KummerCyclicClasses.lean/11-cupProduct.md#frag-4057b29f)</sub>
+<sub>`frag:c6791ae6` · L67–84 · uses [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`restrictTo`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`HoldsCorestrictions`](../../GaloisCohomology/ShapiroCorestriction.lean/17-HoldsCorestrictions.md#frag-a00f36c5), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`pairingAnnihilator`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-676d3b9c), [`cupProduct`](../../GaloisCohomology/KummerCyclicClasses.lean/11-cupProduct.md#frag-4057b29f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -170,7 +172,7 @@ TODO(agent): one line saying what this block is.
   rw [h_inv', h_index]
   exact zsmul_mem (sub_mem hF (hX.coboundary_mem _)) i
 ```
-<sub>`frag:79971350` · L86–145 · uses [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`restrictTo`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`pairMapZ1`](../../GaloisCohomology/ContinuousCocycles.lean/07-H2-and-1-more.md#frag-b5026363), [`New.subgroupIncl`](../../GaloisCohomology/ContinuousCocycles.lean/29-New.subgroupIncl.md#frag-659d5a61), [`sum`](../../GaloisCohomology/ContinuousCocycles.lean/37-sum.md#frag-2b420b8d), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`cupProduct`](../../GaloisCohomology/KummerCyclicClasses.lean/11-cupProduct.md#frag-4057b29f), [`funModule`](../../GaloisCohomology/ContinuousCocycles.lean/36-funModule-and-1-more.md#frag-a18df1c0) +14 more</sub>
+<sub>`frag:79971350` · L86–145 · uses [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`restrictTo`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-2bc71c4f), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`pairMapZ1`](../../GaloisCohomology/ContinuousCocycles.lean/07-H2-and-1-more.md#frag-b5026363), [`New.subgroupIncl`](../../GaloisCohomology/ContinuousCocycles.lean/29-New.subgroupIncl.md#frag-659d5a61), [`sum`](../../GaloisCohomology/ContinuousCocycles.lean/37-sum.md#frag-2b420b8d), [`unitsModule`](../../GaloisCohomology/KummerCyclicClasses.lean/06-unitsModule-and-3-more.md#frag-ad41d816), [`cupProduct`](../../GaloisCohomology/KummerCyclicClasses.lean/11-cupProduct.md#frag-4057b29f) +18 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

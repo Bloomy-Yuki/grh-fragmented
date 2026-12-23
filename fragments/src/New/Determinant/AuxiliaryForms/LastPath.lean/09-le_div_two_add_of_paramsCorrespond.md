@@ -42,6 +42,7 @@ content_hash: 38cdc89d80fc
 - [`isBlockRule_iff_isMatch`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/17-isBlockRule_iff_isMatch.md#frag-eeb7ed81) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
 - [`shiftedEntry`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/02-doubledBlock-and-2-more.md#frag-048fbf34) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
 - [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`IsMatch.exists_row_of_le`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/15-IsMatch.exists_row_of_le.md#frag-0cc34832) · `src/Lib/DiscreteSeries/Theta/BlockRule.lean`
 
 **Used by:**
 - [`exists_isLiftWeight_isHCParam`](11-exists_isLiftWeight_isHCParam.md#frag-a8a707cf)
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Exchange
 ```
-<sub>`frag:0ab864e9` · L331–339 · uses [`isBlockRule_iff_isMatch`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/17-isBlockRule_iff_isMatch.md#frag-eeb7ed81), [`shiftedEntry`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/02-doubledBlock-and-2-more.md#frag-048fbf34), [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d)</sub>
+<sub>`frag:0ab864e9` · L331–339 · uses [`isBlockRule_iff_isMatch`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/17-isBlockRule_iff_isMatch.md#frag-eeb7ed81), [`shiftedEntry`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/02-doubledBlock-and-2-more.md#frag-048fbf34), [`toHCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d), [`IsMatch.exists_row_of_le`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/15-IsMatch.exists_row_of_le.md#frag-0cc34832)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

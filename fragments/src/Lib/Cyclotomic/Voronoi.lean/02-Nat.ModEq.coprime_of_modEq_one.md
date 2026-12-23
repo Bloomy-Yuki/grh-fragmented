@@ -37,7 +37,10 @@ content_hash: 59583b37efc5
 
 **Depends on:** nothing else in this project.
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`sum_commutatorLog_add_ofZMod_eq_of_isJacobiFamily`](../Kolyvagin/DerivativeCocycles.lean/30-sum_commutatorLog_add_ofZMod_eq_of_isJacobiFamily.md#frag-55658adf) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiFamily`](../Kolyvagin/DerivativeCocycles.lean/33-cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiF.md#frag-cbb4e35b) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`sum_mul_commutatorLog_eq_of_isJacobiFamily`](../Kolyvagin/DerivativeCocycles.lean/37-sum_mul_commutatorLog_eq_of_isJacobiFamily.md#frag-b1cf1bd9) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 <!-- /frag:links -->
 
 <a id="frag-47006ec6"></a>

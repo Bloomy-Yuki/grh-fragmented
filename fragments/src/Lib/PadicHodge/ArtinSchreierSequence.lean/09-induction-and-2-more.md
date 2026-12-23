@@ -37,6 +37,7 @@ content_hash: ee79c5e35a8f
 
 **Depends on:**
 - [`New.Lift.DiagTensor`](07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c)
+- [`GroupOverGp`](../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`mk`](08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d)
 - [`FrobGroup`, `FrobGroup.snd`](../Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
@@ -74,7 +75,7 @@ protected lemma induction {P : DiagTensor ρ → Prop} (x : DiagTensor ρ)
     (h_add : ∀ x y : DiagTensor ρ, P x → P y → P (x + y)) : P x :=
   TensorProduct.inductionOn (motive := P) x h_mk h_add
 ```
-<sub>`frag:9f332f02` · L270–276 · uses [`New.Lift.DiagTensor`](07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c), [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`mk`](08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d)</sub>
+<sub>`frag:9f332f02` · L270–276 · uses [`New.Lift.DiagTensor`](07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c), [`GroupOverGp`](../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`mk`](08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +102,7 @@ lemma _root_.New.Lift.diagTensor_induction {P : DiagTensor ρ → Prop}
     (x : DiagTensor ρ) : P x :=
   DiagTensor.induction x h h_add
 ```
-<sub>`frag:147cb3e1` · L279–285 · uses [`New.Lift.DiagTensor`](07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c), [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`mk`](08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d), [`induction`](#frag-9f332f02)</sub>
+<sub>`frag:147cb3e1` · L279–285 · uses [`New.Lift.DiagTensor`](07-New.Lift.DiagTensor-and-1-more.md#frag-5377805c), [`GroupOverGp`](../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`mk`](08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d), [`induction`](#frag-9f332f02)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +126,7 @@ lemma smul_mk (m : FrobGroup Γ) (a : WittCFlat) (t : ρ) :
     m • no_index (mk a t) = mk (m • a) (ρ.ρ (FrobGroup.snd m) t) :=
   rfl
 ```
-<sub>`frag:378104bc` · L288–291 · uses [`FrobGroup`](../Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3), [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`mk`](08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d), [`FrobGroup.snd`](../Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-354fa0c4)</sub>
+<sub>`frag:378104bc` · L288–291 · uses [`FrobGroup`](../Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-fe8defe3), [`GroupOverGp`](../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`mk`](08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d), [`FrobGroup.snd`](../Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-354fa0c4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

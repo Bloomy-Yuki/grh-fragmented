@@ -44,8 +44,13 @@ content_hash: 3116d8587b1d
 - [`exists_transfersPeriods_first_last`](../DiagonalTurns.lean/29-exists_transfersPeriods_first_last.md#frag-b792b05a) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
 - [`Turn`](09-Turn.md#frag-3deba320)
 - [`squares`](10-squares.md#frag-d7b54218)
-- [`diagonalIndex_le`](11-mem_squares-and-1-more.md#frag-66829c74)
+- [`mem_squares`, `diagonalIndex_le`](11-mem_squares-and-1-more.md#frag-04cc6c01)
 - [`squares_subset`](12-squares_subset.md#frag-99ae3c85)
+- [`Turn.squares_eq`](14-Turn.squares_eq.md#frag-6d74b5d5)
+- [`Turn.mem_product`](15-Turn.mem_product.md#frag-14918974)
+- [`Turn.exists_corner_of_lt`](16-Turn.exists_corner_of_lt.md#frag-61816d21)
+- [`Turn.exists_half_true_eq_of_gt`](17-Turn.exists_half_true_eq_of_gt.md#frag-2e2f9251)
+- [`Turn.exists_eq_down_and_eq_right`](18-Turn.exists_eq_down_and_eq_right.md#frag-98b48b64)
 - [`exists_turn`](19-exists_turn.md#frag-e52a21e0)
 - [`turn_induction`](20-turn_induction.md#frag-9eab5bb0)
 - [`TwoGridPath.edges`](../PathData.lean/44-TwoGridPath.edges.md#frag-3f5690c2) · `src/New/Determinant/AuxiliaryForms/PathData.lean`

@@ -38,6 +38,7 @@ content_hash: 90b28a28b2ad
 **Depends on:**
 - [`ModuliPoint`](../AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`AnalyticFamily`](03-AnalyticFamily.md#frag-65703540)
 - [`IsBallFamily`](26-IsBallFamily.md#frag-7099d777)
 - [`exists_eq_formReflection`](08-exists_eq_formReflection.md#frag-d47b7599)
@@ -48,8 +49,10 @@ content_hash: 90b28a28b2ad
 - [`IsScalarFrame`](../AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-f4b3b7c6) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`toFinGL`](../AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`ModuliPoint.act`](../AdelicFrames.lean/19-ModuliPoint.act.md#frag-f325f9e7) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
+- [`IsSignedFrameFor.similitude_and_root_norm`](../../HeckeTower/HeckeData.lean/40-IsSignedFrameFor.similitude_and_root_norm.md#frag-59d2aa0b) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`isReflection_markedReflection_and_exists_eq_iff`](../../Transfer/MarkedPairs.lean/07-isReflection_markedReflection_and_exists_eq_iff.md#frag-3c9dba5f) · `src/Lib/Shimura/Transfer/MarkedPairs.lean`
 - [`numberedRoots`](../../HeckeTower/HeckeData.lean/15-numberedRoots.md#frag-485b1741) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
+- [`CMBase`](../AdelicFrames.lean/02-CMBase.md#frag-92afa7d9) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`roots_eq_map_numberedRoots`](../../../Adelic/TraceFormula/ChangingSigns.lean/02-roots_eq_map_numberedRoots.md#frag-04440f0b) · `src/Lib/Adelic/TraceFormula/ChangingSigns.lean`
 - [`map_conjTranspose_mul_mul`](../../../General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-e0ecec14) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`BallBase`](../AdelicFrames.lean/26-BallBase-and-1-more.md#frag-c6a3857f) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
@@ -82,7 +85,7 @@ isomorphism from a translate of `o` to `o` acts linearly on its parameters near 
 theorem exists_isBallFamily {ν : ℕ} (o : ModuliPoint E D.Index ν) :
     ∃ f : AnalyticFamily D, IsBallFamily o f := by
 ```
-<sub>`frag:aafdbc0d` · L948–954 · uses [`ModuliPoint`](../AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`AnalyticFamily`](03-AnalyticFamily.md#frag-65703540), [`IsBallFamily`](26-IsBallFamily.md#frag-7099d777)</sub>
+<sub>`frag:aafdbc0d` · L948–954 · uses [`ModuliPoint`](../AdelicFrames.lean/15-ModuliPoint.md#frag-53eeadff), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`AnalyticFamily`](03-AnalyticFamily.md#frag-65703540), [`IsBallFamily`](26-IsBallFamily.md#frag-7099d777)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -189,7 +192,7 @@ end BallModel
 
 end
 ```
-<sub>`frag:e255d1c4` · L956–1042 · uses [`exists_eq_formReflection`](08-exists_eq_formReflection.md#frag-d47b7599), [`exists_ball_chart`](18-exists_ball_chart.md#frag-cf5d2f58), [`positiveBall`](07-positiveBall-and-1-more.md#frag-032484e8), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`exists_analyticFamily_positiveBall`](17-exists_analyticFamily_positiveBall.md#frag-5c47dbf0), [`AnalyticFamily.exists_ballPoint_eq`](22-AnalyticFamily.exists_ballPoint_eq.md#frag-ff32bde9), [`IsScalarFrame`](../AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-f4b3b7c6), [`toFinGL`](../AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9) +12 more</sub>
+<sub>`frag:e255d1c4` · L956–1042 · uses [`exists_eq_formReflection`](08-exists_eq_formReflection.md#frag-d47b7599), [`exists_ball_chart`](18-exists_ball_chart.md#frag-cf5d2f58), [`positiveBall`](07-positiveBall-and-1-more.md#frag-032484e8), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`exists_analyticFamily_positiveBall`](17-exists_analyticFamily_positiveBall.md#frag-5c47dbf0), [`AnalyticFamily.exists_ballPoint_eq`](22-AnalyticFamily.exists_ballPoint_eq.md#frag-ff32bde9), [`IsScalarFrame`](../AdelicFrames.lean/03-AdelicTorsion-and-2-more.md#frag-f4b3b7c6) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

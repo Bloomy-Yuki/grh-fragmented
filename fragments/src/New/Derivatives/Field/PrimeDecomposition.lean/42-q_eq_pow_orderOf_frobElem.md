@@ -36,7 +36,9 @@ content_hash: a2a4fc6b6686
 **Source:** [`src/New/Derivatives/Field/PrimeDecomposition.lean` L728–745](../../../../../../src/New/Derivatives/Field/PrimeDecomposition.lean#L728-L745) · **File overview:** [PrimeDecomposition.lean](README.md)
 
 **Depends on:**
-- [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`E`, `Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`frobElem`](31-frobElem-and-1-more.md#frag-939df9b3)
@@ -66,7 +68,7 @@ lemma q_eq_pow_orderOf_frobElem (hp_mem : (p : 𝓞 (P.E s)) ∈ w.asIdeal)
     (hp_not_dvd : ¬p ∣ P.q₁ s * P.d) :
     w.q = p ^ orderOf (P.frobElem s p) := by
 ```
-<sub>`frag:dd500353` · L728–732 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`frobElem`](31-frobElem-and-1-more.md#frag-939df9b3)</sub>
+<sub>`frag:dd500353` · L728–732 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`frobElem`](31-frobElem-and-1-more.md#frag-939df9b3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +100,7 @@ TODO(agent): one line saying what this block is.
     Nat.dvd_right_iff_eq.1 fun n ↦ by rw [orderOf_dvd_iff_pow_eq_one, hf, frob_iff]
   rw [hq, order_eq]
 ```
-<sub>`frag:49217068` · L734–745 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`charP_quotient`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/21-exists_natCast_mem-and-3-more.md#frag-148ab7bf), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`exists_q_eq_pow`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/23-exists_q_eq_pow.md#frag-b00865d5), [`frobElem`](31-frobElem-and-1-more.md#frag-939df9b3), [`galOfPlaceInt`](27-galOfPlaceInt.md#frag-bb392815), [`map_galOfPlaceInt_eq_pow_iff_eq_frobElem_pow`](38-map_galOfPlaceInt_eq_pow_iff_eq_frobElem_pow.md#frag-14a1dceb), [`isIdOrConjWithSign_refl`](32-isIdOrConjWithSign_refl-and-2-more.md#frag-dd22275f)</sub>
+<sub>`frag:49217068` · L734–745 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`charP_quotient`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/21-exists_natCast_mem-and-3-more.md#frag-148ab7bf), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`exists_q_eq_pow`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/23-exists_q_eq_pow.md#frag-b00865d5), [`frobElem`](31-frobElem-and-1-more.md#frag-939df9b3), [`galOfPlaceInt`](27-galOfPlaceInt.md#frag-bb392815) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

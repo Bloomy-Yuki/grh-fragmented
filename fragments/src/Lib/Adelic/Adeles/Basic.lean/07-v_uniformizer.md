@@ -37,6 +37,7 @@ content_hash: bbc51d40e108
 
 **Depends on:**
 - [`uniformizer`](06-uniformizer.md#frag-d11eb635)
+- [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)
 
 **Used by:**
 - [`eq_norm_inv_of_uniformizer`](../IdeleModulus.lean/09-eq_norm_inv_of_uniformizer.md#frag-9fdc58b8) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
@@ -81,7 +82,7 @@ content_hash: bbc51d40e108
 @[simp] lemma v_uniformizer : v (uniformizer w).val = exp (-1) := by
   simpa [uniformizer] using (w.valuedAdicCompletion_surjective E (exp (-1))).choose_spec
 ```
-<sub>`frag:918d1e87` · L181–183 · uses [`uniformizer`](06-uniformizer.md#frag-d11eb635)</sub>
+<sub>`frag:918d1e87` · L181–183 · uses [`uniformizer`](06-uniformizer.md#frag-d11eb635), [`FinPlace`](03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

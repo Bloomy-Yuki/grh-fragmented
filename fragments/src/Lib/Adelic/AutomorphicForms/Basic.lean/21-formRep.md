@@ -38,6 +38,8 @@ content_hash: 5f947c8dc10c
 **Depends on:**
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Form`, `formSubmodule`](15-formSubmodule-and-2-more.md#frag-191f786d)
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finRightRep`](02-typeKernel-and-2-more.md#frag-ecf19fa0)
 - [`IsForm.comp_mul_right`](12-IsForm.comp_mul_right.md#frag-10dc4403)
 
@@ -59,10 +61,26 @@ content_hash: 5f947c8dc10c
 - [`partialKernel_convIndicator_eq_sum`](../../TraceFormula/OrbitalUnfolding.lean/13-partialKernel_convIndicator_eq_sum.md#frag-23af06e6) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`volume_mul_trace_eq`](../../TraceFormula/OrbitalUnfolding.lean/14-volume_mul_trace_eq.md#frag-f6e70eef) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`trace_comparison`](../../TraceFormula/TraceComparison.lean/21-trace_comparison.md#frag-da05420e) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`exists_theta_lift_heckePoly`](../../../GaloisRep/Main/ThetaLift.lean/13-exists_theta_lift_heckePoly.md#frag-a1da43b4) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
 - [`cosetTerm`](../../../SiegelWeil/RallisInner/Doubling.lean/06-cosetTerm-and-2-more.md#frag-8c587e05) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`formRep_formLift`, `formRep_formLift_of_eq_smul`](../../../Weil/Lift.lean/32-coe_formLift-and-3-more.md#frag-25166935) · `src/Lib/Weil/Lift.lean`
 - [`hasHeckePolynomial_formLift`](../../../Weil/Unramified/HeckeTransfer.lean/25-hasHeckePolynomial_formLift.md#frag-dca9387b) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`exists_isMainSummand_descentPair`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/16-exists_isMainSummand_descentPair.md#frag-e14de469) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`New.Exchange.poincare_period_translatedCoeff_eq_zero`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/11-New.Exchange.poincare_period_translatedCoeff_eq_zero.md#frag-38afca8b) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`New.Exchange.norm_realConv_translatedCoeff_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/12-New.Exchange.norm_realConv_translatedCoeff_le.md#frag-d8188bdb) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`New.Exchange.norm_le_half_of_le_firstMinimum`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/16-New.Exchange.norm_le_half_of_le_firstMinimum.md#frag-33abc42a) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`New.Exchange.eq_zero_of_petersson_translate_eq_zero`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/17-New.Exchange.eq_zero_of_petersson_translate_eq_zero.md#frag-d83fc392) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 - [`New.Exchange.exists_forall_eq_zero_of_petersson_restrict_eq_zero`](../../../../New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean/18-New.Exchange.exists_forall_eq_zero_of_petersson_restrict_eq_.md#frag-e1e8c5cc) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
+- [`formRep_transposedChain_eq_self`](../../../../New/Determinant/AuxiliaryForms/FirstPath.lean/04-formRep_transposedChain_eq_self.md#frag-cf0e65f0) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`map_transposedChain_le_gridLevelForms`](../../../../New/Determinant/AuxiliaryForms/FirstPath.lean/08-map_transposedChain_le_gridLevelForms.md#frag-37c605a1) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`IsFlatRestriction`](../../../../New/Determinant/AuxiliaryForms/FirstPath.lean/11-IsFlatRestriction.md#frag-4fe4c903) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`IsFlatRestriction.integral_lowerChainUpTo`](../../../../New/Determinant/AuxiliaryForms/FirstPath.lean/14-IsFlatRestriction.integral_lowerChainUpTo.md#frag-39c6ca14) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`diagonalPeriodForm_formRep`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/06-diagonalPeriodForm_formRep.md#frag-3e82f2e6) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`formRep_block_one_eq_self`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/07-formRep_block_one_eq_self.md#frag-a7483395) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`exists_petersson_eq_diagonalPeriodForm`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/09-exists_petersson_eq_diagonalPeriodForm.md#frag-8ddf6f72) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`formRep_formMap_column_tupleAction`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/10-formRep_formMap_column_tupleAction.md#frag-7fd5850d) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`diagonalPeriodForm_tupleAction`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/11-diagonalPeriodForm_tupleAction.md#frag-bab14e72) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`gridLevelForms`](../../../../New/Determinant/AuxiliaryForms/PathData.lean/14-levelIndex-and-1-more.md#frag-d20fb086) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`exists_inner_triangleTransposedLift_eq`](../../../../New/Determinant/Chain/ChainNorms.lean/14-exists_inner_triangleTransposedLift_eq.md#frag-7fb7bd91) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`formNegEquiv_formRep`](../../../../New/Determinant/Chain/TriangleLifts.lean/04-formNegEquiv_apply_neg-and-1-more.md#frag-be01f2c9) · `src/New/Determinant/Chain/TriangleLifts.lean`
 - [`Exchange.IsEdgeFamily.modTransposedLift_formRep_inv_apply`](../../../../New/Determinant/Chain/TriangleLifts.lean/08-Exchange.IsEdgeFamily.modTransposedLift_formRep_inv_apply.md#frag-9b551210) · `src/New/Determinant/Chain/TriangleLifts.lean`
@@ -90,6 +108,9 @@ content_hash: 5f947c8dc10c
 - [`coe_poincareMap`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/30-coe_poincareMap.md#frag-0aff0c6f) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 - [`petersson_poincare`](../../../../New/Spanning/Unfolding/PoincareSeries.lean/38-petersson_poincare.md#frag-0676a36b) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 - [`Form.levelTrace`](../../../../New/UpperBound/Objects/PoincareMap.lean/06-Form.levelTrace.md#frag-f865d9cd) · `src/New/UpperBound/Objects/PoincareMap.lean`
+- [`formRep_liftY`](../../../../New/UpperBound/Objects/RowChain.lean/17-formRep_liftY.md#frag-a48deedd) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`formRep_lowerChainUpTo_eq_lowerChainUpTo_smul`](../../../../New/UpperBound/Objects/RowChain.lean/18-formRep_lowerChainUpTo_eq_lowerChainUpTo_smul.md#frag-2f806dd6) · `src/New/UpperBound/Objects/RowChain.lean`
+- [`algFormRep_lowerChain`](../../../../New/UpperBound/Objects/RowChain.lean/19-algFormRep_lowerChain.md#frag-1938e81f) · `src/New/UpperBound/Objects/RowChain.lean`
 - [`principalForms`, `principalRep`](../../../../New/UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
@@ -113,7 +134,7 @@ end New
 
 end Defs
 ```
-<sub>`frag:67b3dc7b` · L308–317 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Form`](15-formSubmodule-and-2-more.md#frag-191f786d), [`finRightRep`](02-typeKernel-and-2-more.md#frag-ecf19fa0), [`formSubmodule`](15-formSubmodule-and-2-more.md#frag-3ee856e1), [`IsForm.comp_mul_right`](12-IsForm.comp_mul_right.md#frag-10dc4403)</sub>
+<sub>`frag:67b3dc7b` · L308–317 · uses [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`Form`](15-formSubmodule-and-2-more.md#frag-191f786d), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`finRightRep`](02-typeKernel-and-2-more.md#frag-ecf19fa0), [`formSubmodule`](15-formSubmodule-and-2-more.md#frag-3ee856e1), [`IsForm.comp_mul_right`](12-IsForm.comp_mul_right.md#frag-10dc4403)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

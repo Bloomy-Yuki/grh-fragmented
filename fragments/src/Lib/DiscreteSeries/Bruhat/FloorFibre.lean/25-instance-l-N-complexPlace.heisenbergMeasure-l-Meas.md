@@ -36,8 +36,9 @@ content_hash: 1eab7baa8fd8
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean` L476–495](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean#L476-L495) · **File overview:** [FloorFibre.lean](README.md)
 
 **Depends on:**
-- [`G₁`](../../Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`Place.heisenbergMeasure`](../FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`G₁`](../../Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`_root_.New.Floors.TraceOne.heisenbergElem`](../FloorMeasures.lean/02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`continuous_heisenbergElem`](../FloorMeasures.lean/43-continuous_heisenbergElem.md#frag-f02fc460) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
@@ -76,7 +77,7 @@ instance (l : ℕ) : (complexPlace.heisenbergMeasure l : Measure 𝔰.G₁).IsIn
 
 end New.Floors
 ```
-<sub>`frag:cd9a2523` · L476–495 · uses [`G₁`](../../Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Place.heisenbergMeasure`](../FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0), [`_root_.New.Floors.TraceOne.heisenbergElem`](../FloorMeasures.lean/02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b), [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`continuous_heisenbergElem`](../FloorMeasures.lean/43-continuous_heisenbergElem.md#frag-f02fc460), [`heisenbergElem_inv`](../FloorMeasures.lean/21-heisenbergElem_inv.md#frag-d5481022)</sub>
+<sub>`frag:cd9a2523` · L476–495 · uses [`Place.heisenbergMeasure`](../FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0), [`G₁`](../../Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`_root_.New.Floors.TraceOne.heisenbergElem`](../FloorMeasures.lean/02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b), [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`continuous_heisenbergElem`](../FloorMeasures.lean/43-continuous_heisenbergElem.md#frag-f02fc460), [`heisenbergElem_inv`](../FloorMeasures.lean/21-heisenbergElem_inv.md#frag-d5481022)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

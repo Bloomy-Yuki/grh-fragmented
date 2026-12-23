@@ -49,6 +49,7 @@ content_hash: 3845f3b4947b
 - [`periodAlg`](../../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-92b22a1b) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`isCompleteTorsionFree_completion`](../../Descent/TestCategory.lean/07-isCompleteTorsionFree_completion.md#frag-7cc92df8) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`isSMulRegular_tensor_witt`](../../Descent/AlmostDescent.lean/05-isSMulRegular_tensor_witt.md#frag-5e01d91f) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`CrysPeriodAlgebra`](02-instance-Module.Flat-Amax-Bmax-and-2-more.md#frag-8a8b660a)
 - [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`crysThickening`](06-crysThickening.md#frag-4d52c2d1)
 - [`pointMap`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -67,6 +68,8 @@ content_hash: 3845f3b4947b
 - [`IsCompletionBijective.comp_bijective`](../DividedPowerEnvelope.lean/07-IsCompletionBijective.comp_bijective.md#frag-8ec60d1d) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
 - [`bijective_comp_toPdReduction_app`](11-bijective_comp_toPdReduction_app.md#frag-656318c1)
 - [`pdIdeal`](../../Descent/TestCategory.lean/02-pdIdeal.md#frag-84ed1747) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`CrysTest.p_eq_zero_mod_pdIdeal`](../DividedPowerEnvelope.lean/10-CrysTest.p_eq_zero_mod_pdIdeal.md#frag-7188bb71) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
+- [`isAdicComplete_prodRing`](../../Descent/TestCategory.lean/15-isAdicComplete_prodRing.md#frag-8d9abf7f) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`pointMap_algBaseChange_unit_bijective`](../../../General/Algebra/CohomologyBaseChange.lean/19-pointMap_algBaseChange_unit_bijective.md#frag-370203ee) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
 - [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`isPerfectTorsionFree_tilt`](../../Descent/TestCovers.lean/08-isPerfectTorsionFree_tilt.md#frag-817f6dde) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
@@ -75,6 +78,7 @@ content_hash: 3845f3b4947b
 - [`almostCoeff`](../../Descent/AlmostDescent.lean/02-tensorCoeff-and-1-more.md#frag-6ce15659) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`isAcyclicOnPerfect_almostCoeff`](../../Descent/AlmostDescent.lean/32-isAcyclicOnPerfect_almostCoeff.md#frag-9e8730db) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`asModules`, `tensorWith`](../../Descent/TestCategory.lean/08-asModules-and-3-more.md#frag-7871c8da) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`CoeffCompBijective.periodAlg_of_almostCoeff`](../../Primitive/PeriodCoefficients.lean/13-CoeffCompBijective.periodAlg_of_almostCoeff.md#frag-bad35617) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 - [`hasFlatBaseChange_freeAb_reprBy`](../../../General/Algebra/CohomologyBaseChange.lean/10-hasFlatBaseChange_freeAb_reprBy.md#frag-3e24a0b8) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
 - [`hasFlatBaseChange_of_iso_reprBy`](../../Descent/TestCovers.lean/27-hasFlatBaseChange_of_iso_reprBy.md#frag-b8154f99) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 
@@ -180,7 +184,7 @@ TODO(agent): one line saying what this block is.
     rw [Functor.whiskerRight_id']
     rfl
 ```
-<sub>`frag:44898fd2` · L313–371 · uses [`pFlat`](../../Descent/TestCategory.lean/26-perfectRing_locConstAlg-and-3-more.md#frag-271f07b8), [`CrysTest`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-4223b912), [`Amax`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`periodAlg`](../../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-92b22a1b), [`isCompleteTorsionFree_completion`](../../Descent/TestCategory.lean/07-isCompleteTorsionFree_completion.md#frag-7cc92df8), [`isSMulRegular_tensor_witt`](../../Descent/AlmostDescent.lean/05-isSMulRegular_tensor_witt.md#frag-5e01d91f), [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f), [`reprBy`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) +34 more</sub>
+<sub>`frag:44898fd2` · L313–371 · uses [`pFlat`](../../Descent/TestCategory.lean/26-perfectRing_locConstAlg-and-3-more.md#frag-271f07b8), [`CrysTest`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-4223b912), [`Amax`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-b456e51d), [`periodAlg`](../../Descent/TestCategory.lean/21-periodAlg-and-1-more.md#frag-92b22a1b), [`isCompleteTorsionFree_completion`](../../Descent/TestCategory.lean/07-isCompleteTorsionFree_completion.md#frag-7cc92df8), [`isSMulRegular_tensor_witt`](../../Descent/AlmostDescent.lean/05-isSMulRegular_tensor_witt.md#frag-5e01d91f), [`CrysPeriodAlgebra`](02-instance-Module.Flat-Amax-Bmax-and-2-more.md#frag-8a8b660a), [`tilt`](../../Descent/TestCategory.lean/17-tilt.md#frag-cedda30f) +38 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

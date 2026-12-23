@@ -40,6 +40,7 @@ content_hash: 428f050fe502
 - [`MixedModel`](02-MixedModel.md#frag-14b49c51)
 - [`fockSpace`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f) · `src/Lib/Weil/Fock/Basic.lean`
 - [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`heisenbergOp_apply`](../../Construction/HeisenbergModel.lean/22-valueAt_apply-and-2-more.md#frag-1d8c8658) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
 - [`exists_smooth_exponent_coherent`](06-exists_smooth_exponent_coherent.md#frag-f4fe8e63)
@@ -74,7 +75,7 @@ private lemma realHeisenbergOp_vacVector_apply {ι' : Type} [Fintype ι'] [Decid
   rw [heisenbergOp_apply]
   rfl
 ```
-<sub>`frag:d714ca71` · L149–167 · uses [`MixedModel`](02-MixedModel.md#frag-14b49c51), [`fockSpace`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639)</sub>
+<sub>`frag:d714ca71` · L149–167 · uses [`MixedModel`](02-MixedModel.md#frag-14b49c51), [`fockSpace`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`heisenbergOp_apply`](../../Construction/HeisenbergModel.lean/22-valueAt_apply-and-2-more.md#frag-1d8c8658)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

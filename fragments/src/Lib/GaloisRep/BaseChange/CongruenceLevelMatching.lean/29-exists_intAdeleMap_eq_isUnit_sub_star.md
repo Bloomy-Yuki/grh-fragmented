@@ -37,6 +37,8 @@ content_hash: 30a09ac737f7
 **Source:** [`src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean` L692–704](../../../../../../src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean#L692-L704) · **File overview:** [CongruenceLevelMatching.lean](README.md)
 
 **Depends on:**
+- [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`intAdeleMap`](26-intAdeleMap.md#frag-b37b1b07)
 - [`exists_isUnit_sub_star_Ô`](../../../Adelic/Witt/WittTheorem.lean/14-exists_isUnit_sub_star_O.md#frag-6871c93c) · `src/Lib/Adelic/Witt/WittTheorem.lean`
@@ -62,7 +64,7 @@ include hμ in
 lemma exists_intAdeleMap_eq_isUnit_sub_star :
     ∃ c : Ô E', intAdeleMap σ c = c ∧ IsUnit (c - star c) := by
 ```
-<sub>`frag:ab0b8712` · L692–696 · uses [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`intAdeleMap`](26-intAdeleMap.md#frag-b37b1b07)</sub>
+<sub>`frag:ab0b8712` · L692–696 · uses [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`intAdeleMap`](26-intAdeleMap.md#frag-b37b1b07)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

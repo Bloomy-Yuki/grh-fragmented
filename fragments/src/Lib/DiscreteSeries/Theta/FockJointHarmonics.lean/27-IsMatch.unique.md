@@ -37,6 +37,8 @@ content_hash: 37ced3a79386
 
 **Depends on:**
 - [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsPreJointHarmonic`](../FockDualPair.lean/21-IsPreJointHarmonic.md#frag-c69b3405) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`FockDualPair.matchingPoint`](17-FockDualPair.matchingPoint.md#frag-a51e14e1)
 - [`IsMatch.eval_matchingPoint_ne_zero`](26-IsMatch.eval_matchingPoint_ne_zero.md#frag-4b55137d)
@@ -64,7 +66,7 @@ theorem IsMatch.unique (hm : IsMatch T l l') {P Q : MvPolynomial ι ℂ}
     (hP : T.IsPreJointHarmonic l l' P) (hQ : T.IsPreJointHarmonic l l' Q) :
     ∃ c : ℂ, P = c • Q := by
 ```
-<sub>`frag:17302380` · L654–662 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`IsPreJointHarmonic`](../FockDualPair.lean/21-IsPreJointHarmonic.md#frag-c69b3405)</sub>
+<sub>`frag:17302380` · L654–662 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsPreJointHarmonic`](../FockDualPair.lean/21-IsPreJointHarmonic.md#frag-c69b3405)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +93,7 @@ TODO(agent): one line saying what this block is.
     rw [map_sub, smul_eval, div_mul_cancel₀ _ (hm.eval_matchingPoint_ne_zero hQ), sub_self]
   exact ⟨c, by_contra fun h_ne ↦ hm.eval_matchingPoint_ne_zero (hP.sub_smul hQ h_ne) value_zero⟩
 ```
-<sub>`frag:c32a0aa8` · L664–670 · uses [`FockDualPair.matchingPoint`](17-FockDualPair.matchingPoint.md#frag-a51e14e1), [`IsMatch.eval_matchingPoint_ne_zero`](26-IsMatch.eval_matchingPoint_ne_zero.md#frag-4b55137d), [`FockDualPair.IsPreJointHarmonic.sub_smul`](16-FockDualPair.IsPreJointHarmonic.sub_smul.md#frag-6dc46465)</sub>
+<sub>`frag:c32a0aa8` · L664–670 · uses [`FockDualPair.matchingPoint`](17-FockDualPair.matchingPoint.md#frag-a51e14e1), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsMatch.eval_matchingPoint_ne_zero`](26-IsMatch.eval_matchingPoint_ne_zero.md#frag-4b55137d), [`FockDualPair.IsPreJointHarmonic.sub_smul`](16-FockDualPair.IsPreJointHarmonic.sub_smul.md#frag-6dc46465)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

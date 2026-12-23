@@ -40,6 +40,8 @@ content_hash: 827d33dea9e7
 **Depends on:**
 - [`QuotSpan`, `DVR`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`selmerModule`](../SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
+- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`range_selmerModuleMapOfInjective`](05-range_selmerModuleMapOfInjective.md#frag-2c40797f)
 - [`selmerModuleMapOfInjective_injective`](04-selmerModuleMapOfInjective_apply-and-1-more.md#frag-f6a12894)
 - [`DivisibleQuot`](../../../General/Algebra/BlockFittingBound.lean/03-DivisibleQuot.md#frag-314498f6) · `src/Lib/General/Algebra/BlockFittingBound.lean`
@@ -71,7 +73,7 @@ lemma length_torsionBy_selmerModule {a : O} {f : QuotSpan a →ₗ[O] B}
   rw [← range_selmerModuleMapOfInjective ρ S L hf h_onto,
     ← (LinearEquiv.ofInjective _ (selmerModuleMapOfInjective_injective ρ S L hf)).length_eq]
 ```
-<sub>`frag:3b023760` · L125–133 · uses [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`selmerModule`](../SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`range_selmerModuleMapOfInjective`](05-range_selmerModuleMapOfInjective.md#frag-2c40797f), [`selmerModuleMapOfInjective_injective`](04-selmerModuleMapOfInjective_apply-and-1-more.md#frag-f6a12894)</sub>
+<sub>`frag:3b023760` · L125–133 · uses [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`selmerModule`](../SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`range_selmerModuleMapOfInjective`](05-range_selmerModuleMapOfInjective.md#frag-2c40797f), [`selmerModuleMapOfInjective_injective`](04-selmerModuleMapOfInjective_apply-and-1-more.md#frag-f6a12894)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +102,7 @@ lemma length_torsionBy_selmerModule_divisibleQuot {a : O} (ha : a ≠ 0) :
       length O (selmerModule ρ S L (QuotSpan a)) :=
   length_torsionBy_selmerModule ρ S L (divQuot_injective ha) fun _ hy ↦ exists_divQuot_eq ha hy
 ```
-<sub>`frag:ade79ef3` · L136–144 · uses [`DVR`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-7c4b175a), [`selmerModule`](../SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`DivisibleQuot`](../../../General/Algebra/BlockFittingBound.lean/03-DivisibleQuot.md#frag-314498f6), [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`length_torsionBy_selmerModule`](#frag-3b023760), [`divQuot_injective`](../../../General/Algebra/BlockFittingBound.lean/06-divQuot_injective.md#frag-6b09558e), [`exists_divQuot_eq`](../../../General/Algebra/BlockFittingBound.lean/07-exists_divQuot_eq-and-1-more.md#frag-836ce1f6)</sub>
+<sub>`frag:ade79ef3` · L136–144 · uses [`DVR`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-7c4b175a), [`selmerModule`](../SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`DivisibleQuot`](../../../General/Algebra/BlockFittingBound.lean/03-DivisibleQuot.md#frag-314498f6), [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`length_torsionBy_selmerModule`](#frag-3b023760), [`divQuot_injective`](../../../General/Algebra/BlockFittingBound.lean/06-divQuot_injective.md#frag-6b09558e) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

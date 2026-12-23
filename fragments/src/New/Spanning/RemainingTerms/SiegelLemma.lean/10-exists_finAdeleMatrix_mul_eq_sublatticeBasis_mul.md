@@ -37,8 +37,8 @@ content_hash: "32227e290861"
 **Source:** [`src/New/Spanning/RemainingTerms/SiegelLemma.lean` L211–234](../../../../../../src/New/Spanning/RemainingTerms/SiegelLemma.lean#L211-L234) · **File overview:** [SiegelLemma.lean](README.md)
 
 **Depends on:**
-- [`colSpan`, `HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`colSpan`, `HasLeftInv`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`finAdeleMatrix`](02-finAdeleMatrix.md#frag-44a30aad)
 - [`sublatticeBasis`](07-sublatticeBasis.md#frag-8ecc1994)
 - [`exists_sublatticeBasis_eq_finAdeleMatrix_mul`](08-isPrimitiveMatrix_mul_sublatticeBasis-and-1-more.md#frag-86dc56ba)
@@ -69,7 +69,7 @@ lemma exists_finAdeleMatrix_mul_eq_sublatticeBasis_mul (hLH : L * H = 1) {V : Su
     ∃ A : GL (Fin (finrank E V)) (𝔸f E),
       finAdeleMatrix x * w.val = (sublatticeBasis hLH V).val * A.val := by
 ```
-<sub>`frag:9b79dbba` · L211–220 · uses [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`finAdeleMatrix`](02-finAdeleMatrix.md#frag-44a30aad), [`sublatticeBasis`](07-sublatticeBasis.md#frag-8ecc1994)</sub>
+<sub>`frag:9b79dbba` · L211–220 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`finAdeleMatrix`](02-finAdeleMatrix.md#frag-44a30aad), [`sublatticeBasis`](07-sublatticeBasis.md#frag-8ecc1994)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

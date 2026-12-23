@@ -38,6 +38,7 @@ content_hash: 3844e796820b
 
 **Depends on:**
 - [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsBoundedInCell`](03-IsBoundedInCell.md#frag-2bdd94a2)
 - [`oneSubNormSqInvCorner`](02-invCorner-and-2-more.md#frag-1de74ea5)
 - [`oneSubNormSqInvCorner_pos`](07-mem_openCell_iff-and-6-more.md#frag-e5f261ba)
@@ -64,7 +65,7 @@ lemma IsBoundedInCell.inv_sq_le_oneSubNormSqInvCorner {Z : 𝔰.FrameMatrix} {T 
     (inv_le_of_inv_le₀ (sqrt_pos.2 (oneSubNormSqInvCorner_pos hZ.mem_openCell))
       hZ.inv_sqrt_oneSubNormSqInvCorner_le)
 ```
-<sub>`frag:89e9f4f0` · L402–408 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`IsBoundedInCell`](03-IsBoundedInCell.md#frag-2bdd94a2), [`oneSubNormSqInvCorner`](02-invCorner-and-2-more.md#frag-1de74ea5), [`oneSubNormSqInvCorner_pos`](07-mem_openCell_iff-and-6-more.md#frag-e5f261ba)</sub>
+<sub>`frag:89e9f4f0` · L402–408 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsBoundedInCell`](03-IsBoundedInCell.md#frag-2bdd94a2), [`oneSubNormSqInvCorner`](02-invCorner-and-2-more.md#frag-1de74ea5), [`oneSubNormSqInvCorner_pos`](07-mem_openCell_iff-and-6-more.md#frag-e5f261ba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

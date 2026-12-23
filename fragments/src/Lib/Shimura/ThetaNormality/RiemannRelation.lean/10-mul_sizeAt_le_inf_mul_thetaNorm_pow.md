@@ -37,6 +37,10 @@ content_hash: aa5c215152b3
 **Source:** [`src/Lib/Shimura/ThetaNormality/RiemannRelation.lean` L369–460](../../../../../../src/Lib/Shimura/ThetaNormality/RiemannRelation.lean#L369-L460) · **File overview:** [RiemannRelation.lean](README.md)
 
 **Depends on:**
+- [`ThetaTorus`](../../ThetaModuli/PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`torsionPoints`, `LatticeForm.sizeAt`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
 - [`IsRiemannTuple`](03-IsRiemannTuple.md#frag-99bcdecf)
 - [`thetaProduct`](05-doubledCoeffs-and-1-more.md#frag-0fab3b6b)
@@ -82,7 +86,7 @@ private lemma mul_sizeAt_le_inf_mul_thetaNorm_pow [Fintype D.dualTorsion] {s o u
       (v (x.thetaCoord (s - u) 0) ⊓ v (x.thetaCoord (-u) 0)) *
         x.automorphyForm.thetaNorm v (x.thetaCoord 0) ^ D.paddedNorm := by
 ```
-<sub>`frag:fe14231e` · L369–392 · uses [`torsionPoints`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66)</sub>
+<sub>`frag:fe14231e` · L369–392 · uses [`ThetaTorus`](../../ThetaModuli/PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`torsionPoints`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-a7d03d66), [`LatticeForm.sizeAt`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-d7b2e9ec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -169,7 +173,7 @@ TODO(agent): one line saying what this block is.
     _ = top ^ (k + 2) * v (exp (x.automorphyForm z z / 2)) ^ D.paddedNorm *
       (best * ρ ^ D.paddedNorm) := by ring
 ```
-<sub>`frag:ee790891` · L394–460 · uses [`IsRiemannTuple`](03-IsRiemannTuple.md#frag-99bcdecf), [`thetaProduct`](05-doubledCoeffs-and-1-more.md#frag-0fab3b6b), [`PEL.rTorsion`](../../ThetaModuli/PELThetaTori.lean/19-PEL.rTorsion-and-1-more.md#frag-ae80091c), [`riemann_relation`](08-riemann_relation.md#frag-e70adafb), [`sizeAt_pow`](../../GoodReduction/TorsionSizes.lean/05-sizeAt_mul-and-2-more.md#frag-c43fc7a2), [`LatticeForm.sizeAt`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-d7b2e9ec)</sub>
+<sub>`frag:ee790891` · L394–460 · uses [`ThetaTorus`](../../ThetaModuli/PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsRiemannTuple`](03-IsRiemannTuple.md#frag-99bcdecf), [`thetaProduct`](05-doubledCoeffs-and-1-more.md#frag-0fab3b6b), [`PEL.rTorsion`](../../ThetaModuli/PELThetaTori.lean/19-PEL.rTorsion-and-1-more.md#frag-ae80091c), [`riemann_relation`](08-riemann_relation.md#frag-e70adafb) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

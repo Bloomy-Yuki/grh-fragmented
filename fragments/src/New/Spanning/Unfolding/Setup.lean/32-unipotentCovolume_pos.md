@@ -37,6 +37,8 @@ content_hash: f8792780b22c
 
 **Depends on:**
 - [`unipotentCovolume`, `frameScaleProd`](08-frameScaleSq-and-4-more.md#frag-20eeeb91)
+- [`Filling`](02-Filling.md#frag-3ff070d0)
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`M`](03-M-and-9-more.md#frag-0472cb5f)
 - [`frameScaleProd_pos`](09-basisScale_besselFrame-and-5-more.md#frag-5f74a689)
 - [`volÔ`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/04-volO.md#frag-a69b8f5b) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
@@ -75,7 +77,7 @@ TODO(agent): one line saying what this block is.
 class c. -/
 lemma unipotentCovolume_pos : 0 < S.unipotentCovolume := by
 ```
-<sub>`frag:14ad27aa` · L804–807 · uses [`unipotentCovolume`](08-frameScaleSq-and-4-more.md#frag-20eeeb91)</sub>
+<sub>`frag:14ad27aa` · L804–807 · uses [`unipotentCovolume`](08-frameScaleSq-and-4-more.md#frag-20eeeb91), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +104,7 @@ TODO(agent): one line saying what this block is.
   rw [unipotentCovolume]
   positivity
 ```
-<sub>`frag:72380e27` · L809–815 · uses [`M`](03-M-and-9-more.md#frag-0472cb5f), [`frameScaleProd`](08-frameScaleSq-and-4-more.md#frag-b3e3bff4), [`frameScaleProd_pos`](09-basisScale_besselFrame-and-5-more.md#frag-5f74a689), [`volÔ`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/04-volO.md#frag-a69b8f5b), [`volÔ_ne_zero`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/08-volume_LocInt-and-1-more.md#frag-2241789a), [`unipotentCovolume`](08-frameScaleSq-and-4-more.md#frag-20eeeb91)</sub>
+<sub>`frag:72380e27` · L809–815 · uses [`M`](03-M-and-9-more.md#frag-0472cb5f), [`Filling`](02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`frameScaleProd`](08-frameScaleSq-and-4-more.md#frag-b3e3bff4), [`frameScaleProd_pos`](09-basisScale_besselFrame-and-5-more.md#frag-5f74a689), [`volÔ`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/04-volO.md#frag-a69b8f5b), [`volÔ_ne_zero`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/08-volume_LocInt-and-1-more.md#frag-2241789a), [`unipotentCovolume`](08-frameScaleSq-and-4-more.md#frag-20eeeb91)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

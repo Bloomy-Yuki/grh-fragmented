@@ -38,6 +38,7 @@ content_hash: 8e99f1e7e41a
 
 **Depends on:**
 - [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`_root_.New.Shape.openCell`](../GramSection.lean/02-invCorner-and-2-more.md#frag-17050a39) · `src/New/Spanning/Bessel/GramSection.lean`
 
 **Used by:**
@@ -58,7 +59,7 @@ content_hash: 8e99f1e7e41a
 absolute value less than `1`, has nonzero determinant. -/
 theorem det_ne_zero_of_mem_openCell {Z : 𝔰.FrameMatrix} (hZ : Z ∈ 𝔰.openCell) : Z.det ≠ 0 := hZ.left
 ```
-<sub>`frag:72adf29d` · L511–513 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`_root_.New.Shape.openCell`](../GramSection.lean/02-invCorner-and-2-more.md#frag-17050a39)</sub>
+<sub>`frag:72adf29d` · L511–513 · uses [`FrameMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-0cb118e9), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`_root_.New.Shape.openCell`](../GramSection.lean/02-invCorner-and-2-more.md#frag-17050a39)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

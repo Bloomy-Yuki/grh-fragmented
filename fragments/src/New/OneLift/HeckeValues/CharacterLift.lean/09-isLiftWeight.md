@@ -38,12 +38,15 @@ content_hash: c5469d83b1d2
 **Depends on:**
 - [`IsLiftWeight`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/04-IsLiftWeight.md#frag-55b1a6c5) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 - [`descentPair`](06-descentPair.md#frag-47fa366d)
+- [`LValueData`](05-LValueData.md#frag-4684ae8e)
 - [`FitsRanks`](../../../../Lib/GLn/SchurModule/Basic.lean/07-hookNumber-and-7-more.md#frag-2105d619) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`mixedWeight`](../../../../Lib/GLn/Dual.lean/19-mixedWeight-and-1-more.md#frag-35dbd596) · `src/Lib/GLn/Dual.lean`
 
 **Used by:**
 - [`smul_kernelForm_apply`](../AlgebraicPartIntegrality.lean/05-smul_kernelForm_apply.md#frag-dd9e4a1b) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
+- [`weylGauge_denomBound_smul_pointKernel_le_one`](../AlgebraicPartIntegrality.lean/07-weylGauge_denomBound_smul_pointKernel_le_one.md#frag-4ef20dd9) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
+- [`New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le`](../AlgebraicPartSize.lean/02-New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le.md#frag-90e520ca) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 - [`liftKernel`](10-charW_hasWeight-and-2-more.md#frag-e4525317)
 - [`fockPoly_eq_schurCoeffPoly`](17-fockPoly_eq_schurCoeffPoly.md#frag-1a55a7a9)
 - [`theta_pairThetaKernel_omega_fockDatum`](18-theta_pairThetaKernel_omega_fockDatum.md#frag-c3cba373)
@@ -74,7 +77,7 @@ lemma isLiftWeight : IsLiftWeight Unit n X.descentPair.columnCount (-X.rowLength
   · simp_all [FitsRanks, le_of_lt, ne_of_gt]
   · simp [funext_iff, DescentPair.columnCount, mixedWeight]
 ```
-<sub>`frag:322bd1e4` · L179–188 · uses [`IsLiftWeight`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/04-IsLiftWeight.md#frag-55b1a6c5), [`descentPair`](06-descentPair.md#frag-47fa366d), [`FitsRanks`](../../../../Lib/GLn/SchurModule/Basic.lean/07-hookNumber-and-7-more.md#frag-2105d619), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`mixedWeight`](../../../../Lib/GLn/Dual.lean/19-mixedWeight-and-1-more.md#frag-35dbd596)</sub>
+<sub>`frag:322bd1e4` · L179–188 · uses [`IsLiftWeight`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/04-IsLiftWeight.md#frag-55b1a6c5), [`descentPair`](06-descentPair.md#frag-47fa366d), [`LValueData`](05-LValueData.md#frag-4684ae8e), [`FitsRanks`](../../../../Lib/GLn/SchurModule/Basic.lean/07-hookNumber-and-7-more.md#frag-2105d619), [`columnCount`](../../../UpperBound/Objects/AuxiliaryPair.lean/12-columnCount-and-1-more.md#frag-b1f04adc), [`mixedWeight`](../../../../Lib/GLn/Dual.lean/19-mixedWeight-and-1-more.md#frag-35dbd596)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

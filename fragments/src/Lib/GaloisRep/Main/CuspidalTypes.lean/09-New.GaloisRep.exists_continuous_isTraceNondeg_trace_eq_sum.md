@@ -45,6 +45,7 @@ content_hash: 35755e5930f4
 - [`New.IsTraceNondeg`](../../../General/LinearAlgebra/MatrixPolynomials.lean/04-New.IsTraceNondeg-and-1-more.md#frag-b1a96be8) · `src/Lib/General/LinearAlgebra/MatrixPolynomials.lean`
 - [`blockDiagonalAlgHom`](../../Pseudocharacter/SemisimpleRepresentations.lean/03-blockDiagonalAlgHom.md#frag-86086a2d) · `src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`
 - [`exists_rep_of_trace_identities`](../../Pseudocharacter/Pseudorepresentations.lean/27-exists_rep_of_trace_identities.md#frag-47e7e7b9) · `src/Lib/GaloisRep/Pseudocharacter/Pseudorepresentations.lean`
+- [`IsTraceNondeg.continuous_of_trace`](../../Pseudocharacter/SemisimpleRepresentations.lean/19-IsTraceNondeg.continuous_of_trace.md#frag-279434ba) · `src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`
 
 **Used by:**
 - [`New.GaloisRep.exists_rep_span_diagonal`](11-New.GaloisRep.exists_rep_span_diagonal.md#frag-864429a7)
@@ -103,7 +104,7 @@ TODO(agent): one line saying what this block is.
   simp only [σ_trace]
   fun_prop
 ```
-<sub>`frag:2799c546` · L374–385 · uses [`_root_.New.GalRep`](../LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`blockDiagonalAlgHom`](../../Pseudocharacter/SemisimpleRepresentations.lean/03-blockDiagonalAlgHom.md#frag-86086a2d), [`New.IsTraceNondeg`](../../../General/LinearAlgebra/MatrixPolynomials.lean/04-New.IsTraceNondeg-and-1-more.md#frag-b1a96be8), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`exists_rep_of_trace_identities`](../../Pseudocharacter/Pseudorepresentations.lean/27-exists_rep_of_trace_identities.md#frag-47e7e7b9)</sub>
+<sub>`frag:2799c546` · L374–385 · uses [`_root_.New.GalRep`](../LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`blockDiagonalAlgHom`](../../Pseudocharacter/SemisimpleRepresentations.lean/03-blockDiagonalAlgHom.md#frag-86086a2d), [`New.IsTraceNondeg`](../../../General/LinearAlgebra/MatrixPolynomials.lean/04-New.IsTraceNondeg-and-1-more.md#frag-b1a96be8), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`exists_rep_of_trace_identities`](../../Pseudocharacter/Pseudorepresentations.lean/27-exists_rep_of_trace_identities.md#frag-47e7e7b9), [`IsTraceNondeg.continuous_of_trace`](../../Pseudocharacter/SemisimpleRepresentations.lean/19-IsTraceNondeg.continuous_of_trace.md#frag-279434ba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

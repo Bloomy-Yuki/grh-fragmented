@@ -44,6 +44,7 @@ content_hash: f33fb5718a05
 - [`New.Exchange.poincareKernel`](21-New.Exchange.poincareKernel.md#frag-22522c91)
 - [`New.Exchange.translatedCoeff`, `New.Exchange.sliceConst`](05-New.Exchange.translatedCoeff-and-1-more.md#frag-7cf499ab)
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`New.U.inl`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/19-New.U.inl.md#frag-9d7727ef) · `src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`
 - [`New.Exchange.poincareKernel_mul_inlLine`](22-New.Exchange.poincareKernel_mul_inlLine.md#frag-d4705947)
 - [`New.Exchange.integrable_translatedCoeff_and_integral_norm_le`](07-New.Exchange.integrable_translatedCoeff_and_integral_norm_le.md#frag-025434bc)
@@ -86,7 +87,7 @@ lemma New.Exchange.integral_norm_poincareKernel_le {E n : Type} {s : n → ℤˣ
         ‖poincareKernel (translatedCoeff l α ω) (principalLevel (n ⊕ Unit) a) (g * inlLine E s h)‖ ≤
       volume.real (principalLevel n a : Set (Gf E n)) * sliceConst A α ω * t⁻¹ ^ A := by
 ```
-<sub>`frag:05bdd9e0` · L587–608 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`New.G.inlLine`](08-New.G.inlLine.md#frag-40b9ca3e), [`New.Exchange.poincareKernel`](21-New.Exchange.poincareKernel.md#frag-22522c91), [`New.Exchange.translatedCoeff`](05-New.Exchange.translatedCoeff-and-1-more.md#frag-7cf499ab), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +1 more</sub>
+<sub>`frag:05bdd9e0` · L587–608 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`New.G.inlLine`](08-New.G.inlLine.md#frag-40b9ca3e), [`New.Exchange.poincareKernel`](21-New.Exchange.poincareKernel.md#frag-22522c91), [`New.Exchange.translatedCoeff`](05-New.Exchange.translatedCoeff-and-1-more.md#frag-7cf499ab), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

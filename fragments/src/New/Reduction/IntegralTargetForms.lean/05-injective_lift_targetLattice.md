@@ -37,6 +37,8 @@ No target form is killed by a chain of $m$ lifts: for every $m$-fold twist $\var
 
 **Depends on:**
 - [`MFoldTwist`](../Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`targetLattice`](03-targetLattice.md#frag-441a5056)
 - [`lowerChainAtLevel`](../../UpperBound/Objects/RowChain.lean/22-lowerChainAtLevel-and-1-more.md#frag-c0de42dc) · `src/New/UpperBound/Objects/RowChain.lean`
 - [`targetForms`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac) · `src/New/UpperBound/Objects/Rows.lean`
@@ -66,7 +68,7 @@ end New.Data
 
 end
 ```
-<sub>`frag:56ab73ea` · L120–129 · uses [`MFoldTwist`](../Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`targetLattice`](03-targetLattice.md#frag-441a5056), [`lowerChainAtLevel`](../../UpperBound/Objects/RowChain.lean/22-lowerChainAtLevel-and-1-more.md#frag-c0de42dc), [`targetForms`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`lowerChainAtLevel_injective`](../../Determinant/Chain/ChainNorms.lean/25-lowerChainAtLevel_injective.md#frag-671b19e6)</sub>
+<sub>`frag:56ab73ea` · L120–129 · uses [`MFoldTwist`](../Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`targetLattice`](03-targetLattice.md#frag-441a5056), [`lowerChainAtLevel`](../../UpperBound/Objects/RowChain.lean/22-lowerChainAtLevel-and-1-more.md#frag-c0de42dc), [`targetForms`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`lowerChainAtLevel_injective`](../../Determinant/Chain/ChainNorms.lean/25-lowerChainAtLevel_injective.md#frag-671b19e6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

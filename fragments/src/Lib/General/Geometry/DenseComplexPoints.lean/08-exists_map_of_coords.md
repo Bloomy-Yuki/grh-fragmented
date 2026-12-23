@@ -53,7 +53,9 @@ content_hash: e224ec38b9b1
 - [`pull_comp`](../LineBundles.lean/28-transition_mul_transition-and-3-more.md#frag-8790363a) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
+- [`exists_section_of_hasThetaCoords`](../../../Shimura/ArcExtension.lean/20-exists_section_of_hasThetaCoords.md#frag-bdd0de91) · `src/Lib/Shimura/ArcExtension.lean`
 - [`Variety.exists_maps_of_riemann_relation`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/18-Variety.exists_maps_of_riemann_relation.md#frag-54f03cef) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`Variety.exists_thetaFamily_of_points`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/28-Variety.exists_thetaFamily_of_points.md#frag-e0e860d3) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-935835d7"></a>
@@ -123,7 +125,7 @@ end IsSeparatingFamily
 
 end New
 ```
-<sub>`frag:30d8cc65` · L180–203 · uses [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`ProjSpace`](../ProjectiveSpace.lean/04-ProjSpace-and-3-more.md#frag-36c33089), [`ProjSpace.hyperplaneBundle`](../ProjectiveSpace.lean/07-ProjSpace.hyperplaneBundle.md#frag-787d2054), [`IsLinearSystem.exists_hom_projSpace`](../ProjectiveSpace.lean/35-IsLinearSystem.exists_hom_projSpace.md#frag-feb91241), [`exists_isClosedImmersion`](../ProjectiveSpace.lean/40-exists_isClosedImmersion.md#frag-f6d9292d), [`_root_.New.isProjEmbedding_projSpace`](../ProjectiveSpace.lean/30-_root_.New.isProjEmbedding_projSpace.md#frag-0ccbd42c), [`LineBundle.exists_landsIn`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-9f45fb45), [`New.exists_lift_of_dense_preimage`](02-New.exists_lift_of_dense_preimage.md#frag-922a0a0e) +1 more</sub>
+<sub>`frag:30d8cc65` · L180–203 · uses [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`ProjSpace`](../ProjectiveSpace.lean/04-ProjSpace-and-3-more.md#frag-36c33089), [`ProjSpace.hyperplaneBundle`](../ProjectiveSpace.lean/07-ProjSpace.hyperplaneBundle.md#frag-787d2054), [`pull`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`IsLinearSystem.exists_hom_projSpace`](../ProjectiveSpace.lean/35-IsLinearSystem.exists_hom_projSpace.md#frag-feb91241), [`exists_isClosedImmersion`](../ProjectiveSpace.lean/40-exists_isClosedImmersion.md#frag-f6d9292d), [`_root_.New.isProjEmbedding_projSpace`](../ProjectiveSpace.lean/30-_root_.New.isProjEmbedding_projSpace.md#frag-0ccbd42c), [`LineBundle.exists_landsIn`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-9f45fb45) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

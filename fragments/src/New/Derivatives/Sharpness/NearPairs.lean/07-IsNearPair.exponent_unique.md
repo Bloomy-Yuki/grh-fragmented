@@ -37,6 +37,7 @@ content_hash: e956ae50c022
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`, `k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`IsNearPair`](05-IsNearPair.md#frag-2dd4716a)
@@ -68,7 +69,7 @@ lemma IsNearPair.exponent_unique {D : Data P} {p : ℕ} {τ : D.Φ} {e e' : ℕ}
   exact D.notMem_bPlaces_of_two_partners hp h_nonsplit hk τ e e' h.pos hlt
     (by linarith [h'.two_mul_lt]) h.start_mem h.pow_mul_mem h'.pow_mul_mem
 ```
-<sub>`frag:23da5c1a` · L173–183 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`IsNearPair`](05-IsNearPair.md#frag-2dd4716a), [`notMem_bPlaces_of_two_partners`](04-notMem_bPlaces_of_two_partners.md#frag-e299e428), [`IsNearPair.pos`](06-IsNearPair.ne_d-and-6-more.md#frag-ecef2d18), [`IsNearPair.pow_mul_mem`](06-IsNearPair.ne_d-and-6-more.md#frag-c96fdbd2)</sub>
+<sub>`frag:23da5c1a` · L173–183 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`chiK`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/02-instance-d-Nat.Primes-Fact-d.val.Prime-and-1-more.md#frag-ea348036), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`IsNearPair`](05-IsNearPair.md#frag-2dd4716a), [`notMem_bPlaces_of_two_partners`](04-notMem_bPlaces_of_two_partners.md#frag-e299e428), [`IsNearPair.pos`](06-IsNearPair.ne_d-and-6-more.md#frag-ecef2d18) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

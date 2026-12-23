@@ -37,6 +37,10 @@ content_hash: ac6e24f0258f
 **Source:** [`src/New/Congruences/Lifting/SidePoints.lean` L538–560](../../../../../../src/New/Congruences/Lifting/SidePoints.lean#L538-L560) · **File overview:** [SidePoints.lean](README.md)
 
 **Depends on:**
+- [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`inclKer`](12-inclKer-and-9-more.md#frag-80877b05)
 - [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`tau`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -71,7 +75,7 @@ all `n ≥ 1` and all invariant forms `μ : W(C^♭) ⊗ L → BdR`. -/
 lemma mem_kisinLocAinf_of_inclKer {y : S.Ambient}
     (hy : S.inclKer.wittMap y ∈ S.extensionLattice.kisinLocAinf) : y ∈ S.kisinLocAinf := by
 ```
-<sub>`frag:c432b331` · L538–548 · uses [`inclKer`](12-inclKer-and-9-more.md#frag-80877b05), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d)</sub>
+<sub>`frag:c432b331` · L538–548 · uses [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`inclKer`](12-inclKer-and-9-more.md#frag-80877b05), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +106,7 @@ TODO(agent): one line saying what this block is.
   · obtain ⟨ν, hν, -, rfl⟩ := exists_extend_form ⊤ hμ (by simp)
     simpa using h_values n ν hν
 ```
-<sub>`frag:60648186` · L550–560 · uses [`tau`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`inclKer`](12-inclKer-and-9-more.md#frag-80877b05), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`FrobGroup.φ`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`hodgeFil`](../../../../Lib/PadicHodge/TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e), [`wittMap_mem_ainfLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/16-Hom.wittMap_smul-and-2-more.md#frag-3861acdc), [`exists_extend_form`](20-exists_extend_form.md#frag-3826fc27)</sub>
+<sub>`frag:60648186` · L550–560 · uses [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`tau`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`inclKer`](12-inclKer-and-9-more.md#frag-80877b05), [`KummerChart.PairingSide`](../CupProductBound.lean/02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`KummerChart.PairingSide.extensionLattice`](../CupProductBound.lean/03-KummerChart.PairingSide.extensionLattice.md#frag-cad4e47d), [`FrobGroup.φ`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

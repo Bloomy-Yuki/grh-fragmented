@@ -50,7 +50,11 @@ content_hash: 1b4801dd77bb
 - [`IsSteep.isPosition`](30-IsSteep.isPosition.md#frag-ed27cca5)
 - [`exists_intDiagonal_mul_positionIsometry`](33-exists_intDiagonal_mul_positionIsometry.md#frag-85ff269b)
 - [`intDiagonal_mul_positionVec`](31-intDiagonal_mul_positionVec.md#frag-e192b853)
+- [`IsPosition.formAdjoint_mul_mul_eq`](34-IsPosition.formAdjoint_mul_mul_eq.md#frag-8dc0caf4)
 - [`positionIsometry_apply_inl`](20-positionIsometry_apply_inl-and-1-more.md#frag-3a3a89ec)
+- [`AreSeparatedNodes.norm_positionVec_le`](23-AreSeparatedNodes.norm_positionVec_le.md#frag-65a1765d)
+- [`AreSeparatedNodes.norm_positionIsometry_le`](24-AreSeparatedNodes.norm_positionIsometry_le.md#frag-67a044b9)
+- [`AreSeparatedNodes.norm_pow_mulVec_positionVec_le`](32-AreSeparatedNodes.norm_pow_mulVec_positionVec_le.md#frag-8c5fd13b)
 - [`IsSteep.gram_positionVec`](28-IsSteep.gram_positionVec.md#frag-fdda6cad)
 
 **Used by:**
@@ -149,7 +153,7 @@ end New.DiscreteSeries
 
 end
 ```
-<sub>`frag:d5c6be1e` · L777–815 · uses [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`AreOppositeNodes`](02-AreOppositeNodes.md#frag-db3d5de4), [`AreSeparatedNodes`](11-AreSeparatedNodes.md#frag-d54c2c4e), [`positionVec`](17-positionVec-and-1-more.md#frag-07978332), [`positionIsometry`](17-positionVec-and-1-more.md#frag-e2507f0a), [`IsPosition`](../Positions.lean/03-IsPosition.md#frag-400a56e0), [`IsSteep.isPosition`](30-IsSteep.isPosition.md#frag-ed27cca5), [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353) +5 more</sub>
+<sub>`frag:d5c6be1e` · L777–815 · uses [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`AreOppositeNodes`](02-AreOppositeNodes.md#frag-db3d5de4), [`AreSeparatedNodes`](11-AreSeparatedNodes.md#frag-d54c2c4e), [`positionVec`](17-positionVec-and-1-more.md#frag-07978332), [`positionIsometry`](17-positionVec-and-1-more.md#frag-e2507f0a), [`IsPosition`](../Positions.lean/03-IsPosition.md#frag-400a56e0), [`IsSteep.isPosition`](30-IsSteep.isPosition.md#frag-ed27cca5), [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

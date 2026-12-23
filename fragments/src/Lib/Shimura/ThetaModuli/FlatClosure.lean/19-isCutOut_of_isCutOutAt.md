@@ -41,6 +41,7 @@ content_hash: 54a990563a55
 - [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsCutOutAt`](18-IsCutOutAt.md#frag-2f67d902)
 - [`IsCutOut`](05-IsCutOut.md#frag-9e81f47f)
+- [`IsLinearSystem`](../../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 
 **Used by:**
 - [`flat_snd_and_iInf_ker_eq_of_isCutOutAt`](29-flat_snd_and_iInf_ker_eq_of_isCutOutAt.md#frag-eaf84b91)
@@ -67,7 +68,7 @@ lemma isCutOut_of_isCutOutAt {J I K : Type} {S : Scheme} {r i : ℕ} {σ : ℕ �
     IsCutOut r i σ c (fun a : I ↦ φ.hom ∘ fun j : J ↦ (P a).transition (l a) j R s)
       (⨅ v ∈ {v ∈ Z | v c ≠ 0}, RingHom.ker (MvPolynomial.eval fun j : J ↦ v j / v c)) := by
 ```
-<sub>`frag:7b68069b` · L546–556 · uses [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`IsCutOutAt`](18-IsCutOutAt.md#frag-2f67d902), [`IsCutOut`](05-IsCutOut.md#frag-9e81f47f)</sub>
+<sub>`frag:7b68069b` · L546–556 · uses [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`IsCutOutAt`](18-IsCutOutAt.md#frag-2f67d902), [`IsCutOut`](05-IsCutOut.md#frag-9e81f47f), [`IsLinearSystem`](../../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

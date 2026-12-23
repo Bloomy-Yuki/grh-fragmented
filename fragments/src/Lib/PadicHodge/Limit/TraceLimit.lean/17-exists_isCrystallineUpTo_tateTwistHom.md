@@ -38,7 +38,9 @@ content_hash: 01d2a5af2c82
 
 **Depends on:**
 - [`IsTraceLimit`](14-IsTraceLimit.md#frag-65ef39b6)
-- [`PadicPlaceEmbedding`, `decompRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`_root_.New.GalRep`, `PadicPlaceEmbedding`, `decompRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`ClosurePlace`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`IsCrystallineUpTo`](../CrystallineLimit.lean/03-IsCrystallineUpTo.md#frag-f8d31525) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`viaGroupRing`, `groupRingHom`](../CrystallineLimit.lean/07-groupRingHom-and-1-more.md#frag-d356e651) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`tateTwistHom`](10-tateTwistHom.md#frag-965c5766)
@@ -46,8 +48,8 @@ content_hash: 01d2a5af2c82
 - [`finite_setOf_jump_ne_zero`](12-finite_setOf_jump_ne_zero.md#frag-d8d402cd)
 - [`finite_setOf_jump_approx_ne_zero`](16-finite_setOf_jump_approx_ne_zero.md#frag-b0a42758)
 - [`isCrystallineUpTo_tateTwistHom`](13-isCrystallineUpTo_tateTwistHom.md#frag-bb97b82b)
+- [`IsAdmissible.tate_twist`](../../Crystalline/Basic.lean/36-IsAdmissible.tate_twist.md#frag-e065f9a7) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`viaGroupRing_tateTwistHom`](11-viaGroupRing_tateTwistHom.md#frag-7d9bea9e)
-- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`eventually_norm_trace_sub_le`](15-_root_.New.Period.nonempty_adicBasis_span_natCast-and-1-more.md#frag-3b20e854)
 - [`IsCrystalline`](../../Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-286170b5) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`isCrystalline_of_trace_limit`](../CrystallineLimit.lean/18-isCrystalline_of_trace_limit.md#frag-731acb55) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
@@ -76,7 +78,7 @@ lemma exists_isCrystallineUpTo_tateTwistHom (h : IsTraceLimit r A F a ρ)
     ∃ d : ℕ, IsCrystallineUpTo (2 * d) (viaGroupRing (tateTwistHom A d) ⟨r⟩) ∧
       ∀ (η : I) (i : ι η), IsCrystallineUpTo (2 * d) (viaGroupRing (tateTwistHom A d) (ρ η i)) := by
 ```
-<sub>`frag:b9d9eb02` · L578–585 · uses [`IsTraceLimit`](14-IsTraceLimit.md#frag-65ef39b6), [`PadicPlaceEmbedding`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`IsCrystallineUpTo`](../CrystallineLimit.lean/03-IsCrystallineUpTo.md#frag-f8d31525), [`viaGroupRing`](../CrystallineLimit.lean/07-groupRingHom-and-1-more.md#frag-d356e651), [`tateTwistHom`](10-tateTwistHom.md#frag-965c5766)</sub>
+<sub>`frag:b9d9eb02` · L578–585 · uses [`IsTraceLimit`](14-IsTraceLimit.md#frag-65ef39b6), [`_root_.New.GalRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`PadicPlaceEmbedding`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`IsCrystallineUpTo`](../CrystallineLimit.lean/03-IsCrystallineUpTo.md#frag-f8d31525), [`viaGroupRing`](../CrystallineLimit.lean/07-groupRingHom-and-1-more.md#frag-d356e651) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +120,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨d, isCrystallineUpTo_tateTwistHom h_limit fun γ k hk ↦ hd_bound ⟨k, .inl ⟨γ, hk⟩, rfl⟩,
     h_approx⟩
 ```
-<sub>`frag:e6a59c6d` · L587–608 · uses [`jump`](../../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`decompRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`finite_setOf_jump_ne_zero`](12-finite_setOf_jump_ne_zero.md#frag-d8d402cd), [`finite_setOf_jump_approx_ne_zero`](16-finite_setOf_jump_approx_ne_zero.md#frag-b0a42758), [`IsCrystallineUpTo`](../CrystallineLimit.lean/03-IsCrystallineUpTo.md#frag-f8d31525), [`viaGroupRing`](../CrystallineLimit.lean/07-groupRingHom-and-1-more.md#frag-d356e651), [`tateTwistHom`](10-tateTwistHom.md#frag-965c5766), [`isCrystallineUpTo_tateTwistHom`](13-isCrystallineUpTo_tateTwistHom.md#frag-bb97b82b) +6 more</sub>
+<sub>`frag:e6a59c6d` · L587–608 · uses [`jump`](../../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`decompRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`_root_.New.GalRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`finite_setOf_jump_ne_zero`](12-finite_setOf_jump_ne_zero.md#frag-d8d402cd), [`finite_setOf_jump_approx_ne_zero`](16-finite_setOf_jump_approx_ne_zero.md#frag-b0a42758) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

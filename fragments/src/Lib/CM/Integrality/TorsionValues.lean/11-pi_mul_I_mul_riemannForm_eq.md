@@ -37,7 +37,9 @@ content_hash: f7410a9d42c4
 **Source:** [`src/Lib/CM/Integrality/TorsionValues.lean` L183–192](../../../../../../src/Lib/CM/Integrality/TorsionValues.lean#L183-L192) · **File overview:** [TorsionValues.lean](README.md)
 
 **Depends on:**
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`riemannForm_hermitianForm`](../../Sigma/Basic.lean/06-sigmaSign_neg-and-5-more.md#frag-6ddcdb88) · `src/Lib/CM/Sigma/Basic.lean`
+- [`RealComplexForm.riemannForm`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
 - [`torsionValue_twistedTranslate`](12-torsionValue_twistedTranslate.md#frag-7ac827c8)
@@ -64,7 +66,7 @@ lemma pi_mul_I_mul_riemannForm_eq (n : ℕ) (u v : ℂ) :
   push_cast
   ring
 ```
-<sub>`frag:8502abf9` · L183–192 · uses [`riemannForm_hermitianForm`](../../Sigma/Basic.lean/06-sigmaSign_neg-and-5-more.md#frag-6ddcdb88)</sub>
+<sub>`frag:8502abf9` · L183–192 · uses [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`riemannForm_hermitianForm`](../../Sigma/Basic.lean/06-sigmaSign_neg-and-5-more.md#frag-6ddcdb88), [`RealComplexForm.riemannForm`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

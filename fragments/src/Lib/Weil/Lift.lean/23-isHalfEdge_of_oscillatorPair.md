@@ -38,9 +38,11 @@ content_hash: 8693aa42ecab
 **Depends on:**
 - [`FockDualPair`](../../DiscreteSeries/Theta/FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`_root_.New.OscillatorPair`](../Fock/OscillatorPair.lean/21-_root_.New.OscillatorPair.md#frag-277684b2) · `src/Lib/Weil/Fock/OscillatorPair.lean`
-- [`IsJointHarmonic`](../../DiscreteSeries/Theta/FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`USign`](../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`fockSpace`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f) · `src/Lib/Weil/Fock/Basic.lean`
+- [`IsJointHarmonic`](../../DiscreteSeries/Theta/FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`GInf`, `G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`IsHalfEdge`](14-IsHalfEdge.md#frag-787a78a3)
 - [`typeKernel`, `realConv`](../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`polyVector`](../Fock/Basic.lean/26-polyVector.md#frag-5dc10160) · `src/Lib/Weil/Fock/Basic.lean`
@@ -49,15 +51,22 @@ content_hash: 8693aa42ecab
 - [`isCuspKernel_typeKernel_neg_of_isJointHarmonic`](19-isCuspKernel_typeKernel_neg_of_isJointHarmonic.md#frag-a2478a77)
 - [`integral_fockInner_mul_typeKernel_ne_zero`](22-integral_fockInner_mul_typeKernel_ne_zero.md#frag-a6cde36c)
 - [`toHCParam`](../../DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-2ec4c80d) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
-- [`USign`](../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`integral_mul_lift_eq_lift_piTensor`](21-integral_mul_lift_eq_lift_piTensor.md#frag-c851d9cc)
+- [`isForm_realConv`](../../Adelic/AutomorphicForms/Cuspidality.lean/36-isForm_realConv.md#frag-c39623ee) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`isCuspKernel_typeKernel`](../../Adelic/AutomorphicForms/RealConvolution.lean/07-isCuspKernel_typeKernel.md#frag-c081ccb4) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
+- [`continuous_lift`](../DualPair/ThetaLiftConvergence.lean/22-continuous_lift.md#frag-a93b3dd2) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
+- [`fixesLeft_lift`](../DualPair/ThetaLiftConvergence.lean/15-isModerate-and-1-more.md#frag-fc4184ed) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`Bumps`](../../DiscreteSeries/FlenstedJensen/RightDerivatives.lean/20-Bumps-and-1-more.md#frag-81203c6f) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
 - [`bumpProduct`](../../Adelic/AutomorphicForms/RealConvolution.lean/02-bumpProduct.md#frag-d3d0835a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`𝒮`](../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`exists_clm_lift`](../DualPair/ThetaLiftConvergence.lean/21-exists_clm_lift.md#frag-f175dda4) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`integrable_bump_inv_smul`](../../DiscreteSeries/FlenstedJensen/RightDerivatives.lean/22-integrable_bump_inv_smul.md#frag-60b23af3) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
-- [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`piTensor_polyVector`](../Fock/Basic.lean/34-piTensor_apply-and-2-more.md#frag-4b605628) · `src/Lib/Weil/Fock/Basic.lean`
+- [`HasLargeGap`](../../DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`integrable_dsKernel_mul_norm_pow`](../../DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/21-integrable-and-3-more.md#frag-737d53e0) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`integratedRep_integratedRep_eq_self`](../../DiscreteSeries/Theta/LocalCorrespondence.lean/24-integratedRep_integratedRep_eq_self.md#frag-9eb8b081) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
+- [`HCParam.HasLargeGap.isIdempotentKernel_dsKernel`](../../DiscreteSeries/Rigidity/KernelFixes.lean/08-HCParam.HasLargeGap.isIdempotentKernel_dsKernel.md#frag-d9952a78) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`exists_bump_integratedRep_eq`](../../DiscreteSeries/Theta/LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-ed69ba6b) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 
 **Used by:**
 - [`isEdge_of_isJointHarmonic`](24-isEdge_of_isJointHarmonic.md#frag-9686c618)
@@ -86,7 +95,7 @@ theorem isHalfEdge_of_oscillatorPair {T : InfinitePlace E → FockDualPair s t �
     IsHalfEdge Ω (typeKernel (-l) s) (typeKernel l' t)
       (piTensor fun w : InfinitePlace E ↦ polyVector η (Φ w)) := by
 ```
-<sub>`frag:f94b9e1b` · L658–670 · uses [`FockDualPair`](../../DiscreteSeries/Theta/FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`_root_.New.OscillatorPair`](../Fock/OscillatorPair.lean/21-_root_.New.OscillatorPair.md#frag-277684b2), [`IsJointHarmonic`](../../DiscreteSeries/Theta/FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c), [`fockSpace`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`IsHalfEdge`](14-IsHalfEdge.md#frag-787a78a3), [`typeKernel`](../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`polyVector`](../Fock/Basic.lean/26-polyVector.md#frag-5dc10160)</sub>
+<sub>`frag:f94b9e1b` · L658–670 · uses [`FockDualPair`](../../DiscreteSeries/Theta/FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`_root_.New.OscillatorPair`](../Fock/OscillatorPair.lean/21-_root_.New.OscillatorPair.md#frag-277684b2), [`USign`](../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`fockSpace`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`IsJointHarmonic`](../../DiscreteSeries/Theta/FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`IsHalfEdge`](14-IsHalfEdge.md#frag-787a78a3) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -162,7 +171,7 @@ TODO(agent): one line saying what this block is.
 
 end Oscillator
 ```
-<sub>`frag:5dd51ee9` · L672–727 · uses [`fockSpace`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`integratedRep`](../../DiscreteSeries/Rigidity/KernelFixes.lean/03-integratedRep.md#frag-492dffd6), [`IsCuspKernel`](../../Adelic/AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`typeKernel`](../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`isCuspKernel_typeKernel_neg_of_isJointHarmonic`](19-isCuspKernel_typeKernel_neg_of_isJointHarmonic.md#frag-a2478a77), [`integral_fockInner_mul_typeKernel_ne_zero`](22-integral_fockInner_mul_typeKernel_ne_zero.md#frag-a6cde36c), [`G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`polyVector`](../Fock/Basic.lean/26-polyVector.md#frag-5dc10160) +12 more</sub>
+<sub>`frag:5dd51ee9` · L672–727 · uses [`fockSpace`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`integratedRep`](../../DiscreteSeries/Rigidity/KernelFixes.lean/03-integratedRep.md#frag-492dffd6), [`USign`](../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`IsCuspKernel`](../../Adelic/AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a), [`typeKernel`](../../Adelic/AutomorphicForms/Basic.lean/02-typeKernel-and-2-more.md#frag-227acfd4), [`isCuspKernel_typeKernel_neg_of_isJointHarmonic`](19-isCuspKernel_typeKernel_neg_of_isJointHarmonic.md#frag-a2478a77), [`integral_fockInner_mul_typeKernel_ne_zero`](22-integral_fockInner_mul_typeKernel_ne_zero.md#frag-a6cde36c), [`G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) +21 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

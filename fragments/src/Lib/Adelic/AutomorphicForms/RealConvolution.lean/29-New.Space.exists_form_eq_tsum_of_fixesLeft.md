@@ -121,7 +121,7 @@ TODO(agent): one line saying what this block is.
   simp only [h_termwise]
   exact exists_form_eq_realConv K ⟨by fun_prop, M.toReal, h_bounded⟩ h_invariant h_level he
 ```
-<sub>`frag:770efb04` · L622–639 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`New.hasSum_integral_of_lintegral_tsum_lt_top`](../../QuotientMeasure/IwasawaUnfolding.lean/05-New.hasSum_integral_of_lintegral_tsum_lt_top.md#frag-0a2d2992), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Space.exists_form_eq_realConv`](19-Space.exists_form_eq_realConv.md#frag-00b74bc0)</sub>
+<sub>`frag:770efb04` · L622–639 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`New.hasSum_integral_of_lintegral_tsum_lt_top`](../../QuotientMeasure/IwasawaUnfolding.lean/05-New.hasSum_integral_of_lintegral_tsum_lt_top.md#frag-0a2d2992), [`Space.exists_form_eq_realConv`](19-Space.exists_form_eq_realConv.md#frag-00b74bc0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

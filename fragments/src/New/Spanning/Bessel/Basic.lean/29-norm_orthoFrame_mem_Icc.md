@@ -37,6 +37,8 @@ content_hash: 6496c2ec10f4
 
 **Depends on:**
 - [`besselLength`](02-besselLength.md#frag-39c24e8b)
+- [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`orthoFrame`](22-orthoFrame-and-1-more.md#frag-ce55e98e)
 - [`RealPlace.exists_norm_le_of_besselLength_le`](11-RealPlace.exists_norm_le_of_besselLength_le.md#frag-5a3e396e)
 - [`orthoFrame_besselS_mul`](25-orthoFrame_besselS_mul.md#frag-16532c10)
@@ -64,7 +66,7 @@ have length between `M⁻¹` and `M`. -/
 theorem norm_orthoFrame_mem_Icc (h_size : besselLength y ≤ M) :
     ‖orthoFrame y a‖ ∈ Set.Icc M⁻¹ M := by
 ```
-<sub>`frag:40539e33` · L460–464 · uses [`besselLength`](02-besselLength.md#frag-39c24e8b), [`orthoFrame`](22-orthoFrame-and-1-more.md#frag-ce55e98e)</sub>
+<sub>`frag:40539e33` · L460–464 · uses [`besselLength`](02-besselLength.md#frag-39c24e8b), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`orthoFrame`](22-orthoFrame-and-1-more.md#frag-ce55e98e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +93,7 @@ TODO(agent): one line saying what this block is.
   · grw [inv_le_iff_one_le_mul₀' hM, ← h_norm, ← one_le_norm_mul_norm_orthoFrame]
   · grw [norm_orthoFrame_le, norm_frameVector_le, h_norm]
 ```
-<sub>`frag:374e4310` · L466–472 · uses [`RealPlace.exists_norm_le_of_besselLength_le`](11-RealPlace.exists_norm_le_of_besselLength_le.md#frag-5a3e396e), [`orthoFrame_besselS_mul`](25-orthoFrame_besselS_mul.md#frag-16532c10), [`_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-6b2d27f5), [`one_le_norm_mul_norm_orthoFrame`](27-one_le_norm_mul_norm_orthoFrame.md#frag-5870df18), [`norm_orthoFrame_le`](26-norm_orthoFrame_le.md#frag-15993535), [`norm_frameVector_le`](08-norm_frameVector_le.md#frag-45ca2447)</sub>
+<sub>`frag:374e4310` · L466–472 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`RealPlace.exists_norm_le_of_besselLength_le`](11-RealPlace.exists_norm_le_of_besselLength_le.md#frag-5a3e396e), [`orthoFrame_besselS_mul`](25-orthoFrame_besselS_mul.md#frag-16532c10), [`_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-6b2d27f5), [`one_le_norm_mul_norm_orthoFrame`](27-one_le_norm_mul_norm_orthoFrame.md#frag-5870df18), [`norm_orthoFrame_le`](26-norm_orthoFrame_le.md#frag-15993535), [`norm_frameVector_le`](08-norm_frameVector_le.md#frag-45ca2447)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

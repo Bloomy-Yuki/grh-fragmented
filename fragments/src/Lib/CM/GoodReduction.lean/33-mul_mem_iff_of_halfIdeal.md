@@ -39,6 +39,7 @@ content_hash: c66f72c294ab
 - [`quadGen`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb) · `src/Lib/CM/Sigma/Basic.lean`
 - [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`CMLattice.latticeModule`](02-CMLattice.latticeModule.md#frag-6a5fcd20)
+- [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`QuadField.scaledIdeal`](03-QuadField.scaledIdeal.md#frag-333f8d6b)
 - [`halfIdeal`](32-halfIdeal.md#frag-76f79d31)
 - [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
@@ -68,7 +69,7 @@ lemma mul_mem_iff_of_halfIdeal (hb : b = quadGen d ∨ b = conj (quadGen d)) {e 
     (hD : D.latticeModule = scaledIdeal d (c, halfIdeal e) * C.latticeModule) (z : ℂ) :
     c * z ∈ D.Λ ↔ z + b * C.t ∈ C.Λ ∨ z ∈ C.Λ := by
 ```
-<sub>`frag:3b412a5e` · L646–654 · uses [`quadGen`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`CMLattice.latticeModule`](02-CMLattice.latticeModule.md#frag-6a5fcd20), [`QuadField.scaledIdeal`](03-QuadField.scaledIdeal.md#frag-333f8d6b), [`halfIdeal`](32-halfIdeal.md#frag-76f79d31), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80)</sub>
+<sub>`frag:3b412a5e` · L646–654 · uses [`quadGen`](../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-1c1f16eb), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`CMLattice.latticeModule`](02-CMLattice.latticeModule.md#frag-6a5fcd20), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField.scaledIdeal`](03-QuadField.scaledIdeal.md#frag-333f8d6b), [`halfIdeal`](32-halfIdeal.md#frag-76f79d31), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +107,7 @@ TODO(agent): one line saying what this block is.
     · exact ⟨z + b * C.t, h, -(C.t + C.t), neg_mem C.two_t_mem, by ring⟩
     · exact ⟨z, h, 0, zero_mem C.Λ, by ring⟩
 ```
-<sub>`frag:8334afff` · L656–673 · uses [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`QuadField.scaledIdeal`](03-QuadField.scaledIdeal.md#frag-333f8d6b), [`halfIdeal`](32-halfIdeal.md#frag-76f79d31), [`CMLattice.latticeModule`](02-CMLattice.latticeModule.md#frag-6a5fcd20), [`mul_mem_or_mul_sub_t_mem`](../Sigma/ThetaSections.lean/29-mul_mem_or_mul_sub_t_mem.md#frag-68f5d733), [`isOrderTwo_mul_t`](30-isOrderTwo_mul_t.md#frag-10ba493e)</sub>
+<sub>`frag:8334afff` · L656–673 · uses [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField.scaledIdeal`](03-QuadField.scaledIdeal.md#frag-333f8d6b), [`halfIdeal`](32-halfIdeal.md#frag-76f79d31), [`CMLattice.latticeModule`](02-CMLattice.latticeModule.md#frag-6a5fcd20), [`mul_mem_or_mul_sub_t_mem`](../Sigma/ThetaSections.lean/29-mul_mem_or_mul_sub_t_mem.md#frag-68f5d733), [`isOrderTwo_mul_t`](30-isOrderTwo_mul_t.md#frag-10ba493e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

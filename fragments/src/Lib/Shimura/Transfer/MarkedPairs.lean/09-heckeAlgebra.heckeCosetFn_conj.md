@@ -37,9 +37,10 @@ content_hash: c834b9c48e5c
 **Source:** [`src/Lib/Shimura/Transfer/MarkedPairs.lean` L196–210](../../../../../../src/Lib/Shimura/Transfer/MarkedPairs.lean#L196-L210) · **File overview:** [MarkedPairs.lean](README.md)
 
 **Depends on:**
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`heckeCosetFn`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-da297562) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`heckeAlgebra`](../../HeckeTower/HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`single_one_mem_levelSpace`](../../HeckeTower/HeckeData.lean/07-single_one_mem_levelSpace.md#frag-5f9a54e6) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`cosetFn`](../../HeckeTower/HeckeData.lean/04-cosetFn.md#frag-e8c5cfe4) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`_root_.Representation.coeff_ofMulAction_smul`](08-_root_.Representation.coeff_ofMulAction_smul.md#frag-ff685bba)
@@ -63,7 +64,7 @@ Hecke algebra takes the same value at the cosets of `x⁻¹ g x` and of `g`. -/
 lemma heckeAlgebra.heckeCosetFn_conj (hx_level : x ∈ levelGU n 𝔑) :
     heckeCosetFn f (x⁻¹ * g * x) = heckeCosetFn f g := by
 ```
-<sub>`frag:11c61b94` · L196–199 · uses [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`heckeCosetFn`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-da297562)</sub>
+<sub>`frag:11c61b94` · L196–199 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`heckeCosetFn`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-da297562), [`heckeAlgebra`](../../HeckeTower/HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ TODO(agent): one line saying what this block is.
     _ = (π x v).coeff (x • x⁻¹ • ↑g) := (Representation.coeff_ofMulAction_smul x v _).symm
     _ = heckeCosetFn f ↑g := by rw [h_fixed, smul_inv_smul, heckeCosetFn, cosetFn]
 ```
-<sub>`frag:7846fa9f` · L201–210 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`single_one_mem_levelSpace`](../../HeckeTower/HeckeData.lean/07-single_one_mem_levelSpace.md#frag-5f9a54e6), [`heckeCosetFn`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-da297562), [`cosetFn`](../../HeckeTower/HeckeData.lean/04-cosetFn.md#frag-e8c5cfe4), [`_root_.Representation.coeff_ofMulAction_smul`](08-_root_.Representation.coeff_ofMulAction_smul.md#frag-ff685bba)</sub>
+<sub>`frag:7846fa9f` · L201–210 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`levelGU`](../../HeckeTower/HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`heckeAlgebra`](../../HeckeTower/HeckeData.lean/24-heckeAlgebra.md#frag-6b2736b9), [`single_one_mem_levelSpace`](../../HeckeTower/HeckeData.lean/07-single_one_mem_levelSpace.md#frag-5f9a54e6), [`heckeCosetFn`](../../HeckeTower/HeckeData.lean/26-heckeCosetFn-and-2-more.md#frag-da297562), [`cosetFn`](../../HeckeTower/HeckeData.lean/04-cosetFn.md#frag-e8c5cfe4), [`_root_.Representation.coeff_ofMulAction_smul`](08-_root_.Representation.coeff_ofMulAction_smul.md#frag-ff685bba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

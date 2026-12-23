@@ -37,6 +37,8 @@ content_hash: a34948522b3f
 
 **Depends on:**
 - [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`chosenPlace`](22-signsW-and-3-more.md#frag-d3217e5a)
 - [`goodTuples`](10-goodTuples.md#frag-ae96b52a)
@@ -76,7 +78,7 @@ def goodTupleFamilies :
   (piFinset fun _ ↦ goodTuples (P.q₂ D.towerExp) (card D.RowIndex)).map
     (Equiv.piCurry fun i w ↦ Polynomial (ResField (D.chosenPlace ⟨i, w⟩))).symm.toEmbedding
 ```
-<sub>`frag:22faa0b4` · L388–397 · uses [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`chosenPlace`](22-signsW-and-3-more.md#frag-d3217e5a), [`goodTuples`](10-goodTuples.md#frag-ae96b52a), [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567), [`RowIndex`](18-fragment-and-5-more.md#frag-bdf1ebd4)</sub>
+<sub>`frag:22faa0b4` · L388–397 · uses [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`chosenPlace`](22-signsW-and-3-more.md#frag-d3217e5a), [`goodTuples`](10-goodTuples.md#frag-ae96b52a), [`q₂`](../../../Reduction/Data/FieldsAndPlaces.lean/13-K-and-1-more.md#frag-8d942567), [`RowIndex`](18-fragment-and-5-more.md#frag-bdf1ebd4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

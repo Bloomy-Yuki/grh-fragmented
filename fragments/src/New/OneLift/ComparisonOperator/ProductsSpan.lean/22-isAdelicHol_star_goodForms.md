@@ -37,6 +37,9 @@ content_hash: ff5e13e4785d
 
 **Depends on:**
 - [`goodForms`, `spaceW`, `principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9) · `src/New/UpperBound/Objects/Rows.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`IsAdelicHol`, `holomorphicData`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-f37f5cd6) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
 - [`orderW`, `conjHolomorphicWeight`](../ExchangeData.lean/16-orderW-and-2-more.md#frag-b34003e6) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -60,9 +63,10 @@ content_hash: ff5e13e4785d
 - [`isPosFirstOrder_orderW`](../ExchangeData.lean/28-isPosFirstOrder_orderW.md#frag-d7812df4) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`paramW_lt_of_orderW_lt`](../ExchangeData.lean/29-paramW_lt_of_orderW_lt.md#frag-faf8b3aa) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`normalizedDescent`](../../../UpperBound/Objects/AuxiliaryPair.lean/21-normalizedDescent.md#frag-a4acd2ba) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-- [`conjKernel`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-ebf2556c) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`conjKernel`, `fockPoly`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-ebf2556c) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`classSum`](../../../../Lib/Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`isAdelicHol_pairTheta`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/05-isAdelicHol_pairTheta.md#frag-00af171c) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
+- [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
 - [`eq_zero_of_integral_choiceFn_thetaKernelPairing`](24-eq_zero_of_integral_choiceFn_thetaKernelPairing.md#frag-fbfa1b9f)
@@ -89,7 +93,7 @@ lemma isAdelicHol_star_goodForms (F : D.goodForms (D.spaceW j)) :
     IsAdelicHol (orderW j) (conjHolomorphicWeight j) fun g : New.G D.E (D.signsW j) ↦
       star ((F : New.G D.E (D.signsW j) → ℂ) g) := by
 ```
-<sub>`frag:d08b32c2` · L762–772 · uses [`goodForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`IsAdelicHol`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-f37f5cd6), [`orderW`](../ExchangeData.lean/16-orderW-and-2-more.md#frag-b34003e6), [`conjHolomorphicWeight`](../ExchangeData.lean/16-orderW-and-2-more.md#frag-e477db18), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a)</sub>
+<sub>`frag:d08b32c2` · L762–772 · uses [`goodForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-443f50c9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`IsAdelicHol`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-f37f5cd6), [`orderW`](../ExchangeData.lean/16-orderW-and-2-more.md#frag-b34003e6), [`conjHolomorphicWeight`](../ExchangeData.lean/16-orderW-and-2-more.md#frag-e477db18) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -136,7 +140,7 @@ TODO(agent): one line saying what this block is.
     using!
     fun g ↦ .sum _ fun _ ↦ isAdelicHol_pairTheta (hol _) g
 ```
-<sub>`frag:91884ed5` · L774–800 · uses [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`Data.singleLift`](../../../Determinant/Norms/AdjointThetaLift.lean/10-Data.singleLift.md#frag-24e61d66), [`singleLift_injective`](../../../Determinant/Norms/AdjointThetaLift.lean/44-singleLift_injective.md#frag-5907ddf5), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a) +21 more</sub>
+<sub>`frag:91884ed5` · L774–800 · uses [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`spaceW`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0f1f847b), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`Data.singleLift`](../../../Determinant/Norms/AdjointThetaLift.lean/10-Data.singleLift.md#frag-24e61d66), [`singleLift_injective`](../../../Determinant/Norms/AdjointThetaLift.lean/44-singleLift_injective.md#frag-5907ddf5) +26 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

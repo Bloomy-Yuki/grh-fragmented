@@ -124,7 +124,7 @@ TODO(agent): one line saying what this block is.
 lemma finIdeleAbs_locIdele (x : (LocField w)ˣ) : finIdeleAbs (locIdele w x) = ‖x.val‖ := by
   simp +contextual [finIdeleAbs_apply, finprod_eq_single _ w]
 ```
-<sub>`frag:40008cb9` · L258–260 · uses [`LocField`](../Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`finIdeleAbs`](11-instance-IsCMField-E-IsStarStable-O-E-and-1-more.md#frag-e74ff80c), [`locIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`finIdeleAbs_apply`](#frag-5902387d)</sub>
+<sub>`frag:40008cb9` · L258–260 · uses [`LocField`](../Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`finIdeleAbs`](11-instance-IsCMField-E-IsStarStable-O-E-and-1-more.md#frag-e74ff80c), [`locIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`finIdeleAbs_apply`](#frag-5902387d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

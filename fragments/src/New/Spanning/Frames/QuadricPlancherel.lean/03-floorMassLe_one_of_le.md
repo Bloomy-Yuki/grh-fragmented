@@ -36,10 +36,13 @@ content_hash: e444d8d9719a
 **Source:** [`src/New/Spanning/Frames/QuadricPlancherel.lean` L101–113](../../../../../../src/New/Spanning/Frames/QuadricPlancherel.lean#L101-L113) · **File overview:** [QuadricPlancherel.lean](README.md)
 
 **Depends on:**
-- [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.n`, `Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`quadricMeasure`](../../../../Lib/General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-145da81f) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`Floors.hyperbolicGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-ba0b4a82) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FloorPairs`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/31-FloorPairs-and-1-more.md#frag-39c8b824) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
 - [`FloorMassLe`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-a0d142b8) · `src/New/Spanning/Frames/Correlations.lean`
 - [`floorMassLe_of_chart`](02-floorMassLe_of_chart.md#frag-75dbe7d7)
 - [`setLIntegral_map_floorBasis_le`](../QuadricVolumes.lean/06-setLIntegral_map_floorBasis_le.md#frag-9ebeaaec) · `src/New/Spanning/Frames/QuadricVolumes.lean`
@@ -70,7 +73,7 @@ lemma floorMassLe_one_of_le (b : Fin 𝔰.n) {M : ℝ≥0∞}
   refine (setLIntegral_map_floorBasis_le (j := 7) 1).trans ?_
   simpa using h_mass _
 ```
-<sub>`frag:8d30291e` · L101–113 · uses [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`quadricMeasure`](../../../../Lib/General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-145da81f), [`Floors.hyperbolicGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-ba0b4a82), [`FloorPairs`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/31-FloorPairs-and-1-more.md#frag-39c8b824), [`FloorMassLe`](../Correlations.lean/02-FloorMassLe-and-1-more.md#frag-a0d142b8), [`floorMassLe_of_chart`](02-floorMassLe_of_chart.md#frag-75dbe7d7), [`setLIntegral_map_floorBasis_le`](../QuadricVolumes.lean/06-setLIntegral_map_floorBasis_le.md#frag-9ebeaaec)</sub>
+<sub>`frag:8d30291e` · L101–113 · uses [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`quadricMeasure`](../../../../Lib/General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-145da81f), [`Floors.hyperbolicGram`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-ba0b4a82), [`FloorPairs`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/31-FloorPairs-and-1-more.md#frag-39c8b824), [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

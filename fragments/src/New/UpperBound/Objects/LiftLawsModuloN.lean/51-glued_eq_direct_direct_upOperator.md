@@ -39,8 +39,10 @@ content_hash: 7eef8304f903
 **Depends on:**
 - [`LiftLaw`](23-LiftLaw.md#frag-5de22410)
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851)
 - [`diagNInv`](11-diagNInv-and-2-more.md#frag-c23d2649)
+- [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825)
 - [`charDatum`, `lastColDatum`, `directDatum`, `mirrorDatum`](20-lastRowDatum-and-5-more.md#frag-0ec29bda)
 - [`primitiveVectors`](22-primitiveVectors.md#frag-6e2f937a)
 - [`upOperator`](15-upOperator.md#frag-1ac6c8aa)
@@ -49,7 +51,8 @@ content_hash: 7eef8304f903
 - [`mirror_eq_direct_upOperator`](48-mirror_eq_direct_upOperator.md#frag-87b77595)
 - [`upOperator_direct`](49-upOperator_direct.md#frag-53cc3bf3)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`compUpTo_gluedLift_eq_smul`](55-compUpTo_gluedLift_eq_smul.md#frag-2e60f189)
 <!-- /frag:links -->
 
 <a id="frag-895a3aec"></a>
@@ -78,7 +81,7 @@ lemma glued_eq_direct_direct_upOperator (H : LiftLaw π π' L γ) [DecidableEq n
       (#(primitiveVectors (P := P) (N := N) (n' ⊕ Unit)) • (γ' * γ)) •
         L' directDatum (L directDatum (upOperator π φ)) := by
 ```
-<sub>`frag:895a3aec` · L882–897 · uses [`LiftLaw`](23-LiftLaw.md#frag-5de22410), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851), [`diagNInv`](11-diagNInv-and-2-more.md#frag-c23d2649), [`charDatum`](20-lastRowDatum-and-5-more.md#frag-0ec29bda), [`lastColDatum`](20-lastRowDatum-and-5-more.md#frag-3501817f), [`primitiveVectors`](22-primitiveVectors.md#frag-6e2f937a), [`directDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57) +1 more</sub>
+<sub>`frag:895a3aec` · L882–897 · uses [`LiftLaw`](23-LiftLaw.md#frag-5de22410), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851), [`diagNInv`](11-diagNInv-and-2-more.md#frag-c23d2649), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`charDatum`](20-lastRowDatum-and-5-more.md#frag-0ec29bda), [`lastColDatum`](20-lastRowDatum-and-5-more.md#frag-3501817f) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +118,7 @@ end IsSplitLevel
 
 end
 ```
-<sub>`frag:9c17a4a2` · L899–915 · uses [`primitiveVectors`](22-primitiveVectors.md#frag-6e2f937a), [`directDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57), [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851), [`mem_ramified`](41-mem_ramified.md#frag-52771282), [`diagNInv`](11-diagNInv-and-2-more.md#frag-c23d2649), [`charDatum`](20-lastRowDatum-and-5-more.md#frag-0ec29bda), [`lastColDatum`](20-lastRowDatum-and-5-more.md#frag-3501817f), [`mirrorDatum`](20-lastRowDatum-and-5-more.md#frag-53a2d539) +4 more</sub>
+<sub>`frag:9c17a4a2` · L899–915 · uses [`primitiveVectors`](22-primitiveVectors.md#frag-6e2f937a), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`directDatum`](20-lastRowDatum-and-5-more.md#frag-280cee57), [`ramified`](18-ramified-and-1-more.md#frag-6f5ef851), [`mem_ramified`](41-mem_ramified.md#frag-52771282), [`diagNInv`](11-diagNInv-and-2-more.md#frag-c23d2649), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

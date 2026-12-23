@@ -37,6 +37,7 @@ content_hash: 1fb79f46c365
 
 **Depends on:**
 - [`IsAutomorphic`](04-IsAutomorphic.md#frag-3f6b5d41)
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
@@ -61,7 +62,7 @@ lemma IsAutomorphic.map₂ (hF : V.IsAutomorphic F) (hF' : V.IsAutomorphic F') (
     (hf : Continuous ↿f := by fun_prop) :
     V.IsAutomorphic fun g : G E s ↦ f (F g) (F' g) := by
 ```
-<sub>`frag:7de0d72e` · L143–150 · uses [`IsAutomorphic`](04-IsAutomorphic.md#frag-3f6b5d41), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba)</sub>
+<sub>`frag:7de0d72e` · L143–150 · uses [`IsAutomorphic`](04-IsAutomorphic.md#frag-3f6b5d41), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

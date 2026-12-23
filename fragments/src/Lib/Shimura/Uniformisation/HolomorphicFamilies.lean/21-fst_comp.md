@@ -43,7 +43,11 @@ content_hash: f88d01830184
 - [`landsIn`, `ofSection_eq`](19-landsIn-and-3-more.md#frag-4e591ddc)
 - [`isRegularOn_ofSection`](../../../General/Geometry/LineBundles.lean/17-isRegularOn_ofSection.md#frag-884a65d0) · `src/Lib/General/Geometry/LineBundles.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.Variety.eq_zero_of_fderiv_ofSection_eq_zero`](../../../General/Geometry/SmoothnessCriterion.lean/12-New.Variety.eq_zero_of_fderiv_ofSection_eq_zero.md#frag-58c6c12d) · `src/Lib/General/Geometry/SmoothnessCriterion.lean`
+- [`New.Variety.UniversalFamily.GraphClosure.isTangentPoly_localTerm_of_translate`](../../IntegralModel/TowerExistence.lean/04-New.Variety.UniversalFamily.GraphClosure.isTangentPoly_local.md#frag-4082c9dd) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`HolomorphicAt.isFirstOrderConst_of_nsmul`](28-HolomorphicAt.isFirstOrderConst_of_nsmul.md#frag-0d3f2f5b)
+- [`Uniformisation.hasSignature_iff`](29-Uniformisation.hasSignature_iff.md#frag-84412e20)
 <!-- /frag:links -->
 
 <a id="frag-b893a2c7"></a>

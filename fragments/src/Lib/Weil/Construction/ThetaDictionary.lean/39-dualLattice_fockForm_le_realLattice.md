@@ -48,6 +48,7 @@ content_hash: cc9c8a2b3be4
 - [`realImage_apply`](05-realImage_apply-and-1-more.md#frag-a5447372)
 - [`mem_idealLattice_iff_ratPhase`](16-mem_idealLattice_iff_ratPhase.md#frag-94e15b3f)
 - [`ratPhase`, `ratRiemannForm`](10-ratShift-and-2-more.md#frag-b1787524)
+- [`RealComplexForm.riemannForm`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
 - [`finrank_thetaSpace_realLattice`](40-finrank_thetaSpace_realLattice.md#frag-8d6c1eba)
@@ -105,7 +106,7 @@ TODO(agent): one line saying what this block is.
   rw [ratPhase, ratRiemannForm, h_rat, hk, exp_eq_one_iff]
   exact ⟨k, by simp [mul_comm, mul_left_comm]⟩
 ```
-<sub>`frag:be473a1d` · L630–644 · uses [`IsPosRiemann`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`fockForm`](02-fockForm.md#frag-a3428fec), [`isPosRiemann_fockForm`](04-isPosRiemann_fockForm.md#frag-b71a867b), [`IsAppellHumbert.exists_nsmul_mem_of_mem_dualLattice`](../../../Shimura/ComplexTheta/DimensionFormula.lean/24-IsAppellHumbert.exists_nsmul_mem_of_mem_dualLattice.md#frag-29c4cb84), [`idealLattice`](08-idealLattice.md#frag-0d187586), [`realImage`](../ThetaJets.lean/08-realImage.md#frag-45726507), [`mem_realLattice`](30-mem_realLattice.md#frag-67fa2953), [`realImage_apply`](05-realImage_apply-and-1-more.md#frag-a5447372) +3 more</sub>
+<sub>`frag:be473a1d` · L630–644 · uses [`IsPosRiemann`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`fockForm`](02-fockForm.md#frag-a3428fec), [`isPosRiemann_fockForm`](04-isPosRiemann_fockForm.md#frag-b71a867b), [`IsAppellHumbert.exists_nsmul_mem_of_mem_dualLattice`](../../../Shimura/ComplexTheta/DimensionFormula.lean/24-IsAppellHumbert.exists_nsmul_mem_of_mem_dualLattice.md#frag-29c4cb84), [`idealLattice`](08-idealLattice.md#frag-0d187586), [`realImage`](../ThetaJets.lean/08-realImage.md#frag-45726507), [`mem_realLattice`](30-mem_realLattice.md#frag-67fa2953), [`realImage_apply`](05-realImage_apply-and-1-more.md#frag-a5447372) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

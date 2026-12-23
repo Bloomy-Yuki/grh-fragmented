@@ -38,7 +38,8 @@ content_hash: fa16029b3e56
 
 **Depends on:** nothing else in this project.
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`amplitudeSum_besselS_one_eq_ite`](../../../../New/Spanning/Unfolding/AmplitudeSums.lean/37-amplitudeSum_besselS_one_eq_ite.md#frag-3be3395c) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
 <!-- /frag:links -->
 
 <a id="frag-4b77d316"></a>

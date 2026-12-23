@@ -37,6 +37,7 @@ content_hash: 18204074c678
 
 **Depends on:**
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`frameClass`](03-FrameClass-and-1-more.md#frag-7e8b20a0)
 - [`xFin`](../../Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`frameClass_eq_iff`](04-frameClass_eq_iff.md#frag-1c432401)
@@ -68,7 +69,7 @@ lemma frameClass_eq_iff_mem_orbit (γ δ : U V.J) :
   simp only [V.mem_U_one_iff_gram_eq gram_xFin, mem_orbit_conjAct, isConj_iff, Subtype.ext_iff,
     Subgroup.coe_mul, Subgroup.coe_inv, Subtype.exists, mem_U, exists_prop]
 ```
-<sub>`frag:130830f8` · L191–200 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`frameClass`](03-FrameClass-and-1-more.md#frag-7e8b20a0), [`xFin`](../../Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`frameClass_eq_iff`](04-frameClass_eq_iff.md#frag-1c432401), [`mem_U_one_iff_gram_eq`](06-mem_U_one_iff_gram_eq.md#frag-106f0a6f), [`gram_xFin`](../../../Weil/Periods/Grading.lean/43-gram_xFin.md#frag-ba9c5126), [`mem_U`](../../../General/Groups/CongruenceSubgroups.lean/20-mem_U.md#frag-a5e5dfa5)</sub>
+<sub>`frag:130830f8` · L191–200 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`frameClass`](03-FrameClass-and-1-more.md#frag-7e8b20a0), [`xFin`](../../Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`frameClass_eq_iff`](04-frameClass_eq_iff.md#frag-1c432401), [`mem_U_one_iff_gram_eq`](06-mem_U_one_iff_gram_eq.md#frag-106f0a6f), [`gram_xFin`](../../../Weil/Periods/Grading.lean/43-gram_xFin.md#frag-ba9c5126), [`mem_U`](../../../General/Groups/CongruenceSubgroups.lean/20-mem_U.md#frag-a5e5dfa5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

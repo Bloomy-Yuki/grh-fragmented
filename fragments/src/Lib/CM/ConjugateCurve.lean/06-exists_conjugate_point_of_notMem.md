@@ -36,9 +36,9 @@ content_hash: 9f7a0df662f8
 **Source:** [`src/Lib/CM/ConjugateCurve.lean` L163–200](../../../../../src/Lib/CM/ConjugateCurve.lean#L163-L200) · **File overview:** [ConjugateCurve.lean](README.md)
 
 **Depends on:**
+- [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`Λ`, `θ`, `translatedYThetaCube`, `translatedX`, `translatedY`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 - [`weierstrass_equation`](../Sigma/ThetaSections.lean/15-weierstrass_equation.md#frag-8139a0b5) · `src/Lib/CM/Sigma/ThetaSections.lean`
-- [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`g₃_eq`](../Sigma/ThetaSections.lean/12-g3_eq-and-4-more.md#frag-7ef3081d) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`sigma_sq_eq_and_translatedYThetaCube_eq`](../Sigma/ThetaSections.lean/24-sigma_sq_eq_and_translatedYThetaCube_eq.md#frag-ca4ae7cf) · `src/Lib/CM/Sigma/ThetaSections.lean`
 
@@ -67,7 +67,7 @@ lemma exists_conjugate_point_of_notMem (ha₁ : C'.a₁ = σ C.a₁) {z : ℂ} (
       C'.σ z ^ 2 = μ ^ 2 * σ (C.σ u ^ 2) ∧
       C'.translatedYThetaCube z = μ ^ 3 * σ (C.translatedYThetaCube u) := by
 ```
-<sub>`frag:05bb8734` · L163–173 · uses [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedYThetaCube`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3)</sub>
+<sub>`frag:05bb8734` · L163–173 · uses [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedYThetaCube`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-9c2297b3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +113,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨w - C.t, C'.θ z / σ (C.θ (w - C.t)), div_ne_zero hθz hθu, (div_mul_cancel₀ _ hθu).symm,
     by simp [hσ_z, hσ_u, hx, field], by simp [hG_z, hG_u, hy, field]⟩
 ```
-<sub>`frag:60a08fd0` · L175–200 · uses [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`translatedX`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`translatedY`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`weierstrass_equation`](../Sigma/ThetaSections.lean/15-weierstrass_equation.md#frag-8139a0b5), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`g₃_eq`](../Sigma/ThetaSections.lean/12-g3_eq-and-4-more.md#frag-7ef3081d), [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`sigma_sq_eq_and_translatedYThetaCube_eq`](../Sigma/ThetaSections.lean/24-sigma_sq_eq_and_translatedYThetaCube_eq.md#frag-ca4ae7cf)</sub>
+<sub>`frag:60a08fd0` · L175–200 · uses [`Λ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`translatedX`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`translatedY`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`weierstrass_equation`](../Sigma/ThetaSections.lean/15-weierstrass_equation.md#frag-8139a0b5), [`g₃_eq`](../Sigma/ThetaSections.lean/12-g3_eq-and-4-more.md#frag-7ef3081d), [`θ`](../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`sigma_sq_eq_and_translatedYThetaCube_eq`](../Sigma/ThetaSections.lean/24-sigma_sq_eq_and_translatedYThetaCube_eq.md#frag-ca4ae7cf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

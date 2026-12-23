@@ -39,7 +39,6 @@ content_hash: ecfb10a69a29
 - [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`HeckeChar`, `AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-0215137d) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`𝔸`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`AutChar.baseChange`](../Basic.lean/06-AutChar.baseChange.md#frag-9990e820) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`divStar_surjective`](../Basic.lean/17-divStar_surjective.md#frag-d69722f7) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`divStar_eq_one_iff`, `divStar_eq_iff`](02-divStar_eq_iff-and-1-more.md#frag-73fb7194)
 - [`star_toAdele`](../../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-f0020a54) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -67,7 +66,7 @@ the ideles fixed by conjugation, is a base change from `[U(1)]`: `ξ(y) = ν(y /
 theorem HeckeChar.exists_baseChange_eq {ξ : HeckeChar E}
     (h_fixed : ∀ x : (𝔸 E)ˣ, star x = x → ξ.val x = 1) : ∃ ν : AutChar E, ν.baseChange = ξ := by
 ```
-<sub>`frag:efc023af` · L41–47 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`HeckeChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-0215137d), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`AutChar.baseChange`](../Basic.lean/06-AutChar.baseChange.md#frag-9990e820)</sub>
+<sub>`frag:efc023af` · L41–47 · uses [`WeilData`](../../../Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`HeckeChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-0215137d), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`AutChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

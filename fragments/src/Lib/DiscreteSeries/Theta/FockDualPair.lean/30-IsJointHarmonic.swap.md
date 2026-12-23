@@ -38,6 +38,7 @@ content_hash: 119cc75c30b5
 **Depends on:**
 - [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsJointHarmonic`](26-IsJointHarmonic.md#frag-cf6dfc8c)
+- [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7)
 - [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720)
 
 **Used by:**
@@ -65,7 +66,7 @@ theorem IsJointHarmonic.swap [Fintype ι] {l' : HCParam ε'} {l : HCParam ε} {P
     (hP : IsJointHarmonic T l l' P) : IsJointHarmonic T.swap l' l P :=
   ⟨hP.toIsMatch.swap, hP.isJointHighest.swap⟩
 ```
-<sub>`frag:e8bb1ec6` · L541–549 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsJointHarmonic`](26-IsJointHarmonic.md#frag-cf6dfc8c), [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720)</sub>
+<sub>`frag:e8bb1ec6` · L541–549 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsJointHarmonic`](26-IsJointHarmonic.md#frag-cf6dfc8c), [`FockDualPair`](07-FockDualPair.md#frag-e563c7a7), [`swap`](08-FockDualPair.std-and-1-more.md#frag-b55c8720)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

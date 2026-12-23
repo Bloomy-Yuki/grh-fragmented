@@ -38,6 +38,7 @@ content_hash: 8212d25d2ca0
 
 **Depends on:**
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`matrixAt`](36-matrixAt.md#frag-6b1fbfe1)
 - [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
@@ -70,7 +71,7 @@ lemma idem_smul_eq_of_matrixAt_eq {x y : n × r → 𝔸f E}
   · rw [← matrixAt_apply, ← matrixAt_apply (x := y), h_eq j]
   · rw [idem_of_notMem hw, zero_mul, zero_mul]
 ```
-<sub>`frag:ec1fcac0` · L846–856 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`matrixAt`](36-matrixAt.md#frag-6b1fbfe1), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`matrixAt_apply`](37-matrixAt_apply-and-2-more.md#frag-984742bf), [`idem_of_notMem`](../../../../Lib/Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-cc3a712f)</sub>
+<sub>`frag:ec1fcac0` · L846–856 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`matrixAt`](36-matrixAt.md#frag-6b1fbfe1), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`matrixAt_apply`](37-matrixAt_apply-and-2-more.md#frag-984742bf), [`idem_of_notMem`](../../../../Lib/Adelic/Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-cc3a712f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

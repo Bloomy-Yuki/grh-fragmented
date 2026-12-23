@@ -39,11 +39,15 @@ content_hash: b27d3d9ba3ad
 **Source:** [`src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean` L310–324](../../../../../../src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean#L310-L324) · **File overview:** [KummerChartDeRham.lean](README.md)
 
 **Depends on:**
+- [`galMonoid`](02-galMonoid-and-1-more.md#frag-5e6724ad)
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`phiInvToBdR`](12-phiInvToBdR-and-1-more.md#frag-3fcd5eac)
+- [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`smul_phi_pow_comm`](10-smul_phi_pow_comm-and-3-more.md#frag-30b96024)
+- [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`hodgeFil`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e) · `src/Lib/PadicHodge/TateSen.lean`
 - [`smul_mem_hodgeFil`](13-phiInvToBdR_eq_zero_iff-and-1-more.md#frag-1e81d4b3)
-- [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`algebraMap_mem_hodgeFil_one_iff`](../../TateSen.lean/14-algebraMap_mem_hodgeFil_one_iff.md#frag-f06dcebe) · `src/Lib/PadicHodge/TateSen.lean`
 - [`frobE_dvd_iff`](../Charts.lean/44-frobE_dvd_iff.md#frag-5b205c5f) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`KummerChart.thetaPhiInv_phi_pow`](../KummerChartExistence.lean/12-KummerChart.thetaPhiInv_phi_pow.md#frag-b37b3564) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
@@ -75,7 +79,7 @@ BdR. -/
 @[simp] lemma smul_phiInvToBdR : g • phiInvToBdR a r = phiInvToBdR a (g • r) := by
   simp [phiInvToBdR, eq_inv_smul_iff, ← smul_phi_pow_comm]
 ```
-<sub>`frag:b2e6720c` · L310–313 · uses [`phiInvToBdR`](12-phiInvToBdR-and-1-more.md#frag-3fcd5eac), [`smul_phi_pow_comm`](10-smul_phi_pow_comm-and-3-more.md#frag-30b96024)</sub>
+<sub>`frag:b2e6720c` · L310–313 · uses [`galMonoid`](02-galMonoid-and-1-more.md#frag-5e6724ad), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`phiInvToBdR`](12-phiInvToBdR-and-1-more.md#frag-3fcd5eac), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`smul_phi_pow_comm`](10-smul_phi_pow_comm-and-3-more.md#frag-30b96024)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +101,7 @@ TODO(agent): one line saying what this block is.
 lemma galMonoid_smul_mem_hodgeFil (hx : x ∈ hodgeFil n) : g • x ∈ hodgeFil n :=
   smul_mem_hodgeFil _ hx
 ```
-<sub>`frag:01805d10` · L316–317 · uses [`hodgeFil`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e), [`smul_mem_hodgeFil`](13-phiInvToBdR_eq_zero_iff-and-1-more.md#frag-1e81d4b3)</sub>
+<sub>`frag:01805d10` · L316–317 · uses [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`hodgeFil`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e), [`galMonoid`](02-galMonoid-and-1-more.md#frag-5e6724ad), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`smul_mem_hodgeFil`](13-phiInvToBdR_eq_zero_iff-and-1-more.md#frag-1e81d4b3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +126,7 @@ lemma phiInvToBdR_mem_hodgeFil_one_iff :
     phiInvToBdR a r ∈ hodgeFil 1 ↔ (k.frobE a : Ainf) ∣ r :=
   algebraMap_mem_hodgeFil_one_iff.trans (by simp [frobE_dvd_iff, ← thetaPhiInv_phi_pow a])
 ```
-<sub>`frag:ed7d7e2b` · L320–324 · uses [`phiInvToBdR`](12-phiInvToBdR-and-1-more.md#frag-3fcd5eac), [`hodgeFil`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`algebraMap_mem_hodgeFil_one_iff`](../../TateSen.lean/14-algebraMap_mem_hodgeFil_one_iff.md#frag-f06dcebe), [`frobE_dvd_iff`](../Charts.lean/44-frobE_dvd_iff.md#frag-5b205c5f), [`KummerChart.thetaPhiInv_phi_pow`](../KummerChartExistence.lean/12-KummerChart.thetaPhiInv_phi_pow.md#frag-b37b3564)</sub>
+<sub>`frag:ed7d7e2b` · L320–324 · uses [`phiInvToBdR`](12-phiInvToBdR-and-1-more.md#frag-3fcd5eac), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`hodgeFil`](../../TateSen.lean/11-tUnit-and-1-more.md#frag-bfb76c4e), [`algebraMap_mem_hodgeFil_one_iff`](../../TateSen.lean/14-algebraMap_mem_hodgeFil_one_iff.md#frag-f06dcebe), [`frobE_dvd_iff`](../Charts.lean/44-frobE_dvd_iff.md#frag-5b205c5f), [`KummerChart.thetaPhiInv_phi_pow`](../KummerChartExistence.lean/12-KummerChart.thetaPhiInv_phi_pow.md#frag-b37b3564)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

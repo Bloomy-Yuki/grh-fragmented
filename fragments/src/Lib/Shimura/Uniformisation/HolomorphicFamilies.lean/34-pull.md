@@ -37,6 +37,8 @@ content_hash: ed11ec5171bd
 
 **Depends on:**
 - [`HasThetaCoords`](10-HasThetaCoords.md#frag-92d40582)
+- [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`pull`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`riemannForm_def`](../../ComplexTheta/AppellHumbertData.lean/08-riemannForm_def.md#frag-fc5d4edb) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
@@ -66,7 +68,7 @@ lemma pull (h : HasThetaCoords L e N B χ θ) {S' : AlgebraicGeometry.Scheme} {L
     (he : ∀ z : V', e (F z) = e' z ≫ f) (hF : ∀ l ∈ L', F l ∈ L) :
     HasThetaCoords L' e' (N.pull f) (B.pullForm F) (χ ∘ F) (θ ∘ F) where
 ```
-<sub>`frag:182edb03` · L884–892 · uses [`HasThetaCoords`](10-HasThetaCoords.md#frag-92d40582), [`pull`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357)</sub>
+<sub>`frag:182edb03` · L884–892 · uses [`HasThetaCoords`](10-HasThetaCoords.md#frag-92d40582), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`pull`](../../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ TODO(agent): one line saying what this block is.
   hasFieldCoords z := show N.IsHomogeneousCoords (e' z ≫ f) (θ (F z)) by
     simpa only [he z] using h.hasFieldCoords (F z)
 ```
-<sub>`frag:b104cf52` · L894–904 · uses [`riemannForm_def`](../../ComplexTheta/AppellHumbertData.lean/08-riemannForm_def.md#frag-fc5d4edb), [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0)</sub>
+<sub>`frag:b104cf52` · L894–904 · uses [`riemannForm_def`](../../ComplexTheta/AppellHumbertData.lean/08-riemannForm_def.md#frag-fc5d4edb), [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

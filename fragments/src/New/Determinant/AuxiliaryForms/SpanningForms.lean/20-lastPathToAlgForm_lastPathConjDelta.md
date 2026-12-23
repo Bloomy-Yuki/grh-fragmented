@@ -38,7 +38,14 @@ content_hash: caa54b03d53c
 
 **Depends on:**
 - [`lastPathToAlgForm`](../LastPath.lean/21-lastPathToAlgForm.md#frag-c13a55bf) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`lastPathConjDelta`, `lastPathDelta`](19-lastPathDelta-and-1-more.md#frag-540087c8)
+- [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`DualVector`](13-DualVector-and-1-more.md#frag-ce061f77)
 
 **Used by:**
 - [`fixedByOuterLevels_lastPathConjDelta`](21-fixedByOuterLevels_lastPathConjDelta.md#frag-0f4ca6eb)
@@ -59,7 +66,7 @@ lemma lastPathToAlgForm_lastPathConjDelta :
     D.lastPathToAlgForm false (lastPathConjDelta ϑ x v) = (lastPathDelta ϑ x v).val :=
   (D.lastPathToAlgForm false).apply_symm_apply _
 ```
-<sub>`frag:173f4c7c` · L555–557 · uses [`lastPathToAlgForm`](../LastPath.lean/21-lastPathToAlgForm.md#frag-c13a55bf), [`lastPathConjDelta`](19-lastPathDelta-and-1-more.md#frag-540087c8), [`lastPathDelta`](19-lastPathDelta-and-1-more.md#frag-66559ec2)</sub>
+<sub>`frag:173f4c7c` · L555–557 · uses [`lastPathToAlgForm`](../LastPath.lean/21-lastPathToAlgForm.md#frag-c13a55bf), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`lastPathConjDelta`](19-lastPathDelta-and-1-more.md#frag-540087c8), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

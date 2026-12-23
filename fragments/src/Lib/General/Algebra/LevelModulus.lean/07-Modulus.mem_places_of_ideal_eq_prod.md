@@ -37,6 +37,7 @@ content_hash: adaee1a5e4be
 
 **Depends on:**
 - [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`places`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Rows.prod_places_le_iff`](02-Rows.prod_places_le_iff.md#frag-4dbc48fa)
 
@@ -58,7 +59,7 @@ lemma Modulus.mem_places_of_ideal_eq_prod {𝔪 : Modulus E}
     (h𝔪 : 𝔪.ideal = ∏ i : ι, (u i).asIdeal) (i : ι) : u i ∈ 𝔪.places :=
   h𝔪.trans_le (prod_places_le_iff.2 ⟨i, rfl⟩)
 ```
-<sub>`frag:668cc846` · L127–130 · uses [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`places`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`Rows.prod_places_le_iff`](02-Rows.prod_places_le_iff.md#frag-4dbc48fa)</sub>
+<sub>`frag:668cc846` · L127–130 · uses [`Modulus`](../../../Weil/DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`places`](../../../Weil/DualPair/Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`Rows.prod_places_le_iff`](02-Rows.prod_places_le_iff.md#frag-4dbc48fa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

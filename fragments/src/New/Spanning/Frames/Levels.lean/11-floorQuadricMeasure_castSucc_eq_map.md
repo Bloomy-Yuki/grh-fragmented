@@ -37,10 +37,12 @@ content_hash: 97d944948585
 **Source:** [`src/New/Spanning/Frames/Levels.lean` L348–378](../../../../../../src/New/Spanning/Frames/Levels.lean#L348-L378) · **File overview:** [Levels.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`PlaceData`](02-PlaceData.md#frag-bd9f0c39)
+- [`Shape.Form`, `Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`quadricMeasure`](../../../../Lib/General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-145da81f) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`upperGram`, `floorIndexEnum`](07-floorModulus-and-2-more.md#frag-32147c7e)
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
-- [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`floorIndexEnum_injective`](08-floorIndexEnum_injective.md#frag-23e0d81f)
 - [`gram_inclMatrix`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/28-gram_inclMatrix.md#frag-ca353f9a) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
@@ -76,7 +78,7 @@ lemma floorQuadricMeasure_castSucc_eq_map (a : Fin 𝔰.ϱ) :
       (quadricMeasure (upperGram (T := T) (a + 1)) 0).map
         (inclMatrix A (floorIndexEnum a) *ᵥ ·) := by
 ```
-<sub>`frag:7cd84976` · L348–355 · uses [`quadricMeasure`](../../../../Lib/General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-145da81f), [`upperGram`](07-floorModulus-and-2-more.md#frag-32147c7e), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`floorIndexEnum`](07-floorModulus-and-2-more.md#frag-c8119e45)</sub>
+<sub>`frag:7cd84976` · L348–355 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`quadricMeasure`](../../../../Lib/General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-145da81f), [`upperGram`](07-floorModulus-and-2-more.md#frag-32147c7e), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`floorIndexEnum`](07-floorModulus-and-2-more.md#frag-c8119e45)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +120,7 @@ TODO(agent): one line saying what this block is.
   rw [← h_zero]
   exact (F.isDisintegration_floorVolume _ h_vol).unique h_dis
 ```
-<sub>`frag:47cf99fe` · L357–378 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`floorIndexEnum`](07-floorModulus-and-2-more.md#frag-c8119e45), [`floorIndexEnum_injective`](08-floorIndexEnum_injective.md#frag-23e0d81f), [`gram_inclMatrix`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/28-gram_inclMatrix.md#frag-ca353f9a), [`FloorGroups.floorVolume`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/24-FloorGroups.floorVolume.md#frag-280ea19e), [`map_inclMatrix_eq_floorVolume`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/29-map_inclMatrix_eq_floorVolume.md#frag-050a3cd3) +10 more</sub>
+<sub>`frag:47cf99fe` · L357–378 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`floorIndexEnum`](07-floorModulus-and-2-more.md#frag-c8119e45), [`floorIndexEnum_injective`](08-floorIndexEnum_injective.md#frag-23e0d81f), [`gram_inclMatrix`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/28-gram_inclMatrix.md#frag-ca353f9a), [`FloorGroups.floorVolume`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/24-FloorGroups.floorVolume.md#frag-280ea19e) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

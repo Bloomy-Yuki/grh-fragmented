@@ -38,6 +38,8 @@ content_hash: 4b07b6436955
 
 **Depends on:**
 - [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Filling.frameGram_eq_frameImage`](../../../../Lib/Adelic/Witt/WittTheorem.lean/35-Filling.frameGram_eq_frameImage-and-1-more.md#frag-37cd7dbb) · `src/Lib/Adelic/Witt/WittTheorem.lean`
@@ -70,7 +72,7 @@ lemma frameImage_mulVec_eStar_eq_zero {D : E}
   generalize frameImage γ.val.val *ᵥ y = t at h_row
   simpa [splitGram, mulVec, dotProduct, Matrix.one_apply, apply_ite star] using h_row
 ```
-<sub>`frag:6eb0f71a` · L245–254 · uses [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`Filling.frameGram_eq_frameImage`](../../../../Lib/Adelic/Witt/WittTheorem.lean/35-Filling.frameGram_eq_frameImage-and-1-more.md#frag-37cd7dbb)</sub>
+<sub>`frag:6eb0f71a` · L245–254 · uses [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb), [`eStar`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-acd3f326), [`Filling.frameGram_eq_frameImage`](../../../../Lib/Adelic/Witt/WittTheorem.lean/35-Filling.frameGram_eq_frameImage-and-1-more.md#frag-37cd7dbb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

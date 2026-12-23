@@ -46,6 +46,7 @@ content_hash: 099c9f5a56c3
 - [`IsBesselFunction`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/31-IsBesselFunction.md#frag-99a04f6a) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`lintegral_enorm_sq`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/05-lintegral_enorm_sq.md#frag-66a6c77b) · `src/Lib/DiscreteSeries/Bessel/SchurBound.lean`
 - [`New.IsCutPair.integrable_cut`](05-New.IsCutPair.integrable_cut.md#frag-63103a66)
+- [`New.IsBesselFunction.integral_mul_conj_eq`](03-New.IsBesselFunction.integral_mul_conj_eq.md#frag-a4cc8c50)
 
 **Used by:**
 - [`New.IsCutPair.lintegral_sq_inner_cut_le`](07-New.IsCutPair.lintegral_sq_inner_cut_le.md#frag-7dd37b6c)
@@ -102,7 +103,7 @@ TODO(agent): one line saying what this block is.
   · positivity
   · exact div_le_one_of_le₀ h_mass (Nat.cast_nonneg _)
 ```
-<sub>`frag:a172ced1` · L180–186 · uses [`IsBesselFunction`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/31-IsBesselFunction.md#frag-99a04f6a), [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005), [`lintegral_enorm_sq`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/05-lintegral_enorm_sq.md#frag-66a6c77b), [`New.IsCutPair.integrable_cut`](05-New.IsCutPair.integrable_cut.md#frag-63103a66)</sub>
+<sub>`frag:a172ced1` · L180–186 · uses [`IsBesselFunction`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/31-IsBesselFunction.md#frag-99a04f6a), [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005), [`lintegral_enorm_sq`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/05-lintegral_enorm_sq.md#frag-66a6c77b), [`New.IsCutPair.integrable_cut`](05-New.IsCutPair.integrable_cut.md#frag-63103a66), [`New.IsBesselFunction.integral_mul_conj_eq`](03-New.IsBesselFunction.integral_mul_conj_eq.md#frag-a4cc8c50)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

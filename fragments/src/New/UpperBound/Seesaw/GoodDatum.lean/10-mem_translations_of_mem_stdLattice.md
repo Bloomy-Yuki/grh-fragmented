@@ -37,6 +37,7 @@ content_hash: 2a6211a123d7
 **Source:** [`src/New/UpperBound/Seesaw/GoodDatum.lean` L242–247](../../../../../../src/New/UpperBound/Seesaw/GoodDatum.lean#L242-L247) · **File overview:** [GoodDatum.lean](README.md)
 
 **Depends on:**
+- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`_root_.New.stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`translations`](../AdmissibleCombinations.lean/06-weightedTranslations-and-1-more.md#frag-880bbbaa) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
@@ -62,7 +63,7 @@ lemma mem_translations_of_mem_stdLattice (hd : d ∈ Ô E) (hx : x ∈ stdLattic
     x ∈ translations n q d :=
   fun i w _ ↦ mem_Ô.1 (mul_mem hd (hx i)) w
 ```
-<sub>`frag:8721d075` · L242–247 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`_root_.New.stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`translations`](../AdmissibleCombinations.lean/06-weightedTranslations-and-1-more.md#frag-880bbbaa), [`mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4)</sub>
+<sub>`frag:8721d075` · L242–247 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`_root_.New.stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`translations`](../AdmissibleCombinations.lean/06-weightedTranslations-and-1-more.md#frag-880bbbaa), [`mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,6 +36,7 @@ content_hash: d08e6ec14260
 **Source:** [`src/New/UpperBound/ElementaryDivisors/Depth.lean` L399–405](../../../../../../src/New/UpperBound/ElementaryDivisors/Depth.lean#L399-L405) · **File overview:** [Depth.lean](README.md)
 
 **Depends on:**
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`entryCoeff`](15-entryRow-and-3-more.md#frag-e061e0c8)
 
 **Used by:**
@@ -65,7 +66,7 @@ noncomputable def entryFormValue {r m : ℕ} (hm : 2 * r + m = k) {L : Type} [Fi
     (v : Fin k × ZMod N) : L :=
   (fun t : Fin r × Fin (m + 1) ↦ x (C (T.embedding v.2 (y t).out))) ⬝ᵥ x ∘ T.entryCoeff hm v
 ```
-<sub>`frag:5dccce95` · L399–405 · uses [`entryCoeff`](15-entryRow-and-3-more.md#frag-e061e0c8)</sub>
+<sub>`frag:5dccce95` · L399–405 · uses [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`entryCoeff`](15-entryRow-and-3-more.md#frag-e061e0c8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

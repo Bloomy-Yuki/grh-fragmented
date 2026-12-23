@@ -37,12 +37,14 @@ content_hash: 45ef913823d0
 
 **Depends on:**
 - [`classLattice`](17-classLattice.md#frag-8b652a7f)
+- [`RealVectors`](14-RealVectors.md#frag-be57213a)
 - [`𝔸f`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isCompact_Ô`](../../../Adelic/Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-3b5e70ed) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isCovolOneLattice_ratVectors.finite_preimage`](../../../Adelic/Adeles/AdditiveCharacter.lean/25-finite_setOf_toAdele_mem-and-2-more.md#frag-09a542b9) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 - [`toRealVectors`, `frameCoords`](16-cmEmbedding-and-4-more.md#frag-561fa202)
 - [`torsionClass_eq_zero`](12-torsionClass_eq_iff-and-4-more.md#frag-0930050b)
+- [`IsCompact.image_of_continuous`](../../../General/Groups/CongruenceSubgroups.lean/04-IsCompact.preimage_val-and-6-more.md#frag-243c521d) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -78,7 +80,7 @@ instance : DiscreteTopology (classLattice g ⊥ Q) := by
   exact ⟨y, ⟨(Q (toRealVectors y), frameCoords g y), ⟨hy_mem, torsionClass_eq_zero.mp hy⟩, h_image⟩,
     rfl⟩
 ```
-<sub>`frag:e332e2cb` · L541–561 · uses [`classLattice`](17-classLattice.md#frag-8b652a7f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`isCompact_Ô`](../../../Adelic/Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-3b5e70ed), [`isCovolOneLattice_ratVectors.finite_preimage`](../../../Adelic/Adeles/AdditiveCharacter.lean/25-finite_setOf_toAdele_mem-and-2-more.md#frag-09a542b9), [`toRealVectors`](16-cmEmbedding-and-4-more.md#frag-561fa202), [`frameCoords`](16-cmEmbedding-and-4-more.md#frag-ab0decc8), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) +1 more</sub>
+<sub>`frag:e332e2cb` · L541–561 · uses [`classLattice`](17-classLattice.md#frag-8b652a7f), [`RealVectors`](14-RealVectors.md#frag-be57213a), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`isCompact_Ô`](../../../Adelic/Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-3b5e70ed), [`isCovolOneLattice_ratVectors.finite_preimage`](../../../Adelic/Adeles/AdditiveCharacter.lean/25-finite_setOf_toAdele_mem-and-2-more.md#frag-09a542b9), [`toRealVectors`](16-cmEmbedding-and-4-more.md#frag-561fa202), [`frameCoords`](16-cmEmbedding-and-4-more.md#frag-ab0decc8) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

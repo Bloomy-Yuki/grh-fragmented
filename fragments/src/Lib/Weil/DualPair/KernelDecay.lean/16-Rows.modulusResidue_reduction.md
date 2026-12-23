@@ -38,6 +38,7 @@ content_hash: 20aca3edf93b
 **Depends on:**
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`places`, `reduction`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Rows.modulusResidue`](15-Rows.modulusResidue.md#frag-aea2eee4)
 - [`reduceAt`](../../../Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -67,7 +68,7 @@ lemma Rows.modulusResidue_reduction {w : FinPlace E} (h : w ∈ 𝔪.places) (x 
 
 end
 ```
-<sub>`frag:caf2109c` · L502–507 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`places`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`Rows.modulusResidue`](15-Rows.modulusResidue.md#frag-aea2eee4), [`reduction`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-39eeed39), [`reduceAt`](../../../Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1), [`apply_reduction_eq_of_algebraMap`](../Defs.lean/26-apply_reduction_eq_of_algebraMap.md#frag-3edfe0c0)</sub>
+<sub>`frag:caf2109c` · L502–507 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`places`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`Rows.modulusResidue`](15-Rows.modulusResidue.md#frag-aea2eee4), [`reduction`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-39eeed39), [`reduceAt`](../../../Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1), [`apply_reduction_eq_of_algebraMap`](../Defs.lean/26-apply_reduction_eq_of_algebraMap.md#frag-3edfe0c0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

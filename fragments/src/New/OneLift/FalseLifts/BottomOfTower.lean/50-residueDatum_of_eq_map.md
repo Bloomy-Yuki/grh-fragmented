@@ -37,6 +37,7 @@ content_hash: 1cd7a11b34c6
 
 **Depends on:**
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`ResField`, `LocInt`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`matrixAt`](36-matrixAt.md#frag-6b1fbfe1)
 - [`residueDatum`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/05-residueDatum.md#frag-a1b1eade) · `src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`
@@ -75,7 +76,7 @@ lemma residueDatum_of_eq_map {x : n × r → 𝔸f E}
     residueDatum O.placeAt f x =
       f fun j : O.ChosenIndex ⊕ O.TwistIndex ↦ (Z j).map (residue (LocInt (O.placeAt j))) := by
 ```
-<sub>`frag:947bd828` · L821–835 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`LocInt`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`matrixAt`](36-matrixAt.md#frag-6b1fbfe1), [`residueDatum`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/05-residueDatum.md#frag-a1b1eade)</sub>
+<sub>`frag:947bd828` · L821–835 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`LocInt`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-185d96c8), [`matrixAt`](36-matrixAt.md#frag-6b1fbfe1), [`residueDatum`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/05-residueDatum.md#frag-a1b1eade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +103,7 @@ TODO(agent): one line saying what this block is.
   change residueOrZero (x (a, b) (O.placeAt j)) = residue _ (Z j a b)
   rw [h_entry, residueOrZero_coe]
 ```
-<sub>`frag:3de84353` · L837–843 · uses [`matrixAt_apply`](37-matrixAt_apply-and-2-more.md#frag-984742bf), [`residueDatum`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/05-residueDatum.md#frag-a1b1eade), [`residueOrZero`](../../../../Lib/Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0), [`residueOrZero_coe`](../../../../Lib/Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-a0ed9592)</sub>
+<sub>`frag:3de84353` · L837–843 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`matrixAt_apply`](37-matrixAt_apply-and-2-more.md#frag-984742bf), [`residueDatum`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/05-residueDatum.md#frag-a1b1eade), [`residueOrZero`](../../../../Lib/Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0), [`residueOrZero_coe`](../../../../Lib/Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-a0ed9592)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

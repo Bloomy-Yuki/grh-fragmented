@@ -38,8 +38,8 @@ content_hash: 3f25fc109ce2
 
 **Depends on:**
 - [`projLineAlong`](24-projLinePow-and-3-more.md#frag-32d127c0)
+- [`TestOver`, `ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`IdealFamily`](../../TorsionTheories.lean/21-IdealFamily-and-1-more.md#frag-75bdbdb9) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`H`, `H.map`, `freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`relFreeAb`, `relFreeAb.π`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IdealFamily.topLocus`](../../TorsionTheories.lean/23-IdealFamily.whisker-and-2-more.md#frag-4556a985) · `src/Lib/Cohomology/TorsionTheories.lean`
@@ -47,6 +47,7 @@ content_hash: 3f25fc109ce2
 - [`pullbackAlong`](../../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`freeAbSectionMap`](44-freeAbSectionMap.md#frag-13bf9400)
 - [`etaClass`](40-etaClass-and-1-more.md#frag-20ad7154)
+- [`_root_.CategoryTheory.Abelian.Ext.toTotalH`](../../Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-24bbc14a) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`rowDet`](37-rowDet.md#frag-027709f8)
 - [`rowUnit`](27-rowUnit.md#frag-6598270d)
 - [`map_rowDet`](38-map_rowDet.md#frag-f6f40304)
@@ -81,7 +82,7 @@ lemma exists_etaClass_supported_diagonal (q q' : (projLineAlong g).sections) :
         pullbackAlong (relFreeAb.π J.topLocus) ξ.toTotalH =
           pullbackAlong (freeAbSectionMap q + freeAbSectionMap q') (etaClass g).toTotalH := by
 ```
-<sub>`frag:57ecd493` · L940–948 · uses [`projLineAlong`](24-projLinePow-and-3-more.md#frag-32d127c0), [`IdealFamily`](../../TorsionTheories.lean/21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`IdealFamily.topLocus`](../../TorsionTheories.lean/23-IdealFamily.whisker-and-2-more.md#frag-4556a985), [`tateModule`](04-tateModule.md#frag-783af17f), [`pullbackAlong`](../../Hodge/CupProduct.lean/17-homClass-and-1-more.md#frag-e49404c1) +3 more</sub>
+<sub>`frag:57ecd493` · L940–948 · uses [`projLineAlong`](24-projLinePow-and-3-more.md#frag-32d127c0), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`IdealFamily`](../../TorsionTheories.lean/21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`H`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`relFreeAb`](../../Etale/Basic.lean/57-abCoker-and-5-more.md#frag-57dd0315), [`IdealFamily.topLocus`](../../TorsionTheories.lean/23-IdealFamily.whisker-and-2-more.md#frag-4556a985), [`tateModule`](04-tateModule.md#frag-783af17f) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +129,7 @@ TODO(agent): one line saying what this block is.
     Ext.contravariant_sequence_exact₂ h_exact _ _ h_dies
   exact ⟨ξ, by rw [pullbackAlong_of, pullbackAlong_of, hξ]⟩
 ```
-<sub>`frag:2f850d63` · L950–976 · uses [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`rowDet`](37-rowDet.md#frag-027709f8), [`rowUnit`](27-rowUnit.md#frag-6598270d), [`map_rowDet`](38-map_rowDet.md#frag-f6f40304), [`IdealFamily`](../../TorsionTheories.lean/21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`eq_iff_unimodularRow_fst_mul_snd_eq`](39-eq_iff_unimodularRow_fst_mul_snd_eq.md#frag-4754a654), [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`tateModule`](04-tateModule.md#frag-783af17f) +12 more</sub>
+<sub>`frag:2f850d63` · L950–976 · uses [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`rowDet`](37-rowDet.md#frag-027709f8), [`rowUnit`](27-rowUnit.md#frag-6598270d), [`map_rowDet`](38-map_rowDet.md#frag-f6f40304), [`IdealFamily`](../../TorsionTheories.lean/21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`eq_iff_unimodularRow_fst_mul_snd_eq`](39-eq_iff_unimodularRow_fst_mul_snd_eq.md#frag-4754a654), [`H.map`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

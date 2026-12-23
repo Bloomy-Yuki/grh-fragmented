@@ -37,6 +37,7 @@ content_hash: b0dd3746b89b
 
 **Depends on:**
 - [`𝔸`](../Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Exchange.idemAdele`](23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24)
 - [`strong_approximation`](25-strong_approximation.md#frag-e1134be1)
 
 **Used by:**
@@ -94,7 +95,7 @@ TODO(agent): one line saying what this block is.
 
 end New
 ```
-<sub>`frag:c4decddd` · L531–544 · uses [`𝔸`](../Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`strong_approximation`](25-strong_approximation.md#frag-e1134be1)</sub>
+<sub>`frag:c4decddd` · L531–544 · uses [`𝔸`](../Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Exchange.idemAdele`](23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24), [`strong_approximation`](25-strong_approximation.md#frag-e1134be1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

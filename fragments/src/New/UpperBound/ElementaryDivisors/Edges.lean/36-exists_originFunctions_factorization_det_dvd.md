@@ -40,8 +40,10 @@ content_hash: f492bbd41d5e
 - [`ParahoricCosets`](02-ParahoricCosets.md#frag-775f9a6c)
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`depth`, `map`, `letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-c61c75f9) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`originFunctions`](30-originFunctions.md#frag-064bd2b4)
 - [`edgeRestriction`](29-edgeRestriction.md#frag-9987c360)
+- [`deepForms`](../TwistingData.lean/07-defectConditions-and-1-more.md#frag-9813c45f) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`exists_mul_inv_eq_mul_diagonal`](03-exists_mul_inv_eq_mul_diagonal.md#frag-143b2bcc)
 - [`depthScaling_mulVec_apply`](19-depthScaling_mulVec_apply-and-1-more.md#frag-2e23535b)
 - [`dvd_depthScaling_mulVec_of_dvd_edgeRestriction`](33-dvd_depthScaling_mulVec_of_dvd_edgeRestriction.md#frag-dddfa781)
@@ -92,7 +94,7 @@ lemma exists_originFunctions_factorization_det_dvd [Fintype E] [DecidableEq E] {
       d.det ∣ T.sqrtPrime ^ (Fintype.card X * ∑ δ ∈ range x,
         finrank (ResidueField O) ((T.map (residue O)).deepForms k n r (δ + 1))) := by
 ```
-<sub>`frag:a759e476` · L646–672 · uses [`ParahoricCosets`](02-ParahoricCosets.md#frag-775f9a6c), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`depth`](../TwistingData.lean/05-P-and-9-more.md#frag-c61c75f9), [`originFunctions`](30-originFunctions.md#frag-064bd2b4), [`edgeRestriction`](29-edgeRestriction.md#frag-9987c360), [`map`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3)</sub>
+<sub>`frag:a759e476` · L646–672 · uses [`ParahoricCosets`](02-ParahoricCosets.md#frag-775f9a6c), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`depth`](../TwistingData.lean/05-P-and-9-more.md#frag-c61c75f9), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`originFunctions`](30-originFunctions.md#frag-064bd2b4), [`edgeRestriction`](29-edgeRestriction.md#frag-9987c360), [`map`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3), [`deepForms`](../TwistingData.lean/07-defectConditions-and-1-more.md#frag-9813c45f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -157,7 +159,7 @@ TODO(agent): one line saying what this block is.
   exact (prod_dvd_pow_sum_card ht_pow).trans
     (pow_dvd_pow T.sqrtPrime (sum_le_sum fun δ _ ↦ h_card δ))
 ```
-<sub>`frag:80f582eb` · L674–718 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`edgeRestriction`](29-edgeRestriction.md#frag-9987c360), [`exists_mul_inv_eq_mul_diagonal`](03-exists_mul_inv_eq_mul_diagonal.md#frag-143b2bcc), [`depth`](../TwistingData.lean/05-P-and-9-more.md#frag-c61c75f9), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`depthScaling_mulVec_apply`](19-depthScaling_mulVec_apply-and-1-more.md#frag-2e23535b), [`dvd_depthScaling_mulVec_of_dvd_edgeRestriction`](33-dvd_depthScaling_mulVec_of_dvd_edgeRestriction.md#frag-dddfa781), [`dvd_of_forall_dvd_mul_inv_apply`](35-dvd_of_forall_dvd_mul_inv_apply.md#frag-f5747ac2) +5 more</sub>
+<sub>`frag:80f582eb` · L674–718 · uses [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`edgeRestriction`](29-edgeRestriction.md#frag-9987c360), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`exists_mul_inv_eq_mul_diagonal`](03-exists_mul_inv_eq_mul_diagonal.md#frag-143b2bcc), [`depth`](../TwistingData.lean/05-P-and-9-more.md#frag-c61c75f9), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`depthScaling_mulVec_apply`](19-depthScaling_mulVec_apply-and-1-more.md#frag-2e23535b), [`dvd_depthScaling_mulVec_of_dvd_edgeRestriction`](33-dvd_depthScaling_mulVec_of_dvd_edgeRestriction.md#frag-dddfa781) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

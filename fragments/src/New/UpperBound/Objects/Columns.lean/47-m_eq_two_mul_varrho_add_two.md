@@ -36,6 +36,8 @@ content_hash: 8a731f5dcab0
 **Source:** [`src/New/UpperBound/Objects/Columns.lean` L965–971](../../../../../../src/New/UpperBound/Objects/Columns.lean#L965-L971) · **File overview:** [Columns.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ϱ`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 
 **Used by:**
@@ -80,7 +82,7 @@ lemma m_eq_two_mul_varrho_add_two : D.m = 2 * D.ϱ + 2 := by grind [ϱ]
 
 end LiftKernelDefs
 ```
-<sub>`frag:52959a74` · L965–971 · uses [`ϱ`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad)</sub>
+<sub>`frag:52959a74` · L965–971 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ϱ`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

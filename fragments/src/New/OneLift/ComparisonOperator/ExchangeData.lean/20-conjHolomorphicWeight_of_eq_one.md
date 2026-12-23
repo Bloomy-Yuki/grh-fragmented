@@ -37,8 +37,12 @@ content_hash: 8d652dcfd33e
 
 **Depends on:**
 - [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`conjHolomorphicWeight`](16-orderW-and-2-more.md#frag-e477db18)
+- [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`firstFactorCharExp`, `untwistedDescentPair`, `FirstFactorIndex`](09-PadIndex-and-9-more.md#frag-02961f79)
 - [`conjHolomorphicWeight_eq_add_kernelWeight`](19-conjHolomorphicWeight_eq_add_kernelWeight.md#frag-ce873f88)
@@ -72,7 +76,7 @@ lemma conjHolomorphicWeight_of_eq_one {c : D.RowIndex} (hc : D.signsW j c = 1) :
     kernelWeight_of_eq_one j τ hc, Pi.single_eq_same]
   ring
 ```
-<sub>`frag:3371886c` · L572–583 · uses [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`conjHolomorphicWeight`](16-orderW-and-2-more.md#frag-e477db18), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`firstFactorCharExp`](09-PadIndex-and-9-more.md#frag-02961f79), [`untwistedDescentPair`](09-PadIndex-and-9-more.md#frag-4e1ec647), [`FirstFactorIndex`](09-PadIndex-and-9-more.md#frag-2ede0061), [`conjHolomorphicWeight_eq_add_kernelWeight`](19-conjHolomorphicWeight_eq_add_kernelWeight.md#frag-ce873f88) +2 more</sub>
+<sub>`frag:3371886c` · L572–583 · uses [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`conjHolomorphicWeight`](16-orderW-and-2-more.md#frag-e477db18), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: cee6bdd55bf1
 
 **Depends on:**
 - [`HasLargeGap`, `dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`half_le_norm_dsCoeff`](40-half_le_norm_dsCoeff.md#frag-8b70b2a5)
 - [`measure_ball_le_covering`](../../Haar/TotalMass.lean/18-measure_ball_le_covering.md#frag-3e8f353c) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
@@ -68,7 +69,7 @@ theorem measure_ball_le_integral_dsCoeff [hg : l.HasLargeGap B] (hL : ∀ a : n,
       ENNReal.ofReal ((2000 * (card n + L + 1) ^ 6 * r ^ 2) ^ (2 * card n ^ 2)) *
         ENNReal.ofReal (∫ s : S, 4 * ‖l.dsCoeff (j s)‖ ^ 2 ∂ν) := by
 ```
-<sub>`frag:2717d661` · L946–957 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e)</sub>
+<sub>`frag:2717d661` · L946–957 · uses [`HasLargeGap`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +103,7 @@ TODO(agent): one line saying what this block is.
   grw [← small_ball]
   simpa [δ] using measure_ball_le_covering ν j 1 (by bound) hr const_le
 ```
-<sub>`frag:6d53f95a` · L959–972 · uses [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`half_le_norm_dsCoeff`](40-half_le_norm_dsCoeff.md#frag-8b70b2a5), [`measure_ball_le_covering`](../../Haar/TotalMass.lean/18-measure_ball_le_covering.md#frag-3e8f353c)</sub>
+<sub>`frag:6d53f95a` · L959–972 · uses [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`half_le_norm_dsCoeff`](40-half_le_norm_dsCoeff.md#frag-8b70b2a5), [`measure_ball_le_covering`](../../Haar/TotalMass.lean/18-measure_ball_le_covering.md#frag-3e8f353c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 5ba677ba032f
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`partnerMinTerm`](16-partnerMinTerm-and-1-more.md#frag-4dc9bdcb)
 - [`partnerMinTerm_nonneg`](17-partnerMinTerm_nonneg-and-2-more.md#frag-0e3dae03)
@@ -63,7 +64,7 @@ lemma summable_partnerMinTerm (D : Data P) {p : ℕ} [Fact p.Prime] (τ : D.Φ) 
   (summable_geometric_two' _).of_nonneg_of_le (D.partnerMinTerm_nonneg p τ)
     (D.partnerMinTerm_add_le τ 0)
 ```
-<sub>`frag:287bb2a1` · L421–426 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`partnerMinTerm`](16-partnerMinTerm-and-1-more.md#frag-4dc9bdcb), [`partnerMinTerm_nonneg`](17-partnerMinTerm_nonneg-and-2-more.md#frag-0e3dae03), [`partnerMinTerm_add_le`](20-partnerMinTerm_add_le.md#frag-6f58be9a)</sub>
+<sub>`frag:287bb2a1` · L421–426 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`partnerMinTerm`](16-partnerMinTerm-and-1-more.md#frag-4dc9bdcb), [`partnerMinTerm_nonneg`](17-partnerMinTerm_nonneg-and-2-more.md#frag-0e3dae03), [`partnerMinTerm_add_le`](20-partnerMinTerm_add_le.md#frag-6f58be9a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

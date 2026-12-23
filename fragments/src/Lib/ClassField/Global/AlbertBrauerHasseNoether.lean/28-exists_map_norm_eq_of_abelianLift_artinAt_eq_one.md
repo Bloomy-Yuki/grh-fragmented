@@ -39,6 +39,7 @@ content_hash: 473166ea58d6
 **Depends on:**
 - [`IsComplexConj`, `ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-e2dbdbf4) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`QZChar.ker`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`artinAt`](../../Local/ArtinMap.lean/05-artinAt.md#frag-f09a1377) · `src/Lib/ClassField/Local/ArtinMap.lean`
@@ -63,6 +64,7 @@ content_hash: 473166ea58d6
 - [`relIndex_ker_localSymbols_pow_mul_pow`](27-relIndex_ker_localSymbols_pow_mul_pow.md#frag-cecfd76f)
 - [`placeOver`](../../GaloisCohomology/ContinuousCocycles.lean/26-placeOver.md#frag-fe999289) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`FinPlace.isPlaceOver_placeOver`](../../Places/ValuationSubrings.lean/11-FinPlace.isPlaceOver_placeOver.md#frag-a058cfc1) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
+- [`isPlaceOver_below`](../../Places/ValuationSubrings.lean/08-of_le_centrePrime-and-2-more.md#frag-6215b4ca) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`relIndex_norm_unit_pow`](23-relIndex_norm_unit_pow.md#frag-d73d29a1)
 - [`isUnramifiedAtInfinitePlaces_of_mem_ker`](24-isUnramifiedAtInfinitePlaces_of_mem_ker.md#frag-13e15744)
 - [`relIndex_mul_index_sup`](22-relIndex_mul_index_sup.md#frag-2244e121)
@@ -91,7 +93,7 @@ lemma exists_map_norm_eq_of_abelianLift_artinAt_eq_one [IsGalois K L]
     (hx : ∀ v : FinPlace K, abelianLift χ (artinAt Γ v (ideleAt v (principalIdele x))) = 1) :
     ∃ z : Lˣ, z.map (Algebra.norm K) = x := by
 ```
-<sub>`frag:7093c710` · L643–650 · uses [`IsComplexConj`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-e2dbdbf4), [`QZChar.ker`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0), [`artinAt`](../../Local/ArtinMap.lean/05-artinAt.md#frag-f09a1377), [`ideleAt`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-7f56aaff), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac)</sub>
+<sub>`frag:7093c710` · L643–650 · uses [`IsComplexConj`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-e2dbdbf4), [`QZChar.ker`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-4643a1e0), [`QZChar`](../../GaloisCohomology/ContinuousCocycles.lean/12-QZChar.md#frag-d0b0f789), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`QZChar.abelianLift`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-5ed28be0), [`artinAt`](../../Local/ArtinMap.lean/05-artinAt.md#frag-f09a1377), [`ideleAt`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-7f56aaff), [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -196,7 +198,7 @@ TODO(agent): one line saying what this block is.
     h_eq.ge (x := ⟨x, fun v hv ↦ (h_off v hv).right⟩) (funext fun v ↦ Subtype.ext (hx v))
   exact ⟨z, hz⟩
 ```
-<sub>`frag:ec95b5f5` · L652–736 · uses [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`idelesUnitOff`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1), [`exists_idele_classGroup_hom`](../../Places/Ideles.lean/12-exists_idele_classGroup_hom.md#frag-9c50f318), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a), [`finite_setOf_valued_val_ne_one`](../../Places/Ideles.lean/03-locIdele_apply_self-and-9-more.md#frag-4eb6f86a), [`exists_superset_sup_idelesUnitOff_eq_top`](../../Places/Ideles.lean/15-exists_superset_sup_idelesUnitOff_eq_top.md#frag-ba1a6ca5), [`finite_ramified`](../../Places/ValuationSubrings.lean/20-finite_ramified.md#frag-bc511650) +27 more</sub>
+<sub>`frag:ec95b5f5` · L652–736 · uses [`principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-74da99ac), [`idelesUnitOff`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-d21bb2d1), [`exists_idele_classGroup_hom`](../../Places/Ideles.lean/12-exists_idele_classGroup_hom.md#frag-9c50f318), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a), [`finite_setOf_valued_val_ne_one`](../../Places/Ideles.lean/03-locIdele_apply_self-and-9-more.md#frag-4eb6f86a), [`exists_superset_sup_idelesUnitOff_eq_top`](../../Places/Ideles.lean/15-exists_superset_sup_idelesUnitOff_eq_top.md#frag-ba1a6ca5), [`finite_ramified`](../../Places/ValuationSubrings.lean/20-finite_ramified.md#frag-bc511650) +29 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -176,7 +176,7 @@ TODO(agent): one line saying what this block is.
 /-- The projective line over the tests of `g`. -/
 abbrev projLineAlong : C ⥤ Type 1 := ringOf g ⋙ projLine
 ```
-<sub>`frag:32d127c0` · L599–600 · uses [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`projLine`](23-projLine.md#frag-8aee368c)</sub>
+<sub>`frag:32d127c0` · L599–600 · uses [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`projLine`](23-projLine.md#frag-8aee368c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 5727b1f809e0
 
 **Depends on:**
 - [`IsProjEmbedding`](24-IsProjEmbedding.md#frag-c0e04fbf)
+- [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`ProjSpace`](04-ProjSpace-and-3-more.md#frag-36c33089)
 - [`ProjSpace.hyperplaneBundle`](07-ProjSpace.hyperplaneBundle.md#frag-787d2054)
 - [`_root_.New.isProjEmbedding_projSpace`](30-_root_.New.isProjEmbedding_projSpace.md#frag-0ccbd42c)
@@ -68,7 +69,7 @@ lemma exists_isClosedImmersion (h : L.IsProjEmbedding s) :
     ∃ j : X ⟶ ProjSpace ι ⨯ S,
       IsClosedImmersion j ∧ j ≫ snd = s ∧ ((hyperplaneBundle ι).pull fst).pull j = L := by
 ```
-<sub>`frag:f6d9292d` · L741–748 · uses [`IsProjEmbedding`](24-IsProjEmbedding.md#frag-c0e04fbf), [`ProjSpace`](04-ProjSpace-and-3-more.md#frag-36c33089), [`ProjSpace.hyperplaneBundle`](07-ProjSpace.hyperplaneBundle.md#frag-787d2054)</sub>
+<sub>`frag:f6d9292d` · L741–748 · uses [`IsProjEmbedding`](24-IsProjEmbedding.md#frag-c0e04fbf), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`ProjSpace`](04-ProjSpace-and-3-more.md#frag-36c33089), [`ProjSpace.hyperplaneBundle`](07-ProjSpace.hyperplaneBundle.md#frag-787d2054)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: eccaf135464e
 
 **Depends on:**
 - [`Classes`, `G`, `latticeStabilizer`, `GFin`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`wave`](../../../../Lib/General/Groups/BesselGroups.lean/05-wave.md#frag-4e47bdb4) · `src/Lib/General/Groups/BesselGroups.lean`
@@ -75,7 +77,7 @@ theorem prod_wave_eq_star_unipotentChar {c : S.Classes} {γ : S.G E} (hγ : γ �
   rw [prod_wave_simpleRootSum_ratToInf, unipotentChar_eq_of_mem_principalLevel hk
     (ratToFin_mem_besselU_iff.2 hγ) c.out (mem_termsOver_reduction_iff.1 h_over)]
 ```
-<sub>`frag:864216b7` · L890–902 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`wave`](../../../../Lib/General/Groups/BesselGroups.lean/05-wave.md#frag-4e47bdb4), [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02) +6 more</sub>
+<sub>`frag:864216b7` · L890–902 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`termsOver`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

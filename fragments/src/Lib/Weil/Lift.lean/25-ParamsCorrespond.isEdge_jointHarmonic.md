@@ -45,7 +45,12 @@ content_hash: 1f758663a617
 - [`isJointHarmonic_jointHarmonicAt`, `ParamsCorrespond.isMatch`](11-ParamsCorrespond.isMatch-and-3-more.md#frag-472633a9)
 
 **Used by:**
+- [`exists_theta_lift_heckePoly`](../../GaloisRep/Main/ThetaLift.lean/13-exists_theta_lift_heckePoly.md#frag-a1da43b4) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
+- [`isThetaLift_thetaKernel`](../CompactLift/DefiniteThetaLift.lean/07-isThetaLift_thetaKernel.md#frag-614e688c) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
 - [`isEdgeFamily_of_paramsCorrespond`](../Seesaw.lean/06-isEdgeFamily_of_paramsCorrespond.md#frag-3f7abd25) · `src/Lib/Weil/Seesaw.lean`
+- [`eq_zero_of_triangleFirstLift_eq_zero`](../../../New/Determinant/Chain/TriangleLifts.lean/25-eq_zero_of_triangleFirstLift_eq_zero.md#frag-486a56cc) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`exists_hasSum_triangleRallisTerm`](../../../New/Determinant/Chain/TriangleLifts.lean/26-exists_hasSum_triangleRallisTerm.md#frag-dfffcffc) · `src/New/Determinant/Chain/TriangleLifts.lean`
+- [`isArrow_datumY`](../../../New/UpperBound/Objects/RowChain.lean/08-isArrow_datumY.md#frag-1ec83348) · `src/New/UpperBound/Objects/RowChain.lean`
 <!-- /frag:links -->
 
 <a id="frag-09e5f250"></a>

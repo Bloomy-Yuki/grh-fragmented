@@ -42,16 +42,19 @@ content_hash: 8677285ec4ae
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`linkedX₀`](03-frameSum-and-4-more.md#frag-a20f76b9)
 - [`CharsAgree.exists_hasCellRank`](../Climbing.lean/60-CharsAgree.exists_hasCellRank.md#frag-64a81d8f) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`HasCellRank.linkedX₀_eq_top`](26-HasCellRank.linkedX0_eq_top.md#frag-f41fdeb0)
 - [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`termDisc_eq_zero_iff`](../Link.lean/54-termDisc_eq_zero_iff.md#frag-82fb1a39) · `src/New/Spanning/Unfolding/Link.lean`
 - [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b) · `src/New/Spanning/Unfolding/Link.lean`
 - [`commonIsotropic_le_colSpan_frameImage_one`, `commonIsotropic_le_colSpan_frameImage_coe`](19-commonIsotropic_le_colSpan_frameImage_one-and-3-more.md#frag-7c570b68)
-- [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`frameImage_mulVec_eq_zero_iff`](../Link.lean/53-frameImage_mulVec_eq_zero_iff.md#frag-b388d07a) · `src/New/Spanning/Unfolding/Link.lean`
 
 **Used by:**
@@ -76,7 +79,7 @@ theorem CharsAgree.linkedX₀_eq_top [HasPrimitiveRoot5040 E] (h_agree : S.Chars
     (h_disc : S.termDisc γ = 0) : linkedX₀ γ = ⊤ :=
   h_agree.exists_hasCellRank h_disc |>.elim fun _ h_rank ↦ h_rank.linkedX₀_eq_top h_disc
 ```
-<sub>`frag:a2ccb03c` · L461–466 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`linkedX₀`](03-frameSum-and-4-more.md#frag-a20f76b9), [`CharsAgree.exists_hasCellRank`](../Climbing.lean/60-CharsAgree.exists_hasCellRank.md#frag-64a81d8f)</sub>
+<sub>`frag:a2ccb03c` · L461–466 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`CharsAgree`](../Terms.lean/05-CharsAgree.md#frag-b84cf951), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`linkedX₀`](03-frameSum-and-4-more.md#frag-a20f76b9), [`CharsAgree.exists_hasCellRank`](../Climbing.lean/60-CharsAgree.exists_hasCellRank.md#frag-64a81d8f) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +105,7 @@ theorem disjoint_colSpan_frameImage (h_disc : S.termDisc γ ≠ 0) :
       (colSpan (frameImage (γ : Matrix 𝔰.BesselIndex 𝔰.BesselIndex E))) :=
   disjoint_iff.2 <| by_contra fun h_ne ↦ h_disc (termDisc_eq_zero_iff.2 h_ne)
 ```
-<sub>`frag:89972436` · L469–474 · uses [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`termDisc_eq_zero_iff`](../Link.lean/54-termDisc_eq_zero_iff.md#frag-82fb1a39)</sub>
+<sub>`frag:89972436` · L469–474 · uses [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`termDisc_eq_zero_iff`](../Link.lean/54-termDisc_eq_zero_iff.md#frag-82fb1a39)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +130,7 @@ lemma commonIsotropic_eq_bot (h_disc : S.termDisc γ ≠ 0) : commonIsotropic γ
   disjoint_self.1 ((disjoint_colSpan_frameImage h_disc).mono
     (commonIsotropic_le_colSpan_frameImage_one γ) (commonIsotropic_le_colSpan_frameImage_coe γ))
 ```
-<sub>`frag:c1f49082` · L477–481 · uses [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`disjoint_colSpan_frameImage`](#frag-89972436), [`commonIsotropic_le_colSpan_frameImage_one`](19-commonIsotropic_le_colSpan_frameImage_one-and-3-more.md#frag-7c570b68), [`commonIsotropic_le_colSpan_frameImage_coe`](19-commonIsotropic_le_colSpan_frameImage_one-and-3-more.md#frag-e7cb5cc2)</sub>
+<sub>`frag:c1f49082` · L477–481 · uses [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`commonIsotropic`](../Link.lean/19-isotropicSpan-and-5-more.md#frag-d8a0d87b), [`disjoint_colSpan_frameImage`](#frag-89972436), [`commonIsotropic_le_colSpan_frameImage_one`](19-commonIsotropic_le_colSpan_frameImage_one-and-3-more.md#frag-7c570b68), [`commonIsotropic_le_colSpan_frameImage_coe`](19-commonIsotropic_le_colSpan_frameImage_one-and-3-more.md#frag-e7cb5cc2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -153,7 +156,7 @@ lemma finrank_colSpan_frameImage (γ : S.G E) :
   rw [LinearMap.finrank_range_of_inj ((injective_iff_map_eq_zero _).2 fun _ ↦
     frameImage_mulVec_eq_zero_iff.1), finrank_fin_fun]
 ```
-<sub>`frag:b1958d0a` · L484–489 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`frameImage_mulVec_eq_zero_iff`](../Link.lean/53-frameImage_mulVec_eq_zero_iff.md#frag-b388d07a)</sub>
+<sub>`frag:b1958d0a` · L484–489 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`frameImage_mulVec_eq_zero_iff`](../Link.lean/53-frameImage_mulVec_eq_zero_iff.md#frag-b388d07a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

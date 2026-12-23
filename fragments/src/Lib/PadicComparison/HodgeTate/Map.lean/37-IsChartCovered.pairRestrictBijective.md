@@ -42,19 +42,21 @@ content_hash: 401d9c4a6f7a
 - [`PairRestrictBijective`](29-PairRestrictBijective.md#frag-27288c78)
 - [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`EtaleChart.locus`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-06a2a87b) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`IsZariskiLocallyTop`](../../../Cohomology/Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-d97d6bbd) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`isZariskiLocallyTop_of_open_cover`](../../../General/Geometry/EtaleCharts.lean/20-isZariskiLocallyTop_of_open_cover.md#frag-640e4ada) · `src/Lib/General/Geometry/EtaleCharts.lean`
-- [`EtaleChart.locus`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-06a2a87b) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`IsCohomDense`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`genericCoeff`](../GenericFibre.lean/23-genericCoeff.md#frag-abf4cf87) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`genericOver`](../GenericFibre.lean/25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`hasZariskiDescent_genericOver`](../GenericFibre.lean/27-hasZariskiDescent_genericOver.md#frag-98e896db) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`hasPartitions_genericCoeff`](35-hasPartitions_genericCoeff.md#frag-e92311e5)
+- [`IsZariskiLocallyTop.whisker`](../../../Cohomology/Etale/Basic.lean/08-IsZariskiLocallyTop.whisker.md#frag-9d1ec821) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`pairAlg`](08-pairAlg.md#frag-a1174d6e)
 - [`toTest`](04-testMap-and-6-more.md#frag-0e2d4425)
 - [`toGeneric`, `scalarCoeff`](09-toSqZero-and-4-more.md#frag-c588687c)
 - [`HodgeTatePair.hasPartitions_scalarCoeff`](36-HodgeTatePair.hasPartitions_scalarCoeff.md#frag-1b1e265e)
 - [`Comparison`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`isCohomEquiv`](../../../Cohomology/Etale/DenseSubfunctors.lean/05-isCohomEquiv.md#frag-5c54ce0d) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`HasUniversalPoints.isBijective`](../../../Cohomology/Etale/BijectiveComparisons.lean/45-HasUniversalPoints.isBijective-and-1-more.md#frag-11ddb013) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`exact_mulMu_proj`](../GenericFibre.lean/33-exact_mulMu_proj.md#frag-fb0a2699) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`etale_polyEval_iff`](../../../General/Geometry/EtaleCharts.lean/33-etale_polyEval_iff.md#frag-3ac57bce) · `src/Lib/General/Geometry/EtaleCharts.lean`
@@ -63,6 +65,9 @@ content_hash: 401d9c4a6f7a
 - [`mulMu`, `proj`](../GenericFibre.lean/28-proj-and-1-more.md#frag-47675fff) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`thickeningOver`](../GenericFibre.lean/26-thickeningOver.md#frag-efd750b9) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
 - [`HodgeTatePair.existsUnique_hom`](33-HodgeTatePair.existsUnique_hom.md#frag-241f2cb7)
+- [`EtaleChart.lift_unique`](../../../General/Geometry/EtaleCharts.lean/34-EtaleChart.lift_unique.md#frag-a3351909) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`EtaleChart.eq_comp_of_map_point_eq`](../../../General/Geometry/EtaleCharts.lean/07-EtaleChart.mem_locus_iff-and-2-more.md#frag-4d04ee1a) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`isBijective_congr`](../../../Cohomology/Etale/BijectiveComparisons.lean/49-isBijective_congr.md#frag-6f68a472) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 
 **Used by:**
 - [`New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet`](../../../Cohomology/PointClass/LinearIndependence.lean/17-New.Variety.hodgeTateMap_ne_zero_of_isCoincidenceSet.md#frag-9f2d6803) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
@@ -182,7 +187,7 @@ end New.Variety
 
 end
 ```
-<sub>`frag:5ec6442a` · L853–925 · uses [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`IsZariskiLocallyTop`](../../../Cohomology/Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-d97d6bbd), [`isZariskiLocallyTop_of_open_cover`](../../../General/Geometry/EtaleCharts.lean/20-isZariskiLocallyTop_of_open_cover.md#frag-640e4ada), [`IsChartCovered`](../../../General/Geometry/EtaleCharts.lean/21-IsChartCovered.md#frag-2cd4a9e0), [`EtaleChart.locus`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-06a2a87b), [`IsCohomDense`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`genericCoeff`](../GenericFibre.lean/23-genericCoeff.md#frag-abf4cf87), [`genericOver`](../GenericFibre.lean/25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6) +18 more</sub>
+<sub>`frag:5ec6442a` · L853–925 · uses [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`EtaleChart.locus`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-06a2a87b), [`IsZariskiLocallyTop`](../../../Cohomology/Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-d97d6bbd), [`isZariskiLocallyTop_of_open_cover`](../../../General/Geometry/EtaleCharts.lean/20-isZariskiLocallyTop_of_open_cover.md#frag-640e4ada), [`IsChartCovered`](../../../General/Geometry/EtaleCharts.lean/21-IsChartCovered.md#frag-2cd4a9e0), [`IsCohomDense`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe), [`genericCoeff`](../GenericFibre.lean/23-genericCoeff.md#frag-abf4cf87), [`genericOver`](../GenericFibre.lean/25-instance-Algebra-k-C_-p-and-3-more.md#frag-d44c85d6) +23 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

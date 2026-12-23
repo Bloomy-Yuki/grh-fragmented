@@ -40,7 +40,7 @@ content_hash: e38dc521784f
 **Source:** [`src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean` L157–177](../../../../../../src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean#L157-L177) · **File overview:** [UnimodularCoefficients.lean](README.md)
 
 **Depends on:**
-- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`closureIntegers`](04-closureIntegers-and-1-more.md#frag-27409e89)
 - [`Exchange.idemAdele`](../../../Adelic/Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -69,7 +69,7 @@ lemma mem_closureIntegers_iff {x : 𝔸 E} :
     x ∈ closureIntegers S ↔ (idemAdele S.conjClosure * x).2 ∈ Ô E :=
   Iff.rfl
 ```
-<sub>`frag:7ecee18b` · L157–159 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`closureIntegers`](04-closureIntegers-and-1-more.md#frag-27409e89), [`Exchange.idemAdele`](../../../Adelic/Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214)</sub>
+<sub>`frag:7ecee18b` · L157–159 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`closureIntegers`](04-closureIntegers-and-1-more.md#frag-27409e89), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Exchange.idemAdele`](../../../Adelic/Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +93,7 @@ lemma idemAdele_conjClosure_mul_self :
     idemAdele S.conjClosure * idemAdele S.conjClosure = idemAdele S.conjClosure := by
   simp [idem_mul_self]
 ```
-<sub>`frag:ed7b9019` · L162–165 · uses [`Exchange.idemAdele`](../../../Adelic/Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24), [`idem_mul_self`](../../../Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5)</sub>
+<sub>`frag:ed7b9019` · L162–165 · uses [`Exchange.idemAdele`](../../../Adelic/Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`idem_mul_self`](../../../Adelic/Adeles/Basic.lean/72-idem_mul_self-and-1-more.md#frag-ab93dae5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +116,7 @@ TODO(agent): one line saying what this block is.
 lemma star_idemAdele_conjClosure : star (idemAdele S.conjClosure) = idemAdele S.conjClosure := by
   aesop
 ```
-<sub>`frag:72aaa5e5` · L168–170 · uses [`Exchange.idemAdele`](../../../Adelic/Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24)</sub>
+<sub>`frag:72aaa5e5` · L168–170 · uses [`Exchange.idemAdele`](../../../Adelic/Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -141,7 +141,7 @@ lemma snd_idemAdele_conjClosure_mul_mul (x y : 𝔸 E) :
       (idemAdele S.conjClosure * x).2 * (idemAdele S.conjClosure * y).2 := by
   rw [← snd_mul, mul_mul_mul_comm, idemAdele_conjClosure_mul_self]
 ```
-<sub>`frag:49ce16cb` · L173–177 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Exchange.idemAdele`](../../../Adelic/Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24), [`idemAdele_conjClosure_mul_self`](#frag-ed7b9019)</sub>
+<sub>`frag:49ce16cb` · L173–177 · uses [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`Exchange.idemAdele`](../../../Adelic/Adeles/StrongApproximation.lean/23-instance-Infinite-FinPlace-E-and-1-more.md#frag-e2f1cf24), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`idemAdele_conjClosure_mul_self`](#frag-ed7b9019)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

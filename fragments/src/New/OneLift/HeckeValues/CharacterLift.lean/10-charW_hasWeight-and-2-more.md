@@ -37,13 +37,18 @@ content_hash: 4943135cdbf4
 
 **Depends on:**
 - [`descentPair`](06-descentPair.md#frag-47fa366d)
+- [`LValueData`](05-LValueData.md#frag-4684ae8e)
 - [`hasWeight_upsilonU1_pow`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/06-upsilonU1_hasWeight-and-4-more.md#frag-806fa46b) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
+- [`AutChar.HasWeight.of_weight_eq`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/02-AutChar.HasWeight.of_weight_eq.md#frag-e51a441d) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`Kernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/07-Kernel.md#frag-62f79daf) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`thetaKernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/19-thetaKernel.md#frag-7199e005) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 - [`isLiftWeight`](09-isLiftWeight.md#frag-322bd1e4)
+- [`finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 
 **Used by:**
+- [`weylGauge_denomBound_smul_pointKernel_le_one`](../AlgebraicPartIntegrality.lean/07-weylGauge_denomBound_smul_pointKernel_le_one.md#frag-4ef20dd9) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
+- [`New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le`](../AlgebraicPartSize.lean/02-New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le.md#frag-90e520ca) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
 - [`LValueData.normalizedCentralOp_inv_mem_integralForms`](../CentralAction.lean/11-LValueData.normalizedCentralOp_inv_mem_integralForms.md#frag-64b7c5ec) · `src/New/OneLift/HeckeValues/CentralAction.lean`
 - [`kernelForm`](12-kernelForm.md#frag-ade70b39)
 - [`kernelForm_invariant`](14-kernelForm_invariant.md#frag-5a855414)
@@ -65,7 +70,7 @@ is definite and the weight has no `colsMinus`, so both exponents are `0`. -/
 instance charW_hasWeight : X.descentPair.charW.HasWeight X.descentPair.detExp 1 :=
   (WeilData.hasWeight_upsilonU1_pow _).of_weight_eq (by simp [funext_iff])
 ```
-<sub>`frag:18887782` · L191–196 · uses [`descentPair`](06-descentPair.md#frag-47fa366d), [`hasWeight_upsilonU1_pow`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/06-upsilonU1_hasWeight-and-4-more.md#frag-806fa46b)</sub>
+<sub>`frag:18887782` · L191–196 · uses [`descentPair`](06-descentPair.md#frag-47fa366d), [`LValueData`](05-LValueData.md#frag-4684ae8e), [`hasWeight_upsilonU1_pow`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/06-upsilonU1_hasWeight-and-4-more.md#frag-806fa46b), [`AutChar.HasWeight.of_weight_eq`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/02-AutChar.HasWeight.of_weight_eq.md#frag-e51a441d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +95,7 @@ TODO(agent): one line saying what this block is.
 instance charV_hasWeight : X.descentPair.charV.HasWeight (-X.rowLength ·) X.tamePart :=
   X.hasWeight.hasWeight_rankTwist.of_weight_eq (by simp)
 ```
-<sub>`frag:18cec6c5` · L199–203 · uses [`descentPair`](06-descentPair.md#frag-47fa366d)</sub>
+<sub>`frag:18cec6c5` · L199–203 · uses [`descentPair`](06-descentPair.md#frag-47fa366d), [`LValueData`](05-LValueData.md#frag-4684ae8e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +124,7 @@ abbrev liftKernel :
       ↥((stdSpace E Unit).hom (stdSpace E n)).finitePart :=
   thetaKernel X.isLiftWeight 1 X.charW_hasWeight X.charV_hasWeight ⊤
 ```
-<sub>`frag:e4525317` · L206–214 · uses [`Kernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/07-Kernel.md#frag-62f79daf), [`descentPair`](06-descentPair.md#frag-47fa366d), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`thetaKernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/19-thetaKernel.md#frag-7199e005), [`isLiftWeight`](09-isLiftWeight.md#frag-322bd1e4), [`charW_hasWeight`](#frag-18887782), [`charV_hasWeight`](#frag-18cec6c5)</sub>
+<sub>`frag:e4525317` · L206–214 · uses [`Kernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/07-Kernel.md#frag-62f79daf), [`descentPair`](06-descentPair.md#frag-47fa366d), [`LValueData`](05-LValueData.md#frag-4684ae8e), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`thetaKernel`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/19-thetaKernel.md#frag-7199e005), [`isLiftWeight`](09-isLiftWeight.md#frag-322bd1e4), [`charW_hasWeight`](#frag-18887782), [`charV_hasWeight`](#frag-18cec6c5) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

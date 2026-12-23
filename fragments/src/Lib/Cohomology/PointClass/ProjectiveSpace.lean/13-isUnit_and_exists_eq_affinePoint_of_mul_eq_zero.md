@@ -37,6 +37,7 @@ content_hash: 1e47bde557b3
 **Source:** [`src/Lib/Cohomology/PointClass/ProjectiveSpace.lean` L217–228](../../../../../../src/Lib/Cohomology/PointClass/ProjectiveSpace.lean#L217-L228) · **File overview:** [ProjectiveSpace.lean](README.md)
 
 **Depends on:**
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`mk`](04-mk.md#frag-0f6f9461)
 - [`New.Variety.projSpace`](02-New.Variety.projSpace.md#frag-c2b4a387)
 - [`structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-f9a36040) · `src/Lib/General/Geometry/EtaleCharts.lean`
@@ -69,7 +70,7 @@ lemma isUnit_and_exists_eq_affinePoint_of_mul_eq_zero [CharZero k] [IsLocalRing 
   ⟨isUnit_mul_sum_of_mul_eq_zero hv hu h_mul_eq_zero,
     exists_eq_map_affinePoint_of_mul_eq_zero hv hu h_mul_eq_zero⟩
 ```
-<sub>`frag:d6d71999` · L217–228 · uses [`mk`](04-mk.md#frag-0f6f9461), [`New.Variety.projSpace`](02-New.Variety.projSpace.md#frag-c2b4a387), [`structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-f9a36040), [`affinePoint`](07-affinePoint.md#frag-692f8d9f), [`isUnit_mul_sum_of_mul_eq_zero`](11-isUnit_mul_sum_of_mul_eq_zero.md#frag-062b1c2d), [`exists_eq_map_affinePoint_of_mul_eq_zero`](12-exists_eq_map_affinePoint_of_mul_eq_zero.md#frag-a6131f6d)</sub>
+<sub>`frag:d6d71999` · L217–228 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`mk`](04-mk.md#frag-0f6f9461), [`New.Variety.projSpace`](02-New.Variety.projSpace.md#frag-c2b4a387), [`structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-f9a36040), [`affinePoint`](07-affinePoint.md#frag-692f8d9f), [`isUnit_mul_sum_of_mul_eq_zero`](11-isUnit_mul_sum_of_mul_eq_zero.md#frag-062b1c2d), [`exists_eq_map_affinePoint_of_mul_eq_zero`](12-exists_eq_map_affinePoint_of_mul_eq_zero.md#frag-a6131f6d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

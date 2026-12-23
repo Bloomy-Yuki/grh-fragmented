@@ -40,6 +40,8 @@ content_hash: 13a3ffe30ff0
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`degreeZeroPart`](02-degreeZeroPart.md#frag-f8d87e21)
 - [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`gradeProj`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-50912653) · `src/Lib/Weil/Periods/PointLattice.lean`
 - [`degreeZeroPart_apply`](03-degreeZeroPart_apply-and-3-more.md#frag-1bde37e7)
 
@@ -66,7 +68,7 @@ lemma degreeZeroPart_mulVec_gradeProj (A : Matrix ι ι (𝔸f E)) (e : ℤ) (y 
   ext i k
   grind [mul_diagonal, diagonal_mul, degreeZeroPart_apply]
 ```
-<sub>`frag:6cdf66dc` · L241–249 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`degreeZeroPart`](02-degreeZeroPart.md#frag-f8d87e21), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`gradeProj`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-50912653), [`degreeZeroPart_apply`](03-degreeZeroPart_apply-and-3-more.md#frag-1bde37e7)</sub>
+<sub>`frag:6cdf66dc` · L241–249 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`degreeZeroPart`](02-degreeZeroPart.md#frag-f8d87e21), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`gradeProj`](../PointLattice.lean/12-gradeProj-and-7-more.md#frag-50912653), [`degreeZeroPart_apply`](03-degreeZeroPart_apply-and-3-more.md#frag-1bde37e7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

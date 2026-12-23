@@ -37,6 +37,9 @@ content_hash: 3cd9e63b56e2
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean` L274–283](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean#L274-L283) · **File overview:** [FloorMeasures.lean](README.md)
 
 **Depends on:**
+- [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorUnipotent`](../FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`exists_heisenbergElem_mem_floorGroup`](10-exists_heisenbergElem_mem_floorGroup.md#frag-a021d212)
 - [`_root_.New.Floors.TraceOne.heisenbergElem`](02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b)
@@ -69,7 +72,7 @@ lemma exists_floorGroup_mul_floorUnipotent
   · -- floor `l` has no hyperbolic pair, and `s` itself lies in `floorGroup (l + 1)`
     exact ⟨s, by grind [mem_inf], 1, one_mem _, by simp⟩
 ```
-<sub>`frag:bf3edb41` · L274–283 · uses [`floorUnipotent`](../FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9), [`exists_heisenbergElem_mem_floorGroup`](10-exists_heisenbergElem_mem_floorGroup.md#frag-a021d212), [`_root_.New.Floors.TraceOne.heisenbergElem`](02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b), [`heisenbergElem_mem_floorUnipotent`](04-heisenbergElem_mem_floorUnipotent.md#frag-5dc6d5af)</sub>
+<sub>`frag:bf3edb41` · L274–283 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorUnipotent`](../FloorGroups.lean/11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-af1fbaa9), [`exists_heisenbergElem_mem_floorGroup`](10-exists_heisenbergElem_mem_floorGroup.md#frag-a021d212), [`_root_.New.Floors.TraceOne.heisenbergElem`](02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b), [`heisenbergElem_mem_floorUnipotent`](04-heisenbergElem_mem_floorUnipotent.md#frag-5dc6d5af)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

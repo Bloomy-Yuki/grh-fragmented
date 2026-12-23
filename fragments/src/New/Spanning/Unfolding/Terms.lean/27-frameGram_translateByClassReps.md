@@ -37,10 +37,13 @@ content_hash: 7d8dfd85322c
 **Source:** [`src/New/Spanning/Unfolding/Terms.lean` L494–508](../../../../../../src/New/Spanning/Unfolding/Terms.lean#L494-L508) · **File overview:** [Terms.lean](README.md)
 
 **Depends on:**
-- [`latticeMiddle`, `frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`latticeMiddle`, `Classes`, `G`, `frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`finAdeleMatrix`](../../RemainingTerms/SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
+- [`Shape.Form.frameGram`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`classCoord`](02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6a845f93)
@@ -74,7 +77,7 @@ lemma frameGram_translateByClassReps :
     (S.latticeMiddle (𝔸f E)).frameGram (S.translateByClassReps c c' γ) = finAdeleMatrix
       (S.frameProducts γ) := by
 ```
-<sub>`frag:800bd46e` · L494–497 · uses [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`finAdeleMatrix`](../../RemainingTerms/SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad), [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851)</sub>
+<sub>`frag:800bd46e` · L494–497 · uses [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`translateByClassReps`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`finAdeleMatrix`](../../RemainingTerms/SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +107,7 @@ TODO(agent): one line saying what this block is.
   simp [frameGram_eq_frameImage, frameImage_translateByClassReps, ← classCoord_conj_splitGram c,
     ← Matrix.mul_assoc, map_splitGram_ratMiddle, h_frame]
 ```
-<sub>`frag:06eb490b` · L499–508 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`classCoord`](02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6a845f93), [`classBasis`](../BesselLevelStructure.lean/09-classBasis.md#frag-9f8e2876), [`toBesselH`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/02-toBesselH.md#frag-2923d17c), [`besselLatticeBasis`](../../Bessel/Basic.lean/40-besselLatticeBasis.md#frag-d8ed00e5), [`Filling.frameGram_eq_frameImage`](../../../../Lib/Adelic/Witt/WittTheorem.lean/35-Filling.frameGram_eq_frameImage-and-1-more.md#frag-37cd7dbb) +3 more</sub>
+<sub>`frag:06eb490b` · L499–508 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`classCoord`](02-Filling.zRowBlockDiagonal-and-8-more.md#frag-6a845f93), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`classBasis`](../BesselLevelStructure.lean/09-classBasis.md#frag-9f8e2876) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -53,16 +53,24 @@ content_hash: 37d3fbcb84b3
 - [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`New.IsLargeLevel.SplitPlaces.fixes_sub_of_frobeniiDetectRoots`](15-New.IsLargeLevel.SplitPlaces.fixes_sub_of_frobeniiDetectRoot.md#frag-b75344f8)
+- [`OpenSubgroup.exists_le_normal_mem_coprime_index`](21-OpenSubgroup.exists_le_normal_mem_coprime_index.md#frag-36392f79)
 - [`devissage_induction`](../../../General/Algebra/CartanMap.lean/11-devissage_induction.md#frag-1b3b8711) · `src/Lib/General/Algebra/CartanMap.lean`
+- [`hasFewCocycles_of_isShortExact`](../SplitPrimeReciprocity.lean/11-hasFewCocycles_of_isShortExact.md#frag-b26827b8) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
+- [`New.IsLargeLevel.SplitPlaces.card_trivialised_restrict_of_isHigmanProjective`](16-New.IsLargeLevel.SplitPlaces.card_trivialised_restrict_of_is.md#frag-9ffa47ae)
 - [`FiniteKilledFixedInj.isHigmanProjective_of_coprime`](../../../General/Algebra/CartanMap.lean/10-FiniteKilledFixedInj.isHigmanProjective_of_coprime.md#frag-681e176b) · `src/Lib/General/Algebra/CartanMap.lean`
 - [`IsHigmanProjective`](../../../General/Algebra/CartanMap.lean/02-IsHigmanProjective-and-1-more.md#frag-dcd9792a) · `src/Lib/General/Algebra/CartanMap.lean`
 - [`trivialisedCocycles`](../SplitPrimeReciprocity.lean/02-trivialisedCocycles.md#frag-8f9c06e4) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`Hom`, `IsShortExact`, `restrictTo`](../../GaloisCohomology/ContinuousCocycles.lean/30-instance-CoeSort-DiscreteModule-R-Type-and-9-more.md#frag-67267190) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`map`](../SplitPrimeReciprocity.lean/05-map.md#frag-da5a2bc6) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`SplitPlaces.mem_and_conj_mem`](../SelmerLevels.lean/20-SplitPlaces.mem_and_conj_mem.md#frag-48260bc3) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_hasFewCocycles`](19-New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_h.md#frag-6376e704)
 - [`IsShortExact.restrictAlong`](../../GaloisCohomology/ContinuousCocycles.lean/31-IsShortExact.restrictAlong.md#frag-6d04115b) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`FiniteKilledFixedInj.right_of_isShortExact`](../../../General/Algebra/CartanMap.lean/08-FiniteKilledFixedInj.right_of_isShortExact.md#frag-68c67891) · `src/Lib/General/Algebra/CartanMap.lean`
+- [`New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_restrictTo`](20-New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_r.md#frag-94f629bb)
+- [`New.IsLargeLevel.SplitPlaces.card_trivialised_eq_of_map_range_eq_top`](17-New.IsLargeLevel.SplitPlaces.card_trivialised_eq_of_map_rang.md#frag-5b64d78d)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_card_cocycles_le`](../Relations.lean/21-exists_card_cocycles_le.md#frag-04aae6bf) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
 <!-- /frag:links -->
 
 <a id="frag-c8a03a7c"></a>
@@ -199,7 +207,7 @@ TODO(agent): one line saying what this block is.
 
 end GreenbergWilesBound
 ```
-<sub>`frag:0682f6ea` · L754–838 · uses [`cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cyclotomicCharMod_eq_of_dvd`](../../Places/DecompositionCyclotomic.lean/09-cyclotomicCharMod_eq_of_dvd-and-1-more.md#frag-773a8d75), [`cyclotomicCharMod_prime_pow_eq`](../../Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-4f30a070), [`exists_open_sylow`](../../../General/Algebra/CartanMap.lean/12-exists_open_sylow.md#frag-47bfb551), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) +17 more</sub>
+<sub>`frag:0682f6ea` · L754–838 · uses [`cyclotomicCharMod`](../../GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cyclotomicCharMod_eq_of_dvd`](../../Places/DecompositionCyclotomic.lean/09-cyclotomicCharMod_eq_of_dvd-and-1-more.md#frag-773a8d75), [`cyclotomicCharMod_prime_pow_eq`](../../Places/DecompositionCyclotomic.lean/13-IsFrob.mem_ker_cyclotomicCharMod_iff-and-5-more.md#frag-4f30a070), [`exists_open_sylow`](../../../General/Algebra/CartanMap.lean/12-exists_open_sylow.md#frag-47bfb551), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`fixedSUnits`](../SelmerLevels.lean/12-fixedSUnits.md#frag-4b2d7c44), [`unitsRep`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-2fef0cba) +24 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

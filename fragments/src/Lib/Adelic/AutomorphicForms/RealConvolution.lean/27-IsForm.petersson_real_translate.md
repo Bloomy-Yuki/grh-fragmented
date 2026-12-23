@@ -38,8 +38,9 @@ content_hash: 73d0813ed591
 
 **Depends on:**
 - [`IsCuspKernel`](04-IsCuspKernel.md#frag-cf8af27a)
-- [`IsForm`, `petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`GInf`, `G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`IsForm`, `petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsForm.conj`, `IsForm.petersson_realConv`](25-IsForm.petersson_realConv-and-1-more.md#frag-9e3b5f40)
 - [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`IsForm.realConv_translate`](26-IsForm.realConv_translate.md#frag-66c515bd)
@@ -65,7 +66,7 @@ theorem IsForm.petersson_real_translate (he : IsCuspKernel B e) (h : V.IsForm e 
     (h' : V.IsForm e F') (x : GInf E s) :
     V.petersson F (fun g : G E s ↦ F' (g * (x, 1))) = conj (e x) / e 1 * V.petersson F F' := by
 ```
-<sub>`frag:cb47119b` · L546–551 · uses [`IsCuspKernel`](04-IsCuspKernel.md#frag-cf8af27a), [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsForm.conj`](25-IsForm.petersson_realConv-and-1-more.md#frag-9e3b5f40)</sub>
+<sub>`frag:cb47119b` · L546–551 · uses [`IsCuspKernel`](04-IsCuspKernel.md#frag-cf8af27a), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0), [`IsForm.conj`](25-IsForm.petersson_realConv-and-1-more.md#frag-9e3b5f40)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ TODO(agent): one line saying what this block is.
     (h'.isBoundedMeasurable.comp (measurable_mul_const (x, 1))), rank_one]
   simp [petersson, mul_left_comm, ← integral_const_mul]
 ```
-<sub>`frag:1047d54c` · L553–560 · uses [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsForm.conj`](25-IsForm.petersson_realConv-and-1-more.md#frag-9e3b5f40), [`IsForm.realConv_translate`](26-IsForm.realConv_translate.md#frag-66c515bd), [`IsForm.petersson_realConv`](25-IsForm.petersson_realConv-and-1-more.md#frag-63c5a4a1), [`IsForm.isBoundedMeasurable`](../Basic.lean/11-IsForm.isBoundedMeasurable-and-1-more.md#frag-82d79ee3), [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0)</sub>
+<sub>`frag:1047d54c` · L553–560 · uses [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsForm.conj`](25-IsForm.petersson_realConv-and-1-more.md#frag-9e3b5f40), [`IsForm.realConv_translate`](26-IsForm.realConv_translate.md#frag-66c515bd), [`IsForm.petersson_realConv`](25-IsForm.petersson_realConv-and-1-more.md#frag-63c5a4a1), [`IsForm.isBoundedMeasurable`](../Basic.lean/11-IsForm.isBoundedMeasurable-and-1-more.md#frag-82d79ee3), [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

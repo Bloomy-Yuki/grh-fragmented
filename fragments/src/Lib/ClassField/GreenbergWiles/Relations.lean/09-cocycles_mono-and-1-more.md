@@ -37,6 +37,9 @@ content_hash: d7dd168e6b64
 
 **Depends on:**
 - [`cocycles`](04-cocycles-and-1-more.md#frag-823ec41b)
+- [`RelationSetting`](03-RelationSetting.md#frag-4b97ca99)
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
 - [`form_sum_eq_zero`](15-form_sum_eq_zero.md#frag-5ac4e3d8)
@@ -59,7 +62,7 @@ lemma cocycles_mono : Monotone D.cocycles := fun _ _ hP _ ⟨⟨hz_cocycle, hz_u
   ⟨⟨hz_cocycle, fun τ ⟨v, hv, hτ⟩ ↦
     hz_unram τ ⟨v, fun h ↦ hv (Set.union_subset_union_right _ hP h), hτ⟩⟩, hz_local⟩
 ```
-<sub>`frag:b90d712a` · L215–217 · uses [`cocycles`](04-cocycles-and-1-more.md#frag-823ec41b)</sub>
+<sub>`frag:b90d712a` · L215–217 · uses [`cocycles`](04-cocycles-and-1-more.md#frag-823ec41b), [`RelationSetting`](03-RelationSetting.md#frag-4b97ca99), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -83,7 +86,7 @@ lemma val_one_nsmul (a : M) : (1 : ZMod m).val • a = a := by
   let : Module (ZMod m) M := AddCommGroup.zmodModule D.nsmul_eq_zero
   simp [← Nat.cast_smul_eq_nsmul (ZMod m)]
 ```
-<sub>`frag:d8aa7012` · L220–223</sub>
+<sub>`frag:d8aa7012` · L220–223 · uses [`RelationSetting`](03-RelationSetting.md#frag-4b97ca99), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

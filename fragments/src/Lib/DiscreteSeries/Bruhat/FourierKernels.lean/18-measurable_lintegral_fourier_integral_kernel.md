@@ -36,7 +36,8 @@ content_hash: 3ea14cbe611e
 <!-- frag:links -->
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean` L275–293](../../../../../../src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean#L275-L293) · **File overview:** [FourierKernels.lean](README.md)
 
-**Depends on:** nothing else in this project.
+**Depends on:**
+- [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 
 **Used by:**
 - [`IsSolvedIn.fourierSqNormLe`](24-IsSolvedIn.fourierSqNormLe.md#frag-b35f0533)
@@ -61,7 +62,7 @@ lemma measurable_lintegral_fourier_integral_kernel {Y Y' Z : Type} [MeasurableSp
     Measurable fun q' : Y' × (ι → A) ↦ ∫⁻ y : Y, ‖∫ w : ι → A, P.ψ (ξ * star q'.2 ⬝ᵥ w) *
       ∫ z : Z, f q'.1 ((y, w), z) ∂ζ (y, w)‖ₑ ^ 2 ∂μ := by
 ```
-<sub>`frag:4fe5591b` · L275–283</sub>
+<sub>`frag:4fe5591b` · L275–283 · uses [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +91,7 @@ TODO(agent): one line saying what this block is.
   exact (StronglyMeasurable.integral_prod_right
     (Measurable.stronglyMeasurable (by fun_prop))).measurable
 ```
-<sub>`frag:da4b0d4d` · L285–293</sub>
+<sub>`frag:da4b0d4d` · L285–293 · uses [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

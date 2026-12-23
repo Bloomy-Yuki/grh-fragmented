@@ -47,6 +47,8 @@ content_hash: f811c04df2c6
 - [`IsKilledBy`](../../../PadicHodge/Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`isFrob_iff`](../../../GaloisRep/Main/LocalConditions.lean/06-isFrob_iff.md#frag-2f5e6bfd) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`eq_pow_of_isFrob`](../../Places/TameInertia.lean/21-eq_pow_of_isFrob.md#frag-0a4052d6) · `src/Lib/ClassField/Places/TameInertia.lean`
+- [`IsAdmissible.tate_twist`](../../../PadicHodge/Crystalline/Basic.lean/36-IsAdmissible.tate_twist.md#frag-e065f9a7) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`decompRep_scalarRep_cyclotomicCharIn_pow_mul`](15-decompRep_scalarRep_cyclotomicCharIn_pow_mul.md#frag-24fbc662)
 - [`linearFrob_twist_cyclotomicGp`](../../../PadicHodge/Crystalline/Regularity.lean/20-linearFrob_twist_cyclotomicGp.md#frag-01c3508c) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`decompRep_scalarRep_eq_cyclotomicCharIn_pow_mul`](16-decompRep_scalarRep_eq_cyclotomicCharIn_pow_mul.md#frag-822f807f)
@@ -129,7 +131,7 @@ TODO(agent): one line saying what this block is.
     rw [eval₂_sub, eval₂_C]
     simp [hq_pow, pow_mul, Algebra.smul_def, mul_sub]
 ```
-<sub>`frag:d1ef6d86` · L369–401 · uses [`scalarRep`](14-scalarRep.md#frag-386847d6), [`PadicPlaceEmbedding`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsWeilPair`](../../../PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`IsKilledBy`](../../../PadicHodge/Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68), [`decompRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`cyclotomicChar`](../../Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-87dbbeb3) +6 more</sub>
+<sub>`frag:d1ef6d86` · L369–401 · uses [`scalarRep`](14-scalarRep.md#frag-386847d6), [`PadicPlaceEmbedding`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsWeilPair`](../../../PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`IsKilledBy`](../../../PadicHodge/Crystalline/Basic.lean/15-coeffEnd-and-1-more.md#frag-ba1e5c68), [`decompRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`cyclotomicChar`](../../Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-87dbbeb3) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

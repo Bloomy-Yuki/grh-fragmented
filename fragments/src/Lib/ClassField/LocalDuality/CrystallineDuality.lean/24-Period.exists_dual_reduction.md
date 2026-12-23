@@ -36,6 +36,7 @@ content_hash: d2bf9cb65573
 **Source:** [`src/Lib/ClassField/LocalDuality/CrystallineDuality.lean` L531–570](../../../../../../src/Lib/ClassField/LocalDuality/CrystallineDuality.lean#L531-L570) · **File overview:** [CrystallineDuality.lean](README.md)
 
 **Depends on:**
+- [`GalLattice`](02-GalLattice.md#frag-383770f6)
 - [`pPowMultiples`](../../../PadicHodge/BlochKato.lean/11-pPowMultiples.md#frag-5ab8d5aa) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`zmodPowToUnits`](../../../PadicHodge/BlochKato.lean/13-zmodPowToUnits.md#frag-be6d2435) · `src/Lib/PadicHodge/BlochKato.lean`
@@ -66,7 +67,7 @@ lemma Period.exists_dual_reduction (b : L' ≃ₗ[ℤ_[ℓ]] Dual ℤ_[ℓ] L) {
       r.ker = pPowMultiples L' m ∧
       Surjective r := by
 ```
-<sub>`frag:841c42be` · L531–540 · uses [`pPowMultiples`](../../../PadicHodge/BlochKato.lean/11-pPowMultiples.md#frag-5ab8d5aa), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`zmodPowToUnits`](../../../PadicHodge/BlochKato.lean/13-zmodPowToUnits.md#frag-be6d2435)</sub>
+<sub>`frag:841c42be` · L531–540 · uses [`GalLattice`](02-GalLattice.md#frag-383770f6), [`pPowMultiples`](../../../PadicHodge/BlochKato.lean/11-pPowMultiples.md#frag-5ab8d5aa), [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`zmodPowToUnits`](../../../PadicHodge/BlochKato.lean/13-zmodPowToUnits.md#frag-be6d2435)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +116,7 @@ TODO(agent): one line saying what this block is.
     card_congr (β := _ →* _ˣ) AddMonoidHom.toMultiplicativeLeft,
     CommGroup.card_monoidHom_of_hasEnoughRootsOfUnity, Nat.card_congr Multiplicative.toAdd, h_card]
 ```
-<sub>`frag:6a1ede8d` · L542–570 · uses [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`zmodPowToUnits`](../../../PadicHodge/BlochKato.lean/13-zmodPowToUnits.md#frag-be6d2435), [`pPowMultiples`](../../../PadicHodge/BlochKato.lean/11-pPowMultiples.md#frag-5ab8d5aa), [`rootPowHom`](../../Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf), [`index_pPowMultiples`](../../../PadicHodge/BlochKato.lean/12-index_pPowMultiples.md#frag-8b4badbf)</sub>
+<sub>`frag:6a1ede8d` · L542–570 · uses [`DiscreteUnits`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`zmodPowToUnits`](../../../PadicHodge/BlochKato.lean/13-zmodPowToUnits.md#frag-be6d2435), [`GalLattice`](02-GalLattice.md#frag-383770f6), [`pPowMultiples`](../../../PadicHodge/BlochKato.lean/11-pPowMultiples.md#frag-5ab8d5aa), [`rootPowHom`](../../Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf), [`index_pPowMultiples`](../../../PadicHodge/BlochKato.lean/12-index_pPowMultiples.md#frag-8b4badbf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

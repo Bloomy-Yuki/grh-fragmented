@@ -37,9 +37,11 @@ content_hash: 7f43f637746b
 
 **Depends on:**
 - [`Lift`](02-galActionGL-and-5-more.md#frag-c51b8421)
+- [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`evalGL_sub`](05-Lift.hasCommonLift-and-4-more.md#frag-5d22fbef)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`Lift.rankPart_mulMoebius_mul_constOne`](19-Lift.rankPart_mulMoebius_mul_constOne.md#frag-cb52295a)
 <!-- /frag:links -->
 
 <a id="frag-bb3c5c9d"></a>
@@ -55,7 +57,7 @@ TODO(agent): one line saying what this block is.
 F - G lifts to F' - G'. -/
 lemma Lift.sub (h : Lift R F F') (h' : Lift R G G') : Lift R (F - G) (F' - G') := by
 ```
-<sub>`frag:bb3c5c9d` · L334–336 · uses [`Lift`](02-galActionGL-and-5-more.md#frag-c51b8421)</sub>
+<sub>`frag:bb3c5c9d` · L334–336 · uses [`Lift`](02-galActionGL-and-5-more.md#frag-c51b8421), [`Hall`](../../Green/HallAlgebra.lean/02-SimClass-and-2-more.md#frag-875e0b31)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

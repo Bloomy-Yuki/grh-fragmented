@@ -37,6 +37,7 @@ content_hash: 9d3cd7a476a0
 
 **Depends on:**
 - [`LongExactSeq.Hom`](03-LongExactSeq.Hom.md#frag-4e90818a)
+- [`LongExactSeq`](02-LongExactSeq.md#frag-d375fc5c)
 - [`allBijective_iff_forall_bijectiveUpTo`](08-BijectiveUpTo.injective-and-2-more.md#frag-5c694ca6)
 - [`four_lemma`](18-four_lemma.md#frag-62500e4e)
 - [`LongExactSeq.rotateMap`](05-LongExactSeq.rotateMap.md#frag-930bdfef)
@@ -45,7 +46,11 @@ content_hash: 9d3cd7a476a0
 - [`LongExactSeq.rotate`](04-LongExactSeq.rotate.md#frag-20c6cad8)
 - [`LongExactSeq.Hom.rotate`](06-LongExactSeq.Hom.rotate.md#frag-c2aa4f9f)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`Comparison.devissage`](../../../Cohomology/Etale/BijectiveComparisons.lean/20-Comparison.devissage.md#frag-75fea74b) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`lerayHirsch.devissage`](../../../Cohomology/LerayHirsch.lean/13-lerayHirsch.devissage.md#frag-d8ab8388) · `src/Lib/Cohomology/LerayHirsch.lean`
+- [`isBijective_relFreeAb_tautologicalSection`](../../../Cohomology/TorsionTheories.lean/16-isBijective_relFreeAb_tautologicalSection.md#frag-9ad2d5e6) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`HasBaseChange.devissage`](../CohomologyBaseChange.lean/14-HasBaseChange.devissage.md#frag-8726581b) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
 <!-- /frag:links -->
 
 <a id="frag-3888e9ce"></a>
@@ -62,7 +67,7 @@ bijective in all degrees (`AllBijective`), then b is bijective in all degrees ex
 lemma five_lemma (h : Hom L L' a b c) (hc : AllBijective fun n : ℕ ↦ c n) :
     (AllBijective fun n : ℕ ↦ b n) ↔ AllBijective fun n : ℕ ↦ a n := by
 ```
-<sub>`frag:3888e9ce` · L339–342 · uses [`LongExactSeq.Hom`](03-LongExactSeq.Hom.md#frag-4e90818a)</sub>
+<sub>`frag:3888e9ce` · L339–342 · uses [`LongExactSeq.Hom`](03-LongExactSeq.Hom.md#frag-4e90818a), [`LongExactSeq`](02-LongExactSeq.md#frag-d375fc5c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +106,7 @@ end Hom
 
 end LongExactSeq
 ```
-<sub>`frag:dfe7d28b` · L344–362 · uses [`allBijective_iff_forall_bijectiveUpTo`](08-BijectiveUpTo.injective-and-2-more.md#frag-5c694ca6), [`four_lemma`](18-four_lemma.md#frag-62500e4e), [`LongExactSeq.rotateMap`](05-LongExactSeq.rotateMap.md#frag-930bdfef), [`rotateMap_injective`](17-rotateMap_injective-and-1-more.md#frag-ad551c03), [`rotateMap_surjective`](17-rotateMap_injective-and-1-more.md#frag-8af91e68), [`BijectiveUpTo`](07-BijectiveUpTo.md#frag-ca460487), [`LongExactSeq.rotate`](04-LongExactSeq.rotate.md#frag-20c6cad8), [`LongExactSeq.Hom.rotate`](06-LongExactSeq.Hom.rotate.md#frag-c2aa4f9f)</sub>
+<sub>`frag:dfe7d28b` · L344–362 · uses [`allBijective_iff_forall_bijectiveUpTo`](08-BijectiveUpTo.injective-and-2-more.md#frag-5c694ca6), [`four_lemma`](18-four_lemma.md#frag-62500e4e), [`LongExactSeq.rotateMap`](05-LongExactSeq.rotateMap.md#frag-930bdfef), [`LongExactSeq`](02-LongExactSeq.md#frag-d375fc5c), [`rotateMap_injective`](17-rotateMap_injective-and-1-more.md#frag-ad551c03), [`rotateMap_surjective`](17-rotateMap_injective-and-1-more.md#frag-8af91e68), [`BijectiveUpTo`](07-BijectiveUpTo.md#frag-ca460487), [`LongExactSeq.rotate`](04-LongExactSeq.rotate.md#frag-20c6cad8) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,17 +38,21 @@ content_hash: 0498b13c8e03
 
 **Depends on:**
 - [`IsPlaceOver`, `IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `Ω`, `decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`LocField`, `FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localArtin`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
-- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`FinPlace.q`, `LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`Space.forms`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
+- [`Isotypic`](../../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`parahoricEigenspace`](../../../LocalGL/Iwahori/SphericalExponents.lean/16-parahoricEigenspace.md#frag-85e1964e) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
 - [`Patching.localFormRep`](../LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
 - [`heckeCoset`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-6a3204b8) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`proIwahori`](../../../LocalGL/Iwahori/ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`Isotypic.galRep`](../../Main/AllRanks.lean/18-Isotypic.heckeEigenvalues-and-2-more.md#frag-abbecd78) · `src/Lib/GaloisRep/Main/AllRanks.lean`
-- [`Space.forms`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`Isotypic.map_mem`](../../Main/AllRanks.lean/22-Isotypic.map_mem.md#frag-2926ad3d) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`heckeFun_mem_localGroupAlgebra`](../../Main/AllRanks.lean/20-heckeFun_mem_localGroupAlgebra.md#frag-f857d7b0) · `src/Lib/GaloisRep/Main/AllRanks.lean`
 - [`parahoricEigenspace_mem_invtSubmodule`](../../../LocalGL/Iwahori/SphericalExponents.lean/18-parahoricEigenspace_mem_invtSubmodule.md#frag-fa64ecb0) · `src/Lib/LocalGL/Iwahori/SphericalExponents.lean`
@@ -98,7 +102,7 @@ lemma hecke_eq_frob_on_parahoricEigenspace (hA : IsPlaceOver A w)
     ιℓ.symm (T * M).trace • aeval U G y =
       ιℓ.symm (aeval F (G.map ιℓ.toRingHom) * T * M).trace • y := by
 ```
-<sub>`frag:93af9719` · L690–710 · uses [`IsPlaceOver`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`localArtin`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`inertiaGroup`](../../../ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`parahoricEigenspace`](../../../LocalGL/Iwahori/SphericalExponents.lean/16-parahoricEigenspace.md#frag-85e1964e) +5 more</sub>
+<sub>`frag:93af9719` · L690–710 · uses [`IsPlaceOver`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localArtin`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`IsFrob`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-0131d1a0) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -172,7 +176,7 @@ end New.Patching
 
 end TypeFrobenius
 ```
-<sub>`frag:4a0b6faa` · L712–765 · uses [`Patching.localFormRep`](../LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28), [`Space.forms`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`parahoricEigenspace`](../../../LocalGL/Iwahori/SphericalExponents.lean/16-parahoricEigenspace.md#frag-85e1964e), [`Isotypic.map_mem`](../../Main/AllRanks.lean/22-Isotypic.map_mem.md#frag-2926ad3d), [`heckeFun_mem_localGroupAlgebra`](../../Main/AllRanks.lean/20-heckeFun_mem_localGroupAlgebra.md#frag-f857d7b0), [`parahoricEigenspace_mem_invtSubmodule`](../../../LocalGL/Iwahori/SphericalExponents.lean/18-parahoricEigenspace_mem_invtSubmodule.md#frag-fa64ecb0), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`IsParahoricCompatible`](15-IsParahoricCompatible.md#frag-9ec2c836) +12 more</sub>
+<sub>`frag:4a0b6faa` · L712–765 · uses [`Patching.localFormRep`](../LocalFormTypes.lean/02-Patching.embedAtSplit-and-1-more.md#frag-27047a28), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Space.forms`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-b8d69e42), [`Isotypic`](../../Main/AllRanks.lean/16-localGroupAlgebra-and-2-more.md#frag-9964b080), [`parahoricEigenspace`](../../../LocalGL/Iwahori/SphericalExponents.lean/16-parahoricEigenspace.md#frag-85e1964e), [`Isotypic.map_mem`](../../Main/AllRanks.lean/22-Isotypic.map_mem.md#frag-2926ad3d) +20 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

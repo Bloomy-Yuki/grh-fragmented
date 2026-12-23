@@ -39,6 +39,7 @@ content_hash: 9c5f7c456fab
 **Source:** [`src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean` L829–847](../../../../../../src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean#L829-L847) · **File overview:** [PAdicGauge.lean](README.md)
 
 **Depends on:**
+- [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1)
 - [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`placeAt`, `LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51)
 - [`StdClasses`](11-StdClasses.md#frag-314cf58a)
@@ -73,7 +74,7 @@ abbrev ValueIndex (H : Subgroup (∀ i : S.ChosenIndex ⊕ S.TwistIndex, GL n (R
     (κ : InfinitePlace E → ℕ → ℕ) : Type :=
   StdClasses (levelOf S.placeAt H) × WeylIndex n κ
 ```
-<sub>`frag:de4a1d3a` · L829–835 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`StdClasses`](11-StdClasses.md#frag-314cf58a), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6)</sub>
+<sub>`frag:de4a1d3a` · L829–835 · uses [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`StdClasses`](11-StdClasses.md#frag-314cf58a), [`levelOf`](../../Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-84196329), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ TODO(agent): one line saying what this block is.
 def valueCoord : S.LevelForm H χ κ e →ₗ[ℂ] ValueIndex H κ → ℂ :=
   LinearMap.pi fun i ↦ LinearMap.proj i.2 ∘ₗ Rows.evalForm i.1.out
 ```
-<sub>`frag:317485e1` · L838–840 · uses [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`ValueIndex`](#frag-de4a1d3a), [`_root_.New.Rows.evalForm`](22-_root_.New.Rows.evalForm.md#frag-58a72ebb)</sub>
+<sub>`frag:317485e1` · L838–840 · uses [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`ValueIndex`](#frag-de4a1d3a), [`_root_.New.Rows.evalForm`](22-_root_.New.Rows.evalForm.md#frag-58a72ebb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +122,7 @@ def valueMetric (H : Subgroup (∀ i : S.ChosenIndex ⊕ S.TwistIndex, GL n (Res
     (κ : InfinitePlace E → ℕ → ℕ) : Matrix (ValueIndex H κ) (ValueIndex H κ) ℚ :=
   1 ⊗ₖ weylGramOver
 ```
-<sub>`frag:528fdc65` · L843–847 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`ValueIndex`](#frag-de4a1d3a), [`weylGramOver`](../../../GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-d5fe0dc8)</sub>
+<sub>`frag:528fdc65` · L843–847 · uses [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51), [`ValueIndex`](#frag-de4a1d3a), [`weylGramOver`](../../../GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-d5fe0dc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

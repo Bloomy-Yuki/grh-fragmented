@@ -41,6 +41,7 @@ content_hash: "395017967311"
 - [`LandsIn`, `PointFn`](../LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`H0`](../LineBundles.lean/08-H0.md#frag-1141e97e) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`H0_ext`](../../../Shimura/ThetaGroup.lean/05-H0_ext.md#frag-108ec4b9) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`ext_of_dominant_of_isOpenCover`](../LineBundles.lean/26-ext_of_dominant_of_isOpenCover.md#frag-e6b3c22e) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`isOpenCover_top`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-c5d02403) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`LandsIn.comp`](../LineBundles.lean/03-landsIn_inf-and-3-more.md#frag-3c53741b) · `src/Lib/General/Geometry/LineBundles.lean`
 
@@ -93,7 +94,7 @@ TODO(agent): one line saying what this block is.
   change s c C (Spec.map χ ≫ ξ) = 0
   rw [s_glue c i C _ hu (hi.comp _), s_reg _ χ ξ hi, show s i B ξ = 0 from hs, map_zero, mul_zero]
 ```
-<sub>`frag:27dad6ef` · L294–300 · uses [`H0_ext`](../../../Shimura/ThetaGroup.lean/05-H0_ext.md#frag-108ec4b9), [`isOpenCover_top`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-c5d02403), [`LandsIn.comp`](../LineBundles.lean/03-landsIn_inf-and-3-more.md#frag-3c53741b)</sub>
+<sub>`frag:27dad6ef` · L294–300 · uses [`H0_ext`](../../../Shimura/ThetaGroup.lean/05-H0_ext.md#frag-108ec4b9), [`ext_of_dominant_of_isOpenCover`](../LineBundles.lean/26-ext_of_dominant_of_isOpenCover.md#frag-e6b3c22e), [`isOpenCover_top`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-c5d02403), [`LandsIn.comp`](../LineBundles.lean/03-landsIn_inf-and-3-more.md#frag-3c53741b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

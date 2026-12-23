@@ -37,7 +37,9 @@ content_hash: 6ecafe697299
 **Source:** [`src/Lib/ClassField/LocalDuality/CrystallineDuality.lean` L840–916](../../../../../../src/Lib/ClassField/LocalDuality/CrystallineDuality.lean#L840-L916) · **File overview:** [CrystallineDuality.lean](README.md)
 
 **Depends on:**
+- [`OverGp`](../../../PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`IsPotentiallyCrystalline`](../../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`GalLattice`](02-GalLattice.md#frag-383770f6)
 - [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`pPowMultiples`](../../../PadicHodge/BlochKato.lean/11-pPowMultiples.md#frag-5ab8d5aa) · `src/Lib/PadicHodge/BlochKato.lean`
@@ -94,7 +96,7 @@ lemma Period.IsPotentiallyCrystalline.relIndex_dvd_of_orthogonal [IsTopologicalG
     ((crysCocycles L.ρ).toAddSubgroup.map (q.toAddMonoidHom.compLeft Γ)).relIndex S ∣
       H.relIndex (crysCocycles L'.ρ).toAddSubgroup := by
 ```
-<sub>`frag:cd068dc0` · L840–860 · uses [`IsPotentiallyCrystalline`](../../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`pPowMultiples`](../../../PadicHodge/BlochKato.lean/11-pPowMultiples.md#frag-5ab8d5aa), [`crysCocycles`](../../../PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`Period.IsCupOrthogonal`](27-Period.IsCupOrthogonal.md#frag-9c574570)</sub>
+<sub>`frag:cd068dc0` · L840–860 · uses [`OverGp`](../../../PadicHodge/Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`IsPotentiallyCrystalline`](../../../PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`GalLattice`](02-GalLattice.md#frag-383770f6), [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`pPowMultiples`](../../../PadicHodge/BlochKato.lean/11-pPowMultiples.md#frag-5ab8d5aa), [`crysCocycles`](../../../PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`Period.IsCupOrthogonal`](27-Period.IsCupOrthogonal.md#frag-9c574570)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -169,7 +171,7 @@ end CrystallineDuality
 
 end
 ```
-<sub>`frag:e6597bd9` · L862–916 · uses [`Period.isLocalGalois_of_isOpenEmbedding`](../../Places/DecompositionCompletion.lean/09-Period.isLocalGalois_of_isOpenEmbedding.md#frag-e937b52e), [`DiscreteModule.cartierDual`](../../GaloisCohomology/KummerCyclicClasses.lean/10-DiscreteModule.cartierDual.md#frag-979fb578), [`zmodPowToUnits`](../../../PadicHodge/BlochKato.lean/13-zmodPowToUnits.md#frag-be6d2435), [`pPowMultiples`](../../../PadicHodge/BlochKato.lean/11-pPowMultiples.md#frag-5ab8d5aa), [`Period.exists_dual_reduction`](24-Period.exists_dual_reduction.md#frag-841c42be), [`Period.dual_reduction_equivariant`](34-Period.dual_reduction_equivariant.md#frag-4c0bd836), [`crysCocycles`](../../../PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`Z1`](../../GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5) +10 more</sub>
+<sub>`frag:e6597bd9` · L862–916 · uses [`Period.isLocalGalois_of_isOpenEmbedding`](../../Places/DecompositionCompletion.lean/09-Period.isLocalGalois_of_isOpenEmbedding.md#frag-e937b52e), [`GalLattice`](02-GalLattice.md#frag-383770f6), [`DiscreteModule.cartierDual`](../../GaloisCohomology/KummerCyclicClasses.lean/10-DiscreteModule.cartierDual.md#frag-979fb578), [`zmodPowToUnits`](../../../PadicHodge/BlochKato.lean/13-zmodPowToUnits.md#frag-be6d2435), [`pPowMultiples`](../../../PadicHodge/BlochKato.lean/11-pPowMultiples.md#frag-5ab8d5aa), [`Period.exists_dual_reduction`](24-Period.exists_dual_reduction.md#frag-841c42be), [`Period.dual_reduction_equivariant`](34-Period.dual_reduction_equivariant.md#frag-4c0bd836), [`crysCocycles`](../../../PadicHodge/Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -53,6 +53,7 @@ content_hash: d9345b75d335
 - [`exists_heckeSplit_eq_smul`](../../../Weil/Unramified/SplitHecke.lean/24-exists_heckeSplit_eq_smul.md#frag-7dede078) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`hasHeckePolynomial_of_heckeSplit`](../../../Weil/Unramified/SplitHecke.lean/20-hasHeckePolynomial_of_heckeSplit.md#frag-eca624ea) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`scaleRoots_heckePoly_eq`](07-scaleRoots_heckePoly_eq.md#frag-ab854bbc)
+- [`New.HasHeckePolyAt.isMonicOfDegree`](../Defs.lean/05-New.HasHeckePolyAt.isMonicOfDegree.md#frag-99170a14) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`frobValue_div_mul_heckeCoeff_eq_one`](09-frobValue_div_mul_heckeCoeff_eq_one.md#frag-1bfe0c84)
 - [`heckeCoeff_toAlgebraic_eq`](10-heckeCoeff_toAlgebraic_eq.md#frag-ac974507)
 
@@ -134,7 +135,7 @@ TODO(agent): one line saying what this block is.
     (hF_eig.isMonicOfDegree hF_ne).natDegree_eq h_eigval
     (frobValue_div_mul_heckeCoeff_eq_one hb s w) (heckeCoeff_toAlgebraic_eq hb w)
 ```
-<sub>`frag:d8a6b50c` · L421–441 · uses [`heckeSplit`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008), [`rightRegular`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-25912e41), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`exists_heckeSplit_eq_smul`](../../../Weil/Unramified/SplitHecke.lean/24-exists_heckeSplit_eq_smul.md#frag-7dede078), [`HasHeckePolyAt`](../Defs.lean/02-Weight-and-5-more.md#frag-83ab1a2d), [`heckePoly`](../Defs.lean/02-Weight-and-5-more.md#frag-637e9040), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) +9 more</sub>
+<sub>`frag:d8a6b50c` · L421–441 · uses [`heckeSplit`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008), [`rightRegular`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-25912e41), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`exists_heckeSplit_eq_smul`](../../../Weil/Unramified/SplitHecke.lean/24-exists_heckeSplit_eq_smul.md#frag-7dede078), [`HasHeckePolyAt`](../Defs.lean/02-Weight-and-5-more.md#frag-83ab1a2d), [`heckePoly`](../Defs.lean/02-Weight-and-5-more.md#frag-637e9040), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

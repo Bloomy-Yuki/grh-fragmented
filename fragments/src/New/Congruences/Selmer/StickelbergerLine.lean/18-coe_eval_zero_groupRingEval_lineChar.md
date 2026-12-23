@@ -40,6 +40,7 @@ content_hash: b94ff2332216
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`U1ClassGroup`](../StickelbergerSystems.lean/05-U1ClassGroup-and-1-more.md#frag-19a30688) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`groupRingEval`](../StickelbergerSystems.lean/09-groupRingEval.md#frag-677fc6da) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
 - [`lineChar`](14-lineChar.md#frag-0b105dc2)
 - [`coe_eval_groupRingEval`](16-coe_eval_groupRingEval.md#frag-efd5d8d2)
@@ -68,7 +69,7 @@ lemma coe_eval_zero_groupRingEval_lineChar (h : Gal(Ω/E) →* Multiplicative (Z
 
 end Line
 ```
-<sub>`frag:c3f1fd4d` · L356–365 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`U1ClassGroup`](../StickelbergerSystems.lean/05-U1ClassGroup-and-1-more.md#frag-19a30688), [`groupRingEval`](../StickelbergerSystems.lean/09-groupRingEval.md#frag-677fc6da), [`lineChar`](14-lineChar.md#frag-0b105dc2), [`coe_eval_groupRingEval`](16-coe_eval_groupRingEval.md#frag-efd5d8d2)</sub>
+<sub>`frag:c3f1fd4d` · L356–365 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`U1ClassGroup`](../StickelbergerSystems.lean/05-U1ClassGroup-and-1-more.md#frag-19a30688), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`groupRingEval`](../StickelbergerSystems.lean/09-groupRingEval.md#frag-677fc6da), [`lineChar`](14-lineChar.md#frag-0b105dc2), [`coe_eval_groupRingEval`](16-coe_eval_groupRingEval.md#frag-efd5d8d2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

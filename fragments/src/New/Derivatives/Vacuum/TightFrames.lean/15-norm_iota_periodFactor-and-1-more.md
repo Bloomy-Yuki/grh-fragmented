@@ -39,6 +39,7 @@ content_hash: "597e92876016"
 
 **Depends on:**
 - [`Φ`, `E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`periodFactor`](06-areaScale-and-2-more.md#frag-78421937)
 - [`adeleExtension`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/32-adeleExtension.md#frag-f7d76440) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`weightEmbedding`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/36-weightEmbedding.md#frag-477d6024) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
@@ -73,7 +74,7 @@ lemma norm_iota_periodFactor (τ : P.Φ s) :
   rw [periodFactor, map_div₀, norm_div, norm_iota_chowlaSelbergUnit, div_one,
     norm_iota_vacuumRoot τ]
 ```
-<sub>`frag:91e441d8` · L347–353 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`periodFactor`](06-areaScale-and-2-more.md#frag-78421937), [`adeleExtension`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/32-adeleExtension.md#frag-f7d76440), [`weightEmbedding`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/36-weightEmbedding.md#frag-477d6024), [`α`](../../Field/WeilData.lean/13-fragment.md#frag-ada03329), [`norm_iota_chowlaSelbergUnit`](05-norm_iota_chowlaSelbergUnit-and-1-more.md#frag-6d940c4b), [`norm_iota_vacuumRoot`](13-norm_iota_vacuumRoot.md#frag-5fb1a4ec)</sub>
+<sub>`frag:91e441d8` · L347–353 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`periodFactor`](06-areaScale-and-2-more.md#frag-78421937), [`adeleExtension`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/32-adeleExtension.md#frag-f7d76440), [`weightEmbedding`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/36-weightEmbedding.md#frag-477d6024), [`α`](../../Field/WeilData.lean/13-fragment.md#frag-ada03329), [`norm_iota_chowlaSelbergUnit`](05-norm_iota_chowlaSelbergUnit-and-1-more.md#frag-6d940c4b), [`norm_iota_vacuumRoot`](13-norm_iota_vacuumRoot.md#frag-5fb1a4ec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +102,7 @@ lemma norm_periodFactor_mul_conj_le_one {y : P.E s} (hy : finiteImage id y ∈ �
   simpa [finiteImage_id_eq_inv_alpha_mul, norm_iota_periodFactor τ, starRingEnd_apply y] using
     norm_adeleExtension_le_one (weightEmbedding ιₚ τ) hy
 ```
-<sub>`frag:e2820f72` · L356–363 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`finiteImage`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`periodFactor`](06-areaScale-and-2-more.md#frag-78421937), [`finiteImage_id_eq_inv_alpha_mul`](09-coe_trace_eq_sum-and-1-more.md#frag-f2377cf7), [`norm_iota_periodFactor`](#frag-91e441d8), [`norm_adeleExtension_le_one`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/33-adeleExtension_algebraMap-and-3-more.md#frag-784ea730) +1 more</sub>
+<sub>`frag:e2820f72` · L356–363 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`finiteImage`](../../../../Lib/General/LinearAlgebra/PolarDecomposition.lean/03-finiteImage-and-1-more.md#frag-a1c1fca0), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`periodFactor`](06-areaScale-and-2-more.md#frag-78421937), [`finiteImage_id_eq_inv_alpha_mul`](09-coe_trace_eq_sum-and-1-more.md#frag-f2377cf7), [`norm_iota_periodFactor`](#frag-91e441d8) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,6 +40,7 @@ content_hash: bec91f425d69
 
 **Depends on:**
 - [`BesselSystem`](../Basic.lean/59-BesselSystem.md#frag-8107fc94) · `src/New/Spanning/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FullOrCut`](../Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76) · `src/New/Spanning/Bessel/Basic.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`piKernel`](02-piKernel.md#frag-76a6ed11)
@@ -64,7 +65,7 @@ lemma continuous_piKernel (X : ι → BesselSystem 𝔰 b f) (σ : FullOrCut) (�
     Continuous (piKernel X σ γ) := by
   fun_prop [piKernel]
 ```
-<sub>`frag:09a48ec0` · L59–61 · uses [`BesselSystem`](../Basic.lean/59-BesselSystem.md#frag-8107fc94), [`FullOrCut`](../Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`piKernel`](02-piKernel.md#frag-76a6ed11)</sub>
+<sub>`frag:09a48ec0` · L59–61 · uses [`BesselSystem`](../Basic.lean/59-BesselSystem.md#frag-8107fc94), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FullOrCut`](../Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`piKernel`](02-piKernel.md#frag-76a6ed11)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +117,7 @@ lemma inCut_of_piKernel_ne_zero (X : ι → BesselSystem 𝔰 b f) {γ z : ι �
     h_ne (PiLp.ext fun i ↦ prod_eq_zero (mem_univ v) (by simp [h_zero]))
   exact (X v).isCutPair.inCut_of_ne_zero _ h_W
 ```
-<sub>`frag:26fdeb7c` · L70–77 · uses [`BesselSystem`](../Basic.lean/59-BesselSystem.md#frag-8107fc94), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`piKernel`](02-piKernel.md#frag-76a6ed11), [`InCut`](../Basic.lean/52-InCut-and-4-more.md#frag-60ce504a)</sub>
+<sub>`frag:26fdeb7c` · L70–77 · uses [`BesselSystem`](../Basic.lean/59-BesselSystem.md#frag-8107fc94), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`piKernel`](02-piKernel.md#frag-76a6ed11), [`InCut`](../Basic.lean/52-InCut-and-4-more.md#frag-60ce504a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

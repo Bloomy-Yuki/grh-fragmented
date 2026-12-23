@@ -49,6 +49,7 @@ content_hash: c78134478f13
 
 **Used by:**
 - [`New.GaloisRep.exists_place_apart`](../SplitCase.lean/03-New.GaloisRep.exists_place_apart.md#frag-f7495539) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`pel_good_of_safe`](../../../Shimura/IntegralModel/PELDataExistence.lean/07-pel_good_of_safe.md#frag-10bba10b) · `src/Lib/Shimura/IntegralModel/PELDataExistence.lean`
 <!-- /frag:links -->
 
 <a id="frag-46f41d6e"></a>

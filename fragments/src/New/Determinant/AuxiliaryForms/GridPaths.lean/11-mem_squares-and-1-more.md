@@ -38,6 +38,7 @@ content_hash: 45e7832c9496
 **Depends on:**
 - [`squares`](10-squares.md#frag-d7b54218)
 - [`TwoGridPath`](08-TwoGridPath-and-2-more.md#frag-0d62bc27)
+- [`le_and_le`](04-column_self-and-2-more.md#frag-9c0d42f5)
 
 **Used by:**
 - [`squares_subset`](12-squares_subset.md#frag-0e8cfd31)
@@ -66,7 +67,7 @@ lemma mem_squares : s ∈ Γ.squares ↔
     s.swap ∈ (Γ.half true).squares := by
   grind [squares]
 ```
-<sub>`frag:04cc6c01` · L219–227 · uses [`squares`](10-squares.md#frag-d7b54218)</sub>
+<sub>`frag:04cc6c01` · L219–227 · uses [`squares`](10-squares.md#frag-d7b54218), [`TwoGridPath`](08-TwoGridPath-and-2-more.md#frag-0d62bc27)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +89,7 @@ TODO(agent): one line saying what this block is.
 /-- A path from `(m, 0)` to `(0, m)` meets the diagonal at a node with indices at most `m`. -/
 lemma diagonalIndex_le (Γ : TwoGridPath m) : Γ.diagonalIndex ≤ m := (Γ.half false).le_and_le.2
 ```
-<sub>`frag:66829c74` · L230–231 · uses [`TwoGridPath`](08-TwoGridPath-and-2-more.md#frag-0d62bc27)</sub>
+<sub>`frag:66829c74` · L230–231 · uses [`TwoGridPath`](08-TwoGridPath-and-2-more.md#frag-0d62bc27), [`le_and_le`](04-column_self-and-2-more.md#frag-9c0d42f5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

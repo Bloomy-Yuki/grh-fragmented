@@ -37,6 +37,9 @@ content_hash: 37cfecf9ce01
 
 **Depends on:**
 - [`levelOf`](18-IsConjApart-and-2-more.md#frag-84196329)
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2) · `src/Lib/General/Topology.lean`
 - [`principalLevel_le_levelOf`](21-inf_trivialOn_le_levelOf-and-1-more.md#frag-ce904af5)
 - [`isOpen_principalLevel`](11-isOpen_principalLevel-and-1-more.md#frag-72710739)
 
@@ -66,7 +69,7 @@ TODO(agent): one line saying what this block is.
 /-- For a finite family of places, the level `levelOf w H` is open in G_f. -/
 lemma isOpen_levelOf [Finite ι] : (levelOf w H).IsOpen := by
 ```
-<sub>`frag:6ef8b3dc` · L325–326 · uses [`levelOf`](18-IsConjApart-and-2-more.md#frag-84196329)</sub>
+<sub>`frag:6ef8b3dc` · L325–326 · uses [`levelOf`](18-IsConjApart-and-2-more.md#frag-84196329), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +96,7 @@ TODO(agent): one line saying what this block is.
   exact isOpen_mono (principalLevel_le_levelOf (mem_iInf.1 (absNorm_mem I)))
     (isOpen_principalLevel h_ne)
 ```
-<sub>`frag:d590d291` · L328–334 · uses [`principalLevel_le_levelOf`](21-inf_trivialOn_le_levelOf-and-1-more.md#frag-ce904af5), [`isOpen_principalLevel`](11-isOpen_principalLevel-and-1-more.md#frag-72710739)</sub>
+<sub>`frag:d590d291` · L328–334 · uses [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`principalLevel_le_levelOf`](21-inf_trivialOn_le_levelOf-and-1-more.md#frag-ce904af5), [`isOpen_principalLevel`](11-isOpen_principalLevel-and-1-more.md#frag-72710739)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

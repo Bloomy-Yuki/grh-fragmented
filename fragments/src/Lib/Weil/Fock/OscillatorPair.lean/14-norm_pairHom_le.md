@@ -43,6 +43,7 @@ content_hash: 14d903da71cd
 - [`U.norm_inv`](../../../General/LinearAlgebra/HermitianMatrices.lean/19-U.norm_inv.md#frag-325a1472) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 
 **Used by:**
+- [`_root_.New.norm_realPairWeil_le`](../../DualPair/ThetaLiftConvergence.lean/06-_root_.New.norm_realPairWeil_le.md#frag-472e8254) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`_root_.New.exists_norm_pairWeil_mul_real_le`](../../DualPair/ThetaLiftConvergence.lean/07-_root_.New.exists_norm_pairWeil_mul_real_le.md#frag-4866052a) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`oscillatorRep_detTwist_inr`](23-oscillatorRep_detTwist_inr.md#frag-07101007)
 - [`oscillatorRep_detTwist_inl`](24-oscillatorRep_detTwist_inl.md#frag-5c1e6ec4)

@@ -37,6 +37,8 @@ content_hash: b407306fc961
 
 **Depends on:**
 - [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Classes`, `M`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Filling.imSkewLattice`](../../../../Lib/General/NumberTheory/LatticeCovolumes.lean/24-Filling.imSkewLattice.md#frag-1c326ce9) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
 - [`frameScaleSq`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -73,7 +75,7 @@ lemma exists_rowCoords_snd_eq (c : S.Classes) (a : Fin 𝔰.ϱ) {l : InfinitePla
       freeRowCoords (classUnipotentToInf c γ) = 0 ∧
       ∀ d : Fin 𝔰.ϱ, d ≠ a → imRowCoords (classUnipotentToInf c γ) d = 0 := by
 ```
-<sub>`frag:99005b72` · L663–673 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling.imSkewLattice`](../../../../Lib/General/NumberTheory/LatticeCovolumes.lean/24-Filling.imSkewLattice.md#frag-1c326ce9), [`M`](../Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`frameScaleSq`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`imRowCoords`](12-freeRowCoords-and-2-more.md#frag-13616572), [`classUnipotentToInf`](10-classUnipotentToInf.md#frag-98a3279b) +1 more</sub>
+<sub>`frag:99005b72` · L663–673 · uses [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling.imSkewLattice`](../../../../Lib/General/NumberTheory/LatticeCovolumes.lean/24-Filling.imSkewLattice.md#frag-1c326ce9), [`M`](../Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`frameScaleSq`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013), [`classUnipotent`](../Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

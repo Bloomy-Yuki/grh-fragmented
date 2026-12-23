@@ -38,6 +38,7 @@ content_hash: 47d618a86278
 **Depends on:**
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`detOn`](04-detOn-and-1-more.md#frag-abe72652)
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`locFullIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-1f95a2e4) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`evalAt_apply`](../../../Adelic/Adeles/Basic.lean/09-evalAt_apply.md#frag-97aeba03) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -67,7 +68,7 @@ elsewhere. -/
 lemma detOn_eq_prod (T : Finset (FinPlace E)) :
     detOn T g.val = ∏ w ∈ T, locFullIdele w (g.atPlace w).det := by
 ```
-<sub>`frag:15d27228` · L121–125 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`detOn`](04-detOn-and-1-more.md#frag-abe72652), [`locFullIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-1f95a2e4), [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66)</sub>
+<sub>`frag:15d27228` · L121–125 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`detOn`](04-detOn-and-1-more.md#frag-abe72652), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`locFullIdele`](../../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-1f95a2e4), [`Gf.atPlace`](../../../Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

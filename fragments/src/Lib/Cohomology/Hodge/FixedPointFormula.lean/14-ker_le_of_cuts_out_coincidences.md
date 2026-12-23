@@ -37,10 +37,10 @@ content_hash: 5e5f193ac965
 **Source:** [`src/Lib/Cohomology/Hodge/FixedPointFormula.lean` L485–523](../../../../../../src/Lib/Cohomology/Hodge/FixedPointFormula.lean#L485-L523) · **File overview:** [FixedPointFormula.lean](README.md)
 
 **Depends on:**
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCoincidenceSet`](02-ConstIfCoincident-and-1-more.md#frag-5b3313ac)
 - [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`offPoints`, `structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-b7bcdc58) · `src/Lib/General/Geometry/EtaleCharts.lean`
-- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`SqZeroExt.fst`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-07f7c8cb) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`EtaleChart.eq_comp_of_map_point_eq`](../../../General/Geometry/EtaleCharts.lean/07-EtaleChart.mem_locus_iff-and-2-more.md#frag-4d04ee1a) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`New.exists_mem_colon_of_tangent`](../../../General/Algebra/MultivariatePolynomials.lean/13-New.exists_mem_colon_of_tangent.md#frag-694e229b) · `src/Lib/General/Algebra/MultivariatePolynomials.lean`
@@ -74,7 +74,7 @@ lemma ker_le_of_cuts_out_coincidences {u c : W ⟶ X} {s : Finset (W.obj (of k k
       I ≤ ker α.hom ↔ c.app C (W.map α a.point) = u.app C (W.map α a.point)) :
     ker ζ.hom ≤ I := by
 ```
-<sub>`frag:f5ab1c63` · L485–498 · uses [`IsCoincidenceSet`](02-ConstIfCoincident-and-1-more.md#frag-5b3313ac), [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`offPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-b7bcdc58), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
+<sub>`frag:f5ab1c63` · L485–498 · uses [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsCoincidenceSet`](02-ConstIfCoincident-and-1-more.md#frag-5b3313ac), [`EtaleChart`](../../../General/Geometry/EtaleCharts.lean/05-EtaleChart.md#frag-02e7344c), [`offPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-b7bcdc58)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +118,7 @@ TODO(agent): one line saying what this block is.
     simpa [hκ, hK.nontrivial] using h_le hb_colon
   exact (Submodule.colon_eq_top_iff_subset _).mp (by simpa using colon_top)
 ```
-<sub>`frag:a9f7e551` · L500–523 · uses [`SqZeroExt.fst`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-07f7c8cb), [`structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-f9a36040), [`EtaleChart.eq_comp_of_map_point_eq`](../../../General/Geometry/EtaleCharts.lean/07-EtaleChart.mem_locus_iff-and-2-more.md#frag-4d04ee1a), [`New.exists_mem_colon_of_tangent`](../../../General/Algebra/MultivariatePolynomials.lean/13-New.exists_mem_colon_of_tangent.md#frag-694e229b), [`map_eq_top_iff_forall_isField`](../../../General/Geometry/EtaleCharts.lean/08-map_eq_top_iff_forall_isField.md#frag-937b4b1d)</sub>
+<sub>`frag:a9f7e551` · L500–523 · uses [`SqZeroExt.fst`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-07f7c8cb), [`structureMap`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-f9a36040), [`EtaleChart.eq_comp_of_map_point_eq`](../../../General/Geometry/EtaleCharts.lean/07-EtaleChart.mem_locus_iff-and-2-more.md#frag-4d04ee1a), [`New.exists_mem_colon_of_tangent`](../../../General/Algebra/MultivariatePolynomials.lean/13-New.exists_mem_colon_of_tangent.md#frag-694e229b), [`map_eq_top_iff_forall_isField`](../../../General/Geometry/EtaleCharts.lean/08-map_eq_top_iff_forall_isField.md#frag-937b4b1d), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

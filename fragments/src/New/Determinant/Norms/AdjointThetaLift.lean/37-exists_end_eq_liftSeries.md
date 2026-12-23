@@ -46,6 +46,7 @@ content_hash: 4a1058b49230
 - [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573) · `src/New/UpperBound/Objects/Rows.lean`
 - [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543) · `src/New/UpperBound/Objects/Rows.lean`
 - [`hasSum_cosetTerm_of_eq_liftSeries`](36-hasSum_cosetTerm_of_eq_liftSeries.md#frag-98bd3940)
+- [`charV`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-da5efe5a) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 
 **Used by:**
 - [`rallisOperator`](38-rallisOperator.md#frag-c798e34c)
@@ -111,7 +112,7 @@ TODO(agent): one line saying what this block is.
       rw [Submodule.coe_smul, cosetTerm, cosetTerm, map_smul, inner_smul_right, mul_left_comm]
   exact ⟨{ toFun := seriesForm, map_add' := h_add, map_smul' := h_smul }, h_seriesForm⟩
 ```
-<sub>`frag:67dbebd3` · L855–873 · uses [`exists_principalForms_eq_liftSeries`](35-exists_principalForms_eq_liftSeries.md#frag-ad900c73), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`cosetTerm`](../../../../Lib/SiegelWeil/RallisInner/Doubling.lean/06-cosetTerm-and-2-more.md#frag-8c587e05), [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`hasSum_cosetTerm_of_eq_liftSeries`](36-hasSum_cosetTerm_of_eq_liftSeries.md#frag-98bd3940)</sub>
+<sub>`frag:67dbebd3` · L855–873 · uses [`exists_principalForms_eq_liftSeries`](35-exists_principalForms_eq_liftSeries.md#frag-ad900c73), [`principalForms`](../../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`cosetTerm`](../../../../Lib/SiegelWeil/RallisInner/Doubling.lean/06-cosetTerm-and-2-more.md#frag-8c587e05), [`Y`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`descentPair`](../../../UpperBound/Objects/Rows.lean/18-descentPair.md#frag-4422e573), [`twistModulus`](../../../UpperBound/Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`hasSum_cosetTerm_of_eq_liftSeries`](36-hasSum_cosetTerm_of_eq_liftSeries.md#frag-98bd3940), [`charV`](../../../UpperBound/Objects/AuxiliaryPair.lean/20-fockPoly-and-6-more.md#frag-da5efe5a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,8 @@ content_hash: 29b4be5806a1
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`ResidueGL`, `G`, `ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`AvoidsScalarCosets`](24-AvoidsScalarCosets.md#frag-e75859df)
 - [`linkSecondMoment`](../../RemainingTerms/Size.lean/03-linkSecondMoment.md#frag-e966a234) · `src/New/Spanning/RemainingTerms/Size.lean`
@@ -87,7 +89,7 @@ theorem sqrt_secondMoment_compl_besselS_le [HasPrimitiveRoot5040 E] [S.IsAdmissi
     √(secondMoment (S.amplitudeSum .full (S.ratMiddle E).besselSᶜ) Ω) ≤
       √C + (S.b ^ 15)⁻¹ * √S.identitySecondMoment := by
 ```
-<sub>`frag:c54db36c` · L601–616 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`AvoidsScalarCosets`](24-AvoidsScalarCosets.md#frag-e75859df), [`linkSecondMoment`](../../RemainingTerms/Size.lean/03-linkSecondMoment.md#frag-e966a234), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`unipotentCovolume`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91) +4 more</sub>
+<sub>`frag:c54db36c` · L601–616 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsAdmissible`](../Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`AvoidsScalarCosets`](24-AvoidsScalarCosets.md#frag-e75859df), [`linkSecondMoment`](../../RemainingTerms/Size.lean/03-linkSecondMoment.md#frag-e966a234), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -135,7 +137,7 @@ TODO(agent): one line saying what this block is.
     _ = √C + 2 * (S.b ^ 5)⁻¹ * ((S.b ^ 15)⁻¹ * √S.identitySecondMoment) := by ring
     _ ≤ √C + (S.b ^ 15)⁻¹ * √S.identitySecondMoment := by grw [h_small, one_mul]
 ```
-<sub>`frag:46e5c1db` · L618–645 · uses [`identitySecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-bad32240), [`identitySecondMoment_nonneg`](../Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dff6883d), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`remainingTerms`](../TermStructure.lean/55-remainingTerms.md#frag-ae04468b), [`secondMoment`](../../RemainingTerms/Size.lean/02-secondMoment.md#frag-7ee428ce), [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`ratMiddle`](../Setup.lean/03-M-and-9-more.md#frag-ec4adb96), [`AvoidsScalarCosets.amplitudeSum_compl_besselS_eq`](32-AvoidsScalarCosets.amplitudeSum_compl_besselS_eq.md#frag-aa4a502d) +5 more</sub>
+<sub>`frag:46e5c1db` · L618–645 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`identitySecondMoment`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-bad32240), [`identitySecondMoment_nonneg`](../Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dff6883d), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`remainingTerms`](../TermStructure.lean/55-remainingTerms.md#frag-ae04468b), [`secondMoment`](../../RemainingTerms/Size.lean/02-secondMoment.md#frag-7ee428ce), [`amplitudeSum`](../Setup.lean/28-amplitude-and-2-more.md#frag-343e4044) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

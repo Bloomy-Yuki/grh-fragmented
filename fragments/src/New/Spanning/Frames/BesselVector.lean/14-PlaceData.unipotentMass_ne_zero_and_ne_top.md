@@ -38,6 +38,9 @@ content_hash: ea4aaafdf20c
 
 **Depends on:**
 - [`PlaceData.unipotentMass`](09-PlaceData.IntermediateGroup-and-2-more.md#frag-06b975d8)
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`floorModulus`](../Levels.lean/07-floorModulus-and-2-more.md#frag-5c3d19c5) · `src/New/Spanning/Frames/Levels.lean`
 
 **Used by:**
@@ -60,7 +63,7 @@ finite. -/
 lemma PlaceData.unipotentMass_ne_zero_and_ne_top : F.unipotentMass ≠ 0 ∧ F.unipotentMass ≠ ∞ := by
   simp [unipotentMass, floorModulus, prod_eq_zero_iff, prod_ne_top, mul_eq_top]
 ```
-<sub>`frag:0b12d4ad` · L256–260 · uses [`PlaceData.unipotentMass`](09-PlaceData.IntermediateGroup-and-2-more.md#frag-06b975d8), [`floorModulus`](../Levels.lean/07-floorModulus-and-2-more.md#frag-5c3d19c5)</sub>
+<sub>`frag:0b12d4ad` · L256–260 · uses [`PlaceData.unipotentMass`](09-PlaceData.IntermediateGroup-and-2-more.md#frag-06b975d8), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`floorModulus`](../Levels.lean/07-floorModulus-and-2-more.md#frag-5c3d19c5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

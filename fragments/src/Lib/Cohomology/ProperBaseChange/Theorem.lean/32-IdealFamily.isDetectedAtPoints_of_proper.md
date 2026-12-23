@@ -42,23 +42,31 @@ content_hash: e020eddd7737
 - [`IsProperOver`](../PlaceSpace.lean/02-IsProperOver.md#frag-db11591f) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 - [`testOfPoint`](../../ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-3154a796) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`IdealFamily.pullToTests`](29-IdealFamily.pullToTests.md#frag-3f760d6c)
+- [`IdealFamily`](../../TorsionTheories.lean/21-IdealFamily-and-1-more.md#frag-75bdbdb9) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`elementsProj`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`IsCohomDense`, `fibreProd.snd`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-0c89b1fe) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsDetectedAtPoints`](28-IsDetectedAtPoints.md#frag-810d0351)
 - [`baseChangeOf`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-7cf0e7fb) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`botLocusBaseChange`](30-botLocusBaseChange.md#frag-02a7eb41)
 - [`isProperOver_botLocusBaseChange`](31-isProperOver_botLocusBaseChange.md#frag-5a9feb30)
-- [`Comparison`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`Comparison`, `Comparison.pull`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`locConstCoeff`, `testIncl`, `TestCohomology.map`](../../Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`baseChangeOf.ext`](../../Etale/FilteredLimits.lean/22-isRelAffine_zeroPoints-and-2-more.md#frag-691a79b0) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`Comparison.IsBijective`](../../Etale/BijectiveComparisons.lean/30-Comparison.IsBijective.md#frag-40b28048) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`freeAbMap`](../../Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`HasUniversalPoints.isBijective`](../../Etale/BijectiveComparisons.lean/45-HasUniversalPoints.isBijective-and-1-more.md#frag-11ddb013) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`preimage`](../../Etale/DenseSubfunctors.lean/06-preimage-and-1-more.md#frag-5850a04f) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`baseChangeTransition`](../../Etale/FilteredLimits.lean/27-baseChangeFunctor-and-1-more.md#frag-14e02f11) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`map_pull_eq_pull_map`](../../Etale/Basic.lean/41-map_pull_eq_pull_map.md#frag-9fdbbfc1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`freeAb.hom_ext`](../../Etale/Basic.lean/52-freeAb.hom_ext-and-1-more.md#frag-e8c2cb2e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`H.map_map`](../../Etale/DenseSubfunctors.lean/25-H.map_map.md#frag-cf88c2ae) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
+- [`IsProperOver.isOpen_zero_set_and_eq_zero`](25-IsProperOver.isOpen_zero_set_and_eq_zero.md#frag-590df3ed)
 - [`Comparison.bijective_iff_of_comm_sq`](../../../General/Algebra/LongExactSequences.lean/10-Comparison.bijective_iff_of_comm_sq-and-1-more.md#frag-0b085fb7) · `src/Lib/General/Algebra/LongExactSequences.lean`
+- [`IsProperOver.isTestCohomEquiv_field_extension`](20-IsProperOver.isTestCohomEquiv_field_extension.md#frag-178fb277)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`isDetectedAtPoints_projLine`](../../ProjectiveLine/TiltedLineFormula.lean/11-isDetectedAtPoints_projLine.md#frag-f43fb0e8) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`isFiniteLerayHirsch_principal_open`](../../../PadicComparison/Duality/GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-ff996b0c) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 <!-- /frag:links -->
 
 <a id="frag-0701ea30"></a>
@@ -88,7 +96,7 @@ lemma IdealFamily.isDetectedAtPoints_of_proper [InvertsPrime A ℓ]
     (h_dense : IsCohomDense F I.pullToTests.botLocus) :
     IsDetectedAtPoints (testOfPoint A X) F := by
 ```
-<sub>`frag:0701ea30` · L1163–1179 · uses [`InvertsPrime`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`IsProperOver`](../PlaceSpace.lean/02-IsProperOver.md#frag-db11591f), [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`locConstAlong`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-e376fe5f), [`testOfPoint`](../../ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-3154a796), [`IdealFamily.pullToTests`](29-IdealFamily.pullToTests.md#frag-3f760d6c) +2 more</sub>
+<sub>`frag:0701ea30` · L1163–1179 · uses [`InvertsPrime`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-9507dd5d), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`IsProperOver`](../PlaceSpace.lean/02-IsProperOver.md#frag-db11591f), [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`TestOver`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`locConstAlong`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-e376fe5f), [`testOfPoint`](../../ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-3154a796), [`IdealFamily.pullToTests`](29-IdealFamily.pullToTests.md#frag-3f760d6c) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -182,7 +190,7 @@ end New.Variety
 
 end
 ```
-<sub>`frag:bf682a54` · L1181–1254 · uses [`baseChangeOf`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-7cf0e7fb), [`botLocusBaseChange`](30-botLocusBaseChange.md#frag-02a7eb41), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`fibreProd.snd`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4), [`reprMap`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-2e386cb7), [`IsProperOver`](../PlaceSpace.lean/02-IsProperOver.md#frag-db11591f), [`isProperOver_botLocusBaseChange`](31-isProperOver_botLocusBaseChange.md#frag-5a9feb30), [`Comparison`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) +19 more</sub>
+<sub>`frag:bf682a54` · L1181–1254 · uses [`baseChangeOf`](../../Etale/Basic.lean/18-zeroPoints-and-2-more.md#frag-7cf0e7fb), [`botLocusBaseChange`](30-botLocusBaseChange.md#frag-02a7eb41), [`IdealFamily`](../../TorsionTheories.lean/21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`elementsProj`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`fibreProd.snd`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-bce920a4), [`reprMap`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-2e386cb7), [`IsProperOver`](../PlaceSpace.lean/02-IsProperOver.md#frag-db11591f) +26 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

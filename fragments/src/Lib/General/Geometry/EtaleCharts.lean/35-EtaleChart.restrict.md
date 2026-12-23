@@ -37,9 +37,9 @@ content_hash: 3c5f729bfc40
 
 **Depends on:**
 - [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`EtaleChart`](05-EtaleChart.md#frag-02e7344c)
 - [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa)
 - [`pointMap`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`EtaleChart`](05-EtaleChart.md#frag-02e7344c)
 - [`etale_polyEval_iff`](33-etale_polyEval_iff.md#frag-3ac57bce)
 - [`IsOpenSubfunctor.mem_of_isSquareZero`](12-IsOpenSubfunctor.mem_of_isSquareZero.md#frag-119e8c0b)
 - [`EtaleChart.eq_comp_of_map_point_eq`](07-EtaleChart.mem_locus_iff-and-2-more.md#frag-4d04ee1a)
@@ -90,7 +90,7 @@ def EtaleChart.restrict [FiniteType k R] {φ : a.coordRing ⟶ R} {y : X.obj R}
   injective := i
   isOpenSubfunctor := h
 ```
-<sub>`frag:4611ea3c` · L655–685 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa), [`pointMap`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`etale_polyEval_iff`](33-etale_polyEval_iff.md#frag-3ac57bce), [`IsOpenSubfunctor.mem_of_isSquareZero`](12-IsOpenSubfunctor.mem_of_isSquareZero.md#frag-119e8c0b), [`EtaleChart.eq_comp_of_map_point_eq`](07-EtaleChart.mem_locus_iff-and-2-more.md#frag-4d04ee1a)</sub>
+<sub>`frag:4611ea3c` · L655–685 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa), [`pointMap`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`etale_polyEval_iff`](33-etale_polyEval_iff.md#frag-3ac57bce), [`IsOpenSubfunctor.mem_of_isSquareZero`](12-IsOpenSubfunctor.mem_of_isSquareZero.md#frag-119e8c0b), [`EtaleChart.eq_comp_of_map_point_eq`](07-EtaleChart.mem_locus_iff-and-2-more.md#frag-4d04ee1a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

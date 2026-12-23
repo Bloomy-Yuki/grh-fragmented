@@ -39,6 +39,7 @@ content_hash: d8e04410a3e4
 **Depends on:**
 - [`IsCompleteTorsionFree`](../../Descent/TestCategory.lean/04-pdQuotientMk-and-3-more.md#frag-2dc9d7b4) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`pdIdeal`](../../Descent/TestCategory.lean/02-pdIdeal.md#frag-84ed1747) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
 - [`IsCompleteTorsionFree.monoidHom_lift_bijective`](05-IsCompleteTorsionFree.monoidHom_lift_bijective.md#frag-2f9c9ea0)
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
     grind [factorization_def, hp.out]
   exact h_fact.trans (pow_dvd_pow _ (padicValNat_factorial_le p n))
 ```
-<sub>`frag:ad68a69c` · L73–86</sub>
+<sub>`frag:ad68a69c` · L73–86 · uses [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

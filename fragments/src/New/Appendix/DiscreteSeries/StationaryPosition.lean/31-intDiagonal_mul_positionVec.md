@@ -38,6 +38,7 @@ content_hash: da2e114d32da
 
 **Depends on:**
 - [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353) · `src/Lib/General/LinearAlgebra/MatricesNearIdentity.lean`
 - [`initCols`](../Positions.lean/02-formAdjoint-and-1-more.md#frag-534f234a) · `src/New/Appendix/DiscreteSeries/Positions.lean`
 - [`positionVec`](17-positionVec-and-1-more.md#frag-07978332)
@@ -72,7 +73,7 @@ lemma intDiagonal_mul_positionVec (hμ : ∀ i : Fin L, (l.lowestKType (e (Sum.i
     simp [initCols, hi, positionVec_apply_inr, ← Complex.ofReal_mul, mul_polyVec, pow_succ',
       mul_assoc]
 ```
-<sub>`frag:e192b853` · L662–674 · uses [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353), [`initCols`](../Positions.lean/02-formAdjoint-and-1-more.md#frag-534f234a), [`positionVec`](17-positionVec-and-1-more.md#frag-07978332), [`positionVec_apply_inl`](18-positionVec_apply_inl.md#frag-a9f52557), [`positionVec_apply_inr`](19-positionVec_apply_inr.md#frag-518f7d3a), [`mul_polyVec`](04-mul_polyVec-and-7-more.md#frag-c0c68216)</sub>
+<sub>`frag:e192b853` · L662–674 · uses [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353), [`initCols`](../Positions.lean/02-formAdjoint-and-1-more.md#frag-534f234a), [`positionVec`](17-positionVec-and-1-more.md#frag-07978332), [`positionVec_apply_inl`](18-positionVec_apply_inl.md#frag-a9f52557), [`positionVec_apply_inr`](19-positionVec_apply_inr.md#frag-518f7d3a), [`mul_polyVec`](04-mul_polyVec-and-7-more.md#frag-c0c68216)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

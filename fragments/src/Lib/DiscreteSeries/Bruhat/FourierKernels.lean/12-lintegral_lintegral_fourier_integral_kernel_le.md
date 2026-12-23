@@ -37,6 +37,7 @@ content_hash: c4541159bc6b
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean` L199–217](../../../../../../src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean#L199-L217) · **File overview:** [FourierKernels.lean](README.md)
 
 **Depends on:**
+- [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`lintegral_lintegral_fourier_le`](11-lintegral_lintegral_fourier_le.md#frag-df429b08)
 - [`integrable_integral_kernel`](05-integrable_integral_kernel.md#frag-d3f87064)
 - [`lintegral_enorm_integral_kernel_sq_le`](04-lintegral_enorm_integral_kernel_sq_le.md#frag-4961ba51)
@@ -74,7 +75,7 @@ lemma lintegral_lintegral_fourier_integral_kernel_le [DecidableEq ι] {Y Z : Typ
       (integrable_integral_kernel hf_meas hf_int),
     lintegral_enorm_integral_kernel_sq_le hf_meas h_supp h_fibre]
 ```
-<sub>`frag:3a0ee6cd` · L199–217 · uses [`lintegral_lintegral_fourier_le`](11-lintegral_lintegral_fourier_le.md#frag-df429b08), [`integrable_integral_kernel`](05-integrable_integral_kernel.md#frag-d3f87064), [`lintegral_enorm_integral_kernel_sq_le`](04-lintegral_enorm_integral_kernel_sq_le.md#frag-4961ba51)</sub>
+<sub>`frag:3a0ee6cd` · L199–217 · uses [`Place`](../../../General/Measure/QuadricDisintegration.lean/03-Place.md#frag-afd32028), [`lintegral_lintegral_fourier_le`](11-lintegral_lintegral_fourier_le.md#frag-df429b08), [`integrable_integral_kernel`](05-integrable_integral_kernel.md#frag-d3f87064), [`lintegral_enorm_integral_kernel_sq_le`](04-lintegral_enorm_integral_kernel_sq_le.md#frag-4961ba51)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

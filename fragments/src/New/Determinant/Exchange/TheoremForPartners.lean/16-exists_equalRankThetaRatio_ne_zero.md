@@ -46,6 +46,7 @@ content_hash: be4f6f189f76
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ThetaLargeVanishes`](../VanishingDescends.lean/02-ThetaLargeVanishes.md#frag-adf96465) · `src/New/Determinant/Exchange/VanishingDescends.lean`
 - [`thetaLargeVanishes_of_equalRankThetaRatio_eq_zero`](15-thetaLargeVanishes_of_equalRankThetaRatio_eq_zero.md#frag-a4df5d0b)
+- [`ThetaLargeVanishes.of_add_planes`](../VanishingDescends.lean/06-ThetaLargeVanishes.of_add_planes.md#frag-c0837b76) · `src/New/Determinant/Exchange/VanishingDescends.lean`
 - [`negCount_sumElim`, `negCount_one_and_neg_one`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/09-negCount_neg_add-and-4-more.md#frag-93eb0f63) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`thetaLarge`](../../../../Lib/Weil/DualPair/ThetaIntegrals.lean/14-thetaLarge-and-1-more.md#frag-9b79801e) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
 - [`vacVector`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e) · `src/Lib/Weil/Fock/Basic.lean`
@@ -117,7 +118,7 @@ TODO(agent): one line saying what this block is.
   have : SecondCountableTopology (G E (1 : Empty → ℤˣ)) := inferInstance
   exact measureReal_univ_ne_zero h_vanish
 ```
-<sub>`frag:f3ac2ccb` · L572–589 · uses [`ThetaLargeVanishes`](../VanishingDescends.lean/02-ThetaLargeVanishes.md#frag-adf96465), [`Exchange.hyperbolicSum`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`thetaLargeVanishes_of_equalRankThetaRatio_eq_zero`](15-thetaLargeVanishes_of_equalRankThetaRatio_eq_zero.md#frag-a4df5d0b), [`negCount_sumElim`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/09-negCount_neg_add-and-4-more.md#frag-93eb0f63), [`negCount_one_and_neg_one`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/09-negCount_neg_add-and-4-more.md#frag-1393e459), [`thetaLarge`](../../../../Lib/Weil/DualPair/ThetaIntegrals.lean/14-thetaLarge-and-1-more.md#frag-9b79801e), [`vacVector`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e) +6 more</sub>
+<sub>`frag:f3ac2ccb` · L572–589 · uses [`ThetaLargeVanishes`](../VanishingDescends.lean/02-ThetaLargeVanishes.md#frag-adf96465), [`Exchange.hyperbolicSum`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`thetaLargeVanishes_of_equalRankThetaRatio_eq_zero`](15-thetaLargeVanishes_of_equalRankThetaRatio_eq_zero.md#frag-a4df5d0b), [`ThetaLargeVanishes.of_add_planes`](../VanishingDescends.lean/06-ThetaLargeVanishes.of_add_planes.md#frag-c0837b76), [`negCount_sumElim`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/09-negCount_neg_add-and-4-more.md#frag-93eb0f63), [`negCount_one_and_neg_one`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/09-negCount_neg_add-and-4-more.md#frag-1393e459), [`thetaLarge`](../../../../Lib/Weil/DualPair/ThetaIntegrals.lean/14-thetaLarge-and-1-more.md#frag-9b79801e) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

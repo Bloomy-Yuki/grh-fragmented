@@ -37,6 +37,8 @@ content_hash: 04da2f7f12b5
 
 **Depends on:**
 - [`G`, `frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`exists_frameImage_eq_of_frameProducts_mulVec_eq_zero`](51-exists_frameImage_eq_of_frameProducts_mulVec_eq_zero.md#frag-db6ec591)
@@ -74,7 +76,7 @@ lemma termDisc_eq_zero_iff_exists {γ : S.G E} :
     S.termDisc γ = 0 ↔
       ∃ x y : Fin (𝔰.ϱ + 1) → E, y ≠ 0 ∧ frameImage 1 *ᵥ x = frameImage γ *ᵥ y := by
 ```
-<sub>`frag:f97a065d` · L965–972 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d)</sub>
+<sub>`frag:f97a065d` · L965–972 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +131,7 @@ TODO(agent): one line saying what this block is.
     rwa [h_multiple, mulVec_smul, Pi.smul_comp,
       smul_eq_zero_iff_right fun ht ↦ hy (by rw [h_multiple, ht, zero_smul])] at h_zero
 ```
-<sub>`frag:81b2ed6f` · L974–1008 · uses [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`exists_frameImage_eq_of_frameProducts_mulVec_eq_zero`](51-exists_frameImage_eq_of_frameProducts_mulVec_eq_zero.md#frag-db6ec591), [`termDisc_pos_or_eq_zero`](../Terms.lean/19-termDisc_pos_or_eq_zero.md#frag-bb292f64), [`exists_mulVec_eq_single_det`](../../../../Lib/Adelic/Witt/WittTheorem.lean/36-exists_mulVec_eq_single_det.md#frag-875aa823), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`Shape.indexX₀`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-22bd2c6c), [`frameDisc`](../../Bessel/Basic.lean/41-frameDisc.md#frag-195e7e5d) +7 more</sub>
+<sub>`frag:81b2ed6f` · L974–1008 · uses [`frameProducts`](../Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`exists_frameImage_eq_of_frameProducts_mulVec_eq_zero`](51-exists_frameImage_eq_of_frameProducts_mulVec_eq_zero.md#frag-db6ec591), [`termDisc_pos_or_eq_zero`](../Terms.lean/19-termDisc_pos_or_eq_zero.md#frag-bb292f64), [`exists_mulVec_eq_single_det`](../../../../Lib/Adelic/Witt/WittTheorem.lean/36-exists_mulVec_eq_single_det.md#frag-875aa823), [`termDisc`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

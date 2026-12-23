@@ -38,6 +38,8 @@ content_hash: c34046f98eab
 **Depends on:**
 - [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
 - [`piNPlaces`](28-piNPlaces.md#frag-83b44058)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`mem_piNPlaces`, `star_mem_piNPlaces_iff`](29-mem_piNPlaces-and-1-more.md#frag-5f2b93e0)
@@ -85,7 +87,7 @@ degree one above `N = D.N` (`IsSplitLevel`): none is conjugate to one of them, e
 and `N` is a uniformiser at each. -/
 protected lemma isSplitLevel_piNPlaces : IsSplitLevel D.piNPlaces D.N := by
 ```
-<sub>`frag:bd5febb1` · L653–656 · uses [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`piNPlaces`](28-piNPlaces.md#frag-83b44058)</sub>
+<sub>`frag:bd5febb1` · L653–656 · uses [`IsSplitLevel`](../LiftLawsModuloN.lean/02-IsSplitLevel.md#frag-693c6825), [`piNPlaces`](28-piNPlaces.md#frag-83b44058), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -116,7 +118,7 @@ TODO(agent): one line saying what this block is.
   exact fun h_or ↦ h_or.elim N_mem fun h_star ↦ by
     simpa only [mem_star_place, star_natCast] using N_mem h_star
 ```
-<sub>`frag:8076e05b` · L658–668 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`piNPlaces`](28-piNPlaces.md#frag-83b44058), [`mem_piNPlaces`](29-mem_piNPlaces-and-1-more.md#frag-5f2b93e0), [`star_mem_piNPlaces_iff`](29-mem_piNPlaces-and-1-more.md#frag-b7b32c5d), [`q_eq_of_modEq_one`](../../../Derivatives/Field/WeilData.lean/02-smul_eq_self_iff_eq_one-and-1-more.md#frag-96e143e9), [`N_modEq_one`](../../../Reduction/Data/LevelAndTwists.lean/14-logLevelTarget_eq_logLevelMin-and-4-more.md#frag-0e8ab02f), [`v_N_eq_exp_neg_one`](../LiftChains.lean/19-card_chosenPlace-and-3-more.md#frag-63690feb) +1 more</sub>
+<sub>`frag:8076e05b` · L658–668 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`piNPlaces`](28-piNPlaces.md#frag-83b44058), [`mem_piNPlaces`](29-mem_piNPlaces-and-1-more.md#frag-5f2b93e0), [`star_mem_piNPlaces_iff`](29-mem_piNPlaces-and-1-more.md#frag-b7b32c5d), [`q_eq_of_modEq_one`](../../../Derivatives/Field/WeilData.lean/02-smul_eq_self_iff_eq_one-and-1-more.md#frag-96e143e9) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

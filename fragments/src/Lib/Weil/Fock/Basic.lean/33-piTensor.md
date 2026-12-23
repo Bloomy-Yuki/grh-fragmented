@@ -42,6 +42,7 @@ content_hash: c0f8e50c826f
 - [`pi_normalizedVolume`](32-pi_normalizedVolume.md#frag-ea77257c)
 - [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`realVac`](03-realVac-and-2-more.md#frag-2d111554)
+- [`norm_eq_integral_norm`](../../Construction/HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-48ff3b7c) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`_root_.MeasurableEquiv.curry_apply_eq`](31-_root_.MeasurableEquiv.curry_apply_eq.md#frag-a8e8811c)
 
 **Used by:**
@@ -83,7 +84,7 @@ def piTensor :
         MeasurableEquiv.curry_apply_eq]
       rfl
 ```
-<sub>`frag:8746ce8b` · L890–910 · uses [`valueAt`](../../Construction/HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-6a847983), [`IsVacuum.modelSubmodule`](../../Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-49423749), [`realHeisenberg`](02-realHeisenberg.md#frag-3a63bbef), [`pi_normalizedVolume`](32-pi_normalizedVolume.md#frag-ea77257c), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`realVac`](03-realVac-and-2-more.md#frag-2d111554), [`_root_.MeasurableEquiv.curry_apply_eq`](31-_root_.MeasurableEquiv.curry_apply_eq.md#frag-a8e8811c)</sub>
+<sub>`frag:8746ce8b` · L890–910 · uses [`valueAt`](../../Construction/HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-6a847983), [`IsVacuum.modelSubmodule`](../../Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-49423749), [`realHeisenberg`](02-realHeisenberg.md#frag-3a63bbef), [`pi_normalizedVolume`](32-pi_normalizedVolume.md#frag-ea77257c), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`realVac`](03-realVac-and-2-more.md#frag-2d111554), [`norm_eq_integral_norm`](../../Construction/HeisenbergModel.lean/15-add_apply-and-6-more.md#frag-48ff3b7c), [`_root_.MeasurableEquiv.curry_apply_eq`](31-_root_.MeasurableEquiv.curry_apply_eq.md#frag-a8e8811c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

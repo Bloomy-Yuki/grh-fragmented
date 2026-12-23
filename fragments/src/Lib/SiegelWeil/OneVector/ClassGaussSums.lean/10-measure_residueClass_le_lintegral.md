@@ -37,6 +37,7 @@ content_hash: bcbbb6fbffa7
 **Source:** [`src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean` L250–274](../../../../../../src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean#L250-L274) · **File overview:** [ClassGaussSums.lean](README.md)
 
 **Depends on:**
+- [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`residueClass`](../ResidueClasses.lean/04-residueClass.md#frag-230831c7) · `src/Lib/SiegelWeil/OneVector/ResidueClasses.lean`
 - [`classGaussSum`](02-classGaussSum.md#frag-a42189d9)
 - [`integrable_classGaussSum`](08-integrable_classGaussSum.md#frag-5b1349b4)
@@ -65,7 +66,7 @@ lemma measure_residueClass_le_lintegral (h : P.IsDisintegration volume J l) (hJ 
     l t (residueClass g x₀) ≤
       ∫⁻ b : skewAdjoint A, ‖classGaussSum J g x₀ (P.skewUnit⁻¹.val * t) b‖ₑ ∂P.skewMeasure := by
 ```
-<sub>`frag:7a589297` · L250–257 · uses [`residueClass`](../ResidueClasses.lean/04-residueClass.md#frag-230831c7), [`classGaussSum`](02-classGaussSum.md#frag-a42189d9)</sub>
+<sub>`frag:7a589297` · L250–257 · uses [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`residueClass`](../ResidueClasses.lean/04-residueClass.md#frag-230831c7), [`classGaussSum`](02-classGaussSum.md#frag-a42189d9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +102,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Floors.IntegralPlace
 ```
-<sub>`frag:67eea411` · L259–274 · uses [`classGaussSum`](02-classGaussSum.md#frag-a42189d9), [`integrable_classGaussSum`](08-integrable_classGaussSum.md#frag-5b1349b4), [`residueClass`](../ResidueClasses.lean/04-residueClass.md#frag-230831c7), [`isCompact_residueClass`](../ResidueClasses.lean/05-isCompact_residueClass-and-3-more.md#frag-1056c254), [`integral_classGaussSum`](09-integral_classGaussSum.md#frag-6ca92da7)</sub>
+<sub>`frag:67eea411` · L259–274 · uses [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`classGaussSum`](02-classGaussSum.md#frag-a42189d9), [`integrable_classGaussSum`](08-integrable_classGaussSum.md#frag-5b1349b4), [`residueClass`](../ResidueClasses.lean/04-residueClass.md#frag-230831c7), [`isCompact_residueClass`](../ResidueClasses.lean/05-isCompact_residueClass-and-3-more.md#frag-1056c254), [`integral_classGaussSum`](09-integral_classGaussSum.md#frag-6ca92da7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

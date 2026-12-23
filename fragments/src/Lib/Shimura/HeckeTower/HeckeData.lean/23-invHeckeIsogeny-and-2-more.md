@@ -241,7 +241,7 @@ def heckeSum (j : ℕ) : MonoidAlgebra k (GL n (𝔸f E)) :=
   ∑ U ∈ {U : Submodule (ResField v.val) (n → ResField v.val) | finrank (ResField v.val) U = j},
     MonoidAlgebra.of k (GL n (𝔸f E)) (invHeckeIsogeny v U)
 ```
-<sub>`frag:fdce7bbd` · L444–448 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`invHeckeIsogeny`](#frag-537e568d)</sub>
+<sub>`frag:fdce7bbd` · L444–448 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`SplitFinPlace`](13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`invHeckeIsogeny`](#frag-537e568d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -48,6 +48,8 @@ content_hash: 7934366a3026
 - [`EtaleChart.mem_locus_away`](37-EtaleChart.mem_locus_away.md#frag-11558cd5)
 
 **Used by:**
+- [`exists_diagonal_local_terms`](../../../Cohomology/Hodge/FixedPointFormula.lean/19-exists_diagonal_local_terms.md#frag-fa4036e3) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`IsCoordsWithUnit.exists_chart_coords`](../../../Cohomology/PointClass/NoetherNormalization.lean/23-IsCoordsWithUnit.exists_chart_coords.md#frag-5a2f17be) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
 - [`IsChartCovered.comap`](51-IsChartCovered.comap.md#frag-1ed4380e)
 <!-- /frag:links -->
 

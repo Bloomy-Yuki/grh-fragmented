@@ -38,14 +38,21 @@ content_hash: f2e9ccafa004
 
 **Depends on:**
 - [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
-- [`levelTorsion`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`ThetaTorus`](../../ThetaModuli/PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`Index`, `levelTorsion`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsIntegralCoords`](../NormalGeneration.lean/08-IsIntegralCoords.md#frag-0214a456) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 - [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`IsCutOutAt`](../../ThetaModuli/FlatClosure.lean/18-IsCutOutAt.md#frag-2f67d902) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
+- [`thetaRanks`](../../ThetaModuli/FlatClosure.lean/02-instance-Fintype-degree-1-d-Set-J-0-N-and-2-more.md#frag-2926e1a9) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
+- [`IsHomogeneousCoords`](../../../General/Geometry/ProjectiveSpace.lean/10-IsHomogeneousCoords.md#frag-2744d8b0) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`ThetaTori.mem_dualLattice_nsmul`](../../ComplexTheta/AppellHumbertData.lean/16-mem_thetaSpace_iff-and-4-more.md#frag-9faf2eba) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsSmallForm`](13-IsSmallForm.md#frag-fefd4a87)
 - [`isSmallForm_iff_forall_eval_map_eq_zero_of_ne_zero`](16-isSmallForm_iff_forall_eval_map_eq_zero_of_ne_zero.md#frag-62c4d9cb)
 - [`eval₂_mul_of_isHomogeneous`](../../../General/Geometry/ProjectiveSpace.lean/02-eval2_mul_of_isHomogeneous.md#frag-0b2f40a0) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`surjective_map_homogeneous`](12-surjective_map_homogeneous.md#frag-dabc33a0)
+- [`imageMod`](../../ThetaModuli/FlatClosure.lean/04-imageMod.md#frag-e779ed56) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
 - [`thetaNorm_pow`](../NormalGeneration.lean/09-thetaNorm_smul-and-3-more.md#frag-e1182724) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 - [`pow`](../NormalGeneration.lean/14-pow.md#frag-f656ad22) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
 - [`range_aeval_thetaCoord_eq_normBall`](14-range_aeval_thetaCoord_eq_normBall.md#frag-2c57165f)
@@ -53,6 +60,11 @@ content_hash: f2e9ccafa004
 - [`torsionLift`](../../ThetaModuli/PELThetaTori.lean/23-latticeOver-and-4-more.md#frag-c34e8c85) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`sub_mem_periodLattice_iff`](../../ThetaModuli/PELThetaTori.lean/36-sub_mem_periodLattice_iff-and-1-more.md#frag-7908a596) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`isSmallForm_iff_forall_eval_map_eq_zero`](15-isSmallForm_iff_forall_eval_map_eq_zero.md#frag-3202544a)
+- [`RealComplexForm.dualLattice`](../../ComplexTheta/AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-adf464c1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`LatticeForm.thetaNorm`](../../GoodReduction/TorsionSizes.lean/02-torsionPoints-and-5-more.md#frag-8384c9a7) · `src/Lib/Shimura/GoodReduction/TorsionSizes.lean`
+- [`normBall`](../NormalGeneration.lean/11-normBall.md#frag-985d1b41) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`finrank_reduction_eq`](../NormalGeneration.lean/20-finrank_reduction_eq.md#frag-b73a6926) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`IsAppellHumbert.finrank_thetaSpace_sq`](../../ComplexTheta/DimensionFormula.lean/21-IsAppellHumbert.finrank_thetaSpace_sq-and-1-more.md#frag-0d7471ab) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 
 **Used by:**
 - [`ThetaTori.ThetaTorus.isCutOutAt_range_thetaCoord`](../../ThetaModuli/FamilyFromPoints.lean/08-ThetaTori.ThetaTorus.isCutOutAt_range_thetaCoord.md#frag-bdbb2a03) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
@@ -91,7 +103,7 @@ lemma isCutOutAt_reduction [Field k] {φ : v.valuationSubring →+* k} (hφ : Su
     IsCutOutAt D.paddedNorm D.exponentBound (thetaRanks D.dualTorsion D.paddedNorm) N t
       (Set.range fun z : V ↦ φ ∘ q z) := by
 ```
-<sub>`frag:9be58f45` · L642–663 · uses [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94), [`levelTorsion`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`IsIntegralCoords`](../NormalGeneration.lean/08-IsIntegralCoords.md#frag-0214a456), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f)</sub>
+<sub>`frag:9be58f45` · L642–663 · uses [`HasGoodReduction`](../../GoodReduction/TorsionSizes.lean/03-HasGoodReduction.md#frag-548bfe94), [`ThetaTorus`](../../ThetaModuli/PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`levelTorsion`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-64812eff), [`IsIntegralCoords`](../NormalGeneration.lean/08-IsIntegralCoords.md#frag-0214a456), [`LineBundle`](../../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -187,7 +199,7 @@ TODO(agent): one line saying what this block is.
       ((hN_coords b (chart b)).left.mp (h_chart b)).ne_zero
     simp [hN_coords _ _, h_unit, eval₂_mul_of_isHomogeneous f.property, comp_def, mul_comm (φ _)]
 ```
-<sub>`frag:7b5c1387` · L665–740 · uses [`ThetaTori.mem_dualLattice_nsmul`](../../ComplexTheta/AppellHumbertData.lean/16-mem_thetaSpace_iff-and-4-more.md#frag-9faf2eba), [`IsSmallForm`](13-IsSmallForm.md#frag-fefd4a87), [`isSmallForm_iff_forall_eval_map_eq_zero_of_ne_zero`](16-isSmallForm_iff_forall_eval_map_eq_zero_of_ne_zero.md#frag-62c4d9cb), [`eval₂_mul_of_isHomogeneous`](../../../General/Geometry/ProjectiveSpace.lean/02-eval2_mul_of_isHomogeneous.md#frag-0b2f40a0), [`surjective_map_homogeneous`](12-surjective_map_homogeneous.md#frag-dabc33a0), [`thetaNorm_pow`](../NormalGeneration.lean/09-thetaNorm_smul-and-3-more.md#frag-e1182724), [`pow`](../NormalGeneration.lean/14-pow.md#frag-f656ad22), [`range_aeval_thetaCoord_eq_normBall`](14-range_aeval_thetaCoord_eq_normBall.md#frag-2c57165f) +5 more</sub>
+<sub>`frag:7b5c1387` · L665–740 · uses [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`ThetaTorus`](../../ThetaModuli/PELThetaTori.lean/22-ThetaTorus.md#frag-184e97bf), [`Index`](../../ThetaModuli/PELThetaTori.lean/05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ThetaTori.mem_dualLattice_nsmul`](../../ComplexTheta/AppellHumbertData.lean/16-mem_thetaSpace_iff-and-4-more.md#frag-9faf2eba), [`IsSmallForm`](13-IsSmallForm.md#frag-fefd4a87), [`isSmallForm_iff_forall_eval_map_eq_zero_of_ne_zero`](16-isSmallForm_iff_forall_eval_map_eq_zero_of_ne_zero.md#frag-62c4d9cb), [`eval₂_mul_of_isHomogeneous`](../../../General/Geometry/ProjectiveSpace.lean/02-eval2_mul_of_isHomogeneous.md#frag-0b2f40a0) +16 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

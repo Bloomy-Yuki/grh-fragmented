@@ -43,6 +43,7 @@ content_hash: 29c514373a9d
 - [`𝒮`, `vacElem`, `ϱ`, `ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`slice`](06-slice.md#frag-90eda251)
 - [`exists_isAdapted_and_frame_eq`](../IsotropicSplitting.lean/53-exists_isAdapted_and_frame_eq.md#frag-d5591d9d) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`IsAdapted.exists_omega_vacElem_of_isMixedLaw`](20-IsAdapted.exists_omega_vacElem_of_isMixedLaw.md#frag-2ac1a891)
 - [`isMixedLaw_slice`, `slice_zero`](07-slice_zero-and-5-more.md#frag-5ade4038)
 - [`vacuumMeasure`](../../Construction/AdelicRepresentation.lean/06-weilMultiplier-and-3-more.md#frag-cabd9388) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`integrable_norm_sq`](../../Construction/HeisenbergModel.lean/23-integrable_norm_sq.md#frag-1309e090) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
@@ -56,6 +57,7 @@ content_hash: 29c514373a9d
 - [`conj_delta_mul_weilRep_vacElem`](../../Construction/WeilOperators.lean/16-conj_delta_mul_weilRep_vacElem.md#frag-83e403f6) · `src/Lib/Weil/Construction/WeilOperators.lean`
 
 **Used by:**
+- [`theta_normalisedTorus_le`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/23-theta_normalisedTorus_le.md#frag-b916fb3d) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`tsum_enorm_slice_le`](23-tsum_enorm_slice_le.md#frag-0c7a164b)
 <!-- /frag:links -->
 
@@ -130,7 +132,7 @@ TODO(agent): one line saying what this block is.
   exact (wiener_bound D.zeroTerm (right_ne_zero_of_mul_eq_one (conj_delta_mul_weilRep_vacElem _ g))
     κ h_int D.lCoord.mulVec (by simpa [κ, vacElem] using! h_norm) :)
 ```
-<sub>`frag:e9c5bef2` · L733–749 · uses [`exists_isAdapted_and_frame_eq`](../IsotropicSplitting.lean/53-exists_isAdapted_and_frame_eq.md#frag-d5591d9d), [`isMixedLaw_slice`](07-slice_zero-and-5-more.md#frag-5ade4038), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`vacElem`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`vacuumMeasure`](../../Construction/AdelicRepresentation.lean/06-weilMultiplier-and-3-more.md#frag-cabd9388), [`integrable_norm_sq`](../../Construction/HeisenbergModel.lean/23-integrable_norm_sq.md#frag-1309e090), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`lAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0) +9 more</sub>
+<sub>`frag:e9c5bef2` · L733–749 · uses [`exists_isAdapted_and_frame_eq`](../IsotropicSplitting.lean/53-exists_isAdapted_and_frame_eq.md#frag-d5591d9d), [`Space.Splitting`](../IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsAdapted.exists_omega_vacElem_of_isMixedLaw`](20-IsAdapted.exists_omega_vacElem_of_isMixedLaw.md#frag-2ac1a891), [`isMixedLaw_slice`](07-slice_zero-and-5-more.md#frag-5ade4038), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`vacElem`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`vacuumMeasure`](../../Construction/AdelicRepresentation.lean/06-weilMultiplier-and-3-more.md#frag-cabd9388) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

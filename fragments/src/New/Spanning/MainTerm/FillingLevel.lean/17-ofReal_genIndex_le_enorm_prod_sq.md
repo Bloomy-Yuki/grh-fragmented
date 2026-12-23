@@ -38,6 +38,7 @@ content_hash: d33adddae61b
 
 **Depends on:**
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`genIndex_eq_inv_prod_norm`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/16-genIndex_eq_inv_prod_norm.md#frag-835d37e7) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 
@@ -61,7 +62,7 @@ generalized index of `x`, the inverse of `∏ w, ‖x w‖`, is at most the squa
 lemma ofReal_genIndex_le_enorm_prod_sq (x : LocProd T) :
     ENNReal.ofReal (genIndex x) ≤ ‖∏ w : T, (1 + √(‖x w‖⁻¹ - 1))‖ₑ ^ 2 := by
 ```
-<sub>`frag:0cd9b880` · L404–409 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577)</sub>
+<sub>`frag:0cd9b880` · L404–409 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/14-instance-ContinuousSMul-GL-n-R-n-R-and-2-more.md#frag-51b0d577)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
 
 end
 ```
-<sub>`frag:ebef1f1e` · L411–421 · uses [`genIndex_eq_inv_prod_norm`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/16-genIndex_eq_inv_prod_norm.md#frag-835d37e7)</sub>
+<sub>`frag:ebef1f1e` · L411–421 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`genIndex_eq_inv_prod_norm`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/16-genIndex_eq_inv_prod_norm.md#frag-835d37e7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

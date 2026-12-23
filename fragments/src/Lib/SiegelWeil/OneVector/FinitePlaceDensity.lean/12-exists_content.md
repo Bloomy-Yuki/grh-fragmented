@@ -39,6 +39,7 @@ content_hash: 1c362edc3050
 - [`intVectors`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`integers`](03-integers.md#frag-6a44d18c)
 - [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`IntegralPlace`](02-IntegralPlace.md#frag-6b7ab891)
 
 **Used by:**
 - [`lintegral_contentIndex_pow_le`](15-lintegral_contentIndex_pow_le.md#frag-50bc9609)
@@ -101,7 +102,7 @@ TODO(agent): one line saying what this block is.
   · have h_int : V.1 j i * (t * c) ∈ integers := mul_mem (hV.isIntMatrix j i) hc
     simpa [h_col j, ht, mul_comm c, mul_assoc] using h_int
 ```
-<sub>`frag:64fbb2cf` · L215–231 · uses [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`integers`](03-integers.md#frag-6a44d18c)</sub>
+<sub>`frag:64fbb2cf` · L215–231 · uses [`intGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`integers`](03-integers.md#frag-6a44d18c), [`IntegralPlace`](02-IntegralPlace.md#frag-6b7ab891)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

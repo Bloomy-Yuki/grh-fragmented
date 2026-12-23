@@ -118,7 +118,7 @@ TODO(agent): one line saying what this block is.
     refine τ.toEquiv.forall_congr_right.mp fun γ g ↦ ?_
     simp_all [DFunLike.ext_iff]
 ```
-<sub>`frag:7f48b95f` · L146–156 · uses [`rightStabilizer`](../../../Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6)</sub>
+<sub>`frag:7f48b95f` · L146–156 · uses [`rightStabilizer`](../../../Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

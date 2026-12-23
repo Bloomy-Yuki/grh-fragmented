@@ -37,6 +37,7 @@ content_hash: db0c2a5ce92d
 
 **Depends on:**
 - [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`lineFinFactor`](06-lineFinFactor.md#frag-822461a9)
 - [`invOnUnits`, `IsIntegralUnit`](../../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-09d709a7) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 
@@ -56,7 +57,7 @@ content_hash: db0c2a5ce92d
 lemma lineFinFactor_zero (p : LocProd 𝔠.ramifiedPlaces) : lineFinFactor 𝔠 p 0 = 0 := by
   simp [lineFinFactor, invOnUnits, IsIntegralUnit]
 ```
-<sub>`frag:0dfcdb33` · L157–158 · uses [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`lineFinFactor`](06-lineFinFactor.md#frag-822461a9), [`invOnUnits`](../../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-09d709a7), [`IsIntegralUnit`](../../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-9d5f0150)</sub>
+<sub>`frag:0dfcdb33` · L157–158 · uses [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`lineFinFactor`](06-lineFinFactor.md#frag-822461a9), [`invOnUnits`](../../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-09d709a7), [`IsIntegralUnit`](../../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-9d5f0150)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

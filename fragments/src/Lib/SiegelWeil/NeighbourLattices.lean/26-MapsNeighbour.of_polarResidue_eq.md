@@ -37,11 +37,12 @@ content_hash: 1d1817388de9
 **Source:** [`src/Lib/SiegelWeil/NeighbourLattices.lean` L569–599](../../../../../src/Lib/SiegelWeil/NeighbourLattices.lean#L569-L599) · **File overview:** [NeighbourLattices.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc)
 - [`_root_.New.stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`polarResidue`](05-polarResidue-and-1-more.md#frag-7f905c55)
 - [`MapsNeighbour`](04-MapsNeighbour.md#frag-3d48d2b6)
+- [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Ô`](../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`mem_Ô_of_eq_zero_of_ne`](02-mem_O-_of_eq_zero_of_ne-and-4-more.md#frag-e1566513)
 - [`finAdele_sub_apply`](../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-ca09c093) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -50,7 +51,8 @@ content_hash: 1d1817388de9
 - [`IsNeighbourVector.v_star_dotProduct_le`](18-IsNeighbourVector.v_star_dotProduct_le.md#frag-85e2a069)
 - [`star_dotProduct_mem`](../../Weil/Construction/FiniteMultiplier.lean/16-_root_.New.latticeMeasure_stdLattice-and-3-more.md#frag-0d81b029) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_family_mapsNeighbour`](27-exists_family_mapsNeighbour.md#frag-a4692fe0)
 <!-- /frag:links -->
 
 <a id="frag-643e3b6b"></a>
@@ -72,7 +74,7 @@ lemma MapsNeighbour.of_polarResidue_eq {x₁ x₂ : n → 𝔸f E} (hb : IsNeigh
     (h_res : polarResidue ((star b ⬝ᵥ (x₂ - b)) w) = polarResidue ((star b ⬝ᵥ (x₁ - b)) w))
     (hρ : MapsNeighbour ρ x₁) : MapsNeighbour ρ x₂ := by
 ```
-<sub>`frag:643e3b6b` · L569–577 · uses [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc), [`_root_.New.stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`polarResidue`](05-polarResidue-and-1-more.md#frag-7f905c55), [`MapsNeighbour`](04-MapsNeighbour.md#frag-3d48d2b6)</sub>
+<sub>`frag:643e3b6b` · L569–577 · uses [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`_root_.New.stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`polarResidue`](05-polarResidue-and-1-more.md#frag-7f905c55), [`MapsNeighbour`](04-MapsNeighbour.md#frag-3d48d2b6), [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +115,7 @@ TODO(agent): one line saying what this block is.
   · rw [← add_sub_cancel x₁ x₂, mulVec_add]
     exact add_mem hρ.mulVec_mem (hρ.mulVec_mem_of_dot_mem _ h_sub hx₁_dot)
 ```
-<sub>`frag:727a2e41` · L579–599 · uses [`_root_.New.stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`Ô`](../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`mem_Ô_of_eq_zero_of_ne`](02-mem_O-_of_eq_zero_of_ne-and-4-more.md#frag-e1566513), [`finAdele_sub_apply`](../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-ca09c093), [`IsNeighbourVector.star_dotProduct_sub_eq_zero_of_ne`](17-IsNeighbourVector.star_dotProduct_sub_eq_zero_of_ne.md#frag-c964aaee), [`polarResidue_eq_iff`](08-v_add_mul_le-and-4-more.md#frag-fcd6e803), [`IsNeighbourVector.v_star_dotProduct_le`](18-IsNeighbourVector.v_star_dotProduct_le.md#frag-85e2a069), [`star_dotProduct_mem`](../../Weil/Construction/FiniteMultiplier.lean/16-_root_.New.latticeMeasure_stdLattice-and-3-more.md#frag-0d81b029)</sub>
+<sub>`frag:727a2e41` · L579–599 · uses [`_root_.New.stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Ô`](../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`mem_Ô_of_eq_zero_of_ne`](02-mem_O-_of_eq_zero_of_ne-and-4-more.md#frag-e1566513), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`finAdele_sub_apply`](../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-ca09c093), [`IsNeighbourVector.star_dotProduct_sub_eq_zero_of_ne`](17-IsNeighbourVector.star_dotProduct_sub_eq_zero_of_ne.md#frag-c964aaee), [`polarResidue_eq_iff`](08-v_add_mul_le-and-4-more.md#frag-fcd6e803) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

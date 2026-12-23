@@ -37,13 +37,16 @@ content_hash: 28a0c02a8e3c
 
 **Depends on:**
 - [`stringProj`, `latticePlus`, `latticeMinus`](12-gradeProj-and-7-more.md#frag-25531d22)
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`formFin`, `lattice`](04-lattice-and-1-more.md#frag-8d986ee6)
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`star_formFin`, `mem_lattice`, `mulVec_mem_lattice`, `gram_frame_inv`](05-mem_lattice-and-6-more.md#frag-8e8e3908)
 - [`star_mem_Ô`](../../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`mem_latticeMinus_iff_formFin`](14-formFin_stringProj-and-1-more.md#frag-4924ecad)
 - [`mem_latticeMinus`, `mem_latticePlus`](13-stringProj_apply_inl-and-9-more.md#frag-acce06fa)
-- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`exists_isPrimitiveMatrix_basis`](16-exists_isPrimitiveMatrix_basis.md#frag-bbacd761)
 - [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
 - [`IsIntMatrix`, `intVectors`](../../../General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
@@ -68,7 +71,7 @@ if its products with the intersection `Λ'⁻` of this lattice with `X^⊥` are 
 lemma mem_latticePlus_iff_formFin (hz : Y.stringProj z = z) :
     z ∈ Y.latticePlus x ↔ ∀ y ∈ Y.latticeMinus x, V.formFin y z ∈ Ô E := by
 ```
-<sub>`frag:a93f6c91` · L370–373 · uses [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22), [`latticePlus`](12-gradeProj-and-7-more.md#frag-2486e290), [`latticeMinus`](12-gradeProj-and-7-more.md#frag-99b3d72f), [`formFin`](04-lattice-and-1-more.md#frag-8d986ee6), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214)</sub>
+<sub>`frag:a93f6c91` · L370–373 · uses [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`latticePlus`](12-gradeProj-and-7-more.md#frag-2486e290), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`latticeMinus`](12-gradeProj-and-7-more.md#frag-99b3d72f), [`formFin`](04-lattice-and-1-more.md#frag-8d986ee6) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +123,7 @@ TODO(agent): one line saying what this block is.
     rw [h_basis, h_basis, mulVec_mulVec, mulVec_mulVec, h_adj, one_mulVec]
   exact mem_latticePlus.2 ⟨w, hw, (stringProj_eq_of_formFin_eq h_products).trans hz⟩
 ```
-<sub>`frag:4463de53` · L375–406 · uses [`star_formFin`](05-mem_lattice-and-6-more.md#frag-8e8e3908), [`star_mem_Ô`](../../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2), [`mem_latticeMinus_iff_formFin`](14-formFin_stringProj-and-1-more.md#frag-4924ecad), [`mem_latticeMinus`](13-stringProj_apply_inl-and-9-more.md#frag-acce06fa), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22), [`exists_isPrimitiveMatrix_basis`](16-exists_isPrimitiveMatrix_basis.md#frag-bbacd761), [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e) +12 more</sub>
+<sub>`frag:4463de53` · L375–406 · uses [`star_formFin`](05-mem_lattice-and-6-more.md#frag-8e8e3908), [`star_mem_Ô`](../../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2), [`mem_latticeMinus_iff_formFin`](14-formFin_stringProj-and-1-more.md#frag-4924ecad), [`mem_latticeMinus`](13-stringProj_apply_inl-and-9-more.md#frag-acce06fa), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`stringProj`](12-gradeProj-and-7-more.md#frag-25531d22), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

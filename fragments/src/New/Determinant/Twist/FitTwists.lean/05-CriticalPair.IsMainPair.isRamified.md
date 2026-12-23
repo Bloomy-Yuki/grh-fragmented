@@ -38,6 +38,7 @@ content_hash: fd600a610d8c
 
 **Depends on:**
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`CriticalPair.IsMainPair`](04-CriticalPair.IsMainPair.md#frag-fbcc8af4)
 - [`CriticalPair.IsRamified`](03-CriticalPair.ratio-and-3-more.md#frag-5b128f09)
@@ -68,7 +69,7 @@ lemma CriticalPair.IsMainPair.isRamified {D : Data P} {p : D.CriticalPair} {j : 
   rw [CriticalPair.IsRamified, hp.tamePart_eq]
   exact D.chiMLocal_zpow_ne_one_iff_isChosen j (by omega) (by omega)
 ```
-<sub>`frag:03aba31e` · L150–159 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`CriticalPair.IsMainPair`](04-CriticalPair.IsMainPair.md#frag-fbcc8af4), [`CriticalPair.IsRamified`](03-CriticalPair.ratio-and-3-more.md#frag-5b128f09), [`chiMLocal_zpow_ne_one_iff_isChosen`](../../../UpperBound/Objects/LiftChains.lean/33-chiMLocal_zpow_ne_one_iff_isChosen.md#frag-77e658e6)</sub>
+<sub>`frag:03aba31e` · L150–159 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd), [`CriticalPair.IsMainPair`](04-CriticalPair.IsMainPair.md#frag-fbcc8af4), [`CriticalPair.IsRamified`](03-CriticalPair.ratio-and-3-more.md#frag-5b128f09), [`chiMLocal_zpow_ne_one_iff_isChosen`](../../../UpperBound/Objects/LiftChains.lean/33-chiMLocal_zpow_ne_one_iff_isChosen.md#frag-77e658e6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

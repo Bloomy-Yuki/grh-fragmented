@@ -37,11 +37,11 @@ content_hash: cc56d1a6846b
 
 **Depends on:**
 - [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959) · `src/Lib/Adelic/Hecke/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`levelGU`, `heckeSum`, `invHeckeIsogeny`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`centralScalar`, `uniformizerNorm`, `conjAtSplit`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-6997933d) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`heckeGL`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`transposeGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`basicCosetRep`](../../../Weil/Unramified/HeckeGL.lean/21-basicCosetRep.md#frag-5520d580) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 - [`heckeGL_eq_sum`](../../../Weil/Unramified/HeckeGL.lean/31-heckeGL_eq_sum.md#frag-37b30192) · `src/Lib/Weil/Unramified/HeckeGL.lean`
@@ -71,7 +71,7 @@ lemma asAlgebraHom_heckeSum (h : x ∈ levelSpace π (levelGU n 𝔑)) :
       π (centralScalar (uniformizerNorm s.1.val ^ s.2)⁻¹)
         (heckeGL (π.comp (conjAtSplit s.1)) s.2 x) := by
 ```
-<sub>`frag:2cd01406` · L525–532 · uses [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`levelGU`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`heckeSum`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-fdce7bbd), [`centralScalar`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-6997933d), [`uniformizerNorm`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-3ff4a56c), [`heckeGL`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce), [`conjAtSplit`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38)</sub>
+<sub>`frag:2cd01406` · L525–532 · uses [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`levelGU`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-51e437ba), [`heckeSum`](../HeckeData.lean/23-invHeckeIsogeny-and-2-more.md#frag-fdce7bbd), [`centralScalar`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-6997933d), [`uniformizerNorm`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-3ff4a56c), [`heckeGL`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-278420ce), [`conjAtSplit`](../HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-0558bc38)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,9 +38,10 @@ content_hash: de214bab4b43
 
 **Depends on:**
 - [`IsPadicAt`](14-IsPadicAt.md#frag-ffd6e5f4)
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`ClosurePlace`, `Ω`, `decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsCompletionEmb`](15-IsCompletionEmb.md#frag-dfd3a11b)
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`decompGroup`, `Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`exists_inducesPlace`](12-exists_inducesPlace.md#frag-3e659f56)
 - [`padic_mem_topologicalClosure`](06-padic_mem_topologicalClosure.md#frag-1b360662)
 - [`fixedFieldOf_fixingSubgroup`](../ProfiniteGalois.lean/14-fixedFieldOf_fixingSubgroup-and-3-more.md#frag-1c48a568) · `src/Lib/ClassField/Places/ProfiniteGalois.lean`
@@ -70,7 +71,7 @@ as the Galois group of `ℚ̄_p` over `LocField v` (`IsCompletionEmb`). -/
 lemma nonempty_isCompletionEmb_of_isPadicAt (h_at : IsPadicAt v p A j) :
     Nonempty (IsCompletionEmb v p Γ A j) := by
 ```
-<sub>`frag:36078038` · L375–382 · uses [`IsPadicAt`](14-IsPadicAt.md#frag-ffd6e5f4), [`IsCompletionEmb`](15-IsCompletionEmb.md#frag-dfd3a11b)</sub>
+<sub>`frag:36078038` · L375–382 · uses [`IsPadicAt`](14-IsPadicAt.md#frag-ffd6e5f4), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ClosurePlace`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsCompletionEmb`](15-IsCompletionEmb.md#frag-dfd3a11b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -139,7 +140,7 @@ TODO(agent): one line saying what this block is.
       infer_instance
     equivariant g x := (hJ_equivariant g x).symm }⟩
 ```
-<sub>`frag:6bc02aec` · L384–432 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`exists_inducesPlace`](12-exists_inducesPlace.md#frag-3e659f56), [`padic_mem_topologicalClosure`](06-padic_mem_topologicalClosure.md#frag-1b360662), [`fixedFieldOf_fixingSubgroup`](../ProfiniteGalois.lean/14-fixedFieldOf_fixingSubgroup-and-3-more.md#frag-1c48a568), [`Gp`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`Period.isLocalGalois_of_isOpenEmbedding`](09-Period.isLocalGalois_of_isOpenEmbedding.md#frag-e937b52e)</sub>
+<sub>`frag:6bc02aec` · L384–432 · uses [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`decompGroup`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`ClosurePlace`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`exists_inducesPlace`](12-exists_inducesPlace.md#frag-3e659f56), [`padic_mem_topologicalClosure`](06-padic_mem_topologicalClosure.md#frag-1b360662), [`fixedFieldOf_fixingSubgroup`](../ProfiniteGalois.lean/14-fixedFieldOf_fixingSubgroup-and-3-more.md#frag-1c48a568) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,6 +36,8 @@ content_hash: e24f717f2671
 **Source:** [`src/New/UpperBound/Divisibility/ChainDatumExpansion.lean` L176–182](../../../../../../src/New/UpperBound/Divisibility/ChainDatumExpansion.lean#L176-L182) · **File overview:** [ChainDatumExpansion.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`GluingClasses`](08-GluingClasses.md#frag-6c58808c)
 - [`ϱ`, `InitIndex`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`gluingTuple`](09-gluingTuple.md#frag-9d4b03a5)
@@ -62,7 +64,7 @@ lemma gluingTuple_two_mul (y : D.GluingClasses) (i : Fin (D.ϱ + 1)) :
   · intro i' hi'
     simp [show (i : ℕ) ≠ i' by lia, show 2 * (i : ℕ) ≠ 2 * i' + 1 by lia]
 ```
-<sub>`frag:b1a2cd01` · L176–182 · uses [`GluingClasses`](08-GluingClasses.md#frag-6c58808c), [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`gluingTuple`](09-gluingTuple.md#frag-9d4b03a5), [`Seesaw.poleColumn`](../../Objects/Columns.lean/04-Seesaw.poleColumn-and-1-more.md#frag-5def1ecb), [`InitIndex`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-1941a717)</sub>
+<sub>`frag:b1a2cd01` · L176–182 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GluingClasses`](08-GluingClasses.md#frag-6c58808c), [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`gluingTuple`](09-gluingTuple.md#frag-9d4b03a5), [`Seesaw.poleColumn`](../../Objects/Columns.lean/04-Seesaw.poleColumn-and-1-more.md#frag-5def1ecb), [`InitIndex`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-1941a717)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

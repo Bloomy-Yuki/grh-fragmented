@@ -38,6 +38,9 @@ content_hash: cb60216e4982
 
 **Depends on:**
 - [`kAdelic`, `iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`_root_.New.Exchange.IsAutFunction`](02-_root_.New.Exchange.IsAutFunction.md#frag-2567dd8f)
 - [`FinPlace`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -48,8 +51,10 @@ content_hash: cb60216e4982
 - [`partialMean`](19-partialMean-and-1-more.md#frag-ae5dc90a)
 - [`borderedCentreCoeff_radicalElement_mul`](40-borderedCentreCoeff_radicalElement_mul.md#frag-03c18c67)
 - [`actsOnFrame_radicalCentre_one`](37-actsOnFrame_radicalCentre_one.md#frag-c76a60bc)
+- [`ShearInvariant.borderedCentreCoeff_eq`](39-ShearInvariant.borderedCentreCoeff_eq.md#frag-34c721c0)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_straightPoint`](../UnimodularCoefficients.lean/35-exists_straightPoint.md#frag-88f1fc1e) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-a4329ca1"></a>
@@ -75,7 +80,7 @@ lemma partialMean_radicalElement_mul (hD : D.kAdelic = A.iAdelic * B.kAdelic) {f
     (hg : g ∈ D.frameStabilizer e) (h_mem : A.radicalElement c z * g ∈ D.frameStabilizer e) :
     A.partialMean B D T f (A.radicalElement c z * g) = A.partialMean B D T f g := by
 ```
-<sub>`frag:a4329ca1` · L890–902 · uses [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`_root_.New.Exchange.IsAutFunction`](02-_root_.New.Exchange.IsAutFunction.md#frag-2567dd8f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`frameStabilizer`](15-frameStabilizer.md#frag-c91a04b5), [`ShearInvariant`](34-ShearInvariant-and-1-more.md#frag-f603d771) +3 more</sub>
+<sub>`frag:a4329ca1` · L890–902 · uses [`kAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`iAdelic`](../../../Weil/MixedModel/IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`_root_.New.Exchange.IsAutFunction`](02-_root_.New.Exchange.IsAutFunction.md#frag-2567dd8f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +111,7 @@ end Singularity
 
 end New.Space.Splitting
 ```
-<sub>`frag:74d60112` · L904–914 · uses [`partialMean`](19-partialMean-and-1-more.md#frag-ae5dc90a), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`borderedCentreCoeff`](34-ShearInvariant-and-1-more.md#frag-647a07f7), [`borderedCentreCoeff_radicalElement_mul`](40-borderedCentreCoeff_radicalElement_mul.md#frag-03c18c67), [`actsOnFrame_radicalCentre_one`](37-actsOnFrame_radicalCentre_one.md#frag-c76a60bc)</sub>
+<sub>`frag:74d60112` · L904–914 · uses [`partialMean`](19-partialMean-and-1-more.md#frag-ae5dc90a), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`hyperbolicSigns`](../../../Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`radicalElement`](../../../Weil/MixedModel/IsotropicSplitting.lean/37-radicalElement.md#frag-06870528), [`borderedCentreCoeff`](34-ShearInvariant-and-1-more.md#frag-647a07f7), [`borderedCentreCoeff_radicalElement_mul`](40-borderedCentreCoeff_radicalElement_mul.md#frag-03c18c67), [`actsOnFrame_radicalCentre_one`](37-actsOnFrame_radicalCentre_one.md#frag-c76a60bc) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

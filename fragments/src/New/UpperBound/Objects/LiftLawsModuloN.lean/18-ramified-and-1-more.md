@@ -37,7 +37,9 @@ content_hash: 784fb05abc1a
 
 **Depends on:**
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`reduction`](05-diagN-and-2-more.md#frag-b567c921)
+- [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825)
 - [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932)
 - [`liftIntegralFn`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/35-liftIntegralFn.md#frag-bbc314e1) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
@@ -87,7 +89,7 @@ def ramified : Set π :=
   {φ : π | ∀ w : P, ∃ x : (O (F := LocProd P))ˣ, (∀ w' : P, w' ≠ w → Λ.reduction x w' = 1) ∧
     φ ∈ (1 - π.ρ (inclGL (scalar (n ⊕ Unit) x))).range}
 ```
-<sub>`frag:6f5ef851` · L248–254 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`reduction`](05-diagN-and-2-more.md#frag-b567c921), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932)</sub>
+<sub>`frag:6f5ef851` · L248–254 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`reduction`](05-diagN-and-2-more.md#frag-b567c921), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +114,7 @@ zero. -/
     (Matrix n' n (P → ZMod N) → ℂ) →ₗ[ℂ] Matrix n' n (LocProd P) → ℂ :=
   liftIntegralFn Λ.reduction
 ```
-<sub>`frag:957219e5` · L257–261 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`liftIntegralFn`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/35-liftIntegralFn.md#frag-bbc314e1), [`reduction`](05-diagN-and-2-more.md#frag-b567c921)</sub>
+<sub>`frag:957219e5` · L257–261 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`liftIntegralFn`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/35-liftIntegralFn.md#frag-bbc314e1), [`reduction`](05-diagN-and-2-more.md#frag-b567c921), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

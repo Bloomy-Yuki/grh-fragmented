@@ -43,7 +43,9 @@ content_hash: a73cfc3f309f
 - [`allBijective_iff_forall_bijectiveUpTo`](../../General/Algebra/LongExactSequences.lean/08-BijectiveUpTo.injective-and-2-more.md#frag-5c694ca6) · `src/Lib/General/Algebra/LongExactSequences.lean`
 - [`exists_acyclic_cover`](../../General/Algebra/LongExactSequences.lean/29-exists_acyclic_cover.md#frag-87dae775) · `src/Lib/General/Algebra/LongExactSequences.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`subsingleton_H_cokernel_gluing`](../ProjectiveLine/PerfectLine.lean/25-subsingleton_H_cokernel_gluing.md#frag-db373a92) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
+- [`sliceEquiv`](../TorsionTheories.lean/18-sliceEquiv.md#frag-a83f1f84) · `src/Lib/Cohomology/TorsionTheories.lean`
 <!-- /frag:links -->
 
 <a id="frag-31e6f948"></a>

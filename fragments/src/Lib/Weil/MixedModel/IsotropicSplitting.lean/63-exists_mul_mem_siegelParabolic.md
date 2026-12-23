@@ -37,6 +37,10 @@ content_hash: 03c78c24d169
 **Source:** [`src/Lib/Weil/MixedModel/IsotropicSplitting.lean` L1244–1264](../../../../../../src/Lib/Weil/MixedModel/IsotropicSplitting.lean#L1244-L1264) · **File overview:** [IsotropicSplitting.lean](README.md)
 
 **Depends on:**
+- [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca)
+- [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`symm`](19-symm.md#frag-aab982fe)
 - [`siegelParabolic`](60-siegelParabolic.md#frag-1e30b031)
 - [`conjTranspose_mul_add_eq_zero`](62-conjTranspose_mul_add_eq_zero.md#frag-8b8f24cd)
@@ -59,7 +63,7 @@ parabolic subgroup moves `g` into the parabolic subgroup of `D`. -/
 lemma exists_mul_mem_siegelParabolic (hg : g.val.val * D.k = D.k * a + D.l * c) (ha : IsUnit a) :
     ∃ v ∈ D.symm.siegelParabolic, v * g ∈ D.siegelParabolic := by
 ```
-<sub>`frag:56afd810` · L1244–1247 · uses [`symm`](19-symm.md#frag-aab982fe), [`siegelParabolic`](60-siegelParabolic.md#frag-1e30b031)</sub>
+<sub>`frag:56afd810` · L1244–1247 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`symm`](19-symm.md#frag-aab982fe), [`siegelParabolic`](60-siegelParabolic.md#frag-1e30b031)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +99,7 @@ TODO(agent): one line saying what this block is.
       simp [hg, Matrix.mul_assoc, Matrix.mul_add]
     _ = D.k * a.val := by simp [hv_k, hv_l, Matrix.add_mul, Matrix.mul_assoc]
 ```
-<sub>`frag:120cdf27` · L1249–1264 · uses [`conjTranspose_mul_add_eq_zero`](62-conjTranspose_mul_add_eq_zero.md#frag-8b8f24cd), [`symm`](19-symm.md#frag-aab982fe)</sub>
+<sub>`frag:120cdf27` · L1249–1264 · uses [`conjTranspose_mul_add_eq_zero`](62-conjTranspose_mul_add_eq_zero.md#frag-8b8f24cd), [`symm`](19-symm.md#frag-aab982fe), [`Space.Splitting`](14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

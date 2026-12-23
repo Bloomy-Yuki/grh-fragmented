@@ -37,6 +37,8 @@ content_hash: 2e53e3272172
 
 **Depends on:**
 - [`localPrimeSumTotal`](../ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-df32fe7a) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`piPrimeValuation_pos`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/05-piPrimeValuation_self-and-6-more.md#frag-3eea94f4) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 
 **Used by:**
@@ -58,7 +60,7 @@ lemma localPrimeSumTotal_nonneg (p : ℕ) : 0 ≤ D.localPrimeSumTotal p := by
   refine sum_nonneg fun σ _ ↦ mul_nonneg (piPrimeValuation_pos P.d p).le (tsum_nonneg fun e ↦ ?_)
   positivity
 ```
-<sub>`frag:6ed88a1a` · L152–156 · uses [`localPrimeSumTotal`](../ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-df32fe7a), [`piPrimeValuation_pos`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/05-piPrimeValuation_self-and-6-more.md#frag-3eea94f4)</sub>
+<sub>`frag:6ed88a1a` · L152–156 · uses [`localPrimeSumTotal`](../ShortColumns.lean/02-localPrimeSum-and-9-more.md#frag-df32fe7a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`piPrimeValuation_pos`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/05-piPrimeValuation_self-and-6-more.md#frag-3eea94f4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

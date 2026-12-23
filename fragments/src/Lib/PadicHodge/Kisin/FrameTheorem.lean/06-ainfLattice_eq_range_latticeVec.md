@@ -38,6 +38,8 @@ content_hash: 6052514ad297
 
 **Depends on:**
 - [`ainfLattice`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-ebcc57bb) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`latticeVec`](05-instance-IsTorsionFree-Ainf-L.Ambient-and-1-more.md#frag-3576022b)
 - [`ainfLattice_eq_span_basis`](../Modules.lean/30-ainfLattice_eq_span_basis.md#frag-025b4596) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 
@@ -59,7 +61,7 @@ content_hash: 6052514ad297
 private lemma ainfLattice_eq_range_latticeVec : L.ainfLattice = (latticeVec L).range := by
   simp [ainfLattice_eq_span_basis, latticeVec]
 ```
-<sub>`frag:b90fd7e0` · L178–179 · uses [`ainfLattice`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-ebcc57bb), [`latticeVec`](05-instance-IsTorsionFree-Ainf-L.Ambient-and-1-more.md#frag-3576022b), [`ainfLattice_eq_span_basis`](../Modules.lean/30-ainfLattice_eq_span_basis.md#frag-025b4596)</sub>
+<sub>`frag:b90fd7e0` · L178–179 · uses [`ainfLattice`](../Modules.lean/09-Letter.stepBack-and-6-more.md#frag-ebcc57bb), [`JumpLattice`](../Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../Modules.lean/06-Coeffs.md#frag-44653798), [`latticeVec`](05-instance-IsTorsionFree-Ainf-L.Ambient-and-1-more.md#frag-3576022b), [`ainfLattice_eq_span_basis`](../Modules.lean/30-ainfLattice_eq_span_basis.md#frag-025b4596)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

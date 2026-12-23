@@ -37,8 +37,10 @@ content_hash: ebffe9c9d8c8
 **Source:** [`src/New/UpperBound/Seesaw/StandardLines.lean` L377–405](../../../../../../src/New/UpperBound/Seesaw/StandardLines.lean#L377-L405) · **File overview:** [StandardLines.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Grading.SpansLattice`](../AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`lattice`](../../../../Lib/Weil/Periods/PointLattice.lean/04-lattice-and-1-more.md#frag-35cc3b43) · `src/Lib/Weil/Periods/PointLattice.lean`
 - [`stringProj`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-25531d22) · `src/Lib/Weil/Periods/PointLattice.lean`
@@ -73,7 +75,7 @@ lemma mem_lattice_and_stringProj_eq_zero_iff {y : ι → 𝔸f E} (hL : Y.SpansL
       (∀ i : X, y (Y.indexEquiv (.inl (.inl i))) ∈ Ô E) ∧
       π⁻¹.val * y (Y.indexEquiv (.inl (.inr ()))) ∈ Ô E := by
 ```
-<sub>`frag:4aa8cda2` · L377–388 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Grading.SpansLattice`](../AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333), [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`lattice`](../../../../Lib/Weil/Periods/PointLattice.lean/04-lattice-and-1-more.md#frag-35cc3b43), [`stringProj`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-25531d22), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214)</sub>
+<sub>`frag:4aa8cda2` · L377–388 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Grading.SpansLattice`](../AdmissibleCombinations.lean/03-Grading.SpansLattice.md#frag-80843333), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsSplitSquarefree`](../AdmissibleCombinations.lean/07-IsSplitSquarefree.md#frag-2e2e8685), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`lattice`](../../../../Lib/Weil/Periods/PointLattice.lean/04-lattice-and-1-more.md#frag-35cc3b43), [`stringProj`](../../../../Lib/Weil/Periods/PointLattice.lean/12-gradeProj-and-7-more.md#frag-25531d22) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +111,7 @@ TODO(agent): one line saying what this block is.
     simpa [hπ.algebraMap_eq_mul_star, mul_assoc, mul_left_comm π.val] using
       mul_mem hπ.algebraMap_mem_Ô h_glue
 ```
-<sub>`frag:90ad45c9` · L390–405 · uses [`mem_lattice_iff`](12-mem_lattice_iff.md#frag-c065abd2), [`stringProj_apply_inr`](../../../../Lib/Weil/Periods/PointLattice.lean/13-stringProj_apply_inl-and-9-more.md#frag-46f5dafc), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`eq_rev_iff`](05-eq_rev_iff-and-2-more.md#frag-dbcce9e9), [`Seesaw.IsSplitSquarefree.algebraMap_mem_Ô`](07-Seesaw.IsSplitSquarefree.algebraMap_mem_O.md#frag-cb1abd17)</sub>
+<sub>`frag:90ad45c9` · L390–405 · uses [`mem_lattice_iff`](12-mem_lattice_iff.md#frag-c065abd2), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`stringProj_apply_inr`](../../../../Lib/Weil/Periods/PointLattice.lean/13-stringProj_apply_inl-and-9-more.md#frag-46f5dafc), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`eq_rev_iff`](05-eq_rev_iff-and-2-more.md#frag-dbcce9e9), [`Seesaw.IsSplitSquarefree.algebraMap_mem_Ô`](07-Seesaw.IsSplitSquarefree.algebraMap_mem_O.md#frag-cb1abd17)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

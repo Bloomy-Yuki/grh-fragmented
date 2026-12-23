@@ -38,6 +38,7 @@ content_hash: b2de7dcb7c1b
 **Depends on:**
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ω`, `vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finMultiplier`](../FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`finMultiplier_ne_zero`](../FiniteMultiplier.lean/55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-bd922f22) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
@@ -65,7 +66,7 @@ lemma omega_vacElem {g : Gf E n} :
     simp
   simp [h_proj, smul_smul, finMultiplier_ne_zero]
 ```
-<sub>`frag:6c4dd77e` · L785–792 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`finMultiplier`](../FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841), [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600), [`finMultiplier_ne_zero`](../FiniteMultiplier.lean/55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-bd922f22)</sub>
+<sub>`frag:6c4dd77e` · L785–792 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`ω`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`finMultiplier`](../FiniteMultiplier.lean/52-finMultiplier.md#frag-935ed841), [`projOn`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-0bc18600), [`finMultiplier_ne_zero`](../FiniteMultiplier.lean/55-finMultiplier_eq_one_of_mem-and-4-more.md#frag-bd922f22)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

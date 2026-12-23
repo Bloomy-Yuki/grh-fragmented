@@ -38,6 +38,9 @@ content_hash: ec815134324c
 **Depends on:**
 - [`pairingBoundSq`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-5f910d2a) · `src/New/Spanning/Bessel/Basic.lean`
 - [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`frameBoxRadius`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-31b8cd92) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`pairingBoundConst`](07-pairingBoundConst.md#frag-f84aa77d)
 - [`termDiscNorm`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-7bf8cb0f) · `src/New/Spanning/Unfolding/Terms.lean`
@@ -71,7 +74,7 @@ lemma prod_pairingBoundSq_eq :
   simp only [div_eq_mul_inv, mul_inv, mul_pow, pow_add, inv_pow]
   ring
 ```
-<sub>`frag:60a90497` · L159–171 · uses [`pairingBoundSq`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-5f910d2a), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`frameBoxRadius`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-31b8cd92), [`pairingBoundConst`](07-pairingBoundConst.md#frag-f84aa77d), [`termDiscNorm`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-7bf8cb0f), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`gramDiscReal_realFrameGram_ratToInf`](../../Unfolding/Terms.lean/20-gramDiscReal_realFrameGram_ratToInf.md#frag-01c5215d)</sub>
+<sub>`frag:60a90497` · L159–171 · uses [`pairingBoundSq`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-5f910d2a), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`frameBoxRadius`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-31b8cd92), [`pairingBoundConst`](07-pairingBoundConst.md#frag-f84aa77d), [`termDiscNorm`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-7bf8cb0f) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

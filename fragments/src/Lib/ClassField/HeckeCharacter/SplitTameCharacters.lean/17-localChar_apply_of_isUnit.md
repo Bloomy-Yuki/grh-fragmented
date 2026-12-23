@@ -38,11 +38,13 @@ content_hash: 811f5aa749e9
 
 **Depends on:**
 - [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`SplitTameChar`](08-SplitTameChar.md#frag-65f2d66b)
 - [`localChar`](10-localChar.md#frag-28dd7ba7)
 - [`residueAt`](13-residueAt-and-3-more.md#frag-057a3447)
 - [`isIntegralUnit_iff_v_eq_one`](15-isIntegralUnit_iff_v_eq_one.md#frag-c197d302)
 - [`isIntegralUnit_iff_isUnit`](../../../Adelic/Adeles/LocalFactors.lean/20-isIntegralUnit_iff_isUnit.md#frag-b721b66c) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
 - [`character_apply_of_integral`](18-character_apply_of_integral.md#frag-f4582b40)
@@ -69,7 +71,7 @@ lemma localChar_apply_of_isUnit (k : ℤ) (u : O (F := LocProd 𝔠.ramifiedPlac
     localChar 𝔠.ramifiedPlaces 𝔠.character.baseChange k u.val = ∏ i : 𝔠.ramifiedPlaces,
       𝔠.tamePart i (residueAt i u) := by
 ```
-<sub>`frag:3ae71b8d` · L385–392 · uses [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`localChar`](10-localChar.md#frag-28dd7ba7), [`residueAt`](13-residueAt-and-3-more.md#frag-057a3447)</sub>
+<sub>`frag:3ae71b8d` · L385–392 · uses [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`SplitTameChar`](08-SplitTameChar.md#frag-65f2d66b), [`localChar`](10-localChar.md#frag-28dd7ba7), [`residueAt`](13-residueAt-and-3-more.md#frag-057a3447)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +106,7 @@ TODO(agent): one line saying what this block is.
   -- `baseChange_finPart_locIdele` applies with these facts and `h_val`.
   apply_rules [𝔠.hasWeight.baseChange_finPart_locIdele]
 ```
-<sub>`frag:98e970b6` · L394–408 · uses [`isIntegralUnit_iff_v_eq_one`](15-isIntegralUnit_iff_v_eq_one.md#frag-c197d302), [`isIntegralUnit_iff_isUnit`](../../../Adelic/Adeles/LocalFactors.lean/20-isIntegralUnit_iff_isUnit.md#frag-b721b66c), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
+<sub>`frag:98e970b6` · L394–408 · uses [`SplitTameChar`](08-SplitTameChar.md#frag-65f2d66b), [`isIntegralUnit_iff_v_eq_one`](15-isIntegralUnit_iff_v_eq_one.md#frag-c197d302), [`isIntegralUnit_iff_isUnit`](../../../Adelic/Adeles/LocalFactors.lean/20-isIntegralUnit_iff_isUnit.md#frag-b721b66c), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

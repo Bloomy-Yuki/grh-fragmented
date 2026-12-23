@@ -37,6 +37,8 @@ content_hash: 9b74911e5901
 
 **Depends on:**
 - [`arrowTensor`](02-flipSum-and-4-more.md#frag-165897e0)
+- [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`injective_arrowTensor`](12-injective_arrowTensor.md#frag-d418e842)
 
 **Used by:**
@@ -57,7 +59,7 @@ content_hash: 9b74911e5901
 lemma leftInverse_arrowTensor : arrowTensor.leftInverse (arrowTensor t) = t :=
   leftInverse_apply_of_inj (LinearMap.ker_eq_bot.mpr injective_arrowTensor) t
 ```
-<sub>`frag:a4870cae` · L262–263 · uses [`arrowTensor`](02-flipSum-and-4-more.md#frag-165897e0), [`injective_arrowTensor`](12-injective_arrowTensor.md#frag-d418e842)</sub>
+<sub>`frag:a4870cae` · L262–263 · uses [`arrowTensor`](02-flipSum-and-4-more.md#frag-165897e0), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`injective_arrowTensor`](12-injective_arrowTensor.md#frag-d418e842)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

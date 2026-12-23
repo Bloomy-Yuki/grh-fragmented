@@ -37,6 +37,8 @@ content_hash: 4b75502d02b8
 **Source:** [`src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean` L180–192](../../../../../../src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean#L180-L192) · **File overview:** [KummerChartDeRham.lean](README.md)
 
 **Depends on:**
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`frobE_dvd_iff`](../Charts.lean/44-frobE_dvd_iff.md#frag-5b205c5f) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
 - [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -61,7 +63,7 @@ TODO(agent): one line saying what this block is.
 /-- For a ≠ b, the element p_a = φ^a E does not divide p_b = φ^b E in A_inf. -/
 lemma not_frobE_dvd_frobE_of_ne (h_ne : a ≠ b) : ¬(k.frobE a).val ∣ k.frobE b := by
 ```
-<sub>`frag:573331c1` · L180–181</sub>
+<sub>`frag:573331c1` · L180–181 · uses [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +93,7 @@ TODO(agent): one line saying what this block is.
       (frobE_dvd_phi_pow_tau hab))
   · exact not_dvd a (h_dvd.trans (frobE_dvd_phi_pow_tau hba))
 ```
-<sub>`frag:d8816c02` · L183–192 · uses [`frobE_dvd_iff`](../Charts.lean/44-frobE_dvd_iff.md#frag-5b205c5f), [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`frobE_dvd_phi_pow_tau`](08-not_frobE_dvd_p-and-1-more.md#frag-f941a9af)</sub>
+<sub>`frag:d8816c02` · L183–192 · uses [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`frobE_dvd_iff`](../Charts.lean/44-frobE_dvd_iff.md#frag-5b205c5f), [`FrobGroup.φ`](../KummerChartExistence.lean/05-FrobGroup-and-4-more.md#frag-6b1456cc), [`tau`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`frobE_dvd_phi_pow_tau`](08-not_frobE_dvd_p-and-1-more.md#frag-f941a9af)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

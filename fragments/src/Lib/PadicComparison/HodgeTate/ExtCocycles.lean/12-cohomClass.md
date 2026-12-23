@@ -37,12 +37,17 @@ content_hash: 718b04dccac2
 
 **Depends on:**
 - [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`_root_.CategoryTheory.Abelian.Ext.toTotalH`](../../../Cohomology/Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-24bbc14a) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`shortExact_extension`](11-shortExact_extension.md#frag-19acfe12)
+- [`Cocycle`](09-Cocycle.md#frag-b2d5131a)
 
 **Used by:**
+- [`pull_mk₀_comp_contractionPow_one_eq_pull_extClass_oneSubMu`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/06-pull_mk0_comp_contractionPow_one_eq_pull_extClass_oneSubMu.md#frag-a5e7d597) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`cohomClass_comp_eq_extClass`](13-cohomClass_comp_eq_extClass.md#frag-66da64d0)
 - [`cohomClass_naturality`](14-cohomClass_naturality.md#frag-7ebb5941)
 - [`map_cohomClass_restrict`](15-map_cohomClass_restrict.md#frag-af5306b2)
+- [`HodgeTatePair.tensorContractionCocycle_comp_wedgePairing`](../Map.lean/26-HodgeTatePair.tensorContractionCocycle_comp_wedgePairing.md#frag-d9258207) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 
 <a id="frag-0b3a12a8"></a>
@@ -58,7 +63,7 @@ content_hash: 718b04dccac2
 the total Ext group. -/
 noncomputable abbrev cohomClass : TotalH F G := toTotalH D.shortExact_extension.extClass
 ```
-<sub>`frag:0b3a12a8` · L244–246 · uses [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`shortExact_extension`](11-shortExact_extension.md#frag-19acfe12)</sub>
+<sub>`frag:0b3a12a8` · L244–246 · uses [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`_root_.CategoryTheory.Abelian.Ext.toTotalH`](../../../Cohomology/Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-24bbc14a), [`shortExact_extension`](11-shortExact_extension.md#frag-19acfe12), [`Cocycle`](09-Cocycle.md#frag-b2d5131a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

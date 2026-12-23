@@ -51,6 +51,7 @@ content_hash: 9859b21444ca
 - [`shaLocalSet`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/11-shaLocalSet.md#frag-83e46158) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`ofGalPlus`](08-ofGalPlus.md#frag-87840b15)
 - [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9)
+- [`cocycles`](../../../../Lib/ClassField/GreenbergWiles/Relations.lean/04-cocycles-and-1-more.md#frag-823ec41b) · `src/Lib/ClassField/GreenbergWiles/Relations.lean`
 - [`tateTwistPlus`](20-tateTwistPlus.md#frag-3fda279a)
 - [`comp_ofGalPlus_mem_Z1`](33-comp_ofGalPlus_mem_Z1.md#frag-16db78cb)
 - [`ofGalPlus_mem_inertiaAbove`](13-ofGalPlus_mem_inertiaAbove.md#frag-abd8747e)
@@ -68,6 +69,7 @@ content_hash: 9859b21444ca
 - [`mem_familyPrimes`](25-mem_familyPrimes.md#frag-6eef2487)
 - [`DiscreteModule.Z1.eq_zero_on_decompGroup`](../../../../Lib/ClassField/GreenbergWiles/SelmerLevels.lean/06-DiscreteModule.Z1.eq_zero_on_decompGroup.md#frag-4e2265dc) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
 - [`cocycleKer`](../../../../Lib/ClassField/Places/DecompositionCompletion.lean/21-cocycleKer.md#frag-0fcfb68b) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`valuation_natCast_lt_one_iff`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-1f937cd3) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 
 **Used by:**
 - [`IsKummerMap.sum_eq_zero`](36-IsKummerMap.sum_eq_zero.md#frag-bec0046a)
@@ -102,7 +104,7 @@ lemma two_nsmul_comp_ofGalPlus_mem_cocycles {ν e : ℕ} {I : Type} [Finite I]
     (h_loc : ∀ g ∈ shaLocalSet ℓ E 1, z g = 0) (h_frob : ∀ i : I, z (x i).frob = 0) :
     2 • (z ∘ ofGalPlus) ∈ (kummerSetting e hx).cocycles P := by
 ```
-<sub>`frag:949f0c32` · L567–585 · uses [`FrobeniusDatum`](../../../../Lib/GaloisRep/Main/Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6), [`IsNuSplitPlace`](02-IsNuSplitPlace-and-1-more.md#frag-a6e2d849), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`Z1`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`charRep`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-cec49b61), [`cyclotomicCharMod`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +7 more</sub>
+<sub>`frag:949f0c32` · L567–585 · uses [`FrobeniusDatum`](../../../../Lib/GaloisRep/Main/Defs.lean/07-FrobeniusDatum.md#frag-b81fecd6), [`IsNuSplitPlace`](02-IsNuSplitPlace-and-1-more.md#frag-a6e2d849), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`Z1`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`charRep`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-cec49b61), [`cyclotomicCharMod`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/16-IsUniformiser-and-4-more.md#frag-5dbde846), [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -168,7 +170,7 @@ TODO(agent): one line saying what this block is.
   by_cases hℓ : (ℓ : 𝓞 (maximalRealSubfield E)) ∈ u.asIdeal
   exacts [h_above hℓ hg (hg_cyc hℓ), h_below hu hℓ hg]
 ```
-<sub>`frag:1892c76d` · L587–632 · uses [`Z1`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`tateTwistPlus`](20-tateTwistPlus.md#frag-3fda279a), [`ofGalPlus`](08-ofGalPlus.md#frag-87840b15), [`comp_ofGalPlus_mem_Z1`](33-comp_ofGalPlus_mem_Z1.md#frag-16db78cb), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`ofGalPlus_mem_inertiaAbove`](13-ofGalPlus_mem_inertiaAbove.md#frag-abd8747e) +21 more</sub>
+<sub>`frag:1892c76d` · L587–632 · uses [`Z1`](../../../../Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean/03-Z1.md#frag-57b184f5), [`tateTwistPlus`](20-tateTwistPlus.md#frag-3fda279a), [`ofGalPlus`](08-ofGalPlus.md#frag-87840b15), [`comp_ofGalPlus_mem_Z1`](33-comp_ofGalPlus_mem_Z1.md#frag-16db78cb), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`placesDividing`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`ofGalPlus_mem_inertiaAbove`](13-ofGalPlus_mem_inertiaAbove.md#frag-abd8747e) +22 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

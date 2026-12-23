@@ -38,6 +38,7 @@ content_hash: 0f83331bd127
 
 **Depends on:**
 - [`mapThickening`](18-mapThickening.md#frag-62dfeac0)
+- [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`uniqueLift`](14-uniqueLift.md#frag-562fb62a)
 - [`thickeningProj`](09-Thickening-and-2-more.md#frag-0d098326)
 - [`genericStructureMap`](04-EmbeddedInQpBar-and-2-more.md#frag-45999b30)
@@ -61,7 +62,7 @@ TODO(agent): one line saying what this block is.
 lemma mapThickening_uniqueLift (z : PadicAlgCl p) :
     mapThickening f (c.uniqueLift z) = d.uniqueLift z := by
 ```
-<sub>`frag:d6caf0e9` · L272–273 · uses [`mapThickening`](18-mapThickening.md#frag-62dfeac0), [`uniqueLift`](14-uniqueLift.md#frag-562fb62a)</sub>
+<sub>`frag:d6caf0e9` · L272–273 · uses [`mapThickening`](18-mapThickening.md#frag-62dfeac0), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`uniqueLift`](14-uniqueLift.md#frag-562fb62a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +90,7 @@ TODO(agent): one line saying what this block is.
   exact DFunLike.congr_fun
     (d.eq_uniqueLift (((mapThickening f).restrictScalars ℤ_[p]).comp c.uniqueLift) h_lift) z
 ```
-<sub>`frag:b8f22071` · L275–282 · uses [`thickeningProj`](09-Thickening-and-2-more.md#frag-0d098326), [`mapThickening`](18-mapThickening.md#frag-62dfeac0), [`uniqueLift`](14-uniqueLift.md#frag-562fb62a), [`genericStructureMap`](04-EmbeddedInQpBar-and-2-more.md#frag-45999b30), [`thickeningProj_mapThickening`](19-thickeningProj_mapThickening.md#frag-67ba5cb5), [`thickeningProj_uniqueLift`](15-thickeningProj_uniqueLift-and-1-more.md#frag-7856b331), [`mapGeneric`](16-mapGeneric.md#frag-9c4caab2), [`eq_uniqueLift`](15-thickeningProj_uniqueLift-and-1-more.md#frag-bf6f0ae9)</sub>
+<sub>`frag:b8f22071` · L275–282 · uses [`thickeningProj`](09-Thickening-and-2-more.md#frag-0d098326), [`PadicTest`](../../Descent/TestCategory.lean/13-PadicTest.md#frag-23861aed), [`mapThickening`](18-mapThickening.md#frag-62dfeac0), [`uniqueLift`](14-uniqueLift.md#frag-562fb62a), [`genericStructureMap`](04-EmbeddedInQpBar-and-2-more.md#frag-45999b30), [`thickeningProj_mapThickening`](19-thickeningProj_mapThickening.md#frag-67ba5cb5), [`thickeningProj_uniqueLift`](15-thickeningProj_uniqueLift-and-1-more.md#frag-7856b331), [`mapGeneric`](16-mapGeneric.md#frag-9c4caab2) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

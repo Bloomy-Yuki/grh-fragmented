@@ -37,6 +37,7 @@ content_hash: 95fc22158a5d
 **Source:** [`src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean` L43–64](../../../../../../src/Lib/SiegelWeil/OneVector/SemilocalDensityBounds.lean#L43-L64) · **File overview:** [SemilocalDensityBounds.lean](README.md)
 
 **Depends on:**
+- [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`volume_setOf_mul_mem`](../FinitePlaceDensity.lean/05-volume_setOf_mul_mem.md#frag-14c923a9) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 
@@ -60,7 +61,7 @@ factor by which multiplication by `x` scales Haar measure. -/
 lemma skewMeasure_setOf_mul_mem_sq_le (u : Aˣ) :
     P.skewMeasure {b : skewAdjoint A | u.val * b.val ∈ P.integers} ^ 2 ≤ (P.modulus u)⁻¹ := by
 ```
-<sub>`frag:60454908` · L43–48 · uses [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c)</sub>
+<sub>`frag:60454908` · L43–48 · uses [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
       (measure_mono h_sub).trans (P.measurePreserving_split.measure_preimage_le _)
     _ = (P.modulus u)⁻¹ := volume_setOf_mul_mem u
 ```
-<sub>`frag:34cb7a50` · L50–64 · uses [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`volume_setOf_mul_mem`](../FinitePlaceDensity.lean/05-volume_setOf_mul_mem.md#frag-14c923a9)</sub>
+<sub>`frag:34cb7a50` · L50–64 · uses [`integers`](../FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace`](../FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`volume_setOf_mul_mem`](../FinitePlaceDensity.lean/05-volume_setOf_mul_mem.md#frag-14c923a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

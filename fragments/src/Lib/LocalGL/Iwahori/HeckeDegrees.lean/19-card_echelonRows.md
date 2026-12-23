@@ -37,6 +37,7 @@ content_hash: 5333b01b7814
 
 **Depends on:**
 - [`echelonRows`](17-echelonRows.md#frag-e315942f)
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`card_ResField`](../../../Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793) · `src/Lib/Adelic/Adeles/Basic.lean`
 
@@ -59,7 +60,7 @@ lemma card_echelonRows : #(echelonRows (w := w) r) = w.q ^ r.rev.val := by
   simp [echelonRows, apply_ite card, prod_ite, card_ResField, filter_lt_eq_Ioi,
     tsub_add_eq_tsub_tsub_swap, Fintype.card_eq_nat_card]
 ```
-<sub>`frag:d33f2332` · L412–416 · uses [`echelonRows`](17-echelonRows.md#frag-e315942f), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`card_ResField`](../../../Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793)</sub>
+<sub>`frag:d33f2332` · L412–416 · uses [`echelonRows`](17-echelonRows.md#frag-e315942f), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`card_ResField`](../../../Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

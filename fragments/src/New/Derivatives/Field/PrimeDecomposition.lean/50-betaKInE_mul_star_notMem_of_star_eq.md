@@ -37,6 +37,9 @@ content_hash: aa3a9fcc5eb5
 **Source:** [`src/New/Derivatives/Field/PrimeDecomposition.lean` L870–879](../../../../../../src/New/Derivatives/Field/PrimeDecomposition.lean#L870-L879) · **File overview:** [PrimeDecomposition.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`betaKInE`](07-betaKInE-and-1-more.md#frag-1d134102)
 - [`mem_star_place`](../../../../Lib/Adelic/Adeles/Basic.lean/31-mem_star_place.md#frag-726c9f20) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`star_betaKInE`](08-coe_sqrtNegDInE-and-7-more.md#frag-57f1da2d)
@@ -65,7 +68,7 @@ lemma betaKInE_mul_star_notMem_of_star_eq (h_star : star w = w) :
   have h_mem : P.betaKInE s ∈ w.asIdeal := by simpa [h_iff] using w.isPrime.mem_or_mem h_norm
   exact w.isPrime.one_notMem (by simpa [star_betaKInE] using add_mem (h_iff.2 h_mem) h_mem)
 ```
-<sub>`frag:15655506` · L870–879 · uses [`betaKInE`](07-betaKInE-and-1-more.md#frag-1d134102), [`mem_star_place`](../../../../Lib/Adelic/Adeles/Basic.lean/31-mem_star_place.md#frag-726c9f20), [`star_betaKInE`](08-coe_sqrtNegDInE-and-7-more.md#frag-57f1da2d)</sub>
+<sub>`frag:15655506` · L870–879 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`betaKInE`](07-betaKInE-and-1-more.md#frag-1d134102), [`mem_star_place`](../../../../Lib/Adelic/Adeles/Basic.lean/31-mem_star_place.md#frag-726c9f20), [`star_betaKInE`](08-coe_sqrtNegDInE-and-7-more.md#frag-57f1da2d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

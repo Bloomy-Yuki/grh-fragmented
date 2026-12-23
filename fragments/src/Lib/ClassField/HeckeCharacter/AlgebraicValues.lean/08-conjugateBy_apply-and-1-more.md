@@ -37,6 +37,8 @@ content_hash: 7dfce9da7bdb
 
 **Depends on:**
 - [`conjugateBy`](07-conjugateBy.md#frag-1f9cbbd5)
+- [`AlgHeckeChar`](../../Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -55,7 +57,7 @@ finite idele `y`, the finite-idele character of the conjugate `θ.conjugateBy σ
 takes at `y` the value `σ` applied to the value of `θ` at `y`. -/
 lemma conjugateBy_apply (σ : ℂ ≃+* ℂ) : ((θ.conjugateBy σ).val.fst y : ℂ) = σ (θ.val.fst y) := rfl
 ```
-<sub>`frag:c48bf6bb` · L205–208 · uses [`conjugateBy`](07-conjugateBy.md#frag-1f9cbbd5)</sub>
+<sub>`frag:c48bf6bb` · L205–208 · uses [`conjugateBy`](07-conjugateBy.md#frag-1f9cbbd5), [`AlgHeckeChar`](../../Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -81,7 +83,7 @@ lemma conjugateBy_exponent (σ : ℂ ≃+* ℂ) (τ : K →+* ℂ) :
 
 end AlgHeckeChar
 ```
-<sub>`frag:26cf0497` · L211–216 · uses [`conjugateBy`](07-conjugateBy.md#frag-1f9cbbd5)</sub>
+<sub>`frag:26cf0497` · L211–216 · uses [`conjugateBy`](07-conjugateBy.md#frag-1f9cbbd5), [`AlgHeckeChar`](../../Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

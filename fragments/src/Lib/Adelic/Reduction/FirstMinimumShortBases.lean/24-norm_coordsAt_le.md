@@ -36,11 +36,13 @@ content_hash: bec0df31f07f
 **Source:** [`src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean` L563–571](../../../../../../src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean#L563-L571) · **File overview:** [FirstMinimumShortBases.lean](README.md)
 
 **Depends on:**
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`coordsAt`](23-coordsAt.md#frag-acc4951f)
 - [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d)
 
 **Used by:**
 - [`norm_form_le_norm_archCoords_mul`](26-norm_form_le_norm_archCoords_mul.md#frag-af841af2)
+- [`exists_one_le_pow_mul_prod_norm`](../../TraceFormula/Stretch.lean/04-exists_one_le_pow_mul_prod_norm.md#frag-d5a75fc7) · `src/Lib/Adelic/TraceFormula/Stretch.lean`
 <!-- /frag:links -->
 
 <a id="frag-f5b1b693"></a>
@@ -62,7 +64,7 @@ lemma norm_coordsAt_le (w : NumberField.InfinitePlace E) (a : n → E) :
   exact Real.sqrt_le_sqrt <| single_le_sum (f := fun v ↦ ∑ i : n, ‖V.archCoords a (v, i)‖ ^ 2)
     (fun v _ ↦ by positivity) (mem_univ w)
 ```
-<sub>`frag:f5b1b693` · L563–571 · uses [`coordsAt`](23-coordsAt.md#frag-acc4951f), [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d)</sub>
+<sub>`frag:f5b1b693` · L563–571 · uses [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`coordsAt`](23-coordsAt.md#frag-acc4951f), [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

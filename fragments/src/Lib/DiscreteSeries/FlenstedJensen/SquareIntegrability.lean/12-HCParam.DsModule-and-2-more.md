@@ -40,7 +40,9 @@ content_hash: 0b5e052756cb
 - [`SmoothU`](../RightDerivatives.lean/04-smoothMatrixFunctions.restrictU-and-1-more.md#frag-5fc32f49) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
 - [`rightDeriv`](../RightDerivatives.lean/14-rightDeriv.md#frag-ea69a1bf) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
 - [`New.HCParam.dsCoeffSmooth`](../CasimirEigenfunction.lean/31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`filtration`](../../Rigidity/RepresentationsAndCasimirs.lean/09-filtration.md#frag-83b33b63) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`GlModule`](../../Rigidity/RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`generatedModule`](../../Rigidity/RepresentationsAndCasimirs.lean/17-generatedModule.md#frag-51b47024) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`self_mem_filtration`](../../Rigidity/RepresentationsAndCasimirs.lean/14-filtration_mono-and-2-more.md#frag-d04c2c3e) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 
 **Used by:**
@@ -60,12 +62,15 @@ content_hash: 0b5e052756cb
 - [`instance : NormedAddCommGroup l.DsModule`, `instance : InnerProductSpace ℂ l.DsModule`](32-instance-NormedAddCommGroup-l.DsModule-and-1-more.md#frag-de8c36e1)
 - [`norm_apply_le_norm`](34-norm_apply_le_norm.md#frag-0c9a30b4)
 - [`isUnitaryCasimirGe_dsAction`](36-isUnitaryCasimirGe_dsAction.md#frag-3d3c7398)
+- [`exists_integration_by_parts`](../../Rigidity/KernelFixes.lean/10-exists_integration_by_parts.md#frag-c231ff82) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`coeff_eq_dsCoeff_of_isKHighest`](../../Rigidity/KernelFixes.lean/17-coeff_eq_dsCoeff_of_isKHighest.md#frag-4c2202a6) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`exists_bump_integratedRep_eq`](../../Theta/LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-485d01dc) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 - [`HCParam.HasLargeGap.norm_sq_eq_formalDegree_mul_integral`](../../../../New/Spanning/Bessel/SchurBound.lean/06-HCParam.HasLargeGap.norm_sq_eq_formalDegree_mul_integral.md#frag-7ffe5130) · `src/New/Spanning/Bessel/SchurBound.lean`
 - [`isKHighest_dsGenerator`](14-isKHighest_dsGenerator.md#frag-79e92a3f)
 - [`isDerivedAction_toL2`](28-isDerivedAction_toL2.md#frag-3b158337)
 - [`isUnitaryCasimirGe`](35-isUnitaryCasimirGe.md#frag-7d91e327)
 - [`norm_rightDeriv_dsCoeffSmooth_le`](37-norm_rightDeriv_dsCoeffSmooth_le.md#frag-731cdf88)
+- [`integratedRep_dsKernel_casimir`](../../Rigidity/KernelFixes.lean/11-integratedRep_dsKernel_casimir.md#frag-5057346b) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`exists_mem_filtration_smear_word`](../../../../New/Spanning/Bessel/SchurBound.lean/03-exists_mem_filtration_smear_word.md#frag-e5fc1538) · `src/New/Spanning/Bessel/SchurBound.lean`
 - [`_root_.New.dsCoeff_schur_orthogonality`](22-_root_.New.dsCoeff_schur_orthogonality.md#frag-a3166ac3)
 - [`inner_smear_rightRegularL2_toL2_dsGenerator`](26-inner_smear_rightRegularL2_toL2_dsGenerator.md#frag-9f62f855)
@@ -108,7 +113,7 @@ functions on U(diag ε). -/
 abbrev HCParam.DsModule : Submodule ℂ (SmoothU ε ℂ) :=
   (rightDeriv ε ℂ).filtration 1 l.dsCoeffSmooth 0
 ```
-<sub>`frag:4aa2fb5f` · L330–351 · uses [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`SmoothU`](../RightDerivatives.lean/04-smoothMatrixFunctions.restrictU-and-1-more.md#frag-5fc32f49), [`rightDeriv`](../RightDerivatives.lean/14-rightDeriv.md#frag-ea69a1bf), [`New.HCParam.dsCoeffSmooth`](../CasimirEigenfunction.lean/31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2)</sub>
+<sub>`frag:4aa2fb5f` · L330–351 · uses [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`SmoothU`](../RightDerivatives.lean/04-smoothMatrixFunctions.restrictU-and-1-more.md#frag-5fc32f49), [`rightDeriv`](../RightDerivatives.lean/14-rightDeriv.md#frag-ea69a1bf), [`New.HCParam.dsCoeffSmooth`](../CasimirEigenfunction.lean/31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2), [`filtration`](../../Rigidity/RepresentationsAndCasimirs.lean/09-filtration.md#frag-83b33b63)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +136,7 @@ TODO(agent): one line saying what this block is.
 on smooth functions. -/
 def HCParam.dsAction : GlModule n l.DsModule := (rightDeriv ε ℂ).generatedModule l.dsCoeffSmooth
 ```
-<sub>`frag:741b23f9` · L354–356 · uses [`GlModule`](../../Rigidity/RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`HCParam.DsModule`](#frag-4aa2fb5f), [`rightDeriv`](../RightDerivatives.lean/14-rightDeriv.md#frag-ea69a1bf), [`New.HCParam.dsCoeffSmooth`](../CasimirEigenfunction.lean/31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2)</sub>
+<sub>`frag:741b23f9` · L354–356 · uses [`GlModule`](../../Rigidity/RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`HCParam.DsModule`](#frag-4aa2fb5f), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`rightDeriv`](../RightDerivatives.lean/14-rightDeriv.md#frag-ea69a1bf), [`New.HCParam.dsCoeffSmooth`](../CasimirEigenfunction.lean/31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2), [`generatedModule`](../../Rigidity/RepresentationsAndCasimirs.lean/17-generatedModule.md#frag-51b47024)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -154,7 +159,7 @@ TODO(agent): one line saying what this block is.
 @[simps]
 def HCParam.dsGenerator : l.DsModule := ⟨l.dsCoeffSmooth, self_mem_filtration⟩
 ```
-<sub>`frag:28ebd08e` · L359–361 · uses [`HCParam.DsModule`](#frag-4aa2fb5f), [`New.HCParam.dsCoeffSmooth`](../CasimirEigenfunction.lean/31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2), [`self_mem_filtration`](../../Rigidity/RepresentationsAndCasimirs.lean/14-filtration_mono-and-2-more.md#frag-d04c2c3e)</sub>
+<sub>`frag:28ebd08e` · L359–361 · uses [`HCParam.DsModule`](#frag-4aa2fb5f), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`New.HCParam.dsCoeffSmooth`](../CasimirEigenfunction.lean/31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2), [`self_mem_filtration`](../../Rigidity/RepresentationsAndCasimirs.lean/14-filtration_mono-and-2-more.md#frag-d04c2c3e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

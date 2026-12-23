@@ -61,12 +61,15 @@ content_hash: 35d147c5061b
 - [`cmEmbedding`](16-cmEmbedding-and-4-more.md#frag-a447bf97)
 - [`classLattice`](17-classLattice.md#frag-8b652a7f)
 - [`frameLattice`, `IsPeriodMap`](18-frameLattice-and-1-more.md#frag-ad6da5cf)
-- [`toRealVectors_injective`](21-ker_frameTorsionClass_one-and-6-more.md#frag-cb59777e)
+- [`toRealVectors_injective`, `mem_classLattice`](21-ker_frameTorsionClass_one-and-6-more.md#frag-cb59777e)
 - [`realVecAction_mem_frameLattice`](22-realVecAction_mem_frameLattice.md#frag-0aea0b30)
+- [`instance : DiscreteTopology (classLattice g ⊥ Q)`](24-instance-DiscreteTopology-classLattice-g-Q.md#frag-e332e2cb)
 - [`instance [DiscreteTopology (classLattice g S Q)] : IsZLatti…`](25-instance-DiscreteTopology-classLattice-g-S-Q-IsZLatti.md#frag-f0c0000f)
 - [`smul_eq_re_smul_add_im_smul`](27-smul_eq_re_smul_add_im_smul.md#frag-1f49c547)
 - [`finrank_eq_abelianDim`](28-finrank_eq_abelianDim.md#frag-aef42208)
+- [`IsPeriodMap.finrank_eq_abelianDim`](29-IsPeriodMap.finrank_eq_abelianDim.md#frag-ea65bdda)
 - [`IsPeriodMap.ratConj_eq`](30-IsPeriodMap.ratConj_eq.md#frag-b1dbdaf9)
+- [`IsPeriodMap.complexMul`](31-IsPeriodMap.complexMul.md#frag-9e29f284)
 - [`New.ThetaTori.PeriodMap.isSignedFrameFor`](../BallModel.lean/02-New.ThetaTori.PeriodMap.isSignedFrameFor.md#frag-6c08be75) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [`AnalyticFamily`](../BallModel.lean/03-AnalyticFamily.md#frag-65703540) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [`AnalyticFamily.exists_analytic_thetaCoord`](../BallModel.lean/05-AnalyticFamily.exists_analytic_thetaCoord.md#frag-fe1eda83) · `src/Lib/Shimura/Uniformisation/BallModel.lean`

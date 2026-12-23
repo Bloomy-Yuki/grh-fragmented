@@ -48,7 +48,8 @@ content_hash: 21fe6b32ded3
 - [`GaloisRep.Attached.tendsto_charpoly_coeff`](../AttachedRepresentations.lean/13-GaloisRep.Attached.tendsto_charpoly_coeff.md#frag-a126dd00) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 - [`tendsto_mostFrobeniiAt`](../Defs.lean/10-tendsto_mostFrobeniiAt-and-2-more.md#frag-54eb6548) · `src/Lib/GaloisRep/Main/Defs.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.GaloisRep.Attached.exists_attached_of_mul_prod`](09-New.GaloisRep.Attached.exists_attached_of_mul_prod.md#frag-fd2e9470)
 <!-- /frag:links -->
 
 <a id="frag-8d3e9945"></a>

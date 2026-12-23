@@ -37,6 +37,7 @@ content_hash: 5fc25550cfc6
 **Source:** [`src/Lib/CM/Integrality/IntegralSections.lean` L186–196](../../../../../../src/Lib/CM/Integrality/IntegralSections.lean#L186-L196) · **File overview:** [IntegralSections.lean](README.md)
 
 **Depends on:**
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`Λ`, `θ`, `translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 - [`monomialSection`, `monomialDeg`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`monomialSection_eq`](../../Sigma/ThetaSections.lean/38-monomialSection_eq.md#frag-b479b566) · `src/Lib/CM/Sigma/ThetaSections.lean`
@@ -66,7 +67,7 @@ lemma theta_pow_mul_eval_eq_sum_range {P : Polynomial ℂ} (hP : 2 * P.natDegree
   rw [C.monomialSection_eq _ z hz, show monomialDeg (m - 2 * i, i, 0) = m by grind]
   ring
 ```
-<sub>`frag:95733d08` · L186–196 · uses [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`monomialSection`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac), [`monomialSection_eq`](../../Sigma/ThetaSections.lean/38-monomialSection_eq.md#frag-b479b566), [`monomialDeg`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-a6c6cec3)</sub>
+<sub>`frag:95733d08` · L186–196 · uses [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`monomialSection`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-bfa79fac), [`monomialSection_eq`](../../Sigma/ThetaSections.lean/38-monomialSection_eq.md#frag-b479b566), [`monomialDeg`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-a6c6cec3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

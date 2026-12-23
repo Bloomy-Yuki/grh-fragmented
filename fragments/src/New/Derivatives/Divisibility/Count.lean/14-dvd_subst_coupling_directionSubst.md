@@ -103,7 +103,7 @@ TODO(agent): one line saying what this block is.
   split_ifs
   exacts [h_pair τ b h k h' k', dvd_zero π]
 ```
-<sub>`frag:1de147a2` · L311–326 · uses [`dvd_subst_coupling`](13-dvd_subst_coupling.md#frag-2b823ac2), [`directionSubst`](06-directionSubst.md#frag-c596f94a)</sub>
+<sub>`frag:1de147a2` · L311–326 · uses [`dvd_subst_coupling`](13-dvd_subst_coupling.md#frag-2b823ac2), [`directionSubst`](06-directionSubst.md#frag-c596f94a), [`valRingCp`](../../../../Lib/General/Algebra/AdicCompletion.lean/06-valRingCp.md#frag-c2af6b31)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

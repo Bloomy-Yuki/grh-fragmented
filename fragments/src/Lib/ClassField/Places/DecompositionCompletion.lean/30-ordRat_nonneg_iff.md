@@ -37,15 +37,20 @@ content_hash: 724ec3b8ffa5
 
 **Depends on:**
 - [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`DiscreteUnits`, `Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `DiscreteUnits`, `Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`exists_uniformiser`](26-exists_uniformiser.md#frag-cf2d4c44)
 - [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`IsUniformiser.valuation_pow_eq_zpow_iff_mul_ordRat_eq`](../LocalFields.lean/12-IsUniformiser.valuation_pow_eq_zpow_iff_mul_ordRat-and-3-more.md#frag-d7da4804) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`isLocalGalois_decompGroup`](25-isLocalGalois_decompGroup-and-2-more.md#frag-37966a40)
 - [`ordRat_fixedFieldOf_decompGroup`](27-ordRat_fixedFieldOf_decompGroup.md#frag-0756dbc4)
+- [`IsUniformiser.valuationVia_lt_one`](../LocalFields.lean/06-IsUniformiser.valuationVia_lt_one-and-1-more.md#frag-12ee03bd) · `src/Lib/ClassField/Places/LocalFields.lean`
 
 **Used by:**
 - [`ordRat_smul`](32-ordRat_smul.md#frag-cabfa926)
+- [`stickelberger`](../../../Cyclotomic/Stickelberger.lean/07-stickelberger.md#frag-b8a9fa44) · `src/Lib/Cyclotomic/Stickelberger.lean`
+- [`isOfFinAddOrder_distribution`](../../../Cyclotomic/Stickelberger.lean/08-isOfFinAddOrder_distribution.md#frag-e76fd161) · `src/Lib/Cyclotomic/Stickelberger.lean`
 <!-- /frag:links -->
 
 <a id="frag-ebbf0b40"></a>
@@ -62,7 +67,7 @@ order normalised on K, exactly when x lies in the valuation ring A. -/
 lemma ordRat_nonneg_iff (h : IsPlaceOver A v) (x : DiscreteUnits Ω) :
     0 ≤ ordRat K A x ↔ ↑x.toMul ∈ A := by
 ```
-<sub>`frag:ebbf0b40` · L701–704 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`DiscreteUnits`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de)</sub>
+<sub>`frag:ebbf0b40` · L701–704 · uses [`IsPlaceOver`](../GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`DiscreteUnits`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +101,7 @@ TODO(agent): one line saying what this block is.
   rw [← Rat.num_nonneg, ← h_le, pow_le_one_iff r.den_nz]
   exact A.valuation_le_one_iff _
 ```
-<sub>`frag:9b8fc5d9` · L706–719 · uses [`exists_uniformiser`](26-exists_uniformiser.md#frag-cf2d4c44), [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206), [`isLocalGalois_decompGroup`](25-isLocalGalois_decompGroup-and-2-more.md#frag-37966a40), [`ordRat_fixedFieldOf_decompGroup`](27-ordRat_fixedFieldOf_decompGroup.md#frag-0756dbc4)</sub>
+<sub>`frag:9b8fc5d9` · L706–719 · uses [`exists_uniformiser`](26-exists_uniformiser.md#frag-cf2d4c44), [`Ω`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ordRat`](../../GaloisCohomology/ContinuousCocycles.lean/18-QZChar.abelianLift-and-3-more.md#frag-d227e7de), [`ClosurePlace`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`valuationVia`](../GaloisDefs.lean/03-valuationVia-and-1-more.md#frag-bc125206), [`IsUniformiser.valuation_pow_eq_zpow_iff_mul_ordRat_eq`](../LocalFields.lean/12-IsUniformiser.valuation_pow_eq_zpow_iff_mul_ordRat-and-3-more.md#frag-d7da4804), [`isLocalGalois_decompGroup`](25-isLocalGalois_decompGroup-and-2-more.md#frag-37966a40), [`ordRat_fixedFieldOf_decompGroup`](27-ordRat_fixedFieldOf_decompGroup.md#frag-0756dbc4) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

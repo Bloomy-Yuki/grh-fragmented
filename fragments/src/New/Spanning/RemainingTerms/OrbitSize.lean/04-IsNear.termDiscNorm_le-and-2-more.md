@@ -40,7 +40,10 @@ content_hash: c8607fbdcc5b
 
 **Depends on:**
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsNear`, `termDiscNorm`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-c81775c9) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`G`, `M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.n`, `Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`norm_map_termDisc_le`](03-norm_map_termDisc_le.md#frag-8e4ceed7)
 - [`IsNear.norm_map_leadingMinor_sq_le`](../../Unfolding/Terms.lean/34-IsNear.norm_map_leadingMinor_sq_le.md#frag-109164ea) · `src/New/Spanning/Unfolding/Terms.lean`
@@ -48,7 +51,6 @@ content_hash: c8607fbdcc5b
 - [`mainSecondMoment_nonneg`, `identitySecondMoment_nonneg`, `two_le_tailScale`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dc83ac6b) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`tailScale`, `mainSecondMoment`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`pairCountScale`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-f860777a) · `src/New/Spanning/Unfolding/Terms.lean`
-- [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
 - [`IsNear.levelGauge_le`](../Gain.lean/32-IsNear.levelGauge_le.md#frag-a5619866) · `src/New/Spanning/RemainingTerms/Gain.lean`
@@ -77,7 +79,7 @@ lemma IsNear.termDiscNorm_le [S.IsAdmissible] (h_near : S.IsNear γ) :
     (norm_map_termDisc_le v).trans (h_near.norm_map_leadingMinor_sq_le ⊤ v)]
   rw [prod_const, Finset.card_univ, ← pow_mul]
 ```
-<sub>`frag:3de2a387` · L82–89 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`IsNear`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-c81775c9), [`termDiscNorm`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-7bf8cb0f), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`norm_map_termDisc_le`](03-norm_map_termDisc_le.md#frag-8e4ceed7), [`IsNear.norm_map_leadingMinor_sq_le`](../../Unfolding/Terms.lean/34-IsNear.norm_map_leadingMinor_sq_le.md#frag-109164ea)</sub>
+<sub>`frag:3de2a387` · L82–89 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IsNear`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-c81775c9), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termDiscNorm`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-7bf8cb0f), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`norm_map_termDisc_le`](03-norm_map_termDisc_le.md#frag-8e4ceed7) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +106,7 @@ lemma cellRankSecondMoment_nonneg [S.IsAdmissible] (j : Fin (𝔰.ϱ + 2)) :
   split_ifs <;> positivity [mainSecondMoment_nonneg (S := S), identitySecondMoment_nonneg (S := S),
     two_le_tailScale (S := S)]
 ```
-<sub>`frag:c809d85f` · L92–98 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`cellRankSecondMoment`](02-cellRankSecondMoment-and-1-more.md#frag-5d6269f1), [`mainSecondMoment_nonneg`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dc83ac6b), [`identitySecondMoment_nonneg`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dff6883d), [`two_le_tailScale`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-ff596025)</sub>
+<sub>`frag:c809d85f` · L92–98 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`cellRankSecondMoment`](02-cellRankSecondMoment-and-1-more.md#frag-5d6269f1), [`mainSecondMoment_nonneg`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dc83ac6b), [`identitySecondMoment_nonneg`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dff6883d), [`two_le_tailScale`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-ff596025)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -132,7 +134,7 @@ lemma orbitBound_top [S.IsAdmissible] (x : ℝ) : S.orbitBound ⊤ x = S.tailSca
   rw [orbitBound, cellRankSecondMoment, ite_eq_left (by simp), min_eq_left (by simp), mul_pow,
     ← pow_mul]
 ```
-<sub>`frag:de6bcd7f` · L101–108 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`orbitBound`](02-cellRankSecondMoment-and-1-more.md#frag-a0d36886), [`tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e), [`mainSecondMoment`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55), [`pairCountScale`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-f860777a), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`cellRankSecondMoment`](02-cellRankSecondMoment-and-1-more.md#frag-5d6269f1)</sub>
+<sub>`frag:de6bcd7f` · L101–108 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`orbitBound`](02-cellRankSecondMoment-and-1-more.md#frag-a0d36886), [`tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e), [`mainSecondMoment`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-b23c0d55), [`pairCountScale`](../../Unfolding/Terms.lean/02-Filling.zRowBlockDiagonal-and-8-more.md#frag-f860777a), [`M`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-0472cb5f) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

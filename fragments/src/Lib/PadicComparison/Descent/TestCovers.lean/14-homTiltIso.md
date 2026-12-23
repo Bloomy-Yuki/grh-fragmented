@@ -48,9 +48,11 @@ content_hash: c10db81a7f2e
 - [`pointMap`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`thetaIso`](11-thetaIso.md#frag-cc56d3ba)
 - [`algBaseChangeAdj`](../../../General/Algebra/CohomologyBaseChange.lean/17-algBaseChangeAdj.md#frag-37d628f5) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
+- [`ProdRing`](../TestCategory.lean/14-ProdRing-and-3-more.md#frag-da5af654) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`theta_comp_bijective`](13-theta_comp_bijective.md#frag-014407f5)
 - [`tiltMap`](../../../PadicHodge/PeriodRings/AxTheorem.lean/02-tiltMap.md#frag-9e6782e6) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`fontaineTheta_map_tiltMap`](../../../PadicHodge/PeriodRings/AxTheorem.lean/06-fontaineTheta_map_tiltMap.md#frag-60780d2b) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
+- [`thetaIso_hom_one_tmul`](12-thetaIso_hom_one_tmul.md#frag-fe3f8c56)
 
 **Used by:**
 - [`hasFlatBaseChange_freeAb_tiltPointsSum`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/17-hasFlatBaseChange_freeAb_tiltPointsSum.md#frag-278d9a95) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
@@ -103,7 +105,7 @@ noncomputable def homTiltIso {b : CommAlg OFlat} [PerfectRing b p] :
           (c.thetaIso_hom_one_tmul _).symm.trans (congrArg (fun φ ↦ φ.hom x) hf')
         exact congrArg _ (ext_apply (RingHom.congr_fun h_eq))
 ```
-<sub>`frag:9befbe34` · L283–314 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`tilt`](../TestCategory.lean/17-tilt.md#frag-cedda30f), [`reprBy`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`algFunctor`](../TestCategory.lean/16-TiltRing-and-4-more.md#frag-f2fa9ef6), [`wittFunctor`](../TestCategory.lean/20-wittFunctor.md#frag-2174245b), [`algBaseChange`](../TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-76058fa6), [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc) +7 more</sub>
+<sub>`frag:9befbe34` · L283–314 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`tilt`](../TestCategory.lean/17-tilt.md#frag-cedda30f), [`reprBy`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`algFunctor`](../TestCategory.lean/16-TiltRing-and-4-more.md#frag-f2fa9ef6), [`wittFunctor`](../TestCategory.lean/20-wittFunctor.md#frag-2174245b), [`algBaseChange`](../TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-76058fa6), [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

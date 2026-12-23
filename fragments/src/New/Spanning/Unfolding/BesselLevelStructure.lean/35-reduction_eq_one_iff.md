@@ -37,6 +37,8 @@ content_hash: b8d0cd2ebc95
 
 **Depends on:**
 - [`latticeStabilizer`, `GFin`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -71,7 +73,7 @@ lemma reduction_eq_one_iff (k : S.latticeStabilizer) :
     S.reduction k = 1 ↔ IsIntMatrix (Ô E)
       (S.ideleM⁻¹ • (((k : S.GFin) : Matrix 𝔰.BesselIndex 𝔰.BesselIndex (𝔸f E)) - 1)) := by
 ```
-<sub>`frag:222f8f71` · L674–678 · uses [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`ideleM`](../Setup.lean/33-ideleM-and-4-more.md#frag-8d2c778d), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9)</sub>
+<sub>`frag:222f8f71` · L674–678 · uses [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`ideleM`](../Setup.lean/33-ideleM-and-4-more.md#frag-8d2c778d), [`GFin`](../Setup.lean/03-M-and-9-more.md#frag-8e207ca9) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +107,7 @@ TODO(agent): one line saying what this block is.
       rw [← inv_ideleM_smul_mem_iff]
       by_cases hab : a = b <;> simp [k', toMatrix, hab, Units.smul_def]
 ```
-<sub>`frag:7463fed2` · L680–693 · uses [`intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`idOrInvAdjoint`](25-invAdjoint-and-1-more.md#frag-a1f84760), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`intGL.map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/15-intGL.map.md#frag-4d385437), [`reduceAboveM`](27-reduceAboveM.md#frag-b7b63557), [`intGL_map_reduceAboveM`](30-intGL_map_reduceAboveM.md#frag-8360b092) +3 more</sub>
+<sub>`frag:7463fed2` · L680–693 · uses [`intGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b48bcd8a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`idOrInvAdjoint`](25-invAdjoint-and-1-more.md#frag-a1f84760), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`intGL.map`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/15-intGL.map.md#frag-4d385437) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,7 +38,11 @@ content_hash: fb4855b105ae
 
 **Depends on:**
 - [`IsOffLevel`](08-IsOffLevel.md#frag-5302fd23)
+- [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca)
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212)
+- [`TaylorWilesPlaces`](02-TaylorWilesPlaces.md#frag-89eab70b)
 - [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`integralEnd`](10-FormEnd-and-1-more.md#frag-88d23ded)
 - [`residueRep`](26-residueRep.md#frag-04509f30)
@@ -87,7 +91,7 @@ lemma exists_higman_operator (hQ : ∀ j : J, D.IsOffLevel ![] (Q.place j))
     ∃ Ψ : D.integralEnd Q.place, ∑ g : Δ,
       D.residueRep Q (φ g⁻¹) * Ψ * D.residueRep Q (φ g) = c := by
 ```
-<sub>`frag:05891d19` · L829–837 · uses [`IsOffLevel`](08-IsOffLevel.md#frag-5302fd23), [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`integralEnd`](10-FormEnd-and-1-more.md#frag-88d23ded), [`residueRep`](26-residueRep.md#frag-04509f30)</sub>
+<sub>`frag:05891d19` · L829–837 · uses [`IsOffLevel`](08-IsOffLevel.md#frag-5302fd23), [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`TaylorWilesPlaces`](02-TaylorWilesPlaces.md#frag-89eab70b), [`ResField`](../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`integralEnd`](10-FormEnd-and-1-more.md#frag-88d23ded) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -175,7 +179,7 @@ end AuxPlaceOperators
 
 end
 ```
-<sub>`frag:7d6a86e9` · L839–906 · uses [`exists_orbit_weight`](34-exists_orbit_weight.md#frag-7856d909), [`stdLevel.reduceFamily`](../../Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`reindexResidueGL`](24-reindexResidueGL.md#frag-2f52d0cc), [`stdLevel`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`Gf.componentOn_mem_stdLevel`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/12-Gf.atPlace_componentOn-and-2-more.md#frag-897fb8ee), [`stdLevel.reduceAt_eq_one_of_atPlace`](../../Adelic/Unitary/CongruenceLevels.lean/17-stdLevel.reduceAt_eq_one_of_atPlace.md#frag-c00d23e8), [`Gf`](../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) +15 more</sub>
+<sub>`frag:7d6a86e9` · L839–906 · uses [`exists_orbit_weight`](34-exists_orbit_weight.md#frag-7856d909), [`stdLevel.reduceFamily`](../../Adelic/Unitary/CongruenceLevels.lean/18-IsConjApart-and-2-more.md#frag-8e17e3c1), [`TaylorWilesPlaces.place`](03-TaylorWilesPlaces.place.md#frag-c9ff1212), [`TaylorWilesPlaces`](02-TaylorWilesPlaces.md#frag-89eab70b), [`reindexResidueGL`](24-reindexResidueGL.md#frag-2f52d0cc), [`BaseLevel`](04-BaseLevel.md#frag-3be4c7ca), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) +19 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

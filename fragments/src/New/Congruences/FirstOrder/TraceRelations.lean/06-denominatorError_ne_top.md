@@ -37,6 +37,8 @@ content_hash: 8b854a21ed1e
 
 **Depends on:**
 - [`denominatorError`](04-localDefectBound-and-1-more.md#frag-2ff1e3d0)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`denominatorError_eq_natCast`](05-denominatorError_eq_natCast.md#frag-5aa30049)
 
 **Used by:**
@@ -55,7 +57,7 @@ content_hash: 8b854a21ed1e
 lemma denominatorError_ne_top : denominatorError D ℓ ≠ ⊤ :=
   (denominatorError_eq_natCast D ℓ).trans_ne (ENNReal.natCast_ne_top _)
 ```
-<sub>`frag:e6ebe138` · L131–132 · uses [`denominatorError`](04-localDefectBound-and-1-more.md#frag-2ff1e3d0), [`denominatorError_eq_natCast`](05-denominatorError_eq_natCast.md#frag-5aa30049)</sub>
+<sub>`frag:e6ebe138` · L131–132 · uses [`denominatorError`](04-localDefectBound-and-1-more.md#frag-2ff1e3d0), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`denominatorError_eq_natCast`](05-denominatorError_eq_natCast.md#frag-5aa30049)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

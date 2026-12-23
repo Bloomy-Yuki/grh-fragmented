@@ -53,6 +53,8 @@ content_hash: 164af3e3d54f
 - [`lineEnvelope.point`](18-lineEnvelope.point.md#frag-7f146d80)
 - [`compatibleRootsAreLines_crysTest`](21-compatibleRootsAreLines_crysTest.md#frag-e023efc6)
 - [`crysComparison`](30-crysComparison.md#frag-bd159d8b)
+- [`toCrysPoints`](31-toCrysPoints.md#frag-033f9d65)
+- [`span_range_crysComparison_pull_eq_top`](35-span_range_crysComparison_pull_eq_top.md#frag-f7600505)
 - [`frobPowHom`](../../CrystallineFrobenius.lean/13-frobPowHom.md#frag-0ff74cc5) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`bijective_frobPowHom_zero_app`](../../CrystallineFrobenius.lean/14-bijective_frobPowHom_zero_app.md#frag-6795de93) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`toRingHom_algebraMap_witt_eq`](../../CrystallineFrobenius.lean/15-toRingHom_algebraMap_witt_eq.md#frag-88ad5b2e) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`

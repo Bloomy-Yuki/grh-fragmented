@@ -39,6 +39,7 @@ content_hash: b404ffa4922c
 **Depends on:**
 - [`IsIntMatrix`, `intVectors`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`flatChart`](../../../../Lib/General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-d639825c) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`data_normalised`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/04-data_normalised.md#frag-16cfb7c2) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`IntegralPlace.star_dotProduct_mulVec_mem_integers`](13-IntegralPlace.star_dotProduct_mulVec_mem_integers.md#frag-92f1add6)
@@ -66,7 +67,7 @@ lemma IntegralPlace.flatChart_mem_intVectors {J : Matrix ι ι A} (hJ : IsIntMat
     {w : ι → A} (hw : w ∈ intVectors P.integers ι) :
     flatChart J β ((t, w), a) ∈ intVectors P.integers (Fin 2 ⊕ ι) := by
 ```
-<sub>`frag:6578dfa0` · L334–342 · uses [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`intVectors`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90), [`flatChart`](../../../../Lib/General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-d639825c)</sub>
+<sub>`frag:6578dfa0` · L334–342 · uses [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`intVectors`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-d5da5c90), [`flatChart`](../../../../Lib/General/Measure/QuadricDisintegration.lean/12-flatChart-and-1-more.md#frag-d639825c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
     · exact ht
   · exact hw i
 ```
-<sub>`frag:55b0c793` · L344–356 · uses [`data_normalised`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/04-data_normalised.md#frag-16cfb7c2), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace.star_dotProduct_mulVec_mem_integers`](13-IntegralPlace.star_dotProduct_mulVec_mem_integers.md#frag-92f1add6)</sub>
+<sub>`frag:55b0c793` · L344–356 · uses [`data_normalised`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/04-data_normalised.md#frag-16cfb7c2), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`integers`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/03-integers.md#frag-6a44d18c), [`IntegralPlace.star_dotProduct_mulVec_mem_integers`](13-IntegralPlace.star_dotProduct_mulVec_mem_integers.md#frag-92f1add6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

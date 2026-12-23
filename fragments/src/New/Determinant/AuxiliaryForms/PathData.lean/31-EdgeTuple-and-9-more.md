@@ -61,6 +61,7 @@ content_hash: 630fba6fd60e
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`GridNode`, `NodeIndex`, `gridTamePart`](12-gridTamePart-and-3-more.md#frag-c1b70db9)
 - [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be)
+- [`Modulus.charOfTamePart`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/18-Modulus.charOfTamePart.md#frag-9ef1e76d) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`nodeLevel`](13-nodeLevel.md#frag-6f8103f8)
 - [`blockInlGL`](../../Chain/SquareLaw.lean/10-blockInlGL.md#frag-020b8bd2) · `src/New/Determinant/Chain/SquareLaw.lean`
@@ -92,17 +93,20 @@ content_hash: 630fba6fd60e
 - [`lastPathPeriod`](../LastPath.lean/28-lastPathPeriod.md#frag-1866b89d) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`edges_last`](../LastPath.lean/29-edges_last.md#frag-55bb4832) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`lastPathKernel_omega_lastPathEdgeDatum`](../LastPath.lean/31-lastPathKernel_omega_lastPathEdgeDatum.md#frag-12f98832) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
-- [`IsPathDatum.sum_lastPathPairing_omega_invariant`](../LastPath.lean/32-IsPathDatum.sum_lastPathPairing_omega_invariant.md#frag-01d0f733) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`IsPathDatum.sum_lastPathPairing_omega_invariant`](../LastPath.lean/32-IsPathDatum.sum_lastPathPairing_omega_invariant.md#frag-cb2535f2) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`lastPathPairing_lastPathChain_mem_smoothInvariants`](../LastPath.lean/33-lastPathPairing_lastPathChain_mem_smoothInvariants.md#frag-a26f8e5e) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`IsPathDatum.sum_lastPathPairing_mul_level`](../LastPath.lean/34-IsPathDatum.sum_lastPathPairing_mul_level.md#frag-6a8ef583) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`exists_lastPathPeriod_mem_smul_norm_le`](../LastPath.lean/35-exists_lastPathPeriod_mem_smul_norm_le.md#frag-fb801df6) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain`](../LastPath.lean/36-exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain.md#frag-fc929b26) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`isProportional_lastPathPeriod`](../LastPath.lean/37-isProportional_lastPathPeriod.md#frag-7e5014da) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`IsPathDatum`](32-IsPathDatum.md#frag-82b3fd71)
-- [`IsPathDatum.mono`, `tupleAction_mul`, `tupleAction_one`, `edgeCharProd_mul`, `isOfFinOrder_edgeCharProd` …](33-IsPathDatum.mono-and-6-more.md#frag-39ceb87d)
+- [`IsPathDatum.mono`, `tupleAction_mul`, `tupleAction_one`, `mem_tuplesOn`, `edgeCharProd_mul` …](33-IsPathDatum.mono-and-6-more.md#frag-39ceb87d)
 - [`sum_tuplesOn_insert`](34-sum_tuplesOn_insert.md#frag-ab8b59d1)
 - [`sum_tuplesOn_tupleAction`](35-sum_tuplesOn_tupleAction.md#frag-45638906)
 - [`IsPathDatum.sum_tupleAction`](36-IsPathDatum.sum_tupleAction.md#frag-0b759eb9)
 - [`edges`, `formMap`](39-columnEdge-and-3-more.md#frag-81ae9134)
+- [`formMap_append`](40-edges_append-and-1-more.md#frag-86c2754e)
+- [`formMap_congr`](41-formMap_congr.md#frag-677fd96e)
 - [`gridPeriod`](47-PeriodTriple-and-1-more.md#frag-9d10aee8)
 - [`IsProportional`](48-IsProportional.md#frag-8cc42427)
 - [`liftDenominator_smul_lastPathEdgeDatum_mem_raises`](../SpanningForms.lean/04-liftDenominator_smul_lastPathEdgeDatum_mem_raises.md#frag-b31ae7f4) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
@@ -111,8 +115,9 @@ content_hash: 630fba6fd60e
 - [`norm_lastPathPeriod_le`](../SpanningForms.lean/11-norm_lastPathPeriod_le.md#frag-46d085ca) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`exists_integral_lowerChainUpTo_eq_lastPathPeriod`](../SpanningForms.lean/12-exists_integral_lowerChainUpTo_eq_lastPathPeriod.md#frag-7a9b83cb) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`exists_dualPairing_eq_mul_lastPathPeriod`](../SpanningForms.lean/25-exists_dualPairing_eq_mul_lastPathPeriod.md#frag-f53e87a6) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`oldMatrix`, `oldTuple`, `newTuple`, `columnFourier`, `turned` …](../Turns.lean/05-oldMatrix-and-9-more.md#frag-b91dbe54) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`oldColumn_oldTuple`](../Turns.lean/06-oldColumn_oldTuple-and-9-more.md#frag-14ba63d1) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`oldMatrix`, `oldColumn`, `newMatrix`, `newRow`, `oldTuple` …](../Turns.lean/05-oldMatrix-and-9-more.md#frag-b91dbe54) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`oldColumn_oldTuple`, `newRow_newTuple`, `oldTuple_apply_of_mem`, `newTuple_apply_of_mem`, `oldTuple_low` …](../Turns.lean/06-oldColumn_oldTuple-and-9-more.md#frag-14ba63d1) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
+- [`oldMatrix_oldTuple`, `newMatrix_newTuple`](../Turns.lean/07-oldMatrix_oldTuple-and-1-more.md#frag-5d2fed2d) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`sum_tuplesOn_oldEdges`](../Turns.lean/08-sum_tuplesOn_oldEdges.md#frag-3d4b9986) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`sum_tuplesOn_newEdges`](../Turns.lean/09-sum_tuplesOn_newEdges.md#frag-1dac81a2) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`columnFourier_congr`](../Turns.lean/10-columnFourier_congr.md#frag-3e79bd23) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
@@ -141,7 +146,6 @@ content_hash: 630fba6fd60e
 - [`edgeChar_columnEdge_mul_rowEdge`](../Turns.lean/25-edgeChar_columnEdge_mul_rowEdge.md#frag-d5011777) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`exists_squareLaw_grid_hasAbsUpToNormPower`](../Turns.lean/28-exists_squareLaw_grid_hasAbsUpToNormPower.md#frag-27b4f146) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 - [`exists_diagonalPeriodForm_transposedChain_eq`](../GridFirstColumns.lean/30-exists_diagonalPeriodForm_transposedChain_eq.md#frag-6490664b) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`IsPathDatum.sum_lastPathPairing_mul_level`](../LastPath.lean/34-IsPathDatum.sum_lastPathPairing_mul_level.md#frag-6a8ef583) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`card_tuplesOn_le`](38-card_tuplesOn_le.md#frag-87241a66)
 - [`card_tuplesOn_edges_le`](45-card_tuplesOn_edges_le.md#frag-dd41f3df)
 - [`card_levelCosets_le`](../GridFirstColumns.lean/26-card_levelCosets_le.md#frag-d1c1b397) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
@@ -193,7 +197,7 @@ TODO(agent): one line saying what this block is.
 /-- An invertible matrix modulo `𝔪` for each node. -/
 abbrev NodeFamily : Type := ∀ p : GridNode, GL (D.NodeIndex p) (gridModulus ϑ).ResidueRing
 ```
-<sub>`frag:e6a71a7f` · L536–537 · uses [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9), [`NodeIndex`](12-gridTamePart-and-3-more.md#frag-adb17fd5), [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be)</sub>
+<sub>`frag:e6a71a7f` · L536–537 · uses [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9), [`NodeIndex`](12-gridTamePart-and-3-more.md#frag-adb17fd5), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -242,7 +246,7 @@ def edgeChar (e : GridNode × GridNode) : MulChar (gridModulus ϑ).ResidueRing �
   (gridModulus ϑ).charOfTamePart
     (gridTamePart ϑ (IsVerticalEdge e.1 e.2) (if e.1.2.1 = e.2.2.1 then e.1.2.2 else e.1.2.1))
 ```
-<sub>`frag:e9f2f923` · L545–550 · uses [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9), [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`gridTamePart`](12-gridTamePart-and-3-more.md#frag-61759184), [`IsVerticalEdge`](#frag-02d26552)</sub>
+<sub>`frag:e9f2f923` · L545–550 · uses [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9), [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridTamePart`](12-gridTamePart-and-3-more.md#frag-61759184), [`IsVerticalEdge`](#frag-02d26552), [`Modulus.charOfTamePart`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/18-Modulus.charOfTamePart.md#frag-9ef1e76d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -266,7 +270,7 @@ open scoped Classical in
 def tuplesOn (w : Finset (GridNode × GridNode)) : Finset (EdgeTuple ϑ) :=
   univ.image (updateFinset (0 : EdgeTuple ϑ) w)
 ```
-<sub>`frag:7e697bf2` · L553–556 · uses [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9), [`EdgeTuple`](#frag-4bf9962c)</sub>
+<sub>`frag:7e697bf2` · L553–556 · uses [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9), [`EdgeTuple`](#frag-4bf9962c), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -290,7 +294,7 @@ order of the residue ring of `𝔪` to the power `(2 * D.n D.m) ^ 2`, where `2 *
 ranks of such nodes. -/
 abbrev edgeMatrixCountBound : ℕ := card (D.gridModulus ϑ).ResidueRing ^ (2 * D.n D.m) ^ 2
 ```
-<sub>`frag:45578c8d` · L559–562 · uses [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610)</sub>
+<sub>`frag:45578c8d` · L559–562 · uses [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -313,7 +317,7 @@ TODO(agent): one line saying what this block is.
 `D.m`. -/
 abbrev vectorCountBound : ℕ := card (D.gridModulus ϑ).ResidueRing ^ (2 * D.n D.m)
 ```
-<sub>`frag:e4bc5b70` · L565–567 · uses [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610)</sub>
+<sub>`frag:e4bc5b70` · L565–567 · uses [`gridModulus`](02-instNeZeroNatB-and-2-more.md#frag-01d663be), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -343,7 +347,7 @@ def IsAdmissibleFamily (g : NodeFamily ϑ) : Prop :=
   (∀ z : Bool, g (z, 0, D.m) ∈ nodeLevel ϑ (z, 0, D.m)) ∧
     ∀ a : ℕ, g (true, a, a) = blockInlGL (D.gridDiagEquiv a) (g (false, a, a))
 ```
-<sub>`frag:02ffff30` · L570–579 · uses [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9), [`EdgeTuple`](#frag-4bf9962c), [`NodeFamily`](#frag-e6a71a7f), [`nodeLevel`](13-nodeLevel.md#frag-6f8103f8), [`blockInlGL`](../../Chain/SquareLaw.lean/10-blockInlGL.md#frag-020b8bd2), [`gridDiagEquiv`](../../../UpperBound/Objects/Parameters.lean/15-gridDiagEquiv.md#frag-ca8d00d5)</sub>
+<sub>`frag:02ffff30` · L570–579 · uses [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9), [`EdgeTuple`](#frag-4bf9962c), [`NodeFamily`](#frag-e6a71a7f), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`nodeLevel`](13-nodeLevel.md#frag-6f8103f8), [`blockInlGL`](../../Chain/SquareLaw.lean/10-blockInlGL.md#frag-020b8bd2) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -367,7 +371,7 @@ from `p` to `q` becomes `(g q)⁻¹ * S (p, q) * g p`. -/
 def tupleAction (g : NodeFamily ϑ) (S : EdgeTuple ϑ) : EdgeTuple ϑ :=
   fun e : GridNode × GridNode ↦ ((g e.2)⁻¹).val * S e * (g e.1).val
 ```
-<sub>`frag:5254e150` · L582–585 · uses [`NodeFamily`](#frag-e6a71a7f), [`EdgeTuple`](#frag-4bf9962c), [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9)</sub>
+<sub>`frag:5254e150` · L582–585 · uses [`NodeFamily`](#frag-e6a71a7f), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`EdgeTuple`](#frag-4bf9962c), [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -391,7 +395,7 @@ edges from `p` to `q` of the characters `New.Data.edgeChar` at `det (g q) / det 
 def edgeCharProd (g : NodeFamily ϑ) (w : Finset (GridNode × GridNode)) : ℂ :=
   ∏ e ∈ w, (edgeChar ϑ e).toUnitHom ((g e.2).det / (g e.1).det)
 ```
-<sub>`frag:bc13f864` · L588–591 · uses [`NodeFamily`](#frag-e6a71a7f), [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9), [`edgeChar`](#frag-e9f2f923)</sub>
+<sub>`frag:bc13f864` · L588–591 · uses [`NodeFamily`](#frag-e6a71a7f), [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GridNode`](12-gridTamePart-and-3-more.md#frag-c1b70db9), [`edgeChar`](#frag-e9f2f923)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 3074f9ae22c7
 
 **Depends on:**
 - [`adTwist`](08-IsUnitaryCasimirGe-and-3-more.md#frag-a1d734fb)
+- [`GlModule`](02-GlModule.md#frag-00f53042)
 - [`GlModule.casimirK`](07-GlModule.casimirK.md#frag-f7fc4d91)
 - [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)
 - [`apply_eq_sum`](10-map_single_mul_single-and-3-more.md#frag-df21f9c9)
@@ -58,7 +59,7 @@ TODO(agent): one line saying what this block is.
 /-- The Casimir operator of gl_n is unchanged by twisting the module with an invertible matrix. -/
 theorem casimirK_one_adTwist (g : GL n ℂ) : (ρ.adTwist g).casimirK 1 = ρ.casimirK 1 := by
 ```
-<sub>`frag:62490db0` · L275–276 · uses [`adTwist`](08-IsUnitaryCasimirGe-and-3-more.md#frag-a1d734fb), [`GlModule.casimirK`](07-GlModule.casimirK.md#frag-f7fc4d91)</sub>
+<sub>`frag:62490db0` · L275–276 · uses [`adTwist`](08-IsUnitaryCasimirGe-and-3-more.md#frag-a1d734fb), [`GlModule`](02-GlModule.md#frag-00f53042), [`GlModule.casimirK`](07-GlModule.casimirK.md#frag-f7fc4d91)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
       simp only [← sum_smul, h_delta]
     _ = ρ.casimirK 1 := by simp [casimir, one_apply]
 ```
-<sub>`frag:c5db130b` · L278–296 · uses [`adTwist`](08-IsUnitaryCasimirGe-and-3-more.md#frag-a1d734fb), [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`apply_eq_sum`](10-map_single_mul_single-and-3-more.md#frag-df21f9c9), [`GlModule.casimir`](06-IsDerivedAction-and-5-more.md#frag-5cb3b0f0), [`GlModule.casimirK`](07-GlModule.casimirK.md#frag-f7fc4d91)</sub>
+<sub>`frag:c5db130b` · L278–296 · uses [`adTwist`](08-IsUnitaryCasimirGe-and-3-more.md#frag-a1d734fb), [`GlModule`](02-GlModule.md#frag-00f53042), [`GlModule.E`](04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`apply_eq_sum`](10-map_single_mul_single-and-3-more.md#frag-df21f9c9), [`GlModule.casimir`](06-IsDerivedAction-and-5-more.md#frag-5cb3b0f0), [`GlModule.casimirK`](07-GlModule.casimirK.md#frag-f7fc4d91)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

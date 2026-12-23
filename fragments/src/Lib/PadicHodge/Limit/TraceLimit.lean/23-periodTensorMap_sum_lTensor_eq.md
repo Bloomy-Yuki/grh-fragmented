@@ -39,7 +39,7 @@ content_hash: 844f4f651521
 **Depends on:**
 - [`PadicIso`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`PadicPlaceEmbedding`, `decompRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
-- [`Ω`, `decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `Ω`, `decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsWeilPair`](../../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`IsCrystallineUpTo`](../CrystallineLimit.lean/03-IsCrystallineUpTo.md#frag-f8d31525) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
@@ -91,7 +91,7 @@ private lemma periodTensorMap_sum_lTensor_eq [L : PadicPlaceEmbedding E A ℓ] {
       (δ • (ℓ ^ (k * d) : Bmax) ^ n) • Q.eval₂ (coeffEnd (PadicAlgCl ℓ) (σ.Index → PadicAlgCl ℓ))
         (linearFrob (decompRep σ.rep A) ⟨s, hs⟩ k) (1 ⊗ₜ v) := by
 ```
-<sub>`frag:adcde6d2` · L739–759 · uses [`PadicIso`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`PadicPlaceEmbedding`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`IsWeilPair`](../../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede), [`IsCrystallineUpTo`](../CrystallineLimit.lean/03-IsCrystallineUpTo.md#frag-f8d31525), [`viaGroupRing`](../CrystallineLimit.lean/07-groupRingHom-and-1-more.md#frag-d356e651) +9 more</sub>
+<sub>`frag:adcde6d2` · L739–759 · uses [`PadicIso`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`PadicPlaceEmbedding`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`IsWeilPair`](../../Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede), [`IsCrystallineUpTo`](../CrystallineLimit.lean/03-IsCrystallineUpTo.md#frag-f8d31525) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -129,7 +129,7 @@ TODO(agent): one line saying what this block is.
     tmul_eq_smul_one_tmul δ, ← Nat.cast_smul_eq_nsmul Bmax, smul_smul, ← pow_add,
     mem_range_le, _root_.smul_pow] using h_sum
 ```
-<sub>`frag:0570ba1e` · L761–778 · uses [`linearFrob`](../../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-070596fe), [`viaGroupRing`](../CrystallineLimit.lean/07-groupRingHom-and-1-more.md#frag-d356e651), [`tateTwistHom`](10-tateTwistHom.md#frag-965c5766), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`decompRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`linearFrob_pow`](../../Crystalline/Regularity.lean/17-linearFrob_pow.md#frag-90c4df31), [`linearFrob_twist_cyclotomicGp`](../../Crystalline/Regularity.lean/20-linearFrob_twist_cyclotomicGp.md#frag-01c3508c), [`IsCrystalline.isPotentiallyCrystalline`](../../Crystalline/Basic.lean/39-IsCrystalline.isPotentiallyCrystalline-and-2-more.md#frag-5364e2ed) +5 more</sub>
+<sub>`frag:0570ba1e` · L761–778 · uses [`linearFrob`](../../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-070596fe), [`viaGroupRing`](../CrystallineLimit.lean/07-groupRingHom-and-1-more.md#frag-d356e651), [`tateTwistHom`](10-tateTwistHom.md#frag-965c5766), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`decompRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-28036318), [`linearFrob_pow`](../../Crystalline/Regularity.lean/17-linearFrob_pow.md#frag-90c4df31), [`linearFrob_twist_cyclotomicGp`](../../Crystalline/Regularity.lean/20-linearFrob_twist_cyclotomicGp.md#frag-01c3508c) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

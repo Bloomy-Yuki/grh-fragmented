@@ -40,8 +40,12 @@ content_hash: eefd05293008
 
 **Depends on:**
 - [`projReal`, `integrated`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-b046fec5) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝒮`, `dataInner`, `realVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`IsVacuum.Model`](../../Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef) · `src/Lib/Weil/Fock/Basic.lean`
+- [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`fockInner`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46) · `src/Lib/Weil/Fock/Basic.lean`
-- [`dataInner`, `realVec`, `𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`dataInner_integrated`](03-dataInner_integrated.md#frag-b54fe6cf)
 - [`eq_zero_of_modelInner_self`](../../Construction/HeisenbergModel.lean/28-eq_zero_of_modelInner_self.md#frag-d78efad7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`eq_zero_of_dataInner_self`](../../Construction/AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-f6df22e5) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -50,7 +54,6 @@ content_hash: eefd05293008
 - [`map_integrated_eq_integral_realVec`](02-map_integrated_eq_integral_realVec.md#frag-95aa5c85)
 - [`CMType`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
-- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`IsAdapted.exists_map_vacVector_apply_zero_omega_eq`](19-IsAdapted.exists_map_vacVector_apply_zero_omega_eq.md#frag-b28181ba)
@@ -78,7 +81,7 @@ lemma eq_zero_of_integrated_eq_zero (hf : V.projReal f ≠ 0) (h_zero : V.integr
   exact IsVacuum.eq_zero_of_modelInner_self
     ((mul_eq_zero_iff_right fun h_self ↦ hf (V.eq_zero_of_dataInner_self h_self)).1 h_norm)
 ```
-<sub>`frag:1130de61` · L93–100 · uses [`projReal`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-b046fec5), [`integrated`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819), [`fockInner`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46), [`dataInner`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`dataInner_integrated`](03-dataInner_integrated.md#frag-b54fe6cf), [`eq_zero_of_modelInner_self`](../../Construction/HeisenbergModel.lean/28-eq_zero_of_modelInner_self.md#frag-d78efad7), [`eq_zero_of_dataInner_self`](../../Construction/AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-f6df22e5)</sub>
+<sub>`frag:1130de61` · L93–100 · uses [`projReal`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-b046fec5), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`integrated`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819), [`IsVacuum.Model`](../../Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`fockInner`](../../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +112,7 @@ lemma theta_integrated :
 
 end RealData
 ```
-<sub>`frag:b6297aa6` · L103–113 · uses [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`integrated`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819), [`realVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-6bd055e9), [`normalizedVolume`](../../../General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342), [`map_integrated_eq_integral_realVec`](02-map_integrated_eq_integral_realVec.md#frag-95aa5c85)</sub>
+<sub>`frag:b6297aa6` · L103–113 · uses [`θ`](../../Construction/AdelicRepresentation.lean/42-rawTheta-and-1-more.md#frag-c3612c81), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`integrated`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-08b61819), [`IsVacuum.Model`](../../Construction/HeisenbergModel.lean/13-IsVacuum.modelSubmodule-and-1-more.md#frag-72429cb3), [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef), [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`realVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-6bd055e9) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

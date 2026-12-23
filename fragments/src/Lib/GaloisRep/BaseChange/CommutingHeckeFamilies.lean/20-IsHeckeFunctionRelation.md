@@ -41,6 +41,7 @@ content_hash: 0a5280649c78
 - [`IsOperatorOf`, `Variety.leftTranslation`](13-Variety.leftTranslation-and-1-more.md#frag-57c1b99b)
 - [`IsHeckeProduct`](18-IsHeckeProduct-and-1-more.md#frag-4fb46e1a)
 - [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`heckeSplit`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 
 **Used by:**
@@ -80,7 +81,7 @@ structure IsHeckeFunctionRelation (family : J ⊕ X × ℕ → Module.End ℂ (l
     (x : X) (i : ℕ) (hx : supportedOn n {u x} ≤ C) :
     R k (family (.inr (x, i)) * t) (heckeSplit leftTranslation (hu x) i φ)
 ```
-<sub>`frag:4164def0` · L385–406 · uses [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsOperatorOf`](13-Variety.leftTranslation-and-1-more.md#frag-57c1b99b), [`IsHeckeProduct`](18-IsHeckeProduct-and-1-more.md#frag-4fb46e1a), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`heckeSplit`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008), [`Variety.leftTranslation`](13-Variety.leftTranslation-and-1-more.md#frag-c53b6257)</sub>
+<sub>`frag:4164def0` · L385–406 · uses [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`IsOperatorOf`](13-Variety.leftTranslation-and-1-more.md#frag-57c1b99b), [`IsHeckeProduct`](18-IsHeckeProduct-and-1-more.md#frag-4fb46e1a), [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`heckeSplit`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008), [`Variety.leftTranslation`](13-Variety.leftTranslation-and-1-more.md#frag-c53b6257)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

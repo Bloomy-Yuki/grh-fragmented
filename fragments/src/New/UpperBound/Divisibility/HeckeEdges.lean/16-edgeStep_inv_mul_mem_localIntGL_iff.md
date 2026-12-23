@@ -37,6 +37,7 @@ content_hash: 256d2963f8a7
 **Source:** [`src/New/UpperBound/Divisibility/HeckeEdges.lean` L261–269](../../../../../../src/New/UpperBound/Divisibility/HeckeEdges.lean#L261-L269) · **File overview:** [HeckeEdges.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Gf`, `localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`valuationRingAt`](02-valuationRingAt-and-1-more.md#frag-8635c19f)
 - [`edgeStep`](13-edgeStep.md#frag-f27a749a)
@@ -67,7 +68,7 @@ lemma edgeStep_inv_mul_mem_localIntGL_iff (q : n ≃ Fin k) (hp : l.valuation E 
   rw [← conj_blockScaling_mem_localIntGL_iff q hp]
   simp [edgeStep, mul_assoc]
 ```
-<sub>`frag:ebb9c51e` · L261–269 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`valuationRingAt`](02-valuationRingAt-and-1-more.md#frag-8635c19f), [`edgeStep`](13-edgeStep.md#frag-f27a749a), [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`parahoric`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-c22cb543), [`twoBlock`](../../ElementaryDivisors/TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3), [`conj_blockScaling_mem_localIntGL_iff`](11-conj_blockScaling_mem_localIntGL_iff.md#frag-034a5861)</sub>
+<sub>`frag:ebb9c51e` · L261–269 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`valuationRingAt`](02-valuationRingAt-and-1-more.md#frag-8635c19f), [`edgeStep`](13-edgeStep.md#frag-f27a749a), [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`parahoric`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-c22cb543), [`twoBlock`](../../ElementaryDivisors/TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3), [`conj_blockScaling_mem_localIntGL_iff`](11-conj_blockScaling_mem_localIntGL_iff.md#frag-034a5861)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

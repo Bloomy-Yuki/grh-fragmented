@@ -37,7 +37,9 @@ content_hash: 163a03140cbb
 **Source:** [`src/Lib/Shimura/ComplexTheta/DimensionFormula.lean` L254–259](../../../../../../src/Lib/Shimura/ComplexTheta/DimensionFormula.lean#L254-L259) · **File overview:** [DimensionFormula.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert.le_dualLattice`](../AppellHumbertData.lean/23-IsAppellHumbert.le_dualLattice.md#frag-3ff687e4) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
 - [`IsAppellHumbert.finite_thetaSpace`](16-IsAppellHumbert.finite_thetaSpace.md#frag-b38c6732)
@@ -63,7 +65,7 @@ lemma IsAppellHumbert.finite_dualLattice_quotient :
   refine (finiteQuotient_iff _).mpr ?_
   simp [ZLattice.rank ℝ, (submoduleOfEquivOfLe hB.le_dualLattice).finrank_eq]
 ```
-<sub>`frag:cecec5ea` · L254–259 · uses [`IsAppellHumbert.le_dualLattice`](../AppellHumbertData.lean/23-IsAppellHumbert.le_dualLattice.md#frag-3ff687e4)</sub>
+<sub>`frag:cecec5ea` · L254–259 · uses [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert.le_dualLattice`](../AppellHumbertData.lean/23-IsAppellHumbert.le_dualLattice.md#frag-3ff687e4), [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

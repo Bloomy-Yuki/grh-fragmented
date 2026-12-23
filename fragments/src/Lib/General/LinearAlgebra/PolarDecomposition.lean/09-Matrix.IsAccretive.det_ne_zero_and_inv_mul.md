@@ -40,6 +40,9 @@ content_hash: ce8ca0686a50
 - [`Matrix.IsAccretive`](../../Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 
 **Used by:**
+- [`fderiv_splittingIntegral_eq_zero`](../../../DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/16-fderiv_splittingIntegral_eq_zero.md#frag-3b687a14) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`flenstedJensen_eq_of_accretive`](../../../DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/17-flenstedJensen_eq_of_accretive.md#frag-0f887125) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`flenstedJensen_eq_integral_of_eq_mul_mul_conjTranspose`](../../../DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/19-flenstedJensen_eq_integral_of_eq_mul_mul_conjTranspose.md#frag-c2e0fae5) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`New.isAccretive_blockDiagPart_inv_mul`](10-New.isAccretive_blockDiagPart_inv_mul.md#frag-881f0fe0)
 <!-- /frag:links -->
 
@@ -57,7 +60,7 @@ has non-zero determinant and `z⁻¹ * k` is accretive. -/
 theorem Matrix.IsAccretive.det_ne_zero_and_inv_mul {z k : Matrix n n ℂ}
     (h_accr : (k⁻¹ * z).IsAccretive) : z.det ≠ 0 ∧ (z⁻¹ * k).IsAccretive := by
 ```
-<sub>`frag:c5b5024e` · L206–209</sub>
+<sub>`frag:c5b5024e` · L206–209 · uses [`Matrix.IsAccretive`](../../Analysis/GaussianIntegral.lean/05-Matrix.IsAccretive.md#frag-7979f929)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

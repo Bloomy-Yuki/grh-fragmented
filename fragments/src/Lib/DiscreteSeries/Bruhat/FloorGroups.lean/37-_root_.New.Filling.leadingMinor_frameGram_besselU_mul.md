@@ -38,6 +38,8 @@ content_hash: b067e2a4a295
 
 **Depends on:**
 - [`Shape.Form.G`, `Shape.Form.besselU`, `leadingMinor`, `Shape.Form.frameGram`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`leadingMinor_frameGram_partialUnitriangularGroup_mul`](36-leadingMinor_frameGram_partialUnitriangularGroup_mul.md#frag-d4eeb3ba)
 - [`_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-6b2d27f5)
 
@@ -70,7 +72,7 @@ lemma _root_.New.Filling.leadingMinor_frameGram_besselU_mul {γ u u' : T.G} (hu 
     (mem_partialUnitriangularGroup_of_mem_besselU hu)
     (mem_partialUnitriangularGroup_of_mem_besselU hu') γ le_rfl
 ```
-<sub>`frag:e0c8a09c` · L782–790 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form.besselU`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5), [`leadingMinor`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`Shape.Form.frameGram`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385), [`leadingMinor_frameGram_partialUnitriangularGroup_mul`](36-leadingMinor_frameGram_partialUnitriangularGroup_mul.md#frag-d4eeb3ba), [`_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-6b2d27f5)</sub>
+<sub>`frag:e0c8a09c` · L782–790 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.besselU`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5), [`leadingMinor`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a03cf6b4), [`Shape.Form.frameGram`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-f8e0a385), [`leadingMinor_frameGram_partialUnitriangularGroup_mul`](36-leadingMinor_frameGram_partialUnitriangularGroup_mul.md#frag-d4eeb3ba), [`_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](19-_root_.New.mem_partialUnitriangularGroup_of_mem_be-and-9-more.md#frag-6b2d27f5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

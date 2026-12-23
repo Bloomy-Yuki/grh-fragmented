@@ -40,6 +40,7 @@ content_hash: 68e13ae876fa
 **Depends on:**
 - [`FinPlace`, `𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`𝒮`, `finVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`schrodingerOp`, `heisenbergCombination`](02-heisenbergCombination-and-1-more.md#frag-2e06c340)
 - [`rho_finVec_mem_finitePart`](../../Construction/VacuumProjections.lean/49-rho_finVec_mem_finitePart.md#frag-f5adb0a6) · `src/Lib/Weil/Construction/VacuumProjections.lean`
@@ -72,7 +73,7 @@ lemma Space.schrodingerOp_mem_finitePart_of_mem (S : Set (FinPlace E)) (Ψ : (n 
   simp [schrodingerOp, heisenbergCombination, sum_smul_mem, rho_finVec_mem_finitePart,
     projOn_mem_finitePart h, Finsupp.sum]
 ```
-<sub>`frag:9d779c74` · L444–451 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`heisenbergCombination`](02-heisenbergCombination-and-1-more.md#frag-0e50733e), [`rho_finVec_mem_finitePart`](../../Construction/VacuumProjections.lean/49-rho_finVec_mem_finitePart.md#frag-f5adb0a6), [`projOn_mem_finitePart`](../../Construction/VacuumProjections.lean/52-projOn_mem_finitePart.md#frag-c0c5fd04)</sub>
+<sub>`frag:9d779c74` · L444–451 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`heisenbergCombination`](02-heisenbergCombination-and-1-more.md#frag-0e50733e), [`rho_finVec_mem_finitePart`](../../Construction/VacuumProjections.lean/49-rho_finVec_mem_finitePart.md#frag-f5adb0a6) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +99,7 @@ lemma Space.schrodingerOp_mem_finitePart (S : Set (FinPlace E)) (Ψ : (n → �
     V.schrodingerOp S Ψ f ∈ V.finitePart :=
   Space.schrodingerOp_mem_finitePart_of_mem S Ψ h
 ```
-<sub>`frag:a12380b8` · L454–459 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`finVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`Space.schrodingerOp_mem_finitePart_of_mem`](#frag-9d779c74)</sub>
+<sub>`frag:a12380b8` · L454–459 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`finVec`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-c299ed6c), [`schrodingerOp`](02-heisenbergCombination-and-1-more.md#frag-2e06c340), [`Space.schrodingerOp_mem_finitePart_of_mem`](#frag-9d779c74)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

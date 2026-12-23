@@ -37,6 +37,7 @@ content_hash: 7c614914f41d
 
 **Depends on:**
 - [`IsImage`, `fibreIntegral`](23-fibreIntegral-and-1-more.md#frag-e4e8452a)
+- [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`TestFunction.conjugate`](02-TestFunction.conjugate.md#frag-c733df44)
 - [`TestFunction.conjugate_apply`](03-TestFunction.conjugate_apply.md#frag-a5f829e5)
 
@@ -59,7 +60,7 @@ lemma IsImage.conjugate [IsTopologicalGroup G] [T2Space G] (hf : IsImage j ν X 
     (h_left : ∀ (g : Γ) (y : G), Ψ'.1 (g, y) = Ψ.1 (a⁻¹ * g, y)) :
     IsImage j ν X Ψ' (conjugate j a f) := by
 ```
-<sub>`frag:f3a88e4f` · L436–441 · uses [`IsImage`](23-fibreIntegral-and-1-more.md#frag-e4e8452a), [`TestFunction.conjugate`](02-TestFunction.conjugate.md#frag-c733df44)</sub>
+<sub>`frag:f3a88e4f` · L436–441 · uses [`IsImage`](23-fibreIntegral-and-1-more.md#frag-e4e8452a), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`TestFunction.conjugate`](02-TestFunction.conjugate.md#frag-c733df44)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +87,7 @@ TODO(agent): one line saying what this block is.
     _ = fibreIntegral j ν Ψ (a⁻¹ * g) y := hf (a⁻¹ * g) y hy
     _ = fibreIntegral j ν Ψ' g y := by simp only [fibreIntegral, h_left, mul_assoc]
 ```
-<sub>`frag:02453d0d` · L443–449 · uses [`TestFunction.conjugate`](02-TestFunction.conjugate.md#frag-c733df44), [`TestFunction.conjugate_apply`](03-TestFunction.conjugate_apply.md#frag-a5f829e5), [`fibreIntegral`](23-fibreIntegral-and-1-more.md#frag-104064e9)</sub>
+<sub>`frag:02453d0d` · L443–449 · uses [`TestFunction.conjugate`](02-TestFunction.conjugate.md#frag-c733df44), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`TestFunction.conjugate_apply`](03-TestFunction.conjugate_apply.md#frag-a5f829e5), [`fibreIntegral`](23-fibreIntegral-and-1-more.md#frag-104064e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

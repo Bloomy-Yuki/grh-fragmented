@@ -37,6 +37,7 @@ content_hash: 0dcf8de1619f
 
 **Depends on:**
 - [`IsLinearSystem`](12-IsLinearSystem.md#frag-2dbe73af)
+- [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`mul`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`landsIn_mul_opens_iff`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-79f62c33)
 - [`isHomogeneousCoords_mul_prod`](17-isHomogeneousCoords_mul_prod.md#frag-be0d89f3)
@@ -57,7 +58,7 @@ TODO(agent): one line saying what this block is.
 lemma IsLinearSystem.mul (hL : L.IsLinearSystem) (hN : N.IsLinearSystem) :
     (L.mul N).IsLinearSystem where
 ```
-<sub>`frag:973de0c5` · L296–298 · uses [`IsLinearSystem`](12-IsLinearSystem.md#frag-2dbe73af), [`mul`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c)</sub>
+<sub>`frag:973de0c5` · L296–298 · uses [`IsLinearSystem`](12-IsLinearSystem.md#frag-2dbe73af), [`LineBundle`](../LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`mul`](../LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

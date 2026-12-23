@@ -37,9 +37,12 @@ content_hash: cb090cb63a8f
 
 **Depends on:**
 - [`IsDecayMajorant`](../../Bessel/Basic.lean/57-IsDecayMajorant.md#frag-ee515c2b) · `src/New/Spanning/Bessel/Basic.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`scaledBesselLengthProd`](11-scaledBesselLengthProd.md#frag-bebabf3e)
 - [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76) · `src/New/Spanning/Bessel/Basic.lean`
 - [`one_le_scaledBesselLengthProd`](12-one_le_scaledBesselLengthProd-and-1-more.md#frag-eaf854be)
 - [`pow_mul_pow_mul_prod_enorm_le`](15-pow_mul_pow_mul_prod_enorm_le.md#frag-e338b452)
 
@@ -79,7 +82,7 @@ lemma pow_mul_prod_enorm_le_bound
       (pow_ne_top ofReal_ne_top)]
   exact (pow_mul_pow_mul_prod_enorm_le hw y).trans (prod_le_prod fun v _ ↦ (hw v).le_bound (y v))
 ```
-<sub>`frag:868641c0` · L376–395 · uses [`IsDecayMajorant`](../../Bessel/Basic.lean/57-IsDecayMajorant.md#frag-ee515c2b), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`scaledBesselLengthProd`](11-scaledBesselLengthProd.md#frag-bebabf3e), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`one_le_scaledBesselLengthProd`](12-one_le_scaledBesselLengthProd-and-1-more.md#frag-eaf854be), [`pow_mul_pow_mul_prod_enorm_le`](15-pow_mul_pow_mul_prod_enorm_le.md#frag-e338b452)</sub>
+<sub>`frag:868641c0` · L376–395 · uses [`IsDecayMajorant`](../../Bessel/Basic.lean/57-IsDecayMajorant.md#frag-ee515c2b), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`scaledBesselLengthProd`](11-scaledBesselLengthProd.md#frag-bebabf3e), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`FullOrCut`](../../Bessel/Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`one_le_scaledBesselLengthProd`](12-one_le_scaledBesselLengthProd-and-1-more.md#frag-eaf854be) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 9c2f555a0993
 
 **Depends on:**
 - [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0)
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`riemannForm_def`](../../ComplexTheta/AppellHumbertData.lean/08-riemannForm_def.md#frag-fc5d4edb) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
@@ -66,7 +67,7 @@ lemma riemannPhase_eq_one (h : IsHermitianAction L B F β) {a : R} (hx : x ∈ B
   have h_adj : B.riemannForm (F a x) y = n := by grind [riemannForm_def, h.adjoint, star_star]
   simp [h_adj, mul_comm _ (n : ℂ)]
 ```
-<sub>`frag:ab0a6946` · L172–180 · uses [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0), [`riemannForm_def`](../../ComplexTheta/AppellHumbertData.lean/08-riemannForm_def.md#frag-fc5d4edb)</sub>
+<sub>`frag:ab0a6946` · L172–180 · uses [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`riemannForm_def`](../../ComplexTheta/AppellHumbertData.lean/08-riemannForm_def.md#frag-fc5d4edb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

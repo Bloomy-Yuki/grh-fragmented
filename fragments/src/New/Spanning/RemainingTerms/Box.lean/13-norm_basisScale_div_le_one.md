@@ -37,6 +37,8 @@ content_hash: 58dc94b9c99a
 
 **Depends on:**
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`basisScale`, `realM`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-8deece9e) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`basisScale_besselFrame`](../../Unfolding/Setup.lean/09-basisScale_besselFrame-and-5-more.md#frag-d3a2e89d) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -69,7 +71,7 @@ lemma norm_basisScale_div_le_one [S.IsAdmissible] (v : InfinitePlace E) {a b : F
   refine div_le_one_of_le₀ ?_ (by positivity)
   gcongr
 ```
-<sub>`frag:7752ffb1` · L272–285 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`basisScale`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-8deece9e), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`basisScale_besselFrame`](../../Unfolding/Setup.lean/09-basisScale_besselFrame-and-5-more.md#frag-d3a2e89d), [`realM`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-d33f8059)</sub>
+<sub>`frag:7752ffb1` · L272–285 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`basisScale`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-8deece9e), [`Shape.besselFrame`](../../../../Lib/General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-2762073b), [`basisScale_besselFrame`](../../Unfolding/Setup.lean/09-basisScale_besselFrame-and-5-more.md#frag-d3a2e89d), [`realM`](../../Unfolding/Setup.lean/04-reduction-and-4-more.md#frag-d33f8059)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

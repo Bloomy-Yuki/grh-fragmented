@@ -38,6 +38,7 @@ content_hash: 4ad4f90d14a0
 **Depends on:**
 - [`IsSaturating`](23-IsSaturating.md#frag-782e735a)
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsSaturating.exists_isSaturating`](31-IsSaturating.exists_isSaturating.md#frag-d87f4cdf)
 
 **Used by:**
@@ -65,7 +66,7 @@ content_hash: 4ad4f90d14a0
 def saturatingElem : Subtype (IsSaturating (Ô E).matrix g) :=
   (nonempty_subtype.mpr (IsSaturating.exists_isSaturating g)).some
 ```
-<sub>`frag:6c2104cf` · L705–708 · uses [`IsSaturating`](23-IsSaturating.md#frag-782e735a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`IsSaturating.exists_isSaturating`](31-IsSaturating.exists_isSaturating.md#frag-d87f4cdf)</sub>
+<sub>`frag:6c2104cf` · L705–708 · uses [`IsSaturating`](23-IsSaturating.md#frag-782e735a), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsSaturating.exists_isSaturating`](31-IsSaturating.exists_isSaturating.md#frag-d87f4cdf)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

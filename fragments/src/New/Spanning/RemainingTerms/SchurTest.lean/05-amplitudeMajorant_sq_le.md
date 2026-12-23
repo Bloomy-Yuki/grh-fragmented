@@ -37,6 +37,8 @@ content_hash: 3b62071a0bec
 
 **Depends on:**
 - [`Classes`, `G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`amplitudeMajorant`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-c32711a0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`schurIntegral`, `boxCutoff`, `schurWeight`, `besselCutNormSq`](02-boxCutoff-and-3-more.md#frag-5929980e)
@@ -77,7 +79,7 @@ lemma amplitudeMajorant_sq_le {c c' : S.Classes} {γ : S.G E} [S.IsAdmissible] (
     S.amplitudeMajorant .cut c c' γ ^ 2 ≤
       S.schurIntegral c c' γ shift * S.schurIntegral c' c γ⁻¹ shift := by
 ```
-<sub>`frag:ced08344` · L112–120 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`amplitudeMajorant`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-c32711a0), [`schurIntegral`](02-boxCutoff-and-3-more.md#frag-5929980e)</sub>
+<sub>`frag:ced08344` · L112–120 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`amplitudeMajorant`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-c32711a0), [`schurIntegral`](02-boxCutoff-and-3-more.md#frag-5929980e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -135,7 +137,7 @@ TODO(agent): one line saying what this block is.
     mul_inv_cancel_left, Finset.prod_pow, Pi.mul_apply, Pi.inv_apply, h_box_y, h_box_γy]
   ring
 ```
-<sub>`frag:ef3c81c0` · L122–159 · uses [`schurIntegral`](02-boxCutoff-and-3-more.md#frag-5929980e), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`sq_lintegral_le`](../../../../Lib/General/Measure/IdempotentKernel.lean/05-sq_lintegral_le.md#frag-dea49066), [`classCutoff`](../../Unfolding/Setup.lean/26-classCutoff.md#frag-ba711383), [`besselKernel`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-3b23b64f), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`InCut`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-60ce504a) +10 more</sub>
+<sub>`frag:ef3c81c0` · L122–159 · uses [`schurIntegral`](02-boxCutoff-and-3-more.md#frag-5929980e), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`sq_lintegral_le`](../../../../Lib/General/Measure/IdempotentKernel.lean/05-sq_lintegral_le.md#frag-dea49066), [`classCutoff`](../../Unfolding/Setup.lean/26-classCutoff.md#frag-ba711383), [`besselKernel`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-3b23b64f), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

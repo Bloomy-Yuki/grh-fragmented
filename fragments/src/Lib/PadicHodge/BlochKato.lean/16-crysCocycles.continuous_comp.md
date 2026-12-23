@@ -36,6 +36,8 @@ content_hash: 0b478e4e93f5
 **Source:** [`src/Lib/PadicHodge/BlochKato.lean` L436–449](../../../../../src/Lib/PadicHodge/BlochKato.lean#L436-L449) · **File overview:** [BlochKato.lean](README.md)
 
 **Depends on:**
+- [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`IsPotentiallyCrystalline`](../Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`crysCocycles`](../Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`isLocallyConstant_of_eventually_mul`](../../Adelic/Hecke/Basic.lean/09-isLocallyConstant_of_eventually_mul.md#frag-06a73a11) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`nearOne_eq_nhds_one`](../Crystalline/Basic.lean/18-nearOne_eq_nhds_one.md#frag-d17605c3) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
@@ -45,6 +47,7 @@ content_hash: 0b478e4e93f5
 **Used by:**
 - [`Period.IsPotentiallyCrystalline.cup_mem_B2_of_jump_pos`](../../ClassField/LocalDuality/CrystallineDuality.lean/29-Period.IsPotentiallyCrystalline.cup_mem_B2_of_jump_pos.md#frag-d44e328e) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
 - [`IsPotentiallyCrystalline.comp_mem_Z1`](17-IsPotentiallyCrystalline.comp_mem_Z1.md#frag-5551865d)
+- [`New.Selmer.relLength_le_of_comesFromClass`](../../../New/Congruences/LocalLoss/TateDualBound.lean/05-New.Selmer.relLength_le_of_comesFromClass.md#frag-d272cbbc) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-390fa783"></a>
@@ -71,7 +74,7 @@ lemma crysCocycles.continuous_comp [TopologicalSpace μ] (q : T →+ μ) (hq : �
   filter_upwards [eventually_eq_pow_smul h hx m] with u ⟨y, hy⟩ g
   simp [apply_mul hx, hy, hq]
 ```
-<sub>`frag:390fa783` · L436–449 · uses [`crysCocycles`](../Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`isLocallyConstant_of_eventually_mul`](../../Adelic/Hecke/Basic.lean/09-isLocallyConstant_of_eventually_mul.md#frag-06a73a11), [`nearOne_eq_nhds_one`](../Crystalline/Basic.lean/18-nearOne_eq_nhds_one.md#frag-d17605c3), [`crysCocycles.eventually_eq_pow_smul`](10-crysCocycles.eventually_eq_pow_smul.md#frag-6fbd4a15), [`apply_mul`](04-apply_mul.md#frag-c6c4e400)</sub>
+<sub>`frag:390fa783` · L436–449 · uses [`OverGp`](../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`IsPotentiallyCrystalline`](../Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0), [`crysCocycles`](../Crystalline/Basic.lean/05-crysCocycles.md#frag-c17ca8e2), [`isLocallyConstant_of_eventually_mul`](../../Adelic/Hecke/Basic.lean/09-isLocallyConstant_of_eventually_mul.md#frag-06a73a11), [`nearOne_eq_nhds_one`](../Crystalline/Basic.lean/18-nearOne_eq_nhds_one.md#frag-d17605c3), [`crysCocycles.eventually_eq_pow_smul`](10-crysCocycles.eventually_eq_pow_smul.md#frag-6fbd4a15), [`apply_mul`](04-apply_mul.md#frag-c6c4e400)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

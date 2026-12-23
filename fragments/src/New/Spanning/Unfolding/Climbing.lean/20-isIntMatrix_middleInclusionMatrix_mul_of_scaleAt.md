@@ -37,10 +37,12 @@ content_hash: 60c17915883b
 **Source:** [`src/New/Spanning/Unfolding/Climbing.lean` L374–384](../../../../../../src/New/Spanning/Unfolding/Climbing.lean#L374-L384) · **File overview:** [Climbing.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Filling.scaleAt`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-21ce42c5) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`middleInclusionMatrix`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-b45f6a03) · `src/New/Spanning/Bessel/Basic.lean`
 - [`isIntMatrix_scaleAt_mul_iff`](18-isIntMatrix_scaleAt_mul_iff.md#frag-c1bb5204)
 - [`isIntMatrix_middleInclusionMatrix_mul_iff`](19-isIntMatrix_middleInclusionMatrix_mul_iff.md#frag-ce890a8e)
@@ -71,7 +73,7 @@ lemma isIntMatrix_middleInclusionMatrix_mul_of_scaleAt {m : Type*} {l : Matrix �
   · simpa using mul_mem S.piN_mem (h_div j)
   · exact h_other i hi j
 ```
-<sub>`frag:0cf8410d` · L374–384 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`Filling.scaleAt`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-21ce42c5), [`middleInclusionMatrix`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-b45f6a03), [`isIntMatrix_scaleAt_mul_iff`](18-isIntMatrix_scaleAt_mul_iff.md#frag-c1bb5204), [`isIntMatrix_middleInclusionMatrix_mul_iff`](19-isIntMatrix_middleInclusionMatrix_mul_iff.md#frag-ce890a8e), [`Filling.mem_span_unit_iff`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/23-IsIntMatrix.add-and-7-more.md#frag-a0c64bed)</sub>
+<sub>`frag:0cf8410d` · L374–384 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsIntMatrix`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/22-intVectors-and-2-more.md#frag-c8700334), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`Filling.scaleAt`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-21ce42c5), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`middleInclusionMatrix`](../../Bessel/Basic.lean/36-latticeMiddleGram-and-1-more.md#frag-b45f6a03), [`isIntMatrix_scaleAt_mul_iff`](18-isIntMatrix_scaleAt_mul_iff.md#frag-c1bb5204) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

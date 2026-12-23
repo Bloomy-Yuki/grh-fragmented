@@ -38,7 +38,7 @@ content_hash: f144bb937b9e
 
 **Depends on:**
 - [`PadicIso`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a) · `src/Lib/General/Algebra/AdicCompletion.lean`
-- [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`CMType`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`EmbeddedNumberField`](../../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`_root_.New.GalRep`, `PolyKillsAt`](../../Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`ClosurePlace`, `decompGroup`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
@@ -50,9 +50,11 @@ content_hash: f144bb937b9e
 - [`exists_q_eq_pow`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/23-exists_q_eq_pow.md#frag-b00865d5) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`valuation_natCast_lt_one_iff`](../../../ClassField/Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-1f937cd3) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`IsWeilPair`](../../../PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`isFrob_iff`](../../Main/LocalConditions.lean/06-isFrob_iff.md#frag-2f5e6bfd) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
 - [`commute_coeffEnd_linearFrob`](../../../PadicHodge/Crystalline/Regularity.lean/19-commute_coeffEnd_linearFrob.md#frag-d1f01edd) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`linearFrob_pow`](../../../PadicHodge/Crystalline/Regularity.lean/17-linearFrob_pow.md#frag-90c4df31) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
 - [`linearFrob_mul`](../../../PadicHodge/Crystalline/Regularity.lean/16-linearFrob_mul.md#frag-fb337b60) · `src/Lib/PadicHodge/Crystalline/Regularity.lean`
+- [`pow`](../../../ClassField/Places/TameInertia.lean/20-mul-and-1-more.md#frag-c58838d1) · `src/Lib/ClassField/Places/TameInertia.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -79,7 +81,7 @@ lemma GaloisRep.PolyKillsAt.of_mul_frob_pow [EmbeddedNumberField E] {r : GalRep 
       PolyKillsAt r A (s * φ⁻¹ ^ m).val (∏ i : Fin N, (X - C (α i * a i ^ m)))) :
     PolyKillsAt r A s.val (∏ i : Fin N, (X - C (α i))) := by
 ```
-<sub>`frag:156e2542` · L113–124 · uses [`PadicIso`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`EmbeddedNumberField`](../../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922), [`_root_.New.GalRep`](../../Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsPlaceOver`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) +3 more</sub>
+<sub>`frag:156e2542` · L113–124 · uses [`PadicIso`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`EmbeddedNumberField`](../../../ClassField/Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922), [`_root_.New.GalRep`](../../Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`decompGroup`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsPlaceOver`](../../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +122,7 @@ TODO(agent): one line saying what this block is.
   rw [← linearFrob_pow hpcr hφW, ← linearFrob_mul hpcr hs (hφW.pow m)]
   exact ((hpow m hm).2 (hs.mul (hφW.pow m))).2
 ```
-<sub>`frag:475e9fe7` · L126–146 · uses [`New.GaloisRep.eval₂_prod_eq_zero_of_mul_pow`](../../../General/Algebra/LevelModulus.lean/16-New.GaloisRep.eval2_prod_eq_zero_of_mul_pow.md#frag-f724dc3e), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`valuation_comap_intQpBar_lt_one`](../../../ClassField/Places/DecompositionCompletion.lean/02-valuation_comap_intQpBar_lt_one-and-1-more.md#frag-d4311a19), [`exists_q_eq_pow`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/23-exists_q_eq_pow.md#frag-b00865d5), [`valuation_natCast_lt_one_iff`](../../../ClassField/Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-1f937cd3), [`IsWeilPair`](../../../PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`commute_coeffEnd_linearFrob`](../../../PadicHodge/Crystalline/Regularity.lean/19-commute_coeffEnd_linearFrob.md#frag-d1f01edd), [`linearFrob_pow`](../../../PadicHodge/Crystalline/Regularity.lean/17-linearFrob_pow.md#frag-90c4df31) +1 more</sub>
+<sub>`frag:475e9fe7` · L126–146 · uses [`New.GaloisRep.eval₂_prod_eq_zero_of_mul_pow`](../../../General/Algebra/LevelModulus.lean/16-New.GaloisRep.eval2_prod_eq_zero_of_mul_pow.md#frag-f724dc3e), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`valuation_comap_intQpBar_lt_one`](../../../ClassField/Places/DecompositionCompletion.lean/02-valuation_comap_intQpBar_lt_one-and-1-more.md#frag-d4311a19), [`exists_q_eq_pow`](../../../General/NumberTheory/ImaginaryQuadraticField.lean/23-exists_q_eq_pow.md#frag-b00865d5), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`valuation_natCast_lt_one_iff`](../../../ClassField/Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-1f937cd3), [`IsWeilPair`](../../../PadicHodge/Crystalline/Basic.lean/06-IsWeilPair.md#frag-2704684d), [`isFrob_iff`](../../Main/LocalConditions.lean/06-isFrob_iff.md#frag-2f5e6bfd) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

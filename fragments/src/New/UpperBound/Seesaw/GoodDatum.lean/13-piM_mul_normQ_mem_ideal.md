@@ -100,7 +100,7 @@ TODO(agent): one line saying what this block is.
   rw [h_ideal, pow_one, ← Rows.span_piM D]
   exact mul_mem_mul (mem_span_singleton_self _) h_twist
 ```
-<sub>`frag:0b8ceafc` · L343–350 · uses [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`twistModulus`](../../Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7), [`chosenPlace`](../../Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-d3217e5a), [`New.Rows.span_piM`](../../../OneLift/ComparisonOperator/ExchangeData.lean/02-New.Rows.span_piM.md#frag-af848270)</sub>
+<sub>`frag:0b8ceafc` · L343–350 · uses [`TameChar.normQ`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-699ca137), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`twistModulus`](../../Objects/Rows.lean/06-twistModulus.md#frag-ec760543), [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7), [`chosenPlace`](../../Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-d3217e5a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

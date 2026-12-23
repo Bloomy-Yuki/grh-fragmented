@@ -37,12 +37,14 @@ content_hash: 2b4da77e8144
 
 **Depends on:**
 - [`IsBlockRule`](03-IsBlockRule.md#frag-128da08a)
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`shiftedEntry`, `doubledBlock`](02-doubledBlock-and-2-more.md#frag-048fbf34)
 - [`exists_matched_of_entries_eq`](07-exists_matched_of_entries_eq.md#frag-69de1dcb)
 - [`shiftedEntry_injective`, `even_shiftedEntry_add_sub_one`](09-shiftedEntry_injective-and-1-more.md#frag-4135e85c)
 - [`isMatch_std_iff`](12-isMatch_std_iff.md#frag-c99d8ee6)
 - [`entries_eq_of_exists_matched`](08-entries_eq_of_exists_matched.md#frag-44e48788)
+- [`IsMatch.exists_row_of_le`](15-IsMatch.exists_row_of_le.md#frag-0cc34832)
 
 **Used by:**
 - [`isBlockRule_iff_isMatch`](17-isBlockRule_iff_isMatch.md#frag-eeb7ed81)
@@ -62,7 +64,7 @@ match for the oscillator pair with rows for T and columns for S. -/
 lemma isBlockRule_iff_isMatch_of_le (hle : card n ≤ card n') :
     IsBlockRule γ γ' l l' ↔ IsMatch (.std t s γ (-γ')) l' (-l) := by
 ```
-<sub>`frag:e1a5250e` · L301–304 · uses [`IsBlockRule`](03-IsBlockRule.md#frag-128da08a), [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459)</sub>
+<sub>`frag:e1a5250e` · L301–304 · uses [`IsBlockRule`](03-IsBlockRule.md#frag-128da08a), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -105,7 +107,7 @@ TODO(agent): one line saying what this block is.
     have hzero : d = 0 := by omega
     simpa [hzero, Nat.sub_eq_zero_of_le hle, doubledBlock] using hentries.symm
 ```
-<sub>`frag:adba67ad` · L306–328 · uses [`shiftedEntry`](02-doubledBlock-and-2-more.md#frag-048fbf34), [`doubledBlock`](02-doubledBlock-and-2-more.md#frag-082caf5b), [`exists_matched_of_entries_eq`](07-exists_matched_of_entries_eq.md#frag-69de1dcb), [`shiftedEntry_injective`](09-shiftedEntry_injective-and-1-more.md#frag-4135e85c), [`even_shiftedEntry_add_sub_one`](09-shiftedEntry_injective-and-1-more.md#frag-2be8ef46), [`isMatch_std_iff`](12-isMatch_std_iff.md#frag-c99d8ee6), [`entries_eq_of_exists_matched`](08-entries_eq_of_exists_matched.md#frag-44e48788)</sub>
+<sub>`frag:adba67ad` · L306–328 · uses [`shiftedEntry`](02-doubledBlock-and-2-more.md#frag-048fbf34), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`doubledBlock`](02-doubledBlock-and-2-more.md#frag-082caf5b), [`exists_matched_of_entries_eq`](07-exists_matched_of_entries_eq.md#frag-69de1dcb), [`shiftedEntry_injective`](09-shiftedEntry_injective-and-1-more.md#frag-4135e85c), [`even_shiftedEntry_add_sub_one`](09-shiftedEntry_injective-and-1-more.md#frag-2be8ef46), [`isMatch_std_iff`](12-isMatch_std_iff.md#frag-c99d8ee6), [`entries_eq_of_exists_matched`](08-entries_eq_of_exists_matched.md#frag-44e48788) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

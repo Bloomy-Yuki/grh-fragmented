@@ -38,6 +38,7 @@ content_hash: 1a4e9cfdf572
 **Depends on:**
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`localAut`](22-localAut.md#frag-9d0e056a)
+- [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`invAutInFrame`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-dc550b89) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`toFinGL`](../../Uniformisation/AdelicFrames.lean/09-torsionClass-and-6-more.md#frag-dd876cc9) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
@@ -62,7 +63,7 @@ lemma charpoly_localAut (y : GL n E) (x : GL n (𝔸f E)) :
     (localAut w₀ y x).val.charpoly =
       y.val.charpoly.map ((evalAt w₀.1).comp (algebraMap E (𝔸f E))) := by
 ```
-<sub>`frag:f19bc922` · L426–430 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`localAut`](22-localAut.md#frag-9d0e056a), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91)</sub>
+<sub>`frag:f19bc922` · L426–430 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`localAut`](22-localAut.md#frag-9d0e056a), [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`evalAt`](../../../Adelic/Adeles/Basic.lean/08-evalAt.md#frag-f93e6d91)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

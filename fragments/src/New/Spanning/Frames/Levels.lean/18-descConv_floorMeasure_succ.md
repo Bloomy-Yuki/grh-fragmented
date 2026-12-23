@@ -38,6 +38,8 @@ content_hash: 3104d92ec34d
 
 **Depends on:**
 - [`PlaceData`](02-PlaceData.md#frag-bd9f0c39)
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357)
 - [`Place.weylLaw`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/26-Place.weylLaw.md#frag-d806b5d4) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
@@ -69,7 +71,7 @@ lemma descConv_floorMeasure_succ {F : PlaceData ι T m} (h : l < 𝔰.ϱ) :
     descConv F.floorMeasure l (i + 1) =
       (weylLaw l ∗ₘ descConv F.floorMeasure (l + 1) i) ∗ₘ heisenbergMeasure l := by
 ```
-<sub>`frag:e0b8691d` · L562–568 · uses [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999), [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357), [`Place.weylLaw`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/26-Place.weylLaw.md#frag-d806b5d4), [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0)</sub>
+<sub>`frag:e0b8691d` · L562–568 · uses [`PlaceData`](02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999), [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357), [`Place.weylLaw`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/26-Place.weylLaw.md#frag-d806b5d4), [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -98,7 +100,7 @@ TODO(agent): one line saying what this block is.
     simp (disch := fun_prop) [dirac_mconv, mconv_dirac, Measure.map_map, comp_def, h_commute]
   rw [descConv, floorMeasure, ite_eq_left h, ← mconv_assoc, h_comm]
 ```
-<sub>`frag:8ee9c4b0` · L570–578 · uses [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999), [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357), [`Place.weylLaw`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/26-Place.weylLaw.md#frag-d806b5d4), [`mconv_comm_of_ae`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/51-mconv_comm_of_ae.md#frag-78137b30), [`ae_descConv_mem`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/58-ae_descConv_mem.md#frag-a7b340f5), [`ae_floorMeasure_mem`](15-ae_floorMeasure_mem.md#frag-ceee2fc9), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`commute_weylOn`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/31-commute_weylOn.md#frag-d7f898e7)</sub>
+<sub>`frag:8ee9c4b0` · L570–578 · uses [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999), [`floorMeasure`](04-floorMeasure-and-9-more.md#frag-80754357), [`Place.weylLaw`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/26-Place.weylLaw.md#frag-d806b5d4), [`mconv_comm_of_ae`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/51-mconv_comm_of_ae.md#frag-78137b30), [`ae_descConv_mem`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/58-ae_descConv_mem.md#frag-a7b340f5), [`ae_floorMeasure_mem`](15-ae_floorMeasure_mem.md#frag-ceee2fc9), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

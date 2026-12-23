@@ -37,6 +37,8 @@ content_hash: aab92b52e6f9
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`principalForms`](../Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a) · `src/New/UpperBound/Objects/Rows.lean`
 - [`spaceY`](../Rows.lean/14-spaceY.md#frag-48fc5aa2) · `src/New/UpperBound/Objects/Rows.lean`
 - [`LevelForm`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
@@ -88,7 +90,7 @@ def lowerChainAtLevel (ϑ : D.TameChar) :
         (D.lastEntry D.m) :=
   (lowerChain ϑ).codRestrict _ (lowerChain_mem_levelSpace ϑ)
 ```
-<sub>`frag:c0de42dc` · L434–440 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`principalForms`](../Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../Rows.lean/14-spaceY.md#frag-48fc5aa2), [`LevelForm`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`levelPlaces`](../Rows.lean/05-levelPlaces.md#frag-13404849), [`lastResidueLevel`](11-lastResidueLevel.md#frag-3da28ce9), [`lastLevelChar`](20-lastLevelChar.md#frag-80caf2d0), [`columnsY`](../Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d) +3 more</sub>
+<sub>`frag:c0de42dc` · L434–440 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`principalForms`](../Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-a45fb56a), [`spaceY`](../Rows.lean/14-spaceY.md#frag-48fc5aa2), [`LevelForm`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`levelPlaces`](../Rows.lean/05-levelPlaces.md#frag-13404849), [`lastResidueLevel`](11-lastResidueLevel.md#frag-3da28ce9) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +115,7 @@ def firstBlockLift (ϑ : D.TameChar) (s : D.chosenGL) :
     stdLevel D.E (BlockIndex D.RowIndex (Fin D.t) D.m) :=
   liftResidue (firstBlockHom (D.levelPlaces ϑ) (BlockIndex.firstBlock (T := Fin D.t) D.m) s)
 ```
-<sub>`frag:6275c3ef` · L443–447 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`chosenGL`](../LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`BlockIndex`](../LabelsAndIndexTypes.lean/12-BlockIndex-and-1-more.md#frag-04eb69f1), [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`liftResidue`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/39-liftResidue.md#frag-5c7cc126) +3 more</sub>
+<sub>`frag:6275c3ef` · L443–447 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`chosenGL`](../LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`BlockIndex`](../LabelsAndIndexTypes.lean/12-BlockIndex-and-1-more.md#frag-04eb69f1), [`RowIndex`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

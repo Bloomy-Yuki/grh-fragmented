@@ -38,6 +38,7 @@ content_hash: 7dbfe6a92f24
 
 **Depends on:**
 - [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0)
+- [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`multiplier`](07-multiplier-and-3-more.md#frag-dcac8d20)
 - [`ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`isAppellHumbert`](08-map_divLattice_mem-and-3-more.md#frag-4430c89f)
@@ -62,7 +63,7 @@ lemma multiplier_eq_exp (h : IsHermitianAction L B F β) :
     h.multiplier x = exp (B x (F (star β) x) - B x x / 2) := by
   grind [canonicalMultiplier, h.isAppellHumbert.sub_eq_riemannForm, h.star_eq_one_sub, h.adjoint]
 ```
-<sub>`frag:f7a3ad19` · L206–210 · uses [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0), [`multiplier`](07-multiplier-and-3-more.md#frag-dcac8d20), [`ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b), [`isAppellHumbert`](08-map_divLattice_mem-and-3-more.md#frag-4430c89f)</sub>
+<sub>`frag:f7a3ad19` · L206–210 · uses [`IsHermitianAction`](02-IsHermitianAction.md#frag-7e0849a0), [`ThetaTori.LatticeForm`](../../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`multiplier`](07-multiplier-and-3-more.md#frag-dcac8d20), [`ThetaTori.canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-38fb572b), [`isAppellHumbert`](08-map_divLattice_mem-and-3-more.md#frag-4430c89f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

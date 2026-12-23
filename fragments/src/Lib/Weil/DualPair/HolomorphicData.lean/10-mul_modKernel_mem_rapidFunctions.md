@@ -41,8 +41,11 @@ content_hash: 1058ee1d7f4a
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`AutChar.HasWeight`](../../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`places`, `ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`modKernel`](../Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`IsAutomorphic`](../../../Adelic/AutomorphicForms/Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`pairThetaKer`](../WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e) · `src/Lib/Weil/DualPair/WeilAction.lean`
@@ -50,6 +53,7 @@ content_hash: 1058ee1d7f4a
 - [`IsLevel`](../../../Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Modulus.reductionGL`](../KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64) · `src/Lib/Weil/DualPair/KernelLaws.lean`
 - [`modKernel_mul_of_reductionGL_eq_one`](09-modKernel_mul_of_reductionGL_eq_one.md#frag-8c32eeb2)
+- [`theta_rat_mul`](../ThetaLiftConvergence.lean/12-theta_rat_mul.md#frag-52bf4755) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 
 **Used by:**
 - [`mul_modKernel_mem_rapidOfLevel`](11-mul_modKernel_mem_rapidOfLevel.md#frag-5fc926cc)
@@ -76,7 +80,7 @@ lemma mul_modKernel_mem_rapidFunctions {F : G E s → ℂ} {e : InfinitePlace E 
     (h : G E s') :
     (F * fun g : G E s ↦ modKernel S T a b 𝔪 Ψ Q g h) ∈ S.rapidFunctions := by
 ```
-<sub>`frag:73b9a4c7` · L317–325 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`AutChar.HasWeight`](../../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`places`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59), [`ResidueRing`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-f4a26c32), [`modKernel`](../Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704)</sub>
+<sub>`frag:73b9a4c7` · L317–325 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`AutChar.HasWeight`](../../../ClassField/HeckeCharacter/Basic.lean/08-AutChar.HasWeight.md#frag-fff010f2), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`places`](../Defs.lean/12-ResidueRing-and-5-more.md#frag-06262d03), [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa), [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -107,7 +111,7 @@ TODO(agent): one line saying what this block is.
   rw [mul_comm]
   exact hF_rapid.mul ((pairThetaKer S T a b).isModerate _ h)
 ```
-<sub>`frag:fee57dcb` · L327–337 · uses [`IsAutomorphic`](../../../Adelic/AutomorphicForms/Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`modKernel`](../Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704), [`pairThetaKer`](../WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`Modulus.levelOfSubgroup`](../../../ClassField/HeckeCharacter/TameModulus.lean/14-Modulus.levelOfSubgroup.md#frag-692a6cb3), [`IsLevel`](../../../Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa), [`Modulus.reductionGL`](../KernelLaws.lean/02-Modulus.reductionGL.md#frag-36880f64), [`modKernel_mul_of_reductionGL_eq_one`](09-modKernel_mul_of_reductionGL_eq_one.md#frag-8c32eeb2)</sub>
+<sub>`frag:fee57dcb` · L327–337 · uses [`IsAutomorphic`](../../../Adelic/AutomorphicForms/Basic.lean/04-IsAutomorphic.md#frag-3f6b5d41), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`modKernel`](../Defs.lean/14-modDatum-and-1-more.md#frag-2ee74704), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`Modulus`](../Defs.lean/11-Modulus.md#frag-3acaf0aa), [`pairThetaKer`](../WeilAction.lean/31-pairThetaKer.md#frag-c1fadb0e), [`Modulus.levelOfSubgroup`](../../../ClassField/HeckeCharacter/TameModulus.lean/14-Modulus.levelOfSubgroup.md#frag-692a6cb3) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,15 +38,18 @@ content_hash: e6c600a2bbe2
 **Depends on:**
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`dsCoeff`, `flenstedJensen`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`isAnalyticFamily_flenstedJensen`](05-isAnalyticFamily_flenstedJensen.md#frag-dd84a6d3)
 - [`blockDiagPart`, `haarK`, `paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-5028ba54) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`New.isAccretive_blockDiagPart_inv_mul`](../../../General/LinearAlgebra/PolarDecomposition.lean/10-New.isAccretive_blockDiagPart_inv_mul.md#frag-77bee4a2) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
 - [`twoRho_lt_twoRho`](02-twoRho_lt_twoRho.md#frag-0acc357a)
+- [`DiscreteSeries.IsAnalyticFamily.analyticAt_integral`](../../../General/Analysis/HolomorphicIntegrals.lean/07-DiscreteSeries.IsAnalyticFamily.analyticAt_integral.md#frag-d6d38215) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
 **Used by:**
 - [`New.HCParam.dsCoeffSmooth`](31-New.HCParam.dsCoeffSmooth.md#frag-0a88a1b2)
 - [`New.analyticAt_integral_conj_weightMinors_mul_dsCoeff`](../PsiKTypes.lean/13-New.analyticAt_integral_conj_weightMinors_mul_dsCoeff.md#frag-8dcf2b5d) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`New.integral_conj_weightMinors_mul_dsCoeff_eq_mul_ite`](../PsiKTypes.lean/18-New.integral_conj_weightMinors_mul_dsCoeff_eq_mul_ite.md#frag-8eec58e7) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`isKHighest_dsGenerator`](../SquareIntegrability.lean/14-isKHighest_dsGenerator.md#frag-335ae394) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`dsCoeff_eq_holMinors_lowestKType`](../../Holomorphic/ModelFunction.lean/24-dsCoeff_eq_holMinors_lowestKType.md#frag-f1267663) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
 <!-- /frag:links -->
 
@@ -64,7 +67,7 @@ integral with the block diagonal part of the matrix as factor, is complex analyt
 g of U(diag ε). -/
 theorem HCParam.analyticAt_dsCoeff (g : USign ε) : AnalyticAt ℂ l.dsCoeff g := by
 ```
-<sub>`frag:5ff409ca` · L160–163 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e)</sub>
+<sub>`frag:5ff409ca` · L160–163 · uses [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -91,7 +94,7 @@ TODO(agent): one line saying what this block is.
 -- `grind` may use that `2ρ` is ordered as `l` wherever two entries of `λ + ρ` occur.
 grind_pattern twoRho_lt_twoRho => paramAddRho l a, paramAddRho l b
 ```
-<sub>`frag:30543559` · L165–171 · uses [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`flenstedJensen`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-f313e81e), [`isAnalyticFamily_flenstedJensen`](05-isAnalyticFamily_flenstedJensen.md#frag-dd84a6d3), [`blockDiagPart`](../Defs.lean/04-weightMinors-and-9-more.md#frag-5028ba54), [`New.isAccretive_blockDiagPart_inv_mul`](../../../General/LinearAlgebra/PolarDecomposition.lean/10-New.isAccretive_blockDiagPart_inv_mul.md#frag-77bee4a2), [`haarK`](../Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`twoRho_lt_twoRho`](02-twoRho_lt_twoRho.md#frag-0acc357a), [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685)</sub>
+<sub>`frag:30543559` · L165–171 · uses [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`flenstedJensen`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-f313e81e), [`isAnalyticFamily_flenstedJensen`](05-isAnalyticFamily_flenstedJensen.md#frag-dd84a6d3), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`blockDiagPart`](../Defs.lean/04-weightMinors-and-9-more.md#frag-5028ba54), [`New.isAccretive_blockDiagPart_inv_mul`](../../../General/LinearAlgebra/PolarDecomposition.lean/10-New.isAccretive_blockDiagPart_inv_mul.md#frag-77bee4a2), [`haarK`](../Defs.lean/04-weightMinors-and-9-more.md#frag-75feb736), [`twoRho_lt_twoRho`](02-twoRho_lt_twoRho.md#frag-0acc357a) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

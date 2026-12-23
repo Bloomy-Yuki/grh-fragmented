@@ -37,6 +37,8 @@ content_hash: bf8423657494
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ChainTensor`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-5801fb3a) · `src/New/UpperBound/Objects/Columns.lean`
 - [`cutSum`](../Cut.lean/13-cutSumAt-and-1-more.md#frag-9eda6e43) · `src/New/UpperBound/Seesaw/Cut.lean`
 - [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
@@ -63,7 +65,7 @@ the lower chain of the evaluated translates `evaluatedTensor` of its data. -/
 def seesawDatum (ϑ : D.TameChar) : D.ChainTensor :=
   cutSum ϑ (2 * D.ϱ + 2) le_rfl (evaluatedTensor ϑ)
 ```
-<sub>`frag:b11c02f5` · L528–531 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`ChainTensor`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-5801fb3a), [`cutSum`](../Cut.lean/13-cutSumAt-and-1-more.md#frag-9eda6e43), [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`evaluatedTensor`](17-evaluatedTensor.md#frag-807f90e7)</sub>
+<sub>`frag:b11c02f5` · L528–531 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ChainTensor`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-5801fb3a), [`cutSum`](../Cut.lean/13-cutSumAt-and-1-more.md#frag-9eda6e43), [`ϱ`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`evaluatedTensor`](17-evaluatedTensor.md#frag-807f90e7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

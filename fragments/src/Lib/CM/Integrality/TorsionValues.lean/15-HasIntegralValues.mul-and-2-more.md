@@ -40,11 +40,14 @@ content_hash: 5f8b7a1d5fb1
 
 **Depends on:**
 - [`HasIntegralValues`](14-HasIntegralValues.md#frag-1414eebd)
-- [`torsionValue_mul`, `torsionValue_pow`, `torsionValue_comp_isogeny`](10-torsionValue_mul-and-3-more.md#frag-c523d984)
 - [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
+- [`torsionValue_mul`, `torsionValue_pow`, `torsionValue_comp_isogeny`](10-torsionValue_mul-and-3-more.md#frag-c523d984)
+- [`IsTorsion.mul_of_isogeny`](08-IsTorsion.mul_of_isogeny.md#frag-338ab4c9)
 
 **Used by:**
+- [`exists_rescale_sigma_sq_eq`](../../FormalGroup/InseparableDegree.lean/17-exists_rescale_sigma_sq_eq.md#frag-d7893eb6) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
 - [`exists_rescale_eq_theta_pow_mul`](../IsogenyIntegrality.lean/02-exists_rescale_eq_theta_pow_mul.md#frag-0f0460a8) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
+- [`exists_rescale_twistedTranslate_eq_theta_pow_mul`](../IsogenyIntegrality.lean/07-exists_rescale_twistedTranslate_eq_theta_pow_mul.md#frag-6e3b4810) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
 <!-- /frag:links -->
 
 <a id="frag-5132ee97"></a>
@@ -67,7 +70,7 @@ lemma HasIntegralValues.mul {m n : ℕ} {F G : ℂ → ℂ} (hF : C.HasIntegralV
   rw [torsionValue_mul, map_mul, norm_mul]
   exact (mul_le_of_le_one_left (norm_nonneg _) (hF u hu)).trans (hG u hu)
 ```
-<sub>`frag:5132ee97` · L234–243 · uses [`HasIntegralValues`](14-HasIntegralValues.md#frag-1414eebd), [`torsionValue_mul`](10-torsionValue_mul-and-3-more.md#frag-c523d984)</sub>
+<sub>`frag:5132ee97` · L234–243 · uses [`HasIntegralValues`](14-HasIntegralValues.md#frag-1414eebd), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`torsionValue_mul`](10-torsionValue_mul-and-3-more.md#frag-c523d984)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +96,7 @@ lemma HasIntegralValues.pow {n : ℕ} {G : ℂ → ℂ} (hG : C.HasIntegralValue
   rw [torsionValue_pow, map_pow, norm_pow]
   exact pow_le_one₀ (norm_nonneg _) (hG u hu)
 ```
-<sub>`frag:d7f89427` · L246–251 · uses [`HasIntegralValues`](14-HasIntegralValues.md#frag-1414eebd), [`torsionValue_pow`](10-torsionValue_mul-and-3-more.md#frag-530ae1c6)</sub>
+<sub>`frag:d7f89427` · L246–251 · uses [`HasIntegralValues`](14-HasIntegralValues.md#frag-1414eebd), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`torsionValue_pow`](10-torsionValue_mul-and-3-more.md#frag-530ae1c6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -121,7 +124,7 @@ lemma HasIntegralValues.comp_isogeny {C' : CMLattice d} {a : ℂ} {N n : ℕ} {G
   rw [C.torsionValue_comp_isogeny h]
   exact hG _ (hu.mul_of_isogeny h)
 ```
-<sub>`frag:988f6e41` · L254–261 · uses [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`HasIntegralValues`](14-HasIntegralValues.md#frag-1414eebd), [`torsionValue_comp_isogeny`](10-torsionValue_mul-and-3-more.md#frag-5545590e)</sub>
+<sub>`frag:988f6e41` · L254–261 · uses [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`HasIntegralValues`](14-HasIntegralValues.md#frag-1414eebd), [`torsionValue_comp_isogeny`](10-torsionValue_mul-and-3-more.md#frag-5545590e), [`IsTorsion.mul_of_isogeny`](08-IsTorsion.mul_of_isogeny.md#frag-338ab4c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

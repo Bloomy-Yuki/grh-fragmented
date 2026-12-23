@@ -48,8 +48,10 @@ content_hash: 70355c0d63fe
 - [`pointMap`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`EtaleChart.exists_locus_eq_inf`](46-EtaleChart.exists_locus_eq_inf.md#frag-b036243a)
 - [`IsClosedClass.freeAb_iSup`](../../../Cohomology/Etale/DenseSubfunctors.lean/11-IsClosedClass.freeAb_iSup.md#frag-f4e679e9) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
+- [`EtaleChart.mem_locus_iff`](07-EtaleChart.mem_locus_iff-and-2-more.md#frag-4ce62c48)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`HasAtlas.exists_isCharting`](55-HasAtlas.exists_isCharting.md#frag-ff4dceda)
 <!-- /frag:links -->
 
 <a id="frag-c50a4fc7"></a>
@@ -74,7 +76,7 @@ lemma IsClosedClass.freeAb_iSup_locus [IsSeparatedFunctor X] {P : CommAlg k ⥤ 
     (hu : ∀ (p : ι) (j : Fin d), IsUnit ((u p).coordinate j)) :
     P (freeAb (⨆ p : ι, (u p).locus).toFunctor) := by
 ```
-<sub>`frag:c50a4fc7` · L1031–1042 · uses [`IsSeparatedFunctor`](03-affineSpace-and-9-more.md#frag-2d0b07d1), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsClosedClass`](../../../Cohomology/Etale/BijectiveComparisons.lean/17-IsClosedClass.md#frag-6e6c6265), [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`reprBy`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93)</sub>
+<sub>`frag:c50a4fc7` · L1031–1042 · uses [`IsSeparatedFunctor`](03-affineSpace-and-9-more.md#frag-2d0b07d1), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`IsClosedClass`](../../../Cohomology/Etale/BijectiveComparisons.lean/17-IsClosedClass.md#frag-6e6c6265), [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`reprBy`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +111,7 @@ TODO(agent): one line saying what this block is.
     exact (b.exists_locus_eq_inf c).imp fun e he ↦ ⟨he, p, inf_le_left.trans hb⟩
   exact hP.freeAb_iSup S h_class h_inf h_mem
 ```
-<sub>`frag:d818ee8b` · L1044–1058 · uses [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`EtaleChart.point_mem_locus`](26-EtaleChart.point_mem_locus-and-1-more.md#frag-d3eecef1), [`IsClosedClass.iff_of_isIso`](../../../Cohomology/Etale/BijectiveComparisons.lean/18-IsClosedClass.iff_of_isIso-and-1-more.md#frag-def45b7e), [`pointMap`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`EtaleChart.exists_locus_eq_inf`](46-EtaleChart.exists_locus_eq_inf.md#frag-b036243a), [`IsClosedClass.freeAb_iSup`](../../../Cohomology/Etale/DenseSubfunctors.lean/11-IsClosedClass.freeAb_iSup.md#frag-f4e679e9)</sub>
+<sub>`frag:d818ee8b` · L1044–1058 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`EtaleChart.point_mem_locus`](26-EtaleChart.point_mem_locus-and-1-more.md#frag-d3eecef1), [`IsClosedClass.iff_of_isIso`](../../../Cohomology/Etale/BijectiveComparisons.lean/18-IsClosedClass.iff_of_isIso-and-1-more.md#frag-def45b7e), [`pointMap`](../../../Cohomology/Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9), [`EtaleChart.exists_locus_eq_inf`](46-EtaleChart.exists_locus_eq_inf.md#frag-b036243a) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

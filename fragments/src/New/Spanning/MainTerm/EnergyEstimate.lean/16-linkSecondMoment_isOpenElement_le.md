@@ -38,6 +38,8 @@ content_hash: 32168b202902
 
 **Depends on:**
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FrameVector`](../../Unfolding/Climbing.lean/05-actionAt-and-2-more.md#frag-a9c44441) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`linkSecondMoment`](../../RemainingTerms/Size.lean/03-linkSecondMoment.md#frag-e966a234) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [`G`, `ResidueGL`, `Classes`, `BesselCoord`, `latticeStabilizer`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -92,7 +94,7 @@ theorem linkSecondMoment_isOpenElement_le [S.IsAdmissible] (Sg : Finset (S.chose
       .ofReal ((1 + (S.b ^ 4)⁻¹) * (S.b ^ (6 * 𝔰.k))⁻¹ ^ #Sg * S.mainSecondMoment *
         S.unipotentCovolume ^ 2) := by
 ```
-<sub>`frag:1784bbda` · L645–664 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`FrameVector`](../../Unfolding/Climbing.lean/05-actionAt-and-2-more.md#frag-a9c44441), [`linkSecondMoment`](../../RemainingTerms/Size.lean/03-linkSecondMoment.md#frag-e966a234), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`fixer`](../../Unfolding/Climbing.lean/14-fixer.md#frag-777935b8), [`IsOpenElement`](../../Unfolding/Climbing.lean/17-IsOpenElement-and-1-more.md#frag-f498f387) +3 more</sub>
+<sub>`frag:1784bbda` · L645–664 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FrameVector`](../../Unfolding/Climbing.lean/05-actionAt-and-2-more.md#frag-a9c44441), [`linkSecondMoment`](../../RemainingTerms/Size.lean/03-linkSecondMoment.md#frag-e966a234), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -162,7 +164,7 @@ end New.Filling
 
 end MainTermEstimate
 ```
-<sub>`frag:f8f0d6ab` · L666–715 · uses [`exists_places_integralOff`](../FillingLevel.lean/07-exists_places_integralOff.md#frag-55a3cdbd), [`entrySet`](../FillingLevel.lean/04-entrySet-and-1-more.md#frag-77cc44fe), [`linkSecondMoment`](../../RemainingTerms/Size.lean/03-linkSecondMoment.md#frag-e966a234), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`fixer`](../../Unfolding/Climbing.lean/14-fixer.md#frag-777935b8), [`IsOpenElement`](../../Unfolding/Climbing.lean/17-IsOpenElement-and-1-more.md#frag-f498f387), [`Shape.MiddleIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-971419a9), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383) +15 more</sub>
+<sub>`frag:f8f0d6ab` · L666–715 · uses [`exists_places_integralOff`](../FillingLevel.lean/07-exists_places_integralOff.md#frag-55a3cdbd), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`entrySet`](../FillingLevel.lean/04-entrySet-and-1-more.md#frag-77cc44fe), [`linkSecondMoment`](../../RemainingTerms/Size.lean/03-linkSecondMoment.md#frag-e966a234), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`fixer`](../../Unfolding/Climbing.lean/14-fixer.md#frag-777935b8), [`IsOpenElement`](../../Unfolding/Climbing.lean/17-IsOpenElement-and-1-more.md#frag-f498f387) +17 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

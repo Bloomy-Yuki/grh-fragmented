@@ -37,12 +37,14 @@ content_hash: 724e1b7b7830
 
 **Depends on:**
 - [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`maxCompactU`, `weightMinors`, `paramAddRho`, `haarK`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`dsCoeff`, `lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`conj`](../../../General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`dsCoeff_eq_integral_of_eq_mul_mul_conjTranspose`](../CasimirEigenfunction.lean/27-dsCoeff_eq_integral_of_eq_mul_mul_conjTranspose.md#frag-8258e702) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`mem_maxCompactU`](../../Holomorphic/MaximalCompactMinors.lean/06-mem_maxCompactU.md#frag-2357a903) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
+- [`Matrix.PosDef.isAccretive`](../../../General/Analysis/GaussianIntegral.lean/06-Matrix.PosDef.isAccretive-and-1-more.md#frag-2560f71a) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 - [`maxCompactU.coe_inv`](../../Holomorphic/MaximalCompactMinors.lean/04-mem_blockDiagAlg-and-4-more.md#frag-b5724f1d) · `src/Lib/DiscreteSeries/Holomorphic/MaximalCompactMinors.lean`
 
 **Used by:**
@@ -78,7 +80,7 @@ theorem dsCoeff_polar (hg : l.HasGap h) (p q : maxCompactU ε) {z : USign ε}
   dsCoeff_eq_integral_of_eq_mul_mul_conjTranspose hg (mem_maxCompactU.1 p.property)
     (mem_maxCompactU.1 q.property) hz.isAccretive (by simp [← maxCompactU.coe_inv])
 ```
-<sub>`frag:3da6f764` · L95–110 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`conj`](../../../General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72), [`paramAddRho`](../Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685) +4 more</sub>
+<sub>`frag:3da6f764` · L95–110 · uses [`HasGap`](../Defs.lean/06-HasGap.md#frag-7c793ca7), [`HCParam`](../Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`maxCompactU`](../Defs.lean/04-weightMinors-and-9-more.md#frag-ae7d7a3f), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`dsCoeff`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-5a1c394e), [`weightMinors`](../Defs.lean/04-weightMinors-and-9-more.md#frag-dcca60d1), [`lowestKType`](../Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`conj`](../../../General/Groups/CongruenceSubgroups.lean/25-conj.md#frag-d2a63b72) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

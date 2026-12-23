@@ -46,7 +46,8 @@ Height is defined by a multiplier $H\ne0$ with conjugates at most $e^\alpha$ and
 - [`_root_.New.mk_complex_eq_mk_padicAlgCl`](../../../../Lib/PadicHodge/PeriodRings/Ainf.lean/02-_root_.New.mk_complex_eq_mk_padicAlgCl.md#frag-e68a2ec8) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`log_product_formula`](04-log_product_formula.md#frag-39ebee81)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`neg_le_of_norm_map_le`](13-neg_le_of_norm_map_le.md#frag-5929bf86)
 <!-- /frag:links -->
 
 <a id="frag-fd06487b"></a>

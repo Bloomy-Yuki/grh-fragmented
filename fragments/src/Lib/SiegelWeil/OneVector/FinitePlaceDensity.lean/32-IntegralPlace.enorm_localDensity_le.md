@@ -37,9 +37,11 @@ content_hash: b3fdb84ac2f9
 **Source:** [`src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean` L723–741](../../../../../../src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean#L723-L741) · **File overview:** [FinitePlaceDensity.lean](README.md)
 
 **Depends on:**
+- [`IntegralPlace`](02-IntegralPlace.md#frag-6b7ab891)
 - [`IntegralPlace.integral_skewMeasure_eq_toReal_lintegral`](31-IntegralPlace.integral_skewMeasure_eq_toReal_lintegral.md#frag-3321b630)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsFillingData.enorm_normDensity_le_mul_lintegral_normFiberMeasure`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/15-IsFillingData.enorm_normDensity_le_mul_lintegral_normFiberMe.md#frag-a370c78d) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-b0b2dddd"></a>
@@ -71,7 +73,7 @@ lemma IntegralPlace.enorm_localDensity_le (h : P.IsDisintegration volume J l) (h
 
 end Inversion
 ```
-<sub>`frag:b0b2dddd` · L723–741 · uses [`IntegralPlace.integral_skewMeasure_eq_toReal_lintegral`](31-IntegralPlace.integral_skewMeasure_eq_toReal_lintegral.md#frag-3321b630)</sub>
+<sub>`frag:b0b2dddd` · L723–741 · uses [`IntegralPlace`](02-IntegralPlace.md#frag-6b7ab891), [`IntegralPlace.integral_skewMeasure_eq_toReal_lintegral`](31-IntegralPlace.integral_skewMeasure_eq_toReal_lintegral.md#frag-3321b630)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,7 +38,11 @@ content_hash: 91b455547879
 
 **Depends on:**
 - [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`TorsionCoeff`](../../../Cohomology/TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`integrate`](15-integrate.md#frag-92daba1b)
+- [`HasLineFormula`](../../../Cohomology/ProjectiveLine/ChernClass.lean/60-HasLineFormula.md#frag-73841b01) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`TotalH.comp`](../../../Cohomology/Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`map`](../../../Cohomology/Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`restrictAlong`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -69,7 +73,7 @@ lemma integrate_mul_cupClass (y : TotalH S M.functor) (ξ : TotalH M.functor M.f
         (.of _ 2 M.cupClass +
           TotalH.map (restrictAlong (elementsProj (projLineAlong g))) ξ) :) = y := by
 ```
-<sub>`frag:37a9e255` · L507–513 · uses [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`integrate`](15-integrate.md#frag-92daba1b), [`TotalH.comp`](../../../Cohomology/Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`map`](../../../Cohomology/Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0), [`restrictAlong`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-fd5fb66d), [`elementsProj`](../../../Cohomology/TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f), [`projLineAlong`](../../../Cohomology/ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-32d127c0), [`cupClass`](../../../Cohomology/ProjectiveLine/ChernClass.lean/58-cupClass-and-2-more.md#frag-06e68764)</sub>
+<sub>`frag:37a9e255` · L507–513 · uses [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TorsionCoeff`](../../../Cohomology/TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`integrate`](15-integrate.md#frag-92daba1b), [`HasLineFormula`](../../../Cohomology/ProjectiveLine/ChernClass.lean/60-HasLineFormula.md#frag-73841b01), [`TotalH.comp`](../../../Cohomology/Hodge/CupProduct.lean/10-TotalH.comp.md#frag-0855caa8), [`map`](../../../Cohomology/Hodge/CupProduct.lean/13-_root_.CategoryTheory.Abelian.Ext.toTotalH-and-1-more.md#frag-fe610ea0) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +104,7 @@ end TorsionCoeff.HasLineFormula
 
 end IntegrationOverLine
 ```
-<sub>`frag:5383efdc` · L515–525 · uses [`map_comp`](../../../Cohomology/Hodge/CupProduct.lean/19-map_comp.md#frag-8349222d), [`lerayHirsch_single`](../../../Cohomology/LerayHirsch.lean/03-lerayHirsch_single.md#frag-1cc7ecea), [`lineBasis`](../../../Cohomology/ProjectiveLine/ChernClass.lean/58-cupClass-and-2-more.md#frag-5c531f3b), [`comp_id`](../../../Cohomology/Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-047304dc), [`integrate`](15-integrate.md#frag-92daba1b)</sub>
+<sub>`frag:5383efdc` · L515–525 · uses [`map_comp`](../../../Cohomology/Hodge/CupProduct.lean/19-map_comp.md#frag-8349222d), [`lerayHirsch_single`](../../../Cohomology/LerayHirsch.lean/03-lerayHirsch_single.md#frag-1cc7ecea), [`lineBasis`](../../../Cohomology/ProjectiveLine/ChernClass.lean/58-cupClass-and-2-more.md#frag-5c531f3b), [`TorsionCoeff`](../../../Cohomology/TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`comp_id`](../../../Cohomology/Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-047304dc), [`integrate`](15-integrate.md#frag-92daba1b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

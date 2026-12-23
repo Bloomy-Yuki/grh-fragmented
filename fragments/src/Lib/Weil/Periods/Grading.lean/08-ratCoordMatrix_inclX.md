@@ -38,7 +38,9 @@ content_hash: 53891f2eb447
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.ratCoordMatrix`, `gradedBlocks`](02-gradedBlocks-and-2-more.md#frag-b8c820a6)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`inclX`](07-inclX.md#frag-f731f0c0)
+- [`Grading`](03-Grading.md#frag-8d1e1435)
 - [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U.reindex`, `U.sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-ac64e60b) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`blockGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/21-blockGL.md#frag-51bb7796) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -77,7 +79,7 @@ lemma ratCoordMatrix_inclX (h : G E 1) :
     V.ratCoordMatrix (Y.inclX h) = gradedBlocks Y.indexEquiv Y.indexEquiv h.adeleMatrix 1 := by
   simp [Space.ratCoordMatrix, inclX, U.reindex, U.sum, blockGL, G.toUnitary, G.adeleMatrix]
 ```
-<sub>`frag:07a2f4e0` · L159–163 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`inclX`](07-inclX.md#frag-f731f0c0), [`gradedBlocks`](02-gradedBlocks-and-2-more.md#frag-5bca7737), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`U.reindex`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-ac64e60b), [`U.sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-34418871), [`blockGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/21-blockGL.md#frag-51bb7796) +1 more</sub>
+<sub>`frag:07a2f4e0` · L159–163 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`inclX`](07-inclX.md#frag-f731f0c0), [`Grading`](03-Grading.md#frag-8d1e1435), [`gradedBlocks`](02-gradedBlocks-and-2-more.md#frag-5bca7737), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b), [`U.reindex`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-ac64e60b) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

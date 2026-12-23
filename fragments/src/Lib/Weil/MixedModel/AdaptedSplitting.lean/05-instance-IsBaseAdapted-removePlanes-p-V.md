@@ -37,11 +37,14 @@ content_hash: a79a47916e98
 
 **Depends on:**
 - [`IsBaseAdapted`, `removePlanes`](04-IsBaseAdapted-and-1-more.md#frag-5d74f69c)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Exchange.isOrthoIntegral_hyperbolicSpace`](../IsotropicSplitting.lean/08-Exchange.isOrthoIntegral_hyperbolicSpace-and-4-more.md#frag-99cb3924) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`lAdelic`, `kAdelic`, `iAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Exchange.hyperbolicSum`](../IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`blockGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/21-blockGL.md#frag-51bb7796) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`of_eq_submatrix_mul`](../IsotropicSplitting.lean/12-of_eq_submatrix_mul.md#frag-89667111) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -65,7 +68,7 @@ instance : IsBaseAdapted (removePlanes p V) where
 
 end AdaptedSplitting
 ```
-<sub>`frag:53a62833` · L114–122 · uses [`IsBaseAdapted`](04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`removePlanes`](04-IsBaseAdapted-and-1-more.md#frag-57662bf2), [`Exchange.isOrthoIntegral_hyperbolicSpace`](../IsotropicSplitting.lean/08-Exchange.isOrthoIntegral_hyperbolicSpace-and-4-more.md#frag-99cb3924), [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef), [`Exchange.hyperbolicSum`](../IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49), [`sum`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/37-sum-and-1-more.md#frag-a22aef26), [`blockGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/21-blockGL.md#frag-51bb7796)</sub>
+<sub>`frag:53a62833` · L114–122 · uses [`IsBaseAdapted`](04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`removePlanes`](04-IsBaseAdapted-and-1-more.md#frag-57662bf2), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Exchange.isOrthoIntegral_hyperbolicSpace`](../IsotropicSplitting.lean/08-Exchange.isOrthoIntegral_hyperbolicSpace-and-4-more.md#frag-99cb3924), [`lAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0), [`kAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-a8fa7679), [`iAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-7e7df3ed), [`ratMap`](../../Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-ff92b7ef) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

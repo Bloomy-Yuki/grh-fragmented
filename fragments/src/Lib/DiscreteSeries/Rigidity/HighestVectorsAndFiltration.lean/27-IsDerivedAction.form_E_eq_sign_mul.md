@@ -37,12 +37,15 @@ content_hash: 9c179ac2c9ab
 
 **Depends on:**
 - [`IsUnitaryRep`](../RepresentationsAndCasimirs.lean/03-IsUnitaryRep.md#frag-4e9e3ec5) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`IsDerivedAction`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`unitaryLie`](../../FlenstedJensen/Defs.lean/02-unitaryLie.md#frag-c4288e17) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`expU`](../../FlenstedJensen/Defs.lean/03-expU.md#frag-05801e13) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsUnitaryRep.form_apply_eq_form_inv_apply`](26-IsUnitaryRep.form_apply_eq_form_inv_apply.md#frag-edd495e0)
+- [`HasDerivAt.map_clm`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-d942b259) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
 **Used by:**
 - [`HCParam.IsKHighest.isKDominant_of_isUnitaryRep`](../KernelFixes.lean/12-HCParam.IsKHighest.isKDominant_of_isUnitaryRep.md#frag-8b296c40) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
@@ -65,7 +68,7 @@ theorem IsDerivedAction.form_E_eq_sign_mul (hp : IsUnitaryRep A ϖ B)
     (hd : IsDerivedAction ϖ ι ρ) (a b : n) (v w : M) :
     B (ι (ρ.E a b v)) (ι w) = (ε a * ε b).val * B (ι v) (ι (ρ.E b a w)) := by
 ```
-<sub>`frag:2baf1fb8` · L952–957 · uses [`IsUnitaryRep`](../RepresentationsAndCasimirs.lean/03-IsUnitaryRep.md#frag-4e9e3ec5), [`IsDerivedAction`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb), [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)</sub>
+<sub>`frag:2baf1fb8` · L952–957 · uses [`IsUnitaryRep`](../RepresentationsAndCasimirs.lean/03-IsUnitaryRep.md#frag-4e9e3ec5), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`IsDerivedAction`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-0a4076fb), [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -110,7 +113,7 @@ end New
 
 end AnalyticVectors
 ```
-<sub>`frag:7dd94130` · L959–983 · uses [`unitaryLie`](../../FlenstedJensen/Defs.lean/02-unitaryLie.md#frag-c4288e17), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`expU`](../../FlenstedJensen/Defs.lean/03-expU.md#frag-05801e13), [`IsUnitaryRep.form_apply_eq_form_inv_apply`](26-IsUnitaryRep.form_apply_eq_form_inv_apply.md#frag-edd495e0), [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55)</sub>
+<sub>`frag:7dd94130` · L959–983 · uses [`unitaryLie`](../../FlenstedJensen/Defs.lean/02-unitaryLie.md#frag-c4288e17), [`signMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-b2e62639), [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`expU`](../../FlenstedJensen/Defs.lean/03-expU.md#frag-05801e13), [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`IsUnitaryRep.form_apply_eq_form_inv_apply`](26-IsUnitaryRep.form_apply_eq_form_inv_apply.md#frag-edd495e0), [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`HasDerivAt.map_clm`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-d942b259)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

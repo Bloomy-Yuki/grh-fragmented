@@ -38,11 +38,15 @@ content_hash: a36b626b91b4
 
 **Depends on:**
 - [`IsLayering`](04-IsLayering.md#frag-ca1ef5f0)
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`IsJointHighest`](../FockDualPair.lean/22-IsJointHighest.md#frag-b5ca0ab5) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`IsLayering.isJointHighest_prod_det`](07-IsLayering.isJointHighest_prod_det.md#frag-280a202a)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`prod_variableMinor_mem_holomorphicData`](../../../SiegelWeil/Reproduction.lean/05-prod_variableMinor_mem_holomorphicData.md#frag-8960f04e) · `src/Lib/SiegelWeil/Reproduction.lean`
+- [`New.isJointHighest_prod_det_pow_staircaseWeight`](../../../Weil/Lift.lean/07-New.isJointHighest_prod_det_pow_staircaseWeight.md#frag-b0e0e0c2) · `src/Lib/Weil/Lift.lean`
 <!-- /frag:links -->
 
 <a id="frag-6acc9914"></a>
@@ -65,7 +69,7 @@ theorem IsLayering.isJointHighest_of_eq_prod_det (H : IsLayering T l ν ρ κ)
   subst hP
   exact H.isJointHighest_prod_det h_swap
 ```
-<sub>`frag:6acc9914` · L266–275 · uses [`IsLayering`](04-IsLayering.md#frag-ca1ef5f0), [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`IsJointHighest`](../FockDualPair.lean/22-IsJointHighest.md#frag-b5ca0ab5), [`IsLayering.isJointHighest_prod_det`](07-IsLayering.isJointHighest_prod_det.md#frag-280a202a)</sub>
+<sub>`frag:6acc9914` · L266–275 · uses [`IsLayering`](04-IsLayering.md#frag-ca1ef5f0), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`IsJointHighest`](../FockDualPair.lean/22-IsJointHighest.md#frag-b5ca0ab5), [`IsLayering.isJointHighest_prod_det`](07-IsLayering.isJointHighest_prod_det.md#frag-280a202a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

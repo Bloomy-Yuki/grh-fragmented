@@ -38,6 +38,7 @@ content_hash: 67efaeb330d2
 **Depends on:**
 - [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`flagSpan`](33-flagSpan.md#frag-e41917e1)
 - [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`mem_colSpan_submatrix`](02-mem_colSpan_submatrix.md#frag-362f631b)
@@ -68,7 +69,7 @@ lemma mem_flagSpan {M : Matrix 𝔰.BesselIndex 𝔰.BesselIndex E} {j : Fin (�
   simp only [flagSpan, mem_colSpan_submatrix (castLE_injective j.is_le), range_castLE,
     Set.mem_ofPred_eq, not_lt]
 ```
-<sub>`frag:8182ffb0` · L560–567 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`flagSpan`](33-flagSpan.md#frag-e41917e1), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`mem_colSpan_submatrix`](02-mem_colSpan_submatrix.md#frag-362f631b)</sub>
+<sub>`frag:8182ffb0` · L560–567 · uses [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`flagSpan`](33-flagSpan.md#frag-e41917e1), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`mem_colSpan_submatrix`](02-mem_colSpan_submatrix.md#frag-362f631b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

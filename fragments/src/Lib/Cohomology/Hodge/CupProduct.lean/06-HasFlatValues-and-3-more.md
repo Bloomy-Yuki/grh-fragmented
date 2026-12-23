@@ -118,7 +118,7 @@ TODO(agent): one line saying what this block is.
 instance (φ : C' ⥤ C) [HasFlatValues F] : HasFlatValues (C := C') (φ ⋙ F) :=
   ⟨fun c ↦ HasFlatValues.flat (φ.obj c)⟩
 ```
-<sub>`frag:edc375e1` · L94–95 · uses [`HasFlatValues`](#frag-6d6781a1)</sub>
+<sub>`frag:edc375e1` · L94–95 · uses [`HasFlatValues`](#frag-6d6781a1), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -139,7 +139,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 instance : (abTensor F).Additive := ⟨abTensor_hom_ext fun _ _ _ ↦ tmul_add ..⟩
 ```
-<sub>`frag:641eabd3` · L98–98 · uses [`abTensor`](04-abTensor.md#frag-4cb1b054), [`abTensor_hom_ext`](05-abTensor_hom_ext.md#frag-babb4b55)</sub>
+<sub>`frag:641eabd3` · L98–98 · uses [`abTensor`](04-abTensor.md#frag-4cb1b054), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`abTensor_hom_ext`](05-abTensor_hom_ext.md#frag-babb4b55)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -160,7 +160,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 instance : (abTensor.flip F).Additive := ⟨abTensor_hom_ext fun _ _ _ ↦ add_tmul ..⟩
 ```
-<sub>`frag:4e561b0d` · L101–101 · uses [`abTensor`](04-abTensor.md#frag-4cb1b054), [`abTensor_hom_ext`](05-abTensor_hom_ext.md#frag-babb4b55)</sub>
+<sub>`frag:4e561b0d` · L101–101 · uses [`abTensor`](04-abTensor.md#frag-4cb1b054), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`abTensor_hom_ext`](05-abTensor_hom_ext.md#frag-babb4b55)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

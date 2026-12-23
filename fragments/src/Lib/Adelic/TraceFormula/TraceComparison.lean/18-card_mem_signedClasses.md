@@ -37,6 +37,7 @@ content_hash: e37f41240bb3
 
 **Depends on:**
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsEllipticSimilitude`](../ChangingSigns.lean/04-IsEllipticSimilitude.md#frag-0f95bc1d) · `src/Lib/Adelic/TraceFormula/ChangingSigns.lean`
 - [`frameClass`](../OrbitalUnfolding.lean/03-FrameClass-and-1-more.md#frag-7e8b20a0) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
 - [`xFin`](../../Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e) · `src/Lib/Adelic/Adeles/StrongApproximation.lean`
@@ -67,7 +68,7 @@ lemma card_mem_signedClasses {γ : U V.J} (hγ : IsEllipticSimilitude 1 γ V.J) 
   -- The condition is one condition on `σ w` for each place `w`.
   rw [← _root_.funext (V.card_perm_posDef hγ), ← Nat.card_pi, ← Nat.card_congr subtypePiEquivPi]
 ```
-<sub>`frag:018310f6` · L598–606 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`IsEllipticSimilitude`](../ChangingSigns.lean/04-IsEllipticSimilitude.md#frag-0f95bc1d), [`frameClass`](../OrbitalUnfolding.lean/03-FrameClass-and-1-more.md#frag-7e8b20a0), [`xFin`](../../Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`signedClasses`](../OrbitalUnfolding.lean/05-signedClasses-and-3-more.md#frag-fb9f791c), [`frameClass_mem_signedClasses_iff`](15-frameClass_mem_signedClasses_iff.md#frag-25d0b06e), [`card_perm_posDef`](17-card_perm_posDef.md#frag-40259987)</sub>
+<sub>`frag:018310f6` · L598–606 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsEllipticSimilitude`](../ChangingSigns.lean/04-IsEllipticSimilitude.md#frag-0f95bc1d), [`frameClass`](../OrbitalUnfolding.lean/03-FrameClass-and-1-more.md#frag-7e8b20a0), [`xFin`](../../Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e), [`signedClasses`](../OrbitalUnfolding.lean/05-signedClasses-and-3-more.md#frag-fb9f791c), [`frameClass_mem_signedClasses_iff`](15-frameClass_mem_signedClasses_iff.md#frag-25d0b06e), [`card_perm_posDef`](17-card_perm_posDef.md#frag-40259987)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

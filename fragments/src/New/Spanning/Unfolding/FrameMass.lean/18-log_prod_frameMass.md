@@ -37,6 +37,8 @@ content_hash: e9d26e5657a4
 
 **Depends on:**
 - [`Φ`, `f`, `k`, `rootDisc`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`frameMass`](07-unitSphereMass-and-1-more.md#frag-fde3482e)
 - [`ϱ`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`prod_frameMass_eq_mul_prod`, `prod_prod_unitSphereMass_pos`, `prod_unitSphereMass_pos`](15-prod_unitSphereMass_pos-and-2-more.md#frag-60f26ab9)
@@ -64,7 +66,7 @@ lemma log_prod_frameMass :
       D.f * (D.k * log D.N - ∑ i ∈ Ico D.k D.r, log i.factorial + (2 * D.ϱ + 1) *
         ((D.k + D.ϱ + 1) * (log 2 + log π) - (D.k + D.ϱ + 1 / 2) * log D.rootDisc)) := by
 ```
-<sub>`frag:c044e49c` · L319–324 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`frameMass`](07-unitSphereMass-and-1-more.md#frag-fde3482e), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`ϱ`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`rootDisc`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-04dfbc26)</sub>
+<sub>`frag:c044e49c` · L319–324 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`frameMass`](07-unitSphereMass-and-1-more.md#frag-fde3482e), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`ϱ`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`rootDisc`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-04dfbc26)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -97,7 +99,7 @@ TODO(agent): one line saying what this block is.
   rw [h_sum, log_mul two_ne_zero pi_ne_zero]
   ring
 ```
-<sub>`frag:66e52da8` · L326–338 · uses [`prod_frameMass_eq_mul_prod`](15-prod_unitSphereMass_pos-and-2-more.md#frag-60f26ab9), [`prod_prod_unitSphereMass_pos`](15-prod_unitSphereMass_pos-and-2-more.md#frag-a87db276), [`prod_unitSphereMass_pos`](15-prod_unitSphereMass_pos-and-2-more.md#frag-4c8a641f), [`log_prod_unitSphereMass`](13-log_prod_unitSphereMass.md#frag-550ede55), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`rootDisc`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-04dfbc26), [`ϱ`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`sum_Ico_k_r_cast`](17-sum_Ico_k_r_cast.md#frag-e4203174) +1 more</sub>
+<sub>`frag:66e52da8` · L326–338 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`prod_frameMass_eq_mul_prod`](15-prod_unitSphereMass_pos-and-2-more.md#frag-60f26ab9), [`prod_prod_unitSphereMass_pos`](15-prod_unitSphereMass_pos-and-2-more.md#frag-a87db276), [`prod_unitSphereMass_pos`](15-prod_unitSphereMass_pos-and-2-more.md#frag-4c8a641f), [`log_prod_unitSphereMass`](13-log_prod_unitSphereMass.md#frag-550ede55), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`rootDisc`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-04dfbc26) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

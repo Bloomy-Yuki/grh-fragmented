@@ -40,6 +40,8 @@ content_hash: af3645bbf695
 - [`ascConv`](48-descConv-and-3-more.md#frag-8cb413c4)
 - [`Place.heisenbergMeasure`](37-Place.heisenbergMeasure.md#frag-20d476f0)
 - [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`mconv_comm_of_ae`](51-mconv_comm_of_ae.md#frag-78137b30)
 - [`ae_mem_floorUnipotent`](45-ae_mem_floorUnipotent.md#frag-a04fbe5b)
 - [`ascConv_heisenbergMeasure_dirac_comm`](59-ascConv_heisenbergMeasure_dirac_comm.md#frag-2d03e306)
@@ -67,7 +69,7 @@ lemma ascConv_heisenbergMeasure_succ :
   (mconv_comm_of_ae
     (ae_mem_floorUnipotent.mono fun x hx ↦ ascConv_heisenbergMeasure_dirac_comm x hx.1)).symm
 ```
-<sub>`frag:d5e5be26` · L1094–1099 · uses [`ascConv`](48-descConv-and-3-more.md#frag-8cb413c4), [`Place.heisenbergMeasure`](37-Place.heisenbergMeasure.md#frag-20d476f0), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`mconv_comm_of_ae`](51-mconv_comm_of_ae.md#frag-78137b30), [`ae_mem_floorUnipotent`](45-ae_mem_floorUnipotent.md#frag-a04fbe5b), [`ascConv_heisenbergMeasure_dirac_comm`](59-ascConv_heisenbergMeasure_dirac_comm.md#frag-2d03e306)</sub>
+<sub>`frag:d5e5be26` · L1094–1099 · uses [`ascConv`](48-descConv-and-3-more.md#frag-8cb413c4), [`Place.heisenbergMeasure`](37-Place.heisenbergMeasure.md#frag-20d476f0), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`mconv_comm_of_ae`](51-mconv_comm_of_ae.md#frag-78137b30), [`ae_mem_floorUnipotent`](45-ae_mem_floorUnipotent.md#frag-a04fbe5b), [`ascConv_heisenbergMeasure_dirac_comm`](59-ascConv_heisenbergMeasure_dirac_comm.md#frag-2d03e306)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

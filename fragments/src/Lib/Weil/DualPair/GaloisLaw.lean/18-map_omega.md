@@ -37,9 +37,11 @@ content_hash: ccc548975040
 
 **Depends on:**
 - [`Space.ScalesTranslations`](10-Space.ScalesTranslations.md#frag-838df216)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝒮`, `ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
-- [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`multiplierRatio`](02-multiplierRatio.md#frag-33c0e639)
 - [`exists_eq_unitary_mul_unit`](17-exists_eq_unitary_mul_unit-and-1-more.md#frag-1c2db0b8)
 - [`scalarFin`](../FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b) · `src/Lib/Weil/DualPair/FiniteAction.lean`
@@ -68,7 +70,7 @@ the Weil representation. This is the Galois law for the finite Weil representati
 theorem map_omega (hL : V.ScalesTranslations σ b L) (g : Gf E n) (hf : f ∈ V.finitePart) :
     L (V.ω (1, g) f) = multiplierRatio σ g • V.ω (1, g) (L f) := by
 ```
-<sub>`frag:6db4c32d` · L400–407 · uses [`Space.ScalesTranslations`](10-Space.ScalesTranslations.md#frag-838df216), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`multiplierRatio`](02-multiplierRatio.md#frag-33c0e639)</sub>
+<sub>`frag:6db4c32d` · L400–407 · uses [`Space.ScalesTranslations`](10-Space.ScalesTranslations.md#frag-838df216), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`multiplierRatio`](02-multiplierRatio.md#frag-33c0e639)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +97,7 @@ TODO(agent): one line saying what this block is.
   simpa [rep_apply_apply, (Seesaw.commute_scalarFin g).left_comm, Prod.mk_one_one] using
     congrArg (V.ω (1, scalarFin n u)) h_unit
 ```
-<sub>`frag:6ae48ccb` · L409–415 · uses [`exists_eq_unitary_mul_unit`](17-exists_eq_unitary_mul_unit-and-1-more.md#frag-1c2db0b8), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`scalarFin`](../FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b), [`multiplierRatio`](02-multiplierRatio.md#frag-33c0e639), [`omega_inv_comp`](12-omega_inv_comp.md#frag-b843b05e), [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8), [`Seesaw.commute_scalarFin`](../FiniteAction.lean/04-Seesaw.commute_scalarFin.md#frag-8b4f633b)</sub>
+<sub>`frag:6ae48ccb` · L409–415 · uses [`exists_eq_unitary_mul_unit`](17-exists_eq_unitary_mul_unit-and-1-more.md#frag-1c2db0b8), [`ω`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-1bd85b2e), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`scalarFin`](../FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`multiplierRatio`](02-multiplierRatio.md#frag-33c0e639), [`omega_inv_comp`](12-omega_inv_comp.md#frag-b843b05e), [`New.rep_apply_apply`](../../../General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -104,7 +104,7 @@ lemma fockPairing_toPoly_toPoly :
   simp [← nablaCombination_weylGramOver_mulVec η, mul_rotate', linearCombination_apply, dotProduct,
     mul_sum]
 ```
-<sub>`frag:e2a21c68` · L169–181 · uses [`fockPairing`](../Basic.lean/02-borelMul-and-9-more.md#frag-1f234702), [`toPoly`](../Basic.lean/16-weylGramOver-and-3-more.md#frag-a32a34a6), [`hookNumber`](../Basic.lean/07-hookNumber-and-7-more.md#frag-cdc7abd6), [`rankAt`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-ed5b8c73), [`weylGramOver`](../Basic.lean/16-weylGramOver-and-3-more.md#frag-d5fe0dc8)</sub>
+<sub>`frag:e2a21c68` · L169–181 · uses [`fockPairing`](../Basic.lean/02-borelMul-and-9-more.md#frag-1f234702), [`toPoly`](../Basic.lean/16-weylGramOver-and-3-more.md#frag-a32a34a6), [`WeylIndexFamily`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771), [`hookNumber`](../Basic.lean/07-hookNumber-and-7-more.md#frag-cdc7abd6), [`rankAt`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-ed5b8c73), [`weylGramOver`](../Basic.lean/16-weylGramOver-and-3-more.md#frag-d5fe0dc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

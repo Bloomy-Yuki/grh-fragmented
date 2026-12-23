@@ -38,6 +38,8 @@ content_hash: 69b13742d5f8
 
 **Depends on:**
 - [`gridLevelForms`](../PathData.lean/14-levelIndex-and-1-more.md#frag-d20fb086) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`transposedChain`](../PathData.lean/22-transposedChain.md#frag-3664d12a) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`Space.mem_levelSpace_formRep_iff`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/08-Space.formRep_apply-and-2-more.md#frag-663415da) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 - [`gridSpace`](../PathData.lean/09-gridSpace.md#frag-0b41185d) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
@@ -45,6 +47,7 @@ content_hash: 69b13742d5f8
 - [`formRep_transposedChain_eq_self`](04-formRep_transposedChain_eq_self.md#frag-cf0e65f0)
 - [`Modulus.mem_principalLevel_iff`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/17-Modulus.stdLevelIndex_levelOfSubgroup-and-1-more.md#frag-b81869a4) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`gridModulus_one_ideal`](../PathData.lean/03-gridModulus_one_ideal.md#frag-e762e16e) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`formRep`](../../../../Lib/Adelic/AutomorphicForms/Basic.lean/21-formRep.md#frag-67b3dc7b) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 
 **Used by:**
 - [`gridLevelForms_eq_map_transposedChain`](09-gridLevelForms_eq_map_transposedChain.md#frag-1e34b3e0)
@@ -69,7 +72,7 @@ level `𝔟` on `Ỹ^m_0` to forms of level `𝔟` on `Ỹ^0_0`. -/
 lemma map_transposedChain_le_gridLevelForms :
     (D.gridLevelForms D.m).map (D.transposedChain 1 true 0) ≤ D.gridLevelForms 0 := by
 ```
-<sub>`frag:df200889` · L224–232 · uses [`gridLevelForms`](../PathData.lean/14-levelIndex-and-1-more.md#frag-d20fb086), [`transposedChain`](../PathData.lean/22-transposedChain.md#frag-3664d12a)</sub>
+<sub>`frag:df200889` · L224–232 · uses [`gridLevelForms`](../PathData.lean/14-levelIndex-and-1-more.md#frag-d20fb086), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`transposedChain`](../PathData.lean/22-transposedChain.md#frag-3664d12a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +99,7 @@ TODO(agent): one line saying what this block is.
       ((mem_principalLevel_iff gridModulus_one_ideal _).1 hk)
   exact congrFun (congrArg Subtype.val h_fixed) g
 ```
-<sub>`frag:37c605a1` · L234–240 · uses [`Space.mem_levelSpace_formRep_iff`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/08-Space.formRep_apply-and-2-more.md#frag-663415da), [`gridSpace`](../PathData.lean/09-gridSpace.md#frag-0b41185d), [`gridKernel`](../PathData.lean/10-gridKernel-and-2-more.md#frag-511795e9), [`transposedChain`](../PathData.lean/22-transposedChain.md#frag-3664d12a), [`formRep_transposedChain_eq_self`](04-formRep_transposedChain_eq_self.md#frag-cf0e65f0), [`Modulus.mem_principalLevel_iff`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/17-Modulus.stdLevelIndex_levelOfSubgroup-and-1-more.md#frag-b81869a4), [`gridModulus_one_ideal`](../PathData.lean/03-gridModulus_one_ideal.md#frag-e762e16e)</sub>
+<sub>`frag:37c605a1` · L234–240 · uses [`Space.mem_levelSpace_formRep_iff`](../../../../Lib/Adelic/AutomorphicForms/RealConvolution.lean/08-Space.formRep_apply-and-2-more.md#frag-663415da), [`gridSpace`](../PathData.lean/09-gridSpace.md#frag-0b41185d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`gridKernel`](../PathData.lean/10-gridKernel-and-2-more.md#frag-511795e9), [`transposedChain`](../PathData.lean/22-transposedChain.md#frag-3664d12a), [`formRep_transposedChain_eq_self`](04-formRep_transposedChain_eq_self.md#frag-cf0e65f0), [`Modulus.mem_principalLevel_iff`](../../../../Lib/ClassField/HeckeCharacter/TameModulus.lean/17-Modulus.stdLevelIndex_levelOfSubgroup-and-1-more.md#frag-b81869a4) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

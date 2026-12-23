@@ -36,7 +36,8 @@ content_hash: 3c2482594f1d
 **Source:** [`src/Lib/Cohomology/Etale/Basic.lean` L839–854](../../../../../../src/Lib/Cohomology/Etale/Basic.lean#L839-L854) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
-- [`H.push`, `H.map`](03-H-and-9-more.md#frag-ff6e04ec)
+- [`H.push`, `H`, `H.map`](03-H-and-9-more.md#frag-ff6e04ec)
+- [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)
 
 **Used by:**
 - [`pull_whiskerRight`](40-pull_whiskerRight.md#frag-3635665a)
@@ -62,7 +63,7 @@ lemma mapExactFunctor_naturality :
     push (Φ.obj N) (η F) n (x.mapExactFunctor Φ) =
       H.map (Ψ.obj F) (η N) n (x.mapExactFunctor Ψ) := by
 ```
-<sub>`frag:13c5267f` · L839–843 · uses [`H.push`](03-H-and-9-more.md#frag-ff6e04ec), [`H.map`](03-H-and-9-more.md#frag-e6fcd0ac)</sub>
+<sub>`frag:13c5267f` · L839–843 · uses [`H.push`](03-H-and-9-more.md#frag-ff6e04ec), [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H`](03-H-and-9-more.md#frag-9f2eca1b), [`H.map`](03-H-and-9-more.md#frag-e6fcd0ac)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
     simp_all [← comp_assoc_of_second_deg_zero, comp_assoc (h₂₃ := rfl), H.push, H.map,
       mapExactFunctor_comp, mapExactFunctor_extClass]
 ```
-<sub>`frag:7177159f` · L845–854 · uses [`H.push`](03-H-and-9-more.md#frag-ff6e04ec), [`H.map`](03-H-and-9-more.md#frag-e6fcd0ac)</sub>
+<sub>`frag:7177159f` · L845–854 · uses [`H`](03-H-and-9-more.md#frag-9f2eca1b), [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H.push`](03-H-and-9-more.md#frag-ff6e04ec), [`H.map`](03-H-and-9-more.md#frag-e6fcd0ac)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

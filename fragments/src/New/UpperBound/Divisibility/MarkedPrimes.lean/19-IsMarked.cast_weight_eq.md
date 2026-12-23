@@ -37,7 +37,10 @@ content_hash: d0dd0407c260
 
 **Depends on:**
 - [`IsMarked`](03-IsMarked.md#frag-2ab13cba)
-- [`Φ`, `x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`E`, `Φ`, `x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8)
 - [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`cast_weight`](../../../Reduction/Data/Magnitudes.lean/05-cast_a-and-9-more.md#frag-b060c48e) · `src/New/Reduction/Data/Magnitudes.lean`
@@ -64,7 +67,7 @@ lemma IsMarked.cast_weight_eq (h : D.IsMarked Λ) (σ : D.Φ)
     (D.weight σ : ℝ) = D.a / D.x₁ := by
   rw [cast_weight, ite_eq_right (h.notMem_bPlaces σ hσ)]
 ```
-<sub>`frag:cb1fb964` · L408–413 · uses [`IsMarked`](03-IsMarked.md#frag-2ab13cba), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a), [`x₁`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`cast_weight`](../../../Reduction/Data/Magnitudes.lean/05-cast_a-and-9-more.md#frag-b060c48e), [`IsMarked.notMem_bPlaces`](18-IsMarked.notMem_bPlaces.md#frag-36c32b72)</sub>
+<sub>`frag:cb1fb964` · L408–413 · uses [`IsMarked`](03-IsMarked.md#frag-2ab13cba), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`inducedPlace`](02-inducedPlace.md#frag-d7cab9e8), [`a`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-cede176a) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

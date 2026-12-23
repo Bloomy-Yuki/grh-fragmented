@@ -38,6 +38,8 @@ content_hash: 0611fc0fb828
 **Depends on:**
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`besselGroup`](09-besselGroup.md#frag-1c1be7eb)
+- [`Grading`](03-Grading.md#frag-8d1e1435)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`unipotent`](06-unipotent.md#frag-2b9ea3db)
 - [`inclX`](07-inclX.md#frag-f731f0c0)
 - [`mul_inv_inclX_besselProj_mem_unipotent`](37-mul_inv_inclX_besselProj_mem_unipotent-and-1-more.md#frag-0b392ca4)
@@ -67,7 +69,7 @@ end Grading
 
 end New
 ```
-<sub>`frag:e456c27c` · L679–688 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`unipotent`](06-unipotent.md#frag-2b9ea3db), [`inclX`](07-inclX.md#frag-f731f0c0), [`mul_inv_inclX_besselProj_mem_unipotent`](37-mul_inv_inclX_besselProj_mem_unipotent-and-1-more.md#frag-0b392ca4), [`besselProj`](34-besselProj.md#frag-b44019a5)</sub>
+<sub>`frag:e456c27c` · L679–688 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`unipotent`](06-unipotent.md#frag-2b9ea3db), [`inclX`](07-inclX.md#frag-f731f0c0), [`mul_inv_inclX_besselProj_mem_unipotent`](37-mul_inv_inclX_besselProj_mem_unipotent-and-1-more.md#frag-0b392ca4), [`besselProj`](34-besselProj.md#frag-b44019a5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

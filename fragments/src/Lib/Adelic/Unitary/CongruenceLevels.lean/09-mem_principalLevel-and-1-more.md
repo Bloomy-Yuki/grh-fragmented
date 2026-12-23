@@ -94,7 +94,7 @@ lemma map_eq_one_of_mem_principalLevel {k : Gf E n} (hk : k ∈ principalLevel n
   obtain ⟨y, hy, h_entry⟩ := (mem_principalLevel.1 hk).2 i j
   exact ⟨⟨y, hy⟩, Subtype.ext h_entry⟩
 ```
-<sub>`frag:04ee79bf` · L178–185 · uses [`Gf`](../Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`principalLevel`](08-principalLevel.md#frag-82b56260), [`stdLevel.map`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-629b4e1c), [`stdLevel.map_eq_one`](07-stdLevel.map_apply-and-1-more.md#frag-e79fe9f6), [`mem_principalLevel`](#frag-02f8534c)</sub>
+<sub>`frag:04ee79bf` · L178–185 · uses [`Gf`](../Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`principalLevel`](08-principalLevel.md#frag-82b56260), [`Ô`](../../Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`stdLevel.map`](../Defs.lean/19-stdLevel.map-and-4-more.md#frag-629b4e1c), [`stdLevel.map_eq_one`](07-stdLevel.map_apply-and-1-more.md#frag-e79fe9f6), [`mem_principalLevel`](#frag-02f8534c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

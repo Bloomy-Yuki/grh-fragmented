@@ -39,11 +39,16 @@ content_hash: d90c292052da
 
 **Depends on:**
 - [`ThetaObject`, `groupScheme`, `toFamily`](03-ThetaObject-and-2-more.md#frag-86d716ff)
+- [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3)
+- [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8)
 
 **Used by:**
 - [`IsTwistedReduction`](../../CongruenceRelation/HeckeNeighbours.lean/23-IsTwistedReduction.md#frag-c06fcb71) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`exists_isTwistedReduction`](../../CongruenceRelation/HeckeNeighbours.lean/24-exists_isTwistedReduction.md#frag-d2ae276c) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`IsTwistedReduction.pull_picClass_eq_nsmul`](../../CongruenceRelation/HeckeNeighbours.lean/25-IsTwistedReduction.pull_picClass_eq_nsmul.md#frag-21dfb5fd) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`IsTwistedReduction.surjective`](../../CongruenceRelation/HeckeNeighbours.lean/26-IsTwistedReduction.surjective.md#frag-dd79cbd8) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`IsTwistedReduction.comp_nsmul_id_eq_zero`](../../CongruenceRelation/HeckeNeighbours.lean/27-IsTwistedReduction.comp_nsmul_id_eq_zero.md#frag-c2fc4e42) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`exists_isTwistedReduction_isIsogeny`](../../CongruenceRelation/HeckeNeighbours.lean/28-exists_isTwistedReduction_isIsogeny.md#frag-7f307cf9) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`IsTwistedReduction.exists_comp_eq_smul`](../../CongruenceRelation/HeckeNeighbours.lean/29-IsTwistedReduction.exists_comp_eq_smul.md#frag-a49f5a9f) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
 - [`IsTwistedReduction.eq_of_conj_pow_smul_factors`](../../CongruenceRelation/HeckeNeighbours.lean/30-IsTwistedReduction.eq_of_conj_pow_smul_factors.md#frag-ca8185b0) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
@@ -60,24 +65,28 @@ content_hash: d90c292052da
 - [`isLinear_and_pairing_eq_of_reduction`](../../Deformation/TangentBound.lean/08-isLinear_and_pairing_eq_of_reduction.md#frag-d44363c6) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`exists_isAdditive_schemeMap_comp_eq_smul`](../../Deformation/TangentBound.lean/09-exists_isAdditive_schemeMap_comp_eq_smul.md#frag-25c1fee2) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`instance : CommRing (TrivSqZeroExt C (M →ₗ[k] C))`](../../Deformation/TangentBound.lean/10-instance-CommRing-TrivSqZeroExt-C-M-l-k-C-and-1-more.md#frag-1f6d7e31) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`exists_point_lift`](../../Deformation/TangentBound.lean/13-exists_point_lift.md#frag-2bafc2af) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`sqZeroSpecMap_point_lift`](../../Deformation/TangentBound.lean/15-sqZeroSpecMap_point_lift.md#frag-0e8574de) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`eq_of_lift_star_sub`](../../Deformation/TangentBound.lean/17-eq_of_lift_star_sub.md#frag-6370dcd3) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`eq_zero_of_forall_snd_logarithm_eq_zero`](../../Deformation/TangentBound.lean/19-eq_zero_of_forall_snd_logarithm_eq_zero.md#frag-6491eabe) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`TangentBoundData`](../../Deformation/TangentBound.lean/18-TangentBoundData.md#frag-ee0f488e) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`eq_zero_of_forall_snd_logarithm_eq_zero`](../../Deformation/TangentBound.lean/19-eq_zero_of_forall_snd_logarithm_eq_zero.md#frag-88864baa) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`_root_.New.Variety.finrank_tangent_le_card_index_sub_one`](../../Deformation/TangentBound.lean/20-_root_.New.Variety.finrank_tangent_le_card_index_sub_one.md#frag-7df7dd50) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 - [`finrank_le_of_placeTorsion`](../../Deformation/TangentCount.lean/12-finrank_le_of_placeTorsion.md#frag-007b7479) · `src/Lib/Shimura/Deformation/TangentCount.lean`
 - [`New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/02-New.ThetaObject.TorusModel.exists_torusModel_of_isPullbackAl.md#frag-5022eb86) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`apply_mem_of_forall_apply_sectionLift_mem`](../../IntegralModel/UniversalFamily.lean/08-apply_mem_of_forall_apply_sectionLift_mem.md#frag-9a089dc5) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPullbackAlong`](../../IntegralModel/UniversalFamily.lean/09-New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPul.md#frag-01cac1c9) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp_eq`](../../IntegralModel/UniversalFamily.lean/10-New.ThetaObject.TorusModel.hasSpanningCoords_of_specMap_comp.md#frag-b62d6451) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`ThetaFamily.IsPointOf.of_generic`](../../IntegralModel/UniversalFamily.lean/18-ThetaFamily.IsPointOf.of_generic.md#frag-a2fd8575) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
+- [`comp_toFamily`](13-comp_toFamily.md#frag-0bcbec01)
+- [`isGroupBaseChange`](14-isGroupBaseChange.md#frag-8fc2550a)
+- [`lineBundle_eq_pull`, `lineBundle_pow_eq_pull`](15-lineBundle_eq_pull-and-1-more.md#frag-b9e3905c)
+- [`levelPoints_eq_pullSection`](16-levelPoints_eq_pullSection.md#frag-973bfa59)
 - [`exists_isPullbackAlong`](17-exists_isPullbackAlong.md#frag-dc0b05a4)
 - [`IsPullbackAlong.baseHom_eq_comp`](20-IsPullbackAlong.baseHom_eq_comp.md#frag-f3e90fd5)
 - [`FullLevelStructure.exists_pullback`](26-FullLevelStructure.exists_pullback.md#frag-9f47828e)
 - [`HasSpanningCoords`](27-HasSpanningCoords-and-1-more.md#frag-3247ebfa)
 - [`eq_zero_of_pairing_eq_zero`](29-eq_zero_of_pairing_eq_zero.md#frag-4eff124f)
 - [`eq_and_comp_toFamily_eq_of_hom`](30-eq_and_comp_toFamily_eq_of_hom.md#frag-a08a199c)
-- [`IsTwistedReduction.surjective`](../../CongruenceRelation/HeckeNeighbours.lean/26-IsTwistedReduction.surjective.md#frag-8120f0bd) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`comp_toFamily`](13-comp_toFamily.md#frag-0bcbec01)
-- [`isGroupBaseChange`](14-isGroupBaseChange.md#frag-8fc2550a)
-- [`lineBundle_eq_pull`, `lineBundle_pow_eq_pull`](15-lineBundle_eq_pull-and-1-more.md#frag-b9e3905c)
 <!-- /frag:links -->
 
 <a id="frag-ce5e3ee4"></a>
@@ -94,7 +103,7 @@ TODO(agent): one line saying what this block is.
 /-- The object x' is the pull-back of the object x along b: x' is x∘b. -/
 abbrev IsPullbackAlong (x' : ThetaObject X S') (x : ThetaObject X S) : Prop := b ≫ x = x'
 ```
-<sub>`frag:ce5e3ee4` · L241–244 · uses [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff)</sub>
+<sub>`frag:ce5e3ee4` · L241–244 · uses [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +131,7 @@ that commutes with the projections to the family. -/
 def schemeMap : Over.map b x'.groupScheme ⟶ x.groupScheme :=
   x.isGroupBaseChange.pointEquiv.symm (homMk x'.toFamily.left (by simp [h]))
 ```
-<sub>`frag:ac16edf1` · L247–254 · uses [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`IsPullbackAlong`](#frag-ce5e3ee4), [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8), [`toFamily`](03-ThetaObject-and-2-more.md#frag-285c99f5)</sub>
+<sub>`frag:ac16edf1` · L247–254 · uses [`ThetaObject`](03-ThetaObject-and-2-more.md#frag-86d716ff), [`IsPullbackAlong`](#frag-ce5e3ee4), [`groupScheme`](03-ThetaObject-and-2-more.md#frag-0ea4cb80), [`ThetaFamily`](02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8), [`toFamily`](03-ThetaObject-and-2-more.md#frag-285c99f5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

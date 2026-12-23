@@ -36,6 +36,7 @@ content_hash: 35847288863c
 **Source:** [`src/Lib/Shimura/Uniformisation/LieExponential.lean` L396–423](../../../../../../src/Lib/Shimura/Uniformisation/LieExponential.lean#L396-L423) · **File overview:** [LieExponential.lean](README.md)
 
 **Depends on:**
+- [`ComplexPoint`](../HolomorphicFamilies.lean/03-instance-ValuativeArc-C-and-2-more.md#frag-2445b47b) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`HasGermAt`](../HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-cc535739) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`PointFn`, `LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`PointFn.IsRegularOn`](../../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8) · `src/Lib/General/Geometry/LineBundles.lean`
@@ -62,7 +63,7 @@ in `U` for `t` near `t₀` and `t ↦ f (γ t)` is continuous at `t₀`. -/
 lemma continuousAt_complexPoint_iff :
     ContinuousAt γ t₀ ↔ HasGermAt (fun g : T → ℂ ↦ ContinuousAt g t₀) (fun t : T ↦ (γ t).1) t₀ := by
 ```
-<sub>`frag:2bcc3a95` · L396–400 · uses [`HasGermAt`](../HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-cc535739)</sub>
+<sub>`frag:2bcc3a95` · L396–400 · uses [`ComplexPoint`](../HolomorphicFamilies.lean/03-instance-ValuativeArc-C-and-2-more.md#frag-2445b47b), [`HasGermAt`](../HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-cc535739)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
     obtain ⟨h_lands, h_mem⟩ := h hf hU
     exact ⟨hf, hO_open, h_lands, h_mem O hO hO_open⟩
 ```
-<sub>`frag:0be8887a` · L402–423 · uses [`PointFn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`PointFn.IsRegularOn`](../../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8), [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`HasGermAt`](../HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-cc535739)</sub>
+<sub>`frag:0be8887a` · L402–423 · uses [`ComplexPoint`](../HolomorphicFamilies.lean/03-instance-ValuativeArc-C-and-2-more.md#frag-2445b47b), [`PointFn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-53689701), [`PointFn.IsRegularOn`](../../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8), [`LandsIn`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`HasGermAt`](../HolomorphicFamilies.lean/08-HasGermAt-and-4-more.md#frag-cc535739)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

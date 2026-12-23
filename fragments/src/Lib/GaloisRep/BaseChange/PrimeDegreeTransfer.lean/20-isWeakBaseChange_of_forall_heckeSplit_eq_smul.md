@@ -38,10 +38,10 @@ content_hash: 0258677749b1
 
 **Depends on:**
 - [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`New.Weight.baseChange`](../TwistedTraceIdentity.lean/09-New.Weight.baseChange.md#frag-8f915444) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsStepUnramifiedAt`](../CongruenceLevelMatching.lean/12-IsStepUnramifiedAt.md#frag-50051b02) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
 - [`sphericalAt`](../../../Weil/Unramified/SplitHecke.lean/04-sphericalAt.md#frag-c4595a11) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -49,10 +49,12 @@ content_hash: 0258677749b1
 - [`IsMatched`](../CommutingHeckeFamilies.lean/05-IsMatched.md#frag-80ae1173) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
 - [`heckeSplit`](../../../Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-bf7b5008) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`IsWeakBaseChange`](02-IsWeakBaseChange.md#frag-e273af60)
+- [`Space.formTranslation`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/07-Space.forms-and-1-more.md#frag-65249098) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`mem_levelSpace_formTranslation_iff`](19-mem_levelSpace_formTranslation_iff.md#frag-31e11a2d)
 - [`hasHeckePolyAt_iff`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/29-hasHeckePolyAt_iff.md#frag-cb39aa3a) · `src/Lib/Adelic/AutomorphicForms/HeckeEigenforms.lean`
 - [`below_star`](../../../Adelic/Adeles/Basic.lean/82-adeleMap_mem_O-and-4-more.md#frag-d2714c2d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`IsMatched.isStepUnramifiedAt`](16-IsMatched.isStepUnramifiedAt.md#frag-ce8dd382)
 
 **Used by:**
 - [`exists_isWeakBaseChange_of_matching`](28-exists_isWeakBaseChange_of_matching.md#frag-8c994b43)
@@ -86,7 +88,7 @@ lemma isWeakBaseChange_of_forall_heckeSplit_eq_smul [hμ : IsStep (E := E) E' μ
         heckeSplit ((stdSpace E' n).formTranslation κ.baseChange) hu i g = t i • g) :
     IsWeakBaseChange μ Z f.val g.val := by
 ```
-<sub>`frag:1fe9281d` · L437–454 · uses [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`New.Weight.baseChange`](../TwistedTraceIdentity.lean/09-New.Weight.baseChange.md#frag-8f915444), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsStepUnramifiedAt`](../CongruenceLevelMatching.lean/12-IsStepUnramifiedAt.md#frag-50051b02), [`sphericalAt`](../../../Weil/Unramified/SplitHecke.lean/04-sphericalAt.md#frag-c4595a11), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) +4 more</sub>
+<sub>`frag:1fe9281d` · L437–454 · uses [`IsStep`](../CommutingHeckeFamilies.lean/02-IsStep.md#frag-b13ec257), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Weight`](../../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`New.Weight.baseChange`](../TwistedTraceIdentity.lean/09-New.Weight.baseChange.md#frag-8f915444), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsStepUnramifiedAt`](../CongruenceLevelMatching.lean/12-IsStepUnramifiedAt.md#frag-50051b02), [`sphericalAt`](../../../Weil/Unramified/SplitHecke.lean/04-sphericalAt.md#frag-c4595a11) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +120,7 @@ TODO(agent): one line saying what this block is.
       ⟨h_spherical w hw h_matched.isStepUnramifiedAt hf u hu_below, t, by rw [h_norm],
         h_eigen w hw hw_split h_matched hf t ht u hu_split hu_below⟩⟩
 ```
-<sub>`frag:18f4ffa4` · L456–467 · uses [`mem_levelSpace_formTranslation_iff`](19-mem_levelSpace_formTranslation_iff.md#frag-31e11a2d), [`hasHeckePolyAt_iff`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/29-hasHeckePolyAt_iff.md#frag-cb39aa3a), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`below_star`](../../../Adelic/Adeles/Basic.lean/82-adeleMap_mem_O-and-4-more.md#frag-d2714c2d), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52)</sub>
+<sub>`frag:18f4ffa4` · L456–467 · uses [`mem_levelSpace_formTranslation_iff`](19-mem_levelSpace_formTranslation_iff.md#frag-31e11a2d), [`hasHeckePolyAt_iff`](../../../Adelic/AutomorphicForms/HeckeEigenforms.lean/29-hasHeckePolyAt_iff.md#frag-cb39aa3a), [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`below_star`](../../../Adelic/Adeles/Basic.lean/82-adeleMap_mem_O-and-4-more.md#frag-d2714c2d), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`IsMatched.isStepUnramifiedAt`](16-IsMatched.isStepUnramifiedAt.md#frag-ce8dd382)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

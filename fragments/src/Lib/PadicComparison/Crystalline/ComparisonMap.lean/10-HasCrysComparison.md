@@ -42,6 +42,7 @@ content_hash: 16feeccdfbce
 - [`crysThickening`](06-crysThickening.md#frag-4d52c2d1)
 - [`crysPeriodCoeff`](02-instance-Module.Flat-Amax-Bmax-and-2-more.md#frag-cba3dd55)
 - [`testToPdReduction`](08-testToPdReduction.md#frag-1ea87536)
+- [`Comparison.IsBijectiveOn`](../../../General/Geometry/EtaleCharts.lean/57-Comparison.IsBijectiveOn.md#frag-db3aded2) · `src/Lib/General/Geometry/EtaleCharts.lean`
 
 **Used by:**
 - [`hasCrysComparison_of_witt`](12-hasCrysComparison_of_witt.md#frag-3953ac65)
@@ -66,7 +67,7 @@ D_S = `crysThickening` S. -/
 def HasCrysComparison : CommAlg OC ⥤ Type 1 → Prop :=
   (Comparison.restrict crysThickening crysPeriodCoeff).IsBijectiveOn testToPdReduction
 ```
-<sub>`frag:e438270e` · L258–264 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`Comparison.restrict`](../../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`crysThickening`](06-crysThickening.md#frag-4d52c2d1), [`crysPeriodCoeff`](02-instance-Module.Flat-Amax-Bmax-and-2-more.md#frag-cba3dd55), [`testToPdReduction`](08-testToPdReduction.md#frag-1ea87536)</sub>
+<sub>`frag:e438270e` · L258–264 · uses [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`OC`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc), [`Comparison.restrict`](../../Descent/TestCategory.lean/12-HasFlatBaseChange-and-6-more.md#frag-c38d1f6e), [`crysThickening`](06-crysThickening.md#frag-4d52c2d1), [`crysPeriodCoeff`](02-instance-Module.Flat-Amax-Bmax-and-2-more.md#frag-cba3dd55), [`testToPdReduction`](08-testToPdReduction.md#frag-1ea87536), [`Comparison.IsBijectiveOn`](../../../General/Geometry/EtaleCharts.lean/57-Comparison.IsBijectiveOn.md#frag-db3aded2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

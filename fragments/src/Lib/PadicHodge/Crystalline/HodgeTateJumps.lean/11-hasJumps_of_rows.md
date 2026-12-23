@@ -39,6 +39,7 @@ content_hash: 9fed387a3817
 - [`nearOne`, `χ`](../Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`HasJumps`](../Basic.lean/12-jump-and-2-more.md#frag-9101e40a) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`hodgeTateMaps`](../Basic.lean/11-hodgeTateMaps.md#frag-2b075868) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`intGL.toMatrix`](../../../General/Groups/CongruenceSubgroups.lean/13-intGL.toMatrix.md#frag-7eb650cc) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`evalOnBasis`](../HodgeTateForms.lean/02-evalOnBasis-and-1-more.md#frag-1f73b894) · `src/Lib/PadicHodge/Crystalline/HodgeTateForms.lean`
 - [`mem_hodgeTateMaps_of_span`](../HodgeTateForms.lean/04-mem_hodgeTateMaps_of_span.md#frag-e9d7cd99) · `src/Lib/PadicHodge/Crystalline/HodgeTateForms.lean`
 - [`hasJumps_of_basis`](../HodgeTateForms.lean/08-hasJumps_of_basis.md#frag-8e5b17bb) · `src/Lib/PadicHodge/Crystalline/HodgeTateForms.lean`
@@ -75,7 +76,7 @@ lemma hasJumps_of_rows {γ : R →ₐ[ℤ_[p]] ℂ_[p]} (Q : GL ι ℂ_[p]) (k :
     ∃ b : Basis ι ℂ_[p] (T →ₛₗ[(γ : R →+* ℂ_[p])] ℂ_[p]),
       (∀ i : ι, b i ∈ hodgeTateMaps ρ γ (k i)) ∧ ∀ i l : ι, b i (e l) = Q i l := by
 ```
-<sub>`frag:d40550c3` · L342–353 · uses [`nearOne`](../Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`χ`](../Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`HasJumps`](../Basic.lean/12-jump-and-2-more.md#frag-9101e40a), [`hodgeTateMaps`](../Basic.lean/11-hodgeTateMaps.md#frag-2b075868)</sub>
+<sub>`frag:d40550c3` · L342–353 · uses [`nearOne`](../Basic.lean/08-fragment-and-1-more.md#frag-eb0b93f2), [`χ`](../Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`HasJumps`](../Basic.lean/12-jump-and-2-more.md#frag-9101e40a), [`hodgeTateMaps`](../Basic.lean/11-hodgeTateMaps.md#frag-2b075868), [`intGL.toMatrix`](../../../General/Groups/CongruenceSubgroups.lean/13-intGL.toMatrix.md#frag-7eb650cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +112,7 @@ TODO(agent): one line saying what this block is.
     simpa [h_val, mul_apply, mul_comm] using hg i l
   exact ⟨hasJumps_of_basis (F := .of_basis e) h_mem, b, h_mem, h_val⟩
 ```
-<sub>`frag:2dada78f` · L355–370 · uses [`evalOnBasis`](../HodgeTateForms.lean/02-evalOnBasis-and-1-more.md#frag-1f73b894), [`hodgeTateMaps`](../Basic.lean/11-hodgeTateMaps.md#frag-2b075868), [`mem_hodgeTateMaps_of_span`](../HodgeTateForms.lean/04-mem_hodgeTateMaps_of_span.md#frag-e9d7cd99), [`hasJumps_of_basis`](../HodgeTateForms.lean/08-hasJumps_of_basis.md#frag-8e5b17bb)</sub>
+<sub>`frag:2dada78f` · L355–370 · uses [`evalOnBasis`](../HodgeTateForms.lean/02-evalOnBasis-and-1-more.md#frag-1f73b894), [`hodgeTateMaps`](../Basic.lean/11-hodgeTateMaps.md#frag-2b075868), [`mem_hodgeTateMaps_of_span`](../HodgeTateForms.lean/04-mem_hodgeTateMaps_of_span.md#frag-e9d7cd99), [`hasJumps_of_basis`](../HodgeTateForms.lean/08-hasJumps_of_basis.md#frag-8e5b17bb), [`intGL.toMatrix`](../../../General/Groups/CongruenceSubgroups.lean/13-intGL.toMatrix.md#frag-7eb650cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

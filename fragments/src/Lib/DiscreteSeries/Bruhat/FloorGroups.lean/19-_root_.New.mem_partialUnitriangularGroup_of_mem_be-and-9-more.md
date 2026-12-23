@@ -56,9 +56,11 @@ content_hash: 51f31bfe064a
 **Source:** [`src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean` L350–406](../../../../../../src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean#L350-L406) · **File overview:** [FloorGroups.lean](README.md)
 
 **Depends on:**
+- [`Shape.Form.G`, `Shape.Form.besselU`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`mem_partialUnitriangularGroup`](15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-60ef0879)
 - [`mem_besselU`](../../../General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-aff91f5c) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
-- [`Shape.Form.besselU`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`_root_.New.Shape.Form.unipotentBelow`, `_root_.New.Shape.Form.floorGroup`](11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-2e9110de)
 - [`_root_.New.Shape.Form.partialUnitriangularGroup`](12-_root_.New.Shape.Form.partialUnitriangularGroup.md#frag-d0c7de2c)
 - [`mem_floorGroup`](13-mem_floorGroup.md#frag-065e3ac3)
@@ -89,11 +91,16 @@ content_hash: 51f31bfe064a
 - [`ratTriangle_eq_sum`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/15-ratTriangle_eq_sum.md#frag-90f7226b) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
 - [`translateByClassReps_mem_besselS`](../../../../New/Spanning/Unfolding/SquareExpansion.lean/11-translateByClassReps_mem_besselS.md#frag-a7ba4056) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
 - [`unipotentChar_ratToFin_mul`](../../../../New/Spanning/Unfolding/TermStructure.lean/51-unipotentChar_ratToFin_mul.md#frag-27316967) · `src/New/Spanning/Unfolding/TermStructure.lean`
+- [`big_cell_factors_unique`](../BigCell.lean/14-big_cell_factors_unique.md#frag-dfcf183c) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 - [`existsUnique_prod_of_mem_besselU`](../FloorMeasures.lean/20-existsUnique_prod_of_mem_besselU.md#frag-cd2f91ac) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`partialCorrelation_mul_left`](../../../../New/Spanning/Frames/Correlations.lean/27-partialCorrelation_mul_left.md#frag-615d49d2) · `src/New/Spanning/Frames/Correlations.lean`
 - [`gaugesDifferLe_last_quotient_of_close`](../../../../New/Spanning/Frames/Depth.lean/31-gaugesDifferLe_last_quotient_of_close.md#frag-ff66040d) · `src/New/Spanning/Frames/Depth.lean`
 - [`ascConv_heisenbergMeasure_eq_besselHaar`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/10-ascConv_heisenbergMeasure_eq_besselHaar.md#frag-733934de) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`ascConv_mconv_unitaryLevel_coset`](../../../../New/Spanning/Frames/StandardLevel.lean/32-ascConv_mconv_unitaryLevel_coset.md#frag-5275e25e) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`IsFillingData.classes_eq_and_eq_of_inv_mul_mem_congruenceSubgroup`](../../../../New/Spanning/MainTerm/SiegelTopBound.lean/17-IsFillingData.classes_eq_and_eq_of_inv_mul_mem_congruenceSub.md#frag-5fb6cf7c) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`New.besselU_dense`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/40-New.besselU_dense.md#frag-c7ebc1bb) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`exists_mem_besselU_frameMatrix_eq_one_add_row`](../../Bessel/Basic.lean/06-exists_mem_besselU_frameMatrix_eq_one_add_row.md#frag-55133e82) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`exists_eq_mul_floorWeyl_mul_of_mem_intGL`](../BigCell.lean/10-exists_eq_mul_floorWeyl_mul_of_mem_intGL.md#frag-b3507e3c) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 - [`unipotentMass_mul_inner_besselVector`](../../../../New/Spanning/Frames/BesselVector.lean/25-unipotentMass_mul_inner_besselVector.md#frag-db291112) · `src/New/Spanning/Frames/BesselVector.lean`
 - [`Gauge.isPairingKernel_frameCorrelation`](../../../../New/Spanning/Frames/Densities.lean/16-Gauge.isPairingKernel_frameCorrelation.md#frag-f08aa4dc) · `src/New/Spanning/Frames/Densities.lean`
 - [`exists_heisenbergElem_mem_floorGroup`](../FloorMeasures.lean/10-exists_heisenbergElem_mem_floorGroup.md#frag-10a505c8) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
@@ -146,7 +153,7 @@ TODO(agent): one line saying what this block is.
     g ∈ partialUnitriangularGroup l :=
   mem_partialUnitriangularGroup.2 fun i j h_level _ ↦ mem_besselU.1 hg i j h_level
 ```
-<sub>`frag:6b2d27f5` · L350–353 · uses [`mem_partialUnitriangularGroup`](15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-60ef0879), [`mem_besselU`](../../../General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-aff91f5c)</sub>
+<sub>`frag:6b2d27f5` · L350–353 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`mem_partialUnitriangularGroup`](15-apply_eq_one_apply_of_mem_floorGroup-and-3-more.md#frag-60ef0879), [`mem_besselU`](../../../General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-aff91f5c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -170,7 +177,7 @@ lemma unipotentBelow_eq_besselU (hl : 𝔰.ϱ ≤ l) : unipotentBelow l = T.bess
   ext
   grind [mem_besselU]
 ```
-<sub>`frag:b5e9cea4` · L356–359 · uses [`Shape.Form.besselU`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5)</sub>
+<sub>`frag:b5e9cea4` · L356–359 · uses [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.besselU`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -195,7 +202,7 @@ TODO(agent): one line saying what this block is.
 lemma unipotentBelow_le_besselU : unipotentBelow l ≤ T.besselU := by
   grind [mem_besselU, IsConcreteLE.le_iff]
 ```
-<sub>`frag:fab46bbe` · L362–366 · uses [`Shape.Form.besselU`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5), [`mem_besselU`](../../../General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-aff91f5c)</sub>
+<sub>`frag:fab46bbe` · L362–366 · uses [`Shape.Form.besselU`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`mem_besselU`](../../../General/LinearAlgebra/IntegralLattices.lean/32-mem_besselU-and-6-more.md#frag-aff91f5c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -219,7 +226,7 @@ lemma unipotentBelow_le_partialUnitriangularGroup :
     T.unipotentBelow j ≤ partialUnitriangularGroup l :=
   fun _ hg ↦ mem_partialUnitriangularGroup_of_mem_besselU (unipotentBelow_le_besselU hg)
 ```
-<sub>`frag:c17b8b79` · L369–372 · uses [`_root_.New.Shape.Form.unipotentBelow`](11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-2e9110de), [`_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](#frag-6b2d27f5), [`unipotentBelow_le_besselU`](#frag-fab46bbe)</sub>
+<sub>`frag:c17b8b79` · L369–372 · uses [`_root_.New.Shape.Form.unipotentBelow`](11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-2e9110de), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`_root_.New.mem_partialUnitriangularGroup_of_mem_besselU`](#frag-6b2d27f5), [`unipotentBelow_le_besselU`](#frag-fab46bbe)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -242,7 +249,7 @@ TODO(agent): one line saying what this block is.
 lemma unipotentBelow_le_succ : T.unipotentBelow j ≤ unipotentBelow (j + 1) := by
   grind [IsConcreteLE.le_iff]
 ```
-<sub>`frag:f77f9d09` · L375–377 · uses [`_root_.New.Shape.Form.unipotentBelow`](11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-2e9110de)</sub>
+<sub>`frag:f77f9d09` · L375–377 · uses [`_root_.New.Shape.Form.unipotentBelow`](11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-2e9110de), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -265,7 +272,7 @@ TODO(agent): one line saying what this block is.
 lemma partialUnitriangularGroup_anti : Antitone T.partialUnitriangularGroup := by
   grind [IsConcreteLE.le_iff, Antitone]
 ```
-<sub>`frag:e4eda5e6` · L380–382 · uses [`_root_.New.Shape.Form.partialUnitriangularGroup`](12-_root_.New.Shape.Form.partialUnitriangularGroup.md#frag-d0c7de2c)</sub>
+<sub>`frag:e4eda5e6` · L380–382 · uses [`_root_.New.Shape.Form.partialUnitriangularGroup`](12-_root_.New.Shape.Form.partialUnitriangularGroup.md#frag-d0c7de2c), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -288,7 +295,7 @@ TODO(agent): one line saying what this block is.
 lemma floorGroup_anti : Antitone T.floorGroup := by
   grind [IsConcreteLE.le_iff, Antitone]
 ```
-<sub>`frag:de3f7a22` · L385–387 · uses [`_root_.New.Shape.Form.floorGroup`](11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-bfb03d0f)</sub>
+<sub>`frag:de3f7a22` · L385–387 · uses [`_root_.New.Shape.Form.floorGroup`](11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-bfb03d0f), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -310,7 +317,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma floorGroup_zero : T.floorGroup 0 = ⊤ := by grind [IsConcreteLE.le_iff]
 ```
-<sub>`frag:ef84e900` · L390–391 · uses [`_root_.New.Shape.Form.floorGroup`](11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-bfb03d0f)</sub>
+<sub>`frag:ef84e900` · L390–391 · uses [`_root_.New.Shape.Form.floorGroup`](11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-bfb03d0f), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -335,7 +342,7 @@ lemma floorGroup_eq_bot (hl : 𝔰.ϱ + 2 ≤ l) : T.floorGroup l = ⊥ := by
   ext i j
   exact mem_floorGroup.1 hg i j (by grind [floorOf_level_cases j])
 ```
-<sub>`frag:1ec6d830` · L394–398 · uses [`_root_.New.Shape.Form.floorGroup`](11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-bfb03d0f), [`mem_floorGroup`](13-mem_floorGroup.md#frag-065e3ac3), [`floorOf_level_cases`](04-floorOf_level_cases-and-2-more.md#frag-fac7bdd5)</sub>
+<sub>`frag:1ec6d830` · L394–398 · uses [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`_root_.New.Shape.Form.floorGroup`](11-_root_.New.Shape.Form.floorGroup-and-2-more.md#frag-bfb03d0f), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`mem_floorGroup`](13-mem_floorGroup.md#frag-065e3ac3), [`floorOf_level_cases`](04-floorOf_level_cases-and-2-more.md#frag-fac7bdd5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -361,7 +368,7 @@ lemma partialUnitriangularGroup_add_two_eq_besselU :
   ext
   grind [mem_besselU]
 ```
-<sub>`frag:c563c8f6` · L401–406 · uses [`Shape.Form.besselU`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5)</sub>
+<sub>`frag:c563c8f6` · L401–406 · uses [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.besselU`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-3d88acf5), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: a5688727a2e6
 
 **Depends on:**
 - [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`descConv_add`](52-descConv_add.md#frag-0d6a7883)
@@ -116,7 +118,7 @@ def descConv : ℕ → ℕ → Measure T.G
   | _, 0 => dirac 1
   | a, i + 1 => descConv (a + 1) i ∗ₘ σ a
 ```
-<sub>`frag:8dbe9999` · L905–911 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4)</sub>
+<sub>`frag:8dbe9999` · L905–911 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -141,7 +143,7 @@ def ascConv : ℕ → Measure T.G
   | 0 => dirac 1
   | j + 1 => ascConv j ∗ₘ σ j
 ```
-<sub>`frag:8cb413c4` · L914–918 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4)</sub>
+<sub>`frag:8cb413c4` · L914–918 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -162,7 +164,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 instance (a i : ℕ) : SFinite (descConv σ a i) := by fun_induction descConv <;> infer_instance
 ```
-<sub>`frag:a8cdadfd` · L921–921 · uses [`descConv`](#frag-8dbe9999)</sub>
+<sub>`frag:a8cdadfd` · L921–921 · uses [`descConv`](#frag-8dbe9999), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -183,7 +185,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 instance : SFinite (ascConv σ j) := by fun_induction ascConv <;> infer_instance
 ```
-<sub>`frag:19b8dfe7` · L924–924 · uses [`ascConv`](#frag-8cb413c4)</sub>
+<sub>`frag:19b8dfe7` · L924–924 · uses [`ascConv`](#frag-8cb413c4), [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -42,6 +42,8 @@ content_hash: 55cbbc662a98
 
 **Used by:**
 - [`IsIdempotentKernel.integral_mul_conj_translate`](19-IsIdempotentKernel.integral_mul_conj_translate.md#frag-8f19793f)
+- [`IsIdempotentKernel.integral_inner_convolve_mul`](24-IsIdempotentKernel.integral_inner_convolve_mul.md#frag-4bae5e59)
+- [`IsIdempotentKernel.enorm_integral_convolve_sq_le`](26-IsIdempotentKernel.enorm_integral_convolve_sq_le.md#frag-fd2bde71)
 - [`IsBoundedMeasurable.lintegral_sq_convolve_convolve_le`](29-IsBoundedMeasurable.lintegral_sq_convolve_convolve_le.md#frag-7b9a2df6)
 <!-- /frag:links -->
 

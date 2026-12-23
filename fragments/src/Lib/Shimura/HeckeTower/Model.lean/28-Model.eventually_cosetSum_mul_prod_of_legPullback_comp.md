@@ -150,7 +150,7 @@ TODO(agent): one line saying what this block is.
               (MonoidAlgebra.of k' (GL n (𝔸f E)) g) := by
           simpa [tauHecke, cosetSum, cosetFn, heckeSum] using congrArg Ψ h_leg
 ```
-<sub>`frag:8da22098` · L688–730 · uses [`Model.cosetSum`](../HeckeData.lean/06-Model.cosetSum.md#frag-c8669425), [`cosetFn`](../HeckeData.lean/04-cosetFn.md#frag-e8c5cfe4), [`tauHecke`](23-tauHecke.md#frag-400edc6f), [`spanOn`](../HeckeData.lean/02-spanOn.md#frag-45d16a39), [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`spanOn.mul`](../HeckeData.lean/09-spanOn.mul.md#frag-ea43f69a), [`heckeSum_mem_heckeAlgebra`](22-heckeSum_mem_heckeAlgebra.md#frag-0339d988), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) +5 more</sub>
+<sub>`frag:8da22098` · L688–730 · uses [`Model.cosetSum`](../HeckeData.lean/06-Model.cosetSum.md#frag-c8669425), [`cosetFn`](../HeckeData.lean/04-cosetFn.md#frag-e8c5cfe4), [`tauHecke`](23-tauHecke.md#frag-400edc6f), [`spanOn`](../HeckeData.lean/02-spanOn.md#frag-45d16a39), [`GUPlus`](../../Uniformisation/AdelicFrames.lean/07-GUPlus.md#frag-01d21776), [`spanOn.mul`](../HeckeData.lean/09-spanOn.mul.md#frag-ea43f69a), [`heckeSum_mem_heckeAlgebra`](22-heckeSum_mem_heckeAlgebra.md#frag-0339d988), [`New.Variety.Model`](02-New.Variety.Model.md#frag-fbf5c99a) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

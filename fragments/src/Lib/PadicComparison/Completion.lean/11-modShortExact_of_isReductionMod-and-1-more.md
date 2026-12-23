@@ -41,13 +41,16 @@ content_hash: 29d4fadc2210
 - [`IsReductionMod`](../Descent/TestCategory.lean/26-perfectRing_locConstAlg-and-3-more.md#frag-71a390a8) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`ModShortExact`](09-ModShortExact.md#frag-88b4418d)
 - [`modShortExact_of_isSMulRegular_of_isReductionMod`](10-modShortExact_of_isSMulRegular_of_isReductionMod.md#frag-0dbe9f6b)
-- [`H`, `H.push`](../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`moduleCoeff`](../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`AbFunctor`](../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`H`, `H.push`](../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
 - [`exists_ellAdicCoeff_modShortExact_pow`](../../Cohomology/Etale/EllAdicCohomology.lean/08-exists_ellAdicCoeff_modShortExact_pow.md#frag-4a09a05e) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
 - [`exists_ellAdicCoeff_modShortExact`](../../Cohomology/Etale/EllAdicCohomology.lean/09-exists_ellAdicCoeff_modShortExact.md#frag-17381271) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
 - [`CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff`](../Primitive/PeriodCoefficients.lean/11-CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff.md#frag-d1f4ab1a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`finite_H_ellAdicCoeff`](../../Cohomology/Etale/EllAdicCohomology.lean/10-finite_H_ellAdicCoeff.md#frag-dedf90e9) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
+- [`ellAdicCohom.continuous_galoisAction`](../Primitive/ComparisonTheorem.lean/12-ellAdicCohom.continuous_galoisAction.md#frag-dda74c4c) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-ff42d016"></a>
@@ -92,7 +95,7 @@ lemma ModShortExact.exists_smul_eq_of_push_eq_zero (h_exact : ModShortExact a q)
   obtain ⟨zero_comp, h_short⟩ := h_exact
   exact x.covariant_sequence_exact₂ N h_short hx
 ```
-<sub>`frag:93a7ba54` · L263–268 · uses [`ModShortExact`](09-ModShortExact.md#frag-88b4418d), [`H`](../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`moduleCoeff`](../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`H.push`](../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-ff6e04ec)</sub>
+<sub>`frag:93a7ba54` · L263–268 · uses [`ModShortExact`](09-ModShortExact.md#frag-88b4418d), [`moduleCoeff`](../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c), [`AbFunctor`](../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`H`](../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-9f2eca1b), [`H.push`](../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-ff6e04ec)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

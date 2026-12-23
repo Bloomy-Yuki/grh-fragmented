@@ -38,6 +38,7 @@ content_hash: 2387f93ab337
 **Depends on:**
 - [`IsFreeEntry`](11-IsFreeEntry0-and-1-more.md#frag-ebc620d2)
 - [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`coe_embedH`](21-coe_embedH.md#frag-646a2d7e)
@@ -97,7 +98,7 @@ def actOnCols {m : Type*} [Fintype m] (C : Matrix 𝔰.BesselIndex m ℂ) (h : M
     Matrix 𝔰.BesselIndex 𝔰.BesselIndex ℂ :=
   1 - C * Cᴴ + C * h * Cᴴ
 ```
-<sub>`frag:1ddee29d` · L342–346 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
+<sub>`frag:1ddee29d` · L342–346 · uses [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

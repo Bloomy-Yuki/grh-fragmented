@@ -38,6 +38,8 @@ content_hash: 1340ff865fec
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`EdgeTuple`, `edgeMatrixCountBound`, `tuplesOn`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`last`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-30a3e58d) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
@@ -64,6 +66,7 @@ content_hash: 1340ff865fec
 - [`U.block`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-5aa2980e) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`gridDiagEquiv`](../../../UpperBound/Objects/Parameters.lean/15-gridDiagEquiv.md#frag-ca8d00d5) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`IsPathDatum.sum_lastPathPairing_omega_invariant`](32-IsPathDatum.sum_lastPathPairing_omega_invariant.md#frag-cb2535f2)
+- [`IsJointlyInvariant.sum_chain_mem_nsmul`](../../../UpperBound/Objects/LiftChains.lean/16-IsJointlyInvariant.sum_chain_mem_nsmul.md#frag-7346aeb9) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`exists_linearMap_chain_eq_apply_pure`](../../../UpperBound/Objects/LiftChains.lean/07-exists_linearMap_chain_eq_apply_pure.md#frag-0b267cba) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`classIntegral`](../../../../Lib/Adelic/Hecke/ClassSums.lean/04-classIntegral.md#frag-5ea8fbba) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`classIntegral_sum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/22-classIntegral_sum.md#frag-168773f2) · `src/Lib/Adelic/Hecke/ClassSums.lean`
@@ -71,6 +74,7 @@ content_hash: 1340ff865fec
 - [`card_tuplesOn_edges_le`](../PathData.lean/45-card_tuplesOn_edges_le.md#frag-dd41f3df) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`classIntegral_mem_nsmul`](../../../../Lib/Adelic/Hecke/ClassSums.lean/14-card_classes_eq_classSum-and-1-more.md#frag-3ee4c418) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`IsPathDatum.sum_lastPathPairing_mul_level`](34-IsPathDatum.sum_lastPathPairing_mul_level.md#frag-6a8ef583)
+- [`mul_mem_nsmul`](../PathData.lean/30-mul_mem_nsmul.md#frag-c7c752b1) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 
 **Used by:**
 - [`exists_mul_lastPathPeriod_mem_embValRing`](../SpanningForms.lean/08-exists_mul_lastPathPeriod_mem_embValRing.md#frag-37bb4397) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
@@ -138,7 +142,7 @@ theorem exists_lastPathPeriod_mem_smul_norm_le {ϑ : D.MFoldTwist} {N : ℕ} {Ψ
       (L * ∏ z : Bool, ∏ j ∈ range (D.m + (!z).toNat),
         Nat.card (StdClasses (lastPathLevel ϑ z j))) • {a : ℂ | ‖σ (M * a)‖ ≤ R} := by
 ```
-<sub>`frag:fb801df6` · L944–972 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71), [`last`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-30a3e58d), [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8), [`FixedByOuterLevels`](27-lastPathKernel-and-4-more.md#frag-48cc2137), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) +11 more</sub>
+<sub>`frag:fb801df6` · L944–972 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`IsPathDatum`](../PathData.lean/32-IsPathDatum.md#frag-82b3fd71), [`last`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-30a3e58d), [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8), [`FixedByOuterLevels`](27-lastPathKernel-and-4-more.md#frag-48cc2137) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -244,7 +248,7 @@ TODO(agent): one line saying what this block is.
 
 end LastPathPairingTerms
 ```
-<sub>`frag:d4816b52` · L974–1059 · uses [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`tuplesOn`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-7e697bf2), [`last`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-30a3e58d), [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`lastPathLevel`](24-lastPathLevel.md#frag-38fec8f9), [`New.TensorChain`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-3f6c5cae), [`LastPathFiniteDatum`](14-LastPathVector-and-3-more.md#frag-f430748d), [`pure`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-53f5f5de) +29 more</sub>
+<sub>`frag:d4816b52` · L974–1059 · uses [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`tuplesOn`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-7e697bf2), [`last`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-30a3e58d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`lastPathLevel`](24-lastPathLevel.md#frag-38fec8f9), [`New.TensorChain`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-3f6c5cae) +33 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

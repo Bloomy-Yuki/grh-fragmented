@@ -38,12 +38,15 @@ content_hash: 79793d30dbb2
 **Depends on:**
 - [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a) · `src/Lib/General/Algebra/AdicCompletion.lean`
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`artinMap`](../../../../Lib/ClassField/Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`_root_.New.Data.TameChar.invAvatar`](../../GaloisRepresentations/SelmerHypotheses.lean/09-_root_.New.Data.TameChar.invAvatar.md#frag-c9f30245) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`avatar_apply_of_artinMap_eq`](../../../../Lib/PadicHodge/Characters.lean/04-continuous_avatar-and-1-more.md#frag-a54f0345) · `src/Lib/PadicHodge/Characters.lean`
+- [`toAlgebraic`](../../../../Lib/ClassField/Avatar/HeckeBaseChange.lean/09-toAlgebraic.md#frag-973a6519) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
 - [`IsHeckeOfType.toAlgebraic`](../../../../Lib/ClassField/HeckeCharacter/AlgebraicValues.lean/09-IsHeckeOfType.toAlgebraic.md#frag-af5ebf62) · `src/Lib/ClassField/HeckeCharacter/AlgebraicValues.lean`
 - [`AlgHeckeChar.character`, `AlgHeckeChar.infinityType`](../../../../Lib/ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-e3ddaf72) · `src/Lib/ClassField/Local/ArtinMap.lean`
 
@@ -76,7 +79,7 @@ lemma invAvatar_eq_of_artinMap_eq {τ : D.TameChar} {x : (𝔸f D.E)ˣ} {g : Abs
   refine (AlgHeckeChar.avatar_apply_of_artinMap_eq _ hx).trans ?_
   simp [toAlgebraic, IsHeckeOfType.toAlgebraic, AlgHeckeChar.character, AlgHeckeChar.infinityType]
 ```
-<sub>`frag:8f14953e` · L439–450 · uses [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`artinMap`](../../../../Lib/ClassField/Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21), [`_root_.New.Data.TameChar.invAvatar`](../../GaloisRepresentations/SelmerHypotheses.lean/09-_root_.New.Data.TameChar.invAvatar.md#frag-c9f30245), [`avatar_apply_of_artinMap_eq`](../../../../Lib/PadicHodge/Characters.lean/04-continuous_avatar-and-1-more.md#frag-a54f0345) +3 more</sub>
+<sub>`frag:8f14953e` · L439–450 · uses [`PadicIso`](../../../../Lib/General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-7bb1694a), [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`AbsGal`](../../GaloisRepresentations/SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-17e7a719), [`artinMap`](../../../../Lib/ClassField/Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

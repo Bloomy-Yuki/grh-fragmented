@@ -42,6 +42,7 @@ content_hash: 1d6a04d24629
 - [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`vacElem`, `𝒮`, `dataInner`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`dataInner_finHeisenbergOp_vacElem_vacElem`](24-dataInner_finHeisenbergOp_vacElem_vacElem.md#frag-9dc52aed)
+- [`conj_modelInner`](../HeisenbergModel.lean/24-modelInner_apply-and-1-more.md#frag-8dc8d1ef) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`dataInner_finHeisenbergOp`](04-dataInner_finHeisenbergOp-and-4-more.md#frag-5e558ce0)
 - [`eq_zero_of_dataInner_self`](../AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-f6df22e5) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
@@ -106,7 +107,7 @@ TODO(agent): one line saying what this block is.
   refine sub_eq_zero.mp (V.eq_zero_of_dataInner_self ?_)
   simp [h_left, h_right, h_self]
 ```
-<sub>`frag:4abf3e7d` · L501–510 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`dataInner`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`dataInner_finHeisenbergOp_vacElem_vacElem`](24-dataInner_finHeisenbergOp_vacElem_vacElem.md#frag-9dc52aed), [`dataInner_finHeisenbergOp`](04-dataInner_finHeisenbergOp-and-4-more.md#frag-5e558ce0), [`eq_zero_of_dataInner_self`](../AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-f6df22e5)</sub>
+<sub>`frag:4abf3e7d` · L501–510 · uses [`𝒮`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`finHeisenbergOp`](../AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8), [`vacElem`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-d77d55bf), [`dataInner`](../AdelicRepresentation.lean/12-S-and-9-more.md#frag-9e32be34), [`dataInner_finHeisenbergOp_vacElem_vacElem`](24-dataInner_finHeisenbergOp_vacElem_vacElem.md#frag-9dc52aed), [`conj_modelInner`](../HeisenbergModel.lean/24-modelInner_apply-and-1-more.md#frag-8dc8d1ef), [`dataInner_finHeisenbergOp`](04-dataInner_finHeisenbergOp-and-4-more.md#frag-5e558ce0), [`eq_zero_of_dataInner_self`](../AdelicRepresentation.lean/17-dataInner_apply-and-8-more.md#frag-f6df22e5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

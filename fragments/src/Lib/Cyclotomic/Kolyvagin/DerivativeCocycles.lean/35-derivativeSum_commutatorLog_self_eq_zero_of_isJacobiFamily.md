@@ -38,11 +38,11 @@ content_hash: b40edbdd2952
 
 **Depends on:**
 - [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2) · `src/Lib/Cyclotomic/Stickelberger.lean`
-- [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a)
+- [`ClosurePlace`, `DiscreteUnits`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a)
 - [`commutatorLog`](19-commutatorLog.md#frag-f59639f1)
 - [`rootPowHom`](../../../ClassField/Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
-- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`rootPowHom_commutatorLog_of_isJacobiFamily`](29-rootPowHom_commutatorLog_of_isJacobiFamily.md#frag-7cc2d929)
 - [`derivativeSum_congr`](16-derivativeSum_congr.md#frag-9ef124fa)
 
@@ -73,7 +73,7 @@ private lemma derivativeSum_commutatorLog_self_eq_zero_of_isJacobiFamily
       map_zero]
   rw [derivativeSum_congr hM hI_dvd (fun _ _ ↦ rfl) (G' := 0) h_exponent_zero, map_zero]
 ```
-<sub>`frag:7811ed7a` · L856–868 · uses [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2), [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`commutatorLog`](19-commutatorLog.md#frag-f59639f1), [`rootPowHom`](../../../ClassField/Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`rootPowHom_commutatorLog_of_isJacobiFamily`](29-rootPowHom_commutatorLog_of_isJacobiFamily.md#frag-7cc2d929), [`derivativeSum_congr`](16-derivativeSum_congr.md#frag-9ef124fa)</sub>
+<sub>`frag:7811ed7a` · L856–868 · uses [`IsJacobiFamily`](../../Stickelberger.lean/09-IsJacobiFamily.md#frag-339700a2), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`QZ`](../../../ClassField/GaloisCohomology/ContinuousCocycles.lean/09-actionRep-and-7-more.md#frag-f5747a83), [`DiscreteUnits`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-1132c851), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`derivativeSum`](11-derivativeSum.md#frag-cea9f94a), [`commutatorLog`](19-commutatorLog.md#frag-f59639f1), [`rootPowHom`](../../../ClassField/Places/DecompositionCyclotomic.lean/21-rootPowHom.md#frag-c5f5f7bf) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

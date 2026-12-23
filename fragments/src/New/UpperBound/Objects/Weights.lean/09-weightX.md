@@ -37,6 +37,8 @@ content_hash: b09b85838380
 
 **Depends on:**
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`paramX`](07-firstRowExcess-and-1-more.md#frag-32220c03)
 - [`twiceBlockEntry`](04-lastEntry-and-3-more.md#frag-5bd39699)
 - [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -67,7 +69,7 @@ block `[n_j]`, where `n_j = D.n j` is the rank of `X_j`. Both `D.paramX τ` and 
 doubled, and the division by `2` is exact (`two_mul_weightX`). -/
 def weightX (j : ℕ) (τ : D.Φ) (p : ℕ) : ℤ := (D.paramX τ p - twiceBlockEntry (D.n j) p) / 2
 ```
-<sub>`frag:6673a386` · L187–190 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`paramX`](07-firstRowExcess-and-1-more.md#frag-32220c03), [`twiceBlockEntry`](04-lastEntry-and-3-more.md#frag-5bd39699), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610)</sub>
+<sub>`frag:6673a386` · L187–190 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`paramX`](07-firstRowExcess-and-1-more.md#frag-32220c03), [`twiceBlockEntry`](04-lastEntry-and-3-more.md#frag-5bd39699), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

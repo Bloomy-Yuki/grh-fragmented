@@ -37,6 +37,8 @@ content_hash: 4860acb745b3
 
 **Depends on:**
 - [`besselGroup`](09-besselGroup.md#frag-1c1be7eb)
+- [`Grading`](03-Grading.md#frag-8d1e1435)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.toUnitary`](../../../Adelic/Unitary/Defs.lean/23-G.toUnitary.md#frag-121eb792) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -45,6 +47,7 @@ content_hash: 4860acb745b3
 - [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`submatrix_inl_ratCoordMatrix_mul`](33-submatrix_inl_ratCoordMatrix_mul.md#frag-eed31321)
+- [`Space.isEmbedding_ratCoordMatrix`](14-Space.isEmbedding_ratCoordMatrix-and-2-more.md#frag-b9d1ca00)
 
 **Used by:**
 - [`adeleMatrix_besselProj`, `continuous_besselProj`, `besselProj_inclX`](35-adeleMatrix_besselProj-and-2-more.md#frag-f661e4e5)
@@ -73,7 +76,7 @@ def besselProj : Y.besselGroup →* G E (1 : X → ℤˣ) :=
     fun a b ↦ (stdSpace E X).isEmbedding_ratCoordMatrix.injective <| by
       simpa [G.adeleMatrix] using Y.submatrix_inl_ratCoordMatrix_mul a.property b.property
 ```
-<sub>`frag:b44019a5` · L606–614 · uses [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.toUnitary`](../../../Adelic/Unitary/Defs.lean/23-G.toUnitary.md#frag-121eb792), [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`submatrix_inl_ratCoordMatrix_unitary`](32-submatrix_inl_ratCoordMatrix_unitary.md#frag-7dc7e474), [`stdSpace`](../../../Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) +1 more</sub>
+<sub>`frag:b44019a5` · L606–614 · uses [`besselGroup`](09-besselGroup.md#frag-1c1be7eb), [`Grading`](03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`G.toUnitary`](../../../Adelic/Unitary/Defs.lean/23-G.toUnitary.md#frag-121eb792), [`of`](../../../General/Groups/CongruenceSubgroups.lean/23-of-and-1-more.md#frag-a0304c00), [`Space.ratCoordMatrix`](02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`submatrix_inl_ratCoordMatrix_unitary`](32-submatrix_inl_ratCoordMatrix_unitary.md#frag-7dc7e474) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

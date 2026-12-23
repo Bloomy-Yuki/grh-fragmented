@@ -40,9 +40,9 @@ content_hash: 2b715b25816f
 **Source:** [`src/Lib/PadicHodge/TateSen.lean` L463–482](../../../../../src/Lib/PadicHodge/TateSen.lean#L463-L482) · **File overview:** [TateSen.lean](README.md)
 
 **Depends on:**
+- [`BdR`](../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`hodgeFil`, `tUnit`](11-tUnit-and-1-more.md#frag-bfb76c4e)
 - [`BdRPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
-- [`BdR`](../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 
 **Used by:**
 - [`IsPotentiallyCrystalline.exists_hodge_basis`](../BlochKato.lean/06-IsPotentiallyCrystalline.exists_hodge_basis.md#frag-f4ed18ce) · `src/Lib/PadicHodge/BlochKato.lean`
@@ -87,7 +87,7 @@ TODO(agent): one line saying what this block is.
 lemma mem_hodgeFil : x ∈ hodgeFil n ↔ ∃ y : BdRPlus, y * (tUnit ^ n).val = x := by
   simp [hodgeFil, mem_span_singleton, smul_def']
 ```
-<sub>`frag:b5657278` · L463–464 · uses [`hodgeFil`](11-tUnit-and-1-more.md#frag-bfb76c4e), [`BdRPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`tUnit`](11-tUnit-and-1-more.md#frag-6c9d2943)</sub>
+<sub>`frag:b5657278` · L463–464 · uses [`BdR`](../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`hodgeFil`](11-tUnit-and-1-more.md#frag-bfb76c4e), [`BdRPlus`](../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`tUnit`](11-tUnit-and-1-more.md#frag-6c9d2943)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: 1015319d2bf8
 
 **Depends on:**
 - [`IsFrame`, `inv`](07-PointFn.pull-and-8-more.md#frag-9d63ea3f)
+- [`LineBundle`](06-LineBundle.md#frag-b1f0541f)
+- [`PointFn`](02-specMap-and-2-more.md#frag-53689701)
 - [`transition_mul_transition`](28-transition_mul_transition-and-3-more.md#frag-14737829)
 
 **Used by:**
@@ -56,7 +58,7 @@ TODO(agent): one line saying what this block is.
 lemma IsFrame.inv (hu : L.IsFrame u) :
     L.inv.IsFrame fun (i : ι) (A : CommRingCat) (t : Spec A ⟶ X) ↦ inverse (u i A t) := by
 ```
-<sub>`frag:a6b2e608` · L858–860 · uses [`IsFrame`](07-PointFn.pull-and-8-more.md#frag-9d63ea3f), [`inv`](07-PointFn.pull-and-8-more.md#frag-2a11b451)</sub>
+<sub>`frag:a6b2e608` · L858–860 · uses [`IsFrame`](07-PointFn.pull-and-8-more.md#frag-9d63ea3f), [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`inv`](07-PointFn.pull-and-8-more.md#frag-2a11b451)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +92,7 @@ TODO(agent): one line saying what this block is.
     linear_combination
       -(u j A t * inverse (u j A t)) * transition_mul_transition L hi hj - hj_inv
 ```
-<sub>`frag:12ab8f3b` · L862–875 · uses [`transition_mul_transition`](28-transition_mul_transition-and-3-more.md#frag-14737829)</sub>
+<sub>`frag:12ab8f3b` · L862–875 · uses [`PointFn`](02-specMap-and-2-more.md#frag-53689701), [`transition_mul_transition`](28-transition_mul_transition-and-3-more.md#frag-14737829), [`LineBundle`](06-LineBundle.md#frag-b1f0541f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,9 +37,12 @@ content_hash: dc8bcd39b073
 
 **Depends on:**
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`FormX`, `SourceForm`](41-SourceForm-and-2-more.md#frag-03c14f06)
 - [`ChainTensor`, `gluedTensor`](48-gluedDoubleLiftDatum-and-8-more.md#frag-5801fb3a)
 - [`ϱ`, `Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`liftInPairs`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/08-liftInPairs-and-1-more.md#frag-861422f2) · `src/Lib/General/LinearAlgebra/TensorChains.lean`
 - [`liftKernel`](45-liftKernel.md#frag-b607e60f)
 - [`Translations`](46-Translations-and-3-more.md#frag-683a2c66)
 - [`AlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
@@ -77,7 +80,7 @@ noncomputable abbrev chainOfTensor (ϑ : D.TameChar) (φ : D.FormX 0) :
     D.ChainTensor →ₗ[ℂ] D.FormX (2 * D.ϱ + 2) :=
   TensorChain.lift (TensorChain.liftInPairs fun j : ℕ ↦ (D.liftKernel ϑ j).lift) φ (D.ϱ + 1)
 ```
-<sub>`frag:30bbdd8c` · L1076–1079 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`FormX`](41-SourceForm-and-2-more.md#frag-03c14f06), [`ChainTensor`](48-gluedDoubleLiftDatum-and-8-more.md#frag-5801fb3a), [`ϱ`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`liftKernel`](45-liftKernel.md#frag-b607e60f)</sub>
+<sub>`frag:30bbdd8c` · L1076–1079 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FormX`](41-SourceForm-and-2-more.md#frag-03c14f06), [`ChainTensor`](48-gluedDoubleLiftDatum-and-8-more.md#frag-5801fb3a), [`ϱ`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a0a8baad), [`liftInPairs`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/08-liftInPairs-and-1-more.md#frag-861422f2), [`liftKernel`](45-liftKernel.md#frag-b607e60f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +105,7 @@ noncomputable def compositeLift (ϑ : D.TameChar) (Ψ : D.Translations →₀ �
     AlgForm (E := D.E) (D.Y D.m) D.columnsY (D.lastEntry D.m) :=
   restrictToYOfEq D.m_eq_two_mul_varrho_add_two (chainOfTensor ϑ φ (gluedTensor Ψ))
 ```
-<sub>`frag:80b3181a` · L1082–1086 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`Translations`](46-Translations-and-3-more.md#frag-683a2c66), [`SourceForm`](41-SourceForm-and-2-more.md#frag-75ae7b05), [`AlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a), [`columnsY`](../Weights.lean/04-lastEntry-and-3-more.md#frag-e263315d), [`lastEntry`](../Weights.lean/04-lastEntry-and-3-more.md#frag-76bc1d4d) +4 more</sub>
+<sub>`frag:80b3181a` · L1082–1086 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Translations`](46-Translations-and-3-more.md#frag-683a2c66), [`SourceForm`](41-SourceForm-and-2-more.md#frag-75ae7b05), [`AlgForm`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-22c67e64), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Y`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-7cb5cf9a) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

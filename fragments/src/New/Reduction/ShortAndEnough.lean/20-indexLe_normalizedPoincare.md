@@ -39,6 +39,8 @@ $$\operatorname{index}(y)\leq\#t\cdot\dim(\text{ramified source forms})\cdot 2f 
 
 **Depends on:**
 - [`chosenGL`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`targetForms`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac) · `src/New/UpperBound/Objects/Rows.lean`
 - [`normalizedPoincare`](11-seesawConst-and-3-more.md#frag-2e504d55)
 - [`integralRamified`](13-integralRamified.md#frag-3ab339a1)
@@ -72,7 +74,7 @@ theorem indexLe_normalizedPoincare (t : Finset D.chosenGL) {n : ℕ} {y : Fin n 
   exact TwistedLattice.indexLe_card_mul t
     (fun s _ n z ↦ D.indexLe_of_mem_image_normalizedPoincare s) hy
 ```
-<sub>`frag:935cf12a` · L404–413 · uses [`chosenGL`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`targetForms`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`normalizedPoincare`](11-seesawConst-and-3-more.md#frag-2e504d55), [`integralRamified`](13-integralRamified.md#frag-3ab339a1), [`targetLattice`](../IntegralTargetForms.lean/03-targetLattice.md#frag-441a5056), [`ramifiedSourceForms`](../../UpperBound/Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7), [`errorUnit`](../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-d5767f0a), [`indexLe_card_mul`](../Lattices/TwistedLattice.lean/15-indexLe_card_mul.md#frag-2ca3ecbd) +1 more</sub>
+<sub>`frag:935cf12a` · L404–413 · uses [`chosenGL`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`targetForms`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-0e691aac), [`normalizedPoincare`](11-seesawConst-and-3-more.md#frag-2e504d55), [`integralRamified`](13-integralRamified.md#frag-3ab339a1), [`targetLattice`](../IntegralTargetForms.lean/03-targetLattice.md#frag-441a5056), [`ramifiedSourceForms`](../../UpperBound/Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,8 +37,10 @@ content_hash: 55b4323ec594
 
 **Depends on:**
 - [`IsGoodAt`](../../ThetaModuli/PELThetaTori.lean/08-IsGoodAt.md#frag-5b7f7773) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
+- [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
 - [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
+- [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`placeTorsion`, `placeTorsionMap`](../../CongruenceRelation/KernelReduction.lean/06-placeTorsion-and-1-more.md#frag-2535d930) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
@@ -89,7 +91,7 @@ lemma finrank_le_of_placeTorsion (hw : D.IsGoodAt (RingHom.ker x.baseHom)) {V : 
         (z : ↥(placeTorsion x C)), f C z l = 0) → l = 0) :
     Module.finrank k W ≤ Fintype.card D.Index - 1 := by
 ```
-<sub>`frag:007b7479` · L438–459 · uses [`IsGoodAt`](../../ThetaModuli/PELThetaTori.lean/08-IsGoodAt.md#frag-5b7f7773), [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`placeTorsion`](../../CongruenceRelation/KernelReduction.lean/06-placeTorsion-and-1-more.md#frag-2535d930), [`placeTorsionMap`](../../CongruenceRelation/KernelReduction.lean/06-placeTorsion-and-1-more.md#frag-7cab8159), [`map`](../../../General/Geometry/PointsOfProperSchemes.lean/02-map.md#frag-57e53949) +1 more</sub>
+<sub>`frag:007b7479` · L438–459 · uses [`IsGoodAt`](../../ThetaModuli/PELThetaTori.lean/08-IsGoodAt.md#frag-5b7f7773), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`IsPullbackAlong`](../../ThetaModuli/ThetaFamilyRigidity.lean/12-IsPullbackAlong-and-1-more.md#frag-ce5e3ee4), [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`placeTorsion`](../../CongruenceRelation/KernelReduction.lean/06-placeTorsion-and-1-more.md#frag-2535d930) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -173,7 +175,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Variety
 ```
-<sub>`frag:fd299dee` · L461–524 · uses [`New.Variety.ringChar_prime_and_exists_isCoprime_of_isGoodAt_ker`](../../CongruenceRelation/KernelReduction.lean/05-New.Variety.ringChar_prime_and_exists_isCoprime_of_isGoodAt_.md#frag-68df8567), [`exists_param_pow_card_eq_zero`](../../CongruenceRelation/KernelReduction.lean/26-exists_param_pow_card_eq_zero.md#frag-9ce46511), [`exists_isLieLine`](../../CongruenceRelation/KernelReduction.lean/10-exists_isLieLine.md#frag-ee3bd82d), [`exists_local_universal_point`](03-exists_local_universal_point.md#frag-6011b1e8), [`exists_isLocalParameter`](08-exists_isLocalParameter.md#frag-1a668f44), [`exists_dual_mul_eq`](05-exists_dual_mul_eq.md#frag-538dc3f2), [`baseHom`](../../ThetaModuli/ThetaFamilyRigidity.lean/18-baseHom.md#frag-c31b9a5b), [`placeTorsionMap`](../../CongruenceRelation/KernelReduction.lean/06-placeTorsion-and-1-more.md#frag-7cab8159) +4 more</sub>
+<sub>`frag:fd299dee` · L461–524 · uses [`New.Variety.ringChar_prime_and_exists_isCoprime_of_isGoodAt_ker`](../../CongruenceRelation/KernelReduction.lean/05-New.Variety.ringChar_prime_and_exists_isCoprime_of_isGoodAt_.md#frag-68df8567), [`exists_param_pow_card_eq_zero`](../../CongruenceRelation/KernelReduction.lean/26-exists_param_pow_card_eq_zero.md#frag-9ce46511), [`exists_isLieLine`](../../CongruenceRelation/KernelReduction.lean/10-exists_isLieLine.md#frag-ee3bd82d), [`ThetaObject`](../../ThetaModuli/ThetaFamilyRigidity.lean/03-ThetaObject-and-2-more.md#frag-86d716ff), [`ThetaFamily`](../../ThetaModuli/ThetaFamilyRigidity.lean/02-ThetaFamily.md#frag-dfec03f3), [`PEL`](../../ThetaModuli/PELThetaTori.lean/03-PEL.md#frag-2cefcf8f), [`exists_local_universal_point`](03-exists_local_universal_point.md#frag-6011b1e8), [`exists_isLocalParameter`](08-exists_isLocalParameter.md#frag-1a668f44) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

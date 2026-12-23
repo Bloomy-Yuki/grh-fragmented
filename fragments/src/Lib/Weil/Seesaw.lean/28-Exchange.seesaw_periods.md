@@ -40,6 +40,7 @@ content_hash: 358ac7cbd190
 - [`Modulus`](../DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`GInf`, `G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.ModerateWeight`](../DualPair/ThetaLiftConvergence.lean/09-Space.ModerateWeight.md#frag-6ee2a14c) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`IsEdgeFamily`, `IsConjKernelPair`](04-IsConjKernelPair-and-1-more.md#frag-29573692)
 - [`Exchange.IsSeesawMatched`](27-Exchange.IsSeesawMatched.md#frag-b90ab2bc)
@@ -66,6 +67,7 @@ content_hash: 358ac7cbd190
 - [`IsEdgeFamily.isArrow_swap`](15-IsEdgeFamily.isArrow_swap.md#frag-0e46bb00)
 - [`lift_mul_right`](../DualPair/ThetaLiftConvergence.lean/10-lift_mul_right.md#frag-7b8a2add) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`pairWeil_integrated`](../DualPair/WeilAction.lean/32-pairWeil_integrated.md#frag-2c62897f) · `src/Lib/Weil/DualPair/WeilAction.lean`
+- [`coe_formLift`](../Lift.lean/32-coe_formLift-and-3-more.md#frag-067a29e7) · `src/Lib/Weil/Lift.lean`
 
 **Used by:**
 - [`isProportional_of_columnPeriod`](../../../New/Determinant/AuxiliaryForms/DiagonalTurns.lean/19-isProportional_of_columnPeriod.md#frag-313f0456) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
@@ -109,7 +111,7 @@ lemma Exchange.seesaw_periods (J : Type*) {X : J → Type}
             (modTransposedLift T' S' (a' o) Φ' (Ψ' o i) (k' !d') (l' !d') (f o i)) =
         β * c o := by
 ```
-<sub>`frag:530d2ac5` · L692–718 · uses [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`Modulus`](../DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`Space.ModerateWeight`](../DualPair/ThetaLiftConvergence.lean/09-Space.ModerateWeight.md#frag-6ee2a14c), [`IsEdgeFamily`](04-IsConjKernelPair-and-1-more.md#frag-29573692), [`Exchange.IsSeesawMatched`](27-Exchange.IsSeesawMatched.md#frag-b90ab2bc), [`Exchange.IsEdgeFamily.isConjKernelPair_target`](22-Exchange.IsEdgeFamily.isConjKernelPair_source-and-1-more.md#frag-6631f238) +3 more</sub>
+<sub>`frag:530d2ac5` · L692–718 · uses [`AutChar`](../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`Modulus`](../DualPair/Defs.lean/11-Modulus.md#frag-3acaf0aa), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.ModerateWeight`](../DualPair/ThetaLiftConvergence.lean/09-Space.ModerateWeight.md#frag-6ee2a14c), [`IsEdgeFamily`](04-IsConjKernelPair-and-1-more.md#frag-29573692), [`Exchange.IsSeesawMatched`](27-Exchange.IsSeesawMatched.md#frag-b90ab2bc) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -201,7 +203,7 @@ end New
 
 end
 ```
-<sub>`frag:0cf3dc1c` · L720–791 · uses [`IsConjKernelPair`](04-IsConjKernelPair-and-1-more.md#frag-2fb1d4bc), [`Exchange.IsEdgeFamily.isConjKernelPair_source`](22-Exchange.IsEdgeFamily.isConjKernelPair_source-and-1-more.md#frag-bed15bc1), [`fockSpace`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.hom`](../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`pairWeil`](../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) +20 more</sub>
+<sub>`frag:0cf3dc1c` · L720–791 · uses [`IsConjKernelPair`](04-IsConjKernelPair-and-1-more.md#frag-2fb1d4bc), [`Exchange.IsEdgeFamily.isConjKernelPair_source`](22-Exchange.IsEdgeFamily.isConjKernelPair_source-and-1-more.md#frag-bed15bc1), [`fockSpace`](../Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realSigns`](../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33), [`homSigns`](../DualPair/Defs.lean/02-homSigns-and-2-more.md#frag-52f122f3), [`G`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.hom`](../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +22 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

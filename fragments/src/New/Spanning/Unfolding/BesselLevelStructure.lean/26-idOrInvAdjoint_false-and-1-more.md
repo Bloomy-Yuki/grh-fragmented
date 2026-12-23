@@ -37,6 +37,8 @@ content_hash: df007d6ffe88
 
 **Depends on:**
 - [`idOrInvAdjoint`, `invAdjoint`](25-invAdjoint-and-1-more.md#frag-a1f84760)
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`intGL_map_reduceAboveM`](30-intGL_map_reduceAboveM.md#frag-12bd8308)
@@ -53,7 +55,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma idOrInvAdjoint_false : S.idOrInvAdjoint (F := F) false = 1 := rfl
 ```
-<sub>`frag:328176f4` · L552–552 · uses [`idOrInvAdjoint`](25-invAdjoint-and-1-more.md#frag-a1f84760)</sub>
+<sub>`frag:328176f4` · L552–552 · uses [`idOrInvAdjoint`](25-invAdjoint-and-1-more.md#frag-a1f84760), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -74,7 +76,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma idOrInvAdjoint_true : S.idOrInvAdjoint (F := F) true = S.invAdjoint := rfl
 ```
-<sub>`frag:e2f179cf` · L555–555 · uses [`idOrInvAdjoint`](25-invAdjoint-and-1-more.md#frag-a1f84760), [`invAdjoint`](25-invAdjoint-and-1-more.md#frag-9849ccb3)</sub>
+<sub>`frag:e2f179cf` · L555–555 · uses [`idOrInvAdjoint`](25-invAdjoint-and-1-more.md#frag-a1f84760), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`invAdjoint`](25-invAdjoint-and-1-more.md#frag-9849ccb3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

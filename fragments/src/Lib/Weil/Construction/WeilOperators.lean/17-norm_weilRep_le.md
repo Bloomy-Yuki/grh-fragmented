@@ -37,9 +37,13 @@ content_hash: 4d16343c07bf
 
 **Depends on:**
 - [`weilRep`](12-weilRep.md#frag-8d8dcc3b)
+- [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`heisenbergRep`](../HeisenbergModel.lean/18-heisenbergRep.md#frag-d04fe2e9) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`norm_integrated_flip_le`](07-norm_integrated_flip_le.md#frag-8a287026)
+- [`Rep.integrated`](../HeisenbergModel.lean/30-Rep.integrated.md#frag-c69c7eb2) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
 - [`norm_omega_le`](../AdelicRepresentation.lean/19-norm_omega_le-and-2-more.md#frag-37d6ffb3) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
@@ -64,7 +68,7 @@ lemma norm_weilRep_le : ‖weilRep A g‖ ≤ ‖he.vacElem‖ * ‖A.Δ g‖ :=
   rw [h_def, norm_smul, mul_comm]
   exact mul_le_mul_of_nonneg_right (norm_integrated_flip_le he.vacElem _) (norm_nonneg _)
 ```
-<sub>`frag:3f8703ce` · L353–360 · uses [`weilRep`](12-weilRep.md#frag-8d8dcc3b), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696), [`heisenbergRep`](../HeisenbergModel.lean/18-heisenbergRep.md#frag-d04fe2e9), [`norm_integrated_flip_le`](07-norm_integrated_flip_le.md#frag-8a287026)</sub>
+<sub>`frag:3f8703ce` · L353–360 · uses [`weilRep`](12-weilRep.md#frag-8d8dcc3b), [`MultiplierAction`](../HeisenbergModel.lean/05-MultiplierAction.md#frag-a2300dd7), [`New.Heisenberg`](../HeisenbergModel.lean/02-New.Heisenberg.md#frag-338007b4), [`vacElem`](../HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696), [`IsVacuum`](../HeisenbergModel.lean/04-IsVacuum.md#frag-81357a6a), [`heisenbergRep`](../HeisenbergModel.lean/18-heisenbergRep.md#frag-d04fe2e9), [`norm_integrated_flip_le`](07-norm_integrated_flip_le.md#frag-8a287026), [`Rep.integrated`](../HeisenbergModel.lean/30-Rep.integrated.md#frag-c69c7eb2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

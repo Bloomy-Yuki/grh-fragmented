@@ -37,7 +37,9 @@ content_hash: bc72d3aabaa5
 
 **Depends on:**
 - [`primAddChar`](31-primAddChar.md#frag-48ae9dcc)
+- [`Modulus`](11-Modulus.md#frag-3acaf0aa)
 - [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39)
+- [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`selfDualAddChar`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`generator`](18-generator.md#frag-c5fea6a4)
 - [`exists_isPrimitive_addChar`](30-exists_isPrimitive_addChar.md#frag-6c4568b7)
@@ -48,6 +50,7 @@ content_hash: bc72d3aabaa5
 - [`isAdmissibleCombination_schrodingerOp_of_reduction`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/37-isAdmissibleCombination_schrodingerOp_of_reduction.md#frag-552cf96c) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 - [`schrodingerOp_single_eq_mean_translate_projOn`](35-schrodingerOp_single_eq_mean_translate_projOn.md#frag-3a157154)
 - [`exists_triangleLift_triangleReversedLift_comm`](../../../../New/Determinant/Chain/ChainNorms.lean/11-exists_triangleLift_triangleReversedLift_comm.md#frag-16ac2058) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`exists_sum_choiceFn_eq_integral`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/15-exists_sum_choiceFn_eq_integral.md#frag-800893f4) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`sum_dataInner_traceChar_div_card`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/10-sum_dataInner_traceChar_div_card.md#frag-1c2a0771) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 <!-- /frag:links -->
 
@@ -69,7 +72,7 @@ lemma primAddChar_reduction :
     𝔪.primAddChar (𝔪.reduction x) = selfDualAddChar E (𝔪.generator⁻¹ * x) :=
   𝔪.exists_isPrimitive_addChar.choose_spec.right x
 ```
-<sub>`frag:0e82a532` · L645–652 · uses [`primAddChar`](31-primAddChar.md#frag-48ae9dcc), [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39), [`selfDualAddChar`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12), [`generator`](18-generator.md#frag-c5fea6a4), [`exists_isPrimitive_addChar`](30-exists_isPrimitive_addChar.md#frag-6c4568b7)</sub>
+<sub>`frag:0e82a532` · L645–652 · uses [`primAddChar`](31-primAddChar.md#frag-48ae9dcc), [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`reduction`](12-ResidueRing-and-5-more.md#frag-39eeed39), [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`selfDualAddChar`](../../Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-b8720c12), [`generator`](18-generator.md#frag-c5fea6a4), [`exists_isPrimitive_addChar`](30-exists_isPrimitive_addChar.md#frag-6c4568b7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +96,7 @@ in O_E/𝔪, the character x ↦ ψ′(ax) is nontrivial. -/
 lemma isPrimitive_primAddChar : 𝔪.primAddChar.IsPrimitive :=
   𝔪.exists_isPrimitive_addChar.choose_spec.left
 ```
-<sub>`frag:8d2562e2` · L655–658 · uses [`primAddChar`](31-primAddChar.md#frag-48ae9dcc), [`exists_isPrimitive_addChar`](30-exists_isPrimitive_addChar.md#frag-6c4568b7)</sub>
+<sub>`frag:8d2562e2` · L655–658 · uses [`primAddChar`](31-primAddChar.md#frag-48ae9dcc), [`Modulus`](11-Modulus.md#frag-3acaf0aa), [`exists_isPrimitive_addChar`](30-exists_isPrimitive_addChar.md#frag-6c4568b7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

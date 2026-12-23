@@ -38,6 +38,7 @@ content_hash: 702649602bcc
 
 **Depends on:**
 - [`Shape.BesselIndex`, `Shape.k`, `Shape.top`, `Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`J₁`, `frameCols`, `G₁`, `dualCols`, `isotropicCols` …](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`_root_.New.Shape.freeCols`](../../../../Lib/DiscreteSeries/Bessel/FrameFibre.lean/05-_root_.New.Shape.freeCols.md#frag-7beb4927) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
 - [`sphereMass`](10-sphereMass.md#frag-04e101c0)
@@ -88,7 +89,7 @@ theorem lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram
         (2 ^ 𝔰.ϱ)⁻¹ * sphereMass 𝔰.k (1 + (hermOfReal t 𝔰.top 𝔰.top).re) *
           ∫⁻ s : 𝔰.G₁, K (s.val.val * dualFrameOfGram (hermOfReal t)) ∂fixerHaar 𝔰 := by
 ```
-<sub>`frag:3bbcf851` · L286–298 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`_root_.New.Shape.freeCols`](../../../../Lib/DiscreteSeries/Bessel/FrameFibre.lean/05-_root_.New.Shape.freeCols.md#frag-7beb4927), [`sphereMass`](10-sphereMass.md#frag-04e101c0), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`hermOfReal`](../../../../Lib/DiscreteSeries/Haar/GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-f25100c7), [`Shape.top`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-09d1a8eb) +3 more</sub>
+<sub>`frag:3bbcf851` · L286–298 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`_root_.New.Shape.freeCols`](../../../../Lib/DiscreteSeries/Bessel/FrameFibre.lean/05-_root_.New.Shape.freeCols.md#frag-7beb4927), [`sphereMass`](10-sphereMass.md#frag-04e101c0), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`hermOfReal`](../../../../Lib/DiscreteSeries/Haar/GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-f25100c7) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -168,7 +169,7 @@ TODO(agent): one line saying what this block is.
       simp only [movedIntegrand, h_tuple]
       simp [φ_apply, re_hermOfReal_apply_self, splitLast]
 ```
-<sub>`frag:53b61b14` · L300–359 · uses [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`dualCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ada6e5f7), [`isotropicCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-7bb435d4), [`hermOfReal`](../../../../Lib/DiscreteSeries/Haar/GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-f25100c7), [`joinCol`](../../../../Lib/DiscreteSeries/Haar/GramCoordinates.lean/10-joinCol.md#frag-cbfc6846), [`splitLast`](05-splitLast.md#frag-f3106fb4), [`Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783), [`_root_.New.Shape.freeCols`](../../../../Lib/DiscreteSeries/Bessel/FrameFibre.lean/05-_root_.New.Shape.freeCols.md#frag-7beb4927) +26 more</sub>
+<sub>`frag:53b61b14` · L300–359 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.BesselIndex`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`dualCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ada6e5f7), [`isotropicCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-7bb435d4), [`hermOfReal`](../../../../Lib/DiscreteSeries/Haar/GramCoordinates.lean/16-hermOfReal-and-1-more.md#frag-f25100c7), [`joinCol`](../../../../Lib/DiscreteSeries/Haar/GramCoordinates.lean/10-joinCol.md#frag-cbfc6846), [`splitLast`](05-splitLast.md#frag-f3106fb4), [`Shape.z`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-3e2bb783) +27 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

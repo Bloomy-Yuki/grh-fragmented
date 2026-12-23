@@ -37,6 +37,7 @@ content_hash: 8369a0a14a6a
 **Source:** [`src/Lib/CM/Integrality/IntegralSections.lean` L124–149](../../../../../../src/Lib/CM/Integrality/IntegralSections.lean#L124-L149) · **File overview:** [IntegralSections.lean](README.md)
 
 **Depends on:**
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`Λ`, `θ`, `translatedX`, `translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 - [`theta_neg`](../../Sigma/ThetaSections.lean/10-theta_neg.md#frag-a9ab2ba3) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`translatedX_neg`](../../Sigma/ThetaSections.lean/12-g3_eq-and-4-more.md#frag-bafef972) · `src/Lib/CM/Sigma/ThetaSections.lean`
@@ -64,7 +65,7 @@ lemma eq_zero_of_even_of_eq_theta_pow_mul_eval {P₀ P₁ : Polynomial ℂ} (hf_
     (h_eq : ∀ z : ℂ, z + C.t ∉ C.Λ → f z = C.θ z ^ m *
       (P₀.eval (C.translatedX z) + C.translatedY z * P₁.eval (C.translatedX z))) : P₁ = 0 := by
 ```
-<sub>`frag:32239eda` · L124–128 · uses [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce)</sub>
+<sub>`frag:32239eda` · L124–128 · uses [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
       ← C.deriv_translatedX_sq hz, sq, mul_assoc, h_odd z hz, mul_zero]
   exact (mul_eq_zero_iff_left (mul_ne_zero Polynomial.X_ne_zero hQ_ne)).1 h_prod
 ```
-<sub>`frag:553fb9b8` · L130–149 · uses [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`theta_neg`](../../Sigma/ThetaSections.lean/10-theta_neg.md#frag-a9ab2ba3), [`translatedX_neg`](../../Sigma/ThetaSections.lean/12-g3_eq-and-4-more.md#frag-bafef972), [`theta_eq_zero_iff`](../../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-89dca075), [`translatedY_sub_translatedY_neg`](03-translatedY_sub_translatedY_neg.md#frag-9b950632) +2 more</sub>
+<sub>`frag:553fb9b8` · L130–149 · uses [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`theta_neg`](../../Sigma/ThetaSections.lean/10-theta_neg.md#frag-a9ab2ba3), [`translatedX_neg`](../../Sigma/ThetaSections.lean/12-g3_eq-and-4-more.md#frag-bafef972), [`theta_eq_zero_iff`](../../Sigma/ThetaSections.lean/03-theta_mem-and-3-more.md#frag-89dca075) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

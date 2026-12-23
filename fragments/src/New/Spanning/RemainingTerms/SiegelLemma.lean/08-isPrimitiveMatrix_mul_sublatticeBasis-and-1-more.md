@@ -38,10 +38,10 @@ content_hash: f09bdad40588
 **Source:** [`src/New/Spanning/RemainingTerms/SiegelLemma.lean` L182–192](../../../../../../src/New/Spanning/RemainingTerms/SiegelLemma.lean#L182-L192) · **File overview:** [SiegelLemma.lean](README.md)
 
 **Depends on:**
+- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsPrimitiveMatrix`, `HasLeftInv`, `colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6f82884e) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`sublatticeBasis`](07-sublatticeBasis.md#frag-8ecc1994)
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`finAdeleMatrix`](02-finAdeleMatrix.md#frag-44a30aad)
 
 **Used by:**
@@ -70,7 +70,7 @@ lemma isPrimitiveMatrix_mul_sublatticeBasis (hLH : L * H = 1) (V : Submodule E (
     IsPrimitiveMatrix (Ô E) (H * (sublatticeBasis hLH V).val) :=
   (sublatticeBasis hLH V).property.left
 ```
-<sub>`frag:a7b692ef` · L182–184 · uses [`IsPrimitiveMatrix`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6f82884e), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`sublatticeBasis`](07-sublatticeBasis.md#frag-8ecc1994)</sub>
+<sub>`frag:a7b692ef` · L182–184 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsPrimitiveMatrix`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6f82884e), [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`sublatticeBasis`](07-sublatticeBasis.md#frag-8ecc1994)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

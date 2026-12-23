@@ -38,6 +38,8 @@ content_hash: 02185030169c
 
 **Depends on:**
 - [`Classes`, `G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`amplitudeMajorant`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-c32711a0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`IsNear`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-c81775c9) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -64,7 +66,7 @@ TODO(agent): one line saying what this block is.
 lemma isNear_of_amplitudeMajorant_ne_zero {c c' : S.Classes} {γ : S.G E}
     (hγ : S.amplitudeMajorant .cut c c' γ ≠ 0) : S.IsNear γ := by
 ```
-<sub>`frag:01dc8a28` · L582–586 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`amplitudeMajorant`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-c32711a0), [`IsNear`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-c81775c9)</sub>
+<sub>`frag:01dc8a28` · L582–586 · uses [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`amplitudeMajorant`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-c32711a0), [`IsNear`](../../Unfolding/Terms.lean/04-termDiscNorm-and-1-more.md#frag-c81775c9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +103,7 @@ TODO(agent): one line saying what this block is.
   rw [h_integral, zero_mul] at h_schur
   exact pow_ne_zero 2 hγ (nonpos_iff_eq_zero.1 h_schur)
 ```
-<sub>`frag:ca321e05` · L588–604 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`boxCutoff`](../SchurTest.lean/02-boxCutoff-and-3-more.md#frag-96fe1ece), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`schurIntegral`](../SchurTest.lean/02-boxCutoff-and-3-more.md#frag-5929980e), [`schurWeight`](../SchurTest.lean/02-boxCutoff-and-3-more.md#frag-f0763d7a), [`amplitudeMajorant`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-c32711a0), [`amplitudeMajorant_sq_le`](../SchurTest.lean/05-amplitudeMajorant_sq_le.md#frag-ced08344)</sub>
+<sub>`frag:ca321e05` · L588–604 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`boxCutoff`](../SchurTest.lean/02-boxCutoff-and-3-more.md#frag-96fe1ece), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254), [`schurIntegral`](../SchurTest.lean/02-boxCutoff-and-3-more.md#frag-5929980e), [`schurWeight`](../SchurTest.lean/02-boxCutoff-and-3-more.md#frag-f0763d7a), [`amplitudeMajorant`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-c32711a0) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

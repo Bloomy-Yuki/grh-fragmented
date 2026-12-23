@@ -38,6 +38,7 @@ content_hash: 9624bb6ac0b8
 
 **Depends on:**
 - [`IsChartOf`](../../Kisin/Charts.lean/13-IsChartOf.md#frag-03e8c09a) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`OverGp`](../Basic.lean/02-OverGp.md#frag-ff0646e8) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Bmax`, `BdRPlus`, `BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`WittFq`](../../Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -49,12 +50,14 @@ content_hash: 9624bb6ac0b8
 - [`eq_zero_of_p_pow_amaxImage`](../../Kisin/Bicommutant.lean/02-eq_zero_of_p_pow_amaxImage.md#frag-0736f89e) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`eventually_approx_sum_extendedCoord`](../../Kisin/Bicommutant.lean/23-eventually_approx_sum_extendedCoord.md#frag-5698e186) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`exists_eq_pow_mul_of_not_forall_dvd`](../../../General/Algebra/AdicCompletion.lean/44-exists_eq_pow_mul_of_not_forall_dvd.md#frag-d2716b54) · `src/Lib/General/Algebra/AdicCompletion.lean`
+- [`ainfToBPlus`](../../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`z`](../../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`eq_zero_of_z_pow_dvd`](../../Kisin/Bicommutant.lean/29-eq_zero_of_z_pow_dvd.md#frag-f77e8459) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`bicommutant`](../../Kisin/Bicommutant.lean/06-bicommutant.md#frag-ffb2d607) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`mem_bicommutant_of_mul`](../../Kisin/Bicommutant.lean/15-mem_bicommutant_of_mul.md#frag-f576f161) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`extendedCoord_mem_bicommutant`](../../Kisin/Bicommutant.lean/14-extendedCoord_mem_bicommutant.md#frag-95212cfb) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`Lift.Chart.IsChartOf.extendedCoord_eq_mul_of_eq_mul`](07-Lift.Chart.IsChartOf.extendedCoord_eq_mul_of_eq_mul.md#frag-dfea5378)
+- [`Lift.Chart.exists_wittFq_mul_eq_of_eq_mul`](09-Lift.Chart.exists_wittFq_mul_eq_of_eq_mul.md#frag-136bcd02)
 - [`Period.exists_pow_mul_eq_wittFq_mul_of_mul_eq`](08-Period.exists_pow_mul_eq_wittFq_mul_of_mul_eq.md#frag-28f7dbfc)
 
 **Used by:**
@@ -83,7 +86,7 @@ lemma Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf (hc : c.IsChartOf 𝒥.to
     (hb' : b' ≠ 0) (h_ratio : ∀ g : Γ, b' * 𝒥.toGp g • b = toGp g • b' * b) :
     ∃ m : ℕ, ∃ w : WittFq c.f, p ^ m * b = (w : Ainf) * b' := by
 ```
-<sub>`frag:d4ba4551` · L342–351 · uses [`IsChartOf`](../../Kisin/Charts.lean/13-IsChartOf.md#frag-03e8c09a), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`WittFq`](../../Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea)</sub>
+<sub>`frag:d4ba4551` · L342–351 · uses [`IsChartOf`](../../Kisin/Charts.lean/13-IsChartOf.md#frag-03e8c09a), [`OverGp`](../Basic.lean/02-OverGp.md#frag-ff0646e8), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`WittFq`](../../Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -152,7 +155,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨w₀, w₁, hw₁, h_mul⟩ := Chart.exists_wittFq_mul_eq_of_eq_mul hγ_mem h_not_dvd h_coord
   exact exists_pow_mul_eq_wittFq_mul_of_mul_eq hab hw₁ h_mul
 ```
-<sub>`frag:afa5839b` · L353–401 · uses [`localFieldOf`](../Basic.lean/19-localFieldOf.md#frag-662c297b), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`BdR.exists_sub_mem_of_smul_sub_mem`](../../TateSen.lean/17-BdR.exists_sub_mem_of_smul_sub_mem.md#frag-9bbfc3fa), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`adicBasis`](../../Kisin/Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69), [`extendedCoord`](../../Kisin/Bicommutant.lean/11-extendedCoord.md#frag-81fdb5e9) +10 more</sub>
+<sub>`frag:afa5839b` · L353–401 · uses [`localFieldOf`](../Basic.lean/19-localFieldOf.md#frag-662c297b), [`Bmax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-1f5533b2), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`OverGp`](../Basic.lean/02-OverGp.md#frag-ff0646e8), [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`BdR.exists_sub_mem_of_smul_sub_mem`](../../TateSen.lean/17-BdR.exists_sub_mem_of_smul_sub_mem.md#frag-9bbfc3fa), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`adicBasis`](../../Kisin/Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

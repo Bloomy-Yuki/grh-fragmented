@@ -42,8 +42,9 @@ where $\mu^\flat$ and $\chi$ are fixed characters, $\upsilon$ is the splitting c
 
 **Depends on:**
 - [`Twist`](17-TameChar.normQ-and-1-more.md#frag-1e92173a)
-- [`TameChar`](16-TameChar.md#frag-2667d6c8)
 - [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`TameChar`](16-TameChar.md#frag-2667d6c8)
 - [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 - [`E`](../AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`chiZero`, `chiM`](../../../Derivatives/Field/ChosenPlaces.lean/15-chiZero-and-1-more.md#frag-7278d9d3) · `src/New/Derivatives/Field/ChosenPlaces.lean`
@@ -104,7 +105,7 @@ Twists as tame characters.
 /-- A twist is read as its tame character. -/
 instance : Coe D.Twist D.TameChar := ⟨Twist.toTameChar⟩
 ```
-<sub>`frag:4ce625ed` · L330–331 · uses [`Twist`](17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`TameChar`](16-TameChar.md#frag-2667d6c8)</sub>
+<sub>`frag:4ce625ed` · L330–331 · uses [`Twist`](17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`TameChar`](16-TameChar.md#frag-2667d6c8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -123,7 +124,7 @@ The trivial tame character.
 /-- The trivial character, as a tame character with empty set Q and trivial tame part. -/
 abbrev TameChar.one {D : Data P} : D.TameChar := Twist.toTameChar 1
 ```
-<sub>`frag:ba4e0e8a` · L334–335 · uses [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`TameChar`](16-TameChar.md#frag-2667d6c8), [`Twist`](17-TameChar.normQ-and-1-more.md#frag-1e92173a)</sub>
+<sub>`frag:ba4e0e8a` · L334–335 · uses [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`TameChar`](16-TameChar.md#frag-2667d6c8), [`Twist`](17-TameChar.normQ-and-1-more.md#frag-1e92173a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

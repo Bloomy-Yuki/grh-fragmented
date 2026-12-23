@@ -37,8 +37,11 @@ content_hash: 46fe8c7a85c5
 **Source:** [`src/Lib/Shimura/ComplexTheta/DimensionFormula.lean` L500–545](../../../../../../src/Lib/Shimura/ComplexTheta/DimensionFormula.lean#L500-L545) · **File overview:** [DimensionFormula.lean](README.md)
 
 **Depends on:**
+- [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert.thetaShiftEnd`](../AppellHumbertData.lean/30-IsAppellHumbert.thetaShiftEnd.md#frag-3c1ebfce) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsPosRiemann.isDualFamily`](../AppellHumbertData.lean/38-IsPosRiemann.isDualFamily.md#frag-3dc85d88) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`IsPosRiemann`](../AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert.thetaShift_thetaShift`](../AppellHumbertData.lean/17-IsAppellHumbert.thetaShift_thetaShift.md#frag-e11b753c) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert.thetaShift_comm`](../AppellHumbertData.lean/21-IsAppellHumbert.thetaShift_comm.md#frag-d4564194) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert.exists_mem_thetaSpace_ne_zero`](05-IsAppellHumbert.exists_mem_thetaSpace_ne_zero.md#frag-e1a769ac)
@@ -65,7 +68,7 @@ lemma IsAppellHumbert.linearIndependent_thetaShiftEnd_out :
     LinearIndependent ℂ fun q : B.dualLattice ⧸ (L.submoduleOf B.dualLattice).toAddSubgroup ↦
       hB.thetaShiftEnd q.out := by
 ```
-<sub>`frag:796e2a87` · L500–505 · uses [`IsAppellHumbert.thetaShiftEnd`](../AppellHumbertData.lean/30-IsAppellHumbert.thetaShiftEnd.md#frag-3c1ebfce)</sub>
+<sub>`frag:796e2a87` · L500–505 · uses [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsAppellHumbert.thetaShiftEnd`](../AppellHumbertData.lean/30-IsAppellHumbert.thetaShiftEnd.md#frag-3c1ebfce), [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +127,7 @@ TODO(agent): one line saying what this block is.
     iSupIndep.iInf _ fun y ↦ (conjugation y).eigenspaces_iSupIndep
   exact (indep.comp e_inj).linearIndependent _ eigen shift_ne
 ```
-<sub>`frag:8d28f98e` · L507–545 · uses [`IsPosRiemann.isDualFamily`](../AppellHumbertData.lean/38-IsPosRiemann.isDualFamily.md#frag-3dc85d88), [`IsAppellHumbert.thetaShiftEnd`](../AppellHumbertData.lean/30-IsAppellHumbert.thetaShiftEnd.md#frag-3c1ebfce), [`IsAppellHumbert.thetaShift_thetaShift`](../AppellHumbertData.lean/17-IsAppellHumbert.thetaShift_thetaShift.md#frag-e11b753c), [`IsAppellHumbert.thetaShift_comm`](../AppellHumbertData.lean/21-IsAppellHumbert.thetaShift_comm.md#frag-d4564194), [`IsAppellHumbert.exists_mem_thetaSpace_ne_zero`](05-IsAppellHumbert.exists_mem_thetaSpace_ne_zero.md#frag-e1a769ac), [`thetaShift_apply_apply`](../AppellHumbertData.lean/12-differentiable_thetaShift-and-4-more.md#frag-dba9816a)</sub>
+<sub>`frag:8d28f98e` · L507–545 · uses [`ThetaTori.LatticeForm`](../AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`IsPosRiemann.isDualFamily`](../AppellHumbertData.lean/38-IsPosRiemann.isDualFamily.md#frag-3dc85d88), [`IsPosRiemann`](../AppellHumbertData.lean/10-IsPosRiemann-and-2-more.md#frag-98ceb4fc), [`IsAppellHumbert.thetaShiftEnd`](../AppellHumbertData.lean/30-IsAppellHumbert.thetaShiftEnd.md#frag-3c1ebfce), [`IsAppellHumbert`](../AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`IsAppellHumbert.thetaShift_thetaShift`](../AppellHumbertData.lean/17-IsAppellHumbert.thetaShift_thetaShift.md#frag-e11b753c), [`IsAppellHumbert.thetaShift_comm`](../AppellHumbertData.lean/21-IsAppellHumbert.thetaShift_comm.md#frag-d4564194), [`IsAppellHumbert.exists_mem_thetaSpace_ne_zero`](05-IsAppellHumbert.exists_mem_thetaSpace_ne_zero.md#frag-e1a769ac) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -54,6 +54,7 @@ content_hash: 1fb490c72e6b
 - [`edges_last`](../LastPath.lean/29-edges_last.md#frag-002a39b0) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain`](../LastPath.lean/36-exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain.md#frag-fc929b26) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`isProportional_lastPathPeriod`](../LastPath.lean/37-isProportional_lastPathPeriod.md#frag-55abd114) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
+- [`squares`](10-squares.md#frag-d7b54218)
 - [`Turn.squares_eq`](14-Turn.squares_eq.md#frag-1a44aa1d)
 <!-- /frag:links -->
 

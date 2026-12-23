@@ -37,6 +37,7 @@ content_hash: cf21d1170318
 
 **Depends on:**
 - [`IsQuotientByElem`](05-fibreProd.snd-and-5-more.md#frag-280b854b)
+- [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)
 
 **Used by:**
 - [`H.push_bijective_of_points`](../DenseSubfunctors.lean/16-H.push_bijective_of_points.md#frag-0c5743a3) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
@@ -73,7 +74,7 @@ structure HasPartitions where
       Bijective (fun x : ι.obj A ↦ (ι.map (Y := B₁) π₁ x, ι.map (Y := B₂) π₂ x)) →
       Bijective fun x : F.obj A ↦ (F.map π₁ x, F.map π₂ x)
 ```
-<sub>`frag:387b19aa` · L279–291 · uses [`IsQuotientByElem`](05-fibreProd.snd-and-5-more.md#frag-280b854b)</sub>
+<sub>`frag:387b19aa` · L279–291 · uses [`IsQuotientByElem`](05-fibreProd.snd-and-5-more.md#frag-280b854b), [`AbFunctor`](02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -47,6 +47,7 @@ content_hash: b6e2f1f21b64
 - [`IsPotentiallyCrystalline`, `matrixRep`](../../Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`thetaBdR`](../../PeriodRings/CrystallineRings.lean/40-thetaEquiv-and-1-more.md#frag-67f976d9) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`jump`](../../Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`intGL.toMatrix`](../../../General/Groups/CongruenceSubgroups.lean/13-intGL.toMatrix.md#frag-7eb650cc) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`IsPotentiallyCrystalline.exists_isHodgeTateFrame`](../../Crystalline/HodgeTateJumps.lean/13-IsPotentiallyCrystalline.exists_isHodgeTateFrame.md#frag-8ff0385f) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [`hasJumps_of_rows`](../../Crystalline/HodgeTateJumps.lean/11-hasJumps_of_rows.md#frag-d40550c3) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [`inv_mul_apply_of_isHodgeTateFrame`](../../Crystalline/HodgeTateJumps.lean/10-inv_mul_apply_of_isHodgeTateFrame.md#frag-3ec47f31) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
@@ -86,7 +87,7 @@ private lemma New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame {p : ℕ
     (h_pcr : IsPotentiallyCrystalline (matrixRep r.rep)) :
     ∑ s : ι, thetaBdR (z s) * γ (u (ε s)).trace = jump (matrixRep r.rep) γ w := by
 ```
-<sub>`frag:ba7aff12` · L159–174 · uses [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`OverGp`](../../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`IsHodgeFrame`](../../Crystalline/HodgeTateJumps.lean/04-IsHodgeFrame.md#frag-653a6a85), [`New.Period.jumpProjector`](03-New.Period.jumpProjector.md#frag-284b8d33), [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede), [`IsPotentiallyCrystalline`](../../Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) +3 more</sub>
+<sub>`frag:ba7aff12` · L159–174 · uses [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe), [`OverGp`](../../Crystalline/Basic.lean/02-OverGp.md#frag-ff0646e8), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`BdRPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-7138838b), [`IsHodgeFrame`](../../Crystalline/HodgeTateJumps.lean/04-IsHodgeFrame.md#frag-653a6a85), [`New.Period.jumpProjector`](03-New.Period.jumpProjector.md#frag-284b8d33), [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede), [`IsPotentiallyCrystalline`](../../Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-7b703fd0) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -44,6 +44,7 @@ content_hash: edabce239d89
 
 **Depends on:**
 - [`baseChangeMap`](11-baseChangeMap.md#frag-09a5b542)
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`moduleCoeff`, `CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4ba25a8c) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`Comparison`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`H.map`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -160,7 +161,7 @@ def HasFlatBaseChange : Prop :=
       [Module T M] [IsScalarTower S T M] [Module.Flat S M] (Φ : C ⥤ ModuleCat S) (n : ℕ),
     Function.Bijective (baseChangeMap T M N Φ n)
 ```
-<sub>`frag:d72eab46` · L224–229 · uses [`baseChangeMap`](11-baseChangeMap.md#frag-09a5b542)</sub>
+<sub>`frag:d72eab46` · L224–229 · uses [`baseChangeMap`](11-baseChangeMap.md#frag-09a5b542), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -234,7 +235,7 @@ TODO(agent): one line saying what this block is.
 functor N to N∘φ, with identity coefficient map. -/
 abbrev Comparison.restrict : Comparison N (φ ⋙ N) := of φ (𝟙 (φ ⋙ N))
 ```
-<sub>`frag:c38d1f6e` · L247–249 · uses [`Comparison`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add)</sub>
+<sub>`frag:c38d1f6e` · L247–249 · uses [`Comparison`](../../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-098c4add), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

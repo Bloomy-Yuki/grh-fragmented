@@ -43,8 +43,8 @@ content_hash: c7e3dd3d8099
 
 **Depends on:**
 - [`idOrConjInv`](31-idOrConjInv.md#frag-ddee9d24)
-- [`conjGal`](../../../GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`conjGal`](../../../GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`cmConj`](../../../GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-0c053a8a) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`cmConj_cmConj`](../../../GaloisRep/Main/SelmerModules.lean/05-cmConj_cmConj.md#frag-fd0e4eb5) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`continuous_of_equivariant_emb`](../../Places/ProfiniteGalois.lean/04-continuous_of_equivariant_emb.md#frag-99849dfb) · `src/Lib/ClassField/Places/ProfiniteGalois.lean`
@@ -80,7 +80,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 private lemma idOrConjInv_true : idOrConjInv true g = g := rfl
 ```
-<sub>`frag:a2dd4f9f` · L809–809 · uses [`idOrConjInv`](31-idOrConjInv.md#frag-ddee9d24)</sub>
+<sub>`frag:a2dd4f9f` · L809–809 · uses [`idOrConjInv`](31-idOrConjInv.md#frag-ddee9d24), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +101,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 private lemma idOrConjInv_false : idOrConjInv false g = (conjGal g)⁻¹ := rfl
 ```
-<sub>`frag:ca14282f` · L812–812 · uses [`idOrConjInv`](31-idOrConjInv.md#frag-ddee9d24), [`conjGal`](../../../GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0)</sub>
+<sub>`frag:ca14282f` · L812–812 · uses [`idOrConjInv`](31-idOrConjInv.md#frag-ddee9d24), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`conjGal`](../../../GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +125,7 @@ lemma conjGal_conjGal : conjGal (conjGal g) = g := by
   ext
   simp [conjGal]
 ```
-<sub>`frag:d445d8c1` · L815–818</sub>
+<sub>`frag:d445d8c1` · L815–818 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

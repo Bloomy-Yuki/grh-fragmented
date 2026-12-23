@@ -45,6 +45,7 @@ content_hash: 479fc841d913
 - [`localIntGL`](../Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`mem_intGL`](../../../General/Groups/CongruenceSubgroups.lean/12-mem_intGL.md#frag-9cd510e4) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`isOpen_intGL`, `isCompact_intGL`](../Defs.lean/08-GL_ext_evalAt-and-4-more.md#frag-d8f09272) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2) · `src/Lib/General/Topology.lean`
 - [`LocField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isCompact_LocInt`](../../Adeles/Basic.lean/45-isCompact_LocInt.md#frag-125dd5af) · `src/Lib/Adelic/Adeles/Basic.lean`
 
@@ -132,7 +133,7 @@ TODO(agent): one line saying what this block is.
 lemma isOpen_localIntGL (w : FinPlace E) : (localIntGL n w).IsOpen :=
   isOpen_intGL (Valued.isOpen_integer _)
 ```
-<sub>`frag:696754f0` · L73–74 · uses [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localIntGL`](../Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`isOpen_intGL`](../Defs.lean/08-GL_ext_evalAt-and-4-more.md#frag-d8f09272)</sub>
+<sub>`frag:696754f0` · L73–74 · uses [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`localIntGL`](../Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`isOpen_intGL`](../Defs.lean/08-GL_ext_evalAt-and-4-more.md#frag-d8f09272), [`Subgroup.IsOpen`](../../../General/Topology.lean/02-Subgroup.IsOpen.md#frag-bf7ddee2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 1b723bfcccf3
 
 **Depends on:**
 - [`EtaleChart`](05-EtaleChart.md#frag-02e7344c)
+- [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`EtaleChart.restrict`](35-EtaleChart.restrict.md#frag-4611ea3c)
 - [`CommAlg.toAway`](24-CommAlg.toAway.md#frag-6f35e793)
 - [`EtaleChart.eq_comp_of_map_point_eq`, `EtaleChart.mem_locus_iff`](07-EtaleChart.mem_locus_iff-and-2-more.md#frag-4d04ee1a)
@@ -45,7 +46,10 @@ content_hash: 1b723bfcccf3
 - [`CommAlg.exists_toAway_comp_iff`](25-CommAlg.exists_toAway_comp_iff.md#frag-0c11a2c0)
 
 **Used by:**
+- [`EtaleChart.exists_chart_near_diagonal`](../../../Cohomology/Hodge/DiagonalClass.lean/05-EtaleChart.exists_chart_near_diagonal.md#frag-2412fb8b) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
+- [`New.Variety.exists_generic_chart`](../../../Cohomology/PointClass/LinearIndependence.lean/03-New.Variety.exists_generic_chart.md#frag-a96c2688) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`New.Variety.exists_etale_projection`](../../../Cohomology/PointClass/LinearIndependence.lean/08-New.Variety.exists_etale_projection.md#frag-b2539fd0) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`New.Variety.isChartCovered_graph_projection`](../../../Cohomology/PointClass/LinearIndependence.lean/11-New.Variety.isChartCovered_graph_projection.md#frag-cdbd5dec) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 - [`EtaleChart.mem_locus_away`](37-EtaleChart.mem_locus_away.md#frag-11558cd5)
 - [`IsOpenSubfunctor.exists_mem_locus_and_point_mem`](38-IsOpenSubfunctor.exists_mem_locus_and_point_mem.md#frag-9765c022)
 - [`HasAtlas.exists_isCharting`](55-HasAtlas.exists_isCharting.md#frag-ff4dceda)
@@ -84,7 +88,7 @@ def EtaleChart.away (g : a.coordRing) : EtaleChart d X :=
         simpa [← (injective ..).eq_iff, map_span]
           using! CommAlg.exists_toAway_comp_iff g (ψ ≫ φ))
 ```
-<sub>`frag:a2ddeef5` · L688–710 · uses [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`EtaleChart.restrict`](35-EtaleChart.restrict.md#frag-4611ea3c), [`CommAlg.toAway`](24-CommAlg.toAway.md#frag-6f35e793), [`EtaleChart.eq_comp_of_map_point_eq`](07-EtaleChart.mem_locus_iff-and-2-more.md#frag-4d04ee1a), [`EtaleChart.isOpenSubfunctor_of_le_locus`](27-EtaleChart.isOpenSubfunctor_of_le_locus.md#frag-810eb8f1), [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b), [`EtaleChart.mem_locus_iff`](07-EtaleChart.mem_locus_iff-and-2-more.md#frag-4ce62c48), [`CommAlg.exists_toAway_comp_iff`](25-CommAlg.exists_toAway_comp_iff.md#frag-0c11a2c0)</sub>
+<sub>`frag:a2ddeef5` · L688–710 · uses [`EtaleChart`](05-EtaleChart.md#frag-02e7344c), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`EtaleChart.restrict`](35-EtaleChart.restrict.md#frag-4611ea3c), [`CommAlg.toAway`](24-CommAlg.toAway.md#frag-6f35e793), [`EtaleChart.eq_comp_of_map_point_eq`](07-EtaleChart.mem_locus_iff-and-2-more.md#frag-4d04ee1a), [`EtaleChart.isOpenSubfunctor_of_le_locus`](27-EtaleChart.isOpenSubfunctor_of_le_locus.md#frag-810eb8f1), [`EtaleChart.locus`](06-IsSquareZero-and-2-more.md#frag-06a2a87b), [`EtaleChart.mem_locus_iff`](07-EtaleChart.mem_locus_iff-and-2-more.md#frag-4ce62c48) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

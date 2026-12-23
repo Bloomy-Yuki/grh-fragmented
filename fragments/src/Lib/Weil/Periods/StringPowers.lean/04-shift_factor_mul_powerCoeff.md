@@ -36,6 +36,8 @@ content_hash: 0cd96bef8737
 **Source:** [`src/Lib/Weil/Periods/StringPowers.lean` L97–125](../../../../../../src/Lib/Weil/Periods/StringPowers.lean#L97-L125) · **File overview:** [StringPowers.lean](README.md)
 
 **Depends on:**
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`powerCoeff`](02-powerCoeff-and-1-more.md#frag-8c62c8c0)
 - [`powerCoeff_of_lt`, `powerCoeff_of_le`](03-powerCoeff_of_lt-and-4-more.md#frag-d40a566f)
 
@@ -60,7 +62,7 @@ lemma shift_factor_mul_powerCoeff (i : ℕ) :
       1) *
       Y.powerCoeff i = Y.powerCoeff (i + 1) := by
 ```
-<sub>`frag:e44ec371` · L97–103 · uses [`powerCoeff`](02-powerCoeff-and-1-more.md#frag-8c62c8c0)</sub>
+<sub>`frag:e44ec371` · L97–103 · uses [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`powerCoeff`](02-powerCoeff-and-1-more.md#frag-8c62c8c0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +103,7 @@ TODO(agent): one line saying what this block is.
       Y.powerCoeff_of_le (by omega) (by omega)
     grind [zpow_add_one₀]
 ```
-<sub>`frag:608540d3` · L105–125 · uses [`powerCoeff`](02-powerCoeff-and-1-more.md#frag-8c62c8c0), [`powerCoeff_of_lt`](03-powerCoeff_of_lt-and-4-more.md#frag-d40a566f), [`powerCoeff_of_le`](03-powerCoeff_of_lt-and-4-more.md#frag-65ab2403)</sub>
+<sub>`frag:608540d3` · L105–125 · uses [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`powerCoeff`](02-powerCoeff-and-1-more.md#frag-8c62c8c0), [`powerCoeff_of_lt`](03-powerCoeff_of_lt-and-4-more.md#frag-d40a566f), [`powerCoeff_of_le`](03-powerCoeff_of_lt-and-4-more.md#frag-65ab2403)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,7 @@ content_hash: e70b29c2d6b0
 **Depends on:**
 - [`taylorVia`, `linearSeries`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401) · `src/Lib/CM/Sigma/Basic.lean`
 - [`translatedY`, `translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`hasSubst_linearSeries`](22-mvPowerSeries_constantCoeff_eq-and-3-more.md#frag-39732471)
 - [`taylorVia_curve_eq`](../../Sigma/ThetaSections.lean/51-taylorVia_curve_eq.md#frag-1ecafa72) · `src/Lib/CM/Sigma/ThetaSections.lean`
 
@@ -67,7 +68,7 @@ lemma taylorVia_curve_eq_subst_linearSeries (c : X → ℂ_[p]) :
     PowerSeries.C_eq_algebraMap, AlgHom.commutes, MvPowerSeries.c_eq_algebraMap] using
     congrArg (PowerSeries.substAlgHom (hasSubst_linearSeries c)) (C.taylorVia_curve_eq ιₚ)
 ```
-<sub>`frag:4c930944` · L617–627 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`linearSeries`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`hasSubst_linearSeries`](22-mvPowerSeries_constantCoeff_eq-and-3-more.md#frag-39732471), [`taylorVia_curve_eq`](../../Sigma/ThetaSections.lean/51-taylorVia_curve_eq.md#frag-1ecafa72)</sub>
+<sub>`frag:4c930944` · L617–627 · uses [`taylorVia`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-e6afb401), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`linearSeries`](../../Sigma/Basic.lean/38-taylorAtZero-and-4-more.md#frag-62665c6b), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`hasSubst_linearSeries`](22-mvPowerSeries_constantCoeff_eq-and-3-more.md#frag-39732471), [`taylorVia_curve_eq`](../../Sigma/ThetaSections.lean/51-taylorVia_curve_eq.md#frag-1ecafa72)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

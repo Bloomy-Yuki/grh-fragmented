@@ -37,6 +37,9 @@ content_hash: 2117cf49902d
 
 **Depends on:**
 - [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsAdelicHol`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-f37f5cd6) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
 - [`orderW`, `conjHolomorphicWeight`, `kernelWeight`](../ExchangeData.lean/16-orderW-and-2-more.md#frag-b34003e6) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`choiceFn`](../ExchangeData.lean/12-choiceFn.md#frag-1e4e8eaa) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
@@ -76,7 +79,7 @@ end New.Data
 
 end
 ```
-<sub>`frag:b85a35fa` · L1075–1090 · uses [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`IsAdelicHol`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-f37f5cd6), [`orderW`](../ExchangeData.lean/16-orderW-and-2-more.md#frag-b34003e6), [`conjHolomorphicWeight`](../ExchangeData.lean/16-orderW-and-2-more.md#frag-e477db18), [`kernelWeight`](../ExchangeData.lean/16-orderW-and-2-more.md#frag-e4b8db3c), [`choiceFn`](../ExchangeData.lean/12-choiceFn.md#frag-1e4e8eaa), [`exists_choiceFn_eq_mul_kernelClassSum`](33-exists_choiceFn_eq_mul_kernelClassSum.md#frag-f68a0b25), [`kernelClassSum`](../GluedLattices.lean/15-kernelClassSum.md#frag-211fbfc6) +3 more</sub>
+<sub>`frag:b85a35fa` · L1075–1090 · uses [`ChoiceIndex`](../ExchangeData.lean/11-firstFactorChar-and-1-more.md#frag-8ce35e96), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsAdelicHol`](../../../../Lib/Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-f37f5cd6), [`orderW`](../ExchangeData.lean/16-orderW-and-2-more.md#frag-b34003e6), [`conjHolomorphicWeight`](../ExchangeData.lean/16-orderW-and-2-more.md#frag-e477db18), [`kernelWeight`](../ExchangeData.lean/16-orderW-and-2-more.md#frag-e4b8db3c) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

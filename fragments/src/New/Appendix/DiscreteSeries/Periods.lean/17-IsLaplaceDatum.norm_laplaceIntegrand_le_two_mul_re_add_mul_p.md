@@ -38,6 +38,8 @@ content_hash: 330904e57b76
 
 **Depends on:**
 - [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`_root_.New.HCParam.laplaceIntegrand`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
 - [`U.sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-34418871) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
@@ -75,7 +77,7 @@ lemma IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add_mul_pow
         (2 / ‖(U.sum (signMatrix_sum ε η) (j s) : Matrix (n ⊕ m) (n ⊕ m) ℂ)‖) ^
           (9 * (card n + card m) ^ 2) := by
 ```
-<sub>`frag:8fb166cb` · L412–425 · uses [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a), [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`_root_.New.HCParam.laplaceIntegrand`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4), [`U.sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-34418871), [`signMatrix_sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/22-signMatrix_sum-and-1-more.md#frag-aff7456e)</sub>
+<sub>`frag:8fb166cb` · L412–425 · uses [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`HasLargeGap`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-b67e65a2), [`_root_.New.HCParam.laplaceIntegrand`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4), [`U.sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-34418871), [`signMatrix_sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/22-signMatrix_sum-and-1-more.md#frag-aff7456e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -113,7 +115,7 @@ TODO(agent): one line saying what this block is.
     (h_datum.norm_laplaceIntegrand_le_pow hl hk (by omega) s).trans_eq (pow_mul _ _ 2)
   exact norm_le_two_mul_re_add_mul (by positivity) (by positivity) h_cone h_decay
 ```
-<sub>`frag:932c417b` · L427–444 · uses [`eighteen_mul_le_of_mul_pow_three_le`](06-eighteen_mul_le_of_mul_pow_three_le-and-1-more.md#frag-fedc528f), [`_root_.New.HCParam.laplaceIntegrand`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4), [`IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add`](14-IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add.md#frag-84cb18ed), [`U.sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-34418871), [`signMatrix_sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/22-signMatrix_sum-and-1-more.md#frag-aff7456e), [`IsLaplaceDatum.norm_laplaceIntegrand_le_pow`](15-IsLaplaceDatum.norm_laplaceIntegrand_le_pow.md#frag-c9c3d8ad), [`norm_le_two_mul_re_add_mul`](16-norm_le_two_mul_re_add_mul.md#frag-79d933c7)</sub>
+<sub>`frag:932c417b` · L427–444 · uses [`eighteen_mul_le_of_mul_pow_three_le`](06-eighteen_mul_le_of_mul_pow_three_le-and-1-more.md#frag-fedc528f), [`_root_.New.HCParam.laplaceIntegrand`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-1ea070e4), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add`](14-IsLaplaceDatum.norm_laplaceIntegrand_le_mul_re_add.md#frag-84cb18ed), [`U.sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/23-reindexGL-and-4-more.md#frag-34418871), [`signMatrix_sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/22-signMatrix_sum-and-1-more.md#frag-aff7456e), [`IsLaplaceDatum.norm_laplaceIntegrand_le_pow`](15-IsLaplaceDatum.norm_laplaceIntegrand_le_pow.md#frag-c9c3d8ad) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

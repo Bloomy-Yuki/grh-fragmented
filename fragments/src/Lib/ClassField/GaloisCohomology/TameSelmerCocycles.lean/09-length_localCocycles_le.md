@@ -37,8 +37,9 @@ content_hash: a8460b49a330
 
 **Depends on:**
 - [`IsPlaceOver`, `IsFrob`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `Ω`, `decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`Ω`, `decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`localCocycles`](05-localCocycles-and-1-more.md#frag-d9cf12f2)
 - [`exists_isFrob`](../../Places/DecompositionCompletion.lean/28-exists_isFrob.md#frag-0cf15049) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`tameGenerator`](../../Local/ArtinMap.lean/33-tameGenerator.md#frag-349ce553) · `src/Lib/ClassField/Local/ArtinMap.lean`
@@ -78,7 +79,7 @@ lemma length_localCocycles_le (hB : ∀ b : B, ℓ ^ M • b = 0) (hA : IsPlaceO
     length O (localCocycles ρ L A B) ≤
       length O (n → B) + length O (ker ((ρ γ - 1) • 1 : End O (n → B))) := by
 ```
-<sub>`frag:92b20e63` · L194–205 · uses [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`localCocycles`](05-localCocycles-and-1-more.md#frag-d9cf12f2)</sub>
+<sub>`frag:92b20e63` · L194–205 · uses [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`localCocycles`](05-localCocycles-and-1-more.md#frag-d9cf12f2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +132,7 @@ TODO(agent): one line saying what this block is.
   rw [← relLength_add_length_inf _ (ker evalTame)]
   exact add_le_add h_quot h_ker
 ```
-<sub>`frag:7037e816` · L207–239 · uses [`exists_isFrob`](../../Places/DecompositionCompletion.lean/28-exists_isFrob.md#frag-0cf15049), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`tameGenerator`](../../Local/ArtinMap.lean/33-tameGenerator.md#frag-349ce553), [`localCocycles`](05-localCocycles-and-1-more.md#frag-d9cf12f2), [`selmerModule`](../../../GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`mem_selmerModule_iff`](02-mem_selmerModule_iff.md#frag-76240ec2) +8 more</sub>
+<sub>`frag:7037e816` · L207–239 · uses [`exists_isFrob`](../../Places/DecompositionCompletion.lean/28-exists_isFrob.md#frag-0cf15049), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompGroup`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`tameGenerator`](../../Local/ArtinMap.lean/33-tameGenerator.md#frag-349ce553), [`localCocycles`](05-localCocycles-and-1-more.md#frag-d9cf12f2), [`selmerModule`](../../../GaloisRep/Main/SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`inertiaGroup`](../../Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

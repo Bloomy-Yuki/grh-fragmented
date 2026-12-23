@@ -37,9 +37,12 @@ content_hash: 280c97696d09
 **Source:** [`src/Lib/Weil/DualPair/ThetaLiftConvergence.lean` L582–596](../../../../../../src/Lib/Weil/DualPair/ThetaLiftConvergence.lean#L582-L596) · **File overview:** [ThetaLiftConvergence.lean](README.md)
 
 **Depends on:**
+- [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`petersson`](../../../Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`Space.lift`](08-Space.lift.md#frag-2088a68b)
+- [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`swap`](11-swap.md#frag-88fc0532)
 - [`integral_mul_lift_eq_integral_mul_lift_swap`](26-integral_mul_lift_eq_integral_mul_lift_swap.md#frag-61ca5ca9)
 - [`star_mem_rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/31-star_mem_rapidFunctions.md#frag-886e5deb) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
@@ -73,7 +76,7 @@ end New
 
 end
 ```
-<sub>`frag:20f0eb72` · L582–596 · uses [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59), [`petersson`](../../../Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0), [`Space.lift`](08-Space.lift.md#frag-2088a68b), [`swap`](11-swap.md#frag-88fc0532), [`integral_mul_lift_eq_integral_mul_lift_swap`](26-integral_mul_lift_eq_integral_mul_lift_swap.md#frag-61ca5ca9), [`star_mem_rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/31-star_mem_rapidFunctions.md#frag-886e5deb)</sub>
+<sub>`frag:20f0eb72` · L582–596 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`rapidFunctions`](../../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`petersson`](../../../Adelic/AutomorphicForms/Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0), [`Space.lift`](08-Space.lift.md#frag-2088a68b), [`ThetaKernel`](../../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`swap`](11-swap.md#frag-88fc0532), [`integral_mul_lift_eq_integral_mul_lift_swap`](26-integral_mul_lift_eq_integral_mul_lift_swap.md#frag-61ca5ca9) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

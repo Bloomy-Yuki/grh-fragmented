@@ -40,7 +40,7 @@ content_hash: edd3fa434608
 - [`finite_preimage_of_discreteTopology_range`](23-finite_preimage_of_discreteTopology_range.md#frag-a24a6fe8)
 
 **Used by:**
-- [`isCovolOneLattice_ratVectors.finite_preimage`](25-finite_setOf_toAdele_mem-and-2-more.md#frag-09a542b9)
+- [`finite_setOf_toAdele_mem`, `isCovolOneLattice_ratVectors.finite_preimage`](25-finite_setOf_toAdele_mem-and-2-more.md#frag-7626c85c)
 <!-- /frag:links -->
 
 <a id="frag-d1018d8e"></a>

@@ -37,8 +37,9 @@ content_hash: e3307c43ffdc
 
 **Depends on:**
 - [`IsTranslationLift`](03-IsSectionLift-and-2-more.md#frag-3a766c7c)
-- [`pullSections`](07-pullSections.md#frag-adb85bcd)
+- [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`pullSections`](07-pullSections.md#frag-adb85bcd)
 - [`isSectionLift_pullSections`](12-isSectionLift_pullSections.md#frag-81e7e5b2)
 
 **Used by:**
@@ -57,7 +58,7 @@ TODO(agent): one line saying what this block is.
 lemma IsTranslationLift.pow (hΦ : IsTranslationLift L z Φ) (k : ℕ) :
     IsTranslationLift L (k • z) (Φ ^ k) := by
 ```
-<sub>`frag:07e8e453` · L371–372 · uses [`IsTranslationLift`](03-IsSectionLift-and-2-more.md#frag-3a766c7c)</sub>
+<sub>`frag:07e8e453` · L371–372 · uses [`IsTranslationLift`](03-IsSectionLift-and-2-more.md#frag-3a766c7c), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +88,7 @@ TODO(agent): one line saying what this block is.
       isSectionLift_pullSections (f := 𝟙 A.left) (RingHom.id R) (by simp) (.refl L)
   | succ k ih => simpa [succ_nsmul, pow_succ] using ih.mul hΦ
 ```
-<sub>`frag:bc3fb7cf` · L374–383 · uses [`pullSections`](07-pullSections.md#frag-adb85bcd), [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`IsTranslationLift`](03-IsSectionLift-and-2-more.md#frag-3a766c7c), [`isSectionLift_pullSections`](12-isSectionLift_pullSections.md#frag-81e7e5b2)</sub>
+<sub>`frag:bc3fb7cf` · L374–383 · uses [`pullSections`](07-pullSections.md#frag-adb85bcd), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`IsTranslationLift`](03-IsSectionLift-and-2-more.md#frag-3a766c7c), [`isSectionLift_pullSections`](12-isSectionLift_pullSections.md#frag-81e7e5b2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

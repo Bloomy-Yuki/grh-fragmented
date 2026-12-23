@@ -36,8 +36,10 @@ content_hash: af42f6a88cd0
 **Source:** [`src/New/UpperBound/Objects/LiftLawsModuloN.lean` L191–194](../../../../../../src/New/UpperBound/Objects/LiftLawsModuloN.lean#L191-L194) · **File overview:** [LiftLawsModuloN.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`liftGL`](09-inclGL-and-2-more.md#frag-5249a91e)
+- [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825)
 - [`exists_GL_last_col_and_row`](12-exists_GL_last_col_and_row.md#frag-3e2fda33)
 
 **Used by:**
@@ -63,7 +65,7 @@ both `y` modulo `N`. -/
 def lastRowColGL (y : n ⊕ Unit → P → ZMod N) : GL (n ⊕ Unit) (O (F := LocProd P)) :=
   Λ.liftGL (exists_GL_last_col_and_row.choose y)
 ```
-<sub>`frag:94b15bfe` · L191–194 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`liftGL`](09-inclGL-and-2-more.md#frag-5249a91e), [`exists_GL_last_col_and_row`](12-exists_GL_last_col_and_row.md#frag-3e2fda33)</sub>
+<sub>`frag:94b15bfe` · L191–194 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`liftGL`](09-inclGL-and-2-more.md#frag-5249a91e), [`IsSplitLevel`](02-IsSplitLevel.md#frag-693c6825), [`exists_GL_last_col_and_row`](12-exists_GL_last_col_and_row.md#frag-3e2fda33)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

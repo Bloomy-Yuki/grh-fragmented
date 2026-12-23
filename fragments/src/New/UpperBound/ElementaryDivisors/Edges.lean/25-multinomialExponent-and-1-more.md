@@ -36,6 +36,7 @@ content_hash: dca719d8c3df
 **Source:** [`src/New/UpperBound/ElementaryDivisors/Edges.lean` L447–466](../../../../../../src/New/UpperBound/ElementaryDivisors/Edges.lean#L447-L466) · **File overview:** [Edges.lean](README.md)
 
 **Depends on:**
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`transposeGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
@@ -83,7 +84,7 @@ multinomial coefficient of degree less than `q` with at most `k²` parts has `p`
 most `c₀`. -/
 def multinomialExponent (k : ℕ) : ℕ := k ^ 2 * (T.frobExp * N)
 ```
-<sub>`frag:7fd837c0` · L447–454</sub>
+<sub>`frag:7fd837c0` · L447–454 · uses [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -108,7 +108,7 @@ TODO(agent): one line saying what this block is.
       fun z hz ↦ lowerCosetRep_mem_doubleCoset (mem_filter.1 hz).2]
   rw [h_raise, h_inv, ← inner_conj_symm x (lineLower i ρ y), h_lower, map_nsmul, inner_conj_symm]
 ```
-<sub>`frag:b30230d4` · L820–833 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5), [`lineRaise`](24-lineHecke-and-6-more.md#frag-c247dd60), [`lineRaise_eq_sum`](33-lineRaise_eq_sum.md#frag-1f3a8744), [`inner_sum_of_mem_doubleCoset`](08-inner_sum_of_mem_doubleCoset.md#frag-16fff8cc), [`raiseCosetRep_mem_doubleCoset`](19-raiseCosetRep_mem_doubleCoset.md#frag-a2755da9), [`lineLower`](24-lineHecke-and-6-more.md#frag-ffa36aa3), [`lineLower_eq_sum`](34-lineLower_eq_sum.md#frag-04b114fb) +1 more</sub>
+<sub>`frag:b30230d4` · L820–833 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5), [`lineRaise`](24-lineHecke-and-6-more.md#frag-c247dd60), [`lineRaise_eq_sum`](33-lineRaise_eq_sum.md#frag-1f3a8744), [`inner_sum_of_mem_doubleCoset`](08-inner_sum_of_mem_doubleCoset.md#frag-16fff8cc), [`raiseCosetRep_mem_doubleCoset`](19-raiseCosetRep_mem_doubleCoset.md#frag-a2755da9), [`lineLower`](24-lineHecke-and-6-more.md#frag-ffa36aa3) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

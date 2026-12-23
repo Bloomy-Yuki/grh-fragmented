@@ -36,7 +36,9 @@ content_hash: b36f8e82e459
 **Source:** [`src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean` L653–653](../../../../../../src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean#L653-L653) · **File overview:** [PAdicGauge.lean](README.md)
 
 **Depends on:**
-- [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467)
+- [`LevelForm`, `placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467)
+- [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1)
+- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
 <!-- /frag:links -->
@@ -52,7 +54,7 @@ content_hash: b36f8e82e459
 ```lean4
 instance : InnerProductSpace ℂ (S.LevelForm H χ κ e) := .ofCore _
 ```
-<sub>`frag:d85c06ef` · L653–653 · uses [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467)</sub>
+<sub>`frag:d85c06ef` · L653–653 · uses [`LevelForm`](20-isConjApart_chosenPlace-and-4-more.md#frag-e500f467), [`LevelPlaces`](16-LevelPlaces.md#frag-eaf50fb1), [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`placeAt`](20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -43,7 +43,8 @@ content_hash: ec723d52ac42
 - [`g₂_eq_of_two_cosets`](24-g2_eq_of_two_cosets.md#frag-036ecc7a)
 - [`scaledDisc`](16-IsOrderTwo-and-1-more.md#frag-79c838a2)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`scaledDisc_two_isogeny`](34-scaledDisc_two_isogeny.md#frag-d6f471ef)
 <!-- /frag:links -->
 
 <a id="frag-e3ab514b"></a>

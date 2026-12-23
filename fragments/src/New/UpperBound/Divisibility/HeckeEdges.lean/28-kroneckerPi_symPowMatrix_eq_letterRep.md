@@ -39,6 +39,7 @@ content_hash: ef50503e64e3
 **Depends on:**
 - [`FrobeniusCycle`](../../ElementaryDivisors/TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`valuationRingAt`](02-valuationRingAt-and-1-more.md#frag-8635c19f)
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`latticeGL`](05-latticeGL.md#frag-31436f5f)
@@ -86,7 +87,7 @@ lemma kroneckerPi_symPowMatrix_eq_letterRep [NeZero N] (T : FrobeniusCycle N (va
 
 end Variables
 ```
-<sub>`frag:c76672fe` · L603–623 · uses [`FrobeniusCycle`](../../ElementaryDivisors/TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`valuationRingAt`](02-valuationRingAt-and-1-more.md#frag-8635c19f), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`latticeGL`](05-latticeGL.md#frag-31436f5f), [`blockScaling`](07-blockScaling.md#frag-6481b863), [`symPowMatrix`](../../../../Lib/GLn/SchurModule/Basic.lean/21-symPowMatrix.md#frag-e7a9082a), [`letterRep`](../../ElementaryDivisors/TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb) +6 more</sub>
+<sub>`frag:c76672fe` · L603–623 · uses [`FrobeniusCycle`](../../ElementaryDivisors/TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`valuationRingAt`](02-valuationRingAt-and-1-more.md#frag-8635c19f), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`latticeGL`](05-latticeGL.md#frag-31436f5f), [`blockScaling`](07-blockScaling.md#frag-6481b863), [`symPowMatrix`](../../../../Lib/GLn/SchurModule/Basic.lean/21-symPowMatrix.md#frag-e7a9082a) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

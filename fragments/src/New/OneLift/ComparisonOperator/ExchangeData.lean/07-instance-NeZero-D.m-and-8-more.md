@@ -44,6 +44,8 @@ content_hash: 9779f3dcf0f5
 **Source:** [`src/New/OneLift/ComparisonOperator/ExchangeData.lean` L175–225](../../../../../../src/New/OneLift/ComparisonOperator/ExchangeData.lean#L175-L225) · **File overview:** [ExchangeData.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`ten_thousand_le_m`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-b29474d1) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`t`, `reducedHalfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -184,7 +186,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 instance : NeZero D.m := .of_gt D.ten_thousand_le_m
 ```
-<sub>`frag:afc81aaa` · L175–175 · uses [`ten_thousand_le_m`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-b29474d1)</sub>
+<sub>`frag:afc81aaa` · L175–175 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`ten_thousand_le_m`](../../../Reduction/Data/Magnitudes.lean/23-ten_thousand_le_m-and-2-more.md#frag-b29474d1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -208,7 +210,7 @@ TODO(agent): one line saying what this block is.
 /-- The index set with 2m + m elements, in two blocks, of the space S of signature (2m, m). -/
 abbrev CarrierIndex : Type := Fin (2 * D.m) ⊕ Fin D.m
 ```
-<sub>`frag:83b48789` · L178–181</sub>
+<sub>`frag:83b48789` · L178–181 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -230,7 +232,7 @@ TODO(agent): one line saying what this block is.
 /-- The index set, with 6m + 1 elements, of the definite space W♭ = I_{6m+1}. -/
 abbrev FlatIndex : Type := Fin (6 * D.m + 1)
 ```
-<sub>`frag:63cd4156` · L184–185</sub>
+<sub>`frag:63cd4156` · L184–185 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -252,7 +254,7 @@ TODO(agent): one line saying what this block is.
 /-- The index set of V°: the r indices of W_j and t − 9m − 1 − r further ones. -/
 abbrev SecondFactorIndex : Type := D.RowIndex ⊕ Fin (D.t - 9 * D.m - 1 - D.r)
 ```
-<sub>`frag:d99edd74` · L188–189 · uses [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc)</sub>
+<sub>`frag:d99edd74` · L188–189 · uses [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -275,7 +277,7 @@ TODO(agent): one line saying what this block is.
 rational points and the congruence subgroup modulo ϖ². -/
 abbrev SecondFactorClasses : Type := StdClasses (principalLevel D.SecondFactorIndex (D.piM ^ 2))
 ```
-<sub>`frag:ac4debb0` · L192–194 · uses [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`principalLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`SecondFactorIndex`](#frag-d99edd74), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22)</sub>
+<sub>`frag:ac4debb0` · L192–194 · uses [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`principalLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`SecondFactorIndex`](#frag-d99edd74), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -298,7 +300,7 @@ TODO(agent): one line saying what this block is.
 number min(i, r − 1). -/
 def rowIndexOfNumber (i : ℕ) : D.RowIndex := D.basisNumber.symm ⟨i ⊓ (D.r - 1), by grind⟩
 ```
-<sub>`frag:c30238aa` · L197–199 · uses [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`basisNumber`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-be35be71)</sub>
+<sub>`frag:c30238aa` · L197–199 · uses [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`basisNumber`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-be35be71)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -327,7 +329,7 @@ abbrev RowChoice : Type :=
   StdClasses (principalLevel D.FlatIndex (D.piM ^ 2)) ×
     (D.Φ → Fin D.reducedHalfGap → Fin (2 * D.m) → D.FlatIndex)
 ```
-<sub>`frag:1a88803d` · L202–210 · uses [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`principalLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`FlatIndex`](#frag-63cd4156), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`reducedHalfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-9e1a3e5e)</sub>
+<sub>`frag:1a88803d` · L202–210 · uses [`StdClasses`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/11-StdClasses.md#frag-314cf58a), [`principalLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/08-principalLevel.md#frag-82b56260), [`FlatIndex`](#frag-63cd4156), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`piM`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-1f36cb22), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`reducedHalfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-9e1a3e5e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -351,7 +353,7 @@ entries are small at every complex embedding (`New.Space.exists_short_basis_stdS
 def shortRows (i : D.RowChoice) : Matrix D.FlatIndex D.FlatIndex (P.E D.towerExp) :=
   (Space.exists_short_basis_stdSpace P.conductor_mem_differentIdeal i.1.out).choose.valᵀ
 ```
-<sub>`frag:f05cf9f1` · L213–216 · uses [`RowChoice`](#frag-1a88803d), [`FlatIndex`](#frag-63cd4156), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`exists_short_basis_stdSpace`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/41-exists_short_basis_stdSpace.md#frag-1a34c2e7), [`conductor_mem_differentIdeal`](../../../Derivatives/Field/PrimeDecomposition.lean/17-relDifferentGen_dvd_q1-and-5-more.md#frag-f23f5245)</sub>
+<sub>`frag:f05cf9f1` · L213–216 · uses [`RowChoice`](#frag-1a88803d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FlatIndex`](#frag-63cd4156), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`exists_short_basis_stdSpace`](../../../../Lib/Adelic/Reduction/FirstMinimumShortBases.lean/41-exists_short_basis_stdSpace.md#frag-1a34c2e7), [`conductor_mem_differentIdeal`](../../../Derivatives/Field/PrimeDecomposition.lean/17-relDifferentGen_dvd_q1-and-5-more.md#frag-f23f5245)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -378,7 +380,7 @@ variable {D} (ϑ : D.TameChar) (j : D.LiftIndex)
 a tame character ϑ. -/
 def twistedChiMPow : AutChar D.E := D.chiM ^ j.val * ϑ.toAutChar
 ```
-<sub>`frag:69bceada` · L219–225 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`chiM`](../../../Derivatives/Field/ChosenPlaces.lean/15-chiZero-and-1-more.md#frag-1e251fbd)</sub>
+<sub>`frag:69bceada` · L219–225 · uses [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`chiM`](../../../Derivatives/Field/ChosenPlaces.lean/15-chiZero-and-1-more.md#frag-1e251fbd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

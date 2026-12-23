@@ -38,13 +38,17 @@ content_hash: 65aa6ab2eccf
 
 **Depends on:**
 - [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4)
-- [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`positionBall`](03-positionBall.md#frag-43c1b119)
 - [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 - [`realDepth`](../RealPlaceGauge.lean/46-lengthAt-and-2-more.md#frag-489f3a8d) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`IsHead`](../Lengths.lean/15-vecsOfSize-and-8-more.md#frag-fcbad233) · `src/New/Spanning/Frames/Lengths.lean`
 - [`isCut_complexData`, `mem_ofSize_gauge`](09-isCut_complexData-and-7-more.md#frag-2a8eae77)
 - [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e) · `src/New/Spanning/Frames/Correlations.lean`
+- [`hasMatrixSize_sub_one_of_stableProducts`](../Depth.lean/34-hasMatrixSize_sub_one_of_stableProducts.md#frag-5b956855) · `src/New/Spanning/Frames/Depth.lean`
 
 **Used by:**
 - [`hasDeepVector_of_notMem`](15-hasDeepVector_of_notMem.md#frag-42b22ccc)
@@ -75,7 +79,7 @@ lemma exists_sq_le_realDepth (hF : IsCutBessel F rep ρ s b F₀ f) (hj : j ≤ 
     (near_q : hF.complexData.IsNear j ((FloorGroups.weylElem j q)⁻¹ * (y * x))) :
     ∃ a : Fin 𝔰.ϱ, j ≤ a ∧ T ^ 2 ≤ realDepth a y (y * x) := by
 ```
-<sub>`frag:e8eb3bff` · L331–345 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`positionBall`](03-positionBall.md#frag-43c1b119), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221), [`realDepth`](../RealPlaceGauge.lean/46-lengthAt-and-2-more.md#frag-489f3a8d)</sub>
+<sub>`frag:e8eb3bff` · L331–345 · uses [`IsCutBessel`](02-IsCutBessel.md#frag-1f93f1a4), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`positionBall`](03-positionBall.md#frag-43c1b119), [`weylElem`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/09-weylElem-and-1-more.md#frag-f246c221), [`realDepth`](../RealPlaceGauge.lean/46-lengthAt-and-2-more.md#frag-489f3a8d) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -124,7 +128,7 @@ TODO(agent): one line saying what this block is.
       (fun _ ↦ h_subset) ⟨u, hu, v, hv, u_box, v_box, h_diff⟩ near_p near_q h_disc
   exact hx fun a c ↦ by simpa [Γ, hF.mem_ofSize_gauge] using h_size a c
 ```
-<sub>`frag:7dfd3764` · L347–375 · uses [`isCut_complexData`](09-isCut_complexData-and-7-more.md#frag-2a8eae77), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`mem_ofSize_gauge`](09-isCut_complexData-and-7-more.md#frag-127b3285)</sub>
+<sub>`frag:7dfd3764` · L347–375 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`isCut_complexData`](09-isCut_complexData-and-7-more.md#frag-2a8eae77), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`Gauge`](../Correlations.lean/05-Gauge.md#frag-cc8dcc5e), [`mem_ofSize_gauge`](09-isCut_complexData-and-7-more.md#frag-127b3285), [`hasMatrixSize_sub_one_of_stableProducts`](../Depth.lean/34-hasMatrixSize_sub_one_of_stableProducts.md#frag-5b956855)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

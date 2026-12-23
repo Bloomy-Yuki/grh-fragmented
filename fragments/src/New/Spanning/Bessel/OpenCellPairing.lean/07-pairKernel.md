@@ -37,6 +37,7 @@ content_hash: aeb92cf00e18
 
 **Depends on:**
 - [`BesselSystem`](../Basic.lean/59-BesselSystem.md#frag-8107fc94) · `src/New/Spanning/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`FullOrCut`](../Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76) · `src/New/Spanning/Bessel/Basic.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
@@ -63,7 +64,7 @@ noncomputable def pairKernel (X : ι → BesselSystem 𝔰 b f) (σ : FullOrCut)
   WithLp.toLp 2 fun i ↦ ∏ v : ι, (X v).besselFn σ (y v) (i.1 v) * conj
     ((X v).besselFn σ ((γ v)⁻¹ * y v) (i.2 v))
 ```
-<sub>`frag:7735a29a` · L222–229 · uses [`BesselSystem`](../Basic.lean/59-BesselSystem.md#frag-8107fc94), [`FullOrCut`](../Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22)</sub>
+<sub>`frag:7735a29a` · L222–229 · uses [`BesselSystem`](../Basic.lean/59-BesselSystem.md#frag-8107fc94), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`FullOrCut`](../Basic.lean/56-FullOrCut-and-1-more.md#frag-af3c2b76), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

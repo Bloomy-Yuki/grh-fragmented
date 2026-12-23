@@ -38,9 +38,11 @@ content_hash: 39f146024a63
 
 **Depends on:**
 - [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-d4bc1ae8) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 - [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form.besselU0`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`exists_freeEntries_unipotentOf_eq_shear`](11-exists_freeEntries_unipotentOf_eq_shear.md#frag-bd7ea5f4)
 - [`mem_besselU0_iff_unipotentOf`](../Basic.lean/29-mem_besselU0_iff_unipotentOf.md#frag-2257007a) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
@@ -66,7 +68,7 @@ theorem injective_freeEntries_besselU0 :
     Injective fun u : (𝔰.middleGram (1 : ℂ)).besselU0 ↦
       freeEntries IsFreeEntry₀ (u : Matrix 𝔰.BesselIndex 𝔰.BesselIndex ℂ) := by
 ```
-<sub>`frag:e0527302` · L475–480 · uses [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36), [`IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-d4bc1ae8), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df)</sub>
+<sub>`frag:e0527302` · L475–480 · uses [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`freeEntries`](../Basic.lean/10-freeEntries.md#frag-93453f36), [`IsFreeEntry₀`](../Basic.lean/11-IsFreeEntry0-and-1-more.md#frag-d4bc1ae8), [`Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-2357a8df), [`Shape.Form.besselU0`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +98,7 @@ TODO(agent): one line saying what this block is.
   obtain rfl : p = q := Prod.ext h_fst (by simpa [h_fst] using h_snd)
   rfl
 ```
-<sub>`frag:bccb1f66` · L482–491 · uses [`exists_freeEntries_unipotentOf_eq_shear`](11-exists_freeEntries_unipotentOf_eq_shear.md#frag-bd7ea5f4), [`mem_besselU0_iff_unipotentOf`](../Basic.lean/29-mem_besselU0_iff_unipotentOf.md#frag-2257007a)</sub>
+<sub>`frag:bccb1f66` · L482–491 · uses [`exists_freeEntries_unipotentOf_eq_shear`](11-exists_freeEntries_unipotentOf_eq_shear.md#frag-bd7ea5f4), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`mem_besselU0_iff_unipotentOf`](../Basic.lean/29-mem_besselU0_iff_unipotentOf.md#frag-2257007a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

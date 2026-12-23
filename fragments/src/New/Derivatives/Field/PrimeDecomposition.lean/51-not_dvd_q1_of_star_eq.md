@@ -37,6 +37,8 @@ content_hash: bf8950f0ceff
 
 **Depends on:**
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`betaKInE_mul_star_notMem_of_star_eq`](50-betaKInE_mul_star_notMem_of_star_eq.md#frag-15655506)
 - [`star_betaKInE`, `betaKInE_mul_one_sub`](08-coe_sqrtNegDInE-and-7-more.md#frag-57f1da2d)
@@ -65,7 +67,7 @@ lemma not_dvd_q₁_of_star_eq (hp_mem : (p : 𝓞 (P.E s)) ∈ w.asIdeal) (h_sta
   rw [star_betaKInE, betaKInE_mul_one_sub, w.natCast_mem_iff_dvd hp_mem]
   exact P.dvd_d_add_one_div_four_of_dvd_q₁ hp.out h_dvd
 ```
-<sub>`frag:7247be9f` · L882–889 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`betaKInE_mul_star_notMem_of_star_eq`](50-betaKInE_mul_star_notMem_of_star_eq.md#frag-15655506), [`star_betaKInE`](08-coe_sqrtNegDInE-and-7-more.md#frag-57f1da2d), [`betaKInE_mul_one_sub`](08-coe_sqrtNegDInE-and-7-more.md#frag-680bfeb4), [`natCast_mem_iff_dvd`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/21-exists_natCast_mem-and-3-more.md#frag-e2ece18a), [`dvd_d_add_one_div_four_of_dvd_q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/09-dvd_d_add_one_div_four_of_dvd_q1.md#frag-06ae259e)</sub>
+<sub>`frag:7247be9f` · L882–889 · uses [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`q₁`](../../../Reduction/Data/FieldsAndPlaces.lean/07-q1.md#frag-5634b076), [`betaKInE_mul_star_notMem_of_star_eq`](50-betaKInE_mul_star_notMem_of_star_eq.md#frag-15655506), [`star_betaKInE`](08-coe_sqrtNegDInE-and-7-more.md#frag-57f1da2d), [`betaKInE_mul_one_sub`](08-coe_sqrtNegDInE-and-7-more.md#frag-680bfeb4), [`natCast_mem_iff_dvd`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/21-exists_natCast_mem-and-3-more.md#frag-e2ece18a) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

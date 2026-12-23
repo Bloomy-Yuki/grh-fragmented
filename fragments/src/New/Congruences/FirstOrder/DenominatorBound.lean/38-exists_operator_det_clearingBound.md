@@ -60,6 +60,7 @@ content_hash: 6aef4a1e302f
 - [`ellVal_natCast`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/16-ellVal_natCast-and-2-more.md#frag-49d14c92) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
 - [`exp_le_norm_det_smul_of_ellVal_le`](37-exp_le_norm_det_smul_of_ellVal_le.md#frag-f58a80f2)
 - [`card_classAut_dvd_chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/31-card_classAut_dvd_chosenGroupOrder.md#frag-8892ef70) · `src/New/UpperBound/Objects/LiftChains.lean`
+- [`IsLiftSetting.card_le`](../../GaloisRepresentations/SelmerHypotheses.lean/37-IsLiftSetting.card_le-and-2-more.md#frag-6fb7b93e) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`levelOf_le_stdLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-5ee67208) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 - [`_root_.New.PadicPlace.ιₚ_ofIso`](../../../OneLift/TestedForms.lean/18-_root_.New.PadicPlace.-p_ofIso.md#frag-f6320747) · `src/New/OneLift/TestedForms.lean`
 
@@ -167,7 +168,7 @@ TODO(agent): one line saying what this block is.
       Nat.cast_smul_eq_nsmul ℂ]
     simpa [PadicPlace.ιₚ_ofIso, ← PadicComplex.norm_extends ℓ D.chosenGroupOrder] using h_pair
 ```
-<sub>`frag:79ef2ae2` · L1322–1368 · uses [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`IsLiftGenerator`](20-IsLiftGenerator.md#frag-e608a6ba), [`twistError`](../../GaloisRepresentations/SelmerHypotheses.lean/16-twistError.md#frag-be1e89ea), [`liftValuationBound`](08-liftValuationBound.md#frag-6536072e), [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b), [`add_denominatorError_le_mul_clearingBound`](../TraceRelations.lean/08-add_denominatorError_le_mul_clearingBound.md#frag-9e5248ff), [`exists_operator_ellVal_le_liftValuationBound`](36-exists_operator_ellVal_le_liftValuationBound.md#frag-db746cb7), [`ellVal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476) +7 more</sub>
+<sub>`frag:79ef2ae2` · L1322–1368 · uses [`FormV`](../../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`IsLiftGenerator`](20-IsLiftGenerator.md#frag-e608a6ba), [`twistError`](../../GaloisRepresentations/SelmerHypotheses.lean/16-twistError.md#frag-be1e89ea), [`liftValuationBound`](08-liftValuationBound.md#frag-6536072e), [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b), [`add_denominatorError_le_mul_clearingBound`](../TraceRelations.lean/08-add_denominatorError_le_mul_clearingBound.md#frag-9e5248ff), [`exists_operator_ellVal_le_liftValuationBound`](36-exists_operator_ellVal_le_liftValuationBound.md#frag-db746cb7), [`ellVal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

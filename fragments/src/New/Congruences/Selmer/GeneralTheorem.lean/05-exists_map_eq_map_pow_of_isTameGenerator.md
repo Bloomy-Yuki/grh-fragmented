@@ -43,6 +43,7 @@ content_hash: afc6433e13c9
 - [`inertiaGroup`](../../../../Lib/ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsTameGenerator`](../../../../Lib/ClassField/Local/ArtinMap.lean/31-IsTameGenerator.md#frag-b0e5265e) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`inertiaAbove`](../../../../Lib/ClassField/Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`IsPlaceOver.exists_smul`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/22-IsPlaceOver.exists_smul.md#frag-0aed0b4f) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`exists_eq_pow_and_apply_conj_eq_pow`](../../../../Lib/ClassField/Local/ArtinMap.lean/35-exists_eq_pow_and_apply_conj_eq_pow.md#frag-c2ea7977) · `src/Lib/ClassField/Local/ArtinMap.lean`
 
 **Used by:**
@@ -102,7 +103,7 @@ TODO(agent): one line saying what this block is.
       ⟨s * g * s⁻¹, hg.conj s⟩).left
   rwa [h_conj] at h_power
 ```
-<sub>`frag:079f72eb` · L118–128 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaGroup`](../../../../Lib/ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`exists_eq_pow_and_apply_conj_eq_pow`](../../../../Lib/ClassField/Local/ArtinMap.lean/35-exists_eq_pow_and_apply_conj_eq_pow.md#frag-c2ea7977)</sub>
+<sub>`frag:079f72eb` · L118–128 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsPlaceOver.exists_smul`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/22-IsPlaceOver.exists_smul.md#frag-0aed0b4f), [`inertiaGroup`](../../../../Lib/ClassField/Places/GaloisDefs.lean/11-inertiaGroup.md#frag-e2e14de8), [`exists_eq_pow_and_apply_conj_eq_pow`](../../../../Lib/ClassField/Local/ArtinMap.lean/35-exists_eq_pow_and_apply_conj_eq_pow.md#frag-c2ea7977)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,7 +39,8 @@ content_hash: a168821f26d4
 - [`CMLattice`](../../../../Lib/CM/Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`LeastValLE`](17-LeastValLE.md#frag-6c124201)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`leastValLE_zero_of_span`](31-leastValLE_zero_of_span.md#frag-d2bf53ad)
 <!-- /frag:links -->
 
 <a id="frag-0b84e403"></a>

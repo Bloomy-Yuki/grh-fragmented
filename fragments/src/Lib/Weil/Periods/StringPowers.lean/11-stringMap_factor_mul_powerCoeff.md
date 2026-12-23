@@ -38,6 +38,7 @@ content_hash: d8186bd947bc
 
 **Depends on:**
 - [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`powerCoeff`](02-powerCoeff-and-1-more.md#frag-8c62c8c0)
 - [`powerCoeff_of_lt`, `powerCoeff_of_le`](03-powerCoeff_of_lt-and-4-more.md#frag-d40a566f)
 
@@ -62,7 +63,7 @@ lemma stringMap_factor_mul_powerCoeff (Y' : Grading V' N X' (s - 1))
     (if Odd s ↔ 2 * i + 1 < s then 1 else Y.genericConst.val) * (if 2 * i + 1 = s then -N else 1) *
       Y.powerCoeff i = Y'.powerCoeff i := by
 ```
-<sub>`frag:26e66f2a` · L217–223 · uses [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`powerCoeff`](02-powerCoeff-and-1-more.md#frag-8c62c8c0)</sub>
+<sub>`frag:26e66f2a` · L217–223 · uses [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`powerCoeff`](02-powerCoeff-and-1-more.md#frag-8c62c8c0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +107,7 @@ TODO(agent): one line saying what this block is.
     rw [ite_eq_right h.ne', h_left, h_right, hc, zpow_add₀ hc_ne]
     ring
 ```
-<sub>`frag:c42f7fb4` · L225–248 · uses [`powerCoeff`](02-powerCoeff-and-1-more.md#frag-8c62c8c0), [`powerCoeff_of_lt`](03-powerCoeff_of_lt-and-4-more.md#frag-d40a566f), [`powerCoeff_of_le`](03-powerCoeff_of_lt-and-4-more.md#frag-65ab2403)</sub>
+<sub>`frag:c42f7fb4` · L225–248 · uses [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`powerCoeff`](02-powerCoeff-and-1-more.md#frag-8c62c8c0), [`powerCoeff_of_lt`](03-powerCoeff_of_lt-and-4-more.md#frag-d40a566f), [`powerCoeff_of_le`](03-powerCoeff_of_lt-and-4-more.md#frag-65ab2403)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

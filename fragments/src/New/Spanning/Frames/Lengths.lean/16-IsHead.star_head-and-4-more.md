@@ -42,8 +42,12 @@ content_hash: d217576d7561
 
 **Depends on:**
 - [`IsHead`](15-vecsOfSize-and-8-more.md#frag-fcbad233)
+- [`Size`](02-Size.md#frag-22ef7d11)
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
+- [`exists_isCompact_scaledOrbitalIntegral_support`](../TopCorrelation.lean/22-exists_isCompact_scaledOrbitalIntegral_support.md#frag-6d36ccb5) · `src/New/Spanning/Frames/TopCorrelation.lean`
 - [`exists_lift_of_mem_closeBelow`](../Depth.lean/23-exists_lift_of_mem_closeBelow.md#frag-2e0230bc) · `src/New/Spanning/Frames/Depth.lean`
 - [`exists_unit_mem_stableProducts_of_isHead`](../Depth.lean/33-exists_unit_mem_stableProducts_of_isHead.md#frag-30572d60) · `src/New/Spanning/Frames/Depth.lean`
 - [`exists_mem_boxSet_hasMatrixSize_of_inner_ne_zero`](../FiniteDepth.lean/07-exists_mem_boxSet_hasMatrixSize_of_inner_ne_zero.md#frag-4c94eb19) · `src/New/Spanning/Frames/FiniteDepth.lean`
@@ -79,7 +83,7 @@ p_(l-1), l ≤ j, have size 1), so is the head `star p` of its conjugates. -/
 lemma IsHead.star_head (hp : S.IsHead j p) : S.IsHead j (star p) := by
   simpa [IsHead, ← star_prod, neg_mem_iff_and_star_mem_iff] using hp
 ```
-<sub>`frag:85c864e1` · L467–470 · uses [`IsHead`](15-vecsOfSize-and-8-more.md#frag-fcbad233)</sub>
+<sub>`frag:85c864e1` · L467–470 · uses [`IsHead`](15-vecsOfSize-and-8-more.md#frag-fcbad233), [`Size`](02-Size.md#frag-22ef7d11), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +108,7 @@ lemma mem_ofSize_mono (h : α ∈ S.ofSize i) (hij : i ≤ j := by lia) : α ∈
     S.mul_mem_ofSize h (S.zero_one_mem_ofSize (j - i)).right
   rwa [mul_one, Nat.add_sub_of_le hij] at h_mul
 ```
-<sub>`frag:579ea20b` · L473–477</sub>
+<sub>`frag:579ea20b` · L473–477 · uses [`Size`](02-Size.md#frag-22ef7d11), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -127,7 +131,7 @@ TODO(agent): one line saying what this block is.
 lemma neg_mem_ofSize (h : α ∈ S.ofSize i) : -α ∈ S.ofSize i :=
   S.neg_mem_iff_and_star_mem_iff.left.mpr h
 ```
-<sub>`frag:c805c173` · L480–482</sub>
+<sub>`frag:c805c173` · L480–482 · uses [`Size`](02-Size.md#frag-22ef7d11), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -150,7 +154,7 @@ TODO(agent): one line saying what this block is.
 lemma star_mem_ofSize (h : α ∈ S.ofSize i) : star α ∈ S.ofSize i :=
   S.neg_mem_iff_and_star_mem_iff.right.mpr h
 ```
-<sub>`frag:55a5e255` · L485–487</sub>
+<sub>`frag:55a5e255` · L485–487 · uses [`Size`](02-Size.md#frag-22ef7d11), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -176,7 +180,7 @@ lemma neg_one_pow_mul_mem_ofSize (h : α ∈ S.ofSize i) (k : ℕ) : (-1) ^ k * 
   · rw [h_pow, neg_one_mul]
     exact neg_mem_ofSize h
 ```
-<sub>`frag:02b79fcb` · L490–495 · uses [`neg_mem_ofSize`](#frag-c805c173)</sub>
+<sub>`frag:02b79fcb` · L490–495 · uses [`Size`](02-Size.md#frag-22ef7d11), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`neg_mem_ofSize`](#frag-c805c173)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

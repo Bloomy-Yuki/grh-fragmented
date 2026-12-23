@@ -37,6 +37,8 @@ content_hash: "278894289332"
 
 **Depends on:**
 - [`IsArrow`, `formLift`, `conjForm`](26-formLift-and-2-more.md#frag-cf42fbab)
+- [`ThetaKernel`](../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`swap`](../DualPair/ThetaLiftConvergence.lean/11-swap.md#frag-88fc0532) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
@@ -48,7 +50,9 @@ content_hash: "278894289332"
 - [`petersson_lift_eq_petersson_descent`](../DualPair/ThetaLiftConvergence.lean/27-petersson_lift_eq_petersson_descent.md#frag-20f0eb72) · `src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`
 - [`star_mem_rapidFunctions`](../../Adelic/AutomorphicForms/Basic.lean/31-star_mem_rapidFunctions.md#frag-886e5deb) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`IsEdgeFamily.petersson_lift_eq_mul_inner_modTransposedLift`](../Seesaw.lean/18-IsEdgeFamily.petersson_lift_eq_mul_inner_modTransposedLift.md#frag-38ca316a) · `src/Lib/Weil/Seesaw.lean`
+- [`exists_inner_triangleLift_eq`](../../../New/Determinant/Chain/ChainNorms.lean/17-exists_inner_triangleLift_eq.md#frag-bb43cdca) · `src/New/Determinant/Chain/ChainNorms.lean`
 <!-- /frag:links -->
 
 <a id="frag-448870f7"></a>
@@ -82,7 +86,7 @@ end New
 
 end
 ```
-<sub>`frag:448870f7` · L1016–1036 · uses [`IsArrow`](26-formLift-and-2-more.md#frag-cf42fbab), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`swap`](../DualPair/ThetaLiftConvergence.lean/11-swap.md#frag-88fc0532), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`formLift`](26-formLift-and-2-more.md#frag-f13ab5cd), [`conjForm`](26-formLift-and-2-more.md#frag-cb00a0d0), [`rapidFunctions`](../../Adelic/AutomorphicForms/Basic.lean/30-rapidFunctions.md#frag-837c4d59), [`Space.lift`](../DualPair/ThetaLiftConvergence.lean/08-Space.lift.md#frag-2088a68b) +5 more</sub>
+<sub>`frag:448870f7` · L1016–1036 · uses [`IsArrow`](26-formLift-and-2-more.md#frag-cf42fbab), [`ThetaKernel`](../../Adelic/AutomorphicForms/Basic.lean/03-ThetaKernel.md#frag-e3befa04), [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`swap`](../DualPair/ThetaLiftConvergence.lean/11-swap.md#frag-88fc0532), [`Form`](../../Adelic/AutomorphicForms/Basic.lean/15-formSubmodule-and-2-more.md#frag-191f786d), [`formLift`](26-formLift-and-2-more.md#frag-f13ab5cd), [`conjForm`](26-formLift-and-2-more.md#frag-cb00a0d0) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

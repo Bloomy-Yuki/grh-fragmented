@@ -37,6 +37,7 @@ content_hash: e401fc3d68c2
 
 **Depends on:**
 - [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsBaseAdapted`](../../../Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`SemilocalField`](../../../Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`FinPlace`, `𝔸f`, `𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -75,6 +76,7 @@ content_hash: e401fc3d68c2
 - [`lineTerm_eq_slice`](../LineTerms.lean/14-lineTerm_eq_slice.md#frag-f3a64c3f) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
 - [`slice_localDatum`](../../../Weil/MixedModel/Slices.lean/19-slice_localDatum.md#frag-05f25adc) · `src/Lib/Weil/MixedModel/Slices.lean`
 - [`stdRowDatum_mem`](11-stdRowDatum_mem.md#frag-8926c0a3)
+- [`frameAt`](../../../Weil/MixedModel/IsotropicSplitting.lean/50-frameAt.md#frag-769a164e) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
 - [`exists_lineValue_eq`](../LargeSideConstantTerm.lean/16-exists_lineValue_eq.md#frag-ec0781cb) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
@@ -118,7 +120,7 @@ lemma exists_lineTerm_localDatum (X : V'.Splitting V Unit) [IsBaseAdapted A] [Is
             (χ (π a.2))⁻¹ * χ (π (star a.2) * ϖ.val) else 0) •
             localDatum W V (lineTermReal A X β a.1 v) (stdRowDatum σ χ p) rd := by
 ```
-<sub>`frag:98552bc2` · L462–489 · uses [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`IsBaseAdapted`](../../../Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`SemilocalField`](../../../Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ReadsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/09-ReadsAt.md#frag-51a62771), [`TameLocalChar`](../../../Adelic/Adeles/LocalFactors.lean/19-TameLocalChar.md#frag-1c59e55b), [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c) +10 more</sub>
+<sub>`frag:98552bc2` · L462–489 · uses [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsBaseAdapted`](../../../Weil/MixedModel/AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c), [`SemilocalField`](../../../Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`ReadsAt`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/09-ReadsAt.md#frag-51a62771), [`TameLocalChar`](../../../Adelic/Adeles/LocalFactors.lean/19-TameLocalChar.md#frag-1c59e55b) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -184,7 +186,7 @@ TODO(agent): one line saying what this block is.
 
 end New.Exchange
 ```
-<sub>`frag:560d85b1` · L491–536 · uses [`vacuumFactor`](../../../Weil/MixedModel/Slices.lean/03-vacuumFactor.md#frag-001ed26b), [`isAdapted_lineTermSplitting`](../LineTerms.lean/16-isAdapted_lineTermSplitting.md#frag-282c17d4), [`invOnUnits`](../../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-09d709a7), [`ReadsAt.ψ`](../../../Weil/MixedModel/Slices.lean/14-ReadsAt.md#frag-3ce72ff0), [`div_invOnUnits`](../../../Weil/TameGaussSum.lean/07-div_invOnUnits.md#frag-93aebcb7), [`exists_local_gauss_sum`](../../../Weil/TameGaussSum.lean/08-exists_local_gauss_sum.md#frag-887e8aa2), [`ReadsAt.hasIntegralConductor_psi`](../../../Weil/MixedModel/Slices.lean/16-ReadsAt.hasIntegralConductor_psi.md#frag-531a24c1), [`IntegralFrame`](../../../Weil/TameGaussSum.lean/05-IntegralFrame.md#frag-9ef58a8b) +24 more</sub>
+<sub>`frag:560d85b1` · L491–536 · uses [`vacuumFactor`](../../../Weil/MixedModel/Slices.lean/03-vacuumFactor.md#frag-001ed26b), [`isAdapted_lineTermSplitting`](../LineTerms.lean/16-isAdapted_lineTermSplitting.md#frag-282c17d4), [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`invOnUnits`](../../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-09d709a7), [`ReadsAt.ψ`](../../../Weil/MixedModel/Slices.lean/14-ReadsAt.md#frag-3ce72ff0), [`div_invOnUnits`](../../../Weil/TameGaussSum.lean/07-div_invOnUnits.md#frag-93aebcb7), [`exists_local_gauss_sum`](../../../Weil/TameGaussSum.lean/08-exists_local_gauss_sum.md#frag-887e8aa2) +27 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

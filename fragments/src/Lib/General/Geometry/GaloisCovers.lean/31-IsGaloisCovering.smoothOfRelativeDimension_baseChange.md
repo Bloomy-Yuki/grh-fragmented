@@ -44,7 +44,11 @@ content_hash: e9df6ac85ff2
 - [`smoothOfRelativeDimension_pullback_snd_comp`](30-smoothOfRelativeDimension_pullback_snd_comp.md#frag-ff31801e)
 - [`IsGaloisCovering.etale_of_isPullback`](28-IsGaloisCovering.etale_of_isPullback.md#frag-56ed41e0)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.Variety.Model.isNullHecke_mul_of_kills_weight`](../../../Shimura/Eigenspace.lean/08-New.Variety.Model.isNullHecke_mul_of_kills_weight.md#frag-5769f996) · `src/Lib/Shimura/Eigenspace.lean`
+- [`New.Variety.Model.aeval_heckePoly_eq_zero_of_isEigenQuotient`](../../../Shimura/Eigenspace.lean/10-New.Variety.Model.aeval_heckePoly_eq_zero_of_isEigenQuotient.md#frag-d203476d) · `src/Lib/Shimura/Eigenspace.lean`
+- [`New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient`](../../../Shimura/Eigenspace.lean/11-New.Variety.Model.isKilledBy_heckePoly_of_isEigenQuotient.md#frag-a3498b16) · `src/Lib/Shimura/Eigenspace.lean`
+- [`New.Variety.Model.exists_galois_rep`](../../../Shimura/Eigenspace.lean/12-New.Variety.Model.exists_galois_rep.md#frag-e984c15f) · `src/Lib/Shimura/Eigenspace.lean`
 <!-- /frag:links -->
 
 <a id="frag-ac6d4acf"></a>

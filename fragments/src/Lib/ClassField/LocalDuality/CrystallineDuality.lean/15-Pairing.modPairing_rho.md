@@ -36,6 +36,7 @@ content_hash: aedf3dcaf770
 **Source:** [`src/Lib/ClassField/LocalDuality/CrystallineDuality.lean` L264–280](../../../../../../src/Lib/ClassField/LocalDuality/CrystallineDuality.lean#L264-L280) · **File overview:** [CrystallineDuality.lean](README.md)
 
 **Depends on:**
+- [`GalLattice`](02-GalLattice.md#frag-383770f6)
 - [`Pairing.modPairing`](07-Pairing.modPairing-and-1-more.md#frag-9eee32c1)
 - [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
@@ -64,7 +65,7 @@ with `χ` the cyclotomic character. -/
 lemma Pairing.modPairing_rho (g : Γ) (y : Y) (l : L) :
     P.modPairing (Y.ρ g y) (L.ρ g l) = χ g • P.modPairing y l := by
 ```
-<sub>`frag:ae988028` · L264–268 · uses [`Pairing.modPairing`](07-Pairing.modPairing-and-1-more.md#frag-9eee32c1), [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112)</sub>
+<sub>`frag:ae988028` · L264–268 · uses [`GalLattice`](02-GalLattice.md#frag-383770f6), [`Pairing.modPairing`](07-Pairing.modPairing-and-1-more.md#frag-9eee32c1), [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
 
 end
 ```
-<sub>`frag:37c11ca2` · L270–280 · uses [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`Pairing.extensionForm`](13-instance-Free-Z_-p-L-and-1-more.md#frag-8f9bd4a6), [`Selmer.nsmul_quot_eq_zero`](../../../General/Algebra/FittingIdealsAndLengths.lean/06-relLength_bot-and-6-more.md#frag-1ccba349), [`extensionRep`](../../../PadicHodge/BlochKato.lean/07-extensionRep.md#frag-41c6e83d), [`Pairing.extensionForm_equivariant`](14-Pairing.extensionForm_equivariant.md#frag-a32b5444), [`Pairing.modPairing`](07-Pairing.modPairing-and-1-more.md#frag-9eee32c1)</sub>
+<sub>`frag:37c11ca2` · L270–280 · uses [`GalLattice`](02-GalLattice.md#frag-383770f6), [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`χ`](../../../PadicHodge/Crystalline/Basic.lean/08-fragment-and-1-more.md#frag-37003112), [`Pairing.extensionForm`](13-instance-Free-Z_-p-L-and-1-more.md#frag-8f9bd4a6), [`Selmer.nsmul_quot_eq_zero`](../../../General/Algebra/FittingIdealsAndLengths.lean/06-relLength_bot-and-6-more.md#frag-1ccba349), [`extensionRep`](../../../PadicHodge/BlochKato.lean/07-extensionRep.md#frag-41c6e83d), [`Pairing.extensionForm_equivariant`](14-Pairing.extensionForm_equivariant.md#frag-a32b5444), [`Pairing.modPairing`](07-Pairing.modPairing-and-1-more.md#frag-9eee32c1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

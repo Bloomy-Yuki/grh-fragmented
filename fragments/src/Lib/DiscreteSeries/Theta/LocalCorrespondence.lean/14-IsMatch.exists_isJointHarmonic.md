@@ -37,6 +37,8 @@ content_hash: 5990f05f413e
 
 **Depends on:**
 - [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsJointHarmonic`](../FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`relWeight`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-d96417e0) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
@@ -49,9 +51,11 @@ content_hash: 5990f05f413e
 - [`layerCol`, `layerRow`](11-Layer-and-2-more.md#frag-6dedb533)
 - [`IsMatch.swap`](../FockDualPair.lean/28-IsMatch.swap.md#frag-0f805edf) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 - [`IsMatch.isLayering`](13-IsMatch.isLayering.md#frag-594a6fc0)
+- [`IsLayering.isJointHighest_prod_det`](07-IsLayering.isJointHighest_prod_det.md#frag-280a202a)
 
 **Used by:**
 - [`isJointHarmonic_jointHarmonicAt`](../../../Weil/Lift.lean/11-ParamsCorrespond.isMatch-and-3-more.md#frag-472633a9) · `src/Lib/Weil/Lift.lean`
+- [`FitsParams.lowestKType_eq_staircaseWeight`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/49-FitsParams.lowestKType_eq_staircaseWeight.md#frag-1cd222d2) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 <!-- /frag:links -->
 
 <a id="frag-75d8ec8e"></a>
@@ -75,7 +79,7 @@ This is the existence part of the known correspondence of discrete series by joi
 theorem IsMatch.exists_isJointHarmonic (hm : IsMatch T l l') :
     ∃ Φ : MvPolynomial ι ℂ, IsJointHarmonic T l l' Φ := by
 ```
-<sub>`frag:75d8ec8e` · L440–450 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`IsJointHarmonic`](../FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c)</sub>
+<sub>`frag:75d8ec8e` · L440–450 · uses [`IsMatch`](../FockDualPair.lean/25-IsMatch.md#frag-1829e459), [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsJointHarmonic`](../FockDualPair.lean/26-IsJointHarmonic.md#frag-cf6dfc8c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +121,7 @@ end New
 
 end JointHarmonicExists
 ```
-<sub>`frag:c94d5ad1` · L452–473 · uses [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61), [`relWeight`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-d96417e0), [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`IsMatch.relWeight_eq_neg`](../FockJointHarmonics.lean/07-IsMatch.relWeight_eq_neg.md#frag-611d705a), [`pairSign`](../FockDualPair.lean/06-pairSign.md#frag-e875563b), [`DiscreteSeries.int_unit_val_eq_one_or_neg_one`](../FockJointHarmonics.lean/02-DiscreteSeries.int_unit_val_eq_one_or_neg_one.md#frag-139265bd), [`IsLayering`](04-IsLayering.md#frag-ca1ef5f0), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) +4 more</sub>
+<sub>`frag:c94d5ad1` · L452–473 · uses [`FockDualPair`](../FockDualPair.lean/07-FockDualPair.md#frag-e563c7a7), [`IsMatchedPair`](../FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-dd318c61), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`relWeight`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-d96417e0), [`swap`](../FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-b55c8720), [`IsMatch.relWeight_eq_neg`](../FockJointHarmonics.lean/07-IsMatch.relWeight_eq_neg.md#frag-611d705a), [`pairSign`](../FockDualPair.lean/06-pairSign.md#frag-e875563b), [`DiscreteSeries.int_unit_val_eq_one_or_neg_one`](../FockJointHarmonics.lean/02-DiscreteSeries.int_unit_val_eq_one_or_neg_one.md#frag-139265bd) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

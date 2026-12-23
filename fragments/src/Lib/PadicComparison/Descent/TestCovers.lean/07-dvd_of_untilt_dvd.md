@@ -37,6 +37,7 @@ content_hash: 6e6d1912c2d1
 
 **Depends on:**
 - [`TiltRing`](../TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
+- [`PadicTest`](../TestCategory.lean/13-PadicTest.md#frag-23861aed) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`tiltPiEquiv`](06-tiltPiEquiv.md#frag-a298b65f)
 - [`untilt_dvd_iff`](../../../PadicHodge/PeriodRings/AxTheorem.lean/07-untilt_dvd_iff.md#frag-0ae50fcb) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`untilt_tiltMap`](../../../PadicHodge/PeriodRings/AxTheorem.lean/05-untilt_tiltMap.md#frag-2c5e9a15) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
@@ -64,7 +65,7 @@ lemma dvd_of_untilt_dvd {x y : c.TiltRing} (h : x.untilt ∣ y.untilt) : x ∣ y
     untilt_tiltMap (Pi.evalRingHom c.Cell i) z
   simpa [h_comp] using pi_dvd_iff.mp h i
 ```
-<sub>`frag:9c696265` · L117–124 · uses [`TiltRing`](../TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`tiltPiEquiv`](06-tiltPiEquiv.md#frag-a298b65f), [`untilt_dvd_iff`](../../../PadicHodge/PeriodRings/AxTheorem.lean/07-untilt_dvd_iff.md#frag-0ae50fcb), [`untilt_tiltMap`](../../../PadicHodge/PeriodRings/AxTheorem.lean/05-untilt_tiltMap.md#frag-2c5e9a15)</sub>
+<sub>`frag:9c696265` · L117–124 · uses [`TiltRing`](../TestCategory.lean/16-TiltRing-and-4-more.md#frag-f4ddeb36), [`PadicTest`](../TestCategory.lean/13-PadicTest.md#frag-23861aed), [`tiltPiEquiv`](06-tiltPiEquiv.md#frag-a298b65f), [`untilt_dvd_iff`](../../../PadicHodge/PeriodRings/AxTheorem.lean/07-untilt_dvd_iff.md#frag-0ae50fcb), [`untilt_tiltMap`](../../../PadicHodge/PeriodRings/AxTheorem.lean/05-untilt_tiltMap.md#frag-2c5e9a15)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,9 @@ content_hash: 5553cd64ef66
 **Depends on:**
 - [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`arrowTensor`, `liftWeilFin`, `tripleWeil`](02-flipSum-and-4-more.md#frag-165897e0)
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`arrowProduct_twistedPairWeil`](10-arrowProduct_twistedPairWeil.md#frag-9edf6ff0)
 
 **Used by:**
@@ -64,7 +67,7 @@ lemma arrowTensor_map_liftWeilFin (p : Gf E ι) (q : Gf E ι') (r : Gf E ι'') :
   | tmul u u' => simp [arrowProduct_twistedPairWeil, arrowTensor, tripleWeil]
   | add u u' hu hu' => simp_all [arrowTensor]
 ```
-<sub>`frag:4f1d0cc4` · L299–308 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`arrowTensor`](02-flipSum-and-4-more.md#frag-165897e0), [`liftWeilFin`](02-flipSum-and-4-more.md#frag-1b021002), [`tripleWeil`](02-flipSum-and-4-more.md#frag-895066da), [`arrowProduct_twistedPairWeil`](10-arrowProduct_twistedPairWeil.md#frag-9edf6ff0)</sub>
+<sub>`frag:4f1d0cc4` · L299–308 · uses [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`arrowTensor`](02-flipSum-and-4-more.md#frag-165897e0), [`liftWeilFin`](02-flipSum-and-4-more.md#frag-1b021002), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`tripleWeil`](02-flipSum-and-4-more.md#frag-895066da), [`arrowProduct_twistedPairWeil`](10-arrowProduct_twistedPairWeil.md#frag-9edf6ff0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

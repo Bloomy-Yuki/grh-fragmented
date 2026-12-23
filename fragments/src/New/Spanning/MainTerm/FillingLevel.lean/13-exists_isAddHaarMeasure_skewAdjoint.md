@@ -38,6 +38,7 @@ content_hash: f117e3c114fb
 
 **Depends on:**
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isClosed_skewAdjoint`, `skewPart`](../../../../Lib/General/Measure/QuadricDisintegration.lean/04-skewPart-and-4-more.md#frag-58ff2409) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`IsStarStable`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/24-IsStarStable.md#frag-c9dfa82b) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 - [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
@@ -69,7 +70,7 @@ lemma exists_isAddHaarMeasure_skewAdjoint {i τ : LocProd T} (hi : i ∈ O) (hτ
         (fun p : skewAdjoint (LocProd T) × skewAdjoint (LocProd T) ↦ τ * i * p.1.val + p.2.val)
         (ν.prod ν) := by
 ```
-<sub>`frag:f2b13e53` · L295–307 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb)</sub>
+<sub>`frag:f2b13e53` · L295–307 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +120,7 @@ TODO(agent): one line saying what this block is.
       (ν.prod ν) volume (by measurability) .univ h_lift isCompact_O.measurableSet
   exact ⟨ν, inferInstance, hν, by fun_prop, h_map⟩
 ```
-<sub>`frag:05d999d3` · L309–338 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`isClosed_skewAdjoint`](../../../../Lib/General/Measure/QuadricDisintegration.lean/04-skewPart-and-4-more.md#frag-58ff2409), [`skewPart`](../../../../Lib/General/Measure/QuadricDisintegration.lean/04-skewPart-and-4-more.md#frag-68df0977), [`IsStarStable`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/24-IsStarStable.md#frag-c9dfa82b), [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504)</sub>
+<sub>`frag:05d999d3` · L309–338 · uses [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`isClosed_skewAdjoint`](../../../../Lib/General/Measure/QuadricDisintegration.lean/04-skewPart-and-4-more.md#frag-58ff2409), [`skewPart`](../../../../Lib/General/Measure/QuadricDisintegration.lean/04-skewPart-and-4-more.md#frag-68df0977), [`IsStarStable`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/24-IsStarStable.md#frag-c9dfa82b), [`SemilocalField`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/17-SemilocalField.md#frag-53353504)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

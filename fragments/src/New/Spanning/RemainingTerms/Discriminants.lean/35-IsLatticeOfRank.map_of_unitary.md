@@ -45,7 +45,8 @@ content_hash: efb00757991f
 - [`IsLatticeOfRank.map_of_hasLeftInv`](33-IsLatticeOfRank.map_of_hasLeftInv.md#frag-5c3d5ed5)
 - [`IsLatticeOfRank.discriminant_map_of_unitary`](34-IsLatticeOfRank.discriminant_map_of_unitary.md#frag-1d296907)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`tsum_discriminant_inv_le_of_out_eq`](../LatticesOfCorank.lean/10-tsum_discriminant_inv_le_of_out_eq.md#frag-6fde447d) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 <!-- /frag:links -->
 
 <a id="frag-49df0a02"></a>

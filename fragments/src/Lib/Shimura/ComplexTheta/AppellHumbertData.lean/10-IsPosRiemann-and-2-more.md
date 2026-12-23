@@ -37,7 +37,7 @@ content_hash: d17f4d26edf6
 
 **Depends on:**
 - [`RealComplexForm.riemannForm`](07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21)
-- [`ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1)
+- [`RealComplexForm`, `ThetaTori.LatticeForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a)
 
 **Used by:**
 - [`instance : IsPosRiemann L.hermitianForm`](../../../CM/Sigma/Basic.lean/09-instance-IsPosRiemann-L.hermitianForm.md#frag-d3259543) · `src/Lib/CM/Sigma/Basic.lean`
@@ -47,8 +47,20 @@ content_hash: d17f4d26edf6
 - [`isPosRiemann_of_re_pos`, `IsPosRiemann.nsmul`, `thetaShift_zero`, `thetaShift_mul`, `thetaShift_pow`](14-thetaShift_zero-and-4-more.md#frag-405e150d)
 - [`instance [h : IsPosRiemann B] [NeZero n] : IsPosRiemann (n…`](15-instance-h-IsPosRiemann-B-NeZero-n-IsPosRiemann-n-and-2-more.md#frag-0afe9d81)
 - [`exists_factor_of_automorphy`](33-exists_factor_of_automorphy.md#frag-3c339ad9)
+- [`IsPosRiemann.nondegenerate`](35-IsPosRiemann.nondegenerate.md#frag-62fc4d14)
 - [`IsPosRiemann.eventually_add_neg`](36-IsPosRiemann.eventually_add_neg.md#frag-8ba4ca2f)
+- [`IsAppellHumbert.isFullRankLattice_dualLattice`](37-IsAppellHumbert.isFullRankLattice_dualLattice.md#frag-58794540)
+- [`IsPosRiemann.isDualFamily`](38-IsPosRiemann.isDualFamily.md#frag-8ef14380)
+- [`IsAppellHumbert.isCompact_range_norm_thetaShift`](39-IsAppellHumbert.isCompact_range_norm_thetaShift.md#frag-0db61a22)
 - [commands](../DimensionFormula.lean/01-imports.md#frag-112a6d83) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`IsAppellHumbert.exists_mem_thetaSpace_ne_zero`](../DimensionFormula.lean/05-IsAppellHumbert.exists_mem_thetaSpace_ne_zero.md#frag-e1a769ac) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`continuous_uncurry_thetaShift`](../DimensionFormula.lean/08-continuous_uncurry_thetaShift.md#frag-0fad7d91) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`isContPeriodic_pairingIntegrand`](../DimensionFormula.lean/10-isContPeriodic_pairingIntegrand.md#frag-769f0a7e) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`differentiable_pairingMean`](../DimensionFormula.lean/12-differentiable_pairingMean.md#frag-85bae621) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`pairingMean_neg`](../DimensionFormula.lean/13-pairingMean_neg.md#frag-f3093c64) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`pairingMean_eq_zero_of_eq_zero`](../DimensionFormula.lean/14-pairingMean_eq_zero_of_eq_zero.md#frag-64eca4ca) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`IsAppellHumbert.exists_injective_to_dual_quotient`](../DimensionFormula.lean/15-IsAppellHumbert.exists_injective_to_dual_quotient.md#frag-041e1f4d) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`IsAppellHumbert.linearIndependent_thetaShiftEnd_out`](../DimensionFormula.lean/18-IsAppellHumbert.linearIndependent_thetaShiftEnd_out.md#frag-8d28f98e) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zero`](../DimensionFormula.lean/26-New.IsAppellHumbert.exists_mem_thetaSpace_nsmul_apply_ne_zer.md#frag-b24b7613) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`hasShiftBound_one_of_ker`](../../GoodReduction/MultiplicativeNorm.lean/20-hasShiftBound_one_of_ker.md#frag-ef538bee) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 - [`hasShiftBound_of_torsionAction`](../../GoodReduction/MultiplicativeNorm.lean/22-hasShiftBound_of_torsionAction.md#frag-f210ea4f) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
@@ -68,12 +80,27 @@ content_hash: d17f4d26edf6
 - [`isPosRiemann_fockForm`](../../../Weil/Construction/ThetaDictionary.lean/04-isPosRiemann_fockForm.md#frag-b71a867b) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
 - [`dualLattice_fockForm_le_realLattice`](../../../Weil/Construction/ThetaDictionary.lean/39-dualLattice_fockForm_le_realLattice.md#frag-be473a1d) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
 - [`finrank_thetaSpace_realLattice`](../../../Weil/Construction/ThetaDictionary.lean/40-finrank_thetaSpace_realLattice.md#frag-8d6c1eba) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`twistedTranslate`](../../../CM/Sigma/Basic.lean/40-fragment-and-7-more.md#frag-01840604) · `src/Lib/CM/Sigma/Basic.lean`
+- [`lift_commutator_iff_weil_pairing`](../../ArcExtension.lean/13-lift_commutator_iff_weil_pairing.md#frag-4ae61a55) · `src/Lib/Shimura/ArcExtension.lean`
 - [`differentiable_thetaShift`, `thetaShift_apply_apply`](12-differentiable_thetaShift-and-4-more.md#frag-93cfac1d)
 - [`ThetaTori.normalizedShift`](../DimensionFormula.lean/27-ThetaTori.canonicalMultiplier-and-1-more.md#frag-fbb173c6) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
+- [`eventually_hasShiftBound`](../../GoodReduction/MultiplicativeNorm.lean/23-eventually_hasShiftBound.md#frag-62b0adbe) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`normBall_pow`](../../ThetaNormality/NormalGeneration.lean/17-normBall_pow.md#frag-a54f86c3) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`thetaShift_thetaProduct`](../../ThetaNormality/RiemannRelation.lean/06-thetaShift_thetaProduct.md#frag-3633e2bb) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
+- [`thetaShift_periodPoint_thetaProduct`](../../ThetaNormality/RiemannRelation.lean/07-thetaShift_periodPoint_thetaProduct.md#frag-e3ee192f) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
+- [`riemann_relation`](../../ThetaNormality/RiemannRelation.lean/08-riemann_relation.md#frag-36896159) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
+- [`ratShift`](../../../Weil/Construction/ThetaDictionary.lean/10-ratShift-and-2-more.md#frag-be75cef0) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`normalizedShift_prod_comp_of_mem_lattice`](../../../../New/Derivatives/Vacuum/TightFrames.lean/38-normalizedShift_prod_comp_of_mem_lattice.md#frag-1ac8c9d9) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`addSubgroupOf_dualLattice_nsmul_eq_range`](../../../CM/Sigma/Basic.lean/11-addSubgroupOf_dualLattice_nsmul_eq_range.md#frag-0fa87c19) · `src/Lib/CM/Sigma/Basic.lean`
+- [`IsAppellHumbert.finrank_thetaSpace_nsmul`](../../../CM/Sigma/Basic.lean/12-IsAppellHumbert.finrank_thetaSpace_nsmul.md#frag-99768220) · `src/Lib/CM/Sigma/Basic.lean`
+- [`exists_mul_sigma_sq_eq_translatedX_mul_theta_sq`](../../../CM/Sigma/ThetaSections.lean/18-exists_mul_sigma_sq_eq_translatedX_mul_theta_sq.md#frag-da383108) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`exists_hom_of_hasThetaCoords`](../../ArcExtension.lean/21-exists_hom_of_hasThetaCoords.md#frag-d16ddadc) · `src/Lib/Shimura/ArcExtension.lean`
-- [`IsAppellHumbert.isFullRankLattice_dualLattice`](37-IsAppellHumbert.isFullRankLattice_dualLattice.md#frag-58794540)
-- [`IsPosRiemann.isDualFamily`](38-IsPosRiemann.isDualFamily.md#frag-8ef14380)
+- [`ThetaTori.mem_dualLattice_nsmul`](16-mem_thetaSpace_iff-and-4-more.md#frag-9faf2eba)
 - [`New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_one`](../../GoodReduction/MultiplicativeNorm.lean/28-New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_on.md#frag-a1510bb2) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`dualLattice_nsmul_le`](../../ThetaNormality/NormalGeneration.lean/09-thetaNorm_smul-and-3-more.md#frag-dda94b75) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`pow`](../../ThetaNormality/NormalGeneration.lean/14-pow.md#frag-21d23e7d) · `src/Lib/Shimura/ThetaNormality/NormalGeneration.lean`
+- [`isSmallForm_iff_forall_eval_map_eq_zero`](../../ThetaNormality/RiemannRelation.lean/15-isSmallForm_iff_forall_eval_map_eq_zero.md#frag-3202544a) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
+- [`isCutOutAt_reduction`](../../ThetaNormality/RiemannRelation.lean/17-isCutOutAt_reduction.md#frag-7b5c1387) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 <!-- /frag:links -->
 
 <a id="frag-98ceb4fc"></a>
@@ -91,7 +118,7 @@ class IsPosRiemann : Prop where
   /-- E(u, iu) > 0 for every u ≠ 0. -/
   riemannForm_pos : ∀ u ≠ (0 : V), 0 < B.riemannForm u (I • u)
 ```
-<sub>`frag:98ceb4fc` · L153–157 · uses [`RealComplexForm.riemannForm`](07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21)</sub>
+<sub>`frag:98ceb4fc` · L153–157 · uses [`RealComplexForm.riemannForm`](07-RealComplexForm.riemannForm-and-1-more.md#frag-ea322f21), [`RealComplexForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +145,7 @@ exponential in `New.RealComplexForm.thetaSpace`, so for `a ∈ L` it multiplies 
 def RealComplexForm.thetaShift (a : V) : (V → ℂ) →ₗ[ℂ] V → ℂ :=
   (fun z ↦ Complex.exp (-(B a z + B a a / 2))) • funLeft ℂ ℂ (· + a)
 ```
-<sub>`frag:9f8027c5` · L160–166</sub>
+<sub>`frag:9f8027c5` · L160–166 · uses [`RealComplexForm`](05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

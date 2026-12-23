@@ -39,9 +39,10 @@ content_hash: a84570f1bd9b
 - [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) · `src/Lib/ClassField/Places/Ideles.lean`
+- [`locIdele`, `principalIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`finiteIndex_idele_subgroup_of_isOpen`](../../Places/Ideles.lean/16-finiteIndex_idele_subgroup_of_isOpen.md#frag-f5ba8211) · `src/Lib/ClassField/Places/Ideles.lean`
+- [`IsTotallyPositive`](../../Places/Ideles.lean/09-IsTotallyPositive.md#frag-77c50120) · `src/Lib/ClassField/Places/Ideles.lean`
 - [`index_le_finrank_of_adeleNorm_mem`](14-index_le_finrank_of_adeleNorm_mem.md#frag-0f25cdc5)
 - [`New.frequently_prime_uniformizer_div_mem_of_adeleNorm_mem`](15-New.frequently_prime_uniformizer_div_mem_of_adeleNorm_mem.md#frag-08ba9dfb)
 
@@ -74,7 +75,7 @@ lemma New.second_inequality (h_norm : ∀ y : (𝔸f L)ˣ, Units.map (adeleNorm 
 
 end SecondInequality
 ```
-<sub>`frag:319674ad` · L365–379 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`finiteIndex_idele_subgroup_of_isOpen`](../../Places/Ideles.lean/16-finiteIndex_idele_subgroup_of_isOpen.md#frag-f5ba8211), [`index_le_finrank_of_adeleNorm_mem`](14-index_le_finrank_of_adeleNorm_mem.md#frag-0f25cdc5) +1 more</sub>
+<sub>`frag:319674ad` · L365–379 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`adeleNorm`](../../../Adelic/Adeles/IdeleModulus.lean/21-instance-Free-Af-K-Af-L-and-2-more.md#frag-e535ed3a), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`uniformizer`](../../../Adelic/Adeles/Basic.lean/06-uniformizer.md#frag-d11eb635), [`finiteIndex_idele_subgroup_of_isOpen`](../../Places/Ideles.lean/16-finiteIndex_idele_subgroup_of_isOpen.md#frag-f5ba8211), [`IsTotallyPositive`](../../Places/Ideles.lean/09-IsTotallyPositive.md#frag-77c50120) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

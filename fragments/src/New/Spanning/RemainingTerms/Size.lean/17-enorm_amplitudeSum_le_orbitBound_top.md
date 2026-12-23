@@ -39,8 +39,10 @@ content_hash: 4c623f774560
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsStable`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8a125326) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`G`, `Classes`, `ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`termDisc`, `unipotentCovolume`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214) · `src/New/Spanning/Unfolding/Setup.lean`
-- [`Classes`, `ResidueGL`, `G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`amplitudeSum`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-343e4044) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`termsOver`, `frameBoxRadius`, `classUnipotent₀`, `classUnipotent`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`IsNearRepresentative`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-7e0802c6) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
@@ -52,6 +54,7 @@ content_hash: 4c623f774560
 - [`isBoxPartitionOfUnity_reducedIndicator`](../../Unfolding/Packing.lean/04-isBoxPartitionOfUnity_reducedIndicator.md#frag-472ba7e2) · `src/New/Spanning/Unfolding/Packing.lean`
 - [`InCut`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-60ce504a) · `src/New/Spanning/Bessel/Basic.lean`
 - [`frameBox`](../../Bessel/Basic.lean/04-frameBox.md#frag-2379eef2) · `src/New/Spanning/Bessel/Basic.lean`
+- [`IsBoxPartitionOfUnity.mem_frameBox`](../../Unfolding/Packing.lean/05-IsBoxPartitionOfUnity.mem_frameBox.md#frag-185d58e0) · `src/New/Spanning/Unfolding/Packing.lean`
 - [`ratToInf`](../../Unfolding/Setup.lean/12-latticeBasis-and-9-more.md#frag-eca86254) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`tsum_representative_weight_eq_one`](16-tsum_representative_weight_eq_one.md#frag-aa10f261)
 - [`besselKernel`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-3b23b64f) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -62,6 +65,7 @@ content_hash: 4c623f774560
 - [`isIntegral_termDisc`](14-isIntegral_termDisc.md#frag-0b8e9b4d)
 - [`enorm_integral_besselKernel_le`](12-enorm_integral_besselKernel_le.md#frag-78941199)
 - [`prod_pairingBoundSq_le`](../OrbitSize.lean/13-prod_pairingBoundSq_le.md#frag-1281efce) · `src/New/Spanning/RemainingTerms/OrbitSize.lean`
+- [`IsNear.inv_pow_le_orbitBound`](../OrbitSize.lean/06-IsNear.inv_pow_le_orbitBound.md#frag-500556db) · `src/New/Spanning/RemainingTerms/OrbitSize.lean`
 - [`toReal_smul_besselKernel_eq_zero`](15-toReal_smul_besselKernel_eq_zero.md#frag-ca52dc8e)
 
 **Used by:**
@@ -96,7 +100,7 @@ lemma enorm_amplitudeSum_le_orbitBound_top (hT : S.IsStable T)
         ENNReal.ofReal (S.unipotentCovolume * S.orbitBound ⊤ (S.termDiscNorm γ))
       else 0 := by
 ```
-<sub>`frag:42794518` · L498–515 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsStable`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8a125326), [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`amplitudeSum`](../../Unfolding/Setup.lean/28-amplitude-and-2-more.md#frag-343e4044), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`IsNearRepresentative`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-7e0802c6) +3 more</sub>
+<sub>`frag:42794518` · L498–515 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`IsStable`](../../Unfolding/Setup.lean/33-ideleM-and-4-more.md#frag-8a125326), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`termDisc`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-a6cb3214), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -179,7 +183,7 @@ TODO(agent): one line saying what this block is.
       fun h_same ↦ h_nearRep (by simpa [h_rep] using h_maximal h_same (fun _ ↦ hδ) hδ)
     simp [ω, toReal_smul_besselKernel_eq_zero h_none]
 ```
-<sub>`frag:acfca881` · L517–579 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`reducedIndicator`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-0c8326b5), [`IsBoxPartitionOfUnity`](../../Unfolding/Setup.lean/16-IsBoxPartitionOfUnity.md#frag-c72b28c9), [`isBoxPartitionOfUnity_reducedIndicator`](../../Unfolding/Packing.lean/04-isBoxPartitionOfUnity_reducedIndicator.md#frag-472ba7e2), [`InCut`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-60ce504a), [`frameBox`](../../Bessel/Basic.lean/04-frameBox.md#frag-2379eef2), [`frameBoxRadius`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-31b8cd92), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29) +19 more</sub>
+<sub>`frag:acfca881` · L517–579 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`reducedIndicator`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-0c8326b5), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`IsBoxPartitionOfUnity`](../../Unfolding/Setup.lean/16-IsBoxPartitionOfUnity.md#frag-c72b28c9), [`isBoxPartitionOfUnity_reducedIndicator`](../../Unfolding/Packing.lean/04-isBoxPartitionOfUnity_reducedIndicator.md#frag-472ba7e2), [`InCut`](../../Bessel/Basic.lean/52-InCut-and-4-more.md#frag-60ce504a), [`frameBox`](../../Bessel/Basic.lean/04-frameBox.md#frag-2379eef2) +23 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

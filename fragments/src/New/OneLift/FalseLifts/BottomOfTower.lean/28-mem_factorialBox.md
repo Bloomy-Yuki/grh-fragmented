@@ -36,7 +36,7 @@ content_hash: 08baf280bc3f
 **Source:** [`src/New/OneLift/FalseLifts/BottomOfTower.lean` L501–504](../../../../../../src/New/OneLift/FalseLifts/BottomOfTower.lean#L501-L504) · **File overview:** [BottomOfTower.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`factorialBox`](27-factorialBox.md#frag-8df631f1)
 - [`factorialIdele`](25-factorialIdele.md#frag-3ab6d388)
 - [`integralBox`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-657d618a) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
@@ -60,7 +60,7 @@ the group of the vectors that are integral at every place of `S`. -/
 lemma mem_factorialBox {i : ℕ} {x : m → 𝔸f E} :
     x ∈ factorialBox m S i ↔ (factorialIdele E i)⁻¹.val • x ∈ integralBox m S := .rfl
 ```
-<sub>`frag:cbd5e87c` · L501–504 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`factorialBox`](27-factorialBox.md#frag-8df631f1), [`factorialIdele`](25-factorialIdele.md#frag-3ab6d388), [`integralBox`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-657d618a)</sub>
+<sub>`frag:cbd5e87c` · L501–504 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`factorialBox`](27-factorialBox.md#frag-8df631f1), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`factorialIdele`](25-factorialIdele.md#frag-3ab6d388), [`integralBox`](../../../../Lib/Weil/MixedModel/SchwartzBruhat.lean/02-integralBox-and-1-more.md#frag-657d618a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

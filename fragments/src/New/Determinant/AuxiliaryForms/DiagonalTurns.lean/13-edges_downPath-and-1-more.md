@@ -37,10 +37,13 @@ content_hash: c3dd7e188e5d
 
 **Depends on:**
 - [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`downPath`, `rightPath`](12-downPath-and-1-more.md#frag-aa985d5e)
 - [`diagonalCorner`](11-diagonalCorner.md#frag-c126c588)
 - [`TwoGridPath.edges`](../PathData.lean/44-TwoGridPath.edges.md#frag-3f5690c2) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`edges`](../PathData.lean/39-columnEdge-and-3-more.md#frag-81ae9134) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`oldEdges`, `newEdges`](../Turns.lean/03-oldEdges-and-2-more.md#frag-e05b220a) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
 
 **Used by:**
 - [`columnPeriod_eq_mul_rowPeriod`](26-columnPeriod_eq_mul_rowPeriod.md#frag-eb988b30)
@@ -62,7 +65,7 @@ lemma edges_downPath (q : Bool → GridPath 0 D.m j (j + 1)) : (downPath q).edge
     (D.diagonalCorner j).oldEdges ((q false).edges false ∪ (q true).edges true) := by
   simp [TwoGridPath.edges, GridPath.edges, insert_comm]
 ```
-<sub>`frag:68744bc5` · L202–206 · uses [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca), [`downPath`](12-downPath-and-1-more.md#frag-aa985d5e), [`diagonalCorner`](11-diagonalCorner.md#frag-c126c588), [`TwoGridPath.edges`](../PathData.lean/44-TwoGridPath.edges.md#frag-3f5690c2), [`edges`](../PathData.lean/39-columnEdge-and-3-more.md#frag-81ae9134)</sub>
+<sub>`frag:68744bc5` · L202–206 · uses [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`downPath`](12-downPath-and-1-more.md#frag-aa985d5e), [`diagonalCorner`](11-diagonalCorner.md#frag-c126c588), [`TwoGridPath.edges`](../PathData.lean/44-TwoGridPath.edges.md#frag-3f5690c2), [`edges`](../PathData.lean/39-columnEdge-and-3-more.md#frag-81ae9134), [`oldEdges`](../Turns.lean/03-oldEdges-and-2-more.md#frag-e05b220a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +90,7 @@ lemma edges_rightPath (q : Bool → GridPath 0 D.m j (j + 1)) : (rightPath q).ed
     (D.diagonalCorner j).newEdges ((q false).edges false ∪ (q true).edges true) := by
   simp [TwoGridPath.edges, GridPath.edges, insert_comm]
 ```
-<sub>`frag:9cf9257c` · L209–213 · uses [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca), [`rightPath`](12-downPath-and-1-more.md#frag-641f1c99), [`diagonalCorner`](11-diagonalCorner.md#frag-c126c588), [`TwoGridPath.edges`](../PathData.lean/44-TwoGridPath.edges.md#frag-3f5690c2), [`edges`](../PathData.lean/39-columnEdge-and-3-more.md#frag-81ae9134)</sub>
+<sub>`frag:9cf9257c` · L209–213 · uses [`GridPath`](../GridPaths.lean/02-GridPath.md#frag-ed0c5eca), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`rightPath`](12-downPath-and-1-more.md#frag-641f1c99), [`diagonalCorner`](11-diagonalCorner.md#frag-c126c588), [`TwoGridPath.edges`](../PathData.lean/44-TwoGridPath.edges.md#frag-3f5690c2), [`edges`](../PathData.lean/39-columnEdge-and-3-more.md#frag-81ae9134), [`newEdges`](../Turns.lean/03-oldEdges-and-2-more.md#frag-5bf25675)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

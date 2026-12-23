@@ -42,6 +42,7 @@ content_hash: 86be3ce8929e
 - [`PointsIn`, `PointsIn.map`](../../../Cohomology/Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`left_comp_hom`, `PointsIn.map_left`](11-left_comp_hom-and-3-more.md#frag-7a8042ae)
 - [`landsIn_iff_mem`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-deb58cd8) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`EtaleChart.locus`](../EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-06a2a87b) · `src/Lib/General/Geometry/EtaleCharts.lean`
 
 **Used by:**
 - [`New.Variety.exists_hasHodgeTateWeight`](../../../PadicComparison/HodgeTate/PeriodMap.lean/06-New.Variety.exists_hasHodgeTateWeight.md#frag-f01d5b29) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
@@ -115,7 +116,7 @@ TODO(agent): one line saying what this block is.
 
 end SmoothAtlas
 ```
-<sub>`frag:9d4cab9e` · L448–474 · uses [`specMap`](../LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`PointsIn`](../../../Cohomology/Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c), [`left_comp_hom`](11-left_comp_hom-and-3-more.md#frag-7a8042ae), [`PointsIn.map`](../../../Cohomology/Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-7068a910), [`PointsIn.map_left`](11-left_comp_hom-and-3-more.md#frag-0a0a6eb8), [`landsIn_iff_mem`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-deb58cd8)</sub>
+<sub>`frag:9d4cab9e` · L448–474 · uses [`specMap`](../LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`PointsIn`](../../../Cohomology/Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-9c7cc29c), [`left_comp_hom`](11-left_comp_hom-and-3-more.md#frag-7a8042ae), [`PointsIn.map`](../../../Cohomology/Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-7068a910), [`PointsIn.map_left`](11-left_comp_hom-and-3-more.md#frag-0a0a6eb8), [`landsIn_iff_mem`](../LineBundles.lean/10-LandsIn.mono-and-9-more.md#frag-deb58cd8), [`EtaleChart.locus`](../EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-06a2a87b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

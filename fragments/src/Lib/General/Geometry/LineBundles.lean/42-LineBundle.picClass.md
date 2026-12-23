@@ -37,32 +37,38 @@ content_hash: 6e6b8b8e3d6d
 
 **Depends on:**
 - [`Pic`](41-Pic.md#frag-1d6203b7)
+- [`LineBundle`](06-LineBundle.md#frag-b1f0541f)
 
 **Used by:**
 - [`LineBundle.picClass_eq_iff`](43-LineBundle.picClass_eq_iff.md#frag-007ac90a)
 - [`LineBundle.picClass_eq_of_le`](44-LineBundle.picClass_eq_of_le.md#frag-2a778eb5)
-- [`LineBundle.picClass_mul_one`](45-LineBundle.picClass_mul_assoc-and-3-more.md#frag-e2c43c2e)
-- [`LineBundle.picClass_mul`, `Pic.exists_picClass_eq`, `LineBundle.exists_isFrame_of_picClass_eq_zero`](47-LineBundle.picClass_mul-and-3-more.md#frag-a2a45a04)
+- [`LineBundle.picClass_mul_assoc`, `LineBundle.picClass_mul_comm`, `LineBundle.picClass_mul_one`, `LineBundle.picClass_mul_inv`](45-LineBundle.picClass_mul_assoc-and-3-more.md#frag-6adcdaa8)
+- [`LineBundle.picClass_mul`, `LineBundle.picClass_one`, `Pic.exists_picClass_eq`, `LineBundle.exists_isFrame_of_picClass_eq_zero`](47-LineBundle.picClass_mul-and-3-more.md#frag-a2a45a04)
 - [`pull_picClass`](49-pull_picClass-and-2-more.md#frag-d1b9ba9d)
 - [`picClass_eq_of_isHomogeneousCoords`](../ProjectiveSpace.lean/33-picClass_eq_of_isHomogeneousCoords.md#frag-c91d6e3c) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`exists_picClass_eq_pull_hyperplane`](../ProjectiveSpace.lean/34-exists_picClass_eq_pull_hyperplane.md#frag-8940d89a) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
+- [`picClass_pi`](../ProjectiveSpace.lean/44-picClass_pi.md#frag-cd02febf) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`picClass_pow`](../ProjectiveSpace.lean/48-picClass_pow.md#frag-582de75d) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`picClass_pull_absFrobenius`](../SerreTheorem.lean/06-picClass_pull_absFrobenius.md#frag-2fa13d3d) · `src/Lib/General/Geometry/SerreTheorem.lean`
 - [`atPoint_picClass_pull`](../../../Shimura/AbelianScheme/Basic.lean/16-pullSection_comp-and-3-more.md#frag-038c76bc) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`Variety.locallyQuasiFinite_of_pull_picClass`](../../../Shimura/AbelianScheme/Pairings.lean/02-Variety.locallyQuasiFinite_of_pull_picClass.md#frag-0fd86376) · `src/Lib/Shimura/AbelianScheme/Pairings.lean`
 - [`exists_section_of_hasThetaCoords`](../../../Shimura/ArcExtension.lean/20-exists_section_of_hasThetaCoords.md#frag-4b14d252) · `src/Lib/Shimura/ArcExtension.lean`
 - [`exists_hom_of_hasThetaCoords`](../../../Shimura/ArcExtension.lean/21-exists_hom_of_hasThetaCoords.md#frag-cdbee483) · `src/Lib/Shimura/ArcExtension.lean`
+- [`isLinear_and_pairing_eq_of_reduction`](../../../Shimura/Deformation/TangentBound.lean/08-isLinear_and_pairing_eq_of_reduction.md#frag-9a0c2a08) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`apply_mem_of_forall_apply_sectionLift_mem`](../../../Shimura/IntegralModel/UniversalFamily.lean/08-apply_mem_of_forall_apply_sectionLift_mem.md#frag-5e793292) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`IsSectionLift.picClass_eq`](../../../Shimura/ThetaGroup.lean/06-H0_smul-and-1-more.md#frag-79ab0ea9) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`exists_isSectionLift`](../../../Shimura/ThetaGroup.lean/09-exists_isSectionLift.md#frag-9a36d89e) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`exists_isTranslationLift_iff`](../../../Shimura/ThetaGroup.lean/19-exists_isTranslationLift_iff.md#frag-2d6faf32) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`IsThetaStructure.pull_eq_of_picClass_eq`](../../../Shimura/ThetaGroup.lean/22-IsThetaStructure.pull_eq_of_picClass_eq.md#frag-52ce546d) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`New.Variety.ThetaNull.exists_isLinearSystem`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/03-New.Variety.ThetaNull.exists_isLinearSystem.md#frag-ab1b1ea8) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`Variety.exists_maps_of_riemann_relation`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/18-Variety.exists_maps_of_riemann_relation.md#frag-54f03cef) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`Variety.exists_maps_of_riemann_relation`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/18-Variety.exists_maps_of_riemann_relation.md#frag-69eb8e0d) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`Variety.hasClassLaws_picClass`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/21-Variety.hasClassLaws_picClass.md#frag-7f270808) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`Variety.exists_uniformisation_pullback_of_isSeparatingFamily`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/26-Variety.exists_uniformisation_pullback_of_isSeparatingFamily.md#frag-93051ba8) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`Variety.exists_thetaFamily_of_points`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/28-Variety.exists_thetaFamily_of_points.md#frag-e0e860d3) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`New.Uniformisation.appell_humbert`](../../../Shimura/Uniformisation/AppellHumbert.lean/12-New.Uniformisation.appell_humbert.md#frag-7b6cc77b) · `src/Lib/Shimura/Uniformisation/AppellHumbert.lean`
 - [`ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFamily`](../../../Shimura/Uniformisation/TorusModel.lean/04-ThetaTori.PeriodMap.exists_uniformisation_of_isSeparatingFam.md#frag-58176f6f) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`multiplier_eq_canonicalMultiplier`](../../../Shimura/Uniformisation/TorusModel.lean/13-multiplier_eq_canonicalMultiplier.md#frag-c50f7b37) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
+- [`exists_matrix_of_hom`](../../../Shimura/Uniformisation/TorusModel.lean/15-exists_matrix_of_hom.md#frag-d5c0d4d5) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-2d22769b"></a>
@@ -77,7 +83,7 @@ content_hash: 6e6b8b8e3d6d
 /-- The class of the line bundle K in the Picard group of X. -/
 def LineBundle.picClass : Pic X := ⟦⟨ι, K⟩⟧
 ```
-<sub>`frag:2d22769b` · L983–984 · uses [`Pic`](41-Pic.md#frag-1d6203b7)</sub>
+<sub>`frag:2d22769b` · L983–984 · uses [`Pic`](41-Pic.md#frag-1d6203b7), [`LineBundle`](06-LineBundle.md#frag-b1f0541f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

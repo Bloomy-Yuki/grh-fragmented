@@ -37,6 +37,8 @@ content_hash: c1688d9379d6
 
 **Depends on:**
 - [`IsBranchingMap`](36-IsBranchingMap.md#frag-3cb53005)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`branching`](39-branching.md#frag-317acad5)
 - [`exists_isBranchingMap`](38-exists_isBranchingMap.md#frag-d46e8cde)
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -76,7 +78,7 @@ TODO(agent): one line saying what this block is.
 lemma isBranchingMap_branching : D.IsBranchingMap D.branching :=
   D.exists_isBranchingMap.choose_spec
 ```
-<sub>`frag:c0b37e6d` · L811–812 · uses [`IsBranchingMap`](36-IsBranchingMap.md#frag-3cb53005), [`branching`](39-branching.md#frag-317acad5), [`exists_isBranchingMap`](38-exists_isBranchingMap.md#frag-d46e8cde)</sub>
+<sub>`frag:c0b37e6d` · L811–812 · uses [`IsBranchingMap`](36-IsBranchingMap.md#frag-3cb53005), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`branching`](39-branching.md#frag-317acad5), [`exists_isBranchingMap`](38-exists_isBranchingMap.md#frag-d46e8cde)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +103,7 @@ lemma classAut_levelX_zero_eq_bot :
     ∀ g : Gf D.E (D.X 0), classAut stdRatPoints (D.levelX 0) g = ⊥ :=
   D.classAut_eq_bot_of_le_chosenLevel inf_le_left (by grind [card_X, n])
 ```
-<sub>`frag:c5b7bca8` · L815–819 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`X`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`classAut`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c), [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`levelX`](32-levelX.md#frag-5a8e9ee8), [`classAut_eq_bot_of_le_chosenLevel`](../LiftChains.lean/30-classAut_eq_bot_of_le_chosenLevel.md#frag-c084df43), [`card_X`](35-card_X-and-2-more.md#frag-d0312750) +1 more</sub>
+<sub>`frag:c5b7bca8` · L815–819 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`X`](../LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`classAut`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c), [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`levelX`](32-levelX.md#frag-5a8e9ee8) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

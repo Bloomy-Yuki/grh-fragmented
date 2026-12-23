@@ -37,6 +37,8 @@ content_hash: 617a09ea2483
 
 **Depends on:**
 - [`galConjugate`](15-galConjugate.md#frag-288d0a40)
+- [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
+- [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 - [`exists_galConjugate`](14-exists_galConjugate.md#frag-c22a55e7)
 
 **Used by:**
@@ -61,7 +63,7 @@ lemma galConjugate_a₁ : (C.galConjugate σ).a₁ = σ C.a₁ := (C.exists_galC
 
 end CMLattice
 ```
-<sub>`frag:57395dab` · L424–429 · uses [`galConjugate`](15-galConjugate.md#frag-288d0a40), [`exists_galConjugate`](14-exists_galConjugate.md#frag-c22a55e7)</sub>
+<sub>`frag:57395dab` · L424–429 · uses [`galConjugate`](15-galConjugate.md#frag-288d0a40), [`CMLattice`](../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`QuadField`](../../General/NumberTheory/ImaginaryQuadraticField.lean/06-PrimeSevenModEight-and-2-more.md#frag-12293f78), [`exists_galConjugate`](14-exists_galConjugate.md#frag-c22a55e7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

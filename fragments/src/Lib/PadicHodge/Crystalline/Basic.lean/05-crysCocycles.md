@@ -54,6 +54,7 @@ content_hash: 18f5199d7432
 - [`apply_mul`](../../BlochKato.lean/04-apply_mul.md#frag-c6c4e400) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`mem_of_smul_mem`](../../BlochKato.lean/05-mem_of_smul_mem.md#frag-aeda8222) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`extensionRep`](../../BlochKato.lean/07-extensionRep.md#frag-41c6e83d) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`jump_extensionRep_le`](../../BlochKato.lean/09-jump_extensionRep_le.md#frag-083c2daf) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`crysCocycles.eventually_eq_pow_smul`](../../BlochKato.lean/10-crysCocycles.eventually_eq_pow_smul.md#frag-6fbd4a15) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`crysCocycles.continuous_comp`](../../BlochKato.lean/16-crysCocycles.continuous_comp.md#frag-390fa783) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`IsPotentiallyCrystalline.comp_mem_Z1`](../../BlochKato.lean/17-IsPotentiallyCrystalline.comp_mem_Z1.md#frag-31b15e9a) · `src/Lib/PadicHodge/BlochKato.lean`

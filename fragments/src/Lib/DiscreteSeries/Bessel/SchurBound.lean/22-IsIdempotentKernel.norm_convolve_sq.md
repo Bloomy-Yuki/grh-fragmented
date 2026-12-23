@@ -39,6 +39,7 @@ content_hash: ccb000191d05
 - [`IsIdempotentKernel`](../../../General/Measure/IdempotentKernel.lean/15-IsIdempotentKernel.md#frag-7b8af4e1) · `src/Lib/General/Measure/IdempotentKernel.lean`
 - [`IsIdempotentKernel.inner_convolve_eq`](21-IsIdempotentKernel.inner_convolve_eq.md#frag-3696b8f7)
 - [`IsIdempotentKernel.isBoundedMeasurable_of_inner_eq`](20-IsIdempotentKernel.isBoundedMeasurable_of_inner_eq.md#frag-4c079cbf)
+- [`IsBoundedMeasurable.inner_convolve`](17-IsBoundedMeasurable.integral_smul_convolve-and-1-more.md#frag-8728fa84)
 
 **Used by:**
 - [`IsIdempotentKernel.integral_inner_convolve_mul`](24-IsIdempotentKernel.integral_inner_convolve_mul.md#frag-4bae5e59)
@@ -97,7 +98,7 @@ TODO(agent): one line saying what this block is.
       simp only [h_point, integral_complex_ofReal, integral_mul_const, integral_div,
         integral_inv_eq_self fun y : G ↦ ‖x y‖ ^ 2]
 ```
-<sub>`frag:c7112b56` · L435–449 · uses [`IsIdempotentKernel.inner_convolve_eq`](21-IsIdempotentKernel.inner_convolve_eq.md#frag-3696b8f7), [`IsIdempotentKernel.isBoundedMeasurable_of_inner_eq`](20-IsIdempotentKernel.isBoundedMeasurable_of_inner_eq.md#frag-4c079cbf)</sub>
+<sub>`frag:c7112b56` · L435–449 · uses [`IsIdempotentKernel.inner_convolve_eq`](21-IsIdempotentKernel.inner_convolve_eq.md#frag-3696b8f7), [`IsIdempotentKernel.isBoundedMeasurable_of_inner_eq`](20-IsIdempotentKernel.isBoundedMeasurable_of_inner_eq.md#frag-4c079cbf), [`IsBoundedMeasurable.inner_convolve`](17-IsBoundedMeasurable.integral_smul_convolve-and-1-more.md#frag-8728fa84)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

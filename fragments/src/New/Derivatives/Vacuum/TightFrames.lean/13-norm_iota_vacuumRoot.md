@@ -37,6 +37,7 @@ content_hash: 6109371cd0ee
 
 **Depends on:**
 - [`Φ`, `E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`vacuumRoot`](../../Field/WeilData.lean/28-vacuumRoot.md#frag-f28019c9) · `src/New/Derivatives/Field/WeilData.lean`
 - [`adeleExtension`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/32-adeleExtension.md#frag-f7d76440) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 - [`weightEmbedding`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/36-weightEmbedding.md#frag-477d6024) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
@@ -77,7 +78,7 @@ completion at that prime. -/
 lemma norm_iota_vacuumRoot (τ : P.Φ s) :
     ‖ιₚ (P.vacuumRoot s)‖ = ‖adeleExtension (weightEmbedding ιₚ τ) (P.α s).val‖⁻¹ := by
 ```
-<sub>`frag:5fb1a4ec` · L282–288 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`vacuumRoot`](../../Field/WeilData.lean/28-vacuumRoot.md#frag-f28019c9), [`adeleExtension`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/32-adeleExtension.md#frag-f7d76440), [`weightEmbedding`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/36-weightEmbedding.md#frag-477d6024), [`α`](../../Field/WeilData.lean/13-fragment.md#frag-ada03329)</sub>
+<sub>`frag:5fb1a4ec` · L282–288 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`vacuumRoot`](../../Field/WeilData.lean/28-vacuumRoot.md#frag-f28019c9), [`adeleExtension`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/32-adeleExtension.md#frag-f7d76440), [`weightEmbedding`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/36-weightEmbedding.md#frag-477d6024), [`α`](../../Field/WeilData.lean/13-fragment.md#frag-ada03329)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -120,7 +121,7 @@ TODO(agent): one line saying what this block is.
   rw [h_chi, ← inv_pow] at h_pow
   exact (pow_left_inj₀ (norm_nonneg _) (by positivity) Fintype.card_ne_zero).1 h_pow
 ```
-<sub>`frag:0a707542` · L290–312 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`relDifferentGen`](../../Field/PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`weightEmbedding`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/36-weightEmbedding.md#frag-477d6024), [`galOfPlaceInt`](../../Field/PrimeDecomposition.lean/27-galOfPlaceInt.md#frag-bb392815), [`isEquiv_placeOfEmb`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/25-isEquiv_placeOfEmb-and-1-more.md#frag-98b83728), [`valuation_map_relDifferentGen`](../../Field/WeilData.lean/10-valuation_map_relDifferentGen.md#frag-bc72c78c), [`placeOfEmb`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/24-placeOfEmb.md#frag-0567ebc1) +11 more</sub>
+<sub>`frag:0a707542` · L290–312 · uses [`Φ`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-b6fd2bec), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`relDifferentGen`](../../Field/PrimeDecomposition.lean/16-relDifferentGen.md#frag-055f2282), [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5), [`weightEmbedding`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/36-weightEmbedding.md#frag-477d6024), [`galOfPlaceInt`](../../Field/PrimeDecomposition.lean/27-galOfPlaceInt.md#frag-bb392815), [`isEquiv_placeOfEmb`](../../../../Lib/ClassField/Places/ValuationSubrings.lean/25-isEquiv_placeOfEmb-and-1-more.md#frag-98b83728), [`valuation_map_relDifferentGen`](../../Field/WeilData.lean/10-valuation_map_relDifferentGen.md#frag-bc72c78c) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

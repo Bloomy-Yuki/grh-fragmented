@@ -87,7 +87,7 @@ TODO(agent): one line saying what this block is.
 lemma CoeffRing.norm_le_one (x : ↑O) : ‖x.val‖ ≤ 1 :=
   (CoeffRing.exists_mem_iff O).elim fun _ hK ↦ ((hK x.val).mp x.prop).1
 ```
-<sub>`frag:84f0a021` · L146–149 · uses [`CoeffRing.exists_mem_iff`](#frag-6fee74d4)</sub>
+<sub>`frag:84f0a021` · L146–149 · uses [`CoeffRing`](07-CoeffRing-and-1-more.md#frag-6781965f), [`CoeffRing.exists_mem_iff`](#frag-6fee74d4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

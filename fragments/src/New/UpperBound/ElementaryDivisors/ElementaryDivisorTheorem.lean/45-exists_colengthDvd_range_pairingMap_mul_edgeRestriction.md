@@ -53,6 +53,7 @@ content_hash: c06d9b9e2808
 - [`divisorConstant_nonneg`](40-divisorConstant_nonneg.md#frag-8c7e82c5)
 - [`originFunctions`](../Edges.lean/30-originFunctions.md#frag-064bd2b4) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
 - [`IsLargeDegree.exists_basis_det_dvd`](41-IsLargeDegree.exists_basis_det_dvd.md#frag-122295cc)
+- [`IsEdgeCondition.exists_finset_smul_top_le_range_sup_span`](44-IsEdgeCondition.exists_finset_smul_top_le_range_sup_span.md#frag-466fff61)
 - [`two_le_rank`](22-congruencePrecision_le_mul_log-and-3-more.md#frag-71d96d4b)
 - [`mem_valuedIn`](04-mem_valuedIn.md#frag-051b5aed)
 - [`apply_mem_allEdgesForms`](../Edges.lean/34-apply_mem_allEdgesForms.md#frag-adf78ee6) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
@@ -169,7 +170,7 @@ TODO(agent): one line saying what this block is.
           ring
       _ ∣ _ := mul_dvd_mul_right h_ends _
 ```
-<sub>`frag:3b06e852` · L1171–1217 · uses [`multinomialExponent`](../Edges.lean/25-multinomialExponent-and-1-more.md#frag-7fd837c0), [`IsEdgeCondition`](31-IsEdgeCondition.md#frag-5f283d9d), [`congruencePrecision`](19-congruencePrecision.md#frag-a7c8cbb0), [`exists_isEdgeCondition`](35-exists_isEdgeCondition.md#frag-c2f83882), [`New.FrobeniusCycle.divisorConstant`](../Depth.lean/28-New.FrobeniusCycle.divisorConstant.md#frag-56556e82), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`divisorConstant_nonneg`](40-divisorConstant_nonneg.md#frag-8c7e82c5), [`originFunctions`](../Edges.lean/30-originFunctions.md#frag-064bd2b4) +8 more</sub>
+<sub>`frag:3b06e852` · L1171–1217 · uses [`multinomialExponent`](../Edges.lean/25-multinomialExponent-and-1-more.md#frag-7fd837c0), [`IsEdgeCondition`](31-IsEdgeCondition.md#frag-5f283d9d), [`congruencePrecision`](19-congruencePrecision.md#frag-a7c8cbb0), [`exists_isEdgeCondition`](35-exists_isEdgeCondition.md#frag-c2f83882), [`New.FrobeniusCycle.divisorConstant`](../Depth.lean/28-New.FrobeniusCycle.divisorConstant.md#frag-56556e82), [`Exponents`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330), [`divisorConstant_nonneg`](40-divisorConstant_nonneg.md#frag-8c7e82c5), [`originFunctions`](../Edges.lean/30-originFunctions.md#frag-064bd2b4) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

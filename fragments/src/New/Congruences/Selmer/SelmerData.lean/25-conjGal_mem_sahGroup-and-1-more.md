@@ -40,6 +40,8 @@ content_hash: 8328f727d7fc
 **Depends on:**
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`sahGroup`](22-sahGroup.md#frag-60a48b98)
+- [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c)
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`sahGroup_le`, `commutator_γ_mem`, `commutator_conjGal_γ_mem`](23-commutator_-_mem-and-2-more.md#frag-c84814ae)
 
@@ -69,7 +71,7 @@ lemma conjGal_mem_sahGroup {h : Gal(Ω/E)} (hh : h ∈ T.sahGroup) : conjGal h �
   refine T.sahGroup_le (K := T.sahGroup.comap conjGal) ?_ ?_ hh <;>
     simp [map_commutatorElement, commutator_γ_mem, commutator_conjGal_γ_mem]
 ```
-<sub>`frag:43d8e153` · L534–540 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`sahGroup`](22-sahGroup.md#frag-60a48b98), [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0), [`sahGroup_le`](23-commutator_-_mem-and-2-more.md#frag-c84814ae), [`commutator_γ_mem`](23-commutator_-_mem-and-2-more.md#frag-2cfcaa58), [`commutator_conjGal_γ_mem`](23-commutator_-_mem-and-2-more.md#frag-f37bac6d)</sub>
+<sub>`frag:43d8e153` · L534–540 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`sahGroup`](22-sahGroup.md#frag-60a48b98), [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0), [`sahGroup_le`](23-commutator_-_mem-and-2-more.md#frag-c84814ae), [`commutator_γ_mem`](23-commutator_-_mem-and-2-more.md#frag-2cfcaa58), [`commutator_conjGal_γ_mem`](23-commutator_-_mem-and-2-more.md#frag-f37bac6d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +97,7 @@ lemma map_eq_one_of_mem_sahGroup {C : Type*} [CommGroup C] (χ : Gal(Ω/E) →* 
   refine T.sahGroup_le (K := χ.ker) ?_ ?_ hh <;>
     simp [map_commutatorElement, commutatorElement_eq_one_iff_mul_comm, mul_comm]
 ```
-<sub>`frag:43fcda96` · L543–548 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`sahGroup`](22-sahGroup.md#frag-60a48b98), [`sahGroup_le`](23-commutator_-_mem-and-2-more.md#frag-c84814ae)</sub>
+<sub>`frag:43fcda96` · L543–548 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`sahGroup`](22-sahGroup.md#frag-60a48b98), [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`sahGroup_le`](23-commutator_-_mem-and-2-more.md#frag-c84814ae)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

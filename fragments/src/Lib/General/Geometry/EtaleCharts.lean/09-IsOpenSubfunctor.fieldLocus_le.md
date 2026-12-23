@@ -42,6 +42,7 @@ content_hash: f0e67bdefceb
 - [`map_eq_top_iff_forall_isField`](08-map_eq_top_iff_forall_isField.md#frag-937b4b1d)
 
 **Used by:**
+- [`offPoints_whisker_le_preimage_scaledGraph`](../../../Cohomology/Hodge/FixedPointFormula.lean/16-offPoints_whisker_le_preimage_scaledGraph.md#frag-566757ab) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`EtaleChart.fieldLocus_eq_of_le_locus`](26-EtaleChart.point_mem_locus-and-1-more.md#frag-af2d8cd3)
 <!-- /frag:links -->
 
@@ -58,7 +59,7 @@ TODO(agent): one line saying what this block is.
 `fieldLocus V` is the subfunctor of points whose values in fields lie in `V`. -/
 lemma IsOpenSubfunctor.fieldLocus_le (hV : IsOpenSubfunctor V) : fieldLocus V ≤ V := by
 ```
-<sub>`frag:977150a4` · L247–249 · uses [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa), [`fieldLocus`](03-affineSpace-and-9-more.md#frag-a4ba191c)</sub>
+<sub>`frag:977150a4` · L247–249 · uses [`IsOpenSubfunctor`](03-affineSpace-and-9-more.md#frag-58e5d8aa), [`CommAlg`](../../../Cohomology/Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8), [`fieldLocus`](03-affineSpace-and-9-more.md#frag-a4ba191c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

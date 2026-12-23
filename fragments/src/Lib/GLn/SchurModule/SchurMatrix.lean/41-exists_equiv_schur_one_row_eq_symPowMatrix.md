@@ -47,7 +47,7 @@ content_hash: cfc2807c8aa0
 - [`sum_coords_nablaBasis`](13-sum_coords_nablaBasis-and-1-more.md#frag-c0119d3a)
 - [`schur_smul`](28-schur_smul.md#frag-f2811d9e)
 - [`linSubst`](../Basic.lean/16-weylGramOver-and-3-more.md#frag-a4ccc598) · `src/Lib/GLn/SchurModule/Basic.lean`
-- [`sum_monomials_eq_of_isHomogeneous`](../Basic.lean/20-linSubst_eq_bind1-and-6-more.md#frag-e45d11e5) · `src/Lib/GLn/SchurModule/Basic.lean`
+- [`sum_monomials_eq_of_isHomogeneous`, `Monomials.isHomogeneous_linSubst`](../Basic.lean/20-linSubst_eq_bind1-and-6-more.md#frag-e45d11e5) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`New.reindex_equiv`](../../../General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`rowSubst`](../Basic.lean/07-hookNumber-and-7-more.md#frag-ab7e2941) · `src/Lib/GLn/SchurModule/Basic.lean`
 
@@ -180,7 +180,7 @@ TODO(agent): one line saying what this block is.
 
 end New
 ```
-<sub>`frag:8202d604` · L983–1062 · uses [`WeylIndexFamily`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771), [`Monomials`](../Basic.lean/19-Monomials.md#frag-2863462c), [`nablaBasis`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-3157a181), [`tableauPoly`](../Basic.lean/02-borelMul-and-9-more.md#frag-e677d784), [`minor`](../Basic.lean/02-borelMul-and-9-more.md#frag-6c8968e9), [`linearIndependent_nablaBasis`](06-linearIndependent_nablaBasis.md#frag-b7001bae), [`nablaFamily`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-5e6b310b), [`mem_nabla`](../Basic.lean/24-mem_nabla.md#frag-d3596730) +10 more</sub>
+<sub>`frag:8202d604` · L983–1062 · uses [`WeylIndexFamily`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-e6923771), [`Monomials`](../Basic.lean/19-Monomials.md#frag-2863462c), [`nablaBasis`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-3157a181), [`tableauPoly`](../Basic.lean/02-borelMul-and-9-more.md#frag-e677d784), [`minor`](../Basic.lean/02-borelMul-and-9-more.md#frag-6c8968e9), [`linearIndependent_nablaBasis`](06-linearIndependent_nablaBasis.md#frag-b7001bae), [`nablaFamily`](../Basic.lean/06-BasisTableau-and-9-more.md#frag-5e6b310b), [`mem_nabla`](../Basic.lean/24-mem_nabla.md#frag-d3596730) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

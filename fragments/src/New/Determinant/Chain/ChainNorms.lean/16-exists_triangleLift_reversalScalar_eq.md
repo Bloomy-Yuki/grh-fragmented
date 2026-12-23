@@ -47,6 +47,7 @@ content_hash: 0a2c228cd150
 - [`pointDatum`](../SquareLaw.lean/03-pointDatum-and-2-more.md#frag-da3b0a74) · `src/New/Determinant/Chain/SquareLaw.lean`
 - [`triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`pairChar`](../../../../Lib/Weil/DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-47e4c745) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`formRep_formLift_of_eq_smul`](../../../../Lib/Weil/Lift.lean/32-coe_formLift-and-3-more.md#frag-dfa9d19f) · `src/Lib/Weil/Lift.lean`
 - [`pairWeil_flipScalar`](../TriangleLifts.lean/09-pairWeil_flipScalar.md#frag-2b8909b9) · `src/New/Determinant/Chain/TriangleLifts.lean`
 
 **Used by:**
@@ -105,7 +106,7 @@ TODO(agent): one line saying what this block is.
   apply ((D.triangleRep z i (n + 1)).apply_bijective (D.reversalScalar z ϑ (n + 1))).injective
   rw [h_law, map_smul, Representation.self_inv_apply, Representation.self_inv_apply]
 ```
-<sub>`frag:5badd9fb` · L535–546 · uses [`isEdgeFamily_triangleKernel`](../TriangleLifts.lean/32-isEdgeFamily_triangleKernel-and-1-more.md#frag-18b31996), [`gridSpace`](../../AuxiliaryForms/PathData.lean/09-gridSpace.md#frag-0b41185d), [`pointDatum`](../SquareLaw.lean/03-pointDatum-and-2-more.md#frag-da3b0a74), [`triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f), [`TriangleForm`](../TriangleLifts.lean/12-TriangleForm-and-3-more.md#frag-c69b9dc3), [`triangleRep`](../TriangleLifts.lean/12-TriangleForm-and-3-more.md#frag-adb437a7), [`reversalScalar`](12-reversalScalar.md#frag-953f39e2), [`triangleLift`](../TriangleLifts.lean/12-TriangleForm-and-3-more.md#frag-c723c416) +2 more</sub>
+<sub>`frag:5badd9fb` · L535–546 · uses [`isEdgeFamily_triangleKernel`](../TriangleLifts.lean/32-isEdgeFamily_triangleKernel-and-1-more.md#frag-18b31996), [`gridSpace`](../../AuxiliaryForms/PathData.lean/09-gridSpace.md#frag-0b41185d), [`pointDatum`](../SquareLaw.lean/03-pointDatum-and-2-more.md#frag-da3b0a74), [`triangleModulus`](../../AuxiliaryForms/PathData.lean/04-triangleTwist-and-3-more.md#frag-0410643f), [`TriangleForm`](../TriangleLifts.lean/12-TriangleForm-and-3-more.md#frag-c69b9dc3), [`triangleRep`](../TriangleLifts.lean/12-TriangleForm-and-3-more.md#frag-adb437a7), [`reversalScalar`](12-reversalScalar.md#frag-953f39e2), [`triangleLift`](../TriangleLifts.lean/12-TriangleForm-and-3-more.md#frag-c723c416) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

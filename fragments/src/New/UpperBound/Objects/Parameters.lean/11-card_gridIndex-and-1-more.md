@@ -37,6 +37,8 @@ content_hash: 788f3152fcc3
 
 **Depends on:**
 - [`GridIndex`](02-GridIndex.md#frag-8e6efd31)
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`gridBlockEquiv`](04-gridNumber-and-1-more.md#frag-7aae2ec4)
 - [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
@@ -83,7 +85,7 @@ lemma card_gridIndex : Fintype.card (D.GridIndex z i j) =
     D.r + z.toNat + i * (D.t + z.toNat) + j * (D.t - z.toNat) := by
   simp [card_congr D.gridBlockEquiv]
 ```
-<sub>`frag:0956a170` · L186–192 · uses [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`gridBlockEquiv`](04-gridNumber-and-1-more.md#frag-7aae2ec4)</sub>
+<sub>`frag:0956a170` · L186–192 · uses [`GridIndex`](02-GridIndex.md#frag-8e6efd31), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`gridBlockEquiv`](04-gridNumber-and-1-more.md#frag-7aae2ec4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -111,7 +113,7 @@ lemma negCount_gridSigns_eq_sum : negCount (D.gridSigns z o i j) =
   simp [gridSigns, -sum_boole]
   rfl
 ```
-<sub>`frag:d9ab50c2` · L195–202 · uses [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2), [`gridSigns`](06-gridSigns-and-1-more.md#frag-761e250e), [`entrySign`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-29f10488), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`gridBlockEquiv`](04-gridNumber-and-1-more.md#frag-7aae2ec4)</sub>
+<sub>`frag:d9ab50c2` · L195–202 · uses [`negCount`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/08-negCount.md#frag-e536b4d2), [`gridSigns`](06-gridSigns-and-1-more.md#frag-761e250e), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`entrySign`](../LabelsAndIndexTypes.lean/20-instance-u-Bool-l-R-D.HasLogBound-u-D.r-l-D.Has-and-3-more.md#frag-29f10488), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`gridBlockEquiv`](04-gridNumber-and-1-more.md#frag-7aae2ec4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

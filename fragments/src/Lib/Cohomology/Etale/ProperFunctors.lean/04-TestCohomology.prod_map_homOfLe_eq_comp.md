@@ -37,7 +37,7 @@ content_hash: e02e4c2e0895
 **Source:** [`src/Lib/Cohomology/Etale/ProperFunctors.lean` L104–116](../../../../../../src/Lib/Cohomology/Etale/ProperFunctors.lean#L104-L116) · **File overview:** [ProperFunctors.lean](README.md)
 
 **Depends on:**
-- [`testIncl`, `TestCohomology.map`, `locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`PointFunctor`, `testIncl`, `TestCohomology.map`, `locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`H.map`, `freeAb`](../Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
@@ -68,7 +68,7 @@ private lemma TestCohomology.prod_map_homOfLe_eq_comp (hUW : U ≤ W) (hVW : V �
   simp [biprodAddEquiv, H.map, ← Functor.map_comp]
   rfl
 ```
-<sub>`frag:9ca14b0d` · L104–116 · uses [`testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`TestCohomology.map`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-090b4823), [`H.map`](../Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd)</sub>
+<sub>`frag:9ca14b0d` · L104–116 · uses [`PointFunctor`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`testIncl`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`TestCohomology.map`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-090b4823), [`H.map`](../Basic.lean/03-H-and-9-more.md#frag-e6fcd0ac), [`locConstCoeff`](../Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-d580017e), [`freeAb`](../Basic.lean/03-H-and-9-more.md#frag-c9e99bdd)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

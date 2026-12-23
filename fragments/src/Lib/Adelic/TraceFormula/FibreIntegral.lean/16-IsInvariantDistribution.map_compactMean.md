@@ -43,7 +43,8 @@ content_hash: 5d5823cec51d
 - [`TestFunction.conjugate`](02-TestFunction.conjugate.md#frag-c733df44)
 - [`map_compactMean_of_const`](../../Hecke/ClassSums.lean/35-map_compactMean_of_const.md#frag-02f08227) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`eq_zero_of_coprime_factors`](../CoprimeFactors.lean/48-eq_zero_of_coprime_factors.md#frag-2726a9b5) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
 <!-- /frag:links -->
 
 <a id="frag-b66c6084"></a>

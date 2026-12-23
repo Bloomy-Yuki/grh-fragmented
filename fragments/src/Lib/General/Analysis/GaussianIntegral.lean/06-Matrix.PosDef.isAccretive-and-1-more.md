@@ -39,6 +39,8 @@ content_hash: 9892a70748ab
 - [`ostrowski_taussky`](04-ostrowski_taussky.md#frag-587b40e3)
 
 **Used by:**
+- [`dsCoeff_polar`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/06-dsCoeff_polar.md#frag-3da6f764) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`norm_det_blockDiagPart_pow_le`](../../../DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/09-norm_det_blockDiagPart_pow_le.md#frag-6f38fb8b) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 - [`New.isAccretive_blockDiagPart_inv_mul`](../../LinearAlgebra/PolarDecomposition.lean/10-New.isAccretive_blockDiagPart_inv_mul.md#frag-881f0fe0) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
 - [`analyticAt_offOrbitIntegral`](../../../DiscreteSeries/Character/OpenOrbitIntegral.lean/16-analyticAt_offOrbitIntegral.md#frag-c9797807) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
 - [`New.integral_circle_weightMinors_div`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/14-New.integral_circle_weightMinors_div.md#frag-66cedfdd) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`

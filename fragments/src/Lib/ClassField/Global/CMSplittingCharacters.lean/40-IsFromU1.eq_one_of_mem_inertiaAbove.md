@@ -37,10 +37,13 @@ content_hash: 411ee18861c6
 
 **Depends on:**
 - [`IsFromU1`](../../../GaloisRep/Main/SelmerModules.lean/08-IsFromU1.md#frag-3661f793) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaAbove`](../../Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`exists_localArtin_eq_of_mem_inertiaGroup`](../../Local/ArtinMap.lean/24-exists_localArtin_eq_of_mem_inertiaGroup-and-2-more.md#frag-987ba4ce) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`artinMap`](../../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) · `src/Lib/ClassField/Places/Ideles.lean`
+- [`artinAt_eq_of_localArtin_eq`](../../Local/ArtinMap.lean/25-artinAt_eq_of_localArtin_eq.md#frag-69d29937) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`star_locIdele`](../../Local/ArtinMap.lean/02-star_locIdele.md#frag-02f0f5a0) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`locIdele_mem_idelesUnitOff`](../../Places/Ideles.lean/07-locIdele_mem_idelesUnitOff.md#frag-5ec7c4a7) · `src/Lib/ClassField/Places/Ideles.lean`
@@ -48,6 +51,8 @@ content_hash: 411ee18861c6
 
 **Used by:**
 - [`IsTwistedLattice.twistRep_eq_one_of_mem_inertiaAbove`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/21-IsTwistedLattice.twistRep_eq_one_of_mem_inertiaAbove.md#frag-42b882fb) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`exists_mem_inertiaAbove_twist_eq`](../../../../New/Congruences/Selmer/GeneralTheorem.lean/09-exists_mem_inertiaAbove_twist_eq.md#frag-16c566b3) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
+- [`IsTiedPrimes.character_tameGenerator_eq_ite`](../../../../New/Congruences/Selmer/SelmerData.lean/17-IsTiedPrimes.character_tameGenerator_eq_ite.md#frag-2153521d) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`SelmerDatum.apply_γ_eq_one`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/06-SelmerDatum.apply_-_eq_one.md#frag-bdbf5d8a) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 <!-- /frag:links -->
 
@@ -68,7 +73,7 @@ of modulus `I` that is trivial on the local components at `S ∪ S̄`. Then `χ`
 lemma IsFromU1.eq_one_of_mem_inertiaAbove (h : IsFromU1 S I χ) (g : Gal(Ω/E))
     (hg_inertia : g ∈ inertiaAbove I.conjClosureᶜ) : χ g = 1 := by
 ```
-<sub>`frag:e66beed3` · L966–972 · uses [`IsFromU1`](../../../GaloisRep/Main/SelmerModules.lean/08-IsFromU1.md#frag-3661f793), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaAbove`](../../Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb)</sub>
+<sub>`frag:e66beed3` · L966–972 · uses [`IsFromU1`](../../../GaloisRep/Main/SelmerModules.lean/08-IsFromU1.md#frag-3661f793), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaAbove`](../../Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +111,7 @@ TODO(agent): one line saying what this block is.
 
 end New
 ```
-<sub>`frag:bd1fd254` · L974–991 · uses [`artinMap`](../../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`star_locIdele`](../../Local/ArtinMap.lean/02-star_locIdele.md#frag-02f0f5a0), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`locIdele_mem_idelesUnitOff`](../../Places/Ideles.lean/07-locIdele_mem_idelesUnitOff.md#frag-5ec7c4a7), [`ideleAt_locIdele_of_ne`](../../Places/Ideles.lean/03-locIdele_apply_self-and-9-more.md#frag-f1bdb0bc)</sub>
+<sub>`frag:bd1fd254` · L974–991 · uses [`exists_localArtin_eq_of_mem_inertiaGroup`](../../Local/ArtinMap.lean/24-exists_localArtin_eq_of_mem_inertiaGroup-and-2-more.md#frag-987ba4ce), [`artinMap`](../../Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`locIdele`](../../Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`artinAt_eq_of_localArtin_eq`](../../Local/ArtinMap.lean/25-artinAt_eq_of_localArtin_eq.md#frag-69d29937), [`star_locIdele`](../../Local/ArtinMap.lean/02-star_locIdele.md#frag-02f0f5a0), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`locIdele_mem_idelesUnitOff`](../../Places/Ideles.lean/07-locIdele_mem_idelesUnitOff.md#frag-5ec7c4a7) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

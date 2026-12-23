@@ -43,6 +43,8 @@ $$x^{10^6}\le x_1,\quad x_1^{10^6}\le b,\quad (\log x_1)^6\le\log b,\quad (\log 
 
 **Depends on:**
 - [`x`, `x₁`, `b`](../AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`HasLogBound.pos`](../Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f) · `src/New/Reduction/Data/Magnitudes.lean`
 
 **Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
@@ -66,7 +68,7 @@ lemma x_pow_le_x₁ : D.x ^ 1000000 ≤ D.x₁ := by
   push_cast
   linarith [D.logX_le_logX₁]
 ```
-<sub>`frag:1cbed6f0` · L45–52 · uses [`x`](../AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`x₁`](../AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657)</sub>
+<sub>`frag:1cbed6f0` · L45–52 · uses [`x`](../AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`x₁`](../AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -88,7 +90,7 @@ lemma x₁_pow_le_b : D.x₁ ^ 1000000 ≤ D.b := by
   push_cast
   linarith [D.logX₁_le_logB]
 ```
-<sub>`frag:c26cb364` · L55–59 · uses [`x₁`](../AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`b`](../AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049)</sub>
+<sub>`frag:c26cb364` · L55–59 · uses [`x₁`](../AdmissibleData.lean/04-x-and-9-more.md#frag-fdc91657), [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`b`](../AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -109,7 +111,7 @@ lemma logX₁_pow_le_logB : D.logX₁ ^ 6 ≤ D.logB := by
   rw [← log_le_log_iff (HasLogBound.pos D) (HasLogBound.pos D), log_pow]
   exact_mod_cast D.log_logX₁_le_log_logB
 ```
-<sub>`frag:51ab0337` · L62–65 · uses [`HasLogBound.pos`](../Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f)</sub>
+<sub>`frag:51ab0337` · L62–65 · uses [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`HasLogBound.pos`](../Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -130,7 +132,7 @@ lemma logB_pow_le_x : D.logB ^ 100 ≤ D.x := by
   rw [← log_le_iff_le_exp (HasLogBound.pos D), log_pow]
   exact_mod_cast D.mul_log_logB_le_logX
 ```
-<sub>`frag:f5a5d8cb` · L68–71 · uses [`x`](../AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`HasLogBound.pos`](../Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f)</sub>
+<sub>`frag:f5a5d8cb` · L68–71 · uses [`New.Data`](../AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`x`](../AdmissibleData.lean/04-x-and-9-more.md#frag-5b00016d), [`HasLogBound.pos`](../Magnitudes.lean/08-hasLogUpper_iff-and-2-more.md#frag-386a7a4f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

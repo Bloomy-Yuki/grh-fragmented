@@ -39,6 +39,7 @@ content_hash: 8738d0a7f6b8
 **Depends on:**
 - [`WittCFlat`, `Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`TateTwist.oneTmul`](19-TateTwist.oneTmul.md#frag-64637e4e)
+- [`GroupOverGp`](../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`smallPart`](13-smallPart.md#frag-a2ed6434)
 - [`wittOfMaxIdeal`](02-wittOfMaxIdeal.md#frag-2270f8bf)
 
@@ -63,7 +64,7 @@ private lemma TateTwist.oneTmul_mem_smallPart_iff {m : ℕ} (x : WittCFlat) :
     TateTwist.oneTmul (Γ := Γ) m x ∈ smallPart m ↔
       ∃ a ∈ wittOfMaxIdeal, (p : WittCFlat) ^ m ∣ x - algebraMap Ainf WittCFlat a := by
 ```
-<sub>`frag:4c3a3fc8` · L458–462 · uses [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`TateTwist.oneTmul`](19-TateTwist.oneTmul.md#frag-64637e4e), [`smallPart`](13-smallPart.md#frag-a2ed6434), [`wittOfMaxIdeal`](02-wittOfMaxIdeal.md#frag-2270f8bf), [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea)</sub>
+<sub>`frag:4c3a3fc8` · L458–462 · uses [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`TateTwist.oneTmul`](19-TateTwist.oneTmul.md#frag-64637e4e), [`GroupOverGp`](../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`smallPart`](13-smallPart.md#frag-a2ed6434), [`wittOfMaxIdeal`](02-wittOfMaxIdeal.md#frag-2270f8bf), [`Ainf`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -93,7 +94,7 @@ TODO(agent): one line saying what this block is.
   refine exists_congr fun a ↦ and_congr_right' ((h_eq (a • 1)).trans ?_)
   simp [map_span, mem_span_singleton, ← algebraMap_eq_smul_one]
 ```
-<sub>`frag:05e764f8` · L464–473 · uses [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`TateTwist.oneTmul`](19-TateTwist.oneTmul.md#frag-64637e4e)</sub>
+<sub>`frag:05e764f8` · L464–473 · uses [`WittCFlat`](../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f3a653c0), [`TateTwist.oneTmul`](19-TateTwist.oneTmul.md#frag-64637e4e), [`GroupOverGp`](../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

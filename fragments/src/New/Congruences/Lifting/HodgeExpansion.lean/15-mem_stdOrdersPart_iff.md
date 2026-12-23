@@ -37,7 +37,13 @@ content_hash: 9e1e59d1e4ed
 **Source:** [`src/New/Congruences/Lifting/HodgeExpansion.lean` L401–412](../../../../../../src/New/Congruences/Lifting/HodgeExpansion.lean#L401-L412) · **File overview:** [HodgeExpansion.lean](README.md)
 
 **Depends on:**
+- [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`stdOrdersPart`](../ExponentLattices.lean/14-stdOrdersPart.md#frag-6e9a6afa) · `src/New/Congruences/Lifting/ExponentLattices.lean`
+- [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`valueFieldPoints`](../../../../Lib/PadicHodge/Kisin/Modules.lean/12-valueFieldPoints.md#frag-ee0a8f78) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`frobKisinAinf`, `letterPart`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-481c0133) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`mem_withOrders_stdOrders_iff`](14-mem_withOrders_stdOrders_iff.md#frag-24e40f58)
@@ -70,7 +76,7 @@ lemma mem_stdOrdersPart_iff :
   · have h_std := mem_withOrders_stdOrders_iff.2 ⟨h_frob, h_letter⟩
     exact ⟨⟨withOrders_le_kisinLocAinf h_std, h_value⟩, h_std⟩
 ```
-<sub>`frag:94508d0d` · L401–412 · uses [`stdOrdersPart`](../ExponentLattices.lean/14-stdOrdersPart.md#frag-6e9a6afa), [`valueFieldPoints`](../../../../Lib/PadicHodge/Kisin/Modules.lean/12-valueFieldPoints.md#frag-ee0a8f78), [`frobKisinAinf`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-481c0133), [`letterPart`](../../../../Lib/PadicHodge/Kisin/Modules.lean/13-kisinModule-and-9-more.md#frag-9dd967ff), [`mem_withOrders_stdOrders_iff`](14-mem_withOrders_stdOrders_iff.md#frag-24e40f58), [`withOrders_le_kisinLocAinf`](../ExponentLattices.lean/22-mem_withOrders_iff-and-3-more.md#frag-d8473570)</sub>
+<sub>`frag:94508d0d` · L401–412 · uses [`Ambient`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](../../../../Lib/PadicHodge/Kisin/Modules.lean/08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`stdOrdersPart`](../ExponentLattices.lean/14-stdOrdersPart.md#frag-6e9a6afa), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`valueFieldPoints`](../../../../Lib/PadicHodge/Kisin/Modules.lean/12-valueFieldPoints.md#frag-ee0a8f78) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

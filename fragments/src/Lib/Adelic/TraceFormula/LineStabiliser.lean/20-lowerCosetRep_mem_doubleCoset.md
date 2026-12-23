@@ -36,6 +36,8 @@ content_hash: 99c48fd5ebea
 **Source:** [`src/Lib/Adelic/TraceFormula/LineStabiliser.lean` L409–419](../../../../../../src/Lib/Adelic/TraceFormula/LineStabiliser.lean#L409-L419) · **File overview:** [LineStabiliser.lean](README.md)
 
 **Depends on:**
+- [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`lowerCosetRep`](17-raiseCosetRep-and-1-more.md#frag-b2c887a5)
 - [`lineElement`, `lineStabilizer`, `hyperplaneStabilizer`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5)
 - [`liftMatrix`](15-liftMatrix.md#frag-6d963114)
@@ -70,7 +72,7 @@ lemma lowerCosetRep_mem_doubleCoset (hz : z i = 1) :
   exact mem_doubleCoset.2
     ⟨_, conj_lineElement_mem_lineStabilizer_iff.2 h_mem, 1, one_mem _, by simp [lowerCosetRep]⟩
 ```
-<sub>`frag:6d0100ca` · L409–419 · uses [`lowerCosetRep`](17-raiseCosetRep-and-1-more.md#frag-b2c887a5), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`liftMatrix`](15-liftMatrix.md#frag-6d963114), [`hyperplaneStabilizer`](09-lineStabilizer-and-2-more.md#frag-69e64e88), [`coe_mem_hyperplaneStabilizer`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-d60b185a), [`mem_parabolic_eq`](../LineCount.lean/02-prop_lt_iff_not_and-and-3-more.md#frag-c8c71ef8), [`reduceGL_liftMatrix_updateCol`](18-reduceGL_liftMatrix_updateRow-and-2-more.md#frag-1c84e548) +1 more</sub>
+<sub>`frag:6d0100ca` · L409–419 · uses [`ResField`](../../Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`lowerCosetRep`](17-raiseCosetRep-and-1-more.md#frag-b2c887a5), [`lineElement`](09-lineStabilizer-and-2-more.md#frag-d1ff0aa5), [`lineStabilizer`](09-lineStabilizer-and-2-more.md#frag-b65d8a78), [`liftMatrix`](15-liftMatrix.md#frag-6d963114), [`hyperplaneStabilizer`](09-lineStabilizer-and-2-more.md#frag-69e64e88), [`coe_mem_hyperplaneStabilizer`](12-isHeckeFunction_indicator_doubleCoset-and-9-more.md#frag-d60b185a) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,6 +40,7 @@ content_hash: 5f34e139e744
 - [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`twoBlock`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`conjSubst`](../InvariantAverage.lean/08-conjSubst.md#frag-39215138) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`letterRep`, `map`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`frobContraction`](11-frobContraction.md#frag-c5c192af)
 - [`substitutionOperator`, `letterConj`, `frobGenericMatrix`](../FrobeniusFactors.lean/02-frobGenericMatrix-and-9-more.md#frag-5371a428) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
@@ -47,7 +48,6 @@ content_hash: 5f34e139e744
 - [`tensorDual`](03-tensorDual.md#frag-2b389835)
 - [`tensorDual_monomial`](05-tensorDual_monomial-and-1-more.md#frag-76c1317c)
 - [`tensorDual_prod_rename`](04-tensorDual_prod_rename.md#frag-7590dbbe)
-- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`linSubst`](../../../../Lib/GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-a4ccc598) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`substitutionOperator_frobeniusCycle_map`](../FrobeniusFactors.lean/09-substitutionOperator_frobeniusCycle_map.md#frag-c6c72b45) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
 - [`substitutionOperator_map_eq_conj`](../FrobeniusFactors.lean/08-substitutionOperator_map_eq_conj.md#frag-d1f9be38) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
@@ -108,7 +108,7 @@ lemma letterRep_mul_frobContraction {r ℓ : ℕ} {g : GL (Fin k) W} (hg : g ∈
       (T.substitutionOperator r ℓ n (T.conjFrobGenericMatrix g)).map (tensorDual l) *
         T.letterRep n g := by
 ```
-<sub>`frag:590620cc` · L245–262 · uses [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f), [`twoBlock`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3), [`conjSubst`](../InvariantAverage.lean/08-conjSubst.md#frag-39215138), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`frobContraction`](11-frobContraction.md#frag-c5c192af), [`substitutionOperator`](../FrobeniusFactors.lean/02-frobGenericMatrix-and-9-more.md#frag-5371a428), [`conjFrobGenericMatrix`](../FrobeniusFactors.lean/20-conjFrobGenericMatrix.md#frag-64db96b0), [`tensorDual`](03-tensorDual.md#frag-2b389835)</sub>
+<sub>`frag:590620cc` · L245–262 · uses [`levi`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-d176637f), [`twoBlock`](../TwistingData.lean/02-Exponents-and-2-more.md#frag-c344fdf3), [`conjSubst`](../InvariantAverage.lean/08-conjSubst.md#frag-39215138), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`letterRep`](../TwistingData.lean/05-P-and-9-more.md#frag-5b8fb2bb), [`frobContraction`](11-frobContraction.md#frag-c5c192af), [`substitutionOperator`](../FrobeniusFactors.lean/02-frobGenericMatrix-and-9-more.md#frag-5371a428), [`conjFrobGenericMatrix`](../FrobeniusFactors.lean/20-conjFrobGenericMatrix.md#frag-64db96b0) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -163,7 +163,7 @@ TODO(agent): one line saying what this block is.
       AlgHom.coe_toLinearMap, AlgHom.toRingHom_eq_coe, RingHom.coe_coe]
   rw [h_contraction, ← mul_assoc, ← mul_assoc, ← map_mul, mul_inv_cancel, map_one, one_mul]
 ```
-<sub>`frag:1730345d` · L264–298 · uses [`conjSubst`](../InvariantAverage.lean/08-conjSubst.md#frag-39215138), [`tensorDual`](03-tensorDual.md#frag-2b389835), [`tensorDual_monomial`](05-tensorDual_monomial-and-1-more.md#frag-76c1317c), [`tensorDual_prod_rename`](04-tensorDual_prod_rename.md#frag-7590dbbe), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`map`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3), [`letterConj`](../FrobeniusFactors.lean/02-frobGenericMatrix-and-9-more.md#frag-e3643281), [`linSubst`](../../../../Lib/GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-a4ccc598) +9 more</sub>
+<sub>`frag:1730345d` · L264–298 · uses [`conjSubst`](../InvariantAverage.lean/08-conjSubst.md#frag-39215138), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`tensorDual`](03-tensorDual.md#frag-2b389835), [`tensorDual_monomial`](05-tensorDual_monomial-and-1-more.md#frag-76c1317c), [`tensorDual_prod_rename`](04-tensorDual_prod_rename.md#frag-7590dbbe), [`map`](../TwistingData.lean/05-P-and-9-more.md#frag-c91125d3), [`letterConj`](../FrobeniusFactors.lean/02-frobGenericMatrix-and-9-more.md#frag-e3643281), [`linSubst`](../../../../Lib/GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-a4ccc598) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

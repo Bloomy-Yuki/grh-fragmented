@@ -40,7 +40,8 @@ content_hash: 8d132454115c
 - [`AreMatched`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/04-AreMatched.md#frag-4dfb19db) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
 - [`right_mul`](../../../../Lib/General/LinearAlgebra/PartnerAlgebra.lean/21-right_mul.md#frag-15f7210c) · `src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_localDatum_adjointDatum_eq_smul`](08-exists_localDatum_adjointDatum_eq_smul.md#frag-d012575e)
 <!-- /frag:links -->
 
 <a id="frag-3b818e44"></a>

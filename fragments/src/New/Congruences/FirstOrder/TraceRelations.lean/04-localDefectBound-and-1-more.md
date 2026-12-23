@@ -37,6 +37,8 @@ content_hash: b867cf999f15
 
 **Depends on:**
 - [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`defectBound`](../../LocalLoss/Basic.lean/05-crystallineLoss-and-1-more.md#frag-54e98705) · `src/New/Congruences/LocalLoss/Basic.lean`
 - [`t`, `halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`oddClassBound`](02-oddClassBound.md#frag-86146542)
@@ -72,7 +74,7 @@ Here `f = D.f` is the number of infinite places of `E`, and `defect_ℓ = defect
 explicit number that depends only on `D` and `ℓ`. -/
 noncomputable def localDefectBound : NNReal := 4 * D.f * defectBound D ℓ
 ```
-<sub>`frag:ef50ac43` · L103–106 · uses [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`defectBound`](../../LocalLoss/Basic.lean/05-crystallineLoss-and-1-more.md#frag-54e98705)</sub>
+<sub>`frag:ef50ac43` · L103–106 · uses [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`defectBound`](../../LocalLoss/Basic.lean/05-crystallineLoss-and-1-more.md#frag-54e98705)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +103,7 @@ noncomputable def denominatorError : ℝ≥0∞ :=
     2 * padicValNat ℓ D.chosenGroupOrder +
     ((4 * D.t + 1) * D.halfGap ^ 22 + D.halfGap) * padicValNat ℓ D.chosenGroupOrder
 ```
-<sub>`frag:2ff1e3d0` · L109–117 · uses [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`oddClassBound`](02-oddClassBound.md#frag-86146542), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25)</sub>
+<sub>`frag:2ff1e3d0` · L109–117 · uses [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`oddClassBound`](02-oddClassBound.md#frag-86146542), [`f`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568), [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b), [`halfGap`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2f96ba25)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

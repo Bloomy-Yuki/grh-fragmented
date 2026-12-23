@@ -38,7 +38,7 @@ content_hash: 97e5ba745a44
 
 **Depends on:**
 - [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc)
-- [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`, `𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`_root_.New.stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`star_dotProduct_apply`](02-mem_O-_of_eq_zero_of_ne-and-4-more.md#frag-07d4cedf)
 - [`v_star_apply`](../../Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-8443ce44) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -63,7 +63,7 @@ TODO(agent): one line saying what this block is.
 lemma IsNeighbourVector.v_star_dotProduct_le (hb : IsNeighbourVector w b) {z : n → 𝔸f E}
     (hz : z ∈ stdLattice E n) : v ((star b ⬝ᵥ z) w) ≤ exp 1 := by
 ```
-<sub>`frag:85e2a069` · L342–345 · uses [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc), [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281)</sub>
+<sub>`frag:85e2a069` · L342–345 · uses [`IsNeighbourVector`](03-IsNeighbourVector.md#frag-1e05eafc), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`_root_.New.stdLattice`](../../Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +90,7 @@ TODO(agent): one line saying what this block is.
     exact hb.v_le j
   · simp [hb.eq_zero_of_ne j _ hw]
 ```
-<sub>`frag:32a07d4b` · L347–353 · uses [`star_dotProduct_apply`](02-mem_O-_of_eq_zero_of_ne-and-4-more.md#frag-07d4cedf), [`v_star_apply`](../../Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-8443ce44), [`mem_Ô`](../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4)</sub>
+<sub>`frag:32a07d4b` · L347–353 · uses [`star_dotProduct_apply`](02-mem_O-_of_eq_zero_of_ne-and-4-more.md#frag-07d4cedf), [`v_star_apply`](../../Adelic/Adeles/Basic.lean/77-coe_star_O-and-3-more.md#frag-8443ce44), [`mem_Ô`](../../Adelic/Adeles/Basic.lean/13-mem_O.md#frag-f5d1a4c4), [`FinPlace`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -61,6 +61,7 @@ content_hash: cfc5240bd1cf
 - [`algebraMap_mem_Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/50-algebraMap_mem_O-and-2-more.md#frag-0246a550) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`skewSolution`](17-skewSolution.md#frag-772224c7)
 - [`isIntMatrix_skewSolution`](20-isIntMatrix_skewSolution.md#frag-1497c0ee)
+- [`IsIntMatrix.adjugate`, `IsIntMatrix.det_mem`](../../../../Lib/General/Measure/HaarModulus.lean/21-IsIntMatrix.det_mem-and-1-more.md#frag-a8bf2ca9) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`skewSolution_mul`](19-skewSolution_mul.md#frag-98fb0b0f)
 - [`exists_frameImage_mul_eq_add_fromRows`](29-exists_frameImage_mul_eq_add_fromRows.md#frag-220c1e15)
 - [`conjTranspose_skewSolution`](18-conjTranspose_skewSolution.md#frag-a09107ea)
@@ -165,7 +166,7 @@ end New.Filling
 
 end FrameCount
 ```
-<sub>`frag:2c300bfe` · L741–786 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsStarStable`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/24-IsStarStable.md#frag-c9dfa82b), [`isStarStable_comap_Ô`](22-isStarStable_comap_O-and-2-more.md#frag-96c28d81), [`paddedLeading`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6), [`frameModulus`](21-frameModulus.md#frag-ae8b0939) +17 more</sub>
+<sub>`frag:2c300bfe` · L741–786 · uses [`Ô`](../../../../Lib/Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214), [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsStarStable`](../../../../Lib/General/LinearAlgebra/IntegralLattices.lean/24-IsStarStable.md#frag-c9dfa82b), [`isStarStable_comap_Ô`](22-isStarStable_comap_O-and-2-more.md#frag-96c28d81), [`paddedLeading`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-aec2cb6c), [`frameProducts`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-be6bc851), [`isotropicRows`](../BorderedDeterminant.lean/19-IndexBelow-and-2-more.md#frag-8464a3f6), [`frameModulus`](21-frameModulus.md#frag-ae8b0939) +19 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

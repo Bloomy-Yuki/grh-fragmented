@@ -39,6 +39,7 @@ content_hash: b1b5abf2dbb8
 - [`unipotentOf`](17-unipotentOf.md#frag-43e8e383)
 - [`liftUnitriangular`](20-liftUnitriangular.md#frag-72214c26)
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`embedH`](18-embedH.md#frag-b2b28ba4)
 - [`actOnCols`](12-actOnCols-and-2-more.md#frag-1ddee29d)
 - [`definiteCols`](08-G1-and-9-more.md#frag-0816a14b)
@@ -90,7 +91,7 @@ theorem coe_embedH (h : U (1 : Matrix 𝔰.κ 𝔰.κ ℂ)) :
     (embedH h).val.val = actOnCols 𝔰.definiteCols h.val.val := by
   simp [actOnCols, val_toBesselH_apply_coe, inclMatrix, ← ext_iff, Matrix.one_apply, mul_apply]
 ```
-<sub>`frag:646a2d7e` · L516–522 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`embedH`](18-embedH.md#frag-b2b28ba4), [`actOnCols`](12-actOnCols-and-2-more.md#frag-1ddee29d), [`definiteCols`](08-G1-and-9-more.md#frag-0816a14b), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
+<sub>`frag:646a2d7e` · L516–522 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`embedH`](18-embedH.md#frag-b2b28ba4), [`actOnCols`](12-actOnCols-and-2-more.md#frag-1ddee29d), [`definiteCols`](08-G1-and-9-more.md#frag-0816a14b), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

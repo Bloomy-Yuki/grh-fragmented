@@ -39,6 +39,7 @@ content_hash: 27e4150c8fb9
 
 **Depends on:**
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`ratEmbed`, `vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -71,7 +72,7 @@ lemma norm_archCoords_move_ratEmbed_mul_mulVec (γ : U V.J) (g : G E s) (y : n �
       ‖(V.move g).archCoords y‖ := by
   simp [archCoords, move_ratEmbed_mul_vecAtPoint_mulVec]
 ```
-<sub>`frag:0d488e24` · L411–419 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d), [`move_ratEmbed_mul_vecAtPoint_mulVec`](13-move_ratEmbed_mul_vecAtPoint_mulVec.md#frag-d6b46d3b)</sub>
+<sub>`frag:0d488e24` · L411–419 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`move`](../../Unitary/ComponentsAndBlockSums.lean/39-move.md#frag-f19f3f67), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`archCoords`](08-archCoords-and-4-more.md#frag-7ff2699d), [`move_ratEmbed_mul_vecAtPoint_mulVec`](13-move_ratEmbed_mul_vecAtPoint_mulVec.md#frag-d6b46d3b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +97,7 @@ lemma exists_smul_mem_baseLattice (ξ : n → E) : ∃ N : ℕ, N ≠ 0 ∧ N �
   simpa [← nsmul_eq_mul, baseLattice] using
     exists_forall_mul_mem_Ô fun i : n ↦ (V.vecAtPoint ξ i).2
 ```
-<sub>`frag:8cef05e5` · L422–426 · uses [`baseLattice`](../../Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282), [`exists_forall_mul_mem_Ô`](../../Adeles/Basic.lean/53-exists_forall_mul_mem_O.md#frag-149567a6), [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35)</sub>
+<sub>`frag:8cef05e5` · L422–426 · uses [`baseLattice`](../../Unitary/Defs.lean/34-baseLattice.md#frag-59d7d282), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`exists_forall_mul_mem_Ô`](../../Adeles/Basic.lean/53-exists_forall_mul_mem_O.md#frag-149567a6), [`vecAtPoint`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

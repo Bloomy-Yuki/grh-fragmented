@@ -36,6 +36,7 @@ content_hash: 266dcae43cdf
 **Source:** [`src/Lib/CM/Sigma/ThetaSections.lean` L295–309](../../../../../../src/Lib/CM/Sigma/ThetaSections.lean#L295-L309) · **File overview:** [ThetaSections.lean](README.md)
 
 **Depends on:**
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`Λ`, `θ`, `translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80) · `src/Lib/CM/Sigma/Basic.lean`
 - [`theta_sq`](11-theta_sq.md#frag-7ffb989f)
 - [`hermitianForm_apply`](../Basic.lean/06-sigmaSign_neg-and-5-more.md#frag-ae06c921) · `src/Lib/CM/Sigma/Basic.lean`
@@ -60,7 +61,7 @@ w, where x(z) = ℘(z + t) − ℘(t) is `translatedX` and σ is the sigma funct
 lemma theta_add_mul_theta_sub (hz : z + C.t ∉ C.Λ) (w : ℂ) :
     C.θ (z + w) * C.θ (z - w) = C.θ z ^ 2 * (C.θ w ^ 2 - C.translatedX z * C.σ w ^ 2) := by
 ```
-<sub>`frag:e8da7562` · L295–298 · uses [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad)</sub>
+<sub>`frag:e8da7562` · L295–298 · uses [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -90,7 +91,7 @@ TODO(agent): one line saying what this block is.
   rw [add_right_comm z, sub_add_eq_add_sub, translatedX]
   linear_combination sigma_add_mul_sigma_sub hz hw
 ```
-<sub>`frag:9fa2d377` · L300–309 · uses [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`theta_sq`](11-theta_sq.md#frag-7ffb989f), [`hermitianForm_apply`](../Basic.lean/06-sigmaSign_neg-and-5-more.md#frag-ae06c921), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`sigma_add_mul_sigma_sub`](../Basic.lean/32-sigma_add_mul_sigma_sub.md#frag-688669e2)</sub>
+<sub>`frag:9fa2d377` · L300–309 · uses [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`translatedX`](../Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`theta_sq`](11-theta_sq.md#frag-7ffb989f), [`hermitianForm_apply`](../Basic.lean/06-sigmaSign_neg-and-5-more.md#frag-ae06c921), [`θ`](../Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`sigma_add_mul_sigma_sub`](../Basic.lean/32-sigma_add_mul_sigma_sub.md#frag-688669e2)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

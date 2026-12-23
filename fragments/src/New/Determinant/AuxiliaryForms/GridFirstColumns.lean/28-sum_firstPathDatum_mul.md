@@ -37,6 +37,8 @@ content_hash: 180cd3430f18
 
 **Depends on:**
 - [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e) · `src/New/UpperBound/Objects/Parameters.lean`
@@ -47,6 +49,7 @@ content_hash: 180cd3430f18
 - [`first`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-42265a57) · `src/New/Determinant/AuxiliaryForms/GridPaths.lean`
 - [`firstPathDatum`, `LevelCosets`, `LevelCosets.family`, `LevelCosets.out`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-7729e0cc)
 - [`firstPointDatum`](14-edgePointDatum-and-2-more.md#frag-4b65adf9)
+- [`formMap`](../PathData.lean/39-columnEdge-and-3-more.md#frag-f9ca464d) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`GridNode`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`m_eq_two_mul_varrho_add_two`](../../../UpperBound/Objects/Columns.lean/47-m_eq_two_mul_varrho_add_two.md#frag-52959a74) · `src/New/UpperBound/Objects/Columns.lean`
 - [`blockInlGL`](../../Chain/SquareLaw.lean/10-blockInlGL.md#frag-020b8bd2) · `src/New/Determinant/Chain/SquareLaw.lean`
@@ -81,7 +84,7 @@ lemma sum_firstPathDatum_mul {ϑ : D.MFoldTwist} (gInf : GInf D.E (D.gridSigns t
       card (LevelCosets ϑ) * ∑ S ∈ tuplesOn ϑ (TwoGridPath.first D.m).edges,
         firstPointDatum S * periodAt S := by
 ```
-<sub>`frag:46ed0cd7` · L770–782 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e), [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`diagonalPeriodForm`](../PathData.lean/46-diagonalPeriodForm.md#frag-5e1232ad), [`column`](../GridPaths.lean/03-append-and-3-more.md#frag-6d0883c2) +5 more</sub>
+<sub>`frag:46ed0cd7` · L770–782 · uses [`MFoldTwist`](../../../Reduction/Data/LevelAndTwists.lean/23-MFoldTwist-and-3-more.md#frag-4960baf9), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`GInf`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`gridSigns`](../../../UpperBound/Objects/Parameters.lean/06-gridSigns-and-1-more.md#frag-761e250e), [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8), [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -118,7 +121,7 @@ TODO(agent): one line saying what this block is.
   simp only [firstPathDatum, sum_mul]
   rw [sum_comm, sum_eq_card_nsmul fun x _ ↦ h_translate x, card_univ, nsmul_eq_mul]
 ```
-<sub>`frag:627391aa` · L784–800 · uses [`GridNode`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9), [`first`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-42265a57), [`LevelCosets`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-de050567), [`LevelCosets.family`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-764c9f55), [`LevelCosets.out`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-1ed5f45f), [`m_eq_two_mul_varrho_add_two`](../../../UpperBound/Objects/Columns.lean/47-m_eq_two_mul_varrho_add_two.md#frag-52959a74), [`blockInlGL`](../../Chain/SquareLaw.lean/10-blockInlGL.md#frag-020b8bd2), [`gridDiagEquiv`](../../../UpperBound/Objects/Parameters.lean/15-gridDiagEquiv.md#frag-ca8d00d5) +8 more</sub>
+<sub>`frag:627391aa` · L784–800 · uses [`GridNode`](../PathData.lean/12-gridTamePart-and-3-more.md#frag-c1b70db9), [`first`](../GridPaths.lean/08-TwoGridPath-and-2-more.md#frag-42265a57), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LevelCosets`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-de050567), [`LevelCosets.family`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-764c9f55), [`LevelCosets.out`](24-fintypeQuotientNodeLevel-and-4-more.md#frag-1ed5f45f), [`m_eq_two_mul_varrho_add_two`](../../../UpperBound/Objects/Columns.lean/47-m_eq_two_mul_varrho_add_two.md#frag-52959a74) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

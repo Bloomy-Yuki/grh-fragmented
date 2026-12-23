@@ -102,7 +102,7 @@ end New.CMLattice
 
 end CurveTheta
 ```
-<sub>`frag:f23abd6b` · L618–631 · uses [`mem_sections_iff_twistedTranslate`](06-mem_sections_iff_twistedTranslate.md#frag-08af1ec8), [`twistedTranslate`](../Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`twistedTranslate_comp_isogeny`](27-twistedTranslate_comp_isogeny.md#frag-7ed6228a), [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede), [`multiplier_mul_of_isIsogeny`](32-multiplier_mul_of_isIsogeny.md#frag-47d3c223)</sub>
+<sub>`frag:f23abd6b` · L618–631 · uses [`mem_sections_iff_twistedTranslate`](06-mem_sections_iff_twistedTranslate.md#frag-08af1ec8), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`twistedTranslate`](../Basic.lean/40-fragment-and-7-more.md#frag-01840604), [`twistedTranslate_comp_isogeny`](27-twistedTranslate_comp_isogeny.md#frag-7ed6228a), [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede), [`multiplier_mul_of_isIsogeny`](32-multiplier_mul_of_isIsogeny.md#frag-47d3c223)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,8 +38,9 @@ content_hash: 56b1bbb9ab0e
 
 **Depends on:**
 - [`IsCuspKernel`](04-IsCuspKernel.md#frag-cf8af27a)
-- [`IsForm`, `petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`GInf`, `G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`IsForm`, `petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde) · `src/Lib/Adelic/AutomorphicForms/Basic.lean`
 - [`IsForm.conj`](25-IsForm.petersson_realConv-and-1-more.md#frag-9e3b5f40)
 - [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb) · `src/Lib/General/Measure/IdempotentKernel.lean`
@@ -70,7 +71,7 @@ theorem IsForm.petersson_realConv_realConv (he : IsCuspKernel B e) (h : V.IsForm
       (∫ x : GInf E s, ∫ y : GInf E s, conj (α x) * β y * (conj (e (x⁻¹ * y)) / e 1)) *
         V.petersson F F' := by
 ```
-<sub>`frag:db022b9a` · L563–570 · uses [`IsCuspKernel`](04-IsCuspKernel.md#frag-cf8af27a), [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`IsForm.conj`](25-IsForm.petersson_realConv-and-1-more.md#frag-9e3b5f40)</sub>
+<sub>`frag:db022b9a` · L563–570 · uses [`IsCuspKernel`](04-IsCuspKernel.md#frag-cf8af27a), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`IsForm`](../Basic.lean/06-petersson-and-1-more.md#frag-bd30ff02), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`IsForm.conj`](25-IsForm.petersson_realConv-and-1-more.md#frag-9e3b5f40)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +118,7 @@ end New.Space
 
 end Petersson
 ```
-<sub>`frag:74211e7c` · L572–598 · uses [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`Space.isAutomorphic_realConv`](18-Space.isAutomorphic_realConv.md#frag-6e7f57c1), [`IsForm.isBoundedMeasurable`](../Basic.lean/11-IsForm.isBoundedMeasurable-and-1-more.md#frag-82d79ee3), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsForm.conj`](25-IsForm.petersson_realConv-and-1-more.md#frag-9e3b5f40) +3 more</sub>
+<sub>`frag:74211e7c` · L572–598 · uses [`IsBoundedMeasurable`](../../../General/Measure/IdempotentKernel.lean/02-IsBoundedMeasurable.md#frag-b15abefb), [`realConv`](../Basic.lean/02-typeKernel-and-2-more.md#frag-12040bde), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`Space.isAutomorphic_realConv`](18-Space.isAutomorphic_realConv.md#frag-6e7f57c1), [`IsForm.isBoundedMeasurable`](../Basic.lean/11-IsForm.isBoundedMeasurable-and-1-more.md#frag-82d79ee3), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

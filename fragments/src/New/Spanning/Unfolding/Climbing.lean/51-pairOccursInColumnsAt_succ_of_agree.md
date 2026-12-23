@@ -38,6 +38,8 @@ content_hash: f6e78908f2ed
 
 **Depends on:**
 - [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Agrees`](../Setup.lean/33-ideleM-and-4-more.md#frag-42b11419) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -84,7 +86,7 @@ lemma pairOccursInColumnsAt_succ_of_agree {k : S.latticeStabilizer} (hk : S.Agre
   rw [← dotProduct_cons_zero_init hm hx, ← dotProduct_cons_zero_init hm' hy]
   exact vecMul_frameImage_dotProduct_cons_init_eq_of_agrees hk w hxy hx hy hm hm'
 ```
-<sub>`frag:361df716` · L1096–1116 · uses [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`Agrees`](../Setup.lean/33-ideleM-and-4-more.md#frag-42b11419), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`PairOccursInColumnsAt`](33-PairOccursInColumnsAt-and-1-more.md#frag-413d56a0), [`frameImage`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-6852879d), [`actionAt`](05-actionAt-and-2-more.md#frag-6a6dd005) +3 more</sub>
+<sub>`frag:361df716` · L1096–1116 · uses [`latticeStabilizer`](../Setup.lean/03-M-and-9-more.md#frag-ddb6d550), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Agrees`](../Setup.lean/33-ideleM-and-4-more.md#frag-42b11419), [`reduction`](../Setup.lean/04-reduction-and-4-more.md#frag-d90bdd1c), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`PairOccursInColumnsAt`](33-PairOccursInColumnsAt-and-1-more.md#frag-413d56a0) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

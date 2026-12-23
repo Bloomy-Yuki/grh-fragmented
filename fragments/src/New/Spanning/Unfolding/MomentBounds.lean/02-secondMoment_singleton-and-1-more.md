@@ -103,7 +103,7 @@ lemma secondMoment_eq_sum_secondMoment_singleton {V : Type} [NormedAddCommGroup 
   rw [secondMoment, sum_comm_cycle]
   congr!
 ```
-<sub>`frag:aae250bf` · L67–74 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`secondMoment_singleton`](#frag-93cb56b6)</sub>
+<sub>`frag:aae250bf` · L67–74 · uses [`Classes`](../Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`ResidueGL`](../Setup.lean/03-M-and-9-more.md#frag-23a67383), [`secondMoment_singleton`](#frag-93cb56b6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

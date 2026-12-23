@@ -37,11 +37,14 @@ content_hash: e498f779f9d7
 **Source:** [`src/New/UpperBound/Divisibility/HeckeEdges.lean` L431–486](../../../../../../src/New/UpperBound/Divisibility/HeckeEdges.lean#L431-L486) · **File overview:** [HeckeEdges.lean](README.md)
 
 **Depends on:**
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`maxCompactAt`](../../../../Lib/Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`Gf`, `localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`classAut`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ClassEdges`](18-ClassEdges.md#frag-5d8d5fc9)
+- [`HeckeEdges`](19-HeckeEdges.md#frag-287c7fd4)
+- [`FinPlace.IsSplit`](../../../../Lib/Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`transposeGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`parahoric`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-c22cb543) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`valuationRingAt`, `localGL`](02-valuationRingAt-and-1-more.md#frag-8635c19f)
@@ -65,8 +68,11 @@ content_hash: e498f779f9d7
 - [`Gf.mem_stdLevel_iff_of_supportedOn`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/10-Gf.mem_stdLevel_iff_of_supportedOn-and-1-more.md#frag-183378ed) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`eq_and_eq_one_of_doubleCoset_rep`](../../../../Lib/Adelic/Hecke/Basic.lean/05-eq_and_eq_one_of_doubleCoset_rep.md#frag-26adfe8e) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`conj_blockScaling_mem_localIntGL_iff`](11-conj_blockScaling_mem_localIntGL_iff.md#frag-034a5861)
+- [`embFin`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`Gf.atPlace`](../../../../Lib/Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle`](36-isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle.md#frag-e7c8835c)
 <!-- /frag:links -->
 
 <a id="frag-b51f4968"></a>
@@ -93,7 +99,7 @@ lemma eq_of_origin_eq_of_mem_parahoric (hp : l.valuation E p = exp (-1)) (hK : m
       transposeGL (C.originBasisChange e) * (transposeGL (C.originBasisChange e'))⁻¹ ∈
         parahoric (valuationRingAt l) (twoBlock k r)) : e = e' := by
 ```
-<sub>`frag:b51f4968` · L431–444 · uses [`maxCompactAt`](../../../../Lib/Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`classAut`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c), [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`ClassEdges`](18-ClassEdges.md#frag-5d8d5fc9), [`transposeGL`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-b5787264), [`parahoric`](../../../../Lib/General/Groups/BesselGroups.lean/16-levi-and-1-more.md#frag-c22cb543), [`valuationRingAt`](02-valuationRingAt-and-1-more.md#frag-8635c19f) +1 more</sub>
+<sub>`frag:b51f4968` · L431–444 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`maxCompactAt`](../../../../Lib/Weil/Unramified/SplitHecke.lean/02-maxCompactAt-and-1-more.md#frag-5bcddb2e), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`classAut`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b64cec0c), [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`ClassEdges`](18-ClassEdges.md#frag-5d8d5fc9), [`HeckeEdges`](19-HeckeEdges.md#frag-287c7fd4), [`FinPlace.IsSplit`](../../../../Lib/Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -154,7 +160,7 @@ TODO(agent): one line saying what this block is.
     exact localGL_latticeGL_mem_localIntGL q l _
   rw [← QuotientGroup.out_eq' b, ← QuotientGroup.out_eq' b', QuotientGroup.eq.2 h_coset]
 ```
-<sub>`frag:2055b69b` · L446–486 · uses [`blockScaling`](07-blockScaling.md#frag-6481b863), [`latticeGL`](05-latticeGL.md#frag-31436f5f), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`rationalPart_eq`](23-rationalPart_eq.md#frag-12896e4a), [`localGL`](02-valuationRingAt-and-1-more.md#frag-0a431e22), [`localIntGL`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-a0df4bd9), [`localGL_latticeGL_mem_localIntGL`](06-latticeGL_apply-and-2-more.md#frag-22343cff) +17 more</sub>
+<sub>`frag:2055b69b` · L446–486 · uses [`HeckeEdges`](19-HeckeEdges.md#frag-287c7fd4), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`FinPlace.IsSplit`](../../../../Lib/Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`blockScaling`](07-blockScaling.md#frag-6481b863), [`latticeGL`](05-latticeGL.md#frag-31436f5f), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +22 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

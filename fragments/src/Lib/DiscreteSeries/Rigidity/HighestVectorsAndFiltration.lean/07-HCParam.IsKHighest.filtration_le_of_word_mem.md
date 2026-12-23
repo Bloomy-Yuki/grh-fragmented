@@ -38,6 +38,8 @@ content_hash: a8a32ffcd1b6
 
 **Depends on:**
 - [`HCParam.IsKHighest`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
 - [`word`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-4383775f) · `src/Lib/DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean`
@@ -47,6 +49,7 @@ content_hash: a8a32ffcd1b6
 **Used by:**
 - [`HCParam.IsKHighest.finite_filtration`](08-HCParam.IsKHighest.finite_filtration.md#frag-a9e83c81)
 - [`HCParam.IsKHighest.casimirK_bound_of_highest`](12-HCParam.IsKHighest.casimirK_bound_of_highest.md#frag-30457234)
+- [`coeff_eq_dsCoeff_of_isKHighest`](../KernelFixes.lean/17-coeff_eq_dsCoeff_of_isKHighest.md#frag-4c2202a6) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 <!-- /frag:links -->
 
 <a id="frag-29776ca5"></a>
@@ -67,7 +70,7 @@ theorem HCParam.IsKHighest.filtration_le_of_word_mem (hx : l.IsKHighest ρ ν x)
     (h_words : ∀ w : List (n × n), w.length ≤ s → ρ.word w x ∈ T) :
     ρ.filtration ε x s ≤ T := by
 ```
-<sub>`frag:29776ca5` · L164–171 · uses [`HCParam.IsKHighest`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`word`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-4383775f), [`filtration`](../RepresentationsAndCasimirs.lean/09-filtration.md#frag-83b33b63)</sub>
+<sub>`frag:29776ca5` · L164–171 · uses [`HCParam.IsKHighest`](../RepresentationsAndCasimirs.lean/06-IsDerivedAction-and-5-more.md#frag-649743dd), [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`HasGap`](../../FlenstedJensen/Defs.lean/06-HasGap.md#frag-7c793ca7), [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`word`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-4383775f), [`filtration`](../RepresentationsAndCasimirs.lean/09-filtration.md#frag-83b33b63)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -130,7 +133,7 @@ TODO(agent): one line saying what this block is.
       (mem_preimage ⊤ T _).2 fun c d _ ↦ h_words ((c, d) :: w) (by simpa)
     exact map_le_iff_le_comap.2 fun y hy ↦ (mem_preimage ⊤ T y).1 (h_le hy) a b trivial
 ```
-<sub>`frag:be6c1e36` · L173–215 · uses [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`E_apply_E_apply`](../RepresentationsAndCasimirs.lean/10-map_single_mul_single-and-3-more.md#frag-448040fb), [`word`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-4383775f), [`filtration`](../RepresentationsAndCasimirs.lean/09-filtration.md#frag-83b33b63)</sub>
+<sub>`frag:be6c1e36` · L173–215 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`GlModule.E`](../RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`GlModule`](../RepresentationsAndCasimirs.lean/02-GlModule.md#frag-00f53042), [`E_apply_E_apply`](../RepresentationsAndCasimirs.lean/10-map_single_mul_single-and-3-more.md#frag-448040fb), [`word`](../RepresentationsAndCasimirs.lean/08-IsUnitaryCasimirGe-and-3-more.md#frag-4383775f), [`filtration`](../RepresentationsAndCasimirs.lean/09-filtration.md#frag-83b33b63)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

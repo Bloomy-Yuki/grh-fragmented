@@ -39,6 +39,7 @@ content_hash: a1f72367980c
 **Depends on:**
 - [`LiftLaw`](23-LiftLaw.md#frag-5de22410)
 - [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`charDatum`](20-lastRowDatum-and-5-more.md#frag-0ec29bda)
 - [`reductionGL`, `inclGL`](09-inclGL-and-2-more.md#frag-c55ebe90)
 
@@ -70,7 +71,7 @@ lemma charDatum_inclGL (H : LiftLaw π π' L γ) (k : GL (n ⊕ Unit) (O (F := L
   refine .trans ?_ (H.integral_equivariant k 1 _ φ)
   simp only [charDatum, map_one, Units.val_one, Matrix.one_mul, h_pair, Module.End.one_apply]
 ```
-<sub>`frag:f0a23f22` · L745–758 · uses [`LiftLaw`](23-LiftLaw.md#frag-5de22410), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`charDatum`](20-lastRowDatum-and-5-more.md#frag-0ec29bda), [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932)</sub>
+<sub>`frag:f0a23f22` · L745–758 · uses [`LiftLaw`](23-LiftLaw.md#frag-5de22410), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`charDatum`](20-lastRowDatum-and-5-more.md#frag-0ec29bda), [`reductionGL`](09-inclGL-and-2-more.md#frag-c55ebe90), [`inclGL`](09-inclGL-and-2-more.md#frag-2c661932)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

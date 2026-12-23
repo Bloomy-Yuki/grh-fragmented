@@ -42,6 +42,8 @@ content_hash: a8efb9536c52
 
 **Depends on:**
 - [`powerCoeff`, `stringPower`](02-powerCoeff-and-1-more.md#frag-8c62c8c0)
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`shift_factor_mul_powerCoeff`](04-shift_factor_mul_powerCoeff.md#frag-608540d3)
@@ -70,7 +72,7 @@ lemma powerCoeff_of_lt {i : ℕ} {n : ℤ} (hi : 2 * i < s) (hn : n = i - s / 2)
     Y.powerCoeff i = Y.genericConst.val ^ n := by
   rw [powerCoeff, ite_eq_left hi, hn]
 ```
-<sub>`frag:d40a566f` · L61–66 · uses [`powerCoeff`](02-powerCoeff-and-1-more.md#frag-8c62c8c0)</sub>
+<sub>`frag:d40a566f` · L61–66 · uses [`powerCoeff`](02-powerCoeff-and-1-more.md#frag-8c62c8c0), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +97,7 @@ lemma powerCoeff_of_le {i : ℕ} {n : ℤ} (hi : s ≤ 2 * i) (hn : n = i - (s -
     Y.powerCoeff i = -N * Y.genericConst.val ^ n := by
   rw [powerCoeff, ite_eq_right hi.not_gt, hn]
 ```
-<sub>`frag:65ab2403` · L69–73 · uses [`powerCoeff`](02-powerCoeff-and-1-more.md#frag-8c62c8c0)</sub>
+<sub>`frag:65ab2403` · L69–73 · uses [`powerCoeff`](02-powerCoeff-and-1-more.md#frag-8c62c8c0), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +121,7 @@ lemma powerCoeff_ne_zero (i : ℕ) : Y.powerCoeff i ≠ 0 := by
   simp [powerCoeff, ite_eq_iff, zpow_ne_zero _ Y.genericConst.property.left,
     Y.N_ne_zero_and_star_eq.left]
 ```
-<sub>`frag:f8c34438` · L76–79 · uses [`powerCoeff`](02-powerCoeff-and-1-more.md#frag-8c62c8c0)</sub>
+<sub>`frag:f8c34438` · L76–79 · uses [`powerCoeff`](02-powerCoeff-and-1-more.md#frag-8c62c8c0), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -145,7 +147,7 @@ lemma stringPower_eq_single (i : Fin s) :
   obtain ⟨a | b, rfl⟩ := Y.indexEquiv.surjective k <;>
     simp [stringPower, Pi.single_apply, Fin.ext_iff]
 ```
-<sub>`frag:f8fb3a8c` · L82–87 · uses [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70), [`powerCoeff`](02-powerCoeff-and-1-more.md#frag-8c62c8c0)</sub>
+<sub>`frag:f8fb3a8c` · L82–87 · uses [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`powerCoeff`](02-powerCoeff-and-1-more.md#frag-8c62c8c0)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -170,7 +172,7 @@ lemma stringPower_eq_zero {i : ℕ} (hi : s ≤ i) : Y.stringPower i = 0 := by
   · simp [stringPower]
   · simp [stringPower, show b.val ≠ i by omega]
 ```
-<sub>`frag:39bf2d4f` · L90–94 · uses [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70)</sub>
+<sub>`frag:39bf2d4f` · L90–94 · uses [`stringPower`](02-powerCoeff-and-1-more.md#frag-a521aa70), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

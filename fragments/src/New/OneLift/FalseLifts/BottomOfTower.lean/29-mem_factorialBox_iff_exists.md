@@ -36,7 +36,7 @@ content_hash: 540f3775192e
 **Source:** [`src/New/OneLift/FalseLifts/BottomOfTower.lean` L507–517](../../../../../../src/New/OneLift/FalseLifts/BottomOfTower.lean#L507-L517) · **File overview:** [BottomOfTower.lean](README.md)
 
 **Depends on:**
-- [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`𝔸f`, `FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`factorialBox`](27-factorialBox.md#frag-8df631f1)
 - [`_root_.New.stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 - [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -71,7 +71,7 @@ lemma mem_factorialBox_iff_exists {i : ℕ} {x : m → 𝔸f E} :
   rintro ⟨y, hy, h_eq⟩
   rwa [h_eq, smul_smul, t.inv_mul, one_smul]
 ```
-<sub>`frag:0ddbbae3` · L507–517 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`factorialBox`](27-factorialBox.md#frag-8df631f1), [`_root_.New.stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`factorialIdele`](25-factorialIdele.md#frag-3ab6d388), [`mem_factorialBox`](28-mem_factorialBox.md#frag-cbd5e87c), [`val_factorialIdele`](26-val_factorialIdele.md#frag-71eabaac)</sub>
+<sub>`frag:0ddbbae3` · L507–517 · uses [`𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`factorialBox`](27-factorialBox.md#frag-8df631f1), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`_root_.New.stdLattice`](../../../../Lib/Weil/Construction/FiniteMultiplier.lean/03-_root_.New.stdLattice-and-3-more.md#frag-87c85281), [`idem`](../../../../Lib/Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e), [`factorialIdele`](25-factorialIdele.md#frag-3ab6d388), [`mem_factorialBox`](28-mem_factorialBox.md#frag-cbd5e87c), [`val_factorialIdele`](26-val_factorialIdele.md#frag-71eabaac)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

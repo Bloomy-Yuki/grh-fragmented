@@ -36,6 +36,7 @@ content_hash: a37e8e5197a0
 **Source:** [`src/Lib/Weil/DualPair/TwoEdges.lean` L135–156](../../../../../../src/Lib/Weil/DualPair/TwoEdges.lean#L135-L156) · **File overview:** [TwoEdges.lean](README.md)
 
 **Depends on:**
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`flipSum`, `arrowProduct`](02-flipSum-and-4-more.md#frag-73eac424)
@@ -72,7 +73,7 @@ lemma theta_arrowProduct :
       (V'.hom (flipSum V V'')).θ (arrowProduct f f') =
         z * ((V.hom V').θ f * (V'.hom V'').θ f') := by
 ```
-<sub>`frag:9ba3d17e` · L135–143 · uses [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`flipSum`](02-flipSum-and-4-more.md#frag-73eac424), [`arrowProduct`](02-flipSum-and-4-more.md#frag-f41d76aa)</sub>
+<sub>`frag:9ba3d17e` · L135–143 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`flipSum`](02-flipSum-and-4-more.md#frag-73eac424), [`arrowProduct`](02-flipSum-and-4-more.md#frag-f41d76aa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +105,7 @@ TODO(agent): one line saying what this block is.
     simpa [pairTheta, mk_one_one] using h_flip 1 f 1 1 1 (by simp)
   rw [arrowProduct_apply, theta_boxProd_target rfl _ rfl, h_one, mul_assoc]
 ```
-<sub>`frag:0b3ab571` · L145–156 · uses [`exists_pairTheta_flip`](../Flip.lean/10-exists_pairTheta_flip.md#frag-0ef43d50), [`star_normNegOne_mul_self`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/34-star_normNegOne_mul_self.md#frag-24614c66), [`Seesaw.flipSpace`](../Flip.lean/06-Seesaw.flipSpace.md#frag-332ade32), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`flipCoords`](../Flip.lean/03-flipCoords.md#frag-1f5c93d0), [`pairTheta`](../Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0), [`arrowProduct_apply`](03-arrowProduct_apply.md#frag-1e7ab1ea), [`theta_boxProd_target`](../FiniteAction.lean/16-homSigns_sum_source-and-2-more.md#frag-9adb9222)</sub>
+<sub>`frag:0b3ab571` · L145–156 · uses [`exists_pairTheta_flip`](../Flip.lean/10-exists_pairTheta_flip.md#frag-0ef43d50), [`star_normNegOne_mul_self`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/34-star_normNegOne_mul_self.md#frag-24614c66), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Seesaw.flipSpace`](../Flip.lean/06-Seesaw.flipSpace.md#frag-332ade32), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`flipCoords`](../Flip.lean/03-flipCoords.md#frag-1f5c93d0), [`pairTheta`](../Defs.lean/10-pairChar-and-2-more.md#frag-103e9fa0), [`arrowProduct_apply`](03-arrowProduct_apply.md#frag-1e7ab1ea) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,7 @@ content_hash: 1b436e1d04ef
 
 **Used by:**
 - [`ReadsAt.star`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/11-ReadsAt.star.md#frag-6e013a20) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
+- [`localDatum`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/13-residueAt-and-3-more.md#frag-45a8b9cc) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`toAlgForm_formLift_ne_zero`](../../../GaloisRep/Main/ThetaLift.lean/11-toAlgForm_formLift_ne_zero.md#frag-329c1c9f) · `src/Lib/GaloisRep/Main/ThetaLift.lean`
 - [`IsSharp`](../../../SiegelWeil/RallisInner/Doubling.lean/07-IsSharp.md#frag-8d23a03e) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`principalMinor_pairHomInf_neg`](../../../SiegelWeil/Reproduction.lean/03-principalMinor_pairHomInf_neg.md#frag-9e9ca5e9) · `src/Lib/SiegelWeil/Reproduction.lean`
@@ -73,12 +74,15 @@ content_hash: 1b436e1d04ef
 - [`entireTheta_translate_finiteImage`](../ThetaJets.lean/12-entireTheta_translate_finiteImage.md#frag-ea4c022e) · `src/Lib/Weil/Construction/ThetaJets.lean`
 - [`semichar_finiteImage`](../ThetaJets.lean/14-semichar_finiteImage.md#frag-f56c6df1) · `src/Lib/Weil/Construction/ThetaJets.lean`
 - [commands](../VacuumProjections.lean/01-imports.md#frag-e1488801) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`rho_integrated`](../VacuumProjections.lean/05-rho_integrated.md#frag-c8cee2e8) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`integrated_realHeisenbergOp`](../VacuumProjections.lean/06-integrated_realHeisenbergOp.md#frag-8ee6f6b6) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`rho_integrated_realCoord`](../VacuumProjections.lean/07-rho_integrated_realCoord.md#frag-619f28c7) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`exists_rho_integrated_eq`](../VacuumProjections.lean/08-exists_rho_integrated_eq-and-4-more.md#frag-a8659b0c) · `src/Lib/Weil/Construction/VacuumProjections.lean`
-- [`integrated_integrated`](../VacuumProjections.lean/14-integrated_integrated.md#frag-b9284621) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`projOn_integrated`](../VacuumProjections.lean/13-projOn_integrated.md#frag-5f249ab3) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`integrated_integrated`](../VacuumProjections.lean/14-integrated_integrated.md#frag-d8bb782d) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`omega_integrated`](../VacuumProjections.lean/15-omega_integrated.md#frag-b43bb4d1) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`integrated_finHeisenbergOp`](../VacuumProjections.lean/17-integrated_finHeisenbergOp.md#frag-ed3b699d) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`val_eq_dataInner_rho_vacElem`](../VacuumProjections.lean/23-val_eq_dataInner_rho_vacElem.md#frag-8d6ba151) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`exists_rho_vacElem_eq_integrated`](../VacuumProjections.lean/29-exists_rho_vacElem_eq_integrated.md#frag-e2ec28b9) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`map_eq_zero_of_map_integrated_eq_zero`](../VacuumProjections.lean/38-map_eq_zero_of_map_integrated_eq_zero.md#frag-80fc0a7b) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`projOn_omega`](../VacuumProjections.lean/39-projOn_omega.md#frag-e4ce8864) · `src/Lib/Weil/Construction/VacuumProjections.lean`
@@ -109,6 +113,9 @@ content_hash: 1b436e1d04ef
 - [`hasIntegrableTerms_integrated_schrodingerOp`](../../DualPair/ThetaIntegrals.lean/11-hasIntegrableTerms_integrated_schrodingerOp.md#frag-0de5ef91) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
 - [commands](../../DualPair/ThetaIntegrals.lean/12-map_evalPlaces_eq_atPlaces-and-2-more.md#frag-8caa3977) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
 - [`thetaLarge`](../../DualPair/ThetaIntegrals.lean/14-thetaLarge-and-1-more.md#frag-9b79801e) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
+- [`exists_linear_thetaIntegral`](../../DualPair/ThetaIntegrals.lean/15-exists_linear_thetaIntegral.md#frag-aad3574a) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
+- [`ReadsAt.pairWeil_localDatum_of_mem_stdLevel`](../../DualPair/ThetaIntegrals.lean/17-ReadsAt.pairWeil_localDatum_of_mem_stdLevel.md#frag-c68a17a9) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
+- [`ReadsAt.isTargetBounded`](../../DualPair/ThetaIntegrals.lean/20-ReadsAt.isTargetBounded.md#frag-3977c397) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
 - [`PairFock`](../../DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`vacuumFn_mulVec_of_mem_maxCompact`](../../DualPair/WeilAction.lean/24-vacuumFn_mulVec_of_mem_maxCompact.md#frag-7a11123a) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`realPairWeil_polyVector`](../../DualPair/WeilAction.lean/29-realPairWeil_polyVector.md#frag-fff549bb) · `src/Lib/Weil/DualPair/WeilAction.lean`
@@ -121,17 +128,21 @@ content_hash: 1b436e1d04ef
 - [`ThetaKernel.HasRealPart`](../../Lift.lean/13-ThetaKernel.HasRealPart.md#frag-e9e951cf) · `src/Lib/Weil/Lift.lean`
 - [`IsHalfEdge`](../../Lift.lean/14-IsHalfEdge.md#frag-787a78a3) · `src/Lib/Weil/Lift.lean`
 - [`IsHalfEdge.lift_isForm_and_eq_realConv`](../../Lift.lean/15-IsHalfEdge.lift_isForm_and_eq_realConv.md#frag-17ef725b) · `src/Lib/Weil/Lift.lean`
+- [`IsEdge`](../../Lift.lean/16-IsEdge.md#frag-257b496c) · `src/Lib/Weil/Lift.lean`
 - [`integral_piTensor_eq_integratedRep`](../../Lift.lean/17-integral_piTensor_eq_integratedRep.md#frag-ff103343) · `src/Lib/Weil/Lift.lean`
 - [`integral_typeKernel_smul_piTensor`](../../Lift.lean/18-integral_typeKernel_smul_piTensor.md#frag-0488c790) · `src/Lib/Weil/Lift.lean`
-- [`integral_mul_lift_eq_lift_piTensor`](../../Lift.lean/21-integral_mul_lift_eq_lift_piTensor.md#frag-fa4dd518) · `src/Lib/Weil/Lift.lean`
+- [`lift_piTensor_integratedRep`](../../Lift.lean/20-lift_piTensor_integratedRep.md#frag-3ba51528) · `src/Lib/Weil/Lift.lean`
+- [`integral_mul_lift_eq_lift_piTensor`](../../Lift.lean/21-integral_mul_lift_eq_lift_piTensor.md#frag-c851d9cc) · `src/Lib/Weil/Lift.lean`
 - [`integral_fockInner_mul_typeKernel_ne_zero`](../../Lift.lean/22-integral_fockInner_mul_typeKernel_ne_zero.md#frag-a6cde36c) · `src/Lib/Weil/Lift.lean`
-- [`isHalfEdge_of_oscillatorPair`](../../Lift.lean/23-isHalfEdge_of_oscillatorPair.md#frag-5dd51ee9) · `src/Lib/Weil/Lift.lean`
+- [`isHalfEdge_of_oscillatorPair`](../../Lift.lean/23-isHalfEdge_of_oscillatorPair.md#frag-f94b9e1b) · `src/Lib/Weil/Lift.lean`
 - [`IsEdge.isArrow`](../../Lift.lean/28-IsEdge.isArrow.md#frag-a9bcae73) · `src/Lib/Weil/Lift.lean`
 - [`IsEdge.isForm_star_lift_swap`](../../Lift.lean/29-IsEdge.isForm_star_lift_swap.md#frag-ddc1304e) · `src/Lib/Weil/Lift.lean`
 - [`IsEdge.exists_petersson_lift_eq_mul`](../../Lift.lean/30-IsEdge.exists_petersson_lift_eq_mul.md#frag-602870c5) · `src/Lib/Weil/Lift.lean`
 - [`integrated_schrodingerOp`](../../MixedModel/NamedData.lean/04-integrated_schrodingerOp.md#frag-9b41af4f) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [commands](../../MixedModel/RealTheta.lean/01-imports.md#frag-7cdde986) · `src/Lib/Weil/MixedModel/RealTheta.lean`
-- [`dataInner_integrated`](../../MixedModel/RealTheta.lean/03-dataInner_integrated.md#frag-795261ad) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`map_integrated_eq_integral_realVec`](../../MixedModel/RealTheta.lean/02-map_integrated_eq_integral_realVec.md#frag-95aa5c85) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`dataInner_integrated`](../../MixedModel/RealTheta.lean/03-dataInner_integrated.md#frag-b54fe6cf) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`eq_zero_of_integrated_eq_zero`, `theta_integrated`](../../MixedModel/RealTheta.lean/04-eq_zero_of_integrated_eq_zero-and-2-more.md#frag-1130de61) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`entireTheta_eq_integral`](../../MixedModel/RealTheta.lean/07-entireTheta_eq_integral.md#frag-48add9cd) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`theta_integrated_polyVector_eq_integral_entireTheta`](../../MixedModel/RealTheta.lean/09-theta_integrated_polyVector_eq_integral_entireTheta.md#frag-895fe459) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`IsAdapted.omega_projReal_of_isMixedLaw`](../../MixedModel/RealTheta.lean/17-IsAdapted.omega_projReal_of_isMixedLaw.md#frag-bb37be17) · `src/Lib/Weil/MixedModel/RealTheta.lean`

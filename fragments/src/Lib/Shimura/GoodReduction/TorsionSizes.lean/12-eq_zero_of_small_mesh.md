@@ -37,6 +37,7 @@ content_hash: e6fcd6c2eb0d
 
 **Depends on:**
 - [`isCocompact_of_isFullRankLattice`](11-isCocompact_of_isFullRankLattice.md#frag-6dc7c716)
+- [`IsCompact.eventually_forall_mem`](../../../General/Topology.lean/03-IsCompact.eventually_forall_mem-and-1-more.md#frag-c96f9eca) · `src/Lib/General/Topology.lean`
 
 **Used by:**
 - [`eventually_hasShiftBound`](../MultiplicativeNorm.lean/23-eventually_hasShiftBound.md#frag-62b0adbe) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
@@ -90,7 +91,7 @@ TODO(agent): one line saying what this block is.
   obtain ⟨l, hl, hu⟩ := h_cover (c z)
   exact hd _ hu (h_zero _ (by simpa [hcd] using hl))
 ```
-<sub>`frag:324e4253` · L239–248 · uses [`isCocompact_of_isFullRankLattice`](11-isCocompact_of_isFullRankLattice.md#frag-6dc7c716)</sub>
+<sub>`frag:324e4253` · L239–248 · uses [`isCocompact_of_isFullRankLattice`](11-isCocompact_of_isFullRankLattice.md#frag-6dc7c716), [`IsCompact.eventually_forall_mem`](../../../General/Topology.lean/03-IsCompact.eventually_forall_mem-and-1-more.md#frag-c96f9eca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

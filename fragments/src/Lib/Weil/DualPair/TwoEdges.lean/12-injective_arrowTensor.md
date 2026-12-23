@@ -37,8 +37,10 @@ content_hash: 463b653a2464
 
 **Depends on:**
 - [`arrowTensor`, `arrowProduct`](02-flipSum-and-4-more.md#frag-165897e0)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`theta_arrowProduct`](05-theta_arrowProduct.md#frag-9ba3d17e)
 - [`New.tensor_eq_zero_of_separating`](../../../General/LinearAlgebra/TensorChains.lean/21-New.tensor_eq_zero_of_separating.md#frag-00ff36a2) · `src/Lib/General/LinearAlgebra/TensorChains.lean`
+- [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`eq_zero_of_forall_theta_rho_eq_zero`](11-eq_zero_of_forall_theta_rho_eq_zero.md#frag-9af4c05a)
 - [`flipCoords`](../Flip.lean/03-flipCoords.md#frag-1f5c93d0) · `src/Lib/Weil/DualPair/Flip.lean`
@@ -47,6 +49,7 @@ content_hash: 463b653a2464
 - [`theta_rho`](../../Construction/AdelicRepresentation.lean/50-theta_rho-and-1-more.md#frag-e0459b52) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`rho_boxProd`](../../Construction/ProductsAndTransport.lean/07-boxProd_val-and-4-more.md#frag-bd11da3c) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 - [`map_rho`](../../Construction/ProductsAndTransport.lean/16-map_rho.md#frag-720def31) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
+- [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 
 **Used by:**
 - [`leftInverse_arrowTensor`](13-leftInverse_arrowTensor.md#frag-a4870cae)
@@ -66,7 +69,7 @@ injective. -/
 lemma injective_arrowTensor :
     Function.Injective (arrowTensor (V := V) (V' := V') (V'' := V'')) := by
 ```
-<sub>`frag:d418e842` · L239–242 · uses [`arrowTensor`](02-flipSum-and-4-more.md#frag-165897e0)</sub>
+<sub>`frag:d418e842` · L239–242 · uses [`arrowTensor`](02-flipSum-and-4-more.md#frag-165897e0), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -102,7 +105,7 @@ TODO(agent): one line saying what this block is.
   simp_all [Function.comp_def, ← Finset.mul_sum, arrowProduct, arrowTensor, rho_boxProd,
     ← CoordChange.map_rho]
 ```
-<sub>`frag:c6c46d38` · L244–259 · uses [`theta_arrowProduct`](05-theta_arrowProduct.md#frag-9ba3d17e), [`New.tensor_eq_zero_of_separating`](../../../General/LinearAlgebra/TensorChains.lean/21-New.tensor_eq_zero_of_separating.md#frag-00ff36a2), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`eq_zero_of_forall_theta_rho_eq_zero`](11-eq_zero_of_forall_theta_rho_eq_zero.md#frag-9af4c05a), [`flipCoords`](../Flip.lean/03-flipCoords.md#frag-1f5c93d0), [`star_normNegOne_mul_self`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/34-star_normNegOne_mul_self.md#frag-24614c66), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`arrowTensor`](02-flipSum-and-4-more.md#frag-165897e0) +4 more</sub>
+<sub>`frag:c6c46d38` · L244–259 · uses [`theta_arrowProduct`](05-theta_arrowProduct.md#frag-9ba3d17e), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`New.tensor_eq_zero_of_separating`](../../../General/LinearAlgebra/TensorChains.lean/21-New.tensor_eq_zero_of_separating.md#frag-00ff36a2), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`eq_zero_of_forall_theta_rho_eq_zero`](11-eq_zero_of_forall_theta_rho_eq_zero.md#frag-9af4c05a), [`flipCoords`](../Flip.lean/03-flipCoords.md#frag-1f5c93d0), [`star_normNegOne_mul_self`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/34-star_normNegOne_mul_self.md#frag-24614c66) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

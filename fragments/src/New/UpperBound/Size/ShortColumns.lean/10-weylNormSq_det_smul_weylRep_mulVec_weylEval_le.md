@@ -41,12 +41,15 @@ content_hash: 6dc291c4f96e
 - [`weylNormSq`](../../../../Lib/GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 - [`New.weylRep`](../../../../Lib/GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 - [`weylEval`](../../../../Lib/GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-03f1f035) · `src/Lib/GLn/SchurModule/Basic.lean`
-- [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6) · `src/Lib/GLn/SchurModule/Basic.lean`
+- [`squarePart`](../../../../Lib/GLn/SchurModule/WeylKernel.lean/07-squarePart.md#frag-125dc5b7) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
+- [`GL.rowEquivFin`, `WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-4b3ff9a7) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`permArray`](../../../../Lib/GLn/SchurModule/Basic.lean/07-hookNumber-and-7-more.md#frag-be8f623e) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`schur`](../../../../Lib/GLn/SchurModule/Basic.lean/12-schur.md#frag-75d0b57b) · `src/Lib/GLn/SchurModule/Basic.lean`
+- [`schur_squarePart_mulVec`](../../../../Lib/GLn/SchurModule/WeylKernel.lean/08-schur_squarePart_mulVec.md#frag-3a20334c) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 - [`weylNormSq_schur_le`](../../../../Lib/GLn/SchurModule/SchurNorm.lean/08-weylNormSq_schur_le.md#frag-1216c6b2) · `src/Lib/GLn/SchurModule/SchurNorm.lean`
 - [`norm_det_le_norm_pow`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/13-U.principalMinor_compl-and-1-more.md#frag-7e5b4af2) · `src/Lib/General/LinearAlgebra/HermitianMatrices.lean`
 - [`l2_opNorm_le_of_apply`](../../../../Lib/General/Analysis/GaussianIntegral.lean/02-l2_opNorm_single-and-2-more.md#frag-6f5c5807) · `src/Lib/General/Analysis/GaussianIntegral.lean`
+- [`weylNormSq_weylEval_permArray`](../../../../Lib/GLn/SchurModule/GramMatrix.lean/19-weylNormSq_weylEval_permArray.md#frag-8b3e974a) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 - [`FitsRanks.refl`](../../../../Lib/GLn/SchurModule/SchurMatrix.lean/15-FitsRanks.refl-and-1-more.md#frag-179accba) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
 - [`weylNormSq_smul`, `weylNormSq_nonneg`](../../../../Lib/GLn/SchurModule/GramMatrix.lean/15-weylNormSq_nonneg-and-2-more.md#frag-7c66ae64) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 
@@ -142,7 +145,7 @@ TODO(agent): one line saying what this block is.
     _ ≤ R ^ (6 * M) := by grw [← pow_add, ← pow_mul, hM]
     _ ≤ B := hB
 ```
-<sub>`frag:9c41d8de` · L315–353 · uses [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`weylEval`](../../../../Lib/GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-03f1f035), [`permArray`](../../../../Lib/GLn/SchurModule/Basic.lean/07-hookNumber-and-7-more.md#frag-be8f623e), [`New.weylRep`](../../../../Lib/GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152), [`schur`](../../../../Lib/GLn/SchurModule/Basic.lean/12-schur.md#frag-75d0b57b), [`weylNormSq_schur_le`](../../../../Lib/GLn/SchurModule/SchurNorm.lean/08-weylNormSq_schur_le.md#frag-1216c6b2), [`norm_det_le_norm_pow`](../../../../Lib/General/LinearAlgebra/HermitianMatrices.lean/13-U.principalMinor_compl-and-1-more.md#frag-7e5b4af2), [`l2_opNorm_le_of_apply`](../../../../Lib/General/Analysis/GaussianIntegral.lean/02-l2_opNorm_single-and-2-more.md#frag-6f5c5807) +5 more</sub>
+<sub>`frag:9c41d8de` · L315–353 · uses [`squarePart`](../../../../Lib/GLn/SchurModule/WeylKernel.lean/07-squarePart.md#frag-125dc5b7), [`GL.rowEquivFin`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-4b3ff9a7), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`weylEval`](../../../../Lib/GLn/SchurModule/Basic.lean/16-weylGramOver-and-3-more.md#frag-03f1f035), [`permArray`](../../../../Lib/GLn/SchurModule/Basic.lean/07-hookNumber-and-7-more.md#frag-be8f623e), [`New.weylRep`](../../../../Lib/GLn/SchurModule/SchurMatrix.lean/29-New.weylRep.md#frag-01e75152), [`schur`](../../../../Lib/GLn/SchurModule/Basic.lean/12-schur.md#frag-75d0b57b), [`schur_squarePart_mulVec`](../../../../Lib/GLn/SchurModule/WeylKernel.lean/08-schur_squarePart_mulVec.md#frag-3a20334c) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

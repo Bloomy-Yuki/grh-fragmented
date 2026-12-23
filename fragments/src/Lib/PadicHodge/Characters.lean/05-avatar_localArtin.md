@@ -39,7 +39,7 @@ content_hash: 73c73ea2554e
 - [`Ω`, `decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsPlaceOver`](../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inducedPrime`](../../ClassField/Places/ValuationSubrings.lean/26-complexToCp-and-1-more.md#frag-de2086d0) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
-- [`AlgHeckeChar.infinityType`, `AlgHeckeChar.character`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-7d83ab86) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`AlgHeckeChar.infinityType`, `AlgHeckeChar`, `AlgHeckeChar.character`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-7d83ab86) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`localArtin`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`avatar`](03-avatar.md#frag-4f2d6ca8)
 - [`locIdele`](../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23) · `src/Lib/ClassField/Places/Ideles.lean`
@@ -80,7 +80,7 @@ lemma avatar_localArtin {A : ValuationSubring Ω} {v : IsDedekindDomain.HeightOn
     (hg : localArtin Gal(Ω/K) A v x = ⟦g⟧) :
     (avatar θ g).val = ιℓ (θ.character (locIdele v x)) := by
 ```
-<sub>`frag:306c4849` · L163–173 · uses [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsPlaceOver`](../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`inducedPrime`](../../ClassField/Places/ValuationSubrings.lean/26-complexToCp-and-1-more.md#frag-de2086d0), [`AlgHeckeChar.infinityType`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-7d83ab86), [`decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`localArtin`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9), [`avatar`](03-avatar.md#frag-4f2d6ca8), [`AlgHeckeChar.character`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-e3ddaf72) +1 more</sub>
+<sub>`frag:306c4849` · L163–173 · uses [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsPlaceOver`](../../ClassField/Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2), [`inducedPrime`](../../ClassField/Places/ValuationSubrings.lean/26-complexToCp-and-1-more.md#frag-de2086d0), [`AlgHeckeChar.infinityType`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-7d83ab86), [`AlgHeckeChar`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0), [`decompGroup`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-bf87d8b5), [`localArtin`](../../ClassField/GaloisCohomology/ContinuousCocycles.lean/24-localArtin.md#frag-84b414c9), [`avatar`](03-avatar.md#frag-4f2d6ca8) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +117,7 @@ end AlgHeckeChar
 
 end New
 ```
-<sub>`frag:29afb8c8` · L175–191 · uses [`artinMap`](../../ClassField/Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`locIdele`](../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`artinAt_eq_of_localArtin_eq`](../../ClassField/Local/ArtinMap.lean/25-artinAt_eq_of_localArtin_eq.md#frag-69d29937), [`adeleExtension`](../../ClassField/Places/ValuationSubrings.lean/32-adeleExtension.md#frag-f7d76440), [`AlgHeckeChar.infinityType`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-7d83ab86), [`inducedPrime`](../../ClassField/Places/ValuationSubrings.lean/26-complexToCp-and-1-more.md#frag-de2086d0), [`natCast_mem_placeOfEmb`](../../ClassField/Places/ValuationSubrings.lean/27-natCast_mem_placeOfEmb.md#frag-91c842f6) +2 more</sub>
+<sub>`frag:29afb8c8` · L175–191 · uses [`artinMap`](../../ClassField/Local/ArtinMap.lean/06-artinMap.md#frag-c2317e21), [`Ω`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`locIdele`](../../ClassField/Places/Ideles.lean/02-principalIdele-and-5-more.md#frag-ca187e23), [`artinAt_eq_of_localArtin_eq`](../../ClassField/Local/ArtinMap.lean/25-artinAt_eq_of_localArtin_eq.md#frag-69d29937), [`adeleExtension`](../../ClassField/Places/ValuationSubrings.lean/32-adeleExtension.md#frag-f7d76440), [`AlgHeckeChar.infinityType`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-7d83ab86), [`AlgHeckeChar`](../../ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0), [`inducedPrime`](../../ClassField/Places/ValuationSubrings.lean/26-complexToCp-and-1-more.md#frag-de2086d0) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

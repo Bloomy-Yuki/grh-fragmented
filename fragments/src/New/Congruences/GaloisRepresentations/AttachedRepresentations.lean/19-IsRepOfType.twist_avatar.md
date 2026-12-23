@@ -38,6 +38,8 @@ content_hash: c27d1edd6877
 **Depends on:**
 - [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`_root_.New.GalRep`, `IsFiniteTypeAt`, `IsGoodAt`, `PolyKillsAt`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
@@ -51,9 +53,11 @@ content_hash: c27d1edd6877
 - [`charName`](../../../../Lib/LocalGL/Green/TauFunctions.lean/15-charName.md#frag-94f85ae1) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`faithfulChar`](../../../../Lib/LocalGL/Green/TauFunctions.lean/02-monicsOfDegree-and-3-more.md#frag-25054dd5) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`New.twistByChar`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/20-New.twistByChar.md#frag-ce4104f1) · `src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`
-- [`AlgHeckeChar`](../../../../Lib/ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`AlgHeckeChar.infinityType`, `AlgHeckeChar`, `AlgHeckeChar.character`](../../../../Lib/ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-7d83ab86) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`avatar`](../../../../Lib/PadicHodge/Characters.lean/03-avatar.md#frag-4f2d6ca8) · `src/Lib/PadicHodge/Characters.lean`
 - [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsConjSelfDual`](../SelmerHypotheses.lean/15-IsConjSelfDual.md#frag-83412e9c) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`continuous_avatar`](../../../../Lib/PadicHodge/Characters.lean/04-continuous_avatar-and-1-more.md#frag-12b8e2eb) · `src/Lib/PadicHodge/Characters.lean`
 - [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`cyclotomicCharIn`](../../../../Lib/ClassField/Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-0ad049d1) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`avatar_conjGal_mul_avatar`](../SelmerHypotheses.lean/11-avatar_conjGal_mul_avatar.md#frag-81ebb932) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
@@ -62,15 +66,19 @@ content_hash: c27d1edd6877
 - [`placesAboveM`](../SelmerHypotheses.lean/04-AbsGal-and-2-more.md#frag-e8697966) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`AvatarCompatAt`](../../../../Lib/PadicHodge/Characters.lean/46-AvatarCompatAt.md#frag-cf5a2518) · `src/Lib/PadicHodge/Characters.lean`
 - [`New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040`](../../../../Lib/ClassField/Avatar/LocalGlobalCompatibility.lean/05-New.GaloisRep.avatarCompatAt_of_hasPrimitiveRoot5040.md#frag-97df2669) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
-- [`star_mem_placesAboveM`](../SelmerHypotheses.lean/06-_root_.New.Data.IsChosen.mem_placesAboveM-and-1-more.md#frag-0a910c12) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`_root_.New.Data.IsChosen.mem_placesAboveM`, `star_mem_placesAboveM`](../SelmerHypotheses.lean/06-_root_.New.Data.IsChosen.mem_placesAboveM-and-1-more.md#frag-7c625dd4) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`CharUnramifiedAt`](../../../../Lib/ClassField/HeckeL/EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-a1a1f88d) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`charUnramifiedAt_toAlgebraic`](../../../../Lib/ClassField/Avatar/HeckeBaseChange.lean/10-charUnramifiedAt_toAlgebraic.md#frag-d3f6aad4) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
+- [`AvatarCompatAt.isSphericalAbove_of_unramified`](../../../../Lib/PadicHodge/Characters.lean/50-AvatarCompatAt.isSphericalAbove_of_unramified.md#frag-9dba32c4) · `src/Lib/PadicHodge/Characters.lean`
 - [`IsLiftSetting.isChosen_chosenPlace`](../SelmerHypotheses.lean/37-IsLiftSetting.card_le-and-2-more.md#frag-5ff93e76) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
 - [`FinPlace.IsSplit`](../../../../Lib/Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`isLabelledAt_avatar`](../SelmerHypotheses.lean/12-isLabelledAt_avatar.md#frag-4814da36) · `src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`
+- [`PolyKillsAt.of_dvd`](../../../../Lib/PadicHodge/Characters.lean/08-PolyKillsAt.of_dvd.md#frag-c9206951) · `src/Lib/PadicHodge/Characters.lean`
 - [`prod_aroots_dvd_prod_aroots_scaleRoots_comp`](18-prod_aroots_dvd_prod_aroots_scaleRoots_comp.md#frag-d303963f)
+- [`IsChosen.not_star`](../../../UpperBound/Objects/LiftChains.lean/32-IsChosen.not_star.md#frag-3c5dedd8) · `src/New/UpperBound/Objects/LiftChains.lean`
 
 **Used by:**
+- [`isRepOfType_normalisedRep`](../BaseLevelOfLabel.lean/10-isRepOfType_normalisedRep.md#frag-d204b6d7) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 - [`IsRepOfType.isMainSummandLike_twistByChar`](../RowsFromEigensystems.lean/10-IsRepOfType.isMainSummandLike_twistByChar.md#frag-79d5cfd7) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 <!-- /frag:links -->
 
@@ -109,7 +117,7 @@ theorem IsRepOfType.twist_avatar {O : DescentPair D.E r n} {ϑ : D.Twist}
           (charName (faithfulChar (ResField (O.chosenPlace i))) (ψ (O.chosenPlace i))).val)
       S (twistByChar (ha.toAlgebraic k' j).avatar R) := by
 ```
-<sub>`frag:1a0a9e38` · L586–610 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`AutChar`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`IsRepOfType`](../SelmerHypotheses.lean/36-IsRepOfType.md#frag-5ba53108) +7 more</sub>
+<sub>`frag:1a0a9e38` · L586–610 · uses [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Twist`](../../../Reduction/Data/LevelAndTwists.lean/17-TameChar.normQ-and-1-more.md#frag-1e92173a), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -184,7 +192,7 @@ TODO(agent): one line saying what this block is.
     exact (hR_kill.of_dvd (prod_aroots_dvd_prod_aroots_scaleRoots_comp φ (c i) u)).twist h_twist
       hμ_kill
 ```
-<sub>`frag:cdc0c372` · L612–666 · uses [`AlgHeckeChar`](../../../../Lib/ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`toAlgebraic`](../../../../Lib/ClassField/Avatar/HeckeBaseChange.lean/09-toAlgebraic.md#frag-973a6519), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`New.twistByChar`](../../../../Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/20-New.twistByChar.md#frag-ce4104f1), [`IsConjSelfDual`](../SelmerHypotheses.lean/15-IsConjSelfDual.md#frag-83412e9c), [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0) +21 more</sub>
+<sub>`frag:cdc0c372` · L612–666 · uses [`AlgHeckeChar`](../../../../Lib/ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-82f088d0), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`toAlgebraic`](../../../../Lib/ClassField/Avatar/HeckeBaseChange.lean/09-toAlgebraic.md#frag-973a6519), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`avatar`](../../../../Lib/PadicHodge/Characters.lean/03-avatar.md#frag-4f2d6ca8), [`_root_.New.GalRep`](../../../../Lib/GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) +31 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,6 +40,7 @@ content_hash: 42543aa05ea3
 - [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
 - [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`polyTerm`](03-kernelTerm-and-2-more.md#frag-8be26b9c)
 - [`polyTerm_eq_kernelTerm_indicator`](04-polyTerm_eq_kernelTerm_indicator.md#frag-2a330bbc)
 - [`summable_kernelTerm`](16-summable_kernelTerm.md#frag-fcdd684e)
@@ -69,7 +70,7 @@ theorem summable_polyTerm {B : ℕ} {k : GInf E s → ℂ} (hB : 13 * card n ^ 3
     Summable fun γ : U V.J ↦ V.polyTerm k φ S γ x := by
   simpa only [polyTerm_eq_kernelTerm_indicator] using V.summable_kernelTerm hB φ hk _ x x
 ```
-<sub>`frag:0fec8cd7` · L312–320 · uses [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`polyTerm`](03-kernelTerm-and-2-more.md#frag-8be26b9c), [`polyTerm_eq_kernelTerm_indicator`](04-polyTerm_eq_kernelTerm_indicator.md#frag-2a330bbc), [`summable_kernelTerm`](16-summable_kernelTerm.md#frag-fcdd684e)</sub>
+<sub>`frag:0fec8cd7` · L312–320 · uses [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`TestFunction`](../TestFunction.lean/02-TestFunction.md#frag-f635279c), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`polyTerm`](03-kernelTerm-and-2-more.md#frag-8be26b9c), [`polyTerm_eq_kernelTerm_indicator`](04-polyTerm_eq_kernelTerm_indicator.md#frag-2a330bbc) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -40,8 +40,12 @@ content_hash: f77e75575672
 - [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`elementsProj`](../../../Cohomology/TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`projLineAlong`](../../../Cohomology/ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-32d127c0) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`TorsionCoeff`](../../../Cohomology/TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`lerayHirsch`](../../../Cohomology/LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-7e081fa4) · `src/Lib/Cohomology/LerayHirsch.lean`
 - [`lineBasis`](../../../Cohomology/ProjectiveLine/ChernClass.lean/58-cupClass-and-2-more.md#frag-5c531f3b) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
+- [`HasLineFormula`](../../../Cohomology/ProjectiveLine/ChernClass.lean/60-HasLineFormula.md#frag-73841b01) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 
 **Used by:**
 - [`integrate_naturality`](16-integrate_naturality.md#frag-c761de93)
@@ -65,7 +69,7 @@ def integrate :
   (applyAddHom false).comp
     (LinearEquiv.ofBijective (lerayHirsch M.lineBasis S) (h S)).symm.toAddMonoidHom
 ```
-<sub>`frag:92daba1b` · L476–482 · uses [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`elementsProj`](../../../Cohomology/TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f), [`projLineAlong`](../../../Cohomology/ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-32d127c0), [`lerayHirsch`](../../../Cohomology/LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-7e081fa4), [`lineBasis`](../../../Cohomology/ProjectiveLine/ChernClass.lean/58-cupClass-and-2-more.md#frag-5c531f3b)</sub>
+<sub>`frag:92daba1b` · L476–482 · uses [`TotalH`](../../../Cohomology/Hodge/CupProduct.lean/09-H.add-and-2-more.md#frag-77e5d8a2), [`elementsProj`](../../../Cohomology/TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f), [`projLineAlong`](../../../Cohomology/ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-32d127c0), [`TestOver`](../../../Cohomology/TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-42ca373d), [`AbFunctor`](../../../Cohomology/Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`TorsionCoeff`](../../../Cohomology/TorsionTheories.lean/20-TorsionCoeff.md#frag-56bc14a4), [`lerayHirsch`](../../../Cohomology/LerayHirsch.lean/02-lerayHirsch-and-1-more.md#frag-7e081fa4), [`lineBasis`](../../../Cohomology/ProjectiveLine/ChernClass.lean/58-cupClass-and-2-more.md#frag-5c531f3b) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

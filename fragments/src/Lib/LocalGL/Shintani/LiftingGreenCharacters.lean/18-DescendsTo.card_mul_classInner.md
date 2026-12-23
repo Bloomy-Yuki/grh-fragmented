@@ -43,6 +43,7 @@ content_hash: 7103d5ff08d8
 - [`hasFixedField_iff_ne_one`](17-hasFixedField_iff_ne_one.md#frag-abbbd806)
 - [`exists_isRootChoice_GL`](../CosetDescent.lean/08-exists_isRootChoice_GL.md#frag-16985e77) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 - [`classInner_evalGL`](../../Green/HallAlgebra.lean/34-classInner_evalGL.md#frag-29a43d31) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
+- [`IsRootChoice.index_mul_finMean_eq_classInner`](../CosetRootChoice.lean/17-IsRootChoice.index_mul_finMean_eq_classInner.md#frag-a7239945) · `src/Lib/LocalGL/Shintani/CosetRootChoice.lean`
 - [`finMean_sum`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-8ff6ab35) · `src/Lib/General/Groups/CharacterTheory.lean`
 
 **Used by:**
@@ -113,7 +114,7 @@ TODO(agent): one line saying what this block is.
       rw [← add_sum_erase _ _ (mem_univ 1), h_one, sum_congr rfl h_other]
       simp [Fintype.card_pos]
 ```
-<sub>`frag:2aa37add` · L656–680 · uses [`GalSemidirect`](../CosetDescent.lean/02-galActionGL-and-5-more.md#frag-cae79d18), [`finMean`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-a5112aef), [`classInner`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-87677f1e), [`rankInner`](../../Green/HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-ee12d5ec), [`HasFixedField`](../CosetDescent.lean/02-galActionGL-and-5-more.md#frag-3e1665c7), [`hasFixedField_iff_ne_one`](17-hasFixedField_iff_ne_one.md#frag-abbbd806), [`exists_isRootChoice_GL`](../CosetDescent.lean/08-exists_isRootChoice_GL.md#frag-16985e77), [`classInner_evalGL`](../../Green/HallAlgebra.lean/34-classInner_evalGL.md#frag-29a43d31) +1 more</sub>
+<sub>`frag:2aa37add` · L656–680 · uses [`GalSemidirect`](../CosetDescent.lean/02-galActionGL-and-5-more.md#frag-cae79d18), [`finMean`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-a5112aef), [`classInner`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-87677f1e), [`rankInner`](../../Green/HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-ee12d5ec), [`HasFixedField`](../CosetDescent.lean/02-galActionGL-and-5-more.md#frag-3e1665c7), [`hasFixedField_iff_ne_one`](17-hasFixedField_iff_ne_one.md#frag-abbbd806), [`exists_isRootChoice_GL`](../CosetDescent.lean/08-exists_isRootChoice_GL.md#frag-16985e77), [`classInner_evalGL`](../../Green/HallAlgebra.lean/34-classInner_evalGL.md#frag-29a43d31) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

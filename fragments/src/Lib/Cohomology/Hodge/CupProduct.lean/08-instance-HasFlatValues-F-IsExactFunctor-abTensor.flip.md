@@ -37,8 +37,8 @@ content_hash: 45973fdc46bd
 
 **Depends on:**
 - [`HasFlatValues`](06-HasFlatValues-and-3-more.md#frag-6d6781a1)
-- [`abTensor`](04-abTensor.md#frag-4cb1b054)
 - [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`abTensor`](04-abTensor.md#frag-4cb1b054)
 - [`exact_of_app`](../../Etale/Basic.lean/58-exact_of_app.md#frag-62481dd8) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`exact_of_shortComplex_exact`](../../../General/Algebra/LongExactSequences.lean/10-Comparison.bijective_iff_of_comm_sq-and-1-more.md#frag-ee26d204) · `src/Lib/General/Algebra/LongExactSequences.lean`
 
@@ -62,7 +62,7 @@ instance [HasFlatValues F] : IsExactFunctor (abTensor.flip F) := by
   obtain ⟨_, _⟩ := ((abTensor.flip F).exact_tfae.out 2 4 :).mp h_exact
   exact ⟨⟩
 ```
-<sub>`frag:2c54ac5e` · L113–119 · uses [`HasFlatValues`](06-HasFlatValues-and-3-more.md#frag-6d6781a1), [`abTensor`](04-abTensor.md#frag-4cb1b054), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`exact_of_app`](../../Etale/Basic.lean/58-exact_of_app.md#frag-62481dd8), [`exact_of_shortComplex_exact`](../../../General/Algebra/LongExactSequences.lean/10-Comparison.bijective_iff_of_comm_sq-and-1-more.md#frag-ee26d204)</sub>
+<sub>`frag:2c54ac5e` · L113–119 · uses [`HasFlatValues`](06-HasFlatValues-and-3-more.md#frag-6d6781a1), [`AbFunctor`](../../Etale/Basic.lean/02-instance-CoeFun-D-T-fun-_-D-T-and-9-more.md#frag-c4600ef1), [`abTensor`](04-abTensor.md#frag-4cb1b054), [`exact_of_app`](../../Etale/Basic.lean/58-exact_of_app.md#frag-62481dd8), [`exact_of_shortComplex_exact`](../../../General/Algebra/LongExactSequences.lean/10-Comparison.bijective_iff_of_comm_sq-and-1-more.md#frag-ee26d204)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,7 @@ content_hash: 7558cffcd777
 
 **Depends on:**
 - [`sections`, `Λ`, `multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-e0298840) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`mem_sections_iff`](34-mem_sections_iff.md#frag-e0a7df2e)
 
 **Used by:**
@@ -60,7 +61,7 @@ lemma deriv_add_of_mem_sections {n : ℕ} {F : ℂ → ℂ} (hF : F ∈ C.sectio
     deriv F (z + l) =
       (C.multiplier l * cexp (C.hermitianForm l z + C.hermitianForm l l / 2)) ^ n * deriv F z := by
 ```
-<sub>`frag:3f931cd1` · L668–674 · uses [`sections`](../Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede)</sub>
+<sub>`frag:3f931cd1` · L668–674 · uses [`sections`](../Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -87,7 +88,7 @@ TODO(agent): one line saying what this block is.
   rw [← deriv_comp_add_const, h_law, deriv_fun_mul (by fun_prop) (F_diff z), hz, mul_zero,
     zero_add]
 ```
-<sub>`frag:6323def8` · L676–682 · uses [`mem_sections_iff`](34-mem_sections_iff.md#frag-e0a7df2e), [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede)</sub>
+<sub>`frag:6323def8` · L676–682 · uses [`mem_sections_iff`](34-mem_sections_iff.md#frag-e0a7df2e), [`CMLattice`](../Basic.lean/39-CMLattice.md#frag-e8a086db), [`multiplier`](../Basic.lean/40-fragment-and-7-more.md#frag-ae597ede)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

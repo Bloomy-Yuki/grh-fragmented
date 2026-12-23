@@ -38,6 +38,10 @@ content_hash: 6af845572f92
 
 **Depends on:**
 - [`latticeOver`, `multiplier`](23-latticeOver-and-4-more.md#frag-e472a704)
+- [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e)
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
+- [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`ThetaTori.isAppellHumbert_canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/30-ThetaTori.isAppellHumbert_canonicalMultiplier.md#frag-0f2636a2) · `src/Lib/Shimura/ComplexTheta/DimensionFormula.lean`
 - [`riemannForm_intAction_rescaledBeta`](30-riemannForm_intAction_rescaledBeta.md#frag-157230ff)
@@ -64,7 +68,7 @@ TODO(agent): one line saying what this block is.
 lemma isAppellHumbert_of_le {L : Submodule ℤ V} (hL : L ≤ x.latticeOver D.lagrangian) :
     IsAppellHumbert (L := L) x.automorphyForm x.multiplier := by
 ```
-<sub>`frag:b058019a` · L648–650 · uses [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e)</sub>
+<sub>`frag:b058019a` · L648–650 · uses [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`IsAppellHumbert`](../../ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +96,7 @@ TODO(agent): one line saying what this block is.
     exact x.intAction_rescaledBeta_mem_latticeOver D.lagrangian_le_dualTorsion (hL hu)
   exact (Submodule.mem_inf.mp h_dual).left w (hL hw)
 ```
-<sub>`frag:39fcf4a1` · L652–659 · uses [`ThetaTori.isAppellHumbert_canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/30-ThetaTori.isAppellHumbert_canonicalMultiplier.md#frag-0f2636a2), [`riemannForm_intAction_rescaledBeta`](30-riemannForm_intAction_rescaledBeta.md#frag-157230ff), [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba), [`PEL.rescaledBeta`](17-PEL.rescaledBeta.md#frag-b2663af6), [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`dualLattice_inf_latticeOver_top`](25-dualLattice_inf_latticeOver_top.md#frag-81a8d4fe), [`intAction_rescaledBeta_mem_latticeOver`](29-intAction_rescaledBeta_mem_latticeOver.md#frag-2a834d75), [`PEL.lagrangian_le_dualTorsion`](18-PEL.lagrangian_le_dualTorsion.md#frag-20224d10)</sub>
+<sub>`frag:39fcf4a1` · L652–659 · uses [`ThetaTori.isAppellHumbert_canonicalMultiplier`](../../ComplexTheta/DimensionFormula.lean/30-ThetaTori.isAppellHumbert_canonicalMultiplier.md#frag-0f2636a2), [`riemannForm_intAction_rescaledBeta`](30-riemannForm_intAction_rescaledBeta.md#frag-157230ff), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba), [`PEL.rescaledBeta`](17-PEL.rescaledBeta.md#frag-b2663af6) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

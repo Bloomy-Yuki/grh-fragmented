@@ -62,10 +62,12 @@ Defines the index set `New.PrimePadicIso`: pairs $\iota=(l,\ \mathbb{C}\cong\ove
 - [`rpow_mul`](06-rpow_mul.md#frag-505c3c03)
 - [`of_mul_le`](07-of_mul_le.md#frag-e5804f9c)
 - [`of_le`, `inv_const`](08-of_le-and-1-more.md#frag-c50658e6)
-- [`prod`](10-prod-and-1-more.md#frag-d1a6774e)
+- [`mul`](09-mul.md#frag-2c8d6238)
+- [`prod`, `pow`](10-prod-and-1-more.md#frag-d1a6774e)
 - [`neg_le_of_norm_map_le`](13-neg_le_of_norm_map_le.md#frag-5929bf86)
 - [commands](../TwistedLattice.lean/01-imports.md#frag-ad02723c) · `src/New/Reduction/Lattices/TwistedLattice.lean`
-- [`conj`](../TwistedLattice.lean/02-conj-and-2-more.md#frag-aed3e2e9) · `src/New/Reduction/Lattices/TwistedLattice.lean`
+- [`conj`, `place`, `integers`](../TwistedLattice.lean/02-conj-and-2-more.md#frag-aed3e2e9) · `src/New/Reduction/Lattices/TwistedLattice.lean`
+- [`conj_snd_apply`, `norm_place`](../TwistedLattice.lean/03-conj_snd_apply-and-2-more.md#frag-5676a1e4) · `src/New/Reduction/Lattices/TwistedLattice.lean`
 - [`Carries.fromBlocks`](../TwistedLattice.lean/05-Carries.fromBlocks.md#frag-01f5bd51) · `src/New/Reduction/Lattices/TwistedLattice.lean`
 - [`TwistedLattice`](../TwistedLattice.lean/07-TwistedLattice.md#frag-ed7b945d) · `src/New/Reduction/Lattices/TwistedLattice.lean`
 - [`integralVectors`](../TwistedLattice.lean/08-integralVectors.md#frag-b7d9485c) · `src/New/Reduction/Lattices/TwistedLattice.lean`

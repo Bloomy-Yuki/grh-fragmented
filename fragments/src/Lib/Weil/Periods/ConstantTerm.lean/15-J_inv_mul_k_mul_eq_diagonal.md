@@ -39,6 +39,7 @@ content_hash: 6ad9536cdfcd
 - [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`stringReversal`, `mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
 - [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`hom_J_eq_zero_of_mapDegree_ne_neg`](13-hom_J_eq_zero_of_mapDegree_ne_neg.md#frag-51ded185)
@@ -74,7 +75,7 @@ lemma J_inv_mul_k_mul_eq_diagonal (hd : ∀ b : ι', d (Y'.stringReversal b) = -
     (V.hom V').J⁻¹ * (D.k * (D.kᴴ * (V.hom V').J)) =
       diagonal fun r : ι' × ι ↦ if Y.mapDegree d r < 0 then 1 else 0 := by
 ```
-<sub>`frag:347f54ee` · L360–371 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
+<sub>`frag:347f54ee` · L360–371 · uses [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`stringReversal`](../Grading.lean/23-stringReversal-and-4-more.md#frag-f92682a2), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -115,7 +116,7 @@ TODO(agent): one line saying what this block is.
   rw [inv_mul_eq_iff_eq_mul_of_invertible, show D.k = inclMatrix E pos from hD, h_rows,
     ← (eq_inclMatrix_mul_iff pos).2 h_zero]
 ```
-<sub>`frag:4d9d3641` · L373–393 · uses [`mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`hom_J_eq_zero_of_mapDegree_ne_neg`](13-hom_J_eq_zero_of_mapDegree_ne_neg.md#frag-51ded185), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`eq_inclMatrix_mul_iff`](../../../General/LinearAlgebra/BlockEmbeddings.lean/08-eq_inclMatrix_mul_iff.md#frag-f7034189)</sub>
+<sub>`frag:4d9d3641` · L373–393 · uses [`mapDegree`](../Grading.lean/23-stringReversal-and-4-more.md#frag-8356c1b6), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.hom`](../../DualPair/Defs.lean/05-Space.hom.md#frag-d242545d), [`hom_J_eq_zero_of_mapDegree_ne_neg`](13-hom_J_eq_zero_of_mapDegree_ne_neg.md#frag-51ded185), [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`ext`](../../../Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -50,6 +50,7 @@ content_hash: 37250d780fee
 - [`weilDeriv_single_kronecker_one`](22-weilDeriv_single_kronecker_one-and-1-more.md#frag-7c847b08)
 - [`coe_pairHom`](13-coe_pairHom.md#frag-4726368e)
 - [`fockInner_detTwist_pos`](19-fockInner_detTwist_pos.md#frag-a9ff5b8c)
+- [`oscRows`](../../../DiscreteSeries/Theta/FockDualPair.lean/18-oscRows.md#frag-c3940438) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 
 **Used by:**
 - [`oscillatorPair_detTwist`](25-oscillatorPair_detTwist.md#frag-89934aa6)
@@ -114,7 +115,7 @@ TODO(agent): one line saying what this block is.
     · rintro ⟨a, c⟩ ⟨b, -⟩ rfl h_sign
       exact hP a b c (by simpa [pairSign] using h_sign)
 ```
-<sub>`frag:07101007` · L566–585 · uses [`isUnitaryRep_detTwist`](17-isUnitaryRep_detTwist.md#frag-84e915ee), [`norm_pairHom_le`](14-norm_pairHom_le.md#frag-1345e134), [`isDerivedAction_detTwist`](18-isDerivedAction_detTwist.md#frag-291ad564), [`FockDualPair.std`](../../../DiscreteSeries/Theta/FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-37829be6), [`weilDeriv`](../Basic.lean/05-raiseOp-and-4-more.md#frag-8613b894), [`pairSign`](../../../DiscreteSeries/Theta/FockDualPair.lean/06-pairSign.md#frag-e875563b), [`GlModule.E`](../../../DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`weilDeriv_single_kronecker_one`](22-weilDeriv_single_kronecker_one-and-1-more.md#frag-7c847b08) +2 more</sub>
+<sub>`frag:07101007` · L566–585 · uses [`isUnitaryRep_detTwist`](17-isUnitaryRep_detTwist.md#frag-84e915ee), [`norm_pairHom_le`](14-norm_pairHom_le.md#frag-1345e134), [`isDerivedAction_detTwist`](18-isDerivedAction_detTwist.md#frag-291ad564), [`FockDualPair.std`](../../../DiscreteSeries/Theta/FockDualPair.lean/08-FockDualPair.std-and-1-more.md#frag-37829be6), [`weilDeriv`](../Basic.lean/05-raiseOp-and-4-more.md#frag-8613b894), [`pairSign`](../../../DiscreteSeries/Theta/FockDualPair.lean/06-pairSign.md#frag-e875563b), [`GlModule.E`](../../../DiscreteSeries/Rigidity/RepresentationsAndCasimirs.lean/04-instance-CoeFun-GlModule-n-M-fun-_-GlModule-n-M-Ma-and-1-more.md#frag-852f0a55), [`weilDeriv_single_kronecker_one`](22-weilDeriv_single_kronecker_one-and-1-more.md#frag-7c847b08) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,6 +37,8 @@ content_hash: 1609fd59e4e7
 **Source:** [`src/New/Congruences/Lifting/HodgeExpansion.lean` L717–738](../../../../../../src/New/Congruences/Lifting/HodgeExpansion.lean#L717-L738) · **File overview:** [HodgeExpansion.lean](README.md)
 
 **Depends on:**
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`WittFq`](../../../../Lib/PadicHodge/Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`finrank_wittFq`](../../../../Lib/PadicHodge/Kisin/Modules.lean/27-finrank_wittFq.md#frag-426f72e1) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 
@@ -61,7 +63,7 @@ lemma exists_eq_one_and_sum_smul_eq_zero {d n : ℕ} (hd : d ≤ n)
     ∃ (c : Fin (k.f * n + 1) → ℤ_[p]) (j₀ : Fin (k.f * n + 1)),
       c j₀ = 1 ∧ ∀ m : Fin d, ∑ j : Fin (k.f * n + 1), c j • w j m = 0 := by
 ```
-<sub>`frag:58e353b3` · L717–723 · uses [`WittFq`](../../../../Lib/PadicHodge/Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791)</sub>
+<sub>`frag:58e353b3` · L717–723 · uses [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`WittFq`](../../../../Lib/PadicHodge/Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -95,7 +97,7 @@ TODO(agent): one line saying what this block is.
     simpa [smul_sum, ← mul_smul, ← hc] using congrFun h_rel m
   simpa [ha₀] using h_smul
 ```
-<sub>`frag:324887e1` · L725–738 · uses [`finrank_wittFq`](../../../../Lib/PadicHodge/Kisin/Modules.lean/27-finrank_wittFq.md#frag-426f72e1)</sub>
+<sub>`frag:324887e1` · L725–738 · uses [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`finrank_wittFq`](../../../../Lib/PadicHodge/Kisin/Modules.lean/27-finrank_wittFq.md#frag-426f72e1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

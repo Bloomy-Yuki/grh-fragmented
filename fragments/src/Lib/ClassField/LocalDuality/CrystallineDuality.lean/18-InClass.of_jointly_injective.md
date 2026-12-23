@@ -40,6 +40,7 @@ content_hash: 7bcdcda2badf
 - [`InClass`](03-instance-CoeSort-GalLattice-O-Type-and-2-more.md#frag-7eb4e34f)
 - [`jump`](../../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`exists_jump_of_jointly_injective`](../../../PadicHodge/Crystalline/HodgeTateJumps.lean/26-exists_jump_of_jointly_injective.md#frag-1825299d) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`InClass.isAdmissible`, `InClass.mem_of_jump_ne_zero`, `InClass.isKilledBy_of_isWeilPair`](04-InClass.isAdmissible-and-3-more.md#frag-190fce1b)
 
 **Used by:**
 - [`eventually_exists_inClass_sum_dualDefect_le`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/28-eventually_exists_inClass_sum_dualDefect_le.md#frag-3cb4d27f) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
       (fun a ↦ .of_forall (hf a)) h_inj le_rfl (fun a ↦ (h a).isKilledBy_of_isWeilPair hK hs) map_id
         (by simp)
 ```
-<sub>`frag:33090a94` · L318–328 · uses [`jump`](../../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`exists_jump_of_jointly_injective`](../../../PadicHodge/Crystalline/HodgeTateJumps.lean/26-exists_jump_of_jointly_injective.md#frag-1825299d)</sub>
+<sub>`frag:33090a94` · L318–328 · uses [`jump`](../../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9), [`exists_jump_of_jointly_injective`](../../../PadicHodge/Crystalline/HodgeTateJumps.lean/26-exists_jump_of_jointly_injective.md#frag-1825299d), [`InClass.isAdmissible`](04-InClass.isAdmissible-and-3-more.md#frag-190fce1b), [`InClass.mem_of_jump_ne_zero`](04-InClass.isAdmissible-and-3-more.md#frag-cc2dad59), [`InClass.isKilledBy_of_isWeilPair`](04-InClass.isAdmissible-and-3-more.md#frag-7f7b6699)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

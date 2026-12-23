@@ -80,7 +80,7 @@ content_hash: 9e9d61962b5f
 - [`comp_assoc`](../CupProduct.lean/16-comp_assoc.md#frag-e615fa6d) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`homClass`](../CupProduct.lean/17-homClass-and-1-more.md#frag-a1bcd739) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 - [`comp_assoc_of_eq`](../CupProduct.lean/21-smul_eq_comp-and-6-more.md#frag-0bf2fdad) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
-- [`Comparison.id`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-ea07a652) · `src/Lib/Cohomology/Etale/Basic.lean`
+- [`Comparison.id`, `Comparison.pull`](../../Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-ea07a652) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`pull_cocycleClass`](../../Etale/BijectiveComparisons.lean/16-pull_cocycleClass.md#frag-5af47f67) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
 - [`Comparison.id_pull`](../../Etale/Basic.lean/37-mapExactFunctor_restrictAlong_id-and-3-more.md#frag-5ff6ba19) · `src/Lib/Cohomology/Etale/Basic.lean`
 
@@ -192,7 +192,7 @@ TODO(agent): one line saying what this block is.
         (by exact fun _ _ ↦ rfl)).symm
     _ = _ := congr($(id_pull _) _ _)
 ```
-<sub>`frag:490ceaeb` · L771–830 · uses [`symbolClass_one`](23-symbolClass_one.md#frag-62ade685), [`unimodularSup_le_preimage_snoc`](25-unimodularSup_le_preimage_snoc.md#frag-90e6e7e0), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`affineSpace`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-123aff76), [`unimodular`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d23aed11), [`map_cocycleClass`](../../Etale/BijectiveComparisons.lean/15-map_cocycleClass.md#frag-174053ef), [`exists_jouanolouRel_of_unimodular`](07-exists_jouanolouRel_of_unimodular.md#frag-2ed3895d), [`exists_snocRel`](27-exists_snocRel.md#frag-07f35860) +45 more</sub>
+<sub>`frag:490ceaeb` · L771–830 · uses [`symbolClass_one`](23-symbolClass_one.md#frag-62ade685), [`unimodularSup_le_preimage_snoc`](25-unimodularSup_le_preimage_snoc.md#frag-90e6e7e0), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`affineSpace`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-123aff76), [`unimodular`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-d23aed11), [`map_cocycleClass`](../../Etale/BijectiveComparisons.lean/15-map_cocycleClass.md#frag-174053ef), [`exists_jouanolouRel_of_unimodular`](07-exists_jouanolouRel_of_unimodular.md#frag-2ed3895d), [`exists_snocRel`](27-exists_snocRel.md#frag-07f35860) +46 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

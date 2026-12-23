@@ -37,11 +37,12 @@ content_hash: e8fd387d955c
 **Source:** [`src/Lib/ClassField/Global/CMSplittingCharacters.lean` L901–909](../../../../../../src/Lib/ClassField/Global/CMSplittingCharacters.lean#L901-L909) · **File overview:** [CMSplittingCharacters.lean](README.md)
 
 **Depends on:**
+- [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaAbove`](../../Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`placesDividing`](../../../GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`cyclotomicChar`](../../Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-87dbbeb3) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-- [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`cyclotomicChar_eq_one_of_mem_inertiaGroup`](../../Places/DecompositionCyclotomic.lean/16-cyclotomicChar_eq_one_of_mem_inertiaGroup.md#frag-83cb4205) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
+- [`valuation_natCast_eq_one_iff`](../../Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-9857e52f) · `src/Lib/ClassField/Places/ValuationSubrings.lean`
 
 **Used by:**
 - [`exists_eventually_hasRootChain_mostFrobeniiAt`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/10-exists_eventually_hasRootChain_mostFrobeniiAt.md#frag-3719f846) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
@@ -74,7 +75,7 @@ lemma Selmer.cyclotomicChar_eq_one_of_mem_inertiaAbove
   exact cyclotomicChar_eq_one_of_mem_inertiaGroup ℓ hg
     (hB.valuation_natCast_eq_one_iff.mpr hu_not_dvd)
 ```
-<sub>`frag:ee09620f` · L901–909 · uses [`inertiaAbove`](../../Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`placesDividing`](../../../GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`cyclotomicChar`](../../Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-87dbbeb3), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cyclotomicChar_eq_one_of_mem_inertiaGroup`](../../Places/DecompositionCyclotomic.lean/16-cyclotomicChar_eq_one_of_mem_inertiaGroup.md#frag-83cb4205)</sub>
+<sub>`frag:ee09620f` · L901–909 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaAbove`](../../Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`placesDividing`](../../../GaloisRep/Main/SelmerModules.lean/04-placesDividing-and-1-more.md#frag-c3b4d023), [`cyclotomicChar`](../../Places/GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-87dbbeb3), [`cyclotomicChar_eq_one_of_mem_inertiaGroup`](../../Places/DecompositionCyclotomic.lean/16-cyclotomicChar_eq_one_of_mem_inertiaGroup.md#frag-83cb4205), [`valuation_natCast_eq_one_iff`](../../Places/ValuationSubrings.lean/10-valuationVia_eq_one_iff-and-6-more.md#frag-9857e52f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

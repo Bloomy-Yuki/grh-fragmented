@@ -38,8 +38,9 @@ content_hash: f02c383f6c31
 
 **Depends on:**
 - [`IsPeriodMatrix`](10-IsPeriodMatrix.md#frag-ec41f219)
-- [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`BPlus`, `Amax`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`E`](../Charts.lean/20-E.md#frag-8b1e2845) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
@@ -54,6 +55,7 @@ content_hash: f02c383f6c31
 - [`extendedCoord_mem_bicommutant`](../Bicommutant.lean/14-extendedCoord_mem_bicommutant.md#frag-95212cfb) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`amaxImage`](../../PeriodRings/CrystallineRings.lean/03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`eventually_approx_sum_extendedCoord`](../Bicommutant.lean/23-eventually_approx_sum_extendedCoord.md#frag-5698e186) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
+- [`mem_span_pow_of_p_pow_dvd`](../../PeriodRings/CrystallineRings.lean/24-mem_span_pow_of_p_pow_dvd.md#frag-eee83892) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`injective_Amax_BPlus`](../../PeriodRings/CrystallineRings.lean/25-injective_Amax_BPlus.md#frag-6e7accbc) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 
 **Used by:**
@@ -85,7 +87,7 @@ lemma exists_dotProduct_pow_smul_sub_mul_mem_span_pow (hU : c.IsPeriodMatrix U h
     (l g : d → Ainf) (hl : l ᵥ* Q = δ • g) :
     ∃ N : ℕ, ∀ m : ℕ, ∃ z : Ainf, l ⬝ᵥ p ^ N • x - δ * z ∈ span {(p : Ainf), xi} ^ m := by
 ```
-<sub>`frag:7410a58a` · L591–605 · uses [`IsPeriodMatrix`](10-IsPeriodMatrix.md#frag-ec41f219), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1), [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd)</sub>
+<sub>`frag:7410a58a` · L591–605 · uses [`IsPeriodMatrix`](10-IsPeriodMatrix.md#frag-ec41f219), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`bicommutant`](../Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`ainfToBPlus`](../Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`S`](../Charts.lean/11-FixesLambda-and-4-more.md#frag-fd4ae1d1) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -160,7 +162,7 @@ TODO(agent): one line saying what this block is.
   show ainfToBPlus (t i) = (IsScalarTower.toAlgHom Ainf Amax BPlus).toRingHom ((p : Amax) ^ m * a)
   rwa [map_mul, map_pow, map_natCast]
 ```
-<sub>`frag:d2a9e24a` · L607–661 · uses [`exists_bicommutant_mul_p_eq_one`](../Bicommutant.lean/16-exists_bicommutant_mul_p_eq_one.md#frag-8e7fb336), [`exists_ainfToBPlus_eq_pow_mul`](21-exists_ainfToBPlus_eq_pow_mul.md#frag-af147317), [`exists_p_pow_mul_mem_amaxImage`](14-exists_p_pow_mul_mem_amaxImage.md#frag-b8595341), [`associated_E_mul_tau_mu`](06-associated_E_mul_tau_mu-and-1-more.md#frag-53718aa4), [`adicBasis`](../Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`extendedCoord`](../Bicommutant.lean/11-extendedCoord.md#frag-81fdb5e9), [`E`](../Charts.lean/20-E.md#frag-8b1e2845) +9 more</sub>
+<sub>`frag:d2a9e24a` · L607–661 · uses [`exists_bicommutant_mul_p_eq_one`](../Bicommutant.lean/16-exists_bicommutant_mul_p_eq_one.md#frag-8e7fb336), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`exists_ainfToBPlus_eq_pow_mul`](21-exists_ainfToBPlus_eq_pow_mul.md#frag-af147317), [`exists_p_pow_mul_mem_amaxImage`](14-exists_p_pow_mul_mem_amaxImage.md#frag-b8595341), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`associated_E_mul_tau_mu`](06-associated_E_mul_tau_mu-and-1-more.md#frag-53718aa4), [`adicBasis`](../Charts.lean/29-adicBasis-and-2-more.md#frag-fa21dc69), [`extendedCoord`](../Bicommutant.lean/11-extendedCoord.md#frag-81fdb5e9) +11 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -36,9 +36,10 @@ content_hash: 286d8ed78c61
 **Source:** [`src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean` L457–477](../../../../../../src/Lib/Shimura/TraceFormula/MarkedDefiniteSums.lean#L457-L477) · **File overview:** [MarkedDefiniteSums.lean](README.md)
 
 **Depends on:**
-- [`GU`](../../Uniformisation/AdelicFrames.lean/06-GU.md#frag-bf85dc1f) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`GU`](../../Uniformisation/AdelicFrames.lean/06-GU.md#frag-bf85dc1f) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 - [`tripleBlock`](25-tripleBlock.md#frag-d5721ab8)
+- [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 - [`mem_tripleBlock`](26-mem_tripleBlock.md#frag-177bab76)
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`dualComponent`, `conjAtSplit`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-c9539488) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
@@ -67,7 +68,7 @@ representative `x` of the coset `xK`. -/
 lemma tripleBlock_mul_of_mem (hK : K ≤ GU E n) (x : GL n (𝔸f E)) (y : GL n E) (μ : n)
     {k : GL n (𝔸f E)} (hk : k ∈ K) : tripleBlock K w₀ (x * k) y μ = tripleBlock K w₀ x y μ := by
 ```
-<sub>`frag:26fa79b5` · L457–460 · uses [`GU`](../../Uniformisation/AdelicFrames.lean/06-GU.md#frag-bf85dc1f), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`tripleBlock`](25-tripleBlock.md#frag-d5721ab8)</sub>
+<sub>`frag:26fa79b5` · L457–460 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`GU`](../../Uniformisation/AdelicFrames.lean/06-GU.md#frag-bf85dc1f), [`tripleBlock`](25-tripleBlock.md#frag-d5721ab8), [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -103,7 +104,7 @@ TODO(agent): one line saying what this block is.
   rw [← h_conj]
   simpa only [_root_.mul_inv_rev, mul_assoc, inv_mul_cancel_left] using inv_mem hk
 ```
-<sub>`frag:a7d90acc` · L462–477 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`tripleBlock`](25-tripleBlock.md#frag-d5721ab8), [`mem_tripleBlock`](26-mem_tripleBlock.md#frag-177bab76), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`dualComponent`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-c9539488), [`splittingRadical`](14-splittingRadical.md#frag-38779848), [`localAut`](22-localAut.md#frag-9d0e056a), [`localAut_mul`](23-localAut_mul-and-2-more.md#frag-e3da16f4) +4 more</sub>
+<sub>`frag:a7d90acc` · L462–477 · uses [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`tripleBlock`](25-tripleBlock.md#frag-d5721ab8), [`SplitFinPlace`](../../HeckeTower/HeckeData.lean/13-New.HasQuadSubfield-and-1-more.md#frag-8906c3e8), [`mem_tripleBlock`](26-mem_tripleBlock.md#frag-177bab76), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`dualComponent`](../../HeckeTower/HeckeData.lean/20-MarkedTriple-and-9-more.md#frag-c9539488), [`splittingRadical`](14-splittingRadical.md#frag-38779848), [`localAut`](22-localAut.md#frag-9d0e056a) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

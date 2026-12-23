@@ -40,6 +40,10 @@ content_hash: e5130da86573
 - [`arrowProduct`, `tripleWeil`](02-flipSum-and-4-more.md#frag-f41d76aa)
 - [`twistedPairWeil`](../WeilAction.lean/37-homAtPoint-and-2-more.md#frag-68058b4d) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`rankTwist`](../Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`flipCoords_map_omega`](../Flip.lean/05-flipCoords_map_omega.md#frag-4465de89) · `src/Lib/Weil/DualPair/Flip.lean`
 - [`omega_boxProd`](../../Construction/ProductsAndTransport.lean/10-omega_boxProd.md#frag-f9280ed1) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
@@ -68,7 +72,7 @@ lemma arrowProduct_twistedPairWeil (g' : G E ε') (g'' : G E ε'') :
         (twistedPairWeil (rankTwist b) (g', g'') f') =
       tripleWeil a b (g, g', g'') (arrowProduct f f') := by
 ```
-<sub>`frag:9edf6ff0` · L212–217 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`arrowProduct`](02-flipSum-and-4-more.md#frag-f41d76aa), [`twistedPairWeil`](../WeilAction.lean/37-homAtPoint-and-2-more.md#frag-68058b4d), [`rankTwist`](../Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`tripleWeil`](02-flipSum-and-4-more.md#frag-895066da)</sub>
+<sub>`frag:9edf6ff0` · L212–217 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`arrowProduct`](02-flipSum-and-4-more.md#frag-f41d76aa), [`twistedPairWeil`](../WeilAction.lean/37-homAtPoint-and-2-more.md#frag-68058b4d), [`rankTwist`](../Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2), [`AutChar`](../../../ClassField/HeckeCharacter/Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-36da0d73), [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767), [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +100,7 @@ TODO(agent): one line saying what this block is.
   · -- The matrix of `(g', g.neg ⊕ g'')` on `Hom(V', V⁻ ⊕ V'')` is block diagonal.
     aesop
 ```
-<sub>`frag:e535204a` · L219–226 · uses [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`flipCoords_map_omega`](../Flip.lean/05-flipCoords_map_omega.md#frag-4465de89), [`arrowProduct`](02-flipSum-and-4-more.md#frag-f41d76aa), [`tripleWeil`](02-flipSum-and-4-more.md#frag-895066da), [`omega_boxProd`](../../Construction/ProductsAndTransport.lean/10-omega_boxProd.md#frag-f9280ed1), [`G.neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/27-G.neg.md#frag-fe0269a3)</sub>
+<sub>`frag:e535204a` · L219–226 · uses [`pairWeil`](../Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470), [`flipCoords_map_omega`](../Flip.lean/05-flipCoords_map_omega.md#frag-4465de89), [`arrowProduct`](02-flipSum-and-4-more.md#frag-f41d76aa), [`tripleWeil`](02-flipSum-and-4-more.md#frag-895066da), [`omega_boxProd`](../../Construction/ProductsAndTransport.lean/10-omega_boxProd.md#frag-f9280ed1), [`G.neg`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/27-G.neg.md#frag-fe0269a3), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

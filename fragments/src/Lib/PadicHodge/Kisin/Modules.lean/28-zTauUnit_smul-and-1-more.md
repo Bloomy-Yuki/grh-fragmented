@@ -39,6 +39,11 @@ content_hash: d02cfd534185
 
 **Depends on:**
 - [`zTauUnit`, `frobEUnit`](../KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-9c13fba2) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
+- [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4)
+- [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7)
+- [`Coeffs`](06-Coeffs.md#frag-44653798)
 - [`zTau`](../KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-466f4ff3) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 
 **Used by:**
@@ -64,7 +69,7 @@ TODO(agent): one line saying what this block is.
 ```lean4
 lemma zTauUnit_smul : k.zTauUnit • x = k.zTau • x := (rfl)
 ```
-<sub>`frag:4e7f38c7` · L585–585 · uses [`zTauUnit`](../KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-9c13fba2), [`zTau`](../KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-466f4ff3)</sub>
+<sub>`frag:4e7f38c7` · L585–585 · uses [`zTauUnit`](../KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-9c13fba2), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798), [`zTau`](../KummerChartDeRham.lean/02-galMonoid-and-1-more.md#frag-466f4ff3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +91,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma frobEUnit_smul : k.frobEUnit a • x = (k.frobE a).val • x := (rfl)
 ```
-<sub>`frag:5dc88a26` · L588–589 · uses [`frobEUnit`](../KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-c6fd02d0)</sub>
+<sub>`frag:5dc88a26` · L588–589 · uses [`frobEUnit`](../KummerChartDeRham.lean/04-frobEUnit-and-1-more.md#frag-c6fd02d0), [`KummerChart`](../KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`Ambient`](09-Letter.stepBack-and-6-more.md#frag-b665d1a4), [`JumpLattice`](08-JumpLattice.md#frag-c5c30de7), [`Coeffs`](06-Coeffs.md#frag-44653798)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

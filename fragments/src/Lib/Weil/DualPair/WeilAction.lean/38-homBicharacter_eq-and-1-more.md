@@ -37,8 +37,10 @@ content_hash: 27afceb869c7
 
 **Depends on:**
 - [`homBicharacter`, `homAtPoint`](37-homAtPoint-and-2-more.md#frag-791c3c51)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`𝔸`, `toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`stdAddChar`](../../../Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
-- [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`Space.formAdjoint`](../../Periods/Grading.lean/25-Space.formAdjoint.md#frag-27a14e9d) · `src/Lib/Weil/Periods/Grading.lean`
 - [`adelicHeisenberg`](../../Construction/WeilData.lean/08-adelicHeisenberg.md#frag-1af19378) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`kronecker_mulVec_eq_matrixToVec`](05-kronecker_mulVec_eq_matrixToVec.md#frag-51f9e559)
@@ -79,7 +81,7 @@ lemma homBicharacter_eq :
   simp [homBicharacter, adelicHeisenberg, homAtPoint, kronecker_mulVec_eq_matrixToVec, formAdjoint,
     map_J_inv, map_J, V.x.val.trace_mul_cycle', Matrix.mul_assoc]
 ```
-<sub>`frag:fe92f672` · L836–844 · uses [`homBicharacter`](37-homAtPoint-and-2-more.md#frag-791c3c51), [`stdAddChar`](../../../Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`Space.formAdjoint`](../../Periods/Grading.lean/25-Space.formAdjoint.md#frag-27a14e9d), [`adelicHeisenberg`](../../Construction/WeilData.lean/08-adelicHeisenberg.md#frag-1af19378), [`homAtPoint`](37-homAtPoint-and-2-more.md#frag-e2263a63), [`kronecker_mulVec_eq_matrixToVec`](05-kronecker_mulVec_eq_matrixToVec.md#frag-51f9e559), [`map_J_inv`](../../../Adelic/Unitary/GramMatrix.lean/05-map_J_inv.md#frag-20ee0a53) +1 more</sub>
+<sub>`frag:fe92f672` · L836–844 · uses [`homBicharacter`](37-homAtPoint-and-2-more.md#frag-791c3c51), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`stdAddChar`](../../../Adelic/Adeles/AdditiveCharacter.lean/07-stdAddChar-and-4-more.md#frag-e175b801), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`Space.formAdjoint`](../../Periods/Grading.lean/25-Space.formAdjoint.md#frag-27a14e9d), [`adelicHeisenberg`](../../Construction/WeilData.lean/08-adelicHeisenberg.md#frag-1af19378) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +110,7 @@ lemma finCoord_homAtPoint :
   funext c
   simp [homAtPoint, matrixToVec, xFin, mul_apply, snd_sum, ← map_inv]
 ```
-<sub>`frag:55798cbb` · L847–855 · uses [`finCoord`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-910d6df3), [`homAtPoint`](37-homAtPoint-and-2-more.md#frag-e2263a63), [`matrixToVec`](../Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e)</sub>
+<sub>`frag:55798cbb` · L847–855 · uses [`finCoord`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-910d6df3), [`homAtPoint`](37-homAtPoint-and-2-more.md#frag-e2263a63), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`matrixToVec`](../Defs.lean/02-homSigns-and-2-more.md#frag-74cce2e9), [`WeilData`](../../Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`xFin`](../../../Adelic/Adeles/StrongApproximation.lean/04-xFin.md#frag-c0bcca6e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

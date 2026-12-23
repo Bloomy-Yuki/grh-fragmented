@@ -38,6 +38,7 @@ content_hash: a884b8a18e44
 **Depends on:**
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`descentPair`](06-descentPair.md#frag-47fa366d)
+- [`LValueData`](05-LValueData.md#frag-4684ae8e)
 - [`rightRegular`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-25912e41) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`kernelValue`](08-kernelValue.md#frag-780c6ab5)
 - [`levelOf.reduction`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/20-levelOf.reduction.md#frag-8de71884) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
@@ -50,7 +51,8 @@ content_hash: a884b8a18e44
 - [`liftKernel`](10-charW_hasWeight-and-2-more.md#frag-e4525317)
 
 **Used by:**
-- [`smul_kernelForm_apply`](../AlgebraicPartIntegrality.lean/05-smul_kernelForm_apply.md#frag-dd9e4a1b) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
+- [`smul_kernelForm_apply`](../AlgebraicPartIntegrality.lean/05-smul_kernelForm_apply.md#frag-140057c6) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
+- [`trivialLift_apply`](../AlgebraicPartIntegrality.lean/06-trivialLift_apply.md#frag-307f01b1) · `src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`
 - [`LValueData.normalizedCentralOp_kernelForm`](../CentralAction.lean/05-LValueData.normalizedCentralOp_kernelForm.md#frag-4b43f4f1) · `src/New/OneLift/HeckeValues/CentralAction.lean`
 - [`LValueData.normalizedCentralOp_trivialLift`](../CentralAction.lean/06-LValueData.normalizedCentralOp_trivialLift.md#frag-e9f47aad) · `src/New/OneLift/HeckeValues/CentralAction.lean`
 - [`LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent`](../CentralAction.lean/12-LValueData.sum_normalizedCentralOp_mem_ker_normalizedDescent.md#frag-70bbd54a) · `src/New/OneLift/HeckeValues/CentralAction.lean`
@@ -65,6 +67,12 @@ content_hash: a884b8a18e44
 - [`schurJet_jetSeries_eq_kernelForm`](24-schurJet_jetSeries_eq_kernelForm.md#frag-2bd07a9a)
 - [`LValueData.map_trivialLift`](32-LValueData.map_trivialLift.md#frag-17a8b108)
 - [`LValueData.trivialLift_eq_smul_thetaLift`](../CharacterLiftNorm.lean/07-LValueData.trivialLift_eq_smul_thetaLift.md#frag-db27a3d8) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
+- [`CriticalPair.smul_apply_trivialLiftClassSum`](../TwistedValueHeights.lean/08-CriticalPair.smul_apply_trivialLiftClassSum.md#frag-a36dc2d4) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`CriticalPair.kernelForm_eq_modKernelStdSpace_of_hasEmptyRow`](../TwistedValueHeights.lean/09-CriticalPair.kernelForm_eq_modKernelStdSpace_of_hasEmptyRow.md#frag-38832d54) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`inner_pointForm_kernelForm`](../TwistedValueHeights.lean/13-inner_pointForm_kernelForm.md#frag-1b61e229) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`isTestForm_trivialLiftClassSum_pointForm`](../TwistedValueHeights.lean/14-isTestForm_trivialLiftClassSum_pointForm.md#frag-77dbc5ea) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`exists_isTestForm_inner_kernelForm_eq`](../TwistedValueHeights.lean/15-exists_isTestForm_inner_kernelForm_eq.md#frag-36534bbb) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`exists_isTestForm_le_norm_inner_trivialLift`](../TwistedValueHeights.lean/19-exists_isTestForm_le_norm_inner_trivialLift.md#frag-0bf1f6c6) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 <!-- /frag:links -->
 
 <a id="frag-ade70b39"></a>
@@ -104,7 +112,7 @@ def kernelForm (g : Gf E Unit) : X.descentPair.FormV :=
         X.liftKernel.equivariant 1 γ (X.liftKernel.ω (g, h) X.descentPair.blockDatum) 1⟩,
     fun k ↦ Subtype.ext (h_level k)⟩
 ```
-<sub>`frag:ade70b39` · L229–255 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`descentPair`](06-descentPair.md#frag-47fa366d), [`rightRegular`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-25912e41), [`kernelValue`](08-kernelValue.md#frag-780c6ab5), [`levelOf.reduction`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/20-levelOf.reduction.md#frag-8de71884), [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`levelOf_le_stdLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-5ee67208), [`New.rep_apply_apply`](../../../../Lib/General/Analysis/HolomorphicIntegrals.lean/03-New.rep_apply_apply-and-2-more.md#frag-189e50a8) +4 more</sub>
+<sub>`frag:ade70b39` · L229–255 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`descentPair`](06-descentPair.md#frag-47fa366d), [`LValueData`](05-LValueData.md#frag-4684ae8e), [`rightRegular`](../../../../Lib/Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-25912e41), [`kernelValue`](08-kernelValue.md#frag-780c6ab5), [`levelOf.reduction`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/20-levelOf.reduction.md#frag-8de71884), [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b), [`levelOf_le_stdLevel`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/19-levelOf_le_stdLevel-and-1-more.md#frag-5ee67208) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -37,11 +37,13 @@ content_hash: 3a36953c68d8
 
 **Depends on:**
 - [`IsHeckeOfType`, `eulerProd`, `heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
+- [`𝔸f`, `FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`HasPrimeDensity`](../EulerProduct.lean/03-HasPrimeDensity.md#frag-ce90bead) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 - [`continuousOn_eulerProd`](28-continuousOn_eulerProd.md#frag-a26322c7)
 - [`exists_hasPrimeDensity_neg_natCast`](29-exists_hasPrimeDensity_neg_natCast.md#frag-562213d1)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`continuousOn_L`](../../../SiegelWeil/Tower/FiniteTateIntegral.lean/15-continuousOn_L.md#frag-87a87af6) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
 <!-- /frag:links -->
 
 <a id="frag-a39feb20"></a>
@@ -63,7 +65,7 @@ lemma exists_hasPrimeDensity (h : IsHeckeOfType ψ n) (hS : S.Finite) (hψ_ne : 
         HasPrimeDensity (heckeCoeff ψ S) (-m) :=
   ⟨h.continuousOn_eulerProd hS hψ_ne, h.exists_hasPrimeDensity_neg_natCast hS hψ_ne⟩
 ```
-<sub>`frag:a39feb20` · L960–968 · uses [`IsHeckeOfType`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e), [`eulerProd`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7), [`HasPrimeDensity`](../EulerProduct.lean/03-HasPrimeDensity.md#frag-ce90bead), [`continuousOn_eulerProd`](28-continuousOn_eulerProd.md#frag-a26322c7), [`exists_hasPrimeDensity_neg_natCast`](29-exists_hasPrimeDensity_neg_natCast.md#frag-562213d1)</sub>
+<sub>`frag:a39feb20` · L960–968 · uses [`IsHeckeOfType`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-335c293e), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`eulerProd`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-d5e2e584), [`heckeCoeff`](../EulerProduct.lean/02-IsHeckeOfType-and-3-more.md#frag-aca1c5e7), [`HasPrimeDensity`](../EulerProduct.lean/03-HasPrimeDensity.md#frag-ce90bead), [`continuousOn_eulerProd`](28-continuousOn_eulerProd.md#frag-a26322c7), [`exists_hasPrimeDensity_neg_natCast`](29-exists_hasPrimeDensity_neg_natCast.md#frag-562213d1)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

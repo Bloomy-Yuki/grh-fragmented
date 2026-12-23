@@ -38,6 +38,10 @@ content_hash: 2415dc32a9f1
 
 **Depends on:**
 - [`bicharacter`](38-bicharacter.md#frag-a492f247)
+- [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e)
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
+- [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`torsionLift_mem_latticeOver`](36-sub_mem_periodLattice_iff-and-1-more.md#frag-f8374d3d)
 - [`riemannPhase_rescaledBeta_eq`](37-riemannPhase_rescaledBeta_eq.md#frag-a803615d)
 - [`riemannForm_swap`](../../ComplexTheta/AppellHumbertData.lean/12-differentiable_thetaShift-and-4-more.md#frag-ea340d3f) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
@@ -45,7 +49,8 @@ content_hash: 2415dc32a9f1
 - [`ratLift`](19-PEL.rTorsion-and-1-more.md#frag-df734ee5)
 - [`RealComplexForm.riemannPhase`](../../ComplexTheta/AppellHumbertData.lean/07-RealComplexForm.riemannForm-and-1-more.md#frag-88c21fe8) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`Variety.exists_isThetaStructure`](../FamilyFromPoints.lean/22-Variety.exists_isThetaStructure.md#frag-02aee4d4) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-119bc2f7"></a>
@@ -66,7 +71,7 @@ lemma bicharacter_neg_eq_swap :
     riemannForm_swap (x.periodPoint (ratLift g t)), RealComplexForm.riemannPhase, torsionLift,
     map_neg_eq_inv]
 ```
-<sub>`frag:119bc2f7` · L773–780 · uses [`bicharacter`](38-bicharacter.md#frag-a492f247), [`torsionLift_mem_latticeOver`](36-sub_mem_periodLattice_iff-and-1-more.md#frag-f8374d3d), [`riemannPhase_rescaledBeta_eq`](37-riemannPhase_rescaledBeta_eq.md#frag-a803615d), [`riemannForm_swap`](../../ComplexTheta/AppellHumbertData.lean/12-differentiable_thetaShift-and-4-more.md#frag-ea340d3f), [`periodPoint`](23-latticeOver-and-4-more.md#frag-9902e891), [`ratLift`](19-PEL.rTorsion-and-1-more.md#frag-df734ee5), [`RealComplexForm.riemannPhase`](../../ComplexTheta/AppellHumbertData.lean/07-RealComplexForm.riemannForm-and-1-more.md#frag-88c21fe8), [`torsionLift`](23-latticeOver-and-4-more.md#frag-c34e8c85)</sub>
+<sub>`frag:119bc2f7` · L773–780 · uses [`bicharacter`](38-bicharacter.md#frag-a492f247), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`torsionLift_mem_latticeOver`](36-sub_mem_periodLattice_iff-and-1-more.md#frag-f8374d3d), [`riemannPhase_rescaledBeta_eq`](37-riemannPhase_rescaledBeta_eq.md#frag-a803615d), [`riemannForm_swap`](../../ComplexTheta/AppellHumbertData.lean/12-differentiable_thetaShift-and-4-more.md#frag-ea340d3f) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

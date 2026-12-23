@@ -37,6 +37,8 @@ content_hash: 72200edc6708
 **Source:** [`src/New/UpperBound/Divisibility/ChainDatumExpansion.lean` L244–248](../../../../../../src/New/UpperBound/Divisibility/ChainDatumExpansion.lean#L244-L248) · **File overview:** [ChainDatumExpansion.lean](README.md)
 
 **Depends on:**
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66) · `src/New/UpperBound/Objects/Columns.lean`
 - [`plainTensor`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-0da5a6fc) · `src/New/UpperBound/Objects/Columns.lean`
 - [`ungluedVacuum`](14-ungluedVacuum.md#frag-8108b333)
@@ -60,7 +62,7 @@ lemma plainTensor_eq_sum_ungluedVacuum (Ψ : D.Translations →₀ ℂ) :
     plainTensor Ψ = Ψ.sum fun (x : D.Translations) (c : ℂ) ↦ c • D.ungluedVacuum x :=
   rfl
 ```
-<sub>`frag:b459e942` · L244–248 · uses [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`plainTensor`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-0da5a6fc), [`ungluedVacuum`](14-ungluedVacuum.md#frag-8108b333)</sub>
+<sub>`frag:b459e942` · L244–248 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Translations`](../../Objects/Columns.lean/46-Translations-and-3-more.md#frag-683a2c66), [`plainTensor`](../../Objects/Columns.lean/48-gluedDoubleLiftDatum-and-8-more.md#frag-0da5a6fc), [`ungluedVacuum`](14-ungluedVacuum.md#frag-8108b333)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,8 @@ content_hash: 4dfa6a51ed71
 
 **Depends on:**
 - [`selmerModule`](../SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
+- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202) · `src/Lib/General/Algebra/FittingIdealsAndLengths.lean`
 - [`divisibleSelmerLength`](08-divisibleSelmerLength.md#frag-0cca3d13)
 - [`length_selmerModule_le_divisibleQuot`](07-length_selmerModule_le_divisibleQuot.md#frag-a0f61533)
@@ -69,7 +71,7 @@ end New.Selmer
 
 end
 ```
-<sub>`frag:82d718fc` · L173–185 · uses [`selmerModule`](../SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`divisibleSelmerLength`](08-divisibleSelmerLength.md#frag-0cca3d13), [`length_selmerModule_le_divisibleQuot`](07-length_selmerModule_le_divisibleQuot.md#frag-a0f61533)</sub>
+<sub>`frag:82d718fc` · L173–185 · uses [`selmerModule`](../SelmerModules.lean/09-twistRep-and-4-more.md#frag-ba0fb53d), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`QuotSpan`](../../../General/Algebra/FittingIdealsAndLengths.lean/02-DVR-and-8-more.md#frag-4daac202), [`divisibleSelmerLength`](08-divisibleSelmerLength.md#frag-0cca3d13), [`length_selmerModule_le_divisibleQuot`](07-length_selmerModule_le_divisibleQuot.md#frag-a0f61533)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

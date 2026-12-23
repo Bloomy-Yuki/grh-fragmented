@@ -38,14 +38,18 @@ content_hash: e7e6e26d552f
 
 **Depends on:**
 - [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d) · `src/New/Spanning/Frames/Correlations.lean`
-- [`weightedSquareIntegral`, `weightedSquare`, `weightedSquareSum`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-5537ad14) · `src/New/Spanning/Frames/Correlations.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`weightedSquareIntegral`, `weightedSquare`, `weightedSquareSum`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-5537ad14) · `src/New/Spanning/Frames/Correlations.lean`
 - [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357) · `src/New/Spanning/Frames/Levels.lean`
 - [`descConv_succ`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/53-descConv_succ.md#frag-b884020b) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`lintegral_mconv_symm`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/49-lintegral_mconv_dirac-and-4-more.md#frag-c3a0a570) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 
 **Used by:**
+- [`Gauge.formIntegrandL1Norm_sq_le_of_heads`](../Gains.lean/22-Gauge.formIntegrandL1Norm_sq_le_of_heads.md#frag-5d994a7c) · `src/New/Spanning/Frames/Gains.lean`
 - [`weightedSquareIntegral_le_weightedSquareIntegral_zero`](10-weightedSquareIntegral_le_weightedSquareIntegral_zero.md#frag-03bd0cba)
 - [`lintegral_weightedSquareIntegral_le_of_lintegral_le`](14-lintegral_weightedSquareIntegral_le_of_lintegral_le.md#frag-fc7a88d5)
 <!-- /frag:links -->
@@ -73,7 +77,7 @@ lemma weightedSquareIntegral_eq_add_succ (hk : F.IsPairingKernel j k d) (hl : l 
     descConv_succ, lintegral_mconv_symm (by fun_prop)]
   exact lintegral_congr fun g ↦ by rw [weightedSquareSum, ite_eq_left (Nat.lt_succ_of_le hl)]
 ```
-<sub>`frag:bf7a7bd3` · L226–238 · uses [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d), [`weightedSquareIntegral`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-5537ad14), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`weightedSquare`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-eb966b61), [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999), [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357), [`descConv_succ`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/53-descConv_succ.md#frag-b884020b), [`lintegral_mconv_symm`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/49-lintegral_mconv_dirac-and-4-more.md#frag-c3a0a570) +1 more</sub>
+<sub>`frag:bf7a7bd3` · L226–238 · uses [`IsPairingKernel`](../Correlations.lean/03-IsPairingKernel.md#frag-918c307d), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.Form.G`](../../../../Lib/General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`weightedSquareIntegral`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-5537ad14), [`weightedSquare`](../Correlations.lean/04-invDepthWeight-and-4-more.md#frag-eb966b61), [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

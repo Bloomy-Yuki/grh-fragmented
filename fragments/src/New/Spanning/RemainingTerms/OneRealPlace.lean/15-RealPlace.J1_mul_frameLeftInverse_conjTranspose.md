@@ -38,6 +38,7 @@ content_hash: 17e319d5690e
 
 **Depends on:**
 - [`G₁`, `J₁`, `frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`RealPlace.frameLeftInverse`](11-RealPlace.frameLeftInverse.md#frag-bfe58368)
 - [`RealPlace.J₁_mul_inv_conjTranspose`, `RealPlace.J₁_mul_one_sub_J₁_mul`](14-RealPlace.J1_mul_coe-and-2-more.md#frag-a2e0bca6)
 
@@ -65,7 +66,7 @@ lemma RealPlace.J₁_mul_frameLeftInverse_conjTranspose (y : 𝔰.G₁) :
     ← Matrix.mul_assoc 𝔰.J₁, J₁_mul_inv_conjTranspose, Matrix.mul_assoc y.val.val,
     J₁_mul_one_sub_J₁_mul, Matrix.mul_neg, Matrix.neg_mul]
 ```
-<sub>`frag:2d6bbbcf` · L260–268 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`RealPlace.frameLeftInverse`](11-RealPlace.frameLeftInverse.md#frag-bfe58368), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`RealPlace.J₁_mul_inv_conjTranspose`](14-RealPlace.J1_mul_coe-and-2-more.md#frag-a2e0bca6), [`RealPlace.J₁_mul_one_sub_J₁_mul`](14-RealPlace.J1_mul_coe-and-2-more.md#frag-aa50cec7)</sub>
+<sub>`frag:2d6bbbcf` · L260–268 · uses [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`J₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-086b4b97), [`RealPlace.frameLeftInverse`](11-RealPlace.frameLeftInverse.md#frag-bfe58368), [`frameCols`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-93275aaf), [`RealPlace.J₁_mul_inv_conjTranspose`](14-RealPlace.J1_mul_coe-and-2-more.md#frag-a2e0bca6), [`RealPlace.J₁_mul_one_sub_J₁_mul`](14-RealPlace.J1_mul_coe-and-2-more.md#frag-aa50cec7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

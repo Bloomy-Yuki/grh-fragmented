@@ -102,7 +102,7 @@ TODO(agent): one line saying what this block is.
     obtain ⟨w, rfl⟩ := hc.surjective u
     exact ⟨L.δ n w, funext fun i ↦ ((hom i).comm_delta n w).trans (hu i)⟩
 ```
-<sub>`frag:7f987ca1` · L236–250</sub>
+<sub>`frag:7f987ca1` · L236–250 · uses [`LongExactSeq`](02-LongExactSeq.md#frag-d375fc5c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

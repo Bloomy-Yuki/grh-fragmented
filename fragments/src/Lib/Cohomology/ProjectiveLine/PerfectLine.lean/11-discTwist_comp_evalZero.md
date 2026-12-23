@@ -37,7 +37,9 @@ content_hash: e81825dffce9
 **Source:** [`src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean` L188–190](../../../../../../src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean#L188-L190) · **File overview:** [PerfectLine.lean](README.md)
 
 **Depends on:**
+- [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`evalZero`](03-monoidAlg-and-4-more.md#frag-ebdc1ecd)
+- [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
 - [`projSpace.exists_hodgeTateMap_pointClass_line`](../../PointClass/ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-39783fd5) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
@@ -58,7 +60,7 @@ content_hash: e81825dffce9
 lemma discTwist_comp_evalZero : discTwist χ a ≫ evalZero b = evalZero b := by
   rcases a with ⟨_ | _⟩ <;> simp only [discTwist, charTwist_comp_evalZero]
 ```
-<sub>`frag:53a7e62a` · L188–190 · uses [`evalZero`](03-monoidAlg-and-4-more.md#frag-ebdc1ecd)</sub>
+<sub>`frag:53a7e62a` · L188–190 · uses [`OFlat`](../../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d), [`evalZero`](03-monoidAlg-and-4-more.md#frag-ebdc1ecd), [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

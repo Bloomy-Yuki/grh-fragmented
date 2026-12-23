@@ -37,12 +37,13 @@ content_hash: eebda2c5307b
 **Source:** [`src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean` L76–114](../../../../../../src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean#L76-L114) · **File overview:** [EichlerShimura.lean](README.md)
 
 **Depends on:**
+- [`PointFunctor`, `mapOnTests`, `testIncl`](../../../Cohomology/Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`ellAdicPull`, `ellAdicCoeff`](../../../Cohomology/Etale/EllAdicCohomology.lean/02-ellAdicCoeff-and-1-more.md#frag-5f1b6e8a) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
 - [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`mapOnTests`, `testIncl`](../../../Cohomology/Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-57b43318) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`frobEnd`](02-frobEnd.md#frag-74b59075)
 - [`elementsProj`](../../../Cohomology/TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`frobPow`](../../../General/Algebra/AbsIntegrallyClosed.lean/02-frobPow-and-2-more.md#frag-5161ff89) · `src/Lib/General/Algebra/AbsIntegrallyClosed.lean`
+- [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`hasUniversalPoints_elements`](../../../Cohomology/TorsionTheories.lean/15-hasUniversalPoints_elements.md#frag-5f37b608) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`onePointFunctor`](../../../Cohomology/TorsionTheories.lean/02-onePointFunctor.md#frag-7a2e18ec) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`freeAbMap`](../../../Cohomology/Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b) · `src/Lib/Cohomology/Etale/Basic.lean`
@@ -73,7 +74,7 @@ moves a point x ∈ U(B) along the ring map b ↦ b^(p^j) of B, pulls back to th
 lemma ellAdicPull_frobEnd (hU_char : ∀ B : CommRingCat, U B → (p : B) = 0) (j : ℕ) :
     ellAdicPull n (freeAb.map (mapOnTests (frobEnd hU_char j))) = 1 := by
 ```
-<sub>`frag:c9066ce5` · L76–81 · uses [`ellAdicPull`](../../../Cohomology/Etale/EllAdicCohomology.lean/02-ellAdicCoeff-and-1-more.md#frag-5f1b6e8a), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`mapOnTests`](../../../Cohomology/Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-57b43318), [`frobEnd`](02-frobEnd.md#frag-74b59075)</sub>
+<sub>`frag:c9066ce5` · L76–81 · uses [`PointFunctor`](../../../Cohomology/Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`ellAdicPull`](../../../Cohomology/Etale/EllAdicCohomology.lean/02-ellAdicCoeff-and-1-more.md#frag-5f1b6e8a), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`mapOnTests`](../../../Cohomology/Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-57b43318), [`frobEnd`](02-frobEnd.md#frag-74b59075)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -125,7 +126,7 @@ TODO(agent): one line saying what this block is.
       (DFunLike.congr_fun (pull_whiskerRight η ..) x).symm
     _ = _ := congrArg (fun c ↦ pull ⟨_, c⟩ (freeAbMap tautologicalSection) n x) h_coef
 ```
-<sub>`frag:d14c29e4` · L83–114 · uses [`elementsProj`](../../../Cohomology/TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f), [`testIncl`](../../../Cohomology/Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`frobPow`](../../../General/Algebra/AbsIntegrallyClosed.lean/02-frobPow-and-2-more.md#frag-5161ff89), [`ellAdicCoeff`](../../../Cohomology/Etale/EllAdicCohomology.lean/02-ellAdicCoeff-and-1-more.md#frag-3b92a486), [`hasUniversalPoints_elements`](../../../Cohomology/TorsionTheories.lean/15-hasUniversalPoints_elements.md#frag-5f37b608), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`onePointFunctor`](../../../Cohomology/TorsionTheories.lean/02-onePointFunctor.md#frag-7a2e18ec), [`freeAbMap`](../../../Cohomology/Etale/Basic.lean/09-IsPointwiseSurjective-and-3-more.md#frag-2ba2ba3b) +8 more</sub>
+<sub>`frag:d14c29e4` · L83–114 · uses [`elementsProj`](../../../Cohomology/TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f), [`testIncl`](../../../Cohomology/Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-af3cbbd1), [`PointFunctor`](../../../Cohomology/Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`frobPow`](../../../General/Algebra/AbsIntegrallyClosed.lean/02-frobPow-and-2-more.md#frag-5161ff89), [`ellAdicCoeff`](../../../Cohomology/Etale/EllAdicCohomology.lean/02-ellAdicCoeff-and-1-more.md#frag-3b92a486), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`hasUniversalPoints_elements`](../../../Cohomology/TorsionTheories.lean/15-hasUniversalPoints_elements.md#frag-5f37b608), [`freeAb`](../../../Cohomology/Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd) +10 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

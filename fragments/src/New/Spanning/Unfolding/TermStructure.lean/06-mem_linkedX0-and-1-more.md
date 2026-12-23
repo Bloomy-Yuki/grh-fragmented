@@ -36,10 +36,12 @@ content_hash: 2750bfba8e38
 **Source:** [`src/New/Spanning/Unfolding/TermStructure.lean` L127–137](../../../../../../src/New/Spanning/Unfolding/TermStructure.lean#L127-L137) · **File overview:** [TermStructure.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`linkedX₀`, `frameSum`](03-frameSum-and-4-more.md#frag-a20f76b9)
+- [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`linkIsometry`](../Link.lean/37-linkIsometry.md#frag-b2e98c85) · `src/New/Spanning/Unfolding/Link.lean`
 - [`mem_range_inclPositive`](05-mem_range_inclPositive.md#frag-27f9e391)
-- [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 - [`framePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-37062abc) · `src/New/Spanning/Bessel/Basic.lean`
 - [`colSpan_fromCols`](../Link.lean/18-colSpan_fromCols.md#frag-9ea8886e) · `src/New/Spanning/Unfolding/Link.lean`
@@ -70,7 +72,7 @@ lemma mem_linkedX₀ : v ∈ linkedX₀ γ ↔ linkIsometry γ (v ⊕ᵥ 0) (inr
   rw [linkedX₀, Submodule.mem_comap, mem_range_inclPositive]
   rfl
 ```
-<sub>`frag:1cce275e` · L127–131 · uses [`linkedX₀`](03-frameSum-and-4-more.md#frag-a20f76b9), [`linkIsometry`](../Link.lean/37-linkIsometry.md#frag-b2e98c85), [`mem_range_inclPositive`](05-mem_range_inclPositive.md#frag-27f9e391)</sub>
+<sub>`frag:1cce275e` · L127–131 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`linkedX₀`](03-frameSum-and-4-more.md#frag-a20f76b9), [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`linkIsometry`](../Link.lean/37-linkIsometry.md#frag-b2e98c85), [`mem_range_inclPositive`](05-mem_range_inclPositive.md#frag-27f9e391)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +96,7 @@ TODO(agent): one line saying what this block is.
 lemma colSpan_framePair (γ : S.G E) : colSpan (framePair γ) = frameSum γ := by
   rw [frameSum, framePair, colSpan_fromCols]
 ```
-<sub>`frag:26eefb5f` · L134–137 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`framePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-37062abc), [`frameSum`](03-frameSum-and-4-more.md#frag-01d07990), [`colSpan_fromCols`](../Link.lean/18-colSpan_fromCols.md#frag-9ea8886e)</sub>
+<sub>`frag:26eefb5f` · L134–137 · uses [`G`](../Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`colSpan`](../../../../Lib/Adelic/Witt/WittTheorem.lean/02-HasLeftInv-and-3-more.md#frag-6ec03b78), [`framePair`](../../Bessel/Basic.lean/43-framePair-and-1-more.md#frag-37062abc), [`frameSum`](03-frameSum-and-4-more.md#frag-01d07990), [`colSpan_fromCols`](../Link.lean/18-colSpan_fromCols.md#frag-9ea8886e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

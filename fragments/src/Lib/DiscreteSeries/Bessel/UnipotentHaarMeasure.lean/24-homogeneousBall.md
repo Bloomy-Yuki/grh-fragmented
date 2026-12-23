@@ -37,8 +37,10 @@ content_hash: 24224b5f00a0
 
 **Depends on:**
 - [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`eichlerVectors`, `eichlerScalars`](22-eichlerVectors-and-1-more.md#frag-98ffa8bd)
 - [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape.Form.besselU0`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
 - [`isClosed_homogeneousBall`](25-isClosed_homogeneousBall.md#frag-8d62ed28)
@@ -68,7 +70,7 @@ def homogeneousBall (ρ : ℝ) : Set (𝔰.middleGram (1 : ℂ)).besselU0 :=
   {u : besselU0 (T := 𝔰.middleGram (1 : ℂ)) |
     ‖eichlerVectors (u : 𝔰.G₁)‖ ≤ ρ ∧ ‖eichlerScalars (u : 𝔰.G₁)‖ ≤ ρ ^ 2}
 ```
-<sub>`frag:82b14026` · L767–771 · uses [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`eichlerVectors`](22-eichlerVectors-and-1-more.md#frag-98ffa8bd), [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`eichlerScalars`](22-eichlerVectors-and-1-more.md#frag-262e8161)</sub>
+<sub>`frag:82b14026` · L767–771 · uses [`Shape.middleGram`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-850aba2e), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`eichlerVectors`](22-eichlerVectors-and-1-more.md#frag-98ffa8bd), [`G₁`](../Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`eichlerScalars`](22-eichlerVectors-and-1-more.md#frag-262e8161), [`Shape.Form.besselU0`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-50afbd70)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

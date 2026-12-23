@@ -38,6 +38,8 @@ content_hash: b19a2a8cc006
 
 **Depends on:**
 - [`Letter`, `letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`_root_.New.Lift.KummerChart.Letter.letterFrob_stepBack_succ`](33-_root_.New.Lift.KummerChart.Letter.letterFrob_stepBack_succ.md#frag-f288b701)
 
@@ -66,7 +68,7 @@ lemma _root_.New.Lift.KummerChart.Letter.cut_stepBack_one_or_two {cut T : k.Lett
   · exact .inl (h_cut_thick _ h_thick)
   · exact .inr (h_cut_thin _ (by rwa [i.letterFrob_stepBack_succ 1]))
 ```
-<sub>`frag:77399a1c` · L986–995 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-880bf157), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705), [`_root_.New.Lift.KummerChart.Letter.letterFrob_stepBack_succ`](33-_root_.New.Lift.KummerChart.Letter.letterFrob_stepBack_succ.md#frag-f288b701)</sub>
+<sub>`frag:77399a1c` · L986–995 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`letterFrob`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-880bf157), [`Letter.stepBack`](../../../../Lib/PadicHodge/Kisin/Modules.lean/09-Letter.stepBack-and-6-more.md#frag-acb11705), [`_root_.New.Lift.KummerChart.Letter.letterFrob_stepBack_succ`](33-_root_.New.Lift.KummerChart.Letter.letterFrob_stepBack_succ.md#frag-f288b701)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

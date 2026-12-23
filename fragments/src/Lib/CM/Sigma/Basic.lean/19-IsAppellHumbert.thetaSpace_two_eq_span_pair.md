@@ -38,6 +38,7 @@ content_hash: 21c54eb90279
 
 **Depends on:**
 - [`IsAppellHumbert`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
+- [`RealComplexForm.thetaSpace`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/06-RealComplexForm.thetaSpace.md#frag-3e28dbfa) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`IsAppellHumbert.finrank_thetaSpace_nsmul`](12-IsAppellHumbert.finrank_thetaSpace_nsmul.md#frag-6a0167b2)
 - [`weierstrassPMulSq_mem_thetaSpace`](17-weierstrassPMulSq_mem_thetaSpace.md#frag-9c5aa747)
 - [`thetaSpace.pow`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/32-thetaSpace.pow.md#frag-94332a8a) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
@@ -66,7 +67,7 @@ lemma IsAppellHumbert.thetaSpace_two_eq_span_pair [IsAppellHumbert L.hermitianFo
     (hf : f ∈ L.hermitianForm.thetaSpace χ) (hf_ne : f ≠ 0) (hf_zero : f 0 = 0) :
     (2 • L.hermitianForm).thetaSpace (χ ^ 2) = span ℂ {L.weierstrassPMulSq f, f ^ 2} := by
 ```
-<sub>`frag:e8836747` · L373–378 · uses [`IsAppellHumbert`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806)</sub>
+<sub>`frag:e8836747` · L373–378 · uses [`IsAppellHumbert`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/09-IsAppellHumbert.md#frag-851e2806), [`RealComplexForm.thetaSpace`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/06-RealComplexForm.thetaSpace.md#frag-3e28dbfa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
       finrank_span_eq_card independent, Fintype.card_fin]
   exact (eq_of_le_of_finrank_le h_span (by omega)).symm
 ```
-<sub>`frag:bef76f9b` · L380–392 · uses [`IsAppellHumbert.finrank_thetaSpace_nsmul`](12-IsAppellHumbert.finrank_thetaSpace_nsmul.md#frag-6a0167b2), [`weierstrassPMulSq_mem_thetaSpace`](17-weierstrassPMulSq_mem_thetaSpace.md#frag-9c5aa747), [`thetaSpace.pow`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/32-thetaSpace.pow.md#frag-94332a8a), [`linearIndependent_sq_weierstrassPMulSq`](18-linearIndependent_sq_weierstrassPMulSq.md#frag-4ea4e220), [`theta_eq_zero_of_mem_lattice`](16-theta_eq_zero_of_mem_lattice.md#frag-137c0845)</sub>
+<sub>`frag:bef76f9b` · L380–392 · uses [`IsAppellHumbert.finrank_thetaSpace_nsmul`](12-IsAppellHumbert.finrank_thetaSpace_nsmul.md#frag-6a0167b2), [`weierstrassPMulSq_mem_thetaSpace`](17-weierstrassPMulSq_mem_thetaSpace.md#frag-9c5aa747), [`thetaSpace.pow`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/32-thetaSpace.pow.md#frag-94332a8a), [`linearIndependent_sq_weierstrassPMulSq`](18-linearIndependent_sq_weierstrassPMulSq.md#frag-4ea4e220), [`theta_eq_zero_of_mem_lattice`](16-theta_eq_zero_of_mem_lattice.md#frag-137c0845), [`RealComplexForm.thetaSpace`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/06-RealComplexForm.thetaSpace.md#frag-3e28dbfa)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

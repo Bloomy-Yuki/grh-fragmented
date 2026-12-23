@@ -43,6 +43,8 @@ content_hash: a29b4d08d16e
 **Depends on:**
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`X`, `InitIndex`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`embedGL`](../../Objects/Columns.lean/07-Space.vacuumProjFinPart-and-3-more.md#frag-22483165) · `src/New/UpperBound/Objects/Columns.lean`
@@ -53,6 +55,7 @@ content_hash: a29b4d08d16e
 - [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06) · `src/New/UpperBound/Objects/Columns.lean`
 - [`smoothFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/03-smoothFormRep.md#frag-15e06883) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`embFin`](../../../../Lib/Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-5551b360) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`integralFormsAt_one_le`](../ColengthAtLevel.lean/07-integralFormsAt_one_le.md#frag-7153f1c4) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
@@ -93,7 +96,7 @@ at the other places of `Σ_N`. -/
 abbrev diagPoint (j : ℕ) (S : Finset (FinPlace D.E)) : Gf D.E (D.X j) :=
   embedGL (diagN (P := D.nonInducedPlaces) (D.InitIndex j) S)
 ```
-<sub>`frag:e748f705` · L72–75 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`embedGL`](../../Objects/Columns.lean/07-Space.vacuumProjFinPart-and-3-more.md#frag-22483165), [`diagN`](../../Objects/LiftLawsModuloN.lean/05-diagN-and-2-more.md#frag-de206628), [`nonInducedPlaces`](02-nonInducedPlaces.md#frag-dadef0a9), [`InitIndex`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-1941a717)</sub>
+<sub>`frag:e748f705` · L72–75 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`embedGL`](../../Objects/Columns.lean/07-Space.vacuumProjFinPart-and-3-more.md#frag-22483165), [`diagN`](../../Objects/LiftLawsModuloN.lean/05-diagN-and-2-more.md#frag-de206628) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +120,7 @@ the others. It takes the standard lattice at `Σ_N` to `L_j`, the lattice of int
 last coordinate is divisible by `π`. -/
 abbrev diagPointN (j : ℕ) : Gf D.E (D.X j) := D.diagPoint j D.piNPlaces
 ```
-<sub>`frag:03603058` · L78–81 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`diagPoint`](#frag-e748f705), [`piNPlaces`](../../Objects/Columns.lean/28-piNPlaces.md#frag-83b44058)</sub>
+<sub>`frag:03603058` · L78–81 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`diagPoint`](#frag-e748f705), [`piNPlaces`](../../Objects/Columns.lean/28-piNPlaces.md#frag-83b44058)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -140,7 +143,7 @@ TODO(agent): one line saying what this block is.
 abbrev dualPointN (j : ℕ) : Gf D.E (D.X j) :=
   D.diagPointN j * (D.diagPoint j D.nonInducedPlaces)⁻¹
 ```
-<sub>`frag:dfa52ede` · L84–86 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`diagPointN`](#frag-03603058), [`diagPoint`](#frag-e748f705), [`nonInducedPlaces`](02-nonInducedPlaces.md#frag-dadef0a9)</sub>
+<sub>`frag:dfa52ede` · L84–86 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`diagPointN`](#frag-03603058), [`diagPoint`](#frag-e748f705), [`nonInducedPlaces`](02-nonInducedPlaces.md#frag-dadef0a9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -165,7 +168,7 @@ components `a` at `Σ_N`, and `δ_j = D.diagPointN j`. So `a` is read in a basis
 def conjEmbedGL (j : ℕ) : GL (D.X j) (LocProd D.nonInducedPlaces) →* Gf D.E (D.X j) :=
   (MulAut.conj (D.diagPointN j)).toMonoidHom.comp embedGL
 ```
-<sub>`frag:f9e153db` · L89–93 · uses [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`nonInducedPlaces`](02-nonInducedPlaces.md#frag-dadef0a9), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`diagPointN`](#frag-03603058), [`embedGL`](../../Objects/Columns.lean/07-Space.vacuumProjFinPart-and-3-more.md#frag-22483165)</sub>
+<sub>`frag:f9e153db` · L89–93 · uses [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`nonInducedPlaces`](02-nonInducedPlaces.md#frag-dadef0a9), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`diagPointN`](#frag-03603058) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -188,7 +191,7 @@ TODO(agent): one line saying what this block is.
 abbrev formRepAtN (j : ℕ) : Rep ℂ (GL (D.X j) (LocProd D.nonInducedPlaces)) :=
   Rep.of (X := D.FormX j) ((smoothFormRep (stdSpace D.E (D.X j)).embFin _).comp (D.conjEmbedGL j))
 ```
-<sub>`frag:1c800936` · L96–98 · uses [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`nonInducedPlaces`](02-nonInducedPlaces.md#frag-dadef0a9), [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06), [`smoothFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/03-smoothFormRep.md#frag-15e06883), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`conjEmbedGL`](#frag-f9e153db)</sub>
+<sub>`frag:1c800936` · L96–98 · uses [`X`](../../Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-a60a0da4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LocProd`](../../../../Lib/Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`nonInducedPlaces`](02-nonInducedPlaces.md#frag-dadef0a9), [`FormX`](../../Objects/Columns.lean/41-SourceForm-and-2-more.md#frag-03c14f06), [`smoothFormRep`](../../../../Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/03-smoothFormRep.md#frag-15e06883), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

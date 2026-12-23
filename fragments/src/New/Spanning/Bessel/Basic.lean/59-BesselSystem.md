@@ -38,6 +38,7 @@ content_hash: 0d16a4220540
 **Depends on:**
 - [`FullOrCut`](56-FullOrCut-and-1-more.md#frag-af3c2b76)
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`IsCutPair`](58-IsCutPair.md#frag-cd291774)
 - [`RealPlace.HasSchurBound`](53-RealPlace.HasSchurBound.md#frag-c2c54f64)
@@ -115,7 +116,7 @@ structure BesselSystem (b : ℝ) (f : ℕ) where
   /-- W♭ has local bounds. -/
   hasLocalBounds : HasLocalBounds b (besselFn .cut) deg bandLimit
 ```
-<sub>`frag:8107fc94` · L1108–1148 · uses [`FullOrCut`](56-FullOrCut-and-1-more.md#frag-af3c2b76), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`IsCutPair`](58-IsCutPair.md#frag-cd291774), [`RealPlace.HasSchurBound`](53-RealPlace.HasSchurBound.md#frag-c2c54f64), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`HasLocalBounds`](55-HasLocalBounds.md#frag-f8e27bee)</sub>
+<sub>`frag:8107fc94` · L1108–1148 · uses [`FullOrCut`](56-FullOrCut-and-1-more.md#frag-af3c2b76), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`U`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`IsCutPair`](58-IsCutPair.md#frag-cd291774), [`RealPlace.HasSchurBound`](53-RealPlace.HasSchurBound.md#frag-c2c54f64), [`Shape.r`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-e5cfe6cc), [`HasLocalBounds`](55-HasLocalBounds.md#frag-f8e27bee)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

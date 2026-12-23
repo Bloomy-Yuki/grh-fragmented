@@ -38,13 +38,16 @@ content_hash: b9de4cb8c817
 
 **Depends on:**
 - [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`LandsIn`](../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`IsSectionLift`, `coordSection`](03-IsSectionLift-and-2-more.md#frag-8dead5ab)
+- [`IsLinearSystem`](../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`mul`, `pull`, `IsSection`, `IsFrame`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`isSection_val`, `coordSection_val`](04-coordSection_val-and-1-more.md#frag-cf4fa182)
 - [`PointFn.IsRegularOn`](../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`exists_isPullbackVia`](08-exists_isPullbackVia.md#frag-12eabcc8)
 - [`H0_ext`](05-H0_ext.md#frag-108ec4b9)
+- [`ext_of_dominant`](../../General/Geometry/LineBundles.lean/27-ext_of_dominant.md#frag-c4af13d8) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
 - [`Variety.exists_isThetaStructure`](../ThetaModuli/FamilyFromPoints.lean/22-Variety.exists_isThetaStructure.md#frag-02aee4d4) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
@@ -71,7 +74,7 @@ lemma exists_isSectionLift_coordSection {s : ι → N.H0 R}
     ∃ Φ : L.H0 R →ₗ[R] N.H0 R,
       IsSectionLift N L F.left Φ ∧ ∀ j : ι, Φ (coordSection h j) = s j := by
 ```
-<sub>`frag:0fd03e4b` · L211–221 · uses [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`LandsIn`](../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`IsSectionLift`](03-IsSectionLift-and-2-more.md#frag-8dead5ab), [`coordSection`](03-IsSectionLift-and-2-more.md#frag-c866a1c5)</sub>
+<sub>`frag:0fd03e4b` · L211–221 · uses [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`LandsIn`](../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-a65e5dca), [`IsSectionLift`](03-IsSectionLift-and-2-more.md#frag-8dead5ab), [`coordSection`](03-IsSectionLift-and-2-more.md#frag-c866a1c5), [`IsLinearSystem`](../../General/Geometry/ProjectiveSpace.lean/12-IsLinearSystem.md#frag-2dbe73af)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -104,7 +107,7 @@ TODO(agent): one line saying what this block is.
   intro a B t ht hta
   rw [hΦ_eq (coordSection h j) i a B t ht hta, coordSection_val, ((hs i a B t ht hta).2 j).symm]
 ```
-<sub>`frag:79b1415b` · L223–235 · uses [`mul`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c), [`pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`IsSection`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`isSection_val`](04-coordSection_val-and-1-more.md#frag-cf4fa182), [`PointFn.IsRegularOn`](../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8), [`IsFrame`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-9d63ea3f), [`exists_isPullbackVia`](08-exists_isPullbackVia.md#frag-12eabcc8), [`H0_ext`](05-H0_ext.md#frag-108ec4b9) +2 more</sub>
+<sub>`frag:79b1415b` · L223–235 · uses [`mul`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1e13489c), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`pull`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-adda6357), [`IsSection`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-1788bbf2), [`isSection_val`](04-coordSection_val-and-1-more.md#frag-cf4fa182), [`PointFn.IsRegularOn`](../../General/Geometry/LineBundles.lean/04-PointFn.IsRegularOn-and-1-more.md#frag-f6c99eb8), [`IsFrame`](../../General/Geometry/LineBundles.lean/07-PointFn.pull-and-8-more.md#frag-9d63ea3f), [`exists_isPullbackVia`](08-exists_isPullbackVia.md#frag-12eabcc8) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

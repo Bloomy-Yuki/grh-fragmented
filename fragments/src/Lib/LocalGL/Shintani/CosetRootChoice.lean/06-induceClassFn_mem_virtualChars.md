@@ -45,6 +45,7 @@ content_hash: f9cfaed6be8c
 - [`isIrreducibleChar_and_mem_virtualChars_and_exists_mul`](../../../General/Groups/CharacterTheory.lean/39-isIrreducibleChar_and_mem_virtualChars_and_exists_mul.md#frag-1a80c5fa) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`classInner_induceClassFn_of_surjective`](05-classInner_induceClassFn_of_surjective.md#frag-63ec56c5)
 - [`IsChar.isClassFunction`, `IsChar.comp`](../../../General/Groups/CharacterTheory.lean/09-isChar_zero-and-6-more.md#frag-eb36f707) · `src/Lib/General/Groups/CharacterTheory.lean`
+- [`IsChar.exists_classInner_eq`](../../../General/Groups/CharacterTheory.lean/16-IsChar.exists_classInner_eq.md#frag-3c7df94f) · `src/Lib/General/Groups/CharacterTheory.lean`
 
 **Used by:**
 - [`Lift.mul`](../CosetDescent.lean/17-Lift.mul.md#frag-1d955843) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
@@ -105,7 +106,7 @@ TODO(agent): one line saying what this block is.
   rw [classInner_induceClassFn_of_surjective h_surj hχ.isClassFunction]
   exact (hχ.comp ρ).exists_classInner_eq h_virtual
 ```
-<sub>`frag:2807274e` · L158–176 · uses [`induceClassFn`](02-DescendsOnCoset-and-2-more.md#frag-6a65dedc), [`conjCount`](02-DescendsOnCoset-and-2-more.md#frag-a373f32d), [`conjCount_conj`](04-conjCount_conj.md#frag-733341f5), [`isClassFunction_of_mem_virtualChars`](../../../General/Groups/CharacterTheory.lean/18-isClassFunction_of_mem_virtualChars.md#frag-08e5856a), [`classInner`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-87677f1e), [`finMean_equiv`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-5b0faccb), [`isIrreducibleChar_and_mem_virtualChars_and_exists_mul`](../../../General/Groups/CharacterTheory.lean/39-isIrreducibleChar_and_mem_virtualChars_and_exists_mul.md#frag-1a80c5fa), [`IsChar`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-630a779a) +3 more</sub>
+<sub>`frag:2807274e` · L158–176 · uses [`induceClassFn`](02-DescendsOnCoset-and-2-more.md#frag-6a65dedc), [`conjCount`](02-DescendsOnCoset-and-2-more.md#frag-a373f32d), [`conjCount_conj`](04-conjCount_conj.md#frag-733341f5), [`isClassFunction_of_mem_virtualChars`](../../../General/Groups/CharacterTheory.lean/18-isClassFunction_of_mem_virtualChars.md#frag-08e5856a), [`classInner`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-87677f1e), [`finMean_equiv`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-5b0faccb), [`isIrreducibleChar_and_mem_virtualChars_and_exists_mul`](../../../General/Groups/CharacterTheory.lean/39-isIrreducibleChar_and_mem_virtualChars_and_exists_mul.md#frag-1a80c5fa), [`IsChar`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-630a779a) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

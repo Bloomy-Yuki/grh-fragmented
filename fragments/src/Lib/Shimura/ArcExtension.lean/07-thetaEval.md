@@ -38,6 +38,8 @@ content_hash: 378d21d62b47
 **Depends on:**
 - [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f) · `src/Lib/General/Geometry/LineBundles.lean`
+- [`ThetaTori.LatticeForm`](../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 - [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e) · `src/Lib/General/Geometry/LineBundles.lean`
 - [`thetaChart`](05-thetaChart.md#frag-5f2d8743)
 - [`H0_smul`](../ThetaGroup.lean/06-H0_smul-and-1-more.md#frag-4ad33df7) · `src/Lib/Shimura/ThetaGroup.lean`
@@ -71,7 +73,7 @@ noncomputable def thetaEval (h : HasThetaCoords Λ (atGeneric s) L B χ θ) : L.
       map_add' := by simp
       map_smul' := by simp [H0_smul, atGeneric, ValuativeArc.genericPt_eq, Algebra.smul_def] }
 ```
-<sub>`frag:357482b5` · L160–167 · uses [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582), [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`thetaChart`](05-thetaChart.md#frag-5f2d8743), [`H0_smul`](../ThetaGroup.lean/06-H0_smul-and-1-more.md#frag-4ad33df7), [`ValuativeArc`](../Uniformisation/HolomorphicFamilies.lean/02-ValuativeArc.md#frag-b89c4b85)</sub>
+<sub>`frag:357482b5` · L160–167 · uses [`HasThetaCoords`](../Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582), [`atGeneric`](../Uniformisation/HolomorphicFamilies.lean/06-atGeneric.md#frag-51ef456b), [`LineBundle`](../../General/Geometry/LineBundles.lean/06-LineBundle.md#frag-b1f0541f), [`ThetaTori.LatticeForm`](../ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-b86bc1b1), [`H0`](../../General/Geometry/LineBundles.lean/08-H0.md#frag-1141e97e), [`thetaChart`](05-thetaChart.md#frag-5f2d8743), [`H0_smul`](../ThetaGroup.lean/06-H0_smul-and-1-more.md#frag-4ad33df7), [`ValuativeArc`](../Uniformisation/HolomorphicFamilies.lean/02-ValuativeArc.md#frag-b89c4b85)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

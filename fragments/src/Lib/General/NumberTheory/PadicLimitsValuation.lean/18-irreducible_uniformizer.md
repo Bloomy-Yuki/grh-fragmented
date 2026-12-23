@@ -36,6 +36,7 @@ content_hash: c6f61dd8e047
 **Source:** [`src/Lib/General/NumberTheory/PadicLimitsValuation.lean` L326–327](../../../../../../src/Lib/General/NumberTheory/PadicLimitsValuation.lean#L326-L327) · **File overview:** [PadicLimitsValuation.lean](README.md)
 
 **Depends on:**
+- [`CoeffRing`](../CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 - [`uniformizer`](17-uniformizer.md#frag-2a8c661c)
 
 **Used by:**
@@ -54,7 +55,7 @@ content_hash: c6f61dd8e047
 variable (O) in
 lemma irreducible_uniformizer : Irreducible O.uniformizer := (exists_irreducible O).choose_spec
 ```
-<sub>`frag:e312a135` · L326–327 · uses [`uniformizer`](17-uniformizer.md#frag-2a8c661c)</sub>
+<sub>`frag:e312a135` · L326–327 · uses [`CoeffRing`](../CoefficientRings.lean/07-CoeffRing-and-1-more.md#frag-6781965f), [`uniformizer`](17-uniformizer.md#frag-2a8c661c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

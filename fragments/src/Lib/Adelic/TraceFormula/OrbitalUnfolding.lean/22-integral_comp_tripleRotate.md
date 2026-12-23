@@ -37,6 +37,7 @@ content_hash: ad6ca8aafd4f
 
 **Depends on:**
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`, `GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`tripleMeasure`, `tripleRotate`](20-tripleMeasure-and-2-more.md#frag-30c25731)
 - [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -72,7 +73,7 @@ lemma integral_comp_tripleRotate {γ : U V.J} {f : G E s × GInf E s × GInf E s
     ∫ p : G E s × GInf E s × GInf E s, f (V.tripleRotate γ p) ∂V.tripleMeasure γ =
       ∫ p : G E s × GInf E s × GInf E s, f p ∂V.tripleMeasure γ := by
 ```
-<sub>`frag:e81f0a1f` · L556–569 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`tripleMeasure`](20-tripleMeasure-and-2-more.md#frag-30c25731), [`tripleRotate`](20-tripleMeasure-and-2-more.md#frag-f5fc45c4), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a)</sub>
+<sub>`frag:e81f0a1f` · L556–569 · uses [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`tripleMeasure`](20-tripleMeasure-and-2-more.md#frag-30c25731), [`tripleRotate`](20-tripleMeasure-and-2-more.md#frag-f5fc45c4), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +118,7 @@ TODO(agent): one line saying what this block is.
     _ = ∫ x, ∫ q, f (x, q) ∂μ ∂ν := integral_integral_skew_product hT hf (by fun_prop)
     _ = ∫ p, f p ∂V.tripleMeasure γ := (integral_prod _ hf).symm
 ```
-<sub>`frag:4fb49ce6` · L571–595 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`tripleRotate`](20-tripleMeasure-and-2-more.md#frag-f5fc45c4), [`conj_ratEmbed_mul`](09-polyTerm_charpoly-and-3-more.md#frag-9c032694), [`tripleMeasure`](20-tripleMeasure-and-2-more.md#frag-30c25731), [`New.identDistrib_orbitMeasure_mul_right`](../../QuotientMeasure/Basic.lean/27-New.identDistrib_orbitMeasure_mul_right.md#frag-adf9c6bc), [`integral_integral_skew_product`](../../../General/Measure/IdempotentKernel.lean/09-integral_integral_skew_product.md#frag-073d5259)</sub>
+<sub>`frag:4fb49ce6` · L571–595 · uses [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ratEmbed`](../../Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-6053fb6a), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`GInf`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-1e8ddc8a), [`tripleRotate`](20-tripleMeasure-and-2-more.md#frag-f5fc45c4), [`conj_ratEmbed_mul`](09-polyTerm_charpoly-and-3-more.md#frag-9c032694), [`tripleMeasure`](20-tripleMeasure-and-2-more.md#frag-30c25731), [`New.identDistrib_orbitMeasure_mul_right`](../../QuotientMeasure/Basic.lean/27-New.identDistrib_orbitMeasure_mul_right.md#frag-adf9c6bc) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

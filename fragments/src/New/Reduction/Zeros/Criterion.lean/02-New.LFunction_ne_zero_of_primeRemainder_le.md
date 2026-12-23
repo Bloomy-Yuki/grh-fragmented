@@ -50,6 +50,7 @@ with $\beta\gt\tfrac12$, then no $L(s,\psi)$ with $\psi$ mod $q_0$ has a zero $s
 - [`isPolar_primeRemainder`](../PrimeError.lean/20-isPolar_primeRemainder.md#frag-cdb438c4) · `src/New/Reduction/Zeros/PrimeError.lean`
 - [`analyticOrderNatAt_entireL_eq_zero_iff`](../../../../Lib/Analytic/EntireLFunction.lean/10-tendsto_sub_mul_of_continuousAt-and-2-more.md#frag-13416a76) · `src/Lib/Analytic/EntireLFunction.lean`
 - [`entireL_ne_zero`](../../../../Lib/Analytic/EntireLFunction.lean/08-entireL_ne_zero.md#frag-835e7d96) · `src/Lib/Analytic/EntireLFunction.lean`
+- [`IsPolar.landau`](../../../../Lib/Analytic/Landau.lean/08-IsPolar.landau.md#frag-e052b48b) · `src/Lib/Analytic/Landau.lean`
 
 **Used by:**
 - [`grh`](../../OneSidedBound.lean/10-grh.md#frag-bab99dec) · `src/New/Reduction/OneSidedBound.lean`
@@ -147,7 +148,7 @@ Proof by Landau's lemma.
     exact right_ne_zero_of_mul h_entire
   · exact h_entire
 ```
-<sub>`frag:2ad71cf0` · L47–95 · uses [`entireL`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-7fc41bb9), [`quadTwist`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-e92afe68), [`exists_entireL_quadTwist_ne_zero`](../../../../Lib/Analytic/QuadraticTwist.lean/29-exists_entireL_quadTwist_ne_zero.md#frag-dd248f6f), [`IsPolar`](../../../../Lib/Analytic/EntireLFunction.lean/04-IsPolar.md#frag-5602bad9), [`primeRemainder`](../PrimeError.lean/02-lambdaKResidueClass-and-3-more.md#frag-815c7f21), [`isPolar_primeRemainder`](../PrimeError.lean/20-isPolar_primeRemainder.md#frag-cdb438c4), [`analyticOrderNatAt_entireL_eq_zero_iff`](../../../../Lib/Analytic/EntireLFunction.lean/10-tendsto_sub_mul_of_continuousAt-and-2-more.md#frag-13416a76), [`entireL_ne_zero`](../../../../Lib/Analytic/EntireLFunction.lean/08-entireL_ne_zero.md#frag-835e7d96)</sub>
+<sub>`frag:2ad71cf0` · L47–95 · uses [`entireL`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-7fc41bb9), [`quadTwist`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/04-quadTwist-and-2-more.md#frag-e92afe68), [`exists_entireL_quadTwist_ne_zero`](../../../../Lib/Analytic/QuadraticTwist.lean/29-exists_entireL_quadTwist_ne_zero.md#frag-dd248f6f), [`IsPolar`](../../../../Lib/Analytic/EntireLFunction.lean/04-IsPolar.md#frag-5602bad9), [`primeRemainder`](../PrimeError.lean/02-lambdaKResidueClass-and-3-more.md#frag-815c7f21), [`isPolar_primeRemainder`](../PrimeError.lean/20-isPolar_primeRemainder.md#frag-cdb438c4), [`analyticOrderNatAt_entireL_eq_zero_iff`](../../../../Lib/Analytic/EntireLFunction.lean/10-tendsto_sub_mul_of_continuousAt-and-2-more.md#frag-13416a76), [`entireL_ne_zero`](../../../../Lib/Analytic/EntireLFunction.lean/08-entireL_ne_zero.md#frag-835e7d96) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

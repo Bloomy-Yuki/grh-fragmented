@@ -36,6 +36,7 @@ content_hash: 9f1c53474a7f
 **Source:** [`src/Lib/PadicHodge/Crystalline/Basic.lean` L701–712](../../../../../../src/Lib/PadicHodge/Crystalline/Basic.lean#L701-L712) · **File overview:** [Basic.lean](README.md)
 
 **Depends on:**
+- [`OverGp`](02-OverGp.md#frag-ff0646e8)
 - [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 - [`IsPotentiallyCrystalline`](10-Dpcris-and-3-more.md#frag-7b703fd0)
 - [`nearOne`](08-fragment-and-1-more.md#frag-eb0b93f2)
@@ -67,7 +68,7 @@ lemma IsPotentiallyCrystalline.comp {h_open : Fact (IsOpen ((𝒥.toGp.comp φ).
 
 end Admissible
 ```
-<sub>`frag:02aef8ea` · L701–712 · uses [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`IsPotentiallyCrystalline`](10-Dpcris-and-3-more.md#frag-7b703fd0), [`nearOne`](08-fragment-and-1-more.md#frag-eb0b93f2), [`isAdmissible_comp_iff`](39-IsCrystalline.isPotentiallyCrystalline-and-2-more.md#frag-e6379872)</sub>
+<sub>`frag:02aef8ea` · L701–712 · uses [`OverGp`](02-OverGp.md#frag-ff0646e8), [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a), [`IsPotentiallyCrystalline`](10-Dpcris-and-3-more.md#frag-7b703fd0), [`nearOne`](08-fragment-and-1-more.md#frag-eb0b93f2), [`isAdmissible_comp_iff`](39-IsCrystalline.isPotentiallyCrystalline-and-2-more.md#frag-e6379872)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

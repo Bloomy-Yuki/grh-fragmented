@@ -39,6 +39,8 @@ content_hash: 3d904b81fced
 - [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`IsChosen`, `ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`exists_piM_mul_star_eq_levelPrime_mul_coprime`](../../../Derivatives/Field/ChosenPlaces.lean/04-exists_piM_mul_star_eq_levelPrime_mul_coprime.md#frag-31667f89) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`star_mem_iff_notMem`](../../../Derivatives/Field/WeilData.lean/03-star_mem_iff_notMem.md#frag-329b160d) · `src/New/Derivatives/Field/WeilData.lean`
@@ -79,7 +81,7 @@ lemma isChosen_star_iff {i : Fin 2} {w : FinPlace D.E} (hw : ↑(D.levelPrime i)
   obtain ⟨c, h_norm, h_coprime⟩ := D.exists_piM_mul_star_eq_levelPrime_mul_coprime (i := i)
   exact star_mem_iff_notMem (levelPrime_modEq_one D i) hw h_norm h_coprime
 ```
-<sub>`frag:0d8924e0` · L506–512 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`exists_piM_mul_star_eq_levelPrime_mul_coprime`](../../../Derivatives/Field/ChosenPlaces.lean/04-exists_piM_mul_star_eq_levelPrime_mul_coprime.md#frag-31667f89), [`star_mem_iff_notMem`](../../../Derivatives/Field/WeilData.lean/03-star_mem_iff_notMem.md#frag-329b160d), [`levelPrime_modEq_one`](../../../Reduction/Data/Magnitudes.lean/05-cast_a-and-9-more.md#frag-fe700ec4)</sub>
+<sub>`frag:0d8924e0` · L506–512 · uses [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13), [`exists_piM_mul_star_eq_levelPrime_mul_coprime`](../../../Derivatives/Field/ChosenPlaces.lean/04-exists_piM_mul_star_eq_levelPrime_mul_coprime.md#frag-31667f89), [`star_mem_iff_notMem`](../../../Derivatives/Field/WeilData.lean/03-star_mem_iff_notMem.md#frag-329b160d) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -108,7 +110,7 @@ lemma card_GL_dvd_chosenGroupOrder (hn : Fintype.card n ≤ D.r * D.t) :
   obtain ⟨u⟩ : Nonempty (n ↪ Fin (D.r * D.t)) := nonempty_of_card_le (by simpa)
   exact card_dvd_of_injective (.piMap fun _ ↦ extendGL u) (.piMap fun _ ↦ extendGL_injective u)
 ```
-<sub>`frag:ffc7f907` · L515–523 · uses [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`chosenPlace`](../LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-d3217e5a), [`chosenGroupOrder`](21-chosenGroupOrder.md#frag-32a0cd4b), [`extendGL`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/06-extendGL.md#frag-3c92c39c), [`extendGL_injective`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/07-extendGL_mul_inclMatrix-and-5-more.md#frag-e174b224)</sub>
+<sub>`frag:ffc7f907` · L515–523 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc), [`ChosenPlace`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-354a51d7), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`chosenPlace`](../LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-d3217e5a), [`chosenGroupOrder`](21-chosenGroupOrder.md#frag-32a0cd4b), [`extendGL`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/06-extendGL.md#frag-3c92c39c) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

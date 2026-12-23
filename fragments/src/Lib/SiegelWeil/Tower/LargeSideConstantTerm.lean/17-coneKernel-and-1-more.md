@@ -36,13 +36,15 @@ content_hash: a145d5d13059
 **Source:** [`src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean` L454–466](../../../../../../src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean#L454-L466) · **File overview:** [LargeSideConstantTerm.lean](README.md)
 
 **Depends on:**
+- [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`stdKernelForm`](14-stdKernelForm.md#frag-8ac4dfdb)
-- [`coneIntegrand`](../RealConeIntegral.lean/04-coneIntegrand-and-2-more.md#frag-0faa9994) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
 - [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`coneIntegrand`](../RealConeIntegral.lean/04-coneIntegrand-and-2-more.md#frag-0faa9994) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
+- [`Space.Splitting`](../../../Weil/MixedModel/IsotropicSplitting.lean/14-Space.Splitting.md#frag-d8ac6bca) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`principalAdeleUnits`](../PrincipalIdeles.lean/02-principalAdeleUnits.md#frag-fae45d7a) · `src/Lib/SiegelWeil/Tower/PrincipalIdeles.lean`
 - [`Space.quotMeasure`](../../../Adelic/Reduction/FiniteVolume.lean/12-Space.quotMeasure.md#frag-9f1a0595) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
@@ -77,7 +79,7 @@ def coneKernel (σ : b ⊕ r ≃ n) (v : PairFock E s' t') (y : Matrix b n (LocP
     (g : G E s) (β : Bool) (x : ℝ) (p : G E t × maxCompact E t' × (InfinitePlace E → ℂ)ˣ) : ℂ :=
   stdKernelForm 𝔠 W V σ y g p.1 (coneIntegrand A X μ β x v p.2)
 ```
-<sub>`frag:6eabb009` · L454–459 · uses [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`stdKernelForm`](14-stdKernelForm.md#frag-8ac4dfdb), [`coneIntegrand`](../RealConeIntegral.lean/04-coneIntegrand-and-2-more.md#frag-0faa9994)</sub>
+<sub>`frag:6eabb009` · L454–459 · uses [`SplitTameChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/08-SplitTameChar.md#frag-65f2d66b), [`PairFock`](../../../Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`LocProd`](../../../Adelic/Adeles/LocalFactors.lean/21-HasIntegralConductor-and-1-more.md#frag-94693fcb), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`New.maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/02-New.maxCompact.md#frag-11addb37), [`stdKernelForm`](14-stdKernelForm.md#frag-8ac4dfdb), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`coneIntegrand`](../RealConeIntegral.lean/04-coneIntegrand-and-2-more.md#frag-0faa9994) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

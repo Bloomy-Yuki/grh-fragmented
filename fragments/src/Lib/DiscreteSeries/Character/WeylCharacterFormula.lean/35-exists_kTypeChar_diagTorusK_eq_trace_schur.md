@@ -37,6 +37,7 @@ content_hash: 2833dc4f5cb2
 **Source:** [`src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean` L730–756](../../../../../../src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean#L730-L756) · **File overview:** [WeylCharacterFormula.lean](README.md)
 
 **Depends on:**
+- [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`diagramWeight`](../../../GLn/SchurModule/Basic.lean/02-borelMul-and-9-more.md#frag-59c1a71c) · `src/Lib/GLn/SchurModule/Basic.lean`
 - [`_root_.New.HCParam.kTypeChar`](28-_root_.New.HCParam.kTypeChar.md#frag-d0daa460)
@@ -74,7 +75,7 @@ lemma exists_kTypeChar_diagTorusK_eq_trace_schur (hl : l.Injective) (hν : IsKDo
         (∏ τ : ℤˣ, ∏ a : {i : n // ε i = τ}, (x a : ℂ) ^ e τ) *
           (schur κ fun τ : ℤˣ ↦ diagonal fun a : {i : n // ε i = τ} ↦ (x a : ℂ)).trace := by
 ```
-<sub>`frag:70bf4991` · L730–743 · uses [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`diagramWeight`](../../../GLn/SchurModule/Basic.lean/02-borelMul-and-9-more.md#frag-59c1a71c), [`_root_.New.HCParam.kTypeChar`](28-_root_.New.HCParam.kTypeChar.md#frag-d0daa460), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758)</sub>
+<sub>`frag:70bf4991` · L730–743 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsKDominant`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`diagramWeight`](../../../GLn/SchurModule/Basic.lean/02-borelMul-and-9-more.md#frag-59c1a71c), [`_root_.New.HCParam.kTypeChar`](28-_root_.New.HCParam.kTypeChar.md#frag-d0daa460), [`diagTorusK`](../../Holomorphic/MaximalCompactMinors.lean/08-diagTorusK.md#frag-c7ca2758)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -106,7 +107,7 @@ TODO(agent): one line saying what this block is.
   exact ⟨q, κ, e, hq, hν_q, kTypeChar_diagTorusK_eq_trace_schur
     (fun τ ↦ (q τ).symm.trans Fin.revPerm) fun τ i ↦ by simpa using hν_q τ ((q τ).symm i)⟩
 ```
-<sub>`frag:53177eaf` · L745–756 · uses [`exists_equiv_fin_lt_iff`](../../FlenstedJensen/CasimirEigenfunction.lean/32-New.continuous_dsCoeff-and-1-more.md#frag-ec5215b5), [`exists_eq_const_add_partition`](30-exists_eq_const_add_partition.md#frag-44a96072), [`diagramWeight`](../../../GLn/SchurModule/Basic.lean/02-borelMul-and-9-more.md#frag-59c1a71c), [`kTypeChar_diagTorusK_eq_trace_schur`](32-kTypeChar_diagTorusK_eq_trace_schur.md#frag-1cf213ca)</sub>
+<sub>`frag:53177eaf` · L745–756 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`exists_equiv_fin_lt_iff`](../../FlenstedJensen/CasimirEigenfunction.lean/32-New.continuous_dsCoeff-and-1-more.md#frag-ec5215b5), [`exists_eq_const_add_partition`](30-exists_eq_const_add_partition.md#frag-44a96072), [`diagramWeight`](../../../GLn/SchurModule/Basic.lean/02-borelMul-and-9-more.md#frag-59c1a71c), [`kTypeChar_diagTorusK_eq_trace_schur`](32-kTypeChar_diagTorusK_eq_trace_schur.md#frag-1cf213ca)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

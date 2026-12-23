@@ -38,7 +38,11 @@ content_hash: 2343704fe405
 **Depends on:**
 - [`IsKDominant`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`orderW`, `kernelWeight`](16-orderW-and-2-more.md#frag-b34003e6)
+- [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`kernelWeight_of_eq_one`, `kernelWeight_of_eq_neg_one`](17-kernelWeight_of_eq_one-and-5-more.md#frag-5cd657bf)
 - [`untwistedDescentPair`](09-PadIndex-and-9-more.md#frag-4e1ec647)
 
@@ -62,7 +66,7 @@ is `K`-dominant for the order `orderW j`. That is, on basis vectors of one sign 
 decreases weakly along this order. -/
 lemma isKDominant_kernelWeight : IsKDominant (D.signsW j) (orderW j) (kernelWeight j τ) := by
 ```
-<sub>`frag:67cce4aa` · L624–627 · uses [`IsKDominant`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`orderW`](16-orderW-and-2-more.md#frag-b34003e6), [`kernelWeight`](16-orderW-and-2-more.md#frag-e4b8db3c)</sub>
+<sub>`frag:67cce4aa` · L624–627 · uses [`IsKDominant`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-b08c2542), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`orderW`](16-orderW-and-2-more.md#frag-b34003e6), [`kernelWeight`](16-orderW-and-2-more.md#frag-e4b8db3c), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +96,7 @@ TODO(agent): one line saying what this block is.
     rw [kernelWeight_of_eq_neg_one j τ neg, kernelWeight_of_eq_neg_one j τ (h_sign.trans neg)]
     gcongr
 ```
-<sub>`frag:0293bae3` · L629–638 · uses [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`kernelWeight_of_eq_one`](17-kernelWeight_of_eq_one-and-5-more.md#frag-5cd657bf), [`untwistedDescentPair`](09-PadIndex-and-9-more.md#frag-4e1ec647), [`orderW`](16-orderW-and-2-more.md#frag-b34003e6), [`kernelWeight_of_eq_neg_one`](17-kernelWeight_of_eq_one-and-5-more.md#frag-3b691af1)</sub>
+<sub>`frag:0293bae3` · L629–638 · uses [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`kernelWeight_of_eq_one`](17-kernelWeight_of_eq_one-and-5-more.md#frag-5cd657bf), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`untwistedDescentPair`](09-PadIndex-and-9-more.md#frag-4e1ec647), [`orderW`](16-orderW-and-2-more.md#frag-b34003e6) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

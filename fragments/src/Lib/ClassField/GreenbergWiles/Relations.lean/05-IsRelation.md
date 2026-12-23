@@ -37,6 +37,8 @@ content_hash: 2bfc57bdd7cf
 
 **Depends on:**
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
+- [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`inertiaAbove`](../../Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`SplitPrime`](02-SplitPrime.md#frag-066aadda)
 - [`cocycles`](04-cocycles-and-1-more.md#frag-823ec41b)
@@ -46,6 +48,8 @@ content_hash: 2bfc57bdd7cf
 - [`mem_relations`](07-mem_relations.md#frag-aa2cb9c4)
 - [`finite_relations`](08-finite_relations.md#frag-7f6df0ff)
 - [`isRelation_ite_form`](16-isRelation_ite_form.md#frag-eee83392)
+- [`IsKummerMap.hasKummerType`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/32-IsKummerMap.hasKummerType.md#frag-5ff3ab72) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
+- [`IsKummerMap.sum_eq_zero`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/36-IsKummerMap.sum_eq_zero.md#frag-bec0046a) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 <!-- /frag:links -->
 
 <a id="frag-56dd6625"></a>
@@ -80,7 +84,7 @@ structure IsRelation (T : Finset (FinPlace K)) (y : Gal(Ω/K) → CharacterModul
     ∀ z ∈ D.cocycles (Set.range fun j : J ↦ (p j).prime),
       ∑ j : J, y (p j).frob (z (p j).tameGenerator) = 0
 ```
-<sub>`frag:56dd6625` · L123–144 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`inertiaAbove`](../../Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`SplitPrime`](02-SplitPrime.md#frag-066aadda), [`cocycles`](04-cocycles-and-1-more.md#frag-823ec41b)</sub>
+<sub>`frag:56dd6625` · L123–144 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618), [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`inertiaAbove`](../../Local/ArtinMap.lean/11-inertiaAbove.md#frag-c97654eb), [`SplitPrime`](02-SplitPrime.md#frag-066aadda), [`cocycles`](04-cocycles-and-1-more.md#frag-823ec41b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

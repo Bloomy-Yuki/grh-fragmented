@@ -38,7 +38,7 @@ content_hash: c735691e8dc6
 
 **Depends on:**
 - [`PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef)
-- [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`ClosurePlace`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`GaloisRep.InducesPlace`](../../../ClassField/Places/DecompositionCompletion.lean/10-GaloisRep.InducesPlace.md#frag-a29a8472) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`decompComap`](11-decompComap.md#frag-c1154537)
 - [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
@@ -67,7 +67,7 @@ private lemma PadicPlaceEmbedding.inducesPlace_comp (L : PadicPlaceEmbedding E A
     InducesPlace E' (A.comap c.toRingHom) (L.e.comp c.toRingHom)
       (L.toGp.comp (decompComap c hφ)) := by
 ```
-<sub>`frag:d5280664` · L297–303 · uses [`PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`GaloisRep.InducesPlace`](../../../ClassField/Places/DecompositionCompletion.lean/10-GaloisRep.InducesPlace.md#frag-a29a8472), [`decompComap`](11-decompComap.md#frag-c1154537)</sub>
+<sub>`frag:d5280664` · L297–303 · uses [`PadicPlaceEmbedding`](02-_root_.New.GalRep-and-5-more.md#frag-9a03f1ef), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`GaloisRep.InducesPlace`](../../../ClassField/Places/DecompositionCompletion.lean/10-GaloisRep.InducesPlace.md#frag-a29a8472), [`decompComap`](11-decompComap.md#frag-c1154537)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +100,7 @@ TODO(agent): one line saying what this block is.
     _ = L.e ((decompComap c hφ g).val • c x) := congrArg L.e (hφ g x).symm
     _ = L.toGp (decompComap c hφ g) (L.e (c x)) := (h_e_equivariant _ (c x)).symm
 ```
-<sub>`frag:ae28b583` · L305–317 · uses [`GaloisRep.InducesPlace`](../../../ClassField/Places/DecompositionCompletion.lean/10-GaloisRep.InducesPlace.md#frag-a29a8472), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`exists_inducesPlace`](../../../ClassField/Places/DecompositionCompletion.lean/12-exists_inducesPlace.md#frag-3e659f56), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`decompComap`](11-decompComap.md#frag-c1154537), [`denseRange_emb_padicAlgCl`](../../../ClassField/Places/DecompositionCompletion.lean/07-denseRange_emb_padicAlgCl.md#frag-14ce50d7)</sub>
+<sub>`frag:ae28b583` · L305–317 · uses [`GaloisRep.InducesPlace`](../../../ClassField/Places/DecompositionCompletion.lean/10-GaloisRep.InducesPlace.md#frag-a29a8472), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`exists_inducesPlace`](../../../ClassField/Places/DecompositionCompletion.lean/12-exists_inducesPlace.md#frag-3e659f56), [`decompComap`](11-decompComap.md#frag-c1154537), [`denseRange_emb_padicAlgCl`](../../../ClassField/Places/DecompositionCompletion.lean/07-denseRange_emb_padicAlgCl.md#frag-14ce50d7)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

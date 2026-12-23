@@ -37,8 +37,8 @@ content_hash: f12063964773
 **Source:** [`src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean` L391–400](../../../../../../src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean#L391-L400) · **File overview:** [OpenOrbitIntegral.lean](README.md)
 
 **Depends on:**
+- [`HCParam`, `compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsBorelMatrix`, `diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
-- [`compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-64577e40) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`paramAddRho`, `twoRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 - [`IsBorelMatrix.diag_ne_zero`](../../../General/LinearAlgebra/MinorProducts.lean/10-weightMinors_one-and-6-more.md#frag-75db2c06) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
 - [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
@@ -67,7 +67,7 @@ lemma diagChar_div_diagChar_eq_twoRho (hl : l.Injective) {b : Matrix n n ℂ}
   simp only [diagChar, ← prod_div_distrib, ← zpow_sub₀ (hb.diag_ne_zero hl _)]
   simp [HCParam.lowestKType, twoRho, paramAddRho]
 ```
-<sub>`frag:3df3fdf8` · L391–400 · uses [`IsBorelMatrix`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e), [`diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-6892a721), [`compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-64577e40), [`paramAddRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`twoRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-a30e80a4), [`IsBorelMatrix.diag_ne_zero`](../../../General/LinearAlgebra/MinorProducts.lean/10-weightMinors_one-and-6-more.md#frag-75db2c06), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6)</sub>
+<sub>`frag:3df3fdf8` · L391–400 · uses [`HCParam`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`IsBorelMatrix`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-8ae49b4e), [`diagChar`](../../FlenstedJensen/Defs.lean/18-diagChar-and-8-more.md#frag-6892a721), [`compactForm`](../../FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-64577e40), [`paramAddRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-d6b43685), [`twoRho`](../../FlenstedJensen/Defs.lean/04-weightMinors-and-9-more.md#frag-a30e80a4), [`IsBorelMatrix.diag_ne_zero`](../../../General/LinearAlgebra/MinorProducts.lean/10-weightMinors_one-and-6-more.md#frag-75db2c06), [`lowestKType`](../../FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

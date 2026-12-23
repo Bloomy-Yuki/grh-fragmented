@@ -44,6 +44,7 @@ $$\sum_l e(l)\log l\leq\delta\implies y\ \text{has index at most}\ \delta .$$
 - [`integers`](02-conj-and-2-more.md#frag-356d93b8)
 - [`ColengthDvd`](../Colength.lean/02-ColengthDvd.md#frag-2d07059e) · `src/New/Reduction/Lattices/Colength.lean`
 - [`integralVectors`](08-integralVectors.md#frag-b7d9485c)
+- [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d)
 - [`IndexLe`](10-IndexLe.md#frag-7586ec63)
 - [`inv_pow_le_norm_of_dvd`](03-conj_snd_apply-and-2-more.md#frag-1823ca7a)
 
@@ -74,7 +75,7 @@ lemma indexLe_of_colengthDvd {n : ℕ} {y : Fin n → V} {δ : ℝ} {e : ℕ →
         ((ι.prime : ℕ) ^ j)) :
     L.IndexLe y δ := by
 ```
-<sub>`frag:ccf215cd` · L202–214 · uses [`PrimePadicIso`](../Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`integers`](02-conj-and-2-more.md#frag-356d93b8), [`ColengthDvd`](../Colength.lean/02-ColengthDvd.md#frag-2d07059e), [`integralVectors`](08-integralVectors.md#frag-b7d9485c), [`IndexLe`](10-IndexLe.md#frag-7586ec63)</sub>
+<sub>`frag:ccf215cd` · L202–214 · uses [`PrimePadicIso`](../Heights.lean/02-PrimePadicIso.md#frag-a2b7b351), [`integers`](02-conj-and-2-more.md#frag-356d93b8), [`ColengthDvd`](../Colength.lean/02-ColengthDvd.md#frag-2d07059e), [`integralVectors`](08-integralVectors.md#frag-b7d9485c), [`TwistedLattice`](07-TwistedLattice.md#frag-ed7b945d), [`IndexLe`](10-IndexLe.md#frag-7586ec63)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

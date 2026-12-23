@@ -37,6 +37,7 @@ content_hash: 7addef08afb4
 
 **Depends on:**
 - [`vacuumFn`](../WeilData.lean/06-vacuumFn.md#frag-8520e30c) · `src/Lib/Weil/Construction/WeilData.lean`
+- [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`AddChar.map_sum_eq_prod`](../../../General/Analysis/FiniteFourier.lean/02-AddChar.map_sum_eq_prod.md#frag-d623fb5b) · `src/Lib/General/Analysis/FiniteFourier.lean`
 - [`_root_.Circle.coe_prod`](14-adelicSum_real_eq_realVec-and-1-more.md#frag-10f3654f)
 
@@ -64,7 +65,7 @@ lemma vacuumFn_eq_prod : vacuumFn x = ∏ i : n, vacuumFn fun _ : Unit ↦ x i :
 
 end New
 ```
-<sub>`frag:02630258` · L350–358 · uses [`vacuumFn`](../WeilData.lean/06-vacuumFn.md#frag-8520e30c), [`AddChar.map_sum_eq_prod`](../../../General/Analysis/FiniteFourier.lean/02-AddChar.map_sum_eq_prod.md#frag-d623fb5b), [`_root_.Circle.coe_prod`](14-adelicSum_real_eq_realVec-and-1-more.md#frag-10f3654f)</sub>
+<sub>`frag:02630258` · L350–358 · uses [`vacuumFn`](../WeilData.lean/06-vacuumFn.md#frag-8520e30c), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`AddChar.map_sum_eq_prod`](../../../General/Analysis/FiniteFourier.lean/02-AddChar.map_sum_eq_prod.md#frag-d623fb5b), [`_root_.Circle.coe_prod`](14-adelicSum_real_eq_realVec-and-1-more.md#frag-10f3654f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

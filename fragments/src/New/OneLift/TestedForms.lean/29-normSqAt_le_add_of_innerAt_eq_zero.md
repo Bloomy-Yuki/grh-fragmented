@@ -39,6 +39,7 @@ content_hash: a6b76daf1e0d
 **Depends on:**
 - [`WeilData`](../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`LevelForm.innerAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/25-LevelForm.innerAt.md#frag-c09dbd4c) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`normSqAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/37-normSqAt.md#frag-76109ed1) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`LevelForm.conj_innerAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/28-LevelForm.conj_innerAt.md#frag-ffc2798f) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
@@ -67,7 +68,7 @@ lemma normSqAt_le_add_of_innerAt_eq_zero {σ : ℂ ≃+* ℂ} {x z : O.FormV}
     simp [normSqAt_eq_re_innerAt, h_orth, h_orth']
   linarith [show 0 ≤ normSqAt x σ from finsum_nonneg fun c ↦ by simp [smul_nonneg]]
 ```
-<sub>`frag:83d4233f` · L591–599 · uses [`WeilData`](../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`LevelForm.innerAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/25-LevelForm.innerAt.md#frag-c09dbd4c), [`normSqAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/37-normSqAt.md#frag-76109ed1), [`LevelForm.conj_innerAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/28-LevelForm.conj_innerAt.md#frag-ffc2798f), [`normSqAt_eq_re_innerAt`](28-normSqAt_eq_re_innerAt.md#frag-e2518969)</sub>
+<sub>`frag:83d4233f` · L591–599 · uses [`WeilData`](../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551), [`FormV`](../../UpperBound/Objects/AuxiliaryPair.lean/16-levelChar-and-1-more.md#frag-54a8c574), [`DescentPair`](../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`LevelForm.innerAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/25-LevelForm.innerAt.md#frag-c09dbd4c), [`normSqAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/37-normSqAt.md#frag-76109ed1), [`LevelForm.conj_innerAt`](../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/28-LevelForm.conj_innerAt.md#frag-ffc2798f), [`normSqAt_eq_re_innerAt`](28-normSqAt_eq_re_innerAt.md#frag-e2518969)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

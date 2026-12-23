@@ -39,6 +39,8 @@ $$\#t\cdot\dim(\text{source})\leq 5\,d_T\log(1+2b^2),\qquad \dim\sum_{s\in t}s\m
 
 **Depends on:**
 - [`targetDim`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c55362ea) · `src/New/UpperBound/Objects/Rows.lean`
+- [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`chosenGL`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 - [`ramifiedSourceForms`](../../UpperBound/Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`b`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -75,7 +77,7 @@ end New.Data
 
 end
 ```
-<sub>`frag:b480b736` · L484–498 · uses [`targetDim`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c55362ea), [`chosenGL`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`ramifiedSourceForms`](../../UpperBound/Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7), [`b`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`normalizedPoincare`](11-seesawConst-and-3-more.md#frag-2e504d55), [`targetDim_pos`](23-targetDim_pos.md#frag-21a42569), [`exists_le_finrank_iSup_range_normalizedPoincare`](24-exists_le_finrank_iSup_range_normalizedPoincare.md#frag-46a6d043)</sub>
+<sub>`frag:b480b736` · L484–498 · uses [`targetDim`](../../UpperBound/Objects/Rows.lean/17-isStd_spaceY_last-and-6-more.md#frag-c55362ea), [`New.Data`](../Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`chosenGL`](../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-406b6884), [`ramifiedSourceForms`](../../UpperBound/Size/ShortColumns.lean/33-ramifiedSourceForms.md#frag-dbacd0b7), [`b`](../Data/AdmissibleData.lean/04-x-and-9-more.md#frag-fa50d049), [`normalizedPoincare`](11-seesawConst-and-3-more.md#frag-2e504d55), [`targetDim_pos`](23-targetDim_pos.md#frag-21a42569) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

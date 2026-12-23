@@ -38,8 +38,11 @@ content_hash: fec18b6eb893
 
 **Depends on:**
 - [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf)
+- [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 - [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8) · `src/Lib/PadicHodge/Kisin/KummerChartExistence.lean`
+- [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 - [`KillsCokernel`, `liftIdeal`](22-constantAt-and-2-more.md#frag-1312b14b)
 - [`exists_z_pow_mem_liftIdeal`](42-exists_z_pow_mem_liftIdeal.md#frag-d764aa0b)
 - [`p_pow_mul_z_pow_mem_liftIdeal_of_le`](39-p_pow_mul_z_pow_mem_liftIdeal_of_le.md#frag-864b7709)
@@ -71,7 +74,7 @@ lemma killsCokernel_of_isUnramified {S : PairingSide O} {i : Letter} (s t : ℕ)
     (h_jumps : ∀ j : Letter, ∀ u ∈ S.jumpSet j, u ≤ ↑((p - 3) * (s + t))) (h_unram : k.IsUnramified)
     (hp : 5 ≤ p) : S.KillsCokernel i s t := by
 ```
-<sub>`frag:ff6cbe16` · L1217–1224 · uses [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895), [`KillsCokernel`](22-constantAt-and-2-more.md#frag-1312b14b)</sub>
+<sub>`frag:ff6cbe16` · L1217–1224 · uses [`KummerChart.PairingSide`](02-KummerChart.PairingSide.md#frag-496ca9bf), [`Coeffs`](../../../../Lib/PadicHodge/Kisin/Modules.lean/06-Coeffs.md#frag-44653798), [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart.IsUnramified`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/13-KummerChart.differentBound-and-1-more.md#frag-bdd81895), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`KillsCokernel`](22-constantAt-and-2-more.md#frag-1312b14b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -128,7 +131,7 @@ TODO(agent): one line saying what this block is.
   grw [add_tsub_le_assoc]
   exact ⟨t.choose m, by ring⟩
 ```
-<sub>`frag:7cd15851` · L1226–1262 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`liftIdeal`](22-constantAt-and-2-more.md#frag-d4056902), [`exists_z_pow_mem_liftIdeal`](42-exists_z_pow_mem_liftIdeal.md#frag-d764aa0b), [`p_pow_mul_z_pow_mem_liftIdeal_of_le`](39-p_pow_mul_z_pow_mem_liftIdeal_of_le.md#frag-864b7709), [`liftIdeal_le_of_p_pow_mem`](25-liftIdeal_le_of_p_pow_mem.md#frag-d7ea6836)</sub>
+<sub>`frag:7cd15851` · L1226–1262 · uses [`Letter`](../../../../Lib/PadicHodge/Kisin/Modules.lean/05-Letter-and-5-more.md#frag-4adbc929), [`KummerChart`](../../../../Lib/PadicHodge/Kisin/KummerChartExistence.lean/11-KummerChart.md#frag-5bee81e8), [`GroupOverGp`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/03-GroupOverGp.md#frag-2c7fe28e), [`liftIdeal`](22-constantAt-and-2-more.md#frag-d4056902), [`exists_z_pow_mem_liftIdeal`](42-exists_z_pow_mem_liftIdeal.md#frag-d764aa0b), [`p_pow_mul_z_pow_mem_liftIdeal_of_le`](39-p_pow_mul_z_pow_mem_liftIdeal_of_le.md#frag-864b7709), [`liftIdeal_le_of_p_pow_mem`](25-liftIdeal_le_of_p_pow_mem.md#frag-d7ea6836)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

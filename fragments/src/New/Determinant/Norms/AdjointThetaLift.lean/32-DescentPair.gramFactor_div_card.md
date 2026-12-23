@@ -37,6 +37,7 @@ content_hash: b7cd5162bf9d
 
 **Depends on:**
 - [`DescentPair.gramFactor`](27-DescentPair.gramFactor.md#frag-7a66f5f5)
+- [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`DescentPair.chosenFactor`, `DescentPair.twistFactor`](29-DescentPair.twistFactor-and-1-more.md#frag-328b1aa8)
 - [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
@@ -46,8 +47,11 @@ content_hash: b7cd5162bf9d
 - [`card_ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 - [`DescentPair.stdLevelIndex_levelGroup_mul_card`](31-DescentPair.stdLevelIndex_levelGroup_mul_card.md#frag-c2e03cca)
+- [`FinPlace.one_lt_q`](../../../../Lib/Adelic/Adeles/Basic.lean/05-FinPlace.one_lt_q-and-5-more.md#frag-ce6d4d8c) · `src/Lib/Adelic/Adeles/Basic.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_inner_chain_eq`](../../Chain/NormOfChain.lean/10-exists_inner_chain_eq.md#frag-52b47981) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`exists_hasSum_inner_singleLift`](46-exists_hasSum_inner_singleLift.md#frag-4e97b381)
 <!-- /frag:links -->
 
 <a id="frag-c955b8eb"></a>
@@ -69,7 +73,7 @@ lemma DescentPair.gramFactor_div_card :
     O.gramFactor / card (n × r → (O.levelModulus 1).ResidueRing) = O.chosenFactor *
       O.twistFactor := by
 ```
-<sub>`frag:c955b8eb` · L709–717 · uses [`DescentPair.gramFactor`](27-DescentPair.gramFactor.md#frag-7a66f5f5), [`DescentPair.chosenFactor`](29-DescentPair.twistFactor-and-1-more.md#frag-328b1aa8), [`DescentPair.twistFactor`](29-DescentPair.twistFactor-and-1-more.md#frag-7e31f54b)</sub>
+<sub>`frag:c955b8eb` · L709–717 · uses [`DescentPair.gramFactor`](27-DescentPair.gramFactor.md#frag-7a66f5f5), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`DescentPair.chosenFactor`](29-DescentPair.twistFactor-and-1-more.md#frag-328b1aa8), [`DescentPair.twistFactor`](29-DescentPair.twistFactor-and-1-more.md#frag-7e31f54b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +123,7 @@ TODO(agent): one line saying what this block is.
 
 end AdjointOfClassSum
 ```
-<sub>`frag:e79b5019` · L719–748 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`cast_index_stabilizer_inclMatrix`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/18-cast_index_stabilizer_inclMatrix.md#frag-cfd6e219), [`card_ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793), [`placeAt`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/20-isConjApart_chosenPlace-and-4-more.md#frag-57d84d51) +4 more</sub>
+<sub>`frag:e79b5019` · L719–748 · uses [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`rankDiff`](../../../UpperBound/Objects/AuxiliaryPair.lean/24-rankDiff-and-1-more.md#frag-1359b43a), [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8), [`FinPlace.q`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7), [`cast_index_stabilizer_inclMatrix`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/18-cast_index_stabilizer_inclMatrix.md#frag-cfd6e219), [`card_ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

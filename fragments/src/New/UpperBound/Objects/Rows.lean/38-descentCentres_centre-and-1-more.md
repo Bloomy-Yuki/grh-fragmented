@@ -37,6 +37,8 @@ content_hash: b6adc640ff5d
 
 **Depends on:**
 - [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`descentCentres`](37-descentCentres.md#frag-bd6bc47d)
 - [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) · `src/New/Reduction/Data/AdmissibleData.lean`
@@ -64,7 +66,7 @@ lemma descentCentres_centre (τ : D.Φ) (j : D.LiftIndex) :
     (D.descentCentres τ j).centre (.inr (j - 1)) = -D.liftWeight j τ := by
   simp [descentCentres, gridCentres, Nat.sub_add_cancel j.prop.1]
 ```
-<sub>`frag:5b648da9` · L762–766 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`descentCentres`](37-descentCentres.md#frag-bd6bc47d), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`gridCentres`](../Parameters.lean/30-gridCentres-and-1-more.md#frag-e15cb84e)</sub>
+<sub>`frag:5b648da9` · L762–766 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`descentCentres`](37-descentCentres.md#frag-bd6bc47d), [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e), [`gridCentres`](../Parameters.lean/30-gridCentres-and-1-more.md#frag-e15cb84e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -89,7 +91,7 @@ lemma sign_descentCentres (τ : D.Φ) (j : D.LiftIndex) (y : ℤ) :
     (D.descentCentres τ j).sign (insert (.inr (j - 1)) ∅) y = 1 := by
   simp [CentreSystem.sign, descentCentres]
 ```
-<sub>`frag:00ecdbeb` · L769–773 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`descentCentres`](37-descentCentres.md#frag-bd6bc47d), [`sign`](../InsertBlock.lean/03-block-and-6-more.md#frag-fc7c0408)</sub>
+<sub>`frag:00ecdbeb` · L769–773 · uses [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`descentCentres`](37-descentCentres.md#frag-bd6bc47d), [`sign`](../InsertBlock.lean/03-block-and-6-more.md#frag-fc7c0408)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

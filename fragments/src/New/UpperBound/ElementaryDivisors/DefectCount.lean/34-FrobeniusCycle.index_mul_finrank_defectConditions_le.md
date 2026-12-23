@@ -51,7 +51,8 @@ content_hash: 3db746c57c6c
 - [`volume_degreeSlab_le`](29-volume_degreeSlab_le.md#frag-348a36ec)
 - [`pow_div_factorial_le_card_monomials`](30-pow_div_factorial_le_card_monomials.md#frag-003db17e)
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`exists_isEdgeCondition`](../ElementaryDivisorTheorem.lean/35-exists_isEdgeCondition.md#frag-49fa359d) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-2ecbd4db"></a>

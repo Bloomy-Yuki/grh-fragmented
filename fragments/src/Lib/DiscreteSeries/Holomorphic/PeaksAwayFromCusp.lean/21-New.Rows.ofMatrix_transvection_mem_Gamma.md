@@ -43,6 +43,7 @@ content_hash: 1aaf67a258a5
 - [`G.ofMatrix`](../../../Adelic/Unitary/GramMatrix.lean/08-G.ofMatrix.md#frag-ab73b109) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
 - [`mem_Gamma_iff_range`](../../../Adelic/Unitary/RationalPoints.lean/07-mem_Gamma_iff_range.md#frag-8db04251) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 - [`map_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-43c04ff2) · `src/Lib/Adelic/Unitary/GramMatrix.lean`
+- [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
 - [`New.Rows.IsPeak.le_firstMinimum`](23-New.Rows.IsPeak.le_firstMinimum.md#frag-9cb5be9a)
@@ -95,7 +96,7 @@ TODO(agent): one line saying what this block is.
       apply_ite toAdele]
   exact fun i j ↦ ⟨_, (Matrix.ext_iff.2 h_conj i j).symm⟩
 ```
-<sub>`frag:5f2930a6` · L550–558 · uses [`mem_Gamma_iff_range`](../../../Adelic/Unitary/RationalPoints.lean/07-mem_Gamma_iff_range.md#frag-8db04251), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G.ofMatrix`](../../../Adelic/Unitary/GramMatrix.lean/08-G.ofMatrix.md#frag-ab73b109), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`map_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-43c04ff2)</sub>
+<sub>`frag:5f2930a6` · L550–558 · uses [`mem_Gamma_iff_range`](../../../Adelic/Unitary/RationalPoints.lean/07-mem_Gamma_iff_range.md#frag-8db04251), [`𝔸`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-a2b82e67), [`G.ofMatrix`](../../../Adelic/Unitary/GramMatrix.lean/08-G.ofMatrix.md#frag-ab73b109), [`toAdele`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-59bf562b), [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35), [`map_J`](../../../Adelic/Unitary/GramMatrix.lean/04-conjTranspose_map_toAdele-and-3-more.md#frag-43c04ff2), [`G.adeleMatrix`](../../../Adelic/Unitary/Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

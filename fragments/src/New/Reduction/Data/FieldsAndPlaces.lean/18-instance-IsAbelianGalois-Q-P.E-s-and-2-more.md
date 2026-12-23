@@ -38,6 +38,7 @@ Registers three structural facts on $E=K(\zeta_{q_1})$: the extensions $E/\mathb
 
 **Depends on:**
 - [`E`](15-E-and-3-more.md#frag-0b2fd2c5)
+- [`New.Parameters`](02-New.Parameters.md#frag-672c2ade)
 - [`q₁`](07-q1.md#frag-5634b076)
 - [`toCycloField`](17-toCycloField.md#frag-7873ba02)
 - [`K`](13-K-and-1-more.md#frag-ae0a4037)
@@ -56,7 +57,7 @@ Instance: $E/\mathbb Q$ is abelian.
 ```lean4
 instance : IsAbelianGalois ℚ (P.E s) := (isAbelianGalois {P.q₁ s * P.d} ..).of_algHom toCycloField
 ```
-<sub>`frag:afe2873d` · L275–275 · uses [`E`](15-E-and-3-more.md#frag-0b2fd2c5), [`q₁`](07-q1.md#frag-5634b076), [`toCycloField`](17-toCycloField.md#frag-7873ba02)</sub>
+<sub>`frag:afe2873d` · L275–275 · uses [`E`](15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`q₁`](07-q1.md#frag-5634b076), [`toCycloField`](17-toCycloField.md#frag-7873ba02)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -74,7 +75,7 @@ Instance: $E/K$ is abelian.
 ```lean4
 instance : IsAbelianGalois P.K (P.E s) := .tower_top ℚ ..
 ```
-<sub>`frag:22a19800` · L278–278 · uses [`K`](13-K-and-1-more.md#frag-ae0a4037), [`E`](15-E-and-3-more.md#frag-0b2fd2c5)</sub>
+<sub>`frag:22a19800` · L278–278 · uses [`K`](13-K-and-1-more.md#frag-ae0a4037), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`E`](15-E-and-3-more.md#frag-0b2fd2c5)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ Instance: $E$ is totally complex.
 ```lean4
 instance : IsTotallyComplex (P.E s) := isTotallyComplex_of_algebra P.K _
 ```
-<sub>`frag:39403dd0` · L281–281 · uses [`E`](15-E-and-3-more.md#frag-0b2fd2c5), [`K`](13-K-and-1-more.md#frag-ae0a4037)</sub>
+<sub>`frag:39403dd0` · L281–281 · uses [`E`](15-E-and-3-more.md#frag-0b2fd2c5), [`New.Parameters`](02-New.Parameters.md#frag-672c2ade), [`K`](13-K-and-1-more.md#frag-ae0a4037)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

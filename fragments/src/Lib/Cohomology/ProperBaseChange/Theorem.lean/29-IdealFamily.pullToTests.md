@@ -40,10 +40,13 @@ content_hash: 734c9c90ba7b
 - [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`testOfPoint`](../../ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-3154a796) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 - [`IdealFamily.whisker`](../../TorsionTheories.lean/23-IdealFamily.whisker-and-2-more.md#frag-314d4a41) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`sectionLift`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-6c2699c3) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`elementsProj`, `sectionLift`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
+- [`isDetectedAtPoints_projLine`](../../ProjectiveLine/TiltedLineFormula.lean/11-isDetectedAtPoints_projLine.md#frag-f43fb0e8) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`IdealFamily.isDetectedAtPoints_of_proper`](32-IdealFamily.isDetectedAtPoints_of_proper.md#frag-0701ea30)
+- [`isFiniteLerayHirsch_principal_open`](../../../PadicComparison/Duality/GoodPairs.lean/21-isFiniteLerayHirsch_principal_open.md#frag-ff996b0c) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 <!-- /frag:links -->
 
 <a id="frag-3f760d6c"></a>
@@ -65,7 +68,7 @@ def IdealFamily.pullToTests : IdealFamily (ringOf (testOfPoint A X)) :=
       ⟨fun a ↦ (a.2, ⟨ofHom (algebraMap A a.1.1)⟩), fun f ↦
         congr(⟨$(f.2), ⟨ofHom $(f.1.1.1.comp_algebraMap)⟩⟩)⟩)
 ```
-<sub>`frag:3f760d6c` · L1112–1120 · uses [`IdealFamily`](../../TorsionTheories.lean/21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`testOfPoint`](../../ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-3154a796), [`IdealFamily.whisker`](../../TorsionTheories.lean/23-IdealFamily.whisker-and-2-more.md#frag-314d4a41), [`sectionLift`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-6c2699c3)</sub>
+<sub>`frag:3f760d6c` · L1112–1120 · uses [`IdealFamily`](../../TorsionTheories.lean/21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`ringOf`](../../TorsionTheories.lean/19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`testOfPoint`](../../ProjectiveLine/ChernClass.lean/24-projLinePow-and-3-more.md#frag-3154a796), [`IdealFamily.whisker`](../../TorsionTheories.lean/23-IdealFamily.whisker-and-2-more.md#frag-314d4a41), [`elementsProj`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-ba599a0f), [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93), [`sectionLift`](../../TorsionTheories.lean/10-sectionLift-and-2-more.md#frag-6c2699c3)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

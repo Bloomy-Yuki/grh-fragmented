@@ -38,6 +38,8 @@ content_hash: "928654147077"
 
 **Depends on:**
 - [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
+- [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.formAdjoint`](../../../../Lib/Weil/Periods/Grading.lean/25-Space.formAdjoint.md#frag-27a14e9d) · `src/Lib/Weil/Periods/Grading.lean`
 - [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`stackedStringMap`](../EdgePairEvaluation.lean/40-stackedStringMap-and-1-more.md#frag-d489a311) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
@@ -69,7 +71,7 @@ lemma formAdjoint_stackedStringMap_mul_stackedStringMap (D : DoubleLiftData X'' 
   rw [stackedStringMap, formAdjoint_fromRows]
   simp [formAdjoint_stringMap_mul_stringMap, D.c_eq, formAdjoint_formAdjoint, fromCols_mul_fromRows]
 ```
-<sub>`frag:cb157ea1` · L365–374 · uses [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be), [`Space.formAdjoint`](../../../../Lib/Weil/Periods/Grading.lean/25-Space.formAdjoint.md#frag-27a14e9d), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`stackedStringMap`](../EdgePairEvaluation.lean/40-stackedStringMap-and-1-more.md#frag-d489a311), [`formAdjoint_fromRows`](06-formAdjoint_fromRows.md#frag-bf85e543), [`formAdjoint_stringMap_mul_stringMap`](../../../../Lib/Weil/Periods/Grading.lean/56-formAdjoint_stringMap_mul_stringMap.md#frag-903d7b44), [`Space.formAdjoint_formAdjoint`](../../../../Lib/Weil/Periods/Grading.lean/26-Space.formAdjoint_formAdjoint-and-4-more.md#frag-2c7d9e02)</sub>
+<sub>`frag:cb157ea1` · L365–374 · uses [`DoubleLiftData`](../EdgePairEvaluation.lean/43-DoubleLiftData.md#frag-f20b85be), [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.formAdjoint`](../../../../Lib/Weil/Periods/Grading.lean/25-Space.formAdjoint.md#frag-27a14e9d), [`flipSum`](../../../../Lib/Weil/DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-73eac424), [`stackedStringMap`](../EdgePairEvaluation.lean/40-stackedStringMap-and-1-more.md#frag-d489a311), [`formAdjoint_fromRows`](06-formAdjoint_fromRows.md#frag-bf85e543), [`formAdjoint_stringMap_mul_stringMap`](../../../../Lib/Weil/Periods/Grading.lean/56-formAdjoint_stringMap_mul_stringMap.md#frag-903d7b44) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

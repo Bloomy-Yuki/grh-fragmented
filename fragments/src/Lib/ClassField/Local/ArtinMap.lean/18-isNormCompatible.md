@@ -36,7 +36,7 @@ content_hash: 8182ed259806
 **Source:** [`src/Lib/ClassField/Local/ArtinMap.lean` L553–619](../../../../../../src/Lib/ClassField/Local/ArtinMap.lean#L553-L619) · **File overview:** [ArtinMap.lean](README.md)
 
 **Depends on:**
-- [`Ω`, `decompGroup`, `IsProGalois`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`Ω`, `ClosurePlace`, `decompGroup`, `IsProGalois`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`_root_.New.IsNormCompatible`](16-_root_.New.IsNormCompatible.md#frag-d3e08668)
 - [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620) · `src/Lib/Adelic/Adeles/Basic.lean`
@@ -45,11 +45,11 @@ content_hash: 8182ed259806
 - [`localNorm`](../../../Adelic/Adeles/IdeleModulus.lean/25-localNorm.md#frag-c6bd3081) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`finite_and_localNorm_eq_norm`](14-finite_and_localNorm_eq_norm.md#frag-005acda1)
 - [`IsPlaceOver.exists_isCompletionEmb`](../../Places/DecompositionCompletion.lean/20-IsPlaceOver.exists_isCompletionEmb.md#frag-e13a4d53) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
+- [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsPadicAt`](../../Places/DecompositionCompletion.lean/14-IsPadicAt.md#frag-ffd6e5f4) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`nonempty_isCompletionEmb_of_isPadicAt`](../../Places/DecompositionCompletion.lean/18-nonempty_isCompletionEmb_of_isPadicAt.md#frag-36078038) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`exists_galois_restrict`](../../Places/ProfiniteGalois.lean/08-exists_galois_restrict.md#frag-777a1fc0) · `src/Lib/ClassField/Places/ProfiniteGalois.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
-- [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`comap_apply_lt_one_iff`](../../Places/GaloisDefs.lean/06-IsFrob.mem_decompGroup-and-8-more.md#frag-e09b1d08) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`IsLocalArtin`](../../GaloisCohomology/ContinuousCocycles.lean/23-IsLocalArtin.md#frag-d2810938) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
 - [`intQpBar`](../../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
@@ -66,6 +66,7 @@ content_hash: 8182ed259806
 - [`cyclicClass_eq_zero_iff_norm`](../../GaloisCohomology/KummerCyclicClasses.lean/26-cyclicClass_eq_zero_iff_norm.md#frag-36e71151) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
 
 **Used by:**
+- [`artinMap_map_adeleNorm`](../../Global/ArtinMap.lean/13-artinMap_map_adeleNorm.md#frag-7b8793e4) · `src/Lib/ClassField/Global/ArtinMap.lean`
 - [`localArtin_localNorm`](19-localArtin_localNorm.md#frag-bf1342ea)
 - [`artinAt_eq_of_localArtin_eq`](25-artinAt_eq_of_localArtin_eq.md#frag-9c0a4090)
 <!-- /frag:links -->
@@ -90,7 +91,7 @@ lemma isNormCompatible (ψ : Γ →* Γ') (j : Ω →+* Ω)
     (hj : ∀ x : k, j (algebraMap k Ω x) = algebraMap K Ω (algebraMap k K x)) :
     IsNormCompatible (k := k) A w ψ j hψ := by
 ```
-<sub>`frag:29320d7e` · L553–562 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`_root_.New.IsNormCompatible`](16-_root_.New.IsNormCompatible.md#frag-d3e08668)</sub>
+<sub>`frag:29320d7e` · L553–562 · uses [`Ω`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`_root_.New.IsNormCompatible`](16-_root_.New.IsNormCompatible.md#frag-d3e08668), [`ClosurePlace`](../../Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -166,7 +167,7 @@ TODO(agent): one line saying what this block is.
     obtain ⟨z, hz⟩ := (cyclicClass_eq_zero_iff_norm (J := gal_ker) x).mp cyc_zero
     exact ⟨z, (norm_eq z).trans hz⟩
 ```
-<sub>`frag:d7d9c9db` · L564–619 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b), [`localNorm`](../../../Adelic/Adeles/IdeleModulus.lean/25-localNorm.md#frag-c6bd3081), [`finite_and_localNorm_eq_norm`](14-finite_and_localNorm_eq_norm.md#frag-005acda1), [`IsPlaceOver.exists_isCompletionEmb`](../../Places/DecompositionCompletion.lean/20-IsPlaceOver.exists_isCompletionEmb.md#frag-e13a4d53), [`IsPadicAt`](../../Places/DecompositionCompletion.lean/14-IsPadicAt.md#frag-ffd6e5f4) +20 more</sub>
+<sub>`frag:d7d9c9db` · L564–619 · uses [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`FinPlace.below`](../../../Adelic/Adeles/Basic.lean/16-FinPlace.comap-and-1-more.md#frag-4f5e8620), [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f), [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b), [`localNorm`](../../../Adelic/Adeles/IdeleModulus.lean/25-localNorm.md#frag-c6bd3081), [`finite_and_localNorm_eq_norm`](14-finite_and_localNorm_eq_norm.md#frag-005acda1), [`IsPlaceOver.exists_isCompletionEmb`](../../Places/DecompositionCompletion.lean/20-IsPlaceOver.exists_isCompletionEmb.md#frag-e13a4d53), [`IsPlaceOver`](../../Places/GaloisDefs.lean/05-unitsRep-and-2-more.md#frag-f49b44a2) +21 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -39,6 +39,8 @@ content_hash: 40bff40a7dde
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Classes`, `G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`IsNearRepresentative`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-7e0802c6) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`classUnipotent₀`, `classUnipotent`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
@@ -74,7 +76,7 @@ lemma toReal_smul_besselKernel_eq_zero [HasPrimitiveRoot5040 E] {c c' : S.Classe
     h_kernel fun h_zero ↦ hy (by simp [h_zero])
   exact h_none δ hδ h_same
 ```
-<sub>`frag:ca52dc8e` · L447–460 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`IsNearRepresentative`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-7e0802c6), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`classUnipotent`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89), [`G₁`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/08-G1-and-9-more.md#frag-ad37fb22), [`reducedIndicator`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-0c8326b5) +2 more</sub>
+<sub>`frag:ca52dc8e` · L447–460 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`IsNearRepresentative`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-7e0802c6), [`classUnipotent₀`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-8a2dbcee), [`classUnipotent`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ff2f6d89) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

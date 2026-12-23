@@ -45,8 +45,11 @@ content_hash: dad4f7eb5d80
 - [`transposedChain_eq_sum`](../GridFirstColumns.lean/19-transposedChain_eq_sum.md#frag-ff56c0e5) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`eq_row`](05-eq_row.md#frag-255516a8)
 - [`bounds_of_mem_squares`](06-squares_append-and-4-more.md#frag-04b54ce7)
+- [`diagonalIndex_le`](11-mem_squares-and-1-more.md#frag-66829c74)
+- [`Turn.squares_eq`](14-Turn.squares_eq.md#frag-1a44aa1d)
 - [`Turn.exists_corner_of_lt`](16-Turn.exists_corner_of_lt.md#frag-4ff8182e)
 - [`Turn.exists_half_true_eq_of_gt`](17-Turn.exists_half_true_eq_of_gt.md#frag-767d8514)
+- [`Turn.exists_eq_down_and_eq_right`](18-Turn.exists_eq_down_and_eq_right.md#frag-2999d274)
 - [`eq_and_le_of_mem_edges`](../PathData.lean/42-eq_and_le_of_mem_edges.md#frag-1264a6f5) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 <!-- /frag:links -->
 

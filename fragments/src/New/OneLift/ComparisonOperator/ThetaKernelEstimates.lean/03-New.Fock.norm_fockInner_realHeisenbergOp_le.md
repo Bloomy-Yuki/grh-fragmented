@@ -43,12 +43,20 @@ content_hash: 46490550eb67
 - [`realVac`](../../../../Lib/Weil/Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554) · `src/Lib/Weil/Fock/Basic.lean`
 - [`star_dotProduct_self_eq_norm_sq`](../../../../Lib/General/Analysis/GaussianIntegral.lean/10-star_dotProduct_self_eq_sum-and-2-more.md#frag-eabe1150) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 - [`normalizedVolume`](../../../../Lib/General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342) · `src/Lib/General/Analysis/GaussianIntegral.lean`
+- [`integrable_norm_sq`](../../../../Lib/Weil/Construction/HeisenbergModel.lean/23-integrable_norm_sq.md#frag-1309e090) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`realAction`](../../../../Lib/Weil/Fock/Basic.lean/21-realAction.md#frag-c33e927c) · `src/Lib/Weil/Fock/Basic.lean`
 - [`New.Fock.norm_sq_le_norm_sq_add_norm_mulVec_add_sq`](02-New.Fock.norm_sq_le_norm_sq_add_norm_mulVec_add_sq.md#frag-3854b35f)
 - [`unitary_smul_eq_mulVec`](../../../../Lib/Weil/Fock/Basic.lean/18-unitary_smul_eq_mulVec.md#frag-f6e2c29a) · `src/Lib/Weil/Fock/Basic.lean`
+- [`vacElem`](../../../../Lib/Weil/Construction/HeisenbergModel.lean/19-heisenbergOp-and-2-more.md#frag-f1961696) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`conj_modelInner`](../../../../Lib/Weil/Construction/HeisenbergModel.lean/24-modelInner_apply-and-1-more.md#frag-8dc8d1ef) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`modelInner_heisenbergOp_vacElem`](../../../../Lib/Weil/Construction/HeisenbergModel.lean/26-modelInner_heisenbergOp_vacElem.md#frag-6814432f) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`realMultiplier`](../../../../Lib/Weil/Fock/Basic.lean/09-realMultiplier.md#frag-908ff84c) · `src/Lib/Weil/Fock/Basic.lean`
+- [`modelInner_heisenbergOp`](../../../../Lib/Weil/Construction/HeisenbergModel.lean/25-modelInner_heisenbergOp.md#frag-7c5541f8) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`Rep.rho_zero_apply`](../../../../Lib/Weil/Construction/HeisenbergModel.lean/06-beta_ne_zero-and-7-more.md#frag-8f4ba0e0) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
+- [`weilRep`](../../../../Lib/Weil/Construction/WeilOperators.lean/12-weilRep.md#frag-8d8dcc3b) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`Rep.map_integrated_eq_integral`](../../../../Lib/Weil/Construction/HeisenbergModel.lean/31-Rep.integrated_apply-and-1-more.md#frag-e0790c01) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 - [`norm_realMultiplier_le`](../../../../Lib/Weil/Fock/Basic.lean/10-norm_realMultiplier_le.md#frag-2224b536) · `src/Lib/Weil/Fock/Basic.lean`
+- [`modelInner_self`](../../../../Lib/Weil/Construction/HeisenbergModel.lean/27-modelInner_self.md#frag-4f82929c) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
 - [`exists_norm_modKernel_sub_fockInner_le`](12-exists_norm_modKernel_sub_fockInner_le.md#frag-929f4556)
@@ -178,7 +186,7 @@ TODO(agent): one line saying what this block is.
 
 end FockCoeffDecay
 ```
-<sub>`frag:f73a6a1a` · L100–178 · uses [`fockSpace`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realVac`](../../../../Lib/Weil/Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554), [`star_dotProduct_self_eq_norm_sq`](../../../../Lib/General/Analysis/GaussianIntegral.lean/10-star_dotProduct_self_eq_sum-and-2-more.md#frag-eabe1150), [`normalizedVolume`](../../../../Lib/General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342), [`realAction`](../../../../Lib/Weil/Fock/Basic.lean/21-realAction.md#frag-c33e927c), [`New.Fock.norm_sq_le_norm_sq_add_norm_mulVec_add_sq`](02-New.Fock.norm_sq_le_norm_sq_add_norm_mulVec_add_sq.md#frag-3854b35f), [`unitary_smul_eq_mulVec`](../../../../Lib/Weil/Fock/Basic.lean/18-unitary_smul_eq_mulVec.md#frag-f6e2c29a), [`fockInner`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-4c6a8c46) +5 more</sub>
+<sub>`frag:f73a6a1a` · L100–178 · uses [`fockSpace`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-847e0d4f), [`realVac`](../../../../Lib/Weil/Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554), [`star_dotProduct_self_eq_norm_sq`](../../../../Lib/General/Analysis/GaussianIntegral.lean/10-star_dotProduct_self_eq_sum-and-2-more.md#frag-eabe1150), [`normalizedVolume`](../../../../Lib/General/Analysis/GaussianIntegral.lean/07-normalizedVolume-and-1-more.md#frag-9ec24342), [`integrable_norm_sq`](../../../../Lib/Weil/Construction/HeisenbergModel.lean/23-integrable_norm_sq.md#frag-1309e090), [`realAction`](../../../../Lib/Weil/Fock/Basic.lean/21-realAction.md#frag-c33e927c), [`New.Fock.norm_sq_le_norm_sq_add_norm_mulVec_add_sq`](02-New.Fock.norm_sq_le_norm_sq_add_norm_mulVec_add_sq.md#frag-3854b35f), [`unitary_smul_eq_mulVec`](../../../../Lib/Weil/Fock/Basic.lean/18-unitary_smul_eq_mulVec.md#frag-f6e2c29a) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

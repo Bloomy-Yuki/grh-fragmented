@@ -38,10 +38,12 @@ content_hash: 7f8ffa657851
 
 **Depends on:**
 - [`IsZariskiLocallyTop`](../Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-d97d6bbd) · `src/Lib/Cohomology/Etale/Basic.lean`
-- [`ringOf`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb)
+- [`ringOf`, `TestOver`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb)
 - [`zeroSection`](../Etale/RelativeChains.lean/09-zeroSection-and-1-more.md#frag-d268abcf) · `src/Lib/Cohomology/Etale/RelativeChains.lean`
 - [`kerComplex`](../../General/Algebra/LongExactSequences.lean/27-kerComplex.md#frag-c4b48cbe) · `src/Lib/General/Algebra/LongExactSequences.lean`
 - [`IdealFamily.toZerosCoeff`](26-IdealFamily.toZerosCoeff.md#frag-9efb4890)
+- [`IdealFamily`](21-IdealFamily-and-1-more.md#frag-75bdbdb9)
+- [`Theory`](22-Theory.md#frag-faff0a9f)
 - [`IdealFamily.topLocus`](23-IdealFamily.whisker-and-2-more.md#frag-4556a985)
 - [`IdealFamily.exists_notMem_eq_top`](24-IdealFamily.exists_notMem_eq_top.md#frag-9a50659f)
 
@@ -70,7 +72,7 @@ lemma Theory.isZariskiLocallyTop_ker_toZerosCoeff :
       (zeroSection (kerComplex (I.toZerosCoeff Θ.functor)).X₁ ⊔ I.topLocus.preimage
         (toUnit _)) := by
 ```
-<sub>`frag:6a458d73` · L821–830 · uses [`IsZariskiLocallyTop`](../Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-d97d6bbd), [`ringOf`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`zeroSection`](../Etale/RelativeChains.lean/09-zeroSection-and-1-more.md#frag-d268abcf), [`kerComplex`](../../General/Algebra/LongExactSequences.lean/27-kerComplex.md#frag-c4b48cbe), [`IdealFamily.toZerosCoeff`](26-IdealFamily.toZerosCoeff.md#frag-9efb4890), [`IdealFamily.topLocus`](23-IdealFamily.whisker-and-2-more.md#frag-4556a985)</sub>
+<sub>`frag:6a458d73` · L821–830 · uses [`IsZariskiLocallyTop`](../Etale/Basic.lean/07-IsZariskiLocallyTop-and-1-more.md#frag-d97d6bbd), [`ringOf`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`TestOver`](19-InvertsPrime-and-4-more.md#frag-42ca373d), [`zeroSection`](../Etale/RelativeChains.lean/09-zeroSection-and-1-more.md#frag-d268abcf), [`kerComplex`](../../General/Algebra/LongExactSequences.lean/27-kerComplex.md#frag-c4b48cbe), [`IdealFamily.toZerosCoeff`](26-IdealFamily.toZerosCoeff.md#frag-9efb4890), [`IdealFamily`](21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`Theory`](22-Theory.md#frag-faff0a9f) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +103,7 @@ TODO(agent): one line saying what this block is.
     obtain ⟨a, ha, h_top⟩ := I.exists_notMem_eq_top hI
     exact ⟨a, ha, fun d f hf ↦ .inr (h_top d f hf)⟩
 ```
-<sub>`frag:bdec33a7` · L832–842 · uses [`IdealFamily.exists_notMem_eq_top`](24-IdealFamily.exists_notMem_eq_top.md#frag-9a50659f)</sub>
+<sub>`frag:bdec33a7` · L832–842 · uses [`IdealFamily`](21-IdealFamily-and-1-more.md#frag-75bdbdb9), [`ringOf`](19-InvertsPrime-and-4-more.md#frag-2f0c5aeb), [`TestOver`](19-InvertsPrime-and-4-more.md#frag-42ca373d), [`Theory`](22-Theory.md#frag-faff0a9f), [`IdealFamily.exists_notMem_eq_top`](24-IdealFamily.exists_notMem_eq_top.md#frag-9a50659f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

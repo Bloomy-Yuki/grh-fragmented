@@ -48,6 +48,7 @@ content_hash: 9642daba33eb
 - [`Gf.mem_trivialOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-9136df59) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 - [`FinPlace.comap_surjective`](../../../Adelic/Adeles/Basic.lean/80-FinPlace.comap_surjective.md#frag-eb7381a0) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`locMap`](../../../Adelic/Adeles/Basic.lean/18-locMap.md#frag-dd5aba6b) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`IsCompact.eventually_forall_mem`](../../../General/Topology.lean/03-IsCompact.eventually_forall_mem-and-1-more.md#frag-c96f9eca) · `src/Lib/General/Topology.lean`
 
 **Used by:**
 - [`exists_isBaseChangeLevel`](35-exists_isBaseChangeLevel.md#frag-b8ff369d)
@@ -109,7 +110,7 @@ TODO(agent): one line saying what this block is.
     by_contra h_notMem
     exact hx (Y, g) ⟨hY, hg, h_notMem⟩ h_eq
 ```
-<sub>`frag:d3f8bbcb` · L594–610 · uses [`isCompact_Ô`](../../../Adelic/Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-3b5e70ed), [`isCompact_stdLevel`](../../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-bd9884a0), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`finAdeleIncl`](../../../Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-2fe2293e), [`adeleOneOn`](16-adeleOneOn.md#frag-8e92fe10), [`Gf.mem_trivialOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-9136df59), [`FinPlace.comap_surjective`](../../../Adelic/Adeles/Basic.lean/80-FinPlace.comap_surjective.md#frag-eb7381a0) +1 more</sub>
+<sub>`frag:d3f8bbcb` · L594–610 · uses [`isCompact_Ô`](../../../Adelic/Adeles/Basic.lean/48-isCompact_O-and-2-more.md#frag-3b5e70ed), [`isCompact_stdLevel`](../../../Adelic/Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-bd9884a0), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`Gf`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`finAdeleIncl`](../../../Adelic/Adeles/Basic.lean/26-adeleMap-and-1-more.md#frag-2fe2293e), [`adeleOneOn`](16-adeleOneOn.md#frag-8e92fe10), [`Gf.mem_trivialOn`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/08-mem_stdLevel_iff-and-8-more.md#frag-9136df59), [`FinPlace.comap_surjective`](../../../Adelic/Adeles/Basic.lean/80-FinPlace.comap_surjective.md#frag-eb7381a0) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,7 +38,9 @@ content_hash: a1028074441b
 
 **Depends on:**
 - [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Lagrangian`, `splitWeil`](02-CompleteSplitting-and-2-more.md#frag-b1d7922b)
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`ResField`, `FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`New.SiegelWeil.transferWeight`, `New.SiegelWeil.transferPoint`](30-New.SiegelWeil.transferWeight-and-1-more.md#frag-4a99b1da)
@@ -72,7 +74,7 @@ lemma New.SiegelWeil.sum_norm_mul_norm_zeroTerm_le (p k : ℕ) (hw : w.IsSplit) 
       ‖∑ U : Submodule (ResField w) (n → ResField w), transferWeight p k (Fintype.card m) U *
         L.zeroTerm T (splitWeil S T (g * transferPoint s hw U, 1) (vacElem (S.hom T)))‖ := by
 ```
-<sub>`frag:4ae4e9cf` · L922–931 · uses [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`Lagrangian`](02-CompleteSplitting-and-2-more.md#frag-b1d7922b), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`New.SiegelWeil.transferWeight`](30-New.SiegelWeil.transferWeight-and-1-more.md#frag-4a99b1da), [`Lagrangian.zeroTerm`](11-Lagrangian.zeroTerm.md#frag-096c5f7b), [`splitWeil`](02-CompleteSplitting-and-2-more.md#frag-87677bbc), [`New.SiegelWeil.transferPoint`](30-New.SiegelWeil.transferWeight-and-1-more.md#frag-71aead22) +2 more</sub>
+<sub>`frag:4ae4e9cf` · L922–931 · uses [`FinPlace.IsSplit`](../../../Adelic/Adeles/Basic.lean/30-instance-InvolutiveStar-FinPlace-E-and-1-more.md#frag-fb58826c), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Lagrangian`](02-CompleteSplitting-and-2-more.md#frag-b1d7922b), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`New.SiegelWeil.transferWeight`](30-New.SiegelWeil.transferWeight-and-1-more.md#frag-4a99b1da), [`Lagrangian.zeroTerm`](11-Lagrangian.zeroTerm.md#frag-096c5f7b) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -119,7 +121,7 @@ TODO(agent): one line saying what this block is.
 
 end SplitPlace
 ```
-<sub>`frag:da0da37f` · L933–959 · uses [`New.SiegelWeil.exists_zeroTerm_transferPoint_eq`](36-New.SiegelWeil.exists_zeroTerm_transferPoint_eq.md#frag-7d12f5ee), [`New.SiegelWeil.qPochhammer`](../../../General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-4461dc29), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`New.SiegelWeil.transferWeight`](30-New.SiegelWeil.transferWeight-and-1-more.md#frag-4a99b1da), [`New.heckePolyCoeff`](../../../General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-7d1ff0c9), [`Lagrangian.zeroTerm`](11-Lagrangian.zeroTerm.md#frag-096c5f7b), [`splitWeil`](02-CompleteSplitting-and-2-more.md#frag-87677bbc) +3 more</sub>
+<sub>`frag:da0da37f` · L933–959 · uses [`New.SiegelWeil.exists_zeroTerm_transferPoint_eq`](36-New.SiegelWeil.exists_zeroTerm_transferPoint_eq.md#frag-7d12f5ee), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`New.SiegelWeil.qPochhammer`](../../../General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-4461dc29), [`FinPlace.q`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1f30da52), [`FinPlace`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`ResField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-09ea8d94), [`New.SiegelWeil.transferWeight`](30-New.SiegelWeil.transferWeight-and-1-more.md#frag-4a99b1da), [`New.heckePolyCoeff`](../../../General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-7d1ff0c9) +5 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

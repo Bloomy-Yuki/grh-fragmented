@@ -37,7 +37,11 @@ content_hash: d83899f4d7a5
 
 **Depends on:** nothing else in this project.
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`New.OddPart.exists_detecting_points_mem_ker`](../../Cyclotomic/OddSha.lean/09-New.OddPart.exists_detecting_points_mem_ker.md#frag-aeefa8ad) · `src/Lib/Cyclotomic/OddSha.lean`
+- [`exists_cyclotomicChar_pow_sub_one_dvd`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/04-exists_cyclotomicChar_pow_sub_one_dvd.md#frag-aca16852) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_taylorWilesPlaces_hasRootChain`](../../../New/Congruences/FirstOrder/DenominatorBound.lean/11-exists_taylorWilesPlaces_hasRootChain.md#frag-8759a1a6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`New.Selmer.exists_isPrimeTriangle`](../../../New/Congruences/FirstOrder/TrianglePrimes.lean/23-New.Selmer.exists_isPrimeTriangle.md#frag-3e76d8f5) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-3ee23227"></a>

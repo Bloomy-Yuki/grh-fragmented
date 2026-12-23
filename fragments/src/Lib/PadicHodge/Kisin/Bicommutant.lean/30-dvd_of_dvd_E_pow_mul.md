@@ -40,6 +40,7 @@ content_hash: 86432232ef5f
 - [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877)
 - [`E`](../Charts.lean/20-E.md#frag-8b1e2845) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`associated_E_xi`](../Charts.lean/21-associated_E_xi-and-6-more.md#frag-084cc24c) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`dvd_of_algebraMap_BPlus_dvd`](../../PeriodRings/CrystallineRings.lean/31-dvd_of_algebraMap_BPlus_dvd.md#frag-9c3bb4f9) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`theta_eq_zero_iff_xi_dvd`](../../PeriodRings/Ainf.lean/50-not_p_dvd_tau-and-4-more.md#frag-b09f81ba) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
@@ -67,7 +68,7 @@ lemma dvd_of_dvd_E_pow_mul {y a : Ainf} {k : ℕ} (hy_p : ¬(p : Ainf) ∣ y)
     (hy_xi : ∃ b : Ainf, y ∣ xi - p * b) (hy_theta : theta y ≠ 0)
     (h_dvd : ainfToBPlus y ∣ ainfToBPlus (c.E ^ k * a)) : y ∣ a := by
 ```
-<sub>`frag:a82e0ef8` · L601–606 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`theta`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877), [`E`](../Charts.lean/20-E.md#frag-8b1e2845)</sub>
+<sub>`frag:a82e0ef8` · L601–606 · uses [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`theta`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-1a4bae68), [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877), [`E`](../Charts.lean/20-E.md#frag-8b1e2845), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -94,7 +95,7 @@ TODO(agent): one line saying what this block is.
   have hxi_y : ¬xi ∣ y := mt theta_eq_zero_iff_xi_dvd.mpr hy_theta
   exact dvd_of_dvd_prime_pow_mul Ainf.prime_xi hxi_y h_ainf
 ```
-<sub>`frag:cc1a7a85` · L608–614 · uses [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877), [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`associated_E_xi`](../Charts.lean/21-associated_E_xi-and-6-more.md#frag-084cc24c), [`dvd_of_algebraMap_BPlus_dvd`](../../PeriodRings/CrystallineRings.lean/31-dvd_of_algebraMap_BPlus_dvd.md#frag-9c3bb4f9), [`theta_eq_zero_iff_xi_dvd`](../../PeriodRings/Ainf.lean/50-not_p_dvd_tau-and-4-more.md#frag-b09f81ba), [`dvd_of_dvd_prime_pow_mul`](../../PeriodRings/CrystallineRings.lean/30-dvd_of_dvd_prime_pow_mul.md#frag-3904740b), [`Ainf.prime_xi`](../../PeriodRings/Ainf.lean/63-Ainf.prime_xi-and-1-more.md#frag-b7475a11)</sub>
+<sub>`frag:cc1a7a85` · L608–614 · uses [`ainfToBPlus`](04-ainfToBPlus.md#frag-5b9b6877), [`xi`](../../PeriodRings/Ainf.lean/12-tau-and-2-more.md#frag-2a04bcfd), [`associated_E_xi`](../Charts.lean/21-associated_E_xi-and-6-more.md#frag-084cc24c), [`Chart`](../Charts.lean/05-Chart.md#frag-d6ef49e9), [`dvd_of_algebraMap_BPlus_dvd`](../../PeriodRings/CrystallineRings.lean/31-dvd_of_algebraMap_BPlus_dvd.md#frag-9c3bb4f9), [`theta_eq_zero_iff_xi_dvd`](../../PeriodRings/Ainf.lean/50-not_p_dvd_tau-and-4-more.md#frag-b09f81ba), [`dvd_of_dvd_prime_pow_mul`](../../PeriodRings/CrystallineRings.lean/30-dvd_of_dvd_prime_pow_mul.md#frag-3904740b), [`Ainf.prime_xi`](../../PeriodRings/Ainf.lean/63-Ainf.prime_xi-and-1-more.md#frag-b7475a11)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

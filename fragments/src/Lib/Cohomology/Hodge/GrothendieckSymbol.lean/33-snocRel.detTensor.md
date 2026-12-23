@@ -45,6 +45,7 @@ content_hash: c3757cd4fe29
 - [`affineSpace`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-123aff76) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`freeAb.desc`](../../Etale/Basic.lean/50-freeAb.desc.md#frag-c739d075) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`detCochain`](09-detCochain.md#frag-72e5ac9a)
+- [`HodgeTest`](../../../General/Geometry/EtaleCharts.lean/02-HodgeTest.md#frag-76600a64) · `src/Lib/General/Geometry/EtaleCharts.lean`
 - [`volumeForm`](13-volumeForm-and-3-more.md#frag-8724c02a)
 
 **Used by:**
@@ -73,7 +74,7 @@ def snocRel.detTensor : freeAb.obj (witnessed (snocRel k d) d) ⟶
 
 end
 ```
-<sub>`frag:a4cac604` · L683–693 · uses [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`witnessed`](../../Etale/BijectiveComparisons.lean/02-witnessed-and-2-more.md#frag-29eb9ac5), [`snocRel`](26-snocRel.md#frag-b923355a), [`abTensor`](../CupProduct.lean/04-abTensor.md#frag-4cb1b054), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`affineSpace`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-123aff76), [`freeAb.desc`](../../Etale/Basic.lean/50-freeAb.desc.md#frag-c739d075) +2 more</sub>
+<sub>`frag:a4cac604` · L683–693 · uses [`freeAb`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-c9e99bdd), [`witnessed`](../../Etale/BijectiveComparisons.lean/02-witnessed-and-2-more.md#frag-29eb9ac5), [`snocRel`](26-snocRel.md#frag-b923355a), [`abTensor`](../CupProduct.lean/04-abTensor.md#frag-4cb1b054), [`hodgeCoeff`](../Site.lean/12-hodgeCoeff-and-2-more.md#frag-defba2f4), [`HodgeTest.sqZeroExt`](../Site.lean/10-HodgeTest.sqZeroExt.md#frag-ba3d7b6f), [`affineSpace`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-123aff76), [`freeAb.desc`](../../Etale/Basic.lean/50-freeAb.desc.md#frag-c739d075) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

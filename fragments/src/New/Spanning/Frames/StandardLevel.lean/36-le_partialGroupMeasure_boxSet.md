@@ -37,8 +37,13 @@ content_hash: 2dc5170f4d8a
 **Source:** [`src/New/Spanning/Frames/StandardLevel.lean` L1017–1047](../../../../../../src/New/Spanning/Frames/StandardLevel.lean#L1017-L1047) · **File overview:** [StandardLevel.lean](README.md)
 
 **Depends on:**
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`intUnits`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/23-intUnits.md#frag-a1f237f2) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
+- [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 - [`partialGroupMeasure`, `floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-cf4bff32) · `src/New/Spanning/Frames/Levels.lean`
+- [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39) · `src/New/Spanning/Frames/Levels.lean`
+- [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`IntegralPlace.IsLargeLatticeData`](08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7)
 - [`mul_le_mconv_boxSet`](34-mul_le_mconv_boxSet.md#frag-243abaf4)
 - [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
@@ -68,7 +73,7 @@ from `l` on. It gives the box `F.boxSet`, the group of integral isometries, mass
 theorem le_partialGroupMeasure_boxSet (i l : ℕ) (hl : l + i = 𝔰.ϱ) :
     volume P.intUnits ^ (i + 1) ≤ F.partialGroupMeasure l (i + 2) F.boxSet := by
 ```
-<sub>`frag:9fe26cc3` · L1017–1022 · uses [`intUnits`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/23-intUnits.md#frag-a1f237f2), [`partialGroupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-cf4bff32)</sub>
+<sub>`frag:9fe26cc3` · L1017–1022 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`intUnits`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/23-intUnits.md#frag-a1f237f2), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`partialGroupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-cf4bff32), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -112,7 +117,7 @@ TODO(agent): one line saying what this block is.
         have hl_lt : l < 𝔰.ϱ := by lia
         simp [descConv, floorMeasure, hl_lt]
 ```
-<sub>`frag:146a5642` · L1024–1047 · uses [`intUnits`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/23-intUnits.md#frag-a1f237f2), [`mul_le_mconv_boxSet`](34-mul_le_mconv_boxSet.md#frag-243abaf4), [`partialGroupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-cf4bff32), [`descConv`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/48-descConv-and-3-more.md#frag-8dbe9999), [`floorMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-80754357), [`Place.heisenbergMeasure`](../../../../Lib/DiscreteSeries/Bruhat/FloorMeasures.lean/37-Place.heisenbergMeasure.md#frag-20d476f0), [`floorModulus`](../Levels.lean/07-floorModulus-and-2-more.md#frag-5c3d19c5), [`boxSet_eq`](21-boxSet_eq-and-3-more.md#frag-f2699727) +3 more</sub>
+<sub>`frag:146a5642` · L1024–1047 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`IntegralPlace.IsLargeLatticeData`](08-IntegralPlace.IsLargeLatticeData.md#frag-d41d68c7), [`IntegralPlace`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/02-IntegralPlace.md#frag-6b7ab891), [`PlaceData`](../Levels.lean/02-PlaceData.md#frag-bd9f0c39), [`Shape.Form`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`intUnits`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/23-intUnits.md#frag-a1f237f2), [`mul_le_mconv_boxSet`](34-mul_le_mconv_boxSet.md#frag-243abaf4), [`partialGroupMeasure`](../Levels.lean/04-floorMeasure-and-9-more.md#frag-cf4bff32) +8 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

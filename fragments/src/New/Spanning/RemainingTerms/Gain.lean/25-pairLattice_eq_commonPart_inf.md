@@ -38,6 +38,9 @@ content_hash: 83805bc5c58b
 
 **Depends on:**
 - [`pairLattice`, `commonPart`, `termLattice`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-b52f5cef) · `src/New/Spanning/RemainingTerms/Data.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Classes`, `G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
 - [`submoduleIndex_pairLattice_dvd_torsionIndex`](26-submoduleIndex_pairLattice_dvd_torsionIndex.md#frag-b8aefef5)
@@ -57,7 +60,7 @@ lemma pairLattice_eq_commonPart_inf :
     S.pairLattice c c' γ γ' = S.commonPart c c' γ γ' ⊓ S.termLattice c c' γ' := by
   rw [pairLattice, commonPart, inf_assoc]
 ```
-<sub>`frag:df041a32` · L743–745 · uses [`pairLattice`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-b52f5cef), [`commonPart`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-33f826c6), [`termLattice`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-2ec4693d)</sub>
+<sub>`frag:df041a32` · L743–745 · uses [`pairLattice`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-b52f5cef), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`commonPart`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-33f826c6), [`termLattice`](../Data.lean/02-classLatticeX0-and-9-more.md#frag-2ec4693d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

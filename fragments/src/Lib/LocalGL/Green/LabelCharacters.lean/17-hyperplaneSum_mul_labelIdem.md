@@ -47,14 +47,16 @@ content_hash: 588d5809b627
 - [`simClassOf_eq_of_equiv`, `Hall.ext`](../HallAlgebra.lean/08-simClassOf_eq_of_equiv-and-5-more.md#frag-070f6819) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`Matrix.vecMulVec_left_injective_of_ne_zero`, `LinearMap.apply_one_eq_neg_charpoly_coeff_zero`](02-Matrix.vecMulVec_left_injective_of_ne_zero-and-1-more.md#frag-36b782a5)
 - [`labelChar`](../TauFunctions.lean/07-labelChar.md#frag-98ba994b) · `src/Lib/LocalGL/Green/TauFunctions.lean`
+- [`IsLabel.isIrreducibleChar_labelChar`](11-IsLabel.isIrreducibleChar_labelChar.md#frag-615359e8)
 - [`skew`](../HallAlgebra.lean/25-blockAverage-and-7-more.md#frag-31b09979) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`skew_detChar_labelChar_eq_zero`](14-skew_detChar_labelChar_eq_zero.md#frag-dfa06dbe)
 - [`rankInner_eq_classInner_simClassOf`](../HallAlgebra.lean/33-rankInner_eq_classInner_simClassOf.md#frag-7617a2d2) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`classInner`](../../../General/Groups/CharacterTheory.lean/02-finMean-and-5-more.md#frag-87677f1e) · `src/Lib/General/Groups/CharacterTheory.lean`
 - [`blockAverage_simClassOf`](../HallAlgebra.lean/26-blockAverage_simClassOf.md#frag-e7e0e014) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`Hall.zero_apply`](../HallAlgebra.lean/10-Hall.add_apply-and-4-more.md#frag-9f9b5b44) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
-- [`Hall.evalGL`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
+- [`Hall.evalGL`, `Hall.rankPart`](../HallAlgebra.lean/06-SimClass.charpoly-and-5-more.md#frag-ecb95dc1) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 - [`finMean_equiv`, `finMean_prod`, `finMean_const_mul`](../../../General/Groups/CharacterTheory.lean/05-finMean_eq-and-6-more.md#frag-5b0faccb) · `src/Lib/General/Groups/CharacterTheory.lean`
+- [`IsChar.asAlgebraHom_groupAlgElem_eq_zero`](../../../General/Groups/CharacterTheory.lean/40-IsChar.asAlgebraHom_groupAlgElem_eq_zero.md#frag-2f3bfcbe) · `src/Lib/General/Groups/CharacterTheory.lean`
 
 **Used by:**
 - [`hyperplaneSum_mul_e₀`](../../../../New/UpperBound/Objects/LabelsAndIndexTypes.lean/27-hyperplaneSum_mul_e0.md#frag-a471f752) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
@@ -181,7 +183,7 @@ TODO(agent): one line saying what this block is.
   simp [hc, sum_ite, ← sum_subtype_eq_sum_filter, ← h_isChar.apply_inv, mul_assoc, ← mul_sum,
     labelIdem, hyperplaneSum, coeff_mul_apply_right, Finsupp.sum_fintype, h_sum_zero]
 ```
-<sub>`frag:3491f50f` · L434–514 · uses [`IsClassFunction.commute`](../../../General/Groups/CharacterTheory.lean/19-IsClassFunction.commute-and-1-more.md#frag-c5c8e78a), [`isClassFunction_labelIdem_coeff`](16-isClassFunction_labelIdem_coeff.md#frag-1c8f0700), [`IsLabel`](../TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3), [`labelIdem`](../TauFunctions.lean/09-labelIdem.md#frag-a6a5e337), [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc), [`blockTriangularEnd`](../HallAlgebra.lean/11-blockTriangularEnd-and-2-more.md#frag-bbfa9756), [`simClassOf_eq_of_equiv`](../HallAlgebra.lean/08-simClassOf_eq_of_equiv-and-5-more.md#frag-070f6819), [`Matrix.vecMulVec_left_injective_of_ne_zero`](02-Matrix.vecMulVec_left_injective_of_ne_zero-and-1-more.md#frag-36b782a5) +17 more</sub>
+<sub>`frag:3491f50f` · L434–514 · uses [`IsClassFunction.commute`](../../../General/Groups/CharacterTheory.lean/19-IsClassFunction.commute-and-1-more.md#frag-c5c8e78a), [`isClassFunction_labelIdem_coeff`](16-isClassFunction_labelIdem_coeff.md#frag-1c8f0700), [`IsLabel`](../TauFunctions.lean/08-IsLabel-and-2-more.md#frag-a1e622f3), [`labelIdem`](../TauFunctions.lean/09-labelIdem.md#frag-a6a5e337), [`simClassOf`](../HallAlgebra.lean/02-SimClass-and-2-more.md#frag-233d4ecc), [`blockTriangularEnd`](../HallAlgebra.lean/11-blockTriangularEnd-and-2-more.md#frag-bbfa9756), [`simClassOf_eq_of_equiv`](../HallAlgebra.lean/08-simClassOf_eq_of_equiv-and-5-more.md#frag-070f6819), [`Matrix.vecMulVec_left_injective_of_ne_zero`](02-Matrix.vecMulVec_left_injective_of_ne_zero-and-1-more.md#frag-36b782a5) +20 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -38,6 +38,7 @@ content_hash: 6ceba95be777
 
 **Depends on:**
 - [`invOnUnits`, `IsIntegralUnit`](../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-09d709a7) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
+- [`TameLocalChar`](../../Adelic/Adeles/LocalFactors.lean/19-TameLocalChar.md#frag-1c59e55b) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 
 **Used by:**
 - [`isLocallyConstant_invOnUnits`](04-isLocallyConstant_invOnUnits.md#frag-d0720325)
@@ -91,7 +92,7 @@ TODO(agent): one line saying what this block is.
   · -- Off `O` both sides vanish, since `ϖ * s + x` is not in `O` either.
     simp [invOnUnits, IsIntegralUnit, add_mem_cancel_left h_mem, hx]
 ```
-<sub>`frag:f408f28b` · L66–78 · uses [`invOnUnits`](../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-09d709a7), [`IsIntegralUnit`](../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-9d5f0150)</sub>
+<sub>`frag:f408f28b` · L66–78 · uses [`TameLocalChar`](../../Adelic/Adeles/LocalFactors.lean/19-TameLocalChar.md#frag-1c59e55b), [`invOnUnits`](../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-09d709a7), [`IsIntegralUnit`](../../Adelic/Adeles/LocalFactors.lean/18-IsIntegralUnit-and-1-more.md#frag-9d5f0150)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

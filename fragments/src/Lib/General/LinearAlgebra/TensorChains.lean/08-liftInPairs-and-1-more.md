@@ -46,6 +46,7 @@ content_hash: 2edf132673e6
 - [`map_ofPairs`](20-map_ofPairs.md#frag-5d2d73a3)
 - [`isJointlyInvariant_of_plainTensor`](../../../../New/UpperBound/Divisibility/ChainDatumExpansion.lean/19-isJointlyInvariant_of_plainTensor.md#frag-a6a604c2) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
 - [`liftInPairs_gluedDoubleLiftDatum`](../../../../New/UpperBound/Divisibility/ValuationAtLevel.lean/14-liftInPairs_gluedDoubleLiftDatum.md#frag-e62560e9) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`chainOfTensor`](../../../../New/UpperBound/Objects/Columns.lean/52-chainOfTensor-and-1-more.md#frag-30bbdd8c) · `src/New/UpperBound/Objects/Columns.lean`
 - [`doubleLiftChain`](../../../../New/UpperBound/Objects/LiftChains.lean/06-doubleLiftChain-and-1-more.md#frag-529f7fa4) · `src/New/UpperBound/Objects/LiftChains.lean`
 - [`exists_unfoldStage_eq_algFormCoeff_of_sourceFn`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/24-exists_unfoldStage_eq_algFormCoeff_of_sourceFn.md#frag-1b60d530) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`lift_zero_apply`, `lift_succ_tmul`, `lift_pure`](09-lift_zero_apply-and-2-more.md#frag-e9e4d3c4)

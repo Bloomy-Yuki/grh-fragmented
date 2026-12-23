@@ -43,14 +43,17 @@ content_hash: d346c7fc11d3
 
 **Depends on:**
 - [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`kernelWeight`](16-orderW-and-2-more.md#frag-e4b8db3c)
+- [`Φ`, `k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`_root_.New.staircaseWeight_of_eq_one`, `_root_.New.staircaseWeight_of_eq_neg_one`](15-two_mul_r_le_b-and-4-more.md#frag-3b2c5790)
 - [`SecondFactorIndex`](07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74)
 - [`untwistedDescentPair`, `FirstFactorIndex`](09-PadIndex-and-9-more.md#frag-4e1ec647)
 - [`n`, `t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`nat_le_of_hasLogBound`, `nat_lt_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c) · `src/New/Reduction/Data/Magnitudes.lean`
-- [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`card_rowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/19-card_rowIndex.md#frag-36f3a5f8) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
 
 **Used by:**
@@ -88,7 +91,7 @@ lemma kernelWeight_of_eq_one {c : D.RowIndex} (hc : D.signsW j c = 1) :
     kernelWeight j τ c = j - D.m / 2 := by
   simp [kernelWeight, staircaseWeight_of_eq_one hc]
 ```
-<sub>`frag:5cd657bf` · L468–470 · uses [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`kernelWeight`](16-orderW-and-2-more.md#frag-e4b8db3c), [`_root_.New.staircaseWeight_of_eq_one`](15-two_mul_r_le_b-and-4-more.md#frag-3b2c5790)</sub>
+<sub>`frag:5cd657bf` · L468–470 · uses [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`kernelWeight`](16-orderW-and-2-more.md#frag-e4b8db3c), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`_root_.New.staircaseWeight_of_eq_one`](15-two_mul_r_le_b-and-4-more.md#frag-3b2c5790)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -117,7 +120,7 @@ lemma kernelWeight_of_eq_neg_one {c : D.RowIndex} (hc : D.signsW j c = -1) :
         ((untwistedDescentPair j).colsMinus τ x : ℤ) := by
   rw [kernelWeight, staircaseWeight_of_eq_neg_one hc, Pi.single_eq_same, neg_sub]
 ```
-<sub>`frag:3b691af1` · L473–481 · uses [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`kernelWeight`](16-orderW-and-2-more.md#frag-e4b8db3c), [`SecondFactorIndex`](07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74), [`untwistedDescentPair`](09-PadIndex-and-9-more.md#frag-4e1ec647), [`_root_.New.staircaseWeight_of_eq_neg_one`](15-two_mul_r_le_b-and-4-more.md#frag-68fd89f8)</sub>
+<sub>`frag:3b691af1` · L473–481 · uses [`RowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-bdf1ebd4), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`signsW`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/22-signsW-and-3-more.md#frag-4fbbad8a), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`kernelWeight`](16-orderW-and-2-more.md#frag-e4b8db3c), [`Φ`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-d9fe85ed), [`SecondFactorIndex`](07-instance-NeZero-D.m-and-8-more.md#frag-d99edd74) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -140,7 +143,7 @@ variable (D) in
 /-- Six times the rank `r` of `W_j` is at most the largest rank `n_m = D.n m`. -/
 lemma six_mul_r_le_n : 6 * D.r ≤ D.n D.m := D.nat_le_of_hasLogBound
 ```
-<sub>`frag:2cc3f03c` · L484–486 · uses [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c)</sub>
+<sub>`frag:2cc3f03c` · L484–486 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`n`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-2497c610), [`nat_le_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-b727450c)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -163,7 +166,7 @@ variable (D) in
 /-- The rank `k` of the source exceeds `100 m + 9`. -/
 lemma hundred_mul_m_add_nine_lt_k : 100 * D.m + 9 < D.k := D.nat_lt_of_hasLogBound
 ```
-<sub>`frag:7a5a8bc4` · L489–491 · uses [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`nat_lt_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-f31592ac)</sub>
+<sub>`frag:7a5a8bc4` · L489–491 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`nat_lt_of_hasLogBound`](../../../Reduction/Data/Magnitudes.lean/21-hasLogUpper_of_le-and-5-more.md#frag-f31592ac)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -186,7 +189,7 @@ variable (D) in
 /-- The number `t = D.t` is five times the rank `r` of `W_j`. -/
 lemma t_eq_five_mul_r : D.t = 5 * D.r := rfl
 ```
-<sub>`frag:dc14d33b` · L494–496 · uses [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc)</sub>
+<sub>`frag:dc14d33b` · L494–496 · uses [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -210,7 +213,7 @@ TODO(agent): one line saying what this block is.
 lemma card_firstFactorIndex : card (FirstFactorIndex j) = D.r + 9 * D.m + 1 := by
   grind [card_sum, card_rowIndex, card_fin, j.2.2]
 ```
-<sub>`frag:bb4c2a90` · L499–502 · uses [`FirstFactorIndex`](09-PadIndex-and-9-more.md#frag-2ede0061), [`card_rowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/19-card_rowIndex.md#frag-36f3a5f8)</sub>
+<sub>`frag:bb4c2a90` · L499–502 · uses [`FirstFactorIndex`](09-PadIndex-and-9-more.md#frag-2ede0061), [`LiftIndex`](../../../Reduction/Data/LevelAndTwists.lean/21-liftChar-and-3-more.md#frag-11f6cba7), [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a), [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade), [`card_rowIndex`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/19-card_rowIndex.md#frag-36f3a5f8)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

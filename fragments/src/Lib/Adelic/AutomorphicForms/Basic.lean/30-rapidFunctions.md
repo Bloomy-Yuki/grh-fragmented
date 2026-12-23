@@ -39,6 +39,7 @@ content_hash: 936befa7abea
 - [`finRightRep`](02-typeKernel-and-2-more.md#frag-ecf19fa0)
 - [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsAutomorphic`](04-IsAutomorphic.md#frag-3f6b5d41)
+- [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`IsRapid`](../../Reduction/FirstMinimumShortBases.lean/09-IsRapid.md#frag-a293c3ff) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
 - [`isAutomorphic_const`](05-isAutomorphic_const.md#frag-8cee2deb)
 
@@ -50,6 +51,7 @@ content_hash: 936befa7abea
 - [`IsSharp.petersson_lift_eq_integral`](../../../SiegelWeil/RallisInner/SharpData.lean/11-IsSharp.petersson_lift_eq_integral.md#frag-cfb8986d) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`realConv_eq_zero_of_lift_eq_zero`](../../../SiegelWeil/RallisInner/SharpData.lean/12-realConv_eq_zero_of_lift_eq_zero.md#frag-4dca16be) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`lift_modDatum_eq_zero_of_mem_span`](../../../SiegelWeil/Reproduction.lean/09-lift_modDatum_eq_zero_of_mem_span.md#frag-13429c1f) · `src/Lib/SiegelWeil/Reproduction.lean`
+- [`integral_theta_mul_algFormCoeff_add`](../../../Weil/CompactLift/DefiniteThetaLift.lean/06-integral_theta_mul_algFormCoeff_add.md#frag-a3b91b87) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
 - [`rapidOfLevel`](../../../Weil/DualPair/HolomorphicData.lean/02-traceChar-and-4-more.md#frag-bfc3b732) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
 - [`mem_rapidOfLevel_iff`](../../../Weil/DualPair/HolomorphicData.lean/07-mem_rapidOfLevel_iff-and-3-more.md#frag-23b14648) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
 - [`mul_modKernel_mem_rapidFunctions`](../../../Weil/DualPair/HolomorphicData.lean/10-mul_modKernel_mem_rapidFunctions.md#frag-73b9a4c7) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
@@ -69,6 +71,7 @@ content_hash: 936befa7abea
 - [`inner_formLift_adjoint`](../../../Weil/Lift.lean/33-inner_formLift_adjoint.md#frag-448870f7) · `src/Lib/Weil/Lift.lean`
 - [`IsConjKernelPair.form_mem_rapidFunctions`](../../../Weil/Seesaw.lean/14-IsConjKernelPair.form_mem_rapidFunctions-and-1-more.md#frag-b2b1d3bb) · `src/Lib/Weil/Seesaw.lean`
 - [`lift_swap_heckePolyOp`](../../../Weil/Unramified/HeckeTransfer.lean/23-lift_swap_heckePolyOp.md#frag-ff01d851) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`exists_clm_eq_thetaIntegral_modDatum`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/19-exists_clm_eq_thetaIntegral_modDatum.md#frag-fbb585c9) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
 - [`exists_integrable_kernel_bound`](../../../../New/Determinant/Exchange/OneSquare.lean/08-exists_integrable_kernel_bound.md#frag-7831a75b) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`exists_upIntegrand_bound`](../../../../New/Determinant/Exchange/OneSquare.lean/14-exists_upIntegrand_bound.md#frag-892385ee) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`integrable_upIntegrand`](../../../../New/Determinant/Exchange/OneSquare.lean/15-integrable_upIntegrand.md#frag-069261fe) · `src/New/Determinant/Exchange/OneSquare.lean`
@@ -78,8 +81,13 @@ content_hash: 936befa7abea
 - [`integral_integral_sum_downIntegrand`](../../../../New/Determinant/Exchange/OneSquare.lean/25-integral_integral_sum_downIntegrand.md#frag-38c0a244) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`exists_sum_pairLift_comp_pairTransposedLift_eq_smul`](../../../../New/Determinant/Exchange/OneSquare.lean/28-exists_sum_pairLift_comp_pairTransposedLift_eq_smul.md#frag-232a0180) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`eq_mul_of_integral_pairTheta`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/17-eq_mul_of_integral_pairTheta.md#frag-d73ddc51) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
+- [`mul_firstFactorPairing_mem_rapidFunctions`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/21-mul_firstFactorPairing_mem_rapidFunctions.md#frag-138f6e0d) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`mul_mul_thetaKernelPairing_mem_rapidFunctions`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/31-mul_mul_thetaKernelPairing_mem_rapidFunctions.md#frag-6f6136d4) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`integral_mul_modKernel_sum_translates`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/11-integral_mul_modKernel_sum_translates.md#frag-59749980) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
+- [`descentPairing`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/62-descentPairing.md#frag-7017777c) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
 - [`DescentsVanish.bddAbove_lift`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/11-DescentsVanish.bddAbove_lift.md#frag-a46604e0) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
+- [`descentsVanish_hyperbolicSum`](../../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/03-descentsVanish_hyperbolicSum.md#frag-dd7500fb) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
+- [`LValueData.inner_thetaLift_constForm_self`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/22-LValueData.inner_thetaLift_constForm_self.md#frag-a838e3ce) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 <!-- /frag:links -->
 
 <a id="frag-837c4d59"></a>
@@ -102,7 +110,7 @@ noncomputable def rapidFunctions : Subrepresentation (finRightRep E s) where
   apply_mem_toSubmodule a _ := fun ⟨hF_aut, hF_rapid⟩ ↦
     ⟨hF_aut.comp_mul_right (1, a), hF_rapid.comp_mul_right⟩
 ```
-<sub>`frag:837c4d59` · L458–467 · uses [`finRightRep`](02-typeKernel-and-2-more.md#frag-ecf19fa0), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsAutomorphic`](04-IsAutomorphic.md#frag-3f6b5d41), [`IsRapid`](../../Reduction/FirstMinimumShortBases.lean/09-IsRapid.md#frag-a293c3ff), [`isAutomorphic_const`](05-isAutomorphic_const.md#frag-8cee2deb)</sub>
+<sub>`frag:837c4d59` · L458–467 · uses [`finRightRep`](02-typeKernel-and-2-more.md#frag-ecf19fa0), [`G`](../../Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`IsAutomorphic`](04-IsAutomorphic.md#frag-3f6b5d41), [`Space`](../../Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`IsRapid`](../../Reduction/FirstMinimumShortBases.lean/09-IsRapid.md#frag-a293c3ff), [`isAutomorphic_const`](05-isAutomorphic_const.md#frag-8cee2deb)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

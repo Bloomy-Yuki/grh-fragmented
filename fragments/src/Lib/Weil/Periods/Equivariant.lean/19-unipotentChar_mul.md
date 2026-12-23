@@ -39,6 +39,8 @@ content_hash: 3f51ddd222b0
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb) · `src/Lib/Weil/Periods/Grading.lean`
 - [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
+- [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6) · `src/Lib/Weil/Periods/Grading.lean`
 - [`unipotentChar`](17-unipotentChar.md#frag-00c140cc)
 - [`shift`](../Grading.lean/24-shift.md#frag-eafc9104) · `src/Lib/Weil/Periods/Grading.lean`
@@ -69,7 +71,7 @@ lemma unipotentChar_mul {u u' : G E ε}
     (hu' : HasDegreeGe Y.gradeOf Y.gradeOf 2 (V.ratCoordMatrix u' - 1)) :
     Y.unipotentChar (u * u') = Y.unipotentChar u * Y.unipotentChar u' := by
 ```
-<sub>`frag:3c87f074` · L257–266 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`unipotentChar`](17-unipotentChar.md#frag-00c140cc)</sub>
+<sub>`frag:3c87f074` · L257–266 · uses [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`HasDegreeGe`](../Grading.lean/12-HasDegreeGe.md#frag-bb3515fb), [`gradeOf`](../Grading.lean/04-gradeOf.md#frag-87d30951), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`unipotentChar`](17-unipotentChar.md#frag-00c140cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +98,7 @@ TODO(agent): one line saying what this block is.
   rw [unipotentChar, h_trace, mul_add, AddChar.map_add_eq_mul, Circle.coe_mul, unipotentChar,
     unipotentChar]
 ```
-<sub>`frag:b19194be` · L268–274 · uses [`shift`](../Grading.lean/24-shift.md#frag-eafc9104), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`trace_shift_mul`](14-trace_shift_mul.md#frag-846d46a1), [`degreePart_two_ratCoordMatrix_mul`](12-degreePart_two_ratCoordMatrix_mul.md#frag-bf76b407), [`unipotentChar`](17-unipotentChar.md#frag-00c140cc)</sub>
+<sub>`frag:b19194be` · L268–274 · uses [`shift`](../Grading.lean/24-shift.md#frag-eafc9104), [`Grading`](../Grading.lean/03-Grading.md#frag-8d1e1435), [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`Space.ratCoordMatrix`](../Grading.lean/02-gradedBlocks-and-2-more.md#frag-b8c820a6), [`trace_shift_mul`](14-trace_shift_mul.md#frag-846d46a1), [`degreePart_two_ratCoordMatrix_mul`](12-degreePart_two_ratCoordMatrix_mul.md#frag-bf76b407), [`unipotentChar`](17-unipotentChar.md#frag-00c140cc)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

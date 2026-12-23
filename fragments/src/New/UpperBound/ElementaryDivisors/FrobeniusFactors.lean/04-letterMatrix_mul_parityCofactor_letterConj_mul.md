@@ -38,6 +38,7 @@ content_hash: 45d5c4bf9fff
 
 **Depends on:**
 - [`letterMatrix`](../TwistingData.lean/05-P-and-9-more.md#frag-cbd262de) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 - [`parityCofactor`, `letterConj`](02-frobGenericMatrix-and-9-more.md#frag-3f4918f6)
 - [`_root_.New.mul_adjugate_conj_mul`](03-_root_.New.mul_adjugate_conj_mul.md#frag-6d659f92)
 
@@ -69,7 +70,7 @@ lemma letterMatrix_mul_parityCofactor_letterConj_mul (M : Matrix (Fin k) (Fin k)
     T.letterMatrix s h⁻¹ * T.parityCofactor s (T.letterConj h s M) * T.letterMatrix s h =
       T.parityCofactor s M := by
 ```
-<sub>`frag:18f5fd9e` · L157–170 · uses [`letterMatrix`](../TwistingData.lean/05-P-and-9-more.md#frag-cbd262de), [`parityCofactor`](02-frobGenericMatrix-and-9-more.md#frag-3f4918f6), [`letterConj`](02-frobGenericMatrix-and-9-more.md#frag-e3643281)</sub>
+<sub>`frag:18f5fd9e` · L157–170 · uses [`letterMatrix`](../TwistingData.lean/05-P-and-9-more.md#frag-cbd262de), [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`parityCofactor`](02-frobGenericMatrix-and-9-more.md#frag-3f4918f6), [`letterConj`](02-frobGenericMatrix-and-9-more.md#frag-e3643281)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -100,7 +101,7 @@ TODO(agent): one line saying what this block is.
           simp only [transpose_mul, mul_assoc]
       _ = M.adjugateᵀ := by rw [mul_adjugate_conj_mul hAB]
 ```
-<sub>`frag:2390702c` · L172–182 · uses [`letterConj`](02-frobGenericMatrix-and-9-more.md#frag-e3643281), [`parityCofactor`](02-frobGenericMatrix-and-9-more.md#frag-3f4918f6), [`_root_.New.mul_adjugate_conj_mul`](03-_root_.New.mul_adjugate_conj_mul.md#frag-6d659f92)</sub>
+<sub>`frag:2390702c` · L172–182 · uses [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e), [`letterConj`](02-frobGenericMatrix-and-9-more.md#frag-e3643281), [`parityCofactor`](02-frobGenericMatrix-and-9-more.md#frag-3f4918f6), [`_root_.New.mul_adjugate_conj_mul`](03-_root_.New.mul_adjugate_conj_mul.md#frag-6d659f92)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

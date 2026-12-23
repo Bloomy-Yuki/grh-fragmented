@@ -36,6 +36,7 @@ content_hash: 7e685a54779e
 **Source:** [`src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean` L68–73](../../../../../../src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean#L68-L73) · **File overview:** [EichlerShimura.lean](README.md)
 
 **Depends on:**
+- [`PointFunctor`](../../../Cohomology/Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`frobEnd`](02-frobEnd.md#frag-74b59075)
 - [`frobPow`](../../../General/Algebra/AbsIntegrallyClosed.lean/02-frobPow-and-2-more.md#frag-5161ff89) · `src/Lib/General/Algebra/AbsIntegrallyClosed.lean`
 
@@ -58,7 +59,7 @@ lemma frobEnd_app (hU_char : ∀ B : CommRingCat, U B → (p : B) = 0) (j : ℕ)
     (frobEnd hU_char j).app B x = U.map (ofHom (frobPow (hU_char B x) j)) x :=
   rfl
 ```
-<sub>`frag:241cc603` · L68–73 · uses [`frobEnd`](02-frobEnd.md#frag-74b59075), [`frobPow`](../../../General/Algebra/AbsIntegrallyClosed.lean/02-frobPow-and-2-more.md#frag-5161ff89)</sub>
+<sub>`frag:241cc603` · L68–73 · uses [`PointFunctor`](../../../Cohomology/Etale/Basic.lean/13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-5dd0847e), [`frobEnd`](02-frobEnd.md#frag-74b59075), [`frobPow`](../../../General/Algebra/AbsIntegrallyClosed.lean/02-frobPow-and-2-more.md#frag-5161ff89)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

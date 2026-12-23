@@ -37,7 +37,9 @@ content_hash: 7f05daad991f
 
 **Depends on:**
 - [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de) · `src/Lib/Adelic/Adeles/Basic.lean`
-- [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`ResidueGL`, `G`, `Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`termsOver`, `translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`maxGauge`, `minorNorm`, `isotropicRowsIndex`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-940a37e2) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
@@ -67,7 +69,7 @@ lemma maxGauge_pos [HasPrimitiveRoot5040 E] {s : S.ResidueGL} (hγ : γ ∈ S.te
     (hj : S.HasCellRank j γ) :
     0 < S.maxGauge j c c' γ := by
 ```
-<sub>`frag:1d76ecae` · L502–507 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4), [`maxGauge`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-940a37e2)</sub>
+<sub>`frag:1d76ecae` · L502–507 · uses [`HasPrimitiveRoot5040`](../../../../Lib/Adelic/Adeles/Basic.lean/32-HasPrimitiveRoot5040.md#frag-c76802de), [`ResidueGL`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-23a67383), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`termsOver`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-2f104f56), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102), [`HasCellRank`](../../Unfolding/Terms.lean/03-HasCellRank.md#frag-b1216ab4) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -96,7 +98,7 @@ TODO(agent): one line saying what this block is.
   rw [hj.maxGauge_eq]
   exact div_pos (lt_sup_of_lt_right h_top) h_indices
 ```
-<sub>`frag:c1d55a0f` · L509–517 · uses [`minorNorm`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-f7e38b01), [`HasCellRank.minorNorm_pos`](../BorderedDeterminant.lean/24-HasCellRank.minorNorm_pos.md#frag-1f594285), [`isotropicRowsIndex`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-efc9ea9a), [`translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`isotropicRowsIndex_pos`](13-isotropicRowsIndex_pos-and-2-more.md#frag-42dd37b9), [`isotropicRowsIndex_inv_pos`](13-isotropicRowsIndex_pos-and-2-more.md#frag-72ff3a78), [`HasCellRank.maxGauge_eq`](../BorderedDeterminant.lean/36-HasCellRank.maxGauge_eq.md#frag-a25ab143)</sub>
+<sub>`frag:c1d55a0f` · L509–517 · uses [`minorNorm`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-f7e38b01), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`G`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-60ce0a29), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`HasCellRank.minorNorm_pos`](../BorderedDeterminant.lean/24-HasCellRank.minorNorm_pos.md#frag-1f594285), [`isotropicRowsIndex`](../BorderedDeterminant.lean/21-frameMiddle-and-9-more.md#frag-efc9ea9a), [`translateByClassReps`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-ed9bee5f), [`Classes`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-3f23a102) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

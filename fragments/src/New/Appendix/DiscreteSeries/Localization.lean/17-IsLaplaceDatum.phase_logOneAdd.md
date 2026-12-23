@@ -38,6 +38,8 @@ content_hash: 616e3f29873e
 
 **Depends on:**
 - [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
+- [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
+- [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`subOnePair`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
 - [`_root_.New.HCParam.phase`](../SteepParameters.lean/03-_root_.New.HCParam.phase.md#frag-3183250d) · `src/New/Appendix/DiscreteSeries/SteepParameters.lean`
 - [`logOneAdd`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/08-logOneAdd.md#frag-65c1d745) · `src/Lib/General/LinearAlgebra/MatricesNearIdentity.lean`
@@ -71,7 +73,7 @@ lemma IsLaplaceDatum.phase_logOneAdd (hj : IsLaplaceDatum l k j τ B e φ) (s : 
     (h_fst : ‖(subOnePair j s).1‖ ≤ 2⁻¹) (h_snd : ‖(subOnePair j s).2‖ ≤ 2⁻¹) :
     l.phase k ((subOnePair j s).map logOneAdd logOneAdd) = φ s := by
 ```
-<sub>`frag:0afefbf1` · L340–349 · uses [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a), [`subOnePair`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535), [`_root_.New.HCParam.phase`](../SteepParameters.lean/03-_root_.New.HCParam.phase.md#frag-3183250d), [`logOneAdd`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/08-logOneAdd.md#frag-65c1d745)</sub>
+<sub>`frag:0afefbf1` · L340–349 · uses [`IsLaplaceDatum`](../SteepParameters.lean/06-IsLaplaceDatum.md#frag-3aaecc7a), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`subOnePair`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535), [`_root_.New.HCParam.phase`](../SteepParameters.lean/03-_root_.New.HCParam.phase.md#frag-3183250d), [`logOneAdd`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/08-logOneAdd.md#frag-65c1d745)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -122,7 +124,7 @@ TODO(agent): one line saying what this block is.
           h_integrand r (by rwa [Set.uIcc_of_le zero_le_one] at hr)
     _ = φ s := by simp
 ```
-<sub>`frag:f83663cc` · L351–381 · uses [`_root_.New.HCParam.phase`](../SteepParameters.lean/03-_root_.New.HCParam.phase.md#frag-3183250d), [`subOnePair`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535), [`IsLaplaceDatum.phase_pow_mul`](16-IsLaplaceDatum.phase_pow_mul.md#frag-afed0e01), [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`hasSum_trace_geom`](14-hasSum_trace_geom.md#frag-802660ac), [`logOneAdd`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/08-logOneAdd.md#frag-65c1d745), [`intervalIntegrable_trace_mul_inv_one_add_smul_mul`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/13-intervalIntegrable_trace_mul_inv_one_add_smul_mul-and-1-more.md#frag-dba66de6) +1 more</sub>
+<sub>`frag:f83663cc` · L351–381 · uses [`_root_.New.HCParam.phase`](../SteepParameters.lean/03-_root_.New.HCParam.phase.md#frag-3183250d), [`HCParam`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/05-HCParam-and-3-more.md#frag-52a433a9), [`subOnePair`](../SteepParameters.lean/05-subOnePair-and-1-more.md#frag-c20c7535), [`USign`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717), [`IsLaplaceDatum.phase_pow_mul`](16-IsLaplaceDatum.phase_pow_mul.md#frag-afed0e01), [`intDiagonal`](../../../../Lib/General/LinearAlgebra/MatricesNearIdentity.lean/03-intDiagonal.md#frag-795bd353), [`lowestKType`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-803237b6), [`hasSum_trace_geom`](14-hasSum_trace_geom.md#frag-802660ac) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

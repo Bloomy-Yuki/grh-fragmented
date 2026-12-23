@@ -37,11 +37,15 @@ content_hash: 4a033737a9d7
 
 **Depends on:**
 - [`IsTraceLimit`](14-IsTraceLimit.md#frag-65ef39b6)
-- [`IsGoodAt`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-44595a52) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`_root_.New.GalRep`, `IsGoodAt`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc) · `src/Lib/GaloisRep/Main/LocalConditions.lean`
+- [`ClosurePlace`, `Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
+- [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`isCrystalline`](18-isCrystalline.md#frag-d6c89dfa)
 - [`New.GaloisRep.matrix_eq_zero_of_relation_of_limit`](08-New.GaloisRep.matrix_eq_zero_of_relation_of_limit.md#frag-30078f48)
 
 **Used by:**
+- [`New.GaloisRep.isGoodAt_hasJumpsAt_of_trace_eq_sub`](../../../GaloisRep/Main/AllRanks.lean/04-New.GaloisRep.isGoodAt_hasJumpsAt_of_trace_eq_sub.md#frag-1940cf24) · `src/Lib/GaloisRep/Main/AllRanks.lean`
+- [`New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid`](../../../GaloisRep/Main/SplitCase.lean/10-New.GaloisRep.isCompatibleAt_of_isApproximatingMonoid.md#frag-08e5bdb3) · `src/Lib/GaloisRep/Main/SplitCase.lean`
 - [`local_clauses_of_trace_limit`](27-local_clauses_of_trace_limit.md#frag-d69ea8fb)
 <!-- /frag:links -->
 
@@ -58,7 +62,7 @@ TODO(agent): one line saying what this block is.
 crystalline at `A`. -/
 theorem isGoodAt (h : IsTraceLimit r A F a ρ) : IsGoodAt r A := by
 ```
-<sub>`frag:71493e2e` · L625–627 · uses [`IsTraceLimit`](14-IsTraceLimit.md#frag-65ef39b6), [`IsGoodAt`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-44595a52)</sub>
+<sub>`frag:71493e2e` · L625–627 · uses [`IsTraceLimit`](14-IsTraceLimit.md#frag-65ef39b6), [`_root_.New.GalRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`ClosurePlace`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b), [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`IsGoodAt`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-44595a52)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -86,7 +90,7 @@ TODO(agent): one line saying what this block is.
       (fun _ _ ↦ .single s 1 - 1) (by simp [h_unram]) (by simp)
   exact Units.ext (sub_eq_zero.mp h_rel)
 ```
-<sub>`frag:5f8485e6` · L629–636 · uses [`isCrystalline`](18-isCrystalline.md#frag-d6c89dfa), [`New.GaloisRep.matrix_eq_zero_of_relation_of_limit`](08-New.GaloisRep.matrix_eq_zero_of_relation_of_limit.md#frag-30078f48)</sub>
+<sub>`frag:5f8485e6` · L629–636 · uses [`isCrystalline`](18-isCrystalline.md#frag-d6c89dfa), [`PadicRep`](../CrystallineLimit.lean/04-PadicRep.md#frag-7e2ffede), [`Ω`](../../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`_root_.New.GalRep`](../../../GaloisRep/Main/LocalConditions.lean/02-_root_.New.GalRep-and-5-more.md#frag-35bd62fc), [`New.GaloisRep.matrix_eq_zero_of_relation_of_limit`](08-New.GaloisRep.matrix_eq_zero_of_relation_of_limit.md#frag-30078f48)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

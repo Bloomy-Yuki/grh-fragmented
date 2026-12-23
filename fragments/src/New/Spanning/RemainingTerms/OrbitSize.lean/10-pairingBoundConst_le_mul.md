@@ -37,6 +37,8 @@ content_hash: 62b90bd25951
 
 **Depends on:**
 - [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`pairingBoundConst`](07-pairingBoundConst.md#frag-f84aa77d)
 - [`Shape.k`, `Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e) · `src/New/Spanning/Unfolding/Setup.lean`
@@ -76,7 +78,7 @@ lemma pairingBoundConst_le_mul [S.IsAdmissible] :
     S.pairingBoundConst ≤ 2 ^ (𝔰.k * numInfPlaces E) * S.tailScale * (card S.BesselCoord ^ 2 /
       (S.besselDegree * 𝔰.openCellConst ^ numInfPlaces E * S.frameScaleProd ^ 2)) := by
 ```
-<sub>`frag:32f3adfc` · L209–219 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`pairingBoundConst`](07-pairingBoundConst.md#frag-f84aa77d), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e), [`BesselCoord`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`besselDegree`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-d3272cd0), [`Shape.openCellConst`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-8f2308c7), [`frameScaleProd`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-b3e3bff4)</sub>
+<sub>`frag:32f3adfc` · L209–219 · uses [`IsAdmissible`](../../Unfolding/Setup.lean/20-IsAdmissible.md#frag-a832ecb0), [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`pairingBoundConst`](07-pairingBoundConst.md#frag-f84aa77d), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`tailScale`](../../Unfolding/Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e), [`BesselCoord`](../../Unfolding/Setup.lean/03-M-and-9-more.md#frag-55f320d9), [`besselDegree`](../../Unfolding/Setup.lean/17-besselFn-and-3-more.md#frag-d3272cd0) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -157,7 +159,7 @@ TODO(agent): one line saying what this block is.
     (mul_le_mul_of_nonneg_left (pow_le_tailScale h_exponent) (by positivity))
       (div_nonneg (sq_nonneg _) (mul_nonneg (mul_nonneg h_degree.le (by positivity)) (sq_nonneg _)))
 ```
-<sub>`frag:71e9bc07` · L221–281 · uses [`Shape.openCellConst`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-8f2308c7), [`Shape.openCellConst_pos`](../../Bessel/Basic.lean/49-Shape.openCellConst_pos.md#frag-097fbb1b), [`frameBoxRadius`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-31b8cd92), [`b_pos`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-9c6ea7b9), [`besselDegree_pos`](../../Unfolding/Setup.lean/18-besselDegree_pos.md#frag-4efb5c94), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e), [`Shape.n`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-6995f295), [`frameScaleSq`](../../Unfolding/Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013) +2 more</sub>
+<sub>`frag:71e9bc07` · L221–281 · uses [`Filling`](../../Unfolding/Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`Shape.openCellConst`](../../Bessel/Basic.lean/48-linkMatrix-and-2-more.md#frag-8f2308c7), [`Shape.openCellConst_pos`](../../Bessel/Basic.lean/49-Shape.openCellConst_pos.md#frag-097fbb1b), [`frameBoxRadius`](../../Unfolding/Setup.lean/13-translateByClassReps-and-5-more.md#frag-31b8cd92), [`b_pos`](../../Unfolding/Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-9c6ea7b9), [`besselDegree_pos`](../../Unfolding/Setup.lean/18-besselDegree_pos.md#frag-4efb5c94), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e) +4 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

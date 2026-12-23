@@ -37,6 +37,8 @@ content_hash: 0c1337561fa5
 
 **Depends on:**
 - [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799) · `src/Lib/General/Groups/BesselGroups.lean`
+- [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`lintegral_congr_of_ae_imp`](../../../General/Measure/QuadricDisintegration.lean/05-measurableEmbedding_units_val-and-5-more.md#frag-e58dabeb) · `src/Lib/General/Measure/QuadricDisintegration.lean`
 - [`lintegral_dirac_mconv`, `lintegral_mconv_dirac`, `lintegral_mconv_symm`](49-lintegral_mconv_dirac-and-4-more.md#frag-cedc4bf0)
 
@@ -66,7 +68,7 @@ lemma mconv_comm_of_ae (h : ∀ᵐ s : T.G ∂μ, dirac s ∗ₘ ν = ν ∗ₘ 
         rw [← lintegral_dirac_mconv, hs, lintegral_mconv_dirac]
     _ = lintegral (ν ∗ₘ μ) f := (lintegral_mconv_symm hf).symm
 ```
-<sub>`frag:78137b30` · L968–976 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`lintegral_congr_of_ae_imp`](../../../General/Measure/QuadricDisintegration.lean/05-measurableEmbedding_units_val-and-5-more.md#frag-e58dabeb), [`lintegral_dirac_mconv`](49-lintegral_mconv_dirac-and-4-more.md#frag-cedc4bf0), [`lintegral_mconv_dirac`](49-lintegral_mconv_dirac-and-4-more.md#frag-c670aabb), [`lintegral_mconv_symm`](49-lintegral_mconv_dirac-and-4-more.md#frag-c3a0a570)</sub>
+<sub>`frag:78137b30` · L968–976 · uses [`Shape.Form.G`](../../../General/Groups/BesselGroups.lean/15-leadingMinor-and-8-more.md#frag-a0c98bc4), [`Shape.Form`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-fcb7d799), [`Shape`](../../../General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`lintegral_congr_of_ae_imp`](../../../General/Measure/QuadricDisintegration.lean/05-measurableEmbedding_units_val-and-5-more.md#frag-e58dabeb), [`lintegral_dirac_mconv`](49-lintegral_mconv_dirac-and-4-more.md#frag-cedc4bf0), [`lintegral_mconv_dirac`](49-lintegral_mconv_dirac-and-4-more.md#frag-c670aabb), [`lintegral_mconv_symm`](49-lintegral_mconv_dirac-and-4-more.md#frag-c3a0a570)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

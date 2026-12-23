@@ -50,6 +50,7 @@ content_hash: b646fb1445a6
 - [`IsFrame.exists_eq_mul`](39-IsFrame.exists_eq_mul.md#frag-174630ec)
 - [`IsCoordsWithUnit.exists_chart_coords`](../../../Cohomology/PointClass/NoetherNormalization.lean/23-IsCoordsWithUnit.exists_chart_coords.md#frag-5a2f17be) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
 - [`IsIsomorphic.refl`](33-IsIsomorphic.refl.md#frag-953e3170)
+- [`ProjSpace.landsIn_chart_iff_isUnit`](../ProjectiveSpace.lean/09-ProjSpace.landsIn_chart_iff_isUnit.md#frag-05197615) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`IsLinearSystem.isSection`](../ProjectiveSpace.lean/15-IsLinearSystem.isSection.md#frag-8412c71b) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`exists_hom_isHomogeneousCoords_of_cover`](../ProjectiveSpace.lean/31-exists_hom_isHomogeneousCoords_of_cover.md#frag-19e1e127) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`exists_picClass_eq_pull_hyperplane`](../ProjectiveSpace.lean/34-exists_picClass_eq_pull_hyperplane.md#frag-ca0c4be4) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
@@ -120,7 +121,7 @@ lemma isUnit_transition {i j : ι} {t : Spec A ⟶ X} (hi : LandsIn t (K.opens i
     (hj : LandsIn t (K.opens j)) : IsUnit (K.transition i j A t) :=
   IsUnit.of_mul_eq_one (K.transition j i A t) (transition_mul_transition K hi hj)
 ```
-<sub>`frag:b3793af1` · L682–686 · uses [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca), [`transition_mul_transition`](#frag-14737829)</sub>
+<sub>`frag:b3793af1` · L682–686 · uses [`LandsIn`](02-specMap-and-2-more.md#frag-a65e5dca), [`LineBundle`](06-LineBundle.md#frag-b1f0541f), [`transition_mul_transition`](#frag-14737829)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -142,7 +143,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma pull_comp : K.pull (q ≫ p) = (K.pull p).pull q := rfl
 ```
-<sub>`frag:8790363a` · L689–690 · uses [`pull`](07-PointFn.pull-and-8-more.md#frag-adda6357)</sub>
+<sub>`frag:8790363a` · L689–690 · uses [`pull`](07-PointFn.pull-and-8-more.md#frag-adda6357), [`LineBundle`](06-LineBundle.md#frag-b1f0541f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -164,7 +165,7 @@ TODO(agent): one line saying what this block is.
 @[simp]
 lemma pull_id : K.pull (𝟙 X) = K := rfl
 ```
-<sub>`frag:73343b04` · L693–694 · uses [`pull`](07-PointFn.pull-and-8-more.md#frag-adda6357)</sub>
+<sub>`frag:73343b04` · L693–694 · uses [`pull`](07-PointFn.pull-and-8-more.md#frag-adda6357), [`LineBundle`](06-LineBundle.md#frag-b1f0541f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

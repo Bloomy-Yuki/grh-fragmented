@@ -39,14 +39,17 @@ content_hash: "86536429e877"
 **Depends on:**
 - [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`bicommutant`](../../Kisin/Bicommutant.lean/06-bicommutant.md#frag-ffb2d607) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
+- [`ainfToBPlus`](../../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`z`](../../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
 - [`WittFq`](../../Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 - [`eventually_exists_pow_mul_eq_add_z_mul`](../../Kisin/Bicommutant.lean/27-eventually_exists_pow_mul_eq_add_z_mul.md#frag-3c216931) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`isUnit_of_isIntegral_eq_mul`](06-isUnit_of_isIntegral_eq_mul.md#frag-e25d4905)
+- [`BPlus.isUnit_p`](../../PeriodRings/CrystallineRings.lean/06-BPlus.isUnit_p.md#frag-50e6e314) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Used by:**
+- [`Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf`](10-Period.exists_pow_mul_eq_wittFq_mul_of_isChartOf.md#frag-afa5839b)
 <!-- /frag:links -->
 
 <a id="frag-136bcd02"></a>
@@ -71,7 +74,7 @@ lemma Lift.Chart.exists_wittFq_mul_eq_of_eq_mul {a : PadicAlgCl p} {γ : Fin 2 �
       (a : BdR) * algebraMap Ainf BdR (algebraMap (WittFq c.f) Ainf w₁) =
         algebraMap Ainf BdR (algebraMap (WittFq c.f) Ainf w₀) := by
 ```
-<sub>`frag:136bcd02` · L292–303 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`bicommutant`](../../Kisin/Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`z`](../../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`WittFq`](../../Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea)</sub>
+<sub>`frag:136bcd02` · L292–303 · uses [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`bicommutant`](../../Kisin/Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`ainfToBPlus`](../../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`z`](../../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`WittFq`](../../Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -126,7 +129,7 @@ TODO(agent): one line saying what this block is.
   have h_unit : IsUnit fun _ : Fin 2 ↦ (p : BPlus) ^ m := Pi.isUnit_iff.mpr fun _ ↦ isUnit_p.pow m
   exact h_unit.dvd_mul_left.mp ⟨u, h_pγ⟩
 ```
-<sub>`frag:e2d8f89a` · L305–339 · uses [`WittFq`](../../Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`bicommutant`](../../Kisin/Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`z`](../../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`eventually_exists_pow_mul_eq_add_z_mul`](../../Kisin/Bicommutant.lean/27-eventually_exists_pow_mul_eq_add_z_mul.md#frag-3c216931), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02), [`isUnit_of_isIntegral_eq_mul`](06-isUnit_of_isIntegral_eq_mul.md#frag-e25d4905)</sub>
+<sub>`frag:e2d8f89a` · L305–339 · uses [`WittFq`](../../Kisin/Charts.lean/04-instance-Finite-flatFq-f-and-3-more.md#frag-66939791), [`bicommutant`](../../Kisin/Bicommutant.lean/06-bicommutant.md#frag-ffb2d607), [`ainfToBPlus`](../../Kisin/Bicommutant.lean/04-ainfToBPlus.md#frag-5b9b6877), [`Ainf`](../../PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`z`](../../Kisin/Charts.lean/11-FixesLambda-and-4-more.md#frag-0af11d6a), [`eventually_exists_pow_mul_eq_add_z_mul`](../../Kisin/Bicommutant.lean/27-eventually_exists_pow_mul_eq_add_z_mul.md#frag-3c216931), [`BdR`](../../PeriodRings/DeRhamPeriods.lean/14-instance-SMulDistribClass-Gp-p-R-BdRPlus-and-1-more.md#frag-d0cebf93), [`BPlus`](../../PeriodRings/CrystallineRings.lean/02-Amax-and-3-more.md#frag-786feb02) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

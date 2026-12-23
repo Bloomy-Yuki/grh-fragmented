@@ -41,6 +41,7 @@ content_hash: d06ea78b8cdb
 - [`BdRPlus.exists_xi_pow_dvd_sub`](41-thetaBdR_algebraMap_BPlus-and-3-more.md#frag-4a9ec9af)
 - [`amaxImage`](03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3)
 - [`mu`, `tau`](../Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
+- [`BPlus.exists_Ainf_approx`](33-BPlus.exists_Ainf_approx.md#frag-4495ba30)
 - [`xi_mul_tau`](../Ainf.lean/13-xi_mul_tau.md#frag-3d54dbb4) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
@@ -99,7 +100,7 @@ TODO(agent): one line saying what this block is.
   rw [h_eq]
   exact dvd_mul_right _ _
 ```
-<sub>`frag:8ec87c85` · L955–970 · uses [`BdRPlus.exists_xi_pow_dvd_sub`](41-thetaBdR_algebraMap_BPlus-and-3-more.md#frag-4a9ec9af), [`Ainf`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`amaxImage`](03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3), [`mu`](../Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9), [`BdRPlus`](02-Amax-and-3-more.md#frag-7138838b), [`tau`](../Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`xi_mul_tau`](../Ainf.lean/13-xi_mul_tau.md#frag-3d54dbb4), [`BPlus`](02-Amax-and-3-more.md#frag-786feb02)</sub>
+<sub>`frag:8ec87c85` · L955–970 · uses [`BdRPlus.exists_xi_pow_dvd_sub`](41-thetaBdR_algebraMap_BPlus-and-3-more.md#frag-4a9ec9af), [`Ainf`](../Ainf.lean/03-FrobGal-and-5-more.md#frag-f30299ea), [`amaxImage`](03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-a9ed38e3), [`mu`](../Ainf.lean/12-tau-and-2-more.md#frag-f7156cf9), [`BPlus.exists_Ainf_approx`](33-BPlus.exists_Ainf_approx.md#frag-4495ba30), [`BdRPlus`](02-Amax-and-3-more.md#frag-7138838b), [`tau`](../Ainf.lean/12-tau-and-2-more.md#frag-4f1b2492), [`xi_mul_tau`](../Ainf.lean/13-xi_mul_tau.md#frag-3d54dbb4) +1 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

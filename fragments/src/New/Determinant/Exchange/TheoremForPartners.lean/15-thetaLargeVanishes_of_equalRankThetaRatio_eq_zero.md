@@ -57,6 +57,7 @@ content_hash: e09f29fff69c
 - [`vacVector`](../../../../Lib/Weil/Fock/Basic.lean/22-fockSpace-and-4-more.md#frag-76de742e) · `src/Lib/Weil/Fock/Basic.lean`
 - [`integral_thetaOnRealData_eq_zero`](13-integral_thetaOnRealData_eq_zero.md#frag-872f2d01)
 - [`isSchwartzVector_realPairWeil`](14-isSchwartzVector_realPairWeil.md#frag-b1d26d17)
+- [`MixedModel.isSchwartzVector_slice`](../../../../Lib/Weil/MixedModel/FockSections.lean/04-MixedModel.isSchwartzVector_slice.md#frag-c0db655e) · `src/Lib/Weil/MixedModel/FockSections.lean`
 - [`exists_thetaLarge_eq_smul_of_isPeriodIdentity`](../LargeTriple.lean/36-exists_thetaLarge_eq_smul_of_isPeriodIdentity.md#frag-a18125b8) · `src/New/Determinant/Exchange/LargeTriple.lean`
 - [`isSchwartzVector_vacVector`](../../../../Lib/Weil/Fock/WeightedNorms.lean/08-isSchwartzVector_vacVector.md#frag-ebba93ca) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 - [`negCount_sumElim`, `negCount_one_and_neg_one`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/09-negCount_neg_add-and-4-more.md#frag-93eb0f63) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
@@ -142,7 +143,7 @@ TODO(agent): one line saying what this block is.
   obtain rfl : C = 0 := by simpa using hC
   rw [h_eq z hz, zero_smul, Pi.zero_apply]
 ```
-<sub>`frag:93d504ac` · L533–559 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`hyperbolicSigns`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`Exchange.hyperbolicSum`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`_root_.New.Exchange.IsSchwartzVector`](../../../../Lib/Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`thetaLarge`](../../../../Lib/Weil/DualPair/ThetaIntegrals.lean/14-thetaLarge-and-1-more.md#frag-9b79801e) +14 more</sub>
+<sub>`frag:93d504ac` · L533–559 · uses [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1), [`hyperbolicSigns`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/02-hyperbolicSigns.md#frag-e8550e22), [`Exchange.hyperbolicSum`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/15-Exchange.hyperbolicSum.md#frag-0d56ca49), [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9), [`PairFock`](../../../../Lib/Weil/DualPair/WeilAction.lean/16-PairFock.md#frag-4f151f3c), [`_root_.New.Exchange.IsSchwartzVector`](../../../../Lib/Weil/Fock/WeightedNorms.lean/05-_root_.New.Exchange.IsSchwartzVector.md#frag-63e3594d), [`G`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba), [`thetaLarge`](../../../../Lib/Weil/DualPair/ThetaIntegrals.lean/14-thetaLarge-and-1-more.md#frag-9b79801e) +15 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

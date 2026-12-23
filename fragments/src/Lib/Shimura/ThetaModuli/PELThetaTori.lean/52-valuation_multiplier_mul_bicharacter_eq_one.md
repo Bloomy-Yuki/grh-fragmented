@@ -40,6 +40,10 @@ content_hash: 78c40e84e593
 - [`thetaCoord`](44-thetaCoord.md#frag-668b7754)
 - [`bicharacter`](38-bicharacter.md#frag-a492f247)
 - [`latticeOver`, `multiplier`, `periodLattice`, `torsionLift`](23-latticeOver-and-4-more.md#frag-e472a704)
+- [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e)
+- [`PEL`](03-PEL.md#frag-2cefcf8f)
+- [`Index`](05-Index-and-1-more.md#frag-8c55aa5c)
+- [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba)
 - [`PEL.rescaledBeta`](17-PEL.rescaledBeta.md#frag-b2663af6)
 - [`card_nsmul_mem_periodLattice`](28-toAddSubgroup_latticeOver-and-2-more.md#frag-47f05265)
@@ -53,6 +57,7 @@ content_hash: 78c40e84e593
 **Used by:**
 - [`thetaNorm_thetaCoord`](54-thetaNorm_thetaCoord.md#frag-0d4436b2)
 - [`formSpan_eq_normBall`](55-formSpan_eq_normBall.md#frag-2fb028aa)
+- [`hasPeakCharts_of_hasGoodReduction`](../UniversalFamily.lean/05-hasPeakCharts_of_hasGoodReduction.md#frag-ae0f1468) · `src/Lib/Shimura/ThetaModuli/UniversalFamily.lean`
 <!-- /frag:links -->
 
 <a id="frag-596bc2a5"></a>
@@ -92,7 +97,7 @@ lemma valuation_multiplier_mul_bicharacter_eq_one (v : Valuation ℂ NNReal)
     (hu : u ∈ x.latticeOver D.dualTorsion) :
     v (x.multiplier u * x.bicharacter hu t) = 1 := by
 ```
-<sub>`frag:16a58b54` · L1062–1067 · uses [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e), [`bicharacter`](38-bicharacter.md#frag-a492f247)</sub>
+<sub>`frag:16a58b54` · L1062–1067 · uses [`latticeOver`](23-latticeOver-and-4-more.md#frag-e472a704), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`PEL`](03-PEL.md#frag-2cefcf8f), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e), [`bicharacter`](38-bicharacter.md#frag-a492f247)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -131,7 +136,7 @@ TODO(agent): one line saying what this block is.
     h_val_exp _ (x.card_nsmul_mem_periodLattice (x.torsionLift_mem_latticeOver t)), one_pow,
       mul_one]
 ```
-<sub>`frag:13176866` · L1069–1087 · uses [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba), [`PEL.rescaledBeta`](17-PEL.rescaledBeta.md#frag-b2663af6), [`periodLattice`](23-latticeOver-and-4-more.md#frag-7ad7feb2), [`card_nsmul_mem_periodLattice`](28-toAddSubgroup_latticeOver-and-2-more.md#frag-47f05265), [`intAction_rescaledBeta_mem_latticeOver`](29-intAction_rescaledBeta_mem_latticeOver.md#frag-2a834d75), [`valuation_eq_one_of_pow_eq_one`](../../GoodReduction/TorsionSizes.lean/05-sizeAt_mul-and-2-more.md#frag-86bbdfa8), [`isAppellHumbert_periodLattice`](32-isAppellHumbert_periodLattice-and-1-more.md#frag-964eec76), [`multiplier`](23-latticeOver-and-4-more.md#frag-a542090e) +5 more</sub>
+<sub>`frag:13176866` · L1069–1087 · uses [`PEL`](03-PEL.md#frag-2cefcf8f), [`PeriodMap.intAction`](21-PeriodMap.intAction.md#frag-47a7dcba), [`_root_.New.ThetaTori.PeriodMap`](13-_root_.New.ThetaTori.PeriodMap.md#frag-38926e5e), [`Index`](05-Index-and-1-more.md#frag-8c55aa5c), [`𝔸f`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9), [`PEL.rescaledBeta`](17-PEL.rescaledBeta.md#frag-b2663af6), [`periodLattice`](23-latticeOver-and-4-more.md#frag-7ad7feb2), [`card_nsmul_mem_periodLattice`](28-toAddSubgroup_latticeOver-and-2-more.md#frag-47f05265) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

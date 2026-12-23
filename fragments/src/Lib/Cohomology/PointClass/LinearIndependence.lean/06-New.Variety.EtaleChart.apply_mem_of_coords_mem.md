@@ -44,6 +44,7 @@ content_hash: "350787157033"
 - [`IsCoordsWithUnit`](../NoetherNormalization.lean/22-IsCoordsWithUnit.md#frag-3d3c7db6) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
 - [`PointsIn.map`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-7068a910) · `src/Lib/Cohomology/Etale/Basic.lean`
 - [`IsCoordsWithUnit.comp`](../NoetherNormalization.lean/26-IsCoordsWithUnit.comp.md#frag-03fd0ea5) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
+- [`IsCoordsWithUnit.exists_mem_open_of_isUnit`](../NoetherNormalization.lean/31-IsCoordsWithUnit.exists_mem_open_of_isUnit.md#frag-a8018db3) · `src/Lib/Cohomology/PointClass/NoetherNormalization.lean`
 - [`EtaleChart.locus`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-06a2a87b) · `src/Lib/General/Geometry/EtaleCharts.lean`
 
 **Used by:**
@@ -106,7 +107,7 @@ TODO(agent): one line saying what this block is.
   rw [← hφκ]
   exact (φ.hom' r).prop
 ```
-<sub>`frag:7bba6259` · L229–244 · uses [`IsCoordsWithUnit`](../NoetherNormalization.lean/22-IsCoordsWithUnit.md#frag-3d3c7db6), [`PointsIn.map`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-7068a910), [`IsCoordsWithUnit.comp`](../NoetherNormalization.lean/26-IsCoordsWithUnit.comp.md#frag-03fd0ea5), [`EtaleChart.locus`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-06a2a87b)</sub>
+<sub>`frag:7bba6259` · L229–244 · uses [`IsCoordsWithUnit`](../NoetherNormalization.lean/22-IsCoordsWithUnit.md#frag-3d3c7db6), [`PointsIn.map`](../../Etale/Basic.lean/45-SqZeroExt.fst-and-2-more.md#frag-7068a910), [`IsCoordsWithUnit.comp`](../NoetherNormalization.lean/26-IsCoordsWithUnit.comp.md#frag-03fd0ea5), [`IsCoordsWithUnit.exists_mem_open_of_isUnit`](../NoetherNormalization.lean/31-IsCoordsWithUnit.exists_mem_open_of_isUnit.md#frag-a8018db3), [`EtaleChart.locus`](../../../General/Geometry/EtaleCharts.lean/06-IsSquareZero-and-2-more.md#frag-06a2a87b)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

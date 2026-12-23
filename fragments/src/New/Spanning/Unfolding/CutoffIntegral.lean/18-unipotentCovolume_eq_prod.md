@@ -37,6 +37,7 @@ content_hash: 14c37dae45e7
 
 **Depends on:**
 - [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0) · `src/New/Spanning/Unfolding/Setup.lean`
+- [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a) · `src/Lib/General/Groups/BesselGroups.lean`
 - [`unipotentCovolume`, `frameScaleSq`, `frameScaleProd`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`M`](../Setup.lean/03-M-and-9-more.md#frag-0472cb5f) · `src/New/Spanning/Unfolding/Setup.lean`
 - [`volÔ`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/04-volO.md#frag-a69b8f5b) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
@@ -64,7 +65,7 @@ lemma unipotentCovolume_eq_prod (S : Filling E 𝔰) :
         ∏ a : Fin 𝔰.ϱ, ((∏ v : InfinitePlace E, |S.M / S.frameScaleSq v a|) *
           √√|NumberField.discr E|) := by
 ```
-<sub>`frag:7c1b3bdd` · L439–446 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`unipotentCovolume`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91), [`M`](../Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`frameScaleSq`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013), [`volÔ`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/04-volO.md#frag-a69b8f5b), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
+<sub>`frag:7c1b3bdd` · L439–446 · uses [`Filling`](../Setup.lean/02-Filling.md#frag-3ff070d0), [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`unipotentCovolume`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91), [`M`](../Setup.lean/03-M-and-9-more.md#frag-0472cb5f), [`frameScaleSq`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-c0f00013), [`volÔ`](../../../../Lib/Adelic/Adeles/AdditiveCharacter.lean/04-volO.md#frag-a69b8f5b), [`Shape.k`](../../../../Lib/General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-c3c30a1e)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -92,7 +93,7 @@ TODO(agent): one line saying what this block is.
     pow_succ _ (_ + _), prod_pow_eq_pow_sum, h_exponent]
   field [prod_eq_zero_iff, Nat.Prime.ne_zero]
 ```
-<sub>`frag:e806c7b3` · L448–455 · uses [`unipotentCovolume`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91), [`frameScaleProd`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-b3e3bff4)</sub>
+<sub>`frag:e806c7b3` · L448–455 · uses [`Shape`](../../../../Lib/General/Groups/BesselGroups.lean/02-Shape.md#frag-198d278a), [`unipotentCovolume`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-20eeeb91), [`frameScaleProd`](../Setup.lean/08-frameScaleSq-and-4-more.md#frag-b3e3bff4)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

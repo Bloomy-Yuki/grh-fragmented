@@ -38,6 +38,7 @@ content_hash: c1e2e0e0b28a
 
 **Depends on:**
 - [`sections`, `Λ`, `θ`, `translatedX`, `translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840) · `src/Lib/CM/Sigma/Basic.lean`
+- [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db) · `src/Lib/CM/Sigma/Basic.lean`
 - [`sections_le_span_monomialSection`](../../Sigma/ThetaSections.lean/48-sections_le_span_monomialSection.md#frag-03df1a75) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`monomialDeg`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-a6c6cec3) · `src/Lib/CM/Sigma/ThetaSections.lean`
 - [`mk_mem_spanningExponents`](../../Sigma/ThetaSections.lean/46-mk_mem_spanningExponents.md#frag-7d1644ab) · `src/Lib/CM/Sigma/ThetaSections.lean`
@@ -66,7 +67,7 @@ lemma exists_eq_theta_pow_mul_eval (hf : f ∈ C.sections m) :
       ∀ z : ℂ, z + C.t ∉ C.Λ → f z = C.θ z ^ m *
         (P₀.eval (C.translatedX z) + C.translatedY z * P₁.eval (C.translatedX z)) := by
 ```
-<sub>`frag:d0802d8d` · L90–97 · uses [`sections`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce)</sub>
+<sub>`frag:d0802d8d` · L90–97 · uses [`sections`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-e0298840), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`Λ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-552bce80), [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3), [`translatedX`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-bad0edad), [`translatedY`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-f9d892ce)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +102,7 @@ TODO(agent): one line saying what this block is.
     · refine ⟨0, .monomial k c, by simp, by grind [Polynomial.coeff_monomial], fun z hz ↦ ?_⟩
       simp [C.monomialSection_eq _ z hz, mul_comm, mul_assoc]
 ```
-<sub>`frag:d8161319` · L99–113 · uses [`sections_le_span_monomialSection`](../../Sigma/ThetaSections.lean/48-sections_le_span_monomialSection.md#frag-03df1a75), [`monomialDeg`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-a6c6cec3), [`mk_mem_spanningExponents`](../../Sigma/ThetaSections.lean/46-mk_mem_spanningExponents.md#frag-7d1644ab), [`monomialSection_eq`](../../Sigma/ThetaSections.lean/38-monomialSection_eq.md#frag-b479b566)</sub>
+<sub>`frag:d8161319` · L99–113 · uses [`sections_le_span_monomialSection`](../../Sigma/ThetaSections.lean/48-sections_le_span_monomialSection.md#frag-03df1a75), [`CMLattice`](../../Sigma/Basic.lean/39-CMLattice.md#frag-e8a086db), [`monomialDeg`](../../Sigma/ThetaSections.lean/36-monomialDeg-and-1-more.md#frag-a6c6cec3), [`mk_mem_spanningExponents`](../../Sigma/ThetaSections.lean/46-mk_mem_spanningExponents.md#frag-7d1644ab), [`monomialSection_eq`](../../Sigma/ThetaSections.lean/38-monomialSection_eq.md#frag-b479b566)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

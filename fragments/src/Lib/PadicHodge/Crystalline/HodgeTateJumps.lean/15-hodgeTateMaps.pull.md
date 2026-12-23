@@ -47,6 +47,7 @@ content_hash: 9a6b1d8f52ee
 - [`jump_baseChange`](16-jump_baseChange.md#frag-7c619d28)
 - [`exists_jump_of_linearIndependent`](25-exists_jump_of_linearIndependent.md#frag-9e0784ef)
 - [`New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame`](../../Limit/TraceLimit.lean/04-New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame.md#frag-d7fc7db0) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`finite_setOf_jump_ne_zero`](../../Limit/TraceLimit.lean/12-finite_setOf_jump_ne_zero.md#frag-34640d0f) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`IsEigenQuotient.exists_sum_baseChange_eq_zero_of_jump_eq_zero`](../../../Shimura/Eigenspace.lean/06-IsEigenQuotient.exists_sum_baseChange_eq_zero_of_jump_eq_zer.md#frag-b021cbed) · `src/Lib/Shimura/Eigenspace.lean`
 <!-- /frag:links -->
 

@@ -39,10 +39,11 @@ content_hash: fac239d7388a
 
 **Depends on:**
 - [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c)
+- [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
+- [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`ρ_γ`](21-_-and-2-more.md#frag-1228ad33)
 - [`isUnit_ζ_sub_one`](06-_ne_top-and-1-more.md#frag-86fb9c79)
 - [`β`](05-globalTerm-and-4-more.md#frag-315d0bef)
-- [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`cocycle_apply_inv`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/06-affineAction_apply_eq-and-1-more.md#frag-2d97906d) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
 
 **Used by:**
@@ -74,7 +75,7 @@ lemma bijective_γ_smul_sub (T : SelmerDatum ℓ S₀ g₀ O n) {B : Type} [AddC
     [Module O B] : Function.Bijective fun b : n → B ↦ T.ρ T.γ • b - b := by
   simpa [T.ρ_γ, sub_smul] using T.isUnit_ζ_sub_one.smul_bijective (β := n → B)
 ```
-<sub>`frag:03ad975f` · L583–591 · uses [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c), [`ρ_γ`](21-_-and-2-more.md#frag-1228ad33), [`isUnit_ζ_sub_one`](06-_ne_top-and-1-more.md#frag-86fb9c79), [`β`](05-globalTerm-and-4-more.md#frag-315d0bef)</sub>
+<sub>`frag:03ad975f` · L583–591 · uses [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`ρ_γ`](21-_-and-2-more.md#frag-1228ad33), [`isUnit_ζ_sub_one`](06-_ne_top-and-1-more.md#frag-86fb9c79), [`β`](05-globalTerm-and-4-more.md#frag-315d0bef)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -101,7 +102,7 @@ lemma cocycle_conj_of_fixed {z : Gal(Ω/E) → n → B}
   have h_inv : T.ρ g • z g⁻¹ = -z g := by simp [cocycle_apply_inv hz, ← mul_smul, ← map_mul]
   simp [hz, mul_smul, hh, h_inv]
 ```
-<sub>`frag:ce9b7bf0` · L594–600 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`cocycle_apply_inv`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/06-affineAction_apply_eq-and-1-more.md#frag-2d97906d)</sub>
+<sub>`frag:ce9b7bf0` · L594–600 · uses [`Ω`](../../../../Lib/ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-897c3b9e), [`SelmerDatum`](04-SelmerDatum.md#frag-4133a91c), [`FinPlace`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d), [`cocycle_apply_inv`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/06-affineAction_apply_eq-and-1-more.md#frag-2d97906d)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
